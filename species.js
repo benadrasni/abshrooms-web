@@ -259218,5 +259218,2119 @@ export const CATALOG = [
   "reserved": false,
   "id": 257,
   "citation": "Jb. nassau. Ver. Naturk. 23-24: 330 (1870) [1869-70]"
+},
+{
+  "name": "Exidia glandulosa",
+  "author": "(Bull.) Fr.",
+  "family": "Auriculariaceae",
+  "genus": "Exidia",
+  "order": "Auriculariales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Auriculariomycetidae",
+    "Auriculariales",
+    "Auriculariaceae",
+    "Exidia"
+  ],
+  "summary": [
+    "Auriculariales",
+    "Auriculariaceae",
+    "Exidia"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "dark",
+    "brown"
+  ],
+  "capFrom": 1.0,
+  "capTo": 2.0,
+  "fruitingFrom": 1,
+  "fruitingTo": 12,
+  "label": {
+    "bg": "жлезиста ексидия",
+    "cs": "černorosol uťatý",
+    "da": "Ege-bævretop",
+    "de": "Stoppeliger Drüsling",
+    "en": "Black Witches' Butter",
+    "et": "Harilik süldik",
+    "fi": "tammihytykkä",
+    "fr": "Exidie glanduleuse",
+    "he": "בצקת הבלוטות",
+    "hu": "Fekete mirigygomba",
+    "ja": "ヒメキクラゲ",
+    "ko": "좀목이",
+    "lt": "Liaukingasis drebutis",
+    "lv": "Dziedzerainā eksīdija",
+    "nl": "Eikentrilzwam",
+    "no": "eikebevre",
+    "pl": "Kisielnica trzoneczkowa",
+    "ru": "Эксидия железистая",
+    "sk": "tmavorôsolovec mozgovitý",
+    "sl": "žlezasta zamazanka",
+    "sv": "vårtkrös",
+    "uk": "Ексидія залозиста",
+    "zh": "黑耳"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Abgestutzter Drüsling",
+      "Becherförmiger Drüsling"
+    ],
+    "en": [
+      "Black Witch's Butter"
+    ],
+    "es": [],
+    "et": [
+      "tammesüldik"
+    ],
+    "fa": [],
+    "fi": [
+      "nystyhytykkä"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [
+      "クロキクラゲ"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [
+      "zwarte trilzwam"
+    ],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "黑胶耳",
+      "黑膠耳",
+      "黑膠菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=207527",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=207527",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=207527",
+      "https://api.gbif.org/v1/species/match?name=Exidia%20glandulosa",
+      "https://www.gbif.org/species/2553607",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.first-nature.com/fungi/exidia-glandulosa.php",
+      "https://www.mushroomexpert.com/exidia_glandulosa.html",
+      "https://botany.cz/cs/exidia-glandulosa/",
+      "https://www.nahuby.sk/atlas-hub/Exidia-glandulosa/tmavorosolovec-mozgovity/cernorosol-bukovy/ID74"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q39119"
+    ],
+    "cs": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "da": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "de": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "es": [],
+    "et": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607",
+      "https://www.wikidata.org/wiki/Q39119"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607",
+      "https://www.wikidata.org/wiki/Q39119"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "he": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "ko": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa"
+    ],
+    "lt": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "lv": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "nl": [
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607",
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "pl": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Exidia-glandulosa/tmavorosolovec-mozgovity/cernorosol-bukovy/ID74",
+      "https://botany.cz/cs/exidia-glandulosa/",
+      "https://www.houbareni.cz/houba/cernorosol_bukovy"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+      "https://www.gbif.org/species/2553607"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q39119",
+      "https://www.gbif.org/species/2553607"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_1.webp",
+      "author": "Stephen James McWilliam",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/32216894"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_2.webp",
+      "author": "Charles Joynson",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/151209191"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_3.webp",
+      "author": "will allman",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/145579973"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_4.webp",
+      "author": "T. Pedro Hafermann",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/63229275"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_5.webp",
+      "author": "Charles Joynson",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/337802085"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa@1600.webp",
+      "basedOn": [],
+      "existingMark": "The 896×1200 source (JPEG/JFIF bytes in a .png filename, SHA-256 20d7f467c4040b7c9cfaaf216e235ed8196ed604dfc4e069fc2cde8585366c6f, Exif Orientation 1, software Picasa, no alpha) was given a centred 48 px side trim (800×1200, exact 2:3) and enlarged uniformly 2× (Lanczos) to 1600×2400. The cursive Gemini signature sits well inside the right and bottom margins (a centred 48 px trim does not clip it), so the asymmetric 96 px left-only crop was not used. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by the canonical tool tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (out = art × (1 + w·(background/paperField − 1)), trim=48). @1600 SHA-256 0842e52ce4c774825511758f6ddeac5245f43a12fc95f89668bddde78d5e380a; @400 SHA-256 8a8f261ffd5c0e43547310ece27c629dea69ecd2a43fb663047a8e2756de4663. Credit: Adrian Benko (Gemini). Disclose 2× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_1.webp",
+      "author": "Stephen James McWilliam",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/32216894"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_2.webp",
+      "author": "Charles Joynson",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/151209191"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_3.webp",
+      "author": "will allman",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/145579973"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_4.webp",
+      "author": "T. Pedro Hafermann",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/63229275"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Auriculariales/Auriculariaceae/Exidia_glandulosa/Exidia_glandulosa_5.webp",
+      "author": "Charles Joynson",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/337802085"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر هلامي رمّي على الخشب الميت للأشجار العريضة الأوراق، ولا سيما البلوط، وكذلك البندق والزان. الأجسام الثمرية الطازجة أزرار هلامية متماسكة، لامعة، سوداء إلى بنية داكنة جدًا، بعرض 1–2 cm عادة، على شكل دوّامة صغيرة أو مخروط مبتور، متصلة باللحاء عند نقطة ضيقة. السطح العلوي، المسطح أو المنخفض قليلًا، مرصع بثآليل دقيقة متناثرة. قد تندمج الأزرار المتجاورة في كتلة متكتلة بعرض 3–10 cm عادة، تظل فيها الأقراص المفردة قابلة للتمييز. في الطقس الجاف تنكمش إلى قشور رقيقة صلبة مجعدة، بنية زيتونية إلى سوداء، وتنتفخ من جديد عند الترطيب. لا توجد ساق.",
+      "cap": "بعرض 1–2 cm، وقد تندمج أحيانًا في كتل بعرض 3–10 cm عادة. كل جسم ثمري قرص على شكل دوّامة أو زر، متصل عند نقطة ضيقة، بسطح علوي مسطح أو مقعر قليلًا، ثؤولي، أسود لامع. الوجه السفلي أكثر كمدة، لباد ناعم أو مشعر قليلًا، وبني مسود. قد تلتحم الأقراص المتجاورة عند الحواف، لكنها تظل عادة قابلة للتعرف.",
+      "hymenium": "السطح الحامل للأبواغ هو القرص العلوي الأملس اللامع، المرصع بثآليل مخروطية دقيقة متناثرة (حليمات). وهو ليس صفائحيًا ولا مساميًا ولا شوكيًا.",
+      "stipe": "لا توجد ساق. كل جسم ثمري متصل مباشرة باللحاء عند نقطة ضيقة.",
+      "flesh": "متماسكة، مطاطية هلامية، شفافة داكنة زيتونية سوداء وهي رطبة، وتنكمش جافة إلى قشرة صلبة بنية زيتونية أو سوداء. الرائحة والطعم غير مميزين.",
+      "sporePrint": "أبيض. الأبواغ شكل النقانق (ألانتويدية)، ملساء، 12–14 × 4,5–5 µm.",
+      "habitat": "على مدار السنة، وبكثرة من أواخر الخريف إلى أوائل الربيع، على خشب ميت متحلل للأشجار العريضة الأوراق، ولا سيما البلوط، وكذلك البندق والزان، ونادرًا فقط على الصنوبر. وهو رمّي محلل للخشب على أغصان ساقطة أو ما تزال متصلة.",
+      "uses": "غير صالح للأكل. صلاحيته للأكل مشكوك فيها، وهو أضأل من أن يُجمع طعامًا. لا قيمة طهيّة له.",
+      "confusion": "يشكل Exidia nigricans قشورًا سوداء مسطحة ممتدة شبيهة بالدماغ، بلا أقراص منفصلة واضحة على شكل دوّامة، وينمو على الزان والرماد والبندق أكثر مما ينمو على البلوط. يشبهه Exidia pithya، لكنه ينمو على الخشب الميت للصنوبريات، ولا سيما التنوب. Exidia recisa أصغر، بني عنبري إلى بني، وعادة أكثر ملاسة، وينمو أساسًا على الصفصاف. Auricularia auricula-judae بني، أذني الشكل ومطاطي، وليس زرًا أسود على شكل دوّامة. يشكل Bulgaria inquinans على البلوط أكوابًا سوداء ملساء مطاطية، لكن له مسحوق أبواغ أسود لا أبيض، ويخلو من الثآليل السطحية الدقيقة. Tremella mesenterica أصفر إلى برتقالي وشبيه بالدماغ.",
+      "notes": "العرض المخزَّن 1–2 cm هو حجم الأجسام الثمرية المفردة النموذجية؛ والكتل المندمجة بعرض 3–10 cm عادة موصوفة في النص وليست مخزَّنة كقياس أكبر. أوضح الصفات الميدانية هي الثآليل الدقيقة على القرص الأسود اللامع، والمحيط على شكل دوّامة، والاتصال عند نقطة ضيقة. بعض الصور لقشور شبيهة بالدماغ مندمجة تحت هذا الاسم تنتمي إلى Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Сапротрофна желеобразна гъба върху мъртва широколистна дървесина, особено дъб, също леска и бук. Пресните плодни тела са твърди, лъскави, черни до много тъмнокафяви желеобразни копчета, обикновено 1–2 cm широки, с форма на малко пумпалче или пресечен конус, прикрепени към кората в тясна точка. Плоската или леко хлътнала горна повърхност е осеяна с мънички, рядко разпръснати брадавички. Съседни копчета могат да се слеят в неравна маса, обикновено 3–10 cm широка, в която отделните дискове все още се различават. При сухо време те се свиват в тънки, твърди, набръчкани маслиненокафяви до черни корички и отново набъбват при овлажняване. Пънче липсва.",
+      "cap": "1–2 cm широки, понякога сливайки се в маси, обикновено 3–10 cm широки. Всяко плодно тяло е диск с форма на пумпалче или копче, прикрепен в тясна точка, с плоска или леко вдлъбната, брадавичеста, лъскаво черна горна страна. Долната страна е по-матова, фино плъстена или леко окосмена и чернокафява. Съседни дискове могат да се сраснат по ръбовете, но обикновено остават разпознаваеми.",
+      "hymenium": "Спороносната повърхност е гладкият лъскав горен диск, осеян с мънички, рядко разпръснати конусовидни брадавички (папили). Тя не е пластинеста, нито пореста, нито бодлива.",
+      "stipe": "Пънче липсва. Всяко плодно тяло е прикрепено непосредствено към кората в тясна точка.",
+      "flesh": "Твърда, гумено-желеобразна, във влажно състояние прозирно тъмномаслиненочерна, в сухо свиваща се в твърда маслиненокафява или черна коричка. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Бял. Спори наденичковидни (алантоидни), гладки, 12–14 × 4,5–5 µm.",
+      "habitat": "През цялата година, най-често от късна есен до ранна пролет, върху мъртва и разлагаща се широколистна дървесина, особено дъб, също леска и бук, и само рядко върху бор. Това е дърворазрушаващ сапротроф на паднали или още прикрепени клони.",
+      "uses": "Неядлива. Ядливостта е съмнителна, а гъбата е твърде незначителна, за да се събира за храна. Няма кулинарна стойност.",
+      "confusion": "Exidia nigricans образува плоски, разстлани, мозъковидни черни корички без ясно отделени дискове с форма на пумпалче и по-често расте върху бук, ясен и леска, отколкото върху дъб. Exidia pithya е сходна, но расте върху мъртва иглолистна дървесина, особено смърч. Exidia recisa е по-дребна, кехлибаренокафява до кафява, обикновено по-гладка и расте главно върху върба. Auricularia auricula-judae е кафява, уховидна и гумена, а не черно копче с форма на пумпалче. Bulgaria inquinans образува върху дъб гладки черни гумени чашки, но има черен, а не бял споров прашец и е без мъничките повърхностни брадавички. Tremella mesenterica е жълта до оранжева и мозъковидна.",
+      "notes": "Записаната ширина 1–2 cm е размерът на типични единични плодни тела; срасналите маси, обикновено 3–10 cm широки, са описани в текста и не са записани като по-голям размер. Най-полезните теренни белези са мъничките брадавички върху лъскавия черен диск, контурът с форма на пумпалче и прикрепването в тясна точка. Някои снимки на сливащи се мозъковидни корички под това име принадлежат на Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q39119"
+      ],
+      "label": "жлезиста ексидия"
+    },
+    "cs": {
+      "description": "Saprotrofní rosolovitá houba odumřelého dřeva listnáčů, především dubu, také lísky a buku. Čerstvé plodnice jsou tuhé, lesklé, černé až velmi tmavohnědé rosolovité knoflíky, typicky 1–2 cm široké, tvaru malé káči nebo uťatého kužele, přirostlé ke kůře v úzkém bodě. Plochý nebo slabě prohloubený horní povrch je posetý drobnými, řídce rozptýlenými bradavkami. Sousední knoflíky mohou srůstat v hrbolatou masu typicky 3–10 cm širokou, v níž jsou jednotlivé terčíky ještě rozpoznatelné. Za sucha se scvrknou na tenké, tvrdé, svraskalé olivově hnědé až černé krusty a po navlhčení znovu nabobtnají. Třeň nemají.",
+      "cap": "1–2 cm široké, někdy srůstající v masy typicky 3–10 cm široké. Každá plodnice je kuželovitý nebo knoflíkovitý terčík přirostlý v úzkém bodě, s plochým nebo slabě vyhloubeným, bradavčitým, lesklým černým horním povrchem. Spodní strana je matnější, jemně plstnatá nebo slabě chlupatá a černohnědá. Sousední terčíky mohou srůstat okraji, ale obvykle zůstávají rozpoznatelné.",
+      "hymenium": "Výtrusorodý povrch je hladký, lesklý horní terčík, posetý drobnými, řídce rozptýlenými kuželovitými bradavkami (papilami). Není lupenitý, rourkatý ani ostnitý.",
+      "stipe": "Třeň chybí. Každá plodnice je přirostlá přímo ke kůře v úzkém bodě.",
+      "flesh": "Tuhá, gumovitě rosolovitá, za vlhka průsvitně tmavě olivově černá, za sucha se scvrkává na tvrdou olivově hnědou nebo černou krustu. Vůně a chuť nejsou výrazné.",
+      "sporePrint": "Bílý. Výtrusy jsou uzenkovité (alantoidní), hladké, 12–14 × 4,5–5 µm.",
+      "habitat": "Po celý rok, nejčastěji od pozdního podzimu do časného jara, na odumřelém a tlejícím dřevě listnáčů, především dubu, také lísky a buku, a jen zřídka na borovici. Je to dřevokazný saprotrof opadaných nebo ještě přirostlých větví.",
+      "uses": "Nejedlá. Je pochybné jedlosti a příliš nepodstatná na to, aby se vyplatilo ji sbírat k jídlu. Nemá kulinářskou hodnotu.",
+      "confusion": "Exidia nigricans tvoří ploché, rozprostřené, mozkovité černé povlaky bez zřetelně oddělených kuželovitých terčíků a roste častěji na buku, jasanu a lísce než na dubu. Exidia pithya je podobná, ale roste na odumřelém dřevě jehličnanů, především smrku. Exidia recisa je menší, jantarově hnědá až hnědá, obvykle hladší a roste zejména na vrbě. Auricularia auricula-judae je hnědá, uchovitá a gumovitá, nikoli černý kuželovitý knoflík. Bulgaria inquinans tvoří hladké černé gumovité misky na dubu, ale má černý, nikoli bílý výtrusný prach a chybějí jí drobné povrchové bradavky. Tremella mesenterica je žlutá až oranžová a mozkovitá.",
+      "notes": "Uložená šířka 1–2 cm je velikost typických jednotlivých plodnic; srostlé masy typicky 3–10 cm široké jsou popsány v textu a nejsou uloženy jako širší uložený rozměr. Nejužitečnější terénní znaky jsou drobné bradavky na lesklém černém terčíku, kuželovitý obrys a přirostnutí v úzkém bodě. Některé fotografie srůstajících mozkovitých povlaků pod tímto jménem patří druhu Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "černorosol uťatý"
+    },
+    "da": {
+      "description": "En saprotrof gelésvamp på dødt løvtræ, især eg, også hassel og bøg. Friske frugtlegemer er faste, blanke, sorte til meget mørkebrune geléagtige knapper, typisk 1–2 cm brede, formet som en lille top eller en afskåret kegle og fæstnet til barken i et smalt punkt. Den flade eller let forsænkede overside er besat med bittesmå, spredt stillede vorter. Nabo-knapper kan vokse sammen til en klumpet masse typisk 3–10 cm bred, hvor de enkelte skiver stadig kan kendes. I tørt vejr skrumper de ind til tynde, hårde, rynkede olivenbrune til sorte skorper og svulmer op igen ved fugt. Der er ingen stok.",
+      "cap": "1–2 cm brede, undertiden sammenvoksende til masser typisk 3–10 cm brede. Hvert frugtlegeme er en top- eller knapformet skive, fæstnet i et smalt punkt, med en flad eller let konkav, vortebesat, blank sort overside. Undersiden er mattere, fint filtet eller let håret og sortbrun. Nabo-skiver kan vokse sammen i kanten, men forbliver sædvanligvis genkendelige.",
+      "hymenium": "Den sporebærende flade er den glatte, blanke øvre skive, besat med bittesmå, spredt stillede kegleformede vorter (papiller). Den er hverken lamelleret, rørformet eller pigget.",
+      "stipe": "Der er ingen stok. Hvert frugtlegeme er fæstnet direkte til barken i et smalt punkt.",
+      "flesh": "Fast, gummiagtig-geléagtig, i våd tilstand gennemskinneligt mørkeoliven-sort, i tør tilstand skrumpet til en hård olivenbrun eller sort skorpe. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Hvid. Sporer pølseformede (alantoide), glatte, 12–14 × 4,5–5 µm.",
+      "habitat": "Hele året, oftest fra det sene efterår til det tidlige forår, på dødt og rådende løvtræ, især eg, også hassel og bøg, og kun sjældent på fyr. Den er en vednedbrydende saprotrof på faldne eller stadig siddende grene.",
+      "uses": "Uspiselig. Af tvivlsom spiselighed og for ubetydelig til at være værd at samle som mad. Den har ingen kulinarisk værdi.",
+      "confusion": "Exidia nigricans danner flade, udbredte, hjerneagtige sorte belægninger uden velafgrænsede separate topformede skiver og vokser oftere på bøg, ask og hassel end på eg. Exidia pithya er lignende, men vokser på dødt nåletræ, især gran. Exidia recisa er mindre, ravbrun til brun, sædvanligvis glattere, og vokser hovedsagelig på pil. Auricularia auricula-judae er brun, øreformet og gummiagtig, ikke en sort topformet knap. Bulgaria inquinans danner glatte sorte gummiagtige bægre på eg, men har et sort, ikke hvidt, sporestøv og mangler de bittesmå overfladevorter. Tremella mesenterica er gul til orange og hjerneagtig.",
+      "notes": "Den gemte bredde 1–2 cm er størrelsen af typiske enkelte frugtlegemer; sammenvoksede masser typisk 3–10 cm brede er beskrevet i teksten og er ikke gemt som et bredere mål. De nyttigste feltkendetegn er de bittesmå vorter på den blanke sorte skive, den topformede omrids og fæstningen i et smalt punkt. Nogle fotografier af sammenvoksende hjerneagtige belægninger under dette navn tilhører Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Ege-bævretop"
+    },
+    "de": {
+      "description": "Ein saprober Gallertpilz an totem Laubholz, vor allem an Eiche, außerdem an Hasel und Buche. Frische Fruchtkörper sind feste, glänzende, schwarze bis sehr dunkelbraune gallertige Knöpfchen, typisch 1–2 cm breit, in Form eines kleinen Kreisels oder eines abgestutzten Kegels, an einem schmalen Punkt an der Rinde angewachsen. Die flache oder leicht vertiefte Oberseite ist mit winzigen, locker verstreuten Warzen besetzt. Benachbarte Knöpfchen können zu einer klumpigen Masse typisch 3–10 cm Breite verwachsen, in der die einzelnen Scheiben noch erkennbar bleiben. Bei Trockenheit schrumpfen sie zu dünnen, harten, runzligen olivbraunen bis schwarzen Krusten und quellen bei Nässe wieder auf. Ein Stiel fehlt.",
+      "cap": "1–2 cm breit, manchmal zu Massen typisch 3–10 cm Breite verwachsend. Jeder Fruchtkörper ist eine kreisel- oder knopfförmige Scheibe, an einem schmalen Punkt angewachsen, mit flacher oder leicht konkaver, warziger, glänzend schwarzer Oberseite. Die Unterseite ist matter, fein filzig oder leicht haarig und schwarzbraun. Benachbarte Scheiben können an den Rändern verwachsen, bleiben aber gewöhnlich erkennbar.",
+      "hymenium": "Die sporentragende Fläche ist die glatte, glänzende obere Scheibe, mit winzigen, locker verstreuten kegeligen Warzen (Papillen) besetzt. Sie ist weder lamellig noch porig noch stachelig.",
+      "stipe": "Ein Stiel fehlt. Jeder Fruchtkörper ist unmittelbar an einem schmalen Punkt an der Rinde angewachsen.",
+      "flesh": "Fest, gummiartig-gallertig, feucht durchscheinend dunkelolivschwarz, trocken zu einer harten olivbraunen oder schwarzen Kruste schrumpfend. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Weiß. Sporen würstchenförmig (allantoid), glatt, 12–14 × 4,5–5 µm.",
+      "habitat": "Das ganze Jahr, am häufigsten vom Spätherbst bis zum zeitigen Frühjahr, an totem und verrottendem Laubholz, vor allem an Eiche, außerdem an Hasel und Buche, und nur selten an Kiefer. Es ist ein holzabbauender Saprobiont gefallener oder noch ansitzender Äste.",
+      "uses": "Ungenießbar. Von zweifelhafter Essbarkeit und zu unbedeutend, um sie als Speise zu sammeln. Sie hat keinen kulinarischen Wert.",
+      "confusion": "Exidia nigricans bildet flache, ausgebreitete, hirnartige schwarze Überzüge ohne klar getrennte kreiselförmige Scheiben und wächst häufiger an Buche, Esche und Hasel als an Eiche. Exidia pithya ist ähnlich, wächst aber an totem Nadelholz, vor allem an Fichte. Exidia recisa ist kleiner, bernsteinbraun bis braun, gewöhnlich glatter und wächst vor allem an Weide. Auricularia auricula-judae ist braun, ohrförmig und gummiartig, kein schwarzes kreiselförmiges Knöpfchen. Bulgaria inquinans bildet glatte schwarze gummiartige Becher an Eiche, hat aber ein schwarzes, nicht weißes Sporenpulver und entbehrt der winzigen Oberflächenwarzen. Tremella mesenterica ist gelb bis orange und hirnartig.",
+      "notes": "Die gespeicherte Breite 1–2 cm ist die Größe typischer einzelner Fruchtkörper; verwachsene Massen typisch 3–10 cm Breite sind im Text beschrieben und nicht als größeres Maß gespeichert. Die nützlichsten Feldmerkmale sind die winzigen Warzen auf der glänzend schwarzen Scheibe, der kreiselförmige Umriss und die Anheftung an einem schmalen Punkt. Einige Fotografien verwachsener hirnartiger Überzüge unter diesem Namen gehören zu Exidia nigricans.",
+      "names": [
+        "Abgestutzter Drüsling",
+        "Becherförmiger Drüsling"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Stoppeliger Drüsling"
+    },
+    "en": {
+      "description": "A saprobic jelly fungus of dead hardwood, especially oak, also hazel and beech. Fresh fruitbodies are firm, glossy, black to very dark brown gelatinous buttons, typically 1–2 cm across, shaped like a little top or truncated cone and attached to the bark at a narrow point. The flat or slightly sunken upper surface is studded with tiny scattered pimple-like warts. Neighbouring buttons may fuse into a lumpy mass typically 3–10 cm across that still shows the separate discs. In dry weather they shrink to thin, hard, wrinkled olive-brown to black crusts, and swell again when wetted. There is no stem.",
+      "cap": "1–2 cm across, sometimes coalescing into masses typically 3–10 cm across. Each fruitbody is a top-shaped or button-like disc attached at a narrow point, with a flat or slightly concave, warty, glossy black upper surface. The underside is duller, finely felted or slightly hairy, and blackish-brown. Neighbouring discs may fuse at the edges but usually remain recognisable.",
+      "hymenium": "The spore-bearing surface is the smooth, glossy upper disc, dotted with tiny scattered conical warts (papillae). It is not gilled, poroid or toothed.",
+      "stipe": "There is no stem. Each fruitbody is attached directly to the bark at a narrow point.",
+      "flesh": "Firm, rubbery-gelatinous, translucent dark olive-black when wet, shrinking to a hard olive-brown or black crust when dry. Odour and taste are not distinctive.",
+      "sporePrint": "White. Spores sausage-shaped (allantoid), smooth, 12–14 × 4.5–5 µm.",
+      "habitat": "Throughout the year, most often from late autumn to early spring, on dead and decaying hardwood, especially oak, also hazel and beech, and only rarely on pine. It is a wood-rotting saprobe of fallen or still-attached branches.",
+      "uses": "Inedible. Of dubious edibility and too insubstantial to be worth collecting for food. It has no culinary value.",
+      "confusion": "Exidia nigricans forms flat, spreading, brain-like black sheets without well-defined separate top-shaped discs, and is more often on beech, ash and hazel than on oak. Exidia pithya is similar but grows on dead conifer wood, especially spruce. Exidia recisa is smaller, amber-brown to brown, usually smoother, and grows mainly on willow. Auricularia auricula-judae is brown, ear-shaped and rubbery rather than a black top-shaped button. Bulgaria inquinans forms smooth black rubbery cups on oak but has a black, not white, spore print and lacks the tiny surface warts. Tremella mesenterica is yellow to orange and brain-like.",
+      "notes": "The stored width 1–2 cm is the size of typical single fruitbodies; fused masses typically 3–10 cm across are described in the text and are not stored as a wider cap key. The tiny warts on the glossy black disc, the top-shaped outline, and the attachment at a narrow point are the most useful field characters. Some photographs of coalescing brain-like sheets under this name belong to Exidia nigricans.",
+      "names": [
+        "Black Witch's Butter"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=207527",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=207527",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=207527",
+        "https://api.gbif.org/v1/species/match?name=Exidia%20glandulosa",
+        "https://www.gbif.org/species/2553607",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.first-nature.com/fungi/exidia-glandulosa.php",
+        "https://www.mushroomexpert.com/exidia_glandulosa.html",
+        "https://botany.cz/cs/exidia-glandulosa/",
+        "https://www.nahuby.sk/atlas-hub/Exidia-glandulosa/tmavorosolovec-mozgovity/cernorosol-bukovy/ID74"
+      ],
+      "label": "Black Witches' Butter"
+    },
+    "es": {
+      "description": "Un hongo gelatinoso saprótrofo de madera muerta de frondosas, especialmente roble, también avellano y haya. Los cuerpos fructíferos frescos son botones gelatinosos firmes, lustrosos, negros a pardo muy oscuro, típicamente de 1–2 cm de ancho, con forma de peonza o de cono truncado, sujetos a la corteza por un punto estrecho. La cara superior, plana o ligeramente deprimida, está salpicada de diminutas verrugas dispersas. Los botones vecinos pueden fusionarse en una masa abultada típicamente de 3–10 cm de ancho, en la que los discos individuales siguen siendo distinguibles. Con tiempo seco se contraen en costras delgadas, duras y arrugadas, pardo oliva a negras, y se rehidratan al humedecerse. No hay pie.",
+      "cap": "1–2 cm de ancho, a veces coalescentes en masas típicamente de 3–10 cm de ancho. Cada cuerpo fructífero es un disco en forma de peonza o de botón, sujeto por un punto estrecho, con la cara superior plana o ligeramente cóncava, verrugosa y de un negro lustroso. La cara inferior es más mate, finamente afelpada o ligeramente pelosa, y pardo-negruzca. Los discos vecinos pueden unirse por los bordes, pero suelen seguir siendo reconocibles.",
+      "hymenium": "La superficie fértil es el disco superior liso y lustroso, salpicado de diminutas verrugas cónicas dispersas (papilas). No es laminar, poroso ni espinoso.",
+      "stipe": "No hay pie. Cada cuerpo fructífero está sujeto directamente a la corteza por un punto estrecho.",
+      "flesh": "Firme, elástico-gelatinosa, de un negro oliváceo oscuro y translúcido en estado húmedo, contrayéndose en seco a una costra dura pardo oliva o negra. El olor y el sabor no son distintivos.",
+      "sporePrint": "Blanca. Esporas alantoides, lisas, 12–14 × 4,5–5 µm.",
+      "habitat": "Durante todo el año, con más frecuencia desde finales de otoño hasta principios de primavera, sobre madera muerta y en descomposición de frondosas, especialmente roble, también avellano y haya, y solo raramente sobre pino. Es un saprótrofo lignícola de ramas caídas o aún adheridas.",
+      "uses": "No comestible. De comestibilidad dudosa y demasiado insignificante para recogerlo como alimento. No tiene valor culinario.",
+      "confusion": "Exidia nigricans forma costras negras planas, extendidas, de aspecto cerebral, sin discos distintos en forma de peonza, y crece más a menudo en haya, fresno y avellano que en roble. Exidia pithya es similar, pero crece en madera muerta de coníferas, especialmente abeto. Exidia recisa es más pequeña, pardo ámbar a parda, generalmente más lisa, y crece sobre todo en sauce. Auricularia auricula-judae es parda, en forma de oreja y elástica, no un botón negro en peonza. Bulgaria inquinans forma en roble copas negras lisas y elásticas, pero tiene una esporada negra, no blanca, y carece de las diminutas verrugas superficiales. Tremella mesenterica es amarilla a anaranjada y de aspecto cerebral.",
+      "notes": "La anchura almacenada de 1–2 cm es el tamaño de los cuerpos fructíferos típicos aislados; las masas coalescentes típicamente de 3–10 cm de ancho se describen en el texto y no se almacenan como una medida mayor. Los caracteres de campo más útiles son las diminutas verrugas del disco negro lustroso, el contorno en peonza y la sujeción por un punto estrecho. Algunas fotografías de costras cerebrales coalescentes bajo este nombre pertenecen a Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Saprotroofne tarretiseseen surnud lehtpuupuidul, eriti tammel, ka sarapuul ja pöögil. Värsked viljakehad on kindlad, läikivad, mustad kuni väga tumedalt pruunid tarretisesed nupud, tüüpiliselt 1–2 cm laiad, väikese vurrnuku või tükeldatud koonuse kujulised ning kinnitunud koorele kitsast kohast. Lame või veidi sissevajunud ülapind on täis pisikesi, hõredalt paiknevaid tätte. Naabernupud võivad kokku kasvada tüüpiliselt 3–10 cm laiaks muhklikuks massiks, milles eraldi kettad on veel äratuntavad. Kuiva ilmaga kahanevad nad õhukesteks, kõvadeks, kortsulisteks oliivpruunideks kuni mustadeks koorikuteks ja paisuvad niiskudes taas. Jalga ei ole.",
+      "cap": "1–2 cm laiad, vahel kokku kasvavad tüüpiliselt 3–10 cm laiadeks massideks. Iga viljakeha on vurrnuku- või nupukujuline ketas, kinnitunud kitsast kohast, lame või veidi nõgusa, tätise, läikiva musta ülapinnaga. Alakülg on matim, peenelt viltjas või kergelt karvane ja mustjaspruun. Naaberkettad võivad servadest kokku kasvada, kuid jäävad tavaliselt äratuntavaks.",
+      "hymenium": "Eoseid kandev pind on sile, läikiv ülemine ketas, millel on pisikesed, hõredalt paiknevad koonusjad tätid (papillid). See ei ole eosleheline, torujas ega ogaline.",
+      "stipe": "Jalga ei ole. Iga viljakeha on kinnitunud otse koorele kitsast kohast.",
+      "flesh": "Kindel, kummjas-tarretisjas, niiskelt läbikumavalt tumedalt oliivmust, kuivalt kahanedes kõvaks oliivpruuniks või mustaks koorikuks. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Valge. Eosed vorstjad (alantoidsed), siledad, 12–14 × 4,5–5 µm.",
+      "habitat": "Aastaringselt, kõige sagedamini hilissügisest varakevadeni, surnud ja laguneval lehtpuupuidul, eriti tammel, ka sarapuul ja pöögil ning vaid harva männil. See on langenud või veel kinnitunud okste puitu lagundav saprotroof.",
+      "uses": "Mittesöödav. Söödavus on kahtlane ja seen on liiga tühine, et teda toiduks korjata. Sellel ei ole kulinaarset väärtust.",
+      "confusion": "Exidia nigricans moodustab lamedaid, laiuvaid, ajutaolisi musti katteid ilma selgelt eraldi olevate vurrnukukujuliste ketasteta ja kasvab sagedamini pöögil, saarel ja sarapuul kui tammel. Exidia pithya on sarnane, kuid kasvab surnud okaspuupuidul, eriti kuusel. Exidia recisa on väiksem, merevaigupruun kuni pruun, tavaliselt siledam ja kasvab peamiselt pajul. Auricularia auricula-judae on pruun, kõrvakujuline ja kummjas, mitte must vurrnukukujuline nupp. Bulgaria inquinans moodustab siledaid musti kummisenõgusid tammel, kuid selle eospulber on must, mitte valge, ning sellel puuduvad pisikesed pinnatätid. Tremella mesenterica on kollane kuni oranž ja ajutaoline.",
+      "notes": "Salvestatud laius 1–2 cm on tüüpiliste üksikute viljakehade suurus; kokku kasvanud massid, tüüpiliselt 3–10 cm laiad, on kirjeldatud tekstis ega ole salvestatud laiema mõõtmena. Kasulikumad välitunnused on pisikesed tätid läikival mustal kettal, vurrnukukujuline piirjoon ja kinnitumine kitsast kohast. Mõned selle nime all olevad ühinevate ajutaoliste katete fotod kuuluvad liigile Exidia nigricans.",
+      "names": [
+        "tammesüldik"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607",
+        "https://www.wikidata.org/wiki/Q39119"
+      ],
+      "label": "Harilik süldik"
+    },
+    "fa": {
+      "description": "قارچ ژله‌ای ساپروتروف روی چوب مرده درختان پهن‌برگ، به‌ویژه بلوط، و نیز فندق و راش. اندام‌های بارده تازه دکمه‌های ژله‌ای سفت، براق، سیاه تا قهوه‌ای بسیار تیره هستند، معمولاً با پهنای 1–2 cm، به شکل فرفره کوچک یا مخروط قطع‌شده، و در نقطه‌ای باریک به پوست درخت متصل‌اند. سطح بالایی صاف یا کمی فرورفته با زگیل‌های ریز پراکنده پوشیده است. دکمه‌های همسایه ممکن است به توده‌ای برجسته معمولاً با پهنای 3–10 cm درهم‌آمیزند که در آن دیسک‌های جداگانه هنوز قابل تشخیص‌اند. در هوای خشک به پوسته‌های نازک، سخت و چروکیده زیتونی-قهوه‌ای تا سیاه جمع می‌شوند و با رطوبت دوباره باد می‌کنند. پایه وجود ندارد.",
+      "cap": "پهنای 1–2 cm، گاه درهم‌آمیخته در توده‌هایی معمولاً با پهنای 3–10 cm. هر اندام بارده دیسکی به شکل فرفره یا دکمه است، متصل در نقطه‌ای باریک، با سطح بالایی صاف یا کمی مقعر، زگیلی و سیاه براق. سطح زیرین مات‌تر، ریزنمدی یا کمی مودار و قهوه‌ای مایل به سیاه است. دیسک‌های همسایه ممکن است در لبه‌ها به هم بپیوندند، اما معمولاً قابل شناسایی می‌مانند.",
+      "hymenium": "سطح هاگ‌زا دیسک بالایی صاف و براق است که با زگیل‌های مخروطی ریز و پراکنده (پاپیلا) پوشیده شده. نه تیغه‌ای است، نه منفذدار و نه خاردار.",
+      "stipe": "پایه وجود ندارد. هر اندام بارده مستقیماً در نقطه‌ای باریک به پوست درخت متصل است.",
+      "flesh": "سفت، لاستیکی-ژله‌ای، در حالت مرطوب نیمه‌شفاف سیاه زیتونی تیره، و در خشکی به پوسته‌ای سخت زیتونی-قهوه‌ای یا سیاه جمع می‌شود. بو و طعم مشخص نیستند.",
+      "sporePrint": "سفید. هاگ‌ها سوسیس‌شکل (آلانتوئید)، صاف، 12–14 × 4,5–5 µm.",
+      "habitat": "در سراسر سال، بیشتر از اواخر پاییز تا اوایل بهار، روی چوب مرده و در حال پوسیدن درختان پهن‌برگ، به‌ویژه بلوط، و نیز فندق و راش، و تنها به‌ندرت روی کاج. این قارچ ساپروتروف تجزیه‌کننده چوب شاخه‌های افتاده یا هنوز متصل است.",
+      "uses": "غیرخوراکی. خوراکی بودنش مشکوک است و برای گردآوری به‌عنوان غذا بسیار ناچیز است. ارزش آشپزی ندارد.",
+      "confusion": "Exidia nigricans پوشش‌های سیاه صاف و گستردهٔ مغزمانند می‌سازد، بدون دیسک‌های جداگانهٔ واضح به شکل فرفره، و بیشتر روی راش، زبان‌گنجشک و فندق می‌روید تا بلوط. Exidia pithya مشابه است، اما روی چوب مردهٔ سوزنی‌برگان، به‌ویژه نوئل، می‌روید. Exidia recisa کوچک‌تر، قهوه‌ای کهربایی تا قهوه‌ای، معمولاً صاف‌تر است و بیشتر روی بید می‌روید. Auricularia auricula-judae قهوه‌ای، گوش‌شکل و لاستیکی است، نه دکمهٔ سیاه فرفره‌ای. Bulgaria inquinans روی بلوط فنجان‌های سیاه صاف و لاستیکی می‌سازد، اما پودر هاگ سیاه دارد نه سفید، و زگیل‌های ریز سطحی ندارد. Tremella mesenterica زرد تا نارنجی و مغزمانند است.",
+      "notes": "پهنای ذخیره‌شده 1–2 cm اندازهٔ اندام‌های بارده منفرد معمول است؛ توده‌های درهم‌آمیخته معمولاً با پهنای 3–10 cm در متن توصیف شده‌اند و به‌عنوان اندازهٔ بزرگ‌تر ذخیره نشده‌اند. سودمندترین نشانه‌های صحرایی زگیل‌های ریز روی دیسک سیاه براق، طرح فرفره‌ای و اتصال در نقطه‌ای باریک است. برخی عکس‌های پوشش‌های مغزمانند درهم‌آمیخته با این نام به Exidia nigricans تعلق دارند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Lahopuulla elävä saprotrofinen hyytelösieni, etenkin tammella, myös pähkinäpensaalla ja pyökillä. Tuoreet itiöemät ovat kiinteitä, kiiltäviä, mustia tai hyvin tummanruskeita hyytelömäisiä nappeja, tyypillisesti 1–2 cm leveitä, pienen hyrrän tai typistetyn kartion muotoisia ja kiinnittyneitä kaarnaan kapeasta kohdasta. Litteä tai hieman painunut yläpinta on täynnä pienenpieniä, harvakseltaan sijaitsevia nystyjä. Vierekkäiset napit voivat kasvaa yhteen tyypillisesti 3–10 cm leveäksi kumpumaiseksi massaksi, jossa erilliset kiekkoset vielä erottuvat. Kuivalla säällä ne kutistuvat ohuiksi, koviksi, ryppyisiksi oliivinruskeiksi tai mustiksi kuoriksi ja turpoavat jälleen kostuessaan. Jalkaa ei ole.",
+      "cap": "1–2 cm leveitä, joskus yhteenkasvavia tyypillisesti 3–10 cm leveiksi massoiksi. Kukin itiöemä on hyrrä- tai nappimainen kiekko, kiinnittynyt kapeasta kohdasta, litteällä tai hieman koveralla, nystyisellä, kiiltävän mustalla yläpinnalla. Alapinta on himmeämpi, hienon huopainen tai hieman karvainen ja mustanruskea. Vierekkäiset kiekkoset voivat kasvaa yhteen reunoistaan, mutta pysyvät tavallisesti tunnistettavina.",
+      "hymenium": "Itiöitä tuottava pinta on sileä, kiiltävä yläkiekko, jossa on pienenpieniä, harvakseltaan sijaitsevia kartiomaisia nystyjä (papilleja). Se ei ole helttainen, pillinen eikä orainen.",
+      "stipe": "Jalkaa ei ole. Kukin itiöemä on kiinnittynyt suoraan kaarnaan kapeasta kohdasta.",
+      "flesh": "Kiinteää, kuminomaisen hyytelömäistä, kosteana läpikuultavan tummanoliivinmustaa, kuivana kutistuen kovaksi oliivinruskeaksi tai mustaksi kuoreksi. Haju ja maku eivät ole tunnusomaisia.",
+      "sporePrint": "Valkoinen. Itiöt makkaramaisia (alantoidisia), sileitä, 12–14 × 4,5–5 µm.",
+      "habitat": "Ympäri vuoden, useimmiten myöhäissyksystä alkukevääseen, kuolleella ja lahoavalla lehtipuulla, etenkin tammella, myös pähkinäpensaalla ja pyökillä, ja vain harvoin männyllä. Se on pudonneiden tai vielä kiinni olevien oksien puuta lahottava saprotrofi.",
+      "uses": "Syötäväksi kelpaamaton. Syötävyys on kyseenalainen, ja sieni on liian vähäpätöinen ruokasieneksi. Sillä ei ole kulinaarista arvoa.",
+      "confusion": "Exidia nigricans muodostaa litteitä, levittäytyviä, aivomaisia mustia kasvustoja ilman selvästi erillisiä hyrrämäisiä kiekkoja ja kasvaa useammin pyökillä, saarnella ja pähkinäpensaalla kuin tammella. Exidia pithya on samankaltainen, mutta kasvaa kuolleella havupuulla, etenkin kuusella. Exidia recisa on pienempi, meripihkanruskea tai ruskea, tavallisesti sileämpi, ja kasvaa lähinnä pajulla. Auricularia auricula-judae on ruskea, korvamainen ja kuminomainen, ei musta hyrrämäinen nappi. Bulgaria inquinans muodostaa sileitä mustia kuminomaisia kuppeja tammella, mutta sen itiöpöly on mustaa, ei valkoista, eikä siinä ole pienenpieniä pintanystyjä. Tremella mesenterica on keltainen tai oranssi ja aivomainen.",
+      "notes": "Tallennettu leveys 1–2 cm on tyypillisten yksittäisten itiöemien koko; yhteenkasvaneet massat, tyypillisesti 3–10 cm leveät, kuvataan tekstissä eikä niitä tallenneta leveämpänä mittana. Hyödyllisimmät maastotuntomerkit ovat pienenpienet nystyt kiiltävällä mustalla kiekolla, hyrrämäinen ääriviiva ja kiinnittyminen kapeasta kohdasta. Jotkin tämän nimen alla olevat valokuvat yhteenkasvavista aivomaisista kasvustoista kuuluvat lajille Exidia nigricans.",
+      "names": [
+        "nystyhytykkä"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607",
+        "https://www.wikidata.org/wiki/Q39119"
+      ],
+      "label": "tammihytykkä"
+    },
+    "fr": {
+      "description": "Un champignon gélatineux saprotrophe du bois mort de feuillus, surtout le chêne, aussi le noisetier et le hêtre. Les sporophores frais sont de fermes boutons gélatineux, lustrés, noirs à très brun foncé, typiquement de 1–2 cm de large, en forme de petite toupie ou de cône tronqué, fixés à l'écorce par un point étroit. La face supérieure, plate ou légèrement déprimée, est parsemée de minuscules verrues dispersées. Les boutons voisins peuvent fusionner en une masse bosselée typiquement de 3–10 cm de large, où les disques individuels restent encore distincts. Par temps sec, ils se rétractent en croûtes minces, dures, ridées, brun olive à noires, et se regonflent à l'humidité. Il n'y a pas de stipe.",
+      "cap": "1–2 cm de large, parfois coalescents en masses typiquement de 3–10 cm de large. Chaque sporophore est un disque en forme de toupie ou de bouton, fixé par un point étroit, à face supérieure plate ou légèrement concave, verruqueuse et d'un noir lustré. La face inférieure est plus mate, finement feutrée ou légèrement poilue, et brun-noir. Les disques voisins peuvent se souder par les bords, mais restent généralement reconnaissables.",
+      "hymenium": "La surface fertile est le disque supérieur lisse et lustré, parsemé de minuscules verrues coniques dispersées (papilles). Elle n'est ni lamellée, ni porée, ni épineuse.",
+      "stipe": "Il n'y a pas de stipe. Chaque sporophore est fixé directement à l'écorce par un point étroit.",
+      "flesh": "Ferme, caoutchouteuse-gélatineuse, d'un noir olivâtre sombre translucide à l'état humide, se rétractant à l'état sec en une croûte dure brun olive ou noire. L'odeur et la saveur ne sont pas caractéristiques.",
+      "sporePrint": "Blanche. Spores allantoïdes, lisses, 12–14 × 4,5–5 µm.",
+      "habitat": "Toute l'année, surtout de la fin de l'automne au début du printemps, sur le bois mort et en décomposition de feuillus, surtout le chêne, aussi le noisetier et le hêtre, et seulement rarement sur le pin. C'est un saprotrophe lignicole des branches tombées ou encore attachées.",
+      "uses": "Non comestible. D'une comestibilité douteuse et trop insignifiant pour être cueilli comme aliment. Il n'a aucune valeur culinaire.",
+      "confusion": "Exidia nigricans forme des revêtements noirs plats, étalés, d'aspect cérébriforme, sans disques distincts en forme de toupie, et pousse plus souvent sur le hêtre, le frêne et le noisetier que sur le chêne. Exidia pithya est semblable, mais pousse sur le bois mort de conifères, surtout l'épicéa. Exidia recisa est plus petite, brun ambré à brune, généralement plus lisse, et pousse surtout sur le saule. Auricularia auricula-judae est brune, en forme d'oreille et caoutchouteuse, non un bouton noir en toupie. Bulgaria inquinans forme sur le chêne des coupes noires lisses et caoutchouteuses, mais a une sporée noire, non blanche, et est dépourvue des minuscules verrues de surface. Tremella mesenterica est jaune à orangée et d'aspect cérébriforme.",
+      "notes": "La largeur enregistrée de 1–2 cm est la taille des sporophores typiquement isolés ; les masses coalescentes typiquement de 3–10 cm de large sont décrites dans le texte et ne sont pas enregistrées comme une mesure plus grande. Les meilleurs caractères de terrain sont les minuscules verrues du disque noir lustré, le contour en toupie et la fixation par un point étroit. Certaines photographies de nappes cérébriformes coalescentes sous ce nom appartiennent à Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Exidie glanduleuse"
+    },
+    "he": {
+      "description": "פטריית ג׳לי ספרוטרופית על עץ מת של עצים רחבי-עלים, בעיקר אלון, וגם אגוז ולוז ואשור. גופי הפרי הטריים הם כפתורי ג׳לי מוצקים, מבריקים, שחורים עד חומים כהים מאוד, בדרך כלל ברוחב 1–2 cm, בצורת סביבון קטן או חרוט קטום, מחוברים לקליפה בנקודה צרה. המשטח העליון, שטוח או שקוע מעט, מנוקד ביבלות זעירות מפוזרות. כפתורים סמוכים עשויים להתמזג למסה גבשושית ברוחב 3–10 cm בדרך כלל, שבה הדיסקים הבודדים עדיין ניתנים להבחנה. במזג אוויר יבש הם מתכווצים לקרומים דקים, קשים ומקומטים, חום-זית עד שחור, ותופחים שוב כשהם נרטבים. אין רגל.",
+      "cap": "רוחב 1–2 cm, לעיתים מתמזגים למסות ברוחב 3–10 cm בדרך כלל. כל גוף פרי הוא דיסק בצורת סביבון או כפתור, מחובר בנקודה צרה, עם משטח עליון שטוח או קעור מעט, יבלתי, שחור ומבריק. הצד התחתון מט יותר, לבַד דק או שעיר מעט, וחום-שחרחר. דיסקים סמוכים עשויים להתאחד בשוליים, אך בדרך כלל נשארים בני זיהוי.",
+      "hymenium": "משטח הנבגים הוא הדיסק העליון החלק והמבריק, מנוקד ביבלות חרוטיות זעירות ומפוזרות (פפילות). הוא אינו בעל דפים, נקבים או קוצים.",
+      "stipe": "אין רגל. כל גוף פרי מחובר ישירות לקליפה בנקודה צרה.",
+      "flesh": "מוצק, גומי-ג׳לטיני, לח שקוף-למחצה שחור-זית כהה, וביובש מתכווץ לקרום קשה חום-זית או שחור. הריח והטעם אינם אופייניים.",
+      "sporePrint": "לבן. נבגים דמויי נקניק (אלנטואידיים), חלקים, 12–14 × 4,5–5 µm.",
+      "habitat": "כל השנה, לרוב מסוף הסתיו עד ראשית האביב, על עץ מת ונרקב של עצים רחבי-עלים, בעיקר אלון, וגם אגוז ולוז ואשור, ורק לעתים רחוקות על אורן. זהו ספרוטרוף מפרק-עץ של ענפים שנשרו או שעדיין מחוברים.",
+      "uses": "אינה אכילה. האכילות מוטלת בספק, והפטרייה זניחה מכדי ללקטה למאכל. אין לה ערך קולינרי.",
+      "confusion": "Exidia nigricans יוצרת קרומים שחורים שטוחים, מתפשטים, דמויי מוח, בלי דיסקים נפרדים ברורים בצורת סביבון, וגדלה לעיתים קרובות יותר על אשור, מילה ואגוז ולוז מאשר על אלון. Exidia pithya דומה, אך גדלה על עץ מת של מחטניים, בעיקר אשוחית. Exidia recisa קטנה יותר, חום-ענבר עד חומה, בדרך כלל חלקה יותר, וגדלה בעיקר על ערבה. Auricularia auricula-judae חומה, דמוית אוזן וגומיית, ולא כפתור שחור בצורת סביבון. Bulgaria inquinans יוצרת על אלון גביעים שחורים חלקים וגומיים, אך יש לה אבקת נבגים שחורה, לא לבנה, והיא חסרת היבלות הזעירות על פני השטח. Tremella mesenterica צהובה עד כתומה ודמוית מוח.",
+      "notes": "הרוחב השמור 1–2 cm הוא גודלם של גופי פרי בודדים טיפוסיים; המסות המתמזגות ברוחב 3–10 cm בדרך כלל מתוארות בטקסט ואינן נשמרות כמדד רחב יותר. סימני השדה השימושיים ביותר הם היבלות הזעירות על הדיסק השחור המבריק, המתאר בצורת סביבון והחיבור בנקודה צרה. חלק מהתצלומים של קרומים דמויי מוח מתמזגים תחת שם זה שייכים ל-Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "בצקת הבלוטות"
+    },
+    "hi": {
+      "description": "मृत चौड़ी-पत्तीदार काष्ठ पर उगने वाला मृतजीवी जेली कवक, विशेषकर ओक पर, तथा हेज़ल और बीच पर भी। ताज़े फलन-पिंड दृढ़, चमकीले, काले से बहुत गहरे भूरे जेली जैसे बटन होते हैं, आमतौर पर 1–2 cm चौड़े, छोटे लट्टू या कटे शंकु के आकार के, और छाल से एक संकीर्ण बिंदु पर जुड़े होते हैं। चपटी या थोड़ी धँसी ऊपरी सतह बिखरे छोटे मस्सों से युक्त होती है। पास के बटन आमतौर पर 3–10 cm चौड़े पिंडिल समूह में जुड़ सकते हैं, जिनमें अलग-अलग चक्र अभी भी पहचाने जा सकते हैं। सूखे मौसम में वे पतली, कठोर, झुर्रीदार जैतून-भूरी से काली पपड़ियों में सिकुड़ जाते हैं और भीगने पर फिर फूल जाते हैं। डंठल नहीं होता।",
+      "cap": "1–2 cm चौड़े, कभी-कभी आमतौर पर 3–10 cm चौड़े समूहों में जुड़े हुए। प्रत्येक फलन-पिंड लट्टू या बटन के आकार का चक्र है, एक संकीर्ण बिंदु पर जुड़ा, जिसकी ऊपरी सतह चपटी या थोड़ी अवतल, मस्सेदार और चमकदार काली होती है। निचली सतह अधिक मंद, बारीक महसूसी या हल्की रोएँदार और काली-भूरी होती है। पास के चक्र किनारों से जुड़ सकते हैं, पर आमतौर पर पहचाने रहने योग्य रहते हैं।",
+      "hymenium": "बीजाणुधारी सतह चिकना, चमकदार ऊपरी चक्र है, जिस पर बिखरे छोटे शंक्वाकार मस्से (पैपिला) होते हैं। यह न तो गिलदार है, न छिद्रिल, न काँटेदार।",
+      "stipe": "डंठल नहीं होता। प्रत्येक फलन-पिंड सीधे छाल से एक संकीर्ण बिंदु पर जुड़ा होता है।",
+      "flesh": "दृढ़, रबर जैसी जेली, गीली अवस्था में पारभासी गहरे जैतून-काली, सूखने पर कठोर जैतून-भूरी या काली पपड़ी में सिकुड़ती है। गंध और स्वाद विशिष्ट नहीं हैं।",
+      "sporePrint": "सफ़ेद। बीजाणु सॉसेज-आकार (ऐलेंटॉइड), चिकने, 12–14 × 4,5–5 µm।",
+      "habitat": "पूरे वर्ष, अधिकतर देर पतझड़ से जल्दी वसंत तक, मृत और सड़ती चौड़ी-पत्तीदार काष्ठ पर, विशेषकर ओक पर, तथा हेज़ल और बीच पर भी, और केवल कभी-कभार चीड़ पर। यह गिरे या अभी जुड़े हुए डाली की काष्ठ का मृतजीवी अपघटक है।",
+      "uses": "अखाद्य। खाद्य होना संदेहास्पद है, और भोजन के रूप में एकत्र करने लायक इतना महत्व नहीं रखता। इसका कोई पाक मूल्य नहीं है।",
+      "confusion": "Exidia nigricans चपटे, फैले, मस्तिष्क जैसे काले आवरण बनाता है, जिनमें अलग लट्टू-आकार के चक्र स्पष्ट नहीं होते, और ओक की अपेक्षा बीच, राख और हेज़ल पर अधिक उगता है। Exidia pithya समान है, पर मृत शंकुधारी काष्ठ पर, विशेषकर स्प्रूस पर, उगता है। Exidia recisa छोटा, अम्बर-भूरा से भूरा, आमतौर पर अधिक चिकना है, और मुख्यतः विलो पर उगता है। Auricularia auricula-judae भूरा, कान के आकार का और रबर जैसा है, काला लट्टू-आकार का बटन नहीं। Bulgaria inquinans ओक पर चिकने काले रबर जैसे प्याले बनाता है, पर इसका बीजाणु चूर्ण काला है, सफ़ेद नहीं, और उसमें सतह के छोटे मस्से नहीं होते। Tremella mesenterica पीला से नारंगी और मस्तिष्क जैसा है।",
+      "notes": "संग्रहीत चौड़ाई 1–2 cm विशिष्ट एकल फलन-पिंडों का आकार है; आमतौर पर 3–10 cm चौड़े जुड़े समूह पाठ में वर्णित हैं और बड़े माप के रूप में संगृहीत नहीं हैं। सबसे उपयोगी क्षेत्र लक्षण चमकदार काले चक्र पर छोटे मस्से, लट्टू-आकार की रूपरेखा और संकीर्ण बिंदु पर जुड़ाव हैं। इस नाम के अंतर्गत कुछ जुड़े मस्तिष्क जैसे आवरणों के चित्र Exidia nigricans के हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Saprotrofna želeasta gljiva mrtvog drva listača, osobito hrasta, također lijeske i bukve. Svježa plodišta su čvrsti, sjajni, crni do vrlo tamnosmeđi želeasti gumbovi, tipično široki 1–2 cm, oblika malog zvrka ili prikraćenog stošca, prirasli kori u uskoj točki. Ravna ili blago udubljena gornja površina posuta je sitnim, rijetko raspršenim bradavicama. Susjedni gumbovi mogu srasti u kvrčastu masu tipično široku 3–10 cm, u kojoj se zasebni diskovi još raspoznaju. Za suha vremena skupljaju se u tanke, tvrde, naborane maslinastosmeđe do crne korice i nakon vlaženja ponovno nabubre. Stručka nemaju.",
+      "cap": "Široka 1–2 cm, ponekad srastaju u mase tipično široke 3–10 cm. Svako plodište je stožasto ili gumbasto disk priraslo u uskoj točki, s ravnom ili blago udubljenom, bradavičastom, sjajnom crnom gornjom površinom. Donja strana je matnija, fino filcasta ili slabo dlakava i crnosmeđa. Susjedni diskovi mogu srasti rubovima, ali obično ostaju prepoznatljivi.",
+      "hymenium": "Plođna površina je gladak, sjajan gornji disk, posut sitnim, rijetko raspršenim stožastim bradavicama (papilama). Nije listićava, cjevasta ni bodljikava.",
+      "stipe": "Stručka nema. Svako plodište priraslo je izravno kori u uskoj točki.",
+      "flesh": "Čvrsto, gumeno-želeasto, u vlažnom stanju prozirno tamnomaslinastocrno, u suhom se skuplja u tvrdu maslinastosmeđu ili crnu koricu. Miris i okus nisu karakteristični.",
+      "sporePrint": "Bijel. Spore su kobasičaste (alantoidne), glatke, 12–14 × 4,5–5 µm.",
+      "habitat": "Tijekom cijele godine, najčešće od kasne jeseni do ranog proljeća, na mrtvom i raspadajućem drvu listača, osobito hrasta, također lijeske i bukve, a samo rijetko na boru. To je drvna saprotrofna gljiva otpalog ili još priraslog granja.",
+      "uses": "Nejestiva. Upitne je jestivosti i preskroma da bi je vrijedilo skupljati za hranu. Nema kulinarsku vrijednost.",
+      "confusion": "Exidia nigricans stvara ravne, razastrte, mozgovite crne prevlake bez jasno odvojenih stožastih diskova i raste češće na bukvi, jasenu i lijesci nego na hrastu. Exidia pithya slična je, ali raste na mrtvom drvu crnogoričnog drveća, osobito smreke. Exidia recisa manja je, jantarnosmeđa do smeđa, obično glađa i raste uglavnom na vrbi. Auricularia auricula-judae smeđa je, ušasta i gumenasta, a ne crni stožasti gumb. Bulgaria inquinans stvara glatke crne gumene čašice na hrastu, ali ima crni, ne bijeli, otisak spora i nema sitne površinske bradavice. Tremella mesenterica žuta je do narančasta i mozgovita.",
+      "notes": "Pohranjena širina 1–2 cm veličina je tipičnih pojedinačnih plodišta; srasle mase tipično široke 3–10 cm opisane su u tekstu i nisu pohranjene kao šira mjera. Najkorisnija terenska obilježja su sitne bradavice na sjajnom crnom disku, stožasti obris i priraslost u uskoj točki. Neke fotografije srastajućih mozgovitih prevlaka pod ovim imenom pripadaju vrsti Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Szaprotróf kocsonyás gomba elhalt lomblevelű fán, különösen tölgyön, emellett mogyorón és bükkön. A friss termőtestek szilárd, fényes, fekete vagy igen sötétbarna kocsonyás gombócok, tipikusan 1–2 cm szélesek, kis pörgettyű vagy csonka kúp alakúak, a kéreghez egy keskeny ponton rögzülnek. A lapos vagy kissé bemélyedt felső felszínt apró, ritkásan szórt szemölcsök tarkítják. A szomszédos gombócok tipikusan 3–10 cm széles dudoros tömeggé nőhetnek össze, amelyben az egyes korongok még felismerhetők. Száraz időben vékony, kemény, ráncos olívabarna vagy fekete kérgekké zsugorodnak, és nedvesedésre újra megduzzadnak. Tönkje nincs.",
+      "cap": "1–2 cm szélesek, néha tipikusan 3–10 cm széles tömegekké összeforrva. Minden termőtest pörgettyű- vagy gombóc alakú korong, keskeny ponton rögzül, lapos vagy kissé homorú, szemölcsös, fényes fekete felső oldallal. Az alsó oldal fénytelenebb, finoman nemezes vagy kissé szőrös, és feketésbarna. A szomszédos korongok a széleken összeforrhatnak, de általában felismerhetők maradnak.",
+      "hymenium": "A spóratermő felszín a sima, fényes felső korong, apró, ritkásan szórt kúpos szemölcsökkel (papillákkal). Nem lemezes, nem csöves és nem tüskés.",
+      "stipe": "Tönkje nincs. Minden termőtest közvetlenül, egy keskeny ponton rögzül a kéreghez.",
+      "flesh": "Szilárd, gumiszerűen kocsonyás, nedvesen áttetszően sötét olívafekete, szárazon kemény olívabarna vagy fekete kéreggé zsugorodik. Illata és íze nem jellemző.",
+      "sporePrint": "Fehér. Spórák kolbász alakúak (alantoidok), simák, 12–14 × 4,5–5 µm.",
+      "habitat": "Egész évben, leggyakrabban késő ősztől kora tavaszig, elhalt és korhadó lomblevelű fán, különösen tölgyön, emellett mogyorón és bükkön, és csak ritkán fenyőn. Lehullott vagy még rögzült ágak fáját bontó szaprotróf.",
+      "uses": "Étkezésre alkalmatlan. Ehetősége kétséges, és túl jelentéktelen ahhoz, hogy élelemként gyűjtsék. Kulináris értéke nincs.",
+      "confusion": "Az Exidia nigricans lapos, kiterülő, agyvelőszerű fekete bevonatokat képez, különálló pörgettyű alakú korongok nélkül, és gyakrabban nő bükkön, kőrisen és mogyorón, mint tölgyön. Az Exidia pithya hasonló, de elhalt tűlevelű fán nő, különösen lucfenyőn. Az Exidia recisa kisebb, borostyánbarna vagy barna, általában simább, és főként fűzön nő. Az Auricularia auricula-judae barna, fül alakú és gumiszerű, nem fekete pörgettyű alakú gombóc. A Bulgaria inquinans tölgyön sima fekete gumiszerű csészéket képez, de fekete, nem fehér spórapora van, és hiányoznak róla az apró felületi szemölcsök. A Tremella mesenterica sárga vagy narancsszínű és agyvelőszerű.",
+      "notes": "A tárolt 1–2 cm-es szélesség a tipikus különálló termőtestek mérete; a tipikusan 3–10 cm széles összeforrt tömegek a szövegben vannak leírva, és nincsenek nagyobb méretként tárolva. A leghasznosabb terepi bélyegek az apró szemölcsök a fényes fekete korongon, a pörgettyű alakú körvonal és a keskeny ponton való rögzülés. Ezen a néven egyes, összeolvadó agyvelőszerű bevonatokról készült fényképek az Exidia nigricanshoz tartoznak.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Fekete mirigygomba"
+    },
+    "id": {
+      "description": "Jamur jeli saprotrof pada kayu mati pohon berdaun lebar, terutama oak, juga hazel dan beech. Tubuh buah segar adalah kancing jeli yang padat, mengilap, hitam hingga cokelat sangat tua, biasanya selebar 1–2 cm, berbentuk gasing kecil atau kerucut terpancung, melekat pada kulit kayu di satu titik sempit. Permukaan atas yang datar atau sedikit cekung bertabur kutil-kutil kecil yang tersebar. Kancing yang berdekatan dapat menyatu menjadi massa berbenjol biasanya selebar 3–10 cm, di mana cakram-cakram terpisah masih dapat dibedakan. Pada cuaca kering mereka mengerut menjadi kerak tipis, keras, dan berkerut, cokelat zaitun hingga hitam, dan mengembang lagi saat basah. Tidak ada batang.",
+      "cap": "Lebar 1–2 cm, kadang menyatu menjadi massa biasanya selebar 3–10 cm. Setiap tubuh buah adalah cakram berbentuk gasing atau kancing, melekat di satu titik sempit, dengan permukaan atas datar atau sedikit cekung, berbintil, dan hitam mengilap. Sisi bawah lebih suram, berbulu halus seperti felt atau sedikit berambut, dan cokelat kehitaman. Cakram yang berdekatan dapat menyatu di tepi, tetapi biasanya tetap dapat dikenali.",
+      "hymenium": "Permukaan penghasil spora adalah cakram atas yang halus dan mengilap, bertabur kutil kerucut kecil yang tersebar (papila). Permukaan ini tidak berlamela, berpori, atau berduri.",
+      "stipe": "Tidak ada batang. Setiap tubuh buah melekat langsung pada kulit kayu di satu titik sempit.",
+      "flesh": "Padat, kenyal-jeli, basah tembus pandang hitam zaitun gelap, mengering menjadi kerak keras cokelat zaitun atau hitam. Bau dan rasa tidak khas.",
+      "sporePrint": "Putih. Spora berbentuk sosis (alantoid), halus, 12–14 × 4,5–5 µm.",
+      "habitat": "Sepanjang tahun, paling sering dari akhir musim gugur hingga awal musim semi, pada kayu mati dan membusuk pohon berdaun lebar, terutama oak, juga hazel dan beech, dan hanya jarang pada pinus. Ini adalah saprotrof perombak kayu pada cabang yang jatuh atau masih menempel.",
+      "uses": "Tidak dapat dimakan. Keamanannya meragukan dan terlalu tidak berarti untuk dikumpulkan sebagai makanan. Tidak memiliki nilai kuliner.",
+      "confusion": "Exidia nigricans membentuk kerak hitam datar, melebar, menyerupai otak, tanpa cakram terpisah yang jelas berbentuk gasing, dan lebih sering tumbuh pada beech, ash, dan hazel daripada pada oak. Exidia pithya serupa, tetapi tumbuh pada kayu mati konifer, terutama spruce. Exidia recisa lebih kecil, cokelat ambar hingga cokelat, biasanya lebih halus, dan tumbuh terutama pada willow. Auricularia auricula-judae cokelat, berbentuk telinga dan kenyal, bukan kancing hitam berbentuk gasing. Bulgaria inquinans membentuk mangkuk hitam halus dan kenyal pada oak, tetapi memiliki serbuk spora hitam, bukan putih, dan tidak memiliki kutil permukaan yang kecil. Tremella mesenterica kuning hingga oranye dan menyerupai otak.",
+      "notes": "Lebar tersimpan 1–2 cm adalah ukuran tubuh buah tunggal yang khas; massa yang menyatu biasanya selebar 3–10 cm dijelaskan dalam teks dan tidak disimpan sebagai ukuran yang lebih besar. Ciri lapangan yang paling berguna adalah kutil-kutil kecil pada cakram hitam mengilap, garis bentuk gasing, dan pelekatan di satu titik sempit. Beberapa foto kerak menyerupai otak yang menyatu di bawah nama ini termasuk Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo gelatinoso saprotrofo del legno morto di latifoglie, soprattutto quercia, anche nocciolo e faggio. I corpi fruttiferi freschi sono bottoni gelatinosi sodi, lucidi, neri o bruno molto scuro, tipicamente di 1–2 cm di larghezza, a forma di trottola o di cono tronco, attaccati alla corteccia in un punto stretto. La faccia superiore, piatta o leggermente depressa, è disseminata di minuscoli verrucoli sparsi. I bottoni vicini possono fondersi in una massa bitorzoluta tipicamente di 3–10 cm di larghezza, in cui i dischi singoli restano ancora distinguibili. Con tempo asciutto si contraggono in croste sottili, dure e rugose, bruno oliva o nere, e si rigonfiano di nuovo con l'umidità. Non c'è gambo.",
+      "cap": "1–2 cm di larghezza, talvolta coalescenti in masse tipicamente di 3–10 cm di larghezza. Ogni corpo fruttifero è un disco a forma di trottola o di bottone, attaccato in un punto stretto, con la faccia superiore piatta o leggermente concava, verrucosa e di un nero lucido. La faccia inferiore è più opaca, finemente feltrata o leggermente pelosa, e bruno-nerastra. I dischi vicini possono unirsi ai margini, ma restano di solito riconoscibili.",
+      "hymenium": "La superficie fertile è il disco superiore liscio e lucido, disseminato di minuscoli verrucoli conici sparsi (papille). Non è lamellato, poroso né spinoso.",
+      "stipe": "Non c'è gambo. Ogni corpo fruttifero è attaccato direttamente alla corteccia in un punto stretto.",
+      "flesh": "Soda, gommoso-gelatinosa, di un nero olivastro scuro e traslucido da umida, contraendosi da secca in una crosta dura bruno oliva o nera. Odore e sapore non sono distintivi.",
+      "sporePrint": "Bianca. Spore allantoidi, lisce, 12–14 × 4,5–5 µm.",
+      "habitat": "Tutto l'anno, più spesso dalla fine dell'autunno all'inizio della primavera, su legno morto e in decomposizione di latifoglie, soprattutto quercia, anche nocciolo e faggio, e solo raramente su pino. È un saprotrofo lignicolo di rami caduti o ancora attaccati.",
+      "uses": "Non commestibile. Di commestibilità dubbia e troppo insignificante per essere raccolto come cibo. Non ha valore culinario.",
+      "confusion": "Exidia nigricans forma rivestimenti neri piatti, espansi, di aspetto cerebriforme, senza dischi distinti a forma di trottola, e cresce più spesso su faggio, frassino e nocciolo che su quercia. Exidia pithya è simile, ma cresce su legno morto di conifere, soprattutto abete rosso. Exidia recisa è più piccola, bruno ambrata o bruna, di solito più liscia, e cresce soprattutto su salice. Auricularia auricula-judae è bruna, a forma di orecchio e gommosa, non un bottone nero a trottola. Bulgaria inquinans forma su quercia coppe nere lisce e gommose, ma ha una sporata nera, non bianca, ed è priva dei minuscoli verrucoli superficiali. Tremella mesenterica è gialla o aranciata e di aspetto cerebriforme.",
+      "notes": "La larghezza registrata di 1–2 cm è la dimensione dei corpi fruttiferi tipicamente isolati; le masse coalescenti tipicamente di 3–10 cm di larghezza sono descritte nel testo e non sono registrate come una misura più ampia. I caratteri di campo più utili sono i minuscoli verrucoli del disco nero lucido, il profilo a trottola e l'attacco in un punto stretto. Alcune fotografie di rivestimenti cerebriformi coalescenti sotto questo nome appartengono a Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "主にナラ、ほかにハシバミやブナなど、広葉樹の枯れ木に生じる腐生性のゼラチン質菌。新鮮な子実体は、堅く光沢のある黒色からごく濃い褐色のゼラチン質のボタンで、通常幅 1–2 cm、小さな独楽または切頭円錐形をなし、樹皮の狭い一点で付着する。平坦またはわずかに凹んだ上面には、ごく小さないぼがまばらに散在する。隣り合うボタンは、通常幅 3–10 cm の塊状に癒合することがあり、その中でも個々の盤はなお見分けられる。乾燥すると薄く硬いしわのあるオリーブ褐色から黒色のかさぶたに縮み、湿ると再び膨らむ。柄はない。",
+      "cap": "幅 1–2 cm、ときに通常幅 3–10 cm の塊に癒合する。各子実体は独楽形またはボタン形の盤で、狭い一点で付着し、平坦またはわずかに凹んだいぼ状の光沢ある黒色の上面をもつ。下面はより光沢が少なく、細かいフェルト状またはわずかに毛があり、黒褐色である。隣り合う盤は縁で癒合することがあるが、通常は識別できるままである。",
+      "hymenium": "胞子を生じる面は滑らかで光沢のある上面の盤で、ごく小さな円錐形のいぼ（乳頭）がまばらに散在する。ひだも管孔も刺もない。",
+      "stipe": "柄はない。各子実体は樹皮の狭い一点に直接付着する。",
+      "flesh": "堅く、ゴム質のゼラチン状。湿時は半透明の暗いオリーブ黒色で、乾くと硬いオリーブ褐色または黒色のかさぶたに縮む。においと味は特徴的でない。",
+      "sporePrint": "白色。胞子はソーセージ形（アラントイド）、平滑、12–14 × 4,5–5 µm。",
+      "habitat": "一年中、とくに晩秋から早春にかけて、広葉樹の枯れ木や腐朽木、とくにナラ、ほかにハシバミやブナに生じ、マツ上はまれである。落下した枝またはまだ付着している枝を分解する木材腐朽性の腐生菌である。",
+      "uses": "食用に適さない。食用としての価値は疑わしく、食用に採るにはあまりに貧弱である。料理的価値はない。",
+      "confusion": "Exidia nigricans は、明瞭に分かれた独楽形の盤をもたない、平たく広がる脳状の黒色の被膜を形成し、ナラよりもブナ、トネリコ、ハシバミに生じることが多い。Exidia pithya は似ているが、針葉樹、とくにトウヒの枯れ木に生じる。Exidia recisa はより小さく、琥珀褐色から褐色で、通常より平滑、主にヤナギに生じる。Auricularia auricula-judae は褐色で耳形のゴム質であり、黒い独楽形のボタンではない。Bulgaria inquinans はナラ上に滑らかな黒いゴム質の杯を作るが、胞子紋は白ではなく黒で、表面の微小ないぼを欠く。Tremella mesenterica は黄色から橙色で脳状である。",
+      "notes": "記録された幅 1–2 cm は典型的な単体の子実体の大きさであり、通常幅 3–10 cm の癒合塊は本文で述べられ、より大きな寸法としては記録されていない。最も有用な野外の特徴は、光沢ある黒い盤上の微小ないぼ、独楽形の輪郭、および狭い一点での付着である。この名の下に掲載された、癒合する脳状の被膜の写真の一部は Exidia nigricans に属する。",
+      "names": [
+        "クロキクラゲ"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "ヒメキクラゲ"
+    },
+    "ko": {
+      "description": "주로 참나무, 그 밖에 개암나무와 너도밤나무 등 활엽수의 죽은 나무에서 자라는 부생성 젤리버섯이다. 신선한 자실체는 단단하고 광택이 나는 검은색에서 매우 진한 갈색의 젤리질 단추로, 보통 너비 1–2 cm이며, 작은 팽이나 잘린 원뿔 모양이고 나무껍질의 좁은 한 점에 붙는다. 편평하거나 약간 움푹한 윗면에는 아주 작은 사마귀가 드문드문 흩어져 있다. 이웃한 단추는 보통 너비 3–10 cm의 울퉁불퉁한 덩어리로 합쳐질 수 있으며, 그 안에서도 낱낱의 원반이 여전히 구별된다. 건조하면 얇고 단단하며 주름진 올리브갈색에서 검은색의 딱지로 오그라들고, 젖으면 다시 부풀어 오른다. 자루는 없다.",
+      "cap": "너비 1–2 cm, 때로는 보통 너비 3–10 cm의 덩어리로 합쳐진다. 각 자실체는 팽이 또는 단추 모양의 원반으로, 좁은 한 점에 붙으며, 편평하거나 약간 오목하고 사마귀 돋은 광택 있는 검은색 윗면을 지닌다. 아랫면은 더 흐리고, 잔잔한 펠트질이거나 약간 털이 있으며 흑갈색이다. 이웃한 원반은 가장자리에서 붙을 수 있으나 보통은 알아볼 수 있게 남는다.",
+      "hymenium": "포자를 만드는 면은 매끄럽고 광택 있는 윗면 원반으로, 아주 작은 원뿔형 사마귀(유두)가 드문드문 있다. 주름살도 구멍도 가시도 없다.",
+      "stipe": "자루는 없다. 각 자실체는 나무껍질의 좁은 한 점에 직접 붙는다.",
+      "flesh": "단단하고 고무질의 젤리 같으며, 젖어 있을 때는 반투명한 짙은 올리브흑색이고, 마르면 단단한 올리브갈색 또는 검은색 딱지로 오그라든다. 냄새와 맛은 특징적이지 않다.",
+      "sporePrint": "흰색. 포자는 소시지형(알란토이드), 매끈하며, 12–14 × 4,5–5 µm.",
+      "habitat": "연중, 특히 늦가을부터 이른 봄까지, 활엽수의 죽은 나무와 썩는 나무, 특히 참나무, 그 밖에 개암나무와 너도밤나무에서 자라며, 소나무에서는 드물다. 떨어진 가지나 아직 붙어 있는 가지를 분해하는 목재부후성 부생균이다.",
+      "uses": "식용에 적합하지 않다. 식용 여부는 의심스럽고, 음식으로 채취하기에는 너무 보잘것없다. 요리적 가치가 없다.",
+      "confusion": "Exidia nigricans는 뚜렷이 나뉜 팽이형 원반이 없는, 납작하게 퍼진 뇌 모양의 검은 껍질을 이루며, 참나무보다 너도밤나무, 물푸레나무, 개암나무에서 더 자주 자란다. Exidia pithya는 비슷하지만 침엽수, 특히 가문비나무의 죽은 나무에서 자란다. Exidia recisa는 더 작고, 호박갈색에서 갈색이며, 보통 더 매끈하고 주로 버드나무에서 자란다. Auricularia auricula-judae는 갈색의 귀 모양 고무질이며, 검은 팽이형 단추가 아니다. Bulgaria inquinans는 참나무에 매끈한 검은 고무질 잔을 만들지만, 포자무늬는 흰색이 아니라 검은색이고 표면의 아주 작은 사마귀가 없다. Tremella mesenterica는 노란빛에서 주황빛이며 뇌 모양이다.",
+      "notes": "저장된 너비 1–2 cm는 전형적인 낱개 자실체의 크기이며, 보통 너비 3–10 cm의 합쳐진 덩어리는 본문에 서술되어 있고 더 큰 수치로 저장되지 않는다. 가장 유용한 야외 특징은 광택 있는 검은 원반의 아주 작은 사마귀, 팽이형 윤곽, 그리고 좁은 한 점에서의 부착이다. 이 이름 아래의 합쳐지는 뇌 모양 껍질 사진 일부는 Exidia nigricans에 속한다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa"
+      ],
+      "label": "좀목이"
+    },
+    "lt": {
+      "description": "Saprotrofinis drebutinis grybas ant negyvos lapuočių medienos, ypač ąžuolo, taip pat lazdyno ir buko. Švieži vaisiakūniai yra tvirti, blizgūs, juodi iki labai tamsiai rudi drebučių mygtukai, tipiniu atveju 1–2 cm pločio, mažo vilkelio arba nupjauto kūgio pavidalo, prisitvirtinę prie žievės siauru tašku. Plokščias arba šiek tiek įdubęs viršutinis paviršius nusėtas smulkiais, retai išsibarsčiusiais karpeliais. Kaimyniniai mygtukai gali suaugti į gumbuotą masę, tipiniu atveju 3–10 cm pločio, kurioje atskiri diskai vis dar atskiriami. Sausu oru jie susitraukia į plonas, kietas, raukšlėtas alyvuogiškai rudas iki juodas pluteles ir vėl išbrinksta sudrėkę. Koto nėra.",
+      "cap": "1–2 cm pločio, kartais suaugantys į mases, tipiniu atveju 3–10 cm pločio. Kiekvienas vaisiakūnis yra vilkelio arba mygtuko pavidalo diskas, prisitvirtinęs siauru tašku, su plokščiu arba šiek tiek įgaubu, karpotu, blizgančiai juodu viršutiniu paviršiumi. Apatinė pusė matesnė, smulkiai veltininė arba šiek tiek plaukuota ir juodai ruda. Kaimyniniai diskai gali suaugti pakraščiais, bet paprastai lieka atpažįstami.",
+      "hymenium": "Sporas brandinantis paviršius yra lygus, blizgus viršutinis diskas, nusėtas smulkiais, retai išsibarsčiusiais kūgiškais karpeliais (papilėmis). Jis nėra lakštuotas, akytas ar dygliuotas.",
+      "stipe": "Koto nėra. Kiekvienas vaisiakūnis prisitvirtinęs tiesiai prie žievės siauru tašku.",
+      "flesh": "Tvirta, gumiškai drebutinė, drėgna peršviečiamai tamsiai alyvuogiškai juoda, sausa susitraukianti į kietą alyvuogiškai rudą arba juodą plutelę. Kvapas ir skonis nėra būdingi.",
+      "sporePrint": "Balta. Sporos dešrelės pavidalo (alantoidinės), lygios, 12–14 × 4,5–5 µm.",
+      "habitat": "Ištisus metus, dažniausiai nuo vėlyvo rudens iki ankstyvo pavasario, ant negyvos ir pūvančios lapuočių medienos, ypač ąžuolo, taip pat lazdyno ir buko, ir tik retai ant pušies. Tai medieną skaidantis saprotrofas ant nukritusių arba dar prisitvirtinusių šakų.",
+      "uses": "Nevalgomas. Valgomumas abejotinas, o grybas pernelyg nereikšmingas, kad būtų renkamas maistui. Jis neturi kulinarinės vertės.",
+      "confusion": "Exidia nigricans sudaro plokščias, išplitusias, smegenis primenančias juodas apnašas be aiškiai atskirtų vilkelio pavidalo diskų ir dažniau auga ant buko, uosio ir lazdyno nei ant ąžuolo. Exidia pithya yra panaši, bet auga ant negyvos spygliuočių medienos, ypač eglės. Exidia recisa yra mažesnė, gintaro ruda iki ruda, paprastai lygesnė ir auga daugiausia ant gluosnio. Auricularia auricula-judae yra ruda, ausies pavidalo ir guminė, ne juodas vilkelio pavidalo mygtukas. Bulgaria inquinans ant ąžuolo sudaro lygius juodus guminius puodelius, bet turi juodą, ne baltą, sporų miltelius ir neturi smulkių paviršiaus karpelių. Tremella mesenterica yra geltona iki oranžinė ir smegenis primenanti.",
+      "notes": "Išsaugotas plotis 1–2 cm yra tipinių pavienių vaisiakūnių dydis; suaugusios masės, tipiniu atveju 3–10 cm pločio, aprašytos tekste ir nėra išsaugotos kaip didesnis matmuo. Naudingiausi lauko požymiai yra smulkūs karpeliai ant blizgaus juodo disko, vilkelio pavidalo kontūras ir prisitvirtinimas siauru tašku. Kai kurios šiuo vardu vadinamos suaugančių, smegenis primenančių apnašų nuotraukos priklauso rūšiai Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Liaukingasis drebutis"
+    },
+    "lv": {
+      "description": "Saprotrofa želejveida sēne uz atmirušas lapkoku koksnes, īpaši ozola, arī lazdas un dižskābarža. Svaigi augļķermeņi ir stingri, spīdīgi, melni līdz ļoti tumši brūni želejveida pogas, tipiski 1–2 cm plati, maza virpuļa vai nošķelta konusa formā, piestiprināti pie mizas šaurā punktā. Plakanā vai nedaudz iedobušās virspuse ir nokaisīta ar sīkiem, izklaidus izvietotiem kārpiņiem. Kaimiņu pogas var saaugt vienā kunkulainā masā, tipiski 3–10 cm platā, kurā atsevišķie diski vēl ir atpazīstami. Sausā laikā tie saraujas plānās, cietās, krokainās olīvbrūnās līdz melnās garozās un no jauna uzbriest mitrumā. Kāta nav.",
+      "cap": "1–2 cm plati, dažkārt saaugoši masās, tipiski 3–10 cm platās. Katrs augļķermenis ir virpuļa vai pogas formas disks, piestiprināts šaurā punktā, ar plakanu vai nedaudz ieliektu, kārpainu, spīdīgi melnu virspusi. Apakšpuse ir matētāka, sīki filcveida vai viegli mataina un melnbrūna. Kaimiņu diski var saaugt malās, bet parasti paliek atpazīstami.",
+      "hymenium": "Spores nesošā virsma ir gludais, spīdīgais augšējais disks, nokaisīts ar sīkiem, izklaidus izvietotiem koniskiem kārpiņiem (papillām). Tā nav lapiņota, poraina vai dzeloņaina.",
+      "stipe": "Kāta nav. Katrs augļķermenis ir piestiprināts tieši pie mizas šaurā punktā.",
+      "flesh": "Stinga, gumijaini želejveida, mitra caurspīdīgi tumši olīvmelna, sausa saraujoties cietā olīvbrūnā vai melnā garozā. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Balta. Sporas desiņveida (alantoidālas), gludas, 12–14 × 4,5–5 µm.",
+      "habitat": "Visu gadu, visbiežāk no vēla rudens līdz agram pavasarim, uz atmirušas un trūdošas lapkoku koksnes, īpaši ozola, arī lazdas un dižskābarža, un tikai reti uz priedes. Tā ir koksni noārdoša saprotrofa sēne uz nokritušiem vai vēl piestiprinātiem zariem.",
+      "uses": "Neēdama. Ēdamība ir apšaubāma, un sēne ir pārāk nenozīmīga, lai to vaktu pārtikai. Tai nav kulināras vērtības.",
+      "confusion": "Exidia nigricans veido plakanus, izplatušus, smadzenēm līdzīgus melnus pārklājumus bez skaidri atdalītiem virpuļa formas diskiem un biežāk aug uz dižskābarža, oša un lazdas nekā uz ozola. Exidia pithya ir līdzīga, bet aug uz atmirušas skujkoku koksnes, īpaši egles. Exidia recisa ir mazāka, dzintarbrūna līdz brūna, parasti gludāka un aug galvenokārt uz kārkla. Auricularia auricula-judae ir brūna, ausveida un gumijaina, nevis melna virpuļa formas poga. Bulgaria inquinans uz ozola veido gludas melnas gumijainas kausiņas, bet tai ir melns, nevis balts, sporu puteklis un nav sīko virsmas kārpiņu. Tremella mesenterica ir dzeltena līdz oranža un smadzenēm līdzīga.",
+      "notes": "Saglabātais platums 1–2 cm ir tipisku atsevišķu augļķermeņu izmērs; saaugušās masas, tipiski 3–10 cm platas, ir aprakstītas tekstā un nav saglabātas kā lielāks mērs. Noderīgākās lauka pazīmes ir sīkie kārpiņi uz spīdīgā melnā diska, virpuļa formas kontūra un piestiprinājums šaurā punktā. Dažas šajā nosaukumā esošās saaugošu, smadzenēm līdzīgu pārklājumu fotogrāfijas pieder sugai Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Dziedzerainā eksīdija"
+    },
+    "nl": {
+      "description": "Een saprotrofe geleizwam van dood loofhout, vooral eik, ook hazelaar en beuk. Verse vruchtlichamen zijn stevige, glanzende, zwarte tot zeer donkerbruine geleiachtige knopjes, typisch 1–2 cm breed, in de vorm van een klein tolletje of een afgeknotte kegel, op een smal punt aan de schors vastgehecht. Het platte of iets verzonken bovenvlak is bezaaid met minuscule, verspreide wratjes. Naburige knopjes kunnen tot een klonterige massa typisch 3–10 cm breed vergroeien, waarin de afzonderlijke schijfjes nog herkenbaar blijven. Bij droog weer krimpen ze tot dunne, harde, gerimpelde olijfbruine tot zwarte korsten en zwellen ze bij bevochtiging weer op. Een steel ontbreekt.",
+      "cap": "1–2 cm breed, soms vergroeiend tot massa’s typisch 3–10 cm breed. Elk vruchtlichaam is een tol- of knopvormig schijfje, vastgehecht op een smal punt, met een plat of iets concaaf, wrattig, glanzend zwart bovenvlak. De onderzijde is matter, fijn viltig of iets behaard en zwartbruin. Naburige schijfjes kunnen aan de randen vergroeien, maar blijven gewoonlijk herkenbaar.",
+      "hymenium": "Het sporenvoerende oppervlak is het gladde, glanzende bovenschijfje, bezaaid met minuscule, verspreide kegelvormige wratjes (papillen). Het is niet plaatjesvormig, porieus of stekelig.",
+      "stipe": "Er is geen steel. Elk vruchtlichaam is rechtstreeks op een smal punt aan de schors vastgehecht.",
+      "flesh": "Stevig, rubberachtig-geleiachtig, vochtig doorschijnend donker olijfzwart, droog krimpend tot een harde olijfbruine of zwarte korst. Geur en smaak zijn niet opvallend.",
+      "sporePrint": "Wit. Sporen worstvormig (alantoid), glad, 12–14 × 4,5–5 µm.",
+      "habitat": "Het hele jaar, het vaakst van de late herfst tot het vroege voorjaar, op dood en verterend loofhout, vooral eik, ook hazelaar en beuk, en slechts zelden op den. Het is een houtafbrekende saprotroof van gevallen of nog vastzittende takken.",
+      "uses": "Oneetbaar. Van twijfelachtige eetbaarheid en te onbeduidend om als voedsel te verzamelen. Het heeft geen culinaire waarde.",
+      "confusion": "Exidia nigricans vormt platte, uitspreidende, hersenachtige zwarte korsten zonder duidelijk gescheiden tolvormige schijfjes, en groeit vaker op beuk, es en hazelaar dan op eik. Exidia pithya is vergelijkbaar, maar groeit op dood naaldhout, vooral spar. Exidia recisa is kleiner, amberbruin tot bruin, gewoonlijk gladder, en groeit vooral op wilg. Auricularia auricula-judae is bruin, oorvormig en rubberachtig, geen zwart tolvormig knopje. Bulgaria inquinans vormt gladde zwarte rubberachtige bekertjes op eik, maar heeft een zwart, niet wit, sporenpoeder en mist de minuscule oppervlaktewratjes. Tremella mesenterica is geel tot oranje en hersenachtig.",
+      "notes": "De opgeslagen breedte 1–2 cm is de maat van typische afzonderlijke vruchtlichamen; vergroeide massa’s typisch 3–10 cm breed worden in de tekst beschreven en niet als een grotere maat opgeslagen. De nuttigste veldkenmerken zijn de minuscule wratjes op het glanzend zwarte schijfje, de tolvormige omtrek en de aanhechting op een smal punt. Sommige foto’s van vergroeiende hersenachtige korsten onder deze naam behoren tot Exidia nigricans.",
+      "names": [
+        "zwarte trilzwam"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607",
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa"
+      ],
+      "label": "Eikentrilzwam"
+    },
+    "no": {
+      "description": "En saprotrof gelésopp på dødt lauvtrevirke, særlig eik, også hassel og bøk. Ferske fruktlegemer er faste, blanke, svarte til svært mørkebrune geleaktige knapper, typisk 1–2 cm brede, formet som en liten snurre eller en avkuttet kjegle og festet til barken i et smalt punkt. Den flate eller litt nedsenkede oversiden er besatt med bitte små, spredt stilte vorter. Naboknapper kan vokse sammen til en klumpete masse typisk 3–10 cm bred, der de enkelte skivene fortsatt kan kjennes igjen. I tørt vær skrumper de inn til tynne, harde, rynkete olivenbrune til svarte skorper og sveler opp igjen når de blir fuktige. Det er ingen stilk.",
+      "cap": "1–2 cm brede, av og til sammenvokst til masser typisk 3–10 cm brede. Hvert fruktlegeme er en snurre- eller knappformet skive, festet i et smalt punkt, med en flat eller litt konkav, vortebesatt, blank svart overside. Undersiden er mattare, fint filtet eller lett håret og svartbrun. Naboskiver kan vokse sammen i kanten, men forblir vanligvis gjenkjennelige.",
+      "hymenium": "Den sporesbærende flaten er den glatte, blanke øvre skiven, besatt med bitte små, spredt stilte kjegleformede vorter (papiller). Den er verken skivete, rørformet eller piggete.",
+      "stipe": "Det er ingen stilk. Hvert fruktlegeme er festet direkte til barken i et smalt punkt.",
+      "flesh": "Fast, gummiaktig-geleaktig, i våt tilstand gjennomskinnelig mørkeoliven-svart, i tørr tilstand skrumpet til en hard olivenbrun eller svart skorpe. Lukt og smak er ikke karakteristiske.",
+      "sporePrint": "Hvitt. Sporer pølseformede (alantoide), glatte, 12–14 × 4,5–5 µm.",
+      "habitat": "Hele året, oftest fra sein høst til tidlig vår, på dødt og råtnende lauvtrevirke, særlig eik, også hassel og bøk, og bare sjelden på furu. Den er en vednedbrytende saprotrof på falne eller fortsatt sittende greiner.",
+      "uses": "Uspiselig. Av tvilsom spiselighet og for ubetydelig til å være verd å samle som mat. Den har ingen kulinarisk verdi.",
+      "confusion": "Exidia nigricans danner flate, utbredte, hjerneaktige svarte belegg uten klart atskilte snurreformede skiver, og vokser oftere på bøk, ask og hassel enn på eik. Exidia pithya er liknende, men vokser på dødt bartrævirke, særlig gran. Exidia recisa er mindre, ravbrun til brun, vanligvis glattere, og vokser hovedsakelig på vier. Auricularia auricula-judae er brun, øreformet og gummiaktig, ikke en svart snurreformet knapp. Bulgaria inquinans danner glatte svarte gummiaktige beger på eik, men har et svart, ikke hvitt, sporestøv og mangler de bitte små overflatevortene. Tremella mesenterica er gul til oransje og hjerneaktig.",
+      "notes": "Den lagrede bredden 1–2 cm er størrelsen på typiske enkeltfruktlegemer; sammenvokste masser typisk 3–10 cm brede er beskrevet i teksten og er ikke lagret som et bredere mål. De nyttigste feltkjennetegnene er de bitte små vortene på den blanke svarte skiven, den snurreformede omrisset og festet i et smalt punkt. Noen fotografier av sammenvoksende hjerneaktige belegg under dette navnet tilhører Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "eikebevre"
+    },
+    "pl": {
+      "description": "Saprotroficzny grzyb galaretowaty martwego drewna liściastego, zwłaszcza dębu, także leszczyny i buka. Świeże owocniki są jędrnymi, lśniącymi, czarnymi do bardzo ciemnobrązowych galaretowatymi guzikami, typowo o szerokości 1–2 cm, w kształcie małego bąka lub ściętego stożka, przyrośniętymi do kory w wąskim punkcie. Płaska lub lekko wklęsła górna powierzchnia jest usiana drobnymi, rzadko rozrzuconymi brodawkami. Sąsiednie guziki mogą zrastać się w grudkowatą masę typowo o szerokości 3–10 cm, w której osobne tarczki pozostają rozpoznawalne. W suchej pogodzie kurczą się do cienkich, twardych, pomarszczonych oliwkowobrązowych do czarnych skórkek i pęcznieją ponownie po zwilżeniu. Trzonu nie mają.",
+      "cap": "Szerokość 1–2 cm, czasem zrastające się w masy typowo o szerokości 3–10 cm. Każdy owocnik to stożkowata lub guzikowata tarczka przyrośnięta w wąskim punkcie, z płaską lub lekko wklęsłą, brodawkowatą, lśniącą czarną górną powierzchnią. Spód jest bardziej matowy, delikatnie filcowaty lub lekko owłosiony i czarnobrązowy. Sąsiednie tarczki mogą zrastać się brzegami, ale zwykle pozostają rozpoznawalne.",
+      "hymenium": "Powierzchnia zarodnikonośna to gładka, lśniąca górna tarczka, usiana drobnymi, rzadko rozrzuconymi stożkowatymi brodawkami (papillami). Nie jest blaszkowata, rurkowata ani kolczasta.",
+      "stipe": "Trzonu brak. Każdy owocnik jest przyrośnięty bezpośrednio do kory w wąskim punkcie.",
+      "flesh": "Jędrna, gumowato-galaretowata, w stanie wilgotnym przeświecająco ciemnooliwkowoczarna, w suchym kurczy się do twardej oliwkowobrązowej lub czarnej skórki. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Biały. Zarodniki są kiełbaskowate (alantoidalne), gładkie, 12–14 × 4,5–5 µm.",
+      "habitat": "Przez cały rok, najczęściej od późnej jesieni do wczesnej wiosny, na martwym i rozkładającym się drewnie liściastym, zwłaszcza dębu, także leszczyny i buka, a tylko rzadko na sośnie. Jest to nadrzewny saprotrof opadłych lub jeszcze przyrośniętych gałęzi.",
+      "uses": "Niejadalny. Ma wątpliwą jadalność i jest zbyt nieistotny, by warto było go zbierać na pokarm. Nie ma wartości kulinarnej.",
+      "confusion": "Exidia nigricans tworzy płaskie, rozpostarte, mózgowate czarne płaty bez wyraźnie oddzielonych stożkowatych tarczek i rośnie częściej na buku, jesionie i leszczynie niż na dębie. Exidia pithya jest podobna, ale rośnie na martwym drewnie iglastym, zwłaszcza świerka. Exidia recisa jest mniejsza, bursztynowobrązowa do brązowej, zwykle gładsza i rośnie głównie na wierzbie. Auricularia auricula-judae jest brązowa, uszkowata i gumowata, a nie czarnym stożkowatym guzikiem. Bulgaria inquinans tworzy gładkie czarne gumowate czarki na dębie, ale ma czarny, nie biały, wysyp zarodników i nie ma drobnych brodawek na powierzchni. Tremella mesenterica jest żółta do pomarańczowej i mózgowata.",
+      "notes": "Zapisana szerokość 1–2 cm to rozmiar typowych pojedynczych owocników; zrośnięte masy typowo o szerokości 3–10 cm są opisane w tekście i nie są zapisane jako szerszy wymiar. Najużyteczniejsze cechy terenowe to drobne brodawki na lśniącej czarnej tarczce, stożkowaty zarys i przyrośnięcie w wąskim punkcie. Niektóre fotografie zrastających się mózgowatych płatów pod tą nazwą należą do gatunku Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Kisielnica trzoneczkowa"
+    },
+    "pt": {
+      "description": "Um fungo gelatinoso saprótrofo de madeira morta de folhosas, especialmente carvalho, também aveleira e faia. Os corpos frutíferos frescos são botões gelatinosos firmes, lustrosos, pretos a castanho muito escuro, tipicamente de 1–2 cm de largura, em forma de pião ou de cone truncado, presos à casca por um ponto estreito. A face superior, plana ou ligeiramente deprimida, está salpicada de minúsculas verrugas dispersas. Botões vizinhos podem fundir-se numa massa irregular tipicamente de 3–10 cm de largura, em que os discos individuais ainda se distinguem. Com tempo seco, encolhem em crostas finas, duras e enrugadas, castanho-oliváceas a pretas, e incham de novo com a humidade. Não há estipe.",
+      "cap": "1–2 cm de largura, por vezes coalescentes em massas tipicamente de 3–10 cm de largura. Cada corpo frutífero é um disco em forma de pião ou de botão, preso por um ponto estreito, com a face superior plana ou ligeiramente côncava, verrugosa e de um preto lustroso. A face inferior é mais baça, finamente feltrada ou ligeiramente pilosa, e castanho-enegrecida. Discos vizinhos podem unir-se pelas margens, mas costumam permanecer reconhecíveis.",
+      "hymenium": "A superfície fértil é o disco superior liso e lustroso, salpicado de minúsculas verrugas cónicas dispersas (papilas). Não é lamelado, poroso nem espinhoso.",
+      "stipe": "Não há estipe. Cada corpo frutífero está preso diretamente à casca por um ponto estreito.",
+      "flesh": "Firme, elástico-gelatinosa, de um preto oliváceo escuro e translúcido quando húmida, encolhendo a seco numa crosta dura castanho-olivácea ou preta. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "Branca. Esporos alantoides, lisos, 12–14 × 4,5–5 µm.",
+      "habitat": "Durante todo o ano, mais frequentemente do final do outono ao início da primavera, sobre madeira morta e em decomposição de folhosas, especialmente carvalho, também aveleira e faia, e só raramente sobre pinheiro. É um saprótrofo lenhícola de ramos caídos ou ainda presos.",
+      "uses": "Não comestível. De comestibilidade duvidosa e demasiado insignificante para ser colhido como alimento. Não tem valor culinário.",
+      "confusion": "Exidia nigricans forma crostas pretas planas, alargadas, de aspeto cerebral, sem discos distintos em forma de pião, e cresce mais vezes em faia, freixo e aveleira do que em carvalho. Exidia pithya é semelhante, mas cresce em madeira morta de coníferas, especialmente abeto. Exidia recisa é mais pequena, castanho-âmbar a castanha, geralmente mais lisa, e cresce sobretudo em salgueiro. Auricularia auricula-judae é castanha, em forma de orelha e elástica, não um botão preto em pião. Bulgaria inquinans forma no carvalho taças pretas lisas e elásticas, mas tem uma esporada preta, não branca, e não apresenta as minúsculas verrugas de superfície. Tremella mesenterica é amarela a alaranjada e de aspeto cerebral.",
+      "notes": "A largura armazenada de 1–2 cm é o tamanho dos corpos frutíferos típicos isolados; as massas coalescentes tipicamente de 3–10 cm de largura são descritas no texto e não são armazenadas como uma medida maior. Os caracteres de campo mais úteis são as minúsculas verrugas do disco preto lustroso, o contorno em pião e a fixação por um ponto estreito. Algumas fotografias de crostas cerebrais coalescentes sob este nome pertencem a Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă gelatinosă saprotrofă a lemnului mort de foioase, mai ales stejar, de asemenea alun și fag. Corpurile de fructificație proaspete sunt nasturi gelatinoși fermi, lucioși, negri până la brun foarte închis, tipic de 1–2 cm lățime, în formă de titirez sau de con trunchiat, prinși de scoarță într-un punct îngust. Fața superioară, plată sau ușor adâncită, este presărată cu veruci minuscule, risipite. Nasturii vecini se pot topi într-o masă noduroasă tipic de 3–10 cm lățime, în care discurile individuale rămân încă deosebite. Pe vreme uscată se contractă în cruste subțiri, tari, zbârcite, brun-măslinii până la negre, și se umflă din nou la umezeală. Nu există picior.",
+      "cap": "1–2 cm lățime, uneori coalescente în mase tipic de 3–10 cm lățime. Fiecare corp de fructificație este un disc în formă de titirez sau de nasture, prins într-un punct îngust, cu fața superioară plată sau ușor concavă, verucoasă și de un negru lucios. Fața inferioară este mai mată, fin pâsloasă sau ușor păroasă, și brun-negricioasă. Discurile vecine se pot uni la margini, dar rămân de obicei recunoscute.",
+      "hymenium": "Suprafața fertilă este discul superior neted și lucios, presărat cu veruci conice minuscule, risipite (papile). Nu este lamelat, poros și nici spinos.",
+      "stipe": "Nu există picior. Fiecare corp de fructificație este prins direct de scoarță într-un punct îngust.",
+      "flesh": "Fermă, cauciucat-gelatinoasă, de un negru măsliniu închis, translucidă în stare umedă, contractându-se la uscare într-o crustă tare brun-măslinie sau neagră. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Albă. Spori alantoizi, netezi, 12–14 × 4,5–5 µm.",
+      "habitat": "Pe tot parcursul anului, cel mai des de la sfârșitul toamnei până la începutul primăverii, pe lemn mort și în descompunere de foioase, mai ales stejar, de asemenea alun și fag, și numai rar pe pin. Este un saprotrof lignicol al ramurilor căzute sau încă prinse.",
+      "uses": "Necomestibilă. De comestibilitate îndoielnică și prea neînsemnată pentru a fi culeasă ca hrană. Nu are valoare culinară.",
+      "confusion": "Exidia nigricans formează cruste negre plate, întinse, cu aspect cerebral, fără discuri distincte în formă de titirez, și crește mai des pe fag, frasin și alun decât pe stejar. Exidia pithya este asemănătoare, dar crește pe lemn mort de conifere, mai ales molid. Exidia recisa este mai mică, brun-chihlimbarie până la brună, de obicei mai netedă, și crește mai ales pe salcie. Auricularia auricula-judae este brună, în formă de ureche și cauciucată, nu un nasture negru în formă de titirez. Bulgaria inquinans formează pe stejar cupe negre netede și cauciucate, dar are o sporadă neagră, nu albă, și este lipsită de verucile minuscule de suprafață. Tremella mesenterica este galbenă până la portocalie și cu aspect cerebral.",
+      "notes": "Lățimea stocată de 1–2 cm este mărimea corpurilor de fructificație tipic izolate; masele coalescente tipic de 3–10 cm lățime sunt descrise în text și nu sunt stocate ca o măsură mai mare. Cele mai utile caractere de teren sunt verucile minuscule ale discului negru lucios, conturul în formă de titirez și prinderea într-un punct îngust. Unele fotografii de cruste cerebrale coalescente sub acest nume aparțin lui Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Сапротрофный студенистый гриб на мёртвой древесине лиственных пород, особенно дуба, а также лещины и бука. Свежие плодовые тела — плотные, блестящие, чёрные до очень тёмно-коричневых студенистые пуговки, обычно 1–2 см в поперечнике, в виде маленького волчка или усечённого конуса, прикреплённые к коре в узкой точке. Плоская или слегка вдавленная верхняя поверхность усеяна крошечными, редко разбросанными бородавочками. Соседние пуговки могут сливаться в бугристую массу обычно 3–10 см в поперечнике, в которой отдельные диски всё ещё различимы. В сухую погоду они ссыхаются в тонкие, твёрдые, морщинистые оливково-коричневые до чёрных корочки и снова набухают при увлажнении. Ножка отсутствует.",
+      "cap": "1–2 см в поперечнике, иногда сливаясь в массы обычно 3–10 см в поперечнике. Каждое плодовое тело — диск в форме волчка или пуговки, прикреплённый в узкой точке, с плоской или слегка вогнутой, бородавчатой, блестяще-чёрной верхней стороной. Нижняя сторона более матовая, тонко-войлочная или слегка волосистая и чёрно-коричневая. Соседние диски могут срастаться по краям, но обычно остаются узнаваемыми.",
+      "hymenium": "Спороносная поверхность — гладкий блестящий верхний диск, усеянный крошечными, редко разбросанными коническими бородавочками (папиллами). Она не пластинчатая, не пористая и не шиповатая.",
+      "stipe": "Ножка отсутствует. Каждое плодовое тело прикреплено непосредственно к коре в узкой точке.",
+      "flesh": "Плотная, резинисто-студенистая, во влажном состоянии просвечивающая тёмно-оливково-чёрная, в сухом ссыхающаяся в твёрдую оливково-коричневую или чёрную корочку. Запах и вкус нехарактерны.",
+      "sporePrint": "Белый. Споры колбасовидные (алантоидные), гладкие, 12–14 × 4,5–5 µm.",
+      "habitat": "Круглый год, чаще всего с поздней осени до ранней весны, на мёртвой и разлагающейся древесине лиственных пород, особенно дуба, а также лещины и бука, и лишь редко на сосне. Это дереворазрушающий сапротроф опавших или ещё прикреплённых ветвей.",
+      "uses": "Несъедобен. Съедобность сомнительна, а гриб слишком незначителен, чтобы собирать его в пищу. Кулинарной ценности не имеет.",
+      "confusion": "Exidia nigricans образует плоские, распростёртые, мозговидные чёрные корочки без ясно обособленных дисков в форме волчка и чаще растёт на буке, ясене и лещине, чем на дубе. Exidia pithya сходна, но растёт на мёртвой древесине хвойных, особенно ели. Exidia recisa мельче, янтарно-коричневая до коричневой, обычно более гладкая и растёт главным образом на иве. Auricularia auricula-judae коричневая, уховидная и резинистая, а не чёрная пуговка в форме волчка. Bulgaria inquinans образует на дубе гладкие чёрные резинистые чашечки, но имеет чёрный, а не белый споровый порошок и лишена крошечных поверхностных бородавочек. Tremella mesenterica жёлтая до оранжевой и мозговидная.",
+      "notes": "Сохранённая ширина 1–2 см — размер типичных одиночных плодовых тел; сросшиеся массы обычно 3–10 см в поперечнике описаны в тексте и не сохранены как более крупный размер. Наиболее полезные полевые признаки — крошечные бородавочки на блестящем чёрном диске, контур в форме волчка и прикрепление в узкой точке. Некоторые фотографии сливающихся мозговидных корочек под этим названием относятся к Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Эксидия железистая"
+    },
+    "sk": {
+      "description": "Saprotrofná rosolovitá huba odumretého dreva listnáčov, predovšetkým duba, tiež liesky a buka. Čerstvé plodnice sú tuhé, lesklé, čierne až veľmi tmavohnedé rosolovité gombíky, typicky 1–2 cm široké, tvaru malého vĺčka alebo uťatého kužeľa, prirastené ku kôre v úzkom bode. Plochý alebo slabo prehĺbený horný povrch je posiaty drobnými, riedko roztrúsenými bradavičkami. Susedné gombíky môžu zrastať do hrčovitej masy typicky 3–10 cm širokej, v ktorej sú jednotlivé terčíky ešte rozpoznateľné. Za sucha sa scvrknú na tenké, tvrdé, zvráskavené olivovohnedé až čierne kôrky a po navlhčení znova nabobnajú. Hlúbik nemajú.",
+      "cap": "1–2 cm široké, niekedy zrastajúce do más typicky 3–10 cm širokých. Každá plodnica je kužeľovitý alebo gombíkovitý terčík prirastený v úzkom bode, s plochým alebo slabo vydutým, bradavičnatým, lesklým čiernym horným povrchom. Spodná strana je matnejšia, jemne plstnatá alebo slabo chlpatá a čiernohnedá. Susedné terčíky môžu zrastať okrajmi, ale zvyčajne ostávajú rozpoznateľné.",
+      "hymenium": "Výtrusorodý povrch je hladký, lesklý horný terčík, posiaty drobnými, riedko roztrúsenými kužeľovitými bradavičkami (papilami). Nie je lupenitý, rúrkovitý ani ostnitý.",
+      "stipe": "Hlúbik chýba. Každá plodnica je prirastená priamo ku kôre v úzkom bode.",
+      "flesh": "Tuhá, gumovito-rosolovitá, za vlhka priesvitne tmavoolivovočierna, za sucha sa scvrkáva na tvrdú olivovohnedú alebo čiernu kôrku. Vôňa a chuť nie sú výrazné.",
+      "sporePrint": "Biely. Výtrusy sú salámovité (alantoidné), hladké, 12–14 × 4,5–5 µm.",
+      "habitat": "Po celý rok, najčastejšie od neskorej jesene do skorej jari, na odumretom a rozkladajúcom sa dreve listnáčov, predovšetkým duba, tiež liesky a buka, a len zriedka na borovici. Je to drevokazný saprotrof opadaných alebo ešte prirastených konárov.",
+      "uses": "Nejedlá. Je pochybnej požívateľnosti a príliš nepodstatná na to, aby sa oplatilo zbierať ju na jedlo. Nemá kulinársku hodnotu.",
+      "confusion": "Exidia nigricans tvorí ploché, rozprestierajúce sa, mozgovité čierne povlaky bez zreteľne oddelených kužeľovitých terčíkov a rastie častejšie na buku, jaseňi a lieske než na dube. Exidia pithya je podobná, ale rastie na odumretom dreve ihličnanov, predovšetkým smreka. Exidia recisa je menšia, jantárovohnedá až hnedá, zvyčajne hladšia a rastie najmä na vŕbe. Auricularia auricula-judae je hnedá, uchovitá a gumovitá, nie čierny kužeľovitý gombík. Bulgaria inquinans tvorí hladké čierne gumovité čiašky na dube, ale má čierny, nie biely výtrusný prach a chýbajú jej drobné povrchové bradavičky. Tremella mesenterica je žltá až oranžová a mozgovitá.",
+      "notes": "Uložená šírka 1–2 cm je veľkosť typických jednotlivých plodníc; zrastené masy typicky 3–10 cm široké sú opísané v texte a nie sú uložené ako širší uložený rozmer. Najužitočnejšie terénne znaky sú drobné bradavičky na lesklom čiernom terčíku, kužeľovitý obrys a prirastenie v úzkom bode. Niektoré fotografie zrastajúcich mozgovitých povlakov pod týmto menom patria druhu Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Exidia-glandulosa/tmavorosolovec-mozgovity/cernorosol-bukovy/ID74",
+        "https://botany.cz/cs/exidia-glandulosa/",
+        "https://www.houbareni.cz/houba/cernorosol_bukovy"
+      ],
+      "label": "tmavorôsolovec mozgovitý"
+    },
+    "sl": {
+      "description": "Saprofitna želejasta goba odmrlega lesa listavcev, zlasti hrasta, tudi leske in bukve. Sveža plodišča so čvrsti, sijoči, črni do zelo temnorjavi želejasti gumbi, tipično široki 1–2 cm, oblike majhnega vrtavke ali prisekanega stožca, priraščeni h skorji v ozkem mestu. Ravna ali rahlo vdrta zgornja površina je posejana z drobnimi, redko raztresenimi bradavicami. Sosednji gumbi se lahko zrastejo v grčasto maso, tipično široko 3–10 cm, v kateri so ločeni diski še prepoznavni. V suhem vremenu se skrčijo v tanke, trde, nagubane olivnorjave do črne skorjice in ob smočenju spet nabreknejo. Beta nimajo.",
+      "cap": "Široki 1–2 cm, včasih se združujejo v mase, tipično široke 3–10 cm. Vsako plodišče je stožčast ali gumbast disk, priraščen v ozkem mestu, z ravno ali rahlo vbočeno, bradavičasto, sijočo črno zgornjo površino. Spodnja stran je bolj mat, fino klobučevinasta ali rahlo dlakava in črnorjava. Sosednji diski se lahko zrastejo na robovih, vendar običajno ostanejo prepoznavni.",
+      "hymenium": "Trosna površina je gladek, sijoč zgornji disk, posejan z drobnimi, redko raztresenimi stožčastimi bradavicami (papilami). Ni lističasta, cevasta ali bodičasta.",
+      "stipe": "Beta ni. Vsako plodišče je priraščeno neposredno h skorji v ozkem mestu.",
+      "flesh": "Čvrsta, gumijasto-želejasta, v vlažnem stanju prosojno temnoolivnočrna, v suhem se skrči v trdo olivnorjavo ali črno skorjico. Vonj in okus nista značilna.",
+      "sporePrint": "Bel. Trosi so klobasasti (alantoidni), gladki, 12–14 × 4,5–5 µm.",
+      "habitat": "Vse leto, najpogosteje od pozne jeseni do zgodnje pomladi, na odmrlem in razpadajočem lesu listavcev, zlasti hrasta, tudi leske in bukve, in le redko na boru. Je lesna saprofitna goba odpadlih ali še priraščenih vej.",
+      "uses": "Neužitna. Je dvomljive užitnosti in preveč neznatna, da bi se splačalo nabirati jo za hrano. Nima kulinarične vrednosti.",
+      "confusion": "Exidia nigricans tvori ploske, razprostrte, možganaste črne prevleke brez dobro ločenih stožčastih diskov in raste pogosteje na bukvi, jesenu in leski kot na hrastu. Exidia pithya je podobna, vendar raste na odmrlem lesu iglavcev, zlasti smreke. Exidia recisa je manjša, jantarnorjava do rjava, običajno bolj gladka in raste predvsem na vrbi. Auricularia auricula-judae je rjava, ušesasta in gumijasta, ne črn stožčast gumb. Bulgaria inquinans tvori gladke črne gumijaste čašice na hrastu, vendar ima črn, ne bel trosni prah in nima drobnih površinskih bradavic. Tremella mesenterica je rumena do oranžna in možganasta.",
+      "notes": "Shranjena širina 1–2 cm je velikost tipičnih posameznih plodišč; zrasle mase, tipično široke 3–10 cm, so opisane v besedilu in niso shranjene kot širša mera. Najuporabnejši terenski znaki so drobne bradavice na sijočem črnem disku, stožčast obris in prirastitev v ozkem mestu. Nekatere fotografije zraščajočih možganastih prevlek pod tem imenom spadajo k vrsti Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "žlezasta zamazanka"
+    },
+    "sr": {
+      "description": "Сапротрофна желеаста гљива мртвог дрвета лишћара, нарочито храста, такође леске и букве. Свежа плодоносна тела су чврсти, сјајни, црни до веома тамносмеђи желеасти дугмићи, типично широки 1–2 cm, облика малог чигре или засеченог купа, прирасли кори у уској тачки. Равна или благо удубљена горња површина посејана је ситним, ретко разбацаним брадавицама. Суседни дугмићи могу да срастају у квргаву масу типично широку 3–10 cm, у којој се засебни дискови још распознају. По сувом времену скупљају се у танке, тврде, наборане маслинастосмеђе до црне корице и после влажења поново набубре. Дршке немају.",
+      "cap": "Широка 1–2 cm, понекад срастају у масе типично широке 3–10 cm. Свако плодоносно тело је купасто или дугметасто диск прирасло у уској тачки, са равном или благо удубљеном, брадавичастом, сјајном црном горњом површином. Доња страна је матнија, фино филцаста или слабо длакава и црносмеђа. Суседни дискови могу да срастају рубовима, али обично остају препознатљиви.",
+      "hymenium": "Споротворна површина је гладак, сјајан горњи диск, посејан ситним, ретко разбацаним купастим брадавицама (папилама). Није листићава, цеваста ни бодљикава.",
+      "stipe": "Дршке нема. Свако плодоносно тело прирасло је непосредно кори у уској тачки.",
+      "flesh": "Чврсто, гумено-желеасто, у влажном стању провидно тамномаслинастоцрно, у сувом се скупља у тврду маслинастосмеђу или црну корицу. Мирис и укус нису карактеристични.",
+      "sporePrint": "Бео. Споре су кобасичасте (алантоидне), глатке, 12–14 × 4,5–5 µm.",
+      "habitat": "Током целе године, најчешће од касне јесени до раног пролећа, на мртвом и распадајућем дрвету лишћара, нарочито храста, такође леске и букве, а само ретко на бору. То је дрвна сапротрофна гљива опалог или још прираслог грања.",
+      "uses": "Нејестива. Сумњиве је јестивости и превише незнатна да би вредело сакупљати је за храну. Нема кулинарску вредност.",
+      "confusion": "Exidia nigricans ствара равне, раширене, мождане црне превлаке без јасно одвојених купастих дискова и расте чешће на букви, јасену и лесци него на храсту. Exidia pithya је слична, али расте на мртвом дрвету четинара, нарочито смрче. Exidia recisa је мања, ћилибарносмеђа до смеђа, обично глађа и расте углавном на врби. Auricularia auricula-judae је смеђа, ушаста и гуменаста, а не црни купасти дугмић. Bulgaria inquinans ствара глатке црне гумене чашице на храсту, али има црни, не бели, отисак спора и нема ситне површинске брадавице. Tremella mesenterica је жута до наранџаста и мождана.",
+      "notes": "Сачувана ширина 1–2 cm величина је типичних појединачних плодоносних тела; сросле масе типично широке 3–10 cm описане су у тексту и нису сачуване као шира мера. Најкориснија теренска обележја су ситне брадавице на сјајном црном диску, купасти обрис и прираслост у уској тачки. Неке фотографије срастајућих можданих превлака под овим именом припадају врсти Exidia nigricans.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En saprotrof gelésvamp på död lövved, särskilt ek, även hassel och bok. Färska fruktkroppar är fasta, blanka, svarta till mycket mörkbruna geléartade knappar, typiskt 1–2 cm breda, formade som en liten snurra eller en avhuggen kon och fästa vid barken i en smal punkt. Den platta eller något nedsänkta ovansidan är beströdd med små, glest spridda vårtor. Närliggande knappar kan växa samman till en knölig massa typiskt 3–10 cm bred, där de enskilda skivorna fortfarande kan kännas igen. I torrt väder skrumpnar de till tunna, hårda, skrynkliga olivbruna till svarta skorpor och sväller åter vid fukt. Det finns ingen fot.",
+      "cap": "1–2 cm breda, ibland sammanväxande till massor typiskt 3–10 cm breda. Varje fruktkropp är en snurr- eller knappformad skiva, fäst i en smal punkt, med en platt eller något konkav, vårtig, blank svart ovansida. Undersidan är mattare, fint filthårig eller lätt hårig och svartbrun. Närliggande skivor kan växa samman i kanterna men förblir vanligen igenkännliga.",
+      "hymenium": "Den sporbärande ytan är den släta, blanka övre skivan, beströdd med små, glest spridda konformade vårtor (papiller). Den är varken skivig, porig eller taggig.",
+      "stipe": "Det finns ingen fot. Varje fruktkropp är fäst direkt vid barken i en smal punkt.",
+      "flesh": "Fast, gummiaktigt geléartad, i fuktigt tillstånd genomskinligt mörkt olivsvart, i torrt skrumpnad till en hård olivbrun eller svart skorpa. Lukt och smak är inte karakteristiska.",
+      "sporePrint": "Vitt. Sporer korvformade (alantoida), släta, 12–14 × 4,5–5 µm.",
+      "habitat": "Året om, oftast från sen höst till tidig vår, på död och förmultnande lövved, särskilt ek, även hassel och bok, och endast sällan på tall. Den är en vednedbrytande saprotrof på fallna eller fortfarande sittande grenar.",
+      "uses": "Oätlig. Av tvivelaktig ätlighet och för obetydlig för att vara värd att samla som mat. Den har inget kulinariskt värde.",
+      "confusion": "Exidia nigricans bildar platta, utbredda, hjärnlika svarta beläggningar utan väl avgränsade separata snurrformade skivor och växer oftare på bok, ask och hassel än på ek. Exidia pithya är liknande men växer på död barrved, särskilt gran. Exidia recisa är mindre, bärnstensbrun till brun, vanligen slätare, och växer främst på vide. Auricularia auricula-judae är brun, öronformad och gummiaktig, inte en svart snurrformad knapp. Bulgaria inquinans bildar släta svarta gummiaktiga skålar på ek, men har ett svart, inte vitt, sporpulver och saknar de små ytvårtorna. Tremella mesenterica är gul till orange och hjärnlik.",
+      "notes": "Den lagrade bredden 1–2 cm är storleken på typiska enstaka fruktkroppar; sammanväxta massor typiskt 3–10 cm breda beskrivs i texten och lagras inte som ett bredare mått. De mest användbara fältkännetecknen är de små vårtorna på den blanka svarta skivan, den snurrformade omkretsen och fästet i en smal punkt. Vissa fotografier av sammanväxande hjärnlika beläggningar under detta namn tillhör Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "vårtkrös"
+    },
+    "tr": {
+      "description": "Ölü yapraklı ağaç odununda, özellikle meşede, ayrıca fındık ve kayında yaşayan saprotrof peltemsi bir mantar. Taze meyve gövdeleri sıkı, parlak, siyah ila çok koyu kahverengi peltemsi düğmelerdir, tipik olarak 1–2 cm genişliğinde, küçük bir topaç veya kesik koni biçiminde ve kabuğa dar bir noktadan tutunur. Düz veya hafifçe çukur üst yüzey, minik, seyrek dağılmış siğillerle kaplıdır. Komşu düğmeler tipik olarak 3–10 cm genişliğinde topaklı bir kütlede kaynaşabilir; bu kütlede ayrı diskler hâlâ ayırt edilebilir. Kuru havada ince, sert, buruşuk zeytin kahverenginden siyah kabuklara büzülür ve ıslandığında yeniden şişer. Sap yoktur.",
+      "cap": "1–2 cm genişliğinde, bazen tipik olarak 3–10 cm genişliğinde kütlelerde kaynaşır. Her meyve gövdesi, dar bir noktadan tutunan, düz veya hafifçe içbükey, siğilli, parlak siyah üst yüzeyi olan topaç veya düğme biçimli bir disktir. Alt yüz daha mat, ince keçe gibi veya hafif tüylü ve siyahımsı kahverengidir. Komşu diskler kenarlardan birleşebilir, ancak genellikle tanınır kalır.",
+      "hymenium": "Spor taşıyan yüzey, minik, seyrek dağılmış konik siğillerle (papiller) kaplı pürüzsüz, parlak üst disktir. Lamelli, gözenekli veya dikenli değildir.",
+      "stipe": "Sap yoktur. Her meyve gövdesi kabuğa doğrudan dar bir noktadan tutunur.",
+      "flesh": "Sıkı, lastiksi-peltemsi, ıslakken yarı saydam koyu zeytin-siyah, kuruyunca sert zeytin kahverengi veya siyah bir kabuğa büzülür. Koku ve tat ayırt edici değildir.",
+      "sporePrint": "Beyaz. Sporlar sucuk biçimli (alantoid), pürüzsüz, 12–14 × 4,5–5 µm.",
+      "habitat": "Yıl boyunca, en sık geç sonbahardan erken ilkbahara kadar, ölü ve çürümekte olan yapraklı ağaç odununda, özellikle meşede, ayrıca fındık ve kayında, ve yalnızca nadiren çamda. Düşmüş veya hâlâ tutunan dalların odununu parçalayan bir saprotroftur.",
+      "uses": "Yenmez. Yenilebilirliği kuşkuludur ve yiyecek olarak toplanmaya değmeyecek kadar önemsizdir. Mutfak değeri yoktur.",
+      "confusion": "Exidia nigricans, ayrı topaç biçimli diskleri olmayan düz, yayılmış, beyin benzeri siyah kabuklar oluşturur ve meşeden çok kayın, dişbudak ve fındıkta yetişir. Exidia pithya benzerdir, ancak ölü iğne yapraklı odunda, özellikle ladinde yetişir. Exidia recisa daha küçüktür, kehribar kahverenginden kahverengiye, genellikle daha pürüzsüzdür ve başlıca söğütte yetişir. Auricularia auricula-judae kahverengi, kulak biçimli ve lastiksidir, siyah bir topaç düğmesi değildir. Bulgaria inquinans meşede pürüzsüz siyah lastiksi kaplar oluşturur, ancak siyah, beyaz değil, spor tozu vardır ve minik yüzey siğilleri bulunmaz. Tremella mesenterica sarı ila turuncu ve beyin benzeridir.",
+      "notes": "Kaydedilen 1–2 cm genişlik, tipik tekil meyve gövdelerinin boyutudur; tipik olarak 3–10 cm genişliğindeki kaynaşmış kütleler metinde tanımlanır ve daha büyük bir ölçü olarak kaydedilmez. En yararlı arazi özellikleri, parlak siyah diskteki minik siğiller, topaç biçimli dış hat ve dar bir noktadan tutunmadır. Bu ad altındaki bazı kaynaşan beyin benzeri kabuk fotoğrafları Exidia nigricans'a aittir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Сапротрофний драглистий гриб на мертвій деревині листяних порід, особливо дуба, а також ліщини та бука. Свіжі плодові тіла — щільні, блискучі, чорні до дуже темно-коричневих драглисті ґудзики, зазвичай 1–2 см упоперек, у вигляді маленької дзиґи або зрізаного конуса, прикріплені до кори у вузькій точці. Плоска або злегка втиснута верхня поверхня всипана крихітними, рідко розкиданими бородавочками. Сусідні ґудзики можуть зливатися в горбкувату масу зазвичай 3–10 см упоперек, у якій окремі диски ще розрізняються. У суху погоду вони зсихаються в тонкі, тверді, зморшкуваті оливково-коричневі до чорних шкірочки й знову набухають при зволоженні. Ніжка відсутня.",
+      "cap": "1–2 см упоперек, іноді зливаючись у маси зазвичай 3–10 см упоперек. Кожне плодове тіло — диск у формі дзиґи або ґудзика, прикріплений у вузькій точці, з плоскою або злегка вгнутою, бородавчастою, блискучо-чорною верхньою стороною. Нижня сторона тьмяніша, тонкоповстиста або злегка волосиста й чорно-коричнева. Сусідні диски можуть зростатися по краях, але зазвичай залишаються впізнаваними.",
+      "hymenium": "Спороносна поверхня — гладкий блискучий верхній диск, всипаний крихітними, рідко розкиданими конічними бородавочками (папілами). Вона не пластинчаста, не пориста й не шипувата.",
+      "stipe": "Ніжка відсутня. Кожне плодове тіло прикріплене безпосередньо до кори у вузькій точці.",
+      "flesh": "Щільна, гумово-драглиста, у вологому стані просвічувальна темно-оливково-чорна, у сухому зсихаючись у тверду оливково-коричневу або чорну шкірочку. Запах і смак нехарактерні.",
+      "sporePrint": "Білий. Спори ковбасоподібні (алантоїдні), гладкі, 12–14 × 4,5–5 µm.",
+      "habitat": "Протягом усього року, найчастіше з пізньої осені до ранньої весни, на мертвій і розкладній деревині листяних порід, особливо дуба, а також ліщини та бука, і лише рідко на сосні. Це дереворуйнівний сапротроф опалих або ще прикріплених гілок.",
+      "uses": "Неїстівний. Їстівність сумнівна, а гриб занадто незначний, щоб збирати його в їжу. Кулінарної цінності не має.",
+      "confusion": "Exidia nigricans утворює плоскі, розпростерті, мозкоподібні чорні шкірочки без ясно відокремлених дисків у формі дзиґи й частіше росте на буку, ясені та ліщині, ніж на дубі. Exidia pithya подібна, але росте на мертвій деревині хвойних, особливо ялини. Exidia recisa менша, бурштиново-коричнева до коричневої, зазвичай гладкіша й росте переважно на вербі. Auricularia auricula-judae коричнева, вухоподібна й гумоподібна, а не чорний ґудзик у формі дзиґи. Bulgaria inquinans утворює на дубі гладкі чорні гумоподібні чашечки, але має чорний, а не білий споровий порошок і позбавлена крихітних поверхневих бородавочок. Tremella mesenterica жовта до помаранчевої й мозкоподібна.",
+      "notes": "Збережена ширина 1–2 см — розмір типових поодиноких плодових тіл; зрослі маси зазвичай 3–10 см упоперек описані в тексті й не збережені як більший розмір. Найкорисніші польові ознаки — крихітні бородавочки на блискучому чорному диску, контур у формі дзиґи та прикріплення у вузькій точці. Деякі світлини зливних мозкоподібних шкірочок під цією назвою належать до Exidia nigricans.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55568-Exidia-glandulosa",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "Ексидія залозиста"
+    },
+    "zh": {
+      "description": "腐生于阔叶树枯木上的胶质真菌，尤见于栎，亦见于榛和山毛榉。新鲜子实体为坚实、有光泽、黑色至极深褐色的胶质钮状体，通常宽 1–2 cm，呈小陀螺形或截头圆锥形，以狭窄的一点着生于树皮。平坦或稍凹陷的上表面散生细小疣突。相邻的钮状体可愈合成通常宽 3–10 cm 的块状物，其中各个圆盘仍可辨认。干燥时收缩成薄而硬、皱缩的橄榄褐色至黑色痂壳，遇湿再度膨胀。无菌柄。",
+      "cap": "宽 1–2 cm，有时可愈合成通常宽 3–10 cm 的块状物。每个子实体为陀螺形或钮状圆盘，以狭窄的一点着生，上表面平坦或稍凹、具疣、有光泽的黑色。下表面较暗淡，细毡状或稍被毛，黑褐色。相邻圆盘可在边缘愈合，但通常仍可辨认。",
+      "hymenium": "产孢面为平滑而有光泽的上盘，散生细小圆锥状疣突（乳头）。既非菌褶，亦非管孔或刺。",
+      "stipe": "无菌柄。每个子实体直接以狭窄的一点着生于树皮。",
+      "flesh": "坚实，橡胶质胶质，湿时半透明深橄榄黑色，干时收缩为坚硬的橄榄褐色或黑色痂壳。气味与味道均不明显。",
+      "sporePrint": "白色。孢子腊肠形（弯柱形），平滑，12–14 × 4,5–5 µm。",
+      "habitat": "全年可见，以晚秋至早春最为常见，生于阔叶树枯木与腐木，尤见于栎，亦见于榛和山毛榉，仅偶尔见于松。为分解脱落或仍附着枝条的木材腐生菌。",
+      "uses": "不可食用。可食性存疑，体量过小，不值得作为食物采集。无烹饪价值。",
+      "confusion": "Exidia nigricans 形成平坦扩展、脑状的黑色痂壳，没有明显分开的陀螺形圆盘，且较常生于山毛榉、梣和榛，而非栎。Exidia pithya 外形相近，但生于针叶树枯木，尤见于云杉。Exidia recisa 较小，琥珀褐色至褐色，通常较平滑，主要生于柳。Auricularia auricula-judae 为褐色、耳形、橡胶质，而非黑色陀螺形钮状体。Bulgaria inquinans 在栎上形成平滑的黑色橡胶质杯状体，但孢子印为黑色而非白色，且没有细小的表面疣突。Tremella mesenterica 为黄色至橙色、脑状。",
+      "notes": "所记录的宽度 1–2 cm 为典型单个子实体的大小；通常宽 3–10 cm 的愈合块在正文中描述，并未作为更大尺寸保存。最有用的野外特征是光亮黑盘上的细小疣突、陀螺形轮廓，以及狭窄一点的着生方式。以此名发表的一些愈合脑状痂壳照片实为 Exidia nigricans。",
+      "names": [
+        "黑胶耳",
+        "黑膠耳",
+        "黑膠菌"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q39119",
+        "https://www.gbif.org/species/2553607"
+      ],
+      "label": "黑耳"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Tremella glandulosa",
+      "author": "Bull.",
+      "year": 1789,
+      "rank": "species",
+      "type": "basionym",
+      "if": 152290
+    },
+    {
+      "name": "Peziza glandulosa",
+      "author": "(Bull.) Schrad.",
+      "year": 1799,
+      "rank": "species",
+      "type": "homotypic",
+      "if": null
+    },
+    {
+      "name": "Spicularia glandulosa",
+      "author": "(Bull.) Chevall.",
+      "year": 1826,
+      "rank": "species",
+      "type": "homotypic",
+      "if": null
+    },
+    {
+      "name": "Auricularia glandulosa",
+      "author": "(Bull.) Wahlenb.",
+      "year": 1826,
+      "rank": "species",
+      "type": "homotypic",
+      "if": null
+    },
+    {
+      "name": "Tremella atra",
+      "author": "O.F. Müll.",
+      "year": 1782,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Tremella rubra",
+      "author": "J.F. Gmel.",
+      "year": 1792,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 497516
+    },
+    {
+      "name": "Tremella glauca",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Tremella spiculosa",
+      "author": "Pers.",
+      "year": 1796,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 199366
+    },
+    {
+      "name": "Gyraria spiculosa",
+      "author": "(Pers.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Exidia spiculosa",
+      "author": "(Pers.) Sommerf.",
+      "year": 1826,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 438337
+    },
+    {
+      "name": "Tremella flaccida",
+      "author": "Smith",
+      "year": 1812,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Exidia truncata",
+      "author": "Fr.",
+      "year": 1822,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 152902
+    },
+    {
+      "name": "Tremella truncata",
+      "author": "(Fr.) J. Becker",
+      "year": 1828,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Auricularia truncata",
+      "author": "(Fr.) Fuckel",
+      "year": 1870,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 514839
+    },
+    {
+      "name": "Exidia plicata",
+      "author": "Klotzsch",
+      "year": 1839,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 166113
+    },
+    {
+      "name": "Tremella neglecta",
+      "author": "Tul. & C. Tul.",
+      "year": 1872,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 170993
+    },
+    {
+      "name": "Exidia strigosa",
+      "author": "(P. Karst.) P. Karst.",
+      "year": 1889,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 178592
+    },
+    {
+      "name": "Exidia grambergii",
+      "author": "Neuhoff",
+      "year": 1925,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 266346
+    }
+  ],
+  "reserved": false,
+  "id": 258,
+  "citation": "Systema Mycologicum (Lundae) 2(1): 224 (1822)"
+},
+{
+  "name": "Bulgaria inquinans",
+  "author": "(Pers.) Fr.",
+  "family": "Phacidiaceae",
+  "genus": "Bulgaria",
+  "order": "Phacidiales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Ascomycota",
+    "Pezizomycotina",
+    "Leotiomycetes",
+    "Leotiomycetidae",
+    "Phacidiales",
+    "Phacidiaceae",
+    "Bulgaria"
+  ],
+  "summary": [
+    "Phacidiales",
+    "Phacidiaceae",
+    "Bulgaria"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "dark",
+    "brown"
+  ],
+  "capFrom": 0.5,
+  "capTo": 4.0,
+  "fruitingFrom": 8,
+  "fruitingTo": 3,
+  "label": {
+    "cs": "klihatka černá",
+    "da": "Afsmittende topsvamp",
+    "de": "Gemeiner Schmutzbecherling",
+    "en": "Black Bulgar",
+    "es": "bulgaria negra",
+    "et": "tard-pigipaun",
+    "fa": "دکمه سیاه",
+    "fi": "pikiliimakka",
+    "fr": "Bulgarie salissante",
+    "hu": "kocsonyás koronggomba",
+    "ja": "ゴムタケ",
+    "ko": "고무버섯",
+    "lt": "Kislioji bulgarija",
+    "lv": "Ozolu (daudzveidīgā) melnkausene",
+    "nl": "Zwarte knoopzwam",
+    "no": "svart gelébeger",
+    "pl": "Prószyk brudzący",
+    "ru": "Булгария пачкающая",
+    "sk": "bulgária čierna",
+    "sl": "nečedna bolgarka",
+    "sv": "limsvamp",
+    "tr": "Bulgar Mantarı",
+    "uk": "Булгарія забруднююча",
+    "zh": "胶陀螺"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Schmutzbecherling"
+    ],
+    "en": [
+      "Poor Man's Licorice",
+      "Black Jelly Drops"
+    ],
+    "es": [
+      "Bulgaria tiznada"
+    ],
+    "et": [
+      "tahmnöpsik"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Bulgarie noire"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "污胶鼓菌",
+      "污膠陀螺菌",
+      "污膠鼓菌",
+      "猪嘴蘑"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/bulgaria-inquinans.php",
+      "https://www.mushroomexpert.com/bulgaria_inquinans.html",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames",
+      "https://www.inaturalist.org/taxa/83419",
+      "https://www.wikidata.org/wiki/Q1259907",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=144779",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=144779"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames",
+      "https://www.mykoweb.cz/houba/bulgaria-inquinans"
+    ],
+    "da": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "de": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames",
+      "https://de.wikipedia.org/wiki/Gemeiner_Schmutzbecherling"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "et": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://www.wikidata.org/wiki/Q1259907"
+    ],
+    "fa": [
+      "https://www.wikidata.org/wiki/Q1259907"
+    ],
+    "fi": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames",
+      "https://fr.wikipedia.org/wiki/Bulgarie_salissante"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1259907"
+    ],
+    "ko": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "lt": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "lv": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "nl": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "pl": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "sk": [
+      "https://api.gbif.org/v1/species/2577614/vernacularNames",
+      "https://www.inaturalist.org/taxa/83419",
+      "https://www.nahuby.sk/",
+      "https://fotonet.sk/atlas/fungi_huby/bulgaria-inquinans"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ],
+    "tr": [
+      "https://www.inaturalist.org/taxa/83419"
+    ],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/Булгарія_забруднююча"
+    ],
+    "zh": [
+      "https://www.inaturalist.org/taxa/83419",
+      "https://www.wikidata.org/wiki/Q1259907",
+      "https://api.gbif.org/v1/species/2577614/vernacularNames"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_1.webp",
+      "author": "lesleytotten",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/138256039"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_2.webp",
+      "author": "hhkaaks",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/193935544"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_3.webp",
+      "author": "sharoncooper",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/186891816"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_4.webp",
+      "author": "Neil Smith",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/191474402"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_5.webp",
+      "author": "hhkaaks",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/193935544"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans@1600.webp",
+      "basedOn": [],
+      "existingMark": "The 896×1200 source (JPEG/JFIF bytes in a .png filename, SHA-256 029515d5f073ec6abec8acb374a69724981b969458609f82904e386d2ad89437, Exif Orientation 1, software Picasa, no alpha) was given a centred 48 px side trim (800×1200, exact 2:3) and enlarged uniformly 2× (Lanczos) to 1600×2400. The cursive Gemini signature sits well inside the right and bottom margins (a centred 48 px trim does not clip it), so the asymmetric 96 px left-only crop was not used. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by the canonical tool tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (out = art × (1 + w·(background/paperField − 1)), trim=48). @1600 SHA-256 f73912482ea4a71f486b6859b79c5150c8ad0167192e458bc80ebd91e7c65272; @400 SHA-256 5fb7017313e577963b850d41c0d61867444cd4a4e1b0783b12e5d0d7dc9785c5. Credit: Adrian Benko (Gemini). Disclose 2× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_1.webp",
+      "author": "lesleytotten",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/138256039"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_2.webp",
+      "author": "hhkaaks",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/193935544"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_3.webp",
+      "author": "sharoncooper",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/186891816"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_4.webp",
+      "author": "Neil Smith",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/191474402"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Phacidiales/Phacidiaceae/Bulgaria_inquinans/Bulgaria_inquinans_5.webp",
+      "author": "hhkaaks",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/193935544"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر زقي رمّي يثمر في مجموعات مكتظة على لحاء البلوط المقطوع، وكذلك على الكستناء الحلو والزان، وبوتيرة أقل على الرماد. الأجسام الثمرية الطازجة أزرار مطاطية بشكل النحلة، عرضها 0.5–4 سم وارتفاعها نحو 1 سم. لكل منها قرص علوي لامع أملس أسود فاحم، يكون في البداية مسطحًا ثم يصبح كأسًا ضحلة ذات حافة مرتفعة قليلًا، وجوانب باهتة بنيّة صدئية داكنة، خشنة-لبادية ناعمة. لا يوجد ساق: القاعدة الضيقة تستقر في شق اللحاء. الأزرار الفتية مستديرة ولبادية بنية، والقرص الأسود يبدأ بالانفتاح عند القمة فحسب. الأجسام الأقدم تتقلص وتتجعد وتصبح أكثر صلابة ومرونة.",
+      "cap": "الجسم الثمري عرضه 0.5–4 سم وارتفاعه عادة نحو 1 سم. الجزء الخصب العلوي قرص لامع أملس أسود فاحم، أولًا مسطح ثم كأس ضحلة ذات حافة مرتفعة قليلًا. الجوانب والوجه السفلي باهتة، بنيّة صدئية داكنة وخشنة-لبادية ناعمة. الأزرار المتجاورة تكوّن غالبًا عناقيد مكتظة تندفع من شقوق اللحاء.",
+      "hymenium": "السطح الخصب هو القرص العلوي الأسود الأملس اللامع. ليس صفائحيًا ولا أنبوبيًا ولا مسننًا، ويخلو من الثآليل الصغيرة التي تُرى لدى بعض فطريات الهلام السوداء.",
+      "stipe": "لا يوجد ساق. يضيق الجسم الثمري إلى قاعدة قصيرة تستقر في شق اللحاء.",
+      "flesh": "اللحم سميك، مطاطي وهلامي وهو رطب، بنيّ مغري داكن، ويصبح أكثر صلابة ومرونة عند الجفاف.",
+      "sporePrint": "طبعة الأبواغ بنيّة داكنة جدًا، تكاد تكون سوداء. يحتوي كل كيس عادة على ثماني أبواغ: الأربع العليا بنيّة داكنة وقياسها 11–14 × 6–7 µm؛ والأربع السفلى عديمة اللون وأصغر، 5–7 × 2–4 µm.",
+      "habitat": "ينمو على لحاء الأشجار العريضة الأوراق المقطوعة، ولا سيما البلوط، وكذلك الكستناء الحلو والزان، وبوتيرة أقل الرماد. في أوروبا يثمر من أغسطس إلى مارس، في أغلب الأحيان في الخريف والشتاء.",
+      "uses": "غير صالح للأكل. يُعد عمومًا غير صالح للأكل في أوروبا ولا يستحق الجمع طعامًا. ربط تقرير صيني من عام 1980 أكله بالتهاب جلدي يثيره الشمس. يُؤكل في شمال شرق الصين، لكن هذا الدليل ينصح بعدم أكله.",
+      "confusion": "Exidia glandulosa تكوّن أزرارًا هلامية سوداء ثؤلولية، سوداء من جميع الجهات ومن دون جوانب بنية لبادية؛ طبعة أبواغها بيضاء. Exidia nigricans تكوّن طبقات سوداء مسطحة شبيهة بالدماغ، لا كؤوسًا منفصلة بشكل النحلة. Auricularia auricula-judae بنيّة أذنية الشكل ومطاطية، ليست سوداء فاحمة ذات جوانب بنية لبادية. Daldinia concentrica وHypoxylon fragiforme فطريات خشبية صلبة شبيهة بالفحم، لا أزرارًا مطاطية. Ascocoryne sarcoides هلام أرجواني صغير.",
+      "notes": "العرض المخزَّن 0.5–4 سم هو عرض الجسم الثمري؛ الارتفاع النموذجي البالغ نحو 1 سم موصوف في النص فقط. أكثر الصفات الميدانية فائدة هي القرص الأسود الأملس اللامع مقابل الجوانب البنية الخشنة، واللحم المطاطي البنيّ المغري، وطبعة الأبواغ الداكنة جدًا. قد تكون بعض فطريات الهلام السوداء المسجلة بهذا الاسم من جنس Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Сапротрофен аскомицет, който плододава в гъсти групи върху кората на отсечен дъб, също върху кестен и бук, по-рядко върху ясен. Пресни плодни тела са гумени, пумпаловидни копчета с ширина 0,5–4 cm и височина около 1 cm. Всяко има лъскав, гладък, катраненочерен горен диск, отначало плосък, после плитко чашковиден с леко повдигнат ръб, и матови, тъмно ръждивокафяви, фино грапаво-плъстени страни. Няма пънче: стеснената основа седи в цепнатина на кората. Младите копчета са заоблени и кафяво плъстени, с черен диск, който едва започва да се отваря отгоре. По-старите плодни тела се свиват и набръчкват и стават по-жилави и еластични.",
+      "cap": "Плодното тяло е широко 0,5–4 cm и обикновено високо около 1 cm. Плодородната горна част е лъскав, гладък, катраненочерен диск, първо плосък, после плитка чашка с леко повдигнат ръб. Страните и долната повърхност са матови, тъмно ръждивокафяви и фино грапаво-плъстени. Съседните копчета често образуват гъсти снопчета, които се пробиват през цепнатините на кората.",
+      "hymenium": "Плодородната повърхност е гладкият, лъскав черен горен диск. Той не е пластинкат, тръбест или назъбен и няма дребните брадавици, характерни за някои черни желеобразни гъби.",
+      "stipe": "Няма пънче. Плодното тяло се стеснява в къса основа, седяща в цепнатина на кората.",
+      "flesh": "Месото е дебело, във влажно състояние гумено и желеобразно, тъмно охраво-кафяво, и при изсъхване става по-жилаво и еластично.",
+      "sporePrint": "Споровият прах е много тъмнокафяв, почти черен. Всяка сумка обикновено съдържа осем спори: горните четири са тъмнокафяви и мерят 11–14 × 6–7 µm; долните четири са безцветни и по-малки, 5–7 × 2–4 µm.",
+      "habitat": "Расте върху кората на отсечени широколистни дървета, особено дъб, също кестен и бук, по-рядко ясен. В Европа плододава от август до март, най-често през есента и зимата.",
+      "uses": "Неядив. В Европа обикновено се смята за неядив и не си струва да се събира за храна. Китайски доклад от 1980 г. свързва яденето му с възпаление на кожата, предизвикано от слънце. Яде се в североизточен Китай, но този каталог съветва да не се яде.",
+      "confusion": "Exidia glandulosa образува брадавичести, черни, желеобразни копчета, които са черни отвсякъде и нямат плъстени кафяви страни; споровият ѝ прах е бял. Exidia nigricans образува плоски, мозъковидни черни покривки, а не отделни пумпаловидни чашки. Auricularia auricula-judae е кафява, уховидна и гумена, не катраненочерна с плъстени кафяви страни. Daldinia concentrica и Hypoxylon fragiforme са твърди, въглени дървесни гъби, а не гумени копчета. Ascocoryne sarcoides е малко виолетово желе.",
+      "notes": "Запазената ширина 0,5–4 cm е ширината на плодното тяло; типичната височина около 1 cm е описана само в текста. Най-полезните теренни белези са гладкият лъскав черен диск срещу грапавите кафяви страни, гуменото охраво-кафяво месо и много тъмният споров прах. Някои черни желеобразни гъби, записани под това име, може да са Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Saprotrófní vřeckovýšá houba, která plodí v hustých skupinách na kůře pokáceného dubu, také na kaštanovníku jedlém a buku, méně často na jasanu. Čerstvé plodnice jsou gumovité, kuželovité knoflíky široké 0,5–4 cm a vysoké asi 1 cm. Každá má lesklý, hladký, uhlově černý horní disk, zprvu plochý a později mělce miskovitý s mírně zvednutým okrajem, a matné, tmavě rezavě hnědé, jemně plstnatě šupinkaté boky. Stonek chybí: zúžená báze sedí ve štěrbině kůry. Mladé knoflíky jsou zaoblené a hnědě plstnaté, s černým diskem, který se nahoře teprve začíná otvírat. Starší plodnice se scvrkávají, svrašťují a stávají se tužšími a pružnějšími.",
+      "cap": "Plodnice je široká 0,5–4 cm a typicky vysoká asi 1 cm. Úrodný vrchol je lesklý, hladký, uhlově černý disk, nejprve plochý, později mělká miska s mírně zvednutým okrajem. Boky a spodní strana jsou matné, tmavě rezavě hnědé a jemně plstnatě šupinkaté. Sousední knoflíky často tvoří husté shluky prorážející trhliny v kůře.",
+      "hymenium": "Úrodný povrch je hladký, lesklý černý horní disk. Není lupenatý, rourkatý ani ostnitý a postrádá drobné bradavky známé u některých černých rosolovitých hub.",
+      "stipe": "Stonek chybí. Plodnice se zužuje v krátkou bázi usazenou ve štěrbině kůry.",
+      "flesh": "Dužnina je tlustá, za vlhka gumovitá a rosolovitá, tmavě okrově hnědá; po zaschnutí tužší a pružnější.",
+      "sporePrint": "Výtrusný prach je velmi tmavě hnědý, téměř černý. Vřecko typicky obsahuje osm výtrusů: horní čtyři jsou tmavě hnědé a měří 11–14 × 6–7 µm; dolní čtyři jsou bezbarvé a menší, 5–7 × 2–4 µm.",
+      "habitat": "Roste na kůře pokácených listnáčů, především dubu, také kaštanovníku jedlého a buku, méně často jasanu. V Evropě plodí od srpna do března, nejčastěji na podzim a v zimě.",
+      "uses": "Nejedlá. V Evropě se obecně považuje za nejedlou a ke sběru jako jídlo nestojí. Čínská zpráva z roku 1980 spojila její pojídání se zánětem kůže vyvolaným sluncem. V severovýchodní Číně se konzumuje, ale tento katalog od jedení odrazuje.",
+      "confusion": "Exidia glandulosa tvoří bradavčité, černé, rosolovité knoflíky, které jsou černé po celém povrchu a postrádají plstnaté hnědé boky; její výtrusný prach je bílý. Exidia nigricans tvoří ploché, mozkovité černé povlaky, nikoli oddělené kuželovité misky. Auricularia auricula-judae je hnědá, uchovitá a gumovitá, nikoli uhlově černá s plstnatými hnědými boky. Daldinia concentrica a Hypoxylon fragiforme jsou tvrdé, uhlíkovité dřevní houby, nikoli gumovité knoflíky. Ascocoryne sarcoides je drobný fialový rosol.",
+      "notes": "Uložená šířka 0,5–4 cm je šířka plodnice; typická výška asi 1 cm je popsána jen v textu. Nejužitečnějšími znaky v terénu jsou hladký lesklý černý disk proti plstnatě šupinkatým hnědým bokům, gumovitá okrově hnědá dužnina a velmi tmavý výtrusný prach. Některé černé rosolovité houby zaznamenané pod tímto jménem mohou být Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames",
+        "https://www.mykoweb.cz/houba/bulgaria-inquinans"
+      ],
+      "label": "klihatka černá"
+    },
+    "da": {
+      "description": "En saprotrof sæksvamp, der frugter i tætte grupper på barken af fældet eg, og også på ægte kastanje og bøg, sjældnere på ask. Friske frugtlegemer er gummiagtige, topformede knapper 0,5–4 cm i tværsnit og omkring 1 cm høje. Hver har en blank, glat, beg-sort øvre skive, først flad og senere lavt skålformet med en let hævet rand, og matte, mørkt rustbrune, fint skurvede-filtede sider. Der er ingen stok: den indsnævrede basis sidder i en barkrevne. Unge knapper er afrundede og brunfiltede, med den sorte skive, der kun lige åbner sig foroven. Ældre frugtlegemer skrumper og rynker og bliver seigere og mere elastiske.",
+      "cap": "Frugtlegemet er 0,5–4 cm i tværsnit og typisk omkring 1 cm højt. Den fertile top er en blank, glat, beg-sort skive, først flad, derefter en lav skål med en let hævet rand. Siderne og undersiden er matte, mørkt rustbrune og fint skurvede-filtede. Naboknapper danner ofte tætte klynger, der bryder frem gennem revner i barken.",
+      "hymenium": "Den fertile overflade er den glatte, blanke sorte øvre skive. Den er hverken lamelformet, rørformet eller pigget, og den mangler de små vorter, der ses hos nogle sorte gelésvampe.",
+      "stipe": "Der er ingen stok. Frugtlegemet indsnævres til en kort basis, der sidder i en barkrevne.",
+      "flesh": "Kødet er tykt, gummiagtigt og geléagtigt i våd tilstand, mørkt okkerbrunt, og bliver seigere og mere elastisk, når det tørrer.",
+      "sporePrint": "Sporeaftrykket er meget mørkebrunt, næsten sort. Hver ascus indeholder typisk otte sporer: de øverste fire er mørkebrune og måler 11–14 × 6–7 µm; de nederste fire er farveløse og mindre, 5–7 × 2–4 µm.",
+      "habitat": "Den vokser på barken af fældede løvtræer, især eg, også ægte kastanje og bøg, og sjældnere ask. I Europa frugter den fra august til marts, oftest hen over efterår og vinter.",
+      "uses": "Uspiselig. Den betragtes almindeligvis som uspiselig i Europa og er ikke værd at samle som mad. En kinesisk rapport fra 1980 knyttede indtagelse til soludløst hudbetændelse. Den spises i det nordøstlige Kina, men dette katalog fraråder at spise den.",
+      "confusion": "Exidia glandulosa danner vortede, sorte, geléagtige knapper, der er sorte over det hele og mangler de filtede brune sider; dens sporeaftryk er hvidt. Exidia nigricans danner flade, hjerneformede sorte lag snarere end adskilte topformede skåle. Auricularia auricula-judae er brun, øreformet og gummiagtig, ikke beg-sort med filtede brune sider. Daldinia concentrica og Hypoxylon fragiforme er hårde, kullede vedboende svampe, ikke gummiagtige knapper. Ascocoryne sarcoides er en lille lilla gelé.",
+      "notes": "Den lagrede bredde på 0,5–4 cm er frugtlegemets bredde; den typiske højde på omkring 1 cm beskrives kun i teksten. De mest nyttige feltkendetegn er den glatte blanke sorte skive mod de skurvede brune sider, det gummiagtige okkerbrune kød og det meget mørke sporeaftryk. Nogle sorte gelésvampe registreret under dette navn kan være Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "Afsmittende topsvamp"
+    },
+    "de": {
+      "description": "Ein saprotropher Schlauchpilz, der in dichten Gruppen an der Rinde gefällter Eichen fruktifiziert, außerdem an Edelkastanie und Buche, seltener an Esche. Frische Fruchtkörper sind gummiartige, kreiselförmige Knöpfe von 0,5–4 cm Durchmesser und etwa 1 cm Höhe. Jeder hat eine glänzende, glatte, pechschwarze obere Scheibe, zuerst flach und später flach schüsselförmig mit leicht erhobenem Rand, und matte, dunkel rostbraune, fein schorfig-filzige Seiten. Ein Stiel fehlt: die verschmälerte Basis sitzt in einem Rindenriss. Junge Knöpfe sind rundlich und braunfilzig, mit einer schwarzen Scheibe, die sich oben gerade erst öffnet. Ältere Fruchtkörper schrumpfen und runzeln und werden zäher und elastischer.",
+      "cap": "Der Fruchtkörper ist 0,5–4 cm breit und typischerweise etwa 1 cm hoch. Die fertile Oberseite ist eine glänzende, glatte, pechschwarze Scheibe, zunächst flach, dann eine flache Schüssel mit leicht erhobenem Rand. Seiten und Unterseite sind matt, dunkel rostbraun und fein schorfig-filzig. Benachbarte Knöpfe bilden oft dichte Büschel, die durch Rindenrisse hervorbrechen.",
+      "hymenium": "Die fertile Fläche ist die glatte, glänzend schwarze obere Scheibe. Sie ist weder lamellig noch porig oder stachelig und fehlt die feinen Warzen mancher schwarzer Gallertpilze.",
+      "stipe": "Ein Stiel fehlt. Der Fruchtkörper verjüngt sich zu einer kurzen Basis, die in einem Rindenriss sitzt.",
+      "flesh": "Das Fleisch ist dick, in feuchtem Zustand gummiartig und gallertig, dunkel ockerbraun und wird beim Trocknen zäher und elastischer.",
+      "sporePrint": "Das Sporenpulver ist sehr dunkelbraun, fast schwarz. Jeder Schlauch enthält typischerweise acht Sporen: die oberen vier sind dunkelbraun und messen 11–14 × 6–7 µm; die unteren vier sind farblos und kleiner, 5–7 × 2–4 µm.",
+      "habitat": "Er wächst an der Rinde gefällter Laubhölzer, vor allem Eiche, außerdem Edelkastanie und Buche, seltener Esche. In Europa fruktifiziert er von August bis März, am häufigsten im Herbst und Winter.",
+      "uses": "Ungenießbar. In Europa gilt er allgemein als ungenießbar und lohnt sich nicht als Speisepilz. Ein chinesischer Bericht aus dem Jahr 1980 verband den Verzehr mit sonnenausgelöster Hautentzündung. In Nordostchina wird er gegessen, aber dieser Katalog rät vom Verzehr ab.",
+      "confusion": "Exidia glandulosa bildet warzige, schwarze, gallertige Knöpfe, die rundum schwarz sind und die filzigen braunen Seiten vermissen lassen; ihr Sporenpulver ist weiß. Exidia nigricans bildet flache, hirnartige schwarze Überzüge statt getrennter kreiselförmiger Näpfe. Auricularia auricula-judae ist braun, ohrförmig und gummiartig, nicht pechschwarz mit filzigen braunen Seiten. Daldinia concentrica und Hypoxylon fragiforme sind harte, kohlenartige Holzpilze, keine gummiartigen Knöpfe. Ascocoryne sarcoides ist eine kleine violette Gallerte.",
+      "notes": "Die gespeicherte Breite von 0,5–4 cm ist die Fruchtkörperbreite; die typische Höhe von etwa 1 cm wird nur im Text beschrieben. Die nützlichsten Freilandmerkmale sind die glatte glänzend schwarze Scheibe gegen die schorfig-braunen Seiten, das gummiartige ockerbraune Fleisch und das sehr dunkle Sporenpulver. Einige schwarze Gallertpilze, die unter diesem Namen gemeldet wurden, können Exidia sein.",
+      "names": [
+        "Schmutzbecherling"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames",
+        "https://de.wikipedia.org/wiki/Gemeiner_Schmutzbecherling"
+      ],
+      "label": "Gemeiner Schmutzbecherling"
+    },
+    "en": {
+      "description": "A saprobic ascomycete that fruits in crowded groups on the bark of felled oak, and also on sweet chestnut and beech, less often on ash. Fresh fruitbodies are rubbery, top-shaped buttons 0.5–4 cm across and about 1 cm tall. Each has a shiny, smooth, jet-black upper disc, flat at first and later shallowly cupped with a slightly raised rim, and dull, dark rusty-brown, finely scurfy-felted sides. There is no stem: the narrowed base sits in a bark crack. Young buttons are rounded and brown-felted, with the black disc only just opening at the top. Older fruitbodies shrink and wrinkle and become tougher and more elastic.",
+      "cap": "The fruitbody is 0.5–4 cm across and typically about 1 cm tall. The fertile top is a shiny, smooth, jet-black disc, first flat, then a shallow cup with a slightly raised rim. The sides and underside are dull, dark rusty-brown and finely scurfy-felted. Neighbouring buttons often form crowded clusters bursting through cracks in the bark.",
+      "hymenium": "The fertile surface is the smooth, shiny black upper disc. It is not gilled, poroid or toothed, and it lacks the tiny warts seen on some black jelly fungi.",
+      "stipe": "There is no stem. The fruitbody narrows to a short base that is seated in a crack in the bark.",
+      "flesh": "The flesh is thick, rubbery and gelatinous when wet, dark ochre-brown, and becomes tougher and more elastic as it dries.",
+      "sporePrint": "The spore print is very dark brown, almost black. Each ascus typically contains eight spores: the upper four are dark brown and measure 11–14 × 6–7 µm; the lower four are colourless and smaller, 5–7 × 2–4 µm.",
+      "habitat": "It grows on the bark of felled hardwoods, especially oak, also sweet chestnut and beech, and less often ash. In Europe it fruits from August to March, most often through autumn and winter.",
+      "uses": "Inedible. It is generally treated as inedible in Europe and is not worth collecting as food. A Chinese report from 1980 linked eating it with sun-triggered skin inflammation. It is eaten in northeastern China, but this catalog advises against eating it.",
+      "confusion": "Exidia glandulosa forms warty, black, gelatinous buttons that are black all over and lack the scurfy brown sides; its spore print is white. Exidia nigricans forms flat, brain-like black sheets rather than separate top-shaped cups. Auricularia auricula-judae is brown, ear-shaped and rubbery, not jet-black with felted brown sides. Daldinia concentrica and Hypoxylon fragiforme are hard, carbon-like wood fungi, not rubbery buttons. Ascocoryne sarcoides is a small purple jelly.",
+      "notes": "The stored width of 0.5–4 cm is the fruitbody width; the typical height of about 1 cm is described in the text only. The most useful field characters are the smooth shiny black disc against the scurfy brown sides, the rubbery ochre-brown flesh, and the very dark spore print. Some black jelly fungi recorded under this name may be Exidia.",
+      "names": [
+        "Poor Man's Licorice",
+        "Black Jelly Drops"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/bulgaria-inquinans.php",
+        "https://www.mushroomexpert.com/bulgaria_inquinans.html",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames",
+        "https://www.inaturalist.org/taxa/83419",
+        "https://www.wikidata.org/wiki/Q1259907",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=144779",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=144779"
+      ],
+      "label": "Black Bulgar"
+    },
+    "es": {
+      "description": "Un ascomiceto saprófito que fructifica en grupos apiñados sobre la corteza de robles talados, y también sobre castaño y haya, con menos frecuencia sobre fresno. Los cuerpos fructíferos frescos son botones cauchosos, en forma de peonza, de 0,5–4 cm de anchura y unos 1 cm de altura. Cada uno tiene un disco superior liso y brillante, de un negro azabache, al principio plano y luego poco acopado con un borde ligeramente elevado, y lados mates, de un pardo herrumbroso oscuro, finamente ásperos y afelpados. No hay pie: la base estrecha se asienta en una grieta de la corteza. Los botones jóvenes son redondeados y afelpados de pardo, con el disco negro apenas abriéndose en la cima. Los cuerpos más viejos se encogen y arrugan y se vuelven más duros y elásticos.",
+      "cap": "El cuerpo fructífero mide 0,5–4 cm de ancho y típicamente unos 1 cm de alto. La parte fértil superior es un disco liso y brillante, negro azabache, primero plano y luego una copa poco profunda con el borde ligeramente elevado. Los lados y el envés son mates, de un pardo herrumbroso oscuro y finamente ásperos y afelpados. Los botones vecinos suelen formar racimos apiñados que brotan por las grietas de la corteza.",
+      "hymenium": "La superficie fértil es el disco superior liso y brillante, de color negro. No es laminar, poroso ni dentado, y carece de las pequeñas verrugas que se ven en algunos hongos gelatinosos negros.",
+      "stipe": "No hay pie. El cuerpo se estrecha en una base corta asentada en una grieta de la corteza.",
+      "flesh": "La carne es gruesa, cauchosa y gelatinosa en húmedo, de un ocre pardo oscuro, y se vuelve más dura y elástica al secarse.",
+      "sporePrint": "La esporada es de un pardo muy oscuro, casi negro. Cada asco contiene típicamente ocho esporas: las cuatro superiores son de color pardo oscuro y miden 11–14 × 6–7 µm; las cuatro inferiores son incoloras y más pequeñas, 5–7 × 2–4 µm.",
+      "habitat": "Crece sobre la corteza de frondosas taladas, sobre todo roble, también castaño y haya, y con menos frecuencia fresno. En Europa fructifica de agosto a marzo, con más frecuencia en otoño e invierno.",
+      "uses": "No comestible. En Europa se considera generalmente no comestible y no merece la pena recolectarlo como alimento. Un informe chino de 1980 vinculó su consumo con una inflamación de la piel desencadenada por el sol. Se come en el noreste de China, pero este catálogo aconseja no comerlo.",
+      "confusion": "Exidia glandulosa forma botones gelatinosos negros y verrugosos, negros por todas partes y sin los lados pardos afelpados; su esporada es blanca. Exidia nigricans forma láminas negras planas, de aspecto cerebral, en lugar de copas separadas en forma de peonza. Auricularia auricula-judae es parda, con forma de oreja y cauchosa, no negra azabache con lados pardos afelpados. Daldinia concentrica e Hypoxylon fragiforme son hongos leñosos duros, de aspecto carbonoso, no botones cauchosos. Ascocoryne sarcoides es una pequeña gelatina púrpura.",
+      "notes": "La anchura almacenada de 0,5–4 cm es la anchura del cuerpo fructífero; la altura típica de unos 1 cm se describe solo en el texto. Los caracteres de campo más útiles son el disco negro liso y brillante frente a los lados pardos ásperos, la carne cauchosa ocre parda y la esporada muy oscura. Algunos hongos gelatinosos negros registrados bajo este nombre pueden ser Exidia.",
+      "names": [
+        "Bulgaria tiznada"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "bulgaria negra"
+    },
+    "et": {
+      "description": "Saprotroofne kottseened, mis viljub tihedate rühmadena langetatud tamme koorel, samuti söödaval kastanil ja pöögil, harvem saarel. Värske viljakeha on kummjas, koonusekujuline nupp läbimõõduga 0,5–4 cm ja umbes 1 cm kõrgune. Igal on läikiv, sile, tõrvmust ülemine ketas, algul lame ja hiljem madalalt kausjas veidi tõusnud servaga, ning tuhmid, tumedalt roostetpruunid, peenelt karedalt-viltjad küljed. Jalg puudub: ahenev alus istub koorelõhes. Noored nupud on ümarad ja pruuniviltjad, musta kettaga, mis avaneb tipus alles napilt. Vanemad viljakehad kahaneb ja kortsub ning muutuvad sitkemaks ja elastsemaks.",
+      "cap": "Viljakeha on 0,5–4 cm lai ja tüüpiliselt umbes 1 cm kõrge. Viljakas tipp on läikiv, sile, tõrvmust ketas, algul lame, seejärel madal kauss veidi tõusnud servaga. Küljed ja alakülg on tuhmid, tumedalt roostetpruunid ning peenelt karedalt-viltjad. Naabernupud moodustavad sageli tihedaid kogumikke, mis murduvad läbi koorelõhede.",
+      "hymenium": "Viljakas pind on sile, läikiv must ülemine ketas. See ei ole eoslehekestega, poorne ega ogaline ning sellel puuduvad mõnele mustale tarretisseenele omased pisikesed väänised.",
+      "stipe": "Jalg puudub. Viljakeha aheneb lühikeseks aluseks, mis istub koorelõhes.",
+      "flesh": "Lihakude on paks, märjalt kummjas ja tarretisjas, tumedalt ookerpruun ning kuivades muutub sitkemaks ja elastsemaks.",
+      "sporePrint": "Eospulber on väga tumepruun, peaaegu must. Igas eoskotis on tüüpiliselt kaheksa eost: ülemised neli on tumepruunid ja mõõtmetega 11–14 × 6–7 µm; alumised neli on värvitud ja väiksemad, 5–7 × 2–4 µm.",
+      "habitat": "Kasvab langetatud lehtpuude, eriti tamme, samuti söödava kastani ja pöögi, harvem saare koorel. Euroopas viljub augustist märtsini, kõige sagedamini sügisel ja talvel.",
+      "uses": "Mittesöödav. Euroopas peetakse teda üldiselt mittesöödavaks ja toiduks kogumine ei tasu end ära. 1980. aasta Hiina aruanne seostas söömise päikese vallandatud nahapõletikuga. Kirde-Hiinas teda süüakse, kuid see kataloog soovitab seda mitte süüa.",
+      "confusion": "Exidia glandulosa moodustab tüükalisi, musti, tarretisjaid nuppe, mis on mustad kogu pinnal ja millel puuduvad viltjad pruunid küljed; tema eospulber on valge. Exidia nigricans moodustab lamedaid, ajutaolisi musti katteid, mitte eraldi koonusekujulisi kausse. Auricularia auricula-judae on pruun, kõrvakujuline ja kummjas, mitte tõrvmust viltjate pruunide külgedega. Daldinia concentrica ja Hypoxylon fragiforme on kõvad, söetaolised puiduseened, mitte kummjad nupud. Ascocoryne sarcoides on väike lilla tarretis.",
+      "notes": "Salvestatud laius 0,5–4 cm on viljakeha laius; tüüpiline kõrgus umbes 1 cm on kirjeldatud ainult tekstis. Kõige kasulikumad välimustunnused on sile läikiv must ketas karedate pruunide külgede taustal, kummjas ookerpruun lihakude ja väga tume eospulber. Mõned selle nime all kirja pandud mustad tarretisseened võivad olla Exidia.",
+      "names": [
+        "tahmnöpsik"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://www.wikidata.org/wiki/Q1259907"
+      ],
+      "label": "tard-pigipaun"
+    },
+    "fa": {
+      "description": "یک آسکومیست ساپروفیت که در گروه‌های انبوه روی پوست درختان بلوط قطع‌شده میوه‌دهی می‌کند و همچنین روی شاه‌بلوط شیرین و راش، و کمتر روی زبان‌گنجشک. اندام‌های بارده تازه دکمه‌هایی لاستیکی و فرفره‌مانند به پهنای 0.5–4 سانتی‌متر و بلندی حدود 1 سانتی‌متر هستند. هر یک دیسک بالایی براق، صاف و به رنگ سیاهِ قیری دارد، ابتدا تخت و سپس کم‌عمق کاسه‌ای با لبهٔ کمی برآمده، و کناره‌هایی مات، به رنگ قهوه‌ای زنگاری تیره و ریزپولک‌دار-نمدی. پایه ندارد: قاعدهٔ باریک در شکاف پوست جا می‌گیرد. دکمه‌های جوان گرد و نمدی قهوه‌ای هستند و دیسک سیاه تازه در رأس شروع به بازشدن می‌کند. اندام‌های پیرتر چروک و جمع می‌شوند و سفت‌تر و کشسان‌تر می‌گردند.",
+      "cap": "اندام بارده 0.5–4 سانتی‌متر پهنا و معمولاً حدود 1 سانتی‌متر بلندی دارد. بخش بارور بالا دیسکی براق، صاف و سیاهِ قیری است، نخست تخت و سپس کاسه‌ای کم‌عمق با لبهٔ کمی برآمده. کناره‌ها و زیر سطح مات، قهوه‌ای زنگاری تیره و ریزپولک‌دار-نمدی هستند. دکمه‌های همسایه اغلب خوشه‌های انبوهی می‌سازند که از شکاف‌های پوست بیرون می‌زنند.",
+      "hymenium": "سطح بارور همان دیسک بالایی صاف و براق سیاه است. تیغه‌دار، لوله‌ای یا دندانه‌دار نیست و زگیل‌های ریز برخی قارچ‌های ژله‌ای سیاه را ندارد.",
+      "stipe": "پایه ندارد. اندام بارده به قاعده‌ای کوتاه باریک می‌شود که در شکاف پوست نشسته است.",
+      "flesh": "گوشت ضخیم، در حالت مرطوب لاستیکی و ژله‌ای، به رنگ اخرایی قهوه‌ای تیره است و با خشک‌شدن سفت‌تر و کشسان‌تر می‌شود.",
+      "sporePrint": "اثر هاگ بسیار قهوه‌ای تیره، تقریباً سیاه است. هر آسک معمولاً هشت هاگ دارد: چهار هاگ بالایی قهوه‌ای تیره‌اند و 11–14 × 6–7 میکرومتر اندازه دارند؛ چهار هاگ پایینی بی‌رنگ و کوچک‌ترند، 5–7 × 2–4 میکرومتر.",
+      "habitat": "روی پوست درختان پهن‌برگ قطع‌شده می‌روید، به‌ویژه بلوط، همچنین شاه‌بلوط شیرین و راش، و کمتر زبان‌گنجشک. در اروپا از اوت تا مارس میوه‌دهی می‌کند، بیشتر در پاییز و زمستان.",
+      "uses": "خوراکی نیست. در اروپا عموماً غیرخوراکی دانسته می‌شود و ارزش گردآوری به‌عنوان غذا ندارد. گزارشی چینی از 1980 خوردن آن را با التهاب پوستی ناشی از آفتاب مرتبط دانست. در شمال‌شرقی چین خورده می‌شود، اما این فهرست توصیه می‌کند آن را نخورید.",
+      "confusion": "Exidia glandulosa دکمه‌های ژله‌ای سیاه و زگیلی می‌سازد که سراسر سیاه‌اند و کناره‌های قهوه‌ای نمدی ندارند؛ اثر هاگ آن سفید است. Exidia nigricans لایه‌های سیاه تخت و مغزمانند می‌سازد، نه کاسه‌های فرفره‌مانند جداگانه. Auricularia auricula-judae قهوه‌ای، گوش‌مانند و لاستیکی است، نه سیاهِ قیری با کناره‌های قهوه‌ای نمدی. Daldinia concentrica و Hypoxylon fragiforme قارچ‌های چوبی سخت و زغالی‌اند، نه دکمه‌های لاستیکی. Ascocoryne sarcoides ژلهٔ بنفش کوچکی است.",
+      "notes": "پهنای ذخیره‌شدهٔ 0.5–4 سانتی‌متر پهنای اندام بارده است؛ بلندی معمول حدود 1 سانتی‌متر فقط در متن آمده است. سودمندترین نشانه‌های صحرایی دیسک سیاه صاف و براق در برابر کناره‌های قهوه‌ای زبر، گوشت لاستیکی اخرایی قهوه‌ای، و اثر هاگ بسیار تیره است. برخی قارچ‌های ژله‌ای سیاه ثبت‌شده با این نام ممکن است Exidia باشند.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1259907"
+      ],
+      "label": "دکمه سیاه"
+    },
+    "fi": {
+      "description": "Lahottava kotelosieni, joka itiöemii tiheinä ryhminä kaadetun tammen kuorella, myös jalokastanjan ja pyökin, harvemmin saarnen kuorella. Tuoreet itiöemät ovat kumimaisia, hyrrämäisiä nappeja, 0,5–4 cm levyisiä ja noin 1 cm korkeita. Kullakin on kiiltävä, sileä, pikimusta ylälevy, aluksi litteä ja myöhemmin matalasti kuppimainen hieman koholla olevine reunoineen, sekä himmeät, tumman ruosteenruskeat, hienosti karhean-huopaiset sivut. Jalkaa ei ole: kaventunut tyvi istuu kaarnahalkeamassa. Nuoret napit ovat pyöreähköjä ja ruskeahuopaisia, ja musta levy avautuu päältä vasta juuri. Vanhemmat itiöemät kutistuvat ja rypistyvät ja muuttuvat sitkeämmiksi ja joustavammiksi.",
+      "cap": "Itiöemä on 0,5–4 cm leveä ja tyypillisesti noin 1 cm korkea. Itiölavainen yläosa on kiiltävä, sileä, pikimusta levy, ensin litteä, sitten matala kuppi hieman koholla olevine reunoineen. Sivut ja alapinta ovat himmeät, tumman ruosteenruskeat ja hienosti karhean-huopaiset. Vierekkäiset napit muodostavat usein tiheitä ryhmiä, jotka puhkeavat kaarnahalkeamista.",
+      "hymenium": "Itiölavainen pinta on sileä, kiiltävä musta ylälevy. Se ei ole helttainen, pillimäinen eikä piikkinen, eikä siinä ole joidenkin mustien hyytelösienten pikkunystyjä.",
+      "stipe": "Jalkaa ei ole. Itiöemä kapenee lyhyeksi tyveksi, joka istuu kaarnahalkeamassa.",
+      "flesh": "Malo on paksu, märkänä kumimainen ja hyytelömäinen, tumman okranruskea, ja kuivuessaan muuttuu sitkeämmäksi ja joustavammaksi.",
+      "sporePrint": "Itiöpöly on hyvin tummanruskeaa, miltei mustaa. Kussakin kotelossa on tyypillisesti kahdeksan itiötä: ylemmät neljä ovat tummanruskeita ja kooltaan 11–14 × 6–7 µm; alemmat neljä ovat värittömiä ja pienempiä, 5–7 × 2–4 µm.",
+      "habitat": "Kasvaa kaadettujen lehtipuiden, etenkin tammen, myös jalokastanjan ja pyökin, harvemmin saarnen kuorella. Euroopassa se itiöemii elokuusta maaliskuuhun, useimmiten syksyllä ja talvella.",
+      "uses": "Syömäkelvoton. Euroopassa sitä pidetään yleensä syömäkelvottomana, eikä sen kerääminen ruoaksi kannata. Vuoden 1980 kiinalainen selonteko yhdisti sen syönnin auringon laukaisemaan ihotulehdukseen. Sitä syödään Koillis-Kiinassa, mutta tämä luettelo kehottaa olemaan syömättä sitä.",
+      "confusion": "Exidia glandulosa muodostaa nystyräisiä, mustia, hyytelömäisiä nappeja, jotka ovat mustia kauttaaltaan ja joilta puuttuvat huopaiset ruskeat sivut; sen itiöpöly on valkoista. Exidia nigricans muodostaa litteitä, aivomaisia mustia kalvoja erillisten hyrrämäisten kuppien sijaan. Auricularia auricula-judae on ruskea, korvanmuotoinen ja kumimainen, ei pikimusta huopaisine ruskeine sivuineen. Daldinia concentrica ja Hypoxylon fragiforme ovat kovia, hiilimäisiä puusieniä, eivät kumimaisia nappeja. Ascocoryne sarcoides on pieni violetti hyytelö.",
+      "notes": "Tallennettu leveys 0,5–4 cm on itiöemän leveys; tyypillinen korkeus noin 1 cm kuvataan vain tekstissä. Hyödyllisimpiä maastotuntomerkkejä ovat sileä kiiltävä musta levy karheita ruskeita sivuja vasten, kumimainen okranruskea malo ja hyvin tumma itiöpöly. Jotkin tällä nimellä kirjatut mustat hyytelösienet voivat olla Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "pikiliimakka"
+    },
+    "fr": {
+      "description": "Un ascomycète saprophyte qui fructifie en groupes serrés sur l’écorce de chênes abattus, ainsi que sur le châtaignier et le hêtre, plus rarement sur le frêne. Les sporophores frais sont des boutons caoutchouteux en forme de toupie, de 0,5–4 cm de large et d’environ 1 cm de haut. Chacun présente un disque supérieur lisse et brillant, d’un noir de jais, d’abord plat puis faiblement en coupe avec un bord légèrement relevé, et des flancs mats, d’un brun rouille sombre, finement squamuleux-feutrés. Il n’y a pas de pied : la base rétrécie s’insère dans une fente de l’écorce. Les jeunes boutons sont arrondis et feutrés de brun, le disque noir commençant à peine à s’ouvrir au sommet. Les sporophores plus âgés se rétractent et se rident et deviennent plus coriaces et plus élastiques.",
+      "cap": "Le sporophore mesure 0,5–4 cm de large et typiquement environ 1 cm de haut. Le sommet fertile est un disque lisse et brillant, noir de jais, d’abord plat, puis une coupe peu profonde à bord légèrement relevé. Les flancs et la face inférieure sont mats, d’un brun rouille sombre et finement squamuleux-feutrés. Les boutons voisins forment souvent des amas serrés qui jaillissent des fentes de l’écorce.",
+      "hymenium": "La surface fertile est le disque supérieur lisse et brillant, de couleur noire. Elle n’est ni lamellée, ni porée, ni dentée, et elle est dépourvue des petites verrues visibles chez certains champignons gélatineux noirs.",
+      "stipe": "Il n’y a pas de pied. Le sporophore se rétrécit en une base courte logée dans une fente de l’écorce.",
+      "flesh": "La chair est épaisse, caoutchouteuse et gélatineuse à l’état humide, d’un ocre brun sombre, et devient plus coriace et plus élastique en séchant.",
+      "sporePrint": "La sporée est d’un brun très sombre, presque noire. Chaque asque contient typiquement huit spores : les quatre supérieures sont brun sombre et mesurent 11–14 × 6–7 µm ; les quatre inférieures sont incolores et plus petites, 5–7 × 2–4 µm.",
+      "habitat": "Il pousse sur l’écorce de feuillus abattus, surtout le chêne, aussi le châtaignier et le hêtre, plus rarement le frêne. En Europe, il fructifie d’août à mars, le plus souvent en automne et en hiver.",
+      "uses": "Non comestible. Il est généralement considéré comme non comestible en Europe et ne vaut pas la peine d’être récolté comme aliment. Un rapport chinois de 1980 a lié sa consommation à une inflammation cutanée déclenchée par le soleil. Il est consommé dans le nord-est de la Chine, mais ce catalogue déconseille de le manger.",
+      "confusion": "Exidia glandulosa forme des boutons gélatineux noirs et verruqueux, noirs sur toute leur surface et dépourvus des flancs bruns feutrés ; sa sporée est blanche. Exidia nigricans forme des nappes noires plates, d’aspect cérébriforme, plutôt que des coupes séparées en forme de toupie. Auricularia auricula-judae est brune, en forme d’oreille et caoutchouteuse, non noire de jais avec des flancs bruns feutrés. Daldinia concentrica et Hypoxylon fragiforme sont des champignons lignicoles durs, d’aspect carboné, et non des boutons caoutchouteux. Ascocoryne sarcoides est une petite gelée pourpre.",
+      "notes": "La largeur enregistrée de 0,5–4 cm est la largeur du sporophore ; la hauteur typique d’environ 1 cm n’est décrite que dans le texte. Les caractères de terrain les plus utiles sont le disque noir lisse et brillant contrastant avec les flancs bruns squamuleux, la chair caoutchouteuse ocre brun et la sporée très sombre. Certains champignons gélatineux noirs enregistrés sous ce nom peuvent être des Exidia.",
+      "names": [
+        "Bulgarie noire"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames",
+        "https://fr.wikipedia.org/wiki/Bulgarie_salissante"
+      ],
+      "label": "Bulgarie salissante"
+    },
+    "he": {
+      "description": "פטריית כיס ספרוטרופית הפוריה בקבוצות צפופות על קליפת אלונים כרותים, וגם על ערמון מתוק ולבנה, ולעתים רחוקות יותר על מילה. גופי הפרי הטריים הם כפתורים גומיים בצורת סביבון, ברוחב 0.5–4 ס\"מ ובגובה של כ־1 ס\"מ. לכל אחד דיסקה עליונה חלקה ומבריקה, שחורה כפחם, תחילה שטוחה ואחר כך שקועה מעט עם שפה מורמת במקצת, וצדדים עמומים, חום-חלודה כהה, מחוספסים-לבדתיים דק. אין רגל: הבסיס הצר יושב בסדק הקליפה. הכפתורים הצעירים מעוגלים ולבדתיים-חומים, והדיסקה השחורה רק מתחילה להיפתח בראש. גופי פרי ישנים מתכווצים ומתקמטים ונעשים קשיחים וגמישים יותר.",
+      "cap": "גוף הפרי הוא 0.5–4 ס\"מ ברוחב ובדרך כלל כ־1 ס\"מ בגובה. החלק הפוריה העליון הוא דיסקה חלקה ומבריקה, שחורה כפחם, תחילה שטוחה ואחר כך ספל רדוד עם שפה מורמת במקצת. הצדדים והחלק התחתון עמומים, חום-חלודה כהה ומחוספסים-לבדתיים דק. כפתורים שכנים יוצרים לעיתים קרובות אשכולות צפופים הבוקעים מסדקי הקליפה.",
+      "hymenium": "המשטח הפוריה הוא הדיסקה העליונה החלקה והמבריקה השחורה. הוא אינו בעל דפים, נקבובי או משונן, וחסר את היבלות הזעירות הנראות אצל חלק מפטריות הג'לי השחורות.",
+      "stipe": "אין רגל. גוף הפרי מצטמצם לבסיס קצר היושב בסדק הקליפה.",
+      "flesh": "הבשר עבה, גומי וג'לטיני במצב לח, אוכרה-חום כהה, ונעשה קשיח וגמיש יותר כשהוא מתייבש.",
+      "sporePrint": "טביעת הנבגים חומה כהה מאוד, כמעט שחורה. בכל אסקוס יש בדרך כלל שמונה נבגים: ארבעת העליונים חומים כהים וממדם 11–14 × 6–7 µm; ארבעת התחתונים חסרי צבע וקטנים יותר, 5–7 × 2–4 µm.",
+      "habitat": "היא גדלה על קליפת עצים רחבי-עלים כרותים, בעיקר אלון, גם ערמון מתוק ולבנה, ולעתים רחוקות יותר מילה. באירופה היא פוריה מאוגוסט עד מרץ, לרוב בסתיו ובחורף.",
+      "uses": "אינה אכילה. באירופה היא נחשבת בדרך כלל לבלתי אכילה ואינה שווה לאיסוף כמזון. דיווח סיני משנת 1980 קישר את אכילתה לדלקת עור המופעלת על ידי השמש. אוכלים אותה בצפון-מזרח סין, אך קטלוג זה ממליץ שלא לאכול אותה.",
+      "confusion": "Exidia glandulosa יוצרת כפתורים ג'לטיניים שחורים ויבלתיים, שחורים בכל שטחם וללא צדדים חומים לבדתיים; טביעת הנבגים שלה לבנה. Exidia nigricans יוצרת יריעות שחורות שטוחות דמויות מוח, ולא ספלים נפרדים בצורת סביבון. Auricularia auricula-judae חומה, דמוית אוזן וגומיית, לא שחורה כפחם עם צדדים חומים לבדתיים. Daldinia concentrica ו-Hypoxylon fragiforme הן פטריות עץ קשות דמויות פחם, לא כפתורים גומיים. Ascocoryne sarcoides היא ג'לי סגול קטן.",
+      "notes": "הרוחב השמור 0.5–4 ס\"מ הוא רוחב גוף הפרי; הגובה הטיפוסי של כ־1 ס\"מ מתואר בטקסט בלבד. הסימנים השימושיים ביותר בשדה הם הדיסקה השחורה החלקה והמבריקה מול הצדדים החומים המחוספסים, הבשר הגומי האוכרה-חום, וטביעת הנבגים הכהה מאוד. חלק מפטריות הג'לי השחורות שנרשמו תחת שם זה עשויות להיות Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक मृतजीवी ऐस्कोमाइसीट कवक जो कटे हुए ओक की छाल पर घने समूहों में फलता है, तथा मीठे शाहबलूत और बीच पर भी, ऐश पर कम। ताज़े फलन-पिंड रबड़ जैसे, लट्टू-आकार के बटन होते हैं, 0.5–4 सेमी चौड़े और लगभग 1 सेमी ऊँचे। प्रत्येक का ऊपरी चक्र चमकदार, चिकना और जेट-काला होता है, पहले चपटा और बाद में थोड़ा उठा किनारा लिए कम गहरा प्याला, तथा मटमैले, गहरे ज़ंग-भूरे, बारीक खुरदरे-मख़मली पाश्व। डंठल नहीं होता: संकरा आधार छाल की दरार में बैठा रहता है। युवा बटन गोल और भूरे-मख़मली होते हैं, जिनका काला चक्र ऊपर से अभी-अभी खुल रहा होता है। पुराने फलन-पिंड सिकुड़कर झुर्रीदार हो जाते हैं और अधिक कठोर तथा लचीले बन जाते हैं।",
+      "cap": "फलन-पिंड 0.5–4 सेमी चौड़ा और सामान्यतः लगभग 1 सेमी ऊँचा होता है। ऊपरी उर्वर भाग चमकदार, चिकना, जेट-काला चक्र है, पहले चपटा, फिर थोड़े उठे किनारे वाला कम गहरा प्याला। पाश्व और निचला तल मटमैले, गहरे ज़ंग-भूरे और बारीक खुरदरे-मख़मली होते हैं। पड़ोसी बटन अक्सर घने गुच्छे बनाते हैं जो छाल की दरारों से फूटते हैं।",
+      "hymenium": "उर्वर सतह चिकना, चमकदार काला ऊपरी चक्र है। यह गिलयुक्त, छिद्रयुक्त या दाँतेदार नहीं है, और कुछ काले जेली कवकों पर दिखने वाले छोटे मस्सों से रहित है।",
+      "stipe": "डंठल नहीं होता। फलन-पिंड एक छोटे आधार तक संकरा हो जाता है जो छाल की दरार में बैठा रहता है।",
+      "flesh": "माँस मोटा है, गीला होने पर रबड़ जैसा और जेली जैसा, गहरा गेरुआ-भूरा, और सूखने पर अधिक कठोर तथा लचीला हो जाता है।",
+      "sporePrint": "बीजाणु-छाप बहुत गहरा भूरा, लगभग काला होता है। प्रत्येक ऐस्कस में सामान्यतः आठ बीजाणु होते हैं: ऊपरी चार गहरे भूरे होते हैं और 11–14 × 6–7 µm माप के होते हैं; निचले चार रंगहीन और छोटे होते हैं, 5–7 × 2–4 µm।",
+      "habitat": "यह कटे हुए चौड़ी-पत्ती वृक्षों की छाल पर उगता है, विशेषकर ओक, साथ ही मीठे शाहबलूत और बीच, और ऐश पर कम। यूरोप में यह अगस्त से मार्च तक फलता है, अधिकतर शरद और शीत में।",
+      "uses": "अखाद्य। यूरोप में इसे सामान्यतः अखाद्य माना जाता है और भोजन के रूप में संग्रह करना व्यर्थ है। 1980 की एक चीनी रिपोर्ट ने इसे खाने को सूर्य से उत्पन्न त्वचा-शोथ से जोड़ा। इसे उत्तर-पूर्वी चीन में खाया जाता है, पर यह सूची इसे खाने से मना करती है।",
+      "confusion": "Exidia glandulosa मस्सेदार, काले, जेली जैसे बटन बनाती है जो चारों ओर काले होते हैं और जिनके मख़मली भूरे पाश्व नहीं होते; इसकी बीजाणु-छाप सफ़ेद होती है। Exidia nigricans चपटे, मस्तिष्क जैसे काले आवरण बनाती है, अलग लट्टू-आकार के प्यालों के बजाय। Auricularia auricula-judae भूरा, कान-आकार का और रबड़ जैसा है, जेट-काले मख़मली भूरे पाश्वों वाला नहीं। Daldinia concentrica और Hypoxylon fragiforme कठोर, कोयले जैसे काष्ठ कवक हैं, रबड़ जैसे बटन नहीं। Ascocoryne sarcoides एक छोटा बैंगनी जेली है।",
+      "notes": "संग्रहीत चौड़ाई 0.5–4 सेमी फलन-पिंड की चौड़ाई है; लगभग 1 सेमी की सामान्य ऊँचाई केवल पाठ में बताई गई है। सबसे उपयोगी क्षेत्र-लक्षण हैं खुरदरे भूरे पाश्वों के सामने चिकना चमकदार काला चक्र, रबड़ जैसा गेरुआ-भूरा माँस, और बहुत गहरी बीजाणु-छाप। इस नाम के अंतर्गत दर्ज कुछ काले जेली कवक Exidia हो सकते हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Saprofagni ascomicet koji plodonosi u gustim skupinama na kori posječenog hrasta, također na pitomom kestenju i bukvi, rjeđe na jasenu. Svježa plodišta su gumena, čunjasta dugmad širine 0,5–4 cm i visine oko 1 cm. Svako ima sjajni, gladak, jet-crni gornji disk, najprije ravan a zatim plitko zdjelast s blago uzdignutim rubom, i mat, tamno hrđavosmeđe, fino hrapavo-filcaste bokove. Stručak nedostaje: sužena baza sjedi u pukotini kore. Mlada dugmad su zaobljena i smeđefilcasta, s crnim diskom koji se na vrhu tek počinje otvarati. Starija plodišta se skupljaju i naboraju te postaju žilavija i elastičnija.",
+      "cap": "Plodište je široko 0,5–4 cm i tipično visoko oko 1 cm. Plodna gornja strana je sjajni, gladak, jet-crni disk, najprije ravan, zatim plitka zdjela s blago uzdignutim rubom. Bokovi i donja strana su mat, tamno hrđavosmeđi i fino hrapavo-filcasti. Susjedna dugmad često tvore guste skupine koje izbijaju iz pukotina kore.",
+      "hymenium": "Plodna površina je gladak, sjajni crni gornji disk. Nije listićava, cjevasta ni zupčasta i nema sitnih bradavica kakve se vide kod nekih crnih žele gljiva.",
+      "stipe": "Stručak nedostaje. Plodište se sužava u kratku bazu usidrenu u pukotini kore.",
+      "flesh": "Meso je debelo, u vlažnom stanju gumeno i želeasto, tamno okrastosmeđe, a sušenjem postaje žilavije i elastičnije.",
+      "sporePrint": "Otisak spora je vrlo tamnosmeđ, gotovo crn. Svaki askus tipično sadrži osam spora: gornje četiri su tamnosmeđe i mjere 11–14 × 6–7 µm; donje četiri su bezbojne i manje, 5–7 × 2–4 µm.",
+      "habitat": "Raste na kori posječenog listača, osobito hrasta, također pitomog kestena i bukve, rjeđe jasena. U Europi plodonosi od kolovoza do ožujka, najčešće u jesen i zimu.",
+      "uses": "Nejestiva. U Europi se općenito smatra nejestivom i nije vrijedna sabiranja kao hrana. Kinesko izvješće iz 1980. povezalo je njezino jedenje s upalom kože izazvanom suncem. Jede se u sjeveroistočnoj Kini, ali ovaj katalog savjetuje da se ne jede.",
+      "confusion": "Exidia glandulosa tvori bradavičasta, crna, želeasta dugmad koja su crna po cijeloj površini i nemaju filcaste smeđe bokove; njezin otisak spora je bijel. Exidia nigricans tvori ravne, mozgovite crne prevlake, a ne odvojene čunjaste zdjelice. Auricularia auricula-judae je smeđa, ušasta i gumena, nije jet-crna s filcastim smeđim bokovima. Daldinia concentrica i Hypoxylon fragiforme su tvrde, ugljikaste gljive drva, a ne gumena dugmad. Ascocoryne sarcoides je mali ljubičasti žele.",
+      "notes": "Pohranjena širina 0,5–4 cm je širina plodišta; tipična visina od oko 1 cm opisana je samo u tekstu. Najkorisnija terenska obilježja su gladak sjajni crni disk nasuprot hrapavim smeđim bokovima, gumeno okrastosmeđe meso i vrlo taman otisak spora. Neke crne žele gljive zabilježene pod ovim imenom mogu biti Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Szaprotróf tömlősgomba, amely sűrű csoportokban terem kidöntött tölgy kérgén, továbbá szelídgesztenyén és bükkön, ritkábban kőrisen. A friss termőtestek gumiszerű, búgócsiga alakú gombócok, 0,5–4 cm szélesek és körülbelül 1 cm magasak. Mindegyiknek fényes, sima, szurokfekete felső korongja van, eleinte lapos, később sekélyen csészeszerű, enyhén kiemelt peremmel, valamint matt, sötét rozsdabarna, finoman durva-nemezes oldala. Tönkje nincs: a keskenyedő bázis a kéregrepedésben ül. A fiatal gombócok kerekdedek és barnán nemezesek, a fekete korong csak éppen kezd felül kinyílni. Az idősebb termőtestek zsugorodnak, ráncosodnak, szívósabbá és rugalmasabbá válnak.",
+      "cap": "A termőtest 0,5–4 cm széles és jellemzően körülbelül 1 cm magas. A termő felső rész fényes, sima, szurokfekete korong, előbb lapos, majd sekély csésze enyhén kiemelt peremmel. Az oldalak és az alsó felület matt, sötét rozsdabarna és finoman durva-nemezes. A szomszédos gombócok gyakran sűrű fürtöket alkotnak, amelyek a kéregrepedéseken törnek elő.",
+      "hymenium": "A termőfelület a sima, fényes fekete felső korong. Nem lemezes, csöves vagy tüskés, és hiányoznak róla a egyes fekete kocsonyás gombákon látható apró szemölcsök.",
+      "stipe": "Tönkje nincs. A termőtest rövid bázissá keskenyedik, amely a kéregrepedésben ül.",
+      "flesh": "A hús vastag, nedvesen gumiszerű és kocsonyás, sötét okkerbarna, száradáskor szívósabbá és rugalmasabbá válik.",
+      "sporePrint": "A spórapor nagyon sötétbarna, csaknem fekete. Minden tömlő tipikusan nyolc spórát tartalmaz: a felső négy sötétbarna és 11–14 × 6–7 µm méretű; az alsó négy színtelen és kisebb, 5–7 × 2–4 µm.",
+      "habitat": "Kidöntött lomblevelűek kérgén nő, különösen tölgyön, továbbá szelídgesztenyén és bükkön, ritkábban kőrisen. Európában augusztustól márciusig terem, leggyakrabban ősszel és télen.",
+      "uses": "Ehetetlen. Európában általában ehetetlennek tartják, és ételként nem érdemes gyűjteni. Egy 1980-as kínai jelentés a fogyasztását napfény kiváltotta bőrgyulladáshoz kötötte. Északkelet-Kínában fogyasztják, de ez a katalógus óva int a fogyasztásától.",
+      "confusion": "Az Exidia glandulosa szemölcsös, fekete, kocsonyás gombócokat képez, amelyek mindenütt feketék, és nincsenek nemezes barna oldalaik; spórapora fehér. Az Exidia nigricans lapos, agyszerű fekete bevonatokat alkot, nem különálló búgócsiga alakú csészéket. Az Auricularia auricula-judae barna, fül alakú és gumiszerű, nem szurokfekete nemezes barna oldalakkal. A Daldinia concentrica és a Hypoxylon fragiforme kemény, szénszerű farontó gombák, nem gumiszerű gombócok. Az Ascocoryne sarcoides kis lila kocsonya.",
+      "notes": "A tárolt 0,5–4 cm-es szélesség a termőtest szélessége; a tipikus, körülbelül 1 cm-es magasság csak a szövegben szerepel. A leghasznosabb terepi bélyegek a sima, fényes fekete korong a durva barna oldalakkal szemben, a gumiszerű okkerbarna hús és a nagyon sötét spórapor. Egyes e néven feljegyzett fekete kocsonyás gombák Exidia lehetnek.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "kocsonyás koronggomba"
+    },
+    "id": {
+      "description": "Ascomycota saprofit yang berbuah dalam kelompok rapat pada kulit kayu oak yang ditebang, juga pada kastanye manis dan beech, lebih jarang pada abu (ash). Tubuh buah segar berupa kancing karet berbentuk gasing, lebar 0,5–4 cm dan tinggi sekitar 1 cm. Masing-masing memiliki cakram atas mengilap, halus, hitam pekat, mula-mula datar lalu cekung dangkal dengan tepi sedikit terangkat, serta sisi kusam, cokelat karat gelap, berbulu-kasar halus. Tidak ada batang: pangkal yang menyempit duduk di retakan kulit kayu. Kancing muda membulat dan berbulu cokelat, dengan cakram hitam yang baru mulai membuka di puncak. Tubuh buah yang lebih tua mengerut dan berkeriput serta menjadi lebih liat dan elastis.",
+      "cap": "Tubuh buah berukuran 0,5–4 cm lebar dan biasanya sekitar 1 cm tinggi. Bagian subur atas adalah cakram mengilap, halus, hitam pekat, mula-mula datar, kemudian cawan dangkal dengan tepi sedikit terangkat. Sisi dan permukaan bawah kusam, cokelat karat gelap dan berbulu-kasar halus. Kancing yang berdekatan sering membentuk rumpun rapat yang muncul dari retakan kulit kayu.",
+      "hymenium": "Permukaan subur adalah cakram atas hitam yang halus dan mengilap. Ia tidak berinsang, berpori, atau bergigi, dan tidak memiliki bintil kecil yang terlihat pada beberapa jamur jeli hitam.",
+      "stipe": "Tidak ada batang. Tubuh buah menyempit menjadi pangkal pendek yang duduk di retakan kulit kayu.",
+      "flesh": "Daging tebal, bersifat karet dan jeli ketika basah, cokelat oker gelap, dan menjadi lebih liat serta elastis ketika mengering.",
+      "sporePrint": "Jejak spora sangat cokelat tua, hampir hitam. Setiap askus biasanya berisi delapan spora: empat atas berwarna cokelat tua dan berukuran 11–14 × 6–7 µm; empat bawah tidak berwarna dan lebih kecil, 5–7 × 2–4 µm.",
+      "habitat": "Tumbuh pada kulit kayu pohon daun yang ditebang, terutama oak, juga kastanye manis dan beech, dan lebih jarang abu. Di Eropa ia berbuah dari Agustus hingga Maret, paling sering pada musim gugur dan musim dingin.",
+      "uses": "Tidak dapat dimakan. Di Eropa umumnya dianggap tidak dapat dimakan dan tidak layak dikumpulkan sebagai makanan. Laporan Tiongkok tahun 1980 mengaitkan memakannya dengan peradangan kulit yang dipicu matahari. Ia dimakan di Tiongkok timur laut, tetapi katalog ini menganjurkan agar tidak memakannya.",
+      "confusion": "Exidia glandulosa membentuk kancing jeli hitam berbintil yang hitam di seluruh permukaan dan tidak memiliki sisi cokelat berbulu; jejak sporanya putih. Exidia nigricans membentuk lembaran hitam datar menyerupai otak, bukan cawan berbentuk gasing yang terpisah. Auricularia auricula-judae cokelat, berbentuk telinga dan bersifat karet, bukan hitam pekat dengan sisi cokelat berbulu. Daldinia concentrica dan Hypoxylon fragiforme adalah jamur kayu keras menyerupai arang, bukan kancing karet. Ascocoryne sarcoides adalah jeli ungu kecil.",
+      "notes": "Lebar tersimpan 0,5–4 cm adalah lebar tubuh buah; tinggi khas sekitar 1 cm hanya diuraikan dalam teks. Ciri lapangan yang paling berguna adalah cakram hitam halus mengilap berhadapan dengan sisi cokelat kasar, daging karet cokelat oker, dan jejak spora yang sangat gelap. Beberapa jamur jeli hitam yang tercatat dengan nama ini mungkin adalah Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un ascomicete saprofita che fruttifica in gruppi fitti sulla corteccia di querce abbattute, e anche su castagno e faggio, più raramente su frassino. I corpi fruttiferi freschi sono bottoni gommosi a forma di trottola, larghi 0,5–4 cm e alti circa 1 cm. Ciascuno ha un disco superiore liscio e lucido, nero pece, dapprima piano e poi poco cupolato con un orlo leggermente rialzato, e lati opachi, bruno ruggine scuro, finemente scabro-feltrati. Non c’è gambo: la base ristretta siede in una fessura della corteccia. I giovani bottoni sono arrotondati e feltrati di bruno, con il disco nero che sta appena aprendosi in cima. I corpi più vecchi si restringono e si raggrinziscono e diventano più coriacei ed elastici.",
+      "cap": "Il corpo fruttifero è largo 0,5–4 cm e tipicamente alto circa 1 cm. La parte fertile superiore è un disco liscio e lucido, nero pece, prima piano, poi una coppa poco profonda con orlo leggermente rialzato. I lati e la faccia inferiore sono opachi, bruno ruggine scuro e finemente scabro-feltrati. I bottoni vicini formano spesso grappoli fitti che spuntano dalle fessure della corteccia.",
+      "hymenium": "La superficie fertile è il disco superiore liscio e lucido, di colore nero. Non è lamellata, poroide né dentata, e manca delle piccole verruche visibili in alcuni funghi gelatinosi neri.",
+      "stipe": "Non c’è gambo. Il corpo si restringe in una breve base inserita in una fessura della corteccia.",
+      "flesh": "La carne è spessa, gommosa e gelatinosa da umida, bruno ocra scuro, e diventa più coriacea ed elastica essiccando.",
+      "sporePrint": "La sporata è bruno molto scuro, quasi nera. Ogni asco contiene tipicamente otto spore: le quattro superiori sono bruno scuro e misurano 11–14 × 6–7 µm; le quattro inferiori sono incolori e più piccole, 5–7 × 2–4 µm.",
+      "habitat": "Cresce sulla corteccia di latifoglie abbattute, soprattutto quercia, anche castagno e faggio, più raramente frassino. In Europa fruttifica da agosto a marzo, più spesso in autunno e in inverno.",
+      "uses": "Non commestibile. In Europa è generalmente considerato non commestibile e non vale la pena raccoglierlo come alimento. Un rapporto cinese del 1980 ha collegato il suo consumo a un’infiammazione cutanea scatenata dal sole. Viene mangiato nella Cina nord-orientale, ma questo catalogo sconsiglia di mangiarlo.",
+      "confusion": "Exidia glandulosa forma bottoni gelatinosi neri e verrucosi, neri su tutta la superficie e privi dei lati bruni feltrati; la sua sporata è bianca. Exidia nigricans forma lamine nere piatte, dall’aspetto cerebriforme, anziché coppe separate a forma di trottola. Auricularia auricula-judae è bruna, a forma di orecchio e gommosa, non nera pece con lati bruni feltrati. Daldinia concentrica e Hypoxylon fragiforme sono funghi del legno duri, dall’aspetto carbonioso, non bottoni gommosi. Ascocoryne sarcoides è una piccola gelatina porpora.",
+      "notes": "La larghezza memorizzata di 0,5–4 cm è la larghezza del corpo fruttifero; l’altezza tipica di circa 1 cm è descritta solo nel testo. I caratteri di campo più utili sono il disco nero liscio e lucido contrastato dai lati bruni scabri, la carne gommosa bruno ocra e la sporata molto scura. Alcuni funghi gelatinosi neri registrati sotto questo nome possono essere Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "伐採されたオークの樹皮に密集して発生し、甘栗やブナにも、まれにトネリコにも生じる腐生性の子嚢菌。新鮮な子実体はゴム質で独楽形のボタン状、幅 0.5–4 cm、高さ約 1 cm。上面は光沢のある平滑な漆黒の円盤で、初めは平ら、のちに浅く椀状になり縁がわずかに立ち上がる。側面はくすんだ暗いさび褐色で、細かくざらついたフェルト状。柄はなく、くびれた基部が樹皮の割れ目に収まる。若いボタンは丸みがあり褐色のフェルトに覆われ、黒い円盤が頂部でようやく開き始める。古い子実体は縮んでしわになり、より硬く弾力的になる。",
+      "cap": "子実体は幅 0.5–4 cm、高さは通常約 1 cm。生殖面のある上面は光沢のある平滑な漆黒の円盤で、初めは平ら、のちに縁がわずかに立ち上がった浅い椀になる。側面と下面はくすんだ暗いさび褐色で、細かくざらついたフェルト状。隣り合うボタンはしばしば密集した群れとなり、樹皮の割れ目から突き出す。",
+      "hymenium": "生殖面は平滑で光沢のある黒い上面の円盤である。ひだも管孔も刺もなく、一部の黒いゼリー状菌に見られる小さないぼもない。",
+      "stipe": "柄はない。子実体は短い基部に向かって細まり、樹皮の割れ目に座っている。",
+      "flesh": "肉は厚く、湿時はゴム質でゼリー状、暗い黄土褐色で、乾くとより硬く弾力的になる。",
+      "sporePrint": "胞子紋は非常に暗い褐色、ほとんど黒色。各子嚢には通常8個の胞子があり、上部の4個は暗褐色で大きさは 11–14 × 6–7 µm、下部の4個は無色で小さく、5–7 × 2–4 µm。",
+      "habitat": "伐採された広葉樹の樹皮上に生じ、特にオーク、また甘栗とブナ、まれにトネリコ。ヨーロッパでは8月から3月に発生し、秋から冬に最も多い。",
+      "uses": "食用不適。ヨーロッパでは一般に食用不適とされ、食用に採取する価値はない。1980年の中国の報告は、喫食を日光で誘発される皮膚炎と関連づけた。中国東北部では食用とされるが、本図鑑は食べないよう勧める。",
+      "confusion": "Exidia glandulosa はいぼ状の黒いゼリー質のボタンをなし、全体が黒くフェルト状の褐色側面を欠き、胞子紋は白い。Exidia nigricans は平たい脳状の黒いシートをなし、分かれた独楽形の椀ではない。Auricularia auricula-judae は褐色で耳形のゴム質であり、フェルト状の褐色側面をもつ漆黒ではない。Daldinia concentrica と Hypoxylon fragiforme は硬く炭素質の木材菌であり、ゴム質のボタンではない。Ascocoryne sarcoides は小さな紫色のゼリーである。",
+      "notes": "記録された幅 0.5–4 cm は子実体の幅であり、約 1 cm の典型的な高さは本文でのみ述べる。最も有用な野外形質は、ざらついた褐色側面と対比する平滑で光沢のある黒い円盤、ゴム質の黄土褐色の肉、および非常に暗い胞子紋である。この名で記録された黒いゼリー状菌の一部は Exidia である可能性がある。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1259907"
+      ],
+      "label": "ゴムタケ"
+    },
+    "ko": {
+      "description": "벌채된 참나무 나무껍질에 빽빽한 무리로 열매체를 만들고, 밤나무와 너도밤나무에도, 드물게는 물푸레나무에도 나는 부생성 자낭균이다. 신선한 자실체는 고무질이며 팽이 모양의 단추로, 너비 0.5–4 cm, 높이 약 1 cm이다. 각각은 윤기 있고 매끈한 칠흑색 윗면 원반을 가지며, 처음에는 평평하고 나중에는 가장자리가 약간 올라간 얕은 잔 모양이 되고, 옆면은 둔하고 짙은 녹슨 갈색이며 미세하게 꺼칠한 펠트질이다. 대는 없고, 좁아진 기부가 나무껍질 틈에 앉는다. 어린 단추는 둥글고 갈색 펠트질이며, 검은 원반이 꼭대기에서 겨우 열리기 시작한다. 오래된 자실체는 오그라들고 주름지며 더 질기고 탄력 있게 된다.",
+      "cap": "자실체는 너비 0.5–4 cm, 높이는 보통 약 1 cm이다. 윗부분의 실성면은 윤기 있고 매끈한 칠흑색 원반으로, 처음에는 평평하고 나중에 가장자리가 약간 올라간 얕은 잔이 된다. 옆면과 아랫면은 둔하고 짙은 녹슨 갈색이며 미세하게 꺼칠한 펠트질이다. 이웃한 단추들은 종종 빽빽한 무리를 이루어 나무껍질 틈에서 돋아난다.",
+      "hymenium": "실성면은 매끈하고 윤기 있는 검은 윗면 원반이다. 주름살이나 관공, 침이 없으며, 일부 검은 젤리 버섯에서 보이는 작은 사마귀도 없다.",
+      "stipe": "대가 없다. 자실체는 짧은 기부로 좁아지며 나무껍질 틈에 자리한다.",
+      "flesh": "살은 두껍고, 젖었을 때는 고무질이며 젤리같고, 짙은 황토갈색이며, 마르면 더 질기고 탄력 있게 된다.",
+      "sporePrint": "포자문은 매우 짙은 갈색, 거의 흑색이다. 각 자낭에는 보통 여덟 개의 포자가 있다. 위쪽 넷은 짙은 갈색이며 크기는 11–14 × 6–7 µm이고, 아래쪽 넷은 무색이고 더 작아 5–7 × 2–4 µm이다.",
+      "habitat": "벌채된 활엽수의 나무껍질, 특히 참나무, 또한 밤나무와 너도밤나무, 드물게는 물푸레나무에서 난다. 유럽에서는 8월부터 3월까지 열매체를 만들며, 가을과 겨울에 가장 흔하다.",
+      "uses": "식용 부적합. 유럽에서는 대체로 식용에 적합하지 않다고 보며 음식으로 채집할 가치가 없다. 1980년의 중국 보고는 섭취를 햇볕으로 유발된 피부염과 연관지었다. 중국 동북부에서는 먹지만, 이 도감은 먹지 말 것을 권한다.",
+      "confusion": "Exidia glandulosa는 사마귀 모양의 검은 젤리질 단추를 만들며 전체가 검고 펠트질의 갈색 옆면이 없으며 포자문은 하얗다. Exidia nigricans는 평평하고 뇌처럼 생긴 검은 막을 만들며, 따로 떨어진 팽이형 잔이 아니다. Auricularia auricula-judae는 갈색이고 귀 모양의 고무질이며, 펠트질 갈색 옆면을 지닌 칠흑색이 아니다. Daldinia concentrica와 Hypoxylon fragiforme는 단단한 탄소질의 목재 버섯이며 고무질 단추가 아니다. Ascocoryne sarcoides는 작은 자주색 젤리이다.",
+      "notes": "저장된 너비 0.5–4 cm는 자실체의 너비이며, 약 1 cm의 전형적인 높이는 본문에만 기술된다. 가장 유용한 야외 형질은 꺼칠한 갈색 옆면과 대비되는 매끈하고 윤기 있는 검은 원반, 고무질의 황토갈색 살, 그리고 매우 어두운 포자문이다. 이 이름으로 기록된 일부 검은 젤리 버섯은 Exidia일 수 있다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "고무버섯"
+    },
+    "lt": {
+      "description": "Saprotrofinis askomicetas, derantis tankiomis grupėmis ant nukirsto ąžuolo žievės, taip pat ant valgomojo kaštono ir buko, rečiau ant uosio. Švieži vaisiakūniai yra guminiai, vilkelio formos mygtukai, 0,5–4 cm pločio ir apie 1 cm aukščio. Kiekvienas turi blizgantį, lygų, piktai juodą viršutinį diską, iš pradžių plokščią, vėliau sekliai dubenėlio pavidalo su šiek tiek pakeltu kraštu, ir matinius, tamsiai rūdžių rudus, smulkiai šiurkščiai veltinius šonus. Koto nėra: siaurėjantis pagrindas sėdi žievės plyšyje. Jauni mygtukai apvalūs ir rudai veltiniai, juodasis diskas viršuje tik pradeda atsiverti. Senesni vaisiakūniai susitraukia, raukšlėjasi ir tampa kietesni bei elastingesni.",
+      "cap": "Vaisiakūnis yra 0,5–4 cm pločio ir paprastai apie 1 cm aukščio. Derlingoji viršutinė dalis yra blizgantis, lygus, piktai juodas diskas, pirmiausia plokščias, vėliau seklus dubenėlis su šiek tiek pakeltu kraštu. Šonai ir apatinė pusė matiniai, tamsiai rūdžių rudi ir smulkiai šiurkščiai veltiniai. Kaimyniniai mygtukai dažnai sudaro tankias kekes, išsiveržiančias pro žievės plyšius.",
+      "hymenium": "Derlingasis paviršius yra lygus, blizgantis juodas viršutinis diskas. Jis nėra lakštuotas, porėtas ar dygliuotas ir neturi smulkių karpelių, būdingų kai kuriems juodiesiems drebučių grybams.",
+      "stipe": "Koto nėra. Vaisiakūnis siaurėja į trumpą pagrindą, įsitaisiusį žievės plyšyje.",
+      "flesh": "Mėsa stora, drėgna būdama guminė ir drebutinė, tamsiai ochros ruda, džiūdama tampa kietesnė ir elastingesnė.",
+      "sporePrint": "Sporų milteliai labai tamsiai rudi, beveik juodi. Kiekviename askyje paprastai būna aštuonios sporos: viršutinės keturios tamsiai rudos ir matuoja 11–14 × 6–7 µm; apatinės keturios bespalvės ir mažesnės, 5–7 × 2–4 µm.",
+      "habitat": "Auga ant nukirstų lapuočių, ypač ąžuolo, taip pat valgomojo kaštono ir buko, rečiau uosio žievės. Europoje dera nuo rugpjūčio iki kovo, dažniausiai rudenį ir žiemą.",
+      "uses": "Nevalgomas. Europoje paprastai laikomas nevalgomu ir neverta rinkti maistui. 1980 m. Kinijos pranešimas siejo jo valgymą su saulės sukeltu odos uždegimu. Šiaurės rytų Kinijoje jis valgomas, tačiau šis katalogas pataria jo nevalgyti.",
+      "confusion": "Exidia glandulosa sudaro karpotus, juodus, drebutinius mygtukus, kurie visur juodi ir neturi veltinių rudų šonų; jos sporų milteliai balti. Exidia nigricans sudaro plokščias, smegenų pavidalo juodas plėves, o ne atskirus vilkelio formos dubenėlius. Auricularia auricula-judae ruda, ausies pavidalo ir guminė, ne piktai juoda su veltiniais rudais šonais. Daldinia concentrica ir Hypoxylon fragiforme yra kieti, anglies pavidalo medienos grybai, o ne guminiai mygtukai. Ascocoryne sarcoides yra mažas violetinis drebutis.",
+      "notes": "Išsaugotas 0,5–4 cm plotis yra vaisiakūnio plotis; būdingas apie 1 cm aukštis aprašomas tik tekste. Naudingiausi lauko požymiai yra lygus blizgantis juodas diskas prieš šiurkščius rudus šonus, guminė ochros ruda mėsa ir labai tamsūs sporų milteliai. Kai kurie šiuo vardu užfiksuoti juodieji drebučių grybai gali būti Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "Kislioji bulgarija"
+    },
+    "lv": {
+      "description": "Saprotrofs askomicēts, kas aug blīvās grupās uz nocirsta ozola mizas, arī uz ēdamā kastaņa un dižskābarža, retāk uz oša. Svaigi augļķermeņi ir gumijoti, vilciņa formas pogas 0,5–4 cm platumā un apmēram 1 cm augstumā. Katram ir spīdīgs, gluds, darvas melns augšējais disks, sākumā plakans, vēlāk sekls kausveida ar nedaudz paceltu malu, un matēti, tumši rūsganbrūni, sīki raupji-filcēti sāni. Kāta nav: sašaurinātais pamats sēž mizas plaisā. Jaunās pogas ir noapaļotas un brūni filcētas, un melnais disks virsotnē tikai sāk atvērties. Vecāki augļķermeņi saraujas un krunkojas un kļūst stingrāki un elastīgāki.",
+      "cap": "Augļķermenis ir 0,5–4 cm plats un parasti apmēram 1 cm augsts. Auglīgā augšdaļa ir spīdīgs, gluds, darvas melns disks, vispirms plakans, tad sekls kauss ar nedaudz paceltu malu. Sāni un apakšpuse ir matēti, tumši rūsganbrūni un sīki raupji-filcēti. Kaimiņu pogas bieži veido blīvus pudurus, kas izlaužas cauri mizas plaisām.",
+      "hymenium": "Auglīgā virsma ir gludais, spīdīgais melnais augšējais disks. Tas nav lapiņains, cauruļveida vai dzeloņains, un tam nav sīku kārpu, kādas redzamas dažām melnajām želejveida sēnēm.",
+      "stipe": "Kāta nav. Augļķermenis sašaurinās īsā pamatā, kas sēž mizas plaisā.",
+      "flesh": "Mīkstums ir biezs, mitrs – gumijots un želejveida, tumši okera brūns, un, žūstot, kļūst stingrāks un elastīgāks.",
+      "sporePrint": "Sporu pulveris ir ļoti tumši brūns, gandrīz melns. Katrā askā parasti ir astoņas sporas: augšējās četras ir tumši brūnas un mēra 11–14 × 6–7 µm; apakšējās četras ir bezkrāsainas un mazākas, 5–7 × 2–4 µm.",
+      "habitat": "Aug uz nocirstu lapkoku, īpaši ozola, arī ēdamā kastaņa un dižskābarža, retāk oša mizas. Eiropā aug no augusta līdz martam, visbiežāk rudenī un ziemā.",
+      "uses": "Neēdama. Eiropā to parasti uzskata par neēdamu, un to nav vērts vākt kā pārtiku. 1980. gada Ķīnas ziņojums saistīja tās ēšanu ar saules izraisītu ādas iekaisumu. Ziemeļaustrumu Ķīnā to ēd, bet šis katalogs iesaka to neēst.",
+      "confusion": "Exidia glandulosa veido kāpainas, melnas, želejveida pogas, kas viscaur ir melnas un bez filcētiem brūniem sāniem; tās sporu pulveris ir balts. Exidia nigricans veido plakanus, smadzeņu veida melnus pārklājumus, nevis atsevišķus vilciņa formas kausus. Auricularia auricula-judae ir brūna, ausveida un gumijota, nevis darvas melna ar filcētiem brūniem sāniem. Daldinia concentrica un Hypoxylon fragiforme ir cietas, oglei līdzīgas koksnes sēnes, nevis gumijotas pogas. Ascocoryne sarcoides ir maza violeta želeja.",
+      "notes": "Saglabātais platums 0,5–4 cm ir augļķermeņa platums; tipiskais augstums apmēram 1 cm ir aprakstīts tikai tekstā. Visnoderīgākās lauka pazīmes ir gludais spīdīgais melnais disks pret raupjajiem brūnajiem sāniem, gumijotais okera brūnais mīkstums un ļoti tumšais sporu pulveris. Dažas šajā vārdā reģistrētas melnās želejveida sēnes var būt Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "Ozolu (daudzveidīgā) melnkausene"
+    },
+    "nl": {
+      "description": "Een saprotrofe ascomyceet die in dichte groepjes vrucht op de schors van gevelde eik, en ook op tamme kastanje en beuk, minder vaak op es. Verse vruchtlichamen zijn rubberachtige, tolvormige knoppen van 0,5–4 cm breed en ongeveer 1 cm hoog. Elk heeft een glanzende, gladde, gitzwarte bovenste schijf, eerst plat en later ondiep komvormig met een licht verhoogde rand, en matte, donker roestbruine, fijn schurftige-viltige zijkanten. Er is geen steel: de versmalde basis zit in een schorsspleet. Jonge knoppen zijn afgerond en bruinviltig, met de zwarte schijf die bovenop pas begint te openen. Oudere vruchtlichamen krimpen en rimpelen en worden taaier en elastischer.",
+      "cap": "Het vruchtlichaam is 0,5–4 cm breed en typisch ongeveer 1 cm hoog. De fertiele bovenkant is een glanzende, gladde, gitzwarte schijf, eerst plat, daarna een ondiepe kom met licht verhoogde rand. De zijkanten en onderzijde zijn mat, donker roestbruin en fijn schurftig-viltig. Buurknoppen vormen vaak dichte trosjes die door scheuren in de schors barsten.",
+      "hymenium": "Het fertiele oppervlak is de gladde, glanzend zwarte bovenste schijf. Het is niet plaatjesvormig, buisjesvormig of getand, en mist de kleine wratten die bij sommige zwarte gelei-zwammen te zien zijn.",
+      "stipe": "Er is geen steel. Het vruchtlichaam versmalt tot een korte basis die in een schorsspleet zit.",
+      "flesh": "Het vlees is dik, in natte toestand rubberachtig en gelatineus, donker okerbruin, en wordt taaier en elastischer bij het drogen.",
+      "sporePrint": "De sporenafdruk is zeer donkerbruin, bijna zwart. Elke ascus bevat typisch acht sporen: de bovenste vier zijn donkerbruin en meten 11–14 × 6–7 µm; de onderste vier zijn kleurloos en kleiner, 5–7 × 2–4 µm.",
+      "habitat": "Hij groeit op de schors van gevelde loofbomen, vooral eik, ook tamme kastanje en beuk, en minder vaak es. In Europa vrucht hij van augustus tot maart, meestal in de herfst en winter.",
+      "uses": "Oneetbaar. In Europa wordt hij algemeen als oneetbaar beschouwd en is hij het verzamelen als voedsel niet waard. Een Chinees rapport uit 1980 koppelde het eten ervan aan door de zon uitgelokte huidontsteking. Hij wordt gegeten in Noordoost-China, maar deze catalogus raadt af hem te eten.",
+      "confusion": "Exidia glandulosa vormt wrattige, zwarte, gelatineuze knoppen die overal zwart zijn en de viltige bruine zijkanten missen; de sporenafdruk is wit. Exidia nigricans vormt platte, hersenachtige zwarte lagen in plaats van afzonderlijke tolvormige kommetjes. Auricularia auricula-judae is bruin, oortjesvormig en rubberachtig, niet gitzwart met viltige bruine zijkanten. Daldinia concentrica en Hypoxylon fragiforme zijn harde, koolachtige houtzwammen, geen rubberachtige knoppen. Ascocoryne sarcoides is een klein paars gelei.",
+      "notes": "De opgeslagen breedte van 0,5–4 cm is de breedte van het vruchtlichaam; de typische hoogte van ongeveer 1 cm wordt alleen in de tekst beschreven. De nuttigste veldkenmerken zijn de gladde glanzend zwarte schijf tegenover de schurftige bruine zijkanten, het rubberachtige okerbruine vlees en de zeer donkere sporenafdruk. Sommige zwarte gelei-zwammen die onder deze naam zijn opgetekend, kunnen Exidia zijn.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "Zwarte knoopzwam"
+    },
+    "no": {
+      "description": "En saprotrof sekksporesopp som frukter i tette grupper på barken av felt eik, og også på ekte kastanje og bøk, sjeldnere på ask. Ferske fruktlegemer er gummiaktige, snurreformede knapper 0,5–4 cm i tverrmål og omkring 1 cm høye. Hver har en blank, glatt, beksvart øvre skive, først flat og senere grunt skålformet med en lett hevet rand, og matte, mørkt rustbrune, fint skjørpete-filtet sider. Det er ingen stilk: den avsmalnede basisen sitter i en barkrevne. Unge knapper er avrundede og brunfiltete, med den svarte skiven som bare så vidt åpner seg øverst. Eldre fruktlegemer krymper og rynker og blir seigere og mer elastiske.",
+      "cap": "Fruktlegemet er 0,5–4 cm i tverrmål og typisk omkring 1 cm høyt. Den fertile toppen er en blank, glatt, beksvart skive, først flat, deretter en grunn skål med lett hevet rand. Sidene og undersiden er matte, mørkt rustbrune og fint skjørpete-filtete. Naboknapper danner ofte tette klynger som bryter fram gjennom sprekker i barken.",
+      "hymenium": "Den fertile overflaten er den glatte, blanke svarte øvre skiven. Den er verken skiveformet, rørformet eller pigget, og den mangler de små vortene som ses hos noen svarte gelésopper.",
+      "stipe": "Det er ingen stilk. Fruktlegemet avsmalner til en kort basis som sitter i en barkrevne.",
+      "flesh": "Kjøttet er tykt, gummiaktig og geléaktig i våt tilstand, mørkt okerbrunt, og blir seigere og mer elastisk når det tørker.",
+      "sporePrint": "Sporeavtrykket er svært mørkebrunt, nesten svart. Hver ascus inneholder typisk åtte sporer: de øverste fire er mørkebrune og måler 11–14 × 6–7 µm; de nederste fire er fargeløse og mindre, 5–7 × 2–4 µm.",
+      "habitat": "Den vokser på barken av felte lauvtrær, særlig eik, også ekte kastanje og bøk, og sjeldnere ask. I Europa frukter den fra august til mars, oftest gjennom høst og vinter.",
+      "uses": "Usiselig. Den regnes vanligvis som usiselig i Europa og er ikke verd å samle som mat. En kinesisk rapport fra 1980 knyttet inntak til solutløst hudbetennelse. Den spises i det nordøstlige Kina, men denne katalogen fraråder å spise den.",
+      "confusion": "Exidia glandulosa danner vortete, svarte, geléaktige knapper som er svarte over det hele og mangler de filtete brune sidene; sporeavtrykket er hvitt. Exidia nigricans danner flate, hjerneformede svarte lag snarere enn atskilte snurreformede skåler. Auricularia auricula-judae er brun, øreformet og gummiaktig, ikke beksvart med filtete brune sider. Daldinia concentrica og Hypoxylon fragiforme er harde, kullaktige vedboende sopper, ikke gummiaktige knapper. Ascocoryne sarcoides er en liten lilla gelé.",
+      "notes": "Den lagrede bredden på 0,5–4 cm er fruktlegemets bredde; den typiske høyden på omkring 1 cm beskrives bare i teksten. De nyttigste feltkjennetegnene er den glatte blanke svarte skiven mot de skjørpete brune sidene, det gummiaktige okerbrune kjøttet og det svært mørke sporeavtrykket. Noen svarte gelésopper registrert under dette navnet kan være Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "svart gelébeger"
+    },
+    "pl": {
+      "description": "Saprotroficzny workowiec, który owocnikuje w gęstych grupach na korze ściętego dębu, a także na kasztanie jadalnym i buku, rzadziej na jesionie. Świeże owocniki to gumowate, bączkowate guziki o szerokości 0,5–4 cm i wysokości około 1 cm. Każdy ma błyszczący, gładki, smołoczarny górny dysk, początkowo płaski, później płytko miseczkowaty z lekko uniesionym brzegiem, oraz matowe, ciemnordzawobrązowe, drobno szorstko-filcowate boki. Trzonu brak: zwężona nasada siedzi w szczelinie kory. Młode guziki są zaokrąglone i brązowo filcowate, z czarnym dyskiem, który dopiero zaczyna otwierać się na szczycie. Starsze owocniki kurczą się i marszczą oraz stają się twardsze i bardziej elastyczne.",
+      "cap": "Owocnik ma 0,5–4 cm szerokości i typowo około 1 cm wysokości. Płodna górna część to błyszczący, gładki, smołoczarny dysk, najpierw płaski, potem płytka miseczka z lekko uniesionym brzegiem. Boki i spód są matowe, ciemnordzawobrązowe i drobno szorstko-filcowate. Sąsiednie guziki często tworzą gęste skupienia wybijające się ze szczelin kory.",
+      "hymenium": "Powierzchnia zarodnionośna to gładki, błyszczący czarny górny dysk. Nie jest blaszkowata, rurkowata ani kolczasta i nie ma drobnych brodawek widocznych u niektórych czarnych grzybów galaretowatych.",
+      "stipe": "Trzonu brak. Owocnik zwęża się w krótką nasadę osiadłą w szczelinie kory.",
+      "flesh": "Miąższ jest gruby, w stanie wilgotnym gumowaty i galaretowaty, ciemnookrowobrązowy, a po wyschnięciu twardszy i bardziej elastyczny.",
+      "sporePrint": "Wysyp zarodników jest bardzo ciemnobrązowy, niemal czarny. Każdy worek zawiera typowo osiem zarodników: górne cztery są ciemnobrązowe i mierzą 11–14 × 6–7 µm; dolne cztery są bezbarwne i mniejsze, 5–7 × 2–4 µm.",
+      "habitat": "Rośnie na korze ściętych drzew liściastych, zwłaszcza dębu, także kasztana jadalnego i buka, rzadziej jesionu. W Europie owocnikuje od sierpnia do marca, najczęściej jesienią i zimą.",
+      "uses": "Niejadalna. W Europie uważana jest zazwyczaj za niejadalną i nie warto jej zbierać jako pokarmu. Chiński raport z 1980 roku powiązał jej spożycie z zapaleniem skóry wywołanym słońcem. Jest spożywana w północno-wschodnich Chinach, ale ten katalog odradza jej jedzenie.",
+      "confusion": "Exidia glandulosa tworzy brodawkowate, czarne, galaretowate guziki, czarne na całej powierzchni i pozbawione filcowatych brązowych boków; jej wysyp zarodników jest biały. Exidia nigricans tworzy płaskie, mózgokształtne czarne powłoki, a nie oddzielne bączkowate miseczki. Auricularia auricula-judae jest brązowa, uszkowata i gumowata, nie smołoczarna z filcowatymi brązowymi bokami. Daldinia concentrica i Hypoxylon fragiforme to twarde, węgliste grzyby nadrzewne, nie gumowate guziki. Ascocoryne sarcoides to mały fioletowy galaretowaty grzyb.",
+      "notes": "Zapisana szerokość 0,5–4 cm to szerokość owocnika; typowa wysokość około 1 cm opisana jest tylko w tekście. Najużyteczniejsze cechy terenowe to gładki błyszczący czarny dysk na tle szorstkich brązowych boków, gumowaty okrowobrązowy miąższ i bardzo ciemny wysyp zarodników. Niektóre czarne grzyby galaretowate zapisane pod tą nazwą mogą być Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "Prószyk brudzący"
+    },
+    "pt": {
+      "description": "Um ascomicete saprófito que frutifica em grupos densos na casca de carvalhos abatidos, e também no castanheiro e na faia, menos frequentemente no freixo. Os corpos frutíferos frescos são botões borrachosos, em forma de pião, com 0,5–4 cm de largura e cerca de 1 cm de altura. Cada um tem um disco superior liso e brilhante, negro azeviche, primeiro plano e depois pouco acopado com um bordo ligeiramente elevado, e lados foscos, pardo-ferrugem escuros, finamente áspero-afeltrados. Não há pé: a base estreita assenta numa fenda da casca. Os botões jovens são arredondados e afeltrados de pardo, com o disco negro apenas a começar a abrir no topo. Os corpos mais velhos encolhem e enrugam e tornam-se mais duros e elásticos.",
+      "cap": "O corpo frutífero tem 0,5–4 cm de largura e tipicamente cerca de 1 cm de altura. A parte fértil superior é um disco liso e brilhante, negro azeviche, primeiro plano, depois uma taça pouco profunda com bordo ligeiramente elevado. Os lados e a face inferior são foscos, pardo-ferrugem escuros e finamente áspero-afeltrados. Os botões vizinhos formam muitas vezes cachos densos que rebentam pelas fendas da casca.",
+      "hymenium": "A superfície fértil é o disco superior liso e brilhante, de cor negra. Não é laminar, poróide nem dentada, e carece das pequenas verrugas visíveis em alguns fungos gelatinosos negros.",
+      "stipe": "Não há pé. O corpo estreita-se numa base curta assente numa fenda da casca.",
+      "flesh": "A carne é espessa, borrachosa e gelatinosa quando húmida, ocre-parda escura, e torna-se mais dura e elástica ao secar.",
+      "sporePrint": "A esporada é pardo muito escuro, quase negra. Cada asco contém tipicamente oito esporos: os quatro superiores são pardo-escuros e medem 11–14 × 6–7 µm; os quatro inferiores são incolores e mais pequenos, 5–7 × 2–4 µm.",
+      "habitat": "Cresce na casca de folhosas abatidas, sobretudo carvalho, também castanheiro e faia, e menos frequentemente freixo. Na Europa frutifica de agosto a março, mais frequentemente no outono e no inverno.",
+      "uses": "Não comestível. Na Europa é geralmente considerada não comestível e não vale a pena colhê-la como alimento. Um relatório chinês de 1980 associou o seu consumo a uma inflamação da pele desencadeada pelo sol. É comida no nordeste da China, mas este catálogo aconselha a não a comer.",
+      "confusion": "Exidia glandulosa forma botões gelatinosos negros e verrugosos, negros em toda a superfície e sem os lados pardos afeltrados; a sua esporada é branca. Exidia nigricans forma lâminas negras planas, de aspeto cerebral, em vez de taças separadas em forma de pião. Auricularia auricula-judae é parda, em forma de orelha e borrachosa, não negra azeviche com lados pardos afeltrados. Daldinia concentrica e Hypoxylon fragiforme são fungos lenhosos duros, de aspeto carbonoso, não botões borrachosos. Ascocoryne sarcoides é uma pequena geleia púrpura.",
+      "notes": "A largura armazenada de 0,5–4 cm é a largura do corpo frutífero; a altura típica de cerca de 1 cm é descrita apenas no texto. Os caracteres de campo mais úteis são o disco negro liso e brilhante contrastando com os lados pardos ásperos, a carne borrachosa ocre-parda e a esporada muito escura. Alguns fungos gelatinosos negros registados sob este nome podem ser Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Un ascomicet saprofit care fructifică în grupuri dese pe scoarța stejarilor doborâți, precum și pe castan și fag, mai rar pe frasin. Corpurile de fructificație proaspete sunt nasturi cauciucoși, în formă de titirez, de 0,5–4 cm lățime și circa 1 cm înălțime. Fiecare are un disc superior lucios, neted, negru de smoală, mai întâi plat, apoi puțin cupulat, cu o margine ușor ridicată, și flancuri mate, brun-ruginii închise, fin aspru-pâsloase. Nu există picior: baza îngustată stă într-o crăpătură a scoarței. Nasturii tineri sunt rotunjiți și pâsloși-bruni, cu discul negru abia începând să se deschidă la vârf. Corpurile mai bătrâne se contractă și se încrețesc și devin mai tari și mai elastice.",
+      "cap": "Corpul de fructificație are 0,5–4 cm lățime și de obicei circa 1 cm înălțime. Partea fertilă superioară este un disc lucios, neted, negru de smoală, întâi plat, apoi o cupă puțin adâncă, cu marginea ușor ridicată. Flancurile și fața inferioară sunt mate, brun-ruginii închise și fin aspru-pâsloase. Nasturii vecini formează adesea ciorchini deși care ies prin crăpăturile scoarței.",
+      "hymenium": "Suprafața fertilă este discul superior neted și lucios, de culoare neagră. Nu este lamelată, poroidă sau dințată și nu are verucile mici văzute la unii fungi gelatinoși negri.",
+      "stipe": "Nu există picior. Corpul se îngustează într-o bază scurtă așezată într-o crăpătură a scoarței.",
+      "flesh": "Carnea este groasă, cauciucoasă și gelatinoasă când e umedă, ocru-brună închisă, și devine mai tare și mai elastică pe măsură ce se usucă.",
+      "sporePrint": "Sporada este brun foarte închis, aproape neagră. Fiecare asca conține de obicei opt spori: cei patru superiori sunt bruni închiși și măsoară 11–14 × 6–7 µm; cei patru inferiori sunt incolori și mai mici, 5–7 × 2–4 µm.",
+      "habitat": "Crește pe scoarța foioaselor doborâte, mai ales stejar, de asemenea castan și fag, mai rar frasin. În Europa fructifică din august până în martie, cel mai adesea toamna și iarna.",
+      "uses": "Necomestibilă. În Europa este considerată în general necomestibilă și nu merită culeasă ca aliment. Un raport chinez din 1980 a legat consumul ei de o inflamație a pielii declanșată de soare. Este mâncată în nord-estul Chinei, dar acest catalog sfătuiește să nu fie mâncată.",
+      "confusion": "Exidia glandulosa formează nasturi gelatinoși negri și verucoși, negri pe toată suprafața și fără flancurile brune pâsloase; sporada ei este albă. Exidia nigricans formează pături negre plate, cu aspect cerebral, în loc de cupe separate în formă de titirez. Auricularia auricula-judae este brună, în formă de ureche și cauciucoasă, nu neagră de smoală cu flancuri brune pâsloase. Daldinia concentrica și Hypoxylon fragiforme sunt ciuperci de lemn dure, cu aspect carbonos, nu nasturi cauciucoși. Ascocoryne sarcoides este o jeleu violet mică.",
+      "notes": "Lățimea stocată de 0,5–4 cm este lățimea corpului de fructificație; înălțimea tipică de circa 1 cm este descrisă doar în text. Cele mai utile caractere de teren sunt discul negru neted și lucios contrastând cu flancurile brune aspre, carnea cauciucoasă ocru-brună și sporada foarte închisă. Unii fungi gelatinoși negri înregistrați sub acest nume pot fi Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Сапротрофный аскомицет, плодоносящий густыми группами на коре срубленного дуба, а также на каштане посевном и буке, реже на ясенях. Свежие плодовые тела — резинистые, волчкообразные пуговки шириной 0,5–4 см и высотой около 1 см. У каждой блестящий, гладкий, иссиня-чёрный верхний диск, сначала плоский, затем неглубоко чашевидный со слегка приподнятым краем, и тусклые, тёмно ржаво-коричневые, мелко шероховато-войлочные бока. Ножки нет: суженное основание сидит в трещине коры. Молодые пуговки округлые и коричнево-войлочные, чёрный диск лишь начинает открываться на вершине. Более старые плодовые тела ссыхаются и морщатся и становятся более жёсткими и эластичными.",
+      "cap": "Плодовое тело 0,5–4 см в ширину и обычно около 1 см в высоту. Плодущая верхняя часть — блестящий, гладкий, иссиня-чёрный диск, сначала плоский, затем неглубокая чаша со слегка приподнятым краем. Бока и нижняя сторона тусклые, тёмно ржаво-коричневые и мелко шероховато-войлочные. Соседние пуговки часто образуют густые скопления, прорывающиеся из трещин коры.",
+      "hymenium": "Плодущая поверхность — гладкий блестящий чёрный верхний диск. Он не пластинчатый, не трубчатый и не зубчатый и лишён мелких бородавок, свойственных некоторым чёрным студенистым грибам.",
+      "stipe": "Ножки нет. Плодовое тело сужается в короткое основание, сидящее в трещине коры.",
+      "flesh": "Мякоть толстая, во влажном состоянии резинистая и студенистая, тёмно охристо-коричневая, при высыхании становится более жёсткой и эластичной.",
+      "sporePrint": "Споровый порошок очень тёмно-коричневый, почти чёрный. В каждой сумке обычно восемь спор: верхние четыре тёмно-коричневые и размером 11–14 × 6–7 µm; нижние четыре бесцветные и мельче, 5–7 × 2–4 µm.",
+      "habitat": "Растёт на коре срубленных лиственных деревьев, особенно дуба, также каштана посевного и бука, реже ясеня. В Европе плодоносит с августа по март, чаще всего осенью и зимой.",
+      "uses": "Несъедобен. В Европе обычно считается несъедобным и не стоит сбора в пищу. Китайский отчёт 1980 года связал его употребление с воспалением кожи, вызванным солнцем. Его едят на северо-востоке Китая, но этот каталог советует его не есть.",
+      "confusion": "Exidia glandulosa образует бородавчатые чёрные студенистые пуговки, чёрные со всех сторон и без войлочных коричневых боков; её споровый порошок белый. Exidia nigricans образует плоские мозговидные чёрные плёнки, а не отдельные волчкообразные чашечки. Auricularia auricula-judae коричневая, уховидная и резинистая, не иссиня-чёрная с войлочными коричневыми боками. Daldinia concentrica и Hypoxylon fragiforme — твёрдые, углистые древесные грибы, а не резинистые пуговки. Ascocoryne sarcoides — маленькое пурпурное желе.",
+      "notes": "Сохранённая ширина 0,5–4 см — это ширина плодового тела; типичная высота около 1 см описана только в тексте. Наиболее полезные полевые признаки — гладкий блестящий чёрный диск на фоне шероховатых коричневых боков, резинистая охристо-коричневая мякоть и очень тёмный споровый порошок. Некоторые чёрные студенистые грибы, записанные под этим именем, могут быть Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "Булгария пачкающая"
+    },
+    "sk": {
+      "description": "Saprotrófna vreckatá huba, ktorá plodí v hustých skupinách na kôre pokácaného duba, tiež na gaštane jedlom a buku, zriedkavejšie na jaseni. Čerstvé plodnice sú gumovité, kužeľovité gombíky široké 0,5–4 cm a vysoké asi 1 cm. Každá má lesklý, hladký, uhlovo čierny horný disk, spočiatku plochý a neskôr plytko misovitý s mierne zdvihnutým okrajom, a matné, tmavo hrdzavohnedé, jemne šupinkato-plstnaté boky. Hlúbik chýba: zúžená báza sedí v štrbine kôry. Mladé gombíky sú zaoblené a hnedoplstnaté, s čiernym diskom, ktorý sa na vrchole iba začína otvárať. Staršie plodnice sa zmenšujú, vráskavejú a stávajú sa tužšími a elastickejšími.",
+      "cap": "Plodnica je široká 0,5–4 cm a typicky vysoká asi 1 cm. Výtrusorodý vrchol je lesklý, hladký, uhlovo čierny disk, najprv plochý, potom plytká miska s mierne zdvihnutým okrajom. Boky a spodná strana sú matné, tmavo hrdzavohnedé a jemne šupinkato-plstnaté. Susedné gombíky často tvoria husté chumáče prerážajúce trhliny v kôre.",
+      "hymenium": "Výtrusorodý povrch je hladký, lesklý čierny horný disk. Nie je lupeňovitý, rúrkovitý ani ostňovitý a chýbajú mu drobné bradavky aké majú niektoré čiernych rosolovitých húb.",
+      "stipe": "Hlúbik chýba. Plodnica sa zužuje do krátkej bázy usadenej v štrbine kôry.",
+      "flesh": "Dužina je hrubá, za vlhka gumovitá a rosolovitá, tmavo okrovo hnedá; po zaschnutí tužšia a elastickejšia.",
+      "sporePrint": "Výtrusný prach je veľmi tmavohnedý, takmer čierny. Vrecko typicky obsahuje osem výtrusov: horné štyri sú tmavohnedé a merajú 11–14 × 6–7 µm; dolné štyri sú bezfarebné a menšie, 5–7 × 2–4 µm.",
+      "habitat": "Rastie na kôre pokácaných listnáčov, predovšetkým duba, tiež gaštana jedlého a buka, zriedkavejšie jasene. V Európe plodí od augusta do marca, najčastejšie na jeseň a v zime.",
+      "uses": "Nejedlá. V Európe sa spravidla považuje za nejedlú a na zber ako jedlo nestojí. Čínska správa z roku 1980 spojila jej jedenie so zápalom kože vyvolaným slnkom. V severovýchodnej Číne sa konzumuje, ale tento katalóg od jedenia odrádza.",
+      "confusion": "Exidia glandulosa tvorí bradavčité, čierne, rosolovité gombíky, ktoré sú čierne po celom povrchu a nemajú plstnaté hnedé boky; jej výtrusný prach je biely. Exidia nigricans tvorí ploché, mozgovité čierne povlaky, nie oddelené kužeľovité misky. Auricularia auricula-judae je hnedá, uchovitá a gumovitá, nie uhlovo čierna s plstnatými hnedými bokmi. Daldinia concentrica a Hypoxylon fragiforme sú tvrdé, uhlíkovité drevné huby, nie gumovité gombíky. Ascocoryne sarcoides je drobný fialový rosoľ.",
+      "notes": "Uložená šírka 0,5–4 cm je šírka plodnice; typická výška asi 1 cm je opísaná len v texte. Najužitočnejšími znakmi v teréne sú hladký lesklý čierny disk oproti šupinkato-plstnatým hnedým bokom, gumovitá okrovo hnedá dužina a veľmi tmavý výtrusný prach. Niektoré čierne rosolovité huby zaznamenané pod týmto menom môžu byť Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2577614/vernacularNames",
+        "https://www.inaturalist.org/taxa/83419",
+        "https://www.nahuby.sk/",
+        "https://fotonet.sk/atlas/fungi_huby/bulgaria-inquinans"
+      ],
+      "label": "bulgária čierna"
+    },
+    "sl": {
+      "description": "Saprotofni askomicet, ki trosi v gostih skupinah na lubju posekanega hrasta, tudi na pravi kostanju in bukvi, redkeje na jesenu. Sveža trosišča so gumijasti, vrtavkasti gumbi širine 0,5–4 cm in višine okoli 1 cm. Vsak ima sijajen, gladek, pečeno črn zgornji disk, sprva raven, pozneje plitvo skledast z rahlo dvignjenim robom, in mat, temno rjasto rjave, fino hrapavo-filcaste boke. Beta ni: zožena baza sedi v razpoki lubja. Mladi gumbi so zaobljeni in rjavofilcasti, s črnim diskom, ki se na vrhu šele začenja odpirati. Starejša trosišča se skrčijo in nagubajo ter postanejo bolj žilava in elastična.",
+      "cap": "Trosišče je široko 0,5–4 cm in tipično visoko okoli 1 cm. Trosna zgornja stran je sijajen, gladek, pečeno črn disk, najprej raven, nato plitva skleda z rahlo dvignjenim robom. Boki in spodnja stran so mat, temno rjasto rjavi in fino hrapavo-filcasti. Sosednji gumbi pogosto tvorijo goste šope, ki izbijajo iz razpok lubja.",
+      "hymenium": "Trosna površina je gladek, sijajen črn zgornji disk. Ni lističasta, cevasta ali bodicasta in nima drobnih bradavic, ki jih vidimo pri nekaterih črnih želejevskih gobah.",
+      "stipe": "Beta ni. Trosišče se zoži v kratko bazo, nameščeno v razpoki lubja.",
+      "flesh": "Meso je debelo, v mokrem gumijasto in želejevsko, temno okrasto rjavo, in pri sušenju postane bolj žilavo in elastično.",
+      "sporePrint": "Trosni prah je zelo temno rjav, skoraj črn. Vsak askus tipično vsebuje osem trosov: zgornji štirje so temno rjavi in merijo 11–14 × 6–7 µm; spodnji štirje so brezbarvni in manjši, 5–7 × 2–4 µm.",
+      "habitat": "Raste na lubju posekanih listavcev, zlasti hrasta, tudi pravega kostanja in bukve, redkeje jesena. V Evropi trosi od avgusta do marca, najpogosteje jeseni in pozimi.",
+      "uses": "Neužitna. V Evropi velja na splošno za neužitno in ni vredna nabiranja za hrano. Kitajsko poročilo iz leta 1980 je njeno uživanje povezalo z vnetjem kože, ki ga sproži sonce. V severovzhodni Kitajski jo jedo, vendar ta katalog odsvetuje uživanje.",
+      "confusion": "Exidia glandulosa tvori bradavičaste, črne, želejevske gumbe, ki so črni po vsej površini in nimajo filcastih rjavih bokov; njen trosni prah je bel. Exidia nigricans tvori ploske, možganaste črne prevleke, ne ločenih vrtavkastih skledic. Auricularia auricula-judae je rjava, ušesaste oblike in gumijasta, ne pečeno črna s filcastimi rjavimi boki. Daldinia concentrica in Hypoxylon fragiforme sta trdi, ogljikovi lesni gobi, ne gumijasti gumbi. Ascocoryne sarcoides je droben vijoličast žele.",
+      "notes": "Shranjena širina 0,5–4 cm je širina trosišča; tipična višina okoli 1 cm je opisana samo v besedilu. Najuporabnejši terenski znaki so gladek sijajen črn disk proti hrapavim rjavim bokom, gumijasto okrasto rjavo meso in zelo temen trosni prah. Nekatere črne želejevske gobe, zabeležene pod tem imenom, so lahko Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "nečedna bolgarka"
+    },
+    "sr": {
+      "description": "Сапротрофни аскомицет који плодоноси у густим групама на кори посеченог храста, као и на питомом кестену и букви, ређе на јасену. Свежа плодоносна тела су гумена, чуњаста дугмад ширине 0,5–4 cm и висине око 1 cm. Свако има сјајан, гладак, јет-црни горњи диск, најпре раван па затим плитко зделаст са благо уздигнутим рубом, и мат, тамно рђавосмеђе, фино храпаво-филцасте бокове. Стручка нема: сужена база седи у пукотини коре. Млада дугмад су заобљена и смеђефилцаста, са црним диском који се на врху тек почиње отварати. Старија тела се скупљају и наборају и постају жилавија и еластичнија.",
+      "cap": "Плодоносно тело је широко 0,5–4 cm и типично високо око 1 cm. Плодна горња страна је сјајан, гладак, јет-црни диск, најпре раван, затим плитка здела са благо уздигнутим рубом. Бокови и доња страна су мат, тамно рђавосмеђи и фино храпаво-филцасти. Суседна дугмад често чине густе скупине које избијају из пукотина коре.",
+      "hymenium": "Плодна површина је гладак, сјајан црни горњи диск. Није листићава, цеваста ни зупчаста и нема ситних брадавица какве се виде код неких црних желе гљива.",
+      "stipe": "Стручка нема. Плодоносно тело се сужава у кратку базу смештену у пукотини коре.",
+      "flesh": "Месо је дебело, у влажном стању гумено и желеасто, тамно окерастосмеђе, а сушењем постаје жилавије и еластичније.",
+      "sporePrint": "Отисак спора је врло тамносмеђ, готово црн. Сваки аскус типично садржи осам спора: горње четири су тамносмеђе и мере 11–14 × 6–7 µm; доње четири су безбојне и мање, 5–7 × 2–4 µm.",
+      "habitat": "Расте на кори посечених лишћара, нарочито храста, такође питомог кестена и букве, ређе јасена. У Европи плодоноси од августа до марта, најчешће у јесен и зиму.",
+      "uses": "Нејестива. У Европи се уопште сматра нејестивом и није вредна сакупљања као храна. Кинески извештај из 1980. повезао је њено једење са упалом коже изазваном сунцем. Једе се у североисточној Кини, али овај каталог саветује да се не једе.",
+      "confusion": "Exidia glandulosa гради брадавичаста, црна, желеаста дугмад која су црна по целој површини и немају филцасте смеђе бокове; њен отисак спора је бео. Exidia nigricans гради равне, мозговите црне превлаке, а не одвојене чуњасте зделице. Auricularia auricula-judae је смеђа, ушаста и гумена, није јет-црна са филцастим смеђим боковима. Daldinia concentrica и Hypoxylon fragiforme су чврсте, угљеничне гљиве дрвета, а не гумена дугмад. Ascocoryne sarcoides је мали љубичасти желе.",
+      "notes": "Сачувана ширина 0,5–4 cm је ширина плодоносног тела; типична висина око 1 cm описана је само у тексту. Најкориснија теренска обележја су гладак сјајан црни диск наспрам храпавих смеђих бокова, гумено окерастосмеђе месо и врло таман отисак спора. Неке црне желе гљиве забележене под овим именом могу бити Exidia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En saprotrof sporsäckssvamp som fruktar i täta grupper på barken av fälld ek, och även på äkta kastanj och bok, mer sällan på ask. Färska fruktkroppar är gummiliknande, snurrformade knappar 0,5–4 cm i diameter och omkring 1 cm höga. Var och en har en blank, slät, becksvart övre skiva, först platt och senare grunt skålformad med en något upphöjd kant, och matta, mörkt rostbruna, fint skrovligt-filtade sidor. Det finns ingen fot: den avsmalnade basen sitter i en barksprecka. Unga knappar är avrundade och brunfiltade, med den svarta skivan som bara precis börjar öppna sig upptill. Äldre fruktkroppar skrumpnar och rynkas och blir segare och mer elastiska.",
+      "cap": "Fruktkroppen är 0,5–4 cm i diameter och typiskt omkring 1 cm hög. Den fertila toppen är en blank, slät, becksvart skiva, först platt, sedan en grund skål med något upphöjd kant. Sidorna och undersidan är matta, mörkt rostbruna och fint skrovligt-filtade. Grannknappar bildar ofta täta klungor som bryter fram genom sprickor i barken.",
+      "hymenium": "Den fertila ytan är den släta, blanka svarta övre skivan. Den är varken skivformad, rörformad eller taggig, och den saknar de små vårtorna som syns hos vissa svarta gelésvampar.",
+      "stipe": "Det finns ingen fot. Fruktkroppen avsmalnar till en kort bas som sitter i en barksprecka.",
+      "flesh": "Köttet är tjockt, gummiliknande och geléartat i vått tillstånd, mörkt ockrabrun, och blir segare och mer elastiskt när det torkar.",
+      "sporePrint": "Sporavtrycket är mycket mörkbrunt, nästan svart. Varje ascus innehåller typiskt åtta sporer: de övre fyra är mörkbruna och mäter 11–14 × 6–7 µm; de nedre fyra är färglösa och mindre, 5–7 × 2–4 µm.",
+      "habitat": "Den växer på barken av fällda lövträd, särskilt ek, även äkta kastanj och bok, och mer sällan ask. I Europa fruktar den från augusti till mars, oftast under höst och vinter.",
+      "uses": "Oätlig. Den betraktas i allmänhet som oätlig i Europa och är inte värd att samla som mat. En kinesisk rapport från 1980 kopplade intag till solutlöst hudinflammation. Den äts i nordöstra Kina, men denna katalog avråder från att äta den.",
+      "confusion": "Exidia glandulosa bildar vårtiga, svarta, geléartade knappar som är svarta överallt och saknar de filtade bruna sidorna; sporavtrycket är vitt. Exidia nigricans bildar platta, hjärnlika svarta skikt snarare än skilda snurrformade skålar. Auricularia auricula-judae är brun, öronformad och gummiliknande, inte becksvart med filtade bruna sidor. Daldinia concentrica och Hypoxylon fragiforme är hårda, kolartade vedlevande svampar, inte gummiliknande knappar. Ascocoryne sarcoides är en liten lila gelé.",
+      "notes": "Den lagrade bredden på 0,5–4 cm är fruktkroppens bredd; den typiska höjden på omkring 1 cm beskrivs bara i texten. De mest användbara fältkännetecknen är den släta blanka svarta skivan mot de skrovliga bruna sidorna, det gummiliknande ockrabruna köttet och det mycket mörka sporavtrycket. Vissa svarta gelésvampar registrerade under detta namn kan vara Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "limsvamp"
+    },
+    "tr": {
+      "description": "Kesilmiş meşe kabuğunda sık kümeler halinde meyve veren, ayrıca tatlı kestane ve kayında, daha seyrek olarak dişbudakta görülen saprofit bir askomiset. Taze meyve gövdeleri lastiksi, topaç biçimli düğmelerdir, 0,5–4 cm genişliğinde ve yaklaşık 1 cm yüksekliğindedir. Her birinin parlak, düz, zifiri siyah üst diski vardır; önce yassı, sonra hafif kalkık kenarlı sığ kase şeklindedir ve yanlar mat, koyu pas kahverengisi, ince pürüzlü-keçelidir. Sap yoktur: daralan taban kabuk çatlağında oturur. Genç düğmeler yuvarlak ve kahverengi keçelidir; siyah disk tepede henüz açılmaya başlar. Yaşlı meyve gövdeleri büzülür, buruşur ve daha sert ve esnek olur.",
+      "cap": "Meyve gövdesi 0,5–4 cm genişliğinde ve tipik olarak yaklaşık 1 cm yüksekliğindedir. Üstteki verimli kısım parlak, düz, zifiri siyah bir disktir; önce yassı, sonra hafif kalkık kenarlı sığ bir kasedir. Yanlar ve alt yüz mat, koyu pas kahverengisi ve ince pürüzlü-keçelidir. Komşu düğmeler çoğu kez kabuk çatlaklarından fırlayan sık kümeler oluşturur.",
+      "hymenium": "Verimli yüzey düz, parlak siyah üst disktir. Lamelli, gözenekli veya dişli değildir ve bazı siyah jöle mantarlarında görülen küçük siğilleri taşımaz.",
+      "stipe": "Sap yoktur. Meyve gövdesi kabuk çatlağında oturan kısa bir tabana daralır.",
+      "flesh": "Et kalındır, ıslakken lastiksi ve jölemsidir, koyu okrumsu kahverengidir ve kuruyunca daha sert ve esnek olur.",
+      "sporePrint": "Spor izi çok koyu kahverengi, neredeyse siyahtır. Her askus tipik olarak sekiz spor içerir: üstteki dört koyu kahverengidir ve 11–14 × 6–7 µm ölçülüdür; alttaki dört renksiz ve daha küçüktür, 5–7 × 2–4 µm.",
+      "habitat": "Kesilmiş yapraklı ağaçların, özellikle meşenin, ayrıca tatlı kestane ve kayının, daha seyrek olarak dişbudak kabuğunda yetişir. Avrupa’da Ağustos’tan Mart’a kadar meyve verir, en sık sonbahar ve kışın.",
+      "uses": "Yenmez. Avrupa’da genellikle yenmez kabul edilir ve yiyecek olarak toplanmaya değmez. 1980 tarihli bir Çin raporu, yenmesini güneşin tetiklediği deri iltihabına bağlamıştır. Kuzeydoğu Çin’de yenir, ancak bu katalog yenmemesini önerir.",
+      "confusion": "Exidia glandulosa siğilli, siyah, jölemsi düğmeler oluşturur; her yanı siyahtır ve keçeli kahverengi yanları yoktur; spor izi beyazdır. Exidia nigricans düz, beyin gibi siyah tabakalar oluşturur, ayrı topaç biçimli kaseler değil. Auricularia auricula-judae kahverengi, kulak biçimli ve lastiksidir, keçeli kahverengi yanlı zifiri siyah değildir. Daldinia concentrica ve Hypoxylon fragiforme sert, kömürsü odun mantarlarıdır, lastiksi düğmeler değil. Ascocoryne sarcoides küçük mor bir jöledir.",
+      "notes": "Saklanan 0,5–4 cm genişlik meyve gövdesinin genişliğidir; yaklaşık 1 cm’lik tipik yükseklik yalnızca metinde anlatılır. En yararlı arazi karakterleri, pürüzlü kahverengi yanlara karşı düz parlak siyah disk, lastiksi okrumsu kahverengi et ve çok koyu spor izidir. Bu ad altında kaydedilmiş bazı siyah jöle mantarları Exidia olabilir.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419"
+      ],
+      "label": "Bulgar Mantarı"
+    },
+    "uk": {
+      "description": "Сапротрофний аскоміцет, що плодоносить густими групами на корі зрубаного дуба, а також на каштані їстівному та буку, рідше на ясені. Свіжі плодові тіла — гумові, дзиґоподібні ґудзики завширшки 0,5–4 см і заввишки близько 1 см. Кожне має блискучий, гладкий, смоляно-чорний верхній диск, спочатку плаский, пізніше неглибоко чашоподібний зі злегка піднятим краєм, і тьмяні, темно іржаво-коричневі, дрібно шорстко-повстяні боки. Ніжки немає: звужена основа сидить у тріщині кори. Молоді ґудзики округлі й коричнево-повстяні, чорний диск лише починає відкриватися на верхівці. Старіші плодові тіла зсихаються і зморщуються та стають жорсткішими й еластичнішими.",
+      "cap": "Плодове тіло завширшки 0,5–4 см і зазвичай заввишки близько 1 см. Плідна верхня частина — блискучий, гладкий, смоляно-чорний диск, спочатку плаский, потім неглибока чаша зі злегка піднятим краєм. Боки й нижня поверхня тьмяні, темно іржаво-коричневі й дрібно шорстко-повстяні. Сусідні ґудзики часто утворюють густі скупчення, що прориваються з тріщин кори.",
+      "hymenium": "Плідна поверхня — гладкий блискучий чорний верхній диск. Він не пластинчастий, не трубчастий і не зубчастий і не має дрібних бородавок, властивих деяким чорним драглистим грибам.",
+      "stipe": "Ніжки немає. Плодове тіло звужується в коротку основу, що сидить у тріщині кори.",
+      "flesh": "М’якоть товста, у вологому стані гумова й драглиста, темно вохристо-коричнева, під час висихання стає жорсткішою й еластичнішою.",
+      "sporePrint": "Споровий порошок дуже темно-коричневий, майже чорний. У кожній сумці зазвичай вісім спор: верхні чотири темно-коричневі й мають розмір 11–14 × 6–7 µm; нижні чотири безбарвні й менші, 5–7 × 2–4 µm.",
+      "habitat": "Росте на корі зрубаних листяних дерев, особливо дуба, також каштана їстівного та бука, рідше ясена. У Європі плодоносить з серпня до березня, найчастіше восени й узимку.",
+      "uses": "Неїстівний. У Європі його зазвичай вважають неїстівним і не варто збирати на їжу. Китайський звіт 1980 року пов’язав його споживання із запаленням шкіри, спричиненим сонцем. Його їдять на північному сході Китаю, але цей каталог радить його не їсти.",
+      "confusion": "Exidia glandulosa утворює бородавчасті чорні драглисті ґудзики, чорні з усіх боків і без повстяних коричневих боків; її споровий порошок білий. Exidia nigricans утворює пласкі мозкоподібні чорні плівки, а не окремі дзиґоподібні чашечки. Auricularia auricula-judae коричнева, вухоподібна й гумова, не смоляно-чорна з повстяними коричневими боками. Daldinia concentrica і Hypoxylon fragiforme — тверді вуглисті деревні гриби, а не гумові ґудзики. Ascocoryne sarcoides — маленьке пурпурове желе.",
+      "notes": "Збережена ширина 0,5–4 см — це ширина плодового тіла; типова висота близько 1 см описана лише в тексті. Найкорисніші польові ознаки — гладкий блискучий чорний диск на тлі шорстких коричневих боків, гумова вохристо-коричнева м’якоть і дуже темний споровий порошок. Деякі чорні драглисті гриби, записані під цією назвою, можуть бути Exidia.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/Булгарія_забруднююча"
+      ],
+      "label": "Булгарія забруднююча"
+    },
+    "zh": {
+      "description": "一种腐生子囊菌，成密集群生于伐倒橡树的树皮上，也生于板栗和山毛榉，较少见于白蜡树。新鲜子实体为橡胶质、陀螺形的纽扣，宽 0.5–4 cm，高约 1 cm。每一枚都有光亮、平滑、墨黑色的上盘，先扁平，后成浅杯状，边缘略微隆起；侧面暗淡，呈深锈褐色，细糙毡状。无菌柄：变窄的基部坐落在树皮裂缝中。幼嫩纽扣圆形、褐毡状，黑色圆盘刚在顶部开始张开。较老的子实体收缩起皱，变得更韧、更有弹性。",
+      "cap": "子实体宽 0.5–4 cm，通常高约 1 cm。上部可育面为光亮、平滑、墨黑色的圆盘，先扁平，后成边缘略微隆起的浅杯。侧面和腹面暗淡，呈深锈褐色，细糙毡状。相邻纽扣常成密集簇，从树皮裂缝中迸出。",
+      "hymenium": "可育面即平滑光亮的黑色上盘。无褶、无管、无刺，也没有某些黑色胶质子囊菌上可见的小疣。",
+      "stipe": "无菌柄。子实体向下收窄成短基部，坐落在树皮裂缝中。",
+      "flesh": "肉质厚，湿时橡胶质、胶质，深赭褐色，干燥后更韧、更有弹性。",
+      "sporePrint": "孢子印呈极深褐色，几乎黑色。每个子囊通常含八枚孢子：上方四枚深褐色，大小为 11–14 × 6–7 µm；下方四枚无色、较小，5–7 × 2–4 µm。",
+      "habitat": "生于伐倒阔叶树的树皮上，尤喜橡树，也生于板栗和山毛榉，较少见于白蜡树。在欧洲于八月至三月出菇，秋冬最常见。",
+      "uses": "不可食用。在欧洲一般视为不可食用，不值得作为食物采集。1980年的一份中国报告将其食用与日晒引发的皮肤炎症联系起来。中国东北有食用习惯，但本图鉴劝告不要食用。",
+      "confusion": "Exidia glandulosa 形成具疣的黑色胶质纽扣，通体黑色，没有毡状褐色侧面，孢子印为白色。Exidia nigricans 形成扁平、脑状的黑色膜层，而非分离的陀螺形杯。Auricularia auricula-judae 褐色、耳形、橡胶质，并非带毡状褐色侧面的墨黑色。Daldinia concentrica 和 Hypoxylon fragiforme 是坚硬、炭质的木材真菌，不是橡胶质纽扣。Ascocoryne sarcoides 是小型紫色胶质体。",
+      "notes": "所记录的宽度 0.5–4 cm 是子实体宽度；约 1 cm 的典型高度仅在正文中描述。最有用的野外特征是与糙褐色侧面对照的平滑光亮黑盘、橡胶质赭褐色的肉，以及极深的孢子印。以此名记录的某些黑色胶质菌可能是 Exidia。",
+      "names": [
+        "污胶鼓菌",
+        "污膠陀螺菌",
+        "污膠鼓菌",
+        "猪嘴蘑"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/83419",
+        "https://www.wikidata.org/wiki/Q1259907",
+        "https://api.gbif.org/v1/species/2577614/vernacularNames"
+      ],
+      "label": "胶陀螺"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Peziza inquinans",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "basionym",
+      "if": 224811
+    },
+    {
+      "name": "Ascobolus inquinans",
+      "author": "(Pers.) Nees",
+      "year": 1816,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 495489
+    },
+    {
+      "name": "Phaeobulgaria inquinans",
+      "author": "(Pers.) Nannf.",
+      "year": 1932,
+      "rank": "species",
+      "type": "homotypic",
+      "if": null
+    },
+    {
+      "name": "Peziza polymorpha",
+      "author": "Oeder",
+      "year": 1769,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Bulgaria polymorpha",
+      "author": "(Oeder) Wettst.",
+      "year": 1901,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 356221
+    },
+    {
+      "name": "Phaeobulgaria polymorpha",
+      "author": "(Oeder) Ferd. & P.M. Jørg.",
+      "year": 1938,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Lichen fungosus",
+      "author": "With.",
+      "year": 1776,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 463053
+    },
+    {
+      "name": "Tremella turbinata",
+      "author": "Huds.",
+      "year": 1778,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Peziza turbinata",
+      "author": "Relhan",
+      "year": 1785,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Peziza polymorpha",
+      "author": "With.",
+      "year": 1809,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Bulgaria chalybea",
+      "author": "Berk. ex Cooke & Massee",
+      "year": 1891,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 224569
+    }
+  ],
+  "reserved": false,
+  "id": 259,
+  "citation": "Systema Mycologicum (Lundae) 2(1): 167 (1822)"
 }
 ];

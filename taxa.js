@@ -1297,12 +1297,26 @@ export const TAXA = {
     rank: "genus"
   },
   Sarcosphaera: {
-    rank: "genus"
+    rank: "genus",
+    sk: "tulipánovka"
   },
   Otideaceae: {
     rank: "family"
   },
   Otidea: {
+    rank: "genus",
+    sk: "uško"
+  },
+  Exidia: {
+    rank: "genus"
+  },
+  Phacidiales: {
+    rank: "order"
+  },
+  Phacidiaceae: {
+    rank: "family"
+  },
+  Bulgaria: {
     rank: "genus"
   }
 };
