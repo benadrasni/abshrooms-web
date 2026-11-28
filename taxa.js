@@ -1295,5 +1295,14 @@ export const TAXA = {
   },
   Verpa: {
     rank: "genus"
+  },
+  Sarcosphaera: {
+    rank: "genus"
+  },
+  Otideaceae: {
+    rank: "family"
+  },
+  Otidea: {
+    rank: "genus"
   }
 };

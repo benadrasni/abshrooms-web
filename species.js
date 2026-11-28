@@ -257198,5 +257198,2025 @@ export const CATALOG = [
   "reserved": false,
   "id": 255,
   "citation": "Enchiridion Fungorum in Europa media et praesertim in Gallia Vigentium: 275 (1886)"
+},
+{
+  "name": "Sarcosphaera coronaria",
+  "author": "(Jacq.) J. Schröt.",
+  "family": "Pezizaceae",
+  "genus": "Sarcosphaera",
+  "order": "Pezizales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Ascomycota",
+    "Pezizomycotina",
+    "Pezizomycetes",
+    "Pezizomycetidae",
+    "Pezizales",
+    "Pezizaceae",
+    "Sarcosphaera"
+  ],
+  "summary": [
+    "Pezizales",
+    "Pezizaceae",
+    "Sarcosphaera"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "smooth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "purple",
+    "white",
+    "brown"
+  ],
+  "capFrom": 3.0,
+  "capTo": 20.0,
+  "fruitingFrom": 5,
+  "fruitingTo": 7,
+  "label": {
+    "bg": "Виолетова звезданка",
+    "cs": "baňka velkokališná",
+    "da": "Stjernebæger",
+    "de": "Kronenbecherling",
+    "en": "pink crown",
+    "et": "kroonliudik",
+    "fi": "kruunumaljakas",
+    "fr": "Pézize couronnée",
+    "he": "קערית נאה",
+    "hu": "Tulipán-csészegomba",
+    "nl": "kroonbekerzwam",
+    "no": "kronebeger",
+    "pl": "Koronica ozdobna",
+    "ru": "Саркосфера венечная",
+    "sk": "tulipánovka fialová",
+    "sl": "venčasta čaša",
+    "sv": "kronskål",
+    "tr": "Çukurçanak",
+    "zh": "紫星裂盘菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Violetter Kronenbecherling",
+      "Kronen-Becherling",
+      "Violetter Kronen-Becherling"
+    ],
+    "en": [
+      "violet crown-cup"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Pézize superbe"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "Tulipán csészegomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [
+      "zvezdasta čaša"
+    ],
+    "sr": [],
+    "sv": [],
+    "tr": [
+      "Göbek Kulağı"
+    ],
+    "uk": [],
+    "zh": [
+      "冠裂球肉盘菌",
+      "紫星裂盤菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=120241",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=120241",
+      "https://api.gbif.org/v1/species/match?name=Sarcosphaera%20coronaria",
+      "https://www.gbif.org/species/2594999",
+      "https://www.wikidata.org/wiki/Q2030523",
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://species.wikimedia.org/wiki/Sarcosphaera_coronaria",
+      "https://www.mushroomexpert.com/sarcosphaera_coronaria.html",
+      "https://www.myko.cz/myko-atlas/Sarcosphaera-coronaria/",
+      "https://botany.cz/cs/sarcosphaera-coronaria/"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q2030523",
+      "https://bg.wikipedia.org/wiki/%D0%92%D0%B8%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%B0_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0%D0%BD%D0%BA%D0%B0"
+    ],
+    "cs": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.myko.cz/myko-atlas/Sarcosphaera-coronaria/",
+      "https://botany.cz/cs/sarcosphaera-coronaria/",
+      "https://www.wikidata.org/wiki/Q2030523",
+      "https://cs.wikipedia.org/wiki/Ba%C5%88ka_velkokali%C5%A1n%C3%A1"
+    ],
+    "da": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+    ],
+    "de": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.wikidata.org/wiki/Q2030523",
+      "https://de.wikipedia.org/wiki/Kronenbecherling"
+    ],
+    "es": [],
+    "et": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.wikidata.org/wiki/Q2030523"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.wikidata.org/wiki/Q2030523"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.gbif.org/species/2594999"
+    ],
+    "he": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://hu.wikipedia.org/wiki/Tulip%C3%A1n-cs%C3%A9szegomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+    ],
+    "pl": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.wikidata.org/wiki/Q2030523"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+    ],
+    "sk": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://botany.cz/cs/sarcosphaera-coronaria/",
+      "https://www.myko.cz/myko-atlas/Sarcosphaera-coronaria/"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.wikidata.org/wiki/Q2030523",
+      "https://sl.wikipedia.org/wiki/Zvezdasta_%C4%8Da%C5%A1a"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.wikidata.org/wiki/Q2030523",
+      "https://www.gbif.org/species/2594999"
+    ],
+    "tr": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+    ],
+    "uk": [],
+    "zh": [
+      "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+      "https://www.wikidata.org/wiki/Q2030523"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_1.webp",
+      "author": "Denis Bastianelli",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/204406035"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_2.webp",
+      "author": "nbasargin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/226143478"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_3.webp",
+      "author": "Sarah Faulwetter",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/114648889"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_4.webp",
+      "author": "Matteo Martini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/227729880"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/10726841"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria@1600.webp",
+      "basedOn": [],
+      "existingMark": "The 896×1200 source (JPEG/JFIF bytes in a .png filename, SHA-256 dab821fcb285907fad91083573dfe9c5bd81fe55a1502d8ac0d881952cbaf1b3, Exif Orientation 1, software Picasa, no alpha) was given a centred 48 px side trim (800×1200, exact 2:3) and enlarged uniformly 2× (Lanczos) to 1600×2400. A centred 48 px trim does not clip the Gemini signature, which remains clearly inset. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by colour-weighted multiply with the canonical tool tools/plate_blend/multiply_on_background.py (trim=48, weighted mode; the canonical tool was not modified). @1600 SHA-256 1fd6d328857100e8f58fc511b8fca8b1b1c5006cc9a8d668abe82a17497d2e55; @400 SHA-256 1757995d341322b2fb2fd8ae806826675d97343c08b6cfa031241fdbb9c3615b. Credit: Adrian Benko (Gemini)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_1.webp",
+      "author": "Denis Bastianelli",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/204406035"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_2.webp",
+      "author": "nbasargin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/226143478"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_3.webp",
+      "author": "Sarah Faulwetter",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/114648889"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_4.webp",
+      "author": "Matteo Martini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/227729880"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Pezizales/Pezizaceae/Sarcosphaera_coronaria/Sarcosphaera_coronaria_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/10726841"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر زقي ربيعي إلى أوائل الصيف يبدأ كجسم ثمري مدفون، أجوف وكروي الشكل، ثم ينفتح لاحقًا إلى تاج أو نجمة. الكؤوس الناضجة يبلغ عرضها عادة 8–15 cm، وقد تصل أحيانًا إلى 20 cm؛ والأجسام الثمرية الفتية يبلغ ارتفاعها نحو 3–6 cm وعرضها حتى 8 cm. ينشق الجدار من الحافة إلى 4–10 أشعة مدببة مثلثة تنثني إلى الخلف وإلى الخارج. السطح الداخلي أملس، بلون أرجواني شاحب إلى بنفسجي أو بنفسجي مائل إلى البني. السطح الخارجي مبيض إلى كريمي، ثم يصبح ترابيّ الأصفر، ناعم الزغب وكثيرًا ما يكون مغبرًا بالتراب. لا يوجد ساق حقيقي، بل قاعدة قصيرة بدائية مبيضة، ويجلس الجسم الثمري مغروزًا جزئيًا في الأرض.",
+      "cap": "3–20 cm عرضًا. الأجسام الثمرية الفتية كروية أو كأسية بشكل غير منتظم، بارتفاع 3–6 cm وعرض حتى 8 cm، ومعظمها مدفون، وتنفتح من الأعلى. عند النضج ينشق الجدار إلى 4–10 أشعة مدببة ويتسطح الكأس، عادة إلى 8–15 cm عرضًا، واستثنائيًا إلى 20 cm. السطح الداخلي أملس، أولًا أرجواني وردي شاحب، ثم بنفسجي إلى بنفسجي مائل إلى البني. السطح الخارجي ناعم اللباد، مبيض وهو فتي، ثم ترابيّ الأصفر إلى بني بنفسجي، وعادة ما يكون متسخًا بالتراب.",
+      "hymenium": "السطح الخصب هو البطانة الداخلية الملساء للكأس. قد يتجعد قليلًا مع التقدم في العمر، لكنه ليس مطويًا ولا منقرًا ولا مسننًا.",
+      "stipe": "لا يوجد ساق حقيقي. قاعدة قصيرة بدائية مبيضة مدفونة في التربة، ويجلس الجسم الثمري مغروزًا جزئيًا في الأرض.",
+      "flesh": "سميكة إلى حد ما، 3–5 mm، هشة، مبيضة ورطبة وهي طازجة. الرائحة والطعم غير مميزين.",
+      "sporePrint": "أبيض. الأبواغ إهليلجية، نحو 13–18 × 6–8,5 µm (يُذكر أحيانًا للمادة الأمريكية الشمالية 14–22 × 7–9 µm)، ذات أطراف مستديرة وقطرة زيت واحدة أو قطرتين. وهي دقيقة الثآليل جدًا، وإن بدت ملساء عند التكبير المنخفض. الأكياس ثمانية الأبواغ، نشوية عند القمة.",
+      "habitat": "على الأرض في الربيع وأوائل الصيف، عادة من مايو إلى يوليو في وسط أوروبا، على تربة كلسية في غابات صنوبرية أو مختلطة، خاصة تحت التنوب والصنوبر والزان. في المناطق الأدفأ قد يظهر منذ مارس أو أبريل، وفي أجزاء من غرب أمريكا الشمالية يثمر أيضًا في الصيف والخريف. غالبًا ما يكون نادرًا، لكنه قد ينمو في مجموعات كبيرة. تبدأ الأجسام الثمرية مدفونة في التربة أو فراش الإبر أو الطحالب، ثم تجلس لاحقًا نصف مغروزة عند السطح.",
+      "uses": "سامة. تسببت في تسممات خطيرة، بما في ذلك حالات وفاة. تتراكم الأجسام الثمرية الزرنيخ، ويجب ألا يُؤكل هذا النوع أبدًا، نيئًا كان أو مطبوخًا.",
+      "confusion": "نجوم الأرض مثل Geastrum triplex تنشق أيضًا إلى أشعة، لكن لها كيس أبواغ داخلي منفصل ورقي، وقشرة خارجية متعددة الطبقات؛ أما هذا الفطر فكأس جداره واحد، ببطانة ملساء أرجوانية إلى بنفسجية، ومن دون كيس أبواغ داخلي. Peziza ammophila كأس بنية تنمو مدفونة في رمل كثبان الساحل، وليست تاجًا بنفسجيًا لترب الغابات. Helvella acetabulum كأس أصفر بني على ساق قصيرة متينة شديدة التضليع؛ ولهذا النوع داخل أرجواني بنفسجي وليس له ساق حقيقي. الكؤوس البنفسجية الأصغر مثل Peziza violacea تبقى كأسية الشكل، ولا تنشق إلى تاج من أشعة مدببة، وعادة ما تجلس بالكامل فوق الأرض أو على عنق قصير.",
+      "notes": "العرض المخزَّن 3–20 cm يشمل الأجسام الثمرية الفتية التي لا تزال مغلقة أو التي بدأت تفتح لتوها (بارتفاع نحو 3–6 cm وعرض حتى 8 cm) والحد الأقصى الاستثنائي للعينات الناضجة؛ والكؤوس المفتوحة النموذجية في أوروبا يبلغ عرضها نحو 8–15 cm. الساق بدائية أو غائبة، لذلك لا يُخزَّن قياس للساق. أوثق الصفات الميدانية هي البداية المدفونة الجوفاء، وتاج الأشعة المدببة، والسطح الداخلي الأملس الأرجواني إلى البنفسجي.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Пролетна до раннолятна аскомицетна гъба, която започва като заровено, кухо, кълбовидно плодно тяло и по-късно се отваря в корона или звезда. Зрелите чашки обикновено са 8–15 cm широки, понякога до 20 cm; младите плодни тела са високи около 3–6 cm и широки до 8 cm. Стената се цепи от ръба на 4–10 заострени, триъгълни лъча, които се прегъват назад и навън. Вътрешната повърхност е гладка, бледолила до виолетова или кафявовиолетова. Външната повърхност е белезникава до кремава, по-късно охра, фино плъстеста и често прашена с почва. Няма истинско пънче, само къса, закърняла, белезникава основа, а плодното тяло седи частично вкопано в земята.",
+      "cap": "3–20 cm широка. Младите плодни тела са неправилно кълбовидни или бокаловидни, високи 3–6 cm и широки до 8 cm, предимно заровени, и се отварят на върха. В зрелост стената се цепи на 4–10 заострени лъча, а чашката се сплесква, обикновено до 8–15 cm ширина, изключително до 20 cm. Вътрешната повърхност е гладка, първо бледорозоволила, после виолетова до кафявовиолетова. Външната повърхност е фино плъстеста, в младост белезникава, по-късно охра до виолетовокафява и обикновено изцапана с почва.",
+      "hymenium": "Плодната повърхност е вътрешната, гладка облицовка на чашката. С възрастта може леко да се набръчка, но не е нагъната, ямчеста или назъбена.",
+      "stipe": "Няма истинско пънче. Къса, закърняла, белезникава основа е заровена в почвата, а плодното тяло седи частично вкопано в земята.",
+      "flesh": "Доста дебела, 3–5 mm, крехка, белезникава и във прясно състояние влажна. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Бял. Спорите са елипсовидни, около 13–18 × 6–8,5 µm (за северноамерикански материал понякога се посочва 14–22 × 7–9 µm), със заоблени краища и една или две маслени капки. Те са много фино брадавичести, макар при малко увеличение да изглеждат гладки. Аскусите са осмоспорови, на върха амилоидни.",
+      "habitat": "На земята през пролетта и ранното лято, в Централна Европа обикновено от май до юли, върху варовити почви в иглолистни или смесени гори, особено под смърч, бор и бук. В по-топли райони може да се появи още през март или април, а в части от западна Северна Америка плододава и през лятото и есента. Често е рядка, но може да расте в големи групи. Плодните тела започват заровени в почва, игленка постилка или мъх и по-късно седят наполовина вкопани на повърхността.",
+      "uses": "Отровна. Предизвиквала е тежки отравяния, включително смъртни случаи. Плодните тела натрупват арсен и този вид никога не трябва да се яде, суров или сварен.",
+      "confusion": "Звездовитите гъби като Geastrum triplex също се цепят на лъчи, но имат отделна, хартиена вътрешна спорова торбичка и слоеста външна кора; тази гъба е едностенна чашка с гладка лилава до виолетова облицовка и без вътрешна спорова торбичка. Peziza ammophila е кафеникава чашка, която расте заровена в пясъка на крайбрежни дюни, а не виолетова корона на горски почви. Helvella acetabulum е жълтокафяв бокал на късо, дебело, силно ребресто пънче; този вид има лилаво-виолетов вътрешен слой и няма истинско пънче. По-малките, тъмновиолетови чашки като Peziza violacea остават чашковидни, не се цепят в корона от заострени лъчи и обикновено седят изцяло над земята или на къса дръжка.",
+      "notes": "Запазената ширина 3–20 cm обхваща млади, още затворени или тъкмо отварящи се плодни тела (високи около 3–6 cm и широки до 8 cm) и изключителния максимум на зрелите екземпляри; типичните отворени чашки в Европа са около 8–15 cm широки. Пънчето е закърняло или липсва, затова размер на пънче не се запазва. Най-надеждните теренни белези са заровеното кухо начало, короната от заострени лъчи и гладката лилава до виолетова вътрешна повърхност.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q2030523",
+        "https://bg.wikipedia.org/wiki/%D0%92%D0%B8%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%B0_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0%D0%BD%D0%BA%D0%B0"
+      ],
+      "label": "Виолетова звезданка"
+    },
+    "cs": {
+      "description": "Jarní až časně letní vřeckovýtrusná houba, která začíná jako zahrabaná, dutá, kulovitá plodnice a později se otevírá v korunu nebo hvězdu. Zralé misky mají typicky 8–15 cm v průměru, příležitostně až 20 cm; mladé plodnice jsou vysoké asi 3–6 cm a široké až 8 cm. Stěna se od okraje rozštěpí na 4–10 špičatých, trojúhelníkovitých cípů, které se ohýbají dozadu a ven. Vnitřní povrch je hladký, bledě fialový až fialový nebo hnědofialový. Vnější povrch je bělavý až krémový, později okrový, jemně plstnatý a často poprášený zeminou. Pravý třeň chybí, je tu jen krátká, zakrnělá, bělavá báze a plodnice sedí zčásti zanořená v zemi.",
+      "cap": "3–20 cm v průměru. Mladé plodnice jsou nepravidelně kulovité nebo pohárové, vysoké 3–6 cm a široké až 8 cm, převážně zanořené, a otevírají se na vrcholu. V zralosti se stěna rozštěpí na 4–10 špičatých cípů a miska se zploští, typicky na 8–15 cm v průměru, výjimečně na 20 cm. Vnitřní povrch je hladký, nejprve bledě růžovofialový, později fialový až hnědofialový. Vnější povrch je jemně plstnatý, v mládí bělavý, později okrový až fialovohnědý a obvykle znečištěný zeminou.",
+      "hymenium": "Výtrusorodá vrstva je vnitřní, hladká výstelka misky. Ve stáří může být trochu svraskalá, není však zřasená, jamkovaná ani zoubkovaná.",
+      "stipe": "Pravý třeň chybí. Krátká, zakrnělá, bělavá báze je zanořená v půdě a plodnice sedí zčásti zanořená v zemi.",
+      "flesh": "Poměrně tlustá, 3–5 mm, křehká, bělavá a v čerstvém stavu vlhká. Vůně ani chuť nejsou výrazné.",
+      "sporePrint": "Bílý. Výtrusy jsou elipsoidní, asi 13–18 × 6–8,5 µm (u severoamerického materiálu se někdy uvádí 14–22 × 7–9 µm), se zaoblenými konci a jednou nebo dvěma olejovými kapkami. Jsou velmi jemně bradavčité, při malém zvětšení však mohou působit hladce. Vřecka jsou osmivýtrusá, na vrcholu amyloidní.",
+      "habitat": "Na zemi na jaře a začátkem léta, ve střední Evropě typicky od května do července, na vápnité půdě v jehličnatých nebo smíšených lesích, zejména pod smrkem, borovicí a bukem. V teplejších oblastech se může objevit už v březnu nebo dubnu a v částech západní Severní Ameriky plodí i v létě a na podzim. Bývá vzácná, ale může růst ve velkých skupinách. Plodnice začínají zanořené v půdě, v jehličí nebo v mechu a později sedí napůl zanořené na povrchu.",
+      "uses": "Jedovatá. Způsobila vážné otravy, včetně úmrtí. Plodnice hromadí arsen a tento druh se nikdy nesmí jíst, syrový ani vařený.",
+      "confusion": "Hvězdovky jako Geastrum triplex se rovněž roztrhávají v cípy, ale mají zvláštní papírovitý vnitřní výtrusný vak a vrstvenou vnější kůži; tato houba je jednovrstevná miska s hladkou fialovou až lila výstelkou a bez vnitřního výtrusného vaku. Peziza ammophila je hnědavá miska, která roste zanořená v písku pobřežních dun, nikoli fialová koruna lesních půd. Helvella acetabulum je žlutohnědý pohár na krátkém, statném, silně žebernatém třeni; tento druh má fialovolila vnitřek a nemá pravý třeň. Menší, sytě fialové misky jako Peziza violacea zůstávají miskovité, neroztrhávají se v korunu špičatých cípů a obvykle sedí zcela nad zemí nebo na krátké stopce.",
+      "notes": "Uložená šířka 3–20 cm zahrnuje mladé, ještě uzavřené nebo právě se otevírající plodnice (vysoké asi 3–6 cm a široké až 8 cm) i výjimečné maximum zralých jedinců; typické otevřené misky v Evropě mají asi 8–15 cm v průměru. Třeň je zakrnělý nebo chybí, proto se jeho rozměr neukládá. Nejspolehlivější terénní znaky jsou zanořený, dutý začátek, koruna špičatých cípů a hladký fialový až lila vnitřní povrch.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.myko.cz/myko-atlas/Sarcosphaera-coronaria/",
+        "https://botany.cz/cs/sarcosphaera-coronaria/",
+        "https://www.wikidata.org/wiki/Q2030523",
+        "https://cs.wikipedia.org/wiki/Ba%C5%88ka_velkokali%C5%A1n%C3%A1"
+      ],
+      "label": "baňka velkokališná"
+    },
+    "da": {
+      "description": "En forårs- til tidlig-sommer-sæksporesvamp, der begynder som et nedgravet, hult, kugleformet frugtlegeme og senere åbner sig til en krone eller stjerne. Modne bægre er typisk 8–15 cm brede, lejlighedsvis op til 20 cm; unge frugtlegemer er cirka 3–6 cm høje og op til 8 cm brede. Væggen flækker fra randen i 4–10 spidse, trekantede flige, der bøjer sig bagud og udad. Indersiden er glat, bleg lilla til violet eller brunlig violet. Ydersiden er hvidlig til cremefarvet, senere okker, fint filtagtig og ofte støvet med jord. En ægte stok mangler; der er kun en kort, rudimentær, hvidlig basis, og frugtlegemet sidder delvis sænket i jorden.",
+      "cap": "3–20 cm bred. Unge frugtlegemer er uregelmæssigt kugle- eller bægerformede, 3–6 cm høje og op til 8 cm brede, mest nedgravet, og åbner sig i toppen. Ved modenhed flækker væggen i 4–10 spidse flige, og bægeret flader ud, typisk til 8–15 cm i bredden, undtagelsesvis til 20 cm. Indersiden er glat, først bleg rosa-lilla, derefter violet til brunlig violet. Ydersiden er fint filtagtig, ung hvidlig, senere okker til violetbrun og sædvanligvis tilsølet med jord.",
+      "hymenium": "Den fertile overflade er bægerets indre, glatte beklædning. Med alderen kan den blive lidt rynket, men den er ikke foldet, grubet eller tandet.",
+      "stipe": "En ægte stok mangler. En kort, rudimentær, hvidlig basis er begravet i jorden, og frugtlegemet sidder delvis sænket i jorden.",
+      "flesh": "Temmelig tykt, 3–5 mm, skørt, hvidligt og fugtigt i frisk tilstand. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Hvidt. Sporerne er ellipsoidiske, cirka 13–18 × 6–8,5 µm (for nordamerikansk materiale angives undertiden 14–22 × 7–9 µm), med afrundede ender og en eller to oliedråber. De er meget fint vortede, skønt de ved lav forstørrelse kan virke glatte. Sækkene er otte-sporede og amyloide i spidsen.",
+      "habitat": "På jorden om foråret og den tidlige sommer, i Centraleuropa typisk fra maj til juli, på kalkholdig jord i nåle- eller blandingsskov, især under gran, fyr og bøg. I varmere egne kan den vise sig fra marts eller april, og i dele af det vestlige Nordamerika frugter den også om sommeren og efteråret. Den er ofte sjælden, men kan gro i store grupper. Frugtlegemerne begynder nedgravet i jord, nålestrøelse eller mos og sidder senere halvt sænket ved overfladen.",
+      "uses": "Giftig. Den har forårsaget alvorlige forgiftninger, herunder dødsfald. Frugtlegemerne ophober arsen, og arten må aldrig spises, hverken rå eller kogt.",
+      "confusion": "Jordstjerner som Geastrum triplex flækker også i flige, men har en særskilt, papiragtig indre sporesæk og en lagdelt ydre hud; denne svamp er et envægget bæger med glat lilla til violet beklædning og uden indre sporesæk. Peziza ammophila er et brunligt bæger, der vokser nedgravet i kystklitsand, ikke en violet krone på skovjord. Helvella acetabulum er et gulbrunt bæger på en kort, kraftig, stærkt ribbet stok; denne art har et lilla-violet indre og ingen ægte stok. Mindre, dybt violette bægre som Peziza violacea forbliver bægerformede, flækker ikke til en krone af spidse flige og sidder sædvanligvis helt over jorden eller på en kort stilk.",
+      "notes": "Den gemte bredde på 3–20 cm dækker unge, stadig lukkede eller netop åbnende frugtlegemer (cirka 3–6 cm høje og op til 8 cm brede) og det usædvanlige maksimum for modne eksemplarer; typiske åbnede bægre i Europa er cirka 8–15 cm brede. Stokken er rudimentær eller mangler, så der gemmes ingen stokstørrelse. De mest pålidelige feltkendetegn er den nedgravede, hule start, kronen af spidse flige og den glatte lilla til violette inderside.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+      ],
+      "label": "Stjernebæger"
+    },
+    "de": {
+      "description": "Ein frühlingshafter bis vorsommerlicher Schlauchpilz, der als vergrabenes, hohles, kugeliges Fruchtkörper beginnt und sich später zu einer Krone oder einem Stern öffnet. Reife Becher sind typischerweise 8–15 cm breit, gelegentlich bis 20 cm; junge Fruchtkörper sind etwa 3–6 cm hoch und bis 8 cm breit. Die Wand reißt vom Rand her in 4–10 spitze, dreieckige Zipfel auf, die sich nach hinten und außen umlegen. Die Innenseite ist glatt, blasslila bis violett oder bräunlich violett. Die Außenseite ist weißlich bis cremefarben, später ocker, fein filzig und oft mit Erde bestäubt. Ein echter Stiel fehlt; es gibt nur eine kurze, rudimentäre, weißliche Basis, und der Fruchtkörper sitzt teilweise in den Boden eingesenkt.",
+      "cap": "3–20 cm breit. Junge Fruchtkörper sind unregelmäßig kugelig oder kelchförmig, 3–6 cm hoch und bis 8 cm breit, meist vergraben, und öffnen sich oben. Bei Reife reißt die Wand in 4–10 spitze Zipfel auf und der Becher flacht sich ab, typischerweise auf 8–15 cm Breite, ausnahmsweise auf 20 cm. Die Innenseite ist glatt, zuerst blass rosa-lila, dann violett bis bräunlich violett. Die Außenseite ist fein filzig, jung weißlich, später ocker bis violettbraun und gewöhnlich erdbeschmutzt.",
+      "hymenium": "Die fruchtbare Fläche ist die innere, glatte Auskleidung des Bechers. Im Alter kann sie leicht runzelig werden, sie ist aber nicht gefaltet, grubig oder gezähnt.",
+      "stipe": "Ein echter Stiel fehlt. Eine kurze, rudimentäre, weißliche Basis steckt im Boden, und der Fruchtkörper sitzt teilweise in die Erde eingesenkt.",
+      "flesh": "Ziemlich dick, 3–5 mm, brüchig, weißlich und frisch feucht. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Weiß. Die Sporen sind ellipsoid, etwa 13–18 × 6–8,5 µm (für nordamerikanisches Material wird manchmal 14–22 × 7–9 µm angegeben), mit abgerundeten Enden und einem oder zwei Öltröpfchen. Sie sind sehr fein warzig, können bei geringer Vergrößerung jedoch glatt erscheinen. Die Schläuche sind achtsporig und an der Spitze amyloid.",
+      "habitat": "Am Boden im Frühling und Frühsommer, in Mitteleuropa typischerweise von Mai bis Juli, auf kalkhaltigem Boden in Nadel- oder Mischwäldern, besonders unter Fichte, Kiefer und Buche. In wärmeren Gebieten kann er schon im März oder April erscheinen, und in Teilen des westlichen Nordamerika fruchtet er auch im Sommer und Herbst. Er ist oft selten, kann aber in großen Gruppen wachsen. Die Fruchtkörper beginnen vergraben in Erde, Nadelstreu oder Moos und sitzen später halb eingesenkt an der Oberfläche.",
+      "uses": "Giftig. Er hat schwere Vergiftungen verursacht, einschließlich Todesfälle. Die Fruchtkörper speichern Arsen, und die Art darf niemals gegessen werden, weder roh noch gekocht.",
+      "confusion": "Erdsterne wie Geastrum triplex reißen ebenfalls in Zipfel auf, haben aber einen gesonderten, papierartigen inneren Sporensack und eine schichtige Außenhaut; dieser Pilz ist ein einwandiger Becher mit glatter lila bis violetter Auskleidung und ohne inneren Sporensack. Peziza ammophila ist ein bräunlicher Becher, der in Küstendünensand vergraben wächst, keine violette Krone waldbodens. Helvella acetabulum ist ein gelbbrauner Kelch auf einem kurzen, derben, stark gerippten Stiel; diese Art hat ein lila-violettes Inneres und keinen echten Stiel. Kleinere, tiefviolette Becher wie Peziza violacea bleiben becherförmig, reißen nicht in eine Krone spitzer Zipfel auf und sitzen gewöhnlich ganz über dem Boden oder auf einem kurzen Stielchen.",
+      "notes": "Die gespeicherte Breite von 3–20 cm umfasst junge, noch geschlossene oder sich gerade öffnende Fruchtkörper (etwa 3–6 cm hoch und bis 8 cm breit) und das außergewöhnliche Maximum reifer Exemplare; typische geöffnete Becher in Europa sind etwa 8–15 cm breit. Der Stiel ist rudimentär oder fehlt, daher wird keine Stielgröße gespeichert. Die zuverlässigsten Feldmerkmale sind der vergrabene, hohle Beginn, die Krone spitzer Zipfel und die glatte lila bis violette Innenseite.",
+      "names": [
+        "Violetter Kronenbecherling",
+        "Kronen-Becherling",
+        "Violetter Kronen-Becherling"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.wikidata.org/wiki/Q2030523",
+        "https://de.wikipedia.org/wiki/Kronenbecherling"
+      ],
+      "label": "Kronenbecherling"
+    },
+    "en": {
+      "description": "A spring to early-summer ascomycete that starts as a buried, hollow, ball-like fruitbody and later opens into a crown or star. Mature cups are typically 8–15 cm across, occasionally to 20 cm; young fruitbodies are about 3–6 cm high and up to 8 cm wide. The wall splits from the rim into 4–10 pointed, triangular rays that fold back and outward. The inner surface is smooth, pale lilac to violet or brownish violet. The outer surface is whitish to cream, later ochre, finely downy, and often dusted with soil. There is no true stem, only a short, rudimentary, whitish base, and the fruitbody sits partly sunk in the ground.",
+      "cap": "3–20 cm across. Young fruitbodies are irregularly ball-like or goblet-shaped, 3–6 cm high and up to 8 cm wide, mostly buried, and open at the top. At maturity the wall splits into 4–10 pointed rays and the cup flattens, typically reaching 8–15 cm across, exceptionally 20 cm. The inner surface is smooth, first pale pinkish lilac, then violet to brownish violet. The outer surface is finely felted, whitish when young, later ochre to violet-brown, and usually soiled.",
+      "hymenium": "The fertile surface is the inner, smooth lining of the cup. It may become slightly wrinkled in age, but it is not folded, pitted or toothed.",
+      "stipe": "There is no true stem. A short, rudimentary, whitish base is buried in the soil, and the fruitbody sits partly sunk in the ground.",
+      "flesh": "Fairly thick, 3–5 mm, brittle, whitish, and moist when fresh. Odour and taste are not distinctive.",
+      "sporePrint": "White. Spores are ellipsoid, about 13–18 × 6–8.5 µm (North American material is sometimes given as 14–22 × 7–9 µm), with rounded ends and one or two oil droplets. They are very finely warted, though they may appear smooth at low magnification. Asci are eight-spored, amyloid at the tip.",
+      "habitat": "On the ground in spring and early summer, typically from May to July in Central Europe, on calcareous soil in coniferous or mixed woodland, especially under spruce, pine and beech. In warmer regions it may appear from March or April, and in parts of western North America it also fruits in summer and autumn. It is often scarce, but it can grow in large groups. Fruitbodies begin buried in soil, needle litter or moss and later sit half-sunk at the surface.",
+      "uses": "Poisonous. It has caused serious poisonings, including deaths. The fruitbodies accumulate arsenic, and the species should never be eaten, raw or cooked.",
+      "confusion": "Earthstars such as Geastrum triplex also split into rays, but they have a separate papery inner spore sac and a layered outer skin; this fungus is a single-walled cup with a smooth lilac to violet lining and no inner spore sac. Peziza ammophila is a brownish cup that grows buried in coastal dune sand, not a violet crown of woodland soils. Helvella acetabulum is a yellow-brown goblet on a short, stout, strongly ribbed stem; this species has a lilac-violet interior and no real stem. Smaller, deep-violet cups such as Peziza violacea remain cup-shaped, do not split into a crown of pointed rays, and usually sit fully above the ground or on a short stalk.",
+      "notes": "The stored width of 3–20 cm covers young, still-closed or just-opening fruitbodies (about 3–6 cm high and up to 8 cm wide) and the exceptional mature maximum; typical opened cups in Europe are about 8–15 cm across. The stem is rudimentary or absent, so no stipe size is stored. The most reliable field characters are the buried, hollow start, the crown of pointed rays, and the smooth lilac to violet inner surface.",
+      "names": [
+        "violet crown-cup"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=120241",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=120241",
+        "https://api.gbif.org/v1/species/match?name=Sarcosphaera%20coronaria",
+        "https://www.gbif.org/species/2594999",
+        "https://www.wikidata.org/wiki/Q2030523",
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://species.wikimedia.org/wiki/Sarcosphaera_coronaria",
+        "https://www.mushroomexpert.com/sarcosphaera_coronaria.html",
+        "https://www.myko.cz/myko-atlas/Sarcosphaera-coronaria/",
+        "https://botany.cz/cs/sarcosphaera-coronaria/"
+      ],
+      "label": "pink crown"
+    },
+    "es": {
+      "description": "Ascomiceto de primavera y principios de verano que comienza como un cuerpo fructífero enterrado, hueco y globoso, y más tarde se abre en una corona o estrella. Las copas maduras miden típicamente 8–15 cm de ancho, a veces hasta 20 cm; los cuerpos jóvenes tienen unos 3–6 cm de alto y hasta 8 cm de ancho. La pared se hiende desde el borde en 4–10 lóbulos puntiagudos y triangulares que se pliegan hacia atrás y hacia fuera. La cara interna es lisa, de lila pálido a violeta o violeta parduzco. La cara externa es blanquecina a crema, luego ocre, finamente aterciopelada y a menudo polvoreada de tierra. No hay un verdadero pie, solo una base corta, rudimentaria y blanquecina, y el cuerpo fructífero queda en parte hundido en el suelo.",
+      "cap": "3–20 cm de ancho. Los cuerpos jóvenes son irregularmente globosos o en forma de cáliz, de 3–6 cm de alto y hasta 8 cm de ancho, en su mayoría enterrados, y se abren por arriba. En la madurez la pared se hiende en 4–10 lóbulos puntiagudos y la copa se aplana, típicamente hasta 8–15 cm de ancho, excepcionalmente hasta 20 cm. La cara interna es lisa, primero lila rosáceo pálido, luego violeta a violeta parduzco. La cara externa es finamente afelpada, blanquecina de joven, más tarde ocre a pardo violáceo, y por lo general sucia de tierra.",
+      "hymenium": "La superficie fértil es el revestimiento interno, liso, de la copa. Con la edad puede arrugarse un poco, pero no está plegado, alveolado ni dentado.",
+      "stipe": "No hay un verdadero pie. Una base corta, rudimentaria y blanquecina queda enterrada en el suelo, y el cuerpo fructífero se sienta en parte hundido en la tierra.",
+      "flesh": "Bastante gruesa, 3–5 mm, quebradiza, blanquecina y húmeda en fresco. El olor y el sabor no son distintivos.",
+      "sporePrint": "Blanca. Las esporas son elipsoides, de unos 13–18 × 6–8,5 µm (para material norteamericano a veces se dan 14–22 × 7–9 µm), con extremos redondeados y una o dos gotitas de aceite. Son muy finamente verrugosas, aunque a poco aumento pueden parecer lisas. Los ascos son octosporados, amiloides en el ápice.",
+      "habitat": "En el suelo en primavera y a principios de verano, típicamente de mayo a julio en Europa Central, en suelos calizos de bosques de coníferas o mixtos, especialmente bajo abeto, pino y haya. En regiones más cálidas puede aparecer desde marzo o abril, y en partes del oeste de América del Norte también fructifica en verano y otoño. A menudo es escasa, pero puede crecer en grupos grandes. Los cuerpos fructíferos empiezan enterrados en el suelo, en la hojarasca de acículas o en el musgo, y más tarde quedan a medio hundir en la superficie.",
+      "uses": "Venenosa. Ha causado intoxicaciones graves, incluidas muertes. Los cuerpos fructíferos acumulan arsénico, y la especie nunca debe comerse, cruda ni cocida.",
+      "confusion": "Las estrellas de tierra como Geastrum triplex también se hienden en lóbulos, pero tienen un saco esporal interno aparte, papiráceo, y una piel externa en capas; este hongo es una copa de una sola pared, con un revestimiento liso lila a violeta y sin saco esporal interno. Peziza ammophila es una copa parda que crece enterrada en la arena de dunas costeras, no una corona violeta de suelos forestales. Helvella acetabulum es un cáliz pardo amarillento sobre un pie corto, robusto y fuertemente costillado; esta especie tiene un interior lila-violeta y no un verdadero pie. Las copas violeta más pequeñas, como Peziza violacea, permanecen en forma de copa, no se hienden en una corona de lóbulos puntiagudos, y suelen quedar del todo sobre el suelo o sobre un pedicelo corto.",
+      "notes": "La anchura almacenada de 3–20 cm cubre los cuerpos jóvenes aún cerrados o que apenas se abren (de unos 3–6 cm de alto y hasta 8 cm de ancho) y el máximo excepcional de los ejemplares maduros; las copas abiertas típicas en Europa miden unos 8–15 cm de ancho. El pie es rudimentario o ausente, de modo que no se almacena un tamaño de pie. Los caracteres de campo más fiables son el inicio enterrado y hueco, la corona de lóbulos puntiagudos y la cara interna lisa, lila a violeta.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Kevadine kuni varasuvene kottseene, mis algab maasse mattunud, õõnsa, keraja viljakehana ja avaneb hiljem krooniks või täheks. Küpsed karikad on tüüpiliselt 8–15 cm laiad, vahel kuni 20 cm; noored viljakehad on umbes 3–6 cm kõrged ja kuni 8 cm laiad. Sein lõheneb servast 4–10 teravaks, kolmnurkseks hõlmakuks, mis painduvad tahapoole ja väljapoole. Sisekülg on sile, kahvatulilla kuni violettne või pruunikaslilla. Väliskülg on valkjas kuni kreemjas, hiljem ookerjas, peenelt viltjas ja sageli mullaga puistatatud. Tõelist vart ei ole, on vaid lühike, rudimentaarne, valkjas alus, ja viljakeha istub osaliselt maasse vajununa.",
+      "cap": "3–20 cm lai. Noored viljakehad on ebakorrapäraselt kerajad või karikakujulised, 3–6 cm kõrged ja kuni 8 cm laiad, enamasti mattunud, ja avanevad tipust. Küpsedes lõheneb sein 4–10 teravaks hõlmakuks ja karikas lamenab, tüüpiliselt 8–15 cm laiuseks, erandlikult 20 cm laiuseks. Sisekülg on sile, algul kahvaturoosakaslilla, hiljem violettne kuni pruunikaslilla. Väliskülg on peenelt viltjas, noorena valkjas, hiljem ookerjas kuni violettpruun ja tavaliselt mullaga määrdunud.",
+      "hymenium": "Viljakas pind on karika sisemine, sile vooder. Vananedes võib see kergelt kortsuda, kuid see ei ole voldiline, auklik ega hammasjas.",
+      "stipe": "Tõelist vart ei ole. Lühike, rudimentaarne, valkjas alus on maasse mattunud ja viljakeha istub osaliselt maasse vajununa.",
+      "flesh": "Üsna paks, 3–5 mm, rabe, valkjas ja värskelt niiske. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Valge. Eosed on ellipsoidsed, umbes 13–18 × 6–8,5 µm (Põhja-Ameerika materjali kohta esitatakse vahel 14–22 × 7–9 µm), ümarate otstega ja ühe või kahe õlitilgaga. Need on väga peenelt näsalised, kuigi väikesel suurendusel võivad nad paista siledad. Eoskotid on kaheksaeoselised ja tipus amüloidsed.",
+      "habitat": "Maapinnal kevadel ja varasuvel, Kesk-Euroopas tüüpiliselt maist juulini, lubjarikkal mullal okas- või segametsas, eriti kuuse, männi ja pöögi all. Soojemates piirkondades võib ta ilmuda juba märtsis või aprillis ning Lääne-Põhja-Ameerika osades viljub ta ka suvel ja sügisel. Ta on sageli haruldane, kuid võib kasvada suurte rühmadena. Viljakehad algavad mullas, okkakõdus või samblas mattununa ja istuvad hiljem poolenisti pinnal vajununa.",
+      "uses": "Mürgine. Ta on põhjustanud raskeid mürgistusi, sealhulgas surmajuhtumeid. Viljakehad koguvad arseeni ja seda liiki ei tohi kunagi süüa, ei toorelt ega keedetult.",
+      "confusion": "Maatähed nagu Geastrum triplex lõhenevad samuti hõlmadeks, kuid neil on eraldi, paberjas sisemine eospuss ja kihiline välimine kate; see seen on üheseinane karikas sileda lilla kuni violettse voodriga ja ilma sisemise eospussita. Peziza ammophila on pruunakas karikas, mis kasvab rannikuluite liiva sisse mattununa, mitte violettne kroon metsamullal. Helvella acetabulum on kollakaspruun karikas lühikesel, jässakal, tugevalt roodjas varrel; sellel liigil on lilla-violettne sisemus ja puudub tõeline vars. Väiksemad, sügavvioletsed karikad nagu Peziza violacea jäävad karikakujuliseks, ei lõhene teravate hõlmade krooniks ja istuvad tavaliselt täielikult maapinna kohal või lühikesel jalakesel.",
+      "notes": "Salvestatud laius 3–20 cm hõlmab noori, veel suletud või alles avanevaid viljakehi (umbes 3–6 cm kõrgeid ja kuni 8 cm laiu) ning küpsete isendite erandlikku maksimumi; tüüpilised avanenud karikad Euroopas on umbes 8–15 cm laiad. Vars on rudimentaarne või puudub, seega varre suurust ei salvestata. Kõige usaldusväärsemad välitunnused on mattunud, õõnes algus, teravate hõlmade kroon ja sile lilla kuni violettne sisekülg.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.wikidata.org/wiki/Q2030523"
+      ],
+      "label": "kroonliudik"
+    },
+    "fa": {
+      "description": "آسکومیست بهاری تا اوایل تابستانی که به صورت یک جسم میوه‌ای مدفون، توخالی و کروی آغاز می‌شود و سپس به تاج یا ستاره باز می‌گردد. کاسه‌های بالغ معمولاً 8–15 cm پهنا دارند و گاه تا 20 cm می‌رسند؛ جسم‌های میوه‌ای جوان حدود 3–6 cm بلندا و تا 8 cm پهنا دارند. دیواره از لبه به 4–10 پرتو نوک‌تیز و سه‌گوش شکافته می‌شود که به عقب و بیرون تا می‌خورند. سطح درونی صاف است، از یاسی کم‌رنگ تا بنفش یا بنفش مایل به قهوه‌ای. سطح بیرونی سفید تا کرم، سپس اخرایی، نمدی ظریف و اغلب غبارآلود به خاک است. ساقه راستینی وجود ندارد، فقط پایه‌ای کوتاه، تحلیل‌رفته و سفیدرنگ هست و جسم میوه‌ای تا حدی در خاک فرو نشسته است.",
+      "cap": "3–20 cm پهنا. جسم‌های میوه‌ای جوان به‌طور نامنظم کروی یا جام‌شکل‌اند، 3–6 cm بلندا و تا 8 cm پهنا دارند، بیشتر مدفون‌اند و از بالا باز می‌شوند. در بلوغ دیواره به 4–10 پرتو نوک‌تیز شکافته می‌شود و کاسه پهن می‌گردد، معمولاً تا 8–15 cm پهنا و به‌ندرت تا 20 cm. سطح درونی صاف است، نخست یاسی صورتی کم‌رنگ، سپس بنفش تا بنفش مایل به قهوه‌ای. سطح بیرونی نمدی ظریف است، در جوانی سفید، سپس اخرایی تا قهوه‌ای بنفش، و معمولاً به خاک آلوده است.",
+      "hymenium": "سطح بارور پوشش درونی و صاف کاسه است. با پیری ممکن است اندکی چروک شود، اما چین‌خورده، گودال‌دار یا دندانه‌دار نیست.",
+      "stipe": "ساقه راستینی وجود ندارد. پایه‌ای کوتاه، تحلیل‌رفته و سفید در خاک مدفون است و جسم میوه‌ای تا حدی در زمین فرو نشسته است.",
+      "flesh": "نسبتاً ضخیم، 3–5 mm، شکننده، سفیدرنگ و در حالت تازه مرطوب. بو و طعم مشخص نیست.",
+      "sporePrint": "سفید. هاگ‌ها بیضوی‌اند، حدود 13–18 × 6–8,5 µm (برای مواد آمریکای شمالی گاه 14–22 × 7–9 µm ذکر می‌شود)، با دو سر گرد و یک یا دو قطره روغن. بسیار ریززگیلی‌اند، هرچند در بزرگ‌نمایی کم ممکن است صاف به نظر برسند. آسک‌ها هشت‌هاگی و در نوک آمیلوئیدی‌اند.",
+      "habitat": "روی زمین در بهار و اوایل تابستان، در اروپای مرکزی معمولاً از مه تا ژوئیه، روی خاک آهکی در جنگل‌های سوزنی‌برگ یا آمیخته، به‌ویژه زیر نوئل، کاج و راش. در مناطق گرم‌تر ممکن است از مارس یا آوریل ظاهر شود و در بخش‌هایی از غرب آمریکای شمالی در تابستان و پاییز نیز میوه می‌دهد. اغلب کمیاب است، اما می‌تواند در گروه‌های بزرگ رشد کند. جسم‌های میوه‌ای در خاک، لاشبرگ سوزن یا خزه مدفون آغاز می‌شوند و سپس نیمه‌فرو رفته در سطح می‌نشینند.",
+      "uses": "سمی است. مسمومیت‌های جدی، از جمله مرگ، پدید آورده است. جسم‌های میوه‌ای آرسنیک انباشته می‌کنند و این گونه هرگز نباید خورده شود، خام یا پخته.",
+      "confusion": "ستاره‌های خاکی مانند Geastrum triplex نیز به پرتو شکافته می‌شوند، اما کیسه هاگ درونی جداگانه و کاغذی و پوست بیرونی لایه‌لایه دارند؛ این قارچ کاسه‌ای تک‌دیواره با پوشش صاف یاسی تا بنفش است و کیسه هاگ درونی ندارد. Peziza ammophila کاسه‌ای قهوه‌ای است که در شن تپه‌های ساحلی مدفون می‌روید، نه تاج بنفش خاک‌های جنگلی. Helvella acetabulum جامی زردقهوه‌ای روی ساقه‌ای کوتاه، ستبر و به‌شدت شیاردار است؛ این گونه درون یاسی‌بنفش دارد و ساقه راستین ندارد. کاسه‌های بنفش کوچک‌تر مانند Peziza violacea کاسه‌شکل می‌مانند، به تاج پرتوهای نوک‌تیز شکافته نمی‌شوند و معمولاً کاملاً بالای زمین یا روی دمگل کوتاه می‌نشینند.",
+      "notes": "پهنای ذخیره‌شده 3–20 cm جسم‌های میوه‌ای جوان هنوز بسته یا تازه‌بازشونده (حدود 3–6 cm بلندا و تا 8 cm پهنا) و بیشینه استثنایی نمونه‌های بالغ را پوشش می‌دهد؛ کاسه‌های باز معمول در اروپا حدود 8–15 cm پهنا دارند. ساقه تحلیل‌رفته یا غایب است، بنابراین اندازه ساقه ذخیره نمی‌شود. مطمئن‌ترین نشانه‌های صحرایی آغاز مدفون و توخالی، تاج پرتوهای نوک‌تیز و سطح درونی صاف یاسی تا بنفش است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Kevään ja alkukesän kotelosieni, joka alkaa maahan hautautuneena, onttona, pallomaisena itiöemänä ja avautuu myöhemmin kruunuksi tai tähdeksi. Kypsät maljat ovat tyypillisesti 8–15 cm levyisiä, toisinaan 20 cm asti; nuoret itiöemät ovat noin 3–6 cm korkeita ja enintään 8 cm leveitä. Seinä halkeaa reunasta 4–10 teräväkärkiseksi, kolmiomaiseksi liuskaksi, jotka kääntyvät taakse ja ulos. Sisäpinta on sileä, vaaleanliila tai violetti tai ruskeanvioletti. Ulkopinta on valkeahko tai kermanvärinen, myöhemmin okranvärinen, hienokarvainen ja usein maan peittämä. Varsinaista jalkaa ei ole, vain lyhyt, surkastunut, valkeahko tyvi, ja itiöemä istuu osittain maahan uponneena.",
+      "cap": "3–20 cm leveä. Nuoret itiöemät ovat epäsäännöllisen pallomaisia tai pikarimaisia, 3–6 cm korkeita ja enintään 8 cm leveitä, enimmäkseen hautautuneita, ja avautuvat huipulta. Kypsyessään seinä halkeaa 4–10 teräväkärkiseksi liuskaksi ja malja litistyy, tyypillisesti 8–15 cm levyiseksi, poikkeuksellisesti 20 cm levyiseksi. Sisäpinta on sileä, ensin vaalean punertavanliila, sitten violetti tai ruskeanvioletti. Ulkopinta on hienokarvainen, nuorena valkeahko, myöhemmin okranvärinen tai violetinruskea ja tavallisesti maan tahrima.",
+      "hymenium": "Itiöitä tuottava pinta on maljan sisempi, sileä vuori. Vanhetessaan se voi rypistyä hieman, mutta se ei ole poimuinen, kuoppainen eikä hampainen.",
+      "stipe": "Varsinaista jalkaa ei ole. Lyhyt, surkastunut, valkeahko tyvi on haudattuna maahan, ja itiöemä istuu osittain maahan uponneena.",
+      "flesh": "Melko paksu, 3–5 mm, hauras, valkeahko ja tuoreena kostea. Haju ja maku eivät ole erottuvia.",
+      "sporePrint": "Valkoinen. Itiöt ovat ellipsoidisia, noin 13–18 × 6–8,5 µm (pohjoisamerikkalaisesta aineistosta ilmoitetaan toisinaan 14–22 × 7–9 µm), pyöreäkärkisiä ja niissä on yksi tai kaksi öljypisaraa. Ne ovat hyvin hienosti nystermäisiä, vaikka ne pienellä suurennuksella voivat näyttää sileiltä. Kotelot ovat kahdeksanitiöisiä ja kärjestä amyloideja.",
+      "habitat": "Maassa keväällä ja alkukesällä, Keski-Euroopassa tyypillisesti toukokuusta heinäkuuhun, kalkkipitoisessa maassa havu- tai sekametsässä, erityisesti kuusen, männyn ja pyökin alla. Lämpimämmillä seuduilla se voi ilmestyä jo maaliskuussa tai huhtikuussa, ja läntisen Pohjois-Amerikan osissa se itiöi myös kesällä ja syksyllä. Se on usein harvinainen, mutta voi kasvaa suurina ryhminä. Itiöemät alkavat hautautuneina maahan, neulaskarikkeeseen tai sammaleeseen ja istuvat myöhemmin puoliksi uponneina pinnassa.",
+      "uses": "Myrkyllinen. Se on aiheuttanut vakavia myrkytyksiä, myös kuolemantapauksia. Itiöemät keräävät arseenia, eikä lajia saa koskaan syödä, ei raakana eikä kypsennettynä.",
+      "confusion": "Maatähdet kuten Geastrum triplex halkeavat myös liuskoiksi, mutta niillä on erillinen, paperimainen sisempi itiöpussi ja kerroksellinen ulkokuori; tämä sieni on yksiseinäinen malja, jossa on sileä liila tai violetti vuori eikä sisäistä itiöpussia. Peziza ammophila on ruskehtava malja, joka kasvaa hautautuneena rannikkodyynien hiekkaan, ei violetti kruunu metsämaassa. Helvella acetabulum on keltaruskea pikari lyhyellä, tanakalla, voimakkaasti uurteisella jalalla; tällä lajilla on liilanvioletti sisus eikä varsinaista jalkaa. Pienemmät, syvänvioletit maljat kuten Peziza violacea jäävät maljamaisiksi, eivät halkea teräväkärkisten liuskojen kruunuksi ja istuvat tavallisesti kokonaan maanpinnan yläpuolella tai lyhyessä varressa.",
+      "notes": "Tallennettu leveys 3–20 cm kattaa nuoret, vielä suljetut tai juuri avautuvat itiöemät (noin 3–6 cm korkeita ja enintään 8 cm leveitä) sekä poikkeuksellisen kypsän enimmäiskoon; tyypilliset avautuneet maljat Euroopassa ovat noin 8–15 cm levyisiä. Jalka on surkastunut tai puuttuu, joten jalan kokoa ei tallenneta. Luotettavimmat maastotuntomerkit ovat hautautunut, ontto alku, teräväkärkisten liuskojen kruunu ja sileä liila tai violetti sisäpinta.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.wikidata.org/wiki/Q2030523"
+      ],
+      "label": "kruunumaljakas"
+    },
+    "fr": {
+      "description": "Ascomycète de printemps et de début d’été qui commence comme une fructification enfouie, creuse et globuleuse, puis s’ouvre en couronne ou en étoile. Les coupes matures mesurent typiquement 8–15 cm de large, parfois jusqu’à 20 cm ; les jeunes fructifications ont environ 3–6 cm de haut et jusqu’à 8 cm de large. La paroi se fend depuis le bord en 4–10 lobes pointus, triangulaires, qui se rabattent vers l’arrière et vers l’extérieur. La face interne est lisse, lilas pâle à violette ou brun-violet. La face externe est blanchâtre à crème, puis ocre, finement duveteuse et souvent poudrée de terre. Il n’y a pas de vrai pied, seulement une base courte, rudimentaire et blanchâtre, et la fructification siège en partie enfoncée dans le sol.",
+      "cap": "3–20 cm de large. Les jeunes fructifications sont irrégulièrement globuleuses ou en forme de calice, hautes de 3–6 cm et larges jusqu’à 8 cm, le plus souvent enfouies, et s’ouvrent au sommet. À maturité, la paroi se fend en 4–10 lobes pointus et la coupe s’aplatit, typiquement jusqu’à 8–15 cm de large, exceptionnellement jusqu’à 20 cm. La face interne est lisse, d’abord lilas rosâtre pâle, puis violette à brun-violet. La face externe est finement feutrée, blanchâtre chez le jeune, plus tard ocre à brun-violet, et généralement souillée de terre.",
+      "hymenium": "La surface fertile est le revêtement interne, lisse, de la coupe. Avec l’âge, il peut devenir légèrement ridé, mais il n’est ni plissé, ni alvéolé, ni denté.",
+      "stipe": "Il n’y a pas de vrai pied. Une base courte, rudimentaire et blanchâtre est enfouie dans le sol, et la fructification siège en partie enfoncée dans la terre.",
+      "flesh": "Assez épaisse, 3–5 mm, cassante, blanchâtre et humide à l’état frais. L’odeur et la saveur ne sont pas distinctives.",
+      "sporePrint": "Blanche. Les spores sont ellipsoïdes, d’environ 13–18 × 6–8,5 µm (pour le matériel nord-américain on donne parfois 14–22 × 7–9 µm), à extrémités arrondies et avec une ou deux gouttelettes d’huile. Elles sont très finement verruqueuses, bien qu’elles puissent paraître lisses à faible grossissement. Les asques sont octosporés, amyloïdes à l’apex.",
+      "habitat": "Au sol au printemps et au début de l’été, typiquement de mai à juillet en Europe centrale, sur sol calcaire dans les forêts de conifères ou mixtes, surtout sous épicéa, pin et hêtre. Dans les régions plus chaudes, elle peut apparaître dès mars ou avril, et dans certaines parties de l’ouest de l’Amérique du Nord elle fructifie aussi en été et en automne. Elle est souvent rare, mais peut pousser en grands groupes. Les fructifications commencent enfouies dans le sol, la litière d’aiguilles ou la mousse, puis siègent à demi enfoncées à la surface.",
+      "uses": "Toxique. Elle a provoqué des empoisonnements graves, y compris des décès. Les fructifications accumulent de l’arsenic, et l’espèce ne doit jamais être consommée, crue ou cuite.",
+      "confusion": "Les géastres tels que Geastrum triplex se fendent aussi en lobes, mais ils ont un sac sporifère interne distinct, papyracé, et une peau externe en couches ; ce champignon est une coupe à paroi simple, au revêtement lisse lilas à violet, sans sac sporifère interne. Peziza ammophila est une coupe brunâtre qui pousse enfouie dans le sable des dunes côtières, non une couronne violette des sols forestiers. Helvella acetabulum est un calice jaune-brun porté par un pied court, robuste et fortement côtelé ; cette espèce a un intérieur lilas-violet et pas de vrai pied. Les coupes violettes plus petites, telles que Peziza violacea, restent en coupe, ne se fendent pas en couronne de lobes pointus, et siègent habituellement entièrement au-dessus du sol ou sur un court pédicelle.",
+      "notes": "La largeur enregistrée de 3–20 cm couvre les jeunes fructifications encore fermées ou juste en train de s’ouvrir (hautes d’environ 3–6 cm et larges jusqu’à 8 cm) et le maximum exceptionnel des exemplaires matures ; les coupes ouvertes typiques en Europe mesurent environ 8–15 cm de large. Le pied est rudimentaire ou absent, si bien qu’aucune taille de pied n’est enregistrée. Les caractères de terrain les plus fiables sont le départ enfoui et creux, la couronne de lobes pointus, et la face interne lisse, lilas à violette.",
+      "names": [
+        "Pézize superbe"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.gbif.org/species/2594999"
+      ],
+      "label": "Pézize couronnée"
+    },
+    "he": {
+      "description": "פטריית שק של האביב וראשית הקיץ, שמתחילה כגוף פרי קבור, חלול ודמוי כדור, ואחר כך נפתחת לכתר או לכוכב. הגביעים הבשלים רחבים בדרך כלל 8–15 cm, ולעיתים עד 20 cm; גופי הפרי הצעירים גבוהים בערך 3–6 cm ורחבים עד 8 cm. הדופן נבקעת מן השפה ל־4–10 קרניים מחודדות ומשולשות שמתקפלות לאחור והחוצה. פני השטח הפנימיים חלקים, בגוון לילך חיוור עד סגול או סגול־חום. פני השטח החיצוניים לבנבנים עד שמנת, אחר כך בגוון אוכרה, מלבדנים דק ולעיתים קרובות מואבקים באדמה. אין רגל אמיתית, אלא בסיס קצר, ראשוני ולבנבן, וגוף הפרי יושב שקוע בחלקו בקרקע.",
+      "cap": "3–20 cm ברוחב. גופי הפרי הצעירים כדוריים או גביעיים באופן בלתי סדיר, גבוהים 3–6 cm ורחבים עד 8 cm, ברובם קבורים, ונפתחים בראש. בבשלות הדופן נבקעת ל־4–10 קרניים מחודדות והגביע משתטח, בדרך כלל עד 8–15 cm ברוחב, ובאופן חריג עד 20 cm. פני השטח הפנימיים חלקים, תחילה לילך ורוד חיוור, אחר כך סגול עד סגול־חום. פני השטח החיצוניים מלבדנים דק, לבנבנים בצעירותם, אחר כך אוכרה עד חום־סגול, ובדרך כלל מלוכלכים באדמה.",
+      "hymenium": "המשטח הפורה הוא הציפוי הפנימי החלק של הגביע. עם הגיל הוא עלול להתקמט מעט, אך אינו מקופל, מנוקב או משונן.",
+      "stipe": "אין רגל אמיתית. בסיס קצר, ראשוני ולבנבן קבור בקרקע, וגוף הפרי יושב שקוע בחלקו באדמה.",
+      "flesh": "עבה למדי, 3–5 mm, שבירה, לבנבנה ולחה במצב טרי. הריח והטעם אינם ייחודיים.",
+      "sporePrint": "לבן. הנבגים אליפסואידיים, בערך 13–18 × 6–8,5 µm (לחומר צפון־אמריקאי מציינים לעיתים 14–22 × 7–9 µm), עם קצוות מעוגלים וטיפת שמן אחת או שתיים. הם מגורגרים דק מאוד, אף כי בהגדלה נמוכה הם עלולים להיראות חלקים. השקיקים בני שמונה נבגים, ועמילואידיים בקצה.",
+      "habitat": "על הקרקע באביב ובראשית הקיץ, במרכז אירופה בדרך כלל ממאי עד יולי, על קרקע גירית ביערות מחטניים או מעורבים, במיוחד תחת אשוחית, אורן ובוקיצה. באזורים חמים יותר היא עשויה להופיע כבר ממרס או מאפריל, ובחלקים של מערב צפון אמריקה היא גם מניבה בקיץ ובסתיו. לעיתים קרובות היא נדירה, אך יכולה לגדול בקבוצות גדולות. גופי הפרי מתחילים קבורים בקרקע, בשתת מחטים או בטחב, ואחר כך יושבים שקועים למחצה על פני השטח.",
+      "uses": "רעילה. גרמה להרעלות חמורות, כולל מקרי מוות. גופי הפרי צוברים ארסן, ואין לאכול את המין הזה לעולם, לא חי ולא מבושל.",
+      "confusion": "כוכבי קרקע כמו Geastrum triplex גם הם נבקעים לקרניים, אך יש להם שק נבגים פנימי נפרד דמוי נייר וקליפה חיצונית שכבתית; פטרייה זו היא גביע בעל דופן אחת, עם ציפוי חלק בגוון לילך עד סגול וללא שק נבגים פנימי. Peziza ammophila היא גביע חומם שגדל קבור בחול דיונות חוף, לא כתר סגול של קרקעות יער. Helvella acetabulum הוא גביע חום־צהבהב על רגל קצרה, עבה ומחורצת מאוד; למין הזה פנים לילך־סגול ואין רגל אמיתית. גביעים סגולים קטנים יותר כמו Peziza violacea נשארים בצורת גביע, אינם נבקעים לכתר של קרניים מחודדות, ויושבים בדרך כלל כולם מעל הקרקע או על עוקץ קצר.",
+      "notes": "הרוחב המאוחסן 3–20 cm מכסה גופי פרי צעירים שעדיין סגורים או שרק נפתחים (גבוהים בערך 3–6 cm ורחבים עד 8 cm) ואת המקסימום החריג של הפרטים הבשלים; גביעים פתוחים טיפוסיים באירופה רחבים בערך 8–15 cm. הרגל ראשונית או חסרה, ולכן לא מאוחסן גודל רגל. סימני השדה האמינים ביותר הם ההתחלה הקבורה והחלולה, כתר הקרניים המחודדות, והפנים החלקים בגוון לילך עד סגול.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+      ],
+      "label": "קערית נאה"
+    },
+    "hi": {
+      "description": "वसंत से ग्रीष्म के आरंभ तक फलने वाला एस्कोमाइसीट, जो दबे हुए, खोखले, गोल फलकाय के रूप में शुरू होता है और बाद में मुकुट या तारे के रूप में खुलता है। परिपक्व प्याले आमतौर पर 8–15 cm चौड़े होते हैं, कभी-कभी 20 cm तक; युवा फलकाय लगभग 3–6 cm ऊँचे और अधिकतम 8 cm चौड़े होते हैं। दीवार किनारे से 4–10 नुकीली, त्रिकोणीय किरणों में फटती है, जो पीछे और बाहर की ओर मुड़ जाती हैं। भीतरी सतह चिकनी होती है, फीकी बैंजनी से बैंगनी या भूरे-बैंगनी रंग की। बाहरी सतह सफ़ेद से क्रीम, बाद में गेरुआ, महीन रोएँदार और अक्सर मिट्टी से धूलि-मंडित होती है। कोई असली डंठल नहीं होता, केवल एक छोटी, अवशिष्ट, सफ़ेद आधार होती है, और फलकाय आंशिक रूप से ज़मीन में धँसा रहता है।",
+      "cap": "3–20 cm चौड़ा। युवा फलकाय अनियमित रूप से गोल या प्यालेनुमा होते हैं, 3–6 cm ऊँचे और अधिकतम 8 cm चौड़े, अधिकतर दबे हुए, और ऊपर से खुलते हैं। परिपक्वता पर दीवार 4–10 नुकीली किरणों में फटती है और प्याला चपटा हो जाता है, आमतौर पर 8–15 cm चौड़ाई तक, असाधारण रूप से 20 cm तक। भीतरी सतह चिकनी होती है, पहले फीकी गुलाबी-बैंजनी, फिर बैंगनी से भूरे-बैंगनी। बाहरी सतह महीन महसूसी होती है, युवावस्था में सफ़ेद, बाद में गेरुआ से बैंगनी-भूरी, और आमतौर पर मिट्टी से मैली।",
+      "hymenium": "उपजाऊ सतह प्याले की भीतरी, चिकनी परत है। उम्र के साथ यह थोड़ी सिकुड़ सकती है, पर यह तहदार, गड्ढेदार या दाँतेदार नहीं होती।",
+      "stipe": "कोई असली डंठल नहीं होता। एक छोटी, अवशिष्ट, सफ़ेद आधार मिट्टी में दबी रहती है, और फलकाय आंशिक रूप से ज़मीन में धँसा रहता है।",
+      "flesh": "काफ़ी मोटी, 3–5 mm, भुरभुरी, सफ़ेद, और ताज़ा होने पर नम। गंध और स्वाद विशेष नहीं हैं।",
+      "sporePrint": "सफ़ेद। बीजाणु अंडाकार होते हैं, लगभग 13–18 × 6–8,5 µm (उत्तर अमेरिकी सामग्री के लिए कभी-कभी 14–22 × 7–9 µm दिया जाता है), गोल सिरों और एक या दो तेल की बूँदों के साथ। वे बहुत महीन मस्सेदार होते हैं, हालांकि कम आवर्धन पर चिकने लग सकते हैं। ऐस्काई आठ-बीजाणु वाले होते हैं, सिरे पर ऐमिलॉइड।",
+      "habitat": "वसंत और ग्रीष्म के आरंभ में ज़मीन पर, मध्य यूरोप में आमतौर पर मई से जुलाई तक, चीड़ या मिश्रित वनों की चूनायुक्त मिट्टी पर, विशेषकर स्प्रूस, पाइन और बीच के नीचे। गर्म क्षेत्रों में यह मार्च या अप्रैल से दिखाई दे सकता है, और पश्चिमी उत्तर अमेरिका के कुछ भागों में यह ग्रीष्म और शरद में भी फलता है। यह अक्सर दुर्लभ होता है, पर बड़े समूहों में उग सकता है। फलकाय मिट्टी, सुई-पतझड़ या काई में दबे हुए शुरू होते हैं और बाद में सतह पर आधे धँसे रहते हैं।",
+      "uses": "विषैला। इसने गंभीर विषाक्तताएँ पैदा की हैं, जिनमें मृत्यु भी शामिल है। फलकाय आर्सेनिक जमा करते हैं, और इस जाति को कभी नहीं खाना चाहिए, कच्चा या पका हुआ।",
+      "confusion": "पृथ्वी-तारे जैसे Geastrum triplex भी किरणों में फटते हैं, पर उनके पास अलग, कागज़ी भीतरी बीजाणु-थैली और परतदार बाहरी त्वचा होती है; यह कवक एक दीवार वाला प्याला है, जिसकी चिकनी बैंजनी से बैंगनी परत है और कोई भीतरी बीजाणु-थैली नहीं। Peziza ammophila एक भूरा प्याला है जो तटीय टिब्बों की रेत में दबा रहता है, वन-मिट्टी का बैंगनी मुकुट नहीं। Helvella acetabulum छोटे, मोटे, сильно धारीदार डंठल पर पीला-भूरा प्याला है; इस जाति का भीतरी भाग बैंजनी-बैंगनी होता है और असली डंठल नहीं होता। छोटे, गहरे बैंगनी प्याले जैसे Peziza violacea प्याले के आकार में रहते हैं, नुकीली किरणों के मुकुट में नहीं फटते, और आमतौर पर पूरी तरह ज़मीन के ऊपर या छोटे डंठल पर बैठते हैं।",
+      "notes": "संग्रहित चौड़ाई 3–20 cm युवा, अभी बंद या अभी-अभी खुलते फलकायों (लगभग 3–6 cm ऊँचे और अधिकतम 8 cm चौड़े) और परिपक्व नमूनों के असाधारण अधिकतम को कवर करती है; यूरोप में खुले प्याले लगभग 8–15 cm चौड़े होते हैं। डंठल अवशिष्ट या अनुपस्थित होता है, इसलिए डंठल का आकार संग्रहित नहीं किया जाता। सबसे विश्वसनीय क्षेत्रीय लक्षण दबी हुई, खोखली शुरुआत, नुकीली किरणों का मुकुट, और चिकनी बैंजनी से बैंगनी भीतरी सतह हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Proljetna do rano ljetna ascomyceta koja počinje kao zakopano, šuplje, kuglasto plodište i kasnije se otvara u krunu ili zvijezdu. Zrele čašice tipično imaju 8–15 cm u promjeru, ponekad do 20 cm; mlada plodišta visoka su oko 3–6 cm i široka do 8 cm. Stijenka se od ruba rascijepi na 4–10 šiljastih, trokutastih krakova koji se savijaju unatrag i prema van. Unutarnja površina je glatka, blijedoljubičasta do ljubičasta ili smeđoljubičasta. Vanjska površina je bjelkasta do krem, kasnije okrasta, fino pustena i često zaprašena zemljom. Pravog stručka nema, postoji samo kratka, zakržljala, bjelkasta baza, a plodište sjedi djelomično uronjeno u tlo.",
+      "cap": "3–20 cm u promjeru. Mlada plodišta su nepravilno kuglasta ili peharasta, visoka 3–6 cm i široka do 8 cm, uglavnom zakopana, i otvaraju se na vrhu. U zrelosti se stijenka rascijepi na 4–10 šiljastih krakova, a čašica se spljošti, tipično na 8–15 cm u promjeru, iznimno na 20 cm. Unutarnja površina je glatka, najprije blijedoružičastoljubičasta, zatim ljubičasta do smeđoljubičasta. Vanjska površina je fino pustena, u mladosti bjelkasta, kasnije okrasta do ljubičastosmeđa i obično zaprljana zemljom.",
+      "hymenium": "Plodna presvlaka je unutarnja, glatka obloga čašice. U starosti se može malo naborati, ali nije presavijena, jamkasta ni nazubljena.",
+      "stipe": "Pravog stručka nema. Kratka, zakržljala, bjelkasta baza zakopana je u tlu, a plodište sjedi djelomično uronjeno u zemlju.",
+      "flesh": "Prilično debela, 3–5 mm, lomljiva, bjelkasta i u svježem stanju vlažna. Miris i okus nisu izraženi.",
+      "sporePrint": "Bijeli. Spore su elipsoidne, oko 13–18 × 6–8,5 µm (za sjevernoamerički materijal ponekad se navodi 14–22 × 7–9 µm), sa zaobljenim krajevima i jednom ili dvjema uljnim kapljicama. Vrlo su fino bradavičave, iako pri malom povećanju mogu izgledati glatke. Askusi su osmerosporni, na vrhu amiloidni.",
+      "habitat": "Na tlu u proljeće i rano ljeto, u Srednjoj Europi tipično od svibnja do srpnja, na vapnenastom tlu u crnogoričnim ili mješovitim šumama, osobito pod smrekom, borom i bukvom. U toplijim predjelima može se pojaviti od ožujka ili travnja, a u dijelovima zapadne Sjeverne Amerike plodi i ljeti i u jesen. Često je rijetka, ali može rasti u velikim skupinama. Plodišta počinju zakopana u tlu, u igličastom strou ili u mahovini, a kasnije sjede napola uronjena na površini.",
+      "uses": "Otrovna. Uzrokovala je teška trovanja, uključujući smrtne slučajeve. Plodišta nakupljaju arsen i ovu vrstu nikada ne treba jesti, sirovu ni kuhanu.",
+      "confusion": "Zvjezdače kao Geastrum triplex također se rascijepaju u krakove, ali imaju odvojenu, papirnatu unutarnju trosnu vrećicu i slojevitu vanjsku kožu; ova je gljiva jednoslojna čašica s glatkom ljubičastom do lila oblogom i bez unutarnje trosne vrećice. Peziza ammophila je smećkasta čašica koja raste zakopana u pijesku priobalnih dina, a ne ljubičasta kruna šumskih tala. Helvella acetabulum je žutosmeđi pehar na kratkom, zbijenom, jako rebrastom stručku; ova vrsta ima lila-ljubičastu unutrašnjost i nema pravi stručak. Manje, tamnoljubičaste čašice kao Peziza violacea ostaju čašaste, ne rascijepaju se u krunu šiljastih krakova i obično sjede potpuno iznad tla ili na kratkoj stapci.",
+      "notes": "Pohranjena širina 3–20 cm obuhvaća mlada, još zatvorena ili tek se otvarajuća plodišta (visoka oko 3–6 cm i široka do 8 cm) te iznimni maksimum zrelih primjeraka; tipične otvorene čašice u Europi imaju oko 8–15 cm u promjeru. Stručak je zakržljao ili ga nema, pa se njegova mjera ne pohranjuje. Najpouzdanija terenska obilježja su zakopani, šuplji početak, kruna šiljastih krakova i glatka ljubičasta do lila unutarnja površina.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Tavaszi–kora nyári tömlősgomba, amely elásott, üreges, gömbölyű termőtestként indul, majd később koronává vagy csillaggá nyílik. Az érett csészék tipikusan 8–15 cm szélesek, alkalmanként 20 cm-ig; a fiatal termőtestek körülbelül 3–6 cm magasak és legfeljebb 8 cm szélesek. A fal a peremtől 4–10 hegyes, háromszögű karéjra hasad, amelyek hátra és kifelé hajlanak. A belső felszín sima, halványlila vagy ibolyás, esetleg barnásibolya. A külső felszín fehéres vagy krémszínű, később okkersárga, finoman nemezes, és gyakran földdel porított. Igazi tönkje nincs, csak rövid, csökevényes, fehéres bázisa, és a termőtest részben a talajba süllyedve ül.",
+      "cap": "3–20 cm széles. A fiatal termőtestek szabálytalanul gömbölyűek vagy kehely alakúak, 3–6 cm magasak és legfeljebb 8 cm szélesek, többnyire elásottak, és felül nyílnak. Éretten a fal 4–10 hegyes karéjra hasad, a csésze pedig ellaposodik, tipikusan 8–15 cm szélességig, kivételesen 20 cm-ig. A belső felszín sima, először halvány rózsaszínes lila, majd ibolyás vagy barnásibolya. A külső felszín finoman nemezes, fiatalon fehéres, később okkersárga vagy ibolyásbarna, és általában földdel szennyezett.",
+      "hymenium": "A termőréteg a csésze belső, sima bélése. Idősen kissé ráncosodhat, de nem redős, gödrös vagy fogazott.",
+      "stipe": "Igazi tönkje nincs. Rövid, csökevényes, fehéres bázisa a talajba van ásva, és a termőtest részben a földbe süllyedve ül.",
+      "flesh": "Meglehetősen vastag, 3–5 mm, törékeny, fehéres, frissen nedves. Szaga és íze nem jellemző.",
+      "sporePrint": "Fehér. A spórák ellipszoidok, körülbelül 13–18 × 6–8,5 µm (észak-amerikai anyagból néha 14–22 × 7–9 µm-t adnak meg), lekerekített végűek, egy vagy két olajcseppel. Nagyon finoman szemölcsösek, bár kis nagyításnál simának tűnhetnek. A tömlők nyolcspórásak, csúcsukon amiloidok.",
+      "habitat": "A talajon tavasszal és kora nyáron, Közép-Európában tipikusan májustól júliusig, meszes talajon fenyvesekben vagy elegyes erdőkben, különösen luc, fenyő és bükk alatt. Melegebb vidékeken már márciusban vagy áprilisban megjelenhet, Nyugat-Észak-Amerika egyes részein pedig nyáron és ősszel is terem. Gyakran ritka, de nagy csoportokban nőhet. A termőtestek talajban, tűlevél-avarban vagy mohában elásva indulnak, később félig a felszínen süllyedve ülnek.",
+      "uses": "Mérgező. Súlyos, akár halálos mérgezéseket okozott. A termőtestek arzént halmoznak fel, és a fajt soha nem szabad enni, se nyersen, se főzve.",
+      "confusion": "A csillaggombák, például a Geastrum triplex, szintén karéjakra hasadnak, de külön, papírszerű belső spórazsákjuk és réteges külső burkuk van; ez a gomba egyfalú csésze sima lila vagy ibolyás béléssel, belső spórazsák nélkül. A Peziza ammophila barnás csésze, amely tengerparti dűnehomokban elásva nő, nem ibolyás korona erdei talajon. A Helvella acetabulum sárgásbarna kehely rövid, vaskos, erősen bordázott tönkön; ennek a fajnak lila-ibolyás belseje van, és nincs igazi tönkje. A kisebb, mélyibolya csészék, például a Peziza violacea, csésze alakúak maradnak, nem hasadnak hegyes karéjú koronává, és általában teljesen a talaj fölött vagy rövid nyelecskeén ülnek.",
+      "notes": "A tárolt 3–20 cm-es szélesség a még zárt vagy éppen nyíló fiatal termőtesteket (körülbelül 3–6 cm magasak és legfeljebb 8 cm szélesek) és az érett példányok kivételes maximumát fedi; a tipikus kinyílt európai csészék körülbelül 8–15 cm szélesek. A tönk csökevényes vagy hiányzik, ezért tönkméretet nem tárolunk. A legmegbízhatóbb terepi bélyegek az elásott, üreges kezdet, a hegyes karéjak koronája és a sima lila vagy ibolyás belső felszín.",
+      "names": [
+        "Tulipán csészegomba"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://hu.wikipedia.org/wiki/Tulip%C3%A1n-cs%C3%A9szegomba"
+      ],
+      "label": "Tulipán-csészegomba"
+    },
+    "id": {
+      "description": "Ascomycota musim semi hingga awal musim panas yang dimulai sebagai tubuh buah terkubur, berongga, dan berbentuk bola, lalu kemudian terbuka menjadi mahkota atau bintang. Cawan matang biasanya 8–15 cm lebarnya, kadang hingga 20 cm; tubuh buah muda setinggi sekitar 3–6 cm dan lebar hingga 8 cm. Dinding retak dari tepi menjadi 4–10 jari runcing berbentuk segitiga yang melipat ke belakang dan ke luar. Permukaan dalam licin, ungu muda pucat hingga ungu atau ungu kecokelatan. Permukaan luar keputihan hingga krem, kemudian oker, berbulu halus, dan sering berdebu tanah. Tidak ada batang sejati, hanya pangkal pendek, rudimenter, dan keputihan, dan tubuh buah duduk sebagian terbenam di tanah.",
+      "cap": "3–20 cm lebarnya. Tubuh buah muda berbentuk bola atau piala secara tidak teratur, tinggi 3–6 cm dan lebar hingga 8 cm, sebagian besar terkubur, dan terbuka di puncak. Pada kematangan dinding retak menjadi 4–10 jari runcing dan cawan merata, biasanya hingga 8–15 cm lebar, luar biasa hingga 20 cm. Permukaan dalam licin, mula-mula ungu muda kemerahan pucat, kemudian ungu hingga ungu kecokelatan. Permukaan luar berbulu halus seperti felt, keputihan ketika muda, kemudian oker hingga cokelat keunguan, dan biasanya kotor oleh tanah.",
+      "hymenium": "Permukaan subur adalah lapisan dalam yang licin pada cawan. Seiring usia ia dapat sedikit berkerut, tetapi tidak berlipat, berlekuk, atau bergigi.",
+      "stipe": "Tidak ada batang sejati. Pangkal pendek, rudimenter, dan keputihan terkubur di tanah, dan tubuh buah duduk sebagian terbenam di bumi.",
+      "flesh": "Cukup tebal, 3–5 mm, rapuh, keputihan, dan lembap ketika segar. Bau dan rasa tidak khas.",
+      "sporePrint": "Putih. Spora berbentuk elipsoid, sekitar 13–18 × 6–8,5 µm (untuk bahan Amerika Utara kadang disebutkan 14–22 × 7–9 µm), dengan ujung membulat dan satu atau dua tetes minyak. Sangat halus bergerigi, meskipun pada pembesaran rendah dapat tampak licin. Askus berdelapan spora, amiloid di ujung.",
+      "habitat": "Di tanah pada musim semi dan awal musim panas, di Eropa Tengah biasanya dari Mei hingga Juli, pada tanah berkapur di hutan conifer atau campuran, terutama di bawah cemara, pinus, dan beech. Di daerah yang lebih hangat ia dapat muncul sejak Maret atau April, dan di bagian barat Amerika Utara ia juga berbuah pada musim panas dan musim gugur. Sering langka, tetapi dapat tumbuh dalam kelompok besar. Tubuh buah mulai terkubur di tanah, seresah jarum, atau lumut, lalu kemudian duduk setengah terbenam di permukaan.",
+      "uses": "Beracun. Telah menyebabkan keracunan serius, termasuk kematian. Tubuh buah menumpuk arsenik, dan spesies ini tidak boleh dimakan, mentah atau dimasak.",
+      "confusion": "Bintang tanah seperti Geastrum triplex juga retak menjadi jari, tetapi memiliki kantung spora dalam yang terpisah dan seperti kertas serta kulit luar berlapis; jamur ini adalah cawan berdinding tunggal dengan lapisan licin ungu muda hingga ungu dan tanpa kantung spora dalam. Peziza ammophila adalah cawan kecokelatan yang tumbuh terkubur di pasir gumuk pantai, bukan mahkota ungu tanah hutan. Helvella acetabulum adalah piala kuning-cokelat pada batang pendek, kekar, dan berusuk kuat; spesies ini memiliki bagian dalam ungu muda-ungu dan tidak punya batang sejati. Cawan ungu yang lebih kecil seperti Peziza violacea tetap berbentuk cawan, tidak retak menjadi mahkota jari runcing, dan biasanya duduk sepenuhnya di atas tanah atau pada tangkai pendek.",
+      "notes": "Lebar tersimpan 3–20 cm mencakup tubuh buah muda yang masih tertutup atau baru membuka (tinggi sekitar 3–6 cm dan lebar hingga 8 cm) serta maksimum luar biasa spesimen matang; cawan terbuka tipikal di Eropa berukuran sekitar 8–15 cm lebar. Batang rudimenter atau tidak ada, jadi ukuran batang tidak disimpan. Ciri lapangan yang paling andal adalah awal yang terkubur dan berongga, mahkota jari runcing, serta permukaan dalam yang licin, ungu muda hingga ungu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Ascomicete di primavera e inizio estate che inizia come un corpo fruttifero interrato, cavo e globoso, e più tardi si apre a corona o a stella. Le coppe mature misurano tipicamente 8–15 cm di larghezza, talvolta fino a 20 cm; i corpi giovani sono alti circa 3–6 cm e larghi fino a 8 cm. La parete si fende dal margine in 4–10 lobi appuntiti e triangolari che si ripiegano indietro e verso l’esterno. La faccia interna è liscia, lilla pallido fino a violetto o violetto-brunastro. La faccia esterna è biancastra o crema, poi ocra, finemente tomentosa e spesso cosparsa di terra. Non c’è un vero gambo, solo una base corta, rudimentale e biancastra, e il corpo fruttifero siede in parte affondato nel suolo.",
+      "cap": "3–20 cm di larghezza. I corpi giovani sono irregolarmente globosi o a calice, alti 3–6 cm e larghi fino a 8 cm, per lo più interrati, e si aprono in cima. A maturità la parete si fende in 4–10 lobi appuntiti e la coppa si appiattisce, tipicamente fino a 8–15 cm di larghezza, eccezionalmente fino a 20 cm. La faccia interna è liscia, prima lilla rosato pallido, poi violetta fino a violetto-brunastra. La faccia esterna è finemente feltrosa, biancastra da giovane, più tardi ocra fino a bruno-violetto, e di solito sporca di terra.",
+      "hymenium": "La superficie fertile è il rivestimento interno, liscio, della coppa. Con l’età può diventare un po’ rugoso, ma non è piegato, alveolato né dentato.",
+      "stipe": "Non c’è un vero gambo. Una base corta, rudimentale e biancastra è interrata nel suolo, e il corpo fruttifero siede in parte affondato nella terra.",
+      "flesh": "Abbastanza spessa, 3–5 mm, fragile, biancastra e umida da fresca. Odore e sapore non sono distintivi.",
+      "sporePrint": "Bianca. Le spore sono ellissoidi, di circa 13–18 × 6–8,5 µm (per materiale nordamericano a volte si indicano 14–22 × 7–9 µm), con estremità arrotondate e una o due goccioline d’olio. Sono molto finemente verrucose, sebbene a basso ingrandimento possano apparire lisce. Gli aschi sono ottosporici, amiloidi all’apice.",
+      "habitat": "Sul terreno in primavera e all’inizio dell’estate, tipicamente da maggio a luglio in Europa centrale, su suoli calcarei in boschi di conifere o misti, soprattutto sotto abete rosso, pino e faggio. Nelle regioni più calde può comparire già da marzo o aprile, e in parti del Nord America occidentale fruttifica anche in estate e in autunno. È spesso rara, ma può crescere in gruppi numerosi. I corpi fruttiferi iniziano interrati nel suolo, nella lettiera di aghi o nel muschio, e più tardi siedono a metà affondati in superficie.",
+      "uses": "Velenosa. Ha causato avvelenamenti gravi, comprese morti. I corpi fruttiferi accumulano arsenico, e la specie non va mai mangiata, cruda o cotta.",
+      "confusion": "Le stelle di terra come Geastrum triplex si fendono anch’esse in lobi, ma hanno un sacco sporale interno distinto, cartaceo, e una pelle esterna a strati; questo fungo è una coppa a parete semplice, con un rivestimento liscio lilla fino a violetto e senza sacco sporale interno. Peziza ammophila è una coppa brunastra che cresce interrata nella sabbia delle dune costiere, non una corona violetta di suoli forestali. Helvella acetabulum è un calice giallo-bruno su un gambo corto, tozzo e fortemente costolato; questa specie ha un interno lilla-violetto e non un vero gambo. Le coppe violette più piccole, come Peziza violacea, restano a coppa, non si fendono in una corona di lobi appuntiti, e di solito siedono del tutto sopra il suolo o su un breve pedicello.",
+      "notes": "La larghezza registrata di 3–20 cm copre i corpi giovani ancora chiusi o che si stanno appena aprendo (alti circa 3–6 cm e larghi fino a 8 cm) e il massimo eccezionale degli esemplari maturi; le coppe aperte tipiche in Europa misurano circa 8–15 cm di larghezza. Il gambo è rudimentale o assente, quindi non si registra una misura di gambo. I caratteri di campo più affidabili sono l’inizio interrato e cavo, la corona di lobi appuntiti e la faccia interna liscia, lilla fino a violetta.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "春から初夏にかけて生じる子嚢菌で、地中に埋まった中空の球状子実体として始まり、のちに王冠または星形に開く。成熟したカップはふつう横幅 8–15 cm、ときに 20 cm に達する。若い子実体は高さおよそ 3–6 cm、幅は最大 8 cm。壁は縁から 4–10 枚の先のとがった三角形の裂片に裂け、後方および外側へ折り返す。内面は平滑で、淡いライラック色から紫色、あるいは褐紫色。外面は白っぽいクリーム色、のちに黄土色となり、細かい綿毛に覆われ、しばしば土をかぶる。真の柄はなく、短い退化した白色の基部があるだけで、子実体は一部地中に沈んで座る。",
+      "cap": "横幅 3–20 cm。若い子実体は不規則な球形または杯形で、高さ 3–6 cm、幅は最大 8 cm、多くは埋もれ、頂部から開く。成熟すると壁は 4–10 枚の先のとがった裂片に裂け、カップは扁平になり、ふつう横幅 8–15 cm、まれに 20 cm になる。内面は平滑で、初めは淡いピンクがかったライラック色、のちに紫色から褐紫色。外面は細かいフェルト状で、若いときは白っぽく、のちに黄土色から紫褐色となり、ふつう土で汚れる。",
+      "hymenium": "生殖面はカップ内側の平滑な内張りである。老成するとややしわ寄ることがあるが、褶状でも、窪んでも、歯状でもない。",
+      "stipe": "真の柄はない。短い退化した白色の基部が土中に埋まり、子実体は一部地中に沈んで座る。",
+      "flesh": "かなり厚く、3–5 mm、もろく、白っぽく、新鮮なときは湿っている。においと味は目立たない。",
+      "sporePrint": "白色。胞子は楕円形で、およそ 13–18 × 6–8,5 µm（北米産ではときに 14–22 × 7–9 µm とされる）、端は丸く、油滴を一つまたは二つ持つ。ごく細かいいぼ状だが、低倍率では平滑に見えることがある。子嚢は八胞子性で、先端はアミロイド性。",
+      "habitat": "春から初夏にかけて地上に生じ、中央ヨーロッパではふつう五月から七月まで、針葉樹林または混交林の石灰質土壌に、とくにトウヒ、マツ、ブナの下に出る。温暖な地域では三月または四月から現れることがあり、北米西部の一部では夏と秋にも発生する。しばしばまれだが、大きな群れになることもある。子実体は土、針葉の落葉、またはコケに埋もれて始まり、のちに地表に半ば沈んで座る。",
+      "uses": "有毒。重い中毒を起こし、死亡例もある。子実体はヒ素を蓄積するため、この種は生でも加熱しても決して食べるべきではない。",
+      "confusion": "Geastrum triplex のようなツチグリ類も裂片に開くが、紙質の内側の胞子嚢と層状の外皮を別に持つ。本菌は一枚壁のカップで、平滑なライラック色から紫色の内張りをもち、内側の胞子嚢はない。Peziza ammophila は海岸砂丘の砂に埋もれて生じる褐色のカップであり、林地の紫色の王冠ではない。Helvella acetabulum は短く太い、強く肋のある柄の上の黄褐色の杯であり、本種はライラック紫色の内部をもち、真の柄はない。Peziza violacea のような小型の濃紫色のカップは杯形のまま、先のとがった裂片の王冠には裂けず、ふつう地面の上に完全に座るか、短い柄の上に付く。",
+      "notes": "記録される幅 3–20 cm は、まだ閉じているか開き始めの若い子実体（高さおよそ 3–6 cm、幅最大 8 cm）と、成熟個体の例外的な最大値を含む。ヨーロッパの典型的な開いたカップはおよそ 8–15 cm 幅である。柄は退化しているか欠くため、柄の寸法は記録されない。最も信頼できる野外形質は、埋まった中空の始まり、先のとがった裂片の王冠、および平滑なライラック色から紫色の内面である。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "봄부터 초여름에 나오는 자낭균으로, 땅속에 묻힌 속이 빈 공 모양의 자실체로 시작해 나중에 왕관이나 별 모양으로 벌어진다. 성숙한 잔은 보통 너비 8–15 cm이고 때로는 20 cm에 이른다. 어린 자실체는 높이 약 3–6 cm, 너비는 최대 8 cm이다. 벽은 가장자리에서 4–10개의 뾰족한 삼각형 갈래로 갈라져 뒤로, 바깥으로 젖혀진다. 안쪽 면은 매끈하며 연한 라일락색에서 보라색 또는 갈자색이다. 바깥 면은 희끄무레하거나 크림색이며 나중에는 황토색이 되고, 가는 융모로 덮이며 흔히 흙이 묻는다. 진짜 자루는 없고 짧고 퇴화된 흰색 밑동만 있으며, 자실체는 일부가 땅에 잠긴 채 앉는다.",
+      "cap": "너비 3–20 cm. 어린 자실체는 불규칙한 공 모양 또는 잔 모양으로, 높이 3–6 cm, 너비는 최대 8 cm이며 대개 묻혀 있고 꼭대기에서 열린다. 성숙하면 벽이 4–10개의 뾰족한 갈래로 갈라지고 잔이 납작해져, 보통 너비 8–15 cm, 드물게 20 cm에 이른다. 안쪽 면은 매끈하며 처음에는 연한 분홍빛 라일락색, 나중에는 보라색에서 갈자색이다. 바깥 면은 가는 펠트상이고 어릴 때는 희끄무레하며 나중에는 황토색에서 자갈색이 되고 대개 흙으로 더러워진다.",
+      "hymenium": "생식면은 잔 안쪽의 매끈한 내면이다. 늙으면 약간 주름질 수 있으나 접히거나 움푹하거나 톱니처럼 되지 않는다.",
+      "stipe": "진짜 자루는 없다. 짧고 퇴화된 흰색 밑동이 흙속에 묻혀 있으며, 자실체는 일부가 땅에 잠긴 채 앉는다.",
+      "flesh": "꽤 두껍고, 3–5 mm이며, 부스러지기 쉽고 희끄무레하며 신선할 때는 축축하다. 냄새와 맛은 뚜렷하지 않다.",
+      "sporePrint": "흰색. 포자는 타원형이며 약 13–18 × 6–8,5 µm이고(북아메리카 표본에서는 때로 14–22 × 7–9 µm로 적힌다), 끝이 둥글며 기름방울이 하나 또는 둘 있다. 매우 가는 사마귀상이지만 낮은 배율에서는 매끈해 보일 수 있다. 자낭은 8포자성이며 꼭대기가 아밀로이드이다.",
+      "habitat": "봄과 초여름에 땅 위에서, 중부 유럽에서는 보통 5월부터 7월까지, 침엽수림이나 혼효림의 석회질 토양에서, 특히 가문비나무, 소나무, 너도밤나무 아래 난다. 더 따뜻한 지역에서는 3월이나 4월부터 나타날 수 있고, 북아메리카 서부의 일부에서는 여름과 가을에도 난다. 흔히 드물지만 큰 무리를 이루기도 한다. 자실체는 흙, 침엽 낙엽 또는 이끼 속에 묻혀 시작하여 나중에 지표면에 반쯤 잠긴 채 앉는다.",
+      "uses": "독이 있다. 사망을 포함한 심각한 중독을 일으켰다. 자실체는 비소를 축적하므로 이 종은 날것이든 익힌 것이든 결코 먹어서는 안 된다.",
+      "confusion": "Geastrum triplex 같은 땅별버섯도 갈래로 갈라지지만, 별도의 종이 같은 안쪽 포자낭과 층상의 겉껍질이 있다. 이 균은 벽이 하나인 잔으로, 매끈한 라일락색에서 보라색의 내면을 지니며 안쪽 포자낭이 없다. Peziza ammophila는 해안 사구의 모래에 묻혀 자라는 갈색 잔이지, 숲 토양의 보랏빛 왕관이 아니다. Helvella acetabulum은 짧고 굵으며 강하게 능선이 있는 자루 위의 황갈색 잔이다. 이 종은 라일락-보라색 내부를 지니고 진짜 자루가 없다. Peziza violacea 같은 더 작고 짙은 보라색 잔은 잔 모양을 유지하고, 뾰족한 갈래의 왕관으로 갈라지지 않으며, 대개 땅 위에 완전히 앉거나 짧은 꼭지 위에 붙는다.",
+      "notes": "저장된 너비 3–20 cm는 아직 닫혀 있거나 막 열리는 어린 자실체(높이 약 3–6 cm, 너비 최대 8 cm)와 성숙한 개체의 예외적인 최댓값을 포함한다. 유럽의 전형적인 벌어진 잔은 너비 약 8–15 cm이다. 자루는 퇴화되었거나 없으므로 자루 크기는 저장하지 않는다. 가장 믿을 만한 야외 형질은 묻힌 속이 빈 시작, 뾰족한 갈래의 왕관, 그리고 매끈한 라일락색에서 보라색의 안쪽 면이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Pavasario ir ankstyvos vasaros askomicetas, kuris prasideda kaip užkastas, tuščiaviduris, rutuliškas vaisiakūnis, o vėliau atsiveria vainiku ar žvaigžde. Prinokę taurelės paprastai būna 8–15 cm pločio, kartais iki 20 cm; jauni vaisiakūniai yra apie 3–6 cm aukščio ir iki 8 cm pločio. Siena nuo krašto plyšta į 4–10 smailų, trikampių skiautelių, kurios atsilenkia atgal ir į išorę. Vidinis paviršius lygus, blankiai alyvinis iki violetinio ar rusvai violetinio. Išorinis paviršius balkšvas iki kreminio, vėliau ochrinis, smulkiai veltiniškas ir dažnai apdulkėjęs žeme. Tikro koto nėra, tėra trumpas, užuomazginis, balkšvas pagrindas, o vaisiakūnis sėdi iš dalies įgrimzdęs į dirvą.",
+      "cap": "3–20 cm pločio. Jauni vaisiakūniai netaisyklingai rutuliški arba tauriški, 3–6 cm aukščio ir iki 8 cm pločio, dažniausiai užkasti, ir atsiveria viršuje. Prinokę siena plyšta į 4–10 smailų skiautelių, o taurelė suplokštėja, paprastai iki 8–15 cm pločio, išimtinai iki 20 cm. Vidinis paviršius lygus, pirma blankiai rausvai alyvinis, paskui violetinis iki rusvai violetinio. Išorinis paviršius smulkiai veltiniškas, jaunas balkšvas, vėliau ochrinis iki violetinai rudo ir paprastai suteptas žeme.",
+      "hymenium": "Derlingasis paviršius yra vidinis, lygus taurelės pamušalas. Senstant jis gali šiek tiek raukšlėtis, bet nėra klostėtas, duobėtas ar dantytas.",
+      "stipe": "Tikro koto nėra. Trumpas, užuomazginis, balkšvas pagrindas yra užkastas dirvoje, o vaisiakūnis sėdi iš dalies įgrimzdęs į žemę.",
+      "flesh": "Gana stora, 3–5 mm, trapi, balkšva ir šviežia būdama drėgna. Kvapas ir skonis nėra išskirtiniai.",
+      "sporePrint": "Balta. Sporos elipsoidinės, apie 13–18 × 6–8,5 µm (Šiaurės Amerikos medžiagai kartais nurodoma 14–22 × 7–9 µm), suapvalintais galais ir su vienu ar dviem aliejaus lašeliais. Jos labai smulkiai karpotos, nors mažai padidinus gali atrodyti lygios. Askai aštuoniasporiai, viršūnėje amiloidiniai.",
+      "habitat": "Ant žemės pavasarį ir ankstyvą vasarą, Vidurio Europoje paprastai nuo gegužės iki liepos, kalkingoje dirvoje spygliuočių ar mišriuose miškuose, ypač po egle, pušimi ir bukais. Šiltesniuose kraštuose gali pasirodyti jau kovo ar balandžio mėnesį, o vakarų Šiaurės Amerikos dalyse dera ir vasarą, ir rudenį. Dažnai būna reta, bet gali augti didelėmis grupėmis. Vaisiakūniai pradeda užkasti dirvoje, spyglių paklotėje ar samanose, o vėliau sėdi iki pusės įgrimzdę paviršiuje.",
+      "uses": "Nuodinga. Sukėlė sunkių apsinuodijimų, įskaitant mirtis. Vaisiakūniai kaupia arseną, ir šios rūšies niekada negalima valgyti, nei žalios, nei virtos.",
+      "confusion": "Žvaigždinės, tokios kaip Geastrum triplex, irgi plyšta skiautelėmis, bet turi atskirą, popierišką vidinį sporų maišelį ir sluoksniuotą išorinę odelę; šis grybas yra vienasluoksnė taurelė su lygiu alyviniu iki violetiniu pamušalu ir be vidinio sporų maišelio. Peziza ammophila yra rusva taurelė, auganti užkasta pakrantės kopų smėlyje, o ne violetinis vainikas miško dirvoje. Helvella acetabulum yra gelsvai ruda taurė ant trumpo, tvirto, stipriai gysloto koto; ši rūšis turi alyvinį-violetinį vidų ir neturi tikro koto. Mažesnės, tamsiai violetinės taurelės, tokios kaip Peziza violacea, lieka taurelės pavidalo, neplyšta smailų skiautelių vainiku ir paprastai sėdi visai virš žemės arba ant trumpo kotelio.",
+      "notes": "Išsaugotas plotis 3–20 cm apima jaunus, dar uždarus arba ką tik atsiveriančius vaisiakūnius (apie 3–6 cm aukščio ir iki 8 cm pločio) ir išskirtinį prinokusių egzempliorių maksimumą; tipiškos atviros taurelės Europoje yra apie 8–15 cm pločio. Kotas yra užuomazginis arba jo nėra, todėl koto dydis nesaugomas. Patikimiausi lauko požymiai yra užkastas, tuščiaviduris pradžia, smailų skiautelių vainikas ir lygus alyvinis iki violetinis vidinis paviršius.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Pavasara līdz agrās vasaras askomicēte, kas sākas kā aprakta, dobala, lodveida augļķermeņa un vēlāk atveras vainagā vai zvaigznē. Nobriedušas kausiņas parasti ir 8–15 cm platas, reizēm līdz 20 cm; jaunie augļķermeņi ir apmēram 3–6 cm augsti un līdz 8 cm plati. Siena no malas plīst 4–10 smailās, trīsstūrainās daivās, kas atliecas atpakaļ un uz āru. Iekšējā virsma ir gluda, bāli lillā līdz violeta vai brūni violeta. Ārējā virsma ir bālgana līdz krēmkrāsas, vēlāk okera, sīki filcaina un bieži apputināta ar zemi. Īsta kātiņa nav, ir tikai īss, rudimentārs, bālgans pamats, un augļķermenis sēž daļēji iegremdēts augsnē.",
+      "cap": "3–20 cm plats. Jaunie augļķermeņi ir neregulāri lodveida vai kausveida, 3–6 cm augsti un līdz 8 cm plati, pārsvarā aprakti, un atveras galā. Nobriestot siena plīst 4–10 smailās daivās, un kausiņa saplacinās, parasti līdz 8–15 cm platumam, izņēmuma gadījumā līdz 20 cm. Iekšējā virsma ir gluda, vispirms bāli sārti lillā, pēc tam violeta līdz brūni violetai. Ārējā virsma ir sīki filcaina, jauna bālgāna, vēlāk okera līdz violetbrūnai un parasti notraipīta ar zemi.",
+      "hymenium": "Auglīgā virsma ir kausiņas iekšējais, gludais oderējums. Novecojot tā var kļūt nedaudz krunkaina, bet nav krokota, bedraina vai zobaina.",
+      "stipe": "Īsta kātiņa nav. Īss, rudimentārs, bālgans pamats ir aprakts augsnē, un augļķermenis sēž daļēji iegremdēts zemē.",
+      "flesh": "Samērā bieza, 3–5 mm, trausla, bālgana un svaigā stāvoklī mitra. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Balta. Sporas ir elipsoidālas, apmēram 13–18 × 6–8,5 µm (Ziemeļamerikas materiālam reizēm norāda 14–22 × 7–9 µm), ar noapaļotiem galiem un vienu vai diviem eļļas pilieniem. Tās ir ļoti sīki kārpainas, lai gan pie maza palielinājuma var šķist gludas. Asku ir astoņsporu, galā amiloidi.",
+      "habitat": "Uz zemes pavasarī un agrā vasarā, Centrāleiropā parasti no maija līdz jūlijam, kaļķainā augsnē skuju koku vai jauktos mežos, īpaši zem egles, priedes un dižskābarža. Siltākos apvidos tas var parādīties jau martā vai aprīlī, bet Rietumu Ziemeļamerikas daļās tas augļo arī vasarā un rudenī. Tas bieži ir rets, bet var augt lielās grupās. Augļķermeņi sākas aprakti augsnē, skuju kārtiņā vai sūnās un vēlāk sēž pa pusei iegremdēti pie virsmas.",
+      "uses": "Indīga. Tā ir izraisījusi smagus saindēšanās gadījumus, ieskaitot nāves gadījumus. Augļķermeņi uzkrāj arsēnu, un šo sugu nekad nedrīkst ēst, ne jēlu, ne vārītu.",
+      "confusion": "Zemes zvaigznes, piemēram Geastrum triplex, arī plīst daivās, bet tām ir atsevišķs, papīra iekšējais sporu maisiņš un slāņaina ārējā miza; šī sēne ir vienas sienas kausiņa ar gludu lillā līdz violeto oderējumu un bez iekšējā sporu maisiņa. Peziza ammophila ir brūngana kausiņa, kas aug aprakta piekrastes kāpu smiltīs, nevis violets vainags meža augsnē. Helvella acetabulum ir dzeltenbrūns kauss uz īsa, resna, stipri rievota kātiņa; šai sugai ir lillā-violeta iekšpuse un nav īsta kātiņa. Mazākas, dziļi violetas kausiņas, piemēram Peziza violacea, paliek kausveida, neplīst smailu daivu vainagā un parasti sēž pilnīgi virs zemes vai uz īsa kātiņa.",
+      "notes": "Saglabātais platums 3–20 cm aptver jaunus, vēl slēgtus vai tikko atverošos augļķermeņus (apmēram 3–6 cm augstus un līdz 8 cm platus) un izņēmuma maksimumu nobriedušiem eksemplāriem; tipiskas atvērtas kausiņas Eiropā ir apmēram 8–15 cm platas. Kātiņš ir rudimentārs vai tā nav, tāpēc kātiņa izmērs netiek saglabāts. Uzticamākās lauka pazīmes ir apraktais, dobais sākums, smailu daivu vainags un gludā lillā līdz violetā iekšējā virsma.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Een voorjaars- tot vroegzomerse ascomyceet die begint als een begraven, hol, kogelvormig vruchtlichaam en later opent tot een kroon of ster. Rijpe bekers zijn typisch 8–15 cm breed, soms tot 20 cm; jonge vruchtlichamen zijn ongeveer 3–6 cm hoog en tot 8 cm breed. De wand splijt vanaf de rand in 4–10 spitse, driehoekige slippen die naar achteren en naar buiten omvouwen. De binnenzijde is glad, bleek lila tot violet of bruinachtig violet. De buitenzijde is witachtig tot roomkleurig, later oker, fijn viltig en vaak met aarde bestoven. Een echte steel ontbreekt; er is alleen een korte, rudimentaire, witachtige basis, en het vruchtlichaam zit deels in de grond verzonken.",
+      "cap": "3–20 cm breed. Jonge vruchtlichamen zijn onregelmatig kogel- of kelkvormig, 3–6 cm hoog en tot 8 cm breed, meestal begraven, en openen aan de top. Bij rijpheid splijt de wand in 4–10 spitse slippen en wordt de beker platter, typisch tot 8–15 cm breed, uitzonderlijk tot 20 cm. De binnenzijde is glad, eerst bleek roze-lila, daarna violet tot bruinachtig violet. De buitenzijde is fijn viltig, jong witachtig, later oker tot violetbruin en gewoonlijk met aarde bevuild.",
+      "hymenium": "Het vruchtbare oppervlak is de binnenste, gladde bekleding van de beker. Op leeftijd kan die iets gerimpeld worden, maar hij is niet gevouwen, gegroefd of getand.",
+      "stipe": "Een echte steel ontbreekt. Een korte, rudimentaire, witachtige basis zit in de bodem, en het vruchtlichaam zit deels in de grond verzonken.",
+      "flesh": "Tamelijk dik, 3–5 mm, bros, witachtig en vochtig als hij vers is. Geur en smaak zijn niet kenmerkend.",
+      "sporePrint": "Wit. De sporen zijn ellipsoïd, ongeveer 13–18 × 6–8,5 µm (voor Noord-Amerikaans materiaal wordt soms 14–22 × 7–9 µm opgegeven), met afgeronde einden en een of twee oliedruppeltjes. Ze zijn zeer fijn wrattig, hoewel ze bij geringe vergroting glad kunnen lijken. De asci zijn achtsporig en aan de top amyloïd.",
+      "habitat": "Op de grond in het voorjaar en de vroege zomer, in Midden-Europa typisch van mei tot juli, op kalkrijke bodem in naald- of gemengd bos, vooral onder spar, den en beuk. In warmere streken kan hij al in maart of april verschijnen, en in delen van westelijk Noord-Amerika vrucht hij ook in zomer en herfst. Hij is vaak schaars, maar kan in grote groepen groeien. Vruchtlichamen beginnen begraven in grond, naaldenstrooisel of mos en zitten later half verzonken aan de oppervlakte.",
+      "uses": "Giftig. Hij heeft ernstige vergiftigingen veroorzaakt, inclusief sterfgevallen. De vruchtlichamen stapelen arseen op, en de soort mag nooit worden gegeten, rauw noch gekookt.",
+      "confusion": "Aardsterren zoals Geastrum triplex splijten ook in slippen, maar hebben een aparte, papierachtige binnenste sporenzak en een gelaagde buitenste huid; deze schimmel is een enkelwandige beker met een gladde lila tot violette bekleding en zonder binnenste sporenzak. Peziza ammophila is een bruinachtige beker die begraven groeit in kustduinzand, geen violette kroon van bosgrond. Helvella acetabulum is een geelbruine kelk op een korte, stevige, sterk geribde steel; deze soort heeft een lila-violet binnenste en geen echte steel. Kleinere, diepviolette bekers zoals Peziza violacea blijven bekervormig, splijten niet tot een kroon van spitse slippen en zitten gewoonlijk geheel boven de grond of op een kort steeltje.",
+      "notes": "De opgeslagen breedte van 3–20 cm dekt jonge, nog gesloten of zich net openende vruchtlichamen (ongeveer 3–6 cm hoog en tot 8 cm breed) en het uitzonderlijke maximum van rijpe exemplaren; typische geopende bekers in Europa zijn ongeveer 8–15 cm breed. De steel is rudimentair of afwezig, dus er wordt geen steelmaat opgeslagen. De betrouwbaarste veldkenmerken zijn het begraven, holle begin, de kroon van spitse slippen en de gladde lila tot violette binnenzijde.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+      ],
+      "label": "kroonbekerzwam"
+    },
+    "no": {
+      "description": "En vår- til forsommerascomycett som starter som et nedgravd, hult, kuleformet fruktlegeme og senere åpner seg til en krone eller stjerne. Modne beger er typisk 8–15 cm brede, av og til opptil 20 cm; unge fruktlegemer er om lag 3–6 cm høye og inntil 8 cm brede. Veggen sprekker fra randen i 4–10 spisse, trekantede fliker som bøyes bakover og utover. Innsiden er glatt, blekt lilla til fiolett eller brunfiolett. Utsiden er hvitaktig til kremfarget, senere oker, fint filtet og ofte støvet med jord. En ekte stilk mangler; det finnes bare en kort, rudimentær, hvitaktig basis, og fruktlegemet sitter delvis senket i bakken.",
+      "cap": "3–20 cm bred. Unge fruktlegemer er uregelmessig kule- eller begerformede, 3–6 cm høye og inntil 8 cm brede, mest nedgravd, og åpner seg i toppen. Ved modning sprekker veggen i 4–10 spisse fliker, og begeret flates ut, typisk til 8–15 cm i bredde, unntaksvis til 20 cm. Innsiden er glatt, først blekt rosa-lilla, deretter fiolett til brunfiolett. Utsiden er fint filtet, ung hvitaktig, senere oker til fiolettbrun og vanligvis tilsølt med jord.",
+      "hymenium": "Den fertile flaten er begerets indre, glatte kledning. Med alderen kan den bli litt rynket, men den er ikke foldet, gropete eller tanna.",
+      "stipe": "En ekte stilk mangler. En kort, rudimentær, hvitaktig basis er begravd i jorden, og fruktlegemet sitter delvis senket i bakken.",
+      "flesh": "Nokså tykt, 3–5 mm, sprøtt, hvitaktig og fuktig i fersk tilstand. Lukt og smak er ikke særpregede.",
+      "sporePrint": "Hvitt. Sporene er ellipsoide, om lag 13–18 × 6–8,5 µm (for nordamerikansk materiale oppgis av og til 14–22 × 7–9 µm), med avrundede ender og en eller to oljedråper. De er svært fint vorteaktige, selv om de ved lav forstørrelse kan virke glatte. Sekkene er åttesporige og amyloide i spissen.",
+      "habitat": "På bakken om våren og tidlig sommer, i Sentral-Europa typisk fra mai til juli, på kalkholdig jord i bar- eller blandingsskog, særlig under gran, furu og bøk. I varmere strøk kan den vise seg fra mars eller april, og i deler av det vestlige Nord-Amerika frukter den også om sommeren og høsten. Den er ofte sjelden, men kan vokse i store grupper. Fruktlegemene begynner nedgravd i jord, barnålsstrø eller mose og sitter senere halvt senket ved overflaten.",
+      "uses": "Giftig. Den har forårsaket alvorlige forgiftninger, inkludert dødsfall. Fruktlegemene lagrer arsen, og arten må aldri spises, verken rå eller kokt.",
+      "confusion": "Jordstjerner som Geastrum triplex sprekker også i fliker, men har en egen, papiraktig indre sporesekk og et lagdelt ytre skall; denne soppen er et ettsidig beger med glatt lilla til fiolett kledning og uten indre sporesekk. Peziza ammophila er et brunaktig beger som vokser nedgravd i kystdynesand, ikke en fiolett krone på skogbunn. Helvella acetabulum er et gulbrunt beger på en kort, kraftig, sterkt ribbet stilk; denne arten har et lilla-fiolett indre og ingen ekte stilk. Mindre, dypt fiolette beger som Peziza violacea forblir begerformede, sprekker ikke til en krone av spisse fliker og sitter vanligvis helt over bakken eller på en kort stilk.",
+      "notes": "Den lagrede bredden 3–20 cm dekker unge, ennå lukkede eller nettopp åpnende fruktlegemer (om lag 3–6 cm høye og inntil 8 cm brede) og det eksepsjonelle maksimumet for modne eksemplarer; typiske åpnede beger i Europa er om lag 8–15 cm brede. Stilken er rudimentær eller mangler, så det lagres ingen stilkstørrelse. De mest pålitelige feltkjennetegnene er den nedgravde, hule starten, kronen av spisse fliker og den glatte lilla til fiolette innsiden.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+      ],
+      "label": "kronebeger"
+    },
+    "pl": {
+      "description": "Wiosenny do wczesnoletniego workowiec, który zaczyna jako zagrzebane, puste, kuliste owocniki, a później otwiera się w koronę lub gwiazdę. Dojrzałe miseczki mają typowo 8–15 cm średnicy, czasem do 20 cm; młode owocniki mają około 3–6 cm wysokości i do 8 cm szerokości. Ściana pęka od brzegu na 4–10 spiczastych, trójkątnych ramion, które odginają się do tyłu i na zewnątrz. Powierzchnia wewnętrzna jest gładka, bladoliliowa do fioletowej lub brązowofioletowej. Powierzchnia zewnętrzna jest biaława do kremowej, później ochrowa, drobno filcowata i często oprószona ziemią. Prawdziwego trzonu brak; jest tylko krótka, szczątkowa, biaława podstawa, a owocnik siedzi częściowo zagłębiony w ziemi.",
+      "cap": "3–20 cm średnicy. Młode owocniki są nieregularnie kuliste lub kielichowate, wysokie na 3–6 cm i szerokie do 8 cm, przeważnie zagrzebane, i otwierają się na szczycie. W dojrzałości ściana pęka na 4–10 spiczastych ramion, a miseczka się spłaszcza, typowo do 8–15 cm średnicy, wyjątkowo do 20 cm. Powierzchnia wewnętrzna jest gładka, najpierw bladoróżowoliliowa, potem fioletowa do brązowofioletowej. Powierzchnia zewnętrzna jest drobno filcowata, w młodości biaława, później ochrowa do fioletowobrązowej i zwykle zabrudzona ziemią.",
+      "hymenium": "Warstwa zarodnikotwórcza to wewnętrzna, gładka wyściółka miseczki. Z wiekiem może się lekko pomarszczyć, ale nie jest pofałdowana, dołkowana ani ząbkowana.",
+      "stipe": "Prawdziwego trzonu brak. Krótka, szczątkowa, biaława podstawa jest zagrzebana w glebie, a owocnik siedzi częściowo zagłębiony w ziemi.",
+      "flesh": "Dość gruba, 3–5 mm, krucha, biaława i w stanie świeżym wilgotna. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Biały. Zarodniki są elipsoidalne, około 13–18 × 6–8,5 µm (dla materiału północnoamerykańskiego podaje się czasem 14–22 × 7–9 µm), z zaokrąglonymi końcami i jedną lub dwiema kroplami oleju. Są bardzo drobno brodawkowane, choć przy małym powiększeniu mogą wyglądać na gładkie. Worki są ośmiozarodnikowe, na szczycie amyloidalne.",
+      "habitat": "Na ziemi wiosną i wczesnym latem, w Europie Środkowej typowo od maja do lipca, na wapiennej glebie w lasach iglastych lub mieszanych, zwłaszcza pod świerkiem, sosną i bukiem. W cieplejszych regionach może pojawiać się od marca lub kwietnia, a w częściach zachodniej Ameryki Północnej owocnikuje także latem i jesienią. Bywa rzadka, ale potrafi rosnąć w dużych grupach. Owocniki zaczynają zagrzebane w glebie, w ściółce iglastej lub w mchu, a później siedzą wpół zagłębione na powierzchni.",
+      "uses": "Trująca. Powodowała poważne zatrucia, w tym śmiertelne. Owocniki gromadzą arsen i tego gatunku nigdy nie należy jeść, surowego ani gotowanego.",
+      "confusion": "Gwiazdosze takie jak Geastrum triplex również rozpadają się na ramiona, ale mają osobny, papierowaty wewnętrzny worek zarodnikowy i warstwową skórkę zewnętrzną; ten grzyb jest jednościenną miseczką z gładką liliową do fioletowej wyściółką i bez wewnętrznego worka zarodnikowego. Peziza ammophila to brązowawa miseczka rosnąca zagrzebana w piasku nadmorskich wydm, a nie fioletowa korona gleb leśnych. Helvella acetabulum to żółtobrązowy kielich na krótkim, krępym, silnie żeberkowanym trzonie; ten gatunek ma liliowofioletowy miąższ wewnętrzny i nie ma prawdziwego trzonu. Mniejsze, głęboko fioletowe miseczki takie jak Peziza violacea pozostają miseczkowate, nie pękają w koronę spiczastych ramion i zwykle siedzą całkowicie nad ziemią albo na krótkiej szypułce.",
+      "notes": "Zapisana szerokość 3–20 cm obejmuje młode, jeszcze zamknięte lub dopiero otwierające się owocniki (wysokie około 3–6 cm i szerokie do 8 cm) oraz wyjątkowe maksimum dojrzałych okazów; typowe otwarte miseczki w Europie mają około 8–15 cm średnicy. Trzon jest szczątkowy albo nieobecny, więc jego wymiar nie jest zapisywany. Najpewniejsze cechy terenowe to zagrzebany, pusty początek, korona spiczastych ramion oraz gładka liliowa do fioletowej powierzchnia wewnętrzna.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.wikidata.org/wiki/Q2030523"
+      ],
+      "label": "Koronica ozdobna"
+    },
+    "pt": {
+      "description": "Ascomicete de primavera e início de verão que começa como um corpo frutífero enterrado, oco e globoso, e mais tarde se abre numa coroa ou estrela. As taças maduras medem tipicamente 8–15 cm de largura, por vezes até 20 cm; os corpos jovens têm cerca de 3–6 cm de altura e até 8 cm de largura. A parede fende-se a partir da margem em 4–10 lóbulos pontiagudos e triangulares que se dobram para trás e para fora. A face interna é lisa, lilás-pálida a violeta ou violeta-acastanhada. A face externa é esbranquiçada a creme, depois ocre, finamente felpuda e muitas vezes polvilhada de terra. Não há um verdadeiro pé, apenas uma base curta, rudimentar e esbranquiçada, e o corpo frutífero fica em parte enterrado no solo.",
+      "cap": "3–20 cm de largura. Os corpos jovens são irregularmente globosos ou em forma de cálice, com 3–6 cm de altura e até 8 cm de largura, na maior parte enterrados, e abrem-se no topo. Na maturidade a parede fende-se em 4–10 lóbulos pontiagudos e a taça achata-se, tipicamente até 8–15 cm de largura, excepcionalmente até 20 cm. A face interna é lisa, primeiro lilás-rosado pálido, depois violeta a violeta-acastanhada. A face externa é finamente feltrada, esbranquiçada quando jovem, mais tarde ocre a pardo-violácea, e geralmente suja de terra.",
+      "hymenium": "A superfície fértil é o revestimento interno, liso, da taça. Com a idade pode tornar-se um pouco enrugada, mas não é pregueada, alveolada nem dentada.",
+      "stipe": "Não há um verdadeiro pé. Uma base curta, rudimentar e esbranquiçada fica enterrada no solo, e o corpo frutífero assenta em parte afundado na terra.",
+      "flesh": "Bastante espessa, 3–5 mm, quebradiça, esbranquiçada e húmida quando fresca. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "Branca. Os esporos são elipsoides, com cerca de 13–18 × 6–8,5 µm (para material norte-americano indicam-se por vezes 14–22 × 7–9 µm), com extremidades arredondadas e uma ou duas gotículas de óleo. São muito finamente verrugosos, embora a baixo aumento possam parecer lisos. Os ascos são octospóricos, amiloides no ápice.",
+      "habitat": "No solo na primavera e no início do verão, tipicamente de maio a julho na Europa Central, em solos calcários de florestas de coníferas ou mistas, sobretudo sob espruce, pinheiro e faia. Em regiões mais quentes pode aparecer a partir de março ou abril, e em partes do oeste da América do Norte também frutifica no verão e no outono. É muitas vezes rara, mas pode crescer em grupos grandes. Os corpos frutíferos começam enterrados no solo, na manta de agulhas ou no musgo, e mais tarde ficam meio afundados à superfície.",
+      "uses": "Venenosa. Causou intoxicações graves, incluindo mortes. Os corpos frutíferos acumulam arsénio, e a espécie nunca deve ser comida, crua ou cozinhada.",
+      "confusion": "As estrelas-da-terra como Geastrum triplex também se fendem em lóbulos, mas têm um saco esporal interno à parte, papiráceo, e uma pele externa em camadas; este fungo é uma taça de parede simples, com um revestimento liso lilás a violeta e sem saco esporal interno. Peziza ammophila é uma taça acastanhada que cresce enterrada na areia de dunas costeiras, não uma coroa violeta de solos florestais. Helvella acetabulum é um cálice amarelo-acastanhado sobre um pé curto, robusto e fortemente nervurado; esta espécie tem um interior lilás-violeta e não tem um verdadeiro pé. As taças violeta mais pequenas, como Peziza violacea, permanecem em forma de taça, não se fendem numa coroa de lóbulos pontiagudos, e costumam assentar completamente acima do solo ou sobre um pedicelo curto.",
+      "notes": "A largura armazenada de 3–20 cm cobre os corpos jovens ainda fechados ou que acabam de se abrir (com cerca de 3–6 cm de altura e até 8 cm de largura) e o máximo excepcional dos exemplares maduros; as taças abertas típicas na Europa medem cerca de 8–15 cm de largura. O pé é rudimentar ou ausente, pelo que não se armazena um tamanho de pé. Os caracteres de campo mais fiáveis são o início enterrado e oco, a coroa de lóbulos pontiagudos e a face interna lisa, lilás a violeta.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Ascomicetă de primăvară și început de vară, care începe ca un corp fructifer îngropat, gol și globulos, și mai târziu se deschide într-o coroană sau o stea. Cupele mature au de obicei 8–15 cm lățime, uneori până la 20 cm; corpurile tinere au circa 3–6 cm înălțime și până la 8 cm lățime. Peretele se crapă de la margine în 4–10 lobi ascuțiți, triunghiulari, care se îndoaie înapoi și în afară. Fața internă este netedă, liliachie palidă până la violetă sau brun-violetă. Fața externă este albicioasă până la crem, mai târziu ocru, fin pâsloasă și adesea pudrată cu pământ. Nu există un picior adevărat, ci doar o bază scurtă, rudimentară și albicioasă, iar corpul fructifer stă parțial scufundat în sol.",
+      "cap": "3–20 cm lățime. Corpurile tinere sunt neregulat globuloase sau în formă de potir, înalte de 3–6 cm și late până la 8 cm, în cea mai mare parte îngropate, și se deschid la vârf. La maturitate peretele se crapă în 4–10 lobi ascuțiți, iar cupa se aplatizează, de obicei până la 8–15 cm lățime, excepțional până la 20 cm. Fața internă este netedă, mai întâi liliachie-roz palidă, apoi violetă până la brun-violetă. Fața externă este fin pâsloasă, albicioasă când e tânără, mai târziu ocru până la brun-violet, și de obicei murdară de pământ.",
+      "hymenium": "Suprafața fertilă este căptușeala internă, netedă, a cupei. Cu vârsta poate deveni ușor zbârcită, dar nu este pliată, alveolată sau dințată.",
+      "stipe": "Nu există un picior adevărat. O bază scurtă, rudimentară și albicioasă este îngropată în sol, iar corpul fructifer stă parțial scufundat în pământ.",
+      "flesh": "Destul de groasă, 3–5 mm, casantă, albicioasă și umedă când e proaspătă. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Albă. Sporii sunt elipsoidali, de circa 13–18 × 6–8,5 µm (pentru material nord-american se dau uneori 14–22 × 7–9 µm), cu capete rotunjite și una sau două picături de ulei. Sunt foarte fin verucoși, deși la mărire mică pot părea netezi. Ascele sunt octosporice, amiloide la vârf.",
+      "habitat": "Pe sol primăvara și la începutul verii, de obicei din mai până în iulie în Europa Centrală, pe soluri calcaroase în păduri de conifere sau mixte, mai ales sub molid, pin și fag. În regiuni mai calde poate apărea din martie sau aprilie, iar în părți ale vestului Americii de Nord fructifică și vara și toamna. Este adesea rară, dar poate crește în grupuri mari. Corpurile fructifere încep îngropate în sol, în așternutul de ace sau în mușchi, și mai târziu stau pe jumătate scufundate la suprafață.",
+      "uses": "Otrăvitoare. A provocat otrăviri grave, inclusiv decese. Corpurile fructifere acumulează arsen, iar specia nu trebuie niciodată mâncată, crudă sau gătită.",
+      "confusion": "Stelele de pământ precum Geastrum triplex se crapă și ele în lobi, dar au un sac sporifer intern separat, hârtos, și o piele externă stratificată; această ciupercă este o cupă cu un singur perete, cu o căptușeală netedă liliachie până la violetă și fără sac sporifer intern. Peziza ammophila este o cupă brună care crește îngropată în nisipul dunelor litorale, nu o coroană violetă a solurilor de pădure. Helvella acetabulum este un potir galben-brun pe un picior scurt, robust și puternic costat; această specie are un interior liliachiu-violet și nu un picior adevărat. Cupele violete mai mici, precum Peziza violacea, rămân în formă de cupă, nu se crapă într-o coroană de lobi ascuțiți și stau de obicei complet deasupra solului sau pe un pedicel scurt.",
+      "notes": "Lățimea stocată de 3–20 cm acoperă corpurile tinere încă închise sau care tocmai se deschid (înalte de circa 3–6 cm și late până la 8 cm) și maximumul excepțional al exemplarelor mature; cupele deschise tipice din Europa au circa 8–15 cm lățime. Piciorul este rudimentar sau absent, deci nu se stochează o dimensiune a piciorului. Cele mai sigure caractere de teren sunt începutul îngropat și gol, coroana de lobi ascuțiți și fața internă netedă, liliachie până la violetă.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Весенний и раннелетний сумчатый гриб, который начинается как зарытое, полое, шаровидное плодовое тело и позднее раскрывается в корону или звезду. Зрелые чаши обычно имеют 8–15 cm в поперечнике, иногда до 20 cm; молодые плодовые тела около 3–6 cm высотой и до 8 cm шириной. Стенка растрескивается от края на 4–10 заострённых треугольных лучей, которые отгибаются назад и наружу. Внутренняя поверхность гладкая, бледно-сиреневая до фиолетовой или коричневато-фиолетовой. Наружная поверхность беловатая до кремовой, позднее охристая, тонковойлочная и часто припорошена почвой. Настоящей ножки нет, есть лишь короткое, зачаточное, беловатое основание, и плодовое тело сидит частично погружённым в землю.",
+      "cap": "3–20 cm в поперечнике. Молодые плодовые тела неправильно шаровидные или бокаловидные, 3–6 cm высотой и до 8 cm шириной, большей частью зарытые, и открываются на вершине. В зрелости стенка растрескивается на 4–10 заострённых лучей, а чаша уплощается, обычно до 8–15 cm в поперечнике, исключительно до 20 cm. Внутренняя поверхность гладкая, сначала бледно-розовато-сиреневая, затем фиолетовая до коричневато-фиолетовой. Наружная поверхность тонковойлочная, в молодости беловатая, позднее охристая до фиолетово-коричневой и обычно загрязнена почвой.",
+      "hymenium": "Спороносная поверхность — внутренняя гладкая выстилка чаши. С возрастом она может слегка морщиниться, но не складчатая, не ямчатая и не зубчатая.",
+      "stipe": "Настоящей ножки нет. Короткое, зачаточное, беловатое основание зарыто в почву, и плодовое тело сидит частично погружённым в землю.",
+      "flesh": "Довольно толстая, 3–5 mm, хрупкая, беловатая и во свежем состоянии влажная. Запах и вкус невыразительны.",
+      "sporePrint": "Белый. Споры эллипсоидные, около 13–18 × 6–8,5 µm (для североамериканского материала иногда указывают 14–22 × 7–9 µm), с закруглёнными концами и одной или двумя масляными каплями. Они очень мелкобородавчатые, хотя при малом увеличении могут казаться гладкими. Сумки восьмиспоровые, на вершине амилоидные.",
+      "habitat": "На почве весной и в начале лета, в Центральной Европе обычно с мая по июль, на известковых почвах в хвойных или смешанных лесах, особенно под елью, сосной и буком. В более тёплых областях может появляться уже в марте или апреле, а в частях запада Северной Америки плодоносит также летом и осенью. Часто редок, но может расти большими группами. Плодовые тела начинают зарытыми в почву, хвойную подстилку или мох и позднее сидят наполовину погружёнными у поверхности.",
+      "uses": "Ядовитый. Вызывал тяжёлые отравления, включая смертельные случаи. Плодовые тела накапливают мышьяк, и этот вид никогда нельзя есть ни сырым, ни варёным.",
+      "confusion": "Звездовики вроде Geastrum triplex тоже растрескиваются на лучи, но у них есть отдельный бумажистый внутренний споровый мешок и слоистая наружная оболочка; этот гриб — однослойная чаша с гладкой сиреневой до фиолетовой выстилкой и без внутреннего спорового мешка. Peziza ammophila — буроватая чаша, растущая зарытой в песке прибрежных дюн, а не фиолетовая корона лесных почв. Helvella acetabulum — желтовато-бурый бокал на короткой, толстой, сильно ребристой ножке; у этого вида сиренево-фиолетовая внутренность и нет настоящей ножки. Более мелкие, тёмно-фиолетовые чаши вроде Peziza violacea остаются чашевидными, не растрескиваются в корону заострённых лучей и обычно сидят целиком над почвой или на короткой ножке.",
+      "notes": "Сохранённая ширина 3–20 cm охватывает молодые, ещё закрытые или только что открывающиеся плодовые тела (около 3–6 cm высотой и до 8 cm шириной) и исключительный максимум зрелых экземпляров; типичные открытые чаши в Европе имеют около 8–15 cm в поперечнике. Ножка зачаточная или отсутствует, поэтому размер ножки не сохраняется. Самые надёжные полевые признаки — зарытое полое начало, корона заострённых лучей и гладкая сиреневая до фиолетовой внутренняя поверхность.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+      ],
+      "label": "Саркосфера венечная"
+    },
+    "sk": {
+      "description": "Jarná až skoroletná vreckatá huba, ktorá začína ako zaborená, dutá, guľovitá plodnica a neskôr sa otvára do koruny alebo hviezdy. Zrelé čiašky majú typicky 8–15 cm v priemere, príležitostne do 20 cm; mladé plodnice sú vysoké asi 3–6 cm a široké až 8 cm. Stena sa od okraja rozštiepi na 4–10 špicatých, trojuholníkových cípov, ktoré sa ohýbajú dozadu a von. Vnútorná plocha je hladká, bledofialová až fialová alebo hnedofialová. Vonkajšia plocha je belavá až krémová, neskôr okrová, jemne plstnatá a často oprášená zeminou. Pravý hlúbik chýba, je tu len krátka, zakrpatená, belavá báza a plodnica sedí sčasti zaborená v zemi.",
+      "cap": "3–20 cm v priemere. Mladé plodnice sú nepravidelne guľovité alebo pohárové, vysoké 3–6 cm a široké až 8 cm, prevažne zaborené, a otvárajú sa na vrchole. V zrelosti sa stena rozštiepi na 4–10 špicatých cípov a čiaška sa sploští, typicky na 8–15 cm v priemere, výnimočne na 20 cm. Vnútorná plocha je hladká, najprv bledoružovofialová, potom fialová až hnedofialová. Vonkajšia plocha je jemne plstnatá, v mladosti belavá, neskôr okrová až fialovohnedá a zvyčajne znečistená zeminou.",
+      "hymenium": "Výtrusorodá vrstva je vnútorná, hladká výstelka čiašky. V starobe môže byť trochu pokrčená, nie je však skladaná, jamkovaná ani zubatá.",
+      "stipe": "Pravý hlúbik chýba. Krátka, zakrpatená, belavá báza je zaborená v pôde a plodnica sedí sčasti zaborená v zemi.",
+      "flesh": "Pomerne hrubá, 3–5 mm, krehká, belavá a v čerstvom stave vlhká. Vôňa ani chuť nie sú výrazné.",
+      "sporePrint": "Biely. Výtrusy sú elipsoidné, asi 13–18 × 6–8,5 µm (pri severoamerickom materiáli sa niekedy uvádza 14–22 × 7–9 µm), so zaoblenými koncami a jednou alebo dvoma olejovými kvapkami. Sú veľmi jemne bradavčité, pri malom zväčšení však môžu pôsobiť ako hladké. Vrecká sú osemvýtrusné, na vrchole amyloidné.",
+      "habitat": "Na zemi na jar a začiatkom leta, v strednej Európe typicky od mája do júla, na vápencovej pôde v ihličnatých alebo zmiešaných lesoch, najmä pod smrekom, borovicou a bukom. V teplejších oblastiach sa môže objaviť už v marci alebo apríli a v častiach západnej Severnej Ameriky plodí aj v lete a na jeseň. Býva vzácna, no môže rásť vo veľkých skupinách. Plodnice začínajú zaborené v pôde, v ihličí alebo v machu a neskôr sedia napoly zaborené na povrchu.",
+      "uses": "Jedovatá. Spôsobila vážne otravy, vrátane úmrtí. Plodnice hromadia arzén a tento druh sa nikdy nesmie jesť, či surový, alebo varený.",
+      "confusion": "Hviezdovky ako Geastrum triplex sa tiež roztrieštia na cípy, no majú osobitné papierovité vnútorné výtrusné vrecko a vrstvenú vonkajšiu kožu; táto huba je jednovrstvová čiaška s hladkou fialovou až lilavou výstelkou a bez vnútorného výtrusného vrecka. Peziza ammophila je hnedastá čiaška, ktorá rastie zaborená v piesku pobrežných dún, nie fialová koruna lesných pôd. Helvella acetabulum je žltohnedý pohár na krátkom, statnom, silno rebrnatom hlúbiku; tento druh má fialovolilavý vnútornok a nemá pravý hlúbik. Menšie, sýtofialové čiašky ako Peziza violacea ostávajú čiaškovité, neroztrieštia sa na korunu špicatých cípov a zvyčajne sedia celkom nad zemou alebo na krátkej stopke.",
+      "notes": "Uložená šírka 3–20 cm zahŕňa mladé, ešte zatvorené alebo práve sa otvárajúce plodnice (vysoké asi 3–6 cm a široké až 8 cm) aj výnimočné maximum zrelých jedincov; typické otvorené čiašky v Európe majú asi 8–15 cm v priemere. Hlúbik je zakrpatený alebo chýba, preto sa jeho rozmer neukladá. Najspoľahlivejšie znaky v teréne sú zaborený, dutý začiatok, koruna špicatých cípov a hladká fialová až lilavá vnútorná plocha.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://botany.cz/cs/sarcosphaera-coronaria/",
+        "https://www.myko.cz/myko-atlas/Sarcosphaera-coronaria/"
+      ],
+      "label": "tulipánovka fialová"
+    },
+    "sl": {
+      "description": "Pomladanski do zgodnje poletni zaprtotrosnik, ki se začne kot zakopan, votel, kroglast trosnjak in se pozneje odpre v krono ali zvezdo. Zreli kelihi imajo običajno premer 8–15 cm, občasno do 20 cm; mladi trosnjaki so visoki približno 3–6 cm in široki do 8 cm. Stena se od roba razcepi v 4–10 koničastih, trikotnih krakov, ki se upognejo nazaj in navzven. Notranja površina je gladka, bledo lila do vijolična ali rjavovijolična. Zunanja površina je belkasta do smetanasta, pozneje okrasta, fino plstenasta in pogosto poprašena z zemljo. Pravega beta ni, je le kratka, zakrnela, belkasta osnova, trosnjak pa sedi deloma potopljen v tla.",
+      "cap": "Premer 3–20 cm. Mladi trosnjaki so nepravilno kroglasti ali kelihast, visoki 3–6 cm in široki do 8 cm, večinoma zakopani, in se odprejo na vrhu. Ob zrelosti se stena razcepi v 4–10 koničastih krakov in kelih se splošči, običajno na 8–15 cm premera, izjemoma na 20 cm. Notranja površina je gladka, najprej bledo rožnatolila, nato vijolična do rjavovijolična. Zunanja površina je fino plstenasta, v mladosti belkasta, pozneje okrasta do vijoličnorjava in običajno umažana z zemljo.",
+      "hymenium": "Trosorodna plast je notranja, gladka obloga keliha. V starosti se lahko malo naguba, ni pa zgubana, jamasta ali nazobčana.",
+      "stipe": "Pravega beta ni. Kratka, zakrnela, belkasta osnova je zakopana v prsti, trosnjak pa sedi deloma potopljen v tla.",
+      "flesh": "Precej debela, 3–5 mm, krhka, belkasta in v svežem stanju vlažna. Vonj in okus nista izrazita.",
+      "sporePrint": "Bel. Trosi so elipsoidni, približno 13–18 × 6–8,5 µm (pri severnoameriškem gradivu občasno navajajo 14–22 × 7–9 µm), z zaokroženimi konci in eno ali dvema oljnima kapljicama. So zelo fino bradavičasti, pri majhni povečavi pa lahko delujejo gladki. Zaprtki so osemtrosni, na vrhu amiloidni.",
+      "habitat": "Na tleh spomladi in zgodaj poleti, v Srednji Evropi običajno od maja do julija, na apnenčastih tleh v iglastih ali mešanih gozdovih, zlasti pod smreko, borom in bukvijo. V toplejših predelih se lahko pojavi že marca ali aprila, v delih zahodne Severne Amerike pa trosi tudi poleti in jeseni. Pogosto je redka, lahko pa raste v velikih skupinah. Trosnjaki se začnejo zakopani v prsti, v opadu iglic ali v mahu in pozneje sedijo napol potopljeni na površini.",
+      "uses": "Strupena. Povzročila je resne zastrupitve, tudi smrtne. Trosnjaki kopičijo arzen in te vrste se nikoli ne sme jesti, ne surove ne kuhane.",
+      "confusion": "Zvezdoglavci, kot je Geastrum triplex, se prav tako razcepijo v krake, vendar imajo ločen, papirnat notranji trosni meh in plastovito zunanjo kožo; ta gliva je enostenska čaša z gladko lila do vijolično oblogo in brez notranjega trosnega meha. Peziza ammophila je rjavkasta čaša, ki raste zakopana v pesku obmorskih sipin, ne pa vijolična krona gozdnih tal. Helvella acetabulum je rumenorjav kelih na kratkem, čokatem, močno rebrastem betu; ta vrsta ima lila-vijolično notranjost in nima pravega beta. Manjše, temno vijolične čaše, kot je Peziza violacea, ostanejo čašaste, se ne razcepijo v krono koničastih krakov in običajno sedijo povsem nad tlemi ali na kratki betici.",
+      "notes": "Shranjena širina 3–20 cm zajema mlade, še zaprte ali se šele odpirajoče trosnjake (visoke približno 3–6 cm in široke do 8 cm) ter izjemni maksimum zrelih osebkov; tipični odprti kelihi v Evropi merijo približno 8–15 cm v premeru. Bet je zakrnel ali manjka, zato se njegova mera ne shranjuje. Najzanesljivejši terenski znaki so zakopan, votel začetek, krona koničastih krakov in gladka lila do vijolična notranja površina.",
+      "names": [
+        "zvezdasta čaša"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.wikidata.org/wiki/Q2030523",
+        "https://sl.wikipedia.org/wiki/Zvezdasta_%C4%8Da%C5%A1a"
+      ],
+      "label": "venčasta čaša"
+    },
+    "sr": {
+      "description": "Пролећна до ранолетња аскомицета која почиње као закопано, шупље, лоптасто плодиште и касније се отвара у круну или звезду. Зреле чашице типично имају 8–15 cm у пречнику, повремено до 20 cm; млада плодишта висока су око 3–6 cm и широка до 8 cm. Зид се од руба расцепи на 4–10 шиљатих, троугластих кракова који се савијају уназад и ка споља. Унутрашња површина је глатка, бледољубичаста до љубичаста или смеђељубичаста. Спољашња површина је беличаста до крем, касније окераста, фино филцаста и често запрашена земљом. Правог стручка нема, постоји само кратка, закржљала, беличаста база, а плодиште седи делимично укопано у тло.",
+      "cap": "3–20 cm у пречнику. Млада плодишта су неправилно лоптаста или пехараста, висока 3–6 cm и широка до 8 cm, углавном закопана, и отварају се на врху. У зрелости се зид расцепи на 4–10 шиљатих кракова, а чашица се спљошти, типично на 8–15 cm у пречнику, изузетно на 20 cm. Унутрашња површина је глатка, најпре бледорожичастољубичаста, затим љубичаста до смеђељубичаста. Спољашња површина је фино филцаста, у младости беличаста, касније окераста до љубичастосмеђа и обично запрљана земљом.",
+      "hymenium": "Плодна превлака је унутрашња, глатка облога чашице. У старости може мало да се набере, али није наборана, јамаста ни назубљена.",
+      "stipe": "Правог стручка нема. Кратка, закржљала, беличаста база закопана је у тлу, а плодиште седи делимично укопано у земљу.",
+      "flesh": "Прилично дебело, 3–5 mm, крто, беличасто и у свежем стању влажно. Мирис и укус нису изражени.",
+      "sporePrint": "Бели. Споре су елипсоидне, око 13–18 × 6–8,5 µm (за северноамерички материјал понекад се наводи 14–22 × 7–9 µm), са заобљеним крајевима и једном или двема уљним капљицама. Врло су фино брадавичаве, иако при малом увећању могу изгледати глатко. Аскуси су осмоспорни, на врху амилоидни.",
+      "habitat": "На тлу у пролеће и рано лето, у Средњој Европи типично од маја до јула, на кречњачком тлу у четинарским или мешовитим шумама, посебно под смрчом, бором и буквом. У топлијим пределима може се појавити од марта или априла, а у деловима западне Северне Америке плоди и лети и у јесен. Често је ретка, али може расти у великим групама. Плодишта почињу закопана у тлу, у четинарској стељи или у маховини, а касније седе напола укопана на површини.",
+      "uses": "Отровна. Изазвала је тешка тровања, укључујући смртне случајеве. Плодишта накупљају арсен и ову врсту никада не треба јести, сирову ни кувану.",
+      "confusion": "Звездуше као Geastrum triplex такође се расцепљују у кракове, али имају одвојену, папирнату унутрашњу спорову кесу и слојевиту спољашњу кожу; ова гљива је једнослојна чашица са глатком љубичастом до лила облогом и без унутрашње спорове кесе. Peziza ammophila је смеђкаста чашица која расте закопана у песку приобалних дина, а не љубичаста круна шумских тла. Helvella acetabulum је жутосмеђи пехар на кратком, збијеном, јако ребрастом стручку; ова врста има лила-љубичасту унутрашњост и нема прави стручак. Мање, тамнољубичасте чашице као Peziza violacea остају чашасте, не расцепљују се у круну шиљатих кракова и обично седе потпуно изнад тла или на краткој дршци.",
+      "notes": "Сачувана ширина 3–20 cm обухвата млада, још затворена или тек се отварајућа плодишта (висока око 3–6 cm и широка до 8 cm) и изузетни максимум зрелих примерака; типичне отворене чашице у Европи имају око 8–15 cm у пречнику. Стручак је закржљао или га нема, па се његова мера не чува. Најпоузданија теренска обележја су закопани, шупљи почетак, круна шиљатих кракова и глатка љубичаста до лила унутрашња површина.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En vår- till försommarascomycet som börjar som en nedgrävd, ihålig, klotformig fruktkropp och senare öppnar sig till en krona eller stjärna. Mogna skålar är typiskt 8–15 cm breda, ibland upp till 20 cm; unga fruktkroppar är ungefär 3–6 cm höga och upp till 8 cm breda. Väggen spricker från kanten i 4–10 spetsiga, trekantiga flikar som viks bakåt och utåt. Insidan är slät, blekt lila till violett eller brunviolett. Utsidan är vitaktig till gräddfärgad, senare ockra, fint filtluden och ofta dammad med jord. En riktig fot saknas; det finns bara en kort, rudimentär, vitaktig bas, och fruktkroppen sitter delvis nedsänkt i marken.",
+      "cap": "3–20 cm bred. Unga fruktkroppar är oregelbundet klot- eller bägarformade, 3–6 cm höga och upp till 8 cm breda, mestadels nedgrävda, och öppnar sig i toppen. Vid mognad spricker väggen i 4–10 spetsiga flikar och skålen plattas ut, typiskt till 8–15 cm i bredd, undantagsvis till 20 cm. Insidan är slät, först blekt rosa-lila, sedan violett till brunviolett. Utsidan är fint filtluden, ung vitaktig, senare ockra till violettbrun och vanligen nedsmutsad av jord.",
+      "hymenium": "Den fertila ytan är skålens inre, släta beklädnad. Med åldern kan den bli något skrynklig, men den är inte veckad, gropig eller tandad.",
+      "stipe": "En riktig fot saknas. En kort, rudimentär, vitaktig bas är nedgrävd i jorden, och fruktkroppen sitter delvis nedsänkt i marken.",
+      "flesh": "Ganska tjockt, 3–5 mm, sprött, vitaktigt och fuktigt i färskt tillstånd. Lukt och smak är inte utmärkande.",
+      "sporePrint": "Vitt. Sporerna är ellipsoida, ungefär 13–18 × 6–8,5 µm (för nordamerikanskt material anges ibland 14–22 × 7–9 µm), med avrundade ändar och en eller två oljedroppar. De är mycket fint vårtiga, men kan vid låg förstoring verka släta. Asci är åttasporiga och amyloida i spetsen.",
+      "habitat": "På marken på våren och försommaren, i Centraleuropa typiskt från maj till juli, på kalkhaltig jord i barr- eller blandskog, särskilt under gran, tall och bok. I varmare trakter kan den visa sig från mars eller april, och i delar av västra Nordamerika fruktar den också på sommaren och hösten. Den är ofta sällsynt, men kan växa i stora grupper. Fruktkropparna börjar nedgrävda i jord, barrförna eller mossa och sitter senare halvvägs nedsänkta vid ytan.",
+      "uses": "Giftig. Den har orsakat allvarliga förgiftningar, inklusive dödsfall. Fruktkropparna lagrar arsenik, och arten får aldrig ätas, varken rå eller kokt.",
+      "confusion": "Jordstjärnor som Geastrum triplex spricker också i flikar, men har en separat, papperslik inre sporsäck och ett skiktat yttre skal; denna svamp är en enkelväggig skål med slät lila till violett beklädnad och utan inre sporsäck. Peziza ammophila är en brunaktig skål som växer nedgrävd i kustdynsand, inte en violett krona på skogsmark. Helvella acetabulum är en gulbrun bägare på en kort, kraftig, starkt ribbad fot; denna art har ett lila-violett inre och ingen riktig fot. Mindre, djupt violetta skålar som Peziza violacea förblir skålformade, spricker inte till en krona av spetsiga flikar och sitter vanligen helt ovan jord eller på en kort skaft.",
+      "notes": "Den lagrade bredden 3–20 cm täcker unga, ännu slutna eller just öppnande fruktkroppar (ungefär 3–6 cm höga och upp till 8 cm breda) och det exceptionella maximumet för mogna exemplar; typiska öppnade skålar i Europa är ungefär 8–15 cm breda. Foten är rudimentär eller saknas, så ingen fotstorlek lagras. De mest tillförlitliga fältkännetecknen är den nedgrävda, ihåliga starten, kronan av spetsiga flikar och den släta lila till violetta insidan.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.wikidata.org/wiki/Q2030523",
+        "https://www.gbif.org/species/2594999"
+      ],
+      "label": "kronskål"
+    },
+    "tr": {
+      "description": "İlkbahar ve yaz başı ascomyceti; gömülü, içi boş, top şeklinde bir meyve gövdesi olarak başlar ve sonra bir taç veya yıldız biçiminde açılır. Olgun kâseler tipik olarak 8–15 cm genişliğindedir, zaman zaman 20 cm’ye kadar çıkar; genç meyve gövdeleri yaklaşık 3–6 cm yüksekliğinde ve en fazla 8 cm genişliğindedir. Duvar kenardan 4–10 sivri, üçgen ışına yarılır; bunlar geriye ve dışa doğru katlanır. İç yüzey pürüzsüzdür, soluk leylak ile mor veya kahverengimsi mor arasındadır. Dış yüzey beyazımsı veya krem, sonra okr, ince tüylü ve çoğu zaman toprakla tozlanmıştır. Gerçek bir sap yoktur; yalnızca kısa, körelmiş, beyazımsı bir taban vardır ve meyve gövdesi kısmen toprağa gömülü oturur.",
+      "cap": "3–20 cm genişliğinde. Genç meyve gövdeleri düzensiz top veya kadeh biçiminde, 3–6 cm yüksekliğinde ve en fazla 8 cm genişliğinde, çoğunlukla gömülü olup tepeden açılır. Olgunlukta duvar 4–10 sivri ışına yarılır ve kâse yassılaşır, tipik olarak 8–15 cm genişliğe, istisnai olarak 20 cm’ye ulaşır. İç yüzey pürüzsüzdür, önce soluk pembemsi leylak, sonra mor veya kahverengimsi mor olur. Dış yüzey ince keçemsidir, gençken beyazımsı, sonra okr ile morumsu kahverengi arasıdır ve genellikle toprakla kirlenmiştir.",
+      "hymenium": "Verimli yüzey, kâsenin içteki pürüzsüz astarıdır. Yaşla biraz buruşabilir, ancak katlı, çukurlu veya dişli değildir.",
+      "stipe": "Gerçek bir sap yoktur. Kısa, körelmiş, beyazımsı taban toprağa gömülüdür ve meyve gövdesi kısmen toprağa gömülü oturur.",
+      "flesh": "Oldukça kalın, 3–5 mm, gevrek, beyazımsı ve taze iken nemlidir. Koku ve tat belirgin değildir.",
+      "sporePrint": "Beyaz. Sporlar elipsoittir, yaklaşık 13–18 × 6–8,5 µm (Kuzey Amerika materyali için bazen 14–22 × 7–9 µm verilir), yuvarlak uçlu ve bir veya iki yağ damlacıklıdır. Çok ince siğilli olsalar da düşük büyütmede pürüzsüz görünebilirler. Askuslar sekiz sporludur, uçta amiloiddir.",
+      "habitat": "İlkbahar ve yaz başında toprakta, Orta Avrupa’da tipik olarak Mayıs’tan Temmuz’a kadar, iğne yapraklı veya karışık ormanlardaki kireçli toprakta, özellikle ladin, çam ve kayın altında. Daha sıcak bölgelerde Mart veya Nisan’dan itibaren görülebilir; Batı Kuzey Amerika’nın bazı kesimlerinde yazın ve sonbaharda da meyve verir. Çoğu zaman seyrektir, ama büyük kümeler halinde büyüyebilir. Meyve gövdeleri toprak, iğne döküntüsü veya yosun içinde gömülü başlar ve sonra yüzeyde yarı gömülü oturur.",
+      "uses": "Zehirlidir. Ölümlerle birlikte ciddi zehirlenmelere yol açmıştır. Meyve gövdeleri arsenik biriktirir ve bu tür asla yenmemelidir, çiğ veya pişmiş olsun.",
+      "confusion": "Geastrum triplex gibi yer yıldızları da ışınlara yarılır, ancak ayrı, kâğıtsı iç spor keseleri ve katmanlı bir dış kabukları vardır; bu mantar, pürüzsüz leylak ile mor arası bir astarı olan, iç spor kesesi bulunmayan tek cidarlı bir kâsedir. Peziza ammophila, kıyı kumul kumuna gömülü büyüyen kahverengimsi bir kâsedir, orman topraklarının mor tacı değildir. Helvella acetabulum, kısa, kalın, güçlü kaburgalı bir sap üzerinde sarı-kahverengi bir kadehtir; bu türün leylak-mor içi vardır ve gerçek sapı yoktur. Peziza violacea gibi daha küçük, koyu mor kâseler kâse biçiminde kalır, sivri ışınlardan oluşan bir taca yarılmaz ve genellikle tamamen toprağın üstünde veya kısa bir sapçık üzerinde oturur.",
+      "notes": "Saklanan 3–20 cm genişlik, henüz kapalı veya yeni açılan genç meyve gövdelerini (yaklaşık 3–6 cm yüksekliğinde ve en fazla 8 cm genişliğinde) ve olgun örneklerin olağanüstü en büyüğünü kapsar; Avrupa’daki tipik açık kâseler yaklaşık 8–15 cm genişliğindedir. Sap körelmiştir veya yoktur, bu yüzden sap ölçüsü saklanmaz. En güvenilir arazi karakterleri gömülü, içi boş başlangıç, sivri ışın tacı ve pürüzsüz leylak ile mor arası iç yüzeydir.",
+      "names": [
+        "Göbek Kulağı"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria"
+      ],
+      "label": "Çukurçanak"
+    },
+    "uk": {
+      "description": "Весняний і ранньолітній сумчастий гриб, що починається як закопане, порожнисте, кулясте плодове тіло і пізніше розкривається в корону або зірку. Зрілі чаші зазвичай мають 8–15 cm упоперек, іноді до 20 cm; молоді плодові тіла приблизно 3–6 cm заввишки і до 8 cm завширшки. Стінка розтріскується від краю на 4–10 загострених трикутних променів, які відгинаються назад і назовні. Внутрішня поверхня гладка, блідо-лілова до фіолетової або коричнювато-фіолетової. Зовнішня поверхня білувата до кремової, пізніше вохриста, тонкоповстиста і часто припорошена ґрунтом. Справжньої ніжки немає, є лише коротка, зачаткова, білувата основа, і плодове тіло сидить частково зануреним у землю.",
+      "cap": "3–20 cm упоперек. Молоді плодові тіла неправильно кулясті або келихоподібні, 3–6 cm заввишки і до 8 cm завширшки, здебільшого закопані, і відкриваються на верхівці. У зрілості стінка розтріскується на 4–10 загострених променів, а чаша сплощується, зазвичай до 8–15 cm упоперек, винятково до 20 cm. Внутрішня поверхня гладка, спочатку блідо-рожево-лілова, потім фіолетова до коричнювато-фіолетової. Зовнішня поверхня тонкоповстиста, в молодості білувата, пізніше вохриста до фіолетово-коричневої і зазвичай забруднена ґрунтом.",
+      "hymenium": "Спороносна поверхня — внутрішня гладка вистілка чаші. З віком вона може трохи зморщуватися, але не складчаста, не ямчаста і не зубчаста.",
+      "stipe": "Справжньої ніжки немає. Коротка, зачаткова, білувата основа закопана в ґрунт, і плодове тіло сидить частково зануреним у землю.",
+      "flesh": "Досить товста, 3–5 mm, крихка, білувата і у свіжому стані волога. Запах і смак невиразні.",
+      "sporePrint": "Білий. Спори еліпсоїдні, близько 13–18 × 6–8,5 µm (для північноамериканського матеріалу іноді вказують 14–22 × 7–9 µm), із заокругленими кінцями й однією або двома олійними краплями. Вони дуже дрібнобородавчасті, хоча за малого збільшення можуть здаватися гладкими. Сумки восьмиспорові, на верхівці амілоїдні.",
+      "habitat": "На ґрунті навесні та на початку літа, у Центральній Європі зазвичай з травня по липень, на вапнякових ґрунтах у хвойних або мішаних лісах, особливо під ялиною, сосною і буком. У тепліших регіонах може з’являтися вже в березні або квітні, а в частинах заходу Північної Америки плодоносить також улітку й восени. Часто рідкісний, але може рости великими групами. Плодові тіла починають закопаними в ґрунт, хвойну підстилку чи мох і пізніше сидять наполовину зануреними біля поверхні.",
+      "uses": "Отруйний. Спричиняв тяжкі отруєння, включно зі смертельними випадками. Плодові тіла накопичують арсен, і цей вид ніколи не можна їсти ні сирим, ні вареним.",
+      "confusion": "Зірочники на кшталт Geastrum triplex теж розтріскуються на промені, але мають окремий паперистий внутрішній споровий мішок і шарувату зовнішню оболонку; цей гриб — одностінна чаша з гладкою ліловою до фіолетової вистілкою і без внутрішнього спорового мішка. Peziza ammophila — бурувата чаша, що росте закопаною в піску прибережних дюн, а не фіолетова корона лісових ґрунтів. Helvella acetabulum — жовтувато-бурий келих на короткій, товстій, сильно ребристій ніжці; у цього виду лілово-фіолетова внутрішність і немає справжньої ніжки. Менші, темно-фіолетові чаші на кшталт Peziza violacea залишаються чашоподібними, не розтріскуються в корону загострених променів і зазвичай сидять цілком над ґрунтом або на короткій ніжці.",
+      "notes": "Збережена ширина 3–20 cm охоплює молоді, ще закриті або щойно відкриті плодові тіла (близько 3–6 cm заввишки і до 8 cm завширшки) і винятковий максимум зрілих екземплярів; типові відкриті чаші в Європі мають близько 8–15 cm упоперек. Ніжка зачаткова або відсутня, тому розмір ніжки не зберігається. Найнадійніші польові ознаки — закопаний порожнистий початок, корона загострених променів і гладка лілова до фіолетової внутрішня поверхня.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "春至初夏发生的子囊菌，起初为埋于土中、中空的球状子实体，随后开裂成冠或星形。成熟杯体通常宽 8–15 cm，偶尔可达 20 cm；幼小子实体高约 3–6 cm，宽可达 8 cm。壁自边缘裂成 4–10 枚尖三角形裂片，并向后向外翻折。内面平滑，呈淡丁香紫至紫色或褐紫色。外面近白色至奶油色，后转赭色，被细绒，常蒙尘土。无真正的柄，仅有短而退化的近白色基部，子实体部分沉陷于土中。",
+      "cap": "宽 3–20 cm。幼小子实体不规则球形或杯状，高 3–6 cm，宽可达 8 cm，多半埋于土中，并从顶部开裂。成熟时壁裂成 4–10 枚尖裂片，杯体变扁，通常宽达 8–15 cm，例外可达 20 cm。内面平滑，初为淡粉丁香紫，后呈紫色至褐紫色。外面被细毡毛，幼时近白色，后转赭色至紫褐色，通常沾土。",
+      "hymenium": "产孢面为杯体内侧平滑的衬层。老化后可略显皱，但不成褶、不成洼、不成齿。",
+      "stipe": "无真正的柄。短而退化的近白色基部埋于土中，子实体部分沉陷于地里。",
+      "flesh": "较厚，3–5 mm，脆，近白色，新鲜时湿润。气味与味道并不显著。",
+      "sporePrint": "白色。孢子椭圆形，约 13–18 × 6–8,5 µm（北美材料有时记为 14–22 × 7–9 µm），两端圆，有一或两个油滴。表面极细微疣状，但在低倍镜下可显得平滑。子囊八孢，顶端淀粉质。",
+      "habitat": "春至初夏生于地面，在中欧通常自五月至七月，生于针叶林或混交林的钙质土壤上，尤其在云杉、松树和山毛榉下。较暖地区可自三月或四月出现，北美西部部分地区夏秋亦出。常较稀少，但可成大群生长。子实体起初埋于土壤、针叶落叶或苔藓中，随后半埋于地表。",
+      "uses": "有毒。曾引起严重中毒，包括死亡。子实体积累砷，本种无论生食或熟食都绝不可食用。",
+      "confusion": "地星类如 Geastrum triplex 也会裂成裂片，但另有纸质的内部孢囊和分层外皮；本菌是单壁杯体，具平滑的丁香紫至紫色内衬，没有内部孢囊。Peziza ammophila 是埋生于海岸沙丘沙土中的褐色杯菌，并非林地土壤上的紫色冠。Helvella acetabulum 是生于短而粗、强烈具肋的柄上的黄褐色高脚杯；本种内部呈丁香紫至紫色，没有真正的柄。较小的深紫色杯菌如 Peziza violacea 仍保持杯形，不裂成尖裂片之冠，通常完全坐于地面之上，或生于短柄上。",
+      "notes": "所存宽度 3–20 cm 涵盖仍闭合或刚开启的幼小子实体（高约 3–6 cm，宽可达 8 cm）以及成熟标本的例外最大值；欧洲典型的张开杯体宽约 8–15 cm。柄退化或缺失，故不存储柄的尺寸。最可靠的野外特征是埋生而中空的起始阶段、尖裂片组成的冠，以及平滑的丁香紫至紫色内面。",
+      "names": [
+        "冠裂球肉盘菌",
+        "紫星裂盤菌"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/68183-Sarcosphaera-coronaria",
+        "https://www.wikidata.org/wiki/Q2030523"
+      ],
+      "label": "紫星裂盘菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Peziza coronaria",
+      "author": "Jacq.",
+      "year": 1778,
+      "rank": "species",
+      "type": "basionym",
+      "if": 203015
+    },
+    {
+      "name": "Cyathus coronarius",
+      "author": "(Jacq.) J.F. Gmel.",
+      "year": 1792,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 651969
+    },
+    {
+      "name": "Pustularia coronaria",
+      "author": "(Jacq.) Rehm",
+      "year": 1894,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 455349
+    },
+    {
+      "name": "Sepultaria coronaria",
+      "author": "(Jacq.) Massee",
+      "year": 1895,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 477132
+    },
+    {
+      "name": "Peziza crassa",
+      "author": "Santi",
+      "year": 1795,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 462725
+    },
+    {
+      "name": "Sarcosphaera crassa",
+      "author": "(Santi) Pouzar",
+      "year": 1972,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 323103
+    },
+    {
+      "name": "Peziza coronata",
+      "author": "Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 804596
+    },
+    {
+      "name": "Peziza eximia",
+      "author": "Durieu & Lév.",
+      "year": 1848,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 150221
+    },
+    {
+      "name": "Aleuria eximia",
+      "author": "(Durieu & Lév.) Gillet",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 804593
+    },
+    {
+      "name": "Sarcosphaera eximia",
+      "author": "(Durieu & Lév.) Bigeard & H. Guill.",
+      "year": 1909,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 357293
+    },
+    {
+      "name": "Peziza macrocalyx",
+      "author": "Riess",
+      "year": 1852,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 205325
+    },
+    {
+      "name": "Sarcosphaera macrocalyx",
+      "author": "(Riess) Auersw.",
+      "year": 1869,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 145436
+    },
+    {
+      "name": "Pustularia macrocalyx",
+      "author": "(Riess) Rehm",
+      "year": 1882,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 454333
+    }
+  ],
+  "reserved": false,
+  "id": 256,
+  "citation": "in Cohn, Krypt.-Fl. Schlesien (Breslau) 3.2(1–2): 49 (1893) [1908]"
+},
+{
+  "name": "Otidea onotica",
+  "author": "(Pers.) Fuckel",
+  "family": "Otideaceae",
+  "genus": "Otidea",
+  "order": "Pezizales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Ascomycota",
+    "Pezizomycotina",
+    "Pezizomycetes",
+    "Pezizomycetidae",
+    "Pezizales",
+    "Otideaceae",
+    "Otidea"
+  ],
+  "summary": [
+    "Pezizales",
+    "Otideaceae",
+    "Otidea"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "brown",
+    "white"
+  ],
+  "capFrom": 1.5,
+  "capTo": 4.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "Магарешко ушенце",
+    "cs": "ouško kornoutovité",
+    "da": "Æsel-ørebæger",
+    "de": "Eselsohr",
+    "en": "hare's ear",
+    "et": "Roosa kõrvliudik",
+    "fi": "aasinkorva",
+    "fr": "Oreille de lièvre",
+    "hu": "Nyúlfülegomba",
+    "ja": "ウスベニミミタケ",
+    "lt": "Geltonasis kiškiaausis",
+    "lv": "Ēzeļu ausene",
+    "nl": "Gewoon varkensoor",
+    "no": "eseløre",
+    "pl": "Uchówka ośla",
+    "ro": "Urechea măgarului",
+    "ru": "Отидея ослиная",
+    "sk": "uško oslie",
+    "sl": "oslovsko uho",
+    "sv": "stort haröra",
+    "uk": "Отидея осляча",
+    "zh": "驴耳状侧盘菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [
+      "Жълта отидеа"
+    ],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Rötlicher Öhrling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "nyeles fülesgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [
+      "Varkensoor",
+      "Varkensoortje"
+    ],
+    "no": [
+      "eseløyre"
+    ],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "örskål"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=175509",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=175509",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=175509",
+      "https://api.gbif.org/v1/species/match?name=Otidea%20onotica",
+      "https://www.gbif.org/species/9128195",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.first-nature.com/fungi/otidea-onotica.php",
+      "https://www.mushroomexpert.com/otidea_onotica.html",
+      "https://www.myko.cz/myko-atlas/Otidea-onotica/",
+      "https://botany.cz/cs/otidea-onotica/"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://bg.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%B0%D1%80%D0%B5%D1%88%D0%BA%D0%BE_%D1%83%D1%88%D0%B5%D0%BD%D1%86%D0%B5"
+    ],
+    "cs": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.myko.cz/myko-atlas/Otidea-onotica/",
+      "https://botany.cz/cs/otidea-onotica/",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "da": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "de": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "es": [],
+    "et": [
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://et.wikipedia.org/wiki/Roosa_k%C3%B5rvliudik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://lt.wikipedia.org/wiki/Geltonasis_ki%C5%A1kiaausis",
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "lv": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "nl": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "pl": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q1367539"
+    ],
+    "ru": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "sk": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://botany.cz/cs/otidea-onotica/",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.wikidata.org/wiki/Q1367539",
+      "https://www.gbif.org/species/9128195",
+      "https://sl.wikipedia.org/wiki/Oslovsko_uho"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+      "https://www.gbif.org/species/9128195"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.gbif.org/species/9128195"
+    ],
+    "zh": [
+      "https://www.inaturalist.org/taxa/351658-Otidea-onotica"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_1.webp",
+      "author": "Erwin Sieben",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/189319153"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_2.webp",
+      "author": "Paul Cook",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/8071549"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/320739002"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_4.webp",
+      "author": "Татьяна Максимова",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/307917695"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_5.webp",
+      "author": "Isaac Guard",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/323638524"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica@1600.webp",
+      "basedOn": [],
+      "existingMark": "The 896×1200 source (JPEG/JFIF bytes in a .png filename, SHA-256 0a38311fb43d8f237adb6ef9e400402a16e4a388fba913da272b43827386727c, Exif Orientation 1, software Picasa, no alpha) was given an asymmetric 96 px left / 0 px right crop (800×1200, exact 2:3) and enlarged uniformly 2× (Lanczos) to 1600×2400, because a centred 48 px side trim would clip the cursive Gemini signature (rightmost ink only about 18 px from the source’s right edge). Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by colour-weighted multiply with the same formula as the canonical tool tools/plate_blend/multiply_on_background.py (out = art × (1 + w·(background/paperField − 1))); the paper field was fitted from 16 px strips inset 48 px so the right-edge signature and vignette are not taken as paper colour. The canonical tool was not modified (it only supports a symmetric trim). @1600 SHA-256 c22d453f57bfd60e19a12c2a3193ba9b582844a71cd6892057334568e70fb8c2; @400 SHA-256 6fa359b2008280ef3f8dbb6836730be522ff8b812efb692056b995d8f43bbd4a. Credit: Adrian Benko (Gemini)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_1.webp",
+      "author": "Erwin Sieben",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/189319153"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_2.webp",
+      "author": "Paul Cook",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/8071549"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/320739002"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_4.webp",
+      "author": "Татьяна Максимова",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/307917695"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Pezizales/Otideaceae/Otidea_onotica/Otidea_onotica_5.webp",
+      "author": "Isaac Guard",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/323638524"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر زقي رمّي يكوّن كؤوسًا مستطيلة، أذنيّة الشكل أو شبيهة بالمعلقة قليلًا، كل منها مشقوق من جانب واحد، غالبًا في مجموعات صغيرة على التربة. الأجسام الثمرية النموذجية ارتفاعها 3–9 سم وعرضها 1,5–4 سم، وقد تبلغ استثناءً 10 سم ارتفاعًا ونحو 6 سم عرضًا. الحافة منحنية قليلًا إلى الداخل. السطح الداخلي أملس، أصفر ترابي فاتح إلى أصفر برتقالي، وكثيرًا ما يحمل صبغة وردية، ولا سيما في الأجسام الثمرية الفتية. السطح الخارجي أبهت، بيج إلى مصفر، دقيق الحراشف أو لبادية، وأحيانًا قليل التجعد نحو القاعدة. ساق قصيرة جدًا، مبيضّة، لبادية دقيقة، طولها حتى 1 سم، غالبًا موجودة وقد تكاد تغيب.",
+      "cap": "عرضها 1,5–4 سم، وارتفاعها عادة 3–9 سم، وقد تبلغ استثناءً 10 سم ارتفاعًا ونحو 6 سم عرضًا. الجسم الثمري كأس مستطيل أو أذن، مشقوق من جانب واحد، بحواف تتداخل أو تنحني إلى الداخل بدل أن تلتقي فقط. السطح الداخلي أملس، مصفر إلى برتقالي ترابي، وكثيرًا ما يغسله وردي. السطح الخارجي أبهت، لبادي دقيق أو حرشفي، ويخلو من الصبغة الوردية.",
+      "hymenium": "السطح الخصيب هو البطانة الداخلية الملساء للكأس المشقوق. لونه أصفر ترابي فاتح إلى أصفر برتقالي، وكثيرًا ما يحمل صبغة وردية، ولا سيما في الأجسام الثمرية الفتية. وهو ليس مطويًا ولا منقرًا ولا مسننًا.",
+      "stipe": "ساق قصيرة جدًا، مبيضّة، لبادية دقيقة، طولها حتى 1 سم، وأحيانًا مضلعة قليلًا. وقد تكاد تغيب.",
+      "flesh": "رقيقة، مبيضّة إلى مصفرة باهتة، هشة وشمعية قليلًا وهي طازجة. الرائحة والطعم غير مميزين.",
+      "sporePrint": "أبيض. الأبواغ ملساء، إهليلجية، نحو 11–14 × 5–8 µm (وتُذكر أحيانًا على أنها 12–14 × 6–7 µm)، وعادة بقطرتين زيتيتين. الأكياس ثمانية الأبواغ، والشعيرات العقيمة ضيقة، وكثيرًا ما تكون ذات طرف منحني أو معقوف.",
+      "habitat": "على التربة في غابات عريضة الأوراق ومختلطة وصنوبرية، غالبًا في مجموعات صغيرة، من يوليو إلى نوفمبر في وسط أوروبا ومن يونيو في بريطانيا. يثمر أيضًا على نطاق أوسع في الصيف والخريف، وفي الشتاء أو الربيع في المناطق الأدفأ. وهو رمّي على التربة والطحالب وبقايا النباتات، ويوجد غالبًا على أطراف الغابات أو على طول الممرات، وأحيانًا تحت البلوط في ترب أفقر وأكثر حموضة.",
+      "uses": "غير صالح للأكل. يُعد عمومًا غير صالح للأكل أو عديم القيمة الغذائية، ولا يُنصح به. ما تزال بعض الأدلة تذكره على أنه صالح للأكل، لكن لا ينبغي أكله.",
+      "confusion": "Otidea leporina عادة بلون القرفة الصدئ إلى البني وينمو تحت الصنوبريات؛ وتنقصه الصبغة الوردية الداخلية. Otidea alutacea أكثر بنيًا أو ترابيًا، وغالبًا كأس مشقوق أقصر وأكثر بترًا، وهو أيضًا بلا درجات وردية. Otidea cochleata أصفر بني إلى بني داكن وأكثر كأسية الشكل. Aleuria aurantia كأس برتقالي زاهٍ ضحل، غير مشقوق إلى أذن مستطيلة، وعادة يجلس أكثر انفتاحًا على التربة.",
+      "notes": "العرض المخزَّن 1,5–4 سم يوافق الأجسام الثمرية النموذجية؛ وقد تبلغ الكؤوس الاستثنائية نحو 6 سم عرضًا و10 سم ارتفاعًا. الساق قصيرة جدًا، حتى 1 سم، وهي موصوفة في النص، لكنها غير مخزَّنة كقياس رقمي للساق. الصبغة الوردية على السطح الداخلي أوضح علامة حقلية، لكنها ليست حاضرة دائمًا، وقد تشبهه أنواع أذنية أخرى.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Сапротрофна торбеста гъба, която образува удължени, уховидни или леко лъжичковидни чашки, всяка разцепена от едната страна, често на малки групи върху почвата. Типичните плодни тела са високи 3–9 cm и широки 1,5–4 cm, изключително до 10 cm високи и около 6 cm широки. Ръбът е леко извит навътре. Вътрешната повърхност е гладка, светложълто-охрова до жълто-оранжева, често с розов оттенък, особено при младите плодни тела. Външната повърхност е по-бледа, бежова до жълтеникава, дребнолюспеста или плъстеста и към основата понякога леко набръчкана. Много късо, белезникаво, дребноплъстесто пънче, дълго до 1 cm, често е налице и може почти да липсва.",
+      "cap": "Широко 1,5–4 cm, обикновено високо 3–9 cm, изключително до 10 cm високо и около 6 cm широко. Плодното тяло е удължена чашка или ухо, разцепено от едната страна, с ръбове, които се застъпват или извиват навътре, а не само се срещат. Вътрешната повърхност е гладка, жълтеникава до оранжево-охрова, често с розов оттенък. Външната повърхност е по-бледа, дребноплъстеста или люспеста, и без розов оттенък.",
+      "hymenium": "Спороносният слой е вътрешната, гладка облицовка на разцепената чашка. Той е светложълто-охров до жълто-оранжев и често има розов оттенък, особено при младите плодни тела. Не е нагънат, ямчест или назъбен.",
+      "stipe": "Много късо, белезникаво, дребноплъстесто пънче, дълго до 1 cm, понякога слабо ребресто. Може почти да липсва.",
+      "flesh": "Тънка, белезникава до бледожълтеникава, крехка и в прясно състояние леко восъчна. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Бял. Спорите са гладки, елипсоидни, около 11–14 × 5–8 µm (понякога посочвани като 12–14 × 6–7 µm), обикновено с две маслени капки. Аскусите са осмоспорови, а парафизите са тесни, често със извит или куковиден връх.",
+      "habitat": "На почвата в широколистни, смесени и иглолистни гори, често на малки групи, от юли до ноември в Централна Европа и от юни в Британия. Плододава също по-широко през лятото и есента, а в по-топли области през зимата или пролетта. Сапротрофна е върху почва, мъх и растителни остатъци и често се среща по горски краища или край пътеки, понякога под дъбове на по-бедни, по-кисели почви.",
+      "uses": "Неядлива. Обикновено се счита за неядлива или без кулинарна стойност и не се препоръчва. Някои ръководства все още я посочват като ядлива, но не трябва да се яде.",
+      "confusion": "Otidea leporina обикновено е ръждиво-канелена до кафява и расте под иглолистни; липсва ѝ розовият вътрешен оттенък. Otidea alutacea е по-кафява или охрова, често по-къса, по-отрязана разцепена чашка, и също без розови тонове. Otidea cochleata е жълтокафява до тъмнокафява и по-келиховидна. Aleuria aurantia е яркооранжева, плитка чашка, която не е разцепена в удължено ухо и обикновено седи по-открито на почвата.",
+      "notes": "Съхранената ширина 1,5–4 cm съответства на типичните плодни тела; изключителни чашки могат да достигнат около 6 cm ширина и 10 cm височина. Пънчето е много късо, до 1 cm, и е описано в текста, но не е съхранено като числов размер на пънчето. Розовият оттенък на вътрешната повърхност е най-полезният теренен белег, но не винаги е налице, и други уховидни видове могат да изглеждат подобни.",
+      "names": [
+        "Жълта отидеа"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://bg.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B3%D0%B0%D1%80%D0%B5%D1%88%D0%BA%D0%BE_%D1%83%D1%88%D0%B5%D0%BD%D1%86%D0%B5"
+      ],
+      "label": "Магарешко ушенце"
+    },
+    "cs": {
+      "description": "Saprofytická vřeckovýtrusná houba, která tvoří protáhlé, ouškovité nebo mírně lžičkovité misky, každá rozštípnutá na jedné straně, často v malých skupinkách na zemi. Typické plodnice jsou 3–9 cm vysoké a 1,5–4 cm široké, výjimečně až 10 cm vysoké a okolo 6 cm široké. Okraj je mírně dovnitř zahnutý. Vnitřní strana je hladká, světle žlutookrová až žlutooranžová, často s růžovým nádechem, zejména za mlada. Vnější strana je bledší, nažloutlá až okrová, jemně otrubičnatá nebo plstnatá a směrem k bázi někdy trochu svraskalá. Velmi krátký, bělavý, jemně plstnatý třeň, dlouhý až 1 cm, je často přítomen a může téměř chybět.",
+      "cap": "1,5–4 cm široká, typicky 3–9 cm vysoká, výjimečně až 10 cm vysoká a okolo 6 cm široká. Plodnice je protáhlá miska nebo ouško, na jedné straně rozštípnuté, s okraji, které se překrývají nebo zahýbají dovnitř, místo aby se jen stýkaly. Vnitřní strana je hladká, nažloutlá až oranžovoookrová, často s růžovým nádechem. Vnější strana je bledší, jemně plstnatá nebo otrubičnatá, a růžový nádech jí chybí.",
+      "hymenium": "Plodná vrstva je vnitřní, hladká výstelka rozštípnuté misky. Je světle žlutookrová až žlutooranžová a často má růžový nádech, zejména u mladých plodnic. Není skládaná, jamkovaná ani zubatá.",
+      "stipe": "Velmi krátký, bělavý, jemně plstnatý třeň, dlouhý až 1 cm, někdy slabě žebernatý. Může téměř chybět.",
+      "flesh": "Tenká, bělavá až slabě nažloutlá, křehká a v čerstvém stavu trochu voskovitá. Vůně ani chuť nejsou výrazné.",
+      "sporePrint": "Bílý. Výtrusy jsou hladké, elipsoidní, okolo 11–14 × 5–8 µm (někdy uváděné jako 12–14 × 6–7 µm), obvykle se dvěma olejovými kapkami. Vřecka jsou osmivýtrusá a parafýzy jsou úzké, často se zahnutým nebo hákovitým vrcholem.",
+      "habitat": "Na zemi v listnatých, smíšených i jehličnatých lesích, často v malých skupinách, od července do listopadu ve střední Evropě a od června v Británii. Šířeji plodí i v létě a na podzim a v teplejších oblastech v zimě nebo na jaře. Je saprofytická na půdě, mechu a zbytcích rostlin a často roste na okrajích lesů nebo podél cest, někdy pod duby na chudších, kyselejších půdách.",
+      "uses": "Nejedlá. Obecně je považována za nejedlou nebo bez kuchyňské hodnoty a nedoporučuje se. Některé příručky ji stále uvádějí jako jedlou, ale neměla by se jíst.",
+      "confusion": "Otidea leporina je obvykle rezavě skořicová až hnědá a roste pod jehličnany; chybí jí růžový nádech vnitřní strany. Otidea alutacea je spíše hnědavá nebo okrová, často kratší, více seříznutá rozštípnutá miska, a také jí chybí růžové tóny. Otidea cochleata je žlutohnědá až tmavohnědá a spíše kalichovitá. Aleuria aurantia je jasně oranžová, mělká miska, která není rozštípnutá do protáhlého ouška a obvykle sedí otevřeněji na zemi.",
+      "notes": "Uložená šířka 1,5–4 cm odpovídá typickým plodnicím; výjimečné misky mohou dosáhnout okolo 6 cm šířky a 10 cm výšky. Třeň je velmi krátký, až 1 cm, a je popsán v textu, ale není uložen jako číselný rozměr. Růžový nádech vnitřní strany je nejužitečnějším terénním znakem, ale není vždy přítomen a jiné ouškovité druhy mohou vypadat podobně.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.myko.cz/myko-atlas/Otidea-onotica/",
+        "https://botany.cz/cs/otidea-onotica/",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "ouško kornoutovité"
+    },
+    "da": {
+      "description": "En saprotrof sæksvamp, der danner aflange, øreformede eller lidt skeformede bægere, hvert spaltet ned ad den ene side, ofte i små klynger på jorden. Typiske frugtlegemer er 3–9 cm høje og 1,5–4 cm brede, undtagelsesvis op til 10 cm høje og omkring 6 cm brede. Randen er let indadbøjet. Indersiden er glat, lyst gulokker til gulorange, ofte med et rosenrødt eller lyserødt skær, især hos unge frugtlegemer. Ydersiden er blegere, buffarvet til gullig, fint skællevet eller filtet og mod basis undertiden lidt rynket. En meget kort, hvidlig, fint filtet stok, op til 1 cm lang, er ofte til stede og kan næsten mangle.",
+      "cap": "1,5–4 cm bred, typisk 3–9 cm høj, undtagelsesvis op til 10 cm høj og omkring 6 cm bred. Frugtlegemet er et aflangt bæger eller øre, spaltet ned ad den ene side, med rande der overlapper eller bøjer indad i stedet for blot at mødes. Indersiden er glat, gullig til orangeokker, ofte med rosenrødt skær. Ydersiden er blegere, fint filtet eller skællevet, og mangler det lyserøde skær.",
+      "hymenium": "Det fertile lag er den indre, glatte beklædning af det spaltede bæger. Det er lyst gulokker til gulorange og har ofte et rosenrødt eller lyserødt skær, især hos unge frugtlegemer. Det er ikke foldet, grubet eller tandet.",
+      "stipe": "En meget kort, hvidlig, fint filtet stok, op til 1 cm lang, undertiden svagt ribbet. Den kan næsten mangle.",
+      "flesh": "Tyndt, hvidligt til svagt gulligt, skørt og i frisk tilstand lidt voksagtigt. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Hvidt. Sporerne er glatte, ellipsoidiske, omkring 11–14 × 5–8 µm (undertiden angivet som 12–14 × 6–7 µm), sædvanligvis med to oliedråber. Asci er otte-sporede, og parafyserne er smalle, ofte med krummet eller kroget spids.",
+      "habitat": "På jorden i løv-, blandings- og nåleskove, ofte i små klynger, fra juli til november i Centraleuropa og fra juni i Storbritannien. Den frugter også mere udbredt om sommeren og efteråret, og i varmere egne om vinteren eller foråret. Den er saprotrof på jord, mos og planterester og findes ofte i skovbryn eller langs stier, undertiden under eg på fattigere, mere sure jorde.",
+      "uses": "Uspiselig. Den betragtes almindeligvis som uspiselig eller uden kulinarisk værdi og anbefales ikke. Nogle førere anfører den stadig som spiselig, men den bør ikke spises.",
+      "confusion": "Otidea leporina er sædvanligvis rustkanel til brun og vokser under nåletræer; den mangler det rosenrøde indre skær. Otidea alutacea er mere brunlig eller okker, ofte et kortere, mere afskåret spaltet bæger, og mangler også rosa toner. Otidea cochleata er gulbrun til mørkebrun og mere bægerformet. Aleuria aurantia er et klart orange, lavt bæger, der ikke er spaltet til et aflangt øre og sædvanligvis sidder mere åbent på jorden.",
+      "notes": "Den lagrede bredde på 1,5–4 cm svarer til typiske frugtlegemer; usædvanlige bægere kan nå omkring 6 cm i bredden og 10 cm i højden. Stokken er meget kort, op til 1 cm, og er beskrevet i teksten, men ikke lagret som et numerisk stokmål. Det rosenrøde skær på indersiden er det mest nyttige feltkendetegn, men det er ikke altid til stede, og andre øreformede arter kan ligne.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Æsel-ørebæger"
+    },
+    "de": {
+      "description": "Ein saprobionter Schlauchpilz, der längliche, ohrförmige oder leicht löffelartige Becher bildet, die jeweils an einer Seite gespalten sind und oft in kleinen Büscheln am Boden stehen. Typische Fruchtkörper sind 3–9 cm hoch und 1,5–4 cm breit, ausnahmsweise bis 10 cm hoch und etwa 6 cm breit. Der Rand ist leicht einwärts gebogen. Die Innenfläche ist glatt, hell gelbocker bis gelborange und oft rosa oder rosafarben überlaufen, besonders bei jungen Fruchtkörpern. Die Außenfläche ist blasser, bufffarben bis gelblich, fein schuppig oder filzig und zur Basis hin manchmal etwas runzelig. Ein sehr kurzer, weißlicher, fein filziger Stiel, bis 1 cm lang, ist oft vorhanden und kann fast fehlen.",
+      "cap": "1,5–4 cm breit, typischerweise 3–9 cm hoch, ausnahmsweise bis 10 cm hoch und etwa 6 cm breit. Der Fruchtkörper ist ein länglicher Becher oder ein Ohr, an einer Seite gespalten, mit Rändern, die sich überlappen oder einwärts biegen, statt nur aneinanderzustoßen. Die Innenfläche ist glatt, gelblich bis orangeocker, oft rosa überlaufen. Die Außenfläche ist blasser, fein filzig oder schuppig und ohne Rosaton.",
+      "hymenium": "Die fruchtbare Schicht ist die innere, glatte Auskleidung des gespaltenen Bechers. Sie ist hell gelbocker bis gelborange und oft rosa oder rosafarben überlaufen, besonders bei jungen Fruchtkörpern. Sie ist nicht gefaltet, grubig oder gezähnt.",
+      "stipe": "Ein sehr kurzer, weißlicher, fein filziger Stiel, bis 1 cm lang, manchmal schwach gerippt. Er kann fast fehlen.",
+      "flesh": "Dünn, weißlich bis blassgelb, brüchig und frisch etwas wachsartig. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Weiß. Die Sporen sind glatt, ellipsoid, etwa 11–14 × 5–8 µm (manchmal mit 12–14 × 6–7 µm angegeben), gewöhnlich mit zwei Öltröpfchen. Die Schläuche sind achtsporig, und die Paraphysen sind schmal, oft mit gebogener oder hakiger Spitze.",
+      "habitat": "Am Boden in Laub-, Misch- und Nadelwäldern, oft in kleinen Büscheln, von Juli bis November in Mitteleuropa und ab Juni in Großbritannien. Weiter verbreitet fruchtet er auch im Sommer und Herbst und in wärmeren Gebieten im Winter oder Frühjahr. Er ist saprobiont auf Boden, Moos und Pflanzenresten und findet sich oft an Waldrändern oder entlang von Wegen, manchmal unter Eichen auf ärmeren, saureren Böden.",
+      "uses": "Ungenießbar. Er gilt allgemein als ungenießbar oder ohne kulinarischen Wert und wird nicht empfohlen. Einige Führer führen ihn noch als essbar, aber er sollte nicht gegessen werden.",
+      "confusion": "Otidea leporina ist gewöhnlich rost-zimtfarben bis braun und wächst unter Nadelbäumen; ihr fehlt der rosige Innenton. Otidea alutacea ist mehr bräunlich oder ocker, oft ein kürzerer, stärker abgeschnittener Spaltbecher, und ebenfalls ohne Rosatöne. Otidea cochleata ist gelbbraun bis dunkelbraun und mehr kelchförmig. Aleuria aurantia ist ein leuchtend oranger, flacher Becher, der nicht zu einem länglichen Ohr gespalten ist und gewöhnlich offener auf dem Boden sitzt.",
+      "notes": "Die gespeicherte Breite von 1,5–4 cm entspricht typischen Fruchtkörpern; außergewöhnliche Becher können etwa 6 cm Breite und 10 cm Höhe erreichen. Der Stiel ist sehr kurz, bis 1 cm, und wird im Text beschrieben, aber nicht als numerisches Stielmaß gespeichert. Der rosige Überlauf der Innenfläche ist das nützlichste Feldmerkmal, ist aber nicht immer vorhanden und andere ohrförmige Arten können ähnlich aussehen.",
+      "names": [
+        "Rötlicher Öhrling"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Eselsohr"
+    },
+    "en": {
+      "description": "A saprobic ascomycete that forms elongated, ear-shaped or slightly spoon-shaped cups, each split down one side, often in small clusters on the ground. Typical fruitbodies are 3–9 cm tall and 1.5–4 cm across, exceptionally to 10 cm tall and about 6 cm across. The margin is slightly incurved. The inner surface is smooth, light yellow-ochre to yellow-orange, often with a rosy or pink tinge, especially when young. The outer surface is paler, buff to yellowish, finely scurfy or felted, and sometimes a little wrinkled towards the base. A very short, whitish, finely felted stem, up to 1 cm long, is often present and may be almost absent.",
+      "cap": "1.5–4 cm across, typically 3–9 cm tall, exceptionally to 10 cm tall and about 6 cm across. The fruitbody is an elongated cup or ear, split down one side, with the edges overlapping or incurved rather than simply meeting. The inner surface is smooth, yellowish to orange-ochre, often flushed rose or pink. The outer surface is paler, finely felted or scurfy, and lacks the pink tinge.",
+      "hymenium": "The fertile surface is the inner, smooth lining of the split cup. It is light yellow-ochre to yellow-orange and often has a rosy or pink tinge, especially in young fruitbodies. It is not folded, pitted or toothed.",
+      "stipe": "A very short, whitish, finely felted stem, up to 1 cm long, sometimes slightly ribbed. It may be almost absent.",
+      "flesh": "Thin, whitish to pale yellowish, brittle and somewhat waxy when fresh. Odour and taste are not distinctive.",
+      "sporePrint": "White. Spores are smooth, ellipsoid, about 11–14 × 5–8 µm (sometimes given as 12–14 × 6–7 µm), usually with two oil droplets. Asci are eight-spored, and the paraphyses are narrow, often with curved or hooked tips.",
+      "habitat": "On the ground in broadleaf, mixed and coniferous woodland, often in small clusters, from July to November in Central Europe and from June in Britain. It also fruits in summer and autumn more widely, and in winter or spring in warmer regions. It is saprobic on soil, moss and plant remains, and is often found at woodland edges or along paths, sometimes under oak on poorer, more acidic soils.",
+      "uses": "Inedible. It is generally regarded as inedible or of no culinary value, and it is not recommended. Some guides still list it as edible, but it should not be eaten.",
+      "confusion": "Otidea leporina is usually rust-cinnamon to brown and grows under conifers; it lacks the rosy inner tinge. Otidea alutacea is more brownish or ochre, often a shorter, more truncated split cup, and also lacks pink tones. Otidea cochleata is yellow-brown to dark brown and more goblet-like. Aleuria aurantia is a bright orange, shallow cup that is not split into an elongated ear and usually sits more openly on the ground.",
+      "notes": "The stored width of 1.5–4 cm follows typical fruitbodies; exceptional cups may reach about 6 cm across and 10 cm tall. The stem is very short, up to 1 cm, and is described in the text but not stored as a numeric stipe size. The rosy flush on the inner surface is the most useful field character, but it is not always present, and other ear-shaped species can look similar.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=175509",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=175509",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=175509",
+        "https://api.gbif.org/v1/species/match?name=Otidea%20onotica",
+        "https://www.gbif.org/species/9128195",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.first-nature.com/fungi/otidea-onotica.php",
+        "https://www.mushroomexpert.com/otidea_onotica.html",
+        "https://www.myko.cz/myko-atlas/Otidea-onotica/",
+        "https://botany.cz/cs/otidea-onotica/"
+      ],
+      "label": "hare's ear"
+    },
+    "es": {
+      "description": "Un ascomiceto saprótrofo que forma copas alargadas, con forma de oreja o ligeramente de cuchara, cada una hendida por un lado, a menudo en pequeños grupos en el suelo. Los cuerpos fructíferos típicos miden 3–9 cm de alto y 1,5–4 cm de ancho, excepcionalmente hasta 10 cm de alto y unos 6 cm de ancho. El margen está ligeramente incurvado hacia dentro. La superficie interna es lisa, de ocre amarillo claro a amarillo anaranjado, a menudo con un tinte rosado, sobre todo en los jóvenes. La superficie externa es más pálida, anteada a amarillenta, finamente escamulosa o afeltrada, y a veces un poco arrugada hacia la base. Un pie muy corto, blanquecino, finamente afeltrado, de hasta 1 cm de largo, suele estar presente y puede casi faltar.",
+      "cap": "1,5–4 cm de ancho, típicamente 3–9 cm de alto, excepcionalmente hasta 10 cm de alto y unos 6 cm de ancho. El cuerpo fructífero es una copa alargada o una oreja, hendida por un lado, con bordes que se solapan o se curvan hacia dentro en lugar de simplemente juntarse. La superficie interna es lisa, amarillenta a ocre anaranjado, a menudo teñida de rosa. La superficie externa es más pálida, finamente afeltrada o escamulosa, y carece del tinte rosa.",
+      "hymenium": "La superficie fértil es el revestimiento interno, liso, de la copa hendida. Es de ocre amarillo claro a amarillo anaranjado y a menudo tiene un tinte rosado, sobre todo en los cuerpos fructíferos jóvenes. No está plegada, punteada ni dentada.",
+      "stipe": "Un pie muy corto, blanquecino, finamente afeltrado, de hasta 1 cm de largo, a veces algo acanalado. Puede casi faltar.",
+      "flesh": "Fina, blanquecina a amarillenta pálida, quebradiza y algo cerosa en fresco. El olor y el sabor no son distintivos.",
+      "sporePrint": "Blanca. Las esporas son lisas, elipsoides, de unos 11–14 × 5–8 µm (a veces indicadas como 12–14 × 6–7 µm), generalmente con dos gotitas de aceite. Los ascos son octosporados, y las paráfisis son estrechas, a menudo con el ápice curvado o ganchudo.",
+      "habitat": "En el suelo de bosques de frondosas, mixtos y de coníferas, a menudo en pequeños grupos, de julio a noviembre en Europa Central y desde junio en Gran Bretaña. También fructifica más ampliamente en verano y otoño, y en invierno o primavera en regiones más cálidas. Es saprótrofo sobre suelo, musgo y restos vegetales, y se encuentra a menudo en orlas de bosque o a lo largo de caminos, a veces bajo robles en suelos más pobres y ácidos.",
+      "uses": "No comestible. Se considera generalmente no comestible o sin valor culinario, y no se recomienda. Algunas guías todavía lo indican como comestible, pero no debe comerse.",
+      "confusion": "Otidea leporina suele ser de color canela rojizo a pardo y crece bajo coníferas; carece del tinte rosado interno. Otidea alutacea es más pardo-ocrácea, a menudo una copa hendida más corta y truncada, y también carece de tonos rosas. Otidea cochleata es pardo amarillenta a pardo oscura y más acopada. Aleuria aurantia es una copa de naranja vivo, poco profunda, que no está hendida en una oreja alargada y suele sentarse más abiertamente en el suelo.",
+      "notes": "La anchura almacenada de 1,5–4 cm corresponde a los cuerpos fructíferos típicos; las copas excepcionales pueden alcanzar unos 6 cm de ancho y 10 cm de alto. El pie es muy corto, de hasta 1 cm, y se describe en el texto, pero no se almacena como una medida numérica de pie. El tinte rosado de la superficie interna es el carácter de campo más útil, pero no siempre está presente, y otras especies en forma de oreja pueden parecerse.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Saprotroofne kottseen, mis moodustab piklikud, kõrvakujulised või veidi lusikakujulised karikad, igaüks ühelt küljelt lõhestatud, sageli väikeste rühmadena maapinnal. Tüüpilised viljakehad on 3–9 cm kõrged ja 1,5–4 cm laiad, erandina kuni 10 cm kõrged ja umbes 6 cm laiad. Serv on veidi sissepoole kaardunud. Sisepind on sile, helekollakasookerjas kuni kollakasoranž, sageli roosa või roosaka varjundiga, eriti noortel viljakehadel. Välispind on kahvatum, beežikas kuni kollakas, peenelt soomuseline või viltjas ning aluse suunas kohati veidi kortsuline. Väga lühike, valkjas, peenelt viltjas jalg, kuni 1 cm pikk, on sageli olemas ja võib peaaegu puududa.",
+      "cap": "1,5–4 cm lai, tüüpiliselt 3–9 cm kõrge, erandina kuni 10 cm kõrge ja umbes 6 cm lai. Viljakeha on piklik karikas või kõrv, ühelt küljelt lõhestatud, servadega, mis kattuvad või kaarduvad sissepoole, mitte ainult kokku puutuvad. Sisepind on sile, kollakas kuni oranžookerjas, sageli roosaka varjundiga. Välispind on kahvatum, peenelt viltjas või soomuseline, ja roosakas varjund puudub.",
+      "hymenium": "Viljakas kiht on lõhestatud karika sisemine, sile vooder. See on helekollakasookerjas kuni kollakasoranž ja sageli roosa või roosaka varjundiga, eriti noortel viljakehadel. See ei ole voldiline, auklik ega hambuline.",
+      "stipe": "Väga lühike, valkjas, peenelt viltjas jalg, kuni 1 cm pikk, kohati nõrgalt roideline. See võib peaaegu puududa.",
+      "flesh": "Õhuke, valkjas kuni kahvatukollakas, rabe ja värskelt veidi vahajas. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Valge. Eosed on siledad, ellipsoidised, umbes 11–14 × 5–8 µm (mõnikord esitatud kui 12–14 × 6–7 µm), tavaliselt kahe õlitilgaga. Eoskotid on kaheksaeoselised ja parafüüsid on kitsad, sageli kõvera või konksja tipuga.",
+      "habitat": "Maapinnal leht-, sega- ja okasmetsades, sageli väikeste rühmadena, juulist novembrini Kesk-Euroopas ja juunist Suurbritannias. Ta viljub ka laiemalt suvel ja sügisel ning soojemates piirkondades talvel või kevadel. Ta on saprotroofne mullal, samblal ja taimsete jäänustel ning esineb sageli metsaservades või radade ääres, mõnikord tammede all vaesematel, happelisematel muldadel.",
+      "uses": "Mittesöödav. Teda peetakse üldiselt mittesöödavaks või ilma kulinaarse väärtuseta ning teda ei soovitata. Mõned juhendid märgivad teda endiselt söödavaks, kuid teda ei tohiks süüa.",
+      "confusion": "Otidea leporina on tavaliselt roostet-kaneelpruun kuni pruun ja kasvab okaspuude all; tal puudub sispinna roosakas varjund. Otidea alutacea on pruunikam või ookerjas, sageli lühem, rohkem lõigatud lõhestatud karikas, ja samuti ilma roosade toonideta. Otidea cochleata on kollakaspruun kuni tumepruun ja rohkem karikakujuline. Aleuria aurantia on ereoranž, madal karikas, mis ei ole lõhestatud piklikuks kõrvaks ja istub tavaliselt avatumalt maapinnal.",
+      "notes": "Salvestatud laius 1,5–4 cm vastab tüüpilistele viljakehadele; erandlikud karikad võivad ulatuda umbes 6 cm laiuseni ja 10 cm kõrguseni. Jalg on väga lühike, kuni 1 cm, ja on tekstis kirjeldatud, kuid seda ei ole salvestatud arvulise jala mõõtmena. Sisepinna roosakas varjund on kõige kasulikum välimustunnus, kuid see ei ole alati olemas, ja teised kõrvakujulised liigid võivad sarnaneda.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://et.wikipedia.org/wiki/Roosa_k%C3%B5rvliudik"
+      ],
+      "label": "Roosa kõrvliudik"
+    },
+    "fa": {
+      "description": "قارچ آسکومیست ساپروتروف که کاسه‌های کشیده، گوش‌مانند یا اندکی قاشقی‌شکل می‌سازد، هر یک از یک سو شکافته، اغلب در گروه‌های کوچک روی خاک. اندام‌های بارده معمول ۳–۹ سانتی‌متر بلندا و ۱٫۵–۴ سانتی‌متر پهنا دارند و به‌طور استثنایی تا ۱۰ سانتی‌متر بلندا و حدود ۶ سانتی‌متر پهنا می‌رسند. لبه اندکی به درون خمیده است. سطح درونی صاف، زرداخرایی روشن تا زردنارنجی است و اغلب، به‌ویژه در اندام‌های بارده جوان، ته‌رنگ صورتی دارد. سطح بیرونی رنگ‌پریده‌تر، بژ تا مایل به زرد، ریزپولک‌دار یا نمدی است و به‌سوی پایه گاهی اندکی چروکیده است. ساقه بسیار کوتاه، مایل به سفید و ریزنمدی، تا ۱ سانتی‌متر، اغلب وجود دارد و ممکن است تقریباً غایب باشد.",
+      "cap": "پهنای ۱٫۵–۴ سانتی‌متر، معمولاً بلندی ۳–۹ سانتی‌متر، به‌طور استثنایی تا ۱۰ سانتی‌متر بلندا و حدود ۶ سانتی‌متر پهنا. اندام بارده کاسه‌ای کشیده یا گوش است، از یک سو شکافته، با لبه‌هایی که به‌جای صرفاً به‌هم رسیدن، همپوشانی می‌کنند یا به درون خم می‌شوند. سطح درونی صاف، مایل به زرد تا نارنجی‌اخرایی است و اغلب با صورتی شسته شده. سطح بیرونی رنگ‌پریده‌تر، ریزنمدی یا پولک‌دار است و ته رنگ صورتی ندارد.",
+      "hymenium": "سطح بارور، پوشش درونی صاف کاسه شکافته است. رنگ آن زرداخرایی روشن تا زردنارنجی است و اغلب، به‌ویژه در اندام‌های بارده جوان، ته رنگ صورتی دارد. چین‌دار، حفره‌دار یا دندانه‌دار نیست.",
+      "stipe": "ساقه بسیار کوتاه، مایل به سفید و ریزنمدی، تا ۱ سانتی‌متر، گاهی اندکی شیاردار. ممکن است تقریباً غایب باشد.",
+      "flesh": "نازک، مایل به سفید تا زرد کمرنگ، شکننده و در حالت تازه اندکی مومی. بو و طعم مشخص نیست.",
+      "sporePrint": "سفید. هاگ‌ها صاف و بیضوی، حدود ۱۱–۱۴ × ۵–۸ µm (گاهی ۱۲–۱۴ × ۶–۷ µm ذکر می‌شوند)، معمولاً با دو قطره روغن. آسک‌ها هشت‌هاگی‌اند و پارافیزها باریک‌اند، اغلب با نوکی خمیده یا قلاب‌مانند.",
+      "habitat": "روی خاک در جنگل‌های پهن‌برگ، آمیخته و سوزنی‌برگ، اغلب در گروه‌های کوچک، از ژوئیه تا نوامبر در اروپای مرکزی و از ژوئن در بریتانیا. همچنین در تابستان و پاییز به‌طور گسترده‌تر، و در مناطق گرم‌تر در زمستان یا بهار میوه می‌دهد. ساپروتروف روی خاک، خزه‌ها و بقایای گیاهی است و اغلب در حاشیه جنگل یا در امتداد مسیرها دیده می‌شود، گاهی زیر بلوط روی خاک‌های فقیرتر و اسیدی‌تر.",
+      "uses": "غیرخوراکی. عموماً غیرخوراکی یا بدون ارزش آشپزی دانسته می‌شود و توصیه نمی‌شود. برخی راهنماها هنوز آن را خوراکی می‌دانند، اما نباید خورده شود.",
+      "confusion": "Otidea leporina معمولاً دارچینی زنگاری تا قهوه‌ای است و زیر سوزنی‌برگ‌ها می‌روید؛ ته رنگ صورتی درونی ندارد. Otidea alutacea قهوه‌ای‌تر یا اخرایی است، اغلب کاسه شکافته کوتاه‌تر و بریده‌تر، و آن نیز فاقد رنگ‌مایه‌های صورتی است. Otidea cochleata زردقهوه‌ای تا قهوه‌ای تیره و بیشتر جام‌مانند است. Aleuria aurantia کاسه نارنجی روشن و کم‌عمق است که به گوشی کشیده شکافته نشده و معمولاً بازتر روی خاک می‌نشیند.",
+      "notes": "پهنای ذخیره‌شده ۱٫۵–۴ سانتی‌متر با اندام‌های بارده معمول مطابقت دارد؛ کاسه‌های استثنایی ممکن است به حدود ۶ سانتی‌متر پهنا و ۱۰ سانتی‌متر بلندا برسند. ساقه بسیار کوتاه است، تا ۱ سانتی‌متر، و در متن توصیف شده، اما به‌عنوان اندازه عددی ساقه ذخیره نشده است. ته رنگ صورتی سطح درونی سودمندترین نشانه صحرایی است، اما همیشه حاضر نیست و گونه‌های گوش‌مانند دیگر ممکن است شبیه باشند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Lahottava kotelosieni, joka muodostaa pitkänomaisia, korvanmuotoisia tai hieman lusikkamaisia pikareita, kukin halki yhdeltä sivulta, usein pieninä ryhminä maassa. Tyypilliset itiöemät ovat 3–9 cm korkeita ja 1,5–4 cm leveitä, poikkeuksellisesti jopa 10 cm korkeita ja noin 6 cm leveitä. Reuna on hieman sisäänpäin kaartunut. Sisäpinta on sileä, vaalean keltamultamainen tai keltanoranssi, usein ruusunpunaisen tai vaaleanpunaisen sävyinen, etenkin nuorissa itiöemissä. Ulkopinta on vaaleampi, buffinvärinen tai kellertävä, hienosti suomumainen tai huopainen ja tyveä kohti joskus hieman ryppyinen. Hyvin lyhyt, valkeahko, hienosti huopainen jalka, enintään 1 cm pitkä, on usein läsnä ja voi lähes puuttua.",
+      "cap": "1,5–4 cm leveä, tyypillisesti 3–9 cm korkea, poikkeuksellisesti jopa 10 cm korkea ja noin 6 cm leveä. Itiöemä on pitkänomainen pikari tai korva, halki yhdeltä sivulta, reunoiltaan limittäin tai sisäänpäin kaartuen eikä vain toisiaan vasten. Sisäpinta on sileä, kellertävä tai oranssinmultamainen, usein vaaleanpunaisen sävyinen. Ulkopinta on vaaleampi, hienosti huopainen tai suomumainen, eikä siinä ole punaista sävyä.",
+      "hymenium": "Itiölava on halkaistun pikarin sisempi, sileä pinta. Se on vaalean keltamultamainen tai keltanoranssi ja usein ruusunpunaisen tai vaaleanpunaisen sävyinen, etenkin nuorissa itiöemissä. Se ei ole poimuttunut, kuoppainen eikä sahalaitainen.",
+      "stipe": "Hyvin lyhyt, valkeahko, hienosti huopainen jalka, enintään 1 cm pitkä, joskus heikosti uurteinen. Se voi lähes puuttua.",
+      "flesh": "Ohut, valkeahko tai vaaleankeltainen, hauras ja tuoreena hieman vahamainen. Tuoksu ja maku eivät ole erottuvia.",
+      "sporePrint": "Valkoinen. Itiöt ovat sileitä, ellipsoideja, noin 11–14 × 5–8 µm (joskus ilmoitettu 12–14 × 6–7 µm), yleensä kahdella öljypisaralla. Kotelot ovat kahdeksanitiöisiä, ja parafyysit ovat kapeita, usein käyrä- tai koukkukärkisiä.",
+      "habitat": "Maassa lehti-, seka- ja havumetsissä, usein pieninä ryhminä, heinäkuusta marraskuuhun Keski-Euroopassa ja kesäkuusta Britanniassa. Se itiöi myös laajemmin kesällä ja syksyllä sekä lämpimämmillä alueilla talvella tai keväällä. Se on lahottaja maassa, sammalessa ja kasvijätteissä, ja sitä tavataan usein metsänreunoilla tai polkujen varsilla, joskus tammien alla köyhemmillä, happamammilla mailla.",
+      "uses": "Syötäväksi kelpaamaton. Sitä pidetään yleisesti syötäväksi kelpaamattomana tai vailla ruokakäyttöä, eikä sitä suositella. Jotkut oppaat merkitsevät sen edelleen syötäväksi, mutta sitä ei pidä syödä.",
+      "confusion": "Otidea leporina on tavallisesti ruosteenkanelinruskea tai ruskea ja kasvaa havupuiden alla; siltä puuttuu sisäpinnan ruusunpunainen sävy. Otidea alutacea on ruskeampi tai okranvärinen, usein lyhyempi, katkaistumpi haljennut pikari, eikä siinäkään ole vaaleanpunaisia sävyjä. Otidea cochleata on kellanruskea tai tummanruskea ja pikarimaisempi. Aleuria aurantia on kirkkaan oranssi, matala pikari, joka ei ole haljennut pitkänomaiseksi korvaksi ja istuu tavallisesti avoimemmin maassa.",
+      "notes": "Tallennettu leveys 1,5–4 cm vastaa tyypillisiä itiöemiä; poikkeukselliset pikarit voivat olla noin 6 cm leveitä ja 10 cm korkeita. Jalka on hyvin lyhyt, enintään 1 cm, ja se on kuvattu tekstissä, mutta sitä ei ole tallennettu numeerisena jalan mittana. Sisäpinnan ruusunpunainen sävy on hyödyllisin maastotuntomerkki, mutta se ei ole aina läsnä, ja muut korvanmuotoiset lajit voivat näyttää samankaltaisilta.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "aasinkorva"
+    },
+    "fr": {
+      "description": "Un ascomycète saprotrophe qui forme des coupes allongées, en forme d’oreille ou légèrement en cuillère, chacune fendue sur un côté, souvent en petits groupes au sol. Les sporophores typiques mesurent 3–9 cm de haut et 1,5–4 cm de large, exceptionnellement jusqu’à 10 cm de haut et environ 6 cm de large. La marge est légèrement recourbée vers l’intérieur. La face interne est lisse, jaune ocré clair à jaune orangé, souvent teintée de rose, surtout chez les jeunes sporophores. La face externe est plus pâle, chamois à jaunâtre, finement squamuleuse ou feutrée, et parfois un peu ridée vers la base. Un pied très court, blanchâtre, finement feutré, jusqu’à 1 cm de long, est souvent présent et peut presque manquer.",
+      "cap": "1,5–4 cm de large, typiquement 3–9 cm de haut, exceptionnellement jusqu’à 10 cm de haut et environ 6 cm de large. Le sporophore est une coupe allongée ou une oreille, fendue sur un côté, aux bords qui se chevauchent ou se recourbent vers l’intérieur plutôt que de simplement se rejoindre. La face interne est lisse, jaunâtre à orangé ocré, souvent lavée de rose. La face externe est plus pâle, finement feutrée ou squamuleuse, et est dépourvue de teinte rose.",
+      "hymenium": "La surface fertile est le revêtement interne, lisse, de la coupe fendue. Elle est jaune ocré clair à jaune orangé et a souvent une teinte rose, surtout chez les jeunes sporophores. Elle n’est ni plissée, ni ponctuée, ni dentée.",
+      "stipe": "Un pied très court, blanchâtre, finement feutré, jusqu’à 1 cm de long, parfois légèrement côtelé. Il peut presque manquer.",
+      "flesh": "Mince, blanchâtre à jaunâtre pâle, cassante et un peu cireuse à l’état frais. L’odeur et la saveur ne sont pas caractéristiques.",
+      "sporePrint": "Blanche. Les spores sont lisses, ellipsoïdes, d’environ 11–14 × 5–8 µm (parfois indiquées 12–14 × 6–7 µm), généralement avec deux gouttelettes d’huile. Les asques sont octosporés, et les paraphyses sont étroites, souvent à sommet recourbé ou en crochet.",
+      "habitat": "Au sol dans les bois feuillus, mixtes et de conifères, souvent en petits groupes, de juillet à novembre en Europe centrale et à partir de juin en Grande-Bretagne. Il fructifie aussi plus largement en été et en automne, et en hiver ou au printemps dans les régions plus chaudes. Il est saprotrophe sur le sol, la mousse et les débris végétaux, et se trouve souvent en lisière ou le long des chemins, parfois sous les chênes sur des sols plus pauvres et plus acides.",
+      "uses": "Non comestible. Il est généralement considéré comme non comestible ou sans valeur culinaire, et n’est pas recommandé. Certains guides le signalent encore comme comestible, mais il ne faut pas le consommer.",
+      "confusion": "Otidea leporina est généralement rouille-cannelle à brune et pousse sous les conifères ; elle est dépourvue de teinte rose interne. Otidea alutacea est plus brunâtre ou ocrée, souvent une coupe fendue plus courte et plus tronquée, et est également dépourvue de tons roses. Otidea cochleata est jaune-brun à brun foncé et plus en forme de calice. Aleuria aurantia est une coupe orange vif, peu profonde, qui n’est pas fendue en oreille allongée et qui repose habituellement plus ouvertement sur le sol.",
+      "notes": "La largeur enregistrée de 1,5–4 cm correspond aux sporophores typiques ; des coupes exceptionnelles peuvent atteindre environ 6 cm de large et 10 cm de haut. Le pied est très court, jusqu’à 1 cm, et est décrit dans le texte, mais n’est pas enregistré comme une dimension numérique de pied. La teinte rose de la face interne est le caractère de terrain le plus utile, mais elle n’est pas toujours présente, et d’autres espèces en forme d’oreille peuvent se ressembler.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Oreille de lièvre"
+    },
+    "he": {
+      "description": "אסקומיצט ספרוטרופי היוצר גביעים מאורכים, דמויי אוזן או מעט דמויי כף, כל אחד שסוע מצד אחד, לעיתים קרובות בקבוצות קטנות על הקרקע. גופי הפרי האופייניים הם בני 3–9 ס״מ גובה ו־1,5–4 ס״מ רוחב, במקרים חריגים עד 10 ס״מ גובה וכ־6 ס״מ רוחב. השוליים כפופים מעט פנימה. המשטח הפנימי חלק, אוקר-צהוב בהיר עד צהוב-כתום, לעיתים קרובות עם גוון ורדרד, במיוחד בגופי פרי צעירים. המשטח החיצוני חיוור יותר, בז׳ עד צהבהב, קשקשי דק או לבדדי, ולעבר הבסיס לפעמים מעט מקומט. רגל קצרה מאוד, לבנבנה, לבדדית דקה, באורך עד 1 ס״מ, קיימת לעיתים קרובות ועשויה כמעט להיעדר.",
+      "cap": "רוחב 1,5–4 ס״מ, בדרך כלל גובה 3–9 ס״מ, במקרים חריגים עד 10 ס״מ גובה וכ־6 ס״מ רוחב. גוף הפרי הוא גביע מאורך או אוזן, שסוע מצד אחד, עם שוליים החופפים או מתקפלים פנימה במקום רק להיפגש. המשטח הפנימי חלק, צהבהב עד אוקר כתום, לעיתים קרובות סמוק ורוד. המשטח החיצוני חיוור יותר, לבדדי דק או קשקשי, וחסר את הגוון הוורוד.",
+      "hymenium": "השכבה הפורייה היא הציפוי הפנימי, החלק, של הגביע השסוע. היא אוקר-צהוב בהיר עד צהוב-כתום ולעיתים קרובות יש לה גוון ורדרד, במיוחד בגופי פרי צעירים. היא אינה מקופלת, מנוקבת או משוננת.",
+      "stipe": "רגל קצרה מאוד, לבנבנה, לבדדית דקה, באורך עד 1 ס״מ, לפעמים מצולעת מעט. היא עשויה כמעט להיעדר.",
+      "flesh": "דקה, לבנבנה עד צהבהבה חיוורת, שבירה ובמצב טרי מעט שעוותית. הריח והטעם אינם ייחודיים.",
+      "sporePrint": "לבן. הנבגים חלקים, אליפסואידיים, כ־11–14 × 5–8 µm (לפעמים מצוינים כ־12–14 × 6–7 µm), בדרך כלל עם שתי טיפות שמן. האסקוסים בני שמונה נבגים, והפאראפיזות צרות, לעיתים קרובות עם קצה מעוקל או מאונקל.",
+      "habitat": "על הקרקע ביערות עלים, מעורבים ומחטניים, לעיתים קרובות בקבוצות קטנות, מיולי עד נובמבר במרכז אירופה ומיוני בבריטניה. הוא גם מניב לרוחב בקיץ ובסתיו, ובאזורים חמים יותר בחורף או באביב. הוא ספרוטרופי על קרקע, טחב ושאריות צמחים, ונמצא לעיתים קרובות בשולי יערות או לאורך שבילים, לפעמים מתחת לאלונים בקרקעות עניות וחומציות יותר.",
+      "uses": "בלתי אכיל. הוא נחשב בדרך כלל לבלתי אכיל או חסר ערך קולינרי, ואינו מומלץ. מדריכים אחדים עדיין מציינים אותו כאכיל, אך אין לאכול אותו.",
+      "confusion": "Otidea leporina היא בדרך כלל חלודה-קינמון עד חומה וגדלה תחת מחטניים; חסר לה הגוון הוורדרד הפנימי. Otidea alutacea היא חומה יותר או אוקרית, לעיתים קרובות גביע שסוע קצר וקטום יותר, וגם היא חסרת גוונים ורודים. Otidea cochleata היא צהובה-חומה עד חומה כהה ויותר דמוית גביע. Aleuria aurantia היא גביע כתום עז, רדוד, שאינו שסוע לאוזן מאורכת ויושב בדרך כלל פתוח יותר על הקרקע.",
+      "notes": "הרוחב השמור 1,5–4 ס״מ תואם לגופי פרי אופייניים; גביעים חריגים עשויים להגיע לכ־6 ס״מ רוחב ו־10 ס״מ גובה. הרגל קצרה מאוד, עד 1 ס״מ, ומתוארת בטקסט, אך אינה שמורה כמידת רגל מספרית. הגוון הוורדרד של המשטח הפנימי הוא סימן השדה השימושי ביותר, אך אינו תמיד נוכח, ומינים אחרים דמויי אוזן עשויים להיראות דומים.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक मृतजीवी एस्कोमाइसीट जो लम्बे, कान जैसे या थोड़े चम्मच जैसे प्याले बनाता है, प्रत्येक एक ओर से फटा हुआ, अक्सर मिट्टी पर छोटे समूहों में। विशिष्ट फलकाय 3–9 सेमी ऊँचे और 1,5–4 सेमी चौड़े होते हैं, अपवादस्वरूप 10 सेमी ऊँचे और लगभग 6 सेमी चौड़े। किनारा थोड़ा अंदर की ओर मुड़ा होता है। भीतरी सतह चिकनी, हल्की पीली-गेरुआ से पीली-नारंगी होती है, और अक्सर, विशेषकर युवा फलकायों में, गुलाबी आभा होती है। बाहरी सतह अधिक फीकी, हल्के खाकी से पीलाभ, बारीक शल्कदार या ऊनी होती है और आधार की ओर कभी-कभी थोड़ी झुर्रीदार होती है। बहुत छोटा, सफ़ेद-सा, बारीक ऊनी तना, 1 सेमी तक, अक्सर मौजूद होता है और लगभग अनुपस्थित भी हो सकता है।",
+      "cap": "1,5–4 सेमी चौड़ा, सामान्यतः 3–9 सेमी ऊँचा, अपवादस्वरूप 10 सेमी ऊँचा और लगभग 6 सेमी चौड़ा। फलकाय एक लम्बा प्याला या कान है, एक ओर से फटा हुआ, किनारों के साथ जो केवल मिलने के बजाय एक-दूसरे पर चढ़ते या अंदर की ओर मुड़ते हैं। भीतरी सतह चिकनी, पीलाभ से नारंगी-गेरुआ, अक्सर गुलाबी धुली हुई। बाहरी सतह अधिक फीकी, बारीक ऊनी या शल्कदार होती है, और उसमें गुलाबी आभा नहीं होती।",
+      "hymenium": "उर्वर सतह फटे प्याले की भीतरी, चिकनी परत है। यह हल्की पीली-गेरुआ से पीली-नारंगी होती है और अक्सर, विशेषकर युवा फलकायों में, गुलाबी आभा रखती है। यह तहदार, गड्ढेदार या दंतुरित नहीं होती।",
+      "stipe": "बहुत छोटा, सफ़ेद-सा, बारीक ऊनी तना, 1 सेमी तक, कभी-कभी थोड़ा धारीदार। यह लगभग अनुपस्थित भी हो सकता है।",
+      "flesh": "पतला, सफ़ेद-सा से हल्का पीलाभ, भंगुर और ताज़ा होने पर कुछ मोमी। गंध और स्वाद विशिष्ट नहीं हैं।",
+      "sporePrint": "सफ़ेद। बीजाणु चिकने, दीर्घवृत्ताकार, लगभग 11–14 × 5–8 µm (कभी-कभी 12–14 × 6–7 µm बताए जाते हैं), आमतौर पर दो तेल की बूँदों के साथ। एस्कस आठ-बीजाणु वाले होते हैं, और पैराफ़ाइसिस संकीर्ण होते हैं, अक्सर मुड़े या अंकुश जैसे शीर्ष के साथ।",
+      "habitat": "पर्णपाती, मिश्रित और शंकुधारी वनों में मिट्टी पर, अक्सर छोटे समूहों में, मध्य यूरोप में जुलाई से नवंबर तक और ब्रिटेन में जून से। यह अधिक व्यापक रूप से गर्मियों और शरद में भी फलता है, और अधिक गर्म क्षेत्रों में सर्दी या वसंत में। यह मिट्टी, काई और पौधों के अवशेषों पर मृतजीवी है, और अक्सर वन किनारे या पथों के किनारे पाया जाता है, कभी-कभी अधिक ग़रीब, अधिक अम्लीय मिट्टी पर ओक के नीचे।",
+      "uses": "अखाद्य। इसे आम तौर पर अखाद्य या पाक मूल्यहीन माना जाता है, और अनुशंसित नहीं है। कुछ मार्गदर्शिकाएँ अभी भी इसे खाद्य बताती हैं, पर इसे नहीं खाना चाहिए।",
+      "confusion": "Otidea leporina आमतौर पर जंग-दालचीनी से भूरा होता है और शंकुधारियों के नीचे उगता है; इसमें भीतरी गुलाबी आभा नहीं होती। Otidea alutacea अधिक भूरा या गेरुआ है, अक्सर छोटा, अधिक कटा हुआ फटा प्याला, और उसमें भी गुलाबी रंग नहीं होते। Otidea cochleata पीला-भूरा से गहरा भूरा और अधिक प्यालाकार होता है। Aleuria aurantia चमकीला नारंगी, उथला प्याला है, जो लम्बे कान में नहीं फटा होता और आमतौर पर मिट्टी पर अधिक खुला बैठता है।",
+      "notes": "संग्रहीत चौड़ाई 1,5–4 सेमी विशिष्ट फलकायों से मेल खाती है; अपवादस्वरूप प्याले लगभग 6 सेमी चौड़े और 10 सेमी ऊँचे तक पहुँच सकते हैं। तना बहुत छोटा है, 1 सेमी तक, और पाठ में वर्णित है, पर संख्यात्मक तना माप के रूप में संग्रहीत नहीं है। भीतरी सतह की गुलाबी आभा सबसे उपयोगी क्षेत्र लक्षण है, पर यह हमेशा मौजूद नहीं होती, और अन्य कान जैसी प्रजातियाँ समान दिख सकती हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Saprofitna askomiceta koja stvara izdužene, uholike ili blago žličaste čašice, svaka rascijepana s jedne strane, često u malim skupinama na tlu. Tipična plodišta visoka su 3–9 cm i široka 1,5–4 cm, iznimno visoka do 10 cm i široka oko 6 cm. Rub je blago zavijen prema unutra. Unutarnja površina je glatka, svijetlo žuto-oker do žuto-narančasta, često s ružičastim nijansom, osobito kod mladih plodišta. Vanjska površina je bljeđa, žućkasta do oker, fino pahuljasta ili filcasta i prema dnu ponekad malo naborana. Vrlo kratak, bjelkast, fino filcast stručak, dug do 1 cm, često je prisutan i može gotovo izostajati.",
+      "cap": "Široko 1,5–4 cm, tipično visoko 3–9 cm, iznimno visoko do 10 cm i široko oko 6 cm. Plodište je izdužena čašica ili uho, s jedne strane rascijepano, s rubovima koji se preklapaju ili uvijaju prema unutra, umjesto da se samo dodiruju. Unutarnja površina je glatka, žućkasta do narančasto-oker, često s ružičastim nijansom. Vanjska površina je bljeđa, fino filcasta ili pahuljasta, i nema ružičastu nijansu.",
+      "hymenium": "Plodna površina je unutarnja, glatka obloga rascijepljene čašice. Svijetlo je žuto-oker do žuto-narančasta i često ima ružičastu nijansu, osobito kod mladih plodišta. Nije naborana, jamčasta ni nazubljena.",
+      "stipe": "Vrlo kratak, bjelkast, fino filcast stručak, dug do 1 cm, ponekad slabo rebrast. Može gotovo izostajati.",
+      "flesh": "Tanka, bjelkasta do blijedo žućkasta, krhka i u svježem stanju pomalo voštana. Miris i okus nisu karakteristični.",
+      "sporePrint": "Bijeli. Spore su glatke, elipsoidne, oko 11–14 × 5–8 µm (ponekad navedene kao 12–14 × 6–7 µm), obično s dvije uljne kapljice. Asci su osmerosporni, a parafize uske, često sa zakrivljenim ili kukičastim vrhom.",
+      "habitat": "Na tlu u listopadnim, mješovitim i crnogoričnim šumama, često u malim skupinama, od srpnja do studenoga u Srednjoj Europi i od lipnja u Britaniji. Šire plodonoši i ljeti i u jesen, a u toplijim predjelima zimi ili u proljeće. Saprofitna je na tlu, mahovini i biljnim ostacima i često raste na rubovima šuma ili uz staze, ponekad pod hrastovima na siromašnijim, kiselijim tlima.",
+      "uses": "Nejestiva. Općenito se smatra nejestivom ili bez kulinarske vrijednosti i ne preporučuje se. Neki vodiči je još uvijek navode kao jestivu, ali je ne treba jesti.",
+      "confusion": "Otidea leporina obično je rdjasto cimetasta do smeđa i raste pod četinjačama; nedostaje joj ružičasta nijansa unutarnje površine. Otidea alutacea je više smeđasta ili oker, često kraća, više odrezana rascijepana čašica, i također nema ružičaste tonove. Otidea cochleata je žutosmeđa do tamnosmeđa i više vrčastog oblika. Aleuria aurantia je jarko narančasta, plitka čašica koja nije rascijepana u izduženo uho i obično sjedi otvorenije na tlu.",
+      "notes": "Pohranjena širina 1,5–4 cm odgovara tipičnim plodištima; iznimne čašice mogu dosegnuti oko 6 cm širine i 10 cm visine. Stručak je vrlo kratak, do 1 cm, i opisan je u tekstu, ali nije pohranjen kao brojčana mjera. Ružičasta nijansa unutarnje površine najkorisnije je terensko obilježje, ali nije uvijek prisutna, a druge uholike vrste mogu izgledati slično.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Szaprotróf tömlősgomba, amely megnyúlt, fül alakú vagy kissé kanálszerű csészéket képez, mindegyik az egyik oldalon hasított, gyakran kis csoportokban a talajon. A tipikus termőtestek 3–9 cm magasak és 1,5–4 cm szélesek, kivételesen akár 10 cm magasak és körülbelül 6 cm szélesek. A szél kissé befelé hajlik. A belső felszín sima, világos sárgaokkeres vagy sárgásnarancs, gyakran rózsás vagy rózsaszínes árnyalattal, különösen a fiatal termőtesteken. A külső felszín sápadtabb, buffszínű vagy sárgás, finoman pikkelyes vagy nemezes, és a tő felé néha kissé ráncos. Nagyon rövid, fehéres, finoman nemezes tönk, legfeljebb 1 cm hosszú, gyakran jelen van, és csaknem hiányozhat.",
+      "cap": "1,5–4 cm széles, tipikusan 3–9 cm magas, kivételesen akár 10 cm magas és körülbelül 6 cm széles. A termőtest megnyúlt csésze vagy fül, az egyik oldalon hasított, szélekkel, amelyek átfedik egymást vagy befelé hajlanak, ahelyett hogy csupán találkoznának. A belső felszín sima, sárgás vagy narancsokkeres, gyakran rózsaszínes árnyalatú. A külső felszín sápadtabb, finoman nemezes vagy pikkelyes, és nincs rózsaszín árnyalata.",
+      "hymenium": "A termőréteg a hasított csésze belső, sima bélése. Világos sárgaokkeres vagy sárgásnarancs, és gyakran rózsás vagy rózsaszínes árnyalatú, különösen a fiatal termőtesteken. Nem redős, nem gödörkés és nem fogazott.",
+      "stipe": "Nagyon rövid, fehéres, finoman nemezes tönk, legfeljebb 1 cm hosszú, néha gyengén bordázott. Szinte hiányozhat.",
+      "flesh": "Vékony, fehéres vagy halványsárgás, törékeny és frissen kissé viaszos. Illata és íze nem jellegzetes.",
+      "sporePrint": "Fehér. A spórák simák, ellipszoidok, körülbelül 11–14 × 5–8 µm (néha 12–14 × 6–7 µm-ként adják meg), általában két olajcseppel. Az aszkuszok nyolcspórásak, a parafízisek keskenyek, gyakran hajlott vagy kampós csúccsal.",
+      "habitat": "Talajon lomblevelű, elegyes és tűlevelű erdőkben, gyakran kis csoportokban, júliustól novemberig Közép-Európában és júniustól Britanniában. Nyáron és ősszel szélesebb körben is terem, melegebb vidékeken télen vagy tavasszal. Szaprotróf a talajon, mohán és növényi maradványokon, és gyakran erdőszéleken vagy utak mentén található, néha tölgyek alatt szegényebb, savanyúbb talajokon.",
+      "uses": "Ehetetlen. Általában ehetetlennek vagy konyhai érték nélkülinek tartják, és nem ajánlott. Egyes útmutatók még mindig ehetőként említik, de nem szabad megenni.",
+      "confusion": "Az Otidea leporina általában rozsdás-fahéjbarna vagy barna, és tűlevelűek alatt nő; hiányzik belőle a belső felszín rózsás árnyalata. Az Otidea alutacea barnásabb vagy okkeres, gyakran rövidebb, jobban csonkított hasított csésze, és szintén nélkülözi a rózsaszín tónusokat. Az Otidea cochleata sárgásbarna vagy sötétbarna és inkább kehelyszerű. Az Aleuria aurantia élénknarancs, sekély csésze, amely nincs hasítva megnyúlt füllé, és általában nyitottabban ül a talajon.",
+      "notes": "A tárolt 1,5–4 cm-es szélesség a tipikus termőtesteknek felel meg; kivételes csészék körülbelül 6 cm szélességet és 10 cm magasságot érhetnek el. A tönk nagyon rövid, legfeljebb 1 cm, és a szövegben le van írva, de numerikus tönkméretként nincs tárolva. A belső felszín rózsás árnyalata a leghasznosabb terepi bélyeg, de nem mindig van jelen, és más fül alakú fajok hasonlíthatnak rá.",
+      "names": [
+        "nyeles fülesgomba"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Nyúlfülegomba"
+    },
+    "id": {
+      "description": "Ascomycete saprotrof yang membentuk mangkuk memanjang, berbentuk telinga atau sedikit seperti sendok, masing-masing terbelah di satu sisi, sering dalam kelompok kecil di tanah. Tubuh buah khas setinggi 3–9 cm dan lebar 1,5–4 cm, secara luar biasa hingga 10 cm tinggi dan sekitar 6 cm lebar. Tepi sedikit melengkung ke dalam. Permukaan dalam licin, oker-kuning pucat hingga kuning-oranye, sering dengan rona merah jambu, terutama pada tubuh buah muda. Permukaan luar lebih pucat, buff hingga kekuningan, bersisik halus atau berbulu felt, dan ke arah pangkal kadang sedikit keriput. Tangkai sangat pendek, keputihan, berbulu felt halus, hingga 1 cm, sering ada dan dapat hampir tidak ada.",
+      "cap": "Lebar 1,5–4 cm, biasanya tinggi 3–9 cm, secara luar biasa hingga 10 cm tinggi dan sekitar 6 cm lebar. Tubuh buah adalah mangkuk memanjang atau telinga, terbelah di satu sisi, dengan tepi yang saling tumpang-tindih atau melengkung ke dalam alih-alih hanya bertemu. Permukaan dalam licin, kekuningan hingga oranye-oker, sering tersapu merah jambu. Permukaan luar lebih pucat, berbulu felt halus atau bersisik, dan tidak memiliki rona merah jambu.",
+      "hymenium": "Permukaan fertil adalah lapisan dalam yang licin pada mangkuk terbelah. Warnanya oker-kuning pucat hingga kuning-oranye dan sering memiliki rona merah jambu, terutama pada tubuh buah muda. Permukaan ini tidak berlipat, berlekuk, atau bergerigi.",
+      "stipe": "Tangkai sangat pendek, keputihan, berbulu felt halus, hingga 1 cm, kadang sedikit berusuk. Dapat hampir tidak ada.",
+      "flesh": "Tipis, keputihan hingga kekuningan pucat, rapuh dan agak seperti lilin saat segar. Bau dan rasa tidak khas.",
+      "sporePrint": "Putih. Spora licin, elipsoid, sekitar 11–14 × 5–8 µm (kadang dinyatakan 12–14 × 6–7 µm), biasanya dengan dua tetes minyak. Askus berdelapan spora, dan parafisis sempit, sering dengan ujung melengkung atau berbentuk kait.",
+      "habitat": "Di tanah di hutan daun, campuran, dan konifer, sering dalam kelompok kecil, dari Juli hingga November di Eropa Tengah dan dari Juni di Britania. Juga berbuah lebih luas pada musim panas dan musim gugur, dan pada musim dingin atau musim semi di daerah yang lebih hangat. Saprotrof pada tanah, lumut, dan sisa tumbuhan, dan sering ditemukan di tepi hutan atau di sepanjang jalur, kadang di bawah ek pada tanah yang lebih miskin dan lebih asam.",
+      "uses": "Tidak dapat dimakan. Umumnya dianggap tidak dapat dimakan atau tidak bernilai kuliner, dan tidak dianjurkan. Beberapa panduan masih mencantumkannya sebagai dapat dimakan, tetapi tidak boleh dimakan.",
+      "confusion": "Otidea leporina biasanya berwarna kayu manis berkarat hingga cokelat dan tumbuh di bawah konifer; ia tidak memiliki rona merah jambu bagian dalam. Otidea alutacea lebih kecokelatan atau oker, sering berupa mangkuk terbelah yang lebih pendek dan lebih terpotong, dan juga tanpa nada merah jambu. Otidea cochleata kuning-cokelat hingga cokelat tua dan lebih berbentuk piala. Aleuria aurantia adalah mangkuk oranye cerah yang dangkal, tidak terbelah menjadi telinga memanjang, dan biasanya duduk lebih terbuka di tanah.",
+      "notes": "Lebar tersimpan 1,5–4 cm sesuai dengan tubuh buah khas; mangkuk luar biasa dapat mencapai sekitar 6 cm lebar dan 10 cm tinggi. Tangkainya sangat pendek, hingga 1 cm, dan dijelaskan dalam teks, tetapi tidak disimpan sebagai ukuran tangkai numerik. Rona merah jambu pada permukaan dalam adalah ciri lapangan paling berguna, tetapi tidak selalu ada, dan spesies berbentuk telinga lain dapat tampak serupa.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un ascomicete saprotrofo che forma coppe allungate, a forma di orecchio o leggermente a cucchiaio, ciascuna fessa su un lato, spesso in piccoli gruppi sul terreno. I corpi fruttiferi tipici sono alti 3–9 cm e larghi 1,5–4 cm, eccezionalmente alti fino a 10 cm e larghi circa 6 cm. Il margine è leggermente incurvato verso l’interno. La superficie interna è liscia, da giallo-ocra chiara a giallo-arancio, spesso con una sfumatura rosata, specialmente nei giovani. La superficie esterna è più pallida, camoscio o giallastra, finemente squamulosa o feltrata, e talvolta un po’ rugosa verso la base. Un gambo molto corto, biancastro, finemente feltrato, fino a 1 cm di lunghezza, è spesso presente e può quasi mancare.",
+      "cap": "Largo 1,5–4 cm, tipicamente alto 3–9 cm, eccezionalmente alto fino a 10 cm e largo circa 6 cm. Il corpo fruttifero è una coppa allungata o un orecchio, fesso su un lato, con bordi che si sovrappongono o si incurvano verso l’interno invece di incontrarsi soltanto. La superficie interna è liscia, giallastra fino a ocra aranciata, spesso lavata di rosa. La superficie esterna è più pallida, finemente feltrata o squamulosa, ed è priva della sfumatura rosa.",
+      "hymenium": "La superficie fertile è il rivestimento interno, liscio, della coppa fessa. È giallo-ocra chiara fino a giallo-arancio e ha spesso una sfumatura rosata, specialmente nei corpi fruttiferi giovani. Non è piegata, punteggiata né dentata.",
+      "stipe": "Un gambo molto corto, biancastro, finemente feltrato, fino a 1 cm di lunghezza, talvolta debolmente costolato. Può quasi mancare.",
+      "flesh": "Sottile, biancastra fino a giallastra pallida, fragile e un po’ cerosa da fresca. Odore e sapore non sono distintivi.",
+      "sporePrint": "Bianca. Le spore sono lisce, ellissoidi, di circa 11–14 × 5–8 µm (talvolta indicate come 12–14 × 6–7 µm), di solito con due goccioline d’olio. Gli aschi sono ottosporici e i parafisi sono stretti, spesso con apice curvato o uncinato.",
+      "habitat": "Sul terreno in boschi di latifoglie, misti e di conifere, spesso in piccoli gruppi, da luglio a novembre in Europa centrale e da giugno in Gran Bretagna. Fruttifica anche più ampiamente in estate e in autunno, e in inverno o in primavera nelle regioni più calde. È saprotrofo su suolo, muschio e resti vegetali, e si trova spesso ai margini dei boschi o lungo i sentieri, talvolta sotto querce su suoli più poveri e acidi.",
+      "uses": "Non commestibile. È generalmente considerato non commestibile o privo di valore culinario e non è raccomandato. Alcune guide lo indicano ancora come commestibile, ma non va mangiato.",
+      "confusion": "Otidea leporina è di solito color cannella rugginosa fino a bruna e cresce sotto le conifere; è priva della sfumatura rosata interna. Otidea alutacea è più brunastro-ocracea, spesso una coppa fessa più corta e tronco, ed è anch’essa priva di toni rosa. Otidea cochleata è giallo-bruna fino a bruno scuro e più a calice. Aleuria aurantia è una coppa arancio vivace, poco profonda, che non è fessa in un orecchio allungato e di solito siede più apertamente sul terreno.",
+      "notes": "La larghezza registrata di 1,5–4 cm corrisponde ai corpi fruttiferi tipici; coppe eccezionali possono raggiungere circa 6 cm di larghezza e 10 cm di altezza. Il gambo è molto corto, fino a 1 cm, ed è descritto nel testo, ma non è registrato come una misura numerica del gambo. La sfumatura rosata della superficie interna è il carattere di campo più utile, ma non è sempre presente, e altre specie a forma di orecchio possono assomigliarsi.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "土壌上に小さな群れで、片側が裂けた細長い耳形またはややスプーン形の杯を作る腐生性の子嚢菌。典型的な子実体は高さ3–9 cm、幅1,5–4 cmで、例外的には高さ10 cm、幅約6 cmに達する。縁はわずかに内側へ曲がる。内面は平滑で、淡黄黄土色から黄橙色、しばしば若いうちに特にばら色を帯びる。外面はより淡く、バフ色から黄みを帯び、微細な鱗片状またはフェルト状で、基部に向かってわずかにしわ寄ることがある。ごく短い、白みを帯びた細かなフェルト状の柄（長さ最大1 cm）がしばしばあり、ほとんど欠くこともある。",
+      "cap": "幅1,5–4 cm、典型的には高さ3–9 cm、例外的には高さ10 cm、幅約6 cm。子実体は片側が裂けた細長い杯または耳で、縁は単に接するのではなく重なり合うか内側へ曲がる。内面は平滑で、黄みを帯びた色から橙黄土色、しばしばばら色に洗われる。外面はより淡く、細かなフェルト状または鱗片状で、ばら色を欠く。",
+      "hymenium": "子実層は裂けた杯の内側の平滑な内張りである。淡黄黄土色から黄橙色で、しばしば、とくに若い子実体で、ばら色を帯びる。ひだ状、穴状、歯状ではない。",
+      "stipe": "ごく短い、白みを帯びた細かなフェルト状の柄、長さ最大1 cm、ときにわずかに肋がある。ほとんど欠くこともある。",
+      "flesh": "薄く、白みを帯びた色から淡い黄みを帯びた色、もろく、新鮮なときはややろう質。においと味は特徴的ではない。",
+      "sporePrint": "白色。胞子は平滑で楕円形、約11–14 × 5–8 µm（12–14 × 6–7 µmとされることもある）、通常油滴を2個もつ。子嚢は8胞子性で、側糸は細く、しばしば湾曲した、または鉤状の先端をもつ。",
+      "habitat": "落葉広葉樹、混交、針葉樹林の土壌上に、しばしば小さな群れで、中央ヨーロッパでは7月から11月、イギリスでは6月から発生。より広く夏と秋にも、温暖地では冬または春にも発生することがある。土壌、コケ、植物残渣上の腐生菌で、林縁や小道沿いでよく見られ、ときにやせた、より酸性の土壌のオークの下に出る。",
+      "uses": "食用不適。一般に食用不適、または料理的価値がないとされ、推奨されない。一部の図鑑では依然として食用とされるが、食べるべきではない。",
+      "confusion": "Otidea leporina は通常さび色がかったシナモン色から褐色で針葉樹の下に生じ、内側のばら色を欠く。Otidea alutacea はより褐色または黄土色で、しばしばより短く切り詰められた裂け杯であり、やはり桃色を欠く。Otidea cochleata は黄褐色から暗褐色で、より杯形。Aleuria aurantia は鮮やかな橙色の浅い杯で、細長い耳には裂けず、通常より開いて土壌上に座する。",
+      "notes": "記録された幅1,5–4 cmは典型的な子実体に対応する。例外的な杯は幅約6 cm、高さ10 cmに達しうる。柄はごく短く最大1 cmで、本文中に記述されるが、数値の柄の大きさとしては保存されない。内面のばら色は最も有用な野外形質だが、常にあるとは限らず、他の耳形の種が似て見えることがある。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "ウスベニミミタケ"
+    },
+    "ko": {
+      "description": "땅 위에 작은 무리로, 한쪽이 갈라진 길쭉한 귀 모양 또는 약간 숟가락 모양의 잔을 만드는 부생 자낭균이다. 전형적인 자실체는 높이 3–9 cm, 너비 1,5–4 cm이며, 예외적으로 높이 10 cm, 너비 약 6 cm에 이른다. 가장자리는 약간 안쪽으로 굽는다. 안쪽 표면은 매끈하며 연한 노란 황토색에서 노란주황색이고, 특히 어린 자실체에서 종종 장밋빛 기운이 있다. 바깥 표면은 더 옅고, 버프색에서 누런빛을 띠며, 잔비늘 또는 펠트질이고 밑동 쪽으로 가끔 약간 주름진다. 매우 짧고 흰빛을 띠며 잔펠트질의 자루(길이 최대 1 cm)가 흔히 있고, 거의 없을 수도 있다.",
+      "cap": "너비 1,5–4 cm, 전형적으로 높이 3–9 cm, 예외적으로 높이 10 cm, 너비 약 6 cm. 자실체는 한쪽이 갈라진 길쭉한 잔 또는 귀이며, 가장자리는 단지 맞닿기보다 겹치거나 안쪽으로 굽는다. 안쪽 표면은 매끈하고 누런빛에서 주황 황토색이며 종종 장밋빛으로 물든다. 바깥 표면은 더 옅고 잔펠트질 또는 비늘질이며 장밋빛 기운이 없다.",
+      "hymenium": "생식면은 갈라진 잔의 안쪽, 매끈한 내벽이다. 연한 노란 황토색에서 노란주황색이며, 특히 어린 자실체에서 종종 장밋빛 기운이 있다. 주름지거나 움푹하거나 톱니 모양이 아니다.",
+      "stipe": "매우 짧고 흰빛을 띠며 잔펠트질의 자루, 길이 최대 1 cm, 가끔 약간 능선이 있다. 거의 없을 수도 있다.",
+      "flesh": "얇고 흰빛에서 연한 누런빛이며, 부스러지기 쉽고 신선할 때는 다소 밀랍질이다. 냄새와 맛은 뚜렷하지 않다.",
+      "sporePrint": "흰색. 포자는 매끈하고 타원형이며 약 11–14 × 5–8 µm(때로는 12–14 × 6–7 µm로 제시됨), 보통 기름방울이 두 개 있다. 자낭은 8포자성이고, 측사는 가늘며 종종 굽거나 갈고리 모양의 끝을 가진다.",
+      "habitat": "활엽수, 혼효림, 침엽수림의 땅에, 종종 작은 무리로, 중부 유럽에서는 7월부터 11월까지, 영국에서는 6월부터 난다. 더 넓게는 여름과 가을에도, 따뜻한 지역에서는 겨울이나 봄에도 발생한다. 흙, 이끼, 식물 잔해 위의 부생균이며, 숲 가장자리나 길가를 따라 흔히 보이고, 때로는 더 척박하고 산성인 토양에서 참나무 아래에 난다.",
+      "uses": "식용 불가. 일반적으로 식용 불가이거나 요리 가치가 없다고 여겨지며 권장되지 않는다. 일부 도감은 여전히 식용으로 적지만, 먹어서는 안 된다.",
+      "confusion": "Otidea leporina는 보통 녹슨 계피색에서 갈색이며 침엽수 아래에 나고, 안쪽의 장밋빛 기운이 없다. Otidea alutacea는 더 갈색이거나 황토색이고, 종종 더 짧고 잘린 갈라진 잔이며, 역시 분홍 톤이 없다. Otidea cochleata는 황갈색에서 암갈색이며 더 잔 모양이다. Aleuria aurantia는 선명한 주황색의 얕은 잔으로, 길쭉한 귀로 갈라지지 않으며 보통 땅 위에 더 열려 앉는다.",
+      "notes": "저장된 너비 1,5–4 cm는 전형적인 자실체에 해당한다. 예외적인 잔은 너비 약 6 cm, 높이 10 cm에 이를 수 있다. 자루는 매우 짧아 최대 1 cm이며 본문에 기술되지만, 수치 자루 크기로는 저장되지 않는다. 안쪽 표면의 장밋빛 기운이 가장 유용한 야외 형질이지만 항상 있는 것은 아니며, 다른 귀 모양 종이 비슷하게 보일 수 있다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Saprotrofinis aukšliagrybis, sudarantis pailgus, ausies pavidalo arba kiek šaukštiškus taureles, kiekvieną perskeltą vienoje pusėje, dažnai mažomis grupelėmis ant žemės. Tipiški vaisiakūniai yra 3–9 cm aukščio ir 1,5–4 cm pločio, išimtinai iki 10 cm aukščio ir apie 6 cm pločio. Kraštas šiek tiek užriestas į vidų. Vidinis paviršius lygus, šviesiai geltonai ochrinis iki geltonai oranžinio, dažnai su rausvu atspalviu, ypač jaunuose vaisiakūniuose. Išorinis paviršius blankesnis, bufo iki gelsvo, smulkiai žvynuotas arba veltiniškas ir link pagrindo kartais šiek tiek raukšlėtas. Labai trumpas, balkšvas, smulkiai veltiniškas kotas, iki 1 cm ilgio, dažnai būna ir gali beveik nebūti.",
+      "cap": "1,5–4 cm pločio, paprastai 3–9 cm aukščio, išimtinai iki 10 cm aukščio ir apie 6 cm pločio. Vaisiakūnis yra pailga taurelė arba ausis, perskelta vienoje pusėje, kraštais, kurie persidengia arba riiasi į vidų, o ne tik susitinka. Vidinis paviršius lygus, gelsvas iki oranžiškai ochrino, dažnai nudažytas rožine. Išorinis paviršius blankesnis, smulkiai veltiniškas arba žvynuotas, ir be rožinio atspalvio.",
+      "hymenium": "Derlingasis sluoksnis yra vidinis, lygus perskeltos taurelės išklojimas. Jis šviesiai geltonai ochrinis iki geltonai oranžinio ir dažnai turi rausvą atspalvį, ypač jaunuose vaisiakūniuose. Jis nėra raukšlėtas, duobėtas ar dantytas.",
+      "stipe": "Labai trumpas, balkšvas, smulkiai veltiniškas kotas, iki 1 cm ilgio, kartais silpnai briaunotas. Jis gali beveik nebūti.",
+      "flesh": "Plona, balkšva iki blankiai gelsvos, trapi ir šviežia šiek tiek vaškinė. Kvapas ir skonis nėra būdingi.",
+      "sporePrint": "Balta. Sporos lygios, elipsoidinės, apie 11–14 × 5–8 µm (kartais nurodomos kaip 12–14 × 6–7 µm), paprastai su dviem aliejaus lašeliais. Askai aštuoniasporiai, o parafizės siauros, dažnai su riestu arba kablišku viršumi.",
+      "habitat": "Ant žemės lapuočių, mišriuose ir spygliuočių miškuose, dažnai mažomis grupelėmis, nuo liepos iki lapkričio Vidurio Europoje ir nuo birželio Britanijoje. Taip pat plačiau dera vasarą ir rudenį, o šiltesniuose kraštuose žiemą arba pavasarį. Jis saprotrofinis ant dirvos, samanų ir augalų liekanų ir dažnai aptinkamas miško pakraščiuose arba palei takus, kartais po ąžuolais skurdesnėse, rūgštesnėse dirvose.",
+      "uses": "Nevalgomas. Paprastai laikomas nevalgomu arba be kulinarijos vertės ir nerekomenduojamas. Kai kurie vadovai jį vis dar nurodo kaip valgomo, bet jo nereikia valgyti.",
+      "confusion": "Otidea leporina paprastai yra rūdžių-cinamono iki rudos ir auga po spygliuočiais; jai trūksta rausvo vidinio atspalvio. Otidea alutacea yra rudensnė arba ochrinė, dažnai trumpesnė, labiau nupjauta perskelta taurelė, ir taip pat be rožinių tonų. Otidea cochleata yra geltonai ruda iki tamsiai rudos ir labiau taurės pavidalo. Aleuria aurantia yra ryškiai oranžinė, seklus taurelė, kuri nėra perskelta į pailgą ausį ir paprastai sėdi atviriau ant žemės.",
+      "notes": "Išsaugotas plotis 1,5–4 cm atitinka tipiškus vaisiakūnius; išimtinės taurelės gali siekti apie 6 cm pločio ir 10 cm aukščio. Kotas labai trumpas, iki 1 cm, ir aprašytas tekste, bet nėra išsaugotas kaip skaitinis koto matmuo. Rausvas vidinio paviršiaus atspalvis yra naudingiausias lauko požymis, bet jis ne visada būna, ir kitos ausies pavidalo rūšys gali būti panašios.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://lt.wikipedia.org/wiki/Geltonasis_ki%C5%A1kiaausis",
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Geltonasis kiškiaausis"
+    },
+    "lv": {
+      "description": "Saprotrofa askusēne, kas veido iegarenas, ausveida vai nedaudz karotes veida kausiņus, katrs vienā pusē šķelts, bieži nelielās grupās uz zemes. Tipiski augļķermeņi ir 3–9 cm augsti un 1,5–4 cm plati, izņēmuma gadījumos līdz 10 cm augsti un ap 6 cm plati. Mala ir nedaudz ieliekta uz iekšu. Iekšējā virsma ir gluda, gaiši dzeltenohera līdz dzeltenoranža, bieži ar sārtu pieskaņu, īpaši jauniem augļķermeņiem. Ārējā virsma ir blāvāka, bēša līdz iedzeltena, sīki zvīņaina vai filcveida un pret pamatni dažkārt nedaudz krunkaina. Ļoti īss, bālgans, sīki filcveida kātiņš, līdz 1 cm garš, bieži ir un var gandrīz trūkt.",
+      "cap": "1,5–4 cm plats, tipiski 3–9 cm augsts, izņēmuma gadījumos līdz 10 cm augsts un ap 6 cm plats. Augļķermenis ir iegarens kausiņš vai auss, vienā pusē šķelts, ar malām, kas pārklājas vai liecas uz iekšu, nevis tikai sastopas. Iekšējā virsma ir gluda, iedzeltena līdz oranžohera, bieži ar sārtu pieskaņu. Ārējā virsma ir blāvāka, sīki filcveida vai zvīņaina, un tai nav sārtās pieskaņas.",
+      "hymenium": "Auglīgā kārta ir iekšējais, gludais šķeltā kausiņa izklājums. Tā ir gaiši dzeltenohera līdz dzeltenoranža un bieži ar sārtu pieskaņu, īpaši jauniem augļķermeņiem. Tā nav krokota, bedraina vai zobaina.",
+      "stipe": "Ļoti īss, bālgans, sīki filcveida kātiņš, līdz 1 cm garš, dažkārt vāji rievots. Tas var gandrīz trūkt.",
+      "flesh": "Plāna, bālgans līdz gaiši iedzeltena, trausla un svaigā veidā nedaudz vaskaina. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Balta. Spores ir gludas, elipsoidiskas, ap 11–14 × 5–8 µm (dažkārt norādītas kā 12–14 × 6–7 µm), parasti ar diviem eļļas pilieniem. Askusi ir astoņsporu, un parafīzes ir šauras, bieži ar izliektu vai āķveida galu.",
+      "habitat": "Uz zemes lapkoku, jauktos un skujkoku mežos, bieži nelielās grupās, no jūlija līdz novembrim Centrāleiropā un no jūnija Britānijā. Tā augļo arī plašāk vasarā un rudenī, un siltākos apvidos ziemā vai pavasarī. Tā ir saprotrofa uz augsnes, sūnām un augu atliekām un bieži sastopama mežmalās vai gar takām, dažkārt zem ozoliem nabadzīgākās, skābākās augsnēs.",
+      "uses": "Neēdama. To parasti uzskata par neēdamu vai bez kulināras vērtības, un to neiesaka. Dažas rokasgrāmatas to joprojām norāda kā ēdamu, bet to nevajadzētu ēst.",
+      "confusion": "Otidea leporina parasti ir rūsas-kanēļa līdz brūnai un aug zem skujkokiem; tai trūkst iekšējās sārtās pieskaņas. Otidea alutacea ir brūnāka vai ohera, bieži īsāks, vairāk nogriezts šķelts kausiņš, un arī bez rozā toņiem. Otidea cochleata ir dzeltenbrūna līdz tumši brūnai un vairāk kausveida. Aleuria aurantia ir koši oranžs, sekls kausiņš, kas nav šķelts iegarenā ausī un parasti sēž atvērtāk uz zemes.",
+      "notes": "Saglabātais platums 1,5–4 cm atbilst tipiskiem augļķermeņiem; izņēmuma kausiņi var sasniegt ap 6 cm platumu un 10 cm augstumu. Kātiņš ir ļoti īss, līdz 1 cm, un ir aprakstīts tekstā, bet nav saglabāts kā skaitlisks kātiņa izmērs. Iekšējās virsmas sārtā pieskaņa ir visnoderīgākā lauka pazīme, bet tā ne vienmēr ir, un citas ausveida sugas var būt līdzīgas.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Ēzeļu ausene"
+    },
+    "nl": {
+      "description": "Een saprotrofe ascomyceet die langwerpige, oorschelpvormige of enigszins lepelvormige bekers vormt, elk aan één zijde gespleten, vaak in kleine groepjes op de grond. Typische vruchtlichamen zijn 3–9 cm hoog en 1,5–4 cm breed, uitzonderlijk tot 10 cm hoog en ongeveer 6 cm breed. De rand is licht naar binnen gebogen. Het binnenoppervlak is glad, licht geeloker tot geeloranje, vaak met een roze of rose tint, vooral bij jonge vruchtlichamen. Het buitenoppervlak is bleker, buffkleurig tot geelachtig, fijn schurftig of viltig, en naar de basis toe soms wat gerimpeld. Een zeer korte, witachtige, fijn viltige steel, tot 1 cm lang, is vaak aanwezig en kan bijna ontbreken.",
+      "cap": "1,5–4 cm breed, typisch 3–9 cm hoog, uitzonderlijk tot 10 cm hoog en ongeveer 6 cm breed. Het vruchtlichaam is een langwerpige beker of oor, aan één zijde gespleten, met randen die overlapping of naar binnen buigen in plaats van slechts tegen elkaar te komen. Het binnenoppervlak is glad, geelachtig tot oranjeoker, vaak rose aangelopen. Het buitenoppervlak is bleker, fijn viltig of schurftig, en mist de roze tint.",
+      "hymenium": "De fertiele laag is de binnenste, gladde bekleding van de gespleten beker. Ze is licht geeloker tot geeloranje en heeft vaak een roze of rose tint, vooral bij jonge vruchtlichamen. Ze is niet gevouwen, van putjes voorzien of getand.",
+      "stipe": "Een zeer korte, witachtige, fijn viltige steel, tot 1 cm lang, soms zwak geribd. Hij kan bijna ontbreken.",
+      "flesh": "Dun, witachtig tot vaalgeel, bros en in verse toestand wat wasachtig. Geur en smaak zijn niet kenmerkend.",
+      "sporePrint": "Wit. De sporen zijn glad, ellipsoïd, ongeveer 11–14 × 5–8 µm (soms opgegeven als 12–14 × 6–7 µm), gewoonlijk met twee oliedruppeltjes. De asci zijn achtsporig, en de parafysen zijn smal, vaak met een gekromde of gehaakte top.",
+      "habitat": "Op de grond in loof-, gemengde en naaldbossen, vaak in kleine groepjes, van juli tot november in Midden-Europa en vanaf juni in Groot-Brittannië. Hij vrucht ook ruimer in zomer en herfst, en in warmere streken in de winter of het voorjaar. Hij is saprotroof op bodem, mos en plantenresten, en wordt vaak gevonden aan bosranden of langs paden, soms onder eik op armere, zuurdere bodems.",
+      "uses": "Oneetbaar. Hij wordt algemeen als oneetbaar of zonder culinaire waarde beschouwd en wordt niet aanbevolen. Sommige gidsen vermelden hem nog als eetbaar, maar hij moet niet worden gegeten.",
+      "confusion": "Otidea leporina is gewoonlijk roestkaneelkleurig tot bruin en groeit onder naaldbomen; de roze binnentint ontbreekt. Otidea alutacea is meer bruinachtig of oker, vaak een kortere, sterker afgeknotte gespleten beker, en mist eveneens roze tonen. Otidea cochleata is geelbruin tot donkerbruin en meer kelkvormig. Aleuria aurantia is een helderoranje, ondiepe beker die niet tot een langwerpig oor is gespleten en gewoonlijk opener op de grond zit.",
+      "notes": "De opgeslagen breedte van 1,5–4 cm volgt typische vruchtlichamen; uitzonderlijke bekers kunnen ongeveer 6 cm breed en 10 cm hoog worden. De steel is zeer kort, tot 1 cm, en wordt in de tekst beschreven, maar niet als numerieke steelmaat opgeslagen. De roze waas op het binnenoppervlak is het nuttigste veldkenmerk, maar is niet altijd aanwezig, en andere oorschelpvormige soorten kunnen erop lijken.",
+      "names": [
+        "Varkensoor",
+        "Varkensoortje"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Gewoon varkensoor"
+    },
+    "no": {
+      "description": "En saprotrof sekksporesopp som danner avlange, øreformede eller noe skjeformede beger, hvert spaltet nedover den ene siden, ofte i små klynger på bakken. Typiske fruktlegemer er 3–9 cm høye og 1,5–4 cm brede, unntaksvis opptil 10 cm høye og omkring 6 cm brede. Randen er lett innbøyd. Innsiden er glatt, lyst guloker til guloransje, ofte med et rosenrødt eller rosa skjær, særlig hos unge fruktlegemer. Utsiden er blekere, buff- til gulaktig, fint skjellkledd eller filtet og mot basis av og til litt rynket. En svært kort, hvitaktig, fint filtet stipe, opptil 1 cm lang, er ofte til stede og kan nesten mangle.",
+      "cap": "1,5–4 cm bred, typisk 3–9 cm høy, unntaksvis opptil 10 cm høy og omkring 6 cm bred. Fruktlegemet er et avlangt beger eller øre, spaltet nedover den ene siden, med rander som overlapper eller bøyer innover i stedet for bare å møtes. Innsiden er glatt, gulaktig til oransjeoker, ofte med rosa skjær. Utsiden er blekere, fint filtet eller skjellkledd, og mangler det rosa skjæret.",
+      "hymenium": "Det fertile laget er den indre, glatte kledningen av det spaltede begeret. Det er lyst guloker til guloransje og har ofte et rosenrødt eller rosa skjær, særlig hos unge fruktlegemer. Det er ikke foldet, gropet eller tannet.",
+      "stipe": "En svært kort, hvitaktig, fint filtet stipe, opptil 1 cm lang, av og til svakt ribbet. Den kan nesten mangle.",
+      "flesh": "Tynt, hvitaktig til svakt gulaktig, sprøtt og i fersk tilstand litt voksaktig. Lukt og smak er ikke karakteristiske.",
+      "sporePrint": "Hvitt. Sporene er glatte, ellipsoide, omkring 11–14 × 5–8 µm (av og til angitt som 12–14 × 6–7 µm), vanligvis med to oljedråper. Asci er åttesporige, og parafysene er smale, ofte med krum eller kroket spiss.",
+      "habitat": "På bakken i løv-, blanding- og barskog, ofte i små klynger, fra juli til november i Sentral-Europa og fra juni i Storbritannia. Den fruktifiserer også mer allment om sommeren og høsten, og i varmere strøk om vinteren eller våren. Den er saprotrof på jord, mose og planterester og finnes ofte i skogkanter eller langs stier, av og til under eik på fattigere, surere jordsmonn.",
+      "uses": "Uspiselig. Den regnes allment som uspiselig eller uten kulinarisk verdi og anbefales ikke. Noen førere fører den fortsatt som spiselig, men den bør ikke spises.",
+      "confusion": "Otidea leporina er vanligvis rustkanel til brun og vokser under bartre; den mangler det rosenrøde indre skjæret. Otidea alutacea er mer brunlig eller oker, ofte et kortere, mer avskåret spaltet beger, og mangler også rosa toner. Otidea cochleata er gulbrun til mørkebrun og mer begerformet. Aleuria aurantia er et klart oransje, grunt beger som ikke er spaltet til et avlangt øre og vanligvis sitter mer åpent på bakken.",
+      "notes": "Den lagrede bredden 1,5–4 cm tilsvarer typiske fruktlegemer; usedvanlige beger kan nå omkring 6 cm i bredde og 10 cm i høyde. Stipen er svært kort, opptil 1 cm, og er beskrevet i teksten, men ikke lagret som et numerisk stipemål. Det rosenrøde skjæret på innsiden er det mest nyttige feltkjennetegnet, men det er ikke alltid til stede, og andre øreformede arter kan ligne.",
+      "names": [
+        "eseløyre"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "eseløre"
+    },
+    "pl": {
+      "description": "Saprotroficzny woreczniak, który tworzy wydłużone, uszkowate lub lekko łyżeczkowate pucharki, każdy rozcięty z jednej strony, często w małych grupach na ziemi. Typowe owocniki mają 3–9 cm wysokości i 1,5–4 cm szerokości, wyjątkowo do 10 cm wysokości i około 6 cm szerokości. Brzeg jest lekko zawinięty do wewnątrz. Wewnętrzna powierzchnia jest gładka, jasnożółtoochrowa do żółtopomarańczowej, często z różowawym nalotem, zwłaszcza u młodych owocników. Zewnętrzna powierzchnia jest jaśniejsza, żółtawa do ochrowej, delikatnie oprószona lub filcowata, a ku nasadzie niekiedy trochę pomarszczona. Bardzo krótki, białawy, delikatnie filcowaty trzon, do 1 cm długości, jest często obecny i może niemal zanikać.",
+      "cap": "1,5–4 cm szerokości, typowo 3–9 cm wysokości, wyjątkowo do 10 cm wysokości i około 6 cm szerokości. Owocnik jest wydłużonym pucharkiem lub uszkiem, rozciętym z jednej strony, o brzegach zachodzących na siebie lub zawiniętych do wewnątrz, a nie tylko stykających się. Wewnętrzna powierzchnia jest gładka, żółtawa do pomarańczowoochrowej, często z różowym odcieniem. Zewnętrzna powierzchnia jest jaśniejsza, delikatnie filcowata lub oprószona, i nie ma różowego odcienia.",
+      "hymenium": "Warstwa rodzajna to wewnętrzna, gładka wyściółka rozciętego pucharka. Jest jasnożółtoochrowa do żółtopomarańczowej i często ma różowy lub różowawy odcień, zwłaszcza u młodych owocników. Nie jest pofałdowana, dołkowana ani ząbkowana.",
+      "stipe": "Bardzo krótki, białawy, delikatnie filcowaty trzon, do 1 cm długości, czasem słabo żeberkowany. Może niemal zanikać.",
+      "flesh": "Cienki, białawy do bladożółtawego, kruchy i w stanie świeżym nieco woskowaty. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Biały. Zarodniki są gładkie, elipsoidalne, około 11–14 × 5–8 µm (czasem podawane jako 12–14 × 6–7 µm), zwykle z dwiema kroplami oleju. Worki są ośmiozarodnikowe, a parafizy wąskie, często z zagiętym lub haczykowatym wierzchołkiem.",
+      "habitat": "Na ziemi w lasach liściastych, mieszanych i iglastych, często w małych grupach, od lipca do listopada w Europie Środkowej i od czerwca w Wielkiej Brytanii. Szerzej owocnikuje także latem i jesienią, a w cieplejszych regionach zimą lub wiosną. Jest saprotrofem na glebie, mchu i szczątkach roślin, i często występuje na skrajach lasów lub wzdłuż ścieżek, czasem pod dębami na uboższych, bardziej kwaśnych glebach.",
+      "uses": "Niejadalny. Jest ogólnie uważany za niejadalny lub bez wartości kulinarnej i nie jest zalecany. Niektóre przewodniki nadal podają go jako jadalny, ale nie należy go spożywać.",
+      "confusion": "Otidea leporina jest zwykle rdzawocynamonowa do brązowej i rośnie pod drzewami iglastymi; brakuje jej różowego odcienia wewnętrznej powierzchni. Otidea alutacea jest bardziej brązowawa lub ochrowa, często krótszym, bardziej ściętym rozciętym pucharkiem, i również nie ma różowych tonów. Otidea cochleata jest żółtobrązowa do ciemnobrązowej i bardziej kielichowata. Aleuria aurantia to jaskrawopomarańczowy, płytki pucharek, który nie jest rozcięty w wydłużone uszko i zwykle siedzi bardziej otwarcie na ziemi.",
+      "notes": "Zapisana szerokość 1,5–4 cm odpowiada typowym owocnikom; wyjątkowe pucharki mogą osiągać około 6 cm szerokości i 10 cm wysokości. Trzon jest bardzo krótki, do 1 cm, i jest opisany w tekście, ale nie jest zapisany jako wymiar liczbowy. Różowy odcień wewnętrznej powierzchni jest najużyteczniejszą cechą terenową, ale nie zawsze występuje, a inne uszkowate gatunki mogą wyglądać podobnie.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Uchówka ośla"
+    },
+    "pt": {
+      "description": "Um ascomicete saprótrofo que forma taças alongadas, em forma de orelha ou ligeiramente de colher, cada uma fendida de um lado, muitas vezes em pequenos grupos no solo. Os corpos frutíferos típicos têm 3–9 cm de altura e 1,5–4 cm de largura, excepcionalmente até 10 cm de altura e cerca de 6 cm de largura. A margem está ligeiramente incurvada para dentro. A superfície interna é lisa, amarelo-ocre clara a amarelo-alaranjada, muitas vezes com um tom rosado, sobretudo nos jovens. A superfície externa é mais pálida, cor de camurça a amarelada, finamente escamosa ou feltrada, e por vezes um pouco enrugada para a base. Um pé muito curto, esbranquiçado, finamente feltrado, até 1 cm de comprimento, está muitas vezes presente e pode quase faltar.",
+      "cap": "1,5–4 cm de largura, tipicamente 3–9 cm de altura, excepcionalmente até 10 cm de altura e cerca de 6 cm de largura. O corpo frutífero é uma taça alongada ou uma orelha, fendida de um lado, com bordos que se sobrepõem ou se curvam para dentro em vez de apenas se juntarem. A superfície interna é lisa, amarelada a ocre-alaranjada, muitas vezes lavada de rosa. A superfície externa é mais pálida, finamente feltrada ou escamosa, e não tem o tom rosa.",
+      "hymenium": "A superfície fértil é o revestimento interno, liso, da taça fendida. É amarelo-ocre clara a amarelo-alaranjada e tem muitas vezes um tom rosado, sobretudo nos corpos frutíferos jovens. Não é pregueada, pontuada nem dentada.",
+      "stipe": "Um pé muito curto, esbranquiçado, finamente feltrado, até 1 cm de comprimento, por vezes ligeiramente nervurado. Pode quase faltar.",
+      "flesh": "Fina, esbranquiçada a amarelada pálida, quebradiça e um pouco cerosa quando fresca. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "Branca. Os esporos são lisos, elipsoides, com cerca de 11–14 × 5–8 µm (por vezes indicados como 12–14 × 6–7 µm), geralmente com duas gotículas de óleo. Os ascos são octosporados, e as paráfises são estreitas, muitas vezes com o ápice curvado ou em gancho.",
+      "habitat": "No solo de bosques de folhosas, mistos e de coníferas, muitas vezes em pequenos grupos, de julho a novembro na Europa Central e a partir de junho na Grã-Bretanha. Também frutifica mais amplamente no verão e no outono, e no inverno ou na primavera em regiões mais quentes. É saprótrofo sobre solo, musgo e restos vegetais, e encontra-se muitas vezes nas orlas dos bosques ou ao longo de caminhos, por vezes sob carvalhos em solos mais pobres e ácidos.",
+      "uses": "Não comestível. É geralmente considerado não comestível ou sem valor culinário, e não é recomendado. Alguns guias ainda o indicam como comestível, mas não deve ser comido.",
+      "confusion": "Otidea leporina é geralmente de cor canela-ferrugínea a parda e cresce sob coníferas; falta-lhe o tom rosado interno. Otidea alutacea é mais acastanhada ou ocre, muitas vezes uma taça fendida mais curta e truncada, e também não tem tons rosa. Otidea cochleata é amarelo-parda a parda-escura e mais em forma de cálice. Aleuria aurantia é uma taça de laranja vivo, pouco profunda, que não está fendida numa orelha alongada e costuma assentar mais abertamente no solo.",
+      "notes": "A largura armazenada de 1,5–4 cm corresponde aos corpos frutíferos típicos; taças excecionais podem atingir cerca de 6 cm de largura e 10 cm de altura. O pé é muito curto, até 1 cm, e é descrito no texto, mas não é armazenado como uma medida numérica de pé. O tom rosado da superfície interna é o caráter de campo mais útil, mas nem sempre está presente, e outras espécies em forma de orelha podem parecer-se.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Un ascomicet saprotrof care formează cupe alungite, în formă de ureche sau ușor de lingură, fiecare despicate pe o parte, adesea în grupuri mici pe sol. Corpurile de fructificație tipice au 3–9 cm înălțime și 1,5–4 cm lățime, excepțional până la 10 cm înălțime și circa 6 cm lățime. Marginea este ușor incurvată spre interior. Suprafața internă este netedă, galben-ocru deschis până la galben-portocaliu, adesea cu o nuanță trandafirie, mai ales la cele tinere. Suprafața externă este mai palidă, bălaie până la gălbuie, fin solzoasă sau pâsloasă, și uneori puțin zbârcită spre bază. Un picior foarte scurt, albicios, fin pâslos, de până la 1 cm lungime, este adesea prezent și poate aproape lipsi.",
+      "cap": "Lat de 1,5–4 cm, de obicei înalt de 3–9 cm, excepțional până la 10 cm înălțime și circa 6 cm lățime. Corpul de fructificație este o cupă alungită sau o ureche, despicată pe o parte, cu margini care se suprapun sau se curbează spre interior, nu doar se întâlnesc. Suprafața internă este netedă, gălbuie până la ocru-portocaliu, adesea scăldată în roz. Suprafața externă este mai palidă, fin pâsloasă sau solzoasă, și este lipsită de nuanța roz.",
+      "hymenium": "Suprafața fertilă este căptușeala internă, netedă, a cupei despicate. Este galben-ocru deschis până la galben-portocaliu și are adesea o nuanță trandafirie, mai ales la corpurile tinere. Nu este plisată, punctată sau dințată.",
+      "stipe": "Un picior foarte scurt, albicios, fin pâslos, de până la 1 cm lungime, uneori ușor costat. Poate aproape lipsi.",
+      "flesh": "Subțire, albicioasă până la gălbuie palidă, casantă și oarecum ceroasă în stare proaspătă. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Albă. Sporii sunt netezi, elipsoidali, de circa 11–14 × 5–8 µm (uneori indicați ca 12–14 × 6–7 µm), de obicei cu două picături de ulei. Ascele sunt octospore, iar parafizele sunt înguste, adesea cu vârful curbat sau în cârlig.",
+      "habitat": "Pe sol în păduri de foioase, mixte și de conifere, adesea în grupuri mici, din iulie până în noiembrie în Europa Centrală și din iunie în Marea Britanie. Fructifică de asemenea mai larg vara și toamna, și iarna sau primăvara în regiuni mai calde. Este saprotrof pe sol, mușchi și resturi vegetale, și se găsește adesea la liziere sau de-a lungul potecilor, uneori sub stejari pe soluri mai sărace și mai acide.",
+      "uses": "Necomestibil. Este considerat în general necomestibil sau fără valoare culinară și nu este recomandat. Unele ghiduri îl indică încă drept comestibil, dar nu trebuie mâncat.",
+      "confusion": "Otidea leporina este de obicei ruginie-scorțișorie până la brună și crește sub conifere; îi lipsește nuanța trandafirie internă. Otidea alutacea este mai brunie sau ocru, adesea o cupă despicată mai scurtă și mai trunchiată, și de asemenea fără tonuri roz. Otidea cochleata este galben-brună până la brun-închisă și mai în formă de caliciu. Aleuria aurantia este o cupă portocalie vie, puțin adâncă, care nu este despicată într-o ureche alungită și stă de obicei mai deschis pe sol.",
+      "notes": "Lățimea stocată de 1,5–4 cm corespunde corpurilor de fructificație tipice; cupele excepționale pot atinge circa 6 cm lățime și 10 cm înălțime. Piciorul este foarte scurt, până la 1 cm, și este descris în text, dar nu este stocat ca o măsură numerică a piciorului. Nuanța trandafirie a suprafeței interne este caracterul de teren cel mai util, dar nu este întotdeauna prezentă, iar alte specii în formă de ureche pot semăna.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1367539"
+      ],
+      "label": "Urechea măgarului"
+    },
+    "ru": {
+      "description": "Сапротрофный сумчатый гриб, образующий удлинённые, уховидные или слегка ложковидные чашечки, каждая рассечённая с одной стороны, часто небольшими группами на почве. Типичные плодовые тела 3–9 см высотой и 1,5–4 см шириной, изредка до 10 см высотой и около 6 см шириной. Край слегка загнут внутрь. Внутренняя поверхность гладкая, светло-жёлто-охристая до жёлто-оранжевой, часто с розоватым оттенком, особенно у молодых плодовых тел. Наружная поверхность бледнее, палевая до желтоватой, мелкошелушащаяся или войлочная и к основанию иногда слегка морщинистая. Очень короткая, беловатая, мелковойлочная ножка длиной до 1 см часто присутствует и может почти отсутствовать.",
+      "cap": "1,5–4 см шириной, обычно 3–9 см высотой, изредка до 10 см высотой и около 6 см шириной. Плодовое тело — удлинённая чашечка или ушко, рассечённое с одной стороны, с краями, которые перекрываются или загибаются внутрь, а не просто встречаются. Внутренняя поверхность гладкая, желтоватая до оранжево-охристой, часто с розовым оттенком. Наружная поверхность бледнее, мелковойлочная или шелушащаяся, и без розового оттенка.",
+      "hymenium": "Спороносный слой — внутренняя гладкая выстилка рассечённой чашечки. Он светло-жёлто-охристый до жёлто-оранжевого и часто имеет розоватый оттенок, особенно у молодых плодовых тел. Он не складчатый, не ямчатый и не зубчатый.",
+      "stipe": "Очень короткая, беловатая, мелковойлочная ножка длиной до 1 см, иногда слабо ребристая. Она может почти отсутствовать.",
+      "flesh": "Тонкая, беловатая до бледно-желтоватой, хрупкая и в свежем состоянии слегка восковидная. Запах и вкус нехарактерны.",
+      "sporePrint": "Белый. Споры гладкие, эллипсоидные, около 11–14 × 5–8 µm (иногда указываются как 12–14 × 6–7 µm), обычно с двумя каплями масла. Сумки восьмиспоровые, а парафизы узкие, часто с изогнутой или крючковидной вершиной.",
+      "habitat": "На почве в лиственных, смешанных и хвойных лесах, часто небольшими группами, с июля по ноябрь в Центральной Европе и с июня в Британии. Плодоносит также шире летом и осенью, а в более тёплых областях зимой или весной. Сапротроф на почве, мхе и растительных остатках, часто встречается по опушкам или вдоль троп, иногда под дубами на более бедных, более кислых почвах.",
+      "uses": "Несъедобный. Обычно считается несъедобным или не имеющим кулинарной ценности и не рекомендуется. Некоторые справочники всё ещё указывают его как съедобный, но его не следует есть.",
+      "confusion": "Otidea leporina обычно ржаво-коричная до коричневой и растёт под хвойными; у неё нет розоватого внутреннего оттенка. Otidea alutacea более коричневатая или охристая, часто более короткая, сильнее срезанная рассечённая чашечка, и также без розовых тонов. Otidea cochleata жёлто-коричневая до тёмно-коричневой и более кубковидная. Aleuria aurantia — ярко-оранжевая, мелкая чашечка, не рассечённая в удлинённое ушко и обычно сидящая более открыто на почве.",
+      "notes": "Сохранённая ширина 1,5–4 см соответствует типичным плодовым телам; исключительные чашечки могут достигать около 6 см в ширину и 10 см в высоту. Ножка очень короткая, до 1 см, и описана в тексте, но не сохранена как числовой размер ножки. Розоватый оттенок внутренней поверхности — самый полезный полевой признак, но он присутствует не всегда, и другие уховидные виды могут быть похожи.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Отидея ослиная"
+    },
+    "sk": {
+      "description": "Saprofytická vreckatá huba, ktorá tvorí predĺžené, uškovité alebo mierne lyžicovité čiašky, každá rozštrhnutá na jednej strane, často v malých skupinách na zemi. Typické plodnice sú 3–9 cm vysoké a 1,5–4 cm široké, výnimočne až 10 cm vysoké a okolo 6 cm široké. Okraj je mierne dovnútra zahnutý. Vnútorná strana je hladká, svetlo žltookrová až žltooranžová, často s ružovým alebo ružovkastým nádychom, najmä za mladi. Vonkajšia strana je bledšia, belavožltá až žltkastá, jemne otrubičnatá alebo plstnatá a smerom k báze niekedy trochu svraskalá. Veľmi krátky, belavý, jemne plstnatý hlúbik, dlhý až 1 cm, je často prítomný a môže takmer chýbať.",
+      "cap": "1,5–4 cm široká, typicky 3–9 cm vysoká, výnimočne až 10 cm vysoká a okolo 6 cm široká. Plodnica je predĺžená čiaška alebo uško, na jednej strane rozštrhnuté, s okrajmi, ktoré sa prekrývajú alebo zahnujú dovnútra, namiesto toho, aby sa len stretávali. Vnútorná strana je hladká, žltkastá až oranžovookrová, často s ružovým nádychom. Vonkajšia strana je bledšia, jemne plstnatá alebo otrubičnatá, a ružový nádych jej chýba.",
+      "hymenium": "Plodná vrstva je vnútorná, hladká výstelka rozštrhnutej čiašky. Je svetlo žltookrová až žltooranžová a často má ružový alebo ružovkastý nádych, najmä u mladých plodníc. Nie je skladaná, jamkovaná ani zubatá.",
+      "stipe": "Veľmi krátky, belavý, jemne plstnatý hlúbik, dlhý až 1 cm, niekedy slabo rebrovaný. Môže takmer chýbať.",
+      "flesh": "Tenká, belavá až slabo žltkastá, krehká a v čerstvom stave trochu voskovitá. Vôňa ani chuť nie sú výrazné.",
+      "sporePrint": "Biely. Výtrusy sú hladké, elipsoidné, okolo 11–14 × 5–8 µm (niekedy uvádzané ako 12–14 × 6–7 µm), zvyčajne s dvoma olejovými kvapkami. Vrecká sú osemvýtrusné a parafýzy sú úzke, často so zahnutým alebo háčikovitým vrcholom.",
+      "habitat": "Na zemi v listnatých, zmiešaných aj ihličnatých lesoch, často v malých skupinách, od júla do novembra v strednej Európe a od júna v Británii. Širšie plodí aj v lete a na jeseň a v teplejších oblastiach v zime alebo na jar. Je saprofytická na pôde, machu a zvyškoch rastlín a často rastie na okrajoch lesov alebo pozdĺž chodníkov, niekedy pod dubmi na chudobnejších, kyslejších pôdach.",
+      "uses": "Nejedlá. Vo všeobecnosti sa považuje za nejedlú alebo bez kuchynskej hodnoty a neodporúča sa. Niektoré príručky ju stále uvádzajú ako jedlú, ale nemala by sa jesť.",
+      "confusion": "Otidea leporina je zvyčajne hrdzavo škoricová až hnedá a rastie pod ihličnanmi; chýba jej ružový nádych vnútornej strany. Otidea alutacea je skôr hnedastá alebo okrová, často kratšia, viac zrezaná rozštrhnutá čiaška, a tiež jej chýbajú ružové tóny. Otidea cochleata je žltohnedá až tmavohnedá a skôr kalichovitá. Aleuria aurantia je jasne oranžová, plytká čiaška, ktorá nie je rozštrhnutá do predĺženého uška a zvyčajne sedí otvorenejšie na zemi.",
+      "notes": "Uložená šírka 1,5–4 cm zodpovedá typickým plodniciam; výnimočné čiašky môžu dosiahnuť okolo 6 cm šírky a 10 cm výšky. Hlúbik je veľmi krátky, až 1 cm, a je opísaný v texte, ale nie je uložený ako číselný rozmer. Ružový nádych vnútornej strany je najužitočnejším terénnym znakom, ale nie je vždy prítomný a iné uškovité druhy môžu vyzerať podobne.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://botany.cz/cs/otidea-onotica/",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "uško oslie"
+    },
+    "sl": {
+      "description": "Saprofitna zaprtotrosnica, ki tvori podolgovate, ušesaste ali rahlo žličaste čaše, vsaka razcepljena na eni strani, pogosto v majhnih skupinah na tleh. Tipična trosišča so visoka 3–9 cm in široka 1,5–4 cm, izjemoma visoka do 10 cm in široka okoli 6 cm. Rob je rahlo zavihan navznoter. Notranja površina je gladka, svetlo rumeno-okrasto do rumeno-oranžna, pogosto z rožnatim pridihom, zlasti pri mladih trosiščih. Zunanja površina je bledša, rumenkasta do okrasta, fino mozoljasta ali plstenasta in proti dnišču včasih malo nagubana. Zelo kratek, belkast, fino plstenast bet, dolg do 1 cm, je pogosto prisoten in lahko skoraj manjka.",
+      "cap": "Široko 1,5–4 cm, tipično visoko 3–9 cm, izjemoma visoko do 10 cm in široko okoli 6 cm. Trosišče je podolgovata čaša ali ušesce, na eni strani razcepljeno, z robovi, ki se prekrivajo ali zavijajo navznoter, namesto da bi se le stikali. Notranja površina je gladka, rumenkasta do oranžno-okrasta, pogosto z rožnatim pridihom. Zunanja površina je bledša, fino plstenasta ali mozoljasta, in nima rožnatega pridiha.",
+      "hymenium": "Trosovna plast je notranja, gladka obloga razcepljene čaše. Je svetlo rumeno-okrasta do rumeno-oranžna in ima pogosto rožnat pridih, zlasti pri mladih trosiščih. Ni gubasta, jamasta ali nazobčana.",
+      "stipe": "Zelo kratek, belkast, fino plstenast bet, dolg do 1 cm, včasih rahlo rebrast. Lahko skoraj manjka.",
+      "flesh": "Tanka, belkasta do bledo rumenkasta, krhka in v svežem stanju nekoliko voščena. Vonj in okus nista značilna.",
+      "sporePrint": "Bel. Trosi so gladki, elipsoidni, približno 11–14 × 5–8 µm (včasih navedeni kot 12–14 × 6–7 µm), običajno z dvema oljnima kapljicama. Askusi so osemtroseči, parafize pa ozke, pogosto s ukrivljenim ali kaveljčastim vrhom.",
+      "habitat": "Na tleh v listnatih, mešanih in iglastih gozdovih, pogosto v majhnih skupinah, od julija do novembra v Srednji Evropi in od junija v Britaniji. Širše trosi tudi poleti in jeseni, v toplejših predelih pa pozimi ali spomladi. Je saprofitna na prsti, mahu in rastlinskih ostankih in pogosto raste na gozdnih robovih ali ob poteh, včasih pod hrasti na revnejših, bolj kislih tleh.",
+      "uses": "Neužitna. Na splošno velja za neužitno ali brez kulinarične vrednosti in je ne priporočamo. Nekateri vodniki jo še vedno navajajo kot užitno, vendar je ne smemo jesti.",
+      "confusion": "Otidea leporina je običajno rjasto cimetasta do rjava in raste pod iglavci; nima rožnatega pridiha notranje površine. Otidea alutacea je bolj rjavkasta ali okrasta, pogosto krajša, bolj odrezana razcepljena čaša, in tudi nima rožnatih tonov. Otidea cochleata je rumenorjava do temno rjava in bolj kelihast. Aleuria aurantia je svetlo oranžna, plitva čaša, ki ni razcepljena v podolgovato ušesce in običajno sedi bolj odprto na tleh.",
+      "notes": "Shranjena širina 1,5–4 cm ustreza tipičnim trosiščem; izjemne čaše lahko dosežejo okoli 6 cm širine in 10 cm višine. Bet je zelo kratek, do 1 cm, in je opisan v besedilu, vendar ni shranjen kot številčna mera. Rožnat pridih notranje površine je najuporabnejši terenski znak, vendar ni vedno prisoten, in druge ušesaste vrste so lahko podobne.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.wikidata.org/wiki/Q1367539",
+        "https://www.gbif.org/species/9128195",
+        "https://sl.wikipedia.org/wiki/Oslovsko_uho"
+      ],
+      "label": "oslovsko uho"
+    },
+    "sr": {
+      "description": "Сапрофитна аскомицета која ствара издужене, уволика или благо кашичицаста путира, сваки расцепљен с једне стране, често у малим групама на земљи. Типична плодишта висока су 3–9 cm и широка 1,5–4 cm, изузетно висока до 10 cm и широка око 6 cm. Ивица је благо повијена ка унутра. Унутрашња површина је глатка, светло жуто-окераста до жуто-наранџаста, често с ружичастим преливом, посебно код младих плодишта. Спољашња површина је блеђа, жућкаста до окераста, фино пахуљаста или филцаста и према дну понекад мало наборана. Врло кратка, беличаста, фино филцаста дршка, дугачка до 1 cm, често је присутна и може готово изостајати.",
+      "cap": "Широко 1,5–4 cm, типично високо 3–9 cm, изузетно високо до 10 cm и широко око 6 cm. Плодиште је издужени путир или уво, с једне стране расцепљено, с ивицама које се преклапају или повијају ка унутра, уместо да се само додирују. Унутрашња површина је глатка, жућкаста до наранџасто-окераста, често с ружичастим преливом. Спољашња површина је блеђа, фино филцаста или пахуљаста, и нема ружичасти прелив.",
+      "hymenium": "Плодна површина је унутрашња, глатка облога расцепљеног путира. Светло је жуто-окераста до жуто-наранџаста и често има ружичасти прелив, посебно код младих плодишта. Није наборана, јамаста ни назубљена.",
+      "stipe": "Врло кратка, беличаста, фино филцаста дршка, дугачка до 1 cm, понекад слабо ребраста. Може готово изостајати.",
+      "flesh": "Танко, беличасто до бледо жућкасто, крто и у свежем стању помало воштано. Мирис и укус нису карактеристични.",
+      "sporePrint": "Бели. Споре су глатке, елипсоидне, око 11–14 × 5–8 µm (понекад наведене као 12–14 × 6–7 µm), обично с две уљне капљице. Аскуси су осмоспорни, а парафизе уске, често са закривљеним или кукастим врхом.",
+      "habitat": "На земљи у листопадним, мешовитим и четинарским шумама, често у малим групама, од јула до новембра у Средњој Европи и од јуна у Британији. Шире плодоноси и лети и у јесен, а у топлијим пределима зими или у пролеће. Сапрофитна је на земљишту, маховини и биљним остацима и често расте на рубовима шума или уз стазе, понекад под храстовима на сиромашнијим, киселијим земљиштима.",
+      "uses": "Нејестива. Уопште се сматра нејестивом или без кулинарске вредности и не препоручује се. Неки водичи је и даље наводе као јестиву, али је не треба јести.",
+      "confusion": "Otidea leporina обично је рђасто циметаста до смеђа и расте под четинарима; недостаје јој ружичасти прелив унутрашње површине. Otidea alutacea је више смеђкаста или окераста, често краћи, више одсечен расцепљени путир, и такође нема ружичасте тонове. Otidea cochleata је жутосмеђа до тамносмеђа и више пехарастог облика. Aleuria aurantia је јарко наранџаст, плитак путир који није расцепљен у издужено уво и обично седи отвореније на земљи.",
+      "notes": "Сачувана ширина 1,5–4 cm одговара типичним плодиштима; изузетни путири могу достићи око 6 cm ширине и 10 cm висине. Дршка је врло кратка, до 1 cm, и описана је у тексту, али није сачувана као бројчана мера. Ружичасти прелив унутрашње површине најкорисније је теренско обележје, али није увек присутан, а друге уволике врсте могу изгледати слично.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En saprotrof sporsäckssvamp som bildar avlånga, öronlika eller något skedformade skålar, var och en kluven längs den ena sidan, ofta i små grupper på marken. Typiska fruktkroppar är 3–9 cm höga och 1,5–4 cm breda, undantagsvis upp till 10 cm höga och omkring 6 cm breda. Kanten är något inåtböjd. Insidan är slät, ljust gulockra till gulorange, ofta med en rosenröd eller rosa anstrykning, särskilt hos unga fruktkroppar. Utsidan är blekare, buff- till gulaktig, fint fjällig eller filthårig och mot basen ibland något skrynklig. En mycket kort, vitaktig, fint filthårig fot, upp till 1 cm lång, finns ofta och kan nästan saknas.",
+      "cap": "1,5–4 cm bred, typiskt 3–9 cm hög, undantagsvis upp till 10 cm hög och omkring 6 cm bred. Fruktkroppen är en avlång skål eller ett öra, kluven längs den ena sidan, med kanter som överlappar eller böjer sig inåt i stället för att bara mötas. Insidan är slät, gulaktig till orangeockra, ofta med rosa anstrykning. Utsidan är blekare, fint filthårig eller fjällig, och saknar den rosa anstrykningen.",
+      "hymenium": "Det fertila skiktet är den inre, släta beklädnaden av den kluvna skålen. Det är ljust gulockra till gulorange och har ofta en rosenröd eller rosa anstrykning, särskilt hos unga fruktkroppar. Det är inte veckat, gropigt eller tandat.",
+      "stipe": "En mycket kort, vitaktig, fint filthårig fot, upp till 1 cm lång, ibland svagt ribbad. Den kan nästan saknas.",
+      "flesh": "Tunt, vitaktigt till blekgult, sprött och i färskt tillstånd något vaxartat. Lukt och smak är inte karakteristiska.",
+      "sporePrint": "Vitt. Sporerna är släta, ellipsoidiska, omkring 11–14 × 5–8 µm (ibland angivna som 12–14 × 6–7 µm), vanligen med två oljedroppar. Asci är åttasporeiga, och parafyserna är smala, ofta med böjd eller hakformad spets.",
+      "habitat": "På marken i löv-, bland- och barrskog, ofta i små grupper, från juli till november i Centraleuropa och från juni i Storbritannien. Den fruktifierar också mer allmänt på sommaren och hösten, och i varmare trakter på vintern eller våren. Den är saprotrof på jord, mossa och växtrester och påträffas ofta i skogsbryn eller längs stigar, ibland under ek på fattigare, surare jordar.",
+      "uses": "Oätlig. Den betraktas i allmänhet som oätlig eller utan kulinariskt värde och rekommenderas inte. Vissa guider anger den fortfarande som ätlig, men den bör inte ätas.",
+      "confusion": "Otidea leporina är vanligen rostkanelbrun till brun och växer under barrträd; den saknar den rosenröda insidan. Otidea alutacea är mer brunaktig eller ockra, ofta en kortare, mer avskuren kluven skål, och saknar också rosa toner. Otidea cochleata är gulbrun till mörkbrun och mer bägarlik. Aleuria aurantia är en klart orange, grund skål som inte är kluven till ett avlångt öra och vanligen sitter mer öppet på marken.",
+      "notes": "Den lagrade bredden 1,5–4 cm motsvarar typiska fruktkroppar; exceptionella skålar kan nå omkring 6 cm i bredd och 10 cm i höjd. Foten är mycket kort, upp till 1 cm, och beskrivs i texten men lagras inte som ett numeriskt fotmått. Den rosenröda anstrykningen på insidan är det mest användbara fältkännetecknet, men den är inte alltid närvarande, och andra öronlika arter kan likna den.",
+      "names": [
+        "örskål"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica",
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "stort haröra"
+    },
+    "tr": {
+      "description": "Toprakta küçük kümeler halinde, her biri bir yandan yarık, uzamış, kulak biçimli veya hafif kaşık biçimli kadehler oluşturan saprotrof bir askomiset. Tipik meyve gövdeleri 3–9 cm boyunda ve 1,5–4 cm genişliğinde, istisnai olarak 10 cm boyuna ve yaklaşık 6 cm genişliğe ulaşır. Kenar biraz içe kıvrıktır. İç yüzey pürüzsüz, açık sarı-okerden sarı-turuncuya kadar, özellikle genç meyve gövdelerinde çoğu zaman pembemsi bir ton taşır. Dış yüzey daha soluk, buff renginden sarımtıraka, ince pulcuklu veya keçe gibi ve tabana doğru bazen biraz buruşuktur. Çoğu zaman bulunan, 1 cm’ye kadar uzunlukta, çok kısa, beyazımsı, ince keçeli bir sap vardır ve neredeyse eksik olabilir.",
+      "cap": "1,5–4 cm genişliğinde, tipik olarak 3–9 cm boyunda, istisnai olarak 10 cm boyuna ve yaklaşık 6 cm genişliğe ulaşır. Meyve gövdesi bir yandan yarık, uzamış bir kadeh veya kulaktır; kenarları yalnızca birleşmek yerine örtüşür veya içe kıvrılır. İç yüzey pürüzsüz, sarımtıraktan turuncu-okere, çoğu zaman pembeye çalar. Dış yüzey daha soluk, ince keçeli veya pulcuklu olup pembe ton taşımaz.",
+      "hymenium": "Verimli yüzey, yarık kadehin iç, pürüzsüz astarıdır. Açık sarı-okerden sarı-turuncuya kadardır ve özellikle genç meyve gövdelerinde çoğu zaman pembemsi bir ton taşır. Kıvrımlı, çukurlu veya dişli değildir.",
+      "stipe": "1 cm’ye kadar uzunlukta, çok kısa, beyazımsı, ince keçeli bir sap, bazen hafif kaburgalı. Neredeyse eksik olabilir.",
+      "flesh": "İnce, beyazımsıdan soluk sarımtıraka, gevrek ve taze iken biraz mumsu. Koku ve tat ayırt edici değildir.",
+      "sporePrint": "Beyaz. Sporlar pürüzsüz, elipsoit, yaklaşık 11–14 × 5–8 µm (bazen 12–14 × 6–7 µm olarak verilir), genellikle iki yağ damlacıklıdır. Askuslar sekiz sporludur ve parafizler dardır, çoğu zaman kıvrık veya çengelli uçludur.",
+      "habitat": "Yapraklı, karışık ve iğne yapraklı ormanlarda toprakta, çoğu zaman küçük kümeler halinde, Orta Avrupa’da temmuzdan kasıma ve Britanya’da hazirandan itibaren. Daha geniş biçimde yazın ve sonbaharda, daha sıcak bölgelerde kışın veya ilkbaharda da meyve verir. Toprak, yosun ve bitki kalıntıları üzerinde saprotroftur ve çoğu zaman orman kenarlarında veya patikalar boyunca, bazen meşe altında daha yoksul, daha asitli topraklarda bulunur.",
+      "uses": "Yenmez. Genel olarak yenmez veya mutfak değeri yok sayılır ve önerilmez. Bazı rehberler hâlâ yenilebilir diye belirtir, ancak yenmemelidir.",
+      "confusion": "Otidea leporina genellikle pas-tarçın renginden kahverengiye kadardır ve iğne yapraklıların altında büyür; içteki pembemsi tonu yoktur. Otidea alutacea daha kahverengimsi veya okerdir, çoğu zaman daha kısa, daha kesik bir yarık kadehtir ve pembe tonları da yoktur. Otidea cochleata sarı-kahverengiden koyu kahverengiye kadardır ve daha kadeh biçimlidir. Aleuria aurantia, uzamış bir kulağa yarılmayan, parlak turuncu, sığ bir kadehtir ve genellikle toprakta daha açık oturur.",
+      "notes": "Saklanan 1,5–4 cm genişlik tipik meyve gövdelerine karşılık gelir; istisnai kadehler yaklaşık 6 cm genişliğe ve 10 cm boya ulaşabilir. Sap çok kısadır, 1 cm’ye kadardır ve metinde betimlenir, ancak sayısal bir sap ölçüsü olarak saklanmaz. İç yüzeydeki pembemsi ton en yararlı arazi karakteridir, ancak her zaman bulunmaz ve diğer kulak biçimli türler benzeyebilir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Сапротрофний сумчастий гриб, що утворює видовжені, вухоподібні або трохи ложкоподібні чашечки, кожна розщеплена з одного боку, часто невеликими групами на ґрунті. Типові плодові тіла 3–9 см заввишки і 1,5–4 см завширшки, іноді до 10 см заввишки і близько 6 см завширшки. Край злегка загнутий усередину. Внутрішня поверхня гладка, світло-жовто-охриста до жовто-оранжевої, часто з рожевуватим відтінком, особливо в молодих плодових тіл. Зовнішня поверхня блідіша, палева до жовтуватої, дрібнолуската або повстиста і до основи іноді трохи зморшкувата. Дуже коротка, білувата, дрібноповстиста ніжка завдовжки до 1 см часто наявна і може майже бути відсутньою.",
+      "cap": "1,5–4 см завширшки, зазвичай 3–9 см заввишки, іноді до 10 см заввишки і близько 6 см завширшки. Плодове тіло — видовжена чашечка або вушко, розщеплене з одного боку, з краями, що перекриваються або загинаються всередину, а не просто стикаються. Внутрішня поверхня гладка, жовтувата до оранжево-охристої, часто з рожевим відтінком. Зовнішня поверхня блідіша, дрібноповстиста або луската, і без рожевого відтінку.",
+      "hymenium": "Спороносний шар — внутрішня гладка вистилка розщепленої чашечки. Він світло-жовто-охристий до жовто-оранжевого і часто має рожевуватий відтінок, особливо в молодих плодових тіл. Він не складчастий, не ямчастий і не зубчастий.",
+      "stipe": "Дуже коротка, білувата, дрібноповстиста ніжка завдовжки до 1 см, іноді слабо ребриста. Вона може майже бути відсутньою.",
+      "flesh": "Тонка, білувата до блідо-жовтуватої, крихка і в свіжому стані трохи воскоподібна. Запах і смак нехарактерні.",
+      "sporePrint": "Білий. Спори гладкі, еліпсоїдні, близько 11–14 × 5–8 µm (іноді подаються як 12–14 × 6–7 µm), зазвичай із двома краплинами олії. Сумки восьмиспорові, а парафізи вузькі, часто із зігнутою або гачкуватою верхівкою.",
+      "habitat": "На ґрунті в листяних, мішаних і хвойних лісах, часто невеликими групами, з липня до листопада в Центральній Європі і з червня в Британії. Плодоносить також ширше влітку і восени, а в тепліших місцевостях узимку або навесні. Сапротроф на ґрунті, моху та рослинних рештках, часто трапляється на узліссях або вздовж стежок, іноді під дубами на бідніших, кисліших ґрунтах.",
+      "uses": "Неїстівний. Зазвичай вважається неїстівним або таким, що не має кулінарної цінності, і не рекомендується. Деякі довідники досі зазначають його як їстівний, але його не слід їсти.",
+      "confusion": "Otidea leporina зазвичай іржаво-корична до коричневої і росте під хвойними; їй бракує рожевуватого внутрішнього відтінку. Otidea alutacea більш коричнева чи охриста, часто коротша, сильніше зрізана розщеплена чашечка, і також без рожевих тонів. Otidea cochleata жовто-коричнева до темно-коричневої і більш келихоподібна. Aleuria aurantia — яскраво-помаранчева, неглибока чашечка, не розщеплена в видовжене вушко і зазвичай сидить більш відкрито на ґрунті.",
+      "notes": "Збережена ширина 1,5–4 см відповідає типовим плодовим тілам; виняткові чашечки можуть досягати близько 6 см завширшки і 10 см заввишки. Ніжка дуже коротка, до 1 см, і описана в тексті, але не збережена як числовий розмір ніжки. Рожевуватий відтінок внутрішньої поверхні — найкорисніша польова ознака, але він присутній не завжди, і інші вухоподібні види можуть бути схожими.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/9128195"
+      ],
+      "label": "Отидея осляча"
+    },
+    "zh": {
+      "description": "腐生子囊菌，在土壤上常成小群形成长形、耳状或略呈勺状的杯体，每枚一侧开裂。典型子实体高3–9 cm、宽1,5–4 cm，例外时可高达10 cm、宽约6 cm。边缘略向内卷。内表面平滑，浅黄赭色至黄橙色，常带玫瑰粉色调，幼时尤为明显。外表面较淡，浅黄褐色至带黄色，细鳞片状或毡状，近基部有时略皱。常有一极短的、带白色的细毡状柄，长不超过1 cm，有时几乎缺失。",
+      "cap": "宽1,5–4 cm，通常高3–9 cm，例外时可高达10 cm、宽约6 cm。子实体为长形杯体或耳状，一侧开裂，边缘相互重叠或向内卷曲，而非仅仅相接。内表面平滑，带黄色至橙赭色，常带粉红色晕。外表面较淡，细毡状或鳞片状，没有粉红色调。",
+      "hymenium": "产孢面是开裂杯体内侧平滑的衬层。浅黄赭色至黄橙色，常带玫瑰粉色调，幼时尤为明显。无褶皱、凹坑或齿状。",
+      "stipe": "极短的、带白色的细毡状柄，长不超过1 cm，有时略具棱。可几乎缺失。",
+      "flesh": "薄，带白色至浅黄色，脆，新鲜时略呈蜡质。气味和味道不明显。",
+      "sporePrint": "白色。孢子平滑、椭圆形，约11–14 × 5–8 µm（有时记为12–14 × 6–7 µm），通常具两个油滴。子囊八孢，侧丝狭窄，顶端常弯曲或呈钩状。",
+      "habitat": "生于阔叶林、混交林和针叶林的土壤上，常成小群，在中欧为7月至11月，在英国自6月起。更广泛地也在夏秋季出菇，较暖地区可在冬季或春季出现。腐生于土壤、苔藓和植物残体上，常见于林缘或沿小径，有时在较贫瘠、较酸性的土壤上生于栎树下。",
+      "uses": "不可食用。通常被视为不可食用或没有烹饪价值，不建议食用。一些指南仍将其列为可食用，但不应食用。",
+      "confusion": "Otidea leporina通常为锈肉桂色至褐色，生于针叶树下，缺乏内侧的玫瑰粉色调。Otidea alutacea更偏褐色或赭色，常为更短、更截形的开裂杯体，同样没有粉红色调。Otidea cochleata为黄褐色至深褐色，更呈杯状。Aleuria aurantia为鲜橙色浅杯，不裂成长耳形，通常更开敞地坐于土上。",
+      "notes": "所记录的宽度1,5–4 cm对应典型子实体；例外的杯体可达宽约6 cm、高10 cm。柄极短，最长1 cm，在正文中有描述，但未作为数值性的柄尺寸保存。内表面的玫瑰粉色调是最有用的野外特征，但并非总是存在，其他耳形种类也可能相似。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/351658-Otidea-onotica"
+      ],
+      "label": "驴耳状侧盘菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Peziza onotica",
+      "author": "Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "basionym",
+      "if": 217889
+    },
+    {
+      "name": "Scodellina onotica",
+      "author": "(Pers.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 477117
+    },
+    {
+      "name": "Aleuria onotica",
+      "author": "(Pers.) Gillet",
+      "year": 1879,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 629820
+    },
+    {
+      "name": "Peziza abietina",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 180299
+    },
+    {
+      "name": "Otidea abietina",
+      "author": "(Pers.) Fuckel",
+      "year": 1870,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 335464
+    },
+    {
+      "name": "Aleuria abietina",
+      "author": "(Pers.) Gillet",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 514139
+    },
+    {
+      "name": "Cochlearia abietina",
+      "author": "(Pers.) Lambotte",
+      "year": 1887,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 625623
+    },
+    {
+      "name": "Discina abietina",
+      "author": "(Pers.) Rehm",
+      "year": 1894,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 453226
+    },
+    {
+      "name": "Pseudotis abietina",
+      "author": "(Pers.) Boud.",
+      "year": 1907,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 531505
+    },
+    {
+      "name": "Peziza porosa",
+      "author": "Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 225582
+    }
+  ],
+  "reserved": false,
+  "id": 257,
+  "citation": "Jb. nassau. Ver. Naturk. 23-24: 330 (1870) [1869-70]"
 }
 ];
