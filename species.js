@@ -263327,5 +263327,1022 @@ export const CATALOG = [
   "reserved": false,
   "id": 261,
   "citation": "Nat. Arr. Brit. Pl. (London) 1: 650 (1821)"
+},
+{
+  "name": "Clathrus archeri",
+  "author": "(Berk.) Dring",
+  "family": "Phallaceae",
+  "genus": "Clathrus",
+  "order": "Phallales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Phallomycetidae",
+    "Phallales",
+    "Phallaceae",
+    "Clathrus"
+  ],
+  "summary": [
+    "Phallales",
+    "Phallaceae",
+    "Clathrus"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gleba",
+  "where": [
+    "ground",
+    "wood",
+    "grass"
+  ],
+  "color": [
+    "red",
+    "white",
+    "dark"
+  ],
+  "capFrom": 10.0,
+  "capTo": 20.0,
+  "fruitingFrom": 5,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "Арчеров клатрус",
+    "cs": "květnatec Archerův",
+    "da": "Blækspruttesvamp",
+    "de": "Tintenfischpilz",
+    "en": "Devil's Fingers",
+    "es": "dedos del diablo",
+    "fr": "Anthurus d'Archer",
+    "hr": "velika polipovka",
+    "hu": "tintahalgomba",
+    "ko": "꽃바구니버섯",
+    "lt": "Arčerio tinklagrybis",
+    "lv": "Arčera tausteklene",
+    "nl": "Inktviszwam",
+    "no": "blekksprutsopp",
+    "pl": "okratek australijski",
+    "ro": "ciuperca caracatiță",
+    "ru": "Цветохвостник Арчера",
+    "sk": "kvetovec Archerov",
+    "sl": "lovkasta mrežnica",
+    "sv": "bläckfisksvamp",
+    "uk": "Квітохвісник Арчера",
+    "zh": "阿切氏笼头菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [
+      "дяволски пръсти"
+    ],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Krakenpilz",
+      "Tintenfisch-Gitterling"
+    ],
+    "en": [
+      "Octopus Stinkhorn",
+      "Seastar Stinkhorn"
+    ],
+    "es": [
+      "seta calamar",
+      "estrella roja"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Doigts du diable",
+      "Pieuvre des bois",
+      "Anthurus étoilé"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [
+      "바다말미잘버섯"
+    ],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "kwiatowiec australijski"
+    ],
+    "pt": [],
+    "ro": [
+      "degetele diavolului"
+    ],
+    "ru": [
+      "Антурус Арчера"
+    ],
+    "sk": [
+      "mrežovka kvetovitá",
+      "mrežovka Archerova"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "bläckfiskssvamp"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "章魚鬼筆",
+      "尾花笼头菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/clathrus-archeri.php",
+      "https://www.mushroomexpert.com/clathrus_archeri.html",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=112728",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=112728",
+      "https://api.gbif.org/v1/species/5239483",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://www.wikidata.org/wiki/Q1757951",
+      "https://botany.cz/cs/clathrus-archeri/",
+      "https://www.myko.cz/myko-atlas/Clathrus-archeri/",
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://en.wikipedia.org/wiki/Clathrus_archeri"
+    ],
+    "ar": [],
+    "bg": [
+      "https://bg.wikipedia.org/wiki/%D0%90%D1%80%D1%87%D0%B5%D1%80%D0%BE%D0%B2_%D0%BA%D0%BB%D0%B0%D1%82%D1%80%D1%83%D1%81"
+    ],
+    "cs": [
+      "https://botany.cz/cs/clathrus-archeri/",
+      "https://www.myko.cz/myko-atlas/Clathrus-archeri/",
+      "https://fotonet.sk/atlas/fungi_huby/clathrus-archeri",
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://cs.wikipedia.org/wiki/Kv%C4%9Btnatec_Archer%C5%AFv"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://de.wikipedia.org/wiki/Tintenfischpilz"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://fr.wikipedia.org/wiki/Anthurus_d%27Archer"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://hr.wikipedia.org/wiki/Velika_polipovka"
+    ],
+    "hu": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://hu.wikipedia.org/wiki/Tintahalgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%8B%A4%EB%A7%90%EB%AF%B8%EC%9E%98%EB%B2%84%EC%84%AF"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://nl.wikipedia.org/wiki/Inktviszwam"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://pl.wikipedia.org/wiki/Okratek_australijski"
+    ],
+    "pt": [],
+    "ro": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135"
+    ],
+    "ru": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D1%83%D1%80%D1%83%D1%81_%D0%90%D1%80%D1%87%D0%B5%D1%80%D0%B0"
+    ],
+    "sk": [
+      "https://botany.cz/cs/clathrus-archeri/",
+      "https://fotonet.sk/atlas/fungi_huby/clathrus-archeri",
+      "https://www.nahuby.sk/atlas-hub-zoznam-vedecky?type=celad&value=Phallaceae",
+      "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=m",
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "http://www.biomonitoring.sk/Registration/AtlasPlant/Detail/86120?ReturnPage=rg_PlantList",
+      "https://sk.wikipedia.org/wiki/Mrežovka_Archerova"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://sl.wikipedia.org/wiki/Lovkasta_mre%C5%BEnica"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://sv.wikipedia.org/wiki/Bl%C3%A4ckfisksvamp"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/5239483/vernacularNames",
+      "https://www.inaturalist.org/taxa/51135",
+      "https://uk.wikipedia.org/wiki/%D0%9A%D0%B2%D1%96%D1%82%D0%BE%D1%85%D0%B2%D1%96%D1%81%D0%BD%D0%B8%D0%BA_%D0%90%D1%80%D1%87%D0%B5%D1%80%D0%B0"
+    ],
+    "zh": [
+      "https://www.inaturalist.org/taxa/51135"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_1.webp",
+      "author": "simon1285",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/322584573"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_2.webp",
+      "author": "neilsmith65",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/411004512"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_3.webp",
+      "author": "pilmar",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/325959924"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_4.webp",
+      "author": "johngibson139",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/403914078"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_5.webp",
+      "author": "mangoblatt",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/322415440"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Clathrus archeri.png (JPEG image data with a .png name, 896×1200, Exif orientation upper-left, software Picasa). Copied via CopyToBox to plate/supplied_original.png. SHA-256 983eb37a80f5fe93dbf296a6306ab7283e1fc6f9065a7efe98b81b0184031036. No regeneration or repainting; existing marks preserved. Anatomy: five separate tapering scarlet arms joined only at the base and spreading outward, dark olive gleba on the inner faces, a whitish brown-spotted volva with white rhizomorphs, a closed egg, a vertical section showing the gelatinous layer and folded pink arms, an emerging fruitbody in a ruptured volva, a circular gleba close-up, and a Gemini signature in the bottom right with no other lettering. Arms arch upward rather than lying fully flat, but they spread distinctly (not a fused vase or lattice). A centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) leaves the Gemini signature clearly inset (visual check: paper remains to the right of the last letter). Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 d65ea093f3a91a839496c4d7f37e9c1e4699c5814167d0a48302190198e60857; @400 SHA-256 82517c08627eece36279abf0426459c27a45f5a790db81409ae4861abc8b3cb0. Credit: Adrian Benko (Gemini). Disclose AI art and 2.0× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_1.webp",
+      "author": "simon1285",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/322584573"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_2.webp",
+      "author": "neilsmith65",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/411004512"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_3.webp",
+      "author": "pilmar",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/325959924"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_4.webp",
+      "author": "johngibson139",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/403914078"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Phallales/Phallaceae/Clathrus_archeri/Clathrus_archeri_5.webp",
+      "author": "mangoblatt",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/322415440"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر كريه الرائحة لافت تنتشر أذرعه القرمزية كأخطبوط أو نجم بحر حين تشق بيضة مبيضّة مدفونة جزئياً. أصله من أستراليا ونيوزيلندا وهو اليوم مستقر في أوروبا، حيث ينمو في فرش الأوراق وغطاء اللحاء والمروج وعلى حواف الغابات. للفطر الناضج رائحة قوية لحوم متعفنة.",
+      "cap": "الجسم الثمري الناضج عرضه 10–20 سم، وله 4–8 أذرع مستدقة، قرمزية إلى وردية حمراء داكنة، طولها 5–15 سم، تنشأ من قاعدة مشتركة وتنتشر إلى الخارج. الوجه الخارجي لكل ذراع أبهت قليلاً ومنقّر بدقة؛ وعلى الوجه الداخلي تقع الغليبا. الجسم الثمري الفتي بيضة مبيضّة إلى وردية باهتة مدفونة جزئياً، عرضها 2–4 سم، وأحياناً ارتفاعها يصل إلى 5 سم، ذات غلاف جلدي منقط بخفة.",
+      "hymenium": "كتلة الأبواغ (الغليبا) مخاط لزج زيتوني داكن إلى شبه أسود على الوجه الداخلي (العلوي) للأذرع فقط. عند النضج تحملها الذباب المنجدب إلى رائحة اللحم المتعفن. لا صفائح ولا مسام.",
+      "stipe": "لا ساق حقيقية. تنشأ الأذرع من قاعدة قصيرة وردية شبيهة بالساق تبقى داخل فولفا مبيضّة ممزقة كيسية الشكل، كثيراً ما تكون ذات بقع بنية، وتتصل بحبال ميسيليوم بيضاء.",
+      "flesh": "اللحم إسفنجي هش وشاحب وينهار سريعاً. للفطر الناضج رائحة قوية للحوم المتعفنة. في طور البيضة الفتية لا طعم مميز له.",
+      "sporePrint": "مسحوق الأبواغ بني زيتوني. الأبواغ ملساء وإهليلجية، 3.5–6 × 1.5–2 µm.",
+      "habitat": "ينمو كمفكك في فرش الأوراق وغطاء اللحاء والمروج والمراعي وعلى حواف الغابات، غالباً بعد المطر. في بريطانيا يوجد أساساً من يونيو إلى سبتمبر، وأبعد جنوباً في البر الأوروبي كذلك في وقت لاحق من السنة. في وسط أوروبا يثمر من مايو إلى نوفمبر.",
+      "uses": "غير صالح للأكل. للفطر الناضج رائحة قوية للحوم المتعفنة ولا يُنصح به طعاماً. تؤكل البيضة الفتية أحياناً بعد إزالة الطبقة الهلامية، كما تؤكل بيض فطريات كريهة الرائحة الأخرى، لكن ليس ثمة سبب وجيه لتجربتها.",
+      "confusion": "يكوّن Clathrus ruber شبكة أو قفصاً أحمر مغلقاً، لا مجموعة أذرع منفصلة تنتشر من القاعدة. لـ Aseroe rubra أذرع متفرعة عند الأطراف تنشأ من قرص. لـ Phallus impudicus ساق بيضاء طويلة وقبعة زيتونية لزجة، لا أذرع حمراء. Mutinus caninus عمود وردي أو أحمر نحيل غير متفرع.",
+      "notes": "ما إن تنتشر الأذرع حتى تنهار سريعاً. في وسط أوروبا، بما فيها سلوفاكيا، شائع محلياً، لا سيما على غطاء رقائق الخشب في الحدائق والمنتزهات.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Ефектна смрадлива гъба, чиито аленочервени лъчи се разтварят като октопод или морска звезда, щом пробият частично заровено белезникаво яйце. Видът е родом от Австралия и Нова Зеландия и вече е установен в Европа, където расте в листна постилка, в мулч от кора, на тревни площи и по ръбовете на горите. Зрялата гъба силно мирише на гниещо месо.",
+      "cap": "Зрялото плодно тяло е 10–20 cm широко и има 4–8 стесняващи се, аленочервени до наситено розово-червени лъча, дълги 5–15 cm, които излизат от обща основа и се разтварят навън. Външната страна на всеки лъч е малко по-бледа и фино ямчеста; на вътрешната е глеба. Младото плодно тяло е частично заровено белезникаво до бледорозово яйце, широко 2–4 cm, понякога високо до 5 cm, с кожеста, слабо петниста обвивка.",
+      "hymenium": "Споровата маса (глеба) е тъмномаслинен до почти черен, лепкав слуз само на вътрешната (горната) страна на лъчите. При узряване я отнасят мухи, привлечени от миризмата на гниещо месо. Липсват пластинки и тръбички.",
+      "stipe": "Истинско пънче няма. Лъчите излизат от къса, розова, пънчеподобна основа, която остава затворена в разкъсана, торбовидна белезникава волва, често с кафеникави петна, и е прикрепена към бели мицелни върви.",
+      "flesh": "Месото е гъбесто, крехко и бледо и скоро се свлича. Зрялата гъба силно мирише на гниещо месо. В стадий на младо яйце няма характерен вкус.",
+      "sporePrint": "Споровият прах е маслиненокафяв. Спорите са гладки и елипсоидни, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Расте като разложител в листна постилка, в мулч от кора, на тревни площи, пасища и по ръбовете на горите, често след дъжд. Във Великобритания се среща главно от юни до септември, по на юг на европейския континент и по-късно през годината. В Централна Европа плододава от май до ноември.",
+      "uses": "Неядлива е. Зрялата гъба има силна миризма на гниещо месо и не се препоръчва за храна. Младото яйце след премахване на желеобразния слой понякога се яде, както яйцата на други смрадливи гъби, но има малко причини да се опитва.",
+      "confusion": "Clathrus ruber образува затворена червена решетка или клетка, а не набор от отделни лъчи, които се разтварят от основата. Aseroe rubra има лъчи, раздвоени на върховете и излизащи от диск. Phallus impudicus има високо бяло пънче и слузеста маслинена шапка, а не червени лъчи. Mutinus caninus е тънък, неразклонен розов или червено стълбче.",
+      "notes": "Щом лъчите се разтворят, те скоро се свличат. В Централна Европа, включително в Словакия, видът е местно чест, особено върху дървесен мулч в паркове и градини.",
+      "names": [
+        "дяволски пръсти"
+      ],
+      "sourceUrls": [
+        "https://bg.wikipedia.org/wiki/%D0%90%D1%80%D1%87%D0%B5%D1%80%D0%BE%D0%B2_%D0%BA%D0%BB%D0%B0%D1%82%D1%80%D1%83%D1%81"
+      ],
+      "label": "Арчеров клатрус"
+    },
+    "cs": {
+      "description": "Nápadná hadovkovitá houba, jejíž šarlatová ramena se po protržení částečně zanořeného bělavého vejce rozevírají jako chobotnice nebo mořská hvězdice. Pochází z Austrálie a Nového Zélandu a v Evropě je již zdomácnělá; roste v listovém opadu, v mulči z kůry, na trávnících a na okrajích lesů. Zralá houba silně páchne po hnijícím mase.",
+      "cap": "Zralá plodnice je široká 10–20 cm a má 4–8 zužujících se, šarlatových až sytě růžovočervených ramen dlouhých 5–15 cm, která vyrůstají ze společné báze a rozkládají se do stran. Vnější strana každého ramene je o něco světlejší a jemně důlkovaná; na vnitřní straně je teřich. Mladá plodnice je částečně zanořené bělavé až bledě narůžovělé vejce široké 2–4 cm, někdy až 5 cm vysoké, s kožovitým, slabě skvrnitým obalem.",
+      "hymenium": "Výtrusný sliz (teřich) je tmavě olivový až téměř černý a lepkavý a pokrývá pouze vnitřní (horní) stranu ramen. Jak plodnice dozrává, odnášejí ho mouchy přilákané zápachem hnijícího masa. Lupeny ani rourky nejsou.",
+      "stipe": "Pravý třeň chybí. Ramena vyrůstají z krátké, narůžovělé, třeňovité báze, která zůstává uzavřená v roztrženém, vakovitém bělavém obalu, často s hnědavými skvrnami, a je připojená k bílým podhoubovým provazcům.",
+      "flesh": "Dužnina je houbovitá, křehká a bledá a brzy se hroutí. Zralá houba silně páchne po hnijícím mase. Ve stadiu mladého vejce nemá výraznou chuť.",
+      "sporePrint": "Výtrusný prach je olivově hnědý. Výtrusy jsou hladké a elipsoidní, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Roste jako rozkladač v listovém opadu, v mulči z kůry, na trávnících, pastvinách a na okrajích lesů, často po dešti. V Británii se objevuje především od června do září, dále na jihu evropské pevniny i později v roce. Ve střední Evropě plodí od května do listopadu.",
+      "uses": "Je nejedlá. Zralá houba má silný zápach hnijícího masa a k jídlu se nedoporučuje. Mladé vejce se po odstranění slizovité vrstvy někdy jí, podobně jako vejce jiných hadovek, ale není mnoho důvodů to zkoušet.",
+      "confusion": "Clathrus ruber vytváří uzavřenou červenou mřížku neboli klec, nikoli soubor samostatných ramen rozložených od báze. Aseroe rubra má ramena na koncích rozdvojená a vyrůstající z terče. Phallus impudicus má vysoký bílý třeň a slizovitý olivový klobouk, nikoli červená ramena. Mutinus caninus je štíhlý, nerozvětvený růžový nebo červený sloupek.",
+      "notes": "Jakmile se ramena rozloží, brzy se hroutí. Ve střední Evropě, včetně Slovenska, je místy hojná, zejména na štěpkovém mulči v parcích a zahradách.",
+      "names": [],
+      "sourceUrls": [
+        "https://botany.cz/cs/clathrus-archeri/",
+        "https://www.myko.cz/myko-atlas/Clathrus-archeri/",
+        "https://fotonet.sk/atlas/fungi_huby/clathrus-archeri",
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://cs.wikipedia.org/wiki/Kv%C4%9Btnatec_Archer%C5%AFv"
+      ],
+      "label": "květnatec Archerův"
+    },
+    "da": {
+      "description": "En iøjnefaldende stinksvamp, hvis skarlagenrøde arme spreder sig som en blæksprutte eller en søstjerne, når de bryder ud af et delvis nedgravet hvidligt æg. Den stammer fra Australien og New Zealand og er nu naturaliseret i Europa; den vokser i løvstrøelse, barkmuld, på plæner og i skovbryn. Den modne svamp lugter kraftigt af rådnent kød.",
+      "cap": "Det modne frugtlegeme er 10–20 cm bredt og har 4–8 tilspidsede, skarlagenrøde til dybt rosa-røde arme, der er 5–15 cm lange, udgår fra en fælles basis og spreder sig udad. Ydersiden af hver arm er lidt blegere og fint grubet; indersiden bærer glebaen. Det unge frugtlegeme er et delvis nedgravet hvidligt til blegrosa æg, 2–4 cm bredt, undertiden op til 5 cm højt, med en læderagtig, svagt plettet hud.",
+      "hymenium": "Sporemassen (glebaen) er et mørkeolivengrønt til næsten sort, klæbrigt slim kun på armernes indre (øvre) side. Efterhånden som den modnes, bæres den væk af fluer, der tiltrækkes af duften af rådnent kød. Lameller eller rør savnes.",
+      "stipe": "Der er ingen ægte stok. Armene udgår fra en kort, rosa, stokagtig basis, som forbliver indesluttet i en flænget, sækformet hvidlig volva, ofte med brunlige pletter, og er fæstnet til hvide myceliestrenge.",
+      "flesh": "Kødet er svampet, skørt og blegt og falder snart sammen. Den modne svamp lugter kraftigt af rådnent kød. I stadiet som ungt æg er der ingen særlig smag.",
+      "sporePrint": "Sporepulveret er olivenbrunt. Sporerne er glatte og ellipsoide, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Den vokser som nedbryder i løvstrøelse, barkmuld, på plæner, græsgange og i skovbryn, ofte efter regn. I Storbritannien findes den mest fra juni til september, længere sydpå på det europæiske fastland også senere på året. I Centraleuropa frugter den fra maj til november.",
+      "uses": "Den er uspiselig. Den modne svamp har en kraftig lugt af rådnent kød og anbefales ikke som mad. Det unge æg spises undertiden, når det geléagtige lag er fjernet, ligesom æggene hos andre stinksvampe, men der er næppe grund til at prøve det.",
+      "confusion": "Clathrus ruber danner et lukket rødt gitter eller bur, ikke et sæt særskilte arme, der spreder sig fra basen. Aseroe rubra har arme, der kløves i spidserne og udgår fra en skive. Phallus impudicus har en høj hvid stok og en slimet olivenfarvet hat, ikke røde arme. Mutinus caninus er en slank, uforgrenet rosa eller rød søjle.",
+      "notes": "Når armene er spredt, falder de snart sammen. I Centraleuropa, også i Slovakiet, er arten stedvis almindelig, især på flis i parker og haver.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135"
+      ],
+      "label": "Blækspruttesvamp"
+    },
+    "de": {
+      "description": "Ein auffälliger Stinkmorchelverwandter, dessen scharlachrote Arme sich nach dem Aufbrechen eines teilweise im Boden steckenden weißlichen Eis wie ein Tintenfisch oder Seestern spreizen. Die Art stammt aus Australien und Neuseeland und ist in Europa inzwischen eingebürgert; sie wächst in Laubstreu, Rindenmulch, auf Rasenflächen und an Waldrändern. Der reife Pilz hat einen starken Geruch nach verrottendem Fleisch.",
+      "cap": "Der reife Fruchtkörper ist 10–20 cm breit und besitzt 4–8 sich verjüngende, scharlachrote bis tiefrosarote Arme von 5–15 cm Länge, die aus einer gemeinsamen Basis entspringen und sich nach außen spreizen. Die Außenseite jedes Arms ist etwas blasser und fein grubig; die Innenseite trägt die Gleba. Der junge Fruchtkörper ist ein teilweise im Boden steckendes weißliches bis blassrosa Ei von 2–4 cm Breite, manchmal bis 5 cm Höhe, mit lederiger, schwach gefleckter Haut.",
+      "hymenium": "Die Sporenmasse (Gleba) ist ein dunkelolivgrüner bis fast schwarzer, klebriger Schleim nur auf der inneren (oberen) Seite der Arme. Beim Reifen wird sie von Fliegen abgetragen, die der Geruch nach verrottendem Fleisch anlockt. Lamellen oder Röhren fehlen.",
+      "stipe": "Ein echter Stiel fehlt. Die Arme entspringen einer kurzen, rosa, stielartigen Basis, die in einer zerrissenen, sackartigen weißlichen Volva bleibt, oft mit bräunlichen Flecken, und an weißen Myzelsträngen sitzt.",
+      "flesh": "Das Fleisch ist schwammig, zerbrechlich und blass und fällt bald in sich zusammen. Der reife Pilz riecht stark nach verrottendem Fleisch. Im Stadium des jungen Eis hat er keinen besonderen Geschmack.",
+      "sporePrint": "Das Sporenpulver ist olivbraun. Die Sporen sind glatt und ellipsoid, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Sie wächst als Zersetzer in Laubstreu, Rindenmulch, auf Rasenflächen, Weiden und an Waldrändern, oft nach Regen. In Großbritannien erscheint sie vor allem von Juni bis September, weiter südlich auf dem europäischen Festland auch später im Jahr. In Mitteleuropa fruktifiziert sie von Mai bis November.",
+      "uses": "Sie ist ungenießbar. Der reife Pilz hat einen starken Geruch nach verrottendem Fleisch und wird nicht als Speisepilz empfohlen. Das junge Ei wird nach Entfernen der gallertigen Schicht manchmal gegessen, wie die Eier anderer Stinkmorcheln, doch gibt es wenig Grund, es zu versuchen.",
+      "confusion": "Clathrus ruber bildet ein geschlossenes rotes Gitter oder einen Käfig, nicht einzelne Arme, die sich von der Basis aus spreizen. Aseroe rubra hat an den Spitzen gegabelte Arme, die von einer Scheibe ausgehen. Phallus impudicus hat einen hohen weißen Stiel und eine schleimige olivfarbene Kappe, keine roten Arme. Mutinus caninus ist eine schlanke, unverzweigte rosa oder rote Säule.",
+      "notes": "Sobald die Arme ausgebreitet sind, fallen sie bald zusammen. In Mitteleuropa, auch in der Slowakei, ist die Art gebietsweise häufig, besonders auf Hackschnitzelmulch in Parks und Gärten.",
+      "names": [
+        "Krakenpilz",
+        "Tintenfisch-Gitterling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://de.wikipedia.org/wiki/Tintenfischpilz"
+      ],
+      "label": "Tintenfischpilz"
+    },
+    "en": {
+      "description": "A striking stinkhorn whose scarlet arms spread like an octopus or a starfish once they break out of a partly buried whitish egg. It is native to Australia and New Zealand and is now established in Europe, where it grows in leaf litter, bark mulch, lawns and at woodland edges. The mature fungus has a strong smell of rotting meat.",
+      "cap": "The mature fruitbody is 10–20 cm across, with 4–8 tapering, scarlet to deep pink-red arms 5–15 cm long that arise from a common base and spread outwards. The outer face of each arm is slightly paler and finely pitted; the inner face bears the gleba. The young fruitbody is a partly buried whitish to pale pinkish egg 2–4 cm across, sometimes up to 5 cm high, with a leathery, faintly spotted skin.",
+      "hymenium": "The spore mass (gleba) is a dark olive to nearly black, sticky slime on the inner (upper) face of the arms only. As it matures it is carried away by flies attracted to the rotting-meat smell. There are no gills or pores.",
+      "stipe": "There is no true stem. The arms arise from a short, pinkish, stem-like base that stays enclosed in a torn, sac-like whitish volva, often with brownish spots, and is attached to white mycelial cords.",
+      "flesh": "The flesh is spongy, fragile and pale, and soon collapses. The mature fungus smells strongly of rotting meat. At the young egg stage there is no distinctive taste.",
+      "sporePrint": "The spore print is olive-brown. The spores are smooth and ellipsoidal, 3.5–6 × 1.5–2 µm.",
+      "habitat": "It grows as a decomposer in leaf litter, bark mulch, lawns, pastures and at woodland edges, often after rain. In Britain it is found mainly from June to September, and later in the year further south on the European mainland. In Central Europe it fruits from May to November.",
+      "uses": "It is inedible. The mature fungus has a powerful smell of rotting meat and is not recommended as food. The young egg, once the gelatinous layer is removed, is sometimes eaten, like the eggs of other stinkhorns, but there is little reason to try it.",
+      "confusion": "Clathrus ruber forms a closed red lattice or cage, not a set of separate arms that spread from the base. Aseroe rubra has arms that fork at the tips and arise from a disc. Phallus impudicus has a tall white stem and a slimy olive cap, not red arms. Mutinus caninus is a slender, unbranched pink or red column.",
+      "notes": "Once the arms have spread they soon collapse. The species has become locally common in parts of Central Europe, including Slovakia, especially on wood-chip mulch in parks and gardens.",
+      "names": [
+        "Octopus Stinkhorn",
+        "Seastar Stinkhorn"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/clathrus-archeri.php",
+        "https://www.mushroomexpert.com/clathrus_archeri.html",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=112728",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=112728",
+        "https://api.gbif.org/v1/species/5239483",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://www.wikidata.org/wiki/Q1757951",
+        "https://botany.cz/cs/clathrus-archeri/",
+        "https://www.myko.cz/myko-atlas/Clathrus-archeri/",
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://en.wikipedia.org/wiki/Clathrus_archeri"
+      ],
+      "label": "Devil's Fingers"
+    },
+    "es": {
+      "description": "Un hongo faloideo llamativo cuyos brazos escarlata se abren como un pulpo o una estrella de mar al romper un huevo blanquecino parcialmente enterrado. Es originario de Australia y Nueva Zelanda y ya está establecido en Europa, donde crece en hojarasca, acolchado de corteza, céspedes y orlas de bosque. El hongo maduro desprende un fuerte olor a carne podrida.",
+      "cap": "El cuerpo fructífero maduro mide 10–20 cm de ancho y tiene 4–8 brazos atenuados, de escarlata a rojo rosado intenso, de 5–15 cm de largo, que nacen de una base común y se abren hacia fuera. La cara externa de cada brazo es algo más pálida y finamente punteada de hoyuelos; la cara interna lleva la gleba. El cuerpo joven es un huevo blanquecino a rosa pálido, parcialmente enterrado, de 2–4 cm de ancho, a veces de hasta 5 cm de alto, con una cubierta correosa, débilmente manchada.",
+      "hymenium": "La masa de esporas (gleba) es un mucílago viscoso, de oliva oscuro a casi negro, solo en la cara interna (superior) de los brazos. Al madurar se lo llevan las moscas atraídas por el olor a carne podrida. No hay láminas ni poros.",
+      "stipe": "No hay un verdadero pie. Los brazos nacen de una base corta, rosada, a modo de pie, que permanece encerrada en una volva blanquecina rasgada, en forma de saco, a menudo con manchas pardoáceas, y está unida a cordones miceliares blancos.",
+      "flesh": "La carne es esponjosa, frágil y pálida, y pronto se colapsa. El hongo maduro huele con fuerza a carne podrida. En el estado de huevo joven no tiene un sabor distintivo.",
+      "sporePrint": "La esporada es pardo olivácea. Las esporas son lisas y elipsoidales, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Crece como descomponedor en hojarasca, acolchado de corteza, céspedes, pastizales y orlas de bosque, a menudo tras la lluvia. En Gran Bretaña se encuentra sobre todo de junio a septiembre, y más al sur en el continente europeo también más tarde en el año. En Europa central fructifica de mayo a noviembre.",
+      "uses": "Es incomestible. El hongo maduro tiene un olor intenso a carne podrida y no se recomienda como alimento. El huevo joven, una vez retirada la capa gelatinosa, se come a veces, como los huevos de otros falos, pero hay poco motivo para probarlo.",
+      "confusion": "Clathrus ruber forma una reja o jaula roja cerrada, no un conjunto de brazos separados que se abren desde la base. Aseroe rubra tiene brazos bífidos en las puntas que nacen de un disco. Phallus impudicus tiene un pie alto y blanco y un sombrero viscoso oliváceo, no brazos rojos. Mutinus caninus es una columna rosa o roja, delgada y no ramificada.",
+      "notes": "Una vez abiertos los brazos, pronto se colapsan. En Europa central, incluida Eslovaquia, es localmente frecuente, sobre todo en el acolchado de astillas de parques y jardines.",
+      "names": [
+        "seta calamar",
+        "estrella roja"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135"
+      ],
+      "label": "dedos del diablo"
+    },
+    "et": {
+      "description": "Silmatorkav haisik, kelle helepunased harud levivad laiali nagu kaheksajalg või meritäht, kui nad murravad osaliselt maasse peidetud valkjas munast välja. Liik pärineb Austraaliast ja Uus-Meremaalt ning on nüüd Euroopas kinnistunud; ta kasvab lehevarises, kooremultšis, murudel ja metsaservades. Küps seen lõhnab tugevalt mädanenud liha järele.",
+      "cap": "Küps viljakeha on 10–20 cm lai ja sellel on 4–8 ahenevat, helepunast kuni sügavroosakas-punast haru pikkusega 5–15 cm, mis lähtuvad ühisest alusest ja laiali. Iga haru välispind on veidi kahvatum ja peenelt lohuline; sisepinnal on gleba. Noor viljakeha on osaliselt maasse peidetud valkjas kuni kahvaturoosa muna, 2–4 cm lai, mõnikord kuni 5 cm kõrge, nahkja, nõrgalt tähnilise kattega.",
+      "hymenium": "Eospuru (gleba) on tumeda oliivroheline kuni peaaegu must, kleepuv lima ainult harude sisemisel (ülemisel) küljel. Küpsedes kannavad selle ära kärbsed, keda meelitab mädanenud liha lõhn. Eoslehekesi ega torukesi ei ole.",
+      "stipe": "Tõelist jalga ei ole. Harud lähtuvad lühikesest, roosakast, jalataolisest alusest, mis jääb rebenenud, kotjasse valkjasse volvasse, sageli pruunikate tähnidega, ja on kinnitunud valgetele mütseeliväätele.",
+      "flesh": "Lihu on käsnjas, rabe ja kahvatu ning vajub peagi kokku. Küps seen lõhnab tugevalt mädanenud liha järele. Noore muna staadiumis ei ole tal erilist maitset.",
+      "sporePrint": "Eospulber on oliivpruun. Eosed on siledad ja ellipsoidse kujuga, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Ta kasvab lagundajana lehevarises, kooremultšis, murudel, karjamaadel ja metsaservades, sageli pärast vihma. Britis leidub teda peamiselt juunist septembrini, Euroopa mandril lõuna pool ka hiljem aastal. Kesk-Euroopas viljub ta maist novembrini.",
+      "uses": "Ta on söögikõlbmatu. Küpsel seenel on tugev mädanenud liha lõhn ja teda ei soovitata toiduks. Noort muna süüakse mõnikord pärast želeetaolise kihi eemaldamist, nagu teistegi haisikute mune, kuid selle proovimiseks on vähe põhjust.",
+      "confusion": "Clathrus ruber moodustab suletud punase võre või puuri, mitte eraldi harusid, mis laiali alusest. Aseroe rubra harud hargnevad tippudes ja lähtuvad kettast. Phallus impudicus'el on kõrge valge jalg ja limane oliivjas kübar, mitte punased harud. Mutinus caninus on sale, hargnemata roosa või punane sammas.",
+      "notes": "Kui harud on laiali, vajuvad nad peagi kokku. Kesk-Euroopas, ka Slovakkias, on liik kohati sage, eriti hakkepuidul parkides ja aedades.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "قارچ بدبوی چشمگیری که بازوهای سرخش چون هشت‌پا یا ستاره دریایی گسترده می‌شوند، همین که از تخم سفید مایل به خاکستریِ نیمه مدفون بیرون می‌آیند. زادگاه آن استرالیا و نیوزیلند است و اکنون در اروپا پایدار شده؛ در بستر برگ، مالچ پوست درخت، چمنزارها و کناره‌های جنگل می‌روید. قارچ بالغ بوی تند گوشت فاسد می‌دهد.",
+      "cap": "بدن میوه‌ای بالغ 10–20 سانتی‌متر پهنا دارد و دارای 4–8 بازوی باریک‌شونده، سرخ تا صورتی‌قرمز تیره به طول 5–15 سانتی‌متر است که از پایه‌ای مشترک برمی‌خیزند و به بیرون گسترده می‌شوند. رویه بیرونی هر بازو کمی رنگ‌پریده‌تر و با فرورفتگی‌های ریز است؛ رویه درونی گلبه را دارد. بدن میوه‌ای جوان تخمی سفید تا صورتی کم‌رنگ، نیمه مدفون، به پهنای 2–4 سانتی‌متر و گاه تا 5 سانتی‌متر بلندا است، با پوششی چرمی و اندکی لکه‌دار.",
+      "hymenium": "توده هاگ (گلبه) مایعی چسبناک، زیتونی تیره تا تقریباً سیاه، فقط روی رویه درونی (بالایی) بازوها است. با رسیدن، مگس‌هایی که بوی گوشت فاسد جذب‌شان کرده آن را می‌برند. تیغه یا منفذی نیست.",
+      "stipe": "ساقه حقیقی وجود ندارد. بازوها از پایه کوتاه، صورتی و ساقه‌مانند برمی‌خیزند که در وولوای پاره، کیسه‌مانند و سفید، اغلب با لکه‌های قهوه‌ای، باقی می‌ماند و به رشته‌های سفید میسلیوم متصل است.",
+      "flesh": "گوشت اسفنجی، شکننده و رنگ‌پریده است و به‌زودی فرومی‌پاشد. قارچ بالغ بوی تند گوشت فاسد می‌دهد. در مرحله تخم جوان طعم مشخصی ندارد.",
+      "sporePrint": "پودر هاگ قهوه‌ای زیتونی است. هاگ‌ها صاف و بیضوی‌اند، 3.5–6 × 1.5–2 میکرومتر.",
+      "habitat": "به‌عنوان تجزیه‌کننده در بستر برگ، مالچ پوست درخت، چمنزارها، چراگاه‌ها و کناره‌های جنگل می‌روید، اغلب پس از باران. در بریتانیا بیشتر از ژوئن تا سپتامبر دیده می‌شود و در جنوب‌تر قاره اروپا نیز دیرتر در سال. در اروپای مرکزی از مه تا نوامبر میوه می‌دهد.",
+      "uses": "خوراکی نیست. قارچ بالغ بوی شدید گوشت فاسد دارد و برای خوراک توصیه نمی‌شود. تخم جوان پس از برداشتن لایه ژلاتینی گاه خورده می‌شود، مانند تخم دیگر قارچ‌های بدبو، اما دلیل چندانی برای آزمودنش نیست.",
+      "confusion": "Clathrus ruber شبکه‌ای یا قفسی سرخ و بسته می‌سازد، نه مجموعه‌ای از بازوهای جدا که از پایه گسترده شوند. Aseroe rubra بازوهایی دوشاخه در نوک دارد که از یک دیسک برمی‌خیزند. Phallus impudicus ساقه‌ای بلند و سفید و کلاهی لزج و زیتونی دارد، نه بازوهای سرخ. Mutinus caninus ستونی باریک، بدون شاخه، صورتی یا سرخ است.",
+      "notes": "همین که بازوها گسترده شدند، به‌زودی فرومی‌پاشند. در اروپای مرکزی، از جمله اسلواکی، این گونه به‌طور محلی رایج است، به‌ویژه روی مالچ خرده‌چوب در پارک‌ها و باغ‌ها.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Näyttävä haisusieni, jonka tulenpunaiset haarat levittäytyvät kuin mustekala tai meritähti, kun ne puhkeavat osittain maahan uponneesta valkeahkosta munasta. Laji on kotoisin Australiasta ja Uudesta-Seelannista ja on nyt vakiintunut Euroopassa; se kasvaa lehtikarikkeessa, kuorikatteessa, nurmikoilla ja metsänreunoilla. Kypsä sieni haisee voimakkaasti mätänevältä lihalta.",
+      "cap": "Kypsä itiöemä on 10–20 cm leveä ja siinä on 4–8 kapenevaa, tulenpunaista tai syvän vaaleanpunapunertavaa haaraa, jotka ovat 5–15 cm pitkiä, lähtevät yhteisestä tyvestä ja levittäytyvät ulospäin. Kunkin haaran ulkopinta on hieman vaaleampi ja hienosti kuoppainen; sisäpinnalla on gleba. Nuori itiöemä on osittain maahan uponnut valkeahko tai vaaleanpunertava muna, 2–4 cm leveä, joskus jopa 5 cm korkea, ja sen pinta on nahkamainen ja heikosti täpläinen.",
+      "hymenium": "Itiömassa (gleba) on tummanoliivinvihreää tai lähes mustaa, tahmeaa limaa vain haarojen sisemmällä (ylemmällä) pinnalla. Kypsyessään kärpäset kuljettavat sen pois, houkuteltuina mätänevän lihan hajulla. Helttia tai pillistöä ei ole.",
+      "stipe": "Varsinaista jalkaa ei ole. Haarat lähtevät lyhyestä, vaaleanpunaisesta, jalkaa muistuttavasta tyvestä, joka jää repeytyneen, pussimaisen valkeahkon volvan sisään, usein ruskehtavin täplin, ja on kiinnittynyt valkoisiin rihmastojänteisiin.",
+      "flesh": "Malto on sienimäistä, haurasta ja vaaleaa ja luhistuu pian. Kypsä sieni haisee voimakkaasti mätänevältä lihalta. Nuoren munan vaiheessa sillä ei ole erityistä makua.",
+      "sporePrint": "Itiöpöly on oliivinruskeaa. Itiöt ovat sileitä ja ellipsoideja, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Se kasvaa lahottajana lehtikarikkeessa, kuorikatteessa, nurmikoilla, laitumilla ja metsänreunoilla, usein sateen jälkeen. Britanniassa sitä tavataan lähinnä kesäkuusta syyskuuhun, Euroopan mantereella etelämpänä myös myöhemmin vuodesta. Keski-Euroopassa se itiöi toukokuusta marraskuuhun.",
+      "uses": "Se on syötäväksi kelpaamaton. Kypsällä sienellä on voimakas mätänevän lihan haju, eikä sitä suositella ruoaksi. Nuori muna syödään joskus hyytelömäisen kerroksen poistamisen jälkeen, kuten muidenkin haisusienten munat, mutta sen kokeilemiseen on vähän syytä.",
+      "confusion": "Clathrus ruber muodostaa suljetun punaisen ristikon tai häkin, ei joukkoa erillisiä, tyvestä levittäytyviä haaroja. Aseroe rubra -lajilla haarat haarautuvat kärjistä ja lähtevät kiekosta. Phallus impudicus -lajilla on korkea valkoinen jalka ja limainen oliivinvihreä lakki, ei punaisia haaroja. Mutinus caninus on hoikka, haaraton vaaleanpunainen tai punainen pylväs.",
+      "notes": "Kun haarat ovat levittäytyneet, ne luhistuvat pian. Keski-Euroopassa, myös Slovakiassa, laji on paikoin yleinen, etenkin puuhakkeessa puistoissa ja puutarhoissa.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fr": {
+      "description": "Un clathre spectaculaire dont les bras écarlates s’écartent comme une pieuvre ou une étoile de mer une fois qu’ils ont rompu un œuf blanchâtre en partie enterré. L’espèce est originaire d’Australie et de Nouvelle-Zélande et est désormais établie en Europe, où elle pousse dans la litière de feuilles, le paillis d’écorce, les pelouses et en lisière de bois. Le champignon mûr dégage une forte odeur de viande pourrie.",
+      "cap": "Le carpophore mûr mesure 10–20 cm de large et porte 4–8 bras atténués, écarlates à rouge rosé foncé, longs de 5–15 cm, qui naissent d’une base commune et s’écartent vers l’extérieur. La face externe de chaque bras est un peu plus pâle et finement ponctuée de fossettes; la face interne porte la gléba. Le jeune carpophore est un œuf blanchâtre à rosâtre pâle, en partie enterré, large de 2–4 cm, parfois haut jusqu’à 5 cm, à enveloppe coriace, faiblement tachetée.",
+      "hymenium": "La masse sporifère (gléba) est un mucus visqueux, olivâtre foncé à presque noir, seulement sur la face interne (supérieure) des bras. En mûrissant, elle est emportée par les mouches attirées par l’odeur de viande pourrie. Il n’y a ni lames ni pores.",
+      "stipe": "Il n’y a pas de vrai stipe. Les bras naissent d’une base courte, rosâtre, en forme de pied, qui reste enfermée dans une volve blanchâtre déchirée, en sac, souvent tachetée de brun, et est attachée à des cordons mycéliens blancs.",
+      "flesh": "La chair est spongieuse, fragile et pâle, et s’affaisse bientôt. Le champignon mûr sent fortement la viande pourrie. Au stade de jeune œuf, il n’a pas de saveur particulière.",
+      "sporePrint": "La sporée est brun olivâtre. Les spores sont lisses et ellipsoïdes, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Il pousse en décomposeur dans la litière de feuilles, le paillis d’écorce, les pelouses, les pâturages et en lisière de bois, souvent après la pluie. En Grande-Bretagne, on le trouve surtout de juin à septembre, plus au sud sur le continent européen aussi plus tard dans l’année. En Europe centrale, il fructifie de mai à novembre.",
+      "uses": "Il est immangeable. Le champignon mûr a une forte odeur de viande pourrie et n’est pas recommandé comme aliment. Le jeune œuf, une fois la couche gélatineuse ôtée, est parfois consommé, comme les œufs des autres clathres et satyres, mais il y a peu de raisons de l’essayer.",
+      "confusion": "Clathrus ruber forme un treillis ou une cage rouge fermée, et non un ensemble de bras séparés qui s’écartent depuis la base. Aseroe rubra a des bras fourchus à l’extrémité, naissant d’un disque. Phallus impudicus a un long pied blanc et un chapeau visqueux olivâtre, et non des bras rouges. Mutinus caninus est une colonne rose ou rouge, mince et non ramifiée.",
+      "notes": "Une fois les bras écartés, ils s’affaissent bientôt. En Europe centrale, y compris en Slovaquie, l’espèce est localement fréquente, surtout sur le paillis de copeaux dans les parcs et les jardins.",
+      "names": [
+        "Doigts du diable",
+        "Pieuvre des bois",
+        "Anthurus étoilé"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://fr.wikipedia.org/wiki/Anthurus_d%27Archer"
+      ],
+      "label": "Anthurus d'Archer"
+    },
+    "he": {
+      "description": "פטרייה בולטת מקבוצת פטריות הריח, שזרועותיה האדומות נפרשות כמו תמנון או כוכב ים כשהן בוקעות מביצה לבנבנה הטמונה בחלקה באדמה. מוצאה מאוסטרליה ומניו זילנד, והיא מבוססת כיום באירופה, שם היא גדלה בשלכת עלים, בחיפוי קליפות, בדשא ובשולי יערות. לפטרייה הבשלה ריח חזק של בשר רקוב.",
+      "cap": "גוף הפרי הבשל רוחבו 10–20 ס\"מ, ולו 4–8 זרועות מתחדדות, אדומות־ארגמן עד ורוד־אדום עמוק, באורך 5–15 ס\"מ, היוצאות מבסיס משותף ונפרשות החוצה. הצד החיצוני של כל זרוע מעט חיוור יותר ומנוקד שקערוריות דקות; בצד הפנימי נמצאת הגלבה. גוף הפרי הצעיר הוא ביצה לבנבנה עד ורודה חיוורת, הטמונה בחלקה באדמה, ברוחב 2–4 ס\"מ, ולעיתים בגובה של עד 5 ס\"מ, עם מעטפת עורית ומנומרת קלות.",
+      "hymenium": "מסת הנבגים (גלבה) היא ריר דביק, זית כהה עד כמעט שחור, רק בצד הפנימי (העליון) של הזרועות. עם ההבשלה נושאים אותה זבובים הנמשכים לריח הבשר הרקוב. אין דפים ואין נקבים.",
+      "stipe": "אין גבעול אמיתי. הזרועות יוצאות מבסיס קצר, ורוד, דמוי גבעול, שנשאר כלוא בתוך וולווה לבנבנה קרועה, דמוית שק, לעיתים קרובות עם כתמים חומים, ומחובר לגדילי תפטיר לבנים.",
+      "flesh": "הבשר ספוגי, שביר וחיוור, וקורס במהרה. הפטרייה הבשלה מריחה חזק כבשר רקוב. בשלב הביצה הצעירה אין טעם מובהק.",
+      "sporePrint": "אבקת הנבגים חומה־זיתית. הנבגים חלקים ואליפסואידיים, 3.5–6 × 1.5–2 µm.",
+      "habitat": "היא גדלה כמפרקת בשלכת עלים, בחיפוי קליפות, בדשא, בשדות מרעה ובשולי יערות, לעיתים קרובות אחרי גשם. בבריטניה היא נמצאת בעיקר מיוני עד ספטמבר, ובדרום יותר ביבשת אירופה גם מאוחר יותר בשנה. במרכז אירופה היא מניבה ממאי עד נובמבר.",
+      "uses": "היא אינה אכילה. לפטרייה הבשלה ריח חזק של בשר רקוב, ואינה מומלצת למאכל. את הביצה הצעירה, לאחר הסרת השכבה הג’לטינית, אוכלים לפעמים, כמו ביצי פטריות ריח אחרות, אך יש מעט סיבה לנסות זאת.",
+      "confusion": "Clathrus ruber יוצר סריג או כלוב אדום סגור, ולא מערכת זרועות נפרדות שנפרשות מהבסיס. ל־Aseroe rubra זרועות מפוצלות בקצותיהן היוצאות מדיסקה. ל־Phallus impudicus גבעול לבן גבוה וכובע רירי זיתי, לא זרועות אדומות. Mutinus caninus הוא עמוד דק, לא מסועף, ורוד או אדום.",
+      "notes": "ברגע שהזרועות נפרשו, הן קורסות במהרה. במרכז אירופה, כולל בסלובקיה, המין שכיח מקומית, בעיקר על חיפוי שבבי עץ בפארקים ובגנים.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक उल्लेखनीय दुर्गन्धयुक्त कवक, जिसकी लाल भुजाएँ एक ऑक्टोपस या तारा मछली की तरह फैल जाती हैं जब वे आंशिक रूप से दबे सफ़ेद अंडे से निकलती हैं। यह ऑस्ट्रेलिया और न्यूज़ीलैंड का मूल निवासी है और अब यूरोप में स्थापित हो चुका है, जहाँ यह पत्तों के कूड़े, छाल की गीली घास, घास के मैदानों और वन किनारों पर उगता है। परिपक्व कवक में सड़ते मांस की तीव्र गंध होती है।",
+      "cap": "परिपक्व फलकाय 10–20 सेमी चौड़ा होता है, और उसमें 4–8 संकरी होती लाल से गहरी गुलाबी-लाल भुजाएँ 5–15 सेमी लंबी होती हैं, जो एक साझा आधार से निकलकर बाहर की ओर फैलती हैं। प्रत्येक भुजा का बाहरी तल थोड़ा फीका और महीन गड्ढेदार होता है; भीतरी तल पर ग्लेबा होता है। युवा फलकाय आंशिक रूप से दबा सफ़ेद से हल्का गुलाबी अंडा होता है, 2–4 सेमी चौड़ा, कभी-कभी 5 सेमी तक ऊँचा, चमड़े जैसे, हल्के धब्बेदार आवरण के साथ।",
+      "hymenium": "बीजाणु द्रव्य (ग्लेबा) केवल भुजाओं के भीतरी (ऊपरी) तल पर गहरा जैतूनी से लगभग काला, चिपचिपा श्लेष्म है। पकने पर सड़ते मांस की गंध से आकर्षित मक्खियाँ इसे ले जाती हैं। गिल या छिद्र नहीं होते।",
+      "stipe": "कोई वास्तविक डंठल नहीं होता। भुजाएँ एक छोटे, गुलाबी, डंठल जैसे आधार से निकलती हैं, जो फटे, थैले जैसे सफ़ेद वोल्वा में बंद रहता है, अक्सर भूरे धब्बों के साथ, और सफेद कवक तंतुओं से जुड़ा होता है।",
+      "flesh": "मांस स्पंजी, भंगुर और फीका होता है और शीघ्र ढह जाता है। परिपक्व कवक में सड़ते मांस की तीव्र गंध होती है। युवा अंडे की अवस्था में कोई विशेष स्वाद नहीं होता।",
+      "sporePrint": "बीजाणु चूर्ण जैतूनी-भूरा होता है। बीजाणु चिकने और दीर्घवृत्ताकार होते हैं, 3.5–6 × 1.5–2 µm।",
+      "habitat": "यह पत्तों के कूड़े, छाल की गीली घास, घास के मैदानों, चरागाहों और वन किनारों पर विघटक के रूप में उगता है, अक्सर वर्षा के बाद। ब्रिटेन में यह मुख्यतः जून से सितंबर तक पाया जाता है, और यूरोपीय मुख्यभूमि पर दक्षिण में वर्ष में बाद में भी। मध्य यूरोप में यह मई से नवंबर तक फलता है।",
+      "uses": "यह अखाद्य है। परिपक्व कवक में सड़ते मांस की तीव्र गंध होती है और इसे भोजन के रूप में अनुशंसित नहीं किया जाता। जिलेटिन जैसी परत हटाने के बाद युवा अंडा कभी-कभी खाया जाता है, अन्य दुर्गन्धयुक्त कवकों के अंडों की तरह, पर इसे आजमाने का अधिक कारण नहीं है।",
+      "confusion": "Clathrus ruber एक बंद लाल जाली या पिंजरा बनाता है, न कि आधार से फैली अलग-अलग भुजाओं का समूह। Aseroe rubra की भुजाएँ सिरों पर द्विशाखित होती हैं और एक चक्रिका से निकलती हैं। Phallus impudicus का लंबा सफ़ेद डंठल और चिपचिपा जैतूनी टोपी होती है, लाल भुजाएँ नहीं। Mutinus caninus एक पतला, अशाखित गुलाबी या लाल स्तंभ है।",
+      "notes": "भुजाएँ फैलने के शीघ्र बाद ढह जाती हैं। मध्य यूरोप में, स्लोवाकिया सहित, यह प्रजाति स्थानीय रूप से सामान्य है, विशेषकर उद्यानों और बगीचों की लकड़ी की गीली घास पर।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Upadljiva smrdljivka čije se grimizne krakove, nakon što probiju djelomično ukopano bjelkasto jaje, šire poput hobotnice ili morske zvijezde. Potječe iz Australije i Novog Zelanda i u Europi je već udomaćena; raste u lisnom otpadu, u malču od kore, na travnjacima i na rubovima šuma. Zrela gljiva jako miriše na trulo meso.",
+      "cap": "Zrelo plodište široko je 10–20 cm i ima 4–8 sužavajućih, grimiznih do intenzivno ružičasto-crvenih krakova dugih 5–15 cm, koji izrastaju iz zajedničke baze i šire se prema van. Vanjska strana svakog kraka nešto je svjetlija i fino jamkasta; na unutarnjoj strani je trosni sluz. Mlado plodište je djelomično ukopano bjelkasto do blijedoružičasto jaje širine 2–4 cm, ponekad visoko do 5 cm, s kožnatim, slabo pjegavim omotačem.",
+      "hymenium": "Trosna masa (gleba) je tamnoolivni do gotovo crni, ljepljivi sluz samo na unutarnjoj (gornjoj) strani krakova. Kako plodište dozrijeva, odnose ga muhe privučene mirisom trulog mesa. Listića ni cjevčica nema.",
+      "stipe": "Prave stručka nema. Krakovi izrastaju iz kratke, ružičaste, stručku slične baze, koja ostaje zatvorena u razderanom, vrećastom bjelkastom ovoju, često sa smeđkastim pjegama, i pričvršćena je na bijele micelijske vrpce.",
+      "flesh": "Meso je spužvasto, lomljivo i blijedo i brzo se urušava. Zrela gljiva jako miriše na trulo meso. U stadiju mladog jajeta nema osobita okusa.",
+      "sporePrint": "Otisak spora je maslinastosmeđ. Spore su glatke i elipsoidne, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Raste kao razlagač u lisnom otpadu, u malču od kore, na travnjacima, pašnjacima i na rubovima šuma, često nakon kiše. U Britaniji se nalazi uglavnom od lipnja do rujna, južnije na europskom kopnu i kasnije u godini. U Srednjoj Europi plodi od svibnja do studenoga.",
+      "uses": "Nije jestiva. Zrela gljiva ima snažan miris trulog mesa i ne preporučuje se za jelo. Mlado jaje se nakon uklanjanja sluzavog sloja ponekad jede, poput jaja drugih smrdljivki, ali ima malo razloga da se to pokušava.",
+      "confusion": "Clathrus ruber stvara zatvorenu crvenu rešetku ili kavez, a ne niz odvojenih krakova koji se šire od baze. Aseroe rubra ima krakove račvaste na vrhovima koji izrastaju s diska. Phallus impudicus ima visok bijeli stručak i sluzavi maslinasti klobuk, a ne crvene krakove. Mutinus caninus je vitak, nerazgranat ružičasti ili crveni stupić.",
+      "notes": "Kad se krakovi rašire, brzo se urušavaju. U Srednjoj Europi, uključujući Slovačku, mjestimice je česta, osobito na malču od drvene sječke u parkovima i vrtovima.",
+      "names": [],
+      "sourceUrls": [
+        "https://hr.wikipedia.org/wiki/Velika_polipovka"
+      ],
+      "label": "velika polipovka"
+    },
+    "hu": {
+      "description": "Feltűnő bűzös gomba, amelynek skarlátvörös karjai polipként vagy tengericsillagként terülnek szét, miután áttörik a részben a talajba süllyedt fehéres tojást. Ausztráliából és Új-Zélandról származik, és mára Európában meghonosodott; avarban, fakéregmulcson, gyepes felületeken és erdőszéleken nő. Az érett gomba erősen rothadó hús szagú.",
+      "cap": "Az érett termőtest 10–20 cm széles, és 4–8, 5–15 cm hosszú, keskenyedő, skarlátvörös vagy mély rózsaszínes-piros karja van, amelyek közös tőből indulnak és kifelé terülnek. Minden kar külső oldala kissé halványabb és finoman gödrös; a belső oldalon van a gleba. A fiatal termőtest részben a talajba süllyedt fehéres vagy halványrózsaszín tojás, 2–4 cm széles, néha akár 5 cm magas, bőrszerű, gyengén foltos burkolattal.",
+      "hymenium": "A spóratömeg (gleba) sötét olívzöldtől csaknem feketéig terjedő, ragadós nyálka kizárólag a karok belső (felső) oldalán. Éréskor a rothadó hús szagára érkező legyek hordják el. Lemezek vagy csövek nincsenek.",
+      "stipe": "Valódi tönkje nincs. A karok rövid, rózsaszínes, tönkszerű tőből indulnak, amely egy felszakadt, zsákos, fehéres volvában marad, gyakran barnás foltokkal, és fehér micéliumzsinórokhoz kapcsolódik.",
+      "flesh": "A hús szivacsos, törékeny és sápadt, és hamar összeesik. Az érett gomba erősen rothadó hús szagú. A fiatal tojás stádiumában nincs jellegzetes íze.",
+      "sporePrint": "A spórapor olívbarna. A spórák simák és ellipszoidok, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Lebontóként nő avarban, fakéregmulcson, gyepes felületeken, legelőkön és erdőszéleken, gyakran eső után. Nagy-Britanniában főként júniustól szeptemberig található, az európai szárazföldön délebbre az évben később is. Közép-Európában májustól novemberig terem.",
+      "uses": "Ehetetlen. Az érett gombának erős, rothadó húsra emlékeztető szaga van, és nem ajánlott étkezésre. A fiatal tojást a kocsonyás réteg eltávolítása után néha megeszik, más bűzös gombák tojásához hasonlóan, de kevés ok van kipróbálni.",
+      "confusion": "A Clathrus ruber zárt vörös rácsot vagy ketrecet alkot, nem a tőből szétterülő különálló karokat. Az Aseroe rubra karjai a csúcson villásak, és egy korongból indulnak. A Phallus impudicus magas fehér tönkkel és nyálkás olív színű kalappal rendelkezik, nem vörös karokkal. A Mutinus caninus karcsú, elágazás nélküli rózsaszín vagy vörös oszlop.",
+      "notes": "Amint a karok szétterültek, hamar összeesnek. Közép-Európában, köztük Szlovákiában, helyenként gyakori, különösen faapríték-mulcson parkokban és kertekben.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://hu.wikipedia.org/wiki/Tintahalgomba"
+      ],
+      "label": "tintahalgomba"
+    },
+    "id": {
+      "description": "Jamur berbau menyengat yang mencolok, yang lengan merahnya merentang seperti gurita atau bintang laut begitu mereka merobek telur keputihan yang sebagian tertanam. Asalnya dari Australia dan Selandia Baru dan kini sudah mapan di Eropa, tumbuh di serasah daun, mulsa kulit kayu, rumput, dan tepi hutan. Jamur dewasa berbau kuat seperti daging busuk.",
+      "cap": "Tubuh buah dewasa berukuran 10–20 cm lebarnya, dengan 4–8 lengan meruncing, merah tua hingga merah muda tua, sepanjang 5–15 cm, yang muncul dari pangkal bersama dan merentang ke luar. Sisi luar setiap lengan sedikit lebih pucat dan berlekuk halus; sisi dalam membawa gleba. Tubuh buah muda adalah telur keputihan hingga merah muda pucat yang sebagian tertanam, lebar 2–4 cm, kadang setinggi 5 cm, dengan kulit seperti kulit, berbintik lemah.",
+      "hymenium": "Massa spora (gleba) adalah lendir lengket, zaitun gelap hingga hampir hitam, hanya pada sisi dalam (atas) lengan. Saat matang, lendir itu diangkut lalat yang tertarik bau daging busuk. Tidak ada insang atau pori.",
+      "stipe": "Tidak ada batang sejati. Lengan muncul dari pangkal pendek, keunguan-merah muda, menyerupai batang, yang tetap terbungkus volva keputihan yang robek, berbentuk kantung, sering dengan bintik kecokelatan, dan melekat pada tali miselium putih.",
+      "flesh": "Dagingnya berongga seperti spons, rapuh, dan pucat, lalu cepat roboh. Jamur dewasa berbau kuat seperti daging busuk. Pada tahap telur muda tidak ada rasa yang khas.",
+      "sporePrint": "Serbuk spora berwarna cokelat zaitun. Spora licin dan elipsoidal, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Tumbuh sebagai pengurai di serasah daun, mulsa kulit kayu, rumput, padang penggembalaan, dan tepi hutan, sering setelah hujan. Di Britania ditemukan terutama dari Juni hingga September, dan lebih ke selatan di daratan Eropa juga kemudian dalam tahun. Di Eropa Tengah berbuah dari Mei hingga November.",
+      "uses": "Tidak dapat dimakan. Jamur dewasa berbau kuat seperti daging busuk dan tidak dianjurkan sebagai makanan. Telur muda, setelah lapisan agar-agar diangkat, kadang dimakan, seperti telur jamur berbau lain, tetapi sedikit alasan untuk mencobanya.",
+      "confusion": "Clathrus ruber membentuk kisi atau sangkar merah tertutup, bukan kumpulan lengan terpisah yang merentang dari pangkal. Aseroe rubra memiliki lengan bercabang di ujung yang muncul dari cakram. Phallus impudicus memiliki batang putih yang tinggi dan tudung berlendir zaitun, bukan lengan merah. Mutinus caninus adalah tiang merah muda atau merah yang ramping dan tidak bercabang.",
+      "notes": "Begitu lengan merentang, mereka segera roboh. Di Eropa Tengah, termasuk Slowakia, spesies ini setempat umum, terutama pada mulsa serpihan kayu di taman dan kebun.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un clatro appariscente le cui braccia scarlatte si aprono come un polpo o una stella marina quando rompono un uovo biancastro in parte interrato. È originario di Australia e Nuova Zelanda ed è ormai insediato in Europa, dove cresce nella lettiera di foglie, nel pacciame di corteccia, sui prati e ai margini dei boschi. Il fungo maturo ha un forte odore di carne in putrefazione.",
+      "cap": "Il carpoforo maturo è largo 10–20 cm e ha 4–8 braccia attenuate, scarlatte o rosso-rosate scure, lunghe 5–15 cm, che nascono da una base comune e si aprono verso l’esterno. La faccia esterna di ciascun braccio è un po’ più chiara e finemente foveolata; quella interna porta la gleba. Il giovane carpoforo è un uovo biancastro o rosa pallido, in parte interrato, largo 2–4 cm, talvolta alto fino a 5 cm, con involucro coriaceo, debolmente macchiato.",
+      "hymenium": "La massa sporale (gleba) è un muco viscoso, da oliva scuro a quasi nero, soltanto sulla faccia interna (superiore) delle braccia. Con la maturazione viene asportata dalle mosche attratte dall’odore di carne in putrefazione. Non vi sono lamelle né pori.",
+      "stipe": "Non c’è un vero gambo. Le braccia nascono da una base breve, rosata, a forma di gambo, che resta racchiusa in una volva biancastra lacerata, a sacco, spesso con macchie brunastre, ed è attaccata a cordoni miceliali bianchi.",
+      "flesh": "La carne è spugnosa, fragile e pallida, e presto collassa. Il fungo maturo odora fortemente di carne in putrefazione. Nello stadio di uovo giovane non ha un sapore distintivo.",
+      "sporePrint": "La sporata è bruno-olivacea. Le spore sono lisce ed ellissoidali, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Cresce come decompositore nella lettiera di foglie, nel pacciame di corteccia, sui prati, nei pascoli e ai margini dei boschi, spesso dopo la pioggia. In Gran Bretagna si trova soprattutto da giugno a settembre, e più a sud sul continente europeo anche più tardi nell’anno. Nell’Europa centrale fruttifica da maggio a novembre.",
+      "uses": "È immangiabile. Il fungo maturo ha un forte odore di carne in putrefazione e non è raccomandato come cibo. L’uovo giovane, una volta tolta la fascia gelatinosa, è talvolta mangiato, come le uova di altri faloidi, ma ci sono poche ragioni per provarlo.",
+      "confusion": "Clathrus ruber forma un reticolo o una gabbia rossa chiusa, non un insieme di braccia separate che si aprono dalla base. Aseroe rubra ha braccia biforcute all’apice, che nascono da un disco. Phallus impudicus ha un gambo alto e bianco e un cappello viscido olivaceo, non braccia rosse. Mutinus caninus è una colonna rosa o rossa, slanciata e non ramificata.",
+      "notes": "Una volta aperte le braccia, presto collassano. Nell’Europa centrale, inclusa la Slovacchia, è localmente frequente, soprattutto sul pacciame di cippato in parchi e giardini.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "地中に半分埋まった白っぽい卵を破って出てくると、真っ赤な腕がタコやヒトデのように開く、目を引く悪臭菌である。オーストラリアとニュージーランド原産で、いまではヨーロッパに定着し、落葉、樹皮マルチ、芝生、林縁に生じる。成熟した子実体は腐った肉のような強い臭いを放つ。",
+      "cap": "成熟した子実体は幅 10–20 cm で、共同の基部から外へ開く、先細りの深紅から濃いピンク赤色の腕を 4–8 本持ち、長さは 5–15 cm である。各腕の外面はやや淡く、細かい窪みがあり、内面にグレバがある。若い子実体は半分埋まった白〜淡桃色の卵で、幅 2–4 cm、ときに高さ 5 cm に達し、革質でわずかに斑がある外皮を持つ。",
+      "hymenium": "胞子塊（グレバ）は濃オリーブ色からほぼ黒色の粘液で、腕の内面（上面）だけにある。成熟すると、腐った肉の臭いに集まるハエが運び去る。ひだも管孔もない。",
+      "stipe": "真の柄はない。腕は短い淡紅色の柄状の基部から生じ、その基部は破れたいぼ袋状の白いボルバに包まれ、しばしば褐色の斑があり、白い菌糸索につながる。",
+      "flesh": "肉は海綿質で脆く淡色で、すぐに崩れる。成熟した子実体は腐った肉のような強い臭いを放つ。若い卵の段階では特有の味はない。",
+      "sporePrint": "胞子紋はオリーブ褐色。胞子は平滑で楕円形、3.5–6 × 1.5–2 µm。",
+      "habitat": "落葉、樹皮マルチ、芝生、牧草地、林縁で分解者として生じ、しばしば雨のあとに出る。イギリスでは主に六月から九月に見られ、ヨーロッパ大陸のより南では年の後半にも出る。中部ヨーロッパでは五月から十一月に発生する。",
+      "uses": "食用にはならない。成熟した子実体は腐った肉のような強い臭いがあり、食用には勧められない。若い卵はゼラチン質の層を除いたあと、他の悪臭菌の卵と同様に食べられることもあるが、試す理由はほとんどない。",
+      "confusion": "Clathrus ruber は基部から開く別々の腕ではなく、閉じた赤い格子または籠をつくる。Aseroe rubra は先端が二又に分かれ、円盤から出る腕を持つ。Phallus impudicus は高い白い柄と粘るオリーブ色の傘を持ち、赤い腕はない。Mutinus caninus は細く、分枝しないピンクまたは赤い柱である。",
+      "notes": "腕が開くとすぐに崩れる。中部ヨーロッパ、スロバキアを含む地域では、とくに公園や庭のウッドチップ上で局所的にふつうである。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "반쯤 묻힌 흰 알을 깨고 나오면 진홍색 팔이 문어나 불가사리처럼 벌어지는, 눈에 띄는 악취버섯이다. 오스트레일리아와 뉴질랜드가 원산지이며 지금은 유럽에 정착했고, 낙엽, 나무껍질 멀치, 잔디밭, 숲 가장자리에서 난다. 성숙한 자실체는 썩은 고기 같은 강한 냄새가 난다.",
+      "cap": "성숙한 자실체는 너비 10–20 cm 이며, 공통 기부에서 바깥으로 벌어지는 가늘어지는 진홍에서 짙은 분홍빨간색 팔 4–8 개를 가지며, 길이는 5–15 cm 이다. 각 팔의 바깥면은 조금 더 옅고 잔잔한 홈이 있으며, 안쪽에 글레바가 있다. 어린 자실체는 반쯤 묻힌 흰빛에서 옅은 분홍의 알로, 너비 2–4 cm, 때로는 높이 5 cm 에 이르며, 가죽질이고 약하게 얼룩진 껍질을 갖는다.",
+      "hymenium": "포자 덩어리(글레바)는 짙은 올리브색에서 거의 검은색의 끈적한 점액으로, 팔의 안쪽(위쪽) 면에만 있다. 성숙하면 썩은 고기 냄새에 이끌린 파리가 가져간다. 주름살이나 관공은 없다.",
+      "stipe": "진짜 자루는 없다. 팔은 짧고 분홍빛의 자루 같은 기부에서 나오며, 그 기부는 찢어진 주머니 모양의 흰 볼바에 싸여 있고, 흔히 갈색 얼룩이 있으며 흰 균사 다발에 붙는다.",
+      "flesh": "살은 해면질이고 부서지기 쉬우며 옅고, 곧 무너진다. 성숙한 자실체는 썩은 고기 같은 강한 냄새가 난다. 어린 알 단계에서는 뚜렷한 맛이 없다.",
+      "sporePrint": "포자무늬는 올리브갈색이다. 포자는 매끄럽고 타원형이며, 3.5–6 × 1.5–2 µm이다.",
+      "habitat": "낙엽, 나무껍질 멀치, 잔디밭, 목초지, 숲 가장자리에서 분해자로 자라며, 흔히 비 온 뒤에 난다. 영국에서는 주로 유월부터 구월까지 보이며, 유럽 대륙의 더 남쪽에서는 해의 늦은 시기에도 난다. 중부 유럽에서는 오월부터 십일월까지 발생한다.",
+      "uses": "식용할 수 없다. 성숙한 자실체는 썩은 고기 같은 강한 냄새가 나며 음식으로 권하지 않는다. 어린 알은 젤라틴층을 제거한 뒤 다른 악취버섯의 알처럼 가끔 먹기도 하지만, 시험해 볼 이유는 거의 없다.",
+      "confusion": "Clathrus ruber 는 기부에서 벌어지는 따로따로의 팔이 아니라, 닫힌 붉은 격자 또는 우리를 이룬다. Aseroe rubra 는 끝이 두 갈래로 갈라지고 원반에서 나오는 팔을 가진다. Phallus impudicus 는 높고 흰 자루와 점액질의 올리브색 갓을 가지며 붉은 팔은 없다. Mutinus caninus 는 가늘고 가지치지 않은 분홍 또는 붉은 기둥이다.",
+      "notes": "팔이 벌어지면 곧 무너진다. 중부 유럽, 슬로바키아를 포함하여, 특히 공원과 정원의 나무 칩 멀치 위에서 국지적으로 흔하다.",
+      "names": [
+        "바다말미잘버섯"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://ko.wikipedia.org/wiki/%EB%B0%94%EB%8B%A4%EB%A7%90%EB%AF%B8%EC%9E%98%EB%B2%84%EC%84%AF"
+      ],
+      "label": "꽃바구니버섯"
+    },
+    "lt": {
+      "description": "Įspūdingas smirdžius, kurio skaisčiai raudonos šakos išsiskleidžia tarsi aštuonkojis ar jūros žvaigždė, kai prasiveržia iš iš dalies įkastame balkšvame kiaušinyje. Rūšis kilusi iš Australijos ir Naujosios Zelandijos ir dabar įsitvirtinusi Europoje; auga lapų paklotėje, žievės mulče, vejose ir miško pakraščiuose. Prinokęs grybas stipriai kvepia pūvančia mėsa.",
+      "cap": "Prinokęs vaisiakūnis yra 10–20 cm pločio ir turi 4–8 smailėjančias, skaisčiai raudonas iki sodriai rožinės raudonos šakas, 5–15 cm ilgio, kurios kyla iš bendro pamato ir skleidžiasi į šalis. Kiekvienos šakos išorinė pusė yra kiek šviesesnė ir smulkiai duobėta; vidinėje pusėje yra gleba. Jaunas vaisiakūnis – tai iš dalies įkastas balkšvas ar blankiai rožinis kiaušinis, 2–4 cm pločio, kartais iki 5 cm aukščio, su odiška, silpnai dėmėta odele.",
+      "hymenium": "Sporų masė (gleba) yra tamsiai alyvinė iki beveik juoda, lipni gleivė tik vidinėje (viršutinėje) šakų pusėje. Prinokusią ją nuneša musės, kurias vilioja pūvančios mėsos kvapas. Lakštelių ar vamzdelių nėra.",
+      "stipe": "Tikro koto nėra. Šakos kyla iš trumpo, rausvo, kotą primenančio pamato, kuris lieka įtrūkusioje, maišelio pavidalo balkšvoje volvoje, dažnai su rusvomis dėmėmis, ir yra prikibęs prie baltų grybienos virvelių.",
+      "flesh": "Mėsa yra kempinėta, trapi ir blanki ir greitai subliūkšta. Prinokęs grybas stipriai kvepia pūvančia mėsa. Jauno kiaušinio stadijoje jis neturi ryškaus skonio.",
+      "sporePrint": "Sporų milteliai yra alyvinės rudos spalvos. Sporos lygios ir elipsoidinės, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Auga kaip skaidytojas lapų paklotėje, žievės mulče, vejose, ganyklose ir miško pakraščiuose, dažnai po lietaus. Britanijoje aptinkamas daugiausia nuo birželio iki rugsėjo, piečiau Europos žemyne ir vėliau metais. Vidurio Europoje dera nuo gegužės iki lapkričio.",
+      "uses": "Jis nevalgomas. Prinokęs grybas stipriai kvepia pūvančia mėsa ir nėra rekomenduojamas maistui. Jaunas kiaušinis, pašalinus želė pavidalo sluoksnį, kartais valgomas, kaip ir kitų smirdžių kiaušiniai, bet nėra daug priežasčių jo ragauti.",
+      "confusion": "Clathrus ruber sudaro uždarą raudoną grotelę arba narvą, o ne atskirų šakų rinkinį, skleidžiantįsi nuo pamato. Aseroe rubra šakos viršūnėse šakojasi ir kyla iš disko. Phallus impudicus turi aukštą baltą kotą ir gleivėtą alyvinę kepurėlę, o ne raudonas šakas. Mutinus caninus yra lieknas, nešakotas rožinis arba raudonas stulpelis.",
+      "notes": "Kai šakos išsiskleidžia, jos greitai subliūkšta. Vidurio Europoje, taip pat Slovakijoje, rūšis vietomis dažna, ypač medienos skiedrų mulče parkuose ir soduose.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135"
+      ],
+      "label": "Arčerio tinklagrybis"
+    },
+    "lv": {
+      "description": "Iespaidīga smirdīgā sēne, kuras koši sarkanās staras izplēšas kā astoņkājis vai jūras zvaigzne, kad tās izlaužas no daļēji ierakta bālgana olšūnas. Suga ir cēlusies no Austrālijas un Jaunzēlandes un tagad ir nostiprinājusies Eiropā; tā aug lapu pakaišos, mizas mulčā, zālienos un meža malās. Nobriedusi sēne stipri smaržo pēc pūstošas gaļas.",
+      "cap": "Nobriedušais augļķermenis ir 10–20 cm plats un tam ir 4–8 sašaurinātas, koši sarkanas līdz dziļi sārti sarkanas staras 5–15 cm garumā, kas iziet no kopīgas pamatnes un izplešas uz āru. Katra stara ārējā puse ir nedaudz gaišāka un sīki bedrītaina; iekšējā pusē ir gleba. Jaunais augļķermenis ir daļēji ierakta bālgans līdz gaiši sārts oliņš, 2–4 cm plats, dažreiz līdz 5 cm augsts, ar ādainu, vāji plankumainu apvalku.",
+      "hymenium": "Sporu masa (gleba) ir tumši olīvzaļa līdz gandrīz melna, lipīga gļota tikai staru iekšējā (augšējā) pusē. Nobriestot to aiznes mušas, ko pievilina pūstošas gaļas smaka. Lapiņu vai stobriņu nav.",
+      "stipe": "Īsta kātiņa nav. Staras iziet no īsas, sārtas, kātiņam līdzīgas pamatnes, kas paliek ieplēstā, maisveida bālganā volvā, bieži ar brūnganiem plankumiem, un ir piestiprināta pie baltām micēlija auklām.",
+      "flesh": "Mīkstums ir sūkļveida, trausls un bāls un drīz sabrūk. Nobriedusi sēne stipri smaržo pēc pūstošas gaļas. Jaunā oliņa stadijā tai nav izteiktas garšas.",
+      "sporePrint": "Sporu putekļi ir olīvbrūni. Sporas ir gludas un elipsoidālas, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Tā aug kā sadalītājs lapu pakaišos, mizas mulčā, zālienos, ganībās un meža malās, bieži pēc lietus. Britānijā to atrod galvenokārt no jūnija līdz septembrim, tālāk uz dienvidiem Eiropas kontinentā arī vēlāk gadā. Viduseiropā tā augļo no maija līdz novembrim.",
+      "uses": "Tā nav ēdama. Nobriedušajai sēnei ir stipra pūstošas gaļas smaka, un to neiesaka ēst. Jauno oliņu pēc želejveida slāņa noņemšanas dažreiz ēd, tāpat kā citu smirdīgo sēņu oliņas, bet ir maz iemeslu to izmēģināt.",
+      "confusion": "Clathrus ruber veido slēgtu sarkanu resti vai būrīti, nevis atsevišķu staru kopu, kas izplešas no pamatnes. Aseroe rubra staras gali ir sazaroti un iziet no diska. Phallus impudicus ir augsts balts kātiņš un gļotaina olīvzaļa cepurīte, nevis sarkanas staras. Mutinus caninus ir slaids, nesazarots sārts vai sarkans stabiņš.",
+      "notes": "Kad staras ir izpletās, tās drīz sabrūk. Viduseiropā, arī Slovākijā, suga vietām ir bieža, īpaši šķeldu mulčā parkos un dārzos.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135"
+      ],
+      "label": "Arčera tausteklene"
+    },
+    "nl": {
+      "description": "Een opvallende stinkzwam waarvan de scharlaken armen zich als een inktvis of zeester spreiden zodra ze uit een deels begraven witachtig ei breken. De soort komt oorspronkelijk uit Australië en Nieuw-Zeeland en is nu in Europa ingeburgerd; ze groeit in bladstrooisel, schorsmulch, op gazons en aan bosranden. De rijpe zwam ruikt sterk naar rottend vlees.",
+      "cap": "Het rijpe vruchtlichaam is 10–20 cm breed en heeft 4–8 toelopende, scharlaken tot diep roze-rode armen van 5–15 cm lang, die vanuit een gemeenschappelijke basis naar buiten spreiden. De buitenkant van elke arm is iets bleker en fijn putjesachtig; de binnenkant draagt de gleba. Het jonge vruchtlichaam is een deels begraven witachtig tot vaalroze ei van 2–4 cm breed, soms tot 5 cm hoog, met een leerachtige, licht gevlekte huid.",
+      "hymenium": "De sporenmassa (gleba) is een donkerolijfgroen tot bijna zwart, kleverig slijm alleen op de binnenste (bovenste) zijde van de armen. Bij het rijpen wordt het weggedragen door vliegen die op de geur van rottend vlees afkomen. Lamellen of buisjes ontbreken.",
+      "stipe": "Er is geen echte steel. De armen ontspringen aan een korte, roze, steelachtige basis die in een gescheurde, zakvormige witachtige volva blijft, vaak met bruinachtige vlekken, en vastzit aan witte myceliumstrengen.",
+      "flesh": "Het vlees is sponsachtig, broos en bleek en stort spoedig in. De rijpe zwam ruikt sterk naar rottend vlees. In het stadium van het jonge ei is er geen duidelijke smaak.",
+      "sporePrint": "Het sporenpoeder is olijfbruin. De sporen zijn glad en ellipsoïd, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Ze groeit als afbreker in bladstrooisel, schorsmulch, op gazons, weiden en aan bosranden, vaak na regen. In Groot-Brittannië wordt ze vooral van juni tot september gevonden, zuidelijker op het Europese vasteland ook later in het jaar. In Midden-Europa vrucht ze van mei tot november.",
+      "uses": "Ze is oneetbaar. De rijpe zwam heeft een sterke geur van rottend vlees en wordt niet als voedsel aanbevolen. Het jonge ei wordt, nadat de gelatineuze laag is verwijderd, soms gegeten, net als de eieren van andere stinkzwammen, maar er is weinig reden om het te proberen.",
+      "confusion": "Clathrus ruber vormt een gesloten rood latwerk of kooi, geen reeks aparte armen die zich vanuit de basis spreiden. Aseroe rubra heeft armen die aan de toppen vorken en van een schijf uitgaan. Phallus impudicus heeft een hoge witte steel en een slijmerige olijfkleurige hoed, geen rode armen. Mutinus caninus is een slanke, onvertakte roze of rode zuil.",
+      "notes": "Zodra de armen zijn uitgespreid, storten ze spoedig in. In Midden-Europa, ook in Slowakije, is de soort plaatselijk algemeen, vooral op houtsnippers in parken en tuinen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://nl.wikipedia.org/wiki/Inktviszwam"
+      ],
+      "label": "Inktviszwam"
+    },
+    "no": {
+      "description": "En iøynefallende stinksopp hvis skarlagensrøde armer sprer seg som en blekksprut eller en sjøstjerne når de bryter ut av et delvis nedgravd hvitaktig egg. Den stammer fra Australia og New Zealand og er nå etablert i Europa; den vokser i løvstrø, barkflis, på plener og i skogkanter. Den modne soppen lukter sterkt av råtnende kjøtt.",
+      "cap": "Den modne fruktlegemen er 10–20 cm bred og har 4–8 avsmalnende, skarlagensrøde til dypt rosa-røde armer som er 5–15 cm lange, utgår fra en felles basis og sprer seg utover. Utsiden av hver arm er noe blekere og fint gropete; innsiden bærer glebaen. Den unge fruktlegemen er et delvis nedgravd hvitaktig til blekrosa egg, 2–4 cm bredt, noen ganger opptil 5 cm høyt, med et læraktig, svakt flekket hylster.",
+      "hymenium": "Sporemassen (glebaen) er et mørkeolivengrønt til nesten svart, klebrig slim bare på armenes indre (øvre) side. Etter hvert som den modnes, bæres den bort av fluer som tiltrekkes av lukten av råtnende kjøtt. Skiver eller rør mangler.",
+      "stipe": "Det finnes ingen ekte stilk. Armene utgår fra en kort, rosa, stilklignende basis som forblir innsluttet i en opprevet, sekkformet hvitaktig volva, ofte med brunlige flekker, og er festet til hvite mycelstrenger.",
+      "flesh": "Kjøttet er svampaktig, skjørt og blekt og faller snart sammen. Den modne soppen lukter sterkt av råtnende kjøtt. I stadiet som ungt egg har den ingen særlig smak.",
+      "sporePrint": "Sporepulveret er olivenbrunt. Sporene er glatte og ellipsoide, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Den vokser som nedbryter i løvstrø, barkflis, på plener, beitemarker og i skogkanter, ofte etter regn. I Storbritannia finnes den hovedsakelig fra juni til september, lenger sør på det europeiske fastlandet også senere på året. I Sentral-Europa frukter den fra mai til november.",
+      "uses": "Den er uspiselig. Den modne soppen har en kraftig lukt av råtnende kjøtt og anbefales ikke som mat. Det unge egget spises noen ganger når det gelatinøse laget er fjernet, som eggene hos andre stinksopper, men det er liten grunn til å prøve det.",
+      "confusion": "Clathrus ruber danner et lukket rødt gitter eller bur, ikke et sett atskilte armer som sprer seg fra basis. Aseroe rubra har armer som kløves i spissene og utgår fra en skive. Phallus impudicus har en høy hvit stilk og en slimete olivenfarget hatt, ikke røde armer. Mutinus caninus er en slank, uforgrenet rosa eller rød søyle.",
+      "notes": "Når armene er spredt, faller de snart sammen. I Sentral-Europa, også i Slovakia, er arten stedvis vanlig, særlig på flis i parker og hager.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames"
+      ],
+      "label": "blekksprutsopp"
+    },
+    "pl": {
+      "description": "Efektowny sromotnik, którego szkarłatne ramiona rozchylają się jak ośmiornica lub rozgwiazda, gdy przebiją częściowo zagłębione biaława jajo. Pochodzi z Australii i Nowej Zelandii, a w Europie jest już zadomowiony; rośnie w ściółce liściowej, w korze ogrodowej, na trawnikach i na skrajach lasów. Dojrzały grzyb silnie pachnie gnijącym mięsem.",
+      "cap": "Dojrzały owocnik ma 10–20 cm średnicy i 4–8 zwężających się, szkarłatnych do intensywnie różowoczerwonych ramion długości 5–15 cm, które wyrastają ze wspólnej podstawy i rozchodzą się na boki. Zewnętrzna strona każdego ramienia jest nieco jaśniejsza i drobno dołkowana; na stronie wewnętrznej znajduje się gleba. Młody owocnik to częściowo zagłębione biaława do bladoróżowego jajo o szerokości 2–4 cm, czasem do 5 cm wysokości, o skórzastej, słabo plamistej osłonie.",
+      "hymenium": "Masa zarodnikowa (gleba) to ciemnooliwkowy do niemal czarnego, lepki śluz wyłącznie na wewnętrznej (górnej) stronie ramion. W miarę dojrzewania znoszą go muchy zwabione zapachem gnijącego mięsa. Blaszek ani rurek nie ma.",
+      "stipe": "Prawdziwego trzonu nie ma. Ramiona wyrastają z krótkiej, różowawej, trzonowatej podstawy, która pozostaje zamknięta w rozerwanej, workowatej białawej pochwie, często z brązowawymi plamami, i jest przyrośnięta do białych sznurów grzybni.",
+      "flesh": "Miąższ jest gąbczasty, kruchy i blady i szybko się zapada. Dojrzały grzyb silnie pachnie gnijącym mięsem. W stadium młodego jaja nie ma wyraźnego smaku.",
+      "sporePrint": "Wysyp zarodników jest oliwkowobrązowy. Zarodniki są gładkie i elipsoidalne, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Rośnie jako saprotrof w ściółce liściowej, w korze ogrodowej, na trawnikach, pastwiskach i na skrajach lasów, często po deszczu. W Wielkiej Brytanii występuje głównie od czerwca do września, dalej na południu europejskiego lądu także później w roku. W Europie Środkowej owocniki pojawiają się od maja do listopada.",
+      "uses": "Jest niejadalny. Dojrzały grzyb ma silny zapach gnijącego mięsa i nie jest polecany do jedzenia. Młode jajo, po usunięciu galaretowatej warstwy, bywa spożywane, podobnie jak jaja innych sromotników, ale niewiele przemawia za tym, by je próbować.",
+      "confusion": "Clathrus ruber tworzy zamkniętą czerwoną kratę albo klatkę, a nie zespół osobnych ramion rozchodzących się od podstawy. Aseroe rubra ma ramiona rozwidlone na końcach i wyrastające z tarczki. Phallus impudicus ma wysoki biały trzon i śluzowaty oliwkowy kapelusz, a nie czerwone ramiona. Mutinus caninus to smukły, nierozgałęziony różowy lub czerwony słupek.",
+      "notes": "Gdy ramiona się rozchylą, szybko się zapadają. W Europie Środkowej, w tym na Słowacji, bywa miejscami częsty, zwłaszcza na ściółce z zrębków w parkach i ogrodach.",
+      "names": [
+        "kwiatowiec australijski"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://pl.wikipedia.org/wiki/Okratek_australijski"
+      ],
+      "label": "okratek australijski"
+    },
+    "pt": {
+      "description": "Um fungo faloide marcante cujos braços escarlates se abrem como um polvo ou uma estrela-do-mar quando rompem um ovo esbranquiçado parcialmente enterrado. É nativo da Austrália e da Nova Zelândia e está agora estabelecido na Europa, onde cresce na folhada, em cobertura de casca, em relvados e à orla dos bosques. O fungo maduro tem um forte cheiro a carne em decomposição.",
+      "cap": "O corpo frutífero maduro tem 10–20 cm de largura e possui 4–8 braços afilados, escarlates a vermelho-rosa intenso, com 5–15 cm de comprimento, que nascem de uma base comum e se abrem para fora. A face externa de cada braço é um pouco mais pálida e finamente alveolada; a face interna leva a gleba. O corpo jovem é um ovo esbranquiçado a rosa-pálido, parcialmente enterrado, com 2–4 cm de largura, por vezes até 5 cm de altura, com invólucro coriáceo, ténue e manchado.",
+      "hymenium": "A massa de esporos (gleba) é um muco pegajoso, de oliva-escuro a quase negro, só na face interna (superior) dos braços. À medida que amadurece, é levada pelas moscas atraídas pelo cheiro a carne em decomposição. Não há lâminas nem poros.",
+      "stipe": "Não há um pé verdadeiro. Os braços nascem de uma base curta, rosada, semelhante a um pé, que permanece encerrada numa volva esbranquiçada rasgada, em forma de saco, muitas vezes com manchas acastanhadas, e está ligada a cordões miceliais brancos.",
+      "flesh": "A carne é esponjosa, frágil e pálida, e depressa colapsa. O fungo maduro cheira fortemente a carne em decomposição. No estádio de ovo jovem não tem um sabor distinto.",
+      "sporePrint": "A esporada é pardo-olivácea. Os esporos são lisos e elipsoidais, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Cresce como decompositor na folhada, em cobertura de casca, em relvados, pastagens e à orla dos bosques, muitas vezes após a chuva. Na Grã-Bretanha encontra-se sobretudo de junho a setembro, e mais a sul no continente europeu também mais tarde no ano. Na Europa Central frutifica de maio a novembro.",
+      "uses": "É incomestível. O fungo maduro tem um cheiro forte a carne em decomposição e não é recomendado como alimento. O ovo jovem, depois de retirada a camada gelatinosa, é por vezes comido, como os ovos de outros falos, mas há poucas razões para o experimentar.",
+      "confusion": "Clathrus ruber forma uma grade ou gaiola vermelha fechada, e não um conjunto de braços separados que se abrem a partir da base. Aseroe rubra tem braços bífidos nas pontas, que nascem de um disco. Phallus impudicus tem um pé alto e branco e um chapéu viscoso oliváceo, e não braços vermelhos. Mutinus caninus é uma coluna rosa ou vermelha, delgada e não ramificada.",
+      "notes": "Uma vez abertos os braços, depressa colapsam. Na Europa Central, incluindo a Eslováquia, é localmente frequente, sobretudo na cobertura de aparas de madeira em parques e jardins.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă faloidă izbitoare, ale cărei brațe stacojii se deschid ca o caracatiță sau o stea de mare odată ce sparg un ou albicios, parțial îngropat. Este originară din Australia și Noua Zeelandă și este acum stabilită în Europa, unde crește în litieră de frunze, mulci de scoarță, pe peluze și la marginea pădurilor. Ciuperca matură are un miros puternic de carne în putrefacție.",
+      "cap": "Corpul de fructificație matur are 10–20 cm lățime și 4–8 brațe îngustate, stacojii până la roșu-roz intens, lungi de 5–15 cm, care pornesc dintr-o bază comună și se deschid spre exterior. Fața exterioară a fiecărui braț este puțin mai palidă și fin alveolată; fața interioară poartă gleba. Corpul tânăr este un ou albicios până la roz pal, parțial îngropat, lat de 2–4 cm, uneori înalt până la 5 cm, cu un înveliș pieleș, slab pătat.",
+      "hymenium": "Masa de spori (gleba) este un mucus lipicios, de la măsliniu închis la aproape negru, numai pe fața interioară (superioară) a brațelor. Pe măsură ce se maturizează, este dusă de muște atrase de mirosul de carne în putrefacție. Nu există lamele sau pori.",
+      "stipe": "Nu există un picior adevărat. Brațele pornesc dintr-o bază scurtă, rozalie, asemănătoare unui picior, care rămâne închisă într-o volvă albicioasă ruptă, în formă de sac, adesea cu pete brunii, și este prinsă de cordoane miceliene albe.",
+      "flesh": "Carnea este spongioasă, fragilă și palidă și se prăbușește curând. Ciuperca matură miroase puternic a carne în putrefacție. În stadiul de ou tânăr nu are un gust distinct.",
+      "sporePrint": "Sporada este brun-măslinie. Sporii sunt netezi și elipsoidali, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Crește ca descompunător în litieră de frunze, mulci de scoarță, pe peluze, pășuni și la marginea pădurilor, adesea după ploaie. În Marea Britanie apare mai ales din iunie până în septembrie, iar mai la sud pe continentul european și mai târziu în an. În Europa Centrală fructifică din mai până în noiembrie.",
+      "uses": "Este necomestibilă. Ciuperca matură are un miros puternic de carne în putrefacție și nu este recomandată ca hrană. Oul tânăr, după îndepărtarea stratului gelatinos, este uneori mâncat, ca ouăle altor faloidiene, dar există puține motive să fie încercat.",
+      "confusion": "Clathrus ruber formează o grilă sau o cușcă roșie închisă, nu un set de brațe separate care se deschid de la bază. Aseroe rubra are brațe bifurcate la vârfuri, care pornesc dintr-un disc. Phallus impudicus are un picior înalt și alb și o pălărie vâscoasă măslinie, nu brațe roșii. Mutinus caninus este o coloană roz sau roșie, subțire și neramificată.",
+      "notes": "Odată ce brațele s-au deschis, se prăbușesc curând. În Europa Centrală, inclusiv în Slovacia, este local frecventă, mai ales pe mulciul de așchii din parcuri și grădini.",
+      "names": [
+        "degetele diavolului"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135"
+      ],
+      "label": "ciuperca caracatiță"
+    },
+    "ru": {
+      "description": "Эффектный весёлковый гриб, чьи алые лучи расходятся, словно осьминог или морская звезда, едва они прорывают частично погружённое беловатое яйцо. Вид родом из Австралии и Новой Зеландии и ныне закрепился в Европе, где растёт в листовом опаде, в мульче из коры, на газонах и по опушкам лесов. Зрелый гриб сильно пахнет гниющей плотью.",
+      "cap": "Зрелое плодовое тело 10–20 см в поперечнике, с 4–8 суживающимися, алыми до глубоко розово-красных лучами длиной 5–15 см, которые отходят от общего основания и расходятся в стороны. Внешняя сторона каждого луча чуть бледнее и мелко ямчатая; на внутренней находится глеба. Молодое плодовое тело — частично погружённое беловатое или бледно-розовое яйцо шириной 2–4 см, иногда высотой до 5 см, с кожистой, слабо пятнистой оболочкой.",
+      "hymenium": "Спороносная масса (глеба) — тёмно-оливковая до почти чёрной липкая слизь только на внутренней (верхней) стороне лучей. По мере созревания её уносят мухи, привлечённые запахом гниющей плоти. Пластинок и трубочек нет.",
+      "stipe": "Настоящей ножки нет. Лучи отходят от короткого, розоватого, ножковидного основания, которое остаётся заключённым в разорванную, мешковидную беловатую вольву, часто с буроватыми пятнами, и прикреплено к белым мицелиальным тяжам.",
+      "flesh": "Мякоть губчатая, хрупкая и бледная и вскоре опадает. Зрелый гриб сильно пахнет гниющей плотью. На стадии молодого яйца вкуса почти нет.",
+      "sporePrint": "Споровый порошок оливково-коричневый. Споры гладкие, эллипсоидальные, 3,5–6 × 1,5–2 мкм.",
+      "habitat": "Растёт как сапротроф в листовом опаде, в мульче из коры, на газонах, пастбищах и по опушкам лесов, часто после дождя. В Великобритании встречается главным образом с июня по сентябрь, южнее на европейском материке также позже в году. В Центральной Европе плодоносит с мая по ноябрь.",
+      "uses": "Несъедобен. Зрелый гриб имеет сильный запах гниющей плоти и не рекомендуется в пищу. Молодое яйцо после удаления студенистого слоя иногда едят, как яйца других весёлок, но мало причин его пробовать.",
+      "confusion": "Clathrus ruber образует замкнутую красную решётку или клетку, а не набор отдельных лучей, расходящихся от основания. Aseroe rubra имеет лучи, раздвоенные на концах и отходящие от диска. Phallus impudicus имеет высокую белую ножку и слизистую оливковую шляпку, а не красные лучи. Mutinus caninus — тонкий, неветвящийся розовый или красный столбик.",
+      "notes": "Как только лучи разошлись, они вскоре опадают. В Центральной Европе, в том числе в Словакии, вид местами обычен, особенно на щепе в парках и садах.",
+      "names": [
+        "Антурус Арчера"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://ru.wikipedia.org/wiki/%D0%90%D0%BD%D1%82%D1%83%D1%80%D1%83%D1%81_%D0%90%D1%80%D1%87%D0%B5%D1%80%D0%B0"
+      ],
+      "label": "Цветохвостник Арчера"
+    },
+    "sk": {
+      "description": "Nápadná huba z príbuzenského okruhu hadoviek, ktorej šarlátové ramená sa po prasknutí čiastočne zahrabaného belavého vajca roztvoria ako chobotnica alebo morská hviezdica. Pochádza z Austrálie a Nového Zélandu a v Európe je už zdomácnená; rastie v opade listov, v mulči z kôry, na trávnikoch a na okrajoch lesov. Zrelá huba silno páchne po hnijúcom mäse.",
+      "cap": "Zrelá plodnica má 10–20 cm v priemere a 4–8 zužujúcich sa, šarlátových až sýto ružovočervených ramien dlhých 5–15 cm, ktoré vyrastajú zo spoločnej bázy a roztvárajú sa do strán. Vonkajšia strana každého ramena je o niečo bledšia a jemne jamkovaná; na vnútornej strane je výtrusný sliz. Mladá plodnica je čiastočne zahrabané belavé až bledoružové vajce široké 2–4 cm, niekedy až 5 cm vysoké, s kožovitým, slabo škvrnitým obalom.",
+      "hymenium": "Výtrusný sliz (gleba) je tmavoolivový až takmer čierny a lepkavý a pokrýva iba vnútornú (hornú) stranu ramien. Ako plodnica dozrieva, odnášajú ho muchy prilákané zápachom hnijúceho mäsa. Lupeny ani rúrky nie sú.",
+      "stipe": "Pravý hlúbik chýba. Ramená vyrastajú z krátkej, ružovkastej, hlúbikovitej bázy, ktorá ostáva uzavretá v roztrhnutom, vačkovitom belavom obale, často s hnedastými škvrnami, a je pripojená k bielym povrazcom podhubia.",
+      "flesh": "Dužina je hubovitá, krehká a bledá a čoskoro sa rozpadá. Zrelá huba silno páchne po hnijúcom mäse. V štádiu mladého vajca nemá výraznú chuť.",
+      "sporePrint": "Výtrusný prach je olivovohnedý. Výtrusy sú hladké a elipsoidné, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Rastie ako rozkladač v opade listov, v mulči z kôry, na trávnikoch, pasienkoch a na okrajoch lesov, často po daždi. V Británii sa objavuje predovšetkým od júna do septembra, ďalej na juhu európskej pevniny aj neskôr v roku. V strednej Európe plodí od mája do novembra.",
+      "uses": "Je nejedlá. Zrelá huba má silný zápach hnijúceho mäsa a na jedenie sa neodporúča. Mladé vajce sa po odstránení slizovitej vrstvy niekedy je, podobne ako vajcia iných hadoviek, ale nie je veľa dôvodov to skúšať.",
+      "confusion": "Clathrus ruber tvorí uzavretú červenú mriežku alebo klietku, nie súbor samostatných ramien roztvorených od bázy. Aseroe rubra má ramená na koncoch rozdvojené a vyrastajúce z terča. Phallus impudicus má vysoký biely hlúbik a slizovitý olivový klobúk, nie červené ramená. Mutinus caninus je štíhly, nerozkonárený ružový alebo červený stĺpik.",
+      "notes": "Len čo sa ramená roztvoria, čoskoro sa rozpadajú. V strednej Európe, vrátane Slovenska, je miestami hojná, najmä na štiepkovom mulči v parkoch a záhradách.",
+      "names": [
+        "mrežovka kvetovitá",
+        "mrežovka Archerova"
+      ],
+      "sourceUrls": [
+        "https://botany.cz/cs/clathrus-archeri/",
+        "https://fotonet.sk/atlas/fungi_huby/clathrus-archeri",
+        "https://www.nahuby.sk/atlas-hub-zoznam-vedecky?type=celad&value=Phallaceae",
+        "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=m",
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "http://www.biomonitoring.sk/Registration/AtlasPlant/Detail/86120?ReturnPage=rg_PlantList",
+        "https://sk.wikipedia.org/wiki/Mrežovka_Archerova"
+      ],
+      "label": "kvetovec Archerov"
+    },
+    "sl": {
+      "description": "Vpadljiva smrdljivka, katere škrlatne roke se po preboju delno zakopanega belkastega jajca razprostrejo kot hobotnica ali morska zvezda. Izvira iz Avstralije in Nove Zelandije in je v Evropi že udomačena; raste v listnem opadu, v zastirki iz lubja, na trateh in na gozdnih robovih. Zrela goba močno diši po gnilem mesu.",
+      "cap": "Zrelo trosišče meri 10–20 cm in ima 4–8 zožujočih se, škrlatnih do intenzivno rožnato rdečih rok, dolgih 5–15 cm, ki izraščajo iz skupne osnove in se razprostirajo navzven. Zunanja stran vsake roke je nekoliko svetlejša in fino jamkasta; na notranji strani je trosni sluz. Mlado trosišče je delno zakopano belkasto do bledo rožnato jajce, široko 2–4 cm, včasih do 5 cm visoko, s kožnatim, rahlo lisastim ovojem.",
+      "hymenium": "Trosna masa (gleba) je temno olivna do skoraj črna, lepljiva sluz samo na notranji (zgornji) strani rok. Ko trosišče dozori, jo odnašajo muhe, ki jih privablja vonj gnilega mesa. Lističev in cevk ni.",
+      "stipe": "Pravega beta ni. Roke izraščajo iz kratke, rožnate, betu podobne osnove, ki ostane zaprta v raztrganem, vrečastem belkastem ovoju, pogosto z rjavkastimi lisami, in je pritrjena na bele micelijske vrvice.",
+      "flesh": "Meso je gobasto, krhko in bledo in se kmalu sesede. Zrela goba močno diši po gnilem mesu. V stadiju mladega jajca nima značilnega okusa.",
+      "sporePrint": "Trosni prah je olivno rjav. Trosi so gladki in elipsoidni, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Raste kot razkrojevalec v listnem opadu, v zastirki iz lubja, na trateh, pašnikih in na gozdnih robovih, pogosto po dežju. V Britaniji jo najdemo predvsem od junija do septembra, južneje na evropski celini tudi pozneje v letu. V srednji Evropi trosi od maja do novembra.",
+      "uses": "Ni užitna. Zrela goba ima močan vonj gnilega mesa in je ni priporočljivo jesti. Mlado jajce se po odstranitvi sluzaste plasti včasih uživa, podobno kot jajca drugih smrdljivk, vendar ni veliko razlogov, da bi ga poskušali.",
+      "confusion": "Clathrus ruber tvori zaprto rdečo mrežo ali kletko, ne pa niza ločenih rok, ki se razprostirajo od osnove. Aseroe rubra ima roke na koncih razcepljene in izraščajoče z diska. Phallus impudicus ima visok bel bet in sluzast olivni klobuk, ne rdečih rok. Mutinus caninus je ozek, nerazvejan rožnat ali rdeč stebriček.",
+      "notes": "Ko se roke razprostrejo, se kmalu sesedejo. V srednji Evropi, tudi na Slovaškem, je ponekod pogosta, zlasti na zastirki iz lesnih sekancev v parkih in vrtovih.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://sl.wikipedia.org/wiki/Lovkasta_mre%C5%BEnica"
+      ],
+      "label": "lovkasta mrežnica"
+    },
+    "sr": {
+      "description": "Упадљива смрдљивка чији се гримизни кракови, након што пробију делимично закопано беличасто јаје, шире попут хоботнице или морске звезде. Потиче из Аустралије и Новог Зеланда и у Европи је већ удомаћена; расте у лисном опаду, у малчу од коре, на травњацима и на рубовима шума. Зрела гљива јако мирише на труло месо.",
+      "cap": "Зрело плодиште широко је 10–20 cm и има 4–8 сужавајућих, гримизних до интензивно ружичасто-црвених кракова дугих 5–15 cm, који израстају из заједничке базе и шире се према споља. Спољашња страна сваког крака нешто је светлија и фино јамкаста; на унутрашњој страни је тросни слуз. Младо плодиште је делимично закопано беличасто до бледоружичасто јаје ширине 2–4 cm, понекад високо до 5 cm, са кожнатим, слабо пегавим омотачем.",
+      "hymenium": "Тросна маса (глеба) је тамномаслинасти до готово црни, лепљиви слуз само на унутрашњој (горњој) страни кракова. Како плодиште сазрева, односе га муве привучене мирисом трулог меса. Листића ни цевчица нема.",
+      "stipe": "Правог стручка нема. Кракови израстају из кратке, ружичасте, стручку сличне базе, која остаје затворена у поцепаном, кесастом беличастом овоју, често са смеђкастим пегама, и причвршћена је на беле мицелијумске врпце.",
+      "flesh": "Месо је сунђерасто, крто и бледо и брзо се урушава. Зрела гљива јако мирише на труло месо. У стадијуму младог јајета нема особитог укуса.",
+      "sporePrint": "Отисак спора је маслинастосмеђ. Споре су глатке и елипсоидне, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Расте као разлагач у лисном опаду, у малчу од коре, на травњацима, пашњацима и на рубовима шума, често после кише. У Британији се налази углавном од јуна до септембра, јужније на европском копну и касније у години. У Средњој Европи плоди од маја до новембра.",
+      "uses": "Није јестива. Зрела гљива има снажан мирис трулог меса и не препоручује се за јело. Младо јаје се након уклањања слузавог слоја понекад једе, попут јаја других смрдљивки, али има мало разлога да се то покушава.",
+      "confusion": "Clathrus ruber ствара затворену црвену решетку или кавез, а не низ одвојених кракова који се шире од базе. Aseroe rubra има кракове рачвасте на врховима који израстају са диска. Phallus impudicus има висок бели стручак и слузави маслинасти клобук, а не црвене кракове. Mutinus caninus је витак, неразгранат ружичасти или црвени ступић.",
+      "notes": "Кад се кракови рашире, брзо се урушавају. У Средњој Европи, укључујући Словачку, местимице је честа, нарочито на малчу од дрвене сечке у парковима и баштама.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En iögonfallande stinksvamp vars scharlakansröda armar sprider sig som en bläckfisk eller en sjöstjärna när de bryter ut ur ett delvis nedgrävt vitaktigt ägg. Den stammar från Australien och Nya Zeeland och är nu etablerad i Europa; den växer i lövförna, barkflis, på gräsmattor och i skogsbryn. Den mogna svampen luktar starkt av ruttnande kött.",
+      "cap": "Den mogna fruktkroppen är 10–20 cm bred och har 4–8 avsmalnande, scharlakansröda till djupt rosaröda armar som är 5–15 cm långa, utgår från en gemensam bas och sprider sig utåt. Utsidan av varje arm är något blekare och fint gropig; insidan bär gleban. Den unga fruktkroppen är ett delvis nedgrävt vitaktigt till blekrosa ägg, 2–4 cm brett, ibland upp till 5 cm högt, med ett läderartat, svagt fläckigt hölje.",
+      "hymenium": "Spormassan (gleban) är ett mörkt olivgrönt till nästan svart, klibbigt slem endast på armarnas inre (övre) sida. När den mognar bärs den bort av flugor som lockas av lukten av ruttnande kött. Skivor eller rör saknas.",
+      "stipe": "Det finns ingen riktig fot. Armarna utgår från en kort, rosa, fotlik bas som förblir innesluten i en uppriven, säcklik vitaktig volva, ofta med brunaktiga fläckar, och sitter fäst vid vita mycelsträngar.",
+      "flesh": "Köttet är svampigt, bräckligt och blekt och sjunker snart ihop. Den mogna svampen luktar starkt av ruttnande kött. I stadiet som ungt ägg har den ingen särskild smak.",
+      "sporePrint": "Sporpulveret är olivbrunt. Sporerna är släta och ellipsoida, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Den växer som nedbrytare i lövförna, barkflis, på gräsmattor, betesmarker och i skogsbryn, ofta efter regn. I Storbritannien påträffas den främst från juni till september, längre söderut på det europeiska fastlandet även senare på året. I Centraleuropa bildar den fruktkroppar från maj till november.",
+      "uses": "Den är oätlig. Den mogna svampen har en kraftig lukt av ruttnande kött och rekommenderas inte som mat. Det unga ägget äts ibland när det geléaktiga lagret avlägsnats, liksom äggen hos andra stinksvampar, men det finns liten anledning att prova det.",
+      "confusion": "Clathrus ruber bildar ett slutet rött galler eller bur, inte en uppsättning skilda armar som sprider sig från basen. Aseroe rubra har armar som klyvs i spetsarna och utgår från en skiva. Phallus impudicus har en hög vit fot och en slemmig olivfärgad hatt, inte röda armar. Mutinus caninus är en slank, ogrenad rosa eller röd pelare.",
+      "notes": "När armarna har spridits sjunker de snart ihop. I Centraleuropa, även i Slovakien, är arten lokalt vanlig, särskilt på flis i parker och trädgårdar.",
+      "names": [
+        "bläckfiskssvamp"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://sv.wikipedia.org/wiki/Bl%C3%A4ckfisksvamp"
+      ],
+      "label": "bläckfisksvamp"
+    },
+    "tr": {
+      "description": "Kısmen gömülü beyazımsı bir yumurtayı yardığında kolları ahtapot veya denizyıldızı gibi açılan çarpıcı bir kokulu mantardır. Avustralya ve Yeni Zelanda kökenlidir ve artık Avrupa’da yerleşmiştir; yaprak döküntüsünde, kabuk malçında, çimenliklerde ve orman kenarlarında yetişir. Olgun mantarın çürüyen et kokusu kuvvetlidir.",
+      "cap": "Olgun meyve gövdesi 10–20 cm genişliğindedir ve ortak bir tabandan çıkan, dışa doğru açılan, 5–15 cm uzunluğunda 4–8 sivrilen, kırmızımsı ila koyu pembe-kırmızı kola sahiptir. Her kolun dış yüzü biraz daha soluk ve ince çukurcukludur; iç yüzde gleba bulunur. Genç meyve gövdesi, kısmen gömülü, 2–4 cm genişliğinde, bazen 5 cm yüksekliğe kadar, derimsi ve hafif benekli kabuklu, beyazımsı ila soluk pembe bir yumurtadır.",
+      "hymenium": "Spor kütlesi (gleba), yalnızca kolların iç (üst) yüzünde bulunan koyu zeytin yeşilinden neredeyse siyaha kadar yapışkan bir sümük tabakasıdır. Olgunlaşırken, çürüyen et kokusuna gelen sinekler tarafından taşınır. Lameller veya gözenekler yoktur.",
+      "stipe": "Gerçek bir sap yoktur. Kollar, yırtık, torba biçimli, çoğu zaman kahverengimsi benekli beyazımsı bir volva içinde kalan kısa, pembemsi, sap benzeri bir tabandan çıkar ve beyaz misel ipliklerine bağlıdır.",
+      "flesh": "Et süngerimsi, kırılgan ve soluktur ve kısa sürede çöker. Olgun mantar kuvvetle çürüyen et kokar. Genç yumurta evresinde belirgin bir tadı yoktur.",
+      "sporePrint": "Spor tozu zeytin kahverengidir. Sporlar pürüzsüz ve elipsoidaldir, 3,5–6 × 1,5–2 µm.",
+      "habitat": "Yaprak döküntüsü, kabuk malçı, çimenlik, mera ve orman kenarlarında, çoğu zaman yağmurdan sonra, ayrıştırıcı olarak yetişir. Britanya’da başlıca hazirandan eylüle kadar bulunur; Avrupa anakarasında daha güneyde yılın daha geç döneminde de görülür. Orta Avrupa’da mayıstan kasıma kadar meyve verir.",
+      "uses": "Yenmez. Olgun mantarın çürüyen et kokusu kuvvetlidir ve yiyecek olarak önerilmez. Jelatinimsi katman çıkarıldıktan sonra genç yumurta, diğer kokulu mantarların yumurtaları gibi bazen yenir, ancak denemek için az neden vardır.",
+      "confusion": "Clathrus ruber, tabandan açılan ayrı kollar değil, kapalı kırmızı bir kafes veya ızgara oluşturur. Aseroe rubra’nın uçları çatallı kolları bir diskten çıkar. Phallus impudicus’un yüksek beyaz bir sapı ve sümüksü zeytin yeşili bir şapkası vardır, kırmızı kolları yoktur. Mutinus caninus ince, dallanmamış pembe veya kırmızı bir sütundur.",
+      "notes": "Kollar açıldıktan kısa süre sonra çökerler. Orta Avrupa’da, Slovakya dahil, özellikle park ve bahçelerdeki talaş malçında yer yer yaygındır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Ефектний веселковий гриб, чиї червоні промені розходяться, мов восьминіг чи морська зірка, щойно вони проривають частково занурене білувате яйце. Вид родом з Австралії та Нової Зеландії і нині закріпився в Європі, де росте в листковому опаді, в мульчі з кори, на газонах і по узліссях. Зрілий гриб сильно пахне гнилою плоттю.",
+      "cap": "Зріле плодове тіло 10–20 см упоперек, з 4–8 звуженими, яскраво-червоними до глибоко рожево-червоних променями завдовжки 5–15 см, що відходять від спільної основи і розходяться вбоки. Зовнішній бік кожного променя трохи блідіший і дрібно ямчастий; на внутрішньому є глеба. Молоде плодове тіло — частково занурене білувате або блідо-рожеве яйце завширшки 2–4 см, іноді заввишки до 5 см, зі шкірястою, слабко плямистою оболонкою.",
+      "hymenium": "Спорова маса (глеба) — темно-оливковий до майже чорного липкий слиз лише на внутрішньому (верхньому) боці променів. У міру достигання її забирають мухи, приваблені запахом гнилої плоті. Пластинок і трубочок немає.",
+      "stipe": "Справжньої ніжки немає. Промені відходять від короткої, рожевуватої, ніжкоподібної основи, яка лишається замкненою в розірваній, мішкоподібній білуватій вольві, часто з буруватими плямами, і прикріплена до білих міцеліальних тяжів.",
+      "flesh": "М’якоть губчаста, крихка й бліда і невдовзі осідає. Зрілий гриб сильно пахне гнилою плоттю. На стадії молодого яйця виразного смаку немає.",
+      "sporePrint": "Споровий порошок оливково-коричневий. Спори гладкі, еліпсоїдальні, 3,5–6 × 1,5–2 мкм.",
+      "habitat": "Росте як сапротроф у листковому опаді, в мульчі з кори, на газонах, пасовищах і по узліссях, часто після дощу. У Великій Британії трапляється здебільшого з червня до вересня, південніше на європейському материку також пізніше року. У Центральній Європі плодоносить із травня до листопада.",
+      "uses": "Неїстівний. Зрілий гриб має сильний запах гнилої плоті і не рекомендований до споживання. Молоде яйце після зняття драглистого шару іноді їдять, як яйця інших веселок, але мало підстав його пробувати.",
+      "confusion": "Clathrus ruber утворює замкнену червону решітку або клітку, а не набір окремих променів, що розходяться від основи. Aseroe rubra має промені, роздвоєні на кінцях і відходять від диска. Phallus impudicus має високу білу ніжку і слизову оливкову шапинку, а не червоні промені. Mutinus caninus — тонкий, нерозгалужений рожевий або червоний стовпчик.",
+      "notes": "Щойно промені розійшлися, вони невдовзі осідають. У Центральній Європі, зокрема в Словаччині, вид місцями звичайний, особливо на трісці в парках і садах.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5239483/vernacularNames",
+        "https://www.inaturalist.org/taxa/51135",
+        "https://uk.wikipedia.org/wiki/%D0%9A%D0%B2%D1%96%D1%82%D0%BE%D1%85%D0%B2%D1%96%D1%81%D0%BD%D0%B8%D0%BA_%D0%90%D1%80%D1%87%D0%B5%D1%80%D0%B0"
+      ],
+      "label": "Квітохвісник Арчера"
+    },
+    "zh": {
+      "description": "一种醒目的臭角菌，猩红色的臂从半埋的白色菌蛋中破出后，会像章鱼或海星一样张开。原产于澳大利亚和新西兰，现已在欧洲定居，生于落叶层、树皮覆盖物、草坪和林缘。成熟子实体有强烈的腐肉气味。",
+      "cap": "成熟子实体宽 10–20 cm，有 4–8 条渐尖、鲜红至深粉红红色的臂，长 5–15 cm，出自共同的基部并向外张开。各臂外面稍淡并有细凹点；内面着生产孢体。幼小子实体为半埋的白色至淡粉色菌蛋，宽 2–4 cm，有时高达 5 cm，外皮革质、略具斑点。",
+      "hymenium": "孢体（产孢胶）为深橄榄色至近黑色的黏液，仅生于臂的内面（上面）。成熟后由被腐肉气味吸引的苍蝇带走。无菌褶或管孔。",
+      "stipe": "没有真正的菌柄。臂出自短而带粉红色、柄状的基部，该基部仍包在撕裂的囊状白色菌托中，常有褐色斑点，并与白色菌索相连。",
+      "flesh": "菌肉海绵质、脆而淡，很快塌陷。成熟子实体有强烈的腐肉气味。幼嫩菌蛋阶段没有明显味道。",
+      "sporePrint": "孢子印橄榄褐色。孢子光滑、椭圆形，3.5–6 × 1.5–2 µm。",
+      "habitat": "作为分解者生于落叶层、树皮覆盖物、草坪、牧场和林缘，常在雨后出现。在英国主要见于六月至九月，欧洲大陆更偏南处也可更晚出现。在中欧于五月至十一月出菇。",
+      "uses": "不可食用。成熟子实体有强烈的腐肉气味，不建议食用。去掉胶质层后，幼嫩菌蛋有时会被食用，与其他臭角菌的菌蛋相似，但几乎没有尝试的理由。",
+      "confusion": "Clathrus ruber 形成封闭的红色格笼，而不是从基部张开的分臂。Aseroe rubra 的臂在末端分叉，出自一个圆盘。Phallus impudicus 有高而白的菌柄和黏滑的橄榄色菌盖，没有红臂。Mutinus caninus 是细长、不分枝的粉红或红色柱体。",
+      "notes": "臂张开后很快就会塌陷。在中欧，包括斯洛伐克，本种在局部常见，尤其是公园和庭园的木屑覆盖物上。",
+      "names": [
+        "章魚鬼筆",
+        "尾花笼头菌"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/51135"
+      ],
+      "label": "阿切氏笼头菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Lysurus archeri",
+      "author": "Berk.",
+      "year": 1859,
+      "rank": "species",
+      "type": "basionym",
+      "if": 196873
+    },
+    {
+      "name": "Anthurus archeri",
+      "author": "(Berk.) E. Fisch.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 226700
+    },
+    {
+      "name": "Aserophallus archeri",
+      "author": "(Berk.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 292955
+    },
+    {
+      "name": "Pseudocolus archeri",
+      "author": "(Berk.) Lloyd",
+      "year": 1913,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 297404
+    }
+  ],
+  "reserved": false,
+  "id": 262,
+  "citation": "Kew Bull. 35(1): 29 (1980)"
 }
 ];
