@@ -1318,5 +1318,14 @@ export const TAXA = {
   },
   Bulgaria: {
     rank: "genus"
+  },
+  Exidiaceae: {
+    rank: "family"
+  },
+  Guepinia: {
+    rank: "genus"
+  },
+  Auriscalpium: {
+    rank: "genus"
   }
 };

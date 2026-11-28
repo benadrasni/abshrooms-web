@@ -261332,5 +261332,2000 @@ export const CATALOG = [
   "reserved": false,
   "id": 259,
   "citation": "Systema Mycologicum (Lundae) 2(1): 167 (1822)"
+},
+{
+  "name": "Guepinia helvelloides",
+  "author": "(DC.) Fr.",
+  "family": "Exidiaceae",
+  "genus": "Guepinia",
+  "order": "Auriculariales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Auriculariomycetidae",
+    "Auriculariales",
+    "Exidiaceae",
+    "Guepinia"
+  ],
+  "summary": [
+    "Auriculariales",
+    "Exidiaceae",
+    "Guepinia"
+  ],
+  "edibility": "edible",
+  "hymenium": "smooth",
+  "where": [
+    "ground",
+    "wood"
+  ],
+  "color": [
+    "yellow",
+    "red"
+  ],
+  "capFrom": 4.0,
+  "capTo": 15.0,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "Обикновен тремискус",
+    "cs": "rosolovec červený",
+    "da": "Bævretunge",
+    "de": "Fleischroter Gallerttrichter",
+    "en": "Apricot Jelly",
+    "es": "Lengua de lobo",
+    "et": "lehterüdik",
+    "fi": "suppilohytykkä",
+    "fr": "Guépinie en helvelle",
+    "hu": "Narancsvörös kocsonyásgomba",
+    "ja": "ニカワジョウゴタケ",
+    "lt": "Bobausinis drebutulis",
+    "lv": "Rumpuču skrimslene",
+    "nl": "Spateltrilzwam",
+    "no": "traktgelésopp",
+    "pl": "Płomyczka galaretowata",
+    "ru": "Гепиния гельвеллоидная",
+    "sk": "rôsolovec červený",
+    "sl": "uhati drhtavec",
+    "sv": "gelétratting",
+    "zh": "焰耳"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Rötlicher Gallerttrichter"
+    ],
+    "en": [
+      "Salmon Salad",
+      "Red Jelly Fungus"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "trektgelésopp"
+    ],
+    "pl": [
+      "płomykowiec galaretowaty"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Тремискус гельвелловидный"
+    ],
+    "sk": [],
+    "sl": [
+      "uhati drhtavež"
+    ],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/guepinia-helvelloides.php",
+      "https://www.mushroomexpert.com/guepinia_helvelloides.html",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=189772",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=189772",
+      "https://api.gbif.org/v1/species/8824388",
+      "https://www.inaturalist.org/taxa/348814",
+      "https://www.wikidata.org/wiki/Q1473292",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q1473292"
+    ],
+    "cs": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://cs.wikipedia.org/wiki/Rosolovec_červený",
+      "https://www.myko.cz/myko-atlas/Guepinia-helvelloides/"
+    ],
+    "da": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "de": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473292"
+    ],
+    "es": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "et": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473292"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473292"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "lv": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "nl": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "pl": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473292"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "sk": [
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://www.inaturalist.org/taxa/348814",
+      "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=G&typ=latin",
+      "https://fotonet.sk/atlas/fungi_huby/guepinia-helvelloides"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473292"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://www.inaturalist.org/taxa/348814",
+      "https://api.gbif.org/v1/species/8824388/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473292"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_1.webp",
+      "author": "andreamm93",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/327160497"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_2.webp",
+      "author": "pet_sko",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/408492084"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_3.webp",
+      "author": "paulanimigean",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/405525801"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_4.webp",
+      "author": "katharinegk",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/318630795"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_5.webp",
+      "author": "bobo-x",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/383631478"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides@1600.webp",
+      "basedOn": [],
+      "existingMark": "The 896×1200 source (JPEG/JFIF bytes in a .png filename, SHA-256 cdee2aa6678e62633304bde915d913280f15527fa297f2214e1c3993eee94e8c, Exif Orientation 1, software Picasa, no alpha) was given a centred 48 px side trim (800×1200, exact 2:3) and enlarged uniformly 2× (Lanczos) to 1600×2400. The cursive Gemini signature sits well inside the right and bottom margins after the centred 48 px trim, so the asymmetric 96 px left-only crop was not used. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by the canonical tool tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (out = art × (1 + w·(background/paperField − 1)), trim=48). @1600 SHA-256 c18f37ef1ca8ab00c2aa2e292cae56ce6bd035cc617f06f8e31dfb464cf22f61; @400 SHA-256 7fb633c3ed0302606c13fd1c7bb0d096028c088f69ea51e5fb8caeaf91f86799. Credit: Adrian Benko (Gemini). Disclose 2× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_1.webp",
+      "author": "andreamm93",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/327160497"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_2.webp",
+      "author": "pet_sko",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/408492084"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_3.webp",
+      "author": "paulanimigean",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/405525801"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_4.webp",
+      "author": "katharinegk",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/318630795"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Auriculariales/Exidiaceae/Guepinia_helvelloides/Guepinia_helvelloides_5.webp",
+      "author": "bobo-x",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/383631478"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر هلامي رمّي يثمر في خصل صغيرة على التربة فوق خشب مدفون، شبه دائمًا تحت المخروطيات، وكثيرًا في غابات جبلية. الأجسام الثمرية الطازجة مطاطية وهلامية، بلون المشمش إلى الوردي السلموني أو الأحمر البرتقالي، بارتفاع 4–10 cm وعرض 4–15 cm. وكل منها قمع أو لسان منحرف المركز، مشقوق بعمق من جانب واحد وكثيرًا ما يكون ملفوفًا على هيئة أذن أو بوق، بحافة متموجة ومفصصة قليلًا. لا توجد حدود واضحة بين القبعة والساق. السطح الداخلي (العلوي) أملس وعادة أعمق لونًا من السطح الخصب الخارجي الأبهت، الأملس إلى ضعيف التعرق، الذي يبهت حتى يكاد يصير أبيض باتجاه قاعدة قصيرة دقيقة اللباد يبلغ سمكها عادة 1.5 cm. اللحم مرن وسمكه 2–3.5 mm.",
+      "cap": "الجسم الثمري عرضه 4–15 cm وارتفاعه 4–10 cm، بلا قبعة واضحة. يشكل قمعًا أو لسانًا منحرف المركز، مشقوقًا من جانب واحد، بحافة متموجة ومفصصة قليلًا. السطح الداخلي أملس، بلون المشمش الشفاف إلى الوردي السلموني أو الأحمر البرتقالي. وكثيرًا ما تنمو الأقماع المجاورة في خصل صغيرة من التربة وفرش الإبر.",
+      "hymenium": "السطح الخصب هو الوجه الخارجي (السفلي) الأبهت، الأملس إلى ضعيف التعرق، للقمع. وهو ليس صفائحيًا ولا أنبوبيًا ولا مسننًا.",
+      "stipe": "لا توجد ساق متميزة. يضيق الجسم الثمري إلى قاعدة قصيرة دقيقة اللباد، شبه بيضاء، يبلغ سمكها عادة 1.5 cm، جالسة في الفرش فوق خشب مدفون.",
+      "flesh": "اللحم مرن ومطاطي وهلامي، بلون المشمش إلى الوردي البرتقالي، وسمكه 2–3.5 mm، ويصير أشد صلابة عند الجفاف.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ إهليلجية إلى أسطوانية، ملساء وعديمة اللون، وتقيس 9–11 × 5–6 µm.",
+      "habitat": "ينمو في خصل صغيرة على التربة فوق خشب ميت مدفون، شبه دائمًا تحت المخروطيات، وكثيرًا في غابات جبلية وعلى تربة كلسية. في أوروبا يثمر أساسًا من يونيو إلى نوفمبر، ويُرى في الأكثر في أواخر الصيف والخريف، وإن كان يمكن للأجسام الثمرية أن تظهر في أوقات أخرى من السنة.",
+      "uses": "صالح للأكل لكنه عديم الطعم، وذو قيمة طهو ضئيلة. يُؤكل أحيانًا نيئًا في السلطات. يعدّه هذا الدليل صالحًا للأكل، لكنه لا يستحق العناء طعامًا.",
+      "confusion": "لـ Lentinellus cochleatus شكل قمع أو صدفة مشابه، لكنه ذو صفائح وكثيرًا ما تفوح منه رائحة اليانسون. Pleurocybella porrigens أبيض إلى كريمي، أقل مطاطية، وذو صفائح أيضًا. Otidea onotica وAleuria aurantia فطران كأسيان برتقاليان بلحم هش غير مطاطي وبلا قاعدة شبيهة بالساق. Auricularia auricula-judae هلام بني على هيئة أذن. يشكل Tremella mesenterica فصوصًا صفراء شبيهة بالدماغ على الخشب.",
+      "notes": "العرض المخزَّن 4–15 cm هو عرض الجسم الثمري؛ أما الارتفاع النموذجي 4–10 cm وسمك اللحم 2–3.5 mm والقاعدة 1.5 cm فتُوصف في النص فقط. أوضح الصفات الميدانية هي اللون الشفاف من المشمش إلى السلمون، والقمع أو اللسان المطاطي المشقوق، والسطح الخصب الخارجي الأبهت، والنمو على التربة فوق خشب مخروطي مدفون.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Сапротрофна желеобразна гъба, която плододава на малки туфи по почвата над заровена дървесина, почти винаги под иглолистни, често в планински гори. Свежите плодни тела са гумени и желеобразни, кайсиеви до сьомговорозови или оранжевочервени, високи 4–10 cm и широки 4–15 cm. Всяко е ексцентрична фуния или език, дълбоко разцепено от едната страна и често навито в ухо или тръба, с вълнист, леко нарязан ръб. Между шапката и пънчето няма ясна граница. Вътрешната (горна) повърхност е гладка и обикновено по-наситена на цвят от по-бледата, гладка до слабо жилкувана спороносна външна повърхност, която към къса, тънко плъстена основа с типична дебелина 1,5 cm избледнява почти до бяло. Месото е гъвкаво и дебело 2–3,5 mm.",
+      "cap": "Плодното тяло е широко 4–15 cm и високо 4–10 cm, без ясна шапка. То образува ексцентрична фуния или език, разцепен от едната страна, с вълнист, леко нарязан ръб. Вътрешната повърхност е гладка, прозиращо кайсиева до сьомговорозова или оранжевочервена. Съседните фунии често растат на малки туфи от почвата и игления опад.",
+      "hymenium": "Спороносната повърхност е по-бледата, гладка до слабо жилкувана външна (долна) страна на фунията. Тя не е ламелна, тръбеста или назъбена.",
+      "stipe": "Ясно пънче липсва. Плодното тяло се стеснява в къса, тънко плъстена, почти бяла основа с типична дебелина 1,5 cm, седяща в опада над заровена дървесина.",
+      "flesh": "Месото е гъвкаво, гумено и желеобразно, кайсиево до оранжеворозово, дебело 2–3,5 mm, и при изсъхване става по-твърдо.",
+      "sporePrint": "Споровият прах е бял. Спорите са елипсоидни до цилиндрични, гладки и безцветни и мерят 9–11 × 5–6 µm.",
+      "habitat": "Расте на малки туфи по почвата над заровена мъртва дървесина, почти винаги под иглолистни, често в планински гори и върху варовити почви. В Европа плододава главно от юни до ноември, най-често в края на лятото и през есента, макар плодните тела да могат да се появят и по друго време на годината.",
+      "uses": "Ядлива, но безвкусна и с малка кулинарна стойност. Понякога се яде сурова в салати. Този каталог я приема за ядлива, но като храна не си струва.",
+      "confusion": "Lentinellus cochleatus има сходна фуниевидна или мидеста форма, но има пластинки и често мирише на анасон. Pleurocybella porrigens е бяла до кремава, по-малко гумена и също има пластинки. Otidea onotica и Aleuria aurantia са оранжеви чашковидни гъби с чупливо, не гумено месо и без пънчевидна основа. Auricularia auricula-judae е кафява, уховидна желеобразна гъба. Tremella mesenterica образува жълти, мозъковидни дялове върху дървесина.",
+      "notes": "Записаната ширина 4–15 cm е ширината на плодното тяло; типичната височина 4–10 cm, дебелината на месото 2–3,5 mm и основата 1,5 cm са описани само в текста. Най-полезните теренни белези са прозиращият кайсиев до сьомгов цвят, гумената разцепена фуния или език, по-бледата спороносна външна повърхност и растежът върху почва над заровена иглолистна дървесина.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1473292"
+      ],
+      "label": "Обикновен тремискус"
+    },
+    "cs": {
+      "description": "Rosolovitá saprotrofní houba, která plodí v malých trsech na zemi nad pohřbeným dřevem, téměř vždy pod jehličnany, často v horských lesích. Čerstvé plodnice jsou gumovité a rosolovité, meruňkově až lososově růžové nebo oranžovočervené, vysoké 4–10 cm a široké 4–15 cm. Každá tvoří mimoústřednou nálevku nebo jazyk, hluboce rozštěpený po jedné straně a často stočený do ucha nebo trubky, s zvlněným, mírně laločnatým okrajem. Mezi kloboukem a třeněm není zřetelná hranice. Vnitřní (horní) povrch je hladký a obvykle sytěji zbarvený než bledší, hladký až slabě žilnatý plodný vnější povrch, který směrem ke krátké, jemně plstnaté bázi typicky tlusté 1,5 cm bledne až do téměř bílé. Dužnina je pružná a tlustá 2–3,5 mm.",
+      "cap": "Plodnice je široká 4–15 cm a vysoká 4–10 cm, bez zřetelného klobouku. Tvoří mimoústřednou nálevku nebo jazyk, rozštěpený po jedné straně, se zvlněným, mírně laločnatým okrajem. Vnitřní povrch je hladký, průsvitně meruňkový až lososově růžový nebo oranžovočervený. Sousední nálevky často rostou v malých trsech z půdy a jehličí.",
+      "hymenium": "Plodný povrch je bledší, hladká až slabě žilnatá vnější (spodní) strana nálevky. Není lupenatý, rourkatý ani ostnitý.",
+      "stipe": "Zřetelný třeň chybí. Plodnice se zužuje v krátkou, jemně plstnatou, téměř bílou bázi typicky tlustou 1,5 cm, usazenou v opadance nad pohřbeným dřevem.",
+      "flesh": "Dužnina je pružná, gumovitá a rosolovitá, meruňkově až oranžovorůžová, tlustá 2–3,5 mm, po zaschnutí tužší.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou elipsoidní až válcovité, hladké a bezbarvé a měří 9–11 × 5–6 µm.",
+      "habitat": "Roste v malých trsech na zemi nad pohřbeným odumřelým dřevem, téměř vždy pod jehličnany, často v horských lesích a na vápnitých půdách. V Evropě plodí především od června do listopadu, nejčastěji koncem léta a na podzim, plodnice se však mohou objevit i v jiných obdobích roku.",
+      "uses": "Jedlá, ale mdlá a kuchyňsky málo hodnotná. Někdy se jí syrová v salátech. Tento katalog ji považuje za jedlou, jako jídlo však nestojí za to.",
+      "confusion": "Lentinellus cochleatus má podobný nálevkovitý nebo lasturovitý tvar, ale má lupeny a často voní po anýzu. Pleurocybella porrigens je bílá až krémová, méně gumovitá a rovněž má lupeny. Otidea onotica a Aleuria aurantia jsou oranžové kališkovité houby s křehkou, nikoli gumovitou dužninou a bez třeňovité báze. Auricularia auricula-judae je hnědá, uchovitá rosolovitá houba. Tremella mesenterica tvoří žluté, mozkovité laloky na dřevě.",
+      "notes": "Uložená šířka 4–15 cm je šířka plodnice; typická výška 4–10 cm, tloušťka dužniny 2–3,5 mm a báze 1,5 cm jsou popsány jen v textu. Nejužitečnějšími znaky v terénu jsou průsvitné meruňkové až lososové zbarvení, gumovitá rozštěpená nálevka nebo jazyk, bledší plodný vnější povrch a růst na půdě nad pohřbeným jehličnatým dřevem.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://cs.wikipedia.org/wiki/Rosolovec_červený",
+        "https://www.myko.cz/myko-atlas/Guepinia-helvelloides/"
+      ],
+      "label": "rosolovec červený"
+    },
+    "da": {
+      "description": "En saprotrof gelésvamp, der frugter i små klynger på jorden over begravet ved, næsten altid under nåletræer, ofte i bjergskove. Friske frugtlegemer er gummiagtige og geléagtige, abrikos- til lakserosa eller orangerøde, 4–10 cm høje og 4–15 cm brede. Hver er en excentrisk tragt eller tunge, dybt spaltet ned ad den ene side og ofte rullet til et øre eller en trompet, med en bølget, let lappet rand. Der er ingen klar grænse mellem hat og stok. Den indre (øvre) overflade er glat og som regel mørkere end den blegere, glatte til svagt årerede fertile ydre overflade, som blegner til næsten hvid hen imod en kort, fint filtet basis typisk 1,5 cm tyk. Kødet er bøjeligt og 2–3,5 mm tykt.",
+      "cap": "Frugtlegemet er 4–15 cm bredt og 4–10 cm højt, uden en tydelig hat. Det danner en excentrisk tragt eller tunge, spaltet ned ad den ene side, med en bølget, let lappet rand. Den indre overflade er glat, gennemskinneligt abrikos- til lakserosa eller orangerød. Nabotragtter vokser ofte i små klynger fra jord og nålestrøelse.",
+      "hymenium": "Den fertile overflade er den blegere, glatte til svagt årerede ydre (underside) af tragten. Den er hverken lamelformet, rørformet eller pigget.",
+      "stipe": "Der er ingen tydelig stok. Frugtlegemet indsnævres til en kort, fint filtet, næsten hvid basis typisk 1,5 cm tyk, siddende i strøelsen over begravet ved.",
+      "flesh": "Kødet er bøjeligt, gummiagtigt og geléagtigt, abrikos- til orangerosa, og 2–3,5 mm tykt; det bliver seigere, når det tørrer.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er ellipsoidiske til cylindriske, glatte og hyaline og måler 9–11 × 5–6 µm.",
+      "habitat": "Den vokser i små klynger på jorden over begravet dødt ved, næsten altid under nåletræer, ofte i bjergskove og på kalkholdig jord. I Europa frugter den hovedsagelig fra juni til november, oftest sent om sommeren og om efteråret, men frugtlegemer kan også optræde på andre tider af året.",
+      "uses": "Spiselig, men fad, og af ringe kulinarisk værdi. Den spises undertiden rå i salater. Denne katalog betragter den som spiselig, men den er ikke umagen værd som mad.",
+      "confusion": "Lentinellus cochleatus har en lignende tragt- eller skælform, men har lameller og dufter ofte af anis. Pleurocybella porrigens er hvid til cremefarvet, mindre gummiagtig og har også lameller. Otidea onotica og Aleuria aurantia er orange bægersvampe med skørt, ikke gummiagtigt kød og uden stokagtig basis. Auricularia auricula-judae er en brun, øreformet gelésvamp. Tremella mesenterica danner gule, hjerneformede lapper på ved.",
+      "notes": "Den lagrede bredde på 4–15 cm er frugtlegemets bredde; den typiske højde på 4–10 cm, kødtykkelsen på 2–3,5 mm og den 1,5 cm tykke basis beskrives kun i teksten. De mest nyttige feltkendetegn er den gennemskinnelige abrikos- til laksefarve, den gummiagtige spaltede tragt eller tunge, den blegere fertile ydre overflade, og vækst på jord over begravet nåletræsved.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Bævretunge"
+    },
+    "de": {
+      "description": "Ein saprotropher Gallertpilz, der in kleinen Büscheln auf dem Boden über vergrabenem Holz fruktifiziert, fast immer unter Nadelbäumen, oft in Bergwäldern. Frische Fruchtkörper sind gummiartig und gallertig, aprikosen- bis lachsfarben oder orangerot, 4–10 cm hoch und 4–15 cm breit. Jeder bildet einen seitlichen Trichter oder eine Zunge, tief an einer Seite gespalten und oft zu einem Ohr oder einer Trompete eingerollt, mit welligem, leicht gelapptem Rand. Zwischen Hut und Stiel gibt es keine klare Grenze. Die innere (obere) Fläche ist glatt und meist kräftiger gefärbt als die blassere, glatte bis schwach geaderte fertile Außenfläche, die zu einer kurzen, fein filzigen, typisch 1,5 cm dicken Basis hin fast weiß verblasst. Das Fleisch ist biegsam und 2–3,5 mm dick.",
+      "cap": "Der Fruchtkörper ist 4–15 cm breit und 4–10 cm hoch, ohne deutlichen Hut. Er bildet einen seitlichen Trichter oder eine Zunge, an einer Seite gespalten, mit welligem, leicht gelapptem Rand. Die Innenfläche ist glatt, durchscheinend aprikosen- bis lachsfarben oder orangerot. Benachbarte Trichter wachsen oft in kleinen Büscheln aus Erde und Nadelstreu.",
+      "hymenium": "Die fertile Fläche ist die blassere, glatte bis schwach geaderte äußere (untere) Seite des Trichters. Sie ist weder lamellig noch porig oder stachelig.",
+      "stipe": "Ein deutlicher Stiel fehlt. Der Fruchtkörper verjüngt sich zu einer kurzen, fein filzigen, fast weißen Basis von typisch 1,5 cm Dicke, die in der Streu über vergrabenem Holz sitzt.",
+      "flesh": "Das Fleisch ist biegsam, gummiartig und gallertig, aprikosen- bis orangerosa, 2–3,5 mm dick und wird beim Trocknen zäher.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind ellipsoid bis zylindrisch, glatt und hyalin und messen 9–11 × 5–6 µm.",
+      "habitat": "Er wächst in kleinen Büscheln auf dem Boden über vergrabenem Totholz, fast immer unter Nadelbäumen, oft in Bergwäldern und auf kalkhaltigen Böden. In Europa fruktifiziert er vor allem von Juni bis November, am häufigsten im Spätsommer und Herbst, Fruchtkörper können aber auch zu anderen Jahreszeiten erscheinen.",
+      "uses": "Essbar, aber fade und von geringem kulinarischen Wert. Manchmal wird er roh in Salaten gegessen. Dieser Katalog führt ihn als essbar, als Speisepilz lohnt er sich jedoch nicht.",
+      "confusion": "Lentinellus cochleatus hat eine ähnliche Trichter- oder Muschelform, besitzt aber Lamellen und riecht oft nach Anis. Pleurocybella porrigens ist weiß bis cremefarben, weniger gummiartig und ebenfalls lamellig. Otidea onotica und Aleuria aurantia sind orange Becherlinge mit brüchigem, nicht gummiartigem Fleisch und ohne stielartige Basis. Auricularia auricula-judae ist ein brauner, ohrförmiger Gallertpilz. Tremella mesenterica bildet gelbe, hirnartige Lappen an Holz.",
+      "notes": "Die gespeicherte Breite von 4–15 cm ist die Fruchtkörperbreite; die typische Höhe von 4–10 cm, die Fleischdicke von 2–3,5 mm und die 1,5 cm dicke Basis werden nur im Text beschrieben. Die nützlichsten Freilandmerkmale sind die durchscheinende Aprikosen- bis Lachsfarbe, der gummiartige gespaltene Trichter oder die Zunge, die blassere fertile Außenfläche und das Wachstum auf dem Boden über vergrabenem Nadelholz.",
+      "names": [
+        "Rötlicher Gallerttrichter"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473292"
+      ],
+      "label": "Fleischroter Gallerttrichter"
+    },
+    "en": {
+      "description": "A saprobic jelly fungus that fruits in small tufts on the ground over buried wood, almost always under conifers, often in mountain woods. Fresh fruitbodies are rubbery and gelatinous, apricot to salmon-pink or orange-red, and 4–10 cm tall and 4–15 cm wide. Each is an off-centre funnel or tongue, deeply split down one side and often rolled into an ear or trumpet, with a wavy, slightly lobed margin. There is no clear boundary between cap and stem. The inner (upper) surface is smooth and usually a deeper colour than the paler, smooth to faintly veined fertile outer surface, which fades to almost white towards a short, finely felted base typically 1.5 cm thick. The flesh is flexible and 2–3.5 mm thick.",
+      "cap": "The fruitbody is 4–15 cm wide and 4–10 cm tall, with no clear cap. It forms an off-centre funnel or tongue, split down one side, with a wavy, slightly lobed margin. The inner surface is smooth, translucent apricot to salmon-pink or orange-red. Neighbouring funnels often grow in small tufts from soil and needle litter.",
+      "hymenium": "The fertile surface is the paler, smooth to faintly veined outer (underside) face of the funnel. It is not gilled, poroid or toothed.",
+      "stipe": "There is no distinct stem. The fruitbody narrows into a short, finely felted, almost white base typically 1.5 cm thick, seated in the litter over buried wood.",
+      "flesh": "The flesh is flexible, rubbery and gelatinous, apricot to orange-pink, and 2–3.5 mm thick, becoming tougher as it dries.",
+      "sporePrint": "The spore print is white. Spores are ellipsoidal to cylindrical, smooth and hyaline, and measure 9–11 × 5–6 µm.",
+      "habitat": "It grows in small tufts on the ground over buried dead wood, almost always under conifers, often in mountain woods and on calcareous soils. In Europe it fruits mainly from June to November, and is most often seen in late summer and autumn, though fruitbodies can appear at other times of year.",
+      "uses": "Edible but bland, and of little culinary value. It is sometimes eaten raw in salads. This catalog treats it as edible, but it is not worthwhile as food.",
+      "confusion": "Lentinellus cochleatus has a similar funnel or shell shape but has gills and often smells of aniseed. Pleurocybella porrigens is white to cream, less rubbery, and also has gills. Otidea onotica and Aleuria aurantia are orange cup fungi with brittle, not rubbery, flesh and no stem-like base. Auricularia auricula-judae is brown, ear-shaped jelly. Tremella mesenterica forms yellow, brain-like lobes on wood.",
+      "notes": "The stored width of 4–15 cm is the fruitbody width; the typical height of 4–10 cm, the flesh thickness of 2–3.5 mm, and the 1.5 cm base are described in the text only. The most useful field characters are the translucent apricot-to-salmon colour, the rubbery split funnel or tongue, the paler fertile outer surface, and growth on soil over buried conifer wood.",
+      "names": [
+        "Salmon Salad",
+        "Red Jelly Fungus"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/guepinia-helvelloides.php",
+        "https://www.mushroomexpert.com/guepinia_helvelloides.html",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=189772",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=189772",
+        "https://api.gbif.org/v1/species/8824388",
+        "https://www.inaturalist.org/taxa/348814",
+        "https://www.wikidata.org/wiki/Q1473292",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Apricot Jelly"
+    },
+    "es": {
+      "description": "Un hongo gelatinoso saprófito que fructifica en pequeños grupos sobre el suelo, por encima de madera enterrada, casi siempre bajo coníferas, a menudo en bosques de montaña. Los cuerpos frescos son cauchosos y gelatinosos, de color albaricoque a rosa salmón o rojo anaranjado, de 4–10 cm de alto y 4–15 cm de ancho. Cada uno es un embudo o lengua descentrado, hendido profundamente por un lado y a menudo enrollado en forma de oreja o trompeta, con un margen ondulado y ligeramente lobulado. No hay un límite claro entre sombrero y pie. La superficie interna (superior) es lisa y suele ser de un color más intenso que la superficie fértil externa, más pálida, lisa o débilmente venosa, que palidece hasta casi el blanco hacia una base corta, finamente afelpada, de unos 1,5 cm de grosor. La carne es flexible y tiene 2–3,5 mm de espesor.",
+      "cap": "El cuerpo fructífero mide 4–15 cm de ancho y 4–10 cm de alto, sin un sombrero nítido. Forma un embudo o lengua descentrado, hendido por un lado, con un margen ondulado y ligeramente lobulado. La superficie interna es lisa, de un albaricoque a rosa salmón o rojo anaranjado translúcido. Los embudos vecinos suelen crecer en pequeños grupos desde el suelo y el hojarasca de acículas.",
+      "hymenium": "La superficie fértil es la cara externa (inferior) del embudo, más pálida, lisa o débilmente venosa. No es laminar, poroide ni dentada.",
+      "stipe": "No hay un pie distinto. El cuerpo se estrecha en una base corta, finamente afelpada, casi blanca, de unos 1,5 cm de grosor, asentada en la hojarasca sobre madera enterrada.",
+      "flesh": "La carne es flexible, cauchosa y gelatinosa, de albaricoque a rosa anaranjado, de 2–3,5 mm de espesor, y se vuelve más dura al secarse.",
+      "sporePrint": "La esporada es blanca. Las esporas son elipsoidales a cilíndricas, lisas e hialinas, y miden 9–11 × 5–6 µm.",
+      "habitat": "Crece en pequeños grupos sobre el suelo por encima de madera muerta enterrada, casi siempre bajo coníferas, a menudo en bosques de montaña y en suelos calcáreos. En Europa fructifica principalmente de junio a noviembre, y se ve con más frecuencia a finales del verano y en otoño, aunque los cuerpos pueden aparecer en otras épocas del año.",
+      "uses": "Comestible pero insípido, y de poco valor culinario. A veces se come crudo en ensaladas. Este catálogo lo considera comestible, pero no merece la pena como alimento.",
+      "confusion": "Lentinellus cochleatus tiene una forma de embudo o concha similar, pero presenta láminas y a menudo huele a anís. Pleurocybella porrigens es blanca a crema, menos cauchosa y también tiene láminas. Otidea onotica y Aleuria aurantia son hongos acopados anaranjados, de carne quebradiza, no cauchosa, y sin base semejante a un pie. Auricularia auricula-judae es una gelatina parda en forma de oreja. Tremella mesenterica forma lóbulos amarillos, de aspecto cerebral, sobre la madera.",
+      "notes": "La anchura almacenada de 4–15 cm es la anchura del cuerpo fructífero; la altura típica de 4–10 cm, el espesor de la carne de 2–3,5 mm y la base de 1,5 cm se describen solo en el texto. Los caracteres de campo más útiles son el color translúcido de albaricoque a salmón, el embudo o lengua cauchoso hendido, la superficie fértil externa más pálida, y el crecimiento sobre suelo por encima de madera de conífera enterrada.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Lengua de lobo"
+    },
+    "et": {
+      "description": "Saprotroofne tarretisseene, mis viljub väikeste kogumikena maapinnal peidetud puidu kohal, peaaegu alati okaspuude all, sageli mäestikumetsades. Värsked viljakehad on kummjad ja tarretisjad, aprikoosi- kuni lõheroosad või oranžpunased, 4–10 cm kõrged ja 4–15 cm laiad. Igaüks on nihkes lehter või keel, ühelt küljelt sügavalt lõhestunud ja sageli kõrvaks või trompetiks keeratud, lainelise, veidi hõlmise servaga. Kübara ja jala vahel puudub selge piir. Sisemine (ülemine) pind on sile ja tavaliselt sügavama värviga kui kahvatum, sile kuni nõrgalt sooneline viljakas välispind, mis tuhmub peaaegu valgeks lühikese, peenelt viltja, tüüpiliselt 1,5 cm paksuse aluse suunas. Lihakude on painduv ja 2–3,5 mm paksune.",
+      "cap": "Viljakeha on 4–15 cm lai ja 4–10 cm kõrge, ilma selge kübarata. See moodustab nihkes lehtri või keele, ühelt küljelt lõhestunud, lainelise, veidi hõlmise servaga. Sisepind on sile, poolläbipaistev aprikoosi- kuni lõheroosa või oranžpunane. Naaberlehtrid kasvavad sageli väikeste kogumikena mullast ja okkakõdust.",
+      "hymenium": "Viljakas pind on lehtri kahvatum, sile kuni nõrgalt sooneline välimine (alumine) külg. See ei ole eoslehekestega, poorne ega ogaline.",
+      "stipe": "Selget jalga ei ole. Viljakeha aheneb lühikeseks, peenelt viltjaks, peaaegu valgeks aluseks, mille tüüpiline paksus on 1,5 cm, ja mis istub kõdus peidetud puidu kohal.",
+      "flesh": "Lihakude on painduv, kummjas ja tarretisjas, aprikoosi- kuni oranžroosa, 2–3,5 mm paksune ning muutub kuivades sitkemaks.",
+      "sporePrint": "Eospulber on valge. Eosed on ellipsoidse kuni silinderja kujuga, siledad ja värvitud ning mõõtmetega 9–11 × 5–6 µm.",
+      "habitat": "Kasvab väikeste kogumikena maapinnal peidetud surnud puidu kohal, peaaegu alati okaspuude all, sageli mäestikumetsades ja lubjarikkal mullal. Euroopas viljub ta peamiselt juunist novembrini, kõige sagedamini suve lõpus ja sügisel, kuid viljakehad võivad ilmuda ka muul ajal aastas.",
+      "uses": "Söödav, kuid maitsetu ja väikese kulinaarse väärtusega. Mõnikord süüakse teda toorelt salatites. See kataloog peab teda söödavaks, kuid toiduna ei ole ta seda väärt.",
+      "confusion": "Lentinellus cochleatus on sarnase lehtri- või karbikujuga, ent tal on eoslehekesed ja ta lõhnab sageli aniisi järele. Pleurocybella porrigens on valge kuni kreemjas, vähem kummjas ja samuti eoslehekestega. Otidea onotica ja Aleuria aurantia on oranžid karikseened haprama, mitte kummja lihaga ja ilma jalataolise aluseta. Auricularia auricula-judae on pruun, kõrvakujuline tarretisseene. Tremella mesenterica moodustab kollaseid, ajutaolisi hõlmasid puidul.",
+      "notes": "Salvestatud laius 4–15 cm on viljakeha laius; tüüpiline kõrgus 4–10 cm, liha paksus 2–3,5 mm ja 1,5 cm alus on kirjeldatud ainult tekstis. Kasulikumad välimustunnused on poolläbipaistev aprikoosi- kuni lõhevärvus, kummjas lõhestunud lehter või keel, kahvatum viljakas välispind ning kasv mullal peidetud okaspuupuidu kohal.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473292"
+      ],
+      "label": "lehterüdik"
+    },
+    "fa": {
+      "description": "قارچ ژله‌ای گندروی که به صورت دسته‌های کوچک روی خاک، بالای چوب مدفون، تقریباً همیشه زیر مخروطیان و غالباً در جنگل‌های کوهستانی میوه می‌دهد. اندام‌های بارده تازه لاستیکی و ژله‌ای هستند، به رنگ زردآلو تا صورتیِ سالمون یا سرخ‌نارنجی، به بلندی 4–10 cm و پهنای 4–15 cm. هر کدام قیف یا زبانی خارج از مرکز است، از یک سو عمیقاً شکافته و اغلب به شکل گوش یا شیپور پیچیده، با حاشیه موج‌دار و اندکی لوب‌دار. بین کلاهک و پایه مرز روشنی نیست. سطح درونی (بالایی) صاف است و معمولاً از سطح بارور بیرونیِ رنگ‌پریده‌تر، صاف تا اندکی رگه‌دار، تیره‌تر است؛ این سطح به‌سوی پایه‌ای کوتاه، نمدین ظریف و معمولاً به ضخامت 1.5 cm تقریباً تا سفید کم‌رنگ می‌شود. گوشت انعطاف‌پذیر و به ضخامت 2–3.5 mm است.",
+      "cap": "اندام بارده پهنای 4–15 cm و بلندی 4–10 cm دارد و کلاهک روشنی ندارد. قیف یا زبانی خارج از مرکز می‌سازد که از یک سو شکافته است و حاشیه موج‌دار و اندکی لوب‌دار دارد. سطح درونی صاف، زردآلوی نیمه‌شفاف تا صورتیِ سالمون یا سرخ‌نارنجی است. قیف‌های همسایه غالباً به صورت دسته‌های کوچک از خاک و پوشال سوزنی بیرون می‌آیند.",
+      "hymenium": "سطح بارور، رویه بیرونی (زیرین) رنگ‌پریده‌تر، صاف تا اندکی رگه‌دارِ قیف است. تیغه‌ای، لوله‌ای یا دندانه‌ای نیست.",
+      "stipe": "پایه متمایزی نیست. اندام بارده به پایه‌ای کوتاه، نمدین ظریف و تقریباً سفید، معمولاً به ضخامت 1.5 cm باریک می‌شود که در پوشال بالای چوب مدفون نشسته است.",
+      "flesh": "گوشت انعطاف‌پذیر، لاستیکی و ژله‌ای است، زردآلو تا صورتیِ نارنجی، به ضخامت 2–3.5 mm، و با خشک شدن سخت‌تر می‌شود.",
+      "sporePrint": "نقش هاگ سفید است. هاگ‌ها بیضوی تا استوانه‌ای، صاف و بی‌رنگ‌اند و اندازه آنها 9–11 × 5–6 µm است.",
+      "habitat": "به صورت دسته‌های کوچک روی خاک بالای چوب مردهٔ مدفون می‌روید، تقریباً همیشه زیر مخروطیان، غالباً در جنگل‌های کوهستانی و خاک‌های آهکی. در اروپا عمدتاً از ژوئن تا نوامبر میوه می‌دهد و بیشتر در اواخر تابستان و پاییز دیده می‌شود، هرچند اندام‌های بارده ممکن است در زمان‌های دیگری از سال نیز ظاهر شوند.",
+      "uses": "خوردنی اما بی‌مزه است و ارزش آشپزی کمی دارد. گاهی خام در سالاد خورده می‌شود. این فهرست آن را خوردنی می‌داند، اما به‌عنوان غذا زحمتش را نمی‌ارزد.",
+      "confusion": "Lentinellus cochleatus شکل قیف یا صدف مشابهی دارد، اما تیغه دارد و غالباً بوی انیسون می‌دهد. Pleurocybella porrigens سفید تا کرم، کمتر لاستیکی است و آن نیز تیغه دارد. Otidea onotica و Aleuria aurantia قارچ‌های کاسه‌ای نارنجی با گوشت شکننده، نه لاستیکی، و بدون پایه‌ای ساقه‌مانند هستند. Auricularia auricula-judae ژله‌ای قهوه‌ای به شکل گوش است. Tremella mesenterica بر روی چوب لوب‌های زرد مغزمانند می‌سازد.",
+      "notes": "پهنای ذخیره‌شده 4–15 cm پهنای اندام بارده است؛ بلندی معمول 4–10 cm، ضخامت گوشت 2–3.5 mm و پایه 1.5 cm فقط در متن آمده است. سودمندترین نشانه‌های صحرایی رنگ نیمه‌شفاف زردآلو تا سالمون، قیف یا زبان لاستیکی شکافته، سطح بارور بیرونی رنگ‌پریده‌تر، و رویش روی خاک بالای چوب مخروطی مدفون است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Lahottava hyytelösieni, joka itiöemii pieninä ryhminä maassa haudatun puun päällä, lähes aina havupuiden alla, usein vuoristometsissä. Tuoreet itiöemät ovat kumimaisia ja hyytelömäisiä, aprikoosin- tai lohenpunaisia tai oranssinpunaisia, 4–10 cm korkeita ja 4–15 cm leveitä. Kukin on sivussa oleva suppilo tai kieli, syvästi yhdeltä sivulta haljennut ja usein korvaksi tai torveksi kiertynyt, aaltomaisine, hieman liuskaisine reunoineen. Lakin ja jalan rajaa ei erotu selvästi. Sisempi (ylä)pinta on sileä ja yleensä syvemmän värinen kuin kalpeampi, sileä tai heikosti suoninen itiölavainen ulkopinta, joka haalenee lähes valkoiseksi lyhyttä, hienosti huopaista, tyypillisesti 1,5 cm paksua tyveä kohti. Malo on joustavaa ja 2–3,5 mm paksua.",
+      "cap": "Itiöemä on 4–15 cm leveä ja 4–10 cm korkea, ilman selvää lakkia. Se muodostaa sivussa olevan suppilon tai kielen, yhdeltä sivulta haljenneen, aaltomaisine, hieman liuskaisine reunoineen. Sisäpinta on sileä, läpikuultavan aprikoosin- tai lohenpunainen tai oranssinpunainen. Vierekkäiset suppilot kasvavat usein pieninä ryhminä maasta ja neulaskarikkeesta.",
+      "hymenium": "Itiölavainen pinta on suppilon kalpeampi, sileä tai heikosti suoninen ulompi (ala)pinta. Se ei ole helttainen, pillimäinen eikä piikkinen.",
+      "stipe": "Selvää jalkaa ei ole. Itiöemä kapenee lyhyeksi, hienosti huopaiseksi, lähes valkoiseksi tyveksi, joka on tyypillisesti 1,5 cm paksu ja istuu karikkeessa haudatun puun päällä.",
+      "flesh": "Malo on joustavaa, kumimaista ja hyytelömäistä, aprikoosin- tai oranssinpunaista, 2–3,5 mm paksua, ja kuivuessaan se sitkistyy.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat ellipsoidisia tai lieriömäisiä, sileitä ja hyaliinisia, kooltaan 9–11 × 5–6 µm.",
+      "habitat": "Kasvaa pieninä ryhminä maassa haudatun kuolleen puun päällä, lähes aina havupuiden alla, usein vuoristometsissä ja kalkkipitoisilla mailla. Euroopassa se itiöemii pääasiassa kesäkuusta marraskuuhun, useimmiten loppukesällä ja syksyllä, vaikka itiöemiä voi ilmestyä myös muina vuodenaikoina.",
+      "uses": "Syötävä mutta mieto, eikä sillä ole suurta ruokailuarvoa. Sitä syödään joskus raakana salaateissa. Tämä luettelo pitää sitä syötävänä, mutta ruoaksi se ei ole vaivan arvoinen.",
+      "confusion": "Lentinellus cochleatus on samantapainen suppilo- tai simpukkamuoto, mutta sillä on helttoja ja se tuoksuu usein anikselta. Pleurocybella porrigens on valkea tai kermanvärinen, vähemmän kumimainen ja myös heltallinen. Otidea onotica ja Aleuria aurantia ovat oransseja kuppisieniä, joiden malo on haurasta, ei kumimaista, eikä niillä ole jalkamaista tyveä. Auricularia auricula-judae on ruskea, korvanmuotoinen hyytelösieni. Tremella mesenterica muodostaa keltaisia, aivomaisia liuskoja puulle.",
+      "notes": "Tallennettu leveys 4–15 cm on itiöemän leveys; tyypillinen korkeus 4–10 cm, malon paksuus 2–3,5 mm ja 1,5 cm tyvi kuvataan vain tekstissä. Hyödyllisimpiä maastotuntomerkkejä ovat läpikuultava aprikoosin- tai lohenväri, kumimainen haljennut suppilo tai kieli, kalpeampi itiölavainen ulkopinta sekä kasvu maassa haudatun havupuun päällä.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473292"
+      ],
+      "label": "suppilohytykkä"
+    },
+    "fr": {
+      "description": "Un champignon gélatineux saprophyte qui fructifie en petites touffes sur le sol, au-dessus de bois enterré, presque toujours sous des conifères, souvent en forêt de montagne. Les sporophores frais sont caoutchouteux et gélatineux, d’un abricot à rose saumon ou rouge orangé, hauts de 4–10 cm et larges de 4–15 cm. Chacun est un entonnoir ou une langue excentré, profondément fendu d’un côté et souvent enroulé en oreille ou en trompette, à marge ondulée, légèrement lobée. Il n’y a pas de limite nette entre chapeau et pied. La face interne (supérieure) est lisse et généralement d’une teinte plus soutenue que la face fertile externe, plus pâle, lisse à faiblement veinée, qui pâlit jusqu’au presque blanc vers une base courte, finement feutrée, typiquement épaisse de 1,5 cm. La chair est souple et épaisse de 2–3,5 mm.",
+      "cap": "Le sporophore mesure 4–15 cm de large et 4–10 cm de haut, sans chapeau distinct. Il forme un entonnoir ou une langue excentré, fendu d’un côté, à marge ondulée, légèrement lobée. La face interne est lisse, d’un abricot à rose saumon ou rouge orangé translucide. Les entonnoirs voisins poussent souvent en petites touffes depuis le sol et la litière d’aiguilles.",
+      "hymenium": "La surface fertile est la face externe (inférieure) de l’entonnoir, plus pâle, lisse à faiblement veinée. Elle n’est ni lamellée, ni porée, ni dentée.",
+      "stipe": "Il n’y a pas de pied distinct. Le sporophore se rétrécit en une base courte, finement feutrée, presque blanche, typiquement épaisse de 1,5 cm, logée dans la litière au-dessus de bois enterré.",
+      "flesh": "La chair est souple, caoutchouteuse et gélatineuse, d’abricot à rose orangé, épaisse de 2–3,5 mm, et devient plus coriace en séchant.",
+      "sporePrint": "La sporée est blanche. Les spores sont ellipsoïdes à cylindriques, lisses et hyalines, et mesurent 9–11 × 5–6 µm.",
+      "habitat": "Il pousse en petites touffes sur le sol au-dessus de bois mort enterré, presque toujours sous des conifères, souvent en forêt de montagne et sur sols calcaires. En Europe, il fructifie surtout de juin à novembre, le plus souvent en fin d’été et en automne, bien que des sporophores puissent apparaître à d’autres moments de l’année.",
+      "uses": "Comestible mais fade, et de faible intérêt culinaire. Il est parfois consommé cru en salade. Ce catalogue le considère comme comestible, mais il ne vaut pas la peine d’être récolté comme aliment.",
+      "confusion": "Lentinellus cochleatus a une forme d’entonnoir ou de coquille semblable, mais il porte des lames et sent souvent l’anis. Pleurocybella porrigens est blanc à crème, moins caoutchouteux, et porte aussi des lames. Otidea onotica et Aleuria aurantia sont des champignons en coupe orangés, à chair cassante et non caoutchouteuse, sans base en forme de pied. Auricularia auricula-judae est une gelée brune en forme d’oreille. Tremella mesenterica forme des lobes jaunes, d’aspect cérébriforme, sur le bois.",
+      "notes": "La largeur enregistrée de 4–15 cm est la largeur du sporophore ; la hauteur typique de 4–10 cm, l’épaisseur de chair de 2–3,5 mm et la base de 1,5 cm ne sont décrites que dans le texte. Les caractères de terrain les plus utiles sont la couleur translucide d’abricot à saumon, l’entonnoir ou la langue caoutchouteux fendu, la face fertile externe plus pâle, et la croissance sur le sol au-dessus de bois de conifère enterré.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Guépinie en helvelle"
+    },
+    "he": {
+      "description": "פטריית ג’לי ספרובית הפוריה באשכולות קטנים על הקרקע מעל עץ קבור, כמעט תמיד תחת מחטניים, לעיתים קרובות ביערות הרריים. גופי הפרי הטריים גומיים וג’לטיניים, בצבע משמש עד ורוד-סלמון או כתום-אדום, בגובה 4–10 cm וברוחב 4–15 cm. כל אחד הוא משפך או לשון לא-ממורכזים, שסועים עמוק מצד אחד ולעיתים קרובות מגולגלים לאוזן או חצוצרה, עם שוליים גליים ומעט אונתיים. אין גבול ברור בין כובע לגבעול. המשטח הפנימי (העליון) חלק ובדרך כלל כהה יותר מהמשטח הפוריה החיצוני החיוור יותר, החלק עד מעט מעורק, הדוהה כמעט ללבן לכיוון בסיס קצר, לבדי דק, שעוביו טיפוסי 1.5 cm. הבשר גמיש ועוביו 2–3.5 mm.",
+      "cap": "גוף הפרי רוחבו 4–15 cm וגובהו 4–10 cm, בלי כובע ברור. הוא יוצר משפך או לשון לא-ממורכזים, שסועים מצד אחד, עם שוליים גליים ומעט אונתיים. המשטח הפנימי חלק, שקוף-למחצה בצבע משמש עד ורוד-סלמון או כתום-אדום. משפכים שכנים גדלים לעיתים קרובות באשכולות קטנים מהקרקע וממצע המחטים.",
+      "hymenium": "המשטח הפוריה הוא הפן החיצוני (התחתון) החיוור יותר, החלק עד מעט מעורק, של המשפך. הוא אינו בעל דפים, נקבים או שיניים.",
+      "stipe": "אין גבעול מובחן. גוף הפרי מצטמצם לבסיס קצר, לבדי דק, כמעט לבן, שעוביו טיפוסי 1.5 cm, היושב במצע מעל עץ קבור.",
+      "flesh": "הבשר גמיש, גומי וג’לטיני, בצבע משמש עד כתום-ורוד, ועוביו 2–3.5 mm, והוא מתקשה בהתייבשו.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים אליפסואידיים עד גליליים, חלקים והיאליניים, וגודלם 9–11 × 5–6 µm.",
+      "habitat": "הוא גדל באשכולות קטנים על הקרקע מעל עץ מת קבור, כמעט תמיד תחת מחטניים, לעיתים קרובות ביערות הרריים ובקרקעות גיריות. באירופה הוא פורה בעיקר מיוני עד נובמבר, ונראה לרוב בסוף הקיץ ובסתיו, אף שגופי פרי יכולים להופיע גם בעונות אחרות בשנה.",
+      "uses": "אכיל אך תפל, וערכו הקולינרי מועט. לעיתים אוכלים אותו חי בסלטים. קטלוג זה מתייחס אליו כאכיל, אך אינו שווה את הטרחה כמזון.",
+      "confusion": "ל-Lentinellus cochleatus צורת משפך או צדף דומה, אך יש לו דפים והוא מריח לעיתים קרובות אניס. Pleurocybella porrigens לבן עד קרם, פחות גומי, וגם לו דפים. Otidea onotica ו-Aleuria aurantia הן פטריות גביע כתומות עם בשר שביר, לא גומי, ובלי בסיס דמוי גבעול. Auricularia auricula-judae היא ג’לי חום דמוי אוזן. Tremella mesenterica יוצרת אונות צהובות דמויות מוח על עץ.",
+      "notes": "הרוחב המאוחסן 4–15 cm הוא רוחב גוף הפרי; הגובה הטיפוסי 4–10 cm, עובי הבשר 2–3.5 mm והבסיס 1.5 cm מתוארים בטקסט בלבד. הסימנים השימושיים ביותר בשדה הם הצבע השקוף-למחצה ממשמש עד סלמון, המשפך או הלשון הגומיים השסועים, המשטח הפוריה החיצוני החיוור יותר, והגידול על קרקע מעל עץ מחטני קבור.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक सप्रोबिक जेली कवक जो दबी हुई लकड़ी के ऊपर भूमि पर, लगभग हमेशा शंकुधारी वृक्षों के नीचे, अक्सर पहाड़ी वनों में छोटे गुच्छों में फलता है। ताज़ी फलकायाएँ रबर जैसी और जेलीनुमा होती हैं, खूबानी से सैल्मन-गुलाबी या नारंगी-लाल, 4–10 cm ऊँची और 4–15 cm चौड़ी। प्रत्येक एक अकेन्द्रित कीप या जीभ है, एक ओर गहरी फटी हुई और अक्सर कान या तुरही की तरह लिपटी, लहरदार, हल्के खंडित किनारे वाली। टोपी और डंठल के बीच कोई स्पष्ट सीमा नहीं होती। भीतरी (ऊपरी) सतह चिकनी होती है और आमतौर पर अधिक फीकी, चिकनी से हल्की शिरीय उर्वर बाहरी सतह से गहरे रंग की होती है, जो आमतौर पर 1.5 cm मोटी छोटी, बारीक महसूसी आधार की ओर लगभग सफेद तक फीकी पड़ जाती है। गूदा लचीला और 2–3.5 mm मोटा होता है।",
+      "cap": "फलकाया 4–15 cm चौड़ी और 4–10 cm ऊँची होती है, बिना स्पष्ट टोपी के। यह एक ओर से फटी, लहरदार और हल्के खंडित किनारे वाली अकेन्द्रित कीप या जीभ बनाती है। भीतरी सतह चिकनी, पारभासी खूबानी से सैल्मन-गुलाबी या नारंगी-लाल होती है। पड़ोसी कीपें अक्सर मिट्टी और पत्ती-सुइयों की परत से छोटे गुच्छों में उगती हैं।",
+      "hymenium": "उर्वर सतह कीप की अधिक फीकी, चिकनी से हल्की शिरीय बाहरी (निचली) सतह है। यह गिलयुक्त, छिद्रिल या दंतुर नहीं है।",
+      "stipe": "कोई स्पष्ट डंठल नहीं होता। फलकाया एक छोटी, बारीक महसूसी, लगभग सफेद आधार में संकरी हो जाती है, जो आमतौर पर 1.5 cm मोटी होती है और दबी हुई लकड़ी के ऊपर गिरे पत्तों में बैठी रहती है।",
+      "flesh": "गूदा लचीला, रबर जैसा और जेलीनुमा होता है, खूबानी से नारंगी-गुलाबी, 2–3.5 mm मोटा, और सूखने पर अधिक कठोर हो जाता है।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु दीर्घवृत्ताकार से बेलनाकार, चिकने और रंगहीन होते हैं, और 9–11 × 5–6 µm माप के होते हैं।",
+      "habitat": "यह दबी हुई मृत लकड़ी के ऊपर भूमि पर, लगभग हमेशा शंकुधारी वृक्षों के नीचे, अक्सर पहाड़ी वनों और चूनायुक्त मृदाओं पर छोटे गुच्छों में उगता है। यूरोप में यह मुख्यतः जून से नवंबर तक फलता है, और सबसे अधिक देर गर्मी और शरद में दिखता है, यद्यपि फलकायाएँ वर्ष के अन्य समय भी दिखाई दे सकती हैं।",
+      "uses": "खाद्य किंतु फीका, और पाक मूल्य कम है। कभी-कभी इसे सलाद में कच्चा खाया जाता है। यह सूची इसे खाद्य मानती है, पर भोजन के रूप में यह श्रम के योग्य नहीं है।",
+      "confusion": "Lentinellus cochleatus की आकृति समान कीप या शंख जैसी होती है, पर इसमें गिल होती हैं और अक्सर सौंफ जैसी गंध आती है। Pleurocybella porrigens सफेद से क्रीम, कम रबर जैसी होती है, और इसमें भी गिल होती हैं। Otidea onotica और Aleuria aurantia नारंगी प्यालेनुमा कवक हैं जिनका गूदा भंगुर होता है, रबर जैसा नहीं, और डंठल जैसा आधार नहीं होता। Auricularia auricula-judae भूरा, कान के आकार का जेली कवक है। Tremella mesenterica लकड़ी पर पीले, मस्तिष्क जैसे खंड बनाता है।",
+      "notes": "संचित चौड़ाई 4–15 cm फलकाया की चौड़ाई है; विशिष्ट ऊँचाई 4–10 cm, गूदे की मोटाई 2–3.5 mm, और 1.5 cm आधार केवल पाठ में वर्णित हैं। सबसे उपयोगी क्षेत्र लक्षण पारभासी खूबानी-से-सैल्मन रंग, रबर जैसी फटी कीप या जीभ, अधिक फीकी उर्वर बाहरी सतह, और दबी हुई शंकुधारी लकड़ी के ऊपर मिट्टी पर वृद्धि हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Saprofagna žele gljiva koja plodonosi u malim skupinama na tlu iznad zakopanog drva, gotovo uvijek pod četinjačama, često u planinskim šumama. Svježa plodišta su gumena i želeasta, marelično do losos-ružičasta ili narančastocrvena, visoka 4–10 cm i široka 4–15 cm. Svako je ekscentrični lijevak ili jezik, duboko rascijepan niz jednu stranu i često smotan u uho ili trubu, s valovitim, blago režnjevitim rubom. Između klobuka i stručka nema jasne granice. Unutarnja (gornja) površina je glatka i obično jače obojena od bljeđe, glatke do slabo žilave plodne vanjske površine, koja prema kratkoj, fino filcastoj bazi tipično debljine 1,5 cm blijedi do gotovo bijele. Meso je savitljivo i debelo 2–3,5 mm.",
+      "cap": "Plodište je široko 4–15 cm i visoko 4–10 cm, bez jasnog klobuka. Tvori ekscentrični lijevak ili jezik, rascijepan niz jednu stranu, s valovitim, blago režnjevitim rubom. Unutarnja površina je glatka, prozirno marelična do losos-ružičasta ili narančastocrvena. Susjedni lijevci često rastu u malim skupinama iz tla i crnogorične stelje.",
+      "hymenium": "Plodna površina je bljeđa, glatka do slabo žilava vanjska (donja) strana lijevka. Nije listićava, cjevasta ni zupčasta.",
+      "stipe": "Jasnog stručka nema. Plodište se sužava u kratku, fino filcastu, gotovo bijelu bazu tipično debljine 1,5 cm, smještenu u stelji iznad zakopanog drva.",
+      "flesh": "Meso je savitljivo, gumeno i želeasto, marelično do narančastoružičasto, debelo 2–3,5 mm, a sušenjem postaje žilavije.",
+      "sporePrint": "Otisak spora je bijel. Spore su elipsoidne do cilindrične, glatke i bezbojne te mjere 9–11 × 5–6 µm.",
+      "habitat": "Raste u malim skupinama na tlu iznad zakopanog mrtvog drva, gotovo uvijek pod četinjačama, često u planinskim šumama i na vapnenastim tlima. U Europi plodonosi uglavnom od lipnja do studenoga, najčešće krajem ljeta i u jesen, iako se plodišta mogu pojaviti i u drugim dijelovima godine.",
+      "uses": "Jestiva, ali bljutava i od male kulinarske vrijednosti. Ponekad se jede sirova u salatama. Ovaj katalog smatra je jestivom, ali kao hrana nije vrijedna truda.",
+      "confusion": "Lentinellus cochleatus ima sličan oblik lijevka ili školjke, ali ima listiće i često miriše na anis. Pleurocybella porrigens je bijela do kremasta, manje gumena i također ima listiće. Otidea onotica i Aleuria aurantia su narančaste zdjelaste gljive lomljivog, ne gumenog mesa i bez stručkasto baze. Auricularia auricula-judae je smeđa, ušasta žele gljiva. Tremella mesenterica tvori žute, mozgovite režnjeve na drvu.",
+      "notes": "Pohranjena širina 4–15 cm je širina plodišta; tipična visina 4–10 cm, debljina mesa 2–3,5 mm i baza 1,5 cm opisani su samo u tekstu. Najkorisnija terenska obilježja su prozirna marelična do losos boja, gumeni rascijepani lijevak ili jezik, bljeđa plodna vanjska površina i rast na tlu iznad zakopanog crnogoričnog drva.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Szaprotróf kocsonyás gomba, amely kis csoportokban terem a talajon, eltemetett fa felett, csaknem mindig fenyők alatt, gyakran hegyi erdőkben. A friss termőtestek gumiszerűek és kocsonyásak, sárgabarack- vagy lazacszínűek vagy narancsvörösek, 4–10 cm magasak és 4–15 cm szélesek. Mindegyik oldalra tolt tölcsér vagy nyelv, az egyik oldalon mélyen hasított, gyakran fül vagy trombita alakúra csavarodott, hullámos, kissé karéjos széllel. Kalap és tönk között nincs éles határ. A belső (felső) felszín sima, általában sötétebb, mint a halványabb, sima vagy gyengén erezett termő külső felszín, amely egy rövid, finoman nemezes, tipikusan 1,5 cm vastag bázis felé csaknem fehérré halványul. A hús hajlékony, 2–3,5 mm vastag.",
+      "cap": "A termőtest 4–15 cm széles és 4–10 cm magas, határozott kalap nélkül. Oldalra tolt tölcsért vagy nyelvet alkot, egyik oldalán hasítva, hullámos, kissé karéjos széllel. A belső felszín sima, áttetsző sárgabarack- vagy lazacszínű vagy narancsvörös. A szomszédos tölcsérek gyakran kis csoportokban nőnek a talajból és a tűavarból.",
+      "hymenium": "A termőfelület a tölcsér halványabb, sima vagy gyengén erezett külső (alsó) oldala. Nem lemezes, csöves vagy tüskés.",
+      "stipe": "Külön tönk nincs. A termőtest rövid, finoman nemezes, csaknem fehér bázissá keskenyedik, amely tipikusan 1,5 cm vastag, és az avarban ül az eltemetett fa felett.",
+      "flesh": "A hús hajlékony, gumiszerű és kocsonyás, sárgabarack- vagy narancsrózsaszín, 2–3,5 mm vastag, száradáskor szívósabbá válik.",
+      "sporePrint": "A spórapor fehér. A spórák ellipszoidok vagy hengeresek, simák és színtelenek, méretük 9–11 × 5–6 µm.",
+      "habitat": "Kis csoportokban nő a talajon eltemetett holt fa felett, csaknem mindig fenyők alatt, gyakran hegyi erdőkben és meszes talajokon. Európában főként júniustól novemberig terem, leggyakrabban nyár végén és ősszel, de termőtestek az év más szakában is megjelenhetnek.",
+      "uses": "Ehető, de ízetlen, és konyhai értéke csekély. Néha nyersen, salátában fogyasztják. Ez a katalógus ehetőnek tekinti, de ételként nem éri meg.",
+      "confusion": "A Lentinellus cochleatus hasonló tölcsér vagy kagyló alakú, de lemezes, és gyakran ánizsra emlékeztet. A Pleurocybella porrigens fehér vagy krémszínű, kevésbé gumiszerű, és szintén lemezes. Az Otidea onotica és az Aleuria aurantia narancsszínű csészegombák, törékeny, nem gumiszerű hússal, tönkszerű bázis nélkül. Az Auricularia auricula-judae barna, fül alakú kocsonyás gomba. A Tremella mesenterica sárga, agyszerű lebenyeket képez fán.",
+      "notes": "A tárolt 4–15 cm-es szélesség a termőtest szélessége; a tipikus 4–10 cm-es magasság, a 2–3,5 mm-es húsvastagság és az 1,5 cm-es bázis csak a szövegben szerepel. A leghasznosabb terepi bélyegek az áttetsző sárgabarack- vagy lazacszín, a gumiszerű hasított tölcsér vagy nyelv, a halványabb termő külső felszín, és a talajon, eltemetett fenyőfa feletti növekedés.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Narancsvörös kocsonyásgomba"
+    },
+    "id": {
+      "description": "Jamur jeli saprofit yang berbuah dalam rumpun kecil di tanah di atas kayu terkubur, hampir selalu di bawah konifer, sering di hutan pegunungan. Tubuh buah segar bersifat karet dan jeli, berwarna aprikot hingga merah muda salmon atau merah jingga, tinggi 4–10 cm dan lebar 4–15 cm. Masing-masing berupa corong atau lidah yang tidak di tengah, terbelah dalam di satu sisi dan sering tergulung menjadi telinga atau terompet, dengan tepi bergelombang, sedikit berlobus. Tidak ada batas jelas antara tudung dan batang. Permukaan dalam (atas) halus dan biasanya lebih pekat warnanya daripada permukaan subur luar yang lebih pucat, halus hingga berurat samar, yang memudar hampir putih menuju pangkal pendek berbulu halus yang biasanya tebal 1,5 cm. Dagingnya lentur dan tebal 2–3,5 mm.",
+      "cap": "Tubuh buah lebar 4–15 cm dan tinggi 4–10 cm, tanpa tudung yang jelas. Ia membentuk corong atau lidah yang tidak di tengah, terbelah di satu sisi, dengan tepi bergelombang, sedikit berlobus. Permukaan dalam halus, aprikot hingga merah muda salmon atau merah jingga tembus cahaya. Corong tetangga sering tumbuh dalam rumpun kecil dari tanah dan seresah jarum.",
+      "hymenium": "Permukaan subur adalah sisi luar (bawah) corong yang lebih pucat, halus hingga berurat samar. Ia tidak berinsang, berpori, atau bergigi.",
+      "stipe": "Tidak ada batang yang jelas. Tubuh buah menyempit menjadi pangkal pendek berbulu halus, hampir putih, biasanya tebal 1,5 cm, duduk di seresah di atas kayu terkubur.",
+      "flesh": "Daging lentur, bersifat karet dan jeli, aprikot hingga jingga-merah muda, tebal 2–3,5 mm, dan menjadi lebih liat ketika mengering.",
+      "sporePrint": "Jejak spora berwarna putih. Spora berbentuk elipsoid hingga silindris, halus dan hialin, berukuran 9–11 × 5–6 µm.",
+      "habitat": "Tumbuh dalam rumpun kecil di tanah di atas kayu mati terkubur, hampir selalu di bawah konifer, sering di hutan pegunungan dan pada tanah berkapur. Di Eropa ia berbuah terutama dari Juni hingga November, paling sering pada akhir musim panas dan musim gugur, meskipun tubuh buah dapat muncul pada waktu lain dalam setahun.",
+      "uses": "Dapat dimakan tetapi hambar, dan bernilai kuliner rendah. Kadang dimakan mentah dalam salad. Katalog ini menganggapnya dapat dimakan, tetapi tidak layak sebagai makanan.",
+      "confusion": "Lentinellus cochleatus memiliki bentuk corong atau cangkang yang serupa, tetapi berinsang dan sering berbau adas manis. Pleurocybella porrigens berwarna putih hingga krem, kurang bersifat karet, dan juga berinsang. Otidea onotica dan Aleuria aurantia adalah jamur cawan jingga dengan daging rapuh, bukan karet, dan tanpa pangkal menyerupai batang. Auricularia auricula-judae adalah jeli cokelat berbentuk telinga. Tremella mesenterica membentuk cuping kuning menyerupai otak pada kayu.",
+      "notes": "Lebar tersimpan 4–15 cm adalah lebar tubuh buah; tinggi khas 4–10 cm, ketebalan daging 2–3,5 mm, dan pangkal 1,5 cm hanya diuraikan dalam teks. Ciri lapangan yang paling berguna adalah warna aprikot hingga salmon yang tembus cahaya, corong atau lidah karet yang terbelah, permukaan subur luar yang lebih pucat, dan pertumbuhan di tanah di atas kayu konifer terkubur.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo gelatinoso saprofita che fruttifica in piccoli ciuffi sul terreno, sopra legno sepolto, quasi sempre sotto conifere, spesso nei boschi di montagna. I corpi fruttiferi freschi sono gommosi e gelatinosi, di colore albicocca o rosa salmone oppure rosso-arancio, alti 4–10 cm e larghi 4–15 cm. Ciascuno è un imbuto o una lingua decentrato, profondamente fesso da un lato e spesso avvolto a orecchio o a tromba, con margine ondulato, leggermente lobato. Non c’è un confine netto tra cappello e gambo. La superficie interna (superiore) è liscia e di solito di un colore più intenso della superficie fertile esterna, più chiara, liscia o debolmente venata, che sbiadisce fino al quasi bianco verso una base breve, finemente feltrata, spessa tipicamente 1,5 cm. La carne è flessibile e spessa 2–3,5 mm.",
+      "cap": "Il corpo fruttifero è largo 4–15 cm e alto 4–10 cm, senza un cappello distinto. Forma un imbuto o una lingua decentrato, fesso da un lato, con margine ondulato, leggermente lobato. La superficie interna è liscia, di un albicocca o rosa salmone o rosso-arancio traslucido. Gli imbuti vicini crescono spesso in piccoli ciuffi dal suolo e dalla lettiera di aghi.",
+      "hymenium": "La superficie fertile è la faccia esterna (inferiore) dell’imbuto, più chiara, liscia o debolmente venata. Non è lamellata, poroide né dentata.",
+      "stipe": "Non c’è un gambo distinto. Il corpo si restringe in una base breve, finemente feltrata, quasi bianca, spessa tipicamente 1,5 cm, inserita nella lettiera sopra legno sepolto.",
+      "flesh": "La carne è flessibile, gommosa e gelatinosa, di albicocca o rosa-arancio, spessa 2–3,5 mm, e diventa più coriacea essiccando.",
+      "sporePrint": "La sporata è bianca. Le spore sono ellissoidali o cilindriche, lisce e ialine, e misurano 9–11 × 5–6 µm.",
+      "habitat": "Cresce in piccoli ciuffi sul terreno sopra legno morto sepolto, quasi sempre sotto conifere, spesso nei boschi di montagna e su suoli calcarei. In Europa fruttifica soprattutto da giugno a novembre, più spesso a fine estate e in autunno, anche se i corpi possono comparire in altri periodi dell’anno.",
+      "uses": "Commestibile ma insipido, e di scarso valore culinario. Talvolta si mangia crudo in insalata. Questo catalogo lo considera commestibile, ma non vale la pena raccoglierlo come alimento.",
+      "confusion": "Lentinellus cochleatus ha una forma di imbuto o di conchiglia simile, ma ha lamelle e spesso odora di anice. Pleurocybella porrigens è bianca o crema, meno gommosa, e ha anch’essa lamelle. Otidea onotica e Aleuria aurantia sono funghi a coppa arancioni, con carne fragile, non gommosa, e senza base simile a un gambo. Auricularia auricula-judae è una gelatina bruna a forma di orecchio. Tremella mesenterica forma lobi gialli, dall’aspetto cerebriforme, sul legno.",
+      "notes": "La larghezza memorizzata di 4–15 cm è la larghezza del corpo fruttifero; l’altezza tipica di 4–10 cm, lo spessore della carne di 2–3,5 mm e la base di 1,5 cm sono descritti solo nel testo. I caratteri di campo più utili sono il colore traslucido dall’albicocca al salmone, l’imbuto o la lingua gommosi fessi, la superficie fertile esterna più chiara e la crescita sul suolo sopra legno di conifera sepolto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "埋もれた材の上の地上に、ほとんど常に針葉樹の下、しばしば山地の林で小さな束になって発生する腐生性の膠質菌。新鮮な子実体はゴム質でゼラチン質、杏色から鮭肉色または橙赤色で、高さ4–10 cm、幅4–15 cm。それぞれが偏心した漏斗または舌形で、片側が深く裂け、しばしば耳またはラッパ状に巻き、波打ち、わずかに裂片状の縁をもつ。傘と柄のあいだに明瞭な境はない。内側（上面）は平滑で、通常、より淡い、平滑からわずかに脈状の孕性外面よりも色が濃い。この外面は、典型的には厚さ1.5 cmの短い細かいフェルト状の基部に向かってほぼ白まで退色する。肉は柔軟で厚さ2–3.5 mm。",
+      "cap": "子実体は幅4–15 cm、高さ4–10 cmで、明瞭な傘はない。片側が裂け、波打ちわずかに裂片状の縁をもつ偏心した漏斗または舌をなす。内面は平滑で、半透明の杏色から鮭肉色または橙赤色。隣接する漏斗は、しばしば土壌と針葉のリターから小さな束になって生じる。",
+      "hymenium": "孕性面は、漏斗のより淡い、平滑からわずかに脈状の外面（下面）である。ひだ、管孔、歯牙のいずれでもない。",
+      "stipe": "明瞭な柄はない。子実体は、埋もれた材の上のリターに座る、典型的には厚さ1.5 cmの短い細かいフェルト状でほぼ白い基部に細まる。",
+      "flesh": "肉は柔軟でゴム質かつゼラチン質、杏色から橙桃色、厚さ2–3.5 mmで、乾燥するとより硬くなる。",
+      "sporePrint": "胞子紋は白色。胞子は楕円形から円筒形、平滑で無色、大きさは9–11 × 5–6 µm。",
+      "habitat": "埋もれた枯れ材の上の地上に、ほとんど常に針葉樹の下、しばしば山地の林や石灰質土壌で小さな束になって生じる。ヨーロッパでは主に6月から11月に発生し、晩夏から秋に最も多く見られるが、子実体は一年のほかの時期にも現れることがある。",
+      "uses": "食用だが淡泊で、料理としての価値は低い。サラダに生で食べられることもある。本図鑑では食用とするが、食べ物としては労力に見合わない。",
+      "confusion": "Lentinellus cochleatus は類似の漏斗形または貝形だが、ひだがあり、しばしばアニスキの香りがする。Pleurocybella porrigens は白からクリーム色でゴム質が弱く、やはりひだがある。Otidea onotica と Aleuria aurantia は、もろくゴム質でない肉をもち、柄状の基部のない橙色の杯状菌である。Auricularia auricula-judae は褐色の耳形の膠質菌。Tremella mesenterica は材上に黄色い脳状の裂片をなす。",
+      "notes": "記録された幅4–15 cmは子実体の幅であり、典型的な高さ4–10 cm、肉の厚さ2–3.5 mm、基部1.5 cmは本文にのみ記す。最も有用な野外形質は、半透明の杏色から鮭肉色、ゴム質で裂けた漏斗または舌、より淡い孕性外面、および埋もれた針葉樹材の上の土壌に生じることである。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "ニカワジョウゴタケ"
+    },
+    "ko": {
+      "description": "묻힌 나무 위의 땅 위에서, 거의 항상 침엽수 아래, 흔히 산지 숲에서 작은 다발로 발생하는 부생성 교질균이다. 신선한 자실체는 고무질이고 젤라틴질이며, 살구색에서 연어분홍색 또는 주황적색이고, 높이 4–10 cm, 너비 4–15 cm이다. 각각은 중심이 치우친 깔때기 또는 혀 모양이며, 한쪽이 깊게 갈라지고 흔히 귀나 나팔처럼 말리며, 물결치고 약간 갈래진 가장자리를 갖는다. 갓과 대 사이에는 뚜렷한 경계가 없다. 안쪽(윗면)은 평활하고, 보통 더 옅고 평활하거나 희미하게 맥이 있는 가임성 바깥면보다 색이 진하다. 이 바깥면은 전형적으로 두께 1.5 cm인 짧고 잔잔한 털이 있는 기부를 향해 거의 흰색까지 옅어진다. 살은 유연하고 두께는 2–3.5 mm이다.",
+      "cap": "자실체는 너비 4–15 cm, 높이 4–10 cm이며 뚜렷한 갓이 없다. 한쪽이 갈라지고 물결치며 약간 갈래진 가장자리를 가진, 중심이 치우친 깔때기 또는 혀를 이룬다. 안쪽 면은 평활하고, 반투명의 살구색에서 연어분홍색 또는 주황적색이다. 이웃한 깔때기는 흔히 흙과 침엽 낙엽에서 작은 다발로 나온다.",
+      "hymenium": "가임면은 깔때기의 더 옅고, 평활하거나 희미하게 맥이 있는 바깥(아랫)면이다. 주름, 관공, 치아가 아니다.",
+      "stipe": "뚜렷한 대는 없다. 자실체는 묻힌 나무 위의 낙엽에 앉은, 전형적으로 두께 1.5 cm인 짧고 잔잔한 털이 있으며 거의 흰 기부로 좁아진다.",
+      "flesh": "살은 유연하고 고무질이며 젤라틴질이고, 살구색에서 주황분홍색이며 두께 2–3.5 mm이고, 마르면 더 질겨진다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 타원형에서 원통형이고 평활하며 무색이고, 크기는 9–11 × 5–6 µm이다.",
+      "habitat": "묻힌 죽은 나무 위의 땅 위에서, 거의 항상 침엽수 아래, 흔히 산지 숲과 석회질 토양에서 작은 다발로 자란다. 유럽에서는 주로 6월부터 11월까지 발생하며, 늦여름과 가을에 가장 흔히 보이지만, 자실체는 한 해의 다른 시기에도 나타날 수 있다.",
+      "uses": "식용이지만 맛이 싱겁고 요리로서의 가치는 적다. 가끔 샐러드에 생으로 먹는다. 이 도감은 식용으로 다루지만, 음식으로는 수고할 가치가 없다.",
+      "confusion": "Lentinellus cochleatus는 비슷한 깔때기 또는 조개 모양이지만 주름이 있고 흔히 아니스 향이 난다. Pleurocybella porrigens는 흰색에서 크림색이고 고무질이 덜하며 역시 주름이 있다. Otidea onotica와 Aleuria aurantia는 부서지기 쉽고 고무질이 아닌 살을 가지며 대 같은 기부가 없는 주황색 컵 버섯이다. Auricularia auricula-judae는 갈색의 귀 모양 교질균이다. Tremella mesenterica는 나무 위에 노란색의 뇌 같은 열편을 만든다.",
+      "notes": "저장된 너비 4–15 cm는 자실체의 너비이며, 전형적인 높이 4–10 cm, 살 두께 2–3.5 mm, 기부 1.5 cm는 본문에만 기술된다. 가장 유용한 야외 형질은 반투명의 살구색에서 연어색, 고무질의 갈라진 깔때기 또는 혀, 더 옅은 가임성 바깥면, 그리고 묻힌 침엽수 재 위의 흙에서 자라는 것이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Saprotrofinis drebutinis grybas, derantis mažomis kekėmis ant dirvos virš užkasto medienos, beveik visada po spygliuočiais, dažnai kalnų miškuose. Švieži vaisiakūniai gumini ir drebutiniai, abrikosiniai iki lašišinės rausvos ar oranžiškai raudoni, 4–10 cm aukščio ir 4–15 cm pločio. Kiekvienas yra ekscentriškas piltuvėlis arba liežuvis, giliai perskeltas vienoje pusėje ir dažnai susuktas į ausį arba trimitą, su banguotu, silpnai skiautėtu kraštu. Tarp kepurėlės ir koto nėra aiškios ribos. Vidinis (viršutinis) paviršius lygus ir paprastai sodresnės spalvos nei blankesnis, lygus iki silpnai gyslotas derlingasis išorinis paviršius, kuris link trumpo, smulkiai veltinio, paprastai 1,5 cm storio pagrindo nublanksta iki beveik balto. Mėsa lanksti ir 2–3,5 mm storio.",
+      "cap": "Vaisiakūnis yra 4–15 cm pločio ir 4–10 cm aukščio, be aiškios kepurėlės. Jis sudaro ekscentrišką piltuvėlį arba liežuvį, perskeltą vienoje pusėje, su banguotu, silpnai skiautėtu kraštu. Vidinis paviršius lygus, peršviečiamai abrikosinis iki lašišinės rausvos ar oranžiškai raudonas. Kaimyniniai piltuvėliai dažnai auga mažomis kekėmis iš dirvos ir spyglių paklotės.",
+      "hymenium": "Derlingasis paviršius yra blankesnė, lygi iki silpnai gyslota išorinė (apatinė) piltuvėlio pusė. Jis nėra lakštuotas, porėtas ar dygliuotas.",
+      "stipe": "Aiškaus koto nėra. Vaisiakūnis siaurėja į trumpą, smulkiai veltinį, beveik baltą pagrindą, paprastai 1,5 cm storio, sėdintį paklotėje virš užkasto medienos.",
+      "flesh": "Mėsa lanksti, guminė ir drebutinė, abrikosinė iki oranžiškai rausvos, 2–3,5 mm storio, džiūdama tampa kietesnė.",
+      "sporePrint": "Sporų milteliai balti. Sporos elipsoidinės iki cilindriškų, lygios ir bespalvės, matuoja 9–11 × 5–6 µm.",
+      "habitat": "Auga mažomis kekėmis ant dirvos virš užkasto negyvos medienos, beveik visada po spygliuočiais, dažnai kalnų miškuose ir kalkingose dirvose. Europoje dera daugiausia nuo birželio iki lapkričio, dažniausiai vasaros pabaigoje ir rudenį, nors vaisiakūniai gali pasirodyti ir kitu metų laiku.",
+      "uses": "Valgomas, bet beskonis ir mažos kulinarijos vertės. Kartais valgomas žalias salotose. Šis katalogas laiko jį valgomu, bet kaip maistas jis neverta vargo.",
+      "confusion": "Lentinellus cochleatus yra panašios piltuvėlio ar kriauklės formos, bet turi lakštelius ir dažnai kvepia anyžiumi. Pleurocybella porrigens yra balta iki kreminės, mažiau guminė ir taip pat turi lakštelius. Otidea onotica ir Aleuria aurantia yra oranžiniai taurelės grybai su trapia, ne gumine mėsa ir be koto pavidalo pagrindo. Auricularia auricula-judae yra rudas, ausies pavidalo drebutinis grybas. Tremella mesenterica sudaro geltonas, smegenų pavidalo skiltis ant medienos.",
+      "notes": "Išsaugotas 4–15 cm plotis yra vaisiakūnio plotis; būdingas 4–10 cm aukštis, 2–3,5 mm mėsos storis ir 1,5 cm pagrindas aprašomi tik tekste. Naudingiausi lauko požymiai yra peršviečiama abrikosinė iki lašišinė spalva, guminis perskeltas piltuvėlis ar liežuvis, blankesnis derlingasis išorinis paviršius ir augimas ant dirvos virš užkasto spygliuočių medienos.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Bobausinis drebutulis"
+    },
+    "lv": {
+      "description": "Saprotrofa želejveida sēne, kas aug mazos puduros uz augsnes virs ieraktas koksnes, gandrīz vienmēr zem skuju kokiem, bieži kalnu mežos. Svaigi augļķermeņi ir gumijoti un želejveida, aprikožu līdz laša rozā vai oranži sarkani, 4–10 cm augsti un 4–15 cm plati. Katrs ir ekscentrisks piltuve vai mēle, dziļi sašķelta vienā pusē un bieži saritināta ausī vai trompetē, ar viļņotu, viegli daivainu malu. Starp cepurīti un kātu nav skaidras robežas. Iekšējā (augšējā) virsma ir gluda un parasti intensīvākā krāsā nekā gaišākā, gludā līdz vāji dzīslojuma auglīgā ārējā virsma, kas pret īsu, smalki filcētu, tipiski 1,5 cm biezu pamatu nobāl līdz gandrīz baltai. Mīkstums ir elastīgs un 2–3,5 mm biezs.",
+      "cap": "Augļķermenis ir 4–15 cm plats un 4–10 cm augsts, bez skaidras cepurītes. Tas veido ekscentrisku piltuvi vai mēli, sašķeltu vienā pusē, ar viļņotu, viegli daivainu malu. Iekšējā virsma ir gluda, caurspīdīgi aprikožu līdz laša rozā vai oranži sarkana. Kaimiņu piltuves bieži aug mazos puduros no augsnes un skuju nobiru.",
+      "hymenium": "Auglīgā virsma ir piltuves gaišākā, gludā līdz vāji dzīslojuma ārējā (apakšējā) puse. Tā nav lapiņaina, cauruļveida vai dzeloņaina.",
+      "stipe": "Skaidra kāta nav. Augļķermenis sašaurinās īsā, smalki filcētā, gandrīz baltā pamatā, tipiski 1,5 cm biezā, kas sēž nobirās virs ieraktas koksnes.",
+      "flesh": "Mīkstums ir elastīgs, gumijots un želejveida, aprikožu līdz oranži rozā, 2–3,5 mm biezs, un, žūstot, kļūst stingrāks.",
+      "sporePrint": "Sporu pulveris ir balts. Sporas ir elipsoīdas līdz cilindriskām, gludas un bezkrāsainas un mēra 9–11 × 5–6 µm.",
+      "habitat": "Aug mazos puduros uz augsnes virs ieraktas mirušas koksnes, gandrīz vienmēr zem skuju kokiem, bieži kalnu mežos un kaļķainās augsnēs. Eiropā tā aug galvenokārt no jūnija līdz novembrim, visbiežāk vasaras beigās un rudenī, lai gan augļķermeņi var parādīties arī citā gada laikā.",
+      "uses": "Ēdama, bet bezgaršīga un ar mazu kulināro vērtību. Dažreiz to ēd jēlu salātos. Šis katalogs to uzskata par ēdamu, bet kā pārtika tā nav tā vērta.",
+      "confusion": "Lentinellus cochleatus ir līdzīgas piltuves vai gliemežvāka formas, bet tai ir lapiņas un tā bieži smaržo pēc anīsa. Pleurocybella porrigens ir balta līdz krēmkrāsas, mazāk gumijota un arī ar lapiņām. Otidea onotica un Aleuria aurantia ir oranžas kausveida sēnes ar trauslu, ne gumijotu mīkstumu un bez kāta veida pamata. Auricularia auricula-judae ir brūna, ausveida želejveida sēne. Tremella mesenterica veido dzeltenas, smadzeņu veida daivas uz koksnes.",
+      "notes": "Saglabātais platums 4–15 cm ir augļķermeņa platums; tipiskais augstums 4–10 cm, mīkstuma biezums 2–3,5 mm un 1,5 cm pamats ir aprakstīts tikai tekstā. Visnoderīgākās lauka pazīmes ir caurspīdīgā aprikožu līdz laša krāsa, gumijotā sašķeltā piltuve vai mēle, gaišākā auglīgā ārējā virsma un augšana uz augsnes virs ieraktas skuju koku koksnes.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Rumpuču skrimslene"
+    },
+    "nl": {
+      "description": "Een saprotrofe gelei-zwam die in kleine bundeltjes vrucht op de grond boven begraven hout, bijna altijd onder naaldbomen, vaak in bergbossen. Verse vruchtlichamen zijn rubberachtig en gelatineus, abrikoos- tot zalmroze of oranje-rood, 4–10 cm hoog en 4–15 cm breed. Elk is een excentrische trechter of tong, diep gespleten aan één zijde en vaak tot een oor of trompet gerold, met een golvende, licht gelobde rand. Er is geen duidelijke grens tussen hoed en steel. Het binnenste (bovenste) oppervlak is glad en meestal dieper van kleur dan het blekere, gladde tot zwak geaderde fertiele buitenoppervlak, dat naar een korte, fijn viltige basis van typisch 1,5 cm dikte toe bijna wit verbleekt. Het vlees is buigzaam en 2–3,5 mm dik.",
+      "cap": "Het vruchtlichaam is 4–15 cm breed en 4–10 cm hoog, zonder duidelijke hoed. Het vormt een excentrische trechter of tong, aan één zijde gespleten, met een golvende, licht gelobde rand. Het binnenoppervlak is glad, doorschijnend abrikoos- tot zalmroze of oranje-rood. Buurtrechters groeien vaak in kleine bundeltjes uit de grond en de naaldenstrooisel.",
+      "hymenium": "Het fertiele oppervlak is de blekere, gladde tot zwak geaderde buitenste (onder)zijde van de trechter. Het is niet plaatjesvormig, buisjesvormig of getand.",
+      "stipe": "Er is geen duidelijke steel. Het vruchtlichaam versmalt tot een korte, fijn viltige, bijna witte basis van typisch 1,5 cm dik, die in de strooisellaag zit boven begraven hout.",
+      "flesh": "Het vlees is buigzaam, rubberachtig en gelatineus, abrikoos- tot oranjeroze, 2–3,5 mm dik, en wordt taaier bij het drogen.",
+      "sporePrint": "De sporenafdruk is wit. De sporen zijn ellipsoïd tot cilindrisch, glad en hyalien, en meten 9–11 × 5–6 µm.",
+      "habitat": "Hij groeit in kleine bundeltjes op de grond boven begraven dood hout, bijna altijd onder naaldbomen, vaak in bergbossen en op kalkrijke bodems. In Europa vrucht hij vooral van juni tot november, het meest in de late zomer en de herfst, hoewel vruchtlichamen ook op andere tijden van het jaar kunnen verschijnen.",
+      "uses": "Eetbaar maar flauw, en van weinig culinair belang. Hij wordt soms rauw in salades gegeten. Deze catalogus beschouwt hem als eetbaar, maar als voedsel is hij de moeite niet waard.",
+      "confusion": "Lentinellus cochleatus heeft een vergelijkbare trechter- of schelpform, maar heeft lamellen en ruikt vaak naar anijs. Pleurocybella porrigens is wit tot crème, minder rubberachtig, en heeft eveneens lamellen. Otidea onotica en Aleuria aurantia zijn oranje bekerzwammen met bros, niet-rubberachtig vlees en zonder steelachtige basis. Auricularia auricula-judae is een bruine, oortjesvormige gelei-zwam. Tremella mesenterica vormt gele, hersenachtige lobben op hout.",
+      "notes": "De opgeslagen breedte van 4–15 cm is de breedte van het vruchtlichaam; de typische hoogte van 4–10 cm, de vleesdikte van 2–3,5 mm en de basis van 1,5 cm worden alleen in de tekst beschreven. De nuttigste veldkenmerken zijn de doorschijnende abrikoos- tot zalmkleur, de rubberachtige gespleten trechter of tong, het blekere fertiele buitenoppervlak, en groei op de grond boven begraven naaldhout.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Spateltrilzwam"
+    },
+    "no": {
+      "description": "En saprotrof gelésopp som frukter i små tuer på bakken over nedgravd ved, nesten alltid under bartre, ofte i fjellskog. Ferske fruktlegemer er gummiaktige og geléaktige, aprikos- til lakserosa eller oransjerøde, 4–10 cm høye og 4–15 cm brede. Hver er en eksentrisk trakt eller tunge, dypt kløvd ned den ene siden og ofte rullet til et øre eller en trompet, med en bølget, lett lappet rand. Det er ingen klar grense mellom hatt og stilk. Den indre (øvre) flaten er glatt og vanligvis dypere i farge enn den blekere, glatte til svakt årerte fertile yttersiden, som blekner til nesten hvit mot en kort, fint filtet basis typisk 1,5 cm tykk. Kjøttet er bøyelig og 2–3,5 mm tykt.",
+      "cap": "Fruktlegemet er 4–15 cm bredt og 4–10 cm høyt, uten en tydelig hatt. Det danner en eksentrisk trakt eller tunge, kløvd ned den ene siden, med en bølget, lett lappet rand. Den indre flaten er glatt, gjennomskinnelig aprikos- til lakserosa eller oransjerød. Nabotrakter vokser ofte i små tuer fra jord og barrstrø.",
+      "hymenium": "Den fertile flaten er den blekere, glatte til svakt årerte ytre (undersiden) av trakten. Den er verken skiveformet, rørformet eller pigget.",
+      "stipe": "Det er ingen tydelig stilk. Fruktlegemet avsmalner til en kort, fint filtet, nesten hvit basis typisk 1,5 cm tykk, sittende i strøet over nedgravd ved.",
+      "flesh": "Kjøttet er bøyelig, gummiaktig og geléaktig, aprikos- til oransjerosa, 2–3,5 mm tykt, og blir seigere når det tørker.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er ellipsoide til sylindriske, glatte og hyaline og måler 9–11 × 5–6 µm.",
+      "habitat": "Den vokser i små tuer på bakken over nedgravd død ved, nesten alltid under bartre, ofte i fjellskog og på kalkholdig jord. I Europa frukter den hovedsakelig fra juni til november, oftest sent på sommeren og om høsten, selv om fruktlegemer også kan dukke opp til andre tider av året.",
+      "uses": "Spiselig, men smakløs, og av liten kulinarisk verdi. Den spises av og til rå i salater. Denne katalogen regner den som spiselig, men den er ikke verd strevet som mat.",
+      "confusion": "Lentinellus cochleatus har en lignende trakt- eller skjellform, men har skiver og lukter ofte anis. Pleurocybella porrigens er hvit til kremfarget, mindre gummiaktig og har også skiver. Otidea onotica og Aleuria aurantia er oransje begerformede sopper med sprøtt, ikke gummiaktig kjøtt og uten stilklignende basis. Auricularia auricula-judae er en brun, øreformet gelésopp. Tremella mesenterica danner gule, hjerneformede lapper på ved.",
+      "notes": "Den lagrede bredden på 4–15 cm er fruktlegemets bredde; den typiske høyden på 4–10 cm, kjøtttykkelsen på 2–3,5 mm og den 1,5 cm tykke basisen beskrives bare i teksten. De nyttigste feltkjennetegnene er den gjennomskinnelige aprikos- til laksefargen, den gummiaktige kløvde trakten eller tungen, den blekere fertile yttersiden, og vekst på bakken over nedgravd barved.",
+      "names": [
+        "trektgelésopp"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "traktgelésopp"
+    },
+    "pl": {
+      "description": "Saprotroficzny grzyb galaretowaty, który owocnikuje w małych kępkach na glebie nad zagrzebanym drewnem, niemal zawsze pod drzewami iglastymi, często w lasach górskich. Świeże owocniki są gumowate i galaretowate, morelowo do łososioworóżowych lub pomarańczowoczerwonych, wysokie na 4–10 cm i szerokie na 4–15 cm. Każdy tworzy ekscentryczny lejek lub język, głęboko rozszczepiony wzdłuż jednej strony i często zwinięty w ucho lub trąbkę, z pofalowanym, lekko klapowanym brzegiem. Między kapeluszem a trzonem nie ma wyraźnej granicy. Wewnętrzna (górna) powierzchnia jest gładka i zwykle intensywniej zabarwiona niż bledsza, gładka do słabo żyłkowanej płodna powierzchnia zewnętrzna, która blednie do niemal białej ku krótkiej, delikatnie filcowatej podstawie typowo grubej na 1,5 cm. Miąższ jest giętki i gruby na 2–3,5 mm.",
+      "cap": "Owocnik ma 4–15 cm szerokości i 4–10 cm wysokości, bez wyraźnego kapelusza. Tworzy ekscentryczny lejek lub język, rozszczepiony wzdłuż jednej strony, z pofalowanym, lekko klapowanym brzegiem. Wewnętrzna powierzchnia jest gładka, prześwitująco morelowa do łososioworóżowej lub pomarańczowoczerwona. Sąsiednie lejki często rosną w małych kępkach z gleby i ściółki iglastej.",
+      "hymenium": "Powierzchnia zarodnionośna to bledsza, gładka do słabo żyłkowanej zewnętrzna (dolna) strona lejka. Nie jest blaszkowata, rurkowata ani kolczasta.",
+      "stipe": "Wyraźnego trzonu brak. Owocnik zwęża się w krótką, delikatnie filcowatą, niemal białą podstawę typowo grubą na 1,5 cm, osiadłą w ściółce nad zagrzebanym drewnem.",
+      "flesh": "Miąższ jest giętki, gumowaty i galaretowaty, morelowy do pomarańczoworóżowego, gruby na 2–3,5 mm, a po wyschnięciu twardszy.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są elipsoidalne do walcowatych, gładkie i bezbarwne i mierzą 9–11 × 5–6 µm.",
+      "habitat": "Rośnie w małych kępkach na glebie nad zagrzebanym martwym drewnem, niemal zawsze pod drzewami iglastymi, często w lasach górskich i na glebach wapiennych. W Europie owocnikuje głównie od czerwca do listopada, najczęściej późnym latem i jesienią, choć owocniki mogą pojawiać się także w innych porach roku.",
+      "uses": "Jadalny, ale mdły i o niewielkiej wartości kulinarnej. Czasem spożywany na surowo w sałatkach. Ten katalog uważa go za jadalnego, ale jako pożywienie nie jest wart zachodu.",
+      "confusion": "Lentinellus cochleatus ma podobny kształt lejka lub muszli, ale posiada blaszki i często pachnie anyżem. Pleurocybella porrigens jest biała do kremowej, mniej gumowata i również ma blaszki. Otidea onotica i Aleuria aurantia to pomarańczowe grzyby miseczkowate o kruchym, nie gumowatym miąższu i bez trzonowatej podstawy. Auricularia auricula-judae to brązowy, uszkowaty grzyb galaretowaty. Tremella mesenterica tworzy żółte, mózgokształtne płaty na drewnie.",
+      "notes": "Zapisana szerokość 4–15 cm to szerokość owocnika; typowa wysokość 4–10 cm, grubość miąższu 2–3,5 mm i podstawa 1,5 cm opisane są tylko w tekście. Najużyteczniejsze cechy terenowe to prześwitujący morelowy do łososiowego kolor, gumowaty rozszczepiony lejek lub język, bledsza płodna powierzchnia zewnętrzna oraz wzrost na glebie nad zagrzebanym drewnem iglastym.",
+      "names": [
+        "płomykowiec galaretowaty"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473292"
+      ],
+      "label": "Płomyczka galaretowata"
+    },
+    "pt": {
+      "description": "Um fungo gelatinoso saprófito que frutifica em pequenos tufos no solo, sobre madeira enterrada, quase sempre sob coníferas, frequentemente em bosques de montanha. Os corpos frutíferos frescos são borrachosos e gelatinosos, de cor alperce a rosa-salmão ou vermelho-alaranjado, com 4–10 cm de altura e 4–15 cm de largura. Cada um é um funil ou língua descentrado, profundamente fendido de um lado e muitas vezes enrolado em orelha ou trombeta, com margem ondulada, ligeiramente lobada. Não há um limite nítido entre chapéu e pé. A superfície interna (superior) é lisa e geralmente de cor mais intensa do que a superfície fértil externa, mais pálida, lisa a fracamente venosa, que empalidece até quase branco rumo a uma base curta, finamente afeltrada, tipicamente com 1,5 cm de espessura. A carne é flexível e tem 2–3,5 mm de espessura.",
+      "cap": "O corpo frutífero tem 4–15 cm de largura e 4–10 cm de altura, sem um chapéu nítido. Forma um funil ou língua descentrado, fendido de um lado, com margem ondulada, ligeiramente lobada. A superfície interna é lisa, de um alperce a rosa-salmão ou vermelho-alaranjado translúcido. Os funis vizinhos crescem muitas vezes em pequenos tufos a partir do solo e da manta de agulhas.",
+      "hymenium": "A superfície fértil é a face externa (inferior) do funil, mais pálida, lisa a fracamente venosa. Não é laminar, poróide nem dentada.",
+      "stipe": "Não há um pé distinto. O corpo estreita-se numa base curta, finamente afeltrada, quase branca, tipicamente com 1,5 cm de espessura, assente na manta sobre madeira enterrada.",
+      "flesh": "A carne é flexível, borrachosa e gelatinosa, de alperce a rosa-alaranjado, com 2–3,5 mm de espessura, e torna-se mais dura ao secar.",
+      "sporePrint": "A esporada é branca. Os esporos são elipsoidais a cilíndricos, lisos e hialinos, e medem 9–11 × 5–6 µm.",
+      "habitat": "Cresce em pequenos tufos no solo sobre madeira morta enterrada, quase sempre sob coníferas, frequentemente em bosques de montanha e em solos calcários. Na Europa frutifica sobretudo de junho a novembro, mais frequentemente no fim do verão e no outono, embora os corpos possam aparecer noutras épocas do ano.",
+      "uses": "Comestível mas insípido, e de pouco valor culinário. Por vezes come-se cru em saladas. Este catálogo considera-o comestível, mas não vale a pena como alimento.",
+      "confusion": "Lentinellus cochleatus tem uma forma de funil ou concha semelhante, mas tem lâminas e cheira frequentemente a anis. Pleurocybella porrigens é branca a creme, menos borrachosa, e também tem lâminas. Otidea onotica e Aleuria aurantia são fungos em taça alaranjados, com carne quebradiça, não borrachosa, e sem base semelhante a um pé. Auricularia auricula-judae é uma geleia parda em forma de orelha. Tremella mesenterica forma lóbulos amarelos, de aspeto cerebral, sobre a madeira.",
+      "notes": "A largura armazenada de 4–15 cm é a largura do corpo frutífero; a altura típica de 4–10 cm, a espessura da carne de 2–3,5 mm e a base de 1,5 cm são descritas apenas no texto. Os caracteres de campo mais úteis são a cor translúcida de alperce a salmão, o funil ou língua borrachoso fendido, a superfície fértil externa mais pálida, e o crescimento no solo sobre madeira de conífera enterrada.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă gelatinoasă saprofită care fructifică în smocuri mici pe sol, deasupra lemnului îngropat, aproape întotdeauna sub conifere, adesea în păduri de munte. Corpurile proaspete sunt cauciucoase și gelatinoase, de culoare caisă până la roz somon sau roșu-portocaliu, înalte de 4–10 cm și late de 4–15 cm. Fiecare este o pâlnie sau o limbă excentrică, adânc crăpată pe o parte și adesea rulată în ureche sau trompetă, cu marginea ondulată, ușor lobată. Nu există o limită clară între pălărie și picior. Suprafața internă (superioară) este netedă și de obicei de o culoare mai intensă decât suprafața fertilă externă, mai palidă, netedă până la slab venoasă, care se decolorează până aproape de alb spre o bază scurtă, fin pâsloasă, tipic groasă de 1,5 cm. Carnea este flexibilă și groasă de 2–3,5 mm.",
+      "cap": "Corpul de fructificație are 4–15 cm lățime și 4–10 cm înălțime, fără o pălărie distinctă. Formează o pâlnie sau o limbă excentrică, crăpată pe o parte, cu marginea ondulată, ușor lobată. Suprafața internă este netedă, de un caisă până la roz somon sau roșu-portocaliu translucid. Pâlniile vecine cresc adesea în smocuri mici din sol și din așternutul de ace.",
+      "hymenium": "Suprafața fertilă este fața externă (inferioară) a pâlniei, mai palidă, netedă până la slab venoasă. Nu este lamelată, poroidă sau dințată.",
+      "stipe": "Nu există un picior distinct. Corpul se îngustează într-o bază scurtă, fin pâsloasă, aproape albă, tipic groasă de 1,5 cm, așezată în așternut deasupra lemnului îngropat.",
+      "flesh": "Carnea este flexibilă, cauciucoasă și gelatinoasă, de caisă până la roz-portocaliu, groasă de 2–3,5 mm, și devine mai tare pe măsură ce se usucă.",
+      "sporePrint": "Sporada este albă. Sporii sunt elipsoidali până la cilindrici, netezi și hialini, și măsoară 9–11 × 5–6 µm.",
+      "habitat": "Crește în smocuri mici pe sol deasupra lemnului mort îngropat, aproape întotdeauna sub conifere, adesea în păduri de munte și pe soluri calcaroase. În Europa fructifică mai ales din iunie până în noiembrie, cel mai frecvent la sfârșitul verii și toamna, deși corpurile pot apărea și în alte perioade ale anului.",
+      "uses": "Comestibilă, dar fadă, și de puțină valoare culinară. Uneori se mănâncă crudă în salate. Acest catalog o consideră comestibilă, dar nu merită ca aliment.",
+      "confusion": "Lentinellus cochleatus are o formă similară de pâlnie sau scoică, dar are lamele și miroase adesea a anason. Pleurocybella porrigens este albă până la crem, mai puțin cauciucoasă, și are de asemenea lamele. Otidea onotica și Aleuria aurantia sunt ciuperci în cupă portocalii, cu carne casantă, nu cauciucoasă, și fără o bază asemănătoare unui picior. Auricularia auricula-judae este o jeleu brună în formă de ureche. Tremella mesenterica formează lobi galbeni, cu aspect cerebral, pe lemn.",
+      "notes": "Lățimea stocată de 4–15 cm este lățimea corpului de fructificație; înălțimea tipică de 4–10 cm, grosimea cărnii de 2–3,5 mm și baza de 1,5 cm sunt descrise doar în text. Cele mai utile caractere de teren sunt culoarea translucidă de caisă până la somon, pâlnia sau limba cauciucoasă crăpată, suprafața fertilă externă mai palidă, și creșterea pe sol deasupra lemnului de conifer îngropat.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Сапротробный студенистый гриб, плодоносящий небольшими пучками на почве над погребённой древесиной, почти всегда под хвойными, часто в горных лесах. Свежие плодовые тела резинистые и студенистые, абрикосовые до лососёво-розовых или оранжево-красных, высотой 4–10 см и шириной 4–15 см. Каждое представляет собой эксцентрическую воронку или язык, глубоко рассечённый с одной стороны и часто свёрнутый в ухо или трубу, с волнистым, слегка лопастным краем. Между шляпкой и ножкой нет ясной границы. Внутренняя (верхняя) поверхность гладкая и обычно более насыщенного цвета, чем более бледная, гладкая до слабо жилковатой спороносная наружная поверхность, которая к короткому, тонко войлочному основанию типичной толщиной 1,5 см бледнеет почти до белого. Мякоть гибкая и толщиной 2–3,5 мм.",
+      "cap": "Плодовое тело шириной 4–15 см и высотой 4–10 см, без ясной шляпки. Оно образует эксцентрическую воронку или язык, рассечённый с одной стороны, с волнистым, слегка лопастным краем. Внутренняя поверхность гладкая, просвечивающая абрикосовая до лососёво-розовой или оранжево-красной. Соседние воронки часто растут небольшими пучками из почвы и хвойной подстилки.",
+      "hymenium": "Спороносная поверхность — более бледная, гладкая до слабо жилковатой наружная (нижняя) сторона воронки. Она не пластинчатая, не трубчатая и не зубчатая.",
+      "stipe": "Отчётливой ножки нет. Плодовое тело сужается в короткое, тонко войлочное, почти белое основание типичной толщиной 1,5 см, сидящее в подстилке над погребённой древесиной.",
+      "flesh": "Мякоть гибкая, резинистая и студенистая, абрикосовая до оранжево-розовой, толщиной 2–3,5 мм, и при высыхании становится более жёсткой.",
+      "sporePrint": "Споровый порошок белый. Споры эллипсоидальные до цилиндрических, гладкие и бесцветные, размером 9–11 × 5–6 мкм.",
+      "habitat": "Растёт небольшими пучками на почве над погребённой мёртвой древесиной, почти всегда под хвойными, часто в горных лесах и на известковых почвах. В Европе плодоносит главным образом с июня по ноябрь, чаще всего в конце лета и осенью, хотя плодовые тела могут появляться и в другое время года.",
+      "uses": "Съедобен, но пресный и имеет малую кулинарную ценность. Иногда его едят сырым в салатах. Этот каталог считает его съедобным, но как пища он того не стоит.",
+      "confusion": "Lentinellus cochleatus имеет сходную воронковидную или раковинную форму, но с пластинками и часто пахнет анисом. Pleurocybella porrigens белая до кремовой, менее резинистая и также имеет пластинки. Otidea onotica и Aleuria aurantia — оранжевые чашевидные грибы с ломкой, не резинистой мякотью и без ножковидного основания. Auricularia auricula-judae — коричневый уховидный студенистый гриб. Tremella mesenterica образует жёлтые, мозговидные лопасти на древесине.",
+      "notes": "Сохранённая ширина 4–15 см — это ширина плодового тела; типичная высота 4–10 см, толщина мякоти 2–3,5 мм и основание 1,5 см описаны только в тексте. Наиболее полезные полевые признаки — просвечивающая абрикосовая до лососёвой окраска, резинистая рассечённая воронка или язык, более бледная спороносная наружная поверхность и рост на почве над погребённой хвойной древесиной.",
+      "names": [
+        "Тремискус гельвелловидный"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "Гепиния гельвеллоидная"
+    },
+    "sk": {
+      "description": "Saprotrófna rosolovitá huba, ktorá plodí v malých chumáčoch na zemi nad zahrabaným drevom, takmer vždy pod ihličnanmi, často v horských lesoch. Čerstvé plodnice sú gumovité a rosolovité, marhuľovo až lososovoružové alebo oranžovočervené, vysoké 4–10 cm a široké 4–15 cm. Každá je mimoosová lievikovitá alebo jazykovitá, hlboko rozštiepená po jednej strane a často stočená do ucha alebo trúbky, s zvlneným, mierne laločnatým okrajom. Medzi klobúkom a hlúbikom nie je zreteľná hranica. Vnútorný (horný) povrch je hladký a zvyčajne sýtejšie sfarbený ako bledší, hladký až slabo žilnatý výtrusorodý vonkajší povrch, ktorý smerom ku krátkej, jemne plstnatej báze typicky hrubej 1,5 cm bledne až do takmer bielej. Dužina je pružná a hrubá 2–3,5 mm.",
+      "cap": "Plodnica je široká 4–15 cm a vysoká 4–10 cm, bez zreteľného klobúka. Tvorí mimoosový lievik alebo jazyk, rozštiepený po jednej strane, so zvlneným, mierne laločnatým okrajom. Vnútorný povrch je hladký, priesvitne marhuľový až lososovoružový alebo oranžovočervený. Susedné lieviky často rastú v malých chumáčoch z pôdy a ihličia.",
+      "hymenium": "Výtrusorodý povrch je bledšia, hladká až slabo žilnatá vonkajšia (spodná) strana lievika. Nie je lupeňovitý, rúrkovitý ani ostňovitý.",
+      "stipe": "Zreteľný hlúbik chýba. Plodnica sa zužuje do krátkej, jemne plstnatej, takmer bielej bázy typicky hrubej 1,5 cm, usadenej v opade nad zahrabaným drevom.",
+      "flesh": "Dužina je pružná, gumovitá a rosolovitá, marhuľová až oranžovoružová, hrubá 2–3,5 mm; po zaschnutí tužšia.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú elipsoidné až valcovité, hladké a bezfarebné a merajú 9–11 × 5–6 µm.",
+      "habitat": "Rastie v malých chumáčoch na zemi nad zahrabaným odumretým drevom, takmer vždy pod ihličnanmi, často v horských lesoch a na vápnitých pôdach. V Európe plodí predovšetkým od júna do novembra, najčastejšie koncom leta a na jeseň, plodnice sa však môžu objaviť aj v iných obdobiach roka.",
+      "uses": "Jedlá, ale mdlá a kuchynsky málo hodnotná. Niekedy sa je surová v šalátoch. Tento katalóg ju považuje za jedlú, ako jedlo však nestojí za to.",
+      "confusion": "Lentinellus cochleatus má podobný lievikovitý alebo lastúrovitý tvar, ale má lupeň a často vonia po aníze. Pleurocybella porrigens je biela až krémová, menej gumovitá a tiež má lupeň. Otidea onotica a Aleuria aurantia sú oranžové misovité huby s krehkou, nie gumovitou dužinou a bez hlúbikovitej bázy. Auricularia auricula-judae je hnedá, uchovitá rosolovitá huba. Tremella mesenterica tvorí žlté, mozgovité laloky na dreve.",
+      "notes": "Uložená šírka 4–15 cm je šírka plodnice; typická výška 4–10 cm, hrúbka dužiny 2–3,5 mm a báza 1,5 cm sú opísané len v texte. Najužitočnejšími znakmi v teréne sú priesvitné marhuľové až lososové sfarbenie, gumovitý rozštiepený lievik alebo jazyk, bledší výtrusorodý vonkajší povrch a rast na pôde nad zahrabaným ihličnatým drevom.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://www.inaturalist.org/taxa/348814",
+        "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=G&typ=latin",
+        "https://fotonet.sk/atlas/fungi_huby/guepinia-helvelloides"
+      ],
+      "label": "rôsolovec červený"
+    },
+    "sl": {
+      "description": "Saprotofna želejevska goba, ki trosi v majhnih šopih na tleh nad zakopanim lesom, skoraj vedno pod iglavci, pogosto v gorskih gozdovih. Sveža trosišča so gumijasta in želejevska, marelično do lososovo rožnata ali oranžno rdeča, visoka 4–10 cm in široka 4–15 cm. Vsako je zamaknjen lijak ali jezik, globoko razcepljen ob eni strani in pogosto zvit v uho ali trobento, z valovitim, rahlo krpastim robom. Med klobukom in betom ni jasne meje. Notranja (zgornja) površina je gladka in navadno temneje obarvana od bledše, gladke do šibko žilnate trosne zunanje površine, ki proti kratki, fino filcasti bazi tipične debeline 1,5 cm pobledi do skoraj bele. Meso je upogljivo in debelo 2–3,5 mm.",
+      "cap": "Trosišče je široko 4–15 cm in visoko 4–10 cm, brez jasnega klobuka. Tvori zamaknjen lijak ali jezik, razcepljen ob eni strani, z valovitim, rahlo krpastim robom. Notranja površina je gladka, prosojno marelična do lososovo rožnata ali oranžno rdeča. Sosednji lijaki pogosto rastejo v majhnih šopih iz tal in igličevja.",
+      "hymenium": "Trosna površina je bledša, gladka do šibko žilnata zunanja (spodnja) stran lijaka. Ni lističasta, cevasta ali bodicasta.",
+      "stipe": "Jasnega beta ni. Trosišče se zoži v kratko, fino filcasto, skoraj belo bazo tipične debeline 1,5 cm, nameščeno v opadu nad zakopanim lesom.",
+      "flesh": "Meso je upogljivo, gumijasto in želejevsko, marelično do oranžno rožnato, debelo 2–3,5 mm, in pri sušenju postane bolj žilavo.",
+      "sporePrint": "Trosni prah je bel. Trosi so elipsoidni do valjasti, gladki in brezbarvni ter merijo 9–11 × 5–6 µm.",
+      "habitat": "Raste v majhnih šopih na tleh nad zakopanim odmrlim lesom, skoraj vedno pod iglavci, pogosto v gorskih gozdovih in na apnenčastih tleh. V Evropi trosi predvsem od junija do novembra, najpogosteje pozno poleti in jeseni, čeprav se trosišča lahko pojavijo tudi ob drugih letnih časih.",
+      "uses": "Užitna, a bledega okusa in majhne kulinarične vrednosti. Včasih jo jedo surovo v solatah. Ta katalog jo ima za užitno, kot hrana pa ni vredna truda.",
+      "confusion": "Lentinellus cochleatus ima podobno lijakasto ali školjkasto obliko, vendar ima lističe in pogosto diši po janežu. Pleurocybella porrigens je bela do smetanasta, manj gumijasta in ima prav tako lističe. Otidea onotica in Aleuria aurantia sta oranžni skledasti gobi s krhkim, ne gumijastim mesom in brez betu podobne baze. Auricularia auricula-judae je rjava, ušesasta želejevska goba. Tremella mesenterica tvori rumene, možganaste režnje na lesu.",
+      "notes": "Shranjena širina 4–15 cm je širina trosišča; tipična višina 4–10 cm, debelina mesa 2–3,5 mm in baza 1,5 cm so opisane samo v besedilu. Najuporabnejši terenski znaki so prosojna marelična do lososova barva, gumijast razcepljen lijak ali jezik, bledša trosna zunanja površina in rast na tleh nad zakopanim iglastim lesom.",
+      "names": [
+        "uhati drhtavež"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473292"
+      ],
+      "label": "uhati drhtavec"
+    },
+    "sr": {
+      "description": "Сапротрофна желеаста гљива која плодоноси у малим чуперцима на тлу изнад закопаног дрвета, готово увек под четинарима, често у планинским шумама. Свежа плодна тела су гумена и желеаста, кајсијаста до лосос-ружичаста или наранџастоцрвена, висока 4–10 cm и широка 4–15 cm. Свако је ексцентрични левак или језик, дубоко расцепљен с једне стране и често увијен у уво или трубу, са таласастом, благо режњевитом ивицом. Између шешира и дршке нема јасне границе. Унутрашња (горња) површина је глатка и обично дубље обојена од блеђе, глатке до слабо жиличасте плодне спољашње површине, која према краткој, фино филцастој основи типичне дебљине 1,5 cm бледи готово до беле. Месо је савитљиво и дебело 2–3,5 mm.",
+      "cap": "Плодно тело је широко 4–15 cm и високо 4–10 cm, без јасног шешира. Образује ексцентрични левак или језик, расцепљен с једне стране, са таласастом, благо режњевитом ивицом. Унутрашња површина је глатка, прозирно кајсијаста до лосос-ружичаста или наранџастоцрвена. Суседни левци често расту у малим чуперцима из тла и четинарске стеље.",
+      "hymenium": "Плодна површина је блеђа, глатка до слабо жиличаста спољашња (доња) страна левка. Није листићава, цеваста нити зупчаста.",
+      "stipe": "Јасне дршке нема. Плодно тело се сужава у кратку, фино филцасту, готово белу основу типичне дебљине 1,5 cm, смештену у стељи изнад закопаног дрвета.",
+      "flesh": "Месо је савитљиво, гумено и желеасто, кајсијасто до наранџасторужичасто, дебело 2–3,5 mm, и при сушењу постаје жилавије.",
+      "sporePrint": "Отисак спора је бел. Споре су елипсоидне до цилиндричне, глатке и безбојне и мере 9–11 × 5–6 µm.",
+      "habitat": "Расте у малим чуперцима на тлу изнад закопаног мртвог дрвета, готово увек под четинарима, често у планинским шумама и на кречњачким земљиштима. У Европи плодоноси углавном од јуна до новембра, најчешће касног лета и у јесен, иако се плодна тела могу појавити и у друго доба године.",
+      "uses": "Јестива, али бљутава и мале кулинарске вредности. Понекад се једе сирова у салатама. Овај каталог је сматра јестивом, али као храна није вредна труда.",
+      "confusion": "Lentinellus cochleatus има сличан левкаст или шкољкаст облик, али има листиће и често мирише на анис. Pleurocybella porrigens је бела до крем, мање гумена и такође има листиће. Otidea onotica и Aleuria aurantia су наранџасте чашасте гљиве са крхким, не гуменим месом и без дршкасте основе. Auricularia auricula-judae је смеђа, уволика желеаста гљива. Tremella mesenterica образује жуте, можданолике режњеве на дрвету.",
+      "notes": "Сачувана ширина 4–15 cm је ширина плодног тела; типична висина 4–10 cm, дебљина меса 2–3,5 mm и основа 1,5 cm описани су само у тексту. Најкориснији теренски знаци су прозирна кајсијаста до лосос боја, гумени расцепљени левак или језик, блеђа плодна спољашња површина и раст на тлу изнад закопаног четинарског дрвета.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En saprotrof gelésvamp som fruktar i små tuvar på marken över nedgrävt virke, nästan alltid under barrträd, ofta i bergsskogar. Färska fruktkroppar är gummiliknande och geléartade, aprikos- till laxrosa eller orangeröda, 4–10 cm höga och 4–15 cm breda. Var och en är en excentrisk tratt eller tunga, djupt kluven längs ena sidan och ofta rullad till ett öra eller en trumpet, med en vågig, något flikig kant. Det finns ingen tydlig gräns mellan hatt och fot. Den inre (övre) ytan är slät och oftast djupare i färgen än den blekare, släta till svagt ådrade fertila yttersidan, som bleknar till nästan vit mot en kort, fint filtat bas typiskt 1,5 cm tjock. Köttet är böjligt och 2–3,5 mm tjockt.",
+      "cap": "Fruktkroppen är 4–15 cm bred och 4–10 cm hög, utan tydlig hatt. Den bildar en excentrisk tratt eller tunga, kluven längs ena sidan, med en vågig, något flikig kant. Den inre ytan är slät, genomskinligt aprikos- till laxrosa eller orangeröd. Granntrattar växer ofta i små tuvar från jord och barrförna.",
+      "hymenium": "Den fertila ytan är den blekare, släta till svagt ådrade yttre (undersidan) av tratten. Den är varken skivformad, rörformad eller taggig.",
+      "stipe": "Det finns ingen tydlig fot. Fruktkroppen avsmalnar till en kort, fint filtat, nästan vit bas typiskt 1,5 cm tjock, sittande i förnan över nedgrävt virke.",
+      "flesh": "Köttet är böjligt, gummiliknande och geléartat, aprikos- till orangerosa, 2–3,5 mm tjockt, och blir segare när det torkar.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är ellipsoida till cylindriska, släta och hyalina och mäter 9–11 × 5–6 µm.",
+      "habitat": "Den växer i små tuvar på marken över nedgrävt dött virke, nästan alltid under barrträd, ofta i bergsskogar och på kalkhaltiga jordar. I Europa fruktar den främst från juni till november, oftast sent på sommaren och på hösten, även om fruktkroppar också kan uppträda vid andra tider på året.",
+      "uses": "Ätlig men smaklös, och av litet kulinariskt värde. Den äts ibland rå i sallader. Denna katalog betraktar den som ätlig, men den är inte mödan värd som mat.",
+      "confusion": "Lentinellus cochleatus har en liknande tratt- eller musselform, men har skivor och doftar ofta anis. Pleurocybella porrigens är vit till gräddfärgad, mindre gummiliknande och har också skivor. Otidea onotica och Aleuria aurantia är orange skålsvampar med sprött, inte gummiliknande kött och utan fotlik bas. Auricularia auricula-judae är en brun, öronformad gelésvamp. Tremella mesenterica bildar gula, hjärnlika flikar på virke.",
+      "notes": "Den lagrade bredden på 4–15 cm är fruktkroppens bredd; den typiska höjden på 4–10 cm, köttets tjocklek på 2–3,5 mm och den 1,5 cm tjocka basen beskrivs bara i texten. De mest användbara fältkännetecknen är den genomskinliga aprikos- till laxfärgen, den gummiliknande kluvna tratten eller tungan, den blekare fertila yttersidan och växt på marken över nedgrävt barrvirke.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames"
+      ],
+      "label": "gelétratting"
+    },
+    "tr": {
+      "description": "Gömülü odun üzerindeki toprakta, neredeyse her zaman iğne yapraklılar altında, çoğu kez dağ ormanlarında küçük kümeler halinde meyve veren saprofit bir jöle mantarıdır. Taze meyve cisimleri lastiksi ve jölemsidir, kayısıdan somon pembesine veya turuncu-kırmızıya kadar, 4–10 cm boyunda ve 4–15 cm genişliğindedir. Her biri merkezden kaymış bir huni veya dil biçimindedir, bir yandan derin yarık ve çoğu kez kulak veya borazan gibi kıvrılmış, dalgalı, hafifçe loplu kenarlıdır. Şapka ile sap arasında belirgin bir sınır yoktur. İç (üst) yüzey pürüzsüzdür ve genellikle daha soluk, pürüzsüz ila hafif damarlı verimli dış yüzeyden daha koyu renklidir; bu yüzey, tipik olarak 1,5 cm kalınlığındaki kısa, ince keçemsi tabana doğru neredeyse beyaza solar. Et esnektir ve 2–3,5 mm kalınlığındadır.",
+      "cap": "Meyve cismi 4–15 cm genişliğinde ve 4–10 cm boyundadır, belirgin bir şapkası yoktur. Bir yandan yarık, dalgalı ve hafifçe loplu kenarlı, merkezden kaymış bir huni veya dil oluşturur. İç yüzey pürüzsüz, yarı saydam kayısıdan somon pembesine veya turuncu-kırmızıya kadardır. Komşu huniler çoğu kez topraktan ve iğne döküntüsünden küçük kümeler halinde çıkar.",
+      "hymenium": "Verimli yüzey, huninin daha soluk, pürüzsüz ila hafif damarlı dış (alt) yüzüdür. Lamelli, gözenekli veya dişli değildir.",
+      "stipe": "Belirgin bir sap yoktur. Meyve cismi, gömülü odunun üzerindeki döküntüde duran, tipik olarak 1,5 cm kalınlığında kısa, ince keçemsi, neredeyse beyaz bir tabana daralır.",
+      "flesh": "Et esnek, lastiksi ve jölemsidir, kayısıdan turuncu pembeye kadar, 2–3,5 mm kalınlığındadır ve kurudukça daha sertleşir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar elipsoitten silindiriğe kadar, pürüzsüz ve renksizdir ve 9–11 × 5–6 µm ölçülüdür.",
+      "habitat": "Gömülü ölü odunun üzerindeki toprakta, neredeyse her zaman iğne yapraklılar altında, çoğu kez dağ ormanlarında ve kireçli topraklarda küçük kümeler halinde büyür. Avrupa’da esas olarak hazirandan kasıma kadar meyve verir, en sık yaz sonu ve sonbaharda görülür, ancak meyve cisimleri yılın başka zamanlarında da çıkabilir.",
+      "uses": "Yenilebilir ancak yavan ve mutfak değeri düşüktür. Bazen salatalarda çiğ yenir. Bu katalog onu yenilebilir kabul eder, ancak yiyecek olarak zahmete değmez.",
+      "confusion": "Lentinellus cochleatus benzer bir huni veya kabuk şekline sahiptir, ancak lamelleri vardır ve çoğu kez anason kokar. Pleurocybella porrigens beyazdan kremsiye kadardır, daha az lastiksidir ve yine lamellidir. Otidea onotica ve Aleuria aurantia, gevrek, lastiksi olmayan ete ve sap benzeri bir tabana sahip olmayan turuncu kadeh mantarlarıdır. Auricularia auricula-judae kahverengi, kulak biçimli bir jöledir. Tremella mesenterica odun üzerinde sarı, beyin benzeri loplar oluşturur.",
+      "notes": "Saklanan 4–15 cm genişlik meyve cisminin genişliğidir; tipik 4–10 cm boy, 2–3,5 mm et kalınlığı ve 1,5 cm taban yalnızca metinde anlatılır. En yararlı arazi karakterleri yarı saydam kayısı-somon rengi, lastiksi yarık huni veya dil, daha soluk verimli dış yüzey ve gömülü iğne yapraklı odunun üzerindeki toprakta büyümedir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Сапротробний драглистий гриб, що плодоносить невеликими жмутками на ґрунті над закопаною деревиною, майже завжди під хвойними, часто в гірських лісах. Свіжі плодові тіла гумові й драглисті, абрикосові до лососево-рожевих або помаранчево-червоних, заввишки 4–10 см і завширшки 4–15 см. Кожне є ексцентричною лійкою або язиком, глибоко розщепленим з одного боку і часто згорнутим у вухо або трубу, з хвилястим, злегка лопатевим краєм. Між шапинкою і ніжкою немає чіткої межі. Внутрішня (верхня) поверхня гладка і зазвичай насиченішого кольору, ніж блідіша, гладка до слабко жилкуватої спороносна зовнішня поверхня, яка до короткої, тонко повстистої основи типовою товщиною 1,5 см блідне майже до білого. М’якоть гнучка і завтовшки 2–3,5 мм.",
+      "cap": "Плодове тіло завширшки 4–15 см і заввишки 4–10 см, без чіткої шапинки. Воно утворює ексцентричну лійку або язик, розщеплений з одного боку, з хвилястим, злегка лопатевим краєм. Внутрішня поверхня гладка, просвічувана абрикосова до лососево-рожевої або помаранчево-червоної. Сусідні лійки часто ростуть невеликими жмутками з ґрунту та хвойної підстилки.",
+      "hymenium": "Спороносна поверхня — блідіша, гладка до слабко жилкуватої зовнішня (нижня) сторона лійки. Вона не пластинчаста, не трубчаста і не зубчаста.",
+      "stipe": "Виразної ніжки немає. Плодове тіло звужується в коротку, тонко повстисту, майже білу основу типовою товщиною 1,5 см, що сидить у підстилці над закопаною деревиною.",
+      "flesh": "М’якоть гнучка, гумова й драглиста, абрикосова до помаранчево-рожевої, завтовшки 2–3,5 мм, і при висиханні стає жорсткішою.",
+      "sporePrint": "Споровий порошок білий. Спори еліпсоїдні до циліндричних, гладкі й безбарвні, розміром 9–11 × 5–6 мкм.",
+      "habitat": "Росте невеликими жмутками на ґрунті над закопаною мертвою деревиною, майже завжди під хвойними, часто в гірських лісах і на вапнякових ґрунтах. У Європі плодоносить переважно з червня до листопада, найчастіше наприкінці літа і восени, хоча плодові тіла можуть з’являтися й в іншу пору року.",
+      "uses": "Їстівний, але прісний і має малу кулінарну цінність. Іноді його їдять сирим у салатах. Цей каталог вважає його їстівним, але як їжа він того не вартий.",
+      "confusion": "Lentinellus cochleatus має подібну лійкоподібну або черепашкову форму, але з пластинками і часто пахне анісом. Pleurocybella porrigens біла до кремової, менш гумова і також має пластинки. Otidea onotica і Aleuria aurantia — помаранчеві чашоподібні гриби з ламкою, не гумовою м’якоттю і без ніжкоподібної основи. Auricularia auricula-judae — коричневий вухоподібний драглистий гриб. Tremella mesenterica утворює жовті, мозкоподібні лопаті на деревині.",
+      "notes": "Збережена ширина 4–15 см — це ширина плодового тіла; типова висота 4–10 см, товщина м’якоті 2–3,5 мм і основа 1,5 см описані лише в тексті. Найкорисніші польові ознаки — просвічуване абрикосове до лососевого забарвлення, гумова розщеплена лійка або язик, блідіша спороносна зовнішня поверхня і ріст на ґрунті над закопаною хвойною деревиною.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一种腐生胶质菌，在埋藏木材上方的地面上、几乎总是在针叶树下、常在山地林中以小丛出菇。新鲜子实体呈橡胶质和胶质，杏黄色至鲑肉色或橙红色，高4–10 cm、宽4–15 cm。每一个为偏心的漏斗或舌形，一侧深裂，常卷成耳状或喇叭状，边缘波状、稍浅裂。菌盖与菌柄之间没有明显界限。内（上）表面平滑，通常比较淡的、平滑至微具脉纹的孕性外表面颜色更深。该外表面朝向典型厚1.5 cm的短、细绒毛状基部逐渐褪至近白色。菌肉柔韧，厚2–3.5 mm。",
+      "cap": "子实体宽4–15 cm、高4–10 cm，没有明显菌盖。形成一侧开裂、边缘波状稍浅裂的偏心漏斗或舌形。内表面平滑，呈半透明的杏黄色至鲑肉色或橙红色。相邻漏斗常从土壤和针叶地被物中成小丛长出。",
+      "hymenium": "孕性面是漏斗较淡、平滑至微具脉纹的外（下）面。既非菌褶、菌管，也非齿状。",
+      "stipe": "没有明显菌柄。子实体向下收窄为短、细绒毛状、近白色的基部，典型厚1.5 cm，着生于埋藏木材上方的地被物中。",
+      "flesh": "菌肉柔韧、橡胶质且胶质，杏黄色至橙粉色，厚2–3.5 mm，干燥后变韧。",
+      "sporePrint": "孢子印白色。孢子椭圆形至圆柱形，平滑无色，大小为9–11 × 5–6 µm。",
+      "habitat": "在埋藏枯木上方的地面上、几乎总是在针叶树下、常在山地林和石灰质土壤上以小丛生长。在欧洲主要于6月至11月出菇，以夏末和秋季最常见，但子实体也可在一年中的其他时节出现。",
+      "uses": "可食用但味道淡，烹饪价值不高。有时生食于沙拉中。本图鉴将其视为可食用，但作为食物不值得费力。",
+      "confusion": "Lentinellus cochleatus具有相似的漏斗或贝壳形，但有菌褶，常有茴香味。Pleurocybella porrigens白色至乳白色，橡胶质较弱，同样有菌褶。Otidea onotica和Aleuria aurantia是橙色杯状菌，菌肉脆而不呈橡胶质，也没有柄状基部。Auricularia auricula-judae是褐色耳状胶质菌。Tremella mesenterica在木材上形成黄色、脑状裂片。",
+      "notes": "所记录的宽度4–15 cm是子实体宽度；典型高度4–10 cm、菌肉厚度2–3.5 mm以及基部1.5 cm仅在正文中描述。最有用的野外特征是半透明的杏色至鲑肉色、橡胶质的开裂漏斗或舌形、较淡的孕性外表面，以及生长于埋藏针叶树木上方的土壤上。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/348814",
+        "https://api.gbif.org/v1/species/8824388/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473292"
+      ],
+      "label": "焰耳"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Tremella helvelloides",
+      "author": "DC.",
+      "year": 1805,
+      "rank": "species",
+      "type": "basionym",
+      "if": 168470
+    },
+    {
+      "name": "Gyrocephalus helvelloides",
+      "author": "(DC.) Keissl.",
+      "year": 1914,
+      "rank": "species",
+      "type": "homotypic",
+      "if": null
+    },
+    {
+      "name": "Phlogiotis helvelloides",
+      "author": "(DC.) G.W. Martin",
+      "year": 1936,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 266942
+    },
+    {
+      "name": "Tremiscus helvelloides",
+      "author": "(DC.) Donk",
+      "year": 1958,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 306999
+    },
+    {
+      "name": "Tremella rufa",
+      "author": "Jacq.",
+      "year": 1778,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Helvella rufa",
+      "author": "(Jacq.) Schrank",
+      "year": 1789,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Guepinia rufa",
+      "author": "(Jacq.) Beck",
+      "year": 1884,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Phlogiotis rufa",
+      "author": "(Jacq.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    },
+    {
+      "name": "Gyrocephalus rufus",
+      "author": "(Jacq.) Bref.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": null
+    }
+  ],
+  "reserved": false,
+  "id": 260,
+  "citation": "Elenchus Fungorum (Greifswald) 2: 30 (1828)"
+},
+{
+  "name": "Auriscalpium vulgare",
+  "author": "Gray",
+  "family": "Auriscalpiaceae",
+  "genus": "Auriscalpium",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Auriscalpiaceae",
+    "Auriscalpium"
+  ],
+  "summary": [
+    "Russulales",
+    "Auriscalpiaceae",
+    "Auriscalpium"
+  ],
+  "edibility": "inedible",
+  "hymenium": "teeth",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "dark"
+  ],
+  "capFrom": 1.0,
+  "capTo": 3.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 6.0,
+  "stipeThickFrom": 0.15,
+  "stipeThickTo": 0.2,
+  "fruitingFrom": 1,
+  "fruitingTo": 12,
+  "label": {
+    "cs": "lžičkovec šiškový",
+    "da": "Koglepigsvamp",
+    "de": "Ohrlöffel-Stacheling",
+    "en": "Earpick Fungus",
+    "es": "Hongo auricular",
+    "et": "käbinarmik",
+    "fi": "käpyorakas",
+    "fr": "Hydne cure-oreilles",
+    "hu": "tobozgereben",
+    "ja": "マツカサタケ",
+    "lt": "Paprastasis ausiadyglis",
+    "lv": "Parastā ausenīte",
+    "nl": "oorlepelzwam",
+    "no": "konglepiggsopp",
+    "pl": "szyszkolubka kolczasta",
+    "ru": "Аурискальпиум обыкновенный",
+    "sk": "lopatovka obyčajná",
+    "sl": "navadna žlička",
+    "sv": "örtaggsvamp",
+    "tr": "Kulak Çubuğu Mantarı",
+    "uk": "Аурискальпій звичайний",
+    "zh": "耳匙菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [
+      "Pinecone Mushroom",
+      "Cone Tooth"
+    ],
+    "es": [
+      "Hidno de las piñas"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Hydne cure-oreille"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "szyszkogłówka kolczasta"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/auriscalpium-vulgare.php",
+      "https://www.mushroomexpert.com/auriscalpium_vulgare.html",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=101255",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=101255",
+      "https://api.gbif.org/v1/species/5248458",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://www.wikidata.org/wiki/Q2640544",
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://en.wikipedia.org/wiki/Auriscalpium_vulgare"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://botany.cz/cs/auriscalpium-vulgare/",
+      "https://fotonet.sk/atlas/fungi_huby/auriscalpium-vulgare"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://et.wikipedia.org/wiki/Käbinarmik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://www.wikidata.org/wiki/Q2640544"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://hu.wikipedia.org/wiki/Tobozgereben"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://www.wikidata.org/wiki/Q2640544"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://www.wikidata.org/wiki/Q2640544"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://no.wikipedia.org/wiki/Konglepiggsopp"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://pl.wikipedia.org/wiki/Szyszkolubka_kolczasta",
+      "https://grzyby.pl/gatunki/Auriscalpium_vulgare.htm"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://ru.wikipedia.org/wiki/Аурискальпиум_обыкновенный"
+    ],
+    "sk": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://www.nahuby.sk/atlas-hub/Auriscalpium-vulgare/lopatovka-obycajna/lzickovec-siskovy/ID251",
+      "https://fotonet.sk/atlas/fungi_huby/auriscalpium-vulgare",
+      "https://botany.cz/cs/auriscalpium-vulgare/"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://sl.wikipedia.org/wiki/Navadna_žlička"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://www.wikidata.org/wiki/Q2640544"
+    ],
+    "tr": [
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "uk": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/5248458/vernacularNames",
+      "https://www.inaturalist.org/taxa/55175",
+      "https://www.wikidata.org/wiki/Q2640544",
+      "https://zh.wikipedia.org/wiki/耳匙菌"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_1.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/189774071"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_2.webp",
+      "author": "jeanpaulboerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/323442607"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_3.webp",
+      "author": "pia_stermann",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/408949357"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_4.webp",
+      "author": "ezatars",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/314335936"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_5.webp",
+      "author": "mangoblatt",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/101708066"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare@1600.webp",
+      "basedOn": [],
+      "existingMark": "The 896×1200 source (JPEG/JFIF bytes in a .png filename, SHA-256 54fafb7c8aba9277784935c2538c0f9b029c7a869affbda2384dbff5a0e382ec, Exif Orientation 1, no alpha) was given a centred 48 px side trim (800×1200, exact 2:3) and enlarged uniformly 2× (Lanczos) to 1600×2400. The cursive Gemini signature sits well inside the right and bottom margins after the centred 48 px trim (signature right edge about 100 px from the source right edge), so the asymmetric 96 px left-only crop was not used. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by the canonical tool tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (out = art × (1 + w·(background/paperField − 1)), trim=48). @1600 SHA-256 d81b87611e1da37f21c09b0885c3aa0b0918c0765449f3bbe83262545fa3c3c0; @400 SHA-256 bd206ff9a8d8a5ef52d732deca7b5e4317e5abee9ac5448dd6e758e1776476c9. Credit: Adrian Benko (Gemini). Disclose 2× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_1.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/189774071"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_2.webp",
+      "author": "jeanpaulboerekamps",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/323442607"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_3.webp",
+      "author": "pia_stermann",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/408949357"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_4.webp",
+      "author": "ezatars",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/314335936"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Auriscalpiaceae/Auriscalpium_vulgare/Auriscalpium_vulgare_5.webp",
+      "author": "mangoblatt",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/101708066"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صغير قاسٍ ومكسو بالأشواك الدقيقة ينمو من أكواز الصنوبر الساقطة أو المدفونة، وأحيانًا من أكواز مخروطيات أخرى. يوجد في أجزاء واسعة من أوروبا وآسيا والأمريكتين. تكون الأجسام الثمرية الطازجة بنية شاحبة، ثم كستنائية داكنة إلى شبه سوداء، وتقف عادة واحدة أو اثنتين على الكوز الواحد.",
+      "cap": "القبعة عرضها 1–3 cm، كلوية الشكل وتتصل بالساق عند الحافة. وهي جافة ومغطاة بشعيرات قصيرة صلبة، بنية شاحبة ومرنة وهي صغيرة، ثم تصبح قاسية وبنية داكنة إلى شبه سوداء مع التقدم في العمر. وكثيرًا ما تكون الحافة أبهت لونًا.",
+      "hymenium": "السطح السفلي مغطى بكثافة بأشواك دقيقة شبيهة بالمخرز طولها 2–3 mm. تكون بيضاء مائلة إلى رمادي شاحب وهي فتية وتسمر مع تقدم عمر الجسم الثمري. لا توجد صفائح ولا أنابيب.",
+      "stipe": "الساق متصلة بحافة القبعة، أو منحرفة قليلًا عن المركز، وطولها 4–6 cm. وسماكتها 1,5–2 mm. وهي قاسية، بلون بني داكن مماثل للقبعة، ومغطاة بشعيرات قصيرة. وإذا كان الكوز مدفونًا في الفرش، فقد تكون القاعدة منتفخة قليلًا وأكثر كثافة في الشعر.",
+      "flesh": "اللحم رقيق قاسٍ وجلدي، أبيض مائل إلى بني، بلا رائحة أو طعم مميزين.",
+      "sporePrint": "طبعة الأبواغ بيضاء. والأبواغ إهليلجية عريضة إلى شبه مستديرة.",
+      "habitat": "ينمو على أكواز الصنوبر الساقطة أو المدفونة جزئيًا، وبوتيرة أقل على أكواز مخروطيات أخرى؛ وإذا كان الكوز مختفيًا بدا أنه يصعد من فرش الإبر. وفي بريطانيا وإيرلندا يوجد أساسًا من أغسطس إلى نوفمبر. وفي وسط أوروبا قد تظهر الأجسام الثمرية في أي شهر، وأكثر ما يكون من سبتمبر إلى نوفمبر.",
+      "uses": "غير صالح للأكل: الأجسام الثمرية صغيرة وأشد قسوة من أن تكون لها فائدة طهو.",
+      "confusion": "لا يشبه شيء آخر حقًا هذا الفطر الصغير المكسو بالأشواك الدقيقة، الكلوي الشكل، ذي الأشواك في الأسفل والساق النحيلة النامي من كوز صنوبر. يمتاز Hydnum repandum بقبعة أبهت وأكثر استدارة وساق مركزية، وينمو على التربة لا على الأكواز. والفطريات الشوكية البنية القاسية والمخططة نطاقيًا مثل Hydnellum وPhellodon تنمو هي أيضًا على التربة. أما الفطريات الصغيرة ذات الصفائح التي تنمو على الأكواز، ومنها Strobilurus tenacellus وBaeospora myosura وMycena strobilicola، فلها صفائح لا أشواك.",
+      "notes": "في أمريكا الشمالية ينمو أيضًا على أكواز تنوب دوغلاس، وفي المناطق الأدفأ قد يثمر طوال الشتاء. وقطرة من هيدروكسيد البوتاسيوم على القبعة أو الساق تسود فورًا. وهو محلل للكوز، لا طفيلي على الشجرة الحية.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка, жилава, четинеста гъба, която расте върху опадали или заровени борови шишарки, а понякога и върху шишарки на други иглолистни. Среща се в голяма част от Европа, Азия и Америка. Пресните плодни тела са бледокафяви, по-късно тъмнокестеняви до почти черни и обикновено стоят по едно или по две на една шишарка.",
+      "cap": "Шапката е 1–3 cm в диаметър, бъбрековидна и се прикрепва към пънчето с ръба. Суха е и покрита с къси, твърди четинки, в младост бледокафява и гъвкава, с възрастта става жилава и тъмнокафява до почти черна. Ръбът често е по-блед.",
+      "hymenium": "Долната страна е гъсто покрита с тънки, шиловидни бодли с дължина 2–3 mm. В младост те са белезникави до бледосиви и покафеняват с остаряването на плодното тяло. Няма пластинки, нито тръбички.",
+      "stipe": "Пънчето е прикрепено към ръба на шапката или леко извън центъра и е дълго 4–6 cm. Дебелината му е 1,5–2 mm. То е жилаво, със същия тъмнокафяв цвят като шапката и покрито с къси четинки. Когато шишарката е заровена в постилката, основата може да е леко подута и по-гъсто окосмена.",
+      "flesh": "Месото е тънко, жилаво и кожесто, белезникаво до кафеникаво, без отличителна миризма и вкус.",
+      "sporePrint": "Споровият прашец е бял. Спорите са широко елипсоидни до почти кръгли.",
+      "habitat": "Расте върху опадали или частично заровени борови шишарки, по-рядко върху шишарки на други иглолистни; когато шишарката е скрита, гъбата изглежда да излиза от игленната постилка. Във Великобритания и Ирландия се среща главно от август до ноември. В Централна Европа плодните тела могат да се появят през всеки месец, най-често от септември до ноември.",
+      "uses": "Неподходяща е за ядене: плодните тела са малки и прекалено жилави, за да имат кулинарен интерес.",
+      "confusion": "Нищо друго наистина не прилича на тази малка, четинеста, бъбрековидна гъба с бодли отдолу и тънко пънче, която расте от борова шишарка. Hydnum repandum има по-бледа, заоблена шапка, централно пънче и расте на почва, а не на шишарки. Жилавите, зонирани, кафяви гъби с бодли като Hydnellum и Phellodon също растат на почва. Малките пластинчати гъби, които растат на шишарки, включително Strobilurus tenacellus, Baeospora myosura и Mycena strobilicola, имат пластинки, а не бодли.",
+      "notes": "В Северна Америка расте и върху шишарки на дугласка, а в по-топлите райони може да плододава през зимата. Капка калиев хидроксид върху шапката или пънчето моментално почернява. Тя разлага шишарката и не е паразит на живото дърво.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá, tuhá, štětinatá houba, která roste z opadaných nebo zahrabaných borových šišek a někdy i ze šišek jiných jehličnanů. Vyskytuje se na velké části Evropy, Asie a Ameriky. Mladé plodnice jsou světle hnědé, později tmavě kaštanové až téměř černé a na jedné šišce obvykle stojí po jedné nebo po dvou.",
+      "cap": "Klobouk má 1–3 cm v průměru, je ledvinovitý a k třeni je připojený okrajem. Je suchý a pokrytý krátkými, tuhými štětinami, v mládí světle hnědý a ohebný, stářím tuhne a tmavne až téměř černá. Okraj bývá často světlejší.",
+      "hymenium": "Spodní stranu hustě pokrývají jemné, šidlovité ostny dlouhé 2–3 mm. V mládí jsou bělavé až světle šedé a stárnutím plodnice hnědnou. Lupeny ani rourky nejsou přítomny.",
+      "stipe": "Třeň je připojený na okraji klobouku, nebo trochu mimo střed, a je dlouhý 4–6 cm. Je tlustý 1,5–2 mm. Je tuhý, stejné tmavohnědé barvy jako klobouk a pokrytý krátkými štětinami. Když je šiška zahrabaná v opadu, báze může být trochu ztlustělá a hustěji chlupatá.",
+      "flesh": "Dužnina je tenká, tuhá a kožovitá, bělavá až hnědavá, bez výrazné vůně a chuti.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou široce elipsoidní až téměř kulovité.",
+      "habitat": "Roste na opadaných nebo zčásti zahrabaných šiškách borovic a méně často jiných jehličnanů; když je šiška skrytá, zdá se vystupovat z jehličí. V Británii a Irsku se vyskytuje zejména od srpna do listopadu. Ve střední Evropě se plodnice mohou objevit v kterémkoli měsíci, nejčastěji od září do listopadu.",
+      "uses": "Je nejedlá: plodnice jsou malé a příliš tuhé na jakékoli kulinářské využití.",
+      "confusion": "Nic jiného nevypadá úplně jako tato malá, štětinatá, ledvinovitá houba s ostny na spodní straně a tenkým třeněm, vyrůstající z borové šišky. Hydnum repandum má světlejší, zaoblený klobouk, středový třeň a roste na zemi, ne na šiškách. Tuhé, pásované, hnědé ostnité houby jako Hydnellum a Phellodon rovněž rostou na zemi. Drobné lupenaté houby, které rostou na šiškách, včetně druhů Strobilurus tenacellus, Baeospora myosura a Mycena strobilicola, mají lupeny, nikoli ostny.",
+      "notes": "V Severní Americe roste také na šiškách douglasky a v teplejších oblastech může plodit i v zimě. Kapka hydroxidu draselného na klobouku nebo třeni okamžitě zčerná. Je to rozkladač šišky, nikoli parazit živého stromu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://botany.cz/cs/auriscalpium-vulgare/",
+        "https://fotonet.sk/atlas/fungi_huby/auriscalpium-vulgare"
+      ],
+      "label": "lžičkovec šiškový"
+    },
+    "da": {
+      "description": "En lille, seig, børstet svamp, der vokser fra nedfaldne eller nedgravede fyrrekogler og undertiden fra kogler af andre nåletræer. Den findes i store dele af Europa, Asien og Amerika. Friske frugtlegemer er blegbrune, senere mørkt kastanjebrune til næsten sorte, og står sædvanligvis enkeltvis eller to sammen på en kogle.",
+      "cap": "Hatten er 1–3 cm bred, nyreformet til i omrids halvcirkelformet og fæstnet til stokken i randen. Den er tør og dækket af korte, stive børster, ung blegbrun og bøjelig, med alderen seig og mørkebrun til næsten sort. Randen er ofte blegere.",
+      "hymenium": "Undersiden er tæt besat med fine, sylformede pigge, 2–3 mm lange. Unge er de hvidlige til blekgrå og bliver brune, efterhånden som frugtlegemet ældes. Der er hverken lameller eller rør.",
+      "stipe": "Stokken er fæstnet i hatranden eller lidt uden for midten og er 4–6 cm lang. Den er 1,5–2 mm tyk. Den er seig, samme mørkebrune farve som hatten og dækket af korte børster. Når koglen er begravet i førnen, kan basis være lidt opsvulmet og tættere behåret.",
+      "flesh": "Kødet er tyndt, seigt og læderagtigt, hvidligt til brunligt, uden særlig lugt eller smag.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er bredt elliptiske til næsten runde.",
+      "habitat": "Den vokser på nedfaldne eller delvis nedgravede fyrrekogler, sjældnere på kogler af andre nåletræer; når koglen er skjult, ser den ud til at stige op af nåleførnen. I Storbritannien og Irland findes den især fra august til november. I Centraleuropa kan frugtlegemer vise sig i enhver måned, oftest fra september til november.",
+      "uses": "Den er uspiselig: frugtlegemerne er små og for seige til at have nogen kulinarisk interesse.",
+      "confusion": "Intet andet ligner rigtigt denne lille, børstede, nyreformede svamp med pigge på undersiden og en tynd stok, der vokser fra en fyrrekogle. Hydnum repandum har en blegere, afrundet hat, en central stok og vokser på jorden, ikke på kogler. Seige, zonerede, brune pigsvampe som Hydnellum og Phellodon vokser også på jorden. De små lamelsvampe, der vokser på kogler, herunder Strobilurus tenacellus, Baeospora myosura og Mycena strobilicola, har lameller i stedet for pigge.",
+      "notes": "I Nordamerika vokser den også på douglasgrankogler, og i varmere egne kan den fruktificere hen over vinteren. En dråbe kaliumhydroxid på hat eller stok bliver straks sort. Den nedbryder koglen og er ikke en parasit på det levende træ.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Koglepigsvamp"
+    },
+    "de": {
+      "description": "Ein kleiner, zäher, borstiger Pilz, der aus abgefallenen oder vergrabenen Kiefernzapfen wächst, gelegentlich auch aus Zapfen anderer Nadelbäume. Er kommt in weiten Teilen Europas, Asiens und Amerikas vor. Frische Fruchtkörper sind blassbraun, später dunkel kastanienbraun bis fast schwarz und stehen gewöhnlich einzeln oder zu zweit auf einem Zapfen.",
+      "cap": "Der Hut ist 1–3 cm breit, nierenförmig bis im Umriss halbkreisförmig und am Rand mit dem Stiel verwachsen. Er ist trocken und mit kurzen, steifen Borsten besetzt, jung blassbraun und biegsam, im Alter zäh und dunkelbraun bis nahezu schwarz. Der Rand ist oft blasser.",
+      "hymenium": "Die Unterseite ist dicht mit feinen, pfriemförmigen Stacheln von 2–3 mm Länge besetzt. Jung sind sie weißlich bis blassgrau und werden mit zunehmendem Alter des Fruchtkörpers braun. Lamellen oder Röhren fehlen.",
+      "stipe": "Der Stiel sitzt am Hutrand oder etwas außermittig und ist 4–6 cm lang. Er ist 1,5–2 mm dick. Er ist zäh, von derselben dunkelbraunen Farbe wie der Hut und mit kurzen Borsten besetzt. Liegt der Zapfen vergraben in der Streu, kann die Basis etwas verdickt und dichter behaart sein.",
+      "flesh": "Das Fleisch ist dünn, zäh und lederartig, weißlich bis bräunlich und ohne besonderen Geruch oder Geschmack.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind breit ellipsoid bis nahezu rund.",
+      "habitat": "Er wächst an abgefallenen oder teilweise vergrabenen Kiefernzapfen, seltener an Zapfen anderer Nadelbäume; ist der Zapfen verborgen, scheint der Pilz aus der Nadelstreu zu steigen. In Großbritannien und Irland erscheint er vor allem von August bis November. In Mitteleuropa können Fruchtkörper in jedem Monat auftreten, am häufigsten von September bis November.",
+      "uses": "Er ist ungenießbar: Die Fruchtkörper sind klein und zu zäh, um kulinarisch von Interesse zu sein.",
+      "confusion": "Kaum ein anderer Pilz sieht aus wie dieser kleine, borstige, nierenförmige Pilz mit Stacheln auf der Unterseite und einem dünnen Stiel, der aus einem Kiefernzapfen wächst. Hydnum repandum hat einen blasseren, rundlichen Hut, einen zentralen Stiel und wächst auf dem Boden, nicht auf Zapfen. Zähe, gezonte, braune Stachelpilze wie Hydnellum und Phellodon wachsen ebenfalls auf dem Boden. Die kleinen lamellentragenden Pilze auf Zapfen, darunter Strobilurus tenacellus, Baeospora myosura und Mycena strobilicola, haben Lamellen statt Stacheln.",
+      "notes": "In Nordamerika wächst er auch auf Douglasienzapfen, und in wärmeren Gebieten kann er den Winter hindurch fruktifizieren. Ein Tropfen Kaliumhydroxid auf Hut oder Stiel färbt sofort schwarz. Er zersetzt den Zapfen und ist kein Parasit des lebenden Baumes.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Ohrlöffel-Stacheling"
+    },
+    "en": {
+      "description": "A small, tough, bristly mushroom that grows from fallen or buried pine cones, and sometimes from the cones of other conifers. It is found across much of Europe, Asia and the Americas. Fresh fruitbodies are pale brown, then dark chestnut to almost black, and usually stand in ones or twos on a single cone.",
+      "cap": "The cap is 1–3 cm across, kidney-shaped to semicircular, and attached at its edge to the stem. It is dry and covered in short, stiff bristles, pale brown and flexible when young, becoming tough and dark brown to nearly black with age. The margin is often paler.",
+      "hymenium": "The underside is densely packed with fine, awl-shaped spines 2–3 mm long. They are whitish to pale grey when young and turn brown as the fruitbody ages. There are no gills or pores.",
+      "stipe": "The stem is attached at the edge of the cap, or slightly off-centre, and is 4–6 cm long. It is 1.5–2 mm thick. It is tough, the same dark brown as the cap, and covered in short bristles. When the cone is buried in litter, the base may be slightly swollen and more densely hairy.",
+      "flesh": "The flesh is thin, tough and leathery, whitish to brownish, and has no distinctive smell or taste.",
+      "sporePrint": "The spore print is white. The spores are broadly ellipsoidal to nearly round.",
+      "habitat": "It grows on fallen or partly buried cones of pines, and less often of other conifers, sometimes appearing to rise from the needle litter when the cone is hidden. In Britain and Ireland it is found mainly from August to November. In Central Europe fruitbodies can appear in any month, most often from September to November.",
+      "uses": "It is inedible: the fruitbodies are small and too tough to be of any culinary interest.",
+      "confusion": "Nothing else really looks like this small, bristly, kidney-shaped fungus with spines underneath and a thin stem growing from a pine cone. Hydnum repandum has a paler, rounded cap, a central stem and grows on soil, not on cones. Tough, zoned, brown tooth fungi such as Hydnellum and Phellodon also grow on soil. The small gilled mushrooms that grow on cones, including Strobilurus tenacellus, Baeospora myosura and Mycena strobilicola, have gills rather than spines.",
+      "notes": "In North America it also grows on Douglas-fir cones, and in warmer regions it may fruit through the winter. A drop of potassium hydroxide on the cap or stem turns instantly black. It is a decomposer of the cone, not a parasite of the living tree.",
+      "names": [
+        "Pinecone Mushroom",
+        "Cone Tooth"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/auriscalpium-vulgare.php",
+        "https://www.mushroomexpert.com/auriscalpium_vulgare.html",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=101255",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=101255",
+        "https://api.gbif.org/v1/species/5248458",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://www.wikidata.org/wiki/Q2640544",
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://en.wikipedia.org/wiki/Auriscalpium_vulgare"
+      ],
+      "label": "Earpick Fungus"
+    },
+    "es": {
+      "description": "Un hongo pequeño, correoso y erizado que crece en piñas de pino caídas o enterradas, y a veces en las de otras coníferas. Se encuentra en gran parte de Europa, Asia y América. Los cuerpos fructíferos frescos son de color pardo pálido, luego castaño oscuro hasta casi negros, y suelen presentarse de uno o dos en cada piña.",
+      "cap": "El sombrero mide 1–3 cm de diámetro, es reniforme a semicircular en contorno y se une al pie por el borde. Es seco y está cubierto de cerdas cortas y rígidas, pardo pálido y flexible de joven, volviéndose correoso y pardo oscuro hasta casi negro con la edad. El margen suele ser más pálido.",
+      "hymenium": "El envés está densamente cubierto de aguijones finos, en forma de lezna, de 2–3 mm de largo. De jóvenes son blanquecinos a gris pálido y se vuelven pardos al envejecer el cuerpo fructífero. No hay láminas ni tubos.",
+      "stipe": "El pie se une al borde del sombrero, o un poco descentrado, y mide 4–6 cm de largo. Tiene 1,5–2 mm de grosor. Es correoso, del mismo color pardo oscuro que el sombrero, y está cubierto de cerdas cortas. Cuando la piña está enterrada en la hojarasca, la base puede estar algo hinchada y más densamente pelosa.",
+      "flesh": "La carne es delgada, correosa y de consistencia correosa, blanquecina a parda, sin olor ni sabor distintivos.",
+      "sporePrint": "La esporada es blanca. Las esporas son ampliamente elipsoides a casi redondas.",
+      "habitat": "Crece en piñas de pino caídas o parcialmente enterradas, y con menos frecuencia en las de otras coníferas; cuando la piña está oculta, parece surgir del lecho de acículas. En Gran Bretaña e Irlanda se encuentra sobre todo de agosto a noviembre. En Europa central los cuerpos fructíferos pueden aparecer en cualquier mes, con mayor frecuencia de septiembre a noviembre.",
+      "uses": "Es incomestible: los cuerpos fructíferos son pequeños y demasiado correosos para tener interés culinario.",
+      "confusion": "Nada más se parece realmente a este pequeño hongo erizado, en forma de riñón, con aguijones en el envés y un pie delgado que crece de una piña de pino. Hydnum repandum tiene un sombrero más pálido y redondeado, un pie central, y crece en el suelo, no en las piñas. Los hongos de aguijones pardos, correosos y zonados, como Hydnellum y Phellodon, también crecen en el suelo. Los pequeños hongos laminados que crecen en piñas, entre ellos Strobilurus tenacellus, Baeospora myosura y Mycena strobilicola, tienen láminas y no aguijones.",
+      "notes": "En Norteamérica también crece en las piñas del abeto de Douglas, y en regiones más cálidas puede fructificar durante el invierno. Una gota de hidróxido de potasio en el sombrero o el pie se vuelve instantáneamente negra. Es un descomponedor de la piña, no un parásito del árbol vivo.",
+      "names": [
+        "Hidno de las piñas"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Hongo auricular"
+    },
+    "et": {
+      "description": "Väike, sitke, ogaline seen, mis kasvab langenud või maetud männiseemnekäbidelt ja vahel ka teiste okaspuude käbidelt. Teda leidub suurel osal Euroopast, Aasiast ja Ameerikast. Värsked viljakehad on kahvatupruunid, hiljem tume kastanpruunid kuni peaaegu mustad ning ühel käbil seisavad tavaliselt ühekaupa või kahekaupa.",
+      "cap": "Kübar on 1–3 cm lai, neerukujuline ning kinnitub jalale servaga. Ta on kuiv ja kaetud lühikeste, jäikade harjastega, noorelt kahvatupruun ja painduv, vananedes sitke ning tumepruun kuni peaaegu must. Serv on sageli kahvatum.",
+      "hymenium": "Alakülge katavad tihedalt peened, näsalised ogad pikkusega 2–3 mm. Noorelt on need valkjad kuni kahvatuhallid ja muutuvad viljakeha vananedes pruuniks. Eoslehekesi ega torukesi ei ole.",
+      "stipe": "Jalg kinnitub kübara serva või veidi keskelt kõrvale ja on 4–6 cm pikk. Ta on 1,5–2 mm paks. Ta on sitke, sama tumepruuni värvi kui kübar ja kaetud lühikeste harjastega. Kui käbi on varises maetud, võib jala alus olla veidi paistes ja tihedamalt karvane.",
+      "flesh": "Liha on õhuke, sitke ja nahkjas, valkjas kuni prunikas, ilma iseloomuliku lõhna ja maitseta.",
+      "sporePrint": "Eospulber on valge. Eosed on laielt ellipsoidsetest peaaegu ümarateni.",
+      "habitat": "Ta kasvab langenud või osaliselt maetud männiseemnekäbidel, harvem teiste okaspuude käbidel; kui käbi on varjul, paistab ta tõusvat okkavarise seest. Suurbritannias ja Iirimaal leitakse teda peamiselt augustist novembrini. Kesk-Euroopas võivad viljakehad ilmuda igal kuul, kõige sagedamini septembrist novembrini.",
+      "uses": "Ta on mittesöödav: viljakehad on väikesed ja liiga sitked, et neil oleks kulinaarset väärtust.",
+      "confusion": "Miski muu ei näe tegelikult välja nagu see väike, harjaseline, neerukujuline seen ogadega alaküljel ja peene jalaga, mis kasvab männikäbilt. Hydnum repandum'il on kahvatum, ümar kübar, keskel asuv jalg ja ta kasvab maapinnal, mitte käbidel. Sitked, vöötsed, pruunid ogaseened, nagu Hydnellum ja Phellodon, kasvavad samuti maapinnal. Väikestel eoslehekestega seentel, mis kasvavad käbidel, sealhulgas liikidel Strobilurus tenacellus, Baeospora myosura ja Mycena strobilicola, on eoslehekesed, mitte ogad.",
+      "notes": "Põhja-Ameerikas kasvab ta ka ebatsuuga käbidel ja soojemates piirkondades võib ta viljuda läbi talve. Tilk kaaliumhüdroksiidi kübaral või jalal muutub kohe mustaks. Ta on käbi lagundaja, mitte elava puu parasiit.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://et.wikipedia.org/wiki/Käbinarmik"
+      ],
+      "label": "käbinarmik"
+    },
+    "fa": {
+      "description": "قارچ کوچک، سفت و پرزدار که از مخروط‌های افتاده یا مدفون کاج، و گاه از مخروط دیگر مخروطیان رشد می‌کند. در بخش بزرگی از اروپا، آسیا و آمریکا یافت می‌شود. اندام‌های بارده تازه قهوه‌ای کم‌رنگ‌اند، سپس قهوه‌ای شاه‌بلوطی تیره تا نزدیک به سیاه می‌شوند و معمولاً یکی یا دوتا روی یک مخروط می‌ایستند.",
+      "cap": "کلاهک ۱–۳ cm پهنا دارد، کلیوی‌شکل است و از لبه به ساقه وصل می‌شود. خشک است و با موهای کوتاه و سخت پوشیده شده؛ در جوانی قهوه‌ای کم‌رنگ و انعطاف‌پذیر است و با افزایش سن سفت و قهوه‌ای تیره تا نزدیک به سیاه می‌شود. حاشیه اغلب رنگ‌پریده‌تر است.",
+      "hymenium": "زیر سطح با خارهای ظریف و درفش‌مانند به طول ۲–۳ mm به‌طور متراکم پوشیده است. در جوانی سفید تا خاکستری کم‌رنگ‌اند و با پیر شدن اندام بارده قهوه‌ای می‌شوند. تیغه یا لوله وجود ندارد.",
+      "stipe": "ساقه به لبه کلاهک، یا کمی خارج از مرکز، وصل است و ۴–۶ cm طول دارد. ضخامت آن ۱٫۵–۲ mm است. سفت است، همان قهوه‌ای تیره کلاهک را دارد و با موهای کوتاه پوشیده شده است. وقتی مخروط در بستر برگ دفن باشد، پایه ممکن است کمی متورم و پرپشت‌تر مودار باشد.",
+      "flesh": "گوشت نازک، سفت و چرمی است، سفید تا قهوه‌ای‌فام، بدون بو یا طعم مشخص.",
+      "sporePrint": "اثر هاگ سفید است. اسپورها پهن‌بیضوی تا نزدیک به گرد هستند.",
+      "habitat": "روی مخروط‌های افتاده یا بخشی مدفون کاج می‌روید، و کمتر روی مخروط مخروطیان دیگر؛ وقتی مخروط پنهان باشد گویی از بستر سوزن‌ها برمی‌خیزد. در بریتانیا و ایرلند بیشتر از اوت تا نوامبر یافت می‌شود. در اروپای مرکزی اندام‌های بارده ممکن است در هر ماه پدیدار شوند، بیشتر از سپتامبر تا نوامبر.",
+      "uses": "خوردنی نیست: اندام‌های بارده کوچک‌اند و بیش از حد سفت‌اند که ارزش آشپزی داشته باشند.",
+      "confusion": "هیچ چیز دیگری واقعاً شبیه این قارچ کوچک پرزدار کلیوی‌شکل با خار در زیر و ساقه نازک که از مخروط کاج می‌روید نیست. Hydnum repandum کلاهکی رنگ‌پریده‌تر و گردتر و ساقه‌ای مرکزی دارد و روی خاک می‌روید، نه روی مخروط. قارچ‌های خار‌دار قهوه‌ای سفت و نواربندی‌شده مانند Hydnellum و Phellodon نیز روی خاک می‌رویند. قارچ‌های تیغه‌دار کوچک که روی مخروط می‌رویند، از جمله Strobilurus tenacellus، Baeospora myosura و Mycena strobilicola، تیغه دارند نه خار.",
+      "notes": "در آمریکای شمالی روی مخروط‌های نراد داگلاس نیز می‌روید و در مناطق گرم‌تر ممکن است در طول زمستان میوه دهد. یک قطره هیدروکسید پتاسیم روی کلاهک یا ساقه فوراً سیاه می‌شود. تجزیه‌کننده مخروط است، نه انگل درخت زنده.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni, sitkeä, sukasmainen sieni, joka kasvaa pudonneista tai hautautuneista männynkävyistä ja joskus myös muiden havupuiden kävyistä. Sitä esiintyy laajoilla alueilla Euroopassa, Aasiassa ja Amerikassa. Tuoreet itiöemät ovat vaaleanruskeita, myöhemmin tumman kastanjanruskeita lähes mustiin, ja yhdellä kävyllä seisoo tavallisesti yksi tai kaksi.",
+      "cap": "Lakki on 1–3 cm levyinen, munuaisenmuotoinen ja kiinnittyy jalkaan reunastaan. Se on kuiva ja peittynyt lyhyisiin, jäykkiin sukasiin, nuorena vaaleanruskea ja taipuisa, vanhetessaan sitkeä ja tummanruskea lähes mustaan. Reuna on usein vaaleampi.",
+      "hymenium": "Alapinnan peittävät tiheästi hienot, naskalinmuotoiset piikit, jotka ovat 2–3 mm pitkiä. Nuorina ne ovat valkeahkoja tai vaaleanharmaita ja ruskettuvat itiöemän vanhetessa. Helttoja tai pillistyjä ei ole.",
+      "stipe": "Jalka on kiinnittynyt lakin reunaan tai hieman sivulle ja on 4–6 cm pitkä. Se on 1,5–2 mm paksu. Se on sitkeä, saman tummanruskea kuin lakki, ja peittynyt lyhyisiin sukasiin. Kun käpy on hautautunut karikkeeseen, tyvi voi olla hieman paksuuntunut ja tiheämmin karvainen.",
+      "flesh": "Malo on ohut, sitkeä ja nahkamainen, valkeahko tai ruskehtava, ilman erityistä hajua tai makua.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat leveän ellipsoideja tai lähes pyöreitä.",
+      "habitat": "Se kasvaa pudonneissa tai osittain hautautuneissa männynkävyissä, harvemmin muiden havupuiden kävyissä; kävyn ollessa piilossa se näyttää nousevan neulaskarikkeesta. Britanniassa ja Irlannissa sitä tavataan lähinnä elokuusta marraskuuhun. Keski-Euroopassa itiöemiä voi ilmestyä minä tahansa kuukautena, useimmin syyskuusta marraskuuhun.",
+      "uses": "Se on syötäväksi kelpaamaton: itiöemät ovat pieniä ja liian sitkeitä ollakseen ruokasieniä.",
+      "confusion": "Mikään muu ei oikeastaan näytä tältä pieneltä, sukasmaiselta, munuaisenmuotoiselta sieneltä, jonka alapinnalla on piikkejä ja joka kasvaa ohuella jalalla männynkävystä. Hydnum repandum -lajilla on vaaleampi, pyöreähkö lakki, keskellä oleva jalka, ja se kasvaa maassa, ei kävyissä. Sitkeät, vyöhykkeiset, ruskeat orakkaat, kuten Hydnellum ja Phellodon, kasvavat myös maassa. Pienillä kävyissä kasvavilla helttasienillä, muun muassa lajeilla Strobilurus tenacellus, Baeospora myosura ja Mycena strobilicola, on heltat eikä piikkejä.",
+      "notes": "Pohjois-Amerikassa se kasvaa myös douglaskuusen kävyissä, ja lämpimämmillä seuduilla se voi itiöidä talvenkin yli. Pisara kaliumhydroksidia lakissa tai jalassa muuttuu heti mustaksi. Se hajottaa käpyä eikä loisita elävää puuta.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://www.wikidata.org/wiki/Q2640544"
+      ],
+      "label": "käpyorakas"
+    },
+    "fr": {
+      "description": "Un petit champignon coriace et hérissé qui pousse sur les cônes de pin tombés ou enfouis, et parfois sur ceux d’autres conifères. On le trouve dans une grande partie de l’Europe, de l’Asie et des Amériques. Les sporophores frais sont brun pâle, puis brun châtain foncé à presque noirs, et se tiennent généralement par un ou deux sur un même cône.",
+      "cap": "Le chapeau mesure 1–3 cm de diamètre, est réniforme à semi-circulaire en contour, et s’attache au stipe par son bord. Il est sec et couvert de courtes soies raides, brun pâle et souple lorsqu’il est jeune, devenant coriace et brun foncé à presque noir avec l’âge. La marge est souvent plus pâle.",
+      "hymenium": "La face inférieure est densément couverte d’aiguillons fins, en forme d’alêne, longs de 2–3 mm. Ils sont blanchâtres à gris pâle chez les jeunes sporophores et brunissent en vieillissant. Il n’y a ni lames ni tubes.",
+      "stipe": "Le stipe s’attache au bord du chapeau, ou un peu de côté, et mesure 4–6 cm de long. Il a 1,5–2 mm d’épaisseur. Il est coriace, de la même couleur brun foncé que le chapeau, et couvert de courtes soies. Lorsque le cône est enfoui dans la litière, la base peut être légèrement renflée et plus densément velue.",
+      "flesh": "La chair est mince, coriace et de consistance cuir, blanchâtre à brunâtre, sans odeur ni saveur distinctives.",
+      "sporePrint": "La sporée est blanche. Les spores sont largement ellipsoïdes à presque rondes.",
+      "habitat": "Il pousse sur les cônes de pins tombés ou en partie enfouis, plus rarement sur ceux d’autres conifères ; lorsque le cône est caché, le champignon semble s’élever de la litière d’aiguilles. En Grande-Bretagne et en Irlande, on le trouve surtout d’août à novembre. En Europe centrale, les sporophores peuvent apparaître n’importe quel mois, le plus souvent de septembre à novembre.",
+      "uses": "Il est immangeable : les sporophores sont petits et trop coriaces pour présenter un intérêt culinaire.",
+      "confusion": "Rien d’autre ne ressemble vraiment à ce petit champignon hérissé, en forme de rein, pourvu d’aiguillons en dessous et d’un stipe grêle, qui pousse sur un cône de pin. Hydnum repandum a un chapeau plus pâle et arrondi, un stipe central, et pousse sur le sol, non sur les cônes. Les champignons à aiguillons bruns, coriaces et zonés, tels que Hydnellum et Phellodon, poussent aussi sur le sol. Les petits champignons à lames qui poussent sur les cônes, notamment Strobilurus tenacellus, Baeospora myosura et Mycena strobilicola, ont des lames et non des aiguillons.",
+      "notes": "En Amérique du Nord, il pousse aussi sur les cônes de sapin de Douglas, et dans les régions plus chaudes il peut fructifier tout l’hiver. Une goutte d’hydroxyde de potassium sur le chapeau ou le stipe noircit instantanément. C’est un décomposeur du cône, non un parasite de l’arbre vivant.",
+      "names": [
+        "Hydne cure-oreille"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Hydne cure-oreilles"
+    },
+    "he": {
+      "description": "פטרייה קטנה, קשה ומחוספסת שצומחת מאצטרובלים של אורן שנשרו או נקברו, ולעיתים גם מאצטרובלים של מחטניים אחרים. היא מצויה בחלקים נרחבים של אירופה, אסיה ואמריקה. גופי הפרי הטריים חומים בהירים, אחר כך חום־ערמוני כהה עד כמעט שחורים, ועומדים בדרך כלל אחד או שניים על אצטרובל אחד.",
+      "cap": "הכובע בקוטר 1–3 cm, דמוי כליה ומחובר לרגל בשוליו. הוא יבש ומכוסה זיפים קצרים וקשיחים, חום בהיר וגמיש בצעירותו, ומתקשה וכהה עד כמעט שחור עם הגיל. השוליים לעיתים קרובות חיוורים יותר.",
+      "hymenium": "הצד התחתון מכוסה בצפיפות קוצים עדינים דמויי מרצע, שאורכם 2–3 mm. בצעירותם הם לבנבנים עד אפור בהיר, ומשחימים ככל שגוף הפרי מזדקן. אין דפים ואין צינורות.",
+      "stipe": "הרגל מחוברת לשולי הכובע, או מעט מן הצד, ואורכה 4–6 cm. עובייה 1,5–2 mm. היא קשה, באותו חום כהה כמו הכובע, ומכוסה זיפים קצרים. כשהאצטרובל קבור בריפוד, הבסיס עשוי להיות מעט נפוח ושעיר יותר.",
+      "flesh": "הבשר דק, קשה ודמוי עור, לבנבן עד חום, בלי ריח או טעם מובהקים.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים אליפסואידיים רחבים עד כמעט עגולים.",
+      "habitat": "היא גדלה על אצטרובלים של אורן שנשרו או נקברו חלקית, ולעיתים רחוקות יותר על אצטרובלים של מחטניים אחרים; כשהאצטרובל מוסתר, נראה שהפטרייה עולה מריפוד המחטים. בבריטניה ובאירלנד היא נמצאת בעיקר מאוגוסט עד נובמבר. במרכז אירופה יכולים גופי פרי להופיע בכל חודש, לרוב מספטמבר עד נובמבר.",
+      "uses": "היא אינה אכילה: גופי הפרי קטנים וקשים מדי מכדי שיהיה להם ערך קולינרי.",
+      "confusion": "שום דבר אחר אינו דומה באמת לפטרייה הקטנה, המחוספסת, דמוית הכליה הזו, עם קוצים בתחתית ורגל דקה הצומחת מאצטרובל אורן. ל־Hydnum repandum כובע חיוור ומעוגל יותר, רגל מרכזית, והוא גדל על הקרקע ולא על אצטרובלים. פטריות קוצים חומות, קשות ומחוגורות כמו Hydnellum ו־Phellodon גדלות גם הן על הקרקע. הפטריות הקטנות בעלות הדפים שגדלות על אצטרובלים, ובהן Strobilurus tenacellus, Baeospora myosura ו־Mycena strobilicola, נושאות דפים ולא קוצים.",
+      "notes": "בצפון אמריקה היא גדלה גם על אצטרובלים של אשוחית דאגלס, ובאזורים חמים יותר היא עשויה להניב גם בחורף. טיפה של הידרוקסיד אשלגן על הכובע או על הרגל משחירה מיד. היא מפרקת של האצטרובל, לא טפיל של העץ החי.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक छोटा, सख्त, काँटेदार कवक जो गिरे या दबे हुए चीड़ के शंकुओं से उगता है, और कभी-कभी अन्य शंकुधारी वृक्षों के शंकुओं से भी। यह यूरोप, एशिया और अमेरिका के बड़े भाग में पाया जाता है। ताज़े फलांग हल्के भूरे होते हैं, फिर गहरे शाहबलूती से लगभग काले हो जाते हैं, और आमतौर पर एक शंकु पर एक या दो खड़े होते हैं।",
+      "cap": "टोपी 1–3 cm चौड़ी होती है, गुर्दे के आकार की होती है और डंठल से किनारे पर जुड़ी होती है। यह सूखी होती है और छोटे, कड़े शूकों से ढकी होती है; युवा अवस्था में हल्की भूरी और लचीली, आयु के साथ सख्त और गहरी भूरी से लगभग काली हो जाती है। किनारा अक्सर हल्का होता है।",
+      "hymenium": "निचला तल 2–3 mm लंबे महीन, सूई जैसे काँटों से घना ढका होता है। युवा अवस्था में वे सफ़ेद से हल्के धूसर होते हैं और फलांग के बूढ़े होने पर भूरे हो जाते हैं। गिल या नलिकाएँ नहीं होतीं।",
+      "stipe": "डंठल टोपी के किनारे से, या थोड़ा केंद्र से हटकर, जुड़ा होता है और 4–6 cm लंबा होता है। इसकी मोटाई 1.5–2 mm होती है। यह सख्त होता है, टोपी जैसा ही गहरा भूरा, और छोटे शूकों से ढका होता है। जब शंकु गिरे पत्तों में दबा हो, तो आधार थोड़ा फूलकर अधिक घना रोमिल हो सकता है।",
+      "flesh": "मांस पतला, सख्त और चमड़े जैसा होता है, सफ़ेद से भूरा, बिना किसी विशेष गंध या स्वाद के।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु चौड़े दीर्घवृत्ताकार से लगभग गोल होते हैं।",
+      "habitat": "यह गिरे या आंशिक रूप से दबे चीड़ के शंकुओं पर उगता है, और कम अक्सर अन्य शंकुधारियों के शंकुओं पर; जब शंकु छिपा हो तो लगता है कि यह सुइयों की परत से उठ रहा है। ब्रिटेन और आयरलैंड में यह मुख्यतः अगस्त से नवंबर तक पाया जाता है। मध्य यूरोप में फलांग किसी भी महीने दिखाई दे सकते हैं, सबसे अधिक सितंबर से नवंबर तक।",
+      "uses": "यह अखाद्य है: फलांग छोटे हैं और किसी पाक रुचि के लिए बहुत सख्त हैं।",
+      "confusion": "और कुछ भी सचमुच इस छोटे, काँटेदार, गुर्दे के आकार के कवक जैसा नहीं लगता, जिसके नीचे काँटे हों और पतला डंठल चीड़ के शंकु से उगता हो। Hydnum repandum की टोपी अधिक हल्की और गोल होती है, डंठल मध्य में होता है, और यह मिट्टी पर उगता है, शंकुओं पर नहीं। Hydnellum और Phellodon जैसे सख्त, वलयित, भूरे काँटेदार कवक भी मिट्टी पर उगते हैं। शंकुओं पर उगने वाले छोटे गिल वाले कवक, जिनमें Strobilurus tenacellus, Baeospora myosura और Mycena strobilicola शामिल हैं, में काँटे नहीं बल्कि गिल होते हैं।",
+      "notes": "उत्तर अमेरिका में यह डगलस फर के शंकुओं पर भी उगता है, और गर्म क्षेत्रों में सर्दियों भर फल सकता है। टोपी या डंठल पर पोटेशियम हाइड्रॉक्साइड की एक बूंद तुरंत काली हो जाती है। यह शंकु का अपघटक है, जीवित वृक्ष का परजीवी नहीं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala, čvrsta, čekinjasta gljiva koja raste iz otpaloga ili zakopanog borovog češera, a ponekad i iz češera drugih četinjača. Rasprostranjena je na velikom dijelu Europe, Azije i Amerike. Mlada plodišta su svijetlosmeđa, zatim tamnokestenjasta do gotovo crna i na jednom češeru obično stoje po jedno ili po dva.",
+      "cap": "Klobuk ima 1–3 cm u promjeru, bubrežasta je oblika i za stručak je pričvršćen rubom. Suh je i prekriven kratkim, čvrstim čekinjama, u mladosti svijetlosmeđ i savitljiv, sa starenjem otvrdne i potamni do gotovo crne boje. Rub je često svjetliji.",
+      "hymenium": "Donju stranu gusto prekrivaju nježne, šiljaste bodlje duge 2–3 mm. U mladosti su bjelkaste do svijetlosive i starenjem plodišta smeđe. Listića ni cjevčica nema.",
+      "stipe": "Stručak je pričvršćen na rubu klobuka ili malo izvan središta i dug je 4–6 cm. Debljine je 1,5–2 mm. Čvrst je, iste tamnosmeđe boje kao klobuk i prekriven kratkim čekinjama. Kad je češer zakopan u stelji, baza može biti malo zadebljala i gušće dlakava.",
+      "flesh": "Meso je tanko, čvrsto i kožasto, bjelkasto do smeđkasto, bez izrazitog mirisa i okusa.",
+      "sporePrint": "Otisak spora je bijel. Spore su široko elipsoidne do gotovo okrugle.",
+      "habitat": "Raste na otpalim ili djelomično zakopanim češerima borova, rjeđe drugih četinjača; kad je češer skriven, čini se da izrasta iz stelje iglica. U Britaniji i Irskoj se nalazi uglavnom od kolovoza do studenoga. U Srednjoj Europi se plodišta mogu pojaviti u bilo kojem mjesecu, najčešće od rujna do studenoga.",
+      "uses": "Nejestiva je: plodišta su mala i previše čvrsta da bi imala ikakvu kulinarsku vrijednost.",
+      "confusion": "Ništa drugo zapravo ne izgleda kao ova mala, čekinjasta, bubrežasta gljiva s bodljama na donjoj strani i tankim stručkom koja raste iz borovog češera. Hydnum repandum ima svjetliji, zaobljen klobuk, središnji stručak i raste na tlu, ne na češerima. Čvrste, zonirane, smeđe gljive s bodljama, poput rodova Hydnellum i Phellodon, također rastu na tlu. Sitne listićaste gljive koje rastu na češerima, uključujući Strobilurus tenacellus, Baeospora myosura i Mycena strobilicola, imaju listiće, a ne bodlje.",
+      "notes": "U Sjevernoj Americi raste i na češerima duglazije, a u toplijim krajevima može plodonositi i zimi. Kapljica kalijeva hidroksida na klobuku ili stručku odmah pocrni. Razlagač je češera, a ne parazit živog stabla.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis, szívós, serteszerű gomba, amely lehullott vagy betemetett tobozokon nő, időnként más tűlevelűek tobozain is. Európa, Ázsia és Amerika nagy részén előfordul. A friss termőtestek halványbarnák, később sötét gesztenyebarnák, majdnem feketék, és általában egyenként vagy kettesével állnak egy tobozon.",
+      "cap": "A kalap 1–3 cm széles, vesédad, és a tönkhöz a szélén csatlakozik. Száraz, és rövid, merev sörték borítják; fiatalon halványbarna és hajlékony, idővel szívóssá és sötétbarnává, majdnem feketévé válik. A széle gyakran halványabb.",
+      "hymenium": "Az alsó oldalt sűrűn borítják a finom, ár alakú tüskék, 2–3 mm hosszúak. Fiatalon fehéresek vagy halványszürkék, és a termőtest öregedésével megbarnulnak. Lemezek vagy csövecskék nincsenek.",
+      "stipe": "A tönk a kalap széléhez, vagy kissé excentrikusan csatlakozik, és 4–6 cm hosszú. Vastagsága 1,5–2 mm. Szívós, ugyanolyan sötétbarna, mint a kalap, és rövid sörték borítják. Ha a toboz avarba van temetve, a töve kissé megduzzadhat és sűrűbben szőrös lehet.",
+      "flesh": "A hús vékony, szívós és bőrszerű, fehéres vagy barnás, jellegzetes szag és íz nélkül.",
+      "sporePrint": "A spórapor fehér. A spórák szélesen ellipszoidok vagy csaknem kerekek.",
+      "habitat": "Lehullott vagy részben betemetett fenyőtobozokon nő, ritkábban más tűlevelűek tobozain; ha a toboz rejtve van, a tűavarból látszik előtörni. Nagy-Britanniában és Írországban főként augusztustól novemberig található. Közép-Európában a termőtestek bármely hónapban megjelenhetnek, leggyakrabban szeptembertől novemberig.",
+      "uses": "Ehetetlen: a termőtestek kicsik és túl szívósak ahhoz, hogy konyhai jelentőségük legyen.",
+      "confusion": "Semmi más nem hasonlít igazán erre a kis, serteszerű, vesédad gombára, amelynek az alján tüskék vannak, vékony tönkje egy fenyőtobozból nő. A Hydnum repandum-nak halványabb, kerekded kalapja és középső tönkje van, és talajon nő, nem tobozon. A szívós, zónázott, barna tüskés gombák, például a Hydnellum és a Phellodon, szintén talajon nőnek. A tobozon növő kis lemezes gombáknak, köztük a Strobilurus tenacellus, a Baeospora myosura és a Mycena strobilicola fajoknak, lemezeik vannak, nem tüskéik.",
+      "notes": "Észak-Amerikában douglastobozokon is nő, és a melegebb vidékeken télen is teremhet. Egy csepp kálium-hidroxid a kalapon vagy a tönkön azonnal megfeketedik. A tobozt bontja, nem az élő fa élősködője.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://hu.wikipedia.org/wiki/Tobozgereben"
+      ],
+      "label": "tobozgereben"
+    },
+    "id": {
+      "description": "Jamur kecil, liat, dan berbulu kaku yang tumbuh dari runjung pinus yang jatuh atau terkubur, dan kadang-kadang dari runjung konifer lain. Ia ditemukan di sebagian besar Eropa, Asia, dan Amerika. Tubuh buah yang segar berwarna cokelat pucat, kemudian cokelat kastanye tua hingga hampir hitam, dan biasanya berdiri satu atau dua pada satu runjung.",
+      "cap": "Tudung berukuran 1–3 cm, berbentuk ginjal, dan menempel pada batang di tepinya. Tudung kering dan tertutup bulu kaku pendek, cokelat pucat dan lentur ketika muda, menjadi liat dan cokelat tua hingga hampir hitam seiring usia. Tepi sering lebih pucat.",
+      "hymenium": "Sisi bawah tertutup rapat duri halus berbentuk penusuk sepanjang 2–3 mm. Ketika muda duri itu keputihan hingga abu-abu pucat dan menjadi cokelat saat tubuh buah menua. Tidak ada bilah atau tabung.",
+      "stipe": "Batang menempel pada tepi tudung, atau sedikit di luar pusat, dan panjangnya 4–6 cm. Tebalnya 1,5–2 mm. Batang liat, berwarna cokelat tua sama seperti tudung, dan tertutup bulu kaku pendek. Ketika runjung terkubur dalam seresah, pangkalnya dapat sedikit membengkak dan lebih rapat berbulu.",
+      "flesh": "Daging tipis, liat, dan seperti kulit, keputihan hingga kecokelatan, tanpa bau atau rasa yang khas.",
+      "sporePrint": "Jejak spora berwarna putih. Spora berbentuk elipsoid lebar hingga hampir bulat.",
+      "habitat": "Ia tumbuh pada runjung pinus yang jatuh atau sebagian terkubur, lebih jarang pada runjung konifer lain; ketika runjung tersembunyi, jamur itu tampak muncul dari seresah jarum. Di Britania dan Irlandia ia ditemukan terutama dari Agustus hingga November. Di Eropa Tengah tubuh buah dapat muncul pada bulan apa pun, paling sering dari September hingga November.",
+      "uses": "Ia tidak dapat dimakan: tubuh buah kecil dan terlalu liat untuk memiliki minat kuliner.",
+      "confusion": "Tidak ada yang benar-benar mirip jamur kecil berbulu kaku berbentuk ginjal ini, dengan duri di sisi bawah dan batang tipis yang tumbuh dari runjung pinus. Hydnum repandum memiliki tudung yang lebih pucat dan membulat, batang di tengah, dan tumbuh di tanah, bukan pada runjung. Jamur berduri cokelat yang liat dan berzona, seperti Hydnellum dan Phellodon, juga tumbuh di tanah. Jamur kecil berbilah yang tumbuh pada runjung, termasuk Strobilurus tenacellus, Baeospora myosura, dan Mycena strobilicola, memiliki bilah, bukan duri.",
+      "notes": "Di Amerika Utara ia juga tumbuh pada runjung cemara Douglas, dan di wilayah yang lebih hangat ia dapat berbuah sepanjang musim dingin. Setetes kalium hidroksida pada tudung atau batang segera menjadi hitam. Ia adalah pengurai runjung, bukan parasit pohon yang hidup.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo fungo coriaceo e irto che cresce dai coni di pino caduti o sepolti, e talvolta da quelli di altre conifere. Si trova in gran parte d’Europa, d’Asia e delle Americhe. I corpi fruttiferi freschi sono bruno chiari, poi bruno castano scuro fino a quasi neri, e di solito stanno a uno o due per cono.",
+      "cap": "Il cappello misura 1–3 cm di diametro, è reniforme o semicircolare nel contorno e si inserisce sul gambo lungo il margine. È asciutto e coperto di corte setole rigide, bruno chiaro e flessibile da giovane, diventando coriaceo e bruno scuro fino a quasi nero con l’età. Il margine è spesso più chiaro.",
+      "hymenium": "La faccia inferiore è fittamente coperta di aculei sottili, a forma di lesina, lunghi 2–3 mm. Da giovani sono biancastri o grigio chiari e diventano bruni con l’invecchiamento del corpo fruttifero. Non vi sono lamelle né tubuli.",
+      "stipe": "Il gambo si inserisce sul margine del cappello, o un po’ decentrato, ed è lungo 4–6 cm. È spesso 1,5–2 mm. È coriaceo, dello stesso colore bruno scuro del cappello, e coperto di corte setole. Quando il cono è sepolto nella lettiera, la base può essere un po’ ingrossata e più densamente pelosa.",
+      "flesh": "La carne è sottile, coriacea e cuoiosa, biancastra o brunastra, senza odore né sapore distintivi.",
+      "sporePrint": "La sporata è bianca. Le spore sono largamente ellissoidi o quasi rotonde.",
+      "habitat": "Cresce su coni di pino caduti o in parte sepolti, più di rado su quelli di altre conifere; quando il cono è nascosto, sembra sorgere dalla lettiera di aghi. In Gran Bretagna e in Irlanda si trova soprattutto da agosto a novembre. Nell’Europa centrale i corpi fruttiferi possono comparire in qualsiasi mese, più spesso da settembre a novembre.",
+      "uses": "È immangiabile: i corpi fruttiferi sono piccoli e troppo coriacei per avere interesse culinario.",
+      "confusion": "Nient’altro somiglia davvero a questo piccolo fungo irto, a forma di rene, con aculei sulla faccia inferiore e un gambo sottile che cresce da un cono di pino. Hydnum repandum ha un cappello più chiaro e arrotondato, un gambo centrale, e cresce sul suolo, non sui coni. I funghi ad aculei bruni, coriacei e zonati, come Hydnellum e Phellodon, crescono anch’essi sul suolo. I piccoli funghi lamellati che crescono sui coni, tra cui Strobilurus tenacellus, Baeospora myosura e Mycena strobilicola, hanno lamelle e non aculei.",
+      "notes": "In Nordamerica cresce anche sui coni della douglasia, e nelle regioni più calde può fruttificare per tutto l’inverno. Una goccia di idrossido di potassio sul cappello o sul gambo diventa istantaneamente nera. È un decompositore del cono, non un parassita dell’albero vivo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "落ちた、あるいは埋もれたマツの球果、時には他の針葉樹の球果から生じる、小さくて丈夫で剛毛に覆われたキノコである。ヨーロッパ、アジア、アメリカの広い範囲に見られる。新鮮な子実体は淡褐色で、のちに暗栗色からほぼ黒色になり、ふつう一つの球果に一つまたは二つ立つ。",
+      "cap": "傘は径1–3 cm、腎臓形で、縁で柄につく。乾き、短い剛毛に覆われ、若いときは淡褐色でしなやかだが、成熟とともに丈夫になり、暗褐色からほぼ黒色になる。縁はしばしばより淡い。",
+      "hymenium": "下面は長さ2–3 mmの細い、きり状の針で密に覆われる。若いときは白っぽいから淡灰色で、子実体が老いるにつれて褐色になる。ひだも管孔もない。",
+      "stipe": "柄は傘の縁、あるいはやや偏ってつき、長さは4–6 cmである。太さは1.5–2 mmである。丈夫で、傘と同じ暗褐色で、短い剛毛に覆われる。球果がリターに埋もれているときは、基部がやや膨らみ、より密に毛深いことがある。",
+      "flesh": "肉は薄く、丈夫で革質、白っぽいから褐色を帯び、特有のにおいも味もない。",
+      "sporePrint": "胞子紋は白色である。胞子は広楕円形からほぼ球形である。",
+      "habitat": "落ちた、あるいは一部埋もれたマツの球果に生じ、他の針葉樹の球果にはよりまれである。球果が隠れていると、針葉の堆積から立ち上がるように見える。イギリスとアイルランドでは主に8月から11月に見られる。中部ヨーロッパでは子実体はどの月にも現れ得て、もっとも多いのは9月から11月である。",
+      "uses": "食用にならない。子実体は小さく、料理に使うには硬すぎる。",
+      "confusion": "下面に針があり、細い柄がマツの球果から出る、この小さくて剛毛のある腎臓形のキノコに本当に似ているものはほかにない。Hydnum repandum はより淡く丸みのある傘と中心につく柄をもち、球果ではなく地上に生じる。Hydnellum や Phellodon のような、丈夫で帯状の褐色の針をもつキノコも地上に生じる。球果に生じる小型のひだのあるキノコ、すなわち Strobilurus tenacellus、Baeospora myosura、Mycena strobilicola は針ではなくひだをもつ。",
+      "notes": "北アメリカではダグラスファーの球果にも生じ、温暖な地域では冬を通して子実体が出ることがある。傘または柄に水酸化カリウムを一滴落とすと、直ちに黒くなる。生きた木の寄生者ではなく、球果の分解者である。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://www.wikidata.org/wiki/Q2640544"
+      ],
+      "label": "マツカサタケ"
+    },
+    "ko": {
+      "description": "떨어지거나 묻힌 소나무 구과, 때로는 다른 침엽수의 구과에서 자라는 작고 질기며 강모로 덮인 버섯이다. 유럽, 아시아, 아메리카의 넓은 지역에서 발견된다. 신선한 자실체는 옅은 갈색이다가 나중에 짙은 밤색에서 거의 검은색이 되며, 보통 한 구과에 하나 또는 둘이 선다.",
+      "cap": "갓은 지름 1–3 cm이고 신장형이며 가장자리에서 대에 붙는다. 건조하고 짧고 단단한 강모로 덮여 있으며, 어릴 때는 옅은 갈색이고 유연하나 나이가 들면서 질겨지고 짙은 갈색에서 거의 검은색이 된다. 가장자리는 종종 더 옅다.",
+      "hymenium": "아랫면은 길이 2–3 mm의 가늘고 송곳 같은 가시로 촘촘히 덮인다. 어릴 때는 희끄무레하거나 옅은 회색이고 자실체가 늙어 가면서 갈색이 된다. 주름살이나 관공은 없다.",
+      "stipe": "대는 갓 가장자리, 또는 약간 한쪽으로 치우쳐 붙으며 길이는 4–6 cm이다. 굵기는 1.5–2 mm이다. 질기고 갓과 같은 짙은 갈색이며 짧은 강모로 덮여 있다. 구과가 낙엽층에 묻혀 있으면 기부가 조금 부풀고 더 촘촘히 털이 나 있을 수 있다.",
+      "flesh": "살은 얇고 질기며 가죽 같고, 희끄무레하거나 갈색을 띠며 뚜렷한 냄새나 맛이 없다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 넓은 타원형에서 거의 원형이다.",
+      "habitat": "떨어지거나 일부 묻힌 소나무 구과에서 자라며, 다른 침엽수의 구과에서는 더 드물다. 구과가 가려져 있으면 침엽 낙엽층에서 솟아오르는 것처럼 보인다. 영국과 아일랜드에서는 주로 8월부터 11월까지 발견된다. 중부 유럽에서는 자실체가 어느 달에도 나타날 수 있으며, 가장 흔히는 9월부터 11월이다.",
+      "uses": "식용할 수 없다. 자실체가 작고 너무 질겨서 요리에 쓸 가치가 없다.",
+      "confusion": "아랫면에 가시가 있고 가느다란 대가 소나무 구과에서 나오는, 이 작고 강모가 있는 신장형 버섯과 정말 닮은 것은 달리 없다. Hydnum repandum는 더 옅고 둥근 갓과 가운데에 붙은 대를 가지며, 구과가 아니라 땅 위에서 자란다. Hydnellum과 Phellodon처럼 질기고 테가 있는 갈색의 가시 버섯도 땅 위에서 자란다. 구과에서 자라는 작은 주름살 버섯, 곧 Strobilurus tenacellus, Baeospora myosura, Mycena strobilicola는 가시가 아니라 주름살을 가진다.",
+      "notes": "북아메리카에서는 더글러스전나무 구과에서도 자라며, 따뜻한 지역에서는 겨울 내내 자실체를 낼 수 있다. 갓이나 대에 수산화 칼륨 한 방울을 떨어뜨리면 즉시 검게 변한다. 살아 있는 나무의 기생자가 아니라 구과의 분해자이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas, kietas, šeriuotas grybas, augantis iš nukritusių arba užkastų pušies kankorėžių, kartais ir iš kitų spygliuočių kankorėžių. Jis aptinkamas didelėje Europos, Azijos ir Amerikos dalyje. Švieži vaisiakūniai būna blyškiai rudi, vėliau tamsiai kaštoniniai iki beveik juodų ir paprastai stovi po vieną ar po du ant vieno kankorėžio.",
+      "cap": "Kepurėlė yra 1–3 cm skersmens, inksto formos ir prie koto prisitvirtinusi kraštu. Ji sausa ir apaugusi trumpais, standžiais šereliais, jauna būna blyškiai ruda ir lanksti, su amžiumi sukietėja ir patamsėja iki beveik juodos. Kraštas dažnai būna šviesesnis.",
+      "hymenium": "Apatinę pusę tankiai dengia smulkūs, ylos pavidalo dygliukai, 2–3 mm ilgio. Jauni jie balsvi iki blyškiai pilkų ir vaisiakūniui senstant paruduoja. Lakštelių ar vamzdelių nėra.",
+      "stipe": "Kotas prisitvirtinęs prie kepurėlės krašto arba šiek tiek ekscentriškai ir yra 4–6 cm ilgio. Jis yra 1,5–2 mm storio. Jis kietas, tos pačios tamsiai rudos spalvos kaip kepurėlė ir apaugęs trumpais šereliais. Kai kankorėžis užkastas paklotėje, pamatas gali būti šiek tiek pastorėjęs ir tankiau plaukuotas.",
+      "flesh": "Mėsa plona, kieta ir odiška, balsva iki rusvos, be ryškaus kvapo ir skonio.",
+      "sporePrint": "Sporų milteliai balti. Sporos plačiai elipsoidinės iki beveik apvalių.",
+      "habitat": "Auga ant nukritusių ar iš dalies užkastų pušies kankorėžių, rečiau kitų spygliuočių kankorėžių; kai kankorėžis paslėptas, atrodo, kad grybas kyla iš spyglių paklotės. Britanijoje ir Airijoje jis aptinkamas daugiausia nuo rugpjūčio iki lapkričio. Vidurio Europoje vaisiakūniai gali pasirodyti bet kurį mėnesį, dažniausiai nuo rugsėjo iki lapkričio.",
+      "uses": "Jis nevalgomas: vaisiakūniai maži ir per kieti, kad turėtų kokią nors kulinarijos vertę.",
+      "confusion": "Niekas kitas iš tikrųjų nepanašus į šį mažą, šeriuotą, inksto formos grybą su dygliukais apačioje ir plonu kotu, augantį iš pušies kankorėžio. Hydnum repandum turi šviesesnę, apvalią kepurėlę, centrinį kotą ir auga ant dirvožemio, ne ant kankorėžių. Kieti, juostuoti, rudi dygliuoti grybai, tokie kaip Hydnellum ir Phellodon, taip pat auga ant dirvožemio. Maži lakštuotieji grybai, augantys ant kankorėžių, įskaitant Strobilurus tenacellus, Baeospora myosura ir Mycena strobilicola, turi lakštelius, o ne dygliukus.",
+      "notes": "Šiaurės Amerikoje jis auga ir ant pocūgės kankorėžių, o šiltesniuose kraštuose gali derėti per visą žiemą. Lašas kalio hidroksido ant kepurėlės ar koto akimirksniu pajuoduoja. Tai kankorėžio skaidytojas, o ne gyvo medžio parazitas.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Paprastasis ausiadyglis"
+    },
+    "lv": {
+      "description": "Maza, cieša, sariņaina sēne, kas aug no nokritušiem vai apraktiem priežu čiekuriem un dažkārt arī no citu skuju koku čiekuriem. Tā sastopama lielā daļā Eiropas, Āzijas un Amerikas. Svaigi augļķermeņi ir bāli brūni, vēlāk tumši kastaņbrūni līdz gandrīz melniem un uz viena čiekura parasti stāv pa vienam vai pa diviem.",
+      "cap": "Cepurīte ir 1–3 cm plata, nierveida un pie kātiņa pievienota ar malu. Tā ir sausa un klāta ar īsiem, stīviem sariņiem, jauna bāli brūna un locīga, ar vecumu kļūst cieša un tumši brūna līdz gandrīz melnai. Mala bieži ir gaišāka.",
+      "hymenium": "Apakšpusi blīvi klāj smalki, īlena veida dzelkšņi 2–3 mm garumā. Jauni tie ir bālgāni līdz bāli pelēki un augļķermenim novecojot kļūst brūni. Lapiņu vai stobriņu nav.",
+      "stipe": "Kātiņš ir pievienots cepurītes malai vai nedaudz ārpus centra un ir 4–6 cm garš. Tas ir 1,5–2 mm resns. Tas ir ciešs, tādā pašā tumši brūnā krāsā kā cepurīte un klāts ar īsiem sariņiem. Kad čiekurs ir aprakts kārā, pamats var būt nedaudz uzpampis un blīvāk apmatots.",
+      "flesh": "Mīkstums ir plāns, ciešs un ādains, bālgans līdz brūngans, bez izteiktas smaržas un garšas.",
+      "sporePrint": "Sporu nospiedums ir balts. Sporas ir plati elipsoidālas līdz gandrīz apaļām.",
+      "habitat": "Tā aug uz nokritušiem vai daļēji apraktiem priežu čiekuriem, retāk uz citu skuju koku čiekuriem; kad čiekurs ir paslēpts, šķiet, ka sēne paceļas no skuju kāras. Lielbritānijā un Īrijā to atrod galvenokārt no augusta līdz novembrim. Centrāleiropā augļķermeņi var parādīties jebkurā mēnesī, visbiežāk no septembra līdz novembrim.",
+      "uses": "Tā nav ēdama: augļķermeņi ir mazi un pārāk cieši, lai tiem būtu jebkāda kulināra nozīme.",
+      "confusion": "Nekas cits īsti neizskatās pēc šīs mazās, sariņainās, nierveida sēnes ar dzelkšņiem apakšpusē un tievu kātiņu, kas aug no priežu čiekura. Hydnum repandum ir gaišāka, noapaļota cepurīte, centrāls kātiņš, un tā aug uz augsnes, nevis uz čiekuriem. Ciešas, joslotas, brūnas dzelkšņu sēnes, piemēram, Hydnellum un Phellodon, arī aug uz augsnes. Mazās lapiņu sēnes, kas aug uz čiekuriem, tostarp Strobilurus tenacellus, Baeospora myosura un Mycena strobilicola, ir ar lapiņām, nevis dzelkšņiem.",
+      "notes": "Ziemeļamerikā tā aug arī uz duglāzijas čiekuriem, un siltākos apvidos tā var augļot visā ziemā. Piliens kālija hidroksīda uz cepurītes vai kātiņa uzreiz kļūst melns. Tā ir čiekura noārdītāja, nevis dzīva koka parazīts.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Parastā ausenīte"
+    },
+    "nl": {
+      "description": "Een kleine, taaie, borstelige paddenstoel die groeit uit afgevallen of begraven dennenappels, en soms uit de kegels van andere naaldbomen. Hij komt voor in grote delen van Europa, Azië en Amerika. Verse vruchtlichamen zijn bleekbruin, later donker kastanjebruin tot bijna zwart, en staan gewoonlijk met een of twee op een kegel.",
+      "cap": "De hoed is 1–3 cm breed, niervormig tot in omtrek halfcirkelvormig, en aan de rand met de steel vergroeid. Hij is droog en bedekt met korte, stijve borstels, jong bleekbruin en buigzaam, later taai en donkerbruin tot bijna zwart. De rand is vaak bleker.",
+      "hymenium": "De onderzijde is dicht bezet met fijne, priemvormige stekels van 2–3 mm lang. Jong zijn ze witachtig tot bleekgrijs en ze worden bruin naarmate het vruchtlichaam ouder wordt. Lamellen of buisjes ontbreken.",
+      "stipe": "De steel zit aan de rand van de hoed, of iets uit het midden, en is 4–6 cm lang. Hij is 1,5–2 mm dik. Hij is taai, dezelfde donkerbruine kleur als de hoed, en bedekt met korte borstels. Als de kegel in het strooisel begraven ligt, kan de basis iets gezwollen en dichter behaard zijn.",
+      "flesh": "Het vlees is dun, taai en leerachtig, witachtig tot bruinachtig, zonder opvallende geur of smaak.",
+      "sporePrint": "De sporenafdruk is wit. De sporen zijn breed ellipsoïd tot bijna bolvormig.",
+      "habitat": "Hij groeit op afgevallen of deels begraven dennenappels, minder vaak op kegels van andere naaldbomen; als de kegel verborgen is, lijkt hij uit het naaldstrooisel omhoog te komen. In Groot-Brittannië en Ierland wordt hij vooral van augustus tot november gevonden. In Midden-Europa kunnen vruchtlichamen in elke maand verschijnen, het vaakst van september tot november.",
+      "uses": "Hij is oneetbaar: de vruchtlichamen zijn klein en te taai om culinaire betekenis te hebben.",
+      "confusion": "Niets anders lijkt echt op deze kleine, borstelige, niervormige zwam met stekels aan de onderzijde en een dunne steel die uit een dennenappel groeit. Hydnum repandum heeft een blekere, afgeronde hoed, een centrale steel en groeit op de bodem, niet op kegels. Taai, gezoned, bruine stekelzwammen zoals Hydnellum en Phellodon groeien eveneens op de bodem. De kleine plaatjeszwammen die op kegels groeien, waaronder Strobilurus tenacellus, Baeospora myosura en Mycena strobilicola, hebben plaatjes in plaats van stekels.",
+      "notes": "In Noord-Amerika groeit hij ook op kegels van de douglasspar, en in warmere streken kan hij de winter door vruchtlichamen vormen. Een druppel kaliumhydroxide op hoed of steel kleurt onmiddellijk zwart. Hij is een afbreker van de kegel, geen parasiet van de levende boom.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://www.wikidata.org/wiki/Q2640544"
+      ],
+      "label": "oorlepelzwam"
+    },
+    "no": {
+      "description": "En liten, seig, bustete sopp som vokser fra falne eller nedgravde furukongler, og av og til fra kongler av andre bartær. Den finnes over store deler av Europa, Asia og Amerika. Ferske fruktlegemer er blekbrune, senere mørkt kastanjebrune til nesten svarte, og står vanligvis én og én eller to sammen på en kongle.",
+      "cap": "Hatten er 1–3 cm bred, nyreformet til i omriss halvsirkelformet og festet til stilken i kanten. Den er tørr og dekket av korte, stive børster, ung blekbrun og bøyelig, med alderen seig og mørkebrun til nesten svart. Kanten er ofte blekere.",
+      "hymenium": "Undersiden er tett besatt med fine, sylformede pigger, 2–3 mm lange. Unge er de hvitaktige til blekgrå og blir brune etter hvert som fruktlegemet eldes. Skiver eller rør mangler.",
+      "stipe": "Stilken er festet i hattekanten, eller litt utenfor midten, og er 4–6 cm lang. Den er 1,5–2 mm tykk. Den er seig, samme mørkebrune farge som hatten, og dekket av korte børster. Når konglen er begravd i strøet, kan basis være litt oppsvulmet og tettere håret.",
+      "flesh": "Kjøttet er tynt, seigt og læraktig, hvitaktig til brunlig, uten særskilt lukt eller smak.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er bredt ellipsoide til nesten runde.",
+      "habitat": "Den vokser på falne eller delvis nedgravde furukongler, sjeldnere på kongler av andre bartær; når konglen er skjult, ser den ut til å stige opp av nålestrøet. I Storbritannia og Irland finnes den særlig fra august til november. I Sentral-Europa kan fruktlegemer vises i hvilken som helst måned, oftest fra september til november.",
+      "uses": "Den er uspiselig: fruktlegemene er små og for seige til å ha noen kulinarisk interesse.",
+      "confusion": "Ingenting annet ligner egentlig denne lille, bustete, nyreformede soppen med pigger på undersiden og en tynn stilk som vokser fra en furukongle. Hydnum repandum har en blekere, avrundet hatt, en sentral stilk og vokser på bakken, ikke på kongler. Seige, sonerte, brune piggsopper som Hydnellum og Phellodon vokser også på bakken. De små skivesoppene som vokser på kongler, blant dem Strobilurus tenacellus, Baeospora myosura og Mycena strobilicola, har skiver i stedet for pigger.",
+      "notes": "I Nord-Amerika vokser den også på douglasgrankongler, og i varmere strøk kan den fruktifisere gjennom vinteren. En dråpe kaliumhydroksid på hatt eller stilk blir straks svart. Den bryter ned konglen og er ikke en parasitt på det levende treet.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://no.wikipedia.org/wiki/Konglepiggsopp"
+      ],
+      "label": "konglepiggsopp"
+    },
+    "pl": {
+      "description": "Mały, twardy, szczeciniasty grzyb wyrastający z opadłych lub zagrzebanych szyszek sosny, a czasem także z szyszek innych drzew iglastych. Występuje na dużej części Europy, Azji i Ameryki. Młode owocniki są jasnobrązowe, potem ciemnokasztanowe aż do niemal czarnych i zwykle stoją po jednym lub po dwa na jednej szyszce.",
+      "cap": "Kapelusz ma 1–3 cm średnicy, jest nerkowaty i przyrasta do trzonu brzegiem. Jest suchy i pokryty krótkimi, twardymi szczecinkami, w młodości jasnobrązowy i giętki, z wiekiem twardnieje i ciemnieje aż do niemal czarnego. Brzeg bywa często jaśniejszy.",
+      "hymenium": "Spodnią stronę gęsto pokrywają delikatne, szydłowate kolce o długości 2–3 mm. W młodości są białawawe do jasnoszarych i brunatnieją w miarę starzenia się owocnika. Blaszek ani rurek nie ma.",
+      "stipe": "Trzon jest przyłączony przy brzegu kapelusza albo nieco mimośrodkowo i ma 4–6 cm długości. Ma 1,5–2 mm grubości. Jest twardy, tej samej ciemnobrązowej barwy co kapelusz i pokryty krótkimi szczecinkami. Gdy szyszka jest zagrzebana w ściółce, nasada może być nieco zgrubiała i gęściej owłosiona.",
+      "flesh": "Miąższ jest cienki, twardy i skórzasty, białawy do brązawego, bez wyraźnego zapachu i smaku.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są szeroko elipsoidalne do niemal kulistych.",
+      "habitat": "Rośnie na opadłych lub częściowo zagrzebanych szyszkach sosen, rzadziej innych drzew iglastych; gdy szyszka jest ukryta, wydaje się wyrastać ze ściółki iglastej. W Wielkiej Brytanii i Irlandii występuje głównie od sierpnia do listopada. W Europie Środkowej owocniki mogą pojawiać się w każdym miesiącu, najczęściej od września do listopada.",
+      "uses": "Jest niejadalny: owocniki są małe i zbyt twarde, by miały jakiekolwiek kulinarne znaczenie.",
+      "confusion": "Niczego innego nie da się pomylić z tym małym, szczeciniastym, nerkowatym grzybem o kolcach na spodzie i cienkim trzonie, wyrastającym z szyszki sosny. Hydnum repandum ma jaśniejszy, zaokrąglony kapelusz, centralny trzon i rośnie na glebie, nie na szyszkach. Twarde, strefowane, brązowe grzyby kolczaste, takie jak Hydnellum i Phellodon, również rosną na glebie. Drobne grzyby blaszkowe rosnące na szyszkach, w tym Strobilurus tenacellus, Baeospora myosura i Mycena strobilicola, mają blaszki, a nie kolce.",
+      "notes": "W Ameryce Północnej rośnie także na szyszkach daglezji, a w cieplejszych regionach może owocnikować zimą. Kropla wodorotlenku potasu na kapeluszu lub trzonie natychmiast czernieje. Jest rozkładaczem szyszki, nie pasożytem żywego drzewa.",
+      "names": [
+        "szyszkogłówka kolczasta"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://pl.wikipedia.org/wiki/Szyszkolubka_kolczasta",
+        "https://grzyby.pl/gatunki/Auriscalpium_vulgare.htm"
+      ],
+      "label": "szyszkolubka kolczasta"
+    },
+    "pt": {
+      "description": "Um fungo pequeno, coriáceo e eriçado que cresce em pinhas de pinheiro caídas ou enterradas, e por vezes nas de outras coníferas. Encontra-se em grande parte da Europa, da Ásia e das Américas. Os corpos frutíferos frescos são pardo-pálidos, depois castanho-escuros até quase negros, e costumam surgir um ou dois por pinha.",
+      "cap": "O chapéu mede 1–3 cm de diâmetro, é reniforme a semicircular no contorno e liga-se ao pé pelo bordo. É seco e coberto de cerdas curtas e rígidas, pardo-pálido e flexível quando jovem, tornando-se coriáceo e pardo-escuro até quase negro com a idade. A margem é muitas vezes mais pálida.",
+      "hymenium": "A face inferior está densamente coberta de agulhões finos, em forma de sovela, com 2–3 mm de comprimento. Nos exemplares jovens são esbranquiçados a cinzento-pálidos e tornam-se pardos com o envelhecimento do corpo frutífero. Não há lâminas nem tubos.",
+      "stipe": "O pé liga-se ao bordo do chapéu, ou um pouco descentrado, e tem 4–6 cm de comprimento. Tem 1,5–2 mm de espessura. É coriáceo, da mesma cor pardo-escura que o chapéu, e coberto de cerdas curtas. Quando a pinha está enterrada na liteira, a base pode ficar um pouco inchada e mais densamente peluda.",
+      "flesh": "A carne é fina, coriácea e de aspeto de couro, esbranquiçada a pardacenta, sem cheiro nem sabor distintivos.",
+      "sporePrint": "A espórica é branca. Os esporos são largamente elipsoides a quase redondos.",
+      "habitat": "Cresce em pinhas de pinheiro caídas ou parcialmente enterradas, e com menor frequência nas de outras coníferas; quando a pinha está escondida, parece emergir da liteira de agulhas. Na Grã-Bretanha e na Irlanda encontra-se sobretudo de agosto a novembro. Na Europa Central os corpos frutíferos podem aparecer em qualquer mês, mais frequentemente de setembro a novembro.",
+      "uses": "É incomestível: os corpos frutíferos são pequenos e demasiado coriáceos para ter interesse culinário.",
+      "confusion": "Nada mais se parece realmente com este pequeno fungo eriçado, em forma de rim, com agulhões na face inferior e um pé delgado que cresce de uma pinha de pinheiro. Hydnum repandum tem um chapéu mais pálido e arredondado, um pé central, e cresce no solo, não em pinhas. Os fungos de agulhões pardos, coriáceos e zonados, como Hydnellum e Phellodon, também crescem no solo. Os pequenos fungos laminados que crescem em pinhas, incluindo Strobilurus tenacellus, Baeospora myosura e Mycena strobilicola, têm lâminas e não agulhões.",
+      "notes": "Na América do Norte também cresce nas pinhas do abeto-de-Douglas, e em regiões mais quentes pode frutificar durante o inverno. Uma gota de hidróxido de potássio no chapéu ou no pé fica instantaneamente negra. É um decompositor da pinha, não um parasita da árvore viva.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică, tare și țepoasă, care crește din conuri de pin căzute sau îngropate, și uneori din conurile altor conifere. Se întâlnește în mare parte din Europa, Asia și Americi. Corpurile de fructificație proaspete sunt brun-palide, apoi brun-castaniu închis până aproape negre, și stau de obicei câte unul sau câte două pe un con.",
+      "cap": "Pălăria are 1–3 cm în diametru, este reniformă până la semicirculară în contur și se prinde de picior pe margine. Este uscată și acoperită cu peri scurți și rigizi, brun-palidă și flexibilă când e tânără, devenind tare și brun-închisă până aproape neagră odată cu vârsta. Marginea este adesea mai palidă.",
+      "hymenium": "Fața inferioară este dens acoperită cu țepi fini, în formă de sulă, lungi de 2–3 mm. Când sunt tineri sunt albicioși până la gri-pal și devin bruni pe măsură ce corpul de fructificație îmbătrânește. Nu există lamele sau tuburi.",
+      "stipe": "Piciorul se prinde de marginea pălăriei, sau ușor excentric, și are 4–6 cm lungime. Are 1,5–2 mm grosime. Este tare, de aceeași culoare brun-închisă ca pălăria, și acoperit cu peri scurți. Când conul este îngropat în așternut, baza poate fi ușor umflată și mai dens păroasă.",
+      "flesh": "Carnea este subțire, tare și pieloasă, albicioasă până la brunie, fără miros sau gust distinct.",
+      "sporePrint": "Impronta sporilor este albă. Sporii sunt larg elipsoidali până aproape rotunzi.",
+      "habitat": "Crește pe conuri de pin căzute sau parțial îngropate, mai rar pe cele ale altor conifere; când conul este ascuns, pare să iasă din așternutul de ace. În Marea Britanie și Irlanda se găsește mai ales din august până în noiembrie. În Europa Centrală corpurile de fructificație pot apărea în orice lună, cel mai adesea din septembrie până în noiembrie.",
+      "uses": "Este necomestibilă: corpurile de fructificație sunt mici și prea tari pentru a avea vreun interes culinar.",
+      "confusion": "Nimic altceva nu arată cu adevărat ca această ciupercă mică, țepoasă, în formă de rinichi, cu țepi pe fața inferioară și un picior subțire care crește dintr-un con de pin. Hydnum repandum are o pălărie mai palidă și rotunjită, un picior central, și crește pe sol, nu pe conuri. Ciupercile cu țepi bruni, tari și zonate, precum Hydnellum și Phellodon, cresc și ele pe sol. Ciupercile mici cu lamele care cresc pe conuri, inclusiv Strobilurus tenacellus, Baeospora myosura și Mycena strobilicola, au lamele, nu țepi.",
+      "notes": "În America de Nord crește și pe conurile de duglas, iar în regiunile mai calde poate fructifica pe tot parcursul iernii. O picătură de hidroxid de potasiu pe pălărie sau pe picior devine instantaneu neagră. Este un descompunător al conului, nu un parazit al arborelui viu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой, жёсткий, щетинистый гриб, растущий на опавших или засыпанных сосновых шишках, а иногда и на шишках других хвойных. Встречается на большей части Европы, Азии и Америки. Свежие плодовые тела бледно-коричневые, затем тёмно-каштановые до почти чёрных и обычно стоят по одному или по два на одной шишке.",
+      "cap": "Шляпка 1–3 cm в поперечнике, почковидная и прикрепляется к ножке краем. Она сухая и покрыта короткими жёсткими щетинками, в молодости бледно-коричневая и гибкая, с возрастом становится жёсткой и тёмно-коричневой до почти чёрной. Край часто более бледный.",
+      "hymenium": "Нижнюю сторону густо покрывают тонкие шиловидные шипики длиной 2–3 mm. В молодости они беловатые до бледно-серых и буреют по мере старения плодового тела. Пластинок и трубочек нет.",
+      "stipe": "Ножка прикреплена к краю шляпки или слегка эксцентрически и имеет длину 4–6 cm. Толщина её 1,5–2 mm. Она жёсткая, того же тёмно-коричневого цвета, что и шляпка, и покрыта короткими щетинками. Когда шишка засыпана подстилкой, основание может быть слегка утолщённым и более густо волосистым.",
+      "flesh": "Мякоть тонкая, жёсткая и кожистая, беловатая до коричневатой, без особого запаха и вкуса.",
+      "sporePrint": "Споровый порошок белый. Споры широкоэллипсоидальные до почти округлых.",
+      "habitat": "Растёт на опавших или частично засыпанных сосновых шишках, реже на шишках других хвойных; когда шишка скрыта, гриб кажется поднимающимся из хвойной подстилки. В Великобритании и Ирландии его находят главным образом с августа по ноябрь. В Центральной Европе плодовые тела могут появляться в любом месяце, чаще всего с сентября по ноябрь.",
+      "uses": "Он несъедобен: плодовые тела малы и слишком жёстки, чтобы представлять кулинарный интерес.",
+      "confusion": "Ничто другое не похоже в точности на этот небольшой щетинистый почковидный гриб с шипиками снизу и тонкой ножкой, растущий из сосновой шишки. У Hydnum repandum более бледная округлая шляпка, центральная ножка, и он растёт на почве, а не на шишках. Жёсткие, зональные, коричневые грибы с шипиками, такие как Hydnellum и Phellodon, тоже растут на почве. Мелкие пластинчатые грибы, растущие на шишках, в том числе Strobilurus tenacellus, Baeospora myosura и Mycena strobilicola, имеют пластинки, а не шипики.",
+      "notes": "В Северной Америке он также растёт на шишках псевдотсуги, а в более тёплых областях может плодоносить всю зиму. Капля гидроксида калия на шляпке или ножке мгновенно чернеет. Это разрушитель шишки, а не паразит живого дерева.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://ru.wikipedia.org/wiki/Аурискальпиум_обыкновенный"
+      ],
+      "label": "Аурискальпиум обыкновенный"
+    },
+    "sk": {
+      "description": "Malá, tuhá, štetinatá huba, ktorá rastie z opadaných alebo zahrabaných borovicových šišiek a niekedy aj zo šišiek iných ihličnanov. Vyskytuje sa na veľkej časti Európy, Ázie a Ameriky. Mladé plodnice sú bledohnedé, neskôr tmavogaštanové až takmer čierne a na jednej šiške zvyčajne stoja po jednej alebo po dvoch.",
+      "cap": "Klobúk má 1–3 cm v priemere, je obličkovitý a k hlúbiku je pripojený okrajom. Je suchý a pokrytý krátkymi, tuhými štetinami, za mladi bledohnedý a ohybný, s vekom tuhne a tmavohnedne až takmer sčernie. Okraj býva často svetlejší.",
+      "hymenium": "Spodnú stranu husto pokrývajú jemné, šidlovité ostne dlhé 2–3 mm. Za mladi sú belavé až bledosivé a pri starnutí plodnice hnednú. Lupene ani rúrky nie sú prítomné.",
+      "stipe": "Hlúbik je pripojený na okraji klobúka, alebo trochu mimo stredu, a je dlhý 4–6 cm. Je hrubý 1,5–2 mm. Je tuhý, rovnakej tmavohnedej farby ako klobúk a pokrytý krátkymi štetinami. Keď je šiška zahrabaná v opade, báza môže byť trochu zhrubnutá a hustejšie chlpatá.",
+      "flesh": "Dužina je tenká, tuhá a kožovitá, belavá až hnedastá, bez výraznej vône a chuti.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú široko elipsoidné až takmer guľovité.",
+      "habitat": "Rastie na opadaných alebo sčasti zahrabaných šiškách borovíc a menej často iných ihličnanov; keď je šiška skrytá, zdá sa vystupovať z ihlíčia. V Británii a Írsku sa nachádza najmä od augusta do novembra. V strednej Európe sa plodnice môžu objaviť v ktoromkoľvek mesiaci, najčastejšie od septembra do novembra.",
+      "uses": "Je nejedlá: plodnice sú malé a príliš tuhé na akékoľvek kuchynské využitie.",
+      "confusion": "Nič iné nevyzerá celkom ako táto malá, štetinatá, obličkovitá huba s ostňami na spodnej strane a tenkým hlúbikom, vyrastajúca z borovicovej šišky. Hydnum repandum má bledší, zaoblený klobúk, stredový hlúbik a rastie na zemi, nie na šiškách. Tuhé, pásikavé, hnedé ostnaté huby ako Hydnellum a Phellodon tiež rastú na zemi. Drobné lupeňovité huby, ktoré rastú na šiškách, vrátane druhov Strobilurus tenacellus, Baeospora myosura a Mycena strobilicola, majú lupene, nie ostne.",
+      "notes": "V Severnej Amerike rastie aj na šiškách duglasky a v teplejších oblastiach môže plodiť aj v zime. Kvapka hydroxidu draselného na klobúku alebo hlúbiku okamžite sčernie. Je to rozkladač šišky, nie parazit živého stromu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://www.nahuby.sk/atlas-hub/Auriscalpium-vulgare/lopatovka-obycajna/lzickovec-siskovy/ID251",
+        "https://fotonet.sk/atlas/fungi_huby/auriscalpium-vulgare",
+        "https://botany.cz/cs/auriscalpium-vulgare/"
+      ],
+      "label": "lopatovka obyčajná"
+    },
+    "sl": {
+      "description": "Majhna, čvrsta, ščetinasta goba, ki raste iz odpadlih ali zakopanih borovih storžev, včasih tudi iz storžev drugih iglavcev. Pojavlja se na velikem delu Evrope, Azije in Amerike. Mlada trosišča so svetlo rjava, pozneje temno kostanjeva do skoraj črna in na enem storžu običajno stojijo po ena ali dve.",
+      "cap": "Klobuk meri 1–3 cm v premeru, je ledvičast in je k betu pritrjen z robu. Je suh in pokrit s kratkimi, trdimi ščetinami, v mladosti svetlo rjav in upogljiv, s starostjo otrdi in potemni do skoraj črne barve. Rob je pogosto svetlejši.",
+      "hymenium": "Spodnjo stran gosto pokrivajo nežne, šilaste bodice dolžine 2–3 mm. V mladosti so belkaste do bledosive in s staranjem trosišča porjavijo. Lističev in cevk ni.",
+      "stipe": "Bet je pritrjen na robu klobuka ali nekoliko izven središča in je dolg 4–6 cm. Debel je 1,5–2 mm. Je čvrst, enake temno rjave barve kot klobuk in pokrit s kratkimi ščetinami. Kadar je storž zakopan v opadu, je lahko dno nekoliko zadebeljeno in gostejše dlakavo.",
+      "flesh": "Meso je tanko, čvrsto in usnjato, belkasto do rjavkasto, brez značilnega vonja in okusa.",
+      "sporePrint": "Trosni prah je bel. Trosi so široko elipsoidni do skoraj okrogli.",
+      "habitat": "Raste na odpadlih ali deloma zakopanih storžih borovcev, redkeje drugih iglavcev; kadar je storž skrit, se zdi, da raste iz opada iglic. V Britaniji in na Irskem jo najdemo predvsem od avgusta do novembra. V Srednji Evropi se trosišča lahko pojavijo v katerem koli mesecu, najpogosteje od septembra do novembra.",
+      "uses": "Je neužitna: trosišča so majhna in preveč čvrsta, da bi imela kakršno koli kulinarično vrednost.",
+      "confusion": "Nič drugega pravzaprav ne izgleda kot ta majhna, ščetinasta, ledvičasta goba z bodicami na spodnji strani in tankim betom, ki raste iz borovega storža. Hydnum repandum ima svetlejši, zaobljen klobuk, osrednji bet in raste na tleh, ne na storžih. Čvrste, conaste, rjave bodice gobe, kot sta Hydnellum in Phellodon, prav tako rastejo na tleh. Drobne lističaste gobe, ki rastejo na storžih, vključno z vrstami Strobilurus tenacellus, Baeospora myosura in Mycena strobilicola, imajo lističe, ne bodic.",
+      "notes": "V Severni Ameriki raste tudi na storžih duglazije, v toplejših območjih pa lahko trosi tudi pozimi. Kaplja kalijevega hidroksida na klobuku ali betu takoj počrni. Je razkrojevalec storža, ne zajedavec živega drevesa.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://sl.wikipedia.org/wiki/Navadna_žlička"
+      ],
+      "label": "navadna žlička"
+    },
+    "sr": {
+      "description": "Мала, чврста, чекињаста гљива која расте из опалих или закопаних борових чешара, а понекад и из чешара других четинара. Распрострањена је на великом делу Европе, Азије и Америке. Млада плодишта су светлосмеђа, затим тамнокестењаста до готово црна и на једном чешару обично стоје по једно или по два.",
+      "cap": "Шешир има 1–3 cm у пречнику, бубрежастог је облика и за дршку је причвршћен ивицом. Сув је и прекривен кратким, чврстим чекињама, у младости светлосмеђ и савитљив, са старењем отврдне и потамни до готово црне боје. Ивица је често светлија.",
+      "hymenium": "Доњу страну густо прекривају нежне, шиљасте бодље дуге 2–3 mm. У младости су беличасте до светлосиве и старењем плодишта смеђе. Листића ни цевчица нема.",
+      "stipe": "Дршка је причвршћена на ивици шешира или мало ван средишта и дуга је 4–6 cm. Дебљине је 1,5–2 mm. Чврста је, исте тамносмеђе боје као шешир и прекривена кратким чекињама. Кад је чешар закопан у стељи, база може бити мало задебљала и гушће длакава.",
+      "flesh": "Месо је танко, чврсто и кожасто, беличасто до смеђкасто, без изразитог мириса и укуса.",
+      "sporePrint": "Отисак спора је бео. Споре су широко елипсоидне до готово округле.",
+      "habitat": "Расте на опалим или делимично закопаним чешарима борова, ређе других четинара; кад је чешар скривен, чини се да израста из стеље иглица. У Британији и Ирској се налази углавном од августа до новембра. У Средњој Европи се плодишта могу појавити у било ком месецу, најчешће од септембра до новембра.",
+      "uses": "Нејестива је: плодишта су мала и превише чврста да би имала икакву кулинарску вредност.",
+      "confusion": "Ништа друго заправо не изгледа као ова мала, чекињаста, бубрежаста гљива са бодљама на доњој страни и танком дршком која расте из боровог чешара. Hydnum repandum има светлији, заобљен шешир, средишњу дршку и расте на тлу, не на чешарима. Чврсте, зониране, смеђе гљиве са бодљама, попут родова Hydnellum и Phellodon, такође расту на тлу. Ситне листићасте гљиве које расту на чешарима, укључујући Strobilurus tenacellus, Baeospora myosura и Mycena strobilicola, имају листиће, а не бодље.",
+      "notes": "У Северној Америци расте и на чешарима дуглазије, а у топлијим крајевима може плодоносити и зими. Капљица калијум-хидроксида на шеширу или дршци одмах поцрни. Разлагач је чешара, а не паразит живог стабла.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, seg, borstig svamp som växer från fallna eller nedgrävda tallkottar, och ibland från kottar av andra barrträd. Den förekommer i stora delar av Europa, Asien och Amerika. Färska fruktkroppar är blekbruna, senare mörkt kastanjebruna till nästan svarta, och står vanligen en och en eller två tillsammans på en kotte.",
+      "cap": "Hatten är 1–3 cm bred, njurformad till i omkrets halvcirkelformad och fäst vid foten i kanten. Den är torr och täckt av korta, styva borst, ung blekbrun och böjlig, med åldern seg och mörkbrun till nästan svart. Kanten är ofta blekare.",
+      "hymenium": "Undersidan är tätt besatt med fina, sylformade taggar, 2–3 mm långa. Unga är de vitaktiga till blekgrå och blir bruna när fruktkroppen åldras. Skivor eller rör saknas.",
+      "stipe": "Foten är fäst i hattkanten, eller något excentriskt, och är 4–6 cm lång. Den är 1,5–2 mm tjock. Den är seg, samma mörkbruna färg som hatten, och täckt av korta borst. När kotten är nedgrävd i förnan kan basen vara något svullen och tätare hårig.",
+      "flesh": "Köttet är tunt, segt och läderartat, vitaktigt till brunaktigt, utan särskild lukt eller smak.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är brett ellipsoida till nästan runda.",
+      "habitat": "Den växer på fallna eller delvis nedgrävda tallkottar, mer sällan på kottar av andra barrträd; när kotten är dold verkar den stiga ur barrförnan. I Storbritannien och Irland påträffas den främst från augusti till november. I Centraleuropa kan fruktkroppar synas under vilken månad som helst, oftast från september till november.",
+      "uses": "Den är oätlig: fruktkropparna är små och för sega för att ha något kulinariskt intresse.",
+      "confusion": "Inget annat liknar egentligen denna lilla, borstiga, njurformade svamp med taggar på undersidan och en tunn fot som växer från en tallkotte. Hydnum repandum har en blekare, rundad hatt, en central fot och växer på marken, inte på kottar. Sega, zonerade, bruna taggsvampar som Hydnellum och Phellodon växer också på marken. De små skivlingar som växer på kottar, däribland Strobilurus tenacellus, Baeospora myosura och Mycena strobilicola, har skivor i stället för taggar.",
+      "notes": "I Nordamerika växer den också på douglasgrankottar, och i varmare trakter kan den fruktificera genom vintern. En droppe kaliumhydroxid på hatt eller fot blir genast svart. Den bryter ner kotten och är inte en parasit på det levande trädet.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://www.wikidata.org/wiki/Q2640544"
+      ],
+      "label": "örtaggsvamp"
+    },
+    "tr": {
+      "description": "Düşmüş veya gömülü çam kozalaklarından, bazen de diğer iğne yapraklıların kozalaklarından büyüyen küçük, sert, kıllı bir mantardır. Avrupa, Asya ve Amerika’nın büyük bölümünde bulunur. Taze meyve gövdeleri soluk kahverengidir, sonra koyu kestane renginden neredeyse siyaha döner ve genellikle bir kozalakta bir veya iki tane durur.",
+      "cap": "Şapka 1–3 cm çapındadır, böbrek biçimlidir ve sapa kenarından bağlanır. Kurudur ve kısa, sert kıllarla kaplıdır; gençken soluk kahverengi ve esnektir, yaşlandıkça sertleşir ve koyu kahverengiden neredeyse siyaha döner. Kenar çoğu zaman daha soluktur.",
+      "hymenium": "Alt yüz, 2–3 mm uzunluğunda ince, biz biçimli dikenlerle sıkça kaplıdır. Gençken beyazımsı ile soluk gridir ve meyve gövdesi yaşlandıkça kahverengileşir. Lameller veya borucuklar yoktur.",
+      "stipe": "Sap, şapkanın kenarına veya biraz merkezden kaymış biçimde bağlanır ve 4–6 cm uzunluğundadır. Kalınlığı 1,5–2 mm’dir. Serttir, şapka ile aynı koyu kahverengidedir ve kısa kıllarla kaplıdır. Kozalak döküntü altında gömülüyse taban biraz şişkin ve daha sık tüylü olabilir.",
+      "flesh": "Et ince, sert ve derimsidir, beyazımsı ile kahverengimsi arasındadır ve belirgin bir koku veya tat taşımaz.",
+      "sporePrint": "Spor izi beyazdır. Sporlar geniş elipsoitten neredeyse yuvarlağa kadar değişir.",
+      "habitat": "Düşmüş veya kısmen gömülü çam kozalaklarında, daha seyrek olarak diğer iğne yapraklıların kozalaklarında büyür; kozalak gizlendiğinde iğne döküntüsünden yükseliyor gibi görünür. Britanya ve İrlanda’da başlıca Ağustos’tan Kasım’a kadar bulunur. Orta Avrupa’da meyve gövdeleri herhangi bir ayda, en sık Eylül’den Kasım’a kadar ortaya çıkabilir.",
+      "uses": "Yenmez: meyve gövdeleri küçüktür ve herhangi bir mutfak ilgisi taşıyamayacak kadar serttir.",
+      "confusion": "Başka hiçbir şey, alt yüzünde dikenleri ve ince bir sapı olan, bir çam kozalağından büyüyen bu küçük, kıllı, böbrek biçimli mantara gerçekten benzemez. Hydnum repandum daha soluk, yuvarlakça bir şapkaya ve merkezî bir sapa sahiptir ve kozalaklarda değil toprakta büyür. Hydnellum ve Phellodon gibi sert, kuşaklı, kahverengi dikenli mantarlar da toprakta büyür. Kozalaklarda büyüyen küçük lamelli mantarlar, aralarında Strobilurus tenacellus, Baeospora myosura ve Mycena strobilicola, diken değil lamel taşır.",
+      "notes": "Kuzey Amerika’da Duglas göknarı kozalaklarında da büyür ve daha ılık bölgelerde kış boyunca meyve verebilir. Şapka veya sap üzerindeki bir damla potasyum hidroksit anında kararır. Kozalağın ayrıştırıcısıdır, yaşayan ağacın paraziti değildir.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Kulak Çubuğu Mantarı"
+    },
+    "uk": {
+      "description": "Невеликий, жорсткий, щетинистий гриб, що росте на опалих або засипаних соснових шишках, а іноді й на шишках інших хвойних. Трапляється на більшій частині Європи, Азії та Америки. Свіжі плодові тіла блідо-коричневі, згодом темно-каштанові до майже чорних і зазвичай стоять по одному або по два на одній шишці.",
+      "cap": "Шапинка 1–3 cm упоперек, ниркоподібна і прикріплюється до ніжки краєм. Вона суха і вкрита короткими жорсткими щетинками, замолоду блідо-коричнева й гнучка, з віком стає жорсткою і темно-коричневою до майже чорної. Край часто блідіший.",
+      "hymenium": "Нижній бік густо вкритий тонкими шилоподібними шипиками завдовжки 2–3 mm. Замолоду вони білуваті до блідо-сірих і буріють із старінням плодового тіла. Пластинок і трубочок немає.",
+      "stipe": "Ніжка прикріплена до краю шапинки або трохи ексцентрично і має довжину 4–6 cm. Товщина її 1,5–2 mm. Вона жорстка, того самого темно-коричневого кольору, що й шапинка, і вкрита короткими щетинками. Коли шишка засипана підстилкою, основа може бути трохи потовщеною і густіше волосистою.",
+      "flesh": "М’якуш тонкий, жорсткий і шкірястий, білуватий до коричнюватого, без виразного запаху й смаку.",
+      "sporePrint": "Споровий порошок білий. Спори широко еліпсоїдні до майже округлих.",
+      "habitat": "Росте на опалих або частково засипаних соснових шишках, рідше на шишках інших хвойних; коли шишка схована, гриб здається таким, що підіймається з хвойної підстилки. У Великій Британії та Ірландії його знаходять здебільшого з серпня до листопада. У Центральній Європі плодові тіла можуть з’являтися будь-якого місяця, найчастіше з вересня до листопада.",
+      "uses": "Він неїстівний: плодові тіла малі й надто жорсткі, щоб мати кулінарний інтерес.",
+      "confusion": "Ніщо інше насправді не схоже на цей невеликий щетинистий ниркоподібний гриб із шипиками знизу і тонкою ніжкою, що росте з соснової шишки. У Hydnum repandum блідіша округла шапинка, центральна ніжка, і він росте на ґрунті, а не на шишках. Жорсткі, зональні, коричневі гриби з шипиками, такі як Hydnellum і Phellodon, також ростуть на ґрунті. Дрібні пластинчасті гриби, що ростуть на шишках, зокрема Strobilurus tenacellus, Baeospora myosura і Mycena strobilicola, мають пластинки, а не шипики.",
+      "notes": "У Північній Америці він також росте на шишках псевдотсуги, а в тепліших регіонах може плодоносити всю зиму. Крапля гідроксиду калію на шапинці або ніжці миттєво чорніє. Це руйнівник шишки, а не паразит живого дерева.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175"
+      ],
+      "label": "Аурискальпій звичайний"
+    },
+    "zh": {
+      "description": "一种小型、坚韧、被刚毛的真菌，生于脱落或埋藏的松果上，有时也生于其他针叶树的球果上。分布于欧洲、亚洲和美洲的大部地区。新鲜子实体呈浅褐色，随后变为深栗褐色以至近黑色，通常在一枚球果上单生或两两丛生。",
+      "cap": "菌盖宽1–3 cm，肾形，以边缘着生于菌柄。干燥，覆有短而硬的刚毛，幼时浅褐色而柔韧，随后变硬，并呈深褐色以至近黑色。边缘往往较淡。",
+      "hymenium": "菌盖腹面密布细长、锥状的刺，长2–3 mm。幼时近白色至浅灰色，随子实体老化而变为褐色。无菌褶，也无菌管。",
+      "stipe": "菌柄着生于菌盖边缘，或稍偏生，长4–6 cm。粗1.5–2 mm。坚韧，与菌盖同为深褐色，并覆有短刚毛。当球果埋于枯落物中时，基部可能稍膨大，毛被更密。",
+      "flesh": "菌肉薄而坚韧，呈革质，近白色至褐色，无明显气味或味道。",
+      "sporePrint": "孢子印白色。孢子宽椭圆形至近圆形。",
+      "habitat": "生于脱落或部分埋藏的松果上，较少见于其他针叶树的球果；球果被掩藏时，看起来像是从针叶枯落物中抽出。在英国和爱尔兰，主要见于八月至十一月。在中欧，子实体可在任何月份出现，最常见于九月至十一月。",
+      "uses": "不可食用：子实体小而过韧，没有烹饪价值。",
+      "confusion": "几乎没有别的真菌真正像这种小型、被刚毛、肾形、腹面有刺、以细柄从松果上长出的种类。Hydnum repandum 的菌盖较淡而圆，菌柄生于中央，并生长在土壤上，而不是球果上。Hydnellum 和 Phellodon 一类坚韧、有环带的褐色刺菌也生长在土壤上。生于球果上的小型有褶真菌，包括 Strobilurus tenacellus、Baeospora myosura 和 Mycena strobilicola，有菌褶而无刺。",
+      "notes": "在北美，它也生于花旗松的球果上，在较暖地区可在整个冬季出菇。在菌盖或菌柄上滴一滴氢氧化钾会立刻变黑。它是球果的分解者，不是活树的寄生者。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248458/vernacularNames",
+        "https://www.inaturalist.org/taxa/55175",
+        "https://www.wikidata.org/wiki/Q2640544",
+        "https://zh.wikipedia.org/wiki/耳匙菌"
+      ],
+      "label": "耳匙菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Hydnum auriscalpium",
+      "author": "L.",
+      "year": 1753,
+      "rank": "species",
+      "type": "basionym",
+      "if": 166759
+    },
+    {
+      "name": "Scutiger auriscalpium",
+      "author": "(L.) Paulet",
+      "year": 1812,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 473052
+    },
+    {
+      "name": "Pleurodon auriscalpium",
+      "author": "(L.) P. Karst.",
+      "year": 1881,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 431893
+    },
+    {
+      "name": "Leptodon auriscalpium",
+      "author": "(L.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 469750
+    },
+    {
+      "name": "Hydnum atrotomentosum",
+      "author": "Schwalb",
+      "year": 1891,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 469506
+    },
+    {
+      "name": "Hydnum fechtneri",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 264720
+    },
+    {
+      "name": "Pleurodon fechtneri",
+      "author": "(Velen.) Cejp",
+      "year": 1928,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 264725
+    },
+    {
+      "name": "Auriscalpium fechtneri",
+      "author": "(Velen.) Nikol.",
+      "year": 1964,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 326837
+    }
+  ],
+  "reserved": false,
+  "id": 261,
+  "citation": "Nat. Arr. Brit. Pl. (London) 1: 650 (1821)"
 }
 ];
