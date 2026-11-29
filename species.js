@@ -268534,5 +268534,2153 @@ export const CATALOG = [
   "reserved": false,
   "id": 266,
   "citation": "Führ. Pilzk. (Zerbst): 133 (1871)"
+},
+{
+  "name": "Lacrymaria lacrymabunda",
+  "author": "(Bull.) Pat.",
+  "family": "Psathyrellaceae",
+  "genus": "Lacrymaria",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Psathyrellaceae",
+    "Lacrymaria"
+  ],
+  "summary": [
+    "Agaricales",
+    "Psathyrellaceae",
+    "Lacrymaria"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "grass"
+  ],
+  "color": [
+    "brown",
+    "dark",
+    "white"
+  ],
+  "capFrom": 4.0,
+  "capTo": 12.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "křehutka sametová",
+    "da": "Grædende mørkhat",
+    "de": "Tränender Saumpilz",
+    "en": "Weeping Widow",
+    "et": "Piparpsatürell",
+    "fi": "nurmihaprakas",
+    "fr": "Lacrymaire velouté",
+    "he": "שברירית בוכייה",
+    "hr": "Suzna cunjavka",
+    "hu": "Könnyező szálkásgomba",
+    "ja": "ムジナタケ",
+    "ko": "큰눈물버섯",
+    "lt": "Šiurkščioji lakrimarija",
+    "lv": "Samtainā spīgulīte",
+    "nl": "Tranende franjehoed",
+    "no": "lodnehatt",
+    "pl": "kruchawica aksamitna",
+    "ro": "Văduvă plângăcioasă",
+    "ru": "Лакримария бархатистая",
+    "sk": "plačlivka zamatová",
+    "sl": "kosmati črnivec",
+    "sv": "tårspröding",
+    "tr": "Hıyar Mantarı",
+    "uk": "Лакримарія багатослізна",
+    "zh": "毡毛小脆柄菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "pláčivka sametová"
+    ],
+    "da": [],
+    "de": [],
+    "en": [
+      "velvety psathyrella"
+    ],
+    "es": [],
+    "et": [
+      "pisarpsatürell"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Psathyrelle pleureuse",
+      "Psathyrelle veloutée"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "Šiurkščioji trapiabudė"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "Kruchaweczka omszona"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Псатирелла бархатистая"
+    ],
+    "sk": [
+      "Drobuľka slziaca"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "tårsprödskivling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "毡毛泪珠菇",
+      "絨毛脆柄菇"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/lacrymaria-lacrymabunda.php",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=355615",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=355615",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=304328",
+      "https://www.nahuby.sk/atlas-hub/Lacrymaria-lacrymabunda/placlivka-zamatova/krehutka-sametova/ID428",
+      "https://www.myko.cz/myko-atlas/Lacrymaria-lacrymabunda/",
+      "https://api.gbif.org/v1/species/5242798",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840",
+      "https://api.gbif.org/v1/species/5242798/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Lacrymaria-lacrymabunda/placlivka-zamatova/krehutka-sametova/ID428",
+      "https://www.myko.cz/myko-atlas/Lacrymaria-lacrymabunda/",
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "es": [],
+    "et": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "hi": [],
+    "hr": [
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "hu": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "ko": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "ru": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Lacrymaria-lacrymabunda/placlivka-zamatova/krehutka-sametova/ID428",
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "tr": [
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.inaturalist.org/taxa/130934"
+    ],
+    "uk": [
+      "https://www.wikidata.org/wiki/Q1423840"
+    ],
+    "zh": [
+      "https://www.inaturalist.org/taxa/130934",
+      "https://api.gbif.org/v1/species/5242798/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1423840"
+    ]
+  },
+  "added": "2026-11-29",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_1.webp",
+      "author": "Claire Webster",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/63086099"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_2.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/186896294"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_3.webp",
+      "author": "yellowplant",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/322829497"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_4.webp",
+      "author": "djones_uk",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/98599917"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_5.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/96708811"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Lacrymaria lacrymabunda.jpeg (JPEG image data, 896×1200, Exif orientation upper-left, software Picasa, 215722 bytes). Copied via CopyToBox to plate/supplied_original.jpg. SHA-256 0d39faa4cde4095b488dceddff9c7760fece7a87374b5ed1d8f3be48df89937e. No regeneration or repainting. Anatomy accepted after the official 1600 multiply: a mature densely fibrous-woolly clay-brown to reddish-brown cap with ragged pale veil fragments hanging from the margin; a fibrous pale-brown stem, more russet toward the base, with a dark spore-blackened ring zone, standing in short grass; a young woolly bell-shaped cap with whitish veil remnants at an inrolled margin; a vertical longitudinal section with thin pale brownish flesh, a hollow fibrous stem and adnexed to almost-free dark gills; an underside with mottled dark gills, pale edges and black watery droplets; a small background group of two or three caps in grass; and a Gemini signature in the bottom right with no other lettering. A centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) leaves the Gemini signature clearly inset. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48, mode weighted). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 74a929951009b9f90be3669de03c11b6aa90b09d089c5a1e05f7a1ec2b1be60b; @400 SHA-256 3b822345f02fad8eccaf1bf442add5d8d9132fc6ecdb1fc435c756f4a1bfcd6c. Credit: Adrian Benko (Gemini). Disclose AI art and 2.0× upscale softness. paperPixelFraction 0.6129."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_1.webp",
+      "author": "Claire Webster",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/63086099"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_2.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/186896294"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_3.webp",
+      "author": "yellowplant",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/322829497"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_4.webp",
+      "author": "djones_uk",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/98599917"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Psathyrellaceae/Lacrymaria_lacrymabunda/Lacrymaria_lacrymabunda_5.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/96708811"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر أرضي ذو صفائح ينمو في المروج وعلى حواف الطرق وفي المروج العشبية والمقابر والحدائق والمتنزهات، ونادرًا فقط في فسح الغابات. وهو واسع الانتشار في أوروبا. وهو رمّي. القبعة كثيفة الألياف إلى صوفية، بلون بني طيني إلى بني محمر، وتحمل الصفائح الداكنة وهي رطبة في كثير من الأحيان قطرات مائية سوداء.",
+      "cap": "القبعة عرضها 4–12 سم. وهي كثيفة الألياف إلى صوفية، بألياف شعاعية، بلون بني طيني إلى بني محمر، وكثيرًا ما تكون ذات خطوط مصفرة، ولا تكون ملساء أو لامعة أبدًا. القبعات الفتية ناقوسية وصوفية جدًا، بحافة ملتفة إلى الداخل تحدّها بقايا غشاء مبيض. القبعات الناضجة محدبة على نطاق واسع، وكثيرًا ما تكون ذات حدبة منخفضة، وعادة ما تتدلى من الحافة شرائد شاحبة ممزقة من الغشاء.",
+      "hymenium": "الصفائح ملتصقة إلى شبه حرة. وهي مرقطة بلون بني داكن إلى أسود، ذات حواف شاحبة، وتحمل وهي رطبة في كثير من الأحيان قطرات مائية سوداء صغيرة.",
+      "stipe": "الساق طولها 5–10 سم. وسماكتها 0.5–1 سم، بنية شاحبة وليفية، وكثيرًا ما تكون أكثر صدأً نحو القاعدة، ذات منطقة حلقية ليفية شاحبة تسودّها الأبواغ المتساقطة. لا يوجد حلقة غشائية ولا فولفا.",
+      "flesh": "اللحم رقيق وبني شاحب في القبعة وفي الساق.",
+      "sporePrint": "طبعة الأبواغ سوداء. والأبواغ قياسها 8–11 × 5–7 µm.",
+      "habitat": "ينمو رمّيًا في المروج وعلى حواف الطرق وفي المروج العشبية والحقول والمقابر والحدائق والمتنزهات، وكثيرًا في مجموعات، ونادرًا فقط في فسح الغابات. ويُثمر من يوليو إلى أكتوبر.",
+      "uses": "يذكر First Nature هذا النوع على أنه صالح للأكل، لكنه يحذّر من أن أي وجبة منه يُحتمل أن تنتهي عجينة سوداء مشبعة بالماء ما لم يُطبخ ويُؤكل بعد جمعه بوقت قصير. وتعامله nahuby.sk على أنه غير صالح للأكل بسبب طعم ورائحة غير مستساغين، وتذكر أن بعض المؤلفين يعدّونه مريبًا، وإن كان على الأرجح غير ضار. ويُعامل هنا على أنه غير صالح للأكل.",
+      "confusion": "Agaricus campestris له قبعة بيضاء ملساء، وصفائح وردية ثم بنية شوكولاتية، وحلقة غشائية؛ وقد تشبهه الأجسام الثمرية الفتية. Lacrymaria pyrotricha له قبعة برتقالية بوضوح.",
+      "notes": "القبعة البنية الكثيفة الألياف والصوفية، وشرائد الغشاء الشاحبة عند الحافة، والصفائح الداكنة المرقطة ذات الحواف الشاحبة والقطرات المائية السوداء، والساق الليفية ذات المنطقة الحلقية المسودّة بالأبواغ هي أكثر الصفات الميدانية فائدة.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Наземна пластиковидна гъба, която расте по ливади, край пътища, по тревни площи, в гробища, в градини и паркове и само понякога на горски поляни. Широко е разпространена в Европа. Тя е сапротрофна. Шапката е гъсто влакнеста до вълнеста, глинестокафява до червеникавокафява, а тъмните пластинки във влажно време често носят черни воднисти капчици.",
+      "cap": "Шапката е широка 4–12 cm. Тя е гъсто влакнеста до вълнеста, с радиално разположени влакна, глинестокафява до червеникавокафява, често с жълтеникави ивици, и никога не е гладка или лъскава. Младите шапки са камбанковидни и много вълнести, със завит ръб, обрамчен от белезникави остатъци от покривалото. Зрелите шапки са широко изпъкнали, често с ниско гърбиче, и от ръба обикновено висят размъкнати бледи късчета покривало.",
+      "hymenium": "Пластинките са прираснали до почти свободни. Те са пъстри, тъмнокафяви до черни, с бледи ръбчета, и във влажно време често носят дребни черни воднисти капчици.",
+      "stipe": "Пънчето е дълго 5–10 cm. То е дебело 0,5–1 cm, бледокафяво и влакнесто, към основата често по-ръждиво, с бледа влакнеста пръстенна зона, която почернява от падащите спори. Ципест пръстен и волва няма.",
+      "flesh": "Месото е тънко и бледокафявикаво в шапката и в пънчето.",
+      "sporePrint": "Споровият прах е черен. Спорите са 8–11 × 5–7 µm.",
+      "habitat": "Расте сапротрофно по ливади, край пътища, по тревни площи, по ниви, в гробища, в градини и паркове, често на групи, и само понякога на горски поляни. Плододава от юли до октомври.",
+      "uses": "First Nature посочва този вид като ядлив, но предупреждава, че ястие от него вероятно ще се превърне в черна размекната каша, ако гъбата не се свари и изяде скоро след брането. nahuby.sk го смята за неядлив заради неприятен вкус и мирис и отбелязва, че някои автори го считат за подозрителен, макар че вероятно е безвреден. Тук се разглежда като неядлив.",
+      "confusion": "Agaricus campestris има гладка бяла шапка, първо розови, после шоколадовокафяви пластинки и ципест пръстен; младите плодни тела могат да изглеждат подобно. Lacrymaria pyrotricha има отчетливо оранжева шапка.",
+      "notes": "Гъсто влакнесто-вълнестата кафява шапка, бледите късчета покривало по ръба, пъстрите тъмни пластинки с бледи ръбчета и черни воднисти капчици и влакнестото пънче с почернена от спори пръстенна зона са най-полезните теренни белези.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Pozemní lupenatá houba, která roste na lukách, při cestách, na trávnících, na hřbitovech, v zahradách a parcích a jen občas na mýtinách v lese. Je rozšířená v Evropě. Je saprotrofní. Klobouk je hustě vláknitý až vlnitý, jílově hnědý až červenohnědý, a tmavé lupeny často nesou za vlhka černé vodnaté kapičky.",
+      "cap": "Klobouk měří 4–12 cm. Je hustě vláknitý až vlnitý s radiálně uspořádanými vlákny, jílově hnědý až červenohnědý, často se žlutavými pruhy, a nikdy není hladký ani lesklý. Mladé klobouky jsou zvoncovité a velmi vlnité, se zahnutým okrajem lemovaným bělavými zbytky vela. Dospělé klobouky jsou široce vyklenuté, často s nízkým hrbolem, a z okraje obvykle visí třásnité bledé úlomky vela.",
+      "hymenium": "Lupeny jsou připojené až téměř volné. Jsou skvrnitě tmavohnědé až černé, s bledými ostřími, a za vlhka často nesou drobné černé vodnaté kapičky.",
+      "stipe": "Třeň měří 5–10 cm. Je 0,5–1 cm tlustý, bledě hnědý a vláknitý, směrem k bázi často více rezavý, s bledou vláknitou zónou prstenu, kterou padající výtrusy začerňují. Nemá blanitý prsten ani pochvu.",
+      "flesh": "Dužnina je tenká a bledě hnědá v klobouku i ve třeni.",
+      "sporePrint": "Výtrusný prach je černý. Výtrusy měří 8–11 × 5–7 µm.",
+      "habitat": "Roste saprotrofně na lukách, při cestách, na trávnících, na polích, na hřbitovech, v zahradách a parcích, často ve skupinách a jen občas na mýtinách v lese. Plodnice se tvoří od července do října.",
+      "uses": "First Nature uvádí tento druh jako jedlý, ale varuje, že pokud se neuvaří a nesní brzy po sběru, jídlo z něj pravděpodobně skončí jako černá rozmočená kaše. nahuby.sk jej považuje za nejedlou kvůli nepříjemné chuti a vůni a uvádí, že někteří autoři ji pokládají za podezřelou, ačkoli je pravděpodobně neškodná. Zde ji uvádíme jako nejedlou.",
+      "confusion": "Agaricus campestris má hladký bílý klobouk, růžové a později čokoládově hnědé lupeny a blanitý prsten; mladé plodnice mohou vypadat podobně. Lacrymaria pyrotricha má zřetelně oranžový klobouk.",
+      "notes": "Hustě vláknitě vlnitý hnědý klobouk, bledé úlomky vela na okraji, skvrnitě tmavé lupeny s bledými ostřími a černými vodnatými kapičkami a vláknitý třeň s výtrusy začerněnou zónou prstenu jsou nejužitečnější znaky v terénu.",
+      "names": [
+        "pláčivka sametová"
+      ],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Lacrymaria-lacrymabunda/placlivka-zamatova/krehutka-sametova/ID428",
+        "https://www.myko.cz/myko-atlas/Lacrymaria-lacrymabunda/",
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "křehutka sametová"
+    },
+    "da": {
+      "description": "En terrestrisk lamelsvamp, der vokser i græsland, langs vejkanter, på plæner, på kirkegårde, i haver og parker og kun lejlighedsvis i skovlysninger. Den er udbredt i Europa. Den er saprotrof. Hatten er tæt fiberet til ulden og lerbrun til rødbrun, og de mørke lameller bærer i fugtigt vejr ofte sorte, vandige dråber.",
+      "cap": "Hatten er 4–12 cm bred. Den er tæt fiberet til ulden med radiært rettede fibre, lerbrun til rødbrun, ofte med gullige striber, og aldrig glat eller skinnende. Unge hatte er klokkeformede og meget uldne, med en indrullet rand kantet af hvidlige slørrester. Modne hatte er bredt hvælvede, ofte med en lav pukkel, og sædvanligvis hænger filrede blege slørrester fra randen.",
+      "hymenium": "Lamellerne er tilhæftede til næsten frie. De er plettet mørkebrune til sorte, med blege æg, og bærer i fugtigt vejr ofte små sorte, vandige dråber.",
+      "stipe": "Stokken er 5–10 cm lang. Den er 0,5–1 cm tyk, blegbrun og fiberet, ofte mere rustfarvet mod basis, med en bleg fiberet ringzone, som sortnes af faldende sporer. Der er ingen hindeagtig ring og ingen volva.",
+      "flesh": "Kødet er tyndt og blegbrunligt i hatten og i stokken.",
+      "sporePrint": "Sporeaftrykket er sort. Sporerne måler 8–11 × 5–7 µm.",
+      "habitat": "Den vokser saprotroft i græsland, langs vejkanter, på plæner, på marker, på kirkegårde, i haver og parker, ofte i grupper, og kun lejlighedsvis i skovlysninger. Den fruktificerer fra juli til oktober.",
+      "uses": "First Nature angiver denne art som spiselig, men advarer om, at et måltid af den sandsynligvis ender som en sort, våd grød, medmindre den tilberedes og spises snart efter indsamlingen. nahuby.sk betragter den som uspiselig på grund af en ubehagelig smag og lugt og bemærker, at nogle forfattere anser den for mistænkelig, selv om den sandsynligvis er harmløs. Her behandles den som uspiselig.",
+      "confusion": "Agaricus campestris har en glat hvid hat, rosa og senere chokoladebrune lameller og en hindeagtig ring; unge frugtlegemer kan ligne. Lacrymaria pyrotricha har en tydeligt orange hat.",
+      "notes": "Den tæt fiberet-uldne brune hat, de blege slørrester ved randen, de plettet mørke lameller med blege æg og sorte, vandige dråber samt den fiberede stok med en sporemørknet ringzone er de mest nyttige feltkarakterer.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "Grædende mørkhat"
+    },
+    "de": {
+      "description": "Ein terrestrischer Blätterpilz, der auf Wiesen, an Wegrändern, auf Rasenflächen, auf Friedhöfen, in Gärten und Parks und nur gelegentlich auf Waldlichtungen wächst. Er ist in Europa weit verbreitet. Er ist saprob. Der Hut ist dicht faserig bis wollig und lehmbraun bis rötlichbraun, und die dunklen Lamellen tragen bei Feuchtigkeit oft schwarze wässrige Tröpfchen.",
+      "cap": "Der Hut ist 4–12 cm breit. Er ist dicht faserig bis wollig mit strahlenförmig angeordneten Fasern, lehmbraun bis rötlichbraun, oft mit gelblichen Streifen, und niemals glatt oder glänzend. Junge Hüte sind glockig und sehr wollig, mit eingerolltem Rand, der von weißlichen Velumresten gesäumt ist. Reife Hüte sind breit gewölbt, oft mit einem niedrigen Buckel, und am Rand hängen gewöhnlich zackige blasse Velumfetzen.",
+      "hymenium": "Die Lamellen sind angeheftet bis fast frei. Sie sind gesprenkelt dunkelbraun bis schwarz, mit blassen Schneiden, und tragen bei Feuchtigkeit oft kleine schwarze wässrige Tröpfchen.",
+      "stipe": "Der Stiel ist 5–10 cm lang. Er ist 0,5–1 cm dick, blassbraun und faserig, zur Basis hin oft stärker rostfarben, mit einer blassen faserigen Ringzone, die durch herabfallende Sporen geschwärzt wird. Es gibt keinen häutigen Ring und keine Volva.",
+      "flesh": "Das Fleisch ist dünn und blassbräunlich im Hut und im Stiel.",
+      "sporePrint": "Das Sporenpulver ist schwarz. Die Sporen messen 8–11 × 5–7 µm.",
+      "habitat": "Er wächst saprob auf Wiesen, an Wegrändern, auf Rasenflächen, auf Feldern, auf Friedhöfen, in Gärten und Parks, oft in Gruppen, und nur gelegentlich auf Waldlichtungen. Er fruktifiziert von Juli bis Oktober.",
+      "uses": "First Nature führt diese Art als essbar an, warnt aber, dass eine Mahlzeit daraus wahrscheinlich zu einem schwarzen, matschigen Brei wird, wenn sie nicht bald nach dem Sammeln gekocht und gegessen wird. nahuby.sk behandelt sie wegen eines unangenehmen Geschmacks und Geruchs als ungenießbar und merkt an, dass einige Autoren sie für verdächtig halten, obwohl sie wahrscheinlich harmlos ist. Hier wird sie als ungenießbar behandelt.",
+      "confusion": "Agaricus campestris hat einen glatten weißen Hut, rosa, später schokoladenbraune Lamellen und einen häutigen Ring; junge Fruchtkörper können ähnlich aussehen. Lacrymaria pyrotricha hat einen deutlich orangen Hut.",
+      "notes": "Der dicht faserig-wollige braune Hut, die blassen Velumfetzen am Rand, die gesprenkelt dunklen Lamellen mit blassen Schneiden und schwarzen wässrigen Tröpfchen sowie der faserige Stiel mit einer durch Sporen geschwärzten Ringzone sind die hilfreichsten Feldmerkmale.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Tränender Saumpilz"
+    },
+    "en": {
+      "description": "A terrestrial, gilled mushroom that grows in grassland, verges, lawns, churchyards, gardens and parks, and only occasionally in woodland clearings. It is widespread in Europe. It is saprobic. The cap is densely fibrous to woolly and clay-brown to reddish-brown, and the dark gills often carry black watery droplets when moist.",
+      "cap": "The cap is 4–12 cm across. It is densely fibrous to woolly with radiating fibres, clay-brown to reddish-brown, often with yellowish streaks, and never smooth or shiny. Young caps are bell-shaped and very woolly, with an inrolled margin edged by whitish veil remnants. Mature caps are broadly convex, often with a low umbo, and usually have ragged pale veil fragments hanging from the margin.",
+      "hymenium": "The gills are adnexed to almost free. They are mottled dark brown to black, with pale edges, and when moist they often carry small black watery droplets.",
+      "stipe": "The stem is 5–10 cm long. It is 0.5–1 cm thick, pale brown and fibrous, often more russet toward the base, with a pale fibrillose ring zone that becomes blackened by falling spores. There is no membranous ring and no volva.",
+      "flesh": "The flesh is thin and pale brownish in the cap and the stem.",
+      "sporePrint": "The spore print is black. The spores are 8–11 × 5–7 µm.",
+      "habitat": "It grows saprobically in grassland, verges, lawns, fields, churchyards, gardens and parks, often in groups, and only occasionally in woodland clearings. It fruits from July to October.",
+      "uses": "First Nature reports this species as edible, but warns that unless it is cooked and eaten soon after gathering, any meal made from it is likely to end up as a black soggy mess. nahuby.sk treats it as inedible because of an unpleasant taste and smell, and notes that some authors regard it as suspect, though it is probably harmless. It is treated here as inedible.",
+      "confusion": "Agaricus campestris has a smooth white cap, pink then chocolate-brown gills, and a membranous ring; young fruitbodies can look similar. Lacrymaria pyrotricha has a distinctly orange cap.",
+      "notes": "The densely fibrous-woolly brown cap, the pale veil fragments at the margin, the mottled dark gills with pale edges and black watery droplets, and the fibrous stem with a spore-blackened ring zone are the most helpful field characters.",
+      "names": [
+        "velvety psathyrella"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/lacrymaria-lacrymabunda.php",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=355615",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=355615",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=304328",
+        "https://www.nahuby.sk/atlas-hub/Lacrymaria-lacrymabunda/placlivka-zamatova/krehutka-sametova/ID428",
+        "https://www.myko.cz/myko-atlas/Lacrymaria-lacrymabunda/",
+        "https://api.gbif.org/v1/species/5242798",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840",
+        "https://api.gbif.org/v1/species/5242798/vernacularNames"
+      ],
+      "label": "Weeping Widow"
+    },
+    "es": {
+      "description": "Una seta terrestre de láminas que crece en praderas, en cunetas, en céspedes, en cementerios, en jardines y parques, y solo ocasionalmente en claros del bosque. Está ampliamente extendida en Europa. Es saprótrofa. El sombrero es densamente fibroso a lanoso y de color pardo arcilloso a pardo rojizo, y las láminas oscuras a menudo llevan, en humedad, gotitas acuosas negras.",
+      "cap": "El sombrero mide 4–12 cm de diámetro. Es densamente fibroso a lanoso, con fibras radiales, de color pardo arcilloso a pardo rojizo, a menudo con vetas amarillentas, y nunca liso ni brillante. Los sombreros jóvenes son acampanados y muy lanosos, con el margen enrollado orlado por restos blanquecinos del velo. Los sombreros maduros son ampliamente convexos, a menudo con un umbo bajo, y suelen tener jirones pálidos y deshilachados del velo colgando del margen.",
+      "hymenium": "Las láminas son anexas a casi libres. Están moteadas de pardo oscuro a negro, con aristas pálidas, y en humedad suelen llevar pequeñas gotitas acuosas negras.",
+      "stipe": "El pie mide 5–10 cm de largo. Tiene 0,5–1 cm de grosor, es pardo pálido y fibroso, a menudo más herrumbroso hacia la base, con una zona anular fibrillosa pálida que se ennegrece por las esporas que caen. No hay anillo membranoso ni volva.",
+      "flesh": "La carne es delgada y pardo pálida en el sombrero y en el pie.",
+      "sporePrint": "La esporada es negra. Las esporas miden 8–11 × 5–7 µm.",
+      "habitat": "Crece de forma saprótrofa en praderas, en cunetas, en céspedes, en campos, en cementerios, en jardines y parques, a menudo en grupos, y solo ocasionalmente en claros del bosque. Fructifica de julio a octubre.",
+      "uses": "First Nature indica esta especie como comestible, pero advierte que cualquier plato preparado con ella es probable que acabe como un puré negro y empapado si no se cocina y se come poco después de recolectarla. nahuby.sk la trata como no comestible por un sabor y un olor desagradables, y señala que algunos autores la consideran sospechosa, aunque probablemente es inofensiva. Aquí se trata como no comestible.",
+      "confusion": "Agaricus campestris tiene un sombrero blanco liso, láminas primero rosadas y luego pardo chocolate, y un anillo membranoso; los cuerpos fructíferos jóvenes pueden parecerse. Lacrymaria pyrotricha tiene un sombrero claramente anaranjado.",
+      "notes": "El sombrero pardo densamente fibroso-lanoso, los jirones pálidos de velo en el margen, las láminas oscuras moteadas con aristas pálidas y gotitas acuosas negras, y el pie fibroso con una zona anular ennegrecida por las esporas son los caracteres de campo más útiles.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Maapinnal kasvav eosleheline seen, mis kasvab rohumaadel, teeservadel, muruplatsidel, kalmistutel, aedades ja parkides ning vaid juhuslikult metsalagendikel. Ta on Euroopas laialt levinud. Ta on saprotroofne. Kübar on tihedalt kiuline kuni villane ja savipruun kuni punakaspruun ning tumedatel eoslehtedel on niiskelt sageli mustad vesised tilgakesed.",
+      "cap": "Kübar on 4–12 cm lai. Ta on tihedalt kiuline kuni villane, kiirtejalt paiknevate kiududega, savipruun kuni punakaspruun, sageli kollakate vöötidega, ja ei ole kunagi sile ega läikiv. Noored kübarad on kellukjad ja väga villased, sisserullunud servaga, mida ääristavad valkjad loorijäänused. Küpsed kübarad on laialt kumerad, sageli madala kühmuga, ja servast ripuvad tavaliselt narmendavad kahvatud looritükikesed.",
+      "hymenium": "Eoslehekesed on kinnitunud kuni peaaegu vabad. Nad on tähniliselt tumepruunid kuni mustad, kahvatute servadega, ja niiskelt kannavad nad sageli väikeseid musti vesiseid tilgakesi.",
+      "stipe": "Jalg on 5–10 cm pikk. Ta on 0,5–1 cm jäme, kahvatupruun ja kiuline, aluse suunas sageli roostetoonilisem, kahvatu kiulise rõngastsooniga, mille langevad eosed mustaks värvivad. Kilejat rõngast ega tuppe ei ole.",
+      "flesh": "Liha on õhuke ja kahvatupruunjas nii kübaras kui jalas.",
+      "sporePrint": "Eospulber on must. Eosed mõõdavad 8–11 × 5–7 µm.",
+      "habitat": "Ta kasvab saprotroofselt rohumaadel, teeservadel, muruplatsidel, põldudel, kalmistutel, aedades ja parkides, sageli rühmadena, ja vaid juhuslikult metsalagendikel. Ta viljub juulist oktoobrini.",
+      "uses": "First Nature märgib seda liiki söödavaks, kuid hoiatab, et sellest valmistatud eine lõpeb tõenäoliselt musta vesise pudruna, kui seent ei keedeta ja süüa peagi pärast korjamist. nahuby.sk peab teda ebameeldiva maitse ja lõhna tõttu mittesöödavaks ning märgib, et mõned autorid peavad teda kahtlaseks, ehkki ta on tõenäoliselt kahjutu. Siin käsitletakse teda mittesöödavana.",
+      "confusion": "Agaricus campestris on sileda valge kübara, roosade ja hiljem šokolaadipruunide eoslehekeste ning kileja rõngaga; noored viljakehad võivad sarnaneda. Lacrymaria pyrotricha on selgelt oranži kübaraga.",
+      "notes": "Tihedalt kiulis-villane pruun kübar, kahvatud looritükikesed serval, tähniliselt tumedad eoslehekesed kahvatute servade ja mustade vesiste tilgakestega ning kiuline jalg eoste mustendatud rõngastsooniga on kõige kasulikumad välitunnused.",
+      "names": [
+        "pisarpsatürell"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Piparpsatürell"
+    },
+    "fa": {
+      "description": "قارچی زمینی و تیغه‌دار که در علفزارها، کنار جاده‌ها، چمن‌ها، گورستان‌ها، باغ‌ها و پارک‌ها می‌روید و تنها گاه‌گاه در گشادگی‌های جنگل دیده می‌شود. در اروپا گسترده است. گندروی است. کلاهک به‌طور متراکم الیافی تا پشمی و به رنگ قهوه‌ای رسی تا قهوه‌ای مایل به سرخ است و تیغه‌های تیره در رطوبت اغلب قطره‌های آبکی سیاه دارند.",
+      "cap": "پهنای کلاهک 4–12 سانتی‌متر است. به‌طور متراکم الیافی تا پشمی است، با الیاف شعاعی، به رنگ قهوه‌ای رسی تا قهوه‌ای مایل به سرخ، اغلب با رگه‌های مایل به زرد، و هرگز صاف یا براق نیست. کلاهک‌های جوان زنگوله‌ای و بسیار پشمی هستند، با حاشیه به‌داخل‌پیچیده که با بازمانده‌های سفید فام پرده لبه‌دار شده است. کلاهک‌های بالغ به‌طور گسترده محدب‌اند، اغلب با کوهانکی کوتاه، و معمولاً تکه‌های رنگ‌پریده و پارهٔ پرده از حاشیه آویزان است.",
+      "hymenium": "تیغه‌ها پیوسته تا تقریباً آزادند. به‌صورت لکه‌لکه قهوه‌ای تیره تا سیاه‌اند، با لبه‌های رنگ‌پریده، و در رطوبت اغلب قطره‌های آبکی سیاه کوچک دارند.",
+      "stipe": "ساقه 5–10 سانتی‌متر طول دارد. ضخامت آن 0.5–1 سانتی‌متر است، قهوه‌ای رنگ‌پریده و الیافی، به‌سوی قاعده اغلب زنگاری‌تر، با ناحیهٔ حلقه‌ای الیافی رنگ‌پریده که با افتادن هاگ‌ها سیاه می‌شود. حلقهٔ غشایی و ولوا وجود ندارد.",
+      "flesh": "گوشت در کلاهک و ساقه نازک و قهوه‌ای رنگ‌پریده است.",
+      "sporePrint": "نقش هاگ سیاه است. هاگ‌ها 8–11 × 5–7 µm هستند.",
+      "habitat": "به‌صورت گندروی در علفزارها، کنار جاده‌ها، چمن‌ها، کشتزارها، گورستان‌ها، باغ‌ها و پارک‌ها می‌روید، اغلب به‌صورت گروهی، و تنها گاه‌گاه در گشادگی‌های جنگل. از ژوئیه تا اکتبر میوه می‌دهد.",
+      "uses": "First Nature این گونه را خوراکی گزارش می‌کند، اما هشدار می‌دهد که هر غذای تهیه‌شده از آن، مگر آن‌که زود پس از جمع‌آوری پخته و خورده شود، احتمالاً به خمیر سیاه و خیس تبدیل می‌شود. nahuby.sk به‌سبب طعم و بوی ناخوشایند آن را غیرخوراکی می‌داند و یادآور می‌شود که برخی نویسندگان آن را مشکوک می‌شمارند، هرچند احتمالاً بی‌زیان است. در اینجا غیرخوراکی دانسته می‌شود.",
+      "confusion": "Agaricus campestris کلاهکی سفید و صاف، تیغه‌هایی ابتدا صورتی و سپس قهوه‌ای شکلاتی، و حلقه‌ای غشایی دارد؛ بدن‌های میوه‌ای جوان ممکن است شبیه آن باشند. Lacrymaria pyrotricha کلاهکی آشکارا نارنجی دارد.",
+      "notes": "کلاهک قهوه‌ای متراکم الیافی-پشمی، تکه‌های رنگ‌پریدهٔ پرده در حاشیه، تیغه‌های تیرهٔ لکه‌لکه با لبه‌های رنگ‌پریده و قطره‌های آبکی سیاه، و ساقهٔ الیافی با ناحیهٔ حلقه‌ای سیاه‌شده از هاگ، سودمندترین ویژگی‌های صحرایی هستند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Maassa kasvava helttasieni, joka esiintyy niityillä, tienvarsilla, nurmikoilla, hautausmailla, puutarhoissa ja puistoissa ja vain satunnaisesti metsäaukioilla. Se on Euroopassa laajalle levinnyt. Se on saprotrofinen. Lakki on tiheän säikeinen tai villainen ja savenruskea tai punaruskea, ja tummissa helaissa on kostealla säällä usein mustia vesimäisiä pisaroita.",
+      "cap": "Lakki on 4–12 cm leveä. Se on tiheän säikeinen tai villainen säteittäisine säikeineen, savenruskea tai punaruskea, usein kellertävillä juovilla, eikä se ole koskaan sileä tai kiiltävä. Nuoret lakit ovat kellomaisia ja hyvin villaisia, ja sisäänkiertyneen reunan reunustavat valkeahkot suojusjäänteet. Täysikasvuiset lakit ovat laajasti kuperia, usein matalan kuhmuran kera, ja reunasta riippuu tavallisesti risaisia vaaleita suojusliuskoja.",
+      "hymenium": "Helat ovat kiinnittyneitä tai lähes irtoavia. Ne ovat laikukkaasti tummanruskeita tai mustia, vaaleareunaisia, ja kostealla säällä niissä on usein pieniä mustia vesimäisiä pisaroita.",
+      "stipe": "Jalka on 5–10 cm pitkä. Se on 0,5–1 cm paksu, vaaleanruskea ja säikeinen, tyveä kohti usein ruosteenruskeampi, ja siinä on vaalea säikeinen rengasvyöhyke, jonka putoavat itiöt mustaavat. Kalvomaista rengasta ja tuppea ei ole.",
+      "flesh": "Malto on ohutta ja vaaleanruskehtavaa sekä lakissa että jalassa.",
+      "sporePrint": "Itiöpöly on mustaa. Itiöt ovat 8–11 × 5–7 µm.",
+      "habitat": "Se kasvaa saprotrofisesti niityillä, tienvarsilla, nurmikoilla, pelloilla, hautausmailla, puutarhoissa ja puistoissa, usein ryhminä, ja vain satunnaisesti metsäaukioilla. Se muodostaa itiöemiä heinäkuusta lokakuuhun.",
+      "uses": "First Nature ilmoittaa tämän lajin syötäväksi, mutta varoittaa, että ateria siitä päätyy todennäköisesti mustaksi, vetiseksi mössöksi, ellei sientä keitetä ja syödä pian poimimisen jälkeen. nahuby.sk pitää sitä syötäväksi kelpaamattomana epämiellyttävän maun ja hajun takia ja toteaa, että jotkut kirjoittajat pitävät sitä epäilyttävänä, vaikka se on todennäköisesti vaaraton. Tässä se käsitellään syötäväksi kelpaamattomana.",
+      "confusion": "Agaricus campestris -lajilla on sileä valkoinen lakki, vaaleanpunaiset ja myöhemmin suklaanruskeat heltat sekä kalvomainen rengas; nuoret itiöemät voivat näyttää samankaltaisilta. Lacrymaria pyrotricha -lajilla on selvästi oranssi lakki.",
+      "notes": "Tiheän säikeisen-villainen ruskea lakki, vaaleat suojusliuskat reunassa, laikukkaasti tummat heltat vaaleine reunoineen ja mustine vesimäisine pisaroineen sekä säikeinen jalka itiöiden mustaamine rengasvyöhykkeineen ovat hyödyllisimmät maastotuntomerkit.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "nurmihaprakas"
+    },
+    "fr": {
+      "description": "Un champignon terrestre à lames qui pousse dans les prairies, le long des bas-côtés, sur les pelouses, dans les cimetières, les jardins et les parcs, et seulement parfois dans les clairières. Il est largement répandu en Europe. Il est saprotrophe. Le chapeau est densément fibreux à laineux et brun argileux à brun rougeâtre, et les lames sombres portent souvent, à l’état humide, de petites gouttelettes aqueuses noires.",
+      "cap": "Le chapeau mesure 4–12 cm de diamètre. Il est densément fibreux à laineux, avec des fibres rayonnantes, brun argileux à brun rougeâtre, souvent strié de jaunâtre, et jamais lisse ni luisant. Les jeunes chapeaux sont campanulés et très laineux, à marge enroulée bordée de restes blanchâtres de voile. Les chapeaux adultes sont largement convexes, souvent à umbo bas, et portent d’ordinaire des lambeaux pâles déchiquetés de voile pendants à la marge.",
+      "hymenium": "Les lames sont adnées à presque libres. Elles sont marbrées de brun foncé à noir, à arêtes pâles, et portent souvent, à l’état humide, de petites gouttelettes aqueuses noires.",
+      "stipe": "Le pied mesure 5–10 cm de long. Il a 0,5–1 cm d’épaisseur, est brun pâle et fibreux, souvent plus rouillé vers la base, avec une zone annulaire fibrilleuse pâle qui se noircit sous l’effet des spores qui tombent. Il n’y a ni anneau membraneux ni volve.",
+      "flesh": "La chair est mince et brunâtre pâle dans le chapeau et dans le pied.",
+      "sporePrint": "La sporée est noire. Les spores mesurent 8–11 × 5–7 µm.",
+      "habitat": "Il pousse de façon saprotrophe dans les prairies, le long des bas-côtés, sur les pelouses, dans les champs, les cimetières, les jardins et les parcs, souvent en groupes, et seulement parfois dans les clairières. Il fructifie de juillet à octobre.",
+      "uses": "First Nature signale cette espèce comme comestible, mais avertit que tout plat préparé avec elle risque de se transformer en une bouillie noire et détrempée si elle n’est pas cuite et consommée peu après la récolte. nahuby.sk la tient pour non comestible en raison d’un goût et d’une odeur désagréables, et note que certains auteurs la considèrent comme suspecte, bien qu’elle soit probablement inoffensive. Elle est traitée ici comme non comestible.",
+      "confusion": "Agaricus campestris a un chapeau blanc lisse, des lames d’abord roses puis brun chocolat, et un anneau membraneux ; les jeunes sporophores peuvent lui ressembler. Lacrymaria pyrotricha a un chapeau nettement orange.",
+      "notes": "Le chapeau brun densément fibreux-laineux, les lambeaux pâles de voile à la marge, les lames sombres marbrées à arêtes pâles et gouttelettes aqueuses noires, ainsi que le pied fibreux à zone annulaire noircie par les spores, sont les caractères de terrain les plus utiles.",
+      "names": [
+        "Psathyrelle pleureuse",
+        "Psathyrelle veloutée"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Lacrymaire velouté"
+    },
+    "he": {
+      "description": "פטרייה קרקעית בעלת דפים, הגדלה בשטחי עשב, בשולי דרכים, במדשאות, בבתי קברות, בגנים ובפארקים, ורק לעתים בבהרות יער. היא נפוצה באירופה. היא ספרוטרופית. הכובע סיבי בצפיפות עד צמרי, בצבע חום-חרסיתי עד חום-אדמדם, והדפים הכהים נושאים לעתים קרובות, בלחות, טיפות מימיות שחורות.",
+      "cap": "הכובע ברוחב 4–12 ס\"מ. הוא סיבי בצפיפות עד צמרי, עם סיבים קורנים, בצבע חום-חרסיתי עד חום-אדמדם, לעתים קרובות עם פסים צהבהבים, ולעולם אינו חלק או מבריק. כובעים צעירים דמויי פעמון וצמריים מאוד, עם שוליים מקופלים פנימה המסולסלים בשאריות יריעה לבנבות. כובעים בוגרים קמורים לרוחב, לעתים קרובות עם גבשושית נמוכה, ובדרך כלל משתלשלים מהשוליים קרעי יריעה חיוורים ומקורזלים.",
+      "hymenium": "הדפים מחוברים עד כמעט חופשיים. הם מנומרים בחום כהה עד שחור, עם שפות חיוורות, ובלחות הם נושאים לעתים קרובות טיפות מימיות שחורות קטנות.",
+      "stipe": "הרגל באורך 5–10 ס\"מ. עובייה 0.5–1 ס\"מ, היא חומה-חיוורת וסיבית, לכיוון הבסיס לעתים קרובות חלודה יותר, עם אזור טבעת סיבי חיוור המושחר על ידי נבגים נופלים. אין טבעת קרומית ואין נרתיק.",
+      "flesh": "הבשר דק וחום-חיוור בכובע וברגל.",
+      "sporePrint": "אבקת הנבגים שחורה. הנבגים הם 8–11 × 5–7 µm.",
+      "habitat": "היא גדלה באופן ספרוטרופי בשטחי עשב, בשולי דרכים, במדשאות, בשדות, בבתי קברות, בגנים ובפארקים, לעתים קרובות בקבוצות, ורק לעתים בבהרות יער. היא מניבה מיולי עד אוקטובר.",
+      "uses": "First Nature מדווח על מין זה כבעל מאכל, אך מזהיר שכל מנה ממנו עלולה להפוך לדייסה שחורה וספוגה אם לא מבשלים ואוכלים אותו זמן קצר לאחר האיסוף. nahuby.sk רואה אותו כבלתי ראוי למאכל בגלל טעם וריח לא נעימים, ומציין שחלק מהמחברים רואים אותו כחשוד, אף שהוא כנראה חסר מזיק. כאן הוא מטופל כבלתי ראוי למאכל.",
+      "confusion": "למין Agaricus campestris כובע לבן חלק, דפים ורודים ואחר כך חום-שוקולד, וטבעת קרומית; גופי פרי צעירים עשויים להיראות דומים. למין Lacrymaria pyrotricha כובע כתום בבירור.",
+      "notes": "הכובע החום הסיבי-צמרי בצפיפות, קרעי היריעה החיוורים בשוליים, הדפים הכהים המנומרים עם שפות חיוורות וטיפות מימיות שחורות, והרגל הסיבית עם אזור טבעת שהושחר על ידי נבגים הם סימני השדה השימושיים ביותר.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "שברירית בוכייה"
+    },
+    "hi": {
+      "description": "एक स्थलीय, गिल वाली कुकुरमुत्ता जो घास के मैदानों, सड़क किनारों, लॉन, कब्रिस्तानों, बागों और उद्यानों में उगती है, और केवल कभी-कभी वन के खुले स्थानों में। यह यूरोप में व्यापक है। यह मृतजीवी है। टोपी घनी रेशेदार से ऊनी तक और मिट्टी-भूरे से लाल-भूरे रंग की होती है, और गहरी गिलों पर नमी में अक्सर काली जलसी बूँदें होती हैं।",
+      "cap": "टोपी 4–12 सेमी चौड़ी होती है। यह घनी रेशेदार से ऊनी तक होती है, विकिरित रेशों के साथ, मिट्टी-भूरे से लाल-भूरे रंग की, अक्सर पीलाभ धारियों वाली, और कभी चिकनी या चमकदार नहीं होती। युवा टोपियाँ घंटी-आकार की और बहुत ऊनी होती हैं, अंदर की ओर लिपटे किनारे के साथ जिसे सफेद-सी आवरण अवशेष घेरे रहते हैं। परिपक्व टोपियाँ चौड़ी उत्तल होती हैं, अक्सर एक नीचा उभार लिए, और किनारे से आमतौर पर फटे हुए फीके आवरण खंड लटकते हैं।",
+      "hymenium": "गिलें सटी हुई से लगभग मुक्त तक होती हैं। वे धब्बेदार गहरे भूरे से काले रंग की होती हैं, फीके किनारों वाली, और नमी में अक्सर छोटी काली जलसी बूँदें लिए होती हैं।",
+      "stipe": "दंठल 5–10 सेमी लंबा होता है। यह 0.5–1 सेमी मोटा, फीका भूरा और रेशेदार होता है, आधार की ओर अक्सर अधिक मुरदा-रंग, एक फीके रेशेदार वलय-क्षेत्र के साथ जिसे गिरते बीजाणु काला कर देते हैं। कोई झिल्लीदार वलय नहीं होता और कोई वॉल्वा नहीं होता।",
+      "flesh": "मांस टोपी और दंठल में पतला और फीका भूरा होता है।",
+      "sporePrint": "बीजाणु छाप काली होती है। बीजाणु 8–11 × 5–7 µm के होते हैं।",
+      "habitat": "यह घास के मैदानों, सड़क किनारों, लॉन, खेतों, कब्रिस्तानों, बागों और उद्यानों में मृतजीवी रूप से उगती है, अक्सर समूहों में, और केवल कभी-कभी वन के खुले स्थानों में। यह जुलाई से अक्टूबर तक फलती है।",
+      "uses": "First Nature इस जाति को खाने योग्य बताता है, लेकिन चेतावनी देता है कि यदि इसे तोड़ने के शीघ्र बाद पकाकर न खाया जाए तो इससे बना भोजन संभवतः काले, गीले दलिया जैसा हो जाएगा। nahuby.sk इसे अप्रिय स्वाद और गंध के कारण अखाद्य मानता है, और नोट करता है कि कुछ लेखक इसे संदिग्ध समझते हैं, यद्यपि यह संभवतः अहानिकर है। यहाँ इसे अखाद्य माना गया है।",
+      "confusion": "Agaricus campestris की टोपी चिकनी सफेद होती है, गिलें पहले गुलाबी फिर चॉकलेट-भूरी होती हैं, और एक झिल्लीदार वलय होता है; युवा फलकाय समान दिख सकते हैं। Lacrymaria pyrotricha की टोपी स्पष्ट रूप से नारंगी होती है।",
+      "notes": "घनी रेशेदार-ऊनी भूरी टोपी, किनारे पर फीके आवरण खंड, फीके किनारों और काली जलसी बूँदों वाली धब्बेदार गहरी गिलें, तथा बीजाणुओं से काले हुए वलय-क्षेत्र वाला रेशेदार दंठल सबसे सहायक क्षेत्रीय लक्षण हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Prizemna listićava gljiva koja raste na travnjacima, uz putove, na travnjacima u vrtovima, na grobljima, u vrtovima i parkovima, a samo ponekad na šumskim čistinama. Raširena je u Europi. Saprofitna je. Klobuk je gusto vlaknast do vunen, boje gline do crvenkastosmeđ, a tamni listići po vlažnom vremenu često nose crne vodene kapljice.",
+      "cap": "Klobuk je širok 4–12 cm. Gusto je vlaknast do vunen, s radijalno raspoređenim vlaknima, boje gline do crvenkastosmeđ, često sa žućkastim prugama, i nikad nije gladak ni sjajan. Mladi klobuci su zvonoliki i vrlo vuneni, sa zavijenim rubom obrubljenim bjelkastim ostacima ovoja. Zreli klobuci su široko ispupčeni, često s niskim ispupčenjem, i s ruba obično vise raščupani blijedi ulomci ovoja.",
+      "hymenium": "Listići su pričvršćeni do gotovo slobodni. Pjegavo su tamnosmeđi do crni, s blijedim oštricama, i po vlažnom vremenu često nose sitne crne vodene kapljice.",
+      "stipe": "Stručak je dug 5–10 cm. Debljine je 0,5–1 cm, blijedosmeđ i vlaknast, prema dnu često rđastiji, s blijedom vlaknastom prstenastom zonom koju padajuće spore pocrnjuju. Nema opnastog prstena ni ovoja pri dnu.",
+      "flesh": "Meso je tanko i blijedosmeđe u klobuku i u stručku.",
+      "sporePrint": "Otisak spora je crn. Spore mjere 8–11 × 5–7 µm.",
+      "habitat": "Raste saprofitno na travnjacima, uz putove, na travnjacima, na poljima, na grobljima, u vrtovima i parkovima, često u skupinama, a samo ponekad na šumskim čistinama. Plodišta se pojavljuju od srpnja do listopada.",
+      "uses": "First Nature ovu vrstu navodi kao jestivu, ali upozorava da ako se ne skuha i ne pojede uskoro nakon branja, jelo od nje vjerojatno završi kao crna razmočena kaša. nahuby.sk je smatra nejestivom zbog neugodnog okusa i mirisa te navodi da je neki autori smatraju sumnjivom, iako je vjerojatno bezopasna. Ovdje je tretiramo kao nejestivu.",
+      "confusion": "Agaricus campestris ima gladak bijeli klobuk, ružičaste pa čokoladnosmeđe listiće i opnasti prsten; mlada plodišta mogu izgledati slično. Lacrymaria pyrotricha ima izrazito narančast klobuk.",
+      "notes": "Gusto vlaknasto-vunen smeđi klobuk, blijedi ulomci ovoja na rubu, pjegavo tamni listići s blijedim oštricama i crnim vodenim kapljicama te vlaknast stručak s prstenastom zonom pocrnjelom od spora najkorisnija su terenska obilježja.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Suzna cunjavka"
+    },
+    "hu": {
+      "description": "Talajlakó lemezes gomba, amely gyepeken, útmenti szegélyeken, pázsiton, temetőkben, kertekben és parkokban nő, és csak alkalmanként erdei tisztásokon. Európában széles körben elterjedt. Szaprotróf. Kalapja sűrűn szálas vagy gyapjas, agyagbarna vagy vörösesbarna, a sötét lemezek nedves időben gyakran fekete, vizes cseppeket viselnek.",
+      "cap": "A kalap 4–12 cm széles. Sűrűn szálas vagy gyapjas, sugárirányú szálakkal, agyagbarna vagy vörösesbarna, gyakran sárgás csíkokkal, és soha nem sima vagy fénylő. A fiatal kalapok harang alakúak és nagyon gyapjasak, begöngyölt peremmel, amelyet fehéres burokmaradványok szegélyeznek. Az érett kalapok szélesen domborúak, gyakran alacsony púppal, és a peremről rendszerint rongyos, halvány burokfoszlányok lógnak.",
+      "hymenium": "A lemezek tönkhöz nőttek vagy csaknem szabadok. Tarka sötétbarnák vagy feketék, halvány éllel, és nedves időben gyakran apró fekete, vizes cseppeket viselnek.",
+      "stipe": "A tönk 5–10 cm hosszú. 0,5–1 cm vastag, halványbarna és szálas, a töve felé gyakran rozsdásabb, halvány, szálas gyűrűzónával, amelyet a hulló spórák feketítenek. Hártyás gyűrűje és bocskora nincs.",
+      "flesh": "A hús vékony és halványbarnás a kalapban és a tönkben.",
+      "sporePrint": "A spórapor fekete. A spórák 8–11 × 5–7 µm méretűek.",
+      "habitat": "Szaprotróf módon gyepeken, útmenti szegélyeken, pázsiton, mezőkön, temetőkben, kertekben és parkokban nő, gyakran csoportosan, és csak alkalmanként erdei tisztásokon. Júliustól októberig hoz termőtestet.",
+      "uses": "A First Nature ehetőnek említi ezt a fajt, de figyelmeztet, hogy a belőle készült étel valószínűleg fekete, ázott kásává válik, ha nem főzik meg és nem fogyasztják el hamar a szedés után. A nahuby.sk kellemetlen íze és szaga miatt ehetetlennek tekinti, és megjegyzi, hogy egyes szerzők gyanúsnak tartják, noha valószínűleg ártalmatlan. Itt ehetetlenként kezeljük.",
+      "confusion": "Agaricus campestris sima fehér kalapú, lemezei előbb rózsaszínűek, később csokoládébarna színűek, és hártyás gyűrűje van; a fiatal termőtestek hasonlíthatnak rá. Lacrymaria pyrotricha határozottan narancsszínű kalapú.",
+      "notes": "A sűrűn szálas-gyapjas barna kalap, a halvány burokfoszlányok a peremen, a tarka sötét lemezek halvány éllel és fekete, vizes cseppekkel, valamint a szálas tönk spóráktól feketített gyűrűzónával a leghasznosabb bélyegek a terepen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Könnyező szálkásgomba"
+    },
+    "id": {
+      "description": "Jamur darat berbilah yang tumbuh di padang rumput, tepi jalan, halaman berumput, pekuburan, taman, dan taman kota, dan hanya sesekali di buka-bukaan hutan. Penyebarannya luas di Eropa. Bersifat saprotrof. Tudungnya padat berserat hingga berbulu wol dan berwarna cokelat lempung hingga cokelat kemerahan, dan bilah gelap pada keadaan lembap sering membawa tetesan berair hitam.",
+      "cap": "Tudung berdiameter 4–12 cm. Tudung padat berserat hingga berbulu wol dengan serat radial, berwarna cokelat lempung hingga cokelat kemerahan, sering dengan garis kekuningan, dan tidak pernah licin atau mengilap. Tudung muda berbentuk lonceng dan sangat berbulu wol, dengan tepi terlipat ke dalam yang dilapisi sisa-sisa velum keputihan. Tudung dewasa cembung lebar, sering dengan umbo rendah, dan biasanya memiliki robek-robek velum pucat yang menggantung dari tepi.",
+      "hymenium": "Bilahnya adneks hingga hampir bebas. Bilah berbercak cokelat tua hingga hitam, dengan tepi pucat, dan pada keadaan lembap sering membawa tetesan berair hitam yang kecil.",
+      "stipe": "Tangkai panjangnya 5–10 cm. Tebalnya 0,5–1 cm, cokelat pucat dan berserat, ke arah pangkal sering lebih berwarna karat, dengan zona cincin berserat pucat yang dihitamkan oleh spora yang jatuh. Tidak ada cincin bermembran dan tidak ada volva.",
+      "flesh": "Dagingnya tipis dan cokelat pucat pada tudung dan pada tangkai.",
+      "sporePrint": "Jejak spora berwarna hitam. Spora berukuran 8–11 × 5–7 µm.",
+      "habitat": "Tumbuh secara saprotrof di padang rumput, tepi jalan, halaman berumput, ladang, pekuburan, taman, dan taman kota, sering berkelompok, dan hanya sesekali di buka-bukaan hutan. Berbuah dari Juli hingga Oktober.",
+      "uses": "First Nature menyebutkan spesies ini sebagai dapat dimakan, tetapi memperingatkan bahwa hidangan darinya kemungkinan akan berakhir sebagai bubur hitam yang basah jika tidak dimasak dan dimakan segera setelah dipetik. nahuby.sk memperlakukannya sebagai tidak dapat dimakan karena rasa dan bau yang tidak menyenangkan, dan mencatat bahwa beberapa penulis menganggapnya mencurigakan, meskipun kemungkinan tidak berbahaya. Di sini spesies ini diperlakukan sebagai tidak dapat dimakan.",
+      "confusion": "Agaricus campestris memiliki tudung putih yang licin, bilah yang mula-mula merah muda lalu cokelat tua, dan cincin bermembran; tubuh buah muda dapat tampak serupa. Lacrymaria pyrotricha memiliki tudung yang jelas oranye.",
+      "notes": "Tudung cokelat yang padat berserat-berbulu wol, robek-robek velum pucat pada tepi, bilah gelap berbercak dengan tepi pucat dan tetesan berair hitam, serta tangkai berserat dengan zona cincin yang dihitamkan spora adalah ciri lapangan yang paling membantu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo terrestre a lamelle che cresce nei prati, lungo i cigli delle strade, sui prati dei giardini, nei cimiteri, nei giardini e nei parchi, e solo occasionalmente nelle radure. È ampiamente diffuso in Europa. È saprotrofo. Il cappello è densamente fibroso o lanoso e bruno-argilloso o bruno-rossastro, e le lamelle scure, all’umido, portano spesso goccioline acquose nere.",
+      "cap": "Il cappello misura 4–12 cm di diametro. È densamente fibroso o lanoso, con fibre radiali, bruno-argilloso o bruno-rossastro, spesso con striature giallastre, e mai liscio né lucido. I cappelli giovani sono campanulati e molto lanosi, con il margine involuto orlato da resti biancastri del velo. I cappelli maturi sono ampiamente convessi, spesso con un umbone basso, e di solito hanno lembi pallidi e lacerati del velo pendenti dal margine.",
+      "hymenium": "Le lamelle sono adnate o quasi libere. Sono macchiettate di bruno scuro o nero, con il filo pallido, e all’umido portano spesso piccole goccioline acquose nere.",
+      "stipe": "Il gambo è lungo 5–10 cm. È spesso 0,5–1 cm, bruno pallido e fibroso, spesso più rugginoso verso la base, con una zona anulare fibrillosa pallida che viene annerita dalle spore cadenti. Non c’è un anello membranoso né una volva.",
+      "flesh": "La carne è sottile e brunastro-pallida nel cappello e nel gambo.",
+      "sporePrint": "La sporata è nera. Le spore misurano 8–11 × 5–7 µm.",
+      "habitat": "Cresce saprotroficamente nei prati, lungo i cigli delle strade, sui prati, nei campi, nei cimiteri, nei giardini e nei parchi, spesso in gruppi, e solo occasionalmente nelle radure. Fruttifica da luglio a ottobre.",
+      "uses": "First Nature riporta questa specie come commestibile, ma avverte che qualsiasi piatto preparato con essa rischia di finire in una pappa nera e inzuppata se non viene cotta e mangiata poco dopo la raccolta. nahuby.sk la considera non commestibile a causa di un sapore e di un odore sgradevoli, e nota che alcuni autori la ritengono sospetta, sebbene sia probabilmente innocua. Qui è trattata come non commestibile.",
+      "confusion": "Agaricus campestris ha un cappello bianco liscio, lamelle prima rosa e poi bruno cioccolato, e un anello membranoso; i corpi fruttiferi giovani possono assomigliargli. Lacrymaria pyrotricha ha un cappello nettamente arancione.",
+      "notes": "Il cappello bruno densamente fibroso-lanoso, i lembi pallidi di velo al margine, le lamelle scure macchiettate con il filo pallido e goccioline acquose nere, e il gambo fibroso con una zona anulare annerita dalle spore sono i caratteri di campo più utili.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "草地、道端、芝生、墓地、庭園や公園に生じ、林間の空き地に見られることは少ない地上性のひだのあるきのこである。ヨーロッパに広く分布する。腐生性である。かさは密に繊維状から羊毛状で、粘土色から赤褐色を帯び、湿っているとき暗いひだに黒い水滴をしばしば生じる。",
+      "cap": "かさの径は 4–12 cm。放射状の繊維をもち、密に繊維状から羊毛状で、粘土色から赤褐色、しばしば黄みがかった条線があり、なめらかでも光沢があってもない。若いののかさは鐘形で非常に羊毛状、内側に巻き込まれた縁は白っぽい被膜の名残に縁取られる。成熟したかさは広く凸形で、しばしば低い中央の高まりがあり、縁から通常、裂けた淡色の被膜片が垂れ下がる。",
+      "hymenium": "ひだは上生からほぼ離生。まだらに暗褐色から黒色で、縁は淡色、湿っているとき小さい黒い水滴をしばしば生じる。",
+      "stipe": "柄の長さは 5–10 cm。太さは 0.5–1 cm で、淡褐色で繊維状、基部に向かってしばしばよりさび色を帯び、落下する胞子によって黒ずむ淡色の繊維状のつば域がある。膜質のつばもつぼもない。",
+      "flesh": "肉はかさと柄で薄く、淡い褐色を帯びる。",
+      "sporePrint": "胞子紋は黒色。胞子は 8–11 × 5–7 µm。",
+      "habitat": "草地、道端、芝生、畑、墓地、庭園や公園に腐生的に生じ、しばしば群れをなし、林間の空き地に見られることは少ない。七月から十月にかけて発生する。",
+      "uses": "First Nature はこの種を食用と記すが、採取後すぐに調理して食べなければ、料理が黒い水っぽい塊になりやすいと警告している。nahuby.sk は不快な味と香りのため食用に適さないとし、一部の著者は疑わしいとみるがおそらく無害であると記す。ここでは食用に適さないものとして扱う。",
+      "confusion": "Agaricus campestris はなめらかな白色のかさ、初め桃色で後にチョコレート褐色のひだ、膜質のつばをもち、若い子実体が似て見えることがある。Lacrymaria pyrotricha は明らかに橙色のかさをもつ。",
+      "notes": "密に繊維状から羊毛状の褐色のかさ、縁の淡色の被膜片、淡色の縁と黒い水滴をもつまだらな暗いひだ、胞子で黒ずんだつば域のある繊維状の柄が、野外で最も役立つ特徴である。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "ムジナタケ"
+    },
+    "ko": {
+      "description": "초지, 길가, 잔디밭, 묘지, 정원과 공원에서 자라며 숲 공터에서는 드물게만 나타나는 지상성의 주름버섯이다. 유럽에 널리 분포한다. 부생균이다. 갓은 촘촘히 섬유상 내지 털이 많고 점토갈색에서 적갈색이며, 습할 때 어두운 주름에 검은 물방울이 자주 달린다.",
+      "cap": "갓의 지름은 4–12 cm이다. 방사상의 섬유가 있고 촘촘히 섬유상 내지 털이 많으며, 점토갈색에서 적갈색이고 종종 노르스름한 줄무늬가 있으며, 결코 매끄럽거나 윤이 나지 않는다. 어린 갓은 종 모양이고 매우 털이 많으며, 안으로 말린 가장자리가 흰색을 띤 피막 잔존물로 둘러싸인다. 성숙한 갓은 넓게 볼록하고 흔히 낮은 중앙 돌출이 있으며, 가장자리에서 보통 찢어진 옅은 피막 조각이 드리워진다.",
+      "hymenium": "주름은 붙은형에서 거의 떨어진형이다. 얼룩덜룩한 암갈색에서 검은색이며 가장자리는 옅고, 습할 때 작은 검은 물방울이 자주 달린다.",
+      "stipe": "대의 길이는 5–10 cm이다. 굵기는 0.5–1 cm이며, 옅은 갈색이고 섬유상이며, 밑동 쪽으로 종종 더 녹슨빛이고, 떨어지는 포자에 의해 검게 되는 옅은 섬유상 고리대가 있다. 막질의 고리와 대주머니는 없다.",
+      "flesh": "살은 갓과 대에서 얇고 옅은 갈색을 띤다.",
+      "sporePrint": "포자무늬는 검은색이다. 포자는 8–11 × 5–7 µm이다.",
+      "habitat": "초지, 길가, 잔디밭, 밭, 묘지, 정원과 공원에서 부생적으로 자라며, 흔히 무리를 이루고, 숲 공터에서는 드물게만 나타난다. 7월부터 10월까지 발생한다.",
+      "uses": "First Nature는 이 종을 식용이라고 보고하지만, 채집한 뒤 곧 요리해 먹지 않으면 음식이 검고 질척한 죽이 되기 쉽다고 경고한다. nahuby.sk는 불쾌한 맛과 냄새 때문에 식용에 부적합하다고 보며, 일부 저자는 의심스럽다고 하나 아마도 해롭지 않다고 적는다. 여기에서는 식용에 부적합한 것으로 다룬다.",
+      "confusion": "Agaricus campestris는 매끄러운 흰색 갓, 처음에는 분홍이다가 나중에 초콜릿색이 되는 주름, 막질의 고리를 가지며, 어린 자실체가 비슷해 보일 수 있다. Lacrymaria pyrotricha는 뚜렷이 주황색 갓을 가진다.",
+      "notes": "촘촘히 섬유상-털이 많은 갈색 갓, 가장자리의 옅은 피막 조각, 옅은 가장자리와 검은 물방울이 있는 얼룩덜룩한 어두운 주름, 포자에 검게 된 고리대가 있는 섬유상 대가 야외에서 가장 유용한 특징이다.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "큰눈물버섯"
+    },
+    "lt": {
+      "description": "Sausumos lakštabudė, auganti pievose, pakelėse, vejose, kapinėse, soduose ir parkuose, ir tik retkarčiais miško aikštelėse. Europoje ji yra plačiai paplitusi. Ji saprotrofinė. Kepurėlė tankiai plaušuota iki vilnotos, molio ruda iki rausvai rudos, o tamsios lakštelės drėgnu oru dažnai neša juodus vandeningus lašelius.",
+      "cap": "Kepurėlė yra 4–12 cm pločio. Ji tankiai plaušuota iki vilnotos, su spinduliškai išsidėsčiusiais plaušais, molio ruda iki rausvai rudos, dažnai su gelsvomis juostelėmis, ir niekada nėra lygi ar blizgi. Jaunos kepurėlės yra varpelio pavidalo ir labai vilnotos, su užsirietusiu kraštu, apvestu balkšvais velumo likučiais. Subrendusios kepurėlės yra plačiai išgaubtos, dažnai su žema gūbrele, ir nuo krašto paprastai kabo apiplyšę blyškūs velumo skiautelės.",
+      "hymenium": "Lakštelės yra priaugusios iki beveik laisvų. Jos dėmėtai tamsiai rudos iki juodų, su blyškiais ašmenimis, ir drėgnu oru dažnai neša smulkius juodus vandeningus lašelius.",
+      "stipe": "Kotas yra 5–10 cm ilgio. Jis 0,5–1 cm storio, blyškiai rudas ir plaušuotas, link pagrindo dažnai rūdštesnis, su blyškia plaušuota žiedo zona, kurią krintančios sporos nujuodina. Plėvinio žiedo ir makšties nėra.",
+      "flesh": "Minkštimas plonas ir blyškiai rusvas kepurėlėje ir kote.",
+      "sporePrint": "Sporų milteliai juodi. Sporos yra 8–11 × 5–7 µm.",
+      "habitat": "Auga saprotrofiškai pievose, pakelėse, vejose, laukuose, kapinėse, soduose ir parkuose, dažnai grupėmis, ir tik retkarčiais miško aikštelėse. Derina nuo liepos iki spalio.",
+      "uses": "First Nature šią rūšį nurodo kaip valgomą, bet įspėja, kad patiekalas iš jos greičiausiai virs juoda sušlapusia koše, jei grybas nebus išvirtas ir suvalgytas netrukus po surinkimo. nahuby.sk ją laiko nevalgoma dėl nemalonaus skonio ir kvapo ir pažymi, kad kai kurie autoriai ją laiko įtartina, nors ji tikriausiai nepavojinga. Čia ji traktuojama kaip nevalgoma.",
+      "confusion": "Agaricus campestris turi lygų baltą kepurėlę, rožines, vėliau šokolado rudumo lakšteles ir plėvinį žiedą; jauni vaisiakūniai gali būti panašūs. Lacrymaria pyrotricha turi aiškiai oranžinę kepurėlę.",
+      "notes": "Tankiai plaušuota-vilnota ruda kepurėlė, blyškios velumo skiautelės krašte, dėmėtai tamsios lakštelės su blyškiais ašmenimis ir juodais vandeningais lašeliais bei plaušuotas kotas su sporų nujuodinta žiedo zona yra naudingiausi lauko požymiai.",
+      "names": [
+        "Šiurkščioji trapiabudė"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Šiurkščioji lakrimarija"
+    },
+    "lv": {
+      "description": "Sauszemes lapiņu sēne, kas aug zālājos, ceļmalās, zālienos, kapsētās, dārzos un parkos un tikai dažkārt meža laucēs. Tā ir plaši sastopama Eiropā. Tā ir saprotrofa. Cepurīte ir blīvi šķiedraina līdz vilnainai un māla brūna līdz sarkanbrūnai, un tumšās lapiņas mitrumā bieži nēsā melnus ūdeņainus pilienus.",
+      "cap": "Cepurīte ir 4–12 cm plata. Tā ir blīvi šķiedraina līdz vilnainai, ar staraini izkārtotām šķiedrām, māla brūna līdz sarkanbrūnai, bieži ar dzeltenīgām svītrām, un nekad nav gluda vai spīdīga. Jaunas cepurītes ir zvanveida un ļoti vilnainas, ar ierullētu malu, ko apjož bālganas plīvura atliekas. Pieaugušas cepurītes ir plati izliektas, bieži ar zemu pauguru, un no malas parasti karājas plēstīgi bāli plīvura gabaliņi.",
+      "hymenium": "Lapiņas ir pieaugušas līdz gandrīz brīvām. Tās ir raibi tumši brūnas līdz melnas, ar bālām šķautnēm, un mitrumā bieži nēsā sīkus melnus ūdeņainus pilienus.",
+      "stipe": "Kāts ir 5–10 cm garš. Tas ir 0,5–1 cm biezs, bāli brūns un šķiedrains, pret pamatni bieži rūsganāks, ar bālu šķiedrainu gredzena zonu, ko krītošās sporas padara tumšu. Pārslaina gredzena un maksts nav.",
+      "flesh": "Mīkstums ir plāns un bāli brūngans cepurītē un kātā.",
+      "sporePrint": "Sporu pulveris ir melns. Sporas ir 8–11 × 5–7 µm.",
+      "habitat": "Tā aug saprotrofi zālājos, ceļmalās, zālienos, laukos, kapsētās, dārzos un parkos, bieži grupās, un tikai dažkārt meža laucēs. Tā augļķermeņus veido no jūlija līdz oktobrim.",
+      "uses": "First Nature šo sugu norāda kā ēdamu, bet brīdina, ka ēdiens no tās, visticamāk, beigsies kā melna, samirkusi biezputra, ja sēne netiek novārīta un apēsta drīz pēc ievākšanas. nahuby.sk to uzskata par neēdamu nepatīkamās garšas un smaržas dēļ un atzīmē, ka daži autori to uzskata par aizdomīgu, lai gan tā, visticamāk, ir nekaitīga. Šeit tā tiek uzskatīta par neēdamu.",
+      "confusion": "Agaricus campestris ir gluda balta cepurīte, rozā un vēlāk šokolādes brūnas lapiņas un plēvains gredzens; jauni augļķermeņi var izskatīties līdzīgi. Lacrymaria pyrotricha ir skaidri oranža cepurīte.",
+      "notes": "Blīvi šķiedraini vilnainā brūnā cepurīte, bālie plīvura gabaliņi malā, raibi tumšās lapiņas ar bālām šķautnēm un melniem ūdeņainiem pilieniem, kā arī šķiedrainais kāts ar sporu aptumšotu gredzena zonu ir visnoderīgākās lauka pazīmes.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "Samtainā spīgulīte"
+    },
+    "nl": {
+      "description": "Een terrestrische plaatjeszwam die groeit in grasland, langs bermen, op gazons, op kerkhoven, in tuinen en parken, en slechts af en toe in bosopeningen. Hij is wijdverspreid in Europa. Hij is saprotroof. De hoed is dicht vezelig tot wollig en kleibruin tot roodbruin, en de donkere platen dragen bij vochtig weer vaak zwarte waterige druppeltjes.",
+      "cap": "De hoed is 4–12 cm breed. Hij is dicht vezelig tot wollig met radiaal gerichte vezels, kleibruin tot roodbruin, vaak met geelachtige strepen, en nooit glad of glanzend. Jonge hoeden zijn klokvormig en zeer wollig, met een ingerolde rand die door witachtige velumresten wordt omzoomd. Volwassen hoeden zijn breed gewelfd, vaak met een lage umbo, en gewoonlijk hangen gerafelde bleke velumflarden aan de rand.",
+      "hymenium": "De platen zijn aangehecht tot bijna vrij. Ze zijn gevlekt donkerbruin tot zwart, met bleke sneden, en dragen bij vochtig weer vaak kleine zwarte waterige druppeltjes.",
+      "stipe": "De steel is 5–10 cm lang. Hij is 0,5–1 cm dik, bleekbruin en vezelig, naar de basis toe vaak roestiger, met een bleke vezelige ringzone die door vallende sporen zwart wordt. Er is geen vliezige ring en geen beurs.",
+      "flesh": "Het vlees is dun en bleekbruinachtig in de hoed en in de steel.",
+      "sporePrint": "De sporenafdruk is zwart. De sporen meten 8–11 × 5–7 µm.",
+      "habitat": "Hij groeit saprotroof in grasland, langs bermen, op gazons, op velden, op kerkhoven, in tuinen en parken, vaak in groepjes, en slechts af en toe in bosopeningen. Hij vrucht van juli tot oktober.",
+      "uses": "First Nature vermeldt deze soort als eetbaar, maar waarschuwt dat een maaltijd ervan waarschijnlijk als een zwarte, papperige brij eindigt als hij niet kort na het plukken wordt gekookt en gegeten. nahuby.sk beschouwt hem als oneetbaar vanwege een onaangename smaak en geur, en merkt op dat sommige auteurs hem verdacht vinden, hoewel hij waarschijnlijk onschadelijk is. Hier wordt hij als oneetbaar behandeld.",
+      "confusion": "Agaricus campestris heeft een gladde witte hoed, roze en later chocoladebruine platen, en een vliezige ring; jonge vruchtlichamen kunnen er vergelijkbaar uitzien. Lacrymaria pyrotricha heeft een duidelijk oranje hoed.",
+      "notes": "De dicht vezelig-wollige bruine hoed, de bleke velumflarden aan de rand, de gevlekt donkere platen met bleke sneden en zwarte waterige druppeltjes, en de vezelige steel met een door sporen zwart geworden ringzone zijn de nuttigste veldkenmerken.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Tranende franjehoed"
+    },
+    "no": {
+      "description": "En terrestrisk skivesopp som vokser i grasmark, langs veikanter, på plener, på kirkegårder, i hager og parker og bare av og til i skogslysninger. Den er utbredt i Europa. Den er saprotrof. Hatten er tett trådet til ullaktig og leirbrun til rødbrun, og de mørke skivene bærer i fuktig vær ofte svarte, vanntynne dråper.",
+      "cap": "Hatten er 4–12 cm bred. Den er tett trådet til ullaktig med radiært rettede fibre, leirbrun til rødbrun, ofte med gule striper, og aldri glatt eller blank. Unge hatter er klokkeformede og svært ullaktige, med innrullet rand kantet av hvitaktige slørrester. Modne hatter er bredt hvelvede, ofte med en lav pukkel, og vanligvis henger fillete bleke slørrester fra randen.",
+      "hymenium": "Skivene er tilfestede til nesten frie. De er flekkete mørkebrune til svarte, med bleke egg, og bærer i fuktig vær ofte små svarte, vanntynne dråper.",
+      "stipe": "Stokken er 5–10 cm lang. Den er 0,5–1 cm tykk, blekbrun og trådet, mot basis ofte mer rustfarget, med en blek trådet ringsone som svertes av fallende sporer. Det er ingen hinneaktig ring og ingen volva.",
+      "flesh": "Kjøttet er tynt og blekbrunlig i hatten og i stokken.",
+      "sporePrint": "Sporeavtrykket er svart. Sporene måler 8–11 × 5–7 µm.",
+      "habitat": "Den vokser saprotroft i grasmark, langs veikanter, på plener, på jorder, på kirkegårder, i hager og parker, ofte i grupper, og bare av og til i skogslysninger. Den fruktifiserer fra juli til oktober.",
+      "uses": "First Nature oppgir denne arten som spiselig, men advarer om at et måltid av den sannsynligvis ender som en svart, våt grøt med mindre den kokes og spises snart etter innsamlingen. nahuby.sk behandler den som uspiselig på grunn av en ubehagelig smak og lukt, og merker at noen forfattere anser den som mistenkelig, selv om den sannsynligvis er harmløs. Her behandles den som uspiselig.",
+      "confusion": "Agaricus campestris har en glatt hvit hatt, rosa og senere sjokoladebrune skiver og en hinneaktig ring; unge fruktlegemer kan se like ut. Lacrymaria pyrotricha har en tydelig oransje hatt.",
+      "notes": "Den tett trådet-ullaktige brune hatten, de bleke slørrestene ved randen, de flekkete mørke skivene med bleke egg og svarte, vanntynne dråper, og den trådede stokken med en sporesvertet ringsone er de mest nyttige feltkjennetegnene.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "lodnehatt"
+    },
+    "pl": {
+      "description": "Naziemny grzyb blaszkowy, który rośnie na łąkach, poboczach, trawnikach, cmentarzach, w ogrodach i parkach, a tylko rzadko na polanach leśnych. Jest szeroko rozpowszechniony w Europie. Jest saprotroficzny. Kapelusz jest gęsto włóknisty do wełnistego, gliniasto-brązowy do czerwonawobrązowego, a ciemne blaszki w wilgoci często niosą czarne wodniste kropelki.",
+      "cap": "Kapelusz ma 4–12 cm średnicy. Jest gęsto włóknisty do wełnistego, z promieniście ułożonymi włókienkami, gliniasto-brązowy do czerwonawobrązowego, często z żółtawymi smugami, i nigdy nie jest gładki ani lśniący. Młode kapelusze są dzwonkowate i bardzo wełniste, z podwiniętym brzegiem obwiedzionym białawymi resztkami osłony. Dojrzałe kapelusze są szeroko wypukłe, często z niskim garbkiem, i zwykle mają strzępiaste blade strzępki osłony zwisające z brzegu.",
+      "hymenium": "Blaszki są przyrośnięte do niemal wolnych. Są cętkowane, ciemnobrązowe do czarnych, z bladymi ostrzami, a w wilgoci często niosą drobne czarne wodniste kropelki.",
+      "stipe": "Trzon ma 5–10 cm długości. Ma 0,5–1 cm grubości, jest bladobrązowy i włóknisty, ku podstawie często bardziej rdzawy, z bladą włóknistą strefą pierścieniową, którą opadające zarodniki zaczerniają. Nie ma błoniastego pierścienia ani pochewki.",
+      "flesh": "Miąższ jest cienki i bladobrązowy w kapeluszu i w trzonie.",
+      "sporePrint": "Wysyp zarodników jest czarny. Zarodniki mierzą 8–11 × 5–7 µm.",
+      "habitat": "Rośnie saprotroficznie na łąkach, poboczach, trawnikach, polach, cmentarzach, w ogrodach i parkach, często w grupach, a tylko rzadko na polanach leśnych. Owocniki pojawiają się od lipca do października.",
+      "uses": "First Nature podaje ten gatunek jako jadalny, ale ostrzega, że jeśli nie zostanie ugotowany i zjedzony wkrótce po zbiorze, posiłek z niego prawdopodobnie skończy jako czarna, rozmiękła masa. nahuby.sk uważa go za niejadalny z powodu nieprzyjemnego smaku i zapachu oraz podaje, że niektórzy autorzy uważają go za podejrzany, choć jest prawdopodobnie nieszkodliwy. Tutaj traktujemy go jako niejadalny.",
+      "confusion": "Agaricus campestris ma gładki biały kapelusz, różowe, później czekoladowobrązowe blaszki i błoniasty pierścień; młode owocniki mogą wyglądać podobnie. Lacrymaria pyrotricha ma wyraźnie pomarańczowy kapelusz.",
+      "notes": "Gęsto włóknisto-wełnisty brązowy kapelusz, blade strzępki osłony na brzegu, cętkowane ciemne blaszki z bladymi ostrzami i czarnymi wodnistymi kropelkami oraz włóknisty trzon ze strefą pierścieniową zaczernioną przez zarodniki to najbardziej pomocne cechy terenowe.",
+      "names": [
+        "Kruchaweczka omszona"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "kruchawica aksamitna"
+    },
+    "pt": {
+      "description": "Um cogumelo terrestre de lâminas que cresce em prados, nas bermas, em relvados, em cemitérios, em jardins e parques, e só ocasionalmente em clareiras. Está amplamente distribuído na Europa. É saprótrofo. O chapéu é densamente fibroso a lanoso e pardo-argiloso a pardo-avermelhado, e as lâminas escuras, quando húmidas, frequentemente apresentam gotículas aquosas pretas.",
+      "cap": "O chapéu mede 4–12 cm de diâmetro. É densamente fibroso a lanoso, com fibras radiantes, pardo-argiloso a pardo-avermelhado, frequentemente com riscas amareladas, e nunca liso nem brilhante. Os chapéus jovens são campanulados e muito lanosos, com a margem enrolada orlada por restos esbranquiçados do véu. Os chapéus maduros são largamente convexos, frequentemente com um umbo baixo, e costumam ter farrapos pálidos e irregularmente recortados do véu pendentes da margem.",
+      "hymenium": "As lâminas são anexas a quase livres. São mosqueadas de pardo-escuro a preto, com arestas pálidas, e, quando húmidas, frequentemente apresentam pequenas gotículas aquosas pretas.",
+      "stipe": "O pé mede 5–10 cm de comprimento. Tem 0,5–1 cm de espessura, é pardo-pálido e fibroso, frequentemente mais ferrugíneo para a base, com uma zona anelar fibrilosa pálida que é enegrecida pelos esporos que caem. Não há anel membranoso nem volva.",
+      "flesh": "A carne é fina e pardo-pálida no chapéu e no pé.",
+      "sporePrint": "A esporada é preta. Os esporos medem 8–11 × 5–7 µm.",
+      "habitat": "Cresce de forma saprótrofa em prados, nas bermas, em relvados, em campos, em cemitérios, em jardins e parques, frequentemente em grupos, e só ocasionalmente em clareiras. Frutifica de julho a outubro.",
+      "uses": "First Nature indica esta espécie como comestível, mas avisa que qualquer refeição feita com ela provavelmente acaba como um papão preto e encharcado se não for cozinhada e comida pouco depois da colheita. nahuby.sk trata-a como não comestível devido a um sabor e um cheiro desagradáveis, e nota que alguns autores a consideram suspeita, embora seja provavelmente inofensiva. Aqui é tratada como não comestível.",
+      "confusion": "Agaricus campestris tem um chapéu branco liso, lâminas primeiro cor-de-rosa e depois pardo-chocolate, e um anel membranoso; os corpos frutíferos jovens podem assemelhar-se. Lacrymaria pyrotricha tem um chapéu claramente laranja.",
+      "notes": "O chapéu pardo densamente fibroso-lanoso, os farrapos pálidos de véu na margem, as lâminas escuras mosqueadas com arestas pálidas e gotículas aquosas pretas, e o pé fibroso com uma zona anelar enegrecida pelos esporos são os caracteres de campo mais úteis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă terestră cu lamele care crește pe pajiști, pe marginea drumurilor, pe gazon, în cimitire, în grădini și parcuri, și doar ocazional în poieni. Este larg răspândită în Europa. Este saprotrofă. Pălăria este dens fibroasă până la lânosă și brun-argiloasă până la brun-roșiatică, iar lamelele întunecate poartă adesea, la umezeală, picături apoase negre.",
+      "cap": "Pălăria măsoară 4–12 cm în diametru. Este dens fibroasă până la lânosă, cu fibre radiale, brun-argiloasă până la brun-roșiatică, adesea cu dungi gălbui, și niciodată netedă sau lucioasă. Pălăriile tinere sunt campanulate și foarte lânoase, cu marginea răsfrântă înspre interior, bordată de resturi albicioase ale voalului. Pălăriile mature sunt larg convexe, adesea cu un umbo jos, și de obicei au fâșii palide, zdrențuite, ale voalului atârnând de pe margine.",
+      "hymenium": "Lamelele sunt adnate până aproape libere. Sunt marmorate brun-închis până la negru, cu muchii palide, și la umezeală poartă adesea picături apoase negre mici.",
+      "stipe": "Piciorul măsoară 5–10 cm lungime. Are 0,5–1 cm grosime, este brun-pal și fibros, adesea mai ruginiu spre bază, cu o zonă inelară fibriloasă palidă care se înnegrește din cauza sporilor care cad. Nu există inel membranos și nici volvă.",
+      "flesh": "Carnea este subțire și brun-palidă în pălărie și în picior.",
+      "sporePrint": "Sporata este neagră. Sporii măsoară 8–11 × 5–7 µm.",
+      "habitat": "Crește saprotrof pe pajiști, pe marginea drumurilor, pe gazon, pe câmpuri, în cimitire, în grădini și parcuri, adesea în grupuri, și doar ocazional în poieni. Fructifică din iulie până în octombrie.",
+      "uses": "First Nature menționează această specie ca fiind comestibilă, dar avertizează că orice mâncare preparată din ea riscă să se transforme într-o pastă neagră și udă dacă nu este gătită și consumată la scurt timp după culegere. nahuby.sk o consideră necomestibilă din cauza unui gust și a unui miros neplăcute, și notează că unii autori o privesc ca suspectă, deși este probabil inofensivă. Aici este tratată ca necomestibilă.",
+      "confusion": "Agaricus campestris are o pălărie albă netedă, lamele mai întâi roz, apoi brun-ciocolatiu, și un inel membranos; corpurile de fructificare tinere pot semăna. Lacrymaria pyrotricha are o pălărie evident portocalie.",
+      "notes": "Pălăria brună dens fibro-lânoasă, fâșiile palide de voal de pe margine, lamelele întunecate marmorate cu muchii palide și picături apoase negre, precum și piciorul fibros cu o zonă inelară înnegrită de spori sunt cele mai utile caractere de teren.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Văduvă plângăcioasă"
+    },
+    "ru": {
+      "description": "Наземный пластинчатый гриб, который растёт на лугах, обочинах, газонах, кладбищах, в садах и парках и лишь изредка на лесных полянах. Он широко распространён в Европе. Он сапротрофный. Шляпка густо волокнистая до шерстистой, глинисто-коричневая до красновато-коричневой, а тёмные пластинки во влажную погоду часто несут чёрные водянистые капельки.",
+      "cap": "Шляпка 4–12 см в поперечнике. Она густо волокнистая до шерстистой, с радиально расположенными волокнами, глинисто-коричневая до красновато-коричневой, часто с желтоватыми полосками, и никогда не бывает гладкой или блестящей. Молодые шляпки колокольчатые и очень шерстистые, с подвёрнутым краем, окаймлённым беловатыми остатками покрывала. Зрелые шляпки широко выпуклые, часто с низким бугорком, и обычно с края свисают рваные бледные обрывки покрывала.",
+      "hymenium": "Пластинки приросшие до почти свободных. Они пёстрые, тёмно-коричневые до чёрных, с бледными краями и во влажную погоду часто несут мелкие чёрные водянистые капельки.",
+      "stipe": "Ножка 5–10 см длиной. Она 0,5–1 см толщиной, бледно-коричневая и волокнистая, к основанию часто более ржавая, с бледной волокнистой кольцевой зоной, которую чернят опадающие споры. Перепончатого кольца и вольвы нет.",
+      "flesh": "Мякоть тонкая и бледно-коричневатая в шляпке и в ножке.",
+      "sporePrint": "Споровый порошок чёрный. Споры 8–11 × 5–7 мкм.",
+      "habitat": "Растёт сапротрофно на лугах, обочинах, газонах, полях, кладбищах, в садах и парках, часто группами, и лишь изредка на лесных полянах. Плодоносит с июля по октябрь.",
+      "uses": "First Nature указывает этот вид как съедобный, но предупреждает, что блюдо из него, скорее всего, превратится в чёрную размокшую кашу, если гриб не сварить и не съесть вскоре после сбора. nahuby.sk считает его несъедобным из-за неприятного вкуса и запаха и отмечает, что некоторые авторы считают его подозрительным, хотя он, вероятно, безвреден. Здесь он рассматривается как несъедобный.",
+      "confusion": "Agaricus campestris имеет гладкую белую шляпку, сначала розовые, затем шоколадно-коричневые пластинки и перепончатое кольцо; молодые плодовые тела могут быть похожи. Lacrymaria pyrotricha имеет отчётливо оранжевую шляпку.",
+      "notes": "Густо волокнисто-шерстистая коричневая шляпка, бледные обрывки покрывала по краю, пёстрые тёмные пластинки с бледными краями и чёрными водянистыми капельками, а также волокнистая ножка с зачернённой спорами кольцевой зоной — наиболее полезные полевые признаки.",
+      "names": [
+        "Псатирелла бархатистая"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Лакримария бархатистая"
+    },
+    "sk": {
+      "description": "Pozemná lupenatá huba, ktorá rastie na lúkach, pri cestách, na trávnikoch, na cintorínoch, v záhradách a parkoch a len občas na čistinách v lese. Je rozšírená v Európe. Je saprofytická. Klobúk je husto vláknitý až vlnitý, ílovohnedý až červenohnedý, a tmavé lupene často nesú pri vlhku čierne vodnaté kvapky.",
+      "cap": "Klobúk meria 4–12 cm. Je husto vláknitý až vlnitý s lúčovito usporiadanými vláknami, ílovohnedý až červenohnedý, často so žltkastými pruhmi, a nikdy nie je hladký ani lesklý. Mladé klobúky sú zvoncovité a veľmi vlnité, so zavinutým okrajom lemovaným belavými zvyškami závoja. Dospelé klobúky sú široko vypuklé, často s nízkym hrbóľom, a z okraja zvyčajne visia strapkaté bledé úlomky závoja.",
+      "hymenium": "Lupene sú pripojené až takmer voľné. Sú strakato tmavohnedé až čierne, s bledými ostiami, a pri vlhku často nesú drobné čierne vodnaté kvapky.",
+      "stipe": "Hlúbik meria 5–10 cm. Je 0,5–1 cm hrubý, bledohnedý a vláknitý, smerom k báze často viac hrdzavý, s bledou vláknitou zónou prsteňa, ktorú padajúce výtrusy začerňujú. Nemá blanitý prsteň ani pošvu.",
+      "flesh": "Dužina je tenká a bledohnedá v klobúku aj v hlúbiku.",
+      "sporePrint": "Výtrusný prach je čierny. Výtrusy merajú 8–11 × 5–7 µm.",
+      "habitat": "Rastie saprofyticky na lúkach, pri cestách, na trávnikoch, na poliach, na cintorínoch, v záhradách a parkoch, často v skupinách a len občas na čistinách v lese. Plodnice sa tvoria od júla do októbra.",
+      "uses": "First Nature uvádza tento druh ako jedlý, ale varuje, že ak sa neuvarí a nezje čoskoro po zbere, jedlo z neho pravdepodobne skončí ako čierna rozmočená kaša. nahuby.sk ho považuje za nejedlý pre nepríjemnú chuť a vôňu a uvádza, že niektorí autori ho pokladajú za podozrivý, hoci je pravdepodobne neškodný. Tu ho uvádzame ako nejedlý.",
+      "confusion": "Agaricus campestris má hladký biely klobúk, ružové a neskôr čokoládovohnedé lupene a blanitý prsteň; mladé plodnice môžu vyzerať podobne. Lacrymaria pyrotricha má zreteľne oranžový klobúk.",
+      "notes": "Husto vláknito-vlnitý hnedý klobúk, bledé úlomky závoja na okraji, strakato tmavé lupene s bledými ostiami a čiernymi vodnatými kvapkami a vláknitý hlúbik so výtrusmi začernenou zónou prsteňa sú najužitočnejšie znaky v teréne.",
+      "names": [
+        "Drobuľka slziaca"
+      ],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Lacrymaria-lacrymabunda/placlivka-zamatova/krehutka-sametova/ID428",
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "plačlivka zamatová"
+    },
+    "sl": {
+      "description": "Talna lističasta goba, ki raste na travnikih, ob poteh, na trateh, na pokopališčih, v vrtovih in parkih ter le občasno na gozdnih jasah. V Evropi je razširjena. Je saprofitna. Klobuk je gosto vlaknat do volnat, ilovnato rjav do rdečkastorjav, temne lističe pa v vlagi pogosto nosijo črne vodene kapljice.",
+      "cap": "Klobuk meri 4–12 cm. Je gosto vlaknat do volnat s krožno razporejenimi vlakni, ilovnato rjav do rdečkastorjav, pogosto z rumenkastimi progami, in nikoli ni gladek ali sijoč. Mladi klobuki so zvonasti in zelo volnati, z zavihanim robom, obrobljenim z belkastimi ostanki ovojnice. Odrasli klobuki so široko izbočeni, pogosto z nizko grbico, in z roba običajno visijo razcapani bledi delci ovojnice.",
+      "hymenium": "Lističi so priraščeni do skoraj prosti. So pikčasto temnorjavi do črni, z bledimi ostrinami, in v vlagi pogosto nosijo drobne črne vodene kapljice.",
+      "stipe": "Bet meri 5–10 cm. Debel je 0,5–1 cm, bledorjav in vlaknat, proti dnišču pogosto bolj rjavkasto rdeč, z bledo vlaknato obročno cono, ki jo padajoče trose počrnijo. Nima kožnate obročke in nima nožnice.",
+      "flesh": "Meso je tanko in bledorjavo v klobuku in v betu.",
+      "sporePrint": "Trosni prah je črn. Trosi merijo 8–11 × 5–7 µm.",
+      "habitat": "Raste saprofitno na travnikih, ob poteh, na trateh, na poljih, na pokopališčih, v vrtovih in parkih, pogosto v skupinah, in le občasno na gozdnih jasah. Plodišča se pojavljajo od julija do oktobra.",
+      "uses": "First Nature to vrsto navaja kot užitno, vendar svari, da če je ne skuhamo in pojemo kmalu po nabiranju, se obrok iz nje verjetno spremeni v črno razmočeno kašo. nahuby.sk jo ima za neužitno zaradi neprijetnega okusa in vonja ter navaja, da jo nekateri avtorji imajo za sumljivo, čeprav je verjetno neškodljiva. Tu jo obravnavamo kot neužitno.",
+      "confusion": "Agaricus campestris ima gladek bel klobuk, rožnate in pozneje čokoladno rjave lističe ter kožnato obročko; mlada plodišča so lahko podobna. Lacrymaria pyrotricha ima izrazito oranžen klobuk.",
+      "notes": "Gosto vlaknato-volnat rjav klobuk, bledi delci ovojnice na robu, pikčasto temni lističi z bledimi ostrinami in črnimi vodenimi kapljicami ter vlaknat bet z trosovno počrnelo obročno cono so najbolj koristni terenski znaki.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "kosmati črnivec"
+    },
+    "sr": {
+      "description": "Приземна листићава гљива која расте на ливадама, уз путеве, на травњацима, на гробљима, у баштама и парковима, а само понекад на шумским чистинама. Раширена је у Европи. Сапрофитна је. Шешир је густо влакнаст до вунаст, боје глине до црвенкастосмеђ, а тамни листићи по влажном времену често носе црне водене капљице.",
+      "cap": "Шешир је широк 4–12 cm. Густо је влакнаст до вунаст, са зракасто распоређеним влакнима, боје глине до црвенкастосмеђ, често са жућкастим пругама, и никад није гладак ни сјајан. Млади шешири су звонасти и веома вунасти, са завијеним рубом окруженим беличастим остацима вела. Зрели шешири су широко испупчени, често са ниским испупчењем, и са руба обично висе рашчупани бледи уломци вела.",
+      "hymenium": "Листићи су прирасли до готово слободни. Пегаво су тамносмеђи до црни, са бледим оштрицама, и по влажном времену често носе ситне црне водене капљице.",
+      "stipe": "Дршка је дуга 5–10 cm. Дебљине је 0,5–1 cm, бледосмеђа и влакнаста, према дну често рђастија, са бледом влакнастом прстенастом зоном коју падајуће споре поцрњују. Нема опнастог прстена ни овоја при дну.",
+      "flesh": "Месо је танко и бледосмеђе у шеширу и у дршци.",
+      "sporePrint": "Отисак спора је црн. Споре мере 8–11 × 5–7 µm.",
+      "habitat": "Расте сапрофитно на ливадама, уз путеве, на травњацима, на пољима, на гробљима, у баштама и парковима, често у групама, а само понекад на шумским чистинама. Плодна тела се појављују од јула до октобра.",
+      "uses": "First Nature ову врсту наводи као јестиву, али упозорава да ако се не скува и не поједе ускоро после брања, јело од ње вероватно заврши као црна размочена каша. nahuby.sk је сматра нејестивом због непријатног укуса и мириса и наводи да је неки аутори сматрају сумњивом, иако је вероватно безопасна. Овде је третирамо као нејестиву.",
+      "confusion": "Agaricus campestris има гладак бели шешир, ружичасте па чоколадносмеђе листиће и опнасти прстен; млада плодна тела могу изгледати слично. Lacrymaria pyrotricha има изразито наранџаст шешир.",
+      "notes": "Густо влакнасто-вунаст смеђи шешир, бледи уломци вела на рубу, пегаво тамни листићи са бледим оштрицама и црним воденим капљицама и влакнаста дршка са прстенастом зоном поцрњелом од спора најкориснија су теренска обележја.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En terrestrisk skivling som växer i gräsmark, längs vägkanter, på gräsmattor, på kyrkogårdar, i trädgårdar och parker och endast tillfälligtvis i skogsgläntor. Den är vida spridd i Europa. Den är saprotrof. Hatten är tätt trådig till ullig och lerbrun till rödbrun, och de mörka skivorna bär i fuktigt väder ofta svarta vattniga droppar.",
+      "cap": "Hatten är 4–12 cm bred. Den är tätt trådig till ullig med radiärt riktade fibrer, lerbrun till rödbrun, ofta med gulaktiga streck, och aldrig slät eller blank. Unga hattar är klockformade och mycket ulliga, med inrullad kant kantad av vitaktiga slöjrester. Mogna hattar är brett välvda, ofta med en låg puckel, och vanligen hänger fransiga bleka slöjrester från kanten.",
+      "hymenium": "Skivorna är vidfästa till nästan fria. De är fläckigt mörkbruna till svarta, med bleka eggar, och bär i fuktigt väder ofta små svarta vattniga droppar.",
+      "stipe": "Foten är 5–10 cm lång. Den är 0,5–1 cm tjock, blekbrun och trådig, mot basen ofta mer rostfärgad, med en blek trådig ringzon som svartnas av fallande sporer. Det finns ingen hinnalik ring och ingen volva.",
+      "flesh": "Köttet är tunt och blekbrunaktigt i hatten och i foten.",
+      "sporePrint": "Sporavtrycket är svart. Sporerna mäter 8–11 × 5–7 µm.",
+      "habitat": "Den växer saprotroft i gräsmark, längs vägkanter, på gräsmattor, på fält, på kyrkogårdar, i trädgårdar och parker, ofta i grupper, och endast tillfälligtvis i skogsgläntor. Den fruktifierar från juli till oktober.",
+      "uses": "First Nature uppger denna art som ätlig, men varnar för att en måltid av den sannolikt slutar som en svart, blöt gröt om den inte kokas och äts snart efter insamlingen. nahuby.sk behandlar den som oätlig på grund av en obehaglig smak och lukt, och påpekar att vissa författare betraktar den som misstänkt, även om den sannolikt är harmlös. Här behandlas den som oätlig.",
+      "confusion": "Agaricus campestris har en slät vit hatt, rosa och sedan chokladbruna skivor och en hinnalik ring; unga fruktkroppar kan likna den. Lacrymaria pyrotricha har en tydligt orange hatt.",
+      "notes": "Den tätt trådigt ulliga bruna hatten, de bleka slöjresterna vid kanten, de fläckigt mörka skivorna med bleka eggar och svarta vattniga droppar samt den trådiga foten med en sporsvartnad ringzon är de mest hjälpsamma fältkaraktärerna.",
+      "names": [
+        "tårsprödskivling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "tårspröding"
+    },
+    "tr": {
+      "description": "Çayırlarda, yol kenarlarında, çimliklerde, mezarlıklarda, bahçelerde ve parklarda, yalnızca ara sıra orman açıklıklarında yetişen karasal, lamelli bir mantardır. Avrupa'da yaygındır. Saprotroftur. Şapkası sık lifli ile yünsü arasında, kil kahverengisinden kırmızımsı kahverengiye değişir; nemliyken koyu lamellerde sık sık siyah, sulu damlacıklar bulunur.",
+      "cap": "Şapka 4–12 cm genişliğindedir. Işınsal liflerle sık lifli ile yünsü arasında, kil kahverengisinden kırmızımsı kahverengiye değişir, çoğu zaman sarımsı çizgiler taşır ve asla düzgün ya da parlak değildir. Genç şapkalar çan biçimli ve çok yünsüdür; içe kıvrık kenarları beyazımsı örtü kalıntılarıyla çevrilidir. Olgun şapkalar genişçe dışbükeydir, çoğu zaman alçak bir umbo taşır ve kenardan genellikle soluk, saçaklanmış örtü parçaları sarkar.",
+      "hymenium": "Lameller bitişik ile neredeyse serbest arasındadır. Benekli koyu kahverengiden siyaha değişir, soluk kenarlıdır ve nemliyken sık sık küçük siyah, sulu damlacıklar taşır.",
+      "stipe": "Sap 5–10 cm uzunluğundadır. 0,5–1 cm kalınlığında, soluk kahverengi ve liflidir, tabana doğru çoğu zaman daha pas rengi olur; düşen sporların kararttığı soluk, lifsi bir halka bölgesi vardır. Zarlı bir halka ve volva yoktur.",
+      "flesh": "Et, şapkada ve sapta ince ve soluk kahverengimsidir.",
+      "sporePrint": "Spor izi siyahtır. Sporlar 8–11 × 5–7 µm ölçüsündedir.",
+      "habitat": "Çayırlarda, yol kenarlarında, çimliklerde, tarlalarda, mezarlıklarda, bahçelerde ve parklarda, çoğu zaman gruplar halinde, saprotrof olarak yetişir ve yalnızca ara sıra orman açıklıklarında görülür. Temmuzdan ekime kadar meyve verir.",
+      "uses": "First Nature bu türü yenilebilir olarak bildirir, ancak toplandıktan kısa süre sonra pişirilip yenmezse ondan yapılan yemeğin büyük olasılıkla siyah, ıslak bir lapa olacağını uyarır. nahuby.sk onu hoş olmayan tadı ve kokusu nedeniyle yenmez sayar ve bazı yazarların onu şüpheli gördüğünü, yine de muhtemelen zararsız olduğunu belirtir. Burada yenmez olarak ele alınır.",
+      "confusion": "Agaricus campestris düzgün beyaz şapkalı, pembe sonra çikolata kahverengisi lamelli ve zarlı halkalıdır; genç meyve gövdeleri benzer görünebilir. Lacrymaria pyrotricha belirgin turuncu şapkalıdır.",
+      "notes": "Sık lifli-yünsü kahverengi şapka, kenardaki soluk örtü parçaları, soluk kenarlı ve siyah sulu damlacıklı benekli koyu lameller ile sporların kararttığı halka bölgesine sahip lifli sap en yararlı arazi karakterleridir.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.inaturalist.org/taxa/130934"
+      ],
+      "label": "Hıyar Mantarı"
+    },
+    "uk": {
+      "description": "Наземний пластинчастий гриб, що росте на луках, узбіччях, газонах, цвинтарях, у садах і парках і лише зрідка на лісових галявинах. Він широко поширений у Європі. Він сапротрофний. Шапинка густо волокниста до вовнистої, глинисто-коричнева до червонувато-коричневої, а темні пластинки у вологу погоду часто несуть чорні водянисті крапельки.",
+      "cap": "Шапинка 4–12 см упоперек. Вона густо волокниста до вовнистої, з радіально розташованими волокнами, глинисто-коричнева до червонувато-коричневої, часто з жовтуватими смужками, і ніколи не буває гладкою чи блискучою. Молоді шапинки дзвоникуваті й дуже вовнисті, із загорнутим краєм, окаймленим білуватими залишками покривала. Зрілі шапинки широко опуклі, часто з низьким горбиком, і з краю зазвичай звисають рвані бліді клаптики покривала.",
+      "hymenium": "Пластинки прирослі до майже вільних. Вони строкаті, темно-коричневі до чорних, з блідими краями, і у вологу погоду часто несуть дрібні чорні водянисті крапельки.",
+      "stipe": "Ніжка 5–10 см завдовжки. Вона 0,5–1 см завтовшки, блідо-коричнева й волокниста, до основи часто більш іржава, з блідою волокнистою кільцевою зоною, яку чорнять спори, що опадають. Перетинчастого кільця і вольви немає.",
+      "flesh": "М'якуш тонкий і блідо-коричнюватий у шапинці та в ніжці.",
+      "sporePrint": "Споровий порошок чорний. Спори 8–11 × 5–7 мкм.",
+      "habitat": "Росте сапротрофно на луках, узбіччях, газонах, полях, цвинтарях, у садах і парках, часто групами, і лише зрідка на лісових галявинах. Плодоносить з липня до жовтня.",
+      "uses": "First Nature зазначає цей вид як їстівний, але попереджає, що страва з нього, найімовірніше, перетвориться на чорну розмоклу кашу, якщо гриб не зварити й не з'їсти невдовзі після збору. nahuby.sk вважає його неїстівним через неприємний смак і запах і зазначає, що деякі автори вважають його підозрілим, хоча він, ймовірно, нешкідливий. Тут його розглядають як неїстівний.",
+      "confusion": "Agaricus campestris має гладку білу шапинку, спочатку рожеві, потім шоколадно-коричневі пластинки і перетинчасте кільце; молоді плодові тіла можуть бути схожими. Lacrymaria pyrotricha має виразно помаранчеву шапинку.",
+      "notes": "Густо волокнисто-вовниста коричнева шапинка, бліді клаптики покривала по краю, строкаті темні пластинки з блідими краями і чорними водянистими крапельками, а також волокниста ніжка із зачорненою спорами кільцевою зоною — найкорисніші польові ознаки.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "Лакримарія багатослізна"
+    },
+    "zh": {
+      "description": "一种陆生有褶蘑菇，生长于草地、路旁、草坪、墓地、花园和公园，仅偶尔见于林中空地。在欧洲分布广泛。腐生。菌盖密被纤维至绒毛，黏土褐色至红褐色，潮湿时深色菌褶上常有黑色水滴。",
+      "cap": "菌盖宽 4–12 厘米。密被纤维至绒毛，具放射状纤维，黏土褐色至红褐色，常有淡黄条纹，从不平滑或有光泽。幼盖钟形，绒毛很密，边缘内卷，镶有近白色的菌幕残片。成熟菌盖宽凸，常有低凸起，边缘通常悬垂着撕裂的浅色菌幕碎片。",
+      "hymenium": "菌褶附着至近离生。呈斑驳的深褐色至黑色，边缘浅色，潮湿时常带有细小的黑色水滴。",
+      "stipe": "菌柄长 5–10 厘米。粗 0.5–1 厘米，浅褐色、纤维质，近基部常更带锈色，有浅色纤维状菌环带，被落下的孢子染成黑色。无菌膜质菌环，也无菌托。",
+      "flesh": "菌肉在菌盖和菌柄中均薄，呈浅褐色。",
+      "sporePrint": "孢子印黑色。孢子 8–11 × 5–7 µm。",
+      "habitat": "腐生于草地、路旁、草坪、田地、墓地、花园和公园，常成群出现，仅偶尔见于林中空地。七月至十月出菇。",
+      "uses": "First Nature 将本种记为可食用，但警告若采集后不尽快烹食，做成的菜肴很可能会变成黑色湿烂的糊状。nahuby.sk 因其气味和味道不佳而视为不可食用，并指出有些作者认为它可疑，不过很可能无害。此处按不可食用处理。",
+      "confusion": "Agaricus campestris 有平滑的白色菌盖，菌褶先粉红色后呈巧克力褐色，并有膜质菌环；幼子实体可能看起来相似。Lacrymaria pyrotricha 的菌盖明显橙色。",
+      "notes": "密被纤维至绒毛的褐色菌盖、边缘的浅色菌幕碎片、具浅色边缘和黑色水滴的斑驳深色菌褶，以及带有被孢子染黑的菌环带的纤维质菌柄，是最有用的野外鉴别特征。",
+      "names": [
+        "毡毛泪珠菇",
+        "絨毛脆柄菇"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/130934",
+        "https://api.gbif.org/v1/species/5242798/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1423840"
+      ],
+      "label": "毡毛小脆柄菇"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus lacrymabundus",
+      "author": "Bull.",
+      "year": 1785,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Psathyra lacrymabunda",
+      "author": "(Bull.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Geophila lacrymabunda",
+      "author": "(Bull.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hypholoma lacrymabundum",
+      "author": "(Bull.) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Cortiniopsis lacrymabundus",
+      "author": "(Bull.) J. Schröt.",
+      "year": 1889,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Glyptospora lacrymabunda",
+      "author": "(Bull.) Fayod",
+      "year": 1889,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Drosophila lacrymabunda",
+      "author": "(Bull.) Murrill",
+      "year": 1922,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Psathyrella lacrymabunda",
+      "author": "(Bull.) M.M. Moser ex A.H. Sm.",
+      "year": 1972,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Agaricus macrourus",
+      "author": "Pers.",
+      "year": 1793,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Agaricus velutinus",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Coprinus velutinus",
+      "author": "(Pers.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hypholoma velutinum",
+      "author": "(Pers.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Glyptospora velutina",
+      "author": "(Pers.) Fayod",
+      "year": 1889,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lacrymaria velutina",
+      "author": "(Pers.) Konrad & Maubl.",
+      "year": 1925,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Psathyrella velutina",
+      "author": "(Pers.) Singer",
+      "year": 1951,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 304328
+    },
+    {
+      "name": "Agaricus areolatus",
+      "author": "Klotzsch",
+      "year": 1836,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Psilocybe areolata",
+      "author": "(Klotzsch) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hypholoma aggregatum",
+      "author": "Peck",
+      "year": 1894,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hypholoma boughtonii",
+      "author": "Peck",
+      "year": 1910,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 267,
+  "citation": "Hyménomyc. Eur. (Paris): 123 (1887)"
+},
+{
+  "name": "Mycena pura",
+  "author": "(Pers.) P. Kumm.",
+  "family": "Mycenaceae",
+  "genus": "Mycena",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Mycenaceae",
+    "Mycena"
+  ],
+  "summary": [
+    "Agaricales",
+    "Mycenaceae",
+    "Mycena"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "purple",
+    "white",
+    "yellow"
+  ],
+  "capFrom": 2.0,
+  "capTo": 5.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.3,
+  "stipeThickTo": 0.8,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "Обикновена ряповка",
+    "cs": "helmovka ředkvičková",
+    "da": "Skær huesvamp",
+    "de": "Rettich-Helmling",
+    "en": "Lilac Bonnet",
+    "es": "Micena pura",
+    "et": "Lilla mütsik",
+    "fi": "sinipunahiippo",
+    "fr": "Mycène pur",
+    "he": "פטרה ריחנית",
+    "hu": "Retekszagú kígyógomba",
+    "ja": "サクラタケ",
+    "ko": "맑은애주름버섯",
+    "lt": "Dvokioji šalmabudė",
+    "lv": "Dzidrā sēntiņa",
+    "nl": "Gewoon elfenschermpje",
+    "no": "reddikhette",
+    "pl": "Grzybówka fioletowawa",
+    "ru": "Мицена чистая",
+    "sk": "prilbička reďkovková",
+    "sl": "redkvičasta čeladica",
+    "sv": "rättikhätta",
+    "uk": "міцена чиста",
+    "zh": "洁小菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [
+      "Ряповка"
+    ],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Gemeiner Rettich-Helmling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Mycène pure"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "Dvokiančioji šalmabudė"
+    ],
+    "lv": [],
+    "nl": [
+      "Elfenschermpje"
+    ],
+    "no": [],
+    "pl": [
+      "Grzybówka czysta"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "潔小菇"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/mycena-pura.php",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=188082",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=188082",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=144144",
+      "https://www.nahuby.sk/atlas-hub/Mycena-pura/prilbicka-redkovkova/helmovka-redkvickova/ID536",
+      "https://botany.cz/cs/mycena-pura/",
+      "https://www.myko.cz/myko-atlas/Mycena-pura/",
+      "https://api.gbif.org/v1/species/2527219",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783",
+      "https://api.gbif.org/v1/species/2527219/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q1500783"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Mycena-pura/prilbicka-redkovkova/helmovka-redkvickova/ID536",
+      "https://botany.cz/cs/mycena-pura/",
+      "https://www.myko.cz/myko-atlas/Mycena-pura/",
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "ko": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Mycena-pura/prilbicka-redkovkova/helmovka-redkvickova/ID536",
+      "https://botany.cz/cs/mycena-pura/",
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/2527219/vernacularNames",
+      "https://www.inaturalist.org/taxa/63473",
+      "https://www.wikidata.org/wiki/Q1500783"
+    ]
+  },
+  "added": "2026-11-29",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_1.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/329334628"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_2.webp",
+      "author": "Eleftherios Katsillis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/137331267"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_3.webp",
+      "author": "Patrick Hacker",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/63726872"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_4.webp",
+      "author": "Patrick Hacker",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/63726872"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/252020745"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Mycena pura.jpeg (JPEG image data, 896×1200, Exif orientation upper-left, software Picasa, 184672 bytes). Copied via CopyToBox to plate/supplied_original.jpg. SHA-256 afb6ec8c833095e7244598cb044902c551fc906d1782183d914fe3cb01e93cd8. No regeneration or repainting. Anatomy accepted after the official 1600 multiply: a mature lilac cap with a paler, finely striate margin and a slight umbo, standing in leaf and needle litter; a young bell-shaped deeper-lilac cap; a vertical longitudinal section with thin pale lilac-grey flesh, a hollow stem and adnate gills; an underside with crowded pale grey-lilac gills and a slightly upturned cap edge; a small background fruitbody with a paler drying cap centre (hygrophanous fading); slender, even, slightly twisted greyish-lilac stems with white basal hairs and no ring or volva; and a Gemini signature in the bottom right with no other lettering. A centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) leaves the Gemini signature clearly inset. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48, mode weighted). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 ebb93d74245e16cb4671fb0f2271517e8b3e6203ae4398d0dd99563b70662846; @400 SHA-256 e8a8ae822291417bba0dd691375c52a69143209b286cb658fa6757a4f7832177. Credit: Adrian Benko (Gemini). Disclose AI art and 2.0× upscale softness. paperPixelFraction 0.6193."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_1.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/329334628"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_2.webp",
+      "author": "Eleftherios Katsillis",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/137331267"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_3.webp",
+      "author": "Patrick Hacker",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/63726872"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_4.webp",
+      "author": "Patrick Hacker",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/63726872"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_pura/Mycena_pura_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/252020745"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر أرضي صفائحي ينمو رميًا في فرش الأوراق أو الإبر لغابات عريضة الأوراق والصنوبريات، وبوتيرة أقل في المروج. وهو واسع الانتشار في أوروبا. للشكل النموذجي قبعة ليلكية بحافة أبهت مخططة بدقة، وساق نحيلة منتظمة، ورائحة فجل قوية. وتظهر أيضًا أشكال بيضاء وصفراء ومزرقة.",
+      "cap": "يبلغ عرض القبعة 2–5 cm. وهي عادة ليلكية، بحافة أبهت تكاد تكون بيضاء، ملساء وممتصة للرطوبة: عند الجفاف تمتد منطقة باهتة من المركز. وعندما تكون رطبة تكون الحافة مخططة بوضوح. القبعات الفتية ناقوسية الشكل؛ أما الناضجة فتتسطح مع حدبة خفيفة، وقد ترتفع الحافة. وتظهر أيضًا أشكال بيضاء وصفراء ومزرقة.",
+      "hymenium": "الصفائح ملتصقة أو هابطة قليلًا. وهي متزاحمة ورمادية باهتة بلون ليلكي خفيف.",
+      "stipe": "يبلغ طول الساق 4–8 cm. وسمكها 0,3–0,8 cm، ملساء، رمادية ليلكية، منتظمة (غير مستدقة)، وكثيرًا ما تكون ملتوية قليلًا ومجوفة، مع بعض الشعيرات البيضاء عند القاعدة. لا يوجد حلقة ولا توجد فولفا.",
+      "flesh": "اللحم رقيق ورمادي ليلكي باهت. عند سحقه تكون له رائحة فجل قوية وطعم فجل خفيف.",
+      "sporePrint": "طبعة الأبواغ بيضاء. وتقيس الأبواغ 6–9 × 3–4 µm.",
+      "habitat": "ينمو رميًا في فرش غابات عريضة الأوراق والصنوبريات، وبوتيرة أقل في المروج المفتوحة. وتظهر الأجسام الثمرية من يوليو إلى نوفمبر.",
+      "uses": "تسجل First Nature أن هذا النوع يحتوي على سم الموسكارين، وإن كان بتركيزات منخفضة، وتعده غير صالح للأكل وسامًا محتملًا. وتعده nahuby.sk سامًا. وتعده botany.cz وmyko.cz ضعيف السمية أو خفيف السمية بسبب الموسكارين. ويُعامل هنا على أنه سام.",
+      "confusion": "Mycena rosea أكبر وأكثر امتلاءً عادة، بقبعة وردية ومن دون درجات بنفسجية. Laccaria amethystina بنفسجية داكنة في جميع أجزائها، بصفائح سميكة متباعدة وساق ليفية. Lepista nuda أكبر وأكثر لحمية بكثير، بصفائح بنفسجية وساق منتفخة.",
+      "notes": "القبعة الليلكية (أو الملونة بخلاف ذلك)، الممتصة للرطوبة والمخططة، والصفائح المتزاحمة الرمادية الباهتة ذات اللون الليلكي، والساق النحيلة المنتظمة المجوفة بلا حلقة، ورائحة الفجل القوية هي أدق الصفات الميدانية.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Наземна пластинчата гъба, която расте сапротрофно в листната или игленията постилка на широколистни и иглолистни гори, по-рядко по тревисти места. Широко разпространена е в Европа. Типичната форма има люлякова шапка с по-блед, фино набразден ръб, тънко равномерно пънче и силна миризма на репичка. Срещат се също бели, жълти и синкави цветови форми.",
+      "cap": "Шапката е 2–5 cm в диаметър. Обикновено е люлякова, с по-блед, почти бял ръб, гладка и хигрофанна: при изсъхване бледа зона се разпростира от центъра. Във влажно състояние ръбът е отчетливо набразден (стриатен). Младите шапки са камбановидни; зрелите се сплескват с лека гърбица и ръбът може да се повдигне. Срещат се също бели, жълти и синкави цветови форми.",
+      "hymenium": "Пластинките са прираснали или слабо низбежни. Те са гъсти и бледосиви със слаб люляков оттенък.",
+      "stipe": "Пънчето е дълго 4–8 cm. То е дебело 0,3–0,8 cm, гладко, сивкаво-люляково, равномерно (не се стеснява), често леко усукано и кухо, с няколко бели косъмчета в основата. Няма пръстен и няма волва.",
+      "flesh": "Месото е тънко и бледо люляково-сиво. При смачкване има силна миризма на репичка и слаб вкус на репичка.",
+      "sporePrint": "Споровият прах е бял. Спорите са 6–9 × 3–4 µm.",
+      "habitat": "Расте сапротрофно в постилката на широколистни и иглолистни гори, по-рядко на открити тревисти места. Плодните тела се появяват от юли до ноември.",
+      "uses": "First Nature отбелязва, че този вид съдържа токсина мускарин, макар и в ниски концентрации, и го третира като неядлив и потенциално отровен. nahuby.sk го третира като отровен. botany.cz и myko.cz го третират като слабо или леко отровен заради мускарина. Тук се третира като отровен.",
+      "confusion": "Mycena rosea обикновено е по-едра и набита, с розова шапка и без виолетови тонове. Laccaria amethystina е изцяло наситено виолетова, с дебели, редки пластинки и влакнесто пънче. Lepista nuda е много по-едра и месеста, с виолетови пластинки и луковично пънче.",
+      "notes": "Люляковата (или иначе оцветена), хигрофанна, набраздена шапка, гъстите бледосиви пластинки с люляков оттенък, тънкото равномерно кухо пънче без пръстен и силната миризма на репичка са най-полезните теренни белези.",
+      "names": [
+        "Ряповка"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "Обикновена ряповка"
+    },
+    "cs": {
+      "description": "Pozemní lupenatá houba, která roste saprotrofně v listovém nebo jehličnatém opadu listnatých a jehličnatých lesů a méně často na trávnících. Je rozšířená v Evropě. Typická forma má lila klobouk se světlejším, jemně rýhovaným okrajem, štíhlý rovný třeň a silný ředkvičkový pach. Vyskytují se také bílé, žluté a namodralé barevné formy.",
+      "cap": "Klobouk měří 2–5 cm. Bývá lila, se světlejším, téměř bílým okrajem, je hladký a hygrofánní: při zasychání se od středu šíří bledá plocha. Za vlhka je okraj zřetelně rýhovaný (striátní). Mladé klobouky jsou zvoncovité; dospělé se zplošťují s nízkým hrbolem a okraj se může zvednout. Vyskytují se také bílé, žluté a namodralé barevné formy.",
+      "hymenium": "Lupeny jsou připojené nebo slabě sbíhavé. Jsou husté a bledě šedé se slabým lila nádechem.",
+      "stipe": "Třeň měří 4–8 cm. Je 0,3–0,8 cm tlustý, hladký, šedavě lila, rovný (nezužující se), často mírně stočený a dutý, s několika bílými vlásky na bázi. Nemá prsten ani pochvu.",
+      "flesh": "Dužnina je tenká a bledě lilašedá. Po rozemnutí má silný ředkvičkový pach a slabě chutná po ředkvičce.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy měří 6–9 × 3–4 µm.",
+      "habitat": "Roste saprotrofně v opadu listnatých a jehličnatých lesů a méně často na otevřených trávnících. Plodnice se tvoří od července do listopadu.",
+      "uses": "First Nature uvádí, že tento druh obsahuje toxin muskarin, byť v nízkých koncentracích, a považuje ho za nejedlý a potenciálně jedovatý. nahuby.sk ho považuje za jedovatý. botany.cz a myko.cz ho považují za slabě nebo mírně jedovatý kvůli muskarinu. Zde ho uvádíme jako jedovatý.",
+      "confusion": "Mycena rosea je typicky větší a zavalitější, s růžovým kloboukem a bez fialových tónů. Laccaria amethystina je celá sytě fialová, s tlustými, řídkými lupeny a vláknitým třeněm. Lepista nuda je mnohem větší a masitější, s fialovými lupeny a hlízovitým třeněm.",
+      "notes": "Lila (nebo jinak zbarvený), hygrofánní, rýhovaný klobouk, husté bledě šedé lupeny s lila nádechem, štíhlý rovný dutý třeň bez prstenu a silný ředkvičkový pach jsou nejužitečnější znaky v terénu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Mycena-pura/prilbicka-redkovkova/helmovka-redkvickova/ID536",
+        "https://botany.cz/cs/mycena-pura/",
+        "https://www.myko.cz/myko-atlas/Mycena-pura/",
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "helmovka ředkvičková"
+    },
+    "da": {
+      "description": "En terrestrisk lamelsvamp, der vokser saprotroft i løv- eller nålestrøelse i løv- og nåleskov, og sjældnere på græsarealer. Den er udbredt i Europa. Den typiske form har en lilla hat med en blegere, fint stribet rand, en slank jævn stok og en stærk radiselugt. Der forekommer også hvide, gule og blålige farveformer.",
+      "cap": "Hatten er 2–5 cm bred. Den er sædvanligvis lilla, med en blegere, næsten hvid rand, glat og hygrofan: når den tørrer, breder et blegt område sig fra midten. I fugtig tilstand er randen tydeligt stribet (striat). Unge hatte er klokkeformede; modne hatte flades ud med en svag pukkel, og randen kan bøje opad. Der forekommer også hvide, gule og blålige farveformer.",
+      "hymenium": "Lamellerne er tilheftede eller svagt nedløbende. De er tætte og bleggrå med et svagt lilla skær.",
+      "stipe": "Stokken er 4–8 cm lang. Den er 0,3–0,8 cm tyk, glat, grålilla, jævn (ikke tilspidset), ofte lidt snoet og hul, med nogle hvide hår ved basis. Der er ingen ring og ingen volva.",
+      "flesh": "Kødet er tyndt og blegt lillagråt. Ved knusning har det en stærk radiselugt og en svag radissmag.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne måler 6–9 × 3–4 µm.",
+      "habitat": "Den vokser saprotroft i strøelsen i løv- og nåleskov, og sjældnere på åbne græsarealer. Frugtlegemerne fremkommer fra juli til november.",
+      "uses": "First Nature oplyser, at denne art indeholder giften muscarin, om end i lave koncentrationer, og behandler den som uspiselig og potentielt giftig. nahuby.sk behandler den som giftig. botany.cz og myko.cz behandler den som svagt eller mildt giftig på grund af muscarin. Her behandles den som giftig.",
+      "confusion": "Mycena rosea er typisk større og kraftigere, med en rosenrød hat og uden violette toner. Laccaria amethystina er gennemgående dybt violet, med tykke, fjerntstillede lameller og en trådet stok. Lepista nuda er meget større og kødfuldere, med violette lameller og en knoldet stok.",
+      "notes": "Den lilla (eller anderledes farvede), hygrofane, stribede hat, de tætte bleggrå lameller med lilla skær, den slanke jævne hule stok uden ring og den stærke radiselugt er de mest nyttige feltkendetegn.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "Skær huesvamp"
+    },
+    "de": {
+      "description": "Ein terrestrischer Blätterpilz, der saprob in der Laub- oder Nadelstreu von Laub- und Nadelwäldern wächst, seltener auch auf Grasflächen. Er ist in Europa weit verbreitet. Die typische Form hat einen lila Hut mit blasserem, fein gerieftem Rand, einen schlanken, gleichmäßig dicken Stiel und einen starken Rettichgeruch. Es kommen auch weiße, gelbe und bläuliche Farbformen vor.",
+      "cap": "Der Hut misst 2–5 cm im Durchmesser. Er ist gewöhnlich lila, mit einem blasseren, fast weißen Rand, glatt und hygrophan: beim Trocknen breitet sich vom Zentrum her eine blasse Zone aus. Feucht ist der Rand deutlich gerieft (streifig). Junge Hüte sind glockenförmig; reife flachen sich mit einem schwachen Buckel ab, und der Rand kann sich aufwölben. Es kommen auch weiße, gelbe und bläuliche Farbformen vor.",
+      "hymenium": "Die Lamellen sind angewachsen oder leicht herablaufend. Sie stehen gedrängt und sind blassgrau mit einem schwachen Lilaton.",
+      "stipe": "Der Stiel ist 4–8 cm lang. Er ist 0,3–0,8 cm dick, glatt, graulila, gleichmäßig dick (nicht verjüngt), oft leicht verdreht und hohl, mit einigen weißen Haaren an der Basis. Es gibt keinen Ring und keine Volva.",
+      "flesh": "Das Fleisch ist dünn und blass lila-grau. Beim Zerdrücken hat es einen starken Rettichgeruch und einen leichten Rettichgeschmack.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen messen 6–9 × 3–4 µm.",
+      "habitat": "Er wächst saprob in der Streu von Laub- und Nadelwäldern, seltener auch auf offenem Grasland. Die Fruchtkörper erscheinen von Juli bis November.",
+      "uses": "First Nature hält fest, dass diese Art das Gift Muscarin enthält, wenn auch in geringen Konzentrationen, und behandelt sie als ungenießbar und potenziell giftig. nahuby.sk behandelt sie als giftig. botany.cz und myko.cz behandeln sie wegen des Muscarins als schwach oder leicht giftig. Hier wird sie als giftig geführt.",
+      "confusion": "Mycena rosea ist typischerweise größer und kräftiger, mit einem rosafarbenen Hut und ohne Violetttöne. Laccaria amethystina ist durchgehend tiefviolett, mit dicken, entfernt stehenden Lamellen und einem faserigen Stiel. Lepista nuda ist viel größer und fleischiger, mit violetten Lamellen und einem knolligen Stiel.",
+      "notes": "Der lila (oder anders gefärbte), hygrophane, geriefte Hut, die gedrängt stehenden blassgrauen Lamellen mit Lilaton, der schlanke, gleichmäßig dicke hohle Stiel ohne Ring und der starke Rettichgeruch sind die hilfreichsten Feldmerkmale.",
+      "names": [
+        "Gemeiner Rettich-Helmling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "Rettich-Helmling"
+    },
+    "en": {
+      "description": "A terrestrial, gilled mushroom that grows saprobically in the leaf or needle litter of broadleaf and coniferous woodland, and less often in grassland. It is widespread in Europe. The typical form has a lilac cap with a paler, finely lined margin, a slender even stem, and a strong smell of radish. White, yellow and bluish colour forms also occur.",
+      "cap": "The cap is 2–5 cm across. It is usually lilac, with a paler, almost white margin, and is smooth and hygrophanous: as it dries, a pale area spreads from the centre. When moist the margin is distinctly lined (striate). Young caps are bell-shaped; mature caps flatten with a slight umbo, and the edge may turn up. White, yellow and bluish colour forms also occur.",
+      "hymenium": "The gills are adnate or slightly decurrent. They are crowded and pale grey with a slight lilac tint.",
+      "stipe": "The stem is 4–8 cm long. It is 0.3–0.8 cm thick, smooth, greyish-lilac, even (not tapering), often slightly twisted and hollow, with a few white hairs at the base. There is no ring and no volva.",
+      "flesh": "The flesh is thin and pale lilac-grey. When crushed it has a strong smell of radish, and a slight taste of radish.",
+      "sporePrint": "The spore print is white. The spores are 6–9 × 3–4 µm.",
+      "habitat": "It grows saprobically in the litter of broadleaf and coniferous woodland, and less often in open grassland. It fruits from July to November.",
+      "uses": "First Nature records that this species contains the toxin muscarine, albeit in low concentrations, and treats it as inedible and potentially poisonous. nahuby.sk treats it as poisonous. botany.cz and myko.cz treat it as weakly or mildly poisonous because of muscarine. It is treated here as poisonous.",
+      "confusion": "Mycena rosea is typically larger and stockier, with a rose-pink cap and no violet tones. Laccaria amethystina is deep violet throughout, with thick, distant gills and a fibrous stem. Lepista nuda is much larger and fleshier, with violet gills and a bulbous stem.",
+      "notes": "The lilac (or otherwise coloured), hygrophanous, striate cap, the crowded pale grey-lilac gills, the slender even hollow stem without a ring, and the strong radish smell are the most helpful field characters.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/mycena-pura.php",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=188082",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=188082",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=144144",
+        "https://www.nahuby.sk/atlas-hub/Mycena-pura/prilbicka-redkovkova/helmovka-redkvickova/ID536",
+        "https://botany.cz/cs/mycena-pura/",
+        "https://www.myko.cz/myko-atlas/Mycena-pura/",
+        "https://api.gbif.org/v1/species/2527219",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783",
+        "https://api.gbif.org/v1/species/2527219/vernacularNames"
+      ],
+      "label": "Lilac Bonnet"
+    },
+    "es": {
+      "description": "Un hongo terrestre con láminas que crece saprótrofo en la hojarasca o acículas de bosques de frondosas y de coníferas, y con menos frecuencia en pastizales. Está ampliamente extendido en Europa. La forma típica tiene un sombrero lila con el margen más pálido y finamente estriado, un pie delgado y cilíndrico, y un fuerte olor a rábano. También hay formas de color blanco, amarillo y azulado.",
+      "cap": "El sombrero mide 2–5 cm de diámetro. Suele ser lila, con el margen más pálido, casi blanco, liso e higrófano: al secarse, una zona pálida se extiende desde el centro. En húmedo, el margen está claramente estriado. Los sombreros jóvenes son acampanados; los maduros se aplanan con un umbo ligero, y el borde puede levantarse. También hay formas de color blanco, amarillo y azulado.",
+      "hymenium": "Las láminas son adnadas o ligeramente decurrentes. Están apiñadas y son de un gris pálido con un leve tinte lila.",
+      "stipe": "El pie mide 4–8 cm de largo. Tiene 0,3–0,8 cm de grosor, es liso, grisáceo-lila, cilíndrico (no atenuado), a menudo un poco retorcido y hueco, con algunos pelos blancos en la base. No tiene anillo ni volva.",
+      "flesh": "La carne es delgada y de un gris lila pálido. Al aplastarla tiene un fuerte olor a rábano y un ligero sabor a rábano.",
+      "sporePrint": "La esporada es blanca. Las esporas miden 6–9 × 3–4 µm.",
+      "habitat": "Crece saprótrofo en la hojarasca de bosques de frondosas y de coníferas, y con menos frecuencia en pastizales abiertos. Los cuerpos fructíferos aparecen de julio a noviembre.",
+      "uses": "First Nature indica que esta especie contiene la toxina muscarina, aunque en bajas concentraciones, y la trata como no comestible y potencialmente venenosa. nahuby.sk la trata como venenosa. botany.cz y myko.cz la tratan como débil o levemente venenosa por la muscarina. Aquí se trata como venenosa.",
+      "confusion": "Mycena rosea es típicamente más grande y más robusta, con un sombrero rosa y sin tonos violetas. Laccaria amethystina es de un violeta intenso en su totalidad, con láminas gruesas y distantes y un pie fibroso. Lepista nuda es mucho más grande y carnosa, con láminas violetas y un pie bulboso.",
+      "notes": "El sombrero lila (o de otro color), higrófano y estriado, las láminas apiñadas gris pálido con tinte lila, el pie delgado, cilíndrico y hueco sin anillo, y el fuerte olor a rábano son los caracteres de campo más útiles.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "Micena pura"
+    },
+    "et": {
+      "description": "Maapinnal kasvav eosleheline seen, mis kasvab saprotroofselt leht- või okkavaris leht- ja okasmetsades, harvemini rohumaadel. See on Euroopas laialt levinud. Tüüpilisel vormil on lilla kübar heledama, peenelt vöödilise servaga, sale ühtlase jämedusega jalg ja tugev rediselõhn. Esineb ka valgeid, kollaseid ja sinakaid värvusvorme.",
+      "cap": "Kübar on 2–5 cm lai. See on tavaliselt lilla, heledama, peaaegu valge servaga, sile ja hügrofaanne: kuivades levib hele ala keskelt. Niiskena on serv selgelt vöödiline (striaatne). Noored kübarad on kellukjad; küpsed lamenavad kerge kühmuga ja serv võib üles pöörduda. Esineb ka valgeid, kollaseid ja sinakaid värvusvorme.",
+      "hymenium": "Eoslehekesed on kinnitunud või veidi alanevad. Need on tihedad ja kahvatuhallid kerge lilla varjundiga.",
+      "stipe": "Jalg on 4–8 cm pikk. See on 0,3–0,8 cm jäme, sile, hallikaslila, ühtlase jämedusega (ei ahene), sageli veidi keerdunud ja õõnes, tüvel mõne valge karvakesega. Rõngast ega volvat ei ole.",
+      "flesh": "Liha on õhuke ja kahvatult lillakashall. Muljumisel on tal tugev rediselõhn ja kerge redisemaitse.",
+      "sporePrint": "Eospulber on valge. Eosed mõõdavad 6–9 × 3–4 µm.",
+      "habitat": "See kasvab saprotroofselt leht- ja okasmetsade varises, harvemini avatud rohumaadel. Viljakehad ilmuvad juulist novembrini.",
+      "uses": "First Nature märgib, et see liik sisaldab mürki muskariini, ehkki madalates kontsentratsioonides, ning käsitab seda mittesöödava ja potentsiaalselt mürgise seenena. nahuby.sk käsitab seda mürgisena. botany.cz ja myko.cz käsitavad seda muskariini tõttu nõrgalt või kergelt mürgisena. Siin käsitame seda mürgisena.",
+      "confusion": "Mycena rosea on tüüpiliselt suurem ja jässakam, roosa kübaraga ja ilma violetsete toonideta. Laccaria amethystina on üleni sügavvioletne, paksude, hõredate eoslehekeste ja kiulise jalaga. Lepista nuda on palju suurem ja lihakam, violetsete eoslehekeste ja mugulja jalaga.",
+      "notes": "Lilla (või muud värvi), hügrofaanne, vöödiline kübar, tihedad kahvatuhallid eoslehekesed lilla varjundiga, sale ühtlase jämedusega õõnes jalg ilma rõngata ning tugev rediselõhn on kõige kasulikumad välitunnused.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "Lilla mütsik"
+    },
+    "fa": {
+      "description": "قارچی خاکزی و تیغه‌دار که به‌صورت گندروی در بستر برگ یا سوزن جنگل‌های پهن‌برگ و سوزنی‌برگ می‌روید و کمتر در چمنزارها دیده می‌شود. در اروپا گسترده است. شکل معمول کلاهی یاسی با حاشیهٔ رنگ‌پریده‌تر و نازک‌خط‌دار، ساقه‌ای باریک و یکنواخت، و بوی تند تربچه دارد. شکل‌های رنگی سفید، زرد و مایل به آبی نیز دیده می‌شوند.",
+      "cap": "قطر کلاه 2–5 cm است. معمولاً یاسی است، با حاشیه‌ای رنگ‌پریده‌تر و تقریباً سفید، صاف و نم‌رنگی: با خشک شدن ناحیه‌ای رنگ‌پریده از مرکز گسترش می‌یابد. در حالت مرطوب حاشیه به‌روشنی خط‌دار (ستریات) است. کلاه‌های جوان زنگی‌شکل‌اند؛ کلاه‌های بالغ با برآمدگی خفیفی پهن می‌شوند و حاشیه ممکن است بالا بیاید. شکل‌های رنگی سفید، زرد و مایل به آبی نیز دیده می‌شوند.",
+      "hymenium": "تیغه‌ها چسبیده یا اندکی پایین‌رونده‌اند. متراکم و خاکستری کم‌رنگ با ته رنگ یاسی خفیف هستند.",
+      "stipe": "ساقه 4–8 cm طول دارد. ضخامت آن 0,3–0,8 cm است، صاف، خاکستری-یاسی، یکنواخت (باریک نمی‌شود)، اغلب اندکی پیچ‌خورده و توخالی، با چند تار سفید در قاعده. حلقه و ولو وجود ندارد.",
+      "flesh": "گوشت نازک و خاکستری یاسی کم‌رنگ است. هنگام له شدن بوی تند تربچه و طعم ملایم تربچه دارد.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها 6–9 × 3–4 µm اندازه دارند.",
+      "habitat": "به‌صورت گندروی در بستر جنگل‌های پهن‌برگ و سوزنی‌برگ می‌روید و کمتر در چمنزارهای باز دیده می‌شود. اندام‌های بارده از ژوئیه تا نوامبر ظاهر می‌شوند.",
+      "uses": "First Nature ثبت می‌کند که این گونه دارای سم موسکارین است، هرچند در غلظت‌های پایین، و آن را غیرخوراکی و بالقوه سمی می‌داند. nahuby.sk آن را سمی می‌داند. botany.cz و myko.cz به‌خاطر موسکارین آن را به‌طور ضعیف یا خفیف سمی می‌دانند. در اینجا به‌عنوان سمی تلقی می‌شود.",
+      "confusion": "Mycena rosea معمولاً بزرگ‌تر و تنومندتر است، با کلاهی صورتی و بدون ته رنگ بنفش. Laccaria amethystina سراسر بنفش تیره است، با تیغه‌های ضخیم و فاصله‌دار و ساقه‌ای فیبری. Lepista nuda بسیار بزرگ‌تر و گوشتی‌تر است، با تیغه‌های بنفش و ساقه‌ای حبابی.",
+      "notes": "کلاه یاسی (یا به رنگی دیگر)، نم‌رنگی و خط‌دار، تیغه‌های متراکم خاکستری کم‌رنگ با ته رنگ یاسی، ساقهٔ باریک یکنواخت توخالی بدون حلقه، و بوی تند تربچه مفیدترین نشانه‌های میدانی هستند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Maassa kasvava helttasieni, joka elää saprotrofisesti lehti- tai neulaskarikkeessa lehti- ja havumetsissä, harvemmin nurmikoilla. Se on laajalti levinnyt Euroopassa. Tyypillisessä muodossa on lila lakki, jonka reuna on vaaleampi ja hienosti uurteinen, hoikka tasapaksu jalka ja voimakas retikan haju. Myös valkoisia, keltaisia ja sinertäviä värimuotoja esiintyy.",
+      "cap": "Lakin halkaisija on 2–5 cm. Se on tavallisesti lila, vaaleamman, lähes valkoisen reunan kera, sileä ja hygrofaaninen: kuivuessaan vaalea alue leviää keskustasta. Kostea reuna on selvästi uurteinen (striaattinen). Nuoret lakit ovat kellomaisia; kypsät litistyvät pienen kuhmun kera, ja reuna voi kääntyä ylöspäin. Myös valkoisia, keltaisia ja sinertäviä värimuotoja esiintyy.",
+      "hymenium": "Heltat ovat kiinnittyneet tai hieman johteiset. Ne ovat tiheät ja vaaleanharmaat heikon lilan sävyn kera.",
+      "stipe": "Jalka on 4–8 cm pitkä. Se on 0,3–0,8 cm paksu, sileä, harmaanlila, tasapaksu (ei kapeneva), usein hieman kiertynyt ja ontto, tyvellä muutamia valkoisia karvoja. Renkasta ja tuppea ei ole.",
+      "flesh": "Malto on ohutta ja vaalean lilanharmaata. Puristettaessa sillä on voimakas retikan haju ja heikko retikan maku.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat 6–9 × 3–4 µm.",
+      "habitat": "Se kasvaa saprotrofisesti lehti- ja havumetsien karikkeessa, harvemmin avoimilla nurmilla. Itiöemät ilmestyvät heinäkuusta marraskuuhun.",
+      "uses": "First Nature ilmoittaa, että tämä laji sisältää myrkkyä muskariinia, tosin alhaisina pitoisuuksina, ja pitää sitä syömäkelvottomana ja mahdollisesti myrkyllisenä. nahuby.sk pitää sitä myrkyllisenä. botany.cz ja myko.cz pitävät sitä muskariinin vuoksi heikosti tai lievästi myrkyllisenä. Tässä se esitetään myrkyllisenä.",
+      "confusion": "Mycena rosea on tyypillisesti kookkaampi ja tanakampi, ruusunpunainen lakki ilman violetteja sävyjä. Laccaria amethystina on kauttaaltaan syvänvioletti, paksut harvat heltat ja säikeinen jalka. Lepista nuda on paljon kookkaampi ja maltoisampi, violetit heltat ja mukulamainen jalka.",
+      "notes": "Lila (tai muuten värinen), hygrofaaninen, uurteinen lakki, tiheät vaaleanharmaat heltat lilan sävyn kera, hoikka tasapaksu ontto jalka ilman rengasta sekä voimakas retikan haju ovat hyödyllisimpiä tuntomerkkejä maastossa.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "sinipunahiippo"
+    },
+    "fr": {
+      "description": "Un champignon terrestre à lames, qui pousse en saprotrophe dans la litière de feuilles ou d’aiguilles des forêts de feuillus et de conifères, plus rarement dans les pelouses. Il est largement répandu en Europe. La forme typique a un chapeau lilas à marge plus pâle, finement striée, un stipe grêle et cylindrique, et une forte odeur de radis. Des formes blanches, jaunes et bleuâtres existent aussi.",
+      "cap": "Le chapeau mesure 2–5 cm de diamètre. Il est habituellement lilas, avec une marge plus pâle, presque blanche, lisse et hygrophane : en séchant, une zone pâle s’étend depuis le centre. À l’état humide, la marge est distinctement striée. Les jeunes chapeaux sont campanulés ; les chapeaux matures s’aplatissent avec un léger umbo, et la marge peut se relever. Des formes blanches, jaunes et bleuâtres existent aussi.",
+      "hymenium": "Les lames sont adnées ou légèrement décurrentes. Elles sont serrées et gris pâle, avec une légère teinte lilas.",
+      "stipe": "Le stipe mesure 4–8 cm de long. Il fait 0,3–0,8 cm d’épaisseur, est lisse, gris-lilas, cylindrique (non atténué), souvent un peu torsadé et creux, avec quelques poils blancs à la base. Il n’y a ni anneau ni volve.",
+      "flesh": "La chair est mince et d’un gris-lilas pâle. Écrasée, elle a une forte odeur de radis et une légère saveur de radis.",
+      "sporePrint": "La sporée est blanche. Les spores mesurent 6–9 × 3–4 µm.",
+      "habitat": "Il pousse en saprotrophe dans la litière des forêts de feuillus et de conifères, plus rarement dans les pelouses ouvertes. Les sporophores apparaissent de juillet à novembre.",
+      "uses": "First Nature indique que cette espèce contient la toxine muscarine, bien qu’à de faibles concentrations, et la considère comme non comestible et potentiellement toxique. nahuby.sk la considère comme toxique. botany.cz et myko.cz la considèrent comme faiblement ou légèrement toxique en raison de la muscarine. Elle est ici traitée comme toxique.",
+      "confusion": "Mycena rosea est typiquement plus grande et plus trapue, avec un chapeau rose et sans tons violets. Laccaria amethystina est entièrement d’un violet profond, avec des lames épaisses et espacées et un stipe fibreux. Lepista nuda est beaucoup plus grande et charnue, avec des lames violettes et un stipe bulbeux.",
+      "notes": "Le chapeau lilas (ou autrement coloré), hygrophane et strié, les lames serrées gris pâle à teinte lilas, le stipe grêle, cylindrique et creux sans anneau, et la forte odeur de radis sont les caractères de terrain les plus utiles.",
+      "names": [
+        "Mycène pure"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "Mycène pur"
+    },
+    "he": {
+      "description": "פטריית לוחיות קרקעית הגדלה באופן ספרוטרופי בריפוד עלים או מחטים של יערות רחבי-עלים ומחטניים, ולעיתים רחוקות יותר בדשא. היא נפוצה באירופה. לצורה הטיפוסית כיפה בצבע לילך עם שוליים חיוורים יותר ומפוספסים דק, רגל דקה ואחידה, וריח חזק של צנון. מופיעות גם צורות בצבע לבן, צהוב וכחלחל.",
+      "cap": "הכיפה ברוחב 2–5 cm. בדרך כלל היא בצבע לילך, עם שוליים חיוורים יותר, כמעט לבנים, חלקה והיגרופנית: בעת הייבוש מתפשט אזור חיוור מן המרכז. בלחות השוליים מפוספסים בבירור. כיפות צעירות דמויות פעמון; כיפות בשלות משתטחות עם גבשושית קלה, והשוליים עשויים להתרומם. מופיעות גם צורות בצבע לבן, צהוב וכחלחל.",
+      "hymenium": "הלוחיות צמודות או יורדות מעט. הן צפופות ואפורות-חיוורות עם גוון לילך קל.",
+      "stipe": "אורכה של הרגל 4–8 cm. עובייה 0,3–0,8 cm, היא חלקה, אפורה-לילך, אחידה (אינה מתחדדת), לעיתים קרובות מעט מפותלת וחלולה, עם מספר שערות לבנות בבסיס. אין טבעת ואין וולווה.",
+      "flesh": "הבשר דק ואפור-לילך חיוור. בלחיצה יש לו ריח חזק של צנון וטעם קל של צנון.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים הם 6–9 × 3–4 µm.",
+      "habitat": "היא גדלה באופן ספרוטרופי בריפוד של יערות רחבי-עלים ומחטניים, ולעיתים רחוקות יותר בדשא פתוח. גופי הפרי מופיעים מיולי עד נובמבר.",
+      "uses": "First Nature מציין שמין זה מכיל את הרעלן מוסקרין, אף כי בריכוזים נמוכים, ומתייחס אליו כאל בלתי אכיל ועלול להיות רעיל. nahuby.sk מתייחס אליו כאל רעיל. botany.cz ו-myko.cz מתייחסים אליו כאל רעיל באופן חלש או מתון בגלל המוסקרין. כאן הוא מטופל כרעיל.",
+      "confusion": "Mycena rosea גדולה ושמנמנה יותר בדרך כלל, עם כיפה ורודה וללא גוונים סגולים. Laccaria amethystina סגולה עמוקה לכל אורכה, עם לוחיות עבות ומרווחות ורגל סיבית. Lepista nuda גדולה ובשרנית בהרבה, עם לוחיות סגולות ורגל בולבוסית.",
+      "notes": "הכיפה הלילך (או בצבע אחר), ההיגרופנית והמפוספסת, הלוחיות הצפופות האפורות-חיוורות עם גוון לילך, הרגל הדקה האחידה והחלולה בלי טבעת, וריח הצנון החזק הם סימני השדה המועילים ביותר.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "פטרה ריחנית"
+    },
+    "hi": {
+      "description": "एक स्थलीय, गिलदार कवक जो चौड़ी-पत्ती और शंकुधारी वनों की पत्ती या सुई की गिरहट में सैप्रोट्रॉफ़ रूप से उगता है, और कम अक्सर घास के मैदानों में। यह यूरोप में व्यापक है। ठेठ रूप में हल्के, महीन धारीदार किनारे वाला बैंजनी-गुलाबी टोपी, पतला समान डंठल, और मूली की तेज़ गंध होती है। सफेद, पीले और नीलाभ रंग रूप भी आते हैं।",
+      "cap": "टोपी 2–5 cm चौड़ी होती है। यह आमतौर पर बैंजनी-गुलाबी होती है, जिसके किनारे अधिक फीके, लगभग सफेद होते हैं, चिकनी और हाइग्रोफ़ेनास: सूखने पर बीच से एक फीका क्षेत्र फैलता है। नम होने पर किनारा स्पष्ट रूप से धारीदार होता है। युवा टोपियाँ घंटाकार होती हैं; परिपक्व टोपियाँ हल्के उभार के साथ चपटी हो जाती हैं, और किनारा ऊपर उठ सकता है। सफेद, पीले और नीलाभ रंग रूप भी आते हैं।",
+      "hymenium": "गिल्स सटे हुए या थोड़े नीचे की ओर उतरते हुए होते हैं। वे घने होते हैं और हल्के धूसर रंग के होते हैं, जिन पर हल्की बैंजनी आभा होती है।",
+      "stipe": "डंठल 4–8 cm लंबा होता है। यह 0.3–0.8 cm मोटा, चिकना, धूसर-बैंजनी, समान मोटाई का (पतला होता हुआ नहीं), अक्सर थोड़ा मुड़ा और खोखला होता है, आधार पर कुछ सफेद बालों के साथ। न वलय है और न वॉल्वा।",
+      "flesh": "मांस पतला और फीका बैंजनी-धूसर होता है। कुचलने पर इसमें मूली की तेज़ गंध और मूली का हल्का स्वाद होता है।",
+      "sporePrint": "बीजाणु चित्र सफेद होता है। बीजाणु 6–9 × 3–4 µm के होते हैं।",
+      "habitat": "यह चौड़ी-पत्ती और शंकुधारी वनों की गिरहट में सैप्रोट्रॉफ़ रूप से उगता है, और कम अक्सर खुले घास के मैदानों में। फलकाय जुलाई से नवंबर तक प्रकट होते हैं।",
+      "uses": "First Nature दर्ज करता है कि इस जाति में विष मस्कारिन होता है, यद्यपि कम सांद्रता में, और इसे अखाद्य तथा संभावित रूप से विषैला मानता है। nahuby.sk इसे विषैला मानता है। botany.cz और myko.cz मस्कारिन के कारण इसे दुर्बल या हल्का विषैला मानते हैं। यहाँ इसे विषैला माना गया है।",
+      "confusion": "Mycena rosea आमतौर पर बड़ी और गठीली होती है, गुलाबी टोपी के साथ और बिना बैंगनी रंगों के। Laccaria amethystina पूरी तरह गहरी बैंगनी होती है, मोटी, दूर-दूर गिल्स और रेशेदार डंठल के साथ। Lepista nuda बहुत बड़ी और अधिक माँसल होती है, बैंगनी गिल्स और बल्बनुमा डंठल के साथ।",
+      "notes": "बैंजनी-गुलाबी (या अन्य रंग की), हाइग्रोफ़ेनास, धारीदार टोपी, हल्की बैंजनी आभा वाली घनी फीकी धूसर गिल्स, बिना वलय का पतला समान खोखला डंठल, और मूली की तेज़ गंध सबसे सहायक क्षेत्रीय लक्षण हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Kopnena listićava gljiva koja raste saprotrofno u lisnatom ili četinarskom opadu lisnatih i četinarskih šuma, a rjeđe na travnatim površinama. Rasprostranjena je u Europi. Tipični oblik ima ljubičastoružičasti klobuk sa svjetlijim, fino prugastim rubom, vitak ravan stručak i jak miris rotkvice. Pojavljuju se i bijeli, žuti i plavičasti oblici boje.",
+      "cap": "Klobuk mjeri 2–5 cm. Obično je ljubičastoružičast, sa svjetlijim, gotovo bijelim rubom, gladak i higrofanan: dok se suši, blijedo područje širi se od sredine. Dok je vlažan, rub je jasno prugast (strijatan). Mladi klobuci su zvonoliki; zreli se spljošte s niskim humkom, a rub se može podići. Pojavljuju se i bijeli, žuti i plavičasti oblici boje.",
+      "hymenium": "Listići su pričvršćeni ili blago silazni. Gusti su i blijedosivi sa slabim ljubičastim tonom.",
+      "stipe": "Stručak je dug 4–8 cm. Debljine je 0,3–0,8 cm, gladak, sivkastoljubičast, ravan (ne suzuje se), često malo uvijen i šupalj, s nekoliko bijelih dlačica pri dnu. Nema prstena ni ovoja pri dnu.",
+      "flesh": "Meso je tanko i blijedoljubičastosivo. Kad se zgnječi, ima jak miris rotkvice i slab okus rotkvice.",
+      "sporePrint": "Otisak spora je bijel. Spore mjere 6–9 × 3–4 µm.",
+      "habitat": "Raste saprotrofno u prostirci lisnatih i četinarskih šuma, a rjeđe na otvorenim travnatim površinama. Plodišta se pojavljuju od srpnja do studenoga.",
+      "uses": "First Nature navodi da ova vrsta sadrži toksin muskarin, iako u niskim koncentracijama, i smatra je nejestivom te potencijalno otrovnom. nahuby.sk je smatra otrovnom. botany.cz i myko.cz smatraju je slabo ili umjereno otrovnom zbog muskarina. Ovdje je navodimo kao otrovnu.",
+      "confusion": "Mycena rosea tipično je veća i zdepastija, s ružičastim klobukom i bez ljubičastih tonova. Laccaria amethystina je cijela duboko ljubičasta, s debelim, rijetkim listićima i vlaknastim stručkom. Lepista nuda je znatno veća i mesnatija, s ljubičastim listićima i gomoljastim stručkom.",
+      "notes": "Ljubičastoružičasti (ili drugačije obojeni), higrofanan, prugasti klobuk, gusti blijedosivi listići s ljubičastim tonom, vitak ravan šupalj stručak bez prstena i jak miris rotkvice najkorisnija su terenska obilježja.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Talajlakó lemezes gomba, amely szaprotróf módon nő lombos és tűlevelű erdők avarjában, ritkábban gyepes területeken. Európában széles körben elterjedt. A tipikus alak lilás kalapú, halványabb, finoman bordázott széllel, karcsú, egyenletes vastagságú tönkkel és erős retekillattal. Fehér, sárga és kékes színváltozatok is előfordulnak.",
+      "cap": "A kalap 2–5 cm széles. Rendszerint lilás, halványabb, majdnem fehér széllel, sima és higrofán: száradáskor a középtől halvány zóna terjed kifelé. Nedvesen a szél jól láthatóan bordázott (striátus). A fiatal kalapok harang alakúak; az érettek enyhe púppal ellaposodnak, és a szél felkunkorodhat. Fehér, sárga és kékes színváltozatok is előfordulnak.",
+      "hymenium": "A lemezek tönkhöz nőttek vagy enyhén lefutók. Sűrűek és halványszürkék, enyhe lilás árnyalattal.",
+      "stipe": "A tönk 4–8 cm hosszú. 0,3–0,8 cm vastag, sima, szürkéslilás, egyenletes vastagságú (nem vékonyodik), gyakran kissé csavarodott és üreges, a tövén néhány fehér szőrszállal. Nincs gallérja és nincs bocskora.",
+      "flesh": "A hús vékony, halvány lilásszürke. Összenyomva erős retekillata és enyhe retekíze van.",
+      "sporePrint": "A spórapor fehér. A spórák 6–9 × 3–4 µm-esek.",
+      "habitat": "Szaprotróf módon nő lombos és tűlevelű erdők avarjában, ritkábban nyílt gyepes területeken. A termőtestek júliustól novemberig jelennek meg.",
+      "uses": "A First Nature szerint ez a faj muszkarin mérget tartalmaz, bár alacsony koncentrációban, és ehetetlennek, valamint potenciálisan mérgezőnek tekinti. A nahuby.sk mérgezőnek tekinti. A botany.cz és a myko.cz a muszkarin miatt gyengén vagy enyhén mérgezőnek tartja. Itt mérgezőként kezeljük.",
+      "confusion": "A Mycena rosea tipikusan nagyobb és zömökebb, rózsaszín kalappal, ibolyás tónusok nélkül. A Laccaria amethystina végig mélyibolya, vastag, ritkás lemezekkel és rostos tönkkel. A Lepista nuda jóval nagyobb és húsosabb, ibolyás lemezekkel és gumós tönkkel.",
+      "notes": "A lilás (vagy más színű), higrofán, bordázott kalap, a sűrű halványszürke lemezek lilás árnyalattal, a karcsú, egyenletes vastagságú, üreges, gallér nélküli tönk és az erős retekillat a leghasznosabb terepi bélyegek.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "Retekszagú kígyógomba"
+    },
+    "id": {
+      "description": "Jamur darat berinsang yang tumbuh secara saprotrof pada seresah daun atau jarum di hutan berdaun lebar dan hutan konifer, dan lebih jarang di padang rumput. Jenis ini tersebar luas di Eropa. Bentuk khasnya memiliki tudung ungu-muda dengan tepi yang lebih pucat dan berstria halus, batang ramping yang merata, dan bau lobak yang kuat. Bentuk warna putih, kuning, dan kebiruan juga muncul.",
+      "cap": "Tudung berukuran 2–5 cm. Biasanya ungu-muda, dengan tepi yang lebih pucat, hampir putih, halus, dan higrofan: saat mengering, daerah pucat menyebar dari pusat. Ketika basah, tepi jelas berstria. Tudung muda berbentuk lonceng; tudung dewasa merata dengan umbo kecil, dan tepinya dapat terangkat. Bentuk warna putih, kuning, dan kebiruan juga muncul.",
+      "hymenium": "Insang melekat atau sedikit menurun. Insang rapat dan abu-abu pucat dengan sedikit rona ungu-muda.",
+      "stipe": "Batang panjangnya 4–8 cm. Tebalnya 0,3–0,8 cm, halus, abu-ungu, merata (tidak meruncing), sering sedikit terpuntir dan berongga, dengan beberapa rambut putih di pangkal. Tidak ada cincin dan tidak ada volva.",
+      "flesh": "Daging tipis dan abu-ungu pucat. Ketika diremas berbau lobak yang kuat dan berasa lobak yang ringan.",
+      "sporePrint": "Cetakan spora berwarna putih. Spora berukuran 6–9 × 3–4 µm.",
+      "habitat": "Tumbuh secara saprotrof pada seresah hutan berdaun lebar dan hutan konifer, dan lebih jarang di padang rumput terbuka. Tubuh buah muncul dari Juli hingga November.",
+      "uses": "First Nature mencatat bahwa spesies ini mengandung toksin muskarin, meski dalam konsentrasi rendah, dan memperlakukannya sebagai tidak dapat dimakan serta berpotensi beracun. nahuby.sk memperlakukannya sebagai beracun. botany.cz dan myko.cz memperlakukannya sebagai beracun lemah atau ringan karena muskarin. Di sini spesies ini diperlakukan sebagai beracun.",
+      "confusion": "Mycena rosea biasanya lebih besar dan lebih kekar, dengan tudung merah muda dan tanpa nada ungu. Laccaria amethystina ungu tua di seluruh bagiannya, dengan insang tebal dan jarang serta batang berserat. Lepista nuda jauh lebih besar dan lebih berdaging, dengan insang ungu dan batang membengkak.",
+      "notes": "Tudung ungu-muda (atau berwarna lain) yang higrofan dan berstria, insang rapat abu-abu pucat berona ungu-muda, batang ramping merata berongga tanpa cincin, dan bau lobak yang kuat adalah ciri lapangan yang paling membantu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo terrestre a lamelle che cresce saprotrofo nella lettiera di foglie o di aghi di boschi di latifoglie e di conifere, e più raramente nei prati. È ampiamente diffuso in Europa. La forma tipica ha un cappello lilla con il margine più chiaro, finemente striato, un gambo sottile e cilindrico, e un forte odore di ravanello. Esistono anche forme bianche, gialle e bluastre.",
+      "cap": "Il cappello misura 2–5 cm di diametro. È di solito lilla, con il margine più chiaro, quasi bianco, liscio e igrofano: essiccandosi, una zona chiara si estende dal centro. Da umido il margine è distintamente striato. I cappelli giovani sono campanulati; quelli maturi si appiattiscono con un leggero umbone, e il margine può sollevarsi. Esistono anche forme bianche, gialle e bluastre.",
+      "hymenium": "Le lamelle sono adnate o lievemente decorrenti. Sono fitte e grigio chiare, con una lieve tinta lilla.",
+      "stipe": "Il gambo è lungo 4–8 cm. È spesso 0,3–0,8 cm, liscio, grigio-lilla, cilindrico (non attenuato), spesso un po’ ritorto e cavo, con alcuni peli bianchi alla base. Non c’è anello né volva.",
+      "flesh": "La carne è sottile e di un grigio-lilla pallido. Quando viene schiacciata ha un forte odore di ravanello e un lieve sapore di ravanello.",
+      "sporePrint": "La sporata è bianca. Le spore misurano 6–9 × 3–4 µm.",
+      "habitat": "Cresce saprotrofo nella lettiera di boschi di latifoglie e di conifere, e più raramente in prati aperti. I corpi fruttiferi compaiono da luglio a novembre.",
+      "uses": "First Nature indica che questa specie contiene la tossina muscarina, seppure a basse concentrazioni, e la considera non commestibile e potenzialmente velenosa. nahuby.sk la considera velenosa. botany.cz e myko.cz la considerano debolmente o lievemente velenosa a causa della muscarina. Qui è trattata come velenosa.",
+      "confusion": "Mycena rosea è tipicamente più grande e più tozza, con un cappello rosa e senza toni violetti. Laccaria amethystina è interamente di un violetto intenso, con lamelle spesse e distanti e un gambo fibroso. Lepista nuda è molto più grande e carnosa, con lamelle violette e un gambo bulboso.",
+      "notes": "Il cappello lilla (o di altro colore), igrofano e striato, le lamelle fitte grigio chiare con tinta lilla, il gambo sottile, cilindrico e cavo senza anello, e il forte odore di ravanello sono i caratteri di campo più utili.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "広葉樹林および針葉樹林の落ち葉や針葉のリターに腐生し、草地ではよりまれに見られる地上性のひだのあるきのこ。ヨーロッパに広く分布する。典型的な型は、より淡色で細かく条線のある縁を持つライラック色の傘、細く均一な柄、強い大根のような匂いをもつ。白色・黄色・青みがかった色型も現れる。",
+      "cap": "傘の径は 2–5 cm。通常はライラック色で、縁はより淡くほとんど白く、平滑で吸湿性（ハイグロファナス）である。乾くと中心から淡色部が広がる。湿っているとき縁は明瞭に条線がある。若い傘は鐘形、成熟するとわずかな中央突起を残して平らになり、縁が反り返ることがある。白色・黄色・青みがかった色型も現れる。",
+      "hymenium": "ひだは直生またはわずかに垂生する。密で、わずかにライラック色を帯びた淡灰色である。",
+      "stipe": "柄の長さは 4–8 cm。太さは 0.3–0.8 cm で、平滑、灰ライラック色、均一（先細りしない）、しばしばわずかにねじれて中空で、基部に白い毛が少しある。つばもつぼもない。",
+      "flesh": "肉は薄く、淡いライラック灰色である。つぶすと強い大根のような匂いと、わずかな大根のような味がある。",
+      "sporePrint": "胞子紋は白色。胞子は 6–9 × 3–4 µm。",
+      "habitat": "広葉樹林および針葉樹林のリターに腐生し、開けた草地ではよりまれに見られる。子実体は七月から十一月に発生する。",
+      "uses": "First Nature は、本種が低濃度ではあるが毒素ムスカリンを含むとし、食用に適さず有毒となり得ると扱う。nahuby.sk は有毒とする。botany.cz と myko.cz はムスカリンのため弱毒性または軽度の有毒とする。ここでは有毒として扱う。",
+      "confusion": "Mycena rosea は通常より大きくがっしりしており、バラ色の傘をもち、紫の色調を欠く。Laccaria amethystina は全体が深い紫色で、厚く疎らなひだと繊維質の柄をもつ。Lepista nuda ははるかに大きく肉厚で、紫色のひだと球状に膨らんだ柄をもつ。",
+      "notes": "ライラック色（または他の色）で吸湿性・条線のある傘、わずかにライラック色を帯びた密な淡灰色のひだ、つばのない細く均一な中空の柄、強い大根のような匂いが、最も役立つ野外の特徴である。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "サクラタケ"
+    },
+    "ko": {
+      "description": "활엽수림과 침엽수림의 낙엽 또는 침엽 낙엽층에서 부생하고, 초지에서는 덜 흔히 나타나는 지생성 주름버섯이다. 유럽에 널리 분포한다. 전형적인 형은 더 옅고 가늘게 줄이 있는 가장자리를 지닌 라일락색 갓, 가늘고 고른 대, 강한 무 냄새를 지닌다. 흰색, 노란색, 푸른빛이 도는 색깔 형도 나타난다.",
+      "cap": "갓의 너비는 2–5 cm이다. 보통 라일락색이며, 가장자리는 더 옅어 거의 하얗고, 매끄럽고 흡습성이다. 마르면 중심에서부터 옅은 부분이 퍼진다. 젖어 있을 때 가장자리는 뚜렷이 줄이 있다. 어린 갓은 종 모양이고, 성숙하면 얕은 볼록을 남기며 편평해지고 가장자리가 위를 향할 수 있다. 흰색, 노란색, 푸른빛이 도는 색깔 형도 나타난다.",
+      "hymenium": "주름은 붙은형이거나 약간 내린형이다. 촘촘하고 연한 회색이며 약한 라일락 기가 돈다.",
+      "stipe": "대의 길이는 4–8 cm이다. 굵기는 0.3–0.8 cm이며, 매끄럽고 회라일락색이며 굵기가 고르고(가늘어지지 않으며), 흔히 약간 비틀리고 속이 비어 있으며, 밑동에 흰 털이 조금 있다. 고리와 대주머니는 없다.",
+      "flesh": "살은 얇고 옅은 라일락회색이다. 짓누르면 강한 무 냄새와 약한 무 맛이 난다.",
+      "sporePrint": "포자무늬는 흰색이다. 포자는 6–9 × 3–4 µm이다.",
+      "habitat": "활엽수림과 침엽수림의 낙엽층에서 부생하며, 열린 초지에서는 덜 흔하다. 자실체는 칠월부터 십일월까지 발생한다.",
+      "uses": "First Nature는 이 종이 낮은 농도이긴 하나 독소 무스카린을 지니며, 식용에 부적합하고 독성이 있을 수 있다고 본다. nahuby.sk는 유독하다고 본다. botany.cz와 myko.cz는 무스카린 때문에 약독 또는 가벼운 독성이 있다고 본다. 여기에서는 유독한 것으로 다룬다.",
+      "confusion": "Mycena rosea는 보통 더 크고 튼튼하며, 장밋빛 갓을 지니고 보라색 톤이 없다. Laccaria amethystina는 전체가 짙은 보라색이며, 두껍고 성긴 주름과 섬유질의 대를 지닌다. Lepista nuda는 훨씬 크고 육질이 많으며, 보라색 주름과 구근형의 대를 지닌다.",
+      "notes": "라일락색(또는 다른 색)의 흡습성이고 줄이 있는 갓, 약한 라일락 기가 도는 촘촘한 연한 회색 주름, 고리 없이 가늘고 고르며 속이 빈 대, 강한 무 냄새가 가장 유용한 야외 특징이다.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "맑은애주름버섯"
+    },
+    "lt": {
+      "description": "Dirvožemyje augantis lapelinį hymenoforą turintis grybas, saprotrofiškai augantis lapuočių ir spygliuočių miškų lapų ar spyglių paklotėje, rečiau pievose. Jis plačiai paplitęs Europoje. Tipinė forma turi alyvinę kepurėlę su šviesesniu, smulkiai raukšlėtu kraštu, ploną lygų kotą ir stiprų ridikėlių kvapą. Pasitaiko ir baltų, geltonų bei melsvų spalvinių formų.",
+      "cap": "Kepurėlė yra 2–5 cm skersmens. Paprastai ji alyvinė, su šviesesniu, beveik baltu kraštu, lygi ir higrofaninė: džiūdama nuo centro sklinda šviesi zona. Drėgna būdama kraštas aiškiai raukšlėtas (strijuotas). Jaunos kepurėlės yra varpelio pavidalo; brandžios suplokštėja su nedideliu gumburėliu, o kraštas gali pakilti. Pasitaiko ir baltų, geltonų bei melsvų spalvinių formų.",
+      "hymenium": "Lapeliai yra priaugtiniai arba truputį nuaugtiniai. Jie tankūs ir blyškiai pilki, su silpnu alyviniu atspalviu.",
+      "stipe": "Kotas yra 4–8 cm ilgio. Jis 0,3–0,8 cm storio, lygus, pilkai alyvinis, lygaus storio (nesiaurėjantis), dažnai šiek tiek susisukęs ir tuščiaviduris, prie pagrindo su keliais baltais plaukeliais. Žiedo ir makšties nėra.",
+      "flesh": "Mėsa plona ir blyškiai alyviškai pilka. Sutraiškyta stipriai kvepia ridikėliais ir silpnai jais skonėja.",
+      "sporePrint": "Sporų milteliai balti. Sporos yra 6–9 × 3–4 µm.",
+      "habitat": "Auga saprotrofiškai lapuočių ir spygliuočių miškų paklotėje, rečiau atvirose pievose. Vaisiakūniai pasirodo nuo liepos iki lapkričio.",
+      "uses": "First Nature nurodo, kad ši rūšis turi toksino muskarino, nors ir mažomis koncentracijomis, ir laiko ją nevalgia bei potencialiai nuodinga. nahuby.sk laiko ją nuodinga. botany.cz ir myko.cz dėl muskarino laiko ją silpnai arba nestipriai nuodinga. Čia ji pateikiama kaip nuodinga.",
+      "confusion": "Mycena rosea paprastai yra didesnė ir storesnė, su rožine kepurėle ir be violetinių atspalvių. Laccaria amethystina visa yra tamsiai violetinė, su storais, retais lapeliais ir pluoštiniu kotu. Lepista nuda yra gerokai didesnė ir mėsingesnė, su violetiniais lapeliais ir gumbiniu kotu.",
+      "notes": "Alyvinė (arba kitaip nuspalvinta), higrofaninė, raukšlėta kepurėlė, tankūs blyškiai pilki lapeliai su alyviniu atspalviu, plonas lygus tuščiaviduris kotas be žiedo ir stiprus ridikėlių kvapas yra naudingiausi požymiai gamtoje.",
+      "names": [
+        "Dvokiančioji šalmabudė"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "Dvokioji šalmabudė"
+    },
+    "lv": {
+      "description": "Sauszemes lapiņu sēne, kas saprotrofi aug lapu vai skuju koku mežu lapu vai skuju paklājē, retāk zālājos. Tā ir plaši izplatīta Eiropā. Tipiskajai formai ir lillā cepurīte ar gaišāku, smalki rievotu malu, tievs vienmērīga resnuma kātiņš un stipra redīsu smarža. Sastopamas arī baltas, dzeltenas un zilganas krāsu formas.",
+      "cap": "Cepurīte ir 2–5 cm plata. Parasti tā ir lillā, ar gaišāku, gandrīz baltu malu, gluda un higrofāna: žūstot no centra izplatās gaišs laukums. Mitra stāvoklī mala ir skaidri rievota (striāta). Jaunas cepurītes ir zvanveida; nobriedušas saplacinās ar nelielu pauguru, un mala var pacelties. Sastopamas arī baltas, dzeltenas un zilganas krāsu formas.",
+      "hymenium": "Lapiņas ir pieaugušas vai viegli nolaidenas. Tās ir blīvas un gaiši pelēkas ar vāju lillā nokrāsu.",
+      "stipe": "Kātiņš ir 4–8 cm garš. Tas ir 0,3–0,8 cm resns, gluds, pelēklillā, vienmērīga resnuma (nesašaurinās), bieži nedaudz saskruvis un dobs, pie pamatnes ar dažiem baltiem matiņiem. Nav gredzena un nav maksts.",
+      "flesh": "Mīkstums ir plāns un gaiši lillāpelēks. Saspiežot tam ir stipra redīsu smarža un viegla redīsu garša.",
+      "sporePrint": "Sporu pūderis ir balts. Sporas ir 6–9 × 3–4 µm.",
+      "habitat": "Tā aug saprotrofi lapu un skuju koku mežu paklājē, retāk atklātos zālājos. Augļķermeņi parādās no jūlija līdz novembrim.",
+      "uses": "First Nature norāda, ka šī suga satur toksīnu muskarīnu, kaut arī zemās koncentrācijās, un uzskata to par neēdamu un potenciāli indīgu. nahuby.sk to uzskata par indīgu. botany.cz un myko.cz muskarīna dēļ to uzskata par vāji vai viegli indīgu. Šeit tā ir uzskatīta par indīgu.",
+      "confusion": "Mycena rosea parasti ir lielāka un resnāka, ar rožainu cepurīti un bez violeti toņiem. Laccaria amethystina viscaur ir dziļi violeta, ar resnām, retām lapiņām un šķiedrainu kātiņu. Lepista nuda ir daudz lielāka un gaļīgāka, ar violetām lapiņām un bulbozu kātiņu.",
+      "notes": "Lillā (vai citādi krāsotā), higrofānā, rievotā cepurīte, blīvās gaiši pelēkās lapiņas ar lillā nokrāsu, tievais vienmērīga resnuma dobais kātiņš bez gredzena un stiprā redīsu smarža ir noderīgākās pazīmes dabā.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "Dzidrā sēntiņa"
+    },
+    "nl": {
+      "description": "Een terrestrische plaatjeszwam die saprotroof groeit in de blad- of naaldstrooisellaag van loof- en naaldbossen, en minder vaak in grasland. Hij is wijdverspreid in Europa. De typische vorm heeft een lila hoed met een blekere, fijn gestreepte rand, een slanke gelijkblijvende steel en een sterke radijsgeur. Er komen ook witte, gele en blauwachtige kleurvormen voor.",
+      "cap": "De hoed is 2–5 cm breed. Hij is gewoonlijk lila, met een blekere, bijna witte rand, glad en hygrofaan: bij het drogen spreidt een bleek gebied zich vanuit het centrum uit. Bij vocht is de rand duidelijk gestreept (striaat). Jonge hoeden zijn klokvormig; volwassen hoeden vlakken af met een lichte umbo, en de rand kan omhoog krullen. Er komen ook witte, gele en blauwachtige kleurvormen voor.",
+      "hymenium": "De lamellen zijn aangehecht of licht aflopend. Ze staan dicht opeen en zijn bleekgrijs met een lichte lila tint.",
+      "stipe": "De steel is 4–8 cm lang. Hij is 0,3–0,8 cm dik, glad, grijslila, gelijkblijvend (niet versmallend), vaak iets gedraaid en hol, met enkele witte haren aan de basis. Er is geen ring en geen volva.",
+      "flesh": "Het vlees is dun en bleek lilagrijs. Bij kneuzing heeft het een sterke radijsgeur en een lichte radijssmaak.",
+      "sporePrint": "De sporenafdruk is wit. De sporen meten 6–9 × 3–4 µm.",
+      "habitat": "Hij groeit saprotroof in het strooisel van loof- en naaldbossen, en minder vaak in open grasland. De vruchtlichamen verschijnen van juli tot november.",
+      "uses": "First Nature vermeldt dat deze soort het gif muscarine bevat, zij het in lage concentraties, en behandelt hem als oneetbaar en mogelijk giftig. nahuby.sk behandelt hem als giftig. botany.cz en myko.cz behandelen hem als zwak of mild giftig vanwege muscarine. Hier wordt hij als giftig behandeld.",
+      "confusion": "Mycena rosea is typisch groter en forser, met een rozerode hoed en zonder violette tonen. Laccaria amethystina is door en door diepviolet, met dikke, wijd uiteenstaande lamellen en een vezelige steel. Lepista nuda is veel groter en vleziger, met violette lamellen en een knobbelige steel.",
+      "notes": "De lila (of anders gekleurde), hygrofane, gestreepte hoed, de dicht opeenstaande bleekgrijze lamellen met lila tint, de slanke gelijkblijvende holle steel zonder ring en de sterke radijsgeur zijn de meest behulpzame veldkenmerken.",
+      "names": [
+        "Elfenschermpje"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "Gewoon elfenschermpje"
+    },
+    "no": {
+      "description": "En terrestrisk skivesopp som vokser saprotroft i løv- eller nålestrø i løv- og barskog, og sjeldnere på gressmark. Den er vidt utbredt i Europa. Den typiske formen har en lilla hatt med blekere, fint stripete rand, en slank jevntykk stilk og en sterk reddikduft. Det finnes også hvite, gule og blålige fargeformer.",
+      "cap": "Hatten er 2–5 cm bred. Den er vanligvis lilla, med blekere, nesten hvit rand, glatt og hygrofan: når den tørker, sprer et blekt område seg fra midten. I fuktig tilstand er randen tydelig stripete (striat). Unge hatter er klokkeformede; modne hatter flates ut med en svak pukkel, og randen kan bøye seg opp. Det finnes også hvite, gule og blålige fargeformer.",
+      "hymenium": "Skivene er festet eller svakt nedløpende. De står tett og er blekgrå med et svakt lilla preg.",
+      "stipe": "Stilken er 4–8 cm lang. Den er 0,3–0,8 cm tykk, glatt, grålilla, jevntykk (ikke avsmalnende), ofte litt vridd og hul, med noen hvite hår ved basis. Det er ingen ring og ingen volva.",
+      "flesh": "Kjøttet er tynt og blekt lillagrått. Ved knusing har det en sterk reddikduft og en svak reddiksmak.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene måler 6–9 × 3–4 µm.",
+      "habitat": "Den vokser saprotroft i strøet i løv- og barskog, og sjeldnere på åpen gressmark. Fruktlegemene kommer fra juli til november.",
+      "uses": "First Nature opplyser at denne arten inneholder giften muskarin, om enn i lave konsentrasjoner, og behandler den som uspiselig og potensielt giftig. nahuby.sk behandler den som giftig. botany.cz og myko.cz behandler den som svakt eller mildt giftig på grunn av muskarin. Her behandles den som giftig.",
+      "confusion": "Mycena rosea er typisk større og kraftigere, med en rosenrød hatt og uten fiolette toner. Laccaria amethystina er gjennomgående dypfiolett, med tykke, glisne skiver og en trådet stilk. Lepista nuda er mye større og kjøttfullere, med fiolette skiver og en knollformet stilk.",
+      "notes": "Den lilla (eller annerledes fargede), hygrofane, stripete hatten, de tette blekgrå skivene med lilla preg, den slanke jevntykk hule stilken uten ring og den sterke reddikduften er de mest nyttige feltkjennetegnene.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "reddikhette"
+    },
+    "pl": {
+      "description": "Naziemny grzyb blaszkowy, który rośnie saprotroficznie w ściółce liściastej lub iglastej lasów liściastych i iglastych, a rzadziej na trawiastych terenach. Jest szeroko rozpowszechniony w Europie. Typowa postać ma liliowy kapelusz z jaśniejszym, delikatnie prążkowanym brzegiem, smukły równy trzon i silny zapach rzodkiewki. Występują także białe, żółte i niebieskawe odmiany barwne.",
+      "cap": "Kapelusz ma 2–5 cm średnicy. Zwykle jest liliowy, z jaśniejszym, niemal białym brzegiem, gładki i higrofaniczny: podczas wysychania blady obszar rozchodzi się od środka. W wilgoci brzeg jest wyraźnie prążkowany (striowany). Młode kapelusze są dzwonkowate; dojrzałe spłaszczają się z niewielkim garbkiem, a brzeg może się podnosić. Występują także białe, żółte i niebieskawe odmiany barwne.",
+      "hymenium": "Blaszki są przyrośnięte lub nieznacznie zbiegające. Są gęste i bladoszare ze słabym liliowym odcieniem.",
+      "stipe": "Trzon ma 4–8 cm długości. Ma 0,3–0,8 cm grubości, jest gładki, szaroliliowy, równy (nie zwężający się), często lekko skręcony i pusty, z kilkoma białymi włoskami u podstawy. Nie ma pierścienia ani pochewki.",
+      "flesh": "Miąższ jest cienki i bladoliliowoszary. Po zgnieceniu ma silny zapach rzodkiewki i lekki smak rzodkiewki.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki mierzą 6–9 × 3–4 µm.",
+      "habitat": "Rośnie saprotroficznie w ściółce lasów liściastych i iglastych, a rzadziej na otwartych trawiastych terenach. Owocniki pojawiają się od lipca do listopada.",
+      "uses": "First Nature podaje, że ten gatunek zawiera toksynę muskarynę, choć w niskich stężeniach, i traktuje go jako niejadalny oraz potencjalnie trujący. nahuby.sk uważa go za trujący. botany.cz i myko.cz uważają go za słabo lub umiarkowanie trujący z powodu muskaryny. Tutaj traktujemy go jako trujący.",
+      "confusion": "Mycena rosea jest typowo większa i krępsza, z różowym kapeluszem i bez fioletowych tonów. Laccaria amethystina jest w całości głęboko fioletowa, z grubymi, rzadkimi blaszkami i włóknistym trzonem. Lepista nuda jest znacznie większa i bardziej mięsista, z fioletowymi blaszkami i bulwiastym trzonem.",
+      "notes": "Liliowy (lub inaczej zabarwiony), higrofaniczny, prążkowany kapelusz, gęste bladoszare blaszki z liliowym odcieniem, smukły równy pusty trzon bez pierścienia i silny zapach rzodkiewki to najbardziej pomocne cechy w terenie.",
+      "names": [
+        "Grzybówka czysta"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "Grzybówka fioletowawa"
+    },
+    "pt": {
+      "description": "Um cogumelo terrestre com lâminas que cresce saprótrofo na folhada ou nas agulhas de bosques de folhosas e de coníferas, e com menos frequência em relvados. Está amplamente distribuído na Europa. A forma típica tem um chapéu lilás com a margem mais pálida e finamente estriada, um pé delgado e cilíndrico, e um forte cheiro a rabanete. Também existem formas brancas, amarelas e azuladas.",
+      "cap": "O chapéu mede 2–5 cm de diâmetro. É habitualmente lilás, com a margem mais pálida, quase branca, liso e higrófano: ao secar, uma zona pálida estende-se a partir do centro. Quando húmido, a margem está claramente estriada. Os chapéus jovens são campanulados; os maduros achatam-se com um umbo ligeiro, e a margem pode levantar-se. Também existem formas brancas, amarelas e azuladas.",
+      "hymenium": "As lâminas são adnadas ou ligeiramente decurrentes. São apertadas e cinzento-pálidas, com um ligeiro tom lilás.",
+      "stipe": "O pé mede 4–8 cm de comprimento. Tem 0,3–0,8 cm de espessura, é liso, cinzento-lilás, cilíndrico (não atenuado), muitas vezes um pouco torcido e oco, com alguns pelos brancos na base. Não tem anel nem volva.",
+      "flesh": "A carne é fina e de um cinzento-lilás pálido. Ao ser esmagada tem um forte cheiro a rabanete e um ligeiro sabor a rabanete.",
+      "sporePrint": "A esporada é branca. Os esporos medem 6–9 × 3–4 µm.",
+      "habitat": "Cresce saprótrofo na folhada de bosques de folhosas e de coníferas, e com menos frequência em relvados abertos. Os corpos frutíferos aparecem de julho a novembro.",
+      "uses": "First Nature indica que esta espécie contém a toxina muscarina, embora em baixas concentrações, e trata-a como não comestível e potencialmente venenosa. nahuby.sk trata-a como venenosa. botany.cz e myko.cz tratam-na como fraca ou ligeiramente venenosa devido à muscarina. Aqui é tratada como venenosa.",
+      "confusion": "Mycena rosea é tipicamente maior e mais robusta, com um chapéu cor-de-rosa e sem tons violeta. Laccaria amethystina é de um violeta intenso em toda a sua extensão, com lâminas espessas e distantes e um pé fibroso. Lepista nuda é muito maior e mais carnuda, com lâminas violeta e um pé bolboso.",
+      "notes": "O chapéu lilás (ou de outra cor), higrófano e estriado, as lâminas apertadas cinzento-pálidas com tom lilás, o pé delgado, cilíndrico e oco sem anel, e o forte cheiro a rabanete são os caracteres de campo mais úteis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă terestră cu lamele, care crește saprotrof în așternutul de frunze sau de ace al pădurilor de foioase și de conifere, mai rar pe pajiști. Este larg răspândită în Europa. Forma tipică are o pălărie liliachie, cu marginea mai palidă, fin striată, un picior subțire și cilindric și un miros puternic de ridiche. Există și forme albe, galbene și albăstrui.",
+      "cap": "Pălăria măsoară 2–5 cm în diametru. Este de obicei liliachie, cu marginea mai palidă, aproape albă, netedă și higrofană: pe măsură ce se usucă, o zonă palidă se extinde din centru. Când este umedă, marginea este distinct striată. Pălăriile tinere sunt campanulate; cele mature se aplatizează cu un umbo ușor, iar marginea se poate ridica. Există și forme albe, galbene și albăstrui.",
+      "hymenium": "Lamelele sunt adnate sau ușor decurente. Sunt dese și gri-pal, cu o ușoară nuanță liliachie.",
+      "stipe": "Piciorul are 4–8 cm lungime. Are 0,3–0,8 cm grosime, este neted, gri-liliachiu, cilindric (nu se îngustează), adesea ușor răsucit și gol, cu câțiva peri albi la bază. Nu are inel și nu are volvă.",
+      "flesh": "Carnea este subțire și gri-liliachie palidă. La zdrobire are un miros puternic de ridiche și un gust ușor de ridiche.",
+      "sporePrint": "Pulberea sporiferă este albă. Sporii măsoară 6–9 × 3–4 µm.",
+      "habitat": "Crește saprotrof în așternutul pădurilor de foioase și de conifere, mai rar pe pajiști deschise. Corpurile de fructificație apar din iulie până în noiembrie.",
+      "uses": "First Nature consemnează că această specie conține toxina muscarină, deși în concentrații mici, și o tratează ca necomestibilă și potențial otrăvitoare. nahuby.sk o tratează ca otrăvitoare. botany.cz și myko.cz o tratează ca slab sau ușor otrăvitoare din cauza muscarinei. Aici este tratată ca otrăvitoare.",
+      "confusion": "Mycena rosea este de obicei mai mare și mai îndesată, cu o pălărie roz și fără nuanțe violete. Laccaria amethystina este violet intens în întregime, cu lamele groase și îndepărtate și un picior fibros. Lepista nuda este mult mai mare și mai cărnoasă, cu lamele violete și un picior bulbiform.",
+      "notes": "Pălăria liliachie (sau altfel colorată), higrofană și striată, lamelele dese gri-pal cu nuanță liliachie, piciorul subțire, cilindric și gol fără inel, și mirosul puternic de ridiche sunt cele mai utile caractere de teren.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Наземный пластинчатый гриб, сапротрофно растущий в листовом или хвойном опаде широколиственных и хвойных лесов, реже на травянистых участках. Широко распространён в Европе. Типичная форма имеет сиреневую шляпку с более бледным, тонко полосатым краем, тонкую ровную ножку и сильный запах редьки. Встречаются также белые, жёлтые и голубоватые цветовые формы.",
+      "cap": "Шляпка 2–5 см в поперечнике. Обычно сиреневая, с более бледным, почти белым краем, гладкая и гигрофанная: при высыхании бледная зона расходится от центра. Во влажном состоянии край отчётливо полосатый (стриатный). Молодые шляпки колокольчатые; зрелые уплощаются с небольшим бугорком, и край может приподниматься. Встречаются также белые, жёлтые и голубоватые цветовые формы.",
+      "hymenium": "Пластинки приросшие или слегка нисходящие. Они частые и бледно-серые со слабым сиреневым оттенком.",
+      "stipe": "Ножка длиной 4–8 cm. Она толщиной 0,3–0,8 cm, гладкая, серовато-сиреневая, ровная (не сужающаяся), часто слегка скрученная и полая, с несколькими белыми волосками у основания. Кольца и вольвы нет.",
+      "flesh": "Мякоть тонкая, бледно-сиренево-серая. При раздавливании имеет сильный запах редьки и слабый вкус редьки.",
+      "sporePrint": "Споровый порошок белый. Споры 6–9 × 3–4 µm.",
+      "habitat": "Растёт сапротрофно в опаде широколиственных и хвойных лесов, реже на открытых травянистых участках. Плодовые тела появляются с июля по ноябрь.",
+      "uses": "First Nature указывает, что этот вид содержит токсин мускарин, хотя и в низких концентрациях, и считает его несъедобным и потенциально ядовитым. nahuby.sk считает его ядовитым. botany.cz и myko.cz считают его слабо или умеренно ядовитым из-за мускарина. Здесь он приводится как ядовитый.",
+      "confusion": "Mycena rosea обычно крупнее и плотнее, с розовой шляпкой и без фиолетовых тонов. Laccaria amethystina целиком глубоко фиолетовая, с толстыми, редкими пластинками и волокнистой ножкой. Lepista nuda гораздо крупнее и мясистее, с фиолетовыми пластинками и клубневидной ножкой.",
+      "notes": "Сиреневая (или иначе окрашенная), гигрофанная, полосатая шляпка, частые бледно-серые пластинки с сиреневым оттенком, тонкая ровная полая ножка без кольца и сильный запах редьки — наиболее полезные полевые признаки.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "Мицена чистая"
+    },
+    "sk": {
+      "description": "Pozemná lupenatá huba, ktorá rastie saprofyticky v listovej alebo ihličnatej opadanke listnatých a ihličnatých lesov a menej často na trávnatých plochách. Je rozšírená v Európe. Typická forma má lilavý klobúk s bledším, jemne ryhovaným okrajom, štíhly rovný hlúbik a silný zápach po reďkovke. Vyskytujú sa aj biele, žlté a namodralé farebné formy.",
+      "cap": "Klobúk meria 2–5 cm. Býva lilavý, s bledším, takmer bielym okrajom, je hladký a hygrofánny: pri zasychaní sa od stredu šíri bledá plocha. Za vlhka je okraj zreteľne ryhovaný (striátny). Mladé klobúky sú zvoncovité; dospelé sa splošťujú s nízkym hrbóľom a okraj sa môže zdvihnúť. Vyskytujú sa aj biele, žlté a namodralé farebné formy.",
+      "hymenium": "Lupene sú pripojené alebo slabo zbiehavé. Sú husté a bledosivé so slabým lilavým nádychom.",
+      "stipe": "Hlúbik meria 4–8 cm. Je 0,3–0,8 cm hrubý, hladký, sivastolilavý, rovný (nezúžený), často trocha stočený a dutý, s niekoľkými bielymi vláskami na báze. Nemá prsteň ani pošvu.",
+      "flesh": "Dužina je tenká a belavolilavosivá. Po stlačení má silný zápach po reďkovke a slabo chutí po reďkovke.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy merajú 6–9 × 3–4 µm.",
+      "habitat": "Rastie saprofyticky v opadanke listnatých a ihličnatých lesov a menej často na otvorených trávnatých plochách. Plodnice sa tvoria od júla do novembra.",
+      "uses": "First Nature uvádza, že tento druh obsahuje toxín muskarín, hoci v nízkych koncentráciách, a považuje ho za nejedlý a potenciálne jedovatý. nahuby.sk ho považuje za jedovatý. botany.cz a myko.cz ho považujú za slabo alebo mierne jedovatý pre obsah muskarínu. Tu ho uvádzame ako jedovatý.",
+      "confusion": "Mycena rosea je typicky väčšia a zavalitejšia, s ružovým klobúkom a bez fialových tónov. Laccaria amethystina je celá sýtofialová, s hrubými, riedkymi lupenmi a vláknitým hlúbikom. Lepista nuda je oveľa väčšia a mäsitejšia, s fialovými lupenmi a hľuzovitým hlúbikom.",
+      "notes": "Lilavý (alebo inak sfarbený), hygrofánny, ryhovaný klobúk, husté bledosivé lupene s lilavým nádychom, štíhly rovný dutý hlúbik bez prsteňa a silný zápach po reďkovke sú najužitočnejšie znaky v teréne.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Mycena-pura/prilbicka-redkovkova/helmovka-redkvickova/ID536",
+        "https://botany.cz/cs/mycena-pura/",
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "prilbička reďkovková"
+    },
+    "sl": {
+      "description": "Talna lističasta goba, ki raste saprotrofno v listnem ali igličnem opadu listnatih in iglastih gozdov, redkeje pa na travnatih površinah. V Evropi je razširjena. Tipična oblika ima lila klobuk s svetlejšim, fino nažlebkanim robom, vitek enakomeren bet in močan vonj po redkvici. Pojavljajo se tudi bele, rumene in modrikaste barvne oblike.",
+      "cap": "Klobuk meri 2–5 cm. Običajno je lila, s svetlejšim, skoraj belim robom, gladki in higrofanski: med sušenjem se od sredine širi bleda ploskev. V vlagi je rob očitno nažlebljen (striaten). Mladi klobuki so zvonasti; zreli se sploščijo z nizko grbico, rob pa se lahko dvigne. Pojavljajo se tudi bele, rumene in modrikaste barvne oblike.",
+      "hymenium": "Lističi so pritrjeni ali rahlo prirasli navzdol. So gosti in bledosivi s šibkim lila pridihom.",
+      "stipe": "Bet meri 4–8 cm. Debel je 0,3–0,8 cm, gladek, sivkasto lila, enakomeren (se ne zožuje), pogosto rahlo zvit in votel, z nekaj belimi dlačicami na dnišču. Nima obročka in nima nožnice.",
+      "flesh": "Meso je tanko in bledolila sivo. Ob stisku ima močan vonj po redkvici in rahel okus po redkvici.",
+      "sporePrint": "Trosni prah je bel. Trosi merijo 6–9 × 3–4 µm.",
+      "habitat": "Raste saprotrofno v opadu listnatih in iglastih gozdov, redkeje pa na odprtih travnatih površinah. Plodišča se pojavljajo od julija do novembra.",
+      "uses": "First Nature navaja, da ta vrsta vsebuje toksin muskarin, čeprav v nizkih koncentracijah, in jo ima za neužitno ter potencialno strupeno. nahuby.sk jo ima za strupeno. botany.cz in myko.cz jo imata za šibko ali zmerno strupeno zaradi muskarina. Tu jo navajamo kot strupeno.",
+      "confusion": "Mycena rosea je tipično večja in čokatejša, z rožnatim klobukom in brez vijoličastih tonov. Laccaria amethystina je v celoti globoko vijoličasta, z debelimi, redkimi lističi in vlaknatim betom. Lepista nuda je precej večja in mesnatejša, z vijoličastimi lističi in gomoljastim betom.",
+      "notes": "Lila (ali drugače obarvan), higrofanski, nažlebkan klobuk, gosti bledosivi lističi z lila pridihom, vitek enakomeren votel bet brez obročka in močan vonj po redkvici so najkoristnejši terenski znaki.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "redkvičasta čeladica"
+    },
+    "sr": {
+      "description": "Копнена листичава гљива која расте сапротрофно у лиснатом или четинарском опаду лиснатих и четинарских шума, а ређе на травнатим површинама. Распрострањена је у Европи. Типичан облик има љиличаст шешир са светлијим, фино пругастим ободом, витку равну дршку и јак мирис ротквице. Јављају се и бели, жути и плавичати облици боје.",
+      "cap": "Шешир мери 2–5 cm. Обично је љиличаст, са светлијим, готово белим ободом, гладак и хигрофан: док се суши, бледо подручје шири се од средине. Док је влажан, обод је јасно пругаст (стријатан). Млади шешири су звонасти; зрели се спљоште са ниским хумком, а обод се може подићи. Јављају се и бели, жути и плавичати облици боје.",
+      "hymenium": "Листићи су причвршћени или благо силазни. Густи су и бледосиви са слабим љиличастим тоном.",
+      "stipe": "Дршка је дуга 4–8 cm. Дебљине је 0,3–0,8 cm, глатка, сивкастољиличаста, равна (не сужава се), често мало увијена и шупља, са неколико белих длачица при дну. Нема прстена ни овоја при дну.",
+      "flesh": "Месо је танко и бледољиличастосиво. Кад се згњечи, има јак мирис ротквице и слаб укус ротквице.",
+      "sporePrint": "Отисак спора је бео. Споре мере 6–9 × 3–4 µm.",
+      "habitat": "Расте сапротрофно у стељи лиснатих и четинарских шума, а ређе на отвореним травнатим површинама. Плодна тела се појављују од јула до новембра.",
+      "uses": "First Nature наводи да ова врста садржи токсин мускарин, иако у ниским концентрацијама, и сматра је нејестивом и потенцијално отровном. nahuby.sk је сматра отровном. botany.cz и myko.cz сматрају је слабо или умерено отровном због мускарина. Овде је наводимо као отровну.",
+      "confusion": "Mycena rosea типично је већа и здепастија, са ружичастим шеширом и без љубичастих тонова. Laccaria amethystina је цела дубоко љубичаста, са дебелим, ретким листићима и влакнастом дршком. Lepista nuda је знатно већа и меснатија, са љубичастим листићима и гомољастом дршком.",
+      "notes": "Љиличасти (или другачије обојени), хигрофан, пругасти шешир, густи бледосиви листићи са љубичастим тоном, витка равна шупља дршка без прстена и јак мирис ротквице најкориснија су теренска обележја.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En terrestrisk skivling som växer saprotroft i löv- eller barrförna i löv- och barrskog, mer sällan på gräsmark. Den är vida spridd i Europa. Den typiska formen har en lila hatt med blekare, fint strimmig kant, en slank jämntjock fot och en stark rädisdoft. Vita, gula och blåaktiga färgformer förekommer också.",
+      "cap": "Hatten är 2–5 cm bred. Den är vanligen lila, med blekare, nästan vit kant, slät och hygrofan: när den torkar sprider sig ett blekt område från mitten. I fuktigt tillstånd är kanten tydligt strimmig (striat). Unga hattar är klockformade; mogna hattar plattas ut med en svag puckel, och kanten kan böja sig uppåt. Vita, gula och blåaktiga färgformer förekommer också.",
+      "hymenium": "Skivorna är vidvuxna eller svagt nedlöpande. De står tätt och är blekgrå med en svag lila anstrykning.",
+      "stipe": "Foten är 4–8 cm lång. Den är 0,3–0,8 cm tjock, slät, grålila, jämntjock (inte avsmalnande), ofta något vriden och ihålig, med några vita hår vid basen. Det finns ingen ring och ingen volva.",
+      "flesh": "Köttet är tunt och blekt lilagrått. Vid krossning har det en stark rädisdoft och en svag rädissmak.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna mäter 6–9 × 3–4 µm.",
+      "habitat": "Den växer saprotroft i förnan i löv- och barrskog, mer sällan på öppen gräsmark. Fruktkropparna uppträder från juli till november.",
+      "uses": "First Nature anger att denna art innehåller giftet muskarin, om än i låga koncentrationer, och behandlar den som oätlig och potentiellt giftig. nahuby.sk behandlar den som giftig. botany.cz och myko.cz behandlar den som svagt eller milt giftig på grund av muskarin. Här behandlas den som giftig.",
+      "confusion": "Mycena rosea är typiskt större och kraftigare, med en rosenröd hatt och utan violetta toner. Laccaria amethystina är genomgående djupt violett, med tjocka, glesa skivor och en trådig fot. Lepista nuda är mycket större och köttigare, med violetta skivor och en knölig fot.",
+      "notes": "Den lila (eller annorlunda färgade), hygrofana, strimmiga hatten, de täta blekgrå skivorna med lila anstrykning, den slanka jämntjocka ihåliga foten utan ring och den starka rädisdoften är de mest hjälpande fältkännetecknen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "rättikhätta"
+    },
+    "tr": {
+      "description": "Karasal, lamelli bir mantar olup yapraklı ve iğne yapraklı ormanların yaprak veya iğne döküntüsünde saprotrof olarak büyür, daha seyrek olarak çayırlarda görülür. Avrupa’da yaygındır. Tipik formun soluk, ince çizgili kenarlı leylak bir şapkası, ince ve düzgün bir sapı ve güçlü bir turp kokusu vardır. Beyaz, sarı ve mavimsi renk formları da bulunur.",
+      "cap": "Şapka 2–5 cm genişliğindedir. Genellikle leylak rengindedir, daha soluk, neredeyse beyaz bir kenarı vardır, pürüzsüz ve higrofandır: kurudukça ortadan soluk bir bölge yayılır. Nemliyken kenar belirgin biçimde çizgilidir (striat). Genç şapkalar çan biçimlidir; olgunlar hafif bir umbo ile yassılaşır ve kenar yukarı kalkabilir. Beyaz, sarı ve mavimsi renk formları da bulunur.",
+      "hymenium": "Lameller bitişik veya hafifçe aşağı inicidir. Sık dururlar ve hafif leylak bir tonla soluk gridirler.",
+      "stipe": "Sap 4–8 cm uzunluğundadır. 0,3–0,8 cm kalınlığındadır, pürüzsüz, gri-leylak, düzgün kalınlıktadır (incelmez), çoğu zaman biraz burulmuş ve içi boştur, tabanda birkaç beyaz kıl bulunur. Halka ve volva yoktur.",
+      "flesh": "Et ince ve soluk leylak-gridir. Ezildiğinde güçlü bir turp kokusu ve hafif bir turp tadı vardır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar 6–9 × 3–4 µm ölçüsündedir.",
+      "habitat": "Yapraklı ve iğne yapraklı ormanların döküntüsünde saprotrof olarak büyür, daha seyrek olarak açık çayırlarda görülür. Meyve gövdeleri temmuzdan kasıma kadar ortaya çıkar.",
+      "uses": "First Nature, bu türün düşük derişimlerde de olsa muskarin toksini içerdiğini kaydeder ve onu yenmez ve potansiyel olarak zehirli kabul eder. nahuby.sk onu zehirli kabul eder. botany.cz ve myko.cz muskarin nedeniyle onu zayıf veya hafif zehirli kabul eder. Burada zehirli olarak ele alınır.",
+      "confusion": "Mycena rosea tipik olarak daha büyük ve daha tıknazdır, gül pembesi bir şapkası vardır ve mor tonları yoktur. Laccaria amethystina baştan aşağı koyu mordur, kalın, seyrek lamelleri ve lifli bir sapı vardır. Lepista nuda çok daha büyük ve etlidir, mor lamelleri ve soğanımsı bir sapı vardır.",
+      "notes": "Leylak (veya başka renkli), higrofan, çizgili şapka, hafif leylak tonlu sık soluk gri lameller, halkasız ince düzgün içi boş sap ve güçlü turp kokusu en yararlı arazi karakterleridir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Наземний пластинчастий гриб, що сапротрофно росте в листковому або хвойному опаді листяних і хвойних лісів, рідше на трав’янистих ділянках. Широко поширений у Європі. Типова форма має бузкову шапинку з блідішим, тонко смугастим краєм, тонку рівну ніжку і сильний запах редьки. Трапляються також білі, жовті та блакитнуваті кольорові форми.",
+      "cap": "Шапинка 2–5 cm у поперечнику. Зазвичай бузкова, з блідішим, майже білим краєм, гладка і гігрофанна: під час висихання бліда зона розходиться від центру. У вологому стані край виразно смугастий (стріатний). Молоді шапинки дзвоникуваті; зрілі сплощуються з невеликим горбочком, і край може підійматися. Трапляються також білі, жовті та блакитнуваті кольорові форми.",
+      "hymenium": "Пластинки прирослі або злегка низбіжні. Вони густі й блідо-сірі зі слабким бузковим відтінком.",
+      "stipe": "Ніжка завдовжки 4–8 cm. Вона завтовшки 0,3–0,8 cm, гладка, сірувато-бузкова, рівна (не звужується), часто трохи скручена й порожниста, з кількома білими волосками біля основи. Кільця і вольви немає.",
+      "flesh": "М’якуш тонкий, блідо-бузково-сірий. При роздавлюванні має сильний запах редьки і слабкий смак редьки.",
+      "sporePrint": "Споровий порошок білий. Спори 6–9 × 3–4 µm.",
+      "habitat": "Росте сапротрофно в опаді листяних і хвойних лісів, рідше на відкритих трав’янистих ділянках. Плодові тіла з’являються з липня до листопада.",
+      "uses": "First Nature зазначає, що цей вид містить токсин мускарин, хоча й у низьких концентраціях, і вважає його неїстівним і потенційно отруйним. nahuby.sk вважає його отруйним. botany.cz і myko.cz вважають його слабко або помірно отруйним через мускарин. Тут його наведено як отруйний.",
+      "confusion": "Mycena rosea зазвичай більша і кремезніша, з рожевою шапинкою і без фіолетових тонів. Laccaria amethystina цілком глибоко фіолетова, з товстими, рідкими пластинками і волокнистою ніжкою. Lepista nuda набагато більша і м’ясистіша, з фіолетовими пластинками і бульбоподібною ніжкою.",
+      "notes": "Бузкова (або інакше забарвлена), гігрофанна, смугаста шапинка, густі блідо-сірі пластинки з бузковим відтінком, тонка рівна порожниста ніжка без кільця і сильний запах редьки — найкорисніші польові ознаки.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473"
+      ],
+      "label": "міцена чиста"
+    },
+    "zh": {
+      "description": "一种地生有褶真菌，腐生于阔叶林和针叶林的落叶或针叶凋落物中，较少见于草地。在欧洲分布广泛。典型类型具淡紫色菌盖，边缘较淡并有细条纹，菌柄细而等粗，有强烈的萝卜气味。也有白色、黄色和带蓝色的色型。",
+      "cap": "菌盖宽 2–5 厘米。通常呈淡紫色，边缘较淡、近乎白色，平滑并具吸湿性：干燥时从中央向外扩展出淡色区。潮湿时边缘明显具条纹。幼盖钟形；成熟后变平并带浅脐突，边缘可能上翘。也有白色、黄色和带蓝色的色型。",
+      "hymenium": "菌褶直生或稍延生。密集，浅灰色而带轻微淡紫色调。",
+      "stipe": "菌柄长 4–8 厘米。粗 0.3–0.8 厘米，平滑，灰淡紫，等粗（不渐细），常稍扭转并中空，基部有少许白色毛。无菌环，也无菌托。",
+      "flesh": "菌肉薄，呈浅淡紫灰色。压碎时有强烈的萝卜气味和轻微的萝卜味道。",
+      "sporePrint": "孢子印白色。孢子 6–9 × 3–4 µm。",
+      "habitat": "腐生于阔叶林和针叶林的凋落物中，较少见于开阔草地。七月至十一月出菇。",
+      "uses": "First Nature 记载本种含毒素毒蝇碱，尽管浓度较低，并将其视为不可食用且可能有毒。nahuby.sk 将其视为有毒。botany.cz 与 myko.cz 因毒蝇碱而将其视为弱毒或轻度有毒。此处按有毒处理。",
+      "confusion": "Mycena rosea 通常更大更粗壮，菌盖玫瑰色，无紫色调。Laccaria amethystina 通体深紫色，菌褶厚而稀疏，菌柄纤维质。Lepista nuda 大得多也更肉质，菌褶紫色，菌柄基部膨大。",
+      "notes": "淡紫色（或其他颜色）、具吸湿性并有条纹的菌盖，带淡紫调的密集浅灰菌褶，无环、细而等粗的中空菌柄，以及强烈的萝卜气味，是最有用的野外特征。",
+      "names": [
+        "潔小菇"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2527219/vernacularNames",
+        "https://www.inaturalist.org/taxa/63473",
+        "https://www.wikidata.org/wiki/Q1500783"
+      ],
+      "label": "洁小菇"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus purus",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Gymnopus purus",
+      "author": "(Pers.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Mycenula pura",
+      "author": "(Pers.) P. Karst.",
+      "year": 1889,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Prunulus purus",
+      "author": "(Pers.) Murrill",
+      "year": 1916,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Agaricus purpureus",
+      "author": "Bolton",
+      "year": 1788,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Agaricus ianthinus",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Mycena ianthina",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Agaricus pseudopurus",
+      "author": "Cooke",
+      "year": 1882,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Mycena pseudopura",
+      "author": "(Cooke) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Poromycena pseudopura",
+      "author": "(Cooke) Singer",
+      "year": 1945,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 268,
+  "citation": "Führ. Pilzk. (Zerbst): 107 (1871)"
 }
 ];

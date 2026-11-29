@@ -1330,5 +1330,8 @@ export const TAXA = {
   },
   Megacollybia: {
     rank: "genus"
+  },
+  Lacrymaria: {
+    rank: "genus"
   }
 };
