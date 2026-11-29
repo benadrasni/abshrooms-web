@@ -1327,5 +1327,8 @@ export const TAXA = {
   },
   Auriscalpium: {
     rank: "genus"
+  },
+  Megacollybia: {
+    rank: "genus"
   }
 };

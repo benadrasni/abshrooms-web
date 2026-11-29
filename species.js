@@ -264344,5 +264344,2176 @@ export const CATALOG = [
   "reserved": false,
   "id": 262,
   "citation": "Kew Bull. 35(1): 29 (1980)"
+},
+{
+  "name": "Megacollybia platyphylla",
+  "author": "(Pers.) Kotl. & Pouzar",
+  "family": "Porotheleaceae",
+  "genus": "Megacollybia",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Porotheleaceae",
+    "Megacollybia"
+  ],
+  "summary": [
+    "Agaricales",
+    "Porotheleaceae",
+    "Megacollybia"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood",
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "white",
+    "dark"
+  ],
+  "capFrom": 6.0,
+  "capTo": 14.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 15.0,
+  "stipeThickFrom": 0.6,
+  "stipeThickTo": 1.0,
+  "fruitingFrom": 5,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "Напукана припънка",
+    "cs": "penízovka širokolupenná",
+    "da": "Bredbladet væbnerhat",
+    "de": "Breitblättriger Rübling",
+    "en": "Whitelaced Shank",
+    "et": "Laialehine hiidkõrges",
+    "fi": "Isojuurekas",
+    "fr": "Collybie à larges feuillets",
+    "he": "צמרית רחבת דפים",
+    "hu": "Széleslemezű fülőke",
+    "ko": "큰솔버섯",
+    "lt": "Plačialapė kremblė",
+    "lv": "Platlapiņu dāldersēne",
+    "nl": "Breedplaatstreephoed",
+    "no": "tægersopp",
+    "pl": "Pieniążnica szerokoblaszkowa",
+    "ro": "Pălăria șoricelului",
+    "ru": "Мегаколлибия широкопластинчатая",
+    "sk": "povraznica širokolupeňová",
+    "sl": "širokolistna velekorenovka",
+    "sr": "Širokolisna korenka",
+    "sv": "Strecknagelskivling",
+    "tr": "Dantelli Bacak",
+    "uk": "Мегаколібія широкопластинчаста",
+    "zh": "宽褶大金钱菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [
+      "Радиално напукана паричка",
+      "Радиално напукана припънка"
+    ],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Breitblatt",
+      "Breitblättriger Holzrübling"
+    ],
+    "en": [
+      "European Platterful Mushroom"
+    ],
+    "es": [],
+    "et": [
+      "Hiidkõrges",
+      "Laialehine puiduheinik"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Collybie à lames larges"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "Plačialakštė kremblė"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Коллибия широкопластинчатая"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "宽褶小奥德蘑"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/megacollybia-platyphylla.php",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=317427",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=317427",
+      "https://api.gbif.org/v1/species/2537689",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://www.nahuby.sk/atlas-hub/Megacollybia-platyphylla/povraznica-sirokolupenova/penizovka-sirokolupenna/ID514",
+      "https://fotonet.sk/atlas/fungi_huby/megacollybia-platyphylla",
+      "https://api.gbif.org/v1/species/2537689/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q905938"
+    ],
+    "cs": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://fotonet.sk/atlas/fungi_huby/megacollybia-platyphylla",
+      "https://cs.wikipedia.org/wiki/Pen%C3%ADzovka_%C5%A1irokolupenn%C3%A1"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://de.wikipedia.org/wiki/Breitbl%C3%A4ttriger_R%C3%BCbling"
+    ],
+    "es": [],
+    "et": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://et.wikipedia.org/wiki/Laialehine_hiidk%C3%B5rges"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://fi.wikipedia.org/wiki/Isojuurekas"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://hu.wikipedia.org/wiki/Sz%C3%A9leslemez%C5%B1_f%C3%BCl%C5%91ke"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://lt.wikipedia.org/wiki/Pla%C4%8Dialap%C4%97_krembl%C4%97"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://nl.wikipedia.org/wiki/Breedplaatstreephoed"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://pl.wikipedia.org/wiki/Pieni%C4%85%C5%BCnica_szerokoblaszkowa"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q905938"
+    ],
+    "ru": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B3%D0%B0%D0%BA%D0%BE%D0%BB%D0%BB%D0%B8%D0%B1%D0%B8%D1%8F_%D1%88%D0%B8%D1%80%D0%BE%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%87%D0%B0%D1%82%D0%B0%D1%8F"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Megacollybia-platyphylla/povraznica-sirokolupenova/penizovka-sirokolupenna/ID514",
+      "https://fotonet.sk/atlas/fungi_huby/megacollybia-platyphylla",
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "sr": [
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://sr.wikipedia.org/wiki/%C5%A0irokolisna_korenka"
+    ],
+    "sv": [
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938",
+      "https://sv.wikipedia.org/wiki/Strecknagelskivling"
+    ],
+    "tr": [
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "uk": [
+      "https://api.gbif.org/v1/species/2537689/vernacularNames",
+      "https://www.inaturalist.org/taxa/1097548"
+    ],
+    "zh": [
+      "https://www.inaturalist.org/taxa/1097548",
+      "https://www.wikidata.org/wiki/Q905938"
+    ]
+  },
+  "added": "2026-11-28",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_1.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/317060532"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_2.webp",
+      "author": "Tero Linjama",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/55035469"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_3.webp",
+      "author": "jcp32",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/318179797"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_4.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/281524948"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_5.webp",
+      "author": "Anita Engler",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/281705875"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Megacollybia platyphylla.png (JPEG image data with a .png name, 896×1200, Exif orientation upper-left, software Picasa). Copied via CopyToBox to plate/supplied_original.png. SHA-256 217b4679414decc2a8e05132852f87cbdaec345429eb128926c483bbe639a0ca. No regeneration or repainting; existing marks preserved. Anatomy: a mature grey-brown, radially streaked cap on rotting wood with long white rhizomorphs at the stem base; a young dark button; an underside with broad white notched gills; a vertical section with thin white flesh and a fibrous stem; a circular cap-surface fibril inset; and a Gemini signature in the bottom right with no other lettering. A centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) leaves the Gemini signature clearly inset (visual check: paper remains to the right of the last letter). Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) was applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 349f2315a071d6ff6e9abc41527b15560e9cfbda12a4c77be46870b717e07fbf; @400 SHA-256 5623814fc2662bf96d32d0059dde0a5de92346104286079802c2e840a7ef68c8. Credit: Adrian Benko (Gemini). Disclose AI art and 2.0× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_1.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/317060532"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_2.webp",
+      "author": "Tero Linjama",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/55035469"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_3.webp",
+      "author": "jcp32",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/318179797"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_4.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/281524948"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Porotheleaceae/Megacollybia_platyphylla/Megacollybia_platyphylla_5.webp",
+      "author": "Anita Engler",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/281705875"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر غابي متوسط الحجم، رمادي بني، ذو قبعة جافة مخططة شعاعياً، وخياشيم واسعة جداً بيضاء إلى كريمية، وحبال ميسليومية بيضاء طويلة عند قاعدة الساق. ينمو على خشب الأشجار النفضية المتعفن أو بالقرب منه، أو من خشب مدفون، في فراش الأوراق في جزء كبير من أوروبا.",
+      "cap": "القبعة بعرض 6–14 cm، جافة ورمادية بنية إلى بني داكن بلون السيبيا، مع خطوط شعاعية داكنة رفيعة. تكون في البداية محدبة على نطاق واسع ثم شبه مسطحة، وغالباً مع انخفاض مركزي خفيف أو حدبة منخفضة. قد ينشق الهامش شعاعياً مع التقدم في العمر.",
+      "hymenium": "الخياشيم بيضاء إلى كريمية، واسعة جداً ومقصوصة عند الساق (سينواتية إلى ملتصقة). ليست حرة وليست وردية. في الأجسام الثمرية الأقدم قد تصبح متموجة.",
+      "stipe": "الساق طولها 5–15 cm. سمكها 0,6–1 cm، أسطوانية ومتينة، مبيضّة مع ألياف رمادية بنية رفيعة وأفتح عند القمة. لا توجد حلقة. تنطلق من القاعدة حبال ميسليومية بيضاء طويلة على الخشب وفي الفرشة.",
+      "flesh": "اللحم رقيق وأبيض، بلا رائحة مميزة.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ قياسها 7–10 × 6–8,5 µm.",
+      "habitat": "هو مترمم على خشب الأشجار النفضية المتعفن، بما في ذلك الزان والبلوط، وعلى الخشب المدفون في فراش أوراق الغابة؛ ويوجد بقدر أقل قرب الصنوبريات. تربط حبال ميسليومية بيضاء طويلة قاعدة الساق بالخشب. يثمر من مايو إلى نوفمبر وهو شائع في أوروبا.",
+      "uses": "غير صالح للأكل. أصيب بعض الأشخاص باضطرابات معدية معوية بعد تناوله، وينبغي ألا يُجمع للمائدة.",
+      "confusion": "قد يبدو Pluteus cervinus مشابهاً وهو فتي، لكن خياشيمه حرة وتتحول إلى وردية، وليس له حبال بيضاء عند القاعدة. لـ Hymenopellis radicata قبعة شاحبة لزجة ومجعدة، وساق طويلة مستدقة متجذرة، بلا الحبال البيضاء لهذا النوع. لـ Tricholomopsis rutilans قبعة صفراء بقشور محمرّة وخياشيم صفراء. لـ Melanoleuca melaleuca قبعة رمادية بنية أكثر ملاسة، وخياشيم ضيقة متزاحمة، وليس له حبال ميسليومية.",
+      "notes": "الحبال الميسليومية البيضاء عند قاعدة الساق هي الصفة الميدانية الأكثر فائدة. المجموعات شمال الأمريكية التي وُضعت سابقاً تحت هذا الاسم تُعامل اليوم أنواعاً منفصلة ولا تُوصف هنا.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Средно голяма, сивокафява горска гъба със суха, радиално набраздена шапка, много широки бели до кремави пластинки и дълги бели мицелни шнурове в основата на пънчето. Расте върху гниеща широколистна дървесина или близо до нея, или от заровена дървесина, в листния опад в голяма част от Европа.",
+      "cap": "Шапката е 6–14 cm в диаметър, суха и сивокафява до тъмносепиява, с тънки тъмни радиални ивици. Отначало е широко изпъкнала, после почти плоска, често с леко централно вдлъбване или нисък гърбичен израстък. Ръбът с възрастта може да се разцепи радиално.",
+      "hymenium": "Пластинките са бели до кремави, много широки и изрязани при пънчето (синуатни до прираснали). Те не са свободни и не са розови. При по-стари плодни тела могат да станат вълнообразни.",
+      "stipe": "Пънчето е дълго 5–15 cm. Дебело е 0,6–1 cm, цилиндрично и стегнато, белезникаво с тънки сивокафяви влакънца и по-бледо на върха. Пръстен няма. От основата тръгват дълги бели мицелни шнурове по дървесината и в опада.",
+      "flesh": "Месото е тънко и бяло, без отчетлива миризма.",
+      "sporePrint": "Споровият прах е бял. Спорите са 7–10 × 6–8,5 µm.",
+      "habitat": "Тя е сапротроф върху гниеща широколистна дървесина, включително бук и дъб, и върху заровена дървесина в горския листен опад; по-рядко се среща при иглолистни. Дълги бели мицелни шнурове прикрепят основата на пънчето към дървесината. Плододава от май до ноември и е често срещана в Европа.",
+      "uses": "Тя е неядлива. При някои хора след ядене е предизвикала стомашно-чревни неразположения и не бива да се събира за храна.",
+      "confusion": "Pluteus cervinus в младост може да изглежда подобно, но пластинките му са свободни и стават розови, и в основата няма бели шнурове. Hymenopellis radicata има слузеста, набръчкана бледа шапка и дълго, стесняващо се, вкореняващо се пънче без белите шнурове на този вид. Tricholomopsis rutilans има жълта шапка с червеникави люспи и жълти пластинки. Melanoleuca melaleuca има по-гладка сивокафява шапка, гъсти тесни пластинки и няма мицелни шнурове.",
+      "notes": "Белите мицелни шнурове в основата на пънчето са най-полезният полеви белег. Северноамериканските находки, някога отнасяни към това име, сега се разглеждат като отделни видове и тук не са описани.",
+      "names": [
+        "Радиално напукана паричка",
+        "Радиално напукана припънка"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q905938"
+      ],
+      "label": "Напукана припънка"
+    },
+    "cs": {
+      "description": "Středně velká, šedohnědá lesní houba se suchým, paprsčitě žíhaným kloboukem, velmi širokými bílými až krémovými lupeny a dlouhými bílými provazci podhoubí na bázi třeně. Roste na tlejícím dřevě listnáčů nebo v jeho blízkosti, případně ze zahrabaného dřeva, v listovém opadu na velké části Evropy.",
+      "cap": "Klobouk má 6–14 cm v průměru, je suchý a šedohnědý až tmavě sépiový, s jemnými tmavými paprsčitými žilkami. Zprvu je široce klenutý, později téměř plochý, často s mírnou středovou prohlubní nebo nízkým hrbolem. Okraj se stářím může paprsčitě roztrhnout.",
+      "hymenium": "Lupeny jsou bílé až krémové, velmi široké a u třeně vykrojené (sinuátní až připojené). Nejsou volné ani růžové. U starších plodnic mohou být zvlněné.",
+      "stipe": "Třeň je dlouhý 5–15 cm. Je tlustý 0,6–1 cm, válcovitý a pevný, bělavý s jemnými šedohnědými vlákenky a na vrcholu světlejší. Prsten chybí. Z báze vybíhají dlouhé bílé provazce podhoubí po dřevě a do opadu.",
+      "flesh": "Dužnina je tenká a bílá, bez výrazné vůně.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy měří 7–10 × 6–8,5 µm.",
+      "habitat": "Je to rozkladač na tlejícím dřevě listnáčů, včetně buku a dubu, a na zahrabaném dřevě v lesním listovém opadu; vzácněji se vyskytuje u jehličnanů. Dlouhé bílé provazce podhoubí připojují bázi třeně ke dřevu. Plodí od května do listopadu a v Evropě je hojná.",
+      "uses": "Je nejedlá. U některých lidí vyvolala po požití trávicí potíže a neměla by se sbírat k jídlu.",
+      "confusion": "Pluteus cervinus může v mládí vypadat podobně, ale má volné lupeny, které růžoví, a na bázi nemá bílé provazce. Hymenopellis radicata má slizký, vrásčitý bledý klobouk a dlouhý, zužující se, kořenující třeň bez bílých provazců tohoto druhu. Tricholomopsis rutilans má žlutý klobouk s načervenalými šupinami a žluté lupeny. Melanoleuca melaleuca má hladší šedohnědý klobouk, husté úzké lupeny a žádné provazce podhoubí.",
+      "notes": "Bílé provazce podhoubí na bázi třeně jsou nejužitečnějším znakem v terénu. Severoamerické sběry kdysi řazené k tomuto jménu se dnes považují za samostatné druhy a zde nejsou popsány.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://fotonet.sk/atlas/fungi_huby/megacollybia-platyphylla",
+        "https://cs.wikipedia.org/wiki/Pen%C3%ADzovka_%C5%A1irokolupenn%C3%A1"
+      ],
+      "label": "penízovka širokolupenná"
+    },
+    "da": {
+      "description": "En middelstor, gråbrun skovsvamp med en tør, radialt stribet hat, meget brede hvide til cremefarvede lameller og lange hvide mycelie-snore ved stokbasis. Den vokser på eller nær rådnent løvtræ, eller fra nedgravet træ, i løvstrøelsen i store dele af Europa.",
+      "cap": "Hatten er 6–14 cm bred, tør og gråbrun til mørk sepia, med fine mørke radiale striber. Den er først bredt hvælvet, senere næsten flad, ofte med en svag midterforsænkning eller en lav umbo. Randen kan med alderen flække radialt.",
+      "hymenium": "Lamellerne er hvide til cremefarvede, meget brede og indbugtede ved stokken (sinuate til tilhæftede). De er hverken frie eller lyserøde. Hos ældre frugtlegemer kan de blive bølgede.",
+      "stipe": "Stokken er 5–15 cm lang. Den er 0,6–1 cm tyk, cylindrisk og fast, hvidlig med fine gråbrune fibre og blegere i spidsen. Der er ingen ring. Fra basis løber lange hvide mycelie-snore hen over veddet og ud i strøelsen.",
+      "flesh": "Kødet er tyndt og hvidt og har ingen særlig lugt.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne måler 7–10 × 6–8,5 µm.",
+      "habitat": "Den er saprotrof på rådnent løvtræ, herunder bøg og eg, og på nedgravet træ i skovens løvstrøelse; sjældnere findes den ved nåletræer. Lange hvide mycelie-snore fæstner stokbasis til veddet. Den frugter fra maj til november og er almindelig i Europa.",
+      "uses": "Den er uspiselig. Nogle mennesker har fået mave-tarmgener efter at have spist den, og den bør ikke samles til køkkenet.",
+      "confusion": "Pluteus cervinus kan som ung se lignende ud, men har frie lameller der bliver lyserøde, og ingen hvide snore ved basis. Hymenopellis radicata har en slimet, rynket bleg hat og en lang, tilspidset, rodslående stok uden denne arts hvide snore. Tricholomopsis rutilans har en gul hat med rødlige skæl og gule lameller. Melanoleuca melaleuca har en glattere gråbrun hat, tætte smalle lameller og ingen mycelie-snore.",
+      "notes": "De hvide mycelie-snore ved stokbasis er det mest nyttige feltkendetegn. Nordamerikanske fund, der tidligere blev henført til dette navn, behandles nu som selvstændige arter og beskrives ikke her.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "Bredbladet væbnerhat"
+    },
+    "de": {
+      "description": "Ein mittelgroßer, graubrauner Waldpilz mit trockenem, radial gestreiftem Hut, sehr breiten weißen bis cremefarbenen Lamellen und langen weißen Myzelsträngen an der Stielbasis. Er wächst an oder nahe bei faulendem Laubholz, oder aus vergrabenem Holz, in der Laubstreu in großen Teilen Europas.",
+      "cap": "Der Hut ist 6–14 cm breit, trocken und graubraun bis dunkelsepia, mit feinen dunklen radialen Streifen. Er ist zuerst breit gewölbt, später fast flach, oft mit einer leichten zentralen Vertiefung oder einem niedrigen Buckel. Der Rand kann im Alter radial einreißen.",
+      "hymenium": "Die Lamellen sind weiß bis cremefarben, sehr breit und am Stiel ausgebuchtet (ausgerandet bis angewachsen). Sie sind weder frei noch rosa. Bei älteren Fruchtkörpern können sie wellig werden.",
+      "stipe": "Der Stiel ist 5–15 cm lang. Er ist 0,6–1 cm dick, zylindrisch und fest, weißlich mit feinen graubraunen Fasern und an der Spitze blasser. Ein Ring fehlt. Von der Basis verlaufen lange weiße Myzelstränge über das Holz und in die Streu.",
+      "flesh": "Das Fleisch ist dünn und weiß und hat keinen auffälligen Geruch.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen messen 7–10 × 6–8,5 µm.",
+      "habitat": "Er ist ein Saprobiont an faulendem Laubholz, darunter Buche und Eiche, und an vergrabenem Holz in der Laubstreu der Wälder; seltener kommt er bei Nadelbäumen vor. Lange weiße Myzelstränge verbinden die Stielbasis mit dem Holz. Er fruktifiziert von Mai bis November und ist in Europa häufig.",
+      "uses": "Er ist ungenießbar. Bei manchen Menschen traten nach dem Verzehr Magen-Darm-Beschwerden auf; er sollte nicht für die Küche gesammelt werden.",
+      "confusion": "Pluteus cervinus kann jung ähnlich aussehen, hat aber freie Lamellen, die rosa werden, und keine weißen Stränge an der Basis. Hymenopellis radicata hat einen schleimigen, runzligen, blassen Hut und einen langen, sich verjüngenden, wurzelnden Stiel ohne die weißen Stränge dieser Art. Tricholomopsis rutilans hat einen gelben Hut mit rötlichen Schuppen und gelbe Lamellen. Melanoleuca melaleuca hat einen glatteren graubraunen Hut, gedrängte schmale Lamellen und keine Myzelstränge.",
+      "notes": "Die weißen Myzelstränge an der Stielbasis sind das hilfreichste Merkmal im Gelände. Nordamerikanische Kollektionen, die früher unter diesem Namen geführt wurden, werden heute als eigene Arten behandelt und hier nicht beschrieben.",
+      "names": [
+        "Breitblatt",
+        "Breitblättriger Holzrübling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://de.wikipedia.org/wiki/Breitbl%C3%A4ttriger_R%C3%BCbling"
+      ],
+      "label": "Breitblättriger Rübling"
+    },
+    "en": {
+      "description": "A medium-sized, grey-brown woodland mushroom with a dry, radially streaked cap, very broad white to cream gills, and long white mycelial cords at the base of the stem. It grows on or near rotting deciduous wood, or from buried wood, in leaf litter across much of Europe.",
+      "cap": "The cap is 6–14 cm across, dry, and grey-brown to dark sepia, with fine dark radial streaks. It is broadly convex at first, then almost flat, often with a slight central depression or a low umbo. The margin may split radially with age.",
+      "hymenium": "The gills are white to cream, very broad, and notched at the stem (sinuate to adnexed). They are neither free nor pink. In older fruitbodies they may become wavy.",
+      "stipe": "The stem is 5–15 cm long. It is 0.6–1 cm thick, cylindrical and firm, whitish with fine grey-brown fibrils, and paler at the apex. There is no ring. Long white mycelial cords run from the base across the wood and into the litter.",
+      "flesh": "The flesh is thin and white, and has no distinctive smell.",
+      "sporePrint": "The spore print is white. The spores are 7–10 × 6–8.5 µm.",
+      "habitat": "It is a saprobe on rotting deciduous wood, including beech and oak, and on buried wood, in woodland leaf litter; it is less often found with conifers. Long white mycelial cords attach the stem base to the wood. It fruits from May to November and is common in Europe.",
+      "uses": "It is inedible. Some people have had gastrointestinal upsets after eating it, and it should not be collected for the table.",
+      "confusion": "Pluteus cervinus can look similar when young, but its gills are free and turn pink, and it has no white cords at the base. Hymenopellis radicata has a slimy, wrinkled pale cap and a long, tapering, rooting stem without the white cords of this species. Tricholomopsis rutilans has a yellow cap with reddish scales and yellow gills. Melanoleuca melaleuca has a smoother grey-brown cap, crowded narrow gills and no mycelial cords.",
+      "notes": "The white mycelial cords, or laces, at the stem base are the most helpful field character. North American collections once placed under this name are now treated as separate species and are not described here.",
+      "names": [
+        "European Platterful Mushroom"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/megacollybia-platyphylla.php",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=317427",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=317427",
+        "https://api.gbif.org/v1/species/2537689",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://www.nahuby.sk/atlas-hub/Megacollybia-platyphylla/povraznica-sirokolupenova/penizovka-sirokolupenna/ID514",
+        "https://fotonet.sk/atlas/fungi_huby/megacollybia-platyphylla",
+        "https://api.gbif.org/v1/species/2537689/vernacularNames"
+      ],
+      "label": "Whitelaced Shank"
+    },
+    "es": {
+      "description": "Una seta forestal de tamaño mediano, pardo-grisácea, con sombrero seco estriado radialmente, láminas muy anchas, blancas a crema, y largos cordones miceliares blancos en la base del pie. Crece sobre madera de frondosas en descomposición o cerca de ella, o a partir de madera enterrada, en la hojarasca de gran parte de Europa.",
+      "cap": "El sombrero mide 6–14 cm de diámetro, es seco y pardo-grisáceo a sepia oscuro, con finas estrías radiales oscuras. Al principio es anchamente convexo y luego casi plano, a menudo con una ligera depresión central o un umbo bajo. El margen puede henderse radialmente con la edad.",
+      "hymenium": "Las láminas son blancas a crema, muy anchas y escotadas junto al pie (sinuadas a adnatas). No son libres ni rosadas. En los carpóforos viejos pueden volverse onduladas.",
+      "stipe": "El pie mide 5–15 cm de largo. Tiene 0,6–1 cm de grosor, es cilíndrico y firme, blanquecino con finas fibrillas pardo-grisáceas y más pálido en el ápice. No hay anillo. Desde la base parten largos cordones miceliares blancos por la madera y hacia la hojarasca.",
+      "flesh": "La carne es delgada y blanca, sin olor distintivo.",
+      "sporePrint": "La esporada es blanca. Las esporas miden 7–10 × 6–8,5 µm.",
+      "habitat": "Es un saprótrofo sobre madera de frondosas en descomposición, incluido el haya y el roble, y sobre madera enterrada, en la hojarasca del bosque; con menos frecuencia se encuentra junto a coníferas. Largos cordones miceliares blancos unen la base del pie a la madera. Fructifica de mayo a noviembre y es común en Europa.",
+      "uses": "Es incomestible. Algunas personas han sufrido molestias gastrointestinales tras comerla, y no debe recolectarse para la mesa.",
+      "confusion": "Pluteus cervinus puede parecer similar de joven, pero sus láminas son libres y se vuelven rosadas, y no tiene cordones blancos en la base. Hymenopellis radicata tiene un sombrero pálido, viscoso y arrugado, y un pie largo, afilado y radicante, sin los cordones blancos de esta especie. Tricholomopsis rutilans tiene un sombrero amarillo con escamas rojizas y láminas amarillas. Melanoleuca melaleuca tiene un sombrero pardo-grisáceo más liso, láminas estrechas y apretadas, y no tiene cordones miceliares.",
+      "notes": "Los cordones miceliares blancos de la base del pie son el carácter de campo más útil. Las recolecciones norteamericanas que antaño se incluían bajo este nombre se tratan hoy como especies distintas y no se describen aquí.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Keskmise suurusega hallikaspruun metseenik, millel on kuiv, radiaalselt vöödiline kübar, väga laiad valged kuni kreemjad eoslehed ja pikad valged mütseeliväädid jala alusel. Ta kasvab mädanenud lehtpuupuidul või selle läheduses, või maetud puidust, lehevarises suures osas Euroopas.",
+      "cap": "Kübar on 6–14 cm lai, kuiv ja hallikaspruun kuni tumeseepruun, peenikeste tumedate radiaalsete vöötidega. Alguses on ta laialt kumer, hiljem peaaegu lame, sageli kerge keskmise lohukese või madala nibuiga. Serv võib vananedes radiaalselt lõheneda.",
+      "hymenium": "Eoslehed on valged kuni kreemjad, väga laiad ja jala juures sisselõigatud (sinuaatsed kuni kinnitunud). Nad ei ole vabad ega roosad. Vanematel viljakehadel võivad nad olla lainelised.",
+      "stipe": "Jalg on 5–15 cm pikk. Ta on 0,6–1 cm paks, silindriline ja kindel, valkjas peenikeste hallikaspruunide kiududega ning tipus heledam. Rõngas puudub. Aluselt kulgevad pikad valged mütseeliväädid puidu peale ja varisesse.",
+      "flesh": "Liha on õhuke ja valge ning tal ei ole iseloomulikku lõhna.",
+      "sporePrint": "Eospulber on valge. Eosed on 7–10 × 6–8,5 µm.",
+      "habitat": "Ta on saprotroof mädanenud lehtpuupuidul, sealhulgas pöögil ja tammel, ning maetud puidul metsa lehevarises; harvemini esineb ta okaspuude juures. Pikad valged mütseeliväädid kinnitavad jala aluse puidu külge. Ta viljub maist novembrini ja on Euroopas sage.",
+      "uses": "Ta on söögikõlbmatu. Mõnel inimesel on pärast söömist tekkinud seedevaevusi ja teda ei tohiks toiduks korjata.",
+      "confusion": "Pluteus cervinus võib noorelt sarnane välja näha, kuid tema eoslehed on vabad ja muutuvad roosaks ning alusel ei ole valgeid vääte. Hymenopellis radicata on limase, kortsulise kahvatu kübara ja pika, aheneva, juurduva jalaga ilma selle liigi valgete väätideta. Tricholomopsis rutilans on kollase, punakate soomustega kübara ja kollaste eoslehtedega. Melanoleuca melaleuca on siledama hallikaspruuni kübara, tihedate kitsaste eoslehtede ja ilma mütseeliväätideta.",
+      "notes": "Valged mütseeliväädid jala alusel on kõige kasulikum välimustunnus. Põhja-Ameerika leiud, mis kunagi kanti selle nime alla, käsitletakse nüüd eraldi liikidena ja neid siin ei kirjeldata.",
+      "names": [
+        "Hiidkõrges",
+        "Laialehine puiduheinik"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://et.wikipedia.org/wiki/Laialehine_hiidk%C3%B5rges"
+      ],
+      "label": "Laialehine hiidkõrges"
+    },
+    "fa": {
+      "description": "قارچی جنگلی با اندازه متوسط، خاکستری-قهوه‌ای، با کلاهکی خشک و مخطط شعاعی، تیغه‌هایی بسیار پهن به رنگ سفید تا کرم، و ریسمان‌های میسلیومی سفید بلند در پایهٔ ساقه. روی چوب پوسیدهٔ درختان پهن‌برگ یا نزدیک آن، یا از چوب مدفون، در بستر برگ در بخش بزرگی از اروپا می‌روید.",
+      "cap": "کلاهک ۶–۱۴ cm پهنا دارد، خشک و خاکستری-قهوه‌ای تا قهوه‌ای تیرهٔ سپیا است، با خطوط شعاعی تیره و ظریف. ابتدا به‌طور گسترده محدب است و سپس تقریباً تخت می‌شود، اغلب با فرورفتگی مرکزی خفیف یا برآمدگی کوتاه. حاشیه ممکن است با افزایش سن به‌صورت شعاعی شکاف بردارد.",
+      "hymenium": "تیغه‌ها سفید تا کرم، بسیار پهن و در محل ساقه بریده‌اند (سینوات تا چسبیده). آزاد نیستند و صورتی نیستند. در اندام‌های باردهٔ پیرتر ممکن است موج‌دار شوند.",
+      "stipe": "ساقه ۵–۱۵ cm طول دارد. ضخامت آن ۰٫۶–۱ cm است، استوانه‌ای و محکم، سفیدک با تارهای خاکستری-قهوه‌ای ظریف و در رأس رنگ‌پریده‌تر. حلقه ندارد. از پایه ریسمان‌های میسلیومی سفید بلند روی چوب و به درون بستر برگ امتداد می‌یابند.",
+      "flesh": "گوشت نازک و سفید است و بوی مشخصی ندارد.",
+      "sporePrint": "اثر اسپور سفید است. اسپورها ۷–۱۰ × ۶–۸٫۵ µm هستند.",
+      "habitat": "این گونه ساپروتروف روی چوب پوسیدهٔ درختان پهن‌برگ، از جمله راش و بلوط، و روی چوب مدفون در بستر برگ جنگل است؛ کمتر در کنار مخروطیان یافت می‌شود. ریسمان‌های میسلیومی سفید بلند پایهٔ ساقه را به چوب متصل می‌کنند. از مه تا نوامبر میوه می‌دهد و در اروپا رایج است.",
+      "uses": "خوراکی نیست. برخی افراد پس از خوردن آن دچار ناراحتی گوارشی شده‌اند و نباید برای سفره جمع‌آوری شود.",
+      "confusion": "Pluteus cervinus در جوانی ممکن است شبیه به نظر برسد، اما تیغه‌هایش آزادند و صورتی می‌شوند و در پایه ریسمان سفید ندارد. Hymenopellis radicata کلاهکی رنگ‌پریده، لزج و چین‌خورده و ساقه‌ای بلند، باریک‌شونده و ریشه‌دار دارد، بدون ریسمان‌های سفید این گونه. Tricholomopsis rutilans کلاهکی زرد با فلس‌های مایل به سرخ و تیغه‌های زرد دارد. Melanoleuca melaleuca کلاهکی خاکستری-قهوه‌ای صاف‌تر، تیغه‌های باریک و متراکم دارد و ریسمان میسلیومی ندارد.",
+      "notes": "ریسمان‌های میسلیومی سفید در پایهٔ ساقه مفیدترین نشانهٔ میدانی هستند. نمونه‌های آمریکای شمالی که پیش‌تر زیر این نام قرار می‌گرفتند اکنون گونه‌های جداگانه به شمار می‌روند و در اینجا توصیف نشده‌اند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen, harmaanruskea metsäsieni, jolla on kuiva, säteittäisesti juovainen lakki, hyvin leveät valkoiset tai kermanväriset heltat ja pitkät valkoiset rihmastojänteet jalan tyvellä. Se kasvaa lahoavalla lehtipuulla tai sen lähellä, tai haudatusta puusta, lehtikarikkeessa suuressa osassa Eurooppaa.",
+      "cap": "Lakki on 6–14 cm leveä, kuiva ja harmaanruskea tai tummanseepianvärinen, hienoilla tummilla säteittäisillä juovilla. Se on aluksi leveästi kupera, myöhemmin lähes litteä, usein lievän keskikuopan tai matalan nystyn kera. Reuna voi iän myötä haljeta säteittäin.",
+      "hymenium": "Heltat ovat valkoiset tai kermanväriset, hyvin leveät ja jalassa lovi- tai kiinnittyneet. Ne eivät ole irtonaisia eivätkä vaaleanpunaisia. Vanhemmissa itiöemissä ne voivat olla aaltoilevia.",
+      "stipe": "Jalka on 5–15 cm pitkä. Se on 0,6–1 cm paksu, lieriömäinen ja tukeva, vaaleanvalkoinen hienoilla harmaanruskeilla säikeillä ja kärkeä kohti vaaleampi. Renasta ei ole. Tyveltä kulkee pitkiä valkoisia rihmastojänteitä puuta pitkin ja karikkeeseen.",
+      "flesh": "Malo on ohut ja valkoinen, eikä sillä ole erityistä hajua.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat 7–10 × 6–8,5 µm.",
+      "habitat": "Se on lahottaja lahoavalla lehtipuulla, muun muassa pyökillä ja tammella, sekä haudatulla puulla metsän lehtikarikkeessa; harvemmin sitä tavataan havupuiden yhteydessä. Pitkät valkoiset rihmastojänteet kiinnittävät jalan tyven puuhun. Se itiöi toukokuusta marraskuuhun ja on Euroopassa yleinen.",
+      "uses": "Se on syötäväksi kelpaamaton. Joillekin ihmisille se on aiheuttanut vatsavaivoja syönnin jälkeen, eikä sitä pidä kerätä ruokasieneksi.",
+      "confusion": "Pluteus cervinus voi nuorena näyttää samalta, mutta sen heltat ovat irtonaiset ja muuttuvat vaaleanpunaisiksi, eikä tyvellä ole valkoisia jänteitä. Hymenopellis radicata -lajilla on limainen, ryppyinen vaalea lakki ja pitkä, suippeneva, juurehtiva jalka ilman tämän lajin valkoisia jänteitä. Tricholomopsis rutilans -lajilla on keltainen lakki punertavin suomuin ja keltaiset heltat. Melanoleuca melaleuca -lajilla on sileämpi harmaanruskea lakki, tiheät kapeat heltat eikä rihmastojänteitä.",
+      "notes": "Valkoiset rihmastojänteet jalan tyvellä ovat hyödyllisin tuntomerkki maastossa. Pohjoisamerikkalaiset keräykset, jotka aiemmin sijoitettiin tämän nimen alle, käsitellään nykyään erillisinä lajeina eikä niitä kuvata tässä.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://fi.wikipedia.org/wiki/Isojuurekas"
+      ],
+      "label": "Isojuurekas"
+    },
+    "fr": {
+      "description": "Un champignon forestier gris-brun de taille moyenne, au chapeau sec strié radialement, aux lames très larges, blanches à crème, et aux longs cordons mycéliens blancs à la base du pied. Il pousse sur le bois de feuillus en décomposition ou à proximité, ou à partir de bois enterré, dans la litière de feuilles sur une grande partie de l'Europe.",
+      "cap": "Le chapeau mesure 6–14 cm de diamètre, est sec et gris-brun à sépia foncé, avec de fines stries radiales sombres. D'abord largement convexe, il devient presque plan, souvent avec une légère dépression centrale ou un faible umbo. La marge peut se fendre radialement avec l'âge.",
+      "hymenium": "Les lames sont blanches à crème, très larges et échancrées au niveau du pied (sinuées à adnées). Elles ne sont ni libres ni roses. Chez les sporophores âgés, elles peuvent devenir ondulées.",
+      "stipe": "Le pied mesure 5–15 cm de long. Il est épais de 0,6–1 cm, cylindrique et ferme, blanchâtre avec de fines fibrilles gris-brun, plus pâle à l'apex. Il n'y a pas d'anneau. De longs cordons mycéliens blancs partent de la base sur le bois et dans la litière.",
+      "flesh": "La chair est mince et blanche, sans odeur particulière.",
+      "sporePrint": "La sporée est blanche. Les spores mesurent 7–10 × 6–8,5 µm.",
+      "habitat": "C'est un saprotrophe sur le bois de feuillus en décomposition, notamment le hêtre et le chêne, et sur le bois enterré, dans la litière forestière ; on le trouve plus rarement sous les conifères. De longs cordons mycéliens blancs rattachent la base du pied au bois. Il fructifie de mai à novembre et est commun en Europe.",
+      "uses": "Il est immangeable. Certaines personnes ont eu des troubles gastro-intestinaux après l'avoir consommé, et il ne doit pas être récolté pour la table.",
+      "confusion": "Pluteus cervinus peut se ressembler à l'état jeune, mais ses lames sont libres et deviennent roses, et il n'a pas de cordons blancs à la base. Hymenopellis radicata a un chapeau pâle, visqueux et ridé, et un long pied effilé, radicant, sans les cordons blancs de cette espèce. Tricholomopsis rutilans a un chapeau jaune à écailles rougeâtres et des lames jaunes. Melanoleuca melaleuca a un chapeau gris-brun plus lisse, des lames étroites et serrées, et pas de cordons mycéliens.",
+      "notes": "Les cordons mycéliens blancs, ou « lacets », à la base du pied sont le caractère de terrain le plus utile. Les récoltes nord-américaines autrefois placées sous ce nom sont aujourd'hui traitées comme des espèces distinctes et ne sont pas décrites ici.",
+      "names": [
+        "Collybie à lames larges"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "Collybie à larges feuillets"
+    },
+    "he": {
+      "description": "פטריית יער בינונית, אפורה-חומה, עם כובע יבש מפוספס באופן רדיאלי, דפים רחבים מאוד לבנים עד שמנת, וחבלים מיסליאליים לבנים ארוכים בבסיס הרגל. היא גדלה על עץ נשיר רקוב או לידו, או מעץ קבור, בשכבת עלים בשטח נרחב של אירופה.",
+      "cap": "הכובע בקוטר 6–14 cm, יבש ואפור-חום עד חום ספיה כהה, עם פסים רדיאליים כהים עדינים. תחילה הוא קמור לרוחב, אחר כך כמעט שטוח, לעיתים עם שקע מרכזי קל או גבשושית נמוכה. השוליים עלולים להיסדק באופן רדיאלי עם הגיל.",
+      "hymenium": "הדפים לבנים עד שמנת, רחבים מאוד ומשונצים ליד הרגל (סינואטיים עד מחוברים). הם אינם חופשיים ואינם ורודים. בגופי פרי זקנים הם עלולים להיות גליים.",
+      "stipe": "הרגל באורך 5–15 cm. עובייה 0,6–1 cm, גלילית ומוצקה, לבנבנה עם סיבים אפורים-חומים עדינים ובהירה יותר בקצה. אין טבעת. מבסיס הרגל יוצאים חבלים מיסליאליים לבנים ארוכים על פני העץ ואל השכבה.",
+      "flesh": "הבשר דק ולבן, בלי ריח מובהק.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים הם 7–10 × 6–8,5 µm.",
+      "habitat": "זוהי ספרוטרופית על עץ נשיר רקוב, כולל אשור ואלון, ועל עץ קבור בשכבת העלים של היער; לעיתים רחוקות יותר היא נמצאת ליד מחטניים. חבלים מיסליאליים לבנים ארוכים מחברים את בסיס הרגל לעץ. היא מניבה מאי עד נובמבר ונפוצה באירופה.",
+      "uses": "היא אינה אכילה. אצל אנשים אחדים הופיעו הפרעות במערכת העיכול לאחר שאכלו אותה, ואין לאסוף אותה לשולחן.",
+      "confusion": "Pluteus cervinus עלול להיראות דומה בצעירותו, אך הדפים שלו חופשיים והופכים ורודים, ואין חבלים לבנים בבסיס. ל-Hymenopellis radicata כובע חיוור, רירני ומקומט, ורגל ארוכה, מתחדדת ומשתרשת, בלי החבלים הלבנים של מין זה. ל-Tricholomopsis rutilans כובע צהוב עם קשקשים אדמדמים ודפים צהובים. ל-Melanoleuca melaleuca כובע אפור-חום חלק יותר, דפים צרים וצפופים, ואין חבלים מיסליאליים.",
+      "notes": "החבלים המיסליאליים הלבנים בבסיס הרגל הם הסימן השדה המועיל ביותר. אוספים צפון-אמריקאיים שבעבר שויכו לשם זה נחשבים כיום למינים נפרדים ואינם מתוארים כאן.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "צמרית רחבת דפים"
+    },
+    "hi": {
+      "description": "मध्यम आकार का, धूसर-भूरा वन मशरूम, जिसका टोपी सूखी और त्रिज्यतः धारीदार होती है, गिल बहुत चौड़ी सफ़ेद से क्रीम रंग की होती हैं, और डंठल के आधार पर लंबे सफ़ेद माइसीलियम रज्जु होते हैं. यह सड़ती हुई पर्णपाती लकड़ी पर या उसके पास, अथवा दबी हुई लकड़ी से, यूरोप के बड़े भाग में पत्ती-कर्कट में उगता है.",
+      "cap": "टोपी 6–14 cm चौड़ी, सूखी और धूसर-भूरे से गहरे सेपिया रंग तक होती है, जिसमें महीन गहरी त्रिज्य धारियाँ होती हैं. पहले यह चौड़ी उभरी हुई होती है, फिर लगभग चपटी, अक्सर हल्के मध्य गर्त या नीची उभरी गाँठ के साथ. किनारा आयु के साथ त्रिज्यतः फट सकता है.",
+      "hymenium": "गिल सफ़ेद से क्रीम रंग की, बहुत चौड़ी और डंठल पर खाँचीदार (साइन्यूएट से संलग्न) होती हैं. वे न तो मुक्त होती हैं और न गुलाबी. पुराने फलन-पिंडों में वे लहरदार हो सकती हैं.",
+      "stipe": "डंठल 5–15 cm लंबा होता है. इसकी मोटाई 0.6–1 cm है, यह बेलनाकार और दृढ़ है, महीन धूसर-भूरे रेशों के साथ सफ़ेद-सा, और शीर्ष पर अधिक फीका. वलय नहीं होता. आधार से लंबे सफ़ेद माइसीलियम रज्जु लकड़ी पर और कर्कट में फैलते हैं.",
+      "flesh": "मांस पतला और सफ़ेद है, और कोई विशेष गंध नहीं होती.",
+      "sporePrint": "बीजाणु-छाप सफ़ेद होती है. बीजाणु 7–10 × 6–8.5 µm के होते हैं.",
+      "habitat": "यह सड़ती हुई पर्णपाती लकड़ी, जिसमें बीच और ओक शामिल हैं, तथा वन के पत्ती-कर्कट में दबी लकड़ी पर एक सैप्रोट्रॉफ़ है; शंकुधारी वृक्षों के पास यह कम मिलता है. लंबे सफ़ेद माइसीलियम रज्जु डंठल के आधार को लकड़ी से जोड़ते हैं. यह मई से नवंबर तक फलता है और यूरोप में सामान्य है.",
+      "uses": "यह अखाद्य है. कुछ लोगों को खाने के बाद जठरांत्र संबंधी तकलीफ़ हुई है, और इसे भोजन के लिए नहीं तोड़ना चाहिए.",
+      "confusion": "Pluteus cervinus युवा अवस्था में समान लग सकता है, पर उसकी गिल मुक्त होती हैं और गुलाबी हो जाती हैं, और आधार पर सफ़ेद रज्जु नहीं होते. Hymenopellis radicata की टोपी फीकी, चिपचिपी और झुर्रीदार होती है, और डंठल लंबा, पतला होता हुआ तथा जड़ जैसा होता है, इस जाति के सफ़ेद रज्जुओं के बिना. Tricholomopsis rutilans की टोपी पीली होती है लाल-से शल्कों के साथ और गिल पीली होती हैं. Melanoleuca melaleuca की टोपी अधिक चिकनी धूसर-भूरी होती है, गिल घनी और संकरी होती हैं, और माइसीलियम रज्जु नहीं होते.",
+      "notes": "डंठल के आधार पर सफ़ेद माइसीलियम रज्जु सबसे सहायक क्षेत्र-लक्षण हैं. उत्तर अमेरिकी संग्रह जो कभी इस नाम के अंतर्गत रखे जाते थे, अब अलग जातियों के रूप में माने जाते हैं और यहाँ वर्णित नहीं हैं.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika, sivosmeđa šumska gljiva sa suhim, radijalno prugastim klobukom, vrlo širokim bijelim do krem lastima i dugim bijelim micelijskim vrpcama na dnu stručka. Raste na trulom lisnatom drvu ili u njegovoj blizini, ili iz zakopanog drva, u lisnom otpadu na velikom dijelu Europe.",
+      "cap": "Klobuk ima 6–14 cm u promjeru, suh je i sivosmeđ do tamnosepijast, s tankim tamnim radijalnim prugama. Najprije je široko ispupčen, zatim gotovo ravan, često s blagim središnjim udubljenjem ili niskim humkom. Rub se starenjem može radijalno rascijepiti.",
+      "hymenium": "Lamele su bijele do krem, vrlo široke i uz stručak izrezane (sinuatne do prirasle). Nisu slobodne ni ružičaste. Kod starijih plodnih tijela mogu biti valovite.",
+      "stipe": "Stručak je dugačak 5–15 cm. Debljine je 0,6–1 cm, cilindričan i čvrst, bjelkast s tankim sivosmeđim niticama i na vrhu svjetliji. Prsten nije prisutan. Od dna se pružaju duge bijele micelijske vrpce po drvu i u otpad.",
+      "flesh": "Meso je tanko i bijelo, bez karakterističnog mirisa.",
+      "sporePrint": "Otisak spora je bijel. Spore mjere 7–10 × 6–8,5 µm.",
+      "habitat": "Saprotrof je na trulom lisnatom drvu, uključujući bukvu i hrast, te na zakopanom drvu u šumskom lisnom otpadu; rjeđe se nalazi uz crnogoricu. Duge bijele micelijske vrpce pričvršćuju dno stručka za drvo. Plodi od svibnja do studenoga i u Europi je česta.",
+      "uses": "Nije jestiva. U nekih je ljudi nakon jela izazvala tegobe probavnog sustava i ne treba je brati za jelo.",
+      "confusion": "Pluteus cervinus u mladosti može izgledati slično, ali ima slobodne lamele koje postaju ružičaste i na dnu nema bijelih vrpci. Hymenopellis radicata ima sluzav, naboran blijedi klobuk i dugačak, suženi, korijenasti stručak bez bijelih vrpci ove vrste. Tricholomopsis rutilans ima žuti klobuk s crvenkastim ljuskama i žute lamele. Melanoleuca melaleuca ima glađi sivosmeđi klobuk, guste uske lamele i nema micelijskih vrpci.",
+      "notes": "Bijele micelijske vrpce na dnu stručka najkorisnije su terensko obilježje. Sjevernoamerički nalazi nekoć svrstani pod ovo ime danas se smatraju zasebnim vrstama i ovdje nisu opisani.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Közepes méretű, szürkésbarna erdei gomba, száraz, sugarasan csíkos kalappal, igen széles fehér vagy krémszínű lemezekkel és hosszú fehér micéliumzsinórokkal a tönk tövénél. Korhadó lombosfa faanyagán vagy annak közelében, illetve eltemetett fából nő, avarban Európa nagy részén.",
+      "cap": "A kalap 6–14 cm átmérőjű, száraz, szürkésbarna vagy sötét szépia színű, finom sötét sugaras csíkokkal. Először szélesen domború, később majdnem lapos, gyakran enyhe középső bemélyedéssel vagy alacsony púppal. A széle korral sugarasan berepedezhet.",
+      "hymenium": "A lemezek fehérek vagy krémszínűek, igen szélesek, és a tönknél kivágottak (sinuáltak vagy lefutók helyett a tönkhöz nőttek). Nem szabadok és nem rózsaszínűek. Idősebb termőtesteken hullámossá válhatnak.",
+      "stipe": "A tönk 5–15 cm hosszú. Vastagsága 0,6–1 cm, hengeres és szilárd, fehéres, finom szürkésbarna szálacskákkal, a csúcsán halványabb. Gallérja nincs. A tőből hosszú fehér micéliumzsinórok futnak a fán és az avarba.",
+      "flesh": "A hús vékony és fehér, nincs jellegzetes szaga.",
+      "sporePrint": "A spórapor fehér. A spórák 7–10 × 6–8,5 µm méretűek.",
+      "habitat": "Szaprotróf korhadó lombosfa faanyagán, többek között bükkön és tölgyön, valamint eltemetett fán, az erdei avarban; ritkábban tűlevelűek mellett található. Hosszú fehér micéliumzsinórok rögzítik a tönk tövét a fához. Májústól novemberig terem, és Európában gyakori.",
+      "uses": "Ehetetlen. Egyes embereknél evés után gyomor-bél panaszokat okozott, és nem szabad étkezési célra gyűjteni.",
+      "confusion": "A Pluteus cervinus fiatalon hasonlíthat rá, de lemezei szabadok és rózsaszínűvé válnak, és a tövén nincsenek fehér zsinórok. A Hymenopellis radicata nyálkás, ráncos, sápadt kalapú, hosszú, keskenyedő, gyökerező tönkű, e faj fehér zsinórjai nélkül. A Tricholomopsis rutilans sárga kalapú, vöröses pikkelyekkel és sárga lemezekkel. A Melanoleuca melaleuca simább szürkésbarna kalapú, sűrű keskeny lemezű, és nincs micéliumzsinórja.",
+      "notes": "A tönk tövén lévő fehér micéliumzsinórok a leghasznosabb terepi bélyeg. Az egykor e név alá sorolt észak-amerikai gyűjtéseket ma külön fajokként kezelik, és itt nem ismertetjük őket.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://hu.wikipedia.org/wiki/Sz%C3%A9leslemez%C5%B1_f%C3%BCl%C5%91ke"
+      ],
+      "label": "Széleslemezű fülőke"
+    },
+    "id": {
+      "description": "Jamur hutan berukuran sedang, abu-abu kecokelatan, dengan tudung kering yang bergaris radial, insang sangat lebar berwarna putih hingga krem, dan tali miselium putih yang panjang di pangkal batang. Tumbuh pada atau dekat kayu daun yang membusuk, atau dari kayu yang terkubur, di serasah daun di sebagian besar Eropa.",
+      "cap": "Tudung berdiameter 6–14 cm, kering dan abu-abu kecokelatan hingga sepia gelap, dengan garis radial gelap yang halus. Mula-mula cembung lebar, kemudian hampir datar, sering dengan cekungan tengah yang dangkal atau umbo rendah. Tepi dapat retak secara radial seiring usia.",
+      "hymenium": "Insang berwarna putih hingga krem, sangat lebar, dan berlekuk pada batang (sinuat hingga adneks). Insang tidak bebas dan tidak merah muda. Pada tubuh buah yang lebih tua, insang dapat menjadi bergelombang.",
+      "stipe": "Batang panjangnya 5–15 cm. Tebalnya 0,6–1 cm, silindris dan kokoh, keputihan dengan fibril abu-abu kecokelatan halus, dan lebih pucat di ujung. Tidak ada cincin. Dari pangkal, tali miselium putih yang panjang merambat di atas kayu dan ke dalam serasah.",
+      "flesh": "Daging tipis dan putih, tanpa bau yang khas.",
+      "sporePrint": "Jejak spora berwarna putih. Spora berukuran 7–10 × 6–8,5 µm.",
+      "habitat": "Ia adalah saprotrof pada kayu daun yang membusuk, termasuk beech dan ek, dan pada kayu terkubur di serasah hutan; lebih jarang ditemukan dekat konifer. Tali miselium putih yang panjang melekatkan pangkal batang pada kayu. Ia berbuah dari Mei hingga November dan umum di Eropa.",
+      "uses": "Tidak dapat dimakan. Beberapa orang mengalami gangguan gastrointestinal setelah memakannya, dan jamur ini tidak boleh dipungut untuk hidangan.",
+      "confusion": "Pluteus cervinus ketika muda dapat tampak serupa, tetapi insangnya bebas dan menjadi merah muda, dan tidak memiliki tali putih di pangkal. Hymenopellis radicata memiliki tudung pucat yang berlendir dan berkerut, serta batang panjang yang meruncing dan berakar, tanpa tali putih spesies ini. Tricholomopsis rutilans memiliki tudung kuning dengan sisik kemerahan dan insang kuning. Melanoleuca melaleuca memiliki tudung abu-abu kecokelatan yang lebih halus, insang sempit yang rapat, dan tidak memiliki tali miselium.",
+      "notes": "Tali miselium putih di pangkal batang adalah ciri lapangan yang paling berguna. Koleksi Amerika Utara yang dulu dimasukkan di bawah nama ini kini diperlakukan sebagai spesies terpisah dan tidak diuraikan di sini.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo boschivo di taglia media, grigio-bruno, con cappello asciutto striato radialmente, lamelle molto larghe, bianche o crema, e lunghi cordoni miceliali bianchi alla base del gambo. Cresce su legno di latifoglie in decomposizione o nelle vicinanze, o da legno interrato, nella lettiera di foglie in gran parte d'Europa.",
+      "cap": "Il cappello misura 6–14 cm di diametro, è asciutto e grigio-bruno fino a seppia scuro, con sottili striature radiali scure. All'inizio è ampiamente convesso, poi quasi piano, spesso con una lieve depressione centrale o un basso umbone. Il margine può fendersi radialmente con l'età.",
+      "hymenium": "Le lamelle sono bianche o crema, molto larghe e sinuate o adnate al gambo. Non sono libere né rosa. Nei carpofori più vecchi possono diventare ondulate.",
+      "stipe": "Il gambo è lungo 5–15 cm. È spesso 0,6–1 cm, cilindrico e sodo, biancastro con sottili fibrille grigio-brune e più chiaro all'apice. Manca l'anello. Dalla base partono lunghi cordoni miceliali bianchi sul legno e nella lettiera.",
+      "flesh": "La carne è sottile e bianca, senza odore particolare.",
+      "sporePrint": "La sporata è bianca. Le spore misurano 7–10 × 6–8,5 µm.",
+      "habitat": "È un saprotrofo su legno di latifoglie in decomposizione, tra cui faggio e quercia, e su legno interrato, nella lettiera forestale; meno spesso si trova presso le conifere. Lunghi cordoni miceliali bianchi collegano la base del gambo al legno. Fruttifica da maggio a novembre ed è comune in Europa.",
+      "uses": "È immangiabile. Alcune persone hanno avuto disturbi gastrointestinali dopo averlo mangiato, e non va raccolto per la tavola.",
+      "confusion": "Pluteus cervinus può sembrare simile da giovane, ma ha lamelle libere che diventano rosa e non ha cordoni bianchi alla base. Hymenopellis radicata ha un cappello chiaro, viscido e grinzoso e un gambo lungo, assottigliato e radicante, senza i cordoni bianchi di questa specie. Tricholomopsis rutilans ha un cappello giallo con squame rossastre e lamelle gialle. Melanoleuca melaleuca ha un cappello grigio-bruno più liscio, lamelle strette e fitte e nessun cordone miceliale.",
+      "notes": "I cordoni miceliali bianchi alla base del gambo sono il carattere di campo più utile. I reperti nordamericani un tempo attribuiti a questo nome sono oggi trattati come specie distinte e non sono descritti qui.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "中型の灰褐色の森林性きのこで、乾燥して放射状の条線があるかさ、非常に幅広い白からクリーム色のひだ、および柄の基部の長い白い菌糸束をもつ。ヨーロッパの広い範囲で、腐朽した広葉樹の材上やその付近、あるいは埋もれた材から、落葉の中に生じる。",
+      "cap": "かさは径 6–14 cm、乾燥し、灰褐色から暗いセピア色で、細い暗い放射状の条線がある。初めは広く凸形、のちほぼ平らになり、しばしば浅い中央の窪みや低い盛り上がりがある。縁は老化とともに放射状に裂けることがある。",
+      "hymenium": "ひだは白からクリーム色で非常に幅広く、柄のところで湾入する（湾生から上生）。離生ではなく、桃色にもならない。古い子実体では波打つことがある。",
+      "stipe": "柄は長さ 5–15 cm。太さは 0.6–1 cm で、円柱形でしっかりしており、細い灰褐色の繊維に覆われた白っぽい色で、先端はより淡い。つばはない。基部から長い白い菌糸束が材の上と落葉の中へ伸びる。",
+      "flesh": "肉は薄くて白く、特有の香りはない。",
+      "sporePrint": "胞子紋は白色。胞子は 7–10 × 6–8.5 µm。",
+      "habitat": "ブナやオークを含む腐朽した広葉樹の材、および林床の落葉に埋もれた材上の腐生菌である。針葉樹の近くではよりまれ。長い白い菌糸束が柄の基部を材につなぐ。5月から11月に子実体をつけ、ヨーロッパでは普通種である。",
+      "uses": "食用には適さない。食べたあと胃腸の不調を起こした人がおり、食卓用に採集すべきではない。",
+      "confusion": "Pluteus cervinus は若いときに似て見えることがあるが、ひだは離生で桃色になり、基部に白い束がない。Hymenopellis radicata は粘性がありしわのある淡色のかさと、長く先細りして根状に伸びる柄をもち、本種のような白い束はない。Tricholomopsis rutilans は赤みを帯びた鱗片のある黄色い傘と黄色いひだをもつ。Melanoleuca melaleuca はより滑らかな灰褐色のかさと密で狭いひだをもち、菌糸束はない。",
+      "notes": "柄の基部の白い菌糸束は、野外で最も役立つ特徴である。かつてこの名の下に置かれた北米の採集品は、現在は別種として扱われ、ここでは記述しない。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "중간 크기의 회갈색 산림 버섯으로, 건조하고 방사상으로 줄무늬가 있는 갓, 매우 넓은 흰색 또는 크림색 주름살, 그리고 대 밑동의 긴 흰색 균사 다발을 지닌다. 유럽 전역의 넓은 범위에서 썩는 활엽수 목재 위나 근처, 또는 묻힌 목재에서, 낙엽층에 난다.",
+      "cap": "갓은 지름 6–14 cm이고, 건조하며 회갈색에서 짙은 세피아색이고, 가늘고 어두운 방사상 줄무늬가 있다. 처음에는 넓게 볼록하다가 나중에는 거의 편평해지며, 종종 얕은 중앙 움푹한 곳이나 낮은 돌출이 있다. 가장자리는 나이가 들면서 방사상으로 갈라질 수 있다.",
+      "hymenium": "주름살은 흰색에서 크림색이고 매우 넓으며, 대에서 만입된다(만입착생 내지 부착생). 떨어져 나지 않고 분홍색도 아니다. 오래된 자실체에서는 물결칠 수 있다.",
+      "stipe": "대는 길이 5–15 cm이다. 두께는 0.6–1 cm이고, 원기둥 모양이며 단단하고, 가는 회갈색 섬유가 있는 회백색이며 꼭대기가 더 옅다. 턱받이는 없다. 밑동에서 긴 흰색 균사 다발이 목재 위와 낙엽층으로 뻗는다.",
+      "flesh": "살은 얇고 하얗며, 뚜렷한 냄새는 없다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 7–10 × 6–8.5 µm이다.",
+      "habitat": "너도밤나무와 참나무를 포함한 썩는 활엽수 목재와, 숲 낙엽층에 묻힌 목재 위의 부생균이다. 침엽수 근처에서는 더 드물다. 긴 흰색 균사 다발이 대 밑동을 목재에 붙인다. 5월부터 11월까지 자실체를 내며 유럽에서는 흔하다.",
+      "uses": "식용할 수 없다. 먹은 뒤 위장 장애를 겪은 사람이 있으며, 식탁용으로 채집해서는 안 된다.",
+      "confusion": "Pluteus cervinus는 어릴 때 비슷해 보일 수 있으나, 주름살이 떨어져 나고 분홍색으로 변하며, 밑동에 흰색 다발이 없다. Hymenopellis radicata는 점성이 있고 주름진 옅은 갓과, 길고 가늘어지며 뿌리처럼 뻗는 대를 지니며, 이 종의 흰색 다발은 없다. Tricholomopsis rutilans는 붉은빛이 도는 비늘이 있는 노란 갓과 노란 주름살을 지닌다. Melanoleuca melaleuca는 더 매끈한 회갈색 갓과 촘촘하고 좁은 주름살을 지니며 균사 다발이 없다.",
+      "notes": "대 밑동의 흰색 균사 다발이 가장 유용한 야외 특징이다. 예전에 이 이름 아래 두었던 북아메리카 채집물은 이제 별개의 종으로 다루며, 여기서는 기술하지 않는다.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "큰솔버섯"
+    },
+    "lt": {
+      "description": "Vidutinio dydžio, pilkai ruda miško grybas su sausa, radialiai dryžuota kepurėle, labai plačiomis baltomis ar gelsvai kreminėmis lakštelėmis ir ilgais baltais grybienos šniūrais kotelio pamate. Jis auga ant pūvančios lapuočių medienos arba šalia jos, arba iš užkastos medienos, lapų paklotėje didelėje Europos dalyje.",
+      "cap": "Kepurėlė yra 6–14 cm skersmens, sausa ir pilkai ruda iki tamsiai sepijinės, su smulkiomis tamsiomis radialinėmis juostelėmis. Iš pradžių ji plačiai iškili, vėliau beveik plokščia, dažnai su nedideliu įdubimu viduryje arba žema gumburėle. Kraštas su amžiumi gali radialiai suskilti.",
+      "hymenium": "Lakštelės baltos ar gelsvai kreminės, labai plačios ir prie kotelio įpjautos (sinuatinės iki priaugusių). Jos nėra laisvos ir nėra rausvos. Senesniuose vaisiakūniuose jos gali būti banguotos.",
+      "stipe": "Kotelis yra 5–15 cm ilgio. Jis yra 0,6–1 cm storio, cilindriškas ir tvirtas, balsvas su smulkiomis pilkai rudomis skaidulėlėmis ir šviesesnis viršūnėje. Žiedo nėra. Nuo pamato eina ilgi balti grybienos šniūrai per medieną ir į paklotę.",
+      "flesh": "Mėsa plona ir balta, be ryškaus kvapo.",
+      "sporePrint": "Sporų milteliai balti. Sporos yra 7–10 × 6–8,5 µm.",
+      "habitat": "Tai saprotrofas ant pūvančios lapuočių medienos, įskaitant buką ir ąžuolą, ir ant užkastos medienos miško lapų paklotėje; rečiau aptinkamas prie spygliuočių. Ilgi balti grybienos šniūrai pritvirtina kotelio pamatą prie medienos. Derlius būna nuo gegužės iki lapkričio, Europoje jis dažnas.",
+      "uses": "Jis nevalgomas. Kai kuriems žmonėms po valgio sukėlė virškinimo sutrikimų ir jo negalima rinkti maistui.",
+      "confusion": "Pluteus cervinus jaunas gali atrodyti panašiai, bet jo lakštelės laisvos ir parausta, o pamate nėra baltų šniūrų. Hymenopellis radicata turi gleivėtą, raukšlėtą šviesią kepurėlę ir ilgą, smailėjantį, šakninį kotelį be šios rūšies baltų šniūrų. Tricholomopsis rutilans turi geltoną kepurėlę su rausvais žvyneliais ir geltonas lakšteles. Melanoleuca melaleuca turi lygesnę pilkai rudą kepurėlę, tankias siauras lakšteles ir neturi grybienos šniūrų.",
+      "notes": "Balti grybienos šniūrai kotelio pamate yra naudingiausias požymis gamtoje. Šiaurės Amerikos rinkiniai, kadaise priskirti šiam vardui, dabar laikomi atskiromis rūšimis ir čia neaprašomi.",
+      "names": [
+        "Plačialakštė kremblė"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://lt.wikipedia.org/wiki/Pla%C4%8Dialap%C4%97_krembl%C4%97"
+      ],
+      "label": "Plačialapė kremblė"
+    },
+    "lv": {
+      "description": "Vidēja lieluma, pelēkbrūna meža sēne ar sausu, radiāli svītrainu cepurīti, ļoti platām baltām līdz krēmkrāsas lapiņām un gariem baltiem micēlija aukliņām kātiņa pamatnē. Tā aug uz trūdošas lapkoku koksnes vai tās tuvumā, vai no ieraktas koksnes, lapu krittienī lielā daļā Eiropas.",
+      "cap": "Cepurīte ir 6–14 cm plata, sausa un pelēkbrūna līdz tumši sēpijas krāsai, ar sīkām tumšām radiālām svītrām. Sākumā tā ir plaši izliekta, vēlāk gandrīz plakana, bieži ar nelielu vidus iedobumu vai zemu umbo. Mala ar vecumu var radiāli ieplīst.",
+      "hymenium": "Lapiņas ir baltas līdz krēmkrāsas, ļoti platas un pie kātiņa iegrieztas (sinuātas līdz pieaugušām). Tās nav brīvas un nav rozā. Vecākos augļķermeņos tās var kļūt viļņotas.",
+      "stipe": "Kātiņš ir 5–15 cm garš. Tas ir 0,6–1 cm biezs, cilindrisks un stingrs, bālgans ar sīkām pelēkbrūnām šķiedriņām un gaišāks galotnē. Gredzena nav. No pamatnes iet gari balti micēlija aukliņas pa koksni un kritienī.",
+      "flesh": "Mīkstums ir plāns un balts, bez izteiktas smaržas.",
+      "sporePrint": "Sporu pulveris ir balts. Sporas ir 7–10 × 6–8,5 µm.",
+      "habitat": "Tā ir saprotrofa uz trūdošas lapkoku koksnes, tostarp dižskābarža un ozola, un uz ieraktas koksnes meža lapu krittienī; retāk sastopama pie skuju kokiem. Gari balti micēlija aukliņas piestiprina kātiņa pamatni pie koksnes. Tā aug no maija līdz novembrim un Eiropā ir bieži sastopama.",
+      "uses": "Tā nav ēdama. Dažiem cilvēkiem pēc ēšanas ir bijuši gremošanas traucējumi, un to nevajadzētu vākt ēšanai.",
+      "confusion": "Pluteus cervinus jauns var izskatīties līdzīgi, bet tā lapiņas ir brīvas un kļūst rozā, un pamatnē nav baltu aukliņu. Hymenopellis radicata ir gļotaina, saburzīta, gaiša cepurīte un garš, sašaurināts, sakņojošs kātiņš bez šīs sugas baltajām aukliņām. Tricholomopsis rutilans ir dzeltena cepurīte ar sārtām zvīņām un dzeltenas lapiņas. Melanoleuca melaleuca ir gludāka pelēkbrūna cepurīte, biezas šauras lapiņas un nav micēlija aukliņu.",
+      "notes": "Baltie micēlija aukliņas kātiņa pamatnē ir visnoderīgākā pazīme dabā. Ziemeļamerikas atradumi, kas kādreiz tika pievienoti šim nosaukumam, tagad tiek uzskatīti par atsevišķām sugām un šeit nav aprakstīti.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "Platlapiņu dāldersēne"
+    },
+    "nl": {
+      "description": "Een middelgrote, grijze tot bruine boszwam met een droge, radiaal gestreepte hoed, zeer brede witte tot roomkleurige lamellen en lange witte myceliumstrengen aan de voet van de steel. Hij groeit op of bij rottend loofhout, of vanuit begraven hout, in de bladstrooisellaag in een groot deel van Europa.",
+      "cap": "De hoed is 6–14 cm breed, droog en grijsbruin tot donkersepia, met fijne donkere radiale strepen. Hij is eerst breed gewelfd, later bijna vlak, vaak met een lichte centrale inzinking of een lage umbo. De rand kan met de leeftijd radiaal inscheuren.",
+      "hymenium": "De lamellen zijn wit tot roomkleurig, zeer breed en bij de steel ingebocht (sinuaat tot aangehecht). Ze zijn niet vrij en niet roze. Bij oudere vruchtlichamen kunnen ze golvend worden.",
+      "stipe": "De steel is 5–15 cm lang. Hij is 0,6–1 cm dik, cilindrisch en stevig, witachtig met fijne grijsbruine vezeltjes en bleker aan de top. Een ring ontbreekt. Vanuit de voet lopen lange witte myceliumstrengen over het hout en de strooisellaag in.",
+      "flesh": "Het vlees is dun en wit en heeft geen opvallende geur.",
+      "sporePrint": "De sporenafdruk is wit. De sporen meten 7–10 × 6–8,5 µm.",
+      "habitat": "Het is een saprotroof op rottend loofhout, waaronder beuk en eik, en op begraven hout in bosstrooisel; minder vaak wordt hij bij naaldbomen gevonden. Lange witte myceliumstrengen hechten de steelvoet aan het hout. Hij vrucht van mei tot november en is in Europa algemeen.",
+      "uses": "Hij is oneetbaar. Sommige mensen kregen na het eten maag-darmklachten, en hij moet niet voor de pot worden verzameld.",
+      "confusion": "Pluteus cervinus kan jong vergelijkbaar lijken, maar heeft vrije lamellen die roze worden, en geen witte strengen aan de voet. Hymenopellis radicata heeft een slijmerige, gerimpelde bleke hoed en een lange, taps toelopende, wortelende steel zonder de witte strengen van deze soort. Tricholomopsis rutilans heeft een gele hoed met roodachtige schubben en gele lamellen. Melanoleuca melaleuca heeft een gladdere grijsbruine hoed, dichte smalle lamellen en geen myceliumstrengen.",
+      "notes": "De witte myceliumstrengen of 'veters' aan de steelvoet zijn het nuttigste veldkenmerk. Noord-Amerikaanse vondsten die vroeger onder deze naam werden geplaatst, worden nu als aparte soorten behandeld en hier niet beschreven.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://nl.wikipedia.org/wiki/Breedplaatstreephoed"
+      ],
+      "label": "Breedplaatstreephoed"
+    },
+    "no": {
+      "description": "En middels stor, gråbrun skogsopp med tørr, radialt stripete hatt, svært brede hvite til kremfargede skiver og lange hvite mycelstrenger ved foten av stilken. Den vokser på eller nær råtnende lauvved, eller fra nedgravd ved, i løvstrøet over store deler av Europa.",
+      "cap": "Hatten er 6–14 cm bred, tørr og gråbrun til mørk sepiabrun, med fine mørke radiale striper. Den er først bredt hvelvet, senere nesten flat, ofte med en svak midtforsenkning eller en lav umbo. Randen kan med alderen sprekke radialt.",
+      "hymenium": "Skivene er hvite til kremfargede, svært brede og innbuktet ved stilken (sinuate til festede). De er verken frie eller rosa. Hos eldre fruktlegemer kan de bli bølgete.",
+      "stipe": "Stilken er 5–15 cm lang. Den er 0,6–1 cm tykk, sylindrisk og fast, hvitaktig med fine gråbrune fibriller og blekere i toppen. Ring mangler. Fra basis løper lange hvite mycelstrenger over veden og ut i strøet.",
+      "flesh": "Kjøttet er tynt og hvitt og har ingen særlig lukt.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene måler 7–10 × 6–8,5 µm.",
+      "habitat": "Den er saprotrof på råtnende lauvved, blant annet bøk og eik, og på nedgravd ved i skogens løvstrø; sjeldnere finnes den ved bartrær. Lange hvite mycelstrenger fester stilkbasen til veden. Den frukter fra mai til november og er vanlig i Europa.",
+      "uses": "Den er uspiselig. Noen mennesker har fått mage-tarmplager etter å ha spist den, og den bør ikke sankes til mat.",
+      "confusion": "Pluteus cervinus kan som ung se lik ut, men har frie skiver som blir rosa, og ingen hvite strenger ved basis. Hymenopellis radicata har en slimete, rynkete blek hatt og en lang, avsmalnende, rotende stilk uten denne artens hvite strenger. Tricholomopsis rutilans har en gul hatt med rødaktige skjell og gule skiver. Melanoleuca melaleuca har en jevnere gråbrun hatt, tette smale skiver og ingen mycelstrenger.",
+      "notes": "De hvite mycelstrengene ved stilkbasen er det mest nyttige feltkjennetegnet. Nordamerikanske funn som tidligere ble ført til dette navnet behandles nå som egne arter og beskrives ikke her.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "tægersopp"
+    },
+    "pl": {
+      "description": "Średniej wielkości, szarobrązowy grzyb leśny o suchym, promieniście prążkowanym kapeluszu, bardzo szerokich białych do kremowych blaszkach i długich białych sznurach grzybni u nasady trzonu. Rośnie na butwiejącym drewnie drzew liściastych lub w jego pobliżu, albo z drewna zagrzebanego, w ściółce liściastej na dużej części Europy.",
+      "cap": "Kapelusz ma 6–14 cm średnicy, jest suchy i szarobrązowy do ciemnosepiowego, z delikatnymi ciemnymi prążkami promienistymi. Najpierw jest szeroko wypukły, później niemal płaski, często z lekkim wgłębieniem na środku lub niskim garbkiem. Brzeg z wiekiem może pękać promieniście.",
+      "hymenium": "Blaszki są białe do kremowych, bardzo szerokie i przy trzonie wykrojone (zatokowate do przyrośniętych). Nie są wolne ani różowe. U starszych owocników mogą być pofalowane.",
+      "stipe": "Trzon ma 5–15 cm długości. Ma 0,6–1 cm grubości, jest walcowaty i twardy, białawy z delikatnymi szarobrązowymi włókienkami i jaśniejszy przy wierzchołku. Pierścienia brak. Z nasady wychodzą długie białe sznury grzybni, biegnące po drewnie i w ściółkę.",
+      "flesh": "Miąższ jest cienki i biały, bez wyraźnego zapachu.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki mają 7–10 × 6–8,5 µm.",
+      "habitat": "Jest saprotrofem na butwiejącym drewnie drzew liściastych, w tym buka i dębu, oraz na zagrzebanym drewnie, w leśnej ściółce liściastej; rzadziej występuje przy drzewach iglastych. Długie białe sznury grzybni łączą nasadę trzonu z drewnem. Owocniki pojawiają się od maja do listopada i w Europie jest pospolity.",
+      "uses": "Jest niejadalny. U niektórych osób po spożyciu powodował dolegliwości żołądkowo-jelitowe i nie należy go zbierać do celów kulinarnych.",
+      "confusion": "Pluteus cervinus w młodości może wyglądać podobnie, ale ma wolne blaszki, które różowieją, i nie ma białych sznurów u nasady. Hymenopellis radicata ma śluzowaty, pomarszczony, blady kapelusz i długi, zwężający się, korzeniący się trzon bez białych sznurów tego gatunku. Tricholomopsis rutilans ma żółty kapelusz z czerwonawymi łuskami i żółte blaszki. Melanoleuca melaleuca ma gładszy szarobrązowy kapelusz, gęste wąskie blaszki i nie ma sznurów grzybni.",
+      "notes": "Białe sznury grzybni, czyli „sznurki”, u nasady trzonu są najbardziej pomocną cechą terenową. Zbiory północnoamerykańskie dawniej zaliczane do tej nazwy są dziś traktowane jako osobne gatunki i nie są tu opisane.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://pl.wikipedia.org/wiki/Pieni%C4%85%C5%BCnica_szerokoblaszkowa"
+      ],
+      "label": "Pieniążnica szerokoblaszkowa"
+    },
+    "pt": {
+      "description": "Um cogumelo florestal de tamanho médio, pardo-acinzentado, com chapéu seco estriado radialmente, lâminas muito largas, brancas a creme, e longos cordões miceliais brancos na base do pé. Cresce sobre madeira de folhosas em decomposição ou perto dela, ou a partir de madeira enterrada, na folhada de grande parte da Europa.",
+      "cap": "O chapéu tem 6–14 cm de diâmetro, é seco e pardo-acinzentado a sépia-escuro, com finas estrias radiais escuras. É primeiro largamente convexo e depois quase plano, muitas vezes com uma ligeira depressão central ou um umbo baixo. A margem pode fender-se radialmente com a idade.",
+      "hymenium": "As lâminas são brancas a creme, muito largas e recortadas junto ao pé (sinuadas a adnadas). Não são livres nem cor-de-rosa. Nos basidiomas mais velhos podem tornar-se onduladas.",
+      "stipe": "O pé tem 5–15 cm de comprimento. Tem 0,6–1 cm de espessura, é cilíndrico e firme, esbranquiçado com finas fibrilas pardo-acinzentadas e mais pálido no ápice. Não há anel. Da base saem longos cordões miceliais brancos sobre a madeira e para a folhada.",
+      "flesh": "A carne é fina e branca, sem cheiro distinto.",
+      "sporePrint": "A esporada é branca. Os esporos medem 7–10 × 6–8,5 µm.",
+      "habitat": "É um saprótrofo sobre madeira de folhosas em decomposição, incluindo faia e carvalho, e sobre madeira enterrada, na folhada florestal; menos vezes é encontrado junto de coníferas. Longos cordões miceliais brancos ligam a base do pé à madeira. Frutifica de maio a novembro e é comum na Europa.",
+      "uses": "É incomestível. Algumas pessoas tiveram distúrbios gastrointestinais depois de o comerem, e não deve ser colhido para a mesa.",
+      "confusion": "Pluteus cervinus pode parecer semelhante quando jovem, mas tem lâminas livres que se tornam cor-de-rosa e não tem cordões brancos na base. Hymenopellis radicata tem um chapéu pálido, viscoso e enrugado, e um pé longo, afinado e radicante, sem os cordões brancos desta espécie. Tricholomopsis rutilans tem um chapéu amarelo com escamas avermelhadas e lâminas amarelas. Melanoleuca melaleuca tem um chapéu pardo-acinzentado mais liso, lâminas estreitas e apertadas, e não tem cordões miceliais.",
+      "notes": "Os cordões miceliais brancos na base do pé são o carácter de campo mais útil. As colheitas norte-americanas outrora colocadas sob este nome são hoje tratadas como espécies distintas e não são descritas aqui.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă de pădure de talie medie, cenușiu-brună, cu pălărie uscată striată radial, lamele foarte late, albe până la crem, și cordoane miceliene albe lungi la baza piciorului. Crește pe lemn de foioase în putrezire sau în apropierea lui, ori din lemn îngropat, în litiera de frunze pe o mare parte a Europei.",
+      "cap": "Pălăria are 6–14 cm în diametru, este uscată și cenușiu-brună până la sepia închis, cu fine striații radiale întunecate. La început este larg convexă, apoi aproape plană, adesea cu o ușoară adâncitură centrală sau un umbo scund. Marginea se poate crăpa radial odată cu vârsta.",
+      "hymenium": "Lamelele sunt albe până la crem, foarte late și scobite lângă picior (sinuate până la adnate). Nu sunt libere și nu sunt roz. La carpoforii bătrâni pot deveni ondulate.",
+      "stipe": "Piciorul are 5–15 cm lungime. Are 0,6–1 cm grosime, este cilindric și ferm, albicios cu fine fibrile cenușiu-brune și mai palid la vârf. Inelul lipsește. De la bază pornesc cordoane miceliene albe lungi pe lemn și în litieră.",
+      "flesh": "Carnea este subțire și albă, fără miros distinct.",
+      "sporePrint": "Sporada este albă. Sporii măsoară 7–10 × 6–8,5 µm.",
+      "habitat": "Este un saprotrof pe lemn de foioase în putrezire, inclusiv fag și stejar, și pe lemn îngropat, în litiera forestieră; mai rar se găsește lângă conifere. Cordoane miceliene albe lungi leagă baza piciorului de lemn. Fructifică din mai până în noiembrie și este comună în Europa.",
+      "uses": "Este necomestibilă. Unele persoane au avut tulburări gastrointestinale după ce au consumat-o și nu trebuie culeasă pentru masă.",
+      "confusion": "Pluteus cervinus poate arăta similar când este tânăr, dar are lamele libere care devin roz și nu are cordoane albe la bază. Hymenopellis radicata are o pălărie palidă, vâscoasă și zbârcită și un picior lung, îngustat, radicant, fără cordoanele albe ale acestei specii. Tricholomopsis rutilans are o pălărie galbenă cu solzi roșiatici și lamele galbene. Melanoleuca melaleuca are o pălărie cenușiu-brună mai netedă, lamele înguste și dese și nu are cordoane miceliene.",
+      "notes": "Cordoanele miceliene albe de la baza piciorului sunt cel mai util caracter de teren. Recoltele nord-americane odinioară așezate sub acest nume sunt tratate astăzi ca specii distincte și nu sunt descrise aici.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q905938"
+      ],
+      "label": "Pălăria șoricelului"
+    },
+    "ru": {
+      "description": "Средних размеров серо-коричневый лесной гриб с сухой, радиально штриховатой шляпкой, очень широкими белыми или кремовыми пластинками и длинными белыми мицелиальными шнурами у основания ножки. Растёт на гниющей древесине лиственных деревьев или рядом с ней, либо из погребённой древесины, в листовом опаде на большей части Европы.",
+      "cap": "Шляпка 6–14 см в поперечнике, сухая, серо-коричневая до тёмно-сепиевой, с тонкими тёмными радиальными штрихами. Сначала широко выпуклая, затем почти плоская, часто с небольшой центральной впадиной или низким бугорком. Край с возрастом может радиально растрескиваться.",
+      "hymenium": "Пластинки белые или кремовые, очень широкие и выемчатые у ножки (синуатные до приросших). Они не свободные и не розовые. У старых плодовых тел могут становиться волнистыми.",
+      "stipe": "Ножка длиной 5–15 см. Толщина 0,6–1 см, она цилиндрическая и плотная, беловатая с тонкими серо-коричневыми волокнами и бледнее у вершины. Кольца нет. От основания отходят длинные белые мицелиальные шнуры по древесине и в опад.",
+      "flesh": "Мякоть тонкая и белая, без заметного запаха.",
+      "sporePrint": "Споровый порошок белый. Споры 7–10 × 6–8,5 µm.",
+      "habitat": "Это сапротроф на гниющей древесине лиственных деревьев, включая бук и дуб, и на погребённой древесине в лесном листовом опаде; реже встречается у хвойных. Длинные белые мицелиальные шнуры прикрепляют основание ножки к древесине. Плодоносит с мая по ноябрь и обычен в Европе.",
+      "uses": "Несъедобен. У некоторых людей после употребления в пищу возникали желудочно-кишечные расстройства, и его не следует собирать для стола.",
+      "confusion": "Pluteus cervinus в молодости может быть похож, но его пластинки свободные и розовеют, и у основания нет белых шнуров. Hymenopellis radicata имеет слизистую, морщинистую бледную шляпку и длинную, сужающуюся, укореняющуюся ножку без белых шнуров этого вида. Tricholomopsis rutilans имеет жёлтую шляпку с красноватыми чешуйками и жёлтые пластинки. Melanoleuca melaleuca имеет более гладкую серо-коричневую шляпку, частые узкие пластинки и не имеет мицелиальных шнуров.",
+      "notes": "Белые мицелиальные шнуры у основания ножки — самый полезный полевой признак. Североамериканские сборы, прежде относимые к этому названию, теперь рассматриваются как отдельные виды и здесь не описаны.",
+      "names": [
+        "Коллибия широкопластинчатая"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B3%D0%B0%D0%BA%D0%BE%D0%BB%D0%BB%D0%B8%D0%B1%D0%B8%D1%8F_%D1%88%D0%B8%D1%80%D0%BE%D0%BA%D0%BE%D0%BF%D0%BB%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D1%87%D0%B0%D1%82%D0%B0%D1%8F"
+      ],
+      "label": "Мегаколлибия широкопластинчатая"
+    },
+    "sk": {
+      "description": "Stredne veľká, sivohnedá lesná huba so suchým, radiálne pruhovaným klobúkom, veľmi širokými bielymi až krémovými lupeňmi a dlhými bielymi povrazcami podhubia na báze hlúbika. Rastie na hnijúcom dreve listnáčov alebo v jeho blízkosti, alebo zo zahrabaného dreva, v opade listov na veľkej časti Európy.",
+      "cap": "Klobúk má 6–14 cm v priemere, je suchý a sivohnedý až tmavosepiaový, s jemnými tmavými radiálnymi pruhmi. Najprv je široko vypuklý, potom takmer plochý, často s miernou stredovou preliačinou alebo nízkym hrbom. Okraj sa vekom môže radiálne roztrhnúť.",
+      "hymenium": "Lupene sú biele až krémové, veľmi široké a pri hlúbiku vykrojené (sinuátne až pripojené). Nie sú voľné ani ružové. Pri starších plodniciach môžu byť zvlnené.",
+      "stipe": "Hlúbik je dlhý 5–15 cm. Je hrubý 0,6–1 cm, valcovitý a pevný, belavý s jemnými sivohnedými vlákenkami a na vrchole svetlejší. Prsteň chýba. Z bázy vybiehajú dlhé biele povrazce podhubia po dreve a do opadu.",
+      "flesh": "Dužina je tenká a biela, bez výraznej vône.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy merajú 7–10 × 6–8,5 µm.",
+      "habitat": "Je to rozkladač na hnijúcom dreve listnáčov, vrátane buka a duba, a na zahrabanom dreve v lesnom opade listov; zriedkavejšie sa vyskytuje pri ihličnanoch. Dlhé biele povrazce podhubia pripájajú bázu hlúbika k drevu. Plodí od mája do novembra a v Európe je hojná.",
+      "uses": "Je nejedlá. U niektorých ľudí po zjedení vyvolala tráviace ťažkosti a nemala by sa zbierať na jedenie.",
+      "confusion": "Pluteus cervinus môže v mladosti vyzerať podobne, ale má voľné lupene, ktoré ružovejú, a na báze nemá biele povrazce. Hymenopellis radicata má slizký, zvráskavený bledý klobúk a dlhý, zužujúci sa, koreňujúci hlúbik bez bielych povrazcov tohto druhu. Tricholomopsis rutilans má žltý klobúk s načervenalými šupinami a žlté lupene. Melanoleuca melaleuca má hladší sivohnedý klobúk, husté úzke lupene a žiadne povrazce podhubia.",
+      "notes": "Biele povrazce podhubia na báze hlúbika sú najužitočnejším znakom v teréne. Severoamerické zbery kedysi zaraďované k tomuto menu sa dnes považujú za samostatné druhy a tu nie sú opísané.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Megacollybia-platyphylla/povraznica-sirokolupenova/penizovka-sirokolupenna/ID514",
+        "https://fotonet.sk/atlas/fungi_huby/megacollybia-platyphylla",
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "povraznica širokolupeňová"
+    },
+    "sl": {
+      "description": "Srednje velika, sivorjava gozdna goba s suhim, radialno progasto obarvanim klobukom, zelo širokimi belimi do smetanastimi lističi in dolgimi belimi micelijskimi vrvicami pri dnu beta. Raste na trohnečem listnatem lesu ali v njegovi bližini, ali iz zakopanega lesa, v listnem opadu na velikem delu Evrope.",
+      "cap": "Klobuk meri 6–14 cm premera, je suh in sivorjav do temno sepijast, z nežnimi temnimi radialnimi progami. Najprej je široko izbočen, nato skoraj raven, pogosto z rahlo sredinsko kotanjo ali nizko grbico. Rob se s starostjo lahko radialno raztrga.",
+      "hymenium": "Lističi so beli do smetanasti, zelo široki in pri betu izrezani (sinuatni do prirasli). Niso prosti in niso rožnati. Pri starejših plodovih lahko postanejo valoviti.",
+      "stipe": "Bet je dolg 5–15 cm. Debel je 0,6–1 cm, valjast in čvrst, belkast z nežnimi sivorjavimi vlakenci in na vrhu svetlejši. Obroča ni. Iz dna potekajo dolge bele micelijske vrvice po lesu in v opad.",
+      "flesh": "Meso je tanko in belo, brez značilnega vonja.",
+      "sporePrint": "Trosni prah je bel. Trosi merijo 7–10 × 6–8,5 µm.",
+      "habitat": "Je saprofit na trohnečem listnatem lesu, vključno z bukvijo in hrastom, ter na zakopanem lesu v gozdnem listnem opadu; redkeje se pojavlja pri iglavcih. Dolge bele micelijske vrvice pritrjujejo dno beta na les. Plodi od maja do novembra in je v Evropi pogosta.",
+      "uses": "Je neužitna. Pri nekaterih ljudeh je po uživanju povzročila prebavne težave in je ne smemo nabirati za jedilno rabo.",
+      "confusion": "Pluteus cervinus je v mladosti lahko podoben, vendar ima proste lističe, ki pordečijo v rožnato, in pri dnu nima belih vrvic. Hymenopellis radicata ima sluzast, naguban bled klobuk in dolg, zožen, koreninast bet brez belih vrvic te vrste. Tricholomopsis rutilans ima rumen klobuk z rdečkastimi luskami in rumene lističe. Melanoleuca melaleuca ima bolj gladek sivorjav klobuk, goste ozke lističe in nima micelijskih vrvic.",
+      "notes": "Bele micelijske vrvice pri dnu beta so najkoristnejša terenska značilnost. Severnoameriške najdbe, nekoč uvrščene pod to ime, danes obravnavamo kot ločene vrste in tukaj niso opisane.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "širokolistna velekorenovka"
+    },
+    "sr": {
+      "description": "Средње велика, сивосмеђа шумска гљива са сувим, радијално пругастим клобуком, веома широким белим до крем листићима и дугим белим мицелијским врпцама на дну стручка. Расте на трулом лиснатом дрвету или у његовој близини, или из закопаног дрвета, у лисном отпаду на великом делу Европе.",
+      "cap": "Клобук има 6–14 cm у пречнику, сув је и сивосмеђ до тамносепијаст, са танким тамним радијалним пругама. Најпре је широко испупчен, затим скоро раван, често са благим средишњим удубљењем или ниским хумком. Ивица се старењем може радијално расцепити.",
+      "hymenium": "Листићи су бели до крем, веома широки и уз стручак урезани (синуатни до прирасли). Нису слободни ни ружичасти. Код старијих плодоносних тела могу бити таласасти.",
+      "stipe": "Стручак је дугачак 5–15 cm. Дебљине је 0,6–1 cm, цилиндричан и чврст, беликаст са танким сивосмеђим нитима и на врху светлији. Прстен није присутан. Од дна се пружају дуге беле мицелијске врпце по дрвету и у отпад.",
+      "flesh": "Месо је танко и бело, без карактеристичног мириса.",
+      "sporePrint": "Отисак спора је бео. Споре мере 7–10 × 6–8,5 µm.",
+      "habitat": "Сапротроф је на трулом лиснатом дрвету, укључујући букву и храст, и на закопаном дрвету у шумском лисном отпаду; ређе се налази уз четинаре. Дуге беле мицелијске врпце причвршћују дно стручка за дрво. Плоди од маја до новембра и у Европи је честа.",
+      "uses": "Није јестива. Код неких људи је након јела изазвала тегобе пробавног система и не треба је брати за јело.",
+      "confusion": "Pluteus cervinus у младости може изгледати слично, али има слободне листиће који постају ружичасти и на дну нема белих врпци. Hymenopellis radicata има слузав, наборан блед клобук и дугачак, сужени, коренов стручак без белих врпци ове врсте. Tricholomopsis rutilans има жути клобук са црвенкастим љускама и жуте листиће. Melanoleuca melaleuca има глађи сивосмеђи клобук, густе уске листиће и нема мицелијских врпци.",
+      "notes": "Беле мицелијске врпце на дну стручка најкорисније су теренско обележје. Северноамерички налази некада сврстани под ово име данас се сматрају засебним врстама и овде нису описани.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://sr.wikipedia.org/wiki/%C5%A0irokolisna_korenka"
+      ],
+      "label": "Širokolisna korenka"
+    },
+    "sv": {
+      "description": "En medelstor, gråbrun skogssvamp med torr, radiärt strimmig hatt, mycket breda vita till krämfärgade skivor och långa vita mycelsträngar vid basen av foten. Den växer på eller nära ruttnande lövved, eller från nedgrävd ved, i lövförnan över stora delar av Europa.",
+      "cap": "Hatten är 6–14 cm bred, torr och gråbrun till mörkt sepiabrun, med fina mörka radiära strimmor. Den är först brett välvd, sedan nästan plan, ofta med en svag mittfördjupning eller en låg umbo. Kanten kan med åldern spricka radiärt.",
+      "hymenium": "Skivorna är vita till krämfärgade, mycket breda och urnupna vid foten (sinuata till vidvuxna). De är varken fria eller rosa. Hos äldre fruktkroppar kan de bli vågiga.",
+      "stipe": "Foten är 5–15 cm lång. Den är 0,6–1 cm tjock, cylindrisk och fast, vitaktig med fina gråbruna fibriller och blekare i spetsen. Ring saknas. Från basen löper långa vita mycelsträngar över veden och ut i förnan.",
+      "flesh": "Köttet är tunt och vitt och har ingen särskild lukt.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna mäter 7–10 × 6–8,5 µm.",
+      "habitat": "Den är saprotrof på ruttnande lövved, bland annat bok och ek, och på nedgrävd ved i skogens lövförna; mer sällan påträffas den vid barrträd. Långa vita mycelsträngar fäster fotbasen vid veden. Den fruktifierar från maj till november och är allmän i Europa.",
+      "uses": "Den är oätlig. En del personer har fått mag-tarmbesvär efter att ha ätit den, och den bör inte plockas som matsvamp.",
+      "confusion": "Pluteus cervinus kan som ung se liknande ut, men har fria skivor som blir rosa, och inga vita strängar vid basen. Hymenopellis radicata har en slemmig, skrynklig blek hatt och en lång, avsmalnande, rotande fot utan denna arts vita strängar. Tricholomopsis rutilans har en gul hatt med rödaktiga fjäll och gula skivor. Melanoleuca melaleuca har en slätare gråbrun hatt, tätt sittande smala skivor och inga mycelsträngar.",
+      "notes": "De vita mycelsträngarna vid fotbasen är det mest hjälpsamma fältkännetecknet. Nordamerikanska fynd som tidigare förts till detta namn behandlas nu som egna arter och beskrivs inte här.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938",
+        "https://sv.wikipedia.org/wiki/Strecknagelskivling"
+      ],
+      "label": "Strecknagelskivling"
+    },
+    "tr": {
+      "description": "Kuru, ışınsal çizgili şapkası, çok geniş beyaz veya krem rengi lamelleri ve sap tabanında uzun beyaz miselyum ipleri olan, orta boy gri-kahverengi bir orman mantarıdır. Avrupa'nın büyük bölümünde, çürüyen yapraklı ağaç odunu üzerinde veya yakınında, ya da gömülü odundan, yaprak döküntüsü içinde yetişir.",
+      "cap": "Şapka 6–14 cm genişliğinde, kuru ve gri-kahverengiden koyu sepia rengine kadar değişir; ince koyu ışınsal çizgileri vardır. Önce genişçe kubbeli, sonra neredeyse yassıdır, çoğu zaman hafif bir orta çukuru veya alçak bir tümseği vardır. Kenar yaşla birlikte ışınsal olarak yarılabilir.",
+      "hymenium": "Lameller beyaz veya krem rengi, çok geniş ve sapta oyukludur (sinuat veya bitişik). Serbest değildir ve pembe değildir. Eski meyve cisimlerinde dalgalı olabilirler.",
+      "stipe": "Sap 5–15 cm uzunluğundadır. Kalınlığı 0,6–1 cm’dir, silindirik ve serttir, ince gri-kahverengi liflerle beyazımsı ve tepede daha soluktur. Halka yoktur. Tabandan odun boyunca ve döküntüye doğru uzun beyaz miselyum ipleri uzanır.",
+      "flesh": "Et ince ve beyazdır, belirgin bir kokusu yoktur.",
+      "sporePrint": "Spor izi beyazdır. Sporlar 7–10 × 6–8,5 µm ölçüsündedir.",
+      "habitat": "Kayın ve meşe dahil çürüyen yapraklı ağaç odunu üzerinde ve orman yaprak döküntüsündeki gömülü odun üzerinde saprottur; iğne yapraklıların yanında daha seyrek bulunur. Uzun beyaz miselyum ipleri sap tabanını oduna bağlar. Mayıstan kasıma kadar meyve verir ve Avrupa'da yaygındır.",
+      "uses": "Yenmez. Bazı insanlarda yedikten sonra mide-bağırsak rahatsızlıkları görülmüştür ve sofra için toplanmamalıdır.",
+      "confusion": "Pluteus cervinus gençken benzer görünebilir, ancak lamelleri serbesttir ve pembeye döner, tabanda beyaz ipleri yoktur. Hymenopellis radicata sümüksü, buruşuk soluk bir şapkaya ve bu türün beyaz ipleri olmadan uzun, sivrilen, köklenen bir sapa sahiptir. Tricholomopsis rutilans kırmızımsı pulcuklu sarı bir şapkaya ve sarı lamellere sahiptir. Melanoleuca melaleuca daha düzgün gri-kahverengi bir şapkaya, sık ve dar lamellere sahiptir ve miselyum ipleri yoktur.",
+      "notes": "Sap tabanındaki beyaz miselyum ipleri en yararlı arazi karakteridir. Bir zamanlar bu ad altında toplanan Kuzey Amerika örnekleri artık ayrı türler olarak ele alınır ve burada tanımlanmaz.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "Dantelli Bacak"
+    },
+    "uk": {
+      "description": "Середнього розміру сіро-коричневий лісовий гриб із сухою, радіально штрихованою шапинкою, дуже широкими білими або кремовими пластинками та довгими білими міцеліальними шнурами біля основи ніжки. Росте на гнилій деревині листяних дерев або поряд із нею, або з похованої деревини, у листовому опаді на більшій частині Європи.",
+      "cap": "Шапинка 6–14 см у поперечнику, суха, сіро-коричнева до темно-сепієвої, з тонкими темними радіальними штрихами. Спочатку широко опукла, потім майже плоска, часто з невеликою центральною заглибиною або низьким горбком. Край із віком може радіально розтріскуватися.",
+      "hymenium": "Пластинки білі або кремові, дуже широкі й виїмчасті біля ніжки (синуатні до прирослих). Вони не вільні й не рожеві. У старих плодових тіл можуть ставати хвилястими.",
+      "stipe": "Ніжка завдовжки 5–15 см. Товщина 0,6–1 см, вона циліндрична й щільна, білувата з тонкими сіро-коричневими волокнами і блідіша біля верхівки. Кільця немає. Від основи відходять довгі білі міцеліальні шнури по деревині та в опад.",
+      "flesh": "М'якуш тонкий і білий, без помітного запаху.",
+      "sporePrint": "Споровий порошок білий. Спори 7–10 × 6–8,5 µm.",
+      "habitat": "Це сапротроф на гнилій деревині листяних дерев, зокрема бука і дуба, та на похованій деревині в лісовому листовому опаді; рідше трапляється біля хвойних. Довгі білі міцеліальні шнури прикріплюють основу ніжки до деревини. Плодоносить з травня до листопада і є звичайним у Європі.",
+      "uses": "Неїстівний. У деяких людей після вживання виникали шлунково-кишкові розлади, і його не слід збирати до столу.",
+      "confusion": "Pluteus cervinus у молодому віці може бути схожим, але його пластинки вільні й рожевіють, і біля основи немає білих шнурів. Hymenopellis radicata має слизисту, зморшкувату бліду шапинку і довгу, звужену, укорінену ніжку без білих шнурів цього виду. Tricholomopsis rutilans має жовту шапинку з червонуватими лусочками і жовті пластинки. Melanoleuca melaleuca має гладкішу сіро-коричневу шапинку, густі вузькі пластинки і не має міцеліальних шнурів.",
+      "notes": "Білі міцеліальні шнури біля основи ніжки — найкорисніша польова ознака. Північноамериканські збори, які колись відносили до цієї назви, тепер розглядають як окремі види і тут не описані.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2537689/vernacularNames",
+        "https://www.inaturalist.org/taxa/1097548"
+      ],
+      "label": "Мегаколібія широкопластинчаста"
+    },
+    "zh": {
+      "description": "中等大小的灰褐色林栖蘑菇，菌盖干燥并具放射状条纹，菌褶非常宽，白色至奶油色，菌柄基部有长的白色菌索。它生长在腐朽阔叶树木上或其附近，或从埋藏的木材长出，见于欧洲大部地区的落叶层中。",
+      "cap": "菌盖宽 6–14 cm，干燥，灰褐色至深棕褐色，具细密的深色放射状条纹。起初宽凸，随后近于扁平，常有浅的中央凹陷或低的凸起。边缘随年龄可能放射状开裂。",
+      "hymenium": "菌褶白色至奶油色，非常宽，在菌柄处凹生（弯生至贴生）。既非离生，也不呈粉红色。较老的子实体上，菌褶可能变得波浪状。",
+      "stipe": "菌柄长 5–15 cm。粗 0.6–1 cm，圆柱形而坚实，近白色，具细密的灰褐色纤维，顶端更淡。无菌环。基部伸出长的白色菌索，沿木材伸入落叶层。",
+      "flesh": "菌肉薄而白色，没有明显气味。",
+      "sporePrint": "孢子印为白色。孢子大小为 7–10 × 6–8.5 µm。",
+      "habitat": "它是腐朽阔叶树木（包括山毛榉和栎树）以及林地落叶层中埋藏木材上的腐生菌；较少见于针叶树附近。长的白色菌索将菌柄基部连接到木材上。它在五月至十一月出菇，在欧洲常见。",
+      "uses": "不可食用。有人食用后出现胃肠道不适，不应采集供食用。",
+      "confusion": "Pluteus cervinus 幼时可能相似，但其菌褶离生并变为粉红色，基部没有白色菌索。Hymenopellis radicata 具黏滑、有皱的浅色菌盖和长而渐细、向下生根的菌柄，没有本种的白色菌索。Tricholomopsis rutilans 具带红褐色鳞片的黄色菌盖和黄色菌褶。Melanoleuca melaleuca 菌盖更光滑、呈灰褐色，菌褶窄而密，没有菌索。",
+      "notes": "菌柄基部的白色菌索是最有用的野外特征。原先归于本名称下的北美标本现在被作为独立物种处理，此处不予描述。",
+      "names": [
+        "宽褶小奥德蘑"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/1097548",
+        "https://www.wikidata.org/wiki/Q905938"
+      ],
+      "label": "宽褶大金钱菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus platyphyllus",
+      "author": "Pers.",
+      "year": 1796,
+      "rank": "species",
+      "type": "basionym",
+      "if": 372213
+    },
+    {
+      "name": "Collybia platyphylla",
+      "author": "(Pers.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 155490
+    },
+    {
+      "name": "Marasmius platyphyllus",
+      "author": "(Pers.) P. Karst.",
+      "year": 1889,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 654056
+    },
+    {
+      "name": "Lyophyllum platyphyllum",
+      "author": "(Pers.) P. Karst.",
+      "year": 1892,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 654055
+    },
+    {
+      "name": "Gymnopus platyphyllus",
+      "author": "(Pers.) Murrill",
+      "year": 1916,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 502494
+    },
+    {
+      "name": "Tricholomopsis platyphylla",
+      "author": "(Pers.) Singer",
+      "year": 1939,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 254009
+    },
+    {
+      "name": "Hydropus platyphyllus",
+      "author": "(Pers.) Kühner",
+      "year": 1980,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 107630
+    },
+    {
+      "name": "Oudemansiella platyphylla",
+      "author": "(Pers.) M.M. Moser",
+      "year": 1983,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 115082
+    },
+    {
+      "name": "Clitocybula platyphylla",
+      "author": "(Pers.) E. Ludw.",
+      "year": 2001,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 529574
+    },
+    {
+      "name": "Agaricus grammocephalus",
+      "author": "Bull.",
+      "year": 1793,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 229464
+    },
+    {
+      "name": "Collybia grammocephala",
+      "author": "(Bull.) Quél.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 456932
+    },
+    {
+      "name": "Agaricus subulatus",
+      "author": "Raddi",
+      "year": 1807,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 149051
+    },
+    {
+      "name": "Agaricus repens",
+      "author": "Fr.",
+      "year": 1815,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 462493
+    },
+    {
+      "name": "Collybia repens",
+      "author": "(P. Karst.) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 204898
+    },
+    {
+      "name": "Agaricus tenuiceps",
+      "author": "Cooke & Massee",
+      "year": 1891,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 186619
+    },
+    {
+      "name": "Tricholoma tenuiceps",
+      "author": "(Cooke & Massee) Massee",
+      "year": 1911,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 227453
+    }
+  ],
+  "reserved": false,
+  "id": 263,
+  "citation": "Česká Mykol. 26(4): 220 (1972)"
+},
+{
+  "name": "Infundibulicybe geotropa",
+  "author": "(Bull.) Harmaja",
+  "family": "Omphalinaceae",
+  "genus": "Infundibulicybe",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Omphalinaceae",
+    "Infundibulicybe"
+  ],
+  "summary": [
+    "Agaricales",
+    "Omphalinaceae",
+    "Infundibulicybe"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 8.0,
+  "capTo": 25.0,
+  "stipeHeightFrom": 10.0,
+  "stipeHeightTo": 30.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 4.0,
+  "fruitingFrom": 8,
+  "fruitingTo": 12,
+  "label": {
+    "bg": "Едра миризливка",
+    "cs": "strmělka veliká",
+    "da": "Stor tragthat",
+    "de": "Mönchskopf",
+    "en": "Trooping Funnel",
+    "es": "Cabeza de fraile",
+    "et": "Sirge lehtrik",
+    "fi": "isomalikka",
+    "fr": "Tête-de-moine",
+    "he": "משפכנית גדולה",
+    "hr": "Martinčica",
+    "hu": "Óriás tölcsérgomba",
+    "it": "Sementino",
+    "ja": "オオイヌシメジ",
+    "ko": "굽다리깔때기버섯",
+    "lt": "Stambioji taurena",
+    "lv": "Dzeltenpelēkā piltuvene",
+    "nl": "Grote trechterzwam",
+    "no": "heggetraktsopp",
+    "pl": "lejkówka okazała",
+    "ru": "Говорушка подогнутая",
+    "sk": "strmuľka veľká",
+    "sl": "pozna lijevka",
+    "sr": "Мартинчица",
+    "sv": "häggtrattskivling",
+    "tr": "Balkadın Mantarı",
+    "zh": "肉色漏斗伞"
+  },
+  "names": {
+    "ar": [],
+    "bg": [
+      "Едра орешарка"
+    ],
+    "cs": [
+      "strmělka největší",
+      "strmělka zemězvratná"
+    ],
+    "da": [],
+    "de": [
+      "Lederfarbener Riesentrichterling",
+      "Ledergelber Riesentrichterling",
+      "Falber Riesentrichterling",
+      "Riesentrichterling"
+    ],
+    "en": [
+      "Monk's Head"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Clitocybe géotrope"
+    ],
+    "he": [
+      "משפכנית בשרנית"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [
+      "Fungo di San Martino"
+    ],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "Stambioji tauriabudė"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "heggetrektsopp"
+    ],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [
+      "Ebişke Mantarı",
+      "Balgadun",
+      "Çapaç",
+      "Ebişke",
+      "Eleceğin Oynaşı",
+      "Gurdgulağı",
+      "İbişke",
+      "Kurtkulağı"
+    ],
+    "uk": [],
+    "zh": [
+      "肉色杯伞"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/clitocybe-geotropa.php",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=487940",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=487940",
+      "https://api.gbif.org/v1/species/9186073",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465",
+      "https://www.nahuby.sk/atlas-hub/Infundibulicybe-geotropa/strmulka-velka/strmelka-velika/ID668",
+      "https://botany.cz/cs/infundibulicybe-geotropa/",
+      "https://www.myko.cz/myko-atlas/Infundibulicybe-geotropa/",
+      "https://api.gbif.org/v1/species/9186073/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "cs": [
+      "https://botany.cz/cs/infundibulicybe-geotropa/",
+      "https://www.myko.cz/myko-atlas/Infundibulicybe-geotropa/",
+      "https://www.houbareni.cz/houba/534-strmelka-velika",
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "hi": [],
+    "hr": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "hu": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "id": [],
+    "it": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "ja": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "ko": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Infundibulicybe-geotropa/strmulka-velka/strmelka-velika/ID668",
+      "https://botany.cz/cs/infundibulicybe-geotropa/",
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "sr": [
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "sv": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ],
+    "tr": [
+      "https://api.gbif.org/v1/species/9186073/vernacularNames",
+      "https://www.inaturalist.org/taxa/451026"
+    ],
+    "uk": [],
+    "zh": [
+      "https://www.inaturalist.org/taxa/451026",
+      "https://www.wikidata.org/wiki/Q1478465"
+    ]
+  },
+  "added": "2026-11-29",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_1.webp",
+      "author": "Stuart",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/190819603"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_2.webp",
+      "author": "Nicola Goddard",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/261135920"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_3.webp",
+      "author": "janesyred",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/321207749"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_4.webp",
+      "author": "Charles Joynson",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/414889369"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_5.webp",
+      "author": "Alison JC Brown",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/413544407"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Infundibulicybe geotropa.png (JPEG image data with a .png name, 896×1200, Exif orientation upper-left, software Picasa). Copied via CopyToBox to plate/supplied_original.png. SHA-256 baff08a7fae5afcf190536ba330e35807becbc1a87474975c982dabadf64f130. No regeneration or repainting. Anatomy accepted: a tall mature funnel-shaped fruitbody with a persistent broad umbo and a long stout stem in leaf litter; a young convex fruitbody with an inrolled margin; a vertical section with thick firm white flesh, a solid fibrous stem and deeply decurrent gills; an underside with crowded cream-buff decurrent gills; a receding troop of caps in the background; and a Gemini signature in the bottom right with no other lettering. A centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) leaves the Gemini signature clearly inset (visual check: paper remains to the right of the last letter). Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 7e5d1938224f86bb203bf226581515a3964f1659842b5853661e3bec913acd1d; @400 SHA-256 923b473ec597b237f7a0f4ce4241d6bcfcf8424373d8047a4c2ed6abaf057966. Credit: Adrian Benko (Gemini). Disclose AI art and 2.0× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_1.webp",
+      "author": "Stuart",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/190819603"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_2.webp",
+      "author": "Nicola Goddard",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/261135920"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_3.webp",
+      "author": "janesyred",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/321207749"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_4.webp",
+      "author": "Charles Joynson",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/414889369"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Omphalinaceae/Infundibulicybe_geotropa/Infundibulicybe_geotropa_5.webp",
+      "author": "Alison JC Brown",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/413544407"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر أرضي كبير ذو صفائح، ينمو غالبًا في جماعات أو أقواس أو حلقات في فسحات الغابات النفضية والحدائق وعشب الغابة. وهو واسع الانتشار في أوروبا. يتغذى غزله الفطري بتحليل المواد النباتية الميتة.",
+      "cap": "القبعة قطرها 8–25 cm. لونها كريمي مغر إلى أصفر مغر باهت، جافة وملساء وغير لامعة أو ملبدة بدقة، ولا تكون لامعة أبدًا. القبعات الفتية محدبة ذات حافة ملفوفة بقوة إلى الداخل؛ أما الناضجة فتصبح مسطحة إلى قمعية ضحلة، لكنها تحتفظ بحدبة مركزية عريضة منخفضة.",
+      "hymenium": "الصفائح متزاحمة وعريضة وشديدة الانحدار على الساق، كريمية مغر وبنفس لون القبعة. وهي ليست حرة ولا وردية.",
+      "stipe": "الساق طولها 10–30 cm. وسُمكها 1–4 cm، متينة ومصمتة ولييفية، بلا حلقة، وتزداد غلظًا نحو القاعدة. وتكون في الشباب أبهت من القبعة.",
+      "flesh": "اللحم سميك وصلب جدًا وأبيض. ولحم الساق مصمت وليفي، وليس أجوف.",
+      "sporePrint": "طبعة الأبواغ بيضاء. والأبواغ 7.5–9.5 × 6–7 µm.",
+      "habitat": "ينمو على الأرض في فسحات الغابات النفضية والحدائق وعشب الغابة، غالبًا في جماعات أو حلقات. ويثمر من أغسطس/آب إلى ديسمبر/كانون الأول.",
+      "uses": "القبعات الفتية صالحة للأكل، لكن السيقان قاسية. ويمكن الخلط بينه وبين النوع السام Entoloma sinuatum, لذا ينبغي أكله بحذر فقط، وليس للمبتدئين أبدًا.",
+      "confusion": "Infundibulicybe gibba أصغر، بلحم أرق وألين، وحافة متموجة، وعادة بلا حدبة، وساق جوفاء في كثير من الأحيان. أما Aspropaxillus giganteus فهو أكبر بكثير وأكثر بياضًا، بساق قصيرة وبلا حدبة. ولـ Entoloma sinuatum ساق أقصر، وصفائح متموجة لا تنحدر على الساق، ودرجات رمادية مغر، وصفائح تصبح وردية.",
+      "notes": "الحدبة المركزية الدائمة على قبعة قمعية، والساق الطويلة جدًا المتينة المصمتة، وعادة الإثمار في جماعات أو حلقات، هي أوضح الصفات الميدانية.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Голяма наземна плочковидна гъба, която често расте на групи, дъги или пръстени на поляни в широколистни гори, в паркове и в горска трева. Широко е разпространена в Европа. Мицелът ѝ се храни, разграждайки мъртва растителна материя.",
+      "cap": "Шапката е с диаметър 8–25 cm. Тя е кремаво-охрова до бледожълтеникаво-охрова, суха, гладка и матова или фино плъстена, никога лъскава. Младите шапки са изпъкнали със силно подвит ръб; зрелите стават плоски до плитко фуниевидни, но запазват широка, ниска централна гърбица.",
+      "hymenium": "Плочиците са гъсти, широки и дълбоко низходящи, кремаво-охрови и със същия цвят като шапката. Те не са свободни и не са розови.",
+      "stipe": "Пънчето е дълго 10–30 cm. То е дебело 1–4 cm, здраво, плътно и влакнесто, без пръстен и се удебелява към основата. В младост е по-бледо от шапката.",
+      "flesh": "Месото е дебело, много твърдо и бяло. Месото на пънчето е плътно и влакнесто, не е кухо.",
+      "sporePrint": "Споровият прашец е бял. Спорите са 7,5–9,5 × 6–7 µm.",
+      "habitat": "Расте на земята на поляни в широколистни гори, в паркове и в горска трева, често на групи или пръстени. Плододава от август до декември.",
+      "uses": "Младите шапки са ядливи, но пънчетата са жилави. Може да се сбърка с отровния вид Entoloma sinuatum, затова трябва да се яде само внимателно и никога от начинаещи.",
+      "confusion": "Infundibulicybe gibba е по-малка, с по-тънко и по-меко месо, вълнист ръб, обикновено без гърбица и често с кухо пънче. Aspropaxillus giganteus е много по-голяма и по-бяла, с късо пънче и без гърбица. Entoloma sinuatum има по-късо пънче, изрязани плочки, които не слизат по пънчето, сиво-охрови тонове и плочки, които стават розови.",
+      "notes": "Устойчивата централна гърбица на фуниевидната шапка, много дългото здраво плътно пънче и навикът да плододава на групи или пръстени са най-полезните теренни белези.",
+      "names": [
+        "Едра орешарка"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Едра миризливка"
+    },
+    "cs": {
+      "description": "Velká, pozemní, lupenatá houba, která často roste v zástupech, obloucích nebo kruzích na pasekách listnatých lesů, v parcích a v travnatých lesních porostech. V Evropě je široce rozšířená. Její podhoubí se živí rozkladem odumřelé rostlinné hmoty.",
+      "cap": "Klobouk má 8–25 cm v průměru. Je krémově okrový až bledě nažloutlý, suchý, hladký a matný nebo jemně plstnatý, nikdy lesklý. Mladé klobouky jsou vypouklé se silně podvinutým okrajem; dospělé klobouky se stávají plochými až mělce nálevkovitými, ale zachovávají si široký, nízký středový hrb.",
+      "hymenium": "Lupeny jsou husté, široké a hluboce sbíhavé, krémově okrové a stejné barvy jako klobouk. Nejsou volné ani růžové.",
+      "stipe": "Třeň je dlouhý 10–30 cm. Je tlustý 1–4 cm, statný, plný a vláknitý, bez prstenu a směrem k bázi tloustne. V mládí je světlejší než klobouk.",
+      "flesh": "Dužnina je tlustá, velmi pevná a bílá. Dužnina třeně je plná a vláknitá, nikoli dutá.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy měří 7,5–9,5 × 6–7 µm.",
+      "habitat": "Roste na zemi na pasekách listnatých lesů, v parcích a v travnatých lesních porostech, často v zástupech nebo kruzích. Plodí od srpna do prosince.",
+      "uses": "Mladé klobouky jsou jedlé, ale třeně jsou tuhé. Lze ji zaměnit s jedovatým druhem Entoloma sinuatum, proto by se měla jíst jen s opatrností a nikdy začátečníky.",
+      "confusion": "Infundibulicybe gibba je menší, s tenčí, měkčí dužninou, vlnitým okrajem, obvykle bez hrbu a často s dutým třeněm. Aspropaxillus giganteus je mnohem větší a bělejší, s krátkým třeněm a bez hrbu. Entoloma sinuatum má kratší třeň, vykrojené lupeny, které nesbíhají na třeň, šedookrové tóny a lupeny, které růžoví.",
+      "notes": "Přetrvávající středový hrb na nálevkovitém klobouku, velmi dlouhý statný plný třeň a zvyk plodit v zástupech nebo kruzích jsou nejužitečnější znaky v terénu.",
+      "names": [
+        "strmělka největší",
+        "strmělka zemězvratná"
+      ],
+      "sourceUrls": [
+        "https://botany.cz/cs/infundibulicybe-geotropa/",
+        "https://www.myko.cz/myko-atlas/Infundibulicybe-geotropa/",
+        "https://www.houbareni.cz/houba/534-strmelka-velika",
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "strmělka veliká"
+    },
+    "da": {
+      "description": "En stor, terrestrisk bladhat, der ofte vokser i tropper, buer eller ringe på lysninger i løvskov, i parker og i skovgræs. Den er udbredt i Europa. Dens mycelium lever af at nedbryde dødt plantemateriale.",
+      "cap": "Hatten er 8–25 cm bred. Den er cremefarvet okker til bleg gullig okker, tør, glat og mat eller fint filtet, aldrig blank. Unge hatte er hvælvede med stærkt indrullet rand; modne hatte bliver flade til lavt tragtformede, men beholder en bred, lav central umbo.",
+      "hymenium": "Lamellerne er tætte, brede og dybt nedløbende, cremefarvet okker og samme farve som hatten. De er hverken frie eller lyserøde.",
+      "stipe": "Stokken er 10–30 cm lang. Den er 1–4 cm tyk, kraftig, massiv og fibrøs, uden ring, og fortykkes mod basis. I ungdommen er den blegere end hatten.",
+      "flesh": "Kødet er tykt, meget fast og hvidt. Stokkens kød er massivt og fibrøst, ikke hult.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne måler 7,5–9,5 × 6–7 µm.",
+      "habitat": "Den vokser på jorden på lysninger i løvskov, i parker og i skovgræs, ofte i tropper eller ringe. Den frugter fra august til december.",
+      "uses": "De unge hatte er spiselige, men stokkene er seje. Den kan forveksles med den giftige Entoloma sinuatum, så den bør kun spises med forsigtighed og aldrig af begyndere.",
+      "confusion": "Infundibulicybe gibba er mindre, med tyndere, blødere kød, bølget rand, sædvanligvis uden umbo og ofte med hul stok. Aspropaxillus giganteus er meget større og hvidere, med kort stok og uden umbo. Entoloma sinuatum har en kortere stok, udrandede lameller, der ikke løber ned ad stokken, gråoker toner og lameller, der bliver lyserøde.",
+      "notes": "Den vedvarende centrale umbo på en tragtformet hat, den meget lange kraftige massive stok og vanen at frugte i tropper eller ringe er de mest nyttige feltkarakterer.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "Stor tragthat"
+    },
+    "de": {
+      "description": "Ein großer, terrestrischer Blätterpilz, der oft in Trupps, Bögen oder Ringen auf Lichtungen in Laubwäldern, in Parkanlagen und im Waldgras wächst. Er ist in Europa weit verbreitet. Sein Myzel ernährt sich vom Abbau toter pflanzlicher Substanz.",
+      "cap": "Der Hut ist 8–25 cm breit. Er ist cremeocker bis blass gelblich ocker, trocken, glatt und matt oder fein filzig, niemals glänzend. Junge Hüte sind gewölbt mit stark eingerolltem Rand; reife Hüte werden flach bis flach trichterförmig, behalten aber einen breiten, niedrigen zentralen Buckel.",
+      "hymenium": "Die Lamellen stehen gedrängt, sind breit und tief herablaufend, cremeocker und von derselben Farbe wie der Hut. Sie sind weder frei noch rosa.",
+      "stipe": "Der Stiel ist 10–30 cm lang. Er ist 1–4 cm dick, kräftig, voll und faserig, ohne Ring, und verdickt sich zur Basis hin. In der Jugend ist er blasser als der Hut.",
+      "flesh": "Das Fleisch ist dick, sehr fest und weiß. Das Stielfleisch ist voll und faserig, nicht hohl.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen messen 7,5–9,5 × 6–7 µm.",
+      "habitat": "Er wächst auf dem Boden auf Lichtungen in Laubwäldern, in Parkanlagen und im Waldgras, oft in Trupps oder Ringen. Er fruktifiziert von August bis Dezember.",
+      "uses": "Die jungen Hüte sind essbar, die Stiele sind jedoch zäh. Er kann mit dem giftigen Entoloma sinuatum verwechselt werden, deshalb sollte er nur mit Vorsicht und niemals von Anfängern gegessen werden.",
+      "confusion": "Infundibulicybe gibba ist kleiner, mit dünnerem, weicherem Fleisch, welligem Rand, gewöhnlich ohne Buckel und oft mit hohlem Stiel. Aspropaxillus giganteus ist viel größer und weißer, mit kurzem Stiel und ohne Buckel. Entoloma sinuatum hat einen kürzeren Stiel, ausgerandete Lamellen, die nicht am Stiel herablaufen, grauockerne Töne und Lamellen, die rosa werden.",
+      "notes": "Der bleibende zentrale Buckel auf einem trichterförmigen Hut, der sehr lange, kräftige, volle Stiel und die Gewohnheit, in Trupps oder Ringen zu fruktifizieren, sind die hilfreichsten Feldmerkmale.",
+      "names": [
+        "Lederfarbener Riesentrichterling",
+        "Ledergelber Riesentrichterling",
+        "Falber Riesentrichterling",
+        "Riesentrichterling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Mönchskopf"
+    },
+    "en": {
+      "description": "A large, terrestrial, gilled mushroom that often grows in troops, arcs or rings in deciduous woodland clearings, parkland and woodland grass. It is widespread in Europe. Its mycelium feeds by decomposing dead plant material.",
+      "cap": "The cap is 8–25 cm across. It is cream-buff to pale yellowish-buff, dry, smooth and matt or finely felted, never shiny. Young caps are convex with a strongly inrolled margin; mature caps become flat to shallowly funnel-shaped but keep a broad, low central umbo.",
+      "hymenium": "The gills are crowded, broad and deeply decurrent, cream-buff and the same colour as the cap. They are neither free nor pink.",
+      "stipe": "The stem is 10–30 cm long. It is 1–4 cm thick, stout, solid and fibrous, without a ring, and it thickens toward the base. When young it is paler than the cap.",
+      "flesh": "The flesh is thick, very firm and white. The stem flesh is solid and fibrous, not hollow.",
+      "sporePrint": "The spore print is white. The spores are 7.5–9.5 × 6–7 µm.",
+      "habitat": "It grows on the ground in deciduous woodland clearings, parkland and woodland grass, often in troops or rings. It fruits from August to December.",
+      "uses": "The young caps are edible, but the stems are tough. It can be confused with the poisonous Entoloma sinuatum, so it should be eaten only with caution and never by beginners.",
+      "confusion": "Infundibulicybe gibba is smaller, with thinner, softer flesh, a wavy margin, usually no umbo, and often a hollow stem. Aspropaxillus giganteus is much larger and whiter, with a short stem and no umbo. Entoloma sinuatum has a shorter stem, sinuate gills that do not run down the stem, grey-ochre tones, and gills that become pink.",
+      "notes": "The persistent central umbo on a funnel-shaped cap, the very long stout solid stem, and the habit of fruiting in troops or rings are the most helpful field characters.",
+      "names": [
+        "Monk's Head"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/clitocybe-geotropa.php",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=487940",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=487940",
+        "https://api.gbif.org/v1/species/9186073",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465",
+        "https://www.nahuby.sk/atlas-hub/Infundibulicybe-geotropa/strmulka-velka/strmelka-velika/ID668",
+        "https://botany.cz/cs/infundibulicybe-geotropa/",
+        "https://www.myko.cz/myko-atlas/Infundibulicybe-geotropa/",
+        "https://api.gbif.org/v1/species/9186073/vernacularNames"
+      ],
+      "label": "Trooping Funnel"
+    },
+    "es": {
+      "description": "Una seta terrestre de láminas, grande, que a menudo crece en tropas, arcos o corros en claros de bosques caducifolios, en parques y en el césped del bosque. Está ampliamente extendida en Europa. Su micelio se alimenta descomponiendo materia vegetal muerta.",
+      "cap": "El sombrero mide 8–25 cm de diámetro. Es de color crema-ocráceo a amarillento pálido, seco, liso y mate o finamente afeltrado, nunca brillante. Los sombreros jóvenes son convexos, con el margen fuertemente enrollado; los maduros se vuelven planos o poco embudados, pero conservan un umbo central ancho y bajo.",
+      "hymenium": "Las láminas son apretadas, anchas y profundamente decurrentes, de color crema-ocráceo y del mismo color que el sombrero. No son libres ni rosadas.",
+      "stipe": "El pie mide 10–30 cm de largo. Tiene 1–4 cm de grosor, es robusto, macizo y fibroso, sin anillo, y se engrosa hacia la base. Cuando es joven es más pálido que el sombrero.",
+      "flesh": "La carne es gruesa, muy firme y blanca. La carne del pie es maciza y fibrosa, no hueca.",
+      "sporePrint": "La esporada es blanca. Las esporas miden 7,5–9,5 × 6–7 µm.",
+      "habitat": "Crece en el suelo en claros de bosques caducifolios, en parques y en el césped del bosque, a menudo en tropas o corros. Fructifica de agosto a diciembre.",
+      "uses": "Los sombreros jóvenes son comestibles, pero los pies son duros. Puede confundirse con la especie venenosa Entoloma sinuatum, por lo que solo debe comerse con precaución y nunca por principiantes.",
+      "confusion": "Infundibulicybe gibba es más pequeña, con carne más delgada y blanda, margen ondulado, por lo general sin umbo y a menudo con pie hueco. Aspropaxillus giganteus es mucho más grande y más blanca, con pie corto y sin umbo. Entoloma sinuatum tiene un pie más corto, láminas sinuadas que no recorren el pie, tonos gris-ocráceos y láminas que se vuelven rosadas.",
+      "notes": "El umbo central persistente en un sombrero embudado, el pie muy largo, robusto y macizo, y la costumbre de fructificar en tropas o corros son los caracteres de campo más útiles.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "Cabeza de fraile"
+    },
+    "et": {
+      "description": "Suur, maapinnal kasvav eosleheline seen, mis kasvab sageli salkadena, kaarten või rõngastena lehtmetsade lagendikel, parkides ja metsheinamaadel. See on Euroopas laialt levinud. Selle seeneniidistik toitub, lagundades surnud taimset ainet.",
+      "cap": "Kübar on 8–25 cm lai. See on kreemikasooker kuni kahvatukollakas ooker, kuiv, sile ja matt või peenelt viltjas, mitte kunagi läikiv. Noored kübarad on kumerad tugevalt sissekeeratud servaga; küpsed kübarad muutuvad lamedaks kuni madalalt lehtrikujuliseks, kuid säilitavad laia, madala keskmise kühmukese.",
+      "hymenium": "Eoslehekesed on tihedad, laiad ja sügavalt jalgale laskuvad, kreemikasookrid ja kübaraga sama värvi. Need ei ole vabad ega roosakad.",
+      "stipe": "Jalg on 10–30 cm pikk. See on 1–4 cm paks, jässakas, täis ja kiuline, ilma rõngata ning pakseneb aluse suunas. Noorelt on see kübarast kahvatum.",
+      "flesh": "Liha on paks, väga tugev ja valge. Jala liha on täis ja kiuline, mitte õõnes.",
+      "sporePrint": "Eospulber on valge. Eosed on 7,5–9,5 × 6–7 µm.",
+      "habitat": "See kasvab maapinnal lehtmetsade lagendikel, parkides ja metsheinamaadel, sageli salkadena või rõngastena. Viljakehad ilmuvad augustist detsembrini.",
+      "uses": "Noored kübarad on söödavad, kuid jalad on sitked. Seda võib segamini ajada mürgise liigiga Entoloma sinuatum, seega tuleks seda süüa ainult ettevaatlikult ja mitte kunagi algajatel.",
+      "confusion": "Infundibulicybe gibba on väiksem, õhema ja pehmema lihaga, lainelise servaga, tavaliselt ilma kühmukeseta ja sageli õõnsa jalaga. Aspropaxillus giganteus on palju suurem ja valgem, lühikese jala ja ilma kühmukeseta. Entoloma sinuatum'il on lühem jalg, nõgusalt kinnitunud eoslehekesed, mis ei lasku mööda jalga, hallikasookerd toonid ja eoslehekesed, mis muutuvad roosaks.",
+      "notes": "Püsiv keskmine kühmuke lehtrikujulisel kübaral, väga pikk jässakas täis jalg ning komme viljuda salkadena või rõngastena on kõige kasulikumad välimustunnused.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Sirge lehtrik"
+    },
+    "fa": {
+      "description": "قارچ بزرگ خاک‌زی با تیغه‌ها که اغلب به صورت دسته‌ها، کمان‌ها یا حلقه‌ها در گشادگی‌های جنگل‌های پهن‌برگ، پارک‌ها و چمن جنگل می‌روید. در اروپا گسترده است. میسلیوم آن با تجزیه مواد گیاهی مرده تغذیه می‌کند.",
+      "cap": "کلاهک ۸–۲۵ cm قطر دارد. رنگ آن کرم-اخرایی تا زرد اخرایی کم‌رنگ است، خشک، صاف و مات یا به‌طور ظریف نمدی، و هرگز براق نیست. کلاهک‌های جوان محدب‌اند با حاشیه به‌شدت به داخل پیچیده؛ کلاهک‌های بالغ صاف تا کم‌عمق قیفی می‌شوند اما یک برآمدگی مرکزی پهن و کوتاه را نگه می‌دارند.",
+      "hymenium": "تیغه‌ها انبوه، پهن و به‌طور عمیق پایین‌رونده‌اند، کرم-اخرایی و هم‌رنگ کلاهک. نه آزادند و نه صورتی.",
+      "stipe": "ساقه ۱۰–۳۰ cm طول دارد. ضخامت آن ۱–۴ cm است، ستبر، توپر و الیافی، بدون حلقه، و به سوی قاعده ستبرتر می‌شود. در جوانی کم‌رنگ‌تر از کلاهک است.",
+      "flesh": "گوشت ضخیم، بسیار سفت و سفید است. گوشت ساقه توپر و الیافی است، نه توخالی.",
+      "sporePrint": "نقش هاگ سفید است. هاگ‌ها ۷٫۵–۹٫۵ × ۶–۷ µm هستند.",
+      "habitat": "روی زمین در گشادگی‌های جنگل‌های پهن‌برگ، پارک‌ها و چمن جنگل می‌روید، اغلب به صورت دسته یا حلقه. از اوت تا دسامبر میوه می‌دهد.",
+      "uses": "کلاهک‌های جوان خوراکی‌اند، اما ساقه‌ها سفت‌اند. ممکن است با گونه سمی Entoloma sinuatum اشتباه شود، بنابراین فقط باید با احتیاط خورده شود و هرگز توسط مبتدیان.",
+      "confusion": "Infundibulicybe gibba کوچک‌تر است، با گوشت نازک‌تر و نرم‌تر، حاشیه موج‌دار، معمولاً بدون برآمدگی مرکزی و اغلب با ساقه توخالی. Aspropaxillus giganteus بسیار بزرگ‌تر و سفیدتر است، با ساقه کوتاه و بدون برآمدگی مرکزی. Entoloma sinuatum ساقه کوتاه‌تری دارد، تیغه‌های موج‌دار که روی ساقه پایین نمی‌روند، ته‌رنگ‌های خاکستری-اخرایی، و تیغه‌هایی که صورتی می‌شوند.",
+      "notes": "برآمدگی مرکزی پایدار روی کلاهک قیفی، ساقه بسیار بلند ستبر توپر، و عادت میوه‌دهی به صورت دسته یا حلقه مفیدترین ویژگی‌های میدانی‌اند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Kookas, maassa kasvava helttasieni, joka kasvaa usein joukkoina, kaarina tai renkaina lehtimetsien aukoissa, puistoissa ja metsänurmella. Se on laajalti levinnyt Euroopassa. Sen rihmasto saa ravintonsa hajottamalla kuollutta kasviainesta.",
+      "cap": "Lakin leveys on 8–25 cm. Se on kerman- tai vaaleankeltaisenokra, kuiva, sileä ja himmeä tai hienon huopainen, ei koskaan kiiltävä. Nuoret lakit ovat kuperia ja voimakkaasti sisäänkiertyneitä reunasta; kypsät lakit muuttuvat tasaisiksi tai matalan suppilomaisiksi, mutta säilyttävät leveän, matalan keskuskohouman.",
+      "hymenium": "Heltat ovat tiheitä, leveitä ja syvästi jalkaan asti jatkuvia, kermanokraa ja samanvärisiä kuin lakki. Ne eivät ole irtonaisia eivätkä punertavia.",
+      "stipe": "Jalka on 10–30 cm pitkä. Se on 1–4 cm paksu, tanakka, umpinainen ja säikeinen, ilman rengasta, ja paksunee tyveä kohti. Nuorena se on lakkia vaaleampi.",
+      "flesh": "Malo on paksua, hyvin kiinteää ja valkoista. Jalan malo on umpinaista ja säikeistä, ei onttoa.",
+      "sporePrint": "Itiölaskeuma on valkoinen. Itiöt ovat 7,5–9,5 × 6–7 µm.",
+      "habitat": "Se kasvaa maassa lehtimetsien aukoissa, puistoissa ja metsänurmella, usein joukkoina tai renkaina. Se itiöemii elokuusta joulukuuhun.",
+      "uses": "Nuoret lakit ovat syötäviä, mutta jalat ovat sitkeitä. Se voidaan sekoittaa myrkylliseen lajiin Entoloma sinuatum, joten sitä tulisi syödä vain varoen eikä koskaan aloittelijoiden toimesta.",
+      "confusion": "Infundibulicybe gibba on pienempi, sillä on ohuempi, pehmeämpi malo, aaltoileva reuna, yleensä ei kohoumaa ja usein ontto jalka. Aspropaxillus giganteus on paljon kookkaampi ja valkoisempi, lyhytjalkainen ja ilman kohoumaa. Entoloma sinuatumilla on lyhyempi jalka, kolomaiset heltät, jotka eivät jatku jalkaa pitkin, harmaanokran sävyjä ja heltät, jotka muuttuvat punertaviksi.",
+      "notes": "Pysyvä keskuskohouma suppilomaisessa lakissa, hyvin pitkä tanakka umpinainen jalka sekä tapa itiöidä joukkoina tai renkaina ovat hyödyllisimmät tuntomerkit maastossa.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "isomalikka"
+    },
+    "fr": {
+      "description": "Un grand champignon terrestre à lames, qui pousse souvent en troupes, en arcs ou en ronds dans les clairières de forêts de feuillus, dans les parcs et dans l'herbe des bois. Il est largement répandu en Europe. Son mycélium se nourrit en décomposant la matière végétale morte.",
+      "cap": "Le chapeau mesure 8–25 cm de diamètre. Il est crème-ochracé à jaune-ochracé pâle, sec, lisse et mat ou finement feutré, jamais luisant. Les jeunes chapeaux sont convexes, à marge fortement enroulée ; les chapeaux mûrs deviennent plans à faiblement infundibuliformes, mais conservent un large et bas umbo central.",
+      "hymenium": "Les lames sont serrées, larges et profondément décurrentes, crème-ochracées et de la même couleur que le chapeau. Elles ne sont ni libres ni roses.",
+      "stipe": "Le pied mesure 10–30 cm de long. Il a 1–4 cm d'épaisseur, est trapu, plein et fibreux, sans anneau, et s'épaissit vers la base. Chez le jeune, il est plus pâle que le chapeau.",
+      "flesh": "La chair est épaisse, très ferme et blanche. La chair du pied est pleine et fibreuse, non creuse.",
+      "sporePrint": "La sporée est blanche. Les spores mesurent 7,5–9,5 × 6–7 µm.",
+      "habitat": "Il pousse au sol dans les clairières de forêts de feuillus, dans les parcs et dans l'herbe des bois, souvent en troupes ou en ronds. Il fructifie d'août à décembre.",
+      "uses": "Les jeunes chapeaux sont comestibles, mais les pieds sont coriaces. Il peut être confondu avec l'espèce toxique Entoloma sinuatum, aussi ne doit-il être consommé qu'avec prudence, et jamais par les débutants.",
+      "confusion": "Infundibulicybe gibba est plus petit, à chair plus mince et plus molle, à marge ondulée, généralement sans umbo, et souvent à pied creux. Aspropaxillus giganteus est beaucoup plus grand et plus blanc, à pied court et sans umbo. Entoloma sinuatum a un pied plus court, des lames sinuées qui ne décurrent pas sur le pied, des tons gris-ocre, et des lames qui deviennent roses.",
+      "notes": "L'umbo central persistant sur un chapeau infundibuliforme, le pied très long, trapu et plein, et l'habitude de fructifier en troupes ou en ronds sont les caractères de terrain les plus utiles.",
+      "names": [
+        "Clitocybe géotrope"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "Tête-de-moine"
+    },
+    "he": {
+      "description": "פטרייה גדולה, יבשתית, בעלת דפים, הגדלה לעיתים קרובות בקבוצות, בקשתות או בטבעות בקרחות של יערות נשירים, בפארקים ובדשא של היער. היא נפוצה באירופה. התפטיר שלה ניזון מפירוק חומר צמחי מת.",
+      "cap": "הכובע בקוטר 8–25 cm. הוא בצבע קרם-אוקר עד צהבהב-אוקר חיוור, יבש, חלק וחסר ברק או לבדד עדין, לעולם לא מבריק. כובעים צעירים קמורים עם שוליים מגולגלים פנימה בחוזקה; כובעים בוגרים נעשים שטוחים עד דמויי משפך רדוד, אך שומרים על אומבו מרכזי רחב ונמוך.",
+      "hymenium": "הדפים צפופים, רחבים ויורדים עמוק על הגבעול, בצבע קרם-אוקר ובאותו צבע כמו הכובע. הם אינם חופשיים ואינם ורודים.",
+      "stipe": "הגבעול באורך 10–30 cm. עוביו 1–4 cm, הוא גס, מלא וסיבי, בלי טבעת, ומתעבה לכיוון הבסיס. בצעירותו הוא חיוור יותר מהכובע.",
+      "flesh": "הבשר עבה, יציב מאוד ולבן. בשר הגבעול מלא וסיבי, אינו חלול.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים הם 7.5–9.5 × 6–7 µm.",
+      "habitat": "היא גדלה על הקרקע בקרחות של יערות נשירים, בפארקים ובדשא של היער, לעיתים קרובות בקבוצות או בטבעות. היא מניבה מאוגוסט עד דצמבר.",
+      "uses": "הכובעים הצעירים אכילים, אך הגבעולים קשים. אפשר לבלבל אותה עם המין הרעיל Entoloma sinuatum, ולכן יש לאכול אותה רק בזהירות ולעולם לא על ידי מתחילים.",
+      "confusion": "Infundibulicybe gibba קטנה יותר, עם בשר דק ורך יותר, שוליים גליים, בדרך כלל בלי אומבו ולעיתים קרובות עם גבעול חלול. Aspropaxillus giganteus גדולה בהרבה ולבנה יותר, עם גבעול קצר ובלי אומבו. ל-Entoloma sinuatum גבעול קצר יותר, דפים גליים שאינם יורדים על הגבעול, גוני אפור-אוקר ודפים שהופכים ורודים.",
+      "notes": "האומבו המרכזי המתמיד על כובע דמוי משפך, הגבעול הארוך מאוד, הגס והמלא, וההרגל להניב בקבוצות או בטבעות הם סימני השדה השימושיים ביותר.",
+      "names": [
+        "משפכנית בשרנית"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "משפכנית גדולה"
+    },
+    "hi": {
+      "description": "एक बड़ा, भूमि पर उगने वाला गिल वाला कवक, जो अक्सर पर्णपाती वन की खाली जगहों, उद्यानों और वन घास में समूहों, चापों या वलयों में उगता है। यह यूरोप में व्यापक है। इसका माइसीलियम मरे हुए पौधे पदार्थ का अपघटन करके पोषण प्राप्त करता है।",
+      "cap": "टोपी 8–25 cm चौड़ी होती है। यह क्रीम-गेरुए से लेकर हल्के पीले-गेरुए रंग की, सूखी, चिकनी और मंद या महीन महसूसी होती है, कभी चमकदार नहीं। युवा टोपियाँ दृढ़ता से अंदर मुड़ी किनारी वाली और उत्तल होती हैं; परिपक्व टोपियाँ सपाट से लेकर हल्की कीप जैसी हो जाती हैं, पर एक चौड़ी, नीची केंद्रीय उभरी गाँठ बनाए रखती हैं।",
+      "hymenium": "गिल सघन, चौड़ी और गहरे नीचे की ओर उतरने वाली होती हैं, क्रीम-गेरुए और टोपी के ही रंग की। वे न तो मुक्त होती हैं और न गुलाबी।",
+      "stipe": "तना 10–30 cm लंबा होता है। यह 1–4 cm मोटा, ठोस, भरा और रेशेदार होता है, बिना वलय के, और आधार की ओर मोटा होता जाता है। युवा अवस्था में यह टोपी से अधिक हल्का होता है।",
+      "flesh": "माँस मोटा, बहुत दृढ़ और सफेद होता है। तने का माँस भरा और रेशेदार होता है, खोखला नहीं।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु 7.5–9.5 × 6–7 µm के होते हैं।",
+      "habitat": "यह भूमि पर पर्णपाती वन की खाली जगहों, उद्यानों और वन घास में उगता है, अक्सर समूहों या वलयों में। यह अगस्त से दिसंबर तक फलता है।",
+      "uses": "युवा टोपियाँ खाद्य हैं, पर तने कठोर होते हैं। इसे विषैले Entoloma sinuatum से भ्रमित किया जा सकता है, इसलिए इसे केवल सावधानी से और कभी भी शुरुआती लोगों द्वारा नहीं खाना चाहिए।",
+      "confusion": "Infundibulicybe gibba छोटा होता है, पतले और नरम माँस, लहरदार किनारी, आमतौर पर बिना उभरी गाँठ के, और अक्सर खोखले तने के साथ। Aspropaxillus giganteus कहीं बड़ा और अधिक सफेद होता है, छोटे तने और बिना उभरी गाँठ के। Entoloma sinuatum का तना छोटा होता है, लहरदार गिल जो तने पर नीचे नहीं उतरतीं, धूसर-गेरुए रंग, और गिल जो गुलाबी हो जाती हैं।",
+      "notes": "कीप जैसी टोपी पर स्थायी केंद्रीय उभरी गाँठ, बहुत लंबा ठोस भरा तना, और समूहों या वलयों में फलने की आदत सबसे उपयोगी क्षेत्रीय लक्षण हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika, zemaljska, lističasta gljiva koja često raste u skupinama, lukovima ili prstenovima na proplancima listopadnih šuma, u parkovima i u travnatim šumskim sastojinama. Široko je rasprostranjena u Europi. Njezin micelij hrani se razgradnjom odumrle biljne tvari.",
+      "cap": "Klobuk ima 8–25 cm u promjeru. Kremasto je okrast do blijedo žućkast, suh, gladak i mat ili fino filcast, nikada sjajan. Mladi klobuci su ispupčeni sa jako podvinutim rubom; zreli postaju ravni do plitko lijevkasti, ali zadržavaju široku, nisku središnju grbu.",
+      "hymenium": "Listići su gusti, široki i duboko silazni, kremasto okrasti i iste boje kao klobuk. Nisu slobodni ni ružičasti.",
+      "stipe": "Stručak je dug 10–30 cm. Debljine je 1–4 cm, robustan, pun i vlaknast, bez prstena i prema dnu se deblja. U mladosti je svjetliji od klobuka.",
+      "flesh": "Meso je debelo, vrlo čvrsto i bijelo. Meso stručka je puno i vlaknasto, nije šuplje.",
+      "sporePrint": "Otisak spora je bijel. Spore mjere 7,5–9,5 × 6–7 µm.",
+      "habitat": "Raste na tlu na proplancima listopadnih šuma, u parkovima i u travnatim šumskim sastojinama, često u skupinama ili prstenovima. Plodi od kolovoza do prosinca.",
+      "uses": "Mladi klobuci su jestivi, ali stručci su žilavi. Može se zamijeniti s otrovnom vrstom Entoloma sinuatum, stoga je treba jesti samo oprezno i nikada je ne bi trebali jesti početnici.",
+      "confusion": "Infundibulicybe gibba je manja, s tanjim, mekšim mesom, valovitim rubom, obično bez grbe i često sa šupljim stručkom. Aspropaxillus giganteus je znatno veći i bjelji, s kratkim stručkom i bez grbe. Entoloma sinuatum ima kraći stručak, izvučene listiće koji ne silaze niz stručak, sivo-okraste tonove i listiće koji pocrvene u ružičasto.",
+      "notes": "Trajna središnja grba na lijevkastom klobuku, vrlo dugačak robustan pun stručak i navika plodenja u skupinama ili prstenovima najkorisnija su terenska obilježja.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Martinčica"
+    },
+    "hu": {
+      "description": "Nagy, talajlakó lemezes gomba, amely gyakran csapatokban, ívekben vagy gyűrűkben nő lomberdei tisztásokon, parkokban és erdei fűben. Európában széles körben elterjedt. Micéliuma az elhalt növényi anyag lebontásából táplálkozik.",
+      "cap": "A kalap 8–25 cm átmérőjű. Krémszínű okkeres vagy halvány sárgásokker, száraz, sima és matt vagy finoman nemezes, soha nem fényes. A fiatal kalapok domborúak, erősen begöngyölt széllel; az érettek laposak vagy sekélyen tölcséresek lesznek, de széles, alacsony központi púpot tartanak meg.",
+      "hymenium": "A lemezek sűrűek, szélesek és mélyen lefutók, krémszínű okkeresek és a kalappal azonos színűek. Nem szabadok és nem rózsaszínűek.",
+      "stipe": "A tönk 10–30 cm hosszú. Vastagsága 1–4 cm, zömök, telt és rostos, gallér nélküli, és a töve felé vastagszik. Fiatalon a kalapnál halványabb.",
+      "flesh": "A hús vastag, nagyon kemény és fehér. A tönk húsa telt és rostos, nem üreges.",
+      "sporePrint": "A spórapor fehér. A spórák 7,5–9,5 × 6–7 µm méretűek.",
+      "habitat": "A talajon nő lomberdei tisztásokon, parkokban és erdei fűben, gyakran csapatokban vagy gyűrűkben. Augusztustól decemberig terem.",
+      "uses": "A fiatal kalapok ehetők, de a tönkök szívósak. Összetéveszthető a mérgező Entoloma sinuatum fajjal, ezért csak óvatosan, és soha nem kezdők által szabad enni.",
+      "confusion": "Az Infundibulicybe gibba kisebb, vékonyabb, puhább húsú, hullámos szélű, általában púp nélküli, és gyakran üreges tönkű. Az Aspropaxillus giganteus sokkal nagyobb és fehérebb, rövid tönkű és púp nélküli. Az Entoloma sinuatum rövidebb tönkű, öblös lemezű, amelyek nem futnak le a tönkre, szürkésokker tónusú, és lemezei rózsaszínűvé válnak.",
+      "notes": "A tölcséres kalapon megmaradó központi púp, a nagyon hosszú, zömök, telt tönk, valamint a csapatokban vagy gyűrűkben való termés a leghasznosabb terepi bélyegek.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Óriás tölcsérgomba"
+    },
+    "id": {
+      "description": "Jamur darat berinsang yang besar, yang sering tumbuh dalam kelompok, busur, atau cincin di rumpang hutan daun, di taman, dan di rumput hutan. Jamur ini tersebar luas di Eropa. Miseliumnya memperoleh makanan dengan menguraikan bahan tumbuhan yang sudah mati.",
+      "cap": "Tudung berukuran 8–25 cm. Warnanya krem-oker hingga kuning-oker pucat, kering, halus dan kusam atau berbulu halus seperti felt, tidak pernah mengilap. Tudung muda cembung dengan tepi yang sangat tergulung ke dalam; tudung dewasa menjadi datar hingga berbentuk corong dangkal, tetapi tetap memiliki umbo pusat yang lebar dan rendah.",
+      "hymenium": "Insang rapat, lebar, dan menurun dalam ke batang, berwarna krem-oker dan sama dengan warna tudung. Insang tidak bebas dan tidak merah muda.",
+      "stipe": "Batang panjangnya 10–30 cm. Tebalnya 1–4 cm, kekar, padat, dan berserat, tanpa cincin, dan menebal ke arah pangkal. Ketika muda lebih pucat daripada tudung.",
+      "flesh": "Daging tebal, sangat padat, dan putih. Daging batang padat dan berserat, tidak berongga.",
+      "sporePrint": "Jejak spora berwarna putih. Spora berukuran 7,5–9,5 × 6–7 µm.",
+      "habitat": "Tumbuh di tanah di rumpang hutan daun, di taman, dan di rumput hutan, sering dalam kelompok atau cincin. Berbuah dari Agustus hingga Desember.",
+      "uses": "Tudung muda dapat dimakan, tetapi batangnya liat. Jamur ini dapat dikelirukan dengan spesies beracun Entoloma sinuatum, jadi hanya boleh dimakan dengan hati-hati dan tidak pernah oleh pemula.",
+      "confusion": "Infundibulicybe gibba lebih kecil, dengan daging lebih tipis dan lebih lunak, tepi bergelombang, biasanya tanpa umbo, dan sering dengan batang berongga. Aspropaxillus giganteus jauh lebih besar dan lebih putih, dengan batang pendek dan tanpa umbo. Entoloma sinuatum memiliki batang lebih pendek, insang berlekuk yang tidak turun sepanjang batang, nada abu-oker, dan insang yang menjadi merah muda.",
+      "notes": "Umbo pusat yang bertahan pada tudung berbentuk corong, batang yang sangat panjang, kekar, dan padat, serta kebiasaan berbuah dalam kelompok atau cincin adalah ciri lapangan yang paling berguna.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un grosso fungo terrestre a lamelle, che cresce spesso in truppe, archi o cerchi in radure di boschi di latifoglie, nei parchi e nell'erba del bosco. È ampiamente diffuso in Europa. Il suo micelio si nutre decomponendo la materia vegetale morta.",
+      "cap": "Il cappello misura 8–25 cm di diametro. È color crema-ocraceo fino a giallastro pallido, secco, liscio e opaco o finemente feltrato, mai lucido. I cappelli giovani sono convessi, con il margine fortemente involuto; quelli maturi diventano piani o poco imbutiformi, ma conservano un largo e basso umbone centrale.",
+      "hymenium": "Le lamelle sono fitte, larghe e profondamente decorrenti, color crema-ocraceo e dello stesso colore del cappello. Non sono libere né rosate.",
+      "stipe": "Il gambo è lungo 10–30 cm. È spesso 1–4 cm, tozzo, pieno e fibroso, senza anello, e si inspessisce verso la base. Da giovane è più chiaro del cappello.",
+      "flesh": "La carne è spessa, molto soda e bianca. La carne del gambo è piena e fibrosa, non cava.",
+      "sporePrint": "La sporata è bianca. Le spore misurano 7,5–9,5 × 6–7 µm.",
+      "habitat": "Cresce sul terreno in radure di boschi di latifoglie, nei parchi e nell'erba del bosco, spesso in truppe o cerchi. Fruttifica da agosto a dicembre.",
+      "uses": "I cappelli giovani sono commestibili, ma i gambi sono coriacei. Può essere confuso con la specie velenosa Entoloma sinuatum, quindi va consumato solo con cautela e mai dai principianti.",
+      "confusion": "Infundibulicybe gibba è più piccolo, con carne più sottile e più morbida, margine ondulato, di solito senza umbone e spesso con gambo cavo. Aspropaxillus giganteus è molto più grande e più bianco, con gambo corto e senza umbone. Entoloma sinuatum ha un gambo più corto, lamelle sinuate che non decorrono sul gambo, toni grigio-ocracei e lamelle che diventano rosate.",
+      "notes": "L'umbone centrale persistente su un cappello imbutiforme, il gambo molto lungo, tozzo e pieno, e l'abitudine di fruttificare in truppe o cerchi sono i caratteri di campo più utili.",
+      "names": [
+        "Fungo di San Martino"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Sementino"
+    },
+    "ja": {
+      "description": "落葉広葉樹林の空き地、公園、林地の草地に、しばしば群れ、弧、環になって生じる大型の地上生ひだ菌。ヨーロッパに広く分布する。菌糸は枯れた植物体を分解して栄養を得る。",
+      "cap": "傘の直径は 8–25 cm。クリーム黄土色から淡い黄黄土色で、乾き、平滑でつやがなく、または細かくフェルト状で、決して光沢はない。若い傘は強く内側に巻いた縁をもつ凸形で、成熟すると平坦から浅い漏斗形になるが、広く低い中央の盛り上がりを残す。",
+      "hymenium": "ひだは密で広く深く垂生し、クリーム黄土色で傘と同色である。離生でも桃色でもない。",
+      "stipe": "柄は長さ 10–30 cm。太さは 1–4 cm で、太く充実して繊維質、つばはなく、基部に向かって太くなる。若いときは傘より淡色である。",
+      "flesh": "肉は厚く、非常に堅く、白い。柄の肉は充実して繊維質で、中空ではない。",
+      "sporePrint": "胞子紋は白色。胞子は 7.5–9.5 × 6–7 µm。",
+      "habitat": "落葉広葉樹林の空き地、公園、林地の草地の地上に生じ、しばしば群れや環になる。8月から12月に子実体を出す。",
+      "uses": "若い傘は食用になるが、柄は硬い。有毒の Entoloma sinuatum と誤認されうるため、慎重にだけ食べるべきであり、初心者が食べるべきではない。",
+      "confusion": "Infundibulicybe gibba はより小型で、肉は薄く柔らかく、縁は波打ち、通常は盛り上がりがなく、しばしば中空の柄をもつ。Aspropaxillus giganteus ははるかに大型で白く、短い柄をもち、盛り上がりがない。Entoloma sinuatum はより短い柄、柄を垂下しない湾生のひだ、灰黄土色の色調、桃色になるひだをもつ。",
+      "notes": "漏斗形の傘に残る中央の盛り上がり、非常に長く太い充実した柄、群れや環になって子実体を出す習性が、最も役立つ野外形質である。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "オオイヌシメジ"
+    },
+    "ko": {
+      "description": "낙엽활엽수림의 공터, 공원, 숲 잔디에 종종 무리, 호, 고리 형태로 자라는 대형 지상생 주름버섯이다. 유럽에 널리 퍼져 있다. 균사는 죽은 식물체를 분해하여 영양을 얻는다.",
+      "cap": "갓 지름은 8–25 cm이다. 크림색 황토에서 옅은 노란 황토색이며, 마르고 매끄럽고 광택이 없거나 가늘게 펠트질이며, 결코 윤이 나지 않는다. 어린 갓은 가장자리가 강하게 안쪽으로 말린 볼록형이고, 성숙하면 편평하거나 얕은 깔때기형이 되지만 넓고 낮은 중앙 돌기(움보)를 유지한다.",
+      "hymenium": "주름은 빽빽하고 넓으며 깊게 내린주름이고, 크림색 황토로 갓과 같은 색이다. 떨어진주름이 아니며 분홍색도 아니다.",
+      "stipe": "대는 길이 10–30 cm이다. 굵기는 1–4 cm이며, 굵고 속이 차 있으며 섬유질이고, 고리가 없으며 기부를 향해 두꺼워진다. 어릴 때는 갓보다 옅다.",
+      "flesh": "살은 두껍고 매우 단단하며 흰색이다. 대의 살은 속이 차 있고 섬유질이며, 비어 있지 않다.",
+      "sporePrint": "포자무늬는 흰색이다. 포자는 7.5–9.5 × 6–7 µm이다.",
+      "habitat": "낙엽활엽수림의 공터, 공원, 숲 잔디의 땅에서 자라며, 종종 무리나 고리로 난다. 8월부터 12월까지 자실체를 낸다.",
+      "uses": "어린 갓은 먹을 수 있으나 대는 질기다. 독버섯인 Entoloma sinuatum과 혼동될 수 있으므로, 주의해서만 먹어야 하며 초보자는 절대 먹어서는 안 된다.",
+      "confusion": "Infundibulicybe gibba 는 더 작고, 살이 더 얇고 부드러우며, 가장자리가 물결치고, 보통 돌기가 없으며, 종종 속이 빈 대를 갖는다. Aspropaxillus giganteus 는 훨씬 더 크고 더 하얘서 짧은 대를 가지며 돌기가 없다. Entoloma sinuatum 은 더 짧은 대, 대를 따라 내리지 않는 만곡 주름, 회황토색 톤, 분홍색이 되는 주름을 갖는다.",
+      "notes": "깔때기형 갓에 남는 중앙 돌기, 매우 길고 굵으며 속이 찬 대, 무리나 고리로 자실체를 내는 습성이 가장 유용한 야외 특징이다.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "굽다리깔때기버섯"
+    },
+    "lt": {
+      "description": "Didelis, dirvožemyje augantis lakštuotasis grybas, dažnai augantis būriais, lankais ar žiedais lapuočių miškų aikštelėse, parkuose ir miško žolėje. Jis plačiai paplitęs Europoje. Jo grybiena minta, skaidydama negyvą augalinę medžiagą.",
+      "cap": "Kepurėlė yra 8–25 cm skersmens. Ji kreminio ochros iki blyškiai gelsvos ochros spalvos, sausa, lygi ir matinė arba smulkiai veltininė, niekada blizgi. Jaunos kepurėlės yra iškilos, su stipriai užlenktu kraštu; brandžios tampa plokščios iki sekliai piltuviškos, bet išlaiko platų, žemą centrinį gumburėlį.",
+      "hymenium": "Lakšteliai yra tankūs, platūs ir giliai nuaugę kotu žemyn, kreminio ochros ir tos pačios spalvos kaip kepurėlė. Jie nėra laisvi ir nėra rausvi.",
+      "stipe": "Kotas yra 10–30 cm ilgio. Jis yra 1–4 cm storio, tvirtas, vientisas ir skaidulinis, be žiedo ir storėja link pagrindo. Jaunas jis šviesesnis už kepurėlę.",
+      "flesh": "Mėsa yra stora, labai kieta ir balta. Koto mėsa vientisa ir skaidulinė, ne tuščiavidurė.",
+      "sporePrint": "Sporų milteliai balti. Sporos yra 7,5–9,5 × 6–7 µm.",
+      "habitat": "Auga ant žemės lapuočių miškų aikštelėse, parkuose ir miško žolėje, dažnai būriais ar žiedais. Vaisiakūniai pasirodo nuo rugpjūčio iki gruodžio.",
+      "uses": "Jaunos kepurėlės yra valgomos, bet kotai kieti. Jį galima painioti su nuodingąja rūšimi Entoloma sinuatum, todėl valgyti reikėtų tik atsargiai ir niekada to neturėtų daryti pradedantieji.",
+      "confusion": "Infundibulicybe gibba yra mažesnis, su plonesne, minkštesne mėsa, banguotu kraštu, paprastai be gumburėlio ir dažnai su tuščiaviduriu kotu. Aspropaxillus giganteus yra daug didesnis ir baltesnis, su trumpu kotu ir be gumburėlio. Entoloma sinuatum turi trumpesnį kotą, įlinkusius lakštelius, kurie nenuauga kotu žemyn, pilkai ochros atspalvius ir lakštelius, kurie parausta.",
+      "notes": "Išliekantis centrinis gumburėlis ant piltuviškos kepurėlės, labai ilgas tvirtas vientisas kotas ir įprotis auginti vaisiakūnius būriais ar žiedais yra naudingiausi požymiai gamtoje.",
+      "names": [
+        "Stambioji tauriabudė"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Stambioji taurena"
+    },
+    "lv": {
+      "description": "Liela, uz zemes augoša lapiņu sēne, kas bieži aug pulkos, lokos vai gredzenos lapkoku mežu laucēs, parkos un meža zālē. Tā ir plaši izplatīta Eiropā. Tās micēlijs barojas, sadalot atmirušu augu vielu.",
+      "cap": "Cepurīte ir 8–25 cm plata. Tā ir krēmīgi okrasta līdz gaiši dzeltenīgi okrastai, sausa, gluda un matēta vai sīki filcaina, nekad spīdīga. Jaunas cepurītes ir izliektas ar stipri ieritinātu malu; nobriedušas kļūst plakanas līdz seklu piltuves veida, bet saglabā plašu, zemu centrālo pacēlumu.",
+      "hymenium": "Lapiņas ir blīvas, platas un dziļi nolaidenas pa kātiņu, krēmīgi okrastas un tādā pašā krāsā kā cepurīte. Tās nav brīvas un nav sārtas.",
+      "stipe": "Kātiņš ir 10–30 cm garš. Tas ir 1–4 cm resns, stiprs, pilns un šķiedrains, bez gredzena un virzienā uz pamatni kļūst resnāks. Jaunībā tas ir gaišāks par cepurīti.",
+      "flesh": "Mīkstums ir biezs, ļoti ciets un balts. Kātiņa mīkstums ir pilns un šķiedrains, nav dobs.",
+      "sporePrint": "Sporu putekļi ir balti. Sporas ir 7,5–9,5 × 6–7 µm.",
+      "habitat": "Tā aug uz zemes lapkoku mežu laucēs, parkos un meža zālē, bieži pulkos vai gredzenos. Augļķermeņi parādās no augusta līdz decembrim.",
+      "uses": "Jaunās cepurītes ir ēdamas, bet kātiņi ir cieti. To var sajaukt ar indīgo sugu Entoloma sinuatum, tāpēc to vajadzētu ēst tikai uzmanīgi un nekad iesācējiem.",
+      "confusion": "Infundibulicybe gibba ir mazāka, ar plānāku, mīkstāku mīkstumu, viļņotu malu, parasti bez pacēluma un bieži ar dobu kātiņu. Aspropaxillus giganteus ir daudz lielāka un baltāka, ar īsu kātiņu un bez pacēluma. Entoloma sinuatum ir īsāks kātiņš, ieliektas lapiņas, kas nenolaižas pa kātiņu, pelēki okrasti toņi un lapiņas, kas kļūst sārtas.",
+      "notes": "Noturīgais centrālais pacēlums uz piltuves veida cepurītes, ļoti garais stiprais pilnais kātiņš un ieradums augļot pulkos vai gredzenos ir noderīgākās pazīmes dabā.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "Dzeltenpelēkā piltuvene"
+    },
+    "nl": {
+      "description": "Een grote, terrestrische plaatjeszwam die vaak in groepen, bogen of ringen groeit op open plekken in loofbos, in parken en in bosgras. Hij is wijdverspreid in Europa. Het mycelium voedt zich door dood plantenmateriaal af te breken.",
+      "cap": "De hoed is 8–25 cm breed. Hij is crème-oker tot bleek geelachtig oker, droog, glad en mat of fijn viltig, nooit glanzend. Jonge hoeden zijn gewelfd met een sterk ingerolde rand; volwassen hoeden worden plat tot ondiep trechtervormig, maar behouden een brede, lage centrale umbo.",
+      "hymenium": "De lamellen staan dicht opeen, zijn breed en diep aflopend, crème-oker en dezelfde kleur als de hoed. Ze zijn noch vrij noch roze.",
+      "stipe": "De steel is 10–30 cm lang. Hij is 1–4 cm dik, stoer, massief en vezelig, zonder ring, en verdikt naar de basis toe. Jong is hij bleker dan de hoed.",
+      "flesh": "Het vlees is dik, zeer stevig en wit. Het steelvlees is massief en vezelig, niet hol.",
+      "sporePrint": "De sporenafdruk is wit. De sporen meten 7,5–9,5 × 6–7 µm.",
+      "habitat": "Hij groeit op de grond op open plekken in loofbos, in parken en in bosgras, vaak in groepen of ringen. Hij vrucht van augustus tot december.",
+      "uses": "De jonge hoeden zijn eetbaar, maar de stelen zijn taai. Hij kan verward worden met de giftige Entoloma sinuatum, daarom moet hij alleen met voorzichtigheid en nooit door beginners worden gegeten.",
+      "confusion": "Infundibulicybe gibba is kleiner, met dunner, zachter vlees, een golvende rand, gewoonlijk zonder umbo, en vaak een holle steel. Aspropaxillus giganteus is veel groter en witter, met een korte steel en zonder umbo. Entoloma sinuatum heeft een kortere steel, bochtig ingesneden lamellen die niet langs de steel aflopen, grijzige okerkleuren, en lamellen die roze worden.",
+      "notes": "De blijvende centrale umbo op een trechtervormige hoed, de zeer lange stoere massieve steel, en de gewoonte in groepen of ringen te vruchten zijn de nuttigste veldkenmerken.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Grote trechterzwam"
+    },
+    "no": {
+      "description": "En stor, terrestrisk skivesopp som ofte vokser i tropper, buer eller ringer på lysninger i lauvskog, i parker og i skogsgress. Den er vidt utbredt i Europa. Myceliet nærer seg ved å bryte ned dødt plantemateriale.",
+      "cap": "Hatten er 8–25 cm bred. Den er kremfarget oker til blekt gulaktig oker, tørr, glatt og matt eller fint filtet, aldri blank. Unge hatter er hvelvede med sterkt innrullet rand; modne hatter blir flate til grunt traktformede, men beholder en bred, lav sentral umbo.",
+      "hymenium": "Skivene er tette, brede og dypt nedløpende, kremfarget oker og samme farge som hatten. De er verken frie eller rosa.",
+      "stipe": "Stokken er 10–30 cm lang. Den er 1–4 cm tykk, kraftig, solid og fibrøs, uten ring, og tykner mot basis. I ungdommen er den blekere enn hatten.",
+      "flesh": "Kjøttet er tykt, svært fast og hvitt. Stokkens kjøtt er solid og fibrøst, ikke hult.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene måler 7,5–9,5 × 6–7 µm.",
+      "habitat": "Den vokser på bakken på lysninger i lauvskog, i parker og i skogsgress, ofte i tropper eller ringer. Den frukter fra august til desember.",
+      "uses": "De unge hattene er spiselige, men stokkene er seige. Den kan forveksles med den giftige Entoloma sinuatum, så den bør bare spises med forsiktighet og aldri av nybegynnere.",
+      "confusion": "Infundibulicybe gibba er mindre, med tynnere, mykere kjøtt, bølget rand, vanligvis uten umbo og ofte med hul stokk. Aspropaxillus giganteus er mye større og hvitere, med kort stokk og uten umbo. Entoloma sinuatum har en kortere stokk, utbuktede skiver som ikke løper nedover stokken, gråoker toner og skiver som blir rosa.",
+      "notes": "Den vedvarende sentrale umboen på en traktformet hatt, den svært lange kraftige solide stokken og vanen å frukte i tropper eller ringer er de mest nyttige feltkarakterene.",
+      "names": [
+        "heggetrektsopp"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "heggetraktsopp"
+    },
+    "pl": {
+      "description": "Duży, naziemny grzyb blaszkowy, który często rośnie w rzędach, łukach lub kręgach na polanach lasów liściastych, w parkach i na trawiastych terenach leśnych. Jest szeroko rozprzestrzeniony w Europie. Jego grzybnia odżywia się, rozkładając martwą materię roślinną.",
+      "cap": "Kapelusz ma 8–25 cm średnicy. Jest kremowo-ochrowy do bladożółtawego, suchy, gładki i matowy lub drobno filcowaty, nigdy błyszczący. Młode kapelusze są wypukłe z silnie podwiniętym brzegiem; dojrzałe stają się płaskie do płytko lejkowatych, ale zachowują szeroki, niski, środkowy garb.",
+      "hymenium": "Blaszki są gęste, szerokie i głęboko zbiegające, kremowo-ochrowe i tej samej barwy co kapelusz. Nie są wolne ani różowe.",
+      "stipe": "Trzon ma 10–30 cm długości. Ma 1–4 cm grubości, jest krępy, pełny i włóknisty, bez pierścienia i ku podstawie grubieje. W młodości jest jaśniejszy od kapelusza.",
+      "flesh": "Miąższ jest gruby, bardzo twardy i biały. Miąższ trzonu jest pełny i włóknisty, nie pusty.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki mają 7,5–9,5 × 6–7 µm.",
+      "habitat": "Rośnie na ziemi na polanach lasów liściastych, w parkach i na trawiastych terenach leśnych, często w rzędach lub kręgach. Owocniki pojawiają się od sierpnia do grudnia.",
+      "uses": "Młode kapelusze są jadalne, ale trzony są łykowate. Można go pomylić z trującym Entoloma sinuatum, dlatego należy jeść go tylko ostrożnie i nigdy nie powinni tego robić początkujący.",
+      "confusion": "Infundibulicybe gibba jest mniejszy, ma cieńszy, miększy miąższ, pofalowany brzeg, zwykle bez garba i często pusty trzon. Aspropaxillus giganteus jest znacznie większy i bielszy, z krótkim trzonem i bez garba. Entoloma sinuatum ma krótszy trzon, zatokowato wycięte blaszki, które nie zbiegają na trzon, szaroochrowe odcienie i blaszki, które różowieją.",
+      "notes": "Trwały środkowy garb na lejkowatym kapeluszu, bardzo długi krępy pełny trzon oraz zwyczaj owocnikowania w rzędach lub kręgach to najbardziej pomocne cechy terenowe.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "lejkówka okazała"
+    },
+    "pt": {
+      "description": "Um cogumelo terrestre de lâminas, grande, que cresce frequentemente em tropas, arcos ou anéis em clareiras de bosques caducifólios, em parques e na erva do bosque. Está amplamente difundido na Europa. O seu micélio alimenta-se decompondo matéria vegetal morta.",
+      "cap": "O chapéu mede 8–25 cm de diâmetro. É de cor creme-ocrácea a amarelada pálida, seco, liso e mate ou finamente feltrado, nunca brilhante. Os chapéus jovens são convexos, com a margem fortemente enrolada; os maduros tornam-se planos a pouco em forma de funil, mas conservam um umbo central largo e baixo.",
+      "hymenium": "As lâminas são apertadas, largas e profundamente decurrentes, de cor creme-ocrácea e da mesma cor que o chapéu. Não são livres nem cor-de-rosa.",
+      "stipe": "O pé mede 10–30 cm de comprimento. Tem 1–4 cm de espessura, é robusto, maciço e fibroso, sem anel, e engrossa em direção à base. Quando jovem é mais pálido do que o chapéu.",
+      "flesh": "A carne é espessa, muito firme e branca. A carne do pé é maciça e fibrosa, não oca.",
+      "sporePrint": "A esporada é branca. Os esporos medem 7,5–9,5 × 6–7 µm.",
+      "habitat": "Cresce no solo em clareiras de bosques caducifólios, em parques e na erva do bosque, frequentemente em tropas ou anéis. Frutifica de agosto a dezembro.",
+      "uses": "Os chapéus jovens são comestíveis, mas os pés são duros. Pode ser confundido com a espécie venenosa Entoloma sinuatum, pelo que só deve ser comido com cautela e nunca por principiantes.",
+      "confusion": "Infundibulicybe gibba é menor, com carne mais fina e mais mole, margem ondulada, em geral sem umbo e frequentemente com pé oco. Aspropaxillus giganteus é muito maior e mais branco, com pé curto e sem umbo. Entoloma sinuatum tem um pé mais curto, lâminas sinuadas que não descem pelo pé, tons cinzento-ocráceos e lâminas que se tornam cor-de-rosa.",
+      "notes": "O umbo central persistente num chapéu em forma de funil, o pé muito longo, robusto e maciço, e o hábito de frutificar em tropas ou anéis são os caracteres de campo mais úteis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă terestră cu lamele, mare, care crește adesea în trupe, arce sau inele pe poienile pădurilor de foioase, în parcuri și în iarba de pădure. Este larg răspândită în Europa. Miceliul ei se hrănește descompunând materia vegetală moartă.",
+      "cap": "Pălăria are 8–25 cm în diametru. Este crem-ocru până la galben-ocru pal, uscată, netedă și mată sau fin pâsloasă, niciodată lucioasă. Pălăriile tinere sunt convexe, cu marginea puternic răsfrântă înăuntru; cele mature devin plane până la puțin infundibuliforme, dar păstrează un umbo central lat și jos.",
+      "hymenium": "Lamelele sunt dese, late și profund decurente, crem-ocru și de aceeași culoare cu pălăria. Nu sunt libere și nici roz.",
+      "stipe": "Piciorul are 10–30 cm lungime. Are 1–4 cm grosime, este robust, plin și fibros, fără inel, și se îngroașă spre bază. Când este tânăr este mai palid decât pălăria.",
+      "flesh": "Carnea este groasă, foarte fermă și albă. Carnea piciorului este plină și fibroasă, nu goală.",
+      "sporePrint": "Sporata este albă. Sporii măsoară 7,5–9,5 × 6–7 µm.",
+      "habitat": "Crește pe sol pe poienile pădurilor de foioase, în parcuri și în iarba de pădure, adesea în trupe sau inele. Fructifică din august până în decembrie.",
+      "uses": "Pălăriile tinere sunt comestibile, dar picioarele sunt tari. Poate fi confundată cu specia otrăvitoare Entoloma sinuatum, de aceea trebuie mâncată numai cu prudență și niciodată de către începători.",
+      "confusion": "Infundibulicybe gibba este mai mică, cu carne mai subțire și mai moale, margine ondulată, de obicei fără umbo și adesea cu picior gol. Aspropaxillus giganteus este mult mai mare și mai albă, cu picior scurt și fără umbo. Entoloma sinuatum are un picior mai scurt, lamele sinuate care nu coboară pe picior, nuanțe gri-ocru și lamele care devin roz.",
+      "notes": "Umbo-ul central persistent pe o pălărie infundibuliformă, piciorul foarte lung, robust și plin, și obiceiul de a fructifica în trupe sau inele sunt cele mai utile caractere de teren.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Крупный наземный пластинчатый гриб, который часто растёт группами, дугами или кольцами на полянах широколиственных лесов, в парках и на лесной траве. Широко распространён в Европе. Его мицелий питается, разлагая мёртвое растительное вещество.",
+      "cap": "Шляпка 8–25 cm в диаметре. Она кремово-охристая до бледно-желтовато-охристой, сухая, гладкая и матовая или тонко войлочная, никогда не блестящая. Молодые шляпки выпуклые, с сильно подвёрнутым краем; зрелые становятся плоскими или слабо воронковидными, но сохраняют широкий низкий центральный бугорок.",
+      "hymenium": "Пластинки частые, широкие и глубоко нисходящие, кремово-охристые и того же цвета, что и шляпка. Они не свободные и не розовые.",
+      "stipe": "Ножка длиной 10–30 cm. Она толщиной 1–4 cm, толстая, выполненная и волокнистая, без кольца и утолщается к основанию. В молодости она бледнее шляпки.",
+      "flesh": "Мякоть толстая, очень плотная и белая. Мякоть ножки выполненная и волокнистая, не полая.",
+      "sporePrint": "Споровый порошок белый. Споры 7,5–9,5 × 6–7 µm.",
+      "habitat": "Растёт на земле на полянах широколиственных лесов, в парках и на лесной траве, часто группами или кольцами. Плодоносит с августа по декабрь.",
+      "uses": "Молодые шляпки съедобны, но ножки жёсткие. Его можно спутать с ядовитым Entoloma sinuatum, поэтому есть его следует только с осторожностью и никогда не следует начинающим.",
+      "confusion": "Infundibulicybe gibba мельче, с более тонкой и мягкой мякотью, волнистым краем, обычно без бугорка и часто с полой ножкой. Aspropaxillus giganteus гораздо крупнее и белее, с короткой ножкой и без бугорка. Entoloma sinuatum имеет более короткую ножку, выемчатые пластинки, которые не сбегают на ножку, серо-охристые тона и пластинки, которые становятся розовыми.",
+      "notes": "Стойкий центральный бугорок на воронковидной шляпке, очень длинная толстая выполненная ножка и привычка плодоносить группами или кольцами — самые полезные полевые признаки.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Говорушка подогнутая"
+    },
+    "sk": {
+      "description": "Veľká, pozemná, lupenatá huba, ktorá často rastie v zástupoch, oblúkoch alebo kruhoch na čistinách listnatých lesov, v parkoch a v trávnatých lesných porastoch. V Európe je široko rozšírená. Jej podhubie sa živí rozkladom odumretej rastlinnej hmoty.",
+      "cap": "Klobúk má 8–25 cm v priemere. Je krémovookrový až bledožltkastý, suchý, hladký a matný alebo jemne plstnatý, nikdy lesklý. Mladé klobúky sú vypuklé so silne zavinutým okrajom; dospelé klobúky sa stávajú plochými až plytko lievikovitými, ale zachovávajú si široký, nízky stredový hrb.",
+      "hymenium": "Lupene sú husté, široké a hlboko zbiehajúce, krémovookrové a rovnakej farby ako klobúk. Nie sú voľné ani ružové.",
+      "stipe": "Hlúbik je dlhý 10–30 cm. Je hrubý 1–4 cm, statný, plný a vláknitý, bez prsteňa a smerom k báze hrubne. V mladosti je svetlejší ako klobúk.",
+      "flesh": "Dužina je hrubá, veľmi pevná a biela. Dužina hlúbika je plná a vláknitá, nie dutá.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy merajú 7,5–9,5 × 6–7 µm.",
+      "habitat": "Rastie na zemi na čistinách listnatých lesov, v parkoch a v trávnatých lesných porastoch, často v zástupoch alebo kruhoch. Plodí od augusta do decembra.",
+      "uses": "Mladé klobúky sú jedlé, ale hlúbiky sú tuhé. Dá sa zameniť s jedovatým druhom Entoloma sinuatum, preto by sa mala jesť len s opatrnosťou a nikdy začiatočníkmi.",
+      "confusion": "Infundibulicybe gibba je menšia, s tenšou, mäkšou dužinou, zvlneným okrajom, zvyčajne bez hrbu a často s dutým hlúbikom. Aspropaxillus giganteus je oveľa väčší a belší, s krátkym hlúbikom a bez hrbu. Entoloma sinuatum má kratší hlúbik, vykrojené lupene, ktoré nezbiehajú na hlúbik, sivoochrové tóny a lupene, ktoré ružovejú.",
+      "notes": "Pretrvávajúci stredový hrb na lievikovitom klobúku, veľmi dlhý statný plný hlúbik a zvyk plodiť v zástupoch alebo kruhoch sú najužitočnejšie znaky v teréne.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Infundibulicybe-geotropa/strmulka-velka/strmelka-velika/ID668",
+        "https://botany.cz/cs/infundibulicybe-geotropa/",
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "strmuľka veľká"
+    },
+    "sl": {
+      "description": "Velika, talna, lističasta goba, ki pogosto raste v skupinah, lokih ali krogih na jasah listnatih gozdov, v parkih in v travnatih gozdnih sestojih. V Evropi je široko razširjena. Njen micelij se prehranjuje z razkrojem odmrle rastlinske snovi.",
+      "cap": "Klobuk meri 8–25 cm v premeru. Je kremasto okrast do bledo rumenkast, suh, gladek in mat ali fino plsten, nikoli lesketajoč. Mladi klobuki so izbočeni z močno podvihanim robom; zreli postanejo ploski do plitvo lijakasti, vendar ohranijo širok, nizek osrednji grbo.",
+      "hymenium": "Lističi so gosti, široki in globoko prirasli navzdol po betu, kremasto okrasti in iste barve kot klobuk. Niso prosti in niso rožnati.",
+      "stipe": "Bet je dolg 10–30 cm. Debel je 1–4 cm, čokat, poln in vlaknat, brez obročka in se proti dnu debeli. V mladosti je bledši od klobuka.",
+      "flesh": "Meso je debelo, zelo čvrsto in belo. Meso beta je polno in vlaknato, ne votlo.",
+      "sporePrint": "Trosni prah je bel. Trosi merijo 7,5–9,5 × 6–7 µm.",
+      "habitat": "Raste na tleh na jasah listnatih gozdov, v parkih in v travnatih gozdnih sestojih, pogosto v skupinah ali krogih. Plodi od avgusta do decembra.",
+      "uses": "Mladi klobuki so užitni, beta pa sta žilava. Lahko jo zamenjamo s strupeno vrsto Entoloma sinuatum, zato naj jo uživamo le previdno in je začetniki ne smejo nabirati za jed.",
+      "confusion": "Infundibulicybe gibba je manjša, s tanjšim, mehkejšim mesom, valovitim robom, običajno brez grbe in pogosto z votlim betom. Aspropaxillus giganteus je precej večji in belejši, s kratkim betom in brez grbe. Entoloma sinuatum ima krajši bet, izrezane lističe, ki ne tečejo po betu navzdol, sivo-okraste odtenke in lističe, ki poroženejo.",
+      "notes": "Obstojna osrednja grba na lijakastem klobuku, zelo dolg čokat poln bet in navada ploditve v skupinah ali krogih so najkoristnejši terenski znaki.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "pozna lijevka"
+    },
+    "sr": {
+      "description": "Велика, земаљска, листићаста гљива која често расте у групама, луковима или прстеновима на пропланцима листопадних шума, у парковима и у травнатим шумским састојинама. Широко је распрострањена у Европи. Њен мицелијум храни се разградњом одумрле биљне материје.",
+      "cap": "Шешир има 8–25 cm у пречнику. Крем-окараст је до бледо жућкаст, сув, гладак и мат или фино филцаст, никад сјајан. Млади шешири су испупчени са јако подвијеним ободом; зрели постају равни до плитко левкасти, али задржавају широк, низак средишњи грб.",
+      "hymenium": "Листићи су густи, широки и дубоко силазни, крем-окарасти и исте боје као шешир. Нису слободни ни ружичасти.",
+      "stipe": "Дршка је дуга 10–30 cm. Дебљине је 1–4 cm, снажна, пуна и влакнаста, без прстена и према дну се дебља. У младости је светлија од шешира.",
+      "flesh": "Месо је дебело, веома чврсто и бело. Месо дршке је пуно и влакнасто, није шупље.",
+      "sporePrint": "Отисак спора је бео. Споре мере 7,5–9,5 × 6–7 µm.",
+      "habitat": "Расте на земљи на пропланцима листопадних шума, у парковима и у травнатим шумским састојинама, често у групама или прстеновима. Плоди од августа до децембра.",
+      "uses": "Млади шешири су јестиви, али дршке су жилаве. Може се заменити са отровном врстом Entoloma sinuatum, зато је треба јести само опрезно и никада је не би требало да једу почетници.",
+      "confusion": "Infundibulicybe gibba је мања, са тањим, мекшим месом, таласастим ободом, обично без грба и често са шупљом дршком. Aspropaxillus giganteus је знатно већи и бељи, са кратком дршком и без грба. Entoloma sinuatum има краћу дршку, урезане листиће који не силазе низ дршку, сиво-окарасте тонове и листиће који постају ружичасти.",
+      "notes": "Трајни средишњи грб на левкастом шеширу, веома дуга снажна пуна дршка и навика плодоношења у групама или прстеновима најкориснија су теренска обележја.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "Мартинчица"
+    },
+    "sv": {
+      "description": "En stor, terrestrisk skivling som ofta växer i troppar, bågar eller ringar på hyggen i lövskog, i parker och i skogsgräs. Den är vida spridd i Europa. Dess mycel när sig genom att bryta ned dött växtmaterial.",
+      "cap": "Hatten är 8–25 cm bred. Den är krämockra till blekt gulaktig ockra, torr, slät och matt eller fint filthårig, aldrig blank. Unga hattar är välvda med starkt invikt kant; mogna hattar blir plana till grunt trattformade men behåller en bred, låg central umbo.",
+      "hymenium": "Skivorna är täta, breda och djupt nedlöpande, krämockra och samma färg som hatten. De är varken fria eller rosa.",
+      "stipe": "Foten är 10–30 cm lång. Den är 1–4 cm tjock, kraftig, solid och fibrös, utan ring, och tjocknar mot basen. När den är ung är den blekare än hatten.",
+      "flesh": "Köttet är tjockt, mycket fast och vitt. Fotens kött är solid och fibröst, inte ihåligt.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna mäter 7,5–9,5 × 6–7 µm.",
+      "habitat": "Den växer på marken på hyggen i lövskog, i parker och i skogsgräs, ofta i troppar eller ringar. Den fruktifierar från augusti till december.",
+      "uses": "De unga hattarna är ätliga, men fötterna är sega. Den kan förväxlas med den giftiga Entoloma sinuatum, så den bör bara ätas med försiktighet och aldrig av nybörjare.",
+      "confusion": "Infundibulicybe gibba är mindre, med tunnare, mjukare kött, vågig kant, vanligen utan umbo och ofta med ihålig fot. Aspropaxillus giganteus är mycket större och vitare, med kort fot och utan umbo. Entoloma sinuatum har en kortare fot, urnupna skivor som inte löper ned längs foten, gråockra toner och skivor som blir rosa.",
+      "notes": "Den bestående centrala umbon på en trattformad hatt, den mycket långa kraftiga solida foten och vanan att fruktifiera i troppar eller ringar är de mest användbara fältkaraktärerna.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "häggtrattskivling"
+    },
+    "tr": {
+      "description": "Yaprak döken orman açıklıklarında, parklarda ve orman çimenlerinde çoğu kez kümeler, yaylar veya halkalar halinde büyüyen büyük, karasal, lamelli bir mantardır. Avrupa'da yaygındır. Miselyumu ölü bitki maddesini parçalayarak beslenir.",
+      "cap": "Şapka 8–25 cm genişliğindedir. Krem-okerden soluk sarımsı okere kadar, kuru, düz ve mat veya ince keçemsidir, asla parlak değildir. Genç şapkalar güçlü biçimde içe kıvrık kenarlı ve dışbükeydir; olgun şapkalar düz veya sığ huni biçimini alır, ancak geniş, alçak merkezi bir umbo korur.",
+      "hymenium": "Lameller sık, geniş ve derinden aşağı inicidir, krem-oker ve şapkayla aynı renktedir. Serbest veya pembe değildir.",
+      "stipe": "Sap 10–30 cm uzunluğundadır. 1–4 cm kalınlığında, bodur, dolu ve liflidir, halkasızdır ve tabana doğru kalınlaşır. Gençken şapkadan daha soluktur.",
+      "flesh": "Et kalın, çok sert ve beyazdır. Sap eti dolu ve liflidir, içi boş değildir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar 7,5–9,5 × 6–7 µm ölçülerindedir.",
+      "habitat": "Yaprak döken orman açıklıklarında, parklarda ve orman çimenlerinde, çoğu kez kümeler veya halkalar halinde yerde büyür. Ağustostan aralığa kadar meyve verir.",
+      "uses": "Genç şapkalar yenilebilir, ancak saplar serttir. Zehirli Entoloma sinuatum ile karıştırılabilir, bu yüzden yalnızca dikkatle ve asla yeni başlayanlar tarafından yenmemelidir.",
+      "confusion": "Infundibulicybe gibba daha küçüktür; daha ince, daha yumuşak etli, dalgalı kenarlı, genellikle umbosuz ve çoğu kez içi boş saplıdır. Aspropaxillus giganteus çok daha büyük ve daha beyazdır, kısa saplıdır ve umbosuzdur. Entoloma sinuatum daha kısa saplıdır, sapa inmeyen sinuat lamellere, gri-oker tonlara ve pembeleşen lamellere sahiptir.",
+      "notes": "Huni biçimli şapkada kalıcı merkezi umbo, çok uzun bodur dolu sap ve kümeler veya halkalar halinde meyve verme alışkanlığı en yararlı arazi özellikleridir.",
+      "names": [
+        "Ebişke Mantarı",
+        "Balgadun",
+        "Çapaç",
+        "Ebişke",
+        "Eleceğin Oynaşı",
+        "Gurdgulağı",
+        "İbişke",
+        "Kurtkulağı"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/9186073/vernacularNames",
+        "https://www.inaturalist.org/taxa/451026"
+      ],
+      "label": "Balkadın Mantarı"
+    },
+    "uk": {
+      "description": "Великий наземний пластинчастий гриб, який часто росте групами, дугами або кільцями на галявинах широколистяних лісів, у парках і на лісовій траві. Широко поширений у Європі. Його міцелій живиться, розкладаючи мертву рослинну речовину.",
+      "cap": "Шапинка 8–25 cm у діаметрі. Вона кремово-охриста до блідо-жовтувато-охристої, суха, гладка і матова або тонко повстиста, ніколи не блискуча. Молоді шапинки опуклі, із сильно підгорнутим краєм; зрілі стають плоскими або слабо лійкоподібними, але зберігають широкий низький центральний горбок.",
+      "hymenium": "Пластинки густі, широкі й глибоко низхідні, кремово-охристі й того ж кольору, що й шапинка. Вони не вільні й не рожеві.",
+      "stipe": "Ніжка завдовжки 10–30 cm. Вона завтовшки 1–4 cm, товста, виповнена й волокниста, без кільця і потовщується до основи. В молодості вона блідіша за шапинку.",
+      "flesh": "М'якоть товста, дуже щільна й біла. М'якоть ніжки виповнена й волокниста, не порожниста.",
+      "sporePrint": "Споровий порошок білий. Спори 7,5–9,5 × 6–7 µm.",
+      "habitat": "Росте на землі на галявинах широколистяних лісів, у парках і на лісовій траві, часто групами або кільцями. Плодоносить з серпня до грудня.",
+      "uses": "Молоді шапинки їстівні, але ніжки жорсткі. Його можна сплутати з отруйним Entoloma sinuatum, тому їсти його слід лише з обережністю і ніколи не слід початківцям.",
+      "confusion": "Infundibulicybe gibba дрібніший, з тоншою й м'якшою м'якоттю, хвилястим краєм, зазвичай без горбка і часто з порожнистою ніжкою. Aspropaxillus giganteus набагато більший і біліший, з короткою ніжкою і без горбка. Entoloma sinuatum має коротшу ніжку, виїмчасті пластинки, які не збігають на ніжку, сіро-охристі тони і пластинки, які стають рожевими.",
+      "notes": "Стійкий центральний горбок на лійкоподібній шапинці, дуже довга товста виповнена ніжка і звичка плодоносити групами або кільцями — найкорисніші польові ознаки.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一种大型地生褶菌，常在落叶阔叶林空地、公园和林草中成群、成弧或成环生长。在欧洲分布广泛。其菌丝通过分解枯死植物物质获取养分。",
+      "cap": "菌盖直径 8–25 cm。呈奶油赭色至浅黄赭色，干燥、平滑而无光泽，或具细毡状表面，从不清亮。幼盖凸起，边缘强烈内卷；成熟后变平或浅漏斗形，但保留宽而低的中央凸起。",
+      "hymenium": "菌褶密集、宽阔并深延生，呈奶油赭色，与菌盖同色。既非离生，亦非粉红色。",
+      "stipe": "菌柄长 10–30 cm。粗 1–4 cm，粗壮、实心且纤维质，无菌环，并向基部增粗。幼时比菌盖更淡。",
+      "flesh": "菌肉厚实、非常坚硬且呈白色。菌柄的菌肉实心而纤维质，不中空。",
+      "sporePrint": "孢子印为白色。孢子大小为 7.5–9.5 × 6–7 µm。",
+      "habitat": "生长于落叶阔叶林空地、公园和林草的地面，常成群或成环。8月至12月出菇。",
+      "uses": "幼菌盖可食，但菌柄坚韧。它可能与有毒的 Entoloma sinuatum 混淆，因此只应谨慎食用，初学者绝不可食用。",
+      "confusion": "Infundibulicybe gibba 较小，菌肉更薄更软，边缘波状，通常无凸起，且菌柄常中空。Aspropaxillus giganteus 大得多也更白，菌柄短且无凸起。Entoloma sinuatum 菌柄较短，菌褶弯生而不沿菌柄下延，呈灰赭色调，菌褶会变成粉红色。",
+      "notes": "漏斗形菌盖上持久的中央凸起、非常长而粗壮实心的菌柄，以及成群或成环出菇的习性，是最有用的野外特征。",
+      "names": [
+        "肉色杯伞"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/451026",
+        "https://www.wikidata.org/wiki/Q1478465"
+      ],
+      "label": "肉色漏斗伞"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus geotropus",
+      "author": "Bull.",
+      "year": 1792,
+      "rank": "species",
+      "type": "basionym",
+      "if": 223087
+    },
+    {
+      "name": "Clitocybe geotropa",
+      "author": "(Bull.) Quél.",
+      "year": 1872,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 242479
+    },
+    {
+      "name": "Omphalia geotropa",
+      "author": "(Bull.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 499627
+    },
+    {
+      "name": "Agaricus pileolarius",
+      "author": "Sowerby",
+      "year": 1797,
+      "rank": "species",
+      "type": "heterotypic",
+      "if": 457660
+    }
+  ],
+  "reserved": false,
+  "id": 264,
+  "citation": "Ann. Bot. Fenn. 40(3): 216 (2003)"
 }
 ];
