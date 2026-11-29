@@ -270682,5 +270682,966 @@ export const CATALOG = [
   "reserved": false,
   "id": 268,
   "citation": "Führ. Pilzk. (Zerbst): 107 (1871)"
+},
+{
+  "name": "Hygrocybe punicea",
+  "author": "(Fr.) P. Kumm.",
+  "family": "Hygrocybaceae",
+  "genus": "Hygrocybe",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Hygrocybaceae",
+    "Hygrocybe"
+  ],
+  "summary": [
+    "Agaricales",
+    "Hygrocybaceae",
+    "Hygrocybe"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "grass"
+  ],
+  "color": [
+    "red",
+    "yellow"
+  ],
+  "capFrom": 3.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 15.0,
+  "stipeThickFrom": 1.3,
+  "stipeThickTo": 2.0,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "Тъмночервена черешова гъба",
+    "cs": "voskovka granátová",
+    "da": "Skarlagen-vokshat",
+    "de": "Granatroter Saftling",
+    "en": "Crimson Waxcap",
+    "es": "Higroforo rojo",
+    "et": "Hiid-vesinutt",
+    "fi": "punikkivahakas",
+    "fr": "Hygrocybe ponceau",
+    "hr": "Velika Vlažnica",
+    "hu": "vérvörös nedűgomba",
+    "ja": "ヒイロガサ",
+    "lt": "Ryškioji guotenė",
+    "lv": "Sarkanā stiklene",
+    "nl": "Granaatbloemwasplaat",
+    "no": "skarlagenvokssopp",
+    "pl": "Wilgotnica karminowa",
+    "ro": "Ciuperca vulpii",
+    "ru": "Гигроцибе пунцовая",
+    "sk": "lúčnica granátovočervená",
+    "sl": "Velika vlažnica",
+    "sv": "scharlakansvaxing",
+    "zh": "红湿伞"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "šťavnatka granátová",
+      "žemlička granátová"
+    ],
+    "da": [],
+    "de": [
+      "Größter Saftling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "skarlaksvokssopp"
+    ],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "scharlakansvaxskivling",
+      "Scharlakansröd vaxskivling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/hygrocybe-punicea.php",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=356817",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=356817",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=141425",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=182634",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=375032",
+      "https://www.nahuby.sk/atlas-hub/Hygrocybe-punicea/lucnica-granatovocervena/voskovka-granatova/ID254",
+      "https://botany.cz/cs/hygrocybe-punicea/",
+      "https://api.gbif.org/v1/species/2538552",
+      "https://www.inaturalist.org/taxa/51869",
+      "https://www.wikidata.org/wiki/Q42054",
+      "https://www.iucnredlist.org/species/147321720/147993340",
+      "https://api.gbif.org/v1/species/2538552/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Hygrocybe-punicea/lucnica-granatovocervena/voskovka-granatova/ID254",
+      "https://botany.cz/cs/hygrocybe-punicea/",
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.iucnredlist.org/species/147321720/147993340",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.iucnredlist.org/species/147321720/147993340",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.iucnredlist.org/species/147321720/147993340"
+    ],
+    "hu": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.iucnredlist.org/species/147321720/147993340"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "ru": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Hygrocybe-punicea/lucnica-granatovocervena/voskovka-granatova/ID254",
+      "https://botany.cz/cs/hygrocybe-punicea/",
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.inaturalist.org/taxa/51869",
+      "https://www.iucnredlist.org/species/147321720/147993340"
+    ],
+    "sl": [
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.iucnredlist.org/species/147321720/147993340",
+      "https://www.wikidata.org/wiki/Q42054"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://api.gbif.org/v1/species/2538552/vernacularNames",
+      "https://www.wikidata.org/wiki/Q42054"
+    ]
+  },
+  "added": "2026-11-29",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_1.webp",
+      "author": "Tomos Hughes",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/412650978"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_2.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/406014874"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_3.webp",
+      "author": "Antoine Lemaire",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/190054046"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_4.webp",
+      "author": "Dave",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/142146580"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_5.webp",
+      "author": "spoonbilling",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/102016901"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Hygrocybe punicea.jpeg (JPEG image data, 896×1200, Exif orientation upper-left, software Picasa, 178441 bytes). Copied via CopyToBox to plate/supplied_original.jpg. SHA-256 79f7c3360fcad1ec5f55b17575060b22a32d41e816ae5e58106cb49f7d6de05b. No regeneration or repainting. Anatomy accepted after the official 1600 multiply: a mature blood-red to crimson greasy cap with a more yellowish margin and a stout, coarsely fibrillose red-orange stem with a paler to white tapering base, standing in mossy grass; a young bell-shaped deep-red fruitbody with a white stem base; an older cap fading in patches to orange and yellowish-buff with a split wavy margin; a longitudinal section with thick yellow-orange flesh, adnexed to nearly free gills, and whitish-yellow stem flesh that does not blacken; an underside with thick, moderately distant yellow-orange gills and short intermediates; no ring and no volva; a grassland setting. The Gemini signature is present and inset near figure 5 (not at the extreme bottom-right of the 1600 canvas; a 350×280 extreme-corner crop is empty paper). A centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) does not clip the signature. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48, mode weighted). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 8677d3b7420c221afaed5d0d444046beb8a20af7c65148e6c029a21e44b8f1b3; @400 SHA-256 2a81802f097760899ecf68c9334095cc7fd39333023c7ffdb7889fd2bf0a1a76. paperPixelFraction 0.5511; clippedPixelFraction 0.0016736979166666666. Credit: Adrian Benko (Gemini). Disclose AI art, 2.0× upscale softness, and printed figure numbers 2, 3, 4 and 5 visible on the supplied plate (the prompt asked for no figure letters or numbers; the numbers were not painted out)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_1.webp",
+      "author": "Tomos Hughes",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/412650978"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_2.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/406014874"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_3.webp",
+      "author": "Antoine Lemaire",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/190054046"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_4.webp",
+      "author": "Dave",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/142146580"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Hygrocybaceae/Hygrocybe_punicea/Hygrocybe_punicea_5.webp",
+      "author": "spoonbilling",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/102016901"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر هيجروسيبي كبير ومتين في المروج غير المسمَّدة، المقصوصة بالرعي أو الجز، غالبا في مجموعات صغيرة. وهو منتشر لكنه محلي في أوروبا، ويُعد نوعا ذا أهمية حفاظية. القبعة النموذجية حمراء دموية عميقة إلى قرمزية ودهنية، والساق المتينة الجافة الخشنة الألياف حمراء أو برتقالية صفراء في الأعلى وأشحب بوضوح إلى بيضاء عند القاعدة المستدقة قليلا والمتجذرة. مع تقدم أجسام الإثمار في العمر يتلاشى لون القبعة لطخات من المركز إلى البرتقالي والأصفر المغرّي. اللحم لا يسود.",
+      "cap": "القبعة 3–10 cm عرضا. هي محدبة أو ذات سرة عريضة، بحافة غير منتظمة منحنية قليلا إلى الأسفل، حمراء دموية عميقة إلى قرمزية، غالبا بحافة أكثر اصفرارا، ودهنية إلى لزجة باعتدال. مع العمر يتلاشى اللون تدريجيا، غالبا لطخات من المركز إلى الخارج، إلى البرتقالي والأصفر المغرّي.",
+      "hymenium": "الخياشيم ملتحمة ضيقة أو حرة، متباعدة باعتدال، سميكة وشمعية. تكون صفراء في البداية وتصبح برتقالية حمراء مع تقدم جسم الإثمار في العمر.",
+      "stipe": "الساق 5–15 cm طولا. هي 1,3–2 cm سماكة، جافة، خشنة الألياف طوليا، حمراء أو برتقالية صفراء في الجزء العلوي وبيضاء بوضوح نحو القاعدة المستدقة قليلا والمتجذرة. لا يوجد حلقة ولا يوجد جراب.",
+      "flesh": "اللحم سميك وشمعي، أصفر برتقالي تحت قشرة القبعة وأبيض مائل إلى أصفر باهت في الساق. لا يسود عند القطع. الرائحة والطعم ليسا مميزين.",
+      "sporePrint": "مسحوق الأبواغ أبيض. الأبواغ 8–11 × 4,5–5,5 µm.",
+      "habitat": "ينمو في مروج قصيرة غير مسمَّدة، بما في ذلك المروج المرعية والمروج غير المحسَّنة والمقابر المجزوزة بانتظام، غالبا في مجموعات صغيرة. في أوروبا هو نوع مروج؛ وتسجله First Nature في أجزاء من أمريكا الشمالية أساسا كنوع غابي، وهو استعمال للاسم يعده بعض المؤلفين غير محسوم. يثمر من أغسطس إلى نوفمبر.",
+      "uses": "تشير First Nature إلى النوع بأنه صالح للأكل، لكنها تسجل أيضا اضطرابات معدية مزعجة في الولايات المتحدة، وتعامله كفطر هيجروسيبي ذي قيمة حفاظية ينبغي تركه دون قطف. تسميه nahuby.sk وbotany.cz صالحا للأكل لكنه نادر، وتلاحظ nahuby.sk أنه في سلوفاكيا فطر محمي بغرامة 100 EUR لكل جسم إثمار. وهو مصنف كمستضعف (Vulnerable) في القائمة الحمراء للاتحاد الدولي لحفظ الطبيعة وكمهدد (Endangered) في القائمة الحمراء التشيكية للفطريات. يُعامل هنا على أنه غير صالح للأكل.",
+      "confusion": "Hygrocybe coccinea أصغر، وعادة ما يكون قرمزيا أكثر سطوعا، وله ساق محمرة أكثر ملاسة بلا القاعدة الليفية البيضاء. Hygrocybe splendidissima أصغر قليلا في العادة، بساق مسطحة وملتوية حلزونيا، وقبعة لا تتلاشى لطخات. Hygrocybe conica له قبعة أحدّ طرفا ويسود مع العمر أو عند القطع.",
+      "notes": "أكثر الصفات الميدانية فائدة هي القبعة الكبيرة الدهنية القرمزية التي تتلاشى لطخات، والخياشيم الشمعية السميكة المتباعدة باعتدال، والساق المتينة الجافة الليفية ذات القاعدة الأشحب إلى البيضاء المتجذرة، واللحم الذي لا يسود.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Едра, здрава хигроцибе на ненаторявани, ниско попасени или окосени тревни площи, често на малки групи. В Европа е широко разпространена, но локална и е вид с природозащитно значение. Типичната шапка е наситено кървавочервена до гранатовочервена и мазна, а здравата, суха, грубо влакнеста пънче е в горната част червена или оранжевожълта и при леко стеснената, коренуваща се основа отчетливо по-бледа до бяла. С остаряването на плодните тела цветът на шапката избледнява на петна от центъра към оранжево и жълтеникавоохраво. Месото не почернява.",
+      "cap": "Шапката е 3–10 cm в диаметър. Тя е изпъкнала или широко гърбеста, с неправилен, леко надолу извит ръб, наситено кървавочервена до гранатовочервена, често с по-жълтеникав ръб, и мазна до умерено слузеста. С възрастта цветът постепенно избледнява, често на петна от центъра навън, до оранжево и жълтеникавоохраво.",
+      "hymenium": "Пластинките са тясно прикрепени или свободни, умерено редки, дебели и восъчни. Отначало са жълти и със стареенето на плодното тяло стават оранжевочервени.",
+      "stipe": "Пънчето е 5–15 cm дълго. То е 1,3–2 cm дебело, сухо, грубо надлъжно влакнесто, в горната част червено или оранжевожълто и отчетливо бяло към леко стеснената, коренуваща се основа. Няма пръстен и няма волва.",
+      "flesh": "Месото е дебело и восъчно, под кожицата на шапката жълтооранжево, а в пънчето белезникаво до бледожълто. При разрез не почернява. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Споровият прах е бял. Спорите са 8–11 × 4,5–5,5 µm.",
+      "habitat": "Расте на къси ненаторявани тревни площи, включително попасени морави, необлагородени ливади и редовно окосявани гробища, често на малки групи. В Европа е ливаден вид; First Nature в части на Северна Америка го посочва главно като горски вид, употреба на името, която някои автори смятат за нерешена. Плододава от август до ноември.",
+      "uses": "First Nature посочва вида като ядлив, но също записва неприятни стомашни разстройства в Съединените щати и го третира като хигроцибе с природозащитна стойност, която не бива да се бере. nahuby.sk и botany.cz го наричат ядлив, но рядък, а nahuby.sk отбелязва, че в Словакия е защитена гъба с глоба 100 EUR на плодно тяло. В Червения списък на IUCN е оценен като уязвим (Vulnerable), а в чешкия червен списък на гъбите като застрашен (Endangered). Тук се третира като неядлив.",
+      "confusion": "Hygrocybe coccinea е по-малка, обикновено по-ярко алена, и има по-гладко червеникаво пънче без бялата влакнеста основа. Hygrocybe splendidissima обикновено е малко по-малка, с плосък и спирално усукан пънче и шапка, която не избледнява на петна. Hygrocybe conica има по-заострена шапка и почернява с възрастта или при разрез.",
+      "notes": "Най-полезни полски белези са голямата мазна гранатовочервена шапка, която избледнява на петна, дебелите умерено редки восъчни пластинки, здравото сухо влакнесто пънче с по-бледа до бяла коренуваща се основа и месото, което не почернява.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Тъмночервена черешова гъба"
+    },
+    "cs": {
+      "description": "Velká, statná voskovka nehnojených, nízko spasených nebo kosených trávníků, často v malých skupinách. V Evropě je rozšířená, ale lokální, a patří k druhům s ochranářským významem. Typický klobouk je sytě krvavě červený až granátově červený a mastný a statný, suchý, hrubě vláknitý třeň je v horní části červený nebo oranžovožlutý a na slabě zúžené, kořenující bázi zřetelně bledší až bílý. Stárnutím plodnic barva klobouku bledne ve skvrnách od středu k oranžové a žlutavě okrové. Dužnina nečerná.",
+      "cap": "Klobouk má 3–10 cm v průměru. Je vyklenutý nebo široce hrbolkatý, s nepravidelným, slabě skloněným okrajem, sytě krvavě červený až granátově červený, často se žlutavějším okrajem, a mastný až slabě slizký. Stárnutím barva postupně bledne, často ve skvrnách od středu směrem ven, na oranžovou a žlutavě okrovou.",
+      "hymenium": "Lupeny jsou úzce připojené nebo volné, středně řídké, tlusté a voskovité. Jsou zprvu žluté a stárnutím plodnice se stávají oranžově červenými.",
+      "stipe": "Třeň je 5–15 cm dlouhý. Má 1,3–2 cm v průměru, je suchý, hrubě podélně vláknitý, v horní části červený nebo oranžovožlutý a směrem ke slabě zúžené, kořenující bázi zřetelně bílý. Nemá prsten ani pochvu.",
+      "flesh": "Dužnina je tlustá a voskovitá, pod pokožkou klobouku žlutooranžová a ve třeni bělavá až slabě žlutá. Na řezu nečerná. Vůně ani chuť nejsou výrazné.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy měří 8–11 × 4,5–5,5 µm.",
+      "habitat": "Roste na krátkých, nehnojených trávnících, včetně spasených ploch, původních luk a pravidelně kosených hřbitovů, často v malých skupinách. V Evropě jde o luční druh; First Nature ji v částech Severní Ameriky uvádí především jako lesní druh, přičemž někteří autoři považují toto použití jména za nevyřešené. Fruktifikuje od srpna do listopadu.",
+      "uses": "First Nature uvádí druh jako jedlý, ale zároveň zaznamenává nepříjemné žaludeční potíže ve Spojených státech a považuje jej za voskovku s ochranářským významem, kterou je třeba nechat nesbíranou. nahuby.sk a botany.cz jej označují jako jedlý, ale vzácný, a nahuby.sk uvádí, že na Slovensku jde o chráněnou houbu s pokutou 100 EUR za plodnici. Na Červeném seznamu IUCN je hodnocena jako zranitelná (Vulnerable) a v českém červeném seznamu hub jako ohrožená (Endangered). Zde ji považujeme za nejedlou.",
+      "confusion": "Hygrocybe coccinea je menší, obvykle jasněji šarlatová a má hladší načervenalý třeň bez bílé vláknité báze. Hygrocybe splendidissima je typicky o něco menší, s třeněm zploštělým a spirálovitě stočeným, a s kloboukem, který nebledne ve skvrnách. Hygrocybe conica má špičatější klobouk a stárnutím nebo na řezu černá.",
+      "notes": "Nejužitečnějšími znaky v terénu jsou velký, mastný granátově červený klobouk, který bledne ve skvrnách, tlusté, středně řídké voskovité lupeny, statný suchý vláknitý třeň se světlejší až bílou kořenující bází a dužnina, která nečerná.",
+      "names": [
+        "šťavnatka granátová",
+        "žemlička granátová"
+      ],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Hygrocybe-punicea/lucnica-granatovocervena/voskovka-granatova/ID254",
+        "https://botany.cz/cs/hygrocybe-punicea/",
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "voskovka granátová"
+    },
+    "da": {
+      "description": "En stor, kraftig vokshat på ugødet, tæt afgræsset eller slået græsland, ofte i små grupper. I Europa er den udbredt men lokal, og den er en art af bevaringsmæssig betydning. Den typiske hat er dybt blodrød til granatrød og fedtet, og den kraftige, tørre, groft fibrøse stok er rød eller orangegul foroven og tydeligt blegere til hvid ved den noget tilspidsede, rodfæstede basis. Når frugtlegemerne ældes, falmer hatfarven i pletter fra midten til orange og gullig okker. Kødet sortner ikke.",
+      "cap": "Hatten er 3–10 cm bred. Den er hvælvet eller bredt puklet, med en uregelmæssig, let nedadbøjet rand, dybt blodrød til granatrød, ofte med en gulare kant, og fedtet til moderat slimet. Med alderen falmer farven gradvist, ofte i pletter fra midten og udad, til orange og gullig okker.",
+      "hymenium": "Lamellerne er udrandede eller frie, moderat fjerne, tykke og voksagtige. De er først gule og bliver orangerøde, efterhånden som frugtlegemet ældes.",
+      "stipe": "Stokken er 5–15 cm lang. Den er 1,3–2 cm tyk, tør, groft længdefibret, rød eller orangegul i den øvre del og tydeligt hvid mod den noget tilspidsede, rodfæstede basis. Der er ingen ring og ingen volva.",
+      "flesh": "Kødet er tykt og voksagtigt, gultorange under hathuden og hvidligt til bleggult i stokken. Det sortner ikke ved gennemskæring. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne måler 8–11 × 4,5–5,5 µm.",
+      "habitat": "Den vokser i kort, ugødet græsland, herunder afgræssede plæner, uforbedrede enge og jævnligt slåede kirkegårde, ofte i små grupper. I Europa er den en græslandsart; First Nature registrerer den i dele af Nordamerika hovedsagelig som en skovart, en navneanvendelse som nogle forfattere betragter som uafklaret. Den fruktificerer fra august til november.",
+      "uses": "First Nature angiver arten som spiselig, men registrerer også ubehagelige mavebesvær i De Forenede Stater, og behandler den som en vokshat af bevaringsværdi, der bør efterlades uplukket. nahuby.sk og botany.cz kalder den spiselig men sjælden, og nahuby.sk bemærker, at den i Slovakiet er en beskyttet svamp med en bøde på 100 EUR pr. frugtlegeme. På IUCN's rødliste er den vurderet som sårbar (Vulnerable) og på den tjekkiske rødliste over svampe som truet (Endangered). Her behandles den som uspiselig.",
+      "confusion": "Hygrocybe coccinea er mindre, som regel klarere skarlagenrød, og har en glattere rødlig stok uden den hvide fibrøse basis. Hygrocybe splendidissima er typisk lidt mindre, med en stok der er fladtrykt og spiralformet snoet, og en hat der ikke falmer i pletter. Hygrocybe conica har en spidsere hat og sortner med alderen eller ved gennemskæring.",
+      "notes": "De mest nyttige feltkendetegn er den store, fedtede granatrøde hat der falmer i pletter, de tykke, moderat fjerne voksagtige lameller, den kraftige tørre fibrøse stok med blegere til hvid rodfæstet basis, og kødet der ikke sortner.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames"
+      ],
+      "label": "Skarlagen-vokshat"
+    },
+    "de": {
+      "description": "Ein großer, kräftiger Saftling ungedüngter, kurz beweideter oder gemähter Rasen, oft in kleinen Gruppen. In Europa ist er weit verbreitet, aber lokal, und gilt als Art von Naturschutzinteresse. Der typische Hut ist tief blutrot bis granatrot und fettig, und der kräftige, trockene, grob faserige Stiel ist oben rot oder orangegelb und an der etwas verjüngten, wurzelnden Basis deutlich blasser bis weiß. Mit dem Altern der Fruchtkörper verblasst die Hutfarbe fleckenweise von der Mitte aus zu Orange und gelblich ockerfarben. Das Fleisch schwärzt nicht.",
+      "cap": "Der Hut ist 3–10 cm breit. Er ist gewölbt oder breit gebuckelt, mit unregelmäßigem, leicht nach unten gebogenem Rand, tief blutrot bis granatrot, oft mit gelblicherem Rand, und fettig bis mäßig schleimig. Mit dem Altern verblasst die Farbe allmählich, oft fleckenweise von der Mitte nach außen, zu Orange und gelblich Ocker.",
+      "hymenium": "Die Lamellen sind ausgebuchtet angewachsen oder frei, mäßig entfernt, dick und wachsartig. Sie sind zunächst gelb und werden mit dem Altern des Fruchtkörpers orangerot.",
+      "stipe": "Der Stiel ist 5–15 cm lang. Er ist 1,3–2 cm dick, trocken, grob längsfaserig, im oberen Teil rot oder orangegelb und zur etwas verjüngten, wurzelnden Basis hin deutlich weiß. Es gibt keinen Ring und keine Volva.",
+      "flesh": "Das Fleisch ist dick und wachsartig, unter der Huthaut gelborange und im Stiel weißlich bis blassgelb. Beim Anschnitt schwärzt es nicht. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen messen 8–11 × 4,5–5,5 µm.",
+      "habitat": "Er wächst in kurzem, ungedüngtem Grasland, einschließlich beweideter Rasen, ungedüngter Wiesen und regelmäßig gemähter Friedhöfe, oft in kleinen Gruppen. In Europa ist er eine Graslandart; First Nature verzeichnet ihn in Teilen Nordamerikas vor allem als Waldart, eine Namensverwendung, die manche Autoren als ungelöst betrachten. Er fruktifiziert von August bis November.",
+      "uses": "First Nature gibt die Art als essbar an, verzeichnet aber auch unangenehme Magenbeschwerden in den Vereinigten Staaten und behandelt sie als Saftling von Naturschutzwert, der ungesammelt bleiben sollte. nahuby.sk und botany.cz nennen sie essbar, aber selten, und nahuby.sk merkt an, dass sie in der Slowakei ein geschützter Pilz mit einer Strafe von 100 EUR je Fruchtkörper ist. Auf der IUCN-Roten Liste ist sie als gefährdet (Vulnerable) und auf der tschechischen Roten Liste der Pilze als stark gefährdet (Endangered) bewertet. Hier wird sie als ungenießbar behandelt.",
+      "confusion": "Hygrocybe coccinea ist kleiner, gewöhnlich leuchtender scharlachrot, und hat einen glatteren rötlichen Stiel ohne die weiße faserige Basis. Hygrocybe splendidissima ist typischerweise etwas kleiner, mit einem abgeflachten und spiralig gedrehten Stiel und einem Hut, der nicht fleckenweise verblasst. Hygrocybe conica hat einen spitzeren Hut und schwärzt mit dem Alter oder beim Anschnitt.",
+      "notes": "Die hilfreichsten Freilandmerkmale sind der große, fettige granatrote Hut, der fleckenweise verblasst, die dicken, mäßig entfernten wachsartigen Lamellen, der kräftige trockene faserige Stiel mit blasserer bis weißer wurzelnder Basis und das Fleisch, das nicht schwärzt.",
+      "names": [
+        "Größter Saftling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.iucnredlist.org/species/147321720/147993340",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Granatroter Saftling"
+    },
+    "en": {
+      "description": "A large, robust grassland waxcap of unfertilized, closely cropped or mown turf, often in small groups. It is widespread but local in Europe, and is a species of conservation concern. The typical cap is deep blood red to crimson and greasy, and the stout, dry, coarsely fibrillose stem is red or orange-yellow above and distinctly paler to white at the somewhat tapering, rooting base. As the fruitbodies age, the cap colour fades in patches from the centre to orange and yellowish-buff. It does not blacken.",
+      "cap": "The cap is 3–10 cm across. It is domed or broadly umbonate, with an irregular, slightly downturned margin, deep blood red to crimson, often with a more yellowish edge, and greasy to moderately slimy. As it ages the colour fades gradually, often in patches from the centre outwards, to orange and yellowish-buff.",
+      "hymenium": "The gills are adnexed or free, moderately distant, and thick and waxy. They are initially yellow and become orange-red as the fruitbody ages.",
+      "stipe": "The stem is 5–15 cm long. It is 1.3–2 cm thick, dry, coarsely fibrillose-streaked, red or orange-yellow in the upper part and distinctly white towards the somewhat tapering, rooting base. There is no ring and no volva.",
+      "flesh": "The flesh is thick and waxy, yellow-orange under the cap cuticle and whitish to pale yellow in the stem. It does not blacken when cut. The odour and taste are not distinctive.",
+      "sporePrint": "The spore print is white. The spores are 8–11 × 4.5–5.5 µm.",
+      "habitat": "It grows in short, unfertilized grassland, including cropped turf, unimproved meadows and regularly mown churchyards, often in small groups. In Europe it is a grassland species; First Nature also records it as mainly a woodland species in parts of North America, a use of the name that some authors treat as unresolved. It fruits from August to November.",
+      "uses": "First Nature reports the species as edible, but also records unpleasant stomach upsets in the United States, and treats it as a conservation-value waxcap that should be left unpicked. nahuby.sk and botany.cz call it edible but rare, and nahuby.sk notes that it is a protected fungus in Slovakia, with a penalty of 100 EUR per fruitbody. It is assessed as Vulnerable on the IUCN Red List and as Endangered on the Czech fungal red list. It is treated here as inedible.",
+      "confusion": "Hygrocybe coccinea is smaller, usually a brighter scarlet, and has a smoother reddish stem without the white fibrous base. Hygrocybe splendidissima is typically slightly smaller, with a stem that is flattened and spirally twisted, and a cap that does not fade in blotches. Hygrocybe conica has a more pointed cap and blackens with age or when cut.",
+      "notes": "The large, greasy crimson cap that fades in patches, the thick moderately distant waxy gills, the stout dry fibrillose stem with a paler to white rooting base, and the flesh that does not blacken are the most helpful field characters.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/hygrocybe-punicea.php",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=356817",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=356817",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=141425",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=182634",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=375032",
+        "https://www.nahuby.sk/atlas-hub/Hygrocybe-punicea/lucnica-granatovocervena/voskovka-granatova/ID254",
+        "https://botany.cz/cs/hygrocybe-punicea/",
+        "https://api.gbif.org/v1/species/2538552",
+        "https://www.inaturalist.org/taxa/51869",
+        "https://www.wikidata.org/wiki/Q42054",
+        "https://www.iucnredlist.org/species/147321720/147993340",
+        "https://api.gbif.org/v1/species/2538552/vernacularNames"
+      ],
+      "label": "Crimson Waxcap"
+    },
+    "es": {
+      "description": "Un higróforo grande y robusto de céspedes no fertilizados, cortamente pastoreados o segados, a menudo en grupos pequeños. Está extendido pero es local en Europa, y es una especie de interés para la conservación. El sombrero típico es de un rojo sangre profundo a carmesí y grasiento, y el pie robusto, seco y groseramente fibrilloso es rojo o amarillo anaranjado en la parte superior y netamente más pálido a blanco en la base algo atenuada y radicante. Al envejecer los carpóforos, el color del sombrero se decolora en manchas desde el centro hacia el naranja y el amarillo ocráceo. La carne no ennegrece.",
+      "cap": "El sombrero mide 3–10 cm de diámetro. Es convexo o ampliamente umbonado, con un margen irregular ligeramente curvado hacia abajo, de un rojo sangre profundo a carmesí, a menudo con el borde más amarillento, y grasiento a moderadamente viscoso. Con la edad el color se decolora gradualmente, a menudo en manchas desde el centro hacia fuera, hasta el naranja y el amarillo ocráceo.",
+      "hymenium": "Las láminas son anexas o libres, moderadamente distantes, gruesas y cerosas. Son al principio amarillas y se vuelven anaranjado-rojizas al envejecer el carpóforo.",
+      "stipe": "El pie mide 5–15 cm de largo. Tiene 1,3–2 cm de grosor, es seco, groseramente fibrilloso-estriado, rojo o amarillo anaranjado en la parte superior y netamente blanco hacia la base algo atenuada y radicante. No hay anillo ni volva.",
+      "flesh": "La carne es gruesa y cerosa, amarillo anaranjada bajo la cutícula del sombrero y blanquecina a amarillo pálido en el pie. No ennegrece al corte. El olor y el sabor no son distintivos.",
+      "sporePrint": "La esporada es blanca. Las esporas miden 8–11 × 4,5–5,5 µm.",
+      "habitat": "Crece en céspedes cortos no fertilizados, incluidos prados pastoreados, praderas no mejoradas y cementerios segados con regularidad, a menudo en grupos pequeños. En Europa es una especie de pradera; First Nature también la registra, en partes de América del Norte, principalmente como una especie de bosque, un uso del nombre que algunos autores consideran no resuelto. Fructifica de agosto a noviembre.",
+      "uses": "First Nature indica la especie como comestible, pero también registra molestias estomacales desagradables en los Estados Unidos, y la trata como un higróforo de valor para la conservación que no debería recolectarse. nahuby.sk y botany.cz la llaman comestible pero rara, y nahuby.sk señala que en Eslovaquia es un hongo protegido, con una multa de 100 EUR por carpóforo. Está evaluada como Vulnerable en la Lista Roja de la UICN y como Endangered en la lista roja checa de hongos. Aquí se trata como no comestible.",
+      "confusion": "Hygrocybe coccinea es más pequeño, generalmente de un escarlata más vivo, y tiene un pie rojizo más liso, sin la base fibrosa blanca. Hygrocybe splendidissima es típicamente un poco más pequeño, con un pie aplastado y retorcido en espiral, y un sombrero que no se decolora en manchas. Hygrocybe conica tiene un sombrero más puntiagudo y ennegrece con la edad o al corte.",
+      "notes": "Los caracteres de campo más útiles son el sombrero grande, grasiento y carmesí que se decolora en manchas, las láminas cerosas gruesas y moderadamente distantes, el pie robusto, seco y fibrilloso con una base más pálida a blanca y radicante, y la carne que no ennegrece.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames"
+      ],
+      "label": "Higroforo rojo"
+    },
+    "et": {
+      "description": "Suur, jässakas vesinutt väetamata, madalaks karjatatud või niidetud murul, sageli väikeste rühmadena. Euroopas on ta laialt levinud, kuid paikne, ja kuulub looduskaitselise tähtsusega liikide hulka. Tüüpiline kübar on sügavalt veripunane kuni granaatpunane ja rasvane, ning jässakas, kuiv, jämedalt kiuline jalg on ülaosas punane või oranžkollane ning veidi aheneva, juurduva tüve juures selgelt kahvatum kuni valge. Viljakehade vananedes kübaravärvus tuhmub laikudena keskelt oranžiks ja kollakookerjaks. Liha ei mustu.",
+      "cap": "Kübar on 3–10 cm lai. Ta on kumer või laialt kühmuline, ebaühtlase, veidi allapoole pööratud servaga, sügavalt veripunane kuni granaatpunane, sageli kollakama servaga, ja rasvane kuni mõõdukalt limane. Vananedes tuhmub värvus järk-järgult, sageli laikudena keskelt väljapoole, oranžiks ja kollakookerjaks.",
+      "hymenium": "Eooslehekesed on kitsalt kinnitunud või vabad, mõõdukalt hõredad, paksud ja vahajad. Need on algul kollased ja muutuvad viljakeha vananedes oranžpunaseks.",
+      "stipe": "Jalg on 5–15 cm pikk. Ta on 1,3–2 cm paks, kuiv, jämedalt pikikiuline, ülaosas punane või oranžkollane ja selgelt valge veidi aheneva, juurduva tüve suunas. Rõngast ega volvat ei ole.",
+      "flesh": "Liha on paks ja vahajas, kübaranaha all kollakasoranž ning jalas valkjas kuni kahvatukollane. Lõikel ta ei mustu. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Eospulber on valge. Eosed on 8–11 × 4,5–5,5 µm.",
+      "habitat": "Ta kasvab lühikesel, väetamata rohumaal, sealhulgas karjatatud murul, parandamata niitudel ja regulaarselt niidetud kalmistutel, sageli väikeste rühmadena. Euroopas on ta rohumaaliik; First Nature märgib teda Põhja-Ameerika osades peamiselt metsaliigina, nimekasutust, mida mõned autorid peavad lahendamata. Ta viljub augustist novembrini.",
+      "uses": "First Nature märgib liigi söödavaks, kuid registreerib ka ebameeldivaid kõhuvaevusi Ameerika Ühendriikides ning käsitleb teda looduskaitselise väärtusega vesinuttina, mida ei tohiks korjata. nahuby.sk ja botany.cz nimetavad teda söödavaks, kuid haruldaseks, ja nahuby.sk märgib, et Slovakkias on ta kaitstud seen, mille trahv on 100 EUR viljakeha kohta. IUCN-i punases nimekirjas on ta hinnatud ohualtiks (Vulnerable) ja Tšehhi seente punases nimekirjas ohustatuks (Endangered). Siin käsitletakse teda mittesöödavana.",
+      "confusion": "Hygrocybe coccinea on väiksem, tavaliselt eredamalt helepunane, ja tal on siledam punakas jalg ilma valge kiulise tüveta. Hygrocybe splendidissima on tüüpiliselt veidi väiksem, jalaga, mis on lapik ja spiraalselt keerdunud, ning kübaraga, mis ei tuhmu laikudena. Hygrocybe conica on teravama kübaraga ja mustub vananedes või lõikel.",
+      "notes": "Kõige kasulikumad välimustunnused on suur, rasvane granaatpunane kübar, mis tuhmub laikudena, paksud, mõõdukalt hõredad vahajad eoslehekesed, jässakas kuiv kiuline jalg kahvatuma kuni valge juurduva tüvega ning liha, mis ei mustu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.iucnredlist.org/species/147321720/147993340",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Hiid-vesinutt"
+    },
+    "fa": {
+      "description": "یک هیگروسیبه بزرگ و ستبر چمنزارهای کودنداده، کوتاه‌چرا یا کوتاه‌چیده، اغلب در گروههای کوچک. در اروپا گسترده اما محلی است و گونه‌ای با ارزش حفاظتی به‌شمار می‌رود. کلاهک نمونه سرخِ خونیِ عمیق تا شفقی و چرب است و پایه ستبر، خشک و درشت‌لیف در بالا سرخ یا نارنجی‌زرد است و در قاعده کمی باریک‌شونده و ریشه‌دار به‌روشنی کم‌رنگ‌تر تا سفید. با پیر شدن اندامهای بارده، رنگ کلاهک لکه‌لکه از مرکز به نارنجی و زردِ اخرایی می‌گراید. گوشت سیاه نمی‌شود.",
+      "cap": "کلاهک 3–10 cm پهنا دارد. کوژ یا به‌طور گسترده برآمده است، با حاشیه نامنظم که کمی به پایین خم شده، سرخِ خونیِ عمیق تا شفقی، اغلب با لبه زردتر، و چرب تا به‌طور متوسط لزج. با پیری رنگ به‌تدریج، اغلب لکه‌لکه از مرکز به بیرون، به نارنجی و زردِ اخرایی می‌گراید.",
+      "hymenium": "تیغه‌ها باریک‌چسبیده یا آزاد، به‌طور متوسط فاصله‌دار، ستبر و موم‌مانند هستند. در آغاز زردند و با پیر شدن اندام بارده نارنجی‌سرخ می‌شوند.",
+      "stipe": "پایه 5–15 cm درازا دارد. 1,3–2 cm ستبر، خشک، به‌صورت درشت در درازا لیف‌دار، در بخش بالایی سرخ یا نارنجی‌زرد و به‌روشنی سفید به سوی قاعده کمی باریک‌شونده و ریشه‌دار است. حلقه و وولوا ندارد.",
+      "flesh": "گوشت ستبر و موم‌مانند است، زیر پوسته کلاهک زردنارنجی و در پایه سفیدگون تا زرد کمرنگ. هنگام برش سیاه نمی‌شود. بو و مزه مشخص نیستند.",
+      "sporePrint": "گرده هاگ سفید است. هاگها 8–11 × 4,5–5,5 µm هستند.",
+      "habitat": "در چمنزارهای کوتاه کودنداده می‌روید، از جمله چمنهای چرا شده، مرغزارهای اصلاح‌نشده و گورستانهای منظم چیده، اغلب در گروههای کوچک. در اروپا گونه‌ای چمنزاری است؛ First Nature آن را در بخشهایی از آمریکای شمالی عمدتا گونه‌ای جنگلی ثبت می‌کند، کاربردی از نام که برخی نویسندگان آن را حل‌نشده می‌دانند. از اوت تا نوامبر میوه می‌دهد.",
+      "uses": "First Nature گونه را خوراکی گزارش می‌کند، اما ناراحتیهای ناخوشایند معده در ایالات متحده را نیز ثبت می‌کند و آن را هیگروسیبه‌ای با ارزش حفاظتی می‌داند که نباید چیده شود. nahuby.sk و botany.cz آن را خوراکی اما کمیاب می‌نامند و nahuby.sk یادآور می‌شود که در اسلواکی قارچی حمایت‌شده با جریمه 100 EUR برای هر اندام بارده است. در فهرست سرخ IUCN به‌عنوان آسیب‌پذیر (Vulnerable) و در فهرست سرخ قارچهای چک به‌عنوان در خطر (Endangered) ارزیابی شده است. در اینجا غیرخوراکی تلقی می‌شود.",
+      "confusion": "Hygrocybe coccinea کوچکتر است، معمولا سرخِ روشن‌تری دارد و پایه‌ای سرخ‌فام و صاف‌تر بدون قاعده لیفی سفید دارد. Hygrocybe splendidissima معمولا کمی کوچکتر است، با پایه‌ای پهن و پیچ‌خورده مارپیچی، و کلاهکی که لکه‌لکه رنگ نمی‌بازد. Hygrocybe conica کلاهکی تیزتر دارد و با سن یا هنگام برش سیاه می‌شود.",
+      "notes": "سودمندترین نشانه‌های صحرایی کلاهک بزرگ و چرب شفقی است که لکه‌لکه رنگ می‌بازد، تیغه‌های موم‌مانند ستبر و به‌طور متوسط فاصله‌دار، پایه ستبر خشک لیف‌دار با قاعده کم‌رنگ‌تر تا سفید و ریشه‌دار، و گوشتی که سیاه نمی‌شود.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Kookas, järeä vahakas lannoittamattomilla, lyhyeksi laidunnetuilla tai niitetyillä nurmilla, usein pieninä ryhminä. Euroopassa se on laajalle levinnyt mutta paikallinen, ja se on suojelullisesti merkittävä laji. Tyypillinen lakki on syvän veriripunpunainen tai granaatinpunainen ja rasvakiiltoinen, ja järeä, kuiva, karkeasti säikeinen jalka on yläosasta punainen tai oranssinkeltainen ja hieman kapenevassa, juurehtivassa tyvessä selvästi vaaleampi tai valkoinen. Itiöemien vanhetessa lakin väri haalistuu laikuittain keskustasta oranssiin ja kellertävänokraan. Malto ei mustu.",
+      "cap": "Lakki on 3–10 cm leveä. Se on kupera tai leveästi nystyinen, epäsäännöllinen, hieman alaspäin kääntyvä reuna, syvän veriripunpunainen tai granaatinpunainen, usein kellertävämmällä reunalla, ja rasvakiiltoinen tai kohtalaisen limaava. Vanhetessaan väri haalistuu vähitellen, usein laikuittain keskustasta ulospäin, oranssiin ja kellertävänokraan.",
+      "hymenium": "Heltat ovat kapeasti kiinnittyneet tai vapaat, kohtalaisen harvat, paksut ja vahamaiset. Ne ovat aluksi keltaisia ja muuttuvat itiöemän vanhetessa oranssinpunaisiksi.",
+      "stipe": "Jalka on 5–15 cm pitkä. Se on 1,3–2 cm paksu, kuiva, karkeasti pitkittäissäikeinen, yläosasta punainen tai oranssinkeltainen ja selvästi valkoinen kohti hieman kapenevaa, juurehtivaa tyveä. Renkasta ja tuppea ei ole.",
+      "flesh": "Malto on paksua ja vahamaista, lakin pintakelmun alla keltanoranssia ja jalassa valkeahkoa tai vaaleankeltaista. Leikkauksessa se ei mustu. Haju ja maku eivät ole erottuvia.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat 8–11 × 4,5–5,5 µm.",
+      "habitat": "Se kasvaa lyhyellä, lannoittamattomalla nurmella, muun muassa laidunnetuilla nurmilla, perinne niityillä ja säännöllisesti niitetyillä hautausmailla, usein pieninä ryhminä. Euroopassa se on niittylaji; First Nature kirjaa sen Pohjois-Amerikan osissa pääasiassa metsäiseksi lajiksi, nimenkäyttöä jota jotkut kirjoittajat pitävät ratkaisemattomana. Se itiöi elokuusta marraskuuhun.",
+      "uses": "First Nature ilmoittaa lajin syötäväksi, mutta kirjaa myös epämiellyttäviä vatsavaivoja Yhdysvalloissa ja pitää sitä suojelullisesti arvokkaana vahakkaana, jota ei pitäisi poimia. nahuby.sk ja botany.cz kutsuvat sitä syötäväksi mutta harvinaiseksi, ja nahuby.sk toteaa, että Slovakiassa se on suojeltu sieni, jonka sakko on 100 EUR itiöemää kohti. IUCN:n punaisella listalla se on arvioitu vaarantuneeksi (Vulnerable) ja Tšekin sienten punaisella listalla uhanalaiseksi (Endangered). Tässä se käsitellään syömäkelvottomana.",
+      "confusion": "Hygrocybe coccinea on pienempi, tavallisesti kirkkaamman tulipunainen, ja sillä on sileämpi punertava jalka ilman valkoista säikeistä tyveä. Hygrocybe splendidissima on tyypillisesti hieman pienempi, jalalta litteä ja kierteisesti kiertynyt, ja lakki ei haalistu laikuittain. Hygrocybe conica on suippolakisempi ja mustuu vanhetessaan tai leikkauksessa.",
+      "notes": "Hyödyllisimmät maastotuntomerkit ovat kookas, rasvakiiltoinen granaatinpunainen lakki, joka haalistuu laikuittain, paksut, kohtalaisen harvat vahamaiset heltat, järeä kuiva säikeinen jalka, jonka tyvi on vaaleampi tai valkoinen ja juurehtiva, sekä malto, joka ei mustu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "punikkivahakas"
+    },
+    "fr": {
+      "description": "Un hygrocybe large et robuste des pelouses non fertilisées, étroitement pâturées ou tondues, souvent en petits groupes. Il est répandu mais local en Europe, et c’est une espèce d’intérêt patrimonial. Le chapeau typique est d’un rouge sang profond à cramoisi et gras, et le pied trapu, sec et grossièrement fibrilleux est rouge ou jaune-orangé vers le haut et nettement plus pâle à blanc à la base un peu atténuée et radicante. En vieillissant, la couleur du chapeau s’éclaircit par plaques depuis le centre vers l’orange et le jaune ocré. La chair ne noircit pas.",
+      "cap": "Le chapeau mesure 3–10 cm de diamètre. Il est convexe ou largement umboné, à marge irrégulière légèrement rabattue, d’un rouge sang profond à cramoisi, souvent à bord plus jaunâtre, et gras à modérément visqueux. En vieillissant, la couleur s’éclaircit progressivement, souvent par plaques du centre vers l’extérieur, jusqu’à l’orange et le jaune ocré.",
+      "hymenium": "Les lames sont adnexées ou libres, assez espacées, épaisses et cireuses. Elles sont d’abord jaunes et deviennent orangé-rouge avec l’âge du sporophore.",
+      "stipe": "Le pied mesure 5–15 cm de long. Il a 1,3–2 cm d’épaisseur, est sec, grossièrement fibrilleux-strié, rouge ou jaune-orangé dans la partie supérieure et nettement blanc vers la base un peu atténuée et radicante. Il n’y a ni anneau ni volve.",
+      "flesh": "La chair est épaisse et cireuse, jaune-orangé sous la cuticule du chapeau et blanchâtre à jaune pâle dans le pied. Elle ne noircit pas à la coupe. L’odeur et la saveur ne sont pas distinctives.",
+      "sporePrint": "La sporée est blanche. Les spores mesurent 8–11 × 4,5–5,5 µm.",
+      "habitat": "Il pousse dans les pelouses courtes non fertilisées, y compris les gazons pâturés, les prairies non amendées et les cimetières régulièrement tondues, souvent en petits groupes. En Europe, c’est une espèce de pelouse ; First Nature le signale aussi, dans certaines parties de l’Amérique du Nord, surtout comme une espèce forestière, un emploi du nom que certains auteurs tiennent pour non résolu. Il fructifie d’août à novembre.",
+      "uses": "First Nature indique l’espèce comme comestible, mais consigne aussi des troubles gastriques désagréables aux États-Unis, et la traite comme un hygrocybe d’intérêt patrimonial qu’il convient de ne pas cueillir. nahuby.sk et botany.cz la disent comestible mais rare, et nahuby.sk note qu’il s’agit en Slovaquie d’un champignon protégé, avec une amende de 100 EUR par sporophore. Elle est évaluée comme vulnérable (Vulnerable) sur la Liste rouge de l’UICN et comme en danger (Endangered) sur la liste rouge tchèque des champignons. Elle est traitée ici comme non comestible.",
+      "confusion": "Hygrocybe coccinea est plus petit, généralement d’un écarlate plus vif, et possède un pied rougeâtre plus lisse, sans la base fibreuse blanche. Hygrocybe splendidissima est typiquement un peu plus petit, avec un pied aplati et spiralé, et un chapeau qui ne s’éclaircit pas par plaques. Hygrocybe conica a un chapeau plus pointu et noircit avec l’âge ou à la coupe.",
+      "notes": "Les caractères de terrain les plus utiles sont le grand chapeau gras cramoisi qui s’éclaircit par plaques, les lames cireuses épaisses et assez espacées, le pied trapu, sec et fibrilleux à base plus pâle à blanche et radicante, et la chair qui ne noircit pas.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames"
+      ],
+      "label": "Hygrocybe ponceau"
+    },
+    "he": {
+      "description": "היגרוציבה גדולה ומוצקה של כרי דשא לא מדושנים, מרועים או מכסחים לקצר, לעיתים קרובות בקבוצות קטנות. היא נפוצה אך מקומית באירופה, והיא מין בעל ערך שימור. הכובע האופייני אדום-דם עמוק עד ארגמן ושמנוני, והרגל המוצקה, היבשה והסיבית באופן גס אדומה או כתומה-צהובה בחלקה העליון ובהירה יותר עד לבנה באופן ברור בבסיס המתרדד במקצת והמשתרש. עם הזדקנות גופי הפרי צבע הכובע דוהה בכתמים מן המרכז לכתום ולצהבהב-אוכרי. הבשר אינו משחיר.",
+      "cap": "הכובע 3–10 cm בקוטרו. הוא קמור או בעל פיטם רחב, עם שוליים בלתי סדירים כפופים מעט כלפי מטה, אדום-דם עמוק עד ארגמן, לעיתים קרובות עם קצה צהבהב יותר, ושמנוני עד ריריתי במידה בינונית. עם הגיל הצבע דוהה בהדרגה, לעיתים קרובות בכתמים מן המרכז החוצה, לכתום ולצהבהב-אוכרי.",
+      "hymenium": "הדפים תפוסים בצר או חופשיים, מרווחים במידה בינונית, עבים ודונגים. הם צהובים בתחילה והופכים לכתום-אדום עם הזדקנות גוף הפרי.",
+      "stipe": "הרגל 5–15 cm אורכה. היא 1,3–2 cm בעוביה, יבשה, סיבית-מפוספסת בגסות לאורך, אדומה או כתומה-צהובה בחלק העליון ולבנה באופן ברור לכיוון הבסיס המתרדד במקצת והמשתרש. אין טבעת ואין נרתיק.",
+      "flesh": "הבשר עבה ודונגי, צהוב-כתום מתחת לכיסוי הכובע ולבנבן עד צהוב חיוור ברגל. הוא אינו משחיר בחיתוך. הריח והטעם אינם ייחודיים.",
+      "sporePrint": "אבקת הנבגים לבנה. הנבגים הם 8–11 × 4,5–5,5 µm.",
+      "habitat": "היא גדלה בכרי דשא קצרים לא מדושנים, לרבות מדשאות מרועות, אחו לא משופר ובתי קברות המכסחים באופן סדיר, לעיתים קרובות בקבוצות קטנות. באירופה זהו מין של כרי דשא; First Nature רושמת אותה בחלקים של צפון אמריקה בעיקר כמין של יער, שימוש בשם שחלק מהמחברים רואים כבלתי פתור. היא מניבה מאוגוסט עד נובמבר.",
+      "uses": "First Nature מדווחת על המין כראוי למאכל, אך גם רושמת תקלות קיבה לא נעימות בארצות הברית, ומתייחסת אליו כהיגרוציבה בעלת ערך שימור שאין לקטוף. nahuby.sk ו-botany.cz מכנים אותו ראוי למאכל אך נדיר, ו-nahuby.sk מציינת שבסלובקיה זהו פטרייה מוגנת עם קנס של 100 EUR לגוף פרי. ברשימה האדומה של IUCN הוא מוערך כפגיע (Vulnerable) וברשימה האדומה הצ'כית של פטריות כנתון בסכנת הכחדה (Endangered). כאן הוא מטופל כבלתי ראוי למאכל.",
+      "confusion": "Hygrocybe coccinea קטנה יותר, בדרך כלל בארגמן בהיר יותר, ויש לה רגל אדמדמה חלקה יותר בלי הבסיס הסיבי הלבן. Hygrocybe splendidissima קטנה מעט יותר בדרך כלל, עם רגל שטוחה ומפותלת בסליל, וכובע שאינו דוהה בכתמים. ל-Hygrocybe conica כובע מחודד יותר והוא משחיר עם הגיל או בחיתוך.",
+      "notes": "הסימנים המועילים ביותר בשדה הם הכובע הגדול, השמנוני והארגמן שדוהה בכתמים, הדפים הדונגים העבים והמרווחים במידה בינונית, הרגל המוצקה, היבשה והסיבית עם בסיס בהיר יותר עד לבן ומשתרש, והבשר שאינו משחיר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "अनउर्वरित, छोटे चराए या काटे गए घासस्थलों का एक बड़ा, मजबूत हाइग्रोसाइबी, अक्सर छोटे समूहों में। यह यूरोप में व्यापक किंतु स्थानीय है, और संरक्षण की दृष्टि से महत्वपूर्ण प्रजाति है। विशिष्ट टोपी गहरे रक्त-लाल से किरमिजी और चिकनी-तेलीय होती है, और मोटा, सूखा, मोटे रेशेदार डंठल ऊपर लाल या नारंगी-पीला होता है तथा थोड़े संकरे, जड़युक्त आधार पर स्पष्ट रूप से हल्का से सफेद होता है। फलनकायों के पुराने होने पर टोपी का रंग केंद्र से नारंगी और पीले-गेरुआ की ओर धब्बों में फीका पड़ता है। गूदा काला नहीं होता।",
+      "cap": "टोपी 3–10 cm चौड़ी होती है। यह गुम्बदाकार या चौड़े उभार वाली होती है, अनियमित, थोड़ी नीचे मुड़ी किनारी के साथ, गहरे रक्त-लाल से किरमिजी, अक्सर अधिक पीली किनारी के साथ, और चिकनी-तेलीय से मध्यम चिपचिपी। उम्र के साथ रंग धीरे-धीरे फीका पड़ता है, अक्सर केंद्र से बाहर की ओर धब्बों में, नारंगी और पीले-गेरुआ तक।",
+      "hymenium": "गिल्स संकीर्ण रूप से जुड़े या मुक्त, मध्यम दूरी पर, मोटे और मोमी होते हैं। वे शुरू में पीले होते हैं और फलनकाय के पुराने होने पर नारंगी-लाल हो जाते हैं।",
+      "stipe": "डंठल 5–15 cm लंबा होता है। यह 1.3–2 cm मोटा, सूखा, मोटे अनुदैर्ध्य रेशेदार, ऊपरी भाग में लाल या नारंगी-पीला और थोड़े संकरे, जड़युक्त आधार की ओर स्पष्ट रूप से सफेद होता है। वलय और वाल्वा नहीं होते।",
+      "flesh": "गूदा मोटा और मोमी होता है, टोपी की त्वचा के नीचे पीला-नारंगी और डंठल में सफेद-सा से हल्का पीला। काटने पर यह काला नहीं होता। गंध और स्वाद विशिष्ट नहीं हैं।",
+      "sporePrint": "बीजाणु चूर्ण सफेद होता है। बीजाणु 8–11 × 4.5–5.5 µm के होते हैं।",
+      "habitat": "यह छोटे, अनउर्वरित घासस्थलों में उगता है, जिनमें चराए गए घास के मैदान, अउन्नत घास के मैदान और नियमित रूप से काटे गए कब्रिस्तान शामिल हैं, अक्सर छोटे समूहों में। यूरोप में यह घासस्थल की प्रजाति है; First Nature इसे उत्तरी अमेरिका के कुछ भागों में मुख्यतः वन प्रजाति के रूप में दर्ज करती है, नाम का ऐसा प्रयोग जिसे कुछ लेखक अनिर्णीत मानते हैं। यह अगस्त से नवंबर तक फलित होता है।",
+      "uses": "First Nature इस प्रजाति को खाद्य बताती है, लेकिन संयुक्त राज्य अमेरिका में अप्रिय पेट की तकलीफें भी दर्ज करती है, और इसे संरक्षण-मूल्य वाले हाइग्रोसाइबी के रूप में मानती है जिसे नहीं तोड़ना चाहिए। nahuby.sk और botany.cz इसे खाद्य किंतु दुर्लभ कहते हैं, और nahuby.sk उल्लेख करता है कि स्लोवाकिया में यह संरक्षित कवक है, प्रत्येक फलनकाय पर 100 EUR का जुर्माना है। IUCN लाल सूची में इसे Vulnerable और चेक कवक लाल सूची में Endangered आंका गया है। यहाँ इसे अखाद्य माना जाता है।",
+      "confusion": "Hygrocybe coccinea छोटा होता है, आमतौर पर अधिक चमकीला सिंदूरी, और सफेद रेशेदार आधार के बिना अधिक चिकना लालिमायुक्त डंठल रखता है। Hygrocybe splendidissima आमतौर पर थोड़ा छोटा होता है, चपटे और सर्पिल मुड़े डंठल के साथ, और ऐसी टोपी के साथ जो धब्बों में फीकी नहीं पड़ती। Hygrocybe conica की टोपी अधिक नुकीली होती है और उम्र या काटने पर काली पड़ जाती है।",
+      "notes": "सबसे उपयोगी क्षेत्रीय लक्षण बड़ी, चिकनी-तेलीय किरमिजी टोपी है जो धब्बों में फीकी पड़ती है, मोटे, मध्यम दूरी वाले मोमी गिल्स, हल्के से सफेद जड़युक्त आधार वाला मोटा सूखा रेशेदार डंठल, और गूदा जो काला नहीं होता।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika, robusna vlažnica neđubrenih, nisko napasenih ili košenih travnjaka, često u malim skupinama. U Europi je raširena, ali lokalna, i spada među vrste od zaštitnog značenja. Tipičan klobuk je duboko krvavo crven do grimizan i mastan, a čvrsta, suha, grubo vlaknasta stručak je u gornjem dijelu crven ili narančastužut i na pomalo suženoj, korijenastoj bazi izrazito svjetliji do bijele. Starenjem plodišta boja klobuka blijedi u pjegama od središta prema narančastoj i žućkastookerastoj. Meso ne crni.",
+      "cap": "Klobuk ima 3–10 cm u promjeru. Konveksan je ili široko ispupčen, s nepravilnim, malo prema dolje savijenim rubom, duboko krvavo crven do grimizan, često sa žućkastijim rubom, i mastan do umjereno sluzav. Starenjem boja postupno blijedi, često u pjegama od središta prema van, do narančaste i žućkastookeraste.",
+      "hymenium": "Listići su usko pričvršćeni ili slobodni, umjereno razmaknuti, debeli i voštani. Isprva su žuti, a starenjem plodišta postaju narančastocrveni.",
+      "stipe": "Stručak je 5–15 cm dug. Debeo je 1,3–2 cm, suh, grubo uzdužno vlaknast, u gornjem dijelu crven ili narančastužut i izrazito bijel prema pomalo suženoj, korijenastoj bazi. Nema prstena ni ovoja.",
+      "flesh": "Meso je debelo i voštano, ispod kožice klobuka žutonarančasto, a u stručku bjelkasto do blijedožuto. Na presjeku ne crni. Miris i okus nisu osobiti.",
+      "sporePrint": "Otisak spora je bijel. Spore mjere 8–11 × 4,5–5,5 µm.",
+      "habitat": "Raste na kratkim, neđubrenim travnjacima, uključujući napasene travnjake, nepopravljane livade i redovito košena groblja, često u malim skupinama. U Europi je livadna vrsta; First Nature je u dijelovima Sjeverne Amerike bilježi uglavnom kao šumsku vrstu, a neki autori to korištenje imena smatraju neriješenim. Plodišta se pojavljuju od kolovoza do studenoga.",
+      "uses": "First Nature vrstu navodi kao jestivu, ali također bilježi neugodne želučane tegobe u Sjedinjenim Američkim Državama i tretira je kao vlažnicu od zaštitnog značenja koju treba ostaviti neubrana. nahuby.sk i botany.cz nazivaju je jestivom, ali rijetkom, a nahuby.sk navodi da je na Slovačkom zaštićena gljiva s kaznom od 100 EUR po plodištu. Na Crvenom popisu IUCN-a ocijenjena je kao ranjiva (Vulnerable), a na češkom crvenom popisu gljiva kao ugrožena (Endangered). Ovdje je tretiramo kao nejestivu.",
+      "confusion": "Hygrocybe coccinea je manja, obično jarkije grimizna, i ima glađi crvenkasti stručak bez bijele vlaknaste baze. Hygrocybe splendidissima je tipično malo manja, sa stručkom spljoštenim i spiralno uvijenim, i s klobukom koji ne blijedi u pjegama. Hygrocybe conica ima šiljastiji klobuk i starenjem ili na presjeku pocrni.",
+      "notes": "Najkorisnija terenska obilježja su veliki, mastan grimizni klobuk koji blijedi u pjegama, debeli, umjereno razmaknuti voštani listići, čvrst suhi vlaknasti stručak sa svjetlijom do bijele korijenastom bazom te meso koje ne crni.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.iucnredlist.org/species/147321720/147993340"
+      ],
+      "label": "Velika Vlažnica"
+    },
+    "hu": {
+      "description": "Nagy, zömök nedűgomba trágyázatlan, rövidre legeltetett vagy kaszált gyepeken, gyakran kis csoportokban. Európában elterjedt, de helyi, és természetvédelmi jelentőségű faj. A tipikus kalap mély vérvörös vagy gránátvörös és zsíros fényű, a zömök, száraz, durván rostos tönk felül vörös vagy narancssárga, a kissé keskenyedő, gyökerező tövénél pedig jól láthatóan világosabb, fehéres. A termőtestek öregedésével a kalap színe foltosan halványul a közepe felől narancssárgára és sárgásokkerre. A hús nem feketedik.",
+      "cap": "A kalap 3–10 cm széles. Domború vagy szélesen púpos, szabálytalan, kissé lefelé hajló széllel, mély vérvörös vagy gránátvörös, gyakran sárgásabb szegéllyel, és zsíros fényű vagy közepesen nyálkás. Öregedésével a szín fokozatosan halványul, gyakran foltosan a középtől kifelé, narancssárgára és sárgásokkerre.",
+      "hymenium": "A lemezek keskenyen nőttek vagy szabadok, közepesen ritkák, vastagok és viaszosak. Először sárgák, és a termőtest öregedésével narancsvörössé válnak.",
+      "stipe": "A tönk 5–15 cm hosszú. 1,3–2 cm vastag, száraz, durván hosszirányban rostos, a felső részen vörös vagy narancssárga, és a kissé keskenyedő, gyökerező tő felé határozottan fehér. Nincs gallérja és nincs bocskora.",
+      "flesh": "A hús vastag és viaszos, a kalapbőr alatt sárgásnarancs, a tönkben fehéres vagy halványsárga. Vágáskor nem feketedik. Szaga és íze nem jellemző.",
+      "sporePrint": "A spórapor fehér. A spórák 8–11 × 4,5–5,5 µm-esek.",
+      "habitat": "Rövid, trágyázatlan gyepeken nő, ideértve a legeltetett gyepet, a nem javított réteket és a rendszeresen kaszált temetőket, gyakran kis csoportokban. Európában gyepfaj; a First Nature Észak-Amerika egyes részein főként erdei fajként említi, egy névhasználatot, amelyet egyes szerzők megoldatlannak tartanak. Augusztustól novemberig terem.",
+      "uses": "A First Nature ehetőnek közli a fajt, de kellemetlen gyomorpanaszokat is feljegyez az Egyesült Államokban, és természetvédelmi értékű nedűgombának tekinti, amelyet nem kellene szedni. A nahuby.sk és a botany.cz ehetőnek, de ritkának nevezi, és a nahuby.sk megjegyzi, hogy Szlovákiában védett gomba, 100 EUR bírsággal termőtestenként. Az IUCN Vörös Listáján sebezhetőként (Vulnerable), a cseh gombák vörös listáján veszélyeztetettként (Endangered) szerepel. Itt ehetetlennek kezeljük.",
+      "confusion": "A Hygrocybe coccinea kisebb, általában élénkebb skarlátvörös, és simább vöröses tönkje van a fehér rostos tő nélkül. A Hygrocybe splendidissima tipikusan kissé kisebb, lapított és spirálisan csavart tönkkel, és kalapja nem halványul foltosan. A Hygrocybe conica hegyesebb kalapú, és korral vagy vágáskor feketedik.",
+      "notes": "A leghasznosabb terepi bélyegek a nagy, zsíros fényű gránátvörös kalap, amely foltosan halványul, a vastag, közepesen ritka viaszos lemezek, a zömök száraz rostos tönk világosabb vagy fehér gyökerező tövével, és a hús, amely nem feketedik.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "vérvörös nedűgomba"
+    },
+    "id": {
+      "description": "Sebuah higrosibe besar dan kekar dari padang rumput tidak dipupuk, digembalakan pendek atau dipotong, sering dalam kelompok kecil. Ia tersebar luas tetapi lokal di Eropa, dan merupakan spesies bernilai konservasi. Tudung khas berwarna merah darah dalam hingga kirmizi dan berminyak, dan batang kekar, kering, berserat kasar berwarna merah atau oranye-kuning di bagian atas dan jelas lebih pucat hingga putih pada pangkal yang agak meruncing dan berakar. Seiring tubuh buah menua, warna tudung memudar berbercak dari pusat ke oranye dan kuning-oker. Daging tidak menghitam.",
+      "cap": "Tudung berukuran 3–10 cm lebarnya. Ia cembung atau berumbo lebar, dengan tepi tidak beraturan yang sedikit tertekuk ke bawah, merah darah dalam hingga kirmizi, sering dengan pinggir yang lebih kekuningan, dan berminyak hingga agak berlendir. Seiring usia, warna memudar secara bertahap, sering berbercak dari pusat ke luar, menjadi oranye dan kuning-oker.",
+      "hymenium": "Insang terlekat sempit atau bebas, berjarak sedang, tebal dan berlilin. Mereka mula-mula kuning dan menjadi oranye-merah seiring tubuh buah menua.",
+      "stipe": "Batang sepanjang 5–15 cm. Ia 1,3–2 cm tebalnya, kering, berserat kasar memanjang, merah atau oranye-kuning di bagian atas dan jelas putih menuju pangkal yang agak meruncing dan berakar. Tidak ada cincin dan tidak ada volva.",
+      "flesh": "Daging tebal dan berlilin, kuning-oranye di bawah kutikula tudung dan keputihan hingga kuning pucat pada batang. Ia tidak menghitam ketika dipotong. Bau dan rasa tidak khas.",
+      "sporePrint": "Cetakan spora berwarna putih. Spora berukuran 8–11 × 4,5–5,5 µm.",
+      "habitat": "Ia tumbuh di padang rumput pendek yang tidak dipupuk, termasuk rumput yang digembalakan, padang yang tidak diperbaiki, dan pekuburan yang dipotong secara teratur, sering dalam kelompok kecil. Di Eropa ia adalah spesies padang rumput; First Nature juga mencatatnya, di bagian-bagian Amerika Utara, terutama sebagai spesies hutan, suatu penggunaan nama yang dianggap belum terselesaikan oleh beberapa penulis. Ia berbuah dari Agustus hingga November.",
+      "uses": "First Nature melaporkan spesies ini sebagai dapat dimakan, tetapi juga mencatat gangguan perut yang tidak menyenangkan di Amerika Serikat, dan memperlakukannya sebagai higrosibe bernilai konservasi yang sebaiknya dibiarkan tidak dipetik. nahuby.sk dan botany.cz menyebutnya dapat dimakan tetapi langka, dan nahuby.sk mencatat bahwa di Slovakia ia adalah jamur dilindungi, dengan denda 100 EUR per tubuh buah. Ia dinilai Vulnerable pada Daftar Merah IUCN dan Endangered pada daftar merah jamur Ceko. Di sini ia diperlakukan sebagai tidak dapat dimakan.",
+      "confusion": "Hygrocybe coccinea lebih kecil, biasanya merah padam yang lebih cerah, dan memiliki batang kemerahan yang lebih halus tanpa pangkal berserat putih. Hygrocybe splendidissima biasanya sedikit lebih kecil, dengan batang yang pipih dan terpilin spiral, dan tudung yang tidak memudar berbercak. Hygrocybe conica memiliki tudung yang lebih runcing dan menghitam dengan usia atau ketika dipotong.",
+      "notes": "Ciri lapangan yang paling membantu adalah tudung besar berminyak kirmizi yang memudar berbercak, insang berlilin yang tebal dan berjarak sedang, batang kekar kering berserat dengan pangkal lebih pucat hingga putih dan berakar, serta daging yang tidak menghitam.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un igroforo grande e robusto di prati non fertilizzati, strettamente pascolati o falciati, spesso in piccoli gruppi. È diffuso ma locale in Europa, ed è una specie di interesse conservazionistico. Il cappello tipico è di un rosso sangue profondo fino al cremisi e untuoso, e il gambo tozzo, secco e grossolanamente fibrilloso è rosso o giallo-arancio nella parte superiore e nettamente più pallido fino al bianco alla base un po’ assottigliata e radicante. Con l’invecchiamento dei carpofori, il colore del cappello sbiadisce a chiazze dal centro verso l’arancio e il giallo ocraceo. La carne non annerisce.",
+      "cap": "Il cappello misura 3–10 cm di diametro. È convesso o largamente umbonato, con un margine irregolare leggermente rivolto in basso, di un rosso sangue profondo fino al cremisi, spesso con il bordo più giallastro, e untuoso fino a moderatamente viscido. Con l’età il colore sbiadisce gradualmente, spesso a chiazze dal centro verso l’esterno, fino all’arancio e al giallo ocraceo.",
+      "hymenium": "Le lamelle sono adnesse o libere, moderatamente distanziate, spesse e cerose. Sono inizialmente gialle e diventano arancio-rosse con l’invecchiamento del carpoforo.",
+      "stipe": "Il gambo misura 5–15 cm di lunghezza. È spesso 1,3–2 cm, secco, grossolanamente fibrilloso-striato, rosso o giallo-arancio nella parte superiore e nettamente bianco verso la base un po’ assottigliata e radicante. Non c’è anello né volva.",
+      "flesh": "La carne è spessa e cerosa, giallo-arancio sotto la cuticola del cappello e biancastra fino a giallo pallido nel gambo. Non annerisce al taglio. L’odore e il sapore non sono distintivi.",
+      "sporePrint": "La sporata è bianca. Le spore misurano 8–11 × 4,5–5,5 µm.",
+      "habitat": "Cresce in prati bassi non fertilizzati, compresi tappeti erbosi pascolati, praterie non migliorate e cimiteri falciati regolarmente, spesso in piccoli gruppi. In Europa è una specie di prato; First Nature la registra anche, in parti del Nord America, soprattutto come una specie boschiva, un uso del nome che alcuni autori considerano irrisolto. Fruttifica da agosto a novembre.",
+      "uses": "First Nature indica la specie come commestibile, ma registra anche disturbi gastrici sgradevoli negli Stati Uniti, e la tratta come un igroforo di valore conservazionistico che dovrebbe essere lasciato non raccolto. nahuby.sk e botany.cz la dicono commestibile ma rara, e nahuby.sk nota che in Slovacchia è un fungo protetto, con una sanzione di 100 EUR per carpoforo. È valutata come Vulnerable nella Lista Rossa IUCN e come Endangered nella lista rossa ceca dei funghi. Qui è trattata come non commestibile.",
+      "confusion": "Hygrocybe coccinea è più piccolo, di solito di uno scarlatto più vivace, e ha un gambo rossastro più liscio, senza la base fibrosa bianca. Hygrocybe splendidissima è tipicamente un po’ più piccolo, con un gambo appiattito e attorcigliato a spirale, e un cappello che non sbiadisce a chiazze. Hygrocybe conica ha un cappello più appuntito e annerisce con l’età o al taglio.",
+      "notes": "I caratteri di campo più utili sono il cappello grande, untuoso e cremisi che sbiadisce a chiazze, le lamelle cerose spesse e moderatamente distanziate, il gambo tozzo, secco e fibrilloso con una base più pallida fino al bianco e radicante, e la carne che non annerisce.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "施肥されていない、短く放牧または刈り込まれた草地に生える大型で頑丈なアカヤマタケ属で、しばしば小さな群れになる。ヨーロッパでは広く分布するが局所的で、保全上重要な種である。典型的な傘は深い血紅色から深紅色で脂ぎっており、太く乾燥した粗い繊維状の柄は上部が赤色または橙黄色で、やや先細りして根を張る基部では明らかに淡色から白色になる。子実体が老成すると、傘の色は中央からオレンジ色や黄褐色へとまだらに退色する。肉は黒変しない。",
+      "cap": "傘は直径 3–10 cm。ドーム状または広く中央が盛り上がり、不規則でやや下向きの縁をもち、深い血紅色から深紅色で、しばしばより黄色い縁があり、脂ぎっているか中程度に粘性がある。老成すると色はしだいに退色し、しばしば中央から外側へまだらに、オレンジ色や黄褐色になる。",
+      "hymenium": "ひだは狭い着生または離生で、やや疎ら、厚く、ろう質である。最初は黄色で、子実体の老成とともに橙赤色になる。",
+      "stipe": "柄は長さ 5–15 cm。太さは 1.3–2 cm で、乾燥し、粗い縦の繊維があり、上部は赤色または橙黄色で、やや先細りして根を張る基部に向かって明らかに白い。つばもなく、つぼもない。",
+      "flesh": "肉は厚くろう質で、傘の表皮の下は黄橙色、柄では白っぽいから淡黄色。切っても黒変しない。においと味は特徴的ではない。",
+      "sporePrint": "胞子紋は白色。胞子は 8–11 × 4.5–5.5 µm。",
+      "habitat": "短い、施肥されていない草地に生え、放牧された芝、改良されていない草地、定期的に刈られる墓地などにも見られ、しばしば小さな群れになる。ヨーロッパでは草地性の種である。First Nature は北アメリカの一部では主に林地性の種として記録しており、一部の著者はこの学名の用法を未解決とみなしている。八月から十一月に発生する。",
+      "uses": "First Nature はこの種を食用と報告するが、アメリカ合衆国での不快な胃の不調も記録し、採取すべきでない保全価値のあるアカヤマタケ属として扱っている。nahuby.sk と botany.cz は食用だが稀とし、nahuby.sk はスロバキアでは子実体ごとに 100 EUR の罰則がある保護菌類であると記している。IUCNレッドリストでは危急（Vulnerable）、チェコの菌類レッドリストでは絶滅危惧（Endangered）と評価されている。ここでは食用不適として扱う。",
+      "confusion": "Hygrocybe coccinea はより小さく、通例より鮮やかな緋色で、白い繊維状の基部をもたない、より滑らかな赤みのある柄がある。Hygrocybe splendidissima は通例やや小さく、扁平でらせん状にねじれた柄をもち、まだらに退色しない傘をもつ。Hygrocybe conica はよりとがり気味の傘をもち、老成や切断で黒変する。",
+      "notes": "最も役立つ野外の特徴は、まだらに退色する大型で脂ぎった深紅色の傘、厚くやや疎らなろう質のひだ、淡色から白色の根を張る基部をもつ太く乾燥した繊維状の柄、そして黒変しない肉である。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "ヒイロガサ"
+    },
+    "ko": {
+      "description": "비료를 주지 않은, 짧게 방목되거나 깎인 잔디밭의 크고 튼튼한 히그로시베로, 흔히 작은 무리로 난다. 유럽에서는 널리 퍼져 있지만 국지적이며, 보전 가치가 있는 종이다. 전형적인 갓은 짙은 혈적색에서 진홍색이고 기름기가 있으며, 굵고 건조하며 거칠게 섬유질의 대는 위쪽이 빨강 또는 주황노랑이고, 약간 가늘어지며 뿌리처럼 내리는 밑동에서는 분명히 더 옅거나 흰색이다. 자실체가 늙으면 갓 색이 중심에서 주황과 노란 황토색으로 얼룩처럼 옅어진다. 살은 검게 변하지 않는다.",
+      "cap": "갓은 지름 3–10 cm이다. 볼록하거나 넓게 중앙이 솟아 있고, 불규칙하며 약간 아래로 굽은 가장자리를 지니며, 짙은 혈적색에서 진홍색이고, 종종 더 노란 가장자리가 있으며, 기름기가 있거나 중간 정도로 점성이 있다. 늙으면 색이 점차 옅어지며, 종종 중심에서 바깥으로 얼룩처럼, 주황과 노란 황토색이 된다.",
+      "hymenium": "주름은 좁게 붙거나 떨어지며, 중간 정도로 성기고, 두껍고 밀랍질이다. 처음에는 노랗고 자실체가 늙으면 주황빨강이 된다.",
+      "stipe": "대는 길이 5–15 cm이다. 두께는 1.3–2 cm이며, 건조하고 거칠게 세로 섬유질이며, 위쪽은 빨강 또는 주황노랑이고 약간 가늘어지며 뿌리처럼 내리는 밑동으로 갈수록 분명히 하얗다. 턱받이와 대주머니는 없다.",
+      "flesh": "살은 두껍고 밀랍질이며, 갓 표피 아래는 노란주황이고 대에서는 희끄무레하거나 엷은 노랑이다. 잘라도 검게 변하지 않는다. 냄새와 맛은 특징적이지 않다.",
+      "sporePrint": "포자무늬는 흰색이다. 포자는 8–11 × 4.5–5.5 µm이다.",
+      "habitat": "짧고 비료를 주지 않은 잔디밭에서 자라며, 방목된 잔디, 개량되지 않은 초지, 정기적으로 깎는 묘지에도 나고, 흔히 작은 무리로 난다. 유럽에서는 초지성 종이다. First Nature는 북아메리카의 일부에서는 주로 산림성 종으로 기록하며, 일부 저자는 이 학명의 쓰임을 미해결로 본다. 팔월부터 십일월까지 발생한다.",
+      "uses": "First Nature는 이 종을 식용이라고 보고하지만, 미국에서의 불쾌한 위장 장애도 기록하며, 따서는 안 되는 보전 가치의 히그로시베로 다룬다. nahuby.sk와 botany.cz는 식용이지만 드물다고 하며, nahuby.sk는 슬로바키아에서 자실체당 100 EUR의 벌금이 있는 보호 균류라고 적는다. IUCN 적색목록에서는 취약(Vulnerable), 체코 균류 적색목록에서는 멸종위기(Endangered)로 평가된다. 여기에서는 식용 불가로 다룬다.",
+      "confusion": "Hygrocybe coccinea는 더 작고, 보통 더 선명한 주홍색이며, 흰색 섬유질 밑동이 없는 더 매끄러운 붉은 대를 지닌다. Hygrocybe splendidissima는 보통 조금 더 작고, 납작하고 나선형으로 꼬인 대와 얼룩처럼 옅어지지 않는 갓을 지닌다. Hygrocybe conica는 더 뾰족한 갓을 지니며 나이가 들거나 자르면 검게 변한다.",
+      "notes": "가장 유용한 야외 특징은 얼룩처럼 옅어지는 크고 기름기 있는 진홍색 갓, 두껍고 중간 정도로 성긴 밀랍질 주름, 더 옅거나 흰 뿌리처럼 내리는 밑동을 지닌 굵고 건조한 섬유질 대, 그리고 검게 변하지 않는 살이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Didelis, tvirtas guotenė netręštose, trumpai nuganytose ar šienaujamose pievose, dažnai nedidelėmis grupėmis. Europoje ji paplitusi, bet vietinė, ir yra gamtosauginės svarbos rūšis. Tipiškas kepurėlė yra tamsiai kraujo raudona iki granato raudonos ir riebi, o tvirtas, sausas, stambiai plaušuotas kotas viršutinėje dalyje raudonas arba oranžiškai geltonas ir ties kiek siaurėjančiu, šaknijančiu pagrindu aiškiai šviesesnis iki balto. Senstant vaisiakūniams kepurėlės spalva blunka dėmėmis nuo centro oranžine ir gelsvai ochrine. Minkštimas nejuoduoja.",
+      "cap": "Kepurėlė yra 3–10 cm skersmens. Ji iškili arba plačiai gumburiuota, su nelygiu, šiek tiek žemyn palinkusiu kraštu, tamsiai kraujo raudona iki granato raudonos, dažnai gelsvesniu kraštu, ir riebi iki vidutiniškai gleivėta. Senstant spalva pamažu blunka, dažnai dėmėmis nuo centro į išorę, iki oranžinės ir gelsvai ochrinės.",
+      "hymenium": "Lakelės yra siaurai prisitvirtinusios arba laisvos, vidutiniškai retos, storos ir vaškinės. Iš pradžių jos geltonos, o vaisiakūniui senstant tampa oranžiškai raudonos.",
+      "stipe": "Kotas yra 5–15 cm ilgio. Jis 1,3–2 cm storio, sausas, stambiai išilgai plaušuotas, viršutinėje dalyje raudonas arba oranžiškai geltonas ir aiškiai baltas link kiek siaurėjančio, šaknijančio pagrindo. Žiedo ir makšties nėra.",
+      "flesh": "Minkštimas storas ir vaškinis, po kepurėlės odele geltonai oranžinis, o kote balsvas iki blyškiai geltono. Perpjovus jis nejuoduoja. Kvapas ir skonis nėra būdingi.",
+      "sporePrint": "Sporų milteliai balti. Sporos yra 8–11 × 4,5–5,5 µm.",
+      "habitat": "Auga trumpose, netręštose pievose, įskaitant ganytas vejas, nepagerintas pievas ir reguliariai šienaujamus kapines, dažnai nedidelėmis grupėmis. Europoje tai pievų rūšis; First Nature ją Šiaurės Amerikos dalyse nurodo daugiausia kaip miško rūšį, vardo vartoseną, kurią kai kurie autoriai laiko neišspręsta. Derlius būna nuo rugpjūčio iki lapkričio.",
+      "uses": "First Nature rūšį nurodo kaip valgomą, bet taip pat registruoja nemalonius skrandžio sutrikimus Jungtinėse Valstijose ir traktuoja ją kaip gamtosauginės vertės guotenę, kurios nederėtų skinti. nahuby.sk ir botany.cz vadina ją valgoma, bet reta, o nahuby.sk pažymi, kad Slovakijoje tai saugomas grybas su 100 EUR bauda už vaisiakūnį. IUCN Raudonajame sąraše ji vertinama kaip pažeidžiama (Vulnerable), o Čekijos grybų raudonajame sąraše – kaip nykstanti (Endangered). Čia ji laikoma nevalgomą.",
+      "confusion": "Hygrocybe coccinea yra mažesnė, paprastai ryškiau skaisčiai raudona, ir turi lygesnį rausvą kotą be balto plaušuoto pagrindo. Hygrocybe splendidissima paprastai yra šiek tiek mažesnė, su suplotu ir spirališkai susuktų kotu, ir su kepurėle, kuri neblunka dėmėmis. Hygrocybe conica turi smailesnę kepurėlę ir senstant arba perpjovus pajuoduoja.",
+      "notes": "Naudingiausi lauko požymiai yra didelė, riebi granato raudona kepurėlė, kuri blunka dėmėmis, storos, vidutiniškai retos vaškinės lakelės, tvirtas sausas plaušuotas kotas su šviesesniu iki balto šaknijančiu pagrindu ir minkštimas, kuris nejuoduoja.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Ryškioji guotenė"
+    },
+    "lv": {
+      "description": "Liela, resna stiklene nemēslotās, zemu noganītās vai pļautās zālājos, bieži nelielās grupās. Eiropā tā ir plaši izplatīta, bet lokāla, un ir dabas aizsardzības ziņā nozīmīga suga. Tipiskā cepurīte ir dziļi asins sarkana līdz granātsarkanai un treknaina, un resnais, sausais, rupji šķiedrainais kātiņš augšdaļā ir sarkans vai oranždzeltens un pie nedaudz sašaurinātās, sakņojošās pamatnes skaidri gaišāks līdz baltam. Augļķermeņiem novecojot, cepurītes krāsa izbalē plankumos no centra uz oranžu un dzeltenīgi okeru. Mīkstums nenotumšo.",
+      "cap": "Cepurīte ir 3–10 cm plata. Tā ir izliekta vai plati pauguraina, ar neregulāru, nedaudz uz leju locītu malu, dziļi asins sarkana līdz granātsarkanai, bieži ar dzeltenīgāku malu, un treknaina līdz mēreni gļotaina. Novecojot krāsa pakāpeniski izbalē, bieži plankumos no centra uz āru, līdz oranžai un dzeltenīgi okerai.",
+      "hymenium": "Lapiņas ir šauri pievienotas vai brīvas, mēreni retas, biezas un vaskveida. Sākumā tās ir dzeltenas un, augļķermenim novecojot, kļūst oranžsarkanas.",
+      "stipe": "Kātiņš ir 5–15 cm garš. Tas ir 1,3–2 cm biezs, sauss, rupji gareniski šķiedrains, augšdaļā sarkans vai oranždzeltens un skaidri balts pret nedaudz sašaurināto, sakņojošo pamatni. Nav gredzena un nav maksts.",
+      "flesh": "Mīkstums ir biezs un vaskveida, zem cepurītes miziņas dzeltenoranžs un kātiņā bālgans līdz gaiši dzeltenam. Pārgriežot tas nenotumšo. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Sporu pulveris ir balts. Sporas ir 8–11 × 4,5–5,5 µm.",
+      "habitat": "Tā aug īsā, nemēslotā zālājā, tostarp noganītās pļaviņās, neuzlabotās pļavās un regulāri pļautos kapsētas zālājos, bieži nelielās grupās. Eiropā tā ir zālāju suga; First Nature to Ziemeļamerikas daļās uzskaita galvenokārt kā meža sugu, vārda lietojumu, ko daži autori uzskata par neatrisinātu. Tā aug no augusta līdz novembrim.",
+      "uses": "First Nature sugu norāda kā ēdamu, bet reģistrē arī nepatīkamus kuņģa traucējumus Amerikas Savienotajās Valstīs un uzskata to par dabas aizsardzības vērtības stikleni, kuru nevajadzētu lasīt. nahuby.sk un botany.cz to sauc par ēdamu, bet retu, un nahuby.sk atzīmē, ka Slovākijā tā ir aizsargāta sēne ar 100 EUR sodu par augļķermeni. IUCN Sarkanajā sarakstā tā ir novērtēta kā ievainojama (Vulnerable), bet Čehijas sēņu sarkanajā sarakstā kā apdraudēta (Endangered). Šeit tā tiek uzskatīta par neēdamu.",
+      "confusion": "Hygrocybe coccinea ir mazāka, parasti gaišāk koši sarkana, un tai ir gludāks sārts kātiņš bez baltās šķiedrainās pamatnes. Hygrocybe splendidissima parasti ir nedaudz mazāka, ar saplacinātu un spirāliski savītu kātiņu, un ar cepurīti, kas neizbalē plankumos. Hygrocybe conica ir smailāka cepurīte un novecojot vai pārgriežot satumst līdz melnam.",
+      "notes": "Noderīgākās lauka pazīmes ir lielā, treknainā granātsarkanā cepurīte, kas izbalē plankumos, biezās, mēreni retās vaskveida lapiņas, resnais sausais šķiedrainais kātiņš ar gaišāku līdz baltu sakņojošu pamatni un mīkstums, kas nenotumšo.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames"
+      ],
+      "label": "Sarkanā stiklene"
+    },
+    "nl": {
+      "description": "Een grote, stevige wasplaat van onbemest, kort begraasd of gemaaid grasland, vaak in kleine groepjes. In Europa is hij wijdverbreid maar lokaal, en het is een soort van natuurbehoudsbelang. De typische hoed is diep bloedrood tot granaatrood en vettig, en de stevige, droge, grof vezelige steel is boven rood of oranjegeel en aan de wat versmalde, wortelende basis duidelijk bleker tot wit. Bij het ouder worden van de vruchtlichamen verbleekt de hoedkleur vlekkerig vanuit het midden naar oranje en geelachtig oker. Het vlees zwart niet.",
+      "cap": "De hoed is 3–10 cm breed. Hij is gewelfd of breed umboon, met een onregelmatige, iets neergebogen rand, diep bloedrood tot granaatrood, vaak met een geler rand, en vettig tot matig slijmerig. Met het ouder worden verbleekt de kleur geleidelijk, vaak vlekkerig vanuit het midden naar buiten, tot oranje en geelachtig oker.",
+      "hymenium": "De lamellen zijn uitgebocht aangehecht of vrij, matig ver uiteen, dik en wasachtig. Ze zijn aanvankelijk geel en worden oranjeroed naarmate het vruchtlichaam ouder wordt.",
+      "stipe": "De steel is 5–15 cm lang. Hij is 1,3–2 cm dik, droog, grof overlangs vezelig, in het bovenste deel rood of oranjegeel en duidelijk wit naar de wat versmalde, wortelende basis. Er is geen ring en geen velum.",
+      "flesh": "Het vlees is dik en wasachtig, onder de hoedhuid geeloranje en in de steel witachtig tot bleekgeel. Bij doorsnijden zwart het niet. Geur en smaak zijn niet kenmerkend.",
+      "sporePrint": "Het sporenpoeder is wit. De sporen meten 8–11 × 4,5–5,5 µm.",
+      "habitat": "Hij groeit in kort, onbemest grasland, waaronder begraasd gazon, onverbeterde weiden en regelmatig gemaaide kerkhoven, vaak in kleine groepjes. In Europa is het een graslandsoort; First Nature vermeldt hem in delen van Noord-Amerika vooral als een bostsoort, een naamgebruik dat sommige auteurs als onopgelost beschouwen. Hij vrucht van augustus tot november.",
+      "uses": "First Nature vermeldt de soort als eetbaar, maar noteert ook onaangename maagklachten in de Verenigde Staten, en behandelt hem als een wasplaat van natuurbehoudswaarde die niet geplukt zou moeten worden. nahuby.sk en botany.cz noemen hem eetbaar maar zeldzaam, en nahuby.sk merkt op dat het in Slowakije een beschermde schimmel is met een boete van 100 EUR per vruchtlichaam. Op de IUCN Rode Lijst is hij beoordeeld als kwetsbaar (Vulnerable) en op de Tsjechische rode lijst van paddenstoelen als bedreigd (Endangered). Hier wordt hij als oneetbaar behandeld.",
+      "confusion": "Hygrocybe coccinea is kleiner, meestal helderder scharlaken, en heeft een gladdere roodachtige steel zonder de witte vezelige basis. Hygrocybe splendidissima is typisch iets kleiner, met een steel die afgeplat en spiraalvormig gedraaid is, en een hoed die niet vlekkerig verbleekt. Hygrocybe conica heeft een spitsere hoed en zwart met de leeftijd of bij doorsnijden.",
+      "notes": "De meest nuttige veldkenmerken zijn de grote, vettige granaatrode hoed die vlekkerig verbleekt, de dikke, matig ver uiteenstaande wasachtige lamellen, de stevige droge vezelige steel met een blekere tot witte wortelende basis, en het vlees dat niet zwart.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Granaatbloemwasplaat"
+    },
+    "no": {
+      "description": "En stor, kraftig vokssopp på ugjødslet, tett beitet eller slått grasmark, ofte i små grupper. I Europa er den vidt utbredt men lokal, og den er en art av bevaringsinteresse. Den typiske hatten er dypt blodrød til granatrød og fettete, og den kraftige, tørre, grovt fibrøse stilken er rød eller oransjegul øverst og tydelig blekere til hvit ved den noe avsmalnende, rotaktige basis. Når fruktlegemene eldes, falmer hattfargen i flekker fra midten mot oransje og gulaktig oker. Kjøttet sverter ikke.",
+      "cap": "Hatten er 3–10 cm bred. Den er hvelvet eller bredt puklet, med en ujevn, litt nedbøyd rand, dypt blodrød til granatrød, ofte med en gulere kant, og fettete til middels slimete. Med alderen falmer fargen gradvis, ofte i flekker fra midten og utover, til oransje og gulaktig oker.",
+      "hymenium": "Skivene er utrandet festet eller frie, middels glesne, tykke og voksaktige. De er først gule og blir oransjerøde etter hvert som fruktlegemet eldes.",
+      "stipe": "Stilken er 5–15 cm lang. Den er 1,3–2 cm tykk, tørr, grovt langsgående fibrøs, rød eller oransjegul i den øvre delen og tydelig hvit mot den noe avsmalnende, rotaktige basis. Det er ingen ring og ingen volva.",
+      "flesh": "Kjøttet er tykt og voksaktig, guloransje under hatthuden og hvitaktig til blekgult i stilken. Det sverter ikke ved gjennomskjæring. Lukt og smak er ikke særpregete.",
+      "sporePrint": "Sporepulveret er hvitt. Sporene måler 8–11 × 4,5–5,5 µm.",
+      "habitat": "Den vokser i kort, ugjødslet grasmark, inkludert beitede plener, uforbedrete enger og jevnlig slåtte kirkegårder, ofte i små grupper. I Europa er den en grasmarksart; First Nature registrerer den i deler av Nord-Amerika hovedsakelig som en skogsart, en navnebruk som noen forfattere betrakter som uavklart. Den fruktifiserer fra august til november.",
+      "uses": "First Nature oppgir arten som spiselig, men registrerer også ubehagelige mageplager i De forente stater, og behandler den som en vokssopp av bevaringsverdi som bør etterlates uplukket. nahuby.sk og botany.cz kaller den spiselig men sjelden, og nahuby.sk merker at den i Slovakia er en beskyttet sopp med en bot på 100 EUR per fruktlegeme. På IUCNs rødliste er den vurdert som sårbar (Vulnerable) og på den tsjekkiske rødlisten over sopp som truet (Endangered). Her behandles den som uspiselig.",
+      "confusion": "Hygrocybe coccinea er mindre, vanligvis klarere skarlagenrød, og har en jevnere rødlig stilk uten den hvite fibrøse basis. Hygrocybe splendidissima er typisk litt mindre, med en stilk som er avflatet og spiralvridd, og en hatt som ikke falmer i flekker. Hygrocybe conica har en spissere hatt og sverter med alderen eller ved gjennomskjæring.",
+      "notes": "De mest nyttige feltkjennetegnene er den store, fettete granatrøde hatten som falmer i flekker, de tykke, middels glesne voksaktige skivene, den kraftige tørre fibrøse stilken med blekere til hvit rotaktig basis, og kjøttet som ikke sverter.",
+      "names": [
+        "skarlaksvokssopp"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.iucnredlist.org/species/147321720/147993340"
+      ],
+      "label": "skarlagenvokssopp"
+    },
+    "pl": {
+      "description": "Duży, krzepki wodnichowiec nienawożonych, nisko spasanych lub koszonych muraw, często w małych grupach. W Europie jest szeroko rozprzestrzeniony, ale lokalny, i należy do gatunków o znaczeniu ochronnym. Typowy kapelusz jest głęboko krwistoczerwony do karminowego i tłustawy, a krępy, suchy, grubo włóknisty trzon jest w górnej części czerwony lub pomarańczowożółty i u nieco zwężonej, korzeniastej podstawy wyraźnie jaśniejszy do białego. Z wiekiem barwa kapelusza blednie plamami od środka ku pomarańczowej i żółtawoochrowej. Miąższ nie czernieje.",
+      "cap": "Kapelusz ma 3–10 cm średnicy. Jest wypukły lub szeroko garbkowaty, z nieregularnym, lekko zagiętym brzegiem, głęboko krwistoczerwony do karminowego, często z bardziej żółtawym brzegiem, tłustawy do umiarkowanie śluzowatego. Z wiekiem barwa stopniowo blednie, często plamami od środka na zewnątrz, do pomarańczowej i żółtawoochrowej.",
+      "hymenium": "Blaszki są zatokowato wycięte lub wolne, umiarkowanie rzadkie, grube i woskowate. Początkowo są żółte, a z wiekiem owocnika stają się pomarańczowoczerwone.",
+      "stipe": "Trzon ma 5–15 cm długości. Ma 1,3–2 cm grubości, jest suchy, grubo podłużnie włóknisty, w górnej części czerwony lub pomarańczowożółty i wyraźnie biały ku nieco zwężonej, korzeniastej podstawie. Nie ma pierścienia ani pochwy.",
+      "flesh": "Miąższ jest gruby i woskowaty, pod skórką kapelusza żółtopomarańczowy, a w trzonie białawy do bladożółtego. Na przekroju nie czernieje. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki mierzą 8–11 × 4,5–5,5 µm.",
+      "habitat": "Rośnie na krótkich, nienawożonych murawach, w tym na spasanych trawnikach, nieużytkowanych intensywnie łąkach i regularnie koszonych cmentarzach, często w małych grupach. W Europie jest gatunkiem łąkowym; First Nature podaje go w częściach Ameryki Północnej głównie jako gatunek leśny, a niektórzy autorzy uważają to użycie nazwy za nierozstrzygnięte. Owocniki pojawiają się od sierpnia do listopada.",
+      "uses": "First Nature podaje gatunek jako jadalny, ale odnotowuje też nieprzyjemne dolegliwości żołądkowe w Stanach Zjednoczonych i traktuje go jako wodnichowca o znaczeniu ochronnym, którego nie należy zbierać. nahuby.sk i botany.cz określają go jako jadalny, ale rzadki, a nahuby.sk zaznacza, że na Słowacji jest to chroniony grzyb z karą 100 EUR za owocnik. Na Czerwonej Liście IUCN jest oceniony jako narażony (Vulnerable), a na czeskiej czerwonej liście grzybów jako zagrożony (Endangered). Tutaj traktujemy go jako niejadalny.",
+      "confusion": "Hygrocybe coccinea jest mniejsza, zwykle jaśniej szkarłatna, i ma gładszy czerwonawy trzon bez białej włóknistej podstawy. Hygrocybe splendidissima jest typowo nieco mniejsza, z trzonem spłaszczonym i spiralnie skręconym, i z kapeluszem, który nie blednie plamami. Hygrocybe conica ma bardziej spiczasty kapelusz i czernieje z wiekiem lub na przekroju.",
+      "notes": "Najbardziej pomocnymi cechami w terenie są duży, tłustawy karminowy kapelusz, który blednie plamami, grube, umiarkowanie rzadkie woskowate blaszki, krępy suchy włóknisty trzon z jaśniejszą do białej korzeniastą podstawą oraz miąższ, który nie czernieje.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Wilgotnica karminowa"
+    },
+    "pt": {
+      "description": "Um higróforo grande e robusto de relvados não fertilizados, pastoreados a curto ou ceifados, frequentemente em pequenos grupos. É alargado mas local na Europa, e é uma espécie de interesse para a conservação. O chapéu típico é de um vermelho-sangue profundo a carmesim e gorduroso, e o pé robusto, seco e grosseiramente fibriloso é vermelho ou amarelo-alaranjado na parte superior e claramente mais pálido a branco na base um pouco atenuada e radicante. Com o envelhecimento dos corpos frutíferos, a cor do chapéu desbota em manchas a partir do centro para o laranja e o amarelo-ocre. A carne não enegrece.",
+      "cap": "O chapéu mede 3–10 cm de diâmetro. É convexo ou largamente umbonado, com uma margem irregular ligeiramente curvada para baixo, de um vermelho-sangue profundo a carmesim, muitas vezes com o bordo mais amarelado, e gorduroso a moderadamente viscoso. Com a idade a cor desbota gradualmente, muitas vezes em manchas do centro para fora, até ao laranja e ao amarelo-ocre.",
+      "hymenium": "As lâminas são anexas ou livres, moderadamente distantes, espessas e ceráceas. São inicialmente amarelas e tornam-se alaranjado-avermelhadas com o envelhecimento do corpo frutífero.",
+      "stipe": "O pé mede 5–15 cm de comprimento. Tem 1,3–2 cm de espessura, é seco, grosseiramente fibriloso-estriado, vermelho ou amarelo-alaranjado na parte superior e claramente branco em direção à base um pouco atenuada e radicante. Não há anel nem volva.",
+      "flesh": "A carne é espessa e cerácea, amarelo-alaranjada sob a cutícula do chapéu e esbranquiçada a amarelo-pálido no pé. Não enegrece ao corte. O odor e o sabor não são distintivos.",
+      "sporePrint": "A esporada é branca. Os esporos medem 8–11 × 4,5–5,5 µm.",
+      "habitat": "Cresce em relvados curtos não fertilizados, incluindo relvados pastoreados, prados não melhorados e cemitérios ceifados com regularidade, frequentemente em pequenos grupos. Na Europa é uma espécie de prado; a First Nature também a regista, em partes da América do Norte, sobretudo como uma espécie florestal, um uso do nome que alguns autores consideram por resolver. Frutifica de agosto a novembro.",
+      "uses": "A First Nature indica a espécie como comestível, mas também regista desconfortos gástricos desagradáveis nos Estados Unidos, e trata-a como um higróforo de valor para a conservação que deve ser deixado por colher. nahuby.sk e botany.cz chamam-na comestível mas rara, e nahuby.sk nota que na Eslováquia é um fungo protegido, com uma multa de 100 EUR por corpo frutífero. Está avaliada como Vulnerable na Lista Vermelha da UICN e como Endangered na lista vermelha checa de fungos. Aqui é tratada como não comestível.",
+      "confusion": "Hygrocybe coccinea é mais pequeno, geralmente de um escarlate mais vivo, e tem um pé avermelhado mais liso, sem a base fibrosa branca. Hygrocybe splendidissima é tipicamente um pouco mais pequeno, com um pé achatado e enrolado em espiral, e um chapéu que não desbota em manchas. Hygrocybe conica tem um chapéu mais pontiagudo e enegrece com a idade ou ao corte.",
+      "notes": "Os caracteres de campo mais úteis são o chapéu grande, gorduroso e carmesim que desbota em manchas, as lâminas ceráceas espessas e moderadamente distantes, o pé robusto, seco e fibriloso com uma base mais pálida a branca e radicante, e a carne que não enegrece.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Un higrofor mare și robust al pajiștilor neîngrășate, scurt pășunate sau cosite, adesea în grupuri mici. Este răspândit, dar local în Europa, și este o specie de interes pentru conservare. Pălăria tipică este de un roșu-sânge profund până la carmin și unsuroasă, iar piciorul robust, uscat și grosier fibrilos este roșu sau galben-portocaliu în partea superioară și net mai palid până la alb la baza oarecum îngustată și radicantă. Pe măsură ce corpurile de fructificație îmbătrânesc, culoarea pălăriei se decolorează în pete de la centru spre portocaliu și galben-ocru. Carnea nu se înnegrește.",
+      "cap": "Pălăria măsoară 3–10 cm în diametru. Este convexă sau larg umbonată, cu o margine neregulată ușor îndoită în jos, de un roșu-sânge profund până la carmin, adesea cu bordura mai gălbuie, și unsuroasă până la moderat vâscoasă. Cu vârsta culoarea se decolorează treptat, adesea în pete de la centru spre exterior, până la portocaliu și galben-ocru.",
+      "hymenium": "Lamelele sunt anexate sau libere, moderat distanțate, groase și ceroase. Sunt inițial galbene și devin portocaliu-roșiatice pe măsură ce corpul de fructificație îmbătrânește.",
+      "stipe": "Piciorul măsoară 5–15 cm lungime. Are 1,3–2 cm grosime, este uscat, grosier fibrilos-striat, roșu sau galben-portocaliu în partea superioară și net alb spre baza oarecum îngustată și radicantă. Nu există inel și nici volvă.",
+      "flesh": "Carnea este groasă și ceroasă, galben-portocalie sub cuticula pălăriei și albicioasă până la galben pal în picior. Nu se înnegrește la tăiere. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Sporata este albă. Sporii măsoară 8–11 × 4,5–5,5 µm.",
+      "habitat": "Crește pe pajiști scurte neîngrășate, inclusiv gazon pășunat, fânețe neîmbunătățite și cimitire cosite regulat, adesea în grupuri mici. În Europa este o specie de pajiște; First Nature o înregistrează și, în părți ale Americii de Nord, mai ales ca o specie de pădure, o folosire a numelui pe care unii autori o consideră nerezolvată. Fructifică din august până în noiembrie.",
+      "uses": "First Nature raportează specia ca comestibilă, dar înregistrează și tulburări gastrice neplăcute în Statele Unite, și o tratează ca un higrofor de valoare pentru conservare care ar trebui lăsat necules. nahuby.sk și botany.cz o numesc comestibilă, dar rară, iar nahuby.sk notează că în Slovacia este o ciupercă protejată, cu o amendă de 100 EUR pe corp de fructificație. Este evaluată ca Vulnerable pe Lista Roșie IUCN și ca Endangered pe lista roșie cehă a ciupercilor. Aici este tratată ca necomestibilă.",
+      "confusion": "Hygrocybe coccinea este mai mică, de obicei de un stacojiu mai viu, și are un picior roșiatic mai neted, fără baza fibroasă albă. Hygrocybe splendidissima este de obicei puțin mai mică, cu un picior turtit și răsucit spiralat, și o pălărie care nu se decolorează în pete. Hygrocybe conica are o pălărie mai ascuțită și se înnegrește cu vârsta sau la tăiere.",
+      "notes": "Cele mai utile caractere de teren sunt pălăria mare, unsuroasă și carmin care se decolorează în pete, lamelele ceroase groase și moderat distanțate, piciorul robust, uscat și fibrilos cu o bază mai palidă până la albă și radicantă, și carnea care nu se înnegrește.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Ciuperca vulpii"
+    },
+    "ru": {
+      "description": "Крупный, крепкий гигроцибе неудобренных, коротко стравленных или скошенных лужаек, часто небольшими группами. В Европе он широко распространён, но локален и относится к видам природоохранного значения. Типичная шляпка глубокого кроваво-красного до гранатового цвета и жирноватая, а крепкая, сухая, грубо волокнистая ножка в верхней части красная или оранжево-жёлтая и у слегка суженного, укореняющегося основания заметно бледнее до белой. С возрастом плодовых тел цвет шляпки выцветает пятнами от центра к оранжевому и желтовато-охристому. Мякоть не чернеет.",
+      "cap": "Шляпка 3–10 cm в поперечнике. Она выпуклая или широко бугорчатая, с неровным, слегка загнутым вниз краем, глубокого кроваво-красного до гранатового цвета, часто с более желтоватым краем, и жирноватая до умеренно слизистой. С возрастом окраска постепенно выцветает, часто пятнами от центра наружу, до оранжевой и желтовато-охристой.",
+      "hymenium": "Пластинки приросшие узко или свободные, умеренно редкие, толстые и восковидные. Сначала они жёлтые и с возрастом плодового тела становятся оранжево-красными.",
+      "stipe": "Ножка 5–15 cm длиной. Она 1,3–2 cm толщиной, сухая, грубо продольно волокнистая, в верхней части красная или оранжево-жёлтая и отчётливо белая к слегка суженному, укореняющемуся основанию. Кольца и вольвы нет.",
+      "flesh": "Мякоть толстая и восковидная, под кожицей шляпки жёлто-оранжевая, а в ножке беловатая до бледно-жёлтой. На разрезе не чернеет. Запах и вкус не характерны.",
+      "sporePrint": "Споровый порошок белый. Споры 8–11 × 4,5–5,5 µm.",
+      "habitat": "Растёт на коротких неудобренных лужайках, включая стравленные газоны, неулучшенные луга и регулярно скашиваемые кладбища, часто небольшими группами. В Европе это луговой вид; First Nature в частях Северной Америки указывает его главным образом как лесной вид, употребление имени, которое некоторые авторы считают нерешённым. Плодоносит с августа по ноябрь.",
+      "uses": "First Nature указывает вид как съедобный, но также отмечает неприятные желудочные расстройства в Соединённых Штатах и рассматривает его как гигроцибе природоохранной ценности, который не следует собирать. nahuby.sk и botany.cz называют его съедобным, но редким, а nahuby.sk отмечает, что в Словакии это охраняемый гриб со штрафом 100 EUR за плодовое тело. В Красном списке МСОП он оценён как уязвимый (Vulnerable), а в чешском красном списке грибов как находящийся под угрозой (Endangered). Здесь он рассматривается как несъедобный.",
+      "confusion": "Hygrocybe coccinea меньше, обычно ярче алая, и имеет более гладкую красноватую ножку без белого волокнистого основания. Hygrocybe splendidissima обычно немного меньше, с уплощённой и спирально закрученной ножкой и шляпкой, которая не выцветает пятнами. Hygrocybe conica имеет более заострённую шляпку и чернеет с возрастом или на разрезе.",
+      "notes": "Наиболее полезные полевые признаки — крупная жирноватая гранатовая шляпка, выцветающая пятнами, толстые умеренно редкие восковидные пластинки, крепкая сухая волокнистая ножка с более бледным до белого укореняющимся основанием и мякоть, которая не чернеет.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames"
+      ],
+      "label": "Гигроцибе пунцовая"
+    },
+    "sk": {
+      "description": "Veľká, statná lúčnica nehnojených, nízko spasených alebo kosených trávnikov, často v malých skupinách. V Európe je rozšírená, no lokálna, a patrí k druhom s ochranárskym významom. Typický klobúk je sýto krvavočervený až granátovočervený a mastný a statný, suchý, hrubo vláknitý hlúbik je v hornej časti červený alebo oranžovožltý a na slabo zúženom, koreňujúcom základe zreteľne bledší až biely. Pri starnutí plodníc farba klobúka bledne v škvrnách od stredu k oranžovej a žltkastookrovej. Dužina nečernie.",
+      "cap": "Klobúk má 3–10 cm v priemere. Je vypuklý alebo široko hrboľovitý, s nepravidelným, slabo zohnutým okrajom, sýto krvavočervený až granátovočervený, často so žltkastejším okrajom, a mastný až slabo slizký. Pri starnutí farba postupne bledne, často v škvrnách od stredu smerom von, na oranžovú a žltkastookrovú.",
+      "hymenium": "Lupeňe sú úzko pripojené alebo voľné, stredne riedke, hrubé a voskovité. Sú najprv žlté a pri starnutí plodnice sa stávajú oranžovočervenými.",
+      "stipe": "Hlúbik je 5–15 cm dlhý. Má 1,3–2 cm v priemere, je suchý, hrubo pozdĺžne vláknitý, v hornej časti červený alebo oranžovožltý a smerom k slabo zúženému, koreňujúcemu základu zreteľne biely. Nemá prsteň ani pošvu.",
+      "flesh": "Dužina je hrubá a voskovitá, pod pokožkou klobúka žltooranžová a v hlúbiku belavá až slabo žltá. Pri reze nečernie. Vôňa ani chuť nie sú výrazné.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy merajú 8–11 × 4,5–5,5 µm.",
+      "habitat": "Rastie na krátkych, nehnojených trávnikoch, vrátane spasených plôch, pôvodných lúk a pravidelne kosených cintorínov, často v malých skupinách. V Európe je lúčnym druhom; First Nature ju v častiach Severnej Ameriky uvádza predovšetkým ako lesný druh, pričom niektorí autori považujú toto použitie mena za nevyriešené. Fruktifikuje od augusta do novembra.",
+      "uses": "First Nature uvádza druh ako jedlý, no zároveň zaznamenáva nepríjemné žalúdočné ťažkosti v Spojených štátoch a považuje ho za lúčnicu s ochranárskym významom, ktorú treba nechať nerušenú. nahuby.sk a botany.cz ho označujú ako jedlý, ale vzácny, a nahuby.sk uvádza, že na Slovensku ide o chránenú hubu s pokutou 100 EUR za plodnicu. Na Červenom zozname IUCN je hodnotená ako zraniteľná (Vulnerable) a v českom červenom zozname húb ako ohrozená (Endangered). Tu ju považujeme za nejedlú.",
+      "confusion": "Hygrocybe coccinea je menšia, zvyčajne jasnejšie šarlátová a má hladší červenkastý hlúbik bez bieleho vláknitého základu. Hygrocybe splendidissima je typicky trochu menšia, s hlúbikom splošteným a špirálovito stočeným, a s klobúkom, ktorý nebledne v škvrnách. Hygrocybe conica má špicatejší klobúk a pri starnutí alebo na reze černie.",
+      "notes": "Najužitočnejšími znakmi v teréne sú veľký, mastný granátovočervený klobúk, ktorý bledne v škvrnách, hrubé, stredne riedke voskovité lupeňe, statný suchý vláknitý hlúbik so svetlejším až bielym koreňujúcim základom a dužina, ktorá nečernie.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Hygrocybe-punicea/lucnica-granatovocervena/voskovka-granatova/ID254",
+        "https://botany.cz/cs/hygrocybe-punicea/",
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.inaturalist.org/taxa/51869",
+        "https://www.iucnredlist.org/species/147321720/147993340"
+      ],
+      "label": "lúčnica granátovočervená"
+    },
+    "sl": {
+      "description": "Velika, čvrsta vlažnica negnojenih, nizko spašenih ali košenih travnikov, pogosto v majhnih skupinah. V Evropi je razširjena, a lokalna, in sodi med vrste varstvenega pomena. Tipičen klobuk je temno krvavo rdeč do granatno rdeč in masten, čvrst, suh, grobo vlaknat bet pa je v zgornjem delu rdeč ali oranžno rumen in ob nekoliko zoženi, korenasti bazi izrazito bledši do bel. S staranjem trosnjakov barva klobuka bledi v lisah od središča proti oranžni in rumenkasto okrasti. Meso ne črni.",
+      "cap": "Klobuk meri 3–10 cm v premeru. Je izbočen ali široko grbast, z nepravilnim, rahlo navzdol obrnjenim robom, temno krvavo rdeč do granatno rdeč, pogosto z bolj rumenkastim robom, in masten do zmerno sluzast. S staranjem barva postopoma bledi, pogosto v lisah od središča navzven, do oranžne in rumenkasto okraste.",
+      "hymenium": "Lističi so ozko priraščeni ali prosti, zmerno razmaknjeni, debeli in voščeni. Najprej so rumeni in s staranjem trosnjaka postanejo oranžno rdeči.",
+      "stipe": "Bet je 5–15 cm dolg. Je 1,3–2 cm debel, suh, grobo vzdolžno vlaknat, v zgornjem delu rdeč ali oranžno rumen in izrazito bel proti nekoliko zoženi, korenasti bazi. Nima obročka in nima ovojnice.",
+      "flesh": "Meso je debelo in voščeno, pod kožico klobuka rumenooranžno, v betu pa belkasto do bledo rumeno. Na prerezu ne črni. Vonj in okus nista značilna.",
+      "sporePrint": "Trosni prah je bel. Trosi merijo 8–11 × 4,5–5,5 µm.",
+      "habitat": "Raste na kratkih, negnojenih travnikih, vključno s pašenimi travami, neizboljšanimi travniki in redno košenimi pokopališči, pogosto v majhnih skupinah. V Evropi je travniška vrsta; First Nature jo v delih Severne Amerike navaja predvsem kot gozdno vrsto, pri čemer nekateri avtorji to rabo imena obravnavajo kot nerešeno. Trosnjaki rastejo od avgusta do novembra.",
+      "uses": "First Nature vrsto navaja kot užitno, a hkrati beleži neprijetne želodčne težave v Združenih državah in jo obravnava kot vlažnico varstvenega pomena, ki naj ostane neobrana. nahuby.sk in botany.cz jo označujeta kot užitno, a redko, in nahuby.sk navaja, da je na Slovaškem zavarovana goba s kaznijo 100 EUR na trosnjak. Na Rdečem seznamu IUCN je ocenjena kot ranljiva (Vulnerable), na češkem rdečem seznamu gob pa kot ogrožena (Endangered). Tukaj jo obravnavamo kot neužitno.",
+      "confusion": "Hygrocybe coccinea je manjša, običajno svetleje škrlatna, in ima bolj gladek rdečkast bet brez bele vlaknate baze. Hygrocybe splendidissima je tipično nekoliko manjša, z betom sploščenim in spiralno zvitem, ter s klobukom, ki ne bledi v lisah. Hygrocybe conica ima bolj koničast klobuk in s staranjem ali na prerezu počrni.",
+      "notes": "Najbolj koristni terenski znaki so velik, masten granatno rdeč klobuk, ki bledi v lisah, debeli, zmerno razmaknjeni voščeni lističi, čvrst suh vlaknat bet s svetlejšo do belo korenasto bazo ter meso, ki ne črni.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "Velika vlažnica"
+    },
+    "sr": {
+      "description": "Велика, робусна влажница неђубрених, ниско напасаних или кошених травњака, често у малим групама. У Европи је распрострањена, али локална, и спада међу врсте заштитног значаја. Типичан клобук је дубоко крваво црвен до гримизан и мастан, а чврста, сува, грубо влакнаста дршка је у горњем делу црвена или наранџастожута и на помало суженој, кореновом основи изразито светлија до беле. Старењем плодишта боја клобука бледи у мрљама од средине ка наранџастој и жућкастоокерастој. Месо не црни.",
+      "cap": "Клобук има 3–10 cm у пречнику. Конвексан је или широко испупчен, с неправилним, мало наниже савијеним ободом, дубоко крваво црвен до гримизан, често са жућкастијим ободом, и мастан до умерено слузав. Старењем боја постепено бледи, често у мрљама од средине ка споља, до наранџасте и жућкастоокерасте.",
+      "hymenium": "Листићи су уско причвршћени или слободни, умерено размакнути, дебели и воштани. Најпре су жути, а старењем плодишта постају наранџастоцрвени.",
+      "stipe": "Дршка је 5–15 cm дуга. Дебела је 1,3–2 cm, сува, грубо уздужно влакнаста, у горњем делу црвена или наранџастожута и изразито бела према помало суженој, кореновом основи. Нема прстена ни овоја.",
+      "flesh": "Месо је дебело и воштано, испод кожице клобука жутонаранџасто, а у дршци беличасто до бледожуто. На пресеку не црни. Мирис и укус нису особити.",
+      "sporePrint": "Отисак спора је бео. Споре мере 8–11 × 4,5–5,5 µm.",
+      "habitat": "Расте на кратким, неђубреним травњацима, укључујући напасане травњаке, непоправљане ливаде и редовно кошена гробља, често у малим групама. У Европи је ливадска врста; First Nature је у деловима Северне Америке бележи углавном као шумску врсту, а неки аутори то коришћење имена сматрају нерешеним. Плодишта се јављају од августа до новембра.",
+      "uses": "First Nature врсту наводи као јестиву, али такође бележи непријатне желудачне тегобе у Сједињеним Америчким Државама и третира је као влажницу заштитног значаја коју треба оставити необрану. nahuby.sk и botany.cz називају је јестивом, али ретком, а nahuby.sk наводи да је на Словачком заштићена гљива с казном од 100 EUR по плодишту. На Црвеној листи IUCN-а оцењена је као рањива (Vulnerable), а на чешкој црвеној листи гљива као угрожена (Endangered). Овде је третирамо као нејестиву.",
+      "confusion": "Hygrocybe coccinea је мања, обично јаркије гримизна, и има глађу црвенкасту дршку без беле влакнасте основе. Hygrocybe splendidissima је типично мало мања, са дршком спљоштеном и спирално увијеном, и с клобуком који не бледи у мрљама. Hygrocybe conica има шиљастији клобук и старењем или на пресеку поцрни.",
+      "notes": "Најкориснија теренска обележја су велики, мастан гримизни клобук који бледи у мрљама, дебели, умерено размакнути воштани листићи, чврста сува влакнаста дршка са светлијом до беле кореновом основом и месо које не црни.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En stor, kraftig vaxskivling på ogödslad, tätt betad eller slagen gräsmark, ofta i små grupper. I Europa är den vida spridd men lokal, och den är en art av bevarandeintresse. Den typiska hatten är djupt blodröd till granatröd och fettig, och den kraftiga, torra, grovt fibrösa foten är röd eller orangegul upptill och tydligt blekare till vit vid den något avsmalnande, rotnande basen. När fruktkropparna åldras bleknar hattfärgen fläckvis från mitten mot orange och gulaktig ockra. Köttet svartnar inte.",
+      "cap": "Hatten är 3–10 cm bred. Den är välvd eller brett pucklig, med en oregelbunden, lätt nedböjd kant, djupt blodröd till granatröd, ofta med en gulare kant, och fettig till måttligt slemmig. Med åldern bleknar färgen gradvis, ofta fläckvis från mitten och utåt, till orange och gulaktig ockra.",
+      "hymenium": "Skivorna är urtagna fästa eller fria, måttligt glesa, tjocka och vaxartade. De är först gula och blir orangeröda när fruktkroppen åldras.",
+      "stipe": "Foten är 5–15 cm lång. Den är 1,3–2 cm tjock, torr, grovt längsfibrig, röd eller orangegul i den övre delen och tydligt vit mot den något avsmalnande, rotnande basen. Det finns ingen ring och ingen volva.",
+      "flesh": "Köttet är tjockt och vaxartat, gulorange under hatthuden och vitaktigt till blekgult i foten. Det svartnar inte vid genomskärning. Lukt och smak är inte särpräglade.",
+      "sporePrint": "Sporpulveret är vitt. Sporerna mäter 8–11 × 4,5–5,5 µm.",
+      "habitat": "Den växer i kort, ogödslad gräsmark, inklusive betade gräsmattor, ogödslade ängar och regelbundet slagna kyrkogårdar, ofta i små grupper. I Europa är den en gräsmarksart; First Nature uppger den i delar av Nordamerika främst som en skogsart, en namnanvändning som vissa författare betraktar som olöst. Den fruktifierar från augusti till november.",
+      "uses": "First Nature uppger arten som ätlig, men noterar också obehagliga magbesvär i Förenta staterna, och behandlar den som en vaxskivling av bevarandevärde som bör lämnas oplockad. nahuby.sk och botany.cz kallar den ätlig men sällsynt, och nahuby.sk nämner att den i Slovakien är en skyddad svamp med en bot på 100 EUR per fruktkropp. På IUCN:s rödlista bedöms den som sårbar (Vulnerable) och på den tjeckiska rödlistan över svampar som starkt hotad (Endangered). Här behandlas den som oätlig.",
+      "confusion": "Hygrocybe coccinea är mindre, vanligen klarare scharlakansröd, och har en slätare rödaktig fot utan den vita fibrösa basen. Hygrocybe splendidissima är typiskt något mindre, med en fot som är tillplattad och spiralvriden, och en hatt som inte bleknar i fläckar. Hygrocybe conica har en spetsigare hatt och svartnar med åldern eller vid genomskärning.",
+      "notes": "De mest hjälpsamma fältkaraktärerna är den stora, fettiga granatröda hatten som bleknar fläckvis, de tjocka, måttligt glesa vaxartade skivorna, den kraftiga torra fibrösa foten med blekare till vit rotnande bas, och köttet som inte svartnar.",
+      "names": [
+        "scharlakansvaxskivling",
+        "Scharlakansröd vaxskivling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.iucnredlist.org/species/147321720/147993340",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "scharlakansvaxing"
+    },
+    "tr": {
+      "description": "Gübrelemesiz, kısa otlatılmış veya biçilmiş çimenliklerin iri, sağlam bir higrosibesi, çoğu zaman küçük gruplar halinde. Avrupa’da yaygındır ama yerlidir ve koruma değeri olan bir türdür. Tipik şapka koyu kan kırmızısından nar kırmızısına kadar yağlımsı parlaklıktadır; kalın, kuru, kaba lifli sap üstte kırmızı veya turuncu-sarı, biraz incelmiş, kökleşen tabanda ise belirgin biçimde daha soluk, beyaza yakındır. Meyve gövdeleri yaşlandıkça şapka rengi ortadan turuncuya ve sarımsı okraya doğru lekeli solar. Et kararmaz.",
+      "cap": "Şapka 3–10 cm çapındadır. Kubbemsi veya genişçe tümseklidir, düzensiz, hafifçe aşağı kıvrık kenarlı, koyu kan kırmızısından nar kırmızısına kadar, çoğu zaman daha sarımsı kenarlı ve yağlımsı ila orta derecede sümüksüdür. Yaşlandıkça renk giderek solar, çoğu zaman ortadan dışa doğru lekeli biçimde turuncuya ve sarımsı okraya döner.",
+      "hymenium": "Lameller dar bağlı veya serbest, orta derecede seyrek, kalın ve mumsu yapıdadır. Başlangıçta sarıdır ve meyve gövdesi yaşlandıkça turuncu-kırmızıya döner.",
+      "stipe": "Sap 5–15 cm uzundur. 1,3–2 cm kalındır, kurudur, kaba boyuna liflidir, üst kısımda kırmızı veya turuncu-sarıdır ve biraz incelmiş, kökleşen tabana doğru belirgin biçimde beyazdır. Halka ve volva yoktur.",
+      "flesh": "Et kalın ve mumsudur, şapka kabuğunun altında sarı-turuncu, sapta beyazımsı ila soluk sarıdır. Kesildiğinde kararmaz. Koku ve tat belirgin değildir.",
+      "sporePrint": "Spor tozu beyazdır. Sporlar 8–11 × 4,5–5,5 µm ölçüsündedir.",
+      "habitat": "Kısa, gübrelemesiz çimenliklerde, otlatılmış çimlerde, ıslah edilmemiş çayırlarda ve düzenli biçilen mezarlıklarda, çoğu zaman küçük gruplar halinde yetişir. Avrupa’da bir çayır türüdür; First Nature onu Kuzey Amerika’nın bazı bölgelerinde esas olarak bir orman türü olarak kaydeder, bazı yazarların çözülmemiş saydığı bir ad kullanımıdır. Ağustostan kasıma kadar meyve verir.",
+      "uses": "First Nature türü yenilebilir olarak bildirir, ancak ABD’de hoş olmayan mide rahatsızlıklarını da kaydeder ve onu toplanmaması gereken, koruma değeri olan bir higrosibe olarak ele alır. nahuby.sk ve botany.cz onu yenilebilir ama nadir olarak adlandırır ve nahuby.sk Slovakya’da meyve gövdesi başına 100 EUR cezası olan korunan bir mantar olduğunu belirtir. IUCN Kırmızı Listesinde Hassas (Vulnerable), Çek mantar kırmızı listesinde ise Tehlikede (Endangered) olarak değerlendirilir. Burada yenmez olarak ele alınır.",
+      "confusion": "Hygrocybe coccinea daha küçüktür, genellikle daha parlak kıpkırmızıdadır ve beyaz lifli tabanı olmayan daha düz, kırmızımsı bir sapa sahiptir. Hygrocybe splendidissima tipik olarak biraz daha küçüktür, basık ve spiral biçimde burulmuş bir sapı ve lekeli solmayan bir şapkası vardır. Hygrocybe conica daha sivri şapkalıdır ve yaşlanınca veya kesilince kararır.",
+      "notes": "En yararlı arazi özellikleri, lekeli solan iri, yağlımsı nar kırmızısı şapka, kalın, orta derecede seyrek mumsu lameller, daha soluk ila beyaz kökleşen tabanlı kalın kuru lifli sap ve kararmaz ettir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Великий, кремезний гігроцибе невдобрених, коротко випасаних або кошених луків, часто невеликими групами. В Європі він широко поширений, але локальний і належить до видів природоохоронного значення. Типова шапинка глибокого криваво-червоного до гранатового кольору і жирнувата, а кремезна, суха, грубо волокниста ніжка у верхній частині червона або помаранчево-жовта і біля трохи звуженої, укорінювальної основи помітно блідіша до білої. З віком плодових тіл колір шапинки вицвітає плямами від центру до помаранчевого і жовтувато-вохристого. М’якуш не чорніє.",
+      "cap": "Шапинка 3–10 cm у поперечнику. Вона опукла або широко горбкувата, з нерівним, злегка загнутим униз краєм, глибокого криваво-червоного до гранатового кольору, часто з більш жовтуватим краєм, і жирнувата до помірно слизистої. З віком забарвлення поступово вицвітає, часто плямами від центру назовні, до помаранчевого і жовтувато-вохристого.",
+      "hymenium": "Пластинки прирослі вузько або вільні, помірно рідкі, товсті й воскоподібні. Спочатку вони жовті і з віком плодового тіла стають помаранчево-червоними.",
+      "stipe": "Ніжка 5–15 cm завдовжки. Вона 1,3–2 cm завтовшки, суха, грубо поздовжньо волокниста, у верхній частині червона або помаранчево-жовта і виразно біла до трохи звуженої, укорінювальної основи. Кільця і вольви немає.",
+      "flesh": "М’якуш товстий і воскоподібний, під шкіркою шапинки жовто-помаранчевий, а в ніжці білуватий до блідо-жовтого. На розрізі не чорніє. Запах і смак не характерні.",
+      "sporePrint": "Споровий порошок білий. Спори 8–11 × 4,5–5,5 µm.",
+      "habitat": "Росте на коротких невдобрених луках, зокрема на випасаних газонах, неполипшених луках і регулярно кошених цвинтарях, часто невеликими групами. В Європі це лучний вид; First Nature у частинах Північної Америки вказує його головним чином як лісовий вид, вживання назви, яке деякі автори вважають нерозв’язаним. Плодоносить з серпня по листопад.",
+      "uses": "First Nature вказує вид як їстівний, але також відзначає неприємні шлункові розлади в Сполучених Штатах і розглядає його як гігроцибе природоохоронної цінності, який не слід збирати. nahuby.sk і botany.cz називають його їстівним, але рідкісним, а nahuby.sk зазначає, що в Словаччині це охоронений гриб зі штрафом 100 EUR за плодове тіло. У Червоному списку МСОП він оцінений як уразливий (Vulnerable), а в чеському червоному списку грибів як такий, що перебуває під загрозою (Endangered). Тут його розглядають як неїстівний.",
+      "confusion": "Hygrocybe coccinea менша, зазвичай яскравіше пурпурово-червона, і має гладкішу червонувату ніжку без білої волокнистої основи. Hygrocybe splendidissima зазвичай трохи менша, зі сплющеною і спірально закрученою ніжкою та шапинкою, яка не вицвітає плямами. Hygrocybe conica має гострішу шапинку і чорніє з віком або на розрізі.",
+      "notes": "Найкорисніші польові ознаки — велика жирнувата гранатова шапинка, що вицвітає плямами, товсті помірно рідкі воскоподібні пластинки, кремезна суха волокниста ніжка з блідішою до білої укорінювальною основою і м’якуш, який не чорніє.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一种大型、粗壮的湿伞，生于未施肥、短牧或定期刈割的草地上，常成小群。它在欧洲分布广泛但局部，是一种具有保护价值的物种。典型菌盖呈深血红至深绯红、油腻，粗壮、干燥、粗纤维质的菌柄上部红色或橙黄色，在略微变细、具根状着生的基部明显较淡至白色。子实体老化时，菌盖颜色从中央向橙色和黄赭色斑驳褪色。菌肉不变黑。",
+      "cap": "菌盖宽 3–10 cm。呈半球形或宽凸镜状，边缘不规则、略向下弯，深血红至深绯红，边缘常较黄，油腻至中度黏滑。随着老化，颜色逐渐褪去，常从中央向外斑驳变为橙色和黄赭色。",
+      "hymenium": "菌褶狭生或离生，中等稀疏，厚而蜡质。初为黄色，随子实体老化变为橙红色。",
+      "stipe": "菌柄长 5–15 cm。粗 1.3–2 cm，干燥，粗纵纤维质，上部红色或橙黄色，向略微变细、具根状着生的基部明显变为白色。无菌环，也无菌托。",
+      "flesh": "菌肉厚而蜡质，菌盖表皮下方黄橙色，菌柄中近白色至淡黄。切开不变黑。气味和味道不明显。",
+      "sporePrint": "孢子印白色。孢子大小为 8–11 × 4.5–5.5 µm。",
+      "habitat": "生于短的未施肥草地，包括放牧草坪、未改良草地和定期刈割的墓地，常成小群。在欧洲它是草地物种；First Nature 还记载它在北美部分地区主要为林地物种，有些作者认为这一学名用法尚未解决。它在八月至十一月出菇。",
+      "uses": "First Nature 将本种记为可食用，但也记录了美国的不良胃部不适，并将其视为具有保护价值、不应采摘的湿伞。nahuby.sk 和 botany.cz 称之为可食用但稀少，nahuby.sk 注明在斯洛伐克它是受保护真菌，每个子实体罚款 100 EUR。它在 IUCN 红色名录中被评为易危（Vulnerable），在捷克真菌红色名录中被评为濒危（Endangered）。此处将其视为不可食用。",
+      "confusion": "Hygrocybe coccinea 较小，通常呈更鲜艳的猩红，菌柄较平滑而带红，没有白色纤维质基部。Hygrocybe splendidissima 通常略小，菌柄扁平并螺旋扭转，菌盖不呈斑驳褪色。Hygrocybe conica 菌盖更尖，随老化或切开变黑。",
+      "notes": "最有用的野外特征是大型、油腻、斑驳褪色的深绯红菌盖，厚而中等稀疏的蜡质菌褶，粗壮干燥纤维质、基部较淡至白色并具根状着生的菌柄，以及不变黑的菌肉。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2538552/vernacularNames",
+        "https://www.wikidata.org/wiki/Q42054"
+      ],
+      "label": "红湿伞"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus puniceus",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Hygrophorus puniceus",
+      "author": "(Fr.) Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Godfrinia punicea",
+      "author": "(Fr.) Herink",
+      "year": 1958,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Pseudohygrocybe punicea",
+      "author": "(Fr.) Kovalenko",
+      "year": 1988,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hygrocybe acutopunicea",
+      "author": "R. Haller Aar. & F.H. Møller",
+      "year": 1956,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 269,
+  "citation": "Führ. Pilzk. (Zerbst): 112 (1871)"
 }
 ];
