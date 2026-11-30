@@ -1333,5 +1333,14 @@ export const TAXA = {
   },
   Lacrymaria: {
     rank: "genus"
+  },
+  Clavulina: {
+    rank: "genus"
+  },
+  Tapinellaceae: {
+    rank: "family"
+  },
+  Tapinella: {
+    rank: "genus"
   }
 };

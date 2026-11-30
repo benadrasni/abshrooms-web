@@ -271643,5 +271643,2025 @@ export const CATALOG = [
   "reserved": false,
   "id": 269,
   "citation": "Führ. Pilzk. (Zerbst): 112 (1871)"
+},
+{
+  "name": "Clavulina coralloides",
+  "author": "(L.) J. Schröt.",
+  "family": "Hydnaceae",
+  "genus": "Clavulina",
+  "order": "Cantharellales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Cantharellales",
+    "Hydnaceae",
+    "Clavulina"
+  ],
+  "summary": [
+    "Cantharellales",
+    "Hydnaceae",
+    "Clavulina"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "yellow"
+  ],
+  "capFrom": 3.0,
+  "capTo": 7.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 8,
+  "fruitingTo": 12,
+  "label": {
+    "bg": "Кораловидна клавулина",
+    "cs": "kuřátečko hřebenité",
+    "da": "Kam-troldkølle",
+    "de": "Kammförmiger Korallenpilz",
+    "en": "Crested Coral",
+    "es": "hongo patas de pájaro",
+    "et": "harjakas klavuliina",
+    "fi": "korallihaarakas",
+    "fr": "Clavaire crêtée",
+    "he": "אלתית האדמה",
+    "hu": "fésűs korallgomba",
+    "it": "Clavulina crestata",
+    "ja": "カレエダタケ",
+    "lt": "Skiauterėtasis žagaris",
+    "lv": "Sekstainā vārpstene",
+    "nl": "Witte koraalzwam",
+    "no": "kamfingersopp",
+    "pl": "Goździeńczyk grzebieniasty",
+    "ro": "Laba mâței",
+    "ru": "Клавулина гребенчатая",
+    "sk": "konárovka hrebenitá",
+    "sl": "koralasta grivača",
+    "sv": "kamfingersvamp",
+    "uk": "Клавуліна гребінчаста",
+    "zh": "冠锁瑚菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Kammkoralle",
+      "Kammförmiger Ziegenbart",
+      "Kammförmiger Keulenpilz"
+    ],
+    "en": [
+      "White Coral Fungus"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Clavaire à crêtes"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "Goździeniec grzebieniasty"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Рогатик гребенчатый"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [
+      "Клавуліна коралоподібна"
+    ],
+    "zh": [
+      "珊瑚状锁瑚菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/clavulina-coralloides.php",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=114573",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=114573",
+      "https://www.nahuby.sk/atlas-hub/Clavulina-coralloides/konarovka-hrebenita/kuratecko-hrebenite/ID193",
+      "https://botany.cz/cs/clavulina-coralloides/",
+      "https://www.myko.cz/myko-atlas/Clavulina-coralloides/",
+      "https://api.gbif.org/v1/species/5249883",
+      "https://www.inaturalist.org/taxa/63260",
+      "https://www.wikidata.org/wiki/Q138027",
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Clavulina-coralloides/konarovka-hrebenita/kuratecko-hrebenite/ID193",
+      "https://botany.cz/cs/clavulina-coralloides/",
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027",
+      "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=k&typ=cz"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "id": [],
+    "it": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "ja": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "ru": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Clavulina-coralloides/konarovka-hrebenita/kuratecko-hrebenite/ID193",
+      "https://botany.cz/cs/clavulina-coralloides/",
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.inaturalist.org/taxa/63260",
+      "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=k&typ=sk"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/5249883/vernacularNames",
+      "https://www.wikidata.org/wiki/Q138027"
+    ]
+  },
+  "added": "2026-11-29",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_1.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/319748610"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_2.webp",
+      "author": "CaracalShan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/408978984"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_3.webp",
+      "author": "Paco Bergson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/179866546"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_4.webp",
+      "author": "MichellePrice_CJBG",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/143334167"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_5.webp",
+      "author": "Tobias Schönberg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/32330210"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Clavulina coralloides.jpeg (JPEG image data, 896×1200, Exif orientation upper-left, software Picasa, 172234 bytes, mtime 2026-11-29 17:52:13 CST). Copied via CopyToBox to plate/supplied_original.jpg. SHA-256 099aa0545e76708570df94e5bd506dee8ce803dc245de2c94e1ac82b419250d6. No regeneration or repainting. Anatomy accepted after the official 1600 multiply: (1) a mature white-to-cream fruitbody in leaf litter beside a woodland path, with a short stout whitish stem, irregular somewhat flattened dense branches ending in finely toothed, crested, comb-like tips; (2) a young compact pure-white fruitbody with the crested tips just forming; (3) an older cream-to-pale-ochre fruitbody with browning crested tips, and a second figure also numbered 3 showing a greying parasitized branch at the base; (4) a longitudinal section with solid white fairly brittle flesh and branches arising from a short common stem; (5) a close-up of two branch tips showing fine, sharp, fringed crests. The Gemini signature is present and clearly inset in the bottom right of the 1600 canvas (confirmed on a bottom-right crop); a centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) does not clip the signature. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48, mode weighted). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 545e33c3309a6ad99fb3895fa11492f53199bc31d9c975d66e96db705271abf5; @400 SHA-256 760d81f3aa4cd2a90e1391e39c7b45e2711a78fb1419d8578990bae9d2025253. paperPixelFraction 0.589; clippedPixelFraction 3.6197916666666664e-05; artScale 2.0. Credit: Adrian Benko (Gemini). Disclose AI art, 2.0× upscale softness, and printed figure numbers 1, 2, 3, 3, 4 and 5 visible on the supplied plate (two figures share the number 3; the prompt asked for no figure letters or numbers; the numbers were not painted out)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_1.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/319748610"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_2.webp",
+      "author": "CaracalShan",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/408978984"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_3.webp",
+      "author": "Paco Bergson",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/179866546"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_4.webp",
+      "author": "MichellePrice_CJBG",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/143334167"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Cantharellales/Hydnaceae/Clavulina_coralloides/Clavulina_coralloides_5.webp",
+      "author": "Tobias Schönberg",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/32330210"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر مرجاني صغير، أبيض إلى كريمي، شديد التفرع، في الغابات المختلطة والغابات الصنوبرية، ينمو غالباً بجانب الممرات وأحياناً أيضاً في المروج غير المسمَّدة. وهو شائع واسع الانتشار في أوروبا. أطراف الفروع مسننة بشكل حاد وشبيهة بالمشط، وهذا أوضح الصفات الميدانية. تسمر الأطراف مع التقدم في العمر، وقد تصبح الأجسام الثمرية رمادية أو سوداء حيث يهاجمها عفن طفيلي. اللحم هش وأبيض ولا يتغير لونه عند القطع.",
+      "cap": "لا توجد قبعة منفصلة. الجسم الثمري مرجان متفرع بكثافة وبشكل غير منتظم، وارتفاعه عادة 3–7 cm. الفروع مسطحة بعض الشيء وغالباً مجعدة، وتنتهي بأطراف مسننة دقيقاً وممشطة. وهو أبيض إلى كريمي، ثم يصير أوكر باهتاً، وتسمر الأطراف مع التقادم.",
+      "hymenium": "السطح الحامل للأبواغ أملس ويغطي الفروع.",
+      "stipe": "لا توجد حلقة ولا توجد فولفا. ساق قصيرة متينة مبيضّة، ارتفاعها عادة 1,5–2,5 cm، تحمل الفروع. وسمكها غالباً 0,5–1,5 cm، وفي بعض الأجسام الثمرية تكاد لا تتميز.",
+      "flesh": "اللحم مصمت وهش إلى حد ما وأبيض، ولا يتغير لونه عند القطع. الرائحة غير مميزة؛ والطعم خفيف وغير مميز، وأحياناً مر قليلاً.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ 6–9 × 6–7,5 µm، إهليلجية عريضة إلى شبه كروية، ملساء وغير نشوية.",
+      "habitat": "ينمو على الأرض، منفرداً أو في مجموعات صغيرة، في فرش الغابات النفضية والصنوبرية، في كثير من الأحيان بجانب الممرات، وأحياناً في المروج غير المسمَّدة، بما في ذلك مروج الكثبان مع الصفصاف القزم. ويُعدّ فطراً ميکوریزياً. يثمر من أغسطس إلى ديسمبر.",
+      "uses": "تذكر First Nature النوع على أنه صالح للأكل، لكنه ضئيل وعديم الطعم إلى درجة أنه لا يُجمع عادة للطعام. وتعدّه botany.cz أيضاً صالحاً للأكل. أما nahuby.sk وmyko.cz فيعاملانه على أنه غير صالح للأكل. ويُعامل هنا على أنه غير صالح للأكل.",
+      "confusion": "Clavulina cinerea رمادي رمادي بالكامل عند النضج، وله أطراف فروع أكثر كلالة. Clavulina rugosa أبيض لكنه قليل التفرع فقط، بأطراف كليلة ومجعدة بقوة. Ramariopsis kunzei أبيض، لكن له أطرافاً كليلة أو مستدقة ببساطة، من دون القمم المشطية. Artomyces pyxidatus ينمو على الخشب وله أطراف فروع تاجية، كأسية الشكل.",
+      "notes": "المرجان الصغير الأبيض إلى الكريمي بساق قصيرة وفروع مسطحة مجعدة وأطراف مسننة بشكل حاد وشبيهة بالمشط، واللحم الذي لا يتغير لونه، هي أوضح الصفات الميدانية. البقع الرمادية أو السوداء ناتجة عادة عن عفن طفيلي، وليست اللون النموذجي للفطر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка бяла до кремава, гъсто разклонена коралова гъба на смесените и иглолистните гори, често растяща край пътеки и понякога също на ненаторявани тревни площи. В Европа е честа и широко разпространена. Върховете на клонките са остро назъбени и гребеновидни, което е най-полезният теренен белег. Върховете с възрастта покафеняват, а плодните тела могат да посивеят или почернеят там, където ги напада паразитна плесен. Месото е крехко и бяло и не променя цвета си при разрез.",
+      "cap": "Отделна гугла няма. Плодното тяло е гъсто и неправилно разклонен корал, обикновено висок 3–7 cm. Клонките са донякъде сплескани и често набръчкани и завършват с дребно назъбени, гребеновидни връхчета. То е бяло до кремаво, по-късно бледоохрено, а върховете при стареене покафеняват.",
+      "hymenium": "Спороносната повърхност е гладка и покрива клонките.",
+      "stipe": "Пръстен и волва няма. Късо, здраво, белезникаво пънче, типично високо 1,5–2,5 cm, носи клонките. То често е дебело 0,5–1,5 cm, а при някои плодни тела е едва различимо.",
+      "flesh": "Месото е плътно, доста крехко и бяло и не променя цвета си при разрез. Мирисът не е характерен; вкусът е мек и нехарактерен, понякога леко горчив.",
+      "sporePrint": "Споровият прах е бял. Спорите са 6–9 × 6–7,5 µm, широко елипсоидни до почти кълбовидни, гладки и инамилоидни.",
+      "habitat": "Расте на земята, поединично или на малки групи, в постилката на широколистни и иглолистни гори, много често край пътеки и понякога на ненаторявани тревни площи, включително дюнни тревни съобщества с ниска върба. Смята се за микоризна. Плододава от август до декември.",
+      "uses": "First Nature посочва вида като годен за ядене, но толкова незначителен и безвкусен, че обикновено не се събира за храна. botany.cz също го нарича годен за ядене. nahuby.sk и myko.cz го приемат за негоден за ядене. Тук е приведен като негоден за ядене.",
+      "confusion": "Clavulina cinerea в зрялост е изцяло пепелявосива и има по-тъпи върхове на клонките. Clavulina rugosa е бяла, но само рядко разклонена, с тъпи, силно набръчкани върхове. Ramariopsis kunzei е бяла, но има тъпи или само просто заострени краища, без гребеновидните връхчета. Artomyces pyxidatus расте върху дървесина и има короновидни, чашковидни върхове на клонките.",
+      "notes": "Малкият бял до кремав корал с късо пънче, сплескани набръчкани клонки и остро назъбени, гребеновидни връхчета, както и месото, което не променя цвета си, са най-полезните теренни белези. Сивите или черни петна обикновено са следствие от паразитна плесен, а не типичният цвят на гъбата.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Кораловидна клавулина"
+    },
+    "cs": {
+      "description": "Malá, bílá až krémová, bohatě větvená koralovitá houba smíšených a jehličnatých lesů, často rostoucí podél cest a občas i na nehnojených trávnících. V Evropě je hojná a široce rozšířená. Konce větví jsou ostře zubaté a hřebínkovité, což je nejužitečnější terénní znak. Konce s věkem hnědnou a plodnice mohou šednout nebo černat tam, kde je napadne parazitická plíseň. Dužnina je křehká a bílá a po řezu nemění barvu.",
+      "cap": "Samostatný klobouk chybí. Plodnice je hustě a nepravidelně větvený korál, obvykle 3–7 cm vysoký. Větve jsou poněkud zploštělé a často svraskalé a končí jemně zubatými, hřebínkovitými špičkami. Je bílá až krémová, později bledě okrová, přičemž konce při stárnutí hnědnou.",
+      "hymenium": "Výtrusorodý povrch je hladký a pokrývá větve.",
+      "stipe": "Prsten ani pochva nejsou přítomny. Krátký, statný, bělavý třeň, typicky 1,5–2,5 cm vysoký, nese větve. Často je 0,5–1,5 cm tlustý a u některých plodnic je stěží zřetelný.",
+      "flesh": "Dužnina je plná, poměrně křehká a bílá a po řezu nemění barvu. Vůně není výrazná; chuť je mírná a nevýrazná, někdy slabě hořká.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy měří 6–9 × 6–7,5 µm, jsou široce elipsoidní až téměř kulovité, hladké a inamyloidní.",
+      "habitat": "Roste na zemi, jednotlivě nebo v malých skupinkách, v opadu listnatých a jehličnatých lesů, velmi často podél cest a občas na nehnojených trávnících, včetně dunových trávníků s vrbou plazivou. Považuje se za mykorhizní. Fruktifikuje od srpna do prosince.",
+      "uses": "First Nature uvádí druh jako jedlý, ale tak nepodstatný a bez chuti, že se k jídlu obvykle nesbírá. botany.cz jej rovněž označuje jako jedlý. nahuby.sk a myko.cz jej považují za nejedlý. Zde je veden jako nejedlý.",
+      "confusion": "Clavulina cinerea je v dospělosti celá popelavě šedá a má tupější konce větví. Clavulina rugosa je bílá, ale jen řídce větvená, s tupými, silně svraskalými konci. Ramariopsis kunzei je bílá, avšak má tupé nebo jen jednoduše zašpičatělé konce, bez hřebínkovitých špiček. Artomyces pyxidatus roste na dřevě a má korunovité, pohárkovité konce větví.",
+      "notes": "Malý bílý až krémový korál s krátkým třeněm, zploštělými svraskalými větvemi a ostře zubatými, hřebínkovitými špičkami a dužnina, která nemění barvu, jsou nejužitečnější terénní znaky. Šedé nebo černé skvrny jsou obvykle následkem parazitické plísně, nikoli typickou barvou houby.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Clavulina-coralloides/konarovka-hrebenita/kuratecko-hrebenite/ID193",
+        "https://botany.cz/cs/clavulina-coralloides/",
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027",
+        "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=k&typ=cz"
+      ],
+      "label": "kuřátečko hřebenité"
+    },
+    "da": {
+      "description": "En lille, hvid til cremefarvet, rigt forgrenet koralsvamp i blandskov og nåleskov, der ofte vokser langs stier og lejlighedsvis også på ugødet græsland. I Europa er den almindelig og vidt udbredt. Grenenes spidser er skarpt tandede og kamformede, hvilket er det mest nyttige feltkendetegn. Spidserne brunfarves med alderen, og frugtlegemerne kan blive grå eller sorte, hvor de angribes af en parasitisk skimmel. Kødet er skørt og hvidt og skifter ikke farve ved gennemskæring.",
+      "cap": "Der er ingen særskilt hat. Frugtlegemet er et tæt og uregelmæssigt forgrenet koral, sædvanligvis 3–7 cm højt. Grenene er noget fladtrykte og ofte rynkede og ender i fint tandede, kamformede spidser. Den er hvid til cremefarvet, senere blegokker, idet spidserne brunfarves med alderen.",
+      "hymenium": "Den sporebærende overflade er glat og dækker grenene.",
+      "stipe": "Der er hverken ring eller skede. En kort, kraftig, hvidlig stok, typisk 1,5–2,5 cm høj, bærer grenene. Den er ofte 0,5–1,5 cm tyk, og hos nogle frugtlegemer er den næppe tydelig.",
+      "flesh": "Kødet er fast, ret skørt og hvidt og skifter ikke farve ved gennemskæring. Lugten er ikke karakteristisk; smagen er mild og ikke karakteristisk, undertiden lidt bitter.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne måler 6–9 × 6–7,5 µm, er bredt ellipsoide til næsten kugleformede, glatte og inamyloide.",
+      "habitat": "Den vokser på jorden, enkeltvis eller i små grupper, i strøelsen i løv- og nåleskov, meget ofte langs stier, og lejlighedsvis på ugødet græsland, herunder klitgræsland med dværgpil. Den anses for at være mykorrhizadannende. Den fruktificerer fra august til december.",
+      "uses": "First Nature angiver arten som spiselig, men så ubetydelig og smagløs, at den almindeligvis ikke indsamles til mad. botany.cz kalder den også spiselig. nahuby.sk og myko.cz behandler den som uspiselig. Her føres den som uspiselig.",
+      "confusion": "Clavulina cinerea er i moden tilstand helt askegra og har stumpere grenspidser. Clavulina rugosa er hvid, men kun spredt forgrenet, med stumpe, stærkt rynkede spidser. Ramariopsis kunzei er hvid, men har stumpe eller blot enkelt tilspidsede ender, uden de kamformede spidser. Artomyces pyxidatus vokser på ved og har kroneformede, bægeragtige grenspidser.",
+      "notes": "Den lille hvide til cremefarvede koral med kort stok, fladtrykte rynkede grene og skarpt tandede, kamformede spidser, samt kødet der ikke skifter farve, er de mest nyttige feltkendetegn. Grå eller sorte pletter er sædvanligvis resultatet af en parasitisk skimmel, ikke svampens typiske farve.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "Kam-troldkølle"
+    },
+    "de": {
+      "description": "Ein kleiner, weißer bis cremefarbener, reich verzweigter Korallenpilz der Misch- und Nadelwälder, der oft neben Wegen und gelegentlich auch auf ungedüngtem Grasland wächst. In Europa ist er häufig und weit verbreitet. Die Astspitzen sind scharf gezähnt und kammartig, was das hilfreichste Freilandmerkmal ist. Die Spitzen bräunen mit dem Alter, und die Fruchtkörper können grau oder schwarz werden, wo sie von einem parasitischen Schimmel befallen sind. Das Fleisch ist brüchig und weiß und verändert beim Anschnitt die Farbe nicht.",
+      "cap": "Einen gesonderten Hut gibt es nicht. Der Fruchtkörper ist eine dicht und unregelmäßig verzweigte Koralle, gewöhnlich 3–7 cm hoch. Die Äste sind etwas abgeflacht und oft runzelig und enden in fein gezähnten, kammartigen Spitzen. Er ist weiß bis cremefarben, später blass ocker, wobei die Spitzen mit dem Alter bräunen.",
+      "hymenium": "Die sporentragende Oberfläche ist glatt und überzieht die Äste.",
+      "stipe": "Es gibt weder einen Ring noch eine Volva. Ein kurzer, kräftiger, weißlicher Stiel, typischerweise 1,5–2,5 cm hoch, trägt die Äste. Er ist oft 0,5–1,5 cm dick und bei manchen Fruchtkörpern kaum abgesetzt.",
+      "flesh": "Das Fleisch ist fest, ziemlich brüchig und weiß und verändert beim Anschnitt die Farbe nicht. Der Geruch ist unauffällig; der Geschmack ist mild und unauffällig, manchmal leicht bitter.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen messen 6–9 × 6–7,5 µm, sind breit ellipsoid bis fast kugelig, glatt und inamyloid.",
+      "habitat": "Er wächst auf dem Boden, einzeln oder in kleinen Gruppen, in der Streu von Laub- und Nadelwäldern, sehr oft neben Wegen und gelegentlich auf ungedüngtem Grasland, einschließlich Dünenrasen mit Zwergweide. Er gilt als mykorrhizisch. Er fruktifiziert von August bis Dezember.",
+      "uses": "First Nature gibt die Art als essbar an, aber so unbedeutend und fade, dass sie in der Regel nicht als Speisepilz gesammelt wird. botany.cz bezeichnet sie ebenfalls als essbar. nahuby.sk und myko.cz behandeln sie als ungenießbar. Hier wird sie als ungenießbar geführt.",
+      "confusion": "Clavulina cinerea ist im Reifezustand durchgehend aschgrau und hat stumpfere Astspitzen. Clavulina rugosa ist weiß, aber nur spärlich verzweigt, mit stumpfen, stark runzeligen Spitzen. Ramariopsis kunzei ist weiß, hat aber stumpfe oder nur einfach zugespitzte Enden, ohne die kammartigen Spitzen. Artomyces pyxidatus wächst auf Holz und hat kronenförmige, becherartige Astspitzen.",
+      "notes": "Die kleine weiße bis cremefarbene Koralle mit kurzem Stiel, abgeflachten runzeligen Ästen und scharf gezähnten, kammartigen Spitzen sowie das Fleisch, das die Farbe nicht ändert, sind die hilfreichsten Freilandmerkmale. Graue oder schwarze Flecken sind gewöhnlich die Folge eines parasitischen Schimmels, nicht die typische Farbe des Pilzes.",
+      "names": [
+        "Kammkoralle",
+        "Kammförmiger Ziegenbart",
+        "Kammförmiger Keulenpilz"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Kammförmiger Korallenpilz"
+    },
+    "en": {
+      "description": "A small, white to cream, much-branched coral fungus of mixed and coniferous woodland, often growing beside paths, and occasionally in unimproved grassland. It is common and widespread in Europe. The branch tips are sharply toothed and comb-like, which is the most helpful field character. The tips brown with age, and fruitbodies may turn grey or black where they are attacked by a parasitic mould. The flesh is brittle and white and does not change colour when cut.",
+      "cap": "There is no separate cap. The fruitbody is a densely and irregularly branched coral, usually 3–7 cm tall. The branches are somewhat flattened and often wrinkled, and end in finely toothed, crested, comb-like tips. It is white to cream, becoming pale ochre, with the tips browning as it ages.",
+      "hymenium": "The spore-bearing surface is smooth and covers the branches.",
+      "stipe": "There is no ring and no volva. A short, stout, whitish stem, typically 1.5–2.5 cm tall, supports the branches. It is often 0.5–1.5 cm thick, and in some fruitbodies is barely distinct.",
+      "flesh": "The flesh is solid, fairly brittle and white, and does not change colour when cut. The odour is not distinctive; the taste is mild and not distinctive, sometimes slightly bitter.",
+      "sporePrint": "The spore print is white. The spores are 6–9 × 6–7.5 µm, broadly ellipsoidal to subspherical, smooth and inamyloid.",
+      "habitat": "It grows on the ground, singly or in small groups, in the litter of deciduous and coniferous woodland, very often beside paths, and occasionally in unimproved grassland, including dune grassland with dwarf willow. It is considered mycorrhizal. It fruits from August to December.",
+      "uses": "First Nature reports the species as edible but so insubstantial and insipid that it is not generally collected for food. botany.cz also calls it edible. nahuby.sk and myko.cz treat it as inedible. It is treated here as inedible.",
+      "confusion": "Clavulina cinerea is ash-grey throughout when mature, with blunter branch tips. Clavulina rugosa is white but only sparsely branched, with blunt, strongly wrinkled tips. Ramariopsis kunzei is white but has blunt or simply pointed tips, without the comb-like crests. Artomyces pyxidatus grows on wood and has crown-like, cup-shaped branch tips.",
+      "notes": "The small white to cream coral with a short stem, flattened wrinkled branches, and sharply toothed, comb-like tips, and the flesh that does not change colour, are the most helpful field characters. Grey or black patches are usually the result of a parasitic mould, not the typical colour of the fungus.",
+      "names": [
+        "White Coral Fungus"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/clavulina-coralloides.php",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=114573",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=114573",
+        "https://www.nahuby.sk/atlas-hub/Clavulina-coralloides/konarovka-hrebenita/kuratecko-hrebenite/ID193",
+        "https://botany.cz/cs/clavulina-coralloides/",
+        "https://www.myko.cz/myko-atlas/Clavulina-coralloides/",
+        "https://api.gbif.org/v1/species/5249883",
+        "https://www.inaturalist.org/taxa/63260",
+        "https://www.wikidata.org/wiki/Q138027",
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "Crested Coral"
+    },
+    "es": {
+      "description": "Un pequeño hongo coralino blanco o crema, muy ramificado, de bosques mixtos y de coníferas, que crece a menudo junto a los senderos y a veces también en pastizales no fertilizados. Es común y está ampliamente extendido en Europa. Los ápices de las ramas son agudamente dentados y pectinados, lo que constituye el carácter de campo más útil. Los ápices se vuelven pardos con la edad, y los cuerpos fructíferos pueden volverse grises o negros donde los ataca un moho parásito. La carne es quebradiza y blanca y no cambia de color al cortarla.",
+      "cap": "No hay un sombrero separado. El cuerpo fructífero es un coral densa e irregularmente ramificado, generalmente de 3–7 cm de altura. Las ramas están algo aplastadas y a menudo arrugadas, y terminan en ápices finamente dentados, crestados y pectinados. Es blanco o crema, y se vuelve ocráceo pálido, con los ápices que se vuelven pardos al envejecer.",
+      "hymenium": "La superficie esporífera es lisa y cubre las ramas.",
+      "stipe": "No hay anillo ni volva. Un pie corto, robusto y blanquecino, típicamente de 1,5–2,5 cm de altura, sostiene las ramas. A menudo tiene 0,5–1,5 cm de grosor y en algunos cuerpos fructíferos apenas se distingue.",
+      "flesh": "La carne es maciza, bastante quebradiza y blanca, y no cambia de color al cortarla. El olor no es distintivo; el sabor es suave y poco distintivo, a veces ligeramente amargo.",
+      "sporePrint": "La esporada es blanca. Las esporas miden 6–9 × 6–7,5 µm, son ampliamente elipsoidales a subsféricas, lisas e inamiloides.",
+      "habitat": "Crece en el suelo, de forma aislada o en pequeños grupos, en la hojarasca de bosques caducifolios y de coníferas, muy a menudo junto a los senderos, y a veces en pastizales no fertilizados, incluidos los pastizales dunares con sauce enano. Se considera micorrícico. Fructifica de agosto a diciembre.",
+      "uses": "First Nature indica la especie como comestible, pero tan insubstancial e insípida que generalmente no se recolecta para la mesa. botany.cz también la considera comestible. nahuby.sk y myko.cz la tratan como no comestible. Aquí se considera no comestible.",
+      "confusion": "Clavulina cinerea es de color gris ceniza en su totalidad cuando está maduro, con ápices de las ramas más romos. Clavulina rugosa es blanco pero solo escasamente ramificado, con ápices romos y fuertemente arrugados. Ramariopsis kunzei es blanco, pero tiene extremos romos o simplemente puntiagudos, sin las crestas pectinadas. Artomyces pyxidatus crece sobre madera y tiene ápices de las ramas en forma de corona y de copa.",
+      "notes": "El pequeño coral blanco o crema con un pie corto, ramas aplastadas y arrugadas y ápices agudamente dentados y pectinados, y la carne que no cambia de color, son los caracteres de campo más útiles. Las manchas grises o negras suelen ser el resultado de un moho parásito, no el color típico del hongo.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "hongo patas de pájaro"
+    },
+    "et": {
+      "description": "Väike, valge kuni kreemjas, rohkelt harunenud korallsien segametsades ja okasmetsades, mis kasvab sageli radade ääres ja vahel ka väetamata rohumaadel. Euroopas on ta sage ja laialt levinud. Harude tipud on teravalt hambunud ja kamjataolised, mis on kõige kasulikum välimustunnus. Tipud pruunistuvad vananedes ning viljakehad võivad halliks või mustaks muutuda seal, kus neid ründab parasiitne hallitus. Liha on rabe ja valge ning lõikamisel värvi ei muuda.",
+      "cap": "Eraldi kübarat ei ole. Viljakeha on tihedalt ja ebakorrapäraselt harunenud korall, tavaliselt 3–7 cm kõrge. Harud on mõnevõrra lapikud ja sageli kortsulised ning lõpevad peenelt hambunud, kamjataoliste tippudega. Ta on valge kuni kreemjas, hiljem kahvatookerjas, tipud pruunistuvad vananedes.",
+      "hymenium": "Eoseid kandev pind on sile ja katab harusid.",
+      "stipe": "Rõngast ega tupe ei ole. Lühike, jässakas, valkjas jalg, tüüpiliselt 1,5–2,5 cm kõrge, kannab harusid. Ta on sageli 0,5–1,5 cm paksune ja mõnel viljakehal vaevu eristatav.",
+      "flesh": "Liha on täisseene, üsna rabe ja valge ning lõikamisel värvi ei muuda. Lõhn ei ole iseloomulik; maitse on leebe ja ebaiseloomulik, vahel kergelt kibe.",
+      "sporePrint": "Eospulber on valge. Eosed on 6–9 × 6–7,5 µm, laielt ellipsoidse kuni peaaegu keraja kujuga, siledad ja inamüloidsed.",
+      "habitat": "Ta kasvab maapinnal, üksikult või väikeste rühmadena, leht- ja okasmetsade varises, väga sageli radade ääres ning vahel väetamata rohumaadel, sealhulgas luitemurudel kääbuspajuga. Teda peetakse mükoriisseks. Ta viljub augustist detsembrini.",
+      "uses": "First Nature märgib liiki söödavaks, kuid nii tühiseks ja maitsetuks, et teda toiduks tavaliselt ei koguta. botany.cz nimetab teda samuti söödavaks. nahuby.sk ja myko.cz käsitlevad teda mittesöödavana. Siin on ta kantud mittesöödavana.",
+      "confusion": "Clavulina cinerea on küpsena üleni tuhkhall ning tema harude tipud on nürimad. Clavulina rugosa on valge, kuid ainult hõredalt harunenud, nüritud, tugevalt kortsuliste tippudega. Ramariopsis kunzei on valge, kuid tema tipud on nüriad või vaid lihtsalt teravnenud, ilma kamjataoliste otsteta. Artomyces pyxidatus kasvab puidul ning tal on kroonjad, karikjad harude tipud.",
+      "notes": "Väike valge kuni kreemjas korall lühikese jalaga, lapikute kortsuliste harude ja teravalt hambunud, kamjataoliste tippudega ning liha, mis värvi ei muuda, on kõige kasulikumad välimustunnused. Hallid või mustad laigud on tavaliselt parasiitse hallituse tagajärg, mitte seene tüüpiline värvus.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "harjakas klavuliina"
+    },
+    "fa": {
+      "description": "قارچ مرجانی کوچک، سفید تا کرم، بسیار شاخه‌شاخه، جنگل‌های آمیخته و سوزنی‌برگ که اغلب کنار مسیرها و گاه نیز در چمنزارهای کودنداده می‌روید. در اروپا رایج و گسترده است. نوک شاخه‌ها تیز‌دندانه‌دار و شانه‌مانند است و این مفیدترین نشانه صحرایی است. نوک‌ها با افزایش سن قهوه‌ای می‌شوند و اندام‌های بارده ممکن است در جایی که کپک انگلی به آن‌ها حمله می‌کند خاکستری یا سیاه شوند. گوشت شکننده و سفید است و هنگام برش رنگ عوض نمی‌کند.",
+      "cap": "کلاهک جداگانه‌ای وجود ندارد. اندام بارده مرجانی متراکم و نامنظم‌شاخه است و معمولاً ۳–۷ cm بلندی دارد. شاخه‌ها اندکی پهن و اغلب چروکیده‌اند و به نوک‌های ریزدندانه‌دار، تاج‌دار و شانه‌مانند ختم می‌شوند. سفید تا کرم است، سپس اخرایی کمرنگ می‌شود و نوک‌ها با پیر شدن قهوه‌ای می‌گردند.",
+      "hymenium": "سطح حامل هاگ صاف است و شاخه‌ها را می‌پوشاند.",
+      "stipe": "حلقه و ولوا وجود ندارد. ساقه‌ای کوتاه، ستبر و سفیدفام، معمولاً با بلندی ۱,۵–۲,۵ cm، شاخه‌ها را نگاه می‌دارد. اغلب ۰,۵–۱,۵ cm ضخامت دارد و در برخی اندام‌های بارده به سختی متمایز است.",
+      "flesh": "گوشت توپر، نسبتاً شکننده و سفید است و هنگام برش رنگ عوض نمی‌کند. بو مشخص نیست؛ طعم ملایم و نامشخص است و گاه کمی تلخ.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها ۶–۹ × ۶–۷,۵ µm هستند، پهن‌بیضوی تا تقریباً کروی، صاف و غیرانشاسته‌ای.",
+      "habitat": "روی زمین می‌روید، منفرد یا در گروه‌های کوچک، در بستربرگ جنگل‌های پهن‌برگ و سوزنی‌برگ، بسیار اغلب کنار مسیرها، و گاه در چمنزارهای کودنداده، از جمله چمنزارهای تپه‌شنی با بید کوتاه. میکوریزی دانسته می‌شود. از اوت تا دسامبر میوه می‌دهد.",
+      "uses": "First Nature این گونه را خوراکی می‌داند، اما چنان کم‌مایه و بی‌طعم که معمولاً برای خوراک گردآوری نمی‌شود. botany.cz نیز آن را خوراکی می‌خواند. nahuby.sk و myko.cz آن را غیرخوراکی می‌دانند. در اینجا غیرخوراکی قلمداد شده است.",
+      "confusion": "Clavulina cinerea در بلوغ سرتاسر خاکستری خاکسترگون است و نوک شاخه‌های کندتری دارد. Clavulina rugosa سفید است اما تنها به‌ندرت شاخه می‌دهد و نوک‌هایی کند و به‌شدت چروکیده دارد. Ramariopsis kunzei سفید است، اما نوک‌هایی کند یا تنها ساده و تیز دارد، بدون تاج‌های شانه‌مانند. Artomyces pyxidatus روی چوب می‌روید و نوک شاخه‌هایی تاج‌مانند و کاسه‌ای دارد.",
+      "notes": "مرجانی کوچک سفید تا کرم با ساقه کوتاه، شاخه‌های پهن و چروکیده و نوک‌های تیز‌دندانه‌دار و شانه‌مانند، و گوشتی که رنگ عوض نمی‌کند، مفیدترین نشانه‌های صحرایی‌اند. لکه‌های خاکستری یا سیاه معمولاً نتیجه کپک انگلی‌اند، نه رنگ типичный قارچ.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni, valkoinen tai kermanvärinen, runsaasti haarova korallisieni sekametsissä ja havumetsissä; se kasvaa usein polkujen varsilla ja toisinaan myös lannoittamattomilla nurmilla. Euroopassa se on yleinen ja laajalle levinnyt. Haarojen kärjet ovat terävästi hampaiset ja harjamaiset, mikä on hyödyllisin tuntomerkki maastossa. Kärjet ruskettuvat iän myötä, ja itiöemät voivat harmaantua tai mustua siellä, missä loissieni on iskenyt niihin. Malto on haurasta ja valkoista eikä muuta väriään leikkauksessa.",
+      "cap": "Erillistä lakkia ei ole. Itiöemä on tiheästi ja epäsäännöllisesti haarova koralli, yleensä 3–7 cm korkea. Haarojen lavat ovat jonkin verran litistyneitä ja usein ryppyisiä, ja ne päättyvät hienosti hampaisiin, harjamaisiin kärkiin. Se on valkoinen tai kermanvärinen, myöhemmin vaaleanokra, ja kärjet ruskettuvat vanhetessa.",
+      "hymenium": "Itiöitä tuottava pinta on sileä ja peittää haarat.",
+      "stipe": "Rengasta eikä tuppea ole. Lyhyt, tukeva, vaalea jalka, tyypillisesti 1,5–2,5 cm korkea, kannattelee haaroja. Se on usein 0,5–1,5 cm paksu, ja joissakin itiöemissä se erottuu hädin tuskin.",
+      "flesh": "Malto on kiinteää, melko haurasta ja valkoista eikä muuta väriään leikkauksessa. Tuoksu ei ole erottuva; maku on mieto eikä erottuva, joskus hieman kitkerä.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat 6–9 × 6–7,5 µm, leveän ellipsoideja tai lähes pallomaisia, sileitä ja inamyloideja.",
+      "habitat": "Se kasvaa maassa, yksittäin tai pieninä ryhminä, lehti- ja havumetsien karikkeessa, hyvin usein polkujen varsilla ja toisinaan lannoittamattomilla nurmilla, myös dyyniniityillä, joilla kasvaa vaivaispajua. Sitä pidetään mykorritsasienenä. Se itiöi elokuusta joulukuuhun.",
+      "uses": "First Nature pitää lajia syötävänä, mutta niin vähäisenä ja mauttomana, ettei sitä yleensä kerätä ruoaksi. botany.cz kutsuu sitä myös syötäväksi. nahuby.sk ja myko.cz pitävät sitä syömäkelvottomana. Tässä se merkitään syömäkelvottomaksi.",
+      "confusion": "Clavulina cinerea on kypsänä kauttaaltaan tuhkanharmaa, ja sen haarojen kärjet ovat tylpempiä. Clavulina rugosa on valkoinen mutta vain harvaan haarova, ja sen kärjet ovat tylpät ja voimakkaasti ryppyiset. Ramariopsis kunzei on valkoinen, mutta sen kärjet ovat tylpät tai vain yksinkertaisesti suipenneet, ilman harjamaisia päitä. Artomyces pyxidatus kasvaa puulla, ja sen haarojen kärjet ovat kruunumaisia ja kuppimaisia.",
+      "notes": "Pieni valkoinen tai kermanvärinen koralli, jolla on lyhyt jalka, litistyneet ryppyiset haarat ja terävästi hampaiset, harjamaiset kärjet, sekä malto, joka ei muuta väriään, ovat hyödyllisimmät tuntomerkit maastossa. Harmaat tai mustat laikku ovat loissienen aiheuttamia, eivät sienen tyypillistä väriä.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "korallihaarakas"
+    },
+    "fr": {
+      "description": "Un petit champignon coralloïde blanc à crème, très ramifié, des bois mixtes et des forêts de conifères, poussant souvent le long des sentiers et parfois aussi dans les pelouses non fertilisées. Il est commun et largement répandu en Europe. Les extrémités des rameaux sont nettement dentées et pectinées, ce qui constitue le caractère de terrain le plus utile. Les extrémités brunissent avec l'âge, et les sporophores peuvent devenir gris ou noirs là où une moisissure parasite les attaque. La chair est cassante et blanche et ne change pas de couleur à la coupe.",
+      "cap": "Il n'y a pas de chapeau distinct. Le sporophore est un corail densément et irrégulièrement ramifié, habituellement haut de 3–7 cm. Les rameaux sont un peu aplatis et souvent ridés, et se terminent par des extrémités finement dentées, crêtées et pectinées. Il est blanc à crème, devenant ocre pâle, les extrémités brunissant en vieillissant.",
+      "hymenium": "La surface sporifère est lisse et recouvre les rameaux.",
+      "stipe": "Il n'y a ni anneau ni volve. Un pied court, robuste, blanchâtre, typiquement haut de 1,5–2,5 cm, porte les rameaux. Il est souvent épais de 0,5–1,5 cm, et chez certains sporophores il est à peine distinct.",
+      "flesh": "La chair est pleine, assez cassante et blanche, et ne change pas de couleur à la coupe. L'odeur n'est pas caractéristique ; la saveur est douce et peu caractéristique, parfois légèrement amère.",
+      "sporePrint": "La sporée est blanche. Les spores mesurent 6–9 × 6–7,5 µm, sont largement ellipsoïdes à subsphériques, lisses et inamyloïdes.",
+      "habitat": "Il pousse sur le sol, isolément ou par petits groupes, dans la litière des forêts feuillues et de conifères, très souvent le long des sentiers, et parfois dans les pelouses non fertilisées, y compris les pelouses dunaires à saule nain. Il est considéré comme mycorhizien. Il fructifie d'août à décembre.",
+      "uses": "First Nature signale l'espèce comme comestible, mais si peu consistante et si fade qu'elle n'est généralement pas récoltée pour la table. botany.cz la dit également comestible. nahuby.sk et myko.cz la traitent comme non comestible. Elle est ici considérée comme non comestible.",
+      "confusion": "Clavulina cinerea est entièrement gris cendré à maturité, avec des extrémités de rameaux plus émoussées. Clavulina rugosa est blanche mais seulement peu ramifiée, avec des extrémités émoussées et fortement ridées. Ramariopsis kunzei est blanche, mais a des extrémités émoussées ou simplement aiguës, sans les crêtes pectinées. Artomyces pyxidatus pousse sur le bois et a des extrémités de rameaux en couronne, en forme de coupe.",
+      "notes": "Le petit corail blanc à crème à pied court, aux rameaux aplatis et ridés et aux extrémités nettement dentées et pectinées, ainsi que la chair qui ne change pas de couleur, sont les caractères de terrain les plus utiles. Les taches grises ou noires sont généralement le résultat d'une moisissure parasite, et non la couleur typique du champignon.",
+      "names": [
+        "Clavaire à crêtes"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Clavaire crêtée"
+    },
+    "he": {
+      "description": "פטריית אלמוג קטנה, לבנה עד שמנת, מסועפת מאוד, של חורשים מעורבים ויערות מחטניים, הגדלה לעיתים קרובות לצדי שבילים ולעיתים גם בשטחי עשב שאינם מדושנים. באירופה היא שכיחה ונפוצה. קצות הענפים משוננים בחדות ודמויי מסרק, וזה הסימן השדה השימושי ביותר. הקצות משחימים עם הגיל, וגופי הפרי עשויים להאפיר או להשחיר במקומות שבהם תוקפת אותם עובש טפיל. הבשר שביר ולבן ואינו משנה צבע בחיתוך.",
+      "cap": "אין כובע נפרד. גוף הפרי הוא אלמוג מסועף בצפיפות ובאופן בלתי סדיר, בדרך כלל בגובה 3–7 cm. הענפים מעט שטוחים ולעיתים קרובות מקומטים, ומסתיימים בקצוות משוננים דק, בעלי ציצה ודמויי מסרק. הוא לבן עד שמנת, אחר כך אוקרה חיוור, והקצות משחימים בהזדקנות.",
+      "hymenium": "פני השטח נושאי הנבגים חלקים ומכסים את הענפים.",
+      "stipe": "אין טבעת ואין וולווה. רגל קצרה, איתנה ולבנבנה, בדרך כלל בגובה 1,5–2,5 cm, נושאת את הענפים. עובייה לעיתים קרובות 0,5–1,5 cm, ובחלק מגופי הפרי היא כמעט אינה ניכרת.",
+      "flesh": "הבשר מוצק, שביר למדי ולבן, ואינו משנה צבע בחיתוך. הריח אינו אופייני; הטעם עדין ואינו אופייני, ולעיתים מעט מר.",
+      "sporePrint": "אבקת הנבגים לבנה. הנבגים הם 6–9 × 6–7,5 µm, אליפסואידיים רחבים עד כמעט כדוריים, חלקים ואינם עמילואידיים.",
+      "habitat": "היא גדלה על הקרקע, ביחידות או בקבוצות קטנות, ברקבובית של יערות נשירים ומחטניים, לעיתים קרובות מאוד לצדי שבילים, ולעיתים בשטחי עשב שאינם מדושנים, לרבות עשבוני חולות עם ערבה ננסית. היא נחשבת מיקוריזית. היא מניבה מאוגוסט עד דצמבר.",
+      "uses": "First Nature מדווח על המין כראוי למאכל, אך כה דל וחסר טעם עד שבדרך כלל אינו נאסף למזון. גם botany.cz מכנה אותו ראוי למאכל. nahuby.sk ו-myko.cz מתייחסים אליו כבלתי ראוי למאכל. כאן הוא מטופל כבלתי ראוי למאכל.",
+      "confusion": "Clavulina cinerea אפרפר-אפר לכל אורכו בהבשלה, עם קצות ענפים קהים יותר. Clavulina rugosa לבנה אך מסועפת בדלילות בלבד, עם קצוות קהים ומקומטים מאוד. Ramariopsis kunzei לבנה, אך יש לה קצוות קהים או מחודדים בפשטות, בלי הציציות דמויות המסרק. Artomyces pyxidatus גדל על עץ ויש לו קצות ענפים דמויי כתר, בצורת גביע.",
+      "notes": "אלמוג קטן לבן עד שמנת עם רגל קצרה, ענפים שטוחים ומקומטים וקצוות משוננים בחדות ודמויי מסרק, וכן הבשר שאינו משנה צבע, הם סימני השדה השימושיים ביותר. כתמים אפורים או שחורים הם בדרך כלל תוצאה של עובש טפיל, לא הצבע הטיפוסי של הפטרייה.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "אלתית האדמה"
+    },
+    "hi": {
+      "description": "मिश्रित और शंकुधारी वनों की एक छोटी, सफ़ेद से क्रीम, बहुत शाखित मूंगा कवक, जो अक्सर रास्तों के किनारे और कभी-कभी अउर्वरित घासभूमि में भी उगती है। यूरोप में यह सामान्य और व्यापक है। शाखाओं के सिरे तीक्ष्ण दाँतेदार और कंघी जैसे होते हैं, और यही सबसे उपयोगी क्षेत्र चिह्न है। सिरे उम्र के साथ भूरे हो जाते हैं, और जहाँ परजीवी फफूंद आक्रमण करती है वहाँ फलन-काय भूरे या काले पड़ सकते हैं। गूदा भुरभुरा और सफ़ेद है और काटने पर रंग नहीं बदलता।",
+      "cap": "कोई अलग टोपी नहीं होती। फलन-काय घना और अनियमित शाखित मूंगा है, आमतौर पर 3–7 cm ऊँचा। शाखाएँ कुछ चपटी और अक्सर झुर्रीदार होती हैं, और बारीक दाँतेदार, कलगीदार, कंघी जैसे सिरों पर समाप्त होती हैं। यह सफ़ेद से क्रीम है, बाद में फीका गेरुआ, और सिरे उम्र के साथ भूरे होते हैं।",
+      "hymenium": "बीजाणु-धारक सतह चिकनी है और शाखाओं को ढकती है।",
+      "stipe": "न तो वलय है और न वोल्वा। एक छोटा, मोटा, सफ़ेद डंठल, आमतौर पर 1.5–2.5 cm ऊँचा, शाखाओं को सहारा देता है। यह अक्सर 0.5–1.5 cm मोटा होता है, और कुछ फलन-कायों में मुश्किल से दिखाई देता है।",
+      "flesh": "गूदा ठोस, काफी भुरभुरा और सफ़ेद है, और काटने पर रंग नहीं बदलता। गंध विशिष्ट नहीं है; स्वाद मृदु और अविशिष्ट है, कभी-कभी थोड़ा कड़वा।",
+      "sporePrint": "बीजाणु-छाप सफ़ेद है। बीजाणु 6–9 × 6–7.5 µm हैं, चौड़े दीर्घवृत्ताकार से लगभग गोलाकार, चिकने और अनामाइलॉइड।",
+      "habitat": "यह भूमि पर उगती है, अकेली या छोटे समूहों में, पर्णपाती और शंकुधारी वनों की पत्ती-आस्तर में, बहुत अक्सर रास्तों के किनारे, और कभी-कभी अउर्वरित घासभूमि में, बौने विलो वाली टिब्बा घासभूमि सहित। इसे कवकमूल माना जाता है। यह अगस्त से दिसंबर तक फलती है।",
+      "uses": "First Nature इस जाति को खाद्य बताती है, पर इतनी तुच्छ और स्वादहीन कि इसे आमतौर पर भोजन के लिए नहीं तोड़ा जाता। botany.cz भी इसे खाद्य कहती है। nahuby.sk और myko.cz इसे अखाद्य मानते हैं। यहाँ इसे अखाद्य माना गया है।",
+      "confusion": "Clavulina cinerea परिपक्व होने पर पूरी तरह राख-धूसर होती है, और उसकी शाखाओं के सिरे अधिक कुंठित होते हैं। Clavulina rugosa सफ़ेद है पर केवल विरल शाखित, कुंठित, बहुत झुर्रीदार सिरों के साथ। Ramariopsis kunzei सफ़ेद है, पर उसके सिरे कुंठित या केवल साधारण नुकीले होते हैं, कंघी जैसी कलगियों के बिना। Artomyces pyxidatus काष्ठ पर उगती है और उसकी शाखाओं के सिरे मुकुट जैसे, प्याले के आकार के होते हैं।",
+      "notes": "छोटे डंठल वाला छोटा सफ़ेद से क्रीम मूंगा, चपटी झुर्रीदार शाखाएँ और तीक्ष्ण दाँतेदार, कंघी जैसे सिरे, तथा वह गूदा जो रंग नहीं बदलता, सबसे उपयोगी क्षेत्र चिह्न हैं। धूसर या काले धब्बे आमतौर पर परजीवी फफूंद का परिणाम हैं, कवक का सामान्य रंग नहीं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala, bijela do krem, gusto razgranata koralna gljiva mješovitih i crnogoričnih šuma, često uz staze, a ponekad i na negnojenim travnjacima. U Europi je česta i široko rasprostranjena. Vrhovi ogranaka su oštro nazubljeni i češljasti, što je najpouzdanije terensko obilježje. Vrhovi s dobi smeđe, a plodišta mogu posivjeti ili pocrnjeti tamo gdje ih napadne parazitska plijesan. Meso je lomljivo i bijelo i pri presjeku ne mijenja boju.",
+      "cap": "Odvojeni klobuk nije razvijen. Plodište je gusto i nepravilno razgranat koralj, obično visok 3–7 cm. Ogranci su donekle spljošteni i često naborani te završavaju sitno nazubljenim, češljastim vrhovima. Bijelo je do krem, kasnije blijedo okrasto, a vrhovi sa starenjem smeđe.",
+      "hymenium": "Površina koja nosi spore glatka je i prekriva ogranke.",
+      "stipe": "Prstena i ovoja nema. Kratak, čvrst, bjelkast stručak, tipično visok 1,5–2,5 cm, nosi ogranke. Često je debeo 0,5–1,5 cm, a u nekim plodištima jedva je izražen.",
+      "flesh": "Meso je puno, prilično lomljivo i bijelo i pri presjeku ne mijenja boju. Miris nije karakterističan; okus je blag i nekarakterističan, ponekad malo gorak.",
+      "sporePrint": "Otisak spora bijel je. Spore mjere 6–9 × 6–7,5 µm, široko su elipsoidne do gotovo kuglaste, glatke i inamiloidne.",
+      "habitat": "Raste na tlu, pojedinačno ili u malim skupinama, u listincu listopadne i crnogorične šume, vrlo često uz staze, a ponekad na negnojenim travnjacima, uključujući dinijske travnjake s niskom vrbom. Smatra se mikoriznom vrstom. Plodišta se pojavljuju od kolovoza do prosinca.",
+      "uses": "First Nature vrstu navodi kao jestivu, ali tako neznatnu i bez okusa da se za jelo obično ne bere. botany.cz je također označuje kao jestivu. nahuby.sk i myko.cz tretiraju je kao nejestivu. Ovdje je navedena kao nejestiva.",
+      "confusion": "Clavulina cinerea u zrelosti je cijela pepeljastosiva i ima tuplje vrhove ogranaka. Clavulina rugosa bijela je, ali samo rijetko razgranata, s tupim, jako naboranim vrhovima. Ramariopsis kunzei bijela je, no ima tupe ili samo jednostavno zašiljene vrhove, bez češljastih vrhova. Artomyces pyxidatus raste na drvu i ima krunaste, čašaste vrhove ogranaka.",
+      "notes": "Mali bijeli do krem koralj s kratkim stručkom, spljoštenim naboranim ograncima i oštro nazubljenim, češljastim vrhovima te meso koje ne mijenja boju najpouzdanija su terenska obilježja. Sive ili crne pjege obično su posljedica parazitske plijesni, a ne tipična boja gljive.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis termetű, fehér vagy krémszínű, sűrűn ágas korallgomba elegyes és fenyves erdőkben, gyakran ösvények mentén, néha trágyázatlan gyepeken is. Európában gyakori és széles körben elterjedt. Az ágak csúcsa élesen fogazott és fésűs, ez a leghasznosabb terepi bélyeg. A csúcsok korral barnulnak, a termőtestek pedig szürkévé vagy feketévé válhatnak ott, ahol parazita penész támadja meg őket. A hús törékeny és fehér, vágásra nem változtatja a színét.",
+      "cap": "Különálló kalapja nincs. A termőtest sűrűn és szabálytalanul ágas korall, általában 3–7 cm magas. Az ágak némileg lapítottak és gyakran ráncosak, és finoman fogazott, taréjos, fésűs csúcsokban végződnek. Fehér vagy krémszínű, később halvány okkersárga, a csúcsok öregedéssel barnulnak.",
+      "hymenium": "A spóratermő felszín sima, és bevonja az ágakat.",
+      "stipe": "Nincs gallér és nincs bocskor. Rövid, zömök, fehéres tönk, jellemzően 1,5–2,5 cm magas, tartja az ágakat. Gyakran 0,5–1,5 cm vastag, és egyes termőtesteken alig különül el.",
+      "flesh": "A hús tömör, meglehetősen törékeny és fehér, vágásra nem változtatja a színét. A szaga nem jellegzetes; az íze enyhe és nem jellegzetes, néha kissé kesernyés.",
+      "sporePrint": "A spórapor fehér. A spórák 6–9 × 6–7,5 µm-esek, szélesen ellipszoidok vagy csaknem gömbölyűek, simák és inamiloidok.",
+      "habitat": "A talajon nő, magánosan vagy kis csoportokban, lomblevelű és fenyves erdők avarjában, nagyon gyakran ösvények mentén, és néha trágyázatlan gyepeken, ideértve a törpe füzes buckagyepet is. Mikorrhizásnak tartják. Augusztustól decemberig terem.",
+      "uses": "A First Nature ehetőnek mondja a fajt, de annyira jelentéktelennek és ízetlennek, hogy általában nem gyűjtik étkezésre. A botany.cz szintén ehetőnek nevezi. A nahuby.sk és a myko.cz ehetetlennek kezeli. Itt ehetetlenként szerepel.",
+      "confusion": "A Clavulina cinerea éretten végig hamuszürke, és tompább ágcsúcsai vannak. A Clavulina rugosa fehér, de csak ritkásan ágas, tompa, erősen ráncos csúcsokkal. A Ramariopsis kunzei fehér, de tompa vagy csupán egyszerűen hegyes végű, fésűs taréjok nélkül. Az Artomyces pyxidatus fán nő, és koronás, csésze alakú ágcsúcsai vannak.",
+      "notes": "A kis fehér vagy krémszínű korall rövid tönkkel, lapított ráncos ágakkal és élesen fogazott, fésűs csúcsokkal, valamint a színt nem változtató hús a leghasznosabb terepi bélyegek. A szürke vagy fekete foltok általában parazita penész következményei, nem a gomba tipikus színe.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "fésűs korallgomba"
+    },
+    "id": {
+      "description": "Jamur karang kecil, putih hingga krem, sangat bercabang, di hutan campuran dan hutan konifer, yang sering tumbuh di tepi jalur dan kadang juga di padang rumput yang tidak dipupuk. Di Eropa jamur ini umum dan tersebar luas. Ujung cabang bergerigi tajam dan berbentuk sisir, dan itu adalah ciri lapangan yang paling berguna. Ujung-ujungnya mengcokelat seiring usia, dan tubuh buah dapat menjadi abu-abu atau hitam di tempat yang diserang jamur parasit. Dagingnya rapuh dan putih serta tidak berubah warna ketika dipotong.",
+      "cap": "Tidak ada tudung yang terpisah. Tubuh buah adalah karang yang bercabang rapat dan tidak teratur, biasanya setinggi 3–7 cm. Cabang-cabangnya agak pipih dan sering berkerut, dan berakhir pada ujung bergerigi halus, berjambul, dan berbentuk sisir. Warnanya putih hingga krem, kemudian menjadi oker pucat, dengan ujung yang mengcokelat seiring usia.",
+      "hymenium": "Permukaan penghasil spora licin dan menutupi cabang-cabang.",
+      "stipe": "Tidak ada cincin dan tidak ada volva. Tangkai pendek, kokoh, keputihan, biasanya setinggi 1,5–2,5 cm, menopang cabang-cabang. Tangkai sering tebal 0,5–1,5 cm, dan pada beberapa tubuh buah hampir tidak nyata.",
+      "flesh": "Dagingnya padat, cukup rapuh dan putih, serta tidak berubah warna ketika dipotong. Bau tidak khas; rasa lembut dan tidak khas, kadang sedikit pahit.",
+      "sporePrint": "Cetakan spora berwarna putih. Spora berukuran 6–9 × 6–7,5 µm, elipsoid lebar hingga hampir bulat, licin, dan inamiloid.",
+      "habitat": "Tumbuh di tanah, soliter atau dalam kelompok kecil, pada seresah hutan daun dan hutan konifer, sangat sering di tepi jalur, dan kadang di padang rumput yang tidak dipupuk, termasuk padang rumput gumuk dengan willow kerdil. Dianggap mikoriza. Berbuah dari Agustus hingga Desember.",
+      "uses": "First Nature menyebutkan spesies ini sebagai dapat dimakan, tetapi begitu tidak berarti dan hambar sehingga biasanya tidak dipungut untuk makanan. botany.cz juga menyebutnya dapat dimakan. nahuby.sk dan myko.cz memperlakukannya sebagai tidak dapat dimakan. Di sini ia diperlakukan sebagai tidak dapat dimakan.",
+      "confusion": "Clavulina cinerea seluruhnya berwarna abu-abu abu ketika matang, dengan ujung cabang yang lebih tumpul. Clavulina rugosa berwarna putih tetapi hanya jarang bercabang, dengan ujung tumpul yang sangat berkerut. Ramariopsis kunzei berwarna putih, tetapi memiliki ujung tumpul atau hanya runcing sederhana, tanpa jambul berbentuk sisir. Artomyces pyxidatus tumbuh pada kayu dan memiliki ujung cabang berbentuk mahkota dan seperti cawan.",
+      "notes": "Karang kecil putih hingga krem dengan tangkai pendek, cabang pipih berkerut, dan ujung bergerigi tajam berbentuk sisir, serta daging yang tidak berubah warna, adalah ciri lapangan yang paling berguna. Berkas abu-abu atau hitam biasanya akibat jamur parasit, bukan warna khas jamur ini.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo fungo coralloide bianco o crema, molto ramificato, dei boschi misti e di conifere, che cresce spesso lungo i sentieri e talvolta anche in prati non fertilizzati. È comune e ampiamente diffuso in Europa. Le estremità dei rami sono acutamente dentate e pettinate, il che costituisce il carattere di campo più utile. Le estremità imbruniscono con l'età, e i corpi fruttiferi possono diventare grigi o neri dove sono attaccati da una muffa parassita. La carne è fragile e bianca e non cambia colore al taglio.",
+      "cap": "Non c'è un cappello distinto. Il corpo fruttifero è un corallo densamente e irregolarmente ramificato, di solito alto 3–7 cm. I rami sono alquanto appiattiti e spesso rugosi, e terminano in estremità finemente dentate, crestato-pettinate. È bianco o crema, diventando ocra pallido, con le estremità che imbruniscono invecchiando.",
+      "hymenium": "La superficie sporifera è liscia e riveste i rami.",
+      "stipe": "Non ci sono anello né volva. Un gambo corto, tozzo e biancastro, tipicamente alto 1,5–2,5 cm, sostiene i rami. È spesso 0,5–1,5 cm, e in alcuni corpi fruttiferi è appena distinto.",
+      "flesh": "La carne è compatta, piuttosto fragile e bianca, e non cambia colore al taglio. L'odore non è distintivo; il sapore è mite e poco distintivo, talvolta lievemente amaro.",
+      "sporePrint": "La sporata è bianca. Le spore misurano 6–9 × 6–7,5 µm, sono largamente ellissoidali o subsferiche, lisce e inamiloidi.",
+      "habitat": "Cresce sul terreno, isolato o in piccoli gruppi, nella lettiera di boschi latifoglie e di conifere, molto spesso lungo i sentieri, e talvolta in prati non fertilizzati, compresi i prati dunali con salice nano. È considerato micorrizico. Fruttifica da agosto a dicembre.",
+      "uses": "First Nature indica la specie come commestibile, ma così inconsistente e insipida che generalmente non viene raccolta a scopo alimentare. botany.cz la considera anch'essa commestibile. nahuby.sk e myko.cz la trattano come non commestibile. Qui è considerata non commestibile.",
+      "confusion": "Clavulina cinerea a maturità è interamente grigio cinerino, con estremità dei rami più ottuse. Clavulina rugosa è bianca ma solo scarsamente ramificata, con estremità ottuse e fortemente rugose. Ramariopsis kunzei è bianca, ma ha estremità ottuse o semplicemente appuntite, senza le creste pettinate. Artomyces pyxidatus cresce sul legno e ha estremità dei rami a corona, a forma di coppa.",
+      "notes": "Il piccolo corallo bianco o crema con un gambo corto, rami appiattiti e rugosi ed estremità acutamente dentate e pettinate, e la carne che non cambia colore, sono i caratteri di campo più utili. Le macchie grigie o nere sono di solito il risultato di una muffa parassita, non il colore tipico del fungo.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "Clavulina crestata"
+    },
+    "ja": {
+      "description": "混交林および針葉樹林に生じる小型で白〜クリーム色の、よく分枝するサンゴ状菌で、しばしば道端に、時には無施肥の草地にも生じる。ヨーロッパでは普通で広く分布する。枝先は鋭く歯状で櫛状になり、これが最も有用な野外形質である。先端は老化とともに褐変し、寄生性のカビに侵された部分では子実体が灰色または黒色になることがある。肉はもろく白色で、切断しても変色しない。",
+      "cap": "独立した傘はない。子実体は密に不規則に分枝するサンゴ状で、通常高さは 3–7 cm。枝はやや扁平でしばしばしわがあり、細かく歯状の、鶏冠状で櫛状の先端に終わる。白〜クリーム色で、のちに淡い黄土色となり、先端は老化とともに褐変する。",
+      "hymenium": "胞子を生じる表面は滑らかで、枝をおおう。",
+      "stipe": "つばもつぼもない。短く太く、白みを帯びた柄が枝を支え、高さは通常 1.5–2.5 cm。太さはしばしば 0.5–1.5 cm で、一部の子実体ではほとんど目立たない。",
+      "flesh": "肉は充実し、かなりもろく白色で、切断しても変色しない。においには特徴がなく、味は穏やかで特徴に乏しく、時にやや苦い。",
+      "sporePrint": "胞子紋は白色。胞子は 6–9 × 6–7.5 µm、広楕円形〜ほぼ球形、平滑で非アミロイド。",
+      "habitat": "地上に単生または小群をなして生じ、広葉樹林および針葉樹林の落葉中、ごくしばしば道端、時には無施肥の草地、矮性ヤナギを伴う砂丘草地にも見られる。菌根菌とみなされる。子実体は八月から十二月に生じる。",
+      "uses": "First Nature はこの種を食用とするが、あまりに貧弱で味がなく、通常は食用に採取されないと記す。botany.cz も食用とする。nahuby.sk と myko.cz は食用に適さないとする。ここでは食用に適さないものとして扱う。",
+      "confusion": "Clavulina cinerea は成熟すると全体が灰白色で、枝先はより鈍い。Clavulina rugosa は白いが分枝は乏しく、鈍く強くしわのある先端をもつ。Ramariopsis kunzei は白いが、先端は鈍いか単純に尖るのみで、櫛状の鶏冠はない。Artomyces pyxidatus は木材上に生じ、枝先は冠状で杯形である。",
+      "notes": "短い柄、扁平でしわのある枝、鋭く歯状の櫛状先端をもつ小型の白〜クリーム色のサンゴ状菌と、変色しない肉が、最も有用な野外形質である。灰色または黒色の斑は通常、寄生性のカビの結果であり、本菌の典型的な色ではない。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "カレエダタケ"
+    },
+    "ko": {
+      "description": "혼효림과 침엽수림의 작고 흰색 내지 크림색이며 많이 가지 치는 산호 모양 버섯으로, 흔히 길가에서, 때로는 비료를 주지 않은 풀밭에서도 자란다. 유럽에서는 흔하고 널리 분포한다. 가지 끝은 날카롭게 톱니지고 빗살 모양이며, 이것이 가장 유용한 야외 형질이다. 끝은 나이가 들며 갈색으로 변하고, 기생 곰팡이의 공격을 받은 곳에서는 자실체가 회색이나 검은색으로 변할 수 있다. 살은 부서지기 쉽고 흰색이며 잘라도 색이 변하지 않는다.",
+      "cap": "별도의 갓은 없다. 자실체는 빽빽하고 불규칙하게 가지 치는 산호 모양이며, 보통 높이 3–7 cm이다. 가지는 다소 납작하고 흔히 주름지며, 잘게 톱니진 볏 모양의 빗살형 끝으로 끝난다. 흰색 내지 크림색이고 나중에 옅은 황토색이 되며, 끝은 늙으면서 갈색으로 변한다.",
+      "hymenium": "포자를 내는 표면은 매끈하며 가지를 덮는다.",
+      "stipe": "테와 대주머니는 없다. 짧고 튼튼한 흰빛 대가 가지를 받치며, 높이는 보통 1.5–2.5 cm이다. 굵기는 흔히 0.5–1.5 cm이며, 일부 자실체에서는 거의 뚜렷하지 않다.",
+      "flesh": "살은 속이 차 있고 꽤 부서지기 쉬우며 흰색이고, 잘라도 색이 변하지 않는다. 냄새는 뚜렷하지 않고, 맛은 온화하고 뚜렷하지 않으며 때로는 약간 쓰다.",
+      "sporePrint": "포자무늬는 흰색이다. 포자는 6–9 × 6–7.5 µm이며, 넓은 타원형 내지 거의 구형이고, 매끈하며 비전분성이다.",
+      "habitat": "땅 위에 홑으로 또는 작은 무리를 이루어, 활엽수림과 침엽수림의 낙엽층에서, 매우 흔히 길가에서, 그리고 때로는 비료를 주지 않은 풀밭, 왜버들이 있는 사구 초지를 포함하여 자란다. 균근성으로 여겨진다. 자실체는 팔월부터 십이월까지 나온다.",
+      "uses": "First Nature는 이 종을 식용이라고 하지만, 너무 보잘것없고 맛없어서 보통은 식용으로 채집하지 않는다고 적는다. botany.cz도 식용이라고 한다. nahuby.sk와 myko.cz는 식용 불가로 다룬다. 여기서는 식용 불가로 취급한다.",
+      "confusion": "Clavulina cinerea는 성숙하면 전체가 회백색이며 가지 끝이 더 무디다. Clavulina rugosa는 흰색이지만 가지가 드물고, 무디고 강하게 주름진 끝을 갖는다. Ramariopsis kunzei는 흰색이지만 끝이 무디거나 단순히 뾰족할 뿐, 빗살 모양의 볏은 없다. Artomyces pyxidatus는 나무 위에서 자라며 가지 끝이 왕관 모양의 잔 형태이다.",
+      "notes": "짧은 대, 납작하고 주름진 가지, 날카롭게 톱니진 빗살형 끝을 지닌 작은 흰색 내지 크림색 산호 모양 버섯과 색이 변하지 않는 살이 가장 유용한 야외 형질이다. 회색 또는 검은색 반점은 보통 기생 곰팡이의 결과이며, 이 버섯의 전형적인 색이 아니다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Nedidelis, baltas iki kreminis, gausiai šakotas koralinis grybas mišriuose ir spygliuočių miškuose, dažnai augantis prie takų ir kartais ir netręštose pievose. Europoje jis dažnas ir plačiai paplitęs. Šakelių viršūnės yra aštriai dantytos ir šukinės, ir tai naudingiausias požymis gamtoje. Viršūnės su amžiumi paruduoja, o vaisiakūniai gali papilkti ar pajuosti ten, kur juos puola parazitinis pelėsis. Minkštimas yra trapus ir baltas ir perpjovus spalvos nekeičia.",
+      "cap": "Atskiros kepurėlės nėra. Vaisiakūnis yra tankiai ir netaisyklingai šakotas koralas, paprastai 3–7 cm aukščio. Šakelės yra kiek suplotos ir dažnai raukšlėtos ir baigiasi smulkiai dantytomis, skiauterėtomis, šukinėmis viršūnėmis. Jis baltas iki kreminis, vėliau blankiai ochrinis, o viršūnės senstant paruduoja.",
+      "hymenium": "Sporas nešantis paviršius yra lygus ir dengia šakeles.",
+      "stipe": "Žiedo ir makšties nėra. Trumpas, tvirtas, balkšvas kotas, paprastai 1,5–2,5 cm aukščio, laiko šakeles. Jis dažnai yra 0,5–1,5 cm storio, o kai kuriuose vaisiakūniuose vos įžiūrimas.",
+      "flesh": "Minkštimas yra kietas, gana trapus ir baltas ir perpjovus spalvos nekeičia. Kvapas nėra būdingas; skonis švelnus ir nebūdingas, kartais truputį kartus.",
+      "sporePrint": "Sporų milteliai balti. Sporos yra 6–9 × 6–7,5 µm, plačiai elipsoidinės iki beveik rutuliškų, lygios ir inamiloidinės.",
+      "habitat": "Auga ant žemės, pavieniui arba nedidelėmis grupėmis, lapuočių ir spygliuočių miškų paklotėje, labai dažnai prie takų ir kartais netręštose pievose, taip pat kopų pievose su žemaūge gluosniu. Laikomas mikoriziniu. Vaisiakūniai pasirodo nuo rugpjūčio iki gruodžio.",
+      "uses": "First Nature nurodo rūšį kaip valgoma, bet tokią nereikšmingą ir beskonę, kad maistui ji paprastai nerenkama. botany.cz ją taip pat vadina valgoma. nahuby.sk ir myko.cz ją laiko nevalgoma. Čia ji pateikiama kaip nevalgoma.",
+      "confusion": "Clavulina cinerea subrendusi visame vaisiakūnyje yra pelenų pilkumo ir turi bukesnes šakelių viršūnes. Clavulina rugosa yra balta, bet tik retai šakota, su bukomis, stipriai raukšlėtomis viršūnėmis. Ramariopsis kunzei yra balta, bet turi bukas ar tik paprastai smailas viršūnes, be šukinių skiaučių. Artomyces pyxidatus auga ant medienos ir turi vainiko pavidalo, taurelės pavidalo šakelių viršūnes.",
+      "notes": "Nedidelis baltas iki kreminis koralas su trumpu kotu, suplotomis raukšlėtomis šakelėmis ir aštriai dantytomis, šukinėmis viršūnėmis bei minkštimas, kuris nekeičia spalvos, yra naudingiausi požymiai gamtoje. Pilkos ar juodos dėmės paprastai yra parazitinio pelėsio pasekmė, o ne tipinė grybo spalva.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Skiauterėtasis žagaris"
+    },
+    "lv": {
+      "description": "Neliela, balta līdz krēmkrāsas, bagātīgi zarota koraļļsēne jauktos un skujkoku mežos, kas bieži aug taku malās un dažkārt arī nemēslotās pļavās. Eiropā tā ir bieži sastopama un plaši izplatīta. Zaru gali ir asi zobaini un ķemmveida, un tas ir visnoderīgākā pazīme dabā. Gali ar vecumu brūnē, un augļķermeņi var kļūt pelēki vai melni tur, kur tos uzbrūk parazītiska pelējuma sēne. Mīkstums ir trausls un balts un griezumā nemaina krāsu.",
+      "cap": "Atsevišķas cepurītes nav. Augļķermenis ir blīvi un neregulāri zarots korallis, parasti 3–7 cm augsts. Zari ir nedaudz saplacināti un bieži krokaini un beidzas ar sīki zobainiem, cekulainiem, ķemmveida galiem. Tas ir balts līdz krēmkrāsas, vēlāk gaiši okera, un gali novecojot brūnē.",
+      "hymenium": "Spores nesošā virsma ir gluda un klāj zarus.",
+      "stipe": "Nav ne gredzena, ne maksts. Īss, resns, bālganīgs kātiņš, tipiski 1,5–2,5 cm augsts, nes zarus. Tas bieži ir 0,5–1,5 cm biezs, un dažos augļķermeņos tik tikko atšķirams.",
+      "flesh": "Mīkstums ir blīvs, diezgan trausls un balts un griezumā nemaina krāsu. Smarža nav raksturīga; garša ir maiga un neraksturīga, dažkārt viegli rūgta.",
+      "sporePrint": "Sporu pūderis ir balts. Sporas ir 6–9 × 6–7,5 µm, plati elipsoidālas līdz gandrīz lodveida, gludas un inamiloidas.",
+      "habitat": "Tā aug uz zemes, pa vienai vai nelielās grupās, lapu un skujkoku mežu zemsegā, ļoti bieži taku malās un dažkārt nemēslotās pļavās, arī kāpu pļavās ar zemā vītolu. Tā tiek uzskatīta par mikorizas sēni. Augļķermeņi parādās no augusta līdz decembrim.",
+      "uses": "First Nature norāda sugu kā ēdamu, bet tik nenozīmīgu un bezgaršīgu, ka pārtikai to parasti nevāc. botany.cz to arī dēvē par ēdamu. nahuby.sk un myko.cz to uzskata par neēdamu. Šeit tā ir uzskatīta par neēdamu.",
+      "confusion": "Clavulina cinerea nobriedusi visā augļķermenī ir pelnu pelēka un tai ir strupāki zaru gali. Clavulina rugosa ir balta, bet tikai sparīgi zarota, ar strupiem, stipri krokainiem galiem. Ramariopsis kunzei ir balta, bet tās gali ir strupi vai tikai vienkārši smailināti, bez ķemmveida cekuliem. Artomyces pyxidatus aug uz koksnes un tās zaru gali ir vainagveida, kausveida.",
+      "notes": "Nelielais baltais līdz krēmkrāsas korallis ar īsu kātiņu, saplacinātiem krokainiem zariem un asi zobainiem, ķemmveida galiem, kā arī mīkstums, kas nemaina krāsu, ir visnoderīgākās pazīmes dabā. Pelēkie vai melnie plankumi parasti ir parazītiskas pelējuma sēnes sekas, nevis sēnes tipiskā krāsa.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "Sekstainā vārpstene"
+    },
+    "nl": {
+      "description": "Een kleine, witte tot romige, rijk vertakte koraalzwam van gemengde en naaldbossen, die vaak langs paden groeit en soms ook in onbemest grasland. In Europa is hij algemeen en wijdverbreid. De topjes van de takken zijn scherp getand en kamvormig, wat het nuttigste veldkenmerk is. De topjes worden met de leeftijd bruin, en de vruchtlichamen kunnen grijs of zwart worden waar ze door een parasitaire schimmel worden aangetast. Het vlees is bros en wit en verandert bij doorsnijden niet van kleur.",
+      "cap": "Er is geen afzonderlijke hoed. Het vruchtlichaam is een dicht en onregelmatig vertakt koraal, gewoonlijk 3–7 cm hoog. De takken zijn enigszins afgeplat en vaak gerimpeld, en eindigen in fijn getande, kamvormige topjes. Hij is wit tot romig, later bleek oker, waarbij de topjes met het ouder worden bruin worden.",
+      "hymenium": "Het sporenoppervlak is glad en bedekt de takken.",
+      "stipe": "Er is geen ring en geen volva. Een korte, stevige, witachtige steel, typisch 1,5–2,5 cm hoog, draagt de takken. Hij is vaak 0,5–1,5 cm dik, en bij sommige vruchtlichamen nauwelijks afgescheiden.",
+      "flesh": "Het vlees is vast, vrij bros en wit, en verandert bij doorsnijden niet van kleur. De geur is niet kenmerkend; de smaak is mild en niet kenmerkend, soms licht bitter.",
+      "sporePrint": "De sporenafdruk is wit. De sporen meten 6–9 × 6–7,5 µm, zijn breed ellipsoïd tot bijna bolvormig, glad en inamyloïd.",
+      "habitat": "Hij groeit op de grond, alleen of in kleine groepjes, in het strooisel van loof- en naaldbossen, zeer vaak langs paden, en soms in onbemest grasland, waaronder duingrasland met kruipwilg. Hij wordt als mycorrhizavormend beschouwd. Hij vrucht van augustus tot december.",
+      "uses": "First Nature vermeldt de soort als eetbaar, maar zo onaanzienlijk en smakeloos dat hij gewoonlijk niet als voedsel wordt verzameld. botany.cz noemt hem eveneens eetbaar. nahuby.sk en myko.cz behandelen hem als oneetbaar. Hier wordt hij als oneetbaar behandeld.",
+      "confusion": "Clavulina cinerea is in rijpe toestand geheel asgrauw en heeft stompere taktopjes. Clavulina rugosa is wit maar slechts spaarzaam vertakt, met stompe, sterk gerimpelde topjes. Ramariopsis kunzei is wit, maar heeft stompe of slechts eenvoudig toegespitste uiteinden, zonder de kamvormige topjes. Artomyces pyxidatus groeit op hout en heeft kroonvormige, bekerachtige taktopjes.",
+      "notes": "Het kleine witte tot romige koraal met een korte steel, afgeplatte gerimpelde takken en scherp getande, kamvormige topjes, en het vlees dat niet van kleur verandert, zijn de nuttigste veldkenmerken. Grijze of zwarte vlekken zijn gewoonlijk het gevolg van een parasitaire schimmel, niet de typische kleur van de zwam.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Witte koraalzwam"
+    },
+    "no": {
+      "description": "En liten, hvit til kremfarget, rikt greinet korallsopp i blandingsskog og barskog, som ofte vokser langs stier og av og til også på ugjødslet grasmark. I Europa er den vanlig og vidt utbredt. Greinspissene er skarpt tannete og kamformede, noe som er det mest nyttige feltkjennetegnet. Spissene brunfarges med alderen, og fruktlegemene kan bli grå eller svarte der de angripes av en parasitisk mugg. Kjøttet er sprøtt og hvitt og skifter ikke farge ved gjennomskjæring.",
+      "cap": "Det finnes ingen egen hatt. Fruktlegemet er et tett og uregelmessig greinet korall, vanligvis 3–7 cm høyt. Grenene er noe avflatet og ofte rynkete og ender i fint tannete, kamformede spisser. Den er hvit til kremfarget, senere blekoker, og spissene brunfarges med alderen.",
+      "hymenium": "Den sporedannende overflaten er glatt og dekker grenene.",
+      "stipe": "Det er verken ring eller slire. En kort, kraftig, hvitaktig stilk, typisk 1,5–2,5 cm høy, bærer grenene. Den er ofte 0,5–1,5 cm tykk, og hos noen fruktlegemer er den knapt tydelig.",
+      "flesh": "Kjøttet er fast, ganske sprøtt og hvitt og skifter ikke farge ved gjennomskjæring. Lukten er ikke karakteristisk; smaken er mild og ikke karakteristisk, av og til litt bitter.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene måler 6–9 × 6–7,5 µm, er bredt ellipsoide til nesten kuleformede, glatte og inamyloide.",
+      "habitat": "Den vokser på bakken, enkeltvis eller i små grupper, i strøet i løv- og barskog, svært ofte langs stier, og av og til på ugjødslet grasmark, herunder dynemark med dvergpil. Den anses som mykorrhizadannende. Den fruktifiserer fra august til desember.",
+      "uses": "First Nature oppgir arten som spiselig, men så ubetydelig og smakløs at den vanligvis ikke samles til mat. botany.cz kaller den også spiselig. nahuby.sk og myko.cz behandler den som uspiselig. Her føres den som uspiselig.",
+      "confusion": "Clavulina cinerea er i moden tilstand helt askegra og har stumpere greinspisser. Clavulina rugosa er hvit, men bare sparsomt greinet, med stumpe, sterkt rynkete spisser. Ramariopsis kunzei er hvit, men har stumpe eller bare enkelt tilspissede ender, uten de kamformede spissene. Artomyces pyxidatus vokser på ved og har kroneformede, begerlignende greinspisser.",
+      "notes": "Den lille hvite til kremfargede korallen med kort stilk, avflatede rynkete greiner og skarpt tannete, kamformede spisser, samt kjøttet som ikke skifter farge, er de mest nyttige feltkjennetegnene. Grå eller svarte flekker er vanligvis resultatet av en parasitisk mugg, ikke soppens typiske farge.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "kamfingersopp"
+    },
+    "pl": {
+      "description": "Mały, biały do kremowego, silnie rozgałęziony grzyb koralowaty lasów mieszanych i iglastych, często rosnący przy ścieżkach, a niekiedy także na nieużyźnianych murawach. W Europie jest pospolity i szeroko rozprzestrzeniony. Końce gałązek są ostro ząbkowane i grzebykowate, co stanowi najpewniejszą cechę terenową. Końce z wiekiem brązowieją, a owocniki mogą szarzeć lub czernieć tam, gdzie atakuje je pasożytnicza pleśń. Miąższ jest kruchy i biały i nie zmienia barwy po przekrojeniu.",
+      "cap": "Osobny kapelusz nie występuje. Owocnik to gęsto i nieregularnie rozgałęziony koral, zwykle o wysokości 3–7 cm. Gałązki są nieco spłaszczone i często pomarszczone, a kończą się drobno ząbkowanymi, grzebykowatymi wierzchołkami. Jest biały do kremowego, później bladoochrowy, a końce z wiekiem brązowieją.",
+      "hymenium": "Powierzchnia zarodnikonośna jest gładka i pokrywa gałązki.",
+      "stipe": "Pierścienia ani pochwy nie ma. Krótki, tęgi, białawy trzon, typowo o wysokości 1,5–2,5 cm, podtrzymuje gałązki. Często ma grubość 0,5–1,5 cm, a u niektórych owocników jest ledwie wyraźny.",
+      "flesh": "Miąższ jest pełny, dość kruchy i biały i nie zmienia barwy po przekrojeniu. Zapach nie jest charakterystyczny; smak jest łagodny i niecharakterystyczny, czasem lekko gorzki.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki mają wymiary 6–9 × 6–7,5 µm, są szeroko elipsoidalne do prawie kulistych, gładkie i nieamyloidalne.",
+      "habitat": "Rośnie na ziemi, pojedynczo lub w małych grupach, w ściółce lasów liściastych i iglastych, bardzo często przy ścieżkach, a niekiedy na nieużyźnianych murawach, w tym na murawach wydmowych z wierzbą płożącą. Uważany jest za gatunek mikoryzowy. Owocniki pojawiają się od sierpnia do grudnia.",
+      "uses": "First Nature podaje gatunek jako jadalny, ale tak nieistotny i bez smaku, że zwykle nie jest zbierany do jedzenia. botany.cz również określa go jako jadalny. nahuby.sk i myko.cz traktują go jako niejadalny. Tutaj jest ujęty jako niejadalny.",
+      "confusion": "Clavulina cinerea jest w dojrzałości cała popielatoszara i ma tepsze końce gałązek. Clavulina rugosa jest biała, ale tylko rzadko rozgałęziona, z tępymi, silnie pomarszczonymi końcami. Ramariopsis kunzei jest biała, lecz ma tępe lub tylko prosto zaostrzone końce, bez grzebykowatych wierzchołków. Artomyces pyxidatus rośnie na drewnie i ma koronkowate, kielichowate końce gałązek.",
+      "notes": "Mały biały do kremowego koral z krótkim trzonem, spłaszczonymi pomarszczonymi gałązkami i ostro ząbkowanymi, grzebykowatymi wierzchołkami oraz miąższ, który nie zmienia barwy, to najpewniejsze cechy terenowe. Szare lub czarne plamy są zwykle skutkiem pasożytniczej pleśni, a nie typową barwą grzyba.",
+      "names": [
+        "Goździeniec grzebieniasty"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Goździeńczyk grzebieniasty"
+    },
+    "pt": {
+      "description": "Um pequeno fungo coralino branco a creme, muito ramificado, de bosques mistos e de coníferas, que cresce frequentemente junto a caminhos e por vezes também em relvados não fertilizados. É comum e está amplamente distribuído na Europa. As pontas dos ramos são agudamente denteadas e pectinado-cristadas, o que constitui o carácter de campo mais útil. As pontas acastanham com a idade, e os corpos frutíferos podem tornar-se cinzentos ou negros onde são atacados por um bolor parasita. A carne é quebradiça e branca e não muda de cor ao corte.",
+      "cap": "Não existe um chapéu separado. O corpo frutífero é um coral densa e irregularmente ramificado, geralmente com 3–7 cm de altura. Os ramos são um pouco achatados e muitas vezes enrugados, e terminam em pontas finamente denteadas, cristadas e pectinadas. É branco a creme, tornando-se ocre pálido, com as pontas a acastanharem com a idade.",
+      "hymenium": "A superfície esporífera é lisa e cobre os ramos.",
+      "stipe": "Não há anel nem volva. Um pé curto, robusto e esbranquiçado, tipicamente com 1,5–2,5 cm de altura, sustenta os ramos. Tem frequentemente 0,5–1,5 cm de espessura e, em alguns corpos frutíferos, é quase indistinto.",
+      "flesh": "A carne é maciça, bastante quebradiça e branca, e não muda de cor ao corte. O cheiro não é distintivo; o sabor é suave e pouco distintivo, por vezes ligeiramente amargo.",
+      "sporePrint": "A esporada é branca. Os esporos medem 6–9 × 6–7,5 µm, são largamente elipsoides a subesféricos, lisos e inamiloides.",
+      "habitat": "Cresce no solo, isolado ou em pequenos grupos, na liteira de bosques caducifólios e de coníferas, muito frequentemente junto a caminhos, e por vezes em relvados não fertilizados, incluindo relvados dunares com salgueiro-anão. É considerado micorrízico. Frutifica de agosto a dezembro.",
+      "uses": "First Nature indica a espécie como comestível, mas tão insubstancial e insípida que geralmente não é colhida para consumo. botany.cz também a considera comestível. nahuby.sk e myko.cz tratam-na como não comestível. Aqui é considerada não comestível.",
+      "confusion": "Clavulina cinerea é cinzento-acinzentado em toda a extensão quando maduro, com pontas dos ramos mais rombas. Clavulina rugosa é branco, mas apenas esparsamente ramificado, com pontas rombas e fortemente enrugadas. Ramariopsis kunzei é branco, mas tem extremidades rombas ou simplesmente agudas, sem as cristas pectinadas. Artomyces pyxidatus cresce sobre madeira e tem pontas dos ramos em forma de coroa e de taça.",
+      "notes": "O pequeno coral branco a creme com um pé curto, ramos achatados e enrugados e pontas agudamente denteadas e pectinadas, e a carne que não muda de cor, são os caracteres de campo mais úteis. As manchas cinzentas ou negras são geralmente o resultado de um bolor parasita, e não a cor típica do fungo.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă coraliformă mică, albă până la crem, bogat ramificată, a pădurilor mixte și de conifere, care crește adesea de-a lungul potecilor și uneori și pe pajiști neîngrășate. În Europa este comună și larg răspândită. Vârfurile ramurilor sunt ascuțit dințate și in formă de pieptene, acesta fiind cel mai util caracter de teren. Vârfurile se brunifică odată cu vârsta, iar corpurile de fructificație pot deveni cenușii sau negre acolo unde sunt atacate de o mucegai parazită. Carnea este casantă și albă și nu își schimbă culoarea la tăiere.",
+      "cap": "Nu există o pălărie distinctă. Corpul de fructificație este un coral dens și neregulat ramificat, de obicei înalt de 3–7 cm. Ramurile sunt oarecum turtite și adesea zbârcite și se termină cu vârfuri fin dințate, crestate, în formă de pieptene. Este alb până la crem, devenind ocru pal, vârfurile brunificându-se odată cu îmbătrânirea.",
+      "hymenium": "Suprafața sporiferă este netedă și acoperă ramurile.",
+      "stipe": "Nu există inel și nici volvă. Un picior scurt, robust, albicios, tipic înalt de 1,5–2,5 cm, susține ramurile. Este adesea gros de 0,5–1,5 cm, iar la unele corpuri de fructificație este abia distinct.",
+      "flesh": "Carnea este plină, destul de casantă și albă, și nu își schimbă culoarea la tăiere. Mirosul nu este distinctiv; gustul este blând și puțin distinctiv, uneori ușor amar.",
+      "sporePrint": "Pulberea sporiferă este albă. Sporii măsoară 6–9 × 6–7,5 µm, sunt larg elipsoidali până la subsferici, netezi și inamiloidi.",
+      "habitat": "Crește pe sol, izolat sau în grupuri mici, în litiera pădurilor de foioase și de conifere, foarte adesea de-a lungul potecilor, și uneori pe pajiști neîngrășate, inclusiv pajiști dunare cu salcie pitică. Este considerată micorizică. Fructifică din august până în decembrie.",
+      "uses": "First Nature raportează specia ca fiind comestibilă, dar atât de neînsemnată și fadă încât, în general, nu este culeasă pentru consum. botany.cz o consideră de asemenea comestibilă. nahuby.sk și myko.cz o tratează ca necomestibilă. Aici este considerată necomestibilă.",
+      "confusion": "Clavulina cinerea este, la maturitate, cenușie-cenușie pe tot cuprinsul, cu vârfuri ale ramurilor mai tocate. Clavulina rugosa este albă, dar doar rar ramificată, cu vârfuri tocite, puternic zbârcite. Ramariopsis kunzei este albă, dar are capete tocite sau doar simplu ascuțite, fără crestele în formă de pieptene. Artomyces pyxidatus crește pe lemn și are vârfuri ale ramurilor în formă de coroană, cupă.",
+      "notes": "Micul coral alb până la crem, cu un picior scurt, ramuri turtite și zbârcite și vârfuri ascuțit dințate, în formă de pieptene, precum și carnea care nu își schimbă culoarea, sunt cele mai utile caractere de teren. Petele cenușii sau negre sunt de obicei rezultatul unei mucegai parazite, nu culoarea tipică a ciupercii.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Laba mâței"
+    },
+    "ru": {
+      "description": "Небольшой белый или кремовый, сильно разветвлённый коралловый гриб смешанных и хвойных лесов, часто растущий у тропинок и иногда также на неудобренных лугах. В Европе он обычен и широко распространён. Кончики ветвей остро зубчатые и гребенчатые — это самый полезный полевой признак. Кончики с возрастом буреют, а плодовые тела могут сереть или чернеть там, где их поражает паразитическая плесень. Мякоть ломкая и белая и не меняет цвета на разрезе.",
+      "cap": "Отдельной шляпки нет. Плодовое тело представляет собой густо и неправильно ветвящийся коралл, обычно высотой 3–7 cm. Ветви несколько уплощены и часто морщинистые и оканчиваются мелкозубчатыми, гребенчатыми кончиками. Оно белое или кремовое, позднее бледно-охристое, а кончики при старении буреют.",
+      "hymenium": "Спороносная поверхность гладкая и покрывает ветви.",
+      "stipe": "Кольца и вольвы нет. Короткий, крепкий, беловатый стебель, обычно высотой 1,5–2,5 cm, несёт ветви. Он часто толщиной 0,5–1,5 cm, а у некоторых плодовых тел едва выражен.",
+      "flesh": "Мякоть плотная, довольно ломкая и белая и не меняет цвета на разрезе. Запах не характерный; вкус мягкий и не характерный, иногда слегка горьковатый.",
+      "sporePrint": "Споровый порошок белый. Споры 6–9 × 6–7,5 µm, широкоэллипсоидальные до почти шаровидных, гладкие и неамилоидные.",
+      "habitat": "Растёт на почве, одиночно или небольшими группами, в подстилке лиственных и хвойных лесов, очень часто у тропинок и иногда на неудобренных лугах, в том числе на дюнных лугах с ивой карликовой. Считается микоризным. Плодоносит с августа по декабрь.",
+      "uses": "First Nature указывает вид как съедобный, но столь незначительный и безвкусный, что его обычно не собирают в пищу. botany.cz также называет его съедобным. nahuby.sk и myko.cz считают его несъедобным. Здесь он приведён как несъедобный.",
+      "confusion": "Clavulina cinerea в зрелости целиком пепельно-серая и имеет более тупые кончики ветвей. Clavulina rugosa белая, но лишь скудно ветвящаяся, с тупыми, сильно морщинистыми кончиками. Ramariopsis kunzei белая, но имеет тупые или лишь просто заострённые концы, без гребенчатых верхушек. Artomyces pyxidatus растёт на древесине и имеет корончатые, чашевидные кончики ветвей.",
+      "notes": "Небольшой белый или кремовый коралл с коротким стеблем, уплощёнными морщинистыми ветвями и остро зубчатыми, гребенчатыми кончиками, а также мякоть, не меняющая цвета, — самые полезные полевые признаки. Серые или чёрные пятна обычно следствие паразитической плесени, а не типичный цвет гриба.",
+      "names": [
+        "Рогатик гребенчатый"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Клавулина гребенчатая"
+    },
+    "sk": {
+      "description": "Malá, biela až krémová, bohato rozkonárená koralovitá huba zmiešaných a ihličnatých lesov, často rastúca pri chodníkoch a občas aj na nehnojených trávnatých plochách. V Európe je hojná a široko rozšírená. Konce konárov sú ostro zubaté a hrebienkovité, čo je najspoľahlivejší znak v teréne. Konce s vekom hnednú a plodnice môžu siveť alebo černieť tam, kde ich napadne parazitická pleseň. Dužina je krehká a biela a pri reze nemení farbu.",
+      "cap": "Samostatný klobúk chýba. Plodnica je husto a nepravidelne rozkonárený koral, zvyčajne 3–7 cm vysoký. Konáre sú trocha sploštené a často vrásčité a končia jemne zubatými, hrebienkovitými špičkami. Je biela až krémová, neskôr bledoochrová, pričom konce pri starnutí hnednú.",
+      "hymenium": "Výtrusorodý povrch je hladký a pokrýva konáre.",
+      "stipe": "Prsteň ani pošva nie sú prítomné. Krátky, statný, belavý hlúbik, typicky 1,5–2,5 cm vysoký, nesie konáre. Často je 0,5–1,5 cm hrubý a pri niektorých plodniciach je sotva zreteľný.",
+      "flesh": "Dužina je plná, pomerne krehká a biela a pri reze nemení farbu. Vôňa nie je výrazná; chuť je mierna a nevýrazná, niekedy slabo horká.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy merajú 6–9 × 6–7,5 µm, sú široko elipsoidné až takmer guľovité, hladké a inamyloidné.",
+      "habitat": "Rastie na zemi, jednotlivo alebo v malých skupinkách, v opade listnatých a ihličnatých lesov, veľmi často pri chodníkoch a občas na nehnojených trávnatých plochách, vrátane dunových trávnikov s vŕbou plazivou. Považuje sa za mykoríznu. Fruktifikuje od augusta do decembra.",
+      "uses": "First Nature uvádza druh ako jedlý, ale taký nepodstatný a bez chuti, že sa na jedlo spravidla nezbiera. botany.cz ho tiež označuje za jedlý. nahuby.sk a myko.cz ho považujú za nejedlý. Tu je vedený ako nejedlý.",
+      "confusion": "Clavulina cinerea je v dospelosti celá popolavosivá a má tupšie konce konárov. Clavulina rugosa je biela, ale len riedko rozkonárená, s tupými, silno vrásčitými koncami. Ramariopsis kunzei je biela, no má tupé alebo iba jednoducho zahrotené konce, bez hrebienkovitých špičiek. Artomyces pyxidatus rastie na dreve a má korunovité, pohárikovité konce konárov.",
+      "notes": "Malý biely až krémový koral s krátkym hlúbikom, sploštenými vrásčitými konármi a ostro zubatými, hrebienkovitými špičkami a dužina, ktorá nemení farbu, sú najspoľahlivejšie znaky v teréne. Sivé alebo čierne miesta sú zvyčajne následkom parazitickej plesne, nie typickou farbou huby.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Clavulina-coralloides/konarovka-hrebenita/kuratecko-hrebenite/ID193",
+        "https://botany.cz/cs/clavulina-coralloides/",
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.inaturalist.org/taxa/63260",
+        "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=k&typ=sk"
+      ],
+      "label": "konárovka hrebenitá"
+    },
+    "sl": {
+      "description": "Majhna, bela do kremasta, močno razvejana koralasta goba mešanih in iglastih gozdov, ki pogosto raste ob potkah in občasno tudi na negnojenih travnikih. V Evropi je pogosta in široko razširjena. Konci vej so ostro zobati in glavničasti, kar je najzanesljivejši terenski znak. Konci s starostjo porjavijo, trosišča pa lahko posivijo ali počrnijo tam, kjer jih napade parazitska plesen. Meso je krhko in belo in ob prerezu ne spremeni barve.",
+      "cap": "Ločen klobuk ni razvit. Trosišče je gosto in nepravilno razvejana korala, običajno visoka 3–7 cm. Veje so nekoliko sploščene in pogosto nagubane ter se končujejo z drobno zobatimi, glavničastimi konicami. Je bela do kremasta, pozneje bledo okrasta, konci pa s staranjem porjavijo.",
+      "hymenium": "Trosna površina je gladka in pokriva veje.",
+      "stipe": "Obroča in ovojnice ni. Kratek, čvrst, belkast bet, običajno visok 1,5–2,5 cm, nosi veje. Pogosto je debel 0,5–1,5 cm, pri nekaterih trosiščih pa je komaj izrazit.",
+      "flesh": "Meso je polno, precej krhko in belo in ob prerezu ne spremeni barve. Vonj ni značilen; okus je blag in neznačilen, včasih rahlo grenak.",
+      "sporePrint": "Trosni prah je bel. Trosi merijo 6–9 × 6–7,5 µm, so široko elipsoidni do skoraj kroglasti, gladki in inamiloidni.",
+      "habitat": "Raste na tleh, posamič ali v majhnih skupinah, v opadu listnatih in iglastih gozdov, zelo pogosto ob potkah in občasno na negnojenih travnikih, tudi na sipinskih travnikih z nizko vrbo. Velja za mikorizno vrsto. Trosišča se pojavljajo od avgusta do decembra.",
+      "uses": "First Nature vrsto navaja kot užitno, a tako nepomembno in brez okusa, da je za hrano običajno ne nabirajo. botany.cz jo prav tako označuje kot užitno. nahuby.sk in myko.cz jo obravnavata kot neužitno. Tu je vodena kot neužitna.",
+      "confusion": "Clavulina cinerea je v zrelosti v celoti pepelnato siva in ima topeljše konce vej. Clavulina rugosa je bela, a le redko razvejana, s topimi, močno nagubanimi konci. Ramariopsis kunzei je bela, vendar ima tope ali le preprosto koničaste konce, brez glavničastih konic. Artomyces pyxidatus raste na lesu in ima kronaste, čašaste konce vej.",
+      "notes": "Majhna bela do kremasta korala s kratkim betom, sploščenimi nagubanimi vejami in ostro zobatimi, glavničastimi konicami ter meso, ki ne spremeni barve, so najzanesljivejši terenski znaki. Sive ali črne lise so običajno posledica parazitske plesni, ne pa tipična barva gobe.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames"
+      ],
+      "label": "koralasta grivača"
+    },
+    "sr": {
+      "description": "Мала, бела до крем, густо разграната корална гљива мешовитих и четинарских шума, често уз стазе, а понекад и на неђубреним травњацима. У Европи је честа и широко распрострањена. Врхови огранака су оштро назубљени и чешљасти, што је најпоузданије теренско обележје. Врхови са старењем смеђе, а плодишта могу да посиве или поцрне тамо где их нападне паразитска плесан. Месо је ломљиво и бело и при пресеку не мења боју.",
+      "cap": "Засебан шешир није развијен. Плодиште је густо и неправилно разгранат корал, обично висок 3–7 cm. Огранци су донекле спљоштени и често наборани и завршавају се фино назубљеним, чешљастим врховима. Бело је до крем, касније бледоокерасто, а врхови са старењем смеђе.",
+      "hymenium": "Површина која носи споре глатка је и покрива огранке.",
+      "stipe": "Прстена и овоја нема. Кратак, чврст, беличаст стручак, типично висок 1,5–2,5 cm, носи огранке. Често је дебео 0,5–1,5 cm, а код неких плодишта једва је изражен.",
+      "flesh": "Месо је пуно, прилично ломљиво и бело и при пресеку не мења боју. Мирис није карактеристичан; укус је благ и некарактеристичан, понекад благо горак.",
+      "sporePrint": "Отисак спора бео је. Споре мере 6–9 × 6–7,5 µm, широко су елипсоидне до готово лоптасте, глатке и инамилоидне.",
+      "habitat": "Расте на земљи, појединачно или у малим групама, у стељи листопадних и четинарских шума, врло често уз стазе, а понекад на неђубреним травњацима, укључујући динске травњаке са ниском врбом. Сматра се микоризном врстом. Плодишта се јављају од августа до децембра.",
+      "uses": "First Nature врсту наводи као јестиву, али толико незнатну и без укуса да се за јело обично не бере. botany.cz је такође означава као јестиву. nahuby.sk и myko.cz третирају је као нејестиву. Овде је наведена као нејестива.",
+      "confusion": "Clavulina cinerea у зрелости је цела пепељастосива и има тупље врхове огранака. Clavulina rugosa бела је, али само ретко разграната, са тупим, јако набораним врховима. Ramariopsis kunzei бела је, али има тупе или само једноставно зашиљене врхове, без чешљастих врхова. Artomyces pyxidatus расте на дрвету и има крунасте, чашасте врхове огранака.",
+      "notes": "Мали бели до крем корал са кратким стручком, спљоштеним набораним огранцима и оштро назубљеним, чешљастим врховима, као и месо које не мења боју, најпоузданија су теренска обележја. Сиве или црне пеге обично су последица паразитске плесни, а не типична боја гљиве.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, vit till krämfärgad, rikt grenad korallsvamp i bland- och barrskog, som ofta växer intill stigar och ibland även på ogödslad gräsmark. I Europa är den allmän och vida spridd. Grenarnas spetsar är skarpt tandade och kamformade, vilket är det mest användbara fältkännetecknet. Spetsarna brunfärgas med åldern, och fruktkropparna kan bli grå eller svarta där de angrips av en parasitisk mögel. Köttet är sprött och vitt och ändrar inte färg vid genomskärning.",
+      "cap": "Det finns ingen separat hatt. Fruktkroppen är en tätt och oregelbundet grenad korall, vanligen 3–7 cm hög. Grenarna är något tillplattade och ofta skrynkliga och slutar i fint tandade, kamformade spetsar. Den är vit till krämfärgad, senare blekt ockrafärgad, och spetsarna brunfärgas med åldern.",
+      "hymenium": "Den sporbärande ytan är slät och täcker grenarna.",
+      "stipe": "Det finns varken ring eller slida. En kort, kraftig, vitaktig fot, typiskt 1,5–2,5 cm hög, bär upp grenarna. Den är ofta 0,5–1,5 cm tjock, och hos vissa fruktkroppar är den knappt tydlig.",
+      "flesh": "Köttet är fast, ganska sprött och vitt och ändrar inte färg vid genomskärning. Lukten är inte karakteristisk; smaken är mild och inte karakteristisk, ibland något bitter.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna mäter 6–9 × 6–7,5 µm, är brett ellipsoida till nästan klotformiga, släta och inamyloida.",
+      "habitat": "Den växer på marken, ensam eller i små grupper, i förnan i löv- och barrskog, mycket ofta intill stigar, och ibland på ogödslad gräsmark, inklusive dynhedar med dvärgvide. Den betraktas som mykorrhizabildande. Den fruktificerar från augusti till december.",
+      "uses": "First Nature uppger arten som ätlig, men så obetydlig och smaklös att den vanligen inte samlas som mat. botany.cz kallar den också ätlig. nahuby.sk och myko.cz behandlar den som oätlig. Här förs den som oätlig.",
+      "confusion": "Clavulina cinerea är i moget tillstånd helt askgrå och har trubbigare grenspetsar. Clavulina rugosa är vit men endast sparsamt grenad, med trubbiga, starkt skrynkliga spetsar. Ramariopsis kunzei är vit, men har trubbiga eller endast enkelt tilspetsade ändar, utan de kamformade spetsarna. Artomyces pyxidatus växer på ved och har kronformade, bägarlika grenspetsar.",
+      "notes": "Den lilla vita till krämfärgade korallen med kort fot, tillplattade skrynkliga grenar och skarpt tandade, kamformade spetsar, samt köttet som inte ändrar färg, är de mest användbara fältkännetecknen. Grå eller svarta fläckar är vanligen resultatet av en parasitisk mögel, inte svampens typiska färg.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "kamfingersvamp"
+    },
+    "tr": {
+      "description": "Karışık ve iğne yapraklı ormanların küçük, beyaz veya krem, çok dallı mercan mantarı; çoğu zaman patikaların yanında, kimi zaman da gübrelenmemiş çayırlarda büyür. Avrupa'da yaygındır ve geniş bir alana dağılmıştır. Dal uçları keskin dişli ve tarak biçimlidir; bu, en yararlı arazi özelliğidir. Uçlar yaşlandıkça kahverengileşir ve parazit bir küfün saldırdığı yerlerde meyve gövdeleri gri veya siyah olabilir. Et gevrek ve beyazdır ve kesildiğinde renk değiştirmez.",
+      "cap": "Ayrı bir şapka yoktur. Meyve gövdesi, genellikle 3–7 cm boyunda, sık ve düzensiz dallı bir mercandır. Dallar biraz yassılaşmış ve çoğu zaman buruşuktur ve ince dişli, tarak biçimli uçlarla biter. Beyaz veya kremdir, sonra soluk okralaşır; uçlar yaşlandıkça kahverengileşir.",
+      "hymenium": "Spor taşıyan yüzey pürüzsüzdür ve dalları kaplar.",
+      "stipe": "Halka ve volva yoktur. Tipik olarak 1,5–2,5 cm boyunda kısa, dolgun, beyazımsı bir sap dalları taşır. Çoğu zaman 0,5–1,5 cm kalınlıktadır ve bazı meyve gövdelerinde zar zor seçilir.",
+      "flesh": "Et dolgun, oldukça gevrek ve beyazdır ve kesildiğinde renk değiştirmez. Koku belirgin değildir; tat yumuşak ve belirgin değildir, kimi zaman hafif acıdır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar 6–9 × 6–7,5 µm olup geniş elipsoitten hemen hemen küresele kadar değişir, pürüzsüz ve inamiloiddir.",
+      "habitat": "Yerde, tek tek veya küçük gruplar halinde, yapraklı ve iğne yapraklı ormanların döküntüsünde, çok sık patikaların yanında ve kimi zaman gübrelenmemiş çayırlarda, cüce söğütlü kumul çayırları da dahil olmak üzere büyür. Mikorizal kabul edilir. Ağustostan aralığa kadar meyve verir.",
+      "uses": "First Nature türü yenilebilir olarak bildirir, ancak o kadar önemsiz ve tatsızdır ki genellikle yiyecek için toplanmaz. botany.cz onu da yenilebilir sayar. nahuby.sk ve myko.cz onu yenmez kabul eder. Burada yenmez olarak ele alınır.",
+      "confusion": "Clavulina cinerea olgunlaştığında baştan sona kül grisi olup daha küt dal uçlarına sahiptir. Clavulina rugosa beyazdır ama yalnızca seyrek dallıdır ve küt, güçlü buruşuk uçları vardır. Ramariopsis kunzei beyazdır, ancak tarak biçimli tepeler olmaksızın küt veya yalnızca yalın sivri uçlara sahiptir. Artomyces pyxidatus odun üzerinde büyür ve taç biçimli, kase şeklinde dal uçları vardır.",
+      "notes": "Kısa saplı, yassı buruşuk dallı ve keskin dişli, tarak biçimli uçlu küçük beyaz veya krem mercan ile renk değiştirmeyen et, en yararlı arazi özellikleridir. Gri veya siyah lekeler genellikle parazit bir küfün sonucudur, mantarın tipik rengi değildir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий білий або кремовий, рясно розгалужений коралоподібний гриб мішаних і хвойних лісів, що часто росте біля стежок і іноді також на неугноєних луках. У Європі він звичайний і широко поширений. Кінчики гілок гостро зубчасті й гребінчасті — це найкорисніша польова ознака. Кінчики з віком буріють, а плодові тіла можуть сіріти або чорніти там, де їх уражує паразитична пліснява. М'якуш ламкий і білий і не змінює кольору на розрізі.",
+      "cap": "Окремої шапинки немає. Плодове тіло є густо й неправильно розгалуженим коралом, зазвичай заввишки 3–7 cm. Гілки дещо сплющені й часто зморшкуваті і закінчуються дрібнозубчастими, гребінчастими кінчиками. Воно біле або кремове, пізніше блідо-охристе, а кінчики зі старінням буріють.",
+      "hymenium": "Спороносна поверхня гладка і вкриває гілки.",
+      "stipe": "Кільця і вольви немає. Короткий, міцний, білуватий стовбур, типово заввишки 1,5–2,5 cm, несе гілки. Він часто завтовшки 0,5–1,5 cm, а в деяких плодових тілах ледве виразний.",
+      "flesh": "М'якуш щільний, досить ламкий і білий і не змінює кольору на розрізі. Запах не характерний; смак м'який і не характерний, іноді злегка гіркуватий.",
+      "sporePrint": "Споровий порошок білий. Спори 6–9 × 6–7,5 µm, широко еліпсоїдні до майже кулястих, гладкі й інамілоїдні.",
+      "habitat": "Росте на ґрунті, поодинці або невеликими групами, у підстилці листяних і хвойних лісів, дуже часто біля стежок і іноді на неугноєних луках, зокрема на дюнних луках із вербою карликовою. Вважається мікоризним. Плодоносить з серпня до грудня.",
+      "uses": "First Nature зазначає вид як їстівний, але настільки незначний і прісний, що його зазвичай не збирають на їжу. botany.cz також називає його їстівним. nahuby.sk і myko.cz вважають його неїстівним. Тут його наведено як неїстівний.",
+      "confusion": "Clavulina cinerea в зрілості цілком попелясто-сіра і має тупіші кінчики гілок. Clavulina rugosa біла, але лише рідко розгалужена, з тупими, сильно зморшкуватими кінчиками. Ramariopsis kunzei біла, але має тупі або лише просто загострені кінці, без гребінчастих верхівок. Artomyces pyxidatus росте на деревині і має короноподібні, чашоподібні кінчики гілок.",
+      "notes": "Невеликий білий або кремовий корал із коротким стовбуром, сплющеними зморшкуватими гілками та гостро зубчастими, гребінчастими кінчиками, а також м'якуш, що не змінює кольору, — найкорисніші польові ознаки. Сірі або чорні плями зазвичай є наслідком паразитичної плісняви, а не типовим кольором гриба.",
+      "names": [
+        "Клавуліна коралоподібна"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "Клавуліна гребінчаста"
+    },
+    "zh": {
+      "description": "一种小型、白色至奶油色、多分枝的珊瑚状真菌，生于混交林和针叶林，常沿小路生长，偶见于未施肥的草地。在欧洲常见且分布广泛。枝端锐齿状并呈梳状，这是最有用的野外特征。先端随年龄变褐，子实体在遭受寄生霉菌侵染处可变为灰色或黑色。菌肉脆而白色，切开后不变色。",
+      "cap": "没有单独的菌盖。子实体为密集而不规则分枝的珊瑚状，通常高 3–7 cm。分枝稍扁平，常具皱纹，末端为细齿状、具冠、梳状的尖端。白色至奶油色，后变为淡黄褐色，先端随老化而变褐。",
+      "hymenium": "产孢表面平滑，覆盖分枝。",
+      "stipe": "无菌环也无菌托。短而粗的近白色菌柄支撑分枝，通常高 1.5–2.5 cm。粗常为 0.5–1.5 cm，在某些子实体上几乎不明显。",
+      "flesh": "菌肉结实，相当脆，白色，切开后不变色。气味不明显；味道温和而不明显，有时略苦。",
+      "sporePrint": "孢子印白色。孢子 6–9 × 6–7.5 µm，宽椭圆形至近球形，平滑，非淀粉质。",
+      "habitat": "生于地面，单生或小群生，在阔叶林和针叶林的枯枝落叶层中，极常沿小路出现，偶见于未施肥的草地，包括伴生矮柳的沙丘草地。被认为是菌根菌。子实体见于八月至十二月。",
+      "uses": "First Nature 记载本种可食用，但过于单薄无味，通常不被采集食用。botany.cz 也将其称为可食用。nahuby.sk 和 myko.cz 将其视为不可食用。此处按不可食用处理。",
+      "confusion": "Clavulina cinerea 成熟时全体呈灰白色，枝端较钝。Clavulina rugosa 为白色但仅稀疏分枝，先端钝而皱纹强烈。Ramariopsis kunzei 为白色，但先端钝或仅简单尖出，没有梳状冠。Artomyces pyxidatus 生于木材上，枝端呈冠状、杯状。",
+      "notes": "具短柄、扁平皱枝和锐齿状梳状先端的小型白色至奶油色珊瑚状真菌，以及切开后不变色的菌肉，是最有用的野外特征。灰色或黑色斑块通常是寄生霉菌的结果，而非本菌的典型颜色。",
+      "names": [
+        "珊瑚状锁瑚菌"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5249883/vernacularNames",
+        "https://www.wikidata.org/wiki/Q138027"
+      ],
+      "label": "冠锁瑚菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Clavaria coralloides",
+      "author": "L.",
+      "year": 1753,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Ramaria coralloides",
+      "author": "(L.) Bourdot",
+      "year": 1894,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Clavaria coralloides-cinerea",
+      "author": "Bull.",
+      "year": 1788,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Ramaria cristata",
+      "author": "Holmsk.",
+      "year": 1790,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria cristata",
+      "author": "(Holmsk.) Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavariella cristata",
+      "author": "(Holmsk.) P. Karst.",
+      "year": 1882,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavulina cristata",
+      "author": "(Holmsk.) J. Schröt.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stichoramaria cristata",
+      "author": "(Holmsk.) Ulbr.",
+      "year": 1928,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria elegans",
+      "author": "Bolton",
+      "year": 1790,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria fimbriata",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria fallax",
+      "author": "Pers.",
+      "year": 1795,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Merisma fallax",
+      "author": "(Pers.) Spreng.",
+      "year": 1827,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 270,
+  "citation": "in Cohn, Krypt.-Fl. Schlesien (Breslau) 3.1(25–32): 443 (1888) [1889]"
+},
+{
+  "name": "Tapinella atrotomentosa",
+  "author": "(Batsch) Šutara",
+  "family": "Tapinellaceae",
+  "genus": "Tapinella",
+  "order": "Boletales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Boletales",
+    "Tapinellaceae",
+    "Tapinella"
+  ],
+  "summary": [
+    "Boletales",
+    "Tapinellaceae",
+    "Tapinella"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "dark"
+  ],
+  "capFrom": 5.0,
+  "capTo": 20.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 1.5,
+  "stipeThickTo": 4.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "Кадифена киселка",
+    "cs": "čechratka černohuňatá",
+    "da": "Sortfiltet viftesvamp",
+    "de": "Samtfußkrempling",
+    "en": "Velvet Rollrim",
+    "et": "mustjalg-vahelik",
+    "fi": "samettijalka",
+    "fr": "Paxille à pied noir",
+    "hu": "Bársonyostönkű cölöpgomba",
+    "ja": "ニワタケ",
+    "lt": "Juodkotė meškutė",
+    "lv": "Samtainā mietene",
+    "nl": "Zwartvoetkrulzoom",
+    "no": "fløyelspluggsopp",
+    "pl": "Ponurnik aksamitny",
+    "ro": "Porceasca",
+    "ru": "Свинушка толстая",
+    "sk": "čechračka tmavohlúbiková",
+    "sl": "žametni podvihanec",
+    "sv": "sammetsfotad pluggskivling",
+    "tr": "Kadife Bacak",
+    "uk": "Свинуха чорна",
+    "zh": "黑毛樁菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "čechratice černohuňatá"
+    ],
+    "da": [],
+    "de": [
+      "Samtfuß-Holzkrempling"
+    ],
+    "en": [
+      "Velvet-footed Tap",
+      "Velvet-footed Pax"
+    ],
+    "es": [],
+    "et": [
+      "sametvahelik"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "Juodkotė storalūpė"
+    ],
+    "lv": [
+      "samtkāte"
+    ],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "Krowiak aksamitny"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Толстая свинушка"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "svartfotad pluggskivling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "黑毛小塔氏菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/tapinella-atrotomentosa.php",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=360246",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=360246",
+      "https://www.nahuby.sk/atlas-hub/Tapinella-atrotomentosa/cechracka-tmavohlubikova/cechratka-cernohunata/ID22",
+      "https://botany.cz/cs/tapinella-atrotomentosa/",
+      "https://www.myko.cz/myko-atlas/Tapinella-atrotomentosa/",
+      "https://www.mushroomexpert.com/tapinella_atrotomentosa.html",
+      "https://api.gbif.org/v1/species/7693097",
+      "https://www.inaturalist.org/taxa/154450",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://api.gbif.org/v1/species/7693097/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Tapinella-atrotomentosa/cechracka-tmavohlubikova/cechratka-cernohunata/ID22",
+      "https://botany.cz/cs/tapinella-atrotomentosa/",
+      "https://www.myko.cz/myko-atlas/Tapinella-atrotomentosa/",
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450",
+      "https://www.wikidata.org/wiki/Q1415446"
+    ],
+    "es": [],
+    "et": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q1415446"
+    ],
+    "ru": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Tapinella-atrotomentosa/cechracka-tmavohlubikova/cechratka-cernohunata/ID22",
+      "https://botany.cz/cs/tapinella-atrotomentosa/",
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450",
+      "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=T&typ=latin"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1415446"
+    ],
+    "tr": [
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "uk": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/7693097/vernacularNames",
+      "https://www.inaturalist.org/taxa/154450"
+    ]
+  },
+  "added": "2026-11-29",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_1.webp",
+      "author": "Alessia Guggisberg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/403259294/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_2.webp",
+      "author": "Alex Sosnovshchenko",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/713320759/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_3.webp",
+      "author": "arthur_haendler",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/330015613/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_4.webp",
+      "author": "K.P.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/702752181/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_5.webp",
+      "author": "Niko Ioannidis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/320452859/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Tapinella atrotomentosa.jpeg (JPEG image data, 896×1200 RGB, Exif orientation upper-left, 214168 bytes, mtime 2026-11-29 18:43:14 CST). Copied via CopyToBox to plate/supplied_original.jpg. SHA-256 7cf7ec2628d821601b216b781a83f865bf9f98b63cf22abfdb42d231bada5e31. No regeneration or repainting. Anatomy accepted after the official 1600 multiply: a mature irregular, slightly depressed, rusty to olive-brown felty cap with a strongly inrolled, wavy, scalloped margin and a short, thick, eccentric, densely dark-brown to black velvety stem, growing from a mossy weathered pine stump, with a young rounded paler-brown fruitbody at the stump base; an underside view of crowded cream to pale ochre-yellow gills running deeply down the dark velvety stem; a longitudinal section with thick firm creamy-white to pale yellowish flesh and the blackish velvet coat of the solid eccentric stem clearly contrasted; and a close-up of the dense dark velvety stem felt. Unlike the last several plates, this supplied plate has no printed figure numbers or labels. The Gemini signature is present and clearly inset in the bottom right of the 1600 canvas (confirmed on a bottom-right crop); a centred 48 px left-and-right trim (896−96=800 × 1200, exact 2:3) does not clip the signature. Official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) applied by tools/plate_blend/multiply_on_background.py with the default colour-weighted multiply (trim=48, mode weighted). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 66b27433cd2feeeef6dd87d79215f188c759a3d4cc1044cb25f98ce8f273fe3d; @400 SHA-256 846cb6868ed1d1e0fdc3691bb8990310c08430107b9ce6b9416f41fdc984957c. paperPixelFraction 0.5861; clippedPixelFraction 0.00038567708333333336; artScale 2.0. Credit: Adrian Benko (Gemini). Disclose AI art and 2.0× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_1.webp",
+      "author": "Alessia Guggisberg",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/403259294/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_2.webp",
+      "author": "Alex Sosnovshchenko",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/713320759/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_3.webp",
+      "author": "arthur_haendler",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330015613/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_4.webp",
+      "author": "K.P.",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/702752181/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_atrotomentosa/Tapinella_atrotomentosa_5.webp",
+      "author": "Niko Ioannidis",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/320452859/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر كبير ولحمي يعيش على الخشب، ينمو على جذوع وجذوع ساقطة وجذور مدفونة للصنوبريات، غالبا في مجموعات صغيرة. القبعة جافة ولبادية ناعمة، بنية صدئية إلى زيتونية، ذات حافة ملفوفة باستمرار ومتموجة وكثيرا ما تكون مفصصة. الساق القصيرة السميكة كثيرا ما تكون لامركزية أو جانبية وتغطى بكثافة بلباد مخملي بني داكن إلى أسود، وهو أوضح صفة ميدانية. الغلاصم المتزاحمة، الكريمية إلى المصفرة، نازلة بعمق على الساق، تتفرع قرب الالتحام وتنفصل بسهولة عن لحم القبعة. لا يوجد حلقة ولا فولفا.",
+      "cap": "القبعة عرضها 5–20 cm. وهي غير منتظمة وكثيرا ما تكون منخفضة قليلا في الوسط، جافة ولبادية ناعمة، صدئية أو أمبرية أو بنية زيتونية، وأحيانا ببقع أغمق، ذات حافة ملفوفة باستمرار ومتموجة وكثيرا ما تكون مفصصة.",
+      "hymenium": "الغلاصم متزاحمة، نازلة بعمق، كريمية إلى أصفر مغري شاحب، وسميكة. تتفرع قرب الساق وقد تتصل هناك بعروق عرضية، وتنفصل بسهولة عن لحم القبعة.",
+      "stipe": "الساق طولها 3–8 cm وسمكها 1,5–4 cm. وهي قصيرة ومتينة، كثيرا ما تكون لامركزية أو جانبية تماما، وتغطى بكثافة بلباد مخملي بني داكن إلى أسود. لا يوجد حلقة ولا فولفا.",
+      "flesh": "اللحم سميك وصلب وأبيض كريمي إلى مصفر شاحب. لا يتغير لونه عند القطع. الطعم مر وحامض، والرائحة حامضة أو غير مميزة.",
+      "sporePrint": "طبعة الأبواغ بنية. الأبواغ 5–6 × 3–4,5 µm، إهليلجية وملساء.",
+      "habitat": "ينمو على جذوع وجذوع ساقطة وجذور مدفونة للصنوبر وصنوبريات أخرى، وبشكل أندر على خشب الأشجار النفضية، منفردا أو في مجموعات. يثمر من يوليو إلى نوفمبر.",
+      "uses": "تعامل nahuby.sk النوع على أنه سام (Jedovatá huba) وتذكر أن الاستهلاك المتكرر تسبب في حساسية شديدة، لذا لا يُوصى به. تصفه First Nature بأنه غير صالح للأكل وربما سام، وتوصي بقوة بعدم جمعه للطعام، مع الإشارة إلى أن الأجسام الثمرية الفتية تؤكل في أجزاء من أوروبا الشرقية وأن الأكبر سنا مرة وقد تسبب اضطرابات معدية. ما زالت botany.cz تدرجه صالحا للأكل لكن بطعم أدنى، مناسبا فقط بكميات صغيرة في الخلطات، وتحذر من أنه قد يسبب مشكلات صحية لدى بعض الناس. لا توصي myko.cz بجمعه. يُعامل هنا على أنه سام.",
+      "confusion": "Paxillus involutus أصغر عادة، ينمو على التربة لا على الخشب، وله ساق ملساء أو ليفية فقط غير مخملية، وغلاصم مائلة إلى البني تصبح أغمق بالضغط. Tapinella panuoides أصغر بكثير، شبه عديم الساق ومروحي الشكل، وينمو على الخشب المشغول.",
+      "notes": "أوضح الصفات الميدانية هي الساق القصيرة السميكة، كثيرا ما اللامركزية، المغطاة بكثافة بلباد مخملي بني داكن إلى أسود، والقبعة البنية اللبادية الكبيرة ذات الحافة الملفوفة المتموجة باستمرار، والغلاصم المتزاحمة سهلة الانفصال، الكريمية إلى المصفرة والنازلة، على خشب الصنوبريات.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Голяма, месеста, дърворазрушаваща гъба върху пънове, стволове и заровени корени на иглолистни, често на малки групи. Шапката е суха и фино филцова, ръждивокафява до маслиненокафява, с трайно подвит, вълнист, често наделен ръб. Късото дебело пънче често е ексцентрично или странично и гъсто покрито с тъмнокафяв до черен кадифен филц — най-надеждният белег на терена. Гъстите кремави до жълтеникави пластинки дълбоко слизат по пънчето, разклоняват се при залавянето и лесно се отделят от месото на шапката. Няма пръстен и волва.",
+      "cap": "Шапката е 5–20 cm в диаметър. Тя е неправилна и в средата често леко вдлъбната, суха и фино филцова, ръждива, умброва или маслиненокафява, понякога с по-тъмни петна, и има трайно подвит, вълнист и често наделен ръб.",
+      "hymenium": "Пластинките са гъсти, дълбоко низходящи, кремави до бледо охраво-жълти и дебели. При пънчето се разклоняват и могат да бъдат свързани с напречни жилки и лесно се отделят от месото на шапката.",
+      "stipe": "Пънчето е 3–8 cm дълго и 1,5–4 cm дебело. То е късо, здраво, често ексцентрично или напълно странично и гъсто покрито с тъмнокафяв до черен кадифен филц. Няма пръстен и волва.",
+      "flesh": "Месото е дебело, твърдо и кремавобяло до бледожълтеникаво. При разрез не променя цвета си. Вкусът е горчив и кисел, миризмата кисела или нехарактерна.",
+      "sporePrint": "Споровият прах е кафяв. Спорите са 5–6 × 3–4,5 µm, елипсовидни и гладки.",
+      "habitat": "Расте върху пънове, стволове и заровени корени на борове и други иглолистни, по-рядко върху дървесина на широколистни, поединично или на групи. Плододава от юли до ноември.",
+      "uses": "nahuby.sk приема вида за отровен (Jedovatá huba) и съобщава, че честата консумация е причинявала тежки алергии, затова не се препоръчва. First Nature го определя като негоден за ядене и евентуално отровен и настоятелно съветва да не се събира за храна, като отбелязва, че млади плодни тела се ядат в части на Източна Европа, а по-старите са горчиви и могат да предизвикат стомашни разстройства. botany.cz все още го посочва като ядлив, но с по-слаб вкус, подходящ само в малки количества в смеси, и предупреждава, че при някои хора може да причини здравословни проблеми. myko.cz не препоръчва събирането му. Тук се приема за отровен.",
+      "confusion": "Paxillus involutus обикновено е по-малък, расте на почва, а не на дървесина, има гладко или само влакнесто, некадифено пънче и кафеникави пластинки, които потъмняват при натиск. Tapinella panuoides е много по-малък, почти без пънче и ветриловиден, и расте върху обработена дървесина.",
+      "notes": "Най-полезните белези на терена са късото дебело, често ексцентрично пънче, гъсто покрито с тъмнокафяв до черен кадифен филц, голямата филцова кафява шапка с трайно подвит вълнист ръб и гъстите, лесно отделящи се, кремави до жълтеникави низходящи пластинки върху дървесина на иглолистни.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Кадифена киселка"
+    },
+    "cs": {
+      "description": "Velká, masitá, dřevokazná čechratka rostoucí na pařezech, kmenech a zahrabaných kořenech jehličnanů, často v malých trsech. Klobouk je suchý a jemně plstnatý, rezavě až olivově hnědý, s trvale podvinutým, zvlněným, často laločnatým okrajem. Krátký, tlustý třeň je často výstředný nebo boční a hustě pokrytý tmavohnědým až černým sametovým plstěním, což je nejspolehlivější terénní znak. Husté, krémové až nažloutlé lupeny hluboce sbíhají na třeň, u úponu se větví a od dužniny klobouku se dají snadno oddělit. Nemá prsten ani pochvu.",
+      "cap": "Klobouk má 5–20 cm v průměru. Je nepravidelný a uprostřed často mírně prohloubený, suchý a jemně plstnatý, rezavý, umbrový nebo olivově hnědý, někdy s tmavšími skvrnami, a má trvale podvinutý, zvlněný a často laločnatý okraj.",
+      "hymenium": "Lupeny jsou husté, hluboce sbíhavé, krémové až slabě okrově žluté a tlusté. U třeně se větví a mohou být spojené příčnými žilkami a od dužniny klobouku se dají snadno oddělit.",
+      "stipe": "Třeň je 3–8 cm dlouhý a 1,5–4 cm tlustý. Je krátký, statný, často výstředný nebo zcela boční a hustě pokrytý tmavohnědým až černým sametovým plstěním. Nemá prsten ani pochvu.",
+      "flesh": "Dužnina je tlustá, pevná a krémově bílá až slabě nažloutlá. Na řezu nemění barvu. Chuť je hořká a kyselá a vůně je kyselá nebo nevýrazná.",
+      "sporePrint": "Výtrusný prach je hnědý. Výtrusy měří 5–6 × 3–4,5 µm, jsou elipsoidní a hladké.",
+      "habitat": "Roste na pařezech, kmenech a zahrabaných kořenech borovic a jiných jehličnanů, vzácněji na dřevě listnáčů, jednotlivě nebo v trsech. Fruktifikuje od července do listopadu.",
+      "uses": "nahuby.sk považuje druh za jedovatý (Jedovatá huba) a uvádí, že častá konzumace způsobila závažné alergie, proto se nedoporučuje. First Nature ho označuje jako nejedlý a možná jedovatý a důrazně doporučuje, aby se nesbíral k jídlu, přičemž poznamenává, že mladé plodnice se v částech východní Evropy jedí a že starší jsou hořké a mohou způsobit žaludeční potíže. botany.cz ho stále uvádí jako jedlý, ale podřadné chuti, vhodný jen v malých množstvích ve směsích, a upozorňuje, že u některých lidí může způsobit zdravotní potíže. myko.cz ho nedoporučuje sbírat. Zde ho považujeme za jedovatý.",
+      "confusion": "Paxillus involutus je typicky menší, roste na půdě, nikoli na dřevě, má hladký nebo jen vláknitý, nesametový třeň a hnědavé lupeny, které při otlačení tmavnou. Tapinella panuoides je mnohem menší, téměř bez třeně a vějířovitého tvaru a roste na opracovaném dřevě.",
+      "notes": "Nejužitečnějšími znaky v terénu jsou krátký, tlustý, často výstředný třeň hustě pokrytý tmavohnědým až černým sametovým plstěním, velký plstnatý hnědý klobouk s trvale podvinutým zvlněným okrajem a husté, snadno oddělitelné, krémové až nažloutlé sbíhavé lupeny na dřevě jehličnanů.",
+      "names": [
+        "čechratice černohuňatá"
+      ],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Tapinella-atrotomentosa/cechracka-tmavohlubikova/cechratka-cernohunata/ID22",
+        "https://botany.cz/cs/tapinella-atrotomentosa/",
+        "https://www.myko.cz/myko-atlas/Tapinella-atrotomentosa/",
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "čechratka černohuňatá"
+    },
+    "da": {
+      "description": "En stor, kødet, vedboende hat svamp på stubbe, stammer og nedgravede rødder af nåletræer, ofte i små klynger. Hatten er tør og fint filtet, rust- til olivenbrun, med en vedvarende indrullet, bølget, ofte fliget rand. Den korte, tykke stok er ofte excentrisk eller sidestillet og tæt dækket af mørkebrunt til sort fløjlslignende filt, det mest pålidelige feltkendetegn. De tætte, cremefarvede til gullige lameller løber langt ned ad stokken, gaffeler nær tilhæftningen og løsnes let fra hattekødet. Der er ingen ring og ingen skede.",
+      "cap": "Hatten er 5–20 cm bred. Den er uregelmæssig og ofte let fordybet i midten, tør og fint filtet, rustfarvet, umbra- eller olivenbrun, undertiden med mørkere pletter, og har en vedvarende indrullet, bølget og ofte fliget rand.",
+      "hymenium": "Lamellerne er tætte, dybt nedløbende, cremefarvede til blegt okker-gule og tykke. De gaffeler ved stokken og kan være forbundet af tværårer dér, og de løsnes let fra hattekødet.",
+      "stipe": "Stokken er 3–8 cm lang og 1,5–4 cm tyk. Den er kort, kraftig, ofte excentrisk eller helt sidestillet og tæt dækket af mørkebrunt til sort fløjlslignende filt. Der er ingen ring og ingen skede.",
+      "flesh": "Kødet er tykt, fast og cremehvidt til blegt gulligt. Det skifter ikke farve ved gennemskæring. Smagen er bitter og sur, duften sur eller utydelig.",
+      "sporePrint": "Sporeaftrykket er brunt. Sporerne måler 5–6 × 3–4,5 µm, er ellipsoide og glatte.",
+      "habitat": "Den vokser på stubbe, stammer og nedgravede rødder af fyr og andre nåletræer, sjældnere på løvtræ, enkeltvis eller i klynger. Den fruktificerer fra juli til november.",
+      "uses": "nahuby.sk behandler arten som giftig (Jedovatá huba) og oplyser, at hyppig indtagelse har forårsaget alvorlige allergier, så den frarådes. First Nature kalder den uspiselig og muligvis giftig og fraråder på det kraftigste, at den samles til spisebrug, men bemærker, at unge frugtlegemer spises i dele af Østeuropa, og at ældre er bitre og kan give maveonde. botany.cz anfører den stadig som spiselig, men af ringere smag, kun egnet i små mængder i blandinger, og advarer om, at den hos nogle mennesker kan give helbredsproblemer. myko.cz fraråder indsamling. Her behandles den som giftig.",
+      "confusion": "Paxillus involutus er typisk mindre, vokser på jord frem for på ved, har en glat eller blot fiberagtig, ikke-fløjlset stok og brunlige lameller, der mørkner ved tryk. Tapinella panuoides er meget mindre, næsten stokløs og vifteformet og vokser på bearbejdet træ.",
+      "notes": "De mest nyttige feltkendetegn er den korte, tykke, ofte excentriske stok tæt dækket af mørkebrunt til sort fløjlslignende filt, den store filtede brune hat med vedvarende indrullet bølget rand, og de tætte, let løsnende, cremefarvede til gullige nedløbende lameller på nåleved.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Sortfiltet viftesvamp"
+    },
+    "de": {
+      "description": "Ein großer, fleischiger, holzbewohnender Krempling an Nadelholzstümpfen, Stämmen und vergrabenen Wurzeln, oft in kleinen Büscheln. Der Hut ist trocken und fein filzig, rost- bis olivbraun, mit dauerhaft eingerolltem, welligem, oft gebuchtetem Rand. Der kurze, dicke Stiel ist oft exzentrisch oder seitlich und dicht mit dunkelbraunem bis schwarzem samtigem Filz überzogen, dem zuverlässigsten Feldmerkmal. Die gedrängten, cremefarbenen bis gelblichen Lamellen laufen weit am Stiel herab, gabeln sich nahe dem Ansatz und lassen sich leicht vom Hutfleisch lösen. Es gibt keinen Ring und keine Volva.",
+      "cap": "Der Hut ist 5–20 cm breit. Er ist unregelmäßig und in der Mitte oft leicht vertieft, trocken und fein filzig, rostfarben, umbrabraun oder olivbraun, manchmal mit dunkleren Flecken, und hat einen dauerhaft eingerollten, welligen und oft gebuchteten Rand.",
+      "hymenium": "Die Lamellen sind gedrängt, tief herablaufend, cremefarben bis blass ockergelb und dick. Sie gabeln sich am Stiel und können dort durch Queradern verbunden sein und lassen sich leicht vom Hutfleisch lösen.",
+      "stipe": "Der Stiel ist 3–8 cm lang und 1,5–4 cm dick. Er ist kurz, kräftig, oft exzentrisch oder ganz seitlich und dicht mit dunkelbraunem bis schwarzem samtigem Filz überzogen. Es gibt keinen Ring und keine Volva.",
+      "flesh": "Das Fleisch ist dick, fest und cremeweiß bis blass gelblich. Es verändert beim Anschneiden die Farbe nicht. Der Geschmack ist bitter und sauer, der Geruch sauer oder unauffällig.",
+      "sporePrint": "Das Sporenpulver ist braun. Die Sporen messen 5–6 × 3–4,5 µm, sind ellipsoid und glatt.",
+      "habitat": "Er wächst an Stümpfen, Stämmen und vergrabenen Wurzeln von Kiefern und anderen Nadelbäumen, seltener an Laubholz, einzeln oder in Büscheln. Er fruktifiziert von Juli bis November.",
+      "uses": "nahuby.sk führt die Art als giftig (Jedovatá huba) und berichtet, dass häufiger Verzehr schwere Allergien ausgelöst hat, weshalb sie nicht empfohlen wird. First Nature nennt sie ungenießbar und möglicherweise giftig und rät nachdrücklich davon ab, sie als Speisepilz zu sammeln, merkt aber an, dass junge Fruchtkörper in Teilen Osteuropas gegessen werden und ältere bitter sind und Magenbeschwerden verursachen können. botany.cz führt sie weiterhin als essbar, jedoch von minderem Geschmack, nur in geringen Mengen in Mischgerichten geeignet, und warnt, dass sie bei manchen Menschen gesundheitliche Probleme verursachen kann. myko.cz rät vom Sammeln ab. Hier wird sie als giftig behandelt.",
+      "confusion": "Paxillus involutus ist typischerweise kleiner, wächst auf dem Boden statt auf Holz, hat einen glatten oder lediglich faserigen, nicht samtigen Stiel und bräunliche Lamellen, die bei Druck nachdunkeln. Tapinella panuoides ist viel kleiner, nahezu stielos und fächerförmig und wächst an bearbeitetem Holz.",
+      "notes": "Die hilfreichsten Feldmerkmale sind der kurze, dicke, oft exzentrische Stiel, der dicht mit dunkelbraunem bis schwarzem samtigem Filz überzogen ist, der große filzige braune Hut mit dauerhaft eingerolltem welligem Rand und die gedrängten, leicht lösbaren, cremefarbenen bis gelblichen herablaufenden Lamellen an Nadelholz.",
+      "names": [
+        "Samtfuß-Holzkrempling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450",
+        "https://www.wikidata.org/wiki/Q1415446"
+      ],
+      "label": "Samtfußkrempling"
+    },
+    "en": {
+      "description": "A large, fleshy, wood-rotting rollrim of conifer stumps, logs and buried roots, often in small clusters. The cap is dry and finely felty, rusty to olive-brown, with a persistently inrolled, wavy, often scalloped margin. The short, thick stem is often eccentric or lateral and is densely coated in dark brown to black velvety felt, which is the most reliable field character. The crowded, cream to yellowish gills run deeply down the stem, fork near the attachment, and peel away easily from the cap flesh. There is no ring and no volva.",
+      "cap": "The cap is 5–20 cm across. It is irregular and often slightly depressed in the centre, dry and finely felty, rusty, umber or olive-brown, sometimes with darker patches, and has a persistently inrolled, wavy and often scalloped margin.",
+      "hymenium": "The gills are crowded, deeply decurrent, cream to pale ochre-yellow, and thick. They fork and may be joined by cross-veins near the stem, and they peel away easily from the cap flesh.",
+      "stipe": "The stem is 3–8 cm long and 1.5–4 cm thick. It is short, stout, often eccentric or wholly lateral, and densely coated in dark brown to black velvety felt. There is no ring and no volva.",
+      "flesh": "The flesh is thick, firm and creamy-white to pale yellowish. It does not change colour when cut. The taste is bitter and sour, and the odour is sour or not distinctive.",
+      "sporePrint": "The spore print is brown. The spores are 5–6 × 3–4.5 µm, ellipsoidal and smooth.",
+      "habitat": "It grows on stumps, logs and buried roots of pines and other conifers, more rarely on deciduous wood, singly or in clusters. It fruits from July to November.",
+      "uses": "nahuby.sk treats the species as poisonous (Jedovatá huba) and records that frequent consumption has caused severe allergies, so it is not recommended. First Nature calls it inedible and possibly poisonous, and strongly recommends that it is not collected for food, while noting that young fruitbodies are eaten in parts of Eastern Europe and that older ones are bitter and can cause stomach upsets. botany.cz still lists it as edible but of inferior taste, suitable only in small amounts in mixes, and warns that it may cause health problems in some people. myko.cz does not recommend collecting it. It is treated here as poisonous.",
+      "confusion": "Paxillus involutus is typically smaller, grows on soil rather than on wood, has a smooth or merely fibrous, non-velvety stem, and has brownish gills that bruise darker. Tapinella panuoides is much smaller, nearly stemless and fan-shaped, and grows on worked wood.",
+      "notes": "The short, thick, often eccentric stem densely coated in dark brown to black velvety felt, the large felty brown cap with a persistently inrolled wavy margin, and the crowded, easily peeling, cream to yellowish decurrent gills on conifer wood are the most helpful field characters.",
+      "names": [
+        "Velvet-footed Tap",
+        "Velvet-footed Pax"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/tapinella-atrotomentosa.php",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=360246",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=360246",
+        "https://www.nahuby.sk/atlas-hub/Tapinella-atrotomentosa/cechracka-tmavohlubikova/cechratka-cernohunata/ID22",
+        "https://botany.cz/cs/tapinella-atrotomentosa/",
+        "https://www.myko.cz/myko-atlas/Tapinella-atrotomentosa/",
+        "https://www.mushroomexpert.com/tapinella_atrotomentosa.html",
+        "https://api.gbif.org/v1/species/7693097",
+        "https://www.inaturalist.org/taxa/154450",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://api.gbif.org/v1/species/7693097/vernacularNames"
+      ],
+      "label": "Velvet Rollrim"
+    },
+    "es": {
+      "description": "Un rollo aterciopelado grande y carnoso, lignícola, de tocones, troncos y raíces enterradas de coníferas, a menudo en pequeños grupos. El sombrero es seco y finamente afelpado, pardo rojizo a pardo oliva, con el margen persistentemente enrollado, ondulado y a menudo festoneado. El pie corto y grueso es a menudo excéntrico o lateral y está densamente recubierto de un fieltro aterciopelado pardo oscuro a negro, el carácter de campo más fiable. Las láminas apretadas, crema a amarillentas, son profundamente decurrentes, se bifurcan cerca de la inserción y se desprenden con facilidad de la carne del sombrero. No hay anillo ni volva.",
+      "cap": "El sombrero mide 5–20 cm de diámetro. Es irregular y a menudo ligeramente deprimido en el centro, seco y finamente afelpado, rojizo, umbrío o pardo oliva, a veces con manchas más oscuras, y tiene un margen persistentemente enrollado, ondulado y a menudo festoneado.",
+      "hymenium": "Las láminas son apretadas, profundamente decurrentes, crema a amarillo ocre pálido, y gruesas. Se bifurcan cerca del pie y pueden estar unidas allí por venas transversales, y se desprenden con facilidad de la carne del sombrero.",
+      "stipe": "El pie mide 3–8 cm de largo y 1,5–4 cm de grosor. Es corto, robusto, a menudo excéntrico o enteramente lateral, y está densamente recubierto de un fieltro aterciopelado pardo oscuro a negro. No hay anillo ni volva.",
+      "flesh": "La carne es gruesa, firme y blanco crema a amarillenta pálida. No cambia de color al corte. El sabor es amargo y ácido, y el olor es ácido o poco distintivo.",
+      "sporePrint": "La esporada es parda. Las esporas miden 5–6 × 3–4,5 µm, son elipsoidales y lisas.",
+      "habitat": "Crece en tocones, troncos y raíces enterradas de pinos y otras coníferas, más raramente en madera de frondosas, aislado o en grupos. Fructifica de julio a noviembre.",
+      "uses": "nahuby.sk trata la especie como venenosa (Jedovatá huba) y registra que el consumo frecuente ha causado alergias graves, por lo que no se recomienda. First Nature la califica de incomestible y posiblemente venenosa, y desaconseja encarecidamente recolectarla para comer, señalando que los cuerpos fructíferos jóvenes se comen en partes de Europa Oriental y que los más viejos son amargos y pueden provocar molestias estomacales. botany.cz todavía la lista como comestible, pero de sabor mediocre, adecuada solo en pequeñas cantidades en mezclas, y advierte que puede causar problemas de salud en algunas personas. myko.cz no recomienda recolectarla. Aquí se trata como venenosa.",
+      "confusion": "Paxillus involutus es típicamente más pequeño, crece en el suelo y no en la madera, tiene un pie liso o meramente fibroso, no aterciopelado, y láminas parduzcas que se oscurecen al roce. Tapinella panuoides es mucho más pequeño, casi sin pie y de forma flabelada, y crece en madera trabajada.",
+      "notes": "Los caracteres de campo más útiles son el pie corto, grueso, a menudo excéntrico, densamente recubierto de fieltro aterciopelado pardo oscuro a negro, el gran sombrero pardo afelpado con margen persistentemente enrollado y ondulado, y las láminas apretadas, fácilmente desprendibles, crema a amarillentas y decurrentes, sobre madera de conífera.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Suur, lihakas, puidul kasvav seen okaspuude kändudel, tüvedel ja maetud juurtel, sageli väikeste kogumikena. Kübar on kuiv ja peenelt viltjas, rooste- kuni oliivipruun, püsivalt sissekeerdunud, lainja, sageli hõlmise servaga. Lühike, paks jalg on sageli ekstsentriline või külgmine ning tihedalt kaetud tumepruuni kuni musta sametja vildiga, mis on usaldusväärseim välistunnus. Tihedad, kreemikad kuni kollakad eoslehekesed laskuvad kaugele jalale, hargnevad kinnituskoha juures ja eralduvad kergesti kübara lihast. Rõngast ega tuppe ei ole.",
+      "cap": "Kübar on 5–20 cm lai. See on ebakorrapärane ja keskel sageli veidi lohkunud, kuiv ja peenelt viltjas, roostevärvi, umbra- või oliivipruun, vahel tumedamate laikudega, ning selle serv on püsivalt sissekeerdunud, lainjas ja sageli hõlmine.",
+      "hymenium": "Eoslehekesed on tihedad, sügavalt laskuvad, kreemikad kuni kahvatult ookerkollased ja paksud. Nad hargnevad jala juures ja võivad seal olla ühendatud ristsoonidega ning eralduvad kergesti kübara lihast.",
+      "stipe": "Jalg on 3–8 cm pikk ja 1,5–4 cm paks. See on lühike, jäme, sageli ekstsentriline või täiesti külgmine ning tihedalt kaetud tumepruuni kuni musta sametja vildiga. Rõngast ega tuppe ei ole.",
+      "flesh": "Lihak on paks, kindel ja kreemjasvalge kuni kahvatukollakas. Lõikepinnal värvi ei muuda. Maitse on kibe ja hapu, lõhn hapu või ebaselge.",
+      "sporePrint": "Eospulber on pruun. Eosed mõõdavad 5–6 × 3–4,5 µm, on ellipsoidsed ja siledad.",
+      "habitat": "Ta kasvab mändide ja teiste okaspuude kändudel, tüvedel ja maetud juurtel, harvem lehtpuudel, üksikult või kogumikena. Viljakehad ilmuvad juulist novembrini.",
+      "uses": "nahuby.sk käsitleb liiki mürgise (Jedovatá huba) ja märgib, et sage tarbimine on põhjustanud raskeid allergiaid, seega seda ei soovitata. First Nature nimetab teda mittesöödavaks ja võimalik et mürgiseks ning soovitab tungivalt mitte koguda teda toiduks, märkides samas, et noori viljakehi süüakse osades Ida-Euroopas ning vanemad on kibedad ja võivad tekitada kõhuhädasid. botany.cz loetleb teda endiselt söödavana, kuid kehvema maitsega, sobivana vaid väikestes kogustes segudes, ja hoiatab, et mõnel inimesel võib ta põhjustada tervisehädasid. myko.cz ei soovita teda korjata. Siin käsitletakse teda mürgisena.",
+      "confusion": "Paxillus involutus on tüüpiliselt väiksem, kasvab mullal, mitte puidul, tal on sile või vaid kiuline, mittesametjas jalg ja prunakad eoslehekesed, mis vajutamisel tumenevad. Tapinella panuoides on palju väiksem, peaaegu jalata ja lehvikja kujuga ning kasvab töödeldud puidul.",
+      "notes": "Kõige kasulikumad välistunnused on lühike, paks, sageli ekstsentriline jalg, mis on tihedalt kaetud tumepruuni kuni musta sametja vildiga, suur viltjas pruun kübar püsivalt sissekeerdunud lainja servaga ning tihedad, kergesti eralduvad, kreemikad kuni kollakad laskuvad eoslehekesed okaspuu puidul.",
+      "names": [
+        "sametvahelik"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446"
+      ],
+      "label": "mustjalg-vahelik"
+    },
+    "fa": {
+      "description": "قارچ بزرگ و گوشتیِ چوب‌زی که روی کنده، تنه و ریشه‌های مدفون مخروطیان می‌روید، اغلب در دسته‌های کوچک. کلاهک خشک و نمدی ظریف است، قهوه‌ای زنگاری تا زیتونی، با حاشیهٔ همواره به داخل پیچیده، موج‌دار و اغلب لوب‌دار. پایهٔ کوتاه و ستبر اغلب نامتقارن یا جانبی است و به‌طور متراکم با نمد مخملی قهوه‌ای تیره تا سیاه پوشیده شده؛ این موثق‌ترین نشانهٔ صحرایی است. تیغه‌های فشرده، کرم تا مایل به زرد، به‌شدت پایین‌رونده‌اند، نزدیک اتصال شاخه می‌شوند و به‌آسانی از گوشت کلاهک جدا می‌شوند. حلقه و ولا وجود ندارد.",
+      "cap": "کلاهک 5–20 cm پهنا دارد. نامنظم است و اغلب در مرکز کمی فرورفته، خشک و نمدی ظریف، زنگاری، آمبرا یا قهوه‌ای زیتونی، گاه با لکه‌های تیره‌تر، و حاشیه‌ای همواره به داخل پیچیده، موج‌دار و اغلب لوب‌دار دارد.",
+      "hymenium": "تیغه‌ها فشرده، به‌شدت پایین‌رونده، کرم تا زرد اخرایی کم‌رنگ، و ستبرند. نزدیک پایه شاخه می‌شوند و ممکن است آنجا با رگه‌های عرضی به هم بپیوندند، و به‌آسانی از گوشت کلاهک جدا می‌شوند.",
+      "stipe": "پایه 3–8 cm طول و 1,5–4 cm قطر دارد. کوتاه و ستبر است، اغلب نامتقارن یا کاملاً جانبی، و به‌طور متراکم با نمد مخملی قهوه‌ای تیره تا سیاه پوشیده شده است. حلقه و ولا وجود ندارد.",
+      "flesh": "گوشت ستبر، سفت و سفیدِ کرمی تا زرد کم‌رنگ است. هنگام برش رنگ عوض نمی‌کند. طعم تلخ و ترش است و بو ترش یا نامشخص.",
+      "sporePrint": "اثر هاگ قهوه‌ای است. هاگ‌ها 5–6 × 3–4,5 µm، بیضوی و صاف‌اند.",
+      "habitat": "روی کنده، تنه و ریشه‌های مدفون کاج و دیگر مخروطیان می‌روید، به‌ندرت روی چوب پهن‌برگان، به‌تنهایی یا در دسته. از ژوئیه تا نوامبر میوه می‌دهد.",
+      "uses": "nahuby.sk این گونه را سمی (Jedovatá huba) می‌داند و گزارش می‌کند که مصرف مکرر باعث حساسیت‌های شدید شده، بنابراین توصیه نمی‌شود. First Nature آن را غیرخوراکی و احتمالاً سمی می‌خواند و اکیداً از گردآوری برای خوراک برحذر می‌دارد، در حالی که اشاره می‌کند اندام‌های بارده جوان در بخش‌هایی از اروپای شرقی خورده می‌شوند و اندام‌های پیرتر تلخ‌اند و می‌توانند ناراحتی معده ایجاد کنند. botany.cz هنوز آن را خوراکی اما با طعم پست‌تر می‌شمارد، فقط در مقدار کم در مخلوط‌ها مناسب، و هشدار می‌دهد که ممکن است در برخی افراد مشکلات سلامتی ایجاد کند. myko.cz گردآوری آن را توصیه نمی‌کند. در اینجا سمی تلقی می‌شود.",
+      "confusion": "Paxillus involutus معمولاً کوچک‌تر است، روی خاک می‌روید نه روی چوب، پایه‌ای صاف یا فقط رشته‌ای و غیرمخملی دارد و تیغه‌های مایل به قهوه‌ای که با فشار تیره‌تر می‌شوند. Tapinella panuoides بسیار کوچک‌تر، تقریباً بدون پایه و بادبزنی‌شکل است و روی چوب کارشده می‌روید.",
+      "notes": "سودمندترین نشانه‌های صحرایی عبارت‌اند از پایهٔ کوتاه و ستبر، اغلب نامتقارن، که به‌طور متراکم با نمد مخملی قهوه‌ای تیره تا سیاه پوشیده شده، کلاهک قهوه‌ای نمدی بزرگ با حاشیهٔ همواره به داخل پیچیده و موج‌دار، و تیغه‌های فشرده، به‌آسانی جداشونده، کرم تا مایل به زرد و پایین‌رونده روی چوب مخروطیان.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Kookas, maltoinen, puulla kasvava helttasieni havupuiden kannoilla, rungoilla ja hautautuneilla juurilla, usein pieninä ryhminä. Lakki on kuiva ja hienon huopainen, ruosteen- tai oliivinruskea, pysyvästi sisäänkiertynyt, aaltoileva, usein liuskainen reuna. Lyhyt, paksu jalka on usein epäkeskinen tai sivussa ja tiheästi peittynyt tummanruskeaan tai mustaan samettimaiseen huopaan, mikä on luotettavin tuntomerkki maastossa. Tiheät, kermanväriset tai kellertävät heltat ovat pitkälle jalkaa myötäisiä, haarovat kiinnityskohdan lähellä ja irtoavat helposti lakin maltoon nähden. Rengasta ja tuppea ei ole.",
+      "cap": "Lakki on 5–20 cm leveä. Se on epäsäännöllinen ja keskeltä usein hieman painunut, kuiva ja hienon huopainen, ruosteenruskea, umbran- tai oliivinruskea, joskus tummemmin laikukas, ja sen reuna on pysyvästi sisäänkiertynyt, aaltoileva ja usein liuskainen.",
+      "hymenium": "Heltat ovat tiheitä, syvään myötäisiä, kermanvärisiä tai vaalean okrankeltaisia ja paksuja. Ne haarovat jalan luona ja voivat siellä liittyä poikittaisilla suonilla, ja ne irtoavat helposti lakin maltoon nähden.",
+      "stipe": "Jalka on 3–8 cm pitkä ja 1,5–4 cm paksu. Se on lyhyt, tanakka, usein epäkeskinen tai kokonaan sivussa ja tiheästi peittynyt tummanruskeaan tai mustaan samettimaiseen huopaan. Rengasta ja tuppea ei ole.",
+      "flesh": "Malto on paksua, kiinteää ja kermanvalkoista tai vaalean kellertävää. Se ei muuta väriä leikkauspinnalla. Maku on karvas ja hapan, tuoksu hapan tai heikko.",
+      "sporePrint": "Itiöpöly on ruskeaa. Itiöt ovat 5–6 × 3–4,5 µm, ellipsoidiset ja sileät.",
+      "habitat": "Se kasvaa mäntyjen ja muiden havupuiden kannoilla, rungoilla ja hautautuneilla juurilla, harvemmin lehtipuulla, yksittäin tai ryhminä. Se itiöemii heinäkuusta marraskuuhun.",
+      "uses": "nahuby.sk pitää lajia myrkyllisenä (Jedovatá huba) ja kertoo, että toistuva käyttö on aiheuttanut vakavia allergioita, joten sitä ei suositella. First Nature kutsuu sitä syömäkelvottomaksi ja mahdollisesti myrkylliseksi ja kehottaa painokkaasti olemaan keräämättä sitä ravinnoksi, mutta mainitsee, että nuoria itiöemiä syödään osissa Itä-Eurooppaa ja että vanhemmat ovat karvaita ja voivat aiheuttaa vatsavaivoja. botany.cz listaa sen yhä syötäväksi, mutta maultaan heikommaksi, sopivaksi vain pieninä määrinä seoksissa, ja varoittaa, että se voi aiheuttaa joillekin ihmisille terveysongelmia. myko.cz ei suosittele keräämistä. Tässä sitä pidetään myrkyllisenä.",
+      "confusion": "Paxillus involutus on tyypillisesti pienempi, kasvaa maassa eikä puulla, sillä on sileä tai vain säikeinen, ei-samettinen jalka ja ruskehtavat heltat, jotka tummuvat painettaessa. Tapinella panuoides on paljon pienempi, lähes jalaton ja viuhkamainen, ja kasvaa työstetyllä puulla.",
+      "notes": "Hyödyllisimmät tuntomerkit maastossa ovat lyhyt, paksu, usein epäkeskinen jalka, joka on tiheästi peittynyt tummanruskeaan tai mustaan samettimaiseen huopaan, kookas huopainen ruskea lakki pysyvästi sisäänkiertyneine aaltoilevine reunoineen sekä tiheät, helposti irtoavat, kermanväriset tai kellertävät myötäiset heltat havupuulla.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "samettijalka"
+    },
+    "fr": {
+      "description": "Un gros rollrim charnu, lignicole, des souches, des troncs et des racines enterrées de conifères, souvent en petits groupes. Le chapeau est sec et finement feutré, brun rouille à brun olive, à marge durablement enroulée, ondulée, souvent lobée. Le pied court et épais est souvent excentré ou latéral et densément revêtu d’un feutre velouté brun foncé à noir, caractère de terrain le plus fiable. Les lames serrées, crème à jaunâtres, sont longuement décurrentes, se fourchent près de l’insertion et se détachent facilement de la chair du chapeau. Il n’y a ni anneau ni volve.",
+      "cap": "Le chapeau mesure 5–20 cm de diamètre. Il est irrégulier et souvent un peu déprimé au centre, sec et finement feutré, rouille, ombre ou brun olive, parfois taché de plus foncé, et possède une marge durablement enroulée, ondulée et souvent lobée.",
+      "hymenium": "Les lames sont serrées, longuement décurrentes, crème à jaune ocre pâle, et épaisses. Elles se fourchent près du pied et peuvent y être réunies par des veines transversales, et se détachent facilement de la chair du chapeau.",
+      "stipe": "Le pied mesure 3–8 cm de long et 1,5–4 cm d’épaisseur. Il est court, trapu, souvent excentré ou entièrement latéral, et densément revêtu d’un feutre velouté brun foncé à noir. Il n’y a ni anneau ni volve.",
+      "flesh": "La chair est épaisse, ferme et blanc crème à jaunâtre pâle. Elle ne change pas de couleur à la coupe. La saveur est amère et acide, l’odeur acide ou peu distincte.",
+      "sporePrint": "La sporée est brune. Les spores mesurent 5–6 × 3–4,5 µm, sont ellipsoïdes et lisses.",
+      "habitat": "Il pousse sur les souches, les troncs et les racines enterrées des pins et d’autres conifères, plus rarement sur le bois de feuillus, isolé ou en groupes. Il fructifie de juillet à novembre.",
+      "uses": "nahuby.sk traite l’espèce comme toxique (Jedovatá huba) et indique qu’une consommation fréquente a provoqué de graves allergies, si bien qu’elle n’est pas recommandée. First Nature la dit non comestible et éventuellement toxique, et déconseille fortement de la récolter pour l’alimentation, tout en notant que les jeunes sporophores sont consommés dans certaines régions d’Europe de l’Est et que les plus âgés sont amers et peuvent provoquer des troubles gastriques. botany.cz la mentionne encore comme comestible, mais de goût médiocre, convenant seulement en petites quantités dans des mélanges, et prévient qu’elle peut causer des problèmes de santé chez certaines personnes. myko.cz déconseille de la récolter. Elle est ici traitée comme toxique.",
+      "confusion": "Paxillus involutus est typiquement plus petit, pousse sur le sol plutôt que sur le bois, a un pied lisse ou simplement fibreux, non velouté, et des lames brunâtres qui noircissent à la pression. Tapinella panuoides est beaucoup plus petit, presque dépourvu de pied et en forme d’éventail, et pousse sur le bois travaillé.",
+      "notes": "Les caractères de terrain les plus utiles sont le pied court, épais, souvent excentré, densément revêtu d’un feutre velouté brun foncé à noir, le grand chapeau brun feutré à marge durablement enroulée et ondulée, et les lames serrées, facilement détachables, crème à jaunâtres et décurrentes, sur bois de conifère.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Paxille à pied noir"
+    },
+    "he": {
+      "description": "פטרייה גדולה ובשרנית, מפרקת עץ, על גדמים, גזעים ושורשים קבורים של מחטניים, לעיתים קרובות בקבוצות קטנות. הכובע יבש ולבדד דק, חום-חלודה עד חום-זית, עם שוליים מגולגלים באופן קבוע, גליים ולעיתים מפורצים. הרגל הקצרה והעבה לרוב אקסצנטרית או צדדית ומכוסה בצפיפות בלבד קטיפתי חום כהה עד שחור, הסימן האמין ביותר בשדה. הדפים הצפופים, בגוון קרם עד צהבהב, יורדים עמוק על הרגל, מתפצלים ליד החיבור ומתנתקים בקלות מבשר הכובע. אין טבעת ואין נרתיק.",
+      "cap": "הכובע בקוטר 5–20 cm. הוא בלתי סדיר ולעיתים שקוע מעט במרכז, יבש ולבדד דק, חלודה, אומברה או חום-זית, לעיתים עם כתמים כהים יותר, ובעל שוליים מגולגלים באופן קבוע, גליים ולעיתים מפורצים.",
+      "hymenium": "הדפים צפופים, יורדים עמוק, בגוון קרם עד צהוב-אוקר חיוור, ועבים. ליד הרגל הם מתפצלים ועשויים להיות מחוברים שם בעורקים רוחביים, ומתנתקים בקלות מבשר הכובע.",
+      "stipe": "הרגל באורך 3–8 cm ובעובי 1,5–4 cm. היא קצרה, גסה, לרוב אקסצנטרית או צדדית לגמרי, ומכוסה בצפיפות בלבד קטיפתי חום כהה עד שחור. אין טבעת ואין נרתיק.",
+      "flesh": "הבשר עבה, מוצק ולבן-קרם עד צהבהב חיוור. הוא אינו משנה צבע בחיתוך. הטעם מר וחמצמץ, והריח חמצמץ או לא אופייני.",
+      "sporePrint": "אבקת הנבגים חומה. הנבגים 5–6 × 3–4,5 µm, אליפסואידיים וחלקים.",
+      "habitat": "היא גדלה על גדמים, גזעים ושורשים קבורים של אורנים ומחטניים אחרים, לעיתים נדירות יותר על עץ של רחבי-עלים, בבדידות או בקבוצות. היא מניבה מיולי עד נובמבר.",
+      "uses": "nahuby.sk מתייחס למין כרעיל (Jedovatá huba) ומציין שצריכה תכופה גרמה לאלרגיות חמורות, ולכן אינו מומלץ. First Nature מכנה אותו בלתי אכיל ואולי רעיל, וממליץ בתוקף שלא לאסוף אותו למאכל, תוך ציון שגופי פרי צעירים נאכלים בחלקים של מזרח אירופה, ושבוגרים יותר מרים ועלולים לגרום להפרעות קיבה. botany.cz עדיין מציין אותו כאכיל אך בטעם נחות, מתאים רק בכמויות קטנות בתערובות, ומזהיר שהוא עלול לגרום לבעיות בריאות אצל אנשים מסוימים. myko.cz אינו ממליץ לאסוף אותו. כאן הוא מטופל כרעיל.",
+      "confusion": "Paxillus involutus בדרך כלל קטן יותר, גדל על הקרקע ולא על עץ, יש לו רגל חלקה או סיבית בלבד, לא קטיפתית, ודפים חומים שכהים בלחיצה. Tapinella panuoides קטן בהרבה, כמעט בלי רגל ובצורת מניפה, וגדל על עץ מעובד.",
+      "notes": "הסימנים המועילים ביותר בשדה הם הרגל הקצרה והעבה, לרוב האקסצנטרית, המכוסה בצפיפות בלבד קטיפתי חום כהה עד שחור, הכובע החום הלבדד הגדול עם שוליים מגולגלים וגליים באופן קבוע, והדפים הצפופים, המתנתקים בקלות, בגוון קרם עד צהבהב ויורדים, על עץ מחטניים.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "शंकुधारी ठूँठों, तनों और दबे हुए जड़ों पर उगने वाला एक बड़ा, मांसल, काष्ठ-सड़ाने वाला कवक, अक्सर छोटे समूहों में। टोपी सूखी और बारीक महसूसी होती है, जंग-भूरे से जैतून-भूरे रंग की, लगातार अंदर की ओर मुड़ी, लहरदार, अक्सर खण्डित किनारे वाली। छोटा, मोटा डंठल अक्सर उत्केन्द्रीय या पार्श्व होता है और गहरे भूरे से काले मखमली महसूस से घना ढका रहता है, जो सबसे विश्वसनीय क्षेत्र-लक्षण है। घनी, क्रीम से पीलाभ गिलें डंठल पर गहरी उतरती हैं, जुड़ाव के पास शाखित होती हैं, और टोपी के गूदे से आसानी से अलग हो जाती हैं। वलय और वॉल्वा नहीं होते।",
+      "cap": "टोपी 5–20 cm चौड़ी होती है। यह अनियमित और बीच में अक्सर थोड़ी धँसी हुई, सूखी और बारीक महसूसी, जंग-सी, अम्बरा या जैतून-भूरी, कभी-कभी गहरे धब्बों वाली होती है, और इसका किनारा लगातार अंदर की ओर मुड़ा, लहरदार और अक्सर खण्डित रहता है।",
+      "hymenium": "गिलें घनी, गहरी उतरती, क्रीम से फीकी गेरुआ-पीली, और मोटी होती हैं। वे डंठल के पास शाखित होती हैं और वहाँ अनुप्रस्थ शिराओं से जुड़ी हो सकती हैं, तथा टोपी के गूदे से आसानी से अलग हो जाती हैं।",
+      "stipe": "डंठल 3–8 cm लंबा और 1.5–4 cm मोटा होता है। यह छोटा, मजबूत, अक्सर उत्केन्द्रीय या पूरी तरह पार्श्व होता है और गहरे भूरे से काले मखमली महसूस से घना ढका रहता है। वलय और वॉल्वा नहीं होते।",
+      "flesh": "गूदा मोटा, ठोस और क्रीम-सफेद से फीका पीलाभ होता है। काटने पर रंग नहीं बदलता। स्वाद कड़वा और खट्टा है, गंध खट्टी या अस्पष्ट।",
+      "sporePrint": "बीजाणु-छाप भूरी होती है। बीजाणु 5–6 × 3–4.5 µm, दीर्घवृत्ताकार और चिकने होते हैं।",
+      "habitat": "यह चीड़ और अन्य शंकुधारी ठूँठों, तनों और दबी जड़ों पर उगता है, अधिक विरल रूप से पर्णपाती लकड़ी पर, अकेले या समूहों में। यह जुलाई से नवंबर तक फलता है।",
+      "uses": "nahuby.sk इस जाति को विषैला (Jedovatá huba) मानता है और बताता है कि बार-बार सेवन से गंभीर एलर्जी हुई, इसलिए इसकी सलाह नहीं दी जाती। First Nature इसे अखाद्य और संभवतः विषैला कहता है, और भोजन के लिए न तोड़ने की दृढ़ सलाह देता है, साथ यह भी नोट करता है कि पूर्वी यूरोप के कुछ भागों में युवा फलकाय खाए जाते हैं और पुराने कड़वे होते हैं तथा पेट की तकलीफ कर सकते हैं। botany.cz अभी भी इसे खाद्य परन्तु निम्न स्वाद वाला बताता है, केवल मिश्रणों में छोटी मात्रा में उपयुक्त, और चेतावनी देता है कि कुछ लोगों में यह स्वास्थ्य समस्याएँ पैदा कर सकता है। myko.cz इसे तोड़ने की सलाह नहीं देता। यहाँ इसे विषैला माना गया है।",
+      "confusion": "Paxillus involutus आमतौर पर छोटा होता है, मिट्टी पर उगता है लकड़ी पर नहीं, इसका डंठल चिकना या केवल रेशेदार, गैर-मखमली होता है, और भूरी-सी गिलें दबाव से गहरी हो जाती हैं। Tapinella panuoides बहुत छोटा, लगभग बिना डंठल का और पंखे के आकार का होता है, और कार्यित लकड़ी पर उगता है।",
+      "notes": "सबसे उपयोगी क्षेत्र-लक्षण हैं छोटा, मोटा, अक्सर उत्केन्द्रीय डंठल जो गहरे भूरे से काले मखमली महसूस से घना ढका है, लगातार अंदर मुड़े लहरदार किनारे वाली बड़ी महसूसी भूरी टोपी, और शंकुधारी लकड़ी पर घनी, आसानी से अलग होने वाली, क्रीम से पीलाभ उतरती गिलें।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika, mesnata, drvna gljiva koja raste na panjevima, deblima i zakopanim korijenima crnogorice, često u malim skupinama. Klobuk je suh i fino filcast, rđastocrvenosmeđ do maslinastosmeđ, s trajno podvinutim, valovitim, često režnjevitim rubom. Kratak, debeo stručak često je ekscentričan ili bočan i gusto prekriven tamnosmeđim do crnim baršunastim filcem, što je najpouzdaniji terenski znak. Guste, kremaste do žućkaste listići duboko silaze niz stručak, pri hvatištu se račvaju i lako se odvajaju od mesa klobuka. Nema vjenčića ni ovoja.",
+      "cap": "Klobuk ima 5–20 cm u promjeru. Nepravilan je i u sredini često malo udubljen, suh i fino filcast, rđast, umbrasto ili maslinastosmeđ, ponekad s tamnijim pjegama, i ima trajno podvinut, valovit i često režnjevit rub.",
+      "hymenium": "Listići su gusti, duboko silazni, kremasti do blijedo oker-žuti i debeli. Pri stručku se račvaju i mogu biti povezani poprečnim žilicama, a od mesa klobuka lako se odvajaju.",
+      "stipe": "Stručak je 3–8 cm dug i 1,5–4 cm debeo. Kratak je, zdepast, često ekscentričan ili potpuno bočan i gusto prekriven tamnosmeđim do crnim baršunastim filcem. Nema vjenčića ni ovoja.",
+      "flesh": "Meso je debelo, čvrsto i kremasto bijelo do blijedo žućkasto. Na presjeku ne mijenja boju. Okus je gorak i kiseo, a miris kiseo ili neizražen.",
+      "sporePrint": "Otisak spora je smeđ. Spore mjere 5–6 × 3–4,5 µm, elipsoidne su i glatke.",
+      "habitat": "Raste na panjevima, deblima i zakopanim korijenima borova i drugih crnogoričnih stabala, rjeđe na drvu bjelogorice, pojedinačno ili u skupinama. Plodišta se pojavljuju od srpnja do studenoga.",
+      "uses": "nahuby.sk vrstu smatra otrovnom (Jedovatá huba) i navodi da je česta konzumacija uzrokovala teške alergije, stoga se ne preporučuje. First Nature je označuje kao nejestivu i moguće otrovnu te snažno preporučuje da se ne bere za jelo, uz napomenu da se mlada plodišta u dijelovima Istočne Europe jedu, a starija su gorka i mogu uzrokovati želučane tegobe. botany.cz je još uvijek navodi kao jestivu, ali slabijeg okusa, prikladnu samo u malim količinama u smjesama, i upozorava da kod nekih ljudi može izazvati zdravstvene tegobe. myko.cz je ne preporučuje brati. Ovdje je smatramo otrovnom.",
+      "confusion": "Paxillus involutus tipično je manji, raste na tlu a ne na drvu, ima gladak ili tek vlaknast, nebaršunast stručak i smeđaste listiće koji potamne na pritisak. Tapinella panuoides znatno je manja, gotovo bez stručka i lepezasta, i raste na obrađenom drvu.",
+      "notes": "Najkorisniji terenski znakovi su kratak, debeo, često ekscentričan stručak gusto prekriven tamnosmeđim do crnim baršunastim filcem, velik filcast smeđ klobuk s trajno podvinutim valovitim rubom te gusti, lako odvojivi, kremasti do žućkasti silazni listići na drvu crnogorice.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Nagy, húsos, korhadéklakó gomba fenyők tuskóin, törzsein és eltemetett gyökerein, gyakran kis csoportokban. A kalap száraz és finoman nemezes, rozsdabarnától olívabarnáig, tartósan begöngyölt, hullámos, gyakran karéjos széllel. A rövid, vastag tönk gyakran excentrikus vagy oldalsó, és sűrűn borítja sötétbarna vagy fekete bársonyos nemez, ami a legmegbízhatóbb terepi bélyeg. A sűrű, krémszínű vagy sárgás lemezek mélyen lefutnak a tönkre, az illeszkedésnél elágaznak, és könnyen elválnak a kalap húsától. Nincs gallér és nincs bocskor.",
+      "cap": "A kalap 5–20 cm átmérőjű. Szabálytalan és a közepén gyakran kissé bemélyedő, száraz és finoman nemezes, rozsdás, umbra- vagy olívabarna, néha sötétebb foltokkal, tartósan begöngyölt, hullámos és gyakran karéjos széllel.",
+      "hymenium": "A lemezek sűrűek, mélyen lefutók, krémszínűek vagy halvány okkersárgák, és vastagok. A tönknél elágaznak, ott keresztérkekkel is összekapcsolódhatnak, és könnyen elválnak a kalap húsától.",
+      "stipe": "A tönk 3–8 cm hosszú és 1,5–4 cm vastag. Rövid, zömök, gyakran excentrikus vagy teljesen oldalsó, és sűrűn borítja sötétbarna vagy fekete bársonyos nemez. Nincs gallér és nincs bocskor.",
+      "flesh": "A hús vastag, szilárd, krémszínű-fehér vagy halvány sárgás. Vágáskor nem változtatja a színét. Íze keserű és savanyú, szaga savanyú vagy nem jellemző.",
+      "sporePrint": "A spórapor barna. A spórák 5–6 × 3–4,5 µm-esek, ellipszoidok és simák.",
+      "habitat": "Fenyők és más tűlevelűek tuskóin, törzsein és eltemetett gyökerein nő, ritkábban lombos fa anyagán, magánosan vagy csoportokban. Júliustól novemberig terem.",
+      "uses": "A nahuby.sk a fajt mérgezőnek tekinti (Jedovatá huba), és feljegyzi, hogy a gyakori fogyasztás súlyos allergiákat okozott, ezért nem ajánlott. A First Nature ehetetlennek és esetleg mérgezőnek nevezi, és határozottan ellenzi az étkezési gyűjtést, megjegyezve, hogy a fiatal termőtesteket Kelet-Európa egyes részein fogyasztják, az idősebbek pedig keserűek és gyomorpanaszokat okozhatnak. A botany.cz továbbra is ehetőnek, de gyengébb ízűnek tünteti fel, csak kis mennyiségben, keverékekben alkalmasnak, és figyelmeztet, hogy egyes embereknél egészségi problémákat okozhat. A myko.cz nem ajánlja a gyűjtését. Itt mérgezőnek tekintjük.",
+      "confusion": "A Paxillus involutus tipikusan kisebb, talajon nő, nem fán, sima vagy csupán szálas, nem bársonyos tönkje van, és barnás lemezei nyomásra sötétednek. A Tapinella panuoides sokkal kisebb, majdnem tönktelen és legyező alakú, és megmunkált fán nő.",
+      "notes": "A leghasznosabb terepi bélyegek a rövid, vastag, gyakran excentrikus tönk, sűrűn borítva sötétbarna vagy fekete bársonyos nemezzel, a nagy nemezes barna kalap tartósan begöngyölt hullámos széllel, valamint a sűrű, könnyen elváló, krémszínű vagy sárgás lefutó lemezek tűlevelű fán.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Bársonyostönkű cölöpgomba"
+    },
+    "id": {
+      "description": "Jamur besar, berdaging, pelapuk kayu pada tunggul, batang, dan akar terkubur tumbuhan konifer, sering dalam kelompok kecil. Tudung kering dan berbulu felt halus, cokelat karat hingga cokelat zaitun, dengan tepi yang terus-menerus terlipat ke dalam, bergelombang, sering berlekuk. Tangkai pendek dan tebal sering eksentrik atau lateral dan tertutup rapat oleh felt beludru cokelat tua hingga hitam, ciri lapangan yang paling andal. Insang yang rapat, krem hingga kekuningan, turun dalam sepanjang tangkai, bercabang dekat perlekatan, dan mudah terlepas dari daging tudung. Tidak ada cincin dan tidak ada volva.",
+      "cap": "Tudung berukuran 5–20 cm. Bentuknya tidak beraturan dan di tengah sering agak cekung, kering dan berbulu felt halus, berwarna karat, umbra, atau cokelat zaitun, kadang dengan bercak lebih gelap, dan memiliki tepi yang terus-menerus terlipat ke dalam, bergelombang, dan sering berlekuk.",
+      "hymenium": "Insang rapat, turun dalam, krem hingga kuning oker pucat, dan tebal. Mereka bercabang dekat tangkai dan di situ dapat disatukan oleh urat melintang, serta mudah terlepas dari daging tudung.",
+      "stipe": "Tangkai panjangnya 3–8 cm dan tebalnya 1,5–4 cm. Ia pendek, kekar, sering eksentrik atau sepenuhnya lateral, dan tertutup rapat oleh felt beludru cokelat tua hingga hitam. Tidak ada cincin dan tidak ada volva.",
+      "flesh": "Daging tebal, teguh, dan putih krem hingga kekuningan pucat. Warnanya tidak berubah ketika dipotong. Rasanya pahit dan asam, baunya asam atau tidak khas.",
+      "sporePrint": "Jejak spora berwarna cokelat. Spora berukuran 5–6 × 3–4,5 µm, elipsoidal dan halus.",
+      "habitat": "Tumbuh pada tunggul, batang, dan akar terkubur pinus dan konifer lain, lebih jarang pada kayu daun, sendiri atau berkelompok. Ia berbuah dari Juli hingga November.",
+      "uses": "nahuby.sk memperlakukan spesies ini sebagai beracun (Jedovatá huba) dan mencatat bahwa konsumsi yang sering telah menimbulkan alergi parah, sehingga tidak dianjurkan. First Nature menyebutnya tidak dapat dimakan dan mungkin beracun, dan sangat menganjurkan agar tidak dipetik untuk makanan, sambil mencatat bahwa tubuh buah muda dimakan di bagian Eropa Timur dan yang lebih tua pahit serta dapat menimbulkan gangguan perut. botany.cz masih mencantumkannya sebagai dapat dimakan tetapi rasanya lebih rendah, hanya cocok dalam jumlah kecil dalam campuran, dan memperingatkan bahwa ia dapat menimbulkan masalah kesehatan pada sebagian orang. myko.cz tidak menganjurkan pemetikan. Di sini ia diperlakukan sebagai beracun.",
+      "confusion": "Paxillus involutus biasanya lebih kecil, tumbuh di tanah bukan pada kayu, memiliki tangkai yang halus atau hanya berserat, tidak beludru, dan insang kecokelatan yang menggelap ketika ditekan. Tapinella panuoides jauh lebih kecil, hampir tanpa tangkai dan berbentuk kipas, dan tumbuh pada kayu yang dikerjakan.",
+      "notes": "Ciri lapangan yang paling berguna adalah tangkai pendek, tebal, sering eksentrik yang tertutup rapat oleh felt beludru cokelat tua hingga hitam, tudung cokelat berbulu felt yang besar dengan tepi terlipat bergelombang secara terus-menerus, dan insang rapat yang mudah terlepas, krem hingga kekuningan dan menurun, pada kayu konifer.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un grosso fungo carnoso, lignicolo, di ceppi, tronchi e radici interrate di conifere, spesso in piccoli gruppi. Il cappello è asciutto e finemente feltrato, bruno-ruggine o bruno-olivastro, con margine persistentemente involuto, ondulato e spesso lobato. Il gambo corto e tozzo è spesso eccentrico o laterale ed è densamente rivestito di un feltro vellutato bruno scuro o nero, il carattere di campo più affidabile. Le lamelle fitte, crema o giallastre, sono profondamente decorrenti, si ramificano vicino all’attaccatura e si staccano facilmente dalla carne del cappello. Non ci sono anello né volva.",
+      "cap": "Il cappello misura 5–20 cm di diametro. È irregolare e spesso leggermente depresso al centro, asciutto e finemente feltrato, rugginoso, umbrino o bruno-olivastro, a volte con macchie più scure, e ha un margine persistentemente involuto, ondulato e spesso lobato.",
+      "hymenium": "Le lamelle sono fitte, profondamente decorrenti, crema o giallo ocra pallido, e spesse. Si ramificano presso il gambo e possono esservi riunite da vene trasversali, e si staccano facilmente dalla carne del cappello.",
+      "stipe": "Il gambo misura 3–8 cm di lunghezza e 1,5–4 cm di spessore. È corto, tozzo, spesso eccentrico o interamente laterale, e densamente rivestito di un feltro vellutato bruno scuro o nero. Non ci sono anello né volva.",
+      "flesh": "La carne è spessa, soda e bianco-crema o giallastra pallida. Non cambia colore al taglio. Il sapore è amaro e acido, l’odore acido o poco distintivo.",
+      "sporePrint": "La sporata è bruna. Le spore misurano 5–6 × 3–4,5 µm, sono ellissoidali e lisce.",
+      "habitat": "Cresce su ceppi, tronchi e radici interrate di pini e altre conifere, più raramente su legno di latifoglie, isolato o in gruppi. Fruttifica da luglio a novembre.",
+      "uses": "nahuby.sk tratta la specie come velenosa (Jedovatá huba) e riferisce che il consumo frequente ha causato gravi allergie, per cui non è raccomandata. First Nature la definisce non commestibile e possibilmente velenosa, e sconsiglia vivamente di raccoglierla a scopo alimentare, osservando che i corpi fruttiferi giovani sono mangiati in alcune parti dell’Europa orientale e che quelli più vecchi sono amari e possono provocare disturbi gastrici. botany.cz la elenca ancora come commestibile, ma di sapore mediocre, adatta solo in piccole quantità nelle miscele, e avverte che può causare problemi di salute in alcune persone. myko.cz sconsiglia di raccoglierla. Qui è trattata come velenosa.",
+      "confusion": "Paxillus involutus è tipicamente più piccolo, cresce sul terreno anziché sul legno, ha un gambo liscio o soltanto fibroso, non vellutato, e lamelle brunastre che scuriscono alla pressione. Tapinella panuoides è molto più piccolo, quasi privo di gambo e a forma di ventaglio, e cresce su legno lavorato.",
+      "notes": "I caratteri di campo più utili sono il gambo corto, tozzo, spesso eccentrico, densamente rivestito di feltro vellutato bruno scuro o nero, il grande cappello bruno feltrato con margine persistentemente involuto e ondulato, e le lamelle fitte, facilmente staccabili, crema o giallastre e decorrenti, su legno di conifera.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "針葉樹の切り株、幹、埋もれた根に生じる大型で肉質の木材腐朽菌で、しばしば小さな群れになる。かさは乾き、細かいフェルト状で、さび褐色からオリーブ褐色、縁は持続的に内巻きで波打ち、しばしば浅裂する。短く太い柄はしばしば偏心または側生し、暗褐色から黒色のビロード状フェルトに密に覆われ、これが最も信頼できる野外形質である。密なクリームから黄みを帯びたひだは柄を深く垂生し、付着部付近で分枝し、かさの肉から容易に剥がれる。つばもつぼもない。",
+      "cap": "かさは径 5–20 cm。不規則で中央がややくぼむことが多く、乾いて細かいフェルト状、さび色、アンバーまたはオリーブ褐色で、ときに暗い斑があり、縁は持続的に内巻きで波打ち、しばしば浅裂する。",
+      "hymenium": "ひだは密、深く垂生、クリームから淡い黄土色で厚い。柄の近くで分枝し、そこで横脈によって結ばれることがあり、かさの肉から容易に剥がれる。",
+      "stipe": "柄は長さ 3–8 cm、太さ 1.5–4 cm。短く太く、しばしば偏心または全く側生し、暗褐色から黒色のビロード状フェルトに密に覆われる。つばもつぼもない。",
+      "flesh": "肉は厚く、堅く、クリーム白色から淡い黄みを帯びる。切っても色は変わらない。味は苦く酸味があり、匂いは酸味があるかかすかである。",
+      "sporePrint": "胞子紋は褐色。胞子は 5–6 × 3–4.5 µm、楕円形で平滑。",
+      "habitat": "マツや他の針葉樹の切り株、幹、埋もれた根に生じ、よりまれに広葉樹材にも、単生または群れになる。七月から十一月に子実体をつける。",
+      "uses": "nahuby.sk はこの種を有毒（Jedovatá huba）とし、頻繁な摂取が重いアレルギーを起こしたため推奨しないと記す。First Nature は食用に適さず、場合により有毒とし、食用に採集しないよう強く勧め、東欧の一部では若い子実体が食べられること、古いものは苦く胃の不調を起こしうることを記す。botany.cz はなお食用だが味は劣り、混ぜ物に少量だけ向きとし、一部の人では健康上の問題を起こしうると警告する。myko.cz は採集を勧めない。ここでは有毒として扱う。",
+      "confusion": "Paxillus involutus は普通より小型で、木材ではなく地上に生じ、滑らかまたは単に繊維質でビロード状でない柄をもち、圧すると暗くなる褐色がかったひだがある。Tapinella panuoides ははるかに小型で、ほとんど無柄で扇形、加工材上に生じる。",
+      "notes": "最も有用な野外形質は、暗褐色から黒色のビロード状フェルトに密に覆われた短く太い、しばしば偏心する柄、持続的に内巻きで波打つ縁をもつ大型のフェルト状褐色のかさ、および針葉樹材上の密で剥がれやすいクリームから黄みを帯びた垂生のひだである。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "ニワタケ"
+    },
+    "ko": {
+      "description": "침엽수의 그루터기, 줄기, 묻힌 뿌리에서 자라는 크고 육질의 목재 부후균으로, 종종 작은 무리를 이룬다. 갓은 마르고 잔잔한 융모상이며 녹슨 갈색에서 올리브갈색이고, 가장자리는 지속적으로 안쪽으로 말리고 물결치며 종종 갈라진다. 짧고 굵은 대는 흔히 편심이거나 옆쪽으로 나며 암갈색에서 검은색의 벨벳 같은 융모로 촘촘히 덮여 있어, 가장 믿을 만한 야외 특징이다. 빽빽한 크림색에서 누런색의 주름은 대를 따라 깊게 내려오고, 부착부 근처에서 갈라지며 갓의 살에서 쉽게 떨어진다. 턱받이와 대주머니는 없다.",
+      "cap": "갓은 지름 5–20 cm이다. 불규칙하고 가운데가 종종 약간 움푹하며, 마르고 잔잔한 융모상이고, 녹슨색, 엄버 또는 올리브갈색이며 때로 더 어두운 얼룩이 있고, 가장자리는 지속적으로 안쪽으로 말리고 물결치며 종종 갈라진다.",
+      "hymenium": "주름은 빽빽하고 깊게 내려오며 크림색에서 옅은 황토노란색이고 두껍다. 대 근처에서 갈라지고 그곳에서 가로맥으로 이어질 수 있으며, 갓의 살에서 쉽게 떨어진다.",
+      "stipe": "대는 길이 3–8 cm, 두께 1.5–4 cm이다. 짧고 굵으며 흔히 편심이거나 완전히 옆쪽이고, 암갈색에서 검은색의 벨벳 같은 융모로 촘촘히 덮여 있다. 턱받이와 대주머니는 없다.",
+      "flesh": "살은 두껍고 단단하며 크림빛 흰색에서 옅은 누런색이다. 잘라도 색이 변하지 않는다. 맛은 쓰고 시며, 냄새는 시거나 뚜렷하지 않다.",
+      "sporePrint": "포자무늬는 갈색이다. 포자는 5–6 × 3–4.5 µm, 타원형이고 매끄럽다.",
+      "habitat": "소나무와 다른 침엽수의 그루터기, 줄기, 묻힌 뿌리에서 자라며, 드물게는 활엽수 나무에서도, 혼자 또는 무리져 난다. 칠월부터 십일월까지 자실체를 낸다.",
+      "uses": "nahuby.sk는 이 종을 독성(Jedovatá huba)으로 다루며, 잦은 섭취가 심한 알레르기를 일으켰으므로 권하지 않는다고 적는다. First Nature는 식용 부적합하고 독성이 있을 수 있다고 하며 식용으로 채집하지 말 것을 강하게 권하고, 동유럽 일부에서는 어린 자실체를 먹으며 오래된 것은 쓰고 위장 장애를 일으킬 수 있다고 적는다. botany.cz는 여전히 식용이지만 맛이 떨어지고 혼합물에 소량만 적합하다고 하며, 일부 사람에게는 건강 문제를 일으킬 수 있다고 경고한다. myko.cz는 채집을 권하지 않는다. 여기서는 독성으로 다룬다.",
+      "confusion": "Paxillus involutus는 대체로 더 작고 나무가 아니라 땅에서 자라며, 매끈하거나 단지 섬유질이고 벨벳이 아닌 대와, 누르면 어두워지는 갈색빛 주름을 가진다. Tapinella panuoides는 훨씬 작고 거의 대가 없으며 부채 모양이고, 가공된 나무에서 자란다.",
+      "notes": "가장 유용한 야외 특징은 암갈색에서 검은색의 벨벳 같은 융모로 촘촘히 덮인 짧고 굵으며 흔히 편심인 대, 지속적으로 안쪽으로 말리고 물결치는 가장자리를 가진 큰 융모상 갈색 갓, 그리고 침엽수 나무 위의 빽빽하고 쉽게 떨어지는 크림색에서 누런색의 내려오는 주름이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Didelis, mėsingas, ant medienos augantis grybas spygliuočių kelmuose, kamienuose ir užkastose šaknyse, dažnai nedidelėmis kuokštelėmis. Kepurėlė sausa ir smulkiai veltinė, rūdžių iki alyvų rudos, su nuolat įriestu, banguotu, dažnai skiautėtu kraštu. Trumpas, storas kotas dažnai ekscentriškas arba šoninis ir tankiai apaugęs tamsiai ruda iki juoda aksominiu veltiu – tai patikimiausias požymis gamtoje. Tankios, kreminės iki gelsvos lakšteliai giliai nuauga kotu, prie prisitvirtinimo šakojasi ir lengvai atsiskiria nuo kepurėlės minkštimo. Žiedo ir makšties nėra.",
+      "cap": "Kepurėlė yra 5–20 cm skersmens. Ji netaisyklinga ir per vidurį dažnai šiek tiek įdubusi, sausa ir smulkiai veltinė, rūdžių, umbrinė arba alyvų ruda, kartais su tamsesnėmis dėmėmis, ir turi nuolat įriestą, banguotą ir dažnai skiautėtą kraštą.",
+      "hymenium": "Lakšteliai tankūs, giliai nuaugantys, kreminiai iki blankiai ochriškai geltoni ir stori. Prie koto jie šakojasi ir ten gali būti sujungti skersinėmis gyslelėmis, ir lengvai atsiskiria nuo kepurėlės minkštimo.",
+      "stipe": "Kotas yra 3–8 cm ilgio ir 1,5–4 cm storio. Jis trumpas, storas, dažnai ekscentriškas arba visai šoninis ir tankiai apaugęs tamsiai ruda iki juoda aksominiu veltiu. Žiedo ir makšties nėra.",
+      "flesh": "Minkštimas storas, kietas ir kreminės baltos iki blankiai gelsvos. Perpjovus spalvos nekeičia. Skonis kartus ir rūgštus, kvapas rūgštus arba neryškus.",
+      "sporePrint": "Sporų milteliai rudi. Sporos yra 5–6 × 3–4,5 µm, elipsoidinės ir lygios.",
+      "habitat": "Auga pušų ir kitų spygliuočių kelmuose, kamienuose ir užkastose šaknyse, rečiau ant lapuočių medienos, pavieniui arba kuokštelėmis. Derlius nuo liepos iki lapkričio.",
+      "uses": "nahuby.sk rūšį laiko nuodinga (Jedovatá huba) ir nurodo, kad dažnas vartojimas sukėlė sunkių alergijų, todėl jos nerekomenduojama. First Nature ją vadina nevalgia ir galbūt nuodinga ir primygtinai pataria nerenkti maistui, pažymėdama, kad jauni vaisiakūniai valgomi kai kuriose Rytų Europos dalyse, o senesni kartūs ir gali sukelti skrandžio sutrikimų. botany.cz ją vis dar nurodo kaip valgomą, bet prastesnio skonio, tinkančią tik mažais kiekiais mišiniuose, ir perspėja, kad kai kuriems žmonėms ji gali sukelti sveikatos problemų. myko.cz nerenkti nerekomenduoja. Čia ji laikoma nuodinga.",
+      "confusion": "Paxillus involutus paprastai mažesnis, auga ant dirvos, o ne ant medienos, turi lygų arba tik plaušuotą, neaksominį kotą ir rusvus lakštelius, kurie paspaudus patamsėja. Tapinella panuoides yra gerokai mažesnis, beveik be koto ir vėduokliškas, ir auga ant apdorotos medienos.",
+      "notes": "Naudingiausi požymiai gamtoje yra trumpas, storas, dažnai ekscentriškas kotas, tankiai apaugęs tamsiai ruda iki juoda aksominiu veltiu, didelė veltinė ruda kepurėlė su nuolat įriestu banguotu kraštu ir tankūs, lengvai atsiskiriantys, kreminiai iki gelsvi nuaugantys lakšteliai ant spygliuočių medienos.",
+      "names": [
+        "Juodkotė storalūpė"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Juodkotė meškutė"
+    },
+    "lv": {
+      "description": "Liela, miesīga, uz koksnes augoša sēne skuju koku celmiem, stumbriem un apraktām saknēm, bieži nelielās grupās. Cepurīte ir sausa un sīki filcaina, rūsganbrūna līdz olīvbrūnai, ar pastāvīgi ieritinātu, viļņotu, bieži daivainu malu. Īsais, resnais kātiņš bieži ir ekscentrisks vai sānu un blīvi klāts ar tumši brūnu līdz melnu samtainu filcu – tas ir uzticamākais pazīmes lauka apstākļos. Blīvās, krēmkrāsas līdz dzeltenīgām lapiņas dziļi nolaidenas pa kātiņu, pie piestiprinājuma zarojas un viegli atdalās no cepurītes mīkstuma. Gredzena un maksts nav.",
+      "cap": "Cepurīte ir 5–20 cm plata. Tā ir neregulāra un vidū bieži nedaudz iedobta, sausa un sīki filcaina, rūsgana, umbras vai olīvbrūna, dažreiz ar tumšākiem plankumiem, un tai ir pastāvīgi ieritināta, viļņota un bieži daivaina mala.",
+      "hymenium": "Lapiņas ir blīvas, dziļi nolaidenas, krēmkrāsas līdz bāli okrdzeltenām un biezas. Pie kātiņa tās zarojas un tur var būt savienotas ar šķērssdzīslām, un viegli atdalās no cepurītes mīkstuma.",
+      "stipe": "Kātiņš ir 3–8 cm garš un 1,5–4 cm resns. Tas ir īss, resns, bieži ekscentrisks vai pavisam sānu un blīvi klāts ar tumši brūnu līdz melnu samtainu filcu. Gredzena un maksts nav.",
+      "flesh": "Mīkstums ir biezs, stingrs un krēmbalti līdz bāli dzeltenīgam. Pārgriežot krāsu nemaina. Garša ir rūgta un skāba, smarža skāba vai neizteikta.",
+      "sporePrint": "Sporu pūderis ir brūns. Sporas ir 5–6 × 3–4,5 µm, elipsoidālas un gludas.",
+      "habitat": "Aug uz priežu un citu skuju koku celmiem, stumbriem un apraktām saknēm, retāk uz lapu koku koksnes, pa vienai vai grupās. Augļķermeņi no jūlija līdz novembrim.",
+      "uses": "nahuby.sk sugu uzskata par indīgu (Jedovatá huba) un norāda, ka bieža lietošana ir izraisījusi smagas alerģijas, tāpēc to neiesaka. First Nature to sauc par neēdamu un iespējams indīgu un stingri iesaka to nevākt ēšanai, piebilstot, ka jaunus augļķermeņus ēd daļās Austrumeiropas un ka vecāki ir rūgti un var izraisīt kuņģa traucējumus. botany.cz to joprojām uzskaita kā ēdamu, bet ar zemāku garšu, piemērotu tikai nelielos daudzumos maisījumos, un brīdina, ka dažiem cilvēkiem tā var izraisīt veselības problēmas. myko.cz neiesaka to vākt. Šeit to uzskata par indīgu.",
+      "confusion": "Paxillus involutus parasti ir mazāks, aug uz augsnes, nevis uz koksnes, tam ir gluds vai tikai šķiedrains, nesamtains kātiņš un brūnganas lapiņas, kas piespiežot kļūst tumšākas. Tapinella panuoides ir daudz mazāks, gandrīz bez kātiņa un vēdekļveida, un aug uz apstrādātas koksnes.",
+      "notes": "Noderīgākās pazīmes lauka apstākļos ir īsais, resnais, bieži ekscentriskais kātiņš, blīvi klāts ar tumši brūnu līdz melnu samtainu filcu, lielā filcainā brūnā cepurīte ar pastāvīgi ieritinātu viļņotu malu un blīvās, viegli atdalāmās, krēmkrāsas līdz dzeltenīgām nolaidenās lapiņas uz skuju koku koksnes.",
+      "names": [
+        "samtkāte"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446"
+      ],
+      "label": "Samtainā mietene"
+    },
+    "nl": {
+      "description": "Een grote, vlezige, houtbewonende krulzoom op stronken, stammen en begraven wortels van naaldbomen, vaak in kleine bundels. De hoed is droog en fijn viltig, roest- tot olijfbruin, met een blijvend ingerolde, golvende, vaak gelobde rand. De korte, dikke steel is vaak excentrisch of zijdelings en dicht bedekt met donkerbruin tot zwart fluweelachtig vilt, het betrouwbaarste veldkenmerk. De dichte, roomkleurige tot geelachtige platen lopen ver langs de steel af, vertakken zich bij de aanhechting en laten zich makkelijk van het hoedvlees losmaken. Er is geen ring en geen beurs.",
+      "cap": "De hoed is 5–20 cm breed. Hij is onregelmatig en in het midden vaak iets ingedeukt, droog en fijn viltig, roestkleurig, omber- of olijfbruin, soms met donkere vlekken, en heeft een blijvend ingerolde, golvende en vaak gelobde rand.",
+      "hymenium": "De platen zijn dicht opeen, diep aflopend, roomkleurig tot bleek okergeel en dik. Ze vertakken zich bij de steel en kunnen daar door dwarsaders verbonden zijn, en laten zich makkelijk van het hoedvlees losmaken.",
+      "stipe": "De steel is 3–8 cm lang en 1,5–4 cm dik. Hij is kort, stevig, vaak excentrisch of geheel zijdelings en dicht bedekt met donkerbruin tot zwart fluweelachtig vilt. Er is geen ring en geen beurs.",
+      "flesh": "Het vlees is dik, stevig en roomwit tot bleek geelachtig. Het verandert niet van kleur bij doorsnijden. De smaak is bitter en zuur, de geur zuur of onopvallend.",
+      "sporePrint": "De sporenafdruk is bruin. De sporen meten 5–6 × 3–4,5 µm, zijn ellipsoïd en glad.",
+      "habitat": "Hij groeit op stronken, stammen en begraven wortels van dennen en andere naaldbomen, zeldzamer op loofhout, alleen of in bundels. Hij vrucht van juli tot november.",
+      "uses": "nahuby.sk behandelt de soort als giftig (Jedovatá huba) en vermeldt dat veelvuldig eten ernstige allergieën heeft veroorzaakt, zodat hij niet wordt aanbevolen. First Nature noemt hem oneetbaar en mogelijk giftig en raadt sterk af hem voor consumptie te verzamelen, met de kanttekening dat jonge vruchtlichamen in delen van Oost-Europa worden gegeten en dat oudere bitter zijn en maagklachten kunnen veroorzaken. botany.cz vermeldt hem nog steeds als eetbaar maar van mindere smaak, alleen in kleine hoeveelheden in menggerechten geschikt, en waarschuwt dat hij bij sommige mensen gezondheidsklachten kan veroorzaken. myko.cz raadt af hem te verzamelen. Hier wordt hij als giftig behandeld.",
+      "confusion": "Paxillus involutus is typisch kleiner, groeit op de grond in plaats van op hout, heeft een gladde of slechts vezelige, niet-fluweelachtige steel en bruinachtige platen die bij kneuzing donkerder worden. Tapinella panuoides is veel kleiner, bijna steelloos en waaiervormig, en groeit op bewerkt hout.",
+      "notes": "De nuttigste veldkenmerken zijn de korte, dikke, vaak excentrische steel die dicht met donkerbruin tot zwart fluweelachtig vilt is bedekt, de grote viltige bruine hoed met blijvend ingerolde golvende rand, en de dichte, makkelijk loslatende, roomkleurige tot geelachtige aflopende platen op naaldhout.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Zwartvoetkrulzoom"
+    },
+    "no": {
+      "description": "En stor, kjøttfull, vedboende pluggsopp på stubber, stammer og nedgravde røtter av bartrær, ofte i små klynger. Hatten er tørr og fint filtet, rust- til olivenbrun, med en vedvarende innrullet, bølget, ofte lappet rand. Den korte, tykke stilken er ofte eksentrisk eller sidestilt og tett dekket av mørkebrunt til svart fløyelsaktig filt, det mest pålitelige feltkjennetegnet. De tette, kremfargede til gulaktige skivene løper langt nedover stilken, forgreiner seg nær festet og løsner lett fra hattekjøttet. Det er ingen ring og ingen slire.",
+      "cap": "Hatten er 5–20 cm bred. Den er ujevn og ofte litt fordypet i midten, tørr og fint filtet, rustfarget, umbra- eller olivenbrun, av og til med mørkere flekker, og har en vedvarende innrullet, bølget og ofte lappet rand.",
+      "hymenium": "Skivene er tette, dypt nedløpende, kremfargede til blekt oker-gule og tykke. De forgreiner seg ved stilken og kan der være forbundet av tverrårer, og de løsner lett fra hattekjøttet.",
+      "stipe": "Stilken er 3–8 cm lang og 1,5–4 cm tykk. Den er kort, kraftig, ofte eksentrisk eller helt sidestilt og tett dekket av mørkebrunt til svart fløyelsaktig filt. Det er ingen ring og ingen slire.",
+      "flesh": "Kjøttet er tykt, fast og kremhvitt til blekt gulaktig. Det skifter ikke farge ved gjennomskjæring. Smaken er bitter og sur, lukten sur eller utydelig.",
+      "sporePrint": "Sporeavtrykket er brunt. Sporene måler 5–6 × 3–4,5 µm, er ellipsoide og glatte.",
+      "habitat": "Den vokser på stubber, stammer og nedgravde røtter av furu og andre bartrær, sjeldnere på lauvved, enkeltvis eller i klynger. Den fruktifiserer fra juli til november.",
+      "uses": "nahuby.sk behandler arten som giftig (Jedovatá huba) og oppgir at hyppig inntak har forårsaket alvorlige allergier, så den frarådes. First Nature kaller den uspiselig og muligens giftig og fraråder sterkt at den samles til mat, men merker at unge fruktlegemer spises i deler av Øst-Europa, og at eldre er bitre og kan gi mageplager. botany.cz fører den fortsatt som spiselig, men av underordnet smak, bare egnet i små mengder i blandinger, og advarer om at den hos noen mennesker kan gi helseproblemer. myko.cz fraråder innsamling. Her behandles den som giftig.",
+      "confusion": "Paxillus involutus er typisk mindre, vokser på jord i stedet for på ved, har en glatt eller bare fiberaktig, ikke-fløyelset stilk og brunlige skiver som mørkner ved trykk. Tapinella panuoides er mye mindre, nesten stilkøs og vifteformet, og vokser på bearbeidet tre.",
+      "notes": "De mest nyttige feltkjennetegnene er den korte, tykke, ofte eksentriske stilken tett dekket av mørkebrunt til svart fløyelsaktig filt, den store filtede brune hatten med vedvarende innrullet bølget rand, og de tette, lett løsnende, kremfargede til gulaktige nedløpende skivene på barved.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "fløyelspluggsopp"
+    },
+    "pl": {
+      "description": "Duży, mięsisty, nadrzewny ponurnik rosnący na pniakach, kłodach i zagrzebanych korzeniach drzew iglastych, często w małych kępach. Kapelusz jest suchy i drobno filcowaty, rdzawobrązowy do oliwkowobrązowego, z trwale podwiniętym, pofalowanym, często klapowanym brzegiem. Krótki, gruby trzon jest często ekscentryczny lub boczny i gęsto pokryty ciemnobrązowym do czarnego aksamitnym filcem, co jest najpewniejszą cechą terenową. Gęste, kremowe do żółtawych blaszki zbiegają głęboko na trzon, rozwidlają się przy nasadzie i łatwo oddzielają się od miąższu kapelusza. Nie ma pierścienia ani pochwy.",
+      "cap": "Kapelusz ma 5–20 cm średnicy. Jest nieregularny i często lekko wklęsły w środku, suchy i drobno filcowaty, rdzawy, umbrowy lub oliwkowobrązowy, czasem z ciemniejszymi plamami, i ma trwale podwinięty, pofalowany i często klapowany brzeg.",
+      "hymenium": "Blaszki są gęste, głęboko zbiegające, kremowe do bladoochrowożółtych i grube. Przy trzonie rozwidlają się i mogą być połączone żyłkami poprzecznymi, a od miąższu kapelusza łatwo się oddzielają.",
+      "stipe": "Trzon ma 3–8 cm długości i 1,5–4 cm grubości. Jest krótki, krępy, często ekscentryczny lub całkiem boczny i gęsto pokryty ciemnobrązowym do czarnego aksamitnym filcem. Nie ma pierścienia ani pochwy.",
+      "flesh": "Miąższ jest gruby, jędrny i kremowobiały do bladożółtawego. Po przekrojeniu nie zmienia barwy. Smak jest gorzki i kwaśny, a zapach kwaśny lub niewyraźny.",
+      "sporePrint": "Wysyp zarodników jest brązowy. Zarodniki mierzą 5–6 × 3–4,5 µm, są elipsoidalne i gładkie.",
+      "habitat": "Rośnie na pniakach, kłodach i zagrzebanych korzeniach sosen i innych drzew iglastych, rzadziej na drewnie liściastym, pojedynczo lub w kępach. Owocniki pojawiają się od lipca do listopada.",
+      "uses": "nahuby.sk traktuje ten gatunek jako trujący (Jedovatá huba) i podaje, że częste spożywanie powodowało poważne alergie, dlatego nie jest zalecany. First Nature określa go jako niejadalny i być może trujący i zdecydowanie zaleca, aby nie zbierać go do jedzenia, zaznaczając, że młode owocniki są spożywane w częściach Europy Wschodniej, a starsze są gorzkie i mogą powodować dolegliwości żołądkowe. botany.cz nadal wymienia go jako jadalny, ale o podrzędnym smaku, przydatny tylko w niewielkich ilościach w mieszankach, i ostrzega, że u niektórych osób może powodować problemy zdrowotne. myko.cz nie zaleca jego zbierania. Tutaj traktujemy go jako trujący.",
+      "confusion": "Paxillus involutus jest typowo mniejszy, rośnie na glebie, a nie na drewnie, ma gładki lub jedynie włóknisty, nieaksamitny trzon i brązowawe blaszki, które ciemnieją po uciśnięciu. Tapinella panuoides jest znacznie mniejsza, niemal beztrzonowa i wachlarzowata, i rośnie na obrabianym drewnie.",
+      "notes": "Najbardziej pomocnymi cechami w terenie są krótki, gruby, często ekscentryczny trzon gęsto pokryty ciemnobrązowym do czarnego aksamitnym filcem, duży filcowaty brązowy kapelusz z trwale podwiniętym pofalowanym brzegiem oraz gęste, łatwo oddzielające się, kremowe do żółtawych zbiegające blaszki na drewnie iglastym.",
+      "names": [
+        "Krowiak aksamitny"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Ponurnik aksamitny"
+    },
+    "pt": {
+      "description": "Um fungo grande e carnudo, lignícola, de cepos, troncos e raízes enterradas de coníferas, muitas vezes em pequenos grupos. O chapéu é seco e finamente feltrado, pardo-ferrugem a pardo-oliva, com margem persistentemente enrolada, ondulada e muitas vezes recortada. O pé curto e grosso é frequentemente excêntrico ou lateral e está densamente revestido de um feltro aveludado pardo-escuro a negro, o carácter de campo mais fiável. As lâminas apertadas, creme a amareladas, são profundamente decurrentes, ramificam-se perto da inserção e separam-se facilmente da carne do chapéu. Não há anel nem volva.",
+      "cap": "O chapéu tem 5–20 cm de diâmetro. É irregular e muitas vezes ligeiramente deprimido no centro, seco e finamente feltrado, ferrugem, umbroso ou pardo-oliva, por vezes com manchas mais escuras, e tem margem persistentemente enrolada, ondulada e muitas vezes recortada.",
+      "hymenium": "As lâminas são apertadas, profundamente decurrentes, creme a amarelo-ocre pálido, e espessas. Ramificam-se junto do pé e podem aí estar unidas por veias transversais, e separam-se facilmente da carne do chapéu.",
+      "stipe": "O pé tem 3–8 cm de comprimento e 1,5–4 cm de espessura. É curto, robusto, frequentemente excêntrico ou inteiramente lateral, e está densamente revestido de um feltro aveludado pardo-escuro a negro. Não há anel nem volva.",
+      "flesh": "A carne é espessa, firme e branco-creme a amarelada pálida. Não muda de cor ao corte. O sabor é amargo e ácido, e o cheiro é ácido ou pouco distintivo.",
+      "sporePrint": "A esporada é parda. Os esporos medem 5–6 × 3–4,5 µm, são elipsoidais e lisos.",
+      "habitat": "Cresce em cepos, troncos e raízes enterradas de pinheiros e outras coníferas, mais raramente em madeira de folhosas, isolado ou em grupos. Frutifica de julho a novembro.",
+      "uses": "nahuby.sk trata a espécie como venenosa (Jedovatá huba) e regista que o consumo frequente causou alergias graves, pelo que não é recomendada. First Nature classifica-a como não comestível e possivelmente venenosa, e desaconselha vivamente a colheita para consumo, notando que os corpos frutíferos jovens são comidos em partes da Europa de Leste e que os mais velhos são amargos e podem causar distúrbios gástricos. botany.cz ainda a lista como comestível, mas de sabor inferior, adequada apenas em pequenas quantidades em misturas, e avisa que pode causar problemas de saúde em algumas pessoas. myko.cz não recomenda a sua colheita. Aqui é tratada como venenosa.",
+      "confusion": "Paxillus involutus é tipicamente menor, cresce no solo e não na madeira, tem um pé liso ou apenas fibroso, não aveludado, e lâminas acastanhadas que escurecem à pressão. Tapinella panuoides é muito menor, quase sem pé e em forma de leque, e cresce em madeira trabalhada.",
+      "notes": "Os caracteres de campo mais úteis são o pé curto, grosso, frequentemente excêntrico, densamente revestido de feltro aveludado pardo-escuro a negro, o grande chapéu pardo feltrado com margem persistentemente enrolada e ondulada, e as lâminas apertadas, facilmente destacáveis, creme a amareladas e decurrentes, sobre madeira de conífera.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mare, cărnoasă, lignicolă, de pe cioate, trunchiuri și rădăcini îngropate de conifere, adesea în grupuri mici. Pălăria este uscată și fin pâsloasă, brun-ruginie până la brun-oliv, cu marginea persistent răsfrântă înăuntru, ondulată, adesea lobată. Piciorul scurt și gros este adesea excentric sau lateral și este dens acoperit cu un pâslă catifelată brun-închisă până la neagră, caracterul de teren cel mai sigur. Lamelele dese, crem până la gălbui, sunt profund decurente, se ramifică lângă inserție și se desprind ușor de carnea pălăriei. Nu există inel și nici volvă.",
+      "cap": "Pălăria are 5–20 cm în diametru. Este neregulată și adesea ușor adâncită în centru, uscată și fin pâsloasă, ruginie, umbră sau brun-oliv, uneori cu pete mai închise, și are marginea persistent răsfrântă înăuntru, ondulată și adesea lobată.",
+      "hymenium": "Lamelele sunt dese, profund decurente, crem până la galben-ocru pal și groase. Se ramifică lângă picior și pot fi unite acolo de vene transversale, și se desprind ușor de carnea pălăriei.",
+      "stipe": "Piciorul are 3–8 cm lungime și 1,5–4 cm grosime. Este scurt, robust, adesea excentric sau cu totul lateral, și dens acoperit cu un pâslă catifelată brun-închisă până la neagră. Nu există inel și nici volvă.",
+      "flesh": "Carnea este groasă, fermă și alb-crem până la gălbui pal. Nu își schimbă culoarea la tăiere. Gustul este amar și acru, iar mirosul acru sau necaracteristic.",
+      "sporePrint": "Sporada este brună. Sporii măsoară 5–6 × 3–4,5 µm, sunt elipsoidali și netezi.",
+      "habitat": "Crește pe cioate, trunchiuri și rădăcini îngropate de pini și alte conifere, mai rar pe lemn de foioase, solitară sau în grupuri. Fructifică din iulie până în noiembrie.",
+      "uses": "nahuby.sk tratează specia ca otrăvitoare (Jedovatá huba) și consemnează că consumul frecvent a provocat alergii severe, de aceea nu este recomandată. First Nature o consideră necomestibilă și posibil otrăvitoare și descurajează ferm culesul pentru hrană, notând că corpurile de fructificație tinere sunt mâncate în părți din Europa de Est, iar cele mai bătrâne sunt amare și pot provoca tulburări gastrice. botany.cz o listează încă drept comestibilă, dar de gust inferior, potrivită doar în cantități mici în amestecuri, și avertizează că poate cauza probleme de sănătate la unele persoane. myko.cz nu recomandă culesul. Aici este tratată ca otrăvitoare.",
+      "confusion": "Paxillus involutus este de obicei mai mic, crește pe sol, nu pe lemn, are un picior neted sau doar fibros, necatifelat, și lamele brunii care se închid la apăsare. Tapinella panuoides este mult mai mic, aproape fără picior și în formă de evantai, și crește pe lemn prelucrat.",
+      "notes": "Cele mai utile caractere de teren sunt piciorul scurt, gros, adesea excentric, dens acoperit cu pâslă catifelată brun-închisă până la neagră, pălăria mare pâsloasă brună cu marginea persistent răsfrântă și ondulată, și lamelele dese, ușor desprinse, crem până la gălbui și decurente, pe lemn de conifer.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1415446"
+      ],
+      "label": "Porceasca"
+    },
+    "ru": {
+      "description": "Крупный, мясистый, дереворазрушающий гриб на пнях, стволах и погребённых корнях хвойных, часто небольшими группами. Шляпка сухая и тонко войлочная, ржаво-коричневая до оливково-коричневой, с постоянно подвёрнутым, волнистым, часто лопастным краем. Короткая толстая ножка часто эксцентрическая или боковая и густо покрыта тёмно-коричневым до чёрного бархатистым войлоком — наиболее надёжный полевой признак. Частые кремовые до желтоватых пластинки глубоко нисходят по ножке, ветвятся у прикрепления и легко отделяются от мякоти шляпки. Кольца и вольвы нет.",
+      "cap": "Шляпка 5–20 cm в диаметре. Она неправильная и в центре часто слегка вдавленная, сухая и тонко войлочная, ржавая, умбровая или оливково-коричневая, иногда с более тёмными пятнами, с постоянно подвёрнутым, волнистым и часто лопастным краем.",
+      "hymenium": "Пластинки частые, глубоко нисходящие, кремовые до бледно-охристо-жёлтых и толстые. У ножки они ветвятся и могут быть соединены поперечными жилками и легко отделяются от мякоти шляпки.",
+      "stipe": "Ножка 3–8 cm длиной и 1,5–4 cm толщиной. Она короткая, толстая, часто эксцентрическая или вполне боковая и густо покрыта тёмно-коричневым до чёрного бархатистым войлоком. Кольца и вольвы нет.",
+      "flesh": "Мякоть толстая, плотная и кремово-белая до бледно-желтоватой. На разрезе цвет не меняет. Вкус горький и кислый, запах кислый или невыразительный.",
+      "sporePrint": "Споровый порошок коричневый. Споры 5–6 × 3–4,5 µm, эллипсоидальные и гладкие.",
+      "habitat": "Растёт на пнях, стволах и погребённых корнях сосен и других хвойных, реже на древесине лиственных, одиночно или группами. Плодоносит с июля по ноябрь.",
+      "uses": "nahuby.sk считает вид ядовитым (Jedovatá huba) и сообщает, что частое употребление вызывало тяжёлые аллергии, поэтому он не рекомендуется. First Nature называет его несъедобным и возможно ядовитым и настоятельно советует не собирать его в пищу, отмечая, что молодые плодовые тела едят в части Восточной Европы, а более старые горьки и могут вызывать желудочные расстройства. botany.cz по-прежнему указывает его как съедобный, но посредственного вкуса, пригодный лишь в небольших количествах в смесях, и предупреждает, что у некоторых людей он может вызывать проблемы со здоровьем. myko.cz не рекомендует его собирать. Здесь он рассматривается как ядовитый.",
+      "confusion": "Paxillus involutus обычно мельче, растёт на почве, а не на древесине, имеет гладкую или лишь волокнистую, небархатистую ножку и коричневатые пластинки, темнеющие при надавливании. Tapinella panuoides гораздо мельче, почти без ножки и вееровидный, и растёт на обработанной древесине.",
+      "notes": "Наиболее полезные полевые признаки — короткая толстая, часто эксцентрическая ножка, густо покрытая тёмно-коричневым до чёрного бархатистым войлоком, крупная войлочная коричневая шляпка с постоянно подвёрнутым волнистым краем и частые, легко отделяющиеся, кремовые до желтоватых нисходящие пластинки на древесине хвойных.",
+      "names": [
+        "Толстая свинушка"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446"
+      ],
+      "label": "Свинушка толстая"
+    },
+    "sk": {
+      "description": "Veľká, mäsitá, drevokazná čechračka rastúca na pňoch, kmeňoch a zahrabaných koreňoch ihličnanov, často v malých trsoch. Klobúk je suchý a jemne plstnatý, hrdzavohnedý až olivovohnedý, s trvalo podvinutým, zvlneným, často laločnatým okrajom. Krátky, hrubý hlúbik je často excentrický alebo bočný a husto pokrytý tmavohnedým až čiernym zamatovým plstím, čo je najspoľahlivejší terénny znak. Husté, krémové až žltkasté lupeňe zbiehajú hlboko na hlúbik, pri úpone sa rozkonárujú a od dužiny klobúka sa dajú ľahko oddeliť. Nemá prsteň ani pošvu.",
+      "cap": "Klobúk má 5–20 cm v priemere. Je nepravidelný a v strede často slabo prehĺbený, suchý a jemne plstnatý, hrdzavý, umbrový alebo olivovohnedý, niekedy s tmavšími škvrnami, a má trvalo podvinutý, zvlnený a často laločnatý okraj.",
+      "hymenium": "Lupeňe sú husté, hlboko zbiehajúce, krémové až slabo okrovožlté a hrubé. Pri hlúbiku sa rozkonárujú a môžu byť spojené priečnymi žilkami a od dužiny klobúka sa dajú ľahko oddeliť.",
+      "stipe": "Hlúbik je 3–8 cm dlhý a 1,5–4 cm hrubý. Je krátky, statný, často excentrický alebo celkom bočný a husto pokrytý tmavohnedým až čiernym zamatovým plstím. Nemá prsteň ani pošvu.",
+      "flesh": "Dužina je hrubá, pevná a krémovobiela až slabo žltkastá. Pri reze nemení farbu. Chuť je horká a kyslá a vôňa je kyslá alebo nevýrazná.",
+      "sporePrint": "Výtrusný prach je hnedý. Výtrusy merajú 5–6 × 3–4,5 µm, sú elipsoidné a hladké.",
+      "habitat": "Rastie na pňoch, kmeňoch a zahrabaných koreňoch borovíc a iných ihličnanov, vzácnejšie na dreve listnáčov, jednotlivo alebo v trsoch. Fruktifikuje od júla do novembra.",
+      "uses": "nahuby.sk považuje druh za jedovatý (Jedovatá huba) a uvádza, že častá konzumácia spôsobila závažné alergie, preto sa neodporúča. First Nature ho označuje ako nejedlý a možno jedovatý a dôrazne odporúča, aby sa nezbieral na jedenie, pričom poznamenáva, že mladé plodnice sa v častiach východnej Európy jedia a že staršie sú horké a môžu spôsobiť žalúdočné ťažkosti. botany.cz ho stále uvádza ako jedlý, ale podradnej chuti, vhodný len v malých množstvách v zmesiach, a upozorňuje, že u niektorých ľudí môže spôsobiť zdravotné ťažkosti. myko.cz ho neodporúča zbierať. Tu ho považujeme za jedovatý.",
+      "confusion": "Paxillus involutus je typicky menší, rastie na pôde, nie na dreve, má hladký alebo len vláknitý, nezamatový hlúbik a hnedasté lupeňe, ktoré pri otlačení tmavnú. Tapinella panuoides je oveľa menšia, takmer bez hlúbika a vejárovitého tvaru a rastie na opracovanom dreve.",
+      "notes": "Najužitočnejšími znakmi v teréne sú krátky, hrubý, často excentrický hlúbik husto pokrytý tmavohnedým až čiernym zamatovým plstím, veľký plstnatý hnedý klobúk s trvalo podvinutým zvlneným okrajom a husté, ľahko oddeliteľné, krémové až žltkasté zbiehajúce lupeňe na dreve ihličnanov.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Tapinella-atrotomentosa/cechracka-tmavohlubikova/cechratka-cernohunata/ID22",
+        "https://botany.cz/cs/tapinella-atrotomentosa/",
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450",
+        "https://www.nahuby.sk/atlas-hub-zoznam?pismeno=T&typ=latin"
+      ],
+      "label": "čechračka tmavohlúbiková"
+    },
+    "sl": {
+      "description": "Velika, mesnata, lesna goba, ki raste na štorih, deblu in zakopanih koreninah iglavcev, pogosto v majhnih šopih. Klobuk je suh in fino filčast, rjasto do olivno rjav, s trajno podvihanim, valovitim, pogosto krpastim robom. Kratek, debel bet je pogosto ekscentričen ali stranski in gosto prekrit s temnorjavim do črnim žametastim filcem, kar je najzanesljivejši terenski znak. Goste, kremaste do rumenkaste lističe globoko prirastejo po betu, se pri pripetosti vilasto razvejijo in se zlahka ločijo od mesa klobuka. Nima obročka in ne ovojnice.",
+      "cap": "Klobuk meri 5–20 cm v premeru. Je nepravilen in na sredi pogosto rahlo vdrt, suh in fino filčast, rjast, umbrasto ali olivno rjav, včasih s temnejšimi lisami, in ima trajno podvihan, valovit in pogosto krpast rob.",
+      "hymenium": "Lističi so gosti, globoko priraščajoči, kremasti do bledo okrasto rumeni in debeli. Pri betu se vilasto razvejijo in so lahko povezani s prečnimi žilami, od mesa klobuka pa se zlahka ločijo.",
+      "stipe": "Bet je 3–8 cm dolg in 1,5–4 cm debel. Je kratek, čokat, pogosto ekscentričen ali povsem stranski in gosto prekrit s temnorjavim do črnim žametastim filcem. Nima obročka in ne ovojnice.",
+      "flesh": "Meso je debelo, čvrsto in kremasto belo do bledo rumenkasto. Na prerezu ne spremeni barve. Okus je grenak in kisel, vonj pa kisel ali neznačilen.",
+      "sporePrint": "Trosni prah je rjav. Trosi merijo 5–6 × 3–4,5 µm, so elipsasti in gladki.",
+      "habitat": "Raste na štorih, deblu in zakopanih koreninah borov in drugih iglavcev, redkeje na lesu listavcev, posamič ali v šopih. Plodovi od julija do novembra.",
+      "uses": "nahuby.sk vrsto obravnava kot strupeno (Jedovatá huba) in navaja, da je pogosto uživanje povzročilo hude alergije, zato je ne priporoča. First Nature jo označuje kot neužitno in morda strupeno ter močno odsvetuje nabiranje za hrano, pri čemer ugotavlja, da mlada plodišča v delih Vzhodne Evrope jedo, starejša pa so grenka in lahko povzročijo želodčne težave. botany.cz jo še vedno navaja kot užitno, a podrejenega okusa, primerno le v majhnih količinah v mešanicah, in opozarja, da lahko pri nekaterih ljudeh povzroči zdravstvene težave. myko.cz je ne priporoča nabirati. Tukaj jo obravnavamo kot strupeno.",
+      "confusion": "Paxillus involutus je tipično manjši, raste na tleh in ne na lesu, ima gladek ali zgolj vlaknast, nežametast bet in rjavkaste lističe, ki ob pritisku potemnijo. Tapinella panuoides je precej manjša, skoraj brez beta in pahljačaste oblike ter raste na obdelanem lesu.",
+      "notes": "Najkoristnejši terenski znaki so kratek, debel, pogosto ekscentričen bet, gosto prekrit s temnorjavim do črnim žametastim filcem, velik filčast rjav klobuk s trajno podvihanim valovitim robom ter gosti, zlahka ločljivi, kremasti do rumenkasti priraščajoči lističi na lesu iglavcev.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "žametni podvihanec"
+    },
+    "sr": {
+      "description": "Велика, месната, дрвна гљива која расте на пањевима, стаблима и закопаним коренима четинара, често у малим групама. Клобук је сув и фино филцаст, рђастосмеђ до маслинастосмеђ, са трајно подвинутим, таласастим, често режњевитим ободом. Кратак, дебео стручак често је ексцентричан или бочан и густо покривен тамносмеђим до црним баршунастим филцем, што је најпоузданији теренски знак. Густе, кремасте до жућкасте листићи дубоко силазе низ стручак, при хватишту се рачвају и лако се одвајају од меса клобука. Нема прстена ни овоја.",
+      "cap": "Клобук има 5–20 cm у пречнику. Неправилан је и на средини често мало удубљен, сув и фино филцаст, рђаст, умбраст или маслинастосмеђ, понекад са тамнијим пегама, и има трајно подвинут, таласаст и често режњевит обод.",
+      "hymenium": "Листићи су густи, дубоко силазни, кремасти до бледо окерастожути и дебели. При стручку се рачвају и могу бити повезани попречним жилицама, а од меса клобука лако се одвајају.",
+      "stipe": "Стручак је 3–8 cm дуг и 1,5–4 cm дебео. Кратак је, здепаст, често ексцентричан или сасвим бочан и густо покривен тамносмеђим до црним баршунастим филцем. Нема прстена ни овоја.",
+      "flesh": "Месо је дебело, чврсто и кремасто бело до бледо жућкасто. На пресеку не мења боју. Укус је горак и кисео, а мирис кисео или неизражен.",
+      "sporePrint": "Отисак спора је смеђ. Споре мере 5–6 × 3–4,5 µm, елипсоидне су и глатке.",
+      "habitat": "Расте на пањевима, стаблима и закопаним коренима борове и других четинара, ређе на дрвету лишћара, појединачно или у групама. Плодишта се јављају од јула до новембра.",
+      "uses": "nahuby.sk врсту сматра отровном (Jedovatá huba) и наводи да је честа конзумација изазвала тешке алергије, зато се не препоручује. First Nature је означава као нејестиву и могуће отровну и снажно препоручује да се не бере за јело, уз напомену да се млада плодишта у деловима Источне Европе једу, а старија су горка и могу изазвати желудачне тегобе. botany.cz је и даље наводи као јестиву, али слабијег укуса, погодну само у малим количинама у мешавинама, и упозорава да код неких људи може изазвати здравствене тегобе. myko.cz је не препоручује брати. Овде је сматрамо отровном.",
+      "confusion": "Paxillus involutus типично је мањи, расте на земљи а не на дрвету, има гладак или тек влакнаст, небаршунаст стручак и смеђасте листиће који потамне на притисак. Tapinella panuoides знатно је мања, готово без стручка и лепезаста, и расте на обрађеном дрвету.",
+      "notes": "Најкориснији теренски знаци су кратак, дебео, често ексцентричан стручак густо покривен тамносмеђим до црним баршунастим филцем, велики филцаст смеђ клобук са трајно подвинутим таласастим ободом и густи, лако одвојиви, кремасти до жућкасти силазни листићи на дрвету четинара.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En stor, köttig, vedlevande pluggskivling på stubbar, stammar och begravda rötter av barrträd, ofta i små grupper. Hatten är torr och fint filthårig, rost- till olivbrun, med en beständigt invikt, vågig, ofta flikig kant. Den korta, tjocka foten är ofta excentrisk eller sidoställd och tätt klädd med mörkbrunt till svart sammetslikt filt, det mest tillförlitliga fältkännetecknet. De täta, gräddfärgade till gulaktiga skivorna löper långt ned på foten, grenar sig nära fästet och lossnar lätt från hatthåttet. Det finns ingen ring och ingen strumpa.",
+      "cap": "Hatten är 5–20 cm bred. Den är oregelbunden och ofta något nedsänkt i mitten, torr och fint filthårig, roströd, umbra- eller olivbrun, ibland med mörkare fläckar, och har en beständigt invikt, vågig och ofta flikig kant.",
+      "hymenium": "Skivorna är täta, djupt nedlöpande, gräddfärgade till blekt ockragula och tjocka. De grenar sig vid foten och kan där vara förenade av tvärådror, och de lossnar lätt från hatthåttet.",
+      "stipe": "Foten är 3–8 cm lång och 1,5–4 cm tjock. Den är kort, kraftig, ofta excentrisk eller helt sidoställd och tätt klädd med mörkbrunt till svart sammetslikt filt. Det finns ingen ring och ingen strumpa.",
+      "flesh": "Köttet är tjockt, fast och gräddvitt till blekt gulaktigt. Det ändrar inte färg vid snitt. Smaken är bitter och sur, lukten sur eller obetydlig.",
+      "sporePrint": "Sporavtrycket är brunt. Sporerna mäter 5–6 × 3–4,5 µm, är ellipsoida och släta.",
+      "habitat": "Den växer på stubbar, stammar och begravda rötter av tall och andra barrträd, mer sällan på lövved, ensam eller i grupper. Den fruktifierar från juli till november.",
+      "uses": "nahuby.sk behandlar arten som giftig (Jedovatá huba) och uppger att ofta ätande har orsakat svåra allergier, varför den inte rekommenderas. First Nature kallar den oätlig och möjligen giftig och avråder kraftigt från att samla den som matsvamp, men nämner att unga fruktkroppar äts i delar av Östeuropa och att äldre är bittra och kan ge magbesvär. botany.cz listar den fortfarande som ätlig men av underordnad smak, endast lämplig i små mängder i blandningar, och varnar för att den hos vissa människor kan ge hälsoproblem. myko.cz avråder från insamling. Här behandlas den som giftig.",
+      "confusion": "Paxillus involutus är typiskt mindre, växer på jord i stället för på ved, har en slät eller endast fiberaktig, icke-sammetslik fot och brunaktiga skivor som mörknar vid tryck. Tapinella panuoides är mycket mindre, nästan fotlös och solfjäderformad, och växer på bearbetat trä.",
+      "notes": "De mest användbara fältkännetecknen är den korta, tjocka, ofta excentriska foten tätt klädd med mörkbrunt till svart sammetslikt filt, den stora filthåriga bruna hatten med beständigt invikt vågig kant, och de täta, lätt lossnande, gräddfärgade till gulaktiga nedlöpande skivorna på barrved.",
+      "names": [
+        "svartfotad pluggskivling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1415446"
+      ],
+      "label": "sammetsfotad pluggskivling"
+    },
+    "tr": {
+      "description": "Kozalaklı kütüklerde, gövdelerde ve gömülü köklerde, sıkça küçük kümelerde yetişen iri, etli, odun çürüten bir mantardır. Şapka kuru ve ince keçemsi, pas kahverenginden zeytin kahverengine kadar değişir; kenarı sürekli içe kıvrık, dalgalı ve çoğu kez lopludur. Kısa, kalın sap çoğu kez eksantrik veya yanal durur ve koyu kahverenginden siyaha kadifemsi bir keçe ile sıkıca örtülüdür; bu en güvenilir arazi karakteridir. Sık, kremden sarımtıraka lameller sap boyunca derin iner, tutunma yerinde çatallanır ve şapka etinden kolayca ayrılır. Halka ve volva yoktur.",
+      "cap": "Şapka 5–20 cm çaptadır. Düzensizdir ve ortası çoğu kez hafifçe çukurlaşmıştır; kuru ve ince keçemsidir, pas rengi, umbra veya zeytin kahverengidir, bazen daha koyu lekeler taşır ve kenarı sürekli içe kıvrık, dalgalı ve çoğu kez lopludur.",
+      "hymenium": "Lameller sıktır, derin inicidir, kremden soluk okr-sarıya kadardır ve kalındır. Sapın yanında çatallanır ve orada enine damarlarla birleşebilir; şapka etinden kolayca ayrılırlar.",
+      "stipe": "Sap 3–8 cm uzunluğunda ve 1,5–4 cm kalınlığındadır. Kısa, tıknaz, çoğu kez eksantrik veya tamamen yanaldır ve koyu kahverenginden siyaha kadifemsi keçe ile sıkıca örtülüdür. Halka ve volva yoktur.",
+      "flesh": "Et kalın, sert ve krem-beyazdan soluk sarımtıraka kadardır. Kesildiğinde renk değiştirmez. Tat acı ve ekşidir, koku ekşi veya belirgin değildir.",
+      "sporePrint": "Spor izi kahverengidir. Sporlar 5–6 × 3–4,5 µm, elipsoit ve pürüzsüzdür.",
+      "habitat": "Çam ve diğer kozalaklıların kütüklerinde, gövdelerinde ve gömülü köklerinde, daha seyrek olarak yapraklı ağaç odununda, tek tek veya kümeler halinde büyür. Temmuzdan kasıma kadar meyve verir.",
+      "uses": "nahuby.sk türü zehirli (Jedovatá huba) kabul eder ve sık tüketimin ağır alerjilere yol açtığını kaydeder, bu yüzden önerilmez. First Nature onu yenmez ve olası zehirli sayar ve gıda için toplanmamasını güçlü biçimde salık verir; Doğu Avrupa’nın bazı yerlerinde genç meyve gövdelerinin yenildiğini, yaşlıların ise acı olup mide rahatsızlığı yapabildiğini not eder. botany.cz hâlâ onu yenir ama daha düşük tatlı, yalnızca karışımlarda küçük miktarlarda uygun görür ve bazı insanlarda sağlık sorunlarına yol açabileceğini uyarır. myko.cz toplanmasını önermez. Burada zehirli olarak ele alınır.",
+      "confusion": "Paxillus involutus tipik olarak daha küçüktür, odun yerine toprakta büyür, düz veya yalnızca lifli, kadifemsi olmayan bir sapa ve basınca koyulaşan kahverengimsi lamellere sahiptir. Tapinella panuoides çok daha küçüktür, neredeyse sapsız ve yelpaze biçimlidir ve işlenmiş odunda büyür.",
+      "notes": "En yararlı arazi karakterleri, koyu kahverenginden siyaha kadifemsi keçe ile sıkıca örtülü kısa, kalın, çoğu kez eksantrik sap; sürekli içe kıvrık dalgalı kenarlı büyük keçemsi kahverengi şapka; ve kozalaklı odunundaki sık, kolay ayrılan, kremden sarımtıraka inici lamellerdir.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Kadife Bacak"
+    },
+    "uk": {
+      "description": "Великий, м’ясистий, дереворуйнівний гриб на пнях, стовбурах і заглиблених коренях хвойних, часто невеликими групами. Шапинка суха й тонко повстиста, іржаво-коричнева до оливково-коричневої, з постійно підгорнутим, хвилястим, часто лопатевим краєм. Коротка товста ніжка часто ексцентрична або бічна і густо вкрита темно-коричневим до чорного оксамитовим повстяним нальотом — найнадійніша польова ознака. Густі кремові до жовтуватих пластинки глибоко спускаються по ніжці, розгалужуються біля прикріплення і легко відділяються від м’якоті шапинки. Кільця й вольви немає.",
+      "cap": "Шапинка 5–20 cm у діаметрі. Вона неправильна і в центрі часто трохи втиснута, суха й тонко повстиста, іржава, умброва або оливково-коричнева, іноді з темнішими плямами, і має постійно підгорнутий, хвилястий і часто лопатевий край.",
+      "hymenium": "Пластинки густі, глибоко низхідні, кремові до блідо-охристо-жовтих і товсті. Біля ніжки вони розгалужуються і можуть бути з’єднані поперечними жилками та легко відділяються від м’якоті шапинки.",
+      "stipe": "Ніжка 3–8 cm завдовжки і 1,5–4 cm завтовшки. Вона коротка, товста, часто ексцентрична або цілком бічна і густо вкрита темно-коричневим до чорного оксамитовим повстяним нальотом. Кільця й вольви немає.",
+      "flesh": "М’якоть товста, щільна і кремово-біла до блідо-жовтуватої. На розрізі кольору не змінює. Смак гіркий і кислий, запах кислий або невиразний.",
+      "sporePrint": "Споровий порошок коричневий. Спори 5–6 × 3–4,5 µm, еліпсоїдні й гладкі.",
+      "habitat": "Росте на пнях, стовбурах і заглиблених коренях сосен та інших хвойних, рідше на деревині листяних, поодинці або групами. Плодоносить із липня до листопада.",
+      "uses": "nahuby.sk вважає вид отруйним (Jedovatá huba) і зазначає, що часте вживання спричиняло тяжкі алергії, тому його не рекомендують. First Nature називає його неїстівним і можливо отруйним і наполегливо радить не збирати його на їжу, зазначаючи, що молоді плодові тіла їдять у частинах Східної Європи, а старіші гіркі й можуть викликати шлункові розлади. botany.cz досі подає його як їстівний, але посереднього смаку, придатний лише в невеликих кількостях у сумішах, і попереджає, що в деяких людей він може спричиняти проблеми зі здоров’ям. myko.cz не рекомендує його збирати. Тут його розглядають як отруйний.",
+      "confusion": "Paxillus involutus зазвичай менший, росте на ґрунті, а не на деревині, має гладку або лише волокнисту, неоксамитову ніжку і коричнюваті пластинки, що темнішають від натискання. Tapinella panuoides значно менший, майже без ніжки й віялоподібний, і росте на обробленій деревині.",
+      "notes": "Найкорисніші польові ознаки — коротка товста, часто ексцентрична ніжка, густо вкрита темно-коричневим до чорного оксамитовим повстяним нальотом, велика повстиста коричнева шапинка з постійно підгорнутим хвилястим краєм і густі, легко відокремлювані, кремові до жовтуватих низхідні пластинки на деревині хвойних.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "Свинуха чорна"
+    },
+    "zh": {
+      "description": "一种大型肉质子实体，生于针叶树树桩、树干和埋藏的根上，常成小丛。菌盖干燥、细绒毛状，锈褐色至橄榄褐色，边缘持续内卷、波状，常浅裂。菌柄短而粗，常偏生或侧生，密被暗褐色至黑色的绒毡，这是最可靠的野外特征。菌褶密，奶油色至带黄色，沿菌柄深延生，近着生处分叉，并易于与菌盖菌肉分离。无菌环，也无菌托。",
+      "cap": "菌盖宽 5–20 cm。不规则，中央常稍凹陷，干燥、细绒毛状，锈色、赭褐或橄榄褐色，有时有较深斑块，边缘持续内卷、波状并常浅裂。",
+      "hymenium": "菌褶密，深延生，奶油色至浅赭黄色，且厚。近菌柄处分叉，并可在该处由横脉相连，易于与菌盖菌肉分离。",
+      "stipe": "菌柄长 3–8 cm，粗 1.5–4 cm。短而粗壮，常偏生或完全侧生，密被暗褐色至黑色的绒毡。无菌环，也无菌托。",
+      "flesh": "菌肉厚实、坚实，奶油白至浅带黄色。切开后不变色。味道苦而酸，气味酸或不明显。",
+      "sporePrint": "孢子印褐色。孢子 5–6 × 3–4.5 µm，椭圆形，平滑。",
+      "habitat": "生于松树和其他针叶树的树桩、树干和埋藏的根上，较少见于阔叶树木，单生或丛生。七月至十一月出菇。",
+      "uses": "nahuby.sk 将该种视为有毒（Jedovatá huba），并记录频繁食用曾引起严重过敏，因此不建议食用。First Nature 称其不可食用且可能有毒，并强烈建议不要采集食用，同时指出东欧部分地区会食用幼嫩子实体，而较老的子实体味苦并可能引起胃部不适。botany.cz 仍将其列为可食用但味道较差，仅适于少量拌入混合菜肴，并警告在某些人身上可能引起健康问题。myko.cz 不建议采集。此处按有毒处理。",
+      "confusion": "Paxillus involutus 通常较小，生于土壤而非木材，菌柄平滑或仅纤维质、无绒毡，菌褶带褐色并在按压时变深。Tapinella panuoides 小得多，几乎无柄、扇形，生于加工木材上。",
+      "notes": "最有用的野外特征是短而粗、常偏生、密被暗褐色至黑色绒毡的菌柄，边缘持续内卷呈波状的大型绒毛状褐色菌盖，以及针叶树木上密生、易于剥离、奶油色至带黄色的延生菌褶。",
+      "names": [
+        "黑毛小塔氏菌"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7693097/vernacularNames",
+        "https://www.inaturalist.org/taxa/154450"
+      ],
+      "label": "黑毛樁菇"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus atrotomentosus",
+      "author": "Batsch",
+      "year": 1783,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Paxillus atrotomentosus",
+      "author": "(Batsch) Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Rhymovis atrotomentosa",
+      "author": "(Batsch) Rabenh.",
+      "year": 1844,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Tapinia atrotomentosa",
+      "author": "(Batsch) Pat.",
+      "year": 1887,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Sarcopaxillus atrotomentosus",
+      "author": "(Batsch) Zmitr., Malysheva & E.F. Malysheva",
+      "year": 2004,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 271,
+  "citation": "Česká Mykol. 46(1-2): 50 (1992)"
 }
 ];
