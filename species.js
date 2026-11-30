@@ -275517,5 +275517,895 @@ export const CATALOG = [
   "reserved": false,
   "id": 273,
   "citation": "Führ. Pilzk. (Zerbst): 71 (1871)"
+},
+{
+  "name": "Lactarius deterrimus",
+  "author": "Gröger",
+  "family": "Russulaceae",
+  "genus": "Lactarius",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "red",
+    "green"
+  ],
+  "capFrom": 6.0,
+  "capTo": 12.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 0.8,
+  "stipeThickTo": 1.2,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "ryzec smrkový",
+    "da": "Gran-mælkehat",
+    "de": "Fichten-Reizker",
+    "en": "False saffron milkcap",
+    "et": "kuuseriisikas",
+    "fi": "kuusenleppärousku",
+    "fr": "Lactaire de l'épicéa",
+    "hu": "Lucfenyvesi rizike",
+    "ja": "アカハツモドキ",
+    "lt": "Eglyninė Rudmėsė",
+    "lv": "Egļu rudmiese",
+    "nl": "Peenrode melkzwam",
+    "no": "granmatriske",
+    "pl": "Mleczaj świerkowy",
+    "ru": "Рыжик еловый",
+    "sk": "rýdzik smrekový",
+    "sl": "smrekova sirovka",
+    "sv": "granblodriska",
+    "tr": "Ladin Kanlıcası"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Fichten-Blutreizker"
+    ],
+    "en": [
+      "Orange-latex milky",
+      "Spruce milkcap"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Lactaire des épinettes",
+      "Lactaire détestable"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/lactarius-deterrimus.php",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=332881",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=332881",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=117765",
+      "https://www.nahuby.sk/atlas-hub/Lactarius-deterrimus/rydzik-smrekovy/ryzec-smrkovy/ID592",
+      "https://www.myko.cz/myko-atlas/Lactarius-deterrimus/",
+      "https://botany.cz/cs/lactarius-deterrimus/",
+      "https://api.gbif.org/v1/species/7925734",
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385",
+      "https://www.wikidata.org/wiki/Q498221",
+      "https://www.catalogueoflife.org/data/taxon/3RRSG"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Lactarius-deterrimus/",
+      "https://www.nahuby.sk/atlas-hub/Lactarius-deterrimus/rydzik-smrekovy/ryzec-smrkovy/ID592",
+      "https://botany.cz/cs/lactarius-deterrimus/",
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385",
+      "https://www.wikidata.org/wiki/Q498221",
+      "https://de.wikipedia.org/wiki/Fichten-Reizker"
+    ],
+    "es": [],
+    "et": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385",
+      "https://pl.wikipedia.org/wiki/Mleczaj_%C5%9Bwierkowy"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Lactarius-deterrimus/rydzik-smrekovy/ryzec-smrkovy/ID592",
+      "https://api.gbif.org/v1/species/7925734/vernacularNames",
+      "https://botany.cz/cs/lactarius-deterrimus/",
+      "https://www.inaturalist.org/taxa/194385"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames"
+    ],
+    "tr": [
+      "https://api.gbif.org/v1/species/7925734/vernacularNames"
+    ],
+    "uk": [],
+    "zh": []
+  },
+  "added": "2026-11-30",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_1.webp",
+      "author": "Federico Del Barba",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/50853241/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/156242838/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_3.webp",
+      "author": "Felicia Seichter",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/237906848/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_4.webp",
+      "author": "Dr. Alan Inman",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/418494537/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_5.webp",
+      "author": "Dorte Stokholm",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/53573027/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Lactarius deterrimus.jpeg (JPEG image data, 896×1200 RGB, Exif orientation 1, 240561 bytes, mtime 2026-11-30 09:58:28 CST). Copied via CopyToBox to plate/source/Lactarius_deterrimus.jpeg and plate/supplied_original.jpg. SHA-256 6e71ea1874a9ad7cec19df7cdd25ad6dd71091bc55e4619cd546d6e331f48e8b. No regeneration or repainting. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) with default trim=48 (typified Gemini ink bbox 779,1141–837,1168; right margin 58 px, safely clear of a 48 px trim; the official tool trims left and right only, so the 31 px bottom margin is unused). Anatomy accepted after the official 1600 multiply: a spruce-litter tuft with a spruce cone; mature caps with irregular verdigris-green blotches and weak zones; a young convex cap already showing green clouding; a longitudinal section with pale-orange flesh, a hollow stem, carrot-orange latex and a wine-red drop; a smooth unpitted stem with a paler band at the top; and an underside with shortly decurrent orange gills, green bruises and latex droplets. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and clearly inset in the lower right after the 48 px trim. artScale 2.0 (2× upscale softness disclosed). paperPixelFraction 0.5416. clippedPixelFraction 7.578125e-05. @1600 SHA-256 80999b8812751da0cab5afcc3f487fe7ba02f5d703174fe71ee8706805914a72; @400 SHA-256 f7012bc2d52b123a3f8ddcaea80495c4b6966a38705a81f03bdf01b23e5961df."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_1.webp",
+      "author": "Federico Del Barba",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/50853241/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/156242838/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_3.webp",
+      "author": "Felicia Seichter",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237906848/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_4.webp",
+      "author": "Dr. Alan Inman",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/418494537/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Russulaceae/Lactarius_deterrimus/Lactarius_deterrimus_5.webp",
+      "author": "Dorte Stokholm",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53573027/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر حليبي متوسط إلى كبير في غابات التنوب. القبعة البرتقالية الجزرية سرعان ما تنخفض وتحمل تقريبا دائما بقعا خضراء غير منتظمة، حتى في الأجسام الفتية. الخياشيم المصابة تفرز لاتكسًا برتقاليًا جزريًا يتحول لاحقًا إلى أحمر نبيذي ثم إلى أخضر. الساق الملساء غير المنقرة تحمل عادة نطاقا أبهت في الأعلى.",
+      "cap": "6–12 سم عرضا، محدبة أولا ثم منخفضة إلى قمعية ضحلة، وغالبا بهامش متموج غير منتظم عند النضج. برتقالية مصفرة إلى برتقالية جزرية، عادة ما تكون منقطة بنطاقات باهتة فقط وتحمل تقريبا دائما بقعا خضراء غير منتظمة؛ كما تخضر مواضع الضغط. السطح أملس ولزج قليلا في الرطوبة.",
+      "hymenium": "خياشيم قصيرة الإنحدار، مكتظة، برتقالية زاهية، تخضر عند الكدم. تفرز لاتكسًا برتقاليًا جزريًا يتحول إلى أحمر نبيذي في غضون 30 دقيقة ثم إلى أخضر داكن.",
+      "stipe": "5–10 سم طولا و0,8–1,2 سم سماكة، برتقالية، ملساء وغير منقرة، عادة بنطاق مبيض أبهت مباشرة تحت الخياشيم. مجوفة عند النضج.",
+      "flesh": "شاحبة إلى برتقالية جزرية، تخضر في مواضع الكدم. الرائحة فاكهية قليلا. تصف First Nature اللاتكس بأنه مرّ لاذع؛ وتصف بعض المصادر في وسط أوروبا اللحم واللاتكس بأنهما معتدلان أو مرّان قليلا فقط.",
+      "sporePrint": "كريمي وردي شاحب.",
+      "habitat": "ميكوريزي، في غابات المخروطيات وتقريبا دائما تحت التنوب، غالبا في فرش الإبر والطحالب على تربة حامضية. يظهر في أواخر الصيف وفي الخريف.",
+      "uses": "صالح للأكل، لكن First Nature تعده من أضعف الفطور الحليبية البرتقالية الكبيرة وتقول إن طعما مرا كثيرا ما يبقى. ومع ذلك يُجمع ويُؤكل على نطاق واسع في وسط أوروبا، وتعده بعض الأدلة ممتازا، ولا سيما عند التخليل.",
+      "confusion": "للفطر Lactarius deliciosus قبعة واضحة النطاقات وساق منقرة ببقع برتقالية أغمق ولاتكس يبقى برتقاليًا، وينمو تحت الصنوبر. Lactarius salmonicolor برتقالي سلموني، ينمو تحت الشوح ويكاد لا يخضر. لـ Lactarius sanguifluus وLactarius semisanguifluus لاتكس أحمر نبيذي أو نبيذي من البداية، أو خلال دقائق قليلة، وينموان تحت الصنوبر. Lactarius torminosus وردي ذو هامش كثيف الشعر، وله لاتكس أبيض حارق، وينمو تحت البتولا وهو سام.",
+      "notes": "البقع الخضراء غالبا ما تكون موجودة أصلا على القبعات الفتية. أوثق الصفات في الحقل هي الساق غير المنقرة وتغير لون اللاتكس والارتباط بالتنوب. الأبواغ 7,5–10 × 6–7,6 µm، بثآليل ارتفاعها حتى 0,5 µm متصلة في شبكة غير مكتملة.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Средна до едра млечница на смърчовите гори. Морковооранжевата шапка скоро става вдлъбната и почти винаги е с неправилни зелени петна още при младите плодни тела. Наранените пластинки отделят морковооранжево мляко, което по-късно става виненочервено, а след това зелено. Гладкото, без ямички пънче обикновено има по-бледа зона отгоре.",
+      "cap": "6–12 cm в диаметър, отначало изпъкнала, после вдлъбната до слабо фуниевидна, при зрелите плодни тела често с вълнист, неправилен ръб. Жълтооранжева до морковооранжева, обикновено само слабо зонирана и почти винаги с неправилни зелени петна; и притиснатите места зеленеят. Повърхността е гладка и при влага леко лепкава.",
+      "hymenium": "Пластинките са късо низбягващи, гъсти, яркооранжеви, при нараняване зеленеят. Те отделят морковооранжево мляко, което за 30 минути става виненочервено и накрая тъмнозелено.",
+      "stipe": "5–10 cm високо и 0,8–1,2 cm дебело, оранжево, гладко и без ямички, обикновено с по-бледа белезникава ивица точно под пластинките. В зрялост кухо.",
+      "flesh": "Бледа до морковооранжева, зеленееща на притиснатите места. Мирисът е слабо плодов. First Nature нарича млякото горчиво и лютиво; някои централноевропейски източници описват месото и млякото като меки или само слабо горчиви.",
+      "sporePrint": "Бледорозовоохрова.",
+      "habitat": "Микоризна, в иглолистни гори и почти винаги под смърч, често в игленето и мъха на кисела почва. Среща се в края на лятото и през есента.",
+      "uses": "Ядлива, но First Nature я смята за една от най-слабите сред големите оранжеви млечници и пише, че горчивият вкус често остава. Въпреки това в Централна Европа се събира и яде широко, а някои определители я наричат отлична, особено маринована.",
+      "confusion": "Обикновената млечница (Lactarius deliciosus) има ясно зонирана шапка, ямчесто пънче с по-тъмни оранжеви петна, мляко което остава оранжево, и расте под бор. Lactarius salmonicolor е сьомговооранжева, расте под ела и почти не зеленее. Lactarius sanguifluus и Lactarius semisanguifluus имат виненочервено или винено мляко от самото начало или в рамките на няколко минути и растат под бор. Розовата мъхната млечница (Lactarius torminosus) е розова, с гъсто окосмен ръб на шапката, има люто бяло мляко, расте под бреза и е отровна.",
+      "notes": "Зелените петна често вече са налице върху младите шапки. Най-надеждните белези на терен са пънчето без ямички, промяната в цвета на млякото и връзката със смърча. Спорите са 7,5–10 × 6–7,6 µm, с брадавички до 0,5 µm високи, съединени в непълна мрежа.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velký až velký ryzec smrkových lesů. Mrkvově oranžový klobouk je brzy vmáčklý a téměř vždy má nepravidelné zelené skvrny, a to už v mládí. Poškozené lupeny roní mrkvově oranžové mléko, které později přechází do vínově červené a nakonec do zelena. Třeň je hladký, bez jamček, nahoře obvykle se světlejším pruhem.",
+      "cap": "6–12 cm v průměru, nejprve klenutý, později vmáčklý až mělce nálevkovitý, v dospělosti často s vlnitým, nepravidelným okrajem. Žlutooranžový až mrkvově oranžový, obvykle jen nevýrazně pásovaný a téměř vždy s nepravidelnými zelenými skvrnami; i otlačená místa zelenají. Povrch je hladký a za vlhka mírně lepkavý.",
+      "hymenium": "Lupeny krátce sbíhavé, husté, jasně oranžové, na otlačení zelenající. Roní mrkvově oranžové mléko, které do 30 minut přechází do vínově červené a nakonec do tmavozelena.",
+      "stipe": "5–10 cm vysoký a 0,8–1,2 cm tlustý, oranžový, hladký a bez jamček, obvykle se světlejším bělavým pruhem hned pod lupeny. V dospělosti dutý.",
+      "flesh": "Bledá až mrkvově oranžová, na otlačení zelenající. Vůně je mírně ovocná. First Nature označuje mléko za hořké a palčivé; některé středoevropské prameny popisují dužninu i mléko jako mírné až jen slabě hořké.",
+      "sporePrint": "Bledě narůžovale okrový.",
+      "habitat": "Mykorhizní, v jehličnatých lesích a téměř vždy pod smrkem, často v jehličí a mechu na kyselé půdě. Roste v pozdním létě a na podzim.",
+      "uses": "Jedlý, ale First Nature ho považuje za jeden z nejhorších velkých oranžových ryzců a uvádí, že často zůstává hořký. Ve střední Evropě se přesto hojně sbírá a jí a některé prameny ho označují za výborného, zejména naloženého.",
+      "confusion": "Ryzec pravý (Lactarius deliciosus) má zřetelně pásovaný klobouk, jamkovaný třeň s tmavšími oranžovými skvrnami, mléko které zůstává oranžové, a roste pod borovicí. Lactarius salmonicolor je lososově oranžový, roste pod jedlí a téměř nezelená. Lactarius sanguifluus a Lactarius semisanguifluus mají vínově červené nebo vinařsky zbarvené mléko od začátku, nebo během několika minut, a rostou pod borovicí. Ryzec kravský (Lactarius torminosus) je narůžovělý s hustě chlupatým okrajem klobouku, má palčivé bílé mléko, roste pod břízou a je jedovatý.",
+      "notes": "Zelené skvrny jsou často přítomné už na mladých kloboucích. Nejspolehlivějšími znaky v terénu jsou třeň bez jamček, změna barvy mléka a vazba na smrk. Výtrusy měří 7,5–10 × 6–7,6 µm, s bradavkami až 0,5 µm vysokými, spojenými v neúplnou síťku.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Lactarius-deterrimus/",
+        "https://www.nahuby.sk/atlas-hub/Lactarius-deterrimus/rydzik-smrekovy/ryzec-smrkovy/ID592",
+        "https://botany.cz/cs/lactarius-deterrimus/",
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "ryzec smrkový"
+    },
+    "da": {
+      "description": "En middelstor til stor mælkehat i granerskove. Den gulerods-orange hat bliver snart nedtrykt og er næsten altid tegnet med uregelmæssige grønne pletter, allerede hos unge frugtlegemer. Beskadigede lameller udskiller gulerods-orange mælkesaft, som senere bliver vinrød og derefter grøn. Den glatte, upittede stok har øverst sædvanligvis et blegere bånd.",
+      "cap": "6–12 cm bred, først hvælvet, derefter nedtrykt til lavt tragtformet, hos modne frugtlegemer ofte med bølget, uregelmæssig rand. Gul-orange til gulerods-orange, sædvanligvis kun svagt zoneret og næsten altid med uregelmæssige grønne pletter; også trykmærker bliver grønne. Overfladen er glat og i fugtigt vejr lidt klæbrig.",
+      "hymenium": "Lameller kort nedløbende, tætte, klart orange, ved tryk grønnende. De udskiller gulerods-orange mælkesaft, som inden for 30 minutter bliver vinrød og til sidst mørkegrøn.",
+      "stipe": "5–10 cm høj og 0,8–1,2 cm tyk, orange, glat og uden grober, sædvanligvis med et blegere hvidligt bånd lige under lamellerne. Hul ved modenhed.",
+      "flesh": "Bleg til gulerods-orange, grønnende hvor den knuses. Lugten er svagt frugtagtig. First Nature kalder mælkesaften bitter og skarp; nogle centraleuropæiske kilder beskriver kød og mælkesaft som milde til kun svagt bitre.",
+      "sporePrint": "Bleg rosa-beige.",
+      "habitat": "Mykorrhizadannende, i nåleskov og næsten altid under gran, ofte i nålelag og mos på sur jord. Findes sent om sommeren og om efteråret.",
+      "uses": "Spiselig, men First Nature betragter den som en af de dårligste af de store orange mælkehatte og skriver, at den ofte beholder en bitter smag. I Centraleuropa plukkes og spises den alligevel i stor udstrækning, og nogle førere kalder den fremragende, især syltet.",
+      "confusion": "Den velsmagende mælkehat (Lactarius deliciosus) har en tydeligt zoneret hat, en grobet stok med mørkere orange pletter, mælkesaft der forbliver orange, og vokser under fyr. Lactarius salmonicolor er lakseorange, vokser under ædelgran og bliver næsten ikke grøn. Lactarius sanguifluus og Lactarius semisanguifluus har vinrød eller vinagtig mælkesaft fra starten, eller inden for få minutter, og vokser under fyr. Den skæggede mælkehat (Lactarius torminosus) er rosa med tæt håret hatrand, har brændende hvid mælkesaft, vokser under birk og er giftig.",
+      "notes": "Grønne pletter er ofte allerede til stede på unge hatte. De mest pålidelige kendetegn i felten er stokken uden grober, mælkesaftens farveskift og tilknytningen til gran. Sporerne måler 7,5–10 × 6–7,6 µm, med vorter op til 0,5 µm høje, forbundet i et ufuldstændigt net.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "Gran-mælkehat"
+    },
+    "de": {
+      "description": "Ein mittelgroßer bis großer Milchling der Fichtenwälder. Der karottenorange Hut ist bald niedergedrückt und fast immer mit unregelmäßigen, spangrünen Flecken gezeichnet, schon bei jungen Fruchtkörpern. Verletzte Lamellen sondern karottenorangen Milchsaft ab, der später weinrot und dann grün wird. Der glatte, ungegrubte Stiel hat oben meist eine blassere Zone.",
+      "cap": "6–12 cm breit, zuerst gewölbt, dann niedergedrückt bis flach trichterförmig, bei reifen Fruchtkörpern oft mit welligem, unregelmäßigem Rand. Gelborange bis karottenorange, gewöhnlich nur undeutlich gezont und fast immer mit unregelmäßigen grünen Flecken; auch Druckstellen vergrünen. Die Oberfläche ist glatt und bei Nässe leicht klebrig.",
+      "hymenium": "Lamellen kurz herablaufend, gedrängt, leuchtend orange, bei Verletzung vergrünend. Sie sondern karottenorangen Milchsaft ab, der innerhalb von 30 Minuten weinrot und schließlich dunkelgrün wird.",
+      "stipe": "5–10 cm hoch und 0,8–1,2 cm dick, orange, glatt und nicht grubig, gewöhnlich mit einem blasseren, weißlichen Band unmittelbar unter den Lamellen. Bei Reife hohl.",
+      "flesh": "Blass bis karottenorange, an Druckstellen vergrünend. Der Geruch ist schwach fruchtig. First Nature bezeichnet den Milchsaft als bitter und scharf; manche mitteleuropäischen Quellen beschreiben Fleisch und Milchsaft als mild bis nur schwach bitter.",
+      "sporePrint": "Blass rosaocker.",
+      "habitat": "Mykorrhizabildend, in Nadelwäldern und fast immer unter Fichte, oft in Nadelstreu und Moos auf saurem Boden. Erscheint im Spätsommer und Herbst.",
+      "uses": "Essbar, doch First Nature zählt ihn zu den geringsten der großen orangen Milchlinge und schreibt, dass oft ein bitterer Geschmack bleibt. In Mitteleuropa wird er dennoch viel gesammelt und gegessen, und manche Führer nennen ihn ausgezeichnet, besonders eingelegt.",
+      "confusion": "Der Edel-Reizker (Lactarius deliciosus) hat einen deutlich gezonten Hut, einen grubigen Stiel mit dunkleren orangen Flecken, Milchsaft der orange bleibt, und wächst unter Kiefer. Lactarius salmonicolor ist lachsorange, wächst unter Tanne und wird kaum grün. Lactarius sanguifluus und Lactarius semisanguifluus haben von Anfang an oder binnen weniger Minuten weinroten oder weinfarbenen Milchsaft und wachsen unter Kiefer. Der Birken-Milchling (Lactarius torminosus) ist rosa mit dicht haarigem Hutrand, hat brennend weißen Milchsaft, wächst unter Birke und ist giftig.",
+      "notes": "Grüne Flecken sind oft schon auf jungen Hüten vorhanden. Die zuverlässigsten Merkmale im Gelände sind der ungegrubte Stiel, der Farbwechsel des Milchsafts und die Bindung an Fichte. Die Sporen messen 7,5–10 × 6–7,6 µm, mit Warzen bis 0,5 µm Höhe, die zu einem unvollständigen Netz verbunden sind.",
+      "names": [
+        "Fichten-Blutreizker"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385",
+        "https://www.wikidata.org/wiki/Q498221",
+        "https://de.wikipedia.org/wiki/Fichten-Reizker"
+      ],
+      "label": "Fichten-Reizker"
+    },
+    "en": {
+      "description": "A medium to large milkcap of spruce woodland. The carrot-orange cap is soon depressed and almost always marked with irregular verdigris-green patches, even when young. Cut or torn gills exude carrot-orange latex that later turns wine-red and then green. The smooth, unpitted stem usually has a paler band at the top.",
+      "cap": "6–12 cm across, convex then depressed to shallowly funnel-shaped, often with a wavy, irregular margin when mature. Yellowish orange to carrot-orange, usually only faintly zoned, and nearly always blotched with irregular green patches; bruises also turn green. The surface is smooth and slightly sticky when moist.",
+      "hymenium": "Gills shortly decurrent, crowded, bright orange, bruising green. They release carrot-orange latex that turns wine-red within 30 minutes and eventually dark green.",
+      "stipe": "5–10 cm tall and 0.8–1.2 cm thick, orange, smooth and not pitted, usually with a paler whitish band just below the gills. Hollow when mature.",
+      "flesh": "Pale to carrot-orange, greening where bruised. The smell is slightly fruity. First Nature calls the latex bitter and acrid; some Central European guides describe the flesh and latex as mild to only slightly bitter.",
+      "sporePrint": "Pale pinkish buff.",
+      "habitat": "Mycorrhizal, in coniferous woodland and almost always under spruce, often in needle litter and moss on acidic soil. Found in late summer and autumn.",
+      "uses": "Edible, but First Nature regards it as one of the poorest of the large orange milkcaps and says it often keeps a bitter taste. It is nevertheless widely picked and eaten in Central Europe, where some guides call it excellent, especially when pickled.",
+      "confusion": "The true saffron milkcap (Lactarius deliciosus) has a distinctly zoned cap, a pitted stem with darker orange spots, latex that stays orange, and grows under pine. Lactarius salmonicolor is salmon-orange, grows under fir, and scarcely turns green. Lactarius sanguifluus and Lactarius semisanguifluus have wine-red or vinaceous latex from the start, or within a few minutes, and grow under pine. The woolly milkcap (Lactarius torminosus) is pinkish with a densely hairy cap margin, has burning-white latex, grows under birch, and is poisonous.",
+      "notes": "Green staining is often already present on young caps. The stem's lack of pits, the latex colour change, and the association with spruce are the most reliable field characters. Spores are 7.5–10 × 6–7.6 µm, with warts up to 0.5 µm tall joined into an incomplete network.",
+      "names": [
+        "Orange-latex milky",
+        "Spruce milkcap"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/lactarius-deterrimus.php",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=332881",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=332881",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=117765",
+        "https://www.nahuby.sk/atlas-hub/Lactarius-deterrimus/rydzik-smrekovy/ryzec-smrkovy/ID592",
+        "https://www.myko.cz/myko-atlas/Lactarius-deterrimus/",
+        "https://botany.cz/cs/lactarius-deterrimus/",
+        "https://api.gbif.org/v1/species/7925734",
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385",
+        "https://www.wikidata.org/wiki/Q498221",
+        "https://www.catalogueoflife.org/data/taxon/3RRSG"
+      ],
+      "label": "False saffron milkcap"
+    },
+    "es": {
+      "description": "Un níscalo de tamaño mediano a grande de los bosques de abeto. El sombrero de color naranja zanahoria se deprime pronto y casi siempre muestra manchas verdes irregulares, incluso en los ejemplares jóvenes. Las láminas cortadas exudan un látex naranja zanahoria que más tarde vira a rojo vinoso y luego a verde. El pie liso, no escrobiculado, suele tener una zona más pálida en la parte superior.",
+      "cap": "6–12 cm de diámetro, primero convexo, luego deprimido a poco embudado, a menudo con el margen ondulado e irregular en la madurez. Amarillo anaranjado a naranja zanahoria, por lo general solo débilmente zonado y casi siempre con manchas verdes irregulares; los golpes también verdean. La superficie es lisa y algo viscosa en humedad.",
+      "hymenium": "Láminas brevemente decurrentes, apretadas, de un naranja vivo, que verdean al roce. Liberan un látex naranja zanahoria que vira a rojo vinoso en 30 minutos y al final a verde oscuro.",
+      "stipe": "5–10 cm de alto y 0,8–1,2 cm de grosor, naranja, liso y no escrobiculado, por lo general con una banda blanquecina más pálida justo bajo las láminas. Hueco en la madurez.",
+      "flesh": "Pálida a naranja zanahoria, que verdea donde se golpea. El olor es ligeramente afrutado. First Nature califica el látex de amargo y acre; algunas fuentes de Europa central describen la carne y el látex como suaves o solo un poco amargos.",
+      "sporePrint": "Crema rosáceo pálido.",
+      "habitat": "Micorrícico, en bosques de coníferas y casi siempre bajo abeto (Picea), a menudo en hojarasca de agujas y musgo sobre suelo ácido. Aparece a finales del verano y en otoño.",
+      "uses": "Comestible, pero First Nature lo considera uno de los peores de los grandes níscalos anaranjados y dice que a menudo conserva un sabor amargo. Aun así se recoge y se come mucho en Europa central, donde algunas guías lo llaman excelente, sobre todo en vinagre.",
+      "confusion": "El níscalo (Lactarius deliciosus) tiene el sombrero claramente zonado, un pie escrobiculado con manchas naranjas más oscuras, un látex que permanece naranja, y crece bajo pino. Lactarius salmonicolor es naranja salmón, crece bajo abeto blanco y apenas verdea. Lactarius sanguifluus y Lactarius semisanguifluus tienen látex rojo vinoso o vinoso desde el principio, o en unos minutos, y crecen bajo pino. El falso níscalo (Lactarius torminosus) es rosado, con el margen densamente peloso, tiene látex blanco urente, crece bajo abedul y es tóxico.",
+      "notes": "Las manchas verdes suelen estar ya presentes en los sombreros jóvenes. Los caracteres de campo más fiables son el pie no escrobiculado, el cambio de color del látex y la asociación con el abeto (Picea). Las esporas miden 7,5–10 × 6–7,6 µm, con verrugas de hasta 0,5 µm de alto unidas en una red incompleta.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Keskmise suurusega kuni suur riisikas kuusikutes. Porgandioranž kübar vajub pea varsti sisse ja on peaaegu alati ebaühtlaste roheliste laikudega, juba noortel viljakehadel. Vigastatud eoslehekesed eritavad porgandioranži piimmahla, mis hiljem muutub veinipunaseks ja seejärel roheliseks. Sile, lohkudeta jalg on ülal tavaliselt kahvatu vöödiga.",
+      "cap": "6–12 cm lai, algul kumer, hiljem sissevajunud kuni madalalt lehterjas, küpsetel viljakehadel sageli lainelise, ebaühtlase servaga. Kollakasoranž kuni porgandioranž, tavaliselt vaid nõrgalt vöödistunud ja peaaegu alati ebaühtlaste roheliste laikudega; ka muljumiskohad rohetuvad. Pind on sile ja niiskelt kergelt kleepuv.",
+      "hymenium": "Eoslehekesed lühidalt allajooksvad, tihedad, eredalt oranžid, muljumisel rohetuvad. Nad eritavad porgandioranži piimmahla, mis 30 minuti jooksul muutub veinipunaseks ja lõpuks tumeroheliseks.",
+      "stipe": "5–10 cm kõrge ja 0,8–1,2 cm jäme, oranž, sile ja ilma lohkudeta, tavaliselt kahvatuma valkja vöödiga vahetult eoslehekeste all. Küpsena õõnes.",
+      "flesh": "Kahvatu kuni porgandioranž, rohetuv muljumiskohtades. Lõhn on nõrgalt puuviljane. First Nature nimetab piimmahla mõrudaks ja teravaks; mõned Kesk-Euroopa allikad kirjeldavad viljaliha ja piimmahla mahedana kuni vaid veidi mõrudana.",
+      "sporePrint": "Kahvatu roosakasbeež.",
+      "habitat": "Mükoosi moodustav, okasmetsades ja peaaegu alati kuuse all, sageli okkakõdus ja samblas happelisel mullal. Esineb hilissuvel ja sügisel.",
+      "uses": "Söödav, kuid First Nature peab teda suurte oranžide riisikate kehvemate seas ja kirjutab, et mõru maitse jääb sageli püsima. Kesk-Euroopas korjatakse ja süüakse teda siiski palju ning mõned juhendid nimetavad teda suurepäraseks, eriti marineerituna.",
+      "confusion": "Porgandriisikal (Lactarius deliciosus) on selgelt vöödistunud kübar, lohkudega jalg tumedamate oranžide laikudega, piimmahl mis jääb oranžiks, ja ta kasvab männi all. Lactarius salmonicolor on lõheoranž, kasvab nulu all ja rohetub vaevu. Lactarius sanguifluus ja Lactarius semisanguifluus eritavad algusest peale või mõne minutiga veinipunast või veinikarva piimmahla ja kasvavad männi all. Kaseriisikas (Lactarius torminosus) on roosakas tihedalt karvase kübaraservaga, tal on kõrvetavalt valge piimmahl, ta kasvab kase all ja on mürgine.",
+      "notes": "Rohelised laigud on sageli juba noortel kübaratel. Kindlaimad tunnused looduses on lohkudeta jalg, piimmahla värvuse muutus ja seos kuusega. Eosed on 7,5–10 × 6–7,6 µm, kuni 0,5 µm kõrguste nüstudega, mis moodustavad ebatäieliku võrgustiku.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "kuuseriisikas"
+    },
+    "fa": {
+      "description": "یک قارچ شیری متوسط تا بزرگ جنگل‌های نوئل. کلاهک نارنجی هویجی به‌زودی فرورفته می‌شود و تقریبا همیشه، حتی در نمونه‌های جوان، لکه‌های سبز نامنظم دارد. تیغه‌های آسیب‌دیده لاتکس نارنجی هویجی تراوش می‌کنند که سپس به سرخ شرابی و بعد به سبز می‌گراید. ساقه صاف و بدون گوده معمولا در بالا نواری کم‌رنگ‌تر دارد.",
+      "cap": "6–12 سانتی‌متر پهنا، نخست محدب، سپس فرورفته تا قیفی کم‌عمق، در نمونه‌های بالغ اغلب با حاشیه موج‌دار و نامنظم. زردنارنجی تا نارنجی هویجی، معمولا تنها با نواربندی ضعیف و تقریبا همیشه با لکه‌های سبز نامنظم؛ جای فشردگی نیز سبز می‌شود. سطح صاف است و در رطوبت کمی چسبناک.",
+      "hymenium": "تیغه‌ها کوتاه پایین‌رونده، انبوه، نارنجی درخشان، در فشردگی سبزشونده. لاتکس نارنجی هویجی آزاد می‌کنند که ظرف 30 دقیقه سرخ شرابی و سرانجام سبز تیره می‌شود.",
+      "stipe": "5–10 سانتی‌متر بلندا و 0,8–1,2 سانتی‌متر ستبرا، نارنجی، صاف و بدون گوده، معمولا با نواری سفیدک‌رنگ‌تر درست زیر تیغه‌ها. در بلوغ توخالی.",
+      "flesh": "کم‌رنگ تا نارنجی هویجی، در جای فشردگی سبزشونده. بو اندکی میوه‌ای است. First Nature لاتکس را تلخ و تند می‌خواند؛ برخی منابع اروپای مرکزی گوشت و لاتکس را ملایم یا تنها اندکی تلخ می‌دانند.",
+      "sporePrint": "کرم صورتی کم‌رنگ.",
+      "habitat": "میکوریزی، در جنگل‌های سوزنی‌برگ و تقریبا همیشه زیر نوئل، اغلب در بستر سوزن و خزه روی خاک اسیدی. در اواخر تابستان و پاییز یافت می‌شود.",
+      "uses": "خوراکی است، اما First Nature آن را از ضعیف‌ترین قارچ‌های شیری نارنجی بزرگ می‌شمارد و می‌گوید مزه تلخ اغلب باقی می‌ماند. با این حال در اروپای مرکزی بسیار چیده و خورده می‌شود و برخی راهنماها، به‌ویژه وقتی ترشی شود، آن را عالی می‌دانند.",
+      "confusion": "Lactarius deliciosus کلاهی با نواربندی روشن، ساقه‌ای گوده‌دار با لکه‌های نارنجی تیره‌تر، و لاتکسی که نارنجی می‌ماند دارد و زیر کاج می‌روید. Lactarius salmonicolor نارنجی سالمون است، زیر نراد می‌روید و تقریبا سبز نمی‌شود. Lactarius sanguifluus و Lactarius semisanguifluus از آغاز، یا ظرف چند دقیقه، لاتکس سرخ شرابی یا شراب‌گون دارند و زیر کاج می‌رویند. Lactarius torminosus صورتی است با حاشیه پرپشم، لاتکس سفید سوزان دارد، زیر توس می‌روید و سمی است.",
+      "notes": "لکه‌های سبز اغلب از پیش روی کلاهک‌های جوان هستند. مطمئن‌ترین نشانه‌های صحرایی ساقه بدون گوده، تغییر رنگ لاتکس و پیوند با نوئل است. هاگ‌ها 7,5–10 × 6–7,6 µm هستند، با زگیل‌هایی تا 0,5 µm بلندا که شبکه‌ای ناقص می‌سازند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen tai kookas rousku kuusimetsissä. Porkkananoranssi lakki painuu pian kuopalle ja siinä on lähes aina epäsäännöllisiä vihreitä laikkuja jo nuorissakin itiöemissä. Vaurioituneet heltat erittävät porkkananoranssia maitiaisnestettä, joka myöhemmin muuttuu viininpunaiseksi ja sitten vihreäksi. Sileässä, kuopattomassa vaessa on yläosassa yleensä vaaleampi vyöhyke.",
+      "cap": "6–12 cm leveä, aluksi kupera, sitten keskeltä painunut tai matalan suppiloinen, kypsillä itiöemillä usein aaltoilevareunainen. Keltainen–porkkananoranssi, yleensä vain heikosti vyöhykkeinen ja lähes aina epäsäännöllisin vihrein laikuin; myös painelukohdat vihertyvät. Pinta on sileä ja kosteana hieman tahmea.",
+      "hymenium": "Heltat lyhyesti johteiset, tiheät, kirkkaanoranssit, paineltaessa vihertyvät. Ne erittävät porkkananoranssia maitiaisnestettä, joka 30 minuutissa muuttuu viininpunaiseksi ja lopulta tummanvihreäksi.",
+      "stipe": "5–10 cm korkea ja 0,8–1,2 cm paksu, oranssi, sileä eikä kuoppainen, yleensä vaaleamman valkeahkon vyön kanssa heti helttojen alla. Kypsänä ontto.",
+      "flesh": "Vaalea tai porkkananoranssi, vihertyvä painelukohdista. Tuoksu on heikosti hedelmäinen. First Nature kuvaa maitiaisnesteen kitkeräksi ja kirpeäksi; jotkin keskieurooppalaiset lähteet kuvaavat malton ja maitiaisnesteen miedoksi tai vain lievästi kitkeräksi.",
+      "sporePrint": "Vaalean punertavanbuffi.",
+      "habitat": "Sienijuuren muodostaja, havumetsissä ja lähes aina kuusen alla, usein neulaskarikkeessa ja sammalessa happamalla maalla. Esiintyy loppukesällä ja syksyllä.",
+      "uses": "Syötävä, mutta First Nature pitää sitä suurten oranssien rouskujen heikoimpiin kuuluvana ja kirjoittaa, että kitkerä maku jää usein jäljelle. Keski-Euroopassa sitä silti poimitaan ja syödään yleisesti, ja jotkin oppaat pitävät sitä erinomaisena, erityisesti säilöttynä.",
+      "confusion": "Männynleppärouskulla (Lactarius deliciosus) on selvästi vyöhykkeinen lakki, kuoppainen jalka tummemmin oranssein laikuin, maitiaisneste joka pysyy oranssina, ja se kasvaa männyn alla. Lactarius salmonicolor on lohenoranssi, kasvaa pihtojen alla eikä juuri viherry. Lactarius sanguifluus ja Lactarius semisanguifluus erittävät alusta alkaen tai muutamassa minuutissa viininpunaista tai viininväristä maitiaisnestettä ja kasvavat männyn alla. Karvarousku (Lactarius torminosus) on vaaleanpunertava, tiheäkarvainen lakin reuna, polttavan valkoinen maitiaisneste, kasvaa koivun alla ja on myrkyllinen.",
+      "notes": "Vihreät laikut ovat usein jo nuorissa lakeissa. Luotettavimmat tuntomerkit maastossa ovat kuopaton jalka, maitiaisnesteen värinmuutos ja sidos kuuseen. Itiöt ovat 7,5–10 × 6–7,6 µm, ja niissä on enintään 0,5 µm korkeita nystyjä, jotka muodostavat epätäydellisen verkon.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "kuusenleppärousku"
+    },
+    "fr": {
+      "description": "Un lactaire moyen à grand des pessières. Le chapeau orange carotte est bientôt déprimé et presque toujours marqué de taches vert-de-gris irrégulières, déjà chez les jeunes spécimens. Les lames blessées exsudent un latex orange carotte qui vire ensuite au rouge vineux, puis au vert. Le pied lisse, non scrobiculé, présente habituellement une zone plus pâle au sommet.",
+      "cap": "6–12 cm de diamètre, d'abord convexe, puis déprimé à faiblement infundibuliforme, souvent à marge ondulée et irrégulière à maturité. Jaune-orangé à orange carotte, habituellement seulement faiblement zoné et presque toujours maculé de taches vertes irrégulières ; les meurtrissures verdissent aussi. La cuticule est lisse et légèrement visqueuse par temps humide.",
+      "hymenium": "Lames brièvement décurrentes, serrées, d'un orange vif, verdissant à la meurtrissure. Elles laissent couler un latex orange carotte qui vire au rouge vineux en 30 minutes, puis au vert foncé.",
+      "stipe": "5–10 cm de haut et 0,8–1,2 cm d'épaisseur, orange, lisse et non scrobiculé, habituellement avec une bande blanchâtre plus pâle juste sous les lames. Creux à maturité.",
+      "flesh": "Pâle à orange carotte, verdissant aux meurtrissures. L'odeur est légèrement fruitée. First Nature juge le latex amer et âcre ; certaines sources d'Europe centrale décrivent la chair et le latex comme doux à seulement un peu amers.",
+      "sporePrint": "Crème rosâtre pâle.",
+      "habitat": "Mycorhizien, dans les bois de conifères et presque toujours sous épicéa, souvent dans la litière d'aiguilles et les mousses sur sol acide. Apparaît à la fin de l'été et en automne.",
+      "uses": "Comestible, mais First Nature le compte parmi les plus médiocres des grands lactaires orangés et indique qu'un goût amer persiste souvent. Il est néanmoins largement cueilli et consommé en Europe centrale, où certains guides le disent excellent, surtout au vinaigre.",
+      "confusion": "Le lactaire délicieux (Lactarius deliciosus) a un chapeau nettement zoné, un pied scrobiculé à taches orange plus foncées, un latex qui reste orange, et pousse sous pin. Lactarius salmonicolor est orange saumon, pousse sous sapin et verdit à peine. Lactarius sanguifluus et Lactarius semisanguifluus ont un latex rouge vineux ou vineux dès le départ, ou en quelques minutes, et poussent sous pin. Le lactaire à toison (Lactarius torminosus) est rosâtre, à marge densément velue, a un latex blanc brûlant, pousse sous bouleau et est toxique.",
+      "notes": "Les taches vertes sont souvent déjà présentes sur les jeunes chapeaux. Les caractères de terrain les plus sûrs sont le pied non scrobiculé, le changement de couleur du latex et l'association avec l'épicéa. Les spores mesurent 7,5–10 × 6–7,6 µm, avec des verrues hautes jusqu'à 0,5 µm réunies en un réseau incomplet.",
+      "names": [
+        "Lactaire des épinettes",
+        "Lactaire détestable"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "Lactaire de l'épicéa"
+    },
+    "he": {
+      "description": "פטריית חלב בינונית עד גדולה של יערות אשוחית. הכובע בצבע גזר כתום שוקע במהרה וכמעט תמיד מסומן בכתמים ירוקים בלתי סדירים, כבר בגופים צעירים. דפים פגועים מפרישים חלב כתום-גזר שהופך אחר כך לאדום-ייני ואחר כך לירוק. הרגל החלקה, בלי גומות, נושאת בדרך כלל אזור חיוור יותר בראשה.",
+      "cap": "6–12 ס״מ לרוחב, תחילה קמור, אחר כך שקוע עד דמוי משפך רדוד, לרוב עם שוליים גליים ולא סדירים בבגרות. כתום-צהבהב עד כתום-גזר, בדרך כלל רק מזוהה בעדינות וכמעט תמיד עם כתמים ירוקים בלתי סדירים; גם מקומות לחץ מוריקים. המשטח חלק ודביק מעט בלחות.",
+      "hymenium": "דפים יורדים בקצרה, צפופים, כתומים בהירים, מוריקים במעיכה. הם מפרישים חלב כתום-גזר שהופך לאדום-ייני תוך 30 דקות ולבסוף לירוק כהה.",
+      "stipe": "5–10 ס״מ גובה ו־0,8–1,2 ס״מ עובי, כתום, חלק ובלי גומות, בדרך כלל עם פס לבנבן חיוור יותר ממש מתחת לדפים. חלול בבגרות.",
+      "flesh": "חיוור עד כתום-גזר, מוריק במקומות לחץ. הריח פריי מעט. First Nature מכנה את החלב מריר וחריף; מקורות אחדים במרכז אירופה מתארים את הבשר ואת החלב כעדינים או מרירים רק מעט.",
+      "sporePrint": "קרם ורדרד חיוור.",
+      "habitat": "מיקוריזי, ביערות מחטניים וכמעט תמיד תחת אשוחית, לעיתים קרובות ברבד מחטים ובטחב על קרקע חומצית. מופיע בסוף הקיץ ובסתיו.",
+      "uses": "אכיל, אך First Nature רואה בו אחד הגרועים שבפטריות החלב הכתומות הגדולות וכותב שלעיתים קרובות נותר טעם מר. אף על פי כן קוטפים ואוכלים אותו הרבה במרכז אירופה, ומדריכים אחדים מכנים אותו מעולה, בייחוד בכבישה.",
+      "confusion": "Lactarius deliciosus הוא בעל כובע מזוהה בבירור, רגל עם גומות וכתמים כתומים כהים יותר, חלב שנשאר כתום, וגדל תחת אורן. Lactarius salmonicolor כתום-סלמון, גדל תחת אשוח וכמעט אינו מוריק. ל-Lactarius sanguifluus ול-Lactarius semisanguifluus יש חלב אדום-ייני או ייני מההתחלה, או תוך דקות אחדות, והם גדלים תחת אורן. Lactarius torminosus ורוד, עם שולי כובע שעירים בצפיפות, בעל חלב לבן צורב, גדל תחת שדר ומרעיל.",
+      "notes": "כתמים ירוקים קיימים לעיתים קרובות כבר על כובעים צעירים. הסימנים האמינים ביותר בשדה הם הרגל בלי גומות, שינוי צבע החלב והקשר לאשוחית. הנבגים הם 7,5–10 × 6–7,6 µm, עם יבלות בגובה עד 0,5 µm המחוברות לרשת לא שלמה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "स्प्रूस वनों की मध्यम से बड़ी दूधिया मशरूम। गाजर-नारंगी टोपी जल्दी धँसी हुई हो जाती है और लगभग हमेशा अनियमित हरे धब्बे दिखाती है, युवा फलों में भी। कटी या फटी गिल्स गाजर-नारंगी लेटेक्स छोड़ती हैं जो बाद में अंगूरी लाल और फिर हरा हो जाता है। चिकना, बिना गड्ढे वाला डंठल ऊपर आमतौर पर एक फीका पट्टी रखता है।",
+      "cap": "6–12 सेमी चौड़ा, पहले उत्तल, फिर धँसा से हल्के कीपाकार तक, परिपक्व फलों में अक्सर लहरदार, अनियमित किनारा। पीला-नारंगी से गाजर-नारंगी, आमतौर पर केवल हल्के वलयों के साथ और लगभग हमेशा अनियमित हरे धब्बों सहित; चोट के स्थान भी हरे हो जाते हैं। सतह चिकनी है और नमी में थोड़ी चिपचिपी।",
+      "hymenium": "गिल्स संक्षेप में अधोमुखी, घनी, चमकीली नारंगी, चोट पर हरी होती हैं। वे गाजर-नारंगी लेटेक्स छोड़ती हैं जो 30 मिनट में अंगूरी लाल और अंततः गहरा हरा हो जाता है।",
+      "stipe": "5–10 सेमी ऊँचा और 0.8–1.2 सेमी मोटा, नारंगी, चिकना और बिना गड्ढों का, आमतौर पर गिल्स के ठीक नीचे एक फीकी सफेदी पट्टी के साथ। परिपक्व होने पर खोखला।",
+      "flesh": "फीला से गाजर-नारंगी, चोट वाले स्थानों पर हरा होता है। गंध हल्की फलों जैसी है। First Nature लेटेक्स को कड़वा और तीखा कहता है; कुछ मध्य यूरोपीय स्रोत गूदे और लेटेक्स को मृदु या केवल हल्के कड़वे बताते हैं।",
+      "sporePrint": "फीका गुलाबी-बफ।",
+      "habitat": "माइकोराइजल, शंकुधारी वन में और लगभग हमेशा स्प्रूस के नीचे, अक्सर अम्लीय मिट्टी पर सुई-पत्तियों और काई में। देर ग्रीष्म और शरद में पाया जाता है।",
+      "uses": "खाद्य है, पर First Nature इसे बड़ी नारंगी दूधिया मशरूमों में सबसे कमजोर में गिनता है और कहता है कि कड़वा स्वाद अक्सर रह जाता है। फिर भी मध्य यूरोप में इसे खूब तोड़ा और खाया जाता है, और कुछ मार्गदर्शिकाएँ, विशेषकर अचार में, इसे उत्तम कहती हैं।",
+      "confusion": "Lactarius deliciosus की टोपी स्पष्ट वलयों वाली होती है, डंठल गड्ढेदार और गहरे नारंगी धब्बों वाला होता है, लेटेक्स नारंगी ही रहता है, और यह चीड़ के नीचे उगता है। Lactarius salmonicolor साल्मन-नारंगी है, देवदार के नीचे उगता है और लगभग हरा नहीं होता। Lactarius sanguifluus और Lactarius semisanguifluus आरंभ से, या कुछ मिनटों में, अंगूरी लाल या अंगूरी लेटेक्स रखते हैं और चीड़ के नीचे उगते हैं। Lactarius torminosus गुलाबी है, घने रोएँदार किनारे वाली टोपी के साथ, जलता हुआ सफेद लेटेक्स रखता है, भोजपत्र के नीचे उगता है और विषैला है।",
+      "notes": "हरे धब्बे अक्सर युवा टोपियों पर पहले से होते हैं। खेत के सबसे विश्वसनीय लक्षण बिना गड्ढे का डंठल, लेटेक्स का रंग-परिवर्तन और स्प्रूस से संबंध हैं। बीजाणु 7.5–10 × 6–7.6 µm होते हैं, 0.5 µm तक ऊँची मस्सों के साथ जो अधूरे जाल में जुड़ी होती हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika do velika mliječnica smrekovih šuma. Mrkvo narančast klobuk uskoro je udubljen i gotovo uvijek ima nepravilne zelene pjege, već i kod mladih plodišta. Oštećene listići ispuštaju mrkvo narančasto mlijeko koje kasnije prelazi u vinasto crveno, a zatim u zeleno. Stručak je gladak, bez jamica, gore obično sa svjetlijim prstenom.",
+      "cap": "6–12 cm u promjeru, najprije ispupčen, zatim udubljen do plitko lijevkast, u zrelosti često s valovitim, nepravilnim rubom. Žutonarančast do mrkvo narančast, obično samo slabo zoniran i gotovo uvijek s nepravilnim zelenim pjegama; i nagnječena mjesta zelenaju. Površina je glatka i po vlagi malo ljepljiva.",
+      "hymenium": "Listići kratko silazni, gusti, jarko narančasti, na pritisak zelenaju. Ispuštaju mrkvo narančasto mlijeko koje u 30 minuta prelazi u vinasto crveno i naposljetku u tamnozeleno.",
+      "stipe": "5–10 cm visok i 0,8–1,2 cm debel, narančast, gladak i bez jamica, obično sa svjetlijim bjelkastim pojasom odmah ispod listića. U zrelosti šupalj.",
+      "flesh": "Blijeda do mrkvo narančasta, na nagnječenim mjestima zeleni. Miris je blago voćni. First Nature mlijeko naziva gorkim i ljuto; neki srednjoeuropski izvori meso i mlijeko opisuju kao blage do samo slabo gorke.",
+      "sporePrint": "Blijedo ružičasto smeđežut.",
+      "habitat": "Mikorizna, u crnogoričnim šumama i gotovo uvijek pod smrekom, često u opadu iglica i mahovini na kiselom tlu. Raste u kasno ljeto i u jesen.",
+      "uses": "Jestiva, ali First Nature smatra je jednom od najgorih velikih narančastih mliječnica i navodi da često zadrži gorak okus. U srednjoj Europi se ipak široko bere i jede, a neki vodiči nazivaju je izvrsnom, osobito ukiseljenom.",
+      "confusion": "Plemenita rujnica (Lactarius deliciosus) ima izrazito zoniran klobuk, jamčast stručak s tamnijim narančastim pjegama, mlijeko koje ostaje narančasto, i raste pod borom. Lactarius salmonicolor je lososasto narančast, raste pod jelom i jedva zeleni. Lactarius sanguifluus i Lactarius semisanguifluus imaju vinasto crveno ili vinasto mlijeko od početka, ili unutar nekoliko minuta, i rastu pod borom. Runjava mliječnica (Lactarius torminosus) je ružičasta s gusto dlakavim rubom klobuka, ima pečeno bijelo mlijeko, raste pod brezom i otrovna je.",
+      "notes": "Zelene pjege često su prisutne već na mladim klobucima. Najpouzdaniji znakovi u prirodi su stručak bez jamica, promjena boje mlijeka i veza sa smrekom. Spore mjere 7,5–10 × 6–7,6 µm, s bradavicama do 0,5 µm visokima, spojenima u nepotpunu mrežicu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Közepes vagy nagy tejelőgomba a lucfenyvesekben. A sárgarépa-narancs kalap hamar bemélyed, és már a fiatal termőtesteken is szinte mindig szabálytalan zöld foltokat visel. A sérült lemezek sárgarépa-narancs tejnedvet izzadnak, amely később borvörösre, majd zöldre vált. A sima, gödröcskétlen tönk tetején rendszerint halványabb sáv van.",
+      "cap": "6–12 cm széles, először domború, majd bemélyedő vagy sekélyen tölcséres, éretten gyakran hullámos, szabálytalan szélű. Sárgásnarancs vagy sárgarépa-narancs, általában csak gyengén zónás, és szinte mindig szabálytalan zöld foltokkal; a nyomott helyek is zöldülnek. A felszín sima, nedvesen kissé tapadós.",
+      "hymenium": "A lemezek röviden lefutók, sűrűek, élénknarancsok, nyomásra zöldülők. Sárgarépa-narancs tejnedvet izzadnak, amely 30 perc alatt borvörösre, végül sötétzöldre vált.",
+      "stipe": "5–10 cm magas és 0,8–1,2 cm vastag, narancsszínű, sima és nem gödrös, rendszerint halványabb fehéres sávval közvetlenül a lemezek alatt. Éretten üreges.",
+      "flesh": "Halvány vagy sárgarépa-narancs, a nyomott helyeken zöldülő. Az illata enyhén gyümölcsös. A First Nature keserűnek és csípősnek nevezi a tejnedvet; egyes közép-európai források a húst és a tejnedvet enyhének vagy csak kissé keserűnek írják le.",
+      "sporePrint": "Halvány rózsásbuff.",
+      "habitat": "Mikorrhizás, tűlevelű erdőkben és szinte mindig lucfenyő alatt, gyakran tűavarban és mohában savanyú talajon. Késő nyáron és ősszel jelenik meg.",
+      "uses": "Ehető, de a First Nature a nagy narancsszínű tejelőgombák egyik leggyengébbjének tartja, és azt írja, hogy gyakran keserű íz marad. Közép-Európában mégis sokat szedik és eszik, és egyes kalauzok kiválónak nevezik, különösen savanyítva.",
+      "confusion": "Az ízletes rizike (Lactarius deliciosus) határozottan zónás kalapú, gödrös tönkű sötétebb narancs foltokkal, tejnedve narancsszínű marad, és fenyő alatt nő. A Lactarius salmonicolor lazacnarancs, jegenyefenyő alatt nő, és alig zöldül. A Lactarius sanguifluus és a Lactarius semisanguifluus eleve, vagy néhány perc alatt borvörös vagy boros tejnedvű, és fenyő alatt nő. A nyírfa-szőrgomba (Lactarius torminosus) rózsás, sűrűn szőrös kalapszélű, égetően fehér tejnedvű, nyír alatt nő, és mérgező.",
+      "notes": "A zöld foltok gyakran már a fiatal kalapokon megvannak. A legmegbízhatóbb terepi bélyegek a gödröcskétlen tönk, a tejnedv színváltozása és a lucfenyőhöz való kötődés. A spórák 7,5–10 × 6–7,6 µm-esek, legfeljebb 0,5 µm magas szemölcsökkel, amelyek hiányos hálózatot alkotnak.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "Lucfenyvesi rizike"
+    },
+    "id": {
+      "description": "Jamur susu berukuran sedang hingga besar di hutan cemara. Tudung oranye wortel segera cekung dan hampir selalu berbercak hijau tak teratur, bahkan pada tubuh buah muda. Insang yang terluka mengeluarkan lateks oranye wortel yang kemudian menjadi merah anggur lalu hijau. Tangkai yang halus, tanpa lekuk, biasanya memiliki pita yang lebih pucat di bagian atas.",
+      "cap": "6–12 cm lebar, mula-mula cembung, lalu cekung hingga sedikit berbentuk corong, pada tubuh dewasa sering dengan tepi bergelombang dan tak teratur. Kuning-oranye hingga oranye wortel, biasanya hanya berzona samar dan hampir selalu berbercak hijau tak teratur; memar juga menjadi hijau. Permukaan halus dan sedikit lengket saat lembap.",
+      "hymenium": "Insang pendek menurun, rapat, oranye cerah, menjadi hijau jika memar. Mereka mengeluarkan lateks oranye wortel yang dalam 30 menit menjadi merah anggur dan akhirnya hijau tua.",
+      "stipe": "5–10 cm tinggi dan 0.8–1.2 cm tebal, oranye, halus dan tidak berlekuk, biasanya dengan pita keputihan yang lebih pucat tepat di bawah insang. Berongga ketika dewasa.",
+      "flesh": "Pucat hingga oranye wortel, menghijau di tempat memar. Baunya sedikit berbuah. First Nature menyebut lateks pahit dan pedas; beberapa sumber Eropa Tengah menggambarkan daging dan lateks sebagai lembut hingga hanya sedikit pahit.",
+      "sporePrint": "Krem keunguan-pucat.",
+      "habitat": "Mikoriza, di hutan konifer dan hampir selalu di bawah cemara, sering di serasah jarum dan lumut pada tanah asam. Ditemukan pada akhir musim panas dan musim gugur.",
+      "uses": "Dapat dimakan, tetapi First Nature menganggapnya salah satu yang paling rendah di antara jamur susu oranye besar dan mengatakan rasa pahit sering tertinggal. Meski demikian jamur ini banyak dipetik dan dimakan di Eropa Tengah, dan beberapa panduan menyebutnya unggul, terutama ketika diasamkan.",
+      "confusion": "Lactarius deliciosus memiliki tudung berzona jelas, tangkai berlekuk dengan bintik oranye yang lebih gelap, lateks yang tetap oranye, dan tumbuh di bawah pinus. Lactarius salmonicolor oranye salmon, tumbuh di bawah fir, dan hampir tidak menghijau. Lactarius sanguifluus dan Lactarius semisanguifluus memiliki lateks merah anggur atau keunguan sejak awal, atau dalam beberapa menit, dan tumbuh di bawah pinus. Lactarius torminosus kemerahan dengan tepi tudung berbulu lebat, memiliki lateks putih yang pedih, tumbuh di bawah birch, dan beracun.",
+      "notes": "Bercak hijau sering sudah ada pada tudung muda. Ciri lapangan yang paling andal adalah tangkai tanpa lekuk, perubahan warna lateks, dan ikatan dengan cemara. Spora berukuran 7.5–10 × 6–7.6 µm, dengan kutil setinggi hingga 0.5 µm yang tersambung menjadi jaring tak lengkap.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un lattario di medie o grandi dimensioni dei boschi di abete rosso. Il cappello arancio-carota si deprime presto ed è quasi sempre macchiato di verde in modo irregolare, già negli esemplari giovani. Le lamelle ferite trasudano un lattice arancio-carota che in seguito vira al rosso vinoso e poi al verde. Il gambo liscio, non scrobicolato, ha di solito una zona più chiara in alto.",
+      "cap": "6–12 cm di diametro, prima convesso, poi depresso fino a poco imbutiforme, spesso con margine ondulato e irregolare a maturità. Giallo-arancio ad arancio-carota, di solito solo debolmente zonato e quasi sempre con macchie verdi irregolari; anche le ammaccature virano al verde. La superficie è liscia e un po' viscosa con l'umidità.",
+      "hymenium": "Lamelle brevemente decorrenti, fitte, di un arancio vivo, che virano al verde se ammaccate. Emettono un lattice arancio-carota che in 30 minuti vira al rosso vinoso e infine al verde scuro.",
+      "stipe": "5–10 cm di altezza e 0,8–1,2 cm di spessore, arancio, liscio e non scrobicolato, di solito con una fascia biancastra più chiara appena sotto le lamelle. Cavo a maturità.",
+      "flesh": "Pallida ad arancio-carota, virante al verde dove è ammaccata. L'odore è leggermente fruttato. First Nature definisce il lattice amaro e acre; alcune fonti dell'Europa centrale descrivono carne e lattice come miti o solo un po' amari.",
+      "sporePrint": "Crema rosato pallido.",
+      "habitat": "Micorrizico, nei boschi di conifere e quasi sempre sotto abete rosso, spesso nella lettiera di aghi e nel muschio su suolo acido. Compare a fine estate e in autunno.",
+      "uses": "Commestibile, ma First Nature lo considera uno dei peggiori tra i grandi lattari arancioni e afferma che spesso conserva un sapore amaro. È tuttavia ampiamente raccolto e mangiato in Europa centrale, dove alcune guide lo dicono eccellente, soprattutto sott'aceto.",
+      "confusion": "Il sanguinello (Lactarius deliciosus) ha il cappello nettamente zonato, un gambo scrobicolato con macchie arancio più scure, un lattice che resta arancio, e cresce sotto pino. Lactarius salmonicolor è arancio salmone, cresce sotto abete bianco e verdi appena. Lactarius sanguifluus e Lactarius semisanguifluus hanno lattice rosso vinoso o vinoso fin da subito, o in pochi minuti, e crescono sotto pino. Lactarius torminosus è rosato, con il margine densamente peloso, ha lattice bianco urente, cresce sotto betulla ed è tossico.",
+      "notes": "Le macchie verdi sono spesso già presenti sui cappelli giovani. I caratteri di campo più affidabili sono il gambo non scrobicolato, il cambiamento di colore del lattice e l'associazione con l'abete rosso. Le spore misurano 7,5–10 × 6–7,6 µm, con verruche alte fino a 0,5 µm riunite in un reticolo incompleto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "トウヒ林に生える中型から大型のチチタケ。ニンジン色の傘はまもなく中央がくぼみ、若い子実体でもほとんど常に不規則な緑色の斑が出る。傷ついたひだはニンジン色の乳液を出し、のちにワイン赤、さらに緑に変わる。平滑でくぼみのない柄の上部には、通例より淡い帯がある。",
+      "cap": "径 6–12 cm、初めはまんじゅう形、のちに中央がくぼみ浅い漏斗形となり、成熟すると縁が波打ち不規則になることが多い。黄オレンジからニンジン色で、環紋はふつうごく弱い。ほとんど常に不規則な緑斑があり、傷つけた所も緑変する。表面は平滑で、湿時はやや粘性がある。",
+      "hymenium": "ひだは短い垂生、密、鮮やかなオレンジ色で、傷つけると緑変する。ニンジン色の乳液を出し、30 分以内にワイン赤、やがて濃い緑になる。",
+      "stipe": "高さ 5–10 cm、太さ 0.8–1.2 cm、オレンジ色、平滑でくぼみがなく、ひだの直下に通例より淡い白っぽい帯がある。成熟すると中空。",
+      "flesh": "淡色からニンジン色で、傷つけると緑変する。においはわずかに果実様。First Nature は乳液を苦く刺激的とするが、中欧の一部の資料では肉も乳液も温和、あるいはわずかに苦い程度とする。",
+      "sporePrint": "淡いピンクがかったバフ色。",
+      "habitat": "外生菌根菌。針葉樹林に生じ、ほとんど常にトウヒの下、しばしば酸性土壌の落葉と苔の上に出る。晩夏から秋。",
+      "uses": "食用だが、First Nature は大型のオレンジ色チチタケの中では最も劣るものの一つとし、苦味が残りやすいとする。それでも中欧では広く採取されて食べられ、一部の図鑑では、とくに酢漬けで、優品とされる。",
+      "confusion": "アカハツ（Lactarius deliciosus）は傘の環紋が明瞭で、柄にくぼみとより濃いオレンジ色の斑があり、乳液はオレンジ色のまま、マツの下に生じる。Lactarius salmonicolor はサケ色オレンジでモミの下に生じ、ほとんど緑変しない。Lactarius sanguifluus と Lactarius semisanguifluus は当初から、あるいは数分以内にワイン赤または葡萄酒色の乳液を出し、マツの下に生じる。Lactarius torminosus は淡紅色で傘縁が密に毛に覆われ、辛く白い乳液を出し、カバの下に生じ、有毒である。",
+      "notes": "緑斑は若い傘にもすでに出ることが多い。野外でもっとも確実な特徴は、柄にくぼみがないこと、乳液の色の変化、トウヒとの結びつきである。胞子は 7.5–10 × 6–7.6 µm、高さ最大 0.5 µm のいぼが不完全な網をなす。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "アカハツモドキ"
+    },
+    "ko": {
+      "description": "가문비나무 숲의 중형 내지 대형 젖버섯이다. 당근색 갓은 곧 가운데가 움푹해지고, 어린 자실체에도 거의 언제나 불규칙한 녹색 반점이 있다. 상처 난 주름살에서는 당근색 젖이 나오며, 나중에 포도주색으로 바뀌었다가 녹색이 된다. 매끄럽고 홈이 없는 대의 윗부분에는 대개 더 옅은 띠가 있다.",
+      "cap": "지름 6–12 cm, 처음에는 볼록하다가 나중에 움푹하거나 얕은 깔때기 모양이 되며, 성숙하면 가장자리가 물결치고 불규칙한 경우가 많다. 노란주황에서 당근색이며, 고리 무늬는 대개 약하고 거의 언제나 불규칙한 녹색 반점이 있다. 상처 난 곳도 녹색으로 변한다. 표면은 매끄럽고 습할 때 약간 점성이 있다.",
+      "hymenium": "주름살은 짧게 내린형이고 밀생하며 밝은 주황색이고, 상처 나면 녹색으로 변한다. 당근색 젖을 내며, 이 젖은 30분 안에 포도주색이 되었다가 마침내 짙은 녹색이 된다.",
+      "stipe": "높이 5–10 cm, 두께 0.8–1.2 cm, 주황색이고 매끄러우며 홈이 없고, 대개 주름살 바로 아래에 더 옅은 흰빛 띠가 있다. 성숙하면 속이 비어 있다.",
+      "flesh": "옅은색에서 당근색이며, 상처 난 곳은 녹색으로 변한다. 냄새는 약간 과일향이다. First Nature는 젖을 쓰고 맵다고 하며, 일부 중부 유럽 자료는 살과 젖을 순하거나 약간만 쓰다고 한다.",
+      "sporePrint": "옅은 분홍빛 버프색.",
+      "habitat": "외생균근균으로, 침엽수림에서 거의 언제나 가문비나무 아래, 흔히 산성 토양의 침엽 낙엽과 이끼 위에 난다. 늦여름과 가을에 나온다.",
+      "uses": "식용이지만, First Nature는 큰 주황 젖버섯 가운데 가장 떨어지는 편이며 쓴맛이 남는 경우가 많다고 한다. 그럼에도 중부 유럽에서는 널리 채취되어 먹히고, 일부 도감은 특히 절였을 때 우수하다고 한다.",
+      "confusion": "맛젖버섯(Lactarius deliciosus)은 갓의 고리 무늬가 뚜렷하고, 대에 홈과 더 짙은 주황 반점이 있으며, 젖이 주황색으로 남고, 소나무 아래에 난다. Lactarius salmonicolor는 연어색 주황이며 전나무 아래에 나고 거의 녹색으로 변하지 않는다. Lactarius sanguifluus와 Lactarius semisanguifluus는 처음부터, 또는 몇 분 안에 포도주색 또는 와인빛 젖을 내며 소나무 아래에 난다. Lactarius torminosus는 분홍빛이고 갓 가장자리에 털이 빽빽하며, 화끈거리는 흰 젖을 내고, 자작나무 아래에 나며 독성이 있다.",
+      "notes": "녹색 반점은 어린 갓에도 이미 있는 경우가 많다. 야외에서 가장 믿을 수 있는 특징은 홈이 없는 대, 젖의 색 변화, 가문비나무와의 관련이다. 포자는 7.5–10 × 6–7.6 µm이며, 높이 최대 0.5 µm의 돌기가 불완전한 그물을 이룬다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio ar didelė piengrybė eglių miškuose. Morkų oranžinė kepurėlė greitai įdumba ir beveik visada turi netaisyklingų žalių dėmių, jau ir jaunose vaisiakūniuose. Pažeistos lakšteliai išskiria morkų oranžines sultis, kurios vėliau tampa vyno raudonos, o paskui žalios. Lygus, be duobučių kotas viršuje paprastai turi šviesesnę juostą.",
+      "cap": "6–12 cm skersmens, iš pradžių iškila, vėliau įdubusi iki sekliai piltuviškos, brandžiose vaisiakūniuose dažnai su banguotu, netaisyklingu kraštu. Geltonai oranžinė iki morkų oranžinės, paprastai tik silpnai juostuota ir beveik visada su netaisyklingomis žaliomis dėmėmis; ir prispaudimo vietos žaliuoja. Paviršius lygus ir drėgnu oru šiek tiek lipnus.",
+      "hymenium": "Lakšteliai trumpai nuaugę, tankūs, ryškiai oranžiniai, paspaudus žaliuojantys. Jie išskiria morkų oranžines sultis, kurios per 30 minučių tampa vyno raudonos ir galiausiai tamsiai žalios.",
+      "stipe": "5–10 cm aukščio ir 0,8–1,2 cm storio, oranžinis, lygus ir be duobučių, paprastai su šviesesne balsva juosta tuoj po lakšteliais. Brandus tuščiaviduris.",
+      "flesh": "Blyški iki morkų oranžinės, žaliuojanti prispaudimo vietose. Kvapas silpnai vaisinis. First Nature sultis vadina kartogiomis ir aštriomis; kai kurie Vidurio Europos šaltiniai minkštimą ir sultis apibūdina kaip švelnius arba tik silpnai kartogius.",
+      "sporePrint": "Blyškiai rausvai rusva.",
+      "habitat": "Mikorizinė, spygliuočių miškuose ir beveik visada po egle, dažnai spyglių paklotėje ir samanose rūgščioje dirvoje. Auga vasaros pabaigoje ir rudenį.",
+      "uses": "Valgoma, bet First Nature laiko ją viena prasčiausių didelių oranžinių piengrybių ir rašo, kad dažnai išlieka kartus skonis. Vis dėlto Vidurio Europoje ji plačiai renkama ir valgoma, o kai kurie vadovai vadina ją puikia, ypač marinatuose.",
+      "confusion": "Pušyninė rudmėsė (Lactarius deliciosus) turi aiškiai juostuotą kepurėlę, duobėtą kotą su tamsesnėmis oranžinėmis dėmėmis, sultis kurios lieka oranžinės, ir auga po pušimi. Lactarius salmonicolor yra lašišos oranžinė, auga po kėniais ir beveik nežaliuoja. Lactarius sanguifluus ir Lactarius semisanguifluus turi vyno raudonas arba vynines sultis nuo pradžių, arba per kelias minutes, ir auga po pušimi. Piengrybis paberžis (Lactarius torminosus) yra rausvas, su tankiai plaukuotu kepurėlės kraštu, turi deginančiai baltas sultis, auga po beržu ir yra nuodingas.",
+      "notes": "Žalios dėmės dažnai jau būna ant jaunų kepurėlių. Patikimiausi požymiai gamtoje yra kotas be duobučių, sulčių spalvos kaita ir ryšys su egle. Sporos yra 7,5–10 × 6–7,6 µm, su iki 0,5 µm aukščio karputėmis, sujungtomis į ne visą tinklą.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames"
+      ],
+      "label": "Eglyninė Rudmėsė"
+    },
+    "lv": {
+      "description": "Vidēja līdz liela pienene egļu mežos. Burkānu oranžais cepurīte drīz ieliecas un gandrīz vienmēr ir ar neregulāriem zaļiem plankumiem jau jauniem augļķermeņiem. Bojātās lapiņas izdala burkānu oranžu pienu, kas vēlāk kļūst vīnsarkans un tad zaļš. Gludajam, bezbedrīšu kātiņam augšpusē parasti ir gaišāka josla.",
+      "cap": "6–12 cm plata, vispirms izliekta, pēc tam ieliekta līdz seklai piltuvei, nobriedušiem augļķermeņiem bieži ar viļņotu, neregulāru malu. Dzeltenoranža līdz burkānu oranžai, parasti tikai vāji joslota un gandrīz vienmēr ar neregulāriem zaļiem plankumiem; arī saspiešanas vietas kļūst zaļas. Virsma ir gluda un mitrumā nedaudz lipīga.",
+      "hymenium": "Lapiņas īsi nolaidenas, blīvas, koši oranžas, piespiežot zaļo. Tās izdala burkānu oranžu pienu, kas 30 minūtēs kļūst vīnsarkans un visbeidzot tumšzaļš.",
+      "stipe": "5–10 cm augsts un 0,8–1,2 cm resns, oranžs, gluds un bez bedrītēm, parasti ar gaišāku bālganu joslu tieši zem lapiņām. Nobriedis dobs.",
+      "flesh": "Bāla līdz burkānu oranžai, zaļojoša saspiešanas vietās. Smarža ir vāji augļaina. First Nature pienu sauc par rūgtu un ass; daži Centrāleiropas avoti mīkstumu un pienu apraksta kā maigus līdz tikai vāji rūgtiem.",
+      "sporePrint": "Bāli sārti dzeltenīga.",
+      "habitat": "Mikorizas veidotāja, skuju koku mežos un gandrīz vienmēr zem egles, bieži skuju kārtiņā un sūnās uz skābas augsnes. Sastopama vasaras beigās un rudenī.",
+      "uses": "Ēdama, bet First Nature to uzskata par vienu no sliktākajām lielajām oranžajām pienenēm un raksta, ka rūgtā garša bieži paliek. Tomēr Centrāleiropā to plaši vāc un ēd, un daži ceļveži to sauc par izcilu, īpaši marinētu.",
+      "confusion": "Priežu rudmiese (Lactarius deliciosus) ir skaidri joslota cepurīte, bedrains kātiņš ar tumšākiem oranžiem plankumiem, piens kas paliek oranžs, un aug zem priedes. Lactarius salmonicolor ir laša oranža, aug zem baltegles un gandrīz nezaļo. Lactarius sanguifluus un Lactarius semisanguifluus ir vīnsarkans vai vīnkrāsas piens no sākuma, vai dažu minūšu laikā, un aug zem priedes. Parastais vilnītis (Lactarius torminosus) ir sārts ar biezi apmatotu cepurītes malu, tam ir dedzinoši balts piens, tas aug zem bērza un ir indīgs.",
+      "notes": "Zaļie plankumi bieži jau ir uz jaunām cepurītēm. Uzticamākās pazīmes dabā ir kātiņš bez bedrītēm, piena krāsas maiņa un saistība ar egli. Sporas ir 7,5–10 × 6–7,6 µm, ar kārpiņām līdz 0,5 µm augstumā, savienotām nepilnīgā tīklā.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames"
+      ],
+      "label": "Egļu rudmiese"
+    },
+    "nl": {
+      "description": "Een middelgrote tot grote melkzwam van sparrenbos. De wortel-oranje hoed is al snel ingedeukt en bijna altijd getekend met onregelmatige groene vlekken, ook bij jonge vruchtlichamen. Beschadigde lamellen scheiden wortel-oranje melk af die later wijnrood en daarna groen wordt. De gladde, ongekuilde steel heeft bovenaan meestal een blekere zone.",
+      "cap": "6–12 cm breed, eerst gewelfd, daarna ingedeukt tot ondiep trechtervormig, bij rijpe vruchtlichamen vaak met een golvende, onregelmatige rand. Geeloranje tot wortel-oranje, meestal slechts vaag gezoneerd en bijna altijd met onregelmatige groene vlekken; ook kneuzingen worden groen. Het oppervlak is glad en bij vocht licht kleverig.",
+      "hymenium": "Lamellen kort aflopend, dicht opeen, helder oranje, bij kneuzing vergroenend. Ze scheiden wortel-oranje melk af die binnen 30 minuten wijnrood en uiteindelijk donkergroen wordt.",
+      "stipe": "5–10 cm hoog en 0,8–1,2 cm dik, oranje, glad en niet gekuild, meestal met een blekere witachtige band vlak onder de lamellen. Bij rijpheid hol.",
+      "flesh": "Bleek tot wortel-oranje, vergroenend waar gekneusd. De geur is licht fruitig. First Nature noemt de melk bitter en scherp; sommige Midden-Europese bronnen beschrijven vlees en melk als mild tot slechts licht bitter.",
+      "sporePrint": "Bleek rozebeige.",
+      "habitat": "Mycorrhiza vormend, in naaldbos en bijna altijd onder spar, vaak in naaldstrooisel en mos op zure bodem. Te vinden in de nazomer en de herfst.",
+      "uses": "Eetbaar, maar First Nature beschouwt hem als een van de slechtste van de grote oranje melkzwammen en zegt dat vaak een bittere smaak blijft. In Midden-Europa wordt hij desondanks veel verzameld en gegeten, en sommige gidsen noemen hem uitstekend, vooral ingemaakt.",
+      "confusion": "De smakelijke melkzwam (Lactarius deliciosus) heeft een duidelijk gezoneerde hoed, een gekuilde steel met donkerder oranje vlekken, melk die oranje blijft, en groeit onder den. Lactarius salmonicolor is zalmoranje, groeit onder zilverspar en wordt nauwelijks groen. Lactarius sanguifluus en Lactarius semisanguifluus hebben van meet af aan, of binnen enkele minuten, wijnrode of wijnkleurige melk en groeien onder den. De baardige melkzwam (Lactarius torminosus) is rozeachtig met een dicht behaarde hoedrand, heeft brandend witte melk, groeit onder berk en is giftig.",
+      "notes": "Groene vlekken zijn vaak al op jonge hoeden aanwezig. De betrouwbaarste kenmerken in het veld zijn de ongekuilde steel, de kleurverandering van de melk en de binding aan spar. De sporen meten 7,5–10 × 6–7,6 µm, met wratten tot 0,5 µm hoog, verbonden tot een onvolledig netwerk.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "Peenrode melkzwam"
+    },
+    "no": {
+      "description": "En middels stor til stor riske i granskog. Den gulrot-oransje hatten blir snart nedtrykt og er nesten alltid merket med uregelmessige grønne flekker, allerede hos unge fruktlegemer. Skadede skiver skiller ut gulrot-oransje melkesaft som senere blir vinrød og deretter grønn. Den glatte, ugropete stilken har øverst vanligvis et blekere bånd.",
+      "cap": "6–12 cm bred, først hvelvet, deretter nedtrykt til grunt traktformet, hos modne fruktlegemer ofte med bølget, uregelmessig rand. Guloransje til gulrot-oransje, vanligvis bare svakt sonet og nesten alltid med uregelmessige grønne flekker; også trykkmerker blir grønne. Overflaten er glatt og i fukt litt klebrig.",
+      "hymenium": "Skiver kort nedløpende, tette, klart oransje, ved trykk grønnende. De skiller ut gulrot-oransje melkesaft som innen 30 minutter blir vinrød og til slutt mørkegrønn.",
+      "stipe": "5–10 cm høy og 0,8–1,2 cm tykk, oransje, glatt og uten groper, vanligvis med et blekere hvitaktig bånd like under skivene. Hul ved modenhet.",
+      "flesh": "Blek til gulrot-oransje, grønnende der den knuses. Lukten er svakt fruktig. First Nature kaller melkesaften bitter og skarp; noen sentraleuropeiske kilder beskriver kjøtt og melkesaft som milde til bare svakt bitre.",
+      "sporePrint": "Blek rosa-beige.",
+      "habitat": "Mykorrhizadannende, i barskog og nesten alltid under gran, ofte i nålestrø og mose på sur jord. Finnes seint om sommeren og om høsten.",
+      "uses": "Spiselig, men First Nature regner den som en av de dårligste av de store oransje riskene og skriver at den ofte beholder en bitter smak. I Sentral-Europa plukkes og spises den likevel i stort omfang, og noen guider kaller den utmerket, særlig syltet.",
+      "confusion": "Furumatrisken (Lactarius deliciosus) har en tydelig sonet hatt, en gropete stilk med mørkere oransje flekker, melkesaft som forblir oransje, og vokser under furu. Lactarius salmonicolor er lakseoransje, vokser under edelgran og blir nesten ikke grønn. Lactarius sanguifluus og Lactarius semisanguifluus har vinrød eller vinfarget melkesaft fra starten, eller innen noen minutter, og vokser under furu. Skjeggrisken (Lactarius torminosus) er rosaaktig med tett håret hattrand, har brennende hvit melkesaft, vokser under bjørk og er giftig.",
+      "notes": "Grønne flekker er ofte allerede til stede på unge hatter. De mest pålitelige kjennetegnene i felt er stilken uten groper, fargeskiftet i melkesaften og tilknytningen til gran. Sporene måler 7,5–10 × 6–7,6 µm, med vorter opptil 0,5 µm høye, forbundet i et ufullstendig nett.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames"
+      ],
+      "label": "granmatriske"
+    },
+    "pl": {
+      "description": "Średni do dużego mleczaj lasów świerkowych. Marchewkowopomarańczowy kapelusz jest wkrótce wklęsły i niemal zawsze ma nieregularne zielone plamy, już u młodych owocników. Uszkodzone blaszki wydzielają marchewkowopomarańczowy sok, który później przechodzi w winnoczerwony, a potem w zielony. Trzon jest gładki, bez dołeczków, zwykle z jaśniejszym pasem u góry.",
+      "cap": "6–12 cm średnicy, najpierw wypukły, potem wklęsły do płytko lejkowatego, u dojrzałych owocników często z falistym, nieregularnym brzegiem. Żółtopomarańczowy do marchewkowopomarańczowego, zwykle tylko słabo strefowany i niemal zawsze z nieregularnymi zielonymi plamami; także miejsca obtuczone zielenieją. Powierzchnia jest gładka i w wilgoci lekko lepka.",
+      "hymenium": "Blaszki krótko zbiegające, gęste, jaskrawopomarańczowe, po obtuczeniu zieleniejące. Wydzielają marchewkowopomarańczowy sok, który w ciągu 30 minut przechodzi w winnoczerwony, a w końcu w ciemnozielony.",
+      "stipe": "5–10 cm wysokości i 0,8–1,2 cm grubości, pomarańczowy, gładki i bez dołeczków, zwykle z jaśniejszym białawym pasem tuż pod blaszkami. U dojrzałych owocników pusty.",
+      "flesh": "Blada do marchewkowopomarańczowej, zieleniejąca w miejscach obtuczonych. Zapach jest lekko owocowy. First Nature określa sok jako gorzki i ostry; niektóre źródła środkowoeuropejskie opisują miąższ i sok jako łagodne do tylko lekko gorzkich.",
+      "sporePrint": "Blado różowawo-płowy.",
+      "habitat": "Mikoryzowy, w lasach iglastych i niemal zawsze pod świerkiem, często w ściółce iglastej i mchu na kwaśnej glebie. Występuje w późnym lecie i jesienią.",
+      "uses": "Jadalny, ale First Nature uważa go za jednego z najgorszych dużych pomarańczowych mleczajów i podaje, że często zachowuje gorzki smak. W Europie Środkowej jest jednak powszechnie zbierany i spożywany, a niektóre przewodniki uznają go za doskonałego, zwłaszcza marynowanego.",
+      "confusion": "Mleczaj rydz (Lactarius deliciosus) ma wyraźnie strefowany kapelusz, dołeczkowany trzon z ciemniejszymi pomarańczowymi plamami, sok który pozostaje pomarańczowy, i rośnie pod sosną. Lactarius salmonicolor jest łososiowopomarańczowy, rośnie pod jodłą i prawie nie zielenieje. Lactarius sanguifluus i Lactarius semisanguifluus mają winnoczerwony lub winnawy sok od początku, albo w ciągu kilku minut, i rosną pod sosną. Mleczaj wełnianka (Lactarius torminosus) jest różowawy, z gęsto owłosionym brzegiem kapelusza, ma paląco białe mleczko, rośnie pod brzozą i jest trujący.",
+      "notes": "Zielone przebarwienia są często obecne już na młodych kapeluszach. Najpewniejszymi cechami w terenie są trzon bez dołeczków, zmiana barwy soku i związek ze świerkiem. Zarodniki mierzą 7,5–10 × 6–7,6 µm, z brodawkami do 0,5 µm wysokości, połączonymi w niekompletną siateczkę.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385",
+        "https://pl.wikipedia.org/wiki/Mleczaj_%C5%9Bwierkowy"
+      ],
+      "label": "Mleczaj świerkowy"
+    },
+    "pt": {
+      "description": "Um lactário de tamanho médio a grande dos bosques de espruce. O chapéu alaranjado-cenoura deprime-se cedo e quase sempre apresenta manchas verdes irregulares, mesmo nos exemplares jovens. As lâminas cortadas exsudam um látex alaranjado-cenoura que mais tarde passa a vermelho vinoso e depois a verde. O pé liso, não escrobiculado, tem normalmente uma zona mais pálida no topo.",
+      "cap": "6–12 cm de diâmetro, primeiro convexo, depois deprimido a pouco afunilado, muitas vezes com margem ondulada e irregular na maturidade. Amarelo-alaranjado a alaranjado-cenoura, em geral apenas fracamente zonado e quase sempre com manchas verdes irregulares; os ferimentos também verdejam. A superfície é lisa e um pouco viscosa com humidade.",
+      "hymenium": "Lâminas brevemente decurrentes, apertadas, de um laranja vivo, verdejando ao toque. Libertam um látex alaranjado-cenoura que passa a vermelho vinoso em 30 minutos e por fim a verde-escuro.",
+      "stipe": "5–10 cm de altura e 0,8–1,2 cm de espessura, laranja, liso e não escrobiculado, normalmente com uma faixa esbranquiçada mais pálida logo abaixo das lâminas. Oco na maturidade.",
+      "flesh": "Pálida a alaranjado-cenoura, verdejando onde é ferida. O cheiro é ligeiramente frutado. A First Nature considera o látex amargo e acre; algumas fontes da Europa Central descrevem a carne e o látex como suaves ou apenas um pouco amargos.",
+      "sporePrint": "Creme-rosado pálido.",
+      "habitat": "Micorrízico, em bosques de coníferas e quase sempre sob espruce, muitas vezes na liteira de agulhas e no musgo sobre solo ácido. Surge no fim do verão e no outono.",
+      "uses": "Comestível, mas a First Nature considera-o um dos piores dos grandes lactários alaranjados e diz que muitas vezes conserva um sabor amargo. Ainda assim é muito colhido e comido na Europa Central, onde alguns guias o chamam de excelente, sobretudo em conserva.",
+      "confusion": "Lactarius deliciosus tem o chapéu claramente zonado, um pé escrobiculado com manchas laranja mais escuras, um látex que permanece laranja, e cresce sob pinheiro. Lactarius salmonicolor é laranja-salmão, cresce sob abeto e quase não verdeja. Lactarius sanguifluus e Lactarius semisanguifluus têm látex vermelho vinoso ou vinoso desde o início, ou em poucos minutos, e crescem sob pinheiro. Lactarius torminosus é rosado, com a margem densamente peluda, tem látex branco urente, cresce sob bétula e é tóxico.",
+      "notes": "As manchas verdes estão muitas vezes já presentes nos chapéus jovens. Os caracteres de campo mais fiáveis são o pé não escrobiculado, a mudança de cor do látex e a associação com o espruce. Os esporos medem 7,5–10 × 6–7,6 µm, com verrugas até 0,5 µm de altura unidas numa rede incompleta.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Un râșcov de talie mijlocie până la mare al pădurilor de molid. Pălăria portocalie-morcov se deprimă curând și este aproape întotdeauna pătată de verde neregulat, deja la exemplarele tinere. Lamelele rănite exsudă un latex portocaliu-morcov care trece apoi în roșu vinăt și apoi în verde. Piciorul neted, neșantat, are de obicei o zonă mai pală la vârf.",
+      "cap": "6–12 cm în diametru, mai întâi convex, apoi deprimat până la puțin pâlniat, adesea cu marginea ondulată și neregulată la maturitate. Galben-portocaliu până la portocaliu-morcov, de obicei doar slab zonat și aproape întotdeauna cu pete verzi neregulate; și rănile devin verzi. Suprafața este netedă și ușor vâscoasă pe umezeală.",
+      "hymenium": "Lamele scurt decurente, dese, de un portocaliu viu, care verdează la apăsare. Eliberează un latex portocaliu-morcov care în 30 de minute trece în roșu vinăt și în cele din urmă în verde închis.",
+      "stipe": "5–10 cm înălțime și 0,8–1,2 cm grosime, portocaliu, neted și fără gropițe, de obicei cu o bandă albicioasă mai pală imediat sub lamele. Gol la maturitate.",
+      "flesh": "Pală până la portocaliu-morcov, verdeând unde este lovită. Mirosul este ușor fructat. First Nature consideră latexul amar și aspru; unele surse din Europa Centrală descriu carnea și latexul ca blânde sau doar puțin amare.",
+      "sporePrint": "Crem-roz pal.",
+      "habitat": "Micorizian, în păduri de conifere și aproape întotdeauna sub molid, adesea în așternutul de ace și în mușchi pe sol acid. Apare la sfârșitul verii și toamna.",
+      "uses": "Comestibil, dar First Nature îl consideră unul dintre cele mai slabe dintre râșcovii portocalii mari și spune că adesea păstrează un gust amar. Este totuși cules și mâncat pe scară largă în Europa Centrală, unde unele ghiduri îl numesc excelent, mai ales conservat în oțet.",
+      "confusion": "Râșcovul de brad (Lactarius deliciosus) are pălăria clar zonată, un picior cu gropițe și pete portocalii mai închise, un latex care rămâne portocaliu, și crește sub pin. Lactarius salmonicolor este portocaliu-somon, crește sub brad și aproape nu verdează. Lactarius sanguifluus și Lactarius semisanguifluus au latex roșu vinăt sau vinaceu de la început, sau în câteva minute, și cresc sub pin. Râșcovul de mesteacăn (Lactarius torminosus) este rozaliu, cu marginea dens păroasă, are latex alb usturător, crește sub mesteacăn și este toxic.",
+      "notes": "Petele verzi sunt adesea deja prezente pe pălăriile tinere. Cele mai sigure caractere de teren sunt piciorul fără gropițe, schimbarea culorii latexului și legătura cu molidul. Sporii măsoară 7,5–10 × 6–7,6 µm, cu veruci de până la 0,5 µm înălțime unite într-o rețea incompletă.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Средний или крупный рыжик еловых лесов. Морковно-оранжевая шляпка скоро становится вдавленной и почти всегда покрыта неправильными зелёными пятнами уже у молодых плодовых тел. Повреждённые пластинки выделяют морковно-оранжевое млечко, которое позднее становится винно-красным, а затем зелёным. Гладкая, без ямок ножка обычно имеет более бледную зону наверху.",
+      "cap": "6–12 см в поперечнике, сначала выпуклая, затем вдавленная до слабо воронковидной, у зрелых плодовых тел часто с волнистым, неправильным краем. Жёлто-оранжевая до морковно-оранжевой, обычно лишь слабо зональная и почти всегда с неправильными зелёными пятнами; места надавливания тоже зеленеют. Поверхность гладкая и во влажную погоду слегка клейкая.",
+      "hymenium": "Пластинки коротко нисходящие, частые, ярко-оранжевые, при надавливании зеленеющие. Они выделяют морковно-оранжевое млечко, которое за 30 минут становится винно-красным и в конце тёмно-зелёным.",
+      "stipe": "5–10 см высотой и 0,8–1,2 см толщиной, оранжевая, гладкая и без ямок, обычно с более бледной беловатой полосой сразу под пластинками. В зрелости полая.",
+      "flesh": "Бледная до морковно-оранжевой, зеленеющая в местах надавливания. Запах слабо фруктовый. First Nature называет млечко горьким и едким; некоторые центральноевропейские источники описывают мякоть и млечко как мягкие или лишь слегка горькие.",
+      "sporePrint": "Бледно-розовато-охристая.",
+      "habitat": "Микоризный, в хвойных лесах и почти всегда под елью, часто в хвойной подстилке и мху на кислой почве. Встречается в конце лета и осенью.",
+      "uses": "Съедобный, но First Nature считает его одним из худших среди крупных оранжевых рыжиков и пишет, что горький вкус часто сохраняется. Тем не менее в Центральной Европе его широко собирают и едят, а некоторые определители называют его отличным, особенно в маринаде.",
+      "confusion": "Рыжик настоящий (Lactarius deliciosus) имеет отчётливо зональную шляпку, ямчатую ножку с более тёмными оранжевыми пятнами, млечко которое остаётся оранжевым, и растёт под сосной. Lactarius salmonicolor лососёво-оранжевый, растёт под пихтой и почти не зеленеет. Lactarius sanguifluus и Lactarius semisanguifluus имеют винно-красное или винное млечко с самого начала или в течение нескольких минут и растут под сосной. Волнушка розовая (Lactarius torminosus) розоватая, с густо волосистым краем шляпки, имеет жгуче-белое млечко, растёт под берёзой и ядовита.",
+      "notes": "Зелёные пятна часто уже есть на молодых шляпках. Самые надёжные признаки в природе — ножка без ямок, изменение цвета млечка и связь с елью. Споры 7,5–10 × 6–7,6 мкм, с бородавками до 0,5 мкм высотой, соединёнными в неполную сеточку.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "Рыжик еловый"
+    },
+    "sk": {
+      "description": "Stredne veľký až veľký rýdzik smrekových lesov. Mrkvovo oranžový klobúk je čoskoro vpáčený a takmer vždy má nepravidelné zelené škvrny, už aj v mladosti. Poškodené lupeňe roní mrkvovo oranžové mlieko, ktoré neskôr prechádza do vínovočervenej a nakoniec do zelena. Hlúbik je hladký, bez jamiek, hore zvyčajne so svetlejším pruhom.",
+      "cap": "6–12 cm v priemere, najprv klenutý, neskôr vpáčený až plytko lievikovitý, v dospelosti často s vlnitým, nepravidelným okrajom. Žltooranžový až mrkvovo oranžový, zvyčajne len slabo pásikavý a takmer vždy s nepravidelnými zelenými škvrnami; aj otlačené miesta zelenajú. Povrch je hladký a za vlhka mierne lepkavý.",
+      "hymenium": "Lupeňe krátko zbiehavé, husté, jasnooranžové, po otlačení zelenajú. Roní mrkvovo oranžové mlieko, ktoré do 30 minút prechádza do vínovočervenej a nakoniec do tmavozelena.",
+      "stipe": "5–10 cm vysoký a 0,8–1,2 cm hrubý, oranžový, hladký a bez jamiek, zvyčajne so svetlejším belavým pruhom tesne pod lupeňmi. V dospelosti dutý.",
+      "flesh": "Bledá až mrkvovo oranžová, na otlačených miestach zelenajúca. Vôňa je slabo ovocná. First Nature označuje mlieko za horké a pálčivé; niektoré stredoeurópske pramene opisujú dužinu aj mlieko ako mierne až len slabo horké.",
+      "sporePrint": "Bledo ružovo okrový.",
+      "habitat": "Mykorízny, v ihličnatých lesoch a takmer vždy pod smrekom, často v ihličí a machu na kyslej pôde. Rastie v neskorom lete a na jeseň.",
+      "uses": "Jedlý, ale First Nature ho považuje za jeden z najhorších veľkých oranžových rýdzikov a uvádza, že často zostáva horký. V strednej Európe sa predsa hojne zbiera a je a niektoré pramene ho označujú za výborného, najmä nakladaného.",
+      "confusion": "Rýdzik pravý (Lactarius deliciosus) má zreteľne pásikavý klobúk, jamkovaný hlúbik s tmavšími oranžovými škvrnami, mlieko ktoré ostáva oranžové, a rastie pod borovicou. Lactarius salmonicolor je lososovo oranžový, rastie pod jedľou a takmer nezelenie. Lactarius sanguifluus a Lactarius semisanguifluus majú vínovočervené alebo vínovo sfarbené mlieko od začiatku, alebo v priebehu niekoľkých minút, a rastú pod borovicou. Rýdzik kravský (Lactarius torminosus) je ružovkastý s husto chlpatým okrajom klobúka, má pálčivé biele mlieko, rastie pod brezou a je jedovatý.",
+      "notes": "Zelené škvrny sú často prítomné už na mladých klobúkoch. Najspoľahlivejšími znakmi v teréne sú hlúbik bez jamiek, zmena farby mlieka a väzba na smrek. Výtrusy merajú 7,5–10 × 6–7,6 µm, s bradavicami až 0,5 µm vysokými, spojenými do neúplnej sieťky.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Lactarius-deterrimus/rydzik-smrekovy/ryzec-smrkovy/ID592",
+        "https://api.gbif.org/v1/species/7925734/vernacularNames",
+        "https://botany.cz/cs/lactarius-deterrimus/",
+        "https://www.inaturalist.org/taxa/194385"
+      ],
+      "label": "rýdzik smrekový"
+    },
+    "sl": {
+      "description": "Srednje velika do velika mlečnica smrekovih gozdov. Korenčkasto oranžen klobuk je kmalu vdrt in skoraj vedno ima nepravilne zelene lise, že pri mladih trosnjakih. Poškodovani lističi izločajo korenčkasto oranžen mleček, ki pozneje preide v vinsko rdečega in nato v zelenega. Bet je gladek, brez jamk, zgoraj navadno s svetlejšim pasom.",
+      "cap": "6–12 cm v premeru, najprej izbočen, pozneje vdrt do plitvo lijakast, pri zrelih trosnjakih pogosto z valovitim, nepravilnim robom. Rumenooranžen do korenčkasto oranžen, navadno le slabo pasast in skoraj vedno z nepravilnimi zelenimi lisami; tudi nagnječena mesta ozelenijo. Površina je gladka in v vlagi rahlo lepljiva.",
+      "hymenium": "Lističi kratko prirasli in nekoliko potekajoči po betu, gost, svetlooranžen, ob nagnječenju ozelenijo. Izločajo korenčkasto oranžen mleček, ki v 30 minutah preide v vinsko rdečega in nazadnje v temnozelenega.",
+      "stipe": "5–10 cm visok in 0,8–1,2 cm debel, oranžen, gladek in brez jamk, navadno s svetlejšim belkastim pasom tik pod lističi. Pri zrelih trosnjakih votel.",
+      "flesh": "Bleda do korenčkasto oranžna, na nagnječenih mestih ozeleni. Vonj je rahlo saden. First Nature označuje mleček kot grenek in oster; nekateri srednjeevropski viri opisujejo meso in mleček kot mile do le rahlo grenke.",
+      "sporePrint": "Bledo rožnato rumenkast.",
+      "habitat": "Mikorizna, v iglastih gozdovih in skoraj vedno pod smreko, pogosto v opadu iglic in mahu na kislih tleh. Raste v poznem poletju in jeseni.",
+      "uses": "Užitna, vendar jo First Nature šteje med najslabše velike oranžne mlečnice in navaja, da pogosto ostane grenka. V srednji Evropi jo kljub temu pogosto nabirajo in jedo, nekateri vodiči pa jo imenujejo odlično, zlasti vloženo.",
+      "confusion": "Užitna sirovka (Lactarius deliciosus) ima izrazito pasast klobuk, jamkast bet s temnejšimi oranžnimi pegami, mleček ki ostane oranžen, in raste pod borom. Lactarius salmonicolor je lososovo oranžen, raste pod jelko in skoraj ne ozeleni. Lactarius sanguifluus in Lactarius semisanguifluus imata vinsko rdeč ali vinast mleček že od začetka, ali v nekaj minutah, in rasteta pod borom. Kosmata mlečnica (Lactarius torminosus) je rožnata z gosto dlakavim robom klobuka, ima pekoče bel mleček, raste pod brezo in je strupena.",
+      "notes": "Zelene lise so pogosto prisotne že na mladih klobukih. Najzanesljivejši znaki na terenu so bet brez jamk, sprememba barve mlečka in vezava na smreko. Trosi merijo 7,5–10 × 6–7,6 µm, z bradavicami do 0,5 µm visokimi, povezanimi v nepopolno mrežico.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames"
+      ],
+      "label": "smrekova sirovka"
+    },
+    "sr": {
+      "description": "Средње велика до велика млечница смрчевих шума. Шаргарепасто наранџаст шешир је ускоро удубљен и готово увек има неправилне зелене пеге, већ и код младих плодишта. Оштећени листићи испуштају шаргарепасто наранџасто млеко које касније прелази у винасто црвено, а затим у зелено. Стручак је гладак, без јамица, горе обично са светлијим појасом.",
+      "cap": "6–12 cm у пречнику, најпре испупчен, затим удубљен до плитко левкаст, у зрелости често са таласастим, неправилним рубом. Жутонаранџаст до шаргарепасто наранџаст, обично само слабо зониран и готово увек са неправилним зеленим пегама; и притиснута места зелене. Површина је глатка и по влази мало лепљива.",
+      "hymenium": "Листићи кратко силазни, густи, јарко наранџасти, на притисак зелене. Испуштају шаргарепасто наранџасто млеко које за 30 минута прелази у винасто црвено и напослетку у тамнозелено.",
+      "stipe": "5–10 cm висок и 0,8–1,2 cm дебео, наранџаст, гладак и без јамица, обично са светлијим беличастим појасом одмах испод листића. У зрелости шупаљ.",
+      "flesh": "Бледа до шаргарепасто наранџаста, на притиснутим местима зелени. Мирис је благо воћни. First Nature млеко назива горким и љутим; неки средњоевропски извори месо и млеко описују као блага до само слабо горка.",
+      "sporePrint": "Бледо ружичастосмеђ.",
+      "habitat": "Микоризна, у четинарским шумама и готово увек под смрчом, често у опаду иглица и маховини на киселом земљишту. Расте у касно лето и у јесен.",
+      "uses": "Јстива, али First Nature сматра је једном од најгорих великих наранџастих млечница и наводи да често задржи горак укус. У средњој Европи се ипак широко бере и једе, а неки водичи називају је одличном, нарочито укисељеном.",
+      "confusion": "Рујница (Lactarius deliciosus) има изразито зониран шешир, јамичаст стручак са тамнијим наранџастим пегама, млеко које остаје наранџасто, и расте под бором. Lactarius salmonicolor је лососасто наранџаст, расте под јелом и једва зелени. Lactarius sanguifluus и Lactarius semisanguifluus имају винасто црвено или винасто млеко од почетка, или у року од неколико минута, и расту под бором. Lactarius torminosus је ружичаст са густо длакавим рубом шешира, има љуто бело млеко, расте под брезом и отрован је.",
+      "notes": "Зелене пеге често су присутне већ на младим шеширима. Најпоузданији знаци у природи су стручак без јамица, промена боје млека и веза са смрчом. Споре мере 7,5–10 × 6–7,6 µm, са брадавицама до 0,5 µm високим, спојеним у непотпуну мрежицу.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor till stor riska i granskog. Den morotsorange hatten blir snart nedsänkt och är nästan alltid tecknad med oregelbundna gröna fläckar, redan hos unga fruktkroppar. Skadade skivor avger morotsorange mjölksaft som senare blir vinröd och därefter grön. Den släta, ogropiga foten har upptill vanligen ett blekare band.",
+      "cap": "6–12 cm bred, först välvd, därefter nedsänkt till grunt trattformad, hos mogna fruktkroppar ofta med vågig, oregelbunden kant. Gulorange till morotsorange, vanligen bara svagt zonerad och nästan alltid med oregelbundna gröna fläckar; även tryckmärken blir gröna. Ytan är slät och i fukt lätt klibbig.",
+      "hymenium": "Skivor kort nedlöpande, täta, klart orange, vid tryck grönnande. De avger morotsorange mjölksaft som inom 30 minuter blir vinröd och slutligen mörkgrön.",
+      "stipe": "5–10 cm hög och 0,8–1,2 cm tjock, orange, slät och inte gropig, vanligen med ett blekare vitaktigt band precis under skivorna. Ihålig vid mognad.",
+      "flesh": "Blek till morotsorange, grönnande där den kläms. Lukten är svagt fruktig. First Nature kallar mjölksaften bitter och skarp; vissa centraleuropeiska källor beskriver kött och mjölksaft som milda till endast svagt bittra.",
+      "sporePrint": "Blek rosa-beige.",
+      "habitat": "Mykorrhizabildande, i barrskog och nästan alltid under gran, ofta i barrförna och mossa på sur jord. Påträffas sent på sommaren och på hösten.",
+      "uses": "Ätlig, men First Nature räknar den till de sämsta av de stora orange riskorna och skriver att den ofta behåller en bitter smak. I Centraleuropa plockas och äts den ändå i stor utsträckning, och vissa guider kallar den utmärkt, särskilt inlagd.",
+      "confusion": "Tallblodriskan (Lactarius deliciosus) har en tydligt zonerad hatt, en gropig fot med mörkare orange fläckar, mjölksaft som förblir orange, och växer under tall. Lactarius salmonicolor är laxorange, växer under ädelgran och blir knappt grön. Lactarius sanguifluus och Lactarius semisanguifluus har vinröd eller vinfärgad mjölksaft från början, eller inom några minuter, och växer under tall. Skäggriskan (Lactarius torminosus) är rosaaktig med tätt hårig hattrand, har brännande vit mjölksaft, växer under björk och är giftig.",
+      "notes": "Gröna fläckar finns ofta redan på unga hattar. De mest tillförlitliga fältkännetecknen är foten utan gropar, mjölksaftens färgskifte och bindningen till gran. Sporerna mäter 7,5–10 × 6–7,6 µm, med vårtor upp till 0,5 µm höga, förenade i ett ofullständigt nät.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames"
+      ],
+      "label": "granblodriska"
+    },
+    "tr": {
+      "description": "Ladin ormanlarının orta ile iri boy bir sütlü mantarı. Havuç turuncusu şapka kısa sürede çukurlaşır ve neredeyse her zaman, genç basidiokarplarda bile, düzensiz yeşil lekeler taşır. Kesilen lameller, sonra şarap kırmızısına ve ardından yeşile dönen havuç turuncusu lateks salgılar. Düz, çukursuz sapın üstünde genellikle daha soluk bir kuşak vardır.",
+      "cap": "6–12 cm çapında, önce tümsek, sonra çukurlaşmış veya sığ huni biçimli, olgun basidiokarplarda çoğu kez dalgalı, düzensiz kenarlı. Sarımsı turuncu ile havuç turuncusu arasında, genellikle yalnızca zayıf kuşaklı ve neredeyse her zaman düzensiz yeşil lekeli; ezilen yerler de yeşile döner. Yüzey düzdür ve nemliyken biraz yapışkandır.",
+      "hymenium": "Lameller kısa inici, sık, parlak turuncu, ezilince yeşile döner. 30 dakika içinde şarap kırmızısına, sonunda koyu yeşile dönen havuç turuncusu lateks salgılarlar.",
+      "stipe": "5–10 cm boyunda ve 0,8–1,2 cm kalınlığında, turuncu, düz ve çukursuz, genellikle lamellerin hemen altında daha soluk beyazımsı bir kuşakla. Olgunken içi boştur.",
+      "flesh": "Soluk ile havuç turuncusu arasında, ezilen yerlerde yeşile döner. Koku hafif meyvemsidir. First Nature lateksi acı ve yakıcı sayar; bazı Orta Avrupa kaynakları eti ve lateksi yumuşak veya yalnızca hafif acı olarak tanımlar.",
+      "sporePrint": "Soluk pembemsi buff.",
+      "habitat": "Mikorizal, iğne yapraklı ormanlarda ve neredeyse her zaman ladin altında, çoğu kez iğne döküntüsü ve yosun içinde, asitli toprakta. Yaz sonu ve sonbaharda görülür.",
+      "uses": "Yenilebilir, ancak First Nature onu iri turuncu sütlü mantarların en zayıfından sayar ve çoğu kez acı bir tadın kaldığını yazar. Yine de Orta Avrupa'da yaygın biçimde toplanır ve yenir; bazı rehberler, özellikle turşusu yapıldığında, onu mükemmel sayar.",
+      "confusion": "Kanlıca mantarı (Lactarius deliciosus) belirgin kuşaklı şapkaya, daha koyu turuncu lekeli çukur sapına, turuncu kalan latekse sahiptir ve çam altında yetişir. Lactarius salmonicolor somon turuncusudur, göknar altında yetişir ve neredeyse yeşile dönmez. Lactarius sanguifluus ve Lactarius semisanguifluus baştan, veya birkaç dakika içinde, şarap kırmızısı veya şarabımsı lateks salgılar ve çam altında yetişir. Lactarius torminosus pembemsidir, sık tüylü şapka kenarlıdır, yakıcı beyaz lateksi vardır, huş altında yetişir ve zehirlidir.",
+      "notes": "Yeşil lekeler çoğu kez genç şapkalarda bile vardır. Arazi için en güvenilir karakterler çukursuz sap, lateksin renk değişimi ve ladinle olan bağdır. Sporlar 7,5–10 × 6–7,6 µm olup, eksik bir ağ oluşturan en fazla 0,5 µm yüksekliğinde siğillere sahiptir.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7925734/vernacularNames"
+      ],
+      "label": "Ladin Kanlıcası"
+    },
+    "uk": {
+      "description": "Середній або великий рижик ялинових лісів. Морквяно-помаранчева шапинка незабаром стає вдавленою і майже завжди вкрита неправильними зеленими плямами вже в молодих плодових тіл. Пошкоджені пластинки виділяють морквяно-помаранчеве молочко, яке пізніше стає винно-червоним, а потім зеленим. Гладка, без ямок ніжка зазвичай має блідішу зону зверху.",
+      "cap": "6–12 см упоперек, спочатку опукла, потім вдавлена до слабко лійкоподібної, у зрілих плодових тіл часто з хвилястим, неправильним краєм. Жовто-помаранчева до морквяно-помаранчевої, зазвичай лише слабко зональна і майже завжди з неправильними зеленими плямами; місця натискання теж зеленіють. Поверхня гладка і у вологу погоду трохи клейка.",
+      "hymenium": "Пластинки коротко низхідні, густі, яскраво-помаранчеві, при натисканні зеленіють. Вони виділяють морквяно-помаранчеве молочко, яке за 30 хвилин стає винно-червоним і зрештою темно-зеленим.",
+      "stipe": "5–10 см заввишки і 0,8–1,2 см завтовшки, помаранчева, гладка і без ямок, зазвичай з блідішою білуватою смугою одразу під пластинками. У зрілості порожниста.",
+      "flesh": "Бліда до морквяно-помаранчевої, зеленіє в місцях натискання. Запах слабко фруктовий. First Nature називає молочко гірким і їдким; деякі центральноєвропейські джерела описують м'якуш і молочко як м'які або лише трохи гіркі.",
+      "sporePrint": "Блідо-рожево-охриста.",
+      "habitat": "Мікоризний, у хвойних лісах і майже завжди під ялиною, часто в хвойній підстилці й моху на кислому ґрунті. Зустрічається наприкінці літа і восени.",
+      "uses": "Їстівний, але First Nature вважає його одним із найгірших серед великих помаранчевих рижиків і пише, що гіркий смак часто залишається. Проте в Центральній Європі його широко збирають і їдять, а деякі визначники називають його відмінним, особливо маринованим.",
+      "confusion": "Рижик смачний (Lactarius deliciosus) має виразно зональну шапинку, ямчасту ніжку з темнішими помаранчевими плямами, молочко яке залишається помаранчевим, і росте під сосною. Lactarius salmonicolor лососево-помаранчевий, росте під ялицею і майже не зеленіє. Lactarius sanguifluus і Lactarius semisanguifluus мають винно-червоне або винне молочко від самого початку або за кілька хвилин і ростуть під сосною. Вовнянка (Lactarius torminosus) рожевувата, з густо волосистим краєм шапинки, має пекучо-біле молочко, росте під березою і отруйна.",
+      "notes": "Зелені плями часто вже є на молодих шапинках. Найнадійніші ознаки в природі — ніжка без ямок, зміна кольору молочка і зв'язок із ялиною. Спори 7,5–10 × 6–7,6 мкм, з бородавками до 0,5 мкм заввишки, з'єднаними в неповну сіточку.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "云杉林中的一种中型至大型乳菇。胡萝卜橙色的菌盖很快中央凹陷，即使幼嫩子实体也几乎总是带有不规则的绿色斑块。受伤的菌褶流出胡萝卜橙色乳汁，随后变为酒红，再变为绿色。平滑、无凹坑的菌柄上部通常有一圈较淡的环带。",
+      "cap": "宽 6–12 cm，先凸起，后中央凹陷至浅漏斗形，成熟时边缘常波状而不规则。黄橙色至胡萝卜橙色，通常仅有不明显的环纹，几乎总是带不规则绿斑；碰伤处也会变绿。表面平滑，湿时略黏。",
+      "hymenium": "菌褶短延生、较密、鲜橙色，碰伤后变绿。它们流出胡萝卜橙色乳汁，在 30 分钟内变为酒红色，最终变为深绿。",
+      "stipe": "高 5–10 cm，粗 0.8–1.2 cm，橙色，平滑且无凹坑，通常在菌褶下方有一圈较淡的近白色环带。成熟时中空。",
+      "flesh": "淡色至胡萝卜橙色，碰伤处变绿。气味略带果香。First Nature 称乳汁苦而辛辣；一些中欧资料将菌肉和乳汁描述为温和或仅略苦。",
+      "sporePrint": "浅粉米色。",
+      "habitat": "外生菌根真菌，生于针叶林中，几乎总是在云杉下，常在酸性土壤的针叶凋落物和苔藓中。夏末至秋季出现。",
+      "uses": "可食用，但 First Nature 将其视为大型橙色乳菇中较差的种类之一，并称苦味往往残留。尽管如此，它在中欧被广泛采食，一些指南称其极佳，尤其适合腌制。",
+      "confusion": "美味乳菇（Lactarius deliciosus）菌盖环纹明显，菌柄有凹坑和较深的橙色斑点，乳汁保持橙色，生于松树下。Lactarius salmonicolor 呈鲑橙色，生于冷杉下，几乎不变绿。Lactarius sanguifluus 和 Lactarius semisanguifluus 从一开始或在数分钟内具酒红色或酒色乳汁，生于松树下。绒毛乳菇（Lactarius torminosus）带粉红色，菌盖边缘密被毛，具灼热的白色乳汁，生于桦树下，有毒。",
+      "notes": "绿色斑块往往在幼嫩菌盖上就已出现。最可靠的野外特征是无菌柄凹坑、乳汁变色以及与云杉的伴生关系。孢子 7.5–10 × 6–7.6 µm，具高达 0.5 µm 的疣，连成不完整的网纹。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [],
+  "reserved": false,
+  "id": 274,
+  "citation": "Westfälische Pilzbriefe 7: 10 (1968)"
 }
 ];
