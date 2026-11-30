@@ -1342,5 +1342,8 @@ export const TAXA = {
   },
   Tapinella: {
     rank: "genus"
+  },
+  Psilocybe: {
+    rank: "genus"
   }
 };

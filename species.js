@@ -273663,5 +273663,1859 @@ export const CATALOG = [
   "reserved": false,
   "id": 271,
   "citation": "Česká Mykol. 46(1-2): 50 (1992)"
+},
+{
+  "name": "Pholiota aurivella",
+  "author": "(Batsch) P. Kumm.",
+  "family": "Strophariaceae",
+  "genus": "Pholiota",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Strophariaceae",
+    "Pholiota"
+  ],
+  "summary": [
+    "Agaricales",
+    "Strophariaceae",
+    "Pholiota"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 5.0,
+  "capTo": 15.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 9.0,
+  "stipeThickFrom": 0.6,
+  "stipeThickTo": 1.2,
+  "fruitingFrom": 9,
+  "fruitingTo": 12,
+  "label": {
+    "bg": "слизеста люспеница",
+    "cs": "šupinovka zlatozávojná",
+    "de": "Goldfell-Schüppling",
+    "en": "Golden Scalycap",
+    "es": "foliota dorada",
+    "et": "roostekollane mampel",
+    "fi": "kultahelokka",
+    "hu": "rozsdasárga tőkegomba",
+    "ja": "ヌメリスギタケモドキ",
+    "ko": "금빛비늘버섯",
+    "lt": "auksaviršė skujagalvė",
+    "lv": "zeltainā zvīņene",
+    "nl": "goudvliesbundelzwam",
+    "pl": "łuskwiak złotawy",
+    "ru": "чешуйчатка золотистая",
+    "sk": "šupinovka zlatozávojová",
+    "uk": "лускатка золотиста",
+    "zh": "金毛鱗傘"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Goldfellschüppling"
+    ],
+    "en": [
+      "Golden Pholiota"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [
+      "ヤナギモタセ"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "金毛鳞伞",
+      "金毛环锈伞"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/pholiota-aurivella.php",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=223664",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=223664",
+      "https://www.nahuby.sk/atlas-hub/Pholiota-aurivella/supinovka-zlatozavojova/supinovka-zlatozavojna/ID726",
+      "https://www.myko.cz/myko-atlas/Pholiota-cerifera/",
+      "https://mushroomexpert.com/fungionwood/gilled%20fungi/species%20pages/Pholiota%20aurivella.htm",
+      "https://api.gbif.org/v1/species/2534102",
+      "https://www.inaturalist.org/taxa/124705",
+      "https://www.wikidata.org/wiki/Q919327",
+      "https://www.viagallica.com/f/pholiote_doree.htm",
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q919327"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Pholiota-aurivella/supinovka-zlatozavojova/supinovka-zlatozavojna/ID726",
+      "https://www.myko.cz/myko-atlas/Pholiota-cerifera/",
+      "https://api.gbif.org/v1/species/2534102/vernacularNames",
+      "https://www.wikidata.org/wiki/Q919327"
+    ],
+    "da": [],
+    "de": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames",
+      "https://www.wikidata.org/wiki/Q919327"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames",
+      "https://www.wikidata.org/wiki/Q919327"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames",
+      "https://www.wikidata.org/wiki/Q919327"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "ko": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames",
+      "https://www.wikidata.org/wiki/Q919327"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "no": [],
+    "pl": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames",
+      "https://www.wikidata.org/wiki/Q919327"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Pholiota-aurivella/supinovka-zlatozavojova/supinovka-zlatozavojna/ID726",
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/2534102/vernacularNames",
+      "https://www.wikidata.org/wiki/Q919327"
+    ]
+  },
+  "added": "2026-11-30",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_1.webp",
+      "author": "Jordi Rovira",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/559463517/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_2.webp",
+      "author": "Gleb Barmashenko",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/239484101/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_3.webp",
+      "author": "Tomas Pocius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/436415402/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_4.webp",
+      "author": "Ross Krisztina",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/118973890/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_5.webp",
+      "author": "Daniel Ellehammer Larsen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/116047013/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Pholiota aurivella.jpeg (JPEG image data, 896×1200 RGB, Exif orientation upper-left, 230768 bytes, mtime 2026-11-30 07:24:01 CST). Copied via CopyToBox to plate/supplied_original.jpg. SHA-256 597dfdc3571cc6777594398036e19c4b12585ba463d703d046fd9220c44223a3. No regeneration or repainting. Anatomy accepted after the official 1600 multiply: a tufted cluster of golden slimy caps with flattened triangular rust-brown scales on a short section of grey beech-like bark; a single mature fruitbody in side view with veil fragments at the margin and a scaly stem; a longitudinal section with pale-yellow flesh; an underside with crowded rusty-brown gills; and a young button with a cottony pale veil. The scales are flattened and stuck to a glossy cap, not the dry erect bristly scales of Pholiota squarrosa. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and clearly inset in the bottom right of the 1600 canvas (confirmed on a bottom-right crop). typified Gemini ink on the 896×1200 source reaches x=879, a right margin of only 16 px, so a centred 48 px left-and-right trim would clip the signature. A 96 px left-only crop was applied first (800×1200, exact 2:3), then official tools/plate_blend/multiply_on_background.py was called with trim=0 and the default colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c). Uniform scale 1600/800 = 2.0× (Lanczos) to 1600×2400. @1600 SHA-256 c34593ce824f694b8bbec588bb2e394cc4f0a2f436cf7663af81f9c606eed570; @400 SHA-256 72dbb0d8cdf9c224328485b1602d4c380172628f5001b33731b3a69d9a4a8065. paperPixelFraction 0.0385; clippedPixelFraction 0.011535416666666666; artScale 2.0. Credit: Adrian Benko (Gemini). Disclose AI art and 2.0× upscale softness."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_1.webp",
+      "author": "Jordi Rovira",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/559463517/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_2.webp",
+      "author": "Gleb Barmashenko",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/239484101/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_3.webp",
+      "author": "Tomas Pocius",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/436415402/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_4.webp",
+      "author": "Ross Krisztina",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/118973890/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_aurivella/Pholiota_aurivella_5.webp",
+      "author": "Daniel Ellehammer Larsen",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/116047013/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر حرشفي ينمو في خصلات على جذوع حية وميتة، وجذوع مقطوعة وأغصان ساقطة من الأشجار العريضة الأوراق، وغالباً على الزان. القبعة ذهبية صفراء زاهية إلى ضاربة إلى البرتقالي أو بنية صدئة، لزجة إلى مخاطية، وتحمل حراشف بنية صدئة متناثرة، منبسطة ومثلثة، هي الأكثر كثافة في الوسط وقد يغسلها المطر. الخياشيم المكتظة كريمية إلى صفراء باهتة في الصغر وتتحول إلى بني قرفة صدئ مع نضج الأبواغ. الساق صفراء، أبهت وأكثر ملاسة فوق منطقة حلقية قطنية باهتة، وتحمل تحتها حراشف بنية منحنية إلى الخلف؛ وهي أجف من القبعة وتصبح بنية صدئة نحو القاعدة. تنمو الأجسام الثمرية غالباً في خصلات كثيفة، أحياناً عالياً فوق الأرض.",
+      "cap": "القبعة عرضها 5–15 سم. وهي محدبة إلى ذات سرة عريضة، ثم تتسطح، ذهبية صفراء زاهية إلى ضاربة إلى البرتقالي أو بنية صدئة، لزجة إلى مخاطية، ومزينة بحراشف بنية صدئة أغمق، متناثرة، منبسطة ومثلثة، تتركز نحو الوسط وقد يغسلها المطر. الحافة منحنية إلى الداخل في الصغر وقد تحمل بقايا حجاب باهتة.",
+      "hymenium": "الخياشيم مكتظة، ملتصقة بالساق، وكريمية إلى صفراء باهتة في الصغر، وتصبح بنية قرفة صدئة مع التقدم في العمر.",
+      "stipe": "الساق طولها 3–9 سم وسُمكها 0,6–1,2 سم. وهي صفراء، أبهت وأكثر ملاسة فوق منطقة حلقية قطنية باهتة، مع حراشف بنية منحنية إلى الخلف تحتها، وتصبح أغمق، بنية صدئة، نحو القاعدة. ليست مخاطية كالقبعة. والحلقة ذاتها زائلة وقد تختفي دون أثر.",
+      "flesh": "اللحم متماسك وأصفر باهت، وقد يصبح بنيّاً صدئاً في قاعدة الساق. الطعم مرّ، والرائحة غير مميزة.",
+      "sporePrint": "طبعة الأبواغ بنية محمرّة. والأبواغ 6,5–10 × 4–6 µm، إهليلجية، ملساء، ولها ثقب إنبات واضح.",
+      "habitat": "ينمو في خصلات على الجذوع المقطوعة والأغصان الساقطة الغليظة والجذوع الميتة أو المحتضرة للأشجار العريضة الأوراق، وغالباً على الزان، وأحياناً عالياً فوق الأرض. ويُثمر من سبتمبر إلى ديسمبر.",
+      "uses": "هو غير صالح للأكل. تسجّل First Nature طعماً مرّاً إلى حد ما وتقول إن الفطور الحرشفية ليست صالحة للأكل قطعاً. وتعامله مصادر أوروبية أخرى عادةً على أنه غير صالح للأكل، رغم أن صفحة nahuby.sk الموثَّقة في الصفحة نفسها التي عنوانها غير صالح للأكل تسمّيه أيضاً صالحاً للأكل بطعم رديء فقط. ويُعامل هنا على أنه غير صالح للأكل.",
+      "confusion": "لدى Pholiota squarrosa قبعة جافة بلون قش باهت، مغطاة بكثافة بحراشف منتصبة خشنة، وليست مخاطية. أما Pholiota adiposa وPholiota limonella فهما فطران حرشفيان أصفران مخاطيان متشابهان وغالباً لا يمكن فصلهما عن هذا النوع دون مجهر.",
+      "notes": "القبعة المخاطية الذهبية الصفراء الزاهية ذات الحراشف البنية الصدئة المنبسطة، والمنطقة الحلقية القطنية الزائلة على ساق صفراء أجف ومغطاة بالحراشف، والنمو في خصلات على جذوع الأشجار العريضة الأوراق هي أكثر الصفات الميدانية فائدة.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Туфеста, дърворазрушаваща люспеница върху живи и мъртви стволове, пънове и паднали клони на широколистни дървета, най-често бук. Шапката е ярко златистожълта до оранжево-плевеста или ръждивокафява, лепкава до слузеста, и носи разпръснати, прилепнали, триъгълни ръждивокафяви люспи, най-гъсти в центъра, които дъждът може да отмие. Гъстите пластинки в младост са кремави до бледожълти и със узряването на спорите стават ръждиво канеленокафяви. Пънчето е жълто, по-бледо и по-гладко над слаба, ватеста пръстенова зона, а отдолу с извити назад кафяви люспи; то е по-сухо от шапката и към основата ръждясва. Плодните тела често растат в гъсти туфи, понякога високо над земята.",
+      "cap": "Шапката е 5–15 cm в диаметър. Тя е изпъкнала до широко гърбовита, по-късно се сплесква, ярко златистожълта до оранжево-плевеста или ръждивокафява, лепкава до слузеста, и украсена с разпръснати, прилепнали, триъгълни по-тъмни ръждивокафяви люспи, съсредоточени към центъра, които дъждът може да отмие. Ръбът в младост е подвит и може да носи бледи остатъци от покривало.",
+      "hymenium": "Пластинките са гъсти, прираснали и в младост кремави до бледожълти, с възрастта ръждиво канеленокафяви.",
+      "stipe": "Пънчето е 3–9 cm дълго и 0,6–1,2 cm дебело. То е жълто, по-бледо и по-гладко над слаба, ватеста пръстенова зона, отдолу с извити назад кафяви люспи, и към основата става по-тъмно, ръждивокафяво. То не е слузесто като шапката. Самият пръстен е нетраен и може да изчезне безследно.",
+      "flesh": "Месото е стегнато и бледожълто и в основата на пънчето може да стане ръждивокафяво. Вкусът е горчив, а миризмата не е характерна.",
+      "sporePrint": "Споровият прах е червеникавокафяв. Спорите са 6,5–10 × 4–6 µm, елипсоидни, гладки и имат отчетлива кълняема пора.",
+      "habitat": "Расте на туфи върху пънове, дебели паднали клони и мъртви или загиващи стволове на широколистни дървета, най-често бук, понякога високо над земята. Плододава от септември до декември.",
+      "uses": "Тя е неядлива. First Nature отбелязва доста горчив вкус и пише, че люспениците определено не са ядливи. Други европейски източници обикновено я третират като неядлива, макар типизираната страница на nahuby.sk на същата страница, чието заглавие е неядлива, също да я нарича ядлива само с посредствен вкус. Тук тя се третира като неядлива.",
+      "confusion": "Pholiota squarrosa има суха, бледо сламена шапка, гъсто покрита с изправени, четинести люспи, и не е слузеста. Pholiota adiposa и Pholiota limonella са сходни слузести жълти люспеници и често не могат да се отделят от този вид без микроскоп.",
+      "notes": "Слузестата ярко златистожълта шапка с прилепнали ръждивокафяви люспи, нетрайната ватеста пръстенова зона на по-сухо, люспесто жълто пънче и туфестият растеж върху стволове на широколистни дървета са най-полезните теренни белези.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "слизеста люспеница"
+    },
+    "cs": {
+      "description": "Trsnatá, dřevo rozkládající šupinovka živých i odumřelých kmenů, pařezů a padlých větví listnáčů, nejčastěji buku. Klobouk je jasně zlatavě žlutý až oranžově plavý nebo rezavě hnědý, lepkavý až slizký, a nese roztroušené, přitisklé, trojúhelníkovité rezavě hnědé šupiny, které jsou nejhustší uprostřed a déšť je může smýt. Husté lupeny jsou v mládí krémové až bledě žluté a se zráním výtrusů přecházejí do rezavě skořicově hnědé. Třeň je žlutý, nad nevýraznou vatovitou prstenovou zónou bledší a hladší, pod ní s nazpět ohnutými hnědými šupinami; je sušší než klobouk a k bázi rezavě hnědne. Plodnice často rostou v hustých trsech, někdy vysoko nad zemí.",
+      "cap": "Klobouk měří 5–15 cm v průměru. Je vyklenutý až široce hrbolkatý, později se zplošťuje, jasně zlatavě žlutý až oranžově plavý nebo rezavě hnědý, lepkavý až slizký, a je ozdoben roztroušenými, přitisklými, trojúhelníkovitými tmavěji rezavě hnědými šupinami, které jsou soustředěné ke středu a déšť je může smýt. Okraj je v mládí podvinutý a může nést bledé zbytky vela.",
+      "hymenium": "Lupeny jsou husté, připojené a v mládí krémové až bledě žluté, stáří je zbarvuje rezavě skořicově hnědě.",
+      "stipe": "Třeň je 3–9 cm dlouhý a 0,6–1,2 cm tlustý. Je žlutý, nad nevýraznou vatovitou prstenovou zónou bledší a hladší, pod ní s nazpět ohnutými hnědými šupinami, a k bázi tmavěji rezavě hnědne. Není slizký jako klobouk. Prsten sám je pomíjivý a může beze stopy zmizet.",
+      "flesh": "Dužnina je pevná a bledě žlutá a v bázi třeně může rezavě hnědnout. Chuť je hořká a vůně není výrazná.",
+      "sporePrint": "Výtrusný prach je červenavě hnědý. Výtrusy měří 6,5–10 × 4–6 µm, jsou elipsoidní, hladké a mají zřetelný klíční pór.",
+      "habitat": "Roste v trsech na pařezech, silných padlých větvích a odumřelých nebo odumírajících kmenech listnáčů, nejčastěji buku, někdy vysoko nad zemí. Plodnice se objevují od září do prosince.",
+      "uses": "Je nejedlá. First Nature uvádí spíše hořkou chuť a píše, že šupinovky rozhodně nejsou jedlé. Jiné evropské zdroje ji obvykle považují za nejedlou, ačkoli typifikovaná stránka nahuby.sk na témže místě, jehož nadpis je nejedlá, zároveň uvádí, že je jedlá jen podřadné chuti. Zde je považována za nejedlou.",
+      "confusion": "Pholiota squarrosa má suchý, bledě slámový klobouk hustě pokrytý odstávajícími, štětinatými šupinami a není slizká. Pholiota adiposa a Pholiota limonella jsou podobné slizké žluté šupinovky a od tohoto druhu je často nelze oddělit bez mikroskopu.",
+      "notes": "Slizký, jasně zlatavě žlutý klobouk s přitisklými rezavě hnědými šupinami, pomíjivá vatovitá prstenová zóna na sušším, šupinatém žlutém třeni a trsnatý růst na kmenech listnáčů jsou nejužitečnější terénní znaky.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Pholiota-aurivella/supinovka-zlatozavojova/supinovka-zlatozavojna/ID726",
+        "https://www.myko.cz/myko-atlas/Pholiota-cerifera/",
+        "https://api.gbif.org/v1/species/2534102/vernacularNames",
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "šupinovka zlatozávojná"
+    },
+    "da": {
+      "description": "En tuevoksende, vednedbrydende skælhat på døde og levende stammer, stubbe og faldne grene af løvtræer, oftest bøg. Hatten er klart guldgul til orangegul eller rustbrun, klæbrig til slimet, og bærer spredte, tilliggende, trekantede rustbrune skæl, der er tættest i midten og kan vaskes af af regn. De tætte lameller er unge cremefarvede til bleggule og bliver rustet kanelbrune, når sporerne modnes. Stokken er gul, blegere og glattere over en svag, vattet ringzone, og har nedenunder tilbagebøjede brune skæl; den er tørrere end hatten og bliver rustbrun mod basis. Frugtlegemerne vokser ofte i tætte tuer, undertiden højt over jorden.",
+      "cap": "Hatten er 5–15 cm bred. Den er hvælvet til bredt puklet, senere udfladet, klart guldgul til orangegul eller rustbrun, klæbrig til slimet, og prydet med spredte, tilliggende, trekantede mørkere rustbrune skæl, der er koncentreret mod midten og kan vaskes af af regn. Randen er ung indadbøjet og kan bære blege slørrester.",
+      "hymenium": "Lamellerne er tætte, tilvoksede og unge cremefarvede til bleggule, med alderen rustet kanelbrune.",
+      "stipe": "Stokken er 3–9 cm lang og 0,6–1,2 cm tyk. Den er gul, blegere og glattere over en svag, vattet ringzone, med tilbagebøjede brune skæl nedenunder, og bliver mørkere rustbrun mod basis. Den er ikke slimet som hatten. Selve ringen er flygtig og kan forsvinde uden spor.",
+      "flesh": "Kødet er fast og bleggult og kan blive rustbrunt i stokkens basis. Smagen er bitter, og lugten er ikke karakteristisk.",
+      "sporePrint": "Sporeaftrykket er rødligt brunt. Sporerne måler 6,5–10 × 4–6 µm, er ellipsoide, glatte og har en tydelig kimporus.",
+      "habitat": "Den vokser i tuer på stubbe, tykke faldne grene og døde eller døende stammer af løvtræer, oftest bøg, undertiden højt over jorden. Den fruktificerer fra september til december.",
+      "uses": "Den er uspiselig. First Nature noterer en ret bitter smag og skriver, at skælhatte bestemt ikke er spiselige. Andre europæiske kilder behandler den sædvanligvis som uspiselig, skønt den typificerede side på nahuby.sk på samme side, hvis overskrift er uspiselig, også kalder den spiselig af kun ringe smag. Her behandles den som uspiselig.",
+      "confusion": "Pholiota squarrosa har en tør, blegt stråfarvet hat tæt dækket af oprette, børsteagtige skæl og er ikke slimet. Pholiota adiposa og Pholiota limonella er lignende slimede gule skælhatte og kan ofte ikke adskilles fra denne art uden mikroskop.",
+      "notes": "Den slimede, klart guldgule hat med tilliggende rustbrune skæl, den flygtige vattede ringzone på en tørrere, skællet gul stok og den tuevise vækst på løvtræstammer er de mest nyttige feltkendetegn.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "de": {
+      "description": "Ein büscheliger, holzbewohnender Schüppling an toten und lebenden Stämmen, Stümpfen und liegenden Ästen von Laubbäumen, am häufigsten an Buche. Der Hut ist leuchtend goldgelb bis orangefahl oder rostbraun, klebrig bis schleimig und trägt zerstreute, angedrückte, dreieckige rostbraune Schuppen, die in der Mitte am dichtesten sitzen und vom Regen abgespült werden können. Die gedrängten Lamellen sind jung cremefarben bis blassgelb und werden mit reifenden Sporen rostig zimtbraun. Der Stiel ist gelb, oberhalb einer undeutlichen, watteartigen Ringzone blasser und glatter, darunter mit zurückgebogenen braunen Schuppen; er ist trockener als der Hut und wird zur Basis hin rostbraun. Die Fruchtkörper wachsen oft in dichten Büscheln, manchmal weit über dem Boden.",
+      "cap": "Der Hut ist 5–15 cm breit. Er ist gewölbt bis breit gebuckelt, später verflachend, leuchtend goldgelb bis orangefahl oder rostbraun, klebrig bis schleimig und mit zerstreuten, angedrückten, dreieckigen, dunkler rostbraunen Schuppen besetzt, die zur Mitte hin konzentriert sind und vom Regen abgespült werden können. Der Rand ist jung eingebogen und kann blasse Velumreste tragen.",
+      "hymenium": "Die Lamellen sind gedrängt, angewachsen und jung cremefarben bis blassgelb, im Alter rostig zimtbraun.",
+      "stipe": "Der Stiel ist 3–9 cm lang und 0,6–1,2 cm dick. Er ist gelb, oberhalb einer undeutlichen, watteartigen Ringzone blasser und glatter, darunter mit zurückgebogenen braunen Schuppen, und wird zur Basis hin dunkler rostbraun. Er ist nicht schleimig wie der Hut. Der Ring selbst ist vergänglich und kann spurlos verschwinden.",
+      "flesh": "Das Fleisch ist fest und blassgelb und kann in der Stielbasis rostbraun werden. Der Geschmack ist bitter, der Geruch nicht auffällig.",
+      "sporePrint": "Das Sporenpulver ist rötlichbraun. Die Sporen messen 6,5–10 × 4–6 µm, sind ellipsoid, glatt und haben einen deutlichen Keimporus.",
+      "habitat": "Er wächst in Büscheln an Stümpfen, dicken liegenden Ästen sowie toten oder absterbenden Stämmen von Laubbäumen, am häufigsten an Buche, manchmal weit über dem Boden. Er fruktifiziert von September bis Dezember.",
+      "uses": "Er ist ungenießbar. First Nature vermerkt einen eher bitteren Geschmack und schreibt, Schüpplinge seien eindeutig nicht essbar. Andere europäische Quellen behandeln ihn gewöhnlich als ungenießbar, obwohl die typifizierte Seite von nahuby.sk auf derselben Seite, deren Überschrift ungenießbar lautet, ihn auch als essbar von nur minderwertigem Geschmack bezeichnet. Hier wird er als ungenießbar behandelt.",
+      "confusion": "Pholiota squarrosa hat einen trockenen, blass strohfarbenen Hut, der dicht mit abstehenden, borstigen Schuppen bedeckt ist, und ist nicht schleimig. Pholiota adiposa und Pholiota limonella sind ähnliche schleimige gelbe Schüpplinge und lassen sich von dieser Art oft nur mikroskopisch trennen.",
+      "notes": "Der schleimige, leuchtend goldgelbe Hut mit angedrückten rostbraunen Schuppen, die vergängliche watteartige Ringzone an einem trockeneren, schuppigen gelben Stiel und das büschelige Wachstum an Laubholzstämmen sind die hilfreichsten Feldmerkmale.",
+      "names": [
+        "Goldfellschüppling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames",
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "Goldfell-Schüppling"
+    },
+    "en": {
+      "description": "A tufted, wood-rotting scalycap of dead and living hardwood trunks, stumps and fallen branches, most often beech. The cap is bright golden-yellow to orange-tawny or rusty brown, sticky to slimy, and bears scattered, flattened, triangular rust-brown scales that are densest in the centre and may be washed off by rain. The crowded gills are cream to pale yellow when young and turn rusty cinnamon-brown as the spores mature. The stem is yellow, paler and smoother above a faint cottony ring zone, and has recurved brown scales below; it is drier than the cap and becomes rusty brown toward the base. Fruitbodies often grow in dense clusters, sometimes well above the ground.",
+      "cap": "The cap is 5–15 cm across. It is convex to broadly umbonate, later flattening, bright golden-yellow to orange-tawny or rusty brown, sticky to slimy, and decorated with scattered, flattened, triangular darker rust-brown scales that are concentrated toward the centre and may be washed off by rain. The margin is incurved when young and may bear pale veil fragments.",
+      "hymenium": "The gills are crowded, adnate, and cream to pale yellow when young, becoming rusty cinnamon-brown with age.",
+      "stipe": "The stem is 3–9 cm long and 0.6–1.2 cm thick. It is yellow, paler and smoother above a faint cottony ring zone, with recurved brown scales below, and becomes darker rusty brown toward the base. It is not slimy like the cap. The ring itself is evanescent and may disappear without a trace.",
+      "flesh": "The flesh is firm and pale yellow, and may become rusty brown in the stem base. The taste is bitter, and the odour is not distinctive.",
+      "sporePrint": "The spore print is reddish-brown. The spores are 6.5–10 × 4–6 µm, ellipsoidal, smooth, and have a distinct germ pore.",
+      "habitat": "It grows in tufted clusters on stumps, large fallen branches and dead or dying trunks of deciduous hardwoods, most commonly beech, sometimes well above the ground. It fruits from September to December.",
+      "uses": "It is inedible. First Nature records a rather bitter taste and says scalycaps are definitely not edible. Other European sources usually treat it as inedible, though typified nahuby.sk also calls it edible of only inferior taste on the same page whose heading is inedible. It is treated here as inedible.",
+      "confusion": "Pholiota squarrosa has a dry, pale straw cap densely covered in erect, bristly scales and is not slimy. Pholiota adiposa and Pholiota limonella are similar slimy yellow scalycaps and often cannot be separated from this species without a microscope.",
+      "notes": "The slimy, bright golden-yellow cap with flattened rust-brown scales, the evanescent cottony ring zone on a drier, scaly yellow stem, and the tufted growth on hardwood trunks are the most helpful field characters.",
+      "names": [
+        "Golden Pholiota"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/pholiota-aurivella.php",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=223664",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=223664",
+        "https://www.nahuby.sk/atlas-hub/Pholiota-aurivella/supinovka-zlatozavojova/supinovka-zlatozavojna/ID726",
+        "https://www.myko.cz/myko-atlas/Pholiota-cerifera/",
+        "https://mushroomexpert.com/fungionwood/gilled%20fungi/species%20pages/Pholiota%20aurivella.htm",
+        "https://api.gbif.org/v1/species/2534102",
+        "https://www.inaturalist.org/taxa/124705",
+        "https://www.wikidata.org/wiki/Q919327",
+        "https://www.viagallica.com/f/pholiote_doree.htm",
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "Golden Scalycap"
+    },
+    "es": {
+      "description": "Una foliota cespitosa, lignícola, de troncos muertos y vivos, tocones y ramas caídas de frondosas, con mayor frecuencia el haya. El sombrero es de un amarillo dorado vivo a ante anaranjado o pardo rojizo, viscoso a mucilaginoso, y lleva escamas pardo-rojizas dispersas, aplastadas y triangulares, más densas en el centro y que la lluvia puede lavar. Las láminas apretadas son de crema a amarillo pálido de jóvenes y se vuelven pardo canela rojizo al madurar las esporas. El pie es amarillo, más pálido y liso por encima de una zona anular algodonosa poco marcada, y tiene debajo escamas pardas recurvadas; es más seco que el sombrero y se vuelve pardo rojizo hacia la base. Los carpóforos crecen a menudo en racimos densos, a veces bien por encima del suelo.",
+      "cap": "El sombrero mide 5–15 cm de diámetro. Es convexo a ampliamente umbonado, luego se aplana, de un amarillo dorado vivo a ante anaranjado o pardo rojizo, viscoso a mucilaginoso, y adornado con escamas pardo-rojizas más oscuras, dispersas, aplastadas y triangulares, concentradas hacia el centro y que la lluvia puede lavar. El margen es incurvado de joven y puede llevar fragmentos pálidos de velo.",
+      "hymenium": "Las láminas son apretadas, adnatas, y de crema a amarillo pálido de jóvenes, volviéndose pardo canela rojizo con la edad.",
+      "stipe": "El pie mide 3–9 cm de largo y 0,6–1,2 cm de grosor. Es amarillo, más pálido y liso por encima de una zona anular algodonosa poco marcada, con escamas pardas recurvadas debajo, y se vuelve más oscuro, pardo rojizo, hacia la base. No es mucilaginoso como el sombrero. El anillo mismo es evanescente y puede desaparecer sin dejar rastro.",
+      "flesh": "La carne es firme y amarillo pálido, y puede volverse pardo rojiza en la base del pie. El sabor es amargo, y el olor no es distintivo.",
+      "sporePrint": "La esporada es pardo rojiza. Las esporas miden 6,5–10 × 4–6 µm, son elipsoidales, lisas y tienen un poro germinativo distinto.",
+      "habitat": "Crece en racimos en tocones, ramas caídas gruesas y troncos muertos o moribundos de frondosas, con mayor frecuencia el haya, a veces bien por encima del suelo. Fructifica de septiembre a diciembre.",
+      "uses": "Es incomestible. First Nature registra un sabor bastante amargo y afirma que las foliotas no son en absoluto comestibles. Otras fuentes europeas suelen tratarla como incomestible, aunque la página tipificada de nahuby.sk, en la misma página cuyo encabezado es incomestible, también la llama comestible de sabor sólo inferior. Aquí se trata como incomestible.",
+      "confusion": "Pholiota squarrosa tiene un sombrero seco, de un paja pálido, densamente cubierto de escamas erguidas y cerdosas, y no es viscosa. Pholiota adiposa y Pholiota limonella son foliotas amarillas viscosas semejantes y a menudo no se pueden separar de esta especie sin un microscopio.",
+      "notes": "El sombrero viscoso de un amarillo dorado vivo con escamas pardo-rojizas aplastadas, la zona anular algodonosa evanescente en un pie amarillo más seco y escamoso, y el crecimiento en racimos sobre troncos de frondosas son los caracteres de campo más útiles.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "foliota dorada"
+    },
+    "et": {
+      "description": "Puhmikuna kasvav, puitu lagundav mampel elusatel ja surnud lehtpuude tüvedel, kändudel ja langenud okstel, kõige sagedamini pöögil. Kübar on ere kuldkoltane kuni oranžikas-kollakaspune või roostepurun, kleepuv kuni limane, ning kannab hajusaid, liibunud, kolmnurkseid roostepurusid soomuseid, mis on tiheimad keskel ja mida vihm võib maha uhtuda. Tihedad eoslehekesed on noorelt kreemikad kuni kahvatukollased ja muutuvad eoste valmimisel roostes kaneelpruuniks. Jalg on kollane, heledam ja siledam nõrga, vatja rõngavööndi kohal, allpool tahapoole pööratud pruunide soomustega; ta on kuivem kui kübar ja muutub aluse poole roostepuruks. Viljakehad kasvavad sageli tihedates puhmikutes, vahel kõrgel maapinnast.",
+      "cap": "Kübar on 5–15 cm lai. Ta on kumer kuni laialt nääristunud, hiljem lamenenud, ere kuldkoltane kuni oranžikas-kollakaspune või roostepurun, kleepuv kuni limane, ning kaunistatud hajusate, liibunud, kolmnurksete tumedamalt roostepuruste soomustega, mis koonduvad keskkoha poole ja mida vihm võib maha uhtuda. Serv on noorelt sissepoole käändunud ja võib kanda heledaid loori jääke.",
+      "hymenium": "Eoslehekesed on tihedad, kinnitunud ja noorelt kreemikad kuni kahvatukollased, vananedes roostes kaneelpruunid.",
+      "stipe": "Jalg on 3–9 cm pikk ja 0,6–1,2 cm jäme. Ta on kollane, heledam ja siledam nõrga, vatja rõngavööndi kohal, allpool tahapoole pööratud pruunide soomustega, ning muutub aluse poole tumedamalt roostepuruks. Ta ei ole limane nagu kübar. Rõngas ise on kaduv ja võib jäljetult kaduda.",
+      "flesh": "Lihakest on kindel ja kahvatukollane ning võib jalaalusel roostepuruks muutuda. Maitse on mõru ja lõhn ei ole iseloomulik.",
+      "sporePrint": "Eospulber on punakaspruun. Eosed on 6,5–10 × 4–6 µm, ellipsoidse, siledad ja neil on selge idupoor.",
+      "habitat": "Ta kasvab puhmikutes kändudel, jämedatel langenud okstel ning surnud või surevatel lehtpuude tüvedel, kõige sagedamini pöögil, vahel kõrgel maapinnast. Ta viljub septembrist detsembrini.",
+      "uses": "Ta on mittesöödav. First Nature märgib üsna mõru maitset ja ütleb, et mamplid pole kindlasti söödavad. Teised Euroopa allikad käsitlevad teda tavaliselt mittesöödavana, kuigi typifitseeritud nahuby.sk lehekülg samal lehel, mille pealkiri on mittesöödav, nimetab teda ka vaid alamakvaliteetse maitsega söödavaks. Siin käsitletakse teda mittesöödavana.",
+      "confusion": "Pholiota squarrosa-l on kuiv, kahvatult õlgkollane kübar, mis on tihedalt püstiste, harjaste soomustega kaetud, ning ta ei ole limane. Pholiota adiposa ja Pholiota limonella on sarnased limased kollased mamplid ja neid ei saa sellest liigist sageli eristada ilma mikroskoobita.",
+      "notes": "Limane, ere kuldkoltane kübar liibunud roostepuruste soomustega, kaduv vatjas rõngavöönd kuivemal, soomuselisel kollasel jalal ja puhmikuline kasv lehtpuude tüvedel on kõige kasulikumad välimustunnused.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames",
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "roostekollane mampel"
+    },
+    "fa": {
+      "description": "یک قارچ پولک‌دار دسته‌ای و چوب‌زی روی تنه‌های زنده و مرده، کندهها و شاخه‌های افتاده درختان پهن‌برگ، بیشتر روی راش. کلاهک زرد طلایی درخشان تا نارنجی-گندمی یا قهوه‌ای زنگ‌زده، چسبناک تا لزج است و پولک‌های قهوه‌ای زنگ‌زده پراکنده، خوابیده و سه‌گوش دارد که در مرکز متراکم‌ترند و باران ممکن است آنها را بشوید. تیغه‌های انبوه در جوانی کرم تا زرد کم‌رنگ‌اند و با رسیدن هاگها قهوه‌ای دارچینی زنگ‌زده می‌شوند. ساقه زرد است، بالای یک ناحیه حلقوی پنبه‌ای ضعیف رنگ‌پریده‌تر و صاف‌تر، و در زیر آن پولک‌های قهوه‌ای برگشته به عقب دارد؛ از کلاهک خشک‌تر است و به سوی قاعده قهوه‌ای زنگ‌زده می‌شود. اندامهای میوه‌ای اغلب در دسته‌های انبوه رشد می‌کنند، گاه بسیار بالاتر از سطح زمین.",
+      "cap": "کلاهک ۵–۱۵ سانتی‌متر پهنا دارد. محدب تا به‌طور گسترده برآمدگی‌دار است، سپس پهن می‌شود، زرد طلایی درخشان تا نارنجی-گندمی یا قهوه‌ای زنگ‌زده، چسبناک تا لزج، و با پولک‌های قهوه‌ای زنگ‌زده تیره‌تر، پراکنده، خوابیده و سه‌گوش آذین شده که به سوی مرکز متمرکزند و باران ممکن است آنها را بشوید. حاشیه در جوانی به درون خمیده است و ممکن است بقایای پرده کم‌رنگ داشته باشد.",
+      "hymenium": "تیغه‌ها انبوه‌اند، به ساقه چسبیده‌اند و در جوانی کرم تا زرد کم‌رنگ‌اند و با سن قهوه‌ای دارچینی زنگ‌زده می‌شوند.",
+      "stipe": "ساقه ۳–۹ سانتی‌متر طول و ۰٫۶–۱٫۲ سانتی‌متر قطر دارد. زرد است، بالای یک ناحیه حلقوی پنبه‌ای ضعیف رنگ‌پریده‌تر و صاف‌تر، با پولک‌های قهوه‌ای برگشته به عقب در زیر، و به سوی قاعده تیره‌تر، قهوه‌ای زنگ‌زده می‌شود. مانند کلاهک لزج نیست. خود حلقه گذرا است و ممکن است بی‌اثر ناپدید شود.",
+      "flesh": "گوشت سفت و زرد کم‌رنگ است و در قاعده ساقه ممکن است قهوه‌ای زنگ‌زده شود. مزه تلخ است و بو مشخص نیست.",
+      "sporePrint": "نقش هاگ قهوه‌ای مایل به سرخ است. هاگها ۶٫۵–۱۰ × ۴–۶ µm، بیضوی، صاف، و دارای منفذ جوانه‌زنی مشخص‌اند.",
+      "habitat": "روی کنده‌ها، شاخه‌های افتاده ستبر و تنه‌های مرده یا در حال مرگ درختان پهن‌برگ، بیشتر راش، به‌صورت دسته رشد می‌کند، گاه بسیار بالاتر از سطح زمین. از سپتامبر تا دسامبر میوه می‌دهد.",
+      "uses": "خوراکی نیست. First Nature مزه‌ای نسبتاً تلخ را ثبت می‌کند و می‌گوید پولک‌داران قطعاً خوراکی نیستند. منابع اروپایی دیگر معمولاً آن را غیرخوراکی می‌دانند، هرچند صفحه مستند nahuby.sk در همان صفحه‌ای که عنوانش غیرخوراکی است آن را نیز خوراکی با مزه‌ای تنها پست می‌نامد. در اینجا غیرخوراکی دانسته می‌شود.",
+      "confusion": "Pholiota squarrosa کلاهکی خشک به رنگ کاه کم‌رنگ دارد که انبوه با پولک‌های ایستاده و مویی پوشیده شده و لزج نیست. Pholiota adiposa و Pholiota limonella پولک‌داران زرد لزج مشابهی‌اند و اغلب نمی‌توان آنها را بدون میکروسکوپ از این گونه جدا کرد.",
+      "notes": "کلاهک لزج زرد طلایی درخشان با پولک‌های قهوه‌ای زنگ‌زده خوابیده، ناحیه حلقوی پنبه‌ای گذرا روی ساقه زرد خشک‌تر و پولک‌دار، و رشد دسته‌ای روی تنه درختان پهن‌برگ سودمندترین ویژگی‌های میدانی‌اند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Tuppaana kasvava, puuta lahottava helokka elävillä ja kuolleilla lehtipuiden rungoilla, kannoilla ja kaatuneilla oksilla, useimmiten pyökillä. Lakki on kirkkaan kultankeltainen tai oranssinruskea tai ruosteenruskea, tahmea tai limainen, ja siinä on hajanaisia, litistyneitä, kolmiomaisia ruosteenruskeita suomuja, joita on tiheimmin keskustassa ja jotka sade voi huuhtoa pois. Tiheät heltat ovat nuorina kermanvärisiä tai vaaleankeltaisia ja muuttuvat itiöiden kypsyessä ruosteisen kanelinruskeiksi. Jalka on keltainen, vaaleampi ja sileämpi heikon, vanumaisen rengasvyöhykkeen yläpuolella, ja sen alapuolella on taakäännettyjä ruskeita suomuja; se on kuivempi kuin lakki ja ruosteenruskea tyveä kohti. Itiöemät kasvavat usein tiheinä tuppaina, joskus hyvinkin korkealla maanpinnasta.",
+      "cap": "Lakki on 5–15 cm leveä. Se on kupera tai leveästi nystykeskustainen, myöhemmin litistyvä, kirkkaan kultankeltainen tai oranssinruskea tai ruosteenruskea, tahmea tai limainen, ja siinä on hajanaisia, litistyneitä, kolmiomaisia tummemman ruosteenruskeita suomuja, jotka keskittyvät keskustaan ja jotka sade voi huuhtoa pois. Reuna on nuorena sisäänkiertynyt ja voi kantaa vaaleita suojusjätteitä.",
+      "hymenium": "Heltat ovat tiheitä, jalkaan kiinnittyneitä ja nuorina kermanvärisiä tai vaaleankeltaisia, vanhetessaan ruosteisen kanelinruskeita.",
+      "stipe": "Jalka on 3–9 cm pitkä ja 0,6–1,2 cm paksu. Se on keltainen, vaaleampi ja sileämpi heikon, vanumaisen rengasvyöhykkeen yläpuolella, alapuolella taakäännettyine ruskeine suomuineen, ja tyveä kohti tummemman ruosteenruskea. Se ei ole limainen kuten lakki. Itse rengas on katoava ja voi hävitä jäljettömiin.",
+      "flesh": "Malto on kiinteää ja vaaleankeltaista ja voi jalkatyvessä muuttua ruosteenruskeaksi. Maku on kitkerä, eikä tuoksu ole erottuva.",
+      "sporePrint": "Itiöpöly on punertavan ruskeaa. Itiöt ovat 6,5–10 × 4–6 µm, ellipsoideja, sileitä, ja niissä on selvä ituaukko.",
+      "habitat": "Se kasvaa tuppaina kannoilla, paksuilla kaatuneilla oksilla sekä kuolleilla tai kuolevilla lehtipuiden rungoilla, useimmiten pyökillä, joskus hyvinkin korkealla maanpinnasta. Se tuottaa itiöemiä syyskuusta joulukuuhun.",
+      "uses": "Se on syömäkelvoton. First Nature mainitsee varsin kitkerän maun ja sanoo, etteivät helokat ehdottomasti ole syötäviä. Muut eurooppalaiset lähteet pitävät sitä tavallisesti syömäkelvottomana, vaikka typifioitu nahuby.sk-sivu samalla sivulla, jonka otsikko on syömäkelvoton, kutsuu sitä myös vain heikkolaatuiseksi syötäväksi. Tässä se käsitellään syömäkelvottomana.",
+      "confusion": "Pholiota squarrosa -lajilla on kuiva, vaalean oljenkeltainen lakki, joka on tiheästi pystysuomujen peitossa, eikä se ole limainen. Pholiota adiposa ja Pholiota limonella ovat samankaltaisia limaisia keltaisia helokkia, eikä niitä usein voi erottaa tästä lajista ilman mikroskooppia.",
+      "notes": "Limainen, kirkkaan kultankeltainen lakki litistyneine ruosteenruskeine suomuineen, katoava vanumainen rengasvyöhyke kuivemmalla, suomuisella keltaisella varrella ja tupasmainen kasvu lehtipuiden rungoilla ovat hyödyllisimmät maastotuntomerkit.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames",
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "kultahelokka"
+    },
+    "fr": {
+      "description": "Un pholiote cespiteux, lignicole, des troncs morts ou vivants, des souches et des branches tombées de feuillus, le plus souvent le hêtre. Le chapeau est d’un jaune d’or vif à fauve-orangé ou brun-rouille, visqueux à gluant, et porte des écailles rouille-brun éparses, appliquées et triangulaires, plus denses au centre et parfois lavées par la pluie. Les lames serrées sont crème à jaune pâle dans le jeune âge et deviennent brun-cannelle rouillé à maturité des spores. Le pied est jaune, plus pâle et plus lisse au-dessus d’une zone annulaire cotonneuse peu marquée, et porte en dessous des écailles brunes recourbées ; il est plus sec que le chapeau et devient brun-rouille vers la base. Les sporophores poussent souvent en touffes denses, parfois bien au-dessus du sol.",
+      "cap": "Le chapeau mesure 5–15 cm de diamètre. Il est convexe à largement umboné, puis s’aplatit, d’un jaune d’or vif à fauve-orangé ou brun-rouille, visqueux à gluant, et orné d’écailles rouille-brun plus foncées, éparses, appliquées et triangulaires, concentrées vers le centre et parfois lavées par la pluie. La marge est incurvée dans le jeune âge et peut porter des fragments pâles de voile.",
+      "hymenium": "Les lames sont serrées, adnées, et crème à jaune pâle dans le jeune âge, devenant brun-cannelle rouillé avec l’âge.",
+      "stipe": "Le pied mesure 3–9 cm de long et 0,6–1,2 cm d’épaisseur. Il est jaune, plus pâle et plus lisse au-dessus d’une zone annulaire cotonneuse peu marquée, avec des écailles brunes recourbées en dessous, et devient plus foncé, brun-rouille, vers la base. Il n’est pas gluant comme le chapeau. L’anneau lui-même est évanescent et peut disparaître sans laisser de trace.",
+      "flesh": "La chair est ferme et jaune pâle, et peut devenir brun-rouille à la base du pied. La saveur est amère, et l’odeur n’est pas caractéristique.",
+      "sporePrint": "La sporée est brun-rougeâtre. Les spores mesurent 6,5–10 × 4–6 µm, sont ellipsoïdes, lisses, et possèdent un pore germinatif distinct.",
+      "habitat": "Il pousse en touffes sur les souches, les grosses branches tombées et les troncs morts ou mourants de feuillus, le plus souvent le hêtre, parfois bien au-dessus du sol. Il fructifie de septembre à décembre.",
+      "uses": "Il est non comestible. First Nature note une saveur assez amère et indique que les pholiotes ne sont certainement pas comestibles. D’autres sources européennes le traitent habituellement comme non comestible, bien que la page typifiée de nahuby.sk, sur la même page dont le titre est non comestible, l’appelle aussi comestible de qualité seulement médiocre. Il est traité ici comme non comestible.",
+      "confusion": "Pholiota squarrosa a un chapeau sec, d’un jaune paille pâle, densément couvert d’écailles dressées et hérissées, et n’est pas visqueux. Pholiota adiposa et Pholiota limonella sont des pholiotes jaunes visqueux semblables et ne peuvent souvent être séparés de cette espèce sans microscope.",
+      "notes": "Le chapeau visqueux d’un jaune d’or vif à écailles rouille-brun appliquées, la zone annulaire cotonneuse évanescente sur un pied jaune plus sec et écailleux, et la croissance en touffes sur les troncs de feuillus sont les caractères de terrain les plus utiles.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "he": {
+      "description": "פטריית קשקשת הגדלה בצברים על גזעים חיים ומתים, גדמים וענפים שנשרו של עצי עלים, לרוב אשור. הכובע זהוב-צהוב בהיר עד כתום-שזוף או חום-חלודה, דביק עד רירי, ונושא קשקשים חומי-חלודה פזורים, שטוחים ומשולשים, הצפופים ביותר במרכז ושהגשם עשוי לשטוף. הדפים הצפופים בצעירותם שמנת עד צהוב חיוור, ובהבשלת הנבגים הם הופכים לחום-קינמון חלוד. הרגל צהובה, חיוורת וחלקה יותר מעל אזור טבעת כותנאי חלש, ומתחתיו קשקשים חומים כפופים לאחור; היא יבשה יותר מהכובע ומכהה לחום-חלודה לקראת הבסיס. גופי הפרי גדלים לעיתים קרובות בצברים צפופים, לעיתים גבוה מעל הקרקע.",
+      "cap": "הכובע 5–15 ס״מ בקוטרו. הוא קמור עד בעל פיטם רחב, אחר כך משתטח, זהוב-צהוב בהיר עד כתום-שזוף או חום-חלודה, דביק עד רירי, ומעוטר בקשקשים חומי-חלודה כהים יותר, פזורים, שטוחים ומשולשים, המרוכזים לכיוון המרכז ושהגשם עשוי לשטוף. השוליים בצעירותם מקופלים פנימה ועשויים לשאת שרידי וילום חיוורים.",
+      "hymenium": "הדפים צפופים, צמודים לרגל, ובצעירותם שמנת עד צהוב חיוור, ועם הגיל הם הופכים לחום-קינמון חלוד.",
+      "stipe": "הרגל אורכה 3–9 ס״מ ועובייה 0,6–1,2 ס״מ. היא צהובה, חיוורת וחלקה יותר מעל אזור טבעת כותנאי חלש, עם קשקשים חומים כפופים לאחור מתחתיו, ולקראת הבסיס היא כהה יותר, חום-חלודה. היא אינה רירית כמו הכובע. הטבעת עצמה חולפת ועשויה להיעלם בלי להשאיר עקבות.",
+      "flesh": "הבשר יציב וצהוב חיוור, ובבסיס הרגל עשוי להפוך לחום-חלודה. הטעם מר, והריח אינו אופייני.",
+      "sporePrint": "תביעת הנבגים חומה-אדמדמת. הנבגים 6,5–10 × 4–6 µm, אליפסואידיים, חלקים, ובהם פור נביטה ברור.",
+      "habitat": "היא גדלה בצברים על גדמים, ענפים עבים שנשרו וגזעים מתים או גוססים של עצי עלים, לרוב אשור, לעיתים גבוה מעל הקרקע. היא מניבה מפרי מספטמבר עד דצמבר.",
+      "uses": "היא אינה אכילה. First Nature מציין טעם מר למדי וכותב שפטריות קשקשת אינן אכילות כלל. מקורות אירופיים אחרים מתייחסים אליה בדרך כלל כלא אכילה, אף שדף nahuby.sk המתועד באותו דף שכותרתו לא אכילה מכנה אותה גם אכילה בטעם נחות בלבד. כאן היא מטופלת כלא אכילה.",
+      "confusion": "ל-Pholiota squarrosa כובע יבש, בצבע קש חיוור, מכוסה בצפיפות קשקשים זקופים וזיפיים, והוא אינו רירי. Pholiota adiposa ו-Pholiota limonella הן קשקשות צהובות ריריות דומות, ולעיתים קרובות לא ניתן להפרידן ממין זה בלי מיקרוסקופ.",
+      "notes": "הכובע הרירי הזהוב-צהוב הבהיר עם קשקשי חום-חלודה שטוחים, אזור הטבעת הכותנאי החולף על רגל צהובה יבשה יותר ומכוסה קשקשים, והגידול בצברים על גזעי עצי עלים הם סימני השדה המועילים ביותר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "पर्णपाती वृक्षों के जीवित और मृत तनों, ठूँठों और गिरी शाखाओं पर, प्रायः बीच पर, गुच्छों में उगने वाला काष्ठ-सड़ाने वाला शल्क कवक। छत्र चमकीला सुनहरा-पीला से नारंगी-पीला या ज़ंग जैसा भूरा, चिपचिपा से श्लेष्मी होता है, और बिखरे, चपटे, त्रिभुजाकार ज़ंग-भूरे शल्क धारण करता है जो केंद्र में सबसे घने होते हैं और वर्षा उन्हें धो सकती है। घने गिल युवावस्था में क्रीम से फीके पीले होते हैं और बीजाणु पकने पर ज़ंग जैसे दालचीनी-भूरे हो जाते हैं। दंड पीला होता है, एक मंद रूई जैसे वलय क्षेत्र के ऊपर अधिक फीका और चिकना, और नीचे पीछे मुड़े भूरे शल्क होते हैं; यह छत्र से अधिक सूखा होता है और आधार की ओर ज़ंग-भूरा हो जाता है। फलन-काय प्रायः घने गुच्छों में उगते हैं, कभी-कभी भूमि से काफ़ी ऊपर।",
+      "cap": "छत्र 5–15 सेमी चौड़ा होता है। यह उभारदार से चौड़े गर्भयुक्त, बाद में चपटा, चमकीला सुनहरा-पीला से नारंगी-पीला या ज़ंग जैसा भूरा, चिपचिपा से श्लेष्मी होता है, और बिखरे, चपटे, त्रिभुजाकार गहरे ज़ंग-भूरे शल्कों से सुशोभित होता है जो केंद्र की ओर सघन होते हैं और वर्षा उन्हें धो सकती है। किनारा युवावस्था में अंदर मुड़ा होता है और फीके आवरण अवशेष धारण कर सकता है।",
+      "hymenium": "गिल घने, दंड से जुड़े, और युवावस्था में क्रीम से फीके पीले होते हैं, आयु के साथ ज़ंग जैसे दालचीनी-भूरे हो जाते हैं।",
+      "stipe": "दंड 3–9 सेमी लंबा और 0,6–1,2 सेमी मोटा होता है। यह पीला होता है, एक मंद रूई जैसे वलय क्षेत्र के ऊपर अधिक फीका और चिकना, नीचे पीछे मुड़े भूरे शल्क होते हैं, और आधार की ओर गहरा ज़ंग-भूरा हो जाता है। यह छत्र जैसा श्लेष्मी नहीं होता। स्वयं वलय क्षणिक होता है और बिना चिह्न के लुप्त हो सकता है।",
+      "flesh": "मांस दृढ़ और फीका पीला होता है, और दंड के आधार में ज़ंग-भूरा हो सकता है। स्वाद कड़वा है, और गंध विशिष्ट नहीं है।",
+      "sporePrint": "बीजाणु-छाप लालिमा लिए भूरी होती है। बीजाणु 6,5–10 × 4–6 µm, दीर्घवृत्ताकार, चिकने होते हैं, और उनमें स्पष्ट अंकुरण छिद्र होता है।",
+      "habitat": "यह ठूँठों, मोटी गिरी शाखाओं और पर्णपाती वृक्षों के मृत या मरते तनों पर, प्रायः बीच पर, गुच्छों में उगता है, कभी-कभी भूमि से काफ़ी ऊपर। यह सितंबर से दिसंबर तक फलता है।",
+      "uses": "यह अखाद्य है। First Nature काफी कड़वा स्वाद दर्ज करता है और कहता है कि शल्क कवक निश्चित रूप से खाद्य नहीं हैं। अन्य यूरोपीय स्रोत आमतौर पर इसे अखाद्य मानते हैं, यद्यपि प्रमाणित nahuby.sk पृष्ठ उसी पृष्ठ पर जिसका शीर्षक अखाद्य है इसे केवल निम्न स्वाद वाला खाद्य भी कहता है। यहाँ इसे अखाद्य माना गया है।",
+      "confusion": "Pholiota squarrosa का छत्र सूखा, फीका पुआल रंग का होता है, खड़े कड़े शल्कों से घना ढका होता है, और श्लेष्मी नहीं होता। Pholiota adiposa और Pholiota limonella समान श्लेष्मी पीले शल्क कवक हैं और इस जाति से प्रायः सूक्ष्मदर्शी के बिना अलग नहीं किए जा सकते।",
+      "notes": "चपटे ज़ंग-भूरे शल्कों वाला श्लेष्मी चमकीला सुनहरा-पीला छत्र, अधिक सूखे शल्कदार पीले दंड पर क्षणिक रूई जैसा वलय क्षेत्र, और पर्णपाती तनों पर गुच्छित वृद्धि सबसे सहायक क्षेत्र-लक्षण हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Čupava, drvo-razgrađujuća ljuskača živih i odumrlih debala, panjeva i palog granja listača, najčešće bukve. Klobuk je jarko zlatnožut do narančasto-riđ ili hrđastosmeđ, ljepljiv do sluzav, i nosi razbacane, priljubljene, trokutaste hrđastosmeđe ljuske, najgušće u sredini, koje kiša može isprati. Guste listići su u mladosti kremasti do blijedožuti i dozrijevanjem spora prelaze u hrđasto cimetastosmeđu. Stručak je žut, iznad slabe, pamučaste prstenaste zone bljeđi i glađi, ispod nje s unatrag savijenim smeđim ljuskama; suši je od klobuka i prema dnu hrđastosmeđe. Plodišta često rastu u gustim skupinama, ponekad visoko iznad tla.",
+      "cap": "Klobuk je 5–15 cm širok. Isprva je ispupčen do široko ispupčen s grbom, kasnije se spljošti, jarko zlatnožut do narančasto-riđ ili hrđastosmeđ, ljepljiv do sluzav, i ukrašen razbacanim, priljubljenim, trokutastim tamnije hrđastosmeđim ljuskama, skupljenim prema sredini, koje kiša može isprati. Rub je u mladosti podvinut i može nositi blijede ostatke vela.",
+      "hymenium": "Listići su gusti, pričvršćeni i u mladosti kremasti do blijedožuti, sa starošću hrđasto cimetastosmeđi.",
+      "stipe": "Stručak je 3–9 cm dug i 0,6–1,2 cm debel. Žut je, iznad slabe, pamučaste prstenaste zone bljeđi i glađi, ispod nje s unatrag savijenim smeđim ljuskama, i prema dnu tamnije hrđastosmeđe. Nije sluzav kao klobuk. Sam prsten je prolazan i može nestati bez traga.",
+      "flesh": "Meso je čvrsto i blijedožuto te u dnu stručka može hrđastosmeđe. Okus je gorak, a miris nije izražen.",
+      "sporePrint": "Otisak spora je crvenkasto smeđ. Spore su 6,5–10 × 4–6 µm, elipsoidne, glatke i imaju izrazit klijalni porus.",
+      "habitat": "Raste u skupinama na panjevima, debelom palom granju te odumrlim ili odumirućim deblima listača, najčešće bukve, ponekad visoko iznad tla. Plodišta se pojavljuju od rujna do prosinca.",
+      "uses": "Nije jestiva. First Nature bilježi prilično gorak okus i kaže da ljuskače svakako nisu jestive. Drugi europski izvori obično je tretiraju kao nejestivu, iako typificirana stranica nahuby.sk na istoj stranici čiji je naslov nejestiva također navodi da je jestiva samo podređenog okusa. Ovdje se tretira kao nejestiva.",
+      "confusion": "Pholiota squarrosa ima suh, blijedo slamnati klobuk gusto prekriven uspravnim, čekinjastim ljuskama i nije sluzava. Pholiota adiposa i Pholiota limonella slične su sluzave žute ljuskače i često se od ove vrste ne mogu odvojiti bez mikroskopa.",
+      "notes": "Sluzavi, jarko zlatnožuti klobuk s priljubljenim hrđastosmeđim ljuskama, prolazna pamučasta prstenasta zona na sušem, ljuskavom žutom stručku i rast u skupinama na deblima listača najkorisnija su terenska obilježja.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Csoportos, fán élő tőkegomba élő és holt lomblevelű fák törzsein, tuskóin és lehullott ágain, leggyakrabban bükkön. A kalap élénk aranysárga, narancsos sárgásbarna vagy rozsdabarna, tapadós vagy nyálkás, és szórt, lapított, háromszögletű rozsdabarna pikkelyeket visel, amelyek a közepén a legsűrűbbek, és az eső lemoshatja őket. A sűrű lemezek fiatalon krémszínűek vagy halványsárgák, és a spórák érésével rozsdás fahéjbarnává válnak. A tönk sárga, a halvány, vattaszerű gallérzóna fölött halványabb és simább, alatta visszahajló barna pikkelyes; szárazabb a kalapnál, és a töve felé rozsdabarna. A termőtestek gyakran sűrű csoportokban nőnek, néha jóval a talaj fölött.",
+      "cap": "A kalap 5–15 cm széles. Domború vagy szélesen púpos, később ellaposodik, élénk aranysárga, narancsos sárgásbarna vagy rozsdabarna, tapadós vagy nyálkás, és szórt, lapított, háromszögletű sötétebb rozsdabarna pikkelyek díszítik, amelyek a közép felé sűrűsödnek, és az eső lemoshatja őket. A széle fiatalon begöngyölt, és halvány burokmaradványokat viselhet.",
+      "hymenium": "A lemezek sűrűk, tönkhöz nőttek, és fiatalon krémszínűek vagy halványsárgák, korral rozsdás fahéjbarna.",
+      "stipe": "A tönk 3–9 cm hosszú és 0,6–1,2 cm vastag. Sárga, a halvány, vattaszerű gallérzóna fölött halványabb és simább, alatta visszahajló barna pikkelyekkel, és a töve felé sötétebben rozsdabarna. Nem nyálkás, mint a kalap. Maga a gallér mulandó, és nyomtalanul eltűnhet.",
+      "flesh": "A hús szívós és halványsárga, a tönk tövében rozsdabarna lehet. Íze keserű, szaga nem jellegzetes.",
+      "sporePrint": "A spórapor vörösesbarna. A spórák 6,5–10 × 4–6 µm-esek, ellipszoidok, simák, és jól látható csírapórusuk van.",
+      "habitat": "Csoportosan nő tuskókon, vastag lehullott ágakon, valamint holt vagy pusztuló lomblevelű fák törzsein, leggyakrabban bükkön, néha jóval a talaj fölött. Szeptembertől decemberig hoz termőtestet.",
+      "uses": "Ehetetlen. A First Nature meglehetősen keserű ízt jegyez, és azt írja, hogy a tőkegombák határozottan nem ehetők. Más európai források általában ehetetlennek tartják, bár a typizált nahuby.sk oldal ugyanazon az oldalon, amelynek címe ehetetlen, ehetőnek is nevezi, de csak gyengébb ízűnek. Itt ehetetlenként kezeljük.",
+      "confusion": "A Pholiota squarrosa száraz, halvány szalmaszínű kalapja sűrűn borított felálló, serteszerű pikkelyekkel, és nem nyálkás. A Pholiota adiposa és a Pholiota limonella hasonló nyálkás sárga tőkegombák, és ettől a fajtól gyakran csak mikroszkóppal különíthetők el.",
+      "notes": "A nyálkás, élénk aranysárga kalap lapított rozsdabarna pikkelyekkel, a mulandó vattaszerű gallérzóna a szárazabb, pikkelyes sárga tönkön, és a lomblevelű fák törzsein való csoportos növekedés a leghasznosabb terepi bélyegek.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "rozsdasárga tőkegomba"
+    },
+    "id": {
+      "description": "Jamur bersisik yang tumbuh berumpun pada batang hidup dan mati, tunggul, dan cabang rebah pohon daun lebar, paling sering beech. Tudung berwarna kuning keemasan cerah hingga oranye-kuning atau coklat berkarat, lengket hingga berlendir, dan membawa sisik coklat berkarat yang tersebar, pipih, dan segitiga, terpadat di tengah dan dapat terbasuh hujan. Insang yang rapat ketika muda berwarna krem hingga kuning pucat dan menjadi coklat kayu manis berkarat saat spora matang. Batang berwarna kuning, lebih pucat dan lebih halus di atas zona cincin kapas yang samar, dan di bawahnya terdapat sisik coklat yang tertekuk ke belakang; lebih kering daripada tudung dan menjadi coklat berkarat ke arah pangkal. Tubuh buah sering tumbuh dalam rumpun rapat, kadang jauh di atas tanah.",
+      "cap": "Tudung berukuran 5–15 cm. Ia cembung hingga berumbun lebar, kemudian merata, kuning keemasan cerah hingga oranye-kuning atau coklat berkarat, lengket hingga berlendir, dan dihiasi sisik coklat berkarat yang lebih gelap, tersebar, pipih, dan segitiga, terkumpul ke arah tengah dan dapat terbasuh hujan. Tepi ketika muda melengkung ke dalam dan dapat membawa sisa selubung pucat.",
+      "hymenium": "Insang rapat, melekat pada batang, dan ketika muda berwarna krem hingga kuning pucat, menjadi coklat kayu manis berkarat seiring usia.",
+      "stipe": "Batang panjangnya 3–9 cm dan tebalnya 0,6–1,2 cm. Ia kuning, lebih pucat dan lebih halus di atas zona cincin kapas yang samar, dengan sisik coklat tertekuk ke belakang di bawahnya, dan menjadi lebih gelap, coklat berkarat, ke arah pangkal. Ia tidak berlendir seperti tudung. Cincin itu sendiri bersifat sementara dan dapat lenyap tanpa jejak.",
+      "flesh": "Dagingnya kokoh dan kuning pucat, dan di pangkal batang dapat menjadi coklat berkarat. Rasanya pahit, dan baunya tidak khas.",
+      "sporePrint": "Cetakan spora berwarna coklat kemerahan. Spora berukuran 6,5–10 × 4–6 µm, elipsoid, halus, dan memiliki pori kecambah yang jelas.",
+      "habitat": "Tumbuh berumpun pada tunggul, cabang rebah yang tebal, dan batang mati atau sekarat pohon daun lebar, paling sering beech, kadang jauh di atas tanah. Ia berbuah dari September hingga Desember.",
+      "uses": "Tidak dapat dimakan. First Nature mencatat rasa yang agak pahit dan mengatakan bahwa jamur bersisik pasti tidak dapat dimakan. Sumber Eropa lain biasanya memperlakukannya sebagai tidak dapat dimakan, meskipun halaman terverifikasi nahuby.sk pada halaman yang sama yang judulnya tidak dapat dimakan juga menyebutnya dapat dimakan dengan rasa hanya inferior. Di sini ia diperlakukan sebagai tidak dapat dimakan.",
+      "confusion": "Pholiota squarrosa memiliki tudung kering berwarna jerami pucat, tertutup rapat sisik tegak dan kasar, dan tidak berlendir. Pholiota adiposa dan Pholiota limonella adalah jamur bersisik kuning berlendir yang serupa dan sering tidak dapat dipisahkan dari spesies ini tanpa mikroskop.",
+      "notes": "Tudung berlendir kuning keemasan cerah dengan sisik coklat berkarat yang pipih, zona cincin kapas sementara pada batang kuning yang lebih kering dan bersisik, serta pertumbuhan berumpun pada batang pohon daun lebar adalah ciri lapangan yang paling membantu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Una foliota cespitosa, lignicola, di tronchi morti e vivi, ceppi e rami caduti di latifoglie, più spesso il faggio. Il cappello è di un giallo dorato vivo fino a fulvo-arancio o bruno-ruggine, viscoso o mucillaginoso, e porta squame bruno-ruggine sparse, appressate e triangolari, più dense al centro e che la pioggia può lavare via. Le lamelle fitte sono crema o giallo pallido da giovani e diventano bruno-cannella rugginoso a maturazione delle spore. Il gambo è giallo, più chiaro e liscio al di sopra di una debole zona anulare cotonosa, e ha al di sotto squame brune recurve; è più asciutto del cappello e diventa bruno-ruggine verso la base. I carpofori crescono spesso in cespi densi, talvolta ben al di sopra del suolo.",
+      "cap": "Il cappello misura 5–15 cm di diametro. È convesso o largamente umbonato, poi si appiattisce, di un giallo dorato vivo fino a fulvo-arancio o bruno-ruggine, viscoso o mucillaginoso, e ornato di squame bruno-ruggine più scure, sparse, appressate e triangolari, concentrate verso il centro e che la pioggia può lavare via. Il margine è involuto da giovane e può portare frammenti chiari di velo.",
+      "hymenium": "Le lamelle sono fitte, adnate, e crema o giallo pallido da giovani, divenendo bruno-cannella rugginoso con l’età.",
+      "stipe": "Il gambo misura 3–9 cm di lunghezza e 0,6–1,2 cm di spessore. È giallo, più chiaro e liscio al di sopra di una debole zona anulare cotonosa, con squame brune recurve al di sotto, e diventa più scuro, bruno-ruggine, verso la base. Non è mucillaginoso come il cappello. L’anello stesso è evanescente e può scomparire senza lasciare traccia.",
+      "flesh": "La carne è soda e giallo pallido, e può diventare bruno-ruggine alla base del gambo. Il sapore è amaro, e l’odore non è distintivo.",
+      "sporePrint": "La sporata è bruno-rossastra. Le spore misurano 6,5–10 × 4–6 µm, sono ellissoidali, lisce e hanno un evidente poro germinativo.",
+      "habitat": "Cresce in cespi su ceppi, grossi rami caduti e tronchi morti o morenti di latifoglie, più spesso il faggio, talvolta ben al di sopra del suolo. Fruttifica da settembre a dicembre.",
+      "uses": "Non è commestibile. First Nature registra un sapore piuttosto amaro e afferma che le foliote non sono certamente commestibili. Altre fonti europee la trattano di solito come non commestibile, sebbene la pagina tipizzata di nahuby.sk, nella stessa pagina il cui titolo è non commestibile, la chiami anche commestibile di sapore soltanto inferiore. Qui è trattata come non commestibile.",
+      "confusion": "Pholiota squarrosa ha un cappello asciutto, di un paglierino pallido, densamente coperto di squame erette e setolose, e non è viscosa. Pholiota adiposa e Pholiota limonella sono foliote gialle viscose simili e spesso non si possono separare da questa specie senza un microscopio.",
+      "notes": "Il cappello viscoso di un giallo dorato vivo con squame bruno-ruggine appressate, la zona anulare cotonosa evanescente su un gambo giallo più asciutto e squamoso, e la crescita in cespi sui tronchi di latifoglie sono i caratteri di campo più utili.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "主にブナなど広葉樹の生きた幹や枯れた幹、切り株、落ち枝に束生する木材腐朽性の鱗片きのこ。傘は鮮やかな黄金色から橙褐色またはさび褐色で、粘性から粘液質、散在する扁平で三角形のさび褐色鱗片をつけ、中央で最も密になり、雨で洗い流されることがある。密なひだは若いときはクリーム色から淡黄色で、胞子の成熟とともにさびたシナモン褐色になる。柄は黄色で、かすかな綿状のつば域より上はより淡く滑らか、下には後屈した褐色鱗片があり、傘より乾き、基部に向かってさび褐色になる。子実体はしばしば密な束になり、地面からかなり高い位置に出ることもある。",
+      "cap": "傘は径5–15 cm。凸形から広く中高、のちに平らになり、鮮やかな黄金色から橙褐色またはさび褐色、粘性から粘液質で、中央に集まり雨で洗い流されることもある散在する扁平で三角形のより暗いさび褐色鱗片をまとう。縁は若いときは内側に巻き、淡い被膜片を残すことがある。",
+      "hymenium": "ひだは密で柄に着き、若いときはクリーム色から淡黄色、老成するとさびたシナモン褐色になる。",
+      "stipe": "柄は長さ3–9 cm、太さ0.6–1.2 cm。黄色で、かすかな綿状のつば域より上はより淡く滑らか、下には後屈した褐色鱗片があり、基部に向かってより暗いさび褐色になる。傘のように粘液質ではない。つばそのものは消えやすく、跡形もなく失われることがある。",
+      "flesh": "肉は堅く淡黄色で、柄の基部ではさび褐色になることがある。味は苦く、においは特異でない。",
+      "sporePrint": "胞子紋は赤みを帯びた褐色。胞子は6.5–10 × 4–6 µm、楕円形で滑らか、明瞭な発芽孔がある。",
+      "habitat": "広葉樹の切り株、太い落ち枝、枯死または枯死しつつある幹、とくにブナに束生し、地面からかなり高い位置に出ることもある。子実体は九月から十二月に生じる。",
+      "uses": "食用にはならない。First Natureはかなり苦い味を記録し、鱗片きのこは明らかに食用ではないと述べる。他のヨーロッパの資料は通常、食用不適とするが、表題が食用不適である 確認済みの nahuby.sk の同一頁では、味が劣るだけの食用とも記している。ここでは食用不適として扱う。",
+      "confusion": "Pholiota squarrosa は乾いた淡い麦わら色の傘を持ち、直立した剛毛状の鱗片で密に覆われ、粘性がない。Pholiota adiposa と Pholiota limonella は似た粘性の黄色い鱗片きのこで、顕微鏡なしでは本種と区別できないことが多い。",
+      "notes": "扁平なさび褐色鱗片をつけた粘性の鮮やかな黄金色の傘、より乾いた鱗片のある黄色い柄の消えやすい綿状のつば域、広葉樹の幹に束生することが、最も役立つ野外形質である。",
+      "names": [
+        "ヤナギモタセ"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "ヌメリスギタケモドキ"
+    },
+    "ko": {
+      "description": "주로 너도밤나무 등 활엽수의 살아 있거나 죽은 줄기, 그루터기, 떨어진 가지에 다발로 나는 목재 부후성 비늘버섯. 갓은 선명한 금황색에서 주황빛 황갈색 또는 녹슨 갈색이며, 점착성에서 점액성이고, 가운데에서 가장 빽빽하며 비에 씻겨 나갈 수 있는 흩어진, 납작하고 삼각형인 녹슨 갈색 비늘을 단다. 빽빽한 주름살은 어릴 때 크림색에서 옅은 노란색이고, 포자가 익으면 녹슨 계피갈색으로 변한다. 대는 노란색이며, 희미한 솜 같은 테 구역 위는 더 옅고 매끄럽고, 아래에는 뒤로 젖힌 갈색 비늘이 있다. 갓보다 건조하고 밑동으로 갈수록 녹슨 갈색이 된다. 자실체는 종종 촘촘한 다발로 나며, 때로는 지면에서 꽤 높은 곳에서 난다.",
+      "cap": "갓은 지름 5–15 cm이다. 볼록하거나 넓게 가운데가 볼록하고 나중에 평평해지며, 선명한 금황색에서 주황빛 황갈색 또는 녹슨 갈색이고, 점착성에서 점액성이며, 가운데로 모이고 비에 씻겨 나갈 수 있는 흩어진, 납작하고 삼각형인 더 어두운 녹슨 갈색 비늘로 장식된다. 가장자리는 어릴 때 안쪽으로 말리고 옅은 피막 조각을 달 수 있다.",
+      "hymenium": "주름살은 빽빽하고 대에 붙으며, 어릴 때 크림색에서 옅은 노란색이고, 나이가 들면 녹슨 계피갈색이 된다.",
+      "stipe": "대는 길이 3–9 cm, 두께 0.6–1.2 cm이다. 노란색이며, 희미한 솜 같은 테 구역 위는 더 옅고 매끄럽고, 아래에는 뒤로 젖힌 갈색 비늘이 있으며, 밑동으로 갈수록 더 어두운 녹슨 갈색이 된다. 갓처럼 점액성이 아니다. 테 자체는 곧 사라지고 흔적 없이 없어질 수 있다.",
+      "flesh": "살은 단단하고 옅은 노란색이며, 대 밑동에서는 녹슨 갈색이 될 수 있다. 맛은 쓰고, 냄새는 뚜렷하지 않다.",
+      "sporePrint": "포자무늬는 붉은기가 도는 갈색이다. 포자는 6.5–10 × 4–6 µm이고, 타원형이며 매끄럽고, 뚜렷한 발아공이 있다.",
+      "habitat": "활엽수의 그루터기, 굵은 떨어진 가지, 죽거나 죽어 가는 줄기, 특히 너도밤나무에 다발로 나며, 때로는 지면에서 꽤 높은 곳에서 난다. 자실체는 구월부터 십이월에 생긴다.",
+      "uses": "식용할 수 없다. First Nature는 꽤 쓴맛을 기록하며 비늘버섯은 분명히 식용할 수 없다고 한다. 다른 유럽 자료는 보통 식용 불가로 다루지만, 제목이 식용 불가인 확인된 nahuby.sk 같은 쪽에서는 맛만 떨어지는 식용이라고도 한다. 여기에서는 식용 불가로 다룬다.",
+      "confusion": "Pholiota squarrosa는 건조하고 옅은 짚색 갓을 가지며, 곧추선 억센 비늘로 빽빽이 덮여 있고 점액성이 없다. Pholiota adiposa와 Pholiota limonella는 비슷한 점액성 노란 비늘버섯으로, 현미경 없이는 이 종과 흔히 구분할 수 없다.",
+      "notes": "납작한 녹슨 갈색 비늘이 있는 점액성의 선명한 금황색 갓, 더 건조하고 비늘 있는 노란 대 위의 곧 사라지는 솜 같은 테 구역, 활엽수 줄기에 다발로 나는 것이 가장 유용한 야외 특징이다.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "금빛비늘버섯"
+    },
+    "lt": {
+      "description": "Kupstais auganti, medieną skaidanti skujagalvė ant gyvų ir negyvų lapuočių kamienų, kelmų ir nuvirtusių šakų, dažniausiai ant beko. Kepurėlė ryškiai aukso geltona iki oranžiškai rusva arba rūdžių ruda, lipni iki gleivėta, ir turi išsibarsčiusius, prigludusius, trikampius rūdžių rudus žvynelius, tankiausius centre, kuriuos lietus gali nuplauti. Tankios lakštelės jaunos kreminės iki blyškiai geltonos ir sporoms bręstant tampa rūdžių cinamono rudos. Kota geltona, šviesesnė ir lygesnė virš silpnos, vatos pavidalo žiedo zonos, o žemiau su atgal riestais rudais žvyneliais; ji sausesnė nei kepurėlė ir link pagrindo rūdžių ruda. Vaisiakūniai dažnai auga tankiais kupstais, kartais gerokai virš žemės.",
+      "cap": "Kepurėlė yra 5–15 cm skersmens. Ji iškili iki plačiai gumbuota, vėliau suplokštėja, ryškiai aukso geltona iki oranžiškai rusva arba rūdžių ruda, lipni iki gleivėta, ir puošiama išsibarsčiusiais, prigludusiais, trikampiais tamsesniais rūdžių rudais žvyneliais, sutelktais link centro, kuriuos lietus gali nuplauti. Kraštas jaunas užlinkęs į vidų ir gali turėti šviesių velumo likučių.",
+      "hymenium": "Lakštelės tankios, priaugusios ir jaunos kreminės iki blyškiai geltonos, senstant rūdžių cinamono rudos.",
+      "stipe": "Kotas yra 3–9 cm ilgio ir 0,6–1,2 cm storio. Jis geltonas, šviesesnis ir lygesnis virš silpnos, vatos pavidalo žiedo zonos, žemiau su atgal riestais rudais žvyneliais, ir link pagrindo tampa tamsesnis, rūdžių rudas. Jis nėra gleivėtas kaip kepurėlė. Pats žiedas nykstantis ir gali be pėdsakų išnykti.",
+      "flesh": "Mėsa tvirta ir blyškiai geltona, o koto pamate gali tapti rūdžių ruda. Skonis kartus, o kvapas nėra išskirtinis.",
+      "sporePrint": "Sporų milteliai rausvai rudi. Sporos 6,5–10 × 4–6 µm, elipsoidinės, lygios ir turi aiškų dygimo porą.",
+      "habitat": "Auga kupstais ant kelmų, storų nuvirtusių šakų ir negyvų ar merdinčių lapuočių kamienų, dažniausiai ant beko, kartais gerokai virš žemės. Derliaus metas nuo rugsėjo iki gruodžio.",
+      "uses": "Ji yra nevalgoma. First Nature mini gana kartų skonį ir teigia, kad skujagalvės tikrai nėra valgomos. Kiti Europos šaltiniai ją paprastai laiko nevalgoma, nors typifikuotas nahuby.sk puslapis tame pačiame puslapyje, kurio antraštė yra nevalgoma, taip pat vadina ją valgoma tik prastesnio skonio. Čia ji laikoma nevalgoma.",
+      "confusion": "Pholiota squarrosa turi sausą, blyškiai šiaudinę kepurėlę, tankiai apaugusią stačiais, šeriuotais žvyneliais, ir nėra gleivėta. Pholiota adiposa ir Pholiota limonella yra panašios gleivėtos geltonos skujagalvės ir dažnai jų negalima atskirti nuo šios rūšies be mikroskopo.",
+      "notes": "Gleivėta, ryškiai aukso geltona kepurėlė su prigludusiais rūdžių rudais žvyneliais, nykstanti vatos pavidalo žiedo zona ant sausesnio, žvynuoto geltono koto ir augimas kupstais ant lapuočių kamienų yra naudingiausi lauko požymiai.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames",
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "auksaviršė skujagalvė"
+    },
+    "lv": {
+      "description": "Ceriņos augoša, koksni noārdoša zvīņene uz dzīviem un atmirušiem lapu koku stumbriem, celmiem un nokritušiem zariem, visbiežāk uz beka. Cepurīte ir spilgti zeltaini dzeltena līdz oranžīgi ruda vai rūsgani brūna, lipīga līdz gļotaina, un tai ir izklaidus, pieguļošas, trīsstūrainas rūsgani brūnas zvīņas, visblīvākās centrā, ko lietus var noskalot. Blīvās lapiņas jaunībā ir krēmkrāsas līdz bāli dzeltenas un sporu nogatavošanās laikā kļūst rūsgani kanēļbrūnas. Kātiņš ir dzeltens, gaišāks un gludāks virs vājas, vates veida gredzena joslas, un zem tās ar atpakaļ locītām brūnām zvīņām; tas ir sausāks par cepurīti un pret pamatni kļūst rūsgani brūns. Augļķermeņi bieži aug blīvos ceros, dažkārt krietni virs zemes.",
+      "cap": "Cepurīte ir 5–15 cm plata. Tā ir izliekta līdz plati pauguraina, vēlāk saplok, spilgti zeltaini dzeltena līdz oranžīgi ruda vai rūsgani brūna, lipīga līdz gļotaina, un rotāta ar izklaidus, pieguļošām, trīsstūrainām tumšāk rūsgani brūnām zvīņām, kas saplūst pret centru un ko lietus var noskalot. Mala jaunībā ir ieritināta un var nest bālus plīvura paliekas.",
+      "hymenium": "Lapiņas ir blīvas, pieaugušas un jaunībā krēmkrāsas līdz bāli dzeltenas, ar vecumu rūsgani kanēļbrūnas.",
+      "stipe": "Kātiņš ir 3–9 cm garš un 0,6–1,2 cm resns. Tas ir dzeltens, gaišāks un gludāks virs vājas, vates veida gredzena joslas, zem tās ar atpakaļ locītām brūnām zvīņām, un pret pamatni kļūst tumšāk rūsgani brūns. Tas nav gļotains kā cepurīte. Pats gredzens ir zūdošs un var pazust bez pēdām.",
+      "flesh": "Mīkstums ir ciets un bāli dzeltens un kātiņa pamatnē var kļūt rūsgani brūns. Garša ir rūgta, un smarža nav izteikta.",
+      "sporePrint": "Sporu putekļi ir sarkanīgi brūni. Sporas ir 6,5–10 × 4–6 µm, elipsoidālas, gludas un ar skaidru dīgšanas poru.",
+      "habitat": "Tā aug ceros uz celmiem, resniem nokritušiem zariem un atmirušiem vai nīkstošiem lapu koku stumbriem, visbiežāk uz beka, dažkārt krietni virs zemes. Tā augļo no septembra līdz decembrim.",
+      "uses": "Tā ir neēdama. First Nature atzīmē diezgan rūgtu garšu un saka, ka zvīņenes noteikti nav ēdamas. Citi Eiropas avoti to parasti uzskata par neēdamu, lai gan typificētā nahuby.sk lapa tajā pašā lapā, kuras virsraksts ir neēdama, arī sauc to par ēdamu tikai zemākas garšas. Šeit tā tiek uzskatīta par neēdamu.",
+      "confusion": "Pholiota squarrosa ir sauss, bāli salmu krāsas cepurīte, blīvi klāta ar stāviem, sariem līdzīgiem zvīņām, un nav gļotaina. Pholiota adiposa un Pholiota limonella ir līdzīgas gļotainas dzeltenas zvīņenes, un tās bieži nevar atšķirt no šīs sugas bez mikroskopa.",
+      "notes": "Gļotainā, spilgti zeltaini dzeltenā cepurīte ar pieguļošām rūsgani brūnām zvīņām, zūdošā vates veida gredzena josla uz sausāka, zvīņaina dzeltena kātiņa un ceru augšana uz lapu koku stumbriem ir noderīgākās lauka pazīmes.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "zeltainā zvīņene"
+    },
+    "nl": {
+      "description": "Een bundelvormige, houtverterende bundelzwam van dode en levende stammen, stronken en gevallen takken van loofbomen, meestal beuk. De hoed is helder goudgeel tot oranjegeelbruin of roestbruin, kleverig tot slijmerig, en draagt verspreide, aangedrukte, driehoekige roestbruine schubben die het dichtst in het midden zitten en door regen kunnen worden afgewassen. De dichte lamellen zijn jong roomkleurig tot bleekgeel en worden roestig kaneelbruin naarmate de sporen rijpen. De steel is geel, bleker en gladder boven een vage, wollige ringzone, en heeft daaronder teruggeslagen bruine schubben; hij is droger dan de hoed en wordt naar de basis roestbruin. Vruchtlichamen groeien vaak in dichte bundels, soms hoog boven de grond.",
+      "cap": "De hoed is 5–15 cm breed. Hij is gewelfd tot breed umbonaat, later afgeplat, helder goudgeel tot oranjegeelbruin of roestbruin, kleverig tot slijmerig, en versierd met verspreide, aangedrukte, driehoekige donkerder roestbruine schubben die naar het midden zijn geconcentreerd en door regen kunnen worden afgewassen. De rand is jong ingerold en kan bleke velumresten dragen.",
+      "hymenium": "De lamellen zijn dicht opeen, aangehecht en jong roomkleurig tot bleekgeel, met de leeftijd roestig kaneelbruin.",
+      "stipe": "De steel is 3–9 cm lang en 0,6–1,2 cm dik. Hij is geel, bleker en gladder boven een vage, wollige ringzone, met teruggeslagen bruine schubben eronder, en wordt naar de basis donkerder roestbruin. Hij is niet slijmerig zoals de hoed. De ring zelf is vergankelijk en kan spoorloos verdwijnen.",
+      "flesh": "Het vlees is stevig en bleekgeel en kan in de steelbasis roestbruin worden. De smaak is bitter en de geur is niet opvallend.",
+      "sporePrint": "De sporenafdruk is roodachtig bruin. De sporen meten 6,5–10 × 4–6 µm, zijn ellipsoïd, glad en hebben een duidelijke kiempore.",
+      "habitat": "Hij groeit in bundels op stronken, dikke gevallen takken en dode of stervende stammen van loofbomen, meestal beuk, soms hoog boven de grond. Hij vrucht van september tot december.",
+      "uses": "Hij is oneetbaar. First Nature noteert een nogal bittere smaak en zegt dat bundelzwammen beslist niet eetbaar zijn. Andere Europese bronnen behandelen hem gewoonlijk als oneetbaar, hoewel de getypificeerde pagina van nahuby.sk op dezelfde pagina waarvan de kop oneetbaar luidt, hem ook eetbaar van slechts mindere smaak noemt. Hier wordt hij als oneetbaar behandeld.",
+      "confusion": "Pholiota squarrosa heeft een droge, bleek strokleurige hoed die dicht met rechtopstaande, borstelige schubben is bedekt en is niet slijmerig. Pholiota adiposa en Pholiota limonella zijn vergelijkbare slijmerige gele bundelzwammen en zijn van deze soort vaak alleen microscopisch te scheiden.",
+      "notes": "De slijmerige, helder goudgele hoed met aangedrukte roestbruine schubben, de vergankelijke wollige ringzone op een drogere, schubbige gele steel en de groei in bundels op loofboomstammen zijn de nuttigste veldkenmerken.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "goudvliesbundelzwam"
+    },
+    "no": {
+      "description": "En tuet, vednedbrytende skjellsopp på døde og levende stammer, stubber og falne greiner av lauvtrær, oftest bøk. Hatten er klart gullgul til oransjegul eller rustbrun, klebrig til slimete, og bærer spredte, tilliggende, trekantede rustbrune skjell som er tettest i midten og kan vaskes av av regn. De tette skivene er unge kremfargede til blekgule og blir rustent kanelbrune når sporene modnes. Stilken er gul, blekere og glattere over en svak, vattet ringsone, og har nedenfor tilbakelente brune skjell; den er tørrere enn hatten og blir rustbrun mot basis. Fruktlegemene vokser ofte i tette tuer, av og til høyt over bakken.",
+      "cap": "Hatten er 5–15 cm bred. Den er hvelvet til bredt puklet, senere utflatet, klart gullgul til oransjegul eller rustbrun, klebrig til slimete, og prydet med spredte, tilliggende, trekantede mørkere rustbrune skjell som er konsentrert mot midten og kan vaskes av av regn. Randen er ung innbøyd og kan bære bleke slørrester.",
+      "hymenium": "Skivene er tette, tilvokste og unge kremfargede til blekgule, med alderen rustent kanelbrune.",
+      "stipe": "Stilken er 3–9 cm lang og 0,6–1,2 cm tykk. Den er gul, blekere og glattere over en svak, vattet ringsone, med tilbakelente brune skjell nedenfor, og blir mørkere rustbrun mot basis. Den er ikke slimete som hatten. Selve ringen er forgjengelig og kan forsvinne uten spor.",
+      "flesh": "Kjøttet er fast og blekgult og kan bli rustbrunt i stilkens basis. Smaken er bitter, og lukten er ikke karakteristisk.",
+      "sporePrint": "Sporeavtrykket er rødlig brunt. Sporene måler 6,5–10 × 4–6 µm, er ellipsoide, glatte og har en tydelig spirepore.",
+      "habitat": "Den vokser i tuer på stubber, tykke falne greiner og døde eller døende stammer av lauvtrær, oftest bøk, av og til høyt over bakken. Den fruktifiserer fra september til desember.",
+      "uses": "Den er uspiselig. First Nature noterer en ganske bitter smak og skriver at skjellsopper definitivt ikke er spiselige. Andre europeiske kilder behandler den vanligvis som uspiselig, selv om den typifiserte siden på nahuby.sk på samme side hvis overskrift er uspiselig også kaller den spiselig av bare underlegen smak. Her behandles den som uspiselig.",
+      "confusion": "Pholiota squarrosa har en tørr, blekt halmfarget hatt tett dekket av opprette, bustete skjell og er ikke slimete. Pholiota adiposa og Pholiota limonella er lignende slimete gule skjellsopper og kan ofte ikke skilles fra denne arten uten mikroskop.",
+      "notes": "Den slimete, klart gullgule hatten med tilliggende rustbrune skjell, den forgjengelige vattede ringsonen på en tørrere, skjellet gul stilk og den tuete veksten på lauvtrærstammer er de mest nyttige feltkjennetegnene.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "pl": {
+      "description": "Kępkowy, drewnorozkładający łuskwiak żywych i martwych pni, pniaków i opadłych gałęzi drzew liściastych, najczęściej buka. Kapelusz jest jaskrawo złotożółty do pomarańczowopłowy lub rdzawobrązowy, lepki do śluzowatego, i niesie rozproszone, przylegające, trójkątne rdzawobrązowe łuski, najgęstsze w środku i często zmywane przez deszcz. Gęste blaszki są u młodych owocników kremowe do bladożółtych i z dojrzewaniem zarodników stają się rdzawo cynamonowobrązowe. Trzon jest żółty, jaśniejszy i gładszy nad słabą, watowatą strefą pierścieniową, a poniżej ma odgięte brązowe łuski; jest suchszy niż kapelusz i ku podstawie rdzawobrązowieje. Owocniki często rosną w gęstych kępkach, niekiedy wysoko nad ziemią.",
+      "cap": "Kapelusz ma 5–15 cm średnicy. Jest wypukły do szeroko garbkowatego, później spłaszcza się, jaskrawo złotożółty do pomarańczowopłowy lub rdzawobrązowy, lepki do śluzowatego, i ozdobiony rozproszonymi, przylegającymi, trójkątnymi ciemniej rdzawobrązowymi łuskami, skupionymi ku środkowi i często zmywanymi przez deszcz. Brzeg jest u młodych owocników podwinięty i może nieść blade resztki osłony.",
+      "hymenium": "Blaszki są gęste, przyrośnięte i u młodych owocników kremowe do bladożółtych, z wiekiem rdzawo cynamonowobrązowe.",
+      "stipe": "Trzon ma 3–9 cm długości i 0,6–1,2 cm grubości. Jest żółty, jaśniejszy i gładszy nad słabą, watowatą strefą pierścieniową, z odgiętymi brązowymi łuskami poniżej, i ku podstawie ciemniej rdzawobrązowieje. Nie jest śluzowaty jak kapelusz. Sam pierścień jest zanikający i może zniknąć bez śladu.",
+      "flesh": "Miąższ jest twardy i bladożółty, a w podstawie trzonu może rdzawobrązowieć. Smak jest gorzki, a zapach niewyraźny.",
+      "sporePrint": "Wysyp zarodników jest czerwonawobrązowy. Zarodniki mają 6,5–10 × 4–6 µm, są elipsoidalne, gładkie i mają wyraźną porę rostkową.",
+      "habitat": "Rośnie w kępkach na pniakach, grubych opadłych gałęziach oraz martwych lub zamierających pniach drzew liściastych, najczęściej buka, niekiedy wysoko nad ziemią. Owocniki pojawiają się od września do grudnia.",
+      "uses": "Jest niejadalny. First Nature odnotowuje raczej gorzki smak i podaje, że łuskwiaki zdecydowanie nie są jadalne. Inne źródła europejskie zwykle traktują go jako niejadalny, choć typifikowana strona nahuby.sk na tej samej stronie, której nagłówek brzmi niejadalny, nazywa go też jadalnym o jedynie podrzędnym smaku. Tutaj uznaje się go za niejadalny.",
+      "confusion": "Pholiota squarrosa ma suchy, blado słomkowy kapelusz gęsto pokryty odstającymi, szczeciniastymi łuskami i nie jest śluzowata. Pholiota adiposa i Pholiota limonella to podobne śluzowate żółte łuskwiaki i często nie da się ich oddzielić od tego gatunku bez mikroskopu.",
+      "notes": "Śluzowaty, jaskrawo złotożółty kapelusz z przylegającymi rdzawobrązowymi łuskami, zanikająca watowata strefa pierścieniowa na suchszym, łuskowatym żółtym trzonie i kępkowy wzrost na pniach drzew liściastych to najbardziej pomocne cechy terenowe.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames",
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "łuskwiak złotawy"
+    },
+    "pt": {
+      "description": "Uma foliota cespitosa, lenhícola, de troncos mortos e vivos, cepos e ramos caídos de folhosas, mais frequentemente a faia. O chapéu é de um amarelo-dourado vivo a fulvo-alaranjado ou pardo-ferrugíneo, viscoso a mucilaginoso, e tem escamas pardo-ferrugíneas dispersas, achatadas e triangulares, mais densas no centro e que a chuva pode lavar. As lâminas apertadas são de creme a amarelo-pálido quando jovens e tornam-se pardo-canela ferrugíneo à medida que os esporos amadurecem. O pé é amarelo, mais pálido e liso acima de uma zona anelar algodoada pouco marcada, e tem por baixo escamas pardas recurvadas; é mais seco do que o chapéu e torna-se pardo-ferrugíneo para a base. Os basidiomas crescem frequentemente em tufos densos, por vezes bem acima do solo.",
+      "cap": "O chapéu tem 5–15 cm de diâmetro. É convexo a largamente umbonado, depois aplanado, de um amarelo-dourado vivo a fulvo-alaranjado ou pardo-ferrugíneo, viscoso a mucilaginoso, e ornamentado com escamas pardo-ferrugíneas mais escuras, dispersas, achatadas e triangulares, concentradas para o centro e que a chuva pode lavar. A margem é incurvada quando jovem e pode apresentar fragmentos pálidos de véu.",
+      "hymenium": "As lâminas são apertadas, adnatas, e de creme a amarelo-pálido quando jovens, tornando-se pardo-canela ferrugíneo com a idade.",
+      "stipe": "O pé tem 3–9 cm de comprimento e 0,6–1,2 cm de espessura. É amarelo, mais pálido e liso acima de uma zona anelar algodoada pouco marcada, com escamas pardas recurvadas por baixo, e torna-se mais escuro, pardo-ferrugíneo, para a base. Não é mucilaginoso como o chapéu. O próprio anel é evanescente e pode desaparecer sem deixar rasto.",
+      "flesh": "A carne é firme e amarelo-pálida, e pode tornar-se pardo-ferrugínea na base do pé. O sabor é amargo, e o odor não é distintivo.",
+      "sporePrint": "A esporada é pardo-avermelhada. Os esporos medem 6,5–10 × 4–6 µm, são elipsoidais, lisos e têm um poro germinativo distinto.",
+      "habitat": "Cresce em tufos em cepos, ramos caídos grossos e troncos mortos ou moribundos de folhosas, mais frequentemente a faia, por vezes bem acima do solo. Frutifica de setembro a dezembro.",
+      "uses": "É não comestível. First Nature regista um sabor bastante amargo e afirma que as foliotas não são de modo algum comestíveis. Outras fontes europeias tratam-na habitualmente como não comestível, embora a página tipificada de nahuby.sk, na mesma página cujo título é não comestível, também a chame comestível de sabor apenas inferior. Aqui é tratada como não comestível.",
+      "confusion": "Pholiota squarrosa tem um chapéu seco, de palha pálida, densamente coberto de escamas erectas e cerdosas, e não é viscosa. Pholiota adiposa e Pholiota limonella são foliotas amarelas viscosas semelhantes e muitas vezes não se podem separar desta espécie sem um microscópio.",
+      "notes": "O chapéu viscoso de um amarelo-dourado vivo com escamas pardo-ferrugíneas achatadas, a zona anelar algodoada evanescente num pé amarelo mais seco e escamoso, e o crescimento em tufos sobre troncos de folhosas são os caracteres de campo mais úteis.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O foliotă cespitoasă, lignicolă, de pe trunchiuri moarte și vii, cioate și ramuri căzute de foioase, cel mai adesea fag. Pălăria este de un galben-auriu viu până la fulviu-portocaliu sau brun-ruginos, vâscoasă până la mucilaginoasă, și poartă solzi brun-ruginoși risipiți, aplatizați și triunghiulari, cei mai deși la centru, pe care ploaia îi poate spăla. Lamelele dese sunt crem până la galben-pal la tinerețe și devin brun-scorțișoriu ruginos pe măsură ce sporii se coc. Piciorul este galben, mai pal și mai neted deasupra unei zone inelare bumbăcoase slabe, și are dedesubt solzi bruni recurbați; este mai uscat decât pălăria și devine brun-ruginos spre bază. Carpoarele cresc adesea în smocuri dese, uneori bine deasupra solului.",
+      "cap": "Pălăria are 5–15 cm în diametru. Este convexă până la larg umbonată, apoi se aplatizează, de un galben-auriu viu până la fulviu-portocaliu sau brun-ruginos, vâscoasă până la mucilaginoasă, și împodobită cu solzi brun-ruginoși mai închiși, risipiți, aplatizați și triunghiulari, concentrați spre centru, pe care ploaia îi poate spăla. Marginea este incurbată la tinerețe și poate purta fragmente palide de văl.",
+      "hymenium": "Lamelele sunt dese, adnate, și crem până la galben-pal la tinerețe, devenind brun-scorțișoriu ruginos cu vârsta.",
+      "stipe": "Piciorul are 3–9 cm lungime și 0,6–1,2 cm grosime. Este galben, mai pal și mai neted deasupra unei zone inelare bumbăcoase slabe, cu solzi bruni recurbați dedesubt, și devine mai închis, brun-ruginos, spre bază. Nu este mucilaginos ca pălăria. Inelul însuși este evanescent și poate dispărea fără urmă.",
+      "flesh": "Carnea este fermă și galben-pală, și poate deveni brun-ruginie la baza piciorului. Gustul este amar, iar mirosul nu este distinctiv.",
+      "sporePrint": "Sporata este brun-roșiatică. Sporii măsoară 6,5–10 × 4–6 µm, sunt elipsoidali, netezi și au un por germinativ distinct.",
+      "habitat": "Crește în smocuri pe cioate, ramuri căzute groase și trunchiuri moarte sau muribunde de foioase, cel mai adesea fag, uneori bine deasupra solului. Fructifică din septembrie până în decembrie.",
+      "uses": "Este necomestibilă. First Nature consemnează un gust destul de amar și afirmă că foliotele nu sunt deloc comestibile. Alte surse europene o tratează de obicei ca necomestibilă, deși pagina tipificată de pe nahuby.sk, pe aceeași pagină al cărei titlu este necomestibilă, o numește și comestibilă de gust numai inferior. Aici este tratată ca necomestibilă.",
+      "confusion": "Pholiota squarrosa are o pălărie uscată, de un pai pal, dens acoperită cu solzi erecți și țepoși, și nu este vâscoasă. Pholiota adiposa și Pholiota limonella sunt foliote galbene vâscoase asemănătoare și adesea nu pot fi despărțite de această specie fără microscop.",
+      "notes": "Pălăria vâscoasă de un galben-auriu viu cu solzi brun-ruginoși aplatizați, zona inelară bumbăcoasă evanescentă pe un picior galben mai uscat și solzos, și creșterea în smocuri pe trunchiuri de foioase sunt cele mai utile caractere de teren.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Пучковая, дереворазрушающая чешуйчатка на живых и мёртвых стволах, пнях и упавших ветвях лиственных деревьев, чаще всего бука. Шляпка ярко-золотисто-жёлтая до оранжево-палевой или ржаво-коричневой, клейкая до слизистой, и несёт рассеянные, прижатые, треугольные ржаво-коричневые чешуйки, самые густые в центре, которые дождь может смыть. Частые пластинки в молодости кремовые до бледно-жёлтых и по мере созревания спор становятся ржаво-коричными. Ножка жёлтая, бледнее и глаже над слабой ватной кольцевой зоной, а ниже с отогнутыми назад коричневыми чешуйками; она суше шляпки и к основанию ржавеет. Плодовые тела часто растут густыми пучками, иногда высоко над землёй.",
+      "cap": "Шляпка 5–15 см в поперечнике. Она выпуклая до широко-бугорчатой, позднее уплощается, ярко-золотисто-жёлтая до оранжево-палевой или ржаво-коричневой, клейкая до слизистой, и украшена рассеянными, прижатыми, треугольными более тёмными ржаво-коричневыми чешуйками, сосредоточенными к центру, которые дождь может смыть. Край в молодости подвёрнут и может нести бледные остатки покрывала.",
+      "hymenium": "Пластинки частые, приросшие и в молодости кремовые до бледно-жёлтых, с возрастом ржаво-коричные.",
+      "stipe": "Ножка 3–9 см длиной и 0,6–1,2 см толщиной. Она жёлтая, бледнее и глаже над слабой ватной кольцевой зоной, ниже с отогнутыми назад коричневыми чешуйками, и к основанию становится темнее, ржаво-коричневой. Она не слизистая, как шляпка. Само кольцо быстро исчезает и может пропасть бесследно.",
+      "flesh": "Мякоть плотная и бледно-жёлтая и в основании ножки может стать ржаво-коричневой. Вкус горький, запах невыразительный.",
+      "sporePrint": "Споровый порошок красновато-коричневый. Споры 6,5–10 × 4–6 µm, эллипсоидальные, гладкие, с отчётливой ростковой порой.",
+      "habitat": "Растёт пучками на пнях, толстых упавших ветвях и мёртвых или умирающих стволах лиственных деревьев, чаще всего бука, иногда высоко над землёй. Плодоносит с сентября по декабрь.",
+      "uses": "Она несъедобна. First Nature отмечает довольно горький вкус и пишет, что чешуйчатки определённо несъедобны. Другие европейские источники обычно считают её несъедобной, хотя типифицированная страница nahuby.sk на той же странице, заголовок которой — несъедобна, также называет её съедобной лишь посредственного вкуса. Здесь она рассматривается как несъедобная.",
+      "confusion": "Pholiota squarrosa имеет сухую, бледно-соломенную шляпку, густо покрытую торчащими, щетинистыми чешуйками, и не слизистая. Pholiota adiposa и Pholiota limonella — сходные слизистые жёлтые чешуйчатки, и их часто нельзя отличить от этого вида без микроскопа.",
+      "notes": "Слизистая ярко-золотисто-жёлтая шляпка с прижатыми ржаво-коричневыми чешуйками, быстро исчезающая ватная кольцевая зона на более сухой, чешуйчатой жёлтой ножке и пучковой рост на стволах лиственных деревьев — наиболее полезные полевые признаки.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "чешуйчатка золотистая"
+    },
+    "sk": {
+      "description": "Trsnatá, drevo rozkladajúca šupinovka živých aj odumretých kmeňov, pňov a padnutých konárov listnáčov, najčastejšie buka. Klobúk je jasne zlatisto žltý až oranžovo plavý alebo hrdzavohnedý, lepkavý až slizký, a nesie roztrúsené, pritisnuté, trojuholníkovité hrdzavohnedé šupiny, ktoré sú najhustejšie v strede a dážď ich zvyčajne zmýva. Husté lupene sú v mladosti krémové až bledožlté a so zretím výtrusov prechádzajú do hrdzavo škoricovohnedej. Hlúbik je žltý, nad nevýraznou vatovitou prsteňovou zónou bledší a hladší, pod ňou s nazad ohnutými hnedými šupinami; je suchší ako klobúk a k báze hrdzavohnedne. Plodnice často rastú v hustých trsoch, niekedy vysoko nad zemou.",
+      "cap": "Klobúk meria 5–15 cm v priemere. Je vypuklý až široko hrboľatý, neskôr sa splošťuje, jasne zlatisto žltý až oranžovo plavý alebo hrdzavohnedý, lepkavý až slizký, a je ozdobený roztrúsenými, pritisnutými, trojuholníkovitými tmavšie hrdzavohnedými šupinami, ktoré sú sústredené k stredu a dážď ich zvyčajne zmýva. Okraj je v mladosti podvinutý a môže niesť bledé zvyšky vela.",
+      "hymenium": "Lupene sú husté, pripojené a v mladosti krémové až bledožlté, vek ich farví hrdzavo škoricovohnedo.",
+      "stipe": "Hlúbik je 3–9 cm dlhý a 0,6–1,2 cm hrubý. Je žltý, nad nevýraznou vatovitou prsteňovou zónou bledší a hladší, pod ňou s nazad ohnutými hnedými šupinami, a k báze tmavšie hrdzavohnedne. Nie je slizký ako klobúk. Samotný prsteň je prchavý a môže bez stopy zmiznúť.",
+      "flesh": "Dužina je pevná a bledožltá a v báze hlúbika môže hrdzavohnednúť. Chuť je horká a vôňa nie je výrazná.",
+      "sporePrint": "Výtrusný prach je červenohnedý. Výtrusy merajú 6,5–10 × 4–6 µm, sú elipsoidné, hladké a majú zreteľný klíčny pór.",
+      "habitat": "Rastie v trsoch na pňoch, hrubých padnutých konároch a odumretých alebo odumierajúcich kmeňoch listnáčov, najčastejšie buka, niekedy vysoko nad zemou. Plodnice sa objavujú od septembra do decembra.",
+      "uses": "Je nejedlá. First Nature uvádza skôr horkú chuť a píše, že šupinovky rozhodne nie sú jedlé. Iné európske zdroje ju zvyčajne považujú za nejedlú, hoci typifikovaná stránka nahuby.sk na tom istom mieste, ktorého nadpis je nejedlá, zároveň uvádza, že je jedlá len podradnej chuti. Tu ju považujeme za nejedlú.",
+      "confusion": "Pholiota squarrosa má suchý, bledo slamený klobúk husto pokrytý odstávajúcimi, štetinovitými šupinami a nie je slizká. Pholiota adiposa a Pholiota limonella sú podobné slizké žlté šupinovky a od tohto druhu ich často nemožno oddeliť bez mikroskopu.",
+      "notes": "Slizký, jasne zlatisto žltý klobúk s pritisnutými hrdzavohnedými šupinami, prchavá vatovitá prsteňová zóna na suchšom, šupinatom žltom hlúbiku a trsnatý rast na kmeňoch listnáčov sú najužitočnejšie terénne znaky.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Pholiota-aurivella/supinovka-zlatozavojova/supinovka-zlatozavojna/ID726",
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "šupinovka zlatozávojová"
+    },
+    "sl": {
+      "description": "Šopasta, les razkrajajoča luskarka živih in odmrlih debel, štorov in padlih vej listavcev, najpogosteje bukve. Klobuk je svetlo zlato rumen do oranžno rumenorjav ali rjasto rjav, lepljiv do sluzast, in nosi raztresene, pritisnjene, trikotne rjasto rjave luske, ki so najgostejše na sredini in jih dež lahko spere. Goste lističe so v mladosti kremaste do bledo rumene in z zorenjem trosov preidejo v rjasto cimetovo rjavo. Bet je rumen, nad slabo, vatasto obročkasto cono bledši in bolj gladek, pod njo z nazaj zavihani rjavimi luskami; je bolj suh kot klobuk in proti dnišču rjasto porjavi. Trosnjaki pogosto rastejo v gostih šopih, včasih visoko nad tlemi.",
+      "cap": "Klobuk meri 5–15 cm premera. Je izbočen do široko grbast, pozneje se splošči, svetlo zlato rumen do oranžno rumenorjav ali rjasto rjav, lepljiv do sluzast, in okrašen z raztresenimi, pritisnjenimi, trikotnimi temneje rjasto rjavimi luskami, zbranimi proti sredini, ki jih dež lahko spere. Rob je v mladosti podvihan in lahko nosi blede ostanke ovojnice.",
+      "hymenium": "Lističi so gosti, priraščeni in v mladosti kremasti do bledo rumeni, s starostjo rjasto cimetovo rjavi.",
+      "stipe": "Bet je 3–9 cm dolg in 0,6–1,2 cm debel. Je rumen, nad slabo, vatasto obročkasto cono bledši in bolj gladek, pod njo z nazaj zavihani rjavimi luskami, in proti dnišču temneje rjasto porjavi. Ni sluzast kot klobuk. Sam obroček je minevajoč in lahko izgine brez sledu.",
+      "flesh": "Meso je čvrsto in bledo rumeno ter lahko v dnišču beta rjasto porjavi. Okus je grenek, vonj pa ni izrazit.",
+      "sporePrint": "Trosni prah je rdečkasto rjav. Trosi merijo 6,5–10 × 4–6 µm, so elipsoidni, gladki in imajo izrazit kalilni por.",
+      "habitat": "Raste v šopih na štorih, debelih padlih vejah ter odmrlih ali odmirajočih deblih listavcev, najpogosteje bukve, včasih visoko nad tlemi. Trosnjaki se pojavljajo od septembra do decembra.",
+      "uses": "Ni užitna. First Nature navaja precej grenek okus in pravi, da luskarke zagotovo niso užitne. Drugi evropski viri jo običajno obravnavajo kot neužitno, čeprav typificirana stran nahuby.sk na isti strani, katere naslov je neužitna, navaja tudi, da je užitna le podrejenega okusa. Tukaj jo obravnavamo kot neužitno.",
+      "confusion": "Pholiota squarrosa ima suh, bledo slamnat klobuk, gosto pokrit s štrlečimi, ščetinastimi luskami, in ni sluzasta. Pholiota adiposa in Pholiota limonella sta podobni sluzasti rumeni luskarki in ju od te vrste pogosto ni mogoče ločiti brez mikroskopa.",
+      "notes": "Sluzast, svetlo zlato rumen klobuk s pritisnjenimi rjasto rjavimi luskami, minevajoča vatasta obročkasta cona na sušjem, luskinastem rumenem betu in šopasta rast na deblih listavcev so najkoristnejši terenski znaki.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sr": {
+      "description": "Чупава, дрво-разграђујућа љускача живих и одумрлих стабала, пањева и палог грања лишћара, најчешће букве. Шешир је јарко златножут до наранџасто-риђ или рђастосмеђ, лепљив до слузав, и носи разбацане, приљубљене, троугаоне рђастосмеђе љуске, најгушће у средини, које киша може да спира. Густи листићи су у младости кремасти до бледожути и сазревањем спора прелазе у рђасто циметастосмеђу. Дршка је жута, изнад слабе, памучасте прстенасте зоне блеђа и глађа, испод ње са уназад савијеним смеђим љускама; сувља је од шешира и према дну рђастосмеђе. Плодна тела често расту у густим групама, понекад високо изнад тла.",
+      "cap": "Шешир је 5–15 cm широк. Испрва је испупчен до широко испупчен са грбом, касније се спљошти, јарко златножут до наранџасто-риђ или рђастосмеђ, лепљив до слузав, и украшен разбацаним, приљубљеним, троугаоним тамније рђастосмеђим љускама, сакупљеним према средини, које киша може да спира. Руб је у младости подвијен и може да носи бледе остатке вела.",
+      "hymenium": "Листићи су густи, причвршћени и у младости кремасти до бледожути, са старошћу рђасто циметастосмеђи.",
+      "stipe": "Дршка је 3–9 cm дуга и 0,6–1,2 cm дебела. Жута је, изнад слабе, памучасте прстенасте зоне блеђа и глађа, испод ње са уназад савијеним смеђим љускама, и према дну тамније рђастосмеђе. Није слузава као шешир. Сам прстен је пролазан и може да нестане без трага.",
+      "flesh": "Месо је чврсто и бледожуто и у дну дршке може да рђастосмеђи. Укус је горак, а мирис није изражен.",
+      "sporePrint": "Отисак спора је црвенкасто смеђ. Споре су 6,5–10 × 4–6 µm, елипсоидне, глатке и имају изразит клијални порус.",
+      "habitat": "Расте у групама на пањевима, дебелом палом грању и одумрлим или одмирућим стаблима лишћара, најчешће букве, понекад високо изнад тла. Плодна тела се појављују од септембра до децембра.",
+      "uses": "Није јестива. First Nature бележи прилично горак укус и каже да љускаче свакако нису јестиве. Други европски извори је обично третирају као нејестиву, иако typificirana страница nahuby.sk на истој страници чији је наслов нејестива такође наводи да је јестива само подређеног укуса. Овде се третира као нејестива.",
+      "confusion": "Pholiota squarrosa има сув, бледо сламнати шешир густо прекривен усправним, чекињастим љускама и није слузава. Pholiota adiposa и Pholiota limonella сличне су слузаве жуте љускаче и често се од ове врсте не могу одвојити без микроскопа.",
+      "notes": "Слузави, јарко златножути шешир са приљубљеним рђастосмеђим љускама, пролазна памучаста прстенаста зона на сувљој, љускавој жутој дршци и раст у групама на стаблима лишћара најкориснија су теренска обележја.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En tuvad, vednedbrytande tofsskivling på döda och levande stammar, stubbar och fallna grenar av lövträd, oftast bok. Hatten är klart guldgul till orangegul eller rostbrun, klibbig till slemmig, och bär strödda, tilltryckta, trekantiga rostbruna fjäll som är tätast i mitten och kan sköljas bort av regn. De täta skivorna är unga gräddfärgade till blekgula och blir rostigt kanelbruna när sporerna mognar. Foten är gul, blekare och slätare ovanför en svag, vaddlik ringzon, och har nedanför bakåtböjda bruna fjäll; den är torrare än hatten och blir rostbrun mot basen. Fruktkropparna växer ofta i täta tuvor, ibland högt ovan marken.",
+      "cap": "Hatten är 5–15 cm bred. Den är välvd till brett puckelig, senare utbredd, klart guldgul till orangegul eller rostbrun, klibbig till slemmig, och prydd med strödda, tilltryckta, trekantiga mörkare rostbruna fjäll som är koncentrerade mot mitten och kan sköljas bort av regn. Randen är ung invikt och kan bära bleka slöjrester.",
+      "hymenium": "Skivorna är täta, vidväxta och unga gräddfärgade till blekgula, med åldern rostigt kanelbruna.",
+      "stipe": "Foten är 3–9 cm lång och 0,6–1,2 cm tjock. Den är gul, blekare och slätare ovanför en svag, vaddlik ringzon, med bakåtböjda bruna fjäll nedanför, och blir mörkare rostbrun mot basen. Den är inte slemmig som hatten. Själva ringen är förgänglig och kan försvinna utan spår.",
+      "flesh": "Köttet är fast och blekgult och kan bli rostbrunt i fotens bas. Smaken är bitter, och lukten är inte karakteristisk.",
+      "sporePrint": "Sporavtrycket är rödbrunaktigt. Sporerna mäter 6,5–10 × 4–6 µm, är ellipsoida, släta och har en tydlig groddpor.",
+      "habitat": "Den växer i tuvor på stubbar, tjocka fallna grenar och döda eller döende stammar av lövträd, oftast bok, ibland högt ovan marken. Den fruktifierar från september till december.",
+      "uses": "Den är oätlig. First Nature noterar en ganska bitter smak och skriver att tofsskivlingar definitivt inte är ätliga. Andra europeiska källor behandlar den vanligen som oätlig, även om den typifierade sidan på nahuby.sk på samma sida vars rubrik är oätlig också kallar den ätlig av endast underlägsen smak. Här behandlas den som oätlig.",
+      "confusion": "Pholiota squarrosa har en torr, blekt halmfärgad hatt tätt täckt av upprätta, borstiga fjäll och är inte slemmig. Pholiota adiposa och Pholiota limonella är liknande slemmiga gula tofsskivlingar och kan ofta inte skiljas från denna art utan mikroskop.",
+      "notes": "Den slemmiga, klart guldgula hatten med tilltryckta rostbruna fjäll, den förgängliga vaddlika ringzonen på en torrare, fjällig gul fot och den tuvade växten på lövträdsstammar är de mest hjälpsamma fältkaraktärerna.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "tr": {
+      "description": "Ölü ve canlı yapraklı ağaç gövdelerinde, kütüklerde ve düşmüş dallarda, en sık kayında, demetler halinde büyüyen odun çürüten pullu bir mantar. Şapka parlak altın sarısından turuncu-saman rengine veya pas kahverengine kadar değişir, yapışkan veya sümüksüdür ve ortadan en sık, yağmurla yıkanabilen dağınık, basık, üçgen pas kahverengi pullar taşır. Sık lameller gençken kremden soluk sarıya kadardır ve sporlar olgunlaştıkça paslı tarçın kahverengine döner. Sap sarıdır, zayıf pamuğumsu bir halka kuşağının üzerinde daha soluk ve daha düzgündür, altında geriye kıvrık kahverengi pullar vardır; şapkadan daha kurudur ve tabana doğru pas kahverengine döner. Meyve gövdeleri sık demetler halinde, bazen yerden oldukça yüksekte büyür.",
+      "cap": "Şapka 5–15 cm genişliğindedir. Dışbükeyden genişçe umbonata kadardır, sonra yassılaşır, parlak altın sarısından turuncu-saman rengine veya pas kahverengine kadardır, yapışkan veya sümüksüdür ve ortaya toplanmış, yağmurla yıkanabilen dağınık, basık, üçgen daha koyu pas kahverengi pullarla bezemelidir. Kenar gençken içe kıvrıktır ve soluk örtü kalıntıları taşıyabilir.",
+      "hymenium": "Lameller sıktır, sapla birleşiktir ve gençken kremden soluk sarıya kadardır, yaşlandıkça paslı tarçın kahverengine döner.",
+      "stipe": "Sap 3–9 cm uzunluğunda ve 0,6–1,2 cm kalınlığındadır. Sarıdır, zayıf pamuğumsu bir halka kuşağının üzerinde daha soluk ve daha düzgündür, altında geriye kıvrık kahverengi pullar vardır ve tabana doğru daha koyu pas kahverengine döner. Şapka gibi sümüksü değildir. Halkanın kendisi geçicidir ve iz bırakmadan kaybolabilir.",
+      "flesh": "Et sıkı ve soluk sarıdır ve sap tabanında pas kahverengine dönebilir. Tat acıdır ve koku belirgin değildir.",
+      "sporePrint": "Spor izi kırmızımsı kahverengidir. Sporlar 6,5–10 × 4–6 µm olup elipsoidal, pürüzsüzdür ve belirgin bir çimlenme poru vardır.",
+      "habitat": "Kütüklerde, kalın düşmüş dallarda ve ölü veya ölmekte olan yapraklı ağaç gövdelerinde, en sık kayında, demetler halinde büyür, bazen yerden oldukça yüksekte. Eylül’den Aralık’a kadar meyve verir.",
+      "uses": "Yenmez. First Nature oldukça acı bir tat kaydeder ve pullu mantarların kesinlikle yenilir olmadığını söyler. Diğer Avrupa kaynakları onu genellikle yenmez kabul eder, ancak tipikleştirilmiş nahuby.sk sayfası, başlığı yenmez olan aynı sayfada onu yalnızca düşük tatlı yenir olarak da adlandırır. Burada yenmez olarak ele alınır.",
+      "confusion": "Pholiota squarrosa kuru, soluk saman rengi bir şapkaya sahiptir, dik, kılçıklı pullarla sıkça örtülüdür ve sümüksü değildir. Pholiota adiposa ve Pholiota limonella benzer sümüksü sarı pullu mantarlardır ve bu türden genellikle mikroskopsuz ayrılamaz.",
+      "notes": "Basık pas kahverengi pullu sümüksü parlak altın sarısı şapka, daha kuru pullu sarı sap üzerindeki geçici pamuğumsu halka kuşağı ve yapraklı ağaç gövdelerinde demet halinde büyüme en yararlı arazi karakterleridir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Пучкова, дереворуйнівна лускатка на живих і мертвих стовбурах, пнях і опалих гілках листяних дерев, найчастіше бука. Шапинка яскраво золотисто-жовта до помаранчево-полової або іржаво-коричневої, липка до слизової, і несе розсіяні, притиснуті, трикутні іржаво-коричневі лусочки, найгустіші в центрі, які дощ може змити. Густі пластинки в молодості кремові до блідо-жовтих і зі дозріванням спор стають іржаво коричними. Ніжка жовта, блідіша і гладкіша над слабкою ватною кільцевою зоною, а нижче з відігнутими назад коричневими лусочками; вона сухіша за шапинку і до основи іржавіє. Плодові тіла часто ростуть густими пучками, іноді високо над землею.",
+      "cap": "Шапинка 5–15 см у поперечнику. Вона опукла до широко-горбкуватої, пізніше сплощується, яскраво золотисто-жовта до помаранчево-полової або іржаво-коричневої, липка до слизової, і прикрашена розсіяними, притиснутими, трикутними темнішими іржаво-коричневими лусочками, зосередженими до центру, які дощ може змити. Край у молодості підгорнений і може нести бліді залишки покривала.",
+      "hymenium": "Пластинки густі, прирослі й у молодості кремові до блідо-жовтих, з віком іржаво коричні.",
+      "stipe": "Ніжка 3–9 см завдовжки і 0,6–1,2 см завтовшки. Вона жовта, блідіша і гладкіша над слабкою ватною кільцевою зоною, нижче з відігнутими назад коричневими лусочками, і до основи стає темнішою, іржаво-коричневою. Вона не слизова, як шапинка. Саме кільце швидко зникає і може пропасти без сліду.",
+      "flesh": "М’якуш щільний і блідо-жовтий і в основі ніжки може стати іржаво-коричневим. Смак гіркий, запах невиразний.",
+      "sporePrint": "Споровий порошок червонувато-коричневий. Спори 6,5–10 × 4–6 µm, еліпсоїдальні, гладкі, з виразною ростковою порою.",
+      "habitat": "Росте пучками на пнях, товстих опалих гілках і мертвих або відмираючих стовбурах листяних дерев, найчастіше бука, іноді високо над землею. Плодоносить із вересня до грудня.",
+      "uses": "Вона неїстівна. First Nature зазначає досить гіркий смак і пише, що лускатки безумовно неїстівні. Інші європейські джерела зазвичай вважають її неїстівною, хоча типіфікована сторінка nahuby.sk на тій самій сторінці, заголовок якої — неїстівна, також називає її їстівною лише посереднього смаку. Тут її розглядають як неїстівну.",
+      "confusion": "Pholiota squarrosa має суху, блідо-солом’яну шапинку, густо вкриту стирчастими, щетинистими лусочками, і не слизова. Pholiota adiposa і Pholiota limonella — подібні слизові жовті лускатки, і їх часто не можна відрізнити від цього виду без мікроскопа.",
+      "notes": "Слизова яскраво золотисто-жовта шапинка з притиснутими іржаво-коричневими лусочками, швидко зникаюча ватна кільцева зона на сухішій, лускатій жовтій ніжці та пучковий ріст на стовбурах листяних дерев — найкорисніші польові ознаки.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames"
+      ],
+      "label": "лускатка золотиста"
+    },
+    "zh": {
+      "description": "丛生于阔叶树活立木与枯立木、树桩和倒枝上、尤以山毛榉为常见的木材腐朽鳞伞。菌盖鲜亮金黄色至橙黄褐色或锈褐色，黏至黏滑，具散生、扁平、三角形的锈褐色鳞片，中央最密，可被雨水冲掉。密集的菌褶幼时奶油色至浅黄色，随孢子成熟转为锈肉桂褐色。菌柄黄色，在微弱棉絮状菌环带上方较浅较光滑，下方具后弯的褐色鳞片；比菌盖更干，近基部锈褐色。子实体常成密丛，有时远高于地面。",
+      "cap": "菌盖直径5–15 cm。初凸出至宽脐凸，后变平，鲜亮金黄色至橙黄褐色或锈褐色，黏至黏滑，饰以散生、扁平、三角形、较深的锈褐色鳞片，向中央集中，可被雨水冲掉。边缘幼时内卷，可残留浅色菌幕碎片。",
+      "hymenium": "菌褶密集、贴生，幼时奶油色至浅黄色，老后呈锈肉桂褐色。",
+      "stipe": "菌柄长3–9 cm，粗0.6–1.2 cm。黄色，在微弱棉絮状菌环带上方较浅较光滑，下方具后弯褐色鳞片，近基部更深、锈褐色。不像菌盖那样黏滑。菌环本身易消失，可无痕迹地脱落。",
+      "flesh": "菌肉坚实、浅黄色，在菌柄基部可变为锈褐色。味苦，气味不明显。",
+      "sporePrint": "孢子印红褐色。孢子6.5–10 × 4–6 µm，椭圆形，平滑，具明显芽孔。",
+      "habitat": "丛生于阔叶树树桩、粗倒枝以及枯死或濒死的树干上，尤以山毛榉为常见，有时远高于地面。子实体于九月至十二月出现。",
+      "uses": "不可食用。First Nature记载味道相当苦，并称鳞伞类绝不可食。其他欧洲来源通常视为不可食用，尽管标题为不可食用的已核实 nahuby.sk 同一页面也称之为仅风味较差的可食用。此处按不可食用处理。",
+      "confusion": "Pholiota squarrosa 菌盖干燥、呈浅稻草色，密被直立刚毛状鳞片，不黏滑。Pholiota adiposa 与 Pholiota limonella 是相似的黏滑黄色鳞伞，常需显微镜才能与本种分开。",
+      "notes": "具扁平锈褐色鳞片的黏滑鲜亮金黄色菌盖、较干而带鳞的黄色菌柄上易消失的棉絮状菌环带，以及在阔叶树树干上丛生，是最有用的野外特征。",
+      "names": [
+        "金毛鳞伞",
+        "金毛环锈伞"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2534102/vernacularNames",
+        "https://www.wikidata.org/wiki/Q919327"
+      ],
+      "label": "金毛鱗傘"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus aurivellus",
+      "author": "Batsch",
+      "year": 1783,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Dryophila aurivella",
+      "author": "(Batsch) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hypodendrum aurivellum",
+      "author": "(Batsch) Overh.",
+      "year": 1932,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Pholiota filamentosa",
+      "author": "(Schaeff.) Fr.",
+      "year": 1874,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Agaricus ceriferus",
+      "author": "P. Karst.",
+      "year": 1876,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Pholiota cerifera",
+      "author": "(P. Karst.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Pholiota lilacifolia",
+      "author": "P.D. Orton",
+      "year": 1977,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 272,
+  "citation": "Führ. Pilzk. (Zerbst): 83 (1871)"
+},
+{
+  "name": "Psilocybe semilanceata",
+  "author": "(Fr.) P. Kumm.",
+  "family": "Hymenogastraceae",
+  "genus": "Psilocybe",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Hymenogastraceae",
+    "Psilocybe"
+  ],
+  "summary": [
+    "Agaricales",
+    "Hymenogastraceae",
+    "Psilocybe"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "grass"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 0.5,
+  "capTo": 2.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.3,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "lysohlávka kopinatá",
+    "da": "Spids nøgenhat",
+    "de": "Spitzkegeliger Kahlkopf",
+    "en": "Liberty Cap",
+    "et": "terav paljak",
+    "fa": "کلاهک آزادی",
+    "fi": "suippumadonlakki",
+    "fr": "Psilocybe lancéolé",
+    "hu": "Hegyes badargomba",
+    "ja": "リバティーキャップ",
+    "lt": "Smailiakepurė glotniagalvė",
+    "lv": "Smailā kailgalve",
+    "nl": "puntig kaalkopje",
+    "no": "spiss fleinsopp",
+    "pl": "łysiczka lancetowata",
+    "ru": "Псилоцибе полуланцетовидная",
+    "sk": "holohlavec končistý",
+    "sl": "zašiljena gologlavka",
+    "sv": "toppslätskivling",
+    "uk": "Псилоциба напівланцетовидна",
+    "zh": "半裸盖菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [
+      "Magic Mushroom"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/psilocybe-semilanceata.php",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=232492",
+      "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=232492",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=454300",
+      "https://www.indexfungorum.org/Names/genusrecord.asp?RecordId=18418",
+      "https://www.nahuby.sk/atlas-hub/Psilocybe-semilanceata/holohlavec-koncisty/lysohlavka-kopinata/ID115",
+      "https://www.myko.cz/myko-atlas/Psilocybe-semilanceata/",
+      "https://api.gbif.org/v1/species/5242507",
+      "https://www.inaturalist.org/taxa/54025",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://botany.cz/cs/psilocybe-semilanceata/",
+      "https://api.gbif.org/v1/species/5242507/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Psilocybe-semilanceata/",
+      "https://www.nahuby.sk/atlas-hub/Psilocybe-semilanceata/holohlavec-koncisty/lysohlavka-kopinata/ID115",
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "es": [],
+    "et": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359"
+    ],
+    "fa": [
+      "https://www.wikidata.org/wiki/Q503359"
+    ],
+    "fi": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.wikidata.org/wiki/Q503359"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "lv": [
+      "https://www.wikidata.org/wiki/Q503359"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Psilocybe-semilanceata/holohlavec-koncisty/lysohlavka-kopinata/ID115",
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://botany.cz/cs/psilocybe-semilanceata/"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/5242507/vernacularNames",
+      "https://www.wikidata.org/wiki/Q503359",
+      "https://www.inaturalist.org/taxa/54025"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.wikidata.org/wiki/Q503359"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q503359"
+    ]
+  },
+  "added": "2026-11-30",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_1.webp",
+      "author": "Marco",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/763256819/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_2.webp",
+      "author": "ionafraser",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/458132822/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_3.webp",
+      "author": "Colibri",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/455670550/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_4.webp",
+      "author": "Rosie",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/761381779/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_5.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/754245907/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Psilocybe semilanceata.jpeg (JPEG image data, 896×1200 RGB, Exif orientation upper-left, 176029 bytes, mtime 2026-11-30 08:21 CST). Copied via CopyToBox to plate/supplied_original.jpg. SHA-256 134cb2eeaaea3be44fffa69a0241e562ae0f88f5f9d2400ed4e2597923bd88dd. No regeneration or repainting. Official colour-weighted multiply on official background.webp with default trim=48 (typified Gemini right margin 205 px, safely clear of a 48 px trim). Anatomy accepted after the official 1600 multiply: a grassland tuft of liberty caps with pointed nipple-like umbos; hygrophanous moist dark and dry pale caps; side views of long wavy stems; a longitudinal section showing thin flesh and bluish-green staining at the stem base; and an underside with dark gills. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and clearly inset in the lower right after the 48 px trim. artScale 2.0 (2× upscale softness disclosed). paperPixelFraction 0.7203. clippedPixelFraction 0.00011197916666666667. @1600 SHA-256 63cf73eb1d9719bd8916ac3cb881b4f52d97eef6e55591b95770edace0f693c9; @400 SHA-256 e8bb5ec1aa7c3734112877bbb9be2db194da86dbd3bf690882ae6e2fb274224e."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_1.webp",
+      "author": "Marco",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/763256819/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_2.webp",
+      "author": "ionafraser",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458132822/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_3.webp",
+      "author": "Colibri",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455670550/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_4.webp",
+      "author": "Rosie",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/761381779/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Hymenogastraceae/Psilocybe_semilanceata/Psilocybe_semilanceata_5.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/754245907/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صغير في المروج ذو قبعة مخروطية حادة لا تتسطح وتنتهي بحدبة مدببة تشبه الحلمة. عندما تكون رطبة تكون القبعة كستنائية إلى زيتونية بنية، لزجة قليلاً ومخططة بدقة عند الحافة؛ ومع الجفاف تتفتح من المركز نحو الخارج إلى لون كريمي شاحب أو ترابي أو بُفّ. الخياشيم المتزاحمة ملتصقة، في البداية رمادية زيتونية شاحبة ثم بنية أرجوانية إلى سوداء أرجوانية، وغالباً بحافة أفتح. الساق طويلة ونحيلة ومتموجة وليفية، كريمية شاحبة إلى بُفّ، بلا حلقة، وقد تُظهر قرب القاعدة تلويناً أزرق مخضرّاً خافتاً. ينمو في المروج والمراعي غير المسمَّدة، غالباً بين الأعشاب والطحالب، ولا ينمو مباشرة على الروث.",
+      "cap": "القبعة عرضها 0,5–2 cm. هي مخروطية حادة إلى جرسية، أطول قليلاً من عرضها، ولا تتسطح أبداً، ولها حدبة مدببة واضحة. السطح أملس ولزج قليلاً عند الرطوبة، والحافة مخططة. اللون هيغروفاني: كستنائي إلى زيتوني بني عند الرطوبة، وكريمي شاحب أو ترابي أو بُفّ عند الجفاف.",
+      "hymenium": "الخياشيم متزاحمة وملتصقة، رمادية زيتونية شاحبة وهي فتية، وتصبح بنية أرجوانية إلى سوداء أرجوانية مع نضج الأبواغ، وغالباً بحافة أفتح.",
+      "stipe": "الساق طولها 4–10 cm وسُمكها 0,2–0,3 cm. هي نحيلة ومتينة وليفية، عادة متموجة، كريمية شاحبة إلى بُفّ، بلا حلقة. قد تُظهر القاعدة تلويناً أزرق مخضرّاً خافتاً.",
+      "flesh": "اللحم رقيق. الرائحة عفنة أو دقيقية قليلاً. لا ينبغي تذوق هذا النوع: فهو مهلوس، وقد احتاج بعض الناس إلى علاج في المستشفى بعد أكله.",
+      "sporePrint": "طبعة الأبواغ بنية أرجوانية داكنة جداً. الأبواغ 11,5–14,5 × 7–9 µm، إهليلجية وملساء.",
+      "habitat": "ينمو رميّاً في المروج والمراعي غير المسمَّدة، بما في ذلك المنحدرات المرعية الأعلى، وأحياناً في المروج القصيرة ومروج الأراضي المنخفضة. لا ينمو مباشرة على الروث. يثمر في الصيف والخريف.",
+      "uses": "إنه سام. الفطر مهلوس لأنه يحتوي على السيلوسيبين. أكله قد يسبب القيء وألم المعدة والقلق، وفي بعض الحالات الدخول إلى المستشفى. إنه مادة خاضعة للرقابة، وامتلاكه أو بيعه غير قانوني في بلدان كثيرة، بما فيها المملكة المتحدة.",
+      "confusion": "لـ Panaeolina foenisecii قبعة أعرض محدبة بلا حدبة حادة، وهو شائع في المروج القصيرة. لـ Panaeolus papilionaceus وأنواع Panaeolus الأخرى خياشيم سوداء مرقطة، وغالباً ما تنمو على الروث. لـ Pholiotina rugosa خياشيم بنية صدئية وحلقة واضحة؛ وبعض أنواع Pholiotina مميتة. قد يكون لـ Inocybe geophylla وأنواع Inocybe الأخرى قبعة مخروطية ليفية ومتشققة وخياشيم بنية، وبعضها سام بدرجة خطيرة. لأنواع Conocybe خياشيم بنية صدئية. ولأن بعض الفطور الشبيهة مميتة، لا ينبغي أكل هذا النوع أبداً.",
+      "notes": "أوضح الصفات الميدانية هي القبعة المخروطية الحادة التي لا تتسطح أبداً، ذات الحدبة المدببة، والخياشيم السوداء الأرجوانية، والساق الطويلة المتموجة بلا حلقة، والنمو في المروج لا على الروث. والتلوين الأزرق المخضرّ الخافت عند قاعدة الساق، إن وُجد، يساعد أيضاً، لكنه ليس واضحاً دائماً.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка ливадна гъба с остро конична шапка, която не се сплесква и завършва с остър, зърнест пъпчест връх. Във влажно състояние шапката е кестенявикаво кафява до маслиненокафява, леко лепкава и фино набраздена по ръба; при изсъхване избледнява от центъра навън до бледожълтеникаво кремава, охрова или палева. Гъстите пластинки са прираснали, първо бледо маслинено сиви, после пурпурнокафяви до пурпурночерни, често с по-светъл ръб. Пънчето е дълго, тънко, вълнисто и влакнесто, бледо кремаво до палево, без пръстен и близо до основата може да показва слаба синьо-зелена окраска. Расте на ненаторена ливада и пасище, често сред треви и мъхове, и не направо върху тор.",
+      "cap": "Шапката е 0,5–2 cm в диаметър. Тя е остро конична до камбанковидна, малко по-висока, отколкото широка, никога не се сплесква и има отчетлив остър пъпчест връх. Повърхността е гладка и във влажно състояние леко лепкава, ръбът е набразден. Цветът е хигрофанен: във влажно състояние кестенявикаво кафяв до маслиненокафяв, при изсъхване бледо кремав, охров или палев.",
+      "hymenium": "Пластинките са гъсти и прираснали, в младост бледо маслинено сиви, а с узряването на спорите пурпурнокафяви до пурпурночерни, често с по-светъл ръб.",
+      "stipe": "Пънчето е 4–10 cm дълго и 0,2–0,3 cm дебело. То е тънко, жилаво и влакнесто, обикновено вълнисто, бледо кремаво до палево, без пръстен. Основата може да показва слаба синьо-зелена окраска.",
+      "flesh": "Месото е тънко. Миризмата е затхла или леко брашнеста. Този вид не трябва да се опитва на вкус: той е халюциногенен и някои хора след ядене са се нуждаели от болнично лечение.",
+      "sporePrint": "Споровият прах е много тъмно пурпурнокафяв. Спорите са 11,5–14,5 × 7–9 µm, елипсовидни и гладки.",
+      "habitat": "Расте като сапротроф на ненаторена ливада и пасище, включително по по-високи пашувани склонове, а понякога и на тревни площи и в низинни ливади. Не расте направо върху тор. Плодни тела образува през лятото и есента.",
+      "uses": "Той е отровен. Гъбата е халюциногенна, защото съдържа псилоцибин. Яденето може да причини повръщане, стомашна болка, тревожност и в някои случаи хоспитализация. Това е контролирано вещество, а притежаването или продажбата в много страни, включително Обединеното кралство, са незаконни.",
+      "confusion": "Panaeolina foenisecii има по-широка изпъкнала шапка без остър пъпчест връх и е често срещана на тревни площи. Panaeolus papilionaceus и други видове Panaeolus имат петнисти черни пластинки и често растат върху тор. Pholiotina rugosa има ръждивокафяви пластинки и отчетлив пръстен; някои видове Pholiotina са смъртоносно отровни. Inocybe geophylla и други видове Inocybe могат да имат влакнеста, напукана конична шапка и кафяви пластинки, и някои са сериозно отровни. Видовете Conocybe имат ръждивокафяви пластинки. Тъй като някои подобни гъби са смъртоносни, този вид никога не трябва да се яде.",
+      "notes": "Най-полезни полеви белези са остро коничната шапка, която никога не се сплесква, с остър пъпчест връх, пурпурночерните пластинки, дългото вълнисто пънче без пръстен и растежът на ливада, а не върху тор. Слабата синьо-зелена окраска в основата на пънчето, когато е налице, също помага, но не винаги е очевидна.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá luční houba s ostře kuželovitým kloboukem, který se nesplošťuje a končí špičatým, bradavkovitým hrbolkem. Za vlhka je klobouk kaštanově hnědý až olivově hnědý, mírně lepkavý a na okraji jemně rýhovaný; při vysychání bledne od středu směrem ven do bledě krémové, okrové nebo plavé barvy. Husté lupeny jsou připojené, zprvu bledě olivově šedé a později purpurově hnědé až purpurově černé, často se světlejším ostřím. Třeň je dlouhý, tenký, zvlněný a vláknitý, bledě krémový až plavý, bez prstenu a při bázi může být slabě modrozeleně zbarvený. Roste na nehnojené louce a pastvině, často mezi travami a mechem, a neroste přímo na trusu.",
+      "cap": "Klobouk měří 0,5–2 cm v průměru. Je ostře kuželovitý až zvoncovitý, o něco vyšší než široký, nikdy se nesplošťuje a má zřetelný špičatý hrbolek. Povrch je hladký a za vlhka mírně lepkavý, okraj je rýhovaný. Barva je hygrofánní: za vlhka kaštanově hnědá až olivově hnědá, za sucha bledě krémová, okrová nebo plavá.",
+      "hymenium": "Lupeny jsou husté a připojené, v mládí bledě olivově šedé a za zralosti výtrusů purpurově hnědé až purpurově černé, často se světlejším ostřím.",
+      "stipe": "Třeň je 4–10 cm dlouhý a 0,2–0,3 cm tlustý. Je tenký, tuhý a vláknitý, obvykle zvlněný, bledě krémový až plavý, bez prstenu. Báze může být slabě modrozeleně zbarvená.",
+      "flesh": "Dužnina je tenká. Vůně je zatuchlá nebo slabě moučná. Tato houba se nemá ochutnávat: je halucinogenní a někteří lidé po jejím požití potřebovali nemocniční ošetření.",
+      "sporePrint": "Výtrusný prach je velmi tmavě purpurově hnědý. Výtrusy měří 11,5–14,5 × 7–9 µm, jsou elipsoidní a hladké.",
+      "habitat": "Roste jako saprotrof na nehnojené louce a pastvině, včetně vyšších spásaných svahů, a někdy i na trávnících a v nížinných lukách. Neroste přímo na trusu. Plodnice tvoří v létě a na podzim.",
+      "uses": "Je jedovatá. Houba je halucinogenní, protože obsahuje psilocybin. Po požití může vyvolat zvracení, bolest žaludku, úzkost a v některých případech hospitalizaci. Jde o kontrolovanou látku a držení nebo prodej je v mnoha zemích, včetně Spojeného království, nezákonné.",
+      "confusion": "Panaeolina foenisecii má širší, klenutý klobouk bez ostrého hrbolku a je běžná na trávnících. Panaeolus papilionaceus a další druhy rodu Panaeolus mají skvrnité černé lupeny a často rostou na trusu. Pholiotina rugosa má rezavě hnědé lupeny a zřetelný prsten; některé druhy rodu Pholiotina jsou smrtelně jedovaté. Inocybe geophylla a další druhy rodu Inocybe mohou mít vláknitý, rozpukaný kuželovitý klobouk a hnědé lupeny a některé jsou těžce jedovaté. Druhy rodu Conocybe mají rezavě hnědé lupeny. Protože některé podobné houby jsou smrtelně jedovaté, tento druh se nemá jíst.",
+      "notes": "Nejužitečnějšími znaky v terénu jsou ostře kuželovitý klobouk, který se nesplošťuje a má špičatý hrbolek, purpurově černé lupeny, dlouhý zvlněný třeň bez prstenu a růst na louce, nikoli na trusu. Slabé modrozelené zbarvení báze třeně, je-li přítomno, také pomáhá, ale není vždy zřejmé.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Psilocybe-semilanceata/",
+        "https://www.nahuby.sk/atlas-hub/Psilocybe-semilanceata/holohlavec-koncisty/lysohlavka-kopinata/ID115",
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359"
+      ],
+      "label": "lysohlávka kopinatá"
+    },
+    "da": {
+      "description": "En lille græslandssvamp med en skarpt kegleformet hat, der ikke flader ud og ender i en spids, vorteagtig umbo. I fugtig tilstand er hatten kastanje- til olivenbrun, let klæbrig og fint stribet ved randen; når den tørrer, blegner den fra midten udefter til bleg creme, okker eller buff. De tætte lameller er tilhæftede, først blegt olivengrå og senere purpurbrune til purpursorte, ofte med en lysere æg. Stokken er lang, slank, bølget og trådet, blegt creme til buff, uden ring, og kan nær basis vise svag blågrøn anløbning. Den vokser i ugødet græsland og overdrev, ofte blandt græsser og mos, og ikke direkte på gødning.",
+      "cap": "Hatten er 0,5–2 cm bred. Den er skarpt kegleformet til klokkeformet, lidt højere end bred, flader aldrig ud og har en tydelig spids umbo. Overfladen er glat og i fugtig tilstand let klæbrig, randen er stribet. Farven er hygrofan: i fugtig tilstand kastanje- til olivenbrun, tør bleg creme, okker eller buff.",
+      "hymenium": "Lamellerne er tætte og tilhæftede, unge blegt olivengrå og efterhånden som sporerne modnes purpurbrune til purpursorte, ofte med en lysere æg.",
+      "stipe": "Stokken er 4–10 cm lang og 0,2–0,3 cm tyk. Den er slank, seig og trådet, sædvanligvis bølget, blegt creme til buff, uden ring. Basis kan vise svag blågrøn anløbning.",
+      "flesh": "Kødet er tyndt. Lugten er muggen eller let melet. Denne art bør ikke smages: den er hallusinogen, og nogle mennesker har haft behov for hospitalsbehandling efter at have spist den.",
+      "sporePrint": "Sporeaftrykket er meget mørkt purpurbrunt. Sporerne måler 11,5–14,5 × 7–9 µm, er ellipsoide og glatte.",
+      "habitat": "Den vokser som saprotrof i ugødet græsland og overdrev, herunder højere afgræssede skråninger, og findes undertiden på plæner og i lavlandsenge. Den vokser ikke direkte på gødning. Den fruktificerer om sommeren og efteråret.",
+      "uses": "Den er giftig. Svampen er hallusinogen, fordi den indeholder psilocybin. At spise den kan forårsage opkastning, mavesmerter, angst og i nogle tilfælde indlæggelse. Det er et euforiserende stof under kontrol, og besiddelse eller salg er ulovligt i mange lande, herunder Det Forenede Kongerige.",
+      "confusion": "Panaeolina foenisecii har en bredere, hvælvet hat uden skarp umbo og er almindelig på plæner. Panaeolus papilionaceus og andre Panaeolus-arter har plettede sorte lameller og vokser ofte på gødning. Pholiotina rugosa har rustbrune lameller og en tydelig ring; nogle Pholiotina-arter er dødeligt giftige. Inocybe geophylla og andre Inocybe-arter kan have en trådet, revnet kegleformet hat og brune lameller, og flere er alvorligt giftige. Conocybe-arter har rustbrune lameller. Fordi nogle lignende svampe er dødelige, bør denne art aldrig spises.",
+      "notes": "De mest nyttige feltkarakterer er den aldrig udfladende, skarpt kegleformede hat med spids umbo, de purpursorte lameller, den lange bølgede stok uden ring, og vækst i græsland frem for på gødning. Svag blågrøn anløbning ved stokkens basis, når den er til stede, hjælper også, men er ikke altid tydelig.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "Spids nøgenhat"
+    },
+    "de": {
+      "description": "Ein kleiner Wiesenpilz mit scharf kegeligem Hut, der sich nicht verflacht und in einem spitzen, warzenartigen Buckel endet. Feucht ist der Hut kastanien- bis olivbraun, leicht klebrig und am Rand fein gerieft; beim Trocknen bleicht er von der Mitte nach außen zu blass cremefarben, ocker oder buff. Die gedrängten Lamellen sind angewachsen, zuerst blass olivgrau und später purpurbraun bis purpurschwarz, oft mit blasserer Schneide. Der Stiel ist lang, dünn, wellig und faserig, blass creme bis buff, ohne Ring und kann nahe der Basis schwach blaugrün flecken. Er wächst auf ungedüngtem Grasland und Weiden, oft zwischen Gräsern und Moos, und nicht unmittelbar auf Dung.",
+      "cap": "Der Hut ist 0,5–2 cm breit. Er ist scharf kegelig bis glockig, etwas höher als breit, flacht niemals ab und hat einen deutlichen spitzen Buckel. Die Oberfläche ist glatt und feucht leicht klebrig, der Rand ist gerieft. Die Farbe ist hygrophan: feucht kastanien- bis olivbraun, trocken blass creme, ocker oder buff.",
+      "hymenium": "Die Lamellen sind gedrängt und angewachsen, jung blass olivgrau und bei reifen Sporen purpurbraun bis purpurschwarz, oft mit blasserer Schneide.",
+      "stipe": "Der Stiel ist 4–10 cm lang und 0,2–0,3 cm dick. Er ist schlank, zäh und faserig, meist wellig, blass creme bis buff und ohne Ring. Die Basis kann schwach blaugrün flecken.",
+      "flesh": "Das Fleisch ist dünn. Der Geruch ist muffig oder leicht mehlartig. Diese Art sollte nicht gekostet werden: sie ist halluzinogen, und manche Menschen haben nach dem Verzehr eine Krankenhausbehandlung benötigt.",
+      "sporePrint": "Das Sporenpulver ist sehr dunkel purpurbraun. Die Sporen messen 11,5–14,5 × 7–9 µm, sind ellipsoid und glatt.",
+      "habitat": "Er wächst als Saprobiont auf ungedüngtem Grasland und Weiden, auch auf höher gelegenen beweideten Hängen, und manchmal auf Rasen und in Tieflandwiesen. Er wächst nicht unmittelbar auf Dung. Er fruktifiziert im Sommer und Herbst.",
+      "uses": "Er ist giftig. Der Pilz ist halluzinogen, weil er Psilocybin enthält. Das Essen kann Erbrechen, Magenschmerzen, Angst und in manchen Fällen eine Krankenhauseinweisung verursachen. Es handelt sich um eine kontrollierte Substanz, und Besitz oder Verkauf sind in vielen Ländern, darunter das Vereinigte Königreich, illegal.",
+      "confusion": "Panaeolina foenisecii hat einen breiteren, gewölbten Hut ohne scharfen Buckel und ist auf Rasen häufig. Panaeolus papilionaceus und andere Panaeolus-Arten haben gescheckt schwarze Lamellen und wachsen oft auf Dung. Pholiotina rugosa hat rostbraune Lamellen und einen deutlichen Ring; einige Pholiotina-Arten sind tödlich giftig. Inocybe geophylla und andere Inocybe-Arten können einen faserigen, rissigen kegeligen Hut und braune Lamellen haben, und mehrere sind ernsthaft giftig. Conocybe-Arten haben rostbraune Lamellen. Weil einige ähnliche Pilze tödlich sind, sollte diese Art niemals gegessen werden.",
+      "notes": "Die nützlichsten Feldmerkmale sind der sich niemals verflachende, scharf kegelige Hut mit spitzem Buckel, die purpurschwarzen Lamellen, der lange wellige Stiel ohne Ring und das Wachstum auf Grasland statt auf Dung. Eine schwache blaugrüne Verfärbung an der Stielbasis, wenn vorhanden, hilft ebenfalls, ist aber nicht immer deutlich.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "Spitzkegeliger Kahlkopf"
+    },
+    "en": {
+      "description": "A small grassland mushroom with a sharply conical cap that does not flatten and ends in a pointed, nipple-like umbo. When moist the cap is chestnut-brown to olive-brown, slightly sticky, and finely striate at the margin; as it dries it fades to pale cream, ochre or buff from the centre outwards. The crowded gills are adnexed, pale olive-grey at first and becoming purple-brown to purple-black, often with a paler edge. The stem is long, slender, wavy and fibrous, pale cream to buff, without a ring, and may show faint bluish-green staining near the base. It grows in unfertilised grassland and pasture, often among grasses and moss, and does not grow directly on dung.",
+      "cap": "The cap is 0.5–2 cm across. It is sharply conical to bell-shaped, slightly taller than wide, and never flattens, with a distinct pointed umbo. The surface is smooth and slightly sticky when moist, with a striate margin. The colour is hygrophanous: chestnut-brown to olive-brown when moist, drying to pale cream, ochre or buff.",
+      "hymenium": "The gills are crowded and adnexed, pale olive-grey when young and becoming purple-brown to purple-black as the spores mature, often with a paler edge.",
+      "stipe": "The stem is 4–10 cm long and 0.2–0.3 cm thick. It is slender, tough and fibrous, usually wavy, and pale cream to buff, with no ring. The base may show faint bluish-green staining.",
+      "flesh": "The flesh is thin. The odour is musty or slightly mealy. This species should not be tasted: it is hallucinogenic, and some people have needed hospital treatment after eating it.",
+      "sporePrint": "The spore print is very dark purple-brown. The spores are 11.5–14.5 × 7–9 µm, ellipsoidal and smooth.",
+      "habitat": "It grows as a saprobe in unfertilised grassland and pasture, including upland grazed slopes, and is sometimes found on lawns and in lowland meadows. It does not grow directly on dung. It fruits in summer and autumn.",
+      "uses": "It is poisonous. The mushroom is hallucinogenic because it contains psilocybin. Eating it can cause vomiting, stomach pain, anxiety and, in some cases, hospitalisation. It is a controlled substance, and possessing or selling it is illegal in many countries, including the United Kingdom.",
+      "confusion": "Panaeolina foenisecii has a broader, convex cap without a sharp umbo and is common on lawns. Panaeolus papilionaceus and other Panaeolus species have mottled black gills and often grow on dung. Pholiotina rugosa has rusty-brown gills and a distinct ring; some Pholiotina species are deadly. Inocybe geophylla and other Inocybe species may have a fibrous, cracked conical cap and brown gills, and several are seriously poisonous. Conocybe species have rusty-brown gills. Because some look-alikes are deadly, this species should never be eaten.",
+      "notes": "The never-flattening, sharply conical cap with a pointed umbo, the purple-black gills, the long wavy stem without a ring, and growth in grassland rather than on dung are the most useful field characters. Faint blue-green staining at the stem base, when present, is also helpful, but it is not always obvious.",
+      "names": [
+        "Magic Mushroom"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/psilocybe-semilanceata.php",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=232492",
+        "https://www.speciesfungorum.org/GSD/GSDspecies.asp?RecordID=232492",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=454300",
+        "https://www.indexfungorum.org/Names/genusrecord.asp?RecordId=18418",
+        "https://www.nahuby.sk/atlas-hub/Psilocybe-semilanceata/holohlavec-koncisty/lysohlavka-kopinata/ID115",
+        "https://www.myko.cz/myko-atlas/Psilocybe-semilanceata/",
+        "https://api.gbif.org/v1/species/5242507",
+        "https://www.inaturalist.org/taxa/54025",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://botany.cz/cs/psilocybe-semilanceata/",
+        "https://api.gbif.org/v1/species/5242507/vernacularNames"
+      ],
+      "label": "Liberty Cap"
+    },
+    "es": {
+      "description": "Una seta pequeña de pradera con sombrero netamente cónico, que no se aplana y termina en un umbo puntiagudo, en pezón. En húmedo el sombrero es pardo castaño a pardo oliva, ligeramente viscoso y finamente estriado en el margen; al secarse palidece desde el centro hacia afuera a crema pálido, ocre o ante. Las láminas apiñadas son anejas, primero gris oliva pálido y luego pardo púrpura a negro púrpura, a menudo con un filo más pálido. El pie es largo, delgado, ondulado y fibroso, crema pálido a ante, sin anillo, y puede mostrar cerca de la base una débil tinción azul verdosa. Crece en praderas y pastos no fertilizados, a menudo entre hierbas y musgos, y no directamente sobre estiércol.",
+      "cap": "El sombrero mide 0,5–2 cm de diámetro. Es netamente cónico a acampanado, un poco más alto que ancho, nunca se aplana y tiene un umbo puntiagudo distinto. La superficie es lisa y en húmedo ligeramente viscosa, el margen es estriado. El color es higrófano: en húmedo pardo castaño a pardo oliva, al secarse crema pálido, ocre o ante.",
+      "hymenium": "Las láminas son apiñadas y anejas, gris oliva pálido de jóvenes y pardo púrpura a negro púrpura al madurar las esporas, a menudo con un filo más pálido.",
+      "stipe": "El pie mide 4–10 cm de largo y 0,2–0,3 cm de grosor. Es delgado, tenaz y fibroso, habitualmente ondulado, crema pálido a ante, sin anillo. La base puede mostrar una débil tinción azul verdosa.",
+      "flesh": "La carne es delgada. El olor es algo rancio o ligeramente harinoso. Esta especie no debe degustarse: es alucinógena, y algunas personas han necesitado tratamiento hospitalario después de comerla.",
+      "sporePrint": "La esporada es pardo púrpura muy oscuro. Las esporas miden 11,5–14,5 × 7–9 µm, son elipsoides y lisas.",
+      "habitat": "Crece como saprótrofo en praderas y pastos no fertilizados, incluidos laderas pastoreadas de mayor altitud, y a veces en céspedes y prados de tierras bajas. No crece directamente sobre estiércol. Fructifica en verano y otoño.",
+      "uses": "Es venenosa. La seta es alucinógena porque contiene psilocibina. Comerla puede causar vómitos, dolor de estómago, ansiedad y, en algunos casos, hospitalización. Es una sustancia controlada, y poseerla o venderla es ilegal en muchos países, incluido el Reino Unido.",
+      "confusion": "Panaeolina foenisecii tiene un sombrero más ancho, convexo, sin umbo agudo, y es común en céspedes. Panaeolus papilionaceus y otras especies de Panaeolus tienen láminas negras moteadas y a menudo crecen sobre estiércol. Pholiotina rugosa tiene láminas pardo herrumbre y un anillo distinto; algunas especies de Pholiotina son mortalmente venenosas. Inocybe geophylla y otras Inocybe pueden tener un sombrero cónico fibroso y agrietado y láminas pardas, y varias son gravemente venenosas. Las especies de Conocybe tienen láminas pardo herrumbre. Como algunos hongos parecidos son mortales, esta especie no debe comerse nunca.",
+      "notes": "Los caracteres de campo más útiles son el sombrero netamente cónico que nunca se aplana, con umbo puntiagudo, las láminas negro púrpura, el largo pie ondulado sin anillo, y el crecimiento en pradera y no sobre estiércol. Una débil tinción azul verdosa en la base del pie, cuando está presente, también ayuda, pero no siempre es evidente.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike rohumaaseen teravalt koonilise kübaraga, mis ei lapiku ja lõpeb terava, nibuja kühmuga. Niiskena on kübar kastani- kuni oliivpruun, kergelt kleepuv ja servast peenelt vöödiline; kuivades tuhmub ta keskelt väljapoole kahvatuks kreemjaks, ookerjaks või buff-tooniks. Tihedad eoslehekesed on kinnitunud, algul kahvatult oliivhallid ja hiljem purpurpruunid kuni purpursed mustjad, sageli heledama servaga. Jalg on pikk, peenike, lainjas ja kiuline, kahvatult kreemjas kuni buff, ilma rõngata ning võib aluse lähedal näidata nõrka sinakasrohelist värvumist. Ta kasvab väetamata rohumaal ja karjamaal, sageli kõrte ja sambla seas, mitte otse sõnnikul.",
+      "cap": "Kübar on 0,5–2 cm lai. Ta on teravalt kooniline kuni kellukjas, veidi kõrgem kui lai, ei lapiku kunagi ja tal on selge terav kühm. Pind on sile ja niiskena kergelt kleepuv, serv on vöödiline. Värvus on hügrofaanne: niiskena kastani- kuni oliivpruun, kuivades kahvatult kreemjas, ookerjas või buff.",
+      "hymenium": "Eoslehekesed on tihedad ja kinnitunud, noorelt kahvatult oliivhallid ning eoste valmides purpurpruunid kuni purpursed mustjad, sageli heledama servaga.",
+      "stipe": "Jalg on 4–10 cm pikk ja 0,2–0,3 cm paks. Ta on peenike, sitke ja kiuline, tavaliselt lainjas, kahvatult kreemjas kuni buff, ilma rõngata. Alus võib näidata nõrka sinakasrohelist värvumist.",
+      "flesh": "Lihak on õhuke. Lõhn on kopitanud või kergelt jahune. Seda liiki ei tohi maitsta: ta on hallutsinogeenne ja mõned inimesed on pärast söömist vajanud haiglaravi.",
+      "sporePrint": "Eospulber on väga tume purpurpruun. Eosed on 11,5–14,5 × 7–9 µm, ellipsoidjad ja siledad.",
+      "habitat": "Ta kasvab saprotroofina väetamata rohumaal ja karjamaal, ka kõrgematel karjatatud nõlvadel, ning mõnikord murudel ja madalikel niitudel. Ta ei kasva otse sõnnikul. Viljakehad ilmuvad suvel ja sügisel.",
+      "uses": "Ta on mürgine. Seen on hallutsinogeenne, sest sisaldab psilotsübiini. Söömine võib põhjustada oksendamist, kõhuvalu, ärevust ja mõnel juhul haiglasse sattumist. Tegemist on kontrollitava ainega ning omamine või müük on paljudes riikides, sealhulgas Ühendkuningriigis, ebaseaduslik.",
+      "confusion": "Panaeolina foenisecii-l on laiem, kumer kübar ilma terava kühmuta ja ta on tavaline murudel. Panaeolus papilionaceus ja teised Panaeolus-liigid on tähnjatelt mustade eoslehekestega ja kasvavad sageli sõnnikul. Pholiotina rugosa-l on roosteppruunid eoslehekesed ja selge rõngas; mõned Pholiotina-liigid on surmavalt mürgised. Inocybe geophylla ja teised Inocybe-liigid võivad olla kiulise, pragunenud koonilise kübara ja pruunide eoslehekestega, ja mitmed on tõsiselt mürgised. Conocybe-liikidel on roosteppruunid eoslehekesed. Kuna mõned sarnased seened on surmavad, ei tohi seda liiki kunagi süüa.",
+      "notes": "Kasulikumad välimustunnused on kunagi mittelapikuks muutuv, teravalt kooniline kübar terava kühmuga, purpursed mustjad eoslehekesed, pikk lainjas jalg ilma rõngata ning kasv rohumaal, mitte sõnnikul. Nõrk sinakasroheline värvumine jalalaluse juures, kui see on olemas, aitab samuti, kuid ei ole alati ilmne.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359"
+      ],
+      "label": "terav paljak"
+    },
+    "fa": {
+      "description": "قارچ کوچک علفزار با کلاهی به شدت مخروطی که پهن نمی‌شود و به یک برآمدگی نوک‌تیز نوک‌پستانی ختم می‌گردد. در حالت مرطوب کلاهک قهوه‌ای شاه‌بلوطی تا قهوه‌ای زیتونی، کمی چسبناک و در حاشیه به‌نازکی خط‌دار است؛ با خشک شدن از مرکز به بیرون به رنگ کرمی کم‌رنگ، اخرایی یا نخودی کم‌رنگ درمی‌آید. تیغه‌های انبوه پیوسته‌اند، نخست خاکستری زیتونی کم‌رنگ و سپس قهوه‌ای ارغوانی تا سیاه ارغوانی، اغلب با لبهٔ روشن‌تر. ساقه دراز، باریک، موج‌دار و رشته‌ای است، کرمی کم‌رنگ تا نخودی، بدون حلقه، و نزدیک پایه ممکن است رنگ‌گرفتگی ضعیف آبی‌سبز نشان دهد. در علفزار و چراگاه کودداده‌نشده می‌روید، اغلب میان گندمیان و خزه‌ها، و نه مستقیماً روی کود حیوانی.",
+      "cap": "کلاهک 0,5–2 cm پهنا دارد. به‌شدت مخروطی تا زنگی‌شکل است، کمی بلندتر از پهنا، هرگز پهن نمی‌شود و برآمدگی نوک‌تیز آشکاری دارد. سطح صاف است و در حالت مرطوب کمی چسبناک، و حاشیه خط‌دار است. رنگ هیگروفان است: در حالت مرطوب قهوه‌ای شاه‌بلوطی تا قهوه‌ای زیتونی، و در خشکی کرمی کم‌رنگ، اخرایی یا نخودی.",
+      "hymenium": "تیغه‌ها انبوه و پیوسته‌اند، در جوانی خاکستری زیتونی کم‌رنگ و با رسیدن هاگ‌ها قهوه‌ای ارغوانی تا سیاه ارغوانی، اغلب با لبهٔ روشن‌تر.",
+      "stipe": "ساقه 4–10 cm درازا و 0,2–0,3 cm ستبرا دارد. باریک، محکم و رشته‌ای است، معمولاً موج‌دار، کرمی کم‌رنگ تا نخودی، بدون حلقه. پایه ممکن است رنگ‌گرفتگی ضعیف آبی‌سبز نشان دهد.",
+      "flesh": "گوشت نازک است. بو کهنه یا کمی آردی است. این گونه نباید چشیده شود: توهم‌زا است و برخی افراد پس از خوردنش به درمان بیمارستانی نیاز داشته‌اند.",
+      "sporePrint": "نقش هاگ قهوه‌ای ارغوانی بسیار تیره است. هاگ‌ها 11,5–14,5 × 7–9 µm، بیضوی و صاف‌اند.",
+      "habitat": "به‌صورت گندروی در علفزار و چراگاه کودداده‌نشده می‌روید، از جمله در دامنه‌های بلندتر چرا شده، و گاه در چمنزارها و علفزارهای زمین‌های پست. مستقیماً روی کود حیوانی نمی‌روید. در تابستان و پاییز میوه‌دهی می‌کند.",
+      "uses": "سمی است. این قارچ توهم‌زا است زیرا حاوی سیلوسیبین است. خوردنش می‌تواند استفراغ، درد معده، اضطراب و در برخی موارد بستری در بیمارستان ایجاد کند. ماده‌ای تحت کنترل است و نگهداری یا فروش آن در بسیاری از کشورها، از جمله بریتانیا، غیرقانونی است.",
+      "confusion": "Panaeolina foenisecii کلاهی پهن‌تر و محدب بدون برآمدگی تیز دارد و در چمنزارها رایج است. Panaeolus papilionaceus و دیگر گونه‌های Panaeolus تیغه‌های سیاه لکه‌دار دارند و اغلب روی کود حیوانی می‌رویند. Pholiotina rugosa تیغه‌های قهوه‌ای زنگاری و حلقه‌ای مشخص دارد؛ برخی گونه‌های Pholiotina مرگبار سمی‌اند. Inocybe geophylla و دیگر گونه‌های Inocybe ممکن است کلاه مخروطی رشته‌ای و ترک‌خورده و تیغه‌های قهوه‌ای داشته باشند و چندتایی به‌شدت سمی‌اند. گونه‌های Conocybe تیغه‌های قهوه‌ای زنگاری دارند. چون برخی قارچ‌های همانند مرگبارند، این گونه هرگز نباید خورده شود.",
+      "notes": "مفیدترین نشانه‌های صحرایی کلاه به‌شدت مخروطی است که هرگز پهن نمی‌شود و برآمدگی نوک‌تیز دارد، تیغه‌های سیاه ارغوانی، ساقهٔ دراز موج‌دار بدون حلقه، و رویش در علفزار نه روی کود حیوانی. رنگ‌گرفتگی ضعیف آبی‌سبز در پایهٔ ساقه، اگر باشد، نیز کمک می‌کند، اما همیشه آشکار نیست.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q503359"
+      ],
+      "label": "کلاهک آزادی"
+    },
+    "fi": {
+      "description": "Pieni niittyisieni, jonka terävästi kartiomainen lakki ei laakene ja päättyy suippoon, nännimäiseen kohoumaan. Kostea lakki on kastanjan- tai oliivinruskea, hieman tahmea ja reunasta hienosti uurteinen; kuivuessaan se haalistuu keskustasta ulospäin vaalean kerman-, okran- tai buffinväriseksi. Tiheät heltat ovat kiinnittyneet, aluksi vaalean oliivinharmaat ja myöhemmin purppuranruskeat tai purppuranmustat, usein vaaleammalla terällä. Jalka on pitkä, hoikka, aaltoileva ja säikeinen, vaalean kerman- tai buffinvärinen, ilman rengasta, ja tyven lähellä voi näkyä heikkoa sinivihreää värjäytymistä. Se kasvaa lannoittamattomalla niityllä ja laitumella, usein heinien ja sammalen seassa, eikä suoraan lannalla.",
+      "cap": "Lakki on 0,5–2 cm leveä. Se on terävästi kartiomainen tai kellomainen, hieman korkeampi kuin leveä, ei koskaan laakene ja siinä on selvä suippo kohouma. Pinta on sileä ja kosteana hieman tahmea, reuna uurteinen. Väri on hygrofaaninen: kosteana kastanjan- tai oliivinruskea, kuivana vaalean kerman-, okran- tai buffinvärinen.",
+      "hymenium": "Heltat ovat tiheitä ja kiinnittyneitä, nuorina vaalean oliivinharmaita ja itiöiden kypsyessä purppuranruskeita tai purppuranmustia, usein vaaleammalla terällä.",
+      "stipe": "Jalka on 4–10 cm pitkä ja 0,2–0,3 cm paksu. Se on hoikka, sitkeä ja säikeinen, yleensä aaltoileva, vaalean kerman- tai buffinvärinen, ilman rengasta. Tyvi voi näyttää heikkoa sinivihreää värjäytymistä.",
+      "flesh": "Malto on ohut. Tuoksu on tunkkainen tai hieman jauhoinen. Tätä lajia ei pidä maistaa: se on hallusinogeeninen, ja jotkut ihmiset ovat tarvinneet sairaalahoitoa syötyään sitä.",
+      "sporePrint": "Itiöpöly on hyvin tumman purppuranruskeaa. Itiöt ovat 11,5–14,5 × 7–9 µm, ellipsoidisia ja sileitä.",
+      "habitat": "Se kasvaa lahottajana lannoittamattomalla niityllä ja laitumella, myös ylempänä laidunnetuilla rinteillä, ja joskus nurmikoilla sekä alavien maiden niityillä. Se ei kasva suoraan lannalla. Se muodostaa itiöemiä kesällä ja syksyllä.",
+      "uses": "Se on myrkyllinen. Sieni on hallusinogeeninen, koska se sisältää psilosybiiniä. Syöminen voi aiheuttaa oksentelua, vatsakipua, ahdistusta ja joissakin tapauksissa sairaalahoitoon joutumista. Se on valvottu aine, ja hallussapito tai myynti on monissa maissa, myös Yhdistyneessä kuningaskunnassa, laitonta.",
+      "confusion": "Panaeolina foenisecii -lajilla on leveämpi, kupera lakki ilman terävää kohoumaa, ja se on yleinen nurmikoilla. Panaeolus papilionaceus ja muut Panaeolus-lajit ovat täpläisen mustaheltaisia ja kasvavat usein lannalla. Pholiotina rugosa -lajilla on ruosteenruskeat heltat ja selvä rengas; jotkin Pholiotina-lajit ovat tappavan myrkyllisiä. Inocybe geophylla ja muut Inocybe-lajit voivat olla säikeisiä, halkeilleen kartiomaisia ja ruskeaheltaisia, ja useat niistä ovat vakavasti myrkyllisiä. Conocybe-lajeilla on ruosteenruskeat heltat. Koska jotkin samannäköiset sienet ovat tappavia, tätä lajia ei pidä koskaan syödä.",
+      "notes": "Hyödyllisimmät maastotuntomerkit ovat terävästi kartiomainen, koskaan laakenematon lakki suipolla kohoumalla, purppuranmustat heltat, pitkä aaltoileva jalka ilman rengasta sekä kasvu niityllä eikä lannalla. Heikko sinivihreä värjäytyminen jalan tyvessä, jos sitä on, auttaa myös, mutta se ei ole aina selvä.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "suippumadonlakki"
+    },
+    "fr": {
+      "description": "Un petit champignon des herbages à chapeau nettement conique, qui ne s'aplatit pas et se termine par un umbo pointu, en mamelon. À l'état humide, le chapeau est brun châtain à brun olive, légèrement visqueux et finement strié à la marge ; en séchant, il pâlit du centre vers le bord en crème pâle, ocre ou buff. Les lames serrées sont adnées, d'abord gris olive pâle puis brun pourpré à noir pourpré, souvent à arête plus pâle. Le stipe est long, grêle, onduleux et fibreux, crème pâle à buff, sans anneau, et peut présenter près de la base une faible teinte bleu-vert. Il pousse dans les herbages et pâturages non fertilisés, souvent parmi les graminées et les mousses, et non directement sur les déjections.",
+      "cap": "Le chapeau mesure 0,5–2 cm de diamètre. Il est nettement conique à campanulé, un peu plus haut que large, ne s'aplatit jamais et porte un umbo pointu distinct. La surface est lisse et légèrement visqueuse à l'état humide, la marge est striée. La couleur est hygrophane : brun châtain à brun olive à l'état humide, crème pâle, ocre ou buff en séchant.",
+      "hymenium": "Les lames sont serrées et adnées, gris olive pâle chez les jeunes, puis brun pourpré à noir pourpré à maturité des spores, souvent à arête plus pâle.",
+      "stipe": "Le stipe mesure 4–10 cm de long et 0,2–0,3 cm d'épaisseur. Il est grêle, tenace et fibreux, habituellement onduleux, crème pâle à buff, sans anneau. La base peut présenter une faible teinte bleu-vert.",
+      "flesh": "La chair est mince. L'odeur est un peu moisie ou légèrement farineuse. Cette espèce ne doit pas être goûtée : elle est hallucinogène, et certaines personnes ont dû être hospitalisées après l'avoir consommée.",
+      "sporePrint": "La sporée est brun pourpré très foncé. Les spores mesurent 11,5–14,5 × 7–9 µm, sont ellipsoïdes et lisses.",
+      "habitat": "Il pousse en saprotrophe dans les herbages et pâturages non fertilisés, y compris les pentes pâturées d'altitude, et se rencontre parfois sur les pelouses et dans les prairies de plaine. Il ne pousse pas directement sur les déjections. Il fructifie en été et en automne.",
+      "uses": "Il est toxique. Le champignon est hallucinogène parce qu'il contient de la psilocybine. Le consommer peut provoquer des vomissements, des douleurs d'estomac, de l'anxiété et, dans certains cas, une hospitalisation. C'est une substance contrôlée, et sa possession ou sa vente est illégale dans de nombreux pays, y compris le Royaume-Uni.",
+      "confusion": "Panaeolina foenisecii a un chapeau plus large, convexe, sans umbo aigu, et est fréquent sur les pelouses. Panaeolus papilionaceus et les autres espèces de Panaeolus ont des lames noires tachetées et poussent souvent sur les déjections. Pholiotina rugosa a des lames brun rouille et un anneau distinct ; certaines espèces de Pholiotina sont mortellement toxiques. Inocybe geophylla et d'autres Inocybe peuvent avoir un chapeau conique fibreux et fendillé et des lames brunes, et plusieurs sont gravement toxiques. Les espèces de Conocybe ont des lames brun rouille. Parce que certains champignons ressemblants sont mortels, cette espèce ne doit jamais être consommée.",
+      "notes": "Les caractères de terrain les plus utiles sont le chapeau nettement conique qui ne s'aplatit jamais, avec un umbo pointu, les lames noir pourpré, le long stipe onduleux sans anneau, et la croissance dans les herbages plutôt que sur les déjections. Une faible teinte bleu-vert à la base du stipe, lorsqu'elle est présente, aide aussi, mais n'est pas toujours évidente.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "Psilocybe lancéolé"
+    },
+    "he": {
+      "description": "פטריית עשב קטנה בעלת כובע חד־חרוטי שאינו משתטח ומסתיים באומבו מחודד דמוי פטמה. במצב לח הכובע חום־ערמוני עד חום־זית, מעט דביק ומפוספס עדינות בשוליים; בהתייבשות הוא מחוויר מן המרכז כלפי חוץ לקרם חיוור, אוכרה או זהוב־בהיר. הדפים הצפופים מחוברים, תחילה אפור־זית חיוור ואחר כך חום־ארגמן עד שחור־ארגמן, לעיתים עם שפה חיוורת יותר. הרגל ארוכה, דקה, גלית וסיבית, קרם חיוור עד זהוב־בהיר, בלי טבעת, ועשויה להראות ליד הבסיס צביעה כחלחל־ירקרק חלשה. היא גדלה בעשב ובמרעה שאינם מדושנים, לעיתים קרובות בין דשאים וטחבים, ולא ישירות על גללים.",
+      "cap": "הכובע ברוחב 0,5–2 cm. הוא חד־חרוטי עד פעמוני, מעט גבוה מרוחבו, לעולם אינו משתטח ויש לו אומבו מחודד ברור. פני השטח חלקים ובמצב לח מעט דביקים, והשוליים מפוספסים. הצבע היגרופני: במצב לח חום־ערמוני עד חום־זית, ובייבוש קרם חיוור, אוכרה או זהוב־בהיר.",
+      "hymenium": "הדפים צפופים ומחוברים, בצעירותם אפור־זית חיוור, ועם הבשלת הנבגים חום־ארגמן עד שחור־ארגמן, לעיתים עם שפה חיוורת יותר.",
+      "stipe": "הרגל באורך 4–10 cm ובעובי 0,2–0,3 cm. היא דקה, קשיחה וסיבית, בדרך כלל גלית, קרם חיוור עד זהוב־בהיר, בלי טבעת. הבסיס עשוי להראות צביעה כחלחל־ירקרק חלשה.",
+      "flesh": "הבשר דק. הריח מעופש או מעט קמחי. אין לטעום מין זה: הוא הזייתי, ויש אנשים שנזקקו לטיפול בבית חולים לאחר שאכלו אותו.",
+      "sporePrint": "טביעת הנבגים חומה־ארגמנית כהה מאוד. הנבגים 11,5–14,5 × 7–9 µm, אליפסואידיים וחלקים.",
+      "habitat": "היא גדלה כספרוטרופ בעשב ובמרעה שאינם מדושנים, לרבות מדרונות מרעה גבוהים יותר, ולעיתים גם במדשאות ובערבות מישור. היא אינה גדלה ישירות על גללים. היא מניבה בקיץ ובסתיו.",
+      "uses": "היא רעילה. הפטרייה הזייתית משום שהיא מכילה פסילוסיבין. אכילתה עלולה לגרום להקאה, כאב קיבה, חרדה ובמקרים מסוימים לאשפוז. זהו חומר מבוקר, והחזקה או מכירה בלתי חוקיות במדינות רבות, כולל הממלכה המאוחדת.",
+      "confusion": "ל־Panaeolina foenisecii כובע רחב וקמור יותר בלי אומבו חד, והיא שכיחה במדשאות. ל־Panaeolus papilionaceus ולמיני Panaeolus אחרים דפים שחורים מנומרים, והם גדלים לעיתים קרובות על גללים. ל־Pholiotina rugosa דפים חום־חלודה וטבעת ברורה; מיני Pholiotina אחדים קטלניים. ל־Inocybe geophylla ולמיני Inocybe אחרים עשוי להיות כובע חרוטי סיבי וסדוק ודפים חומים, וכמה מהם רעילים קשות. למיני Conocybe דפים חום־חלודה. משום שחלק מהפטריות הדומות קטלניות, אין לאכול מין זה לעולם.",
+      "notes": "סימני השדה השימושיים ביותר הם הכובע החד־חרוטי שאינו משתטח לעולם, עם אומבו מחודד, הדפים שחור־הארגמן, הרגל הארוכה והגלית בלי טבעת, והגידול בעשב ולא על גללים. צביעה כחלחל־ירקרק חלשה בבסיס הרגל, כשהיא קיימת, גם היא מועילה, אך אינה תמיד ברורה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक छोटा घासस्थल कवक जिसका टोपी तीक्ष्ण शंक्वाकार होती है, चपटी नहीं होती और एक नुकीले, निपल जैसे उभार पर समाप्त होती है। नम होने पर टोपी शाहबलूत-भूरे से जैतून-भूरे रंग की, थोड़ी चिपचिपी और किनारे पर बारीक रेखाओं वाली होती है; सूखते हुए वह केंद्र से बाहर की ओर फीके क्रीम, गेरुआ या बफ रंग में फीकी पड़ जाती है। घनी गिलें संलग्न होती हैं, पहले फीकी जैतून-सी धूसर और बाद में बैंगनी-भूरी से बैंगनी-काली, अक्सर हल्के किनारे के साथ। डंठल लंबा, पतला, लहरदार और रेशेदार होता है, फीका क्रीम से बफ, बिना वलय के, और आधार के पास हल्का नीला-हरा धब्बा दिखा सकता है। यह बिना खाद वाले घासस्थल और चरागाह में उगता है, अक्सर घास और काई के बीच, और सीधे गोबर पर नहीं।",
+      "cap": "टोपी 0.5–2 cm चौड़ी होती है। वह तीक्ष्ण शंक्वाकार से घंटाकार होती है, चौड़ाई से थोड़ी ऊँची, कभी चपटी नहीं होती और उसमें स्पष्ट नुकीला उभार होता है। सतह चिकनी है और नम होने पर थोड़ी चिपचिपी, किनारा रेखाओं वाला है। रंग हाइग्रोफेनस है: नम होने पर शाहबलूत-भूरा से जैतून-भूरा, सूखने पर फीका क्रीम, गेरुआ या बफ।",
+      "hymenium": "गिलें घनी और संलग्न होती हैं, युवावस्था में फीकी जैतून-सी धूसर और बीजाणु पकने पर बैंगनी-भूरी से बैंगनी-काली, अक्सर हल्के किनारे के साथ।",
+      "stipe": "डंठल 4–10 cm लंबा और 0.2–0.3 cm मोटा होता है। वह पतला, मजबूत और रेशेदार है, आमतौर पर लहरदार, फीका क्रीम से बफ, बिना वलय के। आधार हल्का नीला-हरा धब्बा दिखा सकता है।",
+      "flesh": "मांस पतला है। गंध बासी या थोड़ी आटे जैसी है। इस जाति को चखना नहीं चाहिए: यह मतिभ्रमकारी है, और कुछ लोगों को इसे खाने के बाद अस्पताल उपचार की आवश्यकता हुई।",
+      "sporePrint": "बीजाणु छाप बहुत गहरी बैंगनी-भूरी होती है। बीजाणु 11.5–14.5 × 7–9 µm, दीर्घवृत्ताकार और चिकने होते हैं।",
+      "habitat": "यह बिना खाद वाले घासस्थल और चरागाह में मृतजीवी के रूप में उगता है, जिनमें ऊँची चराई वाली ढलानें भी शामिल हैं, और कभी-कभी लॉन तथा नीचे के मैदानी घासस्थलों में भी मिलता है। यह सीधे गोबर पर नहीं उगता। यह ग्रीष्म और शरद में फलता है।",
+      "uses": "यह विषैला है। यह कवक मतिभ्रमकारी है क्योंकि इसमें साइलोसाइबिन होता है। खाने से उल्टी, पेट दर्द, व्याकुलता और कुछ मामलों में अस्पताल में भर्ती हो सकता है। यह नियंत्रित पदार्थ है, और कई देशों में, जिनमें यूनाइटेड किंगडम शामिल है, रखना या बेचना अवैध है।",
+      "confusion": "Panaeolina foenisecii की टोपी अधिक चौड़ी और उत्तल होती है, बिना तीक्ष्ण उभार के, और लॉन पर आम है। Panaeolus papilionaceus तथा अन्य Panaeolus जातियों की गिलें चित्तीदार काली होती हैं और वे अक्सर गोबर पर उगती हैं। Pholiotina rugosa की गिलें जंग-भूरी होती हैं और एक स्पष्ट वलय होता है; कुछ Pholiotina जातियाँ घातक विषैली हैं। Inocybe geophylla तथा अन्य Inocybe जातियों की टोपी रेशेदार, फटी शंक्वाकार और गिलें भूरी हो सकती हैं, और कई गंभीर रूप से विषैली हैं। Conocybe जातियों की गिलें जंग-भूरी होती हैं। क्योंकि कुछ समान कवक घातक हैं, इस जाति को कभी नहीं खाना चाहिए।",
+      "notes": "सबसे उपयोगी क्षेत्र लक्षण वे हैं: कभी न चपटी होने वाली तीक्ष्ण शंक्वाकार टोपी नुकीले उभार के साथ, बैंगनी-काली गिलें, बिना वलय का लंबा लहरदार डंठल, और गोबर के बजाय घासस्थल में उगना। डंठल के आधार पर हल्का नीला-हरा धब्बा, जब मौजूद हो, भी सहायक है, पर हमेशा स्पष्ट नहीं होता।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala livadna gljiva s oštro stožastim klobukom koji se ne spljoštava i završava šiljastim, bradavičastim humkom. Dok je vlažan, klobuk je kestenastosmeđ do maslinastosmeđ, blago ljepljiv i na rubu fino urezan; kako se suši, blijedi od središta prema van u blijedo kremastu, oker ili žućkastu boju. Guste listići su prirasli, isprva blijedo maslinastosivi, poslije purpurnosmeđi do purpurnocrni, često sa svjetlijim bridom. Stručak je dug, tanak, valovit i vlaknast, blijedo kremast do žućkast, bez prstena, a pri dnu može biti slabo plavozeleno obojen. Raste na negnojenoj livadi i paši, često među travama i mahovinom, i ne raste izravno na izmetu.",
+      "cap": "Klobuk ima 0,5–2 cm u promjeru. Oštro je stožast do zvonast, malo viši nego širi, nikad se ne spljoštava i ima izrazit šiljast humak. Površina je glatka i u vlažnom stanju blago ljepljiva, rub je urezan. Boja je higrofana: u vlažnom stanju kestenastosmeđa do maslinastosmeđa, pri sušenju blijedo kremasta, oker ili žućkasta.",
+      "hymenium": "Listići su gusti i prirasli, u mladosti blijedo maslinastosivi, a kako spore dozrijevaju postaju purpurnosmeđi do purpurnocrni, često sa svjetlijim bridom.",
+      "stipe": "Stručak je 4–10 cm dug i 0,2–0,3 cm debel. Tanak je, čvrst i vlaknast, obično valovit, blijedo kremast do žućkast, bez prstena. Dno može biti slabo plavozeleno obojeno.",
+      "flesh": "Meso je tanko. Miris je ustajao ili blago brašnast. Ovu vrstu ne treba kušati: halucinogena je, a neki su ljudi nakon jedenja trebali bolničko liječenje.",
+      "sporePrint": "Otisak spora je vrlo tamno purpurnosmeđ. Spore mjere 11,5–14,5 × 7–9 µm, elipsoidne su i glatke.",
+      "habitat": "Raste kao saprotrof na negnojenoj livadi i paši, uključujući više ispašane padine, a ponekad i na travnjacima i nizinskim livadama. Ne raste izravno na izmetu. Plodišta stvara ljeti i u jesen.",
+      "uses": "Otrovna je. Gljiva je halucinogena jer sadrži psilocibin. Jedenje može izazvati povraćanje, bol u želucu, tjeskobu i, u nekim slučajevima, hospitalizaciju. Riječ je o kontroliranoj tvari, a posjedovanje ili prodaja nezakoniti su u mnogim zemljama, uključujući Ujedinjeno Kraljevstvo.",
+      "confusion": "Panaeolina foenisecii ima širi, ispupčen klobuk bez oštrog humka i česta je na travnjacima. Panaeolus papilionaceus i druge vrste roda Panaeolus imaju pjegave crne listiće i često rastu na izmetu. Pholiotina rugosa ima hrđastosmeđe listiće i izrazit prsten; neke vrste roda Pholiotina smrtonosno su otrovne. Inocybe geophylla i druge vrste roda Inocybe mogu imati vlaknast, ispucan stožast klobuk i smeđe listiće, a neke su ozbiljno otrovne. Vrste roda Conocybe imaju hrđastosmeđe listiće. Budući da su neke slične gljive smrtonosno otrovne, ovu vrstu nikada ne treba jesti.",
+      "notes": "Najkorisnija terenska obilježja su oštro stožast klobuk koji se nikad ne spljoštava i ima šiljast humak, purpurnocrni listići, dugi valoviti stručak bez prstena te rast na livadi, a ne na izmetu. Slabo plavozeleno obojenje dna stručka, ako je prisutno, također pomaže, ali nije uvijek očito.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis gyepgombó, élesen kúpos kalappal, amely nem lapul ki, és hegyes, bimbós púppal végződik. Nedvesen a kalap gesztenyebarna vagy olívabarna, enyhén ragadós és a szélén finoman bordázott; száradáskor középről kifelé halvány krémszínűre, okkerre vagy búzaszínre fakul. A sűrű lemezek hozzánőttek, eleinte halvány olívaszürkék, később bíborbarna vagy bíborfekete színűek, gyakran világosabb éllel. A tönk hosszú, vékony, hullámos és rostos, halvány krémszínű vagy búzaszínű, gallér nélkül, és a tövénél halvány kékeszöld elszíneződést mutathat. Trágyázatlan gyepen és legelőn nő, gyakran fűfélék és moha között, és nem közvetlenül trágyán.",
+      "cap": "A kalap 0,5–2 cm széles. Élesen kúpos vagy harang alakú, kicsit magasabb, mint amilyen széles, soha nem lapul ki, és határozott hegyes púpja van. A felszín sima, nedvesen enyhén ragadós, a szél bordázott. A szín higrofán: nedvesen gesztenyebarna vagy olívabarna, szárazon halvány krémszínű, okker vagy búzaszínű.",
+      "hymenium": "A lemezek sűrűek és hozzánőttek, fiatalon halvány olívaszürkék, a spórák érésekor bíborbarnák vagy bíborfeketék, gyakran világosabb éllel.",
+      "stipe": "A tönk 4–10 cm hosszú és 0,2–0,3 cm vastag. Vékony, szívós és rostos, általában hullámos, halvány krémszínű vagy búzaszínű, gallér nélkül. A tő halvány kékeszöld elszíneződést mutathat.",
+      "flesh": "A hús vékony. A szag dohos vagy enyhén lisztes. Ezt a fajt nem szabad megkóstolni: hallucinogén, és egyes emberek kórházi kezelésre szorultak, miután megették.",
+      "sporePrint": "A spórapor nagyon sötét bíborbarna. A spórák 11,5–14,5 × 7–9 µm-esek, ellipszoid alakúak és simák.",
+      "habitat": "Saprotrófként trágyázatlan gyepen és legelőn nő, beleértve a magasabb, legeltetett lejtőket is, és néha gyepes kertekben és síkvidéki réteken. Nem nő közvetlenül trágyán. Termőtestei nyáron és ősszel jelennek meg.",
+      "uses": "Mérgező. A gomba hallucinogén, mert pszilocibint tartalmaz. A megevése hányást, gyomorfájást, szorongást és egyes esetekben kórházi felvételt okozhat. Ellenőrzött anyag, és birtoklása vagy árusítása sok országban, köztük az Egyesült Királyságban, törvénytelen.",
+      "confusion": "A Panaeolina foenisecii szélesebb, domború kalapú, éles púp nélkül, és gyakori a gyepes kertekben. A Panaeolus papilionaceus és más Panaeolus-fajok foltos fekete lemezűek, és gyakran trágyán nőnek. A Pholiotina rugosa rozsdabarna lemezű és jól látható gallérú; egyes Pholiotina-fajok halálosan mérgezők. Az Inocybe geophylla és más Inocybe-fajok rostos, berepedezett kúpos kalapúak és barna lemezűek lehetnek, és többük súlyosan mérgező. A Conocybe-fajok rozsdabarna lemezűek. Mivel egyes hasonló gombák halálosak, ezt a fajt soha nem szabad megenni.",
+      "notes": "A leghasznosabb terepi bélyegek a soha ki nem lapuló, élesen kúpos kalap hegyes púppal, a bíborfekete lemezek, a hosszú hullámos, gallér nélküli tönk, és a gyepen, nem pedig trágyán való növekedés. A tönk tövénél a halvány kékeszöld elszíneződés, ha jelen van, szintén segít, de nem mindig nyilvánvaló.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "Hegyes badargomba"
+    },
+    "id": {
+      "description": "Jamur padang rumput kecil dengan tudung sangat kerucut yang tidak mendatar dan berakhir pada umbo runcing seperti puting. Ketika basah, tudung berwarna cokelat kastanye hingga cokelat zaitun, sedikit lengket dan beralur halus di tepi; saat mengering, warnanya memudar dari pusat ke luar menjadi krem pucat, oker, atau buff. Insang yang rapat bersifat adneksus, mula-mula abu-abu zaitun pucat lalu cokelat keunguan hingga hitam keunguan, sering dengan tepi yang lebih pucat. Batang panjang, ramping, bergelombang, dan berserat, krem pucat hingga buff, tanpa cincin, dan dekat pangkal dapat menunjukkan pewarnaan biru-hijau samar. Tumbuh di padang rumput dan padang penggembalaan yang tidak dipupuk, sering di antara rumput dan lumut, dan tidak langsung pada kotoran.",
+      "cap": "Tudung berukuran 0,5–2 cm lebarnya. Bentuknya sangat kerucut hingga seperti lonceng, sedikit lebih tinggi daripada lebar, tidak pernah mendatar, dan memiliki umbo runcing yang jelas. Permukaan halus dan ketika basah sedikit lengket, tepinya beralur. Warnanya higrofan: ketika basah cokelat kastanye hingga cokelat zaitun, ketika kering krem pucat, oker, atau buff.",
+      "hymenium": "Insang rapat dan adneksus, ketika muda abu-abu zaitun pucat dan menjadi cokelat keunguan hingga hitam keunguan saat spora matang, sering dengan tepi yang lebih pucat.",
+      "stipe": "Batang sepanjang 4–10 cm dan tebal 0,2–0,3 cm. Ia ramping, liat, dan berserat, biasanya bergelombang, krem pucat hingga buff, tanpa cincin. Pangkal dapat menunjukkan pewarnaan biru-hijau samar.",
+      "flesh": "Daging tipis. Bau apek atau sedikit seperti tepung. Spesies ini tidak boleh dicicipi: ia halusinogen, dan sebagian orang memerlukan perawatan rumah sakit setelah memakannya.",
+      "sporePrint": "Cetakan spora berwarna cokelat keunguan yang sangat gelap. Spora berukuran 11,5–14,5 × 7–9 µm, elipsoid dan halus.",
+      "habitat": "Tumbuh sebagai saproba di padang rumput dan padang penggembalaan yang tidak dipupuk, termasuk lereng penggembalaan yang lebih tinggi, dan kadang di halaman rumput serta padang dataran rendah. Tidak tumbuh langsung pada kotoran. Ia berbuah pada musim panas dan musim gugur.",
+      "uses": "Ia beracun. Jamur ini halusinogen karena mengandung psilosibin. Memakannya dapat menyebabkan muntah, nyeri perut, kecemasan, dan dalam beberapa kasus rawat inap. Ia adalah zat terkendali, dan memiliki atau menjualnya ilegal di banyak negara, termasuk Britania Raya.",
+      "confusion": "Panaeolina foenisecii memiliki tudung lebih lebar dan cembung tanpa umbo tajam, dan umum di halaman rumput. Panaeolus papilionaceus dan spesies Panaeolus lain memiliki insang hitam berbercak dan sering tumbuh pada kotoran. Pholiotina rugosa memiliki insang cokelat karat dan cincin yang jelas; beberapa spesies Pholiotina mematikan. Inocybe geophylla dan Inocybe lain dapat memiliki tudung kerucut berserat dan retak serta insang cokelat, dan beberapa sangat beracun. Spesies Conocybe memiliki insang cokelat karat. Karena beberapa jamur serupa mematikan, spesies ini tidak boleh dimakan sama sekali.",
+      "notes": "Ciri lapangan yang paling berguna adalah tudung sangat kerucut yang tidak pernah mendatar, dengan umbo runcing, insang hitam keunguan, batang panjang bergelombang tanpa cincin, dan pertumbuhan di padang rumput, bukan pada kotoran. Pewarnaan biru-hijau samar pada pangkal batang, jika ada, juga membantu, tetapi tidak selalu jelas.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo fungo dei prati con cappello nettamente conico, che non si appiattisce e termina in un umbone appuntito, mammellonare. Da umido il cappello è bruno castano o bruno oliva, leggermente vischioso e finemente striato al margine; essiccando schiarisce dal centro verso l'esterno in crema pallido, ocra o buff. Le lamelle fitte sono adnate, prima grigio oliva pallido e poi bruno porpora o nero porpora, spesso con un filo più chiaro. Il gambo è lungo, sottile, ondulato e fibroso, crema pallido o buff, senza anello, e può mostrare vicino alla base una debole tinta blu-verde. Cresce in prati e pascoli non fertilizzati, spesso fra erbe e muschi, e non direttamente sul letame.",
+      "cap": "Il cappello misura 0,5–2 cm di diametro. È nettamente conico o campanulato, un po' più alto che largo, non si appiattisce mai e ha un umbone appuntito distinto. La superficie è liscia e da umido leggermente vischiosa, il margine è striato. Il colore è igrofano: da umido bruno castano o bruno oliva, da secco crema pallido, ocra o buff.",
+      "hymenium": "Le lamelle sono fitte e adnate, grigio oliva pallido da giovani e bruno porpora o nero porpora a maturazione delle spore, spesso con un filo più chiaro.",
+      "stipe": "Il gambo misura 4–10 cm di lunghezza e 0,2–0,3 cm di spessore. È sottile, tenace e fibroso, di solito ondulato, crema pallido o buff, senza anello. La base può mostrare una debole tinta blu-verde.",
+      "flesh": "La carne è sottile. L'odore è un po' di muffa o leggermente farinoso. Questa specie non va assaggiata: è allucinogena, e alcune persone hanno avuto bisogno di ricovero dopo averla mangiata.",
+      "sporePrint": "La sporata è bruno porpora molto scuro. Le spore misurano 11,5–14,5 × 7–9 µm, sono ellissoidali e lisce.",
+      "habitat": "Cresce come saprotrofo in prati e pascoli non fertilizzati, comprese pendici pascolate più elevate, e talvolta su prati all'inglese e in praterie di pianura. Non cresce direttamente sul letame. Fruttifica in estate e in autunno.",
+      "uses": "È velenoso. Il fungo è allucinogeno perché contiene psilocibina. Mangiarlo può provocare vomito, dolore di stomaco, ansia e, in alcuni casi, il ricovero in ospedale. È una sostanza controllata, e il possesso o la vendita sono illegali in molti Paesi, compreso il Regno Unito.",
+      "confusion": "Panaeolina foenisecii ha un cappello più largo, convesso, senza umbone acuto, ed è comune sui prati all'inglese. Panaeolus papilionaceus e altre specie di Panaeolus hanno lamelle nere marezzate e crescono spesso sul letame. Pholiotina rugosa ha lamelle bruno ruggine e un anello distinto; alcune specie di Pholiotina sono mortalmente velenose. Inocybe geophylla e altre Inocybe possono avere un cappello conico fibroso e fessurato e lamelle brune, e diverse sono gravemente velenose. Le specie di Conocybe hanno lamelle bruno ruggine. Poiché alcuni funghi simili sono mortali, questa specie non va mai mangiata.",
+      "notes": "I caratteri di campo più utili sono il cappello nettamente conico che non si appiattisce mai, con umbone appuntito, le lamelle nero porpora, il lungo gambo ondulato senza anello, e la crescita in prato e non sul letame. Una debole tinta blu-verde alla base del gambo, quando è presente, aiuta anch'essa, ma non è sempre evidente.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "鋭く円錐形で扁平にならず、先のとがった乳首状のうぼで終わる傘をもつ、小さな草原性のきのこである。湿っているときの傘は栗色からオリーブ褐色で、わずかに粘り、縁は細かく条線がある。乾くと中央から外側へ淡いクリーム色、黄土色またはバフ色に退色する。密なひだは湾生で、初めは淡いオリーブ灰色、のちに紫褐色から紫黒色になり、縁がより淡いことが多い。柄は長く、細く、波打ち、繊維質で、淡いクリーム色からバフ色、つばはなく、基部付近に淡い青緑色の変色が出ることがある。施肥されていない草原や牧草地に生じ、しばしば草や苔の間に生え、糞の上に直接は生えない。",
+      "cap": "傘は直径 0.5–2 cm。鋭く円錐形から鐘形で、幅よりやや高く、決して扁平にならず、はっきりした先のとがったうぼがある。表面は滑らかで、湿っているときはわずかに粘り、縁には条線がある。色は吸湿変色性で、湿時は栗色からオリーブ褐色、乾燥すると淡いクリーム色、黄土色またはバフ色になる。",
+      "hymenium": "ひだは密で湾生、若いときは淡いオリーブ灰色、胞子が熟すにつれて紫褐色から紫黒色になり、縁がより淡いことが多い。",
+      "stipe": "柄は長さ 4–10 cm、太さ 0.2–0.3 cm。細く、強靱で繊維質、ふつう波打ち、淡いクリーム色からバフ色で、つばはない。基部に淡い青緑色の変色が出ることがある。",
+      "flesh": "肉は薄い。においはややかび臭い、あるいはわずかに粉状。この種は味わってはならない。幻覚性があり、食べたあと病院での治療を要した人もいる。",
+      "sporePrint": "胞子紋はごく濃い紫褐色。胞子は 11.5–14.5 × 7–9 µm、楕円形で滑らか。",
+      "habitat": "施肥されていない草原や牧草地で腐生し、より高い放牧斜面も含み、ときに芝生や低地の草地にも見られる。糞の上に直接は生えない。夏と秋に子実体をつける。",
+      "uses": "有毒である。このきのこはシロシビンを含むため幻覚性がある。食べると嘔吐、胃痛、不安を引き起こし、場合によっては入院に至ることがある。規制物質であり、イギリスを含む多くの国で所持や販売は違法である。",
+      "confusion": "Panaeolina foenisecii は鋭いうぼのない、より幅広い凸形の傘をもち、芝生にふつうである。Panaeolus papilionaceus および他の Panaeolus 類はまだらな黒いひだをもち、しばしば糞の上に生える。Pholiotina rugosa はさび褐色のひだと明瞭なつばをもち、一部の Pholiotina は致死的に有毒である。Inocybe geophylla および他の Inocybe 類は繊維質で裂けた円錐形の傘と褐色のひだをもつことがあり、いくつかは深刻な毒性がある。Conocybe 類はさび褐色のひだをもつ。類似のきのこの一部が致死的であるため、この種は決して食べてはならない。",
+      "notes": "最も有用な野外形質は、決して扁平にならない鋭く円錐形の傘と先のとがったうぼ、紫黒色のひだ、つばのない長く波打つ柄、そして糞の上ではなく草原に生じることである。柄の基部の淡い青緑色の変色は、ある場合には助けになるが、常に明らかとは限らない。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q503359"
+      ],
+      "label": "リバティーキャップ"
+    },
+    "ko": {
+      "description": "뾰족한 원추형으로 납작해지지 않고 젖꼭지처럼 뾰족한 중앙 돌기로 끝나는 갓을 가진 작은 초지 버섯이다. 젖었을 때 갓은 밤갈색에서 올리브갈색이며 약간 끈적하고 가장자리에 가는 줄무늬가 있다. 마르면 가운데에서 바깥쪽으로 옅은 크림색, 황토색 또는 버프색으로 옅어진다. 빽빽한 주름은 붙은형이며, 처음에는 옅은 올리브회색이다가 나중에는 자갈색에서 자흑색이 되고, 가장자리가 더 옅은 경우가 많다. 대는 길고 가늘며 물결치고 섬유질이며, 옅은 크림색에서 버프색이고 가락지가 없으며, 기부 근처에 옅은 청록색 변색이 나타날 수 있다. 비료를 주지 않은 초지와 목초지에서, 흔히 풀과 이끼 사이에 자라며, 똥 위에는 직접 나지 않는다.",
+      "cap": "갓은 지름 0.5–2 cm이다. 뾰족한 원추형에서 종형이며, 너비보다 약간 높고, 결코 납작해지지 않으며, 뚜렷한 뾰족한 중앙 돌기가 있다. 표면은 매끄럽고 젖었을 때 약간 끈적하며, 가장자리에는 줄무늬가 있다. 색깔은 흡습변색성이다. 젖었을 때는 밤갈색에서 올리브갈색, 마르면 옅은 크림색, 황토색 또는 버프색이다.",
+      "hymenium": "주름은 빽빽하고 붙은형이며, 어릴 때는 옅은 올리브회색이고, 포자가 익으면 자갈색에서 자흑색이 되며, 가장자리가 더 옅은 경우가 많다.",
+      "stipe": "대는 길이 4–10 cm, 두께 0.2–0.3 cm이다. 가늘고 질기며 섬유질이고, 보통 물결치며, 옅은 크림색에서 버프색이고 가락지가 없다. 기부에 옅은 청록색 변색이 나타날 수 있다.",
+      "flesh": "살은 얇다. 냄새는 퀴퀴하거나 약간 밀가루 같다. 이 종은 맛보아서는 안 된다. 환각성이 있으며, 먹은 뒤 병원 치료가 필요했던 사람도 있다.",
+      "sporePrint": "포자무늬는 매우 진한 자갈색이다. 포자는 11.5–14.5 × 7–9 µm이며, 타원형이고 매끈하다.",
+      "habitat": "비료를 주지 않은 초지와 목초지에서 부생하며, 더 높은 방목 비탈을 포함하고, 때로는 잔디밭과 저지 초지에서도 나타난다. 똥 위에는 직접 나지 않는다. 여름과 가을에 자실체를 만든다.",
+      "uses": "독성이 있다. 이 버섯은 실로시빈을 함유하므로 환각성이 있다. 먹으면 구토, 복통, 불안을 일으킬 수 있고, 어떤 경우에는 입원이 필요하다. 규제 물질이며, 영국을 포함한 많은 나라에서 소지나 판매가 불법이다.",
+      "confusion": "Panaeolina foenisecii 는 날카로운 돌기가 없는 더 넓고 볼록한 갓을 가지며 잔디밭에 흔하다. Panaeolus papilionaceus 와 다른 Panaeolus 종은 얼룩덜룩한 검은 주름을 가지며 종종 똥 위에 난다. Pholiotina rugosa 는 녹갈색 주름과 뚜렷한 가락지가 있고, 일부 Pholiotina 종은 치명적으로 유독하다. Inocybe geophylla 와 다른 Inocybe 종은 섬유질이고 갈라진 원추형 갓과 갈색 주름을 가질 수 있으며, 여럿이 심하게 유독하다. Conocybe 종은 녹갈색 주름을 가진다. 닮은 버섯 가운데 일부가 치명적이므로, 이 종은 절대 먹어서는 안 된다.",
+      "notes": "가장 유용한 야외 형질은 결코 납작해지지 않는 뾰족한 원추형 갓과 뾰족한 중앙 돌기, 자흑색 주름, 가락지 없는 길고 물결치는 대, 그리고 똥이 아닌 초지에서의 생육이다. 대가 기부의 옅은 청록색 변색은 있을 때 도움이 되지만, 언제나 분명하지는 않다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas pievų grybas su stačiai kūgiška kepurėle, kuri nesuplokštėja ir baigiasi smailia, speneliška kumburu. Drėgna kepurėlė yra kaštoninė iki alyvuogių rudos, šiek tiek lipni ir pakraštyje smulkiai raukšlėta; džiūdama blunka nuo centro į išorę iki blyškiai kreminės, ochrinės ar buff spalvos. Tankios lakštelės yra priaugusios, pirma blyškiai alyvuogių pilkos, vėliau purpurinės rudos iki purpurinės juodos, dažnai šviesesniu ašmeniu. Kotelis ilgas, plonas, banguotas ir skaidulinis, blyškiai kreminis iki buff, be žiedo, ir prie pagrindo gali rodyti silpną melsvai žalią nusidažymą. Auga netręšiamoje pievoje ir ganykloje, dažnai tarp žolių ir samanų, o ne tiesiai ant mėšlo.",
+      "cap": "Kepurėlė yra 0,5–2 cm pločio. Ji stačiai kūgiška iki varpeliška, šiek tiek aukštesnė nei platesnė, niekada nesuplokštėja ir turi ryškų smailų kumburą. Paviršius lygus ir drėgnas šiek tiek lipnus, kraštas raukšlėtas. Spalva higrofaninė: drėgna kaštoninė iki alyvuogių rudos, džiūdama blyškiai kreminė, ochrinė ar buff.",
+      "hymenium": "Lakštelės tankios ir priaugusios, jaunos blyškiai alyvuogių pilkos, o sporoms bręstant purpurinės rudos iki purpurinės juodos, dažnai šviesesniu ašmeniu.",
+      "stipe": "Kotelis yra 4–10 cm ilgio ir 0,2–0,3 cm storio. Jis plonas, tvirtas ir skaidulinis, paprastai banguotas, blyškiai kreminis iki buff, be žiedo. Pagrindas gali rodyti silpną melsvai žalią nusidažymą.",
+      "flesh": "Mėsa plona. Kvapas tvankus arba šiek tiek miltinis. Šios rūšies negalima ragauti: ji haliucinogeninė, ir kai kurie žmonės po jos suvalgymo turėjo būti gydomi ligoninėje.",
+      "sporePrint": "Sporų milteliai labai tamsiai purpuriniai rudi. Sporos yra 11,5–14,5 × 7–9 µm, elipsoidinės ir lygios.",
+      "habitat": "Auga kaip saprotrofas netręšiamoje pievoje ir ganykloje, taip pat aukštesniuose ganomuose šlaituose, o kartais ir vejose bei žemumų pievose. Neauga tiesiai ant mėšlo. Vaisiakūnius sudaro vasarą ir rudenį.",
+      "uses": "Ji nuodinga. Grybas haliucinogeninis, nes turi psilocibino. Suvalgius gali kilti vėmimas, skrandžio skausmas, nerimas ir kai kuriais atvejais hospitalizacija. Tai kontroliuojama medžiaga, o turėjimas ar pardavimas daugelyje šalių, įskaitant Jungtinę Karalystę, yra neteisėti.",
+      "confusion": "Panaeolina foenisecii turi platesnę, iškilią kepurėlę be smailaus kumburo ir dažna vejose. Panaeolus papilionaceus ir kitos Panaeolus rūšys turi dėmėtas juodas lakšteles ir dažnai auga ant mėšlo. Pholiotina rugosa turi rūdžių rudas lakšteles ir ryškų žiedą; kai kurios Pholiotina rūšys yra mirtinai nuodingos. Inocybe geophylla ir kitos Inocybe rūšys gali turėti skaidulinę, sutrūkinėjusią kūgišką kepurėlę ir rudas lakšteles, o kelios yra smarkiai nuodingos. Conocybe rūšys turi rūdžių rudas lakšteles. Kadangi kai kurie panašūs grybai yra mirtini, šios rūšies niekada negalima valgyti.",
+      "notes": "Naudingiausi lauko požymiai yra niekada nesuplokštėjanti, stačiai kūgiška kepurėlė su smailu kumburu, purpurinės juodos lakštelės, ilgas banguotas kotelis be žiedo ir augimas pievoje, o ne ant mėšlo. Silpnas melsvai žalias nusidažymas kotelio pagrinde, jei jis yra, taip pat padeda, bet ne visada akivaizdus.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "Smailiakepurė glotniagalvė"
+    },
+    "lv": {
+      "description": "Maza pļavas sēne ar asa konisku cepurīti, kas nesaplūst un beidzas ar smailu, krūtība līdzīgu umbo. Mitra cepurīte ir kastaņbrūna līdz olīvbrūnai, viegli lipīga un malā smalki svītrota; žūstot tā bālē no centra uz āru līdz gaiši krēmkrāsai, okrā vai buff. Blīvās lapiņas ir pieaugušas, sākumā gaiši olīvpelēkas, vēlāk purpurbrūnas līdz purpursmelām, bieži ar gaišāku asmeni. Kāts ir garš, tievs, viļņots un šķiedrains, gaiši krēmkrāsas līdz buff, bez gredzena, un pie pamatnes var rādīt vāju zili zaļu iekrāsojumu. Tā aug nemēslotā pļavā un ganībās, bieži starp zālēm un sūnām, un ne tieši uz mēsliem.",
+      "cap": "Cepurīte ir 0,5–2 cm plata. Tā ir asa koniska līdz zvanveida, nedaudz augstāka nekā plata, nekad nesaplūst un tai ir skaidrs smails umbo. Virsma ir gluda un mitra viegli lipīga, mala ir svītrota. Krāsa ir higrofāna: mitra kastaņbrūna līdz olīvbrūnai, žūstot gaiši krēmkrāsas, okra vai buff.",
+      "hymenium": "Lapiņas ir blīvas un pieaugušas, jaunas gaiši olīvpelēkas un, sporām nogatavojoties, purpurbrūnas līdz purpursmelām, bieži ar gaišāku asmeni.",
+      "stipe": "Kāts ir 4–10 cm garš un 0,2–0,3 cm biezs. Tas ir tievs, izturīgs un šķiedrains, parasti viļņots, gaiši krēmkrāsas līdz buff, bez gredzena. Pamatne var rādīt vāju zili zaļu iekrāsojumu.",
+      "flesh": "Mīkstums ir plāns. Smarža ir piepelējusi vai viegli miltaina. Šo sugu nedrīkst nogaršot: tā ir halucinogēna, un daži cilvēki pēc ēšanas ir bijuši jāārstē slimnīcā.",
+      "sporePrint": "Sporu pulveris ir ļoti tumši purpurbrūns. Sporas ir 11,5–14,5 × 7–9 µm, elipsoidālas un gludas.",
+      "habitat": "Tā aug kā saprotrofs nemēslotā pļavā un ganībās, arī augstākās noganītās nogāzēs, un dažreiz zālienos un zemieņu pļavās. Tā neaug tieši uz mēsliem. Augļķermeņus veido vasarā un rudenī.",
+      "uses": "Tā ir indīga. Sēne ir halucinogēna, jo satur psilocibīnu. Ēšana var izraisīt vemšanu, sāpes kuņģī, trauksmi un dažos gadījumos hospitalizāciju. Tā ir kontrolēta viela, un glabāšana vai pārdošana daudzās valstīs, tostarp Apvienotajā Karalistē, ir nelikumīga.",
+      "confusion": "Panaeolina foenisecii ir platāka, izliekta cepurīte bez asa umbo un ir parasta zālienos. Panaeolus papilionaceus un citas Panaeolus sugas ir plankumaini melnām lapiņām un bieži aug uz mēsliem. Pholiotina rugosa ir rūsas brūnas lapiņas un skaidrs gredzens; dažas Pholiotina sugas ir nāvējoši indīgas. Inocybe geophylla un citas Inocybe sugas var būt šķiedrainu, saplaisājušu konisku cepurīti un brūnām lapiņām, un vairākas ir nopietni indīgas. Conocybe sugām ir rūsas brūnas lapiņas. Tā kā dažas līdzīgas sēnes ir nāvējošas, šo sugu nekad nedrīkst ēst.",
+      "notes": "Noderīgākās lauka pazīmes ir nekad nesaplūstoša, asa koniska cepurīte ar smailu umbo, purpursmelas lapiņas, garš viļņots kāts bez gredzena un augšana pļavā, ne uz mēsliem. Vājš zili zaļš iekrāsojums kāta pamatnē, ja tas ir, arī palīdz, bet ne vienmēr ir acīmredzams.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q503359"
+      ],
+      "label": "Smailā kailgalve"
+    },
+    "nl": {
+      "description": "Een kleine graslandpaddenstoel met een scherp kegelvormige hoed die niet afplat en eindigt in een spitse, tepelvormige umbo. Vochtig is de hoed kastanje- tot olijfbruin, iets kleverig en fijn gestreept aan de rand; bij het drogen verbleekt hij van het midden naar buiten tot bleek roomkleurig, oker of buff. De dichte lamellen zijn aangehecht, eerst bleek olijfgrijs en later paarsbruin tot paarszwart, vaak met een lichtere snede. De steel is lang, slank, golvend en vezelig, bleek roomkleurig tot buff, zonder ring, en kan bij de basis zwak blauwgroen vlekken. Hij groeit in onbemest grasland en weiland, vaak tussen grassen en mos, en niet rechtstreeks op mest.",
+      "cap": "De hoed is 0,5–2 cm breed. Hij is scherp kegelvormig tot klokvormig, iets hoger dan breed, plat nooit af en heeft een duidelijke spitse umbo. Het oppervlak is glad en vochtig iets kleverig, de rand is gestreept. De kleur is hygrofaan: vochtig kastanje- tot olijfbruin, droog bleek roomkleurig, oker of buff.",
+      "hymenium": "De lamellen zijn dicht opeen en aangehecht, jong bleek olijfgrijs en bij rijpe sporen paarsbruin tot paarszwart, vaak met een lichtere snede.",
+      "stipe": "De steel is 4–10 cm lang en 0,2–0,3 cm dik. Hij is slank, taai en vezelig, meestal golvend, bleek roomkleurig tot buff, zonder ring. De basis kan zwak blauwgroen vlekken.",
+      "flesh": "Het vlees is dun. De geur is muf of licht meelachtig. Deze soort moet niet geproefd worden: ze is hallucinogeen, en sommige mensen hebben na het eten ziekenhuisbehandeling nodig gehad.",
+      "sporePrint": "De sporenafdruk is zeer donker paarsbruin. De sporen meten 11,5–14,5 × 7–9 µm, zijn ellipsoïdisch en glad.",
+      "habitat": "Hij groeit als saprobe in onbemest grasland en weiland, ook op hoger gelegen begraasde hellingen, en soms op gazons en in laaggelegen weilanden. Hij groeit niet rechtstreeks op mest. Hij vrucht in de zomer en de herfst.",
+      "uses": "Hij is giftig. De paddenstoel is hallucinogeen omdat hij psilocybine bevat. Het eten kan braken, maagpijn, angst en in sommige gevallen ziekenhuisopname veroorzaken. Het is een gecontroleerde stof, en bezit of verkoop is in veel landen, waaronder het Verenigd Koninkrijk, illegaal.",
+      "confusion": "Panaeolina foenisecii heeft een bredere, gewelfde hoed zonder scherpe umbo en is algemeen op gazons. Panaeolus papilionaceus en andere Panaeolus-soorten hebben gevlekte zwarte lamellen en groeien vaak op mest. Pholiotina rugosa heeft roestbruine lamellen en een duidelijke ring; sommige Pholiotina-soorten zijn dodelijk giftig. Inocybe geophylla en andere Inocybe-soorten kunnen een vezelige, gescheurde kegelvormige hoed en bruine lamellen hebben, en meerdere zijn ernstig giftig. Conocybe-soorten hebben roestbruine lamellen. Omdat sommige gelijkende paddenstoelen dodelijk zijn, mag deze soort nooit worden gegeten.",
+      "notes": "De nuttigste veldkenmerken zijn de nooit afplattende, scherp kegelvormige hoed met spitse umbo, de paarszwarte lamellen, de lange golvende steel zonder ring, en groei in grasland in plaats van op mest. Zwakke blauwgroene verkleuring aan de steelbasis, indien aanwezig, helpt ook, maar is niet altijd duidelijk.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "puntig kaalkopje"
+    },
+    "no": {
+      "description": "En liten grasmarkssopp med en skarpt kjegleformet hatt som ikke flates ut og ender i en spiss, vorteaktig umbo. I fuktig tilstand er hatten kastanje- til olivenbrun, litt klebrig og fint stripete ved randen; når den tørker, blekner den fra midten og utover til blekt krem, oker eller buff. De tette skivene er tilheftede, først blekt olivengrå og senere purpurbrune til purpursvarte, ofte med en lysere egg. Stokken er lang, slank, bølget og trådet, blekt krem til buff, uten ring, og kan nær basis vise svak blågrønn anløping. Den vokser i ugjødslet grasmark og beite, ofte blant gras og mose, og ikke direkte på gjødsel.",
+      "cap": "Hatten er 0,5–2 cm bred. Den er skarpt kjegleformet til klokkeformet, litt høyere enn bred, flates aldri ut og har en tydelig spiss umbo. Overflaten er glatt og i fuktig tilstand litt klebrig, randen er stripete. Fargen er hygrofan: i fuktig tilstand kastanje- til olivenbrun, tørr blekt krem, oker eller buff.",
+      "hymenium": "Skivene er tette og tilheftede, unge blekt olivengrå og etter hvert som sporene modnes purpurbrune til purpursvarte, ofte med en lysere egg.",
+      "stipe": "Stokken er 4–10 cm lang og 0,2–0,3 cm tykk. Den er slank, seig og trådet, vanligvis bølget, blekt krem til buff, uten ring. Basis kan vise svak blågrønn anløping.",
+      "flesh": "Kjøttet er tynt. Lukten er musten eller svakt melete. Denne arten bør ikke smakes: den er hallusinogen, og noen mennesker har trengt sykehusbehandling etter å ha spist den.",
+      "sporePrint": "Sporeavtrykket er svært mørkt purpurbrunt. Sporene måler 11,5–14,5 × 7–9 µm, er ellipsoide og glatte.",
+      "habitat": "Den vokser som saprotrof i ugjødslet grasmark og beite, også på høyere beitede skråninger, og finnes av og til på plener og i lavlandsenger. Den vokser ikke direkte på gjødsel. Den fruktifiserer om sommeren og høsten.",
+      "uses": "Den er giftig. Soppen er hallusinogen fordi den inneholder psilocybin. Å spise den kan forårsake oppkast, magesmerter, angst og i noen tilfeller sykehusinnleggelse. Det er et kontrollert stoff, og besittelse eller salg er ulovlig i mange land, inkludert Det forente kongerike.",
+      "confusion": "Panaeolina foenisecii har en bredere, hvelvet hatt uten skarp umbo og er vanlig på plener. Panaeolus papilionaceus og andre Panaeolus-arter har flekkete svarte skiver og vokser ofte på gjødsel. Pholiotina rugosa har rustbrune skiver og en tydelig ring; noen Pholiotina-arter er dødelig giftige. Inocybe geophylla og andre Inocybe-arter kan ha en trådet, sprukket kjegleformet hatt og brune skiver, og flere er alvorlig giftige. Conocybe-arter har rustbrune skiver. Fordi noen lignende sopper er dødelige, bør denne arten aldri spises.",
+      "notes": "De mest nyttige feltkjennetegnene er den aldri utflatede, skarpt kjegleformede hatten med spiss umbo, de purpursvarte skivene, den lange bølgete stokken uten ring, og vekst i grasmark framfor på gjødsel. Svak blågrønn anløping ved stokkbasen, når den er til stede, hjelper også, men er ikke alltid tydelig.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "spiss fleinsopp"
+    },
+    "pl": {
+      "description": "Mały łąkowy grzyb o ostro stożkowatym kapeluszu, który się nie spłaszcza i kończy spiczastym, brodawkowatym garbkiem. W stanie wilgotnym kapelusz jest kasztanowobrązowy do oliwkowobrązowego, lekko lepki i delikatnie żłobkowany przy brzegu; podczas wysychania blednie od środka ku brzegowi do bladokremowego, ochrowego lub płowego. Gęste blaszki są przyrośnięte, z początku blado oliwkowoszare, później purpurowobrązowe do purpurowoczarnych, często z jaśniejszym ostrzem. Trzon jest długi, cienki, falisty i włóknisty, blado kremowy do płowego, bez pierścienia, a przy podstawie bywa słabo niebieskozielono zabarwiony. Rośnie na nie nawożonej łące i pastwisku, często wśród traw i mchów, i nie rośnie bezpośrednio na odchodach.",
+      "cap": "Kapelusz ma 0,5–2 cm średnicy. Jest ostro stożkowaty do dzwonkowatego, nieco wyższy niż szerszy, nigdy się nie spłaszcza i ma wyraźny spiczasty garbk. Powierzchnia jest gładka i w stanie wilgotnym lekko lepka, brzeg jest żłobkowany. Barwa jest higrofaniczna: w stanie wilgotnym kasztanowobrązowa do oliwkowobrązowej, po wyschnięciu blado kremowa, ochrowa lub płowa.",
+      "hymenium": "Blaszki są gęste i przyrośnięte, w młodości blado oliwkowoszare, a w miarę dojrzewania zarodników purpurowobrązowe do purpurowoczarnych, często z jaśniejszym ostrzem.",
+      "stipe": "Trzon ma 4–10 cm długości i 0,2–0,3 cm grubości. Jest cienki, łykowaty i włóknisty, zwykle falisty, blado kremowy do płowego, bez pierścienia. Podstawa bywa słabo niebieskozielono zabarwiona.",
+      "flesh": "Miąższ jest cienki. Zapach jest stęchły lub lekko mączny. Tego gatunku nie należy smakować: jest halucynogenny, a niektórzy ludzie po jego zjedzeniu wymagali leczenia szpitalnego.",
+      "sporePrint": "Wysyp zarodników jest bardzo ciemnopurpurowobrązowy. Zarodniki mają 11,5–14,5 × 7–9 µm, są elipsoidalne i gładkie.",
+      "habitat": "Rośnie jako saprotrof na nie nawożonej łące i pastwisku, w tym na wyższych wypasanych zboczach, a czasem także na trawnikach i łąkach nizinnych. Nie rośnie bezpośrednio na odchodach. Owocniki tworzy latem i jesienią.",
+      "uses": "Jest trujący. Grzyb jest halucynogenny, ponieważ zawiera psylocybinę. Zjedzenie go może spowodować wymioty, ból żołądka, lęk, a w niektórych przypadkach hospitalizację. Jest substancją kontrolowaną, a posiadanie lub sprzedaż są w wielu krajach, w tym w Zjednoczonym Królestwie, nielegalne.",
+      "confusion": "Panaeolina foenisecii ma szerszy, wypukły kapelusz bez ostrego garbka i jest pospolita na trawnikach. Panaeolus papilionaceus i inne gatunki z rodzaju Panaeolus mają cętkowane czarne blaszki i często rosną na odchodach. Pholiotina rugosa ma rdzawobrązowe blaszki i wyraźny pierścień; niektóre gatunki z rodzaju Pholiotina są śmiertelnie trujące. Inocybe geophylla i inne gatunki z rodzaju Inocybe mogą mieć włóknisty, popękany stożkowaty kapelusz i brązowe blaszki, a kilka z nich jest silnie trujących. Gatunki z rodzaju Conocybe mają rdzawobrązowe blaszki. Ponieważ niektóre podobne grzyby są śmiertelnie trujące, tego gatunku nigdy nie należy jeść.",
+      "notes": "Najbardziej przydatne cechy w terenie to nigdy nie spłaszczający się, ostro stożkowaty kapelusz z spiczastym garbkiem, purpurowoczarne blaszki, długi falisty trzon bez pierścienia oraz wzrost na łące, a nie na odchodach. Słabe niebieskozielone zabarwienie podstawy trzonu, jeśli występuje, również pomaga, ale nie zawsze jest oczywiste.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "łysiczka lancetowata"
+    },
+    "pt": {
+      "description": "Um pequeno cogumelo de prado com chapéu nitidamente cónico, que não se aplana e termina num umbo agudo, em mamilo. Em húmido o chapéu é castanho-avermelhado a castanho-azeitona, ligeiramente pegajoso e finamente estriado na margem; ao secar empalidece do centro para fora até um creme pálido, ocre ou buf. As lâminas apertadas são anexas, primeiro cinzento-azeitona pálido e depois pardo-púrpura a negro-púrpura, muitas vezes com um fio mais pálido. O pé é longo, delgado, ondulado e fibroso, creme pálido a buf, sem anel, e pode mostrar perto da base uma ténue coloração azul-esverdeada. Cresce em prados e pastagens não fertilizados, muitas vezes entre gramíneas e musgos, e não diretamente sobre estrume.",
+      "cap": "O chapéu mede 0,5–2 cm de diâmetro. É nitidamente cónico a campanulado, um pouco mais alto do que largo, nunca se aplana e tem um umbo agudo nítido. A superfície é lisa e em húmido ligeiramente pegajosa, a margem é estriada. A cor é higrófana: em húmido castanho-avermelhado a castanho-azeitona, ao secar creme pálido, ocre ou buf.",
+      "hymenium": "As lâminas são apertadas e anexas, cinzento-azeitona pálido quando jovens e pardo-púrpura a negro-púrpura à medida que os esporos amadurecem, muitas vezes com um fio mais pálido.",
+      "stipe": "O pé mede 4–10 cm de comprimento e 0,2–0,3 cm de espessura. É delgado, tenaz e fibroso, habitualmente ondulado, creme pálido a buf, sem anel. A base pode mostrar uma ténue coloração azul-esverdeada.",
+      "flesh": "A carne é fina. O cheiro é um pouco mofado ou ligeiramente farináceo. Esta espécie não deve ser provada: é alucinogénica, e algumas pessoas precisaram de tratamento hospitalar depois de a comerem.",
+      "sporePrint": "A esporada é pardo-púrpura muito escuro. Os esporos medem 11,5–14,5 × 7–9 µm, são elipsoides e lisos.",
+      "habitat": "Cresce como sapróbio em prados e pastagens não fertilizados, incluindo encostas pastoreadas mais altas, e por vezes em relvados e prados de terras baixas. Não cresce diretamente sobre estrume. Frutifica no verão e no outono.",
+      "uses": "É venenoso. O cogumelo é alucinogénico porque contém psilocibina. Comê-lo pode causar vómitos, dor de estômago, ansiedade e, em alguns casos, hospitalização. É uma substância controlada, e possuí-lo ou vendê-lo é ilegal em muitos países, incluindo o Reino Unido.",
+      "confusion": "Panaeolina foenisecii tem um chapéu mais largo, convexo, sem umbo agudo, e é comum em relvados. Panaeolus papilionaceus e outras espécies de Panaeolus têm lâminas negras mosqueadas e crescem muitas vezes sobre estrume. Pholiotina rugosa tem lâminas pardo-ferrugem e um anel nítido; algumas espécies de Pholiotina são mortalmente venenosas. Inocybe geophylla e outras Inocybe podem ter um chapéu cónico fibroso e fendido e lâminas pardas, e várias são gravemente venenosas. As espécies de Conocybe têm lâminas pardo-ferrugem. Como alguns cogumelos semelhantes são mortais, esta espécie nunca deve ser comida.",
+      "notes": "Os caracteres de campo mais úteis são o chapéu nitidamente cónico que nunca se aplana, com umbo agudo, as lâminas negro-púrpura, o longo pé ondulado sem anel, e o crescimento em prado e não sobre estrume. Uma ténue coloração azul-esverdeada na base do pé, quando presente, também ajuda, mas nem sempre é evidente.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică de pajiște, cu pălărie net conică, care nu se aplatizează și se termină cu un umbo ascuțit, mamelonat. Umedă, pălăria este brun-castanie până la brun-oliv, ușor vâscoasă și fin striată la margine; pe măsură ce se usucă, palidizează de la centru spre exterior în crem pal, ocru sau buf. Lamelele dese sunt adnate, mai întâi gri-oliv pal, apoi brun-purpuriu până la negru-purpuriu, adesea cu muchia mai palidă. Piciorul este lung, subțire, ondulat și fibros, crem pal până la buf, fără inel, și poate arăta lângă bază o slabă colorație albastru-verzuie. Crește pe pajiști și pășuni nefertilizate, adesea printre ierburi și mușchi, nu direct pe bălegar.",
+      "cap": "Pălăria are 0,5–2 cm în diametru. Este net conică până la campanulată, puțin mai înaltă decât lată, nu se aplatizează niciodată și are un umbo ascuțit distinct. Suprafața este netedă și, umedă, ușor vâscoasă, marginea este striată. Culoarea este higrofană: umedă brun-castanie până la brun-oliv, uscată crem pal, ocru sau buf.",
+      "hymenium": "Lamelele sunt dese și adnate, gri-oliv pal la tinerețe și brun-purpuriu până la negru-purpuriu pe măsură ce sporii se coc, adesea cu muchia mai palidă.",
+      "stipe": "Piciorul are 4–10 cm lungime și 0,2–0,3 cm grosime. Este subțire, tenace și fibros, de obicei ondulat, crem pal până la buf, fără inel. Baza poate arăta o slabă colorație albastru-verzuie.",
+      "flesh": "Carnea este subțire. Mirosul este un pic mucegăit sau ușor făinos. Această specie nu trebuie gustată: este halucinogenă, iar unii oameni au avut nevoie de îngrijire spitalicească după ce au mâncat-o.",
+      "sporePrint": "Sporada este brun-purpuriu foarte închis. Sporii măsoară 11,5–14,5 × 7–9 µm, sunt elipsoidali și netezi.",
+      "habitat": "Crește ca saprotrof pe pajiști și pășuni nefertilizate, inclusiv pe versanți pășunați mai înalți, și uneori pe gazon și în lunci de câmpie. Nu crește direct pe bălegar. Fructifică vara și toamna.",
+      "uses": "Este otrăvitoare. Ciuperca este halucinogenă deoarece conține psilocibină. Consumul poate provoca vărsături, dureri de stomac, anxietate și, în unele cazuri, spitalizare. Este o substanță controlată, iar deținerea sau vânzarea sunt ilegale în multe țări, inclusiv în Regatul Unit.",
+      "confusion": "Panaeolina foenisecii are o pălărie mai lată, convexă, fără umbo ascuțit, și este comună pe gazon. Panaeolus papilionaceus și alte specii de Panaeolus au lamele negre pătate și cresc adesea pe bălegar. Pholiotina rugosa are lamele brun-ruginii și un inel distinct; unele specii de Pholiotina sunt mortal otrăvitoare. Inocybe geophylla și alte Inocybe pot avea o pălărie conică fibroasă și crăpată și lamele brune, iar mai multe sunt grav otrăvitoare. Speciile de Conocybe au lamele brun-ruginii. Pentru că unele ciuperci asemănătoare sunt mortale, această specie nu trebuie mâncată niciodată.",
+      "notes": "Cele mai utile caractere de teren sunt pălăria net conică care nu se aplatizează niciodată, cu umbo ascuțit, lamelele negru-purpuriu, piciorul lung ondulat fără inel, și creșterea pe pajiște, nu pe bălegar. O slabă colorație albastru-verzuie la baza piciorului, când este prezentă, ajută și ea, dar nu este întotdeauna evidentă.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой луговой гриб с резко конической шляпкой, которая не расправляется и заканчивается острым, сосочковидным бугорком. Во влажном состоянии шляпка каштаново-коричневая до оливково-коричневой, слегка клейкая и тонко полосатая по краю; при высыхании она бледнеет от центра к краю до бледно-кремовой, охристой или палевой. Частые пластинки приросшие, сначала бледно-оливково-серые, затем пурпурно-коричневые до пурпурно-чёрных, часто с более бледным краем. Ножка длинная, тонкая, волнистая и волокнистая, бледно-кремовая до палевой, без кольца и у основания может быть слабо сине-зелёно окрашена. Растёт на не удобренных лугах и пастбищах, часто среди трав и мхов, и не непосредственно на навозе.",
+      "cap": "Шляпка 0,5–2 cm в диаметре. Она резко коническая до колокольчатой, немного выше, чем шире, никогда не расправляется и имеет отчётливый острый бугорок. Поверхность гладкая и во влажном состоянии слегка клейкая, край полосатый. Окраска гигрофанная: во влажном состоянии каштаново-коричневая до оливково-коричневой, при высыхании бледно-кремовая, охристая или палевая.",
+      "hymenium": "Пластинки частые и приросшие, в молодости бледно-оливково-серые, а по мере созревания спор пурпурно-коричневые до пурпурно-чёрных, часто с более бледным краем.",
+      "stipe": "Ножка 4–10 cm длиной и 0,2–0,3 cm толщиной. Она тонкая, упругая и волокнистая, обычно волнистая, бледно-кремовая до палевой, без кольца. Основание может быть слабо сине-зелёно окрашено.",
+      "flesh": "Мякоть тонкая. Запах затхлый или слегка мучнистый. Этот вид не следует пробовать на вкус: он галлюциногенный, и некоторые люди после употребления нуждались в больничном лечении.",
+      "sporePrint": "Споровый порошок очень тёмно-пурпурно-коричневый. Споры 11,5–14,5 × 7–9 µm, эллипсоидальные и гладкие.",
+      "habitat": "Растёт как сапротроф на не удобренных лугах и пастбищах, в том числе на более высоких стравленных склонах, а иногда на газонах и в низинных лугах. Не растёт непосредственно на навозе. Плодовые тела образует летом и осенью.",
+      "uses": "Он ядовит. Гриб галлюциногенный, потому что содержит псилоцибин. Употребление может вызвать рвоту, боль в желудке, тревогу и в некоторых случаях госпитализацию. Это контролируемое вещество, а хранение или продажа во многих странах, включая Соединённое Королевство, незаконны.",
+      "confusion": "Panaeolina foenisecii имеет более широкую выпуклую шляпку без острого бугорка и обычен на газонах. Panaeolus papilionaceus и другие виды Panaeolus имеют пятнистые чёрные пластинки и часто растут на навозе. Pholiotina rugosa имеет ржаво-коричневые пластинки и отчётливое кольцо; некоторые виды Pholiotina смертельно ядовиты. Inocybe geophylla и другие виды Inocybe могут иметь волокнистую, растрескавшуюся коническую шляпку и коричневые пластинки, и некоторые из них серьёзно ядовиты. Виды Conocybe имеют ржаво-коричневые пластинки. Поскольку некоторые сходные грибы смертельны, этот вид никогда не следует есть.",
+      "notes": "Наиболее полезные полевые признаки — никогда не расправляющаяся резко коническая шляпка с острым бугорком, пурпурно-чёрные пластинки, длинная волнистая ножка без кольца и рост на лугу, а не на навозе. Слабое сине-зелёное окрашивание у основания ножки, если оно есть, тоже помогает, но не всегда очевидно.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "Псилоцибе полуланцетовидная"
+    },
+    "sk": {
+      "description": "Malá lúčna huba s ostro kužeľovitým klobúkom, ktorý sa nesplošťuje a končí špicatým, bradavkovitým hrboľom. Za vlhka je klobúk gaštanovohnedý až olivovohnedý, mierne lepkavý a na okraji jemne ryhovaný; pri vysychaní bledne od stredu smerom von do bledokrémovej, okrovej alebo plavej farby. Husté lupele sú pripojené, spočiatku bledoolivovosivé a neskôr purpurovohnedé až purpurovočierne, často so svetlejším ostrím. Hlúbik je dlhý, tenký, zvlnený a vláknitý, bledokrémový až plavý, bez prsteňa a pri báze býva slabo modrozeleno sfarbený. Rastie na nehnojenej lúke a pastvine, často medzi trávami a machom, a nerastie priamo na truse.",
+      "cap": "Klobúk meria 0,5–2 cm v priemere. Je ostro kužeľovitý až zvoncovitý, o niečo vyšší ako široký, nikdy sa nesplošťuje a má zreteľný špicatý hrboľ. Povrch je hladký a za vlhka mierne lepkavý, okraj je ryhovaný. Farba je hygrofánna: za vlhka gaštanovohnedá až olivovohnedá, za sucha bledokrémová, okrová alebo plavá.",
+      "hymenium": "Lupele sú husté a pripojené, v mladosti bledoolivovosivé a pri dozrievaní výtrusov purpurovohnedé až purpurovočierne, často so svetlejším ostrím.",
+      "stipe": "Hlúbik je 4–10 cm dlhý a 0,2–0,3 cm hrubý. Je tenký, tuhý a vláknitý, zvyčajne zvlnený, bledokrémový až plavý, bez prsteňa. Báza býva slabo modrozeleno sfarbená.",
+      "flesh": "Dužina je tenká. Vôňa je zatuchnutá alebo slabo múčna. Táto huba sa nemá ochutnávať: je halucinogénna a niektorí ľudia po jej požití potrebovali nemocničné ošetrenie.",
+      "sporePrint": "Výtrusný prach je veľmi tmavopurpurovohnedý. Výtrusy merajú 11,5–14,5 × 7–9 µm, sú elipsoidné a hladké.",
+      "habitat": "Rastie ako saprotrof na nehnojenej lúke a pastvine, vrátane vyšších spásaných svahov, a niekedy aj na trávnikoch a v nížinných lúkach. Nerastie priamo na truse. Plodnice tvorí v lete a na jeseň.",
+      "uses": "Je jedovatá. Huba je halucinogénna, pretože obsahuje psilocybín. Po požití vie vyvolať zvracanie, bolesť žalúdka, úzkosť a v niektorých prípadoch hospitalizáciu. Ide o kontrolovanú látku a držanie alebo predaj je v mnohých krajinách, vrátane Spojeného kráľovstva, nezákonné.",
+      "confusion": "Panaeolina foenisecii má širší, klenutý klobúk bez ostrého hrbola a je bežná na trávnikoch. Panaeolus papilionaceus a ďalšie druhy rodu Panaeolus majú škvrnité čierne lupele a často rastú na truse. Pholiotina rugosa má hrdzavohnedé lupele a zreteľný prsteň; niektoré druhy rodu Pholiotina sú smrteľne jedovaté. Inocybe geophylla a ďalšie druhy rodu Inocybe môžu mať vláknitý, popraskaný kužeľovitý klobúk a hnedé lupele a niektoré sú ťažko jedovaté. Druhy rodu Conocybe majú hrdzavohnedé lupele. Pretože niektoré podobné huby sú smrteľne jedovaté, tento druh sa nemá jesť.",
+      "notes": "Najužitočnejšími znakmi v teréne sú ostro kužeľovitý klobúk, ktorý sa nesplošťuje a má špicatý hrboľ, purpurovočierne lupele, dlhý zvlnený hlúbik bez prsteňa a rast na lúke, nie na truse. Slabé modrozelené sfarbenie bázy hlúbika, ak je prítomné, tiež pomáha, ale nie je vždy zrejmé.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Psilocybe-semilanceata/holohlavec-koncisty/lysohlavka-kopinata/ID115",
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://botany.cz/cs/psilocybe-semilanceata/"
+      ],
+      "label": "holohlavec končistý"
+    },
+    "sl": {
+      "description": "Majhna travniška goba z ostro stožčastim klobukom, ki se ne splošči in se konča s koničastim, bradavičastim grbico. V vlažnem stanju je klobuk kostanjevo rjav do oljčno rjav, rahlo lepljiv in ob robu fino nažlebkan; ob sušenju bledi od središča navzven v bledo smetanovo, okrasto ali rumenkasto barvo. Goste lističe so prirasle, sprva bledo oljčno sive, pozneje škrlatno rjave do škrlatno črne, pogosto s svetlejšim robom. Bet je dolg, tanek, valovit in vlaknat, bledo smetanov do rumenkast, brez obročka, pri dnišču pa je lahko šibko modrozeleno obarvan. Raste na negnojenem travniku in paši, pogosto med travami in mahom, in ne raste neposredno na iztrebkih.",
+      "cap": "Klobuk meri 0,5–2 cm v premeru. Je ostro stožčast do zvonast, nekoliko višji kot širok, se nikoli ne splošči in ima izrazit koničast grbico. Površina je gladka in v vlažnem stanju rahlo lepljiva, rob je nažlebkan. Barva je higrofanska: v vlažnem stanju kostanjevo rjava do oljčno rjava, ob sušenju bledo smetanova, okrasta ali rumenkasta.",
+      "hymenium": "Lističe so goste in prirasle, v mladosti bledo oljčno sive, ob zrelosti trosov pa škrlatno rjave do škrlatno črne, pogosto s svetlejšim robom.",
+      "stipe": "Bet je 4–10 cm dolg in 0,2–0,3 cm debel. Je tanek, čvrst in vlaknat, običajno valovit, bledo smetanov do rumenkast, brez obročka. Dnišče je lahko šibko modrozeleno obarvano.",
+      "flesh": "Meso je tanko. Vonj je zatohlost ali rahlo mokast. Te vrste se ne sme okušati: je halucinogena in nekateri ljudje so po zaužitju potrebovali bolnišnično oskrbo.",
+      "sporePrint": "Trosni prah je zelo temno škrlatno rjav. Trosi merijo 11,5–14,5 × 7–9 µm, so elipsoidni in gladki.",
+      "habitat": "Raste kot saprotrof na negnojenem travniku in paši, vključno z višjimi pašnimi pobočji, včasih tudi na trateh in nižinskih travnikih. Ne raste neposredno na iztrebkih. Plodišča tvori poleti in jeseni.",
+      "uses": "Je strupena. Goba je halucinogena, ker vsebuje psilocibin. Zaužitje lahko povzroči bruhanje, bolečine v želodcu, tesnobo in v nekaterih primerih hospitalizacijo. Gre za nadzorovano snov, posedovanje ali prodaja pa je v mnogih državah, vključno z Združenim kraljestvom, nezakonito.",
+      "confusion": "Panaeolina foenisecii ima širši, izbočen klobuk brez ostrega grbica in je pogosta na trateh. Panaeolus papilionaceus in druge vrste rodu Panaeolus imajo lisaste črne lističe in pogosto rastejo na iztrebkih. Pholiotina rugosa ima rjasto rjave lističe in izrazit obroček; nekatere vrste rodu Pholiotina so smrtno strupene. Inocybe geophylla in druge vrste rodu Inocybe imajo lahko vlaknat, razpokan stožčast klobuk in rjave lističe, več pa jih je resno strupenih. Vrste rodu Conocybe imajo rjasto rjave lističe. Ker so nekateri podobni gobi smrtno strupeni, te vrste nikoli ne smemo jesti.",
+      "notes": "Najuporabnejši terenski znaki so ostro stožčast klobuk, ki se nikoli ne splošči in ima koničast grbico, škrlatno črne lističe, dolg valovit bet brez obročka ter rast na travniku, ne na iztrebkih. Šibko modrozeleno obarvanje dnišča beta, če je prisotno, prav tako pomaga, vendar ni vedno očitno.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "zašiljena gologlavka"
+    },
+    "sr": {
+      "description": "Мала ливадска гљива са оштро купастим шеширом који се не спљоштава и завршава шиљатим, брадавичастим квржицом. Док је влажан, шешир је кестењастосмеђ до маслинастосмеђ, благо лепљив и на рубu фино избраздан; како се суши, бледи од средишта ка споља у бледо крем, окерасту или жућкасту боју. Густи листићи су прирасли, испрва бледо маслинастосиви, касније пурпурносмеђи до пурпурноцрни, често са светлијим рубом. Дршка је дуга, танка, таласаста и влакнаста, бледо крем до жућкаста, без прстена, а при дну може бити слабо плавозелено обојена. Расте на неђубреној ливади и пашњаку, често међу травама и маховином, и не расте непосредно на измету.",
+      "cap": "Шешир има 0,5–2 cm у пречнику. Оштро је купаст до звонаст, мало виши него шири, никад се не спљоштава и има изразит шиљати квржицу. Површина је глатка и у влажном стању благо лепљива, руб је избраздан. Боја је хигрофана: у влажном стању кестењастосмеђа до маслинастосмеђа, при сушењу бледо крем, окераста или жућкаста.",
+      "hymenium": "Листићи су густи и прирасли, у младости бледо маслинастосиви, а како споре сазревају постају пурпурносмеђи до пурпурноцрни, често са светлијим рубом.",
+      "stipe": "Дршка је 4–10 cm дуга и 0,2–0,3 cm дебела. Танка је, чврста и влакнаста, обично таласаста, бледо крем до жућкаста, без прстена. Дно може бити слабо плавозелено обојено.",
+      "flesh": "Месо је танко. Мирис је заударајући или благо брашнаст. Ову врсту не треба пробати: халуциногена је, а неки људи су након једења морали на болничко лечење.",
+      "sporePrint": "Отисак спора је врло тамно пурпурносмеђ. Споре мере 11,5–14,5 × 7–9 µm, елипсоидне су и глатке.",
+      "habitat": "Расте као сапротроф на неђубреној ливади и пашњаку, укључујући више напасане падине, а понекад и на травњацима и низијским ливадама. Не расте непосредно на измету. Плодна тела ствара лети и у јесен.",
+      "uses": "Отровна је. Гљива је халуциногена јер садржи псилоцибин. Једење може изазвати повраћање, бол у желуцу, анксиозност и, у неким случајевима, хоспитализацију. Реч је о контролисаној супстанци, а поседовање или продаја незаконити су у многим земљама, укључујући Уједињено Краљевство.",
+      "confusion": "Panaeolina foenisecii има шири, испупчен шешир без оштре квржице и честа је на травњацима. Panaeolus papilionaceus и друге врсте рода Panaeolus имају пегаве црне листиће и често расту на измету. Pholiotina rugosa има рђастосмеђе листиће и изразит прстен; неке врсте рода Pholiotina смртоносно су отровне. Inocybe geophylla и друге врсте рода Inocybe могу имати влакнаст, испуцао купаст шешир и смеђе листиће, а неке су озбиљно отровне. Врсте рода Conocybe имају рђастосмеђе листиће. Пошто су неке сличне гљиве смртоносно отровне, ову врсту никада не треба јести.",
+      "notes": "Најкориснија теренска обележја су оштро купаст шешир који се никад не спљоштава и има шиљату квржицу, пурпурноцрни листићи, дуга таласаста дршка без прстена и раст на ливади, а не на измету. Слабо плавозелено обојење дна дршке, ако је присутно, такође помаже, али није увек очигледно.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten gräsmarkssvamp med en skarpt kägelformad hatt som inte planas ut och slutar i en spetsig, vårtlik umbo. I fuktigt tillstånd är hatten kastanje- till olivbrun, något klibbig och fint strimmig mot kanten; när den torkar bleknar den från mitten och utåt till blekt crème, ockra eller buff. De täta skivorna är vidfästa, först blekt olivgrå och senare purpurbruna till purpursvarta, ofta med en ljusare egg. Foten är lång, smal, vågig och trådig, blekt crème till buff, utan ring, och kan nära basen visa svag blågrön anlöpning. Den växer i ogödslad gräsmark och betesmark, ofta bland gräs och mossa, och inte direkt på dynga.",
+      "cap": "Hatten är 0,5–2 cm bred. Den är skarpt kägelformad till klockformad, något högre än bred, planas aldrig ut och har en tydlig spetsig umbo. Ytan är slät och i fuktigt tillstånd något klibbig, kanten är strimmig. Färgen är hygrofan: i fuktigt tillstånd kastanje- till olivbrun, torr blekt crème, ockra eller buff.",
+      "hymenium": "Skivorna är täta och vidfästa, unga blekt olivgrå och när sporerna mognar purpurbruna till purpursvarta, ofta med en ljusare egg.",
+      "stipe": "Foten är 4–10 cm lång och 0,2–0,3 cm tjock. Den är smal, seg och trådig, vanligen vågig, blekt crème till buff, utan ring. Basen kan visa svag blågrön anlöpning.",
+      "flesh": "Köttet är tunt. Lukten är unken eller svagt mjolig. Denna art bör inte smakas: den är hallucinogen, och vissa personer har behövt sjukhusvård efter att ha ätit den.",
+      "sporePrint": "Sporavtrycket är mycket mörkt purpurbrunt. Sporerna mäter 11,5–14,5 × 7–9 µm, är ellipsoida och släta.",
+      "habitat": "Den växer som saprotrof i ogödslad gräsmark och betesmark, inklusive högre betade sluttningar, och påträffas ibland på gräsmattor och i låglandsängar. Den växer inte direkt på dynga. Den fruktifierar på sommaren och hösten.",
+      "uses": "Den är giftig. Svampen är hallucinogen eftersom den innehåller psilocybin. Att äta den kan orsaka kräkningar, magsmärta, ångest och i vissa fall sjukhusinläggning. Det är en kontrollerad substans, och innehav eller försäljning är olagligt i många länder, däribland Förenade kungariket.",
+      "confusion": "Panaeolina foenisecii har en bredare, välvd hatt utan skarp umbo och är vanlig på gräsmattor. Panaeolus papilionaceus och andra Panaeolus-arter har fläckiga svarta skivor och växer ofta på dynga. Pholiotina rugosa har rostbruna skivor och en tydlig ring; vissa Pholiotina-arter är dödligt giftiga. Inocybe geophylla och andra Inocybe-arter kan ha en trådig, sprucken kägelformad hatt och bruna skivor, och flera är allvarligt giftiga. Conocybe-arter har rostbruna skivor. Eftersom vissa liknande svampar är dödliga bör denna art aldrig ätas.",
+      "notes": "De mest användbara fältkaraktärerna är den aldrig utplanade, skarpt kägelformade hatten med spetsig umbo, de purpursvarta skivorna, den långa vågiga foten utan ring, och växt på gräsmark snarare än på dynga. Svag blågrön anlöpning vid fotbasen, när den finns, hjälper också, men är inte alltid tydlig.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5242507/vernacularNames",
+        "https://www.wikidata.org/wiki/Q503359",
+        "https://www.inaturalist.org/taxa/54025"
+      ],
+      "label": "toppslätskivling"
+    },
+    "tr": {
+      "description": "Keskin konik, düzleşmeyen ve sivri, meme biçimli bir umbo ile biten bir şapkası olan küçük bir çayır mantarıdır. Nemliyken şapka kestane kahverengisinden zeytin kahverengisine değişir, hafif yapışkan ve kenarda ince çizgilidir; kururken merkezden dışa doğru soluk krem, okr veya buff rengine solar. Sık lameller bitişiktir, önce soluk zeytin grisi, sonra morumsu kahverengiden morumsu siyaha değişir, çoğu zaman daha soluk bir kenarla. Sap uzundur, ince, dalgalı ve liflidir, soluk kremden buff rengine, halkasızdır ve tabana yakın soluk mavi-yeşil lekelenme gösterebilir. Gübrelememiş çayır ve otlaklarda, çoğu zaman otlar ve yosun arasında büyür ve doğrudan gübre üzerinde büyümez.",
+      "cap": "Şapka 0,5–2 cm genişliğindedir. Keskin konikten çan biçimine değişir, genişliğinden biraz daha yüksektir, asla düzleşmez ve belirgin sivri bir umbosu vardır. Yüzey pürüzsüzdür ve nemliyken hafif yapışkandır, kenar çizgilidir. Renk higrofandır: nemliyken kestane kahverengisinden zeytin kahverengisine, kururken soluk krem, okr veya buff rengine.",
+      "hymenium": "Lameller sık ve bitişiktir, gençken soluk zeytin grisi, sporlar olgunlaştıkça morumsu kahverengiden morumsu siyaha, çoğu zaman daha soluk bir kenarla.",
+      "stipe": "Sap 4–10 cm uzunluğunda ve 0,2–0,3 cm kalınlığındadır. İnce, dayanıklı ve liflidir, genellikle dalgalı, soluk kremden buff rengine, halkasızdır. Taban soluk mavi-yeşil lekelenme gösterebilir.",
+      "flesh": "Et incedir. Koku küflü veya hafif unludur. Bu tür tadılmamalıdır: halüsinojendir ve bazı insanlar yedikten sonra hastane tedavisi gerekmiştir.",
+      "sporePrint": "Spor izi çok koyu morumsu kahverengidir. Sporlar 11,5–14,5 × 7–9 µm, elipsoidal ve pürüzsüzdür.",
+      "habitat": "Gübrelememiş çayır ve otlaklarda, daha yüksek otlatılan yamaçlar dahil, saprotrof olarak büyür ve bazen çimenliklerde ve alçak ova çayırlarında bulunur. Doğrudan gübre üzerinde büyümez. Yazın ve sonbaharda meyve verir.",
+      "uses": "Zehirlidir. Mantar, psilosibin içerdiği için halüsinojendir. Yenmesi kusma, mide ağrısı, kaygı ve bazı durumlarda hastaneye yatırılmaya yol açabilir. Kontrollü bir maddedir ve birçok ülkede, Birleşik Krallık dahil, bulundurmak veya satmak yasadışıdır.",
+      "confusion": "Panaeolina foenisecii daha geniş, dışbükey, sivri umbosu olmayan bir şapkaya sahiptir ve çimenliklerde yaygındır. Panaeolus papilionaceus ve diğer Panaeolus türlerinin benekli siyah lamelleri vardır ve çoğu zaman gübre üzerinde büyür. Pholiotina rugosa pas kahverengisi lamellere ve belirgin bir halkaya sahiptir; bazı Pholiotina türleri ölümcül zehirlidir. Inocybe geophylla ve diğer Inocybe türleri lifli, çatlamış konik bir şapkaya ve kahverengi lamellere sahip olabilir ve birkaçı ciddi biçimde zehirlidir. Conocybe türlerinin pas kahverengisi lamelleri vardır. Bazı benzer mantarlar ölümcül olduğu için bu tür asla yenmemelidir.",
+      "notes": "En yararlı arazi karakterleri, asla düzleşmeyen, sivri umbolu keskin konik şapka, morumsu siyah lameller, halkasız uzun dalgalı sap ve gübre yerine çayırda büyümedir. Varsa sap tabanındaki soluk mavi-yeşil lekelenme de yardımcı olur, ancak her zaman açık değildir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий лучний гриб із різко конічною шапинкою, яка не розплющується і закінчується гострим, сосочкоподібним горбком. У вологому стані шапинка каштаново-коричнева до оливково-коричневої, злегка клейка і тонко смугаста по краю; підсихаючи, вона блідне від центру назовні до блідо-кремової, вохристої чи палевої. Густі пластинки прирослі, спочатку блідо-оливково-сірі, пізніше пурпурово-коричневі до пурпурово-чорних, часто зі світлішим краєм. Ніжка довга, тонка, хвиляста й волокниста, блідо-кремова до палевої, без кільця і біля основи може бути слабо синьо-зелено забарвлена. Росте на неугноєних луках і пасовищах, часто серед трав і мохів, і не безпосередньо на гної.",
+      "cap": "Шапинка 0,5–2 cm у діаметрі. Вона різко конічна до дзвоникоподібної, трохи вища, ніж ширша, ніколи не розплющується і має виразний гострий горбок. Поверхня гладка й у вологому стані злегка клейка, край смугастий. Забарвлення гігрофанне: у вологому стані каштаново-коричневе до оливково-коричневого, підсихаючи — блідо-кремове, вохристе чи палеве.",
+      "hymenium": "Пластинки густі й прирослі, в молодості блідо-оливково-сірі, а в міру дозрівання спор пурпурово-коричневі до пурпурово-чорних, часто зі світлішим краєм.",
+      "stipe": "Ніжка 4–10 cm завдовжки і 0,2–0,3 cm завтовшки. Вона тонка, пружна й волокниста, зазвичай хвиляста, блідо-кремова до палевої, без кільця. Основа може бути слабо синьо-зелено забарвлена.",
+      "flesh": "М'якуш тонкий. Запах затхлий або злегка борошнистий. Цей вид не слід куштувати: він галюциногенний, і деякі люди після вживання потребували лікарняного лікування.",
+      "sporePrint": "Споровий порошок дуже темно-пурпурово-коричневий. Спори 11,5–14,5 × 7–9 µm, еліпсоїдні й гладкі.",
+      "habitat": "Росте як сапротроф на неугноєних луках і пасовищах, зокрема на вищих випасаних схилах, а іноді на газонах і в низинних луках. Не росте безпосередньо на гної. Плодові тіла утворює влітку й восени.",
+      "uses": "Він отруйний. Гриб галюциногенний, бо містить псилоцибін. Вживання може спричинити блювання, біль у шлунку, тривогу і в деяких випадках госпіталізацію. Це контрольована речовина, а зберігання чи продаж у багатьох країнах, зокрема у Сполученому Королівстві, незаконні.",
+      "confusion": "Panaeolina foenisecii має ширшу опуклу шапинку без гострого горбка і звичайний на газонах. Panaeolus papilionaceus та інші види Panaeolus мають плямисті чорні пластинки і часто ростуть на гної. Pholiotina rugosa має іржаво-коричневі пластинки й виразне кільце; деякі види Pholiotina смертельно отруйні. Inocybe geophylla та інші види Inocybe можуть мати волокнисту, потріскану конічну шапинку і коричневі пластинки, і деякі з них серйозно отруйні. Види Conocybe мають іржаво-коричневі пластинки. Оскільки деякі подібні гриби смертельні, цей вид ніколи не слід їсти.",
+      "notes": "Найкорисніші польові ознаки — різко конічна шапинка, що ніколи не розплющується, з гострим горбком, пурпурово-чорні пластинки, довга хвиляста ніжка без кільця і ріст на луці, а не на гної. Слабке синьо-зелене забарвлення біля основи ніжки, якщо воно є, теж допомагає, але не завжди очевидне.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q503359"
+      ],
+      "label": "Псилоциба напівланцетовидна"
+    },
+    "zh": {
+      "description": "一种小型草地蘑菇，菌盖明显圆锥形，不会展平，顶端有尖锐的乳头状凸起。潮湿时菌盖呈栗褐色至橄榄褐色，略带黏性，边缘有细条纹；干燥时从中央向外褪成浅奶油色、赭色或浅黄褐色。菌褶密集、贴生，初为浅橄榄灰色，后变为紫褐色至紫黑色，边缘常较浅。菌柄细长、波状、纤维质，浅奶油色至浅黄褐色，无菌环，近基部可有淡青绿色变色。生于未施肥的草地和牧场，常在禾草和苔藓之间，而不直接长在粪便上。",
+      "cap": "菌盖宽 0.5–2 cm。明显圆锥形至钟形，略高于宽，从不展平，有明显的尖锐凸起。表面光滑，潮湿时略黏，边缘有条纹。颜色有湿变性：潮湿时栗褐色至橄榄褐色，干燥时浅奶油色、赭色或浅黄褐色。",
+      "hymenium": "菌褶密集、贴生，幼时浅橄榄灰色，孢子成熟后变为紫褐色至紫黑色，边缘常较浅。",
+      "stipe": "菌柄长 4–10 cm，粗 0.2–0.3 cm。细长、坚韧、纤维质，通常呈波状，浅奶油色至浅黄褐色，无菌环。基部可有淡青绿色变色。",
+      "flesh": "菌肉薄。气味有些霉味或略带粉质。本种不应品尝：它有致幻性，有人食用后需要住院治疗。",
+      "sporePrint": "孢子印为很深的紫褐色。孢子 11.5–14.5 × 7–9 µm，椭圆形、平滑。",
+      "habitat": "作为腐生菌生长在未施肥的草地和牧场，包括较高的放牧坡地，有时也见于草坪和低地草甸。不直接生长在粪便上。在夏季和秋季出菇。",
+      "uses": "有毒。这种蘑菇因含有裸盖菇素而有致幻性。食用可引起呕吐、胃痛、焦虑，有时需要住院。它是受管制物质，在包括英国在内的许多国家，持有或出售均为非法。",
+      "confusion": "Panaeolina foenisecii 的菌盖较宽、凸起，没有尖锐凸起，常见于草坪。Panaeolus papilionaceus 及其他 Panaeolus 物种的菌褶呈斑驳黑色，常长在粪便上。Pholiotina rugosa 有锈褐色菌褶和明显的菌环；部分 Pholiotina 物种可致命。Inocybe geophylla 及其他 Inocybe 物种可有纤维质、开裂的圆锥形菌盖和褐色菌褶，其中几种毒性严重。Conocybe 物种有锈褐色菌褶。因为一些相似蘑菇可致命，本种绝不可食用。",
+      "notes": "最有用的野外特征是从不展平、带尖锐凸起的明显圆锥形菌盖，紫黑色菌褶，无菌环的细长波状菌柄，以及生长在草地而非粪便上。菌柄基部如有淡青绿色变色也有帮助，但并不总是明显。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q503359"
+      ],
+      "label": "半裸盖菇"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus semilanceatus",
+      "author": "Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Stropharia semilanceata",
+      "author": "(Fr.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Geophila semilanceata",
+      "author": "(Fr.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Coprinarius semilanceatus",
+      "author": "(Fr.) J. Schröt.",
+      "year": 1889,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Panaeolus semilanceatus",
+      "author": "(Fr.) J.E. Lange",
+      "year": 1936,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 273,
+  "citation": "Führ. Pilzk. (Zerbst): 71 (1871)"
 }
 ];
