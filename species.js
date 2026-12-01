@@ -276407,5 +276407,2996 @@ export const CATALOG = [
   "reserved": false,
   "id": 274,
   "citation": "Westfälische Pilzbriefe 7: 10 (1968)"
+},
+{
+  "name": "Russula ochroleuca",
+  "author": "Fr.",
+  "family": "Russulaceae",
+  "genus": "Russula",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "white"
+  ],
+  "capFrom": 4.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 7.0,
+  "stipeThickFrom": 1.5,
+  "stipeThickTo": 2.5,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "ar": "روسولا مغرية اللون",
+    "bg": "охрена гълъбка",
+    "cs": "holubinka hlínožlutá",
+    "da": "okkergul skørhat",
+    "de": "Zitronen-Täubling",
+    "en": "ochre brittlegill",
+    "es": "rúsula ocre y blanca",
+    "et": "paatjas pilvik",
+    "fi": "sinappihapero",
+    "fr": "russule ocre et blanche",
+    "he": "חריפית צהבהבה",
+    "hu": "fakósárga galambgomba",
+    "ja": "ヤマブキハツ",
+    "ko": "조개무당버섯",
+    "lt": "geltonviršė ūmėdė",
+    "lv": "okerdzeltenā bērzlape",
+    "nl": "geelwitte russula",
+    "no": "skarp gulkremle",
+    "pl": "gołąbek brudnożółty",
+    "ro": "oiță galbenă",
+    "ru": "сыроежка охристая",
+    "sk": "plávka hlinovožltá",
+    "sl": "okrasta golobica",
+    "sv": "senapskremla",
+    "uk": "сироїжка охряно-жовта",
+    "zh": "黄白红菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Ockergelber Täubling"
+    ],
+    "en": [
+      "common yellow russula"
+    ],
+    "es": [
+      "rúsula blanco-ocrácea"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "kirpeä keltahapero"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "黃白紅菇",
+      "赭色脆褶",
+      "常見黃色紅菇",
+      "蜜黄菇"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/russula-ochroleuca.php",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=211825",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=211825",
+      "https://www.nahuby.sk/atlas-hub/Russula-ochroleuca/plavka-hlinovozlta/holubinka-hlinozluta/ID443",
+      "https://www.myko.cz/myko-atlas/Russula-ochroleuca/",
+      "https://botany.cz/cs/russula-ochroleuca/",
+      "https://api.gbif.org/v1/species/2551419",
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxa/153459",
+      "https://www.wikidata.org/wiki/Q206438",
+      "https://www.catalogueoflife.org/data/taxon/4TSBQ",
+      "https://en.wikipedia.org/wiki/Russula_ochroleuca",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "ar": [
+      "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%88%D9%84%D8%A7_%D9%85%D8%BA%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%84%D9%88%D9%86",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Russula-ochroleuca/plavka-hlinovozlta/holubinka-hlinozluta/ID443",
+      "https://botany.cz/cs/russula-ochroleuca/",
+      "https://www.myko.cz/myko-atlas/Russula-ochroleuca/",
+      "https://cs.wikipedia.org/wiki/Holubinka_hl%C3%ADno%C5%BElut%C3%A1",
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Zitronen-T%C3%A4ubling",
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2551419/vernacularNames"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/Paatjas_pilvik",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Sinappihapero",
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "fr": [
+      "https://fr.wikipedia.org/wiki/Russula_ochroleuca",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "he": [
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Fak%C3%B3s%C3%A1rga_galambgomba",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "ko": [
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Geltonvir%C5%A1%C4%97_%C5%ABm%C4%97d%C4%97",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "lv": [
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Geelwitte_russula",
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "no": [
+      "https://www.wikidata.org/wiki/Q206438",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_brudno%C5%BC%C3%B3%C5%82ty",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%A1%D1%8B%D1%80%D0%BE%D0%B5%D0%B6%D0%BA%D0%B0_%D0%BE%D1%85%D1%80%D0%B8%D1%81%D1%82%D0%B0%D1%8F",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Russula-ochroleuca/plavka-hlinovozlta/holubinka-hlinozluta/ID443",
+      "https://botany.cz/cs/russula-ochroleuca/",
+      "https://www.inaturalist.org/taxa/153459",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.mapahribov.sk/atlas-hub/plavka-hlinovozlta/"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Senapskremla",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%97%D0%B6%D0%BA%D0%B0_%D0%BE%D1%85%D1%80%D1%8F%D0%BD%D0%BE-%D0%B6%D0%BE%D0%B2%D1%82%D0%B0",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+    ],
+    "zh": [
+      "https://zh.wikipedia.org/wiki/%E9%BB%84%E7%99%BD%E7%BA%A2%E8%8F%87",
+      "https://api.gbif.org/v1/species/2551419/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+      "https://www.wikidata.org/wiki/Q206438"
+    ]
+  },
+  "added": "2026-11-30",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_1.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/229507744/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_2.webp",
+      "author": "Nova Patch",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/561167272/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_3.webp",
+      "author": "Avery Kendra",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/100662940/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_4.webp",
+      "author": "hhkaaks",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/450294314/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_5.webp",
+      "author": "Sølvi Goard",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/584873127/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Russula ochroleuca.jpeg (JPEG image data, 896×1200 RGB, Exif orientation 1, 191976 bytes, mtime 2026-11-30 20:45:20 CST). Copied via CopyToBox to plate/source/Russula_ochroleuca.jpeg and plate/supplied_original.jpg. SHA-256 e268d21f6981ea72ddd69dc381a260f99c34e0f8ea8f0ad8cfbd2e162a10aae9. No regeneration or repainting. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) with default trim=48 (typified Gemini ink bbox 649,1038–705,1066; right margin 190 px, safely clear of a 48 px trim; the official tool trims left and right only, so the 133 px bottom margin is unused). Anatomy accepted after the official 1600 multiply: a mature fruit body in pine needle litter with a depressed ochre-yellow cap; a young convex ochre-yellow cap and short white stem; a longitudinal section with white brittle flesh, narrow cream gills and a solid white stem; an underside with crowded cream gills and a white stem; and a cap from above with the cuticle partly peeled back and a small gill fragment. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and clearly inset in the lower right after the 48 px trim. artScale 2.0 (2× upscale softness disclosed). paperPixelFraction 0.5769. clippedPixelFraction 0.0006247395833333334. @1600 SHA-256 7a0ddf031819317857b185bc9581c3c435524a3abbae1a81011b3ae71ebbd47e; @400 SHA-256 4315e7ab1bd02d7e1939584805d9b052066b120a77d5c4d465129d1390ddf2cf."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_1.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/229507744/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_2.webp",
+      "author": "Nova Patch",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/561167272/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_3.webp",
+      "author": "Avery Kendra",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100662940/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_4.webp",
+      "author": "hhkaaks",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/450294314/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Russulaceae/Russula_ochroleuca/Russula_ochroleuca_5.webp",
+      "author": "Sølvi Goard",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/584873127/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر روسولا أصفر مغري شائع في غابات الصنوبريات والعريضات الأوراق، بخياشيم أبيض كريمي، وساق بيضاء تميل قليلاً إلى الرمادي مع التقدم في العمر، ولحم أبيض هش.",
+      "cap": "4–10 cm عرضًا، أصفر مغري إلى مغري ليموني باهت، وأحيانًا بمسحة خضراء خفيفة؛ محدب في البداية ثم مسطح مع انخفاض مركزي خفيف؛ تصبح الحافة مخططة مع العمر وتنقشر القشرة على الثلثين الخارجيين.",
+      "hymenium": "خياشيم مكتظة وضيقة أبيض كريمي تتحول إلى لون الكريمة مع العمر، ملتصقة أو شبه ملتصقة، وهشة.",
+      "stipe": "4–7 cm ارتفاعًا و1,5–2,5 cm سماكة، أبيض في البداية ويميل قليلًا إلى الرمادي مع العمر، عادة ما يتضيق قليلًا نحو القمة؛ بلا حلقة وبلا فولفا.",
+      "flesh": "أبيض وهش. لا يتحول إلى الرمادي أو الأسود عند القطع.",
+      "sporePrint": "كريمي شاحب.",
+      "habitat": "على الأرض في غابات الصنوبريات والعريضات الأوراق، من منتصف الصيف حتى أوائل الشتاء. وهو نوع إكتوماكوريزي.",
+      "uses": "صالح للأكل، لكن يجب طهيه جيدًا. الطعم متوسط وأحيانًا حار إلى حد ما، لذا لا يُقدَّر كثيرًا. يصعب تحديد أنواع الروسولا حتى مستوى النوع، وبعض أفراد الجنس سامة، لذلك ينبغي أكله فقط عندما يكون التحديد مؤكدًا.",
+      "confusion": "لدى Russula claroflava قبعة أصفر كروم أسطع، وخياشيم مصفرة ولحم يرمِّد ثم يسود، وتنمو على أرض رطبة تحت البتولا. Russula fellea مغرية قشية في الجسم كله، بما في ذلك الخياشيم والساق، وتنمو تحت الزان. أما فطريات الروسولا الصفراء الأصغر مثل Russula risigallina فلها خياشيم صفراء عميقة.",
+      "notes": "الأبواغ إهليلجية عريضة إلى بيضوية، 8–10 × 7–8 µm، بثآليل ارتفاعها حتى 1,2 µm متصلة بخطوط رفيعة جدًا في شبكة شبه كاملة. لا توجد رائحة مميزة. الطعم متغير، من معتدل إلى حار إلى حد ما.",
+      "names": [],
+      "sourceUrls": [
+        "https://ar.wikipedia.org/wiki/%D8%B1%D9%88%D8%B3%D9%88%D9%84%D8%A7_%D9%85%D8%BA%D8%B1%D9%8A%D8%A9_%D8%A7%D9%84%D9%84%D9%88%D9%86",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "روسولا مغرية اللون"
+    },
+    "bg": {
+      "description": "Обикновена охреножълта гълъбка на иглолистни и широколистни гори, с кремавобели пластинки, бяло пънче, което с възрастта леко посивява, и чупливо бяло месо.",
+      "cap": "4–10 cm в диаметър, охреножълта до матово лимоненоохрена, понякога със слаб зеленикав оттенък; първоначално изпъкнала, после плоска с леко вдлъбване в центъра; ръбът с възрастта става набразден, а кожицата се обелва във външните две трети.",
+      "hymenium": "Гъсти, тесни, кремавобели пластинки, които с възрастта стават кремави, прираснали или изрязани, и чупливи.",
+      "stipe": "4–7 cm високо и 1,5–2,5 cm дебело, първоначално бяло и с възрастта леко посивяващо, обикновено леко стеснено към върха; без пръстен и без волва.",
+      "flesh": "Бяло и чупливо. При разрез не посивява и не почернява.",
+      "sporePrint": "Бледокремав.",
+      "habitat": "На почвата в иглолистни и широколистни гори, от средата на лятото до началото на зимата. Това е ектомикоризен вид.",
+      "uses": "Ядлива, но трябва да се сготви добре. Вкусът е посредствен и понякога доста пиперен, затова не се цени особено. Гълъбките се определят трудно до вид, а някои в рода са отровни, затова трябва да се яде само при сигурно определяне.",
+      "confusion": "Russula claroflava има по-ярка хромовожълта шапка, жълтеникави пластинки и месо, което посивява, а после почернява, и расте на влажна почва под бреза. Russula fellea е сламеноохрена цялата, включително пластинките и пънчето, и расте под бук. По-малките жълти гълъбки, като Russula risigallina, имат наситеножълти пластинки.",
+      "notes": "Спорите са широко елипсоидни до яйцевидни, 8–10 × 7–8 µm, с брадавички до 1,2 µm високи, свързани с много тънки линии в почти пълна мрежа. Няма характерен мирис. Вкусът е променлив, от мек до доста лютив.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "охрена гълъбка"
+    },
+    "cs": {
+      "description": "Běžná okrově žlutá holubinka jehličnatých i listnatých lesů, s krémově bílými lupeny, bílým třeněm, který stáří trochu šedne, a křehkou bílou dužninou.",
+      "cap": "4–10 cm v průměru, okrově žlutý až matně citronově okrový, někdy se slabým nazelenalým nádechem; zprvu vyklenutý, později plochý s mírnou prohlubní uprostřed; okraj ve stáří rýhovaný a pokožka slupitelná ve vnějších dvou třetinách.",
+      "hymenium": "Husté, úzké, krémově bílé lupeny, které stáří přecházejí do krémové, připojené nebo úzce připojené, a křehké.",
+      "stipe": "4–7 cm vysoký a 1,5–2,5 cm tlustý, zprvu bílý a stáří trochu šednoucí, obvykle mírně zúžený k vrcholu; bez prstenu a bez pochvy.",
+      "flesh": "Bílá a křehká. Na řezu nešedne ani nečerná.",
+      "sporePrint": "Bledě krémový.",
+      "habitat": "Na zemi v jehličnatých i listnatých lesích, od poloviny léta do začátku zimy. Jde o ektomykorhizní druh.",
+      "uses": "Jedlá, ale musí se důkladně tepelně upravit. Chuť je průměrná a někdy poněkud pepřová, proto se příliš necení. Holubinky se určují k druhu obtížně a některé v rodu jsou jedovaté, proto by se měla jíst jen při jistém určení.",
+      "confusion": "Russula claroflava má jasnější chromově žlutý klobouk, nažloutlé lupeny a dužninu, která šedne a potom černá, a roste na vlhké půdě pod břízou. Russula fellea je slámově okrová celá, včetně lupenů i třeně, a roste pod bukem. Menší žluté holubinky, například Russula risigallina, mají sytě žluté lupeny.",
+      "notes": "Výtrusy jsou široce elipsoidní až vejčité, 8–10 × 7–8 µm, s bradavkami až 1,2 µm vysokými, spojenými velmi jemnými linkami do téměř úplné sítě. Nemá výraznou vůni. Chuť je proměnlivá, od mírné po dosti palčivou.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Russula-ochroleuca/plavka-hlinovozlta/holubinka-hlinozluta/ID443",
+        "https://botany.cz/cs/russula-ochroleuca/",
+        "https://www.myko.cz/myko-atlas/Russula-ochroleuca/",
+        "https://cs.wikipedia.org/wiki/Holubinka_hl%C3%ADno%C5%BElut%C3%A1",
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "holubinka hlínožlutá"
+    },
+    "da": {
+      "description": "En almindelig okkergul svamp i nåle- og løvskov, med cremehvide lameller, en hvid stok der med alderen gråner lidt, og skørt hvidt kød.",
+      "cap": "4–10 cm bred, okkergul til mat citronokker, undertiden med et svagt grønligt skær; først hvælvet, senere flad med en let midterfordybning; randen bliver med alderen stribet, og hattenes ham lader sig trække af over de ydre to tredjedele.",
+      "hymenium": "Tætte, smalle, cremehvide lameller der med alderen bliver cremefarvede, tilheftede eller udrandede, og skøre.",
+      "stipe": "4–7 cm høj og 1,5–2,5 cm tyk, først hvid og med alderen lidt grånende, sædvanligvis let tilspidset mod toppen; uden ring og uden volva.",
+      "flesh": "Hvidt og skørt. Det bliver ikke gråt eller sort ved gennemskæring.",
+      "sporePrint": "Bleg cremefarvet.",
+      "habitat": "På jorden i nåle- og løvskov, fra midten af sommeren til tidlig vinter. Det er en ektomykorrhiza-art.",
+      "uses": "Spiselig, men skal tilberedes grundigt. Smagen er middelmådig og undertiden ret pebret, så den værdsættes ikke særligt. Skørhatte er vanskelige at bestemme til art, og nogle i slægten er giftige, så den bør kun spises ved sikker bestemmelse.",
+      "confusion": "Russula claroflava har en klarere kromgul hat, gullige lameller og kød der gråner og derefter sortner, og vokser på våd jord under birk. Russula fellea er stråokker over hele frugtlegemet, inklusive lameller og stok, og vokser under bøg. Mindre gule skørhatte som Russula risigallina har dybt gule lameller.",
+      "notes": "Sporerne er bredt ellipsoide til ægformede, 8–10 × 7–8 µm, med vorter op til 1,2 µm høje forbundet af meget fine linjer til et næsten komplet netværk. Der er ingen karakteristisk lugt. Smagen er variabel, fra mild til ret skarp.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "okkergul skørhat"
+    },
+    "de": {
+      "description": "Ein häufiger ockergelber Pilz der Nadel- und Laubwälder, mit cremeweißen Lamellen, einem weißen Stiel, der im Alter leicht graut, und brüchigem weißem Fleisch.",
+      "cap": "4–10 cm breit, ockergelb bis matt zitronenocker, manchmal mit einem schwachen grünlichen Ton; zuerst gewölbt, dann flach mit einer leichten zentralen Vertiefung; der Rand wird mit dem Alter gerieft und die Huthaut lässt sich über die äußeren zwei Drittel abziehen.",
+      "hymenium": "Dichte, schmale, cremeweiße Lamellen, die mit dem Alter cremefarben werden, angewachsen oder ausgerandet und brüchig.",
+      "stipe": "4–7 cm hoch und 1,5–2,5 cm dick, zuerst weiß und im Alter leicht grauend, gewöhnlich zum Scheitel hin leicht verjüngt; ohne Ring und ohne Volva.",
+      "flesh": "Weiß und brüchig. Es verfärbt sich beim Schnitt nicht grau oder schwarz.",
+      "sporePrint": "Blass cremefarben.",
+      "habitat": "Am Boden in Nadel- und Laubwäldern, von Mitte Sommer bis in den frühen Winter. Es ist eine ektomykorrhizische Art.",
+      "uses": "Essbar, muss aber gründlich gegart werden. Der Geschmack ist mittelmäßig und manchmal recht pfeffrig, daher wird er wenig geschätzt. Täublinge sind schwer auf Artniveau zu bestimmen, und einige in der Gattung sind giftig, daher sollte er nur bei sicherer Bestimmung gegessen werden.",
+      "confusion": "Russula claroflava hat einen leuchtender chromgelben Hut, gelbliche Lamellen und Fleisch, das graut und dann schwärzt, und wächst auf nassem Boden unter Birke. Russula fellea ist strohockerfarben am ganzen Fruchtkörper, einschließlich Lamellen und Stiel, und wächst unter Buche. Kleinere gelbe Täublinge wie Russula risigallina haben tiefgelbe Lamellen.",
+      "notes": "Die Sporen sind breit ellipsoid bis eiförmig, 8–10 × 7–8 µm, mit Warzen bis 1,2 µm Höhe, die durch sehr feine Linien zu einem nahezu vollständigen Netzwerk verbunden sind. Es gibt keinen auffälligen Geruch. Der Geschmack ist variabel, von mild bis ziemlich scharf.",
+      "names": [
+        "Ockergelber Täubling"
+      ],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Zitronen-T%C3%A4ubling",
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "Zitronen-Täubling"
+    },
+    "en": {
+      "description": "A common ochre-yellow brittlegill of coniferous and deciduous woodland, with creamy-white gills, a white stem that greys slightly with age, and brittle white flesh.",
+      "cap": "4–10 cm across, ochre-yellow to dull lemon-ochre, sometimes with a faint green tinge; initially convex, then flat with a slight central depression; the margin becomes striate with age and the cuticle peels back over the outer two thirds.",
+      "hymenium": "Crowded, narrow, creamy-white gills that become cream with age, adnexed or adnate, and brittle.",
+      "stipe": "4–7 cm tall and 1.5–2.5 cm thick, white at first and greying slightly with age, usually tapering slightly towards the apex; no ring and no volva.",
+      "flesh": "White and brittle. It does not turn grey or black when cut.",
+      "sporePrint": "Pale cream.",
+      "habitat": "On the ground in coniferous and deciduous woodland, from mid summer through to early winter. It is an ectomycorrhizal species.",
+      "uses": "Edible, but it must be thoroughly cooked. The taste is mediocre and sometimes rather peppery, so it is not much prized. Brittlegills are difficult to identify to species, and a few in the genus are toxic, so it should be eaten only when the identification is certain.",
+      "confusion": "Russula claroflava has a brighter chrome-yellow cap, yellowish gills and flesh that greys then blackens, and grows on wet ground under birch. Russula fellea is straw-ochre all over, including the gills and stem, and grows under beech. Smaller yellow brittlegills such as Russula risigallina have deep yellow gills.",
+      "notes": "Spores are broadly ellipsoidal to ovoid, 8–10 × 7–8 µm, with warts up to 1.2 µm tall connected by very fine lines into an almost complete network. There is no distinctive odour. The taste is variable, from mild to fairly hot.",
+      "names": [
+        "common yellow russula"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/russula-ochroleuca.php",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=211825",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=211825",
+        "https://www.nahuby.sk/atlas-hub/Russula-ochroleuca/plavka-hlinovozlta/holubinka-hlinozluta/ID443",
+        "https://www.myko.cz/myko-atlas/Russula-ochroleuca/",
+        "https://botany.cz/cs/russula-ochroleuca/",
+        "https://api.gbif.org/v1/species/2551419",
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxa/153459",
+        "https://www.wikidata.org/wiki/Q206438",
+        "https://www.catalogueoflife.org/data/taxon/4TSBQ",
+        "https://en.wikipedia.org/wiki/Russula_ochroleuca",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "ochre brittlegill"
+    },
+    "es": {
+      "description": "Una rúsula ocre-amarilla común de bosques de coníferas y de frondosas, con láminas blanco cremosas, un pie blanco que se agrisa un poco con la edad, y carne blanca quebradiza.",
+      "cap": "4–10 cm de diámetro, ocre-amarillo a ocre limón apagado, a veces con un leve tinte verdoso; al principio convexo, luego plano con una ligera depresión central; el margen se vuelve estriado con la edad y la cutícula se despega en los dos tercios externos.",
+      "hymenium": "Láminas apretadas, estrechas, blanco cremosas que se vuelven crema con la edad, anexas o adnadas, y quebradizas.",
+      "stipe": "4–7 cm de alto y 1,5–2,5 cm de grosor, al principio blanco y agrisándose un poco con la edad, por lo general algo atenuado hacia el ápice; sin anillo y sin volva.",
+      "flesh": "Blanca y quebradiza. No se vuelve gris ni negra al corte.",
+      "sporePrint": "Crema pálido.",
+      "habitat": "En el suelo en bosques de coníferas y de frondosas, desde mediados del verano hasta principios del invierno. Es una especie ectomicorrícica.",
+      "uses": "Comestible, pero debe cocinarse a fondo. El sabor es mediocre y a veces bastante picante, por lo que no se aprecia mucho. Las rúsulas son difíciles de identificar hasta especie, y algunas del género son tóxicas, así que solo debe comerse cuando la identificación es segura.",
+      "confusion": "Russula claroflava tiene un sombrero de un amarillo cromo más vivo, láminas amarillentas y carne que se agrisa y luego ennegrece, y crece en suelo húmedo bajo abedul. Russula fellea es ocre paja por completo, incluidas las láminas y el pie, y crece bajo haya. Las rúsulas amarillas más pequeñas, como Russula risigallina, tienen láminas de un amarillo intenso.",
+      "notes": "Las esporas son ampliamente elipsoides a ovoides, 8–10 × 7–8 µm, con verrugas de hasta 1,2 µm de altura unidas por líneas muy finas en una red casi completa. No tiene un olor distintivo. El sabor es variable, de suave a bastante picante.",
+      "names": [
+        "rúsula blanco-ocrácea"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551419/vernacularNames"
+      ],
+      "label": "rúsula ocre y blanca"
+    },
+    "et": {
+      "description": "Sage okrakollane pilvik okas- ja lehtmetsades, kreemjasvalgete eoslehekestega, valge jalaga, mis vananedes veidi hallistub, ja hapralt valge lihaga.",
+      "cap": "4–10 cm laiune, okrakollane kuni tuhm sidrunookerjas, vahel nõrga roheka varjundiga; algul kumer, hiljem lame kerge keskmise lohuga; serv muutub vananedes vöödiliseks ning kübara nahk koorub välimisel kahel kolmandikul.",
+      "hymenium": "Tihedad, kitsad, kreemjasvalged eoslehekesed, mis vananedes muutuvad kreemjaks, kinnitunud või veidi eendunud, ja haprad.",
+      "stipe": "4–7 cm kõrge ja 1,5–2,5 cm jäme, algul valge ja vananedes veidi hallistuv, tavaliselt tipu suunas veidi ahenev; ilma rõngata ja ilma tupeta.",
+      "flesh": "Valge ja habras. Lõikepinnal ei muutu halliks ega mustaks.",
+      "sporePrint": "Kahvatukreemjas.",
+      "habitat": "Maapinnal okas- ja lehtmetsades, suve keskpaigast varatalveni. See on ektomükoriisne liik.",
+      "uses": "Söödav, kuid tuleb põhjalikult küpsetada. Maitse on keskpärane ja vahel üsna piprane, seetõttu ei hinnata teda kuigi kõrgelt. Pilvikuid on liigini raske määrata ja mõned perekonnas on mürgised, seega tuleks teda süüa ainult kindla määrangu korral.",
+      "confusion": "Russula claroflava on eredama kroomkollase kübaraga, kollakate eoslehekeste ja lihaga, mis hallistub ning seejärel mustub, ning kasvab märjal maal kase all. Russula fellea on õleookerjas kogu viljakehal, sealhulgas eoslehekestel ja jalal, ning kasvab pöögi all. Väiksematel kollastel pilvikutel, näiteks Russula risigallina, on sügavkollased eoslehekesed.",
+      "notes": "Eosed on laielt ellipsoidse kuni munaja kujuga, 8–10 × 7–8 µm, kuni 1,2 µm kõrgete näsadega, mida väga peened jooned ühendavad peaaegu terviklikuks võrgustikuks. Iseloomulikku lõhna ei ole. Maitse on muutlik, mahedast üsna teravani.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Paatjas_pilvik",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "paatjas pilvik"
+    },
+    "fa": {
+      "description": "یک روسولای زرد اخرایی رایج جنگل‌های سوزنی‌برگ و پهن‌برگ، با تیغه‌های سفید کرمی، ساقهٔ سفید که با سن کمی خاکستری می‌شود، و گوشت سفید شکننده.",
+      "cap": "4–10 cm پهنا، زرد اخرایی تا اخرایی لیمویی مات، گاهی با ته رنگ سبز کم‌رنگ؛ ابتدا محدب، سپس تخت با فرورفتگی مرکزی خفیف؛ حاشیه با سن شیاردار می‌شود و پوسته روی دو سوم بیرونی کنده می‌شود.",
+      "hymenium": "تیغه‌های متراکم، باریک، سفید کرمی که با سن کرم‌رنگ می‌شوند، چسبیده یا نزدیک‌چسبیده، و شکننده.",
+      "stipe": "4–7 cm بلندی و 1,5–2,5 cm ضخامت، ابتدا سفید و با سن کمی خاکستری‌شونده، معمولاً کمی به سوی رأس باریک؛ بدون حلقه و بدون ولوا.",
+      "flesh": "سفید و شکننده. هنگام برش خاکستری یا سیاه نمی‌شود.",
+      "sporePrint": "کرم کم‌رنگ.",
+      "habitat": "روی زمین در جنگل‌های سوزنی‌برگ و پهن‌برگ، از میانهٔ تابستان تا اوایل زمستان. گونه‌ای اکتومیکوریز است.",
+      "uses": "خوراکی است، اما باید به‌خوبی پخته شود. طعم آن متوسط و گاهی نسبتاً تند است، بنابراین چندان ارج نهاده نمی‌شود. شناسایی روسولاها تا سطح گونه دشوار است و برخی در این سرده سمی‌اند، پس فقط وقتی شناسایی قطعی است باید خورده شود.",
+      "confusion": "Russula claroflava کلاهی زرد کرومی روشن‌تر، تیغه‌های مایل به زرد و گوشتی دارد که خاکستری و سپس سیاه می‌شود، و روی زمین مرطوب زیر توس می‌روید. Russula fellea در تمام اندام، از جمله تیغه‌ها و ساقه، اخرایی کاهی است و زیر راش می‌روید. روسولاهای زرد کوچک‌تر مانند Russula risigallina تیغه‌های زرد تیره دارند.",
+      "notes": "هاگ‌ها پهن‌بیضوی تا تخم‌مرغی‌اند، 8–10 × 7–8 µm، با زگیل‌هایی تا بلندی 1,2 µm که با خطوط بسیار نازک به شبکه‌ای تقریباً کامل وصل شده‌اند. بوی مشخصی ندارد. طعم متغیر است، از ملایم تا نسبتاً تند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Yleinen okranvärinen hapero havu- ja lehtimetsissä, kermanvalkoisin heltoin, valkoisin jaloin, joka harmaantuu hieman iän myötä, ja hauraan valkoisin maltoin.",
+      "cap": "4–10 cm leveä, okrankeltainen tai himmeän sitruunanokranvärinen, joskus heikosti vihertävä; ensin kupera, myöhemmin laakea ja hieman painunut keskeltä; laidasta tulee iän myötä uurteinen, ja pintakelmu irtoaa uloimmista kahdesta kolmasosasta.",
+      "hymenium": "Tiheät, kapeat, kermanvalkoiset heltat, jotka iän myötä muuttuvat kermanvärisiksi, kiinnittyneet tai hieman irtonaiset, ja hauraat.",
+      "stipe": "4–7 cm korkea ja 1,5–2,5 cm paksu, ensin valkoinen ja iän myötä hieman harmaantuva, yleensä hieman kapeneva kärkeä kohti; ilman rengasta ja ilman tuppea.",
+      "flesh": "Valkoinen ja hauras. Se ei harmaannu eikä mustu leikkauspinnasta.",
+      "sporePrint": "Vaalean kermanvärinen.",
+      "habitat": "Maassa havu- ja lehtimetsissä, keskikesästä alkutalveen. Se on ektomykorritsalaji.",
+      "uses": "Syötävä, mutta se on kypsennettävä huolellisesti. Maku on keskinkertainen ja joskus melko pippurinen, joten sitä ei arvosteta kovin korkealle. Haperoita on vaikea määrittää lajilleen, ja suvussa on myrkyllisiä lajeja, joten sitä kannattaa syödä vain varman määrityksen jälkeen.",
+      "confusion": "Russula claroflava on kirkkaamman krominkeltainen lakiltaan, kellertävähelttainen, ja sen malto harmaantuu ja sitten mustuu; se kasvaa kostealla maalla koivun seuralaisena. Russula fellea on oljenokranvärinen kauttaaltaan, mukaan lukien heltat ja jalka, ja kasvaa pyökin alla. Pienemmillä keltaisilla haperoilla, kuten Russula risigallina, on syvänkeltaiset heltat.",
+      "notes": "Itiöt ovat leveän ellipsoideja tai munanmuotoisia, 8–10 × 7–8 µm, ja niissä on enintään 1,2 µm korkeita nystyjä, jotka hyvin hienot viivat yhdistävät lähes täydelliseksi verkoksi. Erottuvaa hajua ei ole. Maku vaihtelee miedosta melko kirpeään.",
+      "names": [
+        "kirpeä keltahapero"
+      ],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Sinappihapero",
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "sinappihapero"
+    },
+    "fr": {
+      "description": "Une russule ocre-jaune commune des bois de conifères et de feuillus, à lames blanc crème, à pied blanc qui grisonne légèrement avec l'âge, et à chair blanche cassante.",
+      "cap": "4–10 cm de diamètre, ocre-jaune à ocre citron terne, parfois avec une faible teinte verdâtre ; d'abord convexe, puis plat avec une légère dépression centrale ; la marge devient striée avec l'âge et la cuticule se décolle sur les deux tiers externes.",
+      "hymenium": "Lames serrées, étroites, blanc crème devenant crème avec l'âge, adnexées ou adnées, et cassantes.",
+      "stipe": "4–7 cm de haut et 1,5–2,5 cm d'épaisseur, d'abord blanc et grisonnant légèrement avec l'âge, généralement un peu atténué vers le sommet ; sans anneau ni volve.",
+      "flesh": "Blanche et cassante. Elle ne devient ni grise ni noire à la coupe.",
+      "sporePrint": "Crème pâle.",
+      "habitat": "Au sol dans les bois de conifères et de feuillus, de la mi-été au début de l'hiver. C'est une espèce ectomycorhizienne.",
+      "uses": "Comestible, mais elle doit être bien cuite. Le goût est médiocre et parfois assez poivré, aussi est-elle peu recherchée. Les russules sont difficiles à identifier jusqu'à l'espèce, et quelques-unes du genre sont toxiques, aussi ne faut-il la consommer que lorsque l'identification est certaine.",
+      "confusion": "Russula claroflava a un chapeau d'un jaune chrome plus vif, des lames jaunâtres et une chair qui grisonne puis noircit, et pousse sur sol humide sous bouleau. Russula fellea est ocre paille partout, y compris les lames et le pied, et pousse sous hêtre. Les petites russules jaunes telles que Russula risigallina ont des lames d'un jaune profond.",
+      "notes": "Les spores sont largement ellipsoïdes à ovoïdes, 8–10 × 7–8 µm, avec des verrues hautes jusqu'à 1,2 µm reliées par de très fines lignes en un réseau presque complet. Il n'y a pas d'odeur distinctive. La saveur est variable, de douce à assez âcre.",
+      "names": [],
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Russula_ochroleuca",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "russule ocre et blanche"
+    },
+    "he": {
+      "description": "חריפית צהובה-אוכרה נפוצה של יערות מחטניים ורחבי-עלים, עם דפים לבנים-קרמיים, רגל לבנה שמאפירה מעט עם הגיל, ובשר לבן שביר.",
+      "cap": "4–10 cm בקוטר, צהוב-אוכרה עד אוכרה-לימון עמום, לעיתים עם גוון ירקרק קל; תחילה קמור, אחר כך שטוח עם שקע מרכזי קל; השוליים נעשים מצולקים עם הגיל והקרום נקלף על שני השלישים החיצוניים.",
+      "hymenium": "דפים צפופים, צרים, לבנים-קרמיים שהופכים לקרם עם הגיל, מחוברים או דבוקים, ושבירים.",
+      "stipe": "4–7 cm גובה ו-1,5–2,5 cm עובי, תחילה לבן ומאפיר מעט עם הגיל, בדרך כלל מצטמצם מעט לכיוון הקודקוד; בלי טבעת ובלי נרתיק.",
+      "flesh": "לבן ושביר. אינו הופך לאפור או לשחור בחיתוך.",
+      "sporePrint": "קרם חיוור.",
+      "habitat": "על הקרקע ביערות מחטניים ורחבי-עלים, מאמצע הקיץ ועד ראשית החורף. זהו מין אקטומיקוריזי.",
+      "uses": "אכילה, אך יש לבשל אותה היטב. הטעם בינוני ולעיתים די חריף, ולכן אינה מוערכת במיוחד. קשה לזהות חריפיות עד לרמת המין, ומעט מהסוג רעילים, לכן יש לאכול אותה רק כשהזיהוי ודאי.",
+      "confusion": "ל-Russula claroflava כובע צהוב-כרום בהיר יותר, דפים צהבהבים ובשר שמאפיר ואחר כך משחיר, והיא גדלה על קרקע רטובה תחת ליבנה. Russula fellea אוכרה-קש בכל גופה, כולל הדפים והרגל, וגדלה תחת אשור. לחריפיות צהובות קטנות יותר, כמו Russula risigallina, דפים צהובים עמוקים.",
+      "notes": "הנבגים רחבים אליפסואידיים עד דמויי ביצה, 8–10 × 7–8 µm, עם יבלות בגובה עד 1,2 µm המחוברות בקווים דקים מאוד לרשת כמעט שלמה. אין ריח ייחודי. הטעם משתנה, ממתון עד די חריף.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "חריפית צהבהבה"
+    },
+    "hi": {
+      "description": "शंकुधारी और चौड़ी पत्ती वाले वनों की एक आम गेरुआ-पीली रसूला, मलाईदार सफेद गिलों, उम्र के साथ हल्की धूसर होती सफेद डंडी, और भंगुर सफेद गूदे के साथ।",
+      "cap": "4–10 cm चौड़ा, गेरुआ-पीला से मंद नींबू-गेरुआ, कभी-कभी हल्के हरे आभा के साथ; पहले उत्तल, फिर बीच में हल्के गड्ढे के साथ चपटा; किनारा उम्र के साथ रेखाित हो जाता है और छिलका बाहरी दो तिहाई भाग पर उतर आता है।",
+      "hymenium": "घनी, संकरी, मलाईदार सफेद गिलें जो उम्र के साथ क्रीम रंग की हो जाती हैं, जुड़ी या सटकी हुई, और भंगुर।",
+      "stipe": "4–7 cm ऊँची और 1,5–2,5 cm मोटी, पहले सफेद और उम्र के साथ हल्की धूसर, आमतौर पर सिरे की ओर थोड़ी पतली; बिना वलय और बिना वोल्वा।",
+      "flesh": "सफेद और भंगुर। काटने पर यह धूसर या काला नहीं होता।",
+      "sporePrint": "हल्का क्रीम।",
+      "habitat": "शंकुधारी और चौड़ी पत्ती वाले वनों में भूमि पर, मध्य ग्रीष्म से शुरुआती शीत तक। यह एक एक्टोमाइकोरिजल प्रजाति है।",
+      "uses": "खाद्य है, पर इसे अच्छी तरह पकाया जाना चाहिए। स्वाद साधारण और कभी-कभी काफी तीखा होता है, इसलिए इसे खास महत्व नहीं दिया जाता। रसूलाओं की प्रजाति तक पहचान कठिन है, और वंश में कुछ विषैली हैं, इसलिए इसे केवल तब खाना चाहिए जब पहचान निश्चित हो।",
+      "confusion": "Russula claroflava की टोपी अधिक चमकीली क्रोम-पीली होती है, गिलें पीलाभ होती हैं और गूदा धूसर होकर फिर काला हो जाता है, और यह गीली भूमि पर भोज के नीचे उगती है। Russula fellea पूरे फलनकाय में, गिलों और डंडी सहित, पुआल-गेरुआ है और बीच के नीचे उगती है। छोटी पीली रसूलाएँ, जैसे Russula risigallina, गहरी पीली गिलें रखती हैं।",
+      "notes": "बीजाणु चौड़े दीर्घवृत्ताकार से अंडाकार होते हैं, 8–10 × 7–8 µm, 1,2 µm तक ऊँचे मस्सों के साथ जो बहुत महीन रेखाओं से लगभग पूर्ण जाल में जुड़े होते हैं। कोई विशेष गंध नहीं है। स्वाद परिवर्तनशील है, मृदु से काफी तीखे तक।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Česta oker žuta krasnica crnogoričnih i bjelogoričnih šuma, s kremasto bijelim listićima, bijelom stručkom koji sa starenjem malo posivi, i lomljivim bijelim mesom.",
+      "cap": "4–10 cm u promjeru, oker žuti do mat limunasto oker, ponekad sa slabim zelenkastim tonom; najprije ispupčen, zatim ravan s blagim udubljenjem u sredini; rub sa starenjem narebran, a kožica se ljušti na vanjskim dvjema trećinama.",
+      "hymenium": "Gusti, uski, kremasto bijeli listići koji sa starenjem postaju kremasti, prirasli ili pričvršćeni, i lomljivi.",
+      "stipe": "4–7 cm visok i 1,5–2,5 cm debel, najprije bijel i sa starenjem malo sivkasti, obično blago sužen prema vrhu; bez prstena i bez ovoja.",
+      "flesh": "Bijelo i lomljivo. Na presjeku ne posivi i ne pocrni.",
+      "sporePrint": "Blijedo kremast.",
+      "habitat": "Na tlu u crnogoričnim i bjelogoričnim šumama, od sredine ljeta do početka zime. Ektomikorizna je vrsta.",
+      "uses": "Jestiva, ali se mora temeljito kuhati. Okus je osrednji i ponekad prilično papren, pa nije osobito cijenjena. Krasnice je teško odrediti do vrste, a neke u rodu su otrovne, stoga je treba jesti samo uz sigurnu odredbu.",
+      "confusion": "Russula claroflava ima svjetliji kromno žuti klobuk, žućkaste listiće i meso koje posivi pa pocrni, i raste na vlažnom tlu pod brezom. Russula fellea je slamnato oker po cijeloj gljivi, uključujući listiće i stručak, i raste pod bukvom. Manje žute krasnice, poput Russula risigallina, imaju intenzivno žute listiće.",
+      "notes": "Spore su široko elipsoidne do jajolike, 8–10 × 7–8 µm, s bradavicama do 1,2 µm visokima spojenima vrlo tankim crtama u gotovo potpunu mrežu. Nema izrazitog mirisa. Okus je promjenjiv, od blagog do prilično ljutog.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Gyakori okkersárga galambgomba fenyvesekben és lomberdőkben, krémszínű-fehér lemezekkel, fehér tönkkel, amely korral kissé szürkül, és törékeny fehér hússal.",
+      "cap": "4–10 cm átmérőjű, okkersárga vagy tompa citromokker, néha halvány zöldes árnyalattal; eleinte domború, később lapos, enyhe középső bemélyedéssel; a szél korral bordázottá válik, a kalapbőr a külső kétharmadon lehúzható.",
+      "hymenium": "Sűrű, keskeny, krémszínű-fehér lemezek, amelyek korral krémszínűvé válnak, hozzánőttek vagy kivágottak, és törékenyek.",
+      "stipe": "4–7 cm magas és 1,5–2,5 cm vastag, eleinte fehér és korral kissé szürkülő, rendszerint a csúcs felé kissé keskenyedő; gyűrű és bocskor nélkül.",
+      "flesh": "Fehér és törékeny. Vágáskor nem szürkül és nem feketedik.",
+      "sporePrint": "Halvány krémszínű.",
+      "habitat": "A talajon fenyvesekben és lomberdőkben, nyár közepétől kora télig. Ektomikorrhizás faj.",
+      "uses": "Ehető, de alaposan meg kell főzni. Az íze középszerű és néha meglehetősen borsos, ezért nemigen becsülik. A galambgombákat nehéz fajig azonosítani, és a nemzetségben néhány mérgező, ezért csak biztos azonosítás esetén szabad enni.",
+      "confusion": "A Russula claroflava élénkebb krómsárga kalapú, sárgás lemezű, húsa szürkül, majd feketedik, és nyirkos talajon, nyír alatt nő. A Russula fellea végig szalmaokker, a lemezeket és a tönköt is beleértve, és bükk alatt nő. A kisebb sárga galambgombáknak, például a Russula risigallina-nak, mélysárga lemezeik vannak.",
+      "notes": "A spórák szélesen ellipszoidálisak vagy tojásdadok, 8–10 × 7–8 µm, legfeljebb 1,2 µm magas szemölcsökkel, amelyeket nagyon finom vonalak kapcsolnak csaknem teljes hálózattá. Nincs jellegzetes szaga. Az íze változó, enyhétől meglehetősen csípősig.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Fak%C3%B3s%C3%A1rga_galambgomba",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "fakósárga galambgomba"
+    },
+    "id": {
+      "description": "Russula kuning oker yang umum di hutan konifer dan hutan daun lebar, dengan insang putih krem, batang putih yang sedikit berabu seiring usia, dan daging putih yang rapuh.",
+      "cap": "4–10 cm lebar, kuning oker hingga oker lemon suram, kadang dengan kilau hijau samar; mula-mula cembung, kemudian datar dengan cekungan tengah yang ringan; tepi menjadi beralur seiring usia dan kutikula terkelupas pada dua pertiga bagian luar.",
+      "hymenium": "Insang rapat, sempit, putih krem yang menjadi krem seiring usia, melekat atau hampir melekat, dan rapuh.",
+      "stipe": "4–7 cm tinggi dan 1,5–2,5 cm tebal, mula-mula putih dan sedikit berabu seiring usia, biasanya sedikit meruncing ke arah puncak; tanpa cincin dan tanpa volva.",
+      "flesh": "Putih dan rapuh. Tidak menjadi abu-abu atau hitam ketika dipotong.",
+      "sporePrint": "Krem pucat.",
+      "habitat": "Di tanah di hutan konifer dan hutan daun lebar, dari pertengahan musim panas hingga awal musim dingin. Ini adalah spesies ektomikoriza.",
+      "uses": "Dapat dimakan, tetapi harus dimasak hingga matang benar. Rasanya sedang dan kadang cukup pedas, sehingga tidak terlalu dihargai. Russula sulit diidentifikasi hingga spesies, dan beberapa dalam genus ini beracun, jadi hanya boleh dimakan ketika identifikasinya pasti.",
+      "confusion": "Russula claroflava memiliki tudung kuning krom yang lebih cerah, insang kekuningan, dan daging yang berabu lalu menghitam, serta tumbuh di tanah basah di bawah birch. Russula fellea oker jerami di seluruh tubuh, termasuk insang dan batang, dan tumbuh di bawah beech. Russula kuning yang lebih kecil, seperti Russula risigallina, memiliki insang kuning pekat.",
+      "notes": "Spora berbentuk elipsoid lebar hingga ovoid, 8–10 × 7–8 µm, dengan kutil setinggi hingga 1,2 µm yang dihubungkan oleh garis sangat halus menjadi jaring yang hampir lengkap. Tidak ada bau yang khas. Rasanya bervariasi, dari ringan hingga cukup pedas.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Una russula ocra-gialla comune dei boschi di conifere e di latifoglie, con lamelle bianco-crema, un gambo bianco che grigia leggermente con l'età, e carne bianca fragile.",
+      "cap": "4–10 cm di diametro, ocra-giallo fino a ocra limone spento, talvolta con un lieve tono verdastro; dapprima convesso, poi piano con una lieve depressione centrale; il margine diventa striato con l'età e la cuticola si stacca sui due terzi esterni.",
+      "hymenium": "Lamelle fitte, strette, bianco-crema che diventano crema con l'età, annesse o adnate, e fragili.",
+      "stipe": "4–7 cm di altezza e 1,5–2,5 cm di spessore, dapprima bianco e con l'età leggermente ingrigente, di solito un po' attenuato verso l'apice; senza anello e senza volva.",
+      "flesh": "Bianca e fragile. Non diventa grigia né nera al taglio.",
+      "sporePrint": "Crema pallido.",
+      "habitat": "Al suolo nei boschi di conifere e di latifoglie, da metà estate all'inizio dell'inverno. È una specie ectomicorrizica.",
+      "uses": "Commestibile, ma deve essere cotta a fondo. Il sapore è mediocre e talvolta piuttosto pepato, perciò non è molto apprezzata. Le russule sono difficili da identificare a livello di specie, e alcune del genere sono tossiche, quindi va mangiata solo quando l'identificazione è certa.",
+      "confusion": "Russula claroflava ha un cappello giallo cromo più vivace, lamelle giallastre e carne che grigia e poi annerisce, e cresce su terreno umido sotto betulla. Russula fellea è ocra paglierino su tutto il corpo, comprese le lamelle e il gambo, e cresce sotto faggio. Le russule gialle più piccole, come Russula risigallina, hanno lamelle giallo intenso.",
+      "notes": "Le spore sono largamente ellissoidi o ovoidi, 8–10 × 7–8 µm, con verruche alte fino a 1,2 µm collegate da linee molto fini in una rete quasi completa. Non ha un odore distintivo. Il sapore è variabile, da mite a piuttosto acre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "針葉樹林と広葉樹林に普通な黄土色がかった黄色のベニタケで、クリーム色を帯びた白いひだ、年とともにやや灰色がかる白い柄、もろい白い肉をもつ。",
+      "cap": "径4–10 cm、黄土色がかった黄色からくすんだレモン黄土色で、ときに弱い緑色を帯びる。はじめは饅頭形、のちにほぼ平らになり中央がわずかに窪む。縁は老成すると条線を生じ、表皮は外側の三分の二で剥げやすい。",
+      "hymenium": "ひだは密で狭く、クリーム色を帯びた白、老成するとクリーム色になり、上生または直生でもろい。",
+      "stipe": "高さ4–7 cm、太さ1,5–2,5 cm、はじめ白く、年とともにやや灰色がかり、通常は先端に向かってわずかに細まる。つばもつぼもない。",
+      "flesh": "白くてもろい。切っても灰色や黒にはならない。",
+      "sporePrint": "淡いクリーム色。",
+      "habitat": "針葉樹林と広葉樹林の地上に、真夏から初冬まで生じる。外生菌根菌である。",
+      "uses": "食用になるが、十分に加熱調理する必要がある。味は平凡で、ときにかなり辛味があり、あまり珍重されない。ベニタケ属は種までの同定が難しく、属内には有毒種もあるため、同定が確実なときにだけ食べるべきである。",
+      "confusion": "Russula claroflavaはより鮮やかなクロムイエローの傘、黄みを帯びたひだ、灰色になってから黒変する肉をもち、湿った地のカバノキの下に生じる。Russula felleaはひだと柄を含め全体が麦わら色の黄土色で、ブナの下に生じる。Russula risigallinaなどの小型の黄色いベニタケは濃い黄色のひだをもつ。",
+      "notes": "胞子は広楕円形から卵形、8–10 × 7–8 µm、高さ最大1,2 µmのいぼがごく細い線でほぼ完全な網目につながる。特有の匂いはない。味は変化し、温和なものからかなり辛いものまである。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "ヤマブキハツ"
+    },
+    "ko": {
+      "description": "침엽수림과 활엽수림에 흔한 황토색 노란 무당버섯으로, 크림빛 흰 주름살, 나이가 들며 조금 회빛으로 변하는 흰 자루, 부서지기 쉬운 흰 살을 지닌다.",
+      "cap": "지름 4–10 cm, 황토색 노란빛에서 흐린 레몬 황토색이며 때때로 약한 초록빛이 돈다. 처음에는 볼록하다가 나중에 편평해지고 가운데가 약간 움푹하다. 가장자리는 나이가 들며 줄무늬가 생기고, 표피는 바깥 삼분의 이에서 벗겨진다.",
+      "hymenium": "주름살은 빽빽하고 좁으며 크림빛 흰색이고, 나이가 들며 크림색이 되며, 붙은형이거나 윗붙은형이고 잘 부서진다.",
+      "stipe": "높이 4–7 cm, 두께 1,5–2,5 cm, 처음에는 흰색이고 나이가 들며 조금 회빛이 되며, 보통 꼭대기를 향해 조금 가늘어진다. 턱받이와 대주머니는 없다.",
+      "flesh": "희고 잘 부서진다. 잘라도 회색이나 검은색으로 변하지 않는다.",
+      "sporePrint": "옅은 크림색.",
+      "habitat": "침엽수림과 활엽수림의 땅에서, 한여름부터 초겨울까지 난다. 외생균근성 종이다.",
+      "uses": "먹을 수 있으나 충분히 익혀야 한다. 맛은 평범하고 때로 꽤 매워서 크게 쳐주지 않는다. 무당버섯은 종까지 동정하기 어렵고 속에 독버섯도 있으므로, 동정이 확실할 때만 먹어야 한다.",
+      "confusion": "Russula claroflava는 더 밝은 크롬 노란색 갓, 노르스름한 주름살, 회색으로 변한 뒤 검게 되는 살을 지니며 젖은 땅의 자작나무 아래에서 난다. Russula fellea는 주름살과 자루를 포함해 전체가 짚 황토색이며 너도밤나무 아래에서 난다. Russula risigallina와 같은 작은 노란 무당버섯은 짙은 노란 주름살을 지닌다.",
+      "notes": "포자는 넓은 타원형에서 난형이고 8–10 × 7–8 µm이며, 높이 최대 1,2 µm의 사마귀가 매우 가는 선으로 거의 완전한 그물에 이어진다. 뚜렷한 냄새는 없다. 맛은 담담한 것부터 꽤 매운 것까지 다양하다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "조개무당버섯"
+    },
+    "lt": {
+      "description": "Dažna okras geltona ūmėdė spygliuočių ir lapuočių miškuose, su kreminai baltomis lakštelėmis, baltu kotu, kuris senstant šiek tiek papilkėja, ir trapia balta mėsa.",
+      "cap": "4–10 cm skersmens, okras geltonas iki blankiai citrininio okro, kartais su silpnu žalsvu atspalviu; iš pradžių iškilus, vėliau plokščias su nedidele įduba viduryje; kraštas senstant raukšlėjasi, o luobelė lupasi išoriniuose dviejuose trečdaliuose.",
+      "hymenium": "Tankios, siauros, kreminai baltos lakštelės, kurios senstant tampa kreminės, priaugusios arba prieaugusios, ir trapios.",
+      "stipe": "4–7 cm aukščio ir 1,5–2,5 cm storio, iš pradžių baltas ir senstant šiek tiek pilkėjantis, paprastai šiek tiek smailėjantis link viršūnės; be žiedo ir be makšties.",
+      "flesh": "Balta ir trapi. Perpjovus nepapilkėja ir nenusijuoduoja.",
+      "sporePrint": "Blyškiai kreminė.",
+      "habitat": "Ant žemės spygliuočių ir lapuočių miškuose, nuo vidurvasario iki ankstyvos žiemos. Tai ektomikorizinė rūšis.",
+      "uses": "Valgoma, bet turi būti kruopščiai išvirta. Skonis vidutiniškas ir kartais gana aštrus, todėl ji nėra labai vertinama. Ūmėdes sunku nustatyti iki rūšies, o kelios giminėje yra nuodingos, tad valgyti reikėtų tik esant tikram nustatymui.",
+      "confusion": "Russula claroflava turi ryškesnę chromo geltoną kepurėlę, gelsvas lakšteles ir mėsą, kuri papilkėja ir paskui pajuoduoja, ir auga drėgnoje žemėje po beržu. Russula fellea yra šiaudų okro spalvos visa, įskaitant lakšteles ir kotą, ir auga po buku. Mažesnės geltonos ūmėdės, tokios kaip Russula risigallina, turi sodriai geltonas lakšteles.",
+      "notes": "Sporos yra plačiai elipsoidinės iki kiaušiniškų, 8–10 × 7–8 µm, su karputėmis iki 1,2 µm aukščio, sujungtomis labai plonomis linijomis į beveik visą tinklą. Būdingo kvapo nėra. Skonis kintamas, nuo švelnaus iki gana aštraus.",
+      "names": [],
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/Geltonvir%C5%A1%C4%97_%C5%ABm%C4%97d%C4%97",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "geltonviršė ūmėdė"
+    },
+    "lv": {
+      "description": "Parasta okera dzeltena bērzlape skuju un lapu koku mežos, ar krēmigi baltām lapiņām, baltu kātiņu, kas ar vecumu nedaudz iesirmo, un trauslu baltu mīkstumu.",
+      "cap": "4–10 cm diametrā, okera dzeltena līdz matēti citronokera, reizēm ar vāju zaļganu toni; sākumā izliekta, vēlāk plakana ar nelielu iedobumu vidū; mala ar vecumu kļūst rievota, un miza nolobās ārējos divos trešdaļās.",
+      "hymenium": "Biezas, šauras, krēmigi baltas lapiņas, kas ar vecumu kļūst krēmīgas, pieaugušas vai piekārtas, un trauslas.",
+      "stipe": "4–7 cm augsts un 1,5–2,5 cm resns, sākumā balts un ar vecumu nedaudz sirmojošs, parasti nedaudz sašaurināts pret galotni; bez gredzena un bez maksts.",
+      "flesh": "Balts un trausls. Pārgriežot tas nekļūst pelēks un nesamelno.",
+      "sporePrint": "Bāli krēmīgs.",
+      "habitat": "Uz zemes skuju un lapu koku mežos, no vasaras vidus līdz agrai ziemai. Tā ir ektomikorizas suga.",
+      "uses": "Ēdama, bet tā jāgatavo rūpīgi. Garša ir viduvēja un reizēm diezgan piparota, tāpēc to īpaši nenovērtē. Bērzlapes ir grūti noteikt līdz sugai, un dažas ģintī ir indīgas, tādēļ to vajadzētu ēst tikai pie drošas noteikšanas.",
+      "confusion": "Russula claroflava ir košāka hroma dzeltena cepurīte, iedzeltenas lapiņas un mīkstums, kas iesirmo un pēc tam kļūst melns, un aug mitrā zemē zem bērza. Russula fellea ir salmu okera visā augļķermenī, ieskaitot lapiņas un kātiņu, un aug zem dižskābarža. Mazākām dzeltenām bērzlapēm, piemēram Russula risigallina, ir dziļi dzeltenas lapiņas.",
+      "notes": "Sporas ir plati elipsoidālas līdz olveida, 8–10 × 7–8 µm, ar kārpiņām līdz 1,2 µm augstām, ko ļoti smalkas līnijas savieno gandrīz pilnīgā tīklā. Raksturīgas smaržas nav. Garša ir mainīga, no maigas līdz diezgan asai.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "okerdzeltenā bērzlape"
+    },
+    "nl": {
+      "description": "Een algemene okergele russula van naald- en loofbos, met romig witte lamellen, een witte steel die met de leeftijd licht vergrijst, en bros wit vlees.",
+      "cap": "4–10 cm breed, okergeel tot dof citroenoker, soms met een zwakke groenige waas; eerst gewelfd, later plat met een lichte centrale inzinking; de rand wordt met de leeftijd gestreept en de hoedhuid laat over de buitenste twee derde los.",
+      "hymenium": "Dichte, smalle, romig witte lamellen die met de leeftijd roomkleurig worden, aangehecht of uitgebocht, en bros.",
+      "stipe": "4–7 cm hoog en 1,5–2,5 cm dik, eerst wit en met de leeftijd licht vergrijzend, gewoonlijk iets versmallend naar de top; zonder ring en zonder volva.",
+      "flesh": "Wit en bros. Het verkleurt bij aanzijden niet grijs of zwart.",
+      "sporePrint": "Bleek roomkleurig.",
+      "habitat": "Op de grond in naald- en loofbos, van midden zomer tot in de vroege winter. Het is een ectomycorrhizasoort.",
+      "uses": "Eetbaar, maar moet grondig worden gegaard. De smaak is middelmatig en soms nogal peperachtig, daarom wordt hij weinig gewaardeerd. Russula's zijn moeilijk tot op soort te determineren, en enkele in het geslacht zijn giftig, dus hij moet alleen worden gegeten bij zekere determinatie.",
+      "confusion": "Russula claroflava heeft een helderdere chroomgele hoed, gelige lamellen en vlees dat vergrijst en daarna zwart wordt, en groeit op natte grond onder berk. Russula fellea is stro-oker over het hele vruchtlichaam, inclusief lamellen en steel, en groeit onder beuk. Kleinere gele russula's zoals Russula risigallina hebben diepgele lamellen.",
+      "notes": "De sporen zijn breed ellipsoïd tot eivormig, 8–10 × 7–8 µm, met wratten tot 1,2 µm hoog die door zeer fijne lijnen tot een bijna volledig netwerk zijn verbonden. Er is geen opvallende geur. De smaak is variabel, van mild tot vrij scherp.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Geelwitte_russula",
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "geelwitte russula"
+    },
+    "no": {
+      "description": "En vanlig okergul kremle i bar- og lauvskog, med kremhvite skiver, en hvit stilk som med alderen gråner litt, og sprøtt hvitt kjøtt.",
+      "cap": "4–10 cm bred, okergul til matt sitronoker, av og til med et svakt grønnlig skjær; først hvelvet, deretter flat med en lett midtforsenkning; randen blir med alderen furet, og hattehuden kan trekkes av over de ytre to tredjedelene.",
+      "hymenium": "Tette, smale, kremhvite skiver som med alderen blir kremfargede, tilheftede eller utrandede, og sprø.",
+      "stipe": "4–7 cm høy og 1,5–2,5 cm tykk, først hvit og med alderen litt grånende, vanligvis noe avsmalnende mot toppen; uten ring og uten volva.",
+      "flesh": "Hvitt og sprøtt. Det blir ikke grått eller svart ved gjennomskjæring.",
+      "sporePrint": "Blek kremfarget.",
+      "habitat": "På bakken i bar- og lauvskog, fra midten av sommeren til tidlig vinter. Det er en ektomykorrhiza-art.",
+      "uses": "Spiselig, men må tilberedes grundig. Smaken er middelmåtig og av og til ganske pepperaktig, så den verdsettes ikke særlig. Kremler er vanskelige å bestemme til art, og noen i slekten er giftige, så den bør bare spises ved sikker bestemmelse.",
+      "confusion": "Russula claroflava har en klarere kromgul hatt, gulaktige skiver og kjøtt som gråner og deretter sverter, og vokser på våt mark under bjørk. Russula fellea er stråoker over hele fruktlegemet, inkludert skiver og stilk, og vokser under bøk. Mindre gule kremler som Russula risigallina har dypt gule skiver.",
+      "notes": "Sporene er bredt ellipsoide til eggformede, 8–10 × 7–8 µm, med vorter opptil 1,2 µm høye forbundet av svært fine linjer til et nesten fullstendig nettverk. Det er ingen særpreget lukt. Smaken er variabel, fra mild til ganske skarp.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q206438",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "skarp gulkremle"
+    },
+    "pl": {
+      "description": "Pospolity ochrowożółty gołąbek lasów iglastych i liściastych, o kremowobiałych blaszkach, białym trzonie, który z wiekiem nieco siwieje, i kruchym białym miąższem.",
+      "cap": "4–10 cm średnicy, ochrowożółty do matowo cytrynowo-ochrowego, czasem ze słabym zielonkawym odcieniem; początkowo wypukły, później płaski z lekkim zagłębieniem pośrodku; brzeg z wiekiem prążkowany, a skórka schodząca na zewnętrznych dwóch trzecich.",
+      "hymenium": "Gęste, wąskie, kremowobiałe blaszki, które z wiekiem stają się kremowe, przyrośnięte lub wykrojone, i kruche.",
+      "stipe": "4–7 cm wysokości i 1,5–2,5 cm grubości, początkowo biały i z wiekiem nieco siwiejący, zwykle lekko zwężony ku wierzchołkowi; bez pierścienia i bez pochwy.",
+      "flesh": "Biały i kruchy. Po przekrojeniu nie szarzeje ani nie czernieje.",
+      "sporePrint": "Bladokremowy.",
+      "habitat": "Na ziemi w lasach iglastych i liściastych, od połowy lata do wczesnej zimy. Jest gatunkiem ektomykoryzowym.",
+      "uses": "Jadalny, ale musi być dokładnie ugotowany. Smak jest przeciętny i czasem dość pieprzny, dlatego nie jest szczególnie ceniony. Gołąbki trudno oznaczyć do gatunku, a niektóre w rodzaju są trujące, więc należy go jeść tylko przy pewnym oznaczeniu.",
+      "confusion": "Russula claroflava ma jaśniejszy chromowożółty kapelusz, żółtawe blaszki i miąższ, który szarzeje, a potem czernieje, i rośnie na wilgotnym podłożu pod brzozą. Russula fellea jest słomkowo-ochrowa cała, łącznie z blaszkami i trzonem, i rośnie pod bukiem. Mniejsze żółte gołąbki, takie jak Russula risigallina, mają intensywnie żółte blaszki.",
+      "notes": "Zarodniki są szeroko elipsoidalne do jajowatych, 8–10 × 7–8 µm, z brodawkami do 1,2 µm wysokości połączonymi bardzo delikatnymi liniami w niemal pełną siateczkę. Nie ma charakterystycznego zapachu. Smak jest zmienny, od łagodnego do dość ostrego.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_brudno%C5%BC%C3%B3%C5%82ty",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "gołąbek brudnożółty"
+    },
+    "pt": {
+      "description": "Uma rúsula ocre-amarela comum de bosques de coníferas e de folhosas, com lâminas branco-cremosas, um pé branco que acinzenta-se um pouco com a idade, e carne branca quebradiça.",
+      "cap": "4–10 cm de diâmetro, ocre-amarelo a ocre-limão baço, por vezes com um ligeiro tom esverdeado; inicialmente convexo, depois plano com uma ligeira depressão central; a margem torna-se estriada com a idade e a cutícula descola-se nos dois terços externos.",
+      "hymenium": "Lâminas apertadas, estreitas, branco-cremosas que se tornam cor de creme com a idade, anexas ou adnadas, e quebradiças.",
+      "stipe": "4–7 cm de altura e 1,5–2,5 cm de espessura, inicialmente branco e acinzentando-se um pouco com a idade, em geral ligeiramente atenuado para o ápice; sem anel e sem volva.",
+      "flesh": "Branca e quebradiça. Não fica cinzenta nem preta ao corte.",
+      "sporePrint": "Creme pálido.",
+      "habitat": "No solo em bosques de coníferas e de folhosas, de meados do verão até ao início do inverno. É uma espécie ectomicorrízica.",
+      "uses": "Comestível, mas deve ser bem cozinhada. O sabor é medíocre e por vezes bastante apimentado, por isso não é muito apreciada. As rúsulas são difíceis de identificar até à espécie, e algumas do género são tóxicas, pelo que só deve ser comida quando a identificação é certa.",
+      "confusion": "Russula claroflava tem um chapéu de um amarelo-cromo mais vivo, lâminas amareladas e carne que acinzenta e depois escurece até preto, e cresce em solo húmido sob bétula. Russula fellea é ocre-palha em todo o corpo, incluindo as lâminas e o pé, e cresce sob faia. As rúsulas amarelas mais pequenas, como Russula risigallina, têm lâminas de um amarelo profundo.",
+      "notes": "Os esporos são largamente elipsoides a ovoides, 8–10 × 7–8 µm, com verrugas de até 1,2 µm de altura ligadas por linhas muito finas numa rede quase completa. Não tem um odor distintivo. O sabor é variável, de suave a bastante acre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O oiță ocru-galbenă comună a pădurilor de conifere și de foioase, cu lamele alb-crem, un picior alb care se închide ușor spre gri cu vârsta, și carne albă casantă.",
+      "cap": "4–10 cm în diametru, ocru-galben până la ocru lămâiu mat, uneori cu o nuanță verzuie slabă; la început convex, apoi plat cu o ușoară adâncitură centrală; marginea devine striată cu vârsta, iar cuticula se desprinde pe cele două treimi exterioare.",
+      "hymenium": "Lamele dese, înguste, alb-crem care devin crem cu vârsta, anexate sau adnate, și casante.",
+      "stipe": "4–7 cm înălțime și 1,5–2,5 cm grosime, la început alb și închizându-se ușor spre gri cu vârsta, de obicei ușor îngustat spre vârf; fără inel și fără volvă.",
+      "flesh": "Albă și casantă. Nu devine gri și nici neagră la tăiere.",
+      "sporePrint": "Crem pal.",
+      "habitat": "Pe sol în păduri de conifere și de foioase, de la mijlocul verii până la începutul iernii. Este o specie ectomycoriziană.",
+      "uses": "Comestibilă, dar trebuie gătită temeinic. Gustul este mediocru și uneori destul de piperat, de aceea nu este foarte prețuită. Oițele sunt greu de identificat până la specie, iar unele din gen sunt toxice, deci trebuie mâncată numai când identificarea este sigură.",
+      "confusion": "Russula claroflava are o pălărie galben-crom mai vie, lamele gălbui și carne care se închide spre gri și apoi înnegrește, și crește pe sol umed sub mesteacăn. Russula fellea este ocru-pai pe tot corpul, inclusiv lamelele și piciorul, și crește sub fag. Oițele galbene mai mici, precum Russula risigallina, au lamele galben intens.",
+      "notes": "Sporii sunt larg elipsoidali până la ovoizi, 8–10 × 7–8 µm, cu veruci de până la 1,2 µm înălțime legate prin linii foarte fine într-o rețea aproape completă. Nu are un miros distinctiv. Gustul este variabil, de la blând la destul de iute.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "oiță galbenă"
+    },
+    "ru": {
+      "description": "Обычная охристо-жёлтая сыроежка хвойных и лиственных лесов, с кремово-белыми пластинками, белой ножкой, которая с возрастом слегка сереет, и ломкой белой мякотью.",
+      "cap": "4–10 cm в диаметре, охристо-жёлтая до тускло лимонно-охристой, иногда со слабым зеленоватым оттенком; сначала выпуклая, затем плоская с небольшой впадиной в центре; край с возрастом становится рубчатым, а кожица снимается на внешних двух третях.",
+      "hymenium": "Частые, узкие, кремово-белые пластинки, которые с возрастом становятся кремовыми, приросшие или выемчатые, и ломкие.",
+      "stipe": "4–7 cm высотой и 1,5–2,5 cm толщиной, сначала белая и с возрастом слегка сереющая, обычно слегка суженная к верхушке; без кольца и без вольвы.",
+      "flesh": "Белая и ломкая. На разрезе не сереет и не чернеет.",
+      "sporePrint": "Бледно-кремовый.",
+      "habitat": "На почве в хвойных и лиственных лесах, с середины лета до начала зимы. Это эктомикоризный вид.",
+      "uses": "Съедобна, но её нужно тщательно готовить. Вкус посредственный и иногда довольно перечный, поэтому её мало ценят. Сыроежки трудно определять до вида, а некоторые в роде ядовиты, поэтому есть её следует только при уверенном определении.",
+      "confusion": "Russula claroflava имеет более яркую хромово-жёлтую шляпку, желтоватые пластинки и мякоть, которая сереет, а затем чернеет, и растёт на влажной почве под берёзой. Russula fellea соломенно-охристая целиком, включая пластинки и ножку, и растёт под буком. Более мелкие жёлтые сыроежки, такие как Russula risigallina, имеют насыщенно-жёлтые пластинки.",
+      "notes": "Споры широкоэллипсоидальные до яйцевидных, 8–10 × 7–8 µm, с бородавками высотой до 1,2 µm, соединёнными очень тонкими линиями в почти полную сеть. Характерного запаха нет. Вкус изменчивый, от мягкого до довольно жгучего.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%A1%D1%8B%D1%80%D0%BE%D0%B5%D0%B6%D0%BA%D0%B0_%D0%BE%D1%85%D1%80%D0%B8%D1%81%D1%82%D0%B0%D1%8F",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "сыроежка охристая"
+    },
+    "sk": {
+      "description": "Bežná okrovo žltá plávka ihličnatých aj listnatých lesov, so smotanovo bielymi lupeňmi, bielym hlúbikom, ktorý vekom trochu sivie, a krehkou bielou dužinou.",
+      "cap": "4–10 cm v priemere, okrovo žltý až matne citrónovo okrový, niekedy so slabým nazelenalým nádychom; spočiatku klenutý, neskôr plochý s miernou preliačinou v strede; okraj vekom ryhovaný a pokožka slupiteľná vo vonkajších dvoch tretinách.",
+      "hymenium": "Husté, úzke, smotanovo biele lupeňe, ktoré vekom prechádzajú do smotanovej, pripojené alebo úzko pripojené, a krehké.",
+      "stipe": "4–7 cm vysoký a 1,5–2,5 cm hrubý, spočiatku biely a vekom trochu siviejúci, zvyčajne mierne zúžený k vrcholu; bez prsteňa a bez pošvy.",
+      "flesh": "Biela a krehká. Na reze nesivie ani nečernie.",
+      "sporePrint": "Bledo smotanový.",
+      "habitat": "Na zemi v ihličnatých aj listnatých lesoch, od polovice leta do začiatku zimy. Ide o ektomykorízny druh.",
+      "uses": "Jedlá, ale musí sa dôkladne tepelne upraviť. Chuť je priemerná a niekedy pomerne korenistá, preto sa veľmi necení. Plávky sa určujú na druh ťažko a niektoré v rode sú jedovaté, preto by sa mala jesť len pri istom určení.",
+      "confusion": "Russula claroflava má jasnejší chrómovo žltý klobúk, nažlté lupeňe a dužinu, ktorá sivie a potom černie, a rastie na vlhkej pôde pod brezou. Russula fellea je slamovo okrová celá, vrátane lupeňov aj hlúbika, a rastie pod bukom. Menšie žlté plávky, napríklad Russula risigallina, majú sýto žlté lupeňe.",
+      "notes": "Výtrusy sú široko elipsoidné až vajcovité, 8–10 × 7–8 µm, s bradavkami až 1,2 µm vysokými, spojenými veľmi jemnými linkami do takmer úplnej siete. Nemá výraznú vôňu. Chuť je premenlivá, od miernej po dosť palčivú.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Russula-ochroleuca/plavka-hlinovozlta/holubinka-hlinozluta/ID443",
+        "https://botany.cz/cs/russula-ochroleuca/",
+        "https://www.inaturalist.org/taxa/153459",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.mapahribov.sk/atlas-hub/plavka-hlinovozlta/"
+      ],
+      "label": "plávka hlinovožltá"
+    },
+    "sl": {
+      "description": "Pogosta okrasto rumena golobica iglastih in listnatih gozdov, s smetanovo belimi lističi, belim betom, ki s starostjo nekoliko posivi, in krhkim belim mesom.",
+      "cap": "4–10 cm premera, okrasto rumena do matno limonasto okrasta, včasih s šibkim zelenkastim pridihom; sprva izbočena, pozneje ploščata z rahlo vdolbino na sredini; rob s starostjo nažlebljen, kožica pa se lušči na zunanjih dveh tretjinah.",
+      "hymenium": "Gosti, ozki, smetanovo beli lističi, ki s starostjo postanejo smetanovi, prirasli ali pripeti in krhki.",
+      "stipe": "4–7 cm visok in 1,5–2,5 cm debel, sprva bel in s starostjo nekoliko sivéč, običajno rahlo zožen proti vrhu; brez obročka in brez ovojnice.",
+      "flesh": "Belo in krhko. Na prerezu ne posivi in ne počrni.",
+      "sporePrint": "Bledo smetanov.",
+      "habitat": "Na tleh v iglastih in listnatih gozdovih, od srede poletja do začetka zime. Je ektomikorizna vrsta.",
+      "uses": "Užitna, vendar jo je treba temeljito toplotno obdelati. Okus je povprečen in včasih precej pekoč, zato ni posebej cenjena. Golobice je težko določiti do vrste in nekatere v rodu so strupene, zato jo je treba jesti le ob gotovi določitvi.",
+      "confusion": "Russula claroflava ima svetlejši kromovo rumen klobuk, rumenkaste lističe in meso, ki posivi in nato počrni, ter raste na mokrih tleh pod brezo. Russula fellea je slamnato okrasta po celem, vključno z lističi in betom, in raste pod bukvijo. Manjše rumene golobice, kot je Russula risigallina, imajo intenzivno rumene lističe.",
+      "notes": "Trosi so široko elipsoidni do jajčasti, 8–10 × 7–8 µm, z bradavicami do 1,2 µm visokimi, povezanimi z zelo tankimi črtami v skoraj popolno mrežo. Nima značilnega vonja. Okus je spremenljiv, od milega do precej ostrega.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "okrasta golobica"
+    },
+    "sr": {
+      "description": "Честа окер жута голубљача четинарских и листопадних шума, са крем-белим листићима, белом дршком која са старењем мало поседи, и ломљивим белим месом.",
+      "cap": "4–10 cm у пречнику, окер жути до матно лимунасто окер, понекад са слабим зеленикастим тоном; најпре испупчен, затим раван са благим удубљењем у средини; руб са старењем наребран, а кожица се љушти на спољним двема трећинама.",
+      "hymenium": "Густи, уски, крем-бели листићи који са старењем постају кремасти, прирасли или причвршћени, и ломљиви.",
+      "stipe": "4–7 cm висок и 1,5–2,5 cm дебео, најпре бео и са старењем мало сивкаст, обично благо сужен према врху; без прстена и без овоја.",
+      "flesh": "Бело и ломљиво. На пресеку не поседи и не поцрни.",
+      "sporePrint": "Бледо кремаст.",
+      "habitat": "На тлу у четинарским и листопадним шумама, од средине лета до почетка зиме. Ектомикоризна је врста.",
+      "uses": "Јстива, али се мора темељно кувати. Укус је осредњи и понекад прилично папрен, па није нарочито цењена. Голубљаче је тешко одредити до врсте, а неке у роду су отровне, зато је треба јести само уз сигурно одређење.",
+      "confusion": "Russula claroflava има светлији хромно жути шешир, жућкасте листиће и месо које поседи па поцрни, и расте на влажном тлу под брезом. Russula fellea је сламнато окер по целој печурци, укључујући листиће и дршку, и расте под буковом. Мање жуте голубљаче, попут Russula risigallina, имају интензивно жуте листиће.",
+      "notes": "Споре су широко елипсоидне до јајасте, 8–10 × 7–8 µm, са брадавицама до 1,2 µm високим спојеним веома танким цртама у готово потпуну мрежу. Нема изразитог мириса. Укус је променљив, од благог до прилично љутог.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En vanlig okergul kremla i barr- och lövskog, med gräddvita skivor, en vit fot som med åldern grånar något, och sprött vitt kött.",
+      "cap": "4–10 cm bred, okergul till matt citronoker, ibland med en svag grönaktig anstrykning; först välvd, sedan plan med en lätt central fördjupning; randen blir med åldern räfflad och hattens hud kan dras av över de yttre två tredjedelarna.",
+      "hymenium": "Täta, smala, gräddvita skivor som med åldern blir gräddfärgade, vidfästa eller urtagna, och spröda.",
+      "stipe": "4–7 cm hög och 1,5–2,5 cm tjock, först vit och med åldern något grånande, vanligen något avsmalnande mot toppen; utan ring och utan strumpa.",
+      "flesh": "Vitt och sprött. Det blir inte grått eller svart vid genomskärning.",
+      "sporePrint": "Blekgräddfärgat.",
+      "habitat": "På marken i barr- och lövskog, från mitten av sommaren till tidig vinter. Det är en ektomykorrhizaart.",
+      "uses": "Ätlig, men måste tillagas grundligt. Smaken är medelmåttig och ibland ganska pepprig, så den värderas inte högt. Kremlor är svåra att artbestämma, och några i släktet är giftiga, så den bör endast ätas vid säker bestämning.",
+      "confusion": "Russula claroflava har en klarare kromgul hatt, gulaktiga skivor och kött som grånar och sedan svartnar, och växer på fuktig mark under björk. Russula fellea är halmoker över hela fruktkroppen, inklusive skivor och fot, och växer under bok. Mindre gula kremlor som Russula risigallina har djupt gula skivor.",
+      "notes": "Sporerna är brett ellipsoida till äggformade, 8–10 × 7–8 µm, med vårtor upp till 1,2 µm höga förbundna av mycket fina linjer till ett nästan fullständigt nät. Det finns ingen typisk lukt. Smaken är variabel, från mild till ganska skarp.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Senapskremla",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "senapskremla"
+    },
+    "tr": {
+      "description": "İğne yapraklı ve yaprak döken ormanların yaygın okr-sarı bir russulası; krem-beyaz lamelleri, yaşla hafifçe grileşen beyaz bir sapı ve gevrek beyaz eti vardır.",
+      "cap": "4–10 cm çapında, okr-sarıdan mat limon okrına, bazen hafif yeşilimsi bir tonla; önce dışbükey, sonra ortasında hafif bir çöküntüyle düz; kenar yaşla çizgili olur ve kutikula dış iki üçte birinde soyulur.",
+      "hymenium": "Sık, dar, krem-beyaz lameller yaşla krem rengine döner, bitişik veya yapışık ve gevrektir.",
+      "stipe": "4–7 cm boyunda ve 1,5–2,5 cm kalınlığında, önce beyaz ve yaşla hafifçe grileşen, genellikle tepeye doğru hafifçe daralan; halkasız ve volvasız.",
+      "flesh": "Beyaz ve gevrek. Kesildiğinde griye veya siyaha dönmez.",
+      "sporePrint": "Soluk krem.",
+      "habitat": "İğne yapraklı ve yaprak döken ormanlarda yerde, yaz ortasından kış başına kadar. Ektomikorizal bir türdür.",
+      "uses": "Yenilebilir, ancak iyice pişirilmelidir. Tadı vasat ve bazen oldukça biberli olduğu için pek değer görmez. Russulaları türe kadar teşhis etmek zordur ve cinste bazı türler zehirlidir, bu yüzden ancak teşhis kesin olduğunda yenmelidir.",
+      "confusion": "Russula claroflava daha parlak krom sarısı bir şapkaya, sarımsı lamellere ve önce grileşip sonra kararan ete sahiptir ve ıslak toprakta huş altında yetişir. Russula fellea, lameller ve sap dahil her yerde saman okrıdır ve kayın altında yetişir. Russula risigallina gibi daha küçük sarı russulaların koyu sarı lamelleri vardır.",
+      "notes": "Sporlar geniş elipsoitten yumurtamsıya, 8–10 × 7–8 µm, çok ince çizgilerle neredeyse tam bir ağa bağlanan en fazla 1,2 µm yüksekliğinde siğillere sahiptir. Belirgin bir kokusu yoktur. Tadı değişkendir, hafiften oldukça yakıcıya kadar.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Звичайна вохристо-жовта сироїжка хвойних і листяних лісів, з кремово-білими пластинками, білою ніжкою, що з віком трохи сіріє, і ламкою білою м'якоттю.",
+      "cap": "4–10 cm у діаметрі, вохристо-жовта до тьмяно лимонно-вохристої, іноді зі слабким зеленуватим відтінком; спочатку опукла, потім плоска з невеликою заглибиною в центрі; край з віком стає рубчастим, а шкірка знімається на зовнішніх двох третинах.",
+      "hymenium": "Густі, вузькі, кремово-білі пластинки, які з віком стають кремовими, прирослі або виїмчасті, і ламкі.",
+      "stipe": "4–7 cm заввишки і 1,5–2,5 cm завтовшки, спочатку біла і з віком трохи сіріюча, зазвичай трохи звужена до верхівки; без кільця і без вольви.",
+      "flesh": "Біла і ламка. На розрізі не сіріє і не чорніє.",
+      "sporePrint": "Блідо-кремовий.",
+      "habitat": "На ґрунті в хвойних і листяних лісах, із середини літа до початку зими. Це ектомікоризний вид.",
+      "uses": "Їстівна, але її потрібно ретельно готувати. Смак посередній і іноді досить перцевий, тож її мало цінують. Сироїжки важко визначати до виду, а деякі в роді отруйні, тому їсти її слід лише за впевненого визначення.",
+      "confusion": "Russula claroflava має яскравіший хромово-жовтий капелюшок, жовтуваті пластинки і м'якоть, що сіріє, а потім чорніє, і росте на вологому ґрунті під березою. Russula fellea соломисто-вохриста цілком, включно з пластинками і ніжкою, і росте під буком. Менші жовті сироїжки, як-от Russula risigallina, мають насичено-жовті пластинки.",
+      "notes": "Спори широко еліпсоїдні до яйцеподібних, 8–10 × 7–8 µm, з бородавками заввишки до 1,2 µm, з'єднаними дуже тонкими лініями в майже повну сітку. Характерного запаху немає. Смак мінливий, від м'якого до досить пекучого.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%97%D0%B6%D0%BA%D0%B0_%D0%BE%D1%85%D1%80%D1%8F%D0%BD%D0%BE-%D0%B6%D0%BE%D0%B2%D1%82%D0%B0",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459"
+      ],
+      "label": "сироїжка охряно-жовта"
+    },
+    "zh": {
+      "description": "针叶林和阔叶林中常见的赭黄色红菇，菌褶乳白奶油色，菌柄白色并随年龄略变灰，菌肉白色而脆。",
+      "cap": "宽4–10 cm，赭黄至暗淡的柠檬赭色，有时带浅绿色调；初期凸起，随后变平并中央略凹陷；边缘随年龄出现条纹，表皮可在外侧三分之二处剥离。",
+      "hymenium": "菌褶密而窄，乳白奶油色，随年龄转为奶油色，近生或直生，且易脆。",
+      "stipe": "高4–7 cm，粗1,5–2,5 cm，初期白色，随年龄略变灰，通常向顶部略收窄；无菌环，也无菌托。",
+      "flesh": "白色而脆。切开后不变灰、不变黑。",
+      "sporePrint": "浅奶油色。",
+      "habitat": "生于针叶林和阔叶林的地面，从仲夏到初冬。它是外生菌根种。",
+      "uses": "可食用，但必须充分煮熟。味道平平，有时相当辛辣，因此并不太受珍视。红菇很难鉴定到种，属内有些种类有毒，因此只有在鉴定确定时才应食用。",
+      "confusion": "Russula claroflava的菌盖呈更鲜亮的铬黄色，菌褶带黄，菌肉先变灰再变黑，生长在湿地上的桦树下。Russula fellea全体呈稻草赭色，包括菌褶和菌柄，生长在山毛榉下。较小的黄色红菇，如Russula risigallina，具有深黄色菌褶。",
+      "notes": "孢子宽椭圆形至卵形，8–10 × 7–8 µm，疣高达1,2 µm，由极细的线条连成近乎完整的网。没有明显气味。味道多变，从温和到相当辛辣。",
+      "names": [
+        "黃白紅菇",
+        "赭色脆褶",
+        "常見黃色紅菇",
+        "蜜黄菇"
+      ],
+      "sourceUrls": [
+        "https://zh.wikipedia.org/wiki/%E9%BB%84%E7%99%BD%E7%BA%A2%E8%8F%87",
+        "https://api.gbif.org/v1/species/2551419/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=153459",
+        "https://www.wikidata.org/wiki/Q206438"
+      ],
+      "label": "黄白红菇"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus ochroleucus",
+      "author": "Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "replaced synonym"
+    },
+    {
+      "name": "Russula citrina",
+      "author": "Gillet",
+      "year": 1881,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Russula fingibilis",
+      "author": "Britzelm.",
+      "year": 1885,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Russula granulosa",
+      "author": "Cooke",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 275,
+  "citation": "Epicrisis Systematis Mycologici : 358 (1838) [1836-1838]"
+},
+{
+  "name": "Russula vesca",
+  "author": "Fr.",
+  "family": "Russulaceae",
+  "genus": "Russula",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "edibility": "choice",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "red",
+    "brown",
+    "white"
+  ],
+  "capFrom": 5.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 1.5,
+  "stipeThickTo": 2.5,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "bg": "кафяво-виолетова гълъбка",
+    "cs": "holubinka mandlová",
+    "da": "spiselig skørhat",
+    "de": "Fleischroter Speise-Täubling",
+    "en": "the flirt",
+    "es": "rúsula comestible",
+    "et": "mage pilvik",
+    "fi": "palterohapero",
+    "fr": "russule comestible",
+    "hu": "ráncos galambgomba",
+    "ja": "チギレハツタケ",
+    "ko": "조각무당버섯",
+    "lt": "tikroji ūmėdė",
+    "lv": "plankumainā bērzlape",
+    "nl": "smakelijke russula",
+    "no": "nøttekremle",
+    "pl": "gołąbek wyborny",
+    "ru": "сыроежка пищевая",
+    "sk": "plávka mandľová",
+    "sl": "užitna golobica",
+    "sv": "kantkremla",
+    "uk": "сироїжка їстівна",
+    "zh": "菱红菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Speise-Täubling",
+      "Speisetäubling"
+    ],
+    "en": [
+      "bare-toothed brittlegill",
+      "bare-toothed russula",
+      "bared teeth brittlegill"
+    ],
+    "es": [],
+    "et": [
+      "söögipilvik"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "russule vieux-rose"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [
+      "チギレハツ"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "gołąbek jadalny"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "сыроежка съедобная"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/russula-vesca.php",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=203547",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=203547",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=271416",
+      "https://www.nahuby.sk/atlas-hub/Russula-vesca/plavka-mandlova/holubinka-mandlova/ID457",
+      "https://www.myko.cz/myko-atlas/Russula-vesca/",
+      "https://botany.cz/cs/russula-vesca/",
+      "https://www.mapahribov.sk/atlas-hub/plavka-mandlova/",
+      "https://api.gbif.org/v1/species/2551415",
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://api.gbif.org/v1/species/2551415/synonyms",
+      "https://www.inaturalist.org/taxa/352311",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://www.catalogueoflife.org/data/taxon/4TSVD",
+      "https://en.wikipedia.org/wiki/Russula_vesca"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%84%D1%8F%D0%B2%D0%BE-%D0%B2%D0%B8%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%B0_%D0%B3%D1%8A%D0%BB%D1%8A%D0%B1%D0%BA%D0%B0"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Russula-vesca/plavka-mandlova/holubinka-mandlova/ID457",
+      "https://botany.cz/cs/russula-vesca/",
+      "https://www.myko.cz/myko-atlas/Russula-vesca/",
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://cs.wikipedia.org/wiki/Holubinka_mandlov%C3%A1"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://de.wikipedia.org/wiki/Fleischroter_Speise-T%C3%A4ubling"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://hu.wikipedia.org/wiki/R%C3%A1ncos_galambgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+    ],
+    "ko": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://nl.wikipedia.org/wiki/Smakelijke_russula"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_wyborny"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://ru.wikipedia.org/wiki/%D0%A1%D1%8B%D1%80%D0%BE%D0%B5%D0%B6%D0%BA%D0%B0_%D0%BF%D0%B8%D1%89%D0%B5%D0%B2%D0%B0%D1%8F"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Russula-vesca/plavka-mandlova/holubinka-mandlova/ID457",
+      "https://botany.cz/cs/russula-vesca/",
+      "https://www.inaturalist.org/taxa/352311",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.mapahribov.sk/atlas-hub/plavka-mandlova/",
+      "https://api.gbif.org/v1/species/2551415/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://sv.wikipedia.org/wiki/Kantkremla"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539",
+      "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%97%D0%B6%D0%BA%D0%B0_%D1%97%D1%81%D1%82%D1%96%D0%B2%D0%BD%D0%B0"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/2551415/vernacularNames",
+      "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+      "https://www.wikidata.org/wiki/Q851539"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_1.webp",
+      "author": "Enrico Tomschke",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/155649183/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_2.webp",
+      "author": "katifungi",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/711608631/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_3.webp",
+      "author": "Vincent B.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/576392384/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/443319626/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_5.webp",
+      "author": "Lutra lutra",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/564945220/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Russula vesca.jpeg (JPEG image data, 896×1200 RGB, Exif orientation 1, 204121 bytes, mtime 2026-12-01 06:02:55 CST). Copied via CopyToBox to plate/source/Russula_vesca.jpeg and plate/supplied_original.jpg. SHA-256 0125b4f79ced28a08a644a9eb3b8486cfa2f3d4a755a1794ab2296552cad9629. No regeneration or repainting. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) with default trim=48 (typified Gemini ink bbox on the @1600 plate, right margin 166 px, bottom margin 290 px, safely clear of a 48 px trim; typified source right margin 131 px, bottom margin 143 px). Anatomy accepted after the official 1600 multiply: a mature fruit body in beech and oak leaf litter with a depressed pinkish ham-coloured cap and a white stem; a young, nearly globose wine-red cap on a short white stem; a longitudinal section with firm white flesh, narrow white gills and a solid white stem; an underside with close white gills and a white stem; and a close-up of the cap edge with the cuticle peeled back and the bare-toothed margin visible. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and clearly inset in the lower right after the 48 px trim. artScale 2.0 (2× upscale softness disclosed). paperPixelFraction 0.5696. clippedPixelFraction 0.00134921875. @1600 SHA-256 5a689941bba26280cce6c004c21106384c269bae240728ebbdb3ecd7626ebd2b; @400 SHA-256 a89fe64097b23137a73221406fd931e1c8526bb2a6db9e64898f7a594240c01a."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_1.webp",
+      "author": "Enrico Tomschke",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/155649183/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_2.webp",
+      "author": "katifungi",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/711608631/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_3.webp",
+      "author": "Vincent B.",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576392384/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443319626/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Russulaceae/Russula_vesca/Russula_vesca_5.webp",
+      "author": "Lutra lutra",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/564945220/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "روسولة خارجية التكافل في غابات الزان والبلوط، وفي أوروبا القارية أيضاً في مزارع التنوب. لون القبعة شديد التغير، وغالباً كاللحم المقدد القديم: أُكري مائل إلى الوردي حتى الأحمر النبيذي أو البني الوردي، وأحياناً بظلال زيتونية أو مخضرة خفيفة، وغالباً أبهت نحو الحافة. للقلانس الناضجة حافة عارية مسننة عرضها نحو 1 mm، حيث لا يصل الجلد إلى الحافة وتظهر من الأعلى اللحم الأبيض وأطراف الخياشيم. الخياشيم وطبع الأبواغ أبيضان، والساق أبيض ومتين، ولا توجد حلقة ولا فولفا. تحديد أنواع Russula غالباً صعب، لذا ينبغي النظر في عدة صفات معاً.",
+      "cap": "5–10 cm قطراً، تكون أولاً شبه كروية ثم محدبة وأحياناً مسطحة مع انخفاض مركزي ضحل. السطح أملس وغير لامع قليلاً. ينسلخ جلد القبعة حتى نحو منتصف المسافة إلى المركز، وفي القلانس الناضجة يتوقف على بعد نحو 1 mm من الحافة، فتظهر أطراف الخياشيم من الأعلى.",
+      "hymenium": "خياشيم ملتصقة، بيضاء إلى كريمي شاحب جداً، متقاربة، ضيقة ومتفرعة قرب الساق. وهي هشة، كما في سائر الروسولات.",
+      "stipe": "3–10 cm طولاً و1,5–2,5 cm سمكاً، أبيض، أملس ومتين، أسطواني، يضيق أحياناً قليلاً نحو القاعدة. لا توجد حلقة ولا فولفا.",
+      "flesh": "متين وأبيض، بلا تغير في اللون عند القطع. الطعم خفيف وجوزي، ولا توجد رائحة مميزة.",
+      "sporePrint": "أبيض.",
+      "habitat": "على الأرض في الغابات، ولا سيما تحت الزان، وكذلك تحت البلوط، وفي أوروبا القارية في مزارع التنوب على تربة متعادلة أو حامضية. النوع خارجي التكافل وينمو عادة أفراداً منعزلة أو في مجموعات صغيرة متباعدة، من يونيو إلى أكتوبر.",
+      "uses": "فطر مأكول ممتاز بطعم خفيف جوزي وقوام متين بعد الطبخ. ولأن كثيراً من الروسولات يصعب تحديدها وبعضها لاذع أو سام، لا ينبغي أكل إلا العينات المحددة بيقين والمطبوخة جيداً.",
+      "confusion": "لدى Russula cyanoxantha قبعة ليلكية أو خضراء أو رمادية وخياشيم طرية مرنة دهنية الملمس لا تتفتت بالسهولة نفسها. Russula heterophylla قبعتها عادة خضراء إلى زيتونية. لدى Russula emetica قبعة قرمزية لامعة وطعم لاذع حار جداً. Russula xerampelina تفوح منها رائحة قوية لسمك أو قشريات. أملاح الحديد (FeSO4) تلون خياشيم هذا النوع وساقه بسرعة بلون وردي سلموني أو وردي صدئ؛ وهذا التفاعل، والحافة العارية المسننة للقبعة، والخياشيم وطبع الأبواغ الأبيضان، والطعم الخفيف تساعد على تمييزه عن الأنواع الشبيهة.",
+      "notes": "يتحول سطح الخياشيم والساق أيضاً إلى الأزرق بصبغة الغاياك. هذه الاختبارات الميدانية مفيدة لأن لون القبعة شديد التغير. الأبواغ بيضوية، 6,4–8 × 5,3–5,8 µm، بثآليل ارتفاعها حتى 0,5 µm.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Ектомикоризна гълъбка на букови и дъбови гори, а в континентална Европа също на смърчови насаждения. Цветът на шапката е много изменчив и често наподобява стара шунка: розово-охрен до виненочервен или кафяво-розов, понякога със слаб маслинен или зеленикав оттенък, към ръба често по-блед. Зрелите шапки имат гол назъбен ръб, широк около 1 mm, където кожицата не достига до края и отгоре се виждат бялото месо и краищата на пластинките. Пластинките и споровият прах са бели, пънчето е бяло и стегнато, пръстен и волва липсват. Определянето на видовете от род Russula често е трудно, затова трябва да се вземат предвид няколко белега заедно.",
+      "cap": "5–10 cm в диаметър, в началото почти кълбовидна, после изпъкнала и понякога сплесната, с плитка централна вдлъбнатина. Повърхността е гладка и леко матова. Кожицата се обелва приблизително до половината към центъра, а при зрелите шапки свършва около 1 mm преди ръба, така че краищата на пластинките се виждат отгоре.",
+      "hymenium": "Пластинките са прираснали, бели до много бледо кремави, гъсти, тесни и близо до пънчето вилообразно разклонени. Те са крехки, както при другите гълъбки.",
+      "stipe": "3–10 cm високо и 1,5–2,5 cm дебело, бяло, гладко и стегнато, цилиндрично, понякога леко стеснено към основата. Пръстен и волва липсват.",
+      "flesh": "Стегната и бяла, на срез не променя цвета си. Вкусът е мек, орехов, характерен мирис няма.",
+      "sporePrint": "Бял.",
+      "habitat": "На почвата в гори, особено под букове, също под дъбове, а в континентална Европа в смърчови насаждения върху неутрална или кисела почва. Видът е ектомикоризен и обикновено расте поединично или в малки, широко разпръснати групи, от юни до октомври.",
+      "uses": "Отлична ядлива гъба с мек орехов вкус и стегната консистенция след варене. Тъй като много гълъбки са трудни за определяне, а някои са лютиви или отровни, трябва да се ядат само сигурно определени, добре сготвени плодни тела.",
+      "confusion": "При Russula cyanoxantha шапката е лилава, зелена или сива, а пластинките са меки, гъвкави, сякаш мазни, и не се ронят толкова лесно. При Russula heterophylla шапката обикновено е зелена до маслинена. При Russula emetica шапката е ярко лъскава аленочервена, а вкусът е много лютив и парлив. Russula xerampelina мирише силно на риба или ракообразни. Железни соли (FeSO4) бързо оцветяват пластинките и пънчето на този вид в сьомговорозово или ръждиворозово; тази реакция, голият назъбен ръб на шапката, белите пластинки и споров прах и мекият вкус помагат да се отличи от сходни видове.",
+      "notes": "Повърхността на пластинките и пънчето с гуаякова тинктура също посинява. Тези теренни тестове са полезни, защото цветът на шапката е толкова изменчив. Спорите са яйцевидни, 6,4–8 × 5,3–5,8 µm, с брадавици високи до 0,5 µm.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://bg.wikipedia.org/wiki/%D0%9A%D0%B0%D1%84%D1%8F%D0%B2%D0%BE-%D0%B2%D0%B8%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%B0_%D0%B3%D1%8A%D0%BB%D1%8A%D0%B1%D0%BA%D0%B0"
+      ],
+      "label": "кафяво-виолетова гълъбка"
+    },
+    "cs": {
+      "description": "Ektomykorhizní holubinka bukových a dubových lesů, na evropské pevnině také ve smrkových výsadbách. Barva klobouku je velmi proměnlivá, často jako stará šunka: růžovookrová až vínově červená nebo hnědorůžová, někdy se slabým olivovým nebo nazelenalým nádechem, směrem k okraji často bledší. Dospělé klobouky mají asi 1 mm široký obnažený, zoubkovaný okraj, kde pokožka nedosahuje až k obvodu a shora je vidět bílá dužnina a konce lupenů. Lupeny i výtrusný prach jsou bílé, třeň je bílý a pevný, prsten i pochva chybí. Určování druhů rodu Russula je často obtížné, proto je třeba brát v úvahu několik znaků najednou.",
+      "cap": "5–10 cm v průměru, zprvu téměř kulovitý, později klenutý a někdy zploštělý s mělkou prohlubní uprostřed. Povrch je hladký a slabě matný. Pokožka se dá sloupnout asi do poloviny ke středu a u dospělých klobouků končí asi 1 mm před okrajem, takže konce lupenů jsou vidět shora.",
+      "hymenium": "Lupeny krátce připojené, bílé až velmi bledě krémové, husté, úzké a u třeně vidličnatě větvené. Jsou křehké, jako u jiných holubinek.",
+      "stipe": "3–10 cm vysoký a 1,5–2,5 cm tlustý, bílý, hladký a pevný, válcovitý, někdy směrem k bázi slabě zúžený. Prsten ani pochva chybí.",
+      "flesh": "Pevná a bílá, na řezu nemění barvu. Chuť je mírná, oříšková, vůně není výrazná.",
+      "sporePrint": "Bílý.",
+      "habitat": "Na zemi v lesích, zejména pod buky, také pod duby a na evropské pevnině ve smrkových výsadbách na neutrální nebo kyselé půdě. Je ektomykorhizní a roste obvykle jednotlivě nebo v malých, široce rozptýlených skupinkách, od června do října.",
+      "uses": "Výborná jedlá houba s mírnou, oříškovou chutí a po uvaření pevnou konzistencí. Protože mnoho holubinek je těžké určit a některé jsou palčivé nebo jedovaté, měli bychom jíst jen spolehlivě určené a důkladně tepelně upravené plodnice.",
+      "confusion": "Russula cyanoxantha má lilákový, zelený nebo šedý klobouk a měkké, ohebné, jakoby mastné lupeny, které se tak snadno nedrolí. Russula heterophylla má klobouk obvykle zelený až olivový. Russula emetica má jasně lesklý šarlatový klobouk a velmi palčivou chuť. Russula xerampelina silně voní po rybách nebo korýších. Železnaté soli (FeSO4) zbarví lupeny a třeň tohoto druhu rychle lososově nebo rezavě růžově; tato reakce, obnažený zoubkovaný okraj klobouku, bílé lupeny a výtrusný prach a mírná chuť pomáhají odlišit ho od podobných druhů.",
+      "notes": "Povrch lupenů a třeně se také zbarvuje modře s guajakovou tinkturou. Tyto terénní testy jsou užitečné, protože barva klobouku je velmi proměnlivá. Výtrusy jsou vejčité, 6,4–8 × 5,3–5,8 µm, s bradavkami vysokými až 0,5 µm.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Russula-vesca/plavka-mandlova/holubinka-mandlova/ID457",
+        "https://botany.cz/cs/russula-vesca/",
+        "https://www.myko.cz/myko-atlas/Russula-vesca/",
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://cs.wikipedia.org/wiki/Holubinka_mandlov%C3%A1"
+      ],
+      "label": "holubinka mandlová"
+    },
+    "da": {
+      "description": "En ektomykorrhizal skørhat i bøge- og egeskov, på det europæiske fastland også i granplantager. Hatfarven er meget variabel, ofte som gammel skinke: rosaokker til vinrød eller brunligrosa, undertiden med svagt oliven- eller grønlige toner, ofte blegere mod randen. Modne hatte har en cirka 1 mm bred, bar-takket rand, hvor hatskinnet ikke når helt ud, så det hvide kød og lamellernes ender ses oppefra. Lameller og sporeaftryk er hvide, stokken er hvid og fast, ring og volva mangler. Bestemmelse af Russula-arter er ofte vanskelig, så flere karakterer bør vurderes sammen.",
+      "cap": "5–10 cm i diameter, først næsten kugleformet, siden hvælvet og undertiden fladtrykt med en lav midtfordybning. Overfladen er glat og let mat. Hatskinnet lader sig trække af omtrent til midten, og hos modne hatte standser det cirka 1 mm før randen, så lamellernes ender ses oppefra.",
+      "hymenium": "Lameller tilvoksede, hvide til meget blegt cremefarvede, tætte, smalle og gaffeldelte nær stokken. De er skøre, som hos andre skørhatte.",
+      "stipe": "3–10 cm høj og 1,5–2,5 cm tyk, hvid, glat og fast, cylindrisk, undertiden lidt tilspidset mod basis. Ring og volva mangler.",
+      "flesh": "Fast og hvid uden farveskifte ved gennemskæring. Smagen er mild og nøddeagtig, og der er ingen særlig lugt.",
+      "sporePrint": "Hvid.",
+      "habitat": "På jorden i skov, især under bøg, også under eg, og på det europæiske fastland i granplantager på neutral eller sur jord. Den er ektomykorrhizal og vokser sædvanligvis enkeltvis eller i små, spredtstående grupper, fra juni til oktober.",
+      "uses": "En udsøgt spisesvamp med mild, nøddeagtig smag og fast konsistens efter kogning. Fordi mange skørhatte er svære at bestemme, og nogle er skarpe eller giftige, bør kun sikkert bestemte, grundigt tilberedte frugtlegemer spises.",
+      "confusion": "Russula cyanoxantha har en lilla, grøn eller grå hat og bløde, bøjelige, nærmest fede lameller, der ikke smuldrer så let. Russula heterophylla er på hatten sædvanligvis grøn til oliven. Russula emetica har en klart skinnende skarlagenrød hat og en meget skarp, brændende smag. Russula xerampelina lugter stærkt af fisk eller skaldyr. Jernsalte (FeSO4) farver lameller og stok hos denne art hurtigt lakse- eller rustrosa; den reaktion, den bar-takkede hatrand, de hvide lameller og sporeaftrykket samt den milde smag hjælper med at skille den fra lignende arter.",
+      "notes": "Lameller og stokoverflade bliver også blå med guajak-tinktur. Disse feltprøver er nyttige, fordi hatfarven er så variabel. Sporerne er ægformede, 6,4–8 × 5,3–5,8 µm, med vorter op til 0,5 µm høje.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+      ],
+      "label": "spiselig skørhat"
+    },
+    "de": {
+      "description": "Ein ektomykorrhizischer Täubling der Buchen- und Eichenwälder, auf dem europäischen Festland auch in Fichtenforsten. Die Hutfarbe ist sehr veränderlich, oft wie alter Schinken: rosaocker bis weinrot oder bräunlichrosa, manchmal mit schwach olivfarbenen oder grünlichen Tönen, zum Rand hin oft blasser. Reife Hüte haben einen etwa 1 mm breiten, nackt gezähnten Rand, an dem die Huthaut nicht bis zum Rand reicht und von oben weißes Fleisch und die Lamellenenden sichtbar sind. Lamellen und Sporenpulver sind weiß, der Stiel ist weiß und fest, Ring und Volva fehlen. Die Bestimmung von Russula-Arten ist oft schwierig, daher sollten mehrere Merkmale zusammen betrachtet werden.",
+      "cap": "5–10 cm breit, zuerst nahezu kugelig, dann gewölbt und manchmal abgeflacht mit einer flachen zentralen Vertiefung. Die Oberfläche ist glatt und leicht matt. Die Huthaut lässt sich etwa bis zur Hälfte zur Mitte hin abziehen und endet bei reifen Hüten etwa 1 mm vor dem Rand, sodass die Lamellenenden von oben sichtbar sind.",
+      "hymenium": "Lamellen angewachsen, weiß bis sehr blass cremefarben, eng, schmal und nahe dem Stiel gegabelt. Sie sind brüchig, wie bei anderen Täublingen.",
+      "stipe": "3–10 cm hoch und 1,5–2,5 cm dick, weiß, glatt und fest, zylindrisch, zur Basis hin manchmal leicht verjüngt. Ring und Volva fehlen.",
+      "flesh": "Fest und weiß, ohne Farbwechsel beim Durchschneiden. Der Geschmack ist mild und nussig, ein besonderer Geruch fehlt.",
+      "sporePrint": "Weiß.",
+      "habitat": "Am Boden im Wald, besonders unter Buchen, auch unter Eichen, und auf dem europäischen Festland in Fichtenforsten auf neutralem oder saurem Boden. Die Art ist ektomykorrhizisch und wächst gewöhnlich einzeln oder in kleinen, weit verstreuten Gruppen, von Juni bis Oktober.",
+      "uses": "Ein vorzüglicher Speisepilz mit mildem, nussigem Geschmack und festem Fleisch nach dem Kochen. Weil viele Täublinge schwer zu bestimmen sind und einige scharf oder giftig, sollten nur sicher bestimmte, gründlich gegarte Fruchtkörper gegessen werden.",
+      "confusion": "Russula cyanoxantha hat einen lilafarbenen, grünen oder grauen Hut und weiche, biegsame, etwas fettig wirkende Lamellen, die nicht so leicht zerbröckeln. Russula heterophylla ist auf dem Hut meist grün bis oliv. Russula emetica hat einen leuchtend glänzenden scharlachroten Hut und einen sehr scharfen, brennenden Geschmack. Russula xerampelina riecht stark nach Fisch oder Schalentieren. Eisensalze (FeSO4) färben Lamellen und Stiel dieser Art rasch lachsrosa oder rostrosa; diese Reaktion, der nackt gezähnte Hutrand, die weißen Lamellen und das weiße Sporenpulver sowie der milde Geschmack helfen, sie von ähnlichen Arten zu unterscheiden.",
+      "notes": "Lamellen- und Stieloberfläche werden mit Guajak-Tinktur außerdem blau. Diese Feldtests sind nützlich, weil die Hutfarbe so veränderlich ist. Die Sporen sind eiförmig, 6,4–8 × 5,3–5,8 µm, mit Warzen bis 0,5 µm Höhe.",
+      "names": [
+        "Speise-Täubling",
+        "Speisetäubling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://de.wikipedia.org/wiki/Fleischroter_Speise-T%C3%A4ubling"
+      ],
+      "label": "Fleischroter Speise-Täubling"
+    },
+    "en": {
+      "description": "An ectomycorrhizal brittlegill of beech and oak woodland, and on mainland Europe also of spruce plantations. The cap colour is very variable, often like old ham: pinkish-buff to wine-red or brownish-pink, sometimes with faint olive or greenish tints, and often paler towards the margin. Mature caps have a bare-toothed rim about 1 mm wide, where the cap skin stops short and the white flesh and gill ends show from above. The gills and the spore print are white, the stem is white and firm, and there is no ring or volva. Identification of Russula species is often difficult, so several characters should be taken together.",
+      "cap": "5–10 cm across, at first nearly globose, then convex, and sometimes flattening with a shallow central depression. The surface is smooth and slightly matt. The cap skin peels about halfway to the centre, and on mature caps it stops about 1 mm short of the margin, leaving the gill ends visible from above.",
+      "hymenium": "Gills adnexed, white to very pale cream, close, narrow, and forked near the stem. They are brittle, as in other brittlegills.",
+      "stipe": "3–10 cm tall and 1.5–2.5 cm thick, white, smooth and firm, cylindrical, sometimes tapering slightly towards the base. There is no ring and no volva.",
+      "flesh": "Firm and white, without a colour change when cut. The taste is mild and nutty, and there is no distinctive odour.",
+      "sporePrint": "White.",
+      "habitat": "On the ground in woodland, particularly under beech, also under oak, and on mainland Europe in spruce plantations on neutral or acidic soil. It is ectomycorrhizal and usually grows as isolated fruit bodies or in small, widely scattered groups, from June to October.",
+      "uses": "A choice edible mushroom with a mild, nutty taste and a firm texture after cooking. Because many brittlegills are hard to identify, and some are acrid or poisonous, only confidently identified, thoroughly cooked specimens should be eaten.",
+      "confusion": "Russula cyanoxantha has a lilac, green or grey cap and soft, flexible, greasy-feeling gills that do not crumble as readily. Russula heterophylla is usually green to olive on the cap. Russula emetica has a bright, shiny scarlet cap and a very hot, acrid taste. Russula xerampelina smells strongly of fish or shellfish. Iron salts (FeSO4) turn the gills and stem of this species rapidly salmon-pink or rusty-pink; that reaction, the bare-toothed cap margin, the white gills and spore print, and the mild taste help to separate it from look-alikes.",
+      "notes": "The gills and stem surface also turn blue with guaiac tincture. These field tests are useful because cap colour is so variable. Spores are ovoid, 6.4–8 × 5.3–5.8 µm, with warts up to 0.5 µm tall.",
+      "names": [
+        "bare-toothed brittlegill",
+        "bare-toothed russula",
+        "bared teeth brittlegill"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/russula-vesca.php",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=203547",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=203547",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=271416",
+        "https://www.nahuby.sk/atlas-hub/Russula-vesca/plavka-mandlova/holubinka-mandlova/ID457",
+        "https://www.myko.cz/myko-atlas/Russula-vesca/",
+        "https://botany.cz/cs/russula-vesca/",
+        "https://www.mapahribov.sk/atlas-hub/plavka-mandlova/",
+        "https://api.gbif.org/v1/species/2551415",
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://api.gbif.org/v1/species/2551415/synonyms",
+        "https://www.inaturalist.org/taxa/352311",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://www.catalogueoflife.org/data/taxon/4TSVD",
+        "https://en.wikipedia.org/wiki/Russula_vesca"
+      ],
+      "label": "the flirt"
+    },
+    "es": {
+      "description": "Una rúsula ectomicorrícica de hayedos y robledales, y en la Europa continental también de plantaciones de abeto. El color del sombrero es muy variable, a menudo como jamón viejo: ocre rosado a rojo vinoso o pardo rosado, a veces con tenues tintes oliváceos o verdosos, y con frecuencia más pálido hacia el margen. Los sombreros maduros tienen un borde desnudo y dentado de unos 1 mm de ancho, donde la cutícula no llega al margen y desde arriba se ven la carne blanca y los extremos de las láminas. Las láminas y la esporada son blancas, el pie es blanco y firme, y no hay anillo ni volva. La identificación de las especies de Russula suele ser difícil, así que conviene considerar varios caracteres juntos.",
+      "cap": "5–10 cm de diámetro, al principio casi globoso, luego convexo y a veces aplanado con una depresión central poco profunda. La superficie es lisa y ligeramente mate. La cutícula se despega hasta más o menos la mitad hacia el centro y, en los sombreros maduros, se detiene unos 1 mm antes del margen, de modo que los extremos de las láminas se ven desde arriba.",
+      "hymenium": "Láminas anexas, blancas a muy pálido crema, apretadas, estrechas y bifurcadas cerca del pie. Son quebradizas, como en otras rúsulas.",
+      "stipe": "3–10 cm de alto y 1,5–2,5 cm de grosor, blanco, liso y firme, cilíndrico, a veces algo atenuado hacia la base. No hay anillo ni volva.",
+      "flesh": "Firme y blanca, sin cambio de color al corte. El sabor es suave y a nuez, y no hay olor distintivo.",
+      "sporePrint": "Blanca.",
+      "habitat": "En el suelo de bosques, sobre todo bajo hayas, también bajo robles, y en la Europa continental en plantaciones de abeto sobre suelo neutro o ácido. Es ectomicorrícica y suele crecer en ejemplares aislados o en grupos pequeños y muy dispersos, de junio a octubre.",
+      "uses": "Una seta comestible excelente, de sabor suave y a nuez, que conserva una textura firme tras la cocción. Como muchas rúsulas son difíciles de identificar y algunas son acre o tóxicas, solo deben comerse ejemplares identificados con certeza y bien cocinados.",
+      "confusion": "Russula cyanoxantha tiene un sombrero lila, verde o gris y láminas blandas, flexibles, de tacto algo graso, que no se desmenuzan tan fácilmente. Russula heterophylla suele tener el sombrero verde u oliváceo. Russula emetica tiene un sombrero escarlata, brillante, y un sabor muy acre y picante. Russula xerampelina huele fuertemente a pescado o a marisco. Las sales de hierro (FeSO4) colorean con rapidez de rosa salmón o rosa herrumbroso las láminas y el pie de esta especie; esa reacción, el borde desnudo y dentado del sombrero, las láminas y la esporada blancas, y el sabor suave ayudan a distinguirla de especies parecidas.",
+      "notes": "La superficie de las láminas y del pie también se vuelve azul con tintura de guayaco. Estas pruebas de campo son útiles porque el color del sombrero es tan variable. Las esporas son ovoides, 6,4–8 × 5,3–5,8 µm, con verrugas de hasta 0,5 µm de altura.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539"
+      ],
+      "label": "rúsula comestible"
+    },
+    "et": {
+      "description": "Ektomükoriisne pilvik pöögimetsades ja tammikutes, Euroopa mandriosas ka kuuseistandustes. Kübaravärvus on väga muutlik, sageli nagu vana sink: roosakasookerjas kuni veinpunane või pruunikasroosa, vahel nõrga oliivja või roheka varjundiga, serva poole sageli kahvatum. Küpsetel kübaratel on umbes 1 mm laiune paljas, hammasjas serv, kus kübaranahk ei ulatu servani ning ülalt on näha valge liha ja eoslehekeste otsad. Eoslehekesed ja eospulber on valged, vars valge ja kindel, rõngast ja tuppe ei ole. Russula liikide määramine on sageli keeruline, seetõttu tuleb arvestada mitut tunnust koos.",
+      "cap": "5–10 cm läbimõõdus, algul peaaegu kerajas, siis kumer ja vahel lamenenud, keskelt madalalt sisse vajunud. Pind on sile ja veidi matt. Kübaranahk koorub umbes pooleni keskme suunas ning küpsetel kübaratel lõpeb umbes 1 mm enne serva, nii et eoslehekeste otsad on ülalt näha.",
+      "hymenium": "Eoslehekesed kinnitunud, valged kuni väga kahvatult kreemjad, tihedad, kitsad ja jala lähedal harkjad. Need on haprad nagu teistelgi pilvikutel.",
+      "stipe": "3–10 cm kõrge ja 1,5–2,5 cm jäme, valge, sile ja kindel, silinderjas, aluse poole vahel veidi ahenev. Rõngast ja tuppe ei ole.",
+      "flesh": "Kindel ja valge, lõikel värvi ei muuda. Maitse on mahe ja pähkline, iseloomulikku lõhna ei ole.",
+      "sporePrint": "Valge.",
+      "habitat": "Maapinnal metsades, eriti pöökide all, ka tammede all, Euroopa mandriosas aga kuuseistandustes neutraalsel või happelisel mullal. Liik on ektomükoriisne ja kasvab tavaliselt üksikult või väikeste, hajusate rühmadena, juunist oktoobrini.",
+      "uses": "Suurepärane söögiseen maheda, pähklise maitse ja pärast keetmist kindla konsistentsiga. Kuna paljusid pilvikuid on raske määrata ja mõned on kirbe või mürgised, tohib süüa ainult kindlalt määratud, põhjalikult küpsetatud viljakehi.",
+      "confusion": "Russula cyanoxantha kübar on lillakas, roheline või hall ning eoslehekesed pehmed, painduvad ja justkui rasvased, mis ei murene nii hõlpsasti. Russula heterophylla kübar on tavaliselt roheline kuni oliivjas. Russula emetica kübar on eredalt läikiv helepunane ja maitse väga kirbe. Russula xerampelina lõhnab tugevalt kala või koorikloomade järele. Rauasoolad (FeSO4) värvivad selle liigi eoslehekesed ja varre kiiresti lõhe- või roosteroosaks; see reaktsioon, kübara paljas hammasjas serv, valged eoslehekesed ja eospulber ning mahe maitse aitavad teda sarnastest liikidest eristada.",
+      "notes": "Eoslehekeste ja varre pind muutub guajakitinktuuriga ka siniseks. Need välikatsed on kasulikud, sest kübaravärvus on nii muutlik. Eosed on munajad, 6,4–8 × 5,3–5,8 µm, nuppude kõrgus kuni 0,5 µm.",
+      "names": [
+        "söögipilvik"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539"
+      ],
+      "label": "mage pilvik"
+    },
+    "fa": {
+      "description": "روسولای اکتومیکوریزایی جنگل‌های راش و بلوط، و در اروپای قاره‌ای همچنین کشتزارهای نوئل. رنگ کلاهک بسیار متغیر است و اغلب مانند ژامبون کهنه به‌نظر می‌رسد: اُکر مایل به صورتی تا سرخ شرابی یا قهوه‌ای مایل به صورتی، گاهی با ته‌رنگ ضعیف زیتونی یا مایل به سبز، و غالباً به سوی حاشیه رنگ‌پریده‌تر. کلاهک‌های بالغ حاشیهٔ برهنه و دندانه‌داری به پهنای حدود 1 mm دارند که پوست تا لبه نمی‌رسد و از بالا گوشت سفید و نوک تیغه‌ها دیده می‌شود. تیغه‌ها و نقش هاگ سفیدند، ساقه سفید و سفت است، و حلقه و ولوا وجود ندارد. شناسایی گونه‌های Russula غالباً دشوار است، بنابراین باید چند ویژگی را با هم در نظر گرفت.",
+      "cap": "5–10 cm قطر، نخست تقریباً کروی، سپس محدب و گاهی پهن‌شده با فرورفتگی مرکزی کم‌عمق. سطح صاف و کمی مات است. پوست کلاهک تا حدود نیمهٔ راه به سوی مرکز کنده می‌شود و در کلاهک‌های بالغ حدود 1 mm مانده به حاشیه متوقف می‌شود، چنان‌که نوک تیغه‌ها از بالا دیده می‌شود.",
+      "hymenium": "تیغه‌ها پیوسته، سفید تا بسیار کم‌رنگ کرمی، فشرده، باریک و نزدیک ساقه دوشاخه. شکننده‌اند، مانند دیگر روسولاها.",
+      "stipe": "3–10 cm بلندا و 1,5–2,5 cm ستبرا، سفید، صاف و سفت، استوانه‌ای، گاهی به سوی قاعده اندکی باریک می‌شود. حلقه و ولوا وجود ندارد.",
+      "flesh": "سفت و سفید، هنگام برش رنگ عوض نمی‌کند. مزه ملایم و فندقی است و بوی مشخصی ندارد.",
+      "sporePrint": "سفید.",
+      "habitat": "روی زمین در جنگل، به‌ویژه زیر راش، همچنین زیر بلوط، و در اروپای قاره‌ای در کشتزارهای نوئل روی خاک خنثی یا اسیدی. اکتومیکوریزایی است و معمولاً به صورت اندام‌های بارده منفرد یا در گروه‌های کوچک بسیار پراکنده، از ژوئن تا اکتبر می‌روید.",
+      "uses": "قارچ خوراکی ممتاز با مزهٔ ملایم و فندقی که پس از پخت بافتی سفت دارد. چون شناسایی بسیاری از روسولاها دشوار است و برخی تند یا سمی‌اند، فقط نمونه‌های با اطمینان شناسایی‌شده و کاملاً پخته باید خورده شوند.",
+      "confusion": "Russula cyanoxantha کلاهکی یاسی، سبز یا خاکستری و تیغه‌هایی نرم، انعطاف‌پذیر و اندکی چرب‌مانند دارد که به‌آسانی خرد نمی‌شوند. Russula heterophylla معمولاً کلاهکی سبز تا زیتونی دارد. Russula emetica کلاهکی سرخ براق و درخشان و مزه‌ای بسیار تند و سوزنده دارد. Russula xerampelina بوی قوی ماهی یا سخت‌پوستان می‌دهد. نمک‌های آهن (FeSO4) تیغه‌ها و ساقهٔ این گونه را به‌سرعت صورتیِ سالمون یا صورتیِ زنگاری می‌کنند؛ این واکنش، حاشیهٔ برهنه و دندانه‌دار کلاهک، تیغه‌ها و نقش هاگ سفید، و مزهٔ ملایم به جدا کردن آن از گونه‌های مشابه کمک می‌کند.",
+      "notes": "سطح تیغه‌ها و ساقه با تنتور گایاک نیز آبی می‌شود. این آزمون‌های صحرایی سودمندند، زیرا رنگ کلاهک این‌قدر متغیر است. هاگ‌ها تخم‌مرغی‌اند، 6,4–8 × 5,3–5,8 µm، با زگیل‌هایی تا بلندی 0,5 µm.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Ektomykorritsaa muodostava hapero pyökki- ja tammimetsissä, Manner-Euroopassa myös kuusiviljelyksillä. Lakin väri vaihtelee suuresti ja muistuttaa usein vanhaa kinkkua: vaaleanpunertavanokraa viininpunaiseen tai ruskeanpunertavaan, joskus heikon oliivin- tai vihertävän sävyisenä, reunaa kohti usein vaaleampi. Täysikasvuisilla lakeilla on noin 1 mm levyinen paljas, hammasmainen reuna, jossa lakin nahka ei yllä reunaan ja valkoinen malto sekä heltan päät näkyvät päältä. Heltat ja itiöpöly ovat valkoiset, jalka valkoinen ja kiinteä, rengasta ja tuppea ei ole. Russula-lajien määritys on usein vaikeaa, joten useita tuntomerkkejä on tarkasteltava yhdessä.",
+      "cap": "5–10 cm leveä, aluksi lähes pallomainen, sitten kupera ja joskus litistynyt, matalasti keskeltä painunut. Pinta on sileä ja hieman himmeä. Lakin nahka irtoaa noin puoliväliin keskustaa, ja täysikasvuisilla lakeilla se päättyy noin 1 mm ennen reunaa, joten heltan päät näkyvät päältä.",
+      "hymenium": "Heltat kiinnittyneet, valkoiset tai hyvin vaalean kermanväriset, tiheät, kapeat ja jalan lähellä haaraiset. Ne ovat hauraita kuten muillakin haperoilla.",
+      "stipe": "3–10 cm korkea ja 1,5–2,5 cm paksu, valkoinen, sileä ja kiinteä, lieriömäinen, tyveä kohti joskus hieman kapeneva. Rengasta ja tuppea ei ole.",
+      "flesh": "Kiinteää ja valkoista, ei muuta väriä leikkauksessa. Maku on mieto ja pähkinäinen, eikä erottuvaa hajua ole.",
+      "sporePrint": "Valkoinen.",
+      "habitat": "Maassa metsissä, etenkin pyökin alla, myös tammen alla, ja Manner-Euroopassa kuusiviljelyksillä neutraalissa tai happamassa maassa. Laji on ektomykorritsainen ja kasvaa tavallisesti yksittäin tai pieninä, hajallaan olevina ryhminä, kesäkuusta lokakuuhun.",
+      "uses": "Erinomainen ruokasieni, jonka maku on mieto ja pähkinäinen ja jonka malto pysyy keitettäessä kiinteänä. Koska monia haperoita on vaikea määrittää ja osa on kirpeitä tai myrkyllisiä, syödä saa vain varmasti määritettyjä, huolellisesti kypsennettyjä itiöemiä.",
+      "confusion": "Russula cyanoxanthalla on lila, vihreä tai harmaa lakki sekä pehmeät, taipuisat, hieman rasvaiset heltta, jotka eivät murene yhtä herkästi. Russula heterophyllan lakki on tavallisesti vihreä tai oliivinvihreä. Russula emetican lakki on kirkkaan kiiltävän tulipunainen ja maku hyvin kirpeä. Russula xerampelina tuoksuu voimakkaasti kalalta tai äyriäisiltä. Rautasuolat (FeSO4) värjäävät tämän lajin heltat ja jalan nopeasti lohen- tai ruosteenpunertaviksi; tämä reaktio, lakin paljas hammasmainen reuna, valkoiset heltta ja itiöpöly sekä mieto maku auttavat erottamaan sen samankaltaisista lajeista.",
+      "notes": "Helttojen ja jalan pinta muuttuu guajakkitinktuuralla myös siniseksi. Nämä kenttätestit ovat hyödyllisiä, koska lakin väri vaihtelee niin paljon. Itiöt ovat munanmuotoisia, 6,4–8 × 5,3–5,8 µm, ja niiden nystyt ovat enintään 0,5 µm korkeat.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539"
+      ],
+      "label": "palterohapero"
+    },
+    "fr": {
+      "description": "Une russule ectomycorhizienne des bois de hêtre et de chêne, et sur le continent européen aussi des plantations d’épicéa. La couleur du chapeau est très variable, souvent comme du vieux jambon : ocre rosâtre à rouge vineux ou brun-rose, parfois avec de faibles teintes olivâtres ou verdâtres, souvent plus pâle vers la marge. Les chapeaux adultes ont un bord nu, denté, d’environ 1 mm de large, où la cuticule ne va pas jusqu’au bord et où la chair blanche et les extrémités des lames se voient d’en haut. Les lames et la sporée sont blanches, le pied est blanc et ferme, il n’y a ni anneau ni volve. L’identification des espèces de Russula est souvent difficile, il faut donc réunir plusieurs caractères.",
+      "cap": "5–10 cm de diamètre, d’abord presque globuleux, puis convexe, parfois s’aplatissant avec une dépression centrale peu profonde. La surface est lisse et un peu mate. La cuticule se pelera jusqu’à environ la moitié du rayon, et sur les chapeaux adultes elle s’arrête à environ 1 mm du bord, laissant voir les extrémités des lames par le dessus.",
+      "hymenium": "Lames adnexées, blanches à très pâle crème, serrées, étroites et fourchues près du pied. Elles sont cassantes, comme chez les autres russules.",
+      "stipe": "3–10 cm de haut et 1,5–2,5 cm d’épaisseur, blanc, lisse et ferme, cylindrique, parfois un peu atténué vers la base. Il n’y a ni anneau ni volve.",
+      "flesh": "Ferme et blanche, sans changement de couleur à la coupe. La saveur est douce et de noisette, et il n’y a pas d’odeur distinctive.",
+      "sporePrint": "Blanche.",
+      "habitat": "Au sol dans les bois, surtout sous les hêtres, aussi sous les chênes, et sur le continent européen dans les plantations d’épicéa sur sol neutre ou acide. Elle est ectomycorhizienne et pousse habituellement en exemplaires isolés ou en petits groupes largement disséminés, de juin à octobre.",
+      "uses": "Un champignon comestible de choix, à la saveur douce et de noisette, qui garde une texture ferme après cuisson. Comme beaucoup de russules sont difficiles à identifier et que certaines sont âcres ou toxiques, il ne faut manger que des spécimens identifiés avec certitude et bien cuits.",
+      "confusion": "Russula cyanoxantha a un chapeau lilas, vert ou gris et des lames souples, flexibles, d’aspect un peu gras, qui ne s’émiettent pas aussi facilement. Russula heterophylla a généralement un chapeau vert à olivâtre. Russula emetica a un chapeau écarlate, brillant, et une saveur très âcre et brûlante. Russula xerampelina sent fortement le poisson ou les crustacés. Les sels de fer (FeSO4) colorent rapidement en rose saumon ou rose rouille les lames et le pied de cette espèce ; cette réaction, le bord nu et denté du chapeau, les lames et la sporée blanches, et la saveur douce aident à la séparer des espèces voisines.",
+      "notes": "La surface des lames et du pied vire aussi au bleu avec la teinture de gaïac. Ces tests de terrain sont utiles parce que la couleur du chapeau est si variable. Les spores sont ovoïdes, 6,4–8 × 5,3–5,8 µm, avec des verrues hautes jusqu’à 0,5 µm.",
+      "names": [
+        "russule vieux-rose"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+      ],
+      "label": "russule comestible"
+    },
+    "he": {
+      "description": "רוסולה אקטומיקוריזית של יערות אשור ואלון, ובאירופה היבשתית גם של מטעי אשוחית. צבע הכובע משתנה מאוד, ולעיתים קרובות הוא כשל חזיר ישן: אוכרה ורודה עד אדום יין או חום-ורוד, לפעמים עם גוון זיתי או ירקרק חלש, ולעיתים קרובות חיוור יותר כלפי השוליים. לכובעים בשלים שוליים חשופים ומשוננים ברוחב של כ־1 mm, שבהם הקליפה אינה מגיעה עד הקצה, ומלמעלה נראים הבשר הלבן וקצות הזים. הזים והדפס הנבגים לבנים, הרגל לבנה ומוצקה, ואין טבעת או נרתיק. זיהוי מיני Russula הוא לעיתים קרובות קשה, ולכן יש לשקול כמה סימנים יחד.",
+      "cap": "5–10 cm בקוטר, תחילה כמעט כדורי, אחר כך קמור, ולפעמים משטח עם שקע מרכזי רדוד. פני השטח חלקים ומעט מט. קליפת הכובע נקלפת עד כמחצית הדרך אל המרכז, ובכובעים בשלים היא נעצרת כ־1 mm לפני השוליים, כך שקצות הזים נראים מלמעלה.",
+      "hymenium": "זים מחוברים, לבנים עד קרם חיוור מאוד, צפופים, צרים ומפוצלים ליד הרגל. הם שבירים, כמו אצל רוסולות אחרות.",
+      "stipe": "3–10 cm בגובה ו־1,5–2,5 cm בעובי, לבן, חלק ומוצק, גלילי, ולפעמים הולך וצר מעט כלפי הבסיס. אין טבעת ואין נרתיק.",
+      "flesh": "מוצק ולבן, בלי שינוי צבע בחיתוך. הטעם עדין ואגוזי, ואין ריח מובהק.",
+      "sporePrint": "לבן.",
+      "habitat": "על הקרקע ביער, במיוחד תחת אשורים, גם תחת אלונים, ובאירופה היבשתית במטעי אשוחית על קרקע נייטרלית או חומצית. המין אקטומיקוריזי וגדל בדרך כלל כגופי פרי בודדים או בקבוצות קטנות ומפוזרות, מיוני עד אוקטובר.",
+      "uses": "פטריית מאכל משובחת בטעם עדין ואגוזי, השומרת על מרקם מוצק לאחר הבישול. משום שזיהוי רוסולות רבות קשה, וחלקן חריפות או רעילות, יש לאכול רק פרטים שזוהו בוודאות ובושלו היטב.",
+      "confusion": "ל־Russula cyanoxantha כובע סגלגל, ירוק או אפור וזים רכים, גמישים, תחושתם מעט שמנונית, שאינם מתפוררים באותה קלות. ל־Russula heterophylla הכובע בדרך כלל ירוק עד זיתי. ל־Russula emetica כובע שני בהיר ומבריק וטעם חריף ושורף מאוד. Russula xerampelina מדיפה ריח חזק של דג או רכיכות. מלחי ברזל (FeSO4) צובעים במהירות את הזים והרגל של מין זה בוורוד סלמון או ורוד חלודה; תגובה זו, שולי הכובע החשופים והמשוננים, הזים והדפס הנבגים הלבנים והטעם העדין מסייעים להבדילו ממינים דומים.",
+      "notes": "פני הזים והרגל הופכים גם לכחולים עם תמיסת גאיאק. בדיקות שדה אלה שימושיות משום שצבע הכובע משתנה כל כך. הנבגים דמויי ביצה, 6,4–8 × 5,3–5,8 µm, עם יבלות שגובהן עד 0,5 µm.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "बीच और ओक के वनों की एक एक्टोमाइकोराइज़ल रसूला, और मुख्यभूमि यूरोप में स्प्रूस के बागानों की भी। टोपी का रंग बहुत बदलता है और अक्सर पुराने हैम जैसा होता है: गुलाबी-गेरुआ से मदिरा-लाल या भूरा-गुलाबी, कभी-कभी हल्के जैतूनी या हरिताभ रंग के साथ, और किनारे की ओर अक्सर अधिक फीका। परिपक्व टोपियों का नंगा, दांतेदार किनारा लगभग 1 mm चौड़ा होता है, जहाँ छिलका किनारे तक नहीं पहुँचता और ऊपर से सफेद गूदा तथा गिल के सिरे दिखते हैं। गिल और बीजाणु-छाप सफेद हैं, डंठल सफेद और दृढ़ है, और वलय या वोल्वा नहीं है। Russula प्रजातियों की पहचान अक्सर कठिन होती है, इसलिए कई लक्षणों को साथ देखना चाहिए।",
+      "cap": "5–10 cm व्यास, पहले लगभग गोलाकार, फिर उत्तल, और कभी-कभी बीच में उथले गड्ढे के साथ चपटी। सतह चिकनी और थोड़ी मैट है। टोपी का छिलका केंद्र की ओर लगभग आधे रास्ते तक उतरता है, और परिपक्व टोपियों पर किनारे से लगभग 1 mm पहले रुक जाता है, जिससे गिल के सिरे ऊपर से दिखते हैं।",
+      "hymenium": "गिल जुड़े हुए, सफेद से बहुत फीके मलाई रंग तक, घने, संकरे और डंठल के पास शाखित। ये भंगुर हैं, जैसे अन्य रसूला में।",
+      "stipe": "3–10 cm ऊँचा और 1,5–2,5 cm मोटा, सफेद, चिकना और दृढ़, बेलनाकार, आधार की ओर कभी-कभी थोड़ा पतला। वलय और वोल्वा नहीं हैं।",
+      "flesh": "दृढ़ और सफेद, काटने पर रंग नहीं बदलता। स्वाद हल्का और मेवे जैसा है, और कोई विशेष गंध नहीं है।",
+      "sporePrint": "सफेद।",
+      "habitat": "वन की भूमि पर, विशेषकर बीच के नीचे, ओक के नीचे भी, और मुख्यभूमि यूरोप में उदासीन या अम्लीय मिट्टी पर स्प्रूस के बागानों में। यह एक्टोमाइकोराइज़ल है और आमतौर पर अकेले या छोटे, दूर-दूर बिखरे समूहों में, जून से अक्टूबर तक उगती है।",
+      "uses": "हल्के, मेवे जैसे स्वाद और पकाने के बाद दृढ़ बनावट वाला उत्तम खाद्य मशरूम। क्योंकि कई रसूला की पहचान कठिन है और कुछ तीखे या विषैले हैं, केवल निश्चित रूप से पहचाने गए, अच्छी तरह पकाए गए नमूने ही खाने चाहिए।",
+      "confusion": "Russula cyanoxantha की टोपी बैंजनी, हरी या धूसर होती है और गिल नरम, लचीली, थोड़ी चिकनी-सी होती हैं जो इतनी आसानी से नहीं टूटतीं। Russula heterophylla की टोपी आमतौर पर हरी से जैतूनी होती है। Russula emetica की टोपी चमकीली सिंदूरी होती है और स्वाद बहुत तीखा, जलन पैदा करने वाला होता है। Russula xerampelina से मछली या शंख-शिंब की तीव्र गंध आती है। लौह लवण (FeSO4) इस प्रजाति की गिल और डंठल को तेजी से सामन-गुलाबी या जंग-गुलाबी कर देते हैं; यह प्रतिक्रिया, टोपी का नंगा दांतेदार किनारा, सफेद गिल और बीजाणु-छाप, तथा हल्का स्वाद इसे मिलती-जुलती प्रजातियों से अलग करने में सहायक हैं।",
+      "notes": "गिल और डंठल की सतह ग्वायक टिंक्चर से भी नीली हो जाती है। ये क्षेत्र परीक्षण उपयोगी हैं क्योंकि टोपी का रंग इतना परिवर्तनशील है। बीजाणु अंडाकार हैं, 6,4–8 × 5,3–5,8 µm, और मस्से 0,5 µm तक ऊँचे होते हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Ektomikorizna krasnica bukovih i hrastovih šuma, na europskom kopnu i u smrekovim nasadima. Boja klobuka vrlo je promjenjiva, često poput stare šunke: ružičastookerasta do vinasto crvena ili smeđeružičasta, ponekad sa slabim maslinastim ili zelenkastim tonom, prema rubu često bljeđa. Zreli klobuci imaju oko 1 mm širok gol, nazubljen rub, gdje kožica ne dopire do ruba pa se odozgo vidi bijelo meso i vrhovi listića. Listići i otisak spora bijeli su, stručak je bijel i čvrst, prstena i ovoja nema. Određivanje vrsta roda Russula često je teško, stoga treba uzeti u obzir više znakova zajedno.",
+      "cap": "5–10 cm u promjeru, najprije gotovo kuglast, zatim ispupčen, ponekad spljošten s plitkim udubljenjem u sredini. Površina je glatka i blago mat. Kožica se ljušti otprilike do pola prema sredini, a na zrelim klobucima prestaje oko 1 mm prije ruba, tako da se vrhovi listića vide odozgo.",
+      "hymenium": "Listići pričvršćeni, bijeli do vrlo blijedo kremasti, gusti, uski i blizu stručka vilasto razgranati. Lomljivi su, kao i u drugih krasnica.",
+      "stipe": "3–10 cm visok i 1,5–2,5 cm debel, bijel, gladak i čvrst, valjkast, ponekad prema dnu blago sužen. Prstena i ovoja nema.",
+      "flesh": "Čvrsto i bijelo, na presjeku ne mijenja boju. Okus je blag i orašast, miris nije izražen.",
+      "sporePrint": "Bijeli.",
+      "habitat": "Na tlu u šumama, osobito pod bukvama, također pod hrastovima, a na europskom kopnu u smrekovim nasadima na neutralnom ili kiselom tlu. Ektomikorizna je i obično raste pojedinačno ili u malim, široko raspršenim skupinicama, od lipnja do listopada.",
+      "uses": "Izvrsna jestiva gljiva blaga, orašasta okusa i čvrste konzistencije nakon kuhanja. Budući da je mnoge krasnice teško odrediti, a neke su ljute ili otrovne, treba jesti samo pouzdano određene, temeljito kuhane plodnice.",
+      "confusion": "Russula cyanoxantha ima ljubičast, zelen ili siv klobuk te meke, savitljive, naizgled masne listiće koji se ne mrve tako lako. Russula heterophylla ima klobuk obično zelen do maslinast. Russula emetica ima svijetao, sjajan šarlatni klobuk i vrlo ljut, oštar okus. Russula xerampelina jako miriše na ribu ili školjkaše. Željezne soli (FeSO4) listiće i stručak ove vrste brzo oboje lososasto ili hrđavo ružičasto; ta reakcija, gol nazubljen rub klobuka, bijeli listići i otisak spora te blagi okus pomažu je razlikovati od sličnih vrsta.",
+      "notes": "Površina listića i stručka s gvajakovom tinkturom postaje i plava. Ti terenski testovi korisni su jer je boja klobuka tako promjenjiva. Spore su jajolike, 6,4–8 × 5,3–5,8 µm, s bradavicama visokima do 0,5 µm.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Ektomikorrhizás galambgomba bükkösökben és tölgyesekben, a kontinentális Európában lucfenyő-ültetvényekben is. A kalap színe nagyon változékony, gyakran mint a régi sonka: rózsásokkeres a borvörösig vagy barnásrózsaszínig, néha halvány olív- vagy zöldes árnyalattal, a szél felé gyakran halványabb. Az érett kalapoknak körülbelül 1 mm széles, csupasz, fogazott a széle, ahol a bőr nem ér a szelig, és felülről látszik a fehér hús és a lemezek vége. A lemezek és a spórapor fehérek, a tönk fehér és szívós, gallér és bocskor nincs. A Russula fajok határozása gyakran nehéz, ezért több bélyeget együtt kell figyelembe venni.",
+      "cap": "5–10 cm átmérőjű, eleinte csaknem gömbölyű, majd domború, néha ellaposodó, sekély középső bemélyedéssel. A felszín sima és kissé matt. A bőr nagyjából félig a középig lehúzható, érett kalapokon pedig körülbelül 1 mm-rel a szél előtt véget ér, így a lemezek vége felülről látható.",
+      "hymenium": "A lemezek hozzánőttek, fehérek a nagyon halvány krémszínig, sűrűek, keskenyek és a tönk közelében villásan elágazók. Törékenyek, mint más galambgombáknál.",
+      "stipe": "3–10 cm magas és 1,5–2,5 cm vastag, fehér, sima és szívós, hengeres, a töve felé néha kissé keskenyedő. Gallér és bocskor nincs.",
+      "flesh": "Szívós és fehér, vágásra nem változtatja a színét. Íze enyhe, diós, jellegzetes szaga nincs.",
+      "sporePrint": "Fehér.",
+      "habitat": "A talajon erdőkben, különösen bükk alatt, tölgy alatt is, a kontinentális Európában pedig lucfenyő-ültetvényekben semleges vagy savanyú talajon. Ektomikorrhizás, és általában magánosan vagy kis, szélesen szórt csoportokban nő, júniustól októberig.",
+      "uses": "Kiváló étkezési gomba enyhe, diós ízzel és főzés után is szívós hússal. Mivel sok galambgombát nehéz meghatározni, s némelyik csípős vagy mérgező, csak biztosan azonosított, alaposan megfőzött termőtesteket szabad enni.",
+      "confusion": "A Russula cyanoxantha kalapja lila, zöld vagy szürke, lemezei puhák, hajlékonyak, kissé zsíros tapintásúak, és nem morzsolódnak olyan könnyen. A Russula heterophylla kalapja általában zöldtől olívzöldig terjed. A Russula emetica kalapja élénken fénylő skarlátvörös, íze nagyon csípős, égető. A Russula xerampelina erősen hal- vagy rákillatú. A vassók (FeSO4) ennek a fajnak a lemezeit és tönkjét gyorsan lazac- vagy rozsdarózsaszínűre festik; ez a reakció, a kalap csupasz, fogazott széle, a fehér lemezek és spórapor, valamint az enyhe íz segít elkülöníteni a hasonló fajoktól.",
+      "notes": "A lemezek és a tönk felülete guajak-tinktúrával is kékül. Ezek a terepi próbák azért hasznosak, mert a kalap színe ennyire változékony. A spórák tojásdadok, 6,4–8 × 5,3–5,8 µm, legfeljebb 0,5 µm magas szemölcsökkel.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://hu.wikipedia.org/wiki/R%C3%A1ncos_galambgomba"
+      ],
+      "label": "ráncos galambgomba"
+    },
+    "id": {
+      "description": "Russula ektomikoriza hutan beech dan oak, dan di Eropa daratan juga di kebun cemara. Warna tudung sangat berubah-ubah, sering seperti ham tua: oker keemasan-merah muda hingga merah anggur atau cokelat-merah muda, kadang dengan kilau zaitun atau kehijauan yang lemah, dan sering lebih pucat ke arah tepi. Tudung dewasa memiliki tepi telanjang bergigi selebar sekitar 1 mm, tempat kulit tidak sampai ke pinggir dan dari atas terlihat daging putih serta ujung lamela. Lamela dan cetakan spora berwarna putih, batang putih dan kukuh, dan tidak ada cincin atau volva. Identifikasi spesies Russula sering sulit, jadi beberapa ciri harus dipertimbangkan bersama.",
+      "cap": "5–10 cm diameter, mula-mula hampir bulat, kemudian cembung, dan kadang mendatar dengan cekungan tengah yang dangkal. Permukaan licin dan sedikit buram. Kulit tudung mengelupas sampai kira-kira pertengahan menuju pusat, dan pada tudung dewasa berhenti sekitar 1 mm sebelum tepi, sehingga ujung lamela terlihat dari atas.",
+      "hymenium": "Lamela melekat, putih hingga krem sangat pucat, rapat, sempit, dan bercabang dekat batang. Mereka rapuh, seperti pada russula lain.",
+      "stipe": "3–10 cm tinggi dan 1,5–2,5 cm tebal, putih, licin dan kukuh, silindris, kadang sedikit meruncing ke arah pangkal. Tidak ada cincin dan tidak ada volva.",
+      "flesh": "Kukuh dan putih, tanpa perubahan warna saat dipotong. Rasanya lunak dan seperti kacang, dan tidak ada bau yang khas.",
+      "sporePrint": "Putih.",
+      "habitat": "Di tanah di hutan, terutama di bawah beech, juga di bawah oak, dan di Eropa daratan di kebun cemara pada tanah netral atau asam. Bersifat ektomikoriza dan biasanya tumbuh sebagai tubuh buah terpisah atau dalam kelompok kecil yang tersebar luas, dari Juni hingga Oktober.",
+      "uses": "Jamur pangan unggulan dengan rasa lunak seperti kacang dan tekstur kukuh setelah dimasak. Karena banyak russula sulit diidentifikasi, dan sebagian pedas atau beracun, hanya spesimen yang teridentifikasi dengan yakin dan dimasak matang yang boleh dimakan.",
+      "confusion": "Russula cyanoxantha memiliki tudung ungu, hijau, atau abu-abu dan lamela yang lunak, lentur, terasa agak berminyak, yang tidak mudah hancur. Russula heterophylla biasanya hijau hingga zaitun pada tudung. Russula emetica memiliki tudung merah terang yang mengkilap dan rasa yang sangat pedas, membakar. Russula xerampelina berbau kuat seperti ikan atau krustasea. Garam besi (FeSO4) mewarnai lamela dan batang spesies ini dengan cepat menjadi merah muda salmon atau merah muda karat; reaksi itu, tepi tudung yang telanjang dan bergigi, lamela dan cetakan spora yang putih, serta rasa yang lunak membantu memisahkannya dari spesies yang mirip.",
+      "notes": "Permukaan lamela dan batang juga menjadi biru dengan tinktur guaiak. Uji lapangan ini berguna karena warna tudung begitu berubah-ubah. Spora berbentuk telur, 6,4–8 × 5,3–5,8 µm, dengan kutil setinggi hingga 0,5 µm.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Una russula ectomicorrizica dei boschi di faggio e quercia e, nell’Europa continentale, anche delle piantagioni di abete rosso. Il colore del cappello è molto variabile, spesso come del vecchio prosciutto: ocra rosata fino a rosso vinoso o bruno-rosato, talvolta con deboli tinte olivastre o verdastre, e spesso più chiaro verso il margine. I cappelli maturi hanno un orlo nudo e dentato largo circa 1 mm, dove la cuticola non arriva al bordo e dall’alto si vedono la carne bianca e le estremità delle lamelle. Lamelle e sporata sono bianche, il gambo è bianco e sodo, e non vi sono anello né volva. L’identificazione delle specie di Russula è spesso difficile, perciò conviene considerare insieme più caratteri.",
+      "cap": "5–10 cm di diametro, all’inizio quasi globoso, poi convesso e talvolta appiattito, con una depressione centrale poco profonda. La superficie è liscia e leggermente opaca. La cuticola si stacca fino a circa metà raggio e, nei cappelli maturi, si ferma a circa 1 mm dal margine, lasciando visibili dall’alto le estremità delle lamelle.",
+      "hymenium": "Lamelle adnesse, bianche fino a crema molto pallido, fitte, strette e forcate vicino al gambo. Sono fragili, come nelle altre russule.",
+      "stipe": "3–10 cm di altezza e 1,5–2,5 cm di spessore, bianco, liscio e sodo, cilindrico, talvolta un po’ attenuato verso la base. Non vi sono anello né volva.",
+      "flesh": "Soda e bianca, senza cambiamento di colore al taglio. Il sapore è mite e di nocciola, e non c’è un odore distintivo.",
+      "sporePrint": "Bianca.",
+      "habitat": "Al suolo nei boschi, soprattutto sotto i faggi, anche sotto le querce, e nell’Europa continentale in piantagioni di abete rosso su suolo neutro o acido. È ectomicorrizica e cresce di solito in esemplari isolati o in piccoli gruppi ampiamente sparsi, da giugno a ottobre.",
+      "uses": "Un fungo commestibile pregiato, dal sapore mite e di nocciola, che mantiene una consistenza soda dopo la cottura. Poiché molte russule sono difficili da identificare e alcune sono acre o velenose, si devono mangiare solo esemplari identificati con certezza e ben cotti.",
+      "confusion": "Russula cyanoxantha ha un cappello lilla, verde o grigio e lamelle morbide, flessibili, dal tocco un po’ grasso, che non si sbriciolano altrettanto facilmente. Russula heterophylla ha di solito il cappello verde o olivastro. Russula emetica ha un cappello scarlatto, lucente, e un sapore molto acre e bruciante. Russula xerampelina odora intensamente di pesce o di crostacei. I sali di ferro (FeSO4) colorano rapidamente di rosa salmone o rosa ruggine le lamelle e il gambo di questa specie; quella reazione, l’orlo nudo e dentato del cappello, le lamelle e la sporata bianche e il sapore mite aiutano a distinguerla da specie simili.",
+      "notes": "La superficie delle lamelle e del gambo diventa anche blu con la tintura di guaiaco. Questi saggi di campo sono utili perché il colore del cappello è così variabile. Le spore sono ovoidi, 6,4–8 × 5,3–5,8 µm, con verruche alte fino a 0,5 µm.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "ブナやナラの林の外生菌根性のベニタケで、ヨーロッパ大陸ではトウヒの造林地にも生じる。かさの色はとても変わりやすく、しばしば古いハムのように、淡紅褐色からワイン色や褐色がかった桃色まで、ときにかすかなオリーブ色や緑色を帯び、縁に向かって淡くなることが多い。成熟したかさには幅約 1 mm の裸出した歯状の縁があり、表皮が縁まで達せず、上から白い肉とひだの先端が見える。ひだと胞子紋は白く、柄は白くて堅く、つばやつぼはない。Russula の種の識別はしばしば難しいので、複数の形質をあわせて見るべきである。",
+      "cap": "径 5–10 cm、初めほとんど球形、のちまんじゅう形となり、ときに中央が浅くへこんで平らになる。表面はなめらかでややつや消し。表皮は中央へ向かっておよそ半分まで剥げ、成熟したかさでは縁の約 1 mm 手前で止まり、ひだの先端が上から見える。",
+      "hymenium": "ひだは上生、白色からごく淡いクリーム、密、狭く、柄の近くで分岐する。他のベニタケと同様にもろい。",
+      "stipe": "高さ 3–10 cm、太さ 1.5–2.5 cm、白くなめらかで堅く、円筒形、基部に向かってわずかに細まることもある。つばやつぼはない。",
+      "flesh": "堅くて白く、切っても色は変わらない。味は穏やかでナッツのようで、特有のにおいはない。",
+      "sporePrint": "白色。",
+      "habitat": "林地の地上、とくにブナの下、ナラの下にも、ヨーロッパ大陸では中性または酸性の土壌のトウヒ造林地にも生じる。外生菌根性で、ふつう単生するか小さく広く散らばった群れとなり、六月から十月に発生する。",
+      "uses": "穏やかなナッツのような味と、加熱後も堅い肉質をもつ、優れた食用きのこである。ベニタケの多くは識別が難しく、辛味のあるものや有毒なものもあるので、確実に同定し、十分に加熱したものだけを食べるべきである。",
+      "confusion": "Russula cyanoxantha はかさが淡紫・緑または灰色で、ひだが柔らかくしなやか、やや脂っぽく、崩れにくい。Russula heterophylla のかさはふつう緑からオリーブ色である。Russula emetica は明るく光る鮮紅のかさと、非常に辛く刺激的な味をもつ。Russula xerampelina は魚や甲殻類の強いにおいがする。鉄塩 (FeSO4) はこの種のひだと柄を速やかに鮭色または錆びた桃色に変える。この反応、かさの裸出した歯状の縁、白いひだと胞子紋、穏やかな味が、類似種との区別に役立つ。",
+      "notes": "ひだと柄の表面はグアヤックチンキでも青変する。かさの色がこれほど変わりやすいため、これらの野外試験は有用である。胞子は卵形、6.4–8 × 5.3–5.8 µm、疣の高さは最大 0.5 µm。",
+      "names": [
+        "チギレハツ"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+      ],
+      "label": "チギレハツタケ"
+    },
+    "ko": {
+      "description": "너도밤나무와 참나무 숲의 외생균근성 무당버섯이며, 유럽 대륙에서는 가문비나무 조림지에도 난다. 갓 색깔은 매우 변하기 쉽고, 흔히 오래된 햄처럼 분홍빛 황토색에서 와인색이나 갈색빛 분홍색까지이며, 때로는 옅은 올리브색이나 녹색 기를 띠고 가장자리로 갈수록 더 옅은 경우가 많다. 성숙한 갓에는 너비 약 1 mm의 벗겨진 톱니 모양 가장자리가 있어, 표피가 가장자리까지 닿지 않고 위에서 흰 살과 주름 끝이 보인다. 주름과 포자무늬는 하얗고, 대는 하얗고 단단하며, 띠와 대주머니는 없다. Russula 종의 동정은 종종 어려우므로 여러 형질을 함께 보아야 한다.",
+      "cap": "지름 5–10 cm, 처음에는 거의 구형이며 나중에 볼록해지고, 때로는 가운데가 얕게 들어가며 평평해진다. 표면은 매끄럽고 약간 무광택이다. 갓 표피는 가운데를 향해 대략 절반까지 벗겨지며, 성숙한 갓에서는 가장자리에서 약 1 mm 앞에서 멈추어 주름 끝이 위에서 보인다.",
+      "hymenium": "주름은 윗붙은형, 흰색에서 매우 엷은 크림색, 빽빽하고 좁으며 대 근처에서 갈라진다. 다른 무당버섯처럼 부서지기 쉽다.",
+      "stipe": "높이 3–10 cm, 굵기 1.5–2.5 cm, 하얗고 매끄럽고 단단하며 원통형이고, 밑동을 향해 약간 가늘어지기도 한다. 띠와 대주머니는 없다.",
+      "flesh": "단단하고 하얘서, 잘라도 색이 변하지 않는다. 맛은 온화하고 견과 같으며, 뚜렷한 냄새는 없다.",
+      "sporePrint": "흰색.",
+      "habitat": "숲 땅 위, 특히 너도밤나무 아래, 참나무 아래에도 나며, 유럽 대륙에서는 중성 또는 산성 토양의 가문비나무 조림지에도 난다. 외생균근성이며 보통 하나씩 나거나 작고 널리 흩어진 무리로, 유월부터 시월까지 발생한다.",
+      "uses": "온화한 견과 맛과 요리 후에도 단단한 살을 지닌 훌륭한 식용 버섯이다. 많은 무당버섯은 동정이 어렵고 일부는 맵거나 독성이 있으므로, 확실하게 동정하고 충분히 익힌 개체만 먹어야 한다.",
+      "confusion": "Russula cyanoxantha는 갓이 자주색, 녹색 또는 회색이고 주름이 부드럽고 유연하며 약간 기름진 느낌으로, 잘 부스러지지 않는다. Russula heterophylla의 갓은 보통 녹색에서 올리브색이다. Russula emetica는 밝게 빛나는 선홍색 갓과 매우 맵고 자극적인 맛이 있다. Russula xerampelina는 생선이나 갑각류의 강한 냄새가 난다. 철염 (FeSO4)은 이 종의 주름과 대를 빠르게 연어색 또는 녹슨 분홍색으로 바꾼다. 이 반응, 갓의 벗겨진 톱니 모양 가장자리, 흰 주름과 포자무늬, 온화한 맛이 비슷한 종과 구별하는 데 도움이 된다.",
+      "notes": "주름과 대 표면은 구아야크 팅크로도 푸르게 변한다. 갓 색깔이 이토록 변하기 쉽기 때문에 이러한 야외 시험이 유용하다. 포자는 난형, 6.4–8 × 5.3–5.8 µm이며, 돌기의 높이는 최대 0.5 µm이다.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+      ],
+      "label": "조각무당버섯"
+    },
+    "lt": {
+      "description": "Ektomikorizinė ūmėdė bukų ir ąžuolų miškuose, Europos žemyne taip pat eglių želdiniuose. Kepurėlės spalva labai kinta ir dažnai primena seną kumpį: rožiniai ochrinė iki vyno raudonos ar rusvai rožinės, kartais su silpnu alyviniu ar žalsvu atspalviu, link krašto dažnai šviesesnė. Subrendusios kepurėlės turi apie 1 mm pločio pliką, dantytą kraštą, kur odelė nesiekia krašto ir iš viršaus matyti baltas minkštimas ir lakštelių galai. Lakšteliai ir sporų milteliai balti, kotas baltas ir tvirtas, žiedo ir makšties nėra. Russula rūšių nustatymas dažnai sunkus, todėl reikia vertinti keletą požymių kartu.",
+      "cap": "5–10 cm skersmens, iš pradžių beveik rutuliška, vėliau iškili ir kartais suplokštėjusi, su seklia vidurine įduba. Paviršius lygus ir šiek tiek matinis. Odelė nusilupa maždaug iki pusės centro link, o subrendusiose kepurėlėse baigiasi apie 1 mm prieš kraštą, todėl lakštelių galai matyti iš viršaus.",
+      "hymenium": "Lakšteliai priaugtiniai, balti iki labai blankiai gelsvai kreminės, tankūs, siauri ir prie koto šakoti. Jie trapūs, kaip ir kitų ūmėdžių.",
+      "stipe": "3–10 cm aukščio ir 1,5–2,5 cm storio, baltas, lygus ir tvirtas, cilindriškas, kartais šiek tiek smailėjantis link pagrindo. Žiedo ir makšties nėra.",
+      "flesh": "Tvirtas ir baltas, perpjovus spalvos nekeičia. Skonis švelnus, riešutinis, būdingo kvapo nėra.",
+      "sporePrint": "Balti.",
+      "habitat": "Ant žemės miškuose, ypač po bukais, taip pat po ąžuolais, o Europos žemyne eglių želdiniuose neutraliame ar rūgščiame dirvožemyje. Rūšis ektomikorizinė ir paprastai auga pavieniui arba mažomis, plačiai išsibarsčiusiomis grupelėmis, nuo birželio iki spalio.",
+      "uses": "Puikus valgomas grybas, švelnaus riešutinio skonio, po virimo išlaikantis tvirtą konsistenciją. Kadangi daugelį ūmėdžių sunku nustatyti, o kai kurios yra aštrios ar nuodingos, valgyti reikėtų tik tikrai atpažintus, kruopščiai išvirtus vaisiakūnius.",
+      "confusion": "Russula cyanoxantha turi alyvinę, žalią ar pilką kepurėlę ir minkštus, lanksčius, tarsi riebius lakštelius, kurie taip lengvai netrupa. Russula heterophylla kepurėlė paprastai žalia iki alyvinės. Russula emetica turi ryškiai blizgančią skaisčiai raudoną kepurėlę ir labai aštrų, deginantį skonį. Russula xerampelina stipriai kvepia žuvimi ar vėžiagyviais. Geležies druskos (FeSO4) šios rūšies lakštelius ir kotą greitai nudažo lašišine ar rūdijančiai rožine spalva; ši reakcija, plikas dantytas kepurėlės kraštas, balti lakšteliai ir sporų milteliai bei švelnus skonis padeda atskirti ją nuo panašių rūšių.",
+      "notes": "Lakštelių ir koto paviršius su gvajakolio tinktūra taip pat pamėlynuoja. Šie lauko bandymai naudingi, nes kepurėlės spalva taip kinta. Sporos kiaušiniškos, 6,4–8 × 5,3–5,8 µm, su karputėmis iki 0,5 µm aukščio.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539"
+      ],
+      "label": "tikroji ūmėdė"
+    },
+    "lv": {
+      "description": "Ektomikoriza bērzlape dižskābaržu un ozolu mežos, Eiropas kontinentālajā daļā arī egļu stādījumos. Cepurītes krāsa ir ļoti mainīga, bieži kā vecs šķiņķis: sārti okraina līdz vīnaini sarkanai vai brūnsārtai, dažreiz ar vāju olīvzaļu vai zaļganu toni, pret malu bieži gaišāka. Nobriedušām cepurītēm ir apmēram 1 mm plats kails, zobaina mala, kur miziņa nesniedzas līdz malai un no augšas redzama baltā mīkstuma un lapiņu gali. Lapiņas un sporu pulveris ir balti, kātiņš balts un stingrs, gredzena un maksts nav. Russula sugu noteikšana bieži ir grūta, tādēļ jāņem vērā vairākas pazīmes kopā.",
+      "cap": "5–10 cm diametrā, sākumā gandrīz lodveida, pēc tam izliekta un dažreiz saplacināta, ar seklu ieplaku vidū. Virsma ir gluda un nedaudz matēta. Miziņa nolobās aptuveni līdz pusei pret centru, un nobriedušām cepurītēm tā beidzas apmēram 1 mm pirms malas, tā ka lapiņu gali redzami no augšas.",
+      "hymenium": "Lapiņas pieaugušas, baltas līdz ļoti bāli krēmkrāsas, biezas, šauras un pie kātiņa dakšveidīgi zarotas. Tās ir trauslas, kā citām bērzlapēm.",
+      "stipe": "3–10 cm augsts un 1,5–2,5 cm resns, balts, gluds un stingrs, cilindrisks, pret pamatni dažreiz nedaudz sašaurināts. Gredzena un maksts nav.",
+      "flesh": "Stingra un balta, griezumā krāsu nemaina. Garša ir maiga un riekstu, izteiktas smaržas nav.",
+      "sporePrint": "Balts.",
+      "habitat": "Uz zemes mežos, īpaši zem dižskābaržiem, arī zem ozoliem, un Eiropas kontinentālajā daļā egļu stādījumos uz neitrālas vai skābas augsnes. Suga ir ektomikoriza un parasti aug pa vienai vai nelielās, plaši izkaisītās grupās, no jūnija līdz oktobrim.",
+      "uses": "Izcila ēdama sēne ar maigu, riekstu garšu un pēc vārīšanas stingru konsistenci. Tā kā daudzas bērzlapes ir grūti noteikt un dažas ir asas vai indīgas, ēst drīkst tikai droši noteiktus, rūpīgi pagatavotus augļķermeņus.",
+      "confusion": "Russula cyanoxantha ir lillā, zaļa vai pelēka cepurīte un mīkstas, locīgas, it kā taukainas lapiņas, kas tik viegli nesadrūp. Russula heterophylla cepurīte parasti ir zaļa līdz olīvzaļai. Russula emetica ir koši spīdīga koši sarkana cepurīte un ļoti asa, dedzinoša garša. Russula xerampelina stipri ož pēc zivīm vai vēžveidīgajiem. Dzelzs sāļi (FeSO4) šīs sugas lapiņas un kātiņu ātri iekrāso laša vai rūsgani rozā krāsā; šī reakcija, kailā zobainā cepurītes mala, baltās lapiņas un sporu pulveris, kā arī maigā garša palīdz to atšķirt no līdzīgām sugām.",
+      "notes": "Lapiņu un kātiņa virsma ar gvajakola tinktūru kļūst arī zila. Šie lauka testi ir noderīgi, jo cepurītes krāsa ir tik mainīga. Sporas ir olveida, 6,4–8 × 5,3–5,8 µm, ar kārpiņām līdz 0,5 µm augstumā.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311"
+      ],
+      "label": "plankumainā bērzlape"
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende russula van beuken- en eikenbos, op het Europese vasteland ook van sparrenaanplantingen. De hoedkleur is zeer veranderlijk, vaak als oude ham: rozeachtig oker tot wijnrood of bruinroze, soms met zwak olijf- of groenachtige tinten, naar de rand vaak bleker. Rijpe hoeden hebben een ongeveer 1 mm brede, kaal getande rand, waar de hoedhuid niet tot de rand reikt en van boven wit vlees en de lameluiteinden zichtbaar zijn. De lamellen en de sporenafdruk zijn wit, de steel is wit en stevig, een ring en een volva ontbreken. Het op naam brengen van Russula-soorten is vaak lastig, daarom moeten meerdere kenmerken samen worden beoordeeld.",
+      "cap": "5–10 cm breed, eerst bijna bolvormig, daarna gewelfd en soms afgeplat met een ondiepe centrale inzinking. Het oppervlak is glad en licht mat. De hoedhuid laat tot ongeveer halverwege naar het midden los en stopt bij rijpe hoeden ongeveer 1 mm voor de rand, zodat de lameluiteinden van boven zichtbaar zijn.",
+      "hymenium": "Lamellen aangehecht, wit tot zeer bleek roomkleurig, dicht opeen, smal en nabij de steel gevorkt. Ze zijn bros, zoals bij andere russula’s.",
+      "stipe": "3–10 cm hoog en 1,5–2,5 cm dik, wit, glad en stevig, cilindrisch, naar de basis soms iets versmald. Een ring en een volva ontbreken.",
+      "flesh": "Stevig en wit, zonder kleurverandering bij doorsnijden. De smaak is mild en nootachtig, een opvallende geur ontbreekt.",
+      "sporePrint": "Wit.",
+      "habitat": "Op de grond in bos, vooral onder beuk, ook onder eik, en op het Europese vasteland in sparrenaanplantingen op neutrale of zure bodem. De soort is ectomycorrhizavormend en groeit meestal als solitaire vruchtlichamen of in kleine, wijd verspreide groepjes, van juni tot oktober.",
+      "uses": "Een uitstekende eetbare paddenstoel met een milde, nootachtige smaak en na het koken een stevige structuur. Omdat veel russula’s lastig te herkennen zijn en sommige scherp of giftig, mogen alleen zeker gedetermineerde, grondig gekookte exemplaren worden gegeten.",
+      "confusion": "Russula cyanoxantha heeft een lila, groene of grijze hoed en zachte, soepele, wat vettig aanvoelende lamellen die minder makkelijk verkruimelen. Russula heterophylla is op de hoed meestal groen tot olijfkleurig. Russula emetica heeft een helder, glanzend scharlaken hoed en een zeer scherpe, brandende smaak. Russula xerampelina ruikt sterk naar vis of schaaldieren. Ijzerzouten (FeSO4) kleuren de lamellen en de steel van deze soort snel zalmroze of roestroze; die reactie, de kaal getande hoedrand, de witte lamellen en sporenafdruk en de milde smaak helpen haar van gelijkende soorten te onderscheiden.",
+      "notes": "Het oppervlak van lamellen en steel wordt met guaiactinctuur ook blauw. Deze veldtoetsen zijn nuttig omdat de hoedkleur zo veranderlijk is. De sporen zijn eivormig, 6,4–8 × 5,3–5,8 µm, met wratten tot 0,5 µm hoog.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://nl.wikipedia.org/wiki/Smakelijke_russula"
+      ],
+      "label": "smakelijke russula"
+    },
+    "no": {
+      "description": "En ektomykorrhizadanende kremle i bøke- og eikeskog, på det europeiske fastlandet også i granplantinger. Hattfargen er svært variabel, ofte som gammel skinke: rosaoker til vinrød eller brunligrosa, av og til med svakt oliven- eller grønlige toner, mot randen ofte blekere. Modne hatter har en om lag 1 mm bred, bar-takket rand der hattskinnet ikke når fram, slik at det hvite kjøttet og skivendene synes ovenfra. Skiver og sporeavtrykk er hvite, stilken er hvit og fast, ring og volva mangler. Artsbestemmelse i Russula er ofte vanskelig, så flere kjennetegn bør vurderes sammen.",
+      "cap": "5–10 cm bred, først nesten kuleformet, siden hvelvet og av og til avflatet med en grunn midtforsenkning. Overflaten er glatt og noe matt. Hattskinnet kan trekkes av omtrent halvveis mot midten, og hos modne hatter stopper det om lag 1 mm før randen, slik at skivendene synes ovenfra.",
+      "hymenium": "Skiver festet, hvite til svært blekt kremfargede, tette, smale og nær stilken gaffelgrenet. De er sprø, som hos andre kremler.",
+      "stipe": "3–10 cm høy og 1,5–2,5 cm tykk, hvit, glatt og fast, sylindrisk, mot basis av og til noe avsmalnende. Ring og volva mangler.",
+      "flesh": "Fast og hvitt, uten fargeendring ved gjennomskjæring. Smaken er mild og nøtteaktig, og det er ingen særskilt lukt.",
+      "sporePrint": "Hvitt.",
+      "habitat": "På bakken i skog, særlig under bøk, også under eik, og på det europeiske fastlandet i granplantinger på nøytral eller sur jord. Den er ektomykorrhizadanende og vokser vanligvis enkeltvis eller i små, spredtstående grupper, fra juni til oktober.",
+      "uses": "En utsøkt matsopp med mild, nøtteaktig smak og fast konsistens etter koking. Fordi mange kremler er vanskelige å bestemme, og noen er skarpe eller giftige, bør bare sikkert bestemte, grundig tilberedte fruktlegemer spises.",
+      "confusion": "Russula cyanoxantha har lilla, grønn eller grå hatt og myke, bøyelige, noe fettaktige skiver som ikke smuldrer så lett. Russula heterophylla er på hatten vanligvis grønn til olivenfarget. Russula emetica har en klart blank, skarlagenrød hatt og svært skarp, brennende smak. Russula xerampelina lukter sterkt av fisk eller skalldyr. Jernsalter (FeSO4) farger skiver og stilk hos denne arten raskt lakserosa eller rustrødrosa; den reaksjonen, den bar-takkede hattranden, de hvite skivene og sporeavtrykket samt den milde smaken hjelper å skille den fra liknende arter.",
+      "notes": "Skiv- og stilkoverflaten blir også blå med guajak-tinktur. Disse feltprøvene er nyttige fordi hattfargen er så variabel. Sporene er eggformede, 6,4–8 × 5,3–5,8 µm, med vorter opptil 0,5 µm høye.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539"
+      ],
+      "label": "nøttekremle"
+    },
+    "pl": {
+      "description": "Ektomykoryzowy gołąbek lasów bukowych i dębowych, a na stałym lądzie Europy także upraw świerkowych. Barwa kapelusza jest bardzo zmienna, często jak stara szynka: różowoochrowa do winnoczerwonej lub brązoworóżowej, czasem ze słabym oliwkowym lub zielonkawym odcieniem, ku brzegowi często jaśniejsza. Dojrzałe kapelusze mają około 1 mm szerokości obnażony, ząbkowany brzeg, gdzie skórka nie sięga krawędzi i od góry widać białe miąższ i końce blaszek. Blaszki i wysyp zarodników są białe, trzon jest biały i jędrny, pierścienia i pochwy brak. Oznaczanie gatunków z rodzaju Russula bywa trudne, dlatego należy brać pod uwagę kilka cech razem.",
+      "cap": "5–10 cm średnicy, początkowo niemal kulisty, potem wypukły, czasem spłaszczony z płytkim zagłębieniem pośrodku. Powierzchnia jest gładka i lekko matowa. Skórka daje się ściągnąć mniej więcej do połowy promienia, a u dojrzałych kapeluszy kończy się około 1 mm przed brzegiem, tak że końce blaszek widać od góry.",
+      "hymenium": "Blaszki przyrośnięte, białe do bardzo blado kremowych, gęste, wąskie i przy trzonie widełkowato rozgałęzione. Są kruche, jak u innych gołąbków.",
+      "stipe": "3–10 cm wysokości i 1,5–2,5 cm grubości, biały, gładki i jędrny, walcowaty, czasem lekko zwężony ku podstawie. Pierścienia i pochwy brak.",
+      "flesh": "Jędrny i biały, nie zmienia barwy po przekrojeniu. Smak łagodny, orzechowy, zapach niewyraźny.",
+      "sporePrint": "Biały.",
+      "habitat": "Na ziemi w lasach, zwłaszcza pod bukami, także pod dębami, a na stałym lądzie Europy w uprawach świerkowych na glebie obojętnej lub kwaśnej. Jest ektomykoryzowy i zwykle rośnie pojedynczo albo w małych, szeroko rozproszonych grupach, od czerwca do października.",
+      "uses": "Wyśmienity grzyb jadalny o łagodnym, orzechowym smaku i jędrnej konsystencji po ugotowaniu. Ponieważ wiele gołąbków trudno oznaczyć, a niektóre są ostre lub trujące, jeść należy tylko pewnie oznaczone, starannie ugotowane owocniki.",
+      "confusion": "Russula cyanoxantha ma kapelusz liliowy, zielony lub szary oraz miękkie, elastyczne, jakby tłustawe blaszki, które nie kruszą się tak łatwo. Russula heterophylla ma kapelusz zwykle zielony do oliwkowego. Russula emetica ma jaskrawy, błyszczący szkarłatny kapelusz i bardzo ostry, piekący smak. Russula xerampelina silnie pachnie rybą lub skorupiakami. Sole żelazawe (FeSO4) barwią blaszki i trzon tego gatunku szybko łososiowo lub rdzaworóżowo; ta reakcja, obnażony ząbkowany brzeg kapelusza, białe blaszki i wysyp oraz łagodny smak pomagają odróżnić go od podobnych gatunków.",
+      "notes": "Powierzchnia blaszek i trzonu barwi się też na niebiesko z nalewką gwajakową. Te testy terenowe są użyteczne, bo barwa kapelusza jest tak zmienna. Zarodniki są jajowate, 6,4–8 × 5,3–5,8 µm, z brodawkami o wysokości do 0,5 µm.",
+      "names": [
+        "gołąbek jadalny"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_wyborny"
+      ],
+      "label": "gołąbek wyborny"
+    },
+    "pt": {
+      "description": "Uma rúsula ectomicorrízica de bosques de faia e carvalho e, na Europa continental, também de plantações de espruce. A cor do chapéu é muito variável, muitas vezes como presunto velho: ocre-rosado a vermelho-vinhoso ou pardo-rosado, por vezes com ténues tons oliváceos ou esverdeados, e frequentemente mais pálida em direção à margem. Os chapéus maduros têm uma margem nua e denteada com cerca de 1 mm de largura, onde a cutícula não chega ao bordo e, de cima, se vêem a carne branca e as extremidades das lâminas. As lâminas e a esporada são brancas, o pé é branco e firme, e não há anel nem volva. A identificação das espécies de Russula é muitas vezes difícil, pelo que vários caracteres devem ser considerados em conjunto.",
+      "cap": "5–10 cm de diâmetro, a princípio quase globoso, depois convexo e por vezes aplanado, com uma depressão central pouco profunda. A superfície é lisa e ligeiramente baça. A cutícula desprende-se até cerca de metade do raio e, nos chapéus maduros, pára a cerca de 1 mm da margem, deixando ver as extremidades das lâminas de cima.",
+      "hymenium": "Lâminas anexas, brancas a muito pálido-creme, apertadas, estreitas e bifurcadas junto do pé. São quebradiças, como nas outras rúsulas.",
+      "stipe": "3–10 cm de altura e 1,5–2,5 cm de espessura, branco, liso e firme, cilíndrico, por vezes ligeiramente atenuado em direção à base. Não há anel nem volva.",
+      "flesh": "Firme e branca, sem mudança de cor ao corte. O sabor é suave e a avelã, e não há odor distintivo.",
+      "sporePrint": "Branca.",
+      "habitat": "No solo em bosques, sobretudo sob faias, também sob carvalhos, e na Europa continental em plantações de espruce em solo neutro ou ácido. É ectomicorrízica e cresce habitualmente em exemplares isolados ou em pequenos grupos muito dispersos, de junho a outubro.",
+      "uses": "Um cogumelo comestível excelente, de sabor suave e a avelã, que conserva uma textura firme após a cozedura. Como muitas rúsulas são difíceis de identificar e algumas são acre ou tóxicas, só devem ser comidos exemplares identificados com certeza e bem cozinhados.",
+      "confusion": "Russula cyanoxantha tem um chapéu lilás, verde ou cinzento e lâminas macias, flexíveis, de aspeto um pouco gorduroso, que não se esfarelam tão facilmente. Russula heterophylla tem normalmente o chapéu verde a oliváceo. Russula emetica tem um chapéu escarlate, brilhante, e um sabor muito acre e picante. Russula xerampelina cheira fortemente a peixe ou a marisco. Os sais de ferro (FeSO4) coram rapidamente de rosa-salmão ou rosa-ferruginoso as lâminas e o pé desta espécie; essa reação, a margem nua e denteada do chapéu, as lâminas e a esporada brancas, e o sabor suave ajudam a distingui-la de espécies semelhantes.",
+      "notes": "A superfície das lâminas e do pé também fica azul com tintura de guáiaco. Estes testes de campo são úteis porque a cor do chapéu é tão variável. Os esporos são ovoides, 6,4–8 × 5,3–5,8 µm, com verrugas de até 0,5 µm de altura.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O vinețică ectomicorizică a pădurilor de fag și stejar, iar pe continentul european și a plantațiilor de molid. Culoarea pălăriei este foarte variabilă, adesea ca șunca veche: ocru-trandafirie până la roșu-vinetiu sau brun-trandafirie, uneori cu nuanțe slabe olivacee sau verzui, adesea mai palidă spre margine. Pălăriile mature au o margine goală, dințată, lată de circa 1 mm, unde cuticula nu ajunge până la bordură, iar de sus se văd carnea albă și capetele lamelelor. Lamelele și sporata sunt albe, piciorul este alb și ferm, iar inelul și volva lipsesc. Identificarea speciilor de Russula este adesea dificilă, de aceea trebuie luate în considerare mai multe caractere împreună.",
+      "cap": "5–10 cm în diametru, la început aproape globuloasă, apoi convexă și uneori turtită, cu o depresiune centrală puțin adâncă. Suprafața este netedă și ușor mată. Cuticula se desprinde până la aproximativ jumătatea razei, iar la pălăriile mature se oprește la circa 1 mm de margine, astfel încât capetele lamelelor se văd de sus.",
+      "hymenium": "Lamele anexate, albe până la crem foarte pal, dense, înguste și bifurcate lângă picior. Sunt casante, ca la alte vinețici.",
+      "stipe": "3–10 cm înălțime și 1,5–2,5 cm grosime, alb, neted și ferm, cilindric, uneori ușor îngustat spre bază. Inelul și volva lipsesc.",
+      "flesh": "Fermă și albă, fără schimbare de culoare la tăiere. Gustul este blând, de alună, și nu există un miros distinctiv.",
+      "sporePrint": "Albă.",
+      "habitat": "Pe sol în păduri, mai ales sub fagi, și sub stejari, iar pe continentul european în plantații de molid pe sol neutru sau acid. Este ectomicorizică și crește de obicei izolat sau în grupuri mici, larg risipite, din iunie până în octombrie.",
+      "uses": "O ciupercă comestibilă aleasă, cu gust blând, de alună, care își păstrează o textură fermă după gătire. Deoarece multe vinețici sunt greu de identificat, iar unele sunt acre sau toxice, trebuie consumate numai exemplare identificate cu certitudine și bine gătite.",
+      "confusion": "Russula cyanoxantha are pălăria liliachie, verde sau cenușie și lamele moi, flexibile, cu aspect ușor gras, care nu se sfărâmă la fel de ușor. Russula heterophylla are de obicei pălăria verde până la olivacee. Russula emetica are o pălărie stacojie, lucioasă, și un gust foarte acru, arzător. Russula xerampelina miroase puternic a pește sau a crustacee. Sărurile de fier (FeSO4) colorează rapid în roz somon sau roz ruginos lamelele și piciorul acestei specii; această reacție, marginea goală și dințată a pălăriei, lamelele și sporata albe și gustul blând ajută la deosebirea de speciile asemănătoare.",
+      "notes": "Suprafața lamelelor și a piciorului devine și albastră cu tinctură de guaiac. Aceste teste de teren sunt utile deoarece culoarea pălăriei este atât de variabilă. Sporii sunt ovoizi, 6,4–8 × 5,3–5,8 µm, cu negi de până la 0,5 µm înălțime.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Эктомикоризная сыроежка буковых и дубовых лесов, а на континентальной Европе также еловых посадок. Окраска шляпки очень изменчива и часто напоминает старую ветчину: розовато-охристая до винно-красной или коричневато-розовой, иногда со слабым оливковым или зеленоватым оттенком, к краю часто бледнее. У зрелых шляпок есть голый зубчатый край шириной около 1 mm, где кожица не доходит до края и сверху видны белая мякоть и концы пластинок. Пластинки и споровый порошок белые, ножка белая и плотная, кольца и вольвы нет. Определение видов рода Russula часто затруднено, поэтому нужно учитывать несколько признаков вместе.",
+      "cap": "5–10 cm в диаметре, сначала почти шаровидная, затем выпуклая и иногда уплощённая, с неглубоким центральным углублением. Поверхность гладкая и слегка матовая. Кожица снимается примерно до половины к центру, а у зрелых шляпок обрывается примерно за 1 mm до края, так что концы пластинок видны сверху.",
+      "hymenium": "Пластинки приросшие, белые до очень бледно-кремовых, частые, узкие и у ножки вильчато разветвлённые. Они ломкие, как у других сыроежек.",
+      "stipe": "3–10 cm высотой и 1,5–2,5 cm толщиной, белая, гладкая и плотная, цилиндрическая, иногда слегка суживающаяся к основанию. Кольца и вольвы нет.",
+      "flesh": "Плотная и белая, на разрезе цвет не меняет. Вкус мягкий, ореховый, характерного запаха нет.",
+      "sporePrint": "Белый.",
+      "habitat": "На почве в лесах, особенно под буками, также под дубами, а на континентальной Европе в еловых посадках на нейтральной или кислой почве. Вид эктомикоризный и обычно растёт одиночно или небольшими, широко разбросанными группами, с июня по октябрь.",
+      "uses": "Отличный съедобный гриб с мягким ореховым вкусом и плотной консистенцией после варки. Поскольку многие сыроежки трудно определить, а некоторые едкие или ядовитые, следует есть только уверенно определённые, тщательно приготовленные плодовые тела.",
+      "confusion": "У Russula cyanoxantha шляпка сиреневая, зелёная или серая, а пластинки мягкие, гибкие, словно жирные, и не так легко крошатся. У Russula heterophylla шляпка обычно зелёная до оливковой. У Russula emetica ярко блестящая алая шляпка и очень жгучий, едкий вкус. Russula xerampelina сильно пахнет рыбой или ракообразными. Соли железа (FeSO4) быстро окрашивают пластинки и ножку этого вида в лососёво-розовый или ржаво-розовый цвет; эта реакция, голый зубчатый край шляпки, белые пластинки и споровый порошок, а также мягкий вкус помогают отличить его от сходных видов.",
+      "notes": "Поверхность пластинок и ножки с гуаяковой настойкой также синеет. Эти полевые тесты полезны, потому что окраска шляпки так изменчива. Споры яйцевидные, 6,4–8 × 5,3–5,8 µm, с бородавками высотой до 0,5 µm.",
+      "names": [
+        "сыроежка съедобная"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://ru.wikipedia.org/wiki/%D0%A1%D1%8B%D1%80%D0%BE%D0%B5%D0%B6%D0%BA%D0%B0_%D0%BF%D0%B8%D1%89%D0%B5%D0%B2%D0%B0%D1%8F"
+      ],
+      "label": "сыроежка пищевая"
+    },
+    "sk": {
+      "description": "Ektomykorízna plávka bukových a dubových lesov, na európskej pevnine aj v smrekových výsadbách. Farba klobúka je veľmi premenlivá, často ako stará šunka: ružovookrová až vínovočervená alebo hnedoružová, niekedy so slabým olivovým alebo zelenkastým nádychom, smerom k okraju často bledšia. Dospelé klobúky majú asi 1 mm široký obnažený, zúbkovaný okraj, kde pokožka nedosahuje až k obvodu a zhora je vidieť bielu dužinu a konce lupeňov. Lupene aj výtrusný prach sú biele, hlúbik je biely a pevný, prsteň aj pošva chýbajú. Určovanie druhov rodu Russula je často ťažké, preto treba brať do úvahy niekoľko znakov naraz.",
+      "cap": "5–10 cm v priemere, najprv takmer guľovitý, neskôr klenutý a niekedy sploštený s plytkou preliačinou v strede. Povrch je hladký a slabo matný. Pokožka sa dá zlúpať asi do polovice k stredu a u dospelých klobúkov končí asi 1 mm pred okrajom, takže konce lupeňov sú viditeľné zhora.",
+      "hymenium": "Lupene krátko pripojené, biele až veľmi slabo krémové, husté, úzke a pri hlúbiku vidlicovito vetvené. Sú krehké, ako u iných plávok.",
+      "stipe": "3–10 cm vysoký a 1,5–2,5 cm hrubý, biely, hladký a pevný, valcovitý, niekedy smerom k báze slabo zúžený. Prsteň ani pošva chýbajú.",
+      "flesh": "Pevná a biela, na reze nemení farbu. Chuť je mierna, oriešková, vôňa nie je výrazná.",
+      "sporePrint": "Biely.",
+      "habitat": "Na zemi v lesoch, najmä pod bukmi, aj pod dubmi a na európskej pevnine v smrekových výsadbách na neutrálnej alebo kyslej pôde. Je ektomykorízna a rastie zvyčajne jednotlivo alebo v malých, široko rozptýlených skupinkách, od júna do októbra.",
+      "uses": "Výborná jedlá huba s miernou, orieškovou chuťou a po uvarení pevnou konzistenciou. Pretože veľa plávok je ťažké určiť a niektoré sú štiplavé alebo jedovaté, mali by sme jesť len spoľahlivo určené a dôkladne tepelne upravené plodnice.",
+      "confusion": "Russula cyanoxantha má fialkastý, zelený alebo sivý klobúk a mäkké, ohybné, akoby mastné lupene, ktoré sa tak ľahko nedrobia. Russula heterophylla má klobúk zvyčajne zelený až olivový. Russula emetica má jasne lesklý šarlátový klobúk a veľmi štiplavú chuť. Russula xerampelina silno voňa po rybách alebo kôrovcoch. Železnaté soli (FeSO4) sfarvia lupene a hlúbik tohto druhu rýchlo lososovo alebo hrdzavo ružovo; táto reakcia, obnažený zúbkovaný okraj klobúka, biele lupene a výtrusný prach a mierna chuť pomáhajú odlíšiť ho od podobných druhov.",
+      "notes": "Povrch lupeňov a hlúbika sa tiež sfarbuje modro s guajakovou tinktúrou. Tieto terénne testy sú užitočné, pretože farba klobúka je veľmi premenlivá. Výtrusy sú vajcovité, 6,4–8 × 5,3–5,8 µm, s bradavkami vysokými až 0,5 µm.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Russula-vesca/plavka-mandlova/holubinka-mandlova/ID457",
+        "https://botany.cz/cs/russula-vesca/",
+        "https://www.inaturalist.org/taxa/352311",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.mapahribov.sk/atlas-hub/plavka-mandlova/",
+        "https://api.gbif.org/v1/species/2551415/vernacularNames"
+      ],
+      "label": "plávka mandľová"
+    },
+    "sl": {
+      "description": "Ektomikorizna golobica bukovih in hrastovih gozdov, na evropski celini tudi v smrekovih nasadih. Barva klobuka je zelo spremenljiva, pogosto kot stara šunka: rožnato okrasta do vinsko rdeča ali rjavkasto rožnata, včasih s šibkim olivnim ali zelenkastim odtenkom, proti robu pogosto bledša. Zreli klobuki imajo približno 1 mm širok gol, nazobčan rob, kjer kožica ne sega do roba in je od zgoraj vidno belo meso ter konci lističev. Lističi in trosni prah so beli, bet je bel in čvrst, obročka in ovojnice ni. Določanje vrst rodu Russula je pogosto težavno, zato je treba upoštevati več znakov hkrati.",
+      "cap": "5–10 cm premera, najprej skoraj kroglast, nato izbočen in včasih sploščen s plitvo sredinsko vdolbino. Površina je gladka in rahlo mat. Kožica se lupi približno do polovice proti središču, pri zrelih klobukih pa se konča približno 1 mm pred robom, tako da so konci lističev vidni od zgoraj.",
+      "hymenium": "Lističi pritrjeni, beli do zelo bledo kremasti, gosti, ozki in pri betu vilasto razcepljeni. So krhki, kot pri drugih golobicah.",
+      "stipe": "3–10 cm visok in 1,5–2,5 cm debel, bel, gladek in čvrst, valjast, včasih proti dnišču rahlo zožen. Obročka in ovojnice ni.",
+      "flesh": "Čvrsto in belo, po prerezu ne spremeni barve. Okus je blag in orehast, vonja ni značilnega.",
+      "sporePrint": "Bel.",
+      "habitat": "Na tleh v gozdovih, zlasti pod bukvami, tudi pod hrasti, na evropski celini pa v smrekovih nasadih na nevtralnih ali kislih tleh. Je ektomikorizna in običajno raste posamič ali v majhnih, široko raztresenih skupinah, od junija do oktobra.",
+      "uses": "Odlična užitna goba z blagim, orehastim okusom in po kuhanju čvrsto konzistenco. Ker je veliko golobic težko določiti, nekatere pa so pekoče ali strupene, smemo jesti le zanesljivo določene, temeljito kuhane plodove.",
+      "confusion": "Russula cyanoxantha ima liličast, zelen ali siv klobuk ter mehke, upogljive, navidez mastne lističe, ki se ne drobijo tako zlahka. Russula heterophylla ima klobuk običajno zelen do olivno zelen. Russula emetica ima svetel, sijoč škrlatni klobuk in zelo pekoč okus. Russula xerampelina močno diši po ribah ali školjkah. Železove soli (FeSO4) lističe in bet te vrste hitro obarvajo lososovo ali rjasto rožnato; ta reakcija, gol nazobčan rob klobuka, beli lističi in trosni prah ter blagi okus pomagajo ločiti jo od podobnih vrst.",
+      "notes": "Površina lističev in beta se z gvajakovo tinkturo obarva tudi modro. Ti terenski testi so uporabni, ker je barva klobuka tako spremenljiva. Trosi so jajčasti, 6,4–8 × 5,3–5,8 µm, z bradavicami visokimi do 0,5 µm.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539"
+      ],
+      "label": "užitna golobica"
+    },
+    "sr": {
+      "description": "Ектомикоризна красница букових и храстових шума, на европском копну и у смрчевим засадима. Боја клобука веома је променљива, често као стара шунка: ружичастоокераста до винасто црвена или смеђеружичаста, понекад са слабим маслинастим или зеленкастим тоном, према ободу често блеђа. Зрели клобуци имају око 1 mm широк го, назубљен обод, где кожица не досеже до ивице па се одозго види бело месо и врхови листића. Листићи и отисак спора бели су, стручак је бео и чврст, прстена и овоја нема. Одређивање врста рода Russula често је тешко, зато треба узети у обзир више особина заједно.",
+      "cap": "5–10 cm у пречнику, најпре готово лоптаст, затим испупчен, понекад спљоштен са плитким удубљењем у средини. Површина је глатка и благо мат. Кожица се љушти отприлике до половине према средини, а на зрелим клобуцима стаје око 1 mm пре обода, тако да се врхови листића виде одозго.",
+      "hymenium": "Листићи причвршћени, бели до врло бледо крем, густи, уски и близу стручка виласто разгранати. Крти су, као и код других красница.",
+      "stipe": "3–10 cm висок и 1,5–2,5 cm дебео, бео, гладак и чврст, ваљкаст, понекад према основи благо сужен. Прстена и овоја нема.",
+      "flesh": "Чврсто и бело, на пресеку не мења боју. Укус је благ и орашаст, мирис није изражен.",
+      "sporePrint": "Бели.",
+      "habitat": "На земљи у шумама, посебно под буквама, такође под храстовима, а на европском копну у смрчевим засадима на неутралном или киселом земљишту. Ектомикоризна је и обично расте појединачно или у малим, широко распршеним групама, од јуна до октобра.",
+      "uses": "Изврсна јестива гљива благог, орашастог укуса и чврсте конзистенције после кувања. Пошто је многе краснице тешко одредити, а неке су љуте или отровне, треба јести само поуздано одређене, темељно куване плодна тела.",
+      "confusion": "Russula cyanoxantha има љубичаст, зелен или сив клобук и меке, гипке, наизглед масне листиће који се не мрве тако лако. Russula heterophylla има клобук обично зелен до маслинаст. Russula emetica има светао, сјајан скерлетни клобук и врло љут, оштар укус. Russula xerampelina јако мирише на рибу или шкољке. Гвожђевите соли (FeSO4) листиће и стручак ове врсте брзо обоје лососасто или рђасто ружичасто; та реакција, го назубљен обод клобука, бели листићи и отисак спора и благи укус помажу да се разликује од сличних врста.",
+      "notes": "Површина листића и стручка са гвајаковом тинктуром постаје и плава. Ти теренски тестови корисни су јер је боја клобука тако променљива. Споре су јајолике, 6,4–8 × 5,3–5,8 µm, са брадавицама високим до 0,5 µm.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En ektomykorrhizabildande kremla i bok- och ekskog, på det europeiska fastlandet också i granplanteringar. Hattfärgen är mycket omväxlande, ofta som gammal skinka: rosaockra till vinröd eller brunaktigt rosa, ibland med svagt oliv- eller grönaktiga toner, mot kanten ofta blekare. Mogna hattar har en ungefär 1 mm bred, bar-tandad kant där hattskinnet inte når fram och vitt kött och skivändarna syns uppifrån. Skivor och sporavtryck är vita, foten är vit och fast, ring och slida saknas. Artbestämning inom Russula är ofta svår, så flera karaktärer bör bedömas tillsammans.",
+      "cap": "5–10 cm bred, först nästan klotformad, sedan välvd och ibland tillplattad med en grund mittgrop. Ytan är slät och något matt. Hattskinnet går att dra av ungefär till hälften mot mitten, och på mogna hattar slutar det ungefär 1 mm före kanten så att skivändarna syns uppifrån.",
+      "hymenium": "Skivor vidfästa, vita till mycket blekt gräddfärgade, täta, smala och nära foten gaffelgrenade. De är spröda, som hos andra kremlor.",
+      "stipe": "3–10 cm hög och 1,5–2,5 cm tjock, vit, slät och fast, cylindrisk, mot basen ibland något avsmalnande. Ring och slida saknas.",
+      "flesh": "Fast och vit, utan färgförändring vid genomskärning. Smaken är mild och nötaktig, och det finns ingen särskild lukt.",
+      "sporePrint": "Vit.",
+      "habitat": "På marken i skog, särskilt under bok, också under ek, och på det europeiska fastlandet i granplanteringar på neutral eller sur jord. Den är ektomykorrhizabildande och växer vanligen enstaka eller i små, glest spridda grupper, från juni till oktober.",
+      "uses": "En utsökt matsvamp med mild, nötaktig smak och fast konsistens efter kokning. Eftersom många kremlor är svåra att bestämma och somliga är skarpa eller giftiga bör endast säkert bestämda, grundligt tillagade fruktkroppar ätas.",
+      "confusion": "Russula cyanoxantha har lila, grön eller grå hatt och mjuka, böjliga, något fettaktiga skivor som inte smular så lätt. Russula heterophylla är på hatten vanligen grön till olivfärgad. Russula emetica har en klart glänsande scharlakansröd hatt och mycket skarp, brännande smak. Russula xerampelina luktar starkt av fisk eller skaldjur. Järnsalter (FeSO4) färgar skivor och fot hos denna art snabbt laxrosa eller rostrosa; den reaktionen, den bar-tandade hattkanten, de vita skivorna och sporavtrycket samt den milda smaken hjälper att skilja den från liknande arter.",
+      "notes": "Skiv- och fotytan blir också blå med guajak-tinktur. Dessa fälttester är användbara eftersom hattfärgen är så omväxlande. Sporerna är äggformade, 6,4–8 × 5,3–5,8 µm, med vårtor upp till 0,5 µm höga.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://sv.wikipedia.org/wiki/Kantkremla"
+      ],
+      "label": "kantkremla"
+    },
+    "tr": {
+      "description": "Kayın ve meşe ormanlarının, Avrupa anakarasında ayrıca ladin plantasyonlarının ektomikorizal bir russulası. Şapka rengi çok değişkendir, çoğu kez eski pastırma gibi: pembemsi okradan şarap kırmızısına veya kahverengimsi pembeye kadar, bazen zayıf zeytin yeşili veya yeşilimsi tonlarla, kenara doğru çoğu kez daha soluk. Olgun şapkaların, derinin kenara ulaşmadığı ve üstten beyaz et ile lamel uçlarının göründüğü, yaklaşık 1 mm genişliğinde çıplak, dişli bir kenarı vardır. Lameller ve spor izi beyazdır, sap beyaz ve serttir, halka ve volva yoktur. Russula türlerinin teşhisi çoğu kez zordur, bu yüzden birkaç karakter birlikte ele alınmalıdır.",
+      "cap": "5–10 cm çapında, önce neredeyse küresel, sonra dışbükey ve bazen ortasında sığ bir çöküntüyle yassılaşmış. Yüzey düz ve hafif mat. Şapka derisi merkeze doğru yaklaşık yarıya kadar soyulur ve olgun şapkalarda kenardan yaklaşık 1 mm önce durur, böylece lamel uçları üstten görünür.",
+      "hymenium": "Lameller bağlı, beyazdan çok soluk krem rengine, sık, dar ve sapın yanında çatallı. Diğer russulalarda olduğu gibi kırılgandırlar.",
+      "stipe": "3–10 cm boyunda ve 1,5–2,5 cm kalınlığında, beyaz, düz ve sert, silindirik, tabana doğru bazen hafifçe daralır. Halka ve volva yoktur.",
+      "flesh": "Sert ve beyaz, kesildiğinde renk değiştirmez. Tad yavan ve fındıksıdır, belirgin bir koku yoktur.",
+      "sporePrint": "Beyaz.",
+      "habitat": "Orman toprağında, özellikle kayın altında, ayrıca meşe altında ve Avrupa anakarasında nötr veya asitli toprakta ladin plantasyonlarında. Ektomikorizaldır ve genellikle tek tek veya küçük, geniş aralıklı gruplar halinde, hazirandan ekime kadar büyür.",
+      "uses": "Yavan, fındıksı tadı ve pişirmeden sonra sıkı dokusu olan seçkin yenilebilir bir mantar. Birçok russulanın teşhisi zor olduğundan ve bazıları acı veya zehirli olduğundan, yalnızca güvenle teşhis edilmiş, iyice pişirilmiş örnekler yenmelidir.",
+      "confusion": "Russula cyanoxantha leylak, yeşil veya gri bir şapkaya ve o kadar kolay ufalanmayan yumuşak, esnek, biraz yağlı duyulan lamellere sahiptir. Russula heterophylla şapkada genellikle yeşilden zeytin yeşiline kadardır. Russula emetica parlak, ışıltılı kırmızı bir şapkaya ve çok acı, yakıcı bir tada sahiptir. Russula xerampelina güçlü biçimde balık veya kabuklu hayvan kokar. Demir tuzları (FeSO4) bu türün lamellerini ve sapını hızla somon pembesi veya pas pembesine boyar; bu tepkime, şapkanın çıplak dişli kenarı, beyaz lameller ve spor izi ile yavan tat, onu benzer türlerden ayırmaya yardım eder.",
+      "notes": "Lamel ve sap yüzeyi gayak tentürüyle de maviye döner. Bu arazi testleri yararlıdır, çünkü şapka rengi bu kadar değişkendir. Sporlar yumurtamsı, 6,4–8 × 5,3–5,8 µm, siğilleri en fazla 0,5 µm yüksekliğindedir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Ектомікоризна сироїжка букових і дубових лісів, а на континентальній Європі також ялинових насаджень. Забарвлення шапинки дуже мінливе і часто нагадує стару шинку: рожево-вохряне до винно-червоного або коричнювато-рожевого, іноді зі слабким оливковим чи зеленуватим відтінком, до краю часто блідіше. У зрілих шапинок є голий зубчастий край завширшки близько 1 mm, де шкірка не доходить до краю і зверху видно білу м’якоть і кінці пластинок. Пластинки і споровий порошок білі, ніжка біла й щільна, кільця і вольви немає. Визначення видів роду Russula часто складне, тому треба брати до уваги кілька ознак разом.",
+      "cap": "5–10 cm у діаметрі, спочатку майже куляста, потім опукла і іноді сплющена, з неглибоким центральним заглибленням. Поверхня гладка і злегка матова. Шкірка знімається приблизно до половини до центру, а у зрілих шапинок обривається приблизно за 1 mm до краю, тож кінці пластинок видно зверху.",
+      "hymenium": "Пластинки прирослі, білі до дуже блідо-кремових, густі, вузькі й біля ніжки вилчасто розгалужені. Вони ламкі, як і в інших сироїжок.",
+      "stipe": "3–10 cm заввишки і 1,5–2,5 cm завтовшки, біла, гладка й щільна, циліндрична, іноді трохи звужена до основи. Кільця і вольви немає.",
+      "flesh": "Щільна і біла, на розрізі кольору не змінює. Смак м’який, горіховий, характерного запаху немає.",
+      "sporePrint": "Білий.",
+      "habitat": "На ґрунті в лісах, особливо під буками, також під дубами, а на континентальній Європі в ялинових насадженнях на нейтральному або кислому ґрунті. Вид ектомікоризний і зазвичай росте поодинці або невеликими, широко розкиданими групами, з червня до жовтня.",
+      "uses": "Чудовий їстівний гриб із м’яким горіховим смаком і щільною консистенцією після варіння. Оскільки багато сироїжок важко визначити, а деякі їдкі або отруйні, слід їсти лише впевнено визначені, ретельно приготовані плодові тіла.",
+      "confusion": "У Russula cyanoxantha шапинка бузкова, зелена або сіра, а пластинки м’які, гнучкі, наче жирні, і не так легко кришаться. У Russula heterophylla шапинка зазвичай зелена до оливкової. У Russula emetica яскраво блискуча червона шапинка і дуже пекучий, їдкий смак. Russula xerampelina сильно пахне рибою або ракоподібними. Солі заліза (FeSO4) швидко забарвлюють пластинки і ніжку цього виду в лососево-рожевий або іржаво-рожевий колір; ця реакція, голий зубчастий край шапинки, білі пластинки і споровий порошок, а також м’який смак допомагають відрізнити його від подібних видів.",
+      "notes": "Поверхня пластинок і ніжки з гуаяковою настоянкою також синіє. Ці польові тести корисні, бо забарвлення шапинки так мінливе. Спори яйцеподібні, 6,4–8 × 5,3–5,8 µm, з бородавками заввишки до 0,5 µm.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539",
+        "https://uk.wikipedia.org/wiki/%D0%A1%D0%B8%D1%80%D0%BE%D1%97%D0%B6%D0%BA%D0%B0_%D1%97%D1%81%D1%82%D1%96%D0%B2%D0%BD%D0%B0"
+      ],
+      "label": "сироїжка їстівна"
+    },
+    "zh": {
+      "description": "山毛榉和栎林的外生菌根红菇，在欧洲大陆也见于云杉人工林。菌盖颜色变化很大，常如陈火腿：粉红赭色至酒红或褐粉色，有时带淡橄榄或绿色调，近边缘常较淡。成熟菌盖有宽约 1 mm 的裸露齿状边缘，表皮达不到边缘，从上可见白色菌肉和菌褶末端。菌褶和孢子印白色，菌柄白色而坚实，无菌环和菌托。Russula 种类鉴定往往困难，因此应综合多项特征。",
+      "cap": "直径 5–10 cm，起初近球形，后凸起，有时中央浅凹而变平。表面光滑、略呈无光泽。表皮可剥离至中部附近，成熟菌盖上在距边缘约 1 mm 处终止，因而从上可见菌褶末端。",
+      "hymenium": "菌褶近生，白色至极浅奶油色，密、窄，近菌柄处分叉。质脆，与其他红菇相同。",
+      "stipe": "高 3–10 cm，粗 1.5–2.5 cm，白色、光滑而坚实，圆柱形，有时向基部略变细。无菌环和菌托。",
+      "flesh": "坚实而白色，切开不变色。味道温和如坚果，无明显气味。",
+      "sporePrint": "白色。",
+      "habitat": "林地地上，尤其在山毛榉下，也在栎树下，欧洲大陆则在中性或酸性土壤的云杉人工林中。外生菌根性，通常单生或成小而疏散的群，六月至十月发生。",
+      "uses": "味道温和如坚果、烹后仍保持坚实质地的优质食用菌。由于许多红菇难以鉴定，有些辛辣或有毒，只应食用鉴定可靠并充分烹熟的子实体。",
+      "confusion": "Russula cyanoxantha 的菌盖呈淡紫、绿色或灰色，菌褶柔软、有弹性、略带油脂感，不易碎裂。Russula heterophylla 的菌盖通常为绿色至橄榄色。Russula emetica 有明亮光泽的鲜红菌盖和非常辛辣灼热的味道。Russula xerampelina 有强烈的鱼或甲壳类气味。铁盐 (FeSO4) 使本种的菌褶和菌柄迅速变成鲑粉色或锈粉色；这一反应、菌盖裸露的齿状边缘、白色菌褶和孢子印以及温和的味道有助于与近似种区分。",
+      "notes": "菌褶和菌柄表面用愈创木酊也会变蓝。这些野外试验很有用，因为菌盖颜色如此多变。孢子卵形，6.4–8 × 5.3–5.8 µm，疣高可达 0.5 µm。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551415/vernacularNames",
+        "https://www.inaturalist.org/taxon_names.json?taxon_id=352311",
+        "https://www.wikidata.org/wiki/Q851539"
+      ],
+      "label": "菱红菇"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Russula mitis",
+      "author": "Rea",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 276,
+  "citation": "Anteckn. Sver. Ätl. Svamp. : 51 (1836)"
+},
+{
+  "name": "Amanita vaginata",
+  "author": "(Bull.) Lam.",
+  "family": "Amanitaceae",
+  "genus": "Amanita",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "summary": [
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "brown"
+  ],
+  "capFrom": 5.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 10.0,
+  "stipeHeightTo": 15.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "bg": "сива мухоморка",
+    "cs": "muchomůrka pošvatá",
+    "de": "Grauer Scheidenstreifling",
+    "en": "grisette",
+    "es": "amanita enfundada",
+    "et": "rõngata kärbseseen",
+    "fi": "harmaakärpässieni",
+    "fr": "Amanite vaginée",
+    "hu": "szürke selyemgomba",
+    "ja": "ツルタケ",
+    "ko": "우산버섯",
+    "lt": "Bevainikė musmirė",
+    "lv": "Pelēkā makstsēne",
+    "nl": "Grijze slanke amaniet",
+    "no": "grå kamfluesopp",
+    "pl": "muchomor szarawy",
+    "ru": "Поплавок серый",
+    "sk": "muchotrávka pošvatá",
+    "sv": "grå kamskivling",
+    "uk": "Поплавок сірий",
+    "zh": "灰鹅膏"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "muchomůrka pochvatá",
+      "pošvatka pochvatá",
+      "pošvatka obecná",
+      "katmanka obecná"
+    ],
+    "da": [],
+    "de": [
+      "Grauer Streifling",
+      "Weißer Scheidenstreifling"
+    ],
+    "en": [],
+    "es": [
+      "cucumela"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Amanite engainée"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "Bežiedė musmirė"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "grå ringløs fluesopp"
+    ],
+    "pl": [
+      "muchomor mglejarka",
+      "muchomor pochwiasty"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Мухомор влагалищный"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "灰托鹅膏"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/amanita-vaginata.php",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=114685",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=114685",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=148746",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=168530",
+      "https://www.nahuby.sk/atlas-hub/Amanita-vaginata/muchotravka-posvata/muchomurka-posvata/ID295",
+      "https://botany.cz/cs/amanita-vaginata/",
+      "https://botany.cz/cs/amanita-battarrae/",
+      "https://fotonet.sk/atlas/fungi_huby/amanita-vaginata",
+      "https://api.gbif.org/v1/species/5240306",
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://api.gbif.org/v1/species/5240306/synonyms",
+      "https://www.catalogueoflife.org/data/taxon/5TYQY",
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://en.wikipedia.org/wiki/Amanita_vaginata",
+      "https://species.nbnatlas.org/species/NHMSYS0001474496"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q913459"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Amanita-vaginata/muchotravka-posvata/muchomurka-posvata/ID295",
+      "https://botany.cz/cs/amanita-vaginata/",
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://cs.wikipedia.org/wiki/Muchom%C5%AFrka_po%C5%A1vat%C3%A1"
+    ],
+    "da": [],
+    "de": [
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://de.wikipedia.org/wiki/Grauer_Scheidenstreifling"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://www.wikidata.org/wiki/Q913459"
+    ],
+    "et": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://et.wikipedia.org/wiki/R%C3%B5ngata_k%C3%A4rbseseen"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://fi.wikipedia.org/wiki/Harmaak%C3%A4rp%C3%A4ssieni"
+    ],
+    "fr": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://fr.wikipedia.org/wiki/Amanite_vagin%C3%A9e"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_selyemgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%AB%E3%82%BF%E3%82%B1"
+    ],
+    "ko": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://ko.wikipedia.org/wiki/%EC%9A%B0%EC%82%B0%EB%B2%84%EC%84%AF"
+    ],
+    "lt": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://lt.wikipedia.org/wiki/Bevainik%C4%97_musmir%C4%97"
+    ],
+    "lv": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://lv.wikipedia.org/wiki/Pel%C4%93k%C4%81_maksts%C4%93ne"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://nl.wikipedia.org/wiki/Grijze_slanke_amaniet"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5240306/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Muchomor_szarawy",
+      "https://www.wikidata.org/wiki/Q913459"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%BE%D0%BA_%D1%81%D0%B5%D1%80%D1%8B%D0%B9"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Amanita-vaginata/muchotravka-posvata/muchomurka-posvata/ID295",
+      "https://fotonet.sk/atlas/fungi_huby/amanita-vaginata"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/5240306/vernacularNames",
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://sv.wikipedia.org/wiki/Gr%C3%A5_kamskivling"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%BE%D0%BA_%D1%81%D1%96%D1%80%D0%B8%D0%B9"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q913459",
+      "https://api.gbif.org/v1/species/5240306/vernacularNames"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_1.webp",
+      "author": "Stu's Images",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/6/61/Amanita_vaginata%2C_Grisette%2C_UK.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_2.webp",
+      "author": "Jose Angel Urquia Goitia",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Amanita_vaginata_3.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/d/da/Amanita_vaginata_a1_%283%29.JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_4.webp",
+      "author": "Stu's Images",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/0/00/Amanita_vaginata%2C_Grisette%2C_Hertfordshire%2C_UK.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_5.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Amanita_vaginata_T65.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Amanita vaginata.jpeg (JPEG image data, 896×1200 RGB, Exif orientation 1, 216880 bytes, mtime 2026-12-01 06:48:43 CST). Copied via CopyToBox to plate/source/Amanita_vaginata.jpeg and plate/supplied_original.jpg. SHA-256 cb3cffb4c8d0757e82c7ce95a5ada6157f0dd068d67bcf8e98e1421adf2cd29d. No regeneration or repainting. A centred 48 px left-and-right trim on the official colour-weighted multiply clipped the typified Gemini signature (source ink typified 12 px from the right edge). The official multiply was therefore run on a typified 800×1200 pre-crop that removes 96 px from the left only, with official trim=0, so that the right edge and the signature are preserved (standing 96 px left-only rule). Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c). Anatomy accepted after the official 1600 multiply: a mature fruit body in leaf litter with a grey, umbonate, striate cap, a tall ringless stem and a white sack-like volva; a young egg-stage fruit body in a white volva; a longitudinal section with white flesh, free white gills, a hollow stem and a loose volva; an underside with crowded white gills and a ringless stem; and a stem base with a tall white sack-like volva. No ring, no bulbous base, no title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and fully legible in the lower right after the 96 px left-only fit. artScale 2.0 (2× upscale softness disclosed). paperPixelFraction 0.6478. clippedPixelFraction 6.536458333333333e-05. @1600 SHA-256 871a3de0961a8a58bf957826045444a6b2195b78e4c2e3a743158842b9f75f4c; @400 SHA-256 959b9b848d5c1111fc6f1b637441767164e4c6ed3f87991aa95d4d0f00f6cc00."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_1.webp",
+      "author": "Stu's Images",
+      "license": "CC BY-SA 3.0",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Amanita_vaginata%2C_Grisette%2C_UK.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_2.webp",
+      "author": "Jose Angel Urquia Goitia",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Amanita_vaginata_3.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_3.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Amanita_vaginata_a1_%283%29.JPG"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_4.webp",
+      "author": "Stu's Images",
+      "license": "CC BY-SA 3.0",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Amanita_vaginata%2C_Grisette%2C_Hertfordshire%2C_UK.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_vaginata/Amanita_vaginata_5.webp",
+      "author": "Jerzy Opioła",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Amanita_vaginata_T65.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر إكتوميكوريزي في الغابات النفضية والمختلطة، ينمو على التربة ويُسجَّل أيضًا تحت المخروطيات. يوجد في أنحاء أوروبا. بخلاف كثير من أنواع جنس Amanita الأخرى، لا توجد حلقة على الساق. القبعة رمادية فأرية إلى رمادية فولاذية أو رمادية بنية، عادة من دون بقع بيضاء للغشاء، مع سرة صغيرة وحافة مخددة بقوة. لفافة بيضاء كبيرة كيسية الشكل تغلف قاعدة الساق بشكل رخو. تشكل أمانيتات رمادية عديمة الحلقة معقدًا صعبًا، وقد فُصلت عدة أنواع أوروبية مشابهة، لذا فإن التعرف على هذا النوع في الحقل غالبًا ما يكون غير مؤكد.",
+      "cap": "القبعة من ٥ إلى ١٠ سم عرضًا. تبدأ بيضية ثم تتوسع حتى تصبح مسطحة، دائمًا مع سرة صغيرة مرتفعة. السطح أملس ولامع قليلًا، رمادي فأري إلى رمادي فولاذي أو رمادي بني، وعادة من دون بقايا بيضاء للغشاء. للحافة تخاديد شعاعية واضحة تمتد بعيدًا إلى الداخل من الطرف. اللحم تحت الجلد أبيض.",
+      "hymenium": "الصفائح بيضاء ومتزاحمة، وحرة أو متصلة بالساق اتصالًا خفيفًا فقط.",
+      "stipe": "الساق من ١٠ إلى ١٥ سم ارتفاعًا وسمكها من ١ إلى ١٫٥ سم، تضيق قليلًا نحو القمة، بيضاء أو مُلمَّعة قليلًا بلون القبعة، وتصبح مجوفة مع التقدم في العمر. لا توجد حلقة ولا ندبة حلقة. عند القاعدة لفافة بيضاء كبيرة غشائية كيسية الشكل تغلف بشكل رخو ساقًا غير منتفخة.",
+      "flesh": "اللحم أبيض ورقيق وهش، ولا يتغير لونه عند القطع. الرائحة والطعم غير مميزين.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ كروية وملساء، من ٨ إلى ١٢ µm قطرًا، وغير نشوية.",
+      "habitat": "تنمو فرادى أو في مجموعات صغيرة على التربة في الغابات النفضية والمختلطة، كنوع إكتوميكوريزي، من يونيو إلى أكتوبر. وتُسجَّل أيضًا في الغابات المخروطية.",
+      "uses": "تُدرج أحيانًا على أنها صالحة للأكل بعد طهو جيد، لكنها غير مرغوبة، واللحم رقيق وهش، وقد ورد أن العينات النيئة أو غير المطهوة بما يكفي تسبب تسممًا خفيفًا. ولأن هذا الجنس يشمل أنواعًا قاتلة، ولأن الأمانيتات عديمة الحلقة يسهل الخلط بينها وبين تلك الأنواع، لا ينبغي أكلها نيئة ولا ينبغي أكلها ما لم يكن التعرف مؤكدًا.",
+      "confusion": "يمكن الخلط بينها وبين النوع القاتل Amanita phalloides، الذي له قبعة زيتونية مخضرة وحلقة تشبه التنورة وقاعدة منتفخة داخل اللفافة. لـAmanita pantherina ثآليل بيضاء على القبعة وحلقة. لـAmanita fulva قبعة بنية برتقالية ولفافة قد تكون مرقطة بالصدأ. لـAmanita crocea قبعة صفراء برتقالية وصفائح كريمية. لـAmanita ceciliae ثآليل رمادية على القبعة وساق بنمط جلد الأفعى.",
+      "notes": "ما تزال الأنواع الرمادية عديمة الحلقة في هذه المجموعة قيد المراجعة، وكثيرًا ما استُخدم الاسم على نطاق واسع. ينبغي أن يستند التعرف في الحقل إلى القبعة الرمادية المخددة، والغياب التام للحلقة، واللفافة البيضاء الكبيرة الكيسية الشكل.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Ектомикоризна гъба на широколистни и смесени гори, която расте на почвата и е отбелязвана и под иглолистни. Среща се в цяла Европа. За разлика от много други видове от род Amanita, на пънчето няма пръстен. Гуглата е мишесива до стоманено сива или сивокафява, обикновено без бели петна от покривалото, с малко пъпче и силно набразден ръб. Голяма бяла торбовидна волва свободно обхваща основата на пънчето. Сивите мухоморки без пръстен образуват труден комплекс и няколко сходни европейски вида вече са отделени, затова определянето на този вид на терен често е несигурно.",
+      "cap": "Гуглата е 5–10 cm в диаметър. Отначало яйцевидна, след това се разтваря и става плоска, винаги с малко издигнато пъпче. Повърхността е гладка и леко лъскава, мишесива до стоманено сива или сивокафява, обикновено без бели остатъци от покривалото. Ръбът има ясни радиални бразди, които навлизат навътре далеч от края. Месото под кожицата е бяло.",
+      "hymenium": "Ламелите са бели, гъсти и свободни или само слабо прикрепени към пънчето.",
+      "stipe": "Пънчето е 10–15 cm високо и 1–1,5 cm дебело, леко стеснено към върха, бяло или слабо оцветено в цвета на гуглата и с възрастта кухо. Няма пръстен и няма следа от пръстен. В основата голяма, бяла, ципеста, торбовидна волва свободно обхваща пънче, което не е грудковидно.",
+      "flesh": "Месото е бяло, тънко и крехко и не променя цвета си при разрез. Мирисът и вкусът не са отличителни.",
+      "sporePrint": "Споровият прашец е бял. Спорите са сферични, гладки, 8–12 µm в диаметър и инамилоидни.",
+      "habitat": "Расте единично или на малки групи на почвата в широколистни и смесени гори като ектомикоризен вид от юни до октомври. Отбелязва се и в иглолистни гори.",
+      "uses": "Понякога се посочва като годна за ядене след щателно сготвяне, но не е ценена, месото е тънко и крехко, а сурови или недостатъчно сготвени плодни тела са съобщавани да причиняват леко отравяне. Понеже този род включва смъртоносни видове, а мухоморките без пръстен лесно се бъркат с тях, не трябва да се яде сурова и не трябва да се яде, ако определянето не е сигурно.",
+      "confusion": "Може да се сбърка със смъртоносния Amanita phalloides, който има зеленикавомаслинена гугла, пръстен като пола и грудковидна основа във волвата. Amanita pantherina има бели брадавици на гуглата и пръстен. Amanita fulva има оранжевокафява гугла и волва, която може да е ръждиво петниста. Amanita crocea има жълтооранжева гугла и кремави ламели. Amanita ceciliae има сиви брадавици на гуглата и пънче с рисунък на змийска кожа.",
+      "notes": "Сивите видове без пръстен в тази група все още се преразглеждат и името често е прилагано широко. Определянето на терен трябва да се опира на сивата набраздена гугла, пълната липса на пръстен и голямата бяла торбовидна волва.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459"
+      ],
+      "label": "сива мухоморка"
+    },
+    "cs": {
+      "description": "Ektomykorhizní houba listnatých a smíšených lesů, rostoucí na zemi a uváděná také pod jehličnany. Vyskytuje se v celé Evropě. Na rozdíl od mnoha jiných druhů rodu Amanita nemá na třeni prsten. Klobouk je myší šedý až ocelově šedý nebo šedohnědý, obvykle bez bílých zbytků plachetky, s malým hrbolem a silně rýhovaným okrajem. Velká bílá vakovitá pochva volně obaluje bázi třeně. Šedé muchomůrky bez prstenu tvoří obtížný komplex a několik podobných evropských druhů již bylo odděleno, takže určení tohoto druhu v terénu je často nejisté.",
+      "cap": "Klobouk má 5 až 10 cm v průměru. Nejprve je vejčitý a později se rozloží do plochy, vždy s malým vystouplým hrbolem. Povrch je hladký a mírně lesklý, myší šedý až ocelově šedý nebo šedohnědý, obvykle bez bílých zbytků plachetky. Okraj má zřetelné radiální rýhy, které zasahují hodně dovnitř od kraje. Dužnina pod pokožkou je bílá.",
+      "hymenium": "Lupeny jsou bílé, husté a volné nebo jen slabě připojené k třeni.",
+      "stipe": "Třeň je 10 až 15 cm vysoký a 1 až 1,5 cm tlustý, směrem k vrcholu se mírně zužuje, bílý nebo slabě zbarvený odstínem klobouku a ve stáří dutý. Nemá prsten ani stopu po prstenu. Na bázi velká, bílá, blanitá, vakovitá pochva volně obaluje třeň, který není hlízovitý.",
+      "flesh": "Dužnina je bílá, tenká a křehká a na řezu nemění barvu. Vůně a chuť nejsou výrazné.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou kulovité, hladké, 8 až 12 µm v průměru a inamyloidní.",
+      "habitat": "Roste jednotlivě nebo v malých skupinách na zemi v listnatých a smíšených lesích jako ektomykorhizní druh od června do října. Je uváděna také v jehličnatých lesích.",
+      "uses": "Někdy se uvádí jako jedlá po důkladné tepelné úpravě, ale není ceněná, dužnina je tenká a křehká a syrové nebo nedostatečně tepelně upravené plodnice prý mohou způsobit mírnou otravu. Protože tento rod zahrnuje smrtelně jedovaté druhy a muchomůrky bez prstenu se s nimi snadno zaměňují, neměla by se jíst syrová a neměla by se jíst, pokud není určení jisté.",
+      "confusion": "Lze ji zaměnit se smrtelně jedovatou Amanita phalloides, která má zelenoolivový klobouk, sukňovitý prsten a hlízovitou bázi uvnitř pochvy. Amanita pantherina má na klobouku bílé bradavky a prsten. Amanita fulva má oranžovohnědý klobouk a pochvu, která může být rezavě skvrnitá. Amanita crocea má žlutooranžový klobouk a krémové lupeny. Amanita ceciliae má na klobouku šedé bradavky a třeň s kresbou hadí kůže.",
+      "notes": "Šedé druhy bez prstenu v této skupině se stále revidují a jméno se často používalo volně. Určení v terénu by se mělo opírat o šedý rýhovaný klobouk, naprostou nepřítomnost prstenu a velkou bílou vakovitou pochvu.",
+      "names": [
+        "muchomůrka pochvatá",
+        "pošvatka pochvatá",
+        "pošvatka obecná",
+        "katmanka obecná"
+      ],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Amanita-vaginata/muchotravka-posvata/muchomurka-posvata/ID295",
+        "https://botany.cz/cs/amanita-vaginata/",
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://cs.wikipedia.org/wiki/Muchom%C5%AFrka_po%C5%A1vat%C3%A1"
+      ],
+      "label": "muchomůrka pošvatá"
+    },
+    "da": {
+      "description": "En ektomykorrhizadannende svamp i løv- og blandingsskov, som vokser på jorden og også angives under nåletræer. Den findes i hele Europa. I modsætning til mange andre arter i slægten Amanita har den ingen ring på stokken. Hatten er musegrå til stålgrå eller gråbrun, sædvanligvis uden hvide slørrester, med en lille pukkelspids og en stærkt furet rand. En stor hvid sækformet volva omslutter løst stokkens basis. Grå ringløse fluesvampe udgør et vanskeligt kompleks, og flere lignende europæiske arter er allerede udskilt, så feltbestemmelse af denne art ofte er usikker.",
+      "cap": "Hatten er 5 til 10 cm bred. Den begynder ægformet og breder sig senere til flad, altid med en lille hævet pukkelspids. Overfladen er glat og let skinnende, musegrå til stålgrå eller gråbrun, sædvanligvis uden hvide slørrester. Randen har tydelige radiale furer, der rækker langt ind fra kanten. Kødet under hattehuden er hvidt.",
+      "hymenium": "Lamellerne er hvide, tætte og frie eller kun let fæstnede til stokken.",
+      "stipe": "Stokken er 10 til 15 cm høj og 1 til 1,5 cm tyk, lidt tilspidset mod spidsen, hvid eller svagt tonet med hattens farve, og med alderen hul. Der er ingen ring og intet ringsår. Ved basis omslutter en stor, hvid, hindeagtig, sækformet volva løst en stok, der ikke er knoldet.",
+      "flesh": "Kødet er hvidt, tyndt og skrøbeligt og skifter ikke farve ved gennemskæring. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er kugleformede, glatte, 8 til 12 µm i diameter og inamyloide.",
+      "habitat": "Den vokser enkeltvis eller i små grupper på jorden i løv- og blandingsskov som ektomykorrhizadannende art fra juni til oktober. Den angives også i nåleskov.",
+      "uses": "Den opføres undertiden som spiselig efter grundig kogning, men den er ikke værdsat, kødet er tyndt og skrøbeligt, og rå eller utilstrækkeligt kogte frugtlegemer skal have forårsaget mild forgiftning. Fordi slægten rummer dødeligt giftige arter, og ringløse fluesvampe let forveksles med dem, bør den ikke spises rå og ikke spises, medmindre bestemmelsen er sikker.",
+      "confusion": "Den kan forveksles med den dødeligt giftige Amanita phalloides, som har en grønoliven hat, en nederdelslignende ring og en knoldet basis inde i volvaen. Amanita pantherina har hvide vorter på hatten og en ring. Amanita fulva har en orangebrun hat og en volva, der kan være rustplettet. Amanita crocea har en gulorange hat og cremefarvede lameller. Amanita ceciliae har grå vorter på hatten og en stok med slangehudsmønster.",
+      "notes": "Grå ringløse arter i denne gruppe revideres stadig, og navnet er ofte blevet brugt løst. Feltbestemmelse bør hvile på den grå furede hat, det fuldstændige fravær af en ring og den store hvide sækformede volva.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "de": {
+      "description": "Ein ektomykorrhizischer Pilz der Laub- und Mischwälder, der auf dem Boden wächst und auch unter Nadelbäumen angegeben wird. Er kommt in ganz Europa vor. Im Gegensatz zu vielen anderen Arten der Gattung Amanita hat er keinen Ring am Stiel. Der Hut ist mausgrau bis stahlgrau oder graubraun, gewöhnlich ohne weiße Hüllreste, mit einem kleinen Buckel und einem stark gerieften Rand. Eine große weiße, sackartige Volva umhüllt den Stielgrund locker. Graue ringlose Wulstlinge bilden einen schwierigen Komplex, und mehrere ähnliche europäische Arten sind bereits abgetrennt worden, daher ist die Bestimmung dieser Art im Gelände oft unsicher.",
+      "cap": "Der Hut ist 5 bis 10 cm breit. Er ist zuerst eiförmig und breitet sich später flach aus, stets mit einem kleinen erhabenen Buckel. Die Oberfläche ist glatt und leicht glänzend, mausgrau bis stahlgrau oder graubraun, gewöhnlich ohne weiße Hüllreste. Der Rand hat deutliche radiale Riefen, die weit vom Rand nach innen reichen. Das Fleisch unter der Huthaut ist weiß.",
+      "hymenium": "Die Lamellen sind weiß, gedrängt und frei oder nur leicht am Stiel angewachsen.",
+      "stipe": "Der Stiel ist 10 bis 15 cm hoch und 1 bis 1,5 cm dick, zur Spitze hin leicht verjüngt, weiß oder schwach mit der Hutfarbe getönt und im Alter hohl. Es gibt keinen Ring und keine Ringnarbe. An der Basis umhüllt eine große, weiße, häutige, sackartige Volva locker einen Stiel, der nicht knollig ist.",
+      "flesh": "Das Fleisch ist weiß, dünn und zerbrechlich und verändert beim Anschneiden die Farbe nicht. Geruch und Geschmack sind nicht auffällig.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind kugelig, glatt, 8 bis 12 µm im Durchmesser und inamyloid.",
+      "habitat": "Er wächst einzeln oder in kleinen Gruppen auf dem Boden in Laub- und Mischwäldern als ektomykorrhizische Art von Juni bis Oktober. Er wird auch in Nadelwäldern angegeben.",
+      "uses": "Er wird bisweilen nach gründlichem Kochen als essbar geführt, ist aber nicht geschätzt, das Fleisch ist dünn und zerbrechlich, und rohe oder ungenügend gegarte Fruchtkörper sollen leichte Vergiftungen verursacht haben. Weil diese Gattung tödliche Arten enthält und ringlose Wulstlinge leicht mit ihnen verwechselt werden, sollte er nicht roh gegessen werden und nicht gegessen werden, wenn die Bestimmung nicht sicher ist.",
+      "confusion": "Er kann mit dem tödlichen Amanita phalloides verwechselt werden, der einen grünoliven Hut, einen rockartigen Ring und eine knollige Basis in der Volva hat. Amanita pantherina hat weiße Warzen auf dem Hut und einen Ring. Amanita fulva hat einen orangebraunen Hut und eine Volva, die rostfleckig sein kann. Amanita crocea hat einen gelborangen Hut und cremefarbene Lamellen. Amanita ceciliae hat graue Warzen auf dem Hut und einen Stiel mit Schlangenhautmuster.",
+      "notes": "Graue ringlose Arten in dieser Gruppe werden noch revidiert, und der Name wurde oft weit gefasst verwendet. Die Bestimmung im Gelände sollte sich auf den grauen gerieften Hut, das völlige Fehlen eines Rings und die große weiße sackartige Volva stützen.",
+      "names": [
+        "Grauer Streifling",
+        "Weißer Scheidenstreifling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://de.wikipedia.org/wiki/Grauer_Scheidenstreifling"
+      ],
+      "label": "Grauer Scheidenstreifling"
+    },
+    "en": {
+      "description": "An ectomycorrhizal fungus of deciduous and mixed woodland, growing on the ground, and also recorded under conifers. It is found across Europe. Unlike many other Amanita species, it has no ring on the stem. The cap is mouse-grey to steel-grey or grey-brown, usually without white veil patches, with a small umbo and a strongly striate margin. A large white sack-like volva loosely sheathes the stem base. Grey ringless amanitas form a difficult complex, and several similar European species have been separated, so field identification of this species is often uncertain.",
+      "cap": "The cap is 5 to 10 cm across. It starts egg-shaped and expands until it is flat, always with a small raised umbo. The surface is smooth and slightly shiny, mouse-grey to steel-grey or grey-brown, and usually without white veil remnants. The margin has clear radial striations reaching well in from the edge. The flesh under the skin is white.",
+      "hymenium": "The gills are white, crowded, and free or only slightly attached to the stem.",
+      "stipe": "The stem is 10 to 15 cm tall and 1 to 1.5 cm thick, tapering slightly toward the apex, white or faintly tinged with the cap colour, and becoming hollow with age. There is no ring and no ring scar. At the base a large, white, membranous, sack-like volva loosely sheathes a stem that is not bulbous.",
+      "flesh": "The flesh is white, thin and fragile, and does not change colour when cut. The smell and taste are not distinctive.",
+      "sporePrint": "The spore print is white. The spores are spherical, smooth, 8 to 12 µm across, and inamyloid.",
+      "habitat": "It grows singly or in small groups on the ground in deciduous and mixed woodland, as an ectomycorrhizal species, from June to October. It is also recorded in coniferous woodland.",
+      "uses": "It is sometimes listed as edible after thorough cooking, but it is not prized, the flesh is thin and fragile, and raw or undercooked specimens have been reported to cause mild poisoning. Because this genus includes deadly species, and ringless amanitas are easy to confuse with them, it should not be eaten raw and should not be eaten unless the identification is certain.",
+      "confusion": "It can be confused with the deadly Amanita phalloides, which has a greenish-olive cap, a skirt-like ring, and a bulbous base inside the volva. Amanita pantherina has white warts on the cap and a ring. Amanita fulva has an orange-brown cap and a volva that may be rust-spotted. Amanita crocea has a yellow-orange cap and cream gills. Amanita ceciliae has grey warts on the cap and a snakeskin-patterned stem.",
+      "notes": "Grey ringless species in this group are still being revised, and the name has often been applied loosely. Field identification should rest on the grey striate cap, the complete absence of a ring, and the large white sack-like volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/amanita-vaginata.php",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=114685",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=114685",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=148746",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=168530",
+        "https://www.nahuby.sk/atlas-hub/Amanita-vaginata/muchotravka-posvata/muchomurka-posvata/ID295",
+        "https://botany.cz/cs/amanita-vaginata/",
+        "https://botany.cz/cs/amanita-battarrae/",
+        "https://fotonet.sk/atlas/fungi_huby/amanita-vaginata",
+        "https://api.gbif.org/v1/species/5240306",
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://api.gbif.org/v1/species/5240306/synonyms",
+        "https://www.catalogueoflife.org/data/taxon/5TYQY",
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://en.wikipedia.org/wiki/Amanita_vaginata",
+        "https://species.nbnatlas.org/species/NHMSYS0001474496"
+      ],
+      "label": "grisette"
+    },
+    "es": {
+      "description": "Un hongo ectomicorrícico de bosques caducifolios y mixtos, que crece en el suelo y también se cita bajo coníferas. Se encuentra en toda Europa. A diferencia de muchas otras especies del género Amanita, no tiene anillo en el pie. El sombrero es gris ratón a gris acero o pardo grisáceo, habitualmente sin placas blancas del velo, con un pequeño umbón y un margen fuertemente estriado. Una gran volva blanca en forma de saco envuelve de modo holgado la base del pie. Las amanitas grises sin anillo forman un complejo difícil, y ya se han separado varias especies europeas similares, de modo que la identificación de esta especie en el campo es a menudo incierta.",
+      "cap": "El sombrero mide 5 a 10 cm de diámetro. Empieza ovoide y luego se extiende hasta quedar plano, siempre con un pequeño umbón elevado. La superficie es lisa y ligeramente brillante, gris ratón a gris acero o pardo grisáceo, habitualmente sin restos blancos del velo. El margen tiene estrías radiales claras que llegan muy adentro desde el borde. La carne bajo la cutícula es blanca.",
+      "hymenium": "Las láminas son blancas, apretadas, y libres o solo ligeramente unidas al pie.",
+      "stipe": "El pie mide 10 a 15 cm de alto y 1 a 1,5 cm de grosor, algo atenuado hacia el ápice, blanco o débilmente teñido del color del sombrero, y se vuelve hueco con la edad. No hay anillo ni cicatriz de anillo. En la base, una gran volva blanca, membranosa, en forma de saco, envuelve de modo holgado un pie que no es bulboso.",
+      "flesh": "La carne es blanca, delgada y frágil, y no cambia de color al cortarla. El olor y el sabor no son distintivos.",
+      "sporePrint": "La esporada es blanca. Las esporas son esféricas, lisas, de 8 a 12 µm de diámetro, e inamiloides.",
+      "habitat": "Crece aislado o en grupos pequeños en el suelo en bosques caducifolios y mixtos, como especie ectomicorrícica, de junio a octubre. También se cita en bosques de coníferas.",
+      "uses": "A veces se indica como comestible tras una cocción cuidadosa, pero no es apreciado, la carne es delgada y frágil, y los ejemplares crudos o poco cocidos habrían causado una intoxicación leve. Como este género incluye especies mortales, y las amanitas sin anillo se confunden fácilmente con ellas, no debe comerse crudo y no debe comerse si la identificación no es segura.",
+      "confusion": "Puede confundirse con la especie mortal Amanita phalloides, que tiene un sombrero verdoso oliváceo, un anillo en falda y una base bulbosa dentro de la volva. Amanita pantherina tiene verrugas blancas en el sombrero y un anillo. Amanita fulva tiene un sombrero pardo anaranjado y una volva que puede estar manchada de óxido. Amanita crocea tiene un sombrero amarillo anaranjado y láminas crema. Amanita ceciliae tiene verrugas grises en el sombrero y un pie con dibujo de piel de serpiente.",
+      "notes": "Las especies grises sin anillo de este grupo siguen en revisión, y el nombre se ha aplicado a menudo de modo amplio. La identificación en el campo debe basarse en el sombrero gris estriado, la ausencia completa de anillo y la gran volva blanca en forma de saco.",
+      "names": [
+        "cucumela"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://www.wikidata.org/wiki/Q913459"
+      ],
+      "label": "amanita enfundada"
+    },
+    "et": {
+      "description": "Ektomükoriisne seen leht- ja segametsades, kasvab maapinnal ja on märgitud ka okaspuude all. Ta esineb kogu Euroopas. Erinevalt paljudest teistest Amanita perekonna liikidest ei ole tal varrel rõngast. Kübar on hiirehall kuni terasehall või hallikaspruun, tavaliselt ilma valgete loori jääkideta, väikese kühmuga ja tugevalt vöödilise servaga. Suur valge kotjas volva ümbritseb varre alust lõdvalt. Hallid rõngata kärbseseened moodustavad keerulise kompleksi ja mitu sarnast Euroopa liiki on juba eraldatud, nii et selle liigi määramine looduses on sageli ebakindel.",
+      "cap": "Kübar on 5 kuni 10 cm lai. Ta on alguses munajas ja laieneb hiljem lamedaks, alati väikese kõrgendatud kühmuga. Pind on sile ja veidi läikiv, hiirehall kuni terasehall või hallikaspruun, tavaliselt ilma valgete loori jääkideta. Serval on selged radiaalsed vood, mis ulatuvad servast kaugele sissepoole. Liha kübaranaha all on valge.",
+      "hymenium": "Eoslehekesed on valged, tihedad ja vabad või ainult kergelt varre külge kinnitunud.",
+      "stipe": "Vars on 10 kuni 15 cm kõrge ja 1 kuni 1,5 cm paks, tipu suunas veidi ahenev, valge või nõrgalt kübara värvi tooniga ning vananedes õõnes. Rõngast ega rõnga armi ei ole. Alusel ümbritseb suur, valge, kilejas, kotjas volva lõdvalt vart, mis ei ole muguljas.",
+      "flesh": "Liha on valge, õhuke ja rabe ning lõikamisel värvi ei muuda. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Eospulber on valge. Eosed on kerajad, siledad, 8 kuni 12 µm läbimõõduga ja inamüloidsed.",
+      "habitat": "Ta kasvab üksikult või väikeste rühmadena maapinnal leht- ja segametsades ektomükoriisse liigina juunist oktoobrini. Teda märgitakse ka okasmetsades.",
+      "uses": "Teda nimetatakse mõnikord söödavaks pärast põhjalikku keetmist, kuid teda ei peeta väärtuslikuks, liha on õhuke ja rabe ning toored või puudulikult keedetud viljakehad olevat põhjustanud kerget mürgistust. Kuna sellesse perekonda kuuluvad surmavalt mürgised liigid ja rõngata kärbseseeni on nendega kerge segi ajada, ei tohi teda süüa toorelt ega süüa, kui määrang ei ole kindel.",
+      "confusion": "Teda võib segi ajada surmavalt mürgise liigiga Amanita phalloides, millel on rohekasoliivjas kübar, seelikutaoline rõngas ja muguljas alus volva sees. Amanita pantherina on kübaral valged näsad ja rõngas. Amanita fulva on oranžikaspruun kübar ja volva, millel võib olla roosteplekke. Amanita crocea on kollakasoranž kübar ja kreemjad eoslehekesed. Amanita ceciliae on kübaral hallid näsad ja maonahamustriga vars.",
+      "notes": "Selle rühma hallid rõngata liigid on endiselt revisjonis ja nime on sageli kasutatud avaralt. Määramine looduses peaks tuginema hallile vöödilisele kübarale, rõnga täielikule puudumisele ja suurele valgele kotjale volvale.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://et.wikipedia.org/wiki/R%C3%B5ngata_k%C3%A4rbseseen"
+      ],
+      "label": "rõngata kärbseseen"
+    },
+    "fa": {
+      "description": "قارچ اکتومیکوریز جنگل‌های خزان‌دار و آمیخته، که روی خاک می‌روید و زیر مخروطیان نیز ثبت شده است. در سراسر اروپا یافت می‌شود. برخلاف بسیاری از گونه‌های دیگر سرده Amanita، روی ساقه حلقه ندارد. کلاهک موشی‌خاکستری تا فولادی‌خاکستری یا خاکستری‌قهوه‌ای است، معمولاً بدون لکه‌های سفید پوشش، با یک برآمدگی کوچک و حاشیه‌ای به‌شدت شیاردار. ولوای سفید بزرگ کیسه‌مانند، پایه ساقه را به‌طور شل می‌پوشاند. Amanitaهای خاکستری بی‌حلقه مجموعه‌ای دشوار می‌سازند و چند گونه اروپایی مشابه از هم جدا شده‌اند، بنابراین شناسایی این گونه در طبیعت اغلب نامطمئن است.",
+      "cap": "کلاهک از ۵ تا ۱۰ سانتی‌متر پهنا دارد. ابتدا تخم‌مرغی است و سپس گسترده می‌شود تا تخت گردد، همواره با یک برآمدگی کوچک برآمده. سطح صاف و اندکی براق است، موشی‌خاکستری تا فولادی‌خاکستری یا خاکستری‌قهوه‌ای، و معمولاً بدون بقایای سفید پوشش. حاشیه شیارهای شعاعی آشکاری دارد که از لبه به خوبی به درون می‌رسند. گوشت زیر پوست سفید است.",
+      "hymenium": "تیغه‌ها سفید، متراکم، و آزاد یا تنها اندکی به ساقه پیوسته‌اند.",
+      "stipe": "ساقه از ۱۰ تا ۱۵ سانتی‌متر بلندا و از ۱ تا ۱٫۵ سانتی‌متر ستبرا دارد، به سوی راس اندکی باریک می‌شود، سفید است یا اندکی به رنگ کلاهک تیره شده و با افزایش سن توخالی می‌شود. حلقه و اثر حلقه وجود ندارد. در پایه، ولوای سفید بزرگ، غشایی و کیسه‌مانند، ساقه‌ای را که پیازدار نیست به‌طور شل می‌پوشاند.",
+      "flesh": "گوشت سفید، نازک و شکننده است و هنگام برش رنگ عوض نمی‌کند. بو و مزه مشخص نیست.",
+      "sporePrint": "نقش هاگ سفید است. هاگ‌ها کروی، صاف، از ۸ تا ۱۲ µm قطر، و ناآمیلوئیدی هستند.",
+      "habitat": "به‌تنهایی یا در گروه‌های کوچک روی خاک در جنگل‌های خزان‌دار و آمیخته، به عنوان گونه‌ای اکتومیکوریز، از ژوئن تا اکتبر می‌روید. در جنگل‌های مخروطی نیز ثبت شده است.",
+      "uses": "گاهی پس از پخت کامل خوراکی دانسته می‌شود، اما ارجمند نیست، گوشت نازک و شکننده است، و گزارش شده که نمونه‌های خام یا کم‌پخته مسمومیت خفیف پدید آورده‌اند. چون این سرده گونه‌های مرگبار دارد و Amanitaهای بی‌حلقه به آسانی با آنها اشتباه می‌شوند، نباید خام خورده شود و نباید خورده شود مگر آنکه شناسایی قطعی باشد.",
+      "confusion": "ممکن است با گونه مرگبار Amanita phalloides اشتباه شود که کلاهکی زیتونی مایل به سبز، حلقه‌ای دامان‌مانند و پایه‌ای پیازدار درون ولوا دارد. Amanita pantherina روی کلاهک زگیل‌های سفید و حلقه دارد. Amanita fulva کلاهکی نارنجی‌قهوه‌ای و ولوایی دارد که ممکن است لکه‌های زنگ داشته باشد. Amanita crocea کلاهکی زرد‌نارنجی و تیغه‌های کرم‌رنگ دارد. Amanita ceciliae روی کلاهک زگیل‌های خاکستری و ساقه‌ای با نقش پوست مار دارد.",
+      "notes": "گونه‌های خاکستری بی‌حلقه در این گروه هنوز بازنگری می‌شوند و نام اغلب به معنای گسترده به کار رفته است. شناسایی در طبیعت باید بر کلاهک خاکستری شیاردار، نبود کامل حلقه، و ولوای سفید بزرگ کیسه‌مانند استوار باشد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Ektomykorritsainen sieni lehti- ja sekametsissä, kasvaa maassa ja mainitaan myös havupuiden alta. Sitä tavataan koko Euroopassa. Toisin kuin monilla muilla Amanita-suvun lajeilla, sillä ei ole rengasta varressa. Lakki on hiirenharmaa tai teräksenharmaa taikka harmaanruskea, yleensä ilman valkoisia suojusjäänteitä, jossa on pieni keskusnystyrä ja voimakkaasti uurteinen reuna. Suuri valkoinen säkkimäinen tuppi ympäröi varren tyven löyhästi. Harmaat rengattomat kärpässienet muodostavat vaikean kompleksin, ja useita samankaltaisia eurooppalaisia lajeja on jo erotettu, joten tämän lajin maastotunnistus on usein epävarmaa.",
+      "cap": "Lakki on 5–10 cm leveä. Se on aluksi munamainen ja later levenee tasaiseksi, aina pienellä kohoumalla. Pinta on sileä ja hieman kiiltävä, hiirenharmaa tai teräksenharmaa taikka harmaanruskea, yleensä ilman valkoisia suojusjäänteitä. Reunassa on selviä säteittäisiä uurteita, jotka ulottuvat pitkälle reunasta sisään. Malto lakin nahan alla on valkoista.",
+      "hymenium": "Heltat ovat valkoiset, tiheät ja vapaat tai vain hieman varteen liittyvät.",
+      "stipe": "Varsi on 10–15 cm korkea ja 1–1,5 cm paksu, kärkeä kohti hieman kapeneva, valkoinen tai heikosti lakin värinen, ja vanhemmiten ontto. Renkasta ja renkaan arpea ei ole. Tyvellä suuri, valkoinen, kalvomainen, säkkimäinen tuppi ympäröi löyhästi vartta, joka ei ole mukulamainen.",
+      "flesh": "Malto on valkoista, ohutta ja haurasta eikä muuta väriä leikattaessa. Haju ja maku eivät ole erottuvia.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat pallomaisia, sileitä, 8–12 µm läpimitaltaan ja inamyloidisia.",
+      "habitat": "Se kasvaa yksittäin tai pieninä ryhminä maassa lehti- ja sekametsissä ektomykorritsaisena lajina kesäkuusta lokakuuhun. Sitä mainitaan myös havumetsissä.",
+      "uses": "Se mainitaan joskus syötäväksi perusteellisen keittämisen jälkeen, mutta sitä ei arvosteta, malto on ohutta ja haurasta, ja raakojen tai puutteellisesti kypsennettyjen itiöemien on kerrottu aiheuttaneen lievän myrkytyksen. Koska sukuun kuuluu tappavan myrkyllisiä lajeja ja rengattomat kärpässienet sekoittuvat niihin helposti, sitä ei pidä syödä raakana eikä syödä, ellei määritys ole varma.",
+      "confusion": "Sen voi sekoittaa tappavan myrkylliseen Amanita phalloides -lajiin, jolla on vihertävänoliivinen lakki, hameenomainen rengas ja mukulamainen tyvi tupun sisällä. Amanita pantherina -lajilla on valkoisia nystyjä lakissa ja rengas. Amanita fulva -lajilla on oranssinruskea lakki ja tuppi, jossa voi olla ruosteläikkiä. Amanita crocea -lajilla on keltanoranssi lakki ja kermanväriset heltat. Amanita ceciliae -lajilla on harmaita nystyjä lakissa ja käärmeenahkakuvioinen varsi.",
+      "notes": "Tämän ryhmän harmaita rengattomia lajeja tarkistetaan yhä, ja nimeä on usein käytetty väljästi. Maastotunnistuksen tulisi nojata harmaaseen uurteiseen lakkiin, renkaan täydelliseen puuttumiseen ja suureen valkoiseen säkkimäiseen tuppeen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://fi.wikipedia.org/wiki/Harmaak%C3%A4rp%C3%A4ssieni"
+      ],
+      "label": "harmaakärpässieni"
+    },
+    "fr": {
+      "description": "Un champignon ectomycorhizien des bois feuillus et mixtes, poussant sur le sol et aussi signalé sous les conifères. Il se rencontre dans toute l'Europe. Contrairement à beaucoup d'autres espèces du genre Amanita, il n'a pas d'anneau sur le pied. Le chapeau est gris souris à gris acier ou gris-brun, habituellement sans plaques blanches du voile, avec un petit umbo et une marge fortement striée. Une grande volve blanche en sac entoure lâchement la base du pied. Les amanites grises sans anneau forment un complexe difficile, et plusieurs espèces européennes voisines ont déjà été séparées, si bien que l'identification de cette espèce sur le terrain est souvent incertaine.",
+      "cap": "Le chapeau mesure 5 à 10 cm de diamètre. Il est d'abord ovoïde puis s'étale jusqu'à devenir plan, toujours avec un petit umbo saillant. La surface est lisse et légèrement luisante, gris souris à gris acier ou gris-brun, habituellement sans restes blancs du voile. La marge porte des stries radiales nettes qui s'avancent loin depuis le bord. La chair sous la cuticule est blanche.",
+      "hymenium": "Les lames sont blanches, serrées, et libres ou seulement légèrement attachées au pied.",
+      "stipe": "Le pied mesure 10 à 15 cm de haut et 1 à 1,5 cm d'épaisseur, légèrement atténué vers le sommet, blanc ou faiblement teinté de la couleur du chapeau, et devenant creux avec l'âge. Il n'y a ni anneau ni cicatrice d'anneau. À la base, une grande volve blanche, membraneuse, en forme de sac, entoure lâchement un pied qui n'est pas bulbeux.",
+      "flesh": "La chair est blanche, mince et fragile, et ne change pas de couleur à la coupe. L'odeur et la saveur ne sont pas distinctives.",
+      "sporePrint": "La sporée est blanche. Les spores sont sphériques, lisses, de 8 à 12 µm de diamètre, et inamyloïdes.",
+      "habitat": "Il pousse isolément ou en petits groupes sur le sol dans les bois feuillus et mixtes, en tant qu'espèce ectomycorhizienne, de juin à octobre. Il est aussi signalé dans les bois de conifères.",
+      "uses": "Il est parfois donné comme comestible après une cuisson soigneuse, mais il n'est pas recherché, la chair est mince et fragile, et des spécimens crus ou insuffisamment cuits auraient causé une intoxication légère. Parce que ce genre comprend des espèces mortelles, et que les amanites sans anneau se confondent facilement avec elles, il ne faut pas le manger cru et il ne faut pas le manger si l'identification n'est pas certaine.",
+      "confusion": "On peut le confondre avec l'espèce mortelle Amanita phalloides, qui a un chapeau vert-olive, un anneau en jupe et une base bulbeuse dans la volve. Amanita pantherina a des verrues blanches sur le chapeau et un anneau. Amanita fulva a un chapeau orange-brun et une volve qui peut être tachetée de rouille. Amanita crocea a un chapeau jaune-orange et des lames crème. Amanita ceciliae a des verrues grises sur le chapeau et un pied à motif de peau de serpent.",
+      "notes": "Les espèces grises sans anneau de ce groupe sont encore en cours de révision, et le nom a souvent été employé de façon large. L'identification sur le terrain doit reposer sur le chapeau gris strié, l'absence complète d'anneau et la grande volve blanche en sac.",
+      "names": [
+        "Amanite engainée"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://fr.wikipedia.org/wiki/Amanite_vagin%C3%A9e"
+      ],
+      "label": "Amanite vaginée"
+    },
+    "he": {
+      "description": "פטרייה אקטומיקוריזית של יערות נשירים ומעורבים, הגדלה על הקרקע ומתועדת גם תחת מחטניים. היא מצויה ברחבי אירופה. שלא כמו מינים רבים אחרים בסוג Amanita, אין על הרגל טבעת. הכובע אפור-עכבר עד אפור-פלדה או אפור-חום, בדרך כלל בלי כתמי יריעה לבנים, עם פטמה קטנה ושוליים מפוספסים מאוד. וולווה לבנה גדולה דמוית שק עוטפת ברפיון את בסיס הרגל. האמניות האפורות חסרות הטבעת יוצרות מכלול קשה, וכמה מינים אירופיים דומים כבר הופרדו, ולכן זיהוי המין הזה בשטח הוא לעיתים קרובות לא ודאי.",
+      "cap": "הכובע הוא 5–10 ס\"מ בקוטר. הוא מתחיל דמוי ביצה ואחר כך מתרחב עד שהוא שטוח, תמיד עם פטמה קטנה בולטת. המשטח חלק ומבריק מעט, אפור-עכבר עד אפור-פלדה או אפור-חום, ובדרך כלל בלי שיירי יריעה לבנים. בשוליים יש פסי רדיאליים ברורים החודרים היטב מהשפה פנימה. הבשר שמתחת לקרום לבן.",
+      "hymenium": "הדפים לבנים, צפופים, וחופשיים או מחוברים לרגל רק במעט.",
+      "stipe": "הרגל גבוהה 10–15 ס\"מ ועבה 1–1.5 ס\"מ, הולכת וצרה מעט לכיוון הקודקוד, לבנה או בעלת גוון קל של צבע הכובע, ומתרוקנת עם הגיל. אין טבעת ואין צלקת טבעת. בבסיס וולווה לבנה גדולה, קרומית, דמוית שק, עוטפת ברפיון רגל שאינה בעלת פקעת.",
+      "flesh": "הבשר לבן, דק ושביר, ואינו משנה צבע בחיתוך. הריח והטעם אינם אופייניים.",
+      "sporePrint": "הדפס הנבגים לבן. הנבגים כדוריים, חלקים, 8–12 µm בקוטר, ואינם עמילואידיים.",
+      "habitat": "היא גדלה ביחידות או בקבוצות קטנות על הקרקע ביערות נשירים ומעורבים, כמין אקטומיקוריזי, מיוני עד אוקטובר. היא מתועדת גם ביערות מחטניים.",
+      "uses": "לעיתים היא רשומה כראויה למאכל לאחר בישול יסודי, אך היא אינה מוערכת, הבשר דק ושביר, ודווח כי פריטים חיים או שלא בושלו דיים גרמו להרעלה קלה. משום שבסוג זה יש מינים קטלניים, ואמניות חסרות טבעת קל לבלבל איתם, אין לאכול אותה חיה ואין לאכול אותה אלא אם הזיהוי ודאי.",
+      "confusion": "אפשר לבלבל אותה עם המין הקטלני Amanita phalloides, שלו כובע ירוק-זית, טבעת דמוית חצאית ובסיס בעל פקעת בתוך הוולווה. ל-Amanita pantherina יש יבלות לבנות על הכובע וטבעת. ל-Amanita fulva יש כובע חום-כתום ווולווה שעשויה להיות מוכתמת בחלודה. ל-Amanita crocea יש כובע צהוב-כתום ודפים בצבע קרם. ל-Amanita ceciliae יש יבלות אפורות על הכובע ורגל עם דוגמת עור נחש.",
+      "notes": "המינים האפורים חסרי הטבעת בקבוצה זו עדיין מתוקנים, והשם יושם לעיתים קרובות באופן רחב. הזיהוי בשטח צריך להתבסס על הכובע האפור המפוספס, על היעדר מוחלט של טבעת ועל הוולווה הלבנה הגדולה דמוית השק.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "पर्णपाती और मिश्रित वन का एक एक्टोमाइकोराइज़ल कवक, जो भूमि पर उगता है और शंकुधारी वृक्षों के नीचे भी दर्ज किया गया है। यह पूरे यूरोप में पाया जाता है। कई अन्य Amanita जातियों के विपरीत, डंठल पर वलय नहीं होता। टोपी चूहे-जैसी धूसर से इस्पात-धूसर या धूसर-भूरी होती है, प्रायः बिना सफेद आवरण धब्बों के, एक छोटे उभार और तीव्र रूप से रेखांकित किनारे के साथ। एक बड़ी सफेद थैले जैसी वोल्वा डंठल के आधार को ढीले रूप से ढकती है। बिना वलय वाली धूसर अमानिटाएँ एक कठिन समूह बनाती हैं, और कई समान यूरोपीय जातियाँ पहले ही अलग की जा चुकी हैं, इसलिए मैदान में इस जाति की पहचान अक्सर अनिश्चित रहती है।",
+      "cap": "टोपी 5 से 10 cm चौड़ी होती है। यह अंडाकार शुरू होती है और फिर फैलकर चपटी हो जाती है, सदा एक छोटे उठे उभार के साथ। सतह चिकनी और थोड़ी चमकदार होती है, चूहे-जैसी धूसर से इस्पात-धूसर या धूसर-भूरी, और प्रायः बिना सफेद आवरण अवशेषों के। किनारे पर स्पष्ट अरीय रेखाएँ होती हैं जो किनारे से काफी भीतर तक पहुँचती हैं। त्वचा के नीचे का गूदा सफेद होता है।",
+      "hymenium": "गिल्स सफेद, घनी, और स्वतंत्र या डंठल से केवल हल्की जुड़ी होती हैं।",
+      "stipe": "डंठल 10 से 15 cm ऊँचा और 1 से 1.5 cm मोटा होता है, शीर्ष की ओर थोड़ा पतला, सफेद या टोपी के रंग से हल्का रंजित, और उम्र के साथ खोखला हो जाता है। न वलय होता है और न वलय का निशान। आधार पर एक बड़ी, सफेद, झिल्लीदार, थैले जैसी वोल्वा एक ऐसे डंठल को ढीले रूप से ढकती है जो कंदिल नहीं होता।",
+      "flesh": "गूदा सफेद, पतला और भंगुर होता है, और काटने पर रंग नहीं बदलता। गंध और स्वाद विशिष्ट नहीं हैं।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु गोलाकार, चिकने, 8 से 12 µm चौड़े, और अनामाइलॉइड होते हैं।",
+      "habitat": "यह पर्णपाती और मिश्रित वन में भूमि पर अकेले या छोटे समूहों में, एक एक्टोमाइकोराइज़ल जाति के रूप में, जून से अक्टूबर तक उगता है। इसे शंकुधारी वन में भी दर्ज किया गया है।",
+      "uses": "कभी-कभी इसे अच्छी तरह पकाने के बाद खाए जाने योग्य बताया जाता है, पर यह मूल्यवान नहीं माना जाता, गूदा पतला और भंगुर है, और कच्चे या अधपके नमूनों से हल्का विषैला प्रभाव बताया गया है। क्योंकि इस वंश में घातक जातियाँ हैं, और बिना वलय वाली अमानिटाएँ उनसे आसानी से भ्रमित हो जाती हैं, इसे कच्चा नहीं खाना चाहिए और पहचान निश्चित न हो तो नहीं खाना चाहिए।",
+      "confusion": "इसे घातक Amanita phalloides से भ्रमित किया जा सकता है, जिसकी टोपी हरी-जैतूनी होती है, स्कर्ट जैसी वलय होती है, और वोल्वा के भीतर कंदिल आधार होता है। Amanita pantherina की टोपी पर सफेद मस्से और एक वलय होता है। Amanita fulva की टोपी नारंगी-भूरी होती है और वोल्वा पर जंग जैसे धब्बे हो सकते हैं। Amanita crocea की टोपी पीली-नारंगी और गिल्स क्रीम रंग की होती हैं। Amanita ceciliae की टोपी पर धूसर मस्से और साँप की खाल जैसा डंठल होता है।",
+      "notes": "इस समूह की बिना वलय वाली धूसर जातियाँ अभी संशोधित की जा रही हैं, और नाम का प्रयोग अक्सर व्यापक अर्थ में हुआ है। मैदानी पहचान धूसर रेखांकित टोपी, वलय की पूर्ण अनुपस्थिति, और बड़ी सफेद थैले जैसी वोल्वा पर आधारित होनी चाहिए।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Ektomikorizna gljiva listopadnih i mješovitih šuma, raste na tlu i navodi se i pod crnogoricama. Rasprostranjena je diljem Europe. Za razliku od mnogih drugih vrsta roda Amanita, na stručku nema prstena. Klobuk je mišje siv do čelično siv ili sivosmeđ, obično bez bijelih ostataka ovoja, s malim ispupčenjem i jako narebranom, prugastožlijebljenom ivicom. Velika bijela vrećasta volva labavo obavija bazu stručka. Sive amanite bez prstena čine težak kompleks i nekoliko sličnih europskih vrsta već je odvojeno, pa je određivanje ove vrste na terenu često nesigurno.",
+      "cap": "Klobuk ima 5 do 10 cm u promjeru. Najprije je jajolik, zatim se proširi i postane plosnat, uvijek s malim uzdignutim ispupčenjem. Površina je glatka i malo sjajna, mišje siva do čelično siva ili sivosmeđa, obično bez bijelih ostataka ovoja. Ivica ima jasne radijalne pruge koje sežu daleko od ruba. Meso ispod kožice je bijelo.",
+      "hymenium": "Listići su bijeli, gusti i slobodni ili samo slabo pričvršćeni na stručak.",
+      "stipe": "Stručak je 10 do 15 cm visok i 1 do 1,5 cm debel, prema vrhu se malo suzuje, bijel ili slabo obojen bojom klobuka i s dobi šupalj. Nema prstena ni ožiljka nakon prstena. Pri dnu velika, bijela, opnasta, vrećasta volva labavo obavija stručak koji nije lukovičast.",
+      "flesh": "Meso je bijelo, tanko i krhko i prilikom presjeka ne mijenja boju. Miris i okus nisu karakteristični.",
+      "sporePrint": "Otisak spora je bijel. Spore su kuglaste, glatke, 8 do 12 µm u promjeru i inamiloidne.",
+      "habitat": "Raste pojedinačno ili u malim skupinama na tlu u listopadnim i mješovitim šumama kao ektomikorizna vrsta od lipnja do listopada. Navodi se i u crnogoričnim šumama.",
+      "uses": "Ponekad se navodi kao jestiva nakon temeljitog kuhanja, ali nije cijenjena, meso je tanko i krhko, a sirovi ili nedovoljno kuhani plodovi navodno mogu izazvati blago trovanje. Budući da ovaj rod uključuje smrtonosno otrovne vrste, a amanite bez prstena lako se s njima zamijene, ne treba je jesti sirovu i ne treba je jesti ako određivanje nije sigurno.",
+      "confusion": "Može se zamijeniti sa smrtonosno otrovnom Amanita phalloides, koja ima zelenomaslinasti klobuk, suknjasti prsten i lukovičastu bazu unutar volve. Amanita pantherina ima na klobuku bijele bradavice i prsten. Amanita fulva ima narančastosmeđi klobuk i volvu koja može biti hrđavo pjegava. Amanita crocea ima žutonarančasti klobuk i kremaste listiće. Amanita ceciliae ima na klobuku sive bradavice i stručak s uzorkom zmijske kože.",
+      "notes": "Sive vrste bez prstena u ovoj skupini još se revidiraju, a ime se često upotrebljavalo široko. Određivanje na terenu treba se oslanjati na sivi narebrani klobuk, potpuno odsustvo prstena i veliku bijelu vrećastu volvu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Lombos és elegyes erdők ektomikorrhizás gombája, amely a talajon nő, és fenyők alatt is feljegyezték. Európában széles körben előfordul. Sok más Amanita-fajtól eltérően a tönkjén nincs gallér. A kalap egérszürke, acélszürke vagy szürkésbarna, általában fehér burokfoltok nélkül, kis púppal és erősen bordázott széllel. Nagy, fehér, zsák alakú gallérelő lazán burkolja a tönk tövét. A szürke, gallér nélküli galócák nehéz fajtömörülést alkotnak, és több hasonló európai fajt már elkülönítettek, ezért ennek a fajnak a terepi azonosítása gyakran bizonytalan.",
+      "cap": "A kalap 5–10 cm átmérőjű. Először tojásdad, majd kiterül és lapossá válik, mindig kis, kiemelkedő púppal. Felszíne sima és kissé fénylő, egérszürke, acélszürke vagy szürkésbarna, általában fehér burokmaradványok nélkül. A szélén jól látható sugaras bordázottság fut be jócskán a széléről. A bőr alatti hús fehér.",
+      "hymenium": "A lemezek fehérek, sűrűek, és szabadok vagy csak gyengén kapcsolódnak a tönkhöz.",
+      "stipe": "A tönk 10–15 cm magas és 1–1,5 cm vastag, a csúcsa felé kissé keskenyedő, fehér vagy halványan a kalap színébe játszó, idővel üreges. Nincs gallér és nincs gallérnyom. A tövénél nagy, fehér, hártyás, zsák alakú gallérelő lazán burkolja a tönköt, amely nem gumós.",
+      "flesh": "A hús fehér, vékony és törékeny, és vágásra nem változik a színe. Szaga és íze nem jellemző.",
+      "sporePrint": "A spórapor fehér. A spórák gömbölyűek, simák, 8–12 µm átmérőjűek, és inamiloidok.",
+      "habitat": "Lombos és elegyes erdők talaján nő magányosan vagy kis csoportokban, ektomikorrhizás fajként, júniustól októberig. Fenyvesekben is feljegyezték.",
+      "uses": "Néha alapos főzés után ehetőnek tüntetik fel, de nem becsülik, a hús vékony és törékeny, a nyers vagy elégtelenül megfőzött termőtestek pedig enyhe mérgezést okozhattak. Mivel e nemzetség halálosan mérgező fajokat is magában foglal, és a gallér nélküli galócák könnyen összetéveszthetők velük, nyersen nem szabad enni, és csak akkor szabad enni, ha az azonosítás biztos.",
+      "confusion": "Összetéveszthető a halálosan mérgező Amanita phalloides fajjal, amelynek zöldesen olívzöld kalapja, szoknyaszerű gallérja és a gallérelőn belüli gumós töve van. Az Amanita pantherina kalapján fehér szemölcsök és gallér van. Az Amanita fulva narancsbarna kalapú, gallérelője rozsdásan foltos lehet. Az Amanita crocea sárgásnarancs kalapú, krémszínű lemezekkel. Az Amanita ceciliae kalapján szürke szemölcsök vannak, tönkje kígyóbőrmintás.",
+      "notes": "A csoport szürke, gallér nélküli fajait még revízió alatt tartják, és a nevet gyakran tágan alkalmazták. A terepi azonosításnak a szürke, bordázott kalapra, a gallér teljes hiányára és a nagy, fehér, zsák alakú gallérelőre kell támaszkodnia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_selyemgomba"
+      ],
+      "label": "szürke selyemgomba"
+    },
+    "id": {
+      "description": "Jamur ektomikoriza hutan daun dan hutan campuran, tumbuh di tanah dan juga tercatat di bawah pohon berdaun jarum. Ditemukan di seluruh Eropa. Tidak seperti banyak spesies Amanita lain, tidak ada cincin pada tangkai. Tudung berwarna kelabu tikus hingga kelabu baja atau kelabu cokelat, biasanya tanpa bercak selubung putih, dengan umbo kecil dan tepi yang sangat beralur. Volva putih besar berbentuk kantung menyelubungi pangkal tangkai secara longgar. Amanita kelabu tanpa cincin membentuk kompleks yang sulit, dan beberapa spesies Eropa yang serupa sudah dipisahkan, sehingga identifikasi spesies ini di lapangan sering tidak pasti.",
+      "cap": "Tudung berdiameter 5–10 cm. Mulanya berbentuk telur lalu melebar hingga rata, selalu dengan umbo kecil yang terangkat. Permukaan licin dan sedikit mengilap, kelabu tikus hingga kelabu baja atau kelabu cokelat, dan biasanya tanpa sisa selubung putih. Tepi memiliki alur radial yang jelas dan merentang jauh ke dalam dari pinggir. Daging di bawah kulit berwarna putih.",
+      "hymenium": "Lamela berwarna putih, rapat, dan bebas atau hanya sedikit melekat pada tangkai.",
+      "stipe": "Tangkai tinggi 10–15 cm dan tebal 1–1,5 cm, sedikit meruncing ke arah puncak, putih atau sedikit berwarna seperti tudung, dan menjadi berongga seiring usia. Tidak ada cincin dan tidak ada bekas cincin. Di pangkal, volva putih besar, bersifat selaput, berbentuk kantung, menyelubungi secara longgar suatu tangkai yang tidak menggembung.",
+      "flesh": "Daging berwarna putih, tipis dan rapuh, dan tidak berubah warna ketika dipotong. Bau dan rasa tidak khas.",
+      "sporePrint": "Jejak spora berwarna putih. Spora berbentuk bundar, licin, berdiameter 8–12 µm, dan inamiloid.",
+      "habitat": "Tumbuh sendiri atau dalam kelompok kecil di tanah di hutan daun dan hutan campuran, sebagai spesies ektomikoriza, dari Juni hingga Oktober. Juga tercatat di hutan berdaun jarum.",
+      "uses": "Kadang dicantumkan sebagai dapat dimakan setelah dimasak saksama, tetapi tidak dihargai, dagingnya tipis dan rapuh, dan spesimen mentah atau kurang matang dilaporkan menimbulkan keracunan ringan. Karena genus ini mencakup spesies mematikan, dan amanita tanpa cincin mudah dikelirukan dengannya, jamur ini tidak boleh dimakan mentah dan tidak boleh dimakan kecuali identifikasinya pasti.",
+      "confusion": "Dapat dikelirukan dengan spesies mematikan Amanita phalloides, yang memiliki tudung hijau zaitun, cincin menyerupai rok, dan pangkal menggembung di dalam volva. Amanita pantherina memiliki kutil putih pada tudung dan sebuah cincin. Amanita fulva memiliki tudung cokelat jingga dan volva yang mungkin berbercak karat. Amanita crocea memiliki tudung kuning jingga dan lamela berwarna krem. Amanita ceciliae memiliki kutil kelabu pada tudung dan tangkai bermotif kulit ular.",
+      "notes": "Spesies kelabu tanpa cincin dalam kelompok ini masih direvisi, dan nama ini sering digunakan secara longgar. Identifikasi di lapangan harus bertumpu pada tudung kelabu beralur, ketiadaan cincin sepenuhnya, dan volva putih besar berbentuk kantung.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo ectomicorrizico di boschi decidui e misti, che cresce sul terreno ed è segnalato anche sotto le conifere. Si trova in tutta Europa. A differenza di molte altre specie del genere Amanita, non ha un anello sul gambo. Il cappello è grigio topo fino a grigio acciaio o grigio-brunastro, di solito senza placche bianche del velo, con un piccolo umbone e un margine fortemente striato. Una grande volva bianca a sacco avvolge in modo lasso la base del gambo. Le amanite grigie senza anello formano un complesso difficile, e diverse specie europee simili sono già state separate, così l'identificazione di questa specie sul campo è spesso incerta.",
+      "cap": "Il cappello misura 5-10 cm di diametro. Inizia ovoidale e poi si allarga fino a diventare piano, sempre con un piccolo umbone rialzato. La superficie è liscia e leggermente lucida, grigio topo fino a grigio acciaio o grigio-brunastra, di solito senza resti bianchi del velo. Il margine ha evidenti striature radiali che arrivano ben dentro dal bordo. La carne sotto la cuticola è bianca.",
+      "hymenium": "Le lamelle sono bianche, fitte, e libere o solo leggermente attaccate al gambo.",
+      "stipe": "Il gambo è alto 10-15 cm e spesso 1-1,5 cm, leggermente attenuato verso l'apice, bianco o debolmente tinto del colore del cappello, e diventa cavo con l'età. Non c'è anello né cicatrice d'anello. Alla base una grande volva bianca, membranosa, a sacco, avvolge in modo lasso un gambo che non è bulboso.",
+      "flesh": "La carne è bianca, sottile e fragile, e non cambia colore al taglio. L'odore e il sapore non sono distintivi.",
+      "sporePrint": "La sporata è bianca. Le spore sono sferiche, lisce, di 8-12 µm di diametro, e inamiloidi.",
+      "habitat": "Cresce isolato o in piccoli gruppi sul terreno in boschi decidui e misti, come specie ectomicorrizica, da giugno a ottobre. È segnalato anche nei boschi di conifere.",
+      "uses": "A volte è indicato come commestibile dopo una cottura accurata, ma non è apprezzato, la carne è sottile e fragile, e esemplari crudi o poco cotti avrebbero causato un lieve avvelenamento. Poiché questo genere comprende specie mortali, e le amanite senza anello si confondono facilmente con esse, non va mangiato crudo e non va mangiato se l'identificazione non è certa.",
+      "confusion": "Si può confondere con la specie mortale Amanita phalloides, che ha un cappello verdastro oliva, un anello a gonnella e una base bulbosa dentro la volva. Amanita pantherina ha verruche bianche sul cappello e un anello. Amanita fulva ha un cappello bruno-arancio e una volva che può essere macchiata di ruggine. Amanita crocea ha un cappello giallo-arancio e lamelle crema. Amanita ceciliae ha verruche grigie sul cappello e un gambo con disegno a pelle di serpente.",
+      "notes": "Le specie grigie senza anello di questo gruppo sono ancora in revisione, e il nome è stato spesso applicato in modo ampio. L'identificazione sul campo deve poggiare sul cappello grigio striato, sull'assenza completa di anello e sulla grande volva bianca a sacco.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "落葉広葉樹林および混交林の外生菌根菌で、地上に生じ、針葉樹の下でも記録される。ヨーロッパ一帯に分布する。他の多くのAmanita属の種と異なり、柄にツバがない。傘はネズミ色から鋼灰色または灰褐色で、通常は白い被膜の斑がなく、小さな盛り上がりとうねりの強い条線縁がある。大きな白い袋状のツボが柄の基部をゆるく包む。灰色でツバのないテングタケ類は同定の難しい一群をなし、よく似たヨーロッパの種がいくつかすでに分けられているため、本種の野外同定はしばしば不確かである。",
+      "cap": "傘は直径5–10 cm。初め卵形で、やがて平らに開き、常に小さな盛り上がりがある。表面は滑らかでやや光沢があり、ネズミ色から鋼灰色または灰褐色で、通常は白い被膜の名残がない。縁には、縁からかなり内側まで達する明瞭な放射状の条線がある。表皮の下の肉は白い。",
+      "hymenium": "ひだは白く密で、離生するか、柄にごくわずかに付く。",
+      "stipe": "柄は高さ10–15 cm、太さ1–1.5 cmで、先端に向かってわずかに細くなり、白色または傘の色をわずかに帯び、老成すると中空になる。ツバもツバの跡もない。基部では、大きく白い膜質の袋状のツボが、球根状ではない柄をゆるく包む。",
+      "flesh": "肉は白く、薄くて脆く、切っても変色しない。においと味は特徴的ではない。",
+      "sporePrint": "胞子紋は白い。胞子は球形で滑らか、直径8–12 µm、非アミロイドである。",
+      "habitat": "外生菌根菌として、落葉広葉樹林および混交林の地上に単生または少数ずつ、6月から10月に生じる。針葉樹林でも記録される。",
+      "uses": "十分に加熱すれば食用とされることもあるが、珍重されず、肉は薄くて脆く、生または加熱不足の個体が軽い中毒を起こしたとの報告がある。この属には致死的な種が含まれ、ツバのないテングタケ類はそれらと混同しやすいため、生食してはならず、同定が確かでない限り食べてはならない。",
+      "confusion": "致死的なAmanita phalloidesと混同することがある。その種は緑がかったオリーブ色の傘、スカート状のツバ、ツボの中の球根状の基部をもつ。Amanita pantherinaは傘に白いいぼとツバがある。Amanita fulvaは橙褐色の傘と、さび色の斑が出ることがあるツボをもつ。Amanita croceaは黄橙色の傘とクリーム色のひだをもつ。Amanita ceciliaeは傘に灰色のいぼがあり、柄はヘビの皮模様になる。",
+      "notes": "この群の灰色でツバのない種はいまも見直しが続いており、名前はしばしば広く用いられてきた。野外同定は、灰色で条線のある傘、ツバがまったくないこと、大きく白い袋状のツボに基づくべきである。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%AB%E3%82%BF%E3%82%B1"
+      ],
+      "label": "ツルタケ"
+    },
+    "ko": {
+      "description": "활엽수림과 혼효림의 외생균근성 버섯으로, 땅 위에 나며 침엽수 아래에서도 기록된다. 유럽 전역에서 발견된다. 다른 많은 Amanita속 종과 달리 대에 턱받이가 없다. 갓은 쥐회색에서 강철회색 또는 회갈색이며, 대개 흰색 피막 조각이 없고, 작은 혹과 깊게 홈이 패인 가장자리가 있다. 크고 흰 주머니 모양의 볼바가 대 밑동을 느슨하게 감싼다. 턱받이가 없는 회색 광대버섯류는 식별이 어려운 무리를 이루고, 비슷한 유럽 종이 이미 여럿 나뉘어 있으므로 이 종의 야외 동정은 종종 불확실하다.",
+      "cap": "갓은 지름 5–10 cm이다. 처음에는 알 모양이다가 퍼져 편평해지며, 언제나 작고 솟은 혹이 있다. 표면은 매끄럽고 약간 광택이 있으며, 쥐회색에서 강철회색 또는 회갈색이고, 대개 흰색 피막 잔편이 없다. 가장자리에는 가장자리에서 안쪽으로 꽤 깊이 들어가는 뚜렷한 방사상 홈이 있다. 껍질 아래의 살은 흰색이다.",
+      "hymenium": "주름살은 흰색이고 빽빽하며, 떨어져 있거나 대에 아주 약하게만 붙어 있다.",
+      "stipe": "대는 높이 10–15 cm, 두께 1–1.5 cm이며, 꼭대기를 향해 조금 가늘어지고, 흰색이거나 갓 빛을 희미하게 띠며, 늙으면 속이 빈다. 턱받이와 턱받이 자국이 없다. 밑동에서는 크고 흰 막질의 주머니 모양 볼바가, 구근처럼 붓지 않은 대를 느슨하게 감싼다.",
+      "flesh": "살은 흰색이고 얇고 무르며, 잘라도 색이 변하지 않는다. 냄새와 맛은 뚜렷하지 않다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 구형이고 매끄러우며, 지름 8–12 µm이고 비아밀로이드이다.",
+      "habitat": "외생균근성 종으로서 활엽수림과 혼효림의 땅에 홀로 또는 작은 무리로, 6월부터 10월까지 난다. 침엽수림에서도 기록된다.",
+      "uses": "충분히 익힌 뒤에는 식용으로 적히기도 하지만 가치 있게 여겨지지 않고, 살은 얇고 무르며, 날것이거나 덜 익힌 개체가 가벼운 중독을 일으켰다는 보고가 있다. 이 속에는 치명적인 종이 있고 턱받이가 없는 광대버섯류는 그들과 혼동하기 쉬우므로, 날것으로 먹어서는 안 되며 동정이 확실하지 않으면 먹어서는 안 된다.",
+      "confusion": "치명적인 Amanita phalloides와 혼동할 수 있다. 그 종은 녹색을 띤 올리브색 갓, 치마 모양의 턱받이, 볼바 안의 구근형 밑동을 가진다. Amanita pantherina는 갓에 흰 사마귀와 턱받이가 있다. Amanita fulva는 주황갈색 갓과 녹슨 반점이 생길 수 있는 볼바를 가진다. Amanita crocea는 노란 주황색 갓과 크림색 주름살을 가진다. Amanita ceciliae는 갓에 회색 사마귀가 있고 대는 뱀가죽 무늬이다.",
+      "notes": "이 무리의 턱받이가 없는 회색 종은 아직도 재검토되고 있으며, 이름은 종종 넓게 쓰여 왔다. 야외 동정은 회색의 홈이 있는 갓, 턱받이가 전혀 없는 것, 크고 흰 주머니 모양의 볼바에 근거해야 한다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://ko.wikipedia.org/wiki/%EC%9A%B0%EC%82%B0%EB%B2%84%EC%84%AF"
+      ],
+      "label": "우산버섯"
+    },
+    "lt": {
+      "description": "Ektomikorizinis grybas lapuočių ir mišriuose miškuose, augantis ant žemės ir minimas ir po spygliuočiais. Randamas visoje Europoje. Skirtingai nei daugelis kitų Amanita genties rūšių, kote neturi žiedo. Kepurėlė pelės pilkumo iki plieno pilkumo arba pilkai ruda, paprastai be baltų velumo lopinių, su mažu gumburėliu ir stipriai raukšlėtu kraštu. Didelė balta maišelio pavidalo volva laisvai apgaubia koto pagrindą. Pilkos musmirės be žiedo sudaro sunkų kompleksą, ir kelios panašios europinės rūšys jau atskirtos, todėl šios rūšies atpažinimas gamtoje dažnai yra nepatikimas.",
+      "cap": "Kepurėlė yra 5–10 cm skersmens. Iš pradžių kiaušiniška, vėliau išsiplečia ir tampa plokščia, visada su mažu iškiliu gumburėliu. Paviršius lygus ir šiek tiek blizgus, pelės pilkumo iki plieno pilkumo arba pilkai rudas, paprastai be baltų velumo likučių. Kraštas turi aiškias radialines raukšles, siekiančias toli nuo krašto į vidų. Trama po odele baltas.",
+      "hymenium": "Lakšteliai balti, tankūs ir laisvi arba tik silpnai prisitvirtinę prie koto.",
+      "stipe": "Kotas 10–15 cm aukščio ir 1–1,5 cm storio, link viršūnės šiek tiek smailėjantis, baltas arba silpnai kepurėlės spalvos atspalvio ir su amžiumi tuščiaviduris. Žiedo ir žiedo rando nėra. Ties pagrindu didelė, balta, plėvinė, maišelio pavidalo volva laisvai apgaubia kotą, kuris nėra gumbinis.",
+      "flesh": "Trama balta, plonas ir trapus ir perpjautas nekeičia spalvos. Kvapas ir skonis nėra būdingi.",
+      "sporePrint": "Sporų atspaudas baltas. Sporos rutuliškos, lygios, 8–12 µm skersmens ir inamiloidinės.",
+      "habitat": "Auga pavieniui arba mažomis grupelėmis ant žemės lapuočių ir mišriuose miškuose kaip ektomikorizinė rūšis nuo birželio iki spalio. Minimas ir spygliuočių miškuose.",
+      "uses": "Kartais nurodomas kaip valgomas po kruopštaus virimo, bet nėra vertinamas, trama plona ir trapus, o žali ar nepakankamai išvirti vaisiakūniai esą sukėlę lengvą apsinuodijimą. Kadangi šiai genčiai priklauso mirtinai nuodingos rūšys, o musmirės be žiedo lengvai su jomis painiojamos, jos negalima valgyti žalios ir negalima valgyti, jei nustatymas nėra tikras.",
+      "confusion": "Ją galima supainioti su mirtinai nuodingąja Amanita phalloides, kuri turi žalsvai alyvinę kepurėlę, sijono pavidalo žiedą ir gumbinį pagrindą volvoje. Amanita pantherina kepurėlėje turi baltų karpelių ir žiedą. Amanita fulva turi oranžiniai rudą kepurėlę ir volvą, kuri gali būti rūdijusiai dėmėta. Amanita crocea turi geltonai oranžinę kepurėlę ir kreminius lakštelius. Amanita ceciliae kepurėlėje turi pilkų karpelių ir kotą su gyvatės odos raštu.",
+      "notes": "Šios grupės pilkos rūšys be žiedo vis dar peržiūrimos, o vardas dažnai buvo vartojamas plačiai. Atpažinimas gamtoje turėtų remtis pilka raukšlėta kepurėle, visišku žiedo nebuvimu ir didele balta maišelio pavidalo volva.",
+      "names": [
+        "Bežiedė musmirė"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://lt.wikipedia.org/wiki/Bevainik%C4%97_musmir%C4%97"
+      ],
+      "label": "Bevainikė musmirė"
+    },
+    "lv": {
+      "description": "Ektomikorizas veidotāja sēne lapu un jauktos mežos, kas aug uz zemes un ir minēta arī zem skuju kokiem. Sastopama visā Eiropā. Atšķirībā no daudzām citām Amanita ģints sugām tai uz kātiņa nav gredzena. Cepurīte ir pelēkpeleka līdz tērauda pelēkai vai pelēkbrūnai, parasti bez baltiem plīvura plankumiem, ar mazu umbo un stipri rievotu malu. Liela balta maisveida volva vaļīgi apņem kātiņa pamatu. Pelēkās mušmires bez gredzena veido sarežģītu kompleksu, un vairākas līdzīgas Eiropas sugas jau ir atdalītas, tāpēc šīs sugas noteikšana dabā bieži ir neskaidra.",
+      "cap": "Cepurīte ir 5 līdz 10 cm plata. Sākumā olveida, vēlāk izplešas un kļūst plakana, vienmēr ar mazu paceltu umbo. Virsma ir gluda un nedaudz spīdīga, pelēkpeleka līdz tērauda pelēkai vai pelēkbrūna, parasti bez baltiem plīvura atliekumiem. Malai ir skaidras radiālas rievas, kas sniedzas tālu no malas uz iekšu. Mīkstums zem ādiņas ir balts.",
+      "hymenium": "Lapiņas ir baltas, blīvas un brīvas vai tikai vāji pievienotas kātiņam.",
+      "stipe": "Kātiņš ir 10 līdz 15 cm augsts un 1 līdz 1,5 cm resns, pret galotni nedaudz sašaurināts, balts vai vāji iekrāsots cepurītes krāsā un ar vecumu dobs. Nav gredzena un nav gredzena rētas. Pie pamata liela, balta, plēvaina, maisveida volva vaļīgi apņem kātiņu, kas nav bumbuļveida.",
+      "flesh": "Mīkstums ir balts, plāns un trausls un pārgriežot nemaina krāsu. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Sporu nospiedums ir balts. Sporas ir lodveida, gludas, 8 līdz 12 µm diametrā un inamiloidālas.",
+      "habitat": "Aug atsevišķi vai nelielās grupās uz zemes lapu un jauktos mežos kā ektomikorizas veidotāja suga no jūnija līdz oktobrim. Minēta arī skuju mežos.",
+      "uses": "Dažkārt to uzskata par ēdamu pēc rūpīgas vārīšanas, bet tā nav vērtēta, mīkstums ir plāns un trausls, un jēli vai nepietiekami vārīti augļķermeņi esot izraisījuši vieglu saindēšanos. Tā kā šajā ģintī ir nāvējoši indīgas sugas un mušmires bez gredzena ar tām viegli sajauc, to nedrīkst ēst jēlu un nedrīkst ēst, ja noteikšana nav droša.",
+      "confusion": "To var sajaukt ar nāvējoši indīgo Amanita phalloides, kurai ir zaļganoliīva cepurīte, svārku veida gredzens un bumbuļveida pamats volvas iekšpusē. Amanita pantherina cepurītē ir baltas kārpiņas un gredzens. Amanita fulva ir oranžbrūna cepurīte un volva, kas var būt rūsas plankumaina. Amanita crocea ir dzeltenoranža cepurīte un krēmkrāsas lapiņas. Amanita ceciliae cepurītē ir pelēkas kārpiņas un kātiņš ar čūskas ādas rakstu.",
+      "notes": "Šīs grupas pelēkās sugas bez gredzena joprojām tiek pārskatītas, un nosaukums bieži lietots plaši. Noteikšanai dabā jābalstās uz pelēko rievoto cepurīti, pilnīgu gredzena neesamību un lielo balto maisveida volvu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://lv.wikipedia.org/wiki/Pel%C4%93k%C4%81_maksts%C4%93ne"
+      ],
+      "label": "Pelēkā makstsēne"
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende paddenstoel van loof- en gemengd bos, groeiend op de grond en ook onder naaldbomen vermeld. Hij komt in heel Europa voor. In tegenstelling tot veel andere soorten van het geslacht Amanita heeft hij geen ring aan de steel. De hoed is muisgrijs tot staalgrijs of grijsbruin, meestal zonder witte velumresten, met een klein umbo en een sterk gestreepte rand. Een grote witte zakvormige volva omgeeft de steelvoet losjes. Grijze ringloze amanieten vormen een lastig complex, en verschillende gelijkende Europese soorten zijn al afgescheiden, zodat terreinherkenning van deze soort vaak onzeker is.",
+      "cap": "De hoed is 5 tot 10 cm breed. Hij begint eivormig en spreidt later tot plat uit, altijd met een klein verheven umbo. Het oppervlak is glad en iets glanzend, muisgrijs tot staalgrijs of grijsbruin, meestal zonder witte velumresten. De rand heeft duidelijke radiale strepen die ver naar binnen reiken. Het vlees onder de hoedhuid is wit.",
+      "hymenium": "De lamellen zijn wit, dicht opeen en vrij of slechts licht aan de steel gehecht.",
+      "stipe": "De steel is 10 tot 15 cm hoog en 1 tot 1,5 cm dik, iets versmallend naar de top, wit of zwak getint met de hoedkleur, en met de leeftijd hol. Er is geen ring en geen ringlitteken. Aan de basis omgeeft een grote, witte, vliezige, zakvormige volva losjes een steel die niet knolvormig is.",
+      "flesh": "Het vlees is wit, dun en broos en verandert bij doorsnijden niet van kleur. Geur en smaak zijn niet opvallend.",
+      "sporePrint": "De sporenafdruk is wit. De sporen zijn bolvormig, glad, 8 tot 12 µm in doorsnede, en inamyloïd.",
+      "habitat": "Hij groeit alleen of in kleine groepjes op de grond in loof- en gemengd bos als ectomycorrhizavormende soort, van juni tot oktober. Hij wordt ook in naaldbos vermeld.",
+      "uses": "Hij wordt soms als eetbaar vermeld na grondig koken, maar hij wordt niet gewaardeerd, het vlees is dun en broos, en rauwe of onvoldoende gekookte vruchtlichamen zouden milde vergiftiging hebben veroorzaakt. Omdat dit geslacht dodelijke soorten omvat, en ringloze amanieten daar makkelijk mee te verwarren zijn, moet hij niet rauw worden gegeten en niet worden gegeten als de determinatie niet zeker is.",
+      "confusion": "Hij kan worden verward met de dodelijke Amanita phalloides, die een groenolijfkleurige hoed, een rokachtige ring en een knolvormige voet in de volva heeft. Amanita pantherina heeft witte wratten op de hoed en een ring. Amanita fulva heeft een oranjebruine hoed en een volva die roestvlekken kan tonen. Amanita crocea heeft een geeloranje hoed en roomkleurige lamellen. Amanita ceciliae heeft grijze wratten op de hoed en een steel met een slangenhuidpatroon.",
+      "notes": "Grijze ringloze soorten in deze groep worden nog herzien, en de naam is vaak ruim toegepast. Terreinherkenning moet steunen op de grijze gestreepte hoed, de volledige afwezigheid van een ring, en de grote witte zakvormige volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://nl.wikipedia.org/wiki/Grijze_slanke_amaniet"
+      ],
+      "label": "Grijze slanke amaniet"
+    },
+    "no": {
+      "description": "En ektomykorrhizadannende sopp i løv- og blandingsskog, som vokser på bakken og også oppgis under bartreer. Den finnes i hele Europa. I motsetning til mange andre arter i slekten Amanita har den ingen ring på stilken. Hatten er musegrå til stålgrå eller gråbrun, vanligvis uten hvite slørrester, med en liten puckel og en sterkt furet rand. En stor hvit sekkformet volva omslutter løst stilkbasen. Grå ringløse fluesopper utgjør et vanskelig kompleks, og flere lignende europeiske arter er allerede skilt ut, så felbestemmelse av denne arten er ofte usikker.",
+      "cap": "Hatten er 5 til 10 cm bred. Den starter eggformet og breier seg senere til flat, alltid med en liten hevet puckel. Overflaten er glatt og litt blank, musegrå til stålgrå eller gråbrun, vanligvis uten hvite slørrester. Randen har tydelige radiale furer som når langt inn fra kanten. Kjøttet under hattehuden er hvitt.",
+      "hymenium": "Skivene er hvite, tette og frie eller bare svakt festet til stilken.",
+      "stipe": "Stilken er 10 til 15 cm høy og 1 til 1,5 cm tykk, litt avsmalnende mot toppen, hvit eller svakt tonet med hattefargen, og med alderen hul. Det er ingen ring og ingen ringsår. Ved basis omslutter en stor, hvit, hinneaktig, sekkformet volva løst en stilk som ikke er knollformet.",
+      "flesh": "Kjøttet er hvitt, tynt og skjørt og skifter ikke farge ved gjennomskjæring. Lukt og smak er ikke karakteristiske.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er kuleformede, glatte, 8 til 12 µm i diameter og inamyloide.",
+      "habitat": "Den vokser enkeltvis eller i små grupper på bakken i løv- og blandingsskog som ektomykorrhizadannende art fra juni til oktober. Den oppgis også i barskog.",
+      "uses": "Den føres av og til som spiselig etter grundig koking, men den er ikke verdsatt, kjøttet er tynt og skjørt, og rå eller utilstrekkelig kokte fruktlegemer skal ha forårsaket mild forgiftning. Fordi slekten rommer dødelig giftige arter, og ringløse fluesopper lett forveksles med dem, bør den ikke spises rå og ikke spises med mindre bestemmelsen er sikker.",
+      "confusion": "Den kan forveksles med den dødelig giftige Amanita phalloides, som har en grønnoliven hatt, en skjørtlignende ring og en knollformet basis inne i volvaen. Amanita pantherina har hvite vorter på hatten og en ring. Amanita fulva har en oransjebrun hatt og en volva som kan være rustflekket. Amanita crocea har en guloransje hatt og kremfargede skiver. Amanita ceciliae har grå vorter på hatten og en stilk med slangehudmønster.",
+      "notes": "Grå ringløse arter i denne gruppen revideres fortsatt, og navnet har ofte blitt brukt løst. Felbestemmelse bør hvile på den grå furede hatten, det fullstendige fraværet av en ring og den store hvite sekkformede volvaen.",
+      "names": [
+        "grå ringløs fluesopp"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240306/vernacularNames"
+      ],
+      "label": "grå kamfluesopp"
+    },
+    "pl": {
+      "description": "Grzyb ektomykoryzowy lasów liściastych i mieszanych, rosnący na ziemi i podawany także pod drzewami iglastymi. Występuje w całej Europie. W odróżnieniu od wielu innych gatunków z rodzaju Amanita nie ma pierścienia na trzonie. Kapelusz jest mysioszary do stalowoszarego lub szarobrązowego, zwykle bez białych resztek osłony, z małym garbkiem i silnie żłobkowanym brzegiem. Duża biała workowata pochwa luźno otacza podstawę trzonu. Szare muchomory bez pierścienia tworzą trudny kompleks, a kilka podobnych gatunków europejskich już wydzielono, więc oznaczenie tego gatunku w terenie jest często niepewne.",
+      "cap": "Kapelusz ma 5 do 10 cm średnicy. Najpierw jest jajowaty, potem płaski, zawsze z małym wystającym garbkiem. Powierzchnia jest gładka i lekko lśniąca, mysioszara do stalowoszarej lub szarobrązowa, zwykle bez białych resztek osłony. Brzeg ma wyraźne promieniste żłobkowanie, sięgające daleko od krawędzi. Miąższ pod skórką jest biały.",
+      "hymenium": "Blaszki są białe, gęste i wolne albo tylko słabo przyrośnięte do trzonu.",
+      "stipe": "Trzon ma 10 do 15 cm wysokości i 1 do 1,5 cm grubości, ku wierzchołkowi lekko zwężony, biały albo słabo zabarwiony barwą kapelusza, z wiekiem pusty. Nie ma pierścienia ani śladu po pierścieniu. U podstawy duża, biała, błoniasta, workowata pochwa luźno otacza trzon, który nie jest bulwiasty.",
+      "flesh": "Miąższ jest biały, cienki i kruchy i po przekrojeniu nie zmienia barwy. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są kuliste, gładkie, 8 do 12 µm średnicy i inamyloidalne.",
+      "habitat": "Rośnie pojedynczo lub w małych grupach na ziemi w lasach liściastych i mieszanych jako gatunek ektomykoryzowy, od czerwca do października. Podawany jest także w lasach iglastych.",
+      "uses": "Bywa podawany jako jadalny po dokładnym ugotowaniu, ale nie jest ceniony, miąższ jest cienki i kruchy, a surowe lub niedogotowane owocniki miały powodować łagodne zatrucie. Ponieważ ten rodzaj obejmuje gatunki śmiertelnie trujące, a muchomory bez pierścienia łatwo z nimi pomylić, nie należy go jeść na surowo i nie należy go jeść, jeśli oznaczenie nie jest pewne.",
+      "confusion": "Może być pomylony ze śmiertelnie trującym Amanita phalloides, który ma zielonooliwkowy kapelusz, spódnicowaty pierścień i bulwiastą podstawę wewnątrz pochwy. Amanita pantherina ma na kapeluszu białe brodawki i pierścień. Amanita fulva ma pomarańczowobrązowy kapelusz i pochwę, która może być rdzawo plamista. Amanita crocea ma żółtopomarańczowy kapelusz i kremowe blaszki. Amanita ceciliae ma na kapeluszu szare brodawki i trzon o wzorze skóry węża.",
+      "notes": "Szare gatunki bez pierścienia w tej grupie są nadal rewidowane, a nazwa często była stosowana szeroko. Oznaczenie w terenie powinno opierać się na szarym żłobkowanym kapeluszu, całkowitym braku pierścienia i dużej białej workowatej pochwie.",
+      "names": [
+        "muchomor mglejarka",
+        "muchomor pochwiasty"
+      ],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Muchomor_szarawy",
+        "https://www.wikidata.org/wiki/Q913459"
+      ],
+      "label": "muchomor szarawy"
+    },
+    "pt": {
+      "description": "Um fungo ectomicorrízico de bosques caducifólios e mistos, que cresce no solo e também é referido sob coníferas. Encontra-se em toda a Europa. Ao contrário de muitas outras espécies do género Amanita, não tem anel no estipe. O chapéu é cinzento-rato a cinzento-aço ou pardo-acinzentado, habitualmente sem placas brancas do véu, com um pequeno umbo e uma margem fortemente estriada. Uma grande volva branca em forma de saco envolve de forma frouxa a base do estipe. As amanitas cinzentas sem anel formam um complexo difícil, e várias espécies europeias semelhantes já foram separadas, pelo que a identificação desta espécie no campo é frequentemente incerta.",
+      "cap": "O chapéu mede 5 a 10 cm de diâmetro. Começa ovóide e depois alarga até ficar plano, sempre com um pequeno umbo elevado. A superfície é lisa e ligeiramente brilhante, cinzento-rato a cinzento-aço ou pardo-acinzentada, habitualmente sem restos brancos do véu. A margem tem estrias radiais nítidas que avançam muito desde a borda. A carne sob a cutícula é branca.",
+      "hymenium": "As lâminas são brancas, apertadas, e livres ou apenas ligeiramente ligadas ao estipe.",
+      "stipe": "O estipe mede 10 a 15 cm de altura e 1 a 1,5 cm de espessura, um pouco atenuado para o ápice, branco ou debilmente tingido da cor do chapéu, e torna-se oco com a idade. Não há anel nem cicatriz de anel. Na base, uma grande volva branca, membranosa, em forma de saco, envolve de forma frouxa um estipe que não é bolboso.",
+      "flesh": "A carne é branca, fina e frágil, e não muda de cor ao corte. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "A esporada é branca. Os esporos são esféricos, lisos, de 8 a 12 µm de diâmetro, e inamiloides.",
+      "habitat": "Cresce isolado ou em pequenos grupos no solo em bosques caducifólios e mistos, como espécie ectomicorrízica, de junho a outubro. Também é referido em bosques de coníferas.",
+      "uses": "Por vezes é indicado como comestível após cozedura cuidadosa, mas não é apreciado, a carne é fina e frágil, e exemplares crus ou mal cozidos terão causado uma intoxicação ligeira. Como este género inclui espécies mortais, e as amanitas sem anel confundem-se facilmente com elas, não deve ser comido cru e não deve ser comido se a identificação não for certa.",
+      "confusion": "Pode confundir-se com a espécie mortal Amanita phalloides, que tem um chapéu verde-oliváceo, um anel em saia e uma base bolbosa dentro da volva. Amanita pantherina tem verrugas brancas no chapéu e um anel. Amanita fulva tem um chapéu pardo-alaranjado e uma volva que pode estar manchada de ferrugem. Amanita crocea tem um chapéu amarelo-alaranjado e lâminas cor de creme. Amanita ceciliae tem verrugas cinzentas no chapéu e um estipe com padrão de pele de cobra.",
+      "notes": "As espécies cinzentas sem anel deste grupo continuam a ser revistas, e o nome tem sido muitas vezes aplicado de forma ampla. A identificação no campo deve assentar no chapéu cinzento estriado, na ausência completa de anel e na grande volva branca em forma de saco.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă ectomicorizică de păduri de foioase și mixte, care crește pe sol și este semnalată și sub conifere. Se găsește în toată Europa. Spre deosebire de multe alte specii ale genului Amanita, nu are inel pe picior. Pălăria este gri-șoarece până la gri-oțel sau gri-brună, de obicei fără plăci albe ale vălului, cu un mic umbo și o margine puternic striată. O volvă albă mare, în formă de sac, învelește lejer baza piciorului. Amanitele cenușii fără inel formează un complex dificil, iar mai multe specii europene asemănătoare au fost deja separate, astfel că identificarea acestei specii pe teren este adesea nesigură.",
+      "cap": "Pălăria are 5 până la 10 cm în diametru. Începe ovoidă și apoi se lățește până devine plană, mereu cu un mic umbo ridicat. Suprafața este netedă și ușor lucioasă, gri-șoarece până la gri-oțel sau gri-brună, de obicei fără resturi albe ale vălului. Marginea are striații radiale clare care pătrund bine spre interior de la margine. Carnea de sub cuticulă este albă.",
+      "hymenium": "Lamelele sunt albe, dese și libere sau doar ușor atașate de picior.",
+      "stipe": "Piciorul are 10 până la 15 cm înălțime și 1 până la 1,5 cm grosime, ușor îngustat spre vârf, alb sau slab nuanțat cu culoarea pălăriei și devine gol cu vârsta. Nu există inel și nici cicatrice de inel. La bază, o volvă albă mare, membranoasă, în formă de sac, învelește lejer un picior care nu este bulbiform.",
+      "flesh": "Carnea este albă, subțire și fragilă și nu își schimbă culoarea la tăiere. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Amprenta sporală este albă. Sporii sunt sferici, netezi, de 8 până la 12 µm în diametru, și inamiloizi.",
+      "habitat": "Crește izolat sau în grupuri mici pe sol în păduri de foioase și mixte, ca specie ectomicorizică, din iunie până în octombrie. Este semnalată și în pădurile de conifere.",
+      "uses": "Uneori este indicată ca comestibilă după o gătire temeinică, dar nu este prețuită, carnea este subțire și fragilă, iar exemplarele crude sau insuficient gătite ar fi cauzat o intoxicație ușoară. Pentru că acest gen include specii mortale, iar amanitele fără inel se confundă ușor cu ele, nu trebuie mâncată crudă și nu trebuie mâncată dacă identificarea nu este sigură.",
+      "confusion": "Poate fi confundată cu specia mortală Amanita phalloides, care are o pălărie verde-oliv, un inel în formă de fustă și o bază bulbiformă în interiorul volvei. Amanita pantherina are negi albi pe pălărie și un inel. Amanita fulva are o pălărie brun-portocalie și o volvă care poate fi pătată de rugină. Amanita crocea are o pălărie galben-portocalie și lamele crem. Amanita ceciliae are negi cenușii pe pălărie și un picior cu desen de piele de șarpe.",
+      "notes": "Speciile cenușii fără inel din acest grup sunt încă în revizuire, iar numele a fost adesea aplicat în mod larg. Identificarea pe teren trebuie să se sprijine pe pălăria gri striată, pe absența completă a inelului și pe volva albă mare în formă de sac.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Эктомикоризный гриб лиственных и смешанных лесов, растущий на почве и отмечаемый также под хвойными. Встречается по всей Европе. В отличие от многих других видов рода Amanita, на ножке нет кольца. Шляпка мышино-серая до стально-серой или серо-коричневой, обычно без белых лоскутов покрывала, с небольшим бугорком и сильно полосатым краем. Крупная белая мешковидная вольва свободно охватывает основание ножки. Серые мухоморы без кольца образуют трудный комплекс, и несколько сходных европейских видов уже выделены, поэтому определение этого вида в природе часто ненадёжно.",
+      "cap": "Шляпка 5–10 см в диаметре. Сначала яйцевидная, затем раскрывается и становится плоской, всегда с небольшим приподнятым бугорком. Поверхность гладкая и слегка блестящая, мышино-серая до стально-серой или серо-коричневая, обычно без белых остатков покрывала. Край с явными радиальными полосками, заходящими далеко от края внутрь. Мякоть под кожицей белая.",
+      "hymenium": "Пластинки белые, частые, свободные или лишь слегка приросшие к ножке.",
+      "stipe": "Ножка 10–15 см высотой и 1–1,5 см толщиной, слегка сужается к вершине, белая или слабо окрашенная в цвет шляпки и с возрастом полая. Кольца и следа от кольца нет. У основания крупная белая перепончатая мешковидная вольва свободно охватывает ножку, которая не клубневидная.",
+      "flesh": "Мякоть белая, тонкая и хрупкая и не меняет цвета на разрезе. Запах и вкус не характерны.",
+      "sporePrint": "Споровый порошок белый. Споры шаровидные, гладкие, 8–12 µm в диаметре, инамилоидные.",
+      "habitat": "Растёт поодиночке или небольшими группами на почве в лиственных и смешанных лесах как эктомикоризный вид с июня по октябрь. Отмечается также в хвойных лесах.",
+      "uses": "Иногда его указывают как съедобный после тщательной готовки, но он не ценится, мякоть тонкая и хрупкая, а сырые или недостаточно приготовленные плодовые тела якобы вызывали лёгкое отравление. Поскольку этот род включает смертельно ядовитые виды, а мухоморы без кольца легко с ними спутать, его нельзя есть сырым и нельзя есть, если определение не достоверно.",
+      "confusion": "Его можно спутать со смертельно ядовитым Amanita phalloides, у которого зеленовато-оливковая шляпка, кольцо в виде юбочки и клубневидное основание внутри вольвы. У Amanita pantherina белые бородавки на шляпке и кольцо. У Amanita fulva оранжево-коричневая шляпка и вольва, которая может быть ржаво-пятнистой. У Amanita crocea жёлто-оранжевая шляпка и кремовые пластинки. У Amanita ceciliae серые бородавки на шляпке и ножка с рисунком змеиной кожи.",
+      "notes": "Серые виды без кольца в этой группе всё ещё пересматриваются, и название часто применяли широко. Определение в природе должно опираться на серую полосатую шляпку, полное отсутствие кольца и крупную белую мешковидную вольву.",
+      "names": [
+        "Мухомор влагалищный"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%BE%D0%BA_%D1%81%D0%B5%D1%80%D1%8B%D0%B9"
+      ],
+      "label": "Поплавок серый"
+    },
+    "sk": {
+      "description": "Ektomykorízna huba listnatých a zmiešaných lesov, rastúca na zemi a uvádzaná aj pod ihličnanmi. Vyskytuje sa v celej Európe. Na rozdiel od mnohých iných druhov rodu Amanita nemá na hlúbiku prsteň. Klobúk je myšosivý až oceľovosivý alebo sivohnedý, zvyčajne bez bielych zvyškov plachtičky, s malým hrboľom a silno ryhovaným okrajom. Veľká biela vakovitá pošva voľne obaľuje bázu hlúbika. Sivé muchotrávky bez prsteňa tvoria ťažký komplex a niekoľko podobných európskych druhov už bolo oddelených, takže určenie tohto druhu v teréne je často neisté.",
+      "cap": "Klobúk má 5 až 10 cm v priemere. Najprv je vajcovitý a neskôr sa rozloží do plochy, vždy s malým vystúpeným hrboľom. Povrch je hladký a mierne lesklý, myšosivý až oceľovosivý alebo sivohnedý, zvyčajne bez bielych zvyškov plachtičky. Okraj má zreteľné lúčovité ryhy, ktoré siahajú ďaleko dovnútra od kraja. Dužina pod pokožkou je biela.",
+      "hymenium": "Lupene sú biele, husté a voľné alebo len slabo pripojené k hlúbiku.",
+      "stipe": "Hlúbik je 10 až 15 cm vysoký a 1 až 1,5 cm hrubý, smerom k vrcholu sa mierne zužuje, biely alebo slabo sfarbený odtieňom klobúka a v dospelosti dutý. Nemá prsteň ani stopu po prsteni. Na báze veľká, biela, blanitá, vakovitá pošva voľne obaľuje hlúbik, ktorý nie je hľuzovitý.",
+      "flesh": "Dužina je biela, tenká a krehká a na reze nemení farbu. Vôňa a chuť nie sú výrazné.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú guľovité, hladké, 8 až 12 µm v priemere a inamyloidné.",
+      "habitat": "Rastie jednotlivo alebo v malých skupinách na zemi v listnatých a zmiešaných lesoch ako ektomykorízny druh od júna do októbra. Uvádzaná je aj v ihličnatých lesoch.",
+      "uses": "Niekedy sa uvádza ako jedlá po dôkladnej tepelnej úprave, ale nie je cenená, dužina je tenká a krehká a surové alebo nedostatočne tepelne upravené plodnice vraj môžu spôsobiť miernu otravu. Pretože tento rod zahŕňa smrteľne jedovaté druhy a muchotrávky bez prsteňa sa s nimi ľahko zamenia, nemala by sa jesť surová a nemala by sa jesť, ak nie je určenie isté.",
+      "confusion": "Možno ju zameniť so smrteľne jedovatou Amanita phalloides, ktorá má zelenoolivový klobúk, sukňovitý prsteň a hľuzovitú bázu vo vnútri pošvy. Amanita pantherina má na klobúku biele bradavice a prsteň. Amanita fulva má oranžovohnedý klobúk a pošvu, ktorá môže byť hrdzavo škvrnitá. Amanita crocea má žltooranžový klobúk a krémové lupene. Amanita ceciliae má na klobúku sivé bradavice a hlúbik s kresbou hadej kože.",
+      "notes": "Sivé druhy bez prsteňa v tejto skupine sa stále revidujú a meno sa často používalo voľne. Určenie v teréne by sa malo oprieť o sivý ryhovaný klobúk, úplnú neprítomnosť prsteňa a veľkú bielu vakovitú pošvu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Amanita-vaginata/muchotravka-posvata/muchomurka-posvata/ID295",
+        "https://fotonet.sk/atlas/fungi_huby/amanita-vaginata"
+      ],
+      "label": "muchotrávka pošvatá"
+    },
+    "sl": {
+      "description": "Ektomikorizna goba listnatih in mešanih gozdov, ki raste na tleh in je navedena tudi pod iglavci. Pojavlja se po vsej Evropi. Za razliko od mnogih drugih vrst rodu Amanita nima obročka na betu. Klobuk je mišje siv do jekleno siv ali sivorjav, običajno brez belih ostankov ovojnice, z majhno grbico in močno rebrastim robom. Velika bela vrečasta nožnica ohlapno ovija dno beta. Sive mušnice brez obročka tvorijo težaven kompleks in več podobnih evropskih vrst je že ločenih, zato je določitev te vrste na terenu pogosto nezanesljiva.",
+      "cap": "Klobuk meri 5 do 10 cm v premeru. Najprej je jajčast in se pozneje razpre v ploščato obliko, vedno z majhno dvignjeno grbico. Površina je gladka in rahlo sijoča, mišje siva do jekleno siva ali sivorjava, običajno brez belih ostankov ovojnice. Rob ima jasne radialne brazde, ki segajo daleč navznoter od roba. Meso pod kožico je belo.",
+      "hymenium": "Lističi so beli, gosti in prosti ali le rahlo pritrjeni na bet.",
+      "stipe": "Bet je 10 do 15 cm visok in 1 do 1,5 cm debel, proti vrhu se rahlo zoži, bel ali rahlo obarvan z barvo klobuka in s starostjo votel. Nima obročka in tudi ne brazgotine po obročku. Pri dnu velika, bela, kožnata, vrečasta nožnica ohlapno ovija bet, ki ni gomoljast.",
+      "flesh": "Meso je belo, tanko in krhko ter ob prerezu ne spremeni barve. Vonj in okus nista značilna.",
+      "sporePrint": "Trosni prah je bel. Trosi so kroglasti, gladki, 8 do 12 µm v premeru in inamiloidni.",
+      "habitat": "Raste posamično ali v majhnih skupinah na tleh v listnatih in mešanih gozdovih kot ektomikorizna vrsta od junija do oktobra. Navedena je tudi v iglastih gozdovih.",
+      "uses": "Včasih jo navajajo kot užitno po temeljitem kuhanju, vendar ni cenjena, meso je tanko in krhko, surovi ali premalo kuhani plodovi pa naj bi povzročili blago zastrupitev. Ker ta rod vključuje smrtno strupene vrste in se mušnice brez obročka z njimi zlahka zamenjajo, je ne smemo jesti surove in je ne smemo jesti, če določitev ni zanesljiva.",
+      "confusion": "Lahko jo zamenjamo s smrtno strupeno Amanita phalloides, ki ima zelenoolivni klobuk, krilast obroček in gomoljasto dno znotraj nožnice. Amanita pantherina ima na klobuku bele bradavice in obroček. Amanita fulva ima oranžnorjav klobuk in nožnico, ki je lahko rjasto lisasta. Amanita crocea ima rumenooranžen klobuk in smetanaste lističe. Amanita ceciliae ima na klobuku sive bradavice in bet z vzorcem kačje kože.",
+      "notes": "Sive vrste brez obročka v tej skupini se še revidirajo in ime je bilo pogosto uporabljeno široko. Določitev na terenu naj temelji na sivem rebrastem klobuku, popolni odsotnosti obročka in veliki beli vrečasti nožnici.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sr": {
+      "description": "Ектомикоризна гљива лишћарских и мешовитих шума, расте на земљи и наводи се и под четинарима. Распрострањена је широм Европе. За разлику од многих других врста рода Amanita, на дршци нема прстена. Шешир је мишје сив до челично сив или сивосмеђ, обично без белих остатака омотача, с малим испупчењем и јако избразданом ивицом. Велика бела кесаста волва слободно обухвата основу дршке. Сиве аманите без прстена чине тежак комплекс и неколико сличних европских врста већ је одвојено, па је одређивање ове врсте на терену често несигурно.",
+      "cap": "Шешир има 5 до 10 cm у пречнику. Најпре је јајолик, затим се рашири и постане плоснат, увек с малим уздигнутим испупчењем. Површина је глатка и мало сјајна, мишје сива до челично сива или сивосмеђа, обично без белих остатака омотача. Ивица има јасне радијалне бразде које сежу далеко од руба. Месо испод кожице је бело.",
+      "hymenium": "Листићи су бели, густи и слободни или само слабо причвршћени за дршку.",
+      "stipe": "Дршка је 10 до 15 cm висока и 1 до 1,5 cm дебела, према врху се мало сужава, бела или слабо обојена бојом шешира и с добом шупља. Нема прстена ни ожиљка после прстена. При дну велика, бела, опнаста, кесаста волва слободно обухвата дршку која није луковичаста.",
+      "flesh": "Месо је бело, танко и крто и при пресеку не мења боју. Мирис и укус нису карактеристични.",
+      "sporePrint": "Отисак спора је бео. Споре су лоптасте, глатке, 8 до 12 µm у пречнику и инамилоидне.",
+      "habitat": "Расте појединачно или у малим групама на земљи у лишћарским и мешовитим шумама као ектомикоризна врста од јуна до октобра. Наводи се и у четинарским шумама.",
+      "uses": "Понекад се наводи као јестива после темељног кувања, али није цењена, месо је танко и крто, а сирови или недовољно кувани плодови наводно могу изазвати благо тровање. Пошто овај род укључује смртоносно отровне врсте, а аманите без прстена лако се с њима замене, не треба је јести сирову и не треба је јести ако одређивање није сигурно.",
+      "confusion": "Може се заменити са смртоносно отровном Amanita phalloides, која има зеленомаслинасти шешир, сукњасти прстен и луковичасту основу унутар волве. Amanita pantherina има на шеширу беле брадавице и прстен. Amanita fulva има наранџастосмеђи шешир и волву која може бити рђаво пегава. Amanita crocea има жутонаранџасти шешир и кремасте листиће. Amanita ceciliae има на шеширу сиве брадавице и дршку с узорком змијске коже.",
+      "notes": "Сиве врсте без прстена у овој групи још се ревидирају, а име се често употребљавало широко. Одређивање на терену треба да се ослања на сиви избраздани шешир, потпуно одсуство прстена и велику белу кесасту волву.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En ektomykorrhizabildande svamp i löv- och blandskog, som växer på marken och också anges under barrträd. Den förekommer i hela Europa. Till skillnad från många andra arter i släktet Amanita har den ingen ring på foten. Hatten är musgrå till stålgrå eller gråbrun, vanligen utan vita slöjrester, med en liten puckel och en starkt räfflad kant. En stor vit säcklik volva omsluter löst fotbasen. Grå ringlösa flugsvampar bildar ett svårt komplex, och flera liknande europeiska arter har redan avskilts, så fältbestämning av denna art är ofta osäker.",
+      "cap": "Hatten är 5 till 10 cm bred. Den börjar äggformad och breds sedan ut till platt, alltid med en liten upphöjd puckel. Ytan är slät och lätt glänsande, musgrå till stålgrå eller gråbrun, vanligen utan vita slöjrester. Kanten har tydliga radiära räfflor som når långt in från kanten. Köttet under hatthuden är vitt.",
+      "hymenium": "Skivorna är vita, tättsittande och fria eller bara svagt fästa vid foten.",
+      "stipe": "Foten är 10 till 15 cm hög och 1 till 1,5 cm tjock, något avsmalnande mot spetsen, vit eller svagt tonad i hattens färg, och med åldern ihålig. Det finns ingen ring och inget ringärr. Vid basen omsluter en stor, vit, hinnaaktig, säcklik volva löst en fot som inte är knölig.",
+      "flesh": "Köttet är vitt, tunt och skört och ändrar inte färg vid snitt. Lukt och smak är inte karakteristiska.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är klotformiga, släta, 8 till 12 µm i diameter och inamyloida.",
+      "habitat": "Den växer ensam eller i små grupper på marken i löv- och blandskog som ektomykorrhizabildande art från juni till oktober. Den anges också i barrskog.",
+      "uses": "Den anges ibland som ätlig efter grundlig kokning, men den är inte uppskattad, köttet är tunt och skört, och råa eller otillräckligt kokta fruktkroppar ska ha orsakat lindrig förgiftning. Eftersom släktet rymmer dödligt giftiga arter, och ringlösa flugsvampar lätt förväxlas med dem, bör den inte ätas rå och inte ätas om bestämningen inte är säker.",
+      "confusion": "Den kan förväxlas med den dödligt giftiga Amanita phalloides, som har en grönoliv hatt, en kjollik ring och en knölig bas inne i volvan. Amanita pantherina har vita vårtor på hatten och en ring. Amanita fulva har en orangebrun hatt och en volva som kan vara rostfläckig. Amanita crocea har en gulorange hatt och gräddfärgade skivor. Amanita ceciliae har grå vårtor på hatten och en fot med ormskinnsmönster.",
+      "notes": "Grå ringlösa arter i denna grupp revideras fortfarande, och namnet har ofta använts löst. Fältbestämning bör vila på den grå räfflade hatten, den fullständiga frånvaron av en ring och den stora vita säcklika volvan.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240306/vernacularNames",
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://sv.wikipedia.org/wiki/Gr%C3%A5_kamskivling"
+      ],
+      "label": "grå kamskivling"
+    },
+    "tr": {
+      "description": "Yaprak döken ve karışık ormanların ektomikorizal bir mantarıdır; toprakta yetişir ve iğne yapraklıların altında da kaydedilmiştir. Avrupa’nın her yerinde bulunur. Diğer birçok Amanita türünün aksine sapında halka yoktur. Şapka fare grisinden çelik grisine veya gri-kahverengiye kadar değişir, genellikle beyaz örtü lekeleri taşımaz; küçük bir umbosu ve kuvvetle çizgili bir kenarı vardır. Büyük, beyaz, torba biçimli bir volva sapın tabanını gevşekçe sarar. Halkasız gri amanitalar zor bir kompleks oluşturur ve benzer birkaç Avrupa türü şimdiden ayrılmıştır, bu yüzden bu türün arazide teşhisi çoğu zaman belirsizdir.",
+      "cap": "Şapka 5–10 cm çaptadır. Önce yumurta biçimindedir, sonra genişleyerek düzleşir ve her zaman küçük, kabarık bir umbo taşır. Yüzeyi düz ve hafif parlaktır, fare grisinden çelik grisine veya gri-kahverengiye kadar değişir ve genellikle beyaz örtü kalıntısı taşımaz. Kenarda, uçtan içeri doğru epeyce uzanan belirgin ışınsal çizgiler vardır. Derinin altındaki etli kısım beyazdır.",
+      "hymenium": "Lameller beyaz, sıktır ve serbesttir ya da sapa yalnızca hafifçe bağlıdır.",
+      "stipe": "Sap 10–15 cm boyunda ve 1–1,5 cm kalınlığındadır, tepeye doğru hafifçe daralır, beyazdır veya şapkanın rengiyle hafifçe boyanmıştır ve yaşlandıkça içi boşalır. Halka yoktur ve halka izi de yoktur. Tabanında büyük, beyaz, zarsı, torba biçimli bir volva, soğanlı olmayan sapı gevşekçe sarar.",
+      "flesh": "Etli kısım beyaz, ince ve kırılgandır ve kesildiğinde renk değiştirmez. Koku ve tat ayırt edici değildir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar küresel, düz, 8–12 µm çapında ve inamiloiddir.",
+      "habitat": "Yaprak döken ve karışık ormanlarda toprakta tek tek veya küçük gruplar halinde, ektomikorizal bir tür olarak, hazirandan ekime kadar yetişir. İğne yapraklı ormanlarda da kaydedilmiştir.",
+      "uses": "Bazen iyice pişirildikten sonra yenilebilir gösterilir, ancak makbul değildir, etli kısım ince ve kırılgandır ve çiğ veya yeterince pişirilmemiş örneklerin hafif zehirlenmeye yol açtığı bildirilmiştir. Bu cins ölümcül türler içerdiği ve halkasız amanitalar bunlarla kolayca karıştığı için çiğ yenmemeli ve teşhis kesin değilse yenmemelidir.",
+      "confusion": "Ölümcül Amanita phalloides ile karışabilir; onun şapkası yeşilimsi zeytin renginde, etek biçimli bir halkası ve volvanın içinde soğanlı bir tabanı vardır. Amanita pantherina’nın şapkasında beyaz siğiller ve bir halka vardır. Amanita fulva’nın şapkası turuncu-kahverengidir ve volvası pas lekeli olabilir. Amanita crocea’nın şapkası sarı-turuncudur ve lamelleri krem rengindedir. Amanita ceciliae’nin şapkasında gri siğiller ve yılan derisi desenli bir sap vardır.",
+      "notes": "Bu gruptaki halkasız gri türler hâlâ gözden geçirilmektedir ve ad çoğu zaman geniş anlamda kullanılmıştır. Arazide teşhis, gri çizgili şapkaya, halkanın tamamen yokluğuna ve büyük, beyaz, torba biçimli volvaya dayanmalıdır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Ектомікоризний гриб листяних і мішаних лісів, що росте на ґрунті і також зазначений під хвойними. Трапляється по всій Європі. На відміну від багатьох інших видів роду Amanita, на ніжці немає кільця. Шапинка мишачо-сіра до сталево-сірої або сіро-коричневої, зазвичай без білих клаптиків покривала, з невеликим горбочком і сильно смугастим краєм. Велика біла мішкоподібна вольва вільно охоплює основу ніжки. Сірі мухомори без кільця утворюють складний комплекс, і кілька подібних європейських видів уже виділено, тому визначення цього виду в природі часто ненадійне.",
+      "cap": "Шапинка має 5–10 см у діаметрі. Спочатку яйцеподібна, потім розкривається і стає плоскою, завжди з невеликим піднятим горбочком. Поверхня гладка і трохи блискуча, мишачо-сіра до сталево-сірої або сіро-коричнева, зазвичай без білих залишків покривала. Край має чіткі радіальні смужки, що заходять далеко від краю всередину. М'якуш під шкіркою білий.",
+      "hymenium": "Пластинки білі, густі, вільні або лише злегка прирослі до ніжки.",
+      "stipe": "Ніжка 10–15 см заввишки і 1–1,5 см завтовшки, трохи звужується до верхівки, біла або слабко забарвлена в колір шапинки і з віком порожниста. Кільця і сліду від кільця немає. Біля основи велика біла перетинчаста мішкоподібна вольва вільно охоплює ніжку, яка не є бульбоподібною.",
+      "flesh": "М'якуш білий, тонкий і крихкий і не змінює кольору на розрізі. Запах і смак не характерні.",
+      "sporePrint": "Споровий порошок білий. Спори кулясті, гладкі, 8–12 µm у діаметрі, інамілоїдні.",
+      "habitat": "Росте поодинці або невеликими групами на ґрунті в листяних і мішаних лісах як ектомікоризний вид з червня до жовтня. Зазначений також у хвойних лісах.",
+      "uses": "Іноді його подають як їстівний після ретельного приготування, але він не цінується, м'якуш тонкий і крихкий, а сирі або недостатньо приготовані плодові тіла нібито спричиняли легке отруєння. Оскільки цей рід охоплює смертельно отруйні види, а мухомори без кільця легко з ними сплутати, його не можна їсти сирим і не можна їсти, якщо визначення не є певним.",
+      "confusion": "Його можна сплутати зі смертельно отруйним Amanita phalloides, у якого зеленувато-оливкова шапинка, кільце у вигляді спіднички і бульбоподібна основа всередині вольви. У Amanita pantherina білі бородавки на шапинці і кільце. У Amanita fulva помаранчево-коричнева шапинка і вольва, яка може бути іржаво-плямистою. У Amanita crocea жовто-помаранчева шапинка і кремові пластинки. У Amanita ceciliae сірі бородавки на шапинці і ніжка з малюнком зміїної шкіри.",
+      "notes": "Сірі види без кільця в цій групі досі переглядають, і назву часто застосовували широко. Визначення в природі має спиратися на сіру смугасту шапинку, повну відсутність кільця і велику білу мішкоподібну вольву.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%BE%D0%BA_%D1%81%D1%96%D1%80%D0%B8%D0%B9"
+      ],
+      "label": "Поплавок сірий"
+    },
+    "zh": {
+      "description": "落葉林與混交林的外生菌根真菌，生於地面，也曾紀錄於針葉樹下。分布於整個歐洲。與許多其他Amanita屬物種不同，菌柄上沒有菌環。菌蓋呈鼠灰色至鋼灰色或灰褐色，通常沒有白色的菌幕斑塊，具小凸起，邊緣有明顯條紋。大型白色囊狀菌托鬆鬆地包住菌柄基部。灰色無環的鵝膏類構成難以分辨的複合群，若干相似的歐洲物種已被分出，因此本種的野外鑑定往往不確定。",
+      "cap": "菌蓋直徑5–10 cm。起初呈卵形，之後展開成扁平，始終具一個小而隆起的凸起。表面平滑且略具光澤，呈鼠灰色至鋼灰色或灰褐色，通常沒有白色菌幕殘留。邊緣有清楚的放射狀條紋，從緣邊深入蓋面。表皮下方的菌肉為白色。",
+      "hymenium": "菌褶白色、密集，離生或僅略微著生於菌柄。",
+      "stipe": "菌柄高10–15 cm、粗1–1.5 cm，向頂端略為變細，白色或略帶菌蓋之色，老後中空。沒有菌環，也沒有菌環痕跡。基部有大型、白色、膜質的囊狀菌托，鬆鬆地包住非球莖狀的菌柄。",
+      "flesh": "菌肉白色、薄且易碎，切開後不變色。氣味與味道並無特徵。",
+      "sporePrint": "孢子印為白色。孢子球形、平滑，直徑8–12 µm，非澱粉質。",
+      "habitat": "作為外生菌根物種，在落葉林與混交林的地面上單生或成小群生長，見於6月至10月。針葉林中亦有紀錄。",
+      "uses": "有時被列為充分加熱後方可食用，但不被看重，菌肉薄且易碎，生食或加熱不足的子實體曾被報告引起輕微中毒。由於本屬包含致命物種，且無環鵝膏容易與之混淆，不應生食，鑑定不確定時也不應食用。",
+      "confusion": "可能與致命的Amanita phalloides混淆，後者具綠橄欖色菌蓋、裙狀菌環，以及菌托內的球莖狀基部。Amanita pantherina的菌蓋上有白色疣並具菌環。Amanita fulva具橙褐色菌蓋，菌托可能有鏽色斑點。Amanita crocea具黃橙色菌蓋與乳白色菌褶。Amanita ceciliae的菌蓋上有灰色疣，菌柄呈蛇皮紋。",
+      "notes": "本群灰色無環的物種仍在修訂中，學名常被寬泛使用。野外鑑定應依據灰色具條紋的菌蓋、完全沒有菌環，以及大型白色囊狀菌托。",
+      "names": [
+        "灰托鹅膏"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q913459",
+        "https://api.gbif.org/v1/species/5240306/vernacularNames"
+      ],
+      "label": "灰鹅膏"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus vaginatus",
+      "author": "Bull.",
+      "year": 1783,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Agaricus plumbeus",
+      "author": "Schaeff.",
+      "year": 1774,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Amanitopsis vaginata",
+      "author": "(Bull.) Roze",
+      "year": 1876,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 277,
+  "citation": "Encycl. Méth. Bot. (Paris) 1(1): 109 (1783)"
 }
 ];
