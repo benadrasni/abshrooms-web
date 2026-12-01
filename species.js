@@ -279398,5 +279398,1947 @@ export const CATALOG = [
   "reserved": false,
   "id": 277,
   "citation": "Encycl. Méth. Bot. (Paris) 1(1): 109 (1783)"
+},
+{
+  "name": "Armillaria ostoyae",
+  "author": "(Romagn.) Herink",
+  "family": "Physalacriaceae",
+  "genus": "Armillaria",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Physalacriaceae",
+    "Armillaria"
+  ],
+  "summary": [
+    "Agaricales",
+    "Physalacriaceae",
+    "Armillaria"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "dark"
+  ],
+  "capFrom": 5.0,
+  "capTo": 15.0,
+  "stipeHeightFrom": 6.0,
+  "stipeHeightTo": 15.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "тъмна медена гъба",
+    "cs": "václavka smrková",
+    "da": "Mørk honningsvamp",
+    "de": "Dunkler Hallimasch",
+    "en": "Dark Honey Fungus",
+    "et": "tõmmu külmaseen",
+    "fi": "mäntymesisieni",
+    "fr": "Armillaire d'Ostoya",
+    "hu": "Sötétpikkelyes tuskógomba",
+    "ja": "オニナラタケ",
+    "nl": "Sombere honingzwam",
+    "pl": "Opieńka ciemna",
+    "pt": "Armilária-escura",
+    "ru": "Опёнок тёмный",
+    "sk": "podpňovka smreková",
+    "sv": "mörkfjällig honungsskivling",
+    "uk": "Опеньок осінній темний",
+    "zh": "奥氏蜜环菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "václavka tmavá",
+      "václavka Ostoyova"
+    ],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [
+      "tõmmu-külmaseen"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Armillaire des résineux",
+      "Armillaire obscure"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [
+      "podpňovka tmavá"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [
+      "Опеньок темний"
+    ],
+    "zh": [
+      "奧氏蜜環菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/armillaria-ostoyae.php",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=134992",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=134992",
+      "https://www.nahuby.sk/atlas-hub/Armillaria-ostoyae/podpnovka-tmava/vaclavka-smrkova/ID981",
+      "https://botany.cz/cs/armillaria-ostoyae/",
+      "https://api.gbif.org/v1/species/2536899",
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://api.gbif.org/v1/species/2536899/synonyms",
+      "https://www.catalogueoflife.org/data/taxon/5W4S7",
+      "https://api.checklistbank.org/dataset/3LR/taxon/5W4S7",
+      "https://www.wikidata.org/wiki/Q917989",
+      "https://en.wikipedia.org/wiki/Armillaria_ostoyae",
+      "https://www.inaturalist.org/taxa/192381"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "cs": [
+      "https://botany.cz/cs/armillaria-ostoyae/",
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381",
+      "https://cs.wikipedia.org/wiki/V%C3%A1clavka_smrkov%C3%A1",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381",
+      "https://de.wikipedia.org/wiki/Dunkler_Hallimasch",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "es": [],
+    "et": [
+      "https://www.inaturalist.org/taxa/192381",
+      "https://et.wikipedia.org/wiki/T%C3%B5mmu_k%C3%BClmaseen",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.inaturalist.org/taxa/192381",
+      "https://fi.wikipedia.org/wiki/M%C3%A4ntymesisieni",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381",
+      "https://hu.wikipedia.org/wiki/S%C3%B6t%C3%A9tpikkelyes_tusk%C3%B3gomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.wikidata.org/wiki/Q917989",
+      "https://www.inaturalist.org/taxa/192381"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381",
+      "https://nl.wikipedia.org/wiki/Sombere_honingzwam",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "no": [],
+    "pl": [
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381",
+      "https://pl.wikipedia.org/wiki/Opie%C5%84ka_ciemna",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "pt": [
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381"
+    ],
+    "ro": [],
+    "ru": [
+      "https://www.inaturalist.org/taxa/192381",
+      "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D1%91%D0%BD%D0%BE%D0%BA_%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Armillaria-ostoyae/podpnovka-tmava/vaclavka-smrkova/ID981",
+      "https://botany.cz/cs/armillaria-ostoyae/",
+      "https://api.gbif.org/v1/species/2536899/vernacularNames",
+      "https://www.inaturalist.org/taxa/192381",
+      "https://sk.wikipedia.org/wiki/Podp%C5%88ovka_smrekov%C3%A1"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/192381",
+      "https://sv.wikipedia.org/wiki/M%C3%B6rkfj%C3%A4llig_honungsskivling",
+      "https://www.wikidata.org/wiki/Q917989"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.wikidata.org/wiki/Q917989",
+      "https://www.inaturalist.org/taxa/192381"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q917989",
+      "https://www.inaturalist.org/taxa/192381",
+      "https://api.gbif.org/v1/species/2536899/vernacularNames"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_1.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/5/52/Fonc_sa_Sacun_Gherd%C3%ABina_Armillaria_ostoyae.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_2.webp",
+      "author": "George Chernilevsky",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "source": "https://upload.wikimedia.org/wikipedia/commons/8/87/Armillaria_ostoyaea_2011_G2.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_3.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/446973220/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/443272811/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_5.webp",
+      "author": "Kryštof Boura",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/96204407/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Armillaria ostoyae.jpeg (JPEG image data, 896×1200 RGB, Exif orientation 1, 247777 bytes, mtime 2026-12-01 07:42:50 CST). Copied via CopyToBox to plate/source/Armillaria_ostoyae.jpeg and plate/supplied_original.jpg. SHA-256 6eba53c68fb6233047b76b14a625a442cc44e31a91f591047861f45d7b049700. No regeneration or repainting. A centred 48 px trim on the official colour-weighted multiply did not clip the typified Gemini signature, which remains fully legible in the lower right with a generous paper margin. Official colour-weighted multiply on official background.webp. Anatomy accepted after the official 1600 multiply: a dense tuft on a mossy conifer stump with dark-scaly red-brown caps and persistent rings bearing dark scales on the underside; a longitudinal section and an underside figure; bark peeled back showing black rhizomorphs and a white mycelial fan. No title, Latin name, caption, labels, figure letters or printed figure numbers. artScale 2.0 (2× upscale softness disclosed). paperPixelFraction 0.5467. clippedPixelFraction 0.0002838541666666667. @1600 SHA-256 5cf84779074d459f57cdeb94742f83d253d6b46dc6def586b4b6913f0a0cd02c; @400 SHA-256 927768f182814892a8b1cbb42582e37074573e09260fb7b2187147f43ec26727."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_1.webp",
+      "author": "Wolfgang Moroder",
+      "license": "CC BY-SA 3.0",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Fonc_sa_Sacun_Gherd%C3%ABina_Armillaria_ostoyae.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_2.webp",
+      "author": "George Chernilevsky",
+      "license": "Public domain",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Armillaria_ostoyaea_2011_G2.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_3.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/446973220/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443272811/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Physalacriaceae/Armillaria_ostoyae/Armillaria_ostoyae_5.webp",
+      "author": "Kryštof Boura",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/96204407/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر طفيلي ورمي يعيش على الخشب وينمو في عناقيد كثيفة على جذوع الجذور وجذوع الأشجار الصنوبرية، ولا سيما البيسية، وعلى أشجار أخرى أيضاً. وهو واسع الانتشار في أوروبا ويُعد آفة غابية خطيرة. القبعة بنية محمرّة إلى بنية داكنة ومغطاة بحراشف بنية داكنة إلى مسودّة تكون أكثف في المركز. للحلقة السميكة الدائمة حراشف بنية داكنة إلى مسودّة على وجهها السفلي وعلى حافتها. تحت اللحاء تمتد خيوط جذرية سوداء تشبه أربطة الأحذية. وقد يكوّن مستعمرات ميسيليوم كبيرة جداً وطويلة العمر.",
+      "cap": "القبعة عرضها 5 إلى 15 سم. تبدأ محدّبة ثم تستوي، وغالباً مع مركز منخفض قليلاً. السطح بني محمرّ إلى بني داكن، أبهت عندما يجف، ومغطى بحراشف بنية داكنة إلى مسودّة تكون أكثف في المركز. الحافة أقل حرشفية وتصبح مخطّطة بدقة مع التقدم في العمر.",
+      "hymenium": "الصفائح بيضاء ومتراصة ونازلة قليلاً على الساق، وتصبح كريمية إلى بُفّية وردية مع التقدم في العمر.",
+      "stipe": "الساق ارتفاعها 6 إلى 15 سم وسُمكها 0.5 إلى 1.5 سم، أسطوانية وغالباً ملتحمة عند القاعدة مع السوق المجاورة. وهي مبيضّة فوق الحلقة وبلون القبعة تحتها، وصوفية دقيقة. للحلقة السميكة المبيضّة الدائمة حراشف بنية داكنة إلى مسودّة على وجهها السفلي وعلى حافتها.",
+      "flesh": "اللحم أبيض ومتين ولا يتغيّر لونه عند القطع. والطعم غالباً حامض بقوة.",
+      "sporePrint": "طبعة الأبواغ بيضاء.",
+      "habitat": "ينمو في عناقيد كثيفة على الجذوع والجذور والسيقان، ولا سيما البيسية وغيرها من الصنوبريات، وعلى الأشجار عريضة الأوراق أيضاً. وهو طفيلي على الأشجار الحية ورمي على الخشب الميت. تحت اللحاء غالباً خيوط جذرية سوداء مسطحة ومروحة ميسيليوم بيضاء. يُثمر من يوليو إلى نوفمبر وهو واسع الانتشار في أوروبا.",
+      "uses": "يؤكل فقط بعد طبخه جيداً. السوق قاسية وعادةً ما تُطرح، وبعض الناس لا يهضمونه حتى بعد طبخ جيد. لا ينبغي أكله نيئاً، ومن يجربه لأول مرة ينبغي أن يأكل كمية صغيرة فقط. ولأن الأنواع الخشبية العنقودية في هذه المجموعة يسهل الخلط بينها وبين فطور سامة، فلا ينبغي أكله ما لم يكن التحديد مؤكداً.",
+      "confusion": "أنواع شبيهة تشمل Armillaria mellea الذي عادةً ما تكون قبّعته أصفر عسلي أبهت، بحراشف أندر وأدق، وحلقة أنحف بلا حراشف داكنة، وينمو في الغالب على الأشجار عريضة الأوراق. لـ Armillaria gallica قاعدة ساق صولجانية وحلقة عنكبوتية قصيرة العمر فقط. ليس لـ Desarmillaria tabescens حلقة. لـ Pholiota squarrosa حراشف خشنة قائمة على القبعة والساق، وصفائح تتحول إلى بني صدئي. Galerina marginata أصغر، بقبعة ملساء رطبة التغير، وصفائح بنية وحلقة رقيقة.",
+      "notes": "تحديد الأنواع العنقودية في هذه المجموعة غالباً صعب. أهم صفات الحقل لهذا النوع هي الحلقة الدائمة ذات الحراشف الداكنة وعادة النمو أساساً على الصنوبريات.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Паразитен и сапротрофен дървесен гъбен вид, който расте на гъсти кичури върху пънове, корени и стъбла на иглолистни, особено смърч, а също и върху други дървета. Разпространен е в Европа и е сериозен горски вредител. Гуглата е червеникавокафява до тъмнокафява и покрита с тъмнокафяви до черникави люспи, най-гъсти в центъра. Дебелият, траен пръстен има тъмнокафяви до черникави люспи от долната страна и по ръба. Под кората се разпростират черни, подобни на връзки ризоморфи. Може да образува много големи и дълговечни мицелни колонии.",
+      "cap": "Гуглата е с диаметър 5 до 15 cm. Отначало е изпъкнала, после се изравнява, често с леко вдлъбнат център. Повърхността е червеникавокафява до тъмнокафява, по-бледа в сухо състояние, и покрита с тъмнокафяви до черникави люспи, най-гъсти в центъра. Ръбът е по-слабо люспест и с възрастта става фино набразден.",
+      "hymenium": "Ламелите са бели, гъсти и леко низбягващи, с възрастта стават кремави до розовоохрави.",
+      "stipe": "Пънчето е високо 6 до 15 cm и дебело 0,5 до 1,5 cm, цилиндрично и често сраснало в основата със съседните пънчета. Над пръстена е белезникаво, под него обагрено като гуглата, фино вълнесто. Дебелият, белезникав, траен пръстен има тъмнокафяви до черникави люспи от долната страна и по ръба.",
+      "flesh": "Месото е бяло и твърдо и не променя цвета си при разрез. Вкусът често е силно кисел.",
+      "sporePrint": "Споров прашец е бял.",
+      "habitat": "Расте на гъсти кичури върху пънове, корени и стъбла, особено на смърч и други иглолистни, а също и върху широколистни дървета. Паразитира върху живи дървета и е сапротрофен върху мъртва дървесина. Под кората често има плоски черни ризоморфи и бял ветрилообразен мицел. Плододава от юли до ноември и е разпространен в Европа.",
+      "uses": "Ядлив е само след старателно сваряване. Пънчетата са жилави и обикновено се изхвърлят, а някои хора не го понасят дори добре сварен. Не трябва да се яде суров, а при първо опитване трябва да се изяде само малко количество. Тъй като кичурестите дървесни видове от тази група лесно се бъркат помежду си и с отровни гъби, не трябва да се яде, докато определянето не е сигурно.",
+      "confusion": "Подобни видове са Armillaria mellea, който обикновено има по-бледа меденожълта гугла с по-редки и по-фини люспи, по-тънък пръстен без тъмни люспи и по-често расте на широколистни дървета. Armillaria gallica има бухалковидно удебелена основа на пънчето и само паяжиновиден, краткотраен пръстен. Desarmillaria tabescens няма пръстен. Pholiota squarrosa има настръхнали, стърчащи люспи по гуглата и пънчето и ламели, които стават ръждивокафяви. Galerina marginata е по-малък, с гладка хигрофанна гугла, кафяви ламели и тънък пръстен.",
+      "notes": "Определянето на кичурестите видове от тази група често е трудно. Най-полезните полеви белези на този вид са тъмнолюспестият траен пръстен и растежът главно върху иглолистни.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "тъмна медена гъба"
+    },
+    "cs": {
+      "description": "Parazitická a saprotrofní dřevokazná houba, která roste v hustých trsech na pařezech, kořenech a kmenech jehličnanů, zejména smrku, a také na jiných dřevinách. Je rozšířená v Evropě a je závažným lesnickým škůdcem. Klobouk je červenohnědý až tmavohnědý a pokrytý tmavohnědými až černavými šupinami, které jsou nejhustší ve středu. Tlustý, vytrvalý prsten má na spodní straně a na okraji tmavohnědé až černavé šupiny. Pod kůrou se rozrůstají černé, tkaničkám podobné rhizomorfy. Může tvořit velmi rozsáhlá a dlouhověká podhoubí.",
+      "cap": "Klobouk má 5 až 15 cm v průměru. Nejprve je vyklenutý a později se zploští, často s mírně prohloubeným středem. Povrch je červenohnědý až tmavohnědý, za sucha bledší, a pokrytý tmavohnědými až černavými šupinami, které jsou nejhustší ve středu. Okraj je méně šupinatý a stářím se stává jemně rýhovaným.",
+      "hymenium": "Lupeny jsou bílé, husté a mírně sbíhavé, stářím krémové až narůžověle okrové.",
+      "stipe": "Třeň je 6 až 15 cm vysoký a 0,5 až 1,5 cm tlustý, válcovitý a často srostlý na bázi se sousedními třeni. Nad prstenem je bělavý a pod ním zbarvený jako klobouk, jemně plstnatý. Tlustý, bělavý, vytrvalý prsten má na spodní straně a na okraji tmavohnědé až černavé šupiny.",
+      "flesh": "Dužnina je bílá a pevná a na řezu nemění barvu. Chuť je často silně kyselá.",
+      "sporePrint": "Výtrusný prach je bílý.",
+      "habitat": "Roste v hustých trsech na pařezech, kořenech a kmenech, zejména smrku a jiných jehličnanů, a také na listnatých dřevinách. Je parazitická na živých stromech a saprotrofní na odumřelém dřevě. Pod kůrou jsou často ploché černé rhizomorfy a bílý vějíř podhoubí. Plodnice tvoří od července do listopadu a je rozšířená v Evropě.",
+      "uses": "Jedlá je pouze po důkladné tepelné úpravě. Třeně jsou tuhé a obvykle se odhazují a někteří lidé ji nestráví ani po důkladné úpravě. Neměla by se jíst syrová a při první ochutnávce je třeba sníst jen malé množství. Protože trsnaté dřevokazné druhy této skupiny se snadno zaměňují navzájem i s jedovatými houbami, neměla by se jíst, dokud není určení jisté.",
+      "confusion": "Záměna je možná s Armillaria mellea, která má obvykle bledší medově žlutý klobouk s řidšími a jemnějšími šupinami, tenčí prsten bez tmavých šupin a častěji roste na listnatých dřevinách. Armillaria gallica má kyjovitě ztlustlou bázi třeně a pouze pavučinový, krátce vytrvávající prsten. Desarmillaria tabescens nemá prsten. Pholiota squarrosa má na klobouku i třeni ježíci, odstávající šupiny a lupeny, které rezavějí. Galerina marginata je menší, s hladkým, hygrofánním kloboukem, hnědými lupeny a tenkým prstenem.",
+      "notes": "Určování trsnatých druhů této skupiny je často obtížné. Nejužitečnějšími znaky v terénu jsou u tohoto druhu tmavě šupinatý vytrvalý prsten a výskyt především na jehličnanech.",
+      "names": [
+        "václavka tmavá",
+        "václavka Ostoyova"
+      ],
+      "sourceUrls": [
+        "https://botany.cz/cs/armillaria-ostoyae/",
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381",
+        "https://cs.wikipedia.org/wiki/V%C3%A1clavka_smrkov%C3%A1",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "václavka smrková"
+    },
+    "da": {
+      "description": "En parasitisk og saprotrof vedboende svamp, der vokser i tætte knipper på stubbe, rødder og stammer af nåletræer, især gran, og også på andre træer. Den er udbredt i Europa og en alvorlig skadegører i skovbruget. Hatten er rødbrun til mørkebrun og dækket af mørkebrune til sortagtige skæl, der er tættest i midten. En tyk, vedvarende ring har mørkebrune til sortagtige skæl på undersiden og kanten. Under barken spreder sig sorte, snørebåndslignende rhizomorfer. Den kan danne meget store, langlivede myceliekolonier.",
+      "cap": "Hatten er 5 til 15 cm bred. Den er først hvælvet og flader senere ud, ofte med et let nedtrykt midte. Overfladen er rødbrun til mørkebrun, blegere i tør tilstand, og dækket af mørkebrune til sortagtige skæl, der er tættest i midten. Randen er mindre skællet og bliver med alderen fint stribet.",
+      "hymenium": "Lamellerne er hvide, tætte og let nedløbende og bliver med alderen cremefarvede til rosa-okker.",
+      "stipe": "Stokken er 6 til 15 cm høj og 0,5 til 1,5 cm tyk, cylindrisk og ofte sammenvokset ved basis med nabostokke. Over ringen er den hvidlig, under den hatfarvet, og fint ulden. En tyk, hvidlig, vedvarende ring har mørkebrune til sortagtige skæl på undersiden og kanten.",
+      "flesh": "Kødet er hvidt og fast og skifter ikke farve ved gennemskæring. Smagen er ofte stærkt syrlig.",
+      "sporePrint": "Sporeaftrykket er hvidt.",
+      "habitat": "Den vokser i tætte knipper på stubbe, rødder og stammer, især af gran og andre nåletræer, og også på løvtræer. Den er parasitisk på levende træer og saprotrof på dødt ved. Under barken findes ofte flade sorte rhizomorfer og en hvid mycelievifte. Den frugter fra juli til november og er udbredt i Europa.",
+      "uses": "Den er kun spiselig efter grundig kogning. Stokkene er seje og kasseres sædvanligvis, og nogle mennesker tåler den ikke engang efter omhyggelig tilberedning. Den bør ikke spises rå, og den, der prøver den første gang, bør kun spise en lille mængde. Fordi knippevoksende vedboende arter i denne gruppe let forveksles med hinanden og med giftige svampe, bør den kun spises, når bestemmelsen er sikker.",
+      "confusion": "Forvekslingsmuligheder er Armillaria mellea, som sædvanligvis har en blegere honninggul hat med sparsommere, finere skæl, en tyndere ring uden mørke skæl og oftere vokser på løvtræer. Armillaria gallica har en kølleformet fortykket stokbasis og kun en spindelvævsagtig, kortlivet ring. Desarmillaria tabescens har ingen ring. Pholiota squarrosa har raggende, udstående skæl på hat og stok og lameller, der bliver rustbrune. Galerina marginata er mindre, med en glat, hygrofan hat, brune lameller og en tynd ring.",
+      "notes": "Bestemmelse af knippevoksende arter i denne gruppe er ofte vanskelig. De mest nyttige feltkendetegn hos denne art er den mørktskællede vedvarende ring og væksten hovedsagelig på nåletræer.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381"
+      ],
+      "label": "Mørk honningsvamp"
+    },
+    "de": {
+      "description": "Ein parasitisch und saprotroph holzbewohnender Pilz, der in dichten Büscheln an Stümpfen, Wurzeln und Stämmen von Nadelbäumen, besonders der Fichte, und auch an anderen Bäumen wächst. Er ist in Europa weit verbreitet und ein ernsthafter Forstschädling. Der Hut ist rotbraun bis dunkelbraun und mit dunkelbraunen bis schwärzlichen Schuppen bedeckt, die in der Mitte am dichtesten stehen. Ein dicker, bleibender Ring trägt auf der Unterseite und am Rand dunkelbraune bis schwärzliche Schuppen. Unter der Rinde breiten sich schwarze, schnürsenkelartige Rhizomorphen aus. Er kann sehr große, langlebige Myzelkolonien bilden.",
+      "cap": "Der Hut ist 5 bis 15 cm breit. Er ist zuerst gewölbt und flacht sich ab, oft mit leicht eingedrückter Mitte. Die Oberfläche ist rotbraun bis dunkelbraun, im Trockenen blasser, und mit dunkelbraunen bis schwärzlichen Schuppen bedeckt, die in der Mitte am dichtesten stehen. Der Rand ist weniger schuppig und wird mit dem Alter fein gerieft.",
+      "hymenium": "Die Lamellen sind weiß, gedrängt und leicht herablaufend und werden im Alter cremefarben bis rosaocker.",
+      "stipe": "Der Stiel ist 6 bis 15 cm hoch und 0,5 bis 1,5 cm dick, zylindrisch und oft an der Basis mit benachbarten Stielen verwachsen. Oberhalb des Ringes ist er weißlich, unterhalb hutfarben und fein wollig. Ein dicker, weißlicher, bleibender Ring trägt auf der Unterseite und am Rand dunkelbraune bis schwärzliche Schuppen.",
+      "flesh": "Das Fleisch ist weiß und fest und verändert sich beim Anschneiden nicht in der Farbe. Der Geschmack ist oft stark säuerlich.",
+      "sporePrint": "Das Sporenpulver ist weiß.",
+      "habitat": "Er wächst in dichten Büscheln an Stümpfen, Wurzeln und Stämmen, besonders von Fichten und anderen Nadelbäumen, und auch an Laubbäumen. Er ist parasitisch an lebenden Bäumen und saprotroph an Totholz. Unter der Rinde sind oft flache schwarze Rhizomorphen und ein weißer Myzelfächer vorhanden. Er fruktifiziert von Juli bis November und ist in Europa weit verbreitet.",
+      "uses": "Er ist nur nach gründlichem Kochen essbar. Die Stiele sind zäh und werden gewöhnlich verworfen, und manche Menschen vertragen ihn auch nach guter Zubereitung nicht. Er sollte nicht roh gegessen werden, und wer ihn zum ersten Mal versucht, sollte nur eine kleine Menge essen. Weil büschelige holzbewohnende Arten dieser Gruppe leicht miteinander und mit giftigen Pilzen verwechselt werden, sollte er nur bei sicherer Bestimmung gegessen werden.",
+      "confusion": "Verwechslungsmöglichkeiten bestehen mit Armillaria mellea, die gewöhnlich einen blasseren honiggelben Hut mit spärlicheren, feineren Schuppen, einen dünneren Ring ohne dunkle Schuppen hat und häufiger an Laubbäumen wächst. Armillaria gallica hat eine keulig verdickte Stielbasis und nur einen spinnwebigen, kurzlebigen Ring. Desarmillaria tabescens hat keinen Ring. Pholiota squarrosa hat zottige, abstehende Schuppen an Hut und Stiel und Lamellen, die rostbraun werden. Galerina marginata ist kleiner, mit glattem, hygrophanem Hut, braunen Lamellen und einem dünnen Ring.",
+      "notes": "Die Bestimmung büscheliger Arten dieser Gruppe ist oft schwierig. Die nützlichsten Feldmerkmale dieser Art sind der dunkel beschuppte bleibende Ring und das vorwiegende Wachstum an Nadelbäumen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381",
+        "https://de.wikipedia.org/wiki/Dunkler_Hallimasch",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "Dunkler Hallimasch"
+    },
+    "en": {
+      "description": "A parasitic and saprotrophic wood-inhabiting fungus that grows in dense clusters on the stumps, roots and trunks of conifers, especially spruce, and also on other trees. It is widespread in Europe and is a serious forestry pest. The cap is red-brown to dark brown and covered with dark brown to blackish scales that are densest at the centre. A thick, persistent ring has dark brown to blackish scales on its underside and edge. Black bootlace-like rhizomorphs spread under the bark. It can form very large, long-lived mycelial colonies.",
+      "cap": "The cap is 5 to 15 cm across. It starts convex and flattens, often with a slightly depressed centre. The surface is red-brown to dark brown, paler when dry, and covered with dark brown to blackish scales that are densest at the centre. The margin is less scaly and becomes finely striate with age.",
+      "hymenium": "The gills are white, crowded, and slightly decurrent, becoming cream to pinkish-buff with age.",
+      "stipe": "The stem is 6 to 15 cm tall and 0.5 to 1.5 cm thick, cylindrical, and often fused at the base with neighbouring stems. It is whitish above the ring and coloured like the cap below it, and finely woolly. A thick, whitish, persistent ring has dark brown to blackish scales on its underside and edge.",
+      "flesh": "The flesh is white and firm and does not change colour when cut. The taste is often strongly acidic.",
+      "sporePrint": "The spore print is white.",
+      "habitat": "It grows in dense clusters on stumps, roots and trunks, especially of spruce and other conifers, and also on broadleaved trees. It is parasitic on living trees and saprotrophic on dead wood. Flat black rhizomorphs and a white mycelial fan are often present under the bark. It fruits from July to November and is widespread in Europe.",
+      "uses": "It is edible only when thoroughly cooked. The stems are tough and are usually discarded, and some people cannot digest it even when it is well cooked. It should not be eaten raw, and anyone trying it for the first time should eat only a small amount. Because clustered wood-inhabiting species in this group are easy to confuse with one another and with poisonous fungi, it should not be eaten unless the identification is certain.",
+      "confusion": "It can be confused with Armillaria mellea, which usually has a paler honey-yellow cap with sparser, finer scales, a thinner ring without dark scales, and more often grows on broadleaved trees. Armillaria gallica has a club-shaped stem base and only a cobwebby, short-lived ring. Desarmillaria tabescens has no ring. Pholiota squarrosa has shaggy, upturned scales on the cap and stem, and gills that turn rusty brown. Galerina marginata is smaller, with a smooth, hygrophanous cap, brown gills, and a thin ring.",
+      "notes": "Identification of clustered species in this group is often difficult. The dark-scaled persistent ring and the habit of growing mainly on conifers are the most useful field characters for this species.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/armillaria-ostoyae.php",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=134992",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=134992",
+        "https://www.nahuby.sk/atlas-hub/Armillaria-ostoyae/podpnovka-tmava/vaclavka-smrkova/ID981",
+        "https://botany.cz/cs/armillaria-ostoyae/",
+        "https://api.gbif.org/v1/species/2536899",
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://api.gbif.org/v1/species/2536899/synonyms",
+        "https://www.catalogueoflife.org/data/taxon/5W4S7",
+        "https://api.checklistbank.org/dataset/3LR/taxon/5W4S7",
+        "https://www.wikidata.org/wiki/Q917989",
+        "https://en.wikipedia.org/wiki/Armillaria_ostoyae",
+        "https://www.inaturalist.org/taxa/192381"
+      ],
+      "label": "Dark Honey Fungus"
+    },
+    "es": {
+      "description": "Un hongo lignícola parásito y saprotrofo que crece en densos ramos sobre tocones, raíces y troncos de coníferas, especialmente la pícea, y también sobre otros árboles. Está extendido en Europa y es una plaga forestal grave. El sombrero es pardo-rojizo a pardo oscuro y cubierto de escamas pardo oscuras a negruzcas, más densas en el centro. Un anillo grueso y persistente tiene escamas pardo oscuras a negruzcas en el envés y el borde. Bajo la corteza se extienden rizomorfos negros, a modo de cordones. Puede formar colonias miceliares muy grandes y longevas.",
+      "cap": "El sombrero mide de 5 a 15 cm de diámetro. Empieza convexo y se aplana, a menudo con el centro ligeramente deprimido. La superficie es pardo-rojiza a pardo oscura, más pálida en seco, y cubierta de escamas pardo oscuras a negruzcas, más densas en el centro. El margen es menos escamoso y se vuelve finamente estriado con la edad.",
+      "hymenium": "Las láminas son blancas, apretadas y ligeramente decurrentes, y se vuelven crema a ante rosáceo con la edad.",
+      "stipe": "El pie mide de 6 a 15 cm de alto y de 0,5 a 1,5 cm de grosor, es cilíndrico y a menudo está soldado en la base con los pies vecinos. Es blanquecino por encima del anillo y del color del sombrero por debajo, y finamente lanoso. Un anillo grueso, blanquecino y persistente tiene escamas pardo oscuras a negruzcas en el envés y el borde.",
+      "flesh": "La carne es blanca y firme y no cambia de color al cortarla. El sabor es a menudo fuertemente ácido.",
+      "sporePrint": "La esporada es blanca.",
+      "habitat": "Crece en densos ramos sobre tocones, raíces y troncos, especialmente de pícea y otras coníferas, y también en árboles de hoja ancha. Es parásito de árboles vivos y saprotrofo en madera muerta. Bajo la corteza hay a menudo rizomorfos negros aplanados y un abanico miceliar blanco. Fructifica de julio a noviembre y está extendido en Europa.",
+      "uses": "Solo es comestible cuando se cocina a fondo. Los pies son duros y suelen desecharse, y algunas personas no lo digieren ni siquiera bien cocinado. No debe comerse crudo, y quien lo pruebe por primera vez debe tomar solo una pequeña cantidad. Como las especies lignícolas cespitosas de este grupo se confunden fácilmente entre sí y con hongos venenosos, no debe comerse si la identificación no es segura.",
+      "confusion": "Confusiones posibles con Armillaria mellea, que suele tener un sombrero amarillo miel más pálido, con escamas más escasas y más finas, un anillo más delgado sin escamas oscuras, y crece más a menudo en árboles de hoja ancha. Armillaria gallica tiene la base del pie claviforme y solo un anillo aracnoide y efímero. Desarmillaria tabescens no tiene anillo. Pholiota squarrosa tiene escamas erizadas y patentes en el sombrero y el pie, y láminas que se vuelven pardo-oxidadas. Galerina marginata es más pequeña, con sombrero liso e higrófano, láminas pardas y un anillo delgado.",
+      "notes": "La identificación de las especies cespitosas de este grupo suele ser difícil. Los caracteres de campo más útiles de esta especie son el anillo persistente de escamas oscuras y el hábito de crecer principalmente en coníferas.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Parasiitne ja saprotroofne puidul elav seen, mis kasvab tihedate kimpudena okaspuude, eriti kuuse, kändudel, juurtel ja tüvedel ning ka teistel puudel. Ta on Euroopas laialt levinud ja tõsine metsanduslik kahjur. Kübar on punakaspruun kuni tumepruun ja kaetud tumepruunide kuni mustjate soomustega, mis on kõige tihedamad keskel. Paksul, püsival rõngal on alumisel poolel ja serval tumepruunid kuni mustjad soomused. Koore all levivad mustad, paelataolised risomorfid. Ta võib moodustada väga suuri, pikaealisi mütseeliksasvustikke.",
+      "cap": "Kübar on 5 kuni 15 cm lai. Ta on algul kumer ja tasandub, sageli veidi sissevajunud keskosa. Pind on punakaspruun kuni tumepruun, kuivana kahvatum, ja kaetud tumepruunide kuni mustjate soomustega, mis on kõige tihedamad keskel. Serv on vähem soomuseline ja muutub vananedes peenelt vöödiliseks.",
+      "hymenium": "Eoslehed on valged, tihedad ja veidi jala külge laskuvad ning muutuvad vananedes kreemikaks kuni roosakaskollakaks.",
+      "stipe": "Jalg on 6 kuni 15 cm kõrge ja 0,5 kuni 1,5 cm jäme, silinderjas ja sageli alusel naaberjalgadega kokku kasvanud. Rõnga kohal on ta valkjas, allpool kübaravärvi ja peenelt villane. Paksul, valkjal, püsival rõngal on alumisel poolel ja serval tumepruunid kuni mustjad soomused.",
+      "flesh": "Seeneliha on valge ja kindel ega muuda lõikepinnal värvi. Maitse on sageli tugevalt hapukas.",
+      "sporePrint": "Eosetolm on valge.",
+      "habitat": "Ta kasvab tihedate kimpudena kändudel, juurtel ja tüvedel, eriti kuusel ja teistel okaspuudel ning ka lehtpuudel. Ta on parasiit elusatel puudel ja saprotroof surnud puidul. Koore all on sageli lamedad mustad risomorfid ja valge mütseeliviuhk. Ta viljub juulist novembrini ja on Euroopas laialt levinud.",
+      "uses": "Ta on söödav ainult pärast põhjalikku keetmist. Jalad on sitked ja tavaliselt visatakse ära ning mõned inimesed ei talu teda isegi hästi valmistatuna. Teda ei tohi süüa toorelt ja esmakordsel maitsmisel tuleks süüa ainult väike kogus. Kuna selle rühma kimpudena kasvavaid puiduseeni on kerge segi ajada omavahel ja mürgiste seentega, ei tohiks teda süüa enne, kui määrang on kindel.",
+      "confusion": "Sarnased liigid on Armillaria mellea, millel on tavaliselt kahvatum meevärvi kübar hõredamate ja peenemate soomustega, õhem rõngas ilma tumedate soomusteta ning mis kasvab sagedamini lehtpuudel. Armillaria gallica-l on nuiataoliselt jämenenud jalaalus ja ainult ämblikuvõrkjas, lühiealine rõngas. Desarmillaria tabescens-il ei ole rõngast. Pholiota squarrosa-l on kübara ja jala karvased, eemalehoiduvad soomused ning eoslehed, mis muutuvad roostepunakaspruuniks. Galerina marginata on väiksem, sileda, hügrofaanse kübara, pruunide eoslehtede ja õhukese rõngaga.",
+      "notes": "Selle rühma kimpudena kasvavate liikide määramine on sageli keeruline. Selle liigi kasulikemad välimääramistunnused on tumedasoomuseline püsiv rõngas ja kasv eelkõige okaspuudel.",
+      "names": [
+        "tõmmu-külmaseen"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/192381",
+        "https://et.wikipedia.org/wiki/T%C3%B5mmu_k%C3%BClmaseen",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "tõmmu külmaseen"
+    },
+    "fa": {
+      "description": "قارچی انگل و ساپروتروف که روی چوب زندگی می‌کند و به صورت دسته‌های متراکم روی کنده‌ها، ریشه‌ها و تنهٔ درختان سوزنی‌برگ، به‌ویژه نوئل، و نیز روی درختان دیگر می‌روید. در اروپا گسترده است و آفت جدی جنگل به‌شمار می‌رود. کلاهک قرمز-قهوه‌ای تا قهوه‌ای تیره است و با پولک‌های قهوه‌ای تیره تا سیاه‌فام پوشیده شده که در مرکز متراکم‌ترین‌اند. حلقه‌ای ضخیم و پایدار در سطح زیرین و لبه پولک‌های قهوه‌ای تیره تا سیاه‌فام دارد. زیر پوست ریزومورف‌های سیاه شبیه بند کفش گسترش می‌یابند. می‌تواند کلنی‌های میسیلیومی بسیار بزرگ و دیرپا تشکیل دهد.",
+      "cap": "کلاهک ۵ تا ۱۵ سانتی‌متر پهنا دارد. ابتدا محدب است و سپس پهن می‌شود، اغلب با مرکزی اندکی فرورفته. سطح قرمز-قهوه‌ای تا قهوه‌ای تیره است، در حالت خشک کم‌رنگ‌تر، و با پولک‌های قهوه‌ای تیره تا سیاه‌فام پوشیده شده که در مرکز متراکم‌ترین‌اند. حاشیه کمتر پولک‌دار است و با سن به‌طور ظریف شیاردار می‌شود.",
+      "hymenium": "تیغه‌ها سفید، متراکم و اندکی پایین‌رونده‌اند و با سن به رنگ کرم تا نخودی مایل به صورتی درمی‌آیند.",
+      "stipe": "ساقه ۶ تا ۱۵ سانتی‌متر بلندا و ۰٫۵ تا ۱٫۵ سانتی‌متر ضخامت دارد، استوانه‌ای است و اغلب در قاعده با ساقه‌های مجاور جوش خورده است. بالای حلقه مایل به سفید و پایین آن به رنگ کلاهک است و پرز ظریف دارد. حلقه‌ای ضخیم، مایل به سفید و پایدار در سطح زیرین و لبه پولک‌های قهوه‌ای تیره تا سیاه‌فام دارد.",
+      "flesh": "گوشت سفید و سفت است و هنگام برش رنگ عوض نمی‌کند. طعم اغلب به‌شدت ترش است.",
+      "sporePrint": "نقش هاگ سفید است.",
+      "habitat": "به صورت دسته‌های متراکم روی کنده‌ها، ریشه‌ها و تنه‌ها می‌روید، به‌ویژه نوئل و دیگر سوزنی‌برگان، و نیز روی درختان پهن‌برگ. روی درختان زنده انگل و روی چوب مرده ساپروتروف است. زیر پوست اغلب ریزومورف‌های سیاه تخت و بادبزن میسیلیومی سفید دیده می‌شود. از ژوئیه تا نوامبر میوه‌دهی می‌کند و در اروپا گسترده است.",
+      "uses": "تنها پس از پخت کامل خوراکی است. ساقه‌ها سفت‌اند و معمولاً دور ریخته می‌شوند و برخی افراد حتی پس از پخت خوب آن را هضم نمی‌کنند. نباید خام خورده شود و کسی که برای نخستین بار آن را می‌آزماید باید فقط مقدار کمی بخورد. چون گونه‌های چوبی دسته‌ای این گروه به‌آسانی با یکدیگر و با قارچ‌های سمی اشتباه می‌شوند، نباید خورده شود مگر آنکه شناسایی قطعی باشد.",
+      "confusion": "گونه‌های مشابه شامل Armillaria mellea است که معمولاً کلاهک زرد عسلی کم‌رنگ‌تری با پولک‌های پراکنده‌تر و ظریف‌تر، حلقه‌ای نازک‌تر بدون پولک تیره دارد و بیشتر روی درختان پهن‌برگ می‌روید. Armillaria gallica قاعدهٔ ساقهٔ گرزی‌شکل و فقط حلقه‌ای تارعنکبوتی و کوتاه‌عمر دارد. Desarmillaria tabescens حلقه ندارد. Pholiota squarrosa روی کلاهک و ساقه پولک‌های ژولیده و برگشته دارد و تیغه‌هایی که قهوه‌ای زنگاری می‌شوند. Galerina marginata کوچک‌تر است، با کلاهک صاف و هیگروفان، تیغه‌های قهوه‌ای و حلقه‌ای نازک.",
+      "notes": "شناسایی گونه‌های دسته‌ای این گروه اغلب دشوار است. مفیدترین نشانه‌های صحرایی این گونه حلقهٔ پایدار پولک‌دار تیره و رویش عمدتاً روی سوزنی‌برگان است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Loiselävä ja saprotrofinen puussa elävä sieni, joka kasvaa tiheinä ryhminä havupuiden, erityisesti kuusen, kannoilla, juurilla ja rungoilla sekä myös muilla puilla. Se on laajalle levinnyt Euroopassa ja vakava metsätuholainen. Lakki on punaruskea tai tummanruskea ja peittynyt tummanruskeisiin tai mustanruskeisiin suomuihin, jotka ovat tiheimmät keskellä. Paksussa, pysyvässä renkaassa on alapinnalla ja reunassa tummanruskeita tai mustanruskeita suomuja. Kaarnan alla leviää mustia, kengännauhamaisia risomorfimuodostumia. Se voi muodostaa hyvin suuria, pitkäikäisiä rihmastokasvustoja.",
+      "cap": "Lakki on 5–15 cm leveä. Se on aluksi kupera ja litistyy, usein hieman painuneella keskellä. Pinta on punaruskea tai tummanruskea, kuivana vaaleampi, ja peittynyt tummanruskeisiin tai mustanruskeisiin suomuihin, jotka ovat tiheimmät keskellä. Lakin reuna on vähemmän suomuinen ja muuttuu iän myötä hienosti uurteiseksi.",
+      "hymenium": "Heltat ovat valkoiset, tiheät ja hieman jalkaa myöten alaspäin juoksevat ja muuttuvat iän myötä kermanvärisiksi tai vaaleanpunertavanokraan.",
+      "stipe": "Jalka on 6–15 cm korkea ja 0,5–1,5 cm paksu, lieriömäinen ja usein tyvestä yhteenkasvanut naapurijalkojen kanssa. Renkaan yläpuolelta se on valkeahko, alapuolelta lakin värinen ja hienon villakarvainen. Paksussa, valkeahkossa, pysyvässä renkaassa on alapinnalla ja reunassa tummanruskeita tai mustanruskeita suomuja.",
+      "flesh": "Malto on valkoista ja kiinteää eikä muuta väriään leikkauspinnalta. Maku on usein voimakkaan hapan.",
+      "sporePrint": "Itiöpöly on valkoista.",
+      "habitat": "Se kasvaa tiheinä ryhminä kannoilla, juurilla ja rungoilla, erityisesti kuusen ja muiden havupuiden, sekä myös lehtipuilla. Se on loinen elävissä puissa ja saprotrofi kuolleessa puussa. Kaarnan alla on usein litteitä mustia risomorfimuodostumia ja valkoinen rihmastoviuhka. Se itiöemii heinäkuusta marraskuuhun ja on laajalle levinnyt Euroopassa.",
+      "uses": "Se on syötävä vasta huolellisen kypsennyksen jälkeen. Jalat ovat sitkeitä ja yleensä heitetään pois, eivätkä jotkut ihmiset siedä sitä edes hyvin kypsennettynä. Sitä ei saa syödä raakana, ja ensimmäisellä kerralla kannattaa syödä vain pieni määrä. Koska tämän ryhmän ryhmissä kasvavat puusienet on helppo sekoittaa toisiinsa ja myrkyllisiin sieniin, sitä ei pidä syödä ennen kuin määritys on varma.",
+      "confusion": "Näköislajeja ovat Armillaria mellea, jolla on yleensä vaaleampi hunajankeltainen lakki harvemmilla ja hienommilla suomuilla, ohuempi rengas ilman tummia suomuja, ja joka kasvaa useammin lehtipuilla. Armillaria gallica -lajilla on nuijamaisesti paksuuntunut jalan tyvi ja vain hämähäkinseittimäinen, lyhytikäinen rengas. Desarmillaria tabescens -lajilla ei ole rengasta. Pholiota squarrosa -lajilla on lakin ja jalan karhean pörhöisiä, pystyjä suomuja sekä helttoja, jotka muuttuvat ruosteenruskeiksi. Galerina marginata on pienempi, sileä- ja hygrofaanilakkinen, ruskeahelttainen ja ohutrenkainen.",
+      "notes": "Tämän ryhmän ryhmissä kasvavien lajien määritys on usein vaikeaa. Tämän lajin hyödyllisimmät maastotuntomerkit ovat tummasuomuinen pysyvä rengas ja kasvu pääasiassa havupuilla.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/192381",
+        "https://fi.wikipedia.org/wiki/M%C3%A4ntymesisieni",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "mäntymesisieni"
+    },
+    "fr": {
+      "description": "Un champignon lignicole parasite et saprotrophe qui pousse en touffes denses sur les souches, les racines et les troncs des conifères, surtout l'épicéa, et aussi sur d'autres arbres. Il est répandu en Europe et constitue un grave ravageur forestier. Le chapeau est brun-rouge à brun foncé et couvert d'écailles brun foncé à noirâtres, les plus denses au centre. Un anneau épais et persistant porte des écailles brun foncé à noirâtres sur sa face inférieure et son bord. Sous l'écorce s'étendent des rhizomorphes noirs, en forme de lacets. Il peut former de très grandes colonies mycéliennes longtemps vivaces.",
+      "cap": "Le chapeau mesure 5 à 15 cm de diamètre. Il est d'abord convexe puis s'étale, souvent avec un centre légèrement déprimé. La surface est brun-rouge à brun foncé, plus pâle à l'état sec, et couverte d'écailles brun foncé à noirâtres, les plus denses au centre. La marge est moins écailleuse et devient finement striée avec l'âge.",
+      "hymenium": "Les lames sont blanches, serrées et légèrement décurrentes, devenant crème à chamois rosâtre avec l'âge.",
+      "stipe": "Le pied mesure 6 à 15 cm de haut et 0,5 à 1,5 cm d'épaisseur, cylindrique et souvent soudé à la base aux pieds voisins. Il est blanchâtre au-dessus de l'anneau et de la couleur du chapeau en dessous, finement laineux. Un anneau épais, blanchâtre et persistant porte des écailles brun foncé à noirâtres sur sa face inférieure et son bord.",
+      "flesh": "La chair est blanche et ferme et ne change pas de couleur à la coupe. La saveur est souvent fortement acide.",
+      "sporePrint": "La sporée est blanche.",
+      "habitat": "Il pousse en touffes denses sur les souches, les racines et les troncs, surtout d'épicéa et d'autres conifères, et aussi sur les feuillus. Il est parasite des arbres vivants et saprotrophe sur le bois mort. Sous l'écorce se trouvent souvent des rhizomorphes noirs aplatis et un éventail mycélien blanc. Il fructifie de juillet à novembre et est répandu en Europe.",
+      "uses": "Il n'est comestible qu'après une cuisson soigneuse. Les pieds sont coriaces et sont habituellement écartés, et certaines personnes ne le digèrent pas même bien cuit. Il ne doit pas être consommé cru, et quiconque l'essaie pour la première fois ne devrait en manger qu'une petite quantité. Parce que les espèces lignicoles en touffes de ce groupe se confondent facilement entre elles et avec des champignons toxiques, il ne doit être consommé que si l'identification est certaine.",
+      "confusion": "Confusions possibles avec Armillaria mellea, qui a d'ordinaire un chapeau jaune miel plus pâle, à écailles plus clairsemées et plus fines, un anneau plus mince sans écailles sombres, et pousse plus souvent sur les feuillus. Armillaria gallica a une base de pied en massue et seulement un anneau arachnoïde, éphémère. Desarmillaria tabescens n'a pas d'anneau. Pholiota squarrosa a des écailles hirsutes, relevées, sur le chapeau et le pied, et des lames qui deviennent brun rouille. Galerina marginata est plus petit, avec un chapeau lisse et hygrophane, des lames brunes et un anneau mince.",
+      "notes": "L'identification des espèces en touffes de ce groupe est souvent difficile. Les caractères de terrain les plus utiles chez cette espèce sont l'anneau persistant à écailles sombres et la croissance surtout sur les conifères.",
+      "names": [
+        "Armillaire des résineux",
+        "Armillaire obscure"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381"
+      ],
+      "label": "Armillaire d'Ostoya"
+    },
+    "he": {
+      "description": "פטרייה טפילית וספרוטרופית הגדלה על עץ, בצרורות צפופים על גדמי מחטניים, שורשיהם וגזעיהם, במיוחד אשוחית, וגם על עצים אחרים. היא נפוצה באירופה ומזיקה חמורה ליערות. הכובע אדום-חום עד חום כהה ומכוסה קשקשים חומים כהים עד שחורים, הצפופים ביותר במרכז. טבעת עבה ועמידה נושאת קשקשים חומים כהים עד שחורים בצידה התחתון ובשוליה. מתחת לקליפה מתפשטים ריזומורפים שחורים דמויי שרוכים. היא יכולה ליצור מושבות תפטיר גדולות מאוד וארוכות-חיים.",
+      "cap": "הכובע בקוטר 5 עד 15 ס״מ. הוא קמור בתחילה ומשטח, לעיתים קרובות עם מרכז שקוע מעט. המשטח אדום-חום עד חום כהה, חיוור יותר כשהוא יבש, ומכוסה קשקשים חומים כהים עד שחורים, הצפופים ביותר במרכז. השוליים פחות קשקשיים והופכים מפוספסים דק עם הגיל.",
+      "hymenium": "הדפים לבנים, צפופים ויורדים מעט על הרגל, והופכים בגוון קרם עד חום-ורוד עם הגיל.",
+      "stipe": "הרגל בגובה 6 עד 15 ס״מ ובעובי 0.5 עד 1.5 ס״מ, גלילית ולעיתים קרובות מחוברת בבסיס לרגליים שכנות. מעל לטבעת היא לבנבנה, מתחתיה בצבע הכובע, ומכוסה צמר דק. טבעת עבה, לבנבנה ועמידה נושאת קשקשים חומים כהים עד שחורים בצידה התחתון ובשוליה.",
+      "flesh": "הבשר לבן ומוצק ואינו משנה צבע בחיתוך. הטעם לעיתים קרובות חומצי מאוד.",
+      "sporePrint": "הדפס הנבגים לבן.",
+      "habitat": "היא גדלה בצרורות צפופים על גדמים, שורשים וגזעים, במיוחד של אשוחית ומחטניים אחרים, וגם על עצים רחבי-עלים. היא טפילית על עצים חיים וספרוטרופית על עץ מת. מתחת לקליפה יש לעיתים קרובות ריזומורפים שחורים שטוחים ומניפת תפטיר לבנה. היא מניבה מיולי עד נובמבר ונפוצה באירופה.",
+      "uses": "היא אכילה רק לאחר בישול יסודי. הרגליים קשות ובדרך כלל מושלכות, ויש אנשים שאינם מעכלים אותה גם כשהיא מבושלת היטב. אין לאכול אותה חיים, ומי שמנסה אותה בפעם הראשונה צריך לאכול רק כמות קטנה. משום שמיני העץ הצרוריים בקבוצה זו קל לבלבל ביניהם ובין פטריות רעילות, אין לאכול אותה אלא אם הזיהוי ודאי.",
+      "confusion": "מינים דומים הם Armillaria mellea, שלרוב יש לו כובע צהוב-דבש חיוור יותר, עם קשקשים דלילים ועדינים יותר, טבעת דקה יותר בלי קשקשים כהים, והוא גדל לעיתים קרובות יותר על עצים רחבי-עלים. ל-Armillaria gallica בסיס רגל דמוי אלה וטבעת קורית קצרת-חיים בלבד. ל-Desarmillaria tabescens אין טבעת. ל-Pholiota squarrosa קשקשים שעירים ובולטים על הכובע ועל הרגל, ודפים שהופכים חום-חלודה. Galerina marginata קטנה יותר, עם כובע חלק והיגרופני, דפים חומים וטבעת דקה.",
+      "notes": "זיהוי המינים הצרוריים בקבוצה זו קשה לעיתים קרובות. סימני השדה השימושיים ביותר של מין זה הם הטבעת העמידה בעלת הקשקשים הכהים והגידול בעיקר על מחטניים.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक परजीवी और सैप्रोट्रॉफ़ कवक जो लकड़ी पर रहता है और शंकुधारी वृक्षों, विशेषकर स्प्रूस, के ठूँठों, जड़ों और तनों पर, तथा अन्य वृक्षों पर भी, घने गुच्छों में उगता है। यह यूरोप में व्यापक है और एक गंभीर वन कीट है। टोपी लाल-भूरे से गहरे भूरे रंग की होती है और गहरे भूरे से काले-से शल्कों से ढकी होती है, जो केंद्र में सबसे घने होते हैं। एक मोटी, स्थायी वलय के नीचे और किनारे पर गहरे भूरे से काले-से शल्क होते हैं। छाल के नीचे काली, फीते जैसी राइज़ोमॉर्फ़ फैलती हैं। यह बहुत बड़ी और दीर्घजीवी माइसीलियम कॉलोनियाँ बना सकता है।",
+      "cap": "टोपी 5 से 15 सेमी चौड़ी होती है। यह पहले उत्तल होती है और फिर चपटी हो जाती है, अक्सर थोड़ा धँसा केंद्र लिए। सतह लाल-भूरे से गहरे भूरे रंग की होती है, सूखने पर अधिक फीकी, और गहरे भूरे से काले-से शल्कों से ढकी होती है, जो केंद्र में सबसे घने होते हैं। किनारा कम शल्कीय होता है और उम्र के साथ बारीक रेखाओं वाला हो जाता है।",
+      "hymenium": "गिल्स सफेद, घनी और थोड़ी नीचे की ओर उतरने वाली होती हैं, और उम्र के साथ क्रीम से गुलाबी-बफ़ हो जाती हैं।",
+      "stipe": "डंठल 6 से 15 सेमी ऊँचा और 0.5 से 1.5 सेमी मोटा होता है, बेलनाकार होता है और अक्सर आधार पर पड़ोसी डंठलों से जुड़ा होता है। वलय के ऊपर यह सफ़ेद-सा और नीचे टोपी के रंग का होता है, और बारीक ऊनी होता है। एक मोटी, सफ़ेद-सी, स्थायी वलय के नीचे और किनारे पर गहरे भूरे से काले-से शल्क होते हैं।",
+      "flesh": "गूदा सफेद और दृढ़ होता है और काटने पर रंग नहीं बदलता। स्वाद अक्सर तीव्र अम्लीय होता है।",
+      "sporePrint": "बीजाणु छाप सफेद होती है।",
+      "habitat": "यह ठूँठों, जड़ों और तनों पर घने गुच्छों में उगता है, विशेषकर स्प्रूस और अन्य शंकुधारियों पर, तथा चौड़ी पत्ती वाले वृक्षों पर भी। यह जीवित वृक्षों पर परजीवी और मृत लकड़ी पर सैप्रोट्रॉफ़ है। छाल के नीचे अक्सर चपटी काली राइज़ोमॉर्फ़ और सफेद माइसीलियम पंखा होता है। यह जुलाई से नवंबर तक फलता है और यूरोप में व्यापक है।",
+      "uses": "यह केवल अच्छी तरह पकाने के बाद ही खाया जा सकता है। डंठल कठोर होते हैं और आमतौर पर त्याग दिए जाते हैं, और कुछ लोग इसे अच्छी तरह पकाने पर भी पचा नहीं पाते। इसे कच्चा नहीं खाना चाहिए, और जो पहली बार आज़माए उसे केवल थोड़ी मात्रा खानी चाहिए। क्योंकि इस समूह की गुच्छेदार काष्ठ-कवक एक-दूसरे और विषैली कवकों से आसानी से भ्रमित हो जाती हैं, जब तक पहचान निश्चित न हो इसे नहीं खाना चाहिए।",
+      "confusion": "मिलते-जुलते हैं Armillaria mellea, जिसकी आमतौर पर अधिक फीकी शहद-पीली टोपी होती है, विरल और महीन शल्कों के साथ, बिना गहरे शल्कों की पतली वलय, और यह अधिकतर चौड़ी पत्ती वाले वृक्षों पर उगता है। Armillaria gallica का डंठल आधार गदाकार होता है और केवल एक जाले जैसी, अल्पकालिक वलय होती है। Desarmillaria tabescens में वलय नहीं होती। Pholiota squarrosa की टोपी और डंठल पर झबरा, ऊपर की ओर मुड़े शल्क होते हैं, और गिल्स जंग-भूरे हो जाते हैं। Galerina marginata छोटी होती है, चिकनी, हाइग्रोफेनस टोपी, भूरी गिल्स और पतली वलय के साथ।",
+      "notes": "इस समूह की गुच्छेदार प्रजातियों की पहचान अक्सर कठिन होती है। इस प्रजाति के सबसे उपयोगी क्षेत्र-लक्षण गहरे शल्कीय स्थायी वलय और मुख्यतः शंकुधारियों पर उगना हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Parazitska i saprotrofna drvna gljiva koja raste u gustim kitama na panjevima, korijenju i deblima četinjača, osobito smreke, a i na drugim stablima. Raširena je u Europi i ozbiljan je šumski štetnik. Klobuk je crvenosmeđ do tamnosmeđ i prekriven tamnosmeđim do crnkastim ljuskama, najgušćima u sredini. Debeli, postojani vjenčić ima na donjoj strani i rubu tamnosmeđe do crnkaste ljuske. Pod korom se šire crne, vezicama slične rizomorfe. Može tvoriti vrlo velike i dugovječne micelijske kolonije.",
+      "cap": "Klobuk ima 5 do 15 cm u promjeru. Najprije je ispupčen, zatim se spljošti, često s blago udubljenom sredinom. Površina je crvenosmeđa do tamnosmeđa, suha blijeda, i prekrivena tamnosmeđim do crnkastim ljuskama, najgušćima u sredini. Rub je manje ljuskat i sa starošću postaje fino narebran.",
+      "hymenium": "Listići su bijeli, gusti i malo silazni, sa starošću kremasti do ružičasto-smeđeokeri.",
+      "stipe": "Stručak je visok 6 do 15 cm i debeo 0,5 do 1,5 cm, valjkast i često srasao pri dnu sa susjednim stručcima. Iznad vjenčića je bjelkast, ispod njega obojen kao klobuk, fino vunast. Debeli, bjelkasti, postojani vjenčić ima na donjoj strani i rubu tamnosmeđe do crnkaste ljuske.",
+      "flesh": "Meso je bijelo i čvrsto i pri rezanju ne mijenja boju. Okus je često jako kiseo.",
+      "sporePrint": "Otisak spora je bijel.",
+      "habitat": "Raste u gustim kitama na panjevima, korijenju i deblima, osobito smreke i drugih četinjača, a i na listačama. Parazit je živih stabala i saprotrof na mrtvom drvu. Pod korom su često plosnate crne rizomorfe i bijeli lepezasti micelij. Plodišta se pojavljuju od srpnja do studenoga; vrsta je raširena u Europi.",
+      "uses": "Jestiva je samo nakon temeljitog kuhanja. Stručci su žilavi i obično se odbacuju, a neki je ljudi ne podnose ni nakon temeljite pripreme. Ne treba je jesti sirovu, a pri prvom kušanju treba pojesti samo malu količinu. Budući da se kitaste drvne vrste ove skupine lako zamjenjuju međusobno i s otrovnim gljivama, ne treba je jesti dok određenje nije sigurno.",
+      "confusion": "Slične vrste su Armillaria mellea, koja obično ima bljeđi, medenožuti klobuk s rjeđim i finijim ljuskama, tanji vjenčić bez tamnih ljusaka i češće raste na listačama. Armillaria gallica ima kijačasto zadebljanu bazu stručka i samo paučinasti, kratkotrajni vjenčić. Desarmillaria tabescens nema vjenčić. Pholiota squarrosa ima na klobuku i stručku čupave, odstajuće ljuske te listiće koji postaju hrđavosmeđi. Galerina marginata je manja, s glatkim, higrofanim klobukom, smeđim listićima i tankim vjenčićem.",
+      "notes": "Određivanje kitastih vrsta ove skupine često je teško. Najkorisnija terenska obilježja ove vrste su tamnoljuskavi postojani vjenčić i rast uglavnom na četinjačama.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Parazita és szaprotróf, fán élő gomba, amely sűrű csoportokban nő a tűlevelűek, különösen a lucfenyő tuskóin, gyökerein és törzsein, valamint más fákon is. Európában széles körben elterjedt, és komoly erdészeti kártevő. A kalap vörösbarna vagy sötétbarna, és sötétbarna vagy feketés pikkelyek borítják, amelyek a közepén a legsűrűbbek. A vastag, tartós gallér alsó oldalán és szélén sötétbarna vagy feketés pikkelyek vannak. A kéreg alatt fekete, cipőfűzőszerű rizomorfák terjednek. Nagyon nagy, hosszú életű micéliumtelepeket alkothat.",
+      "cap": "A kalap 5–15 cm átmérőjű. Először domború, majd ellaposodik, gyakran kissé benyomott közepű. A felszíne vörösbarna vagy sötétbarna, szárazon halványabb, és sötétbarna vagy feketés pikkelyek borítják, amelyek a közepén a legsűrűbbek. A szél kevésbé pikkelyes, és korral finoman bordázottá válik.",
+      "hymenium": "A lemezek fehérek, sűrűk és enyhén lefutók, korral krémszínűvé vagy rózsásokkeressé válnak.",
+      "stipe": "A tönk 6–15 cm magas és 0,5–1,5 cm vastag, hengeres, és gyakran az alján összenőtt a szomszédos tönkökkel. A gallér fölött fehéres, alatta a kalap színű, finoman gyapjas. A vastag, fehéres, tartós gallér alsó oldalán és szélén sötétbarna vagy feketés pikkelyek vannak.",
+      "flesh": "A hús fehér és tömör, vágásra nem változtatja a színét. Íze gyakran erősen savanyú.",
+      "sporePrint": "A spórapor fehér.",
+      "habitat": "Sűrű csoportokban nő tuskókon, gyökereken és törzseken, különösen lucfenyőn és más tűlevelűeken, valamint lomblevelű fákon is. Élő fákon parazita, holt fán szaprotróf. A kéreg alatt gyakran lapos fekete rizomorfák és fehér micéliumlegyező találhatók. Júliustól novemberig terem, és Európában széles körben elterjedt.",
+      "uses": "Csak alapos főzés után ehető. A tönkök szívósak, és általában eldobják őket, és egyesek még jól elkészítve sem bírják. Nyersen nem szabad enni, és aki először kóstolja, csak kis mennyiséget egyen. Mivel e csoport csomós, fán élő fajai könnyen összetéveszthetők egymással és mérgező gombákkal, csak akkor szabad enni, ha a meghatározás biztos.",
+      "confusion": "Hasonló fajok az Armillaria mellea, amelynek általában halványabb, mézsárga kalapja van ritkább és finomabb pikkelyekkel, vékonyabb gallérja sötét pikkelyek nélkül, és gyakrabban nő lomblevelű fákon. Az Armillaria gallica bunkósan vastagodott tönkalappal és csak pókhálószerű, rövid életű gallérral rendelkezik. A Desarmillaria tabescensnek nincs gallérja. A Pholiota squarrosa kalapján és tönkjén borzas, felálló pikkelyek vannak, lemezei pedig rozsdabarnára színeződnek. A Galerina marginata kisebb, sima, higrofán kalapú, barna lemezű, vékony gallérú.",
+      "notes": "E csoport csomós fajainak meghatározása gyakran nehéz. E faj leghasznosabb terepi bélyegei a sötéten pikkelyes tartós gallér és a főként tűlevelűeken való növekedés.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381",
+        "https://hu.wikipedia.org/wiki/S%C3%B6t%C3%A9tpikkelyes_tusk%C3%B3gomba"
+      ],
+      "label": "Sötétpikkelyes tuskógomba"
+    },
+    "id": {
+      "description": "Jamur parasit dan saprotrof yang hidup di kayu dan tumbuh dalam rumpun rapat pada tunggul, akar, dan batang pohon konifer, terutama cemara, serta pada pohon lain. Ia tersebar luas di Eropa dan merupakan hama kehutanan yang serius. Tudung berwarna cokelat-merah hingga cokelat tua dan tertutup sisik cokelat tua hingga kehitaman yang paling rapat di tengah. Cincin tebal yang menetap memiliki sisik cokelat tua hingga kehitaman pada sisi bawah dan tepi. Di bawah kulit kayu menyebar rizomorf hitam menyerupai tali sepatu. Ia dapat membentuk koloni miselium yang sangat besar dan berumur panjang.",
+      "cap": "Tudung berdiameter 5 hingga 15 cm. Awalnya cembung lalu merata, sering dengan tengah yang sedikit cekung. Permukaan cokelat-merah hingga cokelat tua, lebih pucat ketika kering, dan tertutup sisik cokelat tua hingga kehitaman yang paling rapat di tengah. Tepi kurang bersisik dan menjadi bergaris halus seiring usia.",
+      "hymenium": "Lamela berwarna putih, rapat, dan sedikit menurun, menjadi krem hingga cokelat-merah muda seiring usia.",
+      "stipe": "Tangkai setinggi 6 hingga 15 cm dan tebal 0,5 hingga 1,5 cm, silindris, dan sering menyatu di pangkal dengan tangkai tetangga. Di atas cincin ia keputihan, di bawahnya sewarna tudung, dan berbulu halus. Cincin tebal, keputihan, dan menetap memiliki sisik cokelat tua hingga kehitaman pada sisi bawah dan tepi.",
+      "flesh": "Daging berwarna putih dan padat serta tidak berubah warna ketika dipotong. Rasanya sering sangat asam.",
+      "sporePrint": "Jejak spora berwarna putih.",
+      "habitat": "Tumbuh dalam rumpun rapat pada tunggul, akar, dan batang, terutama cemara dan konifer lain, serta pada pohon berdaun lebar. Ia parasit pada pohon hidup dan saprotrof pada kayu mati. Di bawah kulit kayu sering terdapat rizomorf hitam pipih dan kipas miselium putih. Ia berbuah dari Juli hingga November dan tersebar luas di Eropa.",
+      "uses": "Hanya dapat dimakan setelah dimasak hingga matang benar. Tangkainya liat dan biasanya dibuang, dan sebagian orang tidak dapat mencernanya meski sudah dimasak baik. Tidak boleh dimakan mentah, dan siapa pun yang mencobanya pertama kali hanya boleh makan sedikit. Karena spesies kayu berumpun dalam kelompok ini mudah dikelirukan satu sama lain dan dengan jamur beracun, ia tidak boleh dimakan kecuali identifikasi sudah pasti.",
+      "confusion": "Kemiripan terjadi dengan Armillaria mellea, yang biasanya memiliki tudung kuning madu lebih pucat dengan sisik lebih jarang dan lebih halus, cincin lebih tipis tanpa sisik gelap, dan lebih sering tumbuh pada pohon berdaun lebar. Armillaria gallica memiliki pangkal tangkai berbentuk gada dan hanya cincin seperti jaring laba-laba yang berumur pendek. Desarmillaria tabescens tidak memiliki cincin. Pholiota squarrosa memiliki sisik kasar yang mencuat pada tudung dan tangkai, serta lamela yang menjadi cokelat karat. Galerina marginata lebih kecil, dengan tudung halus dan higrofana, lamela cokelat, dan cincin tipis.",
+      "notes": "Identifikasi spesies berumpun dalam kelompok ini sering sulit. Ciri lapangan yang paling berguna pada spesies ini adalah cincin menetap bersisik gelap dan kebiasaan tumbuh terutama pada konifer.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo lignicolo parassita e saprotrofo che cresce in densi cespi su ceppi, radici e fusti di conifere, soprattutto peccio, e anche su altri alberi. È diffuso in Europa ed è un grave patogeno forestale. Il cappello è bruno-rossastro o bruno scuro e coperto di squame bruno scure o nerastre, più dense al centro. Un anello spesso e persistente ha squame bruno scure o nerastre sulla faccia inferiore e sul bordo. Sotto la corteccia si estendono rizomorfe nere, simili a lacci. Può formare colonie miceliari molto grandi e longeve.",
+      "cap": "Il cappello misura 5-15 cm di diametro. È dapprima convesso e poi si appiattisce, spesso con il centro leggermente depresso. La superficie è bruno-rossastra o bruno scura, più chiara da secca, e coperta di squame bruno scure o nerastre, più dense al centro. Il margine è meno squamoso e con l’età diventa finemente striato.",
+      "hymenium": "Le lamelle sono bianche, fitte e leggermente decorrenti, e con l’età diventano crema o camoscio rosato.",
+      "stipe": "Il gambo è alto 6-15 cm e spesso 0,5-1,5 cm, cilindrico e spesso fuso alla base con i gambi vicini. È biancastro sopra l’anello e del colore del cappello sotto di esso, finemente lanoso. Un anello spesso, biancastro e persistente ha squame bruno scure o nerastre sulla faccia inferiore e sul bordo.",
+      "flesh": "La carne è bianca e soda e non cambia colore al taglio. Il sapore è spesso fortemente acido.",
+      "sporePrint": "L’impronta sporale è bianca.",
+      "habitat": "Cresce in densi cespi su ceppi, radici e fusti, soprattutto di peccio e altre conifere, e anche su latifoglie. È parassita di alberi vivi e saprotrofo sul legno morto. Sotto la corteccia sono spesso presenti rizomorfe nere appiattite e un ventaglio miceliare bianco. Fruttifica da luglio a novembre ed è diffuso in Europa.",
+      "uses": "È commestibile solo dopo una cottura accurata. I gambi sono coriacei e di solito si scartano, e alcune persone non lo digeriscono nemmeno ben cotto. Non va mangiato crudo, e chi lo prova per la prima volta dovrebbe consumarne solo una piccola quantità. Poiché le specie lignicole cespitose di questo gruppo si confondono facilmente tra loro e con funghi velenosi, non va mangiato se l’identificazione non è certa.",
+      "confusion": "Specie simili sono Armillaria mellea, che di solito ha un cappello giallo miele più chiaro, con squame più rade e più fini, un anello più sottile senza squame scure, e cresce più spesso su latifoglie. Armillaria gallica ha la base del gambo clavata e solo un anello aracnoide e di breve durata. Desarmillaria tabescens è priva di anello. Pholiota squarrosa ha squame irte e patenti sul cappello e sul gambo, e lamelle che diventano bruno-ruggine. Galerina marginata è più piccola, con cappello liscio e igrofano, lamelle brune e un anello sottile.",
+      "notes": "L’identificazione delle specie cespitose di questo gruppo è spesso difficile. I caratteri di campo più utili di questa specie sono l’anello persistente a squame scure e l’abitudine di crescere soprattutto su conifere.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "寄生性かつ腐生性の木材生息菌で、針葉樹、とくにトウヒの切り株・根・幹、および他の樹木にも、密な束になって生じる。ヨーロッパに広く分布し、深刻な林業害菌である。傘は赤褐色から暗褐色で、中央でもっとも密な暗褐色から黒色がかった鱗片に覆われる。厚く残存するつばの下面と縁には暗褐色から黒色がかった鱗片がある。樹皮の下には靴ひも状の黒い根状菌糸束が広がる。非常に大きく長寿命の菌糸体群落を形成することがある。",
+      "cap": "傘の直径は5から15 cm。初めは半球形で、のちに平らになり、中央がややへこむことが多い。表面は赤褐色から暗褐色で、乾くと色が淡くなり、中央でもっとも密な暗褐色から黒色がかった鱗片に覆われる。縁の鱗片は少なく、老成すると細かい条線を生じる。",
+      "hymenium": "ひだは白色で密生し、やや垂生し、老成するとクリーム色から帯紅淡黄褐色になる。",
+      "stipe": "柄は高さ6から15 cm、太さ0.5から1.5 cm、円筒形で、基部で隣の柄と癒合することが多い。つばの上は白っぽく、下は傘と同色で、細かい綿毛がある。厚く白っぽく残存するつばの下面と縁には暗褐色から黒色がかった鱗片がある。",
+      "flesh": "肉は白くて堅く、切っても変色しない。味はしばしば強い酸味がある。",
+      "sporePrint": "胞子紋は白色。",
+      "habitat": "切り株・根・幹に密な束になって生じ、とくにトウヒなどの針葉樹、また広葉樹にも見られる。生きた樹木では寄生性、枯死木では腐生性である。樹皮の下には扁平な黒い根状菌糸束と白い扇状の菌糸体があることが多い。7月から11月に子実体を生じ、ヨーロッパに広く分布する。",
+      "uses": "十分に加熱調理した場合にのみ食用となる。柄は堅く、通常は捨てられ、よく加熱しても消化できない人もいる。生食してはならず、初めて食べるときは少量にとどめるべきである。この群の束生の木材生息菌は互いに、また有毒菌とも混同しやすいため、同定が確実でない限り食べてはならない。",
+      "confusion": "類似種には Armillaria mellea があり、通常はより淡い蜂蜜色の傘にまばらで細い鱗片、暗い鱗片のない細い「つば」、より広葉樹に生じることが多い。Armillaria gallica は棍棒状に膨らんだ柄の基部をもち、クモの巣状で短命のつばしかない。Desarmillaria tabescens にはつばがない。Pholiota squarrosa は傘と柄に逆立った粗い鱗片があり、ひだは錆褐色になる。Galerina marginata は小型で、平滑で吸水性の傘、褐色のひだ、細い「つば」をもつ。",
+      "notes": "この群の束生種の同定はしばしば難しい。本種でもっとも有用な野外形質は、暗色の鱗片のある残存するつばと、主に針葉樹に生じることである。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q917989",
+        "https://www.inaturalist.org/taxa/192381"
+      ],
+      "label": "オニナラタケ"
+    },
+    "ko": {
+      "description": "기생성과 부생성을 함께 지닌 목재 생육 버섯으로, 침엽수, 특히 가문비나무의 그루터기·뿌리·줄기와 다른 나무에도 빽빽한 다발로 난다. 유럽에 널리 퍼져 있으며 심각한 임업 해충이다. 갓은 적갈색에서 암갈색이며, 가운데가 가장 빽빽한 암갈색에서 흑갈색 비늘로 덮인다. 두껍고 오래 남는 턱받이의 아랫면과 가장자리에는 암갈색에서 흑갈색 비늘이 있다. 나무껍질 아래로는 검은 신발끈 모양의 균사속이 퍼진다. 매우 크고 오래 사는 균사체 군락을 만들 수 있다.",
+      "cap": "갓의 지름은 5에서 15 cm이다. 처음에는 볼록하다가 평평해지며, 가운데가 약간 움푹한 경우가 많다. 표면은 적갈색에서 암갈색이고, 마르면 더 옅어지며, 가운데가 가장 빽빽한 암갈색에서 흑갈색 비늘로 덮인다. 가장자리는 비늘이 적고 나이가 들수록 잔주름이 생긴다.",
+      "hymenium": "주름살은 흰색이고 빽빽하며 약간 내려붙고, 나이가 들수록 크림색에서 분홍빛 담황색이 된다.",
+      "stipe": "대는 높이 6에서 15 cm, 굵기 0.5에서 1.5 cm이며, 원기둥 모양이고 기부에서 이웃한 대와 붙는 경우가 많다. 턱받이 위는 희고, 아래는 갓과 같은 색이며 잔털이 있다. 두껍고 희며 오래 남는 턱받이의 아랫면과 가장자리에는 암갈색에서 흑갈색 비늘이 있다.",
+      "flesh": "살은 희고 단단하며 잘라도 색이 변하지 않는다. 맛은 종종 강한 신맛이 난다.",
+      "sporePrint": "포자문은 흰색이다.",
+      "habitat": "그루터기·뿌리·줄기에 빽빽한 다발로 나며, 특히 가문비나무와 다른 침엽수, 그리고 활엽수에도 난다. 살아있는 나무에서는 기생하고 죽은 나무에서는 부생한다. 나무껍질 아래에는 납작한 검은 균사속과 흰색 부채꼴 균사체가 있는 경우가 많다. 7월부터 11월까지 자실체를 만들며 유럽에 널리 퍼져 있다.",
+      "uses": "충분히 익혀 조리했을 때만 먹을 수 있다. 대는 질겨서 보통 버리고, 잘 익혀도 소화하지 못하는 사람이 있다. 날것으로 먹어서는 안 되며, 처음 먹을 때는 조금만 먹어야 한다. 이 무리의 다발형 목재 버섯은 서로, 또 독버섯과 혼동하기 쉽기 때문에 동정이 확실하지 않으면 먹어서는 안 된다.",
+      "confusion": "유사종으로는 Armillaria mellea가 있으며, 보통 더 옅은 꿀황색 갓에 더 성기고 가는 비늘, 어두운 비늘이 없는 더 얇은 턱받이를 갖고 활엽수에서 더 자주 난다. Armillaria gallica는 곤봉처럼 굵어진 대 밑동과 거미줄 같고 오래가지 않는 턱받이만 있다. Desarmillaria tabescens에는 턱받이가 없다. Pholiota squarrosa는 갓과 대에 위를 향한 거친 비늘이 있고, 주름살은 녹슨 갈색으로 변한다. Galerina marginata는 더 작고, 매끄럽고 흡습성의 갓, 갈색 주름살, 얇은 턱받이를 갖는다.",
+      "notes": "이 무리의 다발형 종의 동정은 종종 어렵다. 이 종의 가장 유용한 야외 형질은 어두운 비늘이 있는 오래 남는 턱받이와 주로 침엽수에서 난다는 점이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Parazitinis ir saprotrofinis medienoje augantis grybas, kuris auga tankiais kuokštais ant spygliuočių, ypač eglės, kelmų, šaknų ir kamienų, taip pat ant kitų medžių. Jis paplitęs Europoje ir yra rimtas miškininkystės kenkėjas. Kepurėlė rausvai ruda ar tamsiai ruda, padengta tamsiai rudais ar juosvais žvyneliais, tankiausiais viduryje. Storesnis, išliekantis žiedas apatinėje pusėje ir krašte turi tamsiai rudų ar juosvų žvynelių. Po žieve plinta juodi, raištelius primenantys rizomorfai. Jis gali sudaryti labai dideles, ilgaamžes grybienos kolonijas.",
+      "cap": "Kepurėlė yra 5–15 cm skersmens. Iš pradžių ji iškili, vėliau suplokštėja, dažnai su šiek tiek įdubusiu viduriu. Paviršius rausvai rudas ar tamsiai rudas, sausas šviesesnis, ir padengtas tamsiai rudais ar juosvais žvyneliais, tankiausiais viduryje. Kraštas mažiau žvynuotas ir su amžiumi tampa smulkiai raukšlėtas.",
+      "hymenium": "Lakšteliai balti, tankūs ir šiek tiek nuaugantys kotu žemyn, su amžiumi tampa kreminiai ar rausvai ochriniai.",
+      "stipe": "Kotas 6–15 cm aukščio ir 0,5–1,5 cm storio, cilindriškas ir dažnai prie pagrindo suaugęs su kaimyniniais kotais. Virš žiedo jis balkšvas, po juo kepurėlės spalvos, smulkiai vilnutas. Storesnis, balkšvas, išliekantis žiedas apatinėje pusėje ir krašte turi tamsiai rudų ar juosvų žvynelių.",
+      "flesh": "Trama balta ir kieta ir perpjauta nekeičia spalvos. Skonis dažnai stipriai rūgštus.",
+      "sporePrint": "Sporų atspaudas baltas.",
+      "habitat": "Auga tankiais kuokštais ant kelmų, šaknų ir kamienų, ypač eglės ir kitų spygliuočių, taip pat ant lapuočių. Parazituoja gyvus medžius ir saprotrofiškai auga ant negyvos medienos. Po žieve dažnai būna plokščių juodų rizomorfų ir baltas grybienos vėduoklė. Vaisiakūnius sudaro nuo liepos iki lapkričio ir yra paplitęs Europoje.",
+      "uses": "Valgomas tik kruopščiai išvirtas. Kotai kieti ir paprastai išmetami, o kai kurie žmonės jo nevirškina net gerai paruošto. Jo negalima valgyti žalio, o pirmą kartą ragaujant reikėtų suvalgyti tik nedidelį kiekį. Kadangi šios grupės kuokštiniai medienoje augantys grybai lengvai painiojami tarpusavyje ir su nuodingais grybais, jo negalima valgyti, kol nustatymas nėra tikras.",
+      "confusion": "Panašios rūšys yra Armillaria mellea, kuri paprastai turi šviesesnę medaus geltonumo kepurėlę su retesniais ir smulkesniais žvyneliais, plonesnį žiedą be tamsių žvynelių ir dažniau auga ant lapuočių. Armillaria gallica turi buožiškai pastorėjusį koto pagrindą ir tik voratinklišką, trumpalaikį žiedą. Desarmillaria tabescens žiedo neturi. Pholiota squarrosa ant kepurėlės ir koto turi šiauštus, atsiknojusius žvynelius ir lakštelius, kurie paruduoja rūdžių spalva. Galerina marginata yra mažesnė, su lygiu, higrofanišku kepurėlės paviršiumi, rudais lakšteliais ir plonu žiedu.",
+      "notes": "Šios grupės kuokštinių rūšių nustatymas dažnai yra sunkus. Naudingiausi šios rūšies lauko požymiai yra tamsiai žvynuotas išliekantis žiedas ir augimas daugiausia ant spygliuočių.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Parazītiska un saprotrofa koksnē augoša sēne, kas aug blīvos ceriņos uz skuju koku, īpaši egles, celmiem, saknēm un stumbriem, kā arī uz citiem kokiem. Tā ir plaši izplatīta Eiropā un nopietns mežsaimniecības kaitēklis. Cepurīte ir sarkanbrūna līdz tumšbrūna un klāta ar tumšbrūniem līdz melnīgiem zvīņām, kas visblīvākās ir centrā. Biezs, paliekošs gredzens apakšpusē un malā ir ar tumšbrūnām līdz melnīgām zvīņām. Zem mizas izplatās melnas, šņorēm līdzīgas rizomorfas. Tā var veidot ļoti lielas, ilgmūžīgas micēlija kolonijas.",
+      "cap": "Cepurīte ir 5 līdz 15 cm plata. Sākumā tā ir izliekta, pēc tam saplok, bieži ar nedaudz ieliektu vidu. Virsma ir sarkanbrūna līdz tumšbrūna, sausā stāvoklī gaišāka, un klāta ar tumšbrūnām līdz melnīgām zvīņām, kas visblīvākās ir centrā. Mala ir mazāk zvīņaina un ar vecumu kļūst sīki rievota.",
+      "hymenium": "Lapiņas ir baltas, blīvas un nedaudz nolaidenas pa kātiņu, ar vecumu kļūst krēmkrāsas līdz sārti okras.",
+      "stipe": "Kātiņš ir 6 līdz 15 cm augsts un 0,5 līdz 1,5 cm biezs, cilindrisks un bieži pie pamatnes saaudzis ar kaimiņu kātiņiem. Virs gredzena tas ir bālgans, zem tā cepurītes krāsā un sīki vilnains. Biezs, bālgans, paliekošs gredzens apakšpusē un malā ir ar tumšbrūnām līdz melnīgām zvīņām.",
+      "flesh": "Mīkstums ir balts un stingrs un griezumā nemaina krāsu. Garša bieži ir izteikti skābena.",
+      "sporePrint": "Sporu nospiedums ir balts.",
+      "habitat": "Tā aug blīvos ceriņos uz celmiem, saknēm un stumbriem, īpaši egles un citu skuju koku, kā arī uz lapu kokiem. Tā ir parazīts uz dzīviem kokiem un saprotrofs uz mirušas koksnes. Zem mizas bieži ir plakanas melnas rizomorfas un balts micēlija vēdeklis. Augļķermeņi veidojas no jūlija līdz novembrim; suga ir plaši izplatīta Eiropā.",
+      "uses": "Ēdama tikai pēc rūpīgas vārīšanas. Kātiņi ir sīksti un parasti tiek izmesti, un daži cilvēki to nepanes pat pēc labas pagatavošanas. To nedrīkst ēst jēlu, un, pirmo reizi nogaršojot, jāēd tikai neliels daudzums. Tā kā šīs grupas cerainās koksnē augošās sugas viegli sajaukt savā starpā un ar indīgām sēnēm, to nedrīkst ēst, kamēr noteikšana nav droša.",
+      "confusion": "Līdzīgās sugas ir Armillaria mellea, kurai parasti ir gaišāka medus dzeltena cepurīte ar retākām un smalkākām zvīņām, plānāks gredzens bez tumšām zvīņām, un tā biežāk aug uz lapu kokiem. Armillaria gallica ir vālesveidīgi paresnināta kātiņa pamatne un tikai tīklojisks, īslaicīgs gredzens. Desarmillaria tabescens nav gredzena. Pholiota squarrosa uz cepurītes un kātiņa ir sprogainas, atstāvošas zvīņas un lapiņas, kas kļūst rūsganbrūnas. Galerina marginata ir mazāka, ar gludu, higrofānu cepurīti, brūnām lapiņām un plānu gredzenu.",
+      "notes": "Šīs grupas ceraino sugu noteikšana bieži ir grūta. Noderīgākās šīs sugas lauka pazīmes ir tumši zvīņainais paliekošais gredzens un augšana galvenokārt uz skuju kokiem.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Een parasitaire en saprotrofe houtbewonende zwam die in dichte bundels groeit op stronken, wortels en stammen van naaldbomen, vooral spar, en ook op andere bomen. Hij is wijdverspreid in Europa en een ernstige bosbouwplaag. De hoed is roodbruin tot donkerbruin en bedekt met donkerbruine tot zwartachtige schubben die in het midden het dichtst staan. Een dikke, blijvende ring heeft donkerbruine tot zwartachtige schubben aan de onderzijde en de rand. Onder de schors verspreiden zich zwarte, vetersachtige rizomorfen. Hij kan zeer grote, langlevede myceliumkolonies vormen.",
+      "cap": "De hoed is 5 tot 15 cm breed. Hij begint gewelfd en vlakt af, vaak met een iets ingedeukt midden. Het oppervlak is roodbruin tot donkerbruin, bleker in droge toestand, en bedekt met donkerbruine tot zwartachtige schubben die in het midden het dichtst staan. De rand is minder schubbig en wordt met de leeftijd fijn gestreept.",
+      "hymenium": "De plaatjes zijn wit, dicht opeen en iets aflopend, en worden met de leeftijd roomkleurig tot rozebeige.",
+      "stipe": "De steel is 6 tot 15 cm hoog en 0,5 tot 1,5 cm dik, cilindrisch en vaak aan de basis vergroeid met naburige stelen. Boven de ring is hij witachtig, eronder gekleurd als de hoed, en fijn wollig. Een dikke, witachtige, blijvende ring heeft donkerbruine tot zwartachtige schubben aan de onderzijde en de rand.",
+      "flesh": "Het vlees is wit en stevig en verandert niet van kleur bij doorsnijden. De smaak is vaak sterk zurig.",
+      "sporePrint": "De sporenprint is wit.",
+      "habitat": "Hij groeit in dichte bundels op stronken, wortels en stammen, vooral van spar en andere naaldbomen, en ook op loofbomen. Hij is parasitair op levende bomen en saprotroof op dood hout. Onder de schors zijn vaak platte zwarte rizomorfen en een witte myceliumwaaier aanwezig. Hij vrucht van juli tot november en is wijdverspreid in Europa.",
+      "uses": "Hij is alleen eetbaar na grondig koken. De stelen zijn taai en worden meestal weggegooid, en sommige mensen verdragen hem ook na goede bereiding niet. Hij mag niet rauw worden gegeten, en wie hem voor het eerst probeert, moet slechts een kleine hoeveelheid eten. Omdat bundelvormige houtbewonende soorten uit deze groep gemakkelijk met elkaar en met giftige paddenstoelen te verwarren zijn, mag hij alleen worden gegeten als de determinatie zeker is.",
+      "confusion": "Vergelijkbare soorten zijn Armillaria mellea, die meestal een blekere honingoogele hoed heeft met spaarzamere, fijnere schubben, een dunnere ring zonder donkere schubben, en vaker op loofbomen groeit. Armillaria gallica heeft een knotsvormig verdikte steelbasis en slechts een spinnenwebachtige, kortlevende ring. Desarmillaria tabescens heeft geen ring. Pholiota squarrosa heeft ruige, afstaande schubben op hoed en steel, en plaatjes die roestbruin worden. Galerina marginata is kleiner, met een gladde, hygrofane hoed, bruine plaatjes en een dunne ring.",
+      "notes": "Het determineren van bundelvormige soorten uit deze groep is vaak moeilijk. De nuttigste veldkenmerken van deze soort zijn de donker geschubde blijvende ring en de groei vooral op naaldbomen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381",
+        "https://nl.wikipedia.org/wiki/Sombere_honingzwam",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "Sombere honingzwam"
+    },
+    "no": {
+      "description": "En parasitisk og saprotrof vedlevende sopp som vokser i tette knipper på stubber, røtter og stammer av bartrær, særlig gran, og også på andre trær. Den er utbredt i Europa og en alvorlig skadegjører i skogbruket. Hatten er rødbrun til mørkebrun og dekket av mørkebrune til svartaktige skjell som er tettest i midten. En tykk, vedvarende ring har mørkebrune til svartaktige skjell på undersiden og kanten. Under barken sprer det seg svarte, skolisseslignende rhizomorfer. Den kan danne svært store, langlivede mycelkolonier.",
+      "cap": "Hatten er 5 til 15 cm bred. Den er først hvelvet og flater ut, ofte med et litt nedsenket midtpunkt. Overflaten er rødbrun til mørkebrun, blekere i tørr tilstand, og dekket av mørkebrune til svartaktige skjell som er tettest i midten. Randen er mindre skjellkledd og blir med alderen fint stripet.",
+      "hymenium": "Skivene er hvite, tette og litt nedløpende og blir med alderen kremfarget til rosa-oker.",
+      "stipe": "Stilken er 6 til 15 cm høy og 0,5 til 1,5 cm tykk, sylindrisk og ofte sammenvokst ved basis med nabostilker. Over ringen er den hvitaktig, under den hattfarget, og fint ullaktig. En tykk, hvitaktig, vedvarende ring har mørkebrune til svartaktige skjell på undersiden og kanten.",
+      "flesh": "Kjøttet er hvitt og fast og skifter ikke farge ved gjennomskjæring. Smaken er ofte sterkt syrlig.",
+      "sporePrint": "Sporeavtrykket er hvitt.",
+      "habitat": "Den vokser i tette knipper på stubber, røtter og stammer, særlig av gran og andre bartrær, og også på løvtrær. Den er parasitisk på levende trær og saprotrof på død ved. Under barken finnes ofte flate svarte rhizomorfer og en hvit mycelvifte. Den frukter fra juli til november og er utbredt i Europa.",
+      "uses": "Den er bare spiselig etter grundig koking. Stilkene er seige og kastes vanligvis, og noen mennesker tåler den ikke engang etter god tilberedning. Den bør ikke spises rå, og den som prøver den for første gang, bør bare spise en liten mengde. Fordi knippevoksende vedlevende arter i denne gruppen lett forveksles med hverandre og med giftige sopper, bør den bare spises når bestemmelsen er sikker.",
+      "confusion": "Forvekslingsarter er Armillaria mellea, som vanligvis har en blekere honninggul hatt med sparsommere, finere skjell, en tynnere ring uten mørke skjell og oftere vokser på løvtrær. Armillaria gallica har en kølleformet fortykket stilkbasis og bare en spindelvevaktig, kortlivet ring. Desarmillaria tabescens har ingen ring. Pholiota squarrosa har raggende, utstående skjell på hatt og stilk og skiver som blir rustbrune. Galerina marginata er mindre, med en glatt, hygrofan hatt, brune skiver og en tynn ring.",
+      "notes": "Bestemmelse av knippevoksende arter i denne gruppen er ofte vanskelig. De mest nyttige feltkjennetegnene hos denne arten er den mørkskjellede vedvarende ringen og veksten hovedsakelig på bartrær.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "pl": {
+      "description": "Pasożytniczy i saprotroficzny grzyb nadrzewny, który rośnie w gęstych kępach na pniakach, korzeniach i pniach drzew iglastych, zwłaszcza świerka, a także na innych drzewach. Jest szeroko rozpowszechniony w Europie i stanowi poważnego szkodnika leśnego. Kapelusz jest czerwonobrązowy do ciemnobrązowego i pokryty ciemnobrązowymi do czarniawych łuskami, najgęstszymi w środku. Gruby, trwały pierścień ma ciemnobrązowe do czarniawych łuski na spodzie i na brzegu. Pod korą rozrastają się czarne, sznurowate ryzomorfy. Może tworzyć bardzo rozległe i długo żyjące grzybnie.",
+      "cap": "Kapelusz ma 5 do 15 cm średnicy. Najpierw jest wypukły, potem się spłaszcza, często z lekko wklęsłym środkiem. Powierzchnia jest czerwonobrązowa do ciemnobrązowej, jaśniejsza po wyschnięciu, i pokryta ciemnobrązowymi do czarniawych łuskami, najgęstszymi w środku. Brzeg jest mniej łuskowaty i z wiekiem staje się drobno prążkowany.",
+      "hymenium": "Blaszki są białe, gęste i nieco zbiegające, z wiekiem kremowe do różowawo-płowych.",
+      "stipe": "Trzon ma 6 do 15 cm wysokości i 0,5 do 1,5 cm grubości, jest walcowaty i często zrośnięty u podstawy z sąsiednimi trzonami. Nad pierścieniem jest białawy, pod nim zabarwiony jak kapelusz, drobno wełnisty. Gruby, białawy, trwały pierścień ma ciemnobrązowe do czarniawych łuski na spodzie i na brzegu.",
+      "flesh": "Miąższ jest biały i twardy i nie zmienia barwy po przekrojeniu. Smak jest często wyraźnie kwaskowaty.",
+      "sporePrint": "Wysyp zarodników jest biały.",
+      "habitat": "Rośnie w gęstych kępach na pniakach, korzeniach i pniach, zwłaszcza świerka i innych drzew iglastych, a także na drzewach liściastych. Jest pasożytem żywych drzew i saprotrofem na martwym drewnie. Pod korą często występują płaskie czarne ryzomorfy i biały wachlarz grzybni. Owocniki pojawiają się od lipca do listopada; gatunek jest szeroko rozpowszechniony w Europie.",
+      "uses": "Jest jadalna tylko po dokładnym ugotowaniu. Trzony są twarde i zazwyczaj się je odrzuca, a niektórzy ludzie nie trawią tego grzyba nawet po starannej obróbce. Nie należy go jeść na surowo, a przy pierwszej próbie powinno się spożyć tylko niewielką ilość. Ponieważ kępkowe gatunki nadrzewne z tej grupy łatwo pomylić ze sobą i z grzybami trującymi, nie należy go jeść, dopóki oznaczenie nie jest pewne.",
+      "confusion": "Gatunki podobne to Armillaria mellea, która zwykle ma jaśniejszy, miodowożółty kapelusz z rzadszymi i drobniejszymi łuskami, cieńszy pierścień bez ciemnych łusek i częściej rośnie na drzewach liściastych. Armillaria gallica ma maczugowato zgrubiałą podstawę trzonu i tylko pajęczynowaty, krótkotrwały pierścień. Desarmillaria tabescens nie ma pierścienia. Pholiota squarrosa ma na kapeluszu i trzonie nastroszone, odstające łuski oraz blaszki, które stają się rdzawobrązowe. Galerina marginata jest mniejsza, z gładkim, higrofanicznym kapeluszem, brązowymi blaszkami i cienkim pierścieniem.",
+      "notes": "Oznaczanie kępkowych gatunków z tej grupy jest często trudne. Najbardziej użytecznymi cechami terenowymi u tego gatunku są ciemnołuskowaty trwały pierścień i występowanie głównie na drzewach iglastych.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381",
+        "https://pl.wikipedia.org/wiki/Opie%C5%84ka_ciemna",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "Opieńka ciemna"
+    },
+    "pt": {
+      "description": "Um fungo lenhícola parasita e saprotrófico que cresce em tufos densos em cepos, raízes e troncos de coníferas, especialmente a pícea, e também em outras árvores. Está espalhado na Europa e é uma praga florestal grave. O chapéu é pardo-avermelhado a pardo-escuro e coberto de escamas pardo-escuras a negras, mais densas no centro. Um anel grosso e persistente tem escamas pardo-escuras a negras na face inferior e na margem. Sob a casca estendem-se rizomorfos negros, semelhantes a cordões. Pode formar colónias micelianas muito grandes e longevas.",
+      "cap": "O chapéu mede 5 a 15 cm de diâmetro. Começa convexo e achata-se, muitas vezes com o centro ligeiramente deprimido. A superfície é pardo-avermelhada a pardo-escura, mais pálida quando seca, e coberta de escamas pardo-escuras a negras, mais densas no centro. A margem é menos escamosa e torna-se finamente estriada com a idade.",
+      "hymenium": "As lâminas são brancas, apertadas e ligeiramente decurrentes, tornando-se creme a fulvo-rosado com a idade.",
+      "stipe": "O estipe mede 6 a 15 cm de altura e 0,5 a 1,5 cm de espessura, é cilíndrico e muitas vezes fundido na base com os estipes vizinhos. É esbranquiçado acima do anel e da cor do chapéu abaixo dele, e finamente lanoso. Um anel grosso, esbranquiçado e persistente tem escamas pardo-escuras a negras na face inferior e na margem.",
+      "flesh": "A carne é branca e firme e não muda de cor ao corte. O sabor é muitas vezes fortemente ácido.",
+      "sporePrint": "A esporada é branca.",
+      "habitat": "Cresce em tufos densos em cepos, raízes e troncos, especialmente de pícea e outras coníferas, e também em árvores de folha larga. É parasita de árvores vivas e saprotrófico em madeira morta. Sob a casca há muitas vezes rizomorfos negros achatados e um leque miceliano branco. Frutifica de julho a novembro e está espalhado na Europa.",
+      "uses": "Só é comestível quando bem cozinhado. Os estipes são duros e costumam ser rejeitados, e algumas pessoas não o digerem mesmo bem cozinhado. Não deve ser comido cru, e quem o experimentar pela primeira vez deve comer apenas uma pequena quantidade. Como as espécies lenhícolas cespitosas deste grupo se confundem facilmente entre si e com fungos tóxicos, não deve ser comido se a identificação não for certa.",
+      "confusion": "Espécies semelhantes incluem Armillaria mellea, que geralmente tem um chapéu amarelo-mel mais pálido, com escamas mais esparsas e mais finas, um anel mais fino sem escamas escuras, e cresce mais vezes em árvores de folha larga. Armillaria gallica tem a base do estipe claviforme e apenas um anel aracnóide e de curta duração. Desarmillaria tabescens não tem anel. Pholiota squarrosa tem escamas eriçadas e patentes no chapéu e no estipe, e lâminas que se tornam pardo-ferrugíneas. Galerina marginata é mais pequena, com chapéu liso e higrófano, lâminas pardas e um anel fino.",
+      "notes": "A identificação das espécies cespitosas deste grupo é muitas vezes difícil. Os caracteres de campo mais úteis desta espécie são o anel persistente de escamas escuras e o hábito de crescer principalmente em coníferas.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381"
+      ],
+      "label": "Armilária-escura"
+    },
+    "ro": {
+      "description": "O ciupercă lignicolă parazită și saprotrofă care crește în tufe dese pe cioate, rădăcini și trunchiuri de conifere, mai ales molid, și pe alți arbori. Este răspândită în Europa și un dăunător forestier grav. Pălăria este brun-roșiatică până la brun-închisă și acoperită cu solzi brun-închiși până la negricioși, cei mai deși la mijloc. Un inel gros și persistent are solzi brun-închiși până la negricioși pe fața inferioară și pe margine. Sub scoarță se întind rizomorfe negre, asemănătoare unor șireturi. Poate forma colonii miceliene foarte mari și longevive.",
+      "cap": "Pălăria are 5 până la 15 cm în diametru. Este mai întâi convexă, apoi se aplatizează, adesea cu centrul ușor deprimat. Suprafața este brun-roșiatică până la brun-închisă, mai palidă când e uscată, și acoperită cu solzi brun-închiși până la negricioși, cei mai deși la mijloc. Marginea este mai puțin solzoasă și devine fin striată odată cu vârsta.",
+      "hymenium": "Lamelele sunt albe, dese și ușor decurente, devenind crem până la ocru-trandafiriu odată cu vârsta.",
+      "stipe": "Piciorul are 6 până la 15 cm înălțime și 0,5 până la 1,5 cm grosime, este cilindric și adesea sudat la bază cu picioarele învecinate. Este albicios deasupra inelului și de culoarea pălăriei dedesubt, fin lânos. Un inel gros, albicios și persistent are solzi brun-închiși până la negricioși pe fața inferioară și pe margine.",
+      "flesh": "Carnea este albă și fermă și nu își schimbă culoarea la tăiere. Gustul este adesea puternic acid.",
+      "sporePrint": "Amprenta sporală este albă.",
+      "habitat": "Crește în tufe dese pe cioate, rădăcini și trunchiuri, mai ales de molid și alte conifere, și pe foioase. Este parazită pe arbori vii și saprotrofă pe lemn mort. Sub scoarță sunt adesea rizomorfe negre turtite și un evantai micelian alb. Fructifică din iulie până în noiembrie și este răspândită în Europa.",
+      "uses": "Este comestibilă numai după o gătire temeinică. Picioarele sunt fibroase și de obicei se aruncă, iar unii oameni nu o digeră nici bine gătită. Nu trebuie mâncată crudă, iar cine o încearcă pentru prima dată ar trebui să consume doar o cantitate mică. Deoarece speciile lignicole cespitoase din acest grup se confundă ușor între ele și cu ciuperci otrăvitoare, nu trebuie mâncată dacă identificarea nu este sigură.",
+      "confusion": "Specii asemănătoare sunt Armillaria mellea, care de obicei are o pălărie galben-miere mai palidă, cu solzi mai rari și mai fini, un inel mai subțire fără solzi întunecați, și crește mai des pe foioase. Armillaria gallica are baza piciorului îngroșată, claviformă, și doar un inel arahnoid, de scurtă durată. Desarmillaria tabescens nu are inel. Pholiota squarrosa are solzi zbârliți, răsfrânți, pe pălărie și pe picior, și lamele care devin brun-ruginii. Galerina marginata este mai mică, cu pălărie netedă și higrofană, lamele brune și un inel subțire.",
+      "notes": "Identificarea speciilor cespitoase din acest grup este adesea dificilă. Cele mai utile caractere de teren la această specie sunt inelul persistent cu solzi întunecați și creșterea mai ales pe conifere.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Паразитический и сапротрофный деревообитающий гриб, который растёт густыми пучками на пнях, корнях и стволах хвойных, особенно ели, а также на других деревьях. Он широко распространён в Европе и является серьёзным лесным вредителем. Шляпка красно-коричневая до тёмно-коричневой и покрыта тёмно-коричневыми до черноватых чешуйками, наиболее густыми в центре. Толстое, сохраняющееся кольцо имеет тёмно-коричневые до черноватых чешуйки на нижней стороне и по краю. Под корой распространяются чёрные, похожие на шнурки ризоморфы. Он может образовывать очень крупные и долговечные мицелиальные колонии.",
+      "cap": "Шляпка 5–15 см в диаметре. Сначала она выпуклая, затем расправляется, часто со слегка вдавленным центром. Поверхность красно-коричневая до тёмно-коричневой, в сухом виде бледнее, и покрыта тёмно-коричневыми до черноватых чешуйками, наиболее густыми в центре. Край менее чешуйчатый и с возрастом становится мелко бороздчатым.",
+      "hymenium": "Пластинки белые, частые и слегка нисходящие, с возрастом становятся кремовыми до розовато-охристых.",
+      "stipe": "Ножка 6–15 см высотой и 0,5–1,5 см толщиной, цилиндрическая и часто сросшаяся у основания с соседними ножками. Над кольцом она беловатая, под ним окрашена как шляпка, мелко шерстистая. Толстое, беловатое, сохраняющееся кольцо имеет тёмно-коричневые до черноватых чешуйки на нижней стороне и по краю.",
+      "flesh": "Мякоть белая и плотная и не меняет цвет на срезе. Вкус часто сильно кисловатый.",
+      "sporePrint": "Споровый порошок белый.",
+      "habitat": "Растёт густыми пучками на пнях, корнях и стволах, особенно ели и других хвойных, а также на лиственных деревьях. Паразитирует на живых деревьях и сапротрофен на мёртвой древесине. Под корой часто есть плоские чёрные ризоморфы и белый веер мицелия. Плодоносит с июля по ноябрь и широко распространён в Европе.",
+      "uses": "Съедобен только после тщательного проваривания. Ножки жёсткие и обычно отбрасываются, а некоторые люди не переносят его даже хорошо приготовленным. Его не следует есть сырым, а при первой пробе нужно съесть лишь небольшое количество. Поскольку пучковые деревообитающие виды этой группы легко спутать друг с другом и с ядовитыми грибами, его не следует есть, пока определение не будет достоверным.",
+      "confusion": "Двойники — Armillaria mellea, у которой обычно более бледная медово-жёлтая шляпка с более редкими и мелкими чешуйками, более тонкое кольцо без тёмных чешуек, и которая чаще растёт на лиственных деревьях. У Armillaria gallica булавовидно утолщённое основание ножки и лишь паутинистое, недолговечное кольцо. У Desarmillaria tabescens кольца нет. У Pholiota squarrosa на шляпке и ножке топорщащиеся, оттопыренные чешуйки и пластинки, которые становятся ржаво-коричневыми. Galerina marginata мельче, с гладкой гигрофанной шляпкой, коричневыми пластинками и тонким кольцом.",
+      "notes": "Определение пучковых видов этой группы часто затруднено. Наиболее полезные полевые признаки этого вида — тёмночешуйчатое сохраняющееся кольцо и произрастание преимущественно на хвойных.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/192381",
+        "https://ru.wikipedia.org/wiki/%D0%9E%D0%BF%D1%91%D0%BD%D0%BE%D0%BA_%D1%82%D1%91%D0%BC%D0%BD%D1%8B%D0%B9",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "Опёнок тёмный"
+    },
+    "sk": {
+      "description": "Parazitická a saprotrofická drevokazná huba, ktorá rastie v hustých trsoch na pňoch, koreňoch a kmeňoch ihličnanov, najmä smreka, a aj na iných drevinách. Je rozšírená v Európe a je závažným lesníckym škodcom. Klobúk je červenohnedý až tmavohnedý a pokrytý tmavohnedými až čiernymi šupinami, ktoré sú najhustejšie v strede. Hrubý, trvácny prsteň má na spodnej strane a na okraji tmavohnedé až čierne šupiny. Pod kôrou sa rozrastajú čierne, šnúram podobné rhizomorfy. Môže tvoriť veľmi veľké a dlhoveké podhubie.",
+      "cap": "Klobúk má 5 až 15 cm v priemere. Najprv je vypuklý a neskôr sa sploští, často s mierne prehĺbeným stredom. Povrch je červenohnedý až tmavohnedý, za sucha bledší, a pokrytý tmavohnedými až čiernymi šupinami, ktoré sú najhustejšie v strede. Okraj je menej šupinatý a s vekom sa stáva jemne ryhovaným.",
+      "hymenium": "Lupene sú biele, husté a mierne zbiehajúce, s vekom krémové až ružovookrové.",
+      "stipe": "Hlúbik je 6 až 15 cm vysoký a 0,5 až 1,5 cm hrubý, valcovitý a často zrastený na báze so susednými hlúbikmi. Nad prsteňom je belavý a pod ním sfarbený ako klobúk, jemne plstnatý. Hrubý, belavý, trvácny prsteň má na spodnej strane a na okraji tmavohnedé až čierne šupiny.",
+      "flesh": "Dužina je biela a pevná a pri reze nemení farbu. Chuť je často výrazne kyslá.",
+      "sporePrint": "Výtrusný prach je biely.",
+      "habitat": "Rastie v hustých trsoch na pňoch, koreňoch a kmeňoch, najmä smreka a iných ihličnanov, a aj na listnatých drevinách. Je parazitická na živých stromoch a saprotrofická na odumretom dreve. Pod kôrou sú často ploché čierne rhizomorfy a biely vejár podhubia. Plodnice tvorí od júla do novembra a je rozšírená v Európe.",
+      "uses": "Jedlá je iba po dôkladnej tepelnej úprave. Hlúbiky sú tuhé a zvyčajne sa odhadzujú a niektorí ľudia ju neznesú ani po dôkladnej úprave. Nemala by sa jesť surová a pri prvej ochutnávke treba zjesť iba malé množstvo. Pretože trsovité drevokazné druhy tejto skupiny sa ľahko zamieňajú navzájom aj s jedovatými hubami, nemala by sa jesť, kým nie je určenie isté.",
+      "confusion": "Zámena je možná s Armillaria mellea, ktorá má zvyčajne bledší medovožltý klobúk s redšími a jemnejšími šupinami, tenší prsteň bez tmavých šupín a častejšie rastie na listnatých drevinách. Armillaria gallica má kyjakovito zhrubnutú bázu hlúbika a iba pavučinovitý, krátkotrvajúci prsteň. Desarmillaria tabescens nemá prsteň. Pholiota squarrosa má na klobúku aj hlúbiku šariate, odstávajúce šupiny a lupene, ktoré hrdzavohnednú. Galerina marginata je menšia, s hladkým, hygrofánnym klobúkom, hnedými lupeňmi a tenkým prsteňom.",
+      "notes": "Určovanie trsovitých druhov tejto skupiny je často ťažké. Najužitočnejšími znakmi v teréne sú u tohto druhu tmavošupinatý trvácny prsteň a výskyt predovšetkým na ihličnanoch.",
+      "names": [
+        "podpňovka tmavá"
+      ],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Armillaria-ostoyae/podpnovka-tmava/vaclavka-smrkova/ID981",
+        "https://botany.cz/cs/armillaria-ostoyae/",
+        "https://api.gbif.org/v1/species/2536899/vernacularNames",
+        "https://www.inaturalist.org/taxa/192381",
+        "https://sk.wikipedia.org/wiki/Podp%C5%88ovka_smrekov%C3%A1"
+      ],
+      "label": "podpňovka smreková"
+    },
+    "sl": {
+      "description": "Parazitska in saprotrofna lesna goba, ki raste v gostih šopih na panjih, koreninah in deblih iglavcev, zlasti smreke, pa tudi na drugih drevesih. Je razširjena v Evropi in resen gozdarski škodljivec. Klobuk je rdečerjav do temnorjav in prekrit s temnorjavimi do črnkastimi luskami, ki so najgostejše na sredini. Debel, obstojen prstan ima na spodnji strani in robu temnorjave do črnkaste luske. Pod lubjem se širijo črne, vrvicam podobne rizomorfe. Lahko tvori zelo velike in dolgožive micelijske kolonije.",
+      "cap": "Klobuk meri 5 do 15 cm v premeru. Najprej je izbočen, nato se splošči, pogosto z rahlo vdrto sredino. Površina je rdečerjava do temnorjava, ob suhem bledša, in prekrita s temnorjavimi do črnkastimi luskami, ki so najgostejše na sredini. Rob je manj luskast in s starostjo postane fino nažlebkan.",
+      "hymenium": "Lističi so beli, gosti in rahlo prirasli navzdol po betu, s starostjo kremasti do rožnato-bukovi.",
+      "stipe": "Bet je 6 do 15 cm visok in 0,5 do 1,5 cm debel, valjast in pogosto zrasel pri dnu s sosednjimi beti. Nad prstanom je belkast, pod njim obarvan kot klobuk, fino volnat. Debel, belkast, obstojen prstan ima na spodnji strani in robu temnorjave do črnkaste luske.",
+      "flesh": "Meso je belo in čvrsto in se pri rezu ne spremeni v barvi. Okus je pogosto močno kisel.",
+      "sporePrint": "Trosni prah je bel.",
+      "habitat": "Raste v gostih šopih na panjih, koreninah in deblih, zlasti smreke in drugih iglavcev, pa tudi na listavcih. Je parazit živih dreves in saprotrof na odmrlem lesu. Pod lubjem so pogosto ploščate črne rizomorfe in bel pahljačast micelij. Trosnjaki rastejo od julija do novembra; vrsta je razširjena v Evropi.",
+      "uses": "Užitna je le po temeljitem kuhanju. Beti so žilavi in se običajno zavržejo, nekateri ljudje je ne prenašajo niti po temeljitem kuhanju. Ne sme se jesti surova, ob prvi pokušini pa naj se zaužije le majhna količina. Ker je šopaste lesne vrste te skupine lahko zamenjati med seboj in s strupenimi gobami, je ne smemo jesti, dokler določitev ni zanesljiva.",
+      "confusion": "Podobne vrste so Armillaria mellea, ki ima običajno bledši, medeno rumen klobuk z redkejšimi in finejšimi luskami, tanjši prstan brez temnih lusk in pogosteje raste na listavcih. Armillaria gallica ima kijasto odebeljeno dno beta in le pajčevinast, kratkotrajen prstan. Desarmillaria tabescens nima prstana. Pholiota squarrosa ima na klobuku in betu kosmate, odstoječe luske ter lističe, ki postanejo rjasto rjavi. Galerina marginata je manjša, z gladkim, higrofanim klobukom, rjavimi lističi in tankim prstanom.",
+      "notes": "Določanje šopastih vrst te skupine je pogosto težavno. Najkoristnejša terenska znaka pri tej vrsti sta temno luskast obstojen prstan in rast predvsem na iglavcih.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sr": {
+      "description": "Паразитска и сапротрофна дрвена гљива која расте у густим китицама на пањевима, корењу и стаблима четинара, посебно смрче, а и на другим дрвећем. Раширена је у Европи и озбиљан је шумски штеточина. Шешир је црвеносмеђ до тамносмеђ и покривен тамносмеђим до црнкастим љускама, најгушћим у средини. Дебели, постојани прстен има на доњој страни и рубу тамносмеђе до црнкасте љуске. Испод коре се шире црне, везицама сличне ризоморфе. Може да образује веома велике и дуговечне мицелијумске колоније.",
+      "cap": "Шешир има 5 до 15 cm у пречнику. Најпре је испупчен, затим се спљошти, често с благо удубљеном средином. Површина је црвеносмеђа до тамносмеђа, сува блеђа, и покривена тамносмеђим до црнкастим љускама, најгушћим у средини. Руб је мање љускав и са старошћу постаје фино наребан.",
+      "hymenium": "Листићи су бели, густи и мало силазни, са старошћу крем до ружичастоокер.",
+      "stipe": "Дршка је висока 6 до 15 cm и дебела 0,5 до 1,5 cm, ваљкаста и често срасла при дну са суседним дршкама. Изнад прстена је беличаста, испод њега обојена као шешир, фино вунаста. Дебели, беличасти, постојани прстен има на доњој страни и рубу тамносмеђе до црнкасте љуске.",
+      "flesh": "Месо је бело и чврсто и при сечењу не мења боју. Укус је често јако кисео.",
+      "sporePrint": "Отисак спора је бео.",
+      "habitat": "Расте у густим китицама на пањевима, корењу и стаблима, посебно смрче и других четинара, а и на лишћарима. Паразит је живих стабала и сапротроф на мртвом дрвету. Испод коре су често пљоснате црне ризоморфе и бели лепезасти мицелијум. Плодна тела се јављају од јула до новембра; врста је раширена у Европи.",
+      "uses": "Јстива је само после темељног кувања. Дршке су жилаве и обично се одбацују, а неки је људи не подносе ни после темељне припреме. Не треба је јести сирову, а при првом пробању треба појести само малу количину. Пошто се китичасте дрвене врсте ове групе лако замењују међусобно и са отровним гљивама, не треба је јести док одређење није сигурно.",
+      "confusion": "Сличне врсте су Armillaria mellea, која обично има блеђи, меденожути шешир с ређим и финијим љускама, тањи прстен без тамних љуски и чешће расте на лишћарима. Armillaria gallica има батинасто задебљану базу дршке и само паучинасти, краткотрајни прстен. Desarmillaria tabescens нема прстен. Pholiota squarrosa има на шеширу и дршци чупаве, одстојеће љуске и листиће који постају рђавосмеђи. Galerina marginata је мања, с глатким, хигрофаним шеширом, смеђим листићима и танким прстеном.",
+      "notes": "Одређивање китичастих врста ове групе често је тешко. Најкориснија теренска обележја ове врсте су тамнољускави постојани прстен и раст углавном на четинарима.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En parasitisk och saprotrof vedlevande svamp som växer i täta tuvor på stubbar, rötter och stammar av barrträd, särskilt gran, och även på andra träd. Den är vida spridd i Europa och en allvarlig skadegörare i skogsbruket. Hatten är rödbrun till mörkbrun och täckt av mörkbruna till svartaktiga fjäll som är tätast i mitten. En tjock, beständig ring har mörkbruna till svartaktiga fjäll på undersidan och kanten. Under barken sprider sig svarta, skosnöreslika rhizomorfer. Den kan bilda mycket stora, långlivade mycelkolonier.",
+      "cap": "Hatten är 5 till 15 cm bred. Den är först välvd och planas sedan ut, ofta med något nedsänkt mitt. Ytan är rödbrun till mörkbrun, blekare i torrt tillstånd, och täckt av mörkbruna till svartaktiga fjäll som är tätast i mitten. Kanten är mindre fjällig och blir med åldern fint strimmig.",
+      "hymenium": "Skivorna är vita, täta och något nedlöpande och blir med åldern gräddfärgade till rosabuff.",
+      "stipe": "Foten är 6 till 15 cm hög och 0,5 till 1,5 cm tjock, cylindrisk och ofta sammanvuxen vid basen med närstående fötter. Ovanför ringen är den vitaktig, under den hattfärgad, och fint ullig. En tjock, vitaktig, beständig ring har mörkbruna till svartaktiga fjäll på undersidan och kanten.",
+      "flesh": "Köttet är vitt och fast och ändrar inte färg vid snitt. Smaken är ofta starkt syrlig.",
+      "sporePrint": "Sporavtrycket är vitt.",
+      "habitat": "Den växer i täta tuvor på stubbar, rötter och stammar, särskilt av gran och andra barrträd, och även på lövträd. Den är parasitisk på levande träd och saprotrof på död ved. Under barken finns ofta platta svarta rhizomorfer och en vit mycelvifta. Den fruktar från juli till november och är vida spridd i Europa.",
+      "uses": "Den är ätlig endast efter grundlig kokning. Fötterna är sega och brukar kasseras, och vissa personer tål den inte ens efter god tillagning. Den bör inte ätas rå, och den som provar den första gången bör endast äta en liten mängd. Eftersom tuvväxande vedlevande arter i denna grupp lätt förväxlas med varandra och med giftiga svampar bör den inte ätas förrän bestämningen är säker.",
+      "confusion": "Förväxlingsarter är Armillaria mellea, som vanligen har en blekare honungsgul hatt med glesare, finare fjäll, en tunnare ring utan mörka fjäll och oftare växer på lövträd. Armillaria gallica har en klubblik förtjockad fotbas och endast en spindelvävslik, kortlivad ring. Desarmillaria tabescens saknar ring. Pholiota squarrosa har raggiga, utstående fjäll på hatt och fot samt skivor som blir rostbruna. Galerina marginata är mindre, med en slät, hygrofan hatt, bruna skivor och en tunn ring.",
+      "notes": "Bestämning av tuvväxande arter i denna grupp är ofta svår. De mest användbara fältkännetecknen hos denna art är den mörkfjälliga beständiga ringen och växten främst på barrträd.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/192381",
+        "https://sv.wikipedia.org/wiki/M%C3%B6rkfj%C3%A4llig_honungsskivling",
+        "https://www.wikidata.org/wiki/Q917989"
+      ],
+      "label": "mörkfjällig honungsskivling"
+    },
+    "tr": {
+      "description": "Parazitik ve saprotrof, odunda yaşayan bir mantardır; iğne yapraklıların, özellikle ladinin, kütüklerinde, köklerinde ve gövdelerinde ve ayrıca diğer ağaçlarda sık kümeler halinde yetişir. Avrupa’da yaygındır ve ciddi bir ormancılık zararlısıdır. Şapka kırmızımsı kahverengiden koyu kahverengiye değişir ve merkezde en sık olan koyu kahverengiden siyahımsıya pulcuklarla kaplıdır. Kalın, kalıcı bir halka, alt yüzünde ve kenarında koyu kahverengi ile siyahımsı pulcuklar taşır. Kabuğun altında siyah, bağcık benzeri rizomorflar yayılır. Çok büyük ve uzun ömürlü miselyum kolonileri oluşturabilir.",
+      "cap": "Şapka 5 ila 15 cm çapındadır. Önce tümsek, sonra yassılaşır, çoğu zaman ortası hafifçe çöküktür. Yüzey kırmızımsı kahverengiden koyu kahverengiye değişir, kuruyken daha soluk, ve merkezde en sık olan koyu kahverengiden siyahımsıya pulcuklarla kaplıdır. Kenar daha az pullu olup yaşla birlikte ince çizgilidir.",
+      "hymenium": "Lameller beyaz, sık ve hafifçe aşağı inen olup yaşla kremden pembemsi okra rengine döner.",
+      "stipe": "Sap 6 ila 15 cm boyunda ve 0,5 ila 1,5 cm kalınlığında, silindirik ve çoğu zaman tabanda komşu saplarla birleşmiştir. Halkanın üstünde beyazımsı, altında şapka renginde ve ince yünsüdür. Kalın, beyazımsı, kalıcı bir halka, alt yüzünde ve kenarında koyu kahverengi ile siyahımsı pulcuklar taşır.",
+      "flesh": "Etli kısım beyaz ve sıkıdır ve kesildiğinde renk değiştirmez. Tad çoğu zaman belirgin biçimde ekşidir.",
+      "sporePrint": "Spor izi beyazdır.",
+      "habitat": "Kütüklerde, köklerde ve gövdelerde, özellikle ladin ve diğer iğne yapraklılarda, ayrıca geniş yapraklı ağaçlarda sık kümeler halinde yetişir. Canlı ağaçlarda parazit, ölü odunda sapotroftur. Kabuğun altında çoğu zaman yassı siyah rizomorflar ve beyaz bir miselyum yelpazesi bulunur. Temmuzdan kasıma kadar meyve verir ve Avrupa’da yaygındır.",
+      "uses": "Yalnızca iyice pişirildiğinde yenilebilir. Saplar serttir ve genellikle atılır; bazı kişiler iyi pişirilse bile onu sindiremez. Çiğ yenmemelidir ve ilk kez deneyenler yalnızca küçük bir miktar yemelidir. Bu grubun kümeli odun mantarları birbirleriyle ve zehirli mantarlarla kolay karıştığından, teşhis kesin olmadıkça yenmemelidir.",
+      "confusion": "Benzer türler arasında Armillaria mellea vardır; genellikle daha soluk, bal sarısı bir şapkaya, daha seyrek ve daha ince pulcuklara, koyu pulcukları olmayan daha ince bir halkaya sahiptir ve daha sık geniş yapraklı ağaçlarda yetişir. Armillaria gallica sopa biçiminde kalınlaşmış bir sap tabanına ve yalnızca örümcek ağı gibi, kısa ömürlü bir halkaya sahiptir. Desarmillaria tabescens’in halkası yoktur. Pholiota squarrosa’nın şapka ve sapında kabarık, dik pulcukları ve pas kahverengine dönen lamelleri vardır. Galerina marginata daha küçüktür; düz, higrofan bir şapkası, kahverengi lamelleri ve ince bir halkası vardır.",
+      "notes": "Bu grubun kümeli türlerinin teşhisi çoğu zaman zordur. Bu türün en yararlı arazi özellikleri koyu pullu kalıcı halka ve başlıca iğne yapraklılarda yetişmesidir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Паразитичний і сапротрофний дереворуйнівний гриб, що росте густими пучками на пнях, коренях і стовбурах хвойних, особливо ялини, а також на інших деревах. Він широко поширений у Європі і є серйозним лісовим шкідником. Шапинка червоно-коричнева до темно-коричневої і вкрита темно-коричневими до чорнуватих лусочками, найгустішими в центрі. Товсте, стійке кільце має темно-коричневі до чорнуватих лусочки на нижньому боці і по краю. Під корою розростаються чорні, схожі на шнурки ризоморфи. Він може утворювати дуже великі й довговічні міцеліальні колонії.",
+      "cap": "Шапинка 5–15 см у діаметрі. Спочатку вона опукла, потім розпростерта, часто зі злегка вдавленим центром. Поверхня червоно-коричнева до темно-коричневої, в сухому стані блідіша, і вкрита темно-коричневими до чорнуватих лусочками, найгустішими в центрі. Край менш лускатий і з віком стає дрібно борозенчастим.",
+      "hymenium": "Пластинки білі, густі й злегка низхідні, з віком стають кремовими до рожево-охристих.",
+      "stipe": "Ніжка 6–15 см заввишки і 0,5–1,5 см завтовшки, циліндрична і часто зросла біля основи із сусідніми ніжками. Над кільцем вона білувата, під ним забарвлена як шапинка, дрібно вовниста. Товсте, білувате, стійке кільце має темно-коричневі до чорнуватих лусочки на нижньому боці і по краю.",
+      "flesh": "М'якуш білий і щільний і не змінює колір на зламі. Смак часто сильно кислотуватий.",
+      "sporePrint": "Споровий порошок білий.",
+      "habitat": "Росте густими пучками на пнях, коренях і стовбурах, особливо ялини та інших хвойних, а також на листяних деревах. Паразитує на живих деревах і сапротрофний на мертвій деревині. Під корою часто є пласкі чорні ризоморфи і білий віялоподібний міцелій. Плодоносить з липня по листопад і широко поширений у Європі.",
+      "uses": "Їстівний лише після ретельного проварювання. Ніжки жорсткі і зазвичай відкидаються, а деякі люди не переносять його навіть добре приготованим. Його не слід їсти сирим, а при першій спробі потрібно з'їсти лише невелику кількість. Оскільки пучкові дереворуйнівні види цієї групи легко сплутати між собою і з отруйними грибами, його не слід їсти, поки визначення не буде достовірним.",
+      "confusion": "Двійники — Armillaria mellea, у якої зазвичай блідіша медово-жовта шапинка з рідшими й дрібнішими лусочками, тонше кільце без темних лусочок, і яка частіше росте на листяних деревах. У Armillaria gallica булавоподібно потовщена основа ніжки і лише павутинисте, недовговічне кільце. У Desarmillaria tabescens кільця немає. У Pholiota squarrosa на шапинці й ніжці сторчма відстовбурчені лусочки і пластинки, що стають іржаво-коричневими. Galerina marginata менша, з гладкою гігрофанною шапинкою, коричневими пластинками і тонким кільцем.",
+      "notes": "Визначення пучкових видів цієї групи часто складне. Найкорисніші польові ознаки цього виду — темнолускате стійке кільце і зростання переважно на хвойних.",
+      "names": [
+        "Опеньок темний"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q917989",
+        "https://www.inaturalist.org/taxa/192381"
+      ],
+      "label": "Опеньок осінній темний"
+    },
+    "zh": {
+      "description": "一種寄生兼腐生的木材真菌，密叢生於針葉樹——尤其是雲杉——的樹樁、樹根和樹幹上，也見於其他樹木。在歐洲分布廣泛，是嚴重的林業害菌。菌蓋紅褐色至暗褐色，覆有暗褐色至近黑色的鱗片，中央最密。厚而持久的菌環在腹面和邊緣具暗褐色至近黑色的鱗片。樹皮下延伸黑色、鞋帶狀的根狀菌索。可形成非常大且長壽的菌絲體群落。",
+      "cap": "菌蓋直徑5至15公分。起初凸出，之後變平，中央常略凹陷。表面紅褐色至暗褐色，乾燥時較淡，覆有暗褐色至近黑色的鱗片，中央最密。邊緣鱗片較少，成熟後具細條紋。",
+      "hymenium": "菌褶白色、密集並略延生，成熟後變為奶油色至略帶粉紅的淡褐色。",
+      "stipe": "菌柄高6至15公分，粗0.5至1.5公分，圓柱形，基部常與鄰近菌柄癒合。菌環上方近白色，下方與菌蓋同色，具細柔毛。厚、近白而持久的菌環在腹面和邊緣具暗褐色至近黑色的鱗片。",
+      "flesh": "菌肉白色而堅實，切開不變色。味道常帶強烈酸味。",
+      "sporePrint": "孢子印白色。",
+      "habitat": "密叢生於樹樁、樹根和樹幹，尤其是雲杉和其他針葉樹，也見於闊葉樹。寄生於活樹，腐生於枯木。樹皮下常有扁平的黑色根狀菌索和白色扇形菌絲體。七月至十一月出菇，在歐洲分布廣泛。",
+      "uses": "必須徹底煮熟後方可食用。菌柄堅韌，通常棄去，有些人即使煮熟也無法消化。不可生食，初次嘗試只應食用少量。因為本類群叢生的木材真菌彼此以及與有毒真菌容易混淆，鑑定未確定時不應食用。",
+      "confusion": "相似種包括 Armillaria mellea，通常菌蓋較淡、呈蜜黃色，鱗片較疏較細，菌環較薄且無暗色鱗片，較常生於闊葉樹。Armillaria gallica 菌柄基部棒狀膨大，僅有蛛網狀、短暫的菌環。Desarmillaria tabescens 無菌環。Pholiota squarrosa 菌蓋與菌柄具豎起的粗鱗片，菌褶變為鏽褐色。Galerina marginata 較小，菌蓋平滑且具吸濕變色，菌褶褐色，菌環薄。",
+      "notes": "本類群叢生種的鑑定往往困難。本種最有用的野外特徵是帶暗色鱗片的持久菌環，以及主要生於針葉樹的習性。",
+      "names": [
+        "奧氏蜜環菌"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q917989",
+        "https://www.inaturalist.org/taxa/192381",
+        "https://api.gbif.org/v1/species/2536899/vernacularNames"
+      ],
+      "label": "奥氏蜜环菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Armillariella ostoyae",
+      "author": "Romagn.",
+      "year": 1970,
+      "rank": "species",
+      "type": "basionym"
+    }
+  ],
+  "reserved": false,
+  "id": 278,
+  "citation": "Sympozium o Václavce Obecné Armillaria mellea (Vahl ex Fr.) Kumm. (Brno): 42 (1973)"
+},
+{
+  "name": "Amanita gemmata",
+  "author": "(Fr.) Bertill.",
+  "family": "Amanitaceae",
+  "genus": "Amanita",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "summary": [
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "yellow"
+  ],
+  "capFrom": 5.0,
+  "capTo": 9.0,
+  "stipeHeightFrom": 7.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "жълто-розова мухоморка",
+    "cs": "muchomůrka slámožlutá",
+    "da": "Okkergul fluesvamp",
+    "de": "Narzissengelber Wulstling",
+    "en": "Jewelled Amanita",
+    "et": "nartsiss-kärbseseen",
+    "fi": "narsissikärpässieni",
+    "fr": "Amanite jonquille",
+    "hr": "Svijetložuta muhara",
+    "hu": "sárga galóca",
+    "ja": "ウスキテングタケ",
+    "lt": "Geltonoji musmirė",
+    "lv": "Dzeltenā mušmire",
+    "nl": "Narcisamaniet",
+    "no": "løvefluesopp",
+    "pl": "Muchomor narcyzowy",
+    "ru": "мухомор ярко-жёлтый",
+    "sk": "muchotrávka slamovožltá",
+    "sl": "medlorumena mušnica",
+    "sr": "Жута мухара",
+    "sv": "gul flugsvamp",
+    "uk": "Мухомор яскраво-жовтий",
+    "zh": "黄白鹅膏"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [
+      "Gemmed Amanita"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/amanita-gemmata.php",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=202929",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=202929",
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=155779",
+      "https://www.nahuby.sk/atlas-hub/Amanita-gemmata/muchotravka-slamovozlta/muchomurka-slamozluta/ID296",
+      "https://botany.cz/cs/amanita-gemmata/",
+      "https://fotonet.sk/atlas/fungi_huby/amanita-gemmata",
+      "https://www.ntic.sk/huby/",
+      "https://api.gbif.org/v1/species/5240292",
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://api.gbif.org/v1/species/5240292/synonyms",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://en.wikipedia.org/wiki/Amanita_gemmata",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://bg.wikipedia.org/wiki/Жълто-розова_мухоморка"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Amanita-gemmata/muchotravka-slamovozlta/muchomurka-slamozluta/ID296",
+      "https://botany.cz/cs/amanita-gemmata/",
+      "https://fotonet.sk/atlas/fungi_huby/amanita-gemmata",
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://cs.wikipedia.org/wiki/Muchomůrka_slámožlutá"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://de.wikipedia.org/wiki/Narzissengelber_Wulstling"
+    ],
+    "es": [],
+    "et": [
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.wikidata.org/wiki/Q1063083"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://fi.wikipedia.org/wiki/Narsissikärpässieni"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5",
+      "https://fr.wikipedia.org/wiki/Amanite_jonquille"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://hr.wikipedia.org/wiki/Svijetložuta_muhara"
+    ],
+    "hu": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5",
+      "https://hu.wikipedia.org/wiki/Sárga_galóca"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://ja.wikipedia.org/wiki/ウスキテングタケ"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+    ],
+    "lv": [
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://lv.wikipedia.org/wiki/Dzeltenā_mušmire"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5",
+      "https://nl.wikipedia.org/wiki/Narcisamaniet"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5",
+      "https://pl.wikipedia.org/wiki/Muchomor_narcyzowy"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5",
+      "https://ru.wikipedia.org/wiki/Мухомор_ярко-жёлтый"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Amanita-gemmata/muchotravka-slamovozlta/muchomurka-slamozluta/ID296",
+      "https://botany.cz/cs/amanita-gemmata/",
+      "https://fotonet.sk/atlas/fungi_huby/amanita-gemmata",
+      "https://www.ntic.sk/huby/",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.wikidata.org/wiki/Q1063083"
+    ],
+    "sr": [
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://sr.wikipedia.org/wiki/Жута_мухара"
+    ],
+    "sv": [
+      "https://api.gbif.org/v1/species/5240292/vernacularNames",
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://www.catalogueoflife.org/data/taxon/65ZG5",
+      "https://sv.wikipedia.org/wiki/Gul_flugsvamp"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q1063083",
+      "https://zh.wikipedia.org/wiki/黃蓋鵝膏"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/105408709/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_2.webp",
+      "author": "Victor Laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/441670668/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_3.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/100112437/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_4.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/664957794/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_5.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/443597869/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Amanita gemmata.jpeg (JPEG image data, 896×1200 RGB, Exif orientation 1, 163092 bytes, mtime 2026-12-01 14:13 CST). Copied via CopyToBox to plate/source/Amanita_gemmata.jpeg and plate/supplied_original.jpg. SHA-256 d06b3b4402d40bbd17aa99307292afb8e1f4c27e717a11e064e079dc07ee8880. No regeneration or repainting. A centred 48 px left-and-right official trim does not clip the typified Gemini signature (darkest signature ink typified well inward of the right edge on the source and on the official @1600). Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c), trimPxPerSide 48, artScale 2.0 (2× upscale softness disclosed). Anatomy accepted after the official 1600 multiply: a mature standing fruit body with a pale ochre cap, scattered white veil patches, a finely striate margin, a thin ring and a slightly bulbous base in a short volva, with a few pine needles; a young button with dense white veil patches emerging from a short volva; a fully expanded cap from above with central white warts and a striate margin; a longitudinal section with white flesh, white gills, a stuffed then hollow stem and a short collar-like volva; and a stem-base detail with a close-fitting volval rim. The standing volva is a little more sack-like than the short collar described in the literature; this is disclosed and was not retouched. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and fully legible in the lower right after the centred 48 px trim. paperPixelFraction 0.6599. clippedPixelFraction 1.1979166666666667e-05. @1600 SHA-256 b72554608ae8e7b9ac2010654ae690d4c3a552504a3743b7f3bb0fa36b5483ed; @400 SHA-256 3da2fc29007cc626b7a2fb3b3e460dd1405d9c0485cd881c24da7333493d8a0f."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/105408709/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_2.webp",
+      "author": "Victor Laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/441670668/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_3.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100112437/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_4.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/664957794/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_gemmata/Amanita_gemmata_5.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443597869/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطرٌ خارجيُّ التكافل في الترب الرملية، غالباً تحت الصنوبر وغيره من المخروطيات، يوجد في أنحاء أوروبا ويُذكر أيضاً في مواقع الأشجار العريضة الأوراق. القبعة أوكر باهت إلى أصفر قشي، عادةً أغمق في الوسط، مع بقع غشاء بيضاء مسطحة قطنية تتجه أساساً نحو الوسط، وحافةٍ مخططة بدقة عند النضج. الساق بيضاء، كثيراً ما تشوبها الأوكر الباهت، ولها حلقة رقيقة هشة كثيراً ما تسقط فلا تُبقي سوى نطاقٍ باهت على الأكثر. القاعدة منتفخة قليلاً وتُغلفها فولفا قصيرة ملتصقة تشبه الطوق، لا كيساً كبيراً فضفاضاً.",
+      "cap": "يبلغ قطر القبعة 5 إلى 9 سم. تبدأ نصف كروية ثم تتسع حتى تصبح محدبة أو مسطحة، وقد تكون منخفضة قليلاً في الوسط. السطح أملس ولامع قليلاً، أوكر باهت إلى أصفر قشي، وعادةً أوكر أغمق في الوسط. البقع البيضاء المسطحة الوبرية للغشاء مبعثرة أساساً نحو الوسط. حافة القبعات الناضجة مخططة بدقة.",
+      "hymenium": "الخياشيم بيضاء، متزاحمة، وملتصقة (أدنِكسية) أو متصلة بالساق اتصالاً خفيفاً فقط.",
+      "stipe": "الساق طولها 7 إلى 10 سم وسُمكها 1 إلى 1,5 سم، بيضاء أو مشوبة قليلاً بالأوكر الباهت، ممتلئة أولاً ثم مجوفة. الحلقة رقيقة وهشة وغالباً ما تكون مفقودة، فلا تُبقي سوى نطاق باهت أسفل الساق على الأكثر. القاعدة منتفخة قليلاً وتُغلفها فولفا قصيرة ملتصقة تشبه الطوق.",
+      "flesh": "اللحم أبيض ولا يتغير لونه عند القطع. الرائحة والطعم غير مميزين.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ إهليلجية عريضة إلى كروية، ملساء، 9 إلى 11 × 7 إلى 8,5 µm، وغير نشوية.",
+      "habitat": "ينمو على الأرض، عادةً في تربة رملية تحت المخروطيات، ولا سيما الصنوبر، ويوجد كثيراً في غابات الصنوبر الساحلية، من يوليو إلى نوفمبر. وهو مسجل على نطاق واسع في أوروبا. وقد ذُكر أيضاً في مواقع لا توجد فيها إلا أشجار عريضة الأوراق.",
+      "uses": "إنه سام. يحتوي على حمض الإيبوتينيك والموسكيمول، وهما السمّان نفسيهما الموجودان في Amanita muscaria، بتراكيز متغيرة. لا ينبغي أكله، نيئاً أو مطبوخاً، ولا جمعه للأكل.",
+      "confusion": "يمكن خلطه مع Amanita muscaria ذات القبعة الحمراء أو البرتقالية والحيود البيضاء المتراكزة على بصلة ممزقة. لدى Amanita pantherina قبعة بنية بثآليل بيضاء صغيرة منتظمة، وحلقة دائمة، وحافة تشبه الميزاب في أعلى الفولفا. لدى Amanita citrina قبعة أصفر ليموني أو ليموني باهت، وبصلة كبيرة مستديرة محددة الحافة، وحلقة دائمة تشبه التنورة. لدى Amanita phalloides قبعة زيتونية مخضرة، وحلقة دائمة، وفولفا كبيرة فضفاضة كيسية. قد يكون لـ Russula ochroleuca قبعة مصفرة مشابهة، لكن بلا فولفا وبلا حلقة، ولحمها هش.",
+      "notes": "السجلات شمال الأمريكية تحت هذا الاسم قد لا تنتمي إلى النوع نفسه، وقد تكون سجلات المواقع ذات الأشجار العريضة الأوراق فقط غير مؤكدة أيضاً. تتفاوت تراكيز السموم. ينبغي أن يستند التعرف إلى القبعة الأصفر القشي ذات البقع البيضاء في الوسط، والحافة المخططة بدقة، والحلقة الهشة أو المفقودة، والفولفا القصيرة الشبيهة بالطوق.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Ектомикоризна гъба на песъчливи почви, най-често под борове и други иглолистни, срещана в цяла Европа и посочвана също в местообитания с широколистни. Шапката е бледо охра до сламеножълта, обикновено по-тъмна в средата, с разпръснати бели, плоски, памуковидни остатъци от булото главно към средата и с фино набразден ръб при зрелите плодни тела. Пънчето е бяло, често бледо охра обагрено, с тънък, крехък пръстен, който често опада и оставя най-много слаба зона. Основата е леко грудковидна и обгърната от къса, плътно прилягаща, волва във вид на яка, а не от голям свободен мехур.",
+      "cap": "Шапката е 5 до 9 cm в диаметър. Отначало е полукълбовидна, после изпъкнала или плоска, понякога леко вдлъбната в средата. Повърхността е гладка и леко лъскава, бледо охра до сламеножълта, обикновено по-тъмно охра в средата. Бели, плоски, люспести остатъци от булото са разпръснати главно към средата. Ръбът на зрелите шапки е фино набразден.",
+      "hymenium": "Пластинките са бели, гъсти и прираснали (аднексни) или само слабо прикрепени към пънчето.",
+      "stipe": "Пънчето е 7 до 10 cm високо и 1 до 1,5 cm дебело, бяло или слабо охра обагрено, отначало изпълнено, после кухо. Пръстенът е тънък и крехък и често липсва, като оставя най-много слаба зона ниско на пънчето. Основата е леко задебелена и обгърната от къса, плътно прилягаща, волва във вид на яка.",
+      "flesh": "Месото е бяло и при разрязване не сменя цвета си. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Споровият прашец е бял. Спорите са широко елипсоидни до кълбовидни, гладки, 9 до 11 × 7 до 8,5 µm, и инамилоидни.",
+      "habitat": "Расте на почвата, обикновено в песъчлива земя под иглолистни, особено под борове, и често се среща в крайбрежни борови гори, от юли до ноември. Широко е отбелязана в Европа. Посочвана е също в местообитания само с широколистни дървета.",
+      "uses": "Отровна е. Съдържа иботенова киселина и мусцимол, същите токсини като при Amanita muscaria, в променливи концентрации. Не бива да се яде, нито сурова, нито сготвена, и не бива да се събира за храна.",
+      "confusion": "Може да се сбърка с Amanita muscaria, която има червена или оранжева шапка и концентрични бели ръбчета върху разчорлена грудка. Amanita pantherina има кафява шапка с дребни, правилни бели брадавички, устойчив пръстен и улейовиден ръб на върха на волвата. Amanita citrina има лимоненожълта или бледо лимонна шапка, голяма заоблена, ръбеста грудка и устойчив полиобразен пръстен. Amanita phalloides има зеленикавомаслинена шапка, устойчив пръстен и голяма свободна торбовидна волва. Russula ochroleuca може да има подобна жълтеникава шапка, но няма волва, няма пръстен, а месото е чупливо.",
+      "notes": "Северноамериканските находки под това име може да не принадлежат на същия вид, а несигурни могат да бъдат и находките само в широколистни местообитания. Концентрациите на токсините се променят. Определянето трябва да се опира на сламеножълтата шапка с бели остатъци в средата, фино набраздения ръб, крехкия или липсващ пръстен и късата волва във вид на яка.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://bg.wikipedia.org/wiki/Жълто-розова_мухоморка"
+      ],
+      "label": "жълто-розова мухоморка"
+    },
+    "cs": {
+      "description": "Ektomykorhizní houba písčitých půd, nejčastěji pod borovicemi a jinými jehličnany, rozšířená po Evropě a uváděná také na stanovištích listnatých dřevin. Klobouk je bledě okrový až slámožlutý, obvykle tmavší uprostřed, s roztroušenými bílými, plochými, vatovitými útržky vela převážně směrem ke středu a s jemně rýhovaným okrajem v dospělosti. Třeň je bílý, často slabě okrově naběhlý, s tenkým, křehkým prstenem, který často opadává a zanechá nanejvýš nezřetelnou zónu. Báze je slabě hlízovitá a obalená krátkou, přiléhavou, límcovitou pochvou, nikoli velkým volným vakem.",
+      "cap": "Klobouk má 5 až 9 cm v průměru. Nejprve je polokulovitý a později se rozloží do vypuklého až plochého tvaru, někdy uprostřed slabě prohloubený. Povrch je hladký a mírně lesklý, bledě okrový až slámožlutý, obvykle tmavěji okrový uprostřed. Bílé, ploché, vločkovité útržky vela jsou roztroušené hlavně směrem ke středu. Okraj dospělých klobouků je jemně rýhovaný.",
+      "hymenium": "Lupeny jsou bílé, husté a připojené (adnexní) nebo jen slabě připojené ke třeni.",
+      "stipe": "Třeň je 7 až 10 cm vysoký a 1 až 1,5 cm tlustý, bílý nebo slabě okrově naběhlý, nejprve plný a později dutý. Prsten je tenký a křehký a často chybí, takže zbývá nanejvýš nezřetelná zóna ve spodní části třeně. Báze je slabě ztlustělá a obalená krátkou, přiléhavou, límcovitou pochvou.",
+      "flesh": "Dužnina je bílá a na řezu nemění barvu. Vůně a chuť nejsou výrazné.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou široce elipsoidní až kulovité, hladké, 9 až 11 × 7 až 8,5 µm a inamyloidní.",
+      "habitat": "Roste na zemi, obvykle v písčité půdě pod jehličnany, zvláště pod borovicemi, a často se vyskytuje v pobřežních borech, od července do listopadu. Je široce zaznamenána v Evropě. Byla uváděna také na stanovištích pouze s listnatými dřevinami.",
+      "uses": "Je jedovatá. Obsahuje kyselinu ibotenovou a muscimol, tytéž toxiny jako Amanita muscaria, v proměnlivých koncentracích. Neměla by se jíst, syrová ani tepelně upravená, a neměla by se sbírat k jídlu.",
+      "confusion": "Lze ji zaměnit s Amanita muscaria, která má červený nebo oranžový klobouk a soustředné bílé lišty na roztrhané hlíze. Amanita pantherina má hnědý klobouk s drobnými pravidelnými bílými bradavkami, vytrvalý prsten a žlábkovitý okraj na vrcholu pochvy. Amanita citrina má citronově žlutý nebo bledě citronový klobouk, velkou zaoblenou, na okraji vystouplou hlízu a vytrvalý sukňovitý prsten. Amanita phalloides má zelenoolivový klobouk, vytrvalý prsten a velkou volnou vakovitou pochvu. Russula ochroleuca může mít podobně nažloutlý klobouk, ale nemá pochvu, nemá prsten a má křehkou dužninu.",
+      "notes": "Severoamerické nálezy pod tímto jménem nemusí patřit témuž druhu a nejisté mohou být i nálezy ze stanovišť pouze s listnatými dřevinami. Koncentrace toxinů kolísá. Určení by se mělo opírat o slámožlutý klobouk s bílými útržky uprostřed, jemně rýhovaný okraj, křehký nebo chybějící prsten a krátkou límcovitou pochvu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Amanita-gemmata/muchotravka-slamovozlta/muchomurka-slamozluta/ID296",
+        "https://botany.cz/cs/amanita-gemmata/",
+        "https://fotonet.sk/atlas/fungi_huby/amanita-gemmata",
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://cs.wikipedia.org/wiki/Muchomůrka_slámožlutá"
+      ],
+      "label": "muchomůrka slámožlutá"
+    },
+    "da": {
+      "description": "En ektomykorrhizasvamp på sandede jorder, oftest under fyr og andre nåletræer, fundet over hele Europa og også angivet fra løvtræslokaliteter. Hatten er bleg okker til strågul, sædvanligvis mørkere i midten, med spredte hvide, flade, vatagtige slørrester især ind mod midten og med fint furet rand hos modne eksemplarer. Stokken er hvid, ofte blegt okker anløben, med en tynd, skrøbelig ring, som ofte falder af og højst efterlader en utydelig zone. Foden er svagt knoldet og omgivet af en kort, tætsiddende, kraveagtig volva, ikke en stor løs sæk.",
+      "cap": "Hatten er 5 til 9 cm bred. Den er først halvkugleformet og bliver derefter hvælvet eller flad, undertiden lidt nedtrykt i midten. Overfladen er glat og let blank, bleg okker til strågul, sædvanligvis mørkere okker i midten. Hvide, flade, fnugagtige slørrester sidder især ind mod midten. Randen hos modne hatte er fint furet.",
+      "hymenium": "Lamellerne er hvide, tætte og tilhæftede (adnekse) eller kun svagt tilhæftede til stokken.",
+      "stipe": "Stokken er 7 til 10 cm høj og 1 til 1,5 cm tyk, hvid eller svagt okker anløben, først udfyldt og senere hul. Ringen er tynd og skrøbelig og mangler ofte, så der højst bliver en utydelig zone nede på stokken. Foden er svagt opsvulmet og omgivet af en kort, tætsiddende, kraveagtig volva.",
+      "flesh": "Kødet er hvidt og skifter ikke farve ved gennemskæring. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er bredt ellipsoide til kugleformede, glatte, 9 til 11 × 7 til 8,5 µm og inamyloide.",
+      "habitat": "Den vokser på jorden, sædvanligvis i sandet jord under nåletræer, især fyr, og findes ofte i kystnære fyrreskove, fra juli til november. Den er vidt registreret i Europa. Den er også angivet fra lokaliteter med kun løvtræer.",
+      "uses": "Den er giftig. Den indeholder ibotensyre og muscimol, de samme toksiner som i Amanita muscaria, i vekslende koncentrationer. Den bør ikke spises, hverken rå eller tilberedt, og bør ikke indsamles til spisning.",
+      "confusion": "Den kan forveksles med Amanita muscaria, som har en rød eller orange hat og koncentriske hvide rygge på en flosset knold. Amanita pantherina har en brun hat med små, regelmæssige hvide vorter, en vedvarende ring og en rendeagtig kant øverst på volvaen. Amanita citrina har en citrongul eller blegt citrongul hat, en stor afrundet, randet knold og en vedvarende skørtagtig ring. Amanita phalloides har en grønlig olivenfarvet hat, en vedvarende ring og en stor løs sækformet volva. Russula ochroleuca kan have en lignende gullig hat, men har ingen volva, ingen ring og skørt kød.",
+      "notes": "Nordamerikanske fund under dette navn er muligvis ikke samme art, og fund fra lokaliteter med kun løvtræer kan også være usikre. Toksinkoncentrationerne varierer. Bestemmelsen bør baseres på den strågule hat med hvide rester i midten, den fint furede rand, den skrøbelige eller manglende ring og den korte kraveagtige volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5"
+      ],
+      "label": "Okkergul fluesvamp"
+    },
+    "de": {
+      "description": "Ein Ektomykorrhizapilz sandiger Böden, meist unter Kiefern und anderen Nadelbäumen, in ganz Europa vorkommend und auch von Laubholzstandorten angegeben. Der Hut ist blass ockerfarben bis strohgelb, in der Mitte meist dunkler, mit zerstreuten weißen, flachen, watteartigen Velumfetzen vor allem zur Mitte hin und bei reifen Fruchtkörpern mit fein gerieftem Rand. Der Stiel ist weiß, oft blass ocker überlaufen, mit einem dünnen, zerbrechlichen Ring, der häufig abfällt und höchstens eine undeutliche Zone hinterlässt. Die Basis ist schwach knollig und von einer kurzen, anliegenden, kragenartigen Volva umgeben, nicht von einem großen, lockeren Sack.",
+      "cap": "Der Hut ist 5 bis 9 cm breit. Er ist zuerst halbkugelig und wird dann gewölbt oder flach, in der Mitte manchmal etwas niedergedrückt. Die Oberfläche ist glatt und leicht glänzend, blass ockerfarben bis strohgelb, in der Mitte meist dunkler ocker. Weiße, flache, flockige Velumfetzen sitzen vor allem zur Mitte hin. Der Rand reifer Hüte ist fein gerieft.",
+      "hymenium": "Die Lamellen sind weiß, gedrängt und angewachsen (adnex) oder nur schwach am Stiel angewachsen.",
+      "stipe": "Der Stiel ist 7 bis 10 cm hoch und 1 bis 1,5 cm dick, weiß oder schwach ocker überlaufen, zuerst ausgestopft und später hohl. Der Ring ist dünn und zerbrechlich und fehlt oft, sodass höchstens eine undeutliche Zone tief am Stiel bleibt. Die Basis ist schwach verdickt und von einer kurzen, anliegenden, kragenartigen Volva umgeben.",
+      "flesh": "Das Fleisch ist weiß und verfärbt sich beim Anschneiden nicht. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind breit ellipsoid bis kugelig, glatt, 9 bis 11 × 7 bis 8,5 µm und inamyloid.",
+      "habitat": "Er wächst auf dem Boden, meist in sandigem Boden unter Nadelbäumen, besonders unter Kiefern, und ist oft in Küstkiefernwäldern zu finden, von Juli bis November. In Europa ist er weit nachgewiesen. Er wurde auch von Standorten angegeben, an denen nur Laubbäume stehen.",
+      "uses": "Er ist giftig. Er enthält Ibotensäure und Muscimol, dieselben Giftstoffe wie Amanita muscaria, in wechselnden Mengen. Er darf weder roh noch gekocht gegessen und nicht zum Essen gesammelt werden.",
+      "confusion": "Er kann mit Amanita muscaria verwechselt werden, die einen roten oder orangen Hut und konzentrische weiße Wülste auf einer zerfetzten Knolle hat. Amanita pantherina hat einen braunen Hut mit kleinen, regelmäßigen weißen Warzen, einen bleibenden Ring und einen rinnenartigen Rand oben an der Volva. Amanita citrina hat einen zitronengelben oder blass zitronenfarbenen Hut, eine große, gerundete, gerandete Knolle und einen bleibenden, rockartigen Ring. Amanita phalloides hat einen grünoliven Hut, einen bleibenden Ring und eine große, lockere, sackartige Volva. Russula ochroleuca kann einen ähnlich gelblichen Hut haben, besitzt aber keine Volva, keinen Ring und brüchiges Fleisch.",
+      "notes": "Nordamerikanische Funde unter diesem Namen gehören möglicherweise nicht zu derselben Art, und unsicher können auch Funde von reinen Laubholzstandorten sein. Die Giftstoffmengen schwanken. Die Bestimmung sollte auf dem strohgelben Hut mit weißen Fetzen in der Mitte, dem fein gerieften Rand, dem zerbrechlichen oder fehlenden Ring und der kurzen, kragenartigen Volva beruhen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://de.wikipedia.org/wiki/Narzissengelber_Wulstling"
+      ],
+      "label": "Narzissengelber Wulstling"
+    },
+    "en": {
+      "description": "An ectomycorrhizal fungus of sandy soils, most often under pines and other conifers, found across Europe, and also reported from hardwood sites. The cap is pale ochre to straw-yellow, usually darker in the centre, with scattered white, flat, cottony veil patches mostly toward the middle, and a finely striate margin when mature. The stem is white, often flushed pale ochre, with a thin, fragile ring that is frequently lost, leaving at most a faint zone. The base is slightly bulbous and sheathed by a short, close-fitting, collar-like volva, not a large loose sack.",
+      "cap": "The cap is 5 to 9 cm across. It starts hemispherical and expands until it is convex or flat, sometimes slightly depressed in the centre. The surface is smooth and slightly glossy, pale ochre to straw-yellow, usually darker ochre in the middle. White, flat, floccose veil patches are scattered mainly toward the centre. The margin of mature caps is finely striate.",
+      "hymenium": "The gills are white, crowded, and adnexed or only slightly attached to the stem.",
+      "stipe": "The stem is 7 to 10 cm tall and 1 to 1.5 cm thick, white or faintly flushed with pale ochre, and stuffed then hollow. The ring is thin and fragile and is often missing, leaving at most a faint zone low on the stem. The base is slightly swollen and sheathed by a short, close-fitting, collar-like volva.",
+      "flesh": "The flesh is white and does not change colour when cut. The smell and taste are not distinctive.",
+      "sporePrint": "The spore print is white. The spores are broadly ellipsoidal to globose, smooth, 9 to 11 × 7 to 8.5 µm, and inamyloid.",
+      "habitat": "It grows on the ground, usually in sandy soil under conifers, especially pines, and is often found in coastal pine woods, from July to November. It is widely recorded in Europe. It has also been reported from sites with only hardwood trees.",
+      "uses": "It is poisonous. It contains ibotenic acid and muscimol, the same toxins as in Amanita muscaria, in variable concentrations. It should not be eaten, raw or cooked, and should not be gathered for eating.",
+      "confusion": "It can be confused with Amanita muscaria, which has a red or orange cap and concentric white ridges on a ragged bulb. Amanita pantherina has a brown cap with small, regular white warts, a persistent ring, and a gutter-like rim at the top of the volva. Amanita citrina has a lemon-yellow or pale lemon cap, a large rounded marginate bulb, and a persistent skirt-like ring. Amanita phalloides has a greenish-olive cap, a persistent ring, and a large loose sack-like volva. Russula ochroleuca can share a yellowish cap but has no volva, no ring, and brittle flesh.",
+      "notes": "North American records under this name may not be the same species, and records from hardwood-only sites may also be uncertain. Toxin concentrations vary. Identification should rest on the straw-yellow cap with central white patches, the finely striate margin, the fragile or missing ring, and the short collar-like volva.",
+      "names": [
+        "Gemmed Amanita"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/amanita-gemmata.php",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=202929",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=202929",
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=155779",
+        "https://www.nahuby.sk/atlas-hub/Amanita-gemmata/muchotravka-slamovozlta/muchomurka-slamozluta/ID296",
+        "https://botany.cz/cs/amanita-gemmata/",
+        "https://fotonet.sk/atlas/fungi_huby/amanita-gemmata",
+        "https://www.ntic.sk/huby/",
+        "https://api.gbif.org/v1/species/5240292",
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://api.gbif.org/v1/species/5240292/synonyms",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://en.wikipedia.org/wiki/Amanita_gemmata",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+      ],
+      "label": "Jewelled Amanita"
+    },
+    "es": {
+      "description": "Un hongo ectomicorrícico de suelos arenosos, casi siempre bajo pinos y otros coníferos, presente en toda Europa y también citado en estaciones de frondosas. El sombrero es ocre pálido a amarillo paja, por lo general más oscuro en el centro, con parches de velo blancos, planos y algodonosos, sobre todo hacia el medio, y con el margen finamente estriado en la madurez. El pie es blanco, a menudo teñido de ocre pálido, con un anillo delgado y frágil que suele perderse, dejando a lo sumo una zona tenue. La base es ligeramente bulbosa y está envuelta por una volva corta, ajustada, en forma de collar, no por un saco grande y suelto.",
+      "cap": "El sombrero mide de 5 a 9 cm de diámetro. Empieza hemisférico y se expande hasta ser convexo o aplanado, a veces un poco deprimido en el centro. La superficie es lisa y ligeramente brillante, ocre pálida a amarillo paja, por lo general de un ocre más oscuro en el medio. Los parches de velo blancos, planos y flocosos se concentran sobre todo hacia el centro. El margen de los sombreros maduros es finamente estriado.",
+      "hymenium": "Las láminas son blancas, apretadas y adnadas o solo ligeramente unidas al pie.",
+      "stipe": "El pie mide de 7 a 10 cm de alto y de 1 a 1,5 cm de grosor, es blanco o débilmente teñido de ocre pálido, primero relleno y luego hueco. El anillo es delgado y frágil y a menudo falta, dejando a lo sumo una zona tenue en la parte baja del pie. La base está un poco hinchada y envuelta por una volva corta, ajustada, en forma de collar.",
+      "flesh": "La carne es blanca y no cambia de color al cortarla. El olor y el sabor no son distintivos.",
+      "sporePrint": "La esporada es blanca. Las esporas son ampliamente elipsoidales a globosas, lisas, de 9 a 11 × 7 a 8,5 µm, e inamiloides.",
+      "habitat": "Crece en el suelo, por lo general en suelo arenoso bajo coníferos, especialmente pinos, y se encuentra a menudo en pinares costeros, de julio a noviembre. Está ampliamente registrado en Europa. También se ha citado en estaciones con solo árboles de hoja ancha.",
+      "uses": "Es venenoso. Contiene ácido iboténico y muscimol, las mismas toxinas que Amanita muscaria, en concentraciones variables. No debe comerse, crudo ni cocinado, ni recogerse para consumo.",
+      "confusion": "Puede confundirse con Amanita muscaria, que tiene un sombrero rojo o anaranjado y crestas blancas concéntricas sobre un bulbo irregular. Amanita pantherina tiene un sombrero pardo con verrugas blancas pequeñas y regulares, un anillo persistente y un reborde en canalón en la parte alta de la volva. Amanita citrina tiene un sombrero amarillo limón o limón pálido, un bulbo grande, redondeado y marginado, y un anillo persistente en forma de falda. Amanita phalloides tiene un sombrero verdoso oliva, un anillo persistente y una volva grande, suelta y saciforme. Russula ochroleuca puede tener un sombrero igualmente amarillento, pero no tiene volva, no tiene anillo y su carne es quebradiza.",
+      "notes": "Los registros norteamericanos bajo este nombre pueden no pertenecer a la misma especie, y también pueden ser inciertos los de estaciones solo de frondosas. Las concentraciones de toxinas varían. La identificación debe basarse en el sombrero amarillo paja con parches blancos centrales, el margen finamente estriado, el anillo frágil o ausente y la volva corta en forma de collar.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Liivaste muldade ektomükoriisaseen, enamasti mändide ja teiste okaspuude all, levinud üle Euroopa ja märgitud ka lehtpuukohtadelt. Kübar on kahvatult ookerjas kuni õlgkollane, keskelt tavaliselt tumedam, valgete, lamedate, vatjate looriga tükikestega peamiselt keskme suunas ning küpsena peenelt vooderdatud servaga. Jalg on valge, sageli kahvatult ookerjas, õhukese, hapralt rõngaga, mis sageli kaob ja jätab ülimalt nõrga vööndi. Tüvi on veidi muguljas ning seda ümbritseb lühike, liibuv, kraetaoline volva, mitte suur lõtv kott.",
+      "cap": "Kübar on 5 kuni 9 cm lai. See on algul poolkerajas ning muutub kumeraks või lamendunuks, vahel keskel veidi sissevajunuks. Pind on sile ja kergelt läikiv, kahvatult ookerjas kuni õlgkollane, keskelt tavaliselt tumedamalt ookerjas. Valged, lamedad, helbelised looriga tükikesed paiknevad peamiselt keskme suunas. Küpsete kübarate serv on peenelt vooderdatud.",
+      "hymenium": "Eoelsed on valged, tihedad ja kinnitunud (adnekssed) või ainult nõrgalt jala külge kinnitunud.",
+      "stipe": "Jalg on 7 kuni 10 cm kõrge ja 1 kuni 1,5 cm paks, valge või nõrgalt ookerjas, algul täidisega ja hiljem õõnes. Rõngas on õhuke ja habras ning puudub sageli, nii et jala alumisse ossa jääb ülimalt nõrk vöönd. Tüvi on veidi paksenenud ning seda ümbritseb lühike, liibuv, kraetaoline volva.",
+      "flesh": "Liha on valge ja lõikamisel värvi ei muuda. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Eospulber on valge. Eosed on laielt ellipsoidse kuni keraja kujuga, siledad, 9 kuni 11 × 7 kuni 8,5 µm ja inamüloidsed.",
+      "habitat": "See kasvab maapinnal, tavaliselt liivases mullas okaspuude, eriti mändide all, ning esineb sageli ranniku männikutes, juulist novembrini. See on Euroopas laialt kirja pandud. Seda on märgitud ka kohtadelt, kus kasvavad ainult lehtpuud.",
+      "uses": "See on mürgine. See sisaldab iboteenhapet ja muscimooli, samu toksiine nagu Amanita muscaria, muutuvates kontsentratsioonides. Seda ei tohi süüa, ei toorelt ega keedetult, ning seda ei tohi toiduks korjata.",
+      "confusion": "Seda võib segi ajada liigiga Amanita muscaria, millel on punane või oranž kübar ja kontsentrilised valged harjad räbalal mugulal. Amanita pantherina -liigil on pruun kübar väikeste, korrapäraste valgete ohatistega, püsiv rõngas ja rennitaoline serv volva ülaosas. Amanita citrina -liigil on sidrunkollane või kahvatult sidrunjas kübar, suur ümar, servaga mugul ja püsiv seelikutaoline rõngas. Amanita phalloides -liigil on rohekasoliivjas kübar, püsiv rõngas ja suur lõtv kotjas volva. Russula ochroleuca võib olla sarnaselt kollaka kübaraga, kuid tal puudub volva, puudub rõngas ja liha on rabe.",
+      "notes": "Põhja-Ameerika leiud selle nime all ei pruugi kuuluda samasse liiki ning ebakindlad võivad olla ka leiud ainult lehtpuudega kohtadelt. Toksiinide kontsentratsioonid kõiguvad. Määramine peaks tuginema õlgkollasele kübarale valgete tükikestega keskel, peenelt vooderdatud servale, haprale või puuduva rõngale ja lühikesele kraetaolisele volvale.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.wikidata.org/wiki/Q1063083"
+      ],
+      "label": "nartsiss-kärbseseen"
+    },
+    "fa": {
+      "description": "قارچ اکتومیکوریزای خاک‌های شنی، بیشتر زیر کاج و دیگر مخروطیان، در سراسر اروپا یافت می‌شود و از رویشگاه‌های درختان پهن‌برگ نیز گزارش شده است. کلاهک اخری کم‌رنگ تا زردکاهی است، معمولاً در مرکز تیره‌تر، با تکه‌های سفید، تخت و پنبه‌مانند پرده که بیشتر به سوی میانه پراکنده‌اند، و در بلوغ حاشیهٔ نازک‌شیاردار دارد. ساقه سفید است، اغلب با ته رنگ اخری کم‌رنگ، با حلقه‌ای نازک و شکننده که غالباً می‌افتد و حداکثر یک ناحیهٔ کم‌رنگ باقی می‌گذارد. پایه اندکی غده‌مانند است و با ولوای کوتاه، چسبیده و یقه مانند پوشیده شده، نه با کیسه‌ای بزرگ و شل.",
+      "cap": "قطر کلاهک 5 تا 9 سانتی‌متر است. نخست نیم‌کره‌ای است و سپس محدب یا پهن می‌شود و گاهی در مرکز کمی فرورفته است. سطح صاف و کمی براق است، اخری کم‌رنگ تا زردکاهی، معمولاً در میانه اخری تیره‌تر. تکه‌های سفید، تخت و پشمالوی پرده بیشتر به سوی مرکز پراکنده‌اند. حاشیهٔ کلاهک‌های بالغ نازک‌شیاردار است.",
+      "hymenium": "تیغه‌ها سفید، متراکم و پیوسته (آدنکس) یا فقط اندکی به ساقه چسبیده‌اند.",
+      "stipe": "ساقه 7 تا 10 سانتی‌متر بلندا و 1 تا 1.5 سانتی‌متر قطر دارد، سفید یا اندکی با ته رنگ اخری کم‌رنگ، نخست پر و سپس توخالی است. حلقه نازک و شکننده است و غالباً نیست، چنان‌که حداکثر یک ناحیهٔ کم‌رنگ در پایین ساقه می‌ماند. پایه اندکی متورم است و با ولوای کوتاه، چسبیده و یقه مانند پوشیده شده است.",
+      "flesh": "گوشت سفید است و هنگام برش رنگ عوض نمی‌کند. بو و مزه مشخص نیستند.",
+      "sporePrint": "چاپ اسپور سفید است. اسپورها پهن‌بیضوی تا کروی، صاف، 9 تا 11 × 7 تا 8.5 µm و نانشاسته‌ای هستند.",
+      "habitat": "روی زمین می‌روید، معمولاً در خاک شنی زیر مخروطیان، به‌ویژه کاج، و اغلب در جنگل‌های کاج ساحلی، از ژوئیه تا نوامبر یافت می‌شود. در اروپا به طور گسترده ثبت شده است. از رویشگاه‌هایی که فقط درختان پهن‌برگ دارند نیز گزارش شده است.",
+      "uses": "سمی است. دارای اسید ایبوتنیک و موسیمول است، همان سمومی که در Amanita muscaria هست، با غلظت‌های متغیر. نباید خورده شود، خام یا پخته، و نباید برای خوردن جمع‌آوری شود.",
+      "confusion": "ممکن است با Amanita muscaria اشتباه شود که کلاهک سرخ یا نارنجی دارد و برآمدگی‌های سفید متحدالمرکز روی غده‌ای ژنده. Amanita pantherina کلاهک قهوه‌ای با زگیل‌های سفید کوچک و منظم، حلقهٔ پایدار و لبهٔ ناودانی‌شکل در بالای ولوا دارد. Amanita citrina کلاهک زردلیمویی یا لیمویی کم‌رنگ، غدهٔ بزرگ گرد و حاشیه‌دار، و حلقهٔ پایدار دامن‌مانند دارد. Amanita phalloides کلاهک سبززیتونی، حلقهٔ پایدار و ولوای بزرگ شل کیسه‌مانند دارد. Russula ochroleuca ممکن است کلاهکی به همان اندازه مایل به زرد داشته باشد، اما ولوا ندارد، حلقه ندارد و گوشتش شکننده است.",
+      "notes": "گزارش‌های آمریکای شمالی زیر این نام ممکن است به همان گونه تعلق نداشته باشند، و گزارش‌های رویشگاه‌های فقط پهن‌برگ نیز ممکن است نامطمئن باشند. غلظت سموم تغییر می‌کند. شناسایی باید بر کلاهک زردکاهی با تکه‌های سفید مرکزی، حاشیهٔ نازک‌شیاردار، حلقهٔ شکننده یا غایب، و ولوای کوتاه یقه مانند استوار باشد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Hiekkamaiden ektomykorritsasieni, useimmiten mäntyjen ja muiden havupuiden alla, tavattu kautta Euroopan ja ilmoitettu myös lehtipuukohteilta. Lakki on vaalean okranvärinen tai oljenkeltainen, yleensä keskeltä tummempi, ja siinä on hajallaan valkoisia, litteitä, vanumaisia suojuslaikkuja varsinkin keskustaa kohti sekä kypsänä hienosti uurteinen reuna. Jalka on valkoinen, usein vaalean okran sävyinen, ja siinä on ohut, hauras rengas, joka usein katoaa ja jättää korkeintaan heikon vyöhykkeen. Tyvi on hieman mukulamainen ja sitä ympäröi lyhyt, tiiviisti myötäilevä, kaulumainen tuppi, ei suuri löysä säkki.",
+      "cap": "Lakki on 5–9 cm leveä. Se on aluksi puolipallomainen ja laajenee kuperaksi tai litteäksi, joskus hieman kuopalle keskeltä. Pinta on sileä ja hieman kiiltävä, vaalean okranvärinen tai oljenkeltainen, yleensä keskeltä tummemman okranvärinen. Valkoiset, litteät, hohtavat suojuslaikut sijaitsevat lähinnä keskustaa kohti. Kypsien lakkien reuna on hienosti uurteinen.",
+      "hymenium": "Heltat ovat valkoiset, tiheät ja kiinnittyneet (adnex) tai vain heikosti jalkaan liittyneet.",
+      "stipe": "Jalka on 7–10 cm korkea ja 1–1,5 cm paksu, valkoinen tai heikosti okran sävyinen, ensin täyteinen ja myöhemmin ontto. Rengas on ohut ja hauras ja puuttuu usein, jolloin jää korkeintaan heikko vyöhyke jalan alaosaan. Tyvi on hieman paksuuntunut ja sitä ympäröi lyhyt, tiiviisti myötäilevä, kaulumainen tuppi.",
+      "flesh": "Malto on valkoista eikä muuta väriään leikattaessa. Haju ja maku eivät ole erottuvia.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat leveän ellipsoideja tai pallomaisia, sileitä, 9–11 × 7–8,5 µm, ja inamyloideja.",
+      "habitat": "Se kasvaa maassa, yleensä hiekkamaalla havupuiden, etenkin mäntyjen alla, ja sitä tavataan usein rannikon mäntymetsissä heinäkuusta marraskuuhun. Se on laajalti merkitty Euroopassa. Sitä on ilmoitettu myös kohteilta, joilla kasvaa vain lehtipuita.",
+      "uses": "Se on myrkyllinen. Se sisältää iboteenihappoa ja muskimolia, samoja myrkkyjä kuin Amanita muscaria, vaihtelevina pitoisuuksina. Sitä ei pidä syödä raakana eikä kypsennettynä, eikä sitä pidä kerätä ruoaksi.",
+      "confusion": "Sen voi sekoittaa lajiin Amanita muscaria, jolla on punainen tai oranssi lakki ja samankeskiset valkoiset harjanteet risaisessa mukulassa. Amanita pantherina -lajilla on ruskea lakki, jossa on pieniä säännöllisiä valkoisia nystyjä, kestävä rengas ja kourumainen reuna tupen yläosassa. Amanita citrina -lajilla on sitruunankeltainen tai vaalean sitruunainen lakki, suuri pyöreä, reunallinen mukula ja kestävä hameenomainen rengas. Amanita phalloides -lajilla on vihertävän oliivinvärinen lakki, kestävä rengas ja suuri löysä säkkimäinen tuppi. Russula ochroleuca voi olla samoin kellertävälakkinen, mutta sillä ei ole tuppea eikä rengasta, ja malto on haurasta.",
+      "notes": "Pohjoisamerikkalaiset havainnot tällä nimellä eivät välttämättä kuulu samaan lajiin, ja epävarmoja voivat olla myös havainnot pelkiltä lehtipuukohteilta. Myrkkypitoisuudet vaihtelevat. Tunnistuksen tulee perustua oljenkeltaiseen lakkiin, jonka keskellä on valkoisia laikkuja, hienosti uurteiseen reunaan, hauraaseen tai puuttuvaan renkaaseen ja lyhyeen kaulumaiseen tuppeen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://fi.wikipedia.org/wiki/Narsissikärpässieni"
+      ],
+      "label": "narsissikärpässieni"
+    },
+    "fr": {
+      "description": "Un champignon ectomycorhizien des sols sableux, le plus souvent sous les pins et d'autres conifères, présent dans toute l'Europe et aussi signalé sous des feuillus. Le chapeau est ocre pâle à jaune paille, généralement plus foncé au centre, avec des plaques de voile blanches, plates et cotonneuses, surtout vers le milieu, et une marge finement striée à maturité. Le pied est blanc, souvent teinté d'ocre pâle, avec un anneau mince et fragile qui disparaît souvent, ne laissant tout au plus qu'une zone indistincte. La base est légèrement bulbeuse et entourée d'une volve courte, ajustée, en forme de collier, et non d'un grand sac lâche.",
+      "cap": "Le chapeau mesure 5 à 9 cm de diamètre. Il est d'abord hémisphérique, puis convexe ou étalé, parfois un peu déprimé au centre. La surface est lisse et légèrement luisante, ocre pâle à jaune paille, généralement d'un ocre plus foncé au milieu. Des plaques de voile blanches, plates et floconneuses sont surtout dispersées vers le centre. La marge des chapeaux adultes est finement striée.",
+      "hymenium": "Les lames sont blanches, serrées, et adnées ou seulement légèrement attachées au pied.",
+      "stipe": "Le pied mesure 7 à 10 cm de haut et 1 à 1,5 cm d'épaisseur, blanc ou faiblement teinté d'ocre pâle, d'abord farci puis creux. L'anneau est mince et fragile et manque souvent, ne laissant tout au plus qu'une zone indistincte bas sur le pied. La base est légèrement renflée et entourée d'une volve courte, ajustée, en forme de collier.",
+      "flesh": "La chair est blanche et ne change pas de couleur à la coupe. L'odeur et la saveur ne sont pas distinctives.",
+      "sporePrint": "La sporée est blanche. Les spores sont largement ellipsoïdes à globuleuses, lisses, de 9 à 11 × 7 à 8,5 µm, et inamyloïdes.",
+      "habitat": "Il pousse au sol, généralement dans un sol sableux sous des conifères, surtout sous les pins, et se trouve souvent dans les pinèdes littorales, de juillet à novembre. Il est largement signalé en Europe. Il a aussi été indiqué dans des stations ne comportant que des feuillus.",
+      "uses": "Il est toxique. Il contient de l'acide iboténique et du muscimol, les mêmes toxines que chez Amanita muscaria, en concentrations variables. Il ne doit être ni consommé, cru ou cuit, ni récolté pour être mangé.",
+      "confusion": "On peut le confondre avec Amanita muscaria, qui a un chapeau rouge ou orange et des crêtes blanches concentriques sur un bulbe déchiqueté. Amanita pantherina a un chapeau brun orné de petites verrues blanches régulières, un anneau persistant et un rebord en gouttière au sommet de la volve. Amanita citrina a un chapeau jaune citron ou jaune citron pâle, un gros bulbe arrondi et marginé, et un anneau persistant en jupe. Amanita phalloides a un chapeau vert olive, un anneau persistant et une grande volve lâche en sac. Russula ochroleuca peut avoir un chapeau également jaunâtre, mais elle n'a ni volve ni anneau, et sa chair est cassante.",
+      "notes": "Les mentions nord-américaines sous ce nom peuvent ne pas appartenir à la même espèce, et les mentions de stations uniquement feuillues peuvent aussi être incertaines. Les concentrations de toxines varient. L'identification doit reposer sur le chapeau jaune paille à plaques blanches centrales, la marge finement striée, l'anneau fragile ou absent, et la courte volve en collier.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5",
+        "https://fr.wikipedia.org/wiki/Amanite_jonquille"
+      ],
+      "label": "Amanite jonquille"
+    },
+    "he": {
+      "description": "פטרייה אקטומיקוריזית של קרקעות חוליות, לרוב מתחת לאורנים ועצי מחט אחרים, נפוצה ברחבי אירופה ומדווחת גם באתרי עצים רחבי עלים. הכובע אוכרה חיוור עד צהוב-קש, בדרך כלל כהה יותר במרכז, עם כתמי יריעה לבנים, שטוחים וכותנתיים בעיקר כלפי האמצע, ועם שוליים מפוספסים דק בבגרות. הרגל לבנה, לעיתים קרובות מוכתמת אוכרה חיוור, עם טבעת דקה ושבירה שלעיתים קרובות נושרת ומשאירה לכל היותר אזור חלש. הבסיס מעט בצלצולי ועטוף בוולוה קצרה, צמודה, דמוית צווארון, ולא בשק גדול ורפוי.",
+      "cap": "הכובע 5 עד 9 ס\"מ בקוטר. הוא מתחיל חצי-כדורי ומתרחב עד שהוא קמור או שטוח, לעיתים שקוע מעט במרכז. פני השטח חלקים ומבריקים מעט, אוכרה חיוור עד צהוב-קש, בדרך כלל אוכרה כהה יותר באמצע. כתמי יריעה לבנים, שטוחים ופלומתיים מפוזרים בעיקר כלפי המרכז. שולי הכובעים הבוגרים מפוספסים דק.",
+      "hymenium": "הזימים לבנים, צפופים, וצמודים (אדנקסים) או מחוברים רק מעט לרגל.",
+      "stipe": "הרגל 7 עד 10 ס\"מ בגובה ו-1 עד 1.5 ס\"מ בעובי, לבנה או מוכתמת אוכרה חיוור במעט, תחילה ממולאת ואחר כך חלולה. הטבעת דקה ושבירה ולעיתים קרובות חסרה, ומשאירה לכל היותר אזור חלש בחלק התחתון של הרגל. הבסיס מעט נפוח ועטוף בוולוה קצרה, צמודה, דמוית צווארון.",
+      "flesh": "הבשר לבן ואינו משנה צבע בחיתוך. הריח והטעם אינם ייחודיים.",
+      "sporePrint": "הדפס הנבגים לבן. הנבגים אליפסואידיים רחבים עד כדוריים, חלקים, 9 עד 11 × 7 עד 8.5 µm, ואינם עמילואידיים.",
+      "habitat": "היא גדלה על הקרקע, בדרך כלל באדמה חולית מתחת לעצי מחט, במיוחד אורנים, ונמצאת לעיתים קרובות ביערות אורן חופיים, מיולי עד נובמבר. היא מתועדת בהרחבה באירופה. דווחה גם מאתרים שבהם רק עצים רחבי עלים.",
+      "uses": "היא רעילה. היא מכילה חומצה איבוטנית ומוסימול, אותם רעלים כמו ב-Amanita muscaria, בריכוזים משתנים. אין לאכול אותה, חיה או מבושלת, ואין לאסוף אותה למאכל.",
+      "confusion": "אפשר לבלבל אותה עם Amanita muscaria, שלה כובע אדום או כתום ורכסים לבנים מעגליים על בצל מרופט. ל-Amanita pantherina כובע חום עם יבלות לבנות קטנות וסדירות, טבעת מתמשכת ושפה דמוית תעלה בראש הוולווה. ל-Amanita citrina כובע צהוב-לימון או לימון חיוור, בצל גדול מעוגל וממוסגר, וטבעת מתמשכת דמוית חצאית. ל-Amanita phalloides כובע ירוק-זית, טבעת מתמשכת ווולווה גדולה, רפויה ודמוית שק. ל-Russula ochroleuca יכול להיות כובע צהבהב דומה, אך אין לה וולווה, אין טבעת, והבשר שביר.",
+      "notes": "רישומים מצפון אמריקה תחת שם זה עשויים שלא להשתייך לאותו מין, וגם רישומים מאתרים של עצי עלים בלבד עשויים להיות לא ודאיים. ריכוזי הרעלים משתנים. הזיהוי צריך להתבסס על הכובע צהוב-הקש עם כתמים לבנים במרכז, השוליים המפוספסים דק, הטבעת השבירה או החסרה, והוולווה הקצרה דמוית הצווארון.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "रेतीली मिट्टी का एक एक्टोमाइकोराइज़ल कवक, अधिकतर चीड़ और अन्य शंकुधारी वृक्षों के नीचे, पूरे यूरोप में पाया जाता है और चौड़ी पत्ती वाले स्थलों से भी बताया गया है. टोपी फीकी गेरुआ से पुआल-पीली होती है, आमतौर पर बीच में गहरी, बीच की ओर बिखरे सफेद, चपटे, रूई जैसे आवरण-धब्बों के साथ, और परिपक्व होने पर बारीक रेखित किनारे के साथ. डंडी सफेद होती है, अक्सर फीकी गेरुआ रंगत लिए, एक पतली, भुरभुरी वलय के साथ जो अक्सर गिर जाती है और अधिक से अधिक एक हल्का क्षेत्र छोड़ती है. आधार थोड़ा कंद जैसा होता है और एक छोटी, चिपकी, कॉलर जैसी वॉल्वा से ढका रहता है, न कि एक बड़े ढीले थैले से.",
+      "cap": "टोपी 5 से 9 सेमी चौड़ी होती है. यह पहले अर्धगोलाकार होती है और फिर उत्तल या चपटी हो जाती है, कभी-कभी बीच में थोड़ी धँसी हुई. सतह चिकनी और थोड़ी चमकदार होती है, फीकी गेरुआ से पुआल-पीली, आमतौर पर बीच में गहरी गेरुआ. सफेद, चपटे, फूले आवरण-धब्बे मुख्यतः बीच की ओर बिखरे होते हैं. परिपक्व टोपियों का किनारा बारीक रेखित होता है.",
+      "hymenium": "गिल सफेद, घनी और संलग्न (एडनेक्स) होती हैं या डंडी से केवल हल्की जुड़ी होती हैं.",
+      "stipe": "डंडी 7 से 10 सेमी ऊँची और 1 से 1.5 सेमी मोटी होती है, सफेद या हल्की फीकी गेरुआ रंगत लिए, पहले भरी और बाद में खोखली. वलय पतली और भुरभुरी होती है और अक्सर गायब रहती है, जिससे डंडी के निचले भाग पर अधिक से अधिक एक हल्का क्षेत्र रह जाता है. आधार थोड़ा फूला होता है और एक छोटी, चिपकी, कॉलर जैसी वॉल्वा से ढका रहता है.",
+      "flesh": "माँस सफेद होता है और काटने पर रंग नहीं बदलता. गंध और स्वाद विशेष नहीं हैं.",
+      "sporePrint": "बीजाणु-छाप सफेद होती है. बीजाणु चौड़े दीर्घवृत्ताकार से गोलाकार, चिकने, 9 से 11 × 7 से 8.5 µm, और अनामाइलॉइड होते हैं.",
+      "habitat": "यह भूमि पर उगता है, आमतौर पर शंकुधारी वृक्षों, विशेषकर चीड़, के नीचे रेतीली मिट्टी में, और अक्सर तटीय चीड़ के वनों में, जुलाई से नवंबर तक पाया जाता है. यह यूरोप में व्यापक रूप से दर्ज है. इसे केवल चौड़ी पत्ती वाले वृक्षों वाले स्थलों से भी बताया गया है.",
+      "uses": "यह विषैला है. इसमें इबोटेनिक अम्ल और मस्सिमोल हैं, वही विष जो Amanita muscaria में होते हैं, बदलती सांद्रता में. इसे कच्चा या पकाकर नहीं खाना चाहिए, और खाने के लिए नहीं तोड़ना चाहिए.",
+      "confusion": "इसे Amanita muscaria से उलझाया जा सकता है, जिसकी टोपी लाल या नारंगी होती है और फटे कंद पर संकेंद्रित सफेद कटक होते हैं. Amanita pantherina की टोपी भूरी होती है, छोटे नियमित सफेद मस्सों, स्थायी वलय, और वॉल्वा के शीर्ष पर नाली जैसा किनारा होता है. Amanita citrina की टोपी नींबू-पीली या फीकी नींबू रंग की होती है, बड़ा गोल किनारेदार कंद और स्थायी स्कर्ट जैसी वलय होती है. Amanita phalloides की टोपी हरी-जैतूनी होती है, स्थायी वलय और बड़ी ढीली थैली जैसी वॉल्वा होती है. Russula ochroleuca की टोपी भी पीलापन लिए हो सकती है, लेकिन न वॉल्वा है, न वलय, और माँस भुरभुरा होता है.",
+      "notes": "इस नाम के अंतर्गत उत्तरी अमेरिकी अभिलेख उसी प्रजाति के नहीं हो सकते, और केवल चौड़ी पत्ती वाले स्थलों के अभिलेख भी अनिश्चित हो सकते हैं. विष की सांद्रता बदलती है. पहचान पुआल-पीली टोपी पर बीच के सफेद धब्बों, बारीक रेखित किनारे, भुरभुरी या अनुपस्थित वलय, और छोटी कॉलर जैसी वॉल्वा पर टिकनी चाहिए.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Ektomikorizna gljiva pjeskovitih tala, najčešće pod borovima i drugim crnogoricama, rasprostranjena diljem Europe i navođena i na staništima bjelogorice. Klobuk je blijedo okrast do slamnato žut, obično tamniji u sredini, s raspršenim bijelim, plosnatim, pamučastim ostacima ovoja uglavnom prema sredini i s fino urezanim rubom u zrelosti. Stručak je bijel, često blijedo okrasto nabujao, s tankim, krhkim prstenom koji često otpadne i ostavi najviše slabu zonu. Baza je blago gomoljasta i obavijena kratkim, prijanjajućim, ovratnikastim volvom, a ne velikom labavom vrećastom ovojnicom.",
+      "cap": "Klobuk ima 5 do 9 cm u promjeru. Najprije je polukuglast, zatim ispupčen ili ravan, ponekad u sredini blago udubljen. Površina je glatka i malo sjajna, blijedo okrasta do slamnato žuta, obično tamnije okrasta u sredini. Bijeli, plosnati, pahuljasti ostaci ovoja raspršeni su uglavnom prema sredini. Rub zrelih klobuka je fino urezan.",
+      "hymenium": "Listići su bijeli, gusti i pričvršćeni (adneksni) ili samo slabo pričvršćeni uz stručak.",
+      "stipe": "Stručak je 7 do 10 cm visok i 1 do 1,5 cm debeo, bijel ili slabo okrasto nabujao, najprije pun, kasnije šupalj. Prsten je tanak i krhak i često nedostaje, pa ostaje najviše slaba zona nisko na stručku. Baza je blago zadebljana i obavijena kratkim, prijanjajućim, ovratnikastim volvom.",
+      "flesh": "Meso je bijelo i pri prerezu ne mijenja boju. Miris i okus nisu izraženi.",
+      "sporePrint": "Otisak spora je bijel. Spore su široko elipsoidne do kuglaste, glatke, 9 do 11 × 7 do 8,5 µm i inamiloidne.",
+      "habitat": "Raste na tlu, obično u pjeskovitom tlu pod crnogoricama, osobito pod borovima, i često se nalazi u priobalnim borovim šumama, od srpnja do studenoga. Široko je zabilježena u Europi. Navođena je i na staništima samo s bjelogoricom.",
+      "uses": "Otrovna je. Sadrži ibotensku kiselinu i muscimol, iste toksine kao Amanita muscaria, u promjenjivim koncentracijama. Ne treba je jesti, ni sirovu ni kuhanu, i ne treba je brati za jelo.",
+      "confusion": "Može se zamijeniti s Amanita muscaria, koja ima crveni ili narančasti klobuk i koncentrične bijele hrptove na razderanom gomolju. Amanita pantherina ima smeđi klobuk s malim, pravilnim bijelim bradavicama, postojan prsten i olukasti rub na vrhu volve. Amanita citrina ima limunastožuti ili blijedo limunasti klobuk, veliki zaobljeni, na rubu izraženi gomolj i postojan suknjasti prsten. Amanita phalloides ima zelenomaslinasti klobuk, postojan prsten i veliku labavu vrećastu volvu. Russula ochroleuca može imati slično žućkast klobuk, ali nema volvu, nema prsten i ima krhko meso.",
+      "notes": "Sjevernoamerički nalazi pod ovim imenom možda ne pripadaju istoj vrsti, a nesigurni mogu biti i nalazi sa staništa samo s bjelogoricom. Koncentracije toksina variraju. Određivanje treba počivati na slamnato žutom klobuku s bijelim ostacima u sredini, fino urezanom rubu, krhkom ili nedostajućem prstenu i kratkoj ovratnikastoj volvi.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://hr.wikipedia.org/wiki/Svijetložuta_muhara"
+      ],
+      "label": "Svijetložuta muhara"
+    },
+    "hu": {
+      "description": "Homokos talajok ektomikorrhizás gombája, leggyakrabban fenyők és más tűlevelűek alatt, Európában elterjedt, és lombos fák állományaiból is jelzett. A kalap halvány okkersárga vagy szalmasárga, középen általában sötétebb, fehér, lapos, vattaszerű burokfoltokkal főként a közép felé, éretten finoman barázdált széllel. A tönk fehér, gyakran halvány okkersárgán futtatott, vékony, törékeny gallérral, amely gyakran lehull, és legfeljebb halvány zónát hagy. A töve kissé gumós, és rövid, simuló, gallérszerű bocskor burkolja, nem nagy, laza zsák.",
+      "cap": "A kalap 5–9 cm átmérőjű. Először félgömb alakú, majd domború vagy lapos, néha középen kissé bemélyedő. A felszíne sima és enyhén fénylő, halvány okkersárga vagy szalmasárga, középen általában sötétebb okkersárga. A fehér, lapos, pelyhes burokfoltok főként a közép felé szórtak. Az érett kalapok széle finoman barázdált.",
+      "hymenium": "A lemezek fehérek, sűrűn állók, és a tönkhöz nőttek (adnexek) vagy csak gyengén csatlakoznak.",
+      "stipe": "A tönk 7–10 cm magas és 1–1,5 cm vastag, fehér vagy halványan okkersárgán futtatott, először tömött, később üreges. A gallér vékony és törékeny, gyakran hiányzik, így legfeljebb halvány zóna marad a tönk alsó részén. A töve kissé duzzadt, és rövid, simuló, gallérszerű bocskor burkolja.",
+      "flesh": "A hús fehér, és vágáskor nem változtatja a színét. Illata és íze nem jellemző.",
+      "sporePrint": "A spórapor fehér. A spórák széles ellipszoidok vagy gömbölyűek, simák, 9–11 × 7–8,5 µm, és inamiloidok.",
+      "habitat": "A talajon nő, általában homokos talajon tűlevelűek, különösen fenyők alatt, és gyakran előfordul tengerparti fenyvesekben, júliustól novemberig. Európában széles körben jegyzik. Olyan helyekről is jelezték, ahol csak lomblevelű fák vannak.",
+      "uses": "Mérgező. Iboténsavat és muszcimolt tartalmaz, ugyanazokat a méreganyagokat, mint az Amanita muscaria, változó koncentrációban. Nem szabad enni, sem nyersen, sem főzve, és nem szabad étkezésre gyűjteni.",
+      "confusion": "Összetéveszthető az Amanita muscaria fajjal, amelynek piros vagy narancssárga a kalapja, és rongyos gumóján koncentrikus fehér taréjok vannak. Az Amanita pantherina barna kalapú, apró, szabályos fehér szemölcsökkel, tartós gallérral és vályszerű peremmel a bocskor tetején. Az Amanita citrina citromsárga vagy halvány citromsárga kalapú, nagy, kerek, peremes gumójú, tartós szoknyaszerű gallérral. Az Amanita phalloides zöldes olív kalapú, tartós gallérral és nagy, laza, zsák alakú bocskorral. A Russula ochroleuca hasonlóan sárgás kalapú lehet, de nincs bocskora, nincs gallérja, és húsa törékeny.",
+      "notes": "Az e név alatt közölt észak-amerikai adatok esetleg nem ugyanahhoz a fajhoz tartoznak, és bizonytalanok lehetnek a csak lomblevelűekhez kötött adatok is. A méreganyagok koncentrációja változik. A határozásnak a középen fehér foltos szalmasárga kalapra, a finoman barázdált szélre, a törékeny vagy hiányzó gallérra és a rövid, gallérszerű bocskorra kell támaszkodnia.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5",
+        "https://hu.wikipedia.org/wiki/Sárga_galóca"
+      ],
+      "label": "sárga galóca"
+    },
+    "id": {
+      "description": "Jamur ektomikoriza tanah berpasir, paling sering di bawah pinus dan konifer lain, ditemukan di seluruh Eropa dan juga dilaporkan dari lokasi pohon berdaun lebar. Tudung berwarna oker pucat hingga kuning jerami, biasanya lebih gelap di tengah, dengan bercak velum putih, datar, dan seperti kapas yang terutama ke arah tengah, serta tepi beralur halus saat dewasa. Batang berwarna putih, sering tersapu oker pucat, dengan cincin tipis dan rapuh yang sering hilang, paling-paling menyisakan zona samar. Pangkal sedikit membengkak dan diselubungi volva pendek, rapat, berbentuk kerah, bukan kantung besar yang longgar.",
+      "cap": "Tudung berukuran 5 hingga 9 cm. Mulanya setengah bulat lalu menjadi cembung atau datar, kadang sedikit cekung di tengah. Permukaan halus dan sedikit mengilap, oker pucat hingga kuning jerami, biasanya oker lebih gelap di tengah. Bercak velum putih, datar, dan berflok terutama tersebar ke arah tengah. Tepi tudung dewasa beralur halus.",
+      "hymenium": "Insang berwarna putih, rapat, dan melekat (adneks) atau hanya sedikit terhubung ke batang.",
+      "stipe": "Batang tinggi 7 hingga 10 cm dan tebal 1 hingga 1,5 cm, putih atau sedikit tersapu oker pucat, mula-mula terisi lalu berongga. Cincin tipis dan rapuh dan sering tidak ada, paling-paling menyisakan zona samar di bagian bawah batang. Pangkal sedikit menggelembung dan diselubungi volva pendek, rapat, berbentuk kerah.",
+      "flesh": "Daging berwarna putih dan tidak berubah warna saat dipotong. Bau dan rasa tidak khas.",
+      "sporePrint": "Jejak spora berwarna putih. Spora berbentuk elipsoid lebar hingga bulat, halus, 9 hingga 11 × 7 hingga 8,5 µm, dan inamiloid.",
+      "habitat": "Tumbuh di tanah, biasanya di tanah berpasir di bawah konifer, khususnya pinus, dan sering ditemukan di hutan pinus pesisir, dari Juli hingga November. Tercatat luas di Eropa. Juga telah dilaporkan dari lokasi yang hanya memiliki pohon berdaun lebar.",
+      "uses": "Beracun. Mengandung asam ibotenat dan muscimol, toksin yang sama seperti pada Amanita muscaria, dalam konsentrasi yang berubah-ubah. Tidak boleh dimakan, mentah atau dimasak, dan tidak boleh dipungut untuk dimakan.",
+      "confusion": "Dapat dikelirukan dengan Amanita muscaria, yang mempunyai tudung merah atau oranye dan punggung putih konsentris pada umbi yang robek. Amanita pantherina mempunyai tudung cokelat dengan kutil putih kecil yang teratur, cincin yang bertahan, dan tepi seperti saluran di puncak volva. Amanita citrina mempunyai tudung kuning lemon atau lemon pucat, umbi besar membulat bertepi, dan cincin bertahan berbentuk rok. Amanita phalloides mempunyai tudung hijau zaitun, cincin yang bertahan, dan volva besar longgar berbentuk kantung. Russula ochroleuca dapat mempunyai tudung kekuningan yang serupa, tetapi tidak punya volva, tidak punya cincin, dan dagingnya rapuh.",
+      "notes": "Catatan Amerika Utara dengan nama ini mungkin bukan spesies yang sama, dan catatan dari lokasi hanya pohon berdaun lebar juga bisa tidak pasti. Konsentrasi toksin berubah-ubah. Identifikasi harus bertumpu pada tudung kuning jerami dengan bercak putih di tengah, tepi beralur halus, cincin rapuh atau hilang, dan volva pendek berbentuk kerah.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo ectomicorrizico dei suoli sabbiosi, più spesso sotto pini e altri conifere, presente in tutta Europa e segnalato anche in stazioni di latifoglie. Il cappello è ocra pallido o giallo paglierino, di solito più scuro al centro, con placche di velo bianche, piatte e cotonose, soprattutto verso il mezzo, e con il margine finemente striato a maturità. Il gambo è bianco, spesso sfumato di ocra pallido, con un anello sottile e fragile che spesso scompare, lasciando al più una zona evanescente. La base è leggermente bulbosa ed è avvolta da una volva corta, aderente, a forma di collare, non da un ampio sacco lasso.",
+      "cap": "Il cappello misura da 5 a 9 cm di diametro. Inizia emisferico e si espande fino a divenire convesso o piano, a volte un po' depresso al centro. La superficie è liscia e leggermente lucida, ocra pallida o giallo paglierino, di solito di un ocra più scuro nel mezzo. Le placche di velo bianche, piatte e fioccose sono sparse soprattutto verso il centro. Il margine dei cappelli maturi è finemente striato.",
+      "hymenium": "Le lamelle sono bianche, fitte e adnesse o solo leggermente attaccate al gambo.",
+      "stipe": "Il gambo è alto da 7 a 10 cm e spesso da 1 a 1,5 cm, bianco o debolmente sfumato di ocra pallido, prima farcito e poi cavo. L'anello è sottile e fragile e spesso manca, lasciando al più una zona evanescente in basso sul gambo. La base è un po' ingrossata e avvolta da una volva corta, aderente, a forma di collare.",
+      "flesh": "La carne è bianca e non cambia colore al taglio. L'odore e il sapore non sono distintivi.",
+      "sporePrint": "La sporata è bianca. Le spore sono largamente ellissoidali o globose, lisce, da 9 a 11 × 7 a 8,5 µm, e inamiloidi.",
+      "habitat": "Cresce sul terreno, di solito in suolo sabbioso sotto conifere, specialmente pini, e si trova spesso in pinete costiere, da luglio a novembre. È ampiamente segnalato in Europa. È stato indicato anche in stazioni con sole latifoglie.",
+      "uses": "È velenoso. Contiene acido ibotenico e muscimolo, le stesse tossine di Amanita muscaria, in concentrazioni variabili. Non va mangiato, crudo o cotto, e non va raccolto per essere mangiato.",
+      "confusion": "Può essere confuso con Amanita muscaria, che ha un cappello rosso o arancione e creste bianche concentriche su un bulbo sfilacciato. Amanita pantherina ha un cappello bruno con piccole verruche bianche regolari, un anello persistente e un orlo a doccia in cima alla volva. Amanita citrina ha un cappello giallo limone o limone pallido, un grosso bulbo arrotondato e marginato, e un anello persistente a gonna. Amanita phalloides ha un cappello verdastro oliva, un anello persistente e una volva ampia, lassa e a sacco. Russula ochroleuca può avere un cappello altrettanto giallastro, ma non ha volva, non ha anello e la carne è fragile.",
+      "notes": "Le segnalazioni nordamericane sotto questo nome possono non appartenere alla stessa specie, e incerte possono essere anche quelle di stazioni solo di latifoglie. Le concentrazioni di tossine variano. L'identificazione deve basarsi sul cappello giallo paglierino con placche bianche centrali, sul margine finemente striato, sull'anello fragile o assente e sulla volva corta a collare.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "砂質土壌の外生菌根菌で、多くはマツなど針葉樹の下に生じ、ヨーロッパ一帯に見られ、広葉樹の生育地からも報告される。傘は淡い黄土色からわら色で、中央はたいていより濃く、白色で平らな綿状の被膜片が主に中央寄りに散在し、成熟すると縁は細かく条線がある。柄は白く、しばしば淡い黄土色を帯び、薄くもろいつばがあり、それはしばしば落ちて、せいぜい不明瞭な帯を残すだけである。基部はやや球根状で、大きくゆるい袋ではなく、短く密着した襟状のつぼに包まれる。",
+      "cap": "傘の径は5から9 cm。初め半球形で、のちに凸形または平らになり、ときに中央がややへこむ。表面は滑らかでやや光沢があり、淡い黄土色からわら色、中央はたいていより濃い黄土色。白色で平らな綿状の被膜片は主に中央寄りに散在する。成熟した傘の縁は細かく条線がある。",
+      "hymenium": "ひだは白色、密で、柄に附属するか、わずかに着く程度である。",
+      "stipe": "柄は高さ7から10 cm、太さ1から1.5 cm、白色またはわずかに淡い黄土色を帯び、初め充実し、のちに中空になる。つばは薄くてもろく、しばしば欠け、柄の下部にせいぜい不明瞭な帯が残る程度である。基部はやや膨らみ、短く密着した襟状のつぼに包まれる。",
+      "flesh": "肉は白色で、切っても変色しない。においと味は特徴的ではない。",
+      "sporePrint": "胞子紋は白色。胞子は広楕円形から球形、平滑、9から11 × 7から8.5 µmで、非アミロイド性である。",
+      "habitat": "地上に生じ、通常は針葉樹、とくにマツの下の砂質土壌に、しばしば海岸のマツ林に、7月から11月に見られる。ヨーロッパでは広く記録されている。広葉樹だけの場所からも報告されている。",
+      "uses": "有毒である。Amanita muscaria と同じ毒素であるイボテン酸とムシモールを、量は変動しつつ含む。生でも加熱しても食べてはならず、食用に採取してはならない。",
+      "confusion": "赤または橙の傘と、ほつれた球根上の同心円状の白い隆起をもつ Amanita muscaria と混同されうる。Amanita pantherina は褐色の傘に小さく揃った白いいぼ、残存するつば、つぼの上縁の溝状の縁がある。Amanita citrina はレモン色または淡レモン色の傘、大きく丸く縁どられた球根、残存するスカート状のつばがある。Amanita phalloides は緑がかったオリーブ色の傘、残存するつば、大きくゆるい袋状のつぼがある。Russula ochroleuca も似た黄色い傘をもちうるが、つぼもつばもなく、肉はもろい。",
+      "notes": "この名での北米の記録は同じ種ではない可能性があり、広葉樹だけの場所からの記録も不確かなことがある。毒素の量は変動する。同定は、中央に白い被膜片のあるわら色の傘、細かい条線のある縁、もろいまたは欠けたつば、短い襟状のつぼに基づくべきである。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://ja.wikipedia.org/wiki/ウスキテングタケ"
+      ],
+      "label": "ウスキテングタケ"
+    },
+    "ko": {
+      "description": "모래 토양의 외생균근균으로, 대개 소나무와 다른 침엽수 아래에서 자라며, 유럽 전역에서 발견되고 활엽수 생육지에서도 보고된다. 갓은 연한 황토색에서 짚황색이며 가운데가 대개 더 어둡고, 흰색의 납작하고 솜 같은 피막 조각이 주로 가운데 쪽으로 흩어져 있으며, 성숙하면 가장자리에 가는 줄무늬가 있다. 대는 하얗고 흔히 연한 황토색을 띠며, 얇고 약한 고리가 있으나 자주 떨어져 기껏해야 희미한 띠만 남긴다. 밑동은 약간 구근형이며, 크고 헐렁한 주머니가 아니라 짧고 밀착된 깃 모양의 대주머니로 싸여 있다.",
+      "cap": "갓은 지름 5에서 9 cm이다. 처음에는 반구형이다가 볼록하거나 편평해지며, 때로는 가운데가 약간 움푹하다. 표면은 매끈하고 약간 광택이 있으며, 연한 황토색에서 짚황색이고 가운데는 대개 더 짙은 황토색이다. 흰색의 납작하고 솜 같은 피막 조각은 주로 가운데 쪽으로 흩어진다. 성숙한 갓의 가장자리에는 가는 줄무늬가 있다.",
+      "hymenium": "주름은 하얗고 빽빽하며, 대에 붙거나(부속) 살짝만 연결된다.",
+      "stipe": "대는 높이 7에서 10 cm, 굵기 1에서 1.5 cm이며, 하얗거나 약하게 연한 황토색을 띠고, 처음에는 속이 차 있다가 나중에 비게 된다. 고리는 얇고 약하며 자주 없어서, 대 아래쪽에 기껏해야 희미한 띠만 남는다. 밑동은 약간 부풀고 짧고 밀착된 깃 모양의 대주머니로 싸여 있다.",
+      "flesh": "살은 하얗고 잘라도 색이 바뀌지 않는다. 냄새와 맛은 뚜렷하지 않다.",
+      "sporePrint": "포자무늬는 하얗다. 포자는 넓은 타원형에서 구형이며 매끈하고, 9에서 11 × 7에서 8.5 µm이며 비아밀로이드이다.",
+      "habitat": "땅에서 자라며, 대개 침엽수, 특히 소나무 아래의 모래 토양에서, 흔히 해안 소나무숲에서, 7월부터 11월까지 나타난다. 유럽에서 널리 기록되어 있다. 활엽수만 있는 곳에서도 보고된 바 있다.",
+      "uses": "독성이 있다. Amanita muscaria 와 같은 독소인 이보텐산과 무스시몰을 변동하는 농도로 함유한다. 날것으로든 익혀서든 먹어서는 안 되며, 식용으로 채취해서는 안 된다.",
+      "confusion": "빨간 또는 주황 갓과 해진 구근 위의 동심원 흰 융기를 지닌 Amanita muscaria 와 혼동될 수 있다. Amanita pantherina 는 갈색 갓에 작고 고른 흰 사마귀, 남는 고리, 대주머니 윗가장자리의 홈 같은 테가 있다. Amanita citrina 는 레몬색 또는 연한 레몬색 갓, 크고 둥글며 테가 있는 구근, 남는 치마 모양 고리가 있다. Amanita phalloides 는 녹색을 띤 올리브색 갓, 남는 고리, 크고 헐렁한 주머니 모양 대주머니가 있다. Russula ochroleuca 도 비슷한 노란빛 갓을 가질 수 있으나 대주머니와 고리가 없고 살이 부서지기 쉽다.",
+      "notes": "이 이름 아래의 북아메리카 기록은 같은 종이 아닐 수 있고, 활엽수만 있는 곳의 기록도 불확실할 수 있다. 독소 농도는 달라진다. 동정은 가운데에 흰 조각이 있는 짚황색 갓, 가는 줄무늬 가장자리, 약하거나 없는 고리, 짧은 깃 모양 대주머니에 근거해야 한다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Ektomikorizinis smėlingų dirvožemių grybas, dažniausiai po pušimis ir kitais spygliuočiais, aptinkamas visoje Europoje ir nurodomas ir lapuočių vietose. Kepurėlė yra blankiai ochrinė iki šiaudų geltonumo, viduryje paprastai tamsesnė, su išsibarsčiusiomis baltomis, plokščiomis, vatiškomis apvalkalo dėmėmis daugiausia link vidurio ir su smulkiai raukšlėtu kraštu subrendus. Kota yra baltas, dažnai blankiai ochriškai nudažytas, su plonu, trapiu žiedu, kuris dažnai nubyra ir palieka daugiausia silpną zoną. Pagrindas šiek tiek gumbinis ir apgaubtas trumpu, prigludusiu, apykaklės pavidalo volva, o ne dideliu palaidu maišu.",
+      "cap": "Kepurėlė yra 5 iki 9 cm skersmens. Iš pradžių ji pusiau rutuliška, vėliau iškili arba plokščia, kartais viduryje šiek tiek įdubusi. Paviršius lygus ir šiek tiek blizgus, blankiai ochrinis iki šiaudų geltonumo, viduryje paprastai tamsesnio ochros atspalvio. Baltos, plokščios, šerpetotos apvalkalo dėmės išsibarsčiusios daugiausia link vidurio. Subrendusių kepurėlių kraštas smulkiai raukšlėtas.",
+      "hymenium": "Lakšteliai balti, tankūs ir prijungti (adnexiniai) arba tik silpnai prijungti prie koto.",
+      "stipe": "Kotas yra 7 iki 10 cm aukščio ir 1 iki 1,5 cm storio, baltas arba silpnai ochriškai nudažytas, iš pradžių kimštas, vėliau tuščiaviduris. Žiedas plonas ir trapus ir dažnai dingsta, palikdamas daugiausia silpną zoną žemai ant koto. Pagrindas šiek tiek pastorėjęs ir apgaubtas trumpu, prigludusiu, apykaklės pavidalo volva.",
+      "flesh": "Mėsa balta ir perpjauta spalvos nekeičia. Kvapas ir skonis nėra išskirtiniai.",
+      "sporePrint": "Sporų milteliai balti. Sporos plačiai elipsoidinės iki rutuliškų, lygios, 9 iki 11 × 7 iki 8,5 µm, ir inamiloidinės.",
+      "habitat": "Auga ant žemės, paprastai smėlingame dirvožemyje po spygliuočiais, ypač po pušimis, ir dažnai randamas pajūrio pušynuose, nuo liepos iki lapkričio. Europoje plačiai registruotas. Nurodomas ir vietose, kuriose auga tik lapuočiai medžiai.",
+      "uses": "Jis nuodingas. Turi iboteno rūgšties ir muscimolio, tų pačių toksinų kaip Amanita muscaria, kintančiomis koncentracijomis. Jo negalima valgyti, nei žalio, nei virto, ir negalima rinkti maistui.",
+      "confusion": "Jį galima supainioti su Amanita muscaria, kurios kepurėlė raudona arba oranžinė, o apdriskusiame gumburyje yra koncentrinės baltos keteros. Amanita pantherina turi rudą kepurėlę su mažomis, taisyklingomis baltomis karpelėmis, išliekantį žiedą ir latako pavidalo kraštą volvos viršuje. Amanita citrina turi citrinų geltonumo arba blankiai citrininę kepurėlę, didelį apvalų, kraštuotą gumburį ir išliekantį sijono pavidalo žiedą. Amanita phalloides turi žalsvai alyvinę kepurėlę, išliekantį žiedą ir didelę palaidą maišo pavidalo volvą. Russula ochroleuca gali turėti panašiai gelsvą kepurėlę, bet neturi volvos, neturi žiedo, o mėsa trapi.",
+      "notes": "Šiaurės Amerikos radiniai šiuo vardu gali nepriklausyti tai pačiai rūšiai, o nepatikimi gali būti ir radiniai tik lapuočių vietose. Toksinių koncentracijos kinta. Apibūdinimas turi remtis šiaudų geltonumo kepurėle su baltomis dėmėmis viduryje, smulkiai raukšlėtu kraštu, trapiu arba trūkstamu žiedu ir trumpa apykaklės pavidalo volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+      ],
+      "label": "Geltonoji musmirė"
+    },
+    "lv": {
+      "description": "Ektomikorizas sēne smilšainās augsnēs, visbiežāk zem priedēm un citiem skuju kokiem, sastopama visā Eiropā un norādīta arī lapu koku vietās. Cepurīte ir bāli okera dzeltena līdz salmu dzeltenai, parasti tumšāka vidū, ar izkaisītiem baltiem, plakaniem, vatei līdzīgiem plīvura plankumiem galvenokārt uz vidu un ar smalki rievotu malu nobriedušiem augļķermeņiem. Kātiņš ir balts, bieži bāli okera iekrāsots, ar plānu, trauslu gredzenu, kas bieži nokrīt un atstāj vismaz vāju zonu. Pamats ir viegli bumbuļveida un ietīts īsā, pieguļošā, apkakles veida volvā, nevis lielā vaļīgā maisā.",
+      "cap": "Cepurīte ir 5 līdz 9 cm plata. Sākumā tā ir puslodes formas un kļūst izliekta vai plakana, dažreiz vidū nedaudz iedobta. Virsma ir gluda un viegli spīdīga, bāli okera dzeltena līdz salmu dzeltenai, parasti tumšāk okera krāsā vidū. Baltie, plakanie, pārslainie plīvura plankumi ir izkaisīti galvenokārt uz vidu. Nobriedušu cepurīšu mala ir smalki rievota.",
+      "hymenium": "Lapiņas ir baltas, blīvas un pieaugušas (adneksas) vai tikai vāji pievienotas kātiņam.",
+      "stipe": "Kātiņš ir 7 līdz 10 cm augsts un 1 līdz 1,5 cm resns, balts vai vāji okera iekrāsots, sākumā pildīts, vēlāk dobs. Gredzens ir plāns un trausls un bieži trūkst, atstājot vismaz vāju zonu lejā uz kātiņa. Pamats ir nedaudz uzbriedis un ietīts īsā, pieguļošā, apkakles veida volvā.",
+      "flesh": "Mīkstums ir balts un griežot krāsu nemaina. Smarža un garša nav izteiktas.",
+      "sporePrint": "Sporalērums ir balts. Sporas ir plati elipsoidālas līdz lodveida, gludas, 9 līdz 11 × 7 līdz 8,5 µm, un inamiloidas.",
+      "habitat": "Tā aug uz zemes, parasti smilšainā augsnē zem skuju kokiem, īpaši zem priedēm, un bieži sastopama piekrastes priežu mežos, no jūlija līdz novembrim. Eiropā tā ir plaši reģistrēta. Tā ir norādīta arī vietās, kur aug tikai lapu koki.",
+      "uses": "Tā ir indīga. Tā satur ibotēnskābi un muscimolu, tās pašas toksīnus kā Amanita muscaria, mainīgās koncentrācijās. To nedrīkst ēst, ne jēlu, ne vārītu, un to nedrīkst vākt ēšanai.",
+      "confusion": "To var sajaukt ar Amanita muscaria, kurai ir sarkana vai oranža cepurīte un koncentriski balti vaļņi uz saplēsta bumbuļa. Amanita pantherina ir brūna cepurīte ar sīkiem, regulāriem baltiem kārpiņām, pastāvīgs gredzens un rievas veida mala volvas augšdaļā. Amanita citrina ir citrondzeltena vai bāli citrona cepurīte, liels noapaļots, maliņots bumbulis un pastāvīgs svārku veida gredzens. Amanita phalloides ir zaļgani olīvzaļa cepurīte, pastāvīgs gredzens un liela vaļīga maisveida volva. Russula ochroleuca var būt līdzīgi dzeltenīga cepurīte, bet tai nav volvas, nav gredzena, un mīkstums ir trausls.",
+      "notes": "Ziemeļamerikas atradnes zem šī nosaukuma var nepiederēt tai pašai sugai, un nenoteiktas var būt arī atradnes vietās tikai ar lapu kokiem. Toksiņu koncentrācijas svārstās. Noteikšanai jābalstās uz salmu dzeltenu cepurīti ar baltiem plankumiem vidū, smalki rievotu malu, trauslu vai trūkstošu gredzenu un īsu apkakles veida volvu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://lv.wikipedia.org/wiki/Dzeltenā_mušmire"
+      ],
+      "label": "Dzeltenā mušmire"
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende schimmel van zandige bodems, meestal onder dennen en andere naaldbomen, voorkomend in heel Europa en ook opgegeven van loofhoutlocaties. De hoed is bleek okerkleurig tot strogeel, meestal donkerder in het midden, met verspreide witte, platte, watterige velumvlokken vooral naar het midden toe, en bij rijpe exemplaren met een fijn gestreepte rand. De steel is wit, vaak bleek oker aangelopen, met een dunne, tere ring die vaak verdwijnt en hoogstens een vage zone achterlaat. De basis is iets knolvormig en omhuld door een korte, nauwsluitende, kraagachtige volva, niet door een grote losse zak.",
+      "cap": "De hoed is 5 tot 9 cm breed. Hij begint halfbolvormig en wordt gewelfd of plat, soms iets ingedeukt in het midden. Het oppervlak is glad en licht glanzend, bleek okerkleurig tot strogeel, meestal donkerder oker in het midden. Witte, platte, vlokkige velumvlokken zitten vooral naar het midden toe. De rand van rijpe hoeden is fijn gestreept.",
+      "hymenium": "De lamellen zijn wit, dicht opeen en aangehecht (adnex) of slechts licht aan de steel gehecht.",
+      "stipe": "De steel is 7 tot 10 cm hoog en 1 tot 1,5 cm dik, wit of zwak oker aangelopen, eerst opgevuld en later hol. De ring is dun en teer en ontbreekt vaak, zodat hoogstens een vage zone laag op de steel overblijft. De basis is iets verdikt en omhuld door een korte, nauwsluitende, kraagachtige volva.",
+      "flesh": "Het vlees is wit en verkleurt niet bij doorsnijden. Geur en smaak zijn niet opvallend.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn breed ellipsoïd tot bolvormig, glad, 9 tot 11 × 7 tot 8,5 µm en inamyloïd.",
+      "habitat": "Hij groeit op de grond, meestal in zandige bodem onder naaldbomen, vooral onder dennen, en wordt vaak gevonden in kustdennenbossen, van juli tot november. Hij is wijd verspreid in Europa. Hij is ook opgegeven van locaties met alleen loofbomen.",
+      "uses": "Hij is giftig. Hij bevat iboteenzuur en muscimol, dezelfde toxines als in Amanita muscaria, in wisselende concentraties. Hij mag niet worden gegeten, rauw of bereid, en mag niet worden verzameld om te eten.",
+      "confusion": "Hij kan worden verward met Amanita muscaria, die een rode of oranje hoed heeft en concentrische witte richels op een rafelig bolvormige voet. Amanita pantherina heeft een bruine hoed met kleine, regelmatige witte wratten, een blijvende ring en een gootachtige rand bovenaan de volva. Amanita citrina heeft een citroengele of bleek citroengele hoed, een grote afgeronde, gerande knol en een blijvende rokachtige ring. Amanita phalloides heeft een groenig olijfkleurige hoed, een blijvende ring en een grote losse zakvormige volva. Russula ochroleuca kan een vergelijkbaar gelige hoed hebben, maar heeft geen volva, geen ring en bros vlees.",
+      "notes": "Noord-Amerikaanse waarnemingen onder deze naam behoren mogelijk niet tot dezelfde soort, en ook waarnemingen van locaties met alleen loofbomen kunnen onzeker zijn. De toxineconcentraties variëren. De determinatie moet rusten op de strogele hoed met witte vlokken in het midden, de fijn gestreepte rand, de tere of ontbrekende ring en de korte kraagachtige volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5",
+        "https://nl.wikipedia.org/wiki/Narcisamaniet"
+      ],
+      "label": "Narcisamaniet"
+    },
+    "no": {
+      "description": "En ektomykorrhizasopp på sandige jorder, oftest under furu og andre bartrær, funnet over hele Europa og også oppgitt fra løvtresteder. Hatten er blekt okergul til strågul, vanligvis mørkere i midten, med spredte hvite, flate, bomullsaktige slørrester særlig mot midten, og med fint furet rand hos modne fruktlegemer. Stokken er hvit, ofte blekt oker anløpt, med en tynn, skjør ring som ofte faller av og høyst etterlater en utydelig sone. Basis er svakt knollformet og omsluttet av en kort, tettsittende, krageaktig volva, ikke av en stor løs sekk.",
+      "cap": "Hatten er 5 til 9 cm bred. Den er først halvkuleformet og blir deretter hvelvet eller flat, av og til litt nedtrykket i midten. Overflaten er glatt og lett blank, blekt okergul til strågul, vanligvis mørkere oker i midten. Hvite, flate, flokete slørrester sitter særlig mot midten. Randen hos modne hatter er fint furet.",
+      "hymenium": "Skivene er hvite, tette og tilheftede (adneks) eller bare svakt festet til stokken.",
+      "stipe": "Stokken er 7 til 10 cm høy og 1 til 1,5 cm tykk, hvit eller svakt oker anløpt, først fylt og senere hul. Ringen er tynn og skjør og mangler ofte, slik at det høyst blir en utydelig sone nederst på stokken. Basis er svakt oppsvulmet og omsluttet av en kort, tettsittende, krageaktig volva.",
+      "flesh": "Kjøttet er hvitt og skifter ikke farge ved gjennomskjæring. Lukt og smak er ikke karakteristiske.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er bredt ellipsoide til kuleformede, glatte, 9 til 11 × 7 til 8,5 µm og inamyloide.",
+      "habitat": "Den vokser på bakken, vanligvis i sandig jord under bartrær, særlig furu, og finnes ofte i kystnære furuskoger, fra juli til november. Den er vidt registrert i Europa. Den er også oppgitt fra steder med bare løvtrær.",
+      "uses": "Den er giftig. Den inneholder ibotensyre og muscimol, de samme toksinene som i Amanita muscaria, i vekslende konsentrasjoner. Den bør ikke spises, verken rå eller tilberedt, og bør ikke samles til mat.",
+      "confusion": "Den kan forveksles med Amanita muscaria, som har rød eller oransje hatt og konsentriske hvite rygger på en fillete knoll. Amanita pantherina har brun hatt med små, jevne hvite vorter, en varig ring og en renneaktig kant øverst på volvaen. Amanita citrina har sitrongul eller blekt sitrongul hatt, en stor avrundet, kantet knoll og en varig skjørtaktig ring. Amanita phalloides har grønnlig olivenfarget hatt, en varig ring og en stor løs sekkformet volva. Russula ochroleuca kan ha en lignende gulaktig hatt, men har ingen volva, ingen ring og sprøtt kjøtt.",
+      "notes": "Nordamerikanske funn under dette navnet tilhører kanskje ikke samme art, og funn fra steder med bare løvtrær kan også være usikre. Toksinkonsentrasjonene varierer. Bestemmelsen bør bygge på den strågule hatten med hvite rester i midten, den fint furede randen, den skjøre eller manglende ringen og den korte krageaktige volvaen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5"
+      ],
+      "label": "løvefluesopp"
+    },
+    "pl": {
+      "description": "Grzyb ektomykoryzowy gleb piaszczystych, najczęściej pod sosnami i innymi drzewami iglastymi, spotykany w całej Europie, podawany także ze stanowisk drzew liściastych. Kapelusz jest bladoochrowy do słomkowożółtego, zwykle ciemniejszy w środku, z rozproszonymi białymi, płaskimi, watowatymi płatami osłony głównie ku środkowi i z delikatnie żłobkowanym brzegiem u dojrzałych okazów. Trzon jest biały, często bladoochrowo nabiegły, z cienkim, kruchym pierścieniem, który często odpada, zostawiając co najwyżej słabo zaznaczoną strefę. Nasada jest lekko bulwiasta i okryta krótką, przylegającą, kołnierzykowatą pochwą, a nie dużym luźnym workiem.",
+      "cap": "Kapelusz ma 5 do 9 cm średnicy. Najpierw jest półkulisty, potem wypukły lub płaski, niekiedy nieco wklęsły w środku. Powierzchnia jest gładka i lekko błyszcząca, bladoochrowa do słomkowożółtej, zwykle ciemniej ochrowa w środku. Białe, płaskie, kłaczkowate płaty osłony są rozproszone głównie ku środkowi. Brzeg dojrzałych kapeluszy jest delikatnie żłobkowany.",
+      "hymenium": "Blaszki są białe, gęste i przyrośnięte (adnexae) albo tylko słabo przyrośnięte do trzonu.",
+      "stipe": "Trzon ma 7 do 10 cm wysokości i 1 do 1,5 cm grubości, jest biały lub słabo ochrowo nabiegły, początkowo pełny, później pusty. Pierścień jest cienki i kruchy i często zanika, zostawiając co najwyżej słabo zaznaczoną strefę w dolnej części trzonu. Nasada jest nieco zgrubiała i okryta krótką, przylegającą, kołnierzykowatą pochwą.",
+      "flesh": "Miąższ jest biały i nie zmienia barwy po przekrojeniu. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są szeroko elipsoidalne do kulistych, gładkie, 9 do 11 × 7 do 8,5 µm, nieamyloidalne.",
+      "habitat": "Rośnie na ziemi, zwykle na piaszczystej glebie pod drzewami iglastymi, zwłaszcza pod sosnami, i często występuje w nadmorskich borach sosnowych, od lipca do listopada. Jest szeroko notowany w Europie. Bywał też podawany ze stanowisk wyłącznie z drzewami liściastymi.",
+      "uses": "Jest trujący. Zawiera kwas ibotenowy i muskymol, te same toksyny co Amanita muscaria, w zmiennych stężeniach. Nie należy go jeść, ani surowego, ani po obróbce cieplnej, i nie należy go zbierać do jedzenia.",
+      "confusion": "Można go pomylić z Amanita muscaria, która ma czerwony lub pomarańczowy kapelusz i koncentryczne białe listewki na poszarpanej bulwie. Amanita pantherina ma brązowy kapelusz z drobnymi, regularnymi białymi brodawkami, trwały pierścień i rynienkowaty brzeg u szczytu pochwy. Amanita citrina ma cytrynowożółty lub blado cytrynowy kapelusz, dużą zaokrągloną, obrzeżoną bulwę i trwały spódnicowaty pierścień. Amanita phalloides ma zielonooliwkowy kapelusz, trwały pierścień i dużą luźną workowatą pochwę. Russula ochroleuca może mieć podobnie żółtawy kapelusz, ale nie ma pochwy, nie ma pierścienia i ma kruchy miąższ.",
+      "notes": "Stanowiska północnoamerykańskie pod tą nazwą mogą nie należeć do tego samego gatunku, a niepewne mogą być także stanowiska wyłącznie pod drzewami liściastymi. Stężenie toksyn bywa zmienne. Oznaczenie powinno opierać się na słomkowożółtym kapeluszu z białymi płatami w środku, delikatnie żłobkowanym brzegu, kruchym lub brakującym pierścieniu i krótkiej kołnierzykowatej pochwie.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5",
+        "https://pl.wikipedia.org/wiki/Muchomor_narcyzowy"
+      ],
+      "label": "Muchomor narcyzowy"
+    },
+    "pt": {
+      "description": "Um fungo ectomicorrízico de solos arenosos, quase sempre sob pinheiros e outros coníferos, encontrado em toda a Europa e também referido em estações de folhosas. O chapéu é ocre pálido a amarelo-palha, geralmente mais escuro no centro, com manchas de véu brancas, planas e algodoadas, sobretudo a meio, e com a margem finamente estriada na maturidade. O pé é branco, frequentemente tingido de ocre pálido, com um anel fino e frágil que muitas vezes desaparece, deixando no máximo uma zona ténue. A base é ligeiramente bolbosa e está envolvida por uma volva curta, ajustada, em forma de colar, e não por um saco grande e frouxo.",
+      "cap": "O chapéu mede 5 a 9 cm de diâmetro. Começa hemisférico e alarga-se até ficar convexo ou aplanado, por vezes um pouco deprimido no centro. A superfície é lisa e ligeiramente brilhante, ocre pálida a amarelo-palha, geralmente de um ocre mais escuro no meio. As manchas de véu brancas, planas e flocosas concentram-se sobretudo a meio. A margem dos chapéus maduros é finamente estriada.",
+      "hymenium": "As lâminas são brancas, apertadas e adnexas ou apenas ligeiramente ligadas ao pé.",
+      "stipe": "O pé tem 7 a 10 cm de altura e 1 a 1,5 cm de espessura, é branco ou fracamente tingido de ocre pálido, primeiro recheado e depois oco. O anel é fino e frágil e muitas vezes falta, deixando no máximo uma zona ténue na parte baixa do pé. A base está um pouco inchada e envolvida por uma volva curta, ajustada, em forma de colar.",
+      "flesh": "A carne é branca e não muda de cor ao ser cortada. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "A esporada é branca. Os esporos são largamente elipsoides a globosos, lisos, de 9 a 11 × 7 a 8,5 µm, e inamiloides.",
+      "habitat": "Cresce no solo, geralmente em solo arenoso sob coníferos, especialmente pinheiros, e encontra-se frequentemente em pinhais costeiros, de julho a novembro. Está amplamente registado na Europa. Também foi referido em estações apenas com árvores de folha larga.",
+      "uses": "É venenoso. Contém ácido iboténico e muscimol, as mesmas toxinas que Amanita muscaria, em concentrações variáveis. Não deve ser comido, cru ou cozinhado, nem colhido para consumo.",
+      "confusion": "Pode ser confundido com Amanita muscaria, que tem um chapéu vermelho ou laranja e cristas brancas concêntricas num bolbo irregular. Amanita pantherina tem um chapéu pardo com verrugas brancas pequenas e regulares, um anel persistente e um rebordo em calha no topo da volva. Amanita citrina tem um chapéu amarelo-limão ou limão pálido, um bolbo grande, arredondado e marginado, e um anel persistente em forma de saia. Amanita phalloides tem um chapéu verde-oliva, um anel persistente e uma volva grande, frouxa e em saco. Russula ochroleuca pode ter um chapéu igualmente amarelado, mas não tem volva, não tem anel e a carne é quebradiça.",
+      "notes": "Os registos norte-americanos sob este nome podem não pertencer à mesma espécie, e também podem ser incertos os de estações apenas de folhosas. As concentrações de toxinas variam. A identificação deve assentar no chapéu amarelo-palha com manchas brancas centrais, na margem finamente estriada, no anel frágil ou ausente e na volva curta em forma de colar.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă ectomicorizică a solurilor nisipoase, cel mai adesea sub pini și alți coniferi, întâlnită în toată Europa și semnalată și în stațiuni de foioase. Pălăria este ocru pal până la galben-pai, de obicei mai închisă la mijloc, cu pete de văl albe, plate și bumbăcoase, mai ales spre centru, și cu marginea fin striată la maturitate. Piciorul este alb, adesea nuanțat ocru pal, cu un inel subțire și fragil care se pierde frecvent, lăsând cel mult o zonă slabă. Baza este ușor bulbiformă și învelită de o volvă scurtă, lipită, în formă de guler, nu de un sac mare și lejer.",
+      "cap": "Pălăria are 5 până la 9 cm în diametru. Începe emisferică și se lărgește până devine convexă sau plană, uneori ușor deprimată în centru. Suprafața este netedă și ușor lucioasă, ocru pal până la galben-pai, de obicei de un ocru mai închis la mijloc. Petele de văl albe, plate și flocosoase sunt risipite mai ales spre centru. Marginea pălăriilor mature este fin striată.",
+      "hymenium": "Lamelele sunt albe, dese și adnate sau doar ușor prinse de picior.",
+      "stipe": "Piciorul are 7 până la 10 cm înălțime și 1 până la 1,5 cm grosime, este alb sau slab nuanțat ocru pal, mai întâi plin, apoi gol. Inelul este subțire și fragil și lipsește adesea, lăsând cel mult o zonă slabă jos pe picior. Baza este ușor umflată și învelită de o volvă scurtă, lipită, în formă de guler.",
+      "flesh": "Carnea este albă și nu își schimbă culoarea la tăiere. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Sporada este albă. Sporii sunt larg elipsoidali până la globuloși, netezi, de 9 până la 11 × 7 până la 8,5 µm, și inamiloizi.",
+      "habitat": "Crește pe sol, de obicei în sol nisipos sub coniferi, mai ales sub pini, și se găsește adesea în păduri de pin de coastă, din iulie până în noiembrie. Este larg consemnată în Europa. A fost semnalată și în stațiuni doar cu arbori foioși.",
+      "uses": "Este otrăvitoare. Conține acid ibotenic și muscimol, aceleași toxine ca la Amanita muscaria, în concentrații variabile. Nu trebuie mâncată, crudă sau gătită, și nu trebuie culeasă pentru consum.",
+      "confusion": "Poate fi confundată cu Amanita muscaria, care are pălăria roșie sau portocalie și creste albe concentrice pe un bulb zdrențuit. Amanita pantherina are pălăria brună cu veruci albe mici și regulate, un inel persistent și o bordură în jgheab în vârful volvei. Amanita citrina are pălăria galben-lămâie sau lămâie pal, un bulb mare, rotunjit și marginat, și un inel persistent în formă de fustă. Amanita phalloides are pălăria verde-măslinie, un inel persistent și o volvă mare, lejeră, în formă de sac. Russula ochroleuca poate avea o pălărie la fel de gălbuie, dar nu are volvă, nu are inel și carnea este casantă.",
+      "notes": "Semnalările nord-americane sub acest nume pot să nu aparțină aceleiași specii, iar incerte pot fi și cele din stațiuni doar de foioase. Concentrațiile de toxine variază. Identificarea trebuie să se sprijine pe pălăria galben-pai cu pete albe centrale, pe marginea fin striată, pe inelul fragil sau absent și pe volva scurtă în formă de guler.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Эктомикоризный гриб песчаных почв, чаще всего под соснами и другими хвойными, встречающийся по всей Европе и указываемый также в лиственных местообитаниях. Шляпка бледно-охристая до соломенно-жёлтой, обычно темнее в центре, с разбросанными белыми, плоскими, ватообразными обрывками покрывала главным образом к середине и с тонко рубчатым краем у зрелых плодовых тел. Ножка белая, часто бледно-охристо подкрашенная, с тонким, хрупким кольцом, которое часто опадает и оставляет самое большее слабую зону. Основание слегка клубневидное и одето короткой, плотно прилегающей, воротничковой вольвой, а не большим свободным мешком.",
+      "cap": "Шляпка 5–9 см в диаметре. Сначала она полушаровидная, затем выпуклая или плоская, иногда слегка вдавленная в центре. Поверхность гладкая и слегка блестящая, бледно-охристая до соломенно-жёлтой, обычно более тёмно-охристая в середине. Белые, плоские, хлопьевидные обрывки покрывала разбросаны главным образом к центру. Край зрелых шляпок тонко рубчатый.",
+      "hymenium": "Пластинки белые, частые и приросшие (аднексные) или лишь слабо прикреплённые к ножке.",
+      "stipe": "Ножка 7–10 см высотой и 1–1,5 см толщиной, белая или слабо охристо подкрашенная, сначала выполненная, затем полая. Кольцо тонкое и хрупкое и часто отсутствует, оставляя самое большее слабую зону в нижней части ножки. Основание слегка утолщённое и одето короткой, плотно прилегающей, воротничковой вольвой.",
+      "flesh": "Мякоть белая и при разрезании цвет не меняет. Запах и вкус не характерны.",
+      "sporePrint": "Споровый порошок белый. Споры широкоэллипсоидальные до шаровидных, гладкие, 9–11 × 7–8,5 мкм, и инамилоидные.",
+      "habitat": "Растёт на почве, обычно в песчаной земле под хвойными, особенно под соснами, и часто встречается в прибрежных сосняках, с июля по ноябрь. Широко отмечен в Европе. Указывался также в местообитаниях только с лиственными деревьями.",
+      "uses": "Ядовит. Содержит иботеновую кислоту и мусцимол, те же токсины, что и у Amanita muscaria, в изменчивых концентрациях. Его не следует есть ни сырым, ни приготовленным и не следует собирать в пищу.",
+      "confusion": "Его можно спутать с Amanita muscaria, у которой красная или оранжевая шляпка и концентрические белые валики на растрёпанной клубневидной основе. У Amanita pantherina коричневая шляпка с мелкими правильными белыми бородавками, стойкое кольцо и желобчатый край на вершине вольвы. У Amanita citrina лимонно-жёлтая или бледно-лимонная шляпка, крупная округлая, окаймлённая клубневидная основа и стойкое юбковидное кольцо. У Amanita phalloides зеленовато-оливковая шляпка, стойкое кольцо и большая свободная мешковидная вольва. У Russula ochroleuca может быть похожая желтоватая шляпка, но нет вольвы, нет кольца, а мякоть ломкая.",
+      "notes": "Североамериканские находки под этим названием могут не относиться к тому же виду, и ненадёжными могут быть также находки только в лиственных местообитаниях. Концентрации токсинов меняются. Определение должно опираться на соломенно-жёлтую шляпку с белыми обрывками в центре, тонко рубчатый край, хрупкое или отсутствующее кольцо и короткую воротничковую вольву.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5",
+        "https://ru.wikipedia.org/wiki/Мухомор_ярко-жёлтый"
+      ],
+      "label": "мухомор ярко-жёлтый"
+    },
+    "sk": {
+      "description": "Ektomykorízna huba piesočnatých pôd, najčastejšie pod borovicami a inými ihličnanmi, rozšírená v Európe a uvádzaná aj na stanovištiach listnatých drevín. Klobúk je bledookrový až slamovožltý, zvyčajne tmavší v strede, s roztrúsenými bielymi, plochými, vatovitými útržkami plachtičky prevažne smerom k stredu a s jemne ryhovaným okrajom v dospelosti. Hlúbik je biely, často slabo okrovo nabehý, s tenkým, krehkým prsteňom, ktorý často opadáva a zanechá nanajvýš nevýraznú zónu. Báza je slabo hľuzovitá a obalená krátkou, priliehavou, golierovitou pošvou, nie veľkým voľným vakom.",
+      "cap": "Klobúk má 5 až 9 cm v priemere. Najprv je polguľovitý a neskôr sa rozloží do vypuklého až plochého tvaru, niekedy v strede slabo prehĺbený. Povrch je hladký a mierne lesklý, bledookrový až slamovožltý, zvyčajne tmavšie okrový v strede. Biele, ploché, vločkovité útržky plachtičky sú roztrúsené predovšetkým smerom k stredu. Okraj dospelých klobúkov je jemne ryhovaný.",
+      "hymenium": "Lupene sú biele, husté a pripojené (adnexné) alebo len slabo pripojené k hlúbiku.",
+      "stipe": "Hlúbik je 7 až 10 cm vysoký a 1 až 1,5 cm hrubý, biely alebo slabo okrovo nabehý, najprv plný a neskôr dutý. Prsteň je tenký a krehký a často chýba, takže zostáva nanajvýš nevýrazná zóna v spodnej časti hlúbika. Báza je slabo zhrubnutá a obalená krátkou, priliehavou, golierovitou pošvou.",
+      "flesh": "Dužina je biela a na reze nemení farbu. Vôňa a chuť nie sú výrazné.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú široko elipsoidné až guľovité, hladké, 9 až 11 × 7 až 8,5 µm a inamyloidné.",
+      "habitat": "Rastie na zemi, zvyčajne v piesočnatej pôde pod ihličnanmi, osobitne pod borovicami, a často sa vyskytuje v pobrežných borinách, od júla do novembra. Je široko zaznamenaná v Európe. Bola uvádzaná aj na stanovištiach iba s listnatými drevinami.",
+      "uses": "Je jedovatá. Obsahuje kyselinu ibotenovú a muscimol, tie isté toxíny ako Amanita muscaria, v premenlivých koncentráciách. Nemala by sa jesť, surová ani tepelne upravená, a nemala by sa zbierať na jedenie.",
+      "confusion": "Možno ju zameniť s Amanita muscaria, ktorá má červený alebo oranžový klobúk a sústredné biele lišty na rozstrapkanej hľuze. Amanita pantherina má hnedý klobúk s drobnými pravidelnými bielymi bradavicami, trváci prsteň a žliabkovitý okraj na vrchole pošvy. Amanita citrina má citrónovožltý alebo bledocitrónový klobúk, veľkú zaoblenú, na okraji vystúpenú hľuzu a trváci sukňovitý prsteň. Amanita phalloides má zelenoolivový klobúk, trváci prsteň a veľkú voľnú vakovitú pošvu. Russula ochroleuca môže mať podobne nažltlý klobúk, ale nemá pošvu, nemá prsteň a má krehkú dužinu.",
+      "notes": "Severoamerické nálezy pod týmto menom nemusia patriť tomu istému druhu a neisté môžu byť aj nálezy zo stanovišť iba s listnatými drevinami. Koncentrácia toxínov kolíše. Určenie by sa malo oprieť o slamovožltý klobúk s bielymi útržkami v strede, jemne ryhovaný okraj, krehký alebo chýbajúci prsteň a krátku golierovitú pošvu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Amanita-gemmata/muchotravka-slamovozlta/muchomurka-slamozluta/ID296",
+        "https://botany.cz/cs/amanita-gemmata/",
+        "https://fotonet.sk/atlas/fungi_huby/amanita-gemmata",
+        "https://www.ntic.sk/huby/",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+      ],
+      "label": "muchotrávka slamovožltá"
+    },
+    "sl": {
+      "description": "Ektomikorizna goba peščenih tal, najpogosteje pod borovci in drugimi iglavci, razširjena po Evropi in navedena tudi na rastiščih listavcev. Klobuk je bledo okrast do slamnato rumen, običajno temnejši na sredi, z raztresenimi belimi, ploskimi, vatastimi ostanki ovojnice predvsem proti središču in z drobno nažlebkanim robom v zrelosti. Bet je bel, pogosto bledo okrasto prelit, s tankim, krhkim obročkom, ki pogosto odpade in pusti kvečjemu šibko cono. Podstava je rahlo gomoljasta in ovita s kratko, prilegajočo, ovratnikasto volvo, ne z velikim ohlapnim vrečastim ovojem.",
+      "cap": "Klobuk meri 5 do 9 cm v premeru. Najprej je polkroglast, nato izbočen ali ploščat, včasih na sredi rahlo vdrt. Površina je gladka in rahlo sijajna, bledo okrasta do slamnato rumena, običajno temneje okrasta na sredi. Beli, ploski, kosmati ostanki ovojnice so raztreseni predvsem proti središču. Rob zrelih klobukov je drobno nažlebljen.",
+      "hymenium": "Lističi so beli, gosti in prirasli (adneksni) ali le rahlo prirasli k betu.",
+      "stipe": "Bet je 7 do 10 cm visok in 1 do 1,5 cm debel, bel ali rahlo okrasto prelit, najprej poln, pozneje votel. Obroček je tanek in krhek in pogosto manjka, tako da ostane kvečjemu šibka cona nizko na betu. Podstava je rahlo zadebeljena in ovita s kratko, prilegajočo, ovratnikasto volvo.",
+      "flesh": "Meso je belo in se na prerezu ne spremeni. Vonj in okus nista značilna.",
+      "sporePrint": "Trosni prah je bel. Trosi so široko elipsoidni do okrogli, gladki, 9 do 11 × 7 do 8,5 µm in inamiloidni.",
+      "habitat": "Raste na tleh, običajno v peščenih tleh pod iglavci, zlasti pod borovci, in je pogosto v obalnih borovih gozdovih, od julija do novembra. V Evropi je široko zabeležena. Navedena je bila tudi na rastiščih samo z listavci.",
+      "uses": "Je strupena. Vsebuje ibotensko kislino in muscimol, iste toksine kot Amanita muscaria, v spremenljivih koncentracijah. Ne sme se jesti, ne surova ne kuhana, in se ne sme nabirati za jed.",
+      "confusion": "Lahko jo zamenjamo z Amanita muscaria, ki ima rdeč ali oranžen klobuk in koncentrične bele grebene na raztrganem gomolju. Amanita pantherina ima rjav klobuk z drobnimi, pravilnimi belimi bradavicami, obstojen obroček in žlebast rob na vrhu volte. Amanita citrina ima limonino rumen ali bledo limonin klobuk, velik zaobljen, na robu izstopajoč gomolj in obstojen krilast obroček. Amanita phalloides ima zelenooljčni klobuk, obstojen obroček in veliko ohlapno vrečasto volvo. Russula ochroleuca ima lahko podobno rumenkast klobuk, vendar nima volte, nima obročka in ima krhko meso.",
+      "notes": "Severnoamerični podatki pod tem imenom morda ne spadajo k isti vrsti, negotovi pa so lahko tudi podatki z rastišč samo z listavci. Koncentracije toksinov so spremenljive. Določitev naj temelji na slamnato rumenem klobuku z belimi ostanki na sredi, drobno nažlebkanem robu, krhkem ali manjkajočem obročku in kratki ovratnikasti volvi.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.wikidata.org/wiki/Q1063083"
+      ],
+      "label": "medlorumena mušnica"
+    },
+    "sr": {
+      "description": "Ектомикоризна гљива песковитих тла, најчешће под боровима и другим четинарима, распрострањена широм Европе и навођена и на стаништима листопадног дрвећа. Шешир је бледо окерастао до сламасто жут, обично тамнији у средини, са расутим белим, равним, памучастим остацима омотача углавном према средини и са танко избразданим рубом у зрелости. Стручак је бео, често бледо окерасто тониран, са танким, кртим прстеном који често отпадне и остави највише слабу зону. Основа је благо кртољаста и обухваћена кратком, приљубљеном, оковратничном волвом, а не великом лабавом кесастом омотницом.",
+      "cap": "Шешир има 5 до 9 cm у пречнику. Најпре је полулоптаст, затим испупчен или раван, понекад у средини благо удубљен. Површина је глатка и благо сјајна, бледо окераста до сламасто жута, обично тамније окераста у средини. Бели, равни, пахуљасти остаци омотача расути су углавном према средини. Руб зрелих шешира је танко избраздан.",
+      "hymenium": "Листићи су бели, густи и прирасли (аднексни) или само слабо прирасли уз стручак.",
+      "stipe": "Стручак је 7 до 10 cm висок и 1 до 1,5 cm дебео, бео или слабо окерасто тониран, најпре пун, касније шупаљ. Прстен је танак и крт и често недостаје, па остаје највише слаба зона ниско на стручку. Основа је благо задебљала и обухваћена кратком, приљубљеном, оковратничном волвом.",
+      "flesh": "Месо је бело и при пресеку не мења боју. Мирис и укус нису изражени.",
+      "sporePrint": "Отисак спора је бео. Споре су широко елипсоидне до лоптасте, глатке, 9 до 11 × 7 до 8,5 µm и инамилоидне.",
+      "habitat": "Расте на земљи, обично у песковитом тлу под четинарима, нарочито под боровима, и често се налази у приобалним боровим шумама, од јула до новембра. Широко је забележена у Европи. Навођена је и на стаништима само са листопадним дрвећем.",
+      "uses": "Отровна је. Садржи иботенску киселину и мусцимол, исте токсине као Amanita muscaria, у променљивим концентрацијама. Не треба је јести, ни сирову ни кувану, и не треба је брати за јело.",
+      "confusion": "Може се заменити са Amanita muscaria, која има црвени или наранџасти шешир и концентричне беле гребенове на раздераном кртолу. Amanita pantherina има смеђи шешир са ситним, правилним белим брадавицама, трајан прстен и олукасти руб на врху волве. Amanita citrina има лимунскожути или бледо лимунасти шешир, велики заобљени, на рубу изражени кртољ и трајан сукњасти прстен. Amanita phalloides има зеленомаслинасти шешир, трајан прстен и велику лабаву кесасту волву. Russula ochroleuca може имати слично жућкаст шешир, али нема волву, нема прстен и има крто месо.",
+      "notes": "Северноамерички налази под овим именом можда не припадају истој врсти, а несигурни могу бити и налази са станишта само са листопадним дрвећем. Концентрације токсина варирају. Одређивање треба да се ослони на сламасто жути шешир са белим остацима у средини, танко избраздани руб, крти или недостајући прстен и кратку оковратничну волву.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://sr.wikipedia.org/wiki/Жута_мухара"
+      ],
+      "label": "Жута мухара"
+    },
+    "sv": {
+      "description": "En ektomykorrhizasvamp på sandiga jordar, oftast under tall och andra barrträd, påträffad över hela Europa och även uppgiven från lövträdslokaler. Hatten är blekt ockrafärgad till halmgul, vanligen mörkare i mitten, med strödda vita, platta, vaddliknande slöjrester främst mot mitten och med fint räfflad kant på mogna fruktkroppar. Foten är vit, ofta blekt ockratonad, med en tunn, skör ring som ofta faller av och högst lämnar en svag zon. Basen är svagt knölig och omsluten av en kort, åtliggande, kraglik volva, inte av en stor lös säck.",
+      "cap": "Hatten är 5 till 9 cm bred. Den är först halvklotformig och blir sedan välvd eller plan, ibland något nedsänkt i mitten. Ytan är slät och svagt glänsande, blekt ockrafärgad till halmgul, vanligen mörkare ockra i mitten. Vita, platta, flockiga slöjrester sitter främst mot mitten. Kanten på mogna hattar är fint räfflad.",
+      "hymenium": "Skivorna är vita, täta och vidfästa (adnex) eller bara svagt fästa vid foten.",
+      "stipe": "Foten är 7 till 10 cm hög och 1 till 1,5 cm tjock, vit eller svagt ockratonad, först stoppad och senare ihålig. Ringen är tunn och skör och saknas ofta, så att högst en svag zon blir kvar nedtill på foten. Basen är svagt svullen och omsluten av en kort, åtliggande, kraglik volva.",
+      "flesh": "Köttet är vitt och ändrar inte färg vid skärning. Lukt och smak är inte karakteristiska.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är brett ellipsoida till klotformiga, släta, 9 till 11 × 7 till 8,5 µm och inamyloida.",
+      "habitat": "Den växer på marken, vanligen i sandig jord under barrträd, särskilt tall, och påträffas ofta i kustnära tallskogar, från juli till november. Den är vida dokumenterad i Europa. Den har också uppgivits från lokaler med enbart lövträd.",
+      "uses": "Den är giftig. Den innehåller ibotensyra och muscimol, samma toxiner som hos Amanita muscaria, i växlande koncentrationer. Den bör inte ätas, varken rå eller tillagad, och bör inte plockas till mat.",
+      "confusion": "Den kan förväxlas med Amanita muscaria, som har röd eller orange hatt och koncentriska vita åsar på en fransig knöl. Amanita pantherina har brun hatt med små, regelbundna vita vårtor, en beständig ring och en rännlik kant överst på volvan. Amanita citrina har citrongul eller blekt citrongul hatt, en stor avrundad, kantad knöl och en beständig kjollik ring. Amanita phalloides har grönaktigt olivfärgad hatt, en beständig ring och en stor lös säcklik volva. Russula ochroleuca kan ha en liknande gulaktig hatt men saknar volva, saknar ring och har skört kött.",
+      "notes": "Nordamerikanska fynd under detta namn tillhör kanske inte samma art, och fynd från lokaler med enbart lövträd kan också vara osäkra. Toxinkoncentrationerna varierar. Bestämningen bör vila på den halmgula hatten med vita rester i mitten, den fint räfflade kanten, den sköra eller saknade ringen och den korta kraglika volvan.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240292/vernacularNames",
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea",
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://www.catalogueoflife.org/data/taxon/65ZG5",
+        "https://sv.wikipedia.org/wiki/Gul_flugsvamp"
+      ],
+      "label": "gul flugsvamp"
+    },
+    "tr": {
+      "description": "Kumlu toprakların ektomikorizal mantarıdır, çoğu zaman çam ve diğer iğne yapraklıların altında, Avrupa genelinde bulunur ve yapraklı ağaçlık yerlerden de bildirilir. Şapka soluk okradan saman sarısına kadar değişir, genellikle ortada daha koyudur; çoğunlukla ortaya doğru dağılmış beyaz, yassı, pamuksu örtü parçaları vardır ve olgunlaşınca kenarı ince çizgilidir. Sap beyazdır, çoğu kez soluk okra renkli, ince ve kırılgan bir halkası vardır; bu halka sık sık düşer ve en fazla silik bir kuşak bırakır. Taban hafifçe soğanımsıdır ve kısa, sıkı oturan, yaka biçimli bir volvayla sarılıdır; büyük, gevşek bir torba değildir.",
+      "cap": "Şapka 5 ila 9 cm genişliğindedir. Önce yarım küre biçimindedir, sonra dışbükey veya yassılaşır, bazen ortada hafifçe çukurlaşır. Yüzey düz ve hafif parlaktır, soluk okradan saman sarısına kadar, genellikle ortada daha koyu okradır. Beyaz, yassı, pulumsu örtü parçaları çoğunlukla ortaya doğru dağılmıştır. Olgun şapkaların kenarı ince çizgilidir.",
+      "hymenium": "Lameller beyaz, sıktır ve sapa bitişik (adnex) ya da yalnızca hafifçe bağlıdır.",
+      "stipe": "Sap 7 ila 10 cm boyunda ve 1 ila 1,5 cm kalınlığındadır, beyaz veya hafifçe soluk okra renkli, önce dolu sonra boştur. Halka ince ve kırılgandır ve çoğu kez yoktur; sapın alt kısmında en fazla silik bir kuşak kalır. Taban hafifçe şişkindir ve kısa, sıkı oturan, yaka biçimli bir volvayla sarılıdır.",
+      "flesh": "Et beyazdır ve kesilince renk değiştirmez. Koku ve tat ayırt edici değildir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar genişçe elipsoidden küreye kadar, pürüzsüz, 9 ila 11 × 7 ila 8,5 µm boyutunda ve inamiloiddir.",
+      "habitat": "Yerde büyür, genellikle iğne yapraklıların, özellikle çamların altındaki kumlu toprakta, ve çoğu kez kıyı çamlıklarında, temmuzdan kasıma kadar bulunur. Avrupa’da geniş biçimde kaydedilmiştir. Yalnızca yapraklı ağaçların olduğu yerlerden de bildirilmiştir.",
+      "uses": "Zehirlidir. Amanita muscaria ile aynı toksinler olan ibotenik asit ve muskimol içerir; derişimler değişkendir. Çiğ veya pişmiş yenmemeli ve yenmek üzere toplanmamalıdır.",
+      "confusion": "Kırmızı veya turuncu şapkalı ve dağınık soğanımsı tabanında eşmerkezli beyaz sırtlar bulunan Amanita muscaria ile karıştırılabilir. Amanita pantherina kahverengi şapkalıdır, küçük, düzenli beyaz siğilleri, kalıcı bir halkası ve volvanın üstünde oluk gibi bir kenarı vardır. Amanita citrina limon sarısı veya soluk limon şapkalıdır; büyük, yuvarlak, kenarlı bir soğanımsı tabanı ve kalıcı etek biçimli bir halkası vardır. Amanita phalloides yeşilimsi zeytin şapkalıdır, kalıcı bir halkası ve büyük, gevşek, torba biçimli bir volvası vardır. Russula ochroleuca benzer biçimde sarımtırak bir şapkaya sahip olabilir ama volvası yoktur, halkası yoktur ve eti gevrektir.",
+      "notes": "Bu ad altındaki Kuzey Amerika kayıtları aynı türe ait olmayabilir; yalnızca yapraklı ağaçların bulunduğu yerlerden gelen kayıtlar da belirsiz olabilir. Toksin derişimleri değişir. Tanı, ortasında beyaz parçalar bulunan saman sarısı şapkaya, ince çizgili kenara, kırılgan veya eksik halkaya ve kısa, yaka biçimli volvaya dayanmalıdır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Ектомікоризний гриб піщаних ґрунтів, найчастіше під соснами та іншими хвойними, поширений по всій Європі і зазначений також у листяних місцезростаннях. Шапинка блідо-охриста до солом’яно-жовтої, зазвичай темніша в центрі, з розкиданими білими, пласкими, ватоподібними клаптиками покривала переважно до середини і з тонко рубчастим краєм у зрілих плодових тіл. Ніжка біла, часто блідо-охристо підфарбована, з тонким, крихким кільцем, яке часто опадає і залишає щонайбільше слабку зону. Основа злегка бульбоподібна і вкрита короткою, щільно прилеглою, комірцевою вольвою, а не великим вільним мішком.",
+      "cap": "Шапинка 5–9 см у діаметрі. Спочатку вона півкуляста, потім опукла або плоска, іноді злегка вдавлена в центрі. Поверхня гладка і злегка блискуча, блідо-охриста до солом’яно-жовтої, зазвичай темніше охриста посередині. Білі, пласкі, пластівчасті клаптики покривала розкидані переважно до центру. Край зрілих шапинок тонко рубчастий.",
+      "hymenium": "Пластинки білі, густі і прирослі (аднексні) або лише слабко прикріплені до ніжки.",
+      "stipe": "Ніжка 7–10 см заввишки і 1–1,5 см завтовшки, біла або слабко охристо підфарбована, спочатку виповнена, потім порожниста. Кільце тонке і крихке і часто відсутнє, залишаючи щонайбільше слабку зону в нижній частині ніжки. Основа злегка потовщена і вкрита короткою, щільно прилеглою, комірцевою вольвою.",
+      "flesh": "М’якуш білий і при розрізанні кольору не змінює. Запах і смак не характерні.",
+      "sporePrint": "Споровий порошок білий. Спори широко еліпсоїдні до кулястих, гладкі, 9–11 × 7–8,5 мкм, і інамілоїдні.",
+      "habitat": "Росте на ґрунті, зазвичай у піщаній землі під хвойними, особливо під соснами, і часто трапляється в прибережних сосняках, з липня до листопада. Широко зазначений у Європі. Його також вказували в місцезростаннях лише з листяними деревами.",
+      "uses": "Отруйний. Містить іботенову кислоту і мусцимол, ті самі токсини, що й у Amanita muscaria, у змінних концентраціях. Його не слід їсти ні сирим, ні приготовленим і не слід збирати на їжу.",
+      "confusion": "Його можна сплутати з Amanita muscaria, у якої червона або помаранчева шапинка і концентричні білі валики на розтріпаній бульбоподібній основі. У Amanita pantherina коричнева шапинка з дрібними правильними білими бородавками, стійке кільце і жолобчастий край на верхівці вольви. У Amanita citrina лимонно-жовта або блідо-лимонна шапинка, велика округла, облямована бульбоподібна основа і стійке спідницеподібне кільце. У Amanita phalloides зеленувато-оливкова шапинка, стійке кільце і велика вільна мішкоподібна вольва. У Russula ochroleuca може бути схожа жовтувата шапинка, але немає вольви, немає кільця, а м’якуш ламкий.",
+      "notes": "Північноамериканські знахідки під цією назвою можуть не належати до того самого виду, і непевними можуть бути також знахідки лише в листяних місцезростаннях. Концентрації токсинів змінюються. Визначення має спиратися на солом’яно-жовту шапинку з білими клаптиками в центрі, тонко рубчастий край, крихке або відсутнє кільце і коротку комірцеву вольву.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/350046-Amanita-junquillea"
+      ],
+      "label": "Мухомор яскраво-жовтий"
+    },
+    "zh": {
+      "description": "一种沙质土壤的外生菌根真菌，多见于松树及其他针叶树下，分布于整个欧洲，也有阔叶树生境的记录。菌盖呈浅赭色至草黄色，中央通常较深，白色、扁平、棉絮状的菌幕残片主要散布于近中央处，成熟时边缘有细条纹。菌柄白色，常带浅赭色，有薄而脆弱的菌环，菌环常脱落，最多留下一道不明显的环带。基部稍呈球茎状，被短而贴生的领状菌托包围，而非大型松弛的囊状菌托。",
+      "cap": "菌盖直径5至9厘米。初期半球形，随后凸出或展平，有时中央稍凹陷。表面光滑、略有光泽，浅赭色至草黄色，中央通常赭色更深。白色、扁平、絮状的菌幕残片主要散布于近中央处。成熟菌盖的边缘有细条纹。",
+      "hymenium": "菌褶白色、较密，贴生或仅轻微着生于菌柄。",
+      "stipe": "菌柄高7至10厘米，粗1至1.5厘米，白色或略带浅赭色，先实心后中空。菌环薄而脆弱，常缺失，最多在菌柄下部留下一道不明显的环带。基部稍膨大，被短而贴生的领状菌托包围。",
+      "flesh": "菌肉白色，切开不变色。气味和味道均不明显。",
+      "sporePrint": "孢子印白色。孢子宽椭圆形至球形，光滑，9至11 × 7至8.5微米，非淀粉质。",
+      "habitat": "生于地上，通常在针叶树尤其是松树下的沙质土壤中，常见于沿海松林，出现期为七月至十一月。在欧洲有广泛记录。也有仅有阔叶树的生境记录。",
+      "uses": "有毒。含有鹅膏蕈氨酸和麝香蕈醇，与 Amanita muscaria 所含毒素相同，浓度不定。不可食用，不论生食还是烹制，也不应采集食用。",
+      "confusion": "可能与 Amanita muscaria 混淆，后者菌盖红色或橙色，在破碎的球茎上有同心的白色棱脊。Amanita pantherina 菌盖褐色，有细小整齐的白色疣，有宿存菌环，菌托顶部有沟状边缘。Amanita citrina 菌盖柠檬黄色或浅柠檬色，有大型圆形并具边缘的球茎，以及宿存的裙状菌环。Amanita phalloides 菌盖绿橄榄色，有宿存菌环和大型松弛的囊状菌托。Russula ochroleuca 也可能有类似的淡黄色菌盖，但没有菌托、没有菌环，菌肉易碎。",
+      "notes": "北美以此名记载的记录可能并非同一物种，仅有阔叶树的生境记录也可能不确定。毒素浓度会变化。鉴定应依据中央带白色残片的草黄色菌盖、细条纹边缘、脆弱或缺失的菌环，以及短的领状菌托。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1063083",
+        "https://zh.wikipedia.org/wiki/黃蓋鵝膏"
+      ],
+      "label": "黄白鹅膏"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus gemmatus",
+      "author": "Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Amanita junquillea",
+      "author": "Quél.",
+      "year": 1876,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Amanitopsis gemmata",
+      "author": "(Fr.) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Amanitaria gemmata",
+      "author": "(Fr.) E.-J. Gilbert",
+      "year": 1940,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Venenarius gemmatus",
+      "author": "(Fr.) Murrill",
+      "year": 1948,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 279,
+  "citation": "Dict. Encyclop. Sci. Médic. (Paris) 1(3): 496 (1866)"
 }
 ];
