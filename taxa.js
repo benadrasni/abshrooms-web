@@ -841,6 +841,9 @@ export const TAXA = {
   Parasola: {
     rank: "genus"
   },
+  Psathyrella: {
+    rank: "genus"
+  },
   Hymenopellis: {
     rank: "genus",
     sk: "sliznačka"
