@@ -281340,5 +281340,1982 @@ export const CATALOG = [
   "reserved": false,
   "id": 279,
   "citation": "Dict. Encyclop. Sci. Médic. (Paris) 1(3): 496 (1866)"
+},
+{
+  "name": "Tricholoma portentosum",
+  "author": "(Fr.) Quél.",
+  "family": "Tricholomataceae",
+  "genus": "Tricholoma",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Tricholomataceae",
+    "Tricholoma"
+  ],
+  "summary": [
+    "Agaricales",
+    "Tricholomataceae",
+    "Tricholoma"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "dark",
+    "white",
+    "yellow"
+  ],
+  "capFrom": 5.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 9.0,
+  "stipeThickFrom": 0.6,
+  "stipeThickTo": 1.2,
+  "fruitingFrom": 8,
+  "fruitingTo": 12,
+  "label": {
+    "bg": "саждива гъба",
+    "cs": "čirůvka havelka",
+    "da": "Grå ridderhat",
+    "de": "Schwarzfaseriger Ritterling",
+    "en": "Coalman",
+    "et": "triibuline heinik",
+    "fi": "viiruvalmuska",
+    "fr": "Tricholome prétentieux",
+    "hu": "szürke pereszke",
+    "ja": "シモフリシメジ",
+    "lt": "Juosvažalis baltikas",
+    "lv": "Pelēkā pūkaine",
+    "nl": "Glanzende ridderzwam",
+    "no": "gråmusserong",
+    "pl": "gąska niekształtna",
+    "ru": "Рядовка серая",
+    "sk": "čírovka sivá",
+    "sl": "zimska kolobarnica",
+    "sv": "streckmusseron",
+    "uk": "Рядовка темно-сіра",
+    "zh": "灰褐口蘑"
+  },
+  "names": {
+    "ar": [],
+    "bg": [
+      "саждивка"
+    ],
+    "cs": [
+      "čirůvka šedivka"
+    ],
+    "da": [],
+    "de": [],
+    "en": [
+      "Sticky Gray Trich",
+      "Dingy Agaric",
+      "Streaky Tricholoma",
+      "Sooty Head"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "Charbonnier",
+      "Petit-gris jaune"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Подзелёнка"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "灰口蘑"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/tricholoma-portentosum.php",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=248886",
+      "https://www.speciesfungorum.org/names/Synonymy.asp?RecordID=248886",
+      "https://www.speciesfungorum.org/names/NamesRecord.asp?RecordID=100675",
+      "https://www.nahuby.sk/atlas-hub/Tricholoma-portentosum/cirovka-siva/ciruvka-havelka/ID45",
+      "https://botany.cz/cs/tricholoma-portentosum/",
+      "https://fotonet.sk/atlas/fungi_huby/tricholoma-portentosum",
+      "https://api.gbif.org/v1/species/5241860",
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://api.gbif.org/v1/species/5241860/synonyms",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/58DWB",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://en.wikipedia.org/wiki/Tricholoma_portentosum",
+      "https://species.wikimedia.org/wiki/Tricholoma_portentosum",
+      "https://www.inaturalist.org/taxa/194460-Tricholoma-portentosum"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q261047"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Tricholoma-portentosum/cirovka-siva/ciruvka-havelka/ID45",
+      "https://botany.cz/cs/tricholoma-portentosum/",
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://cs.wikipedia.org/wiki/%C4%8Cir%C5%AFvka_havelka"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://de.wikipedia.org/wiki/Schwarzfaseriger_Ritterling"
+    ],
+    "es": [],
+    "et": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://et.wikipedia.org/wiki/Triibuline_heinik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://fi.wikipedia.org/wiki/Viiruvalmuska"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://fr.wikipedia.org/wiki/Tricholome_pr%C3%A9tentieux"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_pereszke"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A2%E3%83%95%E3%83%AA%E3%82%B7%E3%83%A1%E3%82%B8"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://lt.wikipedia.org/wiki/Juosva%C5%BEalis_baltikas"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://pl.wikipedia.org/wiki/G%C4%85ska_niekszta%C5%82tna"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B5%D1%80%D0%B0%D1%8F"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Tricholoma-portentosum/cirovka-siva/ciruvka-havelka/ID45",
+      "https://fotonet.sk/atlas/fungi_huby/tricholoma-portentosum",
+      "https://botany.cz/cs/tricholoma-portentosum/",
+      "https://api.gbif.org/v1/species/5241860/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://sl.wikipedia.org/wiki/Zimska_kolobarnica"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://sv.wikipedia.org/wiki/Streckmusseron"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/5241860/vernacularNames",
+      "https://www.wikidata.org/wiki/Q261047",
+      "https://uk.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BA%D0%B0_%D1%82%D0%B5%D0%BC%D0%BD%D0%BE-%D1%81%D1%96%D1%80%D0%B0"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q261047"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_1.webp",
+      "author": "K.P.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/456174314/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_2.webp",
+      "author": "Andrejus Gaidamavičius",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/561592099/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_3.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/458450572/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/443284361/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/29157275/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Tricholoma portentosum.jpeg (JPEG image data, 896×1200 RGB, Exif Orientation 1, Software Picasa, 202175 bytes, mtime typified 2026-12-01 16:52 CST). Copied via CopyToBox to plate/source/Tricholoma portentosum.jpeg and plate/supplied_original.jpg. SHA-256 ebc458baf32d11cfbfdc8ecea193a1f3d172ce78bb6590ddd7d41ced534ff4c4. No regeneration or repainting. A centred 48 px left-and-right official trim (896−96=800 × 1200, exact 2:3) does not clip the typified Gemini signature, which remains clearly inset on the source and on the official @1600. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c), trimPxPerSide 48, artScale 2.0 (2× upscale softness disclosed). Anatomy accepted after the official 1600 multiply: a mature standing fruit body with a mouse-grey to slate-grey cap streaked with darker radial fibrils and a faint yellow tint at the margin, a white fibrillose stem slightly swollen at the base, and a few pine needles and a little moss; a young dark hemispherical button; a small tuft of two or three fruit bodies joined at the base; a vertical longitudinal section with white flesh, notched gills and a solid, slightly swollen stem; and an underside of a cap with broad gills yellowing toward the margin. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is present and fully legible in the lower right after the centred 48 px trim. paperPixelFraction 0.5903. clippedPixelFraction 6.927083333333333e-05. Credit: Adrian Benko (Gemini). @1600 SHA-256 9c7384a6d11d57af912c8af9f8107416be1e86807e448879be8f6b042ec678df; @400 SHA-256 89a22d68ca5ca2ed2a842062bf6e0bf0269c7e1cbe6b6fe180f6afe90dccbc69."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_1.webp",
+      "author": "K.P.",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/456174314/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_2.webp",
+      "author": "Andrejus Gaidamavičius",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/561592099/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_3.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458450572/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/443284361/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_portentosum/Tricholoma_portentosum_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29157275/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر خارجي التكافل في الترب الرملية، غالباً تحت الصنوبر والصنوبريات الأخرى، وأحياناً تحت الزان أيضاً. ينمو كثيراً في خصل صغيرة متصلة عند قاعدة الساق. القبعة رمادية فأرية إلى رمادية إردوازية، مخططة بألياف شعاعية أدكن، وكثيراً ما تُظهر لوناً أصفر باهتاً أو أصفر زيتونياً.",
+      "cap": "يبلغ قطر القبعة 5 إلى 10 سم. تبدأ محدبة ثم تتسطح، وتحتفظ عادة بحديبة منخفضة وعريضة. السطح دهني عند الرطوبة ومطفأ عند الجفاف. لونها رمادي فأري إلى رمادي إردوازي، مخططة بألياف شعاعية دقيقة أدكن رمادية سوداء، وكثيراً ما يكون لها لون أصفر باهت أو أصفر زيتوني خفيف، خاصة نحو الحافة.",
+      "hymenium": "الخياشيم بيضاء، عريضة، متباعدة إلى حد ما، وملتصقة إلى محزوزة. كثيراً ما تصفر مع التقدم في العمر، خاصة نحو الحافة.",
+      "stipe": "يبلغ ارتفاع الساق 5 إلى 9 سم وسمكها 0.6 إلى 1.2 سم. هي بيضاء، ذات ألياف طولية متناثرة، أسطوانية ومنتفخة قليلاً عند القاعدة. قد تكون صفراء ضعيفة وتصبح مرقطة بالبني مع التقدم في العمر. لا توجد حلقة.",
+      "flesh": "اللحم أبيض ومتين. الرائحة دقيقية ضعيفة؛ والطعم خفيف.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ إهليلجية، ملساء، 5.8–7.3 × 3.5–4.5 ميكرومتر، وغير نشوية.",
+      "habitat": "ينمو على التربة، عادة في تربة رملية تحت الصنوبر، وغالباً في المزارع. يُذكر أيضاً من غابات الأوراق العريضة، خاصة مع الزان. يثمر من أواخر الصيف عبر الخريف، وغالباً حتى أوائل الشتاء.",
+      "uses": "هو فطر صالح للأكل جيد بطعم خفيف، ويقال أحياناً إنه أفضل بعد صقيع خفيف، لكن يجب أكله بحذر فقط. يسهل الخلط بينه وبين أنواع Tricholoma الرمادية السامة، خاصة Tricholoma pardinum.",
+      "confusion": "يمكن الخلط بينه وبين Tricholoma pardinum السام، الذي له قبعة أشحب ذات حراشف داكنة خشنة وقوام أكثر اكتنازاً. Tricholoma terreum سام أيضاً؛ وهو أصغر، بقبعة رمادية فأرية جافة، لبادية إلى دقيقة الحراشف، بلا مظهر دهني ولا لون أصفر واضح. لـ Tricholoma equestre قبعة صفراء بمركز بني زيتوني. قد يبدو Megacollybia platyphylla مشابهاً في الحقل، لكنه ينمو على الخشب أو الخشب المدفون وهو غير صالح للأكل. لـ Pluteus cervinus خياشيم وردية، وهو ينمو أيضاً على الخشب.",
+      "notes": "في بريطانيا هو شائع إلى حد ما في اسكتلندا وأندر جنوباً. يوجد أيضاً في شمال ووسط أوروبا القارية وفي أمريكا الشمالية.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Ектомикоризна гъба на песъчливи почви, най-често под борове и други иглолистни, понякога и под букове. Често расте на малки кичури, съединени в основата на пънчето. Мишесивата до шистовосивата шапка е набраздена от по-тъмни радиални влакна и често показва бледожълт или маслиненожълт оттенък.",
+      "cap": "Шапката е с диаметър 5 до 10 cm. Отначало е изпъкнала, после се изравнява и обикновено запазва нисък широк пъп. Повърхността е мазна при влажно време и матова при сухо. Тя е мишесива до шистовосива, набраздена от тънки по-тъмни сивочерни радиални влакна, и често има слаб жълтеникав или маслиненожълт оттенък, особено към ръба.",
+      "hymenium": "Пластинките са бели, широки, доста редки и прикрепени до изрязани. С възрастта често пожълтяват, особено към ръба.",
+      "stipe": "Пънчето е високо 5 до 9 cm и дебело 0,6 до 1,2 cm. То е бяло, с редки надлъжни влакна, цилиндрично и леко подуто в основата. Може да е слабо жълто и с възрастта става кафяво петнисто. Няма пръстен.",
+      "flesh": "Месото е бяло и твърдо. Мирисът е слабо брашнен; вкусът е мек.",
+      "sporePrint": "Споровият прах е бял. Спорите са елипсоидни, гладки, 5,8–7,3 × 3,5–4,5 µm, и инамилоидни.",
+      "habitat": "Расте на почвата, обикновено на песъчлива почва под борове, често в насаждения. Съобщава се и от широколистни гори, особено с бук. Плододава от късното лято през есента, често до ранната зима.",
+      "uses": "Това е добра ядлива гъба с мек вкус, понякога казвана за още по-добра след лек мраз, но трябва да се яде само с внимание. Лесно се бърка с отровни сиви видове Tricholoma, особено с Tricholoma pardinum.",
+      "confusion": "Може да се обърка с отровната Tricholoma pardinum, която има по-бледа шапка с едри тъмни люспи и по-набито телосложение. Отровна е и Tricholoma terreum; тя е по-малка, със суха, плъстена до дребнолюспеста мишесива шапка без мазен вид и без ясен жълт оттенък. Tricholoma equestre има жълта шапка с кафяво-маслинен център. Megacollybia platyphylla на терена може да изглежда подобно, но расте на дървесина или заровена дървесина и не е ядлива. Pluteus cervinus има розови пластинки и също расте на дървесина.",
+      "notes": "Във Великобритания е доста честа в Шотландия и по-рядка по на юг. Среща се също в северна и централна континентална Европа и в Северна Америка.",
+      "names": [
+        "саждивка"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q261047"
+      ],
+      "label": "саждива гъба"
+    },
+    "cs": {
+      "description": "Ektomykorhizní houba písčitých půd, nejčastěji pod borovicemi a jinými jehličnany, někdy i pod buky. Často roste v malých trsech spojených na bázi třeně. Myšově až břidlicově šedý klobouk je žíhaný tmavšími radiálními vlákny a často má slabý žlutý nebo olivově žlutý nádech.",
+      "cap": "Klobouk má 5 až 10 cm v průměru. Zpočátku je klenutý a později se zplošťuje, obvykle si zachovává nízký, široký hrbolek. Povrch je za vlhka mastný a za sucha matný. Je myšově až břidlicově šedý, žíhaný jemnými tmavšími šedočernými radiálními vlákny, a často má jemný nažloutlý nebo olivově žlutý nádech, zvláště směrem k okraji.",
+      "hymenium": "Lupeny jsou bílé, široké, poměrně řídké a zoubkem přirostlé až vykrojené. Stářím často žloutnou, zvláště směrem k okraji.",
+      "stipe": "Třeň je 5 až 9 cm vysoký a 0,6 až 1,2 cm tlustý. Je bílý, s řídkými podélnými vlákny, válcovitý a na bázi mírně ztlustlý. Může být slabě nažloutlý a stářím hnědě skvrnitý. Prsten chybí.",
+      "flesh": "Dužnina je bílá a pevná. Vůně je slabě moučná; chuť je mírná.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou elipsoidní, hladké, 5,8–7,3 × 3,5–4,5 µm, inamyloidní.",
+      "habitat": "Roste na zemi, obvykle v písčité půdě pod borovicemi, často v výsadbách. Je uváděna také z listnatých lesů, zejména s bukem. Plodí od pozdního léta přes podzim, často až do časné zimy.",
+      "uses": "Je to dobrá, mírně chutnající jedlá houba, prý ještě lepší po mírném mrazu, ale hodí se k jídlu jen s opatrností. Lze ji snadno zaměnit s jedovatými šedými druhy rodu Tricholoma, zejména s Tricholoma pardinum.",
+      "confusion": "Lze ji zaměnit s jedovatou Tricholoma pardinum, která má bledší klobouk s hrubými tmavými šupinami a zavalitější postavu. Jedovatá je i Tricholoma terreum; je menší, s suchým, plstnatým až jemně šupinkatým myšově šedým kloboukem bez mastného vzhledu a bez zřetelného žlutého nádechu. Tricholoma equestre má žlutý klobouk s hnědoolivovým středem. Megacollybia platyphylla může v terénu vypadat podobně, ale roste na dřevě nebo zahrabaném dřevě a není jedlá. Pluteus cervinus má růžové lupeny a rovněž roste na dřevě.",
+      "notes": "V Británii je poměrně hojná ve Skotsku a vzácnější dále na jih. Vyskytuje se také v severní a střední kontinentální Evropě a v Severní Americe.",
+      "names": [
+        "čirůvka šedivka"
+      ],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Tricholoma-portentosum/cirovka-siva/ciruvka-havelka/ID45",
+        "https://botany.cz/cs/tricholoma-portentosum/",
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://cs.wikipedia.org/wiki/%C4%8Cir%C5%AFvka_havelka"
+      ],
+      "label": "čirůvka havelka"
+    },
+    "da": {
+      "description": "En ektomykorrhizadannende svamp på sandede jorder, oftest under fyr og andre nåletræer, undertiden også under bøg. Den vokser ofte i små tuer, der er sammenvoksede ved stokkens basis. Den musegrå til skifergrå hat er stribet af mørkere radiale fibre og har ofte et svagt gult eller olivengult skær.",
+      "cap": "Hatten er 5 til 10 cm bred. Den er først hvælvet og flader senere ud, som regel med en lav, bred pukkel. Overfladen er fedtet i fugtigt vejr og mat i tørt. Den er musegrå til skifergrå, stribet af fine mørkere gråsorte radiale fibre, og har ofte et diskret gulligt eller olivengult skær, især mod randen.",
+      "hymenium": "Lamellerne er hvide, brede, ret fjerne og tilheftede til udrandede. De gulner ofte med alderen, især mod randen.",
+      "stipe": "Stokken er 5 til 9 cm høj og 0,6 til 1,2 cm tyk. Den er hvid, med spredte længdefibre, cylindrisk og lidt opsvulmet ved basis. Den kan være svagt gul og bliver brunplettet med alderen. Ring mangler.",
+      "flesh": "Kødet er hvidt og fast. Lugten er svagt melet; smagen er mild.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er ellipsoidiske, glatte, 5,8–7,3 × 3,5–4,5 µm og inamyloide.",
+      "habitat": "Den vokser på jorden, sædvanligvis i sandet jord under fyr, ofte i plantager. Den angives også fra løvskov, især med bøg. Den frugter fra sensommeren gennem efteråret, ofte ind i den tidlige vinter.",
+      "uses": "Det er en god, mildtspiselig spisesvamp, der siges at smage endnu bedre efter let frost, men den bør kun spises med forsigtighed. Den er let at forveksle med giftige grå Tricholoma-arter, især Tricholoma pardinum.",
+      "confusion": "Den kan forveksles med den giftige Tricholoma pardinum, som har en blegere hat med grove mørke skæl og en kraftigere vækst. Tricholoma terreum er også giftig; den er mindre, med en tør, filtet til fint skællet musegrå hat uden fedtet udseende og uden tydeligt gult skær. Tricholoma equestre har en gul hat med brunoliven midte. Megacollybia platyphylla kan i felten ligne, men vokser på ved eller nedgravet ved og er uspiselig. Pluteus cervinus har rosa lameller og vokser også på ved.",
+      "notes": "I Storbritannien er den ret almindelig i Skotland og sjældnere længere sydpå. Den forekommer også i det nordlige og centrale fastlandseuropa og i Nordamerika.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames"
+      ],
+      "label": "Grå ridderhat"
+    },
+    "de": {
+      "description": "Ein ektomykorrhizischer Pilz sandiger Böden, meist unter Kiefern und anderen Nadelbäumen, manchmal auch unter Buchen. Er wächst oft in kleinen Büscheln, die an der Stielbasis verbunden sind. Der maus- bis schiefergraue Hut ist mit dunkleren radialen Fasern gestreift und zeigt oft einen schwachen gelben oder olivgelben Ton.",
+      "cap": "Der Hut misst 5 bis 10 cm im Durchmesser. Er ist zuerst gewölbt und flacht sich später ab, behält aber meist einen niedrigen, breiten Buckel. Die Oberfläche ist feucht fettig und trocken matt. Er ist maus- bis schiefergrau, mit feinen dunkleren grauschwarzen Radialfasern gestreift und hat oft einen zarten gelblichen oder olivgelben Ton, besonders zum Rand hin.",
+      "hymenium": "Die Lamellen sind weiß, breit, ziemlich entfernt und angewachsen bis ausgebuchtet. Sie gilben oft im Alter, besonders zum Rand hin.",
+      "stipe": "Der Stiel ist 5 bis 9 cm hoch und 0,6 bis 1,2 cm dick. Er ist weiß, mit spärlichen Längsfasern, zylindrisch und an der Basis leicht verdickt. Er kann schwach gelb sein und wird im Alter braunfleckig. Ein Ring fehlt.",
+      "flesh": "Das Fleisch ist weiß und fest. Der Geruch ist schwach mehlartig; der Geschmack ist mild.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind ellipsoid, glatt, 5,8–7,3 × 3,5–4,5 µm und inamyloid.",
+      "habitat": "Er wächst auf dem Boden, meist in sandigem Boden unter Kiefern, oft in Pflanzungen. Er wird auch aus Laubwäldern angegeben, besonders mit Buche. Er fruktifiziert vom Spätsommer durch den Herbst, oft bis in den frühen Winter.",
+      "uses": "Er ist ein guter, mild schmeckender Speisepilz, angeblich nach leichtem Frost noch besser, sollte aber nur mit Vorsicht gegessen werden. Er ist leicht mit giftigen grauen Tricholoma-Arten zu verwechseln, besonders mit Tricholoma pardinum.",
+      "confusion": "Er kann mit dem giftigen Tricholoma pardinum verwechselt werden, der einen blasseren Hut mit groben dunklen Schuppen und einen stämmigeren Wuchs hat. Auch Tricholoma terreum ist giftig; er ist kleiner, mit einem trockenen, filzigen bis fein schuppigen mausgrauen Hut ohne fettiges Aussehen und ohne deutlichen Gelbton. Tricholoma equestre hat einen gelben Hut mit braunolivem Zentrum. Megacollybia platyphylla kann im Gelände ähnlich wirken, wächst aber auf Holz oder vergrabenem Holz und ist ungenießbar. Pluteus cervinus hat rosa Lamellen und wächst ebenfalls auf Holz.",
+      "notes": "In Großbritannien ist er in Schottland ziemlich häufig und weiter südlich seltener. Er kommt auch in Nord- und Mitteleuropa auf dem Festland sowie in Nordamerika vor.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://de.wikipedia.org/wiki/Schwarzfaseriger_Ritterling"
+      ],
+      "label": "Schwarzfaseriger Ritterling"
+    },
+    "en": {
+      "description": "An ectomycorrhizal fungus of sandy soils, most often under pines and other conifers, and sometimes under beech. It often grows in small tufts joined at the stem bases. The mouse-grey to slate-grey cap is streaked with darker radial fibrils and often shows faint yellow or olive-yellow tints.",
+      "cap": "The cap is 5 to 10 cm across. It starts convex and flattens, usually keeping a low, broad umbo. The surface is greasy when moist and matt when dry. It is mouse grey to slate grey, streaked with fine darker grey-black radial fibrils, and often has subtle yellowish or olive-yellow tints, especially toward the margin.",
+      "hymenium": "The gills are white, broad, fairly distant, and adnate to notched. They often yellow with age, especially toward the margin.",
+      "stipe": "The stem is 5 to 9 cm tall and 0.6 to 1.2 cm thick. It is white, with sparse vertical fibrils, cylindrical and slightly swollen at the base. It may be faintly yellow and becomes brown-spotted with age. There is no ring.",
+      "flesh": "The flesh is white and firm. The smell is faintly mealy; the taste is mild.",
+      "sporePrint": "The spore print is white. The spores are ellipsoidal, smooth, 5.8–7.3 × 3.5–4.5 µm, and inamyloid.",
+      "habitat": "It grows on the ground, usually in sandy soil under pines, often in plantations. It is also reported from broadleaf woodland, particularly with beech. It fruits from late summer through autumn, often into early winter.",
+      "uses": "It is a good, mild-tasting edible mushroom, sometimes said to taste even better after a slight frost, but it should be eaten only with caution. It is easy to confuse with poisonous grey Tricholoma species, especially Tricholoma pardinum.",
+      "confusion": "It can be confused with Tricholoma pardinum, which is poisonous and has a paler cap with coarse dark scales and a stouter stature. Tricholoma terreum is also poisonous; it is smaller, with a dry, felty to finely scaly mouse-grey cap without the greasy look or clear yellow tints. Tricholoma equestre has a yellow cap with a brown-olive centre. Megacollybia platyphylla can look similar in the field but grows on wood or buried wood and is inedible. Pluteus cervinus has pink gills and also grows on wood.",
+      "notes": "In Britain it is fairly common in Scotland and scarcer further south. It also occurs throughout northern and central mainland Europe and in North America.",
+      "names": [
+        "Sticky Gray Trich",
+        "Dingy Agaric",
+        "Streaky Tricholoma",
+        "Sooty Head"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/tricholoma-portentosum.php",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=248886",
+        "https://www.speciesfungorum.org/names/Synonymy.asp?RecordID=248886",
+        "https://www.speciesfungorum.org/names/NamesRecord.asp?RecordID=100675",
+        "https://www.nahuby.sk/atlas-hub/Tricholoma-portentosum/cirovka-siva/ciruvka-havelka/ID45",
+        "https://botany.cz/cs/tricholoma-portentosum/",
+        "https://fotonet.sk/atlas/fungi_huby/tricholoma-portentosum",
+        "https://api.gbif.org/v1/species/5241860",
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://api.gbif.org/v1/species/5241860/synonyms",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/58DWB",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://en.wikipedia.org/wiki/Tricholoma_portentosum",
+        "https://species.wikimedia.org/wiki/Tricholoma_portentosum",
+        "https://www.inaturalist.org/taxa/194460-Tricholoma-portentosum"
+      ],
+      "label": "Coalman"
+    },
+    "es": {
+      "description": "Un hongo ectomicorrícico de suelos arenosos, casi siempre bajo pinos y otros coníferos, y a veces bajo hayas. A menudo crece en pequeños ramilletes unidos en la base del pie. El sombrero gris ratón a gris pizarra está estriado por fibrillas radiales más oscuras y a menudo muestra un tinte amarillo u oliváceo pálido.",
+      "cap": "El sombrero mide de 5 a 10 cm de diámetro. Empieza convexo y se aplana, conservando por lo general un umbo bajo y ancho. La superficie es grasienta en húmedo y mate en seco. Es gris ratón a gris pizarra, estriado por finas fibrillas radiales gris negruzcas más oscuras, y a menudo tiene un tinte amarillento u oliváceo sutil, sobre todo hacia el margen.",
+      "hymenium": "Las láminas son blancas, anchas, bastante distantes, y adnatas a escotadas. A menudo amarillean con la edad, sobre todo hacia el margen.",
+      "stipe": "El pie mide de 5 a 9 cm de alto y de 0,6 a 1,2 cm de grosor. Es blanco, con fibrillas longitudinales dispersas, cilíndrico y ligeramente ensanchado en la base. Puede ser débilmente amarillo y se vuelve manchado de pardo con la edad. No hay anillo.",
+      "flesh": "La carne es blanca y firme. El olor es débilmente harinoso; el sabor es suave.",
+      "sporePrint": "La esporada es blanca. Las esporas son elipsoidales, lisas, de 5,8–7,3 × 3,5–4,5 µm, e inamiloides.",
+      "habitat": "Crece en el suelo, por lo general en suelo arenoso bajo pinos, a menudo en plantaciones. También se cita de bosques de frondosas, sobre todo con haya. Fructifica desde finales del verano a lo largo del otoño, a menudo hasta el invierno temprano.",
+      "uses": "Es un buen hongo comestible de sabor suave, que se dice aún mejor después de una ligera helada, pero solo debe comerse con precaución. Es fácil de confundir con especies grises venenosas de Tricholoma, especialmente Tricholoma pardinum.",
+      "confusion": "Puede confundirse con Tricholoma pardinum, que es venenoso y tiene un sombrero más pálido con escamas oscuras gruesas y una estatura más robusta. Tricholoma terreum también es venenoso; es más pequeño, con un sombrero gris ratón seco, afelpado a finamente escamoso, sin aspecto grasiento ni tinte amarillo claro. Tricholoma equestre tiene un sombrero amarillo con el centro pardo-oliváceo. Megacollybia platyphylla puede parecer similar en el campo, pero crece en madera o madera enterrada y no es comestible. Pluteus cervinus tiene láminas rosadas y también crece en madera.",
+      "notes": "En Gran Bretaña es bastante frecuente en Escocia y más escaso más al sur. También se encuentra en el norte y el centro de la Europa continental y en América del Norte.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Liivaste muldade ektomükoriisne seen, kõige sagedamini mändide ja teiste okaspuude all, mõnikord ka pöökide all. Ta kasvab sageli väikeste mätastena, mis on jala alusel ühendatud. Hiire- kuni kiltkivihall kübar on vöödiline tumedamate radiaalsete kiududega ja sellel on sageli nõrk kollane või oliivkollane toon.",
+      "cap": "Kübar on 5–10 cm läbimõõduga. Alguses on ta kumer ja hiljem lamenab, tavaliselt säilib madal, lai kühm. Pind on niiskelt rasvane ja kuivalt matt. Ta on hiire- kuni kiltkivihall, vöödiline peente tumedamate hallmustade radiaalsete kiududega, ja sellel on sageli peen kollakas või oliivkollane toon, eriti serva suunas.",
+      "hymenium": "Eoslehekesed on valged, laiad, üsna hõredad ja kinnitunud kuni väljalõigatud. Nad kolletuvad vananedes sageli, eriti serva suunas.",
+      "stipe": "Jalg on 5–9 cm kõrge ja 0,6–1,2 cm paks. Ta on valge, hõredate piki kiududega, silindriline ja alusel veidi paksenenud. Ta võib olla nõrgalt kollane ja muutub vananedes pruunitäpiliseks. Rõngas puudub.",
+      "flesh": "Liha on valge ja kindel. Lõhn on nõrgalt jahune; maitse on leebe.",
+      "sporePrint": "Eospulber on valge. Eosed on ellipsoidsed, siledad, 5,8–7,3 × 3,5–4,5 µm ja inamüloidsed.",
+      "habitat": "Ta kasvab maapinnal, tavaliselt liivases mullas mändide all, sageli istandustes. Teda on märgitud ka lehtmetsadest, eriti pöögiga. Ta viljub hilissuvest sügise läbi, sageli varase talveni.",
+      "uses": "See on hea, leebe maitsega söögiseen, mille kohta öeldakse, et pärast kerget külma on ta veel parem, kuid teda tuleks süüa ainult ettevaatlikult. Teda on kerge segi ajada mürgiste hallide Tricholoma liikidega, eriti liigiga Tricholoma pardinum.",
+      "confusion": "Teda võib segi ajada mürgise liigiga Tricholoma pardinum, millel on kahvatum kübar jämedate tumedate soomustega ja jässakam kasv. Ka Tricholoma terreum on mürgine; ta on väiksem, kuiva, viltja kuni peenelt soomuselise hiirehalli kübaraga ilma rasvase välimuse ja selge kollase toonita. Tricholoma equestre'il on kollane kübar pruuni-oliivse keskosa. Megacollybia platyphylla võib looduses sarnaneda, kuid kasvab puidul või maetud puidul ega ole söödav. Pluteus cervinus'el on roosad eoslehekesed ja ta kasvab samuti puidul.",
+      "notes": "Suurbritannias on ta üsna tavaline Šotimaal ja lõuna poole haruldasem. Ta esineb ka Põhja- ja Kesk-Euroopa mandriosas ning Põhja-Ameerikas.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://et.wikipedia.org/wiki/Triibuline_heinik"
+      ],
+      "label": "triibuline heinik"
+    },
+    "fa": {
+      "description": "قارچی اکتومیکوریز خاک‌های شنی، بیشتر زیر کاج‌ها و دیگر مخروطیان، و گاهی نیز زیر راش‌ها. اغلب در دسته‌های کوچک به‌هم‌پیوسته در پایهٔ ساقه می‌روید. کلاهک خاکستری موشی تا خاکستری تخته‌سنگی با تارهای شعاعی تیره‌تر خط‌دار است و اغلب تهرنگ زرد یا زرد زیتونی کم‌رنگ دارد.",
+      "cap": "قطر کلاهک ۵ تا ۱۰ سانتی‌متر است. ابتدا محدب است و سپس پهن می‌شود و معمولاً برآمدگی کوتاه و پهنی را نگه می‌دارد. سطح در رطوبت چرب و در خشکی مات است. رنگ آن خاکستری موشی تا خاکستری تخته‌سنگی است، با تارهای شعاعی نازک تیره‌تر خاکستری‌سیاه خط‌دار، و اغلب تهرنگ زردفام یا زرد زیتونی ملایمی دارد، به‌ویژه به سوی حاشیه.",
+      "hymenium": "تیغه‌ها سفید، پهن، نسبتاً فاصله‌دار، و چسبیده تا بریده‌اند. با افزایش سن اغلب، به‌ویژه به سوی حاشیه، زرد می‌شوند.",
+      "stipe": "ساقه ۵ تا ۹ سانتی‌متر بلندی و ۰٫۶ تا ۱٫۲ سانتی‌متر ضخامت دارد. سفید است، با تارهای طولی پراکنده، استوانه‌ای و در پایه کمی متورم. ممکن است اندکی زرد باشد و با افزایش سن لکه‌های قهوه‌ای پیدا کند. حلقه ندارد.",
+      "flesh": "گوشت سفید و محکم است. بو کمی آردی است؛ طعم ملایم است.",
+      "sporePrint": "اثر اسپور سفید است. اسپورها بیضوی، صاف، ۵٫۸–۷٫۳ × ۳٫۵–۴٫۵ میکرومتر، و نانشاسته‌ای هستند.",
+      "habitat": "روی خاک می‌روید، معمولاً در خاک شنی زیر کاج‌ها، اغلب در کاشتزارها. از جنگل‌های پهن‌برگ نیز، به‌ویژه با راش، گزارش شده است. از اواخر تابستان در سراسر پاییز، و اغلب تا اوایل زمستان، میوه می‌دهد.",
+      "uses": "قارچ خوراکی خوبی با طعم ملایم است که گاهی پس از یخبندان خفیف حتی بهتر دانسته می‌شود، اما باید تنها با احتیاط خورده شود. به‌آسانی با گونه‌های خاکستری سمی Tricholoma، به‌ویژه Tricholoma pardinum، اشتباه گرفته می‌شود.",
+      "confusion": "ممکن است با Tricholoma pardinum سمی اشتباه شود که کلاهکی رنگ‌پریده‌تر با فلس‌های تیره درشت و پیکری تنومندتر دارد. Tricholoma terreum نیز سمی است؛ کوچک‌تر است، با کلاهک خاکستری موشی خشک، نمدی تا ریزفلس، بدون ظاهر چرب و بدون تهرنگ زرد واضح. Tricholoma equestre کلاهکی زرد با مرکز قهوه‌ای‌زیتونی دارد. Megacollybia platyphylla ممکن است در میدان شبیه به نظر برسد، اما روی چوب یا چوب مدفون می‌روید و خوراکی نیست. Pluteus cervinus تیغه‌های صورتی دارد و آن نیز روی چوب می‌روید.",
+      "notes": "در بریتانیا در اسکاتلند نسبتاً رایج و در جنوب کمیاب‌تر است. همچنین در شمال و مرکز اروپا‌ی قاره‌ای و در آمریکای شمالی یافت می‌شود.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Hiekkamaiden ektomykorritsasieni, useimmiten mäntyjen ja muiden havupuiden alla, joskus myös pyökin alla. Se kasvaa usein pieninä, jalan tyvestä yhtyneinä ryhminä. Hiiren- tai liuskekivenharmaa lakki on juovikas tummemmista säteittäisistä säikeistä ja siinä on usein heikko keltainen tai oliivinkeltainen sävy.",
+      "cap": "Lakin halkaisija on 5–10 cm. Se on ensin kupera ja litistyy myöhemmin, yleensä matala, leveä kohouma säilyy. Pinta on kosteana rasvainen ja kuivana himmeä. Se on hiiren- tai liuskekivenharmaa, juovikas hienoista tummemmista harmaanmustista säteittäisistä säikeistä, ja siinä on usein hieno kellertävä tai oliivinkeltainen sävy, etenkin reunaa kohti.",
+      "hymenium": "Heltat ovat valkoiset, leveät, melko harvat ja kiinnittyneet tai lovi-tyviset. Ne kellastuvat usein vanhetessaan, etenkin reunaa kohti.",
+      "stipe": "Jalka on 5–9 cm korkea ja 0,6–1,2 cm paksu. Se on valkoinen, harvoine pituussäikeineen, lieriömäinen ja tyvestä hieman paksuuntunut. Se voi olla heikosti keltainen ja muuttuu vanhetessaan ruskeatäpläiseksi. Renkaita ei ole.",
+      "flesh": "Malto on valkoista ja kiinteää. Haju on heikosti jauhomainen; maku on mieto.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat ellipsoidisia, sileitä, 5,8–7,3 × 3,5–4,5 µm, ja inamyloidisia.",
+      "habitat": "Se kasvaa maassa, yleensä hiekkamaalla mäntyjen alla, usein istutuksissa. Sitä ilmoitetaan myös lehtimetsistä, etenkin pyökin seurasta. Se itiöemii myöhäiskesästä syksyn läpi, usein varhaiseen talveen asti.",
+      "uses": "Se on hyvä, miedon makuinen ruokasieni, jonka väitetään maistuvan vielä paremmalta lievän pakkasen jälkeen, mutta sitä tulisi syödä vain varoen. Se on helppo sekoittaa myrkyllisiin harmaisiin Tricholoma-lajeihin, etenkin lajiin Tricholoma pardinum.",
+      "confusion": "Sen voi sekoittaa myrkylliseen lajiin Tricholoma pardinum, jolla on vaaleampi lakki, karkeat tummat suomut ja tanakampi rakenne. Myös Tricholoma terreum on myrkyllinen; se on pienempi, ja sillä on kuiva, huopainen tai hienosuomuinen hiirenharmaa lakki ilman rasvaista ulkonäköä ja selvää keltaista sävyä. Tricholoma equestre -lajilla on keltainen lakki, jonka keskusta on ruskeanoliivi. Megacollybia platyphylla voi maastossa näyttää samalta, mutta se kasvaa puulla tai haudatulla puulla eikä ole ruokasieni. Pluteus cervinus -lajilla on vaaleanpunaiset heltta ja sekin kasvaa puulla.",
+      "notes": "Britanniassa se on melko yleinen Skotlannissa ja harvinaisempi etelämpänä. Sitä esiintyy myös Pohjois- ja Keski-Euroopan mantereella sekä Pohjois-Amerikassa.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://fi.wikipedia.org/wiki/Viiruvalmuska"
+      ],
+      "label": "viiruvalmuska"
+    },
+    "fr": {
+      "description": "Un champignon ectomycorhizien des sols sableux, le plus souvent sous les pins et d'autres conifères, parfois aussi sous les hêtres. Il pousse souvent en petites touffes réunies à la base du pied. Le chapeau gris souris à gris ardoise est strié de fibrilles radiales plus foncées et montre souvent une teinte jaune ou jaune olivâtre pâle.",
+      "cap": "Le chapeau mesure 5 à 10 cm de diamètre. Il est d'abord convexe puis s'étale, conservant généralement un mamelon bas et large. La cuticule est visqueuse par temps humide et mate par temps sec. Il est gris souris à gris ardoise, strié de fines fibrilles radiales gris-noir plus foncées, et présente souvent une teinte jaunâtre ou jaune olivâtre discrète, surtout vers la marge.",
+      "hymenium": "Les lames sont blanches, larges, assez espacées, et adnées à échancrées. Elles jaunissent souvent avec l'âge, surtout vers la marge.",
+      "stipe": "Le pied mesure 5 à 9 cm de haut et 0,6 à 1,2 cm d'épaisseur. Il est blanc, à fibrilles longitudinales éparses, cylindrique et un peu renflé à la base. Il peut être faiblement jaune et devient taché de brun avec l'âge. Il n'y a pas d'anneau.",
+      "flesh": "La chair est blanche et ferme. L'odeur est faiblement farineuse ; la saveur est douce.",
+      "sporePrint": "La sporée est blanche. Les spores sont ellipsoïdales, lisses, de 5,8–7,3 × 3,5–4,5 µm, et inamyloïdes.",
+      "habitat": "Il pousse au sol, généralement dans un sol sableux sous les pins, souvent en plantations. Il est aussi signalé en forêt de feuillus, surtout avec le hêtre. Il fructifie de la fin de l'été à travers l'automne, souvent jusqu'au début de l'hiver.",
+      "uses": "C'est un bon champignon comestible au goût doux, parfois dit encore meilleur après une légère gelée, mais il ne doit être consommé qu'avec prudence. Il est facile à confondre avec des Tricholoma gris toxiques, en particulier Tricholoma pardinum.",
+      "confusion": "On peut le confondre avec Tricholoma pardinum, qui est toxique et a un chapeau plus pâle à écailles sombres grossières et une stature plus trapue. Tricholoma terreum est également toxique ; il est plus petit, avec un chapeau gris souris sec, feutré à finement squamuleux, sans aspect gras ni teinte jaune nette. Tricholoma equestre a un chapeau jaune à centre brun-olive. Megacollybia platyphylla peut sembler semblable sur le terrain, mais pousse sur le bois ou le bois enterré et n'est pas comestible. Pluteus cervinus a des lames roses et pousse aussi sur le bois.",
+      "notes": "En Grande-Bretagne, il est assez fréquent en Écosse et plus rare plus au sud. Il se rencontre aussi dans le nord et le centre de l'Europe continentale et en Amérique du Nord.",
+      "names": [
+        "Charbonnier",
+        "Petit-gris jaune"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://fr.wikipedia.org/wiki/Tricholome_pr%C3%A9tentieux"
+      ],
+      "label": "Tricholome prétentieux"
+    },
+    "he": {
+      "description": "פטרייה אקטומיקוריזית של קרקעות חוליות, לרוב תחת אורנים ועצי מחט אחרים, ולעיתים גם תחת עצי אשור. היא גדלה לעיתים קרובות בצברים קטנים המחוברים בבסיס הרגל. הכובע אפור-עכבר עד אפור-לוח מפוספס בסיבים רדיאליים כהים יותר, ולעיתים קרובות יש לו גוון צהוב או צהוב-זיתי חיוור.",
+      "cap": "קוטר הכובע 5 עד 10 ס\"מ. תחילה הוא קמור ואחר כך משתטח, ובדרך כלל שומר על פטמה נמוכה ורחבה. פני השטח שמנוניים בלחות ומטים ביובש. הוא אפור-עכבר עד אפור-לוח, מפוספס בסיבים רדיאליים דקים אפור-שחור כהים יותר, ולעיתים קרובות יש לו גוון צהבהב או צהוב-זיתי עדין, במיוחד לכיוון השוליים.",
+      "hymenium": "הזימים לבנים, רחבים, רחוקים למדי, ומחוברים עד שקועים. לעיתים קרובות הם מצהיבים עם הגיל, במיוחד לכיוון השוליים.",
+      "stipe": "הרגל גבוהה 5 עד 9 ס\"מ ועבה 0.6 עד 1.2 ס\"מ. היא לבנה, עם סיבים אורכיים דלילים, גלילית ותפוחה מעט בבסיס. היא יכולה להיות צהובה חלשה, ועם הגיל נעשית מנומרת בחום. אין טבעת.",
+      "flesh": "הבשר לבן ומוצק. הריח קמחי חלש; הטעם עדין.",
+      "sporePrint": "אבקת הנבגים לבנה. הנבגים אליפסואידיים, חלקים, 5.8–7.3 × 3.5–4.5 µm, ואינם עמילואידיים.",
+      "habitat": "היא גדלה על הקרקע, בדרך כלל בקרקע חולית תחת אורנים, לעיתים קרובות במטעים. היא מדווחת גם מיערות עלים רחבים, במיוחד עם אשור. היא מניבה מסוף הקיץ לאורך הסתיו, לעיתים קרובות עד תחילת החורף.",
+      "uses": "זו פטרייה אכילה טובה בעלת טעם עדין, שלעיתים אומרים שהיא אף טובה יותר אחרי כפור קל, אך יש לאכול אותה רק בזהירות. קל לבלבל אותה עם מיני Tricholoma אפורים רעילים, במיוחד עם Tricholoma pardinum.",
+      "confusion": "אפשר לבלבל אותה עם Tricholoma pardinum הרעילה, שלה כובע חיוור יותר עם קשקשים כהים גסים וגוף נמוך וכבד יותר. גם Tricholoma terreum רעילה; היא קטנה יותר, עם כובע אפור-עכבר יבש, לבד עד מכוסה קשקשים דקים, בלי מראה שמנוני ובלי גוון צהוב ברור. ל-Tricholoma equestre כובע צהוב עם מרכז חום-זיתי. Megacollybia platyphylla עשויה להיראות דומה בשטח, אך גדלה על עץ או על עץ קבור ואינה אכילה. ל-Pluteus cervinus זימים ורודים, והוא גם גדל על עץ.",
+      "notes": "בבריטניה היא שכיחה למדי בסקוטלנד ונדירה יותר דרומה משם. היא מופיעה גם בצפון ובמרכז אירופה היבשתית ובצפון אמריקה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "रेतीली मिट्टी का एक एक्टोमाइकोराइज़ल कवक, अधिकतर चीड़ और अन्य शंकुवृक्षों के नीचे, और कभी-कभी बीच के नीचे भी। यह अक्सर तने के आधार पर जुड़े छोटे गुच्छों में उगता है। माउस-धूसर से स्लेट-धूसर टोपी गहरी अरीय तंतुओं से धारीदार होती है और अक्सर हल्के पीले या जैतूनी-पीले रंग की झलक दिखाती है।",
+      "cap": "टोपी 5 से 10 सेमी व्यास की होती है। यह पहले उत्तल होती है, फिर चपटी हो जाती है, और आमतौर पर एक नीचा, चौड़ा उभार बनाए रखती है। सतह नमी में चिकनी और सूखे में मंद होती है। यह माउस-धूसर से स्लेट-धूसर है, गहरे धूसर-काले पतले अरीय तंतुओं से धारीदार, और अक्सर हल्की पीली या जैतूनी-पीली झलक होती है, खासकर किनारे की ओर।",
+      "hymenium": "गिल्स सफेद, चौड़ी, काफी दूर-दूर, और जुड़े से खाँचेदार होती हैं। उम्र के साथ वे अक्सर पीली पड़ जाती हैं, खासकर किनारे की ओर।",
+      "stipe": "तना 5 से 9 सेमी ऊँचा और 0.6 से 1.2 सेमी मोटा होता है। यह सफेद है, बिखरे अनुदैर्ध्य तंतुओं वाला, बेलनाकार और आधार पर थोड़ा फूल हुआ। यह हल्का पीला हो सकता है और उम्र के साथ भूरे धब्बेदार हो जाता है। कोई वलय नहीं होता।",
+      "flesh": "मांस सफेद और दृढ़ है। गंध हल्की आटे जैसी है; स्वाद मृदु है।",
+      "sporePrint": "बीजाणु-छाप सफेद है। बीजाणु दीर्घवृत्ताकार, चिकने, 5.8–7.3 × 3.5–4.5 µm, और अमाइलॉइड हैं।",
+      "habitat": "यह मिट्टी पर उगता है, आमतौर पर चीड़ के नीचे रेतीली मिट्टी में, अक्सर रोपणों में। इसे चौड़ी पत्ती वाले जंगलों से भी बताया जाता है, खासकर बीच के साथ। यह देर गर्मी से पूरे शरद, अक्सर शुरुआती सर्दी तक फल देता है।",
+      "uses": "यह मृदु स्वाद वाला अच्छा खाद्य कवक है, जिसे कभी-कभी हल्की पाला के बाद और भी बेहतर कहा जाता है, लेकिन इसे केवल सावधानी से खाना चाहिए। इसे विषैली धूसर Tricholoma प्रजातियों, खासकर Tricholoma pardinum, से आसानी से भ्रमित किया जा सकता है।",
+      "confusion": "इसे विषैली Tricholoma pardinum से भ्रमित किया जा सकता है, जिसकी टोपी अधिक फीकी होती है, मोटे गहरे शल्क होते हैं और शरीर अधिक ठिगना होता है। Tricholoma terreum भी विषैली है; वह छोटी है, सूखी, महसूसी से बारीक-शल्कीय माउस-धूसर टोपी के साथ, बिना चिकने रूप और बिना स्पष्ट पीली झलक के। Tricholoma equestre की टोपी पीली है, भूरे-जैतूनी केंद्र के साथ। Megacollybia platyphylla मैदान में समान लग सकती है, लेकिन लकड़ी या दबी लकड़ी पर उगती है और खाद्य नहीं है। Pluteus cervinus की गिल्स गुलाबी होती हैं, और वह भी लकड़ी पर उगता है।",
+      "notes": "ब्रिटेन में यह स्कॉटलैंड में काफी सामान्य है और दक्षिण में दुर्लभतर है। यह उत्तरी और मध्य महाद्वीपीय यूरोप तथा उत्तरी अमेरिका में भी पाया जाता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Ektomikorizna gljiva pjeskovitih tala, najčešće pod borovima i drugim četinjačama, ponekad i pod bukvama. Često raste u malim kijicama spojenim pri dnu stručka. Mišjesivi do škriljastosive klobuk je prugast tamnijim radijalnim vlakancima i često ima slab žuti ili maslinastosmeđi žuti prizvuk.",
+      "cap": "Klobuk ima 5 do 10 cm u promjeru. Isprva je ispupčen, kasnije se spljošti i obično zadrži nizak, širok ispupak. Površina je po vlažnom masna, a po suhom mat. Mišjesiv je do škriljastosiv, prugast finim tamnijim sivo-crnim radijalnim vlakancima, i često ima blagi žućkasti ili maslinastožuti prizvuk, osobito prema rubu.",
+      "hymenium": "Listići su bijeli, široki, prilično rijetki i prirasli do izrezani. Starenjem često žute, osobito prema rubu.",
+      "stipe": "Stručak je visok 5 do 9 cm i debeo 0,6 do 1,2 cm. Bijel je, s rijetkim uzdužnim vlakancima, valjkast i pri dnu malo zadebljan. Može biti slabo žut i starenjem smeđe pjegav. Prstena nema.",
+      "flesh": "Meso je bijelo i čvrsto. Miris je slabo brašnast; okus je blag.",
+      "sporePrint": "Otisak spora je bijel. Spore su elipsoidne, glatke, 5,8–7,3 × 3,5–4,5 µm, inamiloidne.",
+      "habitat": "Raste na tlu, obično na pjeskovitom tlu pod borovima, često u nasadima. Navodi se i iz listopadnih šuma, osobito s bukvom. Plodna tijela se pojavljuju od kasnog ljeta kroz jesen, često do rane zime.",
+      "uses": "Dobra je, blaga jestiva gljiva, navodno još bolja nakon slabog mraza, ali treba je jesti samo oprezno. Lako je zamijeniti s otrovnim sivim vrstama roda Tricholoma, osobito s Tricholoma pardinum.",
+      "confusion": "Može se zamijeniti s otrovnom Tricholoma pardinum, koja ima bljeđi klobuk s grubim tamnim ljuskama i zdepastiji habitus. Otrovna je i Tricholoma terreum; manja je, sa suhim, filcastim do fino ljuskanim mišjesivim klobukom bez masnog izgleda i bez jasnog žutog prizvuka. Tricholoma equestre ima žuti klobuk sa smeđe-maslinastom sredinom. Megacollybia platyphylla može na terenu izgledati slično, ali raste na drvu ili zakopanom drvu i nije jestiva. Pluteus cervinus ima ružičaste listiće i također raste na drvu.",
+      "notes": "U Britaniji je prilično česta u Škotskoj i rjeđa južnije. Pojavljuje se i u sjevernoj i srednjoj kontinentalnoj Europi te u Sjevernoj Americi.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Homokos talajok ektomikorrhizás gombája, leggyakrabban fenyők és más tűlevelűek alatt, néha bükkök alatt is. Gyakran kis csomókban nő, amelyek a tönk tövénél kapcsolódnak. Az egérszürke vagy palaszürke kalapot sötétebb sugaras szálak csíkozzák, és gyakran halványsárga vagy olívás-sárga árnyalata van.",
+      "cap": "A kalap 5–10 cm átmérőjű. Előbb domború, majd kiterül, és általában megtart egy alacsony, széles púpot. Felszíne nedvesen zsíros fényű, szárazon matt. Egérszürke vagy palaszürke, finom, sötétebb szürkésfekete sugaras szálakkal csíkozott, és gyakran halvány sárgás vagy olívás-sárga árnyalata van, különösen a szél felé.",
+      "hymenium": "A lemezek fehérek, szélesek, meglehetősen ritkán állók, és tönkhöz nőttek vagy kissé kicsipkézettek. Öregedéssel gyakran sárgulnak, különösen a szél felé.",
+      "stipe": "A tönk 5–9 cm magas és 0,6–1,2 cm vastag. Fehér, ritkás hosszanti szálakkal, hengeres és a tövénél kissé duzzadt. Lehet halványan sárga, és korral barnán foltosodik. Gallérja nincs.",
+      "flesh": "A hús fehér és szilárd. Illata halványan lisztes; íze enyhe.",
+      "sporePrint": "A spórapor fehér. A spórák ellipszoidálisak, simák, 5,8–7,3 × 3,5–4,5 µm méretűek, és inamiloidok.",
+      "habitat": "Talajon nő, általában homokos talajon fenyők alatt, gyakran ültetvényekben. Lombos erdőkből is jelzik, különösen bükkel. Nyár végétől az őszön át, gyakran a kora tél elejéig terem.",
+      "uses": "Jó, enyhe ízű ehető gomba, amelyet enyhe fagy után néha még jobbnak tartanak, de csak óvatosan szabad enni. Könnyen összetéveszthető mérgező szürke Tricholoma-fajokkal, különösen a Tricholoma pardinummal.",
+      "confusion": "Összetéveszthető a mérgező Tricholoma pardinummal, amelynek halványabb a kalapja durva sötét pikkelyekkel, és zömökebb a termete. A Tricholoma terreum szintén mérgező; kisebb, száraz, nemezes vagy finoman pikkelyes egérszürke kalappal, zsíros fény és határozott sárga árnyalat nélkül. A Tricholoma equestre kalapja sárga, barna-olívás közeppel. A Megacollybia platyphylla a terepen hasonlíthat rá, de fán vagy földbe temetett fán nő, és nem ehető. A Pluteus cervinus lemezei rózsaszínűek, és szintén fán nő.",
+      "notes": "Nagy-Britanniában Skóciában viszonylag gyakori, délebbre ritkább. Előfordul Észak- és Közép-Európa kontinentális részén, valamint Észak-Amerikában is.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_pereszke"
+      ],
+      "label": "szürke pereszke"
+    },
+    "id": {
+      "description": "Jamur ektomikoriza tanah berpasir, paling sering di bawah pinus dan tumbuhan runjung lain, dan kadang juga di bawah beech. Ia sering tumbuh dalam rumpun kecil yang menyatu di pangkal batang. Tudung kelabu tikus hingga kelabu batu tulis berurat serat radial yang lebih gelap dan sering menunjukkan rona kuning atau kuning-zaitun pucat.",
+      "cap": "Tudung berdiameter 5 hingga 10 cm. Ia mulai cembung lalu merata, biasanya tetap memiliki umbo rendah dan lebar. Permukaan berminyak saat basah dan buram saat kering. Warnanya kelabu tikus hingga kelabu batu tulis, berurat serat radial halus kelabu-hitam yang lebih gelap, dan sering memiliki rona kekuningan atau kuning-zaitun halus, terutama ke arah tepi.",
+      "hymenium": "Insang berwarna putih, lebar, cukup berjauhan, dan adnat hingga berlekuk. Mereka sering menguning seiring usia, terutama ke arah tepi.",
+      "stipe": "Batang setinggi 5 hingga 9 cm dan setebal 0,6 hingga 1,2 cm. Ia putih, dengan serat memanjang jarang, silindris dan sedikit membengkak di pangkal. Ia dapat berwarna kuning lemah dan menjadi berbintik cokelat seiring usia. Tidak ada cincin.",
+      "flesh": "Daging berwarna putih dan padat. Bau sedikit tepung; rasanya lembut.",
+      "sporePrint": "Jejak spora berwarna putih. Spora elipsoidal, halus, 5,8–7,3 × 3,5–4,5 µm, dan inamiloid.",
+      "habitat": "Ia tumbuh di tanah, biasanya di tanah berpasir di bawah pinus, sering di kebun tanam. Ia juga dilaporkan dari hutan daun lebar, terutama dengan beech. Ia berbuah dari akhir musim panas sepanjang musim gugur, sering hingga awal musim dingin.",
+      "uses": "Ini adalah jamur yang dapat dimakan yang baik dengan rasa lembut, kadang dikatakan lebih baik lagi setelah embun beku ringan, tetapi hanya boleh dimakan dengan hati-hati. Ia mudah dikelirukan dengan spesies Tricholoma kelabu yang beracun, terutama Tricholoma pardinum.",
+      "confusion": "Ia dapat dikelirukan dengan Tricholoma pardinum yang beracun, yang memiliki tudung lebih pucat dengan sisik gelap kasar dan perawakan lebih kekar. Tricholoma terreum juga beracun; ia lebih kecil, dengan tudung kelabu tikus kering, berbulu felt hingga bersisik halus, tanpa tampilan berminyak dan tanpa rona kuning yang jelas. Tricholoma equestre memiliki tudung kuning dengan pusat cokelat-zaitun. Megacollybia platyphylla dapat tampak serupa di lapangan, tetapi tumbuh pada kayu atau kayu terpendam dan tidak dapat dimakan. Pluteus cervinus memiliki insang merah muda dan juga tumbuh pada kayu.",
+      "notes": "Di Britania ia cukup umum di Skotlandia dan lebih jarang lebih ke selatan. Ia juga dijumpai di Eropa daratan utara dan tengah serta di Amerika Utara.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo ectomicorrizico dei suoli sabbiosi, più spesso sotto pini e altre conifere, talvolta anche sotto faggi. Cresce spesso in piccoli cespi uniti alla base del gambo. Il cappello grigio topo o grigio ardesia è striato da fibrille radiali più scure e mostra spesso una sfumatura gialla o giallo-olivastra tenue.",
+      "cap": "Il cappello misura 5 a 10 cm di diametro. Inizia convesso e si appiattisce, conservando di solito un umbone basso e largo. La superficie è untuosa a umido e opaca a secco. È grigio topo o grigio ardesia, striato da sottili fibrille radiali grigio-nere più scure, e ha spesso una sfumatura giallastra o giallo-olivastra lieve, soprattutto verso il margine.",
+      "hymenium": "Le lamelle sono bianche, larghe, piuttosto distanti, e adnate a sinuate. Ingialliscono spesso con l'età, soprattutto verso il margine.",
+      "stipe": "Il gambo è alto 5 a 9 cm e spesso 0,6 a 1,2 cm. È bianco, con fibrille longitudinali sparse, cilindrico e lievemente ingrossato alla base. Può essere debolmente giallo e diventa macchiato di bruno con l'età. Non c'è anello.",
+      "flesh": "La carne è bianca e soda. L'odore è debolmente farinoso; il sapore è mite.",
+      "sporePrint": "La sporata è bianca. Le spore sono ellissoidali, lisce, 5,8–7,3 × 3,5–4,5 µm, e inamiloidi.",
+      "habitat": "Cresce al suolo, di solito in suolo sabbioso sotto pini, spesso in piantagioni. È segnalato anche in boschi di latifoglie, in particolare con il faggio. Fruttifica dalla tarda estate per tutto l'autunno, spesso fino all'inizio dell'inverno.",
+      "uses": "È un buon fungo commestibile dal sapore mite, talvolta detto ancora migliore dopo una lieve brinata, ma va mangiato solo con cautela. È facile confonderlo con specie grigie velenose di Tricholoma, soprattutto con Tricholoma pardinum.",
+      "confusion": "Può essere confuso con Tricholoma pardinum, che è velenoso e ha un cappello più chiaro con squame scure grosse e una statura più tozza. Anche Tricholoma terreum è velenoso; è più piccolo, con un cappello grigio topo secco, feltrato o finemente squamuloso, senza aspetto untuoso né una chiara sfumatura gialla. Tricholoma equestre ha un cappello giallo con il centro bruno-olivastro. Megacollybia platyphylla può sembrare simile sul terreno, ma cresce su legno o legno interrato e non è commestibile. Pluteus cervinus ha lamelle rosa e cresce anch'esso su legno.",
+      "notes": "In Gran Bretagna è abbastanza comune in Scozia e più scarso più a sud. È presente anche nell'Europa continentale settentrionale e centrale e in Nord America.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "砂質土壌の外生菌根菌で、ほとんどはマツや他の針葉樹の下に、時にはブナの下にも生じる。しばしば柄の基部でつながった小さな束になって生える。ネズミ色から粘板岩灰色の傘は、より暗い放射状の繊維で筋が入り、しばしば淡い黄色またはオリーブ黄色の色合いを示す。",
+      "cap": "傘の直径は5から10 cm。初めは凸形で、のちに平らになり、ふつう低い広い中央突起を残す。表面は湿時には脂っぽく、乾くとマットになる。ネズミ色から粘板岩灰色で、より暗い灰黒色の細い放射状繊維で筋が入り、しばしば、とくに縁に向かって、かすかな黄みまたはオリーブ黄色の色合いがある。",
+      "hymenium": "ひだは白色、幅広く、やや疎らで、上生から湾生。成熟すると、とくに縁に向かって、しばしば黄変する。",
+      "stipe": "柄は高さ5から9 cm、太さ0.6から1.2 cm。白色で疎らな縦の繊維があり、円柱状で基部はやや膨れる。わずかに黄色を帯びることがあり、成熟すると褐色の斑点を生じる。つばはない。",
+      "flesh": "肉は白くて堅い。においは弱い粉臭、味は温和。",
+      "sporePrint": "胞子紋は白色。胞子は楕円形、平滑、5.8–7.3 × 3.5–4.5 µm、非アミロイド。",
+      "habitat": "地上に生じ、ふつうはマツの下の砂質土壌、しばしば植林地に生える。広葉樹林、とくにブナでも報告される。晩夏から秋を通じて、しばしば初冬まで発生する。",
+      "uses": "味の温和な良質の食用きのこで、軽い霜のあとさらに良いとされることもあるが、食べるときは慎重にすべきである。有毒な灰色の Tricholoma、とくに Tricholoma pardinum と混同しやすい。",
+      "confusion": "有毒な Tricholoma pardinum と混同することがある。こちらは傘がより淡く粗い暗い鱗片があり、姿がよりずんぐりしている。Tricholoma terreum も有毒で、より小型、乾いたフェルト状から微細な鱗片状のネズミ色の傘をもち、脂っぽい外観も明確な黄色の色合いもない。Tricholoma equestre は傘が黄色で、中央は褐オリーブ色。Megacollybia platyphylla は野外で似て見えることがあるが、材や埋もれた材に生じ、食用ではない。Pluteus cervinus はひだが桃色で、これも材に生じる。",
+      "notes": "イギリスではスコットランドではかなり普通で、より南では少ない。北・中部の大陸ヨーロッパおよび北アメリカにも分布する。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A2%E3%83%95%E3%83%AA%E3%82%B7%E3%83%A1%E3%82%B8"
+      ],
+      "label": "シモフリシメジ"
+    },
+    "ko": {
+      "description": "모래질 토양의 외생균근성 버섯으로, 대개 소나무와 다른 침엽수 아래, 때로는 너도밤나무 아래에서도 난다. 종종 줄기 밑동에서 이어진 작은 다발로 자란다. 쥐회색에서 점판암회색의 갓은 더 어두운 방사상 섬유로 줄무늬가 있으며, 종종 옅은 노란빛이나 올리브노란색 기미를 보인다.",
+      "cap": "갓의 지름은 5에서 10 cm이다. 처음에는 볼록하다가 편평해지며, 보통 낮고 넓은 중앙 돌출을 남긴다. 표면은 젖으면 기름지고 마르면 무광이다. 쥐회색에서 점판암회색이며, 더 어두운 회흑색의 가는 방사상 섬유로 줄무늬가 있고, 종종 특히 가장자리 쪽으로 은은한 노란빛이나 올리브노란색 기미가 있다.",
+      "hymenium": "주름살은 흰색이고 넓으며 꽤 성기고, 내린주름에서 홈파진주름이다. 나이가 들면 특히 가장자리 쪽으로 종종 누렇게 변한다.",
+      "stipe": "줄기는 높이 5에서 9 cm, 두께 0.6에서 1.2 cm이다. 흰색이며 드문 세로 섬유가 있고, 원기둥형이며 밑동이 약간 부풀어 있다. 약하게 노랄 수 있고 나이가 들면 갈색 반점이 생긴다. 턱받이는 없다.",
+      "flesh": "살은 하얗고 단단하다. 냄새는 약한 밀가루향이며, 맛은 온화하다.",
+      "sporePrint": "포자무늬는 흰색이다. 포자는 타원형이고 매끈하며, 5.8–7.3 × 3.5–4.5 µm이고 비아밀로이드이다.",
+      "habitat": "땅에서 자라며, 보통 소나무 아래의 모래질 토양, 종종 조림지에서 난다. 활엽수림, 특히 너도밤나무에서도 보고된다. 늦여름부터 가을 내내, 종종 초겨울까지 발생한다.",
+      "uses": "맛이 온화한 좋은 식용버섯으로, 가벼운 서리 뒤에 더 좋다고도 하나, 주의해서만 먹어야 한다. 독성이 있는 회색 Tricholoma, 특히 Tricholoma pardinum과 혼동하기 쉽다.",
+      "confusion": "독성인 Tricholoma pardinum과 혼동할 수 있다. 그 갓은 더 옅고 거친 어두운 비늘이 있으며 자실체는 더 땅딸막하다. Tricholoma terreum 역시 독성이 있다. 더 작고, 건조한 펠트질에서 잔비늘의 쥐회색 갓을 가지며, 기름진 겉모습이나 뚜렷한 노란 기미가 없다. Tricholoma equestre는 갓이 노랗고 가운데가 갈색-올리브색이다. Megacollybia platyphylla는 야외에서 비슷해 보일 수 있으나 나무나 묻힌 나무에서 자라며 식용이 아니다. Pluteus cervinus는 주름살이 분홍색이며 역시 나무에서 자란다.",
+      "notes": "영국에서는 스코틀랜드에서 꽤 흔하고 더 남쪽으로는 드물다. 북부와 중부 대륙 유럽 및 북아메리카에도 분포한다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Ektomikorizinis grybas smėlinguose dirvožemiuose, dažniausiai po pušimis ir kitais spygliuočiais, kartais ir po bukais. Dažnai auga mažomis kuokštomis, suaugusiomis prie koto pagrindo. Pelės pilka iki skalūno pilka kepurėlė yra dryžuota tamsesniais radialiniais plaušeliais ir dažnai turi silpną geltoną ar alyvuogiškai geltoną atspalvį.",
+      "cap": "Kepurėlė yra 5–10 cm skersmens. Pirmiausia būna iškili, vėliau suplokštėja ir paprastai išlaiko žemą, platų gumburėlį. Paviršius drėgnu oru riebus, sausu — matinis. Ji pelės pilka iki skalūno pilka, dryžuota plonais tamsesniais pilkai juodais radialiniais plaušeliais, ir dažnai turi nežymų gelsvą ar alyvuogiškai geltoną atspalvį, ypač link krašto.",
+      "hymenium": "Lakšteliai balti, platūs, gana reti ir priaugtiniai iki iškarpytų. Senstant jie dažnai gelsta, ypač link krašto.",
+      "stipe": "Kotas 5–9 cm aukščio ir 0,6–1,2 cm storio. Jis baltas, su retomis išilginėmis skaidulomis, cilindriškas ir prie pagrindo šiek tiek pastorėjęs. Gali būti silpnai geltonas ir senstant tampa rudai dėmėtas. Žiedo nėra.",
+      "flesh": "Mėsa balta ir tvirta. Kvapas silpnai miltinis; skonis švelnus.",
+      "sporePrint": "Sporų milteliai balti. Sporos elipsoidinės, lygios, 5,8–7,3 × 3,5–4,5 µm, inamiloidinės.",
+      "habitat": "Auga ant žemės, paprastai smėlingame dirvožemyje po pušimis, dažnai želdiniuose. Nurodomas ir iš lapuočių miškų, ypač su buku. Derina nuo vėlyvos vasaros per rudenį, dažnai iki ankstyvos žiemos.",
+      "uses": "Tai geras, švelnaus skonio valgomas grybas, esą dar skanesnis po lengvo šalčio, bet valgyti jį reikėtų tik atsargiai. Lengva jį supainioti su nuodingomis pilkomis Tricholoma rūšimis, ypač su Tricholoma pardinum.",
+      "confusion": "Jį galima supainioti su nuodingąja Tricholoma pardinum, kurios kepurėlė šviesesnė, su stambiais tamsiais žvyneliais, o augalas storesnis. Nuodinga ir Tricholoma terreum; ji mažesnė, su sausa, veltinine iki smulkiai žvynuotos pelės pilka kepurėle be riebaus vaizdo ir be aiškaus geltono atspalvio. Tricholoma equestre turi geltoną kepurėlę su ruda alyvuogiška vidurine dalimi. Megacollybia platyphylla lauke gali atrodyti panašiai, bet auga ant medienos ar užkastos medienos ir nėra valgoma. Pluteus cervinus turi rožinius lakštelius ir taip pat auga ant medienos.",
+      "notes": "Didžiojoje Britanijoje ji gana dažna Škotijoje ir retesnė piečiau. Aptinkama ir šiaurinėje bei vidurio žemyninėje Europoje bei Šiaurės Amerikoje.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://lt.wikipedia.org/wiki/Juosva%C5%BEalis_baltikas"
+      ],
+      "label": "Juosvažalis baltikas"
+    },
+    "lv": {
+      "description": "Ektomikorizas sēne smilšainās augsnēs, visbiežāk zem priedēm un citiem skuju kokiem, reizēm arī zem dižskābaržiem. Tā bieži aug nelielās cerās, kas saistītas pie kātiņa pamatnes. Peles pelēkais līdz šīfera pelēkais cepurīte ir svītrota ar tumšākiem radiāliem šķiedriņām un bieži rāda vāju dzeltenu vai olīvdzeltenu toni.",
+      "cap": "Cepurīte ir 5 līdz 10 cm plata. Sākumā tā ir izliekta un vēlāk saplacinās, parasti saglabājot zemu, platu pacēlumu. Virsma mitrumā ir taukaina un sausumā matēta. Tā ir peles pelēka līdz šīfera pelēka, svītrota ar sīkām tumšākām pelēki melnām radiālām šķiedriņām, un tai bieži ir smalks iedzeltens vai olīvdzeltens tonis, īpaši pret malu.",
+      "hymenium": "Lapiņas ir baltas, platas, diezgan retas un pieaugušas līdz izgrieztām. Tās bieži dzeltē ar vecumu, īpaši pret malu.",
+      "stipe": "Kātiņš ir 5 līdz 9 cm augsts un 0,6 līdz 1,2 cm biezs. Tas ir balts, ar retām gareniskām šķiedriņām, cilindrisks un pie pamatnes nedaudz pietūcis. Tas var būt vāji dzeltens un ar vecumu kļūst brūni plankumains. Gredzena nav.",
+      "flesh": "Mīkstums ir balts un stingrs. Smarža ir vāji miltaina; garša ir maiga.",
+      "sporePrint": "Sporu putekļi ir balti. Sporas ir elipsoidālas, gludas, 5,8–7,3 × 3,5–4,5 µm un inamiloidas.",
+      "habitat": "Tā aug uz zemes, parasti smilšainā augsnē zem priedēm, bieži stādījumos. Tā ir norādīta arī no lapkoku mežiem, īpaši ar dižskābaržiem. Tā augļķermeņus veido no vasaras beigām cauri rudenim, bieži līdz agrās ziemas sākumam.",
+      "uses": "Tā ir laba, maigas garšas ēdama sēne, ko dažkārt uzskata par vēl labāku pēc viegla sala, bet to drīkst ēst tikai piesardzīgi. To ir viegli sajaukt ar indīgām pelēkām Tricholoma sugām, īpaši ar Tricholoma pardinum.",
+      "confusion": "To var sajaukt ar indīgo Tricholoma pardinum, kurai ir gaišāka cepurīte ar rupjām tumšām zvīņām un resnāks augums. Indīga ir arī Tricholoma terreum; tā ir mazāka, ar sausu, filcētu līdz smalki zvīņainu peles pelēku cepurīti bez taukaina izskata un bez skaidra dzeltena toņa. Tricholoma equestre ir dzeltena cepurīte ar brūni olīvu centru. Megacollybia platyphylla var laukā izskatīties līdzīga, bet aug uz koksnes vai ieraktas koksnes un nav ēdama. Pluteus cervinus ir rozā lapiņas un arī aug uz koksnes.",
+      "notes": "Lielbritānijā tā ir diezgan bieža Skotijā un retāka tālāk uz dienvidiem. Tā sastopama arī Ziemeļeiropas un Viduseiropas kontinentālajā daļā un Ziemeļamerikā.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames"
+      ],
+      "label": "Pelēkā pūkaine"
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende paddenstoel van zandige bodems, meestal onder dennen en andere naaldbomen, soms ook onder beuken. Hij groeit vaak in kleine bundels die aan de steelvoet verbonden zijn. De muis- tot leigrijze hoed is gestreept met donkerdere radiale vezels en vertoont vaak een zwakke gele of olijfgele tint.",
+      "cap": "De hoed is 5 tot 10 cm breed. Hij begint gewelfd en wordt later vlak, waarbij meestal een lage, brede umbo behouden blijft. Het oppervlak is vettig bij vocht en mat bij droogte. Hij is muis- tot leigrijs, gestreept met fijne donkerdere grijzzwarte radiale vezels, en heeft vaak een subtiele geelachtige of olijfgele tint, vooral naar de rand toe.",
+      "hymenium": "De lamellen zijn wit, breed, vrij wijd uiteen en aangehecht tot iets uitgebocht. Ze vergelen vaak met de leeftijd, vooral naar de rand toe.",
+      "stipe": "De steel is 5 tot 9 cm hoog en 0,6 tot 1,2 cm dik. Hij is wit, met schaarse lengtevezels, cilindrisch en iets gezwollen aan de basis. Hij kan zwak geel zijn en wordt met de leeftijd bruingevlekt. Een ring ontbreekt.",
+      "flesh": "Het vlees is wit en stevig. De geur is zwak meelachtig; de smaak is mild.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn ellipsoïd, glad, 5,8–7,3 × 3,5–4,5 µm en inamyloïd.",
+      "habitat": "Hij groeit op de grond, meestal in zandige bodem onder dennen, vaak in beplantingen. Hij wordt ook uit loofbos gemeld, vooral met beuk. Hij vrucht van de late zomer door de herfst, vaak tot in de vroege winter.",
+      "uses": "Het is een goede, mild smakende eetbare paddenstoel, naar verluidt nog beter na lichte vorst, maar hij mag alleen met voorzichtigheid worden gegeten. Hij is makkelijk te verwarren met giftige grijze Tricholoma-soorten, vooral met Tricholoma pardinum.",
+      "confusion": "Hij kan verward worden met de giftige Tricholoma pardinum, die een blekere hoed met grove donkere schubben en een forser postuur heeft. Ook Tricholoma terreum is giftig; hij is kleiner, met een droge, viltige tot fijn schubbige muisgrijze hoed zonder vettig uiterlijk en zonder duidelijke gele tint. Tricholoma equestre heeft een gele hoed met een bruinolijf centrum. Megacollybia platyphylla kan in het veld gelijk lijken, maar groeit op hout of begraven hout en is oneetbaar. Pluteus cervinus heeft roze lamellen en groeit eveneens op hout.",
+      "notes": "In Groot-Brittannië is hij vrij algemeen in Schotland en zuidelijker schaarser. Hij komt ook voor in Noord- en Midden-Europa op het vasteland en in Noord-Amerika.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames"
+      ],
+      "label": "Glanzende ridderzwam"
+    },
+    "no": {
+      "description": "En ektomykorrhizadannende sopp på sandige jorder, oftest under furu og andre bartrær, av og til også under bøk. Den vokser ofte i små tuer som er sammenvokste ved stokkens basis. Den musgrå til skifergrå hatten er stripete av mørkere radiale fibre og har ofte et svakt gult eller oliven-gult skjær.",
+      "cap": "Hatten er 5 til 10 cm bred. Den er først hvelvet og flater senere ut, vanligvis med en lav, bred pukkel. Overflaten er fet når den er fuktig og matt når den er tørr. Den er musgrå til skifergrå, stripete av fine mørkere gråsvarte radiale fibre, og har ofte et diskret gulaktig eller oliven-gult skjær, særlig mot randen.",
+      "hymenium": "Skivene er hvite, brede, temmelig fjerne og tilvokste til utrandede. De gulner ofte med alderen, særlig mot randen.",
+      "stipe": "Stokken er 5 til 9 cm høy og 0,6 til 1,2 cm tykk. Den er hvit, med spredte langsgående fibre, sylindrisk og litt oppsvulmet ved basis. Den kan være svakt gul og blir brunflekket med alderen. Ring mangler.",
+      "flesh": "Kjøttet er hvitt og fast. Lukten er svakt melet; smaken er mild.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er ellipsoide, glatte, 5,8–7,3 × 3,5–4,5 µm og inamyloide.",
+      "habitat": "Den vokser på bakken, vanligvis i sandig jord under furu, ofte i plantinger. Den angis også fra lauvskog, særlig med bøk. Den frukter fra sein sommer gjennom høsten, ofte inn i tidlig vinter.",
+      "uses": "Det er en god, mildt smakende matsopp, som sies å smake enda bedre etter lett frost, men den bør bare spises med forsiktighet. Den er lett å forveksle med giftige grå Tricholoma-arter, særlig Tricholoma pardinum.",
+      "confusion": "Den kan forveksles med den giftige Tricholoma pardinum, som har en blekere hatt med grove mørke skjell og en kraftigere vekst. Også Tricholoma terreum er giftig; den er mindre, med en tørr, filtet til fint skjellkledd musgrå hatt uten fett utseende og uten tydelig gult skjær. Tricholoma equestre har en gul hatt med brunoliven midt. Megacollybia platyphylla kan i felt ligne, men vokser på ved eller nedgravd ved og er uspiselig. Pluteus cervinus har rosa skiver og vokser også på ved.",
+      "notes": "I Storbritannia er den temmelig vanlig i Skottland og sjeldnere lenger sør. Den forekommer også i det nordlige og sentrale fastlands-Europa og i Nord-Amerika.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047"
+      ],
+      "label": "gråmusserong"
+    },
+    "pl": {
+      "description": "Grzyb ektomykoryzowy gleb piaszczystych, najczęściej pod sosnami i innymi drzewami iglastymi, czasem także pod bukami. Często rośnie w małych kępkach zrośniętych u nasady trzonu. Mysioszary do łupkowoszarego kapelusz jest prążkowany ciemniejszymi promienistymi włókienkami i często ma słaby żółty lub oliwkowożółty odcień.",
+      "cap": "Kapelusz ma 5 do 10 cm średnicy. Najpierw jest wypukły, później się spłaszcza, zwykle zachowując niski, szeroki garb. Powierzchnia jest tłustawa w wilgoci i matowa po wyschnięciu. Jest mysioszara do łupkowoszarej, prążkowana delikatnymi ciemniejszymi szaroczarnymi włókienkami promienistymi, i często ma subtelny żółtawy lub oliwkowożółty odcień, zwłaszcza ku brzegowi.",
+      "hymenium": "Blaszki są białe, szerokie, dość rzadkie i przyrośnięte do wykrojonych. Z wiekiem często żółkną, zwłaszcza ku brzegowi.",
+      "stipe": "Trzon ma 5 do 9 cm wysokości i 0,6 do 1,2 cm grubości. Jest biały, z rzadkimi podłużnymi włókienkami, walcowaty i nieco zgrubiały u nasady. Może być słabo żółty i z wiekiem brązowo plamisty. Pierścienia brak.",
+      "flesh": "Miąższ jest biały i jędrny. Zapach jest słabo mączny; smak łagodny.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są elipsoidalne, gładkie, 5,8–7,3 × 3,5–4,5 µm, nieamyloidalne.",
+      "habitat": "Rośnie na ziemi, zwykle na piaszczystej glebie pod sosnami, często w uprawach. Podawany jest także z lasów liściastych, zwłaszcza z bukiem. Owocniki pojawiają się od późnego lata przez jesień, często aż do wczesnej zimy.",
+      "uses": "Jest dobrym, łagodnym w smaku jadalnym grzybem, podobno jeszcze lepszym po lekkim mrozie, ale jeść go należy tylko ostrożnie. Łatwo pomylić go z trującymi szarymi gatunkami z rodzaju Tricholoma, zwłaszcza z Tricholoma pardinum.",
+      "confusion": "Można go pomylić z trującym Tricholoma pardinum, który ma bledszy kapelusz z grubymi ciemnymi łuskami i krępszą budowę. Trujący jest także Tricholoma terreum; jest mniejszy, z suchym, filcowatym do drobno łuskowatego mysioszarym kapeluszem bez tłustego połysku i bez wyraźnego żółtego odcienia. Tricholoma equestre ma żółty kapelusz z brązowooliwkowym środkiem. Megacollybia platyphylla może w terenie wyglądać podobnie, ale rośnie na drewnie lub zagrzebanym drewnie i jest niejadalna. Pluteus cervinus ma różowe blaszki i również rośnie na drewnie.",
+      "notes": "W Wielkiej Brytanii jest dość częsty w Szkocji i rzadszy dalej na południe. Występuje także w północnej i środkowej Europie kontynentalnej oraz w Ameryce Północnej.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://pl.wikipedia.org/wiki/G%C4%85ska_niekszta%C5%82tna"
+      ],
+      "label": "gąska niekształtna"
+    },
+    "pt": {
+      "description": "Um fungo ectomicorrízico de solos arenosos, quase sempre sob pinheiros e outras coníferas, e por vezes sob faias. Cresce frequentemente em pequenos tufos unidos na base do pé. O chapéu cinzento-rato a cinzento-ardósia é estriado por fibrilas radiais mais escuras e mostra muitas vezes um tom amarelo ou amarelo-oliváceo pálido.",
+      "cap": "O chapéu mede 5 a 10 cm de diâmetro. Começa convexo e achata-se, conservando geralmente um umbo baixo e largo. A superfície é gordurosa quando húmida e baça quando seca. É cinzento-rato a cinzento-ardósia, estriado por finas fibrilas radiais cinzento-negras mais escuras, e tem muitas vezes um tom amarelado ou amarelo-oliváceo subtil, sobretudo para a margem.",
+      "hymenium": "As lâminas são brancas, largas, bastante distantes, e adnatas a escotadas. Amarelecem muitas vezes com a idade, sobretudo para a margem.",
+      "stipe": "O pé mede 5 a 9 cm de altura e 0,6 a 1,2 cm de espessura. É branco, com fibrilas longitudinais esparsas, cilíndrico e ligeiramente inchado na base. Pode ser fracamente amarelo e torna-se manchado de castanho com a idade. Não há anel.",
+      "flesh": "A carne é branca e firme. O cheiro é fracamente farináceo; o sabor é suave.",
+      "sporePrint": "A esporada é branca. Os esporos são elipsoidais, lisos, de 5,8–7,3 × 3,5–4,5 µm, e inamiloides.",
+      "habitat": "Cresce no solo, geralmente em solo arenoso sob pinheiros, muitas vezes em plantações. Também é referido de bosques de folhosas, sobretudo com faia. Frutifica desde o fim do verão ao longo do outono, muitas vezes até ao início do inverno.",
+      "uses": "É um bom cogumelo comestível de sabor suave, por vezes dito ainda melhor após uma geada ligeira, mas só deve ser comido com cautela. É fácil de confundir com espécies cinzentas venenosas de Tricholoma, especialmente Tricholoma pardinum.",
+      "confusion": "Pode confundir-se com Tricholoma pardinum, que é venenoso e tem um chapéu mais pálido com escamas escuras grosseiras e um porte mais robusto. Tricholoma terreum também é venenoso; é mais pequeno, com um chapéu cinzento-rato seco, feltrado a finamente escamoso, sem aspeto gorduroso nem tom amarelo nítido. Tricholoma equestre tem um chapéu amarelo com o centro pardo-oliváceo. Megacollybia platyphylla pode parecer semelhante no campo, mas cresce em madeira ou madeira enterrada e não é comestível. Pluteus cervinus tem lâminas cor-de-rosa e também cresce em madeira.",
+      "notes": "Na Grã-Bretanha é bastante frequente na Escócia e mais raro mais a sul. Também ocorre no norte e no centro da Europa continental e na América do Norte.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă ectomicoriziană a solurilor nisipoase, cel mai adesea sub pini și alți coniferi, uneori și sub fagi. Crește adesea în mici tufe unite la baza piciorului. Pălăria gri-șoarece până la gri-ardezie este striată de fibrile radiale mai închise și arată adesea o nuanță galbenă sau galben-olivacee pală.",
+      "cap": "Pălăria are 5 până la 10 cm în diametru. Începe convexă și se aplatizează, păstrând de obicei un umbo jos și lat. Suprafața este unsuroasă la umezeală și mată la uscăciune. Este gri-șoarece până la gri-ardezie, striată de fibrile radiale fine gri-negricioase mai închise, și are adesea o nuanță galbuie sau galben-olivacee discretă, mai ales spre margine.",
+      "hymenium": "Lamelele sunt albe, late, destul de îndepărtate, și adnate până la scobite. Îngălbenesc adesea odată cu vârsta, mai ales spre margine.",
+      "stipe": "Piciorul are 5 până la 9 cm înălțime și 0,6 până la 1,2 cm grosime. Este alb, cu fibrile longitudinale rare, cilindric și ușor umflat la bază. Poate fi slab galben și devine pătat cu brun odată cu vârsta. Nu există inel.",
+      "flesh": "Carnea este albă și fermă. Mirosul este slab făinos; gustul este bland.",
+      "sporePrint": "Sporada este albă. Sporii sunt elipsoidali, netezi, de 5,8–7,3 × 3,5–4,5 µm, și inamiloizi.",
+      "habitat": "Crește pe sol, de obicei în sol nisipos sub pini, adesea în plantații. Este raportată și din păduri de foioase, mai ales cu fag. Fructifică de la sfârșitul verii de-a lungul toamnei, adesea până la începutul iernii.",
+      "uses": "Este o ciupercă comestibilă bună, cu gust bland, uneori spusă și mai bună după un ger ușor, dar trebuie mâncată numai cu prudență. Este ușor de confundat cu specii cenușii otrăvitoare de Tricholoma, mai ales cu Tricholoma pardinum.",
+      "confusion": "Poate fi confundată cu Tricholoma pardinum, care este otrăvitoare și are o pălărie mai palidă cu solzi întunecați groși și o talie mai robustă. Și Tricholoma terreum este otrăvitoare; este mai mică, cu o pălărie gri-șoarece uscată, pâsloasă până la fin solzoasă, fără aspect unsos și fără o nuanță galbenă clară. Tricholoma equestre are o pălărie galbenă cu centrul brun-olivaceu. Megacollybia platyphylla poate părea similară pe teren, dar crește pe lemn sau lemn îngropat și nu este comestibilă. Pluteus cervinus are lamele roz și crește de asemenea pe lemn.",
+      "notes": "În Marea Britanie este destul de frecventă în Scoția și mai rară mai la sud. Apare și în nordul și centrul Europei continentale și în America de Nord.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Эктомикоризный гриб песчаных почв, чаще всего под соснами и другими хвойными, иногда также под буками. Часто растёт небольшими пучками, сросшимися у основания ножки. Мышино-серая до сланцево-серой шляпка покрыта более тёмными радиальными волокнами и часто имеет бледно-жёлтый или оливково-жёлтый оттенок.",
+      "cap": "Шляпка 5–10 см в диаметре. Сначала она выпуклая, затем распростёртая и обычно сохраняет низкий широкий бугорок. Поверхность при влажной погоде маслянистая, в сухую — матовая. Она мышино-серая до сланцево-серой, покрыта тонкими более тёмными серо-чёрными радиальными волокнами и часто имеет слабый желтоватый или оливково-жёлтый оттенок, особенно к краю.",
+      "hymenium": "Пластинки белые, широкие, довольно редкие, приросшие до выемчатых. С возрастом они часто желтеют, особенно к краю.",
+      "stipe": "Ножка 5–9 см высотой и 0,6–1,2 см толщиной. Она белая, с редкими продольными волокнами, цилиндрическая и слегка утолщённая у основания. Может быть слабо-жёлтой и с возрастом становится буро-пятнистой. Кольца нет.",
+      "flesh": "Мякоть белая и плотная. Запах слабо мучнистый; вкус мягкий.",
+      "sporePrint": "Споровый порошок белый. Споры эллипсоидальные, гладкие, 5,8–7,3 × 3,5–4,5 мкм, и инамилоидные.",
+      "habitat": "Растёт на почве, обычно на песчаной почве под соснами, часто в посадках. Указывается также из лиственных лесов, особенно с буком. Плодоносит с конца лета в течение осени, часто до начала зимы.",
+      "uses": "Это хороший съедобный гриб мягкого вкуса, который иногда считают ещё лучше после лёгкого заморозка, но есть его следует только с осторожностью. Его легко спутать с ядовитыми серыми видами Tricholoma, особенно с Tricholoma pardinum.",
+      "confusion": "Его можно спутать с ядовитой Tricholoma pardinum, у которой более светлая шляпка с грубыми тёмными чешуйками и более коренастое сложение. Ядовита и Tricholoma terreum; она мельче, с сухой, войлочной до мелкочешуйчатой мышино-серой шляпкой без маслянистого вида и без явного жёлтого оттенка. У Tricholoma equestre жёлтая шляпка с буро-оливковым центром. Megacollybia platyphylla в поле может выглядеть похоже, но растёт на древесине или погребённой древесине и несъедобна. У Pluteus cervinus розовые пластинки, и он тоже растёт на древесине.",
+      "notes": "В Великобритании он довольно обычен в Шотландии и реже южнее. Встречается также в северной и центральной континентальной Европе и в Северной Америке.",
+      "names": [
+        "Подзелёнка"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://ru.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%B5%D1%80%D0%B0%D1%8F"
+      ],
+      "label": "Рядовка серая"
+    },
+    "sk": {
+      "description": "Ektomykorízna huba piesočnatých pôd, najčastejšie pod borovicami a inými ihlíčnanmi, niekedy aj pod bukmi. Často rastie v malých trsoch spojených na báze hlúbika. Myšivosivý až bridlicovosivý klobúk je pásikavý tmavšími lúčovitými vláknami a často má slabý žltý alebo olivovožltý nádych.",
+      "cap": "Klobúk má 5 až 10 cm v priemere. Najprv je vypuklý a neskôr sa splošťuje, zvyčajne si zachováva nízky, široký hrboľ. Povrch je za vlhka mastný a za sucha matný. Je myšivosivý až bridlicovosivý, pásikavý jemnými tmavšími sivočiernymi lúčovitými vláknami, a často má jemný žltkastý alebo olivovožltý nádych, najmä smerom k okraju.",
+      "hymenium": "Lupene sú biele, široké, pomerne riedke a zúbkom prirastené až vykrojené. Vekom často žltnú, najmä smerom k okraju.",
+      "stipe": "Hlúbik je 5 až 9 cm vysoký a 0,6 až 1,2 cm hrubý. Je biely, s riedkymi pozdĺžnymi vláknami, valcovitý a na báze slabo zhrubnutý. Môže byť slabo žltkastý a vekom hnedo škvrnitý. Prsteň chýba.",
+      "flesh": "Dužina je biela a pevná. Vôňa je slabo múčnatá; chuť je mierna.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú elipsoidné, hladké, 5,8–7,3 × 3,5–4,5 µm, inamyloidné.",
+      "habitat": "Rastie na zemi, zvyčajne v piesočnatej pôde pod borovicami, často v výsadbách. Uvádza sa aj z listnatých lesov, najmä s bukom. Plodí od neskorého leta cez jeseň, často až do skorej zimy.",
+      "uses": "Je to dobrá, mierne chutná jedlá huba, vraj ešte lepšia po miernom mraze, ale na jedlo sa hodí len s opatrnosťou. Ľahko ju možno zameniť s jedovatými sivými druhmi rodu Tricholoma, najmä s Tricholoma pardinum.",
+      "confusion": "Možno ju zameniť s jedovatou Tricholoma pardinum, ktorá má bledší klobúk s hrubými tmavými šupinami a zavalitejším vzrastom. Jedovatá je aj Tricholoma terreum; je menšia, so suchým, plstnatým až jemne šupinkatým myšivosivým klobúkom bez mastného vzhľadu a bez zreteľného žltého nádychu. Tricholoma equestre má žltý klobúk s hnedoolivovým stredom. Megacollybia platyphylla môže v teréne vyzerať podobne, ale rastie na dreve alebo zahrabanom dreve a nie je jedlá. Pluteus cervinus má ružové lupene a tiež rastie na dreve.",
+      "notes": "V Británii je pomerne hojná v Škótsku a vzácnejšia ďalej na juh. Vyskytuje sa aj v severnej a strednej pevninskej Európe a v Severnej Amerike.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Tricholoma-portentosum/cirovka-siva/ciruvka-havelka/ID45",
+        "https://fotonet.sk/atlas/fungi_huby/tricholoma-portentosum",
+        "https://botany.cz/cs/tricholoma-portentosum/",
+        "https://api.gbif.org/v1/species/5241860/vernacularNames"
+      ],
+      "label": "čírovka sivá"
+    },
+    "sl": {
+      "description": "Ektomikorizna goba peščenih tal, najpogosteje pod borovci in drugimi iglavci, včasih tudi pod bukvami. Pogosto raste v majhnih šopih, spojih pri dnu beta. Mišje sivo do skrilasto siv klobuk je progasto temnejšimi radialnimi vlakni in ima pogosto šibek rumen ali oljčno rumen pridih.",
+      "cap": "Klobuk meri 5 do 10 cm v premeru. Najprej je izbočen, pozneje se splošči in običajno ohrani nizek, širok grbiček. Površina je vlažna mastna in suha mat. Je mišje siva do skrilasto siva, progasta s finimi temnejšimi sivočrnimi radialnimi vlakni, in ima pogosto rahel rumenkast ali oljčno rumen pridih, zlasti proti robu.",
+      "hymenium": "Lističi so beli, široki, precej redki in prirasli do izrezani. S starostjo pogosto rumenijo, zlasti proti robu.",
+      "stipe": "Bet je 5 do 9 cm visok in 0,6 do 1,2 cm debel. Je bel, z redkimi vzdolžnimi vlakni, valjast in pri dnu rahlo odebeljen. Lahko je šibko rumen in s starostjo rjavo pegast. Obroča ni.",
+      "flesh": "Meso je belo in čvrsto. Vonj je šibko moknat; okus je blag.",
+      "sporePrint": "Trosni prah je bel. Trosi so elipsoidni, gladki, 5,8–7,3 × 3,5–4,5 µm, inamiloidni.",
+      "habitat": "Raste na tleh, običajno na peščenih tleh pod borovci, pogosto v nasadih. Navajajo jo tudi iz listnatih gozdov, zlasti z bukvijo. Plodi od poznega poletja skozi jesen, pogosto do zgodnje zime.",
+      "uses": "Je dobra, blagega okusa užitna goba, po rahli zmrzali naj bi bila še boljša, vendar jo smemo jesti le previdno. Lahko jo zamenjamo s strupenimi sivimi vrstami rodu Tricholoma, zlasti s Tricholoma pardinum.",
+      "confusion": "Lahko jo zamenjamo s strupeno Tricholoma pardinum, ki ima bledši klobuk z grobimi temnimi luskami in čokatejšo rastjo. Strupena je tudi Tricholoma terreum; je manjša, s suhim, filčastim do drobno luskatim mišje sivim klobukom brez mastnega videza in brez jasnega rumenega pridiha. Tricholoma equestre ima rumen klobuk z rjavooljčnim središčem. Megacollybia platyphylla lahko na terenu izgleda podobno, vendar raste na lesu ali zakopanem lesu in ni užitna. Pluteus cervinus ima rožnate lističe in prav tako raste na lesu.",
+      "notes": "V Britaniji je precej pogosta na Škotskem in redkejša južneje. Pojavlja se tudi v severni in srednji celinski Evropi ter v Severni Ameriki.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://sl.wikipedia.org/wiki/Zimska_kolobarnica"
+      ],
+      "label": "zimska kolobarnica"
+    },
+    "sr": {
+      "description": "Ектомикоризна гљива песковитих земљишта, најчешће под боровима и другим четинарима, понекад и под буквама. Често расте у малим бусенима спојеним при дну дршке. Мишјесиви до шкриљастосиви клобук је пругаст тамнијим радијалним влаканцима и често има слаб жути или маслинастожути призвук.",
+      "cap": "Клобук има 5 до 10 cm у пречнику. Најпре је испупчен, касније се спљошти и обично задржи низак, широк испупак. Површина је по влажном масна, а по сувом мат. Мишјесив је до шкриљастосив, пругаст финим тамнијим сиво-црним радијалним влаканцима, и често има благ жућкасти или маслинастожути призвук, нарочито према ободу.",
+      "hymenium": "Листићи су бели, широки, прилично ретки и прирасли до изрезаних. Старењем често жуте, нарочито према ободу.",
+      "stipe": "Дршка је висока 5 до 9 cm и дебела 0,6 до 1,2 cm. Бела је, с ретким уздужним влаканцима, ваљкаста и при дну мало задебљала. Може бити слабо жута и старењем смеђе пегава. Прстена нема.",
+      "flesh": "Месо је бело и чврсто. Мирис је слабо брашњав; укус је благ.",
+      "sporePrint": "Отисак спора је бео. Споре су елипсоидне, глатке, 5,8–7,3 × 3,5–4,5 µm, инамилоидне.",
+      "habitat": "Расте на земљи, обично на песковитом тлу под боровима, често у засадима. Наводи се и из листопадних шума, нарочито са буквом. Плодна тела се јављају од касног лета кроз јесен, често до ране зиме.",
+      "uses": "Добра је, благог укуса јестива гљива, наводно још боља после слабог мраза, али треба је јести само опрезно. Лако је заменити с отровним сивим врстама рода Tricholoma, нарочито са Tricholoma pardinum.",
+      "confusion": "Може се заменити са отровном Tricholoma pardinum, која има блеђи клобук с грубим тамним љускама и здепастији хабитус. Отровна је и Tricholoma terreum; мања је, са сувим, филцастим до фино љускастим мишјесивим клобуком без масног изгледа и без јасног жутог призвука. Tricholoma equestre има жути клобук са смеђе-маслинастом средином. Megacollybia platyphylla може на терену изгледати слично, али расте на дрвету или закопаном дрвету и није јестива. Pluteus cervinus има ружичасте листиће и такође расте на дрвету.",
+      "notes": "У Британији је прилично честа у Шкотској и ређа јужније. Јавља се и у северној и средњој континенталној Европи и у Северној Америци.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En ektomykorrhizabildande svamp på sandiga jordar, oftast under tallar och andra barrträd, ibland också under bok. Den växer ofta i små tuvor förenade vid basen av foten. Den musgrå till skiffergrå hatten är strimmig av mörkare radiära fibrer och har ofta en svag gul eller olivgul anstrykning.",
+      "cap": "Hatten är 5 till 10 cm bred. Den är först välvd och blir sedan mer utbredd, vanligen med en låg, bred puckel. Ytan är fettig i fuktigt väder och matt i torrt. Den är musgrå till skiffergrå, strimmig av fina mörkare gråsvarta radiära fibrer, och har ofta en diskret gulaktig eller olivgul anstrykning, särskilt mot kanten.",
+      "hymenium": "Skivorna är vita, breda, ganska glesa och vidväxta till urtagna. De gulnar ofta med åldern, särskilt mot kanten.",
+      "stipe": "Foten är 5 till 9 cm hög och 0,6 till 1,2 cm tjock. Den är vit, med glesa längsgående fibrer, cylindrisk och något svälld vid basen. Den kan vara svagt gul och blir brunfläckig med åldern. Ring saknas.",
+      "flesh": "Köttet är vitt och fast. Lukten är svagt mjölig; smaken är mild.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är ellipsoida, släta, 5,8–7,3 × 3,5–4,5 µm och inamyloida.",
+      "habitat": "Den växer på marken, vanligen i sandig jord under tallar, ofta i planteringar. Den anges också från lövskog, särskilt med bok. Den fruktar från sen sommar genom hösten, ofta in i tidig vinter.",
+      "uses": "Det är en god, milt smakande matsvamp, som sägs smaka ännu bättre efter lätt frost, men den bör ätas endast med försiktighet. Den är lätt att förväxla med giftiga grå Tricholoma-arter, särskilt Tricholoma pardinum.",
+      "confusion": "Den kan förväxlas med den giftiga Tricholoma pardinum, som har en blekare hatt med grova mörka fjäll och en kraftigare växt. Även Tricholoma terreum är giftig; den är mindre, med en torr, filthårig till fint fjällig musgrå hatt utan fettigt utseende och utan tydlig gul anstrykning. Tricholoma equestre har en gul hatt med brunoliv mitt. Megacollybia platyphylla kan i fält likna den, men växer på ved eller nedgrävd ved och är oätlig. Pluteus cervinus har rosa skivor och växer också på ved.",
+      "notes": "I Storbritannien är den tämligen allmän i Skottland och sparsammare längre söderut. Den förekommer också i norra och mellersta Kontinentaleuropa och i Nordamerika.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://sv.wikipedia.org/wiki/Streckmusseron"
+      ],
+      "label": "streckmusseron"
+    },
+    "tr": {
+      "description": "Kumlu toprakların ektomikorizal mantarı; çoğu zaman çamların ve diğer iğne yapraklıların altında, bazen de kayınların altında bulunur. Sıklıkla sap tabanında birleşmiş küçük kümeler halinde büyür. Fare grisi ile arduvaz grisi arasındaki şapka, daha koyu ışınsal liflerle çizgilidir ve çoğu zaman soluk sarı veya zeytinsi sarı bir ton gösterir.",
+      "cap": "Şapka 5 ila 10 cm çaptadır. Önce tümsek, sonra düzleşir ve genellikle alçak, geniş bir tümsekçik korur. Yüzey ıslakken yağlı, kuruyken mattır. Fare grisi ile arduvaz grisi arasındadır; daha koyu gri-siyah ince ışınsal liflerle çizgilidir ve çoğu zaman, özellikle kenara doğru, hafif sarımsı veya zeytinsi sarı bir tonu vardır.",
+      "hymenium": "Lameller beyaz, geniş, oldukça seyrek ve sapla birleşik ila oyuktur. Yaşlandıkça, özellikle kenara doğru, çoğu zaman sararırlar.",
+      "stipe": "Sap 5 ila 9 cm boyunda ve 0,6 ila 1,2 cm kalınlığındadır. Beyazdır, seyrek boyuna liflidir, silindiriktir ve tabanda hafifçe şişkindir. Zayıf sarı olabilir ve yaşla birlikte kahverengi beneklenir. Halka yoktur.",
+      "flesh": "Et beyaz ve serttir. Koku zayıf unludur; tat yumuşaktır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar elipsoidal, pürüzsüz, 5,8–7,3 × 3,5–4,5 µm boyutunda ve inamiloiddir.",
+      "habitat": "Toprakta, genellikle çamların altındaki kumlu toprakta, çoğu zaman plantasyonlarda büyür. Yapraklı ormanlardan da, özellikle kayınla, bildirilir. Yaz sonundan sonbahar boyunca, çoğu zaman kışın başına kadar meyve verir.",
+      "uses": "Yumuşak tatlı, iyi bir yenilebilir mantardır; hafif don sonrası bazen daha da iyi olduğu söylenir, ama yalnızca dikkatle yenmelidir. Zehirli gri Tricholoma türleriyle, özellikle Tricholoma pardinum ile karıştırılması kolaydır.",
+      "confusion": "Zehirli Tricholoma pardinum ile karıştırılabilir; onun şapkası daha soluktur, kaba koyu pulcukları vardır ve gövdesi daha bodurdur. Tricholoma terreum da zehirlidir; daha küçüktür, kuru, keçemsi ila ince pulcuklu fare grisi şapkası vardır, yağlı görünümü ve belirgin sarı tonu yoktur. Tricholoma equestre'nin şapkası sarıdır, merkez kahverengi-zeytinsidir. Megacollybia platyphylla arazide benzer görünebilir, ama odun veya gömülü odun üzerinde büyür ve yenilebilir değildir. Pluteus cervinus'un lamelleri pembedir ve o da odun üzerinde büyür.",
+      "notes": "Britanya'da İskoçya'da oldukça yaygındır ve daha güneyde daha seyrektir. Ayrıca kuzey ve orta kıta Avrupa'sında ve Kuzey Amerika'da bulunur.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Ектомікоризний гриб піщаних ґрунтів, найчастіше під соснами та іншими хвойними, іноді також під буками. Часто росте невеликими купками, зрощеними біля основи ніжки. Мишачо-сіра до сланцево-сірої шапинка вкрита темнішими радіальними волокнами і часто має блідо-жовтий або оливково-жовтий відтінок.",
+      "cap": "Шапинка 5–10 см у діаметрі. Спочатку вона опукла, потім розпростерта і зазвичай зберігає низький широкий горбок. Поверхня у вологу погоду масляниста, у суху — матова. Вона мишачо-сіра до сланцево-сірої, вкрита тонкими темнішими сіро-чорними радіальними волокнами і часто має слабкий жовтуватий або оливково-жовтий відтінок, особливо до краю.",
+      "hymenium": "Пластинки білі, широкі, досить рідкі, прирослі до виїмчастих. З віком вони часто жовтіють, особливо до краю.",
+      "stipe": "Ніжка 5–9 см заввишки і 0,6–1,2 см завтовшки. Вона біла, з рідкими поздовжніми волокнами, циліндрична і трохи потовщена біля основи. Може бути слабко-жовтою і з віком стає буро-плямистою. Кільця немає.",
+      "flesh": "М'якоть біла і щільна. Запах слабко борошнистий; смак м'який.",
+      "sporePrint": "Споровий порошок білий. Спори еліпсоїдальні, гладкі, 5,8–7,3 × 3,5–4,5 мкм, і інамілоїдні.",
+      "habitat": "Росте на ґрунті, зазвичай на піщаному ґрунті під соснами, часто в насадженнях. Вказується також із листяних лісів, особливо з буком. Плодоносить з кінця літа протягом осені, часто до початку зими.",
+      "uses": "Це добрий їстівний гриб м'якого смаку, який іноді вважають ще кращим після легкого приморозку, але їсти його слід лише обережно. Його легко сплутати з отруйними сірими видами Tricholoma, особливо з Tricholoma pardinum.",
+      "confusion": "Його можна сплутати з отруйною Tricholoma pardinum, у якої світліша шапинка з грубими темними лусочками і більш кремезна будова. Отруйна і Tricholoma terreum; вона менша, із сухою, повстяною до дрібнолускатої мишачо-сірою шапинкою без маслянистого вигляду і без явного жовтого відтінку. У Tricholoma equestre жовта шапинка з буро-оливковим центром. Megacollybia platyphylla в полі може виглядати подібно, але росте на деревині або захороненій деревині і є неїстівною. У Pluteus cervinus рожеві пластинки, і він також росте на деревині.",
+      "notes": "У Великій Британії він досить звичайний у Шотландії і рідший південніше. Зустрічається також у північній і центральній континентальній Європі та в Північній Америці.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5241860/vernacularNames",
+        "https://www.wikidata.org/wiki/Q261047",
+        "https://uk.wikipedia.org/wiki/%D0%A0%D1%8F%D0%B4%D0%BE%D0%B2%D0%BA%D0%B0_%D1%82%D0%B5%D0%BC%D0%BD%D0%BE-%D1%81%D1%96%D1%80%D0%B0"
+      ],
+      "label": "Рядовка темно-сіра"
+    },
+    "zh": {
+      "description": "砂质土壤的外生菌根真菌，多见于松树及其他针叶树下，有时也见于山毛榉下。常成小丛生长，在柄基部相连。鼠灰色至板岩灰色的菌盖有较深的放射状纤丝条纹，并常带浅黄或橄榄黄的色调。",
+      "cap": "菌盖直径5到10厘米。起初凸起，随后变平，通常仍保留一个低而宽的凸起。表面湿时略带油光，干时无光泽。颜色为鼠灰色至板岩灰色，有较深的灰黑色细放射状纤丝，并常带淡淡黄或橄榄黄的色调，尤其近边缘处。",
+      "hymenium": "菌褶白色、较宽、较疏，贴生至凹生。随着成熟常变黄，尤其近边缘处。",
+      "stipe": "菌柄高5到9厘米，粗0.6到1.2厘米。白色，有稀疏的纵向纤丝，圆柱形，基部略膨大。可带浅黄，并随成熟出现褐色斑点。无菌环。",
+      "flesh": "菌肉白色而结实。气味略带面粉味；味道温和。",
+      "sporePrint": "孢子印白色。孢子椭圆形、光滑，5.8–7.3 × 3.5–4.5微米，非淀粉质。",
+      "habitat": "生于地上，通常在松树下的砂质土壤中，常见于人工林。也见于阔叶林，尤其是山毛榉林。夏末至整个秋季出菇，常可持续到初冬。",
+      "uses": "这是一种味道温和的优质食用菌，有时据说轻微霜冻后更好，但只能谨慎食用。很容易与有毒的灰色口蘑属种类混淆，尤其是 Tricholoma pardinum。",
+      "confusion": "可能与有毒的 Tricholoma pardinum 混淆，后者菌盖更淡，有粗大的深色鳞片，体型更粗壮。Tricholoma terreum 也有毒；个体较小，菌盖干燥、毡状至细鳞、鼠灰色，没有油光外观，也没有明显的黄色色调。Tricholoma equestre 的菌盖黄色，中央褐橄榄色。Megacollybia platyphylla 在野外可能看起来相似，但生于木材或埋藏的木材上，不可食用。Pluteus cervinus 的菌褶粉红色，也生于木材上。",
+      "notes": "在英国，它在苏格兰相当常见，越往南越稀少。也分布于欧洲大陆北部和中部以及北美洲。",
+      "names": [
+        "灰口蘑"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q261047"
+      ],
+      "label": "灰褐口蘑"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus portentosus",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Gyrophila portentosa",
+      "author": "(Fr.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Melanoleuca portentosa",
+      "author": "(Fr.) Murrill",
+      "year": 1914,
+      "rank": "species",
+      "type": "homotypic",
+      "if": 100675
+    }
+  ],
+  "reserved": false,
+  "id": 280,
+  "citation": "Mém. Soc. Émul. Montbéliard, Sér. 2 5: 338 [327 repr.] (1873)"
+},
+{
+  "name": "Tricholoma saponaceum",
+  "author": "(Fr.) P. Kumm.",
+  "family": "Tricholomataceae",
+  "genus": "Tricholoma",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Tricholomataceae",
+    "Tricholoma"
+  ],
+  "summary": [
+    "Agaricales",
+    "Tricholomataceae",
+    "Tricholoma"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "dark",
+    "green",
+    "brown"
+  ],
+  "capFrom": 5.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 2.0,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "bg": "Сапунена гъба",
+    "cs": "čirůvka mýdlová",
+    "da": "Sæbe-ridderhat",
+    "de": "Seifen-Ritterling",
+    "en": "Soapy Knight",
+    "es": "Tricoloma saponáceo",
+    "et": "Seepheinik",
+    "fa": "قارچ صابونی",
+    "fi": "suopavalmuska",
+    "fr": "Tricholome à odeur de savon",
+    "he": "ישעורית סבונית",
+    "hu": "Szappanszagú pereszke",
+    "ja": "ミネシメジ",
+    "lt": "Muilinis baltikas",
+    "lv": "Ziepju pūkaine",
+    "nl": "Zeepzwam",
+    "no": "såpemusserong",
+    "pl": "Gąska mydlana",
+    "ro": "Săpunăriță",
+    "ru": "Рядовка мыльная",
+    "sk": "čírovka mydlová",
+    "sl": "milnata kolobarnica",
+    "sv": "såpmusseron",
+    "tr": "Kokulukarakız",
+    "uk": "Рядовка сіра",
+    "zh": "皂味口蘑"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Seifenritterling"
+    ],
+    "en": [
+      "Soapy Trich",
+      "Soap-scented Tricholoma"
+    ],
+    "es": [
+      "Tricoloma de olor a jabón"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "skjellet såpemusserong"
+    ],
+    "pl": [
+      "Bedłka mydlana"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "皂膩口蘑"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/tricholoma-saponaceum.php",
+      "https://www.mushroomexpert.com/tricholoma_saponaceum.html",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=186494",
+      "https://www.speciesfungorum.org/names/Synonymy.asp?RecordID=186494",
+      "https://www.nahuby.sk/atlas-hub/Tricholoma-saponaceum/cirovka-mydlova/ciruvka-mydlova/ID38",
+      "https://botany.cz/cs/tricholoma-saponaceum/",
+      "https://api.gbif.org/v1/species/3324249",
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://api.gbif.org/v1/species/3324249/synonyms",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/58DYJ",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://en.wikipedia.org/wiki/Tricholoma_saponaceum",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum",
+      "https://www.aranzadi.eus/buscador-micologico/ficha/1-1-003.02.13.03.15.00",
+      "https://mantarliyasam.com/tricholoma-saponaceum/"
+    ],
+    "ar": [],
+    "bg": [
+      "https://www.wikidata.org/wiki/Q1473080"
+    ],
+    "cs": [
+      "https://botany.cz/cs/tricholoma-saponaceum/",
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames"
+    ],
+    "de": [
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "es": [
+      "https://www.aranzadi.eus/buscador-micologico/ficha/1-1-003.02.13.03.15.00",
+      "https://www.monaconatureencyclopedia.com/tricholoma-saponaceum/?lang=fr"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "fa": [
+      "https://www.wikidata.org/wiki/Q1473080"
+    ],
+    "fi": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "pt": [],
+    "ro": [
+      "https://www.wikidata.org/wiki/Q1473080"
+    ],
+    "ru": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Tricholoma-saponaceum/cirovka-mydlova/ciruvka-mydlova/ID38",
+      "https://botany.cz/cs/tricholoma-saponaceum/",
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "tr": [
+      "https://mantarliyasam.com/tricholoma-saponaceum/"
+    ],
+    "uk": [
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q1473080",
+      "https://api.gbif.org/v1/species/3324249/vernacularNames",
+      "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_1.webp",
+      "author": "K.P.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/592226689/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_2.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/441678651/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_3.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/440391430/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_4.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/458469635/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/629717590/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Tricholoma saponaceum.jpeg (JPEG image data, 896×1200 RGB, Exif Orientation 1, Software Picasa, 152367 bytes, mtime typified 2026-12-01 17:39 CST). Copied via CopyToBox to plate/source/Tricholoma saponaceum.jpeg and plate/supplied_original.jpg. SHA-256 37dc6d87788c96fa2515a0674233bbdff29d5304110f54605ab10e589553de63. No regeneration or repainting. A centred 48 px left-and-right official trim (896−96=800 × 1200, exact 2:3) does not clip the typified Gemini signature, which remains clearly inset on the source and on the official @1600. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c), trimPxPerSide 48, artScale 2.0 (2× upscale softness disclosed). Anatomy accepted after the official 1600 multiply: a mature standing fruit body with a grey-olive to dark olive-grey cap, broadly convex with a low umbo and a paler margin, on a white stem with a few beech leaves and a little moss at the base; a young convex button with an inrolled margin on a short stout stem; a second mature fruit body with a more expanded, slightly wavy olive-grey cap, darker at the centre; a side and gill view of a fruit body whose stem base is flushed salmon-pink to orange-red; and a small cut stem-base detail showing the same pinkish-orange flesh. The plate does not show a full vertical longitudinal section through a mature cap (the prompt asked for one); that gap is disclosed. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is clearly inset in the bottom-right corner and is not clipped by the 48 px trim. Official plate@1600 SHA-256 fb72f61efd86fc847cf510cc02f1a6cb257e29635e8688dcbb5a839bec84f024; plate@400 SHA-256 4503c6d5e70ec7759266d5bf66e4aac41463c58da6f0b004e0f06ce1ebfc8598."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_1.webp",
+      "author": "K.P.",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/592226689/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_2.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/441678651/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_3.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/440391430/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_4.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/458469635/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Tricholomataceae/Tricholoma_saponaceum/Tricholoma_saponaceum_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/629717590/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر غابي خارجي التكافل الجذري في غابات الأوراق العريضة والصنوبريات. القبعة شديدة التغير، عادة رمادية إلى رمادية زيتونية أو بنية زيتونية داكنة، أغمق في الوسط وأشحب نحو الحافة. يُتعرَّف عليها بأكثر وثوق من رائحة الصابون عند سحق الصفائح، ومن لحم يتحول إلى وردي حتى برتقالي سالموني في قاعدة الساق.",
+      "cap": "القبعة عرضها 5 إلى 10 سم. تكون في البدء محدبة ثم تصبح محدبة على نطاق واسع حتى تكاد تكون مسطحة، وغالباً مع نتوء مركزي منخفض. السطح جاف، شبه عارٍ أو بألياف رفيعة ملتصقة، وقد يتشقق مع التقدم في العمر. لونها رمادي إلى رمادي زيتوني أو بني زيتوني داكن، أغمق في الوسط وأشحب نحو الحافة.",
+      "hymenium": "الصفائح مبيضّة ومتراصة ومقصوصة عند الساق، مع صفائح قصيرة متكررة. مع التقدم في العمر أو بعد الرض قد تكتسب لوناً مصفراً أو محمراً.",
+      "stipe": "الساق ارتفاعها 5 إلى 10 سم وسُمكها 1 إلى 2 سم. هي مبيضّة إلى رمادية، أسطوانية تقريباً، ملساء أو بألياف رمادية رفيعة أو حراشف دقيقة، ومن دون حلقة. قد تتلون القاعدة بالوردي حتى الأحمر البرتقالي.",
+      "flesh": "اللحم أبيض ومتين. في قاعدة الساق يتحول إلى وردي حتى برتقالي سالموني. عند سحق الصفائح تفوح منه رائحة الصابون؛ والطعم فطري أو غير مستساغ.",
+      "sporePrint": "بصمة الأبواغ بيضاء. الأبواغ إهليلجية، ملساء، 5–7 × 3.5–4 µm، وغير نشوية.",
+      "habitat": "تنمو على الأرض في غابات الأوراق العريضة والصنوبريات، بما في ذلك غابات الزان والبلوط والصنوبر. تثمر من يونيو إلى أكتوبر في بريطانيا وإيرلندا، وفي جنوب أوروبا في وقت لاحق.",
+      "uses": "غير صالحة للأكل، وقد تسبب اضطرابات معدية لدى بعض الناس. رائحة الصابون وطعمه يجعلانها في كل الأحوال فطراً صالحاً للأكل رديئاً.",
+      "confusion": "يمكن الخلط بينها وبين Tricholoma portentosum التي لها قبعة رمادية إردوازية مخططة بألياف شعاعية أغمق وصبغات صفراء، ورائحة طحينية خفيفة، وهي فطر صالح للأكل جيد فقط مع الحذر. Tricholoma terreum سامة؛ وهي أصغر، ذات قبعة جافة لبادية إلى دقيقة الحراشف، رمادية فأرية منتظمة، ومن دون رائحة صابون. Tricholoma pardinum سامة، لها قبعة أشحب بحراشف داكنة خشنة وقوام أغلظ. Tricholoma equestre سامة ولها قبعة صفراء ذات مركز بني زيتوني.",
+      "notes": "لون القبعة شديد التغير، من الرمادي الشاحب إلى البني الزيتوني الداكن. الجمعيات شمال الأمريكية بهذا الاسم قد لا تكون نفس النوع الأوروبي.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Ектомикоризна горска гъба на широколистни и иглолистни гори. Шапката е много променлива, обикновено сива до сиво-маслинена или тъмно маслиненокафява, по-тъмна в центъра и по-бледа към ръба. Най-сигурно се разпознава по сапунен мирис при смачкване на пластинките и по месо, което в основата на пънчето става розово до сьомговооранжево.",
+      "cap": "Шапката е с диаметър 5 до 10 cm. Отначало е изпъкнала, по-късно широко изпъкнала до почти плоска, често с ниска централна гърбица. Повърхността е суха, почти гола или с тънки прилепнали влакънца и с възрастта може да се напуква. Тя е сива до сиво-маслинена или тъмно маслиненокафява, по-тъмна в центъра и по-бледа към ръба.",
+      "hymenium": "Пластинките са белезникави, гъсти и при пънчето изрязани, с чести по-къси пластинки. С възрастта или след нараняване могат да придобият жълтеникав или червеникав оттенък.",
+      "stipe": "Пънчето е високо 5 до 10 cm и дебело 1 до 2 cm. То е белезникаво до сивкаво, повече или по-малко цилиндрично, гладко или с тънки сивкави влакънца или дребни люспици, без пръстен. Основата може да е розова до оранжевочервена.",
+      "flesh": "Месото е бяло и стегнато. В основата на пънчето става розово до сьомговооранжево. При смачкване на пластинките мирише на сапун; вкусът е гъбен или неприятен.",
+      "sporePrint": "Споровият прах е бял. Спорите са елипсоидни, гладки, 5–7 × 3,5–4 µm и инамилоидни.",
+      "habitat": "Расте на почвата в широколистни и иглолистни гори, включително букови, дъбови и борови. Плододава от юни до октомври във Великобритания и Ирландия, а в Южна Европа по-късно.",
+      "uses": "Не е годна за ядене и при някои хора може да причини стомашни неразположения. Сапуненият мирис и вкус така или иначе я правят лоша годна гъба.",
+      "confusion": "Може да се обърка с Tricholoma portentosum, която има шиферено сива шапка с по-тъмни радиални влакънца и жълт оттенък, слабо брашнен мирис и е добра годна гъба само с внимание. Tricholoma terreum е отровна; тя е по-малка, със суха, плъстена до дребнолюспеста, равномерно мишесива шапка и без сапунен мирис. Tricholoma pardinum е отровна, има по-бледа шапка с груби тъмни люспи и по-набита стойка. Tricholoma equestre е отровна и има жълта шапка с кафяво-маслинен център.",
+      "notes": "Цветът на шапката е много променлив, от бледосив до тъмно маслиненокафяв. Северноамериканските находки под това име може да не са същият вид като европейския.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1473080"
+      ],
+      "label": "Сапунена гъба"
+    },
+    "cs": {
+      "description": "Ektomykorhizní lesní houba listnatých i jehličnatých lesů. Klobouk je velmi proměnlivý, obvykle šedý až šedoolivový nebo tmavě olivově hnědý, uprostřed tmavší a k okraji bledší. Nejspolehlivěji se pozná podle mýdlové vůně při rozemnutí lupenů a podle dužniny, která v bázi třeně růžoví až lososově oranžoví.",
+      "cap": "Klobouk má 5 až 10 cm v průměru. Nejprve je klenutý a později široce klenutý až téměř plochý, často s nízkým středovým hrbolem. Povrch je suchý, téměř holý nebo s jemnými přitisklými vlákny a ve stáří může praskat. Je šedý až šedoolivový nebo tmavě olivově hnědý, uprostřed tmavší a k okraji bledší.",
+      "hymenium": "Lupeny jsou bělavé, husté a u třeně vykrojené, s častými kratšími lupeny. Stářím nebo po otlačení mohou nabýt nažloutlého nebo načervenalého nádechu.",
+      "stipe": "Třeň je 5 až 10 cm vysoký a 1 až 2 cm tlustý. Je bělavý až našedlý, víceméně válcovitý, hladký nebo s jemnými našedlými vlákny či drobnými šupinkami a prsten chybí. Báze může být narůžovělá až oranžově červená.",
+      "flesh": "Dužnina je bílá a pevná. V bázi třeně růžoví až lososově oranžoví. Při rozemnutí lupenů voní po mýdle; chuť je houbová nebo nepříjemná.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou elipsoidní, hladké, 5–7 × 3,5–4 µm a inamyloidní.",
+      "habitat": "Roste na zemi v listnatých i jehličnatých lesích, včetně bučin, doubrav a borů. Plodí od června do října v Británii a Irsku a v jižní Evropě později.",
+      "uses": "Je nejedlá a u některých lidí může způsobit žaludeční potíže. Mýdlová vůně a chuť z ní v každém případě dělají špatnou jedlou houbu.",
+      "confusion": "Lze ji zaměnit s Tricholoma portentosum, která má břidlicově šedý klobouk s tmavšími paprsčitými vlákny a žlutým nádechem, slabě moučnou vůni a je dobrá jedlá houba jen s výhradou. Tricholoma terreum je jedovatá; je menší, se suchým, plstnatým až jemně šupinatým, rovnoměrně myší šedým kloboukem a bez mýdlové vůně. Tricholoma pardinum je jedovatá, má bledší klobouk s hrubými tmavými šupinami a zavalitější vzrůst. Tricholoma equestre je jedovatá a má žlutý klobouk s hnědoolivovým středem.",
+      "notes": "Barva klobouku je velmi proměnlivá, od bledě šedé po tmavě olivově hnědou. Severoamerické sběry pod tímto jménem nemusí být vždy totožné s evropským druhem.",
+      "names": [],
+      "sourceUrls": [
+        "https://botany.cz/cs/tricholoma-saponaceum/",
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "čirůvka mýdlová"
+    },
+    "da": {
+      "description": "En ektomykorrhizadannende skovsvamp i løv- og nåleskove. Hatten er meget variabel, sædvanligvis grå til gråoliven eller mørk olivenbrun, mørkere i midten og blegere mod randen. Den kendes mest sikkert på en sæbeagtig lugt, når lamellerne knuses, og på kød der i stokbasis bliver rosa til lakseorange.",
+      "cap": "Hatten er 5 til 10 cm i diameter. Den er først hvælvet og bliver senere bredt hvælvet til næsten flad, ofte med en lav midterknude. Overfladen er tør, næsten nøgen eller med fine tilliggende fibre og kan revne med alderen. Den er grå til gråoliven eller mørk olivenbrun, mørkere i midten og blegere mod randen.",
+      "hymenium": "Lamellerne er hvidlige, tætte og indbugtede ved stokken, med hyppige korte lameller. Med alderen eller efter tryk kan de få et gulligt eller rødligt skær.",
+      "stipe": "Stokken er 5 til 10 cm høj og 1 til 2 cm tyk. Den er hvidlig til grålig, mere eller mindre ligetyk, glat eller med fine grålige fibre eller bittesmå skæl og uden ring. Basis kan være anløbet rosa til orangerød.",
+      "flesh": "Kødet er hvidt og fast. I stokbasis bliver det rosa til lakseorange. Når lamellerne knuses, lugter det af sæbe; smagen er svampeagtig eller ubehagelig.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er ellipsoide, glatte, 5–7 × 3,5–4 µm og inamyloide.",
+      "habitat": "Den vokser på jorden i løv- og nåleskove, herunder bøge-, ege- og fyrreskove. Den frugter fra juni til oktober i Storbritannien og Irland og senere i Sydeuropa.",
+      "uses": "Den er uspiselig og kan hos nogle mennesker give maveonde. Den sæbeagtige lugt og smag gør den under alle omstændigheder til en dårlig spisesvamp.",
+      "confusion": "Den kan forveksles med Tricholoma portentosum, som har en skifergrå hat med mørkere radiale fibre og gule toner, en svagt melet lugt og kun med forsigtighed er en god spisesvamp. Tricholoma terreum er giftig; den er mindre, med en tør, filtet til fint skællet, jævnt musegrå hat og uden sæbeagtig lugt. Tricholoma pardinum er giftig og har en blegere hat med grove mørke skæl og en kraftigere vækst. Tricholoma equestre er giftig og har en gul hat med brunnoliven midte.",
+      "notes": "Hatfarven er meget variabel, fra bleggrå til mørk olivenbrun. Nordamerikanske fund under dette navn behøver ikke at være samme art som den europæiske.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames"
+      ],
+      "label": "Sæbe-ridderhat"
+    },
+    "de": {
+      "description": "Ein ektomykorrhizischer Waldpilz der Laub- und Nadelwälder. Der Hut ist sehr veränderlich, meist grau bis grauoliv oder dunkel olivbraun, in der Mitte dunkler und zum Rand hin blasser. Am zuverlässigsten erkennt man ihn am seifigen Geruch, wenn die Lamellen zerdrückt werden, und am Fleisch, das in der Stielbasis rosa bis lachsorange wird.",
+      "cap": "Der Hut misst 5 bis 10 cm im Durchmesser. Er ist zuerst gewölbt und wird später breit gewölbt bis nahezu flach, oft mit einem niedrigen zentralen Buckel. Die Oberfläche ist trocken, nahezu kahl oder mit feinen anliegenden Fasern und kann im Alter aufreißen. Er ist grau bis grauoliv oder dunkel olivbraun, in der Mitte dunkler und zum Rand hin blasser.",
+      "hymenium": "Die Lamellen sind weißlich, dicht und am Stiel ausgebuchtet, mit häufigen kürzeren Lamellen. Im Alter oder nach Druck können sie einen gelblichen oder rötlichen Ton annehmen.",
+      "stipe": "Der Stiel ist 5 bis 10 cm hoch und 1 bis 2 cm dick. Er ist weißlich bis graulich, mehr oder weniger gleich dick, glatt oder mit feinen graulichen Fasern oder winzigen Schuppen und hat keinen Ring. Die Basis kann rosa bis orangerot überlaufen sein.",
+      "flesh": "Das Fleisch ist weiß und fest. In der Stielbasis wird es rosa bis lachsorange. Beim Zerdrücken der Lamellen riecht es nach Seife; der Geschmack ist pilzig oder unangenehm.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind ellipsoid, glatt, 5–7 × 3,5–4 µm und inamyloid.",
+      "habitat": "Er wächst auf dem Boden in Laub- und Nadelwäldern, einschließlich Buchen-, Eichen- und Kiefernwäldern. Er fruktifiziert von Juni bis Oktober in Großbritannien und Irland und in Südeuropa später.",
+      "uses": "Er ist ungenießbar und kann bei manchen Menschen Magenbeschwerden verursachen. Der seifige Geruch und Geschmack machen ihn ohnehin zu einem schlechten Speisepilz.",
+      "confusion": "Er kann mit Tricholoma portentosum verwechselt werden, das einen schiefergrauen, mit dunkleren Radialfasern gestreiften Hut mit gelbem Ton, einen schwach mehlartigen Geruch hat und nur mit Vorsicht ein guter Speisepilz ist. Tricholoma terreum ist giftig; es ist kleiner, mit einem trockenen, filzigen bis fein schuppigen, gleichmäßig mausgrauen Hut und ohne seifigen Geruch. Tricholoma pardinum ist giftig, hat einen blasseren Hut mit groben dunklen Schuppen und einen stämmigeren Wuchs. Tricholoma equestre ist giftig und hat einen gelben Hut mit braunolivem Zentrum.",
+      "notes": "Die Hutfarbe ist sehr veränderlich, von blassgrau bis dunkel olivbraun. Nordamerikanische Aufsammlungen unter diesem Namen müssen nicht dieselbe Art sein wie die europäische.",
+      "names": [
+        "Seifenritterling"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Seifen-Ritterling"
+    },
+    "en": {
+      "description": "An ectomycorrhizal woodland fungus of broadleaf and coniferous forests. The cap is very variable, usually grey to grey-olive or dark olive-brown, darker at the centre and paler toward the margin. It is most reliably recognised by a soapy smell when the gills are crushed, and by flesh that turns pinkish to salmon-orange in the stem base.",
+      "cap": "The cap is 5 to 10 cm across. It starts convex and becomes broadly convex to nearly flat, often with a low central bump. The surface is dry, almost bald or with fine flattened fibres, and may crack when old. It is grey to grey-olive or dark olive-brown, darker at the centre and paler toward the margin.",
+      "hymenium": "The gills are whitish, close, and notched at the stem, with frequent short gills. They may take on a yellowish or reddish tinge with age or when bruised.",
+      "stipe": "The stem is 5 to 10 cm tall and 1 to 2 cm thick. It is whitish to greyish, more or less equal, smooth or with fine greyish fibres or tiny scales, and has no ring. The base may be flushed pinkish to orange-red.",
+      "flesh": "The flesh is white and firm. In the stem base it turns pinkish to salmon-orange. The smell is of soap when the gills are crushed; the taste is mushroomy or not pleasant.",
+      "sporePrint": "The spore print is white. The spores are ellipsoidal, smooth, 5–7 × 3.5–4 µm, and inamyloid.",
+      "habitat": "It grows on the ground in broadleaf and coniferous woodland, including beech, oak and pine woods. It fruits from June to October in Britain and Ireland, and later in southern Europe.",
+      "uses": "It is inedible, and it may cause stomach trouble in some people. The soapy smell and taste make it a poor edible in any case.",
+      "confusion": "It can be confused with Tricholoma portentosum, which has a slate-grey cap streaked with darker radial fibrils and yellow tints, a faintly mealy smell, and is a good edible only with caution. Tricholoma terreum is poisonous; it is smaller, with a dry, felty to finely scaly, uniformly mouse-grey cap and no soapy smell. Tricholoma pardinum is poisonous and has a paler cap with coarse dark scales and a stouter stature. Tricholoma equestre is poisonous and has a yellow cap with a brown-olive centre.",
+      "notes": "The cap colour is very variable, from pale grey to dark olive-brown. North American collections under this name may not all be the same as the European species.",
+      "names": [
+        "Soapy Trich",
+        "Soap-scented Tricholoma"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/tricholoma-saponaceum.php",
+        "https://www.mushroomexpert.com/tricholoma_saponaceum.html",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=186494",
+        "https://www.speciesfungorum.org/names/Synonymy.asp?RecordID=186494",
+        "https://www.nahuby.sk/atlas-hub/Tricholoma-saponaceum/cirovka-mydlova/ciruvka-mydlova/ID38",
+        "https://botany.cz/cs/tricholoma-saponaceum/",
+        "https://api.gbif.org/v1/species/3324249",
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://api.gbif.org/v1/species/3324249/synonyms",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/58DYJ",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://en.wikipedia.org/wiki/Tricholoma_saponaceum",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum",
+        "https://www.aranzadi.eus/buscador-micologico/ficha/1-1-003.02.13.03.15.00",
+        "https://mantarliyasam.com/tricholoma-saponaceum/"
+      ],
+      "label": "Soapy Knight"
+    },
+    "es": {
+      "description": "Un hongo ectomicorrícico de bosques de frondosas y de coníferas. El sombrero es muy variable, por lo general gris a gris oliváceo o pardo oliváceo oscuro, más oscuro en el centro y más pálido hacia el margen. Se reconoce con más seguridad por un olor a jabón al aplastar las láminas y por una carne que se vuelve rosácea a naranja salmón en la base del pie.",
+      "cap": "El sombrero mide de 5 a 10 cm de diámetro. Empieza convexo y se vuelve ampliamente convexo a casi plano, a menudo con un bajo abultamiento central. La superficie es seca, casi calva o con finas fibras aplastadas, y puede agrietarse con la edad. Es gris a gris oliváceo o pardo oliváceo oscuro, más oscuro en el centro y más pálido hacia el margen.",
+      "hymenium": "Las láminas son blanquecinas, apretadas y escotadas en el pie, con frecuentes láminas cortas. Con la edad o al magullarse pueden adquirir un tono amarillento o rojizo.",
+      "stipe": "El pie mide de 5 a 10 cm de alto y de 1 a 2 cm de grosor. Es blanquecino a grisáceo, más o menos cilíndrico, liso o con finas fibras grisáceas o diminutas escamas, y no tiene anillo. La base puede teñirse de rosa a rojo anaranjado.",
+      "flesh": "La carne es blanca y firme. En la base del pie se vuelve rosácea a naranja salmón. Al aplastar las láminas huele a jabón; el sabor es fúngico o desagradable.",
+      "sporePrint": "La esporada es blanca. Las esporas son elipsoidales, lisas, de 5–7 × 3,5–4 µm, e inamiloides.",
+      "habitat": "Crece en el suelo en bosques de frondosas y de coníferas, incluidos hayedos, robledales y pinares. Fructifica de junio a octubre en Gran Bretaña e Irlanda, y más tarde en el sur de Europa.",
+      "uses": "Es incomestible y en algunas personas puede causar molestias de estómago. El olor y el sabor a jabón lo convierten de todos modos en un mal comestible.",
+      "confusion": "Puede confundirse con Tricholoma portentosum, que tiene un sombrero gris pizarra con fibrillas radiales más oscuras y tintes amarillos, un olor débilmente harinoso, y solo es un buen comestible con precaución. Tricholoma terreum es venenoso; es más pequeño, con un sombrero seco, afieltrado a finamente escamoso, uniformemente gris ratón, y sin olor a jabón. Tricholoma pardinum es venenoso, tiene un sombrero más pálido con escamas oscuras gruesas y un porte más robusto. Tricholoma equestre es venenoso y tiene un sombrero amarillo con el centro pardo oliváceo.",
+      "notes": "El color del sombrero es muy variable, del gris pálido al pardo oliváceo oscuro. Las recolecciones norteamericanas bajo este nombre no tienen por qué ser la misma especie que la europea.",
+      "names": [
+        "Tricoloma de olor a jabón"
+      ],
+      "sourceUrls": [
+        "https://www.aranzadi.eus/buscador-micologico/ficha/1-1-003.02.13.03.15.00",
+        "https://www.monaconatureencyclopedia.com/tricholoma-saponaceum/?lang=fr"
+      ],
+      "label": "Tricoloma saponáceo"
+    },
+    "et": {
+      "description": "Ektomükoriisne metsaseen leht- ja okasmetsades. Kübar on väga muutlik, tavaliselt hall kuni hallikasoliivne või tumedalt oliivpruun, keskelt tumedam ja serva suunas kahvatum. Kõige kindlamalt tuntakse ta ära seebilõhna järgi, kui eoslehekesed purustatakse, ning viljaliha järgi, mis jala alusel muutub roosakaks kuni lõheoranžiks.",
+      "cap": "Kübar on 5 kuni 10 cm läbimõõdus. Alguses on ta kumer ja hiljem laialt kumer kuni peaaegu lame, sageli madala keskkühmuga. Pind on kuiv, peaaegu paljas või peente liibuvate kiududega ja võib vananedes lõheneda. Ta on hall kuni hallikasoliivne või tumedalt oliivpruun, keskelt tumedam ja serva suunas kahvatum.",
+      "hymenium": "Eoslehekesed on valkjad, tihedad ja jala juures väljalõigatud, sagedaste lühemate eoslehekestega. Vananedes või muljumisel võivad nad omandada kollaka või punaka varjundi.",
+      "stipe": "Jalg on 5 kuni 10 cm kõrge ja 1 kuni 2 cm paks. Ta on valkjas kuni hallikas, enam-vähem ühetasane, sile või peente hallikate kiudude või pisikeste soomustega, ilma rõngata. Alus võib olla roosakas kuni oranžpunane.",
+      "flesh": "Viljaliha on valge ja kindel. Jala alusel muutub ta roosakaks kuni lõheoranžiks. Eoslehekesi purustades lõhnab ta seebi järele; maitse on seeneline või ebameeldiv.",
+      "sporePrint": "Eospulber on valge. Eosed on ellipsoidsed, siledad, 5–7 × 3,5–4 µm ja inamüloidsed.",
+      "habitat": "Ta kasvab maapinnal leht- ja okasmetsades, sealhulgas pöögi-, tamme- ja männikutes. Viljakehad ilmuvad juunist oktoobrini Suurbritannias ja Iirimaal ning Lõuna-Euroopas hiljem.",
+      "uses": "Ta on mittesöödav ja võib mõnel inimesel põhjustada kõhuvaevusi. Seebilõhn ja -maitse teevad temast igal juhul halva söögiseene.",
+      "confusion": "Teda võib segi ajada liigiga Tricholoma portentosum, millel on kiltkivihall kübar tumedamate radiaalsete kiudude ja kollaka varjundiga, nõrgalt jahune lõhn ja mis on hea söögiseen ainult ettevaatlikult. Tricholoma terreum on mürgine; ta on väiksem, kuiva, viltja kuni peenelt soomuselise, ühtlaselt hiirhalli kübaraga ja ilma seebilõhnata. Tricholoma pardinum on mürgine, tal on kahvatum kübar jämedate tumedate soomustega ja jässakam kasv. Tricholoma equestre on mürgine ja tal on kollane kübar pruunoliivse keskmega.",
+      "notes": "Kübara värvus on väga muutlik, kahvatuhallist tumedalt oliivpruunini. Selle nime all kirja pandud Põhja-Ameerika leiud ei pruugi olla sama liik kui Euroopa oma.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Seepheinik"
+    },
+    "fa": {
+      "description": "قارچی اکتومیکوریزایی جنگلی در جنگل‌های پهن‌برگ و سوزنی‌برگ است. کلاهک بسیار متغیر است، معمولاً خاکستری تا خاکستری زیتونی یا قهوه‌ای زیتونی تیره، در مرکز تیره‌تر و به سوی حاشیه رنگ‌پریده‌تر. مطمئن‌ترین راه شناسایی آن بوی صابون هنگام له کردن تیغه‌ها و گوشتی است که در پایه ساقه به صورتی تا نارنجیِ سالمونی درمی‌آید.",
+      "cap": "کلاهک ۵ تا ۱۰ سانتی‌متر قطر دارد. نخست محدب است و سپس به طور گسترده محدب تا تقریباً تخت می‌شود، اغلب با برآمدگی مرکزی کوتاه. سطح آن خشک، تقریباً بی‌کرک یا با تارهای ظریف خوابیده است و با افزایش سن ممکن است ترک بردارد. خاکستری تا خاکستری زیتونی یا قهوه‌ای زیتونی تیره است، در مرکز تیره‌تر و به سوی حاشیه رنگ‌پریده‌تر.",
+      "hymenium": "تیغه‌ها مایل به سفید، متراکم و در محل ساقه فرورفته‌اند و تیغه‌های کوتاه فراوان دارند. با افزایش سن یا پس از کوفتگی ممکن است ته رنگ زرد یا سرخ بگیرند.",
+      "stipe": "ساقه ۵ تا ۱۰ سانتی‌متر بلندا و ۱ تا ۲ سانتی‌متر قطر دارد. مایل به سفید تا خاکستری، کم‌وبیش استوانه‌ای، صاف یا با تارهای ظریف خاکستری یا پولک‌های ریز است و حلقه ندارد. پایه ممکن است به صورتی تا سرخ نارنجی رنگ بگیرد.",
+      "flesh": "گوشت سفید و محکم است. در پایه ساقه به صورتی تا نارنجیِ سالمونی درمی‌آید. هنگام له کردن تیغه‌ها بوی صابون می‌دهد؛ مزه قارچی یا ناخوشایند است.",
+      "sporePrint": "نقش هاگ سفید است. هاگ‌ها بیضوی، صاف، ۵–۷ × ۳٫۵–۴ میکرومتر و ناآمیلوییدی هستند.",
+      "habitat": "روی زمین در جنگل‌های پهن‌برگ و سوزنی‌برگ می‌روید، از جمله جنگل‌های راش، بلوط و کاج. از ژوئن تا اکتبر در بریتانیا و ایرلند میوه می‌دهد و در جنوب اروپا دیرتر.",
+      "uses": "خوراکی نیست و در برخی افراد ممکن است ناراحتی معده ایجاد کند. بوی صابون و مزه آن در هر حال آن را قارچ خوراکی بدی می‌سازد.",
+      "confusion": "ممکن است با Tricholoma portentosum اشتباه شود که کلاهکی به رنگ خاکستریِ لوحی با تارهای شعاعی تیره‌تر و ته رنگ زرد، بوی ضعیف آردی دارد و تنها با احتیاط قارچ خوراکی خوبی است. Tricholoma terreum سمی است؛ کوچک‌تر است، با کلاهکی خشک، نمدی تا ریزپولک، یکنواخت خاکستری موشی و بدون بوی صابون. Tricholoma pardinum سمی است، کلاهکی رنگ‌پریده‌تر با پولک‌های تیره درشت و قامتی تنومندتر دارد. Tricholoma equestre سمی است و کلاهکی زرد با مرکز قهوه‌ای زیتونی دارد.",
+      "notes": "رنگ کلاهک بسیار متغیر است، از خاکستری رنگ‌پریده تا قهوه‌ای زیتونی تیره. یافته‌های آمریکای شمالی زیر این نام لزوماً همان گونه اروپایی نیستند.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1473080"
+      ],
+      "label": "قارچ صابونی"
+    },
+    "fi": {
+      "description": "Ektomykorritsainen metsäsieni lehti- ja havumetsissä. Lakki on hyvin vaihteleva, yleensä harmaa tai harmaanoliivinen taikka tummanoliivinruskea, keskeltä tummempi ja reunaa kohti vaaleampi. Sen tunnistaa varmimmin saippuaisesta hajusta, kun heltat murskataan, sekä malosta, joka jalan tyvessä muuttuu vaaleanpunaiseksi tai lohenoranssiksi.",
+      "cap": "Lakki on 5–10 cm leveä. Se on aluksi kupera ja myöhemmin laajasti kupera tai lähes litteä, usein matalan keskikohouman kera. Pinta on kuiva, lähes paljas tai hienojen myötäisten säikeiden peittämä ja voi vanhetessa halkeilla. Se on harmaa tai harmaanoliivinen taikka tummanoliivinruskea, keskeltä tummempi ja reunaa kohti vaaleampi.",
+      "hymenium": "Heltat ovat valkeahkot, tiheät ja koverat jalan kohdalta, ja lyhyitä helttoja on usein. Vanhetessa tai mustelmina ne voivat saada kellertävän tai punertavan sävyn.",
+      "stipe": "Jalka on 5–10 cm korkea ja 1–2 cm paksu. Se on valkeahko tai harmahtava, jokseenkin tasapaksu, sileä tai hienojen harmahtavien säikeiden tai pienten suomujen peittämä, eikä siinä ole rengasta. Tyvi voi olla vaaleanpunertava tai oranssinpunainen.",
+      "flesh": "Malo on valkoinen ja kiinteä. Jalan tyvessä se muuttuu vaaleanpunaiseksi tai lohenoranssiksi. Helttoja murskattaessa se tuoksuu saippualta; maku on sienimäinen tai epämiellyttävä.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat ellipsoidiset, sileät, 5–7 × 3,5–4 µm ja inamyloidiset.",
+      "habitat": "Se kasvaa maassa lehti- ja havumetsissä, muun muassa pyökki-, tammi- ja mäntymetsissä. Se itiöemii kesäkuusta lokakuuhun Britanniassa ja Irlannissa ja Etelä-Euroopassa myöhemmin.",
+      "uses": "Se on ruokakelvoton ja voi aiheuttaa joillekin ihmisille vatsavaivoja. Saippuainen haju ja maku tekevät siitä joka tapauksessa huonon ruokasienen.",
+      "confusion": "Sen voi sekoittaa lajiin Tricholoma portentosum, jolla on liuskekivenharmaa, tummempien säteittäissäikeiden ja keltaisten sävyjen kirjaama lakki, heikosti jauhoinen haju, ja joka on hyvä ruokasieni vain varoen. Tricholoma terreum on myrkyllinen; se on pienempi, kuivalla, huopaisella tai hienosuomuisen tasaisen hiirenharmaalla lakilla, ilman saippuaisaa hajua. Tricholoma pardinum on myrkyllinen, ja sillä on vaaleampi lakki, karkeat tummat suomut ja tanakampi kasvutapa. Tricholoma equestre on myrkyllinen, ja sillä on keltainen lakki, jonka keskus on ruskeanoliivinen.",
+      "notes": "Lakin väri on hyvin vaihteleva, vaaleanharmaasta tummanoliivinruskeaan. Tämän nimen alla olevat pohjoisamerikkalaiset löydöt eivät välttämättä ole samaa lajia kuin eurooppalainen.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "suopavalmuska"
+    },
+    "fr": {
+      "description": "Un champignon ectomycorhizien des forêts de feuillus et de conifères. Le chapeau est très variable, habituellement gris à gris-olive ou brun olive foncé, plus sombre au centre et plus pâle vers la marge. On le reconnaît le plus sûrement à une odeur de savon lorsque les lames sont écrasées, et à une chair qui devient rosâtre à orangé saumoné dans la base du pied.",
+      "cap": "Le chapeau mesure 5 à 10 cm de diamètre. D’abord convexe, il devient largement convexe à presque plat, souvent avec une faible bosse centrale. La surface est sèche, presque glabre ou parsemée de fines fibres apprimées, et peut se fendre avec l’âge. Il est gris à gris-olive ou brun olive foncé, plus sombre au centre et plus pâle vers la marge.",
+      "hymenium": "Les lames sont blanchâtres, serrées et échancrées au pied, avec de fréquentes lames courtes. Avec l’âge ou après un choc, elles peuvent prendre une teinte jaunâtre ou rougeâtre.",
+      "stipe": "Le pied mesure 5 à 10 cm de haut et 1 à 2 cm d’épaisseur. Il est blanchâtre à grisâtre, plus ou moins cylindrique, lisse ou pourvu de fines fibres grisâtres ou de toutes petites écailles, et il est dépourvu d’anneau. La base peut être teintée de rose à rouge orangé.",
+      "flesh": "La chair est blanche et ferme. Dans la base du pied, elle devient rosâtre à orangé saumoné. Quand on écrase les lames, elle sent le savon ; la saveur est fongique ou désagréable.",
+      "sporePrint": "La sporée est blanche. Les spores sont ellipsoïdes, lisses, 5–7 × 3,5–4 µm, et inamyloïdes.",
+      "habitat": "Il pousse sur le sol dans les forêts de feuillus et de conifères, y compris les hêtraies, les chênaies et les pinèdes. Il fructifie de juin à octobre en Grande-Bretagne et en Irlande, et plus tard dans le sud de l’Europe.",
+      "uses": "Il est immangeable et peut provoquer des troubles d’estomac chez certaines personnes. L’odeur et la saveur de savon en font de toute façon un mauvais comestible.",
+      "confusion": "On peut le confondre avec Tricholoma portentosum, qui a un chapeau gris ardoise strié de fibrilles radiales plus sombres et de teintes jaunes, une odeur faiblement farineuse, et n’est un bon comestible qu’avec prudence. Tricholoma terreum est toxique ; il est plus petit, avec un chapeau sec, feutré à finement squamuleux, uniformément gris souris, et sans odeur de savon. Tricholoma pardinum est toxique, a un chapeau plus pâle à grosses écailles sombres et une stature plus trapue. Tricholoma equestre est toxique et a un chapeau jaune à centre brun-olive.",
+      "notes": "La couleur du chapeau est très variable, du gris pâle au brun olive foncé. Les récoltes nord-américaines sous ce nom ne sont pas nécessairement la même espèce que l’espèce européenne.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Tricholome à odeur de savon"
+    },
+    "he": {
+      "description": "פטריית יער אקטומיקוריזית של יערות עלים רחבים ומחטניים. הכובע משתנה מאוד, בדרך כלל אפור עד אפור-זיתי או חום זיתי כהה, כהה יותר במרכז ובהיר יותר לכיוון השוליים. מזהים אותה בביטחון רב ביותר לפי ריח סבון כשכותשים את הדפים, ולפי בשר שהופך ורדרד עד כתום-סלמון בבסיס הגבעול.",
+      "cap": "הכובע הוא 5 עד 10 ס\"מ בקוטר. תחילה הוא קמור, ואחר כך קמור באופן רחב עד כמעט שטוח, לעיתים קרובות עם בליטה מרכזית נמוכה. המשטח יבש, כמעט קרח או עם סיבים דקים צמודים, ועלול להיסדק עם הגיל. הוא אפור עד אפור-זיתי או חום זיתי כהה, כהה יותר במרכז ובהיר יותר לכיוון השוליים.",
+      "hymenium": "הדפים לבנבנים, צפופים ומפורצים ליד הגבעול, עם דפים קצרים תכופים. עם הגיל או לאחר פציעה הם עשויים לקבל גוון צהבהב או אדמדם.",
+      "stipe": "הגבעול גובהו 5 עד 10 ס\"מ ועוביו 1 עד 2 ס\"מ. הוא לבנבן עד אפרפר, פחות או יותר גלילי, חלק או עם סיבים אפרפרים דקים או קשקשים זעירים, וללא טבעת. הבסיס עשוי להיסמק בורוד עד אדום-כתום.",
+      "flesh": "הבשר לבן ומוצק. בבסיס הגבעול הוא הופך ורדרד עד כתום-סלמון. כשכותשים את הדפים הוא מריח סבון; הטעם פטרייתי או לא נעים.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים אליפסואידיים, חלקים, 5–7 × 3.5–4 µm, ואינם עמילואידיים.",
+      "habitat": "היא גדלה על הקרקע ביערות עלים רחבים ומחטניים, כולל יערות אשור, אלון ואורן. היא מניבה מיוני עד אוקטובר בבריטניה ובאירלנד, ומאוחר יותר בדרום אירופה.",
+      "uses": "היא אינה אכילה, ואצל אנשים מסוימים היא עלולה לגרום לבעיות קיבה. ריח הסבון והטעם הופכים אותה בכל מקרה לפטרייה אכילה גרועה.",
+      "confusion": "אפשר לבלבל אותה עם Tricholoma portentosum, שלה כובע אפור-לוח עם סיבים חישוריים כהים יותר וגוונים צהובים, ריח קמחי חלש, והיא פטרייה אכילה טובה רק בזהירות. Tricholoma terreum רעילה; היא קטנה יותר, עם כובע יבש, לבד עד מכוסה קשקשים דקים, אפור-עכבר אחיד, וללא ריח סבון. Tricholoma pardinum רעילה, לה כובע חיוור יותר עם קשקשים כהים גסים וגוף גוץ יותר. Tricholoma equestre רעילה ולה כובע צהוב עם מרכז חום-זיתי.",
+      "notes": "צבע הכובע משתנה מאוד, מאפור חיוור עד חום זיתי כהה. ממצאים צפון-אמריקאיים בשם זה אינם בהכרח אותו מין כמו המין האירופי.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "ישעורית סבונית"
+    },
+    "hi": {
+      "description": "चौड़ी पत्ती वाले और शंकुधारी वनों का एक एक्टोमाइकोराइज़ल वन कवक। टोपी बहुत परिवर्तनशील होती है, आमतौर पर धूसर से धूसर-जैतूनी या गहरे जैतूनी-भूरे रंग की, केंद्र में अधिक गहरी और किनारे की ओर अधिक फीकी। गिल्स को कुचलने पर साबुन जैसी गंध और तने के आधार में गुलाबी से साल्मन-नारंगी हो जाने वाला गूदा इसे सबसे विश्वसनीय रूप से पहचानने देते हैं।",
+      "cap": "टोपी 5 से 10 सेमी चौड़ी होती है। पहले यह उत्तल होती है और बाद में चौड़ी उत्तल से लगभग चपटी हो जाती है, अक्सर एक नीची केंद्रीय उभार के साथ। सतह सूखी, लगभग नग्न या महीन चिपकी रेशों वाली होती है और उम्र के साथ फट सकती है। यह धूसर से धूसर-जैतूनी या गहरे जैतूनी-भूरे रंग की होती है, केंद्र में अधिक गहरी और किनारे की ओर अधिक फीकी।",
+      "hymenium": "गिल्स सफेदी लिए, घनी और तने पर खाँचेदार होती हैं, तथा छोटी गिल्स अक्सर होती हैं। उम्र के साथ या चोट लगने पर वे पीला या लाल आभा ले सकती हैं।",
+      "stipe": "तना 5 से 10 सेमी ऊँचा और 1 से 2 सेमी मोटा होता है। यह सफेदी लिए से धूसर, लगभग बेलनाकार, चिकना या महीन धूसर रेशों या छोटे शल्कों वाला होता है और इसमें वलय नहीं होता। आधार गुलाबी से नारंगी-लाल हो सकता है।",
+      "flesh": "गूदा सफेद और ठोस होता है। तने के आधार में यह गुलाबी से साल्मन-नारंगी हो जाता है। गिल्स कुचलने पर साबुन जैसी गंध आती है; स्वाद कवकीय या अप्रिय होता है।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु दीर्घवृत्ताकार, चिकने, 5–7 × 3.5–4 µm और अनामाइलॉइड होते हैं।",
+      "habitat": "यह चौड़ी पत्ती वाले और शंकुधारी वनों में ज़मीन पर उगता है, जिनमें बीच, ओक और चीड़ के वन शामिल हैं। ब्रिटेन और आयरलैंड में जून से अक्तूबर तक फलता है, और दक्षिणी यूरोप में बाद में।",
+      "uses": "यह अखाद्य है और कुछ लोगों में पेट की तकलीफ पैदा कर सकता है। साबुन जैसी गंध और स्वाद इसे हर हाल में खराब खाद्य कवक बनाते हैं।",
+      "confusion": "इसे Tricholoma portentosum से भ्रमित किया जा सकता है, जिसकी टोपी स्लेट-धूसर होती है जिसमें गहरे अरीय रेशे और पीली छटाएँ होती हैं, हल्की मैली गंध होती है, और यह केवल सावधानी से अच्छा खाद्य कवक है। Tricholoma terreum विषैला है; यह छोटा होता है, सूखी, महसूसी से बारीक-शल्कीय, एकसमान मूषक-धूसर टोपी के साथ और बिना साबुन जैसी गंध के। Tricholoma pardinum विषैला है, इसकी टोपी अधिक फीकी होती है जिसमें मोटे गहरे शल्क होते हैं और कद अधिक ठिगना होता है। Tricholoma equestre विषैला है और इसकी टोपी पीली होती है जिसका केंद्र भूरा-जैतूनी होता है।",
+      "notes": "टोपी का रंग बहुत परिवर्तनशील होता है, फीके धूसर से गहरे जैतूनी-भूरे तक। इस नाम के अंतर्गत उत्तरी अमेरिकी संग्रह यूरोपीय प्रजाति से वही नहीं भी हो सकते।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Ektomikorizna šumska gljiva listopadnih i crnogoričnih šuma. Klobuk je vrlo promjenjiv, obično siv do sivo-maslinast ili tamnomaslinastosmeđ, u sredini tamniji i prema rubu bljeđi. Najpouzdanije se prepoznaje po sapunjavom mirisu kad se zdrobe listići i po mesu koje u dnu stručka poružini do lososasto narančastog.",
+      "cap": "Klobuk ima 5 do 10 cm u promjeru. Isprva je ispupčen, potom široko ispupčen do gotovo ravan, često s niskom središnjom grbicom. Površina je suha, gotovo gola ili s nježnim priljubljenim vlakancima i u starosti može pucati. Siv je do sivo-maslinast ili tamnomaslinastosmeđ, u sredini tamniji i prema rubu bljeđi.",
+      "hymenium": "Listići su bjelkasti, gusti i uz stručak izrezani, s čestim kraćim listićima. Starenjem ili nakon oštećenja mogu poprimiti žućkastu ili crvenkastu nijansu.",
+      "stipe": "Stručak je visok 5 do 10 cm i debeo 1 do 2 cm. Bjelkast je do sivkast, više-manje valjkast, gladak ili s nježnim sivkastim vlakancima ili sitnim ljuskama, bez prstena. Dno može biti ružičasto do narančastocrveno.",
+      "flesh": "Meso je bijelo i čvrsto. U dnu stručka poružini do lososasto narančastog. Kad se zdrobe listići, miriše na sapun; okus je gljivlji ili neugodan.",
+      "sporePrint": "Otisak spora je bijel. Spore su elipsoidne, glatke, 5–7 × 3,5–4 µm i inamiloidne.",
+      "habitat": "Raste na tlu u listopadnim i crnogoričnim šumama, uključujući bukove, hrastove i borove sastojine. Plodna tijela se pojavljuju od lipnja do listopada u Britaniji i Irskoj, a u južnoj Europi kasnije.",
+      "uses": "Nejestiva je i kod nekih ljudi može izazvati želučane smetnje. Sapunjav miris i okus je u svakom slučaju čine lošom jestivom gljivom.",
+      "confusion": "Može se zamijeniti s Tricholoma portentosum, koja ima škriljasto siv klobuk s tamnijim radijalnim vlakancima i žutom nijansom, slabo brašnast miris i dobra je jestiva gljiva samo uz oprez. Tricholoma terreum je otrovna; manja je, sa suhim, filcastim do fino ljuskanim, ravnomjerno mišje sivim klobukom i bez sapunjavog mirisa. Tricholoma pardinum je otrovna, ima bljeđi klobuk s grubim tamnim ljuskama i zdepastiji habitus. Tricholoma equestre je otrovna i ima žut klobuk sa smeđemaslinastom sredinom.",
+      "notes": "Boja klobuka je vrlo promjenjiva, od blijedosive do tamnomaslinastosmeđe. Sjevernoamerički nalazi pod ovim imenom ne moraju biti ista vrsta kao europska.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Ektomikorrhizás erdei gomba lombos- és fenyőerdőkben. A kalap nagyon változékony, általában szürke vagy szürkés olív, illetve sötét olívbarna, középen sötétebb és a szél felé halványabb. Legbiztosabban a lemezek összenyomásakor jelentkező szappanos szagról és a tönk tövében rózsaszínesre vagy lazacnarancsra színeződő húsról ismerhető fel.",
+      "cap": "A kalap 5–10 cm átmérőjű. Először domború, később szélesen domború vagy csaknem lapos, gyakran alacsony középső púppal. A felszín száraz, csaknem kopasz vagy finom, simuló szálakkal, és idősen berepedezhet. Szürke vagy szürkés olív, illetve sötét olívbarna, középen sötétebb és a szél felé halványabb.",
+      "hymenium": "A lemezek fehéres színűek, sűrűek és a tönknél kikanyarítottak, gyakori rövidebb lemezekkel. Idősen vagy nyomásra sárgás vagy vöröses árnyalatot kaphatnak.",
+      "stipe": "A tönk 5–10 cm magas és 1–2 cm vastag. Fehéres vagy szürkés, többé-kevésbé egyenletes, sima vagy finom szürkés szálakkal vagy apró pikkelyekkel, gallér nélkül. A töve rózsaszínesre vagy narancsvörösre színeződhet.",
+      "flesh": "A hús fehér és tömör. A tönk tövében rózsaszínesre vagy lazacnarancsra színeződik. A lemezek összenyomásakor szappanszagú; az íze gombás vagy kellemetlen.",
+      "sporePrint": "A spórapor fehér. A spórák ellipszoidok, simák, 5–7 × 3,5–4 µm méretűek és inamiloidok.",
+      "habitat": "A talajon nő lombos- és fenyőerdőkben, többek között bükkösökben, tölgyesekben és fenyvesekben. Nagy-Britanniában és Írországban júniustól októberig hoz termőtestet, Dél-Európában később.",
+      "uses": "Étkezésre alkalmatlan, és egyes embereknél gyomorpanaszokat okozhat. A szappanos szag és íz mindenképpen rossz evőgombává teszi.",
+      "confusion": "Összetéveszthető a Tricholoma portentosum fajjal, amelynek palaszürke kalapját sötétebb sugárirányú szálak és sárgás árnyalatok tarkítják, gyengén lisztes a szaga, és csak óvatosan jó evőgomba. A Tricholoma terreum mérgező; kisebb, száraz, nemezes vagy finoman pikkelyes, egyenletesen egérszürke kalapú, szappanos szag nélkül. A Tricholoma pardinum mérgező, halványabb kalapú, durva sötét pikkelyekkel és zömökebb termettel. A Tricholoma equestre mérgező, és sárga kalapja barna-olív közepű.",
+      "notes": "A kalap színe nagyon változékony, halványszürkétől sötét olívbarnáig. Az e néven szereplő észak-amerikai gyűjtések nem feltétlenül ugyanaz a faj, mint az európai.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Szappanszagú pereszke"
+    },
+    "id": {
+      "description": "Jamur ektomikoriza hutan di hutan berdaun lebar dan hutan konifer. Tudung sangat bervariasi, biasanya abu-abu hingga abu-abu zaitun atau cokelat zaitun gelap, lebih gelap di tengah dan lebih pucat ke arah tepi. Paling andal dikenali dari bau sabun ketika lamela diremas, dan dari daging yang menjadi merah muda hingga oranye salmon pada pangkal batang.",
+      "cap": "Tudung berdiameter 5 hingga 10 cm. Mula-mula cembung, kemudian menjadi lebar cembung hingga hampir datar, sering dengan tonjolan tengah yang rendah. Permukaan kering, hampir gundul atau berhelai halus merapat, dan dapat retak ketika tua. Warnanya abu-abu hingga abu-abu zaitun atau cokelat zaitun gelap, lebih gelap di tengah dan lebih pucat ke arah tepi.",
+      "hymenium": "Lamela keputihan, rapat, dan berlekuk pada batang, dengan lamela pendek yang sering. Seiring usia atau setelah memar, lamela dapat memperoleh warna kekuningan atau kemerahan.",
+      "stipe": "Batang tinggi 5 hingga 10 cm dan tebal 1 hingga 2 cm. Berwarna keputihan hingga keabu-abuan, kurang lebih silindris, licin atau berhelai keabu-abuan halus atau sisik sangat kecil, dan tidak bercincin. Pangkalnya dapat tersipu merah muda hingga merah oranye.",
+      "flesh": "Daging putih dan padat. Pada pangkal batang menjadi merah muda hingga oranye salmon. Ketika lamela diremas, baunya seperti sabun; rasanya seperti jamur atau tidak enak.",
+      "sporePrint": "Cetakan spora berwarna putih. Spora elipsoidal, licin, 5–7 × 3,5–4 µm, dan inamiloid.",
+      "habitat": "Tumbuh di tanah di hutan berdaun lebar dan hutan konifer, termasuk hutan beech, ek, dan pinus. Berbuah dari Juni hingga Oktober di Britania Raya dan Irlandia, dan lebih kemudian di Eropa selatan.",
+      "uses": "Tidak dapat dimakan dan pada sebagian orang dapat menimbulkan gangguan perut. Bau dan rasa sabun menjadikannya jamur pangan yang buruk bagaimanapun juga.",
+      "confusion": "Dapat dikelirukan dengan Tricholoma portentosum, yang memiliki tudung abu-abu batu tulis dengan serat radial lebih gelap dan warna kuning, bau tepung yang lemah, dan hanya dengan hati-hati merupakan jamur pangan yang baik. Tricholoma terreum beracun; lebih kecil, dengan tudung kering, berbulu felt hingga bersisik halus, abu-abu tikus merata, dan tanpa bau sabun. Tricholoma pardinum beracun, memiliki tudung lebih pucat dengan sisik gelap kasar dan postur lebih kekar. Tricholoma equestre beracun dan memiliki tudung kuning dengan pusat cokelat-zaitun.",
+      "notes": "Warna tudung sangat bervariasi, dari abu-abu pucat hingga cokelat zaitun gelap. Temuan Amerika Utara dengan nama ini belum tentu spesies yang sama dengan yang Eropa.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo ectomicorrizico dei boschi di latifoglie e di conifere. Il cappello è molto variabile, di solito grigio fino a grigio-olivaceo o bruno olivaceo scuro, più scuro al centro e più chiaro verso il margine. Si riconosce con maggiore sicurezza da un odore di sapone quando le lamelle vengono schiacciate, e da una carne che diventa rosata fino ad arancio salmone alla base del gambo.",
+      "cap": "Il cappello misura da 5 a 10 cm di diametro. All’inizio è convesso e diventa ampiamente convesso fino a quasi piano, spesso con un basso umbone centrale. La superficie è secca, quasi glabra o con fini fibre appressate, e può fessurarsi con l’età. È grigio fino a grigio-olivaceo o bruno olivaceo scuro, più scuro al centro e più chiaro verso il margine.",
+      "hymenium": "Le lamelle sono biancastre, fitte e sinuate al gambo, con frequenti lamelle corte. Con l’età o dopo uno schiacciamento possono assumere una tinta giallastra o rossastra.",
+      "stipe": "Il gambo è alto da 5 a 10 cm e spesso da 1 a 2 cm. È biancastro fino a grigiastro, più o meno cilindrico, liscio o con fini fibre grigiastre o minuscole squame, e non ha anello. La base può essere sfumata di rosa fino a rosso-arancio.",
+      "flesh": "La carne è bianca e soda. Alla base del gambo diventa rosata fino ad arancio salmone. Quando si schiacciano le lamelle odora di sapone; il sapore è fungino o sgradevole.",
+      "sporePrint": "La sporata è bianca. Le spore sono ellissoidali, lisce, 5–7 × 3,5–4 µm, e inamiloidi.",
+      "habitat": "Cresce sul terreno nei boschi di latifoglie e di conifere, comprese faggete, quercete e pinete. Fruttifica da giugno a ottobre in Gran Bretagna e in Irlanda, e più tardi nell’Europa meridionale.",
+      "uses": "È non commestibile e in alcune persone può provocare disturbi di stomaco. L’odore e il sapore di sapone ne fanno comunque un cattivo commestibile.",
+      "confusion": "Si può confondere con Tricholoma portentosum, che ha un cappello grigio ardesia striato di fibrille radiali più scure e di tinte gialle, un odore debolmente farinoso, ed è un buon commestibile solo con cautela. Tricholoma terreum è velenoso; è più piccolo, con un cappello asciutto, feltrato fino a finemente squamuloso, uniformemente grigio topo, e senza odore di sapone. Tricholoma pardinum è velenoso, ha un cappello più chiaro con squame scure grosse e una statura più tozza. Tricholoma equestre è velenoso e ha un cappello giallo con il centro bruno-olivaceo.",
+      "notes": "Il colore del cappello è molto variabile, dal grigio pallido al bruno olivaceo scuro. I reperti nordamericani sotto questo nome possono non essere la stessa specie di quella europea.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "広葉樹林および針葉樹林に生じる外生菌根性の森林性きのこである。傘はきわめて変異が大きく、ふつう灰色から灰オリーブ色、または暗いオリーブ褐色で、中央がより濃く縁に向かって淡い。ひだを押しつぶしたときの石鹸臭と、柄の基部で桃色からサーモンオレンジ色に変わる肉質とで、もっとも確実に識別できる。",
+      "cap": "傘の径は5から10 cm。初めは凸形で、のちに広く凸形からほぼ平らになり、しばしば低い中央の盛り上がりを残す。表面は乾燥し、ほぼ無毛か細い伏した繊維があり、古い個体ではひび割れることがある。色は灰色から灰オリーブ色、または暗いオリーブ褐色で、中央がより濃く縁に向かって淡い。",
+      "hymenium": "ひだは白みを帯び、密で、柄のところで湾生し、短いひだが多い。老成や打撲によって黄みまたは赤みを帯びることがある。",
+      "stipe": "柄は高さ5から10 cm、太さ1から2 cm。白みを帯びた色から灰色みを帯び、ほぼ上下同大、平滑、または細い灰色の繊維やごく小さな鱗片があり、つばはない。基部は桃色から橙赤色を帯びることがある。",
+      "flesh": "肉は白くて堅い。柄の基部では桃色からサーモンオレンジ色に変わる。ひだを押しつぶすと石鹸臭がし、味はきのこらしいか、または不快である。",
+      "sporePrint": "胞子紋は白色。胞子は楕円形、平滑、5–7 × 3.5–4 µmで、非アミロイド性である。",
+      "habitat": "広葉樹林および針葉樹林の地上に生じ、ブナ林、ナラ林、マツ林を含む。イギリスおよびアイルランドでは6月から10月に発生し、南ヨーロッパではより遅い。",
+      "uses": "食用には適さず、人によっては胃の不調を起こすことがある。石鹸のような匂いと味は、いずれにせよ食用きのことしては劣る。",
+      "confusion": "Tricholoma portentosum と混同することがある。こちらはより濃い放射状の繊維と黄色みを帯びたスレート灰色の傘、弱い粉状の匂いをもち、注意して扱う場合にのみ良い食用きのこである。Tricholoma terreum は有毒で、より小さく、乾燥したフェルト状から細かい鱗片状の一様なネズミ灰色の傘をもち、石鹸臭がない。Tricholoma pardinum は有毒で、粗い暗い鱗片のあるより淡い傘とずんぐりした体つきをもつ。Tricholoma equestre は有毒で、中央が褐オリーブ色の黄色い傘をもつ。",
+      "notes": "傘の色はきわめて変異が大きく、淡い灰色から暗いオリーブ褐色まで幅がある。この名のもとでの北米産の採集品は、ヨーロッパの種と同じとは限らない。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "ミネシメジ"
+    },
+    "ko": {
+      "description": "활엽수림과 침엽수림의 외생균근성 산림 버섯이다. 갓은 매우 변이하여, 보통 회색에서 회올리브색 또는 어두운 올리브갈색이며, 가운데가 더 어둡고 가장자리로 갈수록 더 옅다. 주름살을 으깼을 때의 비누 냄새와, 대 밑동에서 분홍빛에서 연어 주황색으로 변하는 살로 가장 확실하게 알아볼 수 있다.",
+      "cap": "갓은 지름 5에서 10 cm이다. 처음에는 볼록하다가 나중에 넓게 볼록하거나 거의 평평해지며, 종종 낮은 가운데 돌기가 있다. 표면은 마르고, 거의 밋밋하거나 가늘게 누운 섬유가 있으며, 늙으면 갈라질 수 있다. 색깔은 회색에서 회올리브색 또는 어두운 올리브갈색이며, 가운데가 더 어둡고 가장자리로 갈수록 더 옅다.",
+      "hymenium": "주름살은 희끄무레하고 촘촘하며 대 쪽에서 홈이 파이고, 짧은 주름살이 흔하다. 나이가 들거나 상처를 입으면 노르스름하거나 불그스름한 빛을 띨 수 있다.",
+      "stipe": "대는 높이 5에서 10 cm, 굵기 1에서 2 cm이다. 희끄무레하거나 회빛이며, 거의 원기둥형이고, 매끈하거나 가는 회빛 섬유 또는 아주 작은 비늘이 있으며 턱받이는 없다. 밑동은 분홍빛에서 주황빨강으로 물들 수 있다.",
+      "flesh": "살은 하얗고 단단하다. 대 밑동에서는 분홍빛에서 연어 주황색으로 변한다. 주름살을 으깨면 비누 냄새가 나며, 맛은 버섯 같거나 불쾌하다.",
+      "sporePrint": "포자무늬는 하얗다. 포자는 타원형이고 매끈하며, 5–7 × 3.5–4 µm이고 비아밀로이드이다.",
+      "habitat": "활엽수림과 침엽수림의 땅에서 자라며, 너도밤나무, 참나무, 소나무 숲을 포함한다. 영국과 아일랜드에서는 6월부터 10월까지 발생하고, 남유럽에서는 더 늦다.",
+      "uses": "식용할 수 없으며, 어떤 사람에게는 위 통증을 일으킬 수 있다. 비누 같은 냄새와 맛은 어쨌든 좋지 않은 식용 버섯으로 만든다.",
+      "confusion": "Tricholoma portentosum 과 혼동할 수 있는데, 이쪽은 더 어두운 방사 섬유와 노란 빛깔이 있는 슬레이트 회색 갓, 약한 밀가루 냄새가 있으며, 조심할 때에만 좋은 식용 버섯이다. Tricholoma terreum 은 독성이 있고, 더 작으며, 마르고 펠트 같거나 잘게 비늘진 고른 쥐회색 갓이 있고 비누 냄새가 없다. Tricholoma pardinum 은 독성이 있고, 거친 어두운 비늘이 있는 더 옅은 갓과 더 땅딸막한 자태를 지닌다. Tricholoma equestre 은 독성이 있고, 가운데가 갈색 올리브색인 노란 갓을 지닌다.",
+      "notes": "갓 색깔은 매우 변이하여, 옅은 회색에서 어두운 올리브갈색까지이다. 이 이름 아래의 북아메리카 채집은 유럽 종과 같다고 할 수 없다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Ektomikorizinis miško grybas lapuočių ir spygliuočių miškuose. Kepurėlė labai kintama, paprastai pilka iki pilkai alyvinės arba tamsiai alyviškai rudos, centre tamsesnė ir link krašto šviesesnė. Patikimiausiai atpažįstama iš muilo kvapo sutraiškius lakštelius ir iš minkštimo, kuris kotelio pamate parausta iki lašišos oranžinės spalvos.",
+      "cap": "Kepurėlė yra 5–10 cm skersmens. Pirmiausia būna iškili, vėliau plačiai iškili iki beveik plokščios, dažnai su žema centrine gūbrele. Paviršius sausas, beveik plikas arba su smulkiais prigludusiais plaušeliais ir senstant gali trūkinėti. Ji pilka iki pilkai alyvinės arba tamsiai alyviškai rudos, centre tamsesnė ir link krašto šviesesnė.",
+      "hymenium": "Lakšteliai balsvi, tankūs ir prie kotelio išpjauti, su dažnais trumpesniais lakšteliais. Senstant ar po sužeidimo jie gali įgauti gelsvą arba rausvą atspalvį.",
+      "stipe": "Kotelis yra 5–10 cm aukščio ir 1–2 cm storio. Jis balsvas iki pilkšvas, daugiau ar mažiau lygus, lygus arba su smulkiais pilkšvais plaušeliais ar mažyčiais žvyneliais, be žiedo. Pamatas gali būti nudažytas rožine iki oranžiškai raudona spalva.",
+      "flesh": "Minkštimas baltas ir tvirtas. Kotelio pamate jis parausta iki lašišos oranžinės spalvos. Sutraiškius lakštelius kvepia muilu; skonis grybiškas arba nemalonus.",
+      "sporePrint": "Sporų milteliai balti. Sporos elipsoidinės, lygios, 5–7 × 3,5–4 µm ir inamiloidinės.",
+      "habitat": "Auga ant žemės lapuočių ir spygliuočių miškuose, įskaitant bukynus, ąžuolynus ir pušynus. Vaisiakūniai pasirodo nuo birželio iki spalio Didžiojoje Britanijoje ir Airijoje, o Pietų Europoje vėliau.",
+      "uses": "Jis nevalgomas ir kai kuriems žmonėms gali sukelti skrandžio sutrikimų. Muilo kvapas ir skonis vis tiek daro jį prastu valgomuoju grybu.",
+      "confusion": "Jį galima supainioti su Tricholoma portentosum, kurio kepurėlė skalūno pilkumo, su tamsesniais spinduliniais plaušeliais ir gelsvu atspalviu, silpnai miltinio kvapo, ir tik atsargiai yra geras valgomasis grybas. Tricholoma terreum yra nuodingas; jis mažesnis, su sausa, veltinine iki smulkiai žvynuota, tolygiai pelės pilkumo kepurėle ir be muilo kvapo. Tricholoma pardinum yra nuodingas, turi šviesesnę kepurėlę su stambiais tamsiais žvynais ir storesnį augimą. Tricholoma equestre yra nuodingas ir turi geltoną kepurėlę su rudai alyviniu centru.",
+      "notes": "Kepurėlės spalva labai kintama, nuo blyškiai pilkos iki tamsiai alyviškai rudos. Šiuo vardu pažymėti Šiaurės Amerikos radiniai nebūtinai yra ta pati rūšis kaip europinė.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080"
+      ],
+      "label": "Muilinis baltikas"
+    },
+    "lv": {
+      "description": "Ektomikorizs meža sēne lapkoku un skujkoku mežos. Cepurīte ir ļoti mainīga, parasti pelēka līdz pelēki olīvzaļai vai tumši olīvbrūnai, centrā tumšāka un uz malu gaišāka. Visdrošāk to pazīst pēc ziepju smaržas, saspiežot lapiņas, un pēc mīkstuma, kas kātiņa pamatnē kļūst sārts līdz laša oranžam.",
+      "cap": "Cepurīte ir 5 līdz 10 cm diametrā. Sākumā tā ir izliekta, vēlāk plaši izliekta līdz gandrīz plakana, bieži ar zemu viduspauguru. Virsma ir sausa, gandrīz kaila vai ar sīkām piegulošām šķiedrām un vecumā var plaisāt. Tā ir pelēka līdz pelēki olīvzaļai vai tumši olīvbrūnai, centrā tumšāka un uz malu gaišāka.",
+      "hymenium": "Lapiņas ir bālganas, biezas un pie kātiņa izgrieztas, ar biežām īsākām lapiņām. Novecojot vai pēc saspiešanas tās var iegūt iedzeltenu vai sārtu nokrāsu.",
+      "stipe": "Kātiņš ir 5 līdz 10 cm augsts un 1 līdz 2 cm resns. Tas ir bālgans līdz pelēcīgs, vairāk vai mazāk vienāds, gluds vai ar sīkām pelēcīgām šķiedrām vai sīkiem zvīņām, bez gredzena. Pamatne var būt iekrāsota sārta līdz oranžsarkana.",
+      "flesh": "Mīkstums ir balts un stingrs. Kātiņa pamatnē tas kļūst sārts līdz laša oranžam. Saspiežot lapiņas, smaržo pēc ziepēm; garša ir sēņaina vai nepatīkama.",
+      "sporePrint": "Sporu pulveris ir balts. Sporas ir elipsoidālas, gludas, 5–7 × 3,5–4 µm un inamiloidas.",
+      "habitat": "Tā aug uz zemes lapkoku un skujkoku mežos, tostarp dižskābaržu, ozolu un priežu mežos. Augļķermeņi parādās no jūnija līdz oktobrim Lielbritānijā un Īrijā, bet Dienvideiropā vēlāk.",
+      "uses": "Tā ir neēdama un dažiem cilvēkiem var izraisīt kuņģa traucējumus. Ziepju smarža un garša jebkurā gadījumā padara to par sliktu ēdamo sēni.",
+      "confusion": "To var sajaukt ar Tricholoma portentosum, kurai ir šīfera pelēka cepurīte ar tumšākām radiālām šķiedrām un dzelteniem toņiem, vāji miltains aromāts, un tā ir laba ēdamā sēne tikai uzmanīgi. Tricholoma terreum ir indīga; tā ir mazāka, ar sausu, filcainu līdz sīki zvīņainu, vienmērīgi pelēkpelēku cepurīti un bez ziepju smaržas. Tricholoma pardinum ir indīga, tai ir gaišāka cepurīte ar rupjām tumšām zvīņām un resnāks augums. Tricholoma equestre ir indīga un tai ir dzeltena cepurīte ar brūni olīvu centru.",
+      "notes": "Cepurītes krāsa ir ļoti mainīga, no gaiši pelēkas līdz tumši olīvbrūnai. Ziemeļamerikas atradumi ar šo nosaukumu nav noteikti tā pati suga kā Eiropas.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames"
+      ],
+      "label": "Ziepju pūkaine"
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende boszwam van loof- en naaldbossen. De hoed is zeer variabel, meestal grijs tot grijsolijf of donker olijfbruin, donkerder in het midden en bleker naar de rand. Hij is het betrouwbaarst te herkennen aan een zeepachtige geur wanneer de lamellen worden geplet, en aan vlees dat in de steelbasis roze tot zalmoranje verkleurt.",
+      "cap": "De hoed is 5 tot 10 cm breed. Hij is eerst gewelfd en wordt later breed gewelfd tot bijna vlak, vaak met een lage centrale bult. Het oppervlak is droog, bijna kaal of met fijne aanliggende vezels en kan bij oudere exemplaren scheuren. Hij is grijs tot grijsolijf of donker olijfbruin, donkerder in het midden en bleker naar de rand.",
+      "hymenium": "De lamellen zijn witachtig, dicht opeen en bij de steel uitgebocht, met frequente korte lamellen. Met de leeftijd of na kneuzing kunnen ze een gelige of roodachtige tint aannemen.",
+      "stipe": "De steel is 5 tot 10 cm hoog en 1 tot 2 cm dik. Hij is witachtig tot grijsachtig, min of meer cilindrisch, glad of met fijne grijsachtige vezels of minuscule schubjes, zonder ring. De basis kan roze tot oranje-rood aangelopen zijn.",
+      "flesh": "Het vlees is wit en stevig. In de steelbasis wordt het roze tot zalmoranje. Bij het pletten van de lamellen ruikt het naar zeep; de smaak is paddenstoelachtig of onaangenaam.",
+      "sporePrint": "De sporenafdruk is wit. De sporen zijn ellipsoïd, glad, 5–7 × 3,5–4 µm en inamyloïd.",
+      "habitat": "Hij groeit op de grond in loof- en naaldbossen, waaronder beuken-, eiken- en dennenbossen. Hij vrucht van juni tot oktober in Groot-Brittannië en Ierland, en later in Zuid-Europa.",
+      "uses": "Hij is oneetbaar en kan bij sommige mensen maagklachten veroorzaken. De zeepachtige geur en smaak maken hem in elk geval tot een slechte eetbare paddenstoel.",
+      "confusion": "Hij kan worden verward met Tricholoma portentosum, die een leigrijze hoed heeft met donkerdere radiale vezels en gele tinten, een zwak meelachtige geur, en alleen met voorzichtigheid een goede eetbare zwam is. Tricholoma terreum is giftig; hij is kleiner, met een droge, viltige tot fijn schubbige, gelijkmatig muisgrijze hoed en zonder zeepachtige geur. Tricholoma pardinum is giftig en heeft een blekere hoed met grove donkere schubben en een steviger postuur. Tricholoma equestre is giftig en heeft een gele hoed met een bruinolijf centrum.",
+      "notes": "De hoedkleur is zeer variabel, van bleekgrijs tot donker olijfbruin. Noord-Amerikaanse vondsten onder deze naam hoeven niet dezelfde soort te zijn als de Europese.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Zeepzwam"
+    },
+    "no": {
+      "description": "En ektomykorrhizadannende skogsopp i lauv- og barskog. Hatten er svært variabel, vanligvis grå til gråoliven eller mørk olivenbrun, mørkere i midten og blekere mot kanten. Den kjennes sikrest på en såpeaktig lukt når skivene knuses, og på kjøtt som i stilkbasis blir rosa til lakseoransje.",
+      "cap": "Hatten er 5 til 10 cm i diameter. Den er først hvelvet og blir senere bredt hvelvet til nesten flat, ofte med en lav midtknoll. Overflaten er tørr, nesten naken eller med fine tilliggende fibre og kan sprekke med alderen. Den er grå til gråoliven eller mørk olivenbrun, mørkere i midten og blekere mot kanten.",
+      "hymenium": "Skivene er hvitaktige, tette og innbuktede ved stilken, med hyppige korte skiver. Med alderen eller etter trykk kan de få et gulaktig eller rødlig skjær.",
+      "stipe": "Stilken er 5 til 10 cm høy og 1 til 2 cm tykk. Den er hvitaktig til gråaktig, mer eller mindre jevntykk, glatt eller med fine gråaktige fibre eller ørsmå skjell og uten ring. Basis kan være anløpt rosa til oransjerød.",
+      "flesh": "Kjøttet er hvitt og fast. I stilkbasis blir det rosa til lakseoransje. Når skivene knuses, lukter det såpe; smaken er soppaktig eller ubehagelig.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er ellipsoide, glatte, 5–7 × 3,5–4 µm og inamyloide.",
+      "habitat": "Den vokser på bakken i lauv- og barskog, blant annet bøk-, eik- og furuskog. Den frukter fra juni til oktober i Storbritannia og Irland og senere i Sør-Europa.",
+      "uses": "Den er uspiselig og kan hos noen mennesker gi mageplager. Den såpeaktige lukten og smaken gjør den i alle fall til en dårlig matsopp.",
+      "confusion": "Den kan forveksles med Tricholoma portentosum, som har en skifergrå hatt med mørkere radiale fibre og gule toner, en svakt melet lukt og bare med forsiktighet er en god matsopp. Tricholoma terreum er giftig; den er mindre, med en tørr, filtet til fint skjellete, jevnt musgrå hatt og uten såpeaktig lukt. Tricholoma pardinum er giftig og har en blekere hatt med grove mørke skjell og en kraftigere vekst. Tricholoma equestre er giftig og har en gul hatt med brunoliven midt.",
+      "notes": "Hattfargen er svært variabel, fra blekgrå til mørk olivenbrun. Nordamerikanske funn under dette navnet trenger ikke å være samme art som den europeiske.",
+      "names": [
+        "skjellet såpemusserong"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames"
+      ],
+      "label": "såpemusserong"
+    },
+    "pl": {
+      "description": "Ektomikoryzowy grzyb leśny lasów liściastych i iglastych. Kapelusz jest bardzo zmienny, zwykle szary do szarooliwkowego lub ciemnooliwkowobrązowego, ciemniejszy w środku i jaśniejszy ku brzegowi. Najpewniej rozpoznaje się go po zapachu mydła po zgnieceniu blaszek oraz po miąższu, który w podstawie trzonu różowieje do łososiowopomarańczowego.",
+      "cap": "Kapelusz ma 5 do 10 cm średnicy. Najpierw jest wypukły, później szeroko wypukły do niemal płaskiego, często z niskim garbkiem na środku. Powierzchnia jest sucha, niemal naga albo z delikatnymi przylegającymi włókienkami i u starszych owocników może pękać. Jest szary do szarooliwkowego lub ciemnooliwkowobrązowego, ciemniejszy w środku i jaśniejszy ku brzegowi.",
+      "hymenium": "Blaszki są białawawe, gęste i przy trzonie wykrojone, z częstymi krótszymi blaszkami. Z wiekiem lub po uszkodzeniu mogą nabierać żółtawego albo czerwonawego odcienia.",
+      "stipe": "Trzon ma 5 do 10 cm wysokości i 1 do 2 cm grubości. Jest białawy do szarawego, mniej więcej równy, gładki albo z delikatnymi szarawymi włókienkami lub drobnymi łuseczkami, bez pierścienia. Nasada może być zaróżowiona do pomarańczowoczerwonej.",
+      "flesh": "Miąższ jest biały i zwarty. W podstawie trzonu różowieje do łososiowopomarańczowego. Po zgnieceniu blaszek pachnie mydłem; smak jest grzybowy albo nieprzyjemny.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są elipsoidalne, gładkie, 5–7 × 3,5–4 µm i nieamyloidalne.",
+      "habitat": "Rośnie na ziemi w lasach liściastych i iglastych, w tym w buczynach, dąbrowach i borach sosnowych. Owocniki pojawiają się od czerwca do października w Wielkiej Brytanii i Irlandii, a w południowej Europie później.",
+      "uses": "Jest niejadalny i u niektórych osób może powodować dolegliwości żołądkowe. Zapach i smak mydła i tak czynią z niego słabego kandydata do jedzenia.",
+      "confusion": "Można go pomylić z Tricholoma portentosum, które ma łupkowoszary kapelusz z ciemniejszymi promienistymi włókienkami i żółtawym odcieniem, słabo mączny zapach i jest dobrym grzybem jadalnym tylko ostrożnie. Tricholoma terreum jest trujące; jest mniejsze, z suchym, filcowatym do drobno łuseczkowatego, jednolicie mysioszarym kapeluszem i bez zapachu mydła. Tricholoma pardinum jest trujące, ma jaśniejszy kapelusz z grubymi ciemnymi łuskami i krępszy pokrój. Tricholoma equestre jest trujące i ma żółty kapelusz z brązowooliwkowym środkiem.",
+      "notes": "Barwa kapelusza jest bardzo zmienna, od bladoszarej do ciemnooliwkowobrązowej. Zbiory północnoamerykańskie pod tą nazwą nie zawsze muszą być tym samym gatunkiem co europejski.",
+      "names": [
+        "Bedłka mydlana"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Gąska mydlana"
+    },
+    "pt": {
+      "description": "Um fungo ectomicorrízico de florestas de folhosas e de coníferas. O chapéu é muito variável, geralmente cinzento a cinzento-oliváceo ou pardo-oliváceo escuro, mais escuro no centro e mais pálido em direção à margem. Reconhece-se com mais segurança por um cheiro a sabão quando as lâminas são esmagadas e por uma carne que se torna rosada a laranja-salmão na base do pé.",
+      "cap": "O chapéu tem 5 a 10 cm de diâmetro. Começa convexo e torna-se amplamente convexo a quase plano, muitas vezes com um baixo saliência central. A superfície é seca, quase nua ou com fibras finas aplicadas, e pode fender-se com a idade. É cinzento a cinzento-oliváceo ou pardo-oliváceo escuro, mais escuro no centro e mais pálido em direção à margem.",
+      "hymenium": "As lâminas são esbranquiçadas, apertadas e recortadas no pé, com lâminas curtas frequentes. Com a idade ou após magoamento podem adquirir um tom amarelado ou avermelhado.",
+      "stipe": "O pé tem 5 a 10 cm de altura e 1 a 2 cm de espessura. É esbranquiçado a acinzentado, mais ou menos cilíndrico, liso ou com fibras acinzentadas finas ou escamas minúsculas, e não tem anel. A base pode tingir-se de rosa a vermelho-alaranjado.",
+      "flesh": "A carne é branca e firme. Na base do pé torna-se rosada a laranja-salmão. Ao esmagar as lâminas cheira a sabão; o sabor é fúngico ou desagradável.",
+      "sporePrint": "A esporada é branca. Os esporos são elipsoidais, lisos, 5–7 × 3,5–4 µm, e inamiloides.",
+      "habitat": "Cresce no solo em florestas de folhosas e de coníferas, incluindo bosques de faia, carvalho e pinheiro. Frutifica de junho a outubro na Grã-Bretanha e na Irlanda, e mais tarde no sul da Europa.",
+      "uses": "É incomestível e em algumas pessoas pode causar problemas de estômago. O cheiro e o sabor a sabão tornam-no, de qualquer modo, um mau comestível.",
+      "confusion": "Pode confundir-se com Tricholoma portentosum, que tem um chapéu cinzento-ardósia com fibrilas radiais mais escuras e tons amarelos, um cheiro fracamente farináceo, e só é um bom comestível com precaução. Tricholoma terreum é venenoso; é mais pequeno, com um chapéu seco, feltrado a finamente escamoso, uniformemente cinzento-rato, e sem cheiro a sabão. Tricholoma pardinum é venenoso, tem um chapéu mais pálido com escamas escuras grosseiras e um porte mais robusto. Tricholoma equestre é venenoso e tem um chapéu amarelo com o centro pardo-oliváceo.",
+      "notes": "A cor do chapéu é muito variável, do cinzento-pálido ao pardo-oliváceo escuro. As colheitas norte-americanas sob este nome podem não ser a mesma espécie que a europeia.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă ectomycoriziană a pădurilor de foioase și de conifere. Pălăria este foarte variabilă, de obicei cenușie până la cenușiu-olivacee sau brun-olivacee închisă, mai închisă la centru și mai palidă spre margine. Se recunoaște cel mai sigur după un miros de săpun când lamelele sunt zdrobite și după o carne care devine rozalie până la portocaliu-somon la baza piciorului.",
+      "cap": "Pălăria are 5 până la 10 cm în diametru. La început este convexă, apoi devine larg convexă până aproape plată, adesea cu o cocoașă centrală joasă. Suprafața este uscată, aproape goală sau cu fibre fine lipite, și poate crăpa la bătrânețe. Este cenușie până la cenușiu-olivacee sau brun-olivacee închisă, mai închisă la centru și mai palidă spre margine.",
+      "hymenium": "Lamelele sunt albicioase, dese și scobite la picior, cu lamele scurte frecvente. Cu vârsta sau după zdrobire pot căpăta o nuanță gălbuie sau roșiatică.",
+      "stipe": "Piciorul are 5 până la 10 cm înălțime și 1 până la 2 cm grosime. Este albicios până la cenușiu, mai mult sau mai puțin cilindric, neted sau cu fibre cenușii fine ori solzișori mărunți, fără inel. Baza poate fi nuanțată în roz până la roșu-portocaliu.",
+      "flesh": "Carnea este albă și fermă. La baza piciorului devine rozalie până la portocaliu-somon. Când lamelele sunt zdrobite, miroase a săpun; gustul este de ciupercă sau neplăcut.",
+      "sporePrint": "Pulberea sporilor este albă. Sporii sunt elipsoidali, netezi, 5–7 × 3,5–4 µm și inamilozi.",
+      "habitat": "Crește pe sol în păduri de foioase și de conifere, inclusiv în făgete, stejărișuri și pinișuri. Fructifică din iunie până în octombrie în Marea Britanie și Irlanda, și mai târziu în sudul Europei.",
+      "uses": "Este necomestibilă și la unii oameni poate provoca tulburări de stomac. Mirosul și gustul de săpun o fac, oricum, o ciupercă comestibilă slabă.",
+      "confusion": "Poate fi confundată cu Tricholoma portentosum, care are o pălărie cenușie-ardezie cu fibrile radiale mai închise și nuanțe galbene, un miros slab făinos și este o ciupercă comestibilă bună doar cu prudență. Tricholoma terreum este otrăvitoare; este mai mică, cu o pălărie uscată, pâsloasă până la fin solzoasă, uniform cenușie-șoarece, și fără miros de săpun. Tricholoma pardinum este otrăvitoare, are o pălărie mai palidă cu solzi întunecați groși și o statură mai îndesată. Tricholoma equestre este otrăvitoare și are o pălărie galbenă cu centrul brun-olivaceu.",
+      "notes": "Culoarea pălăriei este foarte variabilă, de la cenușiu palid la brun-olivaceu închis. Recoltele nord-americane sub acest nume pot să nu fie aceeași specie cu cea europeană.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1473080"
+      ],
+      "label": "Săpunăriță"
+    },
+    "ru": {
+      "description": "Эктомикоризный лесной гриб широколиственных и хвойных лесов. Шляпка очень изменчива, обычно серая до серо-оливковой или тёмно-оливково-коричневой, темнее в центре и бледнее к краю. Надёжнее всего его узнают по мыльному запаху при раздавливании пластинок и по мякоти, которая в основании ножки становится розоватой до лососёво-оранжевой.",
+      "cap": "Шляпка 5–10 см в диаметре. Сначала она выпуклая, позже широко выпуклая до почти плоской, часто с невысоким центральным бугорком. Поверхность сухая, почти голая или с тонкими прижатыми волоконцами и с возрастом может растрескиваться. Она серая до серо-оливковой или тёмно-оливково-коричневой, темнее в центре и бледнее к краю.",
+      "hymenium": "Пластинки беловатые, частые и у ножки выемчатые, с частыми короткими пластинками. С возрастом или при повреждении они могут приобретать желтоватый или красноватый оттенок.",
+      "stipe": "Ножка 5–10 см высотой и 1–2 см толщиной. Она беловатая до сероватой, более или менее ровная, гладкая или с тонкими сероватыми волоконцами или мелкими чешуйками, без кольца. Основание может быть розоватым до оранжево-красного.",
+      "flesh": "Мякоть белая и плотная. В основании ножки она становится розоватой до лососёво-оранжевой. При раздавливании пластинок пахнет мылом; вкус грибной или неприятный.",
+      "sporePrint": "Споровый порошок белый. Споры эллипсоидальные, гладкие, 5–7 × 3,5–4 µm, инамилоидные.",
+      "habitat": "Растёт на почве в широколиственных и хвойных лесах, в том числе в буковых, дубовых и сосновых. Плодоносит с июня по октябрь в Великобритании и Ирландии, а в южной Европе позднее.",
+      "uses": "Гриб несъедобен и у некоторых людей может вызвать желудочные расстройства. Мыльный запах и вкус в любом случае делают его плохим съедобным грибом.",
+      "confusion": "Его можно спутать с Tricholoma portentosum, у которого шляпка сланцево-серая с более тёмными радиальными волоконцами и жёлтым оттенком, слабо мучнистый запах, и который является хорошим съедобным грибом только с осторожностью. Tricholoma terreum ядовит; он мельче, с сухой, войлочной до мелкочешуйчатой, равномерно мышино-серой шляпкой и без мыльного запаха. Tricholoma pardinum ядовит, имеет более бледную шляпку с грубыми тёмными чешуйками и более коренастый облик. Tricholoma equestre ядовит и имеет жёлтую шляпку с буро-оливковым центром.",
+      "notes": "Окраска шляпки очень изменчива, от бледно-серой до тёмно-оливково-коричневой. Североамериканские сборы под этим названием могут не относиться к тому же виду, что и европейский.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Рядовка мыльная"
+    },
+    "sk": {
+      "description": "Ektomykorízna lesná huba listnatých aj ihličnatých lesov. Klobúk je veľmi premenlivý, zvyčajne sivý až sivo-olivový alebo tmavo olivovohnedý, v strede tmavší a k okraju bledší. Najspoľahlivejšie ju spoznáme podľa mydlovej vône pri rozmrvení lupení a podľa dužiny, ktorá v báze hlúbika ružovie až lososovo oranžovie.",
+      "cap": "Klobúk má 5 až 10 cm v priemere. Najprv je vypuklý a neskôr široko vypuklý až takmer plochý, často s nízkym stredovým hrboľom. Povrch je suchý, takmer holý alebo s jemnými pritisnutými vláknami a v starobe môže popraskať. Je sivý až sivo-olivový alebo tmavo olivovohnedý, v strede tmavší a k okraju bledší.",
+      "hymenium": "Lupene sú belavé, husté a pri hlúbiku vykrojené, s častými kratšími lupeňmi. Vekom alebo po otlačení môžu nabrať žltkastý alebo načervenalý nádych.",
+      "stipe": "Hlúbik je 5 až 10 cm vysoký a 1 až 2 cm hrubý. Je belavý až sivastý, viac-menej valcovitý, hladký alebo s jemnými sivastými vláknami či drobnými šupinkami a prsteň chýba. Báza môže byť naružovelá až oranžovočervená.",
+      "flesh": "Dužina je biela a pevná. V báze hlúbika ružovie až lososovo oranžovie. Pri rozmrvení lupení vonia mydlom; chuť je hubová alebo nepríjemná.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú elipsoidné, hladké, 5–7 × 3,5–4 µm a inamyloidné.",
+      "habitat": "Rastie na zemi v listnatých aj ihličnatých lesoch, vrátane bučín, dubín a borín. Plodí od júna do októbra v Británii a Írsku a v južnej Európe neskôr.",
+      "uses": "Je nejedlá a u niektorých ľudí môže spôsobiť žalúdočné ťažkosti. Mydlová vôňa a chuť z nej v každom prípade robia zlú jedlú hubu.",
+      "confusion": "Možno ju zameniť s Tricholoma portentosum, ktorá má bridlicovosivý klobúk s tmavšími lúčovitými vláknami a žltým nádychom, slabo múčnatú vôňu a je dobrá jedlá huba len s opatrnosťou. Tricholoma terreum je jedovatá; je menšia, so suchým, plstnatým až jemne šupinkatým, rovnomerne myšivosivým klobúkom a bez mydlovej vône. Tricholoma pardinum je jedovatá, má bledší klobúk s hrubými tmavými šupinami a zavalitejším vzrastom. Tricholoma equestre je jedovatá a má žltý klobúk s hnedoolivovým stredom.",
+      "notes": "Farba klobúka je veľmi premenlivá, od bledo sivej po tmavo olivovohnedú. Severoamerické zbery pod týmto menom nemusia byť vždy totožné s európskym druhom.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Tricholoma-saponaceum/cirovka-mydlova/ciruvka-mydlova/ID38",
+        "https://botany.cz/cs/tricholoma-saponaceum/",
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "čírovka mydlová"
+    },
+    "sl": {
+      "description": "Ektomikorizna gozdna goba listnatih in iglastih gozdov. Klobuk je zelo spremenljiv, običajno siv do sivo olivnat ali temno olivnorjav, v sredini temnejši in proti robu bledši. Najzanesljiveje jo prepoznamo po milnem vonju, ko zmečkamo lističe, in po mesu, ki v dnu beta pordeči do lososovo oranžno.",
+      "cap": "Klobuk meri 5 do 10 cm v premeru. Najprej je izbočen, pozneje široko izbočen do skoraj ploščat, pogosto z nizko sredinsko grbico. Površina je suha, skoraj gola ali z nežnimi pritisnjenimi vlakenci in pri starih plodovih lahko poči. Je siv do sivo olivnat ali temno olivnorjav, v sredini temnejši in proti robu bledši.",
+      "hymenium": "Lističi so belkasti, gosti in pri betu izrezani, s pogostimi krajšimi lističi. S starostjo ali po poškodbi lahko dobijo rumenkast ali rdečkast odtenek.",
+      "stipe": "Bet je 5 do 10 cm visok in 1 do 2 cm debel. Je belkast do sivkast, bolj ali manj valjast, gladek ali z nežnimi sivkastimi vlakenci ali drobnimi luskami, brez obročka. Dno je lahko rožnato do oranžno rdeče.",
+      "flesh": "Meso je belo in čvrsto. V dnu beta pordeči do lososovo oranžno. Ko zmečkamo lističe, diši po milu; okus je gobji ali neprijeten.",
+      "sporePrint": "Trosni prah je bel. Trosi so elipsoidni, gladki, 5–7 × 3,5–4 µm in inamiloidni.",
+      "habitat": "Raste na tleh v listnatih in iglastih gozdovih, tudi v bukovjih, dobravah in borovjih. Plodi od junija do oktobra v Britaniji in na Irskem, v južni Evropi pa pozneje.",
+      "uses": "Je neuživna in pri nekaterih ljudeh lahko povzroči želodčne težave. Milni vonj in okus jo v vsakem primeru naredita slabo užitno gobo.",
+      "confusion": "Lahko jo zamenjamo s Tricholoma portentosum, ki ima skrilasto siv klobuk s temnejšimi radialnimi vlakenci in rumenim odtenkom, šibko moknat vonj in je dobra užitna goba le previdno. Tricholoma terreum je strupena; je manjša, s suhim, plstenim do drobno luskatim, enakomerno mišjesivim klobukom in brez milnega vonja. Tricholoma pardinum je strupena, ima bledši klobuk z grobimi temnimi luskami in čokatejšo rast. Tricholoma equestre je strupena in ima rumen klobuk z rjavoolivnatim središčem.",
+      "notes": "Barva klobuka je zelo spremenljiva, od bledosive do temno olivnorjave. Severnoameriške najdbe pod tem imenom niso nujno iste vrste kot evropska.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "milnata kolobarnica"
+    },
+    "sr": {
+      "description": "Ектомикоризна шумска гљива листопадних и четинарских шума. Шешир је врло променљив, обично сив до сиво-маслинаст или тамномаслинастосмеђ, у средини тамнији и према рубу блеђи. Најпоузданије се препознаје по сапуњавом мирису када се згњече листићи и по месу које у дну дршке порумени до лососасто наранџастог.",
+      "cap": "Шешир има 5 до 10 cm у пречнику. Најпре је испупчен, потом широко испупчен до готово раван, често с ниским средишњим грбицом. Површина је сува, готово гола или с нежним приљубљеним влаканцима и у старости може пуцати. Сив је до сиво-маслинаст или тамномаслинастосмеђ, у средини тамнији и према рубу блеђи.",
+      "hymenium": "Листићи су беличасти, густи и уз дршку изрезани, с честим краћим листићима. Старењем или након оштећења могу добити жућкасту или црвенкасту нијансу.",
+      "stipe": "Дршка је висока 5 до 10 cm и дебела 1 до 2 cm. Беличаста је до сивкаста, мање-више ваљкаста, глатка или с нежним сивкастим влаканцима или ситним љускама, без прстена. Дно може бити ружичасто до наранџастоцрвено.",
+      "flesh": "Месо је бело и чврсто. У дну дршке порумени до лососасто наранџастог. Када се згњече листићи, мирише на сапун; укус је гљивљи или непријатан.",
+      "sporePrint": "Отисак спора је бео. Споре су елипсоидне, глатке, 5–7 × 3,5–4 µm и инамилоидне.",
+      "habitat": "Расте на тлу у листопадним и четинарским шумама, укључујући букове, храстове и борове састојине. Плодна тела се појављују од јуна до октобра у Британији и Ирској, а у јужној Европи касније.",
+      "uses": "Нејестива је и код неких људи може изазвати желудачне сметње. Сапуњав мирис и укус је у сваком случају чине лошом јестивом гљивом.",
+      "confusion": "Може се заменити са Tricholoma portentosum, која има шкриљасто сив шешир с тамнијим радијалним влаканцима и жутом нијансом, слабо брашнаст мирис и добра је јестива гљива само уз опрез. Tricholoma terreum је отровна; мања је, са сувим, филцастим до фино љускавим, равномерно мишје сивим шеширом и без сапуњавог мириса. Tricholoma pardinum је отровна, има блеђи шешир с грубим тамним љускама и здепастији хабитус. Tricholoma equestre је отровна и има жут шешир са смеђемаслинастом средином.",
+      "notes": "Боја шешира је врло променљива, од бледосиве до тамномаслинастосмеђе. Северноамерички налази под овим именом не морају бити иста врста као европска.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En ektomykorrhizabildande skogssvamp i löv- och barrskogar. Hatten är mycket variabel, vanligen grå till gråoliv eller mörkt olivbrun, mörkare i mitten och blekare mot kanten. Den känns säkrast igen på en tvålig lukt när skivorna krossas, och på kött som i fotbasen blir rosa till laxorange.",
+      "cap": "Hatten är 5 till 10 cm i diameter. Den är först välvd och blir senare brett välvd till nästan plan, ofta med en låg mittknöl. Ytan är torr, nästan kal eller med fina tilltryckta fibrer och kan spricka med åldern. Den är grå till gråoliv eller mörkt olivbrun, mörkare i mitten och blekare mot kanten.",
+      "hymenium": "Skivorna är vitaktiga, täta och urtagna vid foten, med ofta förekommande kortare skivor. Med åldern eller efter tryck kan de anta en gulaktig eller rödaktig ton.",
+      "stipe": "Foten är 5 till 10 cm hög och 1 till 2 cm tjock. Den är vitaktig till gråaktig, mer eller mindre jämntjock, slät eller med fina gråaktiga fibrer eller små fjäll och saknar ring. Basen kan vara anlupen rosa till orangeröd.",
+      "flesh": "Köttet är vitt och fast. I fotbasen blir det rosa till laxorange. När skivorna krossas doftar det tvål; smaken är svampartad eller obehaglig.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är ellipsoida, släta, 5–7 × 3,5–4 µm och inamyloida.",
+      "habitat": "Den växer på marken i löv- och barrskogar, bland annat bok-, ek- och tallskogar. Den fruktifierar från juni till oktober i Storbritannien och Irland och senare i södra Europa.",
+      "uses": "Den är oätlig och kan hos vissa personer ge magbesvär. Den tvåliga lukten och smaken gör den i vilket fall till en dålig matsvamp.",
+      "confusion": "Den kan förväxlas med Tricholoma portentosum, som har en skiffergrå hatt med mörkare radiära fibrer och gula toner, en svagt mjölig lukt och endast med försiktighet är en god matsvamp. Tricholoma terreum är giftig; den är mindre, med en torr, filtluden till fint fjällig, jämnt musgrå hatt och utan tvålig lukt. Tricholoma pardinum är giftig och har en blekare hatt med grova mörka fjäll och en kraftigare växt. Tricholoma equestre är giftig och har en gul hatt med brunoliv mitt.",
+      "notes": "Hattfärgen är mycket variabel, från blekgrå till mörkt olivbrun. Nordamerikanska fynd under detta namn behöver inte vara samma art som den europeiska.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "såpmusseron"
+    },
+    "tr": {
+      "description": "Yaprak döken ve iğne yapraklı ormanların ektomikorizal bir orman mantarıdır. Şapka çok değişkendir, genellikle gri ila gri-zeytin veya koyu zeytin kahverengidir, ortada daha koyu ve kenara doğru daha soluktur. Ezilen lamellerdeki sabun kokusu ve sap tabanında pembemsi ila somon turuncusuna dönen et ile en güvenilir biçimde tanınır.",
+      "cap": "Şapka 5 ila 10 cm çapındadır. Önce dışbükeydir, sonra geniş dışbükey ila neredeyse yassı olur, çoğu zaman alçak bir orta tümseği vardır. Yüzey kurudur, neredeyse çıplak veya ince yatık liflidir ve yaşlanınca çatlayabilir. Gri ila gri-zeytin veya koyu zeytin kahverengidir, ortada daha koyu ve kenara doğru daha soluktur.",
+      "hymenium": "Lameller beyazımsı, sıktır ve sapta oyuntuludur; kısa lameller sıktır. Yaşlanınca veya ezilince sarımsı veya kırmızımsı bir ton alabilirler.",
+      "stipe": "Sap 5 ila 10 cm boyunda ve 1 ila 2 cm kalınlığındadır. Beyazımsı ila grimsi, az çok silindirik, düz veya ince grimsi lifli ya da küçük pulcukludur ve halkası yoktur. Taban pembemsi ila turuncu kırmızıya çalabilir.",
+      "flesh": "Et beyaz ve sıkıdır. Sap tabanında pembemsi ila somon turuncusuna döner. Lameller ezildiğinde sabun kokar; tadı mantarımsı veya hoş değildir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar elipsoidal, düz, 5–7 × 3,5–4 µm ve inamiloiddir.",
+      "habitat": "Yaprak döken ve iğne yapraklı ormanlarda, kayın, meşe ve çam ormanları dahil, yerde yetişir. Büyük Britanya ve İrlanda’da hazirandan ekime kadar, güney Avrupa’da daha geç meyve verir.",
+      "uses": "Yenmez ve bazı insanlarda mide rahatsızlığına yol açabilir. Sabun kokusu ve tadı onu her durumda kötü bir yenir mantar yapar.",
+      "confusion": "Tricholoma portentosum ile karıştırılabilir; onun şapkası koyu ışınsal lifler ve sarı tonlarla çizgili arduvaz gridir, hafif unumsu kokuludur ve ancak dikkatle iyi bir yenir mantardır. Tricholoma terreum zehirlidir; daha küçüktür, kuru, keçemsi ila ince pullu, düzgün fare grisi bir şapkası vardır ve sabun kokusu yoktur. Tricholoma pardinum zehirlidir, soluk şapkası kaba koyu pulludur ve daha bodur duruşludur. Tricholoma equestre zehirlidir ve kahverengi-zeytin merkezli sarı bir şapkası vardır.",
+      "notes": "Şapka rengi çok değişkendir, soluk griden koyu zeytin kahverengine kadar. Bu ad altındaki Kuzey Amerika toplanmaları Avrupa türüyle aynı olmak zorunda değildir.",
+      "names": [],
+      "sourceUrls": [
+        "https://mantarliyasam.com/tricholoma-saponaceum/"
+      ],
+      "label": "Kokulukarakız"
+    },
+    "uk": {
+      "description": "Ектомікоризний лісовий гриб листяних і хвойних лісів. Шапинка дуже мінлива, зазвичай сіра до сіро-оливкової або темно-оливково-коричневої, темніша в центрі й блідіша до краю. Найпевніше його впізнають за мильним запахом при роздавлюванні пластинок і за м’якушем, який у основі ніжки стає рожевуватим до лососево-помаранчевого.",
+      "cap": "Шапинка 5–10 см у діаметрі. Спочатку вона опукла, пізніше широко опукла до майже плоскої, часто з низьким центральним горбочком. Поверхня суха, майже гола або з тонкими притиснутими волоконцями і з віком може розтріскуватися. Вона сіра до сіро-оливкової або темно-оливково-коричневої, темніша в центрі й блідіша до краю.",
+      "hymenium": "Пластинки білуваті, густі й біля ніжки виїмчасті, з частими коротшими пластинками. З віком або після пошкодження вони можуть набувати жовтуватого чи червонуватого відтінку.",
+      "stipe": "Ніжка 5–10 см заввишки і 1–2 см завтовшки. Вона білувата до сіруватої, більш-менш рівна, гладка або з тонкими сіруватими волоконцями чи дрібними лусочками, без кільця. Основа може бути рожевуватою до помаранчево-червоної.",
+      "flesh": "М’якуш білий і щільний. В основі ніжки він стає рожевуватим до лососево-помаранчевого. При роздавлюванні пластинок пахне милом; смак грибний або неприємний.",
+      "sporePrint": "Споровий порошок білий. Спори еліпсоїдні, гладкі, 5–7 × 3,5–4 µm, інамілоїдні.",
+      "habitat": "Росте на ґрунті в листяних і хвойних лісах, зокрема в букових, дубових і соснових. Плодоносить з червня до жовтня у Великій Британії та Ірландії, а в південній Європі пізніше.",
+      "uses": "Гриб неїстівний і в деяких людей може спричинити шлункові розлади. Мильний запах і смак у будь-якому разі роблять його поганим їстівним грибом.",
+      "confusion": "Його можна сплутати з Tricholoma portentosum, у якого шапинка шиферно-сіра з темнішими радіальними волоконцями і жовтим відтінком, слабко борошнистий запах, і який є добрим їстівним грибом лише з обережністю. Tricholoma terreum отруйний; він менший, із сухою, повстистою до дрібнолускатої, рівномірно мишачо-сірою шапинкою і без мильного запаху. Tricholoma pardinum отруйний, має блідішу шапинку з грубими темними лусками і кремезнішу поставу. Tricholoma equestre отруйний і має жовту шапинку з буро-оливковим центром.",
+      "notes": "Забарвлення шапинки дуже мінливе, від блідо-сірого до темно-оливково-коричневого. Північноамериканські знахідки під цією назвою можуть не бути тим самим видом, що європейський.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "Рядовка сіра"
+    },
+    "zh": {
+      "description": "阔叶林和针叶林中的外生菌根森林真菌。菌盖变异很大，通常为灰色至灰橄榄色或暗橄榄褐色，中央较深、向边缘较淡。最可靠的识别特征是揉碎菌褶时的肥皂气味，以及在菌柄基部变为粉红色至鲑橙色的菌肉。",
+      "cap": "菌盖直径5到10厘米。起初凸起，随后变为宽凸至近乎平坦，常有一个低的中央凸起。表面干燥，几乎光滑或有细的贴生纤维，老时可能开裂。颜色为灰色至灰橄榄色或暗橄榄褐色，中央较深、向边缘较淡。",
+      "hymenium": "菌褶近白色、较密，在菌柄处凹生，并常有短菌褶。随着成熟或受损后，可能带上淡黄或淡红的色调。",
+      "stipe": "菌柄高5到10厘米，粗1到2厘米。近白色至灰白色，大致等粗，平滑或有细的灰色纤维或微小鳞片，无菌环。基部可带粉红色至橙红色。",
+      "flesh": "菌肉白色而结实。在菌柄基部变为粉红色至鲑橙色。揉碎菌褶时有肥皂气味；味道呈菌味或不佳。",
+      "sporePrint": "孢子印白色。孢子椭圆形、光滑，5–7 × 3.5–4微米，非淀粉质。",
+      "habitat": "生于阔叶林和针叶林的地上，包括山毛榉林、栎林和松林。在英国和爱尔兰于六月至十月出菇，在南欧则更晚。",
+      "uses": "不可食用，对某些人可能引起胃肠不适。肥皂气味和味道无论如何都使它成为劣质的食用菌。",
+      "confusion": "可能与 Tricholoma portentosum 混淆，后者菌盖呈石板灰色，有较深的放射状纤丝和黄色色调，气味略带面粉味，只有谨慎食用时才是较好的食用菌。Tricholoma terreum 有毒；个体较小，菌盖干燥、毡状至细鳞、均匀鼠灰色，没有肥皂气味。Tricholoma pardinum 有毒，菌盖较淡，有粗大的深色鳞片，体型更粗壮。Tricholoma equestre 有毒，菌盖黄色，中央呈褐橄榄色。",
+      "notes": "菌盖颜色变异很大，从浅灰到暗橄榄褐色。以此名称记录的北美采集物未必与欧洲的种是同一种。",
+      "names": [
+        "皂膩口蘑"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1473080",
+        "https://api.gbif.org/v1/species/3324249/vernacularNames",
+        "https://www.inaturalist.org/taxa/118213-Tricholoma-saponaceum"
+      ],
+      "label": "皂味口蘑"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus saponaceus",
+      "author": "Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Gyrophila saponacea",
+      "author": "(Fr.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Agaricus atrovirens",
+      "author": "Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Tricholoma atrovirens",
+      "author": "(Pers.) Sacc.",
+      "year": 1887,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 281,
+  "citation": "Führ. Pilzk. (Zerbst): 133 (1871)"
 }
 ];
