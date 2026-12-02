@@ -286970,5 +286970,1621 @@ export const CATALOG = [
   "reserved": false,
   "id": 285,
   "citation": "Epicr. syst. mycol. (Upsaliae): 385 (1838) [1836-1838]"
+},
+{
+  "name": "Lactarius controversus",
+  "author": "Pers.",
+  "family": "Russulaceae",
+  "genus": "Lactarius",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground",
+    "grass"
+  ],
+  "color": [
+    "white",
+    "red",
+    "yellow"
+  ],
+  "capFrom": 5.0,
+  "capTo": 30.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 4.5,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "en": "poplar milkcap",
+    "cs": "ryzec osikový",
+    "da": "rosabladet mælkehat",
+    "de": "Rosascheckiger Milchling",
+    "es": "lactario blanco del chopo",
+    "et": "roosa riisikas",
+    "fi": "punatäplärousku",
+    "fr": "lactaire des peupliers",
+    "hr": "topolova mliječnica",
+    "hu": "rózsáslemezű tejelőgomba",
+    "ja": "ケショウシロハツ",
+    "lt": "drebulyninis piengrybis",
+    "lv": "apšu pienaine",
+    "nl": "Populiermelkzwam",
+    "no": "rosaskiveriske",
+    "pl": "mleczaj różowoblaszkowy",
+    "ru": "груздь осиновый",
+    "sk": "rýdzik osikový",
+    "sl": "spodvita mlečnica",
+    "sv": "fläckriska",
+    "uk": "хрящ-молочник осиковий",
+    "zh": "白楊乳菇"
+  },
+  "names": {
+    "en": [
+      "blushing milkcap"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Blutfleckiger Milchling"
+    ],
+    "es": [
+      "terrandos"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "lactaire renversé",
+      "lactaire à plages roses"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "груздь подвёрнутый"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=216723",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=216723",
+      "https://www.mycobank.org/page/Name%20details%20page/216723",
+      "https://www.gbif.org/species/5248714",
+      "https://www.checklistbank.org/dataset/3LR/taxon/3RRR6",
+      "https://species.wikimedia.org/wiki/Lactarius_controversus",
+      "https://www.wikidata.org/wiki/Q1575309",
+      "https://www.mushroomexpert.com/lactarius_controversus.html",
+      "https://en.wikipedia.org/wiki/Lactarius_controversus",
+      "https://www.myko.cz/myko-atlas/Lactarius-controversus/",
+      "https://de.wikipedia.org/wiki/Rosascheckiger_Milchling",
+      "https://cs.wikipedia.org/wiki/Ryzec_osikov%C3%BD",
+      "https://fr.wikipedia.org/wiki/Lactarius_controversus",
+      "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D0%B7%D0%B4%D1%8C_%D0%BE%D1%81%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9",
+      "https://www.inaturalist.org/taxa/479681-Lactarius-controversus"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Lactarius-controversus/",
+      "https://cs.wikipedia.org/wiki/Ryzec_osikov%C3%BD"
+    ],
+    "da": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Rosascheckiger_Milchling",
+      "https://species.wikimedia.org/wiki/Lactarius_controversus"
+    ],
+    "es": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/Roosa_riisikas",
+      "https://www.gbif.org/species/5248714"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Punat%C3%A4pl%C3%A4rousku",
+      "https://species.wikimedia.org/wiki/Lactarius_controversus"
+    ],
+    "fr": [
+      "https://fr.wikipedia.org/wiki/Lactarius_controversus",
+      "https://www.gbif.org/species/5248714"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/R%C3%B3zs%C3%A1slemez%C5%B1_tejel%C5%91gomba",
+      "https://www.gbif.org/species/5248714"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "lv": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Populiermelkzwam",
+      "https://www.gbif.org/species/5248714"
+    ],
+    "no": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Mleczaj_r%C3%B3%C5%BCowoblaszkowy",
+      "https://www.gbif.org/species/5248714"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D0%B7%D0%B4%D1%8C_%D0%BE%D1%81%D0%B8%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9",
+      "https://species.wikimedia.org/wiki/Lactarius_controversus"
+    ],
+    "sk": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "sl": [
+      "https://www.gbif.org/species/5248714"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Fl%C3%A4ckriska",
+      "https://www.gbif.org/species/5248714"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%A5%D1%80%D1%8F%D1%89-%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D0%BE%D1%81%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D0%B9"
+    ],
+    "zh": [
+      "https://www.gbif.org/species/5248714"
+    ]
+  },
+  "added": "2026-12-02",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "Generated with Gemini using the mushroom-plate-prompt skill on ingest/data/background.webp",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_1.webp",
+      "author": "Puchatech K.",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lactarius_controversus_(3).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_2.webp",
+      "author": "Ty Creelan",
+      "license": "CC BY-SA 4.0",
+      "source": "https://www.inaturalist.org/observations/323030347",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_3.webp",
+      "author": "Zonda Grattus",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lact.cont(2).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_4.webp",
+      "author": "Zonda Grattus",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lact.cont(3).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_5.webp",
+      "author": "vuikaan",
+      "license": "CC BY 4.0",
+      "source": "https://www.inaturalist.org/observations/258938501",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus@1600.webp",
+      "author": "Gemini",
+      "license": "Generated with Gemini using the mushroom-plate-prompt skill on ingest/data/background.webp",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus@1600.webp"
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_1.webp",
+      "author": "Puchatech K.",
+      "license": "CC BY-SA 3.0",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lactarius_controversus_(3).jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_2.webp",
+      "author": "Ty Creelan",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/323030347"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_3.webp",
+      "author": "Zonda Grattus",
+      "license": "CC BY 3.0",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lact.cont(2).jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_4.webp",
+      "author": "Zonda Grattus",
+      "license": "CC BY 3.0",
+      "licenseVersion": "3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lact.cont(3).jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Russulaceae/Lactarius_controversus/Lactarius_controversus_5.webp",
+      "author": "vuikaan",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/258938501"
+    }
+  ],
+  "text": {
+    "en": {
+      "description": "An ectomycorrhizal fungus of deciduous woodlands, riparian forests, parks and grassy edges, growing on the ground in association with poplars, aspens and willows. It is widely distributed across Europe, northern Asia, North Africa and northern and montane North America, fruiting singly, in groups or in rings and rows.",
+      "cap": "The cap is 5 to 30 cm across, starting convex with an inrolled, finely downy margin before expanding to flat with a central depression and finally broadly funnel-shaped with a smooth, often wavy margin. The surface is slimy to sticky when wet, soon drying matte and often carrying adhering soil or leaf debris, ivory-white to pale cream with faint rosy-pink to purplish-pink spots or indistinct concentric zones near the margin, and yellowing or turning pale ochre with age. The cap surface reacts negative to pale yellowish with potassium hydroxide, and the pileipellis is an ixocutis.",
+      "hymenium": "The gills are narrow, crowded and adnate to slightly decurrent, occasionally forked near the stem. Pale cream to whitish at first, they soon develop a characteristic dull flesh-pink to pinkish-cream tint and may turn pale orange-buff in age. Pleuromacrocystidia and cheilomacrocystidia are scattered, inconspicuous and up to about 45 µm long, aciculate to fusiform with apical constrictions.",
+      "stipe": "The stem is short and sturdy relative to the broad cap, 2 to 10 cm tall and 1 to 4.5 cm thick, cylindrical or tapering toward the base, and sometimes slightly eccentric. Solid at first and eventually becoming hollow, it has no ring or volva; the surface is whitish to pale cream, finely downy when young and later smooth, sticky when fresh, occasionally with shallow depressions, and yellowing or bruising pale ochre with age or handling.",
+      "flesh": "The flesh is thick, firm and brittle, white and unchanging when cut, though sometimes faintly yellowing in the stem. When damaged, the flesh and gills exude abundant white milky latex that does not change colour on exposure to air and does not stain tissues or white paper. The odour is mild and faintly fruity or sweetish, while the taste of both flesh and milk is slowly to strongly acrid and burning.",
+      "sporePrint": "The spore print is creamy white to pale pinkish-ochre. The basidiospores are ellipsoid to subglobose, 6 to 8 × 4.5 to 6 µm, ornamented with amyloid warts and thick ridges up to 0.5 µm high that form a partial to nearly complete reticulum.",
+      "habitat": "It fruits from June to October, most often from July onward, singly, in groups, or in rings and rows on heavy clay, loamy, sandy or nutrient-rich soils, from lowlands to montane elevations. It forms ectomycorrhiza primarily with poplars and aspens (Populus) and occasionally with willows (Salix) in alluvial woodlands, poplar stands, parks, pond margins and grassy verges.",
+      "uses": "It is generally regarded as inedible because of its strongly acrid, burning taste and tough flesh. In parts of southeastern and eastern Europe, including Serbia, Turkey and Russia, it is nevertheless traditionally collected and eaten after prolonged soaking, boiling or pickling to remove the acridity.",
+      "confusion": "Large white milkcaps such as Lactifluus vellereus, Lactifluus bertillonii and Lactifluus piperatus can be distinguished by their white to cream gills that lack the flesh-pink tint, and by caps without rosy-pink markings or concentric zones. Large whitish Russula species lack milky latex altogether.",
+      "notes": "A 2025 assessment rates this species as Least Concern globally, though it is listed as vulnerable in some central European regions. Despite its superficial resemblance to large white milkcaps, it belongs to Lactarius section Zonarii rather than the white-capped Lactifluus group, and its fruit bodies have been studied for antioxidant and cytotoxic compounds.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Lactarius_controversus"
+    },
+    "ar": {
+      "description": "فطر خارجي التكافل الجذري في الغابات النفضية والغابات النهرية والحدائق والحواف العشبية، ينمو على الأرض بالتكافل مع أشجار الحور والحور الرجراج والصفصاف. ينتشر على نطاق واسع في أوروبا وشمال آسيا وشمال إفريقيا وشمال أمريكا الشمالية ومناطقها الجبلية، ويثمر منفرداً أو في مجموعات أو في دوائر وصفوف.",
+      "cap": "القبعة عرضها من 5 إلى 30 سم، تبدأ محدبة ذات حافة ملتفة إلى الداخل ومزغبة بدقة قبل أن تنبسط مع انخفاض مركزي وتصبح في النهاية قمعية عريضة ذات حافة ملساء وكثيراً ما تكون متموجة. السطح لزج إلى دبق عند البلل، وسرعان ما يجف ليصبح غير لامع وغالباً ما يلتصق به التراب أو بقايا الأوراق، ولونه أبيض عاجي إلى كريمي شاحب مع بقع وردية باهتة إلى وردية أرجوانية أو مناطق متحدة المركز غير واضحة قرب الحافة، ويصفر أو يتحول إلى مغرة شاحبة مع التقدم في العمر. يتفاعل سطح القبعة مع هيدروكسيد البوتاسيوم بتفاعل سلبي إلى مصفر شاحب، وبشرة القبعة من نوع النسيج الجلدي اللزج.",
+      "hymenium": "الصفائح ضيقة ومتراصة وملتحمة بالساق إلى منحدرة قليلاً، وقد تتفرع أحياناً قرب الساق. تكون كريمية شاحبة إلى مبيضة في البداية، ثم سرعان ما تكتسب مسحة مميزة بلون لحمي وردي باهت إلى كريمي وردي، وقد تصبح برتقالية صفراء شاحبة عند الشيخوخة. وتكون الأكياس العقيمة الجانبية والهامشية متناثرة وغير بارزة، يصل طولها إلى نحو 45 µm، إبرية إلى مغزلية الشكل ذات اختناقات قمية.",
+      "stipe": "الساق قصيرة ومتينة مقارنة بالقبعة العريضة، طولها من 2 إلى 10 سم وسماكتها من 1 إلى 4,5 سم، أسطوانية أو مستدقة نحو القاعدة، وأحياناً منحرفة قليلاً عن المركز. تكون مصمتة في البداية ثم تصبح مجوفة في النهاية، ولا يوجد عليها حلق أو لفافة؛ والسطح مبيض إلى كريمي شاحب، مزغب بدقة في الصغر ثم أملس لاحقاً، لزج وهو طازج، وأحياناً ذو انخفاضات ضحلة، ويصفر أو يتبقع بلون مغرة شاحبة مع العمر أو اللمس.",
+      "flesh": "اللحم سميك وصلب وهش، أبيض ولا يتغير لونه عند القطع، وإن كان يصفر أحياناً بشكل طفيف في الساق. عند الجرح، يفرز اللحم والصفائح عصارة لبنية بيضاء غزيرة لا يتغير لونها عند التعرض للهواء ولا تصبغ الأنسجة أو الورق الأبيض. الرائحة خفيفة وحلوة قليلاً أو ذات مسحة فاكهية خفيفة، بينما يكون طعم اللحم والعصارة حاراً ولاذعاً وحارقاً ببطء إلى بشدة.",
+      "sporePrint": "طبعة الأبواغ بيضاء كريمية إلى مغرية وردية شاحبة. الأبواغ الدعامية إهليلجية إلى شبه كروية، أبعادها من 6 إلى 8 × من 4,5 إلى 6 µm، مزخرفة بثآليل أميلويدية وحواف سميكة يصل ارتفاعها إلى 0,5 µm تشكل شبكة جزئية إلى شبه مكتملة.",
+      "habitat": "يثمر من يونيو إلى أكتوبر، وغالباً من يوليو فصاعداً، منفرداً أو في مجموعات أو في دوائر وصفوف على الترب الطينية الثقيلة أو الطفلية أو الرملية أو الغنية بالمغذيات، من الأراضي المنخفضة إلى المرتفعات الجبلية. يكوّن تكافلاً جذرياً خارجياً أساساً مع أشجار الحور والحور الرجراج (Populus) وأحياناً مع الصفصاف (Salix) في الغابات الغرينية ومشاجر الحور والحدائق وضفاف البرك والحواف العشبية.",
+      "uses": "يُعد عموماً غير صالح للأكل بسبب طعمه اللاذع الحارق القوي ولحمه القاسي. ومع ذلك، في أجزاء من جنوب شرق وشرق أوروبا، بما في ذلك صربيا وتركيا وروسيا، يُجمع تقليدياً ويؤكل بعد النقع الطويل أو الغلي أو التخليل لإزالة الطعم اللاذع.",
+      "confusion": "يمكن تمييز فطور الحليب البيضاء الكبيرة مثل Lactifluus vellereus وLactifluus bertillonii وLactifluus piperatus بصفائحها البيضاء إلى الكريمية التي تفتقر إلى المسحة اللحمية الوردية، وبقبعاتها الخالية من البقع الوردية أو المناطق متحدة المركز. كما تفتقر أنواع Russula البيضاء الكبيرة إلى العصارة اللبنية تماماً.",
+      "notes": "يصنّفه تقييم عام 2025 ضمن فئة غير مهدد (Least Concern) عالمياً، غير أنه مدرج بوصفه عرضة للخطر في بعض مناطق أوروبا الوسطى. وعلى الرغم من تشابهه الظاهري مع فطور الحليب البيضاء الكبيرة، فإنه ينتمي إلى جنس Lactarius قسم Zonarii بدلاً من مجموعة Lactifluus بيضاء القبعة، وقد دُرست أجسامه الثمرية لاحتوائها على مركبات مضادة للأكسدة وسامة للخلايا."
+    },
+    "bg": {
+      "description": "Ектомикоризна гъба на широколистните гори, крайречните гори, парковете и тревистите покрайнини, растяща на почва в съжителство с тополи, трепетлики и върби. Широко разпространена е в Европа, Северна Азия, Северна Африка и северните и планинските райони на Северна Америка, като плододава поединично, на групи или в кръгове и редици.",
+      "cap": "Гуглата е 5 до 30 cm в диаметър, в началото изпъкнала с подвит, фино мъхест ръб, преди да се разтвори до плоска с хлътнал център и накрая широко фуниевидна с гладък, често вълнист ръб. Повърхността е слузеста до лепкава при влажно време, скоро изсъхва до матова и често носи полепнала почва или листни остатъци; тя е с цвят на слонова кост до бледокремава със слаби розови до пурпурнорозови петна или неясни концентрични зони близо до ръба, като с възрастта пожълтява или става бледоохрена. С калиева основа повърхността на гуглата реагира отрицателно до бледожълтеникаво, а кожицата на гуглата (пилеипелис) е иксокутис.",
+      "hymenium": "Ламелите са тесни, гъсти и прираснали до леко низбягващи, понякога раздвоени близо до пънчето. Отначало бледокремави до белезникави, те скоро придобиват характерен матов меснорозов до розовокремав оттенък и с възрастта могат да станат бледооранжево-жълтеникави. Плевромакроцистидите и хейломакроцистидите са разпръснати, незабележими и дълги до около 45 µm, игловидни до вретеновидни с прищъпвания на върха.",
+      "stipe": "Пънчето е късо и здраво спрямо широката гугла, 2 до 10 cm високо и 1 до 4,5 cm дебело, цилиндрично или стесняващо се към основата, понякога леко ексцентрично. Отначало плътно, с времето става кухо, без пръстен и влагалище; повърхността е белезникава до бледокремава, в младост фино мъхеста, по-късно гладка, в свежо състояние лепкава, понякога с плитки трапчинки, като с възрастта или при докосване пожълтява или става бледоохрена.",
+      "flesh": "Месото е дебело, плътно и крехко, бяло и непроменливо при разрез, макар че понякога леко пожълтява в пънчето. При нараняване месото и ламелите отделят обилно бял млечен сок, който не променя цвета си на въздуха и не багри тъкани или бяла хартия. Миризмата е слаба и леко плодова или сладникава, докато вкусът и на месото, и на млечния сок е от бавно появяващ се до силно лютив и парлив.",
+      "sporePrint": "Споровият прашец е кремавобял до бледорозово-охрен. Базидиоспорите са елипсовидни до почти кълбовидни, 6 до 8 × 4,5 до 6 µm, орнаментирани с амилоидни брадавички и дебели гребени с височина до 0,5 µm, които образуват непълна до почти пълна мрежица.",
+      "habitat": "Плододава от юни до октомври, най-често от юли нататък, поединично, на групи или в кръгове и редици върху тежки глинести, песъчливо-глинести, песъчливи или богати на хранителни вещества почви, от низините до планинските пояси. Образува ектомикориза предимно с тополи и трепетлики (Populus) и по-рядко с върби (Salix) в алувиални гори, тополища, паркове, край водоеми и по тревисти банкети.",
+      "uses": "Обикновено се смята за неядлива заради силно лютивия, парлив вкус и жилавото месо. В части от Югоизточна и Източна Европа, включително Сърбия, Турция и Русия, въпреки това традиционно се събира и консумира след продължително накисване, изваряване или мариноване за премахване на лютивината.",
+      "confusion": "Едрите бели млечници като Lactifluus vellereus, Lactifluus bertillonii и Lactifluus piperatus могат да се различат по белите до кремави ламели без меснорозов оттенък и по гуглите без розови петна или концентрични зони. Едрите белезникави видове от род Russula изобщо не отделят млечен сок.",
+      "notes": "Оценка от 2025 г. класифицира този вид в световен мащаб като вид с най-малка грижа (Least Concern), макар в някои централноевропейски региони да е посочен като уязвим. Въпреки повърхностната си прилика с едрите бели млечници, той принадлежи към секция Zonarii на род Lactarius, а не към белогуглата група Lactifluus; плодните му тела са изследвани за антиоксидантни и цитотоксични съединения."
+    },
+    "cs": {
+      "description": "Ektomykorizní houba listnatých lesů, lužních lesů, parků a travnatých okrajů, rostoucí na zemi v symbióze s topoly, osikami a vrbami. Je široce rozšířena v Evropě, severní Asii, severní Africe a v severní i horské části Severní Ameriky, kde plodí jednotlivě, ve skupinách nebo v kruzích a řadách.",
+      "cap": "Klobouk má průměr 5 až 30 cm, zpočátku je vyklenutý s podvinutým, jemně plstnatým okrajem, později se rozprostírá na plochý se středovou prohlubní a nakonec bývá široce nálevkovitý s hladkým, často zvlněným okrajem. Povrch je za vlhka slizký až lepkavý, brzy zasychá do matna a často na něm ulpívají zbytky půdy či listí; je slonovinově bílý až světle krémový se slabými růžovými až purpurově růžovými skvrnami nebo nezřetelnými soustřednými pásy u okraje a stářím žloutne nebo nabírá světle okrový odstín. Pokožka klobouku reaguje s hydroxidem draselným negativně až světle žlutě a má stavbu typu ixocutis.",
+      "hymenium": "Lupeny jsou úzké, husté, přirostlé až mírně sbíhavé, u třeně občas vidličnatě větvené. Nejprve jsou světle krémové až bělavé, ale brzy získávají charakteristický matný masově růžový až růžově krémový nádech a stářím mohou dostat světle oranžově okrový odstín. Pleuromakrocystidy a cheilomakrocystidy jsou roztroušené, nenápadné, dlouhé zhruba do 45 µm, jehlicovité až vřetenovité se zúžením na vrcholu.",
+      "stipe": "Třeň je vzhledem k širokému klobouku krátký a statný, vysoký 2 až 10 cm a tlustý 1 až 4,5 cm, válcovitý nebo k bázi zúžený a někdy mírně excentrický. Zpočátku je plný a později dutý, bez prstenu a pochvy; povrch je bělavý až světle krémový, v mládí jemně plstnatý a později hladký, za čerstva lepkavý, občas s mělkými jamkami, stářím nebo otlakem žloutne či získává světle okrový odstín.",
+      "flesh": "Dužnina je tlustá, pevná a křehká, bílá a na řezu neměnná, i když ve třeni někdy slabě žloutne. Při poranění dužnina i lupeny roní hojné bílé mléko, které na vzduchu nemění barvu a nezbarvuje pletiva ani bílý papír. Vůně je mírná a slabě ovocná či nasládlá, zatímco chuť dužniny i mléka je pomalu až silně palčivá a pálivá.",
+      "sporePrint": "Výtrusný prach je krémově bílý až světle růžově okrový. Bazidiospory jsou elipsoidní až téměř kulovité, 6 až 8 × 4,5 až 6 µm, zdobené amyloidními bradavkami a silnými hřebínky vysokými až 0,5 µm, které tvoří neúplnou až téměř úplnou síťku.",
+      "habitat": "Plodí od června do října, nejčastěji od července, jednotlivě, ve skupinách nebo v kruzích a řadách na těžkých jílovitých, hlinitých, písčitých nebo živinami bohatých půdách od nížin až po horské polohy. Ektomykorizu tvoří především s topoly a osikami (Populus) a příležitostně s vrbami (Salix) v lužních lesích, topolových porostech, parcích, na březích rybníků a travnatých okrajích.",
+      "uses": "Pro svou silně palčivou, pálivou chuť a tuhou dužninu je obecně považována za nejedlou. V některých částech jihovýchodní a východní Evropy, včetně Srbska, Turecka a Ruska, se však tradičně sbírá a konzumuje po dlouhém máčení, vaření nebo nakládání, které palčivost odstraňuje.",
+      "confusion": "Velké bílé ryzce, jako jsou Lactifluus vellereus, Lactifluus bertillonii a Lactifluus piperatus, lze odlišit podle bílých až krémových lupenů postrádajících masově růžový nádech a podle klobouků bez růžových skvrn či soustředných pásů. Velké bělavé druhy rodu Russula mléko vůbec neroní.",
+      "notes": "Hodnocení z roku 2025 hodnotí tento druh celosvětově jako málo dotčený (Least Concern), ačkoliv v některých středoevropských oblastech je veden jako zranitelný. Navzdory povrchní podobnosti s velkými bílými ryzci náleží do rodu Lactarius, sekce Zonarii, nikoli do běloklobouké skupiny rodu Lactifluus, a jeho plodnice byly zkoumány pro obsah antioxidačních a cytotoxických látek."
+    },
+    "da": {
+      "description": "En ektomykorrhizasvamp i løvskove, flodskove, parker og græsklædte bryn, hvor den vokser på jorden i symbiose med popler, bævreasp og pil. Den er vidt udbredt i Europa, det nordlige Asien, Nordafrika samt det nordlige og montane Nordamerika, og den danner frugtlegemer enkeltvis, i grupper eller i ringe og rækker.",
+      "cap": "Hatten er 5 til 30 cm bred, først hvælvet med en indrullet, fint dunet rand, før den breder sig ud til flad med en central fordybning og til sidst bredt tragtformet med en glat, ofte bølget rand. Overfladen er slimet til klæbrig i fugtigt vejr, tørrer hurtigt mat op og bærer ofte vedhængende jord eller løvrester; den er elfenbenshvid til blegt flødefarvet med svage rosafarvede til purpurrosa pletter eller utydelige koncentriske bælter nær randen og gulner eller bliver blegt okkerfarvet med alderen. Hatoverfladen reagerer negativt til svagt gulligt med kaliumhydroxid, og hathuden er en ixokutis.",
+      "hymenium": "Lamellerne er smalle, tætstillede og tilvoksede til svagt nedløbende, undertiden gaffeldelte nær stokken. Først er de blegt flødefarvede til hvidlige, men får snart et karakteristisk mat kødfarvet-rosa til rosacreme skær og kan blive blegt orangeokker med alderen. Pleuromakrocystider og cheilomakrocystider er spredte, uanselige og op til omkring 45 µm lange, nåleformede til tenformede med indsnøringer i spidsen.",
+      "stipe": "Stokken er kort og kraftig i forhold til den brede hat, 2 til 10 cm høj og 1 til 4,5 cm tyk, cylindrisk eller afsmalnende mod basis og undertiden let excentrisk. Den er først massiv og bliver med tiden hul, uden ring eller skede; overfladen er hvidlig til blegt flødefarvet, fint dunet som ung og senere glat, klæbrig i frisk tilstand, undertiden med flade gruber, og den gulner eller anløber blegt okker ved alder eller berøring.",
+      "flesh": "Kødet er tykt, fast og skørt, hvidt og uforanderligt ved gennemskæring, dog undertiden svagt gulnende i stokken. Ved beskadigelse udskiller kød og lameller rigeligt hvid mælkesaft, som ikke skifter farve i luften og ikke misfarver væv eller hvidt papir. Lugten er mild og svagt frugtagtig eller sødlig, mens smagen af både kød og mælkesaft er langsomt til kraftigt skarp og brændende.",
+      "sporePrint": "Sporestøvet er flødehvidt til blegt rosaokker. Basidiosporerne er ellipsoide til næsten kuglerunde, 6 til 8 × 4,5 til 6 µm, ornamenteret med amyloide vorter og op til 0,5 µm høje, tykke lister, der danner et ufuldstændigt til næsten fuldstændigt netværk.",
+      "habitat": "Den sætter frugtlegemer fra juni til oktober, hyppigst fra juli og frem, enkeltvis, i grupper eller i ringe og rækker på tung lerjord, muldet, sandet eller næringsrig jord fra lavlandet til montane højdelag. Den danner ektomykorrhiza primært med popler og bævreasp (Populus) og undertiden med pil (Salix) i alluviale skove, poppelbevoksninger, parker, ved bredden af damme og i græsklædte vejkanter.",
+      "uses": "Den betragtes generelt som uspiselig på grund af den kraftigt skarpe, brændende smag og det seje kød. I dele af det sydøstlige og østlige Europa, herunder Serbien, Tyrkiet og Rusland, indsamles og spises den dog traditionelt efter langvarig udblødning, kogning eller syltning for at fjerne skarpheden.",
+      "confusion": "Store hvide mælkehatte som Lactifluus vellereus, Lactifluus bertillonii og Lactifluus piperatus kan kendes på deres hvide til flødefarvede lameller uden det kødfarvet-rosa skær samt hatte uden rosafarvede aftegninger eller koncentriske bælter. Store hvidlige arter af Russula mangler helt mælkesaft.",
+      "notes": "En vurdering fra 2025 klassificerer arten som Ikke truet (Least Concern) på globalt plan, selv om den er opført som sårbar i nogle centraleuropæiske regioner. Trods sin ydre lighed med store hvide mælkehatte hører den til Lactarius sektion Zonarii snarere end den hvidhattede Lactifluus-gruppe, og dens frugtlegemer er blevet undersøgt for antioxidative og cytotoksiske stoffer."
+    },
+    "de": {
+      "description": "Ein Ektomykorrhizapilz in Laubwäldern, Auwäldern, Parkanlagen und an grasigen Wegrändern, der auf dem Boden in Gemeinschaft mit Pappeln, Espen und Weiden wächst. Er ist in Europa, Nordasien, Nordafrika sowie im nördlichen und montanen Nordamerika weit verbreitet und fruktifiziert einzeln, in Gruppen oder in Hexenringen und Reihen.",
+      "cap": "Der Hut ist 5 bis 30 cm breit, anfangs gewölbt mit eingerolltem, fein filzigem Rand, bevor er sich flach ausbreitet, in der Mitte vertieft ist und schließlich breit trichterförmig wird mit glattem, oft welligem Rand. Die Oberfläche ist bei Feuchtigkeit schleimig bis klebrig, trocknet bald matt ab und trägt häufig anhaftende Erd- oder Laubteilchen; sie ist elfenbeinweiß bis blass cremefarben mit schwachen rosafarbenen bis purpurrosa Flecken oder undeutlichen konzentrischen Zonen nahe dem Rand und gilbt im Alter oder verfärbt sich blass ockerlich. Mit Kaliumhydroxid reagiert die Huthaut negativ bis blass gelblich, und die Pileipellis ist als Ixocutis aufgebaut.",
+      "hymenium": "Die Lamellen sind schmal, gedrängt, angewachsen bis leicht herablaufend und in Stielnähe gelegentlich gegabelt. Zunächst blass cremefarben bis weißlich, entwickeln sie bald einen charakteristischen matten fleischrosa bis rosacremefarbenen Ton und können im Alter blass orangeocker nachdunkeln. Pleuromakrozystiden und Cheilomakrozystiden stehen zerstreut, sind unauffällig, bis etwa 45 µm lang und nadelförmig bis spindelig mit apikalen Einschnürungen.",
+      "stipe": "Der Stiel ist im Verhältnis zum breiten Hut kurz und kräftig, 2 bis 10 cm lang und 1 bis 4,5 cm dick, zylindrisch oder zur Basis hin verjüngt und bisweilen leicht exzentrisch. Anfangs voll und schließlich hohl werdend, besitzt er weder Ring noch Volva; die Oberfläche ist weißlich bis blass cremefarben, jung fein filzig und später glatt, frisch klebrig, gelegentlich mit flachen Grübchen, und gilbt oder verfärbt sich bei Alterung oder Berührung blass ockerlich.",
+      "flesh": "Das Fleisch ist dick, fest und spröde, weiß und im Schnitt unveränderlich, wobei es im Stiel manchmal schwach gilbt. Bei Verletzung sondern Fleisch und Lamellen reichlich weiße Milch ab, die sich an der Luft nicht verfärbt und weder Gewebe noch weißes Papier anfärbt. Der Geruch ist mild und schwach fruchtig oder süßlich, während der Geschmack sowohl des Fleisches als auch der Milch langsam bis stark scharf und brennend ist.",
+      "sporePrint": "Das Sporenpulver ist cremeweiß bis blass rosaocker. Die Basidiosporen sind ellipsoid bis fast kugelig, 6 bis 8 × 4,5 bis 6 µm groß und mit amyloiden Warzen sowie kräftigen, bis 0,5 µm hohen Graten ornamentiert, die ein unvollständiges bis nahezu vollständiges Netzwerk bilden.",
+      "habitat": "Die Art fruktifiziert von Juni bis Oktober, am häufigsten ab Juli, einzeln, in Gruppen oder in Ringen und Reihen auf schweren Ton-, Lehm-, Sand- oder nährstoffreichen Böden vom Tiefland bis in montane Lagen. Sie bildet Ektomykorrhizen vorwiegend mit Pappeln und Espen (Populus) und gelegentlich mit Weiden (Salix) in Auwäldern, Pappelbeständen, Parks, an Teichrändern und auf grasigen Wegrändern.",
+      "uses": "Wegen seines stark scharfen, brennenden Geschmacks und des zähen Fleisches gilt der Pilz allgemein als ungenießbar. In Teilen Südost- und Osteuropas, einschließlich Serbien, der Türkei und Russland, wird er dennoch traditionell gesammelt und nach langem Wässern, Abkochen oder Einlegen zum Entfernen der Schärfe verzehrt.",
+      "confusion": "Große weiße Milchlinge wie Lactifluus vellereus, Lactifluus bertillonii und Lactifluus piperatus lassen sich an ihren weißen bis cremefarbenen Lamellen ohne fleischrosa Ton sowie an den Hüten ohne rosafarbene Flecken oder konzentrische Zonen unterscheiden. Große weißliche Arten der Gattung Russula sondern überhaupt keinen Milchsaft ab.",
+      "notes": "Eine Bewertung aus dem Jahr 2025 stuft diese Art weltweit als nicht gefährdet (Least Concern) ein, obwohl sie in einigen mitteleuropäischen Regionen als gefährdet geführt wird. Trotz ihrer oberflächlichen Ähnlichkeit mit großen weißen Milchlingen gehört sie zu Lactarius Sektion Zonarii und nicht zur weißhütigen Lactifluus-Gruppe; ihre Fruchtkörper wurden zudem auf antioxidative und zytotoxische Verbindungen untersucht."
+    },
+    "es": {
+      "description": "Hongo ectomicorrícico de bosques caducifolios, bosques de ribera, parques y lindes herbosas, que crece en el suelo asociado a chopos, álamos temblones y sauces. Está ampliamente distribuido por Europa, el norte de Asia, el norte de África y las zonas septentrionales y montañosas de América del Norte, fructificando de forma aislada, en grupos o en corros e hileras.",
+      "cap": "El sombrero mide de 5 a 30 cm de diámetro; al principio es convexo con el margen enrollado y finamente velloso, antes de extenderse hasta quedar plano con una depresión central y finalmente anchamente embudado con el margen liso y a menudo ondulado. La superficie es viscosa a pegajosa en tiempo húmedo, secándose pronto con aspecto mate y conservando con frecuencia restos adheridos de tierra o de hojarasca; es de color blanco marfil a crema pálido, con tenues manchas rosadas a rosa purpúreo o zonas concéntricas poco definidas cerca del margen, y amarillea o adquiere un tono ocre pálido con la edad. La superficie del sombrero reacciona de negativa a amarillenta pálida con hidróxido de potasio, y la pileipellis es una ixocutis.",
+      "hymenium": "Las láminas son estrechas, apretadas y adnatas a ligeramente decurrentes, en ocasiones bifurcadas cerca del pie. De color crema pálido a blanquecino al principio, pronto adquieren un característico tinte rosa carne apagado a crema rosado y pueden tornarse ocre anaranjado pálido con la edad. Los pleuromacrocistidios y queilomacrocistidios son dispersos, poco llamativos y miden hasta unos 45 µm de longitud, de aciculados a fusiformes con constricciones apicales.",
+      "stipe": "El pie es corto y robusto en relación con el ancho sombrero, de 2 a 10 cm de altura y de 1 a 4,5 cm de grosor, cilíndrico o atenuado hacia la base y a veces ligeramente excéntrico. Macizo al principio y finalmente hueco, carece de anillo y de volva; la superficie es blanquecina a crema pálida, finamente vellosa en ejemplares jóvenes y lisa más tarde, pegajosa en fresco, ocasionalmente con depresiones poco profundas, y amarillea o vira a ocre pálido con la edad o al roce.",
+      "flesh": "La carne es gruesa, firme y quebradiza, blanca e inmutable al corte, aunque a veces amarillea ligeramente en el pie. Al dañarse, la carne y las láminas exudan un abundante látex lechoso blanco que no cambia de color al exponerse al aire y no tiñe los tejidos ni el papel blanco. El olor es suave y ligeramente afrutado o dulzón, mientras que el sabor tanto de la carne como de la leche es lenta a fuertemente acre y ardiente.",
+      "sporePrint": "La esporada es blanco cremosa a ocre rosado pálido. Las basidiosporas son de elipsoides a subglobosas, de 6 a 8 × 4,5 a 6 µm, ornamentadas con verrugas amiloides y crestas gruesas de hasta 0,5 µm de altura que forman un retículo parcial a casi completo.",
+      "habitat": "Fructifica de junio a octubre, con mayor frecuencia a partir de julio, de forma aislada, en grupos o en corros e hileras sobre suelos arcillosos pesados, francos, arenosos o ricos en nutrientes, desde tierras bajas hasta altitudes montanas. Forma ectomicorrizas principalmente con chopos y álamos temblones (Populus) y ocasionalmente con sauces (Salix) en bosques aluviales, choperas, parques, márgenes de estanques y bordes herbosos.",
+      "uses": "Por lo general se considera no comestible debido a su sabor fuertemente acre y ardiente y a su carne tenaz. Sin embargo, en partes del sudeste y este de Europa, incluidas Serbia, Turquía y Rusia, se recolecta y consume tradicionalmente tras un remojo prolongado, cocción o encurtido para eliminar la acritud.",
+      "confusion": "Los grandes lactarios blancos como Lactifluus vellereus, Lactifluus bertillonii y Lactifluus piperatus se distinguen por sus láminas de color blanco a crema que carecen del tinte rosa carne, y por sus sombreros sin manchas rosadas ni zonas concéntricas. Las especies grandes y blanquecinas del género Russula carecen por completo de látex lechoso.",
+      "notes": "Una evaluación de 2025 clasifica esta especie como de preocupación menor (Least Concern) a nivel mundial, aunque figura como vulnerable en algunas regiones de Europa central. Pese a su parecido superficial con los grandes lactarios blancos, pertenece a Lactarius sección Zonarii en lugar de al grupo de Lactifluus de sombrero blanco, y sus carpóforos han sido estudiados por sus compuestos antioxidantes y citotóxicos."
+    },
+    "et": {
+      "description": "Lehtmetsade, lammimetsade, parkide ja rohtunud servade ektomükoriisaseen, kes kasvab maapinnal sümbioosis paplite, haabade ja pajudega. See on laialt levinud Euroopas, Põhja-Aasias, Põhja-Aafrikas ning Põhja-Ameerika põhja- ja mägipiirkondades, viljudes üksikult, rühmadena või ringide ja ridadena.",
+      "cap": "Kübar on 5 kuni 30 cm läbimõõduga, algul kumer ja sisserullunud, peenelt ebemelis-udemeja servaga, seejärel lamenev keskse lohuga ja lõpuks laialt lehtrikujuline sileda, sageli lainelise servaga. Kübara pind on märjana limane kuni kleepuv, kuivab peagi matiks ning kannab sageli külgekleepunud mulda või leheprahti; värvuselt elevandiluuvalge kuni kahvatukreemikas, serva lähedal nõrkade roosakasroosade kuni purpurroosade laikude või ebaselgete kontsentriliste vöötidega ning vananedes kolletuv või kahvatuookrikarva. Kübarapind reageerib kaaliumhüdroksiidiga negatiivselt kuni kahvatukollakalt ja kübaranahk on iksokutiis.",
+      "hymenium": "Eoslehekesed on kitsad, tihedad ja jalale külgekasvanud kuni kergelt laskuvad, jala lähedal kohati harunenud. Algul kahvatukreemikad kuni valkjad, omandavad need peagi iseloomuliku tuhmi liharoosaka kuni roosakaskreemi varjundi ja võivad vanemas eas muutuda kahvatuoranžikaspruuniks. Pleuromakrotsüstiidid ja heilomakrotsüstiidid on hajusad, silmapaistmatud ja kuni umbes 45 µm pikad, nõeljad kuni käävjad ning tipuosas ahenenud.",
+      "stipe": "Jalg on laia kübaraga võrreldes lühike ja jässakas, 2 kuni 10 cm kõrge ja 1 kuni 4,5 cm jäme, silindriline või aluse suunas ahenev ning mõnikord kergelt ekstsentriline. Algul seest täis, muutub see ajapikku õõnsaks, rõnga ja tuppeta; pind on valkjas kuni kahvatukreemikas, noorena peenelt udemeline ja hiljem sile, värskena kleepuv, kohati madalate lohkudega ning kolletub või tõmbub vananedes ja puudutamisel kahvatuookrikarva.",
+      "flesh": "Seeneliha on paks, tugev ja habras, valge ning lõikepinnal muutumatu, kuigi jalas kohati nõrgalt kolletuv. Vigastamisel eritavad seeneliha ja eoslehekesed rikkalikult valget piimmahla, mis õhu käes värvi ei muuda ega määri kudesid ega valget paberit. Lõhn on mahe ja kergelt puuviljane või magusavõitu, seevastu nii seeneliha kui ka piimmahla maitse on aeglaselt kuni tugevalt kibe ja põletav.",
+      "sporePrint": "Eospulber on kreemjasvalge kuni kahvaturoosakasooker. Basidioospoorid on ellipsoidsetest peaaegu kerajateni, 6 kuni 8 × 4,5 kuni 6 µm, kaunistatud amüloidsete näsade ja kuni 0,5 µm kõrguste jämedate harjadega, mis moodustavad osalise kuni peaaegu täieliku võrgustiku.",
+      "habitat": "Viljub juunist oktoobrini, kõige sagedamini alates juulist, üksikult, rühmadena või ringide ja ridadena raskel savisel, liivsavikas, liivasel või toitainerikkal mullal madalikest mägivööndini. Moodustab ektomükoriisat peamiselt paplite ja haabadega (Populus) ning kohati pajudega (Salix) lammimetsades, paplikutes, parkides, tiigikallastel ja rohtunud teeservades.",
+      "uses": "Üldiselt peetakse teda tugevalt kibeda, põletava maitse ja sitke seeneliha tõttu mittesöödavaks. Kagu- ja Ida-Euroopa osades, sealhulgas Serbias, Türgis ja Venemaal, korjatakse ja süüakse teda sellegipoolest traditsiooniliselt pärast pikaajalist leotamist, kupatamist või marineerimist kibeduse eemaldamiseks.",
+      "confusion": "Suured valged riisikad nagu Lactifluus vellereus, Lactifluus bertillonii ja Lactifluus piperatus eristuvad oma valgete kuni kreemikate eoslehekeste poolest, millel puudub liharoosakas toon, ning kübarate poolest, millel pole roosakaid laike ega kontsentrilisi vööte. Suurtel valkjatel Russula liikidel puudub piimmahl täielikult.",
+      "notes": "2025. aasta hinnangus on liik liigitatud ülemaailmselt ohuväliseks (Least Concern), ehkki mõnes Kesk-Euroopa piirkonnas on ta kantud ohualtite liikide hulka. Vaatamata välisele sarnasusele suurte valgete riisikatega kuulub ta perekonna Lactarius sektsiooni Zonarii, mitte valgekübaralisse Lactifluus-rühma, ning tema viljakehadest on uuritud antioksüdantseid ja tsütotoksilisi ühendeid."
+    },
+    "fa": {
+      "description": "قارچی اکتومیکوریزایی در جنگل‌های پهن‌برگ، جنگل‌های ساحلی کنار رودخانه، پارک‌ها و حاشیه‌های علفزار است که روی زمین و در هم‌زیستی با درختان سپیدار، لرزان و بید می‌روید. این گونه در سراسر اروپا، شمال آسیا، شمال آفریقا و شمال و مناطق کوهستانی آمریکای شمالی پراکنش گسترده‌ای دارد و به‌صورت تکی، گروهی یا در دایره‌ها و ردیف‌ها میوه می‌دهد.",
+      "cap": "کلاهک ۵ تا ۳۰ سانتی‌متر پهنا دارد؛ در ابتدا محدب با لبه‌ای به داخل برگشته و کرک‌دار ظریف است، سپس پهن و در مرکز فرورفته می‌شود و در نهایت به شکل قیف پهن با لبه‌ای صاف و اغلب موج‌دار درمی‌آید. سطح آن در هوای مرطوب لزج تا چسبناک است، به‌زودی خشک و مات می‌شود و اغلب خاک یا بقایای برگ به آن می‌چسبد؛ رنگ آن سفید عاجی تا کرم کم‌رنگ با لکه‌های کمرنگ صورتی گلی تا صورتی ارغوانی یا نوارهای هم‌مرکز نامشخص نزدیک لبه است و با افزایش سن زرد یا اخرایی کم‌رنگ می‌شود. سطح کلاهک با هیدروکسید پتاسیم واکنش منفی تا زرد مایل به کرم کم‌رنگ نشان می‌دهد و پوستک کلاهک از نوع ایکسوکوتیس است.",
+      "hymenium": "تیغه‌ها باریک، متراکم و چسبیده تا اندکی سرازیر روی ساقه‌اند و گاهی نزدیک ساقه دوشاخه می‌شوند. در ابتدا کرم کم‌رنگ تا مایل به سفید هستند، اما به‌زودی ته‌رنگ شاخص صورتی گوشتی کدر تا کرم صورتی پیدا می‌کنند و ممکن است در پیری به زرد نارنجی کم‌رنگ بگرایند. سیستیدیوم‌های درشت کناری و لبه‌ای پراکنده، نامحسوس و تا حدود ۴۵ میکرومتر طول دارند و سوزنی تا دوکی‌شکل با باریک‌شدگی در رأس هستند.",
+      "stipe": "ساقه نسبت به کلاهک پهن کوتاه و تنومند است، ۲ تا ۱۰ سانتی‌متر بلندی و ۱ تا ۴٫۵ سانتی‌متر ضخامت دارد، استوانه‌ای یا به‌سوی پایه باریک‌شونده است و گاهی اندکی خارج از مرکز قرار می‌گیرد. ابتدا توپر است و سرانجام توخالی می‌شود و حلقه یا ولوا ندارد؛ سطح آن مایل به سفید تا کرم کم‌رنگ است، در جوانی کرک‌دار ظریف و بعد صاف است، در حالت تازه چسبناک است، گاهی فرورفتگی‌های کم‌عمق دارد و با افزایش سن یا دست‌مالی شدن زرد یا اخرایی کم‌رنگ می‌شود.",
+      "flesh": "گوشت ضخیم، سفت و شکننده است، سفید رنگ است و هنگام برش تغییر رنگ نمی‌دهد، هرچند گاهی در ساقه اندکی زرد می‌شود. هنگام آسیب دیدن، گوشت و تیغه‌ها شیرابهٔ سفید فراوانی ترشح می‌کنند که در برابر هوا تغییر رنگ نمی‌دهد و بافت‌ها یا کاغذ سفید را لکه‌دار نمی‌کند. بو ملایم و اندکی میوه‌ای یا شیرین‌مانند است، در حالی که مزهٔ گوشت و شیرابه به‌تدریج تا به‌شدت تند و سوزاننده است.",
+      "sporePrint": "نقش هاگ سفید کرم‌رنگ تا اخرایی صورتی کم‌رنگ است. بازیدیوهاگ‌ها بیضوی تا نزدیک به کروی به اندازهٔ ۶ تا ۸ × ۴٫۵ تا ۶ میکرومتر هستند و دارای زگیل‌های آمیلوئیدی و برآمدگی‌های ضخیم تا بلندی ۰٫۵ میکرومتر می‌باشند که شبکه‌ای ناقص تا تقریباً کامل می‌سازند.",
+      "habitat": "از خرداد تا مهر (ژوئن تا اکتبر)، و بیشتر از تیر (ژوئیه) به بعد، به‌صورت تکی، گروهی یا در دایره‌ها و ردیف‌ها روی خاک‌های رسی سنگین، لومی، شنی یا غنی از مواد مغذی، از دشت‌ها تا ارتفاعات کوهستانی میوه می‌دهد. این قارچ عمدتاً با درختان سپیدار و صنوبر (Populus) و گاهی با بید (Salix) در جنگل‌های آبرفتی، سپیدارستان‌ها، پارک‌ها، حاشیهٔ برکه‌ها و حاشیه‌های علفی هم‌زیستی اکتومیکوریزایی تشکیل می‌دهد.",
+      "uses": "به‌طور کلی به دلیل مزهٔ بسیار تند و سوزاننده و گوشت سفت، غیرخوراکی به‌شمار می‌آید. با این حال، در بخش‌هایی از جنوب شرق و شرق اروپا از جمله صربستان، ترکیه و روسیه، به‌طور سنتی پس از خیساندن طولانی، جوشاندن یا ترشی انداختن برای زدودن تندی جمع‌آوری و مصرف می‌شود.",
+      "confusion": "قارچ‌های شیردار سفید بزرگ مانند Lactifluus vellereus، Lactifluus bertillonii و Lactifluus piperatus با تیغه‌های سفید تا کرم که فاقد ته‌رنگ صورتی گوشتی هستند و کلاهک‌های بدون لکه‌های صورتی گلی یا نوارهای هم‌مرکز متمایز می‌شوند. گونه‌های بزرگ و مایل به سفید سردهٔ Russula هیچ‌گونه شیرابه‌ای ندارند.",
+      "notes": "ارزیابی سال ۲۰۲۵ این گونه را در سطح جهانی در ردهٔ کمترین نگرانی (Least Concern) قرار می‌دهد، هرچند در برخی مناطق اروپای مرکزی آسیب‌پذیر فهرست شده است. با وجود شباهت ظاهری به قارچ‌های شیردار سفید بزرگ، این قارچ به جای گروه سفیدکلاهک Lactifluus به بخش Zonarii از سردهٔ Lactarius تعلق دارد و اندام‌های میوه‌ده آن برای ترکیبات آنتی‌اکسیدانی و سیتوتوکسیک مطالعه شده‌اند."
+    },
+    "fi": {
+      "description": "Lehtimetsissä, rantametsissä, puistoissa ja nurmisilla reunoilla kasvava ektomykorritsasieni, joka elää maaperässä poppelien, haapojen ja pajujen juurisienenä. Sitä esiintyy laajalti Euroopassa, Pohjois-Aasiassa, Pohjois-Afrikassa sekä Pohjois-Amerikan pohjois- ja vuoristoalueilla, ja se kasvattaa itiöemiä yksittäin, ryhminä tai renkaina ja jonoina.",
+      "cap": "Lakki on 5–30 cm leveä, aluksi kupera ja sisäänkiertyneeltä reunaltaan hienonukkainen, laajeten sitten laakeaksi keskuskuppimaiseksi ja lopulta leveän suppilomaiseksi, reunaltaan sileäksi ja usein aaltoilevaksi. Pinta on kosteana limainen tai tahmea, kuivuu pian mattapintaiseksi ja kerää usein kiinni tarttunutta maata tai kariketta; väriltään se on norsunluunvalkoinen tai vaalean kermanvalkoinen, ja siinä on reunan lähellä heikkoja ruusunpunaisia tai purppuranpunertavia laikkuja tai epäselviä kehämäisiä vöitä sekä vanhemmiten kellertymistä tai vaalean okran sävyä. Lakin pinta reagoi kaliumhydroksidilla negatiivisesti tai heikon kellertävästi, ja pintakelmu on ixokutis.",
+      "hymenium": "Heltat ovat kapeat, tiheät ja tasatyviset tai hieman johteiset, joskus jalantyven läheltä haarautuvat. Aluksi ne ovat vaalean kermanvärisiä tai valkeahkoja, mutta saavat pian tunnusomaisen himmeän lihanpunaisen tai punertavan kermanvärisen sävyn ja voivat vanhemmiten muuttua vaalean oranssinokrahtaviksi. Pleuromakrokystidit ja keilomakrokystidit ovat harvakseltaan esiintyviä, huomaamattomia ja enintään noin 45 µm pitkiä, neulamaisia tai sukkulamaisia ja kärjestään kuroutuneita.",
+      "stipe": "Jalka on leveään lakkiin nähden lyhyt ja tukeva, 2–10 cm korkea ja 1–4,5 cm paksu, liereä tai tyveä kohti kapeneva ja joskus hieman epäkeskinen. Aluksi se on täyteinen ja muuttuu vähitellen ontoksi, ilman rengasta tai tuppea; pinta on valkeahko tai vaalean kermanvärinen, nuorena hienonukkainen ja myöhemmin sileä, tuoreena tahmea, toisinaan matalakuoppainen, ja kellertyy tai saa vaalean okran sävyä iän tai käsittelyn myötä.",
+      "flesh": "Malto on paksua, kiinteää ja haurasta, valkoista ja leikkauspinnaltaan muuttumatonta, joskin jalassa joskus heikosti kellertyvää. Vahingoittunut malto ja heltasto erittävät runsaasti valkoista maitiaisnestettä, joka ei muuta väriään ilman vaikutuksesta eikä värjää solukkoa tai valkoista paperia. Tuoksu on mieto ja hennon hedelmäinen tai makeahko, kun taas sekä malto että maitiaisneste maistuvat hitaasti tai voimakkaasti kirpeiltä ja polttavilta.",
+      "sporePrint": "Itiöpöly on kermanvalkoista tai vaalean punertavanokraa. Basidiosporit ovat ellipsoidista lähes pallomaiseen, kooltaan 6–8 × 4,5–6 µm, ja niiden pintakuviointi muodostuu amyloideista nystyistä sekä enintään 0,5 µm korkeista paksuista harjanteista, jotka muodostavat osittaisen tai lähes täydellisen verkkokuvion.",
+      "habitat": "Se muodostaa itiöemiä kesäkuusta lokakuuhun, tavallisimmin heinäkuusta alkaen, yksittäin, ryhminä tai renkaina ja jonoina raskaalla savimaalla, multavalla, hiekkaisella tai ravinteikkaalla maaperällä alankomailta vuoristovyöhykkeille. Se muodostaa ektomykorritsan ensisijaisesti poppelien ja haapojen (Populus) ja satunnaisesti pajujen (Salix) kanssa tulvametsissä, poppelikoissa, puistoissa, lampien rannoilla ja nurmisilla tienpientareilla.",
+      "uses": "Sientä pidetään yleisesti syötäväksi kelpaamattomana sen voimakkaan kirpeän, polttavan maun ja sitkeän malton vuoksi. Kaakkois- ja Itä-Euroopan osissa, kuten Serbiassa, Turkissa ja Venäjällä, sitä kuitenkin kerätään ja käytetään perinteisesti ravinnoksi pitkän liotuksen, keittämisen tai säilönnän jälkeen kirpeyden poistamiseksi.",
+      "confusion": "Suuret valkoiset rouskut, kuten Lactifluus vellereus, Lactifluus bertillonii ja Lactifluus piperatus, erottuvat valkoisista tai kermanvärisistä heltoistaan, joista puuttuu lihanpunainen sävy, sekä lakeistaan, joissa ei ole ruusunpunaisia kuvioita tai kehämäisiä vöitä. Suurilta valkeahkoilta Russula-lajeilta puuttuu maitiaisneste kokonaan.",
+      "notes": "Vuoden 2025 arvioinnissa laji on luokiteltu maailmanlaajuisesti elinvoimaiseksi (Least Concern), vaikka se onkin joillakin Keski-Euroopan alueilla luokiteltu vaarantuneeksi. Ulkoisesta samankaltaisuudestaan suuriin valkoisiin rouskuihin huolimatta se kuuluu Lactarius-suvun Zonarii-sektioon eikä valkolakkiseen Lactifluus-ryhmään, ja sen itiöemistä on tutkittu antioksidanttisia ja sytotoksisia yhdisteitä."
+    },
+    "fr": {
+      "description": "Champignon ectomycorhizien des forêts de feuillus, des ripisylves, des parcs et des lisières herbeuses, poussant au sol en association avec les peupliers, les trembles et les saules. Il est largement répandu en Europe, en Asie du Nord, en Afrique du Nord ainsi que dans les régions septentrionales et montagneuses d'Amérique du Nord, fructifiant isolément, en groupes ou en cercles et en rangées.",
+      "cap": "Le chapeau mesure de 5 à 30 cm de diamètre ; d'abord convexe avec une marge enroulée et finement duveteuse, il s'étale ensuite en devenant plan avec une dépression centrale, puis largement infundibuliforme à marge lisse et souvent ondulée. La surface est visqueuse à collante par temps humide, séchant rapidement pour devenir mate tout en retenant souvent des débris de terre ou de feuilles ; elle est blanc ivoire à crème pâle avec de faibles taches rose tendre à rose violacé ou des zones concentriques peu distinctes près de la marge, jaunissant ou virant à l'ocre pâle avec l'âge. La cuticule réagit négativement à jaune pâle avec l'hydroxyde de potassium, et le pileipellis est un ixocutis.",
+      "hymenium": "Les lames sont étroites, serrées et adnées à légèrement décurrentes, parfois fourchues près du pied. Crème pâle à blanchâtres au début, elles prennent rapidement une teinte caractéristique rose chair terne à crème rosé et peuvent devenir chamois orangé pâle avec l'âge. Les pleuromacrocystides et cheilomacrocystides sont éparses, peu apparentes, longues jusqu'à environ 45 µm, aciculées à fusiformes avec des constrictions apicales.",
+      "stipe": "Le pied est court et trapu par rapport au large chapeau, haut de 2 à 10 cm pour 1 à 4,5 cm d'épaisseur, cylindrique ou atténué vers la base, et parfois légèrement excentré. Plein au début puis devenant creux, il ne présente ni anneau ni volve ; sa surface est blanchâtre à crème pâle, finement duveteuse dans la jeunesse puis lisse, collante à l'état frais, parfois marquée de fossettes peu profondes, et jaunissant ou se tachant d'ocre pâle avec l'âge ou la manipulation.",
+      "flesh": "La chair est épaisse, ferme et cassante, blanche et immuable à la coupe, bien qu'elle jaunisse parfois faiblement dans le pied. À la cassure, la chair et les lames exsudent un abondant latex blanc laiteux qui ne change pas de couleur à l'air et ne tache ni les tissus ni le papier blanc. L'odeur est douce, faiblement fruitée ou douceâtre, tandis que la saveur de la chair comme du lait est lentement à fortement âcre et brûlante.",
+      "sporePrint": "La sporée est blanc crème à ocre rosé pâle. Les basidiospores sont ellipsoïdes à subglobuleuses, de 6 à 8 × 4,5 à 6 µm, ornées de verrues amyloïdes et de crêtes épaisses atteignant 0,5 µm de hauteur qui forment un réticule partiel à presque complet.",
+      "habitat": "Il fructifie de juin à octobre, le plus souvent à partir de juillet, isolément, en groupes ou en cercles et en rangées sur des sols argileux lourds, limoneux, sableux ou riches en nutriments, des plaines jusqu'aux étages montagnards. Il forme des ectomycorhizes principalement avec les peupliers et les trembles (Populus), et occasionnellement avec les saules (Salix), dans les boisements alluviaux, les peupleraies, les parcs, les abords d'étangs et les bordures herbeuses.",
+      "uses": "Il est généralement considéré comme non comestible en raison de sa saveur fortement âcre et brûlante ainsi que de sa chair coriace. Dans certaines régions d'Europe du Sud-Est et de l'Est, notamment en Serbie, en Turquie et en Russie, il est néanmoins traditionnellement récolté et consommé après un trempage prolongé, une ébullition ou un saumurage destinés à éliminer son âcreté.",
+      "confusion": "Les grands lactaires blancs tels que Lactifluus vellereus, Lactifluus bertillonii et Lactifluus piperatus se distinguent par leurs lames blanches à crème dépourvues de nuance rose chair, ainsi que par leurs chapeaux sans taches rose tendre ni zones concentriques. Les grandes espèces blanchâtres du genre Russula sont totalement dépourvues de latex laiteux.",
+      "notes": "Une évaluation de 2025 classe cette espèce en préoccupation mineure (Least Concern) à l'échelle mondiale, bien qu'elle soit répertoriée comme vulnérable dans certaines régions d'Europe centrale. Malgré sa ressemblance superficielle avec les grands lactaires blancs, elle appartient au genre Lactarius, section Zonarii, plutôt qu'au groupe des Lactifluus à chapeau blanc, et ses sporophores ont fait l'objet d'études pour leurs composés antioxydants et cytotoxiques."
+    },
+    "he": {
+      "description": "פטרייה אקטומיקוריזית של חורשות נשירים, יערות גדות נחלים, פארקים ושולי עשב, הגדלה על הקרקע בשותפות עם צפצפות וערבות. היא נפוצה ברחבי אירופה, צפון אסיה, צפון אפריקה וכן בצפון אמריקה הצפונית וההררית, ומניבה גופי פרי בודדים, בקבוצות או במעגלים ובשורות.",
+      "cap": "קוטר הכובע 5 עד 30 ס\"מ; תחילה הוא קמור עם שוליים מקופלים פנימה ופלומתיים בעדינות, בהמשך נפתח לשטוח עם שקע מרכזי ולבסוף הופך למשפכי רחב עם שוליים חלקים ולעיתים גליים. פני השטח ריריים עד דביקים ברטיבות, מתייבשים במהרה למט ולעיתים קרובות נושאים עליהם אדמה או שיירי עלים דבוקים; צבעם לבן-שנהב עד קרם חיוור עם כתמים ורודים-אפרסקיים עד ורודים-סגלגלים קלושים או אזורים קונצנטריים מטושטשים סמוך לשוליים, והם מצהיבים או מקבלים גוון אוכרה חיוור עם הגיל. פני הכובע מגיבים באופן שלילי עד צהבהב חיוור לאשלגן הידרוקסידי, ואפידרמיס הכובע הוא מסוג איקסוקוטיס.",
+      "hymenium": "הדפים צרים, צפופים ומחוברים לרגל עד גולשים קלות, ולעיתים מתפצלים סמוך לרגל. תחילה הם קרם חיוור עד לבנבנים, ובמהרה מקבלים גוון אופייני של ורוד-בשר עמום עד קרם-ורדרד, ועשויים להפוך לכתום-צהבהב חיוור בזקנה. מקרוציסטידיות דפניות ושוליות פזורות, בלתי בולטות ואורכן עד כ-45 µm, מחטניות עד כישוריות עם הצרויות בקצה.",
+      "stipe": "הרגל קצרה וחסונה ביחס לכובע הרחב, גובהה 2 עד 10 ס\"מ ועובייה 1 עד 4.5 ס\"מ, גלילית או מתחדדת לכיוון הבסיס ולעיתים מעט אקסצנטרית. תחילה היא מלאה ולבסוף נעשית חלולה, ואין לה טבעת או נרתיק; פני השטח לבנבנים עד קרם חיוור, פלומתיים בעדינות בצעירותם ובהמשך חלקים, דביקים בטריותם, לעיתים עם שקעים רדודים, ומצהיבים או מפתחים גוון אוכרה חיוור עם הגיל או במגע.",
+      "flesh": "הבשר עבה, מוצק ושביר, לבן ואינו משנה את צבעו בחיתוך, אם כי לעיתים מצהיב קלות ברגל. בעת פגיעה מפרישים הבשר והדפים מוהל חלבי לבן שופע שאינו משנה את צבעו בחשיפה לאוויר ואינו מכתים רקמות או נייר לבן. הריח עדין ומזכיר קלות פירות או מתיקות קלה, ואילו הטעם של הבשר והחלב נעשה לאט או במהירות חריף וצורב בחוזקה.",
+      "sporePrint": "הדפס הנבגים לבן-קרמי עד אוכרה-ורדרד חיוור. הבזידיוספורות אליפסואידיות עד תת-כדוריות, בגודל 6 עד 8 × 4.5 עד 6 µm, מעוטרות ביבלות אמילואידיות וברכסים עבים בגובה של עד 0.5 µm היוצרים רשת חלקית עד כמעט שלמה.",
+      "habitat": "מניבה גופי פרי מיוני עד אוקטובר, ולרוב מיולי ואילך, כיחידים, בקבוצות או במעגלים ובשורות על קרקעות חרסית כבדות, חמרה, קרקעות חוליות או עשירות בחומרי הזנה, משפלות ועד אזורים הרריים. יוצרת אקטומיקוריזה בעיקר עם צפצפות (Populus) ולעיתים עם ערבות (Salix) ביערות סחף, חורשות צפצפות, פארקים, שולי בריכות ושולי דשא.",
+      "uses": "נחשבת בדרך כלל ללא למאכל בשל טעמה החריף והצורב העז ובשרה הקשה. עם זאת, בחלקים מדרום-מזרח אירופה ומזרח אירופה, כולל סרביה, טורקיה ורוסיה, היא נאספת ונאכלת באופן מסורתי לאחר השריה ממושכת, הרתחה או כבישה להסרת החריפות.",
+      "confusion": "פטריות חלב לבנות גדולות כגון Lactifluus vellereus, Lactifluus bertillonii ו-Lactifluus piperatus ניתנות להבחנה לפי דפיהן הלבנים עד קרמיים החסרים את הגוון הוורוד-בשרי, ולפי כובעים נטולי כתמים ורודים או אזורים קונצנטריים. מינים גדולים ולבנבנים של Russula חסרים מוהל חלבי לחלוטין.",
+      "notes": "הערכה משנת 2025 מסווגת מין זה כבעל חשש מועט (Least Concern) ברמה העולמית, אם כי הוא רשום כפגיע בכמה אזורים במרכז אירופה. למרות דמיונו החיצוני לפטריות חלב לבנות גדולות, הוא משתייך לסוג Lactarius, סקציית Zonarii, ולא לקבוצת Lactifluus לבנת-הכובע, וגופי הפרי שלו נחקרו בחיפוש אחר תרכובות נוגדות חמצון וציטוטוקסיות."
+    },
+    "hi": {
+      "description": "यह पर्णपाती वनों, नदी-तटीय जंगलों, पार्कों और घास वाले किनारों का एक बहिःकवकमूल (एक्टोमाइकोराइज़ल) कवक है, जो ज़मीन पर पॉपलर, एस्पेन और विलो के पेड़ों के सहजीवन में उगता है। यह यूरोप, उत्तरी एशिया, उत्तरी अफ्रीका और उत्तरी तथा पर्वतीय उत्तरी अमेरिका में व्यापक रूप से फैला है और अकेले, समूहों में या छल्लों और कतारों में फलता है।",
+      "cap": "टोपी का व्यास 5 से 30 सेमी होता है; शुरू में यह उत्तल और अंदर की ओर मुड़े हुए महीन रोएँदार किनारे वाली होती है, फिर बीच में हल्के गड्ढे के साथ चपटी फैलती है और अंततः चिकने, अक्सर लहरदार किनारे के साथ चौड़े कीप के आकार की हो जाती है। गीली होने पर इसकी सतह चिपचिपी से लसलसी होती है, जल्दी ही सूखकर मटमैली हो जाती है और अक्सर मिट्टी या पत्तियों के टुकड़े चिपके रहते हैं; रंग हाथीदांत-सफ़ेद से हल्का क्रीम होता है जिस पर किनारे के पास हल्के गुलाबी से बैंगनी-गुलाबी धब्बे या अस्पष्ट संकेंद्री पट्टियाँ होती हैं, और उम्र के साथ यह पीला या हल्का गेरुआ पड़ जाता है। पोटैशियम हाइड्रॉक्साइड के साथ टोपी की सतह नकारात्मक से हल्की पीली प्रतिक्रिया देती है, और इसकी बाहरी परत (पाइलियोपेलिस) इक्सोक्यूटिस प्रकार की होती है।",
+      "hymenium": "गिल्स संकरे, घने सटे हुए और डंठल से जुड़े से लेकर थोड़े नीचे उतरते हुए होते हैं, कभी-कभी डंठल के पास दो शाखाओं में बँट जाते हैं। शुरू में हल्के क्रीम से सफ़ेदपन लिए होते हैं, लेकिन जल्द ही इनमें विशिष्ट फीका मांसल-गुलाबी से गुलाबी-क्रीम रंगत आ जाती है और पुराने होने पर हल्के नारंगी-मटमैले हो सकते हैं। प्ल्यूरोमैक्रोसिस्टीडिया और कीलोमैक्रोसिस्टीडिया बिखरे हुए, अस्पष्ट और लगभग 45 µm तक लंबे होते हैं, जो सुई जैसे से तर्कु-आकार के होते हैं और सिरे पर संकुचित रहते हैं।",
+      "stipe": "चौड़ी टोपी की तुलना में डंठल छोटा और मज़बूत होता है, 2 से 10 सेमी ऊँचा और 1 से 4.5 सेमी मोटा, बेलनाकार या आधार की ओर पतला होता हुआ और कभी-कभी थोड़ा विषमकेंद्र होता है। शुरू में ठोस और अंततः खोखला हो जाता है; इसमें कोई छल्ला या वल्वा नहीं होता। सतह सफ़ेदपन लिए से हल्की क्रीम, युवावस्था में महीन रोएँदार और बाद में चिकनी, ताज़ी होने पर चिपचिपी, कभी-कभी उथले गड्ढों वाली होती है, तथा उम्र या छूने पर पीली या हल्के गेरुए रंग की पड़ जाती है।",
+      "flesh": "गूदा मोटा, कड़ा और भुरभुरा होता है, सफ़ेद रहता है और काटने पर रंग नहीं बदलता, हालांकि कभी-कभी डंठल में हल्का पीला पड़ जाता है। क्षतिग्रस्त होने पर गूदे और गिल्स से प्रचुर सफ़ेद दूधिया लेटेक्स निकलता है, जो हवा के संपर्क में आने पर रंग नहीं बदलता और न ही ऊतकों या सफ़ेद कागज़ पर दाग छोड़ता है। गंध हल्की और थोड़ी फलों जैसी या मीठी होती है, जबकि गूदे और दूध दोनों का स्वाद धीरे-धीरे से लेकर तेज़ तीखा और जलन पैदा करने वाला होता है।",
+      "sporePrint": "बीजाणु छाप क्रीमी सफ़ेद से हल्के गुलाबी-गेरुए रंग की होती है। बेसिडियम बीजाणु दीर्घवृत्ताकार से लगभग गोलाकार, 6 से 8 × 4.5 से 6 µm आकार के होते हैं, जिन पर एमिलॉइड मस्से और 0.5 µm तक ऊँची मोटी धारियाँ होती हैं जो आंशिक से लगभग पूर्ण जालिका बनाती हैं।",
+      "habitat": "यह जून से अक्टूबर तक, प्रायः जुलाई से आगे, भारी चिकनी, दोमट, रेतीली या पोषक तत्वों से भरपूर मिट्टी पर, निचले इलाकों से लेकर पर्वतीय ऊँचाइयों तक अकेले, समूहों में या छल्लों और कतारों में उगता है। यह जलोढ़ वनों, पॉपलर के कुंजों, पार्कों, तालाबों के किनारों और घास वाले किनारों में मुख्यतः पॉपलर और एस्पेन (Populus) तथा कभी-कभी विलो (Salix) के साथ बहिःकवकमूल सहजीवन बनाता है।",
+      "uses": "तेज़ तीखे, जलन वाले स्वाद और कड़े गूदे के कारण इसे आम तौर पर अखाद्य माना जाता है। फिर भी, दक्षिण-पूर्वी और पूर्वी यूरोप के कुछ हिस्सों—जिनमें सर्बिया, तुर्की और रूस शामिल हैं—में तीखापन दूर करने के लिए लंबे समय तक भिगोने, उबालने या अचार बनाने के बाद इसे पारंपरिक रूप से एकत्र कर खाया जाता है।",
+      "confusion": "बड़े सफ़ेद दूधिया कवक जैसे Lactifluus vellereus, Lactifluus bertillonii और Lactifluus piperatus को उनके सफ़ेद से क्रीम रंग के गिल्स से पहचाना जा सकता है जिनमें मांसल-गुलाबी रंगत नहीं होती, और उनकी टोपियों पर गुलाबी धब्बे या संकेंद्री पट्टियाँ भी नहीं होतीं। बड़े सफ़ेद Russula प्रजातियों में दूधिया लेटेक्स बिल्कुल नहीं होता।",
+      "notes": "2025 के एक आकलन में इस प्रजाति को वैश्विक स्तर पर कम चिंताजनक (Least Concern) श्रेणी में रखा गया है, हालांकि मध्य यूरोप के कुछ क्षेत्रों में इसे संवेदनशील सूचीबद्ध किया गया है। बड़े सफ़ेद दूधिया कवकों से बाहरी समानता के बावजूद, यह सफ़ेद टोपी वाले Lactifluus समूह के बजाय Lactarius के Zonarii खंड से संबंधित है, और इसके फलन-काय का अध्ययन एंटीऑक्सिडेंट और साइटोटॉक्सिक यौगिकों के लिए किया गया है।"
+    },
+    "hr": {
+      "description": "Ektomikorizna gljiva listopadnih šuma, obalnih šuma, parkova i travnatih rubova, koja raste na tlu u zajednici s topolama, jasikama i vrbama. Široko je rasprostranjena diljem Europe, sjeverne Azije, sjeverne Afrike te sjevernih i planinskih dijelova Sjeverne Amerike, a plodonosi pojedinačno, u skupinama ili u krugovima i nizovima.",
+      "cap": "Klobuk je širok 5 do 30 cm, u početku izbočen s podvrnutim, fino baršunasto pahuljastim rubom, zatim se raširi u ravan s udubljenim središtem i naposljetku postaje široko ljevkast s glatkim, često valovitim rubom. Površina je sluzava do ljepljiva za vlažna vremena, ubrzo se osuši u mat i često na njoj zaostaju čestice tla ili ostaci lišća; boja je bjelokosna do blijedokrem sa slabim ružičastim do purpurnoružičastim pjegama ili nejasnim koncentričnim pojasima blizu ruba, a starenjem žuti ili postaje blijedookrasta. Površina klobuka s kalijevim hidroksidom reagira negativno do blijedožućkasto, a kožica klobuka (pileipelis) je iksokutis.",
+      "hymenium": "Listići su uski, gusti i prirasli do blago silazni, povremeno račvasti uz stručak. U početku blijedokrem do bjelkasti, ubrzo poprimaju karakterističnu zagasito mesnoružičastu do ružičastokrem nijansu, a u starosti mogu postati blijedonarančasto-okerasti. Pleuromakrocistide i heilomakrocistide su raštrkane, neupadljive i duge do oko 45 µm, igličaste do vretenaste s vršnim suženjima.",
+      "stipe": "Stručak je kratak i zdepast u odnosu na široki klobuk, visok 2 do 10 cm i debeo 1 do 4,5 cm, valjkast ili sužen prema dnu te katkad blago ekscentričan. U početku pun, s vremenom postaje šupalj, nema prstena ni ovoja; površina je bjelkasta do blijedokrem, u mladosti fino pahuljasta, poslije glatka, u svježem stanju ljepljiva, povremeno s plitkim udubljenjima, a starenjem ili dodirom žuti ili dobiva blijedookraste mrlje.",
+      "flesh": "Meso je debelo, čvrsto i krhko, bijelo i nepromjenjivo pri rezanju, premda u stručku katkad blago požuti. Pri oštećenju meso i listići obilno izlučuju bijeli mliječni sok koji na zraku ne mijenja boju i ne boji tkiva ni bijeli papir. Miris je blag i slabo voćni ili slatkast, dok je okus i mesa i mliječnog soka postupno do izrazito ljut i pekući.",
+      "sporePrint": "Otisak spora je krembijel do blijedoružičasto-okerast. Bazidiospore su elipsoidne do gotovo kuglaste, 6 do 8 × 4,5 do 6 µm, ukrašene amiloidnim bradavicama i debelim grebenima visokim do 0,5 µm koji tvore nepotpunu do gotovo potpunu mrežicu.",
+      "habitat": "Plodonosi od lipnja do listopada, najčešće od srpnja nadalje, pojedinačno, u skupinama ili u krugovima i nizovima na teškim glinenim, ilovastim, pjeskovitim ili hranjivima bogatim tlima, od nizina do gorskih visina. Tvori ektomikorizu ponajprije s topolama i jasikama (Populus), a povremeno i s vrbama (Salix) u aluvijalnim šumama, topolacima, parkovima, uz rubove bara i na travnatim pojasevima.",
+      "uses": "Općenito se smatra nejestivom zbog izrazito ljutog, pekućeg okusa i žilavog mesa. U pojedinim dijelovima jugoistočne i istočne Europe, uključujući Srbiju, Tursku i Rusiju, ipak se tradicionalno bere i jede nakon dugotrajnog namakanja, kuhanja ili kiseljenja radi uklanjanja ljutine.",
+      "confusion": "Krupne bijele mliječnice poput Lactifluus vellereus, Lactifluus bertillonii i Lactifluus piperatus mogu se razlikovati po bijelim do krem listićima bez mesnoružičaste nijanse te po klobucima bez ružičastih pjega ili koncentričnih pojasa. Krupne bjelkaste vrste roda Russula uopće nemaju mliječni sok.",
+      "notes": "Procjena iz 2025. godine svrstava ovu vrstu na globalnoj razini u kategoriju najmanje zabrinjavajućih vrsta (Least Concern), premda se u nekim srednjoeuropskim područjima vodi kao osjetljiva. Unatoč površinskoj sličnosti s krupnim bijelim mliječnicama, pripada sekciji Zonarii roda Lactarius, a ne bjeloklobučnoj skupini Lactifluus; njezina su plodna tijela istraživana zbog antioksidativnih i citotoksičnih spojeva."
+    },
+    "hu": {
+      "description": "Lombos erdők, ártéri erdők, parkok és füves erdőszélek ektomikorrhizás gombája, amely a talajon nő nyárfákkal, rezgő nyárakkal és füzekkel kapcsolatban. Széles körben elterjedt Európában, Észak-Ázsiában, Észak-Afrikában, valamint Észak-Amerika északi és hegyvidéki területein; egyesével, csoportokban vagy boszorkánykörökben és sorokban terem.",
+      "cap": "A kalap 5–30 cm átmérőjű, kezdetben domború, begöngyölt, finoman pelyhes széllel, majd középen bemélyedő, lapos kalappá terül ki, végül szélesen tölcséressé válik sima, gyakran hullámos széllel. Felszíne nedvesen nyálkás vagy ragadós, hamar mattra szárad, és gyakran talaj- vagy levéltörmelék tapad rá; elefántcsontfehértől a halvány krémszínűig terjedő színű, a szélénél halvány rózsaszínű vagy bíboros rózsaszín foltokkal, illetve elmosódott koncentrikus zónákkal, idővel pedig sárgul vagy halványokkeresre színeződik. A kalap felszíne kálium-hidroxiddal negatívtól halványsárgásig terjedő reakciót ad, a kalapbőr (pileipellis) pedig ixokutisz felépítésű.",
+      "hymenium": "A lemezek keskenyek, sűrűk, tönkhöz nőttek vagy enyhén lefutók, a tönk közelében olykor villásan elágazók. Kezdetben halványkrémtől fehéresig terjedő színűek, hamarosan jellegzetes tompa hússzínű-rózsaszín vagy rózsaszínes krém árnyalatot vesznek fel, idősebb korban pedig halvány narancsos-okkeressé válhatnak. A pleuromakrocisztídiumok és a keilomakrocisztídiumok szórtak, kevéssé feltűnők, legfeljebb mintegy 45 µm hosszúak, tűszerűek vagy orsósak, csúcsukon befűződésekkel.",
+      "stipe": "A tönk a széles kalaphoz képest rövid és zömök, 2–10 cm magas és 1–4,5 cm vastag, hengeres vagy a töve felé elkeskenyedő, néha kissé excentrikus. Kezdetben tömör, majd idővel üregessé válik, gallérja és bocskora sincs; felszíne fehérestől halványkrémig terjedő, fiatalon finoman pelyhes, később sima, frissen ragadós, olykor sekély bemélyedésekkel, idővel vagy nyomásra sárguló, illetve halványokkeresen foltosodó.",
+      "flesh": "A hús vastag, kemény és törékeny, fehér és vágáskor nem változtatja a színét, bár a tönkben néha enyhén sárgul. Sérülésre a hús és a lemezek bőséges fehér tejnedvet engednek, amely levegőn nem színeződik el, és nem festi meg a szöveteket vagy a fehér papírt. Szaga enyhe, gyengén gyümölcsös vagy édeskés, míg mind a hús, mind a tejnedv íze lassan vagy erősen csípős és égető.",
+      "sporePrint": "A spórapor krémfehértől halvány rózsaszínes-okkerig terjedő színű. A bazídiospórák ellipszoidtól csaknem gömbölyded alakúak, 6–8 × 4,5–6 µm méretűek, amiloid szemölcsökkel és legfeljebb 0,5 µm magas vastag tarajokkal díszítettek, amelyek részleges vagy csaknem teljes hálózatot alkotnak.",
+      "habitat": "Júniustól októberig terem, leggyakrabban júliustól kezdve, egyesével, csoportokban vagy körökben és sorokban kötött agyagos, vályogos, homokos vagy tápanyagban gazdag talajokon, az alföldektől a hegyvidéki magasságokig. Elsősorban nyárfákkal és rezgő nyárakkal (Populus), esetenként pedig füzekkel (Salix) alkot ektomikorrhizát ártéri erdőkben, nyárasokban, parkokban, tavak partján és füves útpadkákon.",
+      "uses": "Erősen csípős, égető íze és szívós húsa miatt általában nem ehetőnek tartják. Délkelet- és Kelet-Európa egyes részein, köztük Szerbiában, Törökországban és Oroszországban ennek ellenére hagyományosan gyűjtik, és hosszas áztatás, főzés vagy savanyítás után, a csípősség eltávolításával fogyasztják.",
+      "confusion": "A nagy termetű fehér tejelőgombák, mint például a Lactifluus vellereus, a Lactifluus bertillonii és a Lactifluus piperatus, a hússzínű-rózsaszín árnyalatot nélkülöző, fehértől krémszínűig terjedő lemezeikről, valamint a rózsaszín foltok és koncentrikus zónák nélküli kalapjukról különböztethetők meg. A nagy termetű, fehéres Russula fajok egyáltalán nem eresztenek tejnedvet.",
+      "notes": "Egy 2025-ös értékelés ezt a fajt világszerte nem fenyegetett (Least Concern) kategóriába sorolja, jóllehet egyes közép-európai térségekben sebezhetőként tartják nyilván. A nagy termetű fehér tejelőgombákhoz való felszínes hasonlósága ellenére a Lactarius nemzetség Zonarii szekciójába tartozik, nem pedig a fehér kalapú Lactifluus csoportba; termőtesteit antioxidáns és citotoxikus vegyületek szempontjából vizsgálták."
+    },
+    "id": {
+      "description": "Jamur ektomikoriza pada hutan gugur daun, hutan tepi sungai, taman, dan tepian berumput yang tumbuh di atas tanah bersimbiosis dengan pohon poplar, aspen, dan dedalu. Jamur ini tersebar luas di Eropa, Asia bagian utara, Afrika Utara, serta Amerika Utara bagian utara dan pegunungan, dan berbuah secara soliter, berkelompok, atau membentuk cincin dan barisan.",
+      "cap": "Tudungnya berdiameter 5 hingga 30 cm; mula-mula cembung dengan tepi menggulung ke dalam dan berbulu halus sebelum melebar menjadi rata dengan cekungan di tengah, dan akhirnya berbentuk corong lebar dengan tepi licin yang sering bergelombang. Permukaannya berlendir hingga lengket saat basah, segera mengering menjadi kusam dan kerap ditempeli tanah atau serpihan daun, berwarna putih gading hingga krem pucat dengan bercak merah muda mawar pucat hingga merah muda keunguan atau pita konsentris samar di dekat tepi, serta menguning atau berubah menjadi oker pucat seiring usia. Permukaan tudung bereaksi negatif hingga kekuningan pucat dengan kalium hidroksida, dan pileipelisnya bertipe iksokutis.",
+      "hymenium": "Lamelanya sempit, rapat, dan melekat hingga agak menyusur pada tangkai, sesekali bercabang di dekat tangkai. Awalnya berwarna krem pucat hingga keputihan, lalu segera memperlihatkan semburat khas merah muda daging kusam hingga krem kemerahan muda dan dapat berubah menjadi jingga kecokelatan pucat saat menua. Pleuromakrosistidia dan keilomakrosistidia tersebar, tidak mencolok, dengan panjang hingga sekitar 45 µm, berbentuk jarum hingga gelendong dengan penyempitan di bagian ujung.",
+      "stipe": "Tangkainya pendek dan kokoh dibandingkan tudungnya yang lebar, tingginya 2 hingga 10 cm dan tebalnya 1 hingga 4,5 cm, berbentuk silindris atau mengecil ke arah pangkal, dan terkadang agak eksentris. Awalnya padat lalu akhirnya berongga, tanpa cincin ataupun volva; permukaannya keputihan hingga krem pucat, berbulu halus saat muda kemudian licin, lengket saat segar, sesekali memiliki cekungan dangkal, serta menguning atau memar berwarna oker pucat seiring usia atau akibat sentuhan.",
+      "flesh": "Dagingnya tebal, padat, dan rapuh, berwarna putih serta tidak berubah warna saat dipotong, meskipun terkadang sedikit menguning pada tangkai. Saat terluka, daging dan lamela mengeluarkan getah putih seperti susu dalam jumlah banyak yang tidak berubah warna saat terkena udara dan tidak menodai jaringan ataupun kertas putih. Baunya lembut dan sedikit beraroma buah atau agak manis, sedangkan rasa daging maupun getahnya perlahan hingga sangat pedas dan membakar.",
+      "sporePrint": "Jejak sporanya berwarna putih krem hingga oker merah muda pucat. Basidiosporanya berbentuk elipsoid hingga agak bulat, berukuran 6 hingga 8 × 4,5 hingga 6 µm, berhias kutil amiloid dan pematang tebal setinggi hingga 0,5 µm yang membentuk jaring-jaring sebagian hingga hampir sempurna.",
+      "habitat": "Jamur ini berbuah dari Juni hingga Oktober, paling sering mulai Juli ke atas, secara soliter, berkelompok, atau membentuk cincin dan barisan di atas tanah liat berat, tanah lempung, tanah berpasir, atau tanah kaya hara, dari dataran rendah hingga ketinggian pegunungan. Jamur ini membentuk ektomikoriza terutama dengan pohon poplar dan aspen (Populus) serta sesekali dengan dedalu (Salix) di hutan aluvial, tegakan poplar, taman, tepian kolam, dan pinggiran berumput.",
+      "uses": "Umumnya dianggap tidak dapat dimakan karena rasanya yang sangat pedas membakar dan dagingnya yang liat. Namun, di beberapa wilayah Eropa tenggara dan timur, termasuk Serbia, Turki, dan Rusia, jamur ini secara tradisional dikumpulkan dan dimakan setelah perendaman lama, perebusan, atau pengasinan untuk menghilangkan rasa pedasnya.",
+      "confusion": "Jamur susu putih berukuran besar seperti Lactifluus vellereus, Lactifluus bertillonii, dan Lactifluus piperatus dapat dibedakan melalui lamelanya yang berwarna putih hingga krem tanpa semburat merah muda daging, serta tudung yang tidak memiliki bercak merah muda mawar atau pita konsentris. Jenis Russula keputihan berukuran besar sama sekali tidak memiliki getah susu.",
+      "notes": "Penilaian tahun 2025 menetapkan spesies ini berstatus risiko rendah (Least Concern) secara global, meskipun terdaftar rentan di beberapa wilayah Eropa tengah. Meskipun sekilas mirip dengan jamur susu putih berukuran besar, spesies ini termasuk ke dalam Lactarius seksi Zonarii alih-alih kelompok Lactifluus bertudung putih, dan tubuh buahnya telah diteliti kandungan senyawa antioksidan serta sitotoksiknya."
+    },
+    "it": {
+      "description": "Fungo ectomicorrizico dei boschi di latifoglie, dei boschi ripariali, dei parchi e dei margini erbosi, che cresce sul terreno in associazione con pioppi, pioppi tremoli e salici. È ampiamente distribuito in Europa, Asia settentrionale, Nord Africa e nelle regioni settentrionali e montane del Nord America, fruttificando isolato, in gruppi oppure in cerchi e file.",
+      "cap": "Il cappello misura da 5 a 30 cm di diametro, inizialmente convesso con margine involuto e finemente vellutato, poi spianato con una depressione centrale e infine ampiamente imbutiforme con margine liscio e spesso ondulato. La superficie è viscida o appiccicosa con l'umidità, asciugando presto in un aspetto opaco e trattenendo spesso residui aderenti di terra o foglie; è bianco avorio fino a crema pallido, con tenui macchie rosa rosato o rosa porporino oppure zone concentriche indistinte vicino al margine, e ingiallisce o vira all'ocra pallido con l'età. La cuticola reagisce da negativa a giallo pallido con l'idrossido di potassio e la pileipellis è un ixocutis.",
+      "hymenium": "Le lamelle sono strette, fitte e da adnate a leggermente decorrenti, talvolta biforcate vicino al gambo. Inizialmente da crema pallido a biancastre, assumono presto una caratteristica tonalità rosa carne spento fino a crema rosato e possono virare all'ocra-arancio pallido con l'età. I pleuromacrocistidi e i cheilomacrocistidi sono sparsi, poco appariscenti, lunghi fino a circa 45 µm, da aciculati a fusiformi con strozzature apicali.",
+      "stipe": "Il gambo è corto e robusto rispetto all'ampio cappello, alto da 2 a 10 cm e spesso da 1 a 4,5 cm, cilindrico o attenuato verso la base e talvolta leggermente eccentrico. Pieno all'inizio e poi cavo, è privo di anello e volva; la superficie è da biancastra a crema pallido, finemente vellutata nei giovani esemplari e poi liscia, appiccicosa da fresca, occasionalmente con fossette poco profonde, e ingiallisce o si macchia di ocra pallido con l'età o alla manipolazione.",
+      "flesh": "La carne è spessa, soda e fragile, bianca e immutabile al taglio, sebbene talvolta ingiallisca lievemente nel gambo. Alla rottura, la carne e le lamelle essudano un abbondante latice bianco latteo che non cambia colore all'aria e non macchia i tessuti né la carta bianca. L'odore è lieve e leggermente fruttato o dolciastro, mentre il sapore sia della carne sia del latice è da lentamente a fortemente acre e bruciante.",
+      "sporePrint": "La sporata è bianco-crema fino a ocra rosato pallido. Le basidiospore sono da ellissoidali a subglobose, di dimensioni da 6 a 8 × 4,5 a 6 µm, ornate da verruche amiloidi e creste spesse alte fino a 0,5 µm che formano un reticolo da parziale a quasi completo.",
+      "habitat": "Fruttifica da giugno a ottobre, più spesso da luglio in poi, isolato, in gruppi oppure in cerchi e file su suoli argillosi pesanti, limosi, sabbiosi o ricchi di nutrienti, dalla pianura fino alle quote montane. Forma ectomicorrize principalmente con pioppi e pioppi tremoli (Populus) e occasionalmente con salici (Salix) nei boschi alluvionali, nei pioppeti, nei parchi, lungo le sponde degli stagni e sui margini erbosi.",
+      "uses": "È generalmente considerato non commestibile a causa del sapore fortemente acre e bruciante e della carne coriacea. In alcune parti dell'Europa sudorientale e orientale, tra cui Serbia, Turchia e Russia, viene tuttavia raccolto e consumato tradizionalmente dopo un ammollo prolungato, bollitura o salamoia per eliminarne l'acrezza.",
+      "confusion": "I grandi lattari bianchi come Lactifluus vellereus, Lactifluus bertillonii e Lactifluus piperatus si distinguono per le lamelle da bianche a crema prive della tonalità rosa carne e per i cappelli senza macchie rosate né zone concentriche. Le grandi specie biancastre del genere Russula sono del tutto prive di latice.",
+      "notes": "Una valutazione del 2025 classifica questa specie a rischio minimo (Least Concern) a livello globale, sebbene sia elencata come vulnerabile in alcune regioni dell'Europa centrale. Nonostante la somiglianza superficiale con i grandi lattari bianchi, appartiene al genere Lactarius sezione Zonarii anziché al gruppo dei Lactifluus a cappello bianco, e i suoi carpofori sono stati studiati per i composti antiossidanti e citotossici."
+    },
+    "ja": {
+      "description": "落葉広葉樹林、河畔林、公園、草地の縁などに生える外生菌根性のきのこで、ポプラ類、ヤマナラシ類、ヤナギ類と共生して地上に発生します。ヨーロッパ、北アジア、北アフリカ、および北アメリカの北部と山岳地帯に広く分布し、単生、群生、または菌輪や列をつくって発生します。",
+      "cap": "傘は直径5から30 cmで、最初は縁が内側に巻いて細かい綿毛を帯びた饅頭形ですが、のちに中央がくぼんだ平らになり、最終的には滑らかでしばしば波打つ縁をもつ広い漏斗形に開きます。表面は湿時に粘性から強粘性を示しますが、すぐに乾いてつや消しになり、しばしば土や落ち葉片が付着しています。色は象牙白色から淡クリーム色で、縁の近くに淡い薔薇ピンク色から紫ピンク色の斑点や不明瞭な環紋をもち、古くなると黄変したり淡い黄土色を帯びたりします。傘の表面は水酸化カリウムに対して無反応から淡黄色の反応を示し、傘表皮は粘液層を伴う平行菌糸被（イクソクチス）です。",
+      "hymenium": "ひだは幅が狭く密で、柄に直生からやや垂生し、柄の近くで分岐することがあります。最初は淡クリーム色から帯白色ですが、すぐに特徴的な鈍い肉ピンク色からピンククリーム色を帯び、老成すると淡い橙バフ色に変わることがあります。側シスチジアおよび縁シスチジア（マクロシスチジア）は散在して目立たず、長さ約45 µmまでで、針形から紡錘形で先端にくびれがあります。",
+      "stipe": "柄は広い傘に比べて短く頑丈で、高さ2から10 cm、太さ1から4.5 cm、円筒形または基部に向かって細まり、ときにやや偏心生です。最初は中実ですがやがて中空になり、つばやつぼはありません。表面は帯白色から淡クリーム色で、幼時は細かい綿毛があり、のちに平滑になり、新鮮なときは粘性があってときに浅いくぼみをもち、老成や接触によって黄変または淡い黄土色に変色します。",
+      "flesh": "肉は厚く締まっており脆く、白色で切断しても変色しませんが、柄ではときにわずかに黄変します。傷つけると肉やひだから多量の白い乳液を出し、この乳液は空気に触れても変色せず、組織や白い紙を染めることもありません。匂いは弱くわずかに果実臭または甘みがあり、肉と乳液はいずれも遅れてから強く辛く焼けるような味を示します。",
+      "sporePrint": "胞子紋はクリーム白色から淡いピンク黄土色です。担子胞子は楕円形から類球形で、大きさは6から8 × 4.5から6 µm、アミロイドのいぼと高さ0.5 µmまでの太い稜をもち、不完全からほぼ完全な網目模様を形成します。",
+      "habitat": "6月から10月、特に7月以降に多く発生し、重粘土質、ローム質、砂質、または富栄養の土壌上に、低地から山岳地帯まで単生、群生、または菌輪や列をつくって生えます。沖積林、ポプラ林、公園、池のほとり、草地の縁などで、主にポプラ類やヤマナラシ類（Populus）、ときにヤナギ類（Salix）と外生菌根を形成します。",
+      "uses": "非常に強く焼けるような辛味と硬い肉質のため、一般には不食とされています。それでもセルビア、トルコ、ロシアを含む南東ヨーロッパおよび東ヨーロッパの一部では、辛味を抜くために長時間の水さらしや煮沸、塩漬け・酢漬けにしたうえで伝統的に採取され食用とされています。",
+      "confusion": "Lactifluus vellereus、Lactifluus bertillonii、Lactifluus piperatusなどの大型の白いチチタケ類は、肉ピンク色を帯びない白色からクリーム色のひだと、薔薇ピンク色の斑紋や環紋のない傘によって区別できます。大型で帯白色のRussula属のきのこは乳液をまったく出しません。",
+      "notes": "2025年の評価では世界的に低懸念（Least Concern）とされていますが、中央ヨーロッパの一部地域では危急種とされています。大型の白いチチタケ類に外見が似ているものの、白い傘をもつLactifluus群ではなくLactarius属のZonarii節に属し、子実体からは抗酸化成分や細胞毒性化合物が研究されています。"
+    },
+    "ko": {
+      "description": "활엽수림, 강변림, 공원 및 풀밭 가장자리의 땅 위에서 미루나무류, 사시나무류, 버드나무류와 공생하며 자라는 외생균근성 버섯입니다. 유럽, 북아시아, 북아프리카, 그리고 북아메리카의 북부 및 산악 지대에 널리 분포하며, 홀로 또는 무리를 지어 나거나 균환과 줄을 이루어 발생합니다.",
+      "cap": "갓의 지름은 5에서 30 cm이며, 처음에는 가장자리가 안쪽으로 말리고 미세한 솜털이 있는 볼록형이었다가 가운데가 오목한 편평형으로 펴지고, 마침내 매끄럽고 흔히 물결 모양인 가장자리를 가진 넓은 깔때기 모양이 됩니다. 표면은 젖었을 때 점액질에서 끈적거리는 성질을 띠다가 곧 건조해져 무광택이 되며 흔히 흙이나 낙엽 부스러기가 달라붙어 있습니다. 색은 상아빛 흰색에서 옅은 크림색이며 가장자리 근처에 흐릿한 장미빛 분홍에서 자주빛 분홍 얼룩이나 불분명한 동심원 띠가 있고, 나이가 들면서 노랗게 변하거나 옅은 황토색을 띱니다. 갓 표면은 수산화칼륨에 무반응에서 옅은 노란색 반응을 보이며, 갓 표피는 점액질 균사층(ixocutis) 구조입니다.",
+      "hymenium": "주름살은 폭이 좁고 촘촘하며 대에 붙은주름살에서 약간 내린주름살이고, 대 근처에서 간혹 갈라집니다. 처음에는 옅은 크림색에서 흰빛을 띠다가 곧 특유의 탁한 살구빛 분홍에서 분홍빛 크림색을 띠며, 노균이 되면 옅은 주황빛 담황색으로 변할 수 있습니다. 측낭상체와 연낭상체(대형 낭상체)는 드문드문 있고 눈에 잘 띄지 않으며 길이는 약 45 µm까지이고, 끝부분이 잘록한 바늘 모양에서 방추형입니다.",
+      "stipe": "대는 넓은 갓에 비해 짧고 단단하며 높이 2에서 10 cm, 두께 1에서 4.5 cm로 원통형이거나 밑동 쪽으로 가늘어지고 때때로 약간 편심생입니다. 처음에는 속이 차 있으나 결국 속이 비게 되며, 턱받이나 대주머니는 없습니다. 표면은 흰빛에서 옅은 크림색이고 어릴 때는 미세한 솜털이 있다가 나중에 매끄러워지며, 신선할 때 끈적이고 때로 얕은 오목한 자국이 있으며, 나이가 들거나 만지면 노랗게 되거나 옅은 황토색으로 변합니다.",
+      "flesh": "살은 두껍고 단단하며 부서지기 쉽고, 흰색이며 자를 때 색이 변하지 않지만 때때로 대에서는 약하게 노란빛을 띱니다. 상처를 입으면 살과 주름살에서 많은 양의 흰색 젖액이 나오는데, 공기에 노출되어도 색이 변하지 않으며 조직이나 흰 종이를 물들이지 않습니다. 냄새는 순하고 약한 과일 향이나 단내가 나며, 살과 젖액의 맛은 모두 서서히 또는 강하게 맵고 타는 듯합니다.",
+      "sporePrint": "포자문은 크림빛 흰색에서 옅은 분홍빛 황토색입니다. 담자포자는 타원형에서 아구형으로 크기는 6에서 8 × 4.5에서 6 µm이며, 최대 높이 0.5 µm의 아밀로이드 사마귀와 두꺼운 능선이 있어 불완전하거나 거의 완전한 그물눈 무늬를 이룹니다.",
+      "habitat": "6월부터 10월까지, 주로 7월 이후에 저지대부터 산악 지대의 무거운 점토질, 양토질, 모래질 또는 영양이 풍부한 토양에서 홀로, 무리로, 또는 균환과 줄을 이루어 발생합니다. 충적림, 미루나무 숲, 공원, 연못가, 풀밭 가장자리에서 주로 미루나무류와 사시나무류(Populus)와, 때때로 버드나무류(Salix)와 외생균근을 형성합니다.",
+      "uses": "강하게 맵고 타는 듯한 맛과 질긴 육질 때문에 일반적으로 식용 부적합으로 여겨집니다. 그럼에도 불구하고 세르비아, 튀르키예, 러시아를 포함한 남동부 및 동부 유럽 일부 지역에서는 매운맛을 제거하기 위해 오래 물에 담그거나 삶거나 절인 뒤 전통적으로 채취하여 식용합니다.",
+      "confusion": "Lactifluus vellereus, Lactifluus bertillonii, Lactifluus piperatus 같은 대형 흰색 젖버섯류는 살구빛 분홍색 기운이 없는 흰색에서 크림색 주름살과, 장미빛 분홍 얼룩이나 동심원 띠가 없는 갓으로 구별할 수 있습니다. 대형 흰빛 Russula속 버섯들은 젖액이 전혀 나오지 않습니다.",
+      "notes": "2025년 평가에서 이 종은 전 세계적으로 관심대상 (Least Concern)으로 분류되지만, 중부 유럽 일부 지역에서는 취약종으로 등재되어 있습니다. 대형 흰색 젖버섯류와 겉모습이 비슷하지만 흰 갓을 가진 Lactifluus 무리가 아니라 Lactarius속 Zonarii절에 속하며, 자실체에서는 항산화 및 세포독성 화합물이 연구되었습니다."
+    },
+    "lt": {
+      "description": "Lapuočių miškų, užliejamų miškų, parkų ir žolėtų pakraščių ektomikorizinis grybas, augantis ant žemės simbiozėje su tuopomis, drebulėmis ir gluosniais. Jis plačiai paplitęs Europoje, Šiaurės Azijoje, Šiaurės Afrikoje bei šiaurinėje ir kalnuotoje Šiaurės Amerikoje, vaisiakūnius brandina pavieniui, grupėmis arba ratais ir eilėmis.",
+      "cap": "Kepurėlė yra 5–30 cm skersmens, iš pradžių išgaubta su užsirietusiu, švelniai pūkuotu kraštu, vėliau išsiskleidžia į plokščią su įdubimu centre ir galiausiai tampa plačiai piltuviška lygiu, dažnai banguotu kraštu. Paviršius drėgnu oru gleivėtas ar lipnus, greitai nudžiūsta matinis ir dažnai būna aplipęs žemėmis ar lapų liekanomis; dramblio kaulo baltumo iki blyškiai kreminės spalvos, prie krašto su neryškiomis rožinėmis ar purpuriškai rožinėmis dėmėmis arba neryškiais koncentriniais ruožais, senstant gelsta arba tampa blyškiai ochrinis. Kepurėlės paviršiaus reakcija su kalio hidroksidu neigiama iki blyškiai gelsvos, o kepurėlės odelė yra iksokutis.",
+      "hymenium": "Lakšteliai siauri, tankūs ir priaugę iki šiek tiek nuaugę, prie koto kartais šakoti. Iš pradžių blyškiai kreminiai iki balkšvi, jie netrukus įgauna būdingą blankų kūno rožinį ar rausvai kreminį atspalvį, o senstant gali tapti blyškiai oranžiškai rusvi. Pleuromakrocistidės ir cheilomakrocistidės išsibarsčiusios, neryškios, iki maždaug 45 µm ilgio, adatiškos ar verpstiškos su susiaurėjimais viršūnėje.",
+      "stipe": "Kotas, palyginti su plačia kepurėle, yra trumpas ir tvirtas, 2–10 cm aukščio ir 1–4,5 cm storio, cilindriškas arba į pagrindą siaurėjantis, kartais šiek tiek ekscentriškas. Iš pradžių pilnaviduris, vėliau tampa tuščiaviduris, be rinkio ir išnaros; paviršius balkšvas iki blyškiai kreminis, jaunų vaisiakūnių smulkiai pūkuotas, vėliau lygus, šviežias lipnus, kartais su negiliomis duobutėmis, senstant arba palietus gelsta ar įgauna blyškiai ochrinį atspalvį.",
+      "flesh": "Trama stora, tvirta ir trapi, balta, perpjovus spalvos nekeičia, nors kote kartais silpnai gelsta. Pažeidus trama ir lakšteliai gausiai išskiria baltas pieniškas sultis, kurios ore spalvos nekeičia ir nedažo audinių ar balto popieriaus. Kvapas švelnus, silpnai vaisinis arba salsvas, o tiek tramos, tiek pieniškų sulčių skonis yra lėtai pasireiškiantis iki labai aštraus ir deginančio.",
+      "sporePrint": "Sporų milteliai kreminiai balti iki blyškiai rausvai ochriniai. Bazidiosporos elipsiškos iki beveik rutuliškos, 6–8 × 4,5–6 µm dydžio, išmargintos amiloidinėmis karpelėmis ir iki 0,5 µm aukščio storomis briaunelėmis, sudarančiomis dalinį ar beveik ištisinį tinklelį.",
+      "habitat": "Vaisiakūnius brandina nuo birželio iki spalio mėnesio, dažniausiai nuo liepos, pavieniui, grupėmis arba ratais ir eilėmis sunkioje molingoje, priemolio, smėlingoje ar maistingųjų medžiagų turtingoje dirvoje nuo žemumų iki kalnų juostos. Ektomikorizę sudaro daugiausia su tuopomis ir drebulėmis (Populus) bei kartais su gluosniais (Salix) užliejamuose miškuose, tuopynuose, parkuose, tvenkinių pakrantėse ir žolėtose pakelėse.",
+      "uses": "Dėl labai aštraus, deginančio skonio ir kietos tramos paprastai laikomas nevalgomu. Vis dėlto kai kuriose Pietryčių ir Rytų Europos dalyse, įskaitant Serbiją, Turkiją ir Rusiją, jis tradiciškai renkamas ir valgomas po ilgo mirkymo, virimo ar marinavimo, kad būtų pašalintas aštrumas.",
+      "confusion": "Didieji balti piengrybiai, tokie kaip Lactifluus vellereus, Lactifluus bertillonii ir Lactifluus piperatus, atskiriami pagal baltus ar kreminius lakštelius be kūno rožinio atspalvio ir kepurėles be rožinių dėmių ar koncentrinių juostų. Didžiosios balkšvosios Russula rūšys pieniškų sulčių neturi visai.",
+      "notes": "2025 m. vertinime ši rūšis pasauliniu mastu įvertinta kaip nekelianti susirūpinimo (Least Concern), nors kai kuriuose Vidurio Europos regionuose įtraukta į pažeidžiamų rūšių sąrašus. Nepaisant išorinio panašumo į didžiuosius baltus piengrybius, ji priklauso Lactarius genties Zonarii sekcijai, o ne baltakepurių Lactifluus grupei; jos vaisiakūniuose taip pat tirti antioksidaciniai ir citotoksiniai junginiai."
+    },
+    "lv": {
+      "description": "Ektomikorizas sēne lapu koku mežos, palieņu mežos, parkos un zālainās nomalēs, kas aug uz augsnes simbiozē ar papelēm, apsēm un vītoliem. Tā ir plaši izplatīta Eiropā, Ziemeļāzijā, Ziemeļāfrikā un Ziemeļamerikas ziemeļu un kalnu apgabalos, veidojot augļķermeņus pa vienam, grupās vai riņķos un rindās.",
+      "cap": "Cepurīte ir 5 līdz 30 cm plata, sākumā izliekta ar ieritinātu, smalki pūkainu malu, vēlāk izplešas plakana ar iedobumu vidū un beidzot kļūst plati piltuvveida ar gludu, bieži viļņotu malu. Virsma mitrā laikā ir gļotaina līdz lipīga, drīz nožūst matēta un bieži nes pielipušu augsni vai lapu paliekas; krāsa ir ziloņkaula balta līdz bāli krēmkrāsas ar blāviem sārtiem līdz purpursārtiem plankumiem vai neskaidrām koncentriskām joslām gar malu, vecumā dzeltē vai kļūst bāli okera krāsā. Cepurītes virsma ar kālija hidroksīdu reaģē negatīvi līdz bāli dzeltenīgi, un virsmiziņa ir iksokutiss.",
+      "hymenium": "Lapiņas ir šauras, ciešas un pieaugušas līdz nedaudz nolaidenas, reizēm pie kātiņa dakšveidā zarotas. Sākumā bāli krēmkrāsas līdz bālganas, tās drīz iegūst raksturīgu blāvi miesassārtu līdz sārtkrēmīgu nokrāsu un vecumā var kļūt bāli oranžokrainas. Pleiromakrocistīdas un heilomakrocistīdas ir izkliedētas, neuzkrītošas un līdz aptuveni 45 µm garas, adatveida līdz vārpstveida ar sašaurinājumiem galotnē.",
+      "stipe": "Kātiņš salīdzinājumā ar plato cepurīti ir īss un drukns, 2 līdz 10 cm garš un 1 līdz 4,5 cm resns, cilindrisks vai uz pamatni sašaurināts, reizēm nedaudz ekscentrisks. Sākumā blīvs, vēlāk kļūst dobs, bez gredzena un maksts; virsma ir bālgana līdz bāli krēmkrāsas, jaunībā smalki pūkaina, vēlāk gluda, svaigā stāvoklī lipīga, dažkārt ar sekliem iespiedumiem, un vecumā vai pieskaroties dzeltē vai iekrāsojas bāli okera tonī.",
+      "flesh": "Mīkstums ir biezs, stingrs un trausls, balts un griezumā nemainīgs, lai gan kātiņā reizēm vāji dzeltē. Bojājuma vietās mīkstums un lapiņas izdala bagātīgu baltu piensulu, kas gaisā nemaina krāsu un neiekrāso audus vai baltu papīru. Smarža ir maiga un viegli augļaina vai saldena, savukārt gan mīkstuma, gan piensulas garša ir lēnām līdz spēcīgi sīva un dedzinoša.",
+      "sporePrint": "Sporu birumraksts ir krēmbalts līdz bāli sārtoktrains. Bazīdijsporas ir elipsoīdas līdz gandrīz lodveida, 6 līdz 8 × 4,5 līdz 6 µm lielas, ar amiloīdām kārpiņām un līdz 0,5 µm augstiem, bieziem valnīšiem, kas veido daļēju līdz gandrīz pilnīgu tīklojumu.",
+      "habitat": "Augļķermeņus veido no jūnija līdz oktobrim, visbiežāk no jūlija, pa vienam, grupās vai riņķos un rindās smagā mālainā, smilšmāla, smilšainā vai barības vielām bagātā augsnē no zemienēm līdz kalnu joslai. Ektomikorizu veido galvenokārt ar papelēm un apsēm (Populus) un reizēm ar vītoliem (Salix) palieņu mežos, papeļu audzēs, parkos, dīķmalās un zālainās ceļmalās.",
+      "uses": "Stipri sīvās, dedzinošās garšas un sīkstā mīkstuma dēļ to parasti uzskata par neēdamu. Tomēr atsevišķos Dienvidaustrumeiropas un Austrumeiropas apgabalos, tostarp Serbijā, Turcijā un Krievijā, to tradicionāli ievāc un lieto uzturā pēc ilgstošas mērcēšanas, vārīšanas vai marinēšanas, lai novērstu sīvumu.",
+      "confusion": "Lielās baltās pienaines, piemēram, Lactifluus vellereus, Lactifluus bertillonii un Lactifluus piperatus, atšķiras ar baltām līdz krēmkrāsas lapiņām bez miesassārtās nokrāsas un cepurītēm bez sārtiem plankumiem vai koncentriskām joslām. Lielajām bālganajām Russula sugām piensulas nav vispār.",
+      "notes": "2025. gada vērtējumā suga pasaules mērogā novērtēta kā Neapdraudēta (Least Concern), lai gan dažos Centrāleiropas reģionos tā iekļauta jutīgo sugu kategorijā. Par spīti ārējai līdzībai ar lielajām baltajām pienainēm tā pieder Lactarius sekcijai Zonarii, nevis baltcepurīšu Lactifluus grupai, un tās augļķermeņos ir pētīti antioksidatīvi un citotoksiski savienojumi."
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende paddenstoel van loofbossen, ooibossen, parken en grazige bermen, die op de grond groeit in associatie met populieren, ratelpopulieren en wilgen. De soort komt wijdverspreid voor in Europa, Noord-Azië, Noord-Afrika en het noorden en de bergstreken van Noord-Amerika, en vormt vruchtlichamen alleenstaand, in groepen of in kringen en rijen.",
+      "cap": "De hoed is 5 tot 30 cm breed, aanvankelijk gewelfd met een ingerolde, fijn donzige rand, daarna uitspreidend tot vlak met een verdiept centrum en uiteindelijk breed trechtervormig met een gladde, vaak gegolfde rand. Het oppervlak is bij vocht slijmerig tot kleverig, droogt spoedig mat op en draagt vaak aanklevende aarde- of bladresten; het is ivoorwit tot bleek crèmekleurig met vage rozerode tot purperroze vlekken of onduidelijke concentrische zones nabij de rand, en vergeelt of verkleurt bleek okerkleurig bij veroudering. De hoedhuid reageert negatief tot bleek geelachtig met kaliumhydroxide, en de pileipellis is een ixocutis.",
+      "hymenium": "De lamellen zijn smal, dicht opeenstaand en aangehecht tot iets aflopend, nabij de steel soms gevorkt. Aanvankelijk bleek crèmekleurig tot witachtig, ontwikkelen ze al snel een kenmerkende doffe vleesroze tot rozecrème tint en kunnen ze op latere leeftijd bleek oranje-oker verkleuren. Pleuromacrocystiden en cheilomacrocystiden zijn verspreid aanwezig, onopvallend en tot ongeveer 45 µm lang, naaldvormig tot spoelvormig met apicale insnoeringen.",
+      "stipe": "De steel is kort en stevig in verhouding tot de brede hoed, 2 tot 10 cm hoog en 1 tot 4,5 cm dik, cilindrisch of naar de voet toe versmald en soms iets excentrisch. Aanvankelijk gevuld en uiteindelijk hol wordend, zonder ring of beurs; het oppervlak is witachtig tot bleek crèmekleurig, jong fijn donzig en later glad, vers kleverig, soms met ondiepe putjes, en vergeelt of verkleurt bleek okerkleurig bij veroudering of aanraking.",
+      "flesh": "Het vlees is dik, stevig en broos, wit en onveranderlijk bij doorsnijden, al vergeelt het soms zwak in de steel. Bij beschadiging scheiden vlees en lamellen overvloedig wit melksap af dat aan de lucht niet verkleurt en weefsel noch wit papier verkleurt. De geur is mild en zwak fruitig of zoetig, terwijl de smaak van zowel het vlees als de melk langzaam tot sterk scherp en branderig is.",
+      "sporePrint": "De sporee is crèmewit tot bleek roze-oker. De basidiosporen zijn ellipsoïde tot bijna bolvormig, 6 tot 8 × 4,5 tot 6 µm groot, geornamenteerd met amyloïde wratten en dikke richels tot 0,5 µm hoog die een gedeeltelijk tot vrijwel volledig netwerk vormen.",
+      "habitat": "Hij vormt vruchtlichamen van juni tot oktober, meestal vanaf juli, alleenstaand, in groepen of in kringen en rijen op zware klei-, leem-, zand- of voedselrijke bodems, van het laagland tot in montane zones. Hij vormt ectomycorrhiza voornamelijk met populieren en ratelpopulieren (Populus) en soms met wilgen (Salix) in alluviale bossen, populierenopstanden, parken, vijveroevers en grazige bermen.",
+      "uses": "Hij wordt doorgaans als oneetbaar beschouwd vanwege zijn sterk scherpe, branderige smaak en taaie vlees. In delen van Zuidoost- en Oost-Europa, waaronder Servië, Turkije en Rusland, wordt hij niettemin traditioneel verzameld en gegeten na langdurig weken, koken of inmaken om de scherpte te verwijderen.",
+      "confusion": "Grote witte melkzwammen zoals Lactifluus vellereus, Lactifluus bertillonii en Lactifluus piperatus zijn te onderscheiden aan hun witte tot crèmekleurige lamellen zonder vleesroze tint en aan hun hoeden zonder rozerode vlekken of concentrische zones. Grote witachtige Russula-soorten bezitten helemaal geen melksap.",
+      "notes": "Een beoordeling uit 2025 classificeert deze soort wereldwijd als niet bedreigd (Least Concern), hoewel hij in sommige Midden-Europese regio's als kwetsbaar wordt vermeld. Ondanks de oppervlakkige gelijkenis met grote witte melkzwammen behoort hij tot Lactarius sectie Zonarii en niet tot de withoedige Lactifluus-groep; zijn vruchtlichamen zijn onderzocht op antioxidatieve en cytotoxische verbindingen."
+    },
+    "no": {
+      "description": "En ektomykorrhizasopp i løvskoger, flomskoger, parker og gressrike skogbryn, der den vokser på bakken i samliv med popler, osp og selje eller vier. Den er vidt utbredt i Europa, Nord-Asia, Nord-Afrika samt nordlige og montane deler av Nord-Amerika, og danner fruktlegemer enkeltvis, i grupper eller i ringer og rekker.",
+      "cap": "Hatten er 5 til 30 cm bred, først hvelvet med innrullet, fint dunet kant, før den brer seg ut til flat med en sentral fordypning og til slutt bredt traktformet med glatt, ofte bølget kant. Overflaten er slimet til klebrig i fuktig vær, tørker raskt matt opp og har ofte vedhengende jord eller løvrester; den er elfenbenshvit til blekt kremfarget med svake rosarøde til purpurrosa flekker eller utydelige konsentriske soner nær kanten, og gulner eller blir blekt okerfarget med alderen. Hatthuden reagerer negativt til svakt gulaktig med kaliumhydroksid, og er en ixokutis.",
+      "hymenium": "Skivene er smale, tettstilte og tilvokste til svakt nedløpende, av og til gaffeldelte nær stilken. Til å begynne med er de blekt kremfargede til hvitaktige, men får snart et karakteristisk matt kjøttrosa til rosakremfarget skjær og kan bli blekt oransjeoker med alderen. Pleuromakrocystider og cheilomakrocystider er spredte, uanselige og opptil omkring 45 µm lange, nåleformede til spoleformede med innsnevringer i spissen.",
+      "stipe": "Stilken er kort og kraftig sammenlignet med den brede hatten, 2 til 10 cm høy og 1 til 4,5 cm tykk, sylindrisk eller avsmalnende mot basis, og av og til svakt eksentrisk. Den er først kompakt og blir etter hvert hul, uten ring eller slire; overflaten er hvitaktig til blekt kremfarget, fint dunet som ung og senere glatt, klebrig i frisk tilstand, av og til med grunne groper, og gulner eller får bleke okerfargede flekker med alder eller berøring.",
+      "flesh": "Kjøttet er tykt, fast og sprøtt, hvitt og uforanderlig ved gjennomskjæring, men gulner av og til svakt i stilken. Ved skade skiller kjøtt og skiver ut rikelig med hvit melkesaft som ikke endrer farge i luft og ikke misfarger vev eller hvitt papir. Lukten er mild og svakt fruktaktig eller søtlig, mens smaken av både kjøtt og melkesaft er langsomt til sterkt skarp og brennende.",
+      "sporePrint": "Sporepulveret er kremhvitt til blekt rosaoker. Basidiosporene er ellipsoide til nesten kulerunde, 6 til 8 × 4,5 til 6 µm, ornamentert med amyloide vorter og opptil 0,5 µm høye, tykke lister som danner et delvis til nesten fullstendig nettverk.",
+      "habitat": "Den setter fruktlegemer fra juni til oktober, hyppigst fra juli og utover, enkeltvis, i grupper eller i ringer og rekker på tung leirjord, moldrik, sandholdig eller næringsrik jord fra lavlandet til montane høydelag. Den danner ektomykorrhiza hovedsakelig med popler og osp (Populus) og av og til med selje og vier (Salix) i flomskoger, poppelbestand, parker, damkanter og gresskledde veikantstriper.",
+      "uses": "Den regnes generelt som uspiselig på grunn av den sterkt skarpe, brennende smaken og det seige kjøttet. I deler av Sørøst- og Øst-Europa, inkludert Serbia, Tyrkia og Russland, blir den likevel tradisjonelt sanket og spist etter langvarig utvanning, koking eller sylting for å fjerne skarpheten.",
+      "confusion": "Store hvite risker som Lactifluus vellereus, Lactifluus bertillonii og Lactifluus piperatus kan skilles ut ved at de har hvite til kremfargede skiver uten det kjøttrosa skjæret, samt hatter uten rosarøde flekker eller konsentriske soner. Store hvitaktige arter av Russula mangler melkesaft fullstendig.",
+      "notes": "En vurdering fra 2025 klassifiserer arten som Livskraftig (Least Concern) globalt, selv om den er oppført som sårbar i enkelte sentraleuropeiske regioner. Til tross for sin ytre likhet med store hvite risker tilhører den Lactarius seksjon Zonarii fremfor den hvithattede Lactifluus-gruppen, og fruktlegemene dens er blitt undersøkt for antioksidative og cytotoksiske forbindelser."
+    },
+    "pl": {
+      "description": "Grzyb ektomikoryzowy lasów liściastych, lasów łęgowych, parków i trawiastych obrzeży, rosnący na ziemi w powiązaniu z topolami, osikami i wierzbami. Jest szeroko rozpowszechniony w Europie, północnej Azji, Afryce Północnej oraz w północnych i górskich rejonach Ameryki Północnej; owocnikuje pojedynczo, w grupach lub w kręgach i rzędach.",
+      "cap": "Kapelusz ma 5 do 30 cm średnicy; początkowo jest wypukły z podwiniętym, delikatnie omszonym brzegiem, następnie rozpościera się do płaskiego z zagłębieniem pośrodku, a na koniec staje się szeroko lejkowaty o gładkim, często falistym brzegu. Powierzchnia jest śluzowata do lepkiej w stanie wilgotnym, wkrótce wysycha na matowo i często przylegają do niej cząstki gleby lub resztki liści; ma barwę kości słoniowej do bladokremowej ze słabymi różowawymi do purpuroworóżowych plamkami lub niewyraźnymi koncentrycznymi strefami przy brzegu, a z wiekiem żółknie lub przybiera bladoochrowy odcień. Powierzchnia kapelusza reaguje z wodorotlenkiem potasu negatywnie do bladożółtawego zabarwienia, a skórka kapelusza (pileipellis) ma budowę typu ixocutis.",
+      "hymenium": "Blaszki są wąskie, gęste i przyrośnięte do lekko zbiegających, niekiedy rozwidlone przy trzonie. Początkowo są bladokremowe do białawych, szybko nabierają charakterystycznego przytłumionego cielistoróżowego do różowokremowego odcienia, a z wiekiem mogą stawać się bladopomarańczowopłowe. Pleuromakrocystydy i cheilomakrocystydy są rozproszone, niepozorne i mają do około 45 µm długości, są igiełkowate do wrzecionowatych z przewężeniami na szczycie.",
+      "stipe": "Trzon jest krótki i krępy w stosunku do szerokiego kapelusza, ma 2 do 10 cm wysokości i 1 do 4,5 cm grubości, jest walcowaty lub zwężający się ku podstawie, a czasem lekko ekscentryczny. Początkowo pełny, z czasem staje się pusty, nie ma pierścienia ani pochwy; powierzchnia jest biaława do bladokremowej, za młodu delikatnie omszona, później gładka, w stanie świeżym lepka, czasem z płytkimi zagłębieniami, z wiekiem lub po uciśnięciu żółknąca bądź przebarwiająca się na bladoochrowo.",
+      "flesh": "Miąższ jest gruby, jędrny i kruchy, biały i niezmienny na przekroju, choć czasem słabo żółknie w trzonie. Po uszkodzeniu miąższ i blaszki wydzielają obfity biały sok mleczny, który nie zmienia barwy na powietrzu i nie plami tkanek ani białego papieru. Zapach jest łagodny i lekko owocowy lub słodkawy, natomiast smak zarówno miąższu, jak i mleczka jest powoli do silnie ostrego i piekącego.",
+      "sporePrint": "Wysyp zarodników jest kremowobiały do bladoróżowoochrowego. Bazydiospory są elipsoidalne do niemal kulistych, o wymiarach 6 do 8 × 4,5 do 6 µm, pokryte amyloidalnymi brodawkami i grubymi grzebieniami o wysokości do 0,5 µm, tworzącymi niepełną do niemal pełnej siateczkę.",
+      "habitat": "Owocnikuje od czerwca do października, najczęściej od lipca wzwyż, pojedynczo, w grupach lub w kręgach i rzędach na ciężkich glebach gliniastych, ilastych, piaszczystych lub zasobnych w składniki pokarmowe, od nizin po położenia górskie. Tworzy ektomikoryzę przede wszystkim z topolami i osikami (Populus) oraz sporadycznie z wierzbami (Salix) w lasach łęgowych, zadrzewieniach topolowych, parkach, nad brzegami stawów i na trawiastych poboczach.",
+      "uses": "Jest na ogół uznawany za niejadalny ze względu na silnie ostry, piekący smak i twardy miąższ. W niektórych regionach południowo-wschodniej i wschodniej Europy, w tym w Serbii, Turcji i Rosji, jest mimo to tradycyjnie zbierany i spożywany po długim moczeniu, gotowaniu lub marynowaniu w celu usunięcia ostrości.",
+      "confusion": "Duże białe mleczaje, takie jak Lactifluus vellereus, Lactifluus bertillonii i Lactifluus piperatus, można odróżnić po białych do kremowych blaszkach pozbawionych cielistoróżowego odcienia oraz po kapeluszach bez różowawych plam ani koncentrycznych stref. Duże białawe gatunki z rodzaju Russula w ogóle nie wydzielają soku mlecznego.",
+      "notes": "Ocena z 2025 roku klasyfikuje ten gatunek globalnie jako gatunek najmniejszej troski (Least Concern), choć w niektórych regionach Europy Środkowej jest uznawany za narażony. Pomimo powierzchownego podobieństwa do dużych białych mleczajów należy on do sekcji Zonarii rodzaju Lactarius, a nie do białokapeluszowej grupy Lactifluus; jego owocniki badano pod kątem związków o działaniu przeciwutleniającym i cytotoksycznym."
+    },
+    "pt": {
+      "description": "Fungo ectomicorrízico de bosques caducifólios, matas ripárias, parques e orlas relvadas, que cresce no solo em associação com choupos, choupos-tremulões e salgueiros. Encontra-se amplamente distribuído pela Europa, norte da Ásia, Norte de África e regiões setentrionais e montanhosas da América do Norte, frutificando isoladamente, em grupos ou em anéis e fileiras.",
+      "cap": "O chapéu tem 5 a 30 cm de diâmetro, começando convexo com a margem enrolada e finamente aveludada antes de se expandir para plano com uma depressão central e, por fim, amplamente infundibuliforme com a margem lisa e frequentemente ondulada. A superfície é viscosa a pegajosa quando húmida, secando rapidamente para um aspeto mate e retendo com frequência restos aderentes de solo ou folhas; é branco-marfim a creme-pálido com manchas ténues rosa-rosado a rosa-arroxeado ou zonas concêntricas indistintas junto à margem, amarelecendo ou tornando-se ocre-pálido com a idade. A superfície do chapéu reage de negativa a amarelado-pálido com hidróxido de potássio, e a pileipellis é uma ixocutis.",
+      "hymenium": "As lâminas são estreitas, apertadas e adnatas a ligeiramente decorrentes, ocasionalmente bifurcadas junto ao pé. Inicialmente creme-pálido a esbranquiçadas, desenvolvem rapidamente uma tonalidade característica rosa-carne baço a creme-rosado e podem tornar-se bege-alaranjado pálido com a idade. Os pleuromacrocistídios e queilomacrocistídios são dispersos, inconspícuos, com até cerca de 45 µm de comprimento, aciculados a fusiformes com constrições apicais.",
+      "stipe": "O pé é curto e robusto em relação ao chapéu largo, com 2 a 10 cm de altura e 1 a 4,5 cm de espessura, cilíndrico ou atenuado para a base, e por vezes ligeiramente excêntrico. Maciço de início e acabando por ficar oco, não apresenta anel nem volva; a superfície é esbranquiçada a creme-pálido, finamente aveludada quando jovem e depois lisa, pegajosa em fresco, ocasionalmente com depressões rasas, amarelecendo ou manchando-se de ocre-pálido com a idade ou o manuseamento.",
+      "flesh": "A carne é espessa, firme e quebradiça, branca e imutável ao corte, embora por vezes amareleça ligeiramente no pé. Quando ferida, a carne e as lâminas exsudam abundante látex branco leitoso que não muda de cor ao contacto com o ar nem mancha os tecidos ou papel branco. O odor é suave e ligeiramente frutado ou adocicado, enquanto o sabor tanto da carne como do leite é lenta a fortemente acre e ardente.",
+      "sporePrint": "A esporada é branco-creme a ocre-rosado pálido. Os basidiósporos são elipsoides a subglobosos, medindo 6 a 8 × 4,5 a 6 µm, ornamentados com verrugas amiloides e cristas espessas até 0,5 µm de altura que formam um retículo parcial a quase completo.",
+      "habitat": "Frutifica de junho a outubro, mais frequentemente a partir de julho, isoladamente, em grupos ou em anéis e fileiras em solos argilosos pesados, francos, arenosos ou ricos em nutrientes, desde terras baixas até altitudes montanas. Forma ectomicorriza sobretudo com choupos e choupos-tremulões (Populus) e ocasionalmente com salgueiros (Salix) em bosques aluviais, choupais, parques, margens de lagoas e orlas relvadas.",
+      "uses": "É geralmente considerado não comestível devido ao seu sabor fortemente acre e ardente e à carne rija. Em partes do sudeste e leste da Europa, incluindo a Sérvia, a Turquia e a Rússia, é contudo tradicionalmente colhido e consumido após demolha prolongada, fervura ou conserva em salmoura para remover o sabor acre.",
+      "confusion": "Os grandes lactários brancos, como Lactifluus vellereus, Lactifluus bertillonii e Lactifluus piperatus, distinguem-se pelas suas lâminas brancas a creme desprovidas da tonalidade rosa-carne e pelos chapéus sem manchas rosadas nem zonas concêntricas. As grandes espécies esbranquiçadas de Russula não possuem látex leitoso.",
+      "notes": "Uma avaliação de 2025 classifica esta espécie como pouco preocupante (Least Concern) a nível global, embora conste como vulnerável em algumas regiões da Europa central. Apesar da semelhança superficial com os grandes lactários brancos, pertence a Lactarius secção Zonarii e não ao grupo dos Lactifluus de chapéu branco, tendo os seus corpos frutíferos sido estudados quanto a compostos antioxidantes e citotóxicos."
+    },
+    "ro": {
+      "description": "Ciupercă ectomicorizană a pădurilor de foioase, a pădurilor ripariene, a parcurilor și a marginilor ierboase, care crește pe sol în asociere cu plopi, plopi tremurători și sălcii. Este larg răspândită în Europa, Asia de Nord, Africa de Nord și în regiunile nordice și montane ale Americii de Nord, fructificând izolat, în grupuri sau în cercuri și șiruri.",
+      "cap": "Pălăria are un diametru de 5 până la 30 cm, fiind inițial convexă cu marginea răsfrântă spre interior și fin pufos-catifelată, înainte de a se întinde până la plană cu o adâncitură centrală și, în cele din urmă, larg în formă de pâlnie, cu marginea netedă și adesea ondulată. Suprafața este vâscoasă până la lipicioasă pe vreme umedă, uscându-se curând cu aspect mat și reținând adesea resturi aderente de sol sau frunze; are culoarea alb-fildeș până la crem palid, cu pete slabe roz-trandafirii până la roz-purpurii sau zone concentrice neclare spre margine, îngălbenindu-se sau căpătând o nuanță ocru palid odată cu vârsta. Suprafața pălăriei reacționează negativ până la gălbui palid cu hidroxidul de potasiu, iar pileipelisul este de tip ixocutis.",
+      "hymenium": "Lamelele sunt înguste, dese și adnate până la ușor decurente, ocazional bifurcate în apropierea piciorului. Inițial crem palid până la albicioase, acestea capătă curând o nuanță caracteristică roz-carne stins până la crem-rozaliu și pot deveni portocaliu-gălbui palid la bătrânețe. Pleuromacrocistidele și cheilomacrocistidele sunt împrăștiate, neînsemnate și măsoară până la aproximativ 45 µm lungime, fiind aciculare până la fusiforme, cu îngustări apicale.",
+      "stipe": "Piciorul este scurt și robust în raport cu pălăria lată, având 2 până la 10 cm înălțime și 1 până la 4,5 cm grosime, cilindric sau subțiat spre bază și uneori ușor excentric. Plin la început și devenind în cele din urmă gol, nu are inel și nici volvă; suprafața este albicioasă până la crem palid, fin pufoasă în tinerețe și mai târziu netedă, lipicioasă în stare proaspătă, ocazional cu adâncituri superficiale, îngălbenindu-se sau pătându-se ocru palid odată cu vârsta sau la atingere.",
+      "flesh": "Carnea este groasă, fermă și casantă, albă și neschimbătoare la tăiere, deși uneori se îngălbenește slab în picior. La rănire, carnea și lamelele exsudă un latex lăptos alb abundent, care nu își schimbă culoarea la contactul cu aerul și nu pătează țesuturile sau hârtia albă. Mirosul este blând și ușor fructat sau dulceag, în timp ce gustul atât al cărnii, cât și al laptelui este lent până la puternic iute și arzător.",
+      "sporePrint": "Amprenta sporilor este alb-crem până la ocru-rozaliu palid. Bazidiosporii sunt elipsoidali până la subglobuloși, de 6 până la 8 × 4,5 până la 6 µm, ornamentați cu negi amiloizi și creste groase de până la 0,5 µm înălțime care formează un reticul parțial până la aproape complet.",
+      "habitat": "Fructifică din iunie până în octombrie, cel mai adesea începând din iulie, izolat, în grupuri sau în cercuri și șiruri pe soluri argiloase grele, lutoase, nisipoase sau bogate în nutrienți, din zonele de câmpie până la altitudini montane. Formează ectomicorize în principal cu plopi și plopi tremurători (Populus) și ocazional cu sălcii (Salix) în păduri aluviale, plopișuri, parcuri, pe malurile iazurilor și pe marginile ierboase.",
+      "uses": "Este considerată în general necomestibilă din cauza gustului puternic iute și arzător și a cărnii tari. În unele părți ale Europei de Sud-Est și de Est, inclusiv în Serbia, Turcia și Rusia, este totuși culeasă și consumată în mod tradițional după o înmuiere prelungită, fierbere sau murare pentru a elimina iuțeala.",
+      "confusion": "Lăptarii albi mari, precum Lactifluus vellereus, Lactifluus bertillonii și Lactifluus piperatus, se pot deosebi prin lamelele lor albe până la crem, lipsite de nuanța roz-carne, și prin pălăriile fără pete roz-trandafirii sau zone concentrice. Speciile mari albicioase din genul Russula nu prezintă deloc latex lăptos.",
+      "notes": "O evaluare din 2025 încadrează această specie la nivel global în categoria cu preocupare minimă (Least Concern), deși este menționată ca vulnerabilă în unele regiuni din Europa Centrală. În pofida asemănării superficiale cu lăptarii albi mari, aparține genului Lactarius, secția Zonarii, mai degrabă decât grupului Lactifluus cu pălărie albă, iar corpurile sale de fructificație au fost studiate pentru compușii antioxidanți și citotoxici."
+    },
+    "ru": {
+      "description": "Эктомикоризный гриб лиственных лесов, пойменных лесов, парков и травянистых опушек, растущий на почве в симбиозе с тополями, осинами и ивами. Широко распространён в Европе, Северной Азии, Северной Африке, а также в северных и горных районах Северной Америки; плодоносит поодиночке, группами либо кольцами и рядами.",
+      "cap": "Шляпка 5–30 см в диаметре, вначале выпуклая с подвёрнутым, тонко опушённым краем, затем раскрывается до плоской с вдавлением в центре и в итоге становится широко воронковидной с гладким, часто волнистым краем. Поверхность во влажную погоду слизистая до клейкой, вскоре высыхает до матовой и нередко несёт прилипшие частицы почвы или опавшие листья; окраска от цвета слоновой кости до бледно-кремовой со слабыми розоватыми до пурпурно-розовых пятнами или неясными концентрическими зонами у края, с возрастом желтеет или становится бледно-охристой. Поверхность шляпки с гидроксидом калия даёт реакцию от отрицательной до бледно-желтоватой, а пилеипеллис представляет собой иксокутис.",
+      "hymenium": "Пластинки узкие, частые, приросшие до слабо низбегающих, изредка разветвлённые у ножки. Вначале бледно-кремовые до беловатых, они вскоре приобретают характерный тусклый мясо-розовый до розовато-кремового оттенок, а с возрастом могут становиться бледно-оранжево-буроватыми. Плевромакроцистиды и хейломакроцистиды рассеянные, малозаметные, длиной до около 45 мкм, игольчатые до веретеновидных с перетяжками у вершины.",
+      "stipe": "Ножка короткая и крепкая по сравнению с широкой шляпкой, 2–10 см высотой и 1–4,5 см толщиной, цилиндрическая или сужающаяся к основанию, иногда слегка эксцентрическая. Сначала плотная, со временем становится полой, без кольца и вольвы; поверхность беловатая до бледно-кремовой, в молодости тонко опушённая, позже гладкая, в свежем состоянии клейкая, иногда с неглубокими вмятинами, с возрастом или при повреждении желтеет или приобретает бледно-охристый оттенок.",
+      "flesh": "Мякоть толстая, плотная и ломкая, белая, на срезе не меняет цвет, хотя в ножке иногда слегка желтеет. При повреждении мякоть и пластинки выделяют обильный белый млечный сок, который не изменяет окраску на воздухе и не окрашивает ткани или белую бумагу. Запах слабый, слегка фруктовый или сладковатый, тогда как вкус и мякоти, и млечного сока от медленно проявляющегося до сильно едкого и жгучего.",
+      "sporePrint": "Споровый порошок кремово-белый до бледно-розовато-охристого. Базидиоспоры от эллипсоидных до почти шаровидных, 6–8 × 4,5–6 мкм, с орнаментацией из амилоидных бородавок и толстых гребней высотой до 0,5 мкм, образующих неполную или почти полную сеточку.",
+      "habitat": "Плодоносит с июня по октябрь, чаще всего начиная с июля, поодиночке, группами либо кольцами и рядами на тяжёлых глинистых, суглинистых, песчаных или богатых питательными веществами почвах, от равнин до горных поясов. Образует эктомикоризу преимущественно с тополями и осинами (Populus) и изредка с ивами (Salix) в пойменных лесах, топольниках, парках, по берегам водоёмов и на травянистых обочинах.",
+      "uses": "Обычно считается несъедобным из-за сильно едкого, жгучего вкуса и жёсткой мякоти. Тем не менее в некоторых частях Юго-Восточной и Восточной Европы, включая Сербию, Турцию и Россию, его традиционно собирают и употребляют в пищу после длительного вымачивания, отваривания или соления для удаления едкости.",
+      "confusion": "Крупные белые млечники, такие как Lactifluus vellereus, Lactifluus bertillonii и Lactifluus piperatus, отличаются белыми или кремовыми пластинками без мясо-розового оттенка и шляпками без розовых пятен и концентрических зон. Крупные беловатые виды рода Russula вообще не выделяют млечного сока.",
+      "notes": "По оценке 2025 года этот вид в глобальном масштабе относится к категории вызывающих наименьшие опасения (Least Concern), хотя в некоторых регионах Центральной Европы он внесён в списки уязвимых видов. Несмотря на внешнее сходство с крупными белыми млечниками, он принадлежит к секции Zonarii рода Lactarius, а не к белошляпочной группе Lactifluus; его плодовые тела изучались как источник антиоксидантных и цитотоксических соединений."
+    },
+    "sk": {
+      "description": "Ektomykorízna huba listnatých lesov, lužných lesov, parkov a trávnatých okrajov, ktorá rastie na zemi v symbióze s topoľmi, osikami a vŕbami. Je široko rozšírená v Európe, severnej Ázii, severnej Afrike a v severnej aj horskej časti Severnej Ameriky, pričom plodí jednotlivo, v skupinách alebo v kruhoch a radoch.",
+      "cap": "Klobúk má priemer 5 až 30 cm, v mladosti je klenutý s podvinutým, jemne plstnatým okrajom, neskôr sa rozprestiera na plochý so stredovou preliačinou a napokon býva široko lievikovitý s hladkým, často zvlneným okrajom. Povrch je za vlhka slizký až lepkavý, zakrátko vysychá na matný a často na ňom lipnú zvyšky pôdy alebo lístia; má slonovinovú až bledokrémovú farbu so slabými ružovkastými až purpurovoružovými škvrnami alebo nezreteľnými sústrednými pásmi pri okraji a vekom žltne či nadobúda bledookrový odtieň. Pokožka klobúka reaguje s hydroxidom draselným negatívne až bledožlto a má stavbu typu ixocutis.",
+      "hymenium": "Lupene sú úzke, husté, prirastené až mierne zbiehavé, pri hlúbiku občas vidlicovito rozvetvené. Najprv sú bledokrémové až belavé, no čoskoro získavajú charakteristický matný mäsovoružový až ružovkastokrémový nádych a vekom môžu nadobudnúť bledo oranžovookrový odtieň. Pleuromakrocystidy a cheilomakrocystidy sú roztrúsené, nenápadné, dlhé približne do 45 µm, ihlicovité až vretenovité so zúženým vrcholom.",
+      "stipe": "Hlúbik je vzhľadom na široký klobúk krátky a statný, vysoký 2 až 10 cm a hrubý 1 až 4,5 cm, valcovitý alebo smerom k báze zúžený a niekedy mierne excentrický. Spočiatku je plný, neskôr dutý, bez prsteňa a pošvy; povrch je belavý až bledokrémový, v mladosti jemne plstnatý a neskôr hladký, za čerstva lepkavý, občas s plytkými jamkami a vekom či po otlačení žltne alebo nadobúda bledookrový odtieň.",
+      "flesh": "Dužina je hrubá, pevná a krehká, biela a na reze nemenná, hoci v hlúbiku niekedy slabo žltne. Pri poranení dužina aj lupene ronia hojné biele mlieko, ktoré na vzduchu nemení farbu a nezafarbuje pletivá ani biely papier. Vôňa je mierna a slabo ovocná alebo sladkastá, kým chuť dužiny aj mlieka je pomaly až silno štipľavá a pálivá.",
+      "sporePrint": "Výtrusný prach je krémovobiely až bledo ružovookrový. Bazídiospóry sú elipsoidné až takmer guľovité, veľké 6 až 8 × 4,5 až 6 µm, zdobené amyloidnými bradavkami a hrubými hrebienkami vysokými do 0,5 µm, ktoré tvoria neúplnú až takmer úplnú sieťku.",
+      "habitat": "Plodí od júna do októbra, najčastejšie od júla, jednotlivo, v skupinách alebo v kruhoch a radoch na ťažkých ílovitých, hlinitých, piesočnatých alebo živinami bohatých pôdach od nížin až po horské polohy. Ektomykorízu tvorí predovšetkým s topoľmi a osikami (Populus) a príležitostne s vŕbami (Salix) v lužných lesoch, topoľových porastoch, parkoch, na brehoch rybníkov a trávnatých okrajoch.",
+      "uses": "Pre silne štipľavú, pálivú chuť a tuhú dužinu sa spravidla považuje za nejedlú. V niektorých častiach juhovýchodnej a východnej Európy vrátane Srbska, Turecka a Ruska sa napriek tomu tradične zbiera a konzumuje po dlhom máčaní, varení alebo nakladaní, ktoré odstraňuje štipľavosť.",
+      "confusion": "Veľké biele rýdziky, ako sú Lactifluus vellereus, Lactifluus bertillonii a Lactifluus piperatus, sa dajú odlíšiť podľa bielych až krémových lupeňov bez mäsovoružového nádychu a podľa klobúkov bez ružovkastých škvŕn či sústredných pásov. Veľké belavé druhy rodu Russula vôbec neronia mlieko.",
+      "notes": "Hodnotenie z roku 2025 zaraďuje tento druh globálne ako najmenej ohrozený (Least Concern), hoci v niektorých stredoeurópskych oblastiach je vedený ako zraniteľný. Napriek povrchovej podobnosti s veľkými bielymi rýdzikmi patrí do rodu Lactarius, sekcie Zonarii, nie do skupiny bieloklobúkových druhov rodu Lactifluus, a jeho plodnice sa skúmali z hľadiska antioxidačných a cytotoxických zlúčenín."
+    },
+    "sl": {
+      "description": "Ektomikorizna goba listnatih gozdov, obrežnih gozdov, parkov in travnatih robov, ki raste na tleh v sožitju s topoli, trepetlikami in vrbami. Široko je razširjena po Evropi, severni Aziji, severni Afriki ter severnih in gorskih predelih Severne Amerike, kjer raste posamič, v skupinah ali v krogih in vrstah.",
+      "cap": "Klobuk meri 5 do 30 cm v premeru; sprva je izbočen s spodvihanim, drobno polstenim robom, nato se razpre v ravnega z vdrto sredino in nazadnje postane široko lijakast z gladkim, pogosto valovitim robom. Površina je v vlažnem vremenu sluzasta do lepljiva, kmalu se posuši v mat in pogosto nosi oprijete delce prsti ali ostanke listja; je slonokoščene do bledo kremne barve z rahlimi rožnatimi do škrlatno rožnatimi pegami ali nejasnimi koncentričnimi pasovi ob robu, s starostjo pa porumeni ali postane bledo okrasta. Površina klobuka reagira s kalijevim hidroksidom negativno do bledo rumenkasto, kožica klobuka (pileipelis) pa je iksokutis.",
+      "hymenium": "Lističi so ozki, gosti in priraščeni do rahlo porasli po betu ter občasno viličasti ob betu. Sprva so bledo kremni do belkasti, kmalu dobijo značilen zamolklo mesnato rožnat do rožnato kremen nadih, v starosti pa lahko postanejo bledo oranžno rjavkasti. Plevromakrocistide in heilomakrocistide so razpršene, neopazne in dolge do okoli 45 µm, igličaste do vretenaste z vršnimi zožitvami.",
+      "stipe": "Bet je glede na širok klobuk kratek in čvrst, visok 2 do 10 cm in debel 1 do 4,5 cm, valjast ali proti dnišču zožen ter včasih rahlo ekscentričen. Sprva je poln, sčasoma pa postane votel, nima obročka ali ovojnice; površina je belkasta do bledo kremna, v mladosti drobno polstena in pozneje gladka, v svežem stanju lepljiva, občasno s plitvimi jamicami, s starostjo ali na dotik pa porumeni ali dobi bledo okraste lise.",
+      "flesh": "Meso je debelo, čvrsto in krhko, belo in ob prerezu nespremenljivo, čeprav v betu včasih rahlo porumeni. Ob poškodbi meso in lističi izločajo obilen bel mleček, ki na zraku ne spreminja barve in ne obarva tkiv ali belega papirja. Vonj je blag in rahlo saden ali sladkast, medtem ko je okus mesa in mlečka počasi do močno pekoč in oster.",
+      "sporePrint": "Trosni prah je kremno bel do bledo rožnato okrast. Bazidiospore so elipsoidne do skoraj okrogle, 6 do 8 × 4,5 do 6 µm, okrašene z amiloidnimi bradavicami in debelimi grebeni, visokimi do 0,5 µm, ki tvorijo delno do skoraj popolno mrežico.",
+      "habitat": "Raste od junija do oktobra, najpogosteje od julija dalje, posamič, v skupinah ali v krogih in vrstah na težkih glinenih, ilovnatih, peščenih ali s hranili bogatih tleh, od nižin do gorskih leg. Ektomikorizo tvori predvsem s topoli in trepetlikami (Populus) ter občasno z vrbami (Salix) v obrežnih gozdovih, topolovih sestojih, parkih, ob robovih ribnikov in na travnatih obcestnih pasovih.",
+      "uses": "Na splošno velja za neužitno zaradi močno pekočega, ostrega okusa in žilavega mesa. V nekaterih delih jugovzhodne in vzhodne Evrope, vključno s Srbijo, Turčijo in Rusijo, jo kljub temu tradicionalno nabirajo in uživajo po dolgotrajnem namakanju, prevrevanju ali vlaganju, s čimer odstranijo pekočino.",
+      "confusion": "Velike bele mlečnice, kot so Lactifluus vellereus, Lactifluus bertillonii in Lactifluus piperatus, se ločijo po belih do kremnih lističih brez mesnato rožnatega nadiha ter po klobukih brez rožnatih lis ali koncentričnih pasov. Velike belkaste vrste rodu Russula sploh nimajo mlečka.",
+      "notes": "Ocena iz leta 2025 to vrsto globalno uvršča med najmanj ogrožene vrste (Least Concern), čeprav je v nekaterih srednjeevropskih območjih navedena kot ranljiva. Kljub površinski podobnosti z velikimi belimi mlečnicami spada v sekcijo Zonarii rodu Lactarius in ne v beloklobučno skupino Lactifluus; njene trosnjake so preučevali glede antioksidativnih in citotoksičnih spojin."
+    },
+    "sr": {
+      "description": "Ектомикоризна гљива листопадних шума, приобалних шума, паркова и травнатих рубова, која расте на тлу у заједници са тополама, јасикама и врбама. Широко је распрострањена широм Европе, северне Азије, северне Африке, као и у северним и планинским деловима Северне Америке, а плодоноси појединачно, у групама или у круговима и низовима.",
+      "cap": "Шешир је пречника 5 до 30 cm, у почетку испупчен са повијеном, фино маљавом ивицом, пре него што се рашири до равног са удубљењем у средишту и на крају постане широко левкаст са глатком, често таласастом ивицом. Површина је слузава до лепљива по влажном времену, убрзо се суши у мат и често носи прилепљене честице земљишта или остатке лишћа; боје је слоноваче до бледокремасте са слабим ружичастим до пурпурноружичастим пегама или нејасним концентричним зонама уз ивицу, а са старошћу жути или постаје бледоокер. Површина шешира са калијум-хидроксидом реагује негативно до бледожућкасто, а кожица шешира (пилеипелис) је иксокутис.",
+      "hymenium": "Листићи су уски, густи и прирасли до благо силазни, повремено рачвасти уз дршку. У почетку бледокремасти до беличасти, убрзо добијају карактеристичну загаситу месноружичасту до ружичастокремасту нијансу, а у старости могу постати бледонаранџасто-окерасти. Плевромакроцистиде и хеиломакроцистиде су расуте, неупадљиве и дуге до око 45 µm, игличасте до вретенасте са сужењима на врху.",
+      "stipe": "Дршка је кратка и снажна у односу на широк шешир, висока 2 до 10 cm и дебела 1 до 4,5 cm, цилиндрична или сужена према основи, а понекад благо ексцентрична. У почетку пуна, временом постаје шупља, нема прстена нити овоја; површина је беличаста до бледокремаста, у младости фино маљава, касније глатка, у свежем стању лепљива, повремено са плитким удубљењима, а са старошћу или при додиру жути или поприма бледоокер нијансу.",
+      "flesh": "Месо је дебело, чврсто и крто, бело и непроменљиво на пресеку, мада у дршци понекад благо пожути. При оштећењу месо и листићи обилно луче бели млечни сок који на ваздуху не мења боју и не оставља мрље на ткивима нити на белом папиру. Мирис је благ и слабо воћни или слаткаст, док је укус и меса и млека од споро наступајућег до изразито љутог и пекућег.",
+      "sporePrint": "Отисак спора је кремастобео до бледоружичасто-окер. Базидиоспоре су елипсоидне до скоро лоптасте, 6 до 8 × 4,5 до 6 µm, украшене амилоидним брадавицама и дебелим гребенима високим до 0,5 µm који граде делимичну до готово потпуну мрежицу.",
+      "habitat": "Плодоноси од јуна до октобра, најчешће од јула надаље, појединачно, у групама или у круговима и низовима на тешким глиновитим, иловастим, песковитим или хранљивим материјама богатим земљиштима, од низија до планинских предела. Гради ектомикоризу првенствено са тополама и јасикама (Populus), а повремено и са врбама (Salix) у алувијалним шумама, топољацима, парковима, дуж обала бара и на травнатим ивицама.",
+      "uses": "Углавном се сматра нејестивом због изразито љутог, пекућег укуса и жилавог меса. У појединим деловима југоисточне и источне Европе, укључујући Србију, Турску и Русију, ипак се традиционално сакупља и једе након дуготрајног натапања, кувања или кисељења ради уклањања љутине.",
+      "confusion": "Крупне беле млечнице као што су Lactifluus vellereus, Lactifluus bertillonii и Lactifluus piperatus могу се разликовати по белим до кремастим листићима без месноружичасте нијансе, као и по шеширима без ружичастих пега и концентричних зона. Крупне беличасте врсте рода Russula уопште немају млечни сок.",
+      "notes": "Процена из 2025. године сврстава ову врсту на глобалном нивоу у категорију најмање забринутости (Least Concern), иако се у неким средњоевропским областима води као рањива. Упркос површној сличности са крупним белим млечницама, она припада секцији Zonarii рода Lactarius, а не групи Lactifluus са белим шеширом; њена плодна тела су проучавана због антиоксидативних и цитотоксичних једињења."
+    },
+    "sv": {
+      "description": "En ektomykorrhizasvamp i lövskogar, strandskogar, parker och gräsrika bryn, där den växer på marken i symbios med popplar, asp och pilar. Den har en vid utbredning i Europa, norra Asien, Nordafrika samt norra och montana delar av Nordamerika, och bildar fruktkroppar enstaka, i grupper eller i häxringar och rader.",
+      "cap": "Hatten är 5 till 30 cm bred, till en början välvd med inrullad, fint luden kant, innan den breder ut sig till plan med en central nedsänkning och slutligen blir brett trattformad med slät, ofta vågig kant. Ytan är slemmig till klibbig i fuktigt väder, torkar snart matt och bär ofta vidhäftande jord eller lövrester; den är elfenbensvit till blekt gräddvit med svaga rosaröda till purpurrosa fläckar eller otydliga koncentriska bälten nära kanten och gulnar eller blir blekt ockrafärgad med åldern. Hatthuden reagerar negativt till svagt gulaktigt med kaliumhydroxid och är en ixokutis.",
+      "hymenium": "Skivorna är smala, tätt sittande och vidväxta till svagt nedlöpande, ibland gaffelgrenade nära foten. Till en början är de blekt gräddfärgade till vitaktiga, men får snart en karakteristisk matt köttröd-rosa till rosagräddig ton och kan bli blekt orangeockra med åldern. Pleuromakrocystider och keilomakrocystider är spridda, oansenliga och upp till omkring 45 µm långa, nålformade till spolformade med apikala insnörningar.",
+      "stipe": "Foten är kort och kraftig i förhållande till den breda hatten, 2 till 10 cm hög och 1 till 4,5 cm tjock, cylindrisk eller avsmalnande mot basen och ibland något excentrisk. Den är till en början kompakt och blir så småningom ihålig, utan ring eller slida; ytan är vitaktig till blekt gräddfärgad, fint luden som ung och senare slät, klibbig som färsk, ibland med grunda gropar, och gulnar eller får blekt ockrafärgade fläckar med åldern eller vid beröring.",
+      "flesh": "Köttet är tjockt, fast och sprött, vitt och oföränderligt i snitt, men gulnar ibland svagt i foten. Vid skada utsöndrar kött och skivor rikligt med vit mjölksaft som inte ändrar färg i kontakt med luft och inte missfärgar vävnad eller vitt papper. Lukten är mild och svagt fruktig eller sötaktig, medan smaken hos både kött och mjölksaft är långsamt till starkt skarp och brännande.",
+      "sporePrint": "Sporpulvret är gräddvitt till blekt rosaockra. Basidiosporerna är ellipsoida till nästan klotrunda, 6 till 8 × 4,5 till 6 µm, ornamenterade med amyloida vårtor och upp till 0,5 µm höga, tjocka åsar som bildar ett ofullständigt till nästan fullständigt nätverk.",
+      "habitat": "Den bildar fruktkroppar från juni till oktober, oftast från juli och framåt, enstaka, i grupper eller i ringar och rader på tung lerjord, mullrik, sandig eller näringsrik mark från lågland till montana höjdlägen. Den bildar ektomykorrhiza främst med popplar och asp (Populus) och ibland med pilar (Salix) i svämskogar, poppelbestånd, parker, dammkanter och gräsbevuxna vägkanter.",
+      "uses": "Den betraktas i allmänhet som oätlig på grund av sin starkt skarpa, brännande smak och sitt sega kött. I delar av sydöstra och östra Europa, däribland Serbien, Turkiet och Ryssland, plockas och äts den dock traditionellt efter långvarig blötläggning, kokning eller inläggning för att ta bort skärpan.",
+      "confusion": "Stora vita riskor som Lactifluus vellereus, Lactifluus bertillonii och Lactifluus piperatus kan skiljas genom sina vita till gräddfärgade skivor som saknar den köttrosa tonen, samt hattar utan rosaröda fläckar eller koncentriska bälten. Stora vitaktiga arter av Russula saknar mjölksaft helt och hållet.",
+      "notes": "En bedömning från 2025 klassificerar arten som Livskraftig (Least Concern) globalt, även om den listas som sårbar i vissa centraleuropeiska regioner. Trots sin yttre likhet med stora vita riskor hör den till Lactarius sektion Zonarii snarare än den vithattade Lactifluus-gruppen, och dess fruktkroppar har studerats för antioxidativa och cytotoxiska föreningar."
+    },
+    "tr": {
+      "description": "Yaprak döken ormanlarda, nehir kıyısı ormanlarında, parklarda ve çimenlik kenarlarda, kavaklar, titrek kavaklar ve söğütlerle ortakyaşam kurarak toprakta yetişen bir ektomikorizal mantardır. Avrupa, Kuzey Asya, Kuzey Afrika ile Kuzey Amerika'nın kuzey ve dağlık kesimlerinde yaygın olarak dağılış gösterir; tek tek, gruplar hâlinde ya da halkalar ve sıralar oluşturarak meyve verir.",
+      "cap": "Şapka 5 ila 30 cm çapındadır; başlangıçta kenarı içe kıvrık ve ince tüylü olup dışbükeydir, ardından ortası çukur düz bir biçime açılır ve son olarak kenarı pürüzsüz, çoğu kez dalgalı geniş huni şeklini alır. Yüzeyi ıslakken sümüksü ila yapışkandır, kısa sürede matlaşarak kurur ve çoğu zaman üzerinde yapışmış toprak veya yaprak artıkları taşır; fildişi beyazından soluk krem rengine uzanan renkte olup kenara yakın bölgelerde soluk gül pembesi ila morumsu pembe lekeler veya belirsiz eş merkezli kuşaklar taşır ve yaşlandıkça sararır ya da soluk aşı sarısına döner. Şapka yüzeyi potasyum hidroksit ile negatiften soluk sarımsıya kadar tepkime verir ve şapka derisi bir iksokutistir.",
+      "hymenium": "Lameller dar, sık ve sapa bitişik ila hafifçe sapa doğru uzanıcıdır, sap yakınında zaman zaman çatallanır. Başlangıçta soluk kremden beyazımsıya dönük renkteyken kısa sürede belirgin bir donuk et pembesi ila pembemsi krem tonu kazanır ve yaşlandıkça soluk turuncu-sarımtırak renge dönebilir. Pleuromakrosistitler ve keilomakrosistitler dağınık, göze çarpmayan ve yaklaşık 45 µm'ye kadar uzunluktadır; uç kısımlarında boğumlanmalar bulunan iğnemsi ila iğ biçimli yapılardır.",
+      "stipe": "Sap geniş şapkaya kıyasla kısa ve sağlam yapılıdır; 2 ila 10 cm boyunda ve 1 ila 4,5 cm kalınlığındadır, silindirik veya tabana doğru daralan ve bazen hafifçe eksen dışı konumdadır. Başlangıçta içi dolu olup zamanla içi boşalır, yüzük veya kılıfı yoktur; yüzeyi beyazımsıdan soluk krem rengine kadardır, gençken ince tüylü ve sonrasında pürüzsüzdür, tazeyken yapışkandır, bazen sığ çukurluklar taşır ve yaşlandıkça ya da dokunulduğunda sararır veya soluk aşı sarısı lekelenir.",
+      "flesh": "Et kısmı kalın, sert ve kırılgandır; beyazdır ve kesildiğinde renk değiştirmez, ancak sapta bazen hafifçe sararabilir. Zedelenen et ve lameller, havayla temas ettiğinde renk değiştirmeyen ve dokuları ya da beyaz kâğıdı boyamayan bol miktarda beyaz sütlü lateks salgılar. Kokusu hafif ve belli belirsiz meyvemsi veya tatlımsıdır; buna karşın hem etinin hem de sütünün tadı yavaş yavaş ortaya çıkan ila güçlü biçimde acı ve yakıcıdır.",
+      "sporePrint": "Spor izi krem beyazından soluk pembemsi aşı sarısına kadardır. Bazidiosporlar elipsoitten neredeyse küresele kadardır, 6 ila 8 × 4,5 ila 6 µm boyutlarındadır ve kısmi ila neredeyse tam bir ağsı yapı oluşturan amiloid siğiller ile 0,5 µm'ye kadar yükseklikte kalın sırtlarla süslüdür.",
+      "habitat": "Haziran'dan Ekim'e kadar, en sık Temmuz'dan itibaren, ovalardan dağlık yükseltilere kadar ağır killi, tınlı, kumlu veya besince zengin topraklarda tek tek, gruplar hâlinde ya da halkalar ve sıralar oluşturarak meyve verir. Alüvyon ormanlarında, kavaklıklarda, parklarda, gölet kenarlarında ve çimenlik yol kenarlarında başlıca kavaklar ve titrek kavaklarla (Populus), zaman zaman da söğütlerle (Salix) ektomikoriza oluşturur.",
+      "uses": "Güçlü biçimde acı, yakıcı tadı ve sert eti nedeniyle genellikle yenmez olarak kabul edilir. Bununla birlikte Sırbistan, Türkiye ve Rusya dâhil olmak üzere Güneydoğu ve Doğu Avrupa'nın bazı bölgelerinde, acılığını gidermek amacıyla uzun süre suda bekletme, haşlama veya salamura işlemlerinden sonra geleneksel olarak toplanıp tüketilir.",
+      "confusion": "Lactifluus vellereus, Lactifluus bertillonii ve Lactifluus piperatus gibi iri beyaz sütlü mantarlar, et pembesi tonundan yoksun beyaz ila krem rengi lamelleriyle ve gül pembesi lekeler ya da eş merkezli kuşaklar içermeyen şapkalarıyla ayırt edilebilir. İri beyazımsı Russula türlerinde ise sütlü lateks hiç bulunmaz.",
+      "notes": "2025 yılına ait bir değerlendirme bu türü küresel ölçekte Asgari Endişe (Least Concern) kategorisinde sınıflandırmaktadır, ancak bazı Orta Avrupa bölgelerinde hassas olarak listelenmiştir. İri beyaz sütlü mantarlarla olan yüzeysel benzerliğine rağmen beyaz şapkalı Lactifluus grubundan ziyade Lactarius cinsi Zonarii seksiyonuna aittir ve meyve gövdeleri antioksidan ve sitotoksik bileşikler açısından incelenmiştir."
+    },
+    "uk": {
+      "description": "Ектомікоризний гриб листяних лісів, заплавних лісів, парків і трав'янистих узлісь, що росте на ґрунті у симбіозі з тополями, осиками та вербами. Широко поширений у Європі, північній Азії, Північній Африці, а також у північних і гірських районах Північної Америки; плодоносить поодинці, групами або кільцями й рядами.",
+      "cap": "Шапинка 5–30 см у діаметрі, спочатку опукла із загнутим усередину тонко опушеним краєм, згодом розгортається до плоскої з увігнутим центром і зрештою стає широко лійкоподібною з гладеньким, часто хвилястим краєм. Поверхня у вологу погоду слизувата до клейкої, невдовзі підсихає до матової й нерідко несе прилиплі часточки ґрунту або рештки листя; забарвлення від кольору слонової кістки до блідо-кремового зі слабкими рожевуватими до пурпурово-рожевих плямами або невиразними концентричними зонами біля краю, з віком жовтіє або стає блідо-вохристою. Поверхня шапинки з гідроксидом калію реагує негативно або набуває блідо-жовтуватого відтінку, а пілеїпеліс є іксокутисом.",
+      "hymenium": "Пластинки вузькі, густі, прирослі до злегка збіжних, зрідка розгалужені біля ніжки. Спочатку блідо-кремові до білуватих, вони незабаром набувають характерного тьмяного м'ясо-рожевого до рожевувато-кремового відтінку, а з віком можуть ставати блідо-жовтогарячо-вохристими. Плевромакроцистиди та хейломакроцистиди розсіяні, малопомітні, завдовжки до близько 45 мкм, голчасті до веретеноподібних із перетяжками біля верхівки.",
+      "stipe": "Ніжка коротка й міцна відносно широкої шапинки, 2–10 см заввишки та 1–4,5 см завтовшки, циліндрична або звужена до основи, іноді злегка ексцентрична. Спочатку суцільна, з часом стає порожнистою, не має кільця чи вольви; поверхня білувата до блідо-кремової, замолоду тонко опушена, пізніше гладенька, у свіжому стані клейка, подекуди з неглибокими вм'ятинами, з віком або при натисканні жовтіє чи набуває блідо-вохристого відтінку.",
+      "flesh": "М'якуш товстий, щільний і ламкий, білий і не змінює кольору на зрізі, хоча в ніжці іноді злегка жовтіє. При пошкодженні м'якуш і пластинки виділяють рясний білий молочний сік, який не змінює забарвлення на повітрі та не забарвлює тканини чи білий папір. Запах слабкий і трохи фруктовий або солодкуватий, тоді як смак і м'якуша, і молочного соку — від повільно наростаючого до сильно їдкого та пекучого.",
+      "sporePrint": "Споровий порошок кремово-білий до блідо-рожевувато-вохристого. Базидіоспори еліпсоїдні до майже кулястих, 6–8 × 4,5–6 мкм, орнаментовані амілоїдними бородавками й товстими гребенями заввишки до 0,5 мкм, що утворюють неповну або майже повну сіточку.",
+      "habitat": "Плодоносить із червня по жовтень, найчастіше починаючи з липня, поодинці, групами або кільцями й рядами на важких глинистих, суглинкових, піщаних чи багатих на поживні речовини ґрунтах, від рівнин до гірських висот. Утворює ектомікоризу переважно з тополями та осиками (Populus) і зрідка з вербами (Salix) у заплавних лісах, топольниках, парках, на берегах ставків і трав'янистих узбіччях.",
+      "uses": "Зазвичай вважається неїстівним через сильно їдкий, пекучий смак і жорсткий м'якуш. Проте в деяких частинах Південно-Східної та Східної Європи, зокрема в Сербії, Туреччині й Росії, його традиційно збирають та споживають після тривалого вимочування, відварювання або соління для усунення їдкості.",
+      "confusion": "Великі білі молочники, такі як Lactifluus vellereus, Lactifluus bertillonii та Lactifluus piperatus, відрізняються білими або кремовими пластинками без м'ясо-рожевого відтінку та шапинками без рожевих плям чи концентричних зон. Великі білуваті види роду Russula взагалі не виділяють молочного соку.",
+      "notes": "За оцінкою 2025 року цей вид у глобальному масштабі належить до категорії таких, що перебувають під найменшою загрозою (Least Concern), хоча в деяких регіонах Центральної Європи його занесено до вразливих. Попри зовнішню подібність до великих білих молочників, він належить до секції Zonarii роду Lactarius, а не до білошапинкової групи Lactifluus; його плодові тіла досліджували на наявність антиоксидантних і цитотоксичних сполук."
+    },
+    "zh": {
+      "description": "一种生长在落叶林、河岸林、公园及草地边缘地面上的外生菌根真菌，与杨树、山杨和柳树共生。广泛分布于欧洲、亚洲北部、北非以及北美洲北部和山地地区，常单生、群生或成蘑菇圈与行列状生长。",
+      "cap": "菌盖直径5至30厘米；初期呈凸圆状，边缘内卷且具细绒毛，随后展开至平展并具中央凹陷，最终呈宽漏斗形，边缘光滑且常呈波浪状。菌盖表面湿时黏滑至发黏，不久干燥呈无光泽，常黏附泥土或落叶碎屑；呈象牙白至淡奶油色，近边缘处带有淡玫瑰粉红至紫粉色斑点或不明显的同心环带，随年龄增长变黄或呈淡赭色。菌盖表面遇氢氧化钾呈阴性至淡黄色反应，菌盖表皮为黏质平伏菌丝皮层。",
+      "hymenium": "菌褶窄而密集，直生至略微延生，近菌柄处偶有分叉。初期为淡奶油色至近白色，很快呈现出特有的暗肉粉色至粉红奶油色调，老熟后可能转为淡橙浅黄色。侧生大型囊状体和褶缘大型囊状体散生而不显眼，长可达约45 µm，呈针状至纺锤形且顶端缢缩。",
+      "stipe": "菌柄相对于宽大的菌盖而言短而粗壮，高2至10厘米，粗1至4.5厘米，呈圆柱形或向基部渐细，有时略偏心生。初期实心，最终变为中空，无菌环和菌托；表面近白色至淡奶油色，幼时具细绒毛，后期光滑，新鲜时发黏，偶有浅凹坑，随年龄增长或受触碰后变黄或呈淡赭色。",
+      "flesh": "菌肉厚实、坚硬而易碎，白色，切开后不变色，不过菌柄内有时会轻微泛黄。受伤时，菌肉和菌褶会流出大量白色乳汁，乳汁暴露于空气中不变色，也不会使组织或白纸着色。气味温和，略带果香或微甜，而菌肉和乳汁的味道均由缓慢转为强烈的辛辣灼痛感。",
+      "sporePrint": "孢子印呈奶油白色至淡粉赭色。担孢子椭圆形至近球形，大小为6至8 × 4.5至6 µm，表面具淀粉质疣突以及高可达0.5 µm的粗棱脊，形成不完整至近完整的网纹。",
+      "habitat": "六月至十月出菇，最常见于七月以后，在重黏土、壤土、沙土或富含养分的土壤上，从低地到山地海拔单生、群生或成圈、成行生长。主要与杨树和山杨（Populus）形成外生菌根，偶尔也与柳树（Salix）共生，常见于冲积林、杨树林、公园、池塘边缘和草地路边。",
+      "uses": "由于其强烈的辛辣灼痛感及坚韧的肉质，通常被视为不可食。尽管如此，在包括塞尔维亚、土耳其和俄罗斯在内的东南欧和东欧部分地区，人们传统上仍会采集，并经长时间浸泡、煮沸或腌制以去除辣味后食用。",
+      "confusion": "大型白色乳菇，如 Lactifluus vellereus、Lactifluus bertillonii 和 Lactifluus piperatus，可通过其缺乏肉粉色调的白色至奶油色菌褶，以及不具玫瑰粉色斑纹或同心环带的菌盖加以区分。大型近白色的 Russula 种类则完全没有白色乳汁。",
+      "notes": "2025年的一项评估将该物种在全球列为无危（Least Concern），不过在中欧部分地区它被列为易危。尽管在外形上与大型白色乳菇相似，但它属于 Lactarius 属 Zonarii 组而非白盖的 Lactifluus 类群，其子实体已被研究是否含有抗氧化和细胞毒性化合物。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus controversus",
+      "author": "(Pers.) Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Galorrheus controversus",
+      "author": "(Pers.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lactifluus controversus",
+      "author": "(Pers.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Agaricus sanguinalis",
+      "author": "Batsch",
+      "year": 1789,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius sanguinalis",
+      "author": "(Batsch) J. Schröt.",
+      "year": 1889,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Agaricus lateripes",
+      "author": "Desm.",
+      "year": 1823,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactarius lateripes",
+      "author": "(Desm.) Fr.",
+      "year": 1874,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Pleurotus lateripes",
+      "author": "(Desm.) Gillet",
+      "year": 1876,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lactifluus lateripes",
+      "author": "(Desm.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Agaricus albidoroseus",
+      "author": "C.C. Gmel.",
+      "year": 1825,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 286,
+  "citation": "Observ. mycol. (Lipsiae) 2: 39 (1800) [1799]"
+},
+{
+  "name": "Lepiota magnispora",
+  "author": "Murrill",
+  "family": "Agaricaceae",
+  "genus": "Lepiota",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Agaricaceae",
+    "Lepiota"
+  ],
+  "summary": [
+    "Agaricales",
+    "Agaricaceae",
+    "Lepiota"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "brown",
+    "white"
+  ],
+  "capFrom": 2.0,
+  "capTo": 7.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 0.3,
+  "stipeThickTo": 1.0,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "en": "yellowfoot dapperling",
+    "cs": "bedla nažloutlá",
+    "da": "gulfnugget parasolhat",
+    "de": "Gelbflockiger Wollstiel-Schirmling",
+    "et": "kollajalg-harisirmik",
+    "fi": "vanu-ukonsieni",
+    "fr": "lépiote à flocons jaunes",
+    "hu": "hasasspórás őzlábgomba",
+    "ja": "ワタカラカサタケ",
+    "ko": "볼록포자갓버섯",
+    "lt": "pilvotasporė žvynabudėlė",
+    "nl": "Geelbruine wolsteelparasolzwam",
+    "no": "gulfiltet parasollsopp",
+    "pl": "czubajeczka brzuchatozarodnikowa",
+    "ru": "лепиота вздутоспоровая",
+    "sk": "bedlička vretenovitovýtrusná",
+    "sl": "rumenoluski dežniček",
+    "sv": "gulflockig fjällskivling",
+    "zh": "梭孢環柄菇"
+  },
+  "names": {
+    "en": [
+      "fluffstem parasol"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Gelbschuppiger Wollstiel-Schirmling"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "sárgáspelyhű őzlábgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "コゲチャワタカラカサタケ"
+    ],
+    "ko": [],
+    "lt": [
+      "didžiasporė žvynabudėlė"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "gulfiltparasollsopp"
+    ],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=206313",
+        "detail": "206313"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/206313"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2535486",
+        "detail": "2535486"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://api.catalogueoflife.org/dataset/3LR/taxon/6PD8Q"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q3915582"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Lepiota_magnispora"
+      },
+      {
+        "group": "text",
+        "name": "MushroomExpert",
+        "href": "https://www.mushroomexpert.com/lepiota_magnispora.html"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/lepiota-magnispora.php"
+      },
+      {
+        "group": "text",
+        "name": "MykoWeb",
+        "href": "https://www.mykoweb.com/CAF/species/Lepiota_magnispora.html"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Lepiota-magnispora/"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Lepiota&espece=magnispora"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Gelbflockiger_Wollstiel-Schirmling",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Geelbruine_wolsteelparasolzwam",
+        "detail": "Dutch"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Hasassp%C3%B3r%C3%A1s_%C5%91zl%C3%A1bgomba",
+        "detail": "Hungarian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Czubajeczka_brzuchatozarodnikowa",
+        "detail": "Polish"
+      }
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Lepiota-magnispora/"
+    ],
+    "da": [
+      "https://www.gbif.org/species/2535486"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Gelbflockiger_Wollstiel-Schirmling"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Kollajalg-harisirmik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Vanu-ukonsieni",
+      "https://www.gbif.org/species/2535486"
+    ],
+    "fr": [
+      "https://www.gbif.org/species/2535486",
+      "https://www.mycodb.fr/fiche.php?genre=Lepiota&espece=magnispora"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Hasassp%C3%B3r%C3%A1s_%C5%91zl%C3%A1bgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.gbif.org/species/2535486"
+    ],
+    "ko": [
+      "https://www.gbif.org/species/2535486"
+    ],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Pilvotaspor%C4%97_%C5%BEvynabud%C4%97l%C4%97",
+      "https://www.gbif.org/species/2535486"
+    ],
+    "lv": [],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Geelbruine_wolsteelparasolzwam"
+    ],
+    "no": [
+      "https://www.gbif.org/species/2535486"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Czubajeczka_brzuchatozarodnikowa"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D0%B8%D0%BE%D1%82%D0%B0_%D0%B2%D0%B7%D0%B4%D1%83%D1%82%D0%BE%D1%81%D0%BF%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%D1%8F",
+      "https://www.gbif.org/species/2535486"
+    ],
+    "sk": [
+      "https://www.gbif.org/species/2535486"
+    ],
+    "sl": [
+      "https://www.gbif.org/species/2535486"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Gulflockig_fj%C3%A4llskivling",
+      "https://www.gbif.org/species/2535486"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://www.gbif.org/species/2535486",
+      "https://www.wikidata.org/wiki/Q3915582"
+    ]
+  },
+  "added": "2026-12-02",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_1.webp",
+      "author": "Strobilomyces",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_170903w.JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_2.webp",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_6932804.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_3.webp",
+      "author": "Thomas Laxton",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_12951544.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_4.webp",
+      "author": "Cindy Trubovitz",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_74413623.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_5.webp",
+      "author": "Cindy Trubovitz",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_74413617.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_1.webp",
+      "author": "Strobilomyces",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_170903w.JPG"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_2.webp",
+      "author": "Alex Abair",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_6932804.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_3.webp",
+      "author": "Thomas Laxton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_12951544.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_4.webp",
+      "author": "Cindy Trubovitz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_74413623.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Agaricaceae/Lepiota_magnispora/Lepiota_magnispora_5.webp",
+      "author": "Cindy Trubovitz",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lepiota_magnispora_74413617.jpg"
+    }
+  ],
+  "text": {
+    "en": {
+      "description": "A small to medium-sized saprotrophic agaric growing singly, scattered, or in small groups on humus and woodland litter in broadleaf, mixed, and coniferous forests. Widespread across Europe from Iceland and Scandinavia to the Mediterranean, as well as across North America, it is generally uncommon wherever it occurs.",
+      "cap": "2–7 cm across (occasionally up to 8 cm), initially hemispherical to ovoid or conical, expanding to bell-shaped, broadly convex, or nearly flat, usually with a low, obtuse central umbo. The dry surface has a smooth, darker reddish-brown to chestnut central disc that remains intact, surrounded by concentric zones of yellow-brown, ochre, or orange-brown fibrillose scales on a whitish to pale ochre-yellow background. Ragged, cottony whitish to yellowish veil remnants often hang from the margin.",
+      "hymenium": "Free from the stipe, close to crowded with interspersed short lamellulae, white to pale cream, sometimes becoming slightly brownish with age, and initially covered by a thin whitish to yellowish partial veil. Cheilocystidia are inconspicuous and basidiole-like, clavate to somewhat lageniform, measuring up to about 30 × 10 µm; pleurocystidia are absent.",
+      "stipe": "4–10 cm tall (occasionally 3–13 cm) and 0.3–1 cm thick (up to 1.5 cm near the slightly swollen or club-shaped base), cylindrical, stuffed at first and becoming hollow with age. Smooth to faintly fibrillose and whitish near the apex, it is sheathed below an indistinct, flimsy, evanescent cottony ring zone with shaggy, woolly yellowish to ochre-orange scales that may darken toward the base or wear away with age; copious white mycelium is present at the base.",
+      "flesh": "Thin and soft, white in the cap and white to pale yellowish or orange-brown in the stipe, unchanging when cut or bruised. The odour is indistinct to mildly fungoid or faintly sweetish, occasionally slightly unpleasant, and the taste is mild to occasionally slightly acrid.",
+      "sporePrint": "White. Basidiospores are large, elongated fusiform with a flattened abaxial side and a distinct hilar depression, smooth, hyaline in KOH, and dextrinoid (staining reddish-brown in Melzer's reagent), typically measuring 13–22 × 4–5.5 µm (occasionally up to 25 × 6 µm).",
+      "habitat": "Saprotrophic on humus, deep leaf litter, and needle litter in broadleaf, mixed, and coniferous woodlands, including under beech, oak, and western redcedar, as well as along woodland edges and paths. Fruits singly, scattered, or in small groups from summer to late autumn (June to November in temperate regions, extending into mid-winter in mild coastal climates such as coastal California).",
+      "uses": "Inedible and suspected toxic. It has no culinary value and should never be consumed, as several small Lepiota species contain lethal amatoxins and reliable field separation from deadly relatives is difficult.",
+      "confusion": "Lepiota clypeolaria is closely similar in stature and woolly habit, but it has paler straw-brown colours, whitish rather than vivid yellow-ochre veil and stipe flocci, and shorter fusiform spores with a convex rather than flattened abaxial side. Lepiota ignivolvata is distinguished by a bright orange to reddish-brown belt-like ring zone near the base of the stipe. Lepiota cristata has a smoother stipe lacking woolly yellow sheathing, paler scales, smaller spurred spores, and a strong, unpleasant rubbery odour.",
+      "notes": "The pileipellis is a tangle of cylindrical, partly clamped hyphae giving rise to trichodermal tufts that react reddish-brown in KOH, whereas KOH produces a negative reaction on the cap surface. Long confused with Lepiota clypeolaria on both continents, its true North American distribution remains incompletely mapped because of historical misidentifications with that species and closely related taxa."
+    },
+    "ar": {
+      "description": "فطر رمّي صفائحي صغير إلى متوسط الحجم، ينمو منفرداً أو متفرقاً أو في مجموعات صغيرة على الدبال وفرش الغابات في الغابات عريضة الأوراق والمختلطة والصنوبرية. واسع الانتشار في أنحاء أوروبا من أيسلندا وإسكندنافيا إلى حوض البحر الأبيض المتوسط، وكذلك في أمريكا الشمالية، لكنه غير شائع عموماً أينما وُجد.",
+      "cap": "قطرها ٢–٧ سم (وأحياناً حتى ٨ سم)، تكون في البداية نصف كروية إلى بيضوية أو مخروطية، ثم تنبسط لتصبح جرسية أو محدبة بشكل عريض أو شبه مسطحة، وغالباً ما تحمل سناماً مركزياً منخفضاً غير حاد. السطح جاف وذو قرص مركزي أملس أغمق لوناً يتراوح بين البني المحمر والكستنائي ويبقى سليماً، تحيط به مناطق متحدة المركز من حراشف ليفية صفراء بنية أو مغرية أو برتقالية بنية على خلفية بيضاء مصفرة إلى صفراء مغرية باهتة. وغالباً ما تتدلى من الحافة بقايا حجاب قطنية ممزقة بيضاء إلى مصفرة.",
+      "hymenium": "الصفائح حرة عن الساق، متقاربة إلى مزدحمة تتخللها صفيحات قصيرة، بيضاء إلى كريمية باهتة وقد تميل قليلاً إلى البني مع التقدم في العمر، وتكون في البداية مغطاة بحجاب جزئي رقيق أبيض إلى مصفر. الأكياس الحافية غير واضحة وتشبه البازيديولات، هراوية إلى قارورية الشكل قليلاً، يصل قياسها إلى نحو ٣٠ × ١٠ ميكرومتر؛ بينما تغيب الأكياس الجانبية.",
+      "stipe": "طولها ٤–١٠ سم (وأحياناً ٣–١٣ سم) وسمكها ٠٫٣–١ سم (وتصل إلى ١٫٥ سم قرب القاعدة المنتفخة قليلاً أو الهراوية)، أسطوانية، ممتلئة في البداية ثم تصبح جوفاء مع العمر. تكون ملساء إلى ليفية بشكل طفيف وبيضاء قرب القمة، وتكتسي أسفل منطقة حلقية قطنية غير واضحة ورقيقة وسريعة الزوال بحراشف صوفية كثيفة صفراء إلى برتقالية مغرية قد تغمق نحو القاعدة أو تتآكل مع العمر؛ ويوجد غزل فطري أبيض وفير عند القاعدة.",
+      "flesh": "رقيق وطري، أبيض في القبعة وأبيض إلى مصفر باهت أو بني برتقالي في الساق، ولا يتغير لونه عند القطع أو الكدم. الرائحة غير مميزة أو فطرية خفيفة أو حلوة قليلاً، وأحياناً غير مستحبة قليلاً، والطعم معتدل وقد يكون لاذعاً بشكل طفيف أحياناً.",
+      "sporePrint": "أبيض. الأبواغ الدعامية كبيرة، مغزلية متطاولة ذات جانب أبعدي مسطح ومنخفض سُرّي واضح، ملساء، شفافة في KOH ودكسترينويدية (تتلون بالبني المحمر في كاشف ميلتزر)، ويتراوح قياسها عادة بين ١٣–٢٢ × ٤–٥٫٥ ميكرومتر (وأحياناً حتى ٢٥ × ٦ ميكرومتر).",
+      "habitat": "فطر رمّي يعيش على الدبال وفرش الأوراق السميك وفرش الإبر في الغابات عريضة الأوراق والمختلطة والصنوبرية، بما في ذلك تحت أشجار الزان والبلوط والأرز الأحمر الغربي، وكذلك على أطراف الغابات والمسارات. يُثمر منفرداً أو متفرقاً أو في مجموعات صغيرة من الصيف حتى أواخر الخريف (من يونيو إلى نوفمبر في المناطق المعتدلة، ويمتد حتى منتصف الشتاء في المناخات الساحلية المعتدلة مثل ساحل كاليفورنيا).",
+      "uses": "غير صالح للأكل ويُشتبه في كونه ساماً. ليست له قيمة غذائية ويجب عدم تناوله مطلقاً، لأن عدداً من الأنواع الصغيرة من جنس Lepiota يحتوي على الأماتوكسينات القاتلة، كما يصعب تمييزه ميدانياً بشكل موثوق عن الأنواع القريبة القاتلة.",
+      "confusion": "يشبهه Lepiota clypeolaria كثيراً في الحجم والمظهر الصوفي، غير أنه يتميز بألوان بنية قشية أبهت، وزغب حجاب وساق أبيض بدلاً من الأصفر المغري الزاهي، وأبواغ مغزلية أقصر ذات جانب أبعدي محدب بدلاً من كونه مسطحاً. ويتميز Lepiota ignivolvata بمنطقة حلقية تشبه الحزام برتقالية زاهية إلى بنية محمرة قرب قاعدة الساق. أما Lepiota cristata فله ساق أكثر ملاسة تفتقر إلى الغلاف الصوفي الأصفر، وحراشف أبهت، وأبواغ أصغر ذات مهماز، ورائحة مطاطية قوية غير مستحبة.",
+      "notes": "تتكوّن بشرة القبعة من تشابك خيوط فطرية أسطوانية مزودة جزئياً بمشابك تعطي خصلات ثلاثية الأدمة تتفاعل باللون البني المحمر مع KOH، بينما يعطي KOH تفاعلاً سلبياً على سطح القبعة نفسه. وبسبب الخلط الطويل بينه وبين Lepiota clypeolaria في كلتا القارتين، لا يزال توزيعه الحقيقي في أمريكا الشمالية غير مرسوم بالكامل نتيجة أخطاء التشخيص التاريخية مع ذلك النوع وأصنوفات قريبة منه."
+    },
+    "bg": {
+      "description": "Малка до средно голяма сапротрофна пластинчата гъба, растяща поединично, разпръснато или на малки групи върху хумус и горска постилка в широколистни, смесени и иглолистни гори. Широко разпространена е в Европа от Исландия и Скандинавия до Средиземноморието, както и в Северна Америка, но навсякъде се среща рядко.",
+      "cap": "С диаметър 2–7 см (понякога до 8 см), отначало полусферична, яйцевидна или конична, по-късно се разтваря до камбанковидна, широкоизпъкнала или почти плоска, обикновено с ниска тъпа гърбица в центъра. Сухата повърхност има гладък, по-тъмен червеникавокафяв до кестеняв централен диск, който остава цял, обграден от концентрични зони от жълтокафяви, охрени или оранжевокафяви влакнести люспи на белезникав до бледоохреножълт фон. По ръба често висят накъсани памуковидни белезникави до жълтеникави остатъци от покривалото.",
+      "hymenium": "Ламелите са свободни от пънчето, гъсти до много гъсти, с вмъкнати къси ламелули, бели до бледокремави, с възрастта понякога слабо покафеняващи, а в началото покрити с тънко белезникаво до жълтеникаво частично покривало. Хейлоцистидите са незабележими, базидиоловидни, бухалковидни до леко бутилковидни, с размери до около 30 × 10 мкм; плевроцистиди липсват.",
+      "stipe": "Високо 4–10 см (понякога 3–13 см) и дебело 0,3–1 см (до 1,5 см при леко разширената или бухалковидна основа), цилиндрично, отначало плътно, а с възрастта кухо. При върха е гладко до слабо влакнесто и белезникаво, а под неясната, рехава и бързо изчезваща памуковидна пръстеновидна зона е облечено в рошави, вълнести жълтеникави до охренооранжеви люспи, които могат да потъмняват към основата или да се изтриват с възрастта; в основата има обилен бял мицел.",
+      "flesh": "Тънко и меко, бяло в гуглата и бяло до бледожълтеникаво или оранжевокафяво в пънчето, без да променя цвета си при разрязване или нараняване. Миризмата е неясна, слабо гъбна или леко сладникава, понякога леко неприятна, а вкусът е мек, от време на време леко лютив.",
+      "sporePrint": "Бял. Базидиоспорите са едри, удължено вретеновидни, с плоска абаксиална страна и ясно изразена хиларна депресия, гладки, хиалинови в KOH и декстриноидни (оцветяват се червеникавокафяво в реактива на Мелцер), обикновено с размери 13–22 × 4–5,5 мкм (понякога до 25 × 6 мкм).",
+      "habitat": "Сапротрофна върху хумус, дебела листна и иглолистна постилка в широколистни, смесени и иглолистни гори, включително под бук, дъб и гигантска туя, както и по горски покрайнини и пътеки. Плододава поединично, разпръснато или на малки групи от лятото до късната есен (от юни до ноември в умерените райони, а при мек крайбрежен климат, например по крайбрежието на Калифорния, до средата на зимата).",
+      "uses": "Неядлива гъба, за която се подозира, че е отровна. Няма кулинарна стойност и никога не бива да се консумира, тъй като няколко дребни вида от род Lepiota съдържат смъртоносни аматоксини, а надеждното разграничаване от смъртоносно отровните сродни видове на терен е трудно.",
+      "confusion": "Lepiota clypeolaria е много сходна по размери и вълнест облик, но има по-бледи сламенокафяви тонове, белезникави вместо ярко жълтоохрени люспи по покривалото и пънчето и по-къси вретеновидни спори с изпъкнала, а не плоска абаксиална страна. Lepiota ignivolvata се отличава с яркооранжева до червеникавокафява поясовидна пръстеновидна зона близо до основата на пънчето. Lepiota cristata има по-гладко пънче без вълнеста жълта обвивка, по-бледи люспи, по-дребни шпоровидни спори и силна неприятна миризма на гума.",
+      "notes": "Пилеипелисът представлява преплитане от цилиндрични хифи, частично с катарами, които образуват триходермални снопчета, реагиращи червеникавокафяво с KOH, докато самата повърхност на гуглата дава отрицателна реакция с KOH. Дълго време бъркана с Lepiota clypeolaria на двата континента, нейното действително разпространение в Северна Америка остава непълно картирано поради исторически грешки при определянето с този вид и близки таксони."
+    },
+    "cs": {
+      "description": "Malá až středně velká saprotrofní lupenatá houba rostoucí jednotlivě, roztroušeně nebo v malých skupinách na humusu a lesním opadu v listnatých, smíšených i jehličnatých lesích. Je rozšířena po celé Evropě od Islandu a Skandinávie až po Středomoří, stejně jako v Severní Americe, ale všude, kde se vyskytuje, bývá poměrně vzácná.",
+      "cap": "Klobouk má průměr 2–7 cm (vzácně až 8 cm), v mládí je polokulovitý až vejčitý nebo kuželovitý, později zvoncovitý, široce vyklenutý až téměř plochý, obvykle s nízkým tupým středovým hrbolem. Suchý povrch má hladký, tmavší červenohnědý až kaštanově hnědý neporušený střed, obklopený soustřednými pásy žlutohnědých, okrových nebo oranžovohnědých vláknitých šupinek na bělavém až bledě okrově žlutém podkladu. Na okraji často visí roztřepené vatovité bělavé až nažloutlé zbytky vela.",
+      "hymenium": "Lupeny jsou volné, husté až velmi husté, prostřídané kratšími lupénky, bílé až bledě krémové, ve stáří někdy mírně nahnědlé a v mládí kryté tenkým bělavým až nažloutlým částečným závojem. Cheilocystidy jsou nenápadné, podobné bazidiolám, kyjovité až poněkud lahvicovité, velké nejvýše kolem 30 × 10 µm; pleurocystidy chybějí.",
+      "stipe": "Třeň je vysoký 4–10 cm (vzácně 3–13 cm) a silný 0,3–1 cm (u mírně ztlustlé nebo kyjovité báze až 1,5 cm), válcovitý, v mládí vycpaný a ve stáří dutý. Při vrcholu je hladký až jemně vláknitý a bělavý, pod nevýraznou, křehkou a pomíjivou vatovitou prstenovou zónou jej pokrývá huňatá vlnatá pochva z nažloutlých až okrově oranžových šupinek, které mohou směrem k bázi tmavnout nebo se věkem smývat; u báze se nachází hojné bílé mycelium.",
+      "flesh": "Dužnina je tenká a měkká, v klobouku bílá a v třeni bílá až bledě nažloutlá nebo oranžovohnědá, na řezu ani po otlačení nemění barvu. Vůně je nevýrazná až mírně houbová nebo slabě nasládlá, občas mírně nepříjemná, a chuť je mírná až občas lehce palčivá.",
+      "sporePrint": "Výtrusný prach je bílý. Bazidiospory jsou velké, protáhle vřetenovité se zploštělou abaxiální stranou a výraznou hilární depresí, hladké, v KOH hyalinní a dextrinoidní (v Melzerově činidle se barví červenohnědě), obvykle měří 13–22 × 4–5,5 µm (vzácně až 25 × 6 µm).",
+      "habitat": "Roste jako saprotrofní houba na humusu, silné vrstvě listového opadu a jehličí v listnatých, smíšených i jehličnatých lesích, mimo jiné pod buky, duby a zeravem obrovským, stejně jako při okrajích lesů a lesních cestách. Plodnice vytváří jednotlivě, roztroušeně nebo v malých skupinách od léta do pozdního podzimu (v mírném pásmu od června do listopadu, v mírném přímořském podnebí, například na pobřeží Kalifornie, až do poloviny zimy).",
+      "uses": "Nejedlá a podezřelá z jedovatosti. Nemá žádnou kuchyňskou hodnotu a nikdy se nesmí konzumovat, protože několik malých druhů rodu Lepiota obsahuje smrtelně jedovaté amatoxiny a spolehlivé rozlišení od smrtelně jedovatých příbuzných druhů v terénu je obtížné.",
+      "confusion": "Velmi podobná vzrůstem i vlnatým oděním je Lepiota clypeolaria, která má však bledší slámově hnědé zbarvení, bělavé nikoli sytě žlutookrové vločky vela a třeně a kratší vřetenovité výtrusy s vyklenutou, nikoli zploštělou abaxiální stranou. Lepiota ignivolvata se odlišuje jasně oranžovou až červenohnědou páskovitou prstenovou zónou při bázi třeně. Lepiota cristata má hladší třeň bez vlnatého žlutého odění, bledší šupinky, menší ostruhaté výtrusy a silný nepříjemný gumovitý zápach.",
+      "notes": "Pokožka klobouku (pileipellis) tvoří pletivo válcovitých, částečně přezkatých hyf, z nichž vyrůstají trichodermální svazky reagující v KOH červenohnědě, zatímco na samotném povrchu klobouku je reakce s KOH negativní. Dlouhodobě bývala zaměňována s druhem Lepiota clypeolaria a blízce příbuznými taxony."
+    },
+    "da": {
+      "description": "En lille til mellemstor saprotrof bladhat, der vokser enkeltvis, spredt eller i små grupper på humus og skovbundsstrøelse i løv-, blandings- og nåleskov. Den er vidt udbredt i Europa fra Island og Skandinavien til Middelhavsområdet samt i Nordamerika, men er generelt sjælden overalt, hvor den forekommer.",
+      "cap": "2–7 cm bred (undtagelsesvis op til 8 cm), først halvkugleformet til ægformet eller kegleformet, senere klokkeformet, bredt hvælvet eller næsten flad, som regel med en lav, stump pukkel i midten. Den tørre overflade har en glat, mørkere rødbrun til kastanjebrun midte, der forbliver hel, omgivet af koncentriske bælter af gulbrune, okkergule eller orangebrune trådede skæl på en hvidlig til bleg okkergul bund. Flossede, vattede hvidlige til gullige velumrester hænger ofte ned fra hatranden.",
+      "hymenium": "Lamellerne er frie fra stokken, tætsiddende til meget tætte med indskudte korte lameller, hvide til blegt cremefarvede, undertiden let brunlige med alderen, og i begyndelsen dækket af et tyndt hvidligt til gulligt delsvøb. Cheilocystiderne er uanselige og basidiol-lignende, kølleformede til let flaskeformede, op til omkring 30 × 10 µm; pleurocystider mangler.",
+      "stipe": "4–10 cm høj (undtagelsesvis 3–13 cm) og 0,3–1 cm tyk (op til 1,5 cm nær den let opsvulmede eller kølleformede basis), cylindrisk, først marvfyldt og senere hul. Nær toppen er den glat til svagt trådet og hvidlig, mens den under en utydelig, tynd, flygtig og vattet ringzone er beklædt med pjuskede, uldne gullige til okkerorange skæl, der kan mørkne mod basis eller slides af med alderen; ved basis findes rigeligt hvidt mycelium.",
+      "flesh": "Tyndt og blødt, hvidt i hatten og hvidt til blegt gulligt eller orangebrunt i stokken, uforanderligt ved gennemskæring eller tryk. Lugten er utydelig til svagt svampeagtig eller let sødlig, undertiden let ubehagelig, og smagen er mild til undertiden let skarp.",
+      "sporePrint": "Hvidt. Basidiesporerne er store, langstrakt tenformede med en affladet abaksial side og en tydelig hilar depression, glatte, hyaline i KOH og dekstrinoide (farves rødbrune i Melzers reagens), typisk 13–22 × 4–5,5 µm (undtagelsesvis op til 25 × 6 µm).",
+      "habitat": "Saprotrof på humus, tyk løvstrøelse og nålestrøelse i løv-, blandings- og nåleskove, blandt andet under bøg, eg og kæmpethuja, samt langs skovbryn og stier. Frugtlegemerne fremkommer enkeltvis, spredt eller i små grupper fra sommer til sent efterår (juni til november i tempererede egne, og helt ind i midtvinteren i milde kystklimaer som kystområderne i Californien).",
+      "uses": "Uspiselig og mistænkt for at være giftig. Den har ingen kulinarisk værdi og bør aldrig spises, da flere små arter i slægten Lepiota indeholder dødelige amatoksiner, og sikker adskillelse i felten fra dødeligt giftige slægtninge er vanskelig.",
+      "confusion": "Lepiota clypeolaria ligner meget i størrelse og ulden beklædning, men har blegere stråbrune farver, hvidlige frem for kraftigt gulokkerfarvede velum- og stokfnug samt kortere tenformede sporer med en konveks frem for affladet abaksial side. Lepiota ignivolvata kendes på en klar orange til rødbrun bælteagtig ringzone nær stokkens basis. Lepiota cristata har en glattere stok uden ulden gul beklædning, blegere skæl, mindre sporede sporer og en stærk, ubehagelig gummiagtig lugt.",
+      "notes": "Hathuden består af et fletværk af cylindriske, delvist øsknebærende hyfer, der danner trichodermale totter med rødbrun reaktion i KOH, mens KOH giver en negativ reaktion på selve hatoverfladen. Arten har længe været forvekslet med Lepiota clypeolaria på begge kontinenter, og dens sande udbredelse i Nordamerika er fortsat ufuldstændigt kortlagt på grund af tidligere fejlbestemmelser med denne art og nærtstående taksa."
+    },
+    "de": {
+      "description": "Ein kleiner bis mittelgroßer, saprotropher Lamellenpilz, der einzeln, verstreut oder in kleinen Gruppen auf Humus und Waldstreu in Laub-, Misch- und Nadelwäldern wächst. Er ist in ganz Europa von Island und Skandinavien bis zum Mittelmeerraum sowie in Nordamerika verbreitet, tritt jedoch überall, wo er vorkommt, im Allgemeinen eher selten auf.",
+      "cap": "Der Hut hat einen Durchmesser von 2–7 cm (gelegentlich bis 8 cm) und ist zunächst halbkugelig bis eiförmig oder kegelig, später glockig, breit gewölbt oder nahezu flach ausgebreitet, meist mit einem niedrigen, stumpfen zentralen Buckel. Die trockene Oberfläche besitzt eine glatte, dunklere, rotbraune bis kastanienbraune, geschlossen bleibende Mitte, umgeben von konzentrischen Zonen gelbbrauner, ockerfarbener oder orangebrauner faseriger Schuppen auf weißlichem bis blass ockergelbem Grund. Am Hutrand hängen häufig fetzige, wattige, weißliche bis gelbliche Velumreste.",
+      "hymenium": "Die Lamellen stehen frei vom Stiel, dicht bis gedrängt mit untermischten kürzeren Zwischenlamellen, sind weiß bis blass cremefarben, im Alter manchmal leicht bräunend und anfangs von einem dünnen, weißlichen bis gelblichen Teilvelum bedeckt. Die Cheilozystiden sind unauffällig und basidiolenartig, keulig bis etwas flaschenförmig, bis etwa 30 × 10 µm groß; Pleurozystiden fehlen.",
+      "stipe": "Der Stiel wird 4–10 cm hoch (gelegentlich 3–13 cm) und 0,3–1 cm dick (an der leicht verdickten oder keuligen Basis bis 1,5 cm), ist zylindrisch, zunächst ausgestopft und im Alter hohl. Nahe der Spitze ist er glatt bis schwach faserig und weißlich; unterhalb einer undeutlichen, dünnen, vergänglichen, wattigen Ringzone ist er von einer zottigen, wolligen Scheide aus gelblichen bis ockerorangenen Schuppen überzogen, die zur Basis hin nachdunkeln oder sich im Alter abreiben können. An der Stielbasis befindet sich reichlich weißes Myzel.",
+      "flesh": "Das Fleisch ist dünn und weich, im Hut weiß und im Stiel weiß bis blass gelblich oder orangebraun, ohne Verfärbung bei Schnitt oder Druck. Der Geruch ist unauffällig bis mild pilzartig oder schwach süßlich, gelegentlich leicht unangenehm, der Geschmack mild bis gelegentlich leicht scharf.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Basidiosporen sind groß, langgestreckt spindelförmig mit abgeflachter Abaxialseite und deutlicher Hilardepression, glatt, in KOH hyalin und dextrinoid (in Melzers Reagenz rotbraun färbend), typischerweise 13–22 × 4–5,5 µm groß (gelegentlich bis 25 × 6 µm).",
+      "habitat": "Saprotroph auf Humus, dicker Laub- und Nadelstreu in Laub-, Misch- und Nadelwäldern, unter anderem unter Buchen, Eichen und Riesen-Lebensbaum, sowie an Waldrändern und Wegrändern. Die Fruchtkörper erscheinen einzeln, verstreut oder in kleinen Gruppen vom Sommer bis in den Spätherbst (in gemäßigten Regionen von Juni bis November, in milden Küstenklimaten wie an der kalifornischen Küste bis in den Hochwinter).",
+      "uses": "Ungenießbar und giftverdächtig. Der Pilz hat keinen Speisewert und sollte niemals verzehrt werden, da mehrere kleine Arten der Gattung Lepiota tödliche Amatoxine enthalten und eine zuverlässige Trennung von tödlich giftigen Verwandten im Feld schwierig ist.",
+      "confusion": "Lepiota clypeolaria ist in Wuchsform und wolliger Bekleidung sehr ähnlich, weist jedoch blassere strohbraune Farben, weißliche statt kräftig gelbockerfarbene Velum- und Stielflocken sowie kürzere spindelförmige Sporen mit gewölbter statt abgeflachter Abaxialseite auf. Lepiota ignivolvata unterscheidet sich durch eine leuchtend orangefarbene bis rotbraune, gürtelartige Ringzone nahe der Stielbasis. Lepiota cristata hat einen glatteren Stiel ohne wollige gelbe Scheide, blassere Schuppen, kleinere gespornte Sporen und einen starken, unangenehmen, gummiartigen Geruch.",
+      "notes": "Die Huthaut (Pileipellis) besteht aus einem Geflecht zylindrischer, teilweise schnallentragender Hyphen, aus denen trichodermale Büschel hervorgehen, die in KOH rotbraun reagieren, während KOH auf der Hutoberfläche selbst negativ reagiert. Die Art wurde lange Zeit mit Lepiota clypeolaria und nahe verwandten Taxa verwechselt."
+    },
+    "es": {
+      "description": "Seta saprótrofa con láminas, de tamaño pequeño a mediano, que crece solitaria, dispersa o en pequeños grupos sobre humus y hojarasca en bosques frondosos, mixtos y de coníferas. Ampliamente distribuida por Europa desde Islandia y Escandinavia hasta el Mediterráneo, así como por América del Norte, resulta en general poco frecuente allí donde aparece.",
+      "cap": "De 2–7 cm de diámetro (ocasionalmente hasta 8 cm), inicialmente hemisférico a ovoide o cónico, abriéndose a acampanado, ampliamente convexo o casi plano, normalmente con un mamelón central bajo y obtuso. La superficie seca presenta un disco central liso, de color pardo rojizo más oscuro a castaño, que permanece intacto, rodeado de zonas concéntricas de escamas fibrilosas de color pardo amarillento, ocre o pardo anaranjado sobre un fondo blanquecino a amarillo ocre pálido. Del margen cuelgan a menudo restos algodonosos e irregulares del velo, blanquecinos a amarillentos.",
+      "hymenium": "Láminas libres del pie, apretadas a muy densas, con lamélulas cortas intercaladas, de color blanco a crema pálido, que a veces se tornan ligeramente parduscas con la edad, inicialmente cubiertas por un fino velo parcial blanquecino a amarillento. Los queilocistidios son poco llamativos y semejantes a basidiolos, claviformes a algo lageniformes, de hasta aproximadamente 30 × 10 µm; no presenta pleurocistidios.",
+      "stipe": "De 4–10 cm de altura (ocasionalmente 3–13 cm) y 0,3–1 cm de grosor (hasta 1,5 cm cerca de la base, ligeramente engrosada o claviforme), cilíndrico, relleno al principio y hueco con la edad. Liso a débilmente fibriloso y blanquecino cerca del ápice, está revestido por debajo de una zona anular algodonosa indistinta, frágil y fugaz por escamas lanosas y desgreñadas de color amarillento a ocre anaranjado que pueden oscurecerse hacia la base o desgastarse con la edad; en la base presenta abundante micelio blanco.",
+      "flesh": "Delgada y blanda, blanca en el sombrero y de blanca a amarillento pálido o pardo anaranjado en el pie, inmutable al corte o al roce. El olor es indistinto a ligeramente fúngico o débilmente dulzón, en ocasiones algo desagradable, y el sabor es suave a ocasionalmente algo acre.",
+      "sporePrint": "Blanca. Las basidiosporas son grandes, fusiformes alargadas con el lado abaxial aplanado y una depresión hilar bien marcada, lisas, hialinas en KOH y dextrinoides (se tiñen de pardo rojizo en reactivo de Melzer), y miden típicamente 13–22 × 4–5,5 µm (ocasionalmente hasta 25 × 6 µm).",
+      "habitat": "Saprótrofa sobre humus, hojarasca profunda y mantillo de acículas en bosques frondosos, mixtos y de coníferas, incluso bajo haya, roble y tuya gigante, así como en bordes de bosques y caminos. Fructifica solitaria, dispersa o en pequeños grupos desde el verano hasta finales del otoño (de junio a noviembre en regiones templadas, prolongándose hasta mediados del invierno en climas costeros suaves como la costa de California).",
+      "uses": "No comestible y sospechosa de ser tóxica. Carece de valor culinario y nunca debe consumirse, ya que varias especies pequeñas de Lepiota contienen amatoxinas letales y resulta difícil distinguirlas con seguridad en el campo de especies emparentadas mortales.",
+      "confusion": "Lepiota clypeolaria es muy similar en porte y aspecto lanoso, pero presenta tonos pardo pajizo más pálidos, flóculos del velo y del pie blanquecinos en lugar de amarillo ocre vivo, y esporas fusiformes más cortas con el lado abaxial convexo en vez de aplanado. Lepiota ignivolvata se distingue por una zona anular en forma de cinturón de color naranja vivo a pardo rojizo cerca de la base del pie. Lepiota cristata tiene un pie más liso sin revestimiento lanoso amarillo, escamas más pálidas, esporas más pequeñas y espolonadas, y un olor fuerte y desagradable a caucho.",
+      "notes": "La pileipellis forma un entramado de hifas cilíndricas parcialmente fibuladas que originan mechones tricodérmicos que reaccionan en pardo rojizo con KOH, mientras que el KOH produce una reacción negativa en la superficie del sombrero. Confundida durante mucho tiempo con Lepiota clypeolaria en ambos continentes, su distribución real en América del Norte sigue estando incompletamente cartografiada debido a identificaciones erróneas históricas con esa especie y taxones estrechamente emparentados."
+    },
+    "et": {
+      "description": "Väike kuni keskmise suurusega saprotroofne lehikseen, mis kasvab üksikult, hajusalt või väikeste rühmadena huumusel ja metsakõdul leht-, sega- ja okasmetsades. Liik on laialdaselt levinud Euroopas Islandist ja Skandinaaviast Vahemereni ning Põhja-Ameerikas, kuid on kogu oma levilas üldiselt haruldane.",
+      "cap": "2–7 cm lai (harva kuni 8 cm), noorelt poolkerajas kuni munajas või koonusjas, hiljem kellukjas, laikumera või peaaegu lameda kujuga, tavaliselt madala tömbi keskmise kühmuga. Kuival pinnal on sile, tumedam punakaspruun kuni kastanpruun keskosa, mis jääb terveks; seda ümbritsevad kontsentriliste vöönditena kollakaspruunid, ookerjad või oranžikaspruunid kiulised soomused valkjal kuni kahvatu ookerkollasel taustal. Kübara servast ripuvad sageli narmendavad vatjad valkjad kuni kollakad loorijäänused.",
+      "hymenium": "Eoslehed on jalast vabad, tihedad kuni väga tihedad vahelduvate lühikeste vahe-eoslehtedega, valged kuni kahvatu kreemikad, vananedes kohati kergelt pruunikaks muutuvad ning alguses õhukese valkja kuni kollaka osalooriga kaetud. Keilotsüstiidid on silmapaistmatud ja basidioolisarnased, nuijad kuni kergelt pudeljad, kuni umbes 30 × 10 µm; pleurotsüstiidid puuduvad.",
+      "stipe": "4–10 cm kõrge (harva 3–13 cm) ja 0,3–1 cm jäme (kergelt paksenenud või nuija aluse lähedal kuni 1,5 cm), silindriline, esialgu säsiga täidetud ja vananedes õõnes. Tipu lähedal sile kuni õrnalt kiuline ja valkjas, ebaselge, õrna ja kaduva vatja rõngasvööndi all aga kaetud karvaste villaste kollakate kuni ookeroranžide soomustega, mis võivad aluse poole tumeneda või vanusega ära kuluda; jala alusel on rikkalikult valget mütseeli.",
+      "flesh": "Õhuke ja pehme, kübaras valge ning jalas valge kuni kahvatukollakas või oranžikaspruun, lõikamisel või muljumisel värvust ei muuda. Lõhn on nõrk kuni mahedalt seenelõhnaline või õrnalt magusakas, vahel kergelt ebameeldiv, ja maitse on mahe kuni vahel kergelt kibe.",
+      "sporePrint": "Valge. Basiidieosed on suured, piklikult käävjad, lameda abaksiaalse külje ja selge hilaarse lohuga, siledad, KOH-s värvitud ja dekstrinoidsed (värvuvad Melzeri reagendis punakaspruuniks), tavaliselt 13–22 × 4–5,5 µm (harva kuni 25 × 6 µm).",
+      "habitat": "Saprotroofne liik huumusel, paksul lehekõdul ja okkakõdul leht-, sega- ja okasmetsades, sealhulgas pöögi, tamme ja hiigel-elupuu all, samuti metsaservas ja radade ääres. Viljakehad kasvavad üksikult, hajusalt või väikeste rühmadena suvest hilissügiseni (parasvöötmes juunist novembrini, pehme rannikukliimaga aladel, näiteks California rannikul, kuni südatalveni).",
+      "uses": "Mittesöödav ja kahtlustatavalt mürgine. Sellel puudub toiduväärtus ja seda ei tohi kunagi süüa, kuna mitmed väikesed Lepiota liigid sisaldavad surmavaid amatoksiine ning usaldusväärne eristamine looduses surmavalt mürgistest sugulasliikidest on keeruline.",
+      "confusion": "Lepiota clypeolaria on kujult ja villaselt väljanägemiselt väga sarnane, kuid selle värvid on kahvatumalt õlgpruunid, loori- ja jalatutid on valkjad, mitte erksalt kollakasookrid, ning käävjad eosed on lühemad ja abaksiaalselt küljelt kumerad, mitte lamedad. Lepiota ignivolvata eristub ereda oranži kuni punakaspruuni vöötaolise rõngasvööndi poolest jala aluse lähedal. Lepiota cristata eristub siledama, villase kollase katteta jala, kahvatumate soomuste, väiksemate kannusjate eoste ning tugeva ebameeldiva kummilaadse lõhna poolest.",
+      "notes": "Kübaranahk koosneb silindriliste, osaliselt pannaldega hüüfide põimikust, millest tõusevad trikodermaalsed tutid, mis annavad KOH-ga punakaspruuni reaktsiooni, samas kui kübara pinnal on KOH-reaktsioon negatiivne. Liiki on mõlemal mandril pikka aega segi aetud liigiga Lepiota clypeolaria, mistõttu on selle tegelik levik Põhja-Ameerikas varasemate valemääramiste tõttu selle ja lähisuguluses taksonitega siiani puudulikult kaardistatud."
+    },
+    "fa": {
+      "description": "قارچی تیغه‌دار و ساپروتروف با اندازه کوچک تا متوسط است که به صورت منفرد، پراکنده یا در دسته‌های کوچک روی هوموس و لاشبرگ جنگلی در جنگل‌های پهن‌برگ، مختلط و سوزنی‌برگ می‌روید. این گونه در سراسر اروپا از ایسلند و اسکاندیناوی تا مدیترانه و همچنین در آمریکای شمالی پراکنش گسترده‌ای دارد، اما در همه زیستگاه‌های خود عموماً کم‌یاب است.",
+      "cap": "به قطر ۲–۷ سانتی‌متر (گاهی تا ۸ سانتی‌متر)، در ابتدا نیم‌کروی تا تخم‌مرغی یا مخروطی است و سپس به شکل زنگی، پهن‌محدب یا تقریباً تخت باز می‌شود و معمولاً برآمدگی مرکزی کوتاه و کندی دارد. سطح خشک آن دارای دیسک مرکزی صاف و تیره‌تر به رنگ قهوه‌ای متمایل به قرمز تا شاه‌بلوطی است که یکپارچه باقی می‌ماند و با نوارهای هم‌مرکز از فلس‌های رشته‌ای زرد-قهوه‌ای، اخرایی یا نارنجی-قهوه‌ای روی زمینه‌ای سفیدرنگ تا زرد اخرایی کم‌رنگ احاطه می‌شود. بقایای پنبه‌ای و ریش‌ریش پرده به رنگ سفید تا زرد کم‌رنگ اغلب از لبه کلاهک آویزان است.",
+      "hymenium": "تیغه‌ها آزاد و جدا از ساقه، متراکم تا بسیار متراکم همراه با تیغک‌های کوتاه میانی، به رنگ سفید تا کرم کم‌رنگ هستند که با افزایش سن گاهی اندکی قهوه‌ای می‌شوند و در ابتدا با پرده جزئی نازکی به رنگ سفید تا زرد کم‌رنگ پوشیده شده‌اند. کایلوسستیدها نامحسوس و شبیه بازیدیول، گرزمانند تا اندکی بطری‌شکل و به اندازه حدود ۳۰ × ۱۰ میکرومتر هستند؛ پلوروسستید وجود ندارد.",
+      "stipe": "به طول ۴–۱۰ سانتی‌متر (گاهی ۳–۱۳ سانتی‌متر) و ضخامت ۰٫۳–۱ سانتی‌متر (تا ۱٫۵ سانتی‌متر در نزدیکی قاعده اندکی متورم یا گرزمانند)، استوانه‌ای است که در ابتدا توپر بوده و با افزایش سن توخالی می‌شود. در نزدیکی راس صاف تا اندکی رشته‌ای و سفیدرنگ است و در زیر ناحیه حلقوی پنبه‌ای، نامشخص، سست و زودگذر با فلس‌های پشمی و ژولیده به رنگ زرد کم‌رنگ تا نارنجی اخرایی پوشیده می‌شود که ممکن است به سمت قاعده تیره‌تر شوند یا با گذشت زمان از بین بروند؛ در قاعده ساقه میسلیوم سفید فراوانی وجود دارد.",
+      "flesh": "نازک و نرم، در کلاهک سفید و در ساقه سفید تا زرد کم‌رنگ یا نارنجی-قهوه‌ای است و هنگام بریدن یا کوفتگی تغییر رنگ نمی‌دهد. بوی آن نامشخص، اندکی قارچی یا کمی شیرین و گاهی اندکی ناخوشایند است و طعم آن ملایم و گاهی کمی تند است.",
+      "sporePrint": "سفید است. بازیدیوسپورها بزرگ، دوکی کشیده با سطح پشتی تخت و فرورفتگی نافی مشخص، صاف، بی‌رنگ در KOH و دکسترینوئید (در معرف ملزر به رنگ قهوه‌ای متمایل به قرمز درمی‌آیند) بوده و معمولاً ۱۳–۲۲ × ۴–۵٫۵ میکرومتر (گاهی تا ۲۵ × ۶ میکرومتر) اندازه دارند.",
+      "habitat": "به صورت ساپروتروف روی هوموس، لاشبرگ ضخیم و سوزن‌برگ‌های پوسیده در جنگل‌های پهن‌برگ، مختلط و سوزنی‌برگ، از جمله زیر درختان راش، بلوط و سدر قرمز غربی، و همچنین در حاشیه جنگل‌ها و کنار مسیرها می‌روید. از تابستان تا اواخر پاییز به صورت منفرد، پراکنده یا در دسته‌های کوچک اندام باردهی تولید می‌کند (در مناطق معتدل از ژوئن تا نوامبر، و در اقلیم‌های ساحلی معتدل مانند سواحل کالیفرنیا تا اواسط زمستان).",
+      "uses": "غیرخوراکی و مشکوک به سمی بودن است. هیچ ارزش غذایی ندارد و هرگز نباید مصرف شود، زیرا چندین گونه کوچک از جنس Lepiota حاوی آماتوکسین‌های کشنده هستند و تشخیص مطمئن آن از خویشاوندان کشنده در طبیعت دشوار است.",
+      "confusion": "Lepiota clypeolaria از نظر اندازه و ظاهر پشمی بسیار شبیه است، اما رنگ‌های قهوه‌ای کاهی کم‌رنگ‌تر، کرک‌های سفیدرنگ به جای زرد اخرایی پررنگ روی پرده و ساقه، و هاگ‌های دوکی کوتاه‌تر با سطح پشتی محدب به جای تخت دارد. Lepiota ignivolvata با یک ناحیه حلقوی کمربندمانند به رنگ نارنجی روشن تا قهوه‌ای متمایل به قرمز در نزدیکی قاعده ساقه متمایز می‌شود. Lepiota cristata ساقه‌ای صاف‌تر بدون پوشش پشمی زرد، فلس‌های کم‌رنگ‌تر، هاگ‌های کوچک‌تر مهمیزدار و بوی لاستیکی تند و ناخوشایندی دارد.",
+      "notes": "پوستک کلاهک (پیله‌ای‌پلیس) از درهم‌تنیدگی ریسه‌های استوانه‌ای است که بخشی از آن‌ها دارای قلابک بوده و دسته‌های تریکودرمال ایجاد می‌کنند که در برابر KOH واکنش قهوه‌ای متمایل به قرمز نشان می‌دهند، در حالی که KOH روی خود سطح کلاهک واکنش منفی می‌دهد. از آنجا که این گونه مدت‌ها در هر دو قاره با Lepiota clypeolaria اشتباه گرفته می‌شد، پراکنش واقعی آن در آمریکای شمالی به دلیل شناسایی‌های نادرست تاریخی با آن گونه و آرایه‌های خویشاوند هنوز به طور کامل نقشه‌برداری نشده است."
+    },
+    "fi": {
+      "description": "Pieni tai keskikokoinen lahottajahelttasieni, joka kasvaa yksittäin, hajallaan tai pieninä ryhminä humuksella ja metsäkarikkeella lehti-, seka- ja havumetsissä. Se on laajalle levinnyt Euroopassa Islannista ja Skandinaviasta Välimerelle sekä Pohjois-Amerikassa, mutta on yleisesti harvinainen koko esiintymisalueellaan.",
+      "cap": "2–7 cm leveä (satunnaisesti jopa 8 cm), aluksi puolipallomainen, munamainen tai kartiomainen, laajeten kellomaiseksi, leveän kuperaksi tai lähes laakeaksi, ja keskellä on yleensä matala, tylppä nipukka. Kuivalla pinnalla on sileä, tummempi punaruskea tai kastanjanruskea keskus, joka säilyy ehjänä, ja sitä ympäröivät samankeskisinä vyöhykkeinä keltaisenruskeat, okranväriset tai oranssinruskeat säikeiset suomut valkeahkolla tai vaalean okrankeltaisella pohjalla. Lakin reunasta riippuu usein repaleisia, pumpulimaisia valkeahkoja tai kellertäviä suojusjätteitä.",
+      "hymenium": "Heltat ovat jalasta irtonaiset, tiheät tai hyvin tiheät lyhyiden välihelttojen vuorotellessa, valkoiset tai vaalean kermanväriset, vanhemmiten joskus hieman rusehtavat, ja aluksi ohuen valkeahkon tai kellertävän osittaissuojuksen peittämät. Keilosystidit ovat huomaamattomia ja basidiolimaisia, nuijamaisia tai hieman pullomaisia, enintään noin 30 × 10 µm; pleurosystidit puuttuvat.",
+      "stipe": "4–10 cm korkea (satunnaisesti 3–13 cm) ja 0,3–1 cm paksu (jopa 1,5 cm hieman pulleasta tai nuijamaisesta tyvestä), tasapaksu, aluksi täyteinen ja vanhemmiten ontto. Latvaosastaan se on sileä tai heikosti säikeinen ja valkeahko, mutta epäselvän, hauraan ja katoavan pumpulimaisen rengasvyöhykkeen alapuolelta sitä verhoavat pörröiset, villamaiset kellertävät tai okranoranssit suomut, jotka voivat tummua tyveä kohti tai kulua pois vanhemmiten; tyvellä on runsaasti valkoista rihmastoa.",
+      "flesh": "Ohutta ja pehmeää, lakissa valkoista ja jalassa valkoista tai vaalean kellertävää tai oranssinruskeaa, leikkaus- ja kosketuskohdista muuttumatonta. Haju on heikko, miedosti sienimäinen tai hennon makeahko, toisinaan hieman epämiellyttävä, ja maku on mieto tai joskus hieman kirpeä.",
+      "sporePrint": "Valkoinen. Itiöt ovat suuria, pitkänomaisen sukkulamaisia, selkäpuoleltaan litistyneitä ja selvästi tyvikuoppaisia, sileitä, KOH:ssa värittömiä ja dekstrinoideja (värjäytyvät punaruskeiksi Melzerin liuoksessa), tyypillisesti 13–22 × 4–5,5 µm (satunnaisesti jopa 25 × 6 µm).",
+      "habitat": "Lahottajasieni humuksella, paksulla lehtikarikkeella ja neulaskarikkeella lehti-, seka- ja havumetsissä, muun muassa pyökin, tammen ja jättituijan alla sekä metsänreunoilla ja polkujen varsilla. Itiöemiä kasvaa yksittäin, hajallaan tai pieninä ryhminä kesästä myöhäissyksyyn (lauhkeilla alueilla kesäkuusta marraskuuhun, leudoissa rannikkoilmastoissa kuten Kalifornian rannikolla keskitalveen saakka).",
+      "uses": "Syötäväksi kelpaamaton ja myrkylliseksi epäilty. Sillä ei ole ruokasieniarvoa eikä sitä tule koskaan syödä, sillä useat pienet Lepiota-lajit sisältävät tappavia amatoksiineja ja luotettava maastotunnistus tappavan myrkyllisistä lähilajeista on vaikeaa.",
+      "confusion": "Lepiota clypeolaria muistuttaa suuresti kooltaan ja villamaiselta olemukseltaan, mutta sen värit ovat vaaleamman oljenruskeat, suojuksen ja jalan hahtuvat valkeahkoja kirkkaan keltaokran sijaan, ja sukkulamaiset itiöt ovat lyhyempiä ja selkäpuoleltaan kuperia litistyneen sijaan. Lepiota ignivolvata erottuu kirkkaanoranssista tai punaruskeasta vyömäisestä rengasvyöhykkeestä jalan tyven lähellä. Lepiota cristata eroaa sileämmän, ilman villamaista keltaista tuppea olevan jalkansa, vaaleampien suomujensa, pienempien kannuksellisten itiöidensä sekä voimakkaan, epämiellyttävän kumimaisen hajunsa perusteella.",
+      "notes": "Lakin pintakelmu koostuu lieriömäisistä, osittain sinkilällisistä rihmoista, joista kohoaa KOH:ssa punaruskeiksi värjäytyviä trikodermaalisia tupsuja, kun taas lakin pintaan tiputettu KOH antaa negatiivisen reaktion. Lajia on pitkään sekoitettu lajiin Lepiota clypeolaria kummallakin mantereella, ja sen todellinen levinneisyys Pohjois-Amerikassa on yhä puutteellisesti kartoitettu kyseisen lajin ja lähisukuisten taksonien kanssa tapahtuneiden aiempien sekaannusten vuoksi."
+    },
+    "fr": {
+      "description": "Un champignon à lames saprotrophe de taille petite à moyenne, poussant isolément, dispersé ou en petits groupes sur l'humus et la litière forestière dans les forêts de feuillus, mixtes et de conifères. Largement répandu en Europe, de l'Islande et de la Scandinavie jusqu'à la Méditerranée, ainsi qu'en Amérique du Nord, il reste généralement peu commun partout où il se rencontre.",
+      "cap": "Le chapeau mesure 2–7 cm de diamètre (parfois jusqu'à 8 cm), d'abord hémisphérique à ovoïde ou conique, puis s'étalant en cloche, largement convexe ou presque plat, généralement muni d'un mamelon central bas et obtus. La surface sèche présente un disque central lisse, plus foncé, brun rougeâtre à châtain, qui reste intact, entouré de zones concentriques d'écailles fibrilleuses jaune-brun, ocre ou brun orangé sur un fond blanchâtre à jaune ocre pâle. Des restes de voile cotonneux, déchiquetés, blanchâtres à jaunâtres, pendent souvent à la marge.",
+      "hymenium": "Les lames sont libres, serrées à très serrées avec de nombreuses lamellules intercalées, blanches à crème pâle, devenant parfois légèrement brunâtres avec l'âge, et initialement recouvertes d'un fin voile partiel blanchâtre à jaunâtre. Les cheilocystides sont peu visibles, basidioliformes, clavées à quelque peu lagéniformes, mesurant au maximum environ 30 × 10 µm ; les pleurocystides sont absentes.",
+      "stipe": "Le pied mesure 4–10 cm de haut (parfois 3–13 cm) sur 0,3–1 cm d'épaisseur (jusqu'à 1,5 cm près de la base légèrement renflée ou clavée), cylindrique, d'abord farci puis creux avec l'âge. Lisse à finement fibrilleux et blanchâtre près du sommet, il est engainé sous une zone annulaire cotonneuse peu nette, fragile et fugace par des écailles laineuses et hirsutes jaunâtres à ocre orangé qui peuvent foncer vers la base ou s'effacer avec l'âge ; un abondant mycélium blanc est présent à la base.",
+      "flesh": "La chair est mince et tendre, blanche dans le chapeau et blanche à jaunâtre pâle ou brun orangé dans le pied, immuable à la coupe ou au froissement. L'odeur est indistincte à faiblement fongique ou légèrement douceâtre, parfois un peu désagréable, et la saveur est douce à parfois légèrement âcre.",
+      "sporePrint": "La sporée est blanche. Les basidiospores sont grandes, allongées, fusiformes, avec une face abaxiale aplatie et une dépression hilaire nette, lisses, hyalines dans le KOH et dextrinoïdes (se colorant en brun rougeâtre dans le réactif de Melzer), mesurant typiquement 13–22 × 4–5,5 µm (parfois jusqu'à 25 × 6 µm).",
+      "habitat": "Saprotrophe sur l'humus, les couches épaisses de feuilles mortes et la litière d'aiguilles dans les forêts de feuillus, mixtes et de conifères, notamment sous le hêtre, le chêne et le thuya géant, ainsi que le long des lisières et des sentiers forestiers. Fructifie isolément, de manière dispersée ou en petits groupes de l'été à la fin de l'automne (de juin à novembre dans les régions tempérées, se prolongeant jusqu'au cœur de l'hiver dans les climats côtiers doux comme sur la côte californienne).",
+      "uses": "Non comestible et suspecté toxique. Ce champignon n'a aucune valeur culinaire et ne doit jamais être consommé, car plusieurs petites espèces du genre Lepiota contiennent des amatoxines mortelles et une séparation fiable sur le terrain d'avec des espèces proches mortelles est difficile.",
+      "confusion": "Lepiota clypeolaria est très proche par sa stature et son revêtement laineux, mais elle présente des teintes brun paille plus pâles, des flocons du voile et du pied blanchâtres plutôt que jaune ocre vif, ainsi que des spores fusiformes plus courtes à face abaxiale convexe et non aplatie. Lepiota ignivolvata se distingue par une zone annulaire en ceinture orange vif à brun rougeâtre près de la base du pied. Lepiota cristata possède un pied plus lisse dépourvu de gaine laineuse jaune, des écailles plus pâles, des spores éperonnées plus petites et une forte odeur désagréable de caoutchouc.",
+      "notes": "La cuticule (pileipellis) est un enchevêtrement d'hyphes cylindriques, partiellement bouclées, donnant naissance à des touffes trichodermiques qui réagissent en brun rougeâtre au KOH, alors que le KOH produit une réaction négative sur la surface du chapeau. Longtemps confondue avec Lepiota clypeolaria et des taxons étroitement apparentés."
+    },
+    "he": {
+      "description": "פטריית דפים סאפרוטרופית קטנה עד בינונית הגדלה ביחידות, בפזור או בקבוצות קטנות על הומוס ונשורת יער ביערות רחבי עלים, מעורבים ומחטניים. נפוצה ברחבי אירופה מאיסלנד וסקנדינביה ועד הים התיכון, וכן ברחבי אמריקה הצפונית, אך בדרך כלל אינה שכיחה בכל אזור תפוצתה.",
+      "cap": "קוטר הכובע 2–7 cm (לעתים עד 8 cm); בתחילה חצי-כדורי עד ביצני או חרוטי, ובהמשך נפתח לצורת פעמון, קמור רחב או כמעט שטוח, לרוב עם פיטם מרכזי נמוך וקה. פני הכובע יבשים, עם מרכז חלק בצבע חום-אדמדם כהה עד ערמוני הנותר שלם, ומוקף אזורים קונצנטריים של קשקשים סיביים בצבע חום-צהבהב, אוכרה או חום-כתום על רקע לבנבן עד צהוב-אוכרה חיוור. שרידי צעיף לבנבנים עד צהבהבים, קרועים וצמריריים, תלויים לעתים קרובות משולי הכובע.",
+      "hymenium": "הדפים חופשיים מן הרגל, צפופים עד צפופים מאוד עם דפונים קצרים ביניהם, בצבע לבן עד קרם חיוור, ולעתים מקבלים גוון חום קל עם הגיל; בצעירות הפטרייה הם מכוסים בצעיף חלקי דק, לבנבן עד צהבהב. הכילוציסטידיות אינן בולטות ודמויות בסידיולות, בצורת אלה עד מעט דמוית בקבוק, בגודל של עד כ-30 × 10 µm; פלאורוציסטידיות נעדרות.",
+      "stipe": "הרגל בגובה 4–10 cm (לעתים 3–13 cm) ובעובי 0.3–1 cm (עד 1.5 cm סמוך לבסיס התפוח קלות או דמוי האלה), גלילית, מלאה בתחילה והופכת חלולה עם הגיל. חלקה עד סיבית קלות ולבנבנה בקרבת הקודקוד, ועטופה מתחת לאזור טבעת צמרירי, דק, לא ברור ומתפוגג בקשקשים פרועים וצמריריים בצבע צהבהב עד כתום-אוכרה העשויים להתכהות כלפי הבסיס או להישחק עם הגיל; בבסיס מצוי תפטיר לבן ושופע.",
+      "flesh": "הבשר דק ורך, לבן בכובע ולבן עד צהבהב חיוור או חום-כתום ברגל, ואינו משנה את צבעו בחיתוך או בחבלה. הריח בלתי מובהק עד פטרייתי עדין או מתקתק קלות, ולעתים מעט לא נעים, והטעם עדין עד מעט חריף לעתים.",
+      "sporePrint": "לבן. הבסידיוספורות גדולות, כישוריות מוארכות עם צד גבי שטוח ושקע הילארי מובחן, חלקות, שקופות ב-KOH ודקסטרינואידיות (נצבעות חום-אדמדם בריאגנט מלצר), בגודל אופייני של 13–22 × 4–5.5 µm (לעתים עד 25 × 6 µm).",
+      "habitat": "סאפרוטרופית על הומוס, שכבת עלים עמוקה ונשורת מחטים ביערות רחבי עלים, מעורבים ומחטניים, כולל תחת אשור, אלון ותויה ענקית (Thuja plicata), וכן לאורך שולי יער ושבילים. מניבה ביחידות, בפזור או בקבוצות קטנות מהקיץ ועד שלהי הסתיו (יוני עד נובמבר באזורים ממוזגים, ונמשכת עד אמצע החורף באקלים חופי מתון כגון חופי קליפורניה).",
+      "uses": "לא למאכל וחשודה כרעילה. אין לה ערך קולינרי ואין לצרוך אותה לעולם, שכן כמה מיני Lepiota קטנים מכילים אמטוקסינים קטלניים והפרדה אמינה בשדה מקרוביהם הקטלניים היא קשה.",
+      "confusion": "Lepiota clypeolaria דומה מאוד במידותיה ובמראה הצמרירי שלה, אך צבעיה חיוורים יותר בגוון חום-קש, פתיתי הצעיף והרגל שלה לבנבנים ולא צהוב-אוכרה עז, והנבגים הכישוריים שלה קצרים יותר ובעלי צד גבי קמור ולא שטוח. Lepiota ignivolvata נבדלת באזור טבעת דמוי חגורה בצבע כתום עז עד חום-אדמדם סמוך לבסיס הרגל. ל-Lepiota cristata רגל חלקה יותר ללא עטיפה צהובה צמרירית, קשקשים חיוורים יותר, נבגים קטנים יותר בעלי דורבן וריח גומי חזק ולא נעים.",
+      "notes": "אפידרמיס הכובע מורכב ממקלעת של קורים גליליים בעלי קשרי אחיזה בחלקם, המצמיחים ציציות טריכודרמליות המגיבות בצבע חום-אדמדם עם KOH, בעוד ש-KOH יוצר תגובה שלילית על פני הכובע. המין התבלבל במשך זמן רב עם Lepiota clypeolaria בשתי היבשות, ותפוצתו האמיתית באמריקה הצפונית עדיין אינה ממופה במלואה בשל זיהויים שגויים היסטוריים עם מין זה ועם טקסונים קרובים."
+    },
+    "hi": {
+      "description": "यह एक छोटा से मध्यम आकार का मृतोपजीवी गिल्स वाला कवक है, जो चौड़ी पत्ती वाले, मिश्रित और शंकुधारी जंगलों में ह्यूमस और वन-कचरे पर अकेले, बिखरे हुए या छोटे समूहों में उगता है। यह आइसलैंड और स्कैंडिनेविया से लेकर भूमध्य सागर तक पूरे यूरोप के साथ-साथ उत्तरी अमेरिका में भी व्यापक रूप से पाया जाता है, लेकिन जहाँ भी यह मिलता है, वहाँ आम तौर पर दुर्लभ होता है।",
+      "cap": "टोपी 2–7 cm चौड़ी (कभी-कभी 8 cm तक), शुरू में अर्धगोलाकार से अंडाकार या शंक्वाकार होती है, जो फैलकर घंटी के आकार की, चौड़ी उत्तल या लगभग चपटी हो जाती है, और आमतौर पर इसके केंद्र में एक नीचा, कुंद उभार होता है। सूखी सतह के केंद्र में एक चिकना, गहरा लाल-भूरा से अखरोटी भूरा भाग होता है जो साबुत बना रहता है, और इसके चारों ओर सफेद से हल्के गेरुए-पीले आधार पर पीले-भूरे, गेरुए या नारंगी-भूरे रेशेदार शल्कों के संकेंद्रित घेरे होते हैं। किनारों पर अक्सर फटे हुए, रुई जैसे सफेद से पीले आवरण के अवशेष लटके रहते हैं।",
+      "hymenium": "गिल्स डंठल से मुक्त होते हैं, सटे हुए से लेकर बहुत घने होते हैं जिनके बीच छोटे उप-गिल्स होते हैं, रंग में सफेद से हल्के क्रीम होते हैं और उम्र बढ़ने पर कभी-कभी हल्के भूरे हो जाते हैं; शुरू में ये एक पतले सफेद से पीले आंशिक आवरण से ढके रहते हैं। कीलोसिस्टिडिया अस्पष्ट और बेसिडियोल जैसे, गदाकार से कुछ फ्लास्क के आकार के होते हैं, जिनका माप लगभग 30 × 10 µm तक होता है; प्ल्यूरोसिस्टिडिया अनुपस्थित होते हैं।",
+      "stipe": "डंठल 4–10 cm लंबा (कभी-कभी 3–13 cm) और 0.3–1 cm मोटा (थोड़े फूले हुए या गदाकार आधार के पास 1.5 cm तक), बेलनाकार, शुरू में भरा हुआ और उम्र के साथ खोखला हो जाता है। ऊपरी सिरे के पास चिकना से हल्का रेशेदार और सफेद होता है, जबकि एक अस्पष्ट, नाजुक, जल्दी गायब होने वाले रुई जैसे वलय क्षेत्र के नीचे पीले से गेरुए-नारंगी झबरे, ऊनी शल्कों से ढका रहता है, जो आधार की ओर गहरे हो सकते हैं या उम्र के साथ झड़ सकते हैं; आधार पर प्रचुर मात्रा में सफेद कवकजाल मौजूद होता है।",
+      "flesh": "गूदा पतला और मुलायम होता है, टोपी में सफेद और डंठल में सफेद से हल्का पीला या नारंगी-भूरा होता है, तथा काटने या चोट लगने पर रंग नहीं बदलता। गंध अस्पष्ट से हल्की कवक जैसी या हल्की मीठी, कभी-कभी थोड़ी अप्रिय होती है, और स्वाद हल्का से कभी-कभी थोड़ा तीखा होता है।",
+      "sporePrint": "सफेद। बेसिडियोबीजाणु बड़े, लंबे तर्कुरूपी होते हैं जिनका बाहरी किनारा चपटा होता है और हिलार गड्ढा स्पष्ट होता है; ये चिकने, KOH में पारदर्शी और डेक्सट्रिनॉइड (मेल्ज़र के अभिकर्मक में लाल-भूरा रंग लेने वाले) होते हैं, और इनका माप सामान्यतः 13–22 × 4–5.5 µm (कभी-कभी 25 × 6 µm तक) होता है।",
+      "habitat": "चौड़ी पत्ती वाले, मिश्रित और शंकुधारी जंगलों में ह्यूमस, पत्तियों की मोटी परत और सुई जैसी पत्तियों के कचरे पर मृतोपजीवी के रूप में उगता है, जिसमें बीच, ओक और वेस्टर्न रेडसीडर के नीचे तथा जंगल के किनारों और पगडंडियों के साथ के स्थान शामिल हैं। यह गर्मियों से देर पतझड़ तक (समशीतोष्ण क्षेत्रों में जून से नवंबर तक, और तटीय कैलिफ़ोर्निया जैसी हल्की तटीय जलवायु में मध्य-सर्दियों तक) अकेले, बिखरे हुए या छोटे समूहों में फलता है।",
+      "uses": "अखाद्य और संदिग्ध रूप से विषाक्त। इसका कोई पाक महत्व नहीं है और इसका सेवन कभी नहीं करना चाहिए, क्योंकि Lepiota की कई छोटी प्रजातियों में घातक एमैटॉक्सिन होते हैं और क्षेत्र में घातक संबंधित प्रजातियों से इसकी विश्वसनीय पहचान कर पाना कठिन होता है।",
+      "confusion": "Lepiota clypeolaria कद और ऊनी बनावट में बहुत मिलती-जुलती है, लेकिन इसके रंग हल्के भूसे-भूरे होते हैं, इसके आवरण और डंठल के रेशे चमकीले पीले-गेरुए के बजाय सफेद होते हैं, और इसके तर्कुरूपी बीजाणु छोटे होते हैं जिनका बाहरी किनारा चपटे के बजाय उत्तल होता है। Lepiota ignivolvata को डंठल के आधार के पास चमकीले नारंगी से लाल-भूरे रंग की पट्टी जैसे वलय क्षेत्र से पहचाना जाता है। Lepiota cristata का डंठल अधिक चिकना होता है जिस पर ऊनी पीला आवरण नहीं होता, इसके शल्क हल्के होते हैं, बीजाणु छोटे और कांटेदार सिरे वाले होते हैं, और इसमें रबर जैसी तेज, अप्रिय गंध होती है।",
+      "notes": "टोपी की ऊपरी परत बेलनाकार, आंशिक रूप से क्लैंप-युक्त कवकतंतुओं के जाल से बनी होती है, जिनसे ट्राइकोडर्मल गुच्छे निकलते हैं जो KOH के साथ लाल-भूरा रंग देते हैं, जबकि टोपी की सतह पर KOH की प्रतिक्रिया नकारात्मक होती है। दोनों महाद्वीपों में लंबे समय तक Lepiota clypeolaria के साथ भ्रमित होने के कारण, इस प्रजाति और इसके निकट संबंधी वर्गकों के साथ ऐतिहासिक गलत पहचान की वजह से उत्तरी अमेरिका में इसका वास्तविक वितरण अभी भी पूरी तरह मानचित्रित नहीं है।"
+    },
+    "hr": {
+      "description": "Mala do srednje velika saprotrofna gljiva s listićima koja raste pojedinačno, raštrkano ili u manjim skupinama na humusu i šumskoj stelji u listopadnim, mješovitim i crnogoričnim šumama. Široko je rasprostranjena diljem Europe, od Islanda i Skandinavije do Sredozemlja, kao i u Sjevernoj Americi, ali je općenito rijetka gdje god se pojavljuje.",
+      "cap": "Promjera 2–7 cm (povremeno do 8 cm), u početku poluloptast do jajolik ili stožast, poslije zvonolik, široko ispupčen ili gotovo ravan, obično s niskim, tupim središnjim ispupčenjem. Suha površina ima glatko, tamnije crvenkastosmeđe do kestenjasto središte koje ostaje cjelovito, okruženo koncentričnim pojasevima žutosmeđih, oker ili narančastosmeđih vlaknastih ljusaka na bjelkastoj do blijedoj okeržutoj podlozi. S ruba često vise nepravilni, vunenasti bjelkasti do žućkasti ostaci ovoja.",
+      "hymenium": "Listići su slobodni od stručka, gusti do vrlo gusti s umetnutim kratkim lamelulama, bijeli do blijedokrem, ponekad blago posmeđe sa starošću, u početku prekriveni tankim bjelkastim do žućkastim djelomičnim ovojem. Heilocistidije su neupadljive i nalik bazidiolama, batinaste do donekle lageniformne, veličine do oko 30 × 10 µm; pleurocistidije nedostaju.",
+      "stipe": "Visok 4–10 cm (povremeno 3–13 cm) i debeo 0,3–1 cm (do 1,5 cm pri blago zadebljanoj ili batinastoj osnovi), valjkast, u početku pun, a sa starošću šupalj. Gladak do slabo vlaknast i bjelkast pri vrhu, ispod nejasne, krhke i prolazne vunenaste prstenaste zone obložen je čupavim, vunenastim žućkastim do okernarančastim ljuskama koje prema osnovi mogu potamnjeti ili se sa starošću istrošiti; pri osnovi je prisutan obilan bijeli micelij.",
+      "flesh": "Tanko i mekano, bijelo u klobuku te bijelo do blijedožućkasto ili narančastosmeđe u stručku, ne mijenja boju pri rezanju ili oštećenju. Miris je neodređen do blago gljivlji ili slabo slatkast, povremeno blago neugodan, a okus blag do povremeno blago trpak.",
+      "sporePrint": "Bijel. Bazidiospore su velike, izduženo vretenaste sa zaravnjenom abaksijalnom stranom i izraženim hilarnim udubljenjem, glatke, hijaline u KOH-u i dekstrinoidne (boje se crvenkastosmeđe u Melzerovu reagensu), obično veličine 13–22 × 4–5,5 µm (povremeno do 25 × 6 µm).",
+      "habitat": "Saprotrofna vrsta na humusu, debelom sloju otpalog lišća i iglica u listopadnim, mješovitim i crnogoričnim šumama, uključujući pod bukvom, hrastom i golemom tujom, kao i uz šumske rubove i staze. Plodi pojedinačno, raštrkano ili u manjim skupinama od ljeta do kasne jeseni (od lipnja do studenoga u umjerenim područjima, a u blagim obalnim klimama poput obale Kalifornije i do sredine zime).",
+      "uses": "Nejestiva i sumnjiva na otrovnost. Nema kulinarsku vrijednost i nikada se ne smije konzumirati jer nekoliko malih vrsta roda Lepiota sadrži smrtonosne amatoksine, a pouzdano razlikovanje na terenu od smrtno otrovnih srodnika je teško.",
+      "confusion": "Lepiota clypeolaria vrlo je slična rastom i vunenastim izgledom, ali ima bljeđe slamnatosmeđe boje, bjelkaste umjesto jarko žutooker pahuljice ovoja i stručka te kraće vretenaste spore s ispupčenom, a ne zaravnjenom abaksijalnom stranom. Lepiota ignivolvata razlikuje se po jarko narančastom do crvenkastosmeđem pojasastom prstenu pri osnovi stručka. Lepiota cristata ima glađi stručak bez žute vunenaste obloge, bljeđe ljuske, manje spore s ostrugom te jak, neugodan miris po gumi.",
+      "notes": "Pileipelis čini splet valjkastih, djelomično kopčastih hifa iz kojih izrastaju trihodermalni čuperci što u KOH-u reagiraju crvenkastosmeđe, dok KOH na površini klobuka daje negativnu reakciju. Dugo je bila zamjenjivana s vrstom Lepiota clypeolaria na oba kontinenta, pa je njezina stvarna rasprostranjenost u Sjevernoj Americi i dalje nepotpuno kartirana zbog povijesnih pogrešnih određivanja s tom vrstom i blisko srodnim taksonima."
+    },
+    "hu": {
+      "description": "Kis vagy közepes termetű, szaprotróf lemezes gomba, amely magányosan, szórtan vagy kisebb csoportokban nő lombos, vegyes és fenyőerdők humuszán és avarjában. Európa-szerte elterjedt Izlandtól és Skandináviától a Földközi-tenger vidékéig, valamint Észak-Amerikában is előfordul, de mindenütt viszonylag ritka.",
+      "cap": "A kalap 2–7 cm átmérőjű (ritkán 8 cm-ig), fiatalon félgömb alakú, tojásdad vagy kúpos, később harang alakúvá, szélesen domborúvá vagy majdnem lapossá terül ki, többnyire alacsony, tompa középső púppal. Száraz felszínének közepe sima, sötétebb vörösesbarna vagy gesztenyebarna és ép marad, amelyet fehéres vagy halvány okkersárga alapon sárgásbarna, okker- vagy narancsbarna, szálas pikkelyekből álló koncentrikus övek vesznek körül. A kalap szélén gyakran cafrangos, vattás, fehéres vagy sárgás burokmaradványok lógnak.",
+      "hymenium": "A lemezek szabadon állnak, sűrűk vagy igen sűrűk, rövidebb köztes lemezekkel, fehérek vagy halvány krémszínűek, idősebben olykor enyhén barnulók, kezdetben vékony, fehéres vagy sárgás részleges burok fedi őket. A keilocisztídiumok nem feltűnőek, bazídiolaszerűek, bunkósak vagy kissé palack alakúak, legfeljebb körülbelül 30 × 10 µm-esek; pleurocisztídiumok nincsenek.",
+      "stipe": "A tönk 4–10 cm magas (ritkán 3–13 cm) és 0,3–1 cm vastag (a kissé megvastagodott vagy bunkós aljánál legfeljebb 1,5 cm), hengeres, kezdetben tömör, később üregesedő. Csúcsán sima vagy finoman szálas és fehéres, a jellegtelen, vékony, múlékony, vattás gallérzóna alatt pedig bozontos, gyapjas, sárgás vagy okkernarancs pikkelyekből álló hüvely borítja, amely az alja felé sötétedhet vagy idővel lekophat; a tönk tövénél bőséges fehér micélium található.",
+      "flesh": "A hús vékony és puha, a kalapban fehér, a tönkben fehér, halványsárgás vagy narancsbarna, vágásra és nyomásra nem színeződik el. Szaga jellegtelen, enyhén gombaszerű vagy kissé édeskés, olykor kissé kellemetlen, íze enyhe, ritkán enyhén csípős.",
+      "sporePrint": "A spórapor fehér. A bazídiospórák nagyok, megnyúlt orsó alakúak, lapított abaxiális oldallal és kifejezett hiláris bemélyedéssel, simák, KOH-ban színtelenek és dextrinoidok (Melzer-reagensben vörösesbarnára festődnek), rendszerint 13–22 × 4–5,5 µm méretűek (ritkán legfeljebb 25 × 6 µm).",
+      "habitat": "Szaprotróf faj, amely humuszban, vastag lombszőnyegben és tűlevélavarban él lombos, vegyes és fenyőerdőkben, többek között bükk, tölgy és óriás tuja alatt, valamint erdőszéleken és utak mentén. Magányosan, szórtan vagy kis csoportokban terem nyártól késő őszig (a mérsékelt égövben júniustól novemberig, enyhe tengerparti éghajlaton, például Kalifornia partvidékén akár tél közepéig).",
+      "uses": "Nem ehető és mérgezőnek gyanúsított. Semmilyen kulináris értéke nincs, és soha nem szabad elfogyasztani, mivel a Lepiota nemzetség több kistermetű faja halálos amatoxinokat tartalmaz, a halálosan mérgező rokon fajoktól való biztos terepi elkülönítés pedig nehéz.",
+      "confusion": "A Lepiota clypeolaria termetében és gyapjas burkolatában nagyon hasonló, de színei halványabb szalmabarnák, burkának és tönkjének pelyhei inkább fehéresek, nem élénk sárgásokkerek, spórái pedig rövidebb orsó alakúak, domború és nem lapított abaxiális oldallal. A Lepiota ignivolvata a tönk alja közelében lévő élénk narancssárga vagy vörösesbarna, övszerű gallérzónájáról ismerhető fel. A Lepiota cristata tönkje simább, hiányzik róla a gyapjas sárga bevonat, pikkelyei halványabbak, spórái kisebbek és sarkantyúsak, szaga pedig erős, kellemetlen, gumiszerű.",
+      "notes": "A kalapbőr (pileipellis) hengeres, részben csatos hifák szövedékéből áll, amelyekből trichodermális pamacsok erednek; ezek KOH-val vörösesbarnára színeződnek, míg maga a kalap felszíne KOH-val negatív reakciót ad. Hosszú időn át összetévesztették a Lepiota clypeolaria fajjal és közeli rokonaival."
+    },
+    "id": {
+      "description": "Jamur berlamela saprotrof berukuran kecil hingga sedang yang tumbuh soliter, tersebar, atau dalam kelompok kecil pada humus dan serasah hutan di hutan berdaun lebar, hutan campuran, dan hutan konifer. Tersebar luas di seluruh Eropa mulai dari Islandia dan Skandinavia hingga Mediterania, serta di seluruh Amerika Utara, namun umumnya jarang ditemukan di mana pun ia tumbuh.",
+      "cap": "Tudung berdiameter 2–7 cm (terkadang hingga 8 cm), mula-mula berbentuk setengah bola hingga bulat telur atau kerucut, lalu melebar menjadi berbentuk lonceng, cembung lebar, atau hampir datar, biasanya dengan tonjolan tengah yang rendah dan tumpul. Permukaannya yang kering memiliki cakram tengah yang halus berwarna cokelat kemerahan gelap hingga cokelat kastanye yang tetap utuh, dikelilingi zona konsentris sisik berserat berwarna kuning kecokelatan, oker, atau cokelat jingga pada latar belakang keputihan hingga kuning oker pucat. Sisa selubung seperti kapas yang compang-camping berwarna keputihan hingga kekuningan sering menggantung di tepi tudung.",
+      "hymenium": "Lamela bebas dari tangkai, rapat hingga sangat rapat dengan lamela pendek berselang-seling, berwarna putih hingga krem pucat, terkadang menjadi agak kecokelatan seiring bertambahnya usia, dan mula-mula tertutup oleh selubung parsial tipis berwarna keputihan hingga kekuningan. Keilosistidia tidak mencolok dan menyerupai basidiola, berbentuk gada hingga agak menyerupai botol, berukuran hingga sekitar 30 × 10 µm; pleurosistidia tidak ada.",
+      "stipe": "Tangkai setinggi 4–10 cm (terkadang 3–13 cm) dan setebal 0,3–1 cm (hingga 1,5 cm di dekat pangkal yang sedikit membengkak atau berbentuk gada), silindris, mula-mula padat dan menjadi berongga seiring usia. Halus hingga sedikit berserat dan keputihan di dekat puncak, tangkai terselubung di bawah zona cincin seperti kapas yang tidak jelas, tipis, dan mudah hilang dengan sisik berbulu kasar seperti wol berwarna kekuningan hingga jingga oker yang dapat menggelap ke arah pangkal atau luruh seiring usia; miselium putih yang lebat terdapat di pangkalnya.",
+      "flesh": "Daging tipis dan lunak, putih pada tudung serta putih hingga kekuningan pucat atau cokelat jingga pada tangkai, tidak berubah warna saat dipotong atau memar. Baunya tidak jelas hingga sedikit berbau jamur atau agak manis, terkadang sedikit tidak sedap, dan rasanya hambar hingga terkadang sedikit getir.",
+      "sporePrint": "Putih. Basidiospora berukuran besar, berbentuk gelendong memanjang dengan sisi abaksial yang datar dan lekukan hilar yang jelas, halus, hialin dalam KOH, dan dekstrinoid (berwarna cokelat kemerahan dalam reagen Melzer), biasanya berukuran 13–22 × 4–5,5 µm (terkadang hingga 25 × 6 µm).",
+      "habitat": "Saprotrof pada humus, lapisan serasah daun yang tebal, dan serasah jarum di hutan berdaun lebar, hutan campuran, dan hutan konifer, termasuk di bawah pohon beech, ek, dan aras merah barat, serta di sepanjang tepi hutan dan jalan setapak. Berbuah soliter, tersebar, atau dalam kelompok kecil dari musim panas hingga akhir musim gugur (Juni hingga November di wilayah beriklim sedang, dan berlanjut hingga pertengahan musim dingin di iklim pesisir yang sejuk seperti pesisir California).",
+      "uses": "Tidak dapat dimakan dan diduga beracun. Jamur ini tidak memiliki nilai kuliner dan tidak boleh dikonsumsi, karena beberapa spesies Lepiota berukuran kecil mengandung amatoksin yang mematikan dan pemisahan yang andal di lapangan dari kerabatnya yang mematikan sulit dilakukan.",
+      "confusion": "Lepiota clypeolaria sangat mirip dalam perawakan dan tampilan berbulu wolnya, tetapi warnanya lebih pucat kecokelatan seperti jerami, serpihan selubung dan tangkainya keputihan alih-alih kuning oker cerah, serta spora gelendongnya lebih pendek dengan sisi abaksial yang cembung alih-alih datar. Lepiota ignivolvata dibedakan oleh zona cincin menyerupai sabuk berwarna jingga cerah hingga cokelat kemerahan di dekat pangkal tangkai. Lepiota cristata memiliki tangkai yang lebih halus tanpa selubung wol kuning, sisik yang lebih pucat, spora bertaji yang lebih kecil, dan bau karet yang kuat serta tidak sedap.",
+      "notes": "Pileipelis terdiri atas jalinan hifa silindris yang sebagian memiliki sambungan klem dan membentuk berkas trikoderma yang bereaksi cokelat kemerahan dalam KOH, sedangkan KOH menghasilkan reaksi negatif pada permukaan tudung. Karena lama tertukar dengan Lepiota clypeolaria di kedua benua, sebaran sejatinya di Amerika Utara masih belum sepenuhnya terpetakan akibat kesalahan identifikasi historis dengan spesies tersebut dan takson berkerabat dekat lainnya."
+    },
+    "it": {
+      "description": "Fungo saprotrofo a lamelle, di taglia da piccola a media, che cresce solitario, sparso o in piccoli gruppi su humus e lettiera boschiva in foreste di latifoglie, miste e di conifere. Ampiamente diffuso in Europa, dall'Islanda e dalla Scandinavia fino al Mediterraneo, nonché in Nord America, è in genere poco comune ovunque compaia.",
+      "cap": "Di 2–7 cm di diametro (occasionalmente fino a 8 cm), inizialmente emisferico, ovoide o conico, poi campanulato, ampiamente convesso o quasi piano, di solito con un umbone centrale basso e ottuso. La superficie asciutta presenta un disco centrale liscio, di colore bruno-rossastro più scuro o castano, che rimane intatto, circondato da zone concentriche di squame fibrillose giallo-brunastre, ocra o bruno-arancio su uno sfondo biancastro o giallo-ocra pallido. Dal margine pendono spesso residui cotonosi e sfrangiati del velo, biancastri o giallastri.",
+      "hymenium": "Lamelle libere dal gambo, fitte o molto fitte con lamellule corte intercalate, bianche o crema pallido, talvolta leggermente imbrunenti con l'età, inizialmente ricoperte da un sottile velo parziale biancastro o giallastro. I cheilocistidi sono poco appariscenti e simili a basidioli, clavati o leggermente lageniformi, fino a circa 30 × 10 µm; i pleurocistidi sono assenti.",
+      "stipe": "Alto 4–10 cm (occasionalmente 3–13 cm) e spesso 0,3–1 cm (fino a 1,5 cm presso la base leggermente ingrossata o clavata), cilindrico, inizialmente pieno e poi cavo con l'età. Liscio o finemente fibrilloso e biancastro verso l'apice, è rivestito sotto una zona anulare cotonosa indistinta, fragile e fugace da squame lanose e arruffate giallastre o ocra-arancio che possono scurirsi verso la base o consumarsi con l'età; alla base è presente abbondante micelio bianco.",
+      "flesh": "Sottile e tenera, bianca nel cappello e da bianca a giallastra pallida o bruno-arancio nel gambo, immutabile al taglio o allo sfregamento. L'odore è indistinto, leggermente fungino o debolmente dolciastro, talvolta un po' sgradevole, e il sapore è mite o occasionalmente leggermente acre.",
+      "sporePrint": "Bianca. Le basidiospore sono grandi, fusiformi allungate con il lato abassiale appiattito e una netta depressione ilare, lisce, ialine in KOH e destrinoidi (si colorano di bruno-rossastro nel reagente di Melzer), e misurano tipicamente 13–22 × 4–5,5 µm (occasionalmente fino a 25 × 6 µm).",
+      "habitat": "Saprotrofo su humus, lettiera profonda di foglie e lettiera di aghi in boschi di latifoglie, misti e di conifere, anche sotto faggio, quercia e tuia gigante, nonché lungo i margini dei boschi e i sentieri. Fruttifica solitario, sparso o in piccoli gruppi dall'estate al tardo autunno (da giugno a novembre nelle regioni temperate, protraendosi fino a metà inverno nei climi costieri miti come la costa della California).",
+      "uses": "Non commestibile e sospettato di essere velenoso. Non ha alcun valore culinario e non va mai consumato, poiché diverse piccole specie di Lepiota contengono amatossine letali e la distinzione affidabile sul campo dalle specie affini mortali è difficile.",
+      "confusion": "Lepiota clypeolaria è molto simile per portamento e aspetto lanoso, ma presenta tinte bruno-paglierino più pallide, fiocchi del velo e del gambo biancastri anziché giallo-ocra vivo, e spore fusiformi più corte con il lato abassiale convesso invece che appiattito. Lepiota ignivolvata si distingue per una zona anulare a fascia di colore arancio vivo o bruno-rossastro presso la base del gambo. Lepiota cristata ha un gambo più liscio privo di rivestimento lanoso giallo, squame più pallide, spore più piccole e speronate, e un odore forte e sgradevole di gomma.",
+      "notes": "La pileipellis è un intreccio di ife cilindriche, parzialmente munite di giunti a fibbia, che originano ciuffi tricodermici con reazione bruno-rossastra in KOH, mentre il KOH dà reazione negativa sulla superficie del cappello. A lungo confuso con Lepiota clypeolaria su entrambi i continenti, la sua reale distribuzione in Nord America rimane incompletamente mappata a causa di storiche determinazioni errate con tale specie e con taxa strettamente affini."
+    },
+    "ja": {
+      "description": "広葉樹林、混交林、針葉樹林の腐植土や林床の落葉落枝上に単生、散生、または小群生する小〜中型の腐生性ハラタケ類です。アイスランドやスカンジナビアから地中海沿岸に至るヨーロッパ各地、および北アメリカ各地に広く分布しますが、どの地域でも一般にまれです。",
+      "cap": "傘の直径は2–7 cm（まれに8 cmに達します）で、幼時は半球形から卵形または円錐形ですが、のちに鐘形、広まんじゅう形、あるいはほぼ平らに開き、通常は低く鈍い中央の突起があります。表面は乾いており、中央部は平滑でより濃い赤褐色から栗色を呈して破れずに残り、その周囲には帯白色から淡黄土色の地の上に、黄褐色、黄土色、または橙褐色の繊維状鱗片が同心円状に並びます。傘の縁には、帯白色から帯黄色の綿毛状でほつれた被膜の破片がしばしば垂れ下がります。",
+      "hymenium": "ひだは柄から離生し、密から非常に密で小ひだを交え、白色から淡クリーム色で、老成するとわずかに褐色を帯びることがあります。幼時は薄い帯白色から帯黄色の内被膜に覆われています。縁シスチジアは目立たず担子器様で、こん棒形からやや徳利形、大きさは最大約30 × 10 µmです。側シスチジアはありません。",
+      "stipe": "柄は高さ4–10 cm（まれに3–13 cm）、太さ0.3–1 cm（やや膨らんだ基部またはこん棒状の基部付近では最大1.5 cm）で、円柱形、初め中実でのちに中空になります。上部付近は平滑からかすかに繊維状で帯白色ですが、不明瞭でもろく消失しやすい綿毛状のつば帯より下は、帯黄色から黄土橙色の毛羽立った羊毛状鱗片に鞘状に覆われ、基部に向かって暗色化したり老成に伴い剥がれ落ちたりすることがあります。基部には豊かな白色の菌糸体が見られます。",
+      "flesh": "肉は薄くて柔らかく、傘では白色、柄では白色から淡帯黄色または橙褐色で、傷つけたり切ったりしても変色しません。匂いは不明瞭から弱いキノコ臭、あるいはかすかな甘みがあり、まれにわずかに不快臭を伴います。味は温和ですが、まれにわずかに辛みがあります。",
+      "sporePrint": "白色です。担子胞子は大型の細長い紡錘形で、背面側が平らで明瞭な臍部凹みがあり、平滑、KOH中で無色透明、デキストリノイド性（メルツァー試薬で赤褐色に染まります）を示し、大きさは通常13–22 × 4–5.5 µm（まれに最大25 × 6 µm）です。",
+      "habitat": "広葉樹林、混交林、針葉樹林の腐植土、厚い落葉層、および針葉の落葉上に腐生し、ブナ、ナラ類、ベイスギの樹下や林縁、林道沿いにも発生します。夏から晩秋（温帯地域では6月から11月、カリフォルニア沿岸などの温暖な沿岸気候では真冬まで）にかけて単生、散生、または小群生します。",
+      "uses": "不食であり、有毒の疑いがあります。食用価値はなく、小型のLepiota属菌には致死的なアマトキシン類を含む種が複数存在し、野外で猛毒の近縁種と確実に見分けることが難しいため、決して食べてはいけません。",
+      "confusion": "Lepiota clypeolariaは大きさや羊毛状の外見がよく似ていますが、全体により淡い麦わら褐色で、被膜や柄の綿屑状鱗片が鮮やかな黄土色ではなく帯白色であり、紡錘形の胞子がより短く背面側が平らではなく膨らんでいます。Lepiota ignivolvataは柄の基部付近に鮮やかな橙色から赤褐色の帯状のつば帯がある点で区別できます。Lepiota cristataは羊毛状の黄色い被覆を欠くより平滑な柄をもち、鱗片がより淡色で、より小さく距のある胞子と、強く不快なゴム臭があります。",
+      "notes": "傘表皮は一部にクランプを備えた円柱状の菌糸が絡み合って構成され、KOHで赤褐色に反応する毛状被の房を生じますが、傘表面に対するKOH反応は陰性です。両大陸で長らくLepiota clypeolariaと混同されてきたため、同種および近縁分類群との歴史的な誤同定により、北アメリカにおける正確な分布はまだ十分に把握されていません。"
+    },
+    "ko": {
+      "description": "활엽수림, 혼효림, 침엽수림의 부식토와 숲 바닥 낙엽층에서 홀로 나거나 흩어져 나며, 또는 작은 무리를 이루어 자라는 소형에서 중형의 부생성 주름버섯입니다. 아이슬란드와 스칸디나비아에서 지중해에 이르는 유럽 전역과 북아메리카 전역에 널리 분포하지만, 분포 지역 어디서나 대체로 흔하지 않습니다.",
+      "cap": "갓의 지름은 2–7 cm(때때로 8 cm까지)이며, 초기에는 반구형에서 난형 또는 원추형이다가 점차 종형, 넓은 볼록형 또는 거의 편평하게 펼쳐지고, 보통 가운데에 낮고 뭉툭한 돌기가 있습니다. 건조한 표면의 중앙에는 매끄럽고 더 짙은 적갈색에서 밤색을 띠는 원반부가 갈라지지 않은 채 남아 있으며, 그 주위를 흰색에서 옅은 황토색 바탕 위에 황갈색, 황토색 또는 주황갈색의 섬유상 인편이 동심원상으로 둘러싸고 있습니다. 갓 가장자리에는 너덜너덜한 솜 모양의 흰색에서 연노란색 피막 잔재가 자주 매달려 있습니다.",
+      "hymenium": "주름살은 대에서 떨어져 있으며, 촘촘하거나 매우 촘촘하고 짧은 주름살이 섞여 있습니다. 색은 흰색에서 옅은 크림색이며 노숙해지면 때로 약간 갈색을 띠고, 초기에는 얇은 흰색에서 연노란색의 부분피막으로 덮여 있습니다. 연낭상체는 뚜렷하지 않고 미성숙 담자기와 비슷하며 곤봉형에서 다소 호리병형이고 크기는 최대 약 30 × 10 µm이며, 측낭상체는 없습니다.",
+      "stipe": "대는 높이 4–10 cm(때때로 3–13 cm), 굵기 0.3–1 cm(약간 부풀거나 곤봉형인 기부의 경우 최대 1.5 cm)이며 원통형으로, 처음에는 속이 차 있다가 노숙해지면서 속이 빕니다. 꼭대기 부근은 매끄럽거나 희미한 섬유상이며 흰색을 띠고, 불분명하고 약하며 쉽게 사라지는 솜 모양의 턱받이 부위 아래쪽은 덥수룩하고 양털 같은 연노란색에서 황토주황색 인편으로 감싸여 있는데, 이 인편은 기부 쪽으로 갈수록 어두워지거나 노숙해지면 떨어져 나갈 수 있습니다. 기부에는 풍성한 흰색 균사체가 있습니다.",
+      "flesh": "살은 얇고 부드러우며, 갓에서는 흰색이고 대에서는 흰색에서 옅은 연노란색 또는 주황갈색이며, 자르거나 상처를 내어도 변색하지 않습니다. 냄새는 뚜렷하지 않거나 은은한 버섯 냄새 또는 희미한 단내가 나며 때로는 약간 불쾌하기도 하고, 맛은 순하지만 때때로 약간 매운맛이 납니다.",
+      "sporePrint": "흰색입니다. 담자포자는 크고 긴 방추형이며 등면이 편평하고 뚜렷한 배꼽 함몰이 있으며, 매끄럽고 KOH 용액에서 무색투명하며 덱스트리노이드 반응(멜처 시약에서 적갈색으로 염색됨)을 나타내고, 크기는 보통 13–22 × 4–5.5 µm(때때로 최대 25 × 6 µm)입니다.",
+      "habitat": "활엽수림, 혼효림, 침엽수림의 부식토, 두꺼운 낙엽층 및 침엽 낙엽층에서 부생성으로 자라며, 너도밤나무, 참나무, 서부적삼나무 아래나 숲 가장자리 및 산길 주변에서도 발생합니다. 여름부터 늦가을(온대 지역에서는 6월부터 11월, 캘리포니아 해안과 같은 온화한 해안 기후에서는 한겨울까지)에 걸쳐 홀로 나거나 흩어져 나며, 또는 작은 무리를 이루어 자실체를 형성합니다.",
+      "uses": "식용 부적합이며 유독한 것으로 의심됩니다. 식용 가치가 전혀 없으며 절대 섭취해서는 안 됩니다. 소형 Lepiota 속 버섯 중에는 치명적인 아마톡신을 함유한 종이 여러 개 있으며, 야외에서 치명적인 근연종과 확실하게 구별하기 어렵기 때문입니다.",
+      "confusion": "Lepiota clypeolaria는 크기와 양털 같은 외형이 매우 비슷하지만, 색이 더 옅은 짚갈색이고 피막과 대의 솜털 인편이 선명한 황토색이 아니라 흰색이며, 방추형 포자가 더 짧고 등면이 편평하지 않고 볼록합니다. Lepiota ignivolvata는 대의 기부 부근에 선명한 주황색에서 적갈색의 띠 모양 턱받이 부위가 있는 점으로 구별됩니다. Lepiota cristata는 노란 양털 모양의 피복이 없는 더 매끄러운 대를 가지며, 인편이 더 옅고, 더 작고 며느리발톱 모양 돌기가 있는 포자와 강하고 불쾌한 고무 냄새가 특징입니다.",
+      "notes": "갓 표피는 부분적으로 꺾쇠연결이 있는 원통형 균사가 얽혀 이루어져 있으며, 여기에서 뻗어 나온 모상피 다발은 KOH에 적갈색 반응을 보이지만 갓 표면 자체에서는 KOH에 음성 반응을 나타냅니다. 두 대륙 모두에서 오랫동안 Lepiota clypeolaria와 혼동되어 왔기 때문에, 해당 종 및 근연 분류군과의 역사적 오동정으로 인해 북아메리카에서의 정확한 분포는 아직 완전히 파악되지 않았습니다."
+    },
+    "lt": {
+      "description": "Smulkus ar vidutinio dydžio saprotrofinis lakštabudinis grybas, augantis pavieniui, padrikai arba nedidelėmis grupelėmis ant humuso ir miško paklotės lapuočių, mišriuose ir spygliuočių miškuose. Plačiai paplitęs Europoje nuo Islandijos ir Skandinavijos iki Viduržemio jūros regiono, taip pat Šiaurės Amerikoje, tačiau visur, kur aptinkamas, paprastai yra retas.",
+      "cap": "2–7 cm skersmens (retkarčiais iki 8 cm), iš pradžių pusrutuliška, kiaušiniška arba kūgiška, vėliau varpiška, plačiai iškili ar beveik plokščia, dažniausiai su žemu buku gūbreliu centre. Sausas paviršius centre turi lygų, tamsesnį rausvai rudą ar kaštoninį neištrūkinėjantį plotelį, kurį supa koncentrinės geltonai rudų, ochriškų arba oranžiškai rudų plaušingų žvynelių juostos balkšvame ar šviesiai ochriškai geltoname fone. Nuo kepurėlės krašto dažnai kabo skiautėtos, vatos pavidalo balkšvos arba gelsvos apdangalo liekanos.",
+      "hymenium": "Lakšteliai laisvi, tankūs arba labai tankūs su įsiterpusiais trumpais lakšteliukais, balti ar šviesiai kreminiai, senstant kartais šiek tiek paruduojantys, iš pradžių pridengti plonu balkšvu ar gelsvu daliniu apdangalu. Cheilocistidės neryškios, panašios į bazidioles, buožiškos arba kiek buteliškos, iki maždaug 30 × 10 µm dydžio; pleurocistidžių nėra.",
+      "stipe": "4–10 cm aukščio (retkarčiais 3–13 cm) ir 0,3–1 cm storio (iki 1,5 cm prie kiek sustorėjusio ar buožiško pagrindo), cilindriškas, iš pradžių pilnaviduris, senstant tuščiaviduris. Prie viršūnės lygus arba nežymiai plaušingas ir balkšvas, o žemiau neryškios, trapios, greitai išnykstančios vatiškos žiedo zonos apgaubtas pasišiaušusiais, vilnotais gelsvais arba ochriškai oranžiniais žvyneliais, kurie ties pagrindu gali patamsėti arba senstant nusitrinti; prie pagrindo gausu balto micelio.",
+      "flesh": "Plona ir minkšta, kepurėlėje balta, o kote balta, šviesiai gelsva arba oranžiškai ruda, perpjovus ar paspaudus spalvos nekeičia. Kvapas neryškus, švelniai grybiškas arba silpnai salstelėjęs, kartais kiek nemalonus, o skonis švelnus, kartais nežymiai aitrus.",
+      "sporePrint": "Baltas. Bazidiosporos stambios, pailgai verpstiškos su plokščia abaksialine puse ir ryškiu hiliariniu įdubimu, lygios, KOH tirpale bespalvės ir dekstrinoidinės (Melzerio reagente nusidažo rausvai rudai), paprastai 13–22 × 4–5,5 µm (retkarčiais iki 25 × 6 µm).",
+      "habitat": "Saprotrofinis grybas, augantis ant humuso, storos lapų ir spyglių paklotės lapuočių, mišriuose ir spygliuočių miškuose, įskaitant po bukais, ąžuolais ir didžiosiomis tujomis, taip pat pamiškėse ir palei takus. Vaisiakūniai išauga pavieniui, padrikai arba nedidelėmis grupelėmis nuo vasaros iki vėlyvo rudens (vidutinio klimato juostoje nuo birželio iki lapkričio, o švelnaus pajūrio klimato vietovėse, pavyzdžiui, Kalifornijos pakrantėje, iki žiemos vidurio).",
+      "uses": "Nevalgomas ir įtariamai nuodingas. Maistinės vertės neturi ir niekada neturėtų būti vartojamas maistui, nes kelios smulkios Lepiota rūšys turi mirtinų amatoksinų, o patikimai jas atskirti gamtoje nuo mirtinai nuodingų giminingų rūšių yra sudėtinga.",
+      "confusion": "Lepiota clypeolaria labai panaši dydžiu ir vilnota išvaizda, tačiau jos spalvos šviesesnės, šiaudų rudos, apdangalo ir koto pūkeliai balkšvi, o ne ryškiai geltonai ochriški, o verpstiškos sporos trumpesnės ir su išgaubta, o ne plokščia abaksialine puse. Lepiota ignivolvata skiriasi ryškia oranžine ar rausvai ruda juostos pavidalo žiedo zona prie koto pagrindo. Lepiota cristata turi lygesnį kotą be vilnoto geltono apvalkalo, šviesesnius žvynelius, mažesnes pentinuotas sporas ir stiprų, nemalonų gumos kvapą.",
+      "notes": "Kepurėlės odelę sudaro susipynę cilindriški, iš dalies sagtelėti hifai, iš kurių kyla trichoderminiai kuokšteliai, su KOH reaguojantys rausvai rudai, tuo tarpu ant paties kepurėlės paviršiaus KOH reakcija neigiama. Abiejuose žemynuose ši rūšis ilgai buvo painiojama su Lepiota clypeolaria, todėl jos tikrasis paplitimas Šiaurės Amerikoje lieka nevisiškai ištirtas dėl ankstesnių klaidingų apibūdinimų su šia rūšimi ir artimais taksonais."
+    },
+    "lv": {
+      "description": "Neliela līdz vidēja izmēra saprotrofa lapiņu sēne, kas aug pa vienai, izklaidus vai nelielās grupās uz humusa un meža nobirām lapkoku, jauktos un skujkoku mežos. Plaši izplatīta Eiropā no Islandes un Skandināvijas līdz Vidusjūras reģionam, kā arī Ziemeļamerikā, taču kopumā ir reta visā izplatības areālā.",
+      "cap": "2–7 cm plata (retumis līdz 8 cm), sākotnēji puslodveida līdz olveida vai koniska, vēlāk zvanveida, plati izliekta vai gandrīz plakana, parasti ar zemu, strupu centrālu pauguru. Sausajai virsmai centrā ir gluds, tumšāks sarkanbrūns līdz kastaņbrūns disks, kas saglabājas vesels, un to ieskauj koncentriskas dzeltenbrūnu, okerkrāsas vai oranžbrūnu šķiedrainu zvīņu joslas uz bālgana līdz bāli okerdzeltena fona. No cepurītes malas bieži nokarājas skrandainas, vatainas bālganas līdz dzeltenīgas plīvura atliekas.",
+      "hymenium": "Lapiņas brīvas, ciešas līdz ļoti ciešas ar ieslēgtām īsām lapiņām, baltas līdz bāli krēmkrāsas, ar vecumu dažkārt kļūst viegli brūnganas, sākumā klātas ar plānu bālganu līdz dzeltenīgu daļējo plīvuru. Heilocistīdas neuzkrītošas un bazidiolēm līdzīgas, vālesveida līdz nedaudz pudelīšveida, līdz apmēram 30 × 10 µm lielas; pleirocistīdu nav.",
+      "stipe": "4–10 cm augsts (retumis 3–13 cm) un 0,3–1 cm resns (līdz 1,5 cm pie nedaudz paplašinātās vai vālesveida pamatnes), cilindrisks, sākumā pildīts, ar vecumu kļūst dobs. Pie augšdaļas gluds līdz viegli šķiedrains un bālgans, bet zem neskaidras, trauslas, ātri zūdošas vatainas gredzena zonas apņemts ar spurgainām, vilnainām dzeltenīgām līdz okeroranžām zvīņām, kas virzienā uz pamatni var kļūt tumšākas vai ar vecumu nodilt; pie pamatnes ir bagātīgs balts micēlijs.",
+      "flesh": "Plāns un mīksts, cepurītē balts, bet kātiņā balts līdz bāli dzeltenīgs vai oranžbrūns, griezumā vai iespiedumā krāsu nemaina. Smarža nenoteikta līdz viegli sēņaina vai vāji saldena, reizēm nedaudz nepatīkama, bet garša maiga līdz reizēm viegli sīva.",
+      "sporePrint": "Balts. Bazīdijsporas lielas, iegareni vārpstveida ar saplacinātu abaksiālo pusi un izteiktu hilāro iedobumu, gludas, KOH šķīdumā bezkrāsainas un dekstrinoīdas (Melcera reaģentā krāsojas sarkanbrūnas), parasti 13–22 × 4–5,5 µm (retumis līdz 25 × 6 µm).",
+      "habitat": "Saprotrofa suga uz humusa, biezas lapu un skuju nobiras lapkoku, jauktos un skujkoku mežos, tostarp zem dižskābaržiem, ozoliem un milzu tūjām, kā arī mežmalās un gar takām. Augļķermeņi parādās pa vienam, izklaidus vai nelielās grupās no vasaras līdz vēlam rudenim (mērenajā joslā no jūnija līdz novembrim, bet maigā piekrastes klimatā, piemēram, Kalifornijas piekrastē, līdz ziemas vidum).",
+      "uses": "Neēdama un ar aizdomām par indīgumu. Tai nav uzturvērtības, un to nekad nedrīkst lietot uzturā, jo vairākas nelielas Lepiota sugas satur nāvējošus amatoksinus, un droša atšķiršana dabā no nāvīgi indīgām radniecīgām sugām ir sarežģīta.",
+      "confusion": "Lepiota clypeolaria ir ļoti līdzīga pēc izmēra un vilnainā izskata, taču tai ir bālākas salmu brūnas krāsas, bālganas, nevis spilgti dzeltenokera plīvura un kātiņa pārslas, kā arī īsākas vārpstveida sporas ar izliektu, nevis saplacinātu abaksiālo pusi. Lepiota ignivolvata atšķiras ar spilgti oranžu līdz sarkanbrūnu jostasveida gredzena zonu pie kātiņa pamatnes. Lepiota cristata ir gludāks kātiņš bez vilnaina dzeltena apvalka, bālākas zvīņas, mazākas piesveida sporas un spēcīga, nepatīkama gumijai līdzīga smarža.",
+      "notes": "Cepurītes virsmiziņu veido cilindrisku, daļēji ar skavām apgādātu hifu pinums, no kura paceļas trihodermāli pušķi, kas KOH šķīdumā reaģē sarkanbrūni, savukārt uz pašas cepurītes virsmas KOH reakcija ir negatīva. Abos kontinentos šī suga ilgstoši tika jaukta ar Lepiota clypeolaria, tāpēc tās patiesā izplatība Ziemeļamerikā joprojām ir nepilnīgi kartēta vēsturisku nepareizu noteikšanu dēļ ar šo sugu un tuvi radniecīgiem taksoniem."
+    },
+    "nl": {
+      "description": "Een kleine tot middelgrote saprotrofe plaatjeszwam die alleenstaand, verspreid of in kleine groepjes groeit op humus en bosstrooisel in loof-, gemengde en naaldbossen. De soort is wijdverspreid in Europa, van IJsland en Scandinavië tot het Middellandse Zeegebied, en ook in Noord-Amerika, maar is overal waar hij voorkomt doorgaans vrij zeldzaam.",
+      "cap": "De hoed heeft een diameter van 2–7 cm (soms tot 8 cm), is aanvankelijk halfbolvormig tot eivormig of kegelvormig en spreidt zich later uit tot klokvormig, breed gewelfd of bijna vlak, meestal met een lage, stompe centrale umbo. Het droge oppervlak heeft een glad, donkerder roodbruin tot kastanjebruin centrum dat intact blijft, omringd door concentrische zones van geelbruine, okerkleurige of oranjebruine vezelige schubben op een witachtige tot bleek okergele ondergrond. Aan de hoedrand hangen vaak rafelige, wollige, witachtige tot gelige velumresten.",
+      "hymenium": "De plaatjes staan vrij van de steel, dicht tot zeer dicht opeen met kortere tussenplaatjes, zijn wit tot bleek crèmekleurig, soms met de leeftijd licht verbruinend, en worden aanvankelijk bedekt door een dun, witachtig tot gelig partieel velum. De cheilocystiden zijn onopvallend en basidioolachtig, knotsvormig tot enigszins flesvormig, tot ongeveer 30 × 10 µm groot; pleurocystiden ontbreken.",
+      "stipe": "De steel is 4–10 cm lang (soms 3–13 cm) en 0,3–1 cm dik (tot 1,5 cm bij de licht verdikte of knotsvormige voet), cilindrisch, aanvankelijk gevuld en bij veroudering hol. Nabij de top is de steel glad tot zwak vezelig en witachtig; onder een onduidelijke, tere, vergankelijke, wollige ringzone is hij bekleed met een ruige, wollige schede van gelige tot okeroranje schubben die naar de voet toe donkerder kunnen worden of met de leeftijd afslijten. Aan de steelvoet bevindt zich overvloedig wit mycelium.",
+      "flesh": "Het vlees is dun en zacht, wit in de hoed en wit tot bleek gelig of oranjebruin in de steel, en verkleurt niet bij doorsnijden of kneuzen. De geur is onopvallend tot zwak paddenstoelachtig of licht zoetig, soms licht onaangenaam, en de smaak is mild tot soms licht scherp.",
+      "sporePrint": "De sporenprint is wit. De basidiosporen zijn groot, langgerekt spoelvormig met een afgeplatte abaxiale zijde en een duidelijke hilaire depressie, glad, hyalien in KOH en dextrinoïd (roodbruin kleurend in Melzers reagens), doorgaans 13–22 × 4–5,5 µm groot (soms tot 25 × 6 µm).",
+      "habitat": "Saprotroof op humus, dik bladstrooisel en naaldenstrooisel in loof-, gemengde en naaldbossen, onder meer onder beuk, eik en reuzenlevensboom, alsook langs bosranden en bospaden. Vruchtlichamen verschijnen alleenstaand, verspreid of in kleine groepjes van de zomer tot de late herfst (van juni tot november in gematigde streken, en in milde kustklimaten zoals aan de kust van Californië doorlopend tot midden in de winter).",
+      "uses": "Niet eetbaar en verdacht van giftigheid. De paddenstoel heeft geen culinaire waarde en mag nooit worden gegeten, omdat verscheidene kleine Lepiota-soorten dodelijke amatoxinen bevatten en betrouwbaar onderscheid van dodelijk giftige verwanten in het veld moeilijk is.",
+      "confusion": "Lepiota clypeolaria lijkt sterk qua gestalte en wollige bekleding, maar heeft blekere stroobruine tinten, witachtige in plaats van levendig geelokerkleurige velum- en steelvlokken, en kortere spoelvormige sporen met een bolle in plaats van afgeplatte abaxiale zijde. Lepiota ignivolvata onderscheidt zich door een helder oranje tot roodbruine, gordelachtige ringzone nabij de steelvoet. Lepiota cristata heeft een gladdere steel zonder wollige gele bekleding, blekere schubben, kleinere gespoorde sporen en een sterke, onaangename, rubberachtige geur.",
+      "notes": "De hoedhuid (pileipellis) bestaat uit een kluwen van cilindrische, gedeeltelijk van gespen voorziene hyfen waaruit trichodermale plukjes ontspringen die in KOH roodbruin reageren, terwijl KOH op het hoedoppervlak zelf een negatieve reactie geeft. De soort is lange tijd verward met Lepiota clypeolaria en nauw verwante taxa."
+    },
+    "no": {
+      "description": "En liten til middels stor saprotrof skivesopp som vokser enkeltvis, spredt eller i små grupper på humus og skogbunnsstrø i løv-, blandings- og barskog. Den er vidt utbredt i Europa fra Island og Skandinavia til Middelhavsområdet, samt i Nord-Amerika, men er generelt uvanlig overalt der den forekommer.",
+      "cap": "2–7 cm bred (unntaksvis opptil 8 cm), først halvkuleformet til eggformet eller kjegleformet, senere klokkeformet, bredt hvelvet eller nesten flat, vanligvis med en lav, butt pukkel i midten. Den tørre overflaten har et glatt, mørkere rødbrunt til kastanjebrunt midtparti som forblir helt, omgitt av konsentriske soner av gulbrune, okergule eller oransjebrune trådete skjell på en hvitaktig til blek okergul bunn. Frynsete, bomullsaktige hvitaktige til gulaktige slørrester henger ofte fra hattekanten.",
+      "hymenium": "Skivene er frie fra stilken, tette til svært tette med innskudte korte lamelluler, hvite til blekt kremfargede, av og til svakt brunlige med alderen, og først dekket av et tynt hvitaktig til gulaktig delsvøp. Cheilocystidene er lite iøynefallende og basidiol-lignende, kølleformede til svakt flaskeformede, opptil rundt 30 × 10 µm; pleurocystider mangler.",
+      "stipe": "4–10 cm høy (unntaksvis 3–13 cm) og 0,3–1 cm tykk (opptil 1,5 cm nær den svakt oppsvulmede eller kølleformede basisen), sylindrisk, først margfylt og hul med alderen. Glatt til svakt trådet og hvitaktig nær toppen, og nedenfor en utydelig, skjør og flyktig bomullsaktig ringsone kledd med rufsete, ullne gulaktige til okeroransje skjell som kan mørkne mot basis eller slites av med alderen; ved basis finnes rikelig hvitt mycel.",
+      "flesh": "Tynt og mykt, hvitt i hatten og hvitt til blekt gulaktig eller oransjebrunt i stilken, uforanderlig ved gjennomsnitt eller trykk. Lukten er utydelig til mildt soppaktig eller svakt søtlig, av og til litt ubehagelig, og smaken er mild til av og til svakt skarp.",
+      "sporePrint": "Hvitt. Basidiesporene er store, langstrakt spoleformede med en avflatet abaksial side og en tydelig hilar forsenkning, glatte, hyaline i KOH og dekstrinoide (farges rødbrune i Melzers reagens), typisk 13–22 × 4–5,5 µm (unntaksvis opptil 25 × 6 µm).",
+      "habitat": "Saprotrof på humus, tykt løvstrø og nålestrø i løv-, blandings- og barskog, blant annet under bøk, eik og kjempetuja, samt langs skogkanter og stier. Fruktlegemene kommer enkeltvis, spredt eller i små grupper fra sommer til sen høst (juni til november i tempererte strøk, og helt ut i midtvinteren i milde kystklimaer som kysten av California).",
+      "uses": "Ikke matsopp og mistenkt giftig. Den har ingen matverdi og bør aldri spises, ettersom flere små Lepiota-arter inneholder dødelige amatoksiner og sikker skille i felt fra dødelig giftige slektninger er vanskelig.",
+      "confusion": "Lepiota clypeolaria er svært lik i størrelse og ullent preg, men har blekere stråbrune farger, hvitaktige fremfor kraftig gulokerfargede slør- og stilkfnugg samt kortere spoleformede sporer med konveks fremfor avflatet abaksial side. Lepiota ignivolvata kjennetegnes av en klart oransje til rødbrun belteaktig ringsone nær stilkbasisen. Lepiota cristata har en glattere stilk uten ullen gul bekledning, blekere skjell, mindre sporede sporer og en sterk, ubehagelig gummiaktig lukt.",
+      "notes": "Hattehuden består av et flettverk av sylindriske, delvis bøylebærende hyfer som danner trikodermale dusker med rødbrun reaksjon i KOH, mens KOH gir negativ reaksjon på selve hatteoverflaten. Arten har lenge vært forvekslet med Lepiota clypeolaria på begge kontinenter, og dens virkelige utbredelse i Nord-Amerika er fortsatt ufullstendig kartlagt på grunn av tidligere feilbestemmelser med denne arten og nærstående taksa."
+    },
+    "pl": {
+      "description": "Mały lub średniej wielkości grzyb saprotroficzny o blaszkowym hymenoforze, rosnący pojedynczo, w rozproszeniu lub w niewielkich grupach na próchnicy i ściółce w lasach liściastych, mieszanych oraz iglastych. Jest szeroko rozpowszechniony w Europie od Islandii i Skandynawii po basen Morza Śródziemnego, a także w Ameryce Północnej, lecz wszędzie, gdzie występuje, należy do gatunków stosunkowo rzadkich.",
+      "cap": "Kapelusz ma średnicę 2–7 cm (wyjątkowo do 8 cm), początkowo jest półkulisty do jajowatego lub stożkowatego, później rozpościera się do dzwonkowatego, szeroko wypukłego lub niemal płaskiego, zazwyczaj z niskim, tępym garbkiem na środku. Sucha powierzchnia ma gładki, ciemniejszy, czerwonobrązowy do kasztanowobrązowego, niepękający środek, otoczony koncentrycznymi strefami żółtobrązowych, ochrowych lub pomarańczowobrązowych włóknistych łusek na białawym do blado ochrowożółtego tle. Na brzegu często zwisają postrzępione, watowate, białawe do żółtawych resztki osłony.",
+      "hymenium": "Blaszki są wolne, gęste do bardzo gęstych, z licznymi krótszymi blaszeczkami, białe do bladokremowych, z wiekiem czasem lekko brązowiejące, początkowo przykryte cienką białawą do żółtawej osłoną częściową. Cheilocystydy są niepozorne, przypominające bazydiole, maczugowate do nieco butelkowatych, o wymiarach najwyżej około 30 × 10 µm; pleurocystyd brak.",
+      "stipe": "Trzon ma wysokość 4–10 cm (wyjątkowo 3–13 cm) i grubość 0,3–1 cm (u lekko zgrubiałej lub maczugowatej podstawy do 1,5 cm), jest walcowaty, początkowo pełny, z wiekiem staje się pusty. Przy wierzchołku jest gładki do delikatnie włóknistego i białawy, natomiast poniżej niewyraźnej, delikatnej i nietrwałej watowatej strefy pierścieniowej okrywa go kosmata, wełnista pochewka z żółtawych do ochrowopomarańczowych łusek, które mogą ciemnieć ku podstawie lub ścierać się z wiekiem; u podstawy występuje obfita biała grzybnia.",
+      "flesh": "Miąższ jest cienki i miękki, w kapeluszu biały, w trzonie biały do bladożółtawego lub pomarańczowobrązowego, niezmieniający barwy po przekrojeniu ani uciśnięciu. Zapach jest niewyraźny do lekko grzybowego lub słabo słodkawego, niekiedy lekko nieprzyjemny, a smak łagodny do czasem lekko cierpkiego.",
+      "sporePrint": "Wysyp zarodników jest biały. Bazydiospory są duże, wydłużone, wrzecionowate, ze spłaszczoną stroną abaksjalną i wyraźnym wgłębieniem przywnękowym, gładkie, bezbarwne w KOH i dekstrynoidalne (barwiące się czerwonobrązowo w odczynniku Melzera), zazwyczaj o wymiarach 13–22 × 4–5,5 µm (wyjątkowo do 25 × 6 µm).",
+      "habitat": "Grzyb saprotroficzny rosnący na próchnicy, grubej warstwie opadłych liści i igliwia w lasach liściastych, mieszanych i iglastych, między innymi pod bukami, dębami i żywotnikiem olbrzymim, a także wzdłuż skrajów lasów i ścieżek. Owocniki pojawiają się pojedynczo, w rozproszeniu lub w małych grupach od lata do późnej jesieni (w strefie umiarkowanej od czerwca do listopada, a w łagodnym klimacie nadmorskim, na przykład na wybrzeżu Kalifornii, aż do połowy zimy).",
+      "uses": "Niejadalny i podejrzewany o toksyczność. Nie ma żadnej wartości kulinarnej i nie wolno go spożywać, ponieważ liczne drobne gatunki z rodzaju Lepiota zawierają śmiertelnie trujące amatoksyny, a pewne odróżnienie go w terenie od śmiertelnie trujących gatunków pokrewnych jest trudne.",
+      "confusion": "Lepiota clypeolaria jest bardzo podobna pod względem pokroju i wełnistego okrycia, ma jednak bledsze słomkowobrązowe barwy, białawe zamiast żywo żółtoochrowych kłaczki osłony i trzonu oraz krótsze wrzecionowate zarodniki o wypukłej, a nie spłaszczonej stronie abaksjalnej. Lepiota ignivolvata wyróżnia się jaskrawopomarańczową do czerwonobrązowej, paskowatą strefą pierścieniową przy podstawie trzonu. Lepiota cristata ma gładszy trzon pozbawiony wełnistej żółtej pochewki, bledsze łuski, mniejsze zarodniki z ostrogą oraz silny, nieprzyjemny, gumowaty zapach.",
+      "notes": "Skórka kapelusza (pileipellis) składa się ze splątanych, cylindrycznych, częściowo zaopatrzonych w sprzążki strzępek, z których wyrastają pęczki trychodermalne barwiące się w KOH na czerwonobrązowo, podczas gdy sama powierzchnia kapelusza daje w KOH reakcję ujemną. Przez długi czas gatunek ten był mylony z Lepiota clypeolaria oraz blisko spokrewnionymi taksonami."
+    },
+    "pt": {
+      "description": "Cogumelo saprotrófico com lâminas, de porte pequeno a médio, que cresce isolado, disperso ou em pequenos grupos sobre húmus e manta morta em florestas de folhosas, mistas e de coníferas. Amplamente distribuído pela Europa, desde a Islândia e a Escandinávia até ao Mediterrâneo, bem como pela América do Norte, é em geral pouco comum onde ocorre.",
+      "cap": "De 2–7 cm de diâmetro (ocasionalmente até 8 cm), inicialmente hemisférico a ovoide ou cónico, expandindo-se para campanulado, amplamente convexo ou quase plano, normalmente com um umbo central baixo e obtuso. A superfície seca apresenta um disco central liso, de cor castanho-avermelhada mais escura a castanha, que permanece intacto, rodeado por zonas concêntricas de escamas fibrilosas amarelo-acastanhadas, ocre ou castanho-alaranjadas sobre um fundo esbranquiçado a amarelo-ocre pálido. Restos algodonosos e irregulares do véu, esbranquiçados a amarelados, pendem frequentemente da margem.",
+      "hymenium": "Lâminas livres do estipe, apertadas a muito densas, com lamélulas curtas intercaladas, brancas a creme-pálidas, tornando-se por vezes ligeiramente acastanhadas com a idade, inicialmente cobertas por um fino véu parcial esbranquiçado a amarelado. Os queilocistídios são pouco evidentes e semelhantes a basidíolos, claviformes a algo lageniformes, medindo até cerca de 30 × 10 µm; não possui pleurocistídios.",
+      "stipe": "De 4–10 cm de altura (ocasionalmente 3–13 cm) e 0,3–1 cm de espessura (até 1,5 cm junto à base ligeiramente inchada ou claviforme), cilíndrico, cheio de início e tornando-se oco com a idade. Liso a levemente fibriloso e esbranquiçado junto ao ápice, encontra-se revestido abaixo de uma zona anelar algodonosa indistinta, frágil e efémera por escamas lanosas e felpudas amareladas a ocre-alaranjadas, que podem escurecer para a base ou desgastar-se com a idade; apresenta micélio branco abundante na base.",
+      "flesh": "Fina e mole, branca no chapéu e branca a amarelada pálida ou castanho-alaranjada no estipe, imutável ao corte ou ao toque. O odor é indistinto a ligeiramente fúngico ou suavemente adocicado, ocasionalmente um pouco desagradável, e o sabor é suave a ocasionalmente ligeiramente acre.",
+      "sporePrint": "Branca. Os basidiósporos são grandes, fusiformes alongados com o lado abaxial achatado e uma depressão hilar bem definida, lisos, hialinos em KOH e dextrinoides (corando de castanho-avermelhado no reagente de Melzer), medindo tipicamente 13–22 × 4–5,5 µm (ocasionalmente até 25 × 6 µm).",
+      "habitat": "Saprotrófico sobre húmus, folhada espessa e manta de agulhas em bosques de folhosas, mistos e de coníferas, incluindo sob faia, carvalho e tuia-gigante, bem como nas orlas de bosques e caminhos. Frutifica isolado, disperso ou em pequenos grupos do verão até ao final do outono (de junho a novembro nas regiões temperadas, prolongando-se até meados do inverno em climas costeiros amenos, como o litoral da Califórnia).",
+      "uses": "Não comestível e suspeito de ser venenoso. Não tem valor culinário e nunca deve ser consumido, uma vez que várias pequenas espécies de Lepiota contêm amatoxinas letais e a distinção fiável no campo face a espécies aparentadas mortais é difícil.",
+      "confusion": "Lepiota clypeolaria é muito semelhante no porte e no aspeto lanoso, mas apresenta cores castanho-palha mais pálidas, flocos do véu e do estipe esbranquiçados em vez de amarelo-ocre vivo, e esporos fusiformes mais curtos com o lado abaxial convexo em vez de achatado. Lepiota ignivolvata distingue-se por uma zona anelar em forma de faixa laranja-viva a castanho-avermelhada junto à base do estipe. Lepiota cristata tem um estipe mais liso sem revestimento lanoso amarelo, escamas mais pálidas, esporos mais pequenos com espora e um odor forte e desagradável a borracha.",
+      "notes": "A pileipelis é constituída por um emaranhado de hifas cilíndricas, parcialmente fibuladas, que originam tufos tricodérmicos com reação castanho-avermelhada em KOH, enquanto o KOH produz uma reação negativa na superfície do chapéu. Confundido durante muito tempo com Lepiota clypeolaria em ambos os continentes, a sua verdadeira distribuição na América do Norte permanece incompletamente cartografada devido a identificações erróneas históricas com essa espécie e táxones estreitamente aparentados."
+    },
+    "ro": {
+      "description": "Ciupercă saprotrofă cu lamele, de talie mică spre medie, care crește solitar, răsfirat sau în grupuri mici pe humus și litieră forestieră în păduri de foioase, de amestec și de conifere. Larg răspândită în Europa, din Islanda și Scandinavia până în bazinul mediteranean, precum și în America de Nord, este în general rară oriunde apare.",
+      "cap": "De 2–7 cm în diametru (ocazional până la 8 cm), inițial emisferică, ovoidală sau conică, deschizându-se apoi în formă de clopot, larg convexă sau aproape plană, de obicei cu un umbon central jos și obtuz. Suprafața uscată are un disc central neted, brun-roșcat mai închis până la castaniu, care rămâne intact, înconjurat de zone concentrice de solzi fibriloși galben-bruni, ocru sau portocaliu-bruni pe un fond albicios până la galben-ocru pal. Pe margine atârnă adesea resturi zdrențuite, vătoase, albicioase până la gălbui, ale vălului.",
+      "hymenium": "Lamele libere față de picior, dese până la foarte dese, cu lamele scurte intercalate, albe până la crem pal, devenind uneori ușor brunii la maturitate și acoperite inițial de un văl parțial subțire, albicios până la gălbui. Cheilocistidele sunt puțin vizibile și asemănătoare bazidiolelor, claviforme până la ușor lageniforme, măsurând până la circa 30 × 10 µm; pleurocistidele lipsesc.",
+      "stipe": "Înalt de 4–10 cm (ocazional 3–13 cm) și gros de 0,3–1 cm (până la 1,5 cm lângă baza ușor îngroșată sau claviformă), cilindric, plin la început și devenind gol pe dinăuntru cu vârsta. Neted până la fin fibrilos și albicios spre vârf, este îmbrăcat sub o zonă inelară vătoasă neclară, fragilă și trecătoare cu solzi lânoși, zbârliți, gălbui până la ocru-portocalii, care se pot închide la culoare spre bază sau se pot roade cu vârsta; la bază prezintă miceliu alb abundent.",
+      "flesh": "Subțire și moale, albă în pălărie și albă până la gălbui pal sau portocaliu-brună în picior, neschimbându-și culoarea la tăiere sau lovire. Mirosul este nedefinit până la slab fungic sau ușor dulceag, uneori vag neplăcut, iar gustul este blând, ocazional ușor acru-iute.",
+      "sporePrint": "Albă. Bazidiosporii sunt mari, fusiformi alungiți, cu latura abaxială aplatizată și o depresiune hilară distinctă, netezi, hialini în KOH și dextrinoizi (se colorează în brun-roșcat în reactiv Melzer), măsurând de obicei 13–22 × 4–5,5 µm (ocazional până la 25 × 6 µm).",
+      "habitat": "Saprotrofă pe humus, litieră groasă de frunze și litieră de ace în păduri de foioase, de amestec și de conifere, inclusiv sub fag, stejar și tuia gigant, precum și la margini de pădure și pe lângă poteci. Fructifică solitar, răsfirat sau în grupuri mici din vară până toamna târziu (din iunie până în noiembrie în regiunile temperate, prelungindu-se până la mijlocul iernii în climatele de coastă blânde, precum coasta Californiei).",
+      "uses": "Necomestibilă și suspectată a fi otrăvitoare. Nu are valoare culinară și nu trebuie consumată niciodată, întrucât mai multe specii mici de Lepiota conțin amatoxine letale, iar diferențierea sigură pe teren față de speciile înrudite mortale este dificilă.",
+      "confusion": "Lepiota clypeolaria este foarte asemănătoare ca talie și aspect lânos, dar are nuanțe brun-pai mai palide, flocoane ale vălului și piciorului albicioase în loc de galben-ocru viu și spori fusiformi mai scurți, cu latura abaxială convexă, nu aplatizată. Lepiota ignivolvata se distinge printr-o zonă inelară ca o centură portocalie aprinsă până la brun-roșcată aproape de baza piciorului. Lepiota cristata are un picior mai neted, lipsit de învelișul lânos galben, solzi mai palizi, spori mai mici, cu pinten, și un miros puternic, neplăcut, de cauciuc.",
+      "notes": "Pileipelisul este o împletitură de hife cilindrice, parțial prevăzute cu catarame, care formează smocuri tricodermice ce reacționează brun-roșcat în KOH, în timp ce KOH dă o reacție negativă pe suprafața pălăriei. Confundată mult timp cu Lepiota clypeolaria pe ambele continente, distribuția sa reală în America de Nord rămâne incomplet cartografiată din cauza determinărilor eronate istorice cu această specie și cu taxoni strâns înrudiți."
+    },
+    "ru": {
+      "description": "Небольшой или среднего размера сапротрофный пластинчатый гриб, растущий одиночно, рассеянно или небольшими группами на гумусе и лесной подстилке в лиственных, смешанных и хвойных лесах. Широко распространен по всей Европе от Исландии и Скандинавии до Средиземноморья, а также в Северной Америке, но повсеместно встречается нечасто.",
+      "cap": "Диаметром 2–7 см (изредка до 8 см), сначала полушаровидная, яйцевидная или коническая, затем раскрывается до колокольчатой, широковыпуклой или почти плоской, обычно с низким тупым бугорком в центре. Сухая поверхность имеет гладкий, более темный красновато-коричневый или каштановый центральный диск, остающийся цельным, окруженный концентрическими зонами желто-коричневых, охристых или оранжево-коричневых волокнистых чешуек на беловатом или бледно-охристо-желтом фоне. По краю шляпки часто свисают клочковатые ватообразные беловатые или желтоватые остатки покрывала.",
+      "hymenium": "Пластинки свободные от ножки, частые или очень частые, с вклинивающимися короткими пластиночками, белые или бледно-кремовые, с возрастом иногда слегка буреющие, вначале прикрытые тонким беловатым или желтоватым частным покрывалом. Хейлоцистиды малозаметные, базидиоловидные, булавовидные или слегка бутылковидные, размером примерно до 30 × 10 мкм; плевроцистиды отсутствуют.",
+      "stipe": "Высотой 4–10 см (изредка 3–13 см) и толщиной 0,3–1 см (до 1,5 см у слегка расширенного или булавовидного основания), цилиндрическая, вначале выполненная, с возрастом полая. У вершины гладкая или слабоволокнистая и беловатая, ниже нечеткой, рыхлой, быстро исчезающей ватообразной кольцевой зоны одета мохнатым шерстистым чехлом из желтоватых или охристо-оранжевых чешуек, которые могут темнеть к основанию или стираться с возрастом; у основания обильный белый мицелий.",
+      "flesh": "Тонкая и мягкая, в шляпке белая, в ножке белая, бледно-желтоватая или оранжево-коричневатая, на срезе и при надавливании цвет не меняет. Запах невыразительный, слабогрибной или слегка сладковатый, изредка немного неприятный; вкус мягкий, иногда слегка едкий.",
+      "sporePrint": "Белый. Базидиоспоры крупные, удлиненно-веретеновидные, с уплощенной абаксиальной стороной и выраженной гилярной депрессией, гладкие, гиалиновые в KOH и декстриноидные (окрашиваются в красновато-коричневый цвет в реактиве Мельцера), обычно 13–22 × 4–5,5 мкм (изредка до 25 × 6 мкм).",
+      "habitat": "Сапротроф на гумусе, глубокой листовой и хвойной подстилке в лиственных, смешанных и хвойных лесах, в том числе под буком, дубом и туей складчатой, а также по лесным опушкам и вдоль троп. Плодоносит одиночно, рассеянно или небольшими группами с лета до поздней осени (с июня по ноябрь в умеренных широтах, а в мягком прибрежном климате, например на побережье Калифорнии, — до середины зимы).",
+      "uses": "Несъедобный гриб, подозреваемый в ядовитости. Пищевой ценности не имеет и никогда не должен употребляться в пищу, поскольку ряд мелких видов рода Lepiota содержит смертельно опасные аматоксины, а надежное отличие от смертельно ядовитых родственников в полевых условиях затруднено.",
+      "confusion": "Lepiota clypeolaria очень похожа по размерам и шерстистому облику, но отличается более бледной соломенно-коричневой окраской, беловатыми, а не ярко-желто-охристыми хлопьями покрывала и ножки, а также более короткими веретеновидными спорами с выпуклой, а не уплощенной абаксиальной стороной. Lepiota ignivolvata отличается ярко-оранжевой или красновато-коричневой поясковидной кольцевой зоной вблизи основания ножки. У Lepiota cristata более гладкая ножка без шерстистого желтого чехла, более бледные чешуйки, более мелкие шпорцевидные споры и сильный неприятный резиновый запах.",
+      "notes": "Пилеипеллис представляет собой переплетение цилиндрических гиф, частично снабженных пряжками, образующих триходермальные пучки, которые окрашиваются в красновато-коричневый цвет от KOH, тогда как на самой поверхности шляпки реакция с KOH отрицательная. Поскольку вид долгое время путали с Lepiota clypeolaria на обоих континентах, его истинное распространение в Северной Америке остается не полностью изученным из-за исторических ошибок определения с этим видом и близкими таксонами."
+    },
+    "sk": {
+      "description": "Malá až stredne veľká saprotrofná lupeňovitá huba rastúca jednotlivo, roztrúsene alebo v malých skupinách na humuse a lesnom opade v listnatých, zmiešaných aj ihličnatých lesoch. Je rozšírená po celej Európe od Islandu a Škandinávie až po Stredomorie, ako aj v Severnej Amerike, no všade, kde sa vyskytuje, patrí medzi pomerne zriedkavé druhy.",
+      "cap": "Klobúk má priemer 2–7 cm (zriedkavo do 8 cm), za mladi je polguľovitý až vajcovitý alebo kužeľovitý, neskôr zvoncovitý, široko klenutý až takmer plochý, zvyčajne s nízkym tupým stredovým hrboľom. Suchý povrch má hladký, tmavší červenohnedý až gaštanovohnedý neporušený stred, obklopený sústrednými pásmi žltohnedých, okrových alebo oranžovohnedých vláknitých šupiniek na belavom až bledo okrovožltom podklade. Na okraji často visia otrhané vatovité belavé až žltkasté zvyšky véla.",
+      "hymenium": "Lupene sú voľné, husté až veľmi husté, premiešané kratšími lupienkami, biele až bledokrémové, v starobe niekedy mierne hnedasté a za mladi kryté tenkým belavým až žltkastým čiastočným závojom. Cheilocystidy sú nenápadné, pripomínajú bazídioly, kyjakovité až mierne fľaškovité, veľké najviac okolo 30 × 10 µm; pleurocystidy chýbajú.",
+      "stipe": "Hlúbik je vysoký 4–10 cm (zriedkavo 3–13 cm) a hrubý 0,3–1 cm (pri mierne zhrubnutej alebo kyjakovitej báze až do 1,5 cm), valcovitý, za mladi vypchatý a v starobe dutý. Pri vrchole je hladký až jemne vláknitý a belavý, pod nevýraznou, krehkou a pominuteľnou vatovitou prsteňovou zónou ho pokrýva huňatá vlnatá pošva zo žltkastých až okrovooranžových šupiniek, ktoré môžu smerom k báze tmavnúť alebo sa vekom ošúchať; pri báze sa nachádza hojné biele mycélium.",
+      "flesh": "Dužina je tenká a mäkká, v klobúku biela a v hlúbiku biela až bledožltkastá alebo oranžovohnedá, na reze ani pri otlačení nemení farbu. Vôňa je nevýrazná až mierne hubová alebo slabo sladkastá, občas mierne nepríjemná, a chuť je mierna až občas jemne štipľavá.",
+      "sporePrint": "Výtrusný prach je biely. Bazídiospóry sú veľké, pretiahnuto vretenovité so sploštenou abaxiálnou stranou a výraznou hilárnou depresiou, hladké, v KOH hyalínne a dextrinoidné (v Melzerovom činidle sa farbia červenohnedo), zvyčajne merajú 13–22 × 4–5,5 µm (zriedkavo až 25 × 6 µm).",
+      "habitat": "Rastie ako saprotrofná huba na humuse, hrubom listovom opade a ihličí v listnatých, zmiešaných aj ihličnatých lesoch, okrem iného pod bukmi, dubmi a tujou riasnatou, ako aj popri okrajoch lesov a lesných cestách. Plodnice vytvára jednotlivo, roztrúsene alebo v malých skupinách od leta do neskorej jesene (v miernom pásme od júna do novembra, v miernom prímorskom podnebí, napríklad na pobreží Kalifornie, až do polovice zimy).",
+      "uses": "Nejedlá a podozrivá z jedovatosti. Nemá žiadnu kuchynskú hodnotu a nikdy sa nesmie konzumovať, pretože viaceré malé druhy rodu Lepiota obsahujú smrteľne jedovaté amatoxíny a spoľahlivé odlíšenie od smrteľne jedovatých príbuzných druhov v teréne je náročné.",
+      "confusion": "Veľmi podobná vzrastom aj vlnatým odením je Lepiota clypeolaria, ktorá má však bledšie slamovohnedé sfarbenie, belavé a nie žiarivo žltookrové vločky véla a hlúbika a kratšie vretenovité výtrusy s vypuklou, nie sploštenou abaxiálnou stranou. Lepiota ignivolvata sa odlišuje jasne oranžovým až červenohnedým pásovitým prsteňovým útvarom pri báze hlúbika. Lepiota cristata má hladší hlúbik bez vlnatého žltého odenia, bledšie šupinky, menšie ostrohaté výtrusy a silný nepríjemný gumovitý zápach.",
+      "notes": "Pokožka klobúka (pileipelis) pozostáva z pletiva valcovitých, čiastočne prackatých hýf, z ktorých vyrastajú trichodermálne zväzky reagujúce v KOH červenohnedo, zatiaľ čo na samotnom povrchu klobúka je reakcia s KOH negatívna. Dlhodobo bývala zamieňaná s druhom Lepiota clypeolaria a blízko príbuznými taxónmi."
+    },
+    "sl": {
+      "description": "Majhna do srednje velika saprotrofna gliva z lističi, ki raste posamično, raztreseno ali v manjših skupinah na humusu in gozdnem opadu v listnatih, mešanih in iglastih gozdovih. Široko je razširjena po Evropi od Islandije in Skandinavije do Sredozemlja ter po Severni Ameriki, vendar je povsod, kjer uspeva, na splošno redka.",
+      "cap": "Premera 2–7 cm (občasno do 8 cm), sprva polkroglast do jajčast ali stožčast, pozneje zvonast, široko izbočen ali skoraj raven, običajno z nizko, topo osrednjo grbo. Suha površina ima gladko, temneje rdečkasto rjavo do kostanjevo osredje, ki ostane nepoškodovano, obdano s koncentričnimi pasovi rumenorjavih, okrastih ali oranžnorjavih vlaknatih lusk na belkasti do bledo okrastorumeni podlagi. Z roba pogosto visijo razcefrani, vatasti belkasti do rumenkasti ostanki zastirala.",
+      "hymenium": "Lističi so prosti, gosti do zelo gosti z vmesnimi kratkimi lističi, beli do bledo smetanasti, s starostjo včasih rahlo porjavijo, sprva pa jih prekriva tanko belkasto do rumenkasto delno zastiralo. Heilocistide so neopazne in podobne bazidiolam, kijaste do nekoliko stekleničaste, velike do približno 30 × 10 µm; plevrocistid nima.",
+      "stipe": "Visok 4–10 cm (občasno 3–13 cm) in debel 0,3–1 cm (do 1,5 cm pri rahlo odebeljenem ali kijastem dnišču), valjast, sprva poln, s starostjo votel. Pri vrhu je gladek do rahlo vlaknat in belkast, pod nejasnim, krhkim in minljivim vatastim obročastim pasom pa ga prekrivajo kosmate, volnate rumenkaste do okrastooranžne luske, ki proti dnišču lahko potemnijo ali se s starostjo obrabijo; v dnišču je obilen bel micelij.",
+      "flesh": "Tanko in mehko, belo v klobuku ter belo do bledo rumenkasto ali oranžnorjavo v betu, na prerezu ali ob poškodbi ne spremeni barve. Vonj je neizrazit do blago gobji ali rahlo sladkast, občasno nekoliko neprijeten, okus pa mil do občasno rahlo oster.",
+      "sporePrint": "Bel. Bazidiospore so velike, podolgovato vretenaste s sploščeno abaksialno stranjo in izrazito hilarno vdolbino, gladke, hialine v KOH in dekstrinoidne (v Melzerjevem reagentu se obarvajo rdečkasto rjavo), običajno merijo 13–22 × 4–5,5 µm (občasno do 25 × 6 µm).",
+      "habitat": "Saprotrofna vrsta na humusu, globokem listnem opadu in igličju v listnatih, mešanih in iglastih gozdovih, tudi pod bukvijo, hrastom in orjaškim klekom, ter ob gozdnih robovih in poteh. Obrodi posamično, raztreseno ali v manjših skupinah od poletja do pozne jeseni (od junija do novembra v zmernih območjih, v blagih obalnih podnebjih, kot je kalifornijska obala, pa vse do sredine zime).",
+      "uses": "Neužitna in domnevno strupena. Nima kulinarične vrednosti in je nikoli ne smemo uživati, saj več majhnih vrst rodu Lepiota vsebuje smrtonosne amatoksine, zanesljivo razlikovanje od smrtno strupenih sorodnic na terenu pa je težavno.",
+      "confusion": "Lepiota clypeolaria je po rasti in volnatem videzu zelo podobna, vendar ima bledejše slamnato rjave barve, belkaste namesto živo rumenookrastih kosmičev zastirala in beta ter krajše vretenaste trose z izbočeno, ne sploščeno abaksialno stranjo. Lepiota ignivolvata se loči po živo oranžnem do rdečkasto rjavem pasastem obroču blizu dnišča beta. Lepiota cristata ima bolj gladek bet brez rumene volnate obloge, bledejše luske, manjše trose z ostrogo ter močan, neprijeten vonj po gumi.",
+      "notes": "Povrhnjica klobuka (pileipelis) je preplet valjastih, deloma zapončastih hif, iz katerih izraščajo trihodermalni šopi, ki v KOH reagirajo rdečkasto rjavo, medtem ko KOH na površini klobuka daje negativno reakcijo. Na obeh celinah so jo dolgo zamenjevali z vrsto Lepiota clypeolaria, zato njena dejanska razširjenost v Severni Ameriki zaradi zgodovinskih napačnih določitev s to vrsto in tesno sorodnimi taksoni ostaja nepopolno kartirana."
+    },
+    "sr": {
+      "description": "Мала до средње велика сапротрофна гљива са листићима која расте појединачно, раштркано или у мањим групама на хумусу и шумској стељи у листопадним, мешовитим и четинарским шумама. Широко је распрострањена широм Европе, од Исланда и Скандинавије до Средоземља, као и у Северној Америци, али је углавном ретка свуда где се јавља.",
+      "cap": "Пречника 2–7 cm (повремено до 8 cm), у почетку полулоптаст до јајолик или купаст, затим звонаст, широко испупчен или готово раван, обично са ниским, тупим средишњим испупчењем. Сува површина има глатко, тамније црвенкастосмеђе до кестењасто средиште које остаје целовито, окружено концентричним појасевима жутосмеђих, окер или наранџастосмеђих влакнастих љуски на белкастој до бледо окержутој подлози. Са ивице често висе неравни, памучасти белкасти до жућкасти остаци омотача.",
+      "hymenium": "Листићи су слободни од дршке, густи до веома густи са уметнутим кратким листићима, бели до бледокрем, понекад благо посмеђе са старошћу, у почетку прекривени танким белкастим до жућкастим делимичним омотачем. Хеилоцистидије су неупадљиве и налик базидиолама, батинасте до донекле флашасте, величине до око 30 × 10 µm; плеуроцистидије недостају.",
+      "stipe": "Висине 4–10 cm (повремено 3–13 cm) и дебљине 0,3–1 cm (до 1,5 cm при благо задебљаној или батинастој основи), ваљкаст, у почетку пун, а са старошћу шупаљ. Гладак до слабо влакнаст и белкаст при врху, испод нејасне, крхке и пролазне памучасте прстенасте зоне обложен је чупавим, вунастим жућкастим до окернаранџастим љускама које према основи могу потамнети или се са старошћу истрошити; при основи је присутан обилан бели мицелијум.",
+      "flesh": "Танко и меко, бело у шеширу и бело до бледожућкасто или наранџастосмеђе у дршци, не мења боју при сечењу или оштећењу. Мирис је неодређен до благо гљивљи или слабо слаткаст, повремено благо непријатан, а укус благ до повремено благо оштар.",
+      "sporePrint": "Бео. Базидиоспоре су велике, издужено вретенасте са заравњеном абаксијалном страном и израженим хиларним удубљењем, глатке, хијалине у KOH и декстриноидне (боје се црвенкастосмеђе у Мелцеровом реагенсу), обично величине 13–22 × 4–5,5 µm (повремено до 25 × 6 µm).",
+      "habitat": "Сапротрофна врста на хумусу, дебелом слоју опалог лишћа и иглица у листопадним, мешовитим и четинарским шумама, укључујући под буквом, храстом и големом тујом, као и уз шумске ивице и стазе. Плодоноси појединачно, раштркано или у мањим групама од лета до касне јесени (од јуна до новембра у умереним областима, а у благим обалским климама попут обале Калифорније све до средине зиме).",
+      "uses": "Нејестива и сумња се да је отровна. Нема кулинарску вредност и никада је не треба конзумирати, јер више малих врста рода Lepiota садржи смртоносне аматоксине, а поуздано разликовање на терену од смртно отровних сродника је тешко.",
+      "confusion": "Lepiota clypeolaria је веома слична по расту и вунастом изгледу, али има блеђе сламнатосмеђе боје, белкасте уместо јарко жутоокер пахуљице омотача и дршке и краће вретенасте споре са испупченом, а не заравњеном абаксијалном страном. Lepiota ignivolvata се разликује по јарко наранџастом до црвенкастосмеђем појасастом прстену при основи дршке. Lepiota cristata има глађу дршку без жуте вунасте облоге, блеђе љуске, мање споре са остругом и јак, непријатан мирис на гуму.",
+      "notes": "Пилеипелис чини сплет ваљкастих, делимично копчастих хифа из којих израстају триходермални чуперци који у KOH реагују црвенкастосмеђе, док KOH на површини шешира даје негативну реакцију. Дуго је била замењивана са врстом Lepiota clypeolaria на оба континента, па њена стварна распрострањеност у Северној Америци и даље остаје непотпуно картирана због историјских погрешних одређивања са том врстом и блиско сродним таксонима."
+    },
+    "sv": {
+      "description": "En liten till medelstor saprotrof skivling som växer enstaka, spridd eller i små grupper på humus och förna i löv-, bland- och barrskog. Den är vida utbredd i Europa från Island och Skandinavien till Medelhavsområdet samt i Nordamerika, men är generellt mindre vanlig överallt där den förekommer.",
+      "cap": "2–7 cm bred (undantagsvis upp till 8 cm), först halvklotformig till äggformig eller kägelformig, senare klocklik, brett välvd eller nästan utbredd, vanligen med en låg, trubbig puckel i mitten. Den torra ytan har en slät, mörkare rödbrun till kastanjebrun mitt som förblir hel, omgiven av koncentriska zoner av gulbruna, ockragula eller orangebruna trådiga fjäll på en vitaktig till blekt ockragul botten. Trasiga, bomullslika vitaktiga till gulaktiga hylsrester hänger ofta från hattkanten.",
+      "hymenium": "Skivorna är fria från foten, täta till mycket täta med inskjutna korta lamelluler, vita till blekt gräddvita, ibland svagt brunaktiga med åldern, och till en början täckta av ett tunt vitaktigt till gulaktigt delhylle. Cheilocystiderna är oansenliga och basidiol-lika, klubblika till något flaskformiga, upp till omkring 30 × 10 µm; pleurocystider saknas.",
+      "stipe": "4–10 cm hög (undantagsvis 3–13 cm) och 0,3–1 cm tjock (upp till 1,5 cm vid den svagt uppsvällda eller klubblika basen), cylindrisk, först märgfylld och senare ihålig. Slät till svagt trådig och vitaktig nära toppen, och nedanför en otydlig, tunn, flyktig bomullslik ringzon klädd med rufsiga, ulliga gulaktiga till ockraorange fjäll som kan mörkna mot basen eller nötas bort med åldern; rikligt vitt mycel finns vid basen.",
+      "flesh": "Tunt och mjukt, vitt i hatten och vitt till blekt gulaktigt eller orangebrunt i foten, oföränderligt vid snitt eller tryck. Lukten är otydlig till milt svampaktig eller svagt sötaktig, ibland lätt obehaglig, och smaken är mild till ibland svagt skarp.",
+      "sporePrint": "Vitt. Basidiesporerna är stora, långsträckt spolformiga med en tillplattad abaxial sida och en tydlig hilardepression, släta, hyalina i KOH och dextrinoida (färgas rödbruna i Melzers reagens), typiskt 13–22 × 4–5,5 µm (undantagsvis upp till 25 × 6 µm).",
+      "habitat": "Saprotrof på humus, djup lövförna och barrförna i löv-, bland- och barrskogar, bland annat under bok, ek och jättetuja, samt längs skogsbryn och stigar. Fruktkropparna uppträder enstaka, spridda eller i små grupper från sommar till sen höst (juni till november i tempererade områden, och ända in i midvintern i milda kustklimat som längs Kaliforniens kust).",
+      "uses": "Oätlig och misstänkt giftig. Den har inget matvärde och bör aldrig ätas, eftersom flera små arter i släktet Lepiota innehåller dödliga amatoxiner och säker särskiljning i fält från dödligt giftiga släktingar är svår.",
+      "confusion": "Lepiota clypeolaria är mycket lik i storlek och ulligt utseende, men har blekare halmbruna färger, vitaktiga snarare än kraftigt gulockra hylle- och fotflockar samt kortare spolformiga sporer med en konvex snarare än tillplattad abaxial sida. Lepiota ignivolvata känns igen på en klart orange till rödbrun bälteslik ringzon nära fotbasen. Lepiota cristata har en slätare fot utan ullig gul beklädnad, blekare fjäll, mindre sporrade sporer och en stark, obehaglig gummiaktig lukt.",
+      "notes": "Hatthuden utgörs av ett flätverk av cylindriska, delvis söljebärande hyfer som bildar trikodermala tofsar med rödbrun reaktion i KOH, medan KOH ger negativ reaktion på själva hattytan. Arten har länge förväxlats med Lepiota clypeolaria på båda kontinenterna, och dess verkliga utbredning i Nordamerika är fortfarande ofullständigt kartlagd på grund av tidigare felbestämningar med den arten och närstående taxa."
+    },
+    "tr": {
+      "description": "Yapraklı, karışık ve iğne yapraklı ormanlarda humus ve orman döküntüsü üzerinde tek tek, dağınık veya küçük gruplar halinde yetişen küçük ila orta boylu saprotrof bir lamelli mantardır. İzlanda ve İskandinavya'dan Akdeniz'e kadar Avrupa genelinde ve Kuzey Amerika'da geniş bir yayılışa sahip olsa da bulunduğu yerlerde genellikle nadirdir.",
+      "cap": "2–7 cm çapında (bazen 8 cm'ye kadar), başlangıçta yarım küremsi, yumurtamsı veya konik iken zamanla çansı, genişçe dışbükey ya da neredeyse düz bir biçim alır; genellikle merkezinde alçak, küt bir tümsek (umbo) bulunur. Kuru yüzeyin ortasında bozulmadan kalan pürüzsüz, daha koyu kırmızımsı kahverengi ila kestane rengi bir disk yer alır; bunu beyazımsı ila soluk hardal sarısı zemin üzerinde sarımsı kahverengi, aşıboyası veya turuncu-kahverengi lifsi pullardan oluşan eş merkezli kuşaklar çevreler. Şapka kenarından çoğunlukla yırtık, pamuksu, beyazımsı ila sarımsı örtü kalıntıları sarkar.",
+      "hymenium": "Lameller saptan serbesttir, sık ila çok sık dizilmiştir ve aralarında kısa ara lameller bulunur; beyaz ila soluk krem rengindedir, yaşlandıkça bazen hafifçe kahverengileşir ve başlangıçta ince, beyazımsı ila sarımsı bir kısmi örtüyle kaplıdır. Keilosistidler belirgin değildir ve bazidyol benzeridir; topuzsu ila hafifçe şişemsi biçimde olup yaklaşık 30 × 10 µm boyutuna ulaşır; pleurosistidler yoktur.",
+      "stipe": "4–10 cm uzunluğunda (bazen 3–13 cm) ve 0,3–1 cm kalınlığında (hafifçe şişkin veya topuzsu tabana yakın yerde 1,5 cm'ye kadar), silindirik, başlangıçta içi dolu olup yaşlandıkça içi boşalır. Tepeye yakın kısmı pürüzsüz ila hafifçe lifsi ve beyazımsıdır; belirsiz, ince ve çabuk kaybolan pamuksu halka bölgesinin altında ise tabana doğru koyulaşabilen veya yaşla aşınabilen dağınık, yünsü, sarımsı ila aşıboyası-turuncu pullarla kaplıdır; tabanında bol miktarda beyaz miselyum bulunur.",
+      "flesh": "İnce ve yumuşaktır; şapkada beyaz, sapta beyaz ila soluk sarımsı veya turuncu-kahverengi olup kesildiğinde ya da zedelendiğinde renk değiştirmez. Kokusu belirsiz, hafif mantarımsı veya hafif tatlımsı, bazen biraz hoş olmayan niteliktedir; tadı yumuşak, zaman zaman hafif yakıcıdır.",
+      "sporePrint": "Beyazdır. Bazidyosporlar büyük, abaksiyal yüzeyi düzleşmiş ve belirgin hilar çöküntülü uzun iğsi biçimde, pürüzsüz, KOH içinde saydam (hiyalin) ve dekstrinoiddir (Melzer reaktifinde kırmızımsı kahverengiye boyanır); tipik olarak 13–22 × 4–5,5 µm (bazen 25 × 6 µm'ye kadar) ölçülerindedir.",
+      "habitat": "Kayın, meşe ve batı kırmızı sediri altı dahil olmak üzere yapraklı, karışık ve iğne yapraklı ormanlardaki humus, kalın yaprak döküntüsü ve ibre döküntüsü üzerinde, ayrıca orman kenarları ve patika boylarında saprotrof olarak gelişir. Yazdan geç sonbahara kadar (ılıman bölgelerde hazirandan kasıma, Kaliforniya kıyıları gibi ılıman kıyı iklimlerinde ise kış ortasına dek) tek tek, dağınık veya küçük gruplar halinde meyve verir.",
+      "uses": "Yenmez ve zehirli olduğundan şüphelenilir. Mutfak değeri yoktur ve kesinlikle tüketilmemelidir; çünkü birkaç küçük Lepiota türü ölümcül amatoksinler içerir ve ölümcül akraba türlerden arazide güvenilir biçimde ayırt edilmesi güçtür.",
+      "confusion": "Lepiota clypeolaria boyut ve yünsü görünüm bakımından çok benzer, ancak daha soluk saman-kahverengi renklere, canlı sarı-aşıboyası yerine beyazımsı örtü ve sap pullarına ve abaksiyal yüzeyi düzleşmiş yerine dışbükey olan daha kısa iğsi sporlara sahiptir. Lepiota ignivolvata, sap tabanına yakın parlak turuncu ila kırmızımsı kahverengi kuşak benzeri halka bölgesiyle ayrılır. Lepiota cristata ise yünsü sarı kılıftan yoksun daha pürüzsüz bir sapa, daha soluk pullara, daha küçük mahmuzlu sporlara ve güçlü, hoş olmayan lastiksi bir kokuya sahiptir.",
+      "notes": "Pileipellis, kısmen tokalı silindirik hiflerin oluşturduğu bir ağ yapısındadır ve KOH ile kırmızımsı kahverengi tepkime veren trikodermal demetler oluşturur; buna karşılık şapka yüzeyinde KOH olumsuz tepkime verir. Her iki kıtada da uzun süre Lepiota clypeolaria ile karıştırıldığı için, bu tür ve yakın akraba taksonlarla yapılan tarihsel yanlış tanımlamalar nedeniyle Kuzey Amerika'daki gerçek yayılışı henüz tam olarak haritalanamamıştır."
+    },
+    "uk": {
+      "description": "Невеликий або середнього розміру сапротрофний пластинчастий гриб, що росте поодиноко, розсіяно або невеликими групами на гумусі та лісовій підстилці в листяних, мішаних і хвойних лісах. Широко поширений у Європі від Ісландії та Скандинавії до Середземномор'я, а також у Північній Америці, проте скрізь трапляється нечасто.",
+      "cap": "Діаметром 2–7 см (зрідка до 8 см), спочатку напівкуляста, яйцеподібна або конічна, згодом розкривається до дзвоникоподібної, широкоопуклої або майже плоскої, зазвичай із невисоким тупим горбиком у центрі. Суха поверхня має гладенький, темніший червонувато-коричневий або каштановий центральний диск, що залишається цільним, оточений концентричними зонами жовто-коричневих, охристих або оранжево-коричневих волокнистих лусочок на білуватому чи блідо-охристо-жовтому тлі. По краю шапинки часто звисають пошматовані ватоподібні білуваті або жовтуваті залишки покривала.",
+      "hymenium": "Пластинки вільні від ніжки, часті або густі, з проміжними короткими пластиночками, білі чи блідо-кремові, з віком інколи злегка буріють, спочатку прикриті тонким білуватим або жовтуватим частковим покривалом. Хейлоцистиди малопомітні, базидіолоподібні, булавоподібні або дещо пляшкоподібні, завбільшки приблизно до 30 × 10 мкм; плевроцистиди відсутні.",
+      "stipe": "Заввишки 4–10 см (зрідка 3–13 см) і завтовшки 0,3–1 см (до 1,5 см біля злегка розширеної або булавоподібної основи), циліндрична, спочатку виповнена, з віком порожниста. Біля верхівки гладенька або слабковолокниста й білувата, нижче нечіткої, пухкої, швидкозникаючої ватоподібної кільцевої зони вкрита кошлатим шерстистим чохлом із жовтуватих чи охристо-оранжевих лусочок, які можуть темнішати до основи або стиратися з віком; біля основи наявний рясний білий міцелій.",
+      "flesh": "Тонкий і м'який, у шапинці білий, у ніжці білий, блідо-жовтуватий або оранжево-коричнюватий, на зрізі та при натисканні кольору не змінює. Запах невиразний, слабкогрибний або ледь солодкуватий, зрідка трохи неприємний; смак м'який, інколи злегка їдкий.",
+      "sporePrint": "Білий. Базидіоспори великі, видовжено-веретеноподібні, зі сплющеним абаксіальним боком і виразною гілярною депресією, гладенькі, гіалінові в KOH і декстриноїдні (забарвлюються в червонувато-коричневий колір у реактиві Мельцера), зазвичай 13–22 × 4–5,5 мкм (зрідка до 25 × 6 мкм).",
+      "habitat": "Сапротроф на гумусі, глибокій листяній та хвойній підстилці в листяних, мішаних і хвойних лісах, зокрема під буком, дубом і туєю складчастою, а також на узліссях і вздовж стежок. Плодоносить поодиноко, розсіяно або невеликими групами з літа до пізньої осені (з червня до листопада в помірних широтах, а в м'якому прибережному кліматі, наприклад на узбережжі Каліфорнії, — до середини зими).",
+      "uses": "Неїстівний гриб, підозрюваний в отруйності. Харчової цінності не має і ніколи не повинен споживатися, оскільки низка дрібних видів роду Lepiota містить смертельно небезпечні аматоксини, а надійне розрізнення зі смертельно отруйними родичами в польових умовах утруднене.",
+      "confusion": "Lepiota clypeolaria дуже подібна за розмірами та шерстистим виглядом, але має блідіше солом'яно-коричневе забарвлення, білуваті, а не яскраво-жовто-охристі пластівці покривала й ніжки, а також коротші веретеноподібні спори з опуклим, а не сплющеним абаксіальним боком. Lepiota ignivolvata вирізняється яскраво-оранжевою або червонувато-коричневою пояскоподібною кільцевою зоною біля основи ніжки. Lepiota cristata має гладенькішу ніжку без шерстистого жовтого чохла, блідіші лусочки, дрібніші шпорцеподібні спори та сильний неприємний гумовий запах.",
+      "notes": "Пілеїпеліс утворений сплетінням циліндричних гіф, частково з пряжками, які формують триходермальні пучки, що дають червонувато-коричневу реакцію з KOH, тоді як на поверхні шапинки реакція з KOH негативна. Оскільки вид тривалий час плутали з Lepiota clypeolaria на обох континентах, його справжнє поширення в Північній Америці залишається неповністю закартованим через історичні помилки визначення з цим видом та близькими таксонами."
+    },
+    "zh": {
+      "description": "這是一種中小型腐生傘菌，單生、散生或小群生於闊葉林、針闊混交林及針葉林的腐殖質與林地落葉層上。廣泛分布於自冰島和斯堪地那維亞至地中海的歐洲各地，以及北美洲各地，但在其分布範圍內通常皆不常見。",
+      "cap": "菌蓋直徑2–7 cm（偶爾可達8 cm），初呈半球形至卵形或圓錐形，後平展呈鐘形、寬凸形或近扁平，中央通常具一低矮而鈍圓的臍突。表面乾燥，中央具光滑、較深的紅褐色至栗褐色圓盤且保持完整不裂，周圍於帶白色至淡赭黃色底色上，呈同心環狀分布黃褐色、赭色或橘褐色纖維狀鱗片。菌蓋邊緣常懸掛破碎、棉絮狀的帶白色至淡黃色菌幕殘片。",
+      "hymenium": "菌褶離生，密至極密，間雜短菌褶，呈白色至淡奶油色，老熟後有時略呈褐色，幼時覆有薄層帶白色至淡黃色的內菌幕。褶緣囊狀體不明顯且似不育擔子，呈棒狀至略呈瓶狀，大小可達約30 × 10 µm；無褶側囊狀體。",
+      "stipe": "菌柄高4–10 cm（偶爾3–13 cm），粗0.3–1 cm（略膨大或棒狀的基部附近可達1.5 cm），呈圓柱形，初實心，老後中空。頂部附近光滑至微具纖維絲且呈帶白色，在不甚明顯、薄弱易逝的棉絮狀菌環帶以下，包覆著蓬鬆、羊毛狀的淡黃色至赭橘色鱗片，鱗片向基部可能變暗或隨老熟而脫落；基部具豐富的白色菌絲體。",
+      "flesh": "菌肉薄而軟，菌蓋內呈白色，菌柄內呈白色至淡黃色或橘褐色，切開或碰傷後不變色。氣味不明顯至微具菇香味或淡甜味，偶爾略顯不快；味道溫和，偶爾略帶辛辣味。",
+      "sporePrint": "白色。擔孢子大型，呈細長紡錘形，背軸面扁平並具明顯的臍凹，光滑，在KOH中無色透明，呈類澱粉質反應（在梅爾澤試劑中染成紅褐色），典型大小為13–22 × 4–5.5 µm（偶爾可達25 × 6 µm）。",
+      "habitat": "腐生於闊葉林、混交林及針葉林的腐殖質、厚落葉層與針葉凋落物上，包括山毛櫸、櫟樹與西部紅柏樹下，以及林緣與林道旁。自夏季至深秋單生、散生或小群生出菇（溫帶地區為6月至11月，在加州海岸等溫和沿海氣候區可延續至仲冬）。",
+      "uses": "不可食且疑似有毒。不具任何食用價值，切勿食用，因多種小型Lepiota屬真菌含有致命的鵝膏毒肽，且在野外難以與劇毒近緣種可靠區分。",
+      "confusion": "Lepiota clypeolaria在體型與羊毛狀外觀上極為相似，但其色澤較淡、呈稻草褐色，菌幕與菌柄絮片呈帶白色而非鮮明黃赭色，且紡錘形孢子較短、背軸面呈凸起而非扁平。Lepiota ignivolvata的區別在於菌柄基部附近具鮮橘色至紅褐色的帶狀菌環區。Lepiota cristata的菌柄較光滑且缺乏羊毛狀黃色包被，鱗片較淡，孢子較小且具距，並帶有強烈刺鼻的橡膠氣味。",
+      "notes": "菌蓋表皮由部分具鎖狀聯合的圓柱形菌絲交織而成，並向上長出在KOH中呈紅褐色反應的毛狀表皮簇，而KOH滴於菌蓋表面則呈陰性反應。由於長期在歐美兩洲均與Lepiota clypeolaria混淆，加上歷史上與該種及近緣類群的誤認，其在北美洲的真實分布目前仍未完全釐清。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Lepiota ventriosospora",
+      "author": "D.A. Reid",
+      "year": 1958,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lepiota ventriosospora var. fulva",
+      "author": "Bon",
+      "year": 1974,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lepiota ventriosospora var. umbrinorufescens",
+      "author": "Bon",
+      "year": 1993,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lepiota magnispora var. fulva",
+      "author": "(Bon) Valade",
+      "year": 2014,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lepiota magnispora var. umbrinorufescens",
+      "author": "(Bon) Valade",
+      "year": 2014,
+      "rank": "variety",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 287,
+  "citation": "Mycologia 4(5): 237 (1912)"
 }
 ];
