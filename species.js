@@ -283317,5 +283317,3658 @@ export const CATALOG = [
   "reserved": false,
   "id": 281,
   "citation": "Führ. Pilzk. (Zerbst): 133 (1871)"
+},
+{
+  "name": "Amanita fulva",
+  "author": "Fr.",
+  "family": "Amanitaceae",
+  "genus": "Amanita",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "summary": [
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "brown",
+    "red",
+    "yellow"
+  ],
+  "capFrom": 5.0,
+  "capTo": 8.0,
+  "stipeHeightFrom": 10.0,
+  "stipeHeightTo": 15.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "muchomůrka ryšavá",
+    "da": "Brun kam-fluesvamp",
+    "de": "Rotbrauner Streifling",
+    "en": "Tawny Grisette",
+    "et": "kollakaspruun kärbseseen",
+    "fa": "قارچ گندم‌گون",
+    "fi": "ruostekärpässieni",
+    "fr": "Amanite fauve",
+    "hr": "Smeđa preslica",
+    "hu": "rőt selyemgomba",
+    "ja": "カバイロツルタケ",
+    "lv": "Dzeltenbrūnā makstsēne",
+    "nl": "Roodbruine slanke amaniet",
+    "no": "brun kamfluesopp",
+    "pl": "muchomor rdzawobrązowy",
+    "ru": "Поплавок жёлто-коричневый",
+    "sk": "muchotrávka plavohnedá",
+    "sv": "Brun kamskivling",
+    "uk": "Поплавок жовто–коричневий",
+    "zh": "赤褐鵝膏菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "muchomůrka oranžová",
+      "muchomůrka plavá"
+    ],
+    "da": [],
+    "de": [
+      "Rotbrauner Scheidenstreifling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [
+      "brun kamflugesopp",
+      "brun ringlaus flugesopp"
+    ],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "gulbrun kamskivling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "赤褐鹅膏"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/amanita-fulva.php",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=212682",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=212682",
+      "https://www.nahuby.sk/atlas-hub/Amanita-fulva/muchotravka-plavohneda/muchomurka-plava/ID293",
+      "https://botany.cz/cs/amanita-fulva/",
+      "https://fotonet.sk/atlas/fungi_huby/amanita-fulva",
+      "https://api.gbif.org/v1/species/7765582",
+      "https://api.gbif.org/v1/species/7765582/vernacularNames",
+      "https://api.gbif.org/v1/species/7765582/synonyms",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/65ZG6",
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://en.wikipedia.org/wiki/Amanita_fulva",
+      "https://www.inaturalist.org/taxa/63027-Amanita-fulva"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://api.gbif.org/v1/species/7765582/vernacularNames",
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://botany.cz/cs/amanita-fulva/",
+      "https://www.nahuby.sk/atlas-hub/Amanita-fulva/muchotravka-plavohneda/muchomurka-plava/ID293"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/7765582/vernacularNames"
+    ],
+    "de": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://api.gbif.org/v1/species/7765582/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "fa": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "fi": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "fr": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "hu": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/7765582/vernacularNames",
+      "https://www.wikidata.org/wiki/Q301792"
+    ],
+    "no": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json",
+      "https://api.gbif.org/v1/species/7765582/vernacularNames"
+    ],
+    "pl": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Amanita-fulva/muchotravka-plavohneda/muchomurka-plava/ID293",
+      "https://botany.cz/cs/amanita-fulva/",
+      "https://fotonet.sk/atlas/fungi_huby/amanita-fulva"
+    ],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://api.gbif.org/v1/species/7765582/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%BE%D0%BA_%D0%B6%D0%BE%D0%B2%D1%82%D0%BE%E2%80%93%D0%BA%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B5%D0%B2%D0%B8%D0%B9",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q301792",
+      "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_1.webp",
+      "author": "Marius K.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/391887629/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_2.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/51698272/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_3.webp",
+      "author": "Michiel de Groot",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/441319390/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_4.webp",
+      "author": "Tomos Hughes",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/575009391/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_5.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/109943809/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate supplied by Adrian from Mac ~/Downloads/Amanita fulva.jpeg (JPEG image data, 896×1200 RGB, Exif Orientation 1, Software Picasa, 176231 bytes, mtime typified 2026-12-01 18:19:27 CST). Copied via CopyToBox to plate/source/Amanita_fulva.jpeg. SHA-256 a8effaa4a21e2f0483e068efae9be1d47f521927fa20d9a43a4568d349a85f22. No regeneration or repainting. A centred 48 px left-and-right official trim (896−96=800 × 1200, exact 2:3) does not clip the typified Gemini signature, which remains clearly inset on the source and on the official @1600. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c), trimPxPerSide 48, artScale 2.0 (2× upscale softness disclosed). Anatomy accepted after the official 1600 multiply: a mature standing fruit body with a flat tawny orange-brown cap, a small umbo and a strongly striate margin, on a tall slender stem rising from a large white sack-like volva with rusty-tawny stains; a young bell-shaped to convex fruit body with a visible volva; an egg-stage specimen emerging from a split white volva; a vertical longitudinal section through a mature specimen showing thin white flesh, white free gills, a hollow stem tapering upward and the membranous sack-like volva sheathing the base; and a small view of the cap from above showing the comb-like radial striations and darker umbo. A few leaves and a little ground at the bases are kept minimal. No title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten Gemini signature is clearly inset in the bottom-right corner and is not clipped by the 48 px trim. Official plate@1600 SHA-256 cba8a8fb3f0ab53909819f21896a2e4d1b09a22d09c28a0add3b551c006ae2d4; plate@400 SHA-256 121fb503fe07ab6eed642fa39ae6fe7f88ff4d01370978bfc8475372e28c7f8c."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_1.webp",
+      "author": "Marius K.",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/391887629/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_2.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51698272/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_3.webp",
+      "author": "Michiel de Groot",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/441319390/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_4.webp",
+      "author": "Tomos Hughes",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/575009391/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_fulva/Amanita_fulva_5.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/109943809/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر خارجي التكافل في الغابات النفضية والصنوبرية والمختلطة على تربة حمضية، ينمو على الأرض. يوجد في أنحاء أوروبا. القبعة كستنائية برتقالية بنية إلى حمراء بنية، عادة بلا بقايا غطاء، مع حدبة صغيرة وحافة أبهت محززة بقوة. لا يوجد حلق. لفافة بيضاء كبيرة كالكيس تغلف قاعدة الساق بشكل فضفاض وقد تكون مبقعة بلون صدئ كستنائي من الخارج. يمكن الخلط بين العينات ذات القبعة الشاحبة وفطريات أمانيتا الشاحبة المميتة.",
+      "cap": "القبعة من 5 إلى 8 سم عرضاً. تبدأ بيضوية وتتسع حتى تصبح مسطحة، دائماً مع حدبة صغيرة مرتفعة. السطح أملس ولامع قليلاً، كستنائي برتقالي بني إلى أحمر بني، أغمق في الوسط، مع شريط أبهت عند الحافة، وعادة بلا بقايا غطاء بيضاء. للحافة تخطيطات شعاعية واضحة شبيهة بالمشط. اللحم تحت الجلد أبيض.",
+      "hymenium": "الخياشيم بيضاء وحرة ومتراصة ومتفاوتة الطول.",
+      "stipe": "الساق طولها 10 إلى 15 سم وسماكتها 1 إلى 1,5 سم، تستدق نحو القمة، بيضاء أو مشوبة بكستنائي شاحب، وليفية ناعمة. لا يوجد حلق. عند القاعدة لفافة كبيرة بيضاء غشائية كالكيس تغلف بشكل فضفاض ساقاً غير منتفخة؛ وقد يظهر خارج اللفافة بقع صدئة كستنائية.",
+      "flesh": "اللحم أبيض ورقيق وهش ولا يتغير لونه عند القطع. الرائحة والطعم غير مميزين.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ كروية تقريباً، ملساء، من 9,5 إلى 12,5 × 9,7 إلى 12,5 µm، وغير ملونة باليود.",
+      "habitat": "ينمو منفرداً أو في مجموعات صغيرة على الأرض في الغابات النفضية والصنوبرية والمختلطة، كنوع خارجي التكافل، من يوليو إلى أكتوبر. يوجد في الغالب على تربة حمضية.",
+      "uses": "يؤكل فقط بعد طهو كامل، والعينات النيئة أو غير المطهوة جيداً سامة. ولأن هذا الجنس يضم أنواعاً مميتة، ولأن الأشكال ذات القبعة الشاحبة يمكن الخلط بينها وبينها، لا ينبغي أكله نيئاً ولا ينبغي أكله ما لم يكن التعرف مؤكداً.",
+      "confusion": "يمكن الخلط بينه وبين Amanita phalloides المميت، الذي له قبعة مخضرة إلى زيتونية شاحبة، وحلق كالتنورة، وقاعدة منتفخة داخل اللفافة؛ والقلانس الشاحبة جداً لهذا النوع تجعل ذلك الخلط أكثر احتمالاً. Amanita caesarea له قبعة برتقالية زاهية وخياشيم صفراء وساق صفراء، وله حلق. Amanita vaginata له قبعة رمادية وساق مشابهة بلا حلق مع لفافة كالكيس. Amanita muscaria وAmanita pantherina لهما ثآليل بيضاء على القبعة وحلق.",
+      "notes": "ينبغي أن يستند التعرف في الحقل إلى القبعة الكستنائية المحززة، والغياب التام للحلق، واللفافة البيضاء الكبيرة الكيسية.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Ектомикоризна гъба на широколистни, иглолистни и смесени гори върху кисела почва, растяща на земята. Среща се в цяла Европа. Шапката е рижаво оранжевокафява до червеникавокафява, обикновено без остатъци от покривало, с малко гърбиче и силно набразден по-светъл ръб. Пръстен няма. Голямо бяло торбовидно влагалище свободно обгръща основата на пънчето и отвън може да е ръждиво рижаво петнисто. Бледокапелни екземпляри могат да се объркат със смъртоносно отровни бледи мухоморки.",
+      "cap": "Шапката е 5 до 8 cm в диаметър. Започва яйцевидна и се разтваря, докато стане плоска, винаги с малко издигнато гърбиче. Повърхността е гладка и леко лъскава, рижаво оранжевокафява до червеникавокафява, по-тъмна в средата, с по-светла ивица към ръба, и обикновено без бели остатъци от покривало. Ръбът има ясни гребеновидни радиални бразди. Месото под кожицата е бяло.",
+      "hymenium": "Пластинките са бели, свободни и гъсти и с различна дължина.",
+      "stipe": "Пънчето е 10 до 15 cm високо и 1 до 1,5 cm дебело, стеснява се към върха, бяло или слабо рижаво обагрено и фино влакнесто. Пръстен няма. В основата голямо, бяло, ципесто, торбовидно влагалище свободно обгръща пънче, което не е грудковидно; външната страна на влагалището може да показва ръждиво рижави петна.",
+      "flesh": "Месото е бяло, тънко и крехко и при срязване не променя цвета си. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Споровият прах е бял. Спорите са приблизително сферични, гладки, 9,5 до 12,5 × 9,7 до 12,5 µm и инамилоидни.",
+      "habitat": "Расте поединично или на малки групи на земята в широколистни, иглолистни и смесени гори като ектомикоризен вид от юли до октомври. Най-често се среща на кисела почва.",
+      "uses": "Ядлива е едва след основна топлинна обработка, а суровите или недостатъчно сварени плодни тела са отровни. Тъй като този род включва смъртоносни видове и бледокапелните форми могат да се объркат с тях, не трябва да се яде сурова и не трябва да се яде, ако определянето не е сигурно.",
+      "confusion": "Може да се обърка със смъртоносната Amanita phalloides, която има зеленикава до бледо маслинена шапка, пола-подобен пръстен и грудковидна основа вътре във влагалището; много бледите шапки на този вид правят това объркване по-вероятно. Amanita caesarea има ярко оранжева шапка, жълти пластинки и жълто пънче и има пръстен. Amanita vaginata има сива шапка и подобно пънче без пръстен с торбовидно влагалище. Amanita muscaria и Amanita pantherina имат бели брадавици на шапката и пръстен.",
+      "notes": "Определянето на терен трябва да се опира на рижавата набраздена шапка, пълната липса на пръстен и голямото бяло торбовидно влагалище.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Ektomykorhizní houba listnatých, jehličnatých a smíšených lesů na kyselé půdě, rostoucí na zemi. Vyskytuje se v celé Evropě. Klobouk je plavě oranžovohnědý až červenohnědý, obvykle bez zbytků plachetky, s malým hrbolem a silně rýhovaným světlejším okrajem. Nemá prsten. Velká bílá vakovitá pochva volně obaluje bázi třeně a zvenku může být rezavě plavě skvrnitá. Světlé plodnice lze zaměnit se smrtelně jedovatými bledými muchomůrkami.",
+      "cap": "Klobouk má 5 až 8 cm v průměru. Nejprve je vejčitý a později se rozloží do plochy, vždy s malým vystouplým hrbolem. Povrch je hladký a mírně lesklý, plavě oranžovohnědý až červenohnědý, uprostřed tmavší, se světlejším pásem na okraji, obvykle bez bílých zbytků plachetky. Okraj má zřetelné hřebínkovité radiální rýhy. Dužnina pod pokožkou je bílá.",
+      "hymenium": "Lupeny jsou bílé, volné a husté a mají proměnlivou délku.",
+      "stipe": "Třeň je 10 až 15 cm vysoký a 1 až 1,5 cm tlustý, směrem k vrcholu se zužuje, bílý nebo slabě plavě zbarvený a jemně vláknitý. Nemá prsten. Na bázi velká, bílá, blanitá, vakovitá pochva volně obaluje třeň, který není hlízovitý; vnější strana pochvy může být rezavě plavě skvrnitá.",
+      "flesh": "Dužnina je bílá, tenká a křehká a na řezu nemění barvu. Vůně a chuť nejsou výrazné.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou přibližně kulovité, hladké, 9,5 až 12,5 × 9,7 až 12,5 µm a inamyloidní.",
+      "habitat": "Roste jednotlivě nebo v malých skupinách na zemi v listnatých, jehličnatých a smíšených lesích jako ektomykorhizní druh od července do října. Nejčastěji se vyskytuje na kyselé půdě.",
+      "uses": "Je jedlá až po důkladné tepelné úpravě a syrové nebo nedostatečně tepelně upravené plodnice jsou jedovaté. Protože tento rod zahrnuje smrtelně jedovaté druhy a světlé formy se s nimi dají zaměnit, neměla by se jíst syrová a neměla by se jíst, pokud určení není jisté.",
+      "confusion": "Lze ji zaměnit se smrtelně jedovatou Amanita phalloides, která má nazelenalý až bledě olivový klobouk, sukňovitý prsten a hlízovitou bázi uvnitř pochvy; velmi světlé klobouky tohoto druhu tu záměnu ještě usnadňují. Amanita caesarea má jasně oranžový klobouk, žluté lupeny a žlutý třeň a má prsten. Amanita vaginata má šedý klobouk a podobný třeň bez prstenu s vakovitou pochvou. Amanita muscaria a Amanita pantherina mají na klobouku bílé bradavky a prsten.",
+      "notes": "Určení v terénu by se mělo opřít o plavý rýhovaný klobouk, úplnou nepřítomnost prstenu a velkou bílou vakovitou pochvu.",
+      "names": [
+        "muchomůrka oranžová",
+        "muchomůrka plavá"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7765582/vernacularNames",
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://botany.cz/cs/amanita-fulva/",
+        "https://www.nahuby.sk/atlas-hub/Amanita-fulva/muchotravka-plavohneda/muchomurka-plava/ID293"
+      ],
+      "label": "muchomůrka ryšavá"
+    },
+    "da": {
+      "description": "En ektomykorrhizasvamp i løv-, nåle- og blandet skov på sur jord, voksende på jorden. Den findes i hele Europa. Hatten er ræverød-orangebrun til rødbrun, sædvanligvis uden slørrester, med en lille umbo og en stærkt stribet lysere rand. Der er ingen ring. En stor hvid sækformet volva omslutter løst stokbasis og kan være rustfarvet-ræverød på ydersiden. Lyst hattede eksemplarer kan forveksles med dødeligt giftige blege fluesvampe.",
+      "cap": "Hatten er 5 til 8 cm i diameter. Den begynder ægformet og udvider sig til at blive flad, altid med en lille ophøjet umbo. Overfladen er glat og lidt skinnende, ræverød-orangebrun til rødbrun, mørkere i midten, med et lysere bånd ved randen, og sædvanligvis uden hvide slørrester. Randen har tydelige kamagtige radiale striber. Kødet under huden er hvidt.",
+      "hymenium": "Lamellerne er hvide, frie og tætte og af varierende længde.",
+      "stipe": "Stokken er 10 til 15 cm høj og 1 til 1,5 cm tyk, tilspidset mod spidsen, hvid eller svagt ræverød anløben og fint fiberagtig. Der er ingen ring. Ved basis omslutter en stor, hvid, hindet, sækformet volva løst en stok, der ikke er knoldet; ydersiden af volvaen kan vise rustfarvede-ræverøde pletter.",
+      "flesh": "Kødet er hvidt, tyndt og skrøbeligt og skifter ikke farve ved skæring. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er omtrent kugleformede, glatte, 9,5 til 12,5 × 9,7 til 12,5 µm og inamyloide.",
+      "habitat": "Den vokser enkeltvis eller i små grupper på jorden i løv-, nåle- og blandet skov som en ektomykorrhizaart fra juli til oktober. Den findes oftest på sur jord.",
+      "uses": "Den er spiselig først efter grundig tilberedning, og rå eller utilstrækkeligt tilberedte eksemplarer er giftige. Fordi slægten omfatter dødeligt giftige arter, og fordi lyst hattede former kan forveksles med dem, bør den ikke spises rå og bør ikke spises, medmindre bestemmelsen er sikker.",
+      "confusion": "Den kan forveksles med den dødeligt giftige Amanita phalloides, som har en grønlig til blegoliven hat, en nederdelsagtig ring og en knoldet basis inde i volvaen; meget blege hatte af denne art gør den forveksling mere sandsynlig. Amanita caesarea har en klart orange hat, gule lameller og en gul stok, og den har en ring. Amanita vaginata har en grå hat og en lignende ringløs stok med en sækformet volva. Amanita muscaria og Amanita pantherina har hvide vorter på hatten og en ring.",
+      "notes": "Bestemmelse i felten bør bygge på den ræverøde stribede hat, det fuldstændige fravær af en ring og den store hvide sækformede volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7765582/vernacularNames"
+      ],
+      "label": "Brun kam-fluesvamp"
+    },
+    "de": {
+      "description": "Ein Ektomykorrhizapilz Laub-, Nadel- und Mischwälder auf saurem Boden, der am Boden wächst. Er kommt in ganz Europa vor. Der Hut ist fuchsig orangebraun bis rotbraun, gewöhnlich ohne Velumreste, mit einem kleinen Buckel und einem stark gerieften blasseren Rand. Es gibt keinen Ring. Eine große weiße sackartige Volva umhüllt die Stielbasis locker und kann außen rostig-fuchsig gefleckt sein. Hellhütige Exemplare können mit tödlich giftigen blassen Wulstlingen verwechselt werden.",
+      "cap": "Der Hut misst 5 bis 8 cm im Durchmesser. Er beginnt eiförmig und breitet sich flach aus, stets mit einem kleinen erhabenen Buckel. Die Oberfläche ist glatt und etwas glänzend, fuchsig orangebraun bis rotbraun, in der Mitte dunkler, mit einem blasseren Band am Rand, und gewöhnlich ohne weiße Velumreste. Der Rand hat deutliche kammartige radiale Riefungen. Das Fleisch unter der Huthaut ist weiß.",
+      "hymenium": "Die Lamellen sind weiß, frei und gedrängt und von unterschiedlicher Länge.",
+      "stipe": "Der Stiel ist 10 bis 15 cm hoch und 1 bis 1,5 cm dick, zur Spitze hin verjüngt, weiß oder blass fuchsig überlaufen und fein faserig. Es gibt keinen Ring. An der Basis umhüllt eine große, weiße, häutige, sackartige Volva locker einen Stiel, der nicht knollig ist; die Außenseite der Volva kann rostig-fuchsige Flecken zeigen.",
+      "flesh": "Das Fleisch ist weiß, dünn und zerbrechlich und verändert beim Anschneiden die Farbe nicht. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind ungefähr kugelig, glatt, 9,5 bis 12,5 × 9,7 bis 12,5 µm und inamyloid.",
+      "habitat": "Er wächst einzeln oder in kleinen Gruppen am Boden in Laub-, Nadel- und Mischwäldern als ektomykorrhizale Art von Juli bis Oktober. Am häufigsten findet man ihn auf saurem Boden.",
+      "uses": "Er ist erst nach gründlichem Garen essbar, und rohe oder unzureichend gegarte Exemplare sind giftig. Weil diese Gattung tödlich giftige Arten umfasst und hellhütige Formen mit ihnen verwechselt werden können, sollte er nicht roh gegessen werden und nicht gegessen werden, wenn die Bestimmung unsicher ist.",
+      "confusion": "Er kann mit dem tödlich giftigen Amanita phalloides verwechselt werden, der einen grünlichen bis blassoliven Hut, einen rockartigen Ring und eine knollige Basis in der Volva hat; sehr blasse Hüte dieser Art machen jene Verwechslung wahrscheinlicher. Amanita caesarea hat einen leuchtend orangen Hut, gelbe Lamellen und einen gelben Stiel und besitzt einen Ring. Amanita vaginata hat einen grauen Hut und einen ähnlichen ringlosen Stiel mit sackartiger Volva. Amanita muscaria und Amanita pantherina haben weiße Warzen auf dem Hut und einen Ring.",
+      "notes": "Die Bestimmung im Gelände sollte sich auf den fuchsigen gerieften Hut, das völlige Fehlen eines Ringes und die große weiße sackartige Volva stützen.",
+      "names": [
+        "Rotbrauner Scheidenstreifling"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://api.gbif.org/v1/species/7765582/vernacularNames"
+      ],
+      "label": "Rotbrauner Streifling"
+    },
+    "en": {
+      "description": "An ectomycorrhizal fungus of deciduous, coniferous and mixed woodland on acidic soil, growing on the ground. It is found across Europe. The cap is tawny orange-brown to reddish-brown, usually without veil fragments, with a small umbo and a strongly striate paler margin. There is no ring. A large white sack-like volva loosely sheathes the stem base and may be stained rusty-tawny on the outside. Pale-capped specimens can be confused with deadly pale amanitas.",
+      "cap": "The cap is 5 to 8 cm across. It starts egg-shaped and expands until it is flat, always with a small raised umbo. The surface is smooth and slightly shiny, tawny orange-brown to reddish-brown, darker at the centre, with a paler band at the margin, and usually without white veil remnants. The margin has clear comb-like radial striations. The flesh under the skin is white.",
+      "hymenium": "The gills are white, free and crowded, and of variable length.",
+      "stipe": "The stem is 10 to 15 cm tall and 1 to 1.5 cm thick, tapering toward the apex, white or flushed pale tawny, and finely fibrillose. There is no ring. At the base a large, white, membranous, sack-like volva loosely sheathes a stem that is not bulbous; the outside of the volva may show rusty-tawny stains.",
+      "flesh": "The flesh is white, thin and fragile, and does not change colour when cut. The smell and taste are not distinctive.",
+      "sporePrint": "The spore print is white. The spores are roughly spherical, smooth, 9.5 to 12.5 × 9.7 to 12.5 µm, and inamyloid.",
+      "habitat": "It grows singly or in small groups on the ground in deciduous, coniferous and mixed woodland, as an ectomycorrhizal species, from July to October. It is most often found on acidic soil.",
+      "uses": "It is edible only after thorough cooking, and raw or undercooked specimens are toxic. Because this genus includes deadly species, and because pale-capped forms can be confused with them, it should not be eaten raw and should not be eaten unless the identification is certain.",
+      "confusion": "It can be confused with the deadly Amanita phalloides, which has a greenish to pale-olive cap, a skirt-like ring, and a bulbous base inside the volva; very pale caps of this species make that confusion more likely. Amanita caesarea has a brilliant orange cap, yellow gills and a yellow stem, and it has a ring. Amanita vaginata has a grey cap and a similar ringless stem with a sack-like volva. Amanita muscaria and Amanita pantherina have white warts on the cap and a ring.",
+      "notes": "Field identification should rest on the tawny striate cap, the complete absence of a ring, and the large white sack-like volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/amanita-fulva.php",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=212682",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=212682",
+        "https://www.nahuby.sk/atlas-hub/Amanita-fulva/muchotravka-plavohneda/muchomurka-plava/ID293",
+        "https://botany.cz/cs/amanita-fulva/",
+        "https://fotonet.sk/atlas/fungi_huby/amanita-fulva",
+        "https://api.gbif.org/v1/species/7765582",
+        "https://api.gbif.org/v1/species/7765582/vernacularNames",
+        "https://api.gbif.org/v1/species/7765582/synonyms",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/65ZG6",
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://en.wikipedia.org/wiki/Amanita_fulva",
+        "https://www.inaturalist.org/taxa/63027-Amanita-fulva"
+      ],
+      "label": "Tawny Grisette"
+    },
+    "es": {
+      "description": "Un hongo ectomicorrícico de bosques caducifolios, de coníferas y mixtos sobre suelo ácido, que crece en el suelo. Se encuentra en toda Europa. El sombrero es pardo anaranjado leonado a pardo rojizo, por lo general sin restos de velo, con un pequeño umbo y un margen más pálido y fuertemente estriado. No tiene anillo. Una volva blanca grande, en forma de saco, envuelve de forma holgada la base del pie y puede estar manchada de tono óxido leonado por fuera. Los ejemplares de sombrero pálido pueden confundirse con amanitas pálidas mortales.",
+      "cap": "El sombrero mide de 5 a 8 cm de diámetro. Empieza ovoide y se expande hasta quedar plano, siempre con un pequeño umbo elevado. La superficie es lisa y algo brillante, pardo anaranjada leonada a pardo rojiza, más oscura en el centro, con una banda más pálida en el margen, y por lo general sin restos blancos de velo. El margen tiene estrías radiales claras, en forma de peine. La carne bajo la cutícula es blanca.",
+      "hymenium": "Las láminas son blancas, libres y apretadas, y de longitud variable.",
+      "stipe": "El pie mide de 10 a 15 cm de alto y de 1 a 1,5 cm de grosor, se estrecha hacia el ápice, es blanco o teñido de leonado pálido y finamente fibrilloso. No tiene anillo. En la base, una volva grande, blanca, membranosa y en forma de saco envuelve de forma holgada un pie que no es bulboso; el exterior de la volva puede mostrar manchas de tono óxido leonado.",
+      "flesh": "La carne es blanca, delgada y frágil, y no cambia de color al cortarla. El olor y el sabor no son distintivos.",
+      "sporePrint": "La esporada es blanca. Las esporas son más o menos esféricas, lisas, de 9,5 a 12,5 × 9,7 a 12,5 µm, e inamiloides.",
+      "habitat": "Crece solitario o en grupos pequeños en el suelo en bosques caducifolios, de coníferas y mixtos, como especie ectomicorrícica, de julio a octubre. Se encuentra con más frecuencia en suelo ácido.",
+      "uses": "Es comestible solo después de una cocción completa, y los ejemplares crudos o poco cocidos son tóxicos. Como este género incluye especies mortales, y las formas de sombrero pálido pueden confundirse con ellas, no debe comerse crudo ni debe comerse si la identificación no es segura.",
+      "confusion": "Puede confundirse con la mortal Amanita phalloides, que tiene un sombrero verdoso a oliva pálido, un anillo en forma de falda y una base bulbosa dentro de la volva; los sombreros muy pálidos de esta especie hacen esa confusión más probable. Amanita caesarea tiene un sombrero de naranja brillante, láminas amarillas y un pie amarillo, y tiene anillo. Amanita vaginata tiene un sombrero gris y un pie similar sin anillo con una volva en forma de saco. Amanita muscaria y Amanita pantherina tienen verrugas blancas en el sombrero y un anillo.",
+      "notes": "La identificación de campo debe basarse en el sombrero leonado estriado, la ausencia completa de anillo y la volva blanca grande en forma de saco.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Ektomükoriisne seen leht-, okas- ja segametsades happelisel mullal, kasvab maapinnal. Seda leidub kogu Euroopas. Kübar on kollakaspruun-oranžikaspruun kuni punakaspruun, tavaliselt loori jäänusteta, väikese kühmuga ja tugevalt vöödilise heledama servaga. Rõngast ei ole. Suur valge kotjas volva ümbritseb lõdvalt jala alust ja võib olla väljast rooste-kollakaspruunilt laiguline. Heleda kübaraga isendeid võib segi ajada surmavalt mürgiste kahvatute kärbseseentega.",
+      "cap": "Kübar on 5 kuni 8 cm läbimõõdus. See algab munaja kujuga ja laieneb lamedaks, alati väikese kõrgema kühmuga. Pind on sile ja veidi läikiv, kollakaspruun-oranžikaspruun kuni punakaspruun, keskel tumedam, servas heledama vöödiga, tavaliselt ilma valgete loori jäänusteta. Serval on selged kammjad radiaalsed voodid. Liha naha all on valge.",
+      "hymenium": "Eoslehekesed on valged, vabad ja tihedad ning erineva pikkusega.",
+      "stipe": "Jalg on 10 kuni 15 cm kõrge ja 1 kuni 1,5 cm paks, tipu suunas ahenev, valge või kahvatult kollakaspruuni varjundiga ja peenelt kiuline. Rõngast ei ole. Alusel ümbritseb suur, valge, kilejas, kotjas volva lõdvalt jalga, mis ei ole muguljas; volva välisküljel võib olla rooste-kollakaspruune laike.",
+      "flesh": "Liha on valge, õhuke ja habras ning lõikamisel värvi ei muuda. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Eospulber on valge. Eosed on umbes kerajad, siledad, 9,5 kuni 12,5 × 9,7 kuni 12,5 µm ja inamüloidsed.",
+      "habitat": "Kasvab üksikult või väikeste rühmadena maapinnal leht-, okas- ja segametsades ektomükoriisse liigina juulist oktoobrini. Kõige sagedamini leidub teda happelisel mullal.",
+      "uses": "See on söödav alles pärast põhjalikku keetmist ning toored või puudulikult keedetud isendid on mürgised. Kuna see perekond hõlmab surmavalt mürgiseid liike ja heleda kübaraga vorme võib nendega segi ajada, ei tohiks seda toorelt süüa ega süüa, kui määrang ei ole kindel.",
+      "confusion": "Seda võib segi ajada surmavalt mürgise liigiga Amanita phalloides, millel on rohekas kuni kahvatult oliivjas kübar, seelikutaoline rõngas ja muguljas alus volva sees; selle liigi väga kahvatud kübarad teevad selle segiajamise tõenäolisemaks. Amanita caesarea-l on säravoranž kübar, kollased eoslehekesed ja kollane jalg ning tal on rõngas. Amanita vaginata-l on hall kübar ja sarnane rõngata jalg kotja volvaga. Amanita muscaria-l ja Amanita pantherina-l on kübaral valged sõlmekesed ja rõngas.",
+      "notes": "Määrang looduses peaks tuginema kollakaspruunile vöödilisele kübarale, rõnga täielikule puudumisele ja suurele valgele kotjale volvale.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "kollakaspruun kärbseseen"
+    },
+    "fa": {
+      "description": "قارچ اکتومیکوریزایی جنگل‌های پهن‌برگ، سوزنی‌برگ و آمیخته روی خاک اسیدی که روی زمین می‌روید. در سراسر اروپا یافت می‌شود. کلاهک نارنجی‌قهوه‌ای گندم‌گون تا قرمز‌قهوه‌ای است، معمولاً بدون بقایای پرده، با برآمدگی کوچک و حاشیه کم‌رنگ‌تر و به‌شدت شیاردار. حلقه ندارد. ولوای سفید بزرگ کیسه‌مانند پایهٔ ساقه را سست می‌پوشاند و ممکن است بیرون آن لکه‌های زنگاری گندم‌گون داشته باشد. نمونه‌های کلاهک‌رنگ‌پریده را می‌توان با Amanita های رنگ‌پریدهٔ کشنده اشتباه گرفت.",
+      "cap": "کلاهک ۵ تا ۸ سانتی‌متر پهنا دارد. نخست تخم‌مرغی است و تا صاف شدن گسترده می‌شود، همواره با برآمدگی کوچک برآمده. سطح صاف و کمی براق است، نارنجی‌قهوه‌ای گندم‌گون تا قرمز‌قهوه‌ای، در مرکز تیره‌تر، با نواری کم‌رنگ‌تر در حاشیه، و معمولاً بدون بقایای سفید پرده. حاشیه شیارهای شعاعی شانه‌مانند آشکاری دارد. گوشت زیر پوست سفید است.",
+      "hymenium": "تیغه‌ها سفید، آزاد و متراکم و با درازای متغیرند.",
+      "stipe": "ساقه ۱۰ تا ۱۵ سانتی‌متر بلندا و ۱ تا ۱٫۵ سانتی‌متر ستبرا دارد، به سوی نوک باریک می‌شود، سفید یا با ته‌رنگ گندم‌گون کم‌رنگ، و به‌نازکی رشته‌رشته است. حلقه ندارد. در پایه، ولوای بزرگ، سفید، غشایی و کیسه‌مانند ساقه‌ای را که پیازدار نیست سست می‌پوشاند؛ بیرون ولوا ممکن است لکه‌های زنگاری گندم‌گون نشان دهد.",
+      "flesh": "گوشت سفید، نازک و شکننده است و هنگام برش رنگ عوض نمی‌کند. بو و مزه مشخص نیست.",
+      "sporePrint": "نقش هاگ سفید است. هاگ‌ها تقریباً کروی، صاف، ۹٫۵ تا ۱۲٫۵ × ۹٫۷ تا ۱۲٫۵ میکرومتر و اینامیلویید هستند.",
+      "habitat": "از ژوئیه تا اکتبر به‌عنوان گونه‌ای اکتومیکوریزا به‌تنهایی یا در گروه‌های کوچک روی زمین در جنگل‌های پهن‌برگ، سوزنی‌برگ و آمیخته می‌روید. بیشتر روی خاک اسیدی یافت می‌شود.",
+      "uses": "فقط پس از پخت کامل خوراکی است و نمونه‌های خام یا ناکامل‌پخته سمی‌اند. چون این سرده گونه‌های کشنده دارد و شکل‌های کلاهک‌رنگ‌پریده را می‌توان با آنها اشتباه گرفت، نباید خام خورده شود و نباید خورده شود مگر آنکه شناسایی قطعی باشد.",
+      "confusion": "ممکن است با Amanita phalloides کشنده اشتباه شود که کلاهکی مایل به سبز تا زیتونی کم‌رنگ، حلقه‌ای دامن‌مانند و پایه‌ای پیازدار درون ولوا دارد؛ کلاهک‌های بسیار کم‌رنگ این گونه آن اشتباه را محتمل‌تر می‌کند. Amanita caesarea کلاهک نارنجی درخشان، تیغه‌های زرد و ساقهٔ زرد دارد و حلقه دارد. Amanita vaginata کلاهک خاکستری و ساقهٔ مشابه بدون حلقه با ولوای کیسه‌مانند دارد. Amanita muscaria و Amanita pantherina روی کلاهک زگیل‌های سفید و حلقه دارند.",
+      "notes": "شناسایی در میدان باید بر کلاهک گندم‌گون شیاردار، نبود کامل حلقه و ولوای سفید بزرگ کیسه‌مانند استوار باشد.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "قارچ گندم‌گون"
+    },
+    "fi": {
+      "description": "Ektomykorritsasieni lehti-, havu- ja sekametsissä happamalla maalla, kasvava maassa. Sitä tavataan koko Euroopassa. Lakki on ruosteenoranssinruskea tai punaruskea, tavallisesti ilman suojusjäänteitä, pienellä nystyllä ja voimakkaasti uurteisella vaaleammalla laidalla. Renkasta ei ole. Suuri valkoinen säkkimäinen tuppi ympäröi löyhästi jalan tyven ja voi olla ulkopinnalta ruosteenruskean täplittämä. Vaalealakkisia yksilöitä voidaan sekoittaa tappavan myrkyllisiin kalpeisiin kärpässieniin.",
+      "cap": "Lakki on 5–8 cm leveä. Se alkaa munanmuotoisena ja laajenee litteäksi, aina pieni koholla oleva nysty säilyttäen. Pinta on sileä ja hieman kiiltävä, ruosteenoranssinruskea tai punaruskea, keskeltä tummempi, laidassa vaaleampi vyö, tavallisesti ilman valkoisia suojusjäänteitä. Laidassa on selviä kampamaisia säteittäisiä uurteita. Malto pinnan alla on valkoista.",
+      "hymenium": "Heltat ovat valkoiset, irtotyviset ja tiheät sekä vaihtelevan pituiset.",
+      "stipe": "Jalka on 10–15 cm korkea ja 1–1,5 cm paksu, kärkeä kohti kapeneva, valkoinen tai vaalean ruosteenruskean sävyinen ja hienon säikeinen. Renkasta ei ole. Tyvellä suuri, valkoinen, kalvomainen, säkkimäinen tuppi ympäröi löyhästi jalkaa, joka ei ole mukulamainen; tupun ulkopinta voi olla ruosteenruskean täplittämä.",
+      "flesh": "Malto on valkoista, ohutta ja haurasta, eikä se muuta väriä leikattaessa. Haju ja maku eivät ole erottuvia.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat suunnilleen pallomaisia, sileitä, 9,5–12,5 × 9,7–12,5 µm, ja inamyloidisia.",
+      "habitat": "Se kasvaa yksittäin tai pieninä ryhminä maassa lehti-, havu- ja sekametsissä ektomykorritsalajina heinäkuusta lokakuuhun. Sitä tavataan useimmiten happamalla maalla.",
+      "uses": "Se on syötävä vasta huolellisen kypsennyksen jälkeen, ja raa'at tai vajavaisesti kypsennetyt yksilöt ovat myrkyllisiä. Koska sukuun kuuluu tappavan myrkyllisiä lajeja ja vaalealakkisia muotoja voidaan sekoittaa niihin, sitä ei pidä syödä raakana eikä syödä, ellei määritys ole varma.",
+      "confusion": "Sen voi sekoittaa tappavan myrkylliseen lajiin Amanita phalloides, jolla on vihertävä tai kalpean oliivinvihreä lakki, hameenomainen rengas ja mukulamainen tyvi tupun sisällä; tämän lajin hyvin kalpeat lakit tekevät sekaannuksen todennäköisemmäksi. Amanita caesarea -lajilla on kirkkaan oranssi lakki, keltaiset heltat ja keltainen jalka, ja sillä on rengas. Amanita vaginata -lajilla on harmaa lakki ja samanlainen renkaaton jalka säkkimäisine tuppinen. Amanita muscaria- ja Amanita pantherina -lajeilla on valkoisia nystyjä lakissa ja rengas.",
+      "notes": "Maastomäärityksen tulisi perustua ruosteenruskeaan uurteiseen lakkiin, renkaan täydelliseen puuttumiseen ja suureen valkoiseen säkkimäiseen tuppeen.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "ruostekärpässieni"
+    },
+    "fr": {
+      "description": "Un champignon ectomycorhizien des bois feuillus, de conifères et mixtes sur sol acide, poussant au sol. On le trouve dans toute l'Europe. Le chapeau est fauve orangé-brun à brun-rouge, habituellement sans fragments de voile, avec un petit umbo et une marge plus pâle fortement striée. Il n'y a pas d'anneau. Une grande volve blanche en sac gaine lâchement la base du pied et peut être tachée de rouille fauve à l'extérieur. Les spécimens à chapeau pâle peuvent être confondus avec des amanites pâles mortelles.",
+      "cap": "Le chapeau mesure 5 à 8 cm de diamètre. Il commence ovoïde et s'étale jusqu'à devenir plat, toujours avec un petit umbo saillant. La surface est lisse et un peu luisante, fauve orangé-brun à brun-rouge, plus foncée au centre, avec une bande plus pâle à la marge, et habituellement sans restes blancs de voile. La marge présente des stries radiales nettes, en peigne. La chair sous la cuticule est blanche.",
+      "hymenium": "Les lames sont blanches, libres et serrées, et de longueur variable.",
+      "stipe": "Le pied mesure 10 à 15 cm de haut et 1 à 1,5 cm d'épaisseur, s'amincit vers le sommet, blanc ou teinté de fauve pâle, et finement fibrilleux. Il n'y a pas d'anneau. À la base, une grande volve blanche, membraneuse, en sac, gaine lâchement un pied qui n'est pas bulbeux ; l'extérieur de la volve peut montrer des taches de rouille fauve.",
+      "flesh": "La chair est blanche, mince et fragile, et ne change pas de couleur à la coupe. L'odeur et la saveur ne sont pas distinctives.",
+      "sporePrint": "La sporée est blanche. Les spores sont à peu près sphériques, lisses, de 9,5 à 12,5 × 9,7 à 12,5 µm, et inamyloïdes.",
+      "habitat": "Il pousse isolément ou en petits groupes au sol dans les bois feuillus, de conifères et mixtes, en tant qu'espèce ectomycorhizienne, de juillet à octobre. On le trouve le plus souvent sur sol acide.",
+      "uses": "Il n'est comestible qu'après une cuisson complète, et les spécimens crus ou insuffisamment cuits sont toxiques. Parce que ce genre comprend des espèces mortelles, et que les formes à chapeau pâle peuvent être confondues avec elles, il ne doit pas être consommé cru et ne doit pas être consommé si l'identification n'est pas certaine.",
+      "confusion": "On peut le confondre avec l'espèce mortelle Amanita phalloides, qui a un chapeau verdâtre à olivâtre pâle, un anneau en jupe et une base bulbeuse dans la volve ; les chapeaux très pâles de cette espèce rendent cette confusion plus probable. Amanita caesarea a un chapeau d'un orange brillant, des lames jaunes et un pied jaune, et elle possède un anneau. Amanita vaginata a un chapeau gris et un pied semblable, sans anneau, avec une volve en sac. Amanita muscaria et Amanita pantherina ont des verrues blanches sur le chapeau et un anneau.",
+      "notes": "L'identification sur le terrain doit reposer sur le chapeau fauve strié, l'absence complète d'anneau et la grande volve blanche en sac.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "Amanite fauve"
+    },
+    "he": {
+      "description": "פטרייה אקטומיקוריזית של יערות נשירים, מחטניים ומעורבים על קרקע חומצית, הגדלה על הקרקע. היא מצויה ברחבי אירופה. הכובע חום־כתום ערמוני עד חום־אדמדם, בדרך כלל בלי שרידי יריעה, עם גבשושית קטנה ושוליים חיוורים יותר ומצולקים בחוזקה. אין טבעת. וולווה לבנה גדולה דמוית שק עוטפת ברפיון את בסיס הרגל ועשויה להיות מוכתמת בחלודה ערמונית מבחוץ. פרטים בעלי כובע חיוור עלולים להיות מבולבלים עם אמניות חיוורות קטלניות.",
+      "cap": "הכובע הוא 5 עד 8 ס״מ ברוחב. הוא מתחיל דמוי ביצה ומתרחב עד שהוא שטוח, תמיד עם גבשושית קטנה מורמת. פני השטח חלקים ומבריקים מעט, חום־כתום ערמוני עד חום־אדמדם, כהים יותר במרכז, עם רצועה חיוורת יותר בשוליים, ובדרך כלל בלי שרידי יריעה לבנים. בשוליים יש פסים חישוריים ברורים דמויי מסרק. הבשר שמתחת לקליפה לבן.",
+      "hymenium": "הזימים לבנים, חופשיים וצפופים, ובעלי אורך משתנה.",
+      "stipe": "הרגל גבוהה 10 עד 15 ס״מ ועבה 1 עד 1,5 ס״מ, הולכת וצרה כלפי הקודקוד, לבנה או סמוקה ערמוני חיוור, וסיבית דקה. אין טבעת. בבסיס וולווה גדולה, לבנה, קרומית, דמוית שק, עוטפת ברפיון רגל שאינה בצלית; הצד החיצוני של הוולווה עשוי להראות כתמי חלודה ערמוניים.",
+      "flesh": "הבשר לבן, דק ושביר, ואינו משנה צבע בחיתוך. הריח והטעם אינם ייחודיים.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים כדוריים בקירוב, חלקים, 9,5 עד 12,5 × 9,7 עד 12,5 µm, ואינם עמילואידיים.",
+      "habitat": "היא גדלה יחידה או בקבוצות קטנות על הקרקע ביערות נשירים, מחטניים ומעורבים, כמין אקטומיקוריזי, מיולי עד אוקטובר. היא מצויה לרוב על קרקע חומצית.",
+      "uses": "היא אכילה רק לאחר בישול יסודי, ופרטים חיים או שאינם מבושלים דיים רעילים. משום שסוג זה כולל מינים קטלניים, ומשום שצורות בעלות כובע חיוור עלולות להיות מבולבלות איתם, אין לאכול אותה חיה ואין לאכול אותה אם הזיהוי אינו ודאי.",
+      "confusion": "אפשר לבלבל אותה עם Amanita phalloides הקטלנית, שיש לה כובע ירקרק עד זיתי חיוור, טבעת דמוית חצאית ובסיס בצלי בתוך הוולווה; כובעים חיוורים מאוד של מין זה הופכים את הבלבול הזה לסביר יותר. ל־Amanita caesarea כובע כתום בהיר, זימים צהובים ורגל צהובה, ויש לה טבעת. ל־Amanita vaginata כובע אפור ורגל דומה בלי טבעת עם וולווה דמוית שק. ל־Amanita muscaria ול־Amanita pantherina יבלות לבנות על הכובע וטבעת.",
+      "notes": "הזיהוי בשטח צריך להישען על הכובע הערמוני המצולק, על ההיעדר המוחלט של טבעת ועל הוולווה הלבנה הגדולה דמוית השק.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "अम्लीय मिट्टी पर पर्णपाती, शंकुधारी और मिश्रित वनों का एक एक्टोमाइकोराइज़ल कवक, जो भूमि पर उगता है। यह पूरे यूरोप में पाया जाता है। टोपी ताँबई-नारंगी-भूरी से लाल-भूरी होती है, आमतौर पर वेल अवशेषों के बिना, एक छोटे उम्बो और तीव्र रूप से रेखांकित हल्के किनारे के साथ। वलय नहीं होता। एक बड़ी सफ़ेद थैली जैसी वॉल्वा तने के आधार को ढीले रूप से ढकती है और बाहर से जंगिली-ताँबई धब्बेदार हो सकती है। हल्की टोपी वाले नमूनों को घातक हल्के अमानिटा से भ्रमित किया जा सकता है।",
+      "cap": "टोपी 5 से 8 सेमी चौड़ी होती है। यह अंडाकार शुरू होती है और चपटी होने तक फैलती है, हमेशा एक छोटे उठे उम्बो के साथ। सतह चिकनी और थोड़ी चमकदार होती है, ताँबई-नारंगी-भूरी से लाल-भूरी, केंद्र में अधिक गहरी, किनारे पर हल्की पट्टी के साथ, और आमतौर पर सफ़ेद वेल अवशेषों के बिना। किनारे पर स्पष्ट कंघी जैसी त्रिज्य रेखायें होती हैं। त्वचा के नीचे का गूदा सफ़ेद होता है।",
+      "hymenium": "गिल्स सफ़ेद, मुक्त और घनी होती हैं, और उनकी लंबाई भिन्न होती है।",
+      "stipe": "तना 10 से 15 सेमी ऊँचा और 1 से 1.5 सेमी मोटा होता है, शीर्ष की ओर पतला होता है, सफ़ेद या हल्के ताँबई रंग का, और बारीक रेशेदार। वलय नहीं होता। आधार पर एक बड़ी, सफ़ेद, झिल्लीदार, थैली जैसी वॉल्वा एक तने को ढीले रूप से ढकती है जो कंदिल नहीं होता; वॉल्वा के बाहर जंगिली-ताँबई धब्बे दिख सकते हैं।",
+      "flesh": "गूदा सफ़ेद, पतला और नाज़ुक होता है, और काटने पर रंग नहीं बदलता। गंध और स्वाद विशिष्ट नहीं हैं।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु लगभग गोलाकार, चिकने, 9.5 से 12.5 × 9.7 से 12.5 µm, और इनएमाइलॉइड होते हैं।",
+      "habitat": "यह जुलाई से अक्टूबर तक एक्टोमाइकोराइज़ल प्रजाति के रूप में पर्णपाती, शंकुधारी और मिश्रित वनों में भूमि पर अकेला या छोटे समूहों में उगता है। यह सबसे अधिक अम्लीय मिट्टी पर पाया जाता है।",
+      "uses": "यह केवल अच्छी तरह पकाने के बाद ही खाद्य है, और कच्चे या अधपके नमूने विषैले होते हैं। क्योंकि इस वंश में घातक प्रजातियाँ शामिल हैं, और हल्की टोपी वाले रूप उनके साथ भ्रमित हो सकते हैं, इसे कच्चा नहीं खाना चाहिए और तब तक नहीं खाना चाहिए जब तक पहचान निश्चित न हो।",
+      "confusion": "इसे घातक Amanita phalloides से भ्रमित किया जा सकता है, जिसकी टोपी हरी-सी से हल्की जैतूनी होती है, स्कर्ट जैसा वलय होता है, और वॉल्वा के भीतर कंदिल आधार होता है; इस प्रजाति की बहुत हल्की टोपियाँ उस भ्रम को अधिक संभावित बनाती हैं। Amanita caesarea की टोपी चमकीली नारंगी होती है, गिल्स पीली और तना पीला होता है, और वलय होता है। Amanita vaginata की टोपी धूसर होती है और थैली जैसी वॉल्वा वाला समान वलयरहित तना होता है। Amanita muscaria और Amanita pantherina की टोपी पर सफ़ेद मस्से और एक वलय होता है।",
+      "notes": "क्षेत्र में पहचान ताँबई रेखांकित टोपी, वलय की पूर्ण अनुपस्थिति, और बड़ी सफ़ेद थैली जैसी वॉल्वा पर टिकनी चाहिए।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Ektomikorizna gljiva listopadnih, crnogoričnih i mješovitih šuma na kiselom tlu, raste na tlu. Nalazi se diljem Europe. Klobuk je riđe narančast smeđ do crvenosmeđ, obično bez ostataka ovoja, s malim humkom i jako urezanim svjetlijim rubom. Nema prstena. Veliki bijeli vrećasti ovoj labavo obavija bazu stručka i izvana može biti hrđavo riđe pjegav. Primjerci blijedog klobuka mogu se zamijeniti sa smrtonosno otrovnim blijedim muharama.",
+      "cap": "Klobuk ima 5 do 8 cm u promjeru. Počinje jajolik i širi se dok ne postane ravan, uvijek s malim uzdignutim humkom. Površina je glatka i malo sjajna, riđe narančast smeđa do crvenosmeđa, u središtu tamnija, sa svjetlijim pojasom uz rub, i obično bez bijelih ostataka ovoja. Rub ima jasne češljaste radijalne brazde. Meso ispod kožice je bijelo.",
+      "hymenium": "Listići su bijeli, slobodni i gusti te različite duljine.",
+      "stipe": "Stručak je 10 do 15 cm visok i 1 do 1,5 cm debel, sužava se prema vrhu, bijel ili blijedo riđe obojen i fino vlaknast. Nema prstena. Na bazi veliki, bijeli, opnasti, vrećasti ovoj labavo obavija stručak koji nije lukovičast; vanjska strana ovoja može pokazivati hrđavo riđe pjege.",
+      "flesh": "Meso je bijelo, tanko i krhko i pri rezanju ne mijenja boju. Miris i okus nisu osobiti.",
+      "sporePrint": "Otisak spora je bijel. Spore su otprilike kuglaste, glatke, 9,5 do 12,5 × 9,7 do 12,5 µm, i inamiloidne.",
+      "habitat": "Raste pojedinačno ili u malim skupinama na tlu u listopadnim, crnogoričnim i mješovitim šumama kao ektomikorizna vrsta od srpnja do listopada. Najčešće se nalazi na kiselom tlu.",
+      "uses": "Jestiva je tek nakon temeljite termičke obrade, a sirovi ili nedovoljno kuhani primjerci su otrovni. Budući da ovaj rod uključuje smrtonosne vrste, a oblici blijedog klobuka mogu se s njima zamijeniti, ne treba je jesti sirovu i ne treba je jesti ako određivanje nije sigurno.",
+      "confusion": "Može se zamijeniti sa smrtonosnom Amanita phalloides, koja ima zelenkast do blijedo maslinast klobuk, suknjasti prsten i lukovičastu bazu unutar ovoja; vrlo blijedi klobuci ove vrste tu zamjenu čine vjerojatnijom. Amanita caesarea ima sjajno narančast klobuk, žute listiće i žuti stručak, i ima prsten. Amanita vaginata ima siv klobuk i sličan stručak bez prstena s vrećastim ovojem. Amanita muscaria i Amanita pantherina imaju bijele bradavice na klobuku i prsten.",
+      "notes": "Određivanje na terenu treba se osloniti na riđi urezani klobuk, potpuno odsustvo prstena i veliki bijeli vrećasti ovoj.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "Smeđa preslica"
+    },
+    "hu": {
+      "description": "Ektomikorrhizás gomba lomberdők, fenyvesek és elegyes erdők savanyú talaján, a talajon nő. Európa-szerte megtalálható. Kalapja sárgásrozsdás narancsbarna vagy vörösbarna, rendszerint burokmaradványok nélkül, kis púppal és erősen bordázott, világosabb széllel. Gallérja nincs. Nagy fehér zsák alakú bocskor lazán burkolja a tönk tövét, és kívül rozsdás-sárgásbarnán foltos lehet. A sápadt kalapú példányok összetéveszthetők halálosan mérgező sápadt galócákkal.",
+      "cap": "A kalap 5–8 cm átmérőjű. Tojásdadon indul, majd lapossá terül, mindig kis kiemelkedő púppal. Felszíne sima és kissé fénylő, sárgásrozsdás narancsbarna vagy vörösbarna, középen sötétebb, a szélen világosabb sávval, rendszerint fehér burokmaradványok nélkül. A szélnek jól látható fésűs, sugaras bordázata van. A bőr alatti hús fehér.",
+      "hymenium": "A lemezek fehérek, szabadok és sűrűk, és változó hosszúságúak.",
+      "stipe": "A tönk 10–15 cm magas és 1–1,5 cm vastag, a csúcs felé keskenyedik, fehér vagy halvány sárgásrozsdás árnyalatú, és finoman szálas. Gallérja nincs. A tövénél nagy, fehér, hártyás, zsák alakú bocskor lazán burkol egy nem gumós tönköt; a bocskor külseje rozsdás-sárgásbarna foltos lehet.",
+      "flesh": "A hús fehér, vékony és törékeny, és vágáskor nem változtatja a színét. Szaga és íze nem jellegzetes.",
+      "sporePrint": "A spórapor fehér. A spórák nagyjából gömbölyűek, simák, 9,5–12,5 × 9,7–12,5 µm méretűek, és inamiloidok.",
+      "habitat": "Egyenként vagy kis csoportokban nő a talajon lomberdőkben, fenyvesekben és elegyes erdőkben ektomikorrhizás fajként júliustól októberig. Leggyakrabban savanyú talajon található.",
+      "uses": "Csak alapos főzés után ehető, a nyers vagy elégtelenül főzött példányok mérgezők. Mivel ez a nemzetség halálosan mérgező fajokat is magában foglal, és a sápadt kalapú alakok összetéveszthetők velük, nyersen nem szabad enni, és akkor sem, ha a meghatározás nem biztos.",
+      "confusion": "Összetéveszthető a halálosan mérgező Amanita phalloides fajjal, amelynek zöldes vagy sápadt olívzöld kalapja, szoknyaszerű gallérja és bocskoron belüli gumós töve van; e faj igen sápadt kalapjai ezt a tévesztést valószínűbbé teszik. Az Amanita caesarea fényes narancsszínű kalapú, sárga lemezű és sárga tönkű, és van gallérja. Az Amanita vaginata szürke kalapú, hasonló, gallér nélküli tönkkel és zsák alakú bocskorral. Az Amanita muscaria és az Amanita pantherina kalapján fehér szemölcsök vannak, és van gallérjuk.",
+      "notes": "A terepi meghatározásnak a sárgásrozsdás bordázott kalapra, a gallér teljes hiányára és a nagy fehér zsák alakú bocskorra kell támaszkodnia.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "rőt selyemgomba"
+    },
+    "id": {
+      "description": "Jamur ektomikoriza hutan daun, hutan conifer, dan hutan campuran di tanah asam, tumbuh di tanah. Ditemukan di seluruh Eropa. Tudung berwarna jingga-cokelat kehainan hingga cokelat kemerahan, biasanya tanpa sisa selubung, dengan umbo kecil dan tepi lebih pucat yang beralur kuat. Tidak ada cincin. Volva putih besar berbentuk kantung menyelubungi pangkal batang secara longgar dan dapat berbercak karat kehainan di bagian luar. Spesimen bertudung pucat dapat dikacaukan dengan amanita pucat yang mematikan.",
+      "cap": "Tudung berukuran 5 sampai 8 cm. Mulanya berbentuk telur dan mekar hingga datar, selalu dengan umbo kecil yang menonjol. Permukaan halus dan sedikit mengilap, jingga-cokelat kehainan hingga cokelat kemerahan, lebih gelap di tengah, dengan pita lebih pucat di tepi, dan biasanya tanpa sisa selubung putih. Tepi memiliki alur radial menyerupai sisir yang jelas. Daging di bawah kulit berwarna putih.",
+      "hymenium": "Insang berwarna putih, bebas, dan rapat, serta panjangnya beragam.",
+      "stipe": "Batang tinggi 10 sampai 15 cm dan tebal 1 sampai 1,5 cm, meruncing ke arah puncak, putih atau tersiram warna kehainan pucat, dan berserabut halus. Tidak ada cincin. Di pangkal, volva besar, putih, bermembran, berbentuk kantung menyelubungi secara longgar sebuah batang yang tidak menggembung; bagian luar volva dapat menunjukkan bercak karat kehainan.",
+      "flesh": "Daging berwarna putih, tipis, dan rapuh, dan tidak berubah warna saat dipotong. Bau dan rasa tidak khas.",
+      "sporePrint": "Cetakan spora berwarna putih. Spora hampir bulat, halus, 9,5 sampai 12,5 × 9,7 sampai 12,5 µm, dan inamiloid.",
+      "habitat": "Tumbuh sendiri atau dalam kelompok kecil di tanah di hutan daun, hutan conifer, dan hutan campuran, sebagai spesies ektomikoriza, dari Juli sampai Oktober. Paling sering ditemukan di tanah asam.",
+      "uses": "Dapat dimakan hanya setelah dimasak secara tuntas, dan spesimen mentah atau yang kurang matang bersifat beracun. Karena genus ini mencakup spesies mematikan, dan bentuk bertudung pucat dapat dikacaukan dengan mereka, jamurnya tidak boleh dimakan mentah dan tidak boleh dimakan kecuali identifikasinya pasti.",
+      "confusion": "Dapat dikacaukan dengan Amanita phalloides yang mematikan, yang memiliki tudung kehijauan hingga zaitun pucat, cincin seperti rok, dan pangkal menggembung di dalam volva; tudung yang sangat pucat pada spesies ini membuat kekeliruan itu lebih mungkin. Amanita caesarea memiliki tudung jingga cerah, insang kuning, dan batang kuning, serta memiliki cincin. Amanita vaginata memiliki tudung kelabu dan batang serupa tanpa cincin dengan volva berbentuk kantung. Amanita muscaria dan Amanita pantherina memiliki kutil putih pada tudung dan sebuah cincin.",
+      "notes": "Identifikasi di lapangan harus bertumpu pada tudung kehainan yang beralur, ketiadaan cincin sepenuhnya, dan volva putih besar berbentuk kantung.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo ectomicorrizico di boschi latifoglie, di conifere e misti su suolo acido, che cresce sul terreno. Si trova in tutta Europa. Il cappello è fulvo arancio-bruno fino a bruno-rossastro, di solito senza resti di velo, con un piccolo umbone e un margine più chiaro fortemente striato. Non c'è anello. Una grande volva bianca a sacco avvolge in modo lasco la base del gambo e può essere macchiata di ruggine fulva all'esterno. Gli esemplari dal cappello pallido possono essere confusi con amanite pallide mortali.",
+      "cap": "Il cappello misura da 5 a 8 cm di diametro. Inizia ovoidale e si espande fino a diventare piano, sempre con un piccolo umbone rilevato. La superficie è liscia e un po' lucida, fulvo arancio-bruna fino a bruno-rossastra, più scura al centro, con una banda più chiara al margine, e di solito senza resti bianchi di velo. Il margine ha evidenti striature radiali a pettine. La carne sotto la cuticola è bianca.",
+      "hymenium": "Le lamelle sono bianche, libere e fitte, e di lunghezza variabile.",
+      "stipe": "Il gambo è alto 10-15 cm e spesso 1-1,5 cm, si assottiglia verso l'apice, è bianco o sfumato di fulvo pallido e finemente fibrilloso. Non c'è anello. Alla base una grande volva bianca, membranosa, a sacco, avvolge in modo lasco un gambo che non è bulboso; l'esterno della volva può mostrare macchie di ruggine fulva.",
+      "flesh": "La carne è bianca, sottile e fragile, e non cambia colore al taglio. L'odore e il sapore non sono distintivi.",
+      "sporePrint": "La sporata è bianca. Le spore sono pressoché sferiche, lisce, 9,5-12,5 × 9,7-12,5 µm, e inamiloidi.",
+      "habitat": "Cresce isolato o in piccoli gruppi sul terreno in boschi latifoglie, di conifere e misti, come specie ectomicorrizica, da luglio a ottobre. Si trova più spesso su suolo acido.",
+      "uses": "È commestibile solo dopo una cottura accurata, e gli esemplari crudi o poco cotti sono tossici. Poiché questo genere comprende specie mortali, e le forme dal cappello pallido possono essere confuse con esse, non deve essere mangiato crudo e non deve essere mangiato se l'identificazione non è certa.",
+      "confusion": "Può essere confuso con la mortale Amanita phalloides, che ha un cappello verdastro o oliva pallido, un anello a gonna e una base bulbosa dentro la volva; i cappelli molto pallidi di questa specie rendono quella confusione più probabile. Amanita caesarea ha un cappello arancio brillante, lamelle gialle e un gambo giallo, e ha un anello. Amanita vaginata ha un cappello grigio e un gambo simile, senza anello, con una volva a sacco. Amanita muscaria e Amanita pantherina hanno verruche bianche sul cappello e un anello.",
+      "notes": "L'identificazione sul campo deve basarsi sul cappello fulvo striato, sull'assenza completa di anello e sulla grande volva bianca a sacco.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "酸性土壌の落葉樹林・針葉樹林・混交林に生える外生菌根菌で、地上に発生します。ヨーロッパ各地で見られます。傘は黄褐色から赤褐色で、普通は被膜の破片がなく、小さな中央突起と強く条線のある淡い縁があります。つばはありません。大きな白い袋状のつぼが柄の基部をゆるく包み、外側が錆びた黄褐色に汚れることがあります。淡色の傘の個体は致死性の淡色テングタケ類と混同されることがあります。",
+      "cap": "傘は5から8 cmです。初めは卵形で、やがて平らに開き、常に小さな中央突起を残します。表面は滑らかでやや光沢があり、黄褐色から赤褐色、中央はより暗く、縁に淡い帯があり、普通は白い被膜の破片がありません。縁には明瞭な櫛状の放射条線があります。表皮の下の肉は白いです。",
+      "hymenium": "ひだは白く、離生で密、長さはさまざまです。",
+      "stipe": "柄は高さ10から15 cm、太さ1から1.5 cmで、先端に向かって細くなり、白または淡い黄褐色を帯び、細かい繊維があります。つばはありません。基部では大きく白い膜質の袋状のつぼが、球根状ではない柄をゆるく包みます。つぼの外側には錆びた黄褐色の斑が出ることがあります。",
+      "flesh": "肉は白く薄くもろく、切っても色は変わりません。においと味は特徴的ではありません。",
+      "sporePrint": "胞子紋は白色です。胞子はほぼ球形で平滑、9.5から12.5 × 9.7から12.5 µm、非アミロイドです。",
+      "habitat": "外生菌根菌として、落葉・針葉・混交林の地上に単独または小さな群で、7月から10月に発生します。酸性土壌で最もよく見られます。",
+      "uses": "十分に加熱した後にのみ食用となり、生または加熱不足の個体は有毒です。この属には致死性の種が含まれ、淡色の傘の型はそれらと混同されうるため、生では食べず、同定が確実でないときは食べるべきではありません。",
+      "confusion": "緑色から淡いオリーブ色の傘、スカート状のつば、つぼの中の球根状基部をもつ致死性の Amanita phalloides と混同されることがあります。本種のごく淡い傘はその混同をより起こしやすくします。Amanita caesarea は鮮やかなオレンジ色の傘、黄色いひだ、黄色い柄をもち、つばがあります。Amanita vaginata は灰色の傘と、袋状のつぼをもつ同様のつばのない柄をもちます。Amanita muscaria と Amanita pantherina は傘に白いいぼとつばがあります。",
+      "notes": "野外での同定は、黄褐色で条線のある傘、つばがまったくないこと、大きな白い袋状のつぼに基づくべきです。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "カバイロツルタケ"
+    },
+    "ko": {
+      "description": "산성 토양의 활엽수림, 침엽수림, 혼효림에 사는 외생균근성 버섯으로, 땅 위에 납니다. 유럽 전역에서 발견됩니다. 갓은 황갈색에서 적갈색이며, 보통 피막 조각이 없고, 작은 돌출부와 강하게 줄무늬가 있는 더 옅은 가장자리가 있습니다. 턱받이는 없습니다. 크고 흰 주머니 모양의 외피가 대 밑동을 느슨하게 감싸며, 바깥쪽이 녹슨 황갈색으로 얼룩질 수 있습니다. 옅은 갓의 개체는 치명적인 옅은 광대버섯류와 혼동될 수 있습니다.",
+      "cap": "갓은 5에서 8 cm입니다. 처음에는 알 모양이며 평평해질 때까지 펴지고, 항상 작고 솟은 돌출부가 있습니다. 표면은 매끄럽고 약간 광택이 있으며, 황갈색에서 적갈색이고 가운데가 더 어두우며, 가장자리에 더 옅은 띠가 있고, 보통 흰 피막 조각이 없습니다. 가장자리에는 뚜렷한 빗살 모양의 방사 줄무늬가 있습니다. 껍질 아래 살은 흰색입니다.",
+      "hymenium": "주름은 하얗고, 떨어진 주름이며 촘촘하고, 길이가 다양합니다.",
+      "stipe": "대는 높이 10에서 15 cm, 두께 1에서 1.5 cm이며, 꼭대기를 향해 가늘어지고, 희거나 옅은 황갈색을 띠며 가는 섬유가 있습니다. 턱받이는 없습니다. 밑동에서는 크고 하얗고 막질의 주머니 모양 외피가 구근형이 아닌 대를 느슨하게 감쌉니다. 외피 바깥쪽에는 녹슨 황갈색 얼룩이 보일 수 있습니다.",
+      "flesh": "살은 하얗고 얇고 부서지기 쉬우며, 잘라도 색이 변하지 않습니다. 냄새와 맛은 뚜렷하지 않습니다.",
+      "sporePrint": "포자문은 흰색입니다. 포자는 거의 구형이고 매끄러우며, 9.5에서 12.5 × 9.7에서 12.5 µm이고 비아밀로이드입니다.",
+      "habitat": "외생균근성 종으로서 활엽, 침엽, 혼효림의 땅에서 홀로 또는 작은 무리로 7월부터 10월까지 납니다. 산성 토양에서 가장 흔히 발견됩니다.",
+      "uses": "충분히 익힌 뒤에만 식용할 수 있으며, 생것이거나 덜 익힌 개체는 유독합니다. 이 속에는 치명적인 종이 있고 옅은 갓 형태는 그것들과 혼동될 수 있으므로, 생으로 먹지 말아야 하며 동정이 확실하지 않으면 먹지 말아야 합니다.",
+      "confusion": "초록빛을 띠거나 옅은 올리브색 갓, 치마 같은 턱받이, 외피 안의 구근형 밑동을 가진 치명적인 Amanita phalloides 와 혼동될 수 있습니다. 이 종의 매우 옅은 갓은 그 혼동을 더 쉽게 만듭니다. Amanita caesarea 는 선명한 주황 갓, 노란 주름, 노란 대를 가지며 턱받이가 있습니다. Amanita vaginata 는 회색 갓과 주머니 모양 외피가 있는 비슷한 턱받이 없는 대를 가집니다. Amanita muscaria 와 Amanita pantherina 는 갓에 흰 사마귀와 턱받이가 있습니다.",
+      "notes": "야외 동정은 황갈색의 줄무늬 갓, 턱받이가 전혀 없다는 점, 크고 흰 주머니 모양 외피에 근거해야 합니다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Ektomikorizinis grybas lapuočių, spygliuočių ir mišriuose miškuose rūgščioje dirvoje, augantis ant žemės. Jis aptinkamas visoje Europoje. Kepurėlė yra rusvai oranžinė ruda iki raudonai ruda, paprastai be apvalkalo likučių, su mažu gumburėliu ir stipriai rievėtu šviesesniu kraštu. Žiedo nėra. Didelis baltas maišinis makštis laisvai apgaubia kotelio pamatą ir iš išorės gali būti rūdys-rusvai dėmėtas. Šviesios kepurėlės egzempliorius galima supainioti su mirtinai nuodingomis blankiomis musmirėmis.",
+      "cap": "Kepurėlė yra 5–8 cm skersmens. Ji prasideda kiaušiniška ir išsiplečia, kol tampa plokščia, visada su mažu pakilusiu gumburėliu. Paviršius lygus ir šiek tiek blizgus, rusvai oranžinis rudas iki raudonai rudas, centre tamsesnis, su šviesesne juosta prie krašto, ir paprastai be baltų apvalkalo likučių. Kraštas turi aiškias šukiškas radialines rieves. Minkštimas po odele yra baltas.",
+      "hymenium": "Lakšteliai balti, laisvi ir tankūs bei įvairaus ilgio.",
+      "stipe": "Kotelis yra 10–15 cm aukščio ir 1–1,5 cm storio, smailėja viršūnės link, baltas arba silpnai rusvai nusispalvinęs ir smulkiai skaidulinis. Žiedo nėra. Pamatuose didelis, baltas, plėvinis, maišinis makštis laisvai apgaubia kotelį, kuris nėra gumbuotas; makšties išorėje gali būti rūdžių-rusvų dėmių.",
+      "flesh": "Minkštimas baltas, plonas ir trapus ir pjaunant nekeičia spalvos. Kvapas ir skonis nėra būdingi.",
+      "sporePrint": "Sporų milteliai balti. Sporos apytiksliai rutuliškos, lygios, 9,5–12,5 × 9,7–12,5 µm ir inamiloidinės.",
+      "habitat": "Auga pavieniui arba mažomis grupėmis ant žemės lapuočių, spygliuočių ir mišriuose miškuose kaip ektomikorizinė rūšis nuo liepos iki spalio. Dažniausiai aptinkamas rūgščioje dirvoje.",
+      "uses": "Valgomas tik po kruopštaus išvirimo, o žalios arba nepakankamai virtos vaisiakūniai yra nuodingi. Kadangi šiai genčiai priklauso mirtinai nuodingos rūšys, o šviesios kepurėlės formos gali būti su jomis supainiotos, jos negalima valgyti žalios ir negalima valgyti, jei nustatymas nėra tikras.",
+      "confusion": "Jį galima supainioti su mirtinai nuodinga Amanita phalloides, kuri turi žalsvą iki blankiai alyvinę kepurėlę, sijono pavidalo žiedą ir gumbuotą pamatą makštyje; labai blankios šios rūšies kepurėlės tą painiavą daro labiau tikėtiną. Amanita caesarea turi ryškiai oranžinę kepurėlę, geltonus lakštelius ir geltoną kotelį ir turi žiedą. Amanita vaginata turi pilką kepurėlę ir panašų kotelį be žiedo su maišiniu makštimi. Amanita muscaria ir Amanita pantherina ant kepurėlės turi baltas karpeles ir žiedą.",
+      "notes": "Nustatymas gamtoje turėtų remtis rusva rievėta kepurėle, visišku žiedo nebuvimu ir dideliu baltu maišiniu makštimi.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Ektomikorizāla sēne lapkoku, skuju koku un jauktos mežos uz skābas augsnes, aug uz zemes. Tā sastopama visā Eiropā. Cepurīte ir rūsgani oranži brūna līdz sarkanbrūna, parasti bez plīvura atliekām, ar mazu pauguru un stipri rievotu gaišāku malu. Gredzena nav. Liels balts maisveida maksts vaļīgi apņem kātiņa pamatni un no ārpuses var būt rūsgani raibs. Blāvas cepurītes īpatņus var sajaukt ar nāvējoši indīgām bālām mušmirēm.",
+      "cap": "Cepurīte ir 5 līdz 8 cm diametrā. Tā sākas olveida un izpletās līdz kļūst plakana, vienmēr ar mazu paceltu pauguru. Virsma ir gluda un nedaudz spīdīga, rūsgani oranži brūna līdz sarkanbrūna, centrā tumšāka, ar gaišāku joslu pie malas, un parasti bez baltām plīvura atliekām. Malai ir skaidras ķemmveida radiālas rievas. Mīkstums zem miziņas ir balts.",
+      "hymenium": "Lapiņas ir baltas, brīvas un biezas un dažāda garuma.",
+      "stipe": "Kātiņš ir 10 līdz 15 cm augsts un 1 līdz 1,5 cm resns, sašaurinās pret galotni, balts vai vāji rūsgani iekrāsots un sīki šķiedrains. Gredzena nav. Pamatnē liels, balts, plēvains, maisveida maksts vaļīgi apņem kātiņu, kas nav bulveņveida; maksts ārpuse var rādīt rūsganus plankumus.",
+      "flesh": "Mīkstums ir balts, plāns un trausls un griežot nemaina krāsu. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Sporu putekļi ir balti. Sporas ir aptuveni lodveida, gludas, 9,5 līdz 12,5 × 9,7 līdz 12,5 µm un inamiloidas.",
+      "habitat": "Tā aug pa vienai vai nelielās grupās uz zemes lapkoku, skuju koku un jauktos mežos kā ektomikorizāla suga no jūlija līdz oktobrim. Visbiežāk sastopama uz skābas augsnes.",
+      "uses": "Tā ir ēdama tikai pēc rūpīgas termiskās apstrādes, un neapstrādāti vai nepietiekami apstrādāti īpatņi ir indīgi. Tā kā šī ģints ietver nāvējoši indīgas sugas un blāvas cepurītes formas var ar tām sajaukt, to nevajadzētu ēst neapstrādātu un nevajadzētu ēst, ja noteikšana nav droša.",
+      "confusion": "To var sajaukt ar nāvējoši indīgo Amanita phalloides, kurai ir zaļgana līdz bāli olīvzaļa cepurīte, svārku veida gredzens un bulveņveida pamatne maksts iekšpusē; ļoti bālas šīs sugas cepurītes padara to sajaukšanu ticamāku. Amanita caesarea ir koši oranža cepurīte, dzeltenas lapiņas un dzeltens kātiņš, un tai ir gredzens. Amanita vaginata ir pelēka cepurīte un līdzīgs kātiņš bez gredzena ar maisveida maksti. Amanita muscaria un Amanita pantherina cepurītē ir balti kārpiņas un ir gredzens.",
+      "notes": "Noteikšanai dabā jābalstās uz rūsgano rievoto cepurīti, gredzena pilnīgu neesamību un lielo balto maisveida maksti.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "Dzeltenbrūnā makstsēne"
+    },
+    "nl": {
+      "description": "Een ectomycorrhizapadestoel van loof-, naald- en gemengd bos op zure grond, groeiend op de grond. Hij komt in heel Europa voor. De hoed is voskleurig oranjebruin tot roodbruin, gewoonlijk zonder velumresten, met een kleine umbo en een sterk gestreepte blekere rand. Er is geen ring. Een grote witte zakvormige volva omhult de steelbasis losjes en kan aan de buitenkant roestig voskleurig gevlekt zijn. Exemplaren met een bleke hoed kunnen worden verward met dodelijk giftige bleke amanieten.",
+      "cap": "De hoed is 5 tot 8 cm breed. Hij begint eivormig en spreidt zich uit tot hij plat is, altijd met een kleine verheven umbo. Het oppervlak is glad en iets glanzend, voskleurig oranjebruin tot roodbruin, donkerder in het midden, met een blekere band aan de rand, en gewoonlijk zonder witte velumresten. De rand heeft duidelijke kamachtige radiale strepen. Het vlees onder de huid is wit.",
+      "hymenium": "De lamellen zijn wit, vrij en dicht opeen, en van wisselende lengte.",
+      "stipe": "De steel is 10 tot 15 cm hoog en 1 tot 1,5 cm dik, versmalt naar de top, wit of bleek voskleurig getint, en fijn vezelig. Er is geen ring. Aan de basis omhult een grote, witte, vliezige, zakvormige volva losjes een steel die niet knobbelig is; de buitenkant van de volva kan roestig voskleurig vlekken tonen.",
+      "flesh": "Het vlees is wit, dun en broos, en verandert bij aansnijden niet van kleur. Geur en smaak zijn niet kenmerkend.",
+      "sporePrint": "De sporenafdruk is wit. De sporen zijn ongeveer bolvormig, glad, 9,5 tot 12,5 × 9,7 tot 12,5 µm, en inamyloïd.",
+      "habitat": "Hij groeit alleen of in kleine groepjes op de grond in loof-, naald- en gemengd bos, als ectomycorrhizasoort, van juli tot oktober. Hij wordt het vaakst op zure grond gevonden.",
+      "uses": "Hij is pas eetbaar na grondige bereiding, en rauwe of onvoldoende bereide exemplaren zijn giftig. Omdat dit geslacht dodelijke soorten omvat, en omdat bleekhoedige vormen daarmee verward kunnen worden, moet hij niet rauw worden gegeten en niet worden gegeten als de determinatie niet zeker is.",
+      "confusion": "Hij kan worden verward met de dodelijke Amanita phalloides, die een groenachtige tot bleek olijfkleurige hoed heeft, een rokachtige ring en een knobbelige basis in de volva; zeer bleke hoeden van deze soort maken die verwarring waarschijnlijker. Amanita caesarea heeft een helder oranje hoed, gele lamellen en een gele steel, en heeft een ring. Amanita vaginata heeft een grijze hoed en een vergelijkbare ringloze steel met een zakvormige volva. Amanita muscaria en Amanita pantherina hebben witte wratten op de hoed en een ring.",
+      "notes": "Veldherkenning moet rusten op de voskleurig gestreepte hoed, de volledige afwezigheid van een ring, en de grote witte zakvormige volva.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7765582/vernacularNames",
+        "https://www.wikidata.org/wiki/Q301792"
+      ],
+      "label": "Roodbruine slanke amaniet"
+    },
+    "no": {
+      "description": "En ektomykorrhizasopp i løv-, bar- og blandingsskog på sur jord, som vokser på bakken. Den finnes over hele Europa. Hatten er rødbrun-oransjebrun til rødbrun, vanligvis uten slørrester, med en liten umbo og en sterkt stripete blekere rand. Det er ingen ring. En stor hvit sekkformet volva omgir stokkbasen løst og kan være rustfarget-rødbrun på utsiden. Eksemplarer med blek hatt kan forveksles med dødelig giftige bleke fluesopper.",
+      "cap": "Hatten er 5 til 8 cm i diameter. Den starter eggformet og utvider seg til den blir flat, alltid med en liten opphøyd umbo. Overflaten er glatt og litt blank, rødbrun-oransjebrun til rødbrun, mørkere i midten, med et blekere bånd ved randen, og vanligvis uten hvite slørrester. Randen har tydelige kamaktige radiale striper. Kjøttet under huden er hvitt.",
+      "hymenium": "Skivene er hvite, frie og tette, og av varierende lengde.",
+      "stipe": "Stokken er 10 til 15 cm høy og 1 til 1,5 cm tykk, avsmalnende mot toppen, hvit eller svakt rødbrun anløpet og fint fiberaktig. Det er ingen ring. Ved basis omgir en stor, hvit, hinneaktig, sekkformet volva løst en stokk som ikke er knollformet; utsiden av volvaen kan vise rustfargede-rødbrune flekker.",
+      "flesh": "Kjøttet er hvitt, tynt og skjørtt, og skifter ikke farge når det skjæres. Lukt og smak er ikke særegne.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er omtrent kuleformede, glatte, 9,5 til 12,5 × 9,7 til 12,5 µm, og inamyloide.",
+      "habitat": "Den vokser enkeltvis eller i små grupper på bakken i løv-, bar- og blandingsskog som en ektomykorrhizaart fra juli til oktober. Den finnes oftest på sur jord.",
+      "uses": "Den er spiselig først etter grundig tilberedning, og rå eller utilstrekkelig tilberedte eksemplarer er giftige. Fordi slekten omfatter dødelig giftige arter, og fordi blekhattene former kan forveksles med dem, bør den ikke spises rå og bør ikke spises med mindre bestemmelsen er sikker.",
+      "confusion": "Den kan forveksles med den dødelig giftige Amanita phalloides, som har en grønnlig til blekoliven hatt, en skjørteaktig ring og en knollformet basis inne i volvaen; svært bleke hatter av denne arten gjør den forvekslingen mer sannsynlig. Amanita caesarea har en klart oransje hatt, gule skiver og en gul stokk, og den har en ring. Amanita vaginata har en grå hatt og en lignende ringløs stokk med en sekkformet volva. Amanita muscaria og Amanita pantherina har hvite vorter på hatten og en ring.",
+      "notes": "Bestemmelse i felt bør bygge på den rødbrune stripete hatten, det fullstendige fraværet av en ring og den store hvite sekkformede volvaen.",
+      "names": [
+        "brun kamflugesopp",
+        "brun ringlaus flugesopp"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json",
+        "https://api.gbif.org/v1/species/7765582/vernacularNames"
+      ],
+      "label": "brun kamfluesopp"
+    },
+    "pl": {
+      "description": "Grzyb ektomykoryzowy lasów liściastych, iglastych i mieszanych na kwaśnej glebie, rosnący na ziemi. Występuje w całej Europie. Kapelusz jest rdzawo pomarańczowobrązowy do czerwonobrązowego, zwykle bez resztek osłony, z małym garbkiem i silnie żłobkowanym jaśniejszym brzegiem. Pierścienia nie ma. Duża biała workowata pochwa luźno otacza podstawę trzonu i od zewnątrz może być rdzawo plamista. Okazy o bladym kapeluszu można pomylić ze śmiertelnie trującymi bladymi muchomorami.",
+      "cap": "Kapelusz ma 5 do 8 cm średnicy. Najpierw jest jajowaty, potem rozpłaszcza się, zawsze z małym wzniesionym garbkiem. Powierzchnia jest gładka i nieco błyszcząca, rdzawo pomarańczowobrązowa do czerwonobrązowej, ciemniejsza w środku, z jaśniejszym pasem przy brzegu, zwykle bez białych resztek osłony. Brzeg ma wyraźne grzebieniaste, promieniste żłobkowania. Miąższ pod skórką jest biały.",
+      "hymenium": "Blaszki są białe, wolne i gęste oraz różnej długości.",
+      "stipe": "Trzon ma 10 do 15 cm wysokości i 1 do 1,5 cm grubości, ku wierzchołkowi zwężony, biały albo słabo rdzawo zabarwiony i delikatnie włóknisty. Pierścienia nie ma. U podstawy duża, biała, błoniasta, workowata pochwa luźno otacza trzon, który nie jest bulwiasty; zewnętrzna strona pochwy może być rdzawo plamista.",
+      "flesh": "Miąższ jest biały, cienki i kruchy i po przekrojeniu nie zmienia barwy. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są mniej więcej kuliste, gładkie, 9,5 do 12,5 × 9,7 do 12,5 µm i inamyloidalne.",
+      "habitat": "Rośnie pojedynczo lub w małych grupach na ziemi w lasach liściastych, iglastych i mieszanych jako gatunek ektomykoryzowy, od lipca do października. Najczęściej występuje na kwaśnej glebie.",
+      "uses": "Jest jadalny dopiero po dokładnym ugotowaniu, a surowe lub niedogotowane owocniki są trujące. Ponieważ ten rodzaj obejmuje gatunki śmiertelnie trujące, a formy o bladym kapeluszu można z nimi pomylić, nie należy go jeść na surowo i nie należy go jeść, jeśli oznaczenie nie jest pewne.",
+      "confusion": "Może być pomylony ze śmiertelnie trującym Amanita phalloides, który ma zielonawy do bladooliwkowego kapelusz, spódnicowaty pierścień i bulwiastą podstawę wewnątrz pochwy; bardzo blade kapelusze tego gatunku czynią tę pomyłkę bardziej prawdopodobną. Amanita caesarea ma jaskrawopomarańczowy kapelusz, żółte blaszki i żółty trzon, i ma pierścień. Amanita vaginata ma szary kapelusz i podobny trzon bez pierścienia z workowatą pochwą. Amanita muscaria i Amanita pantherina mają białe brodawki na kapeluszu i pierścień.",
+      "notes": "Oznaczenie w terenie powinno opierać się na rdzawym żłobkowanym kapeluszu, całkowitym braku pierścienia i dużej białej workowatej pochwie.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "muchomor rdzawobrązowy"
+    },
+    "pt": {
+      "description": "Um fungo ectomicorrízico de bosques caducifólios, de coníferas e mistos em solo ácido, que cresce no solo. Encontra-se em toda a Europa. O chapéu é fulvo alaranjado-castanho a castanho-avermelhado, habitualmente sem restos de véu, com um pequeno umbo e uma margem mais pálida e fortemente estriada. Não tem anel. Uma volva branca grande, em forma de saco, envolve de forma frouxa a base do pé e pode estar manchada de tom ferrugem fulvo por fora. Os exemplares de chapéu pálido podem confundir-se com amanitas pálidas mortais.",
+      "cap": "O chapéu mede de 5 a 8 cm de diâmetro. Começa ovóide e expande-se até ficar plano, sempre com um pequeno umbo elevado. A superfície é lisa e um pouco brilhante, fulvo alaranjado-castanha a castanho-avermelhada, mais escura no centro, com uma faixa mais pálida na margem, e habitualmente sem restos brancos de véu. A margem tem estrias radiais nítidas, em forma de pente. A carne sob a cutícula é branca.",
+      "hymenium": "As lâminas são brancas, livres e apertadas, e de comprimento variável.",
+      "stipe": "O pé tem 10 a 15 cm de altura e 1 a 1,5 cm de espessura, estreita-se para o ápice, é branco ou tingido de fulvo pálido e finamente fibriloso. Não tem anel. Na base, uma volva grande, branca, membranosa e em forma de saco envolve de forma frouxa um pé que não é bolboso; o exterior da volva pode mostrar manchas de tom ferrugem fulvo.",
+      "flesh": "A carne é branca, fina e frágil, e não muda de cor ao cortar-se. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "A esporada é branca. Os esporos são aproximadamente esféricos, lisos, de 9,5 a 12,5 × 9,7 a 12,5 µm, e inamiloides.",
+      "habitat": "Cresce isolado ou em pequenos grupos no solo em bosques caducifólios, de coníferas e mistos, como espécie ectomicorrízica, de julho a outubro. Encontra-se mais frequentemente em solo ácido.",
+      "uses": "É comestível apenas após cozedura completa, e os exemplares crus ou mal cozidos são tóxicos. Como este género inclui espécies mortais, e as formas de chapéu pálido se podem confundir com elas, não deve ser comido cru nem deve ser comido se a identificação não for certa.",
+      "confusion": "Pode confundir-se com a mortal Amanita phalloides, que tem um chapéu esverdeado a oliva pálido, um anel em forma de saia e uma base bolbosa dentro da volva; os chapéus muito pálidos desta espécie tornam essa confusão mais provável. Amanita caesarea tem um chapéu de laranja brilhante, lâminas amarelas e um pé amarelo, e tem anel. Amanita vaginata tem um chapéu cinzento e um pé semelhante, sem anel, com uma volva em forma de saco. Amanita muscaria e Amanita pantherina têm verrugas brancas no chapéu e um anel.",
+      "notes": "A identificação no campo deve assentar no chapéu fulvo estriado, na ausência completa de anel e na volva branca grande em forma de saco.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă ectomicorizică a pădurilor de foioase, de conifere și mixte pe sol acid, care crește pe sol. Se găsește în toată Europa. Pălăria este fulvo-portocaliu-brună până la brun-roșiatică, de obicei fără resturi de văl, cu un mic umbo și o margine mai palidă, puternic striată. Nu are inel. O volvă albă mare, în formă de sac, învelește lejer baza piciorului și poate fi pătată ruginie-fulvo pe dinafară. Exemplarele cu pălărie palidă pot fi confundate cu amanite palide mortale.",
+      "cap": "Pălăria are 5 până la 8 cm în diametru. Începe ovoidă și se lărgește până devine plată, totdeauna cu un mic umbo ridicat. Suprafața este netedă și puțin lucioasă, fulvo-portocaliu-brună până la brun-roșiatică, mai întunecată în centru, cu o bandă mai palidă la margine, și de obicei fără resturi albe de văl. Marginea are striații radiale clare, în formă de pieptene. Carnea de sub cuticulă este albă.",
+      "hymenium": "Lamelele sunt albe, libere și dese, și de lungime variabilă.",
+      "stipe": "Piciorul are 10 până la 15 cm înălțime și 1 până la 1,5 cm grosime, se subțiază spre vârf, este alb sau nuanțat de fulvo palid și fin fibrilos. Nu are inel. La bază, o volvă mare, albă, membranoasă, în formă de sac, învelește lejer un picior care nu este bulbiform; exteriorul volvei poate arăta pete ruginii-fulvo.",
+      "flesh": "Carnea este albă, subțire și fragilă, și nu își schimbă culoarea la tăiere. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Amprenta sporilor este albă. Sporii sunt aproximativ sferici, netezi, de 9,5 până la 12,5 × 9,7 până la 12,5 µm, și inamiloizi.",
+      "habitat": "Crește izolat sau în grupuri mici pe sol în păduri de foioase, de conifere și mixte, ca specie ectomicorizică, din iulie până în octombrie. Se găsește cel mai adesea pe sol acid.",
+      "uses": "Este comestibilă doar după o gătire temeinică, iar exemplarele crude sau insuficient gătite sunt toxice. Pentru că acest gen include specii mortale, iar formele cu pălărie palidă pot fi confundate cu ele, nu trebuie mâncată crudă și nu trebuie mâncată dacă identificarea nu este sigură.",
+      "confusion": "Poate fi confundată cu mortală Amanita phalloides, care are o pălărie verzuie până la oliv palid, un inel în formă de fustă și o bază bulbiformă în interiorul volvei; pălăriile foarte palide ale acestei specii fac acea confuzie mai probabilă. Amanita caesarea are o pălărie portocalie strălucitoare, lamele galbene și un picior galben, și are inel. Amanita vaginata are o pălărie cenușie și un picior asemănător, fără inel, cu o volvă în formă de sac. Amanita muscaria și Amanita pantherina au veruci albe pe pălărie și un inel.",
+      "notes": "Identificarea în teren trebuie să se bazeze pe pălăria fulvo striată, pe absența completă a inelului și pe volva albă mare în formă de sac.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Эктомикоризный гриб лиственных, хвойных и смешанных лесов на кислой почве, растущий на земле. Встречается по всей Европе. Шляпка рыжевато-оранжево-коричневая до красновато-коричневой, обычно без остатков покрывала, с маленьким бугорком и сильно рубчатым более светлым краем. Кольца нет. Большая белая мешковидная вольва свободно охватывает основание ножки и снаружи может быть ржаво-рыже пятнистой. Светлошляпочные экземпляры можно спутать со смертельно ядовитыми бледными мухоморами.",
+      "cap": "Шляпка 5–8 см в диаметре. Сначала яйцевидная, затем раскрывается до плоской, всегда с маленьким приподнятым бугорком. Поверхность гладкая и слегка блестящая, рыжевато-оранжево-коричневая до красновато-коричневой, в центре темнее, с более светлой полосой у края, обычно без белых остатков покрывала. Край с явными гребенчатыми радиальными бороздками. Мякоть под кожицей белая.",
+      "hymenium": "Пластинки белые, свободные и частые, разной длины.",
+      "stipe": "Ножка 10–15 см высотой и 1–1,5 см толщиной, сужается к вершине, белая или слегка рыжеватая и тонковолокнистая. Кольца нет. У основания большая, белая, перепончатая, мешковидная вольва свободно охватывает ножку, которая не клубневидная; снаружи вольва может быть ржаво-рыже пятнистой.",
+      "flesh": "Мякоть белая, тонкая и хрупкая и при разрезании не меняет цвет. Запах и вкус невыразительны.",
+      "sporePrint": "Споровый порошок белый. Споры примерно шаровидные, гладкие, 9,5–12,5 × 9,7–12,5 мкм, и инамилоидные.",
+      "habitat": "Растёт поодиночке или небольшими группами на земле в лиственных, хвойных и смешанных лесах как эктомикоризный вид с июля по октябрь. Чаще всего встречается на кислой почве.",
+      "uses": "Съедобен только после тщательной тепловой обработки, а сырые или недостаточно обработанные плодовые тела ядовиты. Поскольку этот род включает смертельно ядовитые виды, а светлошляпочные формы можно с ними спутать, его нельзя есть сырым и нельзя есть, если определение неуверенное.",
+      "confusion": "Его можно спутать со смертельно ядовитой Amanita phalloides, у которой зеленоватая до бледно-оливковой шляпка, юбковидное кольцо и клубневидное основание внутри вольвы; очень бледные шляпки этого вида делают такое смешение более вероятным. У Amanita caesarea ярко-оранжевая шляпка, жёлтые пластинки и жёлтая ножка, и есть кольцо. У Amanita vaginata серая шляпка и сходная ножка без кольца с мешковидной вольвой. У Amanita muscaria и Amanita pantherina на шляпке белые бородавки и есть кольцо.",
+      "notes": "Определение в природе должно опираться на рыжую рубчатую шляпку, полное отсутствие кольца и большую белую мешковидную вольву.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "Поплавок жёлто-коричневый"
+    },
+    "sk": {
+      "description": "Ektomykorízna huba listnatých, ihličnatých a zmiešaných lesov na kyslej pôde, rastúca na zemi. Vyskytuje sa v celej Európe. Klobúk je plavo oranžovohnedý až červenohnedý, zvyčajne bez zvyškov plachtičky, s malým hrboľom a silno ryhovaným svetlejším okrajom. Nemá prsteň. Veľká biela vakovitá pošva voľne obaľuje bázu hlúbika a zvonka môže byť hrdzavo plavo škvrnitá. Svetlé plodnice sa dajú zameniť so smrteľne jedovatými bledými muchotrávkami.",
+      "cap": "Klobúk má 5 až 8 cm v priemere. Najprv je vajcovitý a neskôr sa rozloží do plochy, vždy s malým vystúpeným hrboľom. Povrch je hladký a mierne lesklý, plavo oranžovohnedý až červenohnedý, v strede tmavší, so svetlejším pásom na okraji, zvyčajne bez bielych zvyškov plachtičky. Okraj má zreteľné hrebeňovité lúčovité ryhy. Dužina pod pokožkou je biela.",
+      "hymenium": "Lupene sú biele, voľné a husté a majú premenlivú dĺžku.",
+      "stipe": "Hlúbik je 10 až 15 cm vysoký a 1 až 1,5 cm hrubý, smerom k vrcholu sa zužuje, biely alebo slabo plavo sfarbený a jemne vláknitý. Nemá prsteň. Na báze veľká, biela, blanitá, vakovitá pošva voľne obaľuje hlúbik, ktorý nie je hľuzovitý; vonkajšia strana pošvy môže byť hrdzavo plavo škvrnitá.",
+      "flesh": "Dužina je biela, tenká a krehká a na reze nemení farbu. Vôňa a chuť nie sú výrazné.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú približne guľovité, hladké, 9,5 až 12,5 × 9,7 až 12,5 µm a inamyloidné.",
+      "habitat": "Rastie jednotlivo alebo v malých skupinách na zemi v listnatých, ihličnatých a zmiešaných lesoch ako ektomykorízny druh od júla do októbra. Najčastejšie sa nachádza na kyslej pôde.",
+      "uses": "Je jedlá až po dôkladnej tepelnej úprave a surové alebo nedostatočne tepelne upravené plodnice sú jedovaté. Pretože tento rod zahŕňa smrteľne jedovaté druhy a svetlé formy sa s nimi dajú zameniť, nemala by sa jesť surová a nemala by sa jesť, ak nie je určenie isté.",
+      "confusion": "Možno ju zameniť so smrteľne jedovatou Amanita phalloides, ktorá má zelenkastý až bledoolivový klobúk, sukňovitý prsteň a hľuzovitú bázu vo vnútri pošvy; veľmi svetlé klobúky tohto druhu tú zámenu ešte uľahčujú. Amanita caesarea má jasne oranžový klobúk, žlté lupene a žltý hlúbik a má prsteň. Amanita vaginata má sivý klobúk a podobný hlúbik bez prsteňa s vakovitou pošvou. Amanita muscaria a Amanita pantherina majú na klobúku biele bradavice a prsteň.",
+      "notes": "Určenie v teréne by sa malo oprieť o plavý ryhovaný klobúk, úplnú neprítomnosť prsteňa a veľkú bielu vakovitú pošvu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Amanita-fulva/muchotravka-plavohneda/muchomurka-plava/ID293",
+        "https://botany.cz/cs/amanita-fulva/",
+        "https://fotonet.sk/atlas/fungi_huby/amanita-fulva"
+      ],
+      "label": "muchotrávka plavohnedá"
+    },
+    "sl": {
+      "description": "Ektomikorizna goba listnatih, iglastih in mešanih gozdov na kislih tleh, ki raste na tleh. Najdemo jo po vsej Evropi. Klobuk je rjavkasto oranžno rjav do rdečerjav, običajno brez ostankov ovojnice, z majhno grbico in močno nažlebljenim svetlejšim robom. Obročka ni. Velika bela vrečasta ovojnica ohlapno obdaja dno beta in je lahko na zunanji strani rjasto rjavkasto lisasta. Osebki s svetlim klobukom se lahko zamenjajo s smrtno strupenimi bledimi mušnicami.",
+      "cap": "Klobuk meri 5 do 8 cm v premeru. Začne se jajčasto in se razširi, dokler ni raven, vedno z majhno dvignjeno grbico. Površina je gladka in nekoliko sijajna, rjavkasto oranžno rjava do rdečerjava, v sredini temnejša, s svetlejšim pasom ob robu, in običajno brez belih ostankov ovojnice. Rob ima jasne grebenaste radialne brazde. Meso pod kožico je belo.",
+      "hymenium": "Lističi so beli, prosti in gosti ter različnih dolžin.",
+      "stipe": "Bet je 10 do 15 cm visok in 1 do 1,5 cm debel, se proti vrhu zoži, je bel ali bledo rjavkasto obarvan in fino vlaknat. Obročka ni. Na dnu velika, bela, kožnata, vrečasta ovojnica ohlapno obdaja bet, ki ni gomoljast; zunanja stran ovojnice lahko kaže rjasto rjavkaste lise.",
+      "flesh": "Meso je belo, tanko in krhko in se pri rezu ne spremeni v barvi. Vonj in okus nista značilna.",
+      "sporePrint": "Trosni prah je bel. Trosi so približno okrogli, gladki, 9,5 do 12,5 × 9,7 do 12,5 µm, in inamiloidni.",
+      "habitat": "Raste posamič ali v majhnih skupinah na tleh v listnatih, iglastih in mešanih gozdovih kot ektomikorizna vrsta od julija do oktobra. Najpogosteje jo najdemo na kislih tleh.",
+      "uses": "Užitna je šele po temeljiti toplotni obdelavi, surovi ali premalo kuhani osebki pa so strupeni. Ker ta rod vključuje smrtno strupene vrste in ker se svetliklobičnih oblik lahko zamenja z njimi, je ne smemo jesti surove in je ne smemo jesti, če določitev ni zanesljiva.",
+      "confusion": "Lahko jo zamenjamo s smrtno strupeno Amanita phalloides, ki ima zelenkast do bledo oljčen klobuk, krilast obroček in gomoljasto dno znotraj ovojnice; zelo bledi klobuki te vrste to zamenjavo naredijo bolj verjetno. Amanita caesarea ima svetlo oranžen klobuk, rumene lističe in rumen bet ter ima obroček. Amanita vaginata ima siv klobuk in podoben bet brez obročka z vrečasto ovojnico. Amanita muscaria in Amanita pantherina imata na klobuku bele bradavice in obroček.",
+      "notes": "Določanje na terenu naj sloni na rjavkastem nažlebljenem klobuku, popolni odsotnosti obročka in veliki beli vrečasti ovojnici.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sr": {
+      "description": "Ектомикоризна гљива листопадних, четинарских и мешовитих шума на киселом земљишту, расте на тлу. Налази се широм Европе. Клобук је риђе наранџастосмеђ до црвеносмеђ, обично без остатака овоја, са малим умбоом и јако избразданом светлијом ивицом. Нема прстена. Велики бели врећасти овој лабаво обавија основу стручка и споља може бити рђасто риђе пегав. Примерци бледог клобука могу се помешати са смртно отровним бледим мухарама.",
+      "cap": "Клобук има 5 до 8 cm у пречнику. Почиње јајолико и шири се док не постане раван, увек са малим уздигнутим умбоом. Површина је глатка и мало сјајна, риђе наранџастосмеђа до црвеносмеђа, у средини тамнија, са светлијим појасом уз ивицу, и обично без белих остатака овоја. Ивица има јасне чешљасте радијалне бразде. Месо испод кожице је бело.",
+      "hymenium": "Листићи су бели, слободни и густи и различите дужине.",
+      "stipe": "Струк је 10 до 15 cm висок и 1 до 1,5 cm дебео, сужава се према врху, бео или бледо риђе обојен и фино влакнаст. Нема прстена. На основи велики, бели, опнасти, врећасти овој лабаво обавија струк који није луковичаст; спољна страна овоја може показивати рђасто риђе пеге.",
+      "flesh": "Месо је бело, танко и крто и при резању не мења боју. Мирис и укус нису посебни.",
+      "sporePrint": "Отисак спора је бео. Спорови су отприлике лоптасти, глатки, 9,5 до 12,5 × 9,7 до 12,5 µm, и инамилоидни.",
+      "habitat": "Расте појединачно или у малим групама на тлу у листопадним, четинарским и мешовитим шумама као ектомикоризна врста од јула до октобра. Најчешће се налази на киселом земљишту.",
+      "uses": "Јстива је тек након темељне термичке обраде, а сирови или недовољно кувани примерци су отровни. Пошто овај род укључује смртно отровне врсте, а облици бледог клобука могу се с њима помешати, не треба је јести сирову и не треба је јести ако одређивање није сигурно.",
+      "confusion": "Може се помешати са смртно отровном Amanita phalloides, која има зеленkast до бледо маслинаст клобук, сукњасти прстен и луковичасту основу унутар овоја; веома бледи клобуци ове врсте ту замену чине вероватнијом. Amanita caesarea има сјајно наранџаст клобук, жуте листиће и жут струк, и има прстен. Amanita vaginata има сив клобук и сличан струк без прстена са врећастим овојем. Amanita muscaria и Amanita pantherina имају беле брадавице на клобуку и прстен.",
+      "notes": "Одређивање на терену треба да се ослони на риђи избраздани клобук, потпуно одсуство прстена и велики бели врећасти овој.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En ektomykorrhizasvamp i löv-, barr- och blandskog på sur jord, växande på marken. Den förekommer i hela Europa. Hatten är rävbrun-orangebrun till rödbrun, vanligen utan slöjrester, med en liten umbo och en starkt strimmig blekare kant. Det finns ingen ring. En stor vit säcklik volva omsluter löst stambasen och kan vara rostfläckig-rävbrun på utsidan. Exemplar med blek hatt kan förväxlas med dödligt giftiga bleka flugsvampar.",
+      "cap": "Hatten är 5 till 8 cm i diameter. Den börjar äggformad och vidgar sig tills den är plan, alltid med en liten upphöjd umbo. Ytan är slät och något glänsande, rävbrun-orangebrun till rödbrun, mörkare i mitten, med ett blekare band vid kanten, och vanligen utan vita slöjrester. Kanten har tydliga kamliknande radiära strimmor. Köttet under huden är vitt.",
+      "hymenium": "Skivorna är vita, fria och täta och av varierande längd.",
+      "stipe": "Foten är 10 till 15 cm hög och 1 till 1,5 cm tjock, avsmalnande mot toppen, vit eller svagt rävbrunt anlupen och fint fibrillös. Det finns ingen ring. Vid basen omsluter en stor, vit, hinnaaktig, säcklik volva löst en fot som inte är knölig; utsidan av volvan kan visa rostfläckigt-rävbruna fläckar.",
+      "flesh": "Köttet är vitt, tunt och skört och ändrar inte färg vid skärning. Lukt och smak är inte utmärkande.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är ungefär klotformade, släta, 9,5 till 12,5 × 9,7 till 12,5 µm, och inamyloida.",
+      "habitat": "Den växer enstaka eller i små grupper på marken i löv-, barr- och blandskog som en ektomykorrhizaart från juli till oktober. Den påträffas oftast på sur jord.",
+      "uses": "Den är ätlig först efter grundlig tillagning, och råa eller otillräckligt tillagade exemplar är giftiga. Eftersom släktet rymmer dödligt giftiga arter, och blekhatta former kan förväxlas med dem, bör den inte ätas rå och inte ätas om bestämningen inte är säker.",
+      "confusion": "Den kan förväxlas med den dödligt giftiga Amanita phalloides, som har en grönaktig till blekt olivfärgad hatt, en kjol-lik ring och en knölig bas inuti volvan; mycket bleka hattar av denna art gör den förväxlingen mer sannolik. Amanita caesarea har en klart orange hatt, gula skivor och en gul fot, och den har en ring. Amanita vaginata har en grå hatt och en liknande ringlös fot med en säcklik volva. Amanita muscaria och Amanita pantherina har vita vårtor på hatten och en ring.",
+      "notes": "Fältbestämning bör vila på den rävbruna strimmiga hatten, det fullständiga frånvaron av en ring och den stora vita säcklika volvan.",
+      "names": [
+        "gulbrun kamskivling"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://api.gbif.org/v1/species/7765582/vernacularNames"
+      ],
+      "label": "Brun kamskivling"
+    },
+    "tr": {
+      "description": "Asidik toprakta yapraklı, iğne yapraklı ve karışık ormanların ektomikorizal bir mantarıdır ve toprakta yetişir. Avrupa'nın genelinde bulunur. Şapka kızıl turuncu-kahverengiden kırmızı-kahverengiye kadardır, genellikle örtü kalıntısızdır, küçük bir umbosu ve güçlü çizgili daha soluk bir kenarı vardır. Halka yoktur. Büyük, beyaz, kese biçimli bir volva sap tabanını gevşekçe sarar ve dışta paslı kızıl lekeli olabilir. Soluk şapkalı örnekler ölümcül soluk amanitalarla karıştırılabilir.",
+      "cap": "Şapka 5 ila 8 cm çapındadır. Yumurta biçiminde başlar ve her zaman küçük, kabarık bir umbo ile düzleşene kadar açılır. Yüzey pürüzsüz ve biraz parlaktır, kızıl turuncu-kahverenginden kırmızı-kahverengiye, merkezde daha koyu, kenarda daha soluk bir bantlıdır ve genellikle beyaz örtü kalıntısızdır. Kenarın belirgin tarak benzeri ışınsal çizgileri vardır. Derinin altındaki et beyazdır.",
+      "hymenium": "Lameller beyaz, serbest ve sıktır ve değişken uzunluktadır.",
+      "stipe": "Sap 10 ila 15 cm boyunda ve 1 ila 1,5 cm kalınlığındadır, tepeye doğru incelen, beyaz veya soluk kızıl renkli ve ince liflidir. Halka yoktur. Tabanında büyük, beyaz, zarlı, kese biçimli bir volva soğanlı olmayan bir sapı gevşekçe sarar; volvanın dışı paslı kızıl lekeler gösterebilir.",
+      "flesh": "Et beyaz, ince ve kırılgandır ve kesildiğinde renk değiştirmez. Koku ve tat ayırt edici değildir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar kabaca küresel, pürüzsüz, 9,5 ila 12,5 × 9,7 ila 12,5 µm ve inamiloiddir.",
+      "habitat": "Temmuzdan ekime kadar ektomikorizal bir tür olarak yapraklı, iğne yapraklı ve karışık ormanlarda toprakta tek tek veya küçük gruplar halinde büyür. En sık asidik toprakta bulunur.",
+      "uses": "Yalnızca iyice pişirildikten sonra yenilebilir ve çiğ veya yetersiz pişmiş örnekler zehirlidir. Bu cins ölümcül türler içerdiği ve soluk şapkalı biçimler onlarla karıştırılabildiği için çiğ yenmemeli ve tanı kesin değilse yenmemelidir.",
+      "confusion": "Yeşilimsi ile soluk zeytin rengi bir şapkası, etek benzeri bir halkası ve volvanın içinde soğanlı bir tabanı olan ölümcül Amanita phalloides ile karıştırılabilir; bu türün çok soluk şapkaları o karışıklığı daha olası kılar. Amanita caesarea parlak turuncu bir şapkaya, sarı lamellere ve sarı bir sapa sahiptir ve halkası vardır. Amanita vaginata gri bir şapkaya ve kese biçimli volvalı, halkasız benzer bir sapa sahiptir. Amanita muscaria ve Amanita pantherina şapkada beyaz siğillere ve bir halkaya sahiptir.",
+      "notes": "Arazi tanısı kızıl çizgili şapkaya, halkanın tamamen yokluğuna ve büyük beyaz kese biçimli volvaya dayanmalıdır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Ектомікоризний гриб листяних, хвойних і мішаних лісів на кислому ґрунті, що росте на землі. Трапляється по всій Європі. Шапинка рудувато-жовтогарячо-коричнева до червонувато-коричневої, зазвичай без залишків покривала, з маленьким горбиком і сильно рубчастим світлішим краєм. Кільця немає. Велика біла мішкоподібна вольва вільно охоплює основу ніжки і ззовні може бути іржаво-рудою плямистою. Світлошапинкові екземпляри можна сплутати зі смертельно отруйними блідими мухоморами.",
+      "cap": "Шапинка 5–8 см у діаметрі. Спочатку яйцеподібна, потім розгортається до плоскої, завжди з маленьким піднятим горбиком. Поверхня гладка й трохи блискуча, рудувато-жовтогарячо-коричнева до червонувато-коричневої, в центрі темніша, зі світлішою смугою біля краю, зазвичай без білих залишків покривала. Край має ясні гребінчасті радіальні борозенки. М'якуш під шкіркою білий.",
+      "hymenium": "Пластинки білі, вільні й густі та різної довжини.",
+      "stipe": "Ніжка 10–15 см заввишки і 1–1,5 см завтовшки, звужується до верхівки, біла або злегка рудувата і тонковолокниста. Кільця немає. Біля основи велика, біла, плівчаста, мішкоподібна вольва вільно охоплює ніжку, яка не бульбоподібна; зовні вольва може бути іржаво-рудою плямистою.",
+      "flesh": "М'якуш білий, тонкий і крихкий і при розрізанні не змінює кольору. Запах і смак невиразні.",
+      "sporePrint": "Споровий порошок білий. Спори приблизно кулясті, гладкі, 9,5–12,5 × 9,7–12,5 мкм, і інамілоїдні.",
+      "habitat": "Росте поодинці або невеликими групами на землі в листяних, хвойних і мішаних лісах як ектомікоризний вид з липня по жовтень. Найчастіше трапляється на кислому ґрунті.",
+      "uses": "Їстівний лише після ретельної теплової обробки, а сирі або недостатньо оброблені плодові тіла отруйні. Оскільки цей рід охоплює смертельно отруйні види, а світлошапинкові форми можна з ними сплутати, його не можна їсти сирим і не можна їсти, якщо визначення непевне.",
+      "confusion": "Його можна сплутати зі смертельно отруйною Amanita phalloides, у якої зеленувата до блідо-оливкової шапинка, спідницеподібне кільце і бульбоподібна основа всередині вольви; дуже бліді шапинки цього виду роблять таку плутанину більш імовірною. У Amanita caesarea яскраво-жовтогаряча шапинка, жовті пластинки і жовта ніжка, і є кільце. У Amanita vaginata сіра шапинка і подібна ніжка без кільця з мішкоподібною вольвою. У Amanita muscaria і Amanita pantherina на шапинці білі бородавки і є кільце.",
+      "notes": "Визначення в природі має спиратися на руду рубчасту шапинку, повну відсутність кільця і велику білу мішкоподібну вольву.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BF%D0%BB%D0%B0%D0%B2%D0%BE%D0%BA_%D0%B6%D0%BE%D0%B2%D1%82%D0%BE%E2%80%93%D0%BA%D0%BE%D1%80%D0%B8%D1%87%D0%BD%D0%B5%D0%B2%D0%B8%D0%B9",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "Поплавок жовто–коричневий"
+    },
+    "zh": {
+      "description": "一种生长在酸性土壤上的落叶林、针叶林和混交林的外生菌根真菌，生于地面。分布于整个欧洲。菌盖呈黄褐至红褐色，通常没有菌幕残片，有一个小凸起和强烈有条纹的较淡边缘。没有菌环。一个大型白色囊状菌托松松地包裹菌柄基部，外侧可有锈黄褐色斑点。浅色菌盖的标本可能与致命的浅色鹅膏混淆。",
+      "cap": "菌盖直径5至8厘米。起初卵形，随后展开至平坦，始终带有一个小的隆起凸起。表面光滑并略有光泽，黄褐至红褐色，中央较暗，边缘有较淡的环带，通常没有白色菌幕残片。边缘有明显的梳状放射条纹。表皮之下的菌肉为白色。",
+      "hymenium": "菌褶白色、离生且密集，长度不等。",
+      "stipe": "菌柄高10至15厘米，粗1至1.5厘米，向顶部变细，白色或略带淡黄褐色，并有细纤维。没有菌环。基部有大型、白色、膜质、囊状的菌托，松松地包裹并非球茎状的菌柄；菌托外侧可出现锈黄褐色斑点。",
+      "flesh": "菌肉白色、薄而脆，切开后不变色。气味和味道没有显著特征。",
+      "sporePrint": "孢子印为白色。孢子近球形、光滑，9.5至12.5 × 9.7至12.5微米，非淀粉质。",
+      "habitat": "作为外生菌根种，于七月至十月在落叶林、针叶林和混交林的地面上单生或小群生长。最常出现在酸性土壤上。",
+      "uses": "只有充分煮熟后才可食用，生食或加热不足的标本有毒。因为本属包含致命种类，且浅色菌盖的类型可能与它们混淆，不应生食，在鉴定不确定时也不应食用。",
+      "confusion": "可能与致命的 Amanita phalloides 混淆，后者有带绿至浅橄榄色的菌盖、裙状菌环，以及菌托内的球茎状基部；本种非常浅的菌盖使这种混淆更可能发生。Amanita caesarea 有鲜橙色菌盖、黄色菌褶和黄色菌柄，并且有菌环。Amanita vaginata 有灰色菌盖，以及带囊状菌托的类似无环菌柄。Amanita muscaria 和 Amanita pantherina 的菌盖上有白色疣，并且有菌环。",
+      "notes": "野外鉴定应依据黄褐色有条纹的菌盖、完全没有菌环，以及大型白色囊状菌托。",
+      "names": [
+        "赤褐鹅膏"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q301792",
+        "https://www.wikidata.org/wiki/Special:EntityData/Q301792.json"
+      ],
+      "label": "赤褐鵝膏菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus fulvus",
+      "author": "Schaeff.",
+      "year": 1774,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Amanitopsis fulva",
+      "author": "(Fr.) Henn.",
+      "year": 1901,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Vaginata fulva",
+      "author": "(Fr.) A.H. Sm.",
+      "year": 1949,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 282,
+  "citation": "Observ. mycol. (Havniae) 1: 2 (1815)"
+},
+{
+  "name": "Mycena haematopus",
+  "author": "(Pers.) P. Kumm.",
+  "family": "Mycenaceae",
+  "genus": "Mycena",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Mycenaceae",
+    "Mycena"
+  ],
+  "summary": [
+    "Agaricales",
+    "Mycenaceae",
+    "Mycena"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "red",
+    "brown"
+  ],
+  "capFrom": 1.0,
+  "capTo": 4.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.1,
+  "stipeThickTo": 0.3,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "helmovka krvonohá",
+    "da": "Blødende huesvamp",
+    "de": "Großer Blut-Helmling",
+    "en": "burgundydrop bonnet",
+    "es": "Micena sangrante",
+    "et": "verimütsik",
+    "fa": "کلاه‌پارچه‌ای شرابی",
+    "fi": "hurmehiippo",
+    "fr": "Mycène à pied rouge",
+    "he": "פטרה מדממת",
+    "hu": "Vérző kígyógomba",
+    "ja": "チシオタケ",
+    "ko": "적갈색애주름버섯",
+    "lt": "Raudonsultė šalmabudė",
+    "lv": "Asins sēntiņa",
+    "nl": "grote bloedsteelmycena",
+    "no": "blodhette",
+    "pl": "Grzybówka krwista",
+    "ru": "Мицена кровяноножковая",
+    "sk": "prilbička krvavomliečna",
+    "sl": "krvobetna čeladica",
+    "sv": "blodhätta",
+    "uk": "Міцена кров'яноніжкова",
+    "zh": "紅紫柄小菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Blut-Helmling",
+      "Bluthelmling"
+    ],
+    "en": [
+      "bleeding fairy helmet",
+      "bleeding Mycena",
+      "blood-foot mushroom"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [
+      "פטרה דממנית"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Мицена кровавоножковая"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [
+      "Міцена кривавонога"
+    ],
+    "zh": [
+      "紅汁小菇",
+      "红紫柄小菇",
+      "血红小菇"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=228153",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=228153",
+      "https://www.gbif.org/species/2526942",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/44T88",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://www.first-nature.com/fungi/mycena-haematopus.php",
+      "https://www.mushroomexpert.com/mycena_haematopus.html",
+      "https://en.wikipedia.org/wiki/Mycena_haematopus",
+      "https://www.inaturalist.org/taxa/63460-Mycena-haematopus",
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "de": [
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Blut-Helmling"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "et": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://et.wikipedia.org/wiki/Verim%C3%BCtsik"
+    ],
+    "fa": [
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D9%87%E2%80%8C%D9%BE%D8%A7%D8%B1%DA%86%D9%87%E2%80%8C%D8%A7%DB%8C_%D8%B4%D8%B1%D8%A7%D8%A8%DB%8C"
+    ],
+    "fi": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://fi.wikipedia.org/wiki/Hurmehiippo"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://fr.wikipedia.org/wiki/Myc%C3%A8ne_%C3%A0_pied_rouge"
+    ],
+    "he": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://hu.wikipedia.org/wiki/V%C3%A9rz%C5%91_k%C3%ADgy%C3%B3gomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%B7%E3%82%AA%E3%82%BF%E3%82%B1"
+    ],
+    "ko": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "lt": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://lt.wikipedia.org/wiki/Raudonsult%C4%97_%C5%A1almabud%C4%97"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://nl.wikipedia.org/wiki/Grote_bloedsteelmycena"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "pl": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://pl.wikipedia.org/wiki/Grzyb%C3%B3wka_krwista"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%86%D0%B5%D0%BD%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D1%8F%D0%BD%D0%BE%D0%BD%D0%BE%D0%B6%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F"
+    ],
+    "sk": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://sl.wikipedia.org/wiki/Krvobetna_%C4%8Deladica"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://sv.wikipedia.org/wiki/Blodh%C3%A4tta"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%86%D0%B5%D0%BD%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%27%D1%8F%D0%BD%D0%BE%D0%BD%D1%96%D0%B6%D0%BA%D0%BE%D0%B2%D0%B0"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/2526942/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1516674",
+      "https://zh.wikipedia.org/wiki/%E7%B4%85%E7%B4%AB%E6%9F%84%E5%B0%8F%E8%8F%87"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_1.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/439674674/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_2.webp",
+      "author": "Oriol Sastre",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/237642774/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_3.webp",
+      "author": "Alan Rockefeller",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/251787742/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_4.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/440879353/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_5.webp",
+      "author": "Alan Rockefeller",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/251787747/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate generated via Gemini image-generator using the mushroom-plate-prompt skill on ingest/data/background.webp in the style of Giacomo Bresadola's Iconographia Mycologica (portrait 2:3, source 848x1264 RGB JPEG, SHA-256 fbef6b88f50ce20bc4494dedba97e975b2084e52101269166b2ac46ae34c047f). Shows a fused cluster of three mature fruit bodies on moss-flecked decaying hardwood with scalloped margins, striate pinkish-brown to reddish-brown caps, coarse whitish basal hairs, and a dark burgundy-red latex droplet from a broken stem; a powdery young specimen; an underside gill view; and a vertical longitudinal section with blood-red latex at the cut base. No labels, title, Latin name, caption, figure letters, or numbers; only a small discreet handwritten Gemini signature in the bottom-right corner."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_1.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/439674674/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_2.webp",
+      "author": "Oriol Sastre",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237642774/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_3.webp",
+      "author": "Alan Rockefeller",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251787742/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_4.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/440879353/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_haematopus/Mycena_haematopus_5.webp",
+      "author": "Alan Rockefeller",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/251787747/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر رمّي صغير ينمو في عناقيد على الجذوع المتحللة والجذامير والأغصان المتساقطة للأشجار متساقطة الأوراق، ولا سيما الزان والبلوط، ونادراً ما يظهر على المخروطيات. وهو شائع وواسع الانتشار في بريطانيا وأيرلندا وأوروبا القارية وأمريكا الشمالية، كما سُجِّل أيضاً في آسيا، بما في ذلك اليابان، وفي فنزويلا.",
+      "cap": "يبلغ قطر القبعة ١–٤ سم، وتكون بيضوية إلى مخروطية في صغرها، ثم تنبسط إلى شكل جرسي عريض أو شبه محدب مع نتوء مركزي خفيف. تكون في البداية جافة ومغطاة بمسحوق أبيض ناعم، ثم سرعان ما تصبح ملساء ورطبة ومخططة بشكل شبه شفاف حتى المركز تقريباً. يتراوح لونها بين البني الوردي والبني المحمر الداكن أو النبيذي، ويبهت إلى الوردي الرمادي نحو الحافة الباهتة المفصصة بوضوح والمسننة بدقة.",
+      "hymenium": "الصفائح متصلة بالساق أو ضيقة الاتصال، ومتقاربة إلى شبه متباعدة، إذ يصل ٢٠–٣٠ صفيحة كاملة الطول إلى الساق تتخللها صفيحات أقصر في طبقتين أو ثلاث طبقات. وهي بيضاء مائلة إلى الوردي الرمادي الباهت أو النبيذي، وغالباً ما تظهر عليها بقع بنية محمرة وأحياناً حواف بنية محمرة أغمق. البازيدات رباعية الأبواغ؛ والكيلوسيستيدات وفيرة، مغزلية الشكل ذات قمم مستطيلة شبه حادة، قياسها ٣٣–٦٠ × ٩–١٢ ميكرومتر (وأحياناً حتى طول ٨٠ ميكرومتر)، والبلوروسيستيدات مماثلة عند وجودها.",
+      "stipe": "يبلغ طول الساق ٤–٨ سم وسماكتها ٠٫١–٠٫٣ سم، وهي متساوية السماكة، مجوفة، هشة، وخالية من الحلقة. لونها بني وردي إلى بني محمر داكن أو أرجواني، ويكون جزؤها العلوي مغطى بكثافة بمسحوق قرفي باهت في صغرها قبل أن يتآكل ويصبح أملس، بينما تكسو القاعدة الملتحمة شعيرات بيضاء خشنة. وعند كسرها أو قطعها، لا سيما قرب القاعدة، تفرز بسهولة عصارة لبنية حمراء دموية داكنة إلى حمراء أرجوانية.",
+      "flesh": "اللحم رقيق جداً وهش، باهت إلى وردي نبيذي، ينزّ عصارة لبنية حمراء دموية داكنة إلى حمراء أرجوانية كلما قُطع أو خُدش. ليست له رائحة مميزة، وطعمه خفيف إلى مرّ قليلاً.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ إهليلجية عريضة، ملساء، وضعيفة إلى متوسطة الأميلويدية، قياسها ٨–١١ × ٥–٧ ميكرومتر.",
+      "habitat": "فطر رمّي محلل للخشب، يثمر في عناقيد كثيفة ملتحمة أو مجموعات صغيرة على الجذوع المتحللة بشدة والمنزوعة اللحاء والجذامير والأغصان المتساقطة للأشجار الصلبة متساقطة الأوراق — خاصة الزان والبلوط — ونادراً ما ينمو على خشب المخروطيات أو الأجزاء المصابة من الأشجار الحية. وبصفته مستعمراً متأخراً للخشب الميت الرطب والمظلل، يثمر أساساً من يونيو إلى نوفمبر في المناطق المعتدلة، ومن الربيع حتى الخريف أو طوال الشتاء في المناخات الأكثر اعتدالاً.",
+      "uses": "غير صالح للأكل ولا قيمة طهوية له. وعلى الرغم من إدراجه أحياناً كفطر صالح للأكل رديء الجودة، فإن لحمه رقيق للغاية وعديم القوام، وغالباً ما يُتجنب استهلاكه بسبب السمية المحتملة للأنواع القريبة منه.",
+      "confusion": "يفرز Mycena sanguinolenta أيضاً عصارة لبنية محمرة، لكنه أصغر بكثير (قطر القبعة ٠٫٣–١ سم)، وينمو متفرقاً على فرش الأوراق والطحالب وإبر المخروطيات بدلاً من عناقيد على الخشب الصلب المتحلل، ويفتقر إلى حافة قبعة مفصصة، كما أن حواف صفائحه داكنة بنية محمرة دائماً. ويكوّن Mycena inclinata عناقيد مماثلة على الخشب الصلب وله حافة قبعة مسننة، لكن الجزء السفلي من ساقه مصفر إلى بني عنبري ولا يفرز عصارة حمراء. أما Mycena polygramma فيتميز بساقه المخددة طولياً وانعدام العصارة اللبنية، بينما يفتقر Mycena arcangeliana إلى العصارة اللبنية وله رائحة شبيهة باليود.",
+      "notes": "يتميز كل من الغزل الفطري والأجسام الثمرية بتألق حيوي ضعيف، غير أن الوهج خافت جداً بالنسبة للعين البشرية المتأقلمة مع الظلام ولا يمكن رصده إلا بالتعريض الفوتوغرافي الطويل. وتحتوي العصارة الحمراء الداكنة على أصباغ قلويدية فريدة من فئة البيرولوكينولين — أبرزها الهيماتوبودين B الحساس للضوء وناتج تحلله الهيماتوبودين، إلى جانب الميسيناروبينات D وE وF — التي تُظهر نشاطاً مضاداً للفطريات ومضاداً للميكروبات في الدراسات المخبرية. وقد تتطفل على الأجسام الثمرية أحياناً فطريات العفن الدبوسي Spinellus fusiger التي تغطي القبعات بهالة كثيفة من شعيرات ذات رؤوس داكنة.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Дребна сапротрофна гъба, растяща на кичури върху разлагащи се стволове, пънове и паднали клони на широколистни дървета, особено бук и дъб, и само рядко върху иглолистни. Обичайна и широко разпространена във Великобритания, Ирландия, континентална Европа и Северна Америка; установена е също в Азия, включително Япония, и във Венецуела.",
+      "cap": "С диаметър 1–4 см, млада яйцевидна до конична, по-късно се разтваря до широко звънчевидна или почти изпъкнала с малка централна гърбица. Първоначално суха и посипана с фин белезникав прашец, скоро става гладка, влажна и прозиращо набраздена почти до центъра. Оцветяването е розово-кафяво до наситено червено-кафяво или винено, избледняващо до сиво-розово към бледия, характерно вълнообразно нарязан и фино назъбен ръб.",
+      "hymenium": "Ламелите са прираснали до тясно прираснали и гъсти до умерено редки, като 20–30 пълни ламели достигат пънчето, редуващи се с по-къси ламелули в два или три реда. Те са белезникави до бледо сиво-розови или винени, често с червено-кафяви петна и понякога с по-тъмни червено-кафяви ръбове. Базидиите са четириспорови; хейлоцистидите са многобройни, вретеновидни с удължени заострени върхове, с размери 33–60 × 9–12 мкм (понякога до 80 мкм дълги), а плевроцистидите, когато присъстват, са сходни.",
+      "stipe": "С височина 4–8 см и дебелина 0,1–0,3 см, цилиндрична, куха, крехка и без пръстенче. Розово-кафява до тъмно червено-кафява или пурпурна, в горната част млада гъсто посипана с бледо канелен прашец, преди да стане гладка, докато срасналата основа е покрита с груби белезникави власинки. При счупване или срязване, особено близо до основата, лесно отделя тъмно кървавочервен до пурпурночервен млечен сок.",
+      "flesh": "Много тънко и крехко месо, бледо до виненорозово, отделящо тъмно кървавочервен до пурпурночервен млечен сок при всяко срязване или нараняване. Няма характерен мирис, а вкусът е мек до леко горчив.",
+      "sporePrint": "Споровият прашец е бял. Спорите са широко елипсовидни, гладки и слабо до умерено амилоидни, с размери 8–11 × 5–7 мкм.",
+      "habitat": "Сапротрофен и дърворазрушаващ вид, плододаващ на гъсти сраснали кичури или малки групи върху силно разложени, обелени от кората стволове, пънове и паднали клони на широколистни дървета — особено бук и дъб — и само рядко върху иглолистна дървесина или болни части на живи дървета. Като късен колонизатор на влажна, сенчеста мъртва дървесина, плододава главно от юни до ноември в умерените области и от пролетта до есента или през зимата при по-мек климат.",
+      "uses": "Неядлива и без кулинарна стойност. Макар понякога да се посочва като ядлива с ниско качество, месото ѝ е изключително тънко и незначително, а консумацията обикновено се избягва заради потенциалната токсичност на сродни видове.",
+      "confusion": "Mycena sanguinolenta също отделя червеникав млечен сок, но е много по-дребна (гугла 0,3–1 см в диаметър), расте разпръснато върху листна постилка, мъх и иглички вместо на кичури върху разлагаща се широколистна дървесина, няма вълнообразно назъбен ръб на гуглата и винаги има тъмно кафяво-червени ръбове на ламелите. Mycena inclinata образува сходни кичури върху широколистна дървесина и има назъбен ръб на гуглата, но има жълтеникава до кехлибаренокафява долна част на пънчето и не отделя червен млечен сок. Mycena polygramma се различава по надлъжно набразденото си пънче и липсата на млечен сок, докато Mycena arcangeliana няма млечен сок и има мирис на йод.",
+      "notes": "Както мицелът, така и плодните тела са слабо биолуминесцентни, но сиянието е твърде слабо за адаптираното към тъмнина човешко око и може да се улови само при дълга фотографска експозиция. Тъмночервеният млечен сок съдържа уникални пиролохинолинови алкалоидни пигменти — главно светлочувствителния хематоподин B и продукта от разпада му хематоподин, заедно с миценарубините D, E и F, — които проявяват противогъбична и антимикробна активност в лабораторни изследвания. Плодните тела понякога се паразитират от плесенната гъба Spinellus fusiger, която покрива гуглите с гъст ореол от власинки с тъмни връхчета.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Drobná, trsnatě rostoucí saprotrofní houba, která se vyskytuje na tlejících kmenech, pařezech a spadaných větvích listnatých stromů, zejména buků a dubů, a jen vzácně na jehličnanech. Je běžná a široce rozšířená v Británii, Irsku, kontinentální Evropě a Severní Americe; zaznamenána byla také v Asii, včetně Japonska, a ve Venezuele.",
+      "cap": "Měří 1–4 cm v průměru, v mládí je vejčitý až kuželovitý, později se rozprostírá do široce zvoncovitého až téměř vyklenutého tvaru s nevýrazným středovým hrbolkem. Zpočátku je suchý a poprášený jemným bělavým práškem, brzy však olysává, je vlhký a prosvítavě rýhovaný téměř až ke středu. Zbarvení je růžovohnědé až tmavě červenohnědé nebo vínové, směrem k bledému, výrazně vroubkovanému a jemně zoubkovanému okraji bledne do šedorůžova.",
+      "hymenium": "Lupeny jsou připojené až úzce připojené a husté až středně řídké, s 20–30 celými lupeny dosahujícími ke třeni, mezi nimiž jsou ve dvou až třech řadách kratší lupénky. Jsou bělavé až bledě šedorůžové nebo vínové, často s červenohnědými skvrnami a občas s tmavším červenohnědým ostřím. Bazidie jsou čtyřvýtrusé; cheilocystidy jsou hojné, vřetenovité s protaženými zašpičatělými vrcholy, měří 33–60 × 9–12 µm (ojediněle až 80 µm na délku), a pleurocystidy jsou jim podobné, pokud jsou přítomny.",
+      "stipe": "Měří 4–8 cm na výšku a 0,1–0,3 cm v tloušťce, je válcovitý, dutý, křehký a bez prstenu. Zbarvený je růžovohnědě až tmavě červenohnědě nebo purpurově; horní část je v mládí hustě poprášená světle skořicovým práškem a později olysává, zatímco srostlá báze je pokrytá hrubými bělavými chloupky. Při zlomení nebo poranění, zejména u báze, ochotně roní tmavě krvavě červené až purpurově červené mléko.",
+      "flesh": "Velmi tenká a křehká, bledá až vínově růžová, při každém rozkrojení nebo pohmoždění roní tmavě krvavě červené až purpurově červené mléko. Nemá výrazný pach a chuť je mírná až slabě nahořklá.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou široce elipsoidní, hladké a slabě až středně amyloidní, měří 8–11 × 5–7 µm.",
+      "habitat": "Saprotrofní a dřevokazná houba, která plodí v hustých srostlých trsech nebo malých skupinách na silně zetlelých, odkorněných kmenech, pařezech a spadaných větvích listnatých dřevin — zejména buků a dubů — a jen vzácně na dřevě jehličnanů nebo na nemocných částech živých stromů. Jako pozdní kolonizátor vlhkého, zastíněného mrtvého dřeva plodí v mírném pásmu především od června do listopadu a v teplejších oblastech od jara do podzimu nebo i přes zimu.",
+      "uses": "Nejedlá a bez kulinářské hodnoty. Ačkoli bývá občas uváděna jako jedlá podřadné kvality, její dužnina je mimořádně tenká a nevydatná a ke konzumaci se obecně nedoporučuje vzhledem k možné toxicitě příbuzných druhů.",
+      "confusion": "Mycena sanguinolenta rovněž roní načervenalé mléko, je však mnohem drobnější (klobouk 0,3–1 cm v průměru), roste roztroušeně na listovém opadu, mechu a jehličí spíše než v trsech na tlejícím listnatém dřevě, postrádá vroubkovaný okraj klobouku a má trvale tmavě hnědočervené ostří lupenů. Mycena inclinata tvoří podobné trsy na listnatém dřevě a má zoubkovaný okraj klobouku, ale spodní část třeně má nažloutlou až jantarově hnědou a neroní červené mléko. Mycena polygramma se odlišuje podélně rýhovaným třeněm a absencí mléka, zatímco Mycena arcangeliana mléko neroní a páchne po jodu.",
+      "notes": "Podhoubí i plodnice jsou slabě bioluminiscenční, avšak světélkování je pro lidské oko přivyklé tmě příliš slabé a lze jej zachytit pouze dlouhou fotografickou expozicí. Tmavě červené mléko obsahuje jedinečná pyrrolochinolinová alkaloidní barviva — především na světlo citlivý hematopodin B a jeho rozkladný produkt hematopodin spolu s mycenarubiny D, E a F — která v laboratorních studiích vykazují protiplísňovou a antimikrobiální aktivitu. Plodnice bývají příležitostně parazitovány plísní Spinellus fusiger, která pokrývá klobouky hustým závojem vláken s tmavými hlavičkami.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674"
+      ],
+      "label": "helmovka krvonohá"
+    },
+    "da": {
+      "description": "En lille, knippevis voksende saprotrof svamp, der vokser på rådnende stammer, stubbe og nedfaldne grene af løvtræer, især bøg og eg, og kun sjældent på nåletræ. Den er almindelig og vidt udbredt i Storbritannien, Irland, på det europæiske fastland og i Nordamerika, og er desuden registreret i Asien, herunder Japan, samt i Venezuela.",
+      "cap": "Hatten er 1–4 cm bred, ægformet til kegleformet som ung og breder sig senere ud til bredt klokkeformet eller næsten hvælvet med en svag midterpukkel. I starten er den tør og pudret med et fint hvidligt støv, men bliver hurtigt glat, fugtig og gennemskinneligt stribet næsten helt ind til midten. Farven er rosabrun til dybt rødbrun eller vinrød og blegner til grårosa mod den lyse, karakteristisk bølgede og fint tandede hatrand.",
+      "hymenium": "Lamellerne er tilvoksede til udrandede og tætte til ret fjerne, med 20–30 gennemgående lameller, der når stokken, vekslende med kortere smålameller i to eller tre rækker. De er hvidlige til blegt grårosa eller vinrøde, får ofte rødbrune pletter og af og til mørkere rødbrune ægge. Basidierne er firesporede; cheilocystider er talrige, tenformede med forlængede, tilspidsede spidser og måler 33–60 × 9–12 µm (lejlighedsvis op til 80 µm lange), og pleurocystider ligner dem, når de forekommer.",
+      "stipe": "Stokken er 4–8 cm høj og 0,1–0,3 cm tyk, cylindrisk, hul, skør og uden ring. Den er rosabrun til mørkt rødbrun eller purpurfarvet; den øverste del er tæt pudret med blegt kanelbrunt støv som ung, før den slides glat, mens den sammenvoksede basis er beklædt med grove hvidlige hår. Når den knækkes eller skæres, især nær basis, udskiller den rigeligt mørkt blodrød til purpurrød mælkesaft.",
+      "flesh": "Meget tyndt og skørt, blegt til vinrosa, og udsondrer mørkt blodrød til purpurrød mælkesaft ved enhver skæring eller beskadigelse. Det har ingen udpræget lugt og en mild til svagt bitter smag.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er bredt ellipsoidiske, glatte og svagt til moderat amyloide og måler 8–11 × 5–7 µm.",
+      "habitat": "Saprotrof og trænedbrydende, idet den danner frugtlegemer i tætte, sammenvoksede knipper eller små grupper på stærkt rådnende, barkløse stammer, stubbe og nedfaldne grene af løvtræer — især bøg og eg — og kun sjældent på nåletræ eller syge dele af levende træer. Som en sen kolonisator af fugtigt, skyggefuldt dødt ved danner den hovedsageligt frugtlegemer fra juni til november i tempererede egne, og fra forår gennem efterår eller hen over vinteren i mildere klimaer.",
+      "uses": "Uspiselig og uden kulinarisk værdi. Selvom den af og til angives som spiselig af ringe kvalitet, er kødet ekstremt tyndt og uanseligt, og indtagelse frarådes generelt på grund af den mulige giftighed hos nærtstående arter.",
+      "confusion": "Mycena sanguinolenta udskiller ligeledes rødlig mælkesaft, men er meget mindre (hat 0,3–1 cm bred), vokser spredt på løvfald, mos og nåle frem for i knipper på rådnende løvtræ, mangler en bølget hatrand og har konsekvent mørkt brunrøde lamelægge. Mycena inclinata danner lignende knipper på løvtræ med tandet hatrand, men har en gullig til ravbrun nedre stokdel og ingen rød mælkesaft. Mycena polygramma adskiller sig ved sin længdefurede stok og manglende mælkesaft, mens Mycena arcangeliana mangler mælkesaft og har en jodagtig lugt.",
+      "notes": "Både myceliet og frugtlegemerne er svagt bioluminescerende, selvom gløden er for svag til det mørketilvænnede menneskelige øje og kun kan påvises ved lange fotografiske eksponeringer. Den mørkerøde mælkesaft indeholder unikke pyrrolokinolinalkaloid-pigmenter — især det lysfølsomme hæmatopodin B og dets nedbrydningsprodukt hæmatopodin sammen med mycenarubinerne D, E og F — som udviser svampedræbende og antimikrobiel aktivitet i laboratoriestudier. Frugtlegemerne parasiteres lejlighedsvis af skimmelsvampen Spinellus fusiger, som dækker hattene med en tæt glorie af mørkspidsede hår.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "Blødende huesvamp"
+    },
+    "de": {
+      "description": "Ein kleiner, büschelig wachsender saprotropher Pilz, der auf morschen Stämmen, Stümpfen und herabgefallenen Ästen von Laubbäumen – insbesondere Buche und Eiche – und nur selten auf Nadelholz wächst. Er ist in Großbritannien, Irland, auf dem europäischen Festland und in Nordamerika häufig und weit verbreitet und wurde außerdem in Asien, einschließlich Japan, sowie in Venezuela nachgewiesen.",
+      "cap": "Der Hut hat einen Durchmesser von 1–4 cm, ist jung eiförmig bis kegelig und breitet sich später breit glockig bis fast gewölbt mit einem leichten zentralen Buckel aus. Anfangs trocken und fein weißlich bereift, wird er bald glatt, feucht und fast bis zur Mitte durchscheinend gerieft. Die Farbe ist rosabraun bis tief rotbraun oder weinrötlich und blasst zum hellen, charakteristisch gekerbten und fein gezähnten Rand hin graurosa aus.",
+      "hymenium": "Die Lamellen sind angewachsen bis schmal angewachsen und stehen mäßig dicht bis ziemlich entfernt; 20–30 durchgehende Lamellen erreichen den Stiel, dazwischen stehen kürzere Zwischenlamellen in zwei oder drei Längen. Sie sind weißlich bis blass graurosa oder weinrötlich, bekommen oft rotbraune Flecken und gelegentlich dunklere rotbraune Schneiden. Die Basidien sind viersporig; die Cheilozystiden sind zahlreich, spindelförmig mit verlängerten, zugespitzten Enden, 33–60 × 9–12 µm groß (gelegentlich bis 80 µm lang), und die Pleurozystiden sind, sofern vorhanden, ähnlich geformt.",
+      "stipe": "Der Stiel wird 4–8 cm hoch und 0,1–0,3 cm dick, ist gleichmäßig dick, hohl, zerbrechlich und ringlos. Er ist rosabraun bis dunkel rotbraun oder purpurn gefärbt, im oberen Teil jung dicht mit blass zimtfarbenem Pulver bereift, später verkahlend, während die verwachsene Basis mit groben weißlichen Haaren besetzt ist. Beim Brechen oder Anschneiden, besonders nahe der Basis, tritt reichlich dunkel blutrote bis purpurrote Milch aus.",
+      "flesh": "Sehr dünn und zerbrechlich, blass bis weinrosa, und sondert bei jeder Verletzung oder beim Anschneiden dunkel blutrote bis purpurrote Milch ab. Es hat keinen auffälligen Geruch und einen milden bis leicht bitteren Geschmack.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind breit ellipsoid, glatt und schwach bis mäßig amyloid, 8–11 × 5–7 µm groß.",
+      "habitat": "Saprotroph und holzzersetzend; die Fruchtkörper erscheinen in dichten, an der Basis verwachsenen Büscheln oder kleinen Gruppen auf stark morschen, entrindeten Stämmen, Stümpfen und herabgefallenen Ästen von Laubbäumen – vor allem Buche und Eiche – sowie nur selten an Nadelholz oder kranken Stellen lebender Bäume. Als Spätbesiedler von feuchtem, schattigem Totholz fruktifiziert die Art in gemäßigten Regionen hauptsächlich von Juni bis November, in milderen Klimazonen vom Frühjahr bis in den Herbst oder auch über den Winter.",
+      "uses": "Ungenießbar und ohne kulinarischen Wert. Obwohl gelegentlich als essbar von geringer Qualität angegeben, ist das Fleisch äußerst dünn und unergiebig, und wegen der möglichen Giftigkeit verwandter Arten wird vom Verzehr generell abgeraten.",
+      "confusion": "Mycena sanguinolenta sondert ebenfalls rötliche Milch ab, ist aber deutlich kleiner (Hut 0,3–1 cm breit), wächst zerstreut auf Laubstreu, Moos und Koniferennadeln statt büschelig an morschem Laubholz, besitzt keinen gekerbten Hutrand und hat durchweg dunkel braunrote Lamellenschneiden. Mycena inclinata bildet ähnliche Büschel an Laubholz mit gezähntem Hutrand, hat jedoch eine gelbliche bis bernsteinbraune Stielbasis und keine rote Milch. Mycena polygramma unterscheidet sich durch den längsgerillten Stiel und das Fehlen von Milch, während Mycena arcangeliana ebenfalls keine Milch führt und einen jodartigen Geruch besitzt.",
+      "notes": "Sowohl das Myzel als auch die Fruchtkörper sind schwach biolumineszent, wobei das Leuchten für das dunkeladaptierte menschliche Auge zu schwach ist und nur bei Langzeitbelichtungen fotografisch nachweisbar ist. Die dunkelrote Milch enthält einzigartige Pyrrolochinolin-Alkaloid-Pigmente – vor allem das lichtempfindliche Haematopodin B und sein Abbauprodukt Haematopodin sowie die Mycenarubine D, E und F –, die in Laborstudien antimykotische und antimikrobielle Wirkung zeigen. Die Fruchtkörper werden gelegentlich von dem Schimmelpilz Spinellus fusiger parasitiert, der die Hüte mit einem dichten Kranz dunkelspitziger Haare überzieht.",
+      "names": [
+        "Blut-Helmling",
+        "Bluthelmling"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Blut-Helmling"
+      ],
+      "label": "Großer Blut-Helmling"
+    },
+    "en": {
+      "description": "A small, clustered saprotrophic mushroom that grows on decaying logs, stumps, and fallen branches of deciduous trees, especially beech and oak, and only rarely on conifers. Common and widespread across Britain, Ireland, mainland Europe, and North America, it has also been recorded in Asia, including Japan, and in Venezuela.",
+      "cap": "Measures 1–4 cm across, ovoid to conical when young, expanding to broadly bell-shaped or nearly convex with a slight central umbo. Initially dry and dusted with a fine whitish powder, it soon becomes smooth, moist, and translucent-striate almost to the centre. The colour is pinkish-brown to deep reddish-brown or vinaceous, fading to greyish-pink toward the pale, distinctively scalloped and finely toothed margin.",
+      "hymenium": "The gills are adnate to adnexed and close to subdistant, with 20–30 full-length gills reaching the stem interspersed with shorter lamellulae in two or three tiers. They are whitish to pale greyish-pink or vinaceous, often developing reddish-brown stains and occasionally darker reddish-brown edges. Basidia are four-spored; cheilocystidia are abundant, fusiform with elongated subacute apices, measuring 33–60 × 9–12 µm (occasionally to 80 µm long), and pleurocystidia are similar when present.",
+      "stipe": "Measures 4–8 cm tall and 0.1–0.3 cm thick, equal, hollow, fragile, and without a ring. Pinkish-brown to dark reddish-brown or purplish, the upper portion is densely dusted with pale cinnamon powder when young before wearing smooth, while the fused base is clad in coarse whitish hairs. When broken or cut, especially near the base, it readily exudes dark blood-red to purplish-red latex.",
+      "flesh": "Very thin and fragile, pale to vinaceous-pink, oozing dark blood-red to purplish-red latex whenever cut or bruised. It has no distinctive odour and a mild to slightly bitter taste.",
+      "sporePrint": "The spore print is white. Spores are broadly ellipsoidal, smooth, and weakly to moderately amyloid, measuring 8–11 × 5–7 µm.",
+      "habitat": "Saprotrophic and wood-decaying, fruiting in dense fused clusters or small groups on well-decayed, barkless logs, stumps, and fallen branches of deciduous hardwoods—especially beech and oak—and only rarely on conifer wood or diseased parts of living trees. As a late coloniser of moist, shaded deadwood, it fruits mainly from June to November in temperate regions, and from spring through autumn or over winter in milder climates.",
+      "uses": "Inedible and of no culinary value. Although occasionally listed as edible of poor quality, its flesh is extremely thin and insubstantial, and consumption is generally avoided because of the potential toxicity of related species.",
+      "confusion": "Mycena sanguinolenta also bleeds reddish latex, but is much smaller (cap 0.3–1 cm across), grows scattered on leaf litter, moss, and conifer needles rather than in clusters on decaying hardwood, lacks a scalloped cap margin, and has consistently dark brownish-red gill edges. Mycena inclinata forms similar hardwood clusters with a toothed cap margin, but has a yellowish to amber-brown lower stem and no red latex. Mycena polygramma is separated by its longitudinally grooved stem and lack of latex, while Mycena arcangeliana lacks latex and has an iodine-like odour.",
+      "notes": "Both the mycelium and the fruit bodies are weakly bioluminescent, though the glow is too faint for the dark-adapted human eye and is detectable only with long photographic exposures. The dark red latex contains unique pyrroloquinoline alkaloid pigments—chiefly the light-sensitive haematopodin B and its breakdown product haematopodin, together with mycenarubins D, E, and F—that show antifungal and antimicrobial activity in laboratory studies. Fruit bodies are occasionally parasitised by the pin mould Spinellus fusiger, which covers the caps in a dense halo of dark-tipped hairs.",
+      "names": [
+        "bleeding fairy helmet",
+        "bleeding Mycena",
+        "blood-foot mushroom"
+      ],
+      "sourceUrls": [
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=228153",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=228153",
+        "https://www.gbif.org/species/2526942",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/44T88",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://www.first-nature.com/fungi/mycena-haematopus.php",
+        "https://www.mushroomexpert.com/mycena_haematopus.html",
+        "https://en.wikipedia.org/wiki/Mycena_haematopus",
+        "https://www.inaturalist.org/taxa/63460-Mycena-haematopus",
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "burgundydrop bonnet"
+    },
+    "es": {
+      "description": "Pequeña seta saprótrofa y cespitosa que crece sobre troncos en descomposición, tocones y ramas caídas de frondosas, especialmente haya y roble, y solo rara vez sobre coníferas. Común y ampliamente distribuida en Gran Bretaña, Irlanda, Europa continental y Norteamérica, también se ha citado en Asia, incluido Japón, y en Venezuela.",
+      "cap": "Mide 1–4 cm de diámetro, de ovoide a cónico de joven, extendiéndose luego a anchamente acampanado o casi convexo con un ligero mamelón central. Inicialmente seco y cubierto por un fino polvillo blanquecino, pronto se vuelve liso, húmedo y estriado por transparencia casi hasta el centro. Es de color pardo rosáceo a pardo rojizo oscuro o vináceo, aclarándose a rosa grisáceo hacia el margen pálido, característicamente festoneado y finamente dentado.",
+      "hymenium": "Las láminas son adnatas a adnexas y apretadas a algo espaciadas, con 20–30 láminas completas que alcanzan el pie, intercaladas con lamélulas más cortas en dos o tres órdenes. Son blanquecinas a rosa grisáceo pálido o vináceas, a menudo con manchas pardo rojizas y en ocasiones con la arista pardo rojiza más oscura. Los basidios son tetraspóricos; los queilocistidios son abundantes, fusiformes con ápices alargados subagudos, de 33–60 × 9–12 µm (ocasionalmente hasta 80 µm de largo), y los pleurocistidios, cuando están presentes, son similares.",
+      "stipe": "Mide 4–8 cm de altura y 0,1–0,3 cm de grosor, cilíndrico, hueco, frágil y sin anillo. De color pardo rosáceo a pardo rojizo oscuro o purpúreo, la parte superior está densamente cubierta de un polvillo canela pálido cuando es joven antes de volverse lisa, mientras que la base soldada está revestida de pelos blanquecinos gruesos. Al romperse o cortarse, sobre todo cerca de la base, exuda fácilmente un látex rojo sangre oscuro a rojo purpúreo.",
+      "flesh": "Muy fina y frágil, pálida a rosa vináceo, que exuda un látex rojo sangre oscuro a rojo purpúreo siempre que se corta o se magulla. Carece de olor característico y tiene un sabor suave a ligeramente amargo.",
+      "sporePrint": "La esporada es blanca. Las esporas son anchamente elipsoidales, lisas y de débil a moderadamente amiloides, de 8–11 × 5–7 µm.",
+      "habitat": "Saprótrofa y lignícola, fructifica en racimos densos soldados por la base o en pequeños grupos sobre troncos descortezados muy descompuestos, tocones y ramas caídas de frondosas —especialmente haya y roble— y solo raramente sobre madera de coníferas o partes enfermas de árboles vivos. Como colonizadora tardía de madera muerta húmeda y sombría, fructifica principalmente de junio a noviembre en regiones templadas, y de primavera a otoño o durante el invierno en climas más suaves.",
+      "uses": "No comestible y sin valor culinario. Aunque ocasionalmente se cita como comestible de baja calidad, su carne es sumamente fina e insustancial, y por lo general se evita su consumo debido a la posible toxicidad de especies emparentadas.",
+      "confusion": "Mycena sanguinolenta también exuda un látex rojizo, pero es mucho más pequeña (sombrero de 0,3–1 cm de diámetro), crece dispersa sobre hojarasca, musgo y acículas de coníferas en lugar de en racimos sobre madera de frondosas en descomposición, carece de margen festoneado y presenta la arista de las láminas constantemente pardo rojiza oscura. Mycena inclinata forma racimos similares sobre frondosas con el margen del sombrero dentado, pero tiene la parte inferior del pie amarillenta a pardo ambarina y carece de látex rojo. Mycena polygramma se diferencia por su pie estriado longitudinalmente y la ausencia de látex, mientras que Mycena arcangeliana no tiene látex y desprende un olor a yodo.",
+      "notes": "Tanto el micelio como los cuerpos fructíferos son débilmente bioluminiscentes, aunque el resplandor es demasiado tenue para el ojo humano adaptado a la oscuridad y solo se detecta mediante largas exposiciones fotográficas. El látex rojo oscuro contiene pigmentos alcaloides pirroloquinolínicos singulares —principalmente la hematopodina B, sensible a la luz, y su producto de degradación la hematopodina, junto con las micenarrubinas D, E y F— que muestran actividad antifúngica y antimicrobiana en estudios de laboratorio. Los cuerpos fructíferos son parasitados ocasionalmente por el moho Spinellus fusiger, que cubre los sombreros con un denso halo de filamentos de punta oscura.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "Micena sangrante"
+    },
+    "et": {
+      "description": "Väike, kimpudena kasvav saprotroofne seen, mis kasvab lehtpuude — eriti pöögi ja tamme — kõdunevatel tüvedel, kändudel ja mahalangenud okstel ning vaid harva okaspuudel. Liik on sage ja laialt levinud Suurbritannias, Iirimaal, Mandri-Euroopas ja Põhja-Ameerikas ning seda on leitud ka Aasiast, sealhulgas Jaapanist, ja Venezuelast.",
+      "cap": "Kübar on 1–4 cm läbimõõduga, noorena munajas kuni kooniline, hiljem laieneb laialt kellukjaks või peaaegu kumeraks, kerge keskse kühmuga. Algul kuiv ja peene valkja kirmega kaetud pind muutub peagi siledaks, niiskeks ja peaaegu keskmeni läbikumavalt triibuliseks. Värvus on roosakaspruunist sügavpunakaspruuni või veinipunaseni, pleekides heleda, iseloomulikult täkilise ja peenehambulise serva poole hallikasroosaks.",
+      "hymenium": "Eoslehed on jalale külge kasvanud või kitsalt liitunud ja tihedad kuni mõõdukalt hõredad; jalani ulatub 20–30 täispikka eoslehte, mille vahel paiknevad lühemad vahe-eoslehed kahes või kolmes järgus. Need on valkjad kuni kahvatuhallikasroosad või veinipunased, saades sageli punakaspruune laike ja mõnikord tumedama punakaspruuni serva. Basiidiumid on neljaeoselised; heilotsüstiidid on arvukad, käävjad ja pikenenud teravnevate tippudega, mõõtmetega 33–60 × 9–12 µm (harva kuni 80 µm pikad), ning pleurotsüstiidid on esinemisel sarnased.",
+      "stipe": "Jalg on 4–8 cm kõrge ja 0,1–0,3 cm jäme, ühtlase jämedusega, õõnes, habras ja ilma rõngata. See on roosakaspruun kuni tumepunakaspruun või purpurne; ülaosa on noorena tihedalt kaetud kahvatukaneelika pulbriga, enne kui see siledaks kulub, samas kui kokkukasvanud jala alus on kaetud jämedate valkjate karvadega. Murdmisel või lõikamisel, eriti aluse lähedalt, eritub sellest rikkalikult tumeverepunast kuni purpurpunast piimmahla.",
+      "flesh": "Väga õhuke ja habras, kahvatu kuni veinroosa, eritades lõikamisel või vigastamisel alati tumeverepunast kuni purpurpunast piimmahla. Sellel puudub iseloomulik lõhn ning maitse on mahe kuni kergelt kibe.",
+      "sporePrint": "Eosetolm on valge. Eosed on laialt ellipsoidid, siledad ning nõrgalt kuni mõõdukalt amüloidsed, mõõtmetega 8–11 × 5–7 µm.",
+      "habitat": "Saprotroofne ja puitu lagundav seen, mis moodustab viljakehi tihedate kokkukasvanud kimpude või väikeste rühmadena tugevalt kõdunenud kooreta lehtpuutüvedel, kändudel ja mahalangenud okstel — eriti pöögil ja tammel — ning vaid harva okaspuidul või elusate puude haigetel osadel. Niiske ja varjulise surnud puidu hilise asustajana kannab see parasvöötmes viljakehi peamiselt juunist novembrini ning pehmema kliimaga piirkondades kevadest sügiseni või läbi talve.",
+      "uses": "Mittesöödav ja ilma kulinaarse väärtuseta. Kuigi liiki on mõnikord mainitud madala kvaliteediga söögiseenena, on selle seeneliha äärmiselt õhuke ja väheoluline ning selle tarbimist välditakse üldiselt lähiliikide võimaliku mürgisuse tõttu.",
+      "confusion": "Mycena sanguinolenta eritab samuti punakat piimmahla, kuid on palju väiksem (kübar 0,3–1 cm lai), kasvab hajusalt lehekõdul, samblal ja okastel, mitte kimpudena kõduneval lehtpuidul, sellel puudub täkiline kübaraserv ning eoslehtede servad on püsivalt tumepruunikaspunased. Mycena inclinata moodustab sarnaseid kimpe lehtpuidul ja sellel on hambuline kübaraserv, kuid selle jala alaosa on kollakas kuni merevaigupruun ning punane piimmahl puudub. Mycena polygramma eristub pikivaolise jala ja piimmahla puudumise poolest, samas kui Mycena arcangeliana ei erita piimmahla ja lõhnab joodisarnaselt.",
+      "notes": "Nii seeneniidistik kui ka viljakehad on nõrgalt bioluminestsentsed, kuid helendus on pimedusega harjunud inimsilmale liiga nõrk ja tuvastatav vaid pika säriajaga fotograafiliselt. Tumepunane piimmahl sisaldab ainulaadseid pürrolokinoliinalkaloidseid pigmente — peamiselt valgustundlikku hematopodiin B-d ja selle lagunemissaadust hematopodiini koos mütsenarubiinidega D, E ja F —, mis on laboriuuringutes näidanud seenevastast ja antimikroobset toimet. Viljakehadel parasiteerib mõnikord hallitusseen Spinellus fusiger, mis katab kübarad tiheda tumedatipuliste karvade pärjaga.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://et.wikipedia.org/wiki/Verim%C3%BCtsik"
+      ],
+      "label": "verimütsik"
+    },
+    "fa": {
+      "description": "قارچی کوچک، دسته‌ای و ساپروتروف است که روی تنه‌های پوسیده، کنده‌ها و شاخه‌های افتادهٔ درختان پهن‌برگ، به‌ویژه راش و بلوط، و تنها به‌ندرت روی سوزنی‌برگان می‌روید. این گونه در سراسر بریتانیا، ایرلند، سرزمین اصلی اروپا و آمریکای شمالی رایج و گسترده است و در آسیا، از جمله ژاپن، و نیز در ونزوئلا ثبت شده است.",
+      "cap": "قطر کلاهک ۱–۴ سانتی‌متر است و در جوانی تخم‌مرغی تا مخروطی بوده و سپس به شکل زنگی پهن یا تقریباً محدب با برآمدگی مرکزی خفیف باز می‌شود. در ابتدا خشک و پوشیده از پودری ریز و سفیدرنگ است، اما به‌زودی صاف، مرطوب و تا نزدیک مرکز نیمه‌شفاف و شیاردار می‌شود. رنگ آن از قهوه‌ای صورتی تا قرمز قهوه‌ای تیره یا شراب‌رنگ متغیر است و به‌سوی لبهٔ کم‌رنگ، که به‌طور شاخص کنگره‌دار و ریزدندانه‌دار است، به صورتی خاکستری کم‌رنگ می‌شود.",
+      "hymenium": "تیغه‌ها پیوسته تا نیمه‌پیوسته به ساقه و متراکم تا نیمه‌فاصله‌دار هستند و ۲۰–۳۰ تیغهٔ کامل به ساقه می‌رسند که در میان آن‌ها تیغک‌های کوتاه‌تر در دو یا سه ردیف قرار دارند. رنگ آن‌ها سفید تا صورتی خاکستری کم‌رنگ یا شراب‌رنگ است و اغلب لکه‌های قرمز قهوه‌ای و گاه لبه‌های قرمز قهوه‌ای تیره‌تر پیدا می‌کنند. بازیدی‌ها چهارهاگی هستند؛ کیلوسستیدی‌ها فراوان، دوکی‌شکل با نوک کشیده و نیمه‌تیز، و به ابعاد ۳۳–۶۰ × ۹–۱۲ میکرومتر (گاه تا ۸۰ میکرومتر طول) هستند، و پلوروسستیدی‌ها در صورت وجود مشابه هستند.",
+      "stipe": "ساقه ۴–۸ سانتی‌متر ارتفاع و ۰٫۱–۰٫۳ سانتی‌متر ضخامت دارد، یکنواخت، توخالی، شکننده و بدون حلقه است. رنگ آن قهوه‌ای صورتی تا قرمز قهوه‌ای تیره یا ارغوانی است؛ بخش بالایی در جوانی به‌طور متراکم با پودری دارچینی کم‌رنگ پوشیده شده و سپس صاف می‌شود، در حالی که پایهٔ به‌هم‌چسبیده با موهای زبر و سفیدرنگ پوشیده است. هنگام شکستن یا بریدن، به‌ویژه نزدیک پایه، به‌آسانی شیرابهٔ قرمز خونی تیره تا قرمز ارغوانی ترشح می‌کند.",
+      "flesh": "گوشت بسیار نازک و شکننده، کم‌رنگ تا صورتی شراب‌رنگ است و هر زمان که بریده یا له شود، شیرابهٔ قرمز خونی تیره تا قرمز ارغوانی تراوش می‌کند. بوی شاخصی ندارد و طعم آن ملایم تا کمی تلخ است.",
+      "sporePrint": "نقش هاگ سفید است. هاگ‌ها پهن‌بیضوی، صاف و به‌طور ضعیف تا متوسط آمیلوئید هستند و ابعاد ۸–۱۱ × ۵–۷ میکرومتر دارند.",
+      "habitat": "ساپروتروف و چوب‌خوار است و به‌صورت دسته‌های متراکم و به‌هم‌چسبیده یا گروه‌های کوچک روی تنه‌های کاملاً پوسیده و بدون پوست، کنده‌ها و شاخه‌های افتادهٔ درختان پهن‌برگ سخت‌چوب — به‌ویژه راش و بلوط — و تنها به‌ندرت روی چوب سوزنی‌برگان یا بخش‌های بیمار درختان زنده میوه می‌دهد. به‌عنوان کلونیزه‌کنندهٔ دیرهنگام چوب‌های مردهٔ مرطوب و سایه‌دار، در مناطق معتدل عمدتاً از ژوئن تا نوامبر و در اقلیم‌های ملایم‌تر از بهار تا پاییز یا در طول زمستان میوه می‌دهد.",
+      "uses": "غیرخوراکی و فاقد ارزش آشپزی است. اگرچه گاهی به‌عنوان خوراکی با کیفیت پایین فهرست شده، گوشت آن بسیار نازک و ناچیز است و به‌دلیل سمی‌بودن احتمالی گونه‌های خویشاوند، عموماً از مصرف آن پرهیز می‌شود.",
+      "confusion": "گونهٔ Mycena sanguinolenta نیز شیرابهٔ قرمز ترشح می‌کند، اما بسیار کوچک‌تر است (قطر کلاهک ۰٫۳–۱ سانتی‌متر)، به‌جای رویش دسته‌ای روی چوب پوسیدهٔ پهن‌برگان، به‌صورت پراکنده روی برگ‌ریزه، خزه و برگ‌های سوزنی می‌روید، لبهٔ کلاهک کنگره‌دار ندارد و همواره دارای لبه‌های تیغهٔ قرمز قهوه‌ای تیره است. گونهٔ Mycena inclinata دسته‌های مشابهی روی چوب پهن‌برگان با لبهٔ کلاهک دندانه‌دار تشکیل می‌دهد، اما بخش پایینی ساقهٔ آن زرد تا قهوه‌ای کهربایی است و شیرابهٔ قرمز ندارد. گونهٔ Mycena polygramma با ساقهٔ شیاردار طولی و نداشتن شیرابه متمایز می‌شود، در حالی که Mycena arcangeliana فاقد شیرابه بوده و بویی شبیه ید دارد.",
+      "notes": "هم میسلیوم و هم اندام‌های بارده به‌طور ضعیف زیست‌تاب هستند، هرچند درخشش آن برای چشم انسانِ عادت‌کرده به تاریکی بسیار کم‌نور است و تنها با نوردهی طولانی عکاسی قابل تشخیص است. شیرابهٔ قرمز تیره حاوی رنگدانه‌های آلکالوئیدی پیرولوکینولین منحصربه‌فردی است — عمدتاً هماتوپودین B حساس به نور و فرآوردهٔ تجزیهٔ آن یعنی هماتوپودین، همراه با میسناروبین‌های D، E و F — که در مطالعات آزمایشگاهی فعالیت ضدقارچی و ضدمیکروبی نشان می‌دهند. اندام‌های بارده گاهی توسط کپک سوزنی Spinellus fusiger انگلی می‌شوند که کلاهک‌ها را با هاله‌ای متراکم از موهای نوک‌تیره می‌پوشاند.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D9%87%E2%80%8C%D9%BE%D8%A7%D8%B1%DA%86%D9%87%E2%80%8C%D8%A7%DB%8C_%D8%B4%D8%B1%D8%A7%D8%A8%DB%8C"
+      ],
+      "label": "کلاه‌پارچه‌ای شرابی"
+    },
+    "fi": {
+      "description": "Pieni, tuppaina kasvava lahottajasieni, joka kasvaa lahoavilla lehtipuiden — erityisesti pyökin ja tammen — rungoilla, kannoilla ja maahan pudonneilla oksilla ja vain harvoin havupuulla. Se on yleinen ja laajalle levinnyt Isossa-Britanniassa, Irlannissa, Manner-Euroopassa ja Pohjois-Amerikassa, ja sitä on havaittu myös Aasiassa, mukaan lukien Japanissa, sekä Venezuelassa.",
+      "cap": "Lakki on läpimitaltaan 1–4 cm, nuorena munanmuotoinen tai kartiomainen ja laajenee myöhemmin leveän kellomaiseksi tai lähes kuperaksi, ja sen keskellä on loiva kohouma. Aluksi kuiva ja hienon valkeahkon jauheen peittämä pinta muuttuu pian sileäksi, kosteaksi ja lähes keskelle asti läpikuultavan uurteiseksi. Väri on punertavanruskea, syvän punaruskea tai viininpunainen ja vaalenee harmaanpunertavaksi kohti vaaleaa, selvästi nyhäistä ja hienohampaista reunaa.",
+      "hymenium": "Heltat ovat tasatyviset tai kapeasti jalkaan kiinnittyneet ja tiheähköt tai melko harvat; jalkaan asti ulottuu 20–30 kokonaista helttaa, joiden välissä on lyhyempiä välihelttoja kahdessa tai kolmessa kerroksessa. Ne ovat valkeahkoja, vaalean harmaanpunertavia tai viininpunaisia, ja niihin ilmestyy usein punaruskeita laikkuja sekä toisinaan tummemman punaruskea terä. Basidit ovat neli-itiöisiä; keilokystidit ovat runsaslukuisia, sukkulamaisia ja kärjestään pitkittyneen suippoja, kooltaan 33–60 × 9–12 µm (toisinaan jopa 80 µm pitkiä), ja pleurokystidit ovat esiintyessään samankaltaisia.",
+      "stipe": "Jalka on 4–8 cm korkea ja 0,1–0,3 cm paksu, tasapaksu, ontto, hauras ja renkaaton. Se on punertavanruskea, tumman punaruskea tai purppurainen; yläosa on nuorena tiheästi vaalean kanelinvärisen jauheen peittämä ennen kuin se kuluu sileäksi, kun taas yhteen kasvanut tyvi on karkeiden valkeahkojen karvojen peittämä. Katkaistaessa tai leikattaessa, erityisesti tyven läheltä, jalasta erittyy runsaasti tumman verenpunaista tai purppuranpunaista maitiaisnestettä.",
+      "flesh": "Erittäin ohutta ja haurasta, vaaleaa tai viininpunertavaa, ja erittää tumman verenpunaista tai purppuranpunaista maitiaisnestettä aina leikattaessa tai vahingoitettaessa. Sillä ei ole tunnusomaista hajua, ja maku on mieto tai lievästi karvas.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat leveän soikeita, sileitä ja heikosti tai kohtalaisesti amyloideja, kooltaan 8–11 × 5–7 µm.",
+      "habitat": "Saprotrofinen ja puuta lahottava sieni, joka kasvattaa itiöemiä tiheinä tyvestä yhteen kasvaneina tuppaina tai pieninä ryhminä pitkälle lahonneilla, kuorettomilla lehtipuiden — erityisesti pyökin ja tammen — rungoilla, kannoilla ja maahan pudonneilla oksilla sekä vain harvoin havupuulla tai elävien puiden sairaissa osissa. Kosteiden ja varjoisten lahopuiden myöhäisenä asuttajana se tuottaa itiöemiä lauhkeilla alueilla pääasiassa kesäkuusta marraskuuhun ja leudommissa ilmastoissa keväästä syksyyn tai talven yli.",
+      "uses": "Syötäväksi kelpaamaton eikä sillä ole ruokasieniarvoa. Vaikka laji on toisinaan mainittu heikkolaatuisena syötävänä, sen malto on äärimmäisen ohutta ja mitätöntä, ja sen syömistä vältetään yleisesti lähilajien mahdollisen myrkyllisyyden vuoksi.",
+      "confusion": "Mycena sanguinolenta erittää myös punertavaa maitiaisnestettä, mutta on paljon pienempi (lakki 0,3–1 cm leveä), kasvaa hajallaan lehtikarikkeella, sammalella ja havunneulasilla eikä tuppaina lahoavalla lehtipuulla, siltä puuttuu nyhäinen lakin reuna ja sen heltanterät ovat tasaisen tumman ruskeanpunaiset. Mycena inclinata muodostaa samankaltaisia tuppaita lehtipuulle ja sen lakin reuna on hampainen, mutta sen jalan alaosa on kellertävä tai meripihkanruskea eikä siinä ole punaista maitiaisnestettä. Mycena polygramma erottuu pitkittäisuurteisesta jalastaan ja maitiaisnesteen puuttumisesta, kun taas Mycena arcangeliana ei eritä maitiaisnestettä ja tuoksuu jodimaiselta.",
+      "notes": "Sekä sienirihmasto että itiöemät ovat heikosti bioluminoivia, mutta hohde on liian heikko pimeään tottuneelle ihmissilmälle ja havaittavissa vain pitkillä valokuvavalotuksilla. Tummanpunainen maitiaisneste sisältää ainutlaatuisia pyrrolokinoliinialkaloidipigmenttejä — pääasiassa valoherkkää hematopodiini B:tä ja sen hajoamistuotetta hematopodiinia sekä mysenarubiineja D, E ja F — joilla on laboratoriotutkimuksissa todettu sienivastaista ja antimikrobista vaikutusta. Itiöemiä loisii toisinaan Spinellus fusiger -homesieni, joka peittää lakit tiheällä tummakärkisten karvojen kehällä.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://fi.wikipedia.org/wiki/Hurmehiippo"
+      ],
+      "label": "hurmehiippo"
+    },
+    "fr": {
+      "description": "Petit champignon saprotrophe poussant en touffes sur les troncs en décomposition, les souches et les branches tombées de feuillus, en particulier le hêtre et le chêne, et plus rarement sur les conifères. Commun et largement répandu en Grande-Bretagne, en Irlande, en Europe continentale et en Amérique du Nord, il a également été signalé en Asie, notamment au Japon, ainsi qu'au Venezuela.",
+      "cap": "Mesure 1–4 cm de diamètre, ovoïde à conique au stade jeune, s'étalant ensuite en cloche large ou presque convexe avec un léger mamelon central. D'abord sec et couvert d'une fine poudre blanchâtre, il devient vite lisse, humide et strié par transparence presque jusqu'au centre. Sa couleur varie du brun rosâtre au brun rougeâtre foncé ou vineux, pâlissant vers un rose grisâtre en direction de la marge claire, typiquement crénelée et finement dentelée.",
+      "hymenium": "Les lames sont adnées à adnexées et serrées à moyennement espacées, avec 20–30 lames complètes atteignant le pied, entrecoupées de lamellules plus courtes sur deux ou trois rangs. Elles sont blanchâtres à rose grisâtre pâle ou vineuses, se tachant souvent de brun rougeâtre et présentant parfois une arête brun rougeâtre plus foncée. Les basides sont tétrasporiques ; les cheilocystides sont abondantes, fusiformes à sommet allongé subaigu, mesurant 33–60 × 9–12 µm (parfois jusqu'à 80 µm de long), et les pleurocystides, lorsqu'elles sont présentes, sont semblables.",
+      "stipe": "Mesure 4–8 cm de haut et 0,1–0,3 cm d'épaisseur, cylindrique, creux, fragile et dépourvu d'anneau. Brun rosâtre à brun rougeâtre foncé ou violacé, sa partie supérieure est densément poudrée de cannelle pâle dans la jeunesse avant de devenir lisse, tandis que la base soudée est garnie de poils blanchâtres grossiers. À la cassure ou à la coupe, surtout près de la base, il exsude facilement un latex rouge sang foncé à rouge violacé.",
+      "flesh": "Très mince et fragile, pâle à rose vineux, laissant suinter un latex rouge sang foncé à rouge violacé dès qu'elle est coupée ou meurtrie. Elle n'a pas d'odeur particulière et présente une saveur douce à légèrement amère.",
+      "sporePrint": "La sporée est blanche. Les spores sont largement ellipsoïdes, lisses et faiblement à modérément amyloïdes, mesurant 8–11 × 5–7 µm.",
+      "habitat": "Saprotrophe et lignicole, il fructifie en touffes denses soudées à la base ou en petits groupes sur des troncs écorcés bien décomposés, des souches et des branches mortes de feuillus — surtout le hêtre et le chêne — et seulement rarement sur le bois de conifères ou sur les parties malades d'arbres vivants. Colonisateur tardif du bois mort humide et ombragé, il fructifie principalement de juin à novembre dans les régions tempérées, et du printemps à l'automne, voire durant l'hiver, sous les climats plus doux.",
+      "uses": "Non comestible et sans intérêt culinaire. Bien qu'il soit parfois mentionné comme comestible de médiocre qualité, sa chair est extrêmement mince et sans consistance, et sa consommation est généralement évitée en raison de la toxicité potentielle d'espèces voisines.",
+      "confusion": "Mycena sanguinolenta exsude aussi un latex rougeâtre, mais il est nettement plus petit (chapeau de 0,3–1 cm de diamètre), pousse dispersé sur la litière de feuilles, la mousse et les aiguilles de conifères plutôt qu'en touffes sur le bois de feuillus en décomposition, ne présente pas de marge crénelée et possède une arête des lames constamment brun rougeâtre foncé. Mycena inclinata forme des touffes comparables sur feuillus avec une marge dentelée, mais montre un pied jaunâtre à brun ambré vers la base et n'exsude pas de latex rouge. Mycena polygramma s'en distingue par son pied strié longitudinalement et l'absence de latex, tandis que Mycena arcangeliana est dépourvu de latex et dégage une odeur iodée.",
+      "notes": "Le mycélium comme les fructifications sont faiblement bioluminescents, bien que la lueur soit trop faible pour l'œil humain adapté à l'obscurité et ne soit décelable qu'au moyen de longues poses photographiques. Le latex rouge foncé renferme des pigments alcaloïdes pyrroloquinoléiques particuliers — principalement l'hématopodine B, sensible à la lumière, et son produit de dégradation l'hématopodine, ainsi que les mycénarubines D, E et F — qui manifestent une activité antifongique et antimicrobienne en laboratoire. Les fructifications sont parfois parasitées par la moisissure Spinellus fusiger, qui recouvre les chapeaux d'un halo dense de filaments à pointe sombre.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://fr.wikipedia.org/wiki/Myc%C3%A8ne_%C3%A0_pied_rouge"
+      ],
+      "label": "Mycène à pied rouge"
+    },
+    "he": {
+      "description": "פטרייה סאפרוטרופית קטנה הגדלה בצבירי גופי פרי על גזעים רקובים, גדמים וענפים שנשרו של עצים רחבי עלים, במיוחד אשור ואלון, ורק לעיתים נדירות על מחטניים. נפוצה ושכיחה ברחבי בריטניה, אירלנד, יבשת אירופה וצפון אמריקה, ותועדה גם באסיה, כולל יפן, ובוונצואלה.",
+      "cap": "קוטרו 1–4 ס\"מ, דמוי ביצה עד חרוטי בצעירותו, ונפתח לצורת פעמון רחב או כמעט קמור עם פיטם מרכזי קל. בתחילה הוא יבש ומאובק באבקה לבנבנה עדינה, אך עד מהרה נעשה חלק, לח ומפוספס בשקיפות כמעט עד המרכז. צבעו חום-ורדרד עד חום-אדמדם עמוק או בגוון יין, והוא דוהה לוורוד-אפרפר לעבר השוליים החיוורים, המפורצים באופן מובהק והמשוננים בעדינות.",
+      "hymenium": "הדפים צמודים לרגל עד מחוברים אליה בצרות, וצפופים עד מרווחים למחצה, עם 20–30 דפים מלאים המגיעים אל הרגל ומשולבים בדפיות קצרות יותר בשתיים או שלוש קומות. צבעם לבנבן עד ורוד-אפרפר חיוור או בגוון יין, לעיתים קרובות מופיעים עליהם כתמים חומים-אדמדמים ולפעמים שוליים חומים-אדמדמים כהים יותר. הבסידיות בעלות ארבעה נבגים; הכיילוציסטידיות שופעות, דמויות כישור בעלות קצוות מוארכים ומחודדים למחצה, בגודל 33–60 × 9–12 µm (לעיתים עד אורך 80 µm), והפלאורוציסטידיות דומות כשהן קיימות.",
+      "stipe": "גובהה 4–8 ס\"מ ועובייה 0.1–0.3 ס\"מ, אחידה בעובייה, חלולה, שבירה וללא טבעת. צבעה חום-ורדרד עד חום-אדמדם כהה או סגלגל; חלקה העליון מאובק בצפיפות באבקה בגוון קינמון חיוור בצעירותה לפני שהיא נשחקת ונעשית חלקה, ואילו הבסיס המאוחה מכוסה בשערות לבנבנות גסות. בעת שבירה או חיתוך, במיוחד סמוך לבסיס, היא מפרישה בקלות מוהל אדום-דם כהה עד אדום-סגלגל.",
+      "flesh": "דק ושביר מאוד, חיוור עד ורוד-יין, ומפריש מוהל אדום-דם כהה עד אדום-סגלגל בכל חיתוך או פציעה. אין לו ריח מובחן, וטעמו עדין עד מריר קלות.",
+      "sporePrint": "הדפס הנבגים לבן. הנבגים אליפסואידיים רחבים, חלקים, ועמילואידיים במידה חלשה עד בינונית, בגודל 8–11 × 5–7 µm.",
+      "habitat": "מין סאפרוטרופי ומפרק עץ, המניב גופי פרי בצבירים צפופים ומאוחים או בקבוצות קטנות על גזעים רקובים היטב וחסרי קליפה, גדמים וענפים שנשרו של עצים רחבי עלים קשים — במיוחד אשור ואלון — ורק לעיתים נדירות על עץ מחטניים או חלקים חולים של עצים חיים. כמתיישב מאוחר על עץ מת לח ומוצל, הוא מניב בעיקר מיוני עד נובמבר באזורים ממוזגים, ומהאביב עד הסתיו או במהלך החורף באקלים מתון יותר.",
+      "uses": "לא למאכל וחסרת ערך קולינרי. אף שלעיתים היא נרשמת כאכילה באיכות ירודה, בשרה דק מאוד וחסר ממשות, ובדרך כלל נמנעים מצריכתה בשל הרעילות האפשרית של מינים קרובים.",
+      "confusion": "Mycena sanguinolenta מפרישה אף היא מוהל אדמדם, אך היא קטנה בהרבה (קוטר הכובע 0.3–1 ס\"מ), גדלה בפזור על מצע עלים, טחב ומחטי מחטניים ולא בצבירים על עץ רחב-עלים רקוב, חסרה שולי כובע מפורצים, ושולי דפיה תמיד אדומים-חומים כהים. Mycena inclinata יוצרת צבירים דומים על עץ רחב-עלים ובעלת שולי כובע משוננים, אך חלקה התחתון של הרגל צהבהב עד חום-ענבר ואין לה מוהל אדום. Mycena polygramma נבדלת ברגל מחורצת לאורכה ובהיעדר מוהל, ואילו Mycena arcangeliana חסרת מוהל ובעלת ריח דמוי יוד.",
+      "notes": "הן התפטיר והן גופי הפרי מאירים בביולומינסנציה חלשה, אך הזוהר עמום מדי לעין האנושית גם לאחר הסתגלות לחושך וניתן לזיהוי רק בחשיפות צילום ארוכות. המוהל האדום הכהה מכיל פיגמנטים אלקלואידיים ייחודיים מסוג פירולוקינולין — בעיקר המטופודין B הרגיש לאור ותוצר הפירוק שלו המטופודין, יחד עם מיצנרובינים D, E ו-F — המראים פעילות אנטי-פטרייתית ואנטי-מיקרוביאלית במחקרי מעבדה. גופי הפרי מותקפים לעיתים על ידי עובש הסיכה Spinellus fusiger, המכסה את הכובעים בהילה צפופה של שערות בעלות קצוות כהים.",
+      "names": [
+        "פטרה דממנית"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "פטרה מדממת"
+    },
+    "hi": {
+      "description": "यह एक छोटा, गुच्छों में उगने वाला मृतोपजीवी मशरूम है जो पर्णपाती पेड़ों, विशेष रूप से बीच और ओक के सड़ते हुए लट्ठों, ठूंठों और गिरी हुई टहनियों पर उगता है, और केवल दुर्लभ रूप से शंकुधारी पेड़ों पर पाया जाता है। ब्रिटेन, आयरलैंड, मुख्यभूमि यूरोप और उत्तरी अमेरिका में सामान्य और व्यापक रूप से पाया जाने वाला यह कवक जापान सहित एशिया और वेनेज़ुएला में भी दर्ज किया गया है।",
+      "cap": "टोपी का व्यास 1–4 cm होता है, जो युवावस्था में अंडाकार से शंक्वाकार होती है और बाद में फैलकर चौड़ी घंटी के आकार की या लगभग उत्तल हो जाती है, जिसके केंद्र में हल्का उभार होता है। शुरुआत में यह सूखी और बारीक सफेद पाउडर से ढकी होती है, लेकिन जल्द ही चिकनी, नम और लगभग केंद्र तक पारभासी-धारीदार हो जाती है। इसका रंग गुलाबी-भूरे से गहरे लाल-भूरे या वाइन-लाल तक होता है, जो फीके, स्पष्ट रूप से लहरदार और बारीक दांतेदार किनारे की ओर धूसर-गुलाबी होकर हल्का पड़ जाता है।",
+      "hymenium": "गिल्स डंठल से संलग्न से लेकर आंशिक रूप से जुड़े हुए तथा घने से थोड़े दूर-दूर होते हैं, जिनमें 20–30 पूर्ण लंबाई के गिल्स डंठल तक पहुंचते हैं और इनके बीच दो या तीन स्तरों में छोटे लेमेल्युली होते हैं। ये सफेद से हल्के धूसर-गुलाबी या वाइन-रंग के होते हैं, जिन पर अक्सर लाल-भूरे धब्बे और कभी-कभी गहरे लाल-भूरे किनारे विकसित हो जाते हैं। बेसिडिया चार-बीजाणु वाले होते हैं; कीलोसिस्टिडिया प्रचुर मात्रा में, तर्कु के आकार के और लंबे अर्ध-नुकीले सिरे वाले होते हैं, जिनका माप 33–60 × 9–12 µm (कभी-कभी 80 µm तक लंबे) होता है, और प्लूरोसिस्टिडिया उपस्थित होने पर इसी के समान होते हैं।",
+      "stipe": "डंठल 4–8 cm लंबा और 0.1–0.3 cm मोटा, समान मोटाई वाला, खोखला, नाजुक और वलय रहित होता है। इसका रंग गुलाबी-भूरे से गहरे लाल-भूरे या बैंगनी तक होता है; युवावस्था में ऊपरी भाग हल्के दालचीनी रंग के पाउडर से घना ढका होता है जो बाद में झड़कर चिकना हो जाता है, जबकि आपस में जुड़ा आधार मोटे सफेद रोओं से ढका रहता है। टूटने या कटने पर, विशेष रूप से आधार के पास, इससे आसानी से गहरा रक्त-लाल से बैंगनी-लाल लेटेक्स निकलता है।",
+      "flesh": "गूदा बहुत पतला और नाजुक, हल्के से वाइन-गुलाबी रंग का होता है, और कटने या दबने पर गहरा रक्त-लाल से बैंगनी-लाल लेटेक्स छोड़ता है। इसमें कोई विशिष्ट गंध नहीं होती और स्वाद हल्का से थोड़ा कड़वा होता है।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु चौड़े दीर्घवृत्ताकार, चिकने और हल्के से मध्यम एमाइलॉइड होते हैं, जिनका माप 8–11 × 5–7 µm होता है।",
+      "habitat": "यह मृतोपजीवी और लकड़ी सड़ाने वाला कवक है, जो पर्णपाती कठोर लकड़ी के पेड़ों—विशेष रूप से बीच और ओक—के अच्छी तरह सड़े हुए, छाल-रहित लट्ठों, ठूंठों और गिरी हुई टहनियों पर घने जुड़े हुए गुच्छों या छोटे समूहों में फलता है, और केवल दुर्लभ रूप से शंकुधारी लकड़ी या जीवित पेड़ों के रोगग्रस्त भागों पर पाया जाता है। नम, छायादार मृत लकड़ी पर देर से बसने वाले इस कवक के फलन काय समशीतोष्ण क्षेत्रों में मुख्य रूप से जून से नवंबर तक, और हल्की जलवायु में वसंत से शरद ऋतु या सर्दियों के दौरान निकलते हैं।",
+      "uses": "अखाद्य और पाक दृष्टि से इसका कोई मूल्य नहीं है। यद्यपि इसे कभी-कभी निम्न गुणवत्ता वाले खाद्य के रूप में सूचीबद्ध किया गया है, इसका गूदा अत्यंत पतला और सारहीन होता है, तथा संबंधित प्रजातियों की संभावित विषाक्तता के कारण इसके सेवन से सामान्यतः बचा जाता है।",
+      "confusion": "Mycena sanguinolenta से भी लाल लेटेक्स निकलता है, लेकिन यह काफी छोटा होता है (टोपी का व्यास 0.3–1 cm), सड़ती हुई कठोर लकड़ी पर गुच्छों के बजाय पत्तियों के कूड़े, काई और शंकुधारी सुइयों पर छिटपुट उगता है, इसमें लहरदार टोपी किनारा नहीं होता, और इसके गिल्स के किनारे लगातार गहरे भूरे-लाल होते हैं। Mycena inclinata दांतेदार टोपी किनारे के साथ कठोर लकड़ी पर ऐसे ही गुच्छे बनाता है, लेकिन इसके डंठल का निचला भाग पीले से अंबर-भूरे रंग का होता है और इसमें लाल लेटेक्स नहीं होता। Mycena polygramma अपने लंबवत धारीदार डंठल और लेटेक्स की अनुपस्थिति से अलग पहचाना जाता है, जबकि Mycena arcangeliana में लेटेक्स नहीं होता और इसमें आयोडीन जैसी गंध आती है।",
+      "notes": "कवकजाल और फलन काय दोनों हल्के रूप से जैवदीप्त होते हैं, हालांकि यह चमक अंधेरे के अभ्यस्त मानव नेत्रों के लिए बहुत मंद होती है और केवल लंबे फोटोग्राफिक एक्सपोज़र से ही देखी जा सकती है। गहरे लाल लेटेक्स में अद्वितीय पाइरोलोक्विनोलिन एल्कलॉइड वर्णक होते हैं—मुख्य रूप से प्रकाश-संवेदनशील हीमेटोपोडिन B और इसका विघटन उत्पाद हीमेटोपोडिन, साथ ही माइसेनारुबिन D, E और F—जो प्रयोगशाला अध्ययनों में कवकरोधी और रोगाणुरोधी गतिविधि दिखाते हैं। फलन काय कभी-कभी पिन मोल्ड Spinellus fusiger से परजीवी रूप से संक्रमित हो जाते हैं, जो टोपियों को गहरे सिरे वाले रोओं के घने प्रभामंडल से ढक देता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Sitna, busenasto rastuća saprotrofna gljiva koja raste na trulim deblima, panjevima i otpalim granama listopadnog drveća, osobito bukve i hrasta, a tek rijetko na crnogorici. Česta je i široko rasprostranjena diljem Britanije, Irske, kontinentalne Europe i Sjeverne Amerike, a zabilježena je i u Aziji, uključujući Japan, te u Venezueli.",
+      "cap": "Promjera 1–4 cm, u mladosti jajolik do stožast, poslije se širi u široko zvonolik ili gotovo izbočen oblik s blagom središnjom grbicom. U početku je suh i posut finim bjelkastim prahom, no ubrzo postaje gladak, vlažan i prozirno narebran gotovo do središta. Boje je ružičastosmeđe do tamnocrvenosmeđe ili vinskocrvene, blijedeći prema sivkasto-ružičastoj uz blijedi, izrazito valovito nazubljeni i fino zupčasti rub.",
+      "hymenium": "Listići su prirasli do usko prirasli i gusti do umjereno rijetki, s 20–30 punih listića koji dopiru do stručka, između kojih se u dva do tri reda nalaze kraći listići. Bjelkasti su do blijedo sivkasto-ružičasti ili vinskocrvenkasti, često s crvenosmeđim mrljama i povremeno tamnijom crvenosmeđom oštricom. Bazidiji su četverosporni; keilocistide su brojne, vretenaste s izduženim suženim vrhovima, veličine 33–60 × 9–12 µm (povremeno do 80 µm duljine), a pleurocistide su slične kada su prisutne.",
+      "stipe": "Visok 4–8 cm i debeo 0,1–0,3 cm, jednakomjerne debljine, šupalj, krhak i bez prstena. Ružičastosmeđ do tamnocrvenosmeđ ili purpuran; gornji dio je u mladosti gusto posut blijedim cimetastim prahom prije nego što se izglača, dok je srasla osnova obrasla grubim bjelkastim dlačicama. Kada se prelomi ili zareže, osobito pri osnovi, obilno ispušta tamno krvavocrveno do purpurnocrveno mlijeko.",
+      "flesh": "Vrlo tanko i krhko, blijedo do vinskoružičasto, pri svakom rezu ili oštećenju ispušta tamno krvavocrveno do purpurnocrveno mlijeko. Nema izraženog mirisa, a okus je blag do blago gorak.",
+      "sporePrint": "Otisak spora je bijel. Spore su široko elipsoidne, glatke i slabo do umjereno amiloidne, veličine 8–11 × 5–7 µm.",
+      "habitat": "Saprotrofna i lignikolna gljiva koja plodi u gustim sraslim busenima ili manjim skupinama na jako istrunulim, ogoljelim deblima, panjevima i otpalim granama listopadnog drveća — osobito bukve i hrasta — a tek rijetko na drvu crnogorice ili bolesnim dijelovima živih stabala. Kao kasni kolonizator vlažnog, sjenovitog mrtvog drva plodi u umjerenim krajevima uglavnom od lipnja do studenoga, a u blažim podnebljima od proljeća do jeseni ili i tijekom zime.",
+      "uses": "Nejestiva i bez kulinarske vrijednosti. Iako se povremeno navodi kao jestiva slabe kakvoće, njezino je meso izrazito tanko i neznatno, a konzumacija se općenito izbjegava zbog moguće toksičnosti srodnih vrsta.",
+      "confusion": "Mycena sanguinolenta također ispušta crvenkasto mlijeko, ali je znatno sitnija (klobuk 0,3–1 cm u promjeru), raste raspršeno na lišću, mahovini i iglicama umjesto u busenima na trulom listopadnom drvu, nema valovito nazubljen rub klobuka i ima postojano tamno smeđecrvenu oštricu listića. Mycena inclinata stvara slične busene na listopadnom drvu sa zupčastim rubom klobuka, ali ima žućkasti do jantarnosmeđi donji dio stručka i ne ispušta crveno mlijeko. Mycena polygramma razlikuje se po uzdužno izbrazdanom stručku i izostanku mlijeka, dok Mycena arcangeliana nema mlijeko i ima miris nalik na jod.",
+      "notes": "I micelij i plodna tijela slabo su bioluminiscentni, no sjaj je preslab za ljudsko oko prilagođeno tami i može se otkriti samo dugim fotografskim ekspozicijama. Tamnocrveno mlijeko sadrži jedinstvene pirolokinolinske alkaloidne pigmente — prvenstveno na svjetlost osjetljivi hematopodin B i njegov produkt razgradnje hematopodin, zajedno s micenarubinima D, E i F — koji u laboratorijskim istraživanjima pokazuju protugljivično i antimikrobno djelovanje. Na plodnim tijelima povremeno parazitira plijesan Spinellus fusiger, koja klobuke prekriva gustim vijencem dlačica s tamnim vrhovima.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis termetű, csoportosan növekvő szaprotróf gomba, amely lombos fák — különösen bükk és tölgy — korhadó törzsein, tuskóin és lehullott ágain él, tűlevelűeken pedig csak ritkán jelenik meg. Gyakori és széles körben elterjedt Nagy-Britanniában, Írországban, a kontinentális Európában és Észak-Amerikában; Ázsiából — köztük Japánból —, valamint Venezuelából is igazolták.",
+      "cap": "Kalapja 1–4 cm átmérőjű, fiatalon tojásdad vagy kúp alakú, később szélesen harang alakúra vagy majdnem domborúra kiterülő, enyhe középső púppal. Kezdetben száraz és finom, fehéres porral behintett, majd hamar simává, nedvessé és majdnem a közepéig áttetszően bordázottá válik. Színe rózsásbarnától mély vörösbarnáig vagy borvörösig terjed, a halvány, jellegzetesen csipkézett és finoman fogazott szél felé szürkésrózsaszínre halványul.",
+      "hymenium": "A lemezek tönkhöz nőttek vagy felkanyarodva tönkhöz nőttek, sűrűk vagy kissé ritkásak; 20–30 teljes lemez éri el a tönköt, amelyek között két-három sorban rövidebb köztes lemezek helyezkednek el. Színük fehérestől halvány szürkésrózsaszínig vagy borvörösig terjed, gyakran vörösbarnán foltosodnak, élük időnként sötétebb vörösbarna. A bazídiumok négyspórásak; a keilocisztídiumok bőségesek, orsó alakúak, megnyúlt, hegyesedő csúccsal, méretük 33–60 × 9–12 µm (esetenként akár 80 µm hosszúak), a pleurocisztídiumok pedig jelenlétük esetén hasonlók.",
+      "stipe": "Tönkje 4–8 cm magas és 0,1–0,3 cm vastag, egyenletes vastagságú, üreges, törékeny, gallér nélküli. Rózsásbarnától sötét vörösbarnáig vagy bíborosig színezett; felső részét fiatalon sűrű, halvány fahéjszínű por borítja, amely később lekopik és simává válik, míg az összenőtt tönkbázist durva, fehéres szőrök fedik. Eltörve vagy megvágva, különösen a bázis közelében, bőségesen sötét vérvörös vagy bíborvörös tejnedvet ereszt.",
+      "flesh": "Húsa nagyon vékony és törékeny, halvány vagy borrózsaszín, vágásra vagy sérülésre mindenütt sötét vérvörös, illetve bíborvörös tejnedvet ereszt. Jellegzetes szaga nincs, íze enyhe vagy enyhén kesernyés.",
+      "sporePrint": "A spórapor fehér. A spórák szélesen ellipszoid alakúak, simák, gyengén vagy mérsékelten amiloidok, méretük 8–11 × 5–7 µm.",
+      "habitat": "Szaprotróf és fabontó faj, amely sűrű, összenőtt csomókban vagy kisebb csoportokban terem erősen korhadt, kéreg nélküli lombosfa-törzseken, tuskókon és lehullott ágakon — főként bükkön és tölgyön —, és csak ritkán fenyőfán vagy élő fák beteg részein. A nedves, árnyékos holtfa kései kolonizálójaként a mérsékelt övben főként júniustól novemberig, enyhébb éghajlaton pedig tavasztól őszig vagy a tél folyamán is terem.",
+      "uses": "Nem ehető, kulináris értéke nincs. Bár időnként gyenge minőségű ehető fajként is említik, húsa rendkívül vékony és jelentéktelen, fogyasztását pedig a rokon fajok lehetséges toxicitása miatt általában kerülik.",
+      "confusion": "A Mycena sanguinolenta szintén vöröses tejnedvet ereszt, de sokkal kisebb (kalapja 0,3–1 cm átmérőjű), nem korhadó lombos fán csoportosan, hanem avarban, mohán és tűlevélen elszórtan nő, kalapszéle nem csipkézett, lemezélei pedig következetesen sötét barnásvörösek. A Mycena inclinata hasonló csoportokat képez lombos fán és fogazott kalapszélű, de tönkjének alsó része sárgás-borostyánbarna, és nem ereszt vörös tejnedvet. A Mycena polygramma hosszanti barázdált tönkjéről és a tejnedv hiányáról különíthető el, míg a Mycena arcangeliana nem ereszt tejnedvet, és jódszerű szaga van.",
+      "notes": "Mind a micélium, mind a termőtestek gyengén biolumineszcensek, ám a fény túl halvány a sötéthez alkalmazkodott emberi szem számára, és csak hosszú expozíciós idejű fényképezéssel mutatható ki. A sötétvörös tejnedv egyedi pirrolokinolin-alkaloid pigmenteket tartalmaz — főként a fényérzékeny hematopodin B-t és bomlástermékét, a hematopodint, valamint a micenarubin D, E és F vegyületeket —, amelyek laboratóriumi vizsgálatokban gombaellenes és antimikrobiális aktivitást mutatnak. A termőtesteken időnként a Spinellus fusiger penészgomba élősködik, amely sötét csúcsú szálak sűrű udvarával borítja be a kalapokat.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://hu.wikipedia.org/wiki/V%C3%A9rz%C5%91_k%C3%ADgy%C3%B3gomba"
+      ],
+      "label": "Vérző kígyógomba"
+    },
+    "id": {
+      "description": "Jamur saprotrof kecil yang tumbuh bergerombol pada batang kayu lapuk, tunggul, dan ranting tumbang pohon berdaun lebar, terutama pohon beech dan ek, serta hanya jarang pada tumbuhan runjung. Umum dan tersebar luas di seluruh Britania, Irlandia, daratan Eropa, dan Amerika Utara, spesies ini juga telah tercatat di Asia, termasuk Jepang, serta di Venezuela.",
+      "cap": "Tudung berdiameter 1–4 cm, berbentuk bulat telur hingga kerucut saat muda, lalu melebar menjadi berbentuk lonceng lebar atau hampir cembung dengan tonjolan tengah yang sedikit menonjol. Awalnya kering dan berdebu halus keputihan, permukaannya segera menjadi halus, lembap, dan bergaris-garis tembus cahaya hampir hingga ke pusat. Warnanya cokelat kemerahan muda hingga cokelat kemerahan tua atau merah anggur, memudar menjadi merah muda keabu-abuan ke arah tepi yang pucat, berlekuk khas, dan bergerigi halus.",
+      "hymenium": "Lamela melekat penuh hingga melekat sebagian pada tangkai dan rapat hingga agak renggang, dengan 20–30 lamela penuh yang mencapai tangkai diselingi lamela pendek dalam dua atau tiga tingkatan. Warnanya keputihan hingga merah muda keabu-abuan pucat atau merah anggur, sering kali memunculkan noda cokelat kemerahan dan sesekali tepi cokelat kemerahan yang lebih gelap. Basidium berspora empat; keilosistidia melimpah, berbentuk gelendong dengan ujung memanjang agak runcing, berukuran 33–60 × 9–12 µm (sesekali hingga 80 µm panjangnya), dan pleurosistidia serupa bila ada.",
+      "stipe": "Tangkai setinggi 4–8 cm dan tebal 0,1–0,3 cm, silindris merata, berongga, rapuh, dan tanpa cincin. Berwarna cokelat kemerahan muda hingga cokelat kemerahan tua atau keunguan, bagian atasnya tertutup rapat oleh serbuk berwarna kayu manis pucat saat muda sebelum menjadi halus, sedangkan pangkal yang menyatu ditumbuhi rambut-rambut kasar keputihan. Saat patah atau dipotong, terutama di dekat pangkal, tangkai ini mudah mengeluarkan lateks berwarna merah darah tua hingga merah keunguan.",
+      "flesh": "Daging sangat tipis dan rapuh, pucat hingga merah muda keunguan, mengeluarkan lateks merah darah tua hingga merah keunguan setiap kali dipotong atau memar. Tidak memiliki bau khas dan rasanya hambar hingga sedikit pahit.",
+      "sporePrint": "Jejak spora berwarna putih. Spora berbentuk elips lebar, halus, dan bersifat amiloid lemah hingga sedang, berukuran 8–11 × 5–7 µm.",
+      "habitat": "Bersifat saprotrof dan pelapuk kayu, berbuah dalam rumpun padat yang menyatu atau kelompok kecil pada batang kayu lapuk tanpa kulit, tunggul, dan ranting tumbang pohon berdaun lebar berkayu keras—terutama beech dan ek—serta hanya jarang pada kayu tumbuhan runjung atau bagian pohon hidup yang sakit. Sebagai pengkoloni tahap lanjut pada kayu mati yang lembap dan teduh, jamur ini berbuah terutama dari Juni hingga November di daerah beriklim sedang, serta dari musim semi hingga musim gugur atau sepanjang musim dingin di iklim yang lebih sejuk.",
+      "uses": "Tidak dapat dimakan dan tidak bernilai kuliner. Meskipun sesekali tercantum sebagai jamur yang dapat dimakan dengan kualitas rendah, dagingnya sangat tipis dan hampir tidak berisi, serta umumnya dihindari untuk dikonsumsi karena potensi toksisitas spesies kerabatnya.",
+      "confusion": "Mycena sanguinolenta juga mengeluarkan lateks kemerahan, tetapi jauh lebih kecil (tudung berdiameter 0,3–1 cm), tumbuh tersebar pada serasah daun, lumut, dan jarum tumbuhan runjung alih-alih bergerombol pada kayu keras yang lapuk, tidak memiliki tepi tudung yang berlekuk, dan secara konsisten memiliki tepi lamela berwarna merah kecokelatan tua. Mycena inclinata membentuk rumpun serupa pada kayu keras dengan tepi tudung bergerigi, tetapi memiliki bagian bawah tangkai berwarna kekuningan hingga cokelat kuning sawo dan tidak memiliki lateks merah. Mycena polygramma dibedakan oleh tangkainya yang beralur memanjang dan tidak adanya lateks, sedangkan Mycena arcangeliana tidak memiliki lateks dan memiliki bau seperti yodium.",
+      "notes": "Baik miselium maupun tubuh buahnya bersifat bioluminesens lemah, meskipun pendarannya terlalu redup bagi mata manusia yang telah beradaptasi dengan gelap dan hanya dapat dideteksi melalui pencahayaan fotografi berdurasi panjang. Lateks merah tuanya mengandung pigmen alkaloid pirolokuinolin yang unik—terutama haematopodin B yang peka cahaya dan produk penguraiannya haematopodin, bersama mycenarubin D, E, dan F—yang menunjukkan aktivitas antijamur dan antimikroba dalam penelitian laboratorium. Tubuh buahnya sesekali diparasiti oleh kapang jarum Spinellus fusiger, yang menyelimuti tudung dalam lingkaran padat rambut berujung gelap.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Piccolo fungo saprotrofo cespitoso che cresce su tronchi in decomposizione, ceppaie e rami caduti di latifoglie, in particolare faggio e quercia, e solo raramente su conifere. Comune e ampiamente diffuso in Gran Bretagna, Irlanda, Europa continentale e Nord America, è stato segnalato anche in Asia, compreso il Giappone, e in Venezuela.",
+      "cap": "Misura 1–4 cm di diametro, da ovoide a conico nei giovani esemplari, poi espanso fino a largamente campanulato o quasi convesso con un leggero umbone centrale. Inizialmente asciutto e cosparso di una fine pruina biancastra, diventa presto liscio, umido e striato per trasparenza quasi fino al centro. Il colore varia dal bruno-rosato al bruno-rossastro scuro o vinoso, schiarendosi verso il rosa-grigiastro in direzione del margine pallido, caratteristicamente festonato e finemente dentellato.",
+      "hymenium": "Le lamelle sono da adnate ad annesse e da fitte a moderatamente spaziate, con 20–30 lamelle complete che raggiungono il gambo intervallate da lamellule più corte su due o tre ordini. Sono biancastre fino a rosa-grigiastro pallido o vinose, spesso con macchie bruno-rossastre e talvolta con il filo bruno-rossastro più scuro. I basidi sono tetrasporici; i cheilocistidi sono abbondanti, fusiformi con apici allungati subacuti, di 33–60 × 9–12 µm (talvolta fino a 80 µm di lunghezza), e i pleurocistidi, quando presenti, sono simili.",
+      "stipe": "Misura 4–8 cm di altezza e 0,1–0,3 cm di spessore, cilindrico, cavo, fragile e privo di anello. Di colore bruno-rosato fino a bruno-rossastro scuro o porporino, la parte superiore è fittamente pruinosa di cannella pallido in gioventù prima di divenire liscia, mentre la base concresciuta è rivestita di peli biancastri grossolani. Alla rottura o al taglio, soprattutto vicino alla base, essuda facilmente un latice rosso sangue scuro fino a rosso porporino.",
+      "flesh": "Molto sottile e fragile, da pallida a rosa vinoso, che trasuda un latice rosso sangue scuro fino a rosso porporino ogniqualvolta viene tagliata o contusa. Non ha odore distintivo e il sapore è mite fino a leggermente amaro.",
+      "sporePrint": "L'impronta sporale è bianca. Le spore sono largamente ellissoidali, lisce e da debolmente a moderatamente amiloidi, di 8–11 × 5–7 µm.",
+      "habitat": "Saprotrofo e lignicolo, fruttifica in cespi densi saldati alla base o in piccoli gruppi su tronchi decorticati ben decomposti, ceppaie e rami caduti di latifoglie — soprattutto faggio e quercia — e solo raramente su legno di conifere o parti malate di alberi vivi. Colonizzatore tardivo di legno morto umido e ombreggiato, fruttifica principalmente da giugno a novembre nelle regioni temperate, e dalla primavera all'autunno o durante l'inverno nei climi più miti.",
+      "uses": "Non commestibile e privo di valore culinario. Sebbene sia talvolta indicato come commestibile di scarsa qualità, la carne è estremamente sottile e inconsistente, e il consumo viene generalmente evitato per la potenziale tossicità di specie affini.",
+      "confusion": "Mycena sanguinolenta secerne anch'essa un latice rossastro, ma è molto più piccola (cappello di 0,3–1 cm di diametro), cresce sparsa su lettiera di foglie, muschio e aghi di conifere anziché in cespi su legno di latifoglie in decomposizione, è priva del margine del cappello festonato e ha il filo delle lamelle costantemente bruno-rossastro scuro. Mycena inclinata forma cespi simili su latifoglie con margine del cappello dentellato, ma presenta la parte inferiore del gambo da giallastra a bruno-ambrata ed è priva di latice rosso. Mycena polygramma si distingue per il gambo striato longitudinalmente e l'assenza di latice, mentre Mycena arcangeliana è priva di latice ed emana un odore iodato.",
+      "notes": "Sia il micelio sia i corpi fruttiferi sono debolmente bioluminescenti, sebbene il bagliore sia troppo tenue per l'occhio umano adattato al buio e rilevabile soltanto con lunghe esposizioni fotografiche. Il latice rosso scuro contiene peculiari pigmenti alcaloidi pirrolochinolinici — principalmente l'ematopodina B, sensibile alla luce, e il suo prodotto di degradazione ematopodina, insieme alle micenarubine D, E e F — che mostrano attività antifungina e antimicrobica in studi di laboratorio. I corpi fruttiferi sono talvolta parassitati dalla muffa Spinellus fusiger, che ricopre i cappelli con un fitto alone di filamenti dalla punta scura.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "ブナやナラ類をはじめとする広葉樹の腐朽した倒木、切り株、落ち枝に束生する小型の腐生性キノコで、針葉樹に発生することはまれです。イギリス、アイルランド、ヨーロッパ本土、北アメリカに広く普通に分布し、日本を含むアジアやベネズエラでも記録されています。",
+      "cap": "傘の直径は1–4 cmで、幼時は卵形から円錐形を呈し、のちに中央にわずかな中高部をもつ広鐘形からほぼまんじゅう形に開きます。最初は乾いて細かい白色の粉を帯びますが、まもなく平滑で湿り気を帯び、ほぼ中央付近まで条線が透けて見えるようになります。色は帯桃褐色から濃赤褐色またはぶどう酒色を帯び、特徴的な波状の切れ込みと細かい歯牙をもつ淡色の縁に向かって灰桃色に褪色します。",
+      "hymenium": "ひだは柄に直生から湾生し、密からやや疎で、柄に達する完全なひだは20–30枚あり、その間に2または3段階の長さの短い小ひだを交えます。色は白色から淡灰桃色またはぶどう酒色で、しばしば赤褐色のしみを生じ、ときに縁がより濃い赤褐色になります。担子器は4胞子性です。縁シスチジアは豊富で、細長くやや尖った先端をもつ紡錘形をしており、大きさは33–60 × 9–12 µm（ときに長さ80 µmに達します）で、側シスチジアは存在する場合も同様の形をしています。",
+      "stipe": "柄は高さ4–8 cm、太さ0.1–0.3 cmで、ほぼ上下同大、中空でもろく、つばはありません。帯桃褐色から暗赤褐色または帯紫色で、上部は幼時に淡いシナモン色の粉を密に帯びたのちに平滑となり、癒合した基部は粗い白色の毛に覆われます。折ったり傷つけたりすると、特に基部付近から暗血赤色から紫赤色の乳液を容易に分泌します。",
+      "flesh": "肉は非常に薄くもろく、淡色からぶどう酒がかった桃色で、切ったり傷つけたりすると暗血赤色から紫赤色の乳液を滲み出します。特徴的なにおいはなく、味は温和からわずかに苦みがあります。",
+      "sporePrint": "胞子紋は白色です。胞子は広楕円形で平滑、弱から中程度のアミロイド性を示し、大きさは8–11 × 5–7 µmです。",
+      "habitat": "腐生性・木材腐朽性であり、ブナやナラ類を中心とした広葉樹の樹皮が剥がれて十分に腐朽した倒木、切り株、落ち枝に密に癒合した束または小群を作って発生し、針葉樹材や生木の病変部に生じることはまれです。湿潤で日陰の枯死木に後期に定着する種であり、温帯地域では主に6月から11月にかけて、より温暖な気候では春から秋、あるいは冬にかけて子実体を形成します。",
+      "uses": "不食であり、食用価値はありません。まれに質の低い食用と記載されることもありますが、肉が極めて薄く実体がないうえ、近縁種に潜在的な毒性があるため、一般に食用は避けられます。",
+      "confusion": "Mycena sanguinolentaも赤色の乳液を出しますが、はるかに小型（傘の直径0.3–1 cm）で、広葉樹の腐朽木に束生するのではなく落葉、コケ、針葉樹の落葉上に散生し、傘の縁に波状の歯牙がなく、ひだの縁が一貫して暗褐赤色である点で異なります。Mycena inclinataは広葉樹に似た束を作り傘の縁に歯牙をもちますが、柄の下部が黄色から琥珀褐色であり赤色の乳液を出しません。Mycena polygrammaは柄に縦の溝があり乳液を欠くことで区別され、Mycena arcangelianaは乳液を欠きヨウ素様のにおいをもつ点で異なります。",
+      "notes": "菌糸体と子実体のいずれも弱い生物発光を示しますが、その光は暗順応した人間の目には弱すぎて見えず、長時間露光の写真撮影によってのみ検出されます。暗赤色の乳液には、光感受性のヘマトポジンBとその分解生成物であるヘマトポジンを主成分とし、ミセナルビンD、E、Fを含む特有のピロロキノリンアルカロイド色素が含まれており、実験室の研究で抗真菌および抗菌活性を示しています。子実体はときにタケハリカビの一種であるSpinellus fusigerに寄生され、傘が先端の暗い毛の密な輪に覆われることがあります。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%B7%E3%82%AA%E3%82%BF%E3%82%B1"
+      ],
+      "label": "チシオタケ"
+    },
+    "ko": {
+      "description": "너도밤나무와 참나무를 비롯한 활엽수의 썩은 통나무, 그루터기, 떨어진 가지에 다발로 자라는 소형 부생성 버섯이며, 침엽수에서는 매우 드물게 발생합니다. 영국, 아일랜드, 유럽 본토, 북아메리카 전역에 흔하고 널리 분포하며, 일본을 포함한 아시아와 베네수엘라에서도 기록되었습니다.",
+      "cap": "갓은 지름 1–4 cm이며, 어릴 때는 달걀형에서 원뿔형이다가 자라면서 가운데가 약간 볼록한 넓은 종형 또는 거의 반구형에 가깝게 펴집니다. 처음에는 건조하고 고운 흰색 가루가 덮여 있으나 곧 매끄럽고 습해지며 거의 가운데까지 반투명한 방사상 줄무늬가 비칩니다. 색상은 분홍빛 갈색에서 짙은 적갈색 또는 포도주빛을 띠며, 특징적인 물결 모양의 잔톱니가 있는 연한 가장자리로 갈수록 회분홍색으로 옅어집니다.",
+      "hymenium": "주름살은 대에 완전붙은형에서 홈붙은형이며 빽빽하거나 약간 성기고, 대에 닿는 온전한 주름살은 20–30개로 그사이에 2–3단의 짧은 주름살이 섞여 있습니다. 색상은 흰색에서 연한 회분홍색 또는 포도주빛이며 흔히 적갈색 얼룩이 생기고 간혹 가장자리가 더 짙은 적갈색을 띱니다. 담자기는 4포자성입니다. 연낭상체는 풍부하며 끝이 길고 약간 뾰족한 방추형으로 크기는 33–60 × 9–12 µm(간혹 길이 80 µm에 이름)이며, 측낭상체가 존재하는 경우에도 이와 유사합니다.",
+      "stipe": "대는 높이 4–8 cm, 굵기 0.1–0.3 cm로 굵기가 일정하고 속이 비어 있으며 부서지기 쉽고 턱받이가 없습니다. 분홍빛 갈색에서 짙은 적갈색 또는 자줏빛을 띠며, 윗부분은 어릴 때 연한 계피색 가루로 빽빽이 덮여 있다가 점차 매끄러워지고, 서로 붙은 밑부분에는 거친 흰색 털이 덮여 있습니다. 부러뜨리거나 자르면 특히 밑부분 근처에서 짙은 암적색에서 자적색의 유액이 쉽게 배어 나옵니다.",
+      "flesh": "살은 매우 얇고 부서지기 쉬우며 연한 색에서 포도주빛 분홍색을 띠고, 자르거나 상처를 입히면 짙은 암적색에서 자적색의 유액이 흘러나옵니다. 특별한 냄새는 없으며 맛은 순하거나 약간 씁니다.",
+      "sporePrint": "포자문은 흰색입니다. 포자는 넓은 타원형이고 매끄러우며 약한 내지 중간 정도의 아밀로이드 반응을 보이고, 크기는 8–11 × 5–7 µm입니다.",
+      "habitat": "부생성 및 목재부후성으로, 껍질이 벗겨지고 잘 썩은 활엽수—특히 너도밤나무와 참나무—의 통나무, 그루터기, 떨어진 가지에 밑동이 붙은 빽빽한 다발이나 작은 무리를 지어 자실체를 형성하며, 침엽수 목재나 살아 있는 나무의 병든 부위에서는 매우 드물게 발생합니다. 습하고 그늘진 고사목에 후기 정착하는 종으로, 온대 지역에서는 주로 6월부터 11월까지, 온화한 기후에서는 봄부터 가을 또는 겨울철에 걸쳐 발생합니다.",
+      "uses": "식용 부적합하며 요리용 가치가 없습니다. 간혹 품질이 낮은 식용 버섯으로 기재되기도 하지만, 살이 극도로 얇고 먹을 만한 부분이 거의 없으며 근연종의 잠재적 독성 때문에 일반적으로 섭취를 피합니다.",
+      "confusion": "Mycena sanguinolenta 역시 붉은 유액을 분비하지만 훨씬 작고(갓 지름 0.3–1 cm), 썩은 활엽수에 다발로 자라는 대신 낙엽, 이끼, 침엽수 잎 위에 흩어져 자라며, 갓 가장자리에 물결 모양의 잔톱니가 없고 주름살 가장자리가 일관되게 짙은 갈적색을 띱니다. Mycena inclinata는 톱니 모양의 갓 가장자리를 지닌 비슷한 활엽수 다발을 형성하지만, 대 아랫부분이 노란색에서 호박갈색이며 붉은 유액이 없습니다. Mycena polygramma는 대에 세로 홈이 있고 유액이 없는 점으로 구분되며, Mycena arcangeliana는 유액이 없고 요오드 같은 냄새가 납니다.",
+      "notes": "균사체와 자실체 모두 약한 생물발광을 보이지만, 그 빛은 어둠에 적응한 사람의 눈으로 보기에는 너무 희미하여 장노출 사진 촬영으로만 감지할 수 있습니다. 짙은 붉은 유액에는 빛에 민감한 헤마토포딘 B(haematopodin B)와 그 분해 산물인 헤마토포딘(haematopodin), 그리고 미세나루빈 D, E, F(mycenarubins D, E, F) 등 고유한 피롤로퀴놀린 알칼로이드 색소가 들어 있으며, 이들은 실험실 연구에서 항진균 및 항균 활성을 나타냅니다. 자실체는 간혹 핀곰팡이인 Spinellus fusiger에 기생당해 갓이 끝이 어두운 빽빽한 털의 후광으로 덮이기도 합니다.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "적갈색애주름버섯"
+    },
+    "lt": {
+      "description": "Smulkus, kuokštais augantis saprotrofinis grybas, pasitaikantis ant pūvančių lapuočių – ypač bukų ir ąžuolų – rąstų, kelmų ir nukritusių šakų, o ant spygliuočių tik retai. Dažnas ir plačiai paplitęs Didžiojoje Britanijoje, Airijoje, žemyninėje Europoje ir Šiaurės Amerikoje, taip pat užfiksuotas Azijoje, įskaitant Japoniją, ir Venesueloje.",
+      "cap": "1–4 cm skersmens, jauna kiaušiniška ar kūgiška, vėliau išsiskleidžianti į plačiai varpišką ar beveik iškilią su nežymiu centriniu gūbreliu. Iš pradžių sausa ir padengta smulkiomis balsvomis apnašomis, netrukus tampa lygi, drėgna ir permatomai rievėta beveik iki centro. Spalva rausvai ruda iki tamsiai raudonai rudos ar vyno raudonumo, šviesėjanti į pilkšvai rausvą ties blyškiu, būdingai karpytu ir smulkiai dantytu kraštu.",
+      "hymenium": "Lakšteliai priaugę arba prisegti, tankūs iki vidutiniškai retų; 20–30 pilno ilgio lakštelių siekia kotą, tarp jų įsiterpę trumpesni lakšteliukai dviem arba trimis eilėmis. Jie balsvi iki blyškiai pilkšvai rausvų ar vyno atspalvio, dažnai dėmėjasi raudonai rudai, o pakraščiai kartais būna tamsesni raudonai rudi. Bazidijos ketursporės; cheilocistidės gausios, verpstiškos su pailgomis beveik smailiomis viršūnėmis, 33–60 × 9–12 µm dydžio (kartais iki 80 µm ilgio), o pleurocistidės, kai jų yra, panašios.",
+      "stipe": "4–8 cm aukščio ir 0,1–0,3 cm storio, vienodo storio, tuščiaviduris, trapus ir be rinkio. Rausvai rudas iki tamsiai raudonai rudo ar rausvai violetinio; viršutinė dalis jaunystėje tankiai apibarstyta blyškiai cinamono spalvos apnašomis, vėliau tampa lygi, o suaugęs pamatas apaugęs šiurkščiais balsvais plaukeliais. Nulaužtas ar įpjautas, ypač ties pamatu, gausiai išskiria tamsiai kraujo raudonumo iki purpurinio raudonumo pieno sultis.",
+      "flesh": "Labai plona ir trapi, blyški iki vyno rausvumo, įpjauta ar sumušta išskirianti tamsiai kraujo raudonumo iki purpurinio raudonumo pieno sultis. Išskirtinio kvapo neturi, skonis švelnus iki silpnai kartoko.",
+      "sporePrint": "Sporų atspaudas baltas. Sporos plačiai elipsiškos, lygios, silpnai iki vidutiniškai amiloidinės, 8–11 × 5–7 µm dydžio.",
+      "habitat": "Saprotrofinis ir medieną ardantis grybas, augantis tankiais pamatu suaugusiais kuokštais ar nedidelėmis grupėmis ant gerai supuvusių bežievių lapuočių – ypač bukų ir ąžuolų – rąstų, kelmų ir nukritusių šakų, o ant spygliuočių medienos ar pažeistų gyvų medžių dalių tik retai. Kaip vėlyvas drėgnos, pavėsingos negyvos medienos kolonizatorius, vidutinio klimato juostoje daugiausia dera nuo birželio iki lapkričio, o švelnesnio klimato kraštuose – nuo pavasario iki rudens arba per žiemą.",
+      "uses": "Nevalgomas ir jokios kulinarinės vertės neturi. Nors kartais nurodomas kaip menkavertis valgomas grybas, jo trama itin plona ir menka, o vartoti paprastai vengiama dėl galimo giminingų rūšių toksiškumo.",
+      "confusion": "Mycena sanguinolenta taip pat išskiria rausvas sultis, tačiau yra gerokai smulkesnė (kepurėlė 0,3–1 cm skersmens), auga pavieniui ant lapų paklotės, samanų ir spygliuočių spyglių, o ne kuokštais ant pūvančios lapuočių medienos, neturi karpyto kepurėlės krašto, o jos lakštelių pakraščiai visada tamsiai rusvai raudoni. Mycena inclinata sudaro panašius kuokštus ant lapuočių su dantytu kepurėlės kraštu, tačiau jos koto apatinė dalis gelsva iki gintariškai rudos ir ji neišskiria raudonų sulčių. Mycena polygramma atskiriama pagal išilgai vagotą kotą ir sulčių nebuvimą, o Mycena arcangeliana neišskiria sulčių ir kvepia jodu.",
+      "notes": "Tiek grybiena, tiek vaisiakūniai silpnai švyti bioliuminescencija, tačiau švytėjimas per silpnas prie tamsos prisitaikiusiai žmogaus akiai ir užfiksuojamas tik ilgos ekspozicijos nuotraukose. Tamsiai raudonose sultyse yra unikalių pirolochinolino alkaloidų pigmentų – daugiausia šviesai jautraus hematopodino B ir jo skilimo produkto hematopodino, taip pat micenarubinų D, E ir F, kurie laboratoriniuose tyrimuose pasižymi priešgrybeliniu ir antimikrobiniu poveikiu. Ant vaisiakūnių kartais parazituoja pelėsinis grybas Spinellus fusiger, padengiantis kepurėles tankia tamsiaviršūnių plaukelių aureole.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://lt.wikipedia.org/wiki/Raudonsult%C4%97_%C5%A1almabud%C4%97"
+      ],
+      "label": "Raudonsultė šalmabudė"
+    },
+    "lv": {
+      "description": "Neliela, ceros augoša saprotrofa sēne, kas sastopama uz trūdošiem lapu koku — īpaši dižskābaržu un ozolu — stumbriem, celmiem un nokritušiem zariem, bet uz skujkokiem tikai reti. Bieži sastopama un plaši izplatīta Lielbritānijā, Īrijā, kontinentālajā Eiropā un Ziemeļamerikā, kā arī reģistrēta Āzijā, tostarp Japānā, un Venecuēlā.",
+      "cap": "1–4 cm plata, jaunībā olveida līdz koniska, vēlāk izplešas par plaši zvanveida vai gandrīz izliektu ar nelielu pauguru centrā. Sākumā sausa un klāta ar smalku bālganu apsarmi, drīz kļūst gluda, mitra un caurspīdīgi svītraina gandrīz līdz centram. Krāsa sārti brūna līdz tumši sarkanbrūnai vai vīnsarkanai, kļūstot pelēcīgi sārta virzienā uz bālo, raksturīgi robaino un smalki zobaino malu.",
+      "hymenium": "Lapiņas pieaugušas līdz šauri pieaugušām, ciešas līdz vidēji retām; 20–30 pilna garuma lapiņas sasniedz kātiņu, starp tām divos vai trijos līmeņos izvietotas īsākas starplapiņas. Tās ir bālganas līdz bāli pelēcīgi sārtām vai vīnsarkanām, bieži iegūst sarkanbrūnus plankumus un reizēm tumšākas sarkanbrūnas šķautnes. Bazīdijas ir četrsporu; heilocistīdas ir bagātīgas, vārpstveida ar pagarinātām gandrīz smailām galotnēm, 33–60 × 9–12 µm lielas (reizēm līdz 80 µm garas), un pleirocistīdas, kad tās ir sastopamas, ir līdzīgas.",
+      "stipe": "4–8 cm augsts un 0,1–0,3 cm resns, cilindrisks, dobs, trausls un bez gredzena. Sārti brūns līdz tumši sarkanbrūnam vai purpurkrāsas; augšdaļa jaunībā blīvi klāta ar bāli kanēļkrāsas apsarmi, vēlāk kļūst gluda, savukārt saaugusī pamatne apklāta ar rupjiem bālganiem matiņiem. Pārlaužot vai iegriežot, īpaši pie pamatnes, tas viegli izdala tumši asinsarkanu līdz purpursarkanu piensulu.",
+      "flesh": "Ļoti plāns un trausls, bāls līdz vīnsārtam, iegriežot vai saspiežot izdala tumši asinsarkanu līdz purpursarkanu piensulu. Bez izteiktas smaržas, ar maigu līdz viegli rūgtenu garšu.",
+      "sporePrint": "Sporu nospiedums ir balts. Sporas ir plaši elipsoīdas, gludas un vāji līdz vidēji amiloīdas, 8–11 × 5–7 µm lielas.",
+      "habitat": "Saprotrofa un koksni noārdoša sēne, kas aug blīvos pie pamatnes saaugušos ceros vai nelielās grupās uz stipri satrūdējušiem lapu koku — īpaši dižskābaržu un ozolu — stumbriem bez mizas, celmiem un nokritušiem zariem, un tikai reti uz skujkoku koksnes vai dzīvu koku slimajām daļām. Kā vēla mitras, ēnainas atmirušas koksnes kolonizētāja mērenā klimata joslā tā galvenokārt aug no jūnija līdz novembrim, bet maigākā klimatā — no pavasara līdz rudenim vai pārziemojot.",
+      "uses": "Neēdama un bez kulināras vērtības. Lai gan reizēm minēta kā mazvērtīga ēdama sēne, tās mīkstums ir ārkārtīgi plāns un nenozīmīgs, un no tās lietošanas parasti izvairās radniecīgo sugu iespējamā indīguma dēļ.",
+      "confusion": "Mycena sanguinolenta arī izdala sarkanīgu piensulu, taču ir daudz mazāka (cepurīte 0,3–1 cm plata), aug izkliedēti uz lapu nobirām, sūnām un skujkoku skujām, nevis ceros uz trūdošas lapu koku koksnes, tai nav robainas cepurītes malas, un lapiņu šķautnes ir vienmērīgi tumši brūnsarkanas. Mycena inclinata veido līdzīgus cerus uz lapu kokiem ar zobainu cepurītes malu, taču tās kātiņa apakšdaļa ir dzeltenīga līdz dzintarbrūnai un tā neizdala sarkanu piensulu. Mycena polygramma atšķiras ar gareniski rievotu kātiņu un piensulas trūkumu, savukārt Mycena arcangeliana neizdala piensulu un tai piemīt jodam līdzīga smarža.",
+      "notes": "Gan micēlijs, gan augļķermeņi ir vāji bioluminiscenti, tomēr spīdums ir pārāk vājš tumsai pielāgotai cilvēka acij un uztverams tikai ar ilgu fotogrāfisko ekspozīciju. Tumši sarkanā piensula satur unikālus pirolohinolīna alkaloīdu pigmentus — galvenokārt pret gaismu jutīgo hematopodīnu B un tā noārdīšanās produktu hematopodīnu, kā arī micenarubīnus D, E un F —, kas laboratorijas pētījumos uzrāda pretsēnīšu un pretmikrobu iedarbību. Uz augļķermeņiem reizēm parazitē pelējuma sēne Spinellus fusiger, kas pārklāj cepurītes ar blīvu tumšgalu matiņu oreolu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "Asins sēntiņa"
+    },
+    "nl": {
+      "description": "Een kleine, in bundels groeiende saprotrofe paddenstoel die groeit op rottende stammen, stronken en gevallen takken van loofbomen, vooral beuk en eik, en slechts zelden op naaldhout. De soort is algemeen en wijdverspreid in Groot-Brittannië, Ierland, het Europese vasteland en Noord-Amerika, en is ook waargenomen in Azië, waaronder Japan, en in Venezuela.",
+      "cap": "De hoed heeft een diameter van 1–4 cm, is jong eivormig tot kegelvormig en spreidt zich uit tot breed klokvormig of bijna gewelfd met een lichte centrale umbo. Aanvankelijk droog en bestoven met een fijn witachtig poeder, wordt hij al snel glad, vochtig en tot bijna aan het midden doorschijnend gestreept. De kleur is rozebruin tot diep roodbruin of wijnrood, naar de bleke, opvallend geschulpte en fijn getande rand toe verblekend tot grijsroze.",
+      "hymenium": "De plaatjes zijn aangehecht tot smal aangehecht en staan vrij dicht tot tamelijk ver uiteen, met 20–30 volledige plaatjes die de steel bereiken, afgewisseld met kortere tussenplaatjes in twee of drie rijen. Ze zijn witachtig tot bleek grijsroze of wijnkleurig en krijgen vaak roodbruine vlekken en soms donkerdere roodbruine sneden. De basidiën zijn viersporig; cheilocystiden zijn talrijk, spoelvormig met verlengde, vrij spitse toppen, 33–60 × 9–12 µm groot (soms tot 80 µm lang), en pleurocystiden zijn, indien aanwezig, vergelijkbaar van vorm.",
+      "stipe": "De steel is 4–8 cm hoog en 0,1–0,3 cm dik, cilindrisch, hol, breekbaar en zonder ring. Hij is rozebruin tot donker roodbruin of purperachtig van kleur; het bovenste deel is jong dicht bestoven met bleek kaneelkleurig poeder voordat het glad wordt, terwijl de vergroeide basis bezet is met grove witachtige haren. Bij breken of doorsnijden, vooral nabij de basis, scheidt de steel rijkelijk donker bloedrood tot purperrood melksap af.",
+      "flesh": "Zeer dun en breekbaar, bleek tot wijnroze, en scheidt bij elke snee of kneuzing donker bloedrood tot purperrood melksap af. Het heeft geen kenmerkende geur en een milde tot licht bittere smaak.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn breed ellipsoïde, glad en zwak tot matig amyloïde, en meten 8–11 × 5–7 µm.",
+      "habitat": "Saprotroof en houtafbrekend, vruchtend in dichte, aan de basis vergroeide bundels of kleine groepjes op sterk verrotte, schorsloze stammen, stronken en gevallen takken van loofbomen — vooral beuk en eik — en slechts zelden op naaldhout of zieke delen van levende bomen. Als late kolonisator van vochtig, beschaduwd dood hout vormt de soort in gematigde streken vooral vruchtlichamen van juni tot november, en in mildere klimaten van het voorjaar tot in de herfst of zelfs gedurende de winter.",
+      "uses": "Niet eetbaar en zonder culinaire waarde. Hoewel de soort soms wordt vermeld als eetbaar van geringe kwaliteit, is het vlees uiterst dun en weinig substantieel, en consumptie wordt over het algemeen vermeden vanwege de mogelijke giftigheid van verwante soorten.",
+      "confusion": "Mycena sanguinolenta scheidt eveneens roodachtig melksap af, maar is veel kleiner (hoed 0,3–1 cm breed), groeit verspreid op bladstrooisel, mos en naalden in plaats van in bundels op rottend loofhout, mist een geschulpte hoedrand en heeft steevast donker bruinrode plaatjessneden. Mycena inclinata vormt vergelijkbare bundels op loofhout met een getande hoedrand, maar heeft een geelachtige tot amberbruine onderste steelhelft en geen rood melksap. Mycena polygramma onderscheidt zich door de in de lengte gegroefde steel en het ontbreken van melksap, terwijl Mycena arcangeliana geen melksap heeft en een jodiumachtige geur verspreidt.",
+      "notes": "Zowel het mycelium als de vruchtlichamen zijn zwak bioluminescent, al is het schijnsel te zwak voor het aan duisternis gewende menselijk oog en alleen waarneembaar met lange fotografische belichtingen. Het donkerrode melksap bevat unieke pyrrolochinoline-alkaloïdepigmenten — voornamelijk het lichtgevoelige haematopodine B en het afbraakproduct haematopodine, samen met mycenarubinen D, E en F — die in laboratoriumstudies schimmelwerende en antimicrobiële activiteit vertonen. De vruchtlichamen worden soms geparasiteerd door de schimmel Spinellus fusiger, die de hoeden bedekt met een dichte krans van donkergepunte haren.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://nl.wikipedia.org/wiki/Grote_bloedsteelmycena"
+      ],
+      "label": "grote bloedsteelmycena"
+    },
+    "no": {
+      "description": "En liten, knippevis voksende saprotrof sopp som vokser på råtnende stokker, stubber og nedfalne greiner av løvtrær, særlig bøk og eik, og bare sjelden på bartrær. Den er vanlig og vidt utbredt i Storbritannia, Irland, på det europeiske fastlandet og i Nord-Amerika, og er også registrert i Asia, inkludert Japan, samt i Venezuela.",
+      "cap": "Hatten er 1–4 cm bred, eggformet til kjegleformet som ung, og brer seg ut til bredt klokkeformet eller nesten hvelvet med en svak pukkel i midten. Til å begynne med er den tørr og pudret med et fint hvitaktig støv, før den raskt blir glatt, fuktig og gjennomskinnelig stripet nesten inn til midten. Fargen er rosabrun til dypt rødbrun eller vinrød, og blekner til grårosa mot den lyse, karakteristisk bølgede og fint tannete kanten.",
+      "hymenium": "Skivene er tilvokste til smalt tilvokste og tette til nokså fjerne, med 20–30 gjennomgående skiver som når stilken, vekslende med kortere mellomskiver i to eller tre lengder. De er hvitaktige til blekt grårosa eller vinrøde, får ofte rødbrune flekker og av og til mørkere rødbrune egger. Basidiene er firesporede; cheilocystider er tallrike, spoleformede med forlengede, nesten spisse ender, 33–60 × 9–12 µm store (av og til opptil 80 µm lange), og pleurocystider er lignende når de forekommer.",
+      "stipe": "Stilken er 4–8 cm høy og 0,1–0,3 cm tykk, jevntykk, hul, skjør og uten ring. Den er rosabrun til mørkt rødbrun eller purpurfarget; den øvre delen er tett pudret med blekt kanelfarget støv som ung før den slites glatt, mens den sammenvokste basisen er kledd med grove hvitaktige hår. Ved brudd eller snitt, særlig nær basis, skiller den lett ut mørkt blodrød til purpurrød melkesaft.",
+      "flesh": "Svært tynt og skjørt, blekt til vinrosa, og skiller ut mørkt blodrød til purpurrød melkesaft ved ethvert snitt eller brudd. Det har ingen utpreget lukt og en mild til svakt bitter smak.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er bredt ellipsoide, glatte og svakt til moderat amyloide, og måler 8–11 × 5–7 µm.",
+      "habitat": "Saprotrof og vednedbrytende, med fruktlegemer i tette, sammenvokste knipper eller små grupper på sterkt råtne, barkløse stokker, stubber og nedfalne greiner av løvtrær — særlig bøk og eik — og bare sjelden på barved eller syke deler av levende trær. Som en sen kolonisator av fuktig, skyggefull død ved danner den fruktlegemer hovedsakelig fra juni til november i tempererte strøk, og fra vår gjennom høst eller over vinteren i mildere klima.",
+      "uses": "Ikke matsopp og uten kulinarisk verdi. Selv om den av og til oppgis som spiselig av dårlig kvalitet, er kjøttet ekstremt tynt og ubetydelig, og konsum unngås generelt på grunn av den mulige giftigheten hos nærstående arter.",
+      "confusion": "Mycena sanguinolenta skiller også ut rødlig melkesaft, men er mye mindre (hatt 0,3–1 cm bred), vokser spredt på løvstrø, mose og barnåler i stedet for i knipper på råtnende løvved, mangler bølget hattekant og har gjennomgående mørkt brunrøde skiveegger. Mycena inclinata danner lignende knipper på løvved med tannet hattekant, men har en gulaktig til ravbrun nedre stilkdel og ingen rød melkesaft. Mycena polygramma skilles ved sin langsfurede stilk og mangel på melkesaft, mens Mycena arcangeliana mangler melkesaft og har en jodlignende lukt.",
+      "notes": "Både mycelet og fruktlegemene er svakt bioluminescerende, men lyset er for svakt for det mørketilpassede menneskelige øyet og kan bare påvises med lange fotografiske eksponeringer. Den mørkerøde melkesaften inneholder unike pyrrolokinolinalkaloid-pigmenter — hovedsakelig det lysfølsomme hematopodin B og nedbrytningsproduktet hematopodin sammen med mycenarubinene D, E og F — som viser soppdrepende og antimikrobiell aktivitet i laboratoriestudier. Fruktlegemene parasitteres av og til av muggsoppen Spinellus fusiger, som dekker hattene med en tett glorie av mørkspissede hår.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "blodhette"
+    },
+    "pl": {
+      "description": "Drobny, rosnący kępkowo grzyb saprotroficzny występujący na rozkładających się kłodach, pniakach i opadłych gałęziach drzew liściastych, zwłaszcza buków i dębów, a tylko rzadko na iglastych. Pospolity i szeroko rozpowszechniony w Wielkiej Brytanii, Irlandii, kontynentalnej Europie i Ameryce Północnej; odnotowano go również w Azji, w tym w Japonii, oraz w Wenezueli.",
+      "cap": "Osiąga 1–4 cm średnicy; za młodu jajowaty do stożkowatego, później rozpościera się do szeroko dzwonkowatego lub niemal wypukłego z niewielkim garbem pośrodku. Początkowo suchy i oprószony drobnym białawym nalotem, wkrótce staje się gładki, wilgotny i prześwitująco prążkowany niemal do samego środka. Barwy różowobrązowej do ciemnoczerwonobrązowej lub winnej, jaśniejącej ku szaroróżowej w stronę bladego, wyraźnie karbowanego i drobno ząbkowanego brzegu.",
+      "hymenium": "Blaszki są przyrośnięte do wąsko przyrośniętych i gęste do średnio rzadkich; 20–30 pełnych blaszek dochodzi do trzonu, przedzielonych krótszymi blaszeczkami w dwóch lub trzech rzędach. Są białawe do bladoszaroróżowych lub winnych, często z czerwonobrązowymi plamami i niekiedy ciemniejszym czerwonobrązowym ostrzem. Podstawki są czterozarodnikowe; cheilocystydy liczne, wrzecionowate z wydłużonymi, lekko zaostrzonymi wierzchołkami, o wymiarach 33–60 × 9–12 µm (wyjątkowo do 80 µm długości), a pleurocystydy są podobne, jeśli występują.",
+      "stipe": "Osiąga 4–8 cm wysokości i 0,1–0,3 cm grubości, jest równogruby, pusty w środku, kruchy i pozbawiony pierścienia. Różowobrązowy do ciemnoczerwonobrązowego lub purpurowego; górna część jest za młodu gęsto oprószona bladocynamonowym nalotem, zanim zetrze się do gładkości, natomiast zrośnięta podstawa jest pokryta szorstkimi, białawymi włoskami. Po przełamaniu lub przekrojeniu, zwłaszcza przy podstawie, obficie wydziela ciemnokrwistoczerwony do purpurowoczerwonego sok mleczny.",
+      "flesh": "Bardzo cienki i kruchy, blady do winnoróżowego, po każdym przekrojeniu lub uszkodzeniu wydzielający ciemnokrwistoczerwony do purpurowoczerwonego sok mleczny. Bez wyraźnego zapachu, o smaku łagodnym do lekko gorzkawego.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są szeroko elipsoidalne, gładkie i słabo do umiarkowanie amyloidalne, o wymiarach 8–11 × 5–7 µm.",
+      "habitat": "Saprotroficzny i rozkładający drewno, owocnikujący w gęstych, zrośniętych kępach lub niewielkich grupach na silnie rozłożonych, pozbawionych kory kłodach, pniakach i opadłych gałęziach drzew liściastych — zwłaszcza buków i dębów — a tylko rzadko na drewnie iglastym lub chorych częściach żywych drzew. Jako późny kolonizator wilgotnego, zacienionego martwego drewna owocnikuje w klimacie umiarkowanym głównie od czerwca do listopada, a w łagodniejszym klimacie od wiosny do jesieni lub także zimą.",
+      "uses": "Niejadalny i bez wartości kulinarnej. Choć bywa niekiedy wymieniany jako jadalny niskiej jakości, jego miąższ jest niezwykle cienki i mało wydajny, a spożywania na ogół się unika ze względu na potencjalną toksyczność gatunków pokrewnych.",
+      "confusion": "Mycena sanguinolenta również wydziela czerwonawy sok mleczny, ale jest znacznie mniejsza (kapelusz 0,3–1 cm średnicy), rośnie w rozproszeniu na ściółce liściastej, mchu i igliwiu zamiast kępkowo na rozkładającym się drewnie liściastym, nie ma karbowanego brzegu kapelusza i ma stale ciemnobrązowoczerwone ostrza blaszek. Mycena inclinata tworzy podobne kępy na drewnie liściastym i ma ząbkowany brzeg kapelusza, lecz dolna część jej trzonu jest żółtawa do bursztynowobrązowej i nie wydziela czerwonego soku mlecznego. Mycena polygramma różni się podłużnie prążkowanym trzonem i brakiem soku mlecznego, natomiast Mycena arcangeliana nie wydziela soku mlecznego i ma zapach zbliżony do jodu.",
+      "notes": "Zarówno grzybnia, jak i owocniki wykazują słabą bioluminescencję, jednak poświata jest zbyt nikła dla zaadaptowanego do ciemności ludzkiego oka i można ją wykryć jedynie przy długich czasach naświetlania fotograficznego. Ciemnoczerwony sok mleczny zawiera unikalne barwniki alkaloidowe z grupy pirolochinolin — głównie światłoczułą hematopodynę B i produkt jej rozpadu hematopodynę, wraz z mycenarubinami D, E i F — które w badaniach laboratoryjnych wykazują działanie przeciwgrzybicze i przeciwdrobnoustrojowe. Na owocnikach sporadycznie pasożytuje pleśń Spinellus fusiger, pokrywająca kapelusze gęstą otoczką włosków z ciemnymi główkami.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://pl.wikipedia.org/wiki/Grzyb%C3%B3wka_krwista"
+      ],
+      "label": "Grzybówka krwista"
+    },
+    "pt": {
+      "description": "Pequeno cogumelo saprotrófico, de crescimento cespitoso, que se desenvolve em troncos em decomposição, cepos e ramos caídos de folhosas, sobretudo faia e carvalho, e apenas raramente em coníferas. Comum e amplamente distribuído na Grã-Bretanha, na Irlanda, na Europa continental e na América do Norte, foi também registado na Ásia, incluindo o Japão, e na Venezuela.",
+      "cap": "Mede 1–4 cm de diâmetro, ovoide a cónico quando jovem, abrindo-se depois para largamente campanulado ou quase convexo com um ligeiro umbo central. Inicialmente seco e polvilhado por um pó esbranquiçado fino, torna-se depressa liso, húmido e estriado por transparência quase até ao centro. A cor varia entre o castanho-rosado e o castanho-avermelhado escuro ou vináceo, desvanecendo para rosa-acinzentado junto à margem pálida, distintamente recortada e finamente denticulada.",
+      "hymenium": "As lâminas são adnatas a adnexas e apertadas a moderadamente espaçadas, com 20–30 lâminas completas a atingir o estipe, intercaladas com lamélulas mais curtas em duas ou três séries. São esbranquiçadas a rosa-acinzentado pálido ou vináceas, desenvolvendo frequentemente manchas castanho-avermelhadas e, por vezes, arestas castanho-avermelhadas mais escuras. Os basídios são tetraspóricos; os queilocistídios são abundantes, fusiformes com ápices alongados subagudos, medindo 33–60 × 9–12 µm (ocasionalmente até 80 µm de comprimento), e os pleurocistídios, quando presentes, são semelhantes.",
+      "stipe": "Mede 4–8 cm de altura e 0,1–0,3 cm de espessura, cilíndrico, oco, frágil e sem anel. De cor castanho-rosada a castanho-avermelhada escura ou purpúrea, a parte superior apresenta-se densamente polvilhada de canela-pálido na juventude antes de ficar lisa, enquanto a base fundida é revestida de pelos esbranquiçados grosseiros. Quando partido ou cortado, sobretudo perto da base, exsuda facilmente um látex vermelho-sangue escuro a vermelho-purpúreo.",
+      "flesh": "Muito fina e frágil, pálida a rosa-vináceo, libertando látex vermelho-sangue escuro a vermelho-purpúreo sempre que é cortada ou pisada. Não tem odor distintivo e o sabor é suave a ligeiramente amargo.",
+      "sporePrint": "A esporada é branca. Os esporos são largamente elipsoidais, lisos e fraca a moderadamente amiloides, medindo 8–11 × 5–7 µm.",
+      "habitat": "Saprotrófico e lignícola, frutifica em tufos densos fundidos na base ou em pequenos grupos sobre troncos descascados bem decompostos, cepos e ramos caídos de folhosas — em especial faia e carvalho — e apenas raramente sobre madeira de coníferas ou partes doentes de árvores vivas. Como colonizador tardio de madeira morta húmida e sombria, frutifica sobretudo de junho a novembro nas regiões temperadas, e da primavera ao outono ou durante o inverno em climas mais amenos.",
+      "uses": "Não comestível e sem valor culinário. Embora por vezes referido como comestível de fraca qualidade, a carne é extremamente fina e inconsistente, e o seu consumo é geralmente evitado devido à potencial toxicidade de espécies próximas.",
+      "confusion": "Mycena sanguinolenta também exsuda látex avermelhado, mas é muito mais pequena (chapéu com 0,3–1 cm de diâmetro), cresce dispersa em folhada, musgo e agulhas de coníferas em vez de em tufos sobre madeira de folhosas em decomposição, não tem a margem do chapéu recortada e apresenta arestas das lâminas constantemente castanho-avermelhadas escuras. Mycena inclinata forma tufos semelhantes em folhosas com margem do chapéu denticulada, mas tem a parte inferior do estipe amarelada a castanho-âmbar e não produz látex vermelho. Mycena polygramma distingue-se pelo estipe estriado longitudinalmente e pela ausência de látex, enquanto Mycena arcangeliana não tem látex e liberta um odor a iodo.",
+      "notes": "Tanto o micélio como os corpos frutíferos são fracamente bioluminescentes, embora o brilho seja demasiado ténue para o olho humano adaptado à escuridão e apenas detetável com longas exposições fotográficas. O látex vermelho-escuro contém pigmentos alcaloides pirroloquinolínicos únicos — principalmente a hematopodina B, sensível à luz, e o seu produto de degradação hematopodina, juntamente com as micenarrubinas D, E e F — que demonstram atividade antifúngica e antimicrobiana em estudos laboratoriais. Os corpos frutíferos são ocasionalmente parasitados pelo bolor Spinellus fusiger, que cobre os chapéus com um halo denso de filamentos de ponta escura.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică, saprotrofă, care crește în tufe pe trunchiuri în descompunere, cioate și ramuri căzute de foioase, în special fag și stejar, și doar rar pe conifere. Comună și larg răspândită în Marea Britanie, Irlanda, Europa continentală și America de Nord, a fost semnalată și în Asia, inclusiv în Japonia, precum și în Venezuela.",
+      "cap": "Măsoară 1–4 cm în diametru, ovoid până la conic în tinerețe, deschizându-se apoi într-o formă larg campanulată sau aproape convexă, cu un ușor gurgui central. Inițial uscat și pudrat cu o pulbere fină albicioasă, devine curând neted, umed și striat prin transparență aproape până la centru. Culoarea variază de la brun-rozaliu la brun-roșcat închis sau vinaceu, decolorându-se spre roz-cenușiu către marginea palidă, caracteristic festonată și fin dințată.",
+      "hymenium": "Lamelele sunt adnate până la adnexe și dese până la moderat distanțate, cu 20–30 de lamele întregi care ajung la picior, intercalate cu lamelule mai scurte dispuse pe două sau trei niveluri. Sunt albicioase până la roz-cenușiu pal sau vinacee, pătându-se adesea în brun-roșcat și având uneori muchiile brun-roșcat mai închis. Bazidiile sunt tetrasporice; cheilocistidele sunt abundente, fusiforme cu vârfuri alungite subascuțite, măsurând 33–60 × 9–12 µm (ocazional până la 80 µm lungime), iar pleurocistidele, atunci când sunt prezente, sunt asemănătoare.",
+      "stipe": "Măsoară 4–8 cm înălțime și 0,1–0,3 cm grosime, cilindric, gol pe dinăuntru, fragil și fără inel. De culoare brun-rozalie până la brun-roșcat închis sau purpurie, partea superioară este dens pudrată cu o pulbere scorțișorie pală în tinerețe înainte de a deveni netedă, în timp ce baza concrescută este acoperită cu peri albicioși aspri. La rupere sau tăiere, mai ales aproape de bază, exudă cu ușurință un latex roșu-sângeriu închis până la roșu-purpuriu.",
+      "flesh": "Foarte subțire și fragilă, palidă până la roz-vinaceu, eliminând latex roșu-sângeriu închis până la roșu-purpuriu ori de câte ori este tăiată sau lovită. Nu are un miros distinctiv, iar gustul este blând până la ușor amar.",
+      "sporePrint": "Amprenta sporală este albă. Sporii sunt larg elipsoidali, netezi și slab până la moderat amiloizi, măsurând 8–11 × 5–7 µm.",
+      "habitat": "Saprotrofă și lignicolă, fructifică în tufe dense concrescute la bază sau în grupuri mici pe trunchiuri decojite bine descompuse, cioate și ramuri căzute de foioase — în special fag și stejar — și doar rar pe lemn de conifere sau pe părți bolnave ale arborilor vii. Fiind un colonizator tardiv al lemnului mort umed și umbrit, fructifică în principal din iunie până în noiembrie în regiunile temperate și din primăvară până toamna sau pe parcursul iernii în climatele mai blânde.",
+      "uses": "Necomestibilă și lipsită de valoare culinară. Deși este menționată uneori ca fiind comestibilă de calitate slabă, carnea sa este extrem de subțire și lipsită de consistență, iar consumul este în general evitat din cauza potențialei toxicități a speciilor înrudite.",
+      "confusion": "Mycena sanguinolenta exudă și ea latex roșiatic, dar este mult mai mică (pălărie de 0,3–1 cm în diametru), crește dispersată pe litieră de frunze, mușchi și ace de conifere mai degrabă decât în tufe pe lemn de foioase în descompunere, nu are marginea pălăriei festonată și prezintă constant muchii ale lamelelor brun-roșcat închis. Mycena inclinata formează tufe asemănătoare pe foioase cu marginea pălăriei dințată, dar are partea inferioară a piciorului gălbuie până la brun-chihlimbarie și nu are latex roșu. Mycena polygramma se deosebește prin piciorul striat longitudinal și lipsa latexului, în timp ce Mycena arcangeliana nu are latex și are un miros asemănător iodului.",
+      "notes": "Atât miceliul, cât și corpurile fructifere sunt slab bioluminiscente, însă strălucirea este prea slabă pentru ochiul uman adaptat la întuneric și poate fi detectată doar prin expuneri fotografice lungi. Latexul roșu închis conține pigmenți alcaloizi pirolochinolinici unici — în principal hematopodina B, sensibilă la lumină, și produsul său de degradare hematopodina, împreună cu micenarubinele D, E și F — care manifestă activitate antifungică și antimicrobiană în studii de laborator. Corpurile fructifere sunt uneori parazitate de mucegaiul Spinellus fusiger, care acoperă pălăriile cu un halou dens de peri cu vârfuri întunecate.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой сапротрофный гриб, растущий скученными группами на разлагающихся стволах, пнях и опавших ветвях лиственных деревьев, особенно бука и дуба, и лишь изредка на хвойных породах. Обычен и широко распространен в Великобритании, Ирландии, материковой Европе и Северной Америке; отмечен также в Азии, включая Японию, и в Венесуэле.",
+      "cap": "Диаметром 1–4 см, в молодости яйцевидная или коническая, позднее раскрывается до ширококолокольчатой или почти выпуклой с небольшим центральным бугорком. Сначала сухая и покрытая тонким беловатым мучнистым налетом, она вскоре становится гладкой, влажной и просвечивающе-полосатой почти до центра. Окраска от розовато-коричневой до темно-красно-коричневой или винной, светлеющая до серовато-розовой к бледному, характерно фестончатому и мелкозубчатому краю.",
+      "hymenium": "Пластинки приросшие или узкоприросшие, частые или умеренно редкие; 20–30 полных пластинок доходят до ножки, чередуясь с более короткими пластиночками в два или три яруса. Они беловатые или бледно-серовато-розовые либо винного оттенка, часто покрываются красно-коричневыми пятнами и иногда имеют более темный красно-коричневый край. Базидии четырехспоровые; хейлоцистиды многочисленные, веретеновидные, с вытянутыми заостренными верхушками, размером 33–60 × 9–12 мкм (иногда до 80 мкм в длину), а плевроцистиды, когда присутствуют, сходного строения.",
+      "stipe": "Высотой 4–8 см и толщиной 0,1–0,3 см, цилиндрическая, полая, хрупкая, без кольца. Розовато-коричневая до темно-красно-коричневой или пурпурной, в верхней части в молодости густо покрыта бледно-коричным мучнистым налетом, который позднее стирается до гладкости, тогда как сросшееся основание опушено грубыми беловатыми волосками. При надломе или срезе, особенно у основания, легко выделяет темно-кроваво-красный до пурпурно-красного млечный сок.",
+      "flesh": "Очень тонкая и хрупкая, бледная до винно-розовой, выделяющая темно-кроваво-красный до пурпурно-красного млечный сок при любом повреждении или срезе. Без выраженного запаха, со слабым или слегка горьковатым вкусом.",
+      "sporePrint": "Споровый порошок белый. Споры широкоэллипсоидные, гладкие, слабо- или умеренно амилоидные, размером 8–11 × 5–7 мкм.",
+      "habitat": "Сапротрофный и дереворазрушающий вид, плодоносящий плотными сросшимися пучками или небольшими группами на сильно разложившихся, лишенных коры стволах, пнях и опавших ветвях лиственных пород — особенно бука и дуба — и лишь изредка на древесине хвойных или пораженных участках живых деревьев. Как поздний колонизатор влажной затененной мертвой древесины, плодоносит главным образом с июня по ноябрь в умеренных широтах и с весны до осени или в течение зимы в более мягком климате.",
+      "uses": "Несъедобный гриб, не имеющий кулинарной ценности. Хотя иногда его указывают как съедобный низкого качества, его мякоть крайне тонкая и незначительная, а употребления обычно избегают из-за потенциальной токсичности родственных видов.",
+      "confusion": "Mycena sanguinolenta также выделяет красноватый млечный сок, но значительно мельче (шляпка 0,3–1 см в диаметре), растет рассеянно на листовом опаде, мху и хвое, а не пучками на разлагающейся лиственной древесине, не имеет фестончатого края шляпки и неизменно обладает темно-коричнево-красным краем пластинок. Mycena inclinata образует сходные пучки на лиственной древесине и имеет зубчатый край шляпки, но отличается желтоватой до янтарно-коричневой нижней частью ножки и отсутствием красного млечного сока. Mycena polygramma отличается продольно-бороздчатой ножкой и отсутствием млечного сока, а Mycena arcangeliana лишена млечного сока и обладает йодным запахом.",
+      "notes": "Как мицелий, так и плодовые тела обладают слабой биолюминесценцией, однако свечение слишком тусклое для адаптированного к темноте человеческого глаза и фиксируется лишь при длительной фотовыдержке. Темно-красный млечный сок содержит уникальные пирролохинолиновые алкалоидные пигменты — прежде всего светочувствительный гематоподин B и продукт его распада гематоподин, наряду с миценарубинами D, E и F, — проявляющие противогрибковую и антимикробную активность в лабораторных исследованиях. Плодовые тела иногда поражаются плесневым грибом Spinellus fusiger, покрывающим шляпки густым ореолом волосков с темными головками.",
+      "names": [
+        "Мицена кровавоножковая"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%86%D0%B5%D0%BD%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%D1%8F%D0%BD%D0%BE%D0%BD%D0%BE%D0%B6%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F"
+      ],
+      "label": "Мицена кровяноножковая"
+    },
+    "sk": {
+      "description": "Drobná, trsovito rastúca saprotrofná huba, ktorá sa vyskytuje na tlejúcich kmeňoch, pňoch a popadaných konároch listnatých stromov, najmä bukov a dubov, a len zriedkavo na ihličnanoch. Je bežná a široko rozšírená v Británii, Írsku, kontinentálnej Európe a Severnej Amerike; zaznamenaná bola aj v Ázii vrátane Japonska a vo Venezuele.",
+      "cap": "Meria 1–4 cm v priemere, za mladi je vajcovitý až kužeľovitý, neskôr sa rozprestiera do široko zvoncovitého až takmer klenutého tvaru s nevýrazným stredovým hrboľom. Spočiatku je suchý a poprášený jemným belavým práškom, čoskoro však olysieva, je vlhký a presvitavo ryhovaný takmer až do stredu. Sfarbenie je ružovohnedé až tmavočervenohnedé alebo vínové, smerom k bledému, výrazne vrúbkovanému a jemne zúbkatému okraju bledne do sivoružova.",
+      "hymenium": "Lupene sú prirastené až úzko prirastené a husté až stredne riedke, s 20–30 celými lupeňmi dosahujúcimi k hlúbiku, medzi ktorými sú v dvoch až troch radoch kratšie lupienky. Sú belavé až bledo sivoružové alebo vínové, často s červenohnedými škvrnami a občas s tmavším červenohnedým ostrím. Bazídiá sú štvorvýtrusné; cheilocystidy sú hojné, vretenovité s predĺženými zašpicatenými vrcholmi, merajú 33–60 × 9–12 µm (ojedinele až 80 µm na dĺžku), a pleurocystidy sú im podobné, ak sú prítomné.",
+      "stipe": "Meria 4–8 cm na výšku a 0,1–0,3 cm na hrúbku, je valcovitý, dutý, krehký a bez prsteňa. Sfarbený je ružovohnedo až tmavočervenohnedo alebo purpurovo; horná časť je za mladi husto poprášená bledoškoricovým práškom a neskôr olysieva, zatiaľ čo zrastená báza je pokrytá hrubými belavými chĺpkami. Pri zlomení alebo poranení, najmä pri báze, ochotne roní tmavé krvavočervené až purpurovočervené mlieko.",
+      "flesh": "Veľmi tenká a krehká, bledá až vínovoružová, pri každom rozkrojení alebo otlačení roní tmavé krvavočervené až purpurovočervené mlieko. Nemá výraznú vôňu a chuť je mierna až slabo horkastá.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú široko elipsoidné, hladké a slabo až stredne amyloidné, merajú 8–11 × 5–7 µm.",
+      "habitat": "Saprotrofná a drevokazná huba, ktorá plodí v hustých zrastených trsoch alebo malých skupinách na silne rozložených, odkôrnených kmeňoch, pňoch a popadaných konároch listnatých drevín — najmä bukov a dubov — a len zriedkavo na dreve ihličnanov alebo na chorých častiach živých stromov. Ako neskorý kolonizátor vlhkého, zatieneného mŕtveho dreva plodí v miernom pásme prevažne od júna do novembra a v miernejších oblastiach od jari do jesene alebo aj cez zimu.",
+      "uses": "Nejedlá a bez kulinárskej hodnoty. Hoci sa občas uvádza ako jedlá nízkej kvality, jej dužina je mimoriadne tenká a nevýdatná a konzumácii sa všeobecne vyhýba pre možnú toxicitu príbuzných druhov.",
+      "confusion": "Mycena sanguinolenta taktiež roní červenkasté mlieko, je však oveľa drobnejšia (klobúk 0,3–1 cm v priemere), rastie roztrúsene na listovom opade, machu a ihličí namiesto trsov na tlejúcom listnatom dreve, nemá vrúbkovaný okraj klobúka a má stále tmavo hnedočervené ostrie lupeňov. Mycena inclinata tvorí podobné trsy na listnatom dreve a má zúbkatý okraj klobúka, ale spodnú časť hlúbika má žltkastú až jantárovohnedú a neroní červené mlieko. Mycena polygramma sa odlišuje pozdĺžne ryhovaným hlúbikom a absenciou mlieka, zatiaľ čo Mycena arcangeliana mlieko neroní a má jódový pach.",
+      "notes": "Podhubie aj plodnice sú slabo bioluminiscenčné, žiara je však pre ľudské oko prispôsobené tme príliš slabá a možno ju zachytiť len dlhou fotografickou expozíciou. Tmavočervené mlieko obsahuje jedinečné pyrolochinolínové alkaloidné farbivá — najmä na svetlo citlivý hematopodín B a jeho rozkladný produkt hematopodín spolu s mycenarubínmi D, E a F — ktoré v laboratórnych štúdiách vykazujú protihubovú a antimikrobiálnu aktivitu. Plodnice občas parazituje pleseň Spinellus fusiger, ktorá pokrýva klobúky hustým závojom vlákien s tmavými hlavičkami.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames"
+      ],
+      "label": "prilbička krvavomliečna"
+    },
+    "sl": {
+      "description": "Majhna, šopasto rastoča saprotrofna goba, ki uspeva na trohnečih deblih, štorih in odpadlih vejah listavcev, zlasti bukve in hrasta, le redko pa na iglavcih. Pogosta in široko razširjena je po Veliki Britaniji, Irski, celinski Evropi in Severni Ameriki, zabeležena pa je bila tudi v Aziji, vključno z Japonsko, ter v Venezueli.",
+      "cap": "Meri 1–4 cm v premeru; sprva je jajčast do stožčast, pozneje se razpre v široko zvonastega ali skoraj izbočenega z rahlo osrednjo grbico. Sprva je suh in poprhnjen s finim belkastim prahom, kmalu pa postane gladek, vlažen in prosojno nažlebkan skoraj do sredine. Barva je rožnato rjava do temno rdečerjava ali vinsko rdeča ter proti bledemu, izrazito valovito narebrenemu in drobno nazobčanemu robu bledi v sivo rožnato.",
+      "hymenium": "Lističi so prirasli do ozko prirasli in gosti do srednje redki; do beta sega 20–30 celih lističev, med katerimi so v dveh ali treh vrstah krajši lističi. So belkasti do bledo sivo rožnati ali vinsko rdečkasti, pogosto dobijo rdečerjave madeže in včasih temnejšo rdečerjavo ostrinko. Bazidiji so štiritrosni; heilocistide so številne, vretenaste s podaljšanimi koničastimi vrhovi, merijo 33–60 × 9–12 µm (občasno do 80 µm v dolžino), plevrocistide pa so podobne, kadar so prisotne.",
+      "stipe": "Meri 4–8 cm v višino in 0,1–0,3 cm v debelino, je valjast, votel, krhek in brez obročka. Je rožnato rjav do temno rdečerjav ali škrlaten; zgornji del je v mladosti gosto poprhnjen z bledo cimetastim prahom, preden postane gladek, medtem ko je zraslo dnišče poraslo z grobimi belkastimi dlačicami. Ob prelomu ali zarezu, zlasti pri dnišču, zlahka izloča temno krvavo rdeč do škrlatno rdeč mleček.",
+      "flesh": "Zelo tanko in krhko, bledo do vinsko rožnato, ob vsakem rezu ali poškodbi izloča temno krvavo rdeč do škrlatno rdeč mleček. Nima izrazitega vonja, okus pa je mil do rahlo grenak.",
+      "sporePrint": "Trosni prah je bel. Trosi so široko elipsoidni, gladki in šibko do zmerno amiloidni, merijo 8–11 × 5–7 µm.",
+      "habitat": "Saprotrofna goba in lesni razkrojevalec, ki plodi v gostih zraslih šopih ali manjših skupinah na močno strohnelih, olupljenih deblih, štorih in odpadlih vejah listavcev — zlasti bukve in hrasta — ter le redko na lesu iglavcev ali obolelih delih živih dreves. Kot pozni naseljevalec vlažnega, senčnega odmrlega lesa plodi v zmernem pasu predvsem od junija do novembra, v milejših podnebjih pa od pomladi do jeseni ali tudi čez zimo.",
+      "uses": "Neužitna in brez kulinarične vrednosti. Čeprav je občasno navedena kot užitna slabše kakovosti, je njeno meso izjemno tanko in skromno, uživanju pa se na splošno izogibajo zaradi možne strupenosti sorodnih vrst.",
+      "confusion": "Mycena sanguinolenta prav tako izloča rdečkast mleček, vendar je precej manjša (klobuk 0,3–1 cm v premeru), raste raztreseno na listnem opadu, mahu in iglicah namesto v šopih na trohnečem listnatem lesu, nima valovito nazobčanega roba klobuka in ima stalno temno rjavordečo ostrinko lističev. Mycena inclinata tvori podobne šope na listnatem lesu z nazobčanim robom klobuka, vendar ima spodnji del beta rumenkast do jantarno rjav in ne izloča rdečega mlečka. Mycena polygramma se loči po vzdolžno nažlebkanem betu in odsotnosti mlečka, medtem ko Mycena arcangeliana ne izloča mlečka in ima vonj po jodu.",
+      "notes": "Micelij in trosnjaki so šibko bioluminiscentni, vendar je sij prešibak za človeško oko, prilagojeno temi, in ga je mogoče zaznati le z dolgimi fotografskimi osvetlitvami. Temno rdeči mleček vsebuje edinstvena pirolokinolinska alkaloidna barvila — predvsem na svetlobo občutljivi hematopodin B in njegov razgradni produkt hematopodin skupaj z micenarubini D, E in F — ki v laboratorijskih raziskavah kažejo protiglivično in protimikrobno delovanje. Na trosnjakih občasno zajeda plesen Spinellus fusiger, ki klobuke prekrije z gostim vencem temnovrhih laskov.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://sl.wikipedia.org/wiki/Krvobetna_%C4%8Deladica"
+      ],
+      "label": "krvobetna čeladica"
+    },
+    "sr": {
+      "description": "Ситна, бусенасто растућа сапротрофна гљива која расте на трулим деблима, пањевима и опалим гранама листопадног дрвећа, нарочито букве и храста, а тек ретко на четинарима. Честа је и широко распрострањена широм Британије, Ирске, континенталне Европе и Северне Америке, а забележена је и у Азији, укључујући Јапан, као и у Венецуели.",
+      "cap": "Пречника 1–4 cm, у младости јајолик до купаст, касније се шири у широко звонаст или готово испупчен облик са благом средишњом грбицом. У почетку је сув и посут финим беличастим прахом, али убрзо постаје гладак, влажан и прозирно наребран готово до средишта. Боје је ружичастосмеђе до тамноцрвеносмеђе или винскоцрвене, бледећи ка сивкасторужичастој према бледом, изразито таласасто назубљеном и фино зупчастом рубу.",
+      "hymenium": "Листићи су прирасли до уско прирасли и густи до умерено ретки, са 20–30 пуних листића који допиру до дршке, између којих се у два до три реда налазе краћи листићи. Беличасти су до бледо сивкасторужичасти или винскоцрвенкасти, често са црвеносмеђим мрљама и повремено тамнијом црвеносмеђом оштрицом. Базидије су четвороспорне; хеилоцистиде су бројне, вретенасте са издуженим суженим врховима, величине 33–60 × 9–12 µm (повремено до 80 µm дужине), а плеуроцистиде су сличне када су присутне.",
+      "stipe": "Висока 4–8 cm и дебела 0,1–0,3 cm, једнаке дебљине, шупља, крхка и без прстена. Ружичастосмеђа до тамноцрвеносмеђа или пурпурна; горњи део је у младости густо посут бледим циметастим прахом пре него што постане гладак, док је срасла основа обрасла грубим беличастим длачицама. Када се преломи или засече, нарочито при основи, обилно испушта тамно крвавоцрвени до пурпурноцрвени млечни сок.",
+      "flesh": "Веома танко и крхко, бледо до винскоружичасто, при сваком пресеку или оштећењу испушта тамно крвавоцрвени до пурпурноцрвени млечни сок. Нема израженог мириса, а укус је благ до благо горак.",
+      "sporePrint": "Отисак спора је бео. Споре су широко елипсоидне, глатке и слабо до умерено амилоидне, величине 8–11 × 5–7 µm.",
+      "habitat": "Сапротрофна и лигниколна гљива која плоди у густим сраслим бусенима или мањим групама на јако иструлелим, огољеним деблима, пањевима и опалим гранама листопадног дрвећа — нарочито букве и храста — а тек ретко на дрвету четинара или оболелим деловима живих стабала. Као касни колонизатор влажног, сеновитог мртвог дрвета плоди у умереним пределима углавном од јуна до новембра, а у блажим поднебљима од пролећа до јесени или и током зиме.",
+      "uses": "Нејестива и без кулинарске вредности. Иако се повремено наводи као јестива слабог квалитета, њено месо је изразито танко и незнатно, а конзумација се углавном избегава због могуће токсичности сродних врста.",
+      "confusion": "Mycena sanguinolenta такође испушта црвенкасти млечни сок, али је знатно ситнија (шешир 0,3–1 cm у пречнику), расте распршено на лишћу, маховини и иглицама уместо у бусенима на трулом листопадном дрвету, нема таласасто назубљен руб шешира и има постојано тамно смеђецрвену оштрицу листића. Mycena inclinata ствара сличне бусене на листопадном дрвету са зупчастим рубом шешира, али има жућкасти до ћилибарносмеђи доњи део дршке и не испушта црвени млечни сок. Mycena polygramma се разликује по уздужно избразданој дршци и одсуству млечног сока, док Mycena arcangeliana нема млечни сок и има мирис налик на јод.",
+      "notes": "И мицелијум и плодна тела су слабо биолуминисцентни, али је сјај преслаб за људско око прилагођено тами и може се открити само дугим фотографским експозицијама. Тамноцрвени млечни сок садржи јединствене пиролохинолинске алкалоидне пигменте — пре свега на светлост осетљиви хематоподин B и његов производ разградње хематоподин, заједно са миценарубинима D, E и F — који у лабораторијским испитивањима показују антигљивично и антимикробно деловање. На плодним телима повремено паразитира буђ Spinellus fusiger, која шешире прекрива густим венцем длачица са тамним врховима.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, tuvad saprotrof svamp som växer på murknande stammar, stubbar och nedfallna grenar av lövträd, särskilt bok och ek, och endast sällan på barrträd. Den är vanlig och vitt utbredd i Storbritannien, Irland, på det europeiska fastlandet och i Nordamerika, och har även påträffats i Asien, inklusive Japan, samt i Venezuela.",
+      "cap": "Hatten är 1–4 cm bred, äggformad till kägelformad som ung och breder ut sig till brett klockformad eller nästan välvd med en svag puckel i mitten. Till en början är den torr och pudrad med ett fint vitaktigt puder, men blir snart slät, fuktig och genomskinligt strimmig nästan ända in till mitten. Färgen är rosabrun till djupt rödbrun eller vinröd och bleknar till grårosa mot den ljusa, karakteristiskt naggade och fint tandade kanten.",
+      "hymenium": "Skivorna är vidväxta till urnupna och tätt till tämligen glest ställda, med 20–30 genomgående skivor som når foten, varvade med kortare mellanskivor i två eller tre längder. De är vitaktiga till blekt grårosa eller vinröda, får ofta rödbruna fläckar och ibland mörkare rödbruna eggar. Basidierna är fyrsporiga; cheilocystider är talrika, spolformade med utdragna, nästan spetsiga toppar, 33–60 × 9–12 µm stora (ibland upp till 80 µm långa), och pleurocystider är likartade när de förekommer.",
+      "stipe": "Foten är 4–8 cm hög och 0,1–0,3 cm tjock, jämntjock, ihålig, bräcklig och saknar ring. Den är rosabrun till mörkt rödbrun eller purpurfärgad; den övre delen är tätt pudrad med blekt kanelfärgat puder som ung innan den nöts slät, medan den sammanvuxna basen är klädd med grova vitaktiga hår. Vid brott eller snitt, särskilt nära basen, utsöndrar den rikligt med mörkt blodröd till purpurröd mjölksaft.",
+      "flesh": "Mycket tunt och skört, blekt till vinrosa, och utsöndrar mörkt blodröd till purpurröd mjölksaft så snart det skärs eller skadas. Det har ingen utpräglad lukt och en mild till lätt bitter smak.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är brett ellipsoida, släta och svagt till måttligt amyloida, 8–11 × 5–7 µm stora.",
+      "habitat": "Saprotrof och vedlevande, med fruktkroppar i täta, sammanvuxna tuvor eller små grupper på väl murknade, barklösa stammar, stubbar och nedfallna grenar av lövträd — särskilt bok och ek — och endast sällan på barrved eller sjuka delar av levande träd. Som en sen kolonisatör av fuktig, skuggig död ved bildar den fruktkroppar huvudsakligen från juni till november i tempererade trakter, och från vår till höst eller över vintern i mildare klimat.",
+      "uses": "Oätlig och utan kulinariskt värde. Även om den ibland anges som ätlig av låg kvalitet är köttet extremt tunt och oansenligt, och förtäring undviks generellt på grund av den möjliga giftigheten hos närstående arter.",
+      "confusion": "Mycena sanguinolenta utsöndrar också rödaktig mjölksaft, men är mycket mindre (hatt 0,3–1 cm bred), växer spritt på lövförna, mossa och barr i stället för i tuvor på murknande lövved, saknar naggad hattkant och har genomgående mörkt brunröda skiveggar. Mycena inclinata bildar liknande tuvor på lövved med tandad hattkant, men har en gulaktig till bärnstensbrun nedre fotdel och ingen röd mjölksaft. Mycena polygramma skiljs genom sin längdfårade fot och avsaknad av mjölksaft, medan Mycena arcangeliana saknar mjölksaft och har en jodliknande lukt.",
+      "notes": "Både mycelet och fruktkropparna är svagt bioluminiscenta, men skenet är för svagt för det mörkeranpassade mänskliga ögat och kan endast påvisas med långa fotografiska exponeringar. Den mörkröda mjölksaften innehåller unika pyrrolokinolinalkaloidpigment — främst det ljuskänsliga hematopodin B och dess nedbrytningsprodukt hematopodin samt mycenarubinerna D, E och F — som uppvisar svamphämmande och antimikrobiell aktivitet i laboratoriestudier. Fruktkropparna parasiteras ibland av mögelsvampen Spinellus fusiger, som täcker hattarna med en tät gloria av mörkspetsade hår.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://sv.wikipedia.org/wiki/Blodh%C3%A4tta"
+      ],
+      "label": "blodhätta"
+    },
+    "tr": {
+      "description": "Özellikle kayın ve meşe olmak üzere yaprak döken ağaçların çürüyen kütükleri, gövdeleri ve düşmüş dalları üzerinde, iğne yapraklılarda ise yalnızca nadiren kümeler halinde yetişen küçük, saprotrof bir mantardır. Britanya, İrlanda, kıta Avrupası ve Kuzey Amerika boyunca yaygın ve boldur; ayrıca Japonya dahil Asya'da ve Venezuela'da da kaydedilmiştir.",
+      "cap": "Çapı 1–4 cm olup gençken yumurtamsı ile konik arasındadır, büyüdükçe merkezinde hafif bir çıkıntı bulunan geniş çan biçimine veya neredeyse dışbükey şekle açılır. Başlangıçta kuru ve ince beyazımsı bir tozla kaplıyken kısa sürede pürüzsüz, nemli ve neredeyse merkeze kadar yarı saydam çizgili hale gelir. Rengi pembemsi kahverengiden koyu kızıl kahverengiye veya şarap rengine kadar değişir; soluk, belirgin biçimde dilimli ve ince dişli kenarına doğru grimsi pembeye açılır.",
+      "hymenium": "Lameller sapa genişçe veya darca bağlı ve sık ile orta aralıklı arasındadır; sapa ulaşan 20–30 tam uzunlukta lamel, iki veya üç kademede dizilmiş daha kısa lamellulalarla almaşık bulunur. Beyazımsıdan soluk grimsi pembeye veya şarap rengine dönüktür, sıklıkla kızıl kahverengi lekeler oluşturur ve zaman zaman daha koyu kızıl kahverengi kenarlara sahiptir. Bazidiyumlar dört sporludur; keilosistidiyumlar bol, iğ biçimli, uzamış sivriye yakın uçlu ve 33–60 × 9–12 µm (bazen 80 µm uzunluğa kadar) ölçülerindedir; pleurosistidiyumlar mevcut olduğunda benzer yapıdadır.",
+      "stipe": "4–8 cm boyunda ve 0,1–0,3 cm kalınlığında, eşit kalınlıkta, içi boş, kırılgan ve yüzüksüzdür. Pembemsi kahverengiden koyu kızıl kahverengiye veya morumsuya uzanan renkte olup gençken üst kısmı yoğun biçimde soluk tarçın rengi tozla kaplıdır ve zamanla aşınarak pürüzsüzleşir; tabanda kaynaşmış kısım ise kaba beyazımsı tüylerle örtülüdür. Özellikle tabana yakın yerden kırıldığında veya kesildiğinde kolayca koyu kan kırmızısından morumsu kırmızıya dönük süt çıkarır.",
+      "flesh": "Etli kısım çok ince ve kırılgan, soluk renkten şarap pembesine dönüktür; kesildiğinde veya zedelendiğinde koyu kan kırmızısından morumsu kırmızıya kadar değişen renkte süt sızdırır. Belirgin bir kokusu yoktur; tadı hafif ile hafifçe acı arasındadır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar geniş elipsoit, pürüzsüz ve zayıf ile orta derecede amiloid olup 8–11 × 5–7 µm ölçülerindedir.",
+      "habitat": "Saprotrof ve odun çürüten bir türdür; özellikle kayın ve meşe gibi yaprak döken sert ağaçların iyice çürümüş, kabuksuz gövdeleri, kütükleri ve düşmüş dalları üzerinde, yalnızca nadiren iğne yapraklı odunlarda veya canlı ağaçların hastalıklı kısımlarında yoğun kaynaşmış kümeler ya da küçük gruplar halinde meyve verir. Nemli ve gölgeli ölü odunun geç dönem kolonizatörü olarak ılıman bölgelerde başlıca haziran ile kasım arasında, daha ılıman iklimlerde ise ilkbahardan sonbahara kadar veya kış boyunca meyve verir.",
+      "uses": "Yenmez ve mutfak değeri yoktur. Zaman zaman düşük kaliteli yenilebilir türler arasında listelense de etli kısmı son derece ince ve yetersizdir; ayrıca akraba türlerin olası zehirliliği nedeniyle tüketiminden genellikle kaçınılır.",
+      "confusion": "Mycena sanguinolenta da kırmızımsı süt salgılar, ancak çok daha küçüktür (şapka çapı 0,3–1 cm), çürüyen sert odun üzerinde kümeler halinde değil yaprak döküntüsü, yosun ve çam iğneleri üzerinde dağınık olarak büyür, dilimli şapka kenarından yoksundur ve her zaman koyu kahverengimsi kırmızı lamel kenarlarına sahiptir. Mycena inclinata sert odun üzerinde benzer kümeler oluşturur ve dişli bir şapka kenarına sahiptir, ancak alt sapı sarımsıdan kehribar kahverengisine dönüktür ve kırmızı süt salgılamaz. Mycena polygramma boyuna oluklu sapı ve süt yokluğu ile ayrılır; Mycena arcangeliana ise süt salgılamaz ve iyot benzeri bir kokuya sahiptir.",
+      "notes": "Hem miselyum hem de meyve gövdeleri zayıf biçimde biyolüminesandır, ancak ışıltı karanlığa alışmış insan gözü için bile fazla sönüktür ve yalnızca uzun pozlamalı fotoğrafçılıkla saptanabilir. Koyu kırmızı süt, laboratuvar çalışmalarında antifungal ve antimikrobiyal etkinlik gösteren benzersiz pirolokinolin alkaloid pigmentleri — başta ışığa duyarlı hematopodin B ve onun parçalanma ürünü hematopodin ile birlikte misenarubin D, E ve F — içerir. Meyve gövdeleri zaman zaman şapkaları koyu uçlu tüylerden oluşan yoğun bir hale ile kaplayan Spinellus fusiger küf mantarı tarafından parazitlenir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий сапротрофний гриб, що росте скупченими групами на розкладених стовбурах, пнях і опалих гілках листяних дерев, особливо бука й дуба, і лише зрідка на хвойних породах. Звичайний і широко поширений у Великій Британії, Ірландії, материковій Європі та Північній Америці; зафіксований також в Азії, зокрема в Японії, та у Венесуелі.",
+      "cap": "Діаметром 1–4 см, у молодості яйцеподібна або конічна, згодом розкривається до широкодзвоникоподібної чи майже опуклої з невеликим центральним горбиком. Спочатку суха і присипана дрібним білуватим нальотом, вона невдовзі стає гладенькою, вологою та напівпрозоро-смугастою майже до центру. Забарвлення від рожевувато-коричневого до темно-червоно-коричневого або винного, світлішає до сірувато-рожевого ближче до блідого, характерно фестончастого та дрібнозубчастого краю.",
+      "hymenium": "Пластинки прирослі або вузькоприрослі, густі або помірно рідкі; 20–30 повних пластинок доходять до ніжки, чергуючись із коротшими пластиночками у два чи три яруси. Вони білуваті або блідо-сірувато-рожеві чи винні, часто вкриваються червоно-коричневими плямами й іноді мають темніший червоно-коричневий край. Базидії чотириспорові; хейлоцистиди численні, веретеноподібні, з витягнутими загостреними верхівками, розміром 33–60 × 9–12 мкм (інколи до 80 мкм завдовжки), а плевроцистиди, коли наявні, подібні за формою.",
+      "stipe": "Заввишки 4–8 см і завтовшки 0,1–0,3 см, рівна, порожниста, крихка, без кільця. Рожевувато-коричнева до темно-червоно-коричневої або пурпурової, у верхній частині в молодості густо вкрита блідо-коричним борошнистим нальотом, який згодом стирається до гладкості, тоді як зросла основа опушена грубими білуватими волосками. При розламуванні або розрізанні, особливо біля основи, рясно виділяє темно-криваво-червоний до пурпурово-червоного молочний сік.",
+      "flesh": "Дуже тонкий і крихкий м'якуш, блідий до винно-рожевого, який виділяє темно-криваво-червоний до пурпурово-червоного молочний сік при розрізанні чи пошкодженні. Без виразного запаху, зі слабким або злегка гіркуватим смаком.",
+      "sporePrint": "Споровий порошок білий. Спори широко-еліпсоїдні, гладенькі, слабко- або помірно амілоїдні, розміром 8–11 × 5–7 мкм.",
+      "habitat": "Сапротрофний і дереворуйнівний вид, що плодоносить щільними зрослими пучками або невеликими групами на сильно розкладених, позбавлених кори стовбурах, пнях і опалих гілках листяних порід — особливо бука й дуба — та лише зрідка на деревині хвойних або уражених ділянках живих дерев. Як пізній колонізатор вологої затіненої мертвої деревини, плодоносить переважно з червня по листопад у помірних регіонах, а в м'якшому кліматі — з весни до осені або впродовж зими.",
+      "uses": "Неїстівний гриб, що не має кулінарної цінності. Хоча його іноді згадують як їстівний низької якості, м'якуш надзвичайно тонкий і неістотний, а споживання зазвичай уникають через потенційну токсичність споріднених видів.",
+      "confusion": "Mycena sanguinolenta також виділяє червонуватий молочний сік, але значно дрібніша (шапинка 0,3–1 см у діаметрі), росте розсіяно на листяному опаді, моху та хвої, а не пучками на розкладеній листяній деревині, не має фестончастого краю шапинки й завжди має темно-коричнево-червоний край пластинок. Mycena inclinata утворює подібні пучки на листяній деревині та має зубчастий край шапинки, але вирізняється жовтуватою до бурштиново-коричневої нижньою частиною ніжки й відсутністю червоного молочного соку. Mycena polygramma відрізняється поздовжньо-борозенчастою ніжкою та відсутністю молочного соку, тоді як Mycena arcangeliana не має молочного соку й вирізняється йодним запахом.",
+      "notes": "І міцелій, і плодові тіла мають слабку біолюмінесценцію, проте світіння надто тьмяне для адаптованого до темряви людського ока й виявляється лише за тривалої фотографічної витримки. Темно-червоний молочний сік містить унікальні піролохінолінові алкалоїдні пігменти — передусім світлочутливий гематоподин B і продукт його розпаду гематоподин разом із міценарубінами D, E та F, — які виявляють протигрибкову й антимікробну активність у лабораторних дослідженнях. На плодових тілах іноді паразитує цвілевий гриб Spinellus fusiger, укриваючи шапинки густим ореолом волосків із темними верхівками.",
+      "names": [
+        "Міцена кривавонога"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%86%D0%B5%D0%BD%D0%B0_%D0%BA%D1%80%D0%BE%D0%B2%27%D1%8F%D0%BD%D0%BE%D0%BD%D1%96%D0%B6%D0%BA%D0%BE%D0%B2%D0%B0"
+      ],
+      "label": "Міцена кров'яноніжкова"
+    },
+    "zh": {
+      "description": "一種小型、叢生的腐生真菌，生長於闊葉樹（尤其是山毛櫸與櫟樹）腐朽的倒木、樹樁和落枝上，僅極少數見於針葉樹。廣泛且常見於英國、愛爾蘭、歐洲大陸與北美洲，在包括日本在內的亞洲地區以及委內瑞拉亦有記錄。",
+      "cap": "菌蓋直徑1–4 cm，幼時呈卵形至圓錐形，展開後呈寬鐘形或近凸形，中央具微弱隆起。初期乾燥並覆有細白粉，不久轉為平滑、濕潤，且具幾乎延伸至中央的半透明條紋。顏色為粉褐色至深紅褐色或酒紅色，向蒼白、具明顯波狀齒緣與細齒的邊緣漸淡為灰粉紅色。",
+      "hymenium": "菌褶直生至彎生，排列緊密至稍疏，達菌柄的完整菌褶有20–30枚，其間夾雜兩至三層較短的小菌褶。顏色呈白色至淡灰粉紅色或酒紅色，常出現紅褐色斑漬，偶爾具較深的紅褐色褶緣。擔子具四孢子；緣囊狀體豐富，呈紡錘形並具細長近尖頂端，大小為33–60 × 9–12 µm（偶可長達80 µm），側囊狀體存在時形態相似。",
+      "stipe": "菌柄高4–8 cm，粗0.1–0.3 cm，上下等粗、中空、脆弱，無菌環。顏色為粉褐色至深紅褐色或紫褐色，上部幼時密被淡肉桂色細粉，隨後脫落轉為平滑，基部癒合並覆有粗硬白毛。折斷或切開時（尤其是基部附近），極易滲出深血紅色至紫紅色的乳汁。",
+      "flesh": "菌肉極薄且脆弱，呈淡色至酒紅粉紅色，凡切開或碰傷即滲出深血紅色至紫紅色乳汁。無明顯氣味，味道溫和至微苦。",
+      "sporePrint": "孢子印為白色。孢子呈寬橢圓形，平滑，具弱至中度類澱粉質反應，大小為8–11 × 5–7 µm。",
+      "habitat": "腐生且為木腐菌，在去皮且高度腐朽的闊葉硬木倒木、樹樁與落枝（尤其是山毛櫸與櫟樹）上形成基部癒合的密集叢或小群，僅極少生於針葉木材或活樹的病變部位。作為潮濕陰涼枯木的後期定殖者，在溫帶地區主要於六月至十一月出菇，而在氣候較溫和的地區則可從春季持續至秋季或越冬。",
+      "uses": "不可食，無烹飪價值。儘管偶爾被列為品質低劣的可食菌，其菌肉極為單薄無實質，且因近緣種可能具毒性，一般避免食用。",
+      "confusion": "Mycena sanguinolenta同樣會滲出紅色乳汁，但體型小得多（菌蓋直徑0.3–1 cm），散生於落葉層、苔蘚與針葉上而非叢生於腐朽硬木上，菌蓋邊緣無波狀齒緣，且菌褶邊緣始終呈深褐紅色。Mycena inclinata亦於硬木上形成具齒狀菌蓋邊緣的相似叢群，但菌柄下部呈黃色至琥珀褐色且無紅色乳汁。Mycena polygramma可憑其具縱溝的菌柄及無乳汁加以區分，而Mycena arcangeliana無乳汁且具碘酒般氣味。",
+      "notes": "菌絲體與子實體皆具微弱生物發光現象，但其微光過於暗淡，即使已適應黑暗的人眼也無法察覺，僅能透過長時間曝光攝影偵測。深紅色乳汁含有獨特的吡咯喹啉生物鹼色素——主要為對光敏感的血足素B（haematopodin B）及其分解產物血足素（haematopodin），以及小菇紅素D、E與F（mycenarubins D、E、F）——在實驗室研究中展現抗真菌與抗菌活性。子實體偶爾會受大頭針黴Spinellus fusiger寄生，使菌蓋覆上一層深色頂端細毛組成的濃密光環。",
+      "names": [
+        "紅汁小菇",
+        "红紫柄小菇",
+        "血红小菇"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2526942/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1516674",
+        "https://zh.wikipedia.org/wiki/%E7%B4%85%E7%B4%AB%E6%9F%84%E5%B0%8F%E8%8F%87"
+      ],
+      "label": "紅紫柄小菇"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus haematopus",
+      "author": "Pers.",
+      "year": 1800,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Galactopus haematopus",
+      "author": "(Pers.) Earle ex Murrill",
+      "year": 1916,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 283,
+  "citation": "Führ. Pilzk. (Zerbst): 108 (1871)"
+},
+{
+  "name": "Hygrophorus hypothejus",
+  "author": "(Fr.) Fr.",
+  "family": "Hygrophoraceae",
+  "genus": "Hygrophorus",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Hygrophoraceae",
+    "Hygrophorus"
+  ],
+  "summary": [
+    "Agaricales",
+    "Hygrophoraceae",
+    "Hygrophorus"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 3.0,
+  "capTo": 6.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.4,
+  "fruitingFrom": 10,
+  "fruitingTo": 12,
+  "label": {
+    "en": "herald of winter",
+    "bg": "кехлибарена гъба",
+    "cs": "šťavnatka pomrazka",
+    "da": "frost-sneglehat",
+    "de": "Frost-Schneckling",
+    "es": "higróforo de láminas amarillas",
+    "et": "sügis-limanutt",
+    "fi": "hallavahakas",
+    "fr": "hygrophore à lames jaune soufre",
+    "hr": "kasna puževica",
+    "hu": "fagyálló csigagomba",
+    "ja": "シモフリヌメリガサ",
+    "lt": "šalninė guotė",
+    "lv": "salnas gliemezene",
+    "nl": "Dennenslijmkop",
+    "no": "frostvokssopp",
+    "pl": "wodnicha późna",
+    "ru": "гигрофор поздний",
+    "sk": "šťavnačka mrazová",
+    "sl": "pozna polževka",
+    "sr": "жута пужевица",
+    "sv": "frostvaxskivling",
+    "uk": "гігрофор пізній",
+    "zh": "青黃蠟傘"
+  },
+  "names": {
+    "en": [
+      "herald of the winter",
+      "olive-brown waxy cap",
+      "late fall waxy cap",
+      "yellow-gilled waxcap"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Gelbblättriger Schneckling"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "hygrophore jaunissant"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "гигрофор бурый",
+      "мокрица"
+    ],
+    "sk": [],
+    "sl": [
+      "zmrzalka"
+    ],
+    "sr": [],
+    "sv": [
+      "frostvaxing"
+    ],
+    "tr": [],
+    "uk": [
+      "мокриця бура"
+    ],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=175092",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=175092",
+      "https://www.gbif.org/species/2538748",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3NC26",
+      "https://www.wikidata.org/wiki/Q1364735",
+      "https://www.first-nature.com/fungi/hygrophorus-hypothejus.php",
+      "https://www.mykoweb.com/CAF/species/Hygrophorus_hypothejus.html",
+      "https://en.wikipedia.org/wiki/Hygrophorus_hypothejus",
+      "https://www.mycodb.fr/fiche.php?genre=Hygrophorus&espece=hypothejus",
+      "https://www.myko.cz/myko-atlas/Hygrophorus-hypothejus/",
+      "https://de.wikipedia.org/wiki/Frost-Schneckling",
+      "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_pomrazka",
+      "https://pl.wikipedia.org/wiki/Wodnicha_p%C3%B3%C5%BAna",
+      "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%BF%D0%BE%D0%B7%D0%B4%D0%BD%D0%B8%D0%B9"
+    ],
+    "ar": [],
+    "bg": [
+      "https://manatarka.org/hygrophorus-hypothejus/"
+    ],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Hygrophorus-hypothejus/",
+      "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_pomrazka"
+    ],
+    "da": [
+      "https://svampe.databasen.org/taxon/63646"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Frost-Schneckling"
+    ],
+    "es": [
+      "https://ipt.gbif.es/resource?r=iberian-fungi",
+      "https://www.gbif.org/species/2538748"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/S%C3%BCgis-limanutt"
+    ],
+    "fa": [],
+    "fi": [
+      "https://laji.fi/taxon/MX.95420",
+      "https://fi.wikipedia.org/wiki/Hallavahakas"
+    ],
+    "fr": [
+      "https://www.mycodb.fr/fiche.php?genre=Hygrophorus&espece=hypothejus",
+      "https://www.gbif.org/species/2538748"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://mycolsoc.hr/wp-content/uploads/2014/04/Crveni-popis-gljiva-Hrvatske.pdf"
+    ],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Fagy%C3%A1ll%C3%B3_csigagomba"
+    ],
+    "id": [],
+    "it": [
+      "https://it.wikipedia.org/wiki/Hygrophorus_hypothejus"
+    ],
+    "ja": [
+      "https://www.gbif.org/species/2538748",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3NC26"
+    ],
+    "ko": [],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/%C5%A0alnin%C4%97_guot%C4%97"
+    ],
+    "lv": [
+      "https://www.latvijasdaba.lv/senes/hygrophorus-hypothejus-fr-fr-fr/",
+      "https://lv.wikipedia.org/wiki/Salnas_gliemezene"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Dennenslijmkop"
+    ],
+    "no": [
+      "https://artsdatabanken.no/arter/takson/36865",
+      "https://www.wikidata.org/wiki/Q1364735"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Wodnicha_p%C3%B3%C5%BAna"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Hygrophorus_hypothejus"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%BF%D0%BE%D0%B7%D0%B4%D0%BD%D0%B8%D0%B9"
+    ],
+    "sk": [],
+    "sl": [
+      "https://www.gobe.si/Gobe/HygrophorusHypothejus",
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf"
+    ],
+    "sr": [
+      "https://sr.wikipedia.org/wiki/%D0%96%D1%83%D1%82%D0%B0_%D0%BF%D1%83%D0%B6%D0%B5%D0%B2%D0%B8%D1%86%D0%B0"
+    ],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Frostvaxskivling",
+      "https://artfakta.se/taxa/1685/taxonomi"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%BF%D1%96%D0%B7%D0%BD%D1%96%D0%B9"
+    ],
+    "zh": [
+      "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/201805/W020180926382629921552.pdf",
+      "https://www.wikidata.org/wiki/Q1364735"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_1.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_hypothejus_(Herald_of_Winter)_(50582351013).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_2.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_hypothejus_(Herald_of_Winter)_(50582351298).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_3.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lukas_Large_-_Herald_of_Winter_-_Hygrophorus_hypothejus_(51695626976).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_4.webp",
+      "author": "Olli Niemitalo",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_hypothejus_side_view.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_5.webp",
+      "author": "Gerhard Koller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2012-03-19_Hygrophorus_hypothejus_(Fr.)_Fr_206339.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_1.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_hypothejus_(Herald_of_Winter)_(50582351013).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_2.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_hypothejus_(Herald_of_Winter)_(50582351298).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_3.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lukas_Large_-_Herald_of_Winter_-_Hygrophorus_hypothejus_(51695626976).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_4.webp",
+      "author": "Olli Niemitalo",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_hypothejus_side_view.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_hypothejus/Hygrophorus_hypothejus_5.webp",
+      "author": "Gerhard Koller",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-03-19_Hygrophorus_hypothejus_(Fr.)_Fr_206339.jpg"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "herald of winter",
+      "names": [
+        "herald of the winter",
+        "olive-brown waxy cap",
+        "late fall waxy cap",
+        "yellow-gilled waxcap"
+      ],
+      "description": "A late-season, gregarious ectomycorrhizal agaric that fruits on the ground in coniferous and mixed pine woodlands, often appearing in abundance after the first autumn frosts. Widespread across temperate and boreal Europe, especially common in northern regions and Britain, with closely related populations also recorded in eastern Asia and North America.",
+      "cap": "3–6 cm wide (occasionally as narrow as 1 cm or up to 8–10 cm), convex to bell-shaped with an inrolled margin when young, expanding to flat or slightly depressed in the centre, sometimes retaining a low central umbo and a wavy margin in maturity. The smooth to faintly radially fibrillose surface is coated in a thick, glossy layer of slime when wet, coloured olive-brown to dark brown at the centre and paling to yellowish-ochre or yellow toward the margin; weathered fruit bodies often fade largely yellow as the dark glutinous layer washes away.",
+      "hymenium": "Gills are adnate to distinctly decurrent, thick, broad, waxy, and widely spaced. Initially whitish to cream, they turn pale sulphur-yellow to golden-yellow or peach-orange with age, becoming deeper and more brownish in older or frost-exposed specimens. Basidia are four-spored with clamp connections; cystidia are absent.",
+      "stipe": "4–8 cm tall (occasionally up to 10 cm) and 0.5–1.4 cm thick (rarely down to 0.3 cm), cylindrical, often slightly curved or tapering toward the base, solid at first and becoming narrowly hollow with age. Pale yellow to sulphur-yellow, sometimes tinged orange or pinkish near the base, it is coated in translucent brownish-yellow slime below an evanescent glutinous ring zone on the upper third; the apex above the ring zone is dry, paler, and finely fibrillose. As the slime dries or cracks on the lower stipe, it can form faint banded patterns.",
+      "flesh": "Thin, soft, and somewhat fibrous in the stipe, white to pale yellowish and distinctly yellowish beneath the cap cuticle. The odour is mild or faintly fruity and sweet, and the taste is mild.",
+      "sporePrint": "White. Spores measure 7–10 × 4–5.5 µm, ellipsoid to subcylindrical, smooth, hyaline, and inamyloid.",
+      "habitat": "Ectomycorrhizal with pines, especially two-needle pines such as Scots pine (Pinus sylvestris), growing on poor, acidic, or sandy soils among pine needles, moss, and along compacted woodland tracks in coniferous and mixed forests. It fruits gregariously or in clusters late in the year, chiefly from October to December—often following the first night frosts and sometimes persisting into January in mild winters, with earlier appearances from August or September in cooler regions.",
+      "uses": "Edible and valued by late-season foragers for its mild, pleasant flavour when few other woodland fungi remain, though its thick slimy coating makes it variable in texture unless wiped or peeled before cooking. Suitable for soups, sauces, mixed dishes, pickling, or drying.",
+      "confusion": "Hygrophorus olivaceoalbus grows mainly with spruce from summer into autumn and has white gills and a white stipe marbled with dark olive-brown glutinous bands. Hygrophorus lucorum and Hygrophorus speciosus fruit strictly under larch and have brighter lemon-yellow or vivid orange-red caps. Hygrophorus discoideus has a more ochre-brown cap with a darker reddish-brown centre, whitish to cream gills, and a dry to only slightly viscid whitish stipe. Gomphidius glutinosus has a thicker grey-brown to purplish-brown slimy cap, decurrent gills that darken to smoky grey-black and separate easily from the cap, a bright chrome-yellow stipe base, and a smoky-black spore print.",
+      "notes": "Molecular studies of Hygrophorus section Aurei indicate that true Hygrophorus hypothejus is centred in Europe, while Mediterranean populations have been separated as Hygrophorus meridionalis and North American material is largely referable to Hygrophorus boyeri or Hygrophorus siccipes. Fruit bodies tolerate light overnight frosts and intensify in yellow and orange hues after cold spells, occasionally emerging through light snow.",
+      "sourceUrls": [
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=175092",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=175092",
+        "https://www.gbif.org/species/2538748",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3NC26",
+        "https://www.wikidata.org/wiki/Q1364735",
+        "https://www.first-nature.com/fungi/hygrophorus-hypothejus.php",
+        "https://www.mykoweb.com/CAF/species/Hygrophorus_hypothejus.html",
+        "https://en.wikipedia.org/wiki/Hygrophorus_hypothejus",
+        "https://www.mycodb.fr/fiche.php?genre=Hygrophorus&espece=hypothejus",
+        "https://www.myko.cz/myko-atlas/Hygrophorus-hypothejus/",
+        "https://de.wikipedia.org/wiki/Frost-Schneckling",
+        "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_pomrazka",
+        "https://pl.wikipedia.org/wiki/Wodnicha_p%C3%B3%C5%BAna",
+        "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%BF%D0%BE%D0%B7%D0%B4%D0%BD%D0%B8%D0%B9"
+      ]
+    },
+    "ar": {
+      "label": null,
+      "names": [],
+      "description": "فطر صفائحي جذري خارجي (إكتوميكوريزي) متأخر الموسم ينمو في مجموعات على الأرض في غابات الصنوبريات وغابات الصنوبر المختلطة، ويظهر غالباً بوفرة بعد أولى موجات الصقيع الخريفية. ينتشر على نطاق واسع في أنحاء أوروبا المعتدلة والشمالية، ويكثر بوجه خاص في المناطق الشمالية وبريطانيا، كما سُجّلت مجموعات وثيقة الصلة به في شرق آسيا وأمريكا الشمالية.",
+      "cap": "يتراوح عرض القبعة بين ٣–٦ سم (وأحياناً بضيق ١ سم أو حتى ٨–١٠ سم)، وتكون محدّبة إلى جرسية الشكل ذات حافة ملتفة نحو الداخل عندما تكون فتية، ثم تنبسط لتصبح مسطحة أو مقعّرة قليلاً في المركز، وتحتفظ أحياناً بحدبة مركزية منخفضة وحافة متموجة عند النضج. يغطي السطح الأملس أو ذو الألياف الشعاعية الخفيفة طبقة سميكة لامعة من المادة اللزجة عند البلل، ويتلون بالبني الزيتوني إلى البني الداكن في المركز، ثم يبهت إلى الأصفر المغري أو الأصفر نحو الحافة؛ وغالباً ما تبهت الأجسام الثمرية المتأثرة بالعوامل الجوية لتغدو صفراء في معظمها مع انغسال الطبقة اللزجة الداكنة.",
+      "hymenium": "الصفائح متصلة بالساق إلى هابطة عليها بوضوح، سميكة، عريضة، شمعية، ومتباعدة. تكون في البداية مائلة إلى البياض أو كريمية، ثم تتحول مع التقدم في العمر إلى أصفر كبريتي باهت ثم أصفر ذهبي أو برتقالي خوخي، وتزداد قتامة وميلاً إلى البني في العينات المسنّة أو المعرضة للصقيع. الدعامات (الباسيديومات) رباعية الأبواغ وذات مشابك؛ والسيستيدات غائبة.",
+      "stipe": "يتراوح طول الساق بين ٤–٨ سم (وأحياناً حتى ١٠ سم) وسماكتها بين ٠٫٥–١٫٤ سم (ونادراً ما تنزل إلى ٠٫٣ سم)، وهي أسطوانية، وغالباً ما تكون منحنية قليلاً أو مستدقة نحو القاعدة، ومصمتة في البداية ثم تصبح مجوفة بضيق مع التقدم في العمر. لونها أصفر باهت إلى أصفر كبريتي، وتتشرب أحياناً بمسحة برتقالية أو وردية قرب القاعدة، وتغطيها مادة لزجة بنية مصفرة شبه شفافة أسفل نطاق حلقي لزج سريع الزوال في الثلث العلوي؛ أما القمة فوق النطاق الحلقي فتكون جافة وأكثر شحوباً وذات ألياف دقيقة. ومع جفاف المادة اللزجة أو تشققها على الجزء السفلي من الساق، قد تشكّل أنماطاً شريطية باهتة.",
+      "flesh": "اللحم رقيق وطري وليفي بعض الشيء في الساق، لونه أبيض إلى مصفر باهت، ومصفر بوضوح أسفل قشرة القبعة. الرائحة معتدلة أو فاكهية وحلوة خفيفة، والطعم معتدل.",
+      "sporePrint": "أبيض. تقيس الأبواغ ٧–١٠ × ٤–٥٫٥ ميكرومتر، وهي إهليلجية إلى شبه أسطوانية، ملساء، شفافة، وغير نشوية (غير أميلويدية).",
+      "habitat": "متكافل جذرياً خارجياً (إكتوميكوريزي) مع أشجار الصنوبر، ولا سيما الصنوبريات ثنائية الإبر مثل الصنوبر البري (Pinus sylvestris)، وينمو على الترب الفقيرة أو الحمضية أو الرملية بين إبر الصنوبر والطحالب وعلى طول المسارات الحرجية المرصوصة في الغابات الصنوبرية والمختلطة. يُثمر في مجموعات أو عناقيد في أواخر العام، وغالباً من أكتوبر إلى ديسمبر—كثيراً ما يعقب أولى موجات الصقيع الليلي وقد يستمر أحياناً حتى يناير في فصول الشتاء المعتدلة، مع ظهور أبكر بدءاً من أغسطس أو سبتمبر في المناطق الأكثر برودة.",
+      "uses": "صالح للأكل ويحظى بتقدير جامعي الفطر في أواخر الموسم لمذاقه المعتدل اللطيف في وقت لا تبقى فيه سوى قلة من فطريات الغابات الأخرى، غير أن طبقته اللزجة السميكة تجعل قوامه متفاوتاً ما لم يُمسح أو يُقشّر قبل الطهي. يصلح للشوربات والصلصات والأطباق المختلطة والتخليل والتجفيف.",
+      "confusion": "ينمو Hygrophorus olivaceoalbus أساساً مع التنوب من الصيف حتى الخريف، وله صفائح بيضاء وساق بيضاء مرقشة بأشرطة لزجة بنية زيتونية داكنة. أما Hygrophorus lucorum وHygrophorus speciosus فيُثمران حصراً تحت الأرزية، ولهما قبعات أكثر إشراقاً بلون أصفر ليموني أو برتقالي محمر زاهٍ. ولدى Hygrophorus discoideus قبعة أكثر ميلاً إلى البني المغري بمركز بني محمر داكن، وصفائح مائلة إلى البياض أو كريمية، وساق مائلة إلى البياض جافة إلى لزجة قليلاً فقط. بينما يتميز Gomphidius glutinosus بقبعة لزجة أكثر سماكة بلون رمادي بني إلى بني أرجواني، وصفائح هابطة تغمق إلى رمادي مسود دخاني وتنفصل بسهولة عن القبعة، وقاعدة ساق صفراء كرومية زاهية، وطبعة أبواغ سوداء دخانية.",
+      "notes": "تشير الدراسات الجزيئية لقسم Aurei من جنس Hygrophorus إلى أن النوع الحقيقي Hygrophorus hypothejus يتركز في أوروبا، في حين فُصلت المجموعات المتوسطية بوصفها Hygrophorus meridionalis، بينما تعود معظم العينات في أمريكا الشمالية إلى Hygrophorus boyeri أو Hygrophorus siccipes. تتحمل الأجسام الثمرية الصقيع الليلي الخفيف وتزداد درجاتها الصفراء والبرتقالية حدة بعد موجات البرد، وقد تنبثق أحياناً من خلال طبقة خفيفة من الثلج.",
+      "sourceUrls": []
+    },
+    "bg": {
+      "label": "кехлибарена гъба",
+      "names": [],
+      "description": "Късноесенна, растяща на групи ектомикоризна пластинчата гъба, която плододава на почвата в иглолистни и смесени борови гори и често се появява обилно след първите есенни слани. Широко разпространена е в умерената и бореалната част на Европа, особено честа в северните райони и Великобритания, като близкородствени популации са установени и в Източна Азия и Северна Америка.",
+      "cap": "Широка 3–6 cm (понякога тясна едва 1 cm или достигаща 8–10 cm), в младост изпъкнала до звънчевидна с подвит ръб, по-късно се разперва до плоска или леко вдлъбната в центъра, като в зрялост понякога запазва ниска централна гърбица и вълнообразен ръб. Гладката до слабо радиално влакнеста повърхност при влажно време е покрита с дебел, лъскав слой слуз, оцветена маслиненокафяво до тъмнокафяво в центъра и избледняваща до жълтеникавоохрена или жълта към ръба; по-старите или измити от дъжда плодни тела често избледняват до предимно жълти след отмиването на тъмния слузест слой.",
+      "hymenium": "Ламелите са прираснали до отчетливо низбягващи, дебели, широки, восъчни и разредени. Първоначално белезникави до кремави, с възрастта стават бледо сярножълти до златистожълти или прасковенооранжеви, а при по-стари или изложени на слана екземпляри потъмняват и покафеняват. Базидиите са четириспорови с катарами; цистиди липсват.",
+      "stipe": "Високо 4–8 cm (понякога до 10 cm) и дебело 0,5–1,4 cm (рядко до 0,3 cm), цилиндрично, често леко извито или стеснено към основата, отначало плътно, а с възрастта тясно кухо. Бледожълто до сярножълто, понякога с оранжев или розов оттенък близо до основата, под нетрайна слузеста пръстеновидна зона в горната третина е покрито с полупрозрачна кафеникавожълта слуз; върхът над пръстеновидната зона е сух, по-блед и фино влакнест. При изсъхване или напукване на слузта по долната част на пънчето могат да се образуват слаби напречни ивици.",
+      "flesh": "Тънко, меко и донякъде влакнесто в пънчето, бяло до бледожълтеникаво и отчетливо жълтеникаво под кожицата на гуглата. Миризмата е слаба или леко плодова и сладникава, а вкусът е мек.",
+      "sporePrint": "Бял. Спорите са с размери 7–10 × 4–5,5 µm, елипсовидни до почти цилиндрични, гладки, безцветни и неамилоидни.",
+      "habitat": "Ектомикоризен вид с борове, особено двуиглени борове като белия бор (Pinus sylvestris), растящ на бедни, кисели или песъчливи почви сред борови иглички, мъх и покрай утъпкани горски пътеки в иглолистни и смесени гори. Плододава на групи или на туфи късно през годината, главно от октомври до декември – често след първите нощни слани, като при меки зими понякога се задържа до януари, а в по-хладните райони се появява по-рано – от август или септември.",
+      "uses": "Ядлива и ценена от късноесенните гъбари заради мекия, приятен вкус във време, когато в гората остават малко други гъби, макар че дебелият слузест слой придава променлива консистенция, ако не се избърше или обели преди готвене. Подходяща е за супи, сосове, смесени ястия, мариноване или сушене.",
+      "confusion": "Hygrophorus olivaceoalbus расте главно под смърч от лятото до есента и има бели ламели и бяло пънче, изпъстрено с тъмни маслиненокафяви слузести пояси. Hygrophorus lucorum и Hygrophorus speciosus плододават строго под лиственица и имат по-ярки лимоненожълти или наситено оранжевочервени гугли. Hygrophorus discoideus има по-охренокафява гугла с по-тъмен червеникавокафяв център, белезникави до кремави ламели и сухо до само слабо лепкаво белезникаво пънче. Gomphidius glutinosus има по-дебела сивокафява до виолетовокафява слузеста гугла, низбягващи ламели, които потъмняват до опушено сивочерно и лесно се отделят от гуглата, ярко хромжълта основа на пънчето и опушеночерен споров прашец.",
+      "notes": "Молекулярните изследвания на секция Aurei от род Hygrophorus показват, че същинският Hygrophorus hypothejus е съсредоточен в Европа, докато средиземноморските популации са отделени като Hygrophorus meridionalis, а северноамериканският материал се отнася предимно към Hygrophorus boyeri или Hygrophorus siccipes. Плодните тела понасят леки нощни слани и засилват жълтите и оранжевите си оттенъци след застудявания, като понякога поникват и през тънък сняг.",
+      "sourceUrls": [
+        "https://manatarka.org/hygrophorus-hypothejus/"
+      ]
+    },
+    "cs": {
+      "label": "šťavnatka pomrazka",
+      "names": [],
+      "description": "Pozdní, pospolitě rostoucí ektomykorhizní lupenatá houba, která plodí na zemi v jehličnatých a smíšených borových lesích a často se objevuje hojně po prvních podzimních mrazících. Je široce rozšířena v mírném a boreálním pásmu Evropy, obzvláště běžná v severních oblastech a v Británii, přičemž blízce příbuzné populace jsou zaznamenány také ve východní Asii a v Severní Americe.",
+      "cap": "Široký 3–6 cm (ojediněle jen 1 cm nebo až 8–10 cm), v mládí klenutý až zvoncovitý s podvinutým okrajem, později rozložený do plocha nebo uprostřed mírně vmáčklý, v dospělosti si někdy uchovává nízký středový hrbol a zvlněný okraj. Hladký až jemně paprsčitě vláknitý povrch pokrývá za vlhka silná, lesklá vrstva slizu; uprostřed je olivově hnědý až tmavě hnědý a směrem k okraji bledne do žlutookrova či žluta. Zvětralé plodnice po smytí tmavé slizké vrstvy často téměř celé vyblednou do žluta.",
+      "hymenium": "Lupeny jsou připojené až zřetelně sbíhavé, tlusté, široké, voskovité a řídké. Zpočátku jsou bělavé až krémové, stářím se zbarvují do bledě sírově žluté až zlatožluté nebo broskvově oranžové a u starších či mrazem zasažených plodnic tmavnou do hnědavých tónů. Bazidie jsou čtyřvýtrusé s přezkami; cystidy chybějí.",
+      "stipe": "Vysoký 4–8 cm (ojediněle až 10 cm) a tlustý 0,5–1,4 cm (vzácně jen 0,3 cm), válcovitý, často mírně zakřivený nebo směrem k bázi zúžený, zpočátku plný a stářím úzce dutý. Je bledě žlutý až sírově žlutý, u báze někdy s oranžovým nebo narůžovělým nádechem, a pod pomíjivou slizkou prstenovou zónou v horní třetině jej pokrývá průsvitný hnědožlutý sliz; vrchol nad prstenovou zónou je suchý, bledší a jemně vláknitý. Při zasychání nebo praskání slizu na spodní části třeně mohou vznikat nevýrazné příčné pásky.",
+      "flesh": "Tenká, měkká a v třeni poněkud vláknitá, bílá až bledě nažloutlá a pod pokožkou klobouku zřetelně žlutavá. Vůně je mírná nebo jemně ovocná a nasládlá, chuť je mírná.",
+      "sporePrint": "Bílý. Výtrusy měří 7–10 × 4–5,5 µm, jsou elipsoidní až téměř válcovité, hladké, bezbarvé (hyalinní) a neamyloidní.",
+      "habitat": "Tvoří ektomykorhizu s borovicemi, zejména s dvoujehličnými borovicemi, jako je borovice lesní (Pinus sylvestris), a roste na chudých, kyselých nebo písčitých půdách v jehličí, mechu a podél ušlapaných lesních cest v jehličnatých a smíšených lesích. Plodí pospolitě nebo ve skupinách pozdě v roce, především od října do prosince — často po prvních nočních mrazících, v mírných zimách někdy až do ledna, zatímco v chladnějších oblastech se objevuje již od srpna nebo září.",
+      "uses": "Jedlá houba, kterou si pozdní houbaři cení pro její jemnou, příjemnou chuť v době, kdy v lesích zbývá jen málo jiných hub, ačkoli silná vrstva slizu způsobuje proměnlivou konzistenci, pokud se před vařením neotře nebo neoloupe. Hodí se do polévek, omáček, směsí, k nakládání i k sušení.",
+      "confusion": "Šťavnatka olivově bílá (Hygrophorus olivaceoalbus) roste hlavně pod smrky od léta do podzimu a má bílé lupeny a bílý třeň mramorovaný tmavými olivově hnědými slizkými pásy. Šťavnatka modřínová (Hygrophorus lucorum) a šťavnatka nádherná (Hygrophorus speciosus) plodí výhradně pod modříny a mají jasnější citronově žluté nebo zářivě oranžově červené klobouky. Šťavnatka terčovitá (Hygrophorus discoideus) má spíše okrově hnědý klobouk s tmavším červenohnědým středem, bělavé až krémové lupeny a suchý až jen slabě slizký bělavý třeň. Slizák mazlavý (Gomphidius glutinosus) má tlustší šedohnědý až purpurově hnědý slizký klobouk, sbíhavé lupeny tmavnoucí do kouřově šedočerné, které se snadno oddělují od klobouku, jasně chromově žlutou bázi třeně a kouřově černý výtrusný prach.",
+      "notes": "Molekulární studie sekce Aurei rodu Hygrophorus naznačují, že pravý druh Hygrophorus hypothejus má těžiště rozšíření v Evropě, zatímco středomořské populace byly odděleny jako Hygrophorus meridionalis a severoamerický materiál náleží převážně k druhům Hygrophorus boyeri nebo Hygrophorus siccipes. Plodnice snášejí slabé noční mrazíky, po chladných obdobích nabývají sytějších žlutých a oranžových odstínů a příležitostně vyrůstají i slabou vrstvou sněhu.",
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Hygrophorus-hypothejus/",
+        "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_pomrazka"
+      ]
+    },
+    "da": {
+      "label": "frost-sneglehat",
+      "names": [],
+      "description": "En sen, selskabeligt voksende, ektomykorrhizadannende bladhat, som sætter frugtlegemer på jorden i nåle- og blandingsskove med fyr og ofte optræder talrigt efter de første efterårsfroster. Den er vidt udbredt i tempereret og borealt Europa, særligt almindelig i nordlige egne og i Storbritannien, mens nærtbeslægtede bestande også er registreret i Østasien og Nordamerika.",
+      "cap": "3–6 cm bred (undertiden helt ned til 1 cm eller op til 8–10 cm), hvælvet til klokkeformet med indrullet rand som ung, senere udbredt til flad eller svagt nedtrykt i midten, i moden tilstand undertiden med en lav midterpukkel og bølget rand. Den glatte til svagt radiært trævlede overflade er i fugtigt vejr dækket af et tykt, blankt slimlag, olivenbrun til mørkebrun i midten og blegnende til gulokker eller gul ud mod randen; forvitrede frugtlegemer blegner ofte overvejende gult, når det mørke slimlag skylles bort.",
+      "hymenium": "Lamellerne er tilvoksede til tydeligt nedløbende, tykke, brede, voksagtige og fjerne. Først hvidlige til cremefarvede, senere blegt svovlgule til gyldengule eller ferskenorange med alderen, og hos ældre eller frostpåvirkede eksemplarer mørkere og mere brunlige. Basidierne er firesporede med øskner; cystider mangler.",
+      "stipe": "4–8 cm høj (undertiden op til 10 cm) og 0,5–1,4 cm tyk (sjældent ned til 0,3 cm), cylindrisk, ofte svagt krummet eller tilspidset mod basis, først massiv og med alderen snævert hul. Bleggul til svovlgul, undertiden med orange eller rosa anstrøg nær basis, og under en flygtig slimet ringzone på den øverste tredjedel beklædt med gennemsigtigt brunliggult slim; toppen over ringzonen er tør, blegere og fint trævlet. Når slimen tørrer ind eller sprækker på den nedre del af stokken, kan der opstå svage tværbånd.",
+      "flesh": "Tyndt, blødt og noget trævlet i stokken, hvidt til blegt gulligt og tydeligt gulligt under hathuden. Lugten er mild eller svagt frugtagtig og sødlig, og smagen er mild.",
+      "sporePrint": "Hvidt. Sporerne måler 7–10 × 4–5,5 µm og er ellipsoidiske til næsten cylindriske, glatte, hyaline og inamyloide.",
+      "habitat": "Ektomykorrhizadannende med fyr, især tonålede fyrrearter som skovfyr (Pinus sylvestris), på næringsfattig, sur eller sandet jord blandt fyrrenåle, mos og langs fasttrampede skovstier i nåle- og blandingsskove. Den sætter frugtlegemer selskabeligt eller i klynger sent på året, hovedsagelig fra oktober til december — ofte efter de første nattefroster og i milde vintre undertiden helt ind i januar, mens den i køligere egne kan dukke op allerede fra august eller september.",
+      "uses": "Spiselig og værdsat af sene svampesamlere for sin milde, behagelige smag på et tidspunkt, hvor kun få andre skovsvampe er tilbage, selv om det tykke slimlag giver en noget varierende konsistens, hvis det ikke tørres af eller flås af før tilberedning. Velegnet til supper, saucer, blandede retter, syltning eller tørring.",
+      "confusion": "Hvidbrun sneglehat (Hygrophorus olivaceoalbus) vokser hovedsagelig med gran fra sommer til efterår og har hvide lameller og en hvid stok marmoreret med mørke olivenbrune slimbånd. Lærke-sneglehat (Hygrophorus lucorum) og Hygrophorus speciosus danner udelukkende frugtlegemer under lærk og har klarere citrongule eller stærkt orangerøde hatte. Skive-sneglehat (Hygrophorus discoideus) har en mere okkerbrun hat med mørkere rødbrun midte, hvidlige til cremefarvede lameller og en tør til kun svagt klæbrig hvidlig stok. Grå slimslør (Gomphidius glutinosus) har en tykkere gråbrun til purpurbrun slimet hat, nedløbende lameller der mørkner til røgfarvet gråsort og let løsnes fra hatten, en kraftigt kromgul stokbasis og røgfarvet sort sporeaftryk.",
+      "notes": "Molekylære studier af Hygrophorus sektion Aurei tyder på, at den egentlige Hygrophorus hypothejus har sit tyngdepunkt i Europa, mens middelhavsbestande er udskilt som Hygrophorus meridionalis, og nordamerikansk materiale i vid udstrækning henføres til Hygrophorus boyeri eller Hygrophorus siccipes. Frugtlegemerne tåler let nattefrost, får stærkere gule og orange farvetoner efter kuldeperioder og kan lejlighedsvis bryde frem gennem let sne.",
+      "sourceUrls": [
+        "https://svampe.databasen.org/taxon/63646"
+      ]
+    },
+    "de": {
+      "label": "Frost-Schneckling",
+      "names": [
+        "Gelbblättriger Schneckling"
+      ],
+      "description": "Ein spät im Jahr gesellig fruktifizierender, ektomykorrhizabildender Blätterpilz, der auf dem Boden in Nadel- und Kiefern-Mischwäldern wächst und nach den ersten Herbstfrösten oft zahlreich erscheint. Er ist im gemäßigten und borealen Europa weit verbreitet, besonders häufig in nördlichen Regionen und in Großbritannien; eng verwandte Populationen sind auch aus Ostasien und Nordamerika bekannt.",
+      "cap": "3–6 cm breit (gelegentlich nur 1 cm oder bis zu 8–10 cm), jung gewölbt bis glockig mit eingerolltem Rand, später ausgebreitet bis flach oder in der Mitte leicht vertieft, im Alter mitunter mit niedrigem zentralem Buckel und welligem Rand. Die glatte bis schwach radialfaserige Oberfläche ist bei Feuchtigkeit von einer dicken, glänzenden Schleimschicht überzogen, in der Mitte olivbraun bis dunkelbraun gefärbt und zum Rand hin zu Gelbocker oder Gelb ausblassend; verwitterte Fruchtkörper verblassen oft weitgehend gelb, sobald die dunkle Schleimschicht abgewaschen ist.",
+      "hymenium": "Die Lamellen sind angewachsen bis deutlich herablaufend, dick, breit, wachsartig und entfernt stehend. Anfangs weißlich bis cremefarben, verfärben sie sich mit dem Alter blass schwefelgelb bis goldgelb oder pfirsichorange und werden bei älteren oder frostbeeinflussten Exemplaren tiefer und bräunlicher. Die Basidien sind viersporig und tragen Schnallen; Zystiden fehlen.",
+      "stipe": "4–8 cm lang (gelegentlich bis 10 cm) und 0,5–1,4 cm dick (selten bis 0,3 cm), zylindrisch, oft leicht gebogen oder zur Basis hin verjüngt, anfangs voll und im Alter eng hohl werdend. Blassgelb bis schwefelgelb, an der Basis bisweilen orange oder rosa getönt, unterhalb einer flüchtigen schleimigen Ringzone im oberen Drittel von durchscheinendem bräunlichgelbem Schleim überzogen; die Stielspitze über der Ringzone ist trocken, blasser und feinfaserig. Beim Eintrocknen oder Aufreißen des Schleims am unteren Stiel können undeutliche Querbänderungen entstehen.",
+      "flesh": "Dünn, weich und im Stiel etwas faserig, weiß bis blassgelblich und unter der Huthaut deutlich gelblich. Der Geruch ist mild oder schwach fruchtig und süßlich, der Geschmack mild.",
+      "sporePrint": "Weiß. Die Sporen messen 7–10 × 4–5,5 µm, sind ellipsoid bis fast zylindrisch, glatt, hyalin und inamyloid.",
+      "habitat": "Ektomykorrhizabildend mit Kiefern, besonders mit zweinadeligen Kiefern wie der Waldkiefer (Pinus sylvestris), auf nährstoffarmen, sauren oder sandigen Böden zwischen Kiefernnadeln, Moos und entlang festgetretener Waldwege in Nadel- und Mischwäldern. Er fruktifiziert gesellig oder büschelig spät im Jahr, vorwiegend von Oktober bis Dezember — oft nach den ersten Nachtfrösten und in milden Wintern mitunter bis in den Januar hinein; in kühleren Regionen erscheint er bereits ab August oder September.",
+      "uses": "Essbar und bei späten Pilzsammlern wegen seines milden, angenehmen Geschmacks geschätzt, wenn nur noch wenige andere Waldpilze zu finden sind, wenngleich die dicke Schleimschicht eine uneinheitliche Konsistenz ergibt, sofern sie vor dem Kochen nicht abgewischt oder abgezogen wird. Geeignet für Suppen, Saucen, Mischgerichte, zum Einlegen oder Trocknen.",
+      "confusion": "Der Natternstielige Schneckling (Hygrophorus olivaceoalbus) wächst überwiegend bei Fichten vom Sommer bis in den Herbst und besitzt weiße Lamellen sowie einen weißen, mit dunkel olivbraunen Schleimbändern genatterten Stiel. Der Lärchen-Schneckling (Hygrophorus lucorum) und der Orangegelbe Lärchenschneckling (Hygrophorus speciosus) fruktifizieren streng unter Lärchen und haben leuchtendere zitronengelbe oder kräftig orangerote Hüte. Der Scheiben-Schneckling (Hygrophorus discoideus) hat einen eher ockerbraunen Hut mit dunklerer rotbrauner Mitte, weißliche bis cremefarbene Lamellen und einen trockenen bis nur schwach schmierigen weißlichen Stiel. Der Große Gelbfuß (Gomphidius glutinosus) hat einen dickeren, graubraunen bis purpurbraunen schleimigen Hut, herablaufende Lamellen, die rauchig grauschwarz nachdunkeln und sich leicht vom Hut lösen lassen, eine leuchtend chromgelbe Stielbasis und rauchschwarzes Sporenpulver.",
+      "notes": "Molekulare Untersuchungen der Sektion Aurei der Gattung Hygrophorus zeigen, dass die eigentliche Art Hygrophorus hypothejus ihren Schwerpunkt in Europa hat, während mediterrane Populationen als Hygrophorus meridionalis abgetrennt wurden und nordamerikanisches Material größtenteils Hygrophorus boyeri oder Hygrophorus siccipes zuzuordnen ist. Die Fruchtkörper vertragen leichte Nachtfröste, vertiefen nach Kälteperioden ihre Gelb- und Orangetöne und brechen gelegentlich sogar durch leichten Schnee.",
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Frost-Schneckling"
+      ]
+    },
+    "es": {
+      "label": "higróforo de láminas amarillas",
+      "names": [],
+      "description": "Seta ectomicorrícica tardía y gregaria que fructifica sobre el suelo en bosques de coníferas y pinares mixtos, apareciendo a menudo en abundancia tras las primeras heladas de otoño. Ampliamente distribuida por la Europa templada y boreal, especialmente común en las regiones septentrionales y en Gran Bretaña, con poblaciones estrechamente emparentadas registradas también en Asia oriental y Norteamérica.",
+      "cap": "De 3–6 cm de diámetro (ocasionalmente de tan solo 1 cm o hasta 8–10 cm), convexo a acampanado con el margen enrollado en ejemplares jóvenes, extendiéndose hasta aplanado o ligeramente deprimido en el centro y conservando a veces un mamelón central bajo y un margen ondulado en la madurez. La superficie, lisa o débilmente fibrilosa de forma radial, está cubierta por una gruesa capa brillante de mucílago en tiempo húmedo, de color pardo oliváceo a pardo oscuro en el centro y palideciendo hacia ocre amarillento o amarillo en el margen; los ejemplares lavados por la intemperie suelen aclararse en gran medida hacia el amarillo al desprenderse la capa glutinosa oscura.",
+      "hymenium": "Láminas adnatas a claramente decurrentes, gruesas, anchas, céreas y espaciadas. Al principio blanquecinas a crema, viran a amarillo azufre pálido, amarillo dorado o naranja melocotón con la edad, volviéndose más intensas y parduzcas en ejemplares viejos o expuestos a las heladas. Basidios tetraspóricos con fíbulas; cistidios ausentes.",
+      "stipe": "De 4–8 cm de altura (ocasionalmente hasta 10 cm) y 0,5–1,4 cm de grosor (rara vez hasta 0,3 cm), cilíndrico, a menudo ligeramente curvado o atenuado hacia la base, macizo al principio y estrechamente hueco con la edad. De color amarillo pálido a amarillo azufre, a veces con tonos anaranjados o rosados cerca de la base, recubierto de mucílago pardo amarillento translúcido por debajo de una zona anular glutinosa fugaz en el tercio superior; el ápice sobre esa zona es seco, más pálido y finamente fibriloso. Al secarse o agrietarse el mucílago en la parte inferior del pie, puede formar tenues bandas transversales.",
+      "flesh": "Delgada, blanda y algo fibrosa en el pie, blanca a amarillento pálida y claramente amarillenta bajo la cutícula del sombrero. Olor suave o débilmente afrutado y dulce; sabor suave.",
+      "sporePrint": "Blanca. Esporas de 7–10 × 4–5,5 µm, elipsoides a subcilíndricas, lisas, hialinas y no amiloides.",
+      "habitat": "Ectomicorrícica de pinos, especialmente de pinos de dos acículas como el pino silvestre (Pinus sylvestris), sobre suelos pobres, ácidos o arenosos entre acículas, musgo y a lo largo de pistas forestales compactadas en bosques de coníferas y mixtos. Fructifica de forma gregaria o en grupos al final del año, principalmente de octubre a diciembre —a menudo tras las primeras heladas nocturnas y persistiendo a veces hasta enero en inviernos suaves, con apariciones más tempranas desde agosto o septiembre en regiones más frías.",
+      "uses": "Comestible apreciada por los recolectores de final de temporada por su sabor suave y agradable cuando quedan pocas setas en el bosque, aunque su gruesa capa viscosa hace que su textura resulte variable si no se limpia o se pela antes de cocinarla. Adecuada para sopas, salsas, revueltos, encurtidos o secado.",
+      "confusion": "Hygrophorus olivaceoalbus crece principalmente bajo pícea del verano al otoño y tiene láminas blancas y un pie blanco jaspeado con bandas glutinosas de color pardo oliváceo oscuro. Hygrophorus lucorum y Hygrophorus speciosus fructifican estrictamente bajo alerce y presentan sombreros más vivos, amarillo limón o rojo anaranjado intenso. Hygrophorus discoideus tiene un sombrero más pardo ocráceo con el centro pardo rojizo oscuro, láminas blanquecinas a crema y un pie blanquecino seco o apenas viscoso. Gomphidius glutinosus posee un sombrero viscoso más grueso, de color gris parduzco a pardo purpúreo, láminas decurrentes que oscurecen a gris negruzco ahumado y se separan con facilidad del sombrero, una base del pie amarillo cromo vivo y esporada negro ahumado.",
+      "notes": "Los estudios moleculares de la sección Aurei del género Hygrophorus indican que el verdadero Hygrophorus hypothejus se centra en Europa, mientras que las poblaciones mediterráneas se han separado como Hygrophorus meridionalis y el material norteamericano corresponde en gran parte a Hygrophorus boyeri o Hygrophorus siccipes. Los cuerpos fructíferos toleran heladas nocturnas ligeras e intensifican sus tonos amarillos y anaranjados tras los episodios de frío, emergiendo ocasionalmente a través de nieve ligera.",
+      "sourceUrls": [
+        "https://ipt.gbif.es/resource?r=iberian-fungi",
+        "https://www.gbif.org/species/2538748"
+      ]
+    },
+    "et": {
+      "label": "sügis-limanutt",
+      "names": [],
+      "description": "Hilissügisel rühmiti kasvav ektomükoriisat moodustav lehikseen, mis viljub maapinnal okas- ja segamännikutes ning ilmub sageli arvukalt pärast esimesi sügiskülmi. Laialt levinud parasvöötme ja boreaalses Euroopas, eriti tavaline põhjapoolsetes piirkondades ja Suurbritannias, ning lähedasi populatsioone on leitud ka Ida-Aasias ja Põhja-Ameerikas.",
+      "cap": "3–6 cm lai (mõnikord vaid 1 cm või kuni 8–10 cm), noorena kumer kuni kellukjas sissepoole keerdunud servaga, hiljem lame või keskelt kergelt nõgus, vanemana vahel madala keskkühmu ja lainja servaga. Sile kuni nõrgalt radiaalkiuline pind on märjana kaetud paksu läikiva limakihiga, keskelt oliivpruun kuni tumepruun ning serva poole heledam kollakasooker või kollane; ilmastikust kulunud viljakehad pleegivad sageli suures osas kollaseks, kui tume limakiht maha uhutakse.",
+      "hymenium": "Eoslehed on külgekasvanud kuni selgelt jalale laskuvad, paksud, laiad, vahajad ja harvad. Algul valkjad kuni kreemikad, muutuvad nad vananedes kahvatult väävelkollaseks kuni kuldkollaseks või virsikuoranžiks ning vanematel või öökülmast puudutatud viljakehadel sügavamaks ja pruunikamaks. Basiidiumid on neljaeoselised pannaldega; tsüstiidid puuduvad.",
+      "stipe": "4–8 cm kõrge (mõnikord kuni 10 cm) ja 0,5–1,4 cm paks (harva vaid 0,3 cm), silinderjas, sageli kergelt kõver või aluse suunas ahenev, algul täis ja vananedes kitsalt õõnes. Kahvatukollane kuni väävelkollane, vahel aluse lähedal oranžika või roosaka varjundiga, kaetud läbipaistva pruunikaskollase limaga ülemisel kolmandikul asuvast kaduvast limarõngavöötmest allpool; rõngavöötmest ülalpool olev jalatipp on kuiv, heledam ja peenkiuline. Lima kuivamisel või pragunemisel jala alaosas võivad tekkida õrnad vöödilised mustrid.",
+      "flesh": "Õhuke, pehme ja jalas mõnevõrra kiuline, valge kuni kahvatukollakas ning kübaranaha all selgelt kollakas. Lõhn on mahe või kergelt puuviljane ja magus, maitse on mahe.",
+      "sporePrint": "Valge. Eosed on 7–10 × 4–5,5 µm, ellipsoidsed kuni peaaegu silinderjad, siledad, värvitud ja mitte-amüloidsed.",
+      "habitat": "Moodustab ektomükoriisat mändidega, eriti kaheokkaliste mändidega nagu harilik mänd (Pinus sylvestris), kasvades toitainevaesel, happelisel või liivasel pinnasel männiokaste ja sambla seas ning tallatud metsaradade ääres okas- ja segametsades. Viljub rühmiti või kobaratena hilisel aastaajal, peamiselt oktoobrist detsembrini — sageli pärast esimesi öökülmi ning pehmetel talvedel vahel ka jaanuarini, jahedamates piirkondades aga juba augustist või septembrist.",
+      "uses": "Söödav ja hiliste seeneliste seas hinnatud maheda, meeldiva maitse poolest ajal, mil teisi metsaseeni on järel vähe, kuigi paks limakiht muudab tekstuuri ebaühtlaseks, kui pinda enne valmistamist ära ei pühita või ei koorita. Sobib suppidesse, kastmetesse, segaroogadesse, marineerimiseks või kuivatamiseks.",
+      "confusion": "Oliiv-limanutt (Hygrophorus olivaceoalbus) kasvab peamiselt kuuse all suvest sügiseni ning tal on valged eoslehed ja valge jalg, mida kirjavad tumedad oliivpruunid limavöödid. Lehise-limanutt (Hygrophorus lucorum) ja Hygrophorus speciosus viljuvad üksnes lehise all ning neil on kirkamad sidrunkollased või erksad oranžikaspunased kübarad. Ketas-limanutt (Hygrophorus discoideus) on ookerpruunima kübaraga, mille keskosa on tumedam punakaspruun, tal on valkjad kuni kreemikad eoslehed ning kuiv või vaid kergelt kleepuv valkjas jalg. Pihkane liimik (Gomphidius glutinosus) on paksema hallikaspruuni kuni purpurpruuni limase kübaraga, tema laskuvad eoslehed tumenevad suitsuhallikasmustaks ja eralduvad kübarast kergesti, jala alus on ere kroomkollane ja eosetolm on suitsumust.",
+      "notes": "Perekonna Hygrophorus sektsiooni Aurei molekulaarsed uuringud näitavad, et tegelik Hygrophorus hypothejus on koondunud Euroopasse, samas kui Vahemere piirkonna populatsioonid on eraldatud liigiks Hygrophorus meridionalis ning Põhja-Ameerika materjal kuulub valdavalt liikidesse Hygrophorus boyeri või Hygrophorus siccipes. Viljakehad taluvad kergeid öökülmi ning nende kollased ja oranžid toonid muutuvad külmaperioodide järel intensiivsemaks; vahel ilmuvad nad ka õhukese lumekihi alt.",
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/S%C3%BCgis-limanutt"
+      ]
+    },
+    "fa": {
+      "label": null,
+      "names": [],
+      "description": "قارچی تیغه‌دار، اکتومیکوریز، گروهی و دیرفصل است که بر روی زمین در جنگل‌های سوزنی‌برگ و جنگل‌های آمیختهٔ کاج می‌روید و اغلب پس از نخستین یخبندان‌های پاییزی به فراوانی پدیدار می‌شود. این گونه در سراسر اروپای معتدل و شمالی پراکنش گسترده‌ای دارد، به‌ویژه در مناطق شمالی و بریتانیا رایج است و جمعیت‌های بسیار خویشاوند آن نیز در شرق آسیا و آمریکای شمالی ثبت شده‌اند.",
+      "cap": "کلاهک ۳–۶ سانتی‌متر عرض دارد (گاهی به باریکی ۱ سانتی‌متر یا تا ۸–۱۰ سانتی‌متر)؛ در جوانی محدب تا زنگی‌شکل با لبه‌ای به داخل برگشته است و با بلوغ به شکل مسطح یا اندکی فرورفته در مرکز باز می‌شود و گاهی برآمدگی مرکزی کوتاه و لبه‌ای موج‌دار را حفظ می‌کند. سطح صاف تا کمی دارای رشته‌های شعاعی آن در حالت مرطوب با لایه‌ای ضخیم و براق از لعاب لزج پوشیده شده است؛ رنگ آن در مرکز قهوه‌ای زیتونی تا قهوه‌ای تیره است و به سمت لبه به زرد اخرایی یا زرد کم‌رنگ می‌شود. اندام‌های باردهٔ فرسوده در برابر آب‌وهوا اغلب با شسته‌شدن لایهٔ لزج تیره، عمدتاً به رنگ زرد کم‌رنگ درمی‌آیند.",
+      "hymenium": "تیغه‌ها پیوسته به ساقه تا به‌وضوح پایین‌رونده، ضخیم، پهن، مومی و با فاصلهٔ زیاد از هم هستند. در ابتدا سفیدمایل تا کرم‌رنگ‌اند و با افزایش سن به زرد گوگردی کم‌رنگ، زرد طلایی یا نارنجی هلویی تغییر رنگ می‌دهند و در نمونه‌های مسن‌تر یا یخ‌زده تیره‌تر و قهوه‌ای‌تر می‌شوند. بازیدی‌ها چهارهاگی و دارای پیوند چنگکی هستند؛ سیستیدها وجود ندارند.",
+      "stipe": "ساقه ۴–۸ سانتی‌متر ارتفاع (گاهی تا ۱۰ سانتی‌متر) و ۰٫۵–۱٫۴ سانتی‌متر ضخامت دارد (به‌ندرت تا ۰٫۳ سانتی‌متر)، استوانه‌ای است و اغلب اندکی خمیده یا به سمت پایه باریک‌شونده است؛ در ابتدا توپر بوده و با افزایش سن به شکل باریکی توخالی می‌شود. رنگ آن زرد کم‌رنگ تا زرد گوگردی و گاهی نزدیک پایه با ته‌رنگ نارنجی یا صورتی است و در زیر ناحیهٔ حلقه‌ای لزج و زودگذر در یک‌سوم بالایی، با لعاب نیمه‌شفاف زرد مایل به قهوه‌ای پوشیده شده است؛ بخش نوک ساقه بالای ناحیهٔ حلقه‌ای خشک، کم‌رنگ‌تر و دارای رشته‌های ظریف است. با خشک‌شدن یا ترک‌خوردن لایهٔ لزج در بخش پایینی ساقه، ممکن است نقش‌های نواری کم‌رنگی پدید آید.",
+      "flesh": "گوشت نازک، نرم و در ساقه تا حدی رشته‌ای، به رنگ سفید تا زرد کم‌رنگ و در زیر پوستک کلاهک به‌وضوح زردرنگ است. بوی آن ملایم یا اندکی میوه‌ای و شیرین و طعمش ملایم است.",
+      "sporePrint": "سفید. هاگ‌ها به اندازهٔ ۷–۱۰ × ۴–۵٫۵ میکرومتر، بیضوی تا شبه‌استوانه‌ای، صاف، بی‌رنگ و غیرآمیلوئید هستند.",
+      "habitat": "به‌صورت اکتومیکوریز با درختان کاج—به‌ویژه کاج‌های دوسوزنی مانند کاج اسکاتلندی (Pinus sylvestris)—بر روی خاک‌های فقیر، اسیدی یا شنی در میان سوزن‌های کاج، خزه‌ها و در امتداد مسیرهای کوبیده‌شدهٔ جنگلی در جنگل‌های سوزنی‌برگ و آمیخته می‌روید. این قارچ به‌صورت گروهی یا دسته‌ای در اواخر سال، عمدتاً از اکتبر تا دسامبر، اغلب پس از نخستین یخبندان‌های شبانه میوه می‌دهد و در زمستان‌های معتدل گاهی تا ژانویه باقی می‌ماند؛ در مناطق سردتر ممکن است زودتر، از اوت یا سپتامبر، ظاهر شود.",
+      "uses": "خوراکی است و در اواخر فصل، زمانی که قارچ‌های جنگلی اندکی باقی مانده‌اند، به دلیل طعم ملایم و دلپذیرش مورد توجه قارچ‌چین‌ها قرار می‌گیرد، هرچند پوشش لزج و ضخیم آن باعث می‌شود در صورت پاک‌نکردن یا پوست‌نکندن پیش از پخت، بافتی متغیر داشته باشد. برای سوپ‌ها، سس‌ها، غذاهای ترکیبی، ترشی‌انداختن یا خشک‌کردن مناسب است.",
+      "confusion": "Hygrophorus olivaceoalbus عمدتاً همراه با نوئل از تابستان تا پاییز می‌روید و تیغه‌های سفید و ساقه‌ای سفید با رگه‌ها و نوارهای لزج قهوه‌ای زیتونی تیره دارد. Hygrophorus lucorum و Hygrophorus speciosus منحصراً زیر سیاه‌کاج میوه می‌دهند و کلاهک‌هایی روشن‌تر به رنگ زرد لیمویی یا نارنجی-قرمز زنده دارند. Hygrophorus discoideus کلاهکی بیشتر به رنگ قهوه‌ای اخرایی با مرکزی قهوه‌ای مایل به قرمز تیره، تیغه‌های سفیدمایل تا کرم‌رنگ و ساقه‌ای سفیدمایل و خشک تا تنها اندکی چسبناک دارد. Gomphidius glutinosus کلاهکی لزج و ضخیم‌تر به رنگ خاکستری-قهوه‌ای تا قهوه‌ای ارغوانی، تیغه‌های پایین‌رونده‌ای که به خاکستری-سیاه دودی تیره می‌شوند و به‌آسانی از کلاهک جدا می‌گردند، پایهٔ ساقه‌ای به رنگ زرد کرومی روشن و نقش هاگ سیاه دودی دارد.",
+      "notes": "مطالعات مولکولی بخش Aurei از سردهٔ Hygrophorus نشان می‌دهد که Hygrophorus hypothejus واقعی در اروپا متمرکز است، در حالی که جمعیت‌های مدیترانه‌ای به‌عنوان Hygrophorus meridionalis جدا شده‌اند و نمونه‌های آمریکای شمالی عمدتاً به Hygrophorus boyeri یا Hygrophorus siccipes تعلق دارند. اندام‌های بارده یخبندان‌های شبانهٔ سبک را تحمل می‌کنند و پس از دوره‌های سرما رنگ‌های زرد و نارنجی آن‌ها پررنگ‌تر می‌شود و گاهی از میان برف سبک سر برمی‌آورند.",
+      "sourceUrls": []
+    },
+    "fi": {
+      "label": "hallavahakas",
+      "names": [],
+      "description": "Myöhäissyksyllä ryhmittäin kasvava ektomykorritsainen helttasieni, joka tuottaa itiöemiä maassa havu- ja sekamäntymetsissä ja esiintyy usein runsaana ensimmäisten syyshallojen jälkeen. Laajalle levinnyt lauhkeassa ja boreaalisessa Euroopassa, erityisen yleinen pohjoisilla alueilla ja Britanniassa, ja lähisukuisia populaatioita on tavattu myös Itä-Aasiassa ja Pohjois-Amerikassa.",
+      "cap": "3–6 cm leveä (joskus vain 1 cm tai jopa 8–10 cm), nuorena kupera tai kellomainen ja sisäänkiertyneeltä reunaltaan, vanhemmiten laakea tai keskeltä hieman kuopalle painunut, toisinaan matalasti nipukallinen ja reunaltaan aaltoileva. Sileä tai heikosti säteittäiskuituinen pinta on kosteana paksun, kiiltävän limakerroksen peittämä, keskeltä oliivinruskea tai tummanruskea ja reunaan päin vaaleneva okrankeltaiseksi tai keltaiseksi; sään kuluttamat itiöemät haalistuvat usein laajalti keltaisiksi tumman limakerroksen huuhtoutuessa pois.",
+      "hymenium": "Heltat ovat tasatyviset tai selvästi johteiset, paksut, leveät, vahamaiset ja harvassa. Aluksi valkeahkot tai kermanväriset, ne muuttuvat vanhemmiten vaalean rikinkeltaisiksi, kullankeltaisiksi tai persikanoransseiksi ja syvenevät ruskehtavammiksi vanhoissa tai hallan puremissa itiöemissä. Basidit ovat neljäitiöisiä ja niissä on sinkilöitä; kystidit puuttuvat.",
+      "stipe": "4–8 cm korkea (joskus jopa 10 cm) ja 0,5–1,4 cm paksu (harvoin vain 0,3 cm), liereä, usein hieman käyrä tai tyveen kapeneva, aluksi täyteinen ja vanhemmiten kapeasti ontto. Vaaleankeltainen tai rikinkeltainen, joskus tyvestä oranssiin tai punertavaan vivahtava, ja yläkolmanneksessa sijaitsevan katoavan limarengasvyöhykkeen alapuolelta läpikuultavan ruskeankeltaisen liman peittämä; rengasvyöhykkeen yläpuolinen latvaosa on kuiva, vaaleampi ja hienokuituinen. Liman kuivuessa tai halkeillessa jalan alaosassa siihen voi muodostua heikkoja poikittaisvyömäisiä kuvioita.",
+      "flesh": "Ohutta, pehmeää ja jalassa hieman säikeistä, valkoista tai vaaleankellertävää ja lakin pintakelmun alta selvästi kellertävää. Haju on mieto tai hennon hedelmäinen ja makeahko, ja maku on mieto.",
+      "sporePrint": "Valkoinen. Itiöt ovat 7–10 × 4–5,5 µm, soikeita tai lähes lieriömäisiä, sileitä, värittömiä ja inamyloideja.",
+      "habitat": "Ektomykorritsainen mäntyjen, erityisesti kaksineulasten mäntyjen kuten metsämännyn (Pinus sylvestris) kanssa, kasvaen karuilla, happamilla tai hiekkaisilla mailla männynneulasten ja sammalten joukossa sekä tallattujen metsäpolkujen varsilla havu- ja sekametsissä. Se tuottaa itiöemiä ryhmittäin tai tuppaina myöhään syksyllä, pääasiassa lokakuusta joulukuuhun — usein ensimmäisten yöhallojen jälkeen ja leutoina talvina joskus tammikuulle saakka, viileämmillä alueilla jo elokuusta tai syyskuusta alkaen.",
+      "uses": "Syötävä ja myöhäissyksyn sienestäjien arvostama miedon, miellyttävän makunsa vuoksi silloin, kun muita metsäsieniä on enää niukasti, vaikka paksu limakerros tekee rakenteesta vaihtelevan, ellei pintaa pyyhitä tai kuorita ennen ruoanvalmistusta. Sopii keittoihin, kastikkeisiin, sekasieniruokiin, etikkasäilykkeisiin ja kuivattavaksi.",
+      "confusion": "Harmaakirjovahakas (Hygrophorus olivaceoalbus) kasvaa pääasiassa kuusen seurassa kesästä syksyyn, ja sillä on valkoiset heltat sekä valkoinen jalka, jossa on tumman oliivinruskeita limavöitä. Hygrophorus lucorum ja Hygrophorus speciosus kasvavat yksinomaan lehtikuusen alla, ja niiden lakit ovat kirkkaamman sitruunankeltaisia tai voimakkaan oranssinpunaisia. Tummalakivahakas (Hygrophorus discoideus) on lakiltaan okranruskeampi ja keskeltä tummemman punaruskea, sen heltat ovat valkeahkot tai kermanväriset ja jalka on kuiva tai vain heikosti tahmea sekä valkeahko. Limanuljaska (Gomphidius glutinosus) on paksumpilakkinen, harmaanruskea tai purppuranruskea ja limainen, sen johteiset heltat tummuvat savunharmaanmustiksi ja irtoavat helposti lakista, jalan tyvi on kirkkaan krominkeltainen ja itiöpöly on savunmustaa.",
+      "notes": "Hygrophorus-suvun Aurei-sektion molekyylitutkimukset osoittavat, että varsinainen Hygrophorus hypothejus keskittyy Eurooppaan, kun taas Välimeren alueen populaatiot on erotettu lajiksi Hygrophorus meridionalis ja pohjoisamerikkalainen aineisto kuuluu pääosin lajeihin Hygrophorus boyeri tai Hygrophorus siccipes. Itiöemät kestävät lieviä yöpakkasia, niiden keltaiset ja oranssit sävyt voimistuvat kylmien jaksojen jälkeen, ja toisinaan ne nousevat esiin ohuen lumikerroksen läpi.",
+      "sourceUrls": [
+        "https://laji.fi/taxon/MX.95420",
+        "https://fi.wikipedia.org/wiki/Hallavahakas"
+      ]
+    },
+    "fr": {
+      "label": "hygrophore à lames jaune soufre",
+      "names": [
+        "hygrophore jaunissant"
+      ],
+      "description": "Agaric ectomycorhizien tardif et grégaire qui fructifie au sol dans les forêts de conifères et les bois mixtes de pins, apparaissant souvent en abondance après les premières gelées d'automne. Largement répandu en Europe tempérée et boréale, particulièrement commun dans les régions septentrionales et en Grande-Bretagne, avec des populations étroitement apparentées également signalées en Asie orientale et en Amérique du Nord.",
+      "cap": "3–6 cm de diamètre (parfois aussi étroit que 1 cm ou jusqu'à 8–10 cm), convexe à campanulé avec une marge enroulée dans la jeunesse, s'étalant puis devenant plat ou légèrement déprimé au centre, conservant parfois un mamelon central bas et une marge ondulée à maturité. La surface, lisse à faiblement fibrilleuse radialement, est recouverte d'une épaisse couche de mucus brillant par temps humide, brun olivâtre à brun foncé au centre et pâlissant vers le jaune ochracé ou le jaune en direction de la marge ; les sporophores lessivés par les intempéries virent souvent largement au jaune lorsque la couche glutineuse sombre disparaît.",
+      "hymenium": "Lames adnées à nettement décurrentes, épaisses, larges, cireuses et espacées. D'abord blanchâtres à crème, elles deviennent jaune soufre pâle à jaune doré ou orange pêche avec l'âge, prenant des teintes plus soutenues et brunâtres chez les exemplaires âgés ou exposés au gel. Basides tétrasporiques bouclées ; cystides absentes.",
+      "stipe": "4–8 cm de hauteur (parfois jusqu'à 10 cm) pour 0,5–1,4 cm d'épaisseur (rarement jusqu'à 0,3 cm), cylindrique, souvent légèrement courbé ou atténué vers la base, d'abord plein puis étroitement creux avec l'âge. Jaune pâle à jaune soufre, parfois teinté d'orangé ou de rosâtre près de la base, il est revêtu d'un mucus brun-jaunâtre translucide sous une zone annulaire glutineuse fugace située sur le tiers supérieur ; le sommet au-dessus de cette zone est sec, plus pâle et finement fibrilleux. En séchant ou en se craquelant sur la partie inférieure du pied, le mucus peut former de légers motifs en bandes.",
+      "flesh": "Mince, tendre et un peu fibreuse dans le pied, blanche à jaunâtre pâle et nettement jaunâtre sous la cuticule du chapeau. Odeur faible ou légèrement fruitée et douceâtre ; saveur douce.",
+      "sporePrint": "Blanche. Spores de 7–10 × 4–5,5 µm, ellipsoïdes à subcylindriques, lisses, hyalines et non amyloïdes.",
+      "habitat": "Ectomycorhizien des pins, en particulier des pins à deux aiguilles comme le pin sylvestre (Pinus sylvestris), poussant sur sols pauvres, acides ou sablonneux parmi les aiguilles de pin, la mousse et le long des chemins forestiers tassés dans les forêts de conifères et les bois mixtes. Il fructifie de manière grégaire ou en touffes tard dans l'année, principalement d'octobre à décembre — souvent à la suite des premières gelées nocturnes et persistant parfois jusqu'en janvier lors des hivers doux, avec des apparitions plus précoces dès août ou septembre dans les régions plus fraîches.",
+      "uses": "Comestible apprécié des cueilleurs de fin de saison pour sa saveur douce et agréable lorsque peu d'autres champignons forestiers subsistent, bien que son épaisse couche visqueuse lui confère une texture variable s'il n'est pas essuyé ou pelé avant cuisson. Convient aux soupes, sauces, poêlées mélangées, marinades au vinaigre ou au séchage.",
+      "confusion": "Hygrophorus olivaceoalbus pousse principalement sous épicéa de l'été à l'automne et possède des lames blanches ainsi qu'un pied blanc marbré de bandes glutineuses brun olivâtre foncé. Hygrophorus lucorum et Hygrophorus speciosus fructifient strictement sous mélèze et présentent des chapeaux plus vifs, jaune citron ou rouge orangé éclatant. Hygrophorus discoideus a un chapeau plus brun ochracé à centre brun rougeâtre foncé, des lames blanchâtres à crème et un pied blanchâtre sec ou seulement légèrement visqueux. Gomphidius glutinosus possède un chapeau visqueux plus épais, gris-brun à brun violacé, des lames décurrentes qui noircissent en gris-noir fuligineux et se détachent facilement du chapeau, une base du pied jaune chrome vif et une sporée noir fuligineux.",
+      "notes": "Les études moléculaires de la section Aurei du genre Hygrophorus indiquent que le véritable Hygrophorus hypothejus est centré sur l'Europe, tandis que les populations méditerranéennes en ont été séparées sous le nom de Hygrophorus meridionalis et que le matériel nord-américain se rapporte largement à Hygrophorus boyeri ou Hygrophorus siccipes. Les sporophores tolèrent de légères gelées nocturnes et voient leurs teintes jaunes et orangées s'intensifier après les coups de froid, émergeant parfois à travers une fine couche de neige.",
+      "sourceUrls": [
+        "https://www.mycodb.fr/fiche.php?genre=Hygrophorus&espece=hypothejus",
+        "https://www.gbif.org/species/2538748"
+      ]
+    },
+    "he": {
+      "label": null,
+      "names": [],
+      "description": "פטריית דפים אקטומיקוריזית של סוף העונה, הגדלה בקבוצות על הקרקע ביערות מחטניים וביערות אורן מעורבים, ולעיתים קרובות מופיעה בשפע לאחר כפור הסתיו הראשון. היא נפוצה ברחבי אירופה הממוזגת והבוריאלית, שכיחה במיוחד באזורים הצפוניים ובבריטניה, ואוכלוסיות קרובות מאוד תועדו גם במזרח אסיה ובאמריקה הצפונית.",
+      "cap": "רוחב הכובע 3–6 cm (לעיתים צר עד 1 cm או רחב עד 8–10 cm), קמור עד דמוי פעמון עם שוליים מגולגלים פנימה בצעירותו, ונפתח לשטוח או שקוע קלות במרכז, תוך שהוא שומר לעיתים על פטמה מרכזית נמוכה ושוליים גליים בבגרותו. המשטח החלק עד סיבי-רדיאלי קלוש מצופה בשכבה עבה ומבריקה של ריר כשהוא רטוב, וצבעו חום-זיתי עד חום כהה במרכז, ההולך ומתבהר לצהוב-אוקר או צהוב כלפי השוליים; גופי פרי שחשופים לפגעי מזג האוויר דוהים לעיתים קרובות ברובם לצהוב כאשר השכבה הדביקה הכהה נשטפת.",
+      "hymenium": "הדפים מחוברים לרגל עד גולשים בבירור, עבים, רחבים, שעוותיים ומרווחים. בתחילה צבעם לבנבן עד שמנת, ועם הגיל הם הופכים לצהוב-גופרית חיוור עד צהוב-זהוב או כתום-אפרסק, ומתכהים לגוון עמוק וחום יותר בפרטים בוגרים או חשופים לכפור. הבסידיות בעלות ארבעה נבגים ועם אבזמים; ציסטידיות נעדרות.",
+      "stipe": "גובה הרגל 4–8 cm (לעיתים עד 10 cm) ועובייה 0.5–1.4 cm (לעיתים רחוקות עד 0.3 cm), גלילית, לרוב כפופה קלות או מוצרת כלפי הבסיס, אטומה בתחילה ונעשית חלולה באופן צר עם הגיל. צבעה צהוב חיוור עד צהוב-גופרית, לעיתים עם גוון כתום או ורדרד סמוך לבסיס, והיא מצופה בריר חום-צהבהב שקוף למחצה מתחת לאזור טבעת דביק וחולף בשליש העליון; הקודקוד שמעל לאזור הטבעת יבש, חיוור יותר ובעל סיבים עדינים. כאשר הריר מתייבש או נסדק בחלק התחתון של הרגל, הוא עלול ליצור דגמי פסים קלושים.",
+      "flesh": "הבשר דק, רך ומעט סיבי ברגל, לבן עד צהבהב חיוור וצהבהב בבירור מתחת לקרומית הכובע. הריח עדין או פירותי ומתקתק קלות, והטעם עדין.",
+      "sporePrint": "לבן. הנבגים בגודל 7–10 × 4–5.5 µm, אליפסואידיים עד דמויי-גליל, חלקים, שקופים ובלתי-עמילניים.",
+      "habitat": "אקטומיקוריזית עם עצי אורן, במיוחד אורנים דו-מחטיים כגון אורן היערות (Pinus sylvestris), וגדלה על קרקעות דלות, חומציות או חוליות בין מחטי אורן, טחב ולאורך שבילי יער מהודקים ביערות מחטניים ומעורבים. היא מניבה גופי פרי בקבוצות או באשכולות מאוחר בשנה, בעיקר מאוקטובר עד דצמבר — לעיתים קרובות לאחר לילות הכפור הראשונים ולעיתים מתמידה עד ינואר בחורפים מתונים, עם הופעה מוקדמת יותר מאוגוסט או מספטמבר באזורים קרירים יותר.",
+      "uses": "אכיל ומוערך בקרב מלקטי סוף העונה בזכות טעמו העדין והנעים בתקופה שבה נותרו מעט פטריות יער אחרות, אף שהציפוי הרירי העבה שלו הופך את מרקמו לבלתי אחיד אם אינו מנוגב או מקולף לפני הבישול. מתאים למרקים, רטבים, תבשילים מעורבים, כבישה או ייבוש.",
+      "confusion": "Hygrophorus olivaceoalbus גדל בעיקר עם אשוחית מהקיץ אל תוך הסתיו ויש לו דפים לבנים ורגל לבנה משוישת בפסים דביקים בצבע חום-זיתי כהה. Hygrophorus lucorum ו-Hygrophorus speciosus מניבים אך ורק תחת ארזית ויש להם כובעים בהירים יותר בצבע צהוב-לימון או כתום-אדום עז. ל-Hygrophorus discoideus כובע חום-אוקר יותר עם מרכז חום-אדמדם כהה יותר, דפים לבנבנים עד שמנת ורגל לבנבנה יבשה עד דביקה קלות בלבד. ל-Gomphidius glutinosus כובע רירי עבה יותר בצבע חום-אפרפר עד חום-סגלגל, דפים גולשים המתכהים לאפור-שחור מעושן ונפרדים בקלות מהכובע, בסיס רגל בצבע צהוב-כרום עז והדפס נבגים שחור-מעושן.",
+      "notes": "מחקרים מולקולריים של Hygrophorus סקציה Aurei מצביעים על כך ש-Hygrophorus hypothejus האמיתי מתרכז באירופה, בעוד אוכלוסיות ים-תיכוניות הופרדו כ-Hygrophorus meridionalis וחומר מאמריקה הצפונית מיוחס ברובו ל-Hygrophorus boyeri או ל-Hygrophorus siccipes. גופי הפרי סובלים כפור לילי קל וגווני הצהוב והכתום שלהם מתחזקים לאחר גלי קור, ולעיתים הם מבצבצים מבעד לשלג קל.",
+      "sourceUrls": []
+    },
+    "hi": {
+      "label": null,
+      "names": [],
+      "description": "यह देर के मौसम में समूहों में उगने वाला एक बाह्यकवकमूल छत्रक कवक है जो शंकुधारी और मिश्रित चीड़ के वनों की ज़मीन पर फलता है और अक्सर पतझड़ के पहले पाले के बाद बहुतायत में दिखाई देता है। यह समशीतोष्ण और बोरियल यूरोप में व्यापक रूप से फैला है, विशेष रूप से उत्तरी क्षेत्रों और ब्रिटेन में सामान्य है, तथा पूर्वी एशिया और उत्तरी अमेरिका में भी निकट संबंधी आबादियाँ दर्ज की गई हैं।",
+      "cap": "टोपी 3–6 cm चौड़ी होती है (कभी-कभी 1 cm जितनी संकरी या 8–10 cm तक चौड़ी), युवा अवस्था में उत्तल से घंटी के आकार की और अंदर की ओर मुड़े किनारे वाली होती है, जो परिपक्व होने पर फैलकर चपटी या केंद्र में हल्की धँसी हुई हो जाती है तथा कभी-कभी केंद्र में हल्का उभार और लहरदार किनारा बनाए रखती है। चिकनी से हल्की अरीय रेशेदार सतह गीली होने पर चिपचिपे श्लेष्मा की मोटी, चमकदार परत से ढकी रहती है; इसका रंग केंद्र में जैतून-भूरा से गहरा भूरा होता है और किनारे की ओर पीला-गेरुआ या पीला पड़ जाता है। मौसम की मार झेल चुके फलनकाय अक्सर गहरी चिपचिपी परत के धुल जाने पर अधिकांशतः पीले पड़ जाते हैं।",
+      "hymenium": "गिल्स डंठल से जुड़े हुए से लेकर स्पष्ट रूप से नीचे की ओर उतरते हुए, मोटे, चौड़े, मोम जैसे और दूर-दूर स्थित होते हैं। प्रारंभ में सफ़ेद से क्रीम रंग के होते हैं, जो उम्र के साथ हल्के गंधक-पीले से सुनहरे-पीले या आड़ू-नारंगी हो जाते हैं और पुराने या पाले के संपर्क में आए नमूनों में अधिक गहरे तथा भूरेपन लिए हुए दिखते हैं। बेसिडियम चार-बीजाणु वाले और क्लैंप कनेक्शन युक्त होते हैं; सिस्टीडिया अनुपस्थित होते हैं।",
+      "stipe": "डंठल 4–8 cm लंबा (कभी-कभी 10 cm तक) और 0.5–1.4 cm मोटा (दुर्लभ रूप से 0.3 cm तक पतला), बेलनाकार, अक्सर थोड़ा मुड़ा हुआ या आधार की ओर पतला होता है, जो पहले ठोस रहता है और उम्र के साथ संकीर्ण रूप से खोखला हो जाता है। यह हल्के पीले से गंधक-पीले रंग का होता है और कभी-कभी आधार के पास नारंगी या गुलाबी आभा लिए होता है; ऊपरी एक-तिहाई भाग पर जल्दी मिटने वाले चिपचिपे वलय क्षेत्र के नीचे यह पारभासी भूरे-पीले श्लेष्मा से ढका रहता है, जबकि वलय क्षेत्र के ऊपर का शीर्ष भाग सूखा, हल्के रंग का और बारीक रेशेदार होता है। निचले डंठल पर श्लेष्मा के सूखने या चटकने से हल्की धारीदार आकृतियाँ बन सकती हैं।",
+      "flesh": "गूदा पतला, मुलायम और डंठल में कुछ रेशेदार होता है, रंग में सफ़ेद से हल्का पीलापन लिए हुए तथा टोपी की ऊपरी त्वचा के ठीक नीचे स्पष्ट रूप से पीला होता है। गंध हल्की या धीमी फलीय और मीठी होती है, और स्वाद हल्का होता है।",
+      "sporePrint": "सफ़ेद। बीजाणु 7–10 × 4–5.5 µm आकार के, दीर्घवृत्ताकार से उप-बेलनाकार, चिकने, रंगहीन पारदर्शी और गैर-एमाइलॉइड होते हैं।",
+      "habitat": "चीड़ के पेड़ों, विशेष रूप से स्कॉट्स पाइन (Pinus sylvestris) जैसे दो-सुई वाले चीड़ के साथ बाह्यकवकमूल संबंध बनाता है और शंकुधारी तथा मिश्रित वनों की कम उपजाऊ, अम्लीय या रेतीली मिट्टी में चीड़ की पत्तियों, काई के बीच और दबी हुई वन पगडंडियों के किनारे उगता है। यह वर्ष के उत्तरार्ध में समूहों या गुच्छों में फलता है, मुख्यतः अक्टूबर से दिसंबर तक—अक्सर रात के पहले पाले के बाद और हल्की सर्दियों में कभी-कभी जनवरी तक बना रहता है, जबकि ठंडे क्षेत्रों में अगस्त या सितंबर से पहले भी दिखाई दे सकता है।",
+      "uses": "खाद्य है और देर के मौसम में जब बहुत कम अन्य वन कवक शेष रहते हैं, तब इसके हल्के और सुखद स्वाद के कारण संग्राहकों द्वारा पसंद किया जाता है, हालाँकि पकाने से पहले इसकी मोटी चिपचिपी परत को पोंछकर या छीलकर न हटाने पर इसकी बनावट असमान लग सकती है। यह सूप, सॉस, मिश्रित व्यंजनों, अचार बनाने या सुखाने के लिए उपयुक्त है।",
+      "confusion": "Hygrophorus olivaceoalbus मुख्य रूप से गर्मियों से पतझड़ तक स्प्रूस के साथ उगता है और इसके गिल्स सफ़ेद होते हैं तथा सफ़ेद डंठल पर गहरे जैतून-भूरे चिपचिपे धब्बेदार पट्टियाँ होती हैं। Hygrophorus lucorum और Hygrophorus speciosus केवल लार्च के नीचे उगते हैं और इनकी टोपी अधिक चमकीली नींबू-पीली या चटख नारंगी-लाल होती है। Hygrophorus discoideus की टोपी अधिक गेरुआ-भूरी और केंद्र में गहरे लाल-भूरे रंग की होती है, गिल्स सफ़ेद से क्रीम रंग के होते हैं, और सफ़ेद डंठल सूखा या केवल हल्का चिपचिपा होता है। Gomphidius glutinosus में अधिक मोटी धूसर-भूरी से बैंगनी-भूरी चिपचिपी टोपी, नीचे की ओर उतरते गिल्स जो गहरे धुएँ जैसे धूसर-काले होकर टोपी से आसानी से अलग हो जाते हैं, चमकीला क्रोम-पीला डंठल आधार, और धुएँ जैसी काली बीजाणु छाप होती है।",
+      "notes": "Hygrophorus के Aurei खंड के आणविक अध्ययनों से संकेत मिलता है कि वास्तविक Hygrophorus hypothejus का केंद्र यूरोप है, जबकि भूमध्यसागरीय आबादियों को Hygrophorus meridionalis के रूप में अलग किया गया है और उत्तरी अमेरिकी नमूने मुख्यतः Hygrophorus boyeri या Hygrophorus siccipes से संबंधित हैं। फलनकाय हल्के रात्रिकालीन पाले को सहन कर लेते हैं और ठंड के दौर के बाद इनके पीले और नारंगी रंग और गहरे हो जाते हैं, तथा कभी-कभी ये हल्की बर्फ़ को भेदकर भी बाहर निकल आते हैं।",
+      "sourceUrls": []
+    },
+    "hr": {
+      "label": "kasna puževica",
+      "names": [],
+      "description": "Kasnojesenska, druželjubiva ektomikorizna gljiva listićarka koja raste na tlu u crnogoričnim i mješovitim borovim šumama, često se obilno pojavljujući nakon prvih jesenskih mrazova. Široko je rasprostranjena diljem umjerene i borealne Europe, osobito česta u sjevernim područjima i u Britaniji, dok su blisko srodne populacije zabilježene i u istočnoj Aziji te Sjevernoj Americi.",
+      "cap": "Širok 3–6 cm (povremeno uzak tek 1 cm ili do 8–10 cm), u mladosti ispupčen do zvonolik s podvijenim rubom, zatim se raširi u ravan ili u sredini blago udubljen, katkad u zrelosti zadržavajući nisku središnju grbicu i valovit rub. Glatka do slabo radijalno vlaknasta površina za vlažnog je vremena prekrivena debelim, sjajnim slojem sluzi, u sredini maslinastosmeđa do tamnosmeđa, a prema rubu blijedi u žućkastooker ili žutu boju; stariji ili kišom isprani primjerci često uvelike izblijede u žuto kada se tamni sluzavi sloj ispere.",
+      "hymenium": "Listići su prirasli do izrazito silazni, debeli, široki, voštani i razmaknuti. U početku bjelkasti do krem, sa starenjem prelaze u blijedo sumpornožute do zlatnožute ili breskvastonarančaste, a kod starijih ili mrazu izloženih primjeraka postaju tamniji i smećkastiji. Bazidiji su četverosporni s kopčama; cistida nema.",
+      "stipe": "Visok 4–8 cm (povremeno do 10 cm) i debeo 0,5–1,4 cm (rijetko do 0,3 cm), cilindričan, često blago savijen ili sužen prema dnu, u početku pun, a sa starenjem usko šupalj. Blijedožut do sumpornožut, katkad s narančastim ili ružičastim daškom pri dnu, ispod prolazne sluzave prstenaste zone u gornjoj trećini prekriven je prozirnom smećkastožutom sluzi; vrh iznad prstenaste zone je suh, bljeđi i fino vlaknast. Kako se sluz na donjem dijelu stručka suši ili puca, može tvoriti slabe poprečne pruge.",
+      "flesh": "Tanko, mekano i u stručku donekle vlaknasto, bijelo do blijedožućkasto te izrazito žućkasto ispod kožice klobuka. Miris je blag ili blago voćan i slatkast, a okus blag.",
+      "sporePrint": "Bijel. Spore su veličine 7–10 × 4–5,5 µm, elipsoidne do gotovo cilindrične, glatke, prozirne i neamiloidne.",
+      "habitat": "Ektomikorizna vrsta s borovima, osobito dvoigličavim borovima poput običnog bora (Pinus sylvestris), raste na siromašnim, kiselim ili pjeskovitim tlima među borovim iglicama, u mahovini te uz ugažene šumske staze u crnogoričnim i mješovitim šumama. Plodna tijela stvara druželjubivo ili u skupinama kasno u godini, ponajviše od listopada do prosinca – često nakon prvih noćnih mrazova, a za blagih zima ponekad opstaje i u siječnju, dok se u hladnijim krajevima pojavljuje već od kolovoza ili rujna.",
+      "uses": "Jestiva i cijenjena među kasnojesenskim beračima zbog blagog, ugodnog okusa u doba kada u šumi preostane malo drugih gljiva, iako joj debeli sluzavi sloj daje neujednačenu teksturu ako se prije kuhanja ne obriše ili oguli. Prikladna je za juhe, umake, miješana jela, kiseljenje ili sušenje.",
+      "confusion": "Hygrophorus olivaceoalbus raste pretežno pod smrekom od ljeta do jeseni te ima bijele listiće i bijeli stručak prošaran tamnim maslinastosmeđim sluzavim pojasevima. Hygrophorus lucorum i Hygrophorus speciosus rastu isključivo pod arišem i imaju svjetlije limunastožute ili jarko narančastocrvene klobuke. Hygrophorus discoideus ima okersmeđiji klobuk s tamnijim crvenkastosmeđim središtem, bjelkaste do krem listiće te suh do tek blago ljepljiv bjelkasti stručak. Gomphidius glutinosus ima deblji sivosmeđi do ljubičastosmeđi sluzavi klobuk, silazne listiće koji potamne do čađavo sivocrne i lako se odvajaju od klobuka, jarko kromžuto dno stručka te čađavocrni otisak spora.",
+      "notes": "Molekularna istraživanja sekcije Aurei roda Hygrophorus upućuju na to da je pravi Hygrophorus hypothejus rasprostranjen ponajprije u Europi, dok su sredozemne populacije izdvojene kao Hygrophorus meridionalis, a sjevernoamerički materijal uglavnom pripada vrstama Hygrophorus boyeri ili Hygrophorus siccipes. Plodna tijela podnose lagane noćne mrazove te nakon zahladnjenja dobivaju izraženije žute i narančaste tonove, a povremeno izbijaju i kroz tanak snijeg.",
+      "sourceUrls": [
+        "https://mycolsoc.hr/wp-content/uploads/2014/04/Crveni-popis-gljiva-Hrvatske.pdf"
+      ]
+    },
+    "hu": {
+      "label": "fagyálló csigagomba",
+      "names": [],
+      "description": "Késő őszi, csoportosan termő ektomikorrhizás lemezes gomba, amely fenyvesek és fenyővel elegyes erdők talaján jelenik meg, gyakran tömegesen az első őszi fagyok után. A mérsékelt és boreális Európában széles körben elterjedt, különösen gyakori az északi régiókban és Britanniában, míg közeli rokon populációit Kelet-Ázsiából és Észak-Amerikából is kimutatták.",
+      "cap": "3–6 cm széles (esetenként mindössze 1 cm vagy akár 8–10 cm), fiatalon domború vagy harang alakú, begöngyölt széllel, később ellaposodik vagy közepén kissé bemélyed, éretten néha alacsony központi púpot és hullámos szélt megőrizve. Sima vagy enyhén sugarasan szálas felszínét nedves időben vastag, fényes nyálkaréteg borítja; középen olívbarna vagy sötétbarna, a széle felé sárgásokkerre vagy sárgára halványodik; az idős vagy eső áztatta termőtestek gyakran nagyobbrészt megsárgulnak, ahogy a sötét nyálkaréteg lemosódik róluk.",
+      "hymenium": "A lemezek tönkhöz nőttek vagy kifejezetten lefutók, vastagok, szélesek, viaszosak és ritkán állók. Kezdetben fehéresek vagy krémszínűek, idővel halvány kénsárgára, aranysárgára vagy baracknarancsra színeződnek, idős vagy fagy érte példányokon pedig mélyebb, barnásabb árnyalatúak lesznek. A bazídiumok négyspórásak, csatosak; cisztídiumok nincsenek.",
+      "stipe": "4–8 cm magas (esetenként akár 10 cm) és 0,5–1,4 cm vastag (ritkán csupán 0,3 cm), hengeres, gyakran enyhén görbült vagy a töve felé elkeskenyedő, kezdetben tömör, idővel szűken üregesedő. Halványsárga vagy kénsárga, a töve közelében olykor narancsos vagy rózsás árnyalatú; a felső harmadban található, múlékony nyálkás gallérzóna alatt áttetsző barnássárga nyálka borítja, míg a gallérzóna fölötti csúcsi rész száraz, halványabb és finoman szálas. Ahogy a nyálka a tönk alsó részén megszárad vagy megrepedezik, halvány harántsávos mintázatot alkothat.",
+      "flesh": "Vékony, puha, a tönkben kissé szálas, fehér vagy halványsárgás, a kalapbőr alatt kifejezetten sárgás. Szaga enyhe vagy enyhén gyümölcsös, édeskés, íze kellemesen enyhe.",
+      "sporePrint": "Fehér. A spórák 7–10 × 4–5,5 µm méretűek, ellipszoid vagy közel hengeres alakúak, simák, áttetszők és nem amiloidok.",
+      "habitat": "Fenyőkkel, különösen kéttűs fenyőkkel – például erdeifenyővel (Pinus sylvestris) – alkot ektomikorrhizát, szegény, savanyú vagy homokos talajon, tűavarban, mohában és tömörödött erdei ösvények mentén, fenyvesekben és vegyes erdőkben. Csoportosan vagy seregesen terem későn az évben, főként októbertől decemberig – gyakran az első éjszakai fagyok után, enyhe teleken pedig néha januárig is kitartva; hűvösebb vidékeken már augusztusban vagy szeptemberben is megjelenhet.",
+      "uses": "Ehető, és a késő őszi gombászok körében enyhe, kellemes íze miatt kedvelt olyankor, amikor már kevés más erdei gomba marad, bár vastag nyálkarétege miatt állaga változó lehet, ha főzés előtt nem törlik le vagy nem húzzák le a bőrét. Levesekhez, mártásokhoz, vegyes ételekhez, savanyításhoz és szárításhoz egyaránt alkalmas.",
+      "confusion": "A Hygrophorus olivaceoalbus főként lucfenyő alatt terem nyártól őszig, lemezei fehérek, fehér tönkjét pedig sötét olívbarna nyálkás övek márványozzák. A Hygrophorus lucorum és a Hygrophorus speciosus kizárólag vörösfenyő alatt nő, kalapjuk élénkebb citromsárga vagy élénk narancsvörös. A Hygrophorus discoideus kalapja okkerbarnább, sötétebb vörösesbarna középpel, lemezei fehéresek vagy krémszínűek, fehéres tönkje pedig száraz vagy legfeljebb enyhén tapadós. A Gomphidius glutinosus vastagabb, szürkésbarna vagy lilásbarna nyálkás kalapú, lefutó lemezei füstös szürkésfeketére sötétednek és könnyen leválnak a kalapról, tönkje töve élénk krómsárga, spórapora pedig füstösfekete.",
+      "notes": "A Hygrophorus nemzetség Aurei szekciójának molekuláris vizsgálatai arra utalnak, hogy a valódi Hygrophorus hypothejus elterjedési központja Európa, míg a mediterrán populációkat Hygrophorus meridionalis néven különítették el, az észak-amerikai anyag pedig nagyrészt a Hygrophorus boyeri vagy a Hygrophorus siccipes fajhoz tartozik. A termőtestek jól tűrik az enyhe éjszakai fagyokat, a hidegebb időszakok után sárga és narancs árnyalataik felerősödnek, és időnként vékony hórétegen át is előbújnak.",
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Fagy%C3%A1ll%C3%B3_csigagomba"
+      ]
+    },
+    "id": {
+      "label": null,
+      "names": [],
+      "description": "Jamur berlamela ektomikoriza akhir musim yang tumbuh berkelompok di permukaan tanah hutan konifer dan hutan pinus campuran, sering muncul melimpah setelah embun beku pertama di musim gugur. Tersebar luas di seluruh Eropa beriklim sedang dan boreal, terutama umum di wilayah utara dan Britania, dengan populasi yang berkerabat dekat juga tercatat di Asia Timur dan Amerika Utara.",
+      "cap": "Tudung berlebar 3–6 cm (kadang sesempit 1 cm atau hingga 8–10 cm), cembung hingga berbentuk lonceng dengan tepi menggulung ke dalam saat muda, lalu melebar menjadi rata atau sedikit cekung di bagian tengah, kadang mempertahankan tonjolan tengah yang rendah dan tepi bergelombang saat dewasa. Permukaannya halus hingga berserat radial samar dan dilapisi lapisan lendir tebal yang mengilap saat basah, berwarna cokelat zaitun hingga cokelat tua di bagian tengah dan memudar menjadi kuning oker atau kuning ke arah tepi; tubuh buah yang terpapar cuaca sering kali sebagian besar memudar menjadi kuning saat lapisan lendir gelapnya terbasuh.",
+      "hymenium": "Lamela menempel hingga jelas menurun sepanjang tangkai, tebal, lebar, berlilin, dan berjarak renggang. Awalnya keputihan hingga krem, kemudian berubah menjadi kuning belerang pucat hingga kuning keemasan atau jingga persik seiring usia, serta menjadi lebih tua dan lebih kecokelatan pada spesimen yang menua atau terkena embun beku. Basidium berspora empat dengan sambungan klem; sistidia tidak ada.",
+      "stipe": "Tangkai setinggi 4–8 cm (kadang hingga 10 cm) dan setebal 0,5–1,4 cm (jarang hingga 0,3 cm), berbentuk silindris, sering sedikit melengkung atau meruncing ke arah pangkal, padat pada awalnya lalu menjadi berongga sempit seiring usia. Berwarna kuning pucat hingga kuning belerang, kadang bersemu jingga atau merah muda di dekat pangkal, dan dilapisi lendir kuning kecokelatan bening di bawah zona cincin berlendir yang mudah menghilang pada sepertiga bagian atas; bagian puncak di atas zona cincin kering, lebih pucat, dan berserat halus. Saat lendir mengering atau retak pada bagian bawah tangkai, pola pita samar dapat terbentuk.",
+      "flesh": "Daging tipis, lunak, dan agak berserat pada tangkai, berwarna putih hingga kekuningan pucat dan jelas kekuningan tepat di bawah kutikula tudung. Baunya lembut atau samar-samar manis seperti buah, dan rasanya lembut.",
+      "sporePrint": "Putih. Spora berukuran 7–10 × 4–5,5 µm, berbentuk elipsoid hingga subsilindris, halus, hialin, dan inamiloid.",
+      "habitat": "Bersifat ektomikoriza dengan pinus, terutama pinus berdaun jarum dua seperti pinus Skotlandia (Pinus sylvestris), tumbuh di tanah miskin hara, asam, atau berpasir di antara jarum pinus, lumut, dan di sepanjang jalur hutan yang padat di hutan konifer serta hutan campuran. Tubuh buah muncul berkelompok atau berumpun pada akhir tahun, terutama dari Oktober hingga Desember—sering setelah embun beku malam pertama dan kadang bertahan hingga Januari pada musim dingin yang sejuk, dengan kemunculan lebih awal sejak Agustus atau September di wilayah yang lebih dingin.",
+      "uses": "Dapat dimakan dan dihargai oleh pencari jamur akhir musim karena rasanya yang lembut dan enak ketika hanya sedikit jamur hutan lain yang tersisa, meskipun lapisan lendirnya yang tebal membuat teksturnya beragam kecuali jika dilap atau dikupas sebelum dimasak. Cocok untuk sup, saus, masakan campuran, acar, atau dikeringkan.",
+      "confusion": "Hygrophorus olivaceoalbus tumbuh terutama bersama spruce dari musim panas hingga musim gugur serta memiliki lamela putih dan tangkai putih yang bercorak pita lendir cokelat zaitun tua. Hygrophorus lucorum dan Hygrophorus speciosus berbuah khusus di bawah larch dan memiliki tudung kuning lemon yang lebih cerah atau merah jingga menyala. Hygrophorus discoideus memiliki tudung yang lebih cokelat oker dengan bagian tengah cokelat kemerahan lebih gelap, lamela keputihan hingga krem, serta tangkai keputihan yang kering hingga hanya sedikit lengket. Gomphidius glutinosus memiliki tudung berlendir abu-abu kecokelatan hingga cokelat keunguan yang lebih tebal, lamela menurun yang menggelap menjadi abu-abu kehitaman seperti asap dan mudah terlepas dari tudung, pangkal tangkai kuning krom cerah, serta jejak spora hitam berasap.",
+      "notes": "Studi molekuler terhadap Hygrophorus seksi Aurei menunjukkan bahwa Hygrophorus hypothejus sejati berpusat di Eropa, sementara populasi Mediterania telah dipisahkan sebagai Hygrophorus meridionalis dan material Amerika Utara sebagian besar merujuk pada Hygrophorus boyeri atau Hygrophorus siccipes. Tubuh buah mampu menahan embun beku malam yang ringan dan rona kuning serta jingganya menguat setelah gelombang dingin, kadang muncul menembus salju tipis.",
+      "sourceUrls": []
+    },
+    "it": {
+      "label": null,
+      "names": [],
+      "description": "Fungo agaricoide ectomicorrizico tardivo e gregario che fruttifica sul terreno nei boschi di conifere e nei boschi misti con pini, comparendo spesso in abbondanza dopo le prime gelate autunnali. Ampiamente diffuso nell'Europa temperata e boreale, particolarmente comune nelle regioni settentrionali e in Gran Bretagna, con popolazioni strettamente affini segnalate anche in Asia orientale e Nord America.",
+      "cap": "3–6 cm di diametro (occasionalmente largo appena 1 cm o fino a 8–10 cm), da convesso a campanulato con margine involuto da giovane, poi disteso fino a piano o leggermente depresso al centro, conservando talvolta un basso umbone centrale e un margine ondulato a maturità. La superficie, liscia o debolmente fibrillosa radialmente, è rivestita da uno spesso strato lucido di glutine a tempo umido, di colore bruno-olivastro fino a bruno scuro al centro e più pallido verso il giallo-ocra o il giallo al margine; gli esemplari dilavati dagli agenti atmosferici spesso sbiadiscono in gran parte verso il giallo man mano che lo strato glutinoso scuro viene lavato via.",
+      "hymenium": "Lamelle da adnate a nettamente decorrenti, spesse, larghe, ceracee e ben spaziate. Inizialmente biancastre o crema, virano al giallo zolfo pallido, giallo dorato o arancio pesca con l'età, diventando più intense e brunastre negli esemplari vecchi o esposti al gelo. Basidi tetrasporici con giunti a fibbia; cistidi assenti.",
+      "stipe": "4–8 cm di altezza (occasionalmente fino a 10 cm) e 0,5–1,4 cm di spessore (raramente fino a 0,3 cm), cilindrico, spesso leggermente ricurvo o attenuato verso la base, pieno da giovane e poi strettamente cavo con l'età. Giallo pallido o giallo zolfo, talvolta sfumato di arancio o rosato presso la base, è rivestito di glutine bruno-giallastro traslucido sotto una zona anulare glutinosa fugace sul terzo superiore; l'apice sopra la zona anulare è asciutto, più pallido e finemente fibrilloso. Essiccando o screpolandosi nella parte inferiore del gambo, il glutine può formare deboli bande trasversali.",
+      "flesh": "Sottile, tenera e un po' fibrosa nel gambo, bianca o giallastra pallida e nettamente giallastra sotto la cuticola del cappello. Odore debole o leggermente fruttato e dolce; sapore mite.",
+      "sporePrint": "Bianca. Spore di 7–10 × 4–5,5 µm, ellissoidi o subcilindriche, lisce, ialine e non amiloidi.",
+      "habitat": "Ectomicorrizico con i pini, in particolare con i pini a due aghi come il pino silvestre (Pinus sylvestris), su suoli poveri, acidi o sabbiosi tra aghi di pino, muschio e lungo i sentieri forestali compattati nei boschi di conifere e misti. Fruttifica in modo gregario o in gruppi a fine stagione, principalmente da ottobre a dicembre — spesso dopo le prime gelate notturne e persistendo talvolta fino a gennaio negli inverni miti, con comparse più precoci già da agosto o settembre nelle regioni più fresche.",
+      "uses": "Commestibile apprezzato dai raccoglitori di fine stagione per il sapore mite e gradevole quando nei boschi restano pochi altri funghi, sebbene lo spesso rivestimento viscido renda la consistenza variabile se non viene pulito o spellato prima della cottura. Adatto per zuppe, salse, misti di funghi, conserve sott'aceto o essiccazione.",
+      "confusion": "Hygrophorus olivaceoalbus cresce principalmente sotto abete rosso dall'estate all'autunno e presenta lamelle bianche e un gambo bianco marmorizzato da bande glutinose bruno-olivastre scure. Hygrophorus lucorum e Hygrophorus speciosus fruttificano strettamente sotto larice e hanno cappelli più vivaci, giallo limone o rosso-arancio brillante. Hygrophorus discoideus ha un cappello più bruno-ocraceo con centro bruno-rossastro più scuro, lamelle da biancastre a crema e un gambo biancastro asciutto o appena viscido. Gomphidius glutinosus presenta un cappello viscido più spesso, grigio-bruno o bruno-violaceo, lamelle decorrenti che scuriscono al grigio-nero fuligginoso e si staccano facilmente dal cappello, una base del gambo giallo cromo vivo e un'impronta sporale nero fuligginoso.",
+      "notes": "Studi molecolari su Hygrophorus sezione Aurei indicano che il vero Hygrophorus hypothejus è centrato in Europa, mentre le popolazioni mediterranee sono state separate come Hygrophorus meridionalis e il materiale nordamericano è in gran parte riferibile a Hygrophorus boyeri o Hygrophorus siccipes. I carpofori tollerano leggere gelate notturne e intensificano le tonalità gialle e aranciate dopo le ondate di freddo, emergendo occasionalmente attraverso un sottile strato di neve.",
+      "sourceUrls": [
+        "https://it.wikipedia.org/wiki/Hygrophorus_hypothejus"
+      ]
+    },
+    "ja": {
+      "label": "シモフリヌメリガサ",
+      "names": [],
+      "description": "晩秋から初冬にかけて針葉樹林やマツを含む混交林の地上に群生する外生菌根性のハラタケ型キノコで、秋の初霜の後に大量に発生することがよくあります。温帯から亜寒帯のヨーロッパに広く分布し、特に北部地域やイギリスで普通にみられるほか、東アジアや北アメリカにも近縁の個体群が記録されています。",
+      "cap": "傘の直径は3–6 cm（まれに1 cmほどと小さいものや8–10 cmに達するものもあります）で、幼菌時はまんじゅう形から釣鐘形で縁が内側に巻き込み、成長すると平らに開くか中央部がわずかにくぼみ、成熟時には低い中央突起や波打つ縁を残すことがあります。表面は平滑かかすかに放射状の繊維模様があり、湿時には厚く光沢のある粘液層におおわれます。色は中央がオリーブ褐色から暗褐色で、縁に向かって黄土色から黄色へと淡くなりますが、風雨にさらされた子実体では暗色の粘液層が洗い流されて全体が大きく黄色っぽく褪色することがよくあります。",
+      "hymenium": "ひだは直生から明瞭な垂生で、厚く幅広でろう質、間隔は疎です。初めは白色からクリーム色ですが、成熟につれて淡い硫黄色から黄金色、あるいは桃橙色へと変化し、老熟した標本や霜にあたった標本ではより濃く褐色を帯びます。担子器は4胞子性でクランプ結合をもち、シスチジアは欠きます。",
+      "stipe": "柄は高さ4–8 cm（ときに10 cmまで）、太さ0.5–1.4 cm（まれに0.3 cmまで細いことがあります）で、円柱形、しばしばわずかに湾曲するか基部に向かって細くなり、初めは中実ですが成熟とともに狭く中空になります。色は淡黄色から硫黄色で、基部付近に橙色や桃色を帯びることがあります。上部3分の1にある消失しやすい粘膜状のつばの跡より下は半透明の褐黄色の粘液でおおわれ、それより上の頂部は乾燥して淡色で細かい繊維状です。柄の下部の粘液が乾いたりひび割れたりすると、かすかな帯状の模様をつくることがあります。",
+      "flesh": "肉は薄く柔らかく、柄ではやや繊維質で、白色から淡黄色を呈し、傘の表皮直下では明瞭な黄色になります。においは温和またはかすかにフルーティーで甘く、味は温和です。",
+      "sporePrint": "白色です。胞子は7–10 × 4–5.5 µm、楕円形から亜円柱形で、平滑、無色透明、非アミロイドです。",
+      "habitat": "マツ類、特にヨーロッパアカマツ（Pinus sylvestris）などの二葉松と外生菌根を形成し、針葉樹林や混交林の痩せた酸性土壌や砂質土壌で、マツの落葉やコケの間、踏み固められた林道沿いなどに発生します。年の後半に群生または束生し、主な発生期は10月から12月で、初霜の後に現れることが多く、暖冬には1月まで残ることもあります。寒冷地ではより早く8月や9月からみられます。",
+      "uses": "食用になり、ほかの森のキノコがほとんど残っていない晩季に温和で心地よい風味を楽しめることからキノコ採りに重宝されますが、厚いぬめりがあるため調理前に拭き取るか皮をむかないと食感にばらつきが出ます。スープ、ソース、炒め物などの混合料理、ピクルス、乾燥保存に適しています。",
+      "confusion": "マツノコケイロヌメリガサ（Hygrophorus olivaceoalbus）は主にトウヒ類に伴って夏から秋に発生し、白色のひだと暗オリーブ褐色の粘液の帯模様がある白色の柄をもちます。キヌメリガサ（Hygrophorus lucorum）とHygrophorus speciosusはカラマツ下に限って発生し、より明るいレモン黄色または鮮やかな橙赤色の傘をもちます。チャヌメリガサ（Hygrophorus discoideus）は中央がより濃い赤褐色の黄土褐色の傘、白色からクリーム色のひだ、乾燥しているかわずかに粘性があるだけの白色の柄をもちます。シロエノクギタケ（Gomphidius glutinosus）はより厚みのある灰褐色から紫褐色の粘性のある傘、成熟すると煙灰黒色に暗色化して傘から容易にはがれる垂生ひだ、鮮やかなクロム黄色の柄の基部、および煙黒色の胞子紋をもちます。",
+      "notes": "Hygrophorus属Aurei節の分子系統研究によれば、真のHygrophorus hypothejusはヨーロッパを中心として分布しており、地中海地域の個体群はHygrophorus meridionalisとして分離され、北アメリカの標本は大半がHygrophorus boyeriまたはHygrophorus siccipesに帰属するとされています。子実体は軽い夜間霜に耐え、冷え込みの後に黄色や橙色の色合いが濃くなり、ときに薄い雪を突き抜けて発生することもあります。",
+      "sourceUrls": [
+        "https://www.gbif.org/species/2538748",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3NC26"
+      ]
+    },
+    "ko": {
+      "label": null,
+      "names": [],
+      "description": "침엽수림과 소나무 혼효림의 땅 위에 늦은 계절에 무리지어 자라는 외생균근성 주름버섯류로, 가을 첫서리가 내린 뒤에 대량으로 나타나는 경우가 많습니다. 온대 및 아한대 유럽 전역에 널리 분포하며 북부 지역과 영국에서 특히 흔하고, 동아시아와 북아메리카에도 근연 개체군이 기록되어 있습니다.",
+      "cap": "갓은 지름 3–6 cm(드물게 1 cm 정도로 작거나 8–10 cm까지 크기도 합니다)이며, 어릴 때는 반구형에서 종 모양이고 가장자리가 안으로 말려 있으나 성숙하면 편평해지거나 가운데가 약간 오목해지며 때로 낮은 중앙 돌기와 물결 모양의 가장자리를 남깁니다. 표면은 매끄럽거나 희미하게 방사상 섬유질이며 습할 때는 두껍고 광택이 나는 점액층으로 덮입니다. 색은 중앙이 올리브갈색에서 암갈색이고 가장자리로 갈수록 황토색이나 노란색으로 옅어지며, 비바람을 맞은 자실체는 어두운 점액층이 씻겨 나가면서 대체로 노랗게 퇴색하는 경우가 많습니다.",
+      "hymenium": "주름살은 대에 붙은형에서 뚜렷한 내린주름살이며 두껍고 넓고 밀랍질이며 성글게 배열됩니다. 처음에는 흰색에서 크림색이지만 성숙하면서 옅은 유황노란색에서 황금노란색 또는 복숭아빛 주황색으로 변하고, 노숙하거나 서리를 맞은 개체에서는 더 짙고 갈색빛을 띱니다. 담자기는 4포자성으로 꺾쇠연결이 있으며 낭상체는 없습니다.",
+      "stipe": "대는 높이 4–8 cm(때로 10 cm까지), 굵기 0.5–1.4 cm(드물게 0.3 cm까지 가늘기도 합니다)이며 원통형으로 종종 약간 휘거나 밑동 쪽으로 가늘어지고, 처음에는 속이 차 있다가 성숙하면서 좁게 빕니다. 옅은 노란색에서 유황노란색이며 밑동 근처에는 때로 주황색이나 분홍빛이 감돕니다. 대 위쪽 3분의 1 지점에 있는 쉽게 사라지는 점액질 턱받이 띠 아래로는 반투명한 갈황색 점액으로 덮여 있으며, 턱받이 띠 위쪽 꼭대기는 건조하고 색이 더 옅으며 미세한 섬유질입니다. 대 아래쪽의 점액이 마르거나 갈라지면 희미한 띠 무늬를 형성할 수 있습니다.",
+      "flesh": "살은 얇고 부드러우며 대에서는 다소 섬유질이고, 흰색에서 옅은 노란색이며 갓 표피 바로 아래는 뚜렷하게 노란색을 띱니다. 냄새는 순하거나 희미하게 달콤한 과일 향이 나며 맛은 순합니다.",
+      "sporePrint": "흰색입니다. 포자는 7–10 × 4–5.5 µm로 타원형에서 아원통형이며 매끄럽고 무색투명하며 비아밀로이드성입니다.",
+      "habitat": "소나무류, 특히 구주적송(Pinus sylvestris) 같은 이엽송과 외생균근을 형성하며, 침엽수림과 혼효림의 척박하고 산성이거나 모래질인 토양에서 솔잎과 이끼 사이 및 다져진 숲길 가장자리에 자랍니다. 연말에 무리지어 또는 다발로 발생하며 주로 10월부터 12월 사이에 나타나는데, 첫 밤서리 이후에 흔하고 온화한 겨울에는 1월까지 이어지기도 하며 서늘한 지역에서는 8월이나 9월부터 일찍 나오기도 합니다.",
+      "uses": "식용 버섯으로, 숲에 다른 버섯이 거의 남지 않은 늦은 시기에 순하고 좋은 풍미를 즐길 수 있어 채집가들에게 높이 평가되지만, 두꺼운 점액층 때문에 조리 전에 닦아 내거나 껍질을 벗기지 않으면 식감이 일정하지 않을 수 있습니다. 수프, 소스, 모둠 요리, 절임 또는 건조 보관에 적합합니다.",
+      "confusion": "Hygrophorus olivaceoalbus는 여름부터 가을까지 주로 가문비나무와 함께 자라며 흰색 주름살과 어두운 올리브갈색 점액 띠 무늬가 있는 흰색 대를 지닙니다. Hygrophorus lucorum과 Hygrophorus speciosus는 오직 낙엽송 아래에서만 발생하며 더 밝은 레몬노란색 또는 선명한 주황적색 갓을 가집니다. Hygrophorus discoideus는 중앙이 더 어두운 적갈색인 황토갈색 갓과 흰색에서 크림색 주름살, 그리고 건조하거나 약간만 끈적이는 흰색 대를 가집니다. Gomphidius glutinosus는 더 두꺼운 회갈색에서 자갈색의 끈적한 갓, 성숙하면 짙은 회흑색으로 어두워지며 갓에서 쉽게 떨어지는 내린주름살, 선명한 크롬노란색 대 밑동, 그리고 짙은 검은색 포자문을 가집니다.",
+      "notes": "Hygrophorus속 Aurei절에 대한 분자 연구에 따르면 진정한 Hygrophorus hypothejus는 유럽을 중심으로 분포하며, 지중해 개체군은 Hygrophorus meridionalis로 분리되었고 북아메리카 표본은 대부분 Hygrophorus boyeri 또는 Hygrophorus siccipes에 해당합니다. 자실체는 가벼운 야간 서리를 견디며 추위가 지난 뒤 노란색과 주황색 빛깔이 더 짙어지고, 때로는 얇은 눈을 뚫고 돋아나기도 합니다.",
+      "sourceUrls": []
+    },
+    "lt": {
+      "label": "šalninė guotė",
+      "names": [],
+      "description": "Vėlai sezono pabaigoje grupėmis augantis ektomikorizinis lakštabudinis grybas, vaisiakūnius formuojantis ant žemės spygliuočių ir mišriuose pušynuose ir dažnai gausiai pasirodantis po pirmųjų rudens šalnų. Plačiai paplitęs vidutinio klimato ir borealinėje Europoje, ypač dažnas šiauriniuose regionuose ir Didžiojoje Britanijoje, o artimos populiacijos taip pat aptinkamos Rytų Azijoje ir Šiaurės Amerikoje.",
+      "cap": "3–6 cm skersmens (kartais vos 1 cm arba iki 8–10 cm), jauna išgaubta arba varpiška, užsirietusiu kraštu, vėliau išsiskleidusi, plokščia arba per vidurį kiek įdubusi, subrendusi kartais su žemu gūbreliu centre ir banguotu kraštu. Lygus arba nežymiai spinduliškai plaušuotas paviršius drėgnu oru padengtas storu, blizgiu gleivių sluoksniu, centre alyviškai rudas arba tamsiai rudas, o kraštų link šviesėjantis iki gelsvai ochrinio arba geltono; nuo oro sąlygų nublukę vaisiakūniai dažnai tampa daugiausia geltoni, kai tamsus gleivėtas sluoksnis nusiplauna.",
+      "hymenium": "Lakšteliai priaugtiniai arba aiškiai nuaugtiniai, stori, platūs, vaškiniai ir reti. Iš pradžių balkšvi arba kreminiai, bręsdami tampa blyškiai sieros geltonumo, aukso geltonumo arba persikiniai oranžiniai, o senuose ar šalnų paveiktuose egzemplioriuose patamsėja ir įgauna rusvesnių atspalvių. Bazidijos ketursporės, su sąsagomis; cistidžių nėra.",
+      "stipe": "4–8 cm aukščio (kartais iki 10 cm) ir 0,5–1,4 cm storio (retai iki 0,3 cm), cilindriškas, dažnai kiek lenktas arba pamato link siaurėjantis, iš pradžių pilnaviduris, vėliau siaurai tuščiaviduris. Blyškiai geltonas arba sieros geltonumo, prie pamato kartais su oranžiniu ar rausvu atspalviu, žemiau viršutiniame trečdalyje esančios nykstančios gleivėto žiedo zonos padengtas permatomomis rusvai geltonomis gleivėmis; koto viršūnė virš žiedo zonos sausa, šviesesnė ir smulkiai plaušuota. Gleivėms džiūstant ar trūkinėjant apatinėje koto dalyje gali susidaryti neryškūs skersiniai juostuoti raštai.",
+      "flesh": "Plona, minkšta, kote kiek plaušinga, balta arba blyškiai gelsva ir ryškiai gelsva po kepurėlės odele. Kvapas silpnas arba švelniai vaisinis ir saldus, skonis švelnus.",
+      "sporePrint": "Baltas. Sporos 7–10 × 4–5,5 µm, elipsiškos arba beveik cilindriškos, lygios, bespalvės ir neamiloidinės.",
+      "habitat": "Ektomikorizinis grybas, susijęs su pušimis, ypač dvispyglėmis pušimis, tokiomis kaip paprastoji pušis (Pinus sylvestris), augantis skurdžiuose, rūgščiuose ar smėlinguose dirvožemiuose tarp pušų spyglių, samanų ir palei išmintus miško takus spygliuočių bei mišriuose miškuose. Vaisiakūnius augina grupėmis arba kuokštais vėlai metų pabaigoje, daugiausia nuo spalio iki gruodžio — dažnai po pirmųjų naktinių šalnų, o švelniomis žiemomis kartais išlieka iki sausio; vėsesniuose regionuose pasirodo anksčiau, nuo rugpjūčio ar rugsėjo.",
+      "uses": "Valgomas ir vėlyvojo sezono grybautojų vertinamas dėl švelnaus, malonaus skonio tuo metu, kai kitų miško grybų jau lieka mažai, nors storas gleivių sluoksnis lemia nevienodą tekstūrą, jei prieš gaminant kepurėlė nenuvaloma arba nenulupama. Tinka sriuboms, padažams, mišriems patiekalams, marinavimui arba džiovinimui.",
+      "confusion": "Margakotė guotė (Hygrophorus olivaceoalbus) daugiausia auga su eglėmis nuo vasaros iki rudens, turi baltus lakštelius ir baltą kotą, išmargintą tamsiai alyviškai rudomis gleivėtomis juostomis. Hygrophorus lucorum ir Hygrophorus speciosus auga tik po maumedžiais ir pasižymi ryškesnėmis citrinos geltonumo arba ryškiai oranžinėmis raudonomis kepurėlėmis. Rudanugarė guotė (Hygrophorus discoideus) turi labiau ochriškai rudą kepurėlę su tamsesniu rausvai rudu centru, balkšvus arba kreminius lakštelius ir sausą arba tik šiek tiek lipnų balkšvą kotą. Gličioji geltonpėdė (Gomphidius glutinosus) turi storesnę pilkšvai rudą arba purpuriškai rudą gleivėtą kepurėlę, nuaugtinius lakštelius, kurie tamsėja iki dūmiškai pilkšvai juodų ir lengvai atsiskiria nuo kepurėlės, ryškiai chromo geltonumo koto pamatą ir dūmiškai juodą sporų atspaudą.",
+      "notes": "Hygrophorus genties Aurei sekcijos molekuliniai tyrimai rodo, kad tikroji Hygrophorus hypothejus yra sutelkta Europoje, tuo tarpu Viduržemio jūros regiono populiacijos išskirtos kaip Hygrophorus meridionalis, o Šiaurės Amerikos medžiaga daugiausia priskiriama Hygrophorus boyeri arba Hygrophorus siccipes. Vaisiakūniai pakelia lengvas naktines šalnas, po atšalimų jų geltoni ir oranžiniai atspalviai tampa intensyvesni, o kartais jie prasikala pro ploną sniego sluoksnį.",
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/%C5%A0alnin%C4%97_guot%C4%97"
+      ]
+    },
+    "lv": {
+      "label": "salnas gliemezene",
+      "names": [],
+      "description": "Vēlu sezonā grupās augoša ektomikorizas lapiņu sēne, kas aug uz augsnes skujkoku un jauktos priežu mežos un bieži bagātīgi parādās pēc pirmajām rudens salnām. Plaši izplatīta mērenajā un boreālajā Eiropā, īpaši bieža ziemeļu reģionos un Lielbritānijā, ar tuvu radniecīgām populācijām arī Austrumāzijā un Ziemeļamerikā.",
+      "cap": "3–6 cm plata (reizēm tikai 1 cm vai līdz 8–10 cm), jaunībā izliekta līdz zvanveida ar ierullētu malu, vēlāk izplesta līdz plakana vai centrā nedaudz ieliekta, briedumā reizēm ar zemu pauguru vidū un viļņainu malu. Gludā līdz vāji radiāli šķiedrainā virsma mitrā laikā ir klāta ar biezu, spīdīgu gļotu slāni, centrā olīvbrūna līdz tumši brūna un malas virzienā bālē līdz dzeltenīgi okerkrāsai vai dzeltenai; laikapstākļu ietekmēti augļķermeņi bieži izbalē lielākoties dzelteni, kad tumšais gļotainais slānis noskalojas.",
+      "hymenium": "Lapiņas ir pieaugušas līdz izteikti nolaidenas, biezas, platas, vaskainas un retas. Sākumā bālganas līdz krēmkrāsas, ar vecumu tās kļūst gaiši sērdzeltenas līdz zeltaini dzeltenas vai persiku oranžas, bet vecākiem vai salnas skartiem eksemplāriem — dziļākas un brūnganākas. Bazīdijas ir četrsporu ar skavām; cistīdas nav.",
+      "stipe": "4–8 cm garš (reizēm līdz 10 cm) un 0,5–1,4 cm resns (reti līdz 0,3 cm), cilindrisks, bieži nedaudz izliekts vai pamatnes virzienā sašaurināts, sākumā blīvs, bet ar vecumu šauri dobs. Gaiši dzeltens līdz sērdzeltens, pie pamatnes reizēm ar oranžu vai sārtu nokrāsu, zem izzūdošas gļotainas gredzenveida joslas augšējā trešdaļā klāts ar caurspīdīgām brūngandzeltenām gļotām; kātiņa augšdaļa virs gredzena zonas ir sausa, gaišāka un smalki šķiedraina. Gļotām žūstot vai plaisājot kātiņa lejasdaļā, tās var veidot vāji izteiktu joslainu rakstu.",
+      "flesh": "Plāns, mīksts un kātiņā nedaudz šķiedrains, balts līdz gaiši dzeltenīgs un izteikti dzeltenīgs zem cepurītes virsmiziņas. Smarža ir maiga vai vāji augļaina un saldena, garša — maiga.",
+      "sporePrint": "Balts. Sporas ir 7–10 × 4–5,5 µm, elipsoīdas līdz gandrīz cilindriskas, gludas, bezkrāsainas un neamiloīdas.",
+      "habitat": "Veido ektomikorizu ar priedēm, īpaši divskuju priedēm, piemēram, parasto priedi (Pinus sylvestris), augot nabadzīgās, skābās vai smilšainās augsnēs starp priežu skujām, sūnām un gar iestaigātām meža takām skujkoku un jauktos mežos. Aug grupās vai puduros vēlu gadā, galvenokārt no oktobra līdz decembrim — bieži pēc pirmajām nakts salnām, bet maigās ziemās reizēm saglabājas līdz janvārim; vēsākos apgabalos parādās agrāk, jau augustā vai septembrī.",
+      "uses": "Ēdama un vēlo sēņotāju iecienīta maigās, patīkamās garšas dēļ laikā, kad citu meža sēņu palicis maz, lai gan biezais gļotu slānis padara tekstūru mainīgu, ja cepurīti pirms gatavošanas nenoslauka vai nenomizo. Piemērota zupām, mērcēm, jauktiem ēdieniem, marinēšanai vai žāvēšanai.",
+      "confusion": "Hygrophorus olivaceoalbus aug galvenokārt kopā ar eglēm no vasaras līdz rudenim, un tai ir baltas lapiņas un balts kātiņš ar tumši olīvbrūnu gļotainu joslu marmorējumu. Hygrophorus lucorum un Hygrophorus speciosus aug tikai zem lapeglēm un tām ir spilgtākas citrondzeltenas vai koši oranžsarkanas cepurītes. Hygrophorus discoideus ir okerbrūnāka cepurīte ar tumšāku sarkanbrūnu centru, bālganas līdz krēmkrāsas lapiņas un sauss līdz tikai nedaudz lipīgs bālgans kātiņš. Gomphidius glutinosus ir biezāka pelēkbrūna līdz purpurbrūna gļotaina cepurīte, nolaidenas lapiņas, kas satumst līdz dūmaini pelēkmelnām un viegli atdalās no cepurītes, koši hromdzeltena kātiņa pamatne un dūmaini melns sporu nospiedums.",
+      "notes": "Hygrophorus ģints Aurei sekcijas molekulārie pētījumi liecina, ka īstā Hygrophorus hypothejus ir koncentrēta Eiropā, savukārt Vidusjūras reģiona populācijas ir nodalītas kā Hygrophorus meridionalis, bet Ziemeļamerikas materiāls lielākoties attiecināms uz Hygrophorus boyeri vai Hygrophorus siccipes. Augļķermeņi pacieš vieglas nakts salnas, pēc aukstuma viļņiem to dzeltenie un oranžie toņi kļūst intensīvāki, un reizēm tie izspraucas cauri plānai sniega kārtai.",
+      "sourceUrls": [
+        "https://www.latvijasdaba.lv/senes/hygrophorus-hypothejus-fr-fr-fr/",
+        "https://lv.wikipedia.org/wiki/Salnas_gliemezene"
+      ]
+    },
+    "nl": {
+      "label": "Dennenslijmkop",
+      "names": [],
+      "description": "Een laat in het seizoen in groepen groeiende, ectomycorrhizavormende plaatjeszwam die op de grond vruchtlichamen vormt in naald- en gemengde dennenbossen en vaak talrijk verschijnt na de eerste herfstvorst. Wijdverspreid in gematigd en boreaal Europa, vooral algemeen in noordelijke streken en Groot-Brittannië; nauw verwante populaties zijn ook gemeld uit Oost-Azië en Noord-Amerika.",
+      "cap": "3–6 cm breed (soms slechts 1 cm of tot 8–10 cm), jong gewelfd tot klokvormig met een ingerolde rand, zich uitspreidend tot vlak of in het midden licht verdiept, bij rijpheid soms met een lage centrale bult en een golvende rand. Het gladde tot zwak straalsgewijs vezelige oppervlak is bij vochtigheid bedekt met een dikke, glanzende slijmlaag, olijfbruin tot donkerbruin in het midden en naar de rand toe verblekend tot geeloker of geel; verweerde vruchtlichamen verkleuren vaak grotendeels geel wanneer de donkere slijmlaag wegspoelt.",
+      "hymenium": "De plaatjes zijn aangehecht tot duidelijk aflopend, dik, breed, wasachtig en ver uiteenstaand. Aanvankelijk witachtig tot crèmekleurig, verkleuren ze met de leeftijd tot bleek zwavelgeel, goudgeel of perzikoranje, en worden ze dieper en bruiner bij oudere of door vorst getroffen exemplaren. De basidiën zijn viersporig met gespen; cystiden ontbreken.",
+      "stipe": "4–8 cm hoog (soms tot 10 cm) en 0,5–1,4 cm dik (zelden tot 0,3 cm), cilindrisch, vaak licht gebogen of naar de basis toe versmald, aanvankelijk vol en met de leeftijd nauw hol wordend. Bleekgeel tot zwavelgeel, nabij de basis soms oranje of roze aangelopen, onder een vergankelijke slijmerige ringzone in het bovenste derde deel bedekt met doorschijnend bruingeel slijm; de top boven de ringzone is droog, bleker en fijn vezelig. Wanneer het slijm op de onderste helft van de steel opdroogt of barst, kunnen vage dwarse bandjes ontstaan.",
+      "flesh": "Dun, zacht en enigszins vezelig in de steel, wit tot bleekgeelachtig en duidelijk gelig onder de hoedhuid. De geur is zwak of licht fruitig en zoetig, en de smaak is mild.",
+      "sporePrint": "Wit. De sporen meten 7–10 × 4–5,5 µm, zijn ellipsoïd tot bijna cilindrisch, glad, hyalien en niet-amyloïd.",
+      "habitat": "Ectomycorrhizavormend met dennen, vooral tweenaaldige dennen zoals grove den (Pinus sylvestris), op voedselarme, zure of zandige bodems tussen dennennaalden, mos en langs vastgelopen bospaden in naald- en gemengde bossen. De soort vormt laat in het jaar vruchtlichamen in groepen of bundels, voornamelijk van oktober tot december — vaak na de eerste nachtvorst en in zachte winters soms tot in januari, terwijl hij in koelere streken al vanaf augustus of september kan verschijnen.",
+      "uses": "Eetbaar en gewaardeerd door late paddenstoelenplukkers vanwege de milde, aangename smaak in een tijd waarin weinig andere bospaddenstoelen overblijven, al maakt de dikke slijmlaag de structuur wisselend tenzij deze voor het bereiden wordt afgeveegd of afgepeld. Geschikt voor soepen, sauzen, gemengde gerechten, inleggen of drogen.",
+      "confusion": "De Sparrenslijmkop (Hygrophorus olivaceoalbus) groeit voornamelijk bij sparren van de zomer tot de herfst en heeft witte plaatjes en een witte steel met donkere olijfbruine slijmbanden. De Lorkenslijmkop (Hygrophorus lucorum) en Hygrophorus speciosus groeien strikt onder lariks en hebben fellere citroengele of levendig oranjerode hoeden. De Roodbruine slijmkop (Hygrophorus discoideus) heeft een meer okerbruine hoed met een donkerder roodbruin midden, witachtige tot crèmekleurige plaatjes en een droge tot slechts zwak kleverige witachtige steel. De Slijmige spijkerzwam (Gomphidius glutinosus) heeft een dikkere grijsbruine tot purperbruine slijmerige hoed, aflopende plaatjes die rookkleurig grijszwart verkleuren en gemakkelijk van de hoed loslaten, een fel chroomgele steelbasis en een rookzwarte sporenprint.",
+      "notes": "Moleculair onderzoek aan sectie Aurei van het geslacht Hygrophorus wijst uit dat de echte Hygrophorus hypothejus zijn zwaartepunt in Europa heeft, terwijl mediterrane populaties zijn afgesplitst als Hygrophorus meridionalis en Noord-Amerikaans materiaal grotendeels tot Hygrophorus boyeri of Hygrophorus siccipes behoort. Vruchtlichamen verdragen lichte nachtvorst, krijgen na koude perioden intensere gele en oranje tinten en komen soms zelfs door lichte sneeuw heen.",
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Dennenslijmkop"
+      ]
+    },
+    "no": {
+      "label": "frostvokssopp",
+      "names": [],
+      "description": "En senhøstes, gruppevis voksende ektomykorrhizadannende skivesopp som fruktifiserer på bakken i bar- og blandingsskoger med furu, og som ofte opptrer rikelig etter de første høstfrostene. Utbredt i tempererte og boreale deler av Europa, særlig vanlig i nordlige strøk og Storbritannia, med nærstående populasjoner også registrert i Øst-Asia og Nord-Amerika.",
+      "cap": "3–6 cm bred (av og til så smal som 1 cm eller opptil 8–10 cm), hvelvet til klokkeformet med innrullet kant som ung, senere utbredt til flat eller svakt nedsunket i midten, av og til med en lav midtpukkel og bølget kant hos eldre eksemplarer. Den glatte til svakt radiært fibret-trådige overflaten er dekket av et tykt, glinsende slimlag i fuktig vær, olivenbrun til mørkebrun i midten og lysere guloker til gul mot kanten; værbitte fruktlegemer blekner ofte til overveiende gule når det mørke slimlaget vaskes bort.",
+      "hymenium": "Skivene er tilvokste til tydelig nedløpende, tykke, brede, voksaktige og fjerne. Først hvitaktige til kremfargede, blir de med alderen blekt svovelgule til gullgule eller ferskenoransje, og mørkner til dypere og mer brunaktige toner hos eldre eller frosteksponerte eksemplarer. Basidiene er firesporede med bøyler; cystider mangler.",
+      "stipe": "4–8 cm høy (av og til opptil 10 cm) og 0,5–1,4 cm tykk (sjelden ned til 0,3 cm), sylindrisk, ofte svakt bøyd eller avsmalnende mot basis, først kompakt og med alderen smalt hul. Blekgul til svovelgul, av og til med oransje eller rosa skjær nær basis, og dekket av gjennomsiktig brungult slim nedenfor en forgjengelig slimringsone på øvre tredjedel; stilkspissen over ringsonen er tørr, lysere og fint fibret. Når slimet tørker eller sprekker opp på den nedre delen av stilken, kan det danne svake båndmønstre.",
+      "flesh": "Tynt, mykt og noe trådig i stilken, hvitt til blekt gulaktig og tydelig gulaktig under hatthuden. Lukten er mild eller svakt fruktig og søtlig, og smaken er mild.",
+      "sporePrint": "Hvitt. Sporene måler 7–10 × 4–5,5 µm, er ellipsoide til nesten sylindriske, glatte, hyaline og inamyloide.",
+      "habitat": "Ektomykorrhizadannende med furuarter, særlig tonålede furuer som vanlig furu (Pinus sylvestris), på næringsfattig, sur eller sandholdig jord blant furunåler, mose og langs opptråkkede skogsstier i bar- og blandingsskog. Den fruktifiserer gruppevis eller i klynger sent på året, hovedsakelig fra oktober til desember — ofte etter de første nattefrostene og av og til vedvarende inn i januar i milde vintre, med tidligere forekomst fra august eller september i kjøligere strøk.",
+      "uses": "Spiselig og verdsatt av sene sopplukkere for sin milde, behagelige smak når få andre skogsopper gjenstår, selv om det tykke slimlaget gir en varierende konsistens dersom hatten ikke tørkes av eller flås før tilberedning. Egnet til supper, sauser, blandingsretter, sylting eller tørking.",
+      "confusion": "Olivenbrun vokssopp (Hygrophorus olivaceoalbus) vokser hovedsakelig med gran fra sommer utover høsten og har hvite skiver samt en hvit stilk marmorert med mørkt olivenbrune slimbånd. Hygrophorus lucorum og Hygrophorus speciosus fruktifiserer utelukkende under lerk og har klarere sitrongule eller kraftig oransjerøde hatter. Hygrophorus discoideus har en mer okerbrun hatt med mørkere rødbrun midte, hvitaktige til kremfargede skiver og en tørr til bare svakt klebrig hvitaktig stilk. Sleipsopp (Gomphidius glutinosus) har en tykkere gråbrun til purpurbrun slimet hatt, nedløpende skiver som mørkner til røykfarget gråsvarte og lett løsner fra hatten, en klar kromgul stilkbasis og et røyksvart sporeavtrykk.",
+      "notes": "Molekylære studier av Hygrophorus seksjon Aurei tyder på at den egentlige Hygrophorus hypothejus har sitt tyngdepunkt i Europa, mens middelhavspopulasjoner er skilt ut som Hygrophorus meridionalis og nordamerikansk materiale i stor grad kan henføres til Hygrophorus boyeri eller Hygrophorus siccipes. Fruktlegemene tåler lett nattefrost og får mer intense gule og oransje nyanser etter kuldeperioder, og kan av og til dukke opp gjennom lett snø.",
+      "sourceUrls": [
+        "https://artsdatabanken.no/arter/takson/36865",
+        "https://www.wikidata.org/wiki/Q1364735"
+      ]
+    },
+    "pl": {
+      "label": "wodnicha późna",
+      "names": [],
+      "description": "Późnojesienny, gromadnie rosnący ektomikoryzowy grzyb blaszkowy, owocujący na ziemi w iglastych i mieszanych borach sosnowych, często pojawiający się masowo po pierwszych jesiennych przymrozkach. Szeroko rozpowszechniony w umiarkowanej i borealnej strefie Europy, szczególnie pospolity w regionach północnych oraz w Wielkiej Brytanii; blisko spokrewnione populacje odnotowywane są również w Azji Wschodniej i Ameryce Północnej.",
+      "cap": "Średnicy 3–6 cm (czasem już od 1 cm lub do 8–10 cm), za młodu wypukły do dzwonkowatego z podwiniętym brzegiem, później rozpostarty do płaskiego lub lekko wklęsłego w środku, niekiedy zachowujący u dojrzałych owocników niski środkowy garbek i pofalowany brzeg. Powierzchnia gładka do delikatnie promieniście włóknistej, w stanie wilgotnym pokryta grubą, lśniącą warstwą śluzu, w środku oliwkowobrązowa do ciemnobrązowej, jaśniejąca ku brzegowi do żółtoochrowej lub żółtej; owocniki wyblakłe pod wpływem pogody często stają się w większości żółte po zmyciu ciemnej warstwy śluzu.",
+      "hymenium": "Blaszki przyrośnięte do wyraźnie zbiegających, grube, szerokie, woskowate i rzadkie. Początkowo białawe do kremowych, z wiekiem przebarwiają się na blado siarkowożółto, złotożółto lub brzoskwiniowopomarańczowo, a u starszych lub przemarzniętych owocników ciemnieją i nabierają brązowawego odcienia. Podstawki czterozarodnikowe ze sprzążkami; cystyd brak.",
+      "stipe": "Wysokości 4–8 cm (czasem do 10 cm) i grubości 0,5–1,4 cm (rzadko od 0,3 cm), walcowaty, często lekko wygięty lub zwężający się ku podstawie, początkowo pełny, z wiekiem wąsko pusty. Bladożółty do siarkowożółtego, przy podstawie niekiedy z pomarańczowym lub różowawym odcieniem, poniżej nietrwałej śluzowatej strefy pierścieniowej w górnej jednej trzeciej pokryty prześwitującym brązowawożółtym śluzem; wierzchołek powyżej tej strefy jest suchy, jaśniejszy i drobno włóknisty. Zasychający lub pękający śluz w dolnej części trzonu może tworzyć niewyraźne poprzeczne pasemka.",
+      "flesh": "Cienki, miękki i nieco włóknisty w trzonie, biały do bladożółtawego, wyraźnie żółtawy pod skórką kapelusza. Zapach łagodny lub słabo owocowy i słodkawy, smak łagodny.",
+      "sporePrint": "Biały. Zarodniki o wymiarach 7–10 × 4–5,5 µm, elipsoidalne do niemal walcowatych, gładkie, bezbarwne (hialinowe) i nieamyloidalne.",
+      "habitat": "Tworzy ektomikoryzę z sosnami, zwłaszcza dwuigielnymi, takimi jak sosna zwyczajna (Pinus sylvestris), rosnąc na ubogich, kwaśnych lub piaszczystych glebach wśród opadłych igieł, mchów oraz wzdłuż ubitych ścieżek leśnych w lasach iglastych i mieszanych. Owocuje gromadnie lub w skupiskach późno w roku, głównie od października do grudnia — często po pierwszych nocnych przymrozkach, w łagodne zimy utrzymując się niekiedy do stycznia, natomiast w chłodniejszych regionach pojawia się wcześniej, już od sierpnia lub września.",
+      "uses": "Grzyb jadalny, ceniony przez późnojesiennych grzybiarzy za łagodny, przyjemny smak w okresie, gdy w lasach pozostaje niewiele innych gatunków, choć gruba warstwa śluzu nadaje mu zmienną konsystencję, jeśli nie zostanie wytarta lub zdjęta przed obróbką. Nadaje się do zup, sosów, dań mieszanych, marynowania oraz suszenia.",
+      "confusion": "Wodnicha oliwkowobiała (Hygrophorus olivaceoalbus) rośnie głównie pod świerkami od lata do jesieni i ma białe blaszki oraz biały trzon pokryty marmurkowatymi, ciemnooliwkowobrązowymi śluzowatymi pasmami. Wodnicha modrzewiowa (Hygrophorus lucorum) i wodnicha okazała (Hygrophorus speciosus) owocują wyłącznie pod modrzewiami i mają jaśniejsze, cytrynowożółte lub jaskrawo pomarańczowoczerwone kapelusze. Wodnicha tarczowata (Hygrophorus discoideus) ma bardziej ochrowobrązowy kapelusz z ciemniejszym czerwonobrązowym środkiem, białawe do kremowych blaszki oraz suchy lub jedynie słabo śluzowaty białawy trzon. Klejówka świerkowa (Gomphidius glutinosus) ma grubszy, szarobrązowy do purpurowobrązowego śluzowaty kapelusz, zbiegające blaszki ciemniejące do dymnoszaroczarnych i łatwo oddzielające się od kapelusza, jaskrawo chromowożółtą podstawę trzonu oraz dymnoczarny wysyp zarodników.",
+      "notes": "Badania molekularne sekcji Aurei rodzaju Hygrophorus wskazują, że właściwy Hygrophorus hypothejus występuje przede wszystkim w Europie, podczas gdy populacje śródziemnomorskie wyodrębniono jako Hygrophorus meridionalis, a materiał północnoamerykański odpowiada w znacznej mierze gatunkom Hygrophorus boyeri lub Hygrophorus siccipes. Owocniki znoszą lekkie nocne przymrozki, po ochłodzeniach nabierają intensywniejszych żółtych i pomarańczowych barw, a niekiedy wyrastają nawet spod cienkiej warstwy śniegu.",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Wodnicha_p%C3%B3%C5%BAna"
+      ]
+    },
+    "pt": {
+      "label": null,
+      "names": [],
+      "description": "Cogumelo agaricoide ectomicorrízico, tardio e gregário, que frutifica no solo em florestas de coníferas e pinhais mistos, surgindo frequentemente em abundância após as primeiras geadas de outono. Amplamente distribuído pela Europa temperada e boreal, particularmente comum nas regiões setentrionais e na Grã-Bretanha, com populações estreitamente aparentadas igualmente registadas na Ásia Oriental e na América do Norte.",
+      "cap": "3–6 cm de diâmetro (ocasionalmente apenas 1 cm ou até 8–10 cm), convexo a campanulado com margem enrolada quando jovem, que depois se abre até ficar plano ou ligeiramente deprimido no centro, mantendo por vezes um umbo central baixo e uma margem ondulada na maturidade. A superfície, lisa a fracamente fibrilhosa radialmente, fica revestida por uma camada espessa e brilhante de muco em tempo húmido, de cor castanho-azeitona a castanho-escura no centro, aclareando para ocre-amarelado ou amarelo em direção à margem; exemplares expostos às intempéries desbotam frequentemente para tons amplamente amarelos à medida que a camada glutinosa escura é lavada.",
+      "hymenium": "Lâminas adnatas a nitidamente decorrentes, espessas, largas, cerosas e bem espaçadas. Inicialmente esbranquiçadas a creme, passam a amarelo-enxofre pálido, amarelo-dourado ou laranja-pêssego com a idade, adquirindo tons mais intensos e acastanhados em exemplares mais velhos ou expostos à geada. Basídios tetraspóricos com fíbulas; cistídios ausentes.",
+      "stipe": "4–8 cm de altura (ocasionalmente até 10 cm) e 0,5–1,4 cm de espessura (raramente até 0,3 cm), cilíndrico, frequentemente ligeiramente curvo ou atenuado para a base, maciço inicialmente e estreitamente oco com a idade. De cor amarelo-pálida a amarelo-enxofre, por vezes com matizes alaranjados ou rosados junto à base, está revestido por um muco castanho-amarelado translúcido abaixo de uma zona anular glutinosa fugaz no terço superior; o ápice acima dessa zona é seco, mais pálido e finamente fibrilhoso. Quando o muco seca ou greta na parte inferior do estipe, pode formar padrões ténues em faixas.",
+      "flesh": "Delgada, macia e algo fibrosa no estipe, branca a amarelada pálida e nitidamente amarelada sob a cutícula do chapéu. O odor é suave ou ligeiramente frutado e adocicado, e o sabor é suave.",
+      "sporePrint": "Branca. Os esporos medem 7–10 × 4–5,5 µm, são elipsoides a subcilíndricos, lisos, hialinos e não amiloides.",
+      "habitat": "Ectomicorrízico com pinheiros, em especial pinheiros de duas agulhas como o pinheiro-silvestre (Pinus sylvestris), que cresce em solos pobres, ácidos ou arenosos entre agulhas de pinheiro, musgo e ao longo de caminhos florestais compactados em florestas de coníferas e mistas. Frutifica de forma gregária ou em grupos no final do ano, sobretudo de outubro a dezembro — frequentemente após as primeiras geadas noturnas e persistindo por vezes até janeiro em invernos amenos, com aparecimentos mais precoces a partir de agosto ou setembro em regiões mais frias.",
+      "uses": "Comestível e apreciado pelos recoletores de final de época pelo sabor suave e agradável quando restam poucos outros cogumelos florestais, embora o espesso revestimento viscoso lhe dê uma textura variável se não for limpo ou pelado antes de cozinhar. Adequado para sopas, molhos, pratos mistos, conservas em vinagre ou secagem.",
+      "confusion": "Hygrophorus olivaceoalbus cresce principalmente sob pícea do verão ao outono e apresenta lâminas brancas e um estipe branco marmorizado com faixas glutinosas castanho-azeitona escuras. Hygrophorus lucorum e Hygrophorus speciosus frutificam estritamente sob lariço e possuem chapéus mais vivos, amarelo-limão ou vermelho-alaranjado intenso. Hygrophorus discoideus tem um chapéu mais castanho-ocráceo com o centro castanho-avermelhado mais escuro, lâminas esbranquiçadas a creme e um estipe esbranquiçado seco ou apenas ligeiramente viscoso. Gomphidius glutinosus tem um chapéu viscoso mais espesso, cinzento-acastanhado a castanho-arroxeado, lâminas decorrentes que escurecem para cinzento-negro fuliginoso e se destacam facilmente do chapéu, uma base do estipe amarelo-crómio vivo e esporada negro-fuliginosa.",
+      "notes": "Estudos moleculares de Hygrophorus secção Aurei indicam que o verdadeiro Hygrophorus hypothejus está centrado na Europa, enquanto as populações mediterrânicas foram separadas como Hygrophorus meridionalis e o material norte-americano é amplamente atribuível a Hygrophorus boyeri ou Hygrophorus siccipes. Os corpos frutíferos toleram geadas noturnas ligeiras e intensificam os tons amarelos e alaranjados após períodos frios, emergindo ocasionalmente através de neve ligeira.",
+      "sourceUrls": []
+    },
+    "ro": {
+      "label": null,
+      "names": [],
+      "description": "Ciupercă lamelată ectomicorizică, tardivă și gregară, care fructifică pe sol în păduri de conifere și păduri mixte cu pini, apărând adesea din abundență după primele înghețuri de toamnă. Larg răspândită în Europa temperată și boreală, deosebit de comună în regiunile nordice și în Marea Britanie, cu populații strâns înrudite semnalate și în Asia de Est și America de Nord.",
+      "cap": "3–6 cm diametru (ocazional doar 1 cm sau până la 8–10 cm), convexă până la campanulată cu marginea răsfrântă spre interior la exemplarele tinere, extinzându-se apoi până la plană sau ușor deprimată în centru, păstrând uneori un umbon central jos și o margine ondulată la maturitate. Suprafața, netedă până la slab fibriloasă radial, este acoperită de un strat gros și lucios de mucilagiu pe vreme umedă, de culoare brun-măslinie până la brun-închisă în centru și mai palidă, galben-ocru sau galbenă spre margine; exemplarele spălate de intemperii se decolorează adesea în mare parte în galben pe măsură ce stratul glutinos închis este îndepărtat.",
+      "hymenium": "Lamele adnate până la net decurente, groase, late, ceroase și distanțate. Inițial albicioase până la crem, devin galben-sulf palid până la galben-auriu sau portocaliu-piersică odată cu vârsta, căpătând nuanțe mai intense și brunii la exemplarele bătrâne sau expuse la îngheț. Bazidii tetrasporice cu fibule; cistidele lipsesc.",
+      "stipe": "4–8 cm înălțime (ocazional până la 10 cm) și 0,5–1,4 cm grosime (rar până la 0,3 cm), cilindric, adesea ușor curbat sau subțiat spre bază, plin la început și devenind îngust-gol cu vârsta. Galben-pal până la galben-sulf, uneori cu nuanțe portocalii sau rozalii spre bază, este acoperit de un mucilagiu brun-gălbui translucid sub o zonă inelară glutinoasă efemeră în treimea superioară; vârful de deasupra acestei zone este uscat, mai palid și fin fibrilos. Pe măsură ce mucilagiul se usucă sau crapă pe partea inferioară a piciorului, poate forma benzi discrete.",
+      "flesh": "Subțire, moale și ușor fibroasă în picior, albă până la gălbui-pală și distinct gălbuie sub cuticula pălăriei. Mirosul este slab sau ușor fructat și dulceag, iar gustul este blând.",
+      "sporePrint": "Albă. Sporii măsoară 7–10 × 4–5,5 µm, sunt elipsoidali până la subcilindrici, netezi, hialini și neamiloizi.",
+      "habitat": "Ectomicorizică cu pinii, în special cu pinii cu două ace precum pinul silvestru (Pinus sylvestris), crescând pe soluri sărace, acide sau nisipoase printre ace de pin, mușchi și de-a lungul potecilor forestiere tasate din păduri de conifere și mixte. Fructifică gregar sau în grupuri târziu în an, în principal din octombrie până în decembrie — adesea după primele înghețuri nocturne și persistând uneori până în ianuarie în iernile blânde, cu apariții mai timpurii din august sau septembrie în regiunile mai reci.",
+      "uses": "Comestibilă și apreciată de culegătorii de sfârșit de sezon pentru gustul său blând și plăcut atunci când au rămas puține alte ciuperci de pădure, deși stratul gros și mucilaginos îi conferă o textură variabilă dacă nu este ștearsă sau decojită înainte de gătire. Potrivită pentru supe, sosuri, mâncăruri asortate, murare sau uscare.",
+      "confusion": "Hygrophorus olivaceoalbus crește în principal sub molid din vară până toamna și are lamele albe și un picior alb marmorat cu benzi glutinoase brun-măslinii închise. Hygrophorus lucorum și Hygrophorus speciosus fructifică strict sub larice și au pălării mai vii, galben-lămâie sau roșu-portocaliu aprins. Hygrophorus discoideus are o pălărie mai brun-ocru cu centrul brun-roșcat mai închis, lamele albicioase până la crem și un picior albicios, uscat sau doar ușor vâscos. Gomphidius glutinosus are o pălărie mucilaginoasă mai groasă, gri-brună până la brun-purpurie, lamele decurente care se închid la gri-negru fumuriu și se desprind ușor de pălărie, o bază a piciorului galben-crom intens și o amprentă sporală negru-fumurie.",
+      "notes": "Studiile moleculare ale secțiunii Aurei din genul Hygrophorus indică faptul că adevăratul Hygrophorus hypothejus este centrat în Europa, în timp ce populațiile mediteraneene au fost separate ca Hygrophorus meridionalis, iar materialul nord-american este atribuibil în mare parte speciilor Hygrophorus boyeri sau Hygrophorus siccipes. Corpurile fructifere tolerează înghețuri nocturne ușoare și își intensifică nuanțele galbene și portocalii după perioadele reci, ieșind ocazional chiar prin zăpadă subțire.",
+      "sourceUrls": [
+        "https://ro.wikipedia.org/wiki/Hygrophorus_hypothejus"
+      ]
+    },
+    "ru": {
+      "label": "гигрофор поздний",
+      "names": [
+        "гигрофор бурый",
+        "мокрица"
+      ],
+      "description": "Позднеосенний, растущий группами эктомикоризный пластинчатый гриб, плодоносящий на почве в хвойных и смешанных сосновых лесах и часто появляющийся в изобилии после первых осенних заморозков. Широко распространён в умеренной и бореальной зонах Европы, особенно обычен в северных регионах и Великобритании; близкородственные популяции отмечены также в Восточной Азии и Северной Америке.",
+      "cap": "Диаметром 3–6 см (изредка всего 1 см или до 8–10 см), в молодости выпуклая или колокольчатая с подвёрнутым краем, затем раскрывается до плоской или слегка вдавленной в центре, иногда сохраняя в зрелости низкий центральный бугорок и волнистый край. Гладкая или слабо радиально-волокнистая поверхность во влажную погоду покрыта толстым блестящим слоем слизи, окрашена в оливково-коричневый до тёмно-коричневого цвет в центре и светлеет до желтовато-охристого или жёлтого к краю; старые или обмытые дождём плодовые тела часто заметно желтеют по мере смывания тёмного слизистого слоя.",
+      "hymenium": "Пластинки приросшие до отчётливо нисходящих, толстые, широкие, восковидные и редкие. Вначале беловатые или кремовые, с возрастом становятся бледно-серно-жёлтыми до золотисто-жёлтых или персиково-оранжевых, а у старых или тронутых заморозками экземпляров темнеют и приобретают буроватый оттенок. Базидии четырёхспоровые с пряжками; цистиды отсутствуют.",
+      "stipe": "Высотой 4–8 см (иногда до 10 см) и толщиной 0,5–1,4 см (редко до 0,3 см), цилиндрическая, часто слегка изогнутая или суженная к основанию, вначале сплошная, с возрастом узкополая. Бледно-жёлтая до серно-жёлтой, иногда с оранжевым или розоватым оттенком у основания, ниже исчезающей слизистой кольцевидной зоны в верхней трети покрыта полупрозрачной буровато-жёлтой слизью; верхушка выше кольцевой зоны сухая, более светлая и мелковолокнистая. При подсыхании или растрескивании слизи в нижней части ножки могут образовываться слабые поперечные пояски.",
+      "flesh": "Тонкая, мягкая и слегка волокнистая в ножке, белая или бледно-желтоватая, отчётливо желтоватая под кожицей шляпки. Запах слабый или слегка фруктовый и сладковатый, вкус мягкий.",
+      "sporePrint": "Белый. Споры размером 7–10 × 4–5,5 мкм, эллипсоидные до почти цилиндрических, гладкие, бесцветные и неамилоидные.",
+      "habitat": "Эктомикоризный вид с соснами, особенно двухвойными, такими как сосна обыкновенная (Pinus sylvestris), растёт на бедных, кислых или песчаных почвах среди сосновой хвои, во мху и вдоль утоптанных лесных троп в хвойных и смешанных лесах. Плодоносит группами или сростками поздно в году, главным образом с октября по декабрь — часто после первых ночных заморозков, в мягкие зимы иногда сохраняясь до января, а в более прохладных регионах появляется раньше, с августа или сентября.",
+      "uses": "Съедобный гриб, ценимый любителями позднего сбора за мягкий приятный вкус в пору, когда в лесу остаётся мало других грибов, хотя толстый слой слизи придаёт ему неоднородную консистенцию, если перед приготовлением его не обтереть или не снять кожицу. Подходит для супов, соусов, смешанных блюд, маринования и сушки.",
+      "confusion": "Hygrophorus olivaceoalbus растёт преимущественно под елью с лета до осени и отличается белыми пластинками и белой ножкой, покрытой тёмными оливково-коричневыми слизистыми поясками. Hygrophorus lucorum и Hygrophorus speciosus плодоносят строго под лиственницей и имеют более яркие лимонно-жёлтые или насыщенно оранжево-красные шляпки. Hygrophorus discoideus обладает более охристо-коричневой шляпкой с более тёмным красновато-коричневым центром, беловатыми или кремовыми пластинками и сухой либо лишь слегка слизистой беловатой ножкой. Gomphidius glutinosus имеет более мясистую серо-коричневую или пурпурно-коричневую слизистую шляпку, нисходящие пластинки, темнеющие до дымчато-серо-чёрного цвета и легко отделяющиеся от шляпки, ярко-хромово-жёлтое основание ножки и дымчато-чёрный споровый порошок.",
+      "notes": "Молекулярные исследования секции Aurei рода Hygrophorus показывают, что настоящий Hygrophorus hypothejus приурочен к Европе, тогда как средиземноморские популяции выделены в вид Hygrophorus meridionalis, а североамериканский материал в основном относится к Hygrophorus boyeri или Hygrophorus siccipes. Плодовые тела переносят лёгкие ночные заморозки и после похолоданий приобретают более насыщенные жёлтые и оранжевые оттенки, иногда пробиваясь даже сквозь лёгкий снег.",
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%BF%D0%BE%D0%B7%D0%B4%D0%BD%D0%B8%D0%B9"
+      ]
+    },
+    "sk": {
+      "label": "šťavnačka mrazová",
+      "names": [],
+      "description": "Neskorá, skupinovo rastúca ektomykorízna lupeňovitá huba, ktorá plodí na zemi v ihličnatých a zmiešaných borovicových lesoch a často sa objavuje hojne po prvých jesenných mrazoch. Je široko rozšírená v miernom a boreálnom pásme Európy, obzvlášť bežná v severných oblastiach a v Británii, pričom blízko príbuzné populácie sú zaznamenané aj vo východnej Ázii a v Severnej Amerike.",
+      "cap": "Široký 3–6 cm (zriedkavo už od 1 cm alebo až 8–10 cm), za mladi klenutý až zvoncovitý s podvinutým okrajom, neskôr sa rozprestiera na plochý až v strede mierne vtlačený, v dospelosti si niekedy zachováva nízky stredový hrboľ a zvlnený okraj. Hladký až jemne lúčovito vláknitý povrch pokrýva za vlhka hrubá, lesklá vrstva slizu; v strede je olivovohnedý až tmavohnedý a smerom k okraju bledne do žltookrava alebo žlta. Zvetrané plodnice po zmytí tmavej slizkej vrstvy často takmer celé vyblednú dožlta.",
+      "hymenium": "Lupene sú prirastené až zreteľne zbiehavé, hrubé, široké, voskovité a riedke. Spočiatku sú belavé až krémové, vekom sa sfarbujú do bledo sírovožlta až zlatožlta alebo broskyňovooranžova a u starších alebo mrazom zasiahnutých plodníc tmavnú do hnedastých odtieňov. Bazídiá sú štvorvýtrusné s prackami; cystidy chýbajú.",
+      "stipe": "Vysoký 4–8 cm (zriedkavo až 10 cm) a hrubý 0,5–1,4 cm (výnimočne len 0,3 cm), valcovitý, často mierne zakrivený alebo smerom k báze zúžený, spočiatku plný a vekom úzko dutý. Je bledožltý až sírovožltý, pri báze niekedy s oranžovým alebo ružovkastým nádychom, a pod pominuteľnou slizkou prsteňovou zónou v hornej tretine ho pokrýva priesvitný hnedožltý sliz; vrchol nad prsteňovou zónou je suchý, bledší a jemne vláknitý. Pri zasýchaní alebo praskaní slizu na spodnej časti hlúbika môžu vznikať nevýrazné priečne pásiky.",
+      "flesh": "Tenká, mäkká a v hlúbiku trochu vláknitá, biela až bledožltkastá a pod pokožkou klobúka zreteľne žltkastá. Vôňa je mierna alebo jemne ovocná a sladkastá, chuť je mierna.",
+      "sporePrint": "Biely. Výtrusy merajú 7–10 × 4–5,5 µm, sú elipsoidné až takmer valcovité, hladké, bezfarebné (hyalínne) a neamyloidné.",
+      "habitat": "Tvorí ektomykorízu s borovicami, najmä s dvojihlicovými borovicami, ako je borovica lesná (Pinus sylvestris), a rastie na chudobných, kyslých alebo piesočnatých pôdach v ihličí, machu a popri udupaných lesných cestičkách v ihličnatých a zmiešaných lesoch. Plodí v skupinách alebo trsoch neskoro v roku, predovšetkým od októbra do decembra — často po prvých nočných mrazoch, v miernych zimách niekedy až do januára, zatiaľ čo v chladnejších oblastiach sa objavuje už od augusta alebo septembra.",
+      "uses": "Jedlá huba, ktorú si neskorí hubári cenia pre jej jemnú, príjemnú chuť v čase, keď v lesoch zostáva len málo iných húb, hoci hrubá vrstva slizu spôsobuje premenlivú konzistenciu, ak sa pred varením neutrie alebo neolúpe. Hodí sa do polievok, omáčok, zmesí, na nakladanie aj na sušenie.",
+      "confusion": "Šťavnačka olivovohnedá (Hygrophorus olivaceoalbus) rastie najmä pod smrekmi od leta do jesene a má biele lupene aj biely hlúbik mramorovaný tmavými olivovohnedými slizkými pásmi. Šťavnačka smrekovcová (Hygrophorus lucorum) a šťavnačka nádherná (Hygrophorus speciosus) plodia výhradne pod smrekovcami a majú jasnejšie citrónovožlté alebo sýto oranžovočervené klobúky. Šťavnačka terčovitá (Hygrophorus discoideus) má skôr okrovohnedý klobúk s tmavším červenohnedým stredom, belavé až krémové lupene a suchý až len slabo slizký belavý hlúbik. Sliziak mazľavý (Gomphidius glutinosus) má hrubší sivohnedý až purpurovohnedý slizký klobúk, zbiehavé lupene tmavnúce do dymovo sivočierna, ktoré sa ľahko oddeľujú od klobúka, jasne chrómovožltú bázu hlúbika a dymovočierny výtrusný prach.",
+      "notes": "Molekulárne štúdie sekcie Aurei rodu Hygrophorus naznačujú, že pravý druh Hygrophorus hypothejus má ťažisko rozšírenia v Európe, zatiaľ čo stredomorské populácie boli vyčlenené ako Hygrophorus meridionalis a severoamerický materiál patrí zväčša k druhom Hygrophorus boyeri alebo Hygrophorus siccipes. Plodnice znášajú slabé nočné mrazy, po chladných obdobiach nadobúdajú sýtejšie žlté a oranžové odtiene a príležitostne vyrastajú aj cez tenkú vrstvu snehu.",
+      "sourceUrls": []
+    },
+    "sl": {
+      "label": "pozna polževka",
+      "names": [
+        "zmrzalka"
+      ],
+      "description": "Poznojesenska, družabna ektomikorizna lističarka, ki raste na tleh v iglastih in mešanih borovih gozdovih ter se pogosto obilno pojavi po prvih jesenskih slanah. Razširjena je po zmerni in borealni Evropi, še posebej pogosta v severnih predelih in v Britaniji, sorodne populacije pa so zabeležene tudi v vzhodni Aziji in Severni Ameriki.",
+      "cap": "Širok 3–6 cm (občasno ozek le 1 cm ali do 8–10 cm), mlad izbočen do zvonast s podvihanim robom, nato se zravna ali v sredini rahlo udre, v starosti včasih ohrani nizko osrednjo grbico in valovit rob. Gladka do rahlo radialno vlaknasta površina je v mokrem vremenu prevlečena z debelo, svetlečo plastjo sluzi, v sredini olivnorjava do temnorjava, proti robu pa bledi v rumenkasto okrasto ali rumeno; postarani ali sprani trosnjaki pogosto v veliki meri obledijo rumeno, ko se temna sluzasta plast spere.",
+      "hymenium": "Lističi so prirasli do izrazito poraščeni po betu, debeli, široki, voskasti in redki. Sprva so belkasti do smetanasti, s starostjo postanejo bledo žveplenorumeni do zlatorumeni ali breskovo oranžni, pri starejših ali zmrzali izpostavljenih primerkih pa temnejši in bolj rjavkasti. Bazidiji so štiritrosni z zaponkami; cistid ni.",
+      "stipe": "Visok 4–8 cm (občasno do 10 cm) in debel 0,5–1,4 cm (redko le 0,3 cm), valjast, pogosto rahlo ukrivljen ali proti dnišču zožen, sprva poln, s starostjo pa ozko votel. Bledo rumen do žveplenorumen, včasih z oranžnim ali rožnatim nadihom pri dnišču, pod minljivim sluzastim obrobnim pasom na zgornji tretjini prevlečen s prosojno rjavkasto rumeno sluzjo; vrh nad obrobnim pasom je suh, bledejši in drobno vlaknast. Ko se sluz na spodnjem delu beta posuši ali razpoka, lahko tvori rahle prečne pasove.",
+      "flesh": "Tanko, mehko in v betu nekoliko vlaknasto, belo do bledo rumenkasto, pod kožico klobuka pa izrazito rumenkasto. Vonj je blag ali rahlo saden in sladek, okus pa blag.",
+      "sporePrint": "Bel. Trosi merijo 7–10 × 4–5,5 µm, so elipsoidni do rahlo valjasti, gladki, prosojni in neamiloidni.",
+      "habitat": "Ektomikorizna vrsta z bori, zlasti dvoigličnimi bori, kot je rdeči bor (Pinus sylvestris), raste na revnih, kislih ali peščenih tleh med borovimi iglicami, v mahu in ob zbitih gozdnih poteh v iglastih in mešanih gozdovih. Trosnjake tvori družabno ali v skupinah pozno v letu, pretežno od oktobra do decembra – pogosto po prvih nočnih slanah, v milih zimah pa včasih vztraja do januarja; v hladnejših predelih se pojavi že avgusta ali septembra.",
+      "uses": "Užitna in cenjena med poznojesenskimi nabiralci zaradi blagega, prijetnega okusa v času, ko v gozdu ostane le malo drugih gliv, čeprav ji debela sluzasta plast daje spremenljivo teksturo, če je pred pripravo ne obrišemo ali olupimo. Primerna je za juhe, omake, mešane jedi, vlaganje ali sušenje.",
+      "confusion": "Hygrophorus olivaceoalbus raste predvsem pod smreko od poletja do jeseni ter ima bele lističe in bel bet, marmoriran s temno olivnorjavimi sluzastimi pasovi. Hygrophorus lucorum in Hygrophorus speciosus rasteta izključno pod macesnom in imata svetlejše limonasto rumene ali živo oranžnordeče klobuke. Hygrophorus discoideus ima bolj okrastorjav klobuk s temnejšo rdečerjavo sredino, belkaste do smetanaste lističe ter suh do le rahlo lepljiv belkast bet. Gomphidius glutinosus ima debelejši sivorjav do škrlatnorjav sluzast klobuk, po betu poraščene lističe, ki potemnijo v dimasto sivočrno in se zlahka ločijo od klobuka, živo kromovo rumeno dnišče beta ter dimasto črn trosni prah.",
+      "notes": "Molekularne raziskave sekcije Aurei rodu Hygrophorus kažejo, da ima pravi Hygrophorus hypothejus središče razširjenosti v Evropi, medtem ko so sredozemske populacije ločene kot Hygrophorus meridionalis, severnoameriški material pa večinoma pripada vrstama Hygrophorus boyeri ali Hygrophorus siccipes. Trosnjaki prenesejo rahle nočne slane in po hladnih obdobjih dobijo intenzivnejše rumene in oranžne odtenke, občasno pa poženejo tudi skozi tanek sneg.",
+      "sourceUrls": [
+        "https://www.gobe.si/Gobe/HygrophorusHypothejus",
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf"
+      ]
+    },
+    "sr": {
+      "label": "жута пужевица",
+      "names": [],
+      "description": "Каснојесења, друштвена ектомикоризна листићарка која расте на тлу у четинарским и мешовитим боровим шумама, често се обилно појављујући након првих јесењих мразева. Широко је распрострањена широм умерене и бореалне Европе, посебно честа у северним областима и у Британији, док су блиско сродне популације забележене и у источној Азији и Северној Америци.",
+      "cap": "Широк 3–6 cm (повремено узак свега 1 cm или до 8–10 cm), у младости испупчен до звонаст са подвијеним рубом, затим се рашири у раван или у средини благо удубљен, понекад у зрелости задржавајући ниску средишњу грбицу и таласаст руб. Глатка до благо радијално влакнаста површина по влажном времену прекривена је дебелим, сјајним слојем слузи, у средини маслинастосмеђа до тамносмеђа, а према рубу бледи у жућкастоокер или жуту боју; старији или кишом испрани примерци често у великој мери избледе у жуто када се тамни слузави слој испере.",
+      "hymenium": "Листићи су прирасли до изразито силазни, дебели, широки, воштани и размакнути. У почетку беличасти до крем, са старењем прелазе у бледо сумпорножуте до златножуте или бресквастонаранџасте, а код старијих или мразу изложених примерака постају тамнији и смеђкастији. Базидије су четвороспорне са копчама; цистида нема.",
+      "stipe": "Висока 4–8 cm (повремено до 10 cm) и дебела 0,5–1,4 cm (ретко до 0,3 cm), цилиндрична, често благо савијена или сужена према дну, у почетку пуна, а са старењем уско шупља. Бледожута до сумпорножута, понекад са наранџастим или ружичастим дашком при дну, испод пролазне слузаве прстенасте зоне у горњој трећини прекривена је провидном смеђкастожутом слузи; врх изнад прстенасте зоне је сув, блеђи и фино влакнаст. Како се слуз на доњем делу дршке суши или пуца, може образовати слабе попречне пруге.",
+      "flesh": "Танко, меко и у дршци донекле влакнасто, бело до бледожућкасто и изразито жућкасто испод кожице шешира. Мирис је благ или благо воћни и слаткаст, а укус благ.",
+      "sporePrint": "Бео. Споре су величине 7–10 × 4–5,5 µm, елипсоидне до готово цилиндричне, глатке, провидне и неамилоидне.",
+      "habitat": "Ектомикоризна врста са боровима, посебно двоигличавим боровима као што је бели бор (Pinus sylvestris), расте на сиромашним, киселим или песковитим земљиштима међу боровим иглицама, у маховини и дуж утабаних шумских стаза у четинарским и мешовитим шумама. Плодна тела ствара друштвено или у групама касно у години, углавном од октобра до децембра – често након првих ноћних мразева, а током благих зима понекад опстаје и у јануару, док се у хладнијим крајевима појављује већ од августа или септембра.",
+      "uses": "Јестива и цењена међу каснојесењим берачима због благог, пријатног укуса у време када у шуми остане мало других гљива, иако јој дебели слузави слој даје неуједначену текстуру ако се пре кувања не обрише или ољушти. Погодна је за супе, сосове, мешана јела, кисељење или сушење.",
+      "confusion": "Hygrophorus olivaceoalbus расте углавном уз смрчу од лета до јесени и има беле листиће и белу дршку ишарану тамним маслинастосмеђим слузавим појасевима. Hygrophorus lucorum и Hygrophorus speciosus расту искључиво под аришем и имају светлије лимунастожуте или јарко наранџастоцрвене шешире. Hygrophorus discoideus има окерсмеђи шешир са тамнијим црвенкастосмеђим средиштем, беличасте до крем листиће и суву до тек благо лепљиву беличасту дршку. Gomphidius glutinosus има дебљи сивосмеђи до љубичастосмеђи слузави шешир, силазне листиће који потамне до чађаво сивоцрне и лако се одвајају од шешира, јарко хромжуто дно дршке и чађавоцрни отисак спора.",
+      "notes": "Молекуларна истраживања секције Aurei рода Hygrophorus указују да је прави Hygrophorus hypothejus распрострањен првенствено у Европи, док су медитеранске популације издвојене као Hygrophorus meridionalis, а северноамерички материјал углавном припада врстама Hygrophorus boyeri или Hygrophorus siccipes. Плодна тела подносе лаке ноћне мразеве и након захлађења добијају израженије жуте и наранџасте нијансе, повремено избијајући и кроз танак снег.",
+      "sourceUrls": [
+        "https://sr.wikipedia.org/wiki/%D0%96%D1%83%D1%82%D0%B0_%D0%BF%D1%83%D0%B6%D0%B5%D0%B2%D0%B8%D1%86%D0%B0"
+      ]
+    },
+    "sv": {
+      "label": "frostvaxskivling",
+      "names": [
+        "frostvaxing"
+      ],
+      "description": "En sent på säsongen, gruppvis växande ektomykorrhizabildande skivling som fruktifierar på marken i barr- och blandskogar med tall, och som ofta uppträder rikligt efter de första höstfrosterna. Utbredd i tempererade och boreala delar av Europa, särskilt vanlig i nordliga trakter och Storbritannien, med närstående populationer även påträffade i Östasien och Nordamerika.",
+      "cap": "3–6 cm bred (ibland så smal som 1 cm eller upp till 8–10 cm), som ung välvd till klocklik med inrullad kant, senare utbredd till platt eller svagt nedtryckt i mitten, ibland med en låg mittpuckel och vågig kant hos äldre exemplar. Den släta till svagt radiärt trådig-fibriga ytan är i fuktigt väder täckt av ett tjockt, glänsande slemlager, olivbrun till mörkbrun i mitten och ljusare gulockra till gul mot kanten; väderbitna fruktkroppar bleknar ofta till övervägande gula när det mörka slemlagret sköljs bort.",
+      "hymenium": "Skivorna är vidväxta till tydligt nedlöpande, tjocka, breda, vaxartade och glesa. Till en början vitaktiga till gräddvita blir de med åldern blekt svavelgula till guldgula eller persikoorange, och mörknar till djupare och mer brunaktiga toner hos äldre eller frostexponerade exemplar. Basidierna är fyrsporiga med söljor; cystider saknas.",
+      "stipe": "4–8 cm hög (ibland upp till 10 cm) och 0,5–1,4 cm tjock (sällan ned till 0,3 cm), cylindrisk, ofta svagt krökt eller avsmalnande mot basen, först kompakt och med åldern smalt ihålig. Blekgul till svavelgul, ibland med orange eller rosa anstrykning nära basen, och täckt av genomskinligt brungult slem nedanför en förgänglig slemringzon på övre tredjedelen; fotspetsen ovanför ringzonen är torr, ljusare och fint trådig. När slemmet torkar eller spricker upp på den nedre delen av foten kan det bilda svaga tvärbandade mönster.",
+      "flesh": "Tunt, mjukt och något trådigt i foten, vitt till blekt gulaktigt och tydligt gulaktigt under hatthuden. Doften är mild eller svagt fruktig och söt, och smaken är mild.",
+      "sporePrint": "Vitt. Sporerna mäter 7–10 × 4–5,5 µm, är ellipsoida till nästan cylindriska, släta, hyalina och inamyloida.",
+      "habitat": "Ektomykorrhizabildande med tallar, särskilt tvåbarriga tallar som tall (Pinus sylvestris), på mager, sur eller sandig mark bland tallbarr, mossa och längs tilltrampade skogsstigar i barr- och blandskogar. Den fruktifierar gruppvis eller i klungor sent på året, huvudsakligen från oktober till december — ofta efter de första nattfrosterna och ibland kvarstående in i januari under milda vintrar, med tidigare uppträdande från augusti eller september i svalare trakter.",
+      "uses": "Ätlig och uppskattad av sena svampplockare för sin milda, behagliga smak när få andra skogssvampar återstår, även om det tjocka slemlagret ger en varierande konsistens om hatten inte torkas av eller flås före tillagning. Lämplig till soppor, såser, blandrätter, inläggning eller torkning.",
+      "confusion": "Olivvaxskivling (Hygrophorus olivaceoalbus) växer främst med gran från sommar in på hösten och har vita skivor samt en vit fot marmorerad med mörkt olivbruna slemband. Lärkvaxskivling (Hygrophorus lucorum) och Hygrophorus speciosus fruktifierar uteslutande under lärk och har klarare citrongula respektive lysande orangeröda hattar. Hygrophorus discoideus har en mer ockrabrun hatt med mörkare rödbrun mitt, vitaktiga till gräddvita skivor och en torr till endast svagt klibbig vitaktig fot. Citronslemskivling (Gomphidius glutinosus) har en tjockare gråbrun till purpurbrun slemmig hatt, nedlöpande skivor som mörknar till rökigt gråsvarta och lätt lossnar från hatten, en klart kromgul fotbas och ett röksvart sporavtryck.",
+      "notes": "Molekylära studier av Hygrophorus sektion Aurei tyder på att den egentliga Hygrophorus hypothejus har sitt utbredningscentrum i Europa, medan medelhavspopulationer har skilts ut som Hygrophorus meridionalis och nordamerikanskt material till stor del kan föras till Hygrophorus boyeri eller Hygrophorus siccipes. Fruktkropparna tål lätt nattfrost och får intensivare gula och orange nyanser efter köldknäppar, och kan ibland tränga fram genom lätt snö.",
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Frostvaxskivling",
+        "https://artfakta.se/taxa/1685/taxonomi"
+      ]
+    },
+    "tr": {
+      "label": null,
+      "names": [],
+      "description": "Kozalaklı ve karışık çam ormanlarında toprak üzerinde toplu hâlde meyve veren, çoğu kez ilk sonbahar donlarından sonra bolca ortaya çıkan, geç mevsimli ve ektomikorizal bir lamelli mantardır. Ilıman ve boreal Avrupa genelinde yaygın olup özellikle kuzey bölgelerde ve Britanya'da sıktır; yakın akraba popülasyonlar Doğu Asya ve Kuzey Amerika'da da kaydedilmiştir.",
+      "cap": "Şapka 3–6 cm genişliğindedir (bazen 1 cm kadar dar veya 8–10 cm'ye kadar geniş); gençken kenarı içe kıvrık, dışbükey ila çan biçimindedir, olgunlaştıkça düzleşir veya ortası hafifçe çukurlaşır ve kimi zaman alçak bir merkezî çıkıntı ile dalgalı bir kenar taşır. Pürüzsüz ila hafifçe ışınsal lifli yüzey ıslandığında kalın ve parlak bir sümüksü tabakayla kaplanır; ortada zeytin kahverengisi ila koyu kahverengi olup kenara doğru sarımsı okraya veya sarıya açılır; hava koşullarına maruz kalmış üreme yapıları koyu yapışkan tabakanın yıkanmasıyla çoğu kez büyük ölçüde sarıya solar.",
+      "hymenium": "Lameller sapa genişçe bağlı ila belirgin biçimde aşağı inen (dekürent), kalın, geniş, mumsu ve seyrek aralıklıdır. Başlangıçta beyazımsı ila krem renginde olup yaşlandıkça soluk kükürt sarısına, altın sarısına veya şeftali turuncusuna döner; yaşlı ya da dona maruz kalmış örneklerde daha koyu ve daha kahverengimsi bir ton alır. Bazidiyumlar dört sporlu ve kancalıdır; sistidyumlar yoktur.",
+      "stipe": "Sap 4–8 cm boyunda (bazen 10 cm'ye kadar) ve 0,5–1,4 cm kalınlığındadır (nadiren 0,3 cm'ye kadar ince), silindiriktir, çoğu kez hafifçe kavisli veya tabana doğru incelen yapıdadır; başlangıçta içi dolu olup yaşlandıkça dar biçimde oyuklaşır. Soluk sarı ila kükürt sarısı rengindedir, tabana yakın kısımda bazen turuncu veya pembemsi tonlar taşır; üst üçte birlik bölümdeki geçici yapışkan halka kuşağının altında yarı saydam kahverengimsi sarı bir sümüksü tabakayla kaplıdır; halka kuşağının üzerindeki tepe kısmı kuru, daha soluk ve ince liflidir. Alt saptaki sümüksü tabaka kurudukça veya çatladıkça soluk şeritli desenler oluşturabilir.",
+      "flesh": "Etli kısım ince, yumuşak ve sapta bir ölçüde liflidir; beyaz ila soluk sarımsı renkte olup şapka kütikülasının hemen altında belirgin biçimde sarımsıdır. Kokusu hafif ya da belli belirsiz meyvemsi ve tatlımsı, tadı ise yumuşaktır.",
+      "sporePrint": "Beyaz. Sporlar 7–10 × 4–5,5 µm ölçülerinde, elipsoid ila yarı silindirik, düz, renksiz (hiyalin) ve inamiloiddir.",
+      "habitat": "Başta sarıçam (Pinus sylvestris) gibi iki iğneli çamlar olmak üzere çamlarla ektomikorizaldir; kozalaklı ve karışık ormanlarda fakir, asidik veya kumlu topraklarda çam iğneleri ile yosunların arasında ve sıkışmış orman yolları boyunca gelişir. Yılın geç dönemlerinde, başlıca Ekim ile Aralık arasında—çoğu kez ilk gece donlarının ardından ve ılıman kışlarda bazen Ocak ayına dek sürerek—toplu hâlde veya kümeler oluşturarak meyve verir; daha serin bölgelerde Ağustos veya Eylül'den itibaren daha erken görülebilir.",
+      "uses": "Yenilebilir olup ormanda pek az başka mantarın kaldığı geç mevsimde yumuşak ve hoş lezzeti nedeniyle toplayıcılarca değer görür; ancak kalın sümüksü kaplaması pişirmeden önce silinmez veya soyulmazsa dokusunu değişken kılar. Çorbalar, soslar, karışık yemekler, turşu veya kurutma için uygundur.",
+      "confusion": "Hygrophorus olivaceoalbus başlıca yazdan sonbahara kadar ladin altında gelişir; beyaz lamellere ve koyu zeytin kahverengisi yapışkan kuşaklarla mermerleşmiş beyaz bir sapa sahiptir. Hygrophorus lucorum ve Hygrophorus speciosus yalnızca melez altında meyve verir ve daha parlak limon sarısı veya canlı turuncu-kırmızı şapkalara sahiptir. Hygrophorus discoideus daha koyu kırmızımsı kahverengi merkezli, daha okra kahverengisi bir şapkaya, beyazımsı ila krem rengi lamellere ve kuru ila yalnızca hafifçe yapışkan beyazımsı bir sapa sahiptir. Gomphidius glutinosus daha kalın gri-kahverengi ila morumsu kahverengi sümüksü bir şapkaya, dumanlı gri-siyaha koyulaşan ve şapkadan kolayca ayrılan aşağı inen lamellere, parlak krom sarısı bir sap tabanına ve dumanlı siyah bir spor izine sahiptir.",
+      "notes": "Hygrophorus cinsi Aurei seksiyonuna ilişkin moleküler çalışmalar, gerçek Hygrophorus hypothejus türünün Avrupa merkezli olduğunu, Akdeniz popülasyonlarının Hygrophorus meridionalis olarak ayrıldığını ve Kuzey Amerika materyalinin büyük ölçüde Hygrophorus boyeri veya Hygrophorus siccipes türlerine karşılık geldiğini göstermektedir. Üreme yapıları hafif gece donlarına dayanır, soğuk dönemlerin ardından sarı ve turuncu tonları yoğunlaşır ve zaman zaman hafif karın içinden çıkar.",
+      "sourceUrls": []
+    },
+    "uk": {
+      "label": "гігрофор пізній",
+      "names": [
+        "мокриця бура"
+      ],
+      "description": "Пізньоосінній ектомікоризний пластинчастий гриб, що росте групами на ґрунті у хвойних і мішаних соснових лісах і часто з'являється у великій кількості після перших осінніх приморозків. Широко поширений у помірній та бореальній Європі, особливо звичайний у північних регіонах і Великій Британії; близькоспоріднені популяції також зафіксовані у Східній Азії та Північній Америці.",
+      "cap": "Діаметром 3–6 см (інколи вузька до 1 см або досягає 8–10 см), у молодому віці опукла або дзвоникоподібна із підгорнутим краєм, згодом розкривається до плоскої або злегка увігнутої в центрі, інколи зберігаючи у зрілості невисокий центральний горбик і хвилястий край. Гладка або слабко радіально-волокниста поверхня у вологу погоду вкрита товстим блискучим шаром слизу, оливково-коричнева до темно-коричневої в центрі та блідішає до жовтувато-вохристої або жовтої до краю; старі чи обмиті дощем плодові тіла часто помітно жовтіють, коли темний слизовий шар змивається.",
+      "hymenium": "Пластинки прирослі до виразно низхідних, товсті, широкі, воскоподібні та рідкі. Спочатку білуваті або кремові, з віком стають блідо-сірчано-жовтими до золотисто-жовтих або персиково-помаранчевих, а у старіших чи приморожених екземплярів темніють і набувають буруватого відтінку. Базидії чотириспорові з пряжками; цистиди відсутні.",
+      "stipe": "Заввишки 4–8 см (інколи до 10 см) і завтовшки 0,5–1,4 см (рідко до 0,3 см), циліндрична, часто злегка вигнута або звужена до основи, спочатку суцільна, з віком вузькопорожниста. Блідо-жовта до сірчано-жовтої, інколи з помаранчевим або рожевуватим відтінком біля основи, нижче нестійкої слизової кільцеподібної зони у верхній третині вкрита напівпрозорим бурувато-жовтим слизом; верхівка над кільцевою зоною суха, світліша і дрібноволокниста. Коли слиз у нижній частині ніжки підсихає або розтріскується, він може утворювати слабкі поперечні пояски.",
+      "flesh": "Тонкий, м'який і дещо волокнистий у ніжці, білий до блідо-жовтуватого та виразно жовтуватий під шкіркою шапинки. Запах слабкий або злегка фруктовий і солодкуватий, смак м'який.",
+      "sporePrint": "Білий. Спори розміром 7–10 × 4–5,5 мкм, еліпсоїдні до майже циліндричних, гладкі, безбарвні та неамілоїдні.",
+      "habitat": "Ектомікоризний вид із соснами, особливо двоїглистими, такими як сосна звичайна (Pinus sylvestris), росте на бідних, кислих або піщаних ґрунтах серед соснової хвої, у моху та вздовж утоптаних лісових стежок у хвойних і мішаних лісах. Плодоносить групами або зростками пізно восени, переважно з жовтня по грудень — часто після перших нічних приморозків, а в м'які зими інколи трапляється до січня; у прохолодніших регіонах з'являється раніше, із серпня або вересня.",
+      "uses": "Їстівний гриб, який цінують любителі пізнього збору за м'який приємний смак у час, коли в лісі залишається обмаль інших грибів, хоча товстий шар слизу робить консистенцію неоднорідною, якщо перед приготуванням його не обтерти або не зняти шкірку. Придатний для супів, соусів, змішаних страв, маринування або сушіння.",
+      "confusion": "Hygrophorus olivaceoalbus росте переважно під ялиною з літа до осені й має білі пластинки та білу ніжку, поцятковану темними оливково-коричневими слизовими поясками. Hygrophorus lucorum і Hygrophorus speciosus плодоносять виключно під модриною й мають яскравіші лимонно-жовті або насичено помаранчево-червоні шапинки. Hygrophorus discoideus має вохристо-коричневу шапинку з темнішим червонувато-коричневим центром, білуваті або кремові пластинки та суху або лише злегка слизову білувату ніжку. Gomphidius glutinosus має товстішу сіро-коричневу або пурпурово-коричневу слизову шапинку, низхідні пластинки, що темніють до димчасто-сіро-чорного кольору й легко відокремлюються від шапинки, яскраво-хромово-жовту основу ніжки та димчасто-чорний споровий порошок.",
+      "notes": "Молекулярні дослідження секції Aurei роду Hygrophorus свідчать, що справжній Hygrophorus hypothejus поширений передусім у Європі, тоді як середземноморські популяції виокремлено як Hygrophorus meridionalis, а північноамериканський матеріал переважно належить до Hygrophorus boyeri або Hygrophorus siccipes. Плодові тіла витримують легкі нічні приморозки й після похолодань набувають насиченіших жовтих і помаранчевих відтінків, інколи пробиваючись навіть крізь легкий сніг.",
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B3%D1%80%D0%BE%D1%84%D0%BE%D1%80_%D0%BF%D1%96%D0%B7%D0%BD%D1%96%D0%B9"
+      ]
+    },
+    "zh": {
+      "label": "青黃蠟傘",
+      "names": [],
+      "description": "一種晚季群生的外生菌根傘菌，生長於針葉林與松樹混交林的地面，常在秋季初霜後大量出現。廣泛分布於溫帶及寒帶歐洲，在北歐與英國尤為常見，東亞及北美洲亦有親緣相近的族群紀錄。",
+      "cap": "菌蓋寬3–6 cm（偶爾窄至1 cm或寬達8–10 cm），幼時呈凸起至鐘形，邊緣內捲，成熟後平展或中央微凹，有時保留低矮的中央臍突與波狀邊緣。表面平滑至略具放射狀纖維絲，潮濕時覆有一層厚而具光澤的黏液，中央呈橄欖褐色至暗褐色，向邊緣漸淡為黃赭色或黃色；經風雨沖刷的子實體在深色黏液層流失後，往往整體褪為黃色。",
+      "hymenium": "菌褶直生至明顯延生，厚、寬、具蠟質感且排列稀疏。初期呈白至乳白色，隨成熟轉為淡硫磺黃色至金黃色或桃橙色，在老熟或受霜凍的標本中顏色更深且偏向褐色。擔子具四個孢子並有扣鎖結構；無囊狀體。",
+      "stipe": "菌柄高4–8 cm（偶爾可達10 cm），粗0.5–1.4 cm（罕見細至0.3 cm），圓柱形，常略微彎曲或向基部漸細，幼時實心，老熟後漸變為狹中空。呈淡黃色至硫磺黃色，基部附近有時帶橙色或粉紅色調；上部三分之一處具易消失的黏液狀菌環帶，環帶下方覆有半透明的褐黃色黏液，環帶上方的頂端乾燥、色澤較淡且具細纖維絲。下段菌柄的黏液乾燥或龜裂時，可能形成淡色橫帶狀紋路。",
+      "flesh": "菌肉薄而柔軟，菌柄處略呈纖維質，白色至淡黃色，菌蓋表皮下方呈明顯的黃色。氣味溫和或略帶微甜果香，味道溫和。",
+      "sporePrint": "白色。孢子大小為7–10 × 4–5.5 µm，橢圓形至近圓柱形，平滑，無色透明，非澱粉質。",
+      "habitat": "與松樹形成外生菌根，特別是二針松類如歐洲赤松（Pinus sylvestris），生長於針葉林與混交林中貧瘠、酸性或沙質土壤上的松針、苔蘚間，以及緊實的林間小徑旁。於年末群生或叢生，主要見於10月至12月，常在初次夜霜後出現，在溫和的冬季有時可持續至1月，而在較寒冷的地區可能提早於8月或9月現身。",
+      "uses": "可食，在林中其他大型真菌所剩無幾的晚季，因其溫和宜人的風味而受到採菇者喜愛；不過其厚重的黏液層會影響口感，烹調前宜先擦拭或剝除表皮。適合用於湯品、醬汁、綜合菜餚、醃漬或乾燥保存。",
+      "confusion": "Hygrophorus olivaceoalbus主要於夏季至秋季與雲杉共生，具白色菌褶及帶有暗橄欖褐色黏液橫斑的白色菌柄。Hygrophorus lucorum與Hygrophorus speciosus嚴格生長於落葉松下，菌蓋呈較明亮的檸檬黃色或鮮豔的橙紅色。Hygrophorus discoideus的菌蓋偏赭褐色且中央呈較深的紅褐色，具白至乳白色菌褶，菌柄白色且乾燥至僅微黏。黏釘菇（Gomphidius glutinosus）具有較厚的灰褐色至紫褐色黏滑菌蓋、成熟後轉為煙灰黑色且易與菌蓋分離的延生菌褶、鮮豔的鉻黃色菌柄基部，以及煙黑色的孢子印。",
+      "notes": "針對Hygrophorus屬Aurei組的分子研究顯示，真正的Hygrophorus hypothejus以歐洲為分布中心，地中海族群已被分立為Hygrophorus meridionalis，而北美洲標本則多歸屬於Hygrophorus boyeri或Hygrophorus siccipes。子實體能耐受輕微的夜間霜凍，在寒流過後黃色與橙色調會更為濃郁，偶爾甚至會穿透薄雪長出。",
+      "sourceUrls": [
+        "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk01/201805/W020180926382629921552.pdf",
+        "https://www.wikidata.org/wiki/Q1364735"
+      ]
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus hypothejus",
+      "author": "Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Limacium hypothejum",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hygrophorus aureus",
+      "author": "Arrh.",
+      "year": 1863,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Limacium aureum",
+      "author": "(Arrh.) Ricken",
+      "year": 1911,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 284,
+  "citation": "Epicr. syst. mycol. (Upsaliae): 324 (1838) [1836-1838]"
+},
+{
+  "name": "Marasmius rotula",
+  "author": "(Scop.) Fr.",
+  "family": "Marasmiaceae",
+  "genus": "Marasmius",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Marasmiaceae",
+    "Marasmius"
+  ],
+  "summary": [
+    "Agaricales",
+    "Marasmiaceae",
+    "Marasmius"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "white",
+    "brown"
+  ],
+  "capFrom": 0.5,
+  "capTo": 2.0,
+  "stipeHeightFrom": 1.5,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.05,
+  "stipeThickTo": 0.2,
+  "fruitingFrom": 5,
+  "fruitingTo": 11,
+  "label": {
+    "en": "collared parachute",
+    "cs": "špička kolovitá",
+    "da": "hjul-bruskhat",
+    "de": "Halsband-Schwindling",
+    "es": "hongo paracaídas",
+    "et": "rõngasnööbik",
+    "fi": "oksaratasnahikas",
+    "fr": "marasme petite roue",
+    "hu": "nyakörves szegfűgomba",
+    "ja": "シロヒメホウライタケ",
+    "ko": "낙엽버섯",
+    "lt": "apykaklinis mažūnis",
+    "lv": "riteņu vītene",
+    "nl": "Wieltje",
+    "no": "hjulseigsopp",
+    "pl": "twardzioszek obrożowy",
+    "ru": "негниючник колёсовидный",
+    "sk": "tanečnica golieriková",
+    "sl": "ovratniška sehlica",
+    "sv": "hjulbrosking",
+    "uk": "маразмій колесоподібний",
+    "zh": "車軸小皮傘"
+  },
+  "names": {
+    "en": [
+      "pinwheel mushroom",
+      "pinwheel marasmius",
+      "little wheel",
+      "horse hair fungus"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "apykaklėtasis mažūnis"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "twardzioszek okrągły",
+      "bedłka szpilkowa"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "негниючник колёсиковидный"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "小白小皮傘"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=156778",
+      "https://www.mycobank.org/page/Name%20details%20page/156778",
+      "https://www.gbif.org/species/8908488",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3XZY4",
+      "https://www.wikidata.org/wiki/Q1572207",
+      "https://en.wikipedia.org/wiki/Marasmius_rotula",
+      "https://www.first-nature.com/fungi/marasmius-rotula.php",
+      "https://www.mushroomexpert.com/marasmius_rotula.html",
+      "https://www.mycodb.fr/fiche.php?genre=Marasmius&espece=rotula",
+      "https://www.myko.cz/myko-atlas/Marasmius-rotula/",
+      "https://de.wikipedia.org/wiki/Halsband-Schwindling",
+      "https://pl.wikipedia.org/wiki/Twardzioszek_obro%C5%BCowy",
+      "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B3%D0%BD%D0%B8%D1%8E%D1%87%D0%BD%D0%B8%D0%BA_%D0%BA%D0%BE%D0%BB%D1%91%D1%81%D0%BE%D0%B2%D0%B8%D0%B4%D0%BD%D1%8B%D0%B9"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Marasmius-rotula/",
+      "https://cs.wikipedia.org/wiki/%C5%A0pi%C4%8Dka_kolovit%C3%A1"
+    ],
+    "da": [
+      "https://www.gbif.org/species/8908488"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Halsband-Schwindling",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "es": [
+      "https://www.gbif.org/species/8908488",
+      "https://es.wikipedia.org/wiki/Marasmius_rotula"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/R%C3%B5ngasn%C3%B6%C3%B6bik",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Oksaratasnahikas",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "fr": [
+      "https://www.mycodb.fr/fiche.php?genre=Marasmius&espece=rotula",
+      "https://fr.wikipedia.org/wiki/Marasme_petite_roue"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Nyak%C3%B6rves_szegf%C5%B1gomba",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "id": [],
+    "it": [
+      "https://it.wikipedia.org/wiki/Marasmius_rotula"
+    ],
+    "ja": [
+      "https://www.gbif.org/species/8908488"
+    ],
+    "ko": [
+      "https://www.gbif.org/species/8908488"
+    ],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Apykaklinis_ma%C5%BE%C5%ABnis",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "lv": [
+      "https://www.gbif.org/species/8908488"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Wieltje_(paddenstoel)",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "no": [
+      "https://www.gbif.org/species/8908488"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Twardzioszek_obro%C5%BCowy",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Marasmius_rotula"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B3%D0%BD%D0%B8%D1%8E%D1%87%D0%BD%D0%B8%D0%BA_%D0%BA%D0%BE%D0%BB%D1%91%D1%81%D0%BE%D0%B2%D0%B8%D0%B4%D0%BD%D1%8B%D0%B9",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "sk": [
+      "https://www.gbif.org/species/8908488"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Ovratni%C5%A1ka_sehlica",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Hjulbrosking",
+      "https://www.gbif.org/species/8908488"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.gbif.org/species/8908488"
+    ],
+    "zh": [
+      "https://www.gbif.org/species/8908488"
+    ]
+  },
+  "added": "2026-12-01",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_1.webp",
+      "author": "stanze",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marasmius_rotula_(27407599990).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_2.webp",
+      "author": "AJC1",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Collared_Parachute_(30145355922).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_3.webp",
+      "author": "Jose Angel Urquia Goitia",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marasmio_gurpiltxoak_goitik.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_4.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lukas_Large_-_Marasmius_rotula_(53147093789).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_5.webp",
+      "author": "Rocky Houghtby",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Marasmius_rotula_-_Macro_1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_1.webp",
+      "author": "stanze",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marasmius_rotula_(27407599990).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_2.webp",
+      "author": "AJC1",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Collared_Parachute_(30145355922).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_3.webp",
+      "author": "Jose Angel Urquia Goitia",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marasmio_gurpiltxoak_goitik.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_4.webp",
+      "author": "Lukas Large",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lukas_Large_-_Marasmius_rotula_(53147093789).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Marasmiaceae/Marasmius_rotula/Marasmius_rotula_5.webp",
+      "author": "Rocky Houghtby",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marasmius_rotula_-_Macro_1.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  ],
+  "text": {
+    "en": {
+      "description": "A small, delicate saprotrophic agaric growing gregariously or in clusters on decaying deciduous wood in woodlands, scrub, hedgerows, and parks. Widespread and common across Europe, North America, and northern Asia, with scattered records from South Asia and Africa, it revives rapidly after rain following dry spells.",
+      "cap": "0.5–2 cm wide (occasionally as small as 0.3 cm), thin, membranous, dry, and smooth. Broadly convex to hemispherical or flattened-convex, often appearing flat-topped with squarish sides in profile, soon developing a navel-like central depression that sometimes bears a tiny central papilla. Deeply pleated and radially furrowed along the lines of the gills with a scalloped margin. Young unexpanded caps are yellowish-brown, lightening on expansion to white, pale cream, or pale pinkish-white, with a slightly darker greyish-brown or brownish central depression. KOH on the cap surface is negative. The pileipellis is hymeniform with thin-walled broom cells bearing short blunt warts.",
+      "hymenium": "Gills are widely spaced, typically 16–22 without lamellulae, white to pale cream or pale yellowish, occasionally tinged pinkish-white and turning ochre with age, initially narrow and thickening downward to 1–3 mm at the edge. They never attach directly to the stipe; instead they radiate like wheel spokes from a small tubular collar (collarium) encircling the stipe apex, though the collar can sit close enough to the stipe to be less obvious in some specimens. Basidia are four-spored and club-shaped; pleurocystidia are absent; cheilocystidia are clavate to subglobose, inamyloid, and ornamented apically with short warts or projections alongside broom cells.",
+      "stipe": "1.5–8 cm long, straight or gently curved, hollow, and horn-like in toughness. It is wiry and slender, 0.5–2 mm thick, smooth, dry, and often glossy, whitish to nearly translucent at the apex just beneath the cap and darkening rapidly downward through reddish-brown to blackish-brown or black. There is no ring or volva; the base is sometimes minutely hairy and may connect to fine dark brown or black rhizomorphs 0.1–0.3 mm thick.",
+      "flesh": "Extremely thin, about 0.25–1.5 mm thick at the cap center and thinner toward the margin, white to pale yellowish, tough and pliant in the stipe, and inamyloid. Odour is not distinctive; taste is mild or indistinct to slightly bitter.",
+      "sporePrint": "White to pale yellowish. Spores measure 6.5–10 × 3–5 µm (occasionally up to 12 × 5.5 µm), smooth, hyaline, ellipsoid, subfusiform, or pip-shaped, and inamyloid.",
+      "habitat": "Saprotrophic on dead, decaying wood of deciduous broadleaf trees—especially beech—including fallen twigs, sticks, branches, roots, mossy logs, and stumps in forests, hedgerows, scrub, and urban parks, only rarely on conifer wood or compacted leaf litter. Fruits from May to November (spring to autumn in North America), often abundantly after rainfall, on fresh to moist neutral, basic, or moderately acidic soils.",
+      "uses": "Inedible and of no culinary value due to its tiny, thin, and tough fruit bodies, though not known to be poisonous. Historically it was occasionally used as a minor garnish for gravies or game.",
+      "confusion": "Marasmius bulliardii is smaller, more ochre-brown, has fewer gills, and grows on fallen deciduous leaves rather than wood. Marasmius wettsteinii has slightly closer gills and fruits on fallen conifer needles in coniferous forests. Marasmius capillaris grows singly on oak leaves rather than in clusters on wood, has a smoother, evenly rounded pale tan cap with a white center, and a thinner stipe under 0.3 mm thick. Gymnopus androsaceus attaches its gills directly to the stipe without a collar. Tetrapyrgos nigripes has attached to slightly decurrent gills, a dark stipe dusted with tiny white hairs, and triangular to star-shaped spores. Marasmius epiphyllus grows on leaves with a more flattened milk-white cap and very narrow, vein-like gills. Coloured collared species such as the orange Marasmius siccus, pink Marasmius pulcherripes, and rust-coloured Marasmius fulvoferrugineus are separated by cap colour.",
+      "notes": "Fruit bodies are marcescent: they shrivel during dry weather and revive rapidly upon rehydration, continuing to discharge spores for up to three weeks—much longer than most typical agarics—with spore release triggered by rainfall rather than a circadian rhythm. The fruit bodies can bioaccumulate heavy metals, notably cadmium. The species produces a distinctive extracellular aromatic peroxygenase enzyme (MroAPO) of interest in biocatalysis and biosensor research for its stability across wide pH ranges and organic solvents. Magnolia warblers have been observed lining their nests with the wiry stipes.",
+      "wikipedia": "https://en.wikipedia.org/wiki/Marasmius_rotula"
+    },
+    "ar": {
+      "description": "فطر غاريقوني رمّي صغير ورقيق ينمو في جماعات أو عناقيد على الخشب المتحلل للأشجار المتساقطة الأوراق في الغابات والأحراش والأسيجة النباتية والحدائق. واسع الانتشار وشائع في جميع أنحاء أوروبا وأمريكا الشمالية وشمال آسيا، مع سجلات متفرقة من جنوب آسيا وأفريقيا، وهو ينتعش بسرعة بعد هطول الأمطار عقب فترات الجفاف.",
+      "cap": "عرض القبعة ٠٫٥–٢ سم (وقد تصغر أحياناً إلى ٠٫٣ سم)، رقيقة وغشائية وجافة وملساء. شكلها محدّب عريض إلى نصف كروي أو محدّب مفلطح، وغالباً ما تبدو مسطّحة القمة بجوانب مربّعة الشكل في المنظر الجانبي، وسرعان ما يتكوّن في وسطها انخفاض شبيه بالسرة يحمل أحياناً حليمة مركزية دقيقة. مطوية بعمق ومخدّدة شعاعياً بمحاذاة خطوط الصفائح مع حافة مقوّسة مسنّنة. تكون القبعات الفتية غير المتفتحة صفراء بنية، ثم تفتح لونها عند التمدد إلى الأبيض أو الكريمي الباهت أو الأبيض الوردي الباهت، مع انخفاض مركزي أغمق قليلاً بلون رمادي بني أو بني. تفاعل هيدروكسيد البوتاسيوم (KOH) على سطح القبعة سلبي. بشرة القبعة غشائية الشكل ذات خلايا مكنسية رقيقة الجدران تحمل ثآليل قصيرة غير حادة.",
+      "hymenium": "الصفائح متباعدة على نطاق واسع، وعادة ما يتراوح عددها بين ١٦–٢٢ صفيحة دون صفيحات قصيرة، بيضاء إلى كريمية باهتة أو صفراء باهتة، وأحياناً مشوبة ببياض وردي وتتحول إلى اللون المغري مع التقدم في العمر، وتكون ضيقة في البداية ثم تزداد سماكة نحو الأسفل لتصل إلى ١–٣ مم عند الحافة. لا تتصل أبداً بالساق مباشرة؛ بل تشعّ كأضلاع العجلة من طوق أنبوبي صغير يحيط بقمة الساق، رغم أن الطوق قد يجلس قريباً من الساق بما يكفي ليكون أقل وضوحاً في بعض العينات. البازيدات رباعية الأبواغ وهراوية الشكل؛ والسيستيدات الجانبية غائبة؛ أما السيستيدات الطرفية فهراوية إلى شبه كروية وغير نشوية ومزخرفة في قمتها بثآليل أو نتوءات قصيرة إلى جانب خلايا مكنسية.",
+      "stipe": "طول الساق ١٫٥–٨ سم، مستقيمة أو منحنية برفق، مجوّفة، وقاسية كالقرن في متانتها. وهي سلكية ونحيلة بسماكة ٠٫٥–٢ مم، ملساء وجافة وغالباً ما تكون لامعة، بيضاء إلى شبه شفافة عند القمة أسفل القبعة مباشرة وتزداد قتامة بسرعة نحو الأسفل مروراً بالبني المحمر وصولاً إلى البني المسود أو الأسود. لا توجد حلقة ولا كيس قاعدي؛ وتكون القاعدة أحياناً مغطاة بشعيرات دقيقة وقد تتصل بحبال جذرية فطرية دقيقة بنية داكنة أو سوداء بسماكة ٠٫١–٠٫٣ مم.",
+      "flesh": "اللحم رقيق للغاية، بسماكة نحو ٠٫٢٥–١٫٥ مم في وسط القبعة وأرق باتجاه الحافة، أبيض إلى أصفر باهت، متين ومرن في الساق، وغير نشوي. الرائحة غير مميزة؛ والطعم خفيف أو غير واضح إلى مرّ قليلاً.",
+      "sporePrint": "بيضاء إلى صفراء باهتة. يبلغ قياس الأبواغ ٦٫٥–١٠ × ٣–٥ ميكرومتر (وأحياناً حتى ١٢ × ٥٫٥ ميكرومتر)، وهي ملساء وشفافة وبيضاوية أو شبه مغزلية أو شبيهة بالبذرة وغير نشوية.",
+      "habitat": "رمّي على الخشب الميت المتحلل للأشجار العريضة الأوراق المتساقطة — ولا سيما الزان — بما في ذلك الأغصان المتساقطة والعصي والفروع والجذور والجذوع المغطاة بالطحالب والأرومات في الغابات والأسيجة النباتية والأحراش والحدائق الحضرية، ونادراً ما ينمو على خشب الصنوبريات أو فرش الأوراق المتراص. يثمر من مايو إلى نوفمبر (من الربيع إلى الخريف في أمريكا الشمالية)، وغالباً بوفرة بعد هطول الأمطار، على الترب الطازجة إلى الرطبة المتعادلة أو القاعدية أو المعتدلة الحموضة.",
+      "uses": "غير صالح للأكل ولا قيمة غذائية أو طهوية له بسبب أجسامه الثمرية الضئيلة والرقيقة والقاسية، رغم أنه غير معروف بكونه ساماً. وقد استُخدم تاريخياً في بعض الأحيان كزينة ثانوية للصلصات أو لحوم الصيد.",
+      "confusion": "يتميز Marasmius bulliardii بصغر حجمه ولونه البني المغري الأكثر وضوحاً وقلة صفائحه، كما ينمو على أوراق الأشجار المتساقطة بدلاً من الخشب. أما Marasmius wettsteinii فله صفائح أقرب قليلاً ويثمر على إبر الصنوبريات المتساقطة في الغابات الصنوبرية. وينمو Marasmius capillaris منفرداً على أوراق البلوط بدلاً من العناقيد على الخشب، وله قبعة أكثر نعومة واستدارة متساوية بلون أسمر باهت مع مركز أبيض، وساق أنحف يقل سمكها عن ٠٫٣ مم. وتتصل صفائح Gymnopus androsaceus بالساق مباشرة دون طوق. وللنوع Tetrapyrgos nigripes صفائح متصلة إلى نازلة قليلاً وساق داكنة مغبّرة بشعيرات بيضاء دقيقة وأبواغ مثلثة إلى نجمية الشكل. وينمو Marasmius epiphyllus على الأوراق بقبعة أكثر تسطّحاً بلون أبيض حليبي وصفائح ضيقة جداً تشبه العروق. أما الأنواع الملونة ذات الطوق مثل Marasmius siccus البرتقالي وMarasmius pulcherripes الوردي وMarasmius fulvoferrugineus الصدئي اللون فتُفصل عنه بلون القبعة.",
+      "notes": "الأجسام الثمرية ذابلة منتعشة: فهي تذبل وتنكمش في الطقس الجاف وتنتعش بسرعة عند إعادة ترطيبها، وتستمر في إطلاق الأبواغ لمدة تصل إلى ثلاثة أسابيع — وهي مدة أطول بكثير من معظم الفطريات الغاريقونية النموذجية — حيث يُحفَّز إطلاق الأبواغ بهطول الأمطار وليس بالإيقاع اليومي. ويمكن للأجسام الثمرية أن تراكم المعادن الثقيلة حيوياً، ولا سيما الكادميوم. وينتج هذا النوع إنزيم بيروكسيجيناز عطري مميز خارج الخلية (MroAPO) يحظى باهتمام في أبحاث التحفيز الحيوي وأجهزة الاستشعار الحيوية نظراً لاستقراره عبر نطاقات واسعة من الرقم الهيدروجيني وفي المذيبات العضوية. وقد لوحظت طيور هازجة الماغنوليا وهي تبطّن أعشاشها بالسيقان السلكية لهذا الفطر."
+    },
+    "bg": {
+      "description": "Дребна, нежна сапротрофна ламелна гъба, растяща на групи или туфи върху гниеща широколистна дървесина в гори, храсталаци, живи плетове и паркове. Широко разпространена и често срещана в цяла Европа, Северна Америка и Северна Азия, с единични находища от Южна Азия и Африка; след сухи периоди бързо се съживява след дъжд.",
+      "cap": "Широка 0,5–2 cm (понякога едва 0,3 cm), тънка, ципеста, суха и гладка. Широко изпъкнала до полусферична или сплеснато-изпъкнала, в профил често изглежда с плосък връх и ръбести страни, като скоро развива пъповидно централно вдлъбване, което понякога има дребно централно пъпче. Дълбоко е нагъната и радиално набраздена по линиите на ламелите, с вълнообразно назъбен ръб. Младите неразтворени гугли са жълтеникавокафяви, а при разтваряне изсветляват до бели, бледокремови или бледорозовобели, с малко по-тъмно сивокафяво или кафеникаво централно вдлъбване. Реакцията с KOH върху повърхността на гуглата е отрицателна. Кожицата на гуглата (пилеипелис) е химениформна с тънкостенни четковидни клетки, носещи къси тъпи брадавички.",
+      "hymenium": "Ламелите са силно разредени, обикновено 16–22 на брой без ламелули, бели до бледокремови или бледожълтеникави, понякога с розовобял оттенък и с възрастта придобиват охрен цвят; отначало са тесни, а надолу се разширяват до 1–3 mm при ръба. Те никога не се прикрепват директно към пънчето, а се разминават радиално като спици на колело от малка тръбеста якичка (колариум), обгръщаща върха на пънчето, макар че при някои екземпляри якичката може да приляга достатъчно плътно към пънчето, за да е по-малко забележима. Базидиите са четириспорови и бухалковидни; плевроцистиди липсват; хейлоцистидите са бухалковидни до почти кълбовидни, неамилоидни и на върха са украсени с къси брадавички или израстъци заедно с четковидни клетки.",
+      "stipe": "Дълго 1,5–8 cm, право или леко извито, кухо и рогово жилаво. То е теловидно и тънко, с дебелина 0,5–2 mm, гладко, сухо и често лъскаво, на върха точно под гуглата белезникаво до почти полупрозрачно, като надолу бързо потъмнява през червеникавокафяво до чернокафяво или черно. Липсват пръстенче и волва; основата понякога е ситно влакнеста и може да се свързва с фини тъмнокафяви или черни ризоморфи с дебелина 0,1–0,3 mm.",
+      "flesh": "Изключително тънко, в центъра на гуглата дебело около 0,25–1,5 mm и още по-тънко към ръба, бяло до бледожълтеникаво, жилаво и гъвкаво в пънчето, неамилоидно. Миризмата е неизразителна; вкусът е мек или неизразителен до леко горчив.",
+      "sporePrint": "Бял до бледожълтеникав. Спорите са с размери 6,5–10 × 3–5 µm (понякога до 12 × 5,5 µm), гладки, хиалинни, елипсоидни, почти вретеновидни или семковидни и неамилоидни.",
+      "habitat": "Сапротрофна върху мъртва, гниеща дървесина на широколистни дървета – особено бук – включително опадали клонки, пръчки, клони, корени, обрасли с мъх стволове и пънове в гори, живи плетове, храсталаци и градски паркове, само рядко върху иглолистна дървесина или сбита листна постилка. Плододава от май до ноември (от пролетта до есента в Северна Америка), често обилно след дъжд, върху свежи до влажни неутрални, алкални или умерено кисели почви.",
+      "uses": "Неядлива и без кулинарна стойност поради дребните, тънки и жилави плодни тела, макар да не е известно да е отровна. В миналото понякога е била използвана като дребна гарнитура за сосове или дивеч.",
+      "confusion": "Marasmius bulliardii е по-дребен, по-охренокафяв, има по-малко ламели и расте върху опадали широколистни листа вместо върху дървесина. Marasmius wettsteinii има малко по-гъсти ламели и плододава върху опадали иглички в иглолистни гори. Marasmius capillaris расте единично върху дъбови листа вместо на туфи върху дървесина, има по-гладка, равномерно заоблена бледокафеникава гугла с бял център и по-тънко пънче под 0,3 mm. Gymnopus androsaceus има ламели, прикрепени директно към пънчето без якичка. Tetrapyrgos nigripes има прираснали до слабо низбягващи ламели, тъмно пънче, напрашено с дребни бели власинки, и триъгълни до звездовидни спори. Marasmius epiphyllus расте върху листа, има по-сплесната млечнобяла гугла и много тесни, жилковидни ламели. Оцветените видове с якичка, като оранжевия Marasmius siccus, розовия Marasmius pulcherripes и ръждивокафявия Marasmius fulvoferrugineus, се различават по цвета на гуглата.",
+      "notes": "Плодните тела са марцесцентни (изсъхващи и съживяващи се): при сухо време се сбръчкват, а при повторно овлажняване бързо се съживяват и продължават да освобождават спори до три седмици – много по-дълго от повечето обичайни ламелни гъби – като отделянето на спори се задейства от дъжда, а не от циркаден ритъм. Плодните тела могат да биоакумулират тежки метали, по-специално кадмий. Видът произвежда характерен извънклетъчен ензим ароматна пероксигеназа (MroAPO), представляващ интерес за изследванията в биокатализата и биосензорите заради стабилността си в широк диапазон на pH и в органични разтворители. Наблюдавано е как магнолиевото горско коприварче (Setophaga magnolia) застила гнездата си с теловидните пънчета."
+    },
+    "cs": {
+      "description": "Drobná, křehká saprotrofní lupenatá houba rostoucí ve skupinách nebo trsech na tlejícím dřevě listnatých stromů v lesích, křovinách, živých plotech a parcích. Je rozšířená a hojná po celé Evropě, v Severní Americe a severní Asii, s roztroušenými nálezy z jižní Asie a Afriky; po dešti následujícím po období sucha rychle ožívá.",
+      "cap": "Široký 0,5–2 cm (výjimečně jen 0,3 cm), tenký, blanitý, suchý a hladký. Je široce vyklenutý až polokulovitý nebo zploštěle vyklenutý, při pohledu ze strany často působí ploše zploštěle s hranatějšími boky a brzy se v jeho středu tvoří pupkovitá prohlubeň, která někdy nese drobný středový hrbolek. Je hluboce rýhovaný a paprsčitě zbrázděný podél linií lupenů, se zvlněným okrajem. Mladé nerozvinuté klobouky jsou žlutohnědé, při rozvíjení blednou do bílé, světle krémové nebo světle narůžověle bílé barvy s o něco tmavší šedohnědou či nahnědlou středovou prohlubní. Reakce s KOH na povrchu klobouku je negativní. Pokožka klobouku (pileipelis) je hymeniformní s tenkostěnnými kartáčkovitými buňkami nesoucími krátké tupé bradavky.",
+      "hymenium": "Lupeny jsou řídké, obvykle v počtu 16–22 bez lupénků, bílé až světle krémové nebo světle nažloutlé, občas s narůžověle bílým nádechem a stářím okrovějící; zpočátku jsou úzké a směrem dolů se při ostří rozšiřují na 1–3 mm. Nikdy nepřirůstají přímo k třeni; místo toho se paprsčitě rozbíhají jako loukotě kola z drobného trubkovitého límečku (kolária) obepínajícího vrchol třeně, i když u některých plodnic může límeček přiléhat ke třeni natolik těsně, že je méně nápadný. Bazidie jsou čtyřvýtrusé a kyjovité; pleurocystidy chybějí; cheilocystidy jsou kyjovité až téměř kulovité, neamyloidní a na vrcholu zdobené krátkými bradavkami nebo výběžky společně s kartáčkovitými buňkami.",
+      "stipe": "Dlouhý 1,5–8 cm, rovný nebo mírně prohnutý, dutý a rohovinově tuhý. Je drátovitý a štíhlý, silný 0,5–2 mm, hladký, suchý a často lesklý, na vrcholu těsně pod kloboukem bělavý až téměř průsvitný a směrem dolů rychle tmavnoucí přes červenohnědou do černohnědé až černé barvy. Prsten i pochva chybějí; báze bývá někdy drobně chlupatá a může se napojovat na jemné tmavohnědé nebo černé rhizomorfy silné 0,1–0,3 mm.",
+      "flesh": "Mimořádně tenká, ve středu klobouku silná asi 0,25–1,5 mm a směrem k okraji ještě tenčí, bílá až světle nažloutlá, v třeni tuhá a pružná, neamyloidní. Vůně je nevýrazná; chuť je mírná nebo nevýrazná až slabě nahořklá.",
+      "sporePrint": "Bílý až světle nažloutlý. Výtrusy měří 6,5–10 × 3–5 µm (výjimečně až 12 × 5,5 µm), jsou hladké, hyalinní, elipsoidní, téměř vřetenovité nebo jadérkovité a neamyloidní.",
+      "habitat": "Saprotrofní na odumřelém, tlejícím dřevě listnatých stromů – zejména buku – včetně spadaných větviček, klacíků, větví, kořenů, mechovitých kmenů a pařezů v lesích, živých plotech, křovinách a městských parcích, jen vzácně na dřevě jehličnanů nebo slehlém listí. Plodí od května do listopadu (v Severní Americe od jara do podzimu), často hojně po deštích, na čerstvých až vlhkých neutrálních, zásaditých nebo mírně kyselých půdách.",
+      "uses": "Nejedlá a bez kulinářské hodnoty kvůli drobným, tenkým a tuhým plodnicím, ačkoli není známa jako jedovatá. V minulosti se občas používala jako drobná ozdoba do omáček nebo ke zvěřině.",
+      "confusion": "Marasmius bulliardii je menší, více okrovohnědý, má méně lupenů a roste na spadaných listech listnáčů namísto dřeva. Marasmius wettsteinii má o něco hustší lupeny a plodí na spadaném jehličí v jehličnatých lesích. Marasmius capillaris roste jednotlivě na dubových listech namísto trsů na dřevě, má hladší, rovnoměrně zaoblený světle hnědavý klobouk s bílým středem a tenčí třeň pod 0,3 mm. Gymnopus androsaceus má lupeny přirostlé přímo ke třeni bez límečku. Tetrapyrgos nigripes má lupeny přirostlé až mírně sbíhavé, tmavý třeň poprášený drobnými bílými chloupky a trojúhelníkovité až hvězdicovité výtrusy. Marasmius epiphyllus roste na listech, má plošší mléčně bílý klobouk a velmi úzké, žilkovité lupeny. Zbarvené druhy s límečkem, jako oranžový Marasmius siccus, růžový Marasmius pulcherripes a rezavě zbarvený Marasmius fulvoferrugineus, se liší barvou klobouku.",
+      "notes": "Plodnice jsou vysychavé (marcescentní): za suchého počasí sesychají a po navlhčení rychle ožívají, přičemž pokračují ve vytrusování až tři týdny – mnohem déle než většina běžných lupenatých hub – a uvolňování výtrusů spouští spíše déšť než cirkadiánní rytmus. Plodnice mohou bioakumulovat těžké kovy, zejména kadmium. Druh produkuje výrazný extracelulární enzym aromatickou peroxygenázu (MroAPO), zajímavý pro výzkum biokatalýzy a biosenzorů díky stabilitě v širokém rozmezí pH a v organických rozpouštědlech. U lesňáčka magnoliového (Setophaga magnolia) bylo pozorováno, že drátovitými třeni vystýlá svá hnízda.",
+      "wikipedia": "https://cs.wikipedia.org/wiki/%C5%A0pi%C4%8Dka_kolovit%C3%A1"
+    },
+    "da": {
+      "description": "En lille, spinkel, saprotrof bladhat, der vokser selskabeligt eller i knipper på rådnende løvtræ i skove, krat, levende hegn og parker. Den er vidt udbredt og almindelig i Europa, Nordamerika og Nordasien med spredte fund fra Sydasien og Afrika, og den liver hurtigt op igen efter regn efter tørre perioder.",
+      "cap": "0,5–2 cm bred (lejlighedsvis helt ned til 0,3 cm), tynd, hindeagtig, tør og glat. Bredt hvælvet til halvkugleformet eller affladet hvælvet, i profil ofte flad på toppen med let kantede sider, og danner hurtigt en navleformet midterfordybning, som undertiden har en lille midterpukkel. Dybt foldet og radiært furet langs lamellerne med en bølget rand. Unge, uudfoldede hatte er gulbrune og lysner ved udfoldning til hvide, blegt cremefarvede eller blegt rosahvide med en lidt mørkere gråbrun eller brunlig midterfordybning. KOH på hatoverfladen giver en negativ reaktion. Hathuden (pileipellis) er hymeniform med tyndvæggede børsteceller med korte, butte vorter.",
+      "hymenium": "Lamellerne er fjerne, typisk 16–22 uden mellemlameller, hvide til blegt cremefarvede eller blegt gullige, lejlighedsvis med rosahvidt skær og okkerfarvede med alderen; først smalle og nedadtil fortykkede til 1–3 mm ved æggen. De hæfter aldrig direkte til stokken, men stråler ud som hjuleger fra en lille rørformet krave (collarium) omkring stoktoppen, selv om kraven hos visse eksemplarer kan sidde så tæt på stokken, at den er mindre tydelig. Basidierne er firesporede og kølleformede; pleurocystider mangler; cheilocystider er kølleformede til næsten kugleformede, inamyloide og forsynet med korte vorter eller udvækster i spidsen sammen med børsteceller.",
+      "stipe": "1,5–8 cm lang, lige eller let bøjet, hul og hornagtigt sej. Den er trådformet og slank, 0,5–2 mm tyk, glat, tør og ofte blank, hvidlig til næsten gennemskinnelig i toppen lige under hatten og hurtigt mørknende nedefter gennem rødbrun til sortbrun eller sort. Der er hverken ring eller skede; basis er undertiden fint håret og kan være forbundet med fine mørkebrune eller sorte rhizomorfer på 0,1–0,3 mm i tykkelse.",
+      "flesh": "Yderst tyndt, omkring 0,25–1,5 mm tykt i hatmidten og tyndere mod randen, hvidt til blegt gulligt, sejt og bøjeligt i stokken samt inamyloidt. Lugten er ukarakteristisk; smagen er mild eller ukarakteristisk til svagt bitter.",
+      "sporePrint": "Hvidt til blegt gulligt. Sporerne måler 6,5–10 × 3–5 µm (lejlighedsvis op til 12 × 5,5 µm), er glatte, hyaline, ellipsoide, svagt tenformede eller kerneformede og inamyloide.",
+      "habitat": "Saprotrof på dødt, rådnende ved af løvtræer – især bøg – herunder nedfaldne kviste, pinde, grene, rødder, mosbegroede stammer og stubbe i skove, levende hegn, krat og byparker, kun sjældent på nåletræ eller sammenpresset løvførne. Danner frugtlegemer fra maj til november (forår til efterår i Nordamerika), ofte talrigt efter regnvejr, på frisk til fugtig neutral, basisk eller moderat sur jord.",
+      "uses": "Uspiselig og uden kulinarisk værdi på grund af de små, tynde og seje frugtlegemer, men ikke kendt som giftig. Historisk har den lejlighedsvis været brugt som en lille garniture til saucer eller vildtretter.",
+      "confusion": "Marasmius bulliardii er mindre, mere okkerbrun, har færre lameller og vokser på nedfaldne løvblade frem for på ved. Marasmius wettsteinii har lidt tættere lameller og danner frugtlegemer på nedfaldne nåle i nåleskove. Marasmius capillaris vokser enkeltvis på egeblade frem for i knipper på ved, har en glattere, jævnt afrundet blegt lysebrun hat med hvid midte og en tyndere stok under 0,3 mm i tykkelse. Hos Gymnopus androsaceus er lamellerne hæftet direkte til stokken uden krave. Tetrapyrgos nigripes har tilvoksede til svagt nedløbende lameller, en mørk stok pudret med bittesmå hvide hår og trekantede til stjerneformede sporer. Marasmius epiphyllus vokser på blade med en fladere mælkehvid hat og meget smalle, åreagtige lameller. Farvede arter med krave, såsom den orange Marasmius siccus, den lyserøde Marasmius pulcherripes og den rustfarvede Marasmius fulvoferrugineus, adskilles på hatfarven.",
+      "notes": "Frugtlegemerne er marcescente: de skrumper ind i tørt vejr og liver hurtigt op igen ved genopfugtning, idet de fortsætter med at afgive sporer i op til tre uger – langt længere end de fleste typiske bladhatte – hvor sporeafgivelsen udløses af regnvejr snarere end en døgnrytme. Frugtlegemerne kan bioakkumulere tungmetaller, især cadmium. Arten danner et særligt ekstracellulært aromatisk peroxygenase-enzym (MroAPO), som er interessant i biokatalyse- og biosensorforskning på grund af sin stabilitet over brede pH-intervaller og i organiske opløsningsmidler. Magnoliasangere er observeret i at fore deres reder med de trådformede stokke."
+    },
+    "de": {
+      "description": "Ein kleiner, zierlicher, saprotropher Blätterpilz, der gesellig oder büschelig auf verrottendem Laubholz in Wäldern, Gebüschen, Hecken und Parks wächst. Er ist in Europa, Nordamerika und Nordasien weit verbreitet und häufig, mit vereinzelten Nachweisen aus Südasien und Afrika, und lebt nach Trockenperioden bei Regen rasch wieder auf.",
+      "cap": "0,5–2 cm breit (gelegentlich nur 0,3 cm), dünn, häutig, trocken und glatt. Breit gewölbt bis halbkugelig oder abgeflacht-gewölbt, im Profil oft oben abgeflacht mit kantig wirkenden Seiten, bald mit einer nabelartigen zentralen Vertiefung, die manchmal einen winzigen zentralen Buckel trägt. Tief gefaltet und entlang der Lamellen radial gefurcht mit gekerbtem Rand. Junge, noch nicht aufgeschirmte Hüte sind gelblichbraun und hellen beim Aufschirmen zu weiß, blass cremefarben oder blass rosaweiß auf, mit einer etwas dunkleren graubraunen oder bräunlichen zentralen Vertiefung. KOH auf der Huthaut reagiert negativ. Die Hutdeckschicht (Pileipellis) ist hymeniform mit dünnwandigen Besenzellen, die kurze stumpfe Warzen tragen.",
+      "hymenium": "Die Lamellen stehen weit auseinander, typischerweise 16–22 ohne Zwischenlamellen, sind weiß bis blass cremefarben oder blass gelblich, gelegentlich rosaweiß überhaucht und im Alter ockerfarben werdend; anfangs schmal, verdicken sie sich nach unten auf 1–3 mm an der Schneide. Sie sind nie direkt am Stiel angewachsen, sondern laufen wie Radspeichen von einem kleinen röhrenförmigen Kragen (Kollarium) aus, der die Stielspitze umschließt, wobei der Kragen bei manchen Fruchtkörpern so eng am Stiel anliegen kann, dass er weniger auffällt. Die Basidien sind viersporig und keulig; Pleurozystiden fehlen; die Cheilozystiden sind keulig bis fast kugelig, inamyloid und am Scheitel zusammen mit Besenzellen durch kurze Warzen oder Fortsätze ornamentiert.",
+      "stipe": "1,5–8 cm lang, gerade oder sanft gebogen, hohl und hornartig zäh. Er ist drahtig und schlank, 0,5–2 mm dick, glatt, trocken und oft glänzend, an der Spitze direkt unter dem Hut weißlich bis nahezu durchscheinend und nach unten rasch über rotbraun zu schwarzbraun oder schwarz nachdunkelnd. Weder Ring noch Volva sind vorhanden; die Basis ist manchmal fein behaart und kann mit feinen dunkelbraunen oder schwarzen Rhizomorphen von 0,1–0,3 mm Dicke verbunden sein.",
+      "flesh": "Äußerst dünn, in der Hutmitte etwa 0,25–1,5 mm dick und zum Rand hin noch dünner, weiß bis blass gelblich, im Stiel zäh und biegsam sowie inamyloid. Der Geruch ist unauffällig; der Geschmack ist mild oder uncharakteristisch bis leicht bitter.",
+      "sporePrint": "Weiß bis blass gelblich. Die Sporen messen 6,5–10 × 3–5 µm (gelegentlich bis 12 × 5,5 µm), sind glatt, hyalin, ellipsoid, schwach spindelförmig oder kernförmig und inamyloid.",
+      "habitat": "Saprotroph auf totem, verrottendem Holz von Laubbäumen – besonders Buche –, einschließlich abgefallener Zweige, Ästchen, Äste, Wurzeln, moosbewachsener Stämme und Stümpfe in Wäldern, Hecken, Gebüschen und städtischen Parks, nur selten auf Nadelholz oder verdichteter Laubstreu. Fruktifiziert von Mai bis November (in Nordamerika vom Frühjahr bis in den Herbst), oft reichlich nach Regenfällen, auf frischen bis feuchten neutralen, basischen oder mäßig sauren Böden.",
+      "uses": "Ungenießbar und aufgrund der winzigen, dünnen und zähen Fruchtkörper ohne kulinarischen Wert, jedoch nicht als giftig bekannt. Historisch wurde die Art gelegentlich als kleine Garnitur für Soßen oder Wildgerichte verwendet.",
+      "confusion": "Marasmius bulliardii ist kleiner, stärker ockerbraun, hat weniger Lamellen und wächst auf abgefallenem Laub statt auf Holz. Marasmius wettsteinii hat etwas dichter stehende Lamellen und fruktifiziert auf abgefallenen Koniferennadeln in Nadelwäldern. Marasmius capillaris wächst einzeln auf Eichenblättern statt büschelig auf Holz, besitzt einen glatteren, gleichmäßig gerundeten blass hellbraunen Hut mit weißer Mitte und einen dünneren Stiel von unter 0,3 mm Dicke. Bei Gymnopus androsaceus sind die Lamellen direkt und ohne Kragen am Stiel angewachsen. Tetrapyrgos nigripes hat angewachsene bis leicht herablaufende Lamellen, einen dunklen, mit winzigen weißen Härchen bestäubten Stiel sowie dreieckige bis sternförmige Sporen. Marasmius epiphyllus wächst auf Blättern und hat einen flacheren milchweißen Hut sowie sehr schmale, aderartige Lamellen. Farbig behütete Kragen-Arten wie der orangefarbene Marasmius siccus, der rosafarbene Marasmius pulcherripes und der rostfarbene Marasmius fulvoferrugineus lassen sich anhand der Hutfarbe abgrenzen.",
+      "notes": "Die Fruchtkörper sind marzeszent: Sie schrumpfen bei trockenem Wetter ein und leben bei Wiederbefeuchtung rasch wieder auf, wobei sie bis zu drei Wochen lang weiter Sporen abgeben – deutlich länger als die meisten typischen Blätterpilze – und die Sporenabgabe durch Regen statt durch einen zirkadianen Rhythmus ausgelöst wird. Die Fruchtkörper können Schwermetalle, insbesondere Cadmium, bioakkumulieren. Die Art bildet eine besondere extrazelluläre aromatische Peroxygenase (MroAPO), die aufgrund ihrer Stabilität über weite pH-Bereiche und in organischen Lösungsmitteln für die Biokatalyse- und Biosensorforschung von Interesse ist. Es wurde beobachtet, dass Magnolienwaldsänger ihre Nester mit den drahtigen Stielen auskleiden.",
+      "wikipedia": "https://de.wikipedia.org/wiki/Halsband-Schwindling"
+    },
+    "es": {
+      "description": "Pequeño y delicado hongo con láminas saprótrofo que crece de forma gregaria o en grupos sobre madera de frondosas en descomposición en bosques, matorrales, setos y parques. Ampliamente distribuido y común en Europa, Norteamérica y el norte de Asia, con registros dispersos en el sur de Asia y África, revive rápidamente tras la lluvia después de períodos secos.",
+      "cap": "De 0,5–2 cm de diámetro (en ocasiones tan pequeño como 0,3 cm), fino, membranoso, seco y liso. Ampliamente convexo a hemisférico o convexo aplanado, con frecuencia de aspecto plano en la parte superior y con lados algo cuadrados de perfil, desarrollando pronto una depresión central umbilicada que a veces presenta una diminuta papila central. Profundamente plegado y surcado radialmente siguiendo la línea de las láminas, con el margen festoneado. Los sombreros jóvenes sin expandir son pardo amarillentos y se aclaran al abrirse hasta el blanco, crema pálido o blanco rosado pálido, con la depresión central ligeramente más oscura, pardo grisácea o pardusca. La reacción al KOH en la superficie del sombrero es negativa. La pileipelis es himeniforme, con células en cepillo de pared fina provistas de cortas verrugas obtusas.",
+      "hymenium": "Las láminas están muy espaciadas, normalmente 16–22 sin lamélulas, de color blanco a crema pálido o amarillento pálido, en ocasiones con matices blanco rosados y volviéndose ocres con la edad; al principio son estrechas y se ensanchan hacia abajo hasta 1–3 mm en la arista. Nunca se unen directamente al pie, sino que irradian como los radios de una rueda desde un pequeño collar tubular (colario) que rodea el ápice del pie, aunque en algunos ejemplares el collar puede quedar lo bastante pegado al pie como para resultar menos evidente. Los basidios son tetraspóricos y claviformes; no hay pleurocistidios; los queilocistidios son claviformes a subglobosos, inamiloides y ornamentados en el ápice con cortas verrugas o proyecciones junto a células en cepillo.",
+      "stipe": "De 1,5–8 cm de longitud, recto o suavemente curvado, hueco y de consistencia córnea. Es alámbrico y esbelto, de 0,5–2 mm de grosor, liso, seco y a menudo brillante, blanquecino a casi translúcido en el ápice justo bajo el sombrero y oscureciéndose rápidamente hacia la base desde el pardo rojizo hasta el pardo negruzco o negro. Carece de anillo y de volva; la base es a veces finamente pelosa y puede conectarse a finos rizomorfos pardo oscuros o negros de 0,1–0,3 mm de grosor.",
+      "flesh": "Extremadamente fina, de unos 0,25–1,5 mm de espesor en el centro del sombrero y más delgada hacia el margen, blanca a amarillento pálida, tenaz y flexible en el pie, e inamiloide. El olor no es distintivo; el sabor es suave o indistinto a ligeramente amargo.",
+      "sporePrint": "Blanca a amarillento pálida. Las esporas miden 6,5–10 × 3–5 µm (en ocasiones hasta 12 × 5,5 µm), son lisas, hialinas, elipsoides, subfusiformes o con forma de pepita, e inamiloides.",
+      "habitat": "Saprótrofo sobre madera muerta en descomposición de árboles frondosos —especialmente haya—, incluyendo ramitas caídas, palos, ramas, raíces, troncos musgosos y tocones en bosques, setos, matorrales y parques urbanos, y solo rara vez sobre madera de coníferas o hojarasca compactada. Fructifica de mayo a noviembre (de primavera a otoño en Norteamérica), a menudo abundantemente tras las lluvias, sobre suelos frescos a húmedos, neutros, básicos o moderadamente ácidos.",
+      "uses": "No comestible y sin valor culinario debido a sus cuerpos fructíferos diminutos, finos y tenaces, aunque no se conoce que sea tóxica. Históricamente se empleó en ocasiones como una modesta guarnición para salsas o carne de caza.",
+      "confusion": "Marasmius bulliardii es más pequeño, más pardo ocre, tiene menos láminas y crece sobre hojas caídas de frondosas en lugar de madera. Marasmius wettsteinii presenta láminas algo más apretadas y fructifica sobre acículas caídas en bosques de coníferas. Marasmius capillaris crece aislado sobre hojas de roble en vez de en grupos sobre madera, tiene un sombrero más liso, uniformemente redondeado, pardo claro pálido con el centro blanco, y un pie más fino de menos de 0,3 mm de grosor. Gymnopus androsaceus une sus láminas directamente al pie, sin colario. Tetrapyrgos nigripes tiene láminas adnatas a ligeramente decurrentes, un pie oscuro espolvoreado de diminutos pelos blancos y esporas triangulares a estrelladas. Marasmius epiphyllus crece sobre hojas con un sombrero blanco lechoso más aplanado y láminas muy estrechas, veniformes. Las especies coloreadas con colario, como el anaranjado Marasmius siccus, el rosado Marasmius pulcherripes y el herrumbroso Marasmius fulvoferrugineus, se separan por el color del sombrero.",
+      "notes": "Los cuerpos fructíferos son marcescentes: se arrugan en tiempo seco y reviven rápidamente al rehidratarse, continuando la descarga de esporas hasta durante tres semanas —mucho más tiempo que la mayoría de los hongos con láminas típicos—, con la liberación esporal desencadenada por la lluvia más que por un ritmo circadiano. Los cuerpos fructíferos pueden bioacumular metales pesados, especialmente cadmio. La especie produce una enzima peroxigenasa aromática extracelular característica (MroAPO) de interés en biocatálisis e investigación de biosensores por su estabilidad en amplios intervalos de pH y en disolventes orgánicos. Se ha observado a reinitas de magnolia revistiendo sus nidos con los pies alámbricos.",
+      "wikipedia": "https://es.wikipedia.org/wiki/Marasmius_rotula"
+    },
+    "et": {
+      "description": "Väike, õrn saprotroofne lehikseen, mis kasvab hulgi või kimpudena kõduneval lehtpuidul metsades, võsastikes, hekkides ja parkides. See on laialt levinud ja tavaline Euroopas, Põhja-Ameerikas ja Põhja-Aasias, hajusate leidudega Lõuna-Aasiast ja Aafrikast, ning elavneb pärast kuivaperioode vihma käes kiiresti.",
+      "cap": "0,5–2 cm lai (mõnikord vaid 0,3 cm), õhuke, kilejas, kuiv ja sile. Laiakumer kuni poolkerajas või lamendunult kumer, külgvaates sageli lameda tipu ja kergelt kandiliste külgedega, omandades peagi nabaja kesklohu, milles võib olla tilluke kesknäsa. Sügavalt kurruline ja piki eoslehti radiaalselt vaoline, täkilise servaga. Noored avanemata kübarad on kollakaspruunid ja helenevad avanedes valgeks, kahvatukreemikaks või kahvaturoosakasvalgeks, kergelt tumedama hallikaspruuni või pruunika kesklohuga. KOH kübarapinnal reaktsiooni ei anna. Kübaranahk (pileipellis) on hümeniformne, õhukeseseinaliste lühikeste tömpide näsadega harjasrakkudega.",
+      "hymenium": "Eoslehed on hõredad, tavaliselt 16–22 ilma vahelehekesteta, valged kuni kahvatukreemikad või kahvatukollakad, mõnikord roosakasvalge varjundiga ja vananedes ookrivärvi muutuvad; algul kitsad ja allapoole servani 1–3 mm paksuseks laienevad. Need ei kinnitu kunagi otse jalale, vaid kiirguvad rattakodaratena ümber jalatipu paiknevast väikesest torujast kraest (kollariumist), kuigi mõnel viljakehal võib krae paikneda jalale nii lähedal, et on vähem märgatav. Basiidiumid on neljaeosesed ja nuiakujulised; pleurotsüstiidid puuduvad; keilotsüstiidid on nuiakujulised kuni peaaegu kerajad, inamüloidsed ning tipust koos harjasrakkudega lühikeste näsade või jätketega kaetud.",
+      "stipe": "1,5–8 cm pikk, sirge või kergelt kaardus, õõnes ja sarvjalt sitke. See on traatjas ja sale, 0,5–2 mm jäme, sile, kuiv ja sageli läikiv, tipust otse kübara all valkjas kuni peaaegu läbipaistev ning tumeneb allapoole kiiresti punakaspruunist mustjaspruuniks või mustaks. Rõngas ja tupp puuduvad; alus on mõnikord peenelt karvane ning võib olla ühendatud peente tumepruunide või mustade 0,1–0,3 mm jämeduste risomorfidega.",
+      "flesh": "Äärmiselt õhuke, kübara keskosas umbes 0,25–1,5 mm paksune ja serva poole veelgi õhem, valge kuni kahvatukollakas, jalas sitke ja painduv ning inamüloidne. Lõhn ei ole eristuv; maitse on mahe või mittemidagiütlev kuni kergelt kibe.",
+      "sporePrint": "Valge kuni kahvatukollakas. Eosed on mõõtmetega 6,5–10 × 3–5 µm (mõnikord kuni 12 × 5,5 µm), siledad, hüaliinsed, ellipsoidjad, kergelt värtnajad või seemnekujulised ja inamüloidsed.",
+      "habitat": "Saprotroofne surnud, kõduneval lehtpuude – eriti pöögi – puidul, sealhulgas langenud okstel, raagudel, juurtel, sammaldunud tüvedel ja kändudel metsades, hekkides, võsastikes ja linnaparkides, vaid harva okaspuidul või kokkupressitud lehekõdul. Viljakehad ilmuvad maist novembrini (Põhja-Ameerikas kevadest sügiseni), sageli ohtralt pärast vihmasadusid, parasniiskel kuni niiskel neutraalsel, aluselisel või mõõdukalt happelisel pinnasel.",
+      "uses": "Mittesöödav ja ilma kulinaarse väärtuseta tillukeste, õhukeste ja sitkete viljakehade tõttu, kuid ei ole teadaolevalt mürgine. Ajalooliselt kasutati seda aeg-ajalt väikese kaunistusena kastmetes või ulukiroogades.",
+      "confusion": "Marasmius bulliardii on väiksem, ookripruunim, vähemate eoslehtedega ja kasvab puidu asemel langenud lehtpuulehtedel. Marasmius wettsteinii on veidi tihedamate eoslehtedega ja moodustab viljakehi okasmetsades langenud okastel. Marasmius capillaris kasvab üksikult tammelehtedel, mitte kimpudena puidul, tal on siledam, ühtlaselt ümar kahvatupruun valge keskosaga kübar ning peenem, alla 0,3 mm jämedune jalg. Liigil Gymnopus androsaceus kinnituvad eoslehed otse jalale ilma kraeta. Liigil Tetrapyrgos nigripes on külgekasvanud kuni kergelt laskuvad eoslehed, tillukeste valgete karvakestega kaetud tume jalg ning kolmnurksed kuni tähekujulised eosed. Marasmius epiphyllus kasvab lehtedel, tal on lamedam piimvalge kübar ja väga kitsad soonetaolised eoslehed. Värvilised kraega liigid, nagu oranž Marasmius siccus, roosa Marasmius pulcherripes ja roostepruun Marasmius fulvoferrugineus, eristuvad kübara värvuse järgi.",
+      "notes": "Viljakehad on kuivamiskindlad ja taaselustuvad: need tõmbuvad kuiva ilmaga kokku ning elavnevad niiskudes kiiresti, jätkates eoste levitamist kuni kolme nädala jooksul – tunduvalt kauem kui enamik tüüpilisi lehikseeni –, kusjuures eoste vabanemist käivitab ööpäevarütmi asemel vihm. Viljakehad võivad bioakumuleerida raskmetalle, eriti kaadmiumi. Liik toodab eripärast rakuvälist aromaatset peroksügenaasi ensüümi (MroAPO), mis pakub huvi biokatalüüsi ja biosensorite uurimisel tänu püsivusele laias pH-vahemikus ja orgaanilistes lahustites. On täheldatud, et magnoolia-säälikud vooderdavad oma pesi nende traatjate jalgadega.",
+      "wikipedia": "https://et.wikipedia.org/wiki/R%C3%B5ngasn%C3%B6%C3%B6bik"
+    },
+    "fa": {
+      "description": "قارچ تیغه‌دار ساپروتروف کوچک و ظریفی است که به‌صورت گروهی یا دسته‌ای روی چوب‌های پوسیدهٔ درختان پهن‌برگ خزان‌کننده در جنگل‌ها، بوته‌زارها، پرچین‌ها و پارک‌ها می‌روید. در سراسر اروپا، آمریکای شمالی و شمال آسیا گسترده و رایج است و گزارش‌های پراکنده‌ای از جنوب آسیا و آفریقا دارد؛ پس از دوره‌های خشکی، با بارش باران به‌سرعت زنده می‌شود.",
+      "cap": "عرض کلاهک ۰٫۵–۲ سانتی‌متر (گاهی به کوچکی ۰٫۳ سانتی‌متر)، نازک، غشایی، خشک و صاف است. شکل آن از محدب پهن تا نیم‌کروی یا محدب مسطح متغیر است و در نمای جانبی اغلب تخت‌سر با کناره‌های زاویه‌دار به نظر می‌رسد؛ به‌زودی فرورفتگی ناف‌مانندی در مرکز آن پدید می‌آید که گاهی برآمدگی مرکزی بسیار کوچکی دارد. در امتداد خطوط تیغه‌ها به‌طور عمیق چین‌خورده و به‌صورت شعاعی شیاردار است و لبه‌ای کنگره‌دار دارد. کلاهک‌های جوان و بازنشده زرد-قهوه‌ای هستند و با باز شدن به سفید، کرم کم‌رنگ یا سفید صورتی کم‌رنگ روشن می‌شوند، با فرورفتگی مرکزی کمی تیره‌تر به رنگ خاکستری-قهوه‌ای یا قهوه‌ای. واکنش KOH روی سطح کلاهک منفی است. پوستک کلاهک هیمنیوم‌مانند با یاخته‌های جارویی نازک‌دیواره است که زگیل‌های کوتاه و کند دارند.",
+      "hymenium": "تیغه‌ها با فاصلهٔ زیاد از هم قرار دارند، معمولاً ۱۶–۲۲ عدد بدون تیغک، سفید تا کرم کم‌رنگ یا زرد کم‌رنگ، گاهی با ته‌رنگ سفید صورتی که با افزایش سن اخرایی می‌شوند؛ در ابتدا باریک‌اند و به‌سمت پایین ضخیم‌تر شده در لبه به ۱–۳ میلی‌متر می‌رسند. هرگز مستقیماً به ساقه متصل نمی‌شوند؛ بلکه مانند پره‌های چرخ از یک یقهٔ لوله‌ای کوچک (کولاریوم) که نوک ساقه را احاطه کرده، به‌صورت شعاعی بیرون می‌آیند، هرچند در برخی نمونه‌ها این یقه ممکن است آن‌قدر به ساقه نزدیک باشد که کمتر آشکار به نظر برسد. بازیدی‌ها چهارهاگی و چماقی‌شکل‌اند؛ پلوروسیستیدها وجود ندارند؛ کایلوسیستیدها چماقی تا تقریباً کروی، غیرآمیلوئید و در نوک همراه با یاخته‌های جارویی با زگیل‌ها یا زائده‌های کوتاه آراسته‌اند.",
+      "stipe": "طول ساقه ۱٫۵–۸ سانتی‌متر، راست یا کمی خمیده، توخالی و از نظر استحکام شاخ‌مانند است. سیمی‌شکل و باریک به ضخامت ۰٫۵–۲ میلی‌متر، صاف، خشک و اغلب براق است؛ در نوک درست زیر کلاهک سفیدرنگ تا تقریباً نیمه‌شفاف است و به‌سرعت به‌سمت پایین از قهوه‌ای مایل به قرمز تا قهوه‌ای مایل به سیاه یا سیاه تیره می‌شود. فاقد حلقه و ولو است؛ پایه گاهی دارای کرک‌های بسیار ریز است و ممکن است به ریزومورف‌های ظریف قهوه‌ای تیره یا سیاه به ضخامت ۰٫۱–۰٫۳ میلی‌متر متصل شود.",
+      "flesh": "گوشت بسیار نازک است، حدود ۰٫۲۵–۱٫۵ میلی‌متر در مرکز کلاهک و به‌سمت لبه نازک‌تر می‌شود، سفید تا زرد کم‌رنگ، در ساقه سفت و انعطاف‌پذیر، و غیرآمیلوئید است. بو مشخص نیست؛ مزه ملایم یا نامشخص تا کمی تلخ است.",
+      "sporePrint": "سفید تا زرد کم‌رنگ. اندازهٔ هاگ‌ها ۶٫۵–۱۰ × ۳–۵ میکرومتر (گاهی تا ۱۲ × ۵٫۵ میکرومتر)، صاف، بی‌رنگ و شفاف، بیضوی، نیمه‌دوکی یا هسته‌مانند و غیرآمیلوئید است.",
+      "habitat": "ساپروتروف روی چوب‌های مرده و پوسیدهٔ درختان پهن‌برگ خزان‌کننده — به‌ویژه راش — شامل شاخک‌ها، ترکه‌ها، شاخه‌های افتاده، ریشه‌ها، تنه‌های خزه‌دار و کنده‌ها در جنگل‌ها، پرچین‌ها، بوته‌زارها و پارک‌های شهری، و تنها به‌ندرت روی چوب مخروطیان یا بستر برگ‌های فشرده می‌روید. از مه تا نوامبر (بهار تا پاییز در آمریکای شمالی)، اغلب به‌فراوانی پس از بارندگی، روی خاک‌های تازه تا مرطوب خنثی، قلیایی یا کمی اسیدی اندام بارده تولید می‌کند.",
+      "uses": "غیرخوراکی و بدون ارزش آشپزی به دلیل اندام‌های باردهٔ بسیار کوچک، نازک و سفت آن، هرچند سمی بودن آن شناخته نشده است. در گذشته گاهی به‌عنوان چاشنی یا تزئین جزئی برای سس‌ها یا گوشت شکار به کار می‌رفت.",
+      "confusion": "گونهٔ Marasmius bulliardii کوچک‌تر و بیشتر اخرایی-قهوه‌ای است، تیغه‌های کمتری دارد و به جای چوب روی برگ‌های افتادهٔ درختان پهن‌برگ می‌روید. گونهٔ Marasmius wettsteinii تیغه‌های کمی نزدیک‌تر دارد و روی سوزن‌های افتادهٔ مخروطیان در جنگل‌های سوزنی‌برگ اندام بارده می‌دهد. گونهٔ Marasmius capillaris به‌جای دسته‌ای روی چوب، به‌صورت منفرد روی برگ‌های بلوط می‌روید، کلاهکی صاف‌تر و یکنواخت‌تر به رنگ قهوه‌ای روشن با مرکز سفید و ساقه‌ای باریک‌تر با ضخامت کمتر از ۰٫۳ میلی‌متر دارد. گونهٔ Gymnopus androsaceus تیغه‌های خود را مستقیماً و بدون یقه به ساقه متصل می‌کند. گونهٔ Tetrapyrgos nigripes دارای تیغه‌های متصل تا کمی دکورنت، ساقه‌ای تیره پوشیده از کرک‌های سفید ریز و هاگ‌های مثلثی تا ستاره‌ای‌شکل است. گونهٔ Marasmius epiphyllus روی برگ‌ها با کلاهکی مسطح‌تر به رنگ سفید شیری و تیغه‌های بسیار باریک و رگ‌مانند می‌روید. گونه‌های یقه‌دار رنگی مانند Marasmius siccus نارنجی، Marasmius pulcherripes صورتی و Marasmius fulvoferrugineus زنگاری با رنگ کلاهک از آن جدا می‌شوند.",
+      "notes": "اندام‌های بارده خاصیت احیاپذیری پس از خشکی دارند: در هوای خشک چروکیده می‌شوند و با جذب دوبارهٔ آب به‌سرعت زنده می‌شوند و تا سه هفته به رهاسازی هاگ ادامه می‌دهند — بسیار طولانی‌تر از بیشتر قارچ‌های تیغه‌دار معمولی — و رهاسازی هاگ به جای چرخهٔ شبانه‌روزی با بارش باران تحریک می‌شود. اندام‌های بارده می‌توانند فلزات سنگین، به‌ویژه کادمیوم، را در خود انباشت زیستی کنند. این گونه آنزیم پروکسیژناز آروماتیک برون‌یاخته‌ای ویژه‌ای (MroAPO) تولید می‌کند که به دلیل پایداری در دامنه‌های گستردهٔ pH و حلال‌های آلی در پژوهش‌های زیست‌کاتالیز و زیست‌حسگرها مورد توجه است. مشاهده شده است که سسک‌های مگنولیا لانهٔ خود را با ساقه‌های سیمی‌شکل این قارچ آستر می‌کنند."
+    },
+    "fi": {
+      "description": "Pieni, hento lahottajahelttasieni, joka kasvaa ryhminä tai tuppaina lahoavalla lehtipuulla metsissä, pensaikoissa, pensasaidoissa ja puistoissa. Se on laajalle levinnyt ja yleinen Euroopassa, Pohjois-Amerikassa ja Pohjois-Aasiassa, ja siitä on hajanaisia havaintoja Etelä-Aasiasta ja Afrikasta; laji virkoaa nopeasti sateen jälkeen kuivien kausien päätyttyä.",
+      "cap": "0,5–2 cm leveä (joskus vain 0,3 cm), ohut, kalvomainen, kuiva ja sileä. Leveän kupera, puolipallomainen tai laakean kupera, sivusta katsottuna usein tasalakinen ja kulmikkailta vaikuttavin reunoin; kehittää pian napamaisen keskikuopan, jossa on joskus pieni keskinipukka. Syvään poimuinen ja helttojen kohdalta säteittäisesti uurtunut, reuna nyhäinen. Nuoret avautumattomat lakit ovat kellanruskeita ja vaalenevat avautuessaan valkoisiksi, vaalean kermanvärisiksi tai vaalean punertavanvalkoisiksi, keskikuopan jäädessä hieman tummemman harmaanruskeaksi tai ruskehtavaksi. KOH ei aiheuta värireaktiota lakin pinnalla. Lakin pintakelmu (pileipellis) on hymeniforminen ja koostuu ohutseinäisistä harjasoluista, joissa on lyhyitä tylppiä nystyjä.",
+      "hymenium": "Heltat ovat harvassa, tyypillisesti 16–22 ilman välilamelleja, valkoisia tai vaalean kermanvärisiä tai vaaleankellertäviä, joskus punertavanvalkoiseen vivahtavia ja vanhemmiten okranvärisiksi muuttuvia; aluksi kapeita ja alaspäin 1–3 mm:n paksuisiksi leveneviä terää kohti. Ne eivät koskaan kiinnity suoraan jalkaan, vaan säteilevät pyörän puolien tavoin jalan yläosaa ympäröivästä pienestä putkimaisesta kauluksesta (collarium), joskin kaulus voi joillakin itiöemillä olla niin lähellä jalkaa, että se erottuu heikommin. Itiökannat (basidit) ovat nelitiöisiä ja nuijamaisia; pleurokystidejä ei ole; keilokystidit ovat nuijamaisia tai lähes pallomaisia, inamyloideja ja kärjestään lyhyiden nystyjen tai ulokkeiden kirjomia harjasolujen ohella.",
+      "stipe": "1,5–8 cm pitkä, suora tai loivasti kaareva, ontto ja sarveismaisen sitkeä. Se on jouhimainen ja hoikka, 0,5–2 mm paksu, sileä, kuiva ja usein kiiltävä, yläosastaan aivan lakin alta valkeahko tai lähes läpikuultava ja tummenee nopeasti alaspäin punaruskean kautta mustanruskeaksi tai mustaksi. Rengasta tai tuppea ei ole; tyvi on joskus hienokarvainen ja voi liittyä ohuisiin tummanruskeisiin tai mustiin 0,1–0,3 mm paksuihin ritsomorfeihin.",
+      "flesh": "Äärimmäisen ohutta, lakin keskellä noin 0,25–1,5 mm paksua ja reunaa kohti vielä ohuempaa, valkoista tai vaaleankellertävää, jalassa sitkeää ja taipuisaa sekä inamyloidia. Haju ei ole erottuva; maku on mieto tai mitäänsanomaton tai lievästi karvas.",
+      "sporePrint": "Valkoinen tai vaaleankellertävä. Itiöt ovat kooltaan 6,5–10 × 3–5 µm (joskus jopa 12 × 5,5 µm), sileitä, värittömiä, soikeita, hieman sukkulamaisia tai siemenmäisiä ja inamyloideja.",
+      "habitat": "Lahottaja lehtipuiden – erityisesti pyökin – kuolleella, lahoavalla puuaineksella, kuten pudonneilla risuilla, oksilla, juurilla, sammaloituneilla maapuilla ja kannoilla metsissä, pensasaidoissa, pensaikoissa ja kaupunkipuistoissa, vain harvoin havupuulla tai tiivistyneellä lehtikarikkeella. Itiöemiä esiintyy toukokuusta marraskuuhun (Pohjois-Amerikassa keväästä syksyyn), usein runsaasti sateiden jälkeen, tuoreilla tai kosteilla neutraaleilla, emäksisillä tai lievästi happamilla mailla.",
+      "uses": "Syötäväksi kelpaamaton ja ilman ruokasieniarvoa pienten, ohuiden ja sitkeiden itiöemiensä vuoksi, mutta ei tiedetä myrkylliseksi. Historiallisesti sitä käytettiin toisinaan pienenä koristeena kastikkeissa tai riistaruoissa.",
+      "confusion": "Marasmius bulliardii on pienempi, okranruskeampi, harvahelttaisempi ja kasvaa pudonneilla lehtipuun lehdillä puun sijaan. Marasmius wettsteinii on hieman tiheähelttaisempi ja kasvaa pudonneilla havunneulasilla havumetsissä. Marasmius capillaris kasvaa yksittäin tammenlehdillä eikä tuppaina puulla, sillä on sileämpi, tasaisesti pyöristynyt vaaleanruskea lakki valkoisella keskustalla sekä alle 0,3 mm paksu jalka. Lajilla Gymnopus androsaceus heltat kiinnittyvät suoraan jalkaan ilman kaulusta. Lajilla Tetrapyrgos nigripes on tasatyviset tai hieman johteiset heltat, pienten valkoisten karvojen härmäämä tumma jalka sekä kolmiomaiset tai tähtimäiset itiöt. Marasmius epiphyllus kasvaa lehdillä, ja sillä on laakeampi maidonvalkoinen lakki sekä hyvin kapeat, suonimaiset heltat. Värilliset kaulukselliset lajit, kuten oranssi Marasmius siccus, vaaleanpunainen Marasmius pulcherripes ja ruosteenruskea Marasmius fulvoferrugineus, erottuvat lakin värin perusteella.",
+      "notes": "Itiöemät ovat kuivuutta kestäviä ja virkoavia: ne kutistuvat kuivalla säällä ja elpyvät nopeasti kostuessaan jatkaen itiöiden vapauttamista jopa kolmen viikon ajan – huomattavasti pidempään kuin useimmat tyypilliset helttasienet – ja itiöiden vapautumisen laukaisee sade vuorokausirytmin sijaan. Itiöemät voivat kerätä itseensä raskasmetalleja, erityisesti kadmiumia. Laji tuottaa erityistä solunulkoista aromaattista peroksygenaasientsyymiä (MroAPO), joka kiinnostaa biokatalyysi- ja biosensoritutkimuksessa laajan pH-alueen ja orgaanisten liuottimien sietokykynsä vuoksi. Magnoliakerttulien on havaittu vuoraavan pesiään jouhimaisilla jaloilla.",
+      "wikipedia": "https://fi.wikipedia.org/wiki/Oksaratasnahikas"
+    },
+    "fr": {
+      "description": "Petit champignon à lames délicat et saprotrophe, poussant de façon grégaire ou en troupes sur le bois de feuillus en décomposition dans les bois, les fourrés, les haies et les parcs. Largement répandu et commun en Europe, en Amérique du Nord et dans le nord de l’Asie, avec des mentions éparses en Asie du Sud et en Afrique, il revit rapidement après la pluie suivant les périodes sèches.",
+      "cap": "De 0,5–2 cm de diamètre (parfois aussi petit que 0,3 cm), mince, membraneux, sec et lisse. Largement convexe à hémisphérique ou convexe aplati, paraissant souvent plat au sommet avec des côtés un peu carrés de profil, il développe rapidement une dépression centrale ombiliquée portant parfois un minuscule mamelon central. Profondément plissé et sillonné radialement dans le prolongement des lames, avec une marge festonnée. Les jeunes chapeaux non étalés sont brun jaunâtre, s’éclaircissant à l’étalement vers le blanc, le crème pâle ou le blanc rosé pâle, avec une dépression centrale légèrement plus foncée, brun grisâtre ou brunâtre. La réaction au KOH sur la surface du chapeau est négative. Le revêtement piléique est hyméniforme, constitué de cellules en brosse à paroi mince portant de courtes verrues obtuses.",
+      "hymenium": "Les lames sont très espacées, typiquement 16–22 sans lamellules, blanches à crème pâle ou jaunâtre pâle, parfois teintées de blanc rosé et devenant ocre avec l’âge, d’abord étroites puis s’épaississant vers le bas jusqu’à 1–3 mm à l’arête. Elles ne s’insèrent jamais directement sur le pied ; elles rayonnent au contraire comme les rayons d’une roue à partir d’un petit collier tubulaire (collarium) entourant le sommet du pied, bien que ce collier puisse parfois être assez proche du pied pour paraître moins évident chez certains spécimens. Les basides sont tétrasporiques et clavées ; les pleurocystides sont absentes ; les cheilocystides sont clavées à subglobuleuses, inamyloïdes et ornées au sommet de courtes verrues ou protubérances, accompagnées de cellules en brosse.",
+      "stipe": "Long de 1,5–8 cm, droit ou légèrement courbé, creux et d’une ténacité cornée. Il est filiforme et grêle, épais de 0,5–2 mm, lisse, sec et souvent brillant, blanchâtre à presque translucide au sommet juste sous le chapeau et fonçant rapidement vers le bas du brun rougeâtre au brun noirâtre ou noir. Il n’y a ni anneau ni volve ; la base est parfois finement poilue et peut se raccorder à de fins rhizomorphes brun foncé ou noirs de 0,1–0,3 mm d’épaisseur.",
+      "flesh": "Extrêmement mince, épaisse d’environ 0,25–1,5 mm au centre du chapeau et plus fine encore vers la marge, blanche à jaunâtre pâle, tenace et souple dans le pied, et inamyloïde. L’odeur est peu marquée ; la saveur est douce ou indistincte à légèrement amère.",
+      "sporePrint": "Blanche à jaunâtre pâle. Les spores mesurent 6,5–10 × 3–5 µm (parfois jusqu’à 12 × 5,5 µm), sont lisses, hyalines, ellipsoïdes, subfusiformes ou en forme de pépin, et inamyloïdes.",
+      "habitat": "Saprotrophe sur le bois mort en décomposition des feuillus — en particulier le hêtre —, notamment sur les brindilles, bâtons, branches, racines, troncs moussus et souches dans les forêts, haies, fourrés et parcs urbains, et seulement rarement sur le bois de conifères ou la litière de feuilles compactée. Fructifie de mai à novembre (du printemps à l’automne en Amérique du Nord), souvent en abondance après la pluie, sur des sols frais à humides, neutres, basiques ou modérément acides.",
+      "uses": "Non comestible et sans intérêt culinaire en raison de ses carpophores minuscules, minces et tenaces, bien qu’il ne soit pas réputé toxique. Historiquement, il a parfois été utilisé comme modeste garniture pour les sauces ou le gibier.",
+      "confusion": "Marasmius bulliardii est plus petit, plus brun ocre, possède moins de lames et pousse sur les feuilles mortes de feuillus plutôt que sur le bois. Marasmius wettsteinii a des lames légèrement plus serrées et fructifie sur les aiguilles tombées en forêt de conifères. Marasmius capillaris pousse isolément sur les feuilles de chêne plutôt qu’en troupes sur le bois, présente un chapeau plus lisse, régulièrement arrondi, beige pâle à centre blanc, et un pied plus fin de moins de 0,3 mm d’épaisseur. Gymnopus androsaceus possède des lames directement adnées au pied, sans collarium. Tetrapyrgos nigripes a des lames adnées à légèrement décurrentes, un pied sombre poudré de minuscules poils blancs et des spores triangulaires à étoilées. Marasmius epiphyllus pousse sur les feuilles, avec un chapeau blanc de lait plus aplati et des lames très étroites, veiniformes. Les espèces colorées à collarium, telles que l’orange Marasmius siccus, le rose Marasmius pulcherripes et le rouille Marasmius fulvoferrugineus, se distinguent par la couleur du chapeau.",
+      "notes": "Les carpophores sont marcescents : ils se recroquevillent par temps sec et revivent rapidement à la réhydratation, continuant à libérer des spores jusqu’à trois semaines — bien plus longtemps que la plupart des champignons à lames —, l’émission sporale étant déclenchée par la pluie plutôt que par un rythme circadien. Les carpophores peuvent bioaccumuler des métaux lourds, notamment le cadmium. L’espèce produit une peroxygénase aromatique extracellulaire particulière (MroAPO), étudiée en biocatalyse et pour les biocapteurs en raison de sa stabilité sur de larges plages de pH et en présence de solvants organiques. Des parulines à tête cendrée ont été observées tapissant leur nid avec les pieds filiformes.",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Marasme_petite_roue"
+    },
+    "he": {
+      "description": "פטריית דפים סאפרוטרופית קטנה ועדינה הגדלה בקבוצות או בצברים על עץ מתפרק של עצים נשירים ביערות, בשיחיות, במשוכות ובפארקים. נפוצה ושכיחה ברחבי אירופה, אמריקה הצפונית וצפון אסיה, עם תיעודים פזורים מדרום אסיה ומאפריקה, ומתאוששת במהירות לאחר גשם בעקבות תקופות יובש.",
+      "cap": "רוחב הכובע 0.5–2 ס\"מ (לעתים קטן עד 0.3 ס\"מ), דק, קרומי, יבש וחלק. קמור רחב עד חצי-כדורי או קמור-שטוח, ולעתים קרובות נראה שטוח-כיפה עם דפנות מרובעות במבט מהצד, ומפתח במהרה שקע מרכזי דמוי טבור שנושא לעתים פטמה מרכזית זעירה. מקופל עמוקות וחרוץ באופן רדיאלי לאורך קווי הדפים עם שוליים מסולסלים. כובעים צעירים שטרם נפרשו הם חומים-צהבהבים, ומתבהרים עם ההתרחבות ללבן, שמנת חיוור או לבן-ורדרד חיוור, עם שקע מרכזי כהה מעט יותר בגוון חום-אפרפר או חום. תגובת KOH על פני הכובע שלילית. עור הכובע (pileipellis) הוא הימניפורמי עם תאי מטאטא דקי-דופן הנושאים יבלות קצרות וקהות.",
+      "hymenium": "הדפים מרווחים מאוד, לרוב 16–22 ללא דפי משנה, לבנים עד שמנת חיוור או צהבהבים חיוורים, לעתים בגוון לבן-ורדרד והופכים לאוכרה עם הגיל, צרים בתחילה ומתעבים כלפי מטה עד 1–3 מ\"מ בשוליים. הם אינם מתחברים לעולם ישירות לרגל; במקום זאת הם מקרינים כחישורי גלגל מתוך צווארון צינורי קטן (קולריום) המקיף את קצה הרגל, אם כי הצווארון עלול לשבת קרוב מספיק לרגל עד שיהיה פחות בולט בפרטים מסוימים. הבסידיות בעלות ארבעה נבגים ובצורת אלה; פלאורוציסטידיות נעדרות; כילוציסטידיות דמויות אלה עד תת-כדוריות, אינמילואידיות ומעוטרות בקודקודן ביבלות או בזיזים קצרים לצד תאי מטאטא.",
+      "stipe": "אורך הרגל 1.5–8 ס\"מ, ישרה או כפופה קלות, חלולה ונוקשה דמוית קרן. היא דקה וחוטית, בעובי 0.5–2 מ\"מ, חלקה, יבשה ולעתים קרובות מבריקה, לבנבנה עד כמעט שקופה בקצה ממש מתחת לכובע ומתכהה במהירות כלפי מטה דרך חום-אדמדם ועד חום-שחרחר או שחור. אין טבעת ואין נרתיק; הבסיס שעיר קלות לעתים ועשוי להתחבר לריזומורפים דקים בצבע חום כהה או שחור בעובי 0.1–0.3 מ\"מ.",
+      "flesh": "הבשר דק ביותר, בעובי של כ-0.25–1.5 מ\"מ במרכז הכובע ודק יותר כלפי השוליים, לבן עד צהבהב חיוור, נוקשה וגמיש ברגל, ואינמילואידי. הריח אינו ייחודי; הטעם עדין או לא מובחן עד מריר קלות.",
+      "sporePrint": "לבן עד צהבהב חיוור. מידות הנבגים 6.5–10 × 3–5 מיקרומטר (לעתים עד 12 × 5.5 מיקרומטר), חלקים, שקופים, אליפסואידיים, תת-כישוריים או דמויי חרצן, ואינמילואידיים.",
+      "habitat": "סאפרוטרופית על עץ מת ומתפרק של עצים נשירים רחבי עלים — בעיקר אשור — כולל זרדים שנשרו, מקלות, ענפים, שורשים, גזעים מכוסי טחב וגדמים ביערות, במשוכות, בשיחיות ובפארקים עירוניים, ורק לעתים נדירות על עץ מחטניים או על מצע עלים דחוס. מניבה ממאי עד נובמבר (מהאביב עד הסתיו באמריקה הצפונית), לעתים קרובות בשפע לאחר גשם, על קרקעות טריות עד לחות, ניטרליות, בסיסיות או חומציות במידה מתונה.",
+      "uses": "לא למאכל וחסרת ערך קולינרי בשל גופי הפרי הזעירים, הדקים והקשים שלה, אף שאינה ידועה כרעילה. בעבר שימשה לעתים כעיטור שולי לרטבים או לבשר ציד.",
+      "confusion": "Marasmius bulliardii קטנה יותר, חומה-אוכרה יותר, בעלת פחות דפים וגדלה על עלים שנשרו של עצים נשירים ולא על עץ. ל-Marasmius wettsteinii דפים צפופים מעט יותר והיא מניבה על מחטי מחטניים שנשרו ביערות מחטניים. Marasmius capillaris גדלה ביחידות על עלי אלון ולא בצברים על עץ, בעלת כובע חלק ומעוגל יותר בגוון חום-בהיר חיוור עם מרכז לבן, ורגל דקה יותר שעובייה פחות מ-0.3 מ\"מ. Gymnopus androsaceus מחברת את דפיה ישירות לרגל ללא צווארון. ל-Tetrapyrgos nigripes דפים מחוברים עד יורדים קלות, רגל כהה מאובקת בשערות לבנות זעירות ונבגים משולשים עד דמויי כוכב. Marasmius epiphyllus גדלה על עלים עם כובע שטוח יותר בצבע לבן חלבי ודפים צרים מאוד דמויי עורקים. מינים בעלי צווארון וצבעוניים כמו Marasmius siccus הכתום, Marasmius pulcherripes הוורוד ו-Marasmius fulvoferrugineus בצבע חלודה נבדלים בצבע הכובע.",
+      "notes": "גופי הפרי עמידים להתייבשות ומתאוששים (מרסצנטיים): הם מצטמקים במזג אוויר יבש ומתאוששים במהירות עם הרטבה מחדש, וממשיכים לשחרר נבגים עד שלושה שבועות — הרבה יותר מרוב פטריות הדפים הטיפוסיות — כאשר שחרור הנבגים מופעל על ידי גשם ולא על ידי מקצב יממתי. גופי הפרי מסוגלים לצבור מתכות כבדות באופן ביולוגי, ובפרט קדמיום. המין מייצר אנזים חוץ-תאי ייחודי מסוג פראוקסיגנאז ארומטי (MroAPO) המעורר עניין במחקרי ביוקטליזה וחיישנים ביולוגיים בזכות יציבותו בטווחי pH רחבים ובממסים אורגניים. נצפו סבכיי מגנוליה המרפדים את קיניהם ברגליים החוטיות של הפטרייה."
+    },
+    "hi": {
+      "description": "एक छोटा, नाजुक मृतोपजीवी छत्रक जो जंगलों, झाड़ियों, बाड़ों और पार्कों में सड़ती हुई पर्णपाती लकड़ी पर समूहों या गुच्छों में उगता है। यह यूरोप, उत्तरी अमेरिका और उत्तरी एशिया में व्यापक रूप से फैला हुआ और आम है, तथा दक्षिण एशिया और अफ्रीका से इसके छिटपुट अभिलेख मिलते हैं; सूखे के दौर के बाद बारिश होने पर यह तेजी से फिर से ताजा हो जाता है।",
+      "cap": "टोपी 0.5–2 सेमी चौड़ी (कभी-कभी 0.3 सेमी जितनी छोटी), पतली, झिल्लीदार, सूखी और चिकनी होती है। यह चौड़े उत्तल से अर्धगोलाकार या चपटे-उत्तल आकार की होती है, जो पार्श्व से देखने पर अक्सर चपटे शीर्ष और चौकोर किनारों जैसी दिखती है, और जल्द ही इसके केंद्र में नाभि जैसा गड्ढा बन जाता है जिसमें कभी-कभी एक नन्हा केंद्रीय उभार होता है। गिल्स की रेखाओं के साथ गहराई से सिलवटदार और अरीय रूप से खांचेदार होती है, और इसका किनारा लहरदार होता है। युवा और बिना फैली टोपियाँ पीले-भूरे रंग की होती हैं, जो फैलने पर सफेद, हल्के क्रीम या हल्के गुलाबी-सफेद रंग की हो जाती हैं, और इनका केंद्रीय गड्ढा थोड़ा गहरा भूरा-धूसर या भूरा होता है। टोपी की सतह पर KOH की प्रतिक्रिया नकारात्मक होती है। टोपी की ऊपरी परत (पाइलीपेलिस) हाइमेनीफॉर्म होती है, जिसमें पतली भित्ति वाली झाड़ूनुमा कोशिकाएं (ब्रूम सेल्स) होती हैं जिन पर छोटे कुंद मस्से होते हैं।",
+      "hymenium": "गिल्स बहुत दूर-दूर स्थित होते हैं, आमतौर पर बिना छोटे अतिरिक्त गिल्स (लैमेलुली) के 16–22 की संख्या में, सफेद से हल्के क्रीम या हल्के पीले रंग के, कभी-कभी गुलाबी-सफेद आभा वाले और उम्र बढ़ने पर गेरुए हो जाते हैं; शुरू में संकरे होते हैं और नीचे की ओर मोटे होकर किनारे पर 1–3 मिमी तक हो जाते हैं। ये कभी भी सीधे डंठल से नहीं जुड़ते; इसके बजाय वे डंठल के शीर्ष को घेरने वाले एक छोटे नलिकाकार कॉलर (कोलैरियम) से पहिये की तीलियों की तरह बाहर निकलते हैं, हालांकि कुछ नमूनों में यह कॉलर डंठल के इतना करीब हो सकता है कि कम स्पष्ट दिखाई दे। बेसिडिया चार-बीजाणु वाले और गदा के आकार के होते हैं; प्ल्यूरोसिस्टिडिया अनुपस्थित होते हैं; कीलोसिस्टिडिया गदाकार से उप-गोलाकार, गैर-एमाइलॉइड होते हैं और झाड़ूनुमा कोशिकाओं के साथ शीर्ष पर छोटे मस्सों या उभारों से सजे होते हैं।",
+      "stipe": "डंठल 1.5–8 सेमी लंबा, सीधा या हल्का मुड़ा हुआ, खोखला और सींग जैसी मजबूती वाला होता है। यह तार जैसा और पतला, 0.5–2 मिमी मोटा, चिकना, सूखा और अक्सर चमकदार होता है; टोपी के ठीक नीचे शीर्ष पर सफेद से लगभग पारभासी होता है और नीचे की ओर लाल-भूरे से होते हुए तेजी से काले-भूरे या काले रंग का हो जाता है। इसमें कोई वलय (रिंग) या वोल्व़ा नहीं होता; आधार कभी-कभी सूक्ष्म रोओं वाला होता है और 0.1–0.3 मिमी मोटे बारीक गहरे भूरे या काले राइजोमॉर्फ से जुड़ा हो सकता है।",
+      "flesh": "गूदा अत्यंत पतला होता है, टोपी के केंद्र में लगभग 0.25–1.5 मिमी मोटा और किनारे की ओर और भी पतला, सफेद से हल्का पीला, डंठल में सख्त और लचीला, तथा गैर-एमाइलॉइड। गंध विशिष्ट नहीं होती; स्वाद हल्का या अस्पष्ट से लेकर थोड़ा कड़वा होता है।",
+      "sporePrint": "सफेद से हल्का पीला। बीजाणुओं का माप 6.5–10 × 3–5 µm (कभी-कभी 12 × 5.5 µm तक) होता है; ये चिकने, पारदर्शी, दीर्घवृत्ताकार, उप-तर्कुरूपी या बीज के आकार के और गैर-एमाइलॉइड होते हैं।",
+      "habitat": "पर्णपाती चौड़ी पत्ती वाले पेड़ों — विशेष रूप से बीच — की मृत, सड़ती हुई लकड़ी पर मृतोपजीवी, जिसमें जंगलों, बाड़ों, झाड़ियों और शहरी पार्कों में गिरी हुई टहनियाँ, डंडियाँ, शाखाएँ, जड़ें, काई से ढके लट्ठे और ठूंठ शामिल हैं; यह शायद ही कभी शंकुधारी लकड़ी या दबी हुई पत्तियों के ढेर पर उगता है। मई से नवंबर तक (उत्तरी अमेरिका में वसंत से शरद ऋतु तक), अक्सर बारिश के बाद प्रचुर मात्रा में, ताजी से नम उदासीन, क्षारीय या मध्यम अम्लीय मिट्टी पर फलन करता है।",
+      "uses": "अपने अत्यंत छोटे, पतले और सख्त फलनकाय के कारण यह अखाद्य है और इसका कोई पाक महत्व नहीं है, हालांकि इसे विषाक्त नहीं माना जाता। ऐतिहासिक रूप से इसका उपयोग कभी-कभी ग्रेवी या शिकार के मांस की हल्की सजावट के लिए किया जाता था।",
+      "confusion": "Marasmius bulliardii आकार में छोटा, अधिक गेरुआ-भूरा, कम गिल्स वाला होता है और लकड़ी के बजाय गिरी हुई पर्णपाती पत्तियों पर उगता है। Marasmius wettsteinii के गिल्स थोड़े अधिक पास-पास होते हैं और यह शंकुधारी जंगलों में गिरी हुई शंकुधारी सुइयों पर उगता है। Marasmius capillaris लकड़ी पर गुच्छों के बजाय ओक की पत्तियों पर अकेले उगता है, इसकी टोपी अधिक चिकनी, समान रूप से गोल, हल्के भूरे रंग की और सफेद केंद्र वाली होती है, तथा इसका डंठल 0.3 मिमी से कम मोटा होता है। Gymnopus androsaceus के गिल्स बिना कॉलर के सीधे डंठल से जुड़े होते हैं। Tetrapyrgos nigripes में जुड़े हुए से हल्के नीचे की ओर फैले गिल्स, नन्हे सफेद बालों से ढका गहरा डंठल और त्रिकोणीय से तारे के आकार के बीजाणु होते हैं। Marasmius epiphyllus पत्तियों पर अधिक चपटी दूधिया-सफेद टोपी और बहुत संकरे, शिरा जैसे गिल्स के साथ उगता है। रंगीन कॉलर वाली प्रजातियाँ जैसे नारंगी Marasmius siccus, गुलाबी Marasmius pulcherripes और जंग के रंग का Marasmius fulvoferrugineus अपनी टोपी के रंग से अलग पहचानी जाती हैं।",
+      "notes": "इसके फलनकाय पुनर्जीवित होने वाले (मार्सेसेंट) होते हैं: सूखे मौसम में ये सिकुड़ जाते हैं और नमी मिलने पर तेजी से फिर से ताजा हो जाते हैं, तथा तीन सप्ताह तक बीजाणु छोड़ना जारी रखते हैं — जो अधिकांश सामान्य छत्रकों की तुलना में कहीं अधिक लंबा समय है — और बीजाणुओं का निकलना दैनिक चक्र के बजाय वर्षा से प्रेरित होता है। फलनकाय भारी धातुओं, विशेष रूप से कैडमियम, का जैव-संचयन कर सकते हैं। यह प्रजाति एक विशिष्ट बाह्यकोशिकीय एरोमैटिक पेरॉक्सीजिनेज एंजाइम (MroAPO) का उत्पादन करती है, जो विस्तृत pH सीमा और कार्बनिक विलायकों में अपनी स्थिरता के कारण जैव-उत्प्रेरण और बायोसेंसर अनुसंधान में रुचि का विषय है। मैगनोलिया वार्बलर पक्षियों को अपने घोंसलों के भीतर इन तार जैसे डंठलों की परत बिछाते हुए देखा गया है।"
+    },
+    "hr": {
+      "description": "Sitna, nježna saprotrofna listićarka koja raste skupno ili u busenima na trulom drvu bjelogoričnog drveća u šumama, šikarama, živicama i parkovima. Široko je rasprostranjena i česta diljem Europe, Sjeverne Amerike i sjeverne Azije, uz sporadične nalaze iz južne Azije i Afrike; nakon sušnih razdoblja brzo oživljava poslije kiše.",
+      "cap": "Širok 0,5–2 cm (povremeno tek 0,3 cm), tanak, opnast, suh i gladak. Široko je izbočen do polukuglast ili spljošteno izbočen, iz profila često izgleda ravna vrha s uglatim stranama, a ubrzo u sredini razvija pupčasto udubljenje koje ponekad nosi sitnu središnju kvržicu. Duboko je naboran i zrakasto izbrazdan duž linija listića, s valovito nazubljenim rubom. Mladi nerazvijeni klobuci su žućkastosmeđi, a širenjem blijede u bijelu, blijedokrem ili blijedoružičastobijelu boju s nešto tamnijim sivosmeđim ili smećkastim središnjim udubljenjem. Reakcija s KOH na površini klobuka je negativna. Kožica klobuka (pileipelis) je himeniformna, građena od tankostjenih metličastih stanica s kratkim tupim bradavicama.",
+      "hymenium": "Listići su široko razmaknuti, obično ih je 16–22 bez lamelula, bijeli do blijedokrem ili blijedožućkasti, povremeno s ružičastobijelim daškom te sa starošću poprimaju oker boju; u početku su uski, a prema oštrici se zadebljavaju na 1–3 mm. Nikada ne prirastaju izravno za stručak, nego se zrakasto šire poput žbica kotača iz malenog cjevastog ovratnika (kolarija) koji obavija vrh stručka, iako ovratnik kod nekih primjeraka može biti dovoljno blizu stručka da bude manje uočljiv. Bazidiji su četverosporni i batinasti; pleurocistide nedostaju; heilocistide su batinaste do gotovo kuglaste, neamiloidne i na vrhu ukrašene kratkim bradavicama ili izraslinama uz metličaste stanice.",
+      "stipe": "Dug 1,5–8 cm, ravan ili blago savijen, šupalj i rožnato žilav. Žičast je i tanak, debljine 0,5–2 mm, gladak, suh i često sjajan, pri vrhu tik ispod klobuka bjelkast do gotovo proziran te prema dolje brzo tamni preko crvenkastosmeđe do crnosmeđe ili crne boje. Nema prstena ni ovoja; baza je ponekad sitno dlakava i može biti povezana s tankim tamnosmeđim ili crnim rizomorfama debljine 0,1–0,3 mm.",
+      "flesh": "Izrazito tanko, u sredini klobuka debelo oko 0,25–1,5 mm, a prema rubu još tanje, bijelo do blijedožućkasto, u stručku žilavo i savitljivo te neamiloidno. Miris nije izražen; okus je blag ili neizrazit do blago gorak.",
+      "sporePrint": "Bijel do blijedožućkast. Spore mjere 6,5–10 × 3–5 µm (povremeno do 12 × 5,5 µm), glatke su, hijaline, elipsoidne, gotovo vretenaste ili oblika koštice te neamiloidne.",
+      "habitat": "Saprotrofna na mrtvom, trulom drvu bjelogoričnog drveća – osobito bukve – uključujući otpale grančice, štapiće, grane, korijenje, mahovinom obrasle trupce i panjeve u šumama, živicama, šikarama i gradskim parkovima, samo rijetko na drvu crnogorice ili zbijenoj listinci. Plodi od svibnja do studenoga (u Sjevernoj Americi od proljeća do jeseni), često obilno nakon kiše, na svježim do vlažnim neutralnim, lužnatim ili umjereno kiselim tlima.",
+      "uses": "Nejestiva i bez kulinarske vrijednosti zbog sitnih, tankih i žilavih plodišta, premda nije poznato da je otrovna. U prošlosti se povremeno koristila kao sitan ukras za umake ili divljač.",
+      "confusion": "Marasmius bulliardii je manji, više okersmeđ, ima manje listića i raste na otpalom bjelogoričnom lišću umjesto na drvu. Marasmius wettsteinii ima nešto gušće listiće i plodi na otpalim iglicama u crnogoričnim šumama. Marasmius capillaris raste pojedinačno na hrastovu lišću umjesto u busenima na drvu, ima glađi, ravnomjerno zaobljen blijedosmećkast klobuk s bijelim središtem i tanji stručak debljine ispod 0,3 mm. Gymnopus androsaceus ima listiće prirasle izravno za stručak bez ovratnika. Tetrapyrgos nigripes ima prirasle do blago silazne listiće, taman stručak posut sitnim bijelim dlačicama te trokutaste do zvjezdaste spore. Marasmius epiphyllus raste na lišću, ima plosnatiji mliječnobijeli klobuk i vrlo uske, žilaste listiće. Obojene vrste s ovratnikom, poput narančastog Marasmius siccus, ružičastog Marasmius pulcherripes i rđastosmeđeg Marasmius fulvoferrugineus, razlikuju se po boji klobuka.",
+      "notes": "Plodišta su marcescentna (sposobna za oživljavanje nakon suše): tijekom suhog vremena se smežuraju, a nakon ponovnog vlaženja brzo oživljavaju i nastavljaju otpuštati spore do tri tjedna – znatno dulje od većine tipičnih listićarki – pri čemu otpuštanje spora potiče kiša, a ne cirkadijani ritam. Plodišta mogu bioakumulirati teške metale, osobito kadmij. Vrsta proizvodi osebujan izvanstanični enzim aromatsku peroksigenazu (MroAPO), zanimljiv u istraživanjima biokatalize i biosenzora zbog stabilnosti u širokom rasponu pH i u organskim otapalima. Opaženo je da magnolijska šumska sjeničica (Setophaga magnolia) oblaže svoja gnijezda žičastim stručcima."
+    },
+    "hu": {
+      "description": "Kis termetű, törékeny, szaprotróf lemezes gomba, amely csoportosan vagy seregesen terem korhadó lombosfa-anyagon erdőkben, cserjésekben, sövényekben és parkokban. Széles körben elterjedt és gyakori Európában, Észak-Amerikában és Észak-Ázsiában, szórványos előfordulásokkal Dél-Ázsiából és Afrikából; száraz időszakok után az eső hatására gyorsan feléled.",
+      "cap": "0,5–2 cm széles (ritkán mindössze 0,3 cm), vékony, hártyás, száraz és sima. Szélesen domborútól félgömb alakúig vagy lapítottan domborúig terjed, profilból gyakran lapos tetejű és szögletes oldalú, hamar köldökösen bemélyedő közepet fejleszt, amelyben néha apró középső púp látható. A lemezek vonalában mélyen redőzött és sugarasan barázdált, csipkés széllel. A fiatal, még ki nem terült kalapok sárgásbarnák, kiterülve fehérre, halvány krémszínűre vagy halvány rózsásfehérre világosodnak, enyhén sötétebb, szürkésbarna vagy barnás középső bemélyedéssel. A kalapbőr KOH-reakciója negatív. A kalapbőr himeniform szerkezetű, vékony falú, rövid, tompa szemölcsöket viselő seprűsejtekkel.",
+      "hymenium": "A lemezek nagyon ritkán állók, jellemzően 16–22 darab, féllemezek nélkül; fehérektől halvány krémszínűekig vagy halványsárgákig terjednek, néha rózsásfehér árnyalatúak, idővel okkeresre színeződnek, kezdetben keskenyek, majd az élük felé lefelé 1–3 mm-re kiszélesednek. Soha nem nőnek közvetlenül a tönkhöz, hanem kerékküllőkhöz hasonlóan egy kis, a tönk csúcsát körülölelő csőszerű gallérból (kolláriumból) indulnak sugarasan, bár egyes példányokon ez a gallér eléggé közel simulhat a tönkhöz ahhoz, hogy kevésbé legyen feltűnő. A bazídiumok négyspórásak és bunkó alakúak; pleurocisztídiumok nincsenek; a keilocisztídiumok bunkósak vagy majdnem gömbölydedek, inamiloidok, és csúcsukon rövid szemölcsökkel vagy nyúlványokkal díszítettek, seprűsejtek kíséretében.",
+      "stipe": "1,5–8 cm hosszú, egyenes vagy enyhén ívelt, üreges és szaruszerűen szívós. Drótszerű és karcsú, 0,5–2 mm vastag, sima, száraz és gyakran fényes; a csúcsán, közvetlenül a kalap alatt fehéres vagy szinte áttetsző, lefelé gyorsan vörösbarnán át feketésbarnára vagy feketére sötétedik. Gallérja és bocskora nincs; a töve néha finoman szőrös, és 0,1–0,3 mm vastag, sötétbarna vagy fekete rizomorfákhoz kapcsolódhat.",
+      "flesh": "Rendkívül vékony, a kalap közepén mintegy 0,25–1,5 mm vastag, a széle felé még vékonyabb, fehér vagy halványsárga, a tönkben szívós és hajlékony, inamiloid. Szaga nem jellegzetes; íze enyhe vagy jellegtelen, legfeljebb enyhén kesernyés.",
+      "sporePrint": "Fehértől halványsárgáig terjed. A spórák 6,5–10 × 3–5 µm méretűek (ritkán akár 12 × 5,5 µm), simák, hialinok, ellipszoidok, orsóhoz közeli vagy mag alakúak, inamiloidok.",
+      "habitat": "Szaprotróf elhalt, korhadó lombos fák — különösen bükk — faanyagán, beleértve a lehullott gallyakat, ágacskákat, ágakat, gyökereket, mohos rönköket és tuskókat erdőkben, sövényekben, cserjésekben és városi parkokban; fenyőfán vagy tömörödött avaron csak ritkán fordul elő. Májustól novemberig (Észak-Amerikában tavasztól őszig) terem, esőzések után gyakran tömegesen, üde vagy nedves, semleges, lúgos vagy mérsékelten savanyú talajokon.",
+      "uses": "Nem ehető és nincs kulináris értéke apró, vékony és szívós termőtestei miatt, bár mérgezőnek nem ismert. Korábban időnként kisebb díszítésként használták mártásokhoz vagy vadételekhez.",
+      "confusion": "A Marasmius bulliardii kisebb, okkerbarnább, kevesebb lemeze van, és fa helyett lehullott lombleveleken nő. A Marasmius wettsteinii lemezei kissé sűrűbbek, és fenyőerdőkben lehullott tűleveleken terem. A Marasmius capillaris fa helyett tölgyfaleveleken nő egyesével, kalapja simább, egyenletesen kerekded, halvány sárgásbarna, fehér közepű, tönkje pedig vékonyabb, 0,3 mm-nél keskenyebb. A Gymnopus androsaceus lemezei kollárium nélkül, közvetlenül a tönkhöz nőnek. A Tetrapyrgos nigripes lemezei tönkhöz nőttek vagy enyhén lefutók, sötét tönkjét apró fehér szőrök hintik be, spórái pedig háromszögletűek vagy csillag alakúak. A Marasmius epiphyllus leveleken terem, laposabb, tejfehér kalappal és nagyon keskeny, érszerű lemezekkel. A színes, kolláriumos fajok, mint a narancssárga Marasmius siccus, a rózsaszín Marasmius pulcherripes és a rozsdaszínű Marasmius fulvoferrugineus, a kalap színe alapján különíthetők el.",
+      "notes": "A termőtestek marceszcensek: száraz időben összepöndörödnek, majd nedvesség hatására gyorsan felélednek, és akár három héten át folytatják a spóraszórást — jóval hosszabb ideig, mint a legtöbb tipikus lemezes gomba —, miközben a spórakibocsátást nem cirkadián ritmus, hanem az esőzés váltja ki. A termőtestek képesek nehézfémeket, különösen kadmiumot bioakkumulálni. A faj egy jellegzetes extracelluláris aromás peroxigenáz enzimet (MroAPO) termel, amely széles pH-tartományban és szerves oldószerekben mutatott stabilitása miatt a biokatalízisben és a bioszenzor-kutatásban is jelentős. Megfigyelték, hogy a magnólia-újvilágiposzáták a drótszerű tönkökkel bélelik fészküket.",
+      "wikipedia": "https://hu.wikipedia.org/wiki/Nyak%C3%B6rves_szegf%C5%B1gomba"
+    },
+    "id": {
+      "description": "Jamur berlamela saprotrof yang kecil dan halus, tumbuh berkelompok atau berumpun pada kayu lapuk pohon berdaun lebar di hutan, semak belukar, pagar tanaman, dan taman. Tersebar luas dan umum di seluruh Eropa, Amerika Utara, dan Asia bagian utara, dengan catatan tersebar di Asia Selatan dan Afrika, serta dapat segera segar kembali setelah hujan menyusul masa kering.",
+      "cap": "Lebar tudung 0,5–2 cm (kadang sekecil 0,3 cm), tipis, berselaput, kering, dan halus. Bentuknya cembung lebar hingga setengah bola atau cembung mendatar, sering tampak rata di bagian atas dengan sisi agak menyiku bila dilihat dari samping, lalu segera membentuk cekungan pusat menyerupai pusar yang kadang memiliki tonjolan kecil di tengahnya. Berlipat dalam dan beralur radial mengikuti garis lamela dengan tepi berlekuk-lekuk. Tudung muda yang belum mekar berwarna cokelat kekuningan, memucat saat mekar menjadi putih, krem pucat, atau putih kemerahan pucat, dengan cekungan pusat sedikit lebih gelap berwarna cokelat keabu-abuan atau kecokelatan. Uji KOH pada permukaan tudung negatif. Pileipelis berbentuk himeniform dengan sel sapu berdinding tipis yang memiliki bintil-bintil pendek tumpul.",
+      "hymenium": "Lamela berjarak lebar, biasanya berjumlah 16–22 tanpa lamelula, berwarna putih hingga krem pucat atau kekuningan pucat, kadang bernuansa putih kemerahan dan berubah menjadi oker seiring bertambahnya usia; awalnya sempit lalu menebal ke bawah hingga 1–3 mm di bagian tepi. Lamela tidak pernah menempel langsung pada tangkai, melainkan memancar seperti jari-jari roda dari kerah tabung kecil (kolarium) yang melingkari ujung tangkai, meskipun pada beberapa spesimen kerah ini dapat duduk cukup dekat dengan tangkai sehingga kurang tampak jelas. Basidium berspora empat dan berbentuk gada; pleurosistidia tidak ada; keilosistidia berbentuk gada hingga agak bulat, inamiloid, dan pada ujungnya berhias bintil atau tonjolan pendek bersama sel sapu.",
+      "stipe": "Panjang tangkai 1,5–8 cm, lurus atau sedikit melengkung, berongga, dan liat seperti tanduk. Bentuknya ramping seperti kawat dengan ketebalan 0,5–2 mm, halus, kering, dan sering mengilap, berwarna keputihan hingga hampir bening di ujung tepat di bawah tudung lalu cepat menggelap ke bawah melalui cokelat kemerahan hingga cokelat kehitaman atau hitam. Tidak terdapat cincin maupun volva; pangkalnya kadang berambut sangat halus dan dapat terhubung ke rizomorf halus berwarna cokelat tua atau hitam dengan ketebalan 0,1–0,3 mm.",
+      "flesh": "Daging sangat tipis, sekitar 0,25–1,5 mm di bagian tengah tudung dan menipis ke arah tepi, berwarna putih hingga kekuningan pucat, liat dan lentur pada tangkai, serta inamiloid. Baunya tidak khas; rasanya lembut atau hambar hingga sedikit pahit.",
+      "sporePrint": "Putih hingga kekuningan pucat. Spora berukuran 6,5–10 × 3–5 µm (kadang hingga 12 × 5,5 µm), halus, hialin, berbentuk elipsoid, agak gelendong, atau menyerupai biji, dan inamiloid.",
+      "habitat": "Saprotrof pada kayu mati dan lapuk dari pohon berdaun lebar peluruh — terutama pohon beech (Fagus) — termasuk ranting gugur, dahan kecil, cabang, akar, batang kayu berlumut, dan tunggul di hutan, pagar tanaman, semak belukar, serta taman kota, dan sangat jarang pada kayu konifer atau serasah daun yang padat. Berbuah dari Mei hingga November (musim semi hingga musim gugur di Amerika Utara), sering melimpah setelah hujan, pada tanah segar hingga lembap yang netral, basa, atau agak asam.",
+      "uses": "Tidak dapat dimakan dan tidak bernilai kuliner karena tubuh buahnya yang sangat kecil, tipis, dan liat, meskipun tidak diketahui beracun. Secara historis kadang digunakan sebagai hiasan kecil untuk saus daging atau hidangan buruan.",
+      "confusion": "Marasmius bulliardii berukuran lebih kecil, lebih cokelat oker, memiliki lebih sedikit lamela, dan tumbuh pada daun gugur pohon berdaun lebar alih-alih pada kayu. Marasmius wettsteinii memiliki lamela yang sedikit lebih rapat dan berbuah pada jarum konifer gugur di hutan konifer. Marasmius capillaris tumbuh tunggal pada daun ek alih-alih berumpun pada kayu, memiliki tudung cokelat muda pucat yang lebih halus dan membulat rata dengan pusat putih, serta tangkai lebih tipis di bawah 0,3 mm. Gymnopus androsaceus memiliki lamela yang menempel langsung pada tangkai tanpa kerah. Tetrapyrgos nigripes memiliki lamela menempel hingga sedikit menyusur, tangkai gelap yang ditaburi rambut putih sangat halus, dan spora berbentuk segitiga hingga bintang. Marasmius epiphyllus tumbuh pada daun dengan tudung putih susu yang lebih datar dan lamela sangat sempit menyerupai urat. Spesies berkerah yang berwarna seperti Marasmius siccus yang jingga, Marasmius pulcherripes yang merah muda, dan Marasmius fulvoferrugineus yang berwarna karat dibedakan oleh warna tudungnya.",
+      "notes": "Tubuh buahnya bersifat marsesen: mengerut saat cuaca kering dan segera segar kembali saat terhidrasi ulang, terus melepaskan spora hingga tiga minggu — jauh lebih lama daripada kebanyakan jamur berlamela pada umumnya — dengan pelepasan spora yang dipicu oleh curah hujan alih-alih ritme sirkadian. Tubuh buahnya dapat mengakumulasi logam berat secara biologis, terutama kadmium. Spesies ini menghasilkan enzim peroksigenase aromatik ekstraseluler yang khas (MroAPO) yang menarik dalam penelitian biokatalisis dan biosensor karena kestabilannya pada rentang pH yang luas serta dalam pelarut organik. Burung magnolia warbler teramati melapisi sarangnya dengan tangkai yang ramping seperti kawat ini."
+    },
+    "it": {
+      "description": "Piccolo e delicato fungo lamellato saprotrofo che cresce gregario o in gruppi su legno di latifoglie in decomposizione in boschi, arbusteti, siepi e parchi. Ampiamente diffuso e comune in Europa, Nord America e Asia settentrionale, con segnalazioni sparse in Asia meridionale e Africa, si rigenera rapidamente dopo la pioggia in seguito a periodi asciutti.",
+      "cap": "Largo 0,5–2 cm (occasionalmente fino a soli 0,3 cm), sottile, membranoso, asciutto e liscio. Da ampiamente convesso a emisferico o piano-convesso, spesso con sommità appiattita e lati squadrati di profilo, sviluppa presto una depressione centrale ombelicata che talvolta reca una minuscola papilla centrale. Profondamente pieghettato e solcato radialmente lungo la linea delle lamelle, con margine festonato. I cappelli giovani non ancora distesi sono bruno-giallastri, schiarendosi con l’espansione verso il bianco, crema pallido o bianco-rosato pallido, con una depressione centrale leggermente più scura, bruno-grigiastra o brunastra. La reazione al KOH sulla superficie del cappello è negativa. La pileipellis è imeniforme, con cellule a spazzola a parete sottile provviste di corte verruche ottuse.",
+      "hymenium": "Le lamelle sono molto rade, tipicamente 16–22 senza lamellule, da bianche a crema pallido o giallastre pallide, talvolta sfumate di bianco-rosato e tendenti all’ocra con l’età, inizialmente strette e spesse verso il basso fino a 1–3 mm al filo. Non si inseriscono mai direttamente sul gambo, ma si irradiano come i raggi di una ruota da un piccolo collare tubolare (collarium) che circonda l’apice del gambo, sebbene in alcuni esemplari il collare possa aderire abbastanza vicino al gambo da risultare meno evidente. I basidi sono tetrasporici e clavati; i pleurocistidi sono assenti; i cheilocistidi sono da clavati a subglobosi, inamiloidi e ornati all’apice da corte verruche o proiezioni insieme a cellule a spazzola.",
+      "stipe": "Lungo 1,5–8 cm, diritto o leggermente ricurvo, cavo e di tenacità cornea. È filiforme e sottile, spesso 0,5–2 mm, liscio, asciutto e spesso lucido, da biancastro a quasi traslucido all’apice subito sotto il cappello e scurendosi rapidamente verso il basso dal bruno-rossastro al bruno-nerastro o nero. È privo di anello e di volva; la base è talvolta minutamente pelosa e può collegarsi a sottili rizomorfe bruno scuro o nere spesse 0,1–0,3 mm.",
+      "flesh": "Estremamente sottile, spessa circa 0,25–1,5 mm al centro del cappello e ancora più sottile verso il margine, da bianca a giallastra pallida, tenace e flessibile nel gambo, e inamiloide. L’odore non è distintivo; il sapore è mite o indistinto fino a leggermente amaro.",
+      "sporePrint": "Da bianca a giallastra pallida. Le spore misurano 6,5–10 × 3–5 µm (occasionalmente fino a 12 × 5,5 µm), sono lisce, ialine, ellissoidi, subfusiformi o a forma di vinacciolo, e inamiloidi.",
+      "habitat": "Saprotrofo su legno morto in decomposizione di latifoglie — in particolare faggio —, inclusi rametti caduti, bastoncini, rami, radici, tronchi muschiosi e ceppaie in boschi, siepi, arbusteti e parchi urbani, solo raramente su legno di conifere o lettiera di foglie compatta. Fruttifica da maggio a novembre (dalla primavera all’autunno in Nord America), spesso abbondantemente dopo le piogge, su suoli da freschi a umidi, neutri, basici o moderatamente acidi.",
+      "uses": "Non commestibile e privo di valore culinario a causa dei carpofori minuscoli, sottili e tenaci, sebbene non sia noto come velenoso. Storicamente veniva occasionalmente usato come modesta guarnizione per sughi o selvaggina.",
+      "confusion": "Marasmius bulliardii è più piccolo, più bruno-ocraceo, ha meno lamelle e cresce su foglie cadute di latifoglie anziché su legno. Marasmius wettsteinii ha lamelle leggermente più fitte e fruttifica su aghi caduti nei boschi di conifere. Marasmius capillaris cresce isolato su foglie di quercia anziché in gruppi su legno, ha un cappello più liscio, uniformemente arrotondato, beige pallido con centro bianco, e un gambo più sottile di spessore inferiore a 0,3 mm. Gymnopus androsaceus inserisce le lamelle direttamente sul gambo senza collare. Tetrapyrgos nigripes presenta lamelle da adnate a leggermente decorrenti, un gambo scuro cosparso di minuscoli peli bianchi e spore da triangolari a stellate. Marasmius epiphyllus cresce su foglie con un cappello bianco latte più appiattito e lamelle molto strette, veniformi. Le specie colorate provviste di collare, come l’arancione Marasmius siccus, il rosato Marasmius pulcherripes e il rugginoso Marasmius fulvoferrugineus, si distinguono per il colore del cappello.",
+      "notes": "I carpofori sono marcescenti: avvizziscono con il tempo secco e si rigenerano rapidamente alla reidratazione, continuando a rilasciare spore fino a tre settimane — molto più a lungo della maggior parte dei comuni funghi lamellati —, con il rilascio sporale innescato dalle piogge anziché da un ritmo circadiano. I carpofori possono bioaccumulare metalli pesanti, in particolare il cadmio. La specie produce un particolare enzima perossigenasi aromatica extracellulare (MroAPO), di interesse nella biocatalisi e nella ricerca sui biosensori per la sua stabilità in ampi intervalli di pH e in solventi organici. È stato osservato che le parule della magnolia foderano i propri nidi con i gambi filiformi.",
+      "wikipedia": "https://it.wikipedia.org/wiki/Marasmius_rotula"
+    },
+    "ja": {
+      "description": "森林、低木林、生垣、公園などの腐朽した広葉樹の枯木上に群生または束生する、小型で繊細な腐生性のきのこです。ヨーロッパ、北アメリカ、北アジアに広く分布して普通に見られ、南アジアやアフリカからも散発的な記録があります。乾燥した時期の後、降雨によって速やかに蘇生します。",
+      "cap": "幅0.5–2 cm（まれに0.3 cmほどの小型のものもあります）、薄く膜質で乾燥しており平滑です。広饅頭形から半球形または平饅頭形で、横から見ると頂部が平らで側面が角張って見えることが多く、やがて中央にへそ状のくぼみが生じ、そこに微小な中央突起を伴うことがあります。ひだの筋に沿って深くひだ状に折りたたまれて放射状の溝があり、縁は波状になります。幼菌の開く前の傘は黄褐色で、開くにつれて白色、淡クリーム色、または淡桃白色へと淡くなり、中央のくぼみはやや暗い灰褐色から褐色を帯びます。傘表面のKOH反応は陰性です。傘表皮は子実層状で、短い鈍いイボを備えた薄壁のほうき状細胞からなります。",
+      "hymenium": "ひだは疎で、通常16–22本あり小ひだを欠きます。白色から淡クリーム色または淡黄色で、ときに淡桃白色を帯び、老成すると黄土色に変わります。初めは幅が狭く、下方へ向かって縁では1–3 mmの厚みに増します。柄には決して直接付着せず、柄の頂部を取り囲む小さな管状の襟（コラリウム）から車輪のスポークのように放射状に伸びます。ただし、標本によっては襟が柄に近接して目立ちにくいこともあります。担子器は4胞子性でこん棒形、側シスチジアは欠き、縁シスチジアはこん棒形から亜球形で非アミロイド、ほうき状細胞とともに先端に短いイボや突起の装飾があります。",
+      "stipe": "長さ1.5–8 cmで、まっすぐか緩やかに湾曲し、中空で角質のように強靭です。針金状で細く、太さ0.5–2 mm、平滑で乾燥し、しばしば光沢があります。傘のすぐ下の頂部は帯白色からほぼ半透明で、下方に向かって赤褐色から黒褐色または黒色へと急速に暗色化します。つばやつぼはありません。基部はときに微毛に覆われ、太さ0.1–0.3 mmの細い暗褐色または黒色の根状菌糸束につながることがあります。",
+      "flesh": "きわめて薄く、傘の中央部で約0.25–1.5 mm、縁に向かってさらに薄くなります。白色から淡黄色で、柄では強靭かつ柔軟であり、非アミロイドです。においは特徴がなく、味は穏やかか不明瞭で、ときにわずかに苦みがあります。",
+      "sporePrint": "白色から淡黄色です。胞子は6.5–10 × 3–5 µm（まれに12 × 5.5 µmに達します）、平滑で無色透明、楕円形、亜紡錘形または種形で、非アミロイドです。",
+      "habitat": "森林、生垣、低木林、都市公園で、特にブナなどの広葉樹の枯死・腐朽した材（落ちた小枝、枝、根、苔むした倒木、切り株など）に腐生します。針葉樹材や固く締まった落葉層に発生することはごくまれです。5月から11月（北アメリカでは春から秋）にかけて発生し、降雨後にしばしば多数発生します。適湿から湿潤な中性・塩基性または弱酸性の土壌環境を好みます。",
+      "uses": "有毒とは知られていませんが、子実体が極めて小さく薄くて強靭なため、不食であり食用価値はありません。歴史的には、肉汁ソースやジビエ料理のささやかな付け合わせとしてまれに利用されたことがあります。",
+      "confusion": "Marasmius bulliardiiはより小型で黄土褐色が強く、ひだの本数が少なく、材ではなく広葉樹の落葉上に発生します。Marasmius wettsteiniiはひだがやや密で、針葉樹林の落ちた針葉上に発生します。Marasmius capillarisは材上に束生するのではなくナラ類の落葉上に単生し、中央が白いより平滑で均一に丸みを帯びた淡黄褐色の傘と、太さ0.3 mm未満のより細い柄を持ちます。Gymnopus androsaceusは襟を持たず、ひだが柄に直接付着します。Tetrapyrgos nigripesは直生からやや垂生のひだ、微小な白色毛をまぶした暗色の柄、三角形から星形の胞子を持ちます。Marasmius epiphyllusは落葉上に発生し、より平坦な乳白色の傘と非常に細い脈状のひだを持ちます。橙色のMarasmius siccus、桃色のMarasmius pulcherripes、錆褐色のMarasmius fulvoferrugineusなど、有色の襟を持つ種は傘の色で区別できます。",
+      "notes": "子実体は乾燥に耐えて蘇生する性質（乾湿蘇生性）を持ちます。乾燥すると縮みますが、水分を得ると速やかに回復し、一般的なハラタケ類よりはるかに長い最大3週間ものあいだ胞子放出を続けます。胞子放出は概日リズムではなく降雨によって引き起こされます。子実体は重金属、特にカドミウムを生物濃縮することがあります。また、広いpH範囲や有機溶媒中でも安定性が高い特異な細胞外芳香族ペルオキシゲナーゼ酵素（MroAPO）を産生するため、生体触媒やバイオセンサー研究で注目されています。シロオビアメリカムシクイが針金状の柄を巣の内張りに利用する様子も観察されています。"
+    },
+    "ko": {
+      "description": "숲, 관목지, 산울타리, 공원의 썩은 활엽수 목재 위에 무리 지어 또는 다발로 자라는 작고 섬세한 부생성 주름버섯입니다. 유럽, 북아메리카, 북아시아 전역에 널리 분포하며 흔히 발견되고, 남아시아와 아프리카에서도 드문드문 기록되어 있습니다. 건조한 시기가 지난 뒤 비가 오면 빠르게 되살아납니다.",
+      "cap": "지름 0.5–2 cm(드물게 0.3 cm까지 작음)로 얇고 막질이며 건조하고 매끄럽습니다. 넓은 볼록형에서 반구형 또는 편평한 볼록형이며, 옆에서 보면 윗면이 납작하고 측면이 각져 보이는 경우가 많고, 곧 가운데에 배꼽 모양의 오목한 부분이 생기며 때로는 작은 중앙 돌기가 돋기도 합니다. 주름살 선을 따라 깊게 주름지고 방사상의 홈이 패어 있으며 가장자리는 물결 모양입니다. 어린 미개방 갓은 황갈색이지만 펴지면서 흰색, 연한 크림색 또는 연한 분홍빛 흰색으로 옅어지며, 가운데 오목한 부분은 약간 더 어두운 회갈색 또는 갈색빛을 띱니다. 갓 표면의 KOH 반응은 음성입니다. 갓표피는 자실층 모양이며 짧고 뭉툭한 사마귀 돌기가 있는 얇은 벽의 빗자루세포로 이루어져 있습니다.",
+      "hymenium": "주름살은 성글고 보통 16–22개이며 작은주름살은 없습니다. 흰색에서 연한 크림색 또는 연한 황색을 띠고 때때로 분홍빛 흰색이 감돌며 늙으면 황토색으로 변합니다. 처음에는 좁다가 아래쪽 가장자리로 갈수록 1–3 mm까지 두꺼워집니다. 대에 직접 붙지 않고, 대 꼭대기를 둘러싼 작은 관 모양의 고리(칼라리움)에서 수레바퀴 살처럼 방사상으로 뻗어 나옵니다. 다만 일부 개체에서는 고리가 대에 가까이 붙어 있어 덜 뚜렷해 보일 수 있습니다. 담자기는 4포자성 곤봉형이고, 측낭상체는 없으며, 연낭상체는 곤봉형에서 아구형으로 비아밀로이드이며 빗자루세포와 함께 끝부분에 짧은 사마귀나 돌기가 장식되어 있습니다.",
+      "stipe": "길이 1.5–8 cm로 곧거나 완만하게 휘어 있으며, 속이 비어 있고 뿔처럼 질깁니다. 철사처럼 가늘고 굵기는 0.5–2 mm이며, 매끄럽고 건조하며 종종 광택이 납니다. 갓 바로 아래 꼭대기는 희끄무레하거나 거의 반투명하며 아래로 내려갈수록 적갈색을 거쳐 흑갈색 또는 검은색으로 급격히 어두워집니다. 턱받이와 대주머니는 없습니다. 밑동에는 때때로 미세한 털이 있으며 굵기 0.1–0.3 mm의 가는 암갈색 또는 검은색 균사속과 연결될 수 있습니다.",
+      "flesh": "매우 얇아 갓 중심부에서 약 0.25–1.5 mm 두께이고 가장자리로 갈수록 더 얇아집니다. 흰색에서 연한 황색을 띠며 대에서는 질기고 유연하며 비아밀로이드입니다. 냄새는 뚜렷하지 않고, 맛은 순하거나 특징이 없으며 약간 쓰기도 합니다.",
+      "sporePrint": "흰색에서 연한 황색입니다. 포자는 6.5–10 × 3–5 µm(드물게 최대 12 × 5.5 µm)이며, 매끄럽고 무색 투명하며 타원형, 아방추형 또는 씨앗 모양이고 비아밀로이드입니다.",
+      "habitat": "숲, 산울타리, 관목지, 도심 공원에서 특히 너도밤나무를 비롯한 활엽수의 죽고 썩은 목재(떨어진 잔가지, 나뭇가지, 뿌리, 이끼 낀 통나무, 그루터기 등) 위에서 부생하며, 침엽수 목재나 단단히 다져진 낙엽층에서는 매우 드물게 나타납니다. 5월부터 11월까지(북아메리카에서는 봄부터 가을까지) 발생하며, 비가 온 뒤 신선하거나 습한 중성, 염기성 또는 약산성 토양에서 흔히 대량으로 자실체를 형성합니다.",
+      "uses": "독성이 있는 것으로 알려져 있지는 않으나, 자실체가 매우 작고 얇으며 질겨서 식용 부적합하고 요리 가치가 없습니다. 역사적으로는 고기 소스나 사냥감 요리의 소소한 고명으로 드물게 사용된 바 있습니다.",
+      "confusion": "Marasmius bulliardii는 더 작고 황토갈색이 강하며 주름살 수가 적고 목재가 아니라 떨어진 활엽수 잎 위에서 자랍니다. Marasmius wettsteinii는 주름살이 다소 더 촘촘하며 침엽수림의 떨어진 침엽 위에서 자실체를 형성합니다. Marasmius capillaris는 목재 위에 다발로 자라지 않고 참나무 잎 위에 홀로 자라며, 가운데가 흰색인 더 매끄럽고 고르게 둥근 연황갈색 갓과 굵기 0.3 mm 미만의 더 가는 대를 가집니다. Gymnopus androsaceus는 고리 없이 주름살이 대에 직접 붙습니다. Tetrapyrgos nigripes는 대에 붙거나 약간 내린 주름살, 미세한 흰 털이 덮인 어두운 대, 그리고 삼각형에서 별 모양의 포자를 가집니다. Marasmius epiphyllus는 낙엽 위에서 자라며 더 납작한 우윳빛 흰색 갓과 매우 좁은 맥 모양의 주름살을 가집니다. 주황색의 Marasmius siccus, 분홍색의 Marasmius pulcherripes, 녹슨 갈색의 Marasmius fulvoferrugineus처럼 색깔이 있는 고리형 종들은 갓 색깔로 구별됩니다.",
+      "notes": "자실체는 건조해도 다시 살아나는 성질(건조부활성)을 지닙니다. 건조한 날씨에는 오그라들었다가 수분을 흡수하면 빠르게 회복하여 일반적인 주름버섯류보다 훨씬 긴 최대 3주 동안 포자를 계속 방출하며, 포자 방출은 일주기 리듬이 아니라 강우에 의해 촉발됩니다. 자실체는 특히 카드뮴을 비롯한 중금속을 생물축적할 수 있습니다. 이 종은 넓은 pH 범위와 유기 용매에서도 안정성이 뛰어난 독특한 세포외 방향족 과산화효소(MroAPO)를 생성하여 생체촉매 및 바이오센서 연구에서 주목받고 있습니다. 목련솔새가 철사처럼 가는 대를 둥지 안감으로 사용하는 모습이 관찰된 바 있습니다."
+    },
+    "lt": {
+      "description": "Smulkus, gležnas saprotrofinis lakštelinis grybas, augantis būreliais arba telkiniais ant pūvančios lapuočių medienos miškuose, krūmynuose, gyvatvorėse ir parkuose. Plačiai paplitęs ir dažnas Europoje, Šiaurės Amerikoje ir šiaurės Azijoje, su pavieniais radiniais Pietų Azijoje ir Afrikoje; po sausros palijus greitai atsigauna.",
+      "cap": "0,5–2 cm pločio (kartais vos 0,3 cm), plona, plėviška, sausa ir lygi. Plačiai išgaubta iki pusrutuliškos arba plokščiai išgaubtos, iš šono dažnai atrodo plokščiaviršūnė su kampuotais šonais, netrukus suformuoja bamba primenantį centrinį įdubimą, kuriame kartais būna mažytis centrinis gūbrelis. Giliai klostuota ir spinduliškai vagota pagal lakštelių linijas, banguotai dantytu kraštu. Jaunos neišsiskleidusios kepurėlės gelsvai rudos, skleisdamosi šviesėja iki baltos, blyškiai kreminės arba blyškiai rausvai baltos, su šiek tiek tamsesniu pilkšvai rudu ar rusvu centriniu įdubimu. KOH reakcija ant kepurėlės paviršiaus neigiama. Kepurėlės luobelė himeniforminė, sudaryta iš plonasienių šluotelinių ląstelių su trumpomis bukomis karpelėmis.",
+      "hymenium": "Lakšteliai labai reti, paprastai 16–22 be lakšteliukų, balti iki blyškiai kreminių ar šviesiai gelsvų, kartais su rausvai baltu atspalviu, senstant tampantys ochriniais; iš pradžių siauri, žemyn ties pakraščiu praplatėja iki 1–3 mm. Jie niekada nesijungia tiesiogiai prie koto, bet tarsi rato stipinai sklinda iš mažos vamzdiškos apykaklės (kolariumo), juosiančios koto viršūnę, nors kai kuriuose vaisiakūniuose apykaklė gali būti gana arti koto ir mažiau pastebima. Bazidijos ketursporės, kuokiškos; pleurocistidžių nėra; cheilocistidės kuokiškos iki beveik rutuliškų, neamiloidinės, viršūnėje puoštos trumpomis karpelėmis ar išaugomis, šalia šluotelinių ląstelių.",
+      "stipe": "1,5–8 cm ilgio, tiesus arba švelniai išlenktas, tuščiaviduris ir ragiškai tamprus. Jis vieliškas ir plonas, 0,5–2 mm storio, lygus, sausas ir dažnai blizgus, viršūnėje po pat kepurėle balkšvas ar beveik permatomas, žemyn greitai tamsėjantis nuo rausvai rudo iki juosvai rudo arba juodo. Žiedo ir išnaros nėra; pamatas kartais smulkiai plaukuotas ir gali jungtis prie plonų tamsiai rudų arba juodų 0,1–0,3 mm storio rizomorfų.",
+      "flesh": "Itin plona, kepurėlės centre apie 0,25–1,5 mm storio ir dar plonesnė krašto link, balta iki šviesiai gelsvos, kote tampri ir lanksti, neamiloidinė. Kvapas neryškus; skonis švelnus arba neryškus, kartais lengvai kartokas.",
+      "sporePrint": "Baltas iki šviesiai gelsvo. Sporos 6,5–10 × 3–5 µm (kartais iki 12 × 5,5 µm), lygios, bespalvės, elipsoidinės, beveik verpstiškos arba sėklos formos, neamiloidinės.",
+      "habitat": "Saprotrofinis ant negyvos, pūvančios lapuočių medžių — ypač bukų — medienos, įskaitant nukritusias šakeles, pagaliukus, šakas, šaknis, apsamanojusius rąstus ir kelmus miškuose, gyvatvorėse, krūmynuose ir miesto parkuose; ant spygliuočių medienos ar suslėgtos lapų paklotės aptinkamas tik retai. Vaisiakūnius augina nuo gegužės iki lapkričio (Šiaurės Amerikoje nuo pavasario iki rudens), po lietaus dažnai gausiai, drėgname ar vidutiniškai drėgname neutraliame, šarminiame ar vidutiniškai rūgščiame dirvožemyje.",
+      "uses": "Nevalgomas ir neturintis kulinarinės vertės dėl mažyčių, plonų ir tamprių vaisiakūnių, nors nėra žinoma, kad būtų nuodingas. Istoriškai kartais buvo naudojamas kaip smulkus pagardas padažams ar žvėrienai.",
+      "confusion": "Marasmius bulliardii yra smulkesnis, labiau ochriškai rudas, turi mažiau lakštelių ir auga ant nukritusių lapuočių lapų, o ne ant medienos. Marasmius wettsteinii turi kiek tankesnius lakštelius ir auga ant nukritusių spyglių spygliuočių miškuose. Marasmius capillaris auga pavieniui ant ąžuolo lapų, o ne telkiniais ant medienos, turi lygesnę, tolygiai apvalią blyškiai gelsvai rudą kepurėlę su baltu centru ir plonesnį, mažiau nei 0,3 mm storio kotą. Gymnopus androsaceus lakšteliai prisitvirtina tiesiogiai prie koto be apykaklės. Tetrapyrgos nigripes turi priaugusius ar šiek tiek nuaugtinius lakštelius, tamsų kotą, apibarstytą mažyčiais baltais plaukeliais, ir trikampes ar žvaigždiškas sporas. Marasmius epiphyllus auga ant lapų, turi plokštesnę pieno baltumo kepurėlę ir labai siaurus, gyslas primenančius lakštelius. Spalvotos rūšys su apykakle, pavyzdžiui, oranžinis Marasmius siccus, rausvas Marasmius pulcherripes ir rūdžių spalvos Marasmius fulvoferrugineus, atskiriamos pagal kepurėlės spalvą.",
+      "notes": "Vaisiakūniai yra marcescentiški: sausu oru susiraukšlėja ir gavę drėgmės greitai atsigauna, toliau barstydami sporas iki trijų savaičių — gerokai ilgiau nei dauguma įprastų lakštelinių grybų —, o sporų išmetimą sukelia lietus, o ne paros ritmas. Vaisiakūniai gali bioakumuliuoti sunkiuosius metalus, ypač kadmį. Rūšis gamina savitą ekstraląstelinį aromatinės peroksigenazės fermentą (MroAPO), dominantį biokatalizės ir biojutiklių tyrimus dėl stabilumo plačiame pH diapazone ir organiniuose tirpikliuose. Pastebėta, kad magnoliniai krūminukai savo lizdus iškloja šių grybų vieliškais kotais.",
+      "wikipedia": "https://lt.wikipedia.org/wiki/Apykaklinis_ma%C5%BE%C5%ABnis"
+    },
+    "lv": {
+      "description": "Maza, trausla saprotrofa lapiņu sēne, kas aug grupās vai puduros uz trūdošas lapu koku koksnes mežos, krūmājos, dzīvžogos un parkos. Plaši izplatīta un bieža Eiropā, Ziemeļamerikā un Ziemeļāzijā, ar atsevišķiem atradumiem Dienvidāzijā un Āfrikā; pēc sausuma periodiem lietū ātri atdzīvojas.",
+      "cap": "0,5–2 cm plata (reizēm pat 0,3 cm), plāna, plēvjaina, sausa un gluda. Plaši izliekta līdz puslodes veida vai saplacināti izliekta, profilā bieži izskatās ar plakanu virspusi un stūrainām malām, drīz izveido nabai līdzīgu vidus iedobumu, kurā reizēm ir sīks vidus pauguriņš. Dziļi krokota un radiāli rievota pa lapiņu līnijām ar viļņotu malu. Jaunas, neatvērušās cepurītes ir dzeltenbrūnas, atveroties gaišākas — baltas, bāli krēmkrāsas vai bāli sārtbaltas —, ar nedaudz tumšāku pelēkbrūnu vai brūnganu vidus iedobumu. KOH reakcija uz cepurītes virsmas ir negatīva. Cepurītes virsmiziņa ir himeniforma ar plānsienu slotveida šūnām, kurām ir īsas, strupas kārpiņas.",
+      "hymenium": "Lapiņas ir ļoti retas, parasti 16–22 bez starplapiņām, baltas līdz bāli krēmkrāsas vai bāli dzeltenīgas, reizēm ar sārtbaltu nokrāsu un vecumā kļūst okera krāsas; sākumā šauras, uz leju pie šķautnes paplašinās līdz 1–3 mm. Tās nekad nepieaug tieši pie kātiņa, bet kā riteņa spieķi izstaro no mazas cauruļveida apkaklītes (kolārija), kas aptver kātiņa virsotni, lai gan dažos eksemplāros apkaklīte var piekļauties kātiņam tik tuvu, ka ir mazāk pamanāma. Bazīdijas ir četrsporu un vālīšveida; pleirocistīdu nav; heilocistīdas ir vālīšveida līdz gandrīz lodveida, neamiloīdas un galā rotātas ar īsām kārpiņām vai izaugumiem līdzās slotveida šūnām.",
+      "stipe": "1,5–8 cm garš, taisns vai viegli izliekts, dobs un ragveidīgi sīksts. Tas ir stiepļveida un tievs, 0,5–2 mm resns, gluds, sauss un bieži spīdīgs, virsotnē tieši zem cepurītes bālgans līdz gandrīz caurspīdīgam, uz leju strauji kļūstot tumšāks no sarkanbrūna līdz melnbrūnam vai melnam. Gredzena un maksts nav; pamatne reizēm ir sīki apmatota un var savienoties ar smalkām tumši brūnām vai melnām 0,1–0,3 mm resnām rizomorfām.",
+      "flesh": "Ārkārtīgi plāns, cepurītes vidū apmēram 0,25–1,5 mm biezs un malas virzienā vēl plānāks, balts līdz bāli dzeltenīgs, kātiņā sīksts un lokans, neamiloīds. Smarža nav raksturīga; garša maiga vai neizteikta līdz viegli rūgtenai.",
+      "sporePrint": "Balts līdz bāli dzeltenīgs. Sporas ir 6,5–10 × 3–5 µm lielas (reizēm līdz 12 × 5,5 µm), gludas, hialīnas, elipsoīdas, gandrīz vārpstveida vai sēklas formas, neamiloīdas.",
+      "habitat": "Saprotrofa uz mirušas, trūdošas lapu koku — īpaši dižskābarža — koksnes, tostarp uz kritušiem zariņiem, žagariem, zariem, saknēm, apsūnojušiem stumbriem un celmiem mežos, dzīvžogos, krūmājos un pilsētu parkos; uz skujkoku koksnes vai sablīvētas lapu nobiras sastopama tikai reti. Augļķermeņus veido no maija līdz novembrim (Ziemeļamerikā no pavasara līdz rudenim), pēc lietus bieži bagātīgi, svaigās līdz mitrās neitrālās, bāziskās vai mēreni skābās augsnēs.",
+      "uses": "Neēdama un bez kulināras vērtības sīko, plāno un sīksto augļķermeņu dēļ, lai gan nav zināms, ka tā būtu indīga. Vēsturiski reizēm izmantota kā neliela piedeva mērcēm vai medījuma ēdieniem.",
+      "confusion": "Marasmius bulliardii ir mazāka, vairāk okerbrūna, ar mazāk lapiņām un aug uz kritušām lapu koku lapām, nevis uz koksnes. Marasmius wettsteinii lapiņas ir nedaudz blīvākas, un tā aug uz kritušām skujām skujkoku mežos. Marasmius capillaris aug pa vienai uz ozola lapām, nevis puduros uz koksnes, tai ir gludāka, vienmērīgi apaļa bāli dzeltenbrūna cepurīte ar baltu vidu un tievāks kātiņš, mazāk par 0,3 mm resns. Gymnopus androsaceus lapiņas pieaug tieši pie kātiņa bez apkaklītes. Tetrapyrgos nigripes ir pieaugušas līdz nedaudz nolaidenas lapiņas, tumšs kātiņš ar sīkiem baltiem matiņiem un trīsstūrainas līdz zvaigžņveida sporas. Marasmius epiphyllus aug uz lapām ar plakanāku pienbaltu cepurīti un ļoti šaurām, dzīslveida lapiņām. Krāsainās sugas ar apkaklīti, piemēram, oranžā Marasmius siccus, sārtā Marasmius pulcherripes un rūsganā Marasmius fulvoferrugineus, atšķiras pēc cepurītes krāsas.",
+      "notes": "Augļķermeņi ir marcescenti: sausā laikā tie saraujas un, atkal saņemot mitrumu, ātri atdzīvojas, turpinot izsviest sporas līdz trim nedēļām — daudz ilgāk nekā lielākā daļa parasto lapiņu sēņu —, turklāt sporu izdalīšanos ierosina lietus, nevis diennakts ritms. Augļķermeņi spēj bioakumulēt smagos metālus, īpaši kadmiju. Suga izdala savdabīgu ārpusšūnu aromātiskās peroksigenāzes fermentu (MroAPO), kas interesē biokatalīzes un biosensoru pētniekus tā stabilitātes dēļ plašā pH diapazonā un organiskajos šķīdinātājos. Novērots, ka magnoliju ķauķi savas ligzdas izklāj ar stiepļveida kātiņiem."
+    },
+    "nl": {
+      "description": "Een kleine, tere saprotrofe plaatjeszwam die in groepen of bundels groeit op rottend loofhout in bossen, struweel, heggen en parken. Hij is wijdverspreid en algemeen in Europa, Noord-Amerika en Noord-Azië, met verspreide waarnemingen uit Zuid-Azië en Afrika, en herleeft snel na regen volgend op droge perioden.",
+      "cap": "0,5–2 cm breed (soms slechts 0,3 cm), dun, vliezig, droog en glad. Breed gewelfd tot halfbolvormig of afgeplat-gewelfd, in profiel vaak met een afgeplatte top en wat hoekige zijkanten, al snel met een navelvormige centrale verdieping die soms een piepklein centraal bultje draagt. Diep geplooid en straalsgewijs gegroefd langs de lijnen van de plaatjes met een geschulpte rand. Jonge, nog niet uitgespreide hoeden zijn geelbruin en worden bij het uitspreiden lichter tot wit, bleek roomkleurig of bleek rozewit, met een iets donkerdere grijsbruine of bruinachtige centrale verdieping. KOH op het hoedoppervlak geeft een negatieve reactie. De hoedhuid (pileipellis) is hymeniform met dunwandige borstelcellen voorzien van korte stompe wratjes.",
+      "hymenium": "De plaatjes staan wijd uiteen, doorgaans 16–22 zonder tussenplaatjes, zijn wit tot bleek roomkleurig of bleek gelig, soms rozewit getint en op latere leeftijd okerkleurig wordend; aanvankelijk smal en naar beneden verdikkend tot 1–3 mm aan de snede. Ze zijn nooit rechtstreeks aan de steel gehecht, maar stralen als wielspaken uit vanaf een klein buisvormig kraagje (collarium) rond de steeltop, al kan het kraagje bij sommige exemplaren zo dicht tegen de steel liggen dat het minder opvalt. De basidiën zijn viersporig en knotsvormig; pleurocystiden ontbreken; cheilocystiden zijn knotsvormig tot bijna bolvormig, inamyloïd en aan de top naast borstelcellen voorzien van korte wratjes of uitsteeksels.",
+      "stipe": "1,5–8 cm lang, recht of licht gebogen, hol en hoornachtig taai. Hij is draadvormig en slank, 0,5–2 mm dik, glad, droog en vaak glanzend, witachtig tot bijna doorschijnend aan de top vlak onder de hoed en naar beneden snel donkerder wordend via roodbruin tot zwartbruin of zwart. Een ring en volva ontbreken; de voet is soms fijn behaard en kan verbonden zijn met fijne donkerbruine of zwarte rhizomorfen van 0,1–0,3 mm dik.",
+      "flesh": "Uiterst dun, ongeveer 0,25–1,5 mm dik in het midden van de hoed en nog dunner naar de rand toe, wit tot bleek gelig, taai en buigzaam in de steel, en inamyloïd. De geur is niet opvallend; de smaak is mild of onopvallend tot licht bitter.",
+      "sporePrint": "Wit tot bleek gelig. De sporen meten 6,5–10 × 3–5 µm (soms tot 12 × 5,5 µm), zijn glad, hyalien, ellipsoïde, zwak spoelvormig of pitvormig, en inamyloïd.",
+      "habitat": "Saprotroof op dood, rottend hout van loofbomen – vooral beuk – waaronder gevallen twijgen, stokjes, takken, wortels, bemoste stammen en stronken in bossen, heggen, struweel en stadsparken, slechts zelden op naaldhout of samengepakt bladstrooisel. Vormt vruchtlichamen van mei tot november (van het voorjaar tot de herfst in Noord-Amerika), vaak talrijk na regenval, op frisse tot vochtige neutrale, basische of matig zure bodems.",
+      "uses": "Niet eetbaar en zonder culinaire waarde vanwege de piepkleine, dunne en taaie vruchtlichamen, al staat de soort niet als giftig bekend. Historisch werd hij soms gebruikt als kleine garnering voor jus of wildgerechten.",
+      "confusion": "Marasmius bulliardii is kleiner, sterker okerbruin, heeft minder plaatjes en groeit op gevallen loofbladeren in plaats van op hout. Marasmius wettsteinii heeft iets dichter opeenstaande plaatjes en vormt vruchtlichamen op gevallen naalden in naaldbossen. Marasmius capillaris groeit alleenstaand op eikenbladeren in plaats van in bundels op hout, heeft een gladdere, gelijkmatig afgeronde bleek lichtbruine hoed met een wit centrum en een dunnere steel van minder dan 0,3 mm dik. Bij Gymnopus androsaceus zijn de plaatjes zonder kraagje rechtstreeks aan de steel gehecht. Tetrapyrgos nigripes heeft aangehechte tot licht aflopende plaatjes, een donkere steel bestoven met piepkleine witte haartjes en driehoekige tot stervormige sporen. Marasmius epiphyllus groeit op bladeren met een vlakkere melkwitte hoed en zeer smalle, aderachtige plaatjes. Gekleurde soorten met een kraagje, zoals de oranje Marasmius siccus, de roze Marasmius pulcherripes en de roestkleurige Marasmius fulvoferrugineus, zijn te onderscheiden aan de hoedkleur.",
+      "notes": "De vruchtlichamen zijn marcescent: ze verschrompelen bij droog weer en herleven snel bij herbevochtiging, waarbij ze tot drie weken lang sporen blijven afgeven – veel langer dan de meeste typische plaatjeszwammen – en de sporenuitstoot wordt opgewekt door regenval in plaats van door een circadiaan ritme. De vruchtlichamen kunnen zware metalen, met name cadmium, bioaccumuleren. De soort produceert een bijzonder extracellulair aromatisch peroxygenase-enzym (MroAPO) dat van belang is voor onderzoek naar biokatalyse en biosensoren vanwege zijn stabiliteit over brede pH-bereiken en in organische oplosmiddelen. Er is waargenomen dat magnoliazangers hun nesten bekleden met de draadvormige stelen.",
+      "wikipedia": "https://nl.wikipedia.org/wiki/Wieltje_(paddenstoel)"
+    },
+    "no": {
+      "description": "En liten, spinkel, saprotrof skivesopp som vokser selskapelig eller i knipper på råtnende løvved i skog, kratt, hekker og parker. Den er vidt utbredt og vanlig i Europa, Nord-Amerika og Nord-Asia, med spredte funn fra Sør-Asia og Afrika, og våkner raskt til liv igjen etter regn i kjølvannet av tørkeperioder.",
+      "cap": "0,5–2 cm bred (av og til helt ned til 0,3 cm), tynn, hinneaktig, tørr og glatt. Bredt hvelvet til halvkuleformet eller avflatet hvelvet, i profil ofte flat på toppen med litt kantete sider, og utvikler raskt en navleformet midtfordypning som av og til har en bitteliten midtpukkel. Dypt foldet og radiært furet langs skivene med bølget kant. Unge, uutfoldede hatter er gulbrune og lysner ved utfolding til hvite, blekt kremfargede eller blekt rosahvite, med en litt mørkere gråbrun eller brunlig midtfordypning. KOH på hattoverflaten gir negativ reaksjon. Hatthuden (pileipellis) er hymeniform med tynnveggede børsteceller med korte, butte vorter.",
+      "hymenium": "Skivene er fjerne, typisk 16–22 uten mellomskiver, hvite til blekt kremfargede eller blekt gulaktige, av og til med rosahvitt skjær og okerfargede med alderen; først smale og nedover fortykket til 1–3 mm ved eggen. De er aldri direkte festet til stilken, men stråler ut som hjuleiker fra en liten rørformet krage (collarium) rundt stilktoppen, selv om kragen hos enkelte fruktlegemer kan sitte så tett inntil stilken at den er mindre tydelig. Basidiene er firesporede og kølleformede; pleurocystider mangler; cheilocystider er kølleformede til nesten kuleformede, inamyloide og har korte vorter eller utvekster i spissen sammen med børsteceller.",
+      "stipe": "1,5–8 cm lang, rett eller lett buet, hul og hornaktig seig. Den er trådformet og slank, 0,5–2 mm tykk, glatt, tørr og ofte blank, hvitaktig til nesten gjennomsiktig i toppen rett under hatten og raskt mørknende nedover gjennom rødbrunt til svartbrunt eller svart. Verken ring eller slire finnes; basis er av og til fint håret og kan være forbundet med fine mørkebrune eller svarte rhizomorfer på 0,1–0,3 mm i tykkelse.",
+      "flesh": "Svært tynt, omtrent 0,25–1,5 mm tykt i hattmidten og tynnere mot kanten, hvitt til blekt gulaktig, seigt og bøyelig i stilken, og inamyloid. Lukten er ukarakteristisk; smaken er mild eller ukarakteristisk til svakt bitter.",
+      "sporePrint": "Hvitt til blekt gulaktig. Sporene måler 6,5–10 × 3–5 µm (av og til opptil 12 × 5,5 µm), er glatte, hyaline, ellipsoide, svakt spoleformede eller kjerneformede og inamyloide.",
+      "habitat": "Saprotrof på død, råtnende ved av løvtrær – særlig bøk – inkludert nedfalne kvister, pinner, greiner, røtter, mosegrodde læger og stubber i skog, hekker, kratt og byparker, bare sjelden på barved eller sammenpresset løvstrø. Danner fruktlegemer fra mai til november (vår til høst i Nord-Amerika), ofte rikelig etter regnvær, på frisk til fuktig nøytral, basisk eller moderat sur jord.",
+      "uses": "Ikke matsopp og uten kulinarisk verdi på grunn av de bittesmå, tynne og seige fruktlegemene, men ikke kjent som giftig. Historisk ble den av og til brukt som en liten garnityr til sauser eller viltretter.",
+      "confusion": "Marasmius bulliardii er mindre, mer okerbrun, har færre skiver og vokser på nedfalne løvblader heller enn på ved. Marasmius wettsteinii har litt tettere skiver og danner fruktlegemer på nedfalne barnåler i barskog. Marasmius capillaris vokser enkeltvis på eikeblader heller enn i knipper på ved, har en glattere, jevnt avrundet blekt lysebrun hatt med hvit midte og en tynnere stilk under 0,3 mm tykk. Hos Gymnopus androsaceus er skivene festet direkte til stilken uten krage. Tetrapyrgos nigripes har tilvokste til svakt nedløpende skiver, en mørk stilk pudret med bittesmå hvite hår og trekantede til stjerneformede sporer. Marasmius epiphyllus vokser på blader med en flatere melkehvit hatt og svært smale, årelignende skiver. Fargede arter med krage, som den oransje Marasmius siccus, den rosa Marasmius pulcherripes og den rustfargede Marasmius fulvoferrugineus, skilles på hattfargen.",
+      "notes": "Fruktlegemene er marcescente: de skrumper inn i tørt vær og våkner raskt til liv igjen ved fukting, og fortsetter å avgi sporer i opptil tre uker – mye lenger enn de fleste typiske skivesopper – der sporefrigjøringen utløses av regnvær snarere enn en døgnrytme. Fruktlegemene kan bioakkumulere tungmetaller, særlig kadmium. Arten produserer et særpreget ekstracellulært aromatisk peroxygenase-enzym (MroAPO) som er av interesse innen biokatalyse- og biosensorforskning på grunn av stabiliteten over vide pH-områder og i organiske løsemidler. Magnoliaparulaer er observert i å fôre reirene sine med de trådformede stilkene."
+    },
+    "pl": {
+      "description": "Drobny, delikatny grzyb saprotroficzny o blaszkowatym hymenoforze, rosnący gromadnie lub w kępkach na rozkładającym się drewnie drzew liściastych w lasach, zaroślach, żywopłotach i parkach. Szeroko rozpowszechniony i pospolity w całej Europie, Ameryce Północnej oraz północnej Azji, z rozproszonymi stanowiskami w Azji Południowej i Afryce; po okresach suszy szybko odżywa po deszczu.",
+      "cap": "Średnicy 0,5–2 cm (sporadycznie zaledwie 0,3 cm), cienki, błoniasty, suchy i gładki. Szeroko wypukły do półkulistego lub spłaszczono-wypukły, z profilu często sprawiający wrażenie płasko ściętego z kanciastymi bokami; wcześnie wykształca pępkowate zagłębienie pośrodku, niekiedy z maleńkim środkowym garbkiem. Głęboko pofałdowany i promieniście bruzdowany wzdłuż linii blaszek, o karbowanym brzegu. Młode, nierozwinięte kapelusze są żółtobrązowe, a podczas rozpościerania jaśnieją do białych, bladokremowych lub bladoróżowobiałych, z nieco ciemniejszym szarobrązowym lub brązowawym zagłębieniem w środku. Reakcja KOH na powierzchni kapelusza jest ujemna. Skórka kapelusza (pileipellis) jest hymeniformiczna, złożona z cienkościennych komórek szczoteczkowatych z krótkimi, tępymi brodawkami.",
+      "hymenium": "Blaszki są szeroko rozstawione, zazwyczaj w liczbie 16–22, bez blaszeczek, białe do bladokremowych lub bladożółtawych, niekiedy z różowawobiałym odcieniem, a z wiekiem ochrowiejące; początkowo wąskie, ku dołowi rozszerzające się przy ostrzu do 1–3 mm. Nigdy nie przyrastają bezpośrednio do trzonu, lecz rozchodzą się promieniście jak szprychy koła od niewielkiego, rurkowatego kołnierzyka (collarium) otaczającego szczyt trzonu, choć u niektórych owocników kołnierzyk może przylegać do trzonu na tyle ciasno, że jest mniej wyraźny. Podstawki są czterozarodnikowe, maczugowate; brak pleurocystyd; cheilocystydy są maczugowate do niemal kulistych, nieamyloidalne, na szczycie opatrzone krótkimi brodawkami lub wyrostkami, towarzyszą im komórki szczoteczkowate.",
+      "stipe": "Długości 1,5–8 cm, prosty lub lekko wygięty, pusty w środku i rogowo twardy. Jest drutowaty i smukły, grubości 0,5–2 mm, gładki, suchy i często błyszczący, u szczytu tuż pod kapeluszem białawy do niemal prześwitującego, ku dołowi szybko ciemniejący przez czerwonobrązowy po czarnobrązowy lub czarny. Brak pierścienia i pochwy; podstawa bywa niekiedy drobno owłosiona i może łączyć się z cienkimi, ciemnobrązowymi lub czarnymi ryzomorfami o grubości 0,1–0,3 mm.",
+      "flesh": "Niezwykle cienki, w środku kapelusza grubości około 0,25–1,5 mm, ku brzegowi jeszcze cieńszy, biały do bladożółtawego, w trzonie twardy i giętki, nieamyloidalny. Zapach niewyraźny; smak łagodny lub niewyraźny do lekko gorzkawego.",
+      "sporePrint": "Biały do bladożółtawego. Zarodniki mają wymiary 6,5–10 × 3–5 µm (sporadycznie do 12 × 5,5 µm), są gładkie, szkliste, elipsoidalne, niemal wrzecionowate lub pestkowate i nieamyloidalne.",
+      "habitat": "Saprotroficzny na martwym, rozkładającym się drewnie drzew liściastych – zwłaszcza buku – w tym na opadłych gałązkach, patykach, konarach, korzeniach, omszałych kłodach i pniakach w lasach, żywopłotach, zaroślach oraz parkach miejskich, jedynie sporadycznie na drewnie drzew iglastych lub zbitej ściółce liściastej. Owocnikuje od maja do listopada (w Ameryce Północnej od wiosny do jesieni), często obficie po opadach deszczu, na świeżych do wilgotnych glebach obojętnych, zasadowych lub umiarkowanie kwaśnych.",
+      "uses": "Niejadalny i bez wartości kulinarnej z powodu maleńkich, cienkich i twardych owocników, choć nie jest znany jako trujący. W przeszłości bywał niekiedy używany jako drobny dodatek dekoracyjny do sosów lub dziczyzny.",
+      "confusion": "Marasmius bulliardii jest mniejszy, bardziej ochrowobrązowy, ma mniej blaszek i rośnie na opadłych liściach drzew liściastych, a nie na drewnie. Marasmius wettsteinii ma nieco gęstsze blaszki i owocnikuje na opadłym igliwiu w lasach iglastych. Marasmius capillaris rośnie pojedynczo na liściach dębu zamiast w kępkach na drewnie, ma gładszy, równomiernie zaokrąglony bladojasnobrązowy kapelusz z białym środkiem oraz cieńszy trzon poniżej 0,3 mm grubości. Gymnopus androsaceus ma blaszki przyrośnięte bezpośrednio do trzonu, bez kołnierzyka. Tetrapyrgos nigripes ma blaszki przyrośnięte do lekko zbiegających, ciemny trzon oprószony drobnymi białymi włoskami oraz zarodniki trójkątne do gwiaździstych. Marasmius epiphyllus rośnie na liściach, ma bardziej spłaszczony mlecznobiały kapelusz oraz bardzo wąskie, żyłkowate blaszki. Barwne gatunki z kołnierzykiem, takie jak pomarańczowy Marasmius siccus, różowy Marasmius pulcherripes i rdzawobrązowy Marasmius fulvoferrugineus, odróżnia barwa kapelusza.",
+      "notes": "Owocniki mają zdolność wysychania bez obumierania (marcescencja): kurczą się podczas suchej pogody i szybko odżywają po nawodnieniu, kontynuując uwalnianie zarodników nawet przez trzy tygodnie – znacznie dłużej niż większość typowych grzybów blaszkowych – przy czym wysyp zarodników wyzwalają opady deszczu, a nie rytm dobowy. Owocniki mogą bioakumulować metale ciężkie, zwłaszcza kadm. Gatunek wytwarza charakterystyczny pozakomórkowy enzym peroksygenazę aromatyczną (MroAPO), budzący zainteresowanie w badaniach nad biokatalizą i biosensorami ze względu na stabilność w szerokim zakresie pH oraz w rozpuszczalnikach organicznych. Obserwowano, jak lasówka magnoliowa (Setophaga magnolia) wyściela swoje gniazda drutowatymi trzonami.",
+      "wikipedia": "https://pl.wikipedia.org/wiki/Twardzioszek_obro%C5%BCowy"
+    },
+    "pt": {
+      "description": "Pequeno e delicado fungo de lâminas saprotrófico que cresce de forma gregária ou em grupos sobre madeira de folhosas em decomposição em bosques, matagais, sebes e parques. Amplamente distribuído e comum na Europa, América do Norte e norte da Ásia, com registos dispersos no sul da Ásia e em África, revive rapidamente após a chuva depois de períodos secos.",
+      "cap": "Com 0,5–2 cm de largura (ocasionalmente tão pequeno como 0,3 cm), fino, membranoso, seco e liso. Amplamente convexo a hemisférico ou convexo-aplanado, parecendo frequentemente achatado no topo com lados algo quadrados de perfil, desenvolvendo cedo uma depressão central umbilicada que por vezes apresenta uma minúscula papila central. Profundamente plissado e sulcado radialmente ao longo das linhas das lâminas, com margem recortada. Os chapéus jovens não expandidos são castanho-amarelados, aclarando ao expandir-se para branco, creme-pálido ou branco-rosado pálido, com uma depressão central ligeiramente mais escura, castanho-acinzentada ou acastanhada. A reação ao KOH na superfície do chapéu é negativa. A pileipelis é himeniforme, com células em escova de parede fina dotadas de curtas verrugas obtusas.",
+      "hymenium": "As lâminas são muito espaçadas, tipicamente 16–22 sem lamélulas, brancas a creme-pálido ou amarelado-pálidas, ocasionalmente tingidas de branco-rosado e tornando-se ocre com a idade, inicialmente estreitas e engrossando para baixo até 1–3 mm na aresta. Nunca se ligam diretamente ao estipe; em vez disso, irradiam como raios de uma roda a partir de um pequeno colar tubular (colário) que rodeia o ápice do estipe, embora o colar possa ficar suficientemente próximo do estipe para ser menos evidente nalguns exemplares. Os basídios são tetraspóricos e clavados; não existem pleurocistídios; os queilocistídios são clavados a subglobosos, inamiloides e ornamentados no ápice com curtas verrugas ou projeções junto a células em escova.",
+      "stipe": "Com 1,5–8 cm de comprimento, direito ou suavemente encurvado, oco e de tenacidade córnea. É filiforme e esguio, com 0,5–2 mm de espessura, liso, seco e frequentemente brilhante, esbranquiçado a quase translúcido no ápice logo abaixo do chapéu e escurecendo rapidamente para baixo, passando de castanho-avermelhado a castanho-enegrecido ou preto. Não possui anel nem volva; a base é por vezes minuciosamente pilosa e pode ligar-se a finos rizomorfos castanho-escuros ou pretos com 0,1–0,3 mm de espessura.",
+      "flesh": "Extremamente fina, com cerca de 0,25–1,5 mm de espessura no centro do chapéu e mais delgada para a margem, branca a amarelado-pálida, tenaz e flexível no estipe, e inamiloide. O odor não é distintivo; o sabor é suave ou indistinto a ligeiramente amargo.",
+      "sporePrint": "Branca a amarelado-pálida. Os esporos medem 6,5–10 × 3–5 µm (ocasionalmente até 12 × 5,5 µm), são lisos, hialinos, elipsoides, subfusiformes ou em forma de grainha, e inamiloides.",
+      "habitat": "Saprotrófico sobre madeira morta em decomposição de árvores folhosas — especialmente faia —, incluindo raminhos caídos, paus, ramos, raízes, troncos musgosos e cepos em florestas, sebes, matagais e parques urbanos, e apenas raramente em madeira de coníferas ou folhada compactada. Frutifica de maio a novembro (da primavera ao outono na América do Norte), frequentemente em abundância após a chuva, em solos frescos a húmidos, neutros, básicos ou moderadamente ácidos.",
+      "uses": "Não comestível e sem valor culinário devido aos seus corpos frutíferos minúsculos, finos e tenazes, embora não seja conhecido como venenoso. Historicamente, foi ocasionalmente utilizado como pequena guarnição para molhos ou caça.",
+      "confusion": "Marasmius bulliardii é mais pequeno, mais castanho-ocráceo, tem menos lâminas e cresce em folhas caídas de folhosas em vez de madeira. Marasmius wettsteinii tem lâminas ligeiramente mais próximas e frutifica sobre agulhas caídas em florestas de coníferas. Marasmius capillaris cresce isoladamente sobre folhas de carvalho em vez de em grupos sobre madeira, tem um chapéu mais liso, uniformemente arredondado, castanho-claro pálido com centro branco, e um estipe mais fino com menos de 0,3 mm de espessura. Gymnopus androsaceus liga as lâminas diretamente ao estipe, sem colário. Tetrapyrgos nigripes apresenta lâminas adnatas a ligeiramente decorrentes, um estipe escuro polvilhado de minúsculos pelos brancos e esporos triangulares a estrelados. Marasmius epiphyllus cresce sobre folhas, com um chapéu branco-leitoso mais achatado e lâminas muito estreitas, veniformes. Espécies coloridas com colário, como o alaranjado Marasmius siccus, o rosado Marasmius pulcherripes e o ferrugento Marasmius fulvoferrugineus, distinguem-se pela cor do chapéu.",
+      "notes": "Os corpos frutíferos são marcescentes: murcham durante o tempo seco e revivem rapidamente ao reidratar-se, continuando a libertar esporos até três semanas — muito mais tempo do que a maioria dos fungos de lâminas típicos —, sendo a libertação de esporos desencadeada pela chuva e não por um ritmo circadiano. Os corpos frutíferos podem bioacumular metais pesados, nomeadamente cádmio. A espécie produz uma enzima peroxigenase aromática extracelular distinta (MroAPO), de interesse em biocatálise e investigação de biossensores pela sua estabilidade numa ampla gama de pH e em solventes orgânicos. Observaram-se mariquitas-das-magnólias a forrar os seus ninhos com os estipes filiformes."
+    },
+    "ro": {
+      "description": "O ciupercă mică, delicată, cu lamele, saprotrofă, care crește gregar sau în grupuri pe lemn de foioase în descompunere în păduri, tufișuri, garduri vii și parcuri. Larg răspândită și comună în Europa, America de Nord și nordul Asiei, cu semnalări sporadice din sudul Asiei și Africa, își revine rapid după ploaie în urma perioadelor secetoase.",
+      "cap": "Lată de 0,5–2 cm (ocazional chiar și 0,3 cm), subțire, membranoasă, uscată și netedă. Larg convexă până la emisferică sau aplatizat-convexă, apărând adesea cu vârful plat și laturile ușor pătrățoase în profil, dezvoltă curând o adâncitură centrală ombilicată care poartă uneori o minusculă papilă centrală. Adânc plisată și brăzdată radial în lungul lamelelor, cu marginea festonată. Pălăriile tinere, nedesfăcute, sunt galben-brune, deschizându-se la maturare spre alb, crem pal sau alb-rozaliu pal, cu o adâncitură centrală ușor mai închisă, brun-cenușie sau brunie. Reacția cu KOH pe suprafața pălăriei este negativă. Pileipelisul este himeniform, alcătuit din celule în perie cu pereți subțiri purtând negi scurți și obtuzi.",
+      "hymenium": "Lamelele sunt foarte distanțate, de obicei 16–22 fără lamelule, albe până la crem pal sau gălbui pal, uneori cu tentă alb-rozalie și devenind ocru cu vârsta, inițial înguste și îngroșându-se în jos până la 1–3 mm la muchie. Nu se prind niciodată direct de picior, ci radiază ca spițele unei roți dintr-un mic guler tubular (colariu) care înconjoară vârful piciorului, deși la unele exemplare gulerul poate sta suficient de aproape de picior încât să fie mai puțin evident. Bazidiile sunt tetrasporice și clavate; pleurocistidele lipsesc; cheilocistidele sunt clavate până la subgloboase, inamiloide și ornamentate apical cu negi scurți sau proeminențe, alături de celule în perie.",
+      "stipe": "Lung de 1,5–8 cm, drept sau ușor curbat, gol pe dinăuntru și de o tenacitate cornoasă. Este sârmos și subțire, gros de 0,5–2 mm, neted, uscat și adesea lucios, albicios până la aproape translucid la vârf, imediat sub pălărie, închizându-se rapid spre bază din brun-roșcat în brun-negricios sau negru. Nu are inel și nici volvă; baza este uneori fin păroasă și se poate conecta la rizomorfe fine, brun-închise sau negre, groase de 0,1–0,3 mm.",
+      "flesh": "Extrem de subțire, groasă de aproximativ 0,25–1,5 mm în centrul pălăriei și mai subțire spre margine, albă până la gălbui pal, tenace și flexibilă în picior, inamiloidă. Mirosul nu este distinctiv; gustul este blând sau nedistinct până la ușor amar.",
+      "sporePrint": "Albă până la gălbui pal. Sporii măsoară 6,5–10 × 3–5 µm (ocazional până la 12 × 5,5 µm), sunt netezi, hialini, elipsoidali, subfusiformi sau în formă de sâmbure, inamiloizi.",
+      "habitat": "Saprotrofă pe lemn mort, în descompunere, de arbori foioși — în special fag —, inclusiv rămurele căzute, bețe, crengi, rădăcini, trunchiuri acoperite cu mușchi și cioate în păduri, garduri vii, tufișuri și parcuri urbane, doar rar pe lemn de conifere sau pe litieră compactată de frunze. Fructifică din mai până în noiembrie (din primăvară până toamna în America de Nord), adesea din abundență după ploi, pe soluri reavăne până la umede, neutre, bazice sau moderat acide.",
+      "uses": "Necomestibilă și lipsită de valoare culinară din cauza corpurilor fructifere minuscule, subțiri și tenace, deși nu se cunoaște a fi otrăvitoare. În trecut a fost folosită ocazional ca o garnitură minoră pentru sosuri sau vânat.",
+      "confusion": "Marasmius bulliardii este mai mică, mai brun-ocru, are mai puține lamele și crește pe frunze căzute de foioase, nu pe lemn. Marasmius wettsteinii are lamele ușor mai dese și fructifică pe ace căzute în păduri de conifere. Marasmius capillaris crește izolat pe frunze de stejar, nu în grupuri pe lemn, are o pălărie mai netedă, uniform rotunjită, bej pal cu centrul alb, și un picior mai subțire, sub 0,3 mm grosime. Gymnopus androsaceus își prinde lamelele direct de picior, fără colariu. Tetrapyrgos nigripes are lamele adnate până la ușor decurente, un picior închis la culoare pudrat cu perișori albi minusculi și spori triunghiulari până la stelați. Marasmius epiphyllus crește pe frunze, cu o pălărie alb-lăptoasă mai aplatizată și lamele foarte înguste, asemănătoare unor nervuri. Speciile colorate cu colariu, precum portocalia Marasmius siccus, rozalia Marasmius pulcherripes și ruginia Marasmius fulvoferrugineus, se deosebesc prin culoarea pălăriei.",
+      "notes": "Corpurile fructifere sunt marcescente: se zbârcesc pe vreme uscată și își revin rapid la rehidratare, continuând să elibereze spori până la trei săptămâni — mult mai mult decât majoritatea ciupercilor tipice cu lamele —, eliberarea sporilor fiind declanșată de ploaie mai degrabă decât de un ritm circadian. Corpurile fructifere pot bioacumula metale grele, în special cadmiu. Specia produce o enzimă peroxigenază aromatică extracelulară distinctivă (MroAPO), de interes în biocataliză și în cercetarea biosenzorilor datorită stabilității sale pe intervale largi de pH și în solvenți organici. S-au observat silvii de magnolie căptușindu-și cuiburile cu picioarele sârmoase.",
+      "wikipedia": "https://ro.wikipedia.org/wiki/Marasmius_rotula"
+    },
+    "ru": {
+      "description": "Мелкий, нежный сапротрофный пластинчатый гриб, растущий группами или пучками на разлагающейся древесине лиственных пород в лесах, кустарниках, живых изгородях и парках. Широко распространён и обычен в Европе, Северной Америке и Северной Азии, с единичными находками в Южной Азии и Африке; быстро оживает после дождя вслед за засушливыми периодами.",
+      "cap": "Шириной 0,5–2 см (изредка до 0,3 см), тонкая, плёнчатая, сухая и гладкая. От широковыпуклой до полушаровидной или плоско-выпуклой, в профиль нередко кажется с плоской вершиной и почти квадратными боками; вскоре в центре образуется пупковидное углубление, иногда с крошечным центральным бугорком. Глубоко складчатая и радиально бороздчатая вдоль линий пластинок, с городчатым краем. Молодые нераскрывшиеся шляпки желтовато-коричневые, при раскрывании светлеют до белых, бледно-кремовых или бледно-розовато-белых со слегка более тёмным серовато-коричневым или коричневатым центральным углублением. Реакция с KOH на поверхности шляпки отрицательная. Пилеипеллис гимениформный, с тонкостенными щётковидными клетками, несущими короткие тупые бородавки.",
+      "hymenium": "Пластинки редкие, обычно 16–22, без пластиночек, белые до бледно-кремовых или бледно-желтоватых, иногда с розовато-белым оттенком, с возрастом становятся охристыми; сначала узкие, книзу утолщаются до 1–3 мм у края. Они никогда не прирастают непосредственно к ножке, а расходятся, словно спицы колеса, от небольшого трубчатого воротничка (коллариума), окружающего вершину ножки, хотя у некоторых экземпляров воротничок может прилегать к ножке настолько плотно, что менее заметен. Базидии четырёхспоровые, булавовидные; плевроцистиды отсутствуют; хейлоцистиды булавовидные до почти шаровидных, неамилоидные, на вершине орнаментированы короткими бородавками или выростами наряду со щётковидными клетками.",
+      "stipe": "Длиной 1,5–8 см, прямая или слегка изогнутая, полая, роговидно-жёсткая. Она проволоковидная и тонкая, толщиной 0,5–2 мм, гладкая, сухая и часто блестящая, беловатая до почти полупрозрачной у вершины непосредственно под шляпкой и быстро темнеющая книзу от красновато-коричневой до чёрно-коричневой или чёрной. Кольца и вольвы нет; основание иногда мелкоопушённое и может соединяться с тонкими тёмно-коричневыми или чёрными ризоморфами толщиной 0,1–0,3 мм.",
+      "flesh": "Чрезвычайно тонкая, около 0,25–1,5 мм толщиной в центре шляпки и ещё тоньше к краю, белая до бледно-желтоватой, в ножке жёсткая и гибкая, неамилоидная. Запах невыразительный; вкус мягкий или невыраженный, иногда слегка горьковатый.",
+      "sporePrint": "Белый до бледно-желтоватого. Споры 6,5–10 × 3–5 мкм (изредка до 12 × 5,5 мкм), гладкие, гиалиновые, эллипсоидные, почти веретеновидные или каплевидные, неамилоидные.",
+      "habitat": "Сапротроф на мёртвой, разлагающейся древесине лиственных пород — особенно бука — включая опавшие веточки, прутья, ветви, корни, замшелые стволы и пни в лесах, живых изгородях, кустарниках и городских парках; лишь изредка на хвойной древесине или уплотнённой листовой подстилке. Плодоносит с мая по ноябрь (в Северной Америке с весны до осени), нередко обильно после дождей, на свежих и влажных нейтральных, щелочных или умеренно кислых почвах.",
+      "uses": "Несъедобный гриб, не имеющий кулинарной ценности из-за крошечных, тонких и жёстких плодовых тел, хотя сведений о его ядовитости нет. Исторически его изредка использовали как скромную приправу или гарнир к соусам и блюдам из дичи.",
+      "confusion": "Marasmius bulliardii мельче, более охристо-коричневый, имеет меньше пластинок и растёт на опавших листьях лиственных деревьев, а не на древесине. Marasmius wettsteinii имеет несколько более частые пластинки и плодоносит на опавшей хвое в хвойных лесах. Marasmius capillaris растёт поодиночке на дубовых листьях, а не пучками на древесине, отличается более гладкой, равномерно округлой бледно-рыжевато-коричневой шляпкой с белым центром и более тонкой ножкой толщиной менее 0,3 мм. У Gymnopus androsaceus пластинки прирастают непосредственно к ножке без воротничка. Tetrapyrgos nigripes имеет приросшие до слегка низбегающих пластинки, тёмную ножку с налётом из крошечных белых волосков и треугольные до звёздчатых споры. Marasmius epiphyllus растёт на листьях, имеет более плоскую молочно-белую шляпку и очень узкие, жилковидные пластинки. Окрашенные виды с воротничком, такие как оранжевый Marasmius siccus, розовый Marasmius pulcherripes и ржаво-коричневый Marasmius fulvoferrugineus, отличаются окраской шляпки.",
+      "notes": "Плодовые тела способны к высыханию и оживлению (марцесцентные): в сухую погоду они сморщиваются, а при увлажнении быстро восстанавливаются, продолжая рассеивать споры до трёх недель — значительно дольше, чем большинство обычных пластинчатых грибов, — причём выброс спор запускается дождём, а не суточным ритмом. Плодовые тела способны накапливать тяжёлые металлы, в частности кадмий. Вид вырабатывает своеобразный внеклеточный фермент — ароматическую пероксигеназу (MroAPO), представляющую интерес для исследований в области биокатализа и биосенсоров благодаря устойчивости в широком диапазоне pH и в органических растворителях. Отмечены случаи, когда магнолиевые лесные певуны выстилали свои гнёзда проволоковидными ножками этого гриба.",
+      "wikipedia": "https://ru.wikipedia.org/wiki/%D0%9D%D0%B5%D0%B3%D0%BD%D0%B8%D1%8E%D1%87%D0%BD%D0%B8%D0%BA_%D0%BA%D0%BE%D0%BB%D1%91%D1%81%D0%BE%D0%B2%D0%B8%D0%B4%D0%BD%D1%8B%D0%B9"
+    },
+    "sk": {
+      "description": "Drobná, krehká saprotrofná lupeňovitá huba rastúca v skupinách alebo trsoch na tlejúcom dreve listnatých stromov v lesoch, kroviskách, živých plotoch a parkoch. Je rozšírená a hojná v celej Európe, Severnej Amerike a severnej Ázii, s ojedinelými nálezmi z južnej Ázie a Afriky; po daždi po období sucha sa rýchlo zotavuje.",
+      "cap": "Široký 0,5–2 cm (zriedkavo iba 0,3 cm), tenký, blanitý, suchý a hladký. Je široko klenutý až polguľovitý alebo sploštene klenutý, pri pohľade zboku často pôsobí plocho zrezane s hranatejšími bokmi a čoskoro sa v jeho strede vytvára pupkovitá priehlbinka, ktorá niekedy nesie drobný stredový hrbolček. Je hlboko nariasený a lúčovito ryhovaný pozdĺž línií lupeňov, s vrúbkovaným okrajom. Mladé nerozvinuté klobúky sú žltohnedé, pri rozvíjaní blednú do bielej, bledo krémovej alebo bledo ružovkastobielej farby, s mierne tmavšou sivohnedou alebo hnedastou stredovou priehlbinkou. Reakcia s KOH na povrchu klobúka je negatívna. Pokožka klobúka (pileipelis) je hymeniformná, tvorená tenkostennými metličkovitými bunkami s krátkymi tupými bradavkami.",
+      "hymenium": "Lupene sú riedke, zvyčajne v počte 16–22 bez lupienkov, biele až bledo krémové alebo bledo žltkasté, občas s ružovkastobielym nádychom a v starobe okrovejúce; spočiatku sú úzke a smerom nadol sa pri ostrí rozširujú na 1–3 mm. Nikdy neprirastajú priamo k hlúbiku, ale lúčovito vybiehajú ako špice kolesa z drobného rúrkovitého golierika (kolária), ktorý obopína vrchol hlúbika, hoci pri niektorých plodniciach môže golierik priliehať k hlúbiku natoľko tesne, že je menej nápadný. Bazídiá sú štvorvýtrusné a kyjakovité; pleurocystidy chýbajú; cheilocystidy sú kyjakovité až takmer guľovité, neamyloidné a na vrchole zdobené krátkymi bradavkami alebo výbežkami spolu s metličkovitými bunkami.",
+      "stipe": "Dlhý 1,5–8 cm, rovný alebo jemne prehnutý, dutý a rohovito tuhý. Je drôtovitý a štíhly, hrubý 0,5–2 mm, hladký, suchý a často lesklý, na vrchole tesne pod klobúkom belavý až takmer priesvitný a smerom nadol rýchlo tmavnúci cez červenohnedú do čiernohnedej až čiernej farby. Prsteň aj pošva chýbajú; báza býva niekedy jemne chlpatá a môže sa napájať na tenké tmavohnedé alebo čierne rizomorfy hrubé 0,1–0,3 mm.",
+      "flesh": "Mimoriadne tenká, v strede klobúka hrubá približne 0,25–1,5 mm a smerom k okraju ešte tenšia, biela až bledo žltkastá, v hlúbiku tuhá a ohybná, neamyloidná. Vôňa je nevýrazná; chuť je mierna alebo nevýrazná až mierne horkastá.",
+      "sporePrint": "Biely až bledo žltkastý. Výtrusy merajú 6,5–10 × 3–5 µm (zriedkavo až 12 × 5,5 µm), sú hladké, hyalínne, elipsoidné, takmer vretenovité alebo jadierkovité a neamyloidné.",
+      "habitat": "Saprotrofná huba na odumretom, tlejúcom dreve listnatých stromov – najmä buka – vrátane opadaných vetvičiek, konárikov, konárov, koreňov, machnatých kmeňov a pňov v lesoch, živých plotoch, kroviskách a mestských parkoch, len zriedkavo na dreve ihličnanov alebo uľahnutom lístí. Plodnice vyrastajú od mája do novembra (v Severnej Amerike od jari do jesene), často hojne po dažďoch, na čerstvých až vlhkých neutrálnych, zásaditých alebo mierne kyslých pôdach.",
+      "uses": "Nejedlá a bez kulinárskej hodnoty pre svoje drobné, tenké a tuhé plodnice, hoci nie je známa ako jedovatá. V minulosti sa občas používala ako drobná ozdoba do omáčok alebo k divine.",
+      "confusion": "Marasmius bulliardii je menší, viac okrovohnedý, má menej lupeňov a rastie na opadaných listoch listnáčov, nie na dreve. Marasmius wettsteinii má o niečo hustejšie lupene a plodí na opadanom ihličí v ihličnatých lesoch. Marasmius capillaris rastie jednotlivo na dubových listoch namiesto trsov na dreve, má hladší, rovnomerne zaoblený bledookrový klobúk s bielym stredom a tenší hlúbik pod 0,3 mm. Gymnopus androsaceus má lupene prirastené priamo k hlúbiku bez golierika. Tetrapyrgos nigripes má lupene prirastené až mierne zbiehavé, tmavý hlúbik poprášený drobnými bielymi chĺpkami a trojuholníkovité až hviezdicovité výtrusy. Marasmius epiphyllus rastie na listoch, má plochejší mliečnobiely klobúk a veľmi úzke, žilkovité lupene. Sfarbené druhy s golierikom, ako oranžový Marasmius siccus, ružový Marasmius pulcherripes a hrdzavohnedý Marasmius fulvoferrugineus, sa odlišujú farbou klobúka.",
+      "notes": "Plodnice sú vysychavé (marcescentné): počas suchého počasia sa scvrkávajú a po zvlhčení rýchlo ožívajú, pričom pokračujú v uvoľňovaní výtrusov až tri týždne – oveľa dlhšie než väčšina bežných lupeňovitých húb – a uvoľňovanie výtrusov spúšťa skôr dážď než cirkadiánny rytmus. Plodnice dokážu bioakumulovať ťažké kovy, najmä kadmium. Druh produkuje výrazný extracelulárny enzým aromatickú peroxygenázu (MroAPO), ktorý je zaujímavý pre výskum biokatalýzy a biosenzorov vďaka svojej stabilite v širokom rozsahu pH a v organických rozpúšťadlách. Pri horárikovi magnóliovom (Setophaga magnolia) bolo pozorované, že drôtovitými hlúbikmi vystiela svoje hniezda."
+    },
+    "sl": {
+      "description": "Majhna, nežna saprotrofna lističasta goba, ki raste skupinsko ali v šopih na trohnečem lesu listavcev v gozdovih, grmičevju, živih mejah in parkih. Razširjena in pogosta je po vsej Evropi, Severni Ameriki in severni Aziji, z razpršenimi najdbami iz južne Azije in Afrike; po sušnih obdobjih ob dežju hitro oživi.",
+      "cap": "Širok 0,5–2 cm (občasno le 0,3 cm), tanek, kožnat, suh in gladek. Je široko izbočen do polkroglast ali sploščeno izbočen, v profilu pogosto deluje ravno prirezan z oglatimi stranicami, kmalu pa se na sredini razvije popkasta vdolbinica, ki ima včasih drobno osrednjo grbico. Globoko je naguban in žarkasto nažlebljen vzdolž poteka lističev, z valovito nazobčanim robom. Mladi nerazprti klobuki so rumenkastorjavi, med razpiranjem pa posvetlijo v belo, bledo kremasto ali bledo rožnatobelo barvo z nekoliko temnejšo sivorjavo ali rjavkasto osrednjo vdolbinico. Reakcija s KOH na površini klobuka je negativna. Klobukova kožica (pileipelis) je himeniformna s tankostenskimi metličastimi celicami s kratkimi topimi bradavicami.",
+      "hymenium": "Lističi so redki, običajno jih je 16–22 brez vmesnih lističev, beli do bledo kremasti ali bledo rumenkasti, občasno z rožnatobelim nadihom in v starosti okrasti; sprva so ozki, proti ostrinki pa se razširijo na 1–3 mm. Nikoli niso priraščeni neposredno na bet, temveč se žarkasto razhajajo kot napere kolesa iz majhnega cevastega ovratnika (kolarija), ki obdaja vrh beta, čeprav se ovratnik pri nekaterih primerkih lahko tesno prilega betu in je manj opazen. Bazidiji so štiritrosni in kijasti; plevrocistide manjkajo; heilocistide so kijaste do skoraj okrogle, neamiloidne ter na vrhu okrašene s kratkimi bradavicami ali izrastki skupaj z metličastimi celicami.",
+      "stipe": "Dolg 1,5–8 cm, raven ali rahlo ukrivljen, votel in roževinasto žilav. Je žičnat in vitek, debel 0,5–2 mm, gladek, suh in pogosto svetleč, na vrhu tik pod klobukom belkast do skoraj prosojen ter navzdol hitro potemnjen prek rdečerjave v črnorjavo ali črno barvo. Brez obročka in lupine; dnišče je včasih drobno dlakavo in se lahko povezuje s tankimi temnorjavimi ali črnimi rizomorfami debeline 0,1–0,3 mm.",
+      "flesh": "Izjemno tanko, na sredini klobuka debelo približno 0,25–1,5 mm in proti robu še tanjše, belo do bledo rumenkasto, v betu žilavo in prožno, neamiloidno. Vonj ni izrazit; okus je mil ali neizrazit do rahlo grenak.",
+      "sporePrint": "Bel do bledo rumenkast. Trosi merijo 6,5–10 × 3–5 µm (občasno do 12 × 5,5 µm), so gladki, hialini, elipsoidni, skoraj vretenasti ali peškasti in neamiloidni.",
+      "habitat": "Saprotrofna na odmrlem, trohnečem lesu listavcev – zlasti bukve – vključno z odpadlimi vejicami, palicami, vejami, koreninami, z mahom poraslimi debli in štorovjem v gozdovih, živih mejah, grmičevju ter mestnih parkih, le redko na lesu iglavcev ali zbiti listni stelji. Obrodi od maja do novembra (v Severni Ameriki od pomladi do jeseni), pogosto obilno po dežju, na svežih do vlažnih nevtralnih, bazičnih ali zmerno kislih tleh.",
+      "uses": "Neuživna in brez kulinarične vrednosti zaradi drobnih, tankih in žilavih trosnjakov, čeprav ni znano, da bi bila strupena. V preteklosti so jo občasno uporabljali kot droben okras za omake ali divjačino.",
+      "confusion": "Marasmius bulliardii je manjši, bolj okrastorjav, ima manj lističev in raste na odpadlem listju listavcev namesto na lesu. Marasmius wettsteinii ima nekoliko gostejše lističe in raste na odpadlih iglicah v iglastih gozdovih. Marasmius capillaris raste posamično na hrastovem listju namesto v šopih na lesu, ima bolj gladek, enakomerno zaobljen bledo rjavkast klobuk z belo sredino in tanjši bet pod 0,3 mm. Gymnopus androsaceus ima lističe priraščene neposredno na bet brez ovratnika. Tetrapyrgos nigripes ima priraščene do rahlo poraščene lističe, temen bet, posut z drobnimi belimi dlačicami, in trikotne do zvezdaste trose. Marasmius epiphyllus raste na listju, ima bolj sploščen mlečnobel klobuk ter zelo ozke, žilnate lističe. Obarvane vrste z ovratnikom, kot so oranžni Marasmius siccus, rožnati Marasmius pulcherripes in rjastorjavi Marasmius fulvoferrugineus, se ločijo po barvi klobuka.",
+      "notes": "Trosnjaki so izsušljivi (marcescentni): v suhem vremenu se skrčijo in ob ponovnem navlaženju hitro oživijo ter nadaljujejo s sproščanjem trosov do tri tedne – precej dlje kot večina običajnih lističastih gob – pri čemer sproščanje trosov sproži dež in ne cirkadiani ritem. Trosnjaki lahko bioakumulirajo težke kovine, zlasti kadmij. Vrsta proizvaja značilen zunajcelični encim aromatsko peroksigenazo (MroAPO), ki je zanimiv za raziskave biokatalize in biosenzorjev zaradi stabilnosti v širokem razponu pH in v organskih topilih. Pri magnolijevem gozdnem pevcu (Setophaga magnolia) so opazili, da z žičnatimi beti obklada svoja gnezda.",
+      "wikipedia": "https://sl.wikipedia.org/wiki/Ovratni%C5%A1ka_sehlica"
+    },
+    "sr": {
+      "description": "Ситна, нежна сапротрофна листићарка која расте у групама или бусенима на трулом дрвету листопадног дрвећа у шумама, шикарама, живицама и парковима. Широко је распрострањена и честа широм Европе, Северне Америке и северне Азије, уз спорадичне налазе из јужне Азије и Африке; након сушних периода брзо оживљава после кише.",
+      "cap": "Широк 0,5–2 cm (повремено свега 0,3 cm), танак, опнаст, сув и гладак. Широко је испупчен до полулоптаст или спљоштено испупчен, из профила често делује равног темена са угластим странама, а убрзо у средини развија пупчасто удубљење које понекад носи ситну средишњу квржицу. Дубоко је набораног и зракасто избразданог изгледа дуж линија листића, са таласасто назубљеном ивицом. Млади неразвијени шешири су жућкастосмеђи, а ширењем бледе у белу, бледокрем или бледоружичастобелу боју, са нешто тамнијим сивосмеђим или смеђкастим средишњим удубљењем. Реакција са KOH на површини шешира је негативна. Кожица шешира (пилеипелис) је химениформна, са танкозидним метличастим ћелијама које носе кратке тупе брадавице.",
+      "hymenium": "Листићи су широко размакнути, обично их има 16–22 без ламелула, бели до бледокрем или бледожућкасти, повремено са ружичастобелом нијансом и са старошћу постају окер; у почетку су уски, а према оштрици се задебљавају на 1–3 mm. Никада не прирастају директно за дршку, већ се зракасто шире попут паока точка из малог цевастог оковратника (коларијума) који обавија врх дршке, иако оковратник код неких примерака може бити довољно близу дршке да буде мање уочљив. Базидије су четвороспорне и батинасте; плеуроцистиде недостају; хеилоцистиде су батинасте до готово лоптасте, неамилоидне и на врху украшене кратким брадавицама или израштајима уз метличасте ћелије.",
+      "stipe": "Дуга 1,5–8 cm, права или благо савијена, шупља и рожнато жилава. Жичаста је и витка, дебљине 0,5–2 mm, глатка, сува и често сјајна, при врху тик испод шешира беличаста до готово прозирна и наниже брзо тамни преко црвенкастосмеђе до црносмеђе или црне боје. Нема прстена ни волве; основа је понекад ситно длакава и може бити повезана са финим тамносмеђим или црним ризоморфама дебљине 0,1–0,3 mm.",
+      "flesh": "Изузетно танко, у средини шешира дебљине око 0,25–1,5 mm, а према ивици још тање, бело до бледожућкасто, у дршци жилаво и савитљиво, неамилоидно. Мирис није изражен; укус је благ или неизразит до благо горак.",
+      "sporePrint": "Бео до бледожућкаст. Споре мере 6,5–10 × 3–5 µm (повремено до 12 × 5,5 µm), глатке су, хијалине, елипсоидне, готово вретенасте или облика коштице и неамилоидне.",
+      "habitat": "Сапротрофна на мртвом, трулом дрвету листопадног дрвећа – нарочито букве – укључујући опале гранчице, прутиће, гране, корење, маховином обрасле трупце и пањеве у шумама, живицама, шикарама и градским парковима, тек ретко на дрвету четинара или збијеној лисној стељи. Плодоноси од маја до новембра (у Северној Америци од пролећа до јесени), често обилно након кише, на свежим до влажним неутралним, базним или умерено киселим земљиштима.",
+      "uses": "Нејестива и без кулинарске вредности због ситних, танких и жилавих плодних тела, иако није познато да је отровна. У прошлости се повремено користила као ситан украс за сосове или дивљач.",
+      "confusion": "Marasmius bulliardii је мањи, више окерсмеђ, има мање листића и расте на опалом листопадном лишћу уместо на дрвету. Marasmius wettsteinii има нешто гушће листиће и плодоноси на опалим иглицама у четинарским шумама. Marasmius capillaris расте појединачно на храстовом лишћу уместо у бусенима на дрвету, има глаткији, равномерно заобљен бледосмеђкаст шешир са белом средином и тању дршку испод 0,3 mm дебљине. Gymnopus androsaceus има листиће прирасле директно за дршку без оковратника. Tetrapyrgos nigripes има прирасле до благо силазне листиће, тамну дршку посуту ситним белим длачицама и троугласте до звездасте споре. Marasmius epiphyllus расте на лишћу, има пљоснатији млечнобели шешир и веома уске, жиласте листиће. Обојене врсте са оковратником, као што су наранџасти Marasmius siccus, ружичасти Marasmius pulcherripes и рђастосмеђи Marasmius fulvoferrugineus, разликују се по боји шешира.",
+      "notes": "Плодна тела су марцесцентна (способна да оживе након суше): током сувог времена се смежурају, а након поновног влажења брзо оживљавају и настављају да ослобађају споре до три недеље – знатно дуже од већине типичних листићарки – при чему ослобађање спора покреће киша, а не циркадијални ритам. Плодна тела могу биоакумулирати тешке метале, нарочито кадмијум. Врста производи карактеристичан ванћелијски ензим ароматичну пероксигеназу (MroAPO), занимљив у истраживањима биокатализе и биосензора због стабилности у широком опсегу pH и у органским растварачима. Забележено је да магнолијска грмуша (Setophaga magnolia) облаже своја гнезда жичастим дршкама."
+    },
+    "sv": {
+      "description": "En liten, späd saprotrof skivling som växer sällskapligt eller i tuvor på murknande lövved i skogar, buskage, häckar och parker. Den är vida spridd och vanlig i Europa, Nordamerika och norra Asien, med spridda fynd från Sydasien och Afrika, och lever snabbt upp igen efter regn som följer på torrperioder.",
+      "cap": "0,5–2 cm bred (ibland så liten som 0,3 cm), tunn, hinnartad, torr och slät. Brett välvd till halvklotformig eller tillplattat välvd, i profil ofta platt upptill med något kantiga sidor, och får snart en navellik mittfördjupning som ibland har en pytteliten mittpuckel. Djupt veckad och radiärt fårad längs skivorna med naggad kant. Unga, outslagna hattar är gulbruna och ljusnar vid utbredning till vita, blekt gräddvita eller blekt rosavita, med en något mörkare gråbrun eller brunaktig mittfördjupning. KOH på hattytan ger negativ reaktion. Hatthuden (pileipellis) är hymeniform med tunnväggiga borstceller försedda med korta, trubbiga vårtor.",
+      "hymenium": "Skivorna är glesa, vanligtvis 16–22 utan mellanskivor, vita till blekt gräddvita eller blekt gulaktiga, ibland rosavittonade och med åldern ockrafärgade; först smala och nedåt förtjockade till 1–3 mm vid eggen. De fäster aldrig direkt vid foten utan strålar ut som hjulekrar från en liten rörformig krage (collarium) som omsluter fotspetsen, även om kragen hos vissa fruktkroppar kan sitta så nära foten att den är mindre tydlig. Basidierna är fyrsporiga och klubblika; pleurocystider saknas; cheilocystider är klubblika till nästan klotrunda, inamyloida och i spetsen försedda med korta vårtor eller utskott tillsammans med borstceller.",
+      "stipe": "1,5–8 cm lång, rak eller svagt böjd, ihålig och hornartat seg. Den är trådlik och smal, 0,5–2 mm tjock, slät, torr och ofta glänsande, vitaktig till nästan genomskinlig i toppen strax under hatten och snabbt mörknande nedåt genom rödbrunt till svartbrunt eller svart. Ring och strumpa saknas; basen är ibland fint hårig och kan stå i förbindelse med fina mörkbruna eller svarta rhizomorfer som är 0,1–0,3 mm tjocka.",
+      "flesh": "Ytterst tunt, omkring 0,25–1,5 mm tjockt i hattens mitt och tunnare mot kanten, vitt till blekt gulaktigt, segt och böjligt i foten samt inamyloid. Lukten är inte framträdande; smaken är mild eller obetydlig till svagt bitter.",
+      "sporePrint": "Vitt till blekt gulaktigt. Sporerna mäter 6,5–10 × 3–5 µm (ibland upp till 12 × 5,5 µm), är släta, hyalina, ellipsoida, svagt spolformiga eller kärnformiga och inamyloida.",
+      "habitat": "Saprotrof på död, murknande ved av lövträd – särskilt bok – inklusive nedfallna kvistar, pinnar, grenar, rötter, mossiga lågor och stubbar i skogar, häckar, buskage och stadsparker, endast sällan på barrved eller packad lövförna. Bildar fruktkroppar från maj till november (vår till höst i Nordamerika), ofta rikligt efter regn, på frisk till fuktig neutral, basisk eller måttligt sur mark.",
+      "uses": "Oätlig och utan kulinariskt värde på grund av de pyttesmå, tunna och sega fruktkropparna, men inte känd som giftig. Historiskt har den ibland använts som en liten garnering till såser eller vilträtter.",
+      "confusion": "Marasmius bulliardii är mindre, mer ockrabrun, har färre skivor och växer på nedfallna löv snarare än på ved. Marasmius wettsteinii har något tätare skivor och bildar fruktkroppar på nedfallna barr i barrskogar. Marasmius capillaris växer enstaka på eklöv snarare än i tuvor på ved, har en slätare, jämnt rundad blekt ljusbrun hatt med vit mitt och en tunnare fot under 0,3 mm tjock. Hos Gymnopus androsaceus fäster skivorna direkt vid foten utan krage. Tetrapyrgos nigripes har vidväxta till svagt nedlöpande skivor, en mörk fot pudrad med pyttesmå vita hår och trekantiga till stjärnformiga sporer. Marasmius epiphyllus växer på löv med en plattare mjölkvit hatt och mycket smala, åderlika skivor. Färgade arter med krage, såsom den orange Marasmius siccus, den rosa Marasmius pulcherripes och den rostfärgade Marasmius fulvoferrugineus, skiljs åt genom hattfärgen.",
+      "notes": "Fruktkropparna är marcescenta: de skrumpnar ihop i torrt väder och lever snabbt upp igen vid uppfuktning, och fortsätter att avge sporer i upp till tre veckor – betydligt längre än de flesta typiska skivlingar – där sporsläppet utlöses av regn snarare än en dygnsrytm. Fruktkropparna kan bioackumulera tungmetaller, särskilt kadmium. Arten bildar ett särpräglat extracellulärt aromatiskt peroxygenasenzym (MroAPO) av intresse inom biokatalys- och biosensorforskning på grund av sin stabilitet över vida pH-intervall och i organiska lösningsmedel. Magnoliaskogssångare har observerats fodra sina bon med de trådsmala fötterna.",
+      "wikipedia": "https://sv.wikipedia.org/wiki/Hjulbrosking"
+    },
+    "tr": {
+      "description": "Ormanlarda, çalılıklarda, çit boylarında ve parklarda çürüyen yapraklı ağaç odunları üzerinde toplu hâlde veya kümeler oluşturarak büyüyen küçük, narin, saprotrof bir şapkalı mantardır. Avrupa, Kuzey Amerika ve Kuzey Asya genelinde yaygın ve sıktır; Güney Asya ve Afrika'dan da seyrek kayıtları vardır ve kurak dönemlerin ardından yağmurla hızla canlanır.",
+      "cap": "0,5–2 cm genişliğinde (bazen 0,3 cm kadar küçük), ince, zarsı, kuru ve pürüzsüzdür. Genişçe dışbükeyden yarım küremsiye veya basık-dışbükeye kadar değişir; profilden bakıldığında çoğunlukla tepesi düz ve yanları köşeli görünür, kısa sürede merkezde bazen minik bir merkezi çıkıntı taşıyan göbek benzeri bir çukurluk geliştirir. Lamellerin hizası boyunca derin pilili ve ışınsal olukludur; kenarı dalgalı-oymalıdır. Genç, açılmamış şapkalar sarımsı kahverengidir; açıldıkça beyaza, soluk krem rengine veya soluk pembemsi beyaza döner, merkezi çukurluk ise hafifçe daha koyu grimsi kahverengi veya kahverengimsidir. Şapka yüzeyinde KOH tepkimesi negatiftir. Pileipellis himeniform yapıda olup kısa küt siğiller taşıyan ince duvarlı süpürge hücreleri içerir.",
+      "hymenium": "Lameller geniş aralıklı, genellikle lamellulasız 16–22 adettir; beyazdan soluk krem rengine veya soluk sarımsıya kadar değişir, bazen pembemsi beyaz tonlu olup yaşlandıkça okra döner; başlangıçta dardır ve aşağı doğru kenarda 1–3 mm kalınlığa ulaşır. Asla doğrudan sapa bağlanmazlar; bunun yerine sapın tepesini çevreleyen küçük borumsu bir yakadan (kollariyum) tekerlek parmakları gibi ışınsal olarak uzanırlar, ancak bazı örneklerde yaka sapa yeterince yakın durduğundan daha az belirgin olabilir. Bazidiyumlar dört sporlu ve çomak biçimlidir; plevrosistitler yoktur; keilosistitler çomak biçimliden alt küremsiye kadar değişir, inamiloiddir ve süpürge hücreleriyle birlikte uç kısmında kısa siğiller veya çıkıntılarla süslüdür.",
+      "stipe": "1,5–8 cm uzunluğunda, düz veya hafifçe kıvrık, içi boş ve boynuzsu sertliktedir. Tel gibi ve incedir, 0,5–2 mm kalınlığındadır; pürüzsüz, kuru ve çoğunlukla parlaktır; şapkanın hemen altındaki tepe kısmında beyazımsıdan neredeyse yarı saydama döner ve aşağı doğru hızla kırmızımsı kahverengiden siyahımsı kahverengiye veya siyaha koyulaşır. Yüzük veya volva yoktur; tabanı bazen ince tüylüdür ve 0,1–0,3 mm kalınlığında ince koyu kahverengi veya siyah rizomorflara bağlanabilir.",
+      "flesh": "Son derece incedir, şapka merkezinde yaklaşık 0,25–1,5 mm kalınlığında olup kenara doğru daha da incelir; beyazdan soluk sarımsıya döner, sapta sert ve esnektir, inamiloiddir. Kokusu belirgin değildir; tadı hafif veya belirsizden hafifçe acımsıya kadar değişir.",
+      "sporePrint": "Beyazdan soluk sarımsıya. Sporlar 6,5–10 × 3–5 µm (bazen 12 × 5,5 µm'ye kadar), pürüzsüz, şeffaf (hiyalin), elipsoid, alt iğsi veya çekirdek biçimli ve inamiloiddir.",
+      "habitat": "Ormanlarda, çit boylarında, çalılıklarda ve şehir parklarında özellikle kayın olmak üzere geniş yapraklı ağaçların ölü ve çürüyen odunları — yere düşmüş ince dallar, çubuklar, dallar, kökler, yosunlu kütükler ve ağaç dipleri — üzerinde saprotrof olarak gelişir; yalnızca nadiren ibreli ağaç odununda veya sıkışmış yaprak döküntüsünde görülür. Mayıs ile kasım arasında (Kuzey Amerika'da ilkbahardan sonbahara), çoğunlukla yağmurdan sonra bolca, taze ila nemli nötr, bazik veya orta derecede asidik topraklarda meyve verir.",
+      "uses": "Zehirli olduğu bilinmemekle birlikte, minik, ince ve sert meyve gövdeleri nedeniyle yenmez ve mutfak değeri yoktur. Tarihsel olarak zaman zaman et sosları veya av yemekleri için küçük bir garnitür olarak kullanılmıştır.",
+      "confusion": "Marasmius bulliardii daha küçük, daha okra-kahverengi ve daha az lamellidir; odun yerine yere düşmüş yapraklı ağaç yaprakları üzerinde büyür. Marasmius wettsteinii biraz daha sık lamellere sahiptir ve ibreli ormanlarda yere düşmüş ibreler üzerinde meyve verir. Marasmius capillaris odun üzerinde kümeler hâlinde değil meşe yaprakları üzerinde tek tek büyür; beyaz merkezli daha pürüzsüz, düzgün yuvarlak soluk taba rengi şapkası ve 0,3 mm'den ince bir sapı vardır. Gymnopus androsaceus lamellerini bir yaka olmadan doğrudan sapa bağlar. Tetrapyrgos nigripes sapa bağlıdan hafifçe aşağı uzanan lamellere, minik beyaz tüylerle kaplı koyu bir sapa ve üçgenimsi ila yıldız biçimli sporlara sahiptir. Marasmius epiphyllus yapraklar üzerinde büyür; daha yassı süt beyazı bir şapkası ve çok dar, damar benzeri lamelleri vardır. Turuncu Marasmius siccus, pembe Marasmius pulcherripes ve pas rengi Marasmius fulvoferrugineus gibi renkli yakalı türler şapka rengiyle ayrılır.",
+      "notes": "Meyve gövdeleri marcescent özelliktedir: kurak havalarda büzüşür, yeniden ıslandığında hızla canlanır ve çoğu tipik şapkalı mantardan çok daha uzun süre, üç haftaya kadar spor salmaya devam eder; spor salımı sirkadiyen ritimden ziyade yağışla tetiklenir. Meyve gövdeleri başta kadmiyum olmak üzere ağır metalleri biyobirikime uğratabilir. Tür, geniş pH aralıklarında ve organik çözücülerde gösterdiği kararlılık nedeniyle biyokataliz ve biyosensör araştırmalarında ilgi gören özgün bir hücre dışı aromatik peroksijenaz enzimi (MroAPO) üretir. Manolya ötleğenlerinin yuvalarını tel gibi ince saplarla döşediği gözlemlenmiştir."
+    },
+    "uk": {
+      "description": "Дрібний, ніжний сапротрофний пластинчастий гриб, що росте групами або пучками на гнилій деревині листяних порід у лісах, чагарниках, живоплотах і парках. Широко розповсюджений і звичайний у Європі, Північній Америці та Північній Азії, з поодинокими знахідками в Південній Азії та Африці; швидко відновлюється після дощу слідом за посушливими періодами.",
+      "cap": "Завширшки 0,5–2 см (зрідка до 0,3 см), тонка, плівчаста, суха й гладенька. Від широкоопуклої до напівкулястої або плоско-опуклої, у профіль нерідко виглядає пласковерхою з майже квадратними боками; незабаром у центрі утворюється пупкоподібне заглиблення, яке іноді має крихітний центральний горбик. Глибоко складчаста і радіально борозенчаста вздовж ліній пластинок, із городчастим краєм. Молоді нерозкриті шапинки жовтувато-коричневі, під час розкривання світлішають до білих, блідо-кремових або блідо-рожевувато-білих із трохи темнішим сірувато-коричневим або коричнюватим центральним заглибленням. Реакція з KOH на поверхні шапинки негативна. Пілеїпеліс гіменіформний, із тонкостінними щіткоподібними клітинами, вкритими короткими тупими бородавками.",
+      "hymenium": "Пластинки рідкі, зазвичай 16–22, без пластиночок, білі до блідо-кремових або блідо-жовтуватих, зрідка з рожевувато-білим відтінком, із віком набувають охристого кольору; спочатку вузькі, донизу потовщуються до 1–3 мм біля краю. Вони ніколи не приростають безпосередньо до ніжки, а розходяться, мов спиці колеса, від невеликого трубчастого комірця (коларіуму), що охоплює верхівку ніжки, хоча в деяких екземплярів комірець може прилягати до ніжки настільки щільно, що стає менш помітним. Базидії чотириспорові, булавоподібні; плевроцистиди відсутні; хейлоцистиди булавоподібні до майже кулястих, неамілоїдні, на верхівці орнаментовані короткими бородавками або виростами поруч зі щіткоподібними клітинами.",
+      "stipe": "Завдовжки 1,5–8 см, пряма або злегка вигнута, порожниста, рогоподібно-жорстка. Вона дротоподібна і тонка, завтовшки 0,5–2 мм, гладенька, суха і часто блискуча, білувата до майже напівпрозорої біля верхівки безпосередньо під шапинкою і швидко темнішає донизу через червонувато-коричневий до чорно-коричневого або чорного. Кільця та вольви немає; основа іноді дрібноопушена і може з'єднуватися з тонкими темно-коричневими або чорними ризоморфами завтовшки 0,1–0,3 мм.",
+      "flesh": "Надзвичайно тонка, близько 0,25–1,5 мм завтовшки в центрі шапинки та ще тонша до краю, біла до блідо-жовтуватої, у ніжці жорстка й гнучка, неамілоїдна. Запах невиразний; смак м'який або невиразний, іноді злегка гіркуватий.",
+      "sporePrint": "Білий до блідо-жовтуватого. Спори розміром 6,5–10 × 3–5 мкм (зрідка до 12 × 5,5 мкм), гладенькі, гіалінові, еліпсоїдні, майже веретеноподібні або краплеподібні, неамілоїдні.",
+      "habitat": "Сапротроф на мертвій, гнилій деревині листяних широколистяних дерев — особливо бука — зокрема на опалих гілочках, прутах, гілках, коренях, моховитих колодах і пнях у лісах, живоплотах, чагарниках і міських парках; лише зрідка на хвойній деревині або ущільненій листковій підстилці. Плодоносить із травня до листопада (у Північній Америці з весни до осені), нерідко рясно після дощів, на свіжих і вологих нейтральних, лужних або помірно кислих ґрунтах.",
+      "uses": "Неїстівний гриб, що не має кулінарної цінності через крихітні, тонкі й жорсткі плодові тіла, хоча про його отруйність невідомо. Історично його зрідка використовували як скромну добавку або гарнір до соусів і страв із дичини.",
+      "confusion": "Marasmius bulliardii дрібніший, більш охристо-коричневий, має менше пластинок і росте на опалому листі листяних дерев, а не на деревині. Marasmius wettsteinii має трохи густіші пластинки й плодоносить на опалій хвої у хвойних лісах. Marasmius capillaris росте поодинці на дубовому листі, а не пучками на деревині, вирізняється гладенькою, рівномірно округлою блідо-жовтаво-коричневою шапинкою з білим центром і тоншою ніжкою завтовшки менше 0,3 мм. У Gymnopus androsaceus пластинки приростають безпосередньо до ніжки без комірця. Tetrapyrgos nigripes має прирослі до злегка збіжних пластинки, темну ніжку з нальотом із крихітних білих волосків і трикутні до зірчастих спори. Marasmius epiphyllus росте на листі, має плоскішу молочно-білу шапинку і дуже вузькі, жилкоподібні пластинки. Забарвлені види з комірцем, такі як оранжевий Marasmius siccus, рожевий Marasmius pulcherripes та іржаво-коричневий Marasmius fulvoferrugineus, відрізняються кольором шапинки.",
+      "notes": "Плодові тіла марцесцентні: у суху погоду вони зморщуються, а після зволоження швидко оживають, продовжуючи розсіювати спори до трьох тижнів — значно довше, ніж більшість типових пластинчастих грибів, — причому викид спор запускається дощем, а не циркадним ритмом. Плодові тіла здатні біоакумулювати важкі метали, зокрема кадмій. Вид виробляє своєрідний позаклітинний фермент — ароматичну пероксигеназу (MroAPO), що становить інтерес для досліджень у галузі біокаталізу та біосенсорів завдяки стабільності в широкому діапазоні pH і в органічних розчинниках. Спостерігалися випадки, коли пісняри-лісовики магнолієві вистилали свої гнізда дротоподібними ніжками цього гриба."
+    },
+    "zh": {
+      "description": "一種小型、纖細的腐生傘菌，常群生或叢生於林地、灌叢、樹籬與公園中腐朽的闊葉樹木材上。廣泛分布且常見於歐洲、北美洲與北亞，在南亞與非洲亦有零星紀錄；經歷乾燥期後遇雨能迅速復甦。",
+      "cap": "寬0.5–2 cm（偶爾可小至0.3 cm），薄而呈膜質，乾燥且平滑。廣凸圓形至半球形或扁平凸圓形，側面常呈平頂且兩側近方形，不久中央即形成臍狀凹陷，有時具微小中央突起。沿著菌褶走向具深褶紋與放射狀溝紋，邊緣呈波狀扇形。幼嫩未展開的菌蓋呈黃褐色，展開後漸淡為白色、淡奶油色或淡粉白色，中央凹陷處顏色略深，呈灰褐色或褐色。菌蓋表面對KOH呈陰性反應。菌蓋表皮為子實層狀，由具短鈍疣突的薄壁掃帚狀細胞組成。",
+      "hymenium": "菌褶稀疏，通常16–22片，無小菌褶，白色至淡奶油色或淡黃色，偶帶粉白色調，老熟後轉為赭色；起初狹窄，向下至邊緣增厚至1–3 mm。菌褶絕不直接著生於菌柄，而是如車輪輻條般自環繞菌柄頂端的小型管狀領圈（collarium）呈放射狀伸出，但部分標本的領圈緊貼菌柄而不易察覺。擔子具四孢子，棒狀；無側囊狀體；緣囊狀體棒狀至近球形，非類澱粉質，頂端具短疣或突起裝飾，並與掃帚狀細胞並存。",
+      "stipe": "長1.5–8 cm，直立或微彎，中空，具角質般的韌性。呈鐵絲狀且細長，粗0.5–2 mm，平滑、乾燥且常具光澤，緊鄰菌蓋下方的頂端呈帶白色至近半透明，向下迅速變深，由紅褐色轉為黑褐色或黑色。無菌環亦無菌托；基部有時具微細絨毛，並可能與粗0.1–0.3 mm的細暗褐色或黑色根狀菌索相連。",
+      "flesh": "極薄，菌蓋中央厚約0.25–1.5 mm，向邊緣更薄，白色至淡黃色，菌柄處強韌柔韌，非類澱粉質。氣味不明顯；味道溫和或不明顯至略帶苦味。",
+      "sporePrint": "白色至淡黃色。孢子6.5–10 × 3–5 µm（偶爾可達12 × 5.5 µm），平滑、無色透明，橢圓形、近紡錘形或果核形，非類澱粉質。",
+      "habitat": "腐生於闊葉樹（特別是山毛櫸）死亡腐朽的木材上，包括森林、樹籬、灌叢與都市公園中的落枝、細枝、樹枝、樹根、長滿苔蘚的倒木與樹樁，極少生於針葉樹材或壓實的落葉層。於5月至11月（北美洲為春季至秋季）出菇，常在降雨後大量出現，見於新鮮至潮濕的中性、鹼性或中度酸性土壤環境。",
+      "uses": "雖未知具毒性，但因子實體微小、單薄且強韌，故不可食且無烹飪價值。歷史上曾偶爾作為肉汁醬或野味料理的點綴配料使用。",
+      "confusion": "Marasmius bulliardii體型更小、色澤較偏赭褐色、菌褶較少，且生長於闊葉樹落葉而非木材上。Marasmius wettsteinii菌褶略密，於針葉林的落針上出菇。Marasmius capillaris單生於櫟樹落葉而非叢生於木材，菌蓋較平滑且均勻圓潤、呈淡黃褐色並帶白色中央，菌柄更細，粗度不足0.3 mm。Gymnopus androsaceus的菌褶不具領圈，直接著生於菌柄。Tetrapyrgos nigripes具有直生至略延生的菌褶、覆有微小白毛的深色菌柄，以及三角形至星形的孢子。Marasmius epiphyllus生長於葉片上，菌蓋較平展呈乳白色，菌褶非常狹窄如脈狀。其他具領圈的有色種類，如橘色的Marasmius siccus、粉紅色的Marasmius pulcherripes以及鐵鏽褐色的Marasmius fulvoferrugineus，皆可依菌蓋顏色區分。",
+      "notes": "子實體具乾縮復甦特性（marcescent）：乾燥天氣時會萎縮，遇水再潤濕後能迅速復原，並持續釋放孢子長達三週，遠長於多數典型傘菌；其孢子釋放由降雨觸發，而非晝夜節律。子實體能生物累積重金屬，尤以鎘為顯著。本種可產生一種獨特的胞外芳香族過氧化酶（MroAPO），因在廣泛pH範圍與有機溶劑中皆具高度穩定性，在生物催化與生物感測器研究中備受關注。曾有觀察紀錄顯示木蘭林鶯會以其鐵絲狀菌柄作為築巢的內襯材料。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus rotula",
+      "author": "Scop.",
+      "year": 1772,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Hypophyllum rotula",
+      "author": "(Scop.) Paulet",
+      "year": 1808,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Omphalia rotula",
+      "author": "(Scop.) Zawadzki",
+      "year": 1835,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Androsaceus rotula",
+      "author": "(Scop.) Pat.",
+      "year": 1887,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Chamaeceras rotula",
+      "author": "(Scop.) Kuntze",
+      "year": 1898,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Merulius collariatus",
+      "author": "With.",
+      "year": 1796,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Micromphale collariatum",
+      "author": "(With.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 285,
+  "citation": "Epicr. syst. mycol. (Upsaliae): 385 (1838) [1836-1838]"
 }
 ];
