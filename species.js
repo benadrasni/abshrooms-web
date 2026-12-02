@@ -290300,5 +290300,827 @@ export const CATALOG = [
       }
     ],
     "reserved": false
+  },
+  {
+    "id": 290,
+    "name": "Hygrophorus ligatus",
+    "author": "(Fr.) Fr.",
+    "citation": "Epicrisis Systematis Mycologici: 320 (1838) [1836–1838]",
+    "family": "Hygrophoraceae",
+    "genus": "Hygrophorus",
+    "order": "Agaricales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Agaricomycetidae",
+      "Agaricales",
+      "Hygrophoraceae",
+      "Hygrophorus"
+    ],
+    "summary": [
+      "Agaricales",
+      "Hygrophoraceae",
+      "Hygrophorus"
+    ],
+    "edibility": "edible",
+    "hymenium": "gills",
+    "where": [
+      "ground"
+    ],
+    "color": [
+      "white",
+      "yellow"
+    ],
+    "capFrom": 3,
+    "capTo": 10,
+    "stipeHeightFrom": 3,
+    "stipeHeightTo": 10,
+    "stipeThickFrom": 1,
+    "stipeThickTo": 2.5,
+    "fruitingFrom": 8,
+    "fruitingTo": 11,
+    "added": "2026-12-02",
+    "label": {
+      "cs": "šťavnatka slizoprstenná",
+      "de": "Schleimigberingter Schneckling",
+      "es": "llenega blanca",
+      "et": "loor-limanutt",
+      "fi": "limarengasvahakas",
+      "fr": "hygrophore à cercle muqueux",
+      "lt": "gleiviažiedė guotė",
+      "no": "gul furuvokssopp",
+      "pl": "wodnicha grubopierścieniowa",
+      "sk": "šťavnačka sliznatoprsteňová",
+      "sv": "slemringad vaxskivling"
+    },
+    "names": {
+      "en": [],
+      "ar": [],
+      "bg": [],
+      "cs": [
+        "šťavnatka svázaná"
+      ],
+      "da": [],
+      "de": [],
+      "es": [
+        "mocosa",
+        "llenega groga"
+      ],
+      "et": [],
+      "fa": [],
+      "fi": [],
+      "fr": [
+        "hygrophore à anneau glutineux"
+      ],
+      "he": [],
+      "hi": [],
+      "hr": [],
+      "hu": [],
+      "id": [],
+      "it": [],
+      "ja": [],
+      "ko": [],
+      "lt": [],
+      "lv": [],
+      "nl": [],
+      "no": [],
+      "pl": [],
+      "pt": [],
+      "ro": [],
+      "ru": [],
+      "sk": [],
+      "sl": [],
+      "sr": [],
+      "sv": [
+        "slemringad vaxing"
+      ],
+      "tr": [],
+      "uk": [],
+      "zh": []
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=192432",
+          "detail": "192432"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/field/Mycobank%20%23/192432"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344548",
+          "detail": "3344548"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q21169734"
+        },
+        {
+          "group": "text",
+          "name": "MykoWeb",
+          "href": "https://www.mykoweb.com/CAF/species/Hygrophorus_gliocyclus.html"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Hygrophorus-gliocyclus/"
+        },
+        {
+          "group": "text",
+          "name": "MycoDB",
+          "href": "https://www.mycodb.fr/fiche.php?genre=Hygrophorus&espece=gliocyclus"
+        },
+        {
+          "group": "text",
+          "name": "Fungipedia",
+          "href": "https://www.fungipedia.org/hongos/hygrophorus-gliocyclus.html"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_slizoprstenn%C3%A1",
+          "detail": "Czech"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Wodnicha_grubopier%C5%9Bcieniowa",
+          "detail": "Polish"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Hygrophorus_gliocyclus",
+          "detail": "Romanian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ca.wikipedia.org/wiki/Llenega_groga",
+          "detail": "Catalan"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Slemringad_vaxskivling",
+          "detail": "Swedish"
+        }
+      ],
+      "cs": [
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Hygrophorus-gliocyclus/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/%C5%A0%C5%A5avnatka_slizoprstenn%C3%A1",
+          "detail": "Czech"
+        }
+      ],
+      "de": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344548",
+          "detail": "3344548"
+        }
+      ],
+      "es": [
+        {
+          "group": "text",
+          "name": "Fungipedia",
+          "href": "https://www.fungipedia.org/hongos/hygrophorus-gliocyclus.html"
+        }
+      ],
+      "et": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://et.wikipedia.org/wiki/Loor-limanutt",
+          "detail": "Estonian"
+        }
+      ],
+      "fi": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344993",
+          "detail": "3344993"
+        }
+      ],
+      "fr": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344993",
+          "detail": "3344993"
+        },
+        {
+          "group": "text",
+          "name": "Mycoquébec",
+          "href": "https://www.mycoquebec.org/bas.php?trie=H&l=l&nom=Hygrophorus%20gliocyclus%20/%20Hygrophore%20%C3%A0%20anneau%20glutineux&tag=Hygrophorus%20gliocyclus&gro=24"
+        }
+      ],
+      "lt": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344993",
+          "detail": "3344993"
+        }
+      ],
+      "no": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344993",
+          "detail": "3344993"
+        }
+      ],
+      "pl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Wodnicha_grubopier%C5%9Bcieniowa",
+          "detail": "Polish"
+        }
+      ],
+      "ro": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Hygrophorus_gliocyclus",
+          "detail": "Romanian"
+        }
+      ],
+      "sk": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344993",
+          "detail": "3344993"
+        }
+      ],
+      "sv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Slemringad_vaxskivling",
+          "detail": "Swedish"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/3344993",
+          "detail": "3344993"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus@400.webp",
+    "plateCredit": {
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_1.webp",
+        "author": "Holger Krisp",
+        "license": "CC BY 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Schleimberingter_Schneckling_Hygrophorus_ligatus.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_2.webp",
+        "author": "Patrick Bayan",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/252623200",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_3.webp",
+        "author": "Alex Heyman",
+        "license": "CC0 1.0",
+        "source": "https://www.inaturalist.org/observations/37603571",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_4.webp",
+        "author": "Garrett Taylor",
+        "license": "CC0 1.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hygrophorus_ligatus_Fr._1572391095.jpg",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_5.webp",
+        "author": "Полина Полежанкина",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/322988222",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "figures": [
+      {
+        "role": "illustration",
+        "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus@1600.webp",
+        "author": "Adrian Benko (Gemini)",
+        "license": "All rights reserved",
+        "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus@1600.webp"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_1.webp",
+        "author": "Holger Krisp",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Schleimberingter_Schneckling_Hygrophorus_ligatus.jpg"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_2.webp",
+        "author": "Patrick Bayan",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/252623200"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_3.webp",
+        "author": "Alex Heyman",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/37603571"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_4.webp",
+        "author": "Garrett Taylor",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hygrophorus_ligatus_Fr._1572391095.jpg"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Hygrophorus_ligatus/Hygrophorus_ligatus_5.webp",
+        "author": "Полина Полежанкина",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/322988222"
+      }
+    ],
+    "text": {
+      "en": {
+        "description": "A robust, fleshy ectomycorrhizal gilled mushroom that fruits solitarily, scattered, or in small groups on calcareous and occasionally siliceous ground beneath conifers, especially pines. Widely distributed across temperate and northern Europe and North America, it is generally uncommon to rare across much of its European range.",
+        "cap": "3–10 cm wide, hemispherical to convex when young with a long-inrolled, smooth margin, expanding to broadly convex, nearly flat, or slightly depressed in age, often with a broad, obtuse umbo and a wavy margin. The smooth, separable pellicle is thickly glutinous when moist and shiny or varnished when dry. Colour ranges from white to ivory or pale cream-yellow with a richer pale yellow, straw-yellow, or yellow-ochre centre, sometimes darkening to yellowish-ochre over the whole cap with age. In youth the margin is joined to the stipe by a clear gelatinous veil. Potassium hydroxide (KOH) stains the cap cuticle transiently ochre-yellow.",
+        "hymenium": "Gills are broadly adnate to decurrent, arched, thick, waxy, and subdistant to distant, with 2–3 tiers of lamellulae and occasional forking or interveining. They are white to ivory-white, pale cream, or yellowish, occasionally with a faint pinkish cast, and have smooth edges. Basidia are elongated cylindric-clavate, four-spored, measuring 50–60 × 6–7 µm, with basal clamp connections. True hymenial cystidia are absent.",
+        "stipe": "3–10 cm long (occasionally to 12 cm) and 1–2.5 cm thick, stout, solid, cylindrical or slightly ventricose, often tapering abruptly at the base or occasionally somewhat swollen below. The surface is white to cream-yellow, dry and finely white-floccose to minutely scaly at the apex, and heavily sheathed below in a thick, clear to yellowish glutinous veil that terminates in a distinct, narrow, evanescent slimy ring zone near the upper part of the stipe.",
+        "flesh": "Thick and compact in the cap centre, abruptly thin toward the margin, soft and somewhat watery, white to pale yellowish beneath the cap cuticle, unchanging when cut. The odour is faint and indistinctive or mildly pleasant, and the taste is mild and sweetish or faintly spicy. With tincture of guaiac the flesh slowly turns bluish-green, and with sulfovanillin it turns reddish-violet.",
+        "sporePrint": "White. Basidiospores are smooth, hyaline, thin-walled, ellipsoid to ovoid-oblong with a distinct apiculus, inamyloid, measuring 7–10 × 4.5–6 µm (occasionally to 11 µm long).",
+        "habitat": "Ectomycorrhizal with conifers, strongly favouring pines (Pinus species such as Scots pine and black pine), primarily on calcareous soils and occasionally on siliceous ground, from lowlands to montane forests; rarely reported near birches in mixed stands. Fruits solitarily, scattered, or in small groups from August to November across temperate Europe, and into mid-to-late winter in mild western North American climates.",
+        "uses": "Edible, though of modest culinary value because of its thick, sticky slime coating and soft, mild flesh. Where collected, the mucilage is wiped or peeled away before cooking, and the fruit bodies are sautéed or preserved in oil, vinegar, or brine.",
+        "confusion": "Hygrophorus eburneus is more slender, pure ivory-white, lacks a glutinous ring zone, has a distinctive odour, and grows under beech rather than pines. Hygrophorus chrysodon is distinguished by bright yellow granules along the cap margin and stipe apex. Hygrophorus discoxanthus associates with beech on calcareous soil, has a strong unpleasant odour, and its gills stain rusty-brown with age. Hygrophorus piceae grows with spruce and lacks a slimy ring. In wet weather, young pale specimens could be mistaken by inexperienced foragers for deadly white Amanita species such as Amanita virosa or Amanita verna, which have free gills, a membranous skirt-like ring, and a basal volva.",
+        "notes": "Widely recorded in European and North American literature under the synonym Hygrophorus gliocyclus. Although locally frequent in some pine woodlands of the Iberian Peninsula and western North America, it is scarce across central and northern Europe, where national red lists assess it as Critically Endangered in the Czech Republic, Vulnerable in Poland and Sweden, and Near Threatened in Finland and Norway."
+      },
+      "ar": {
+        "description": "فطر صفائحي جذري خارجي (إكتوميكوريزي) قوي البنية ولحمي، يُثمر منفرداً أو متفرقاً أو في مجموعات صغيرة على الترب الكلسية وأحياناً السيليسية تحت الأشجار الصنوبرية، ولا سيما الصنوبر. ينتشر على نطاق واسع في أنحاء أوروبا المعتدلة والشمالية وأمريكا الشمالية، غير أنه قليل الشيوع إلى نادر عموماً في معظم نطاقه الأوروبي.",
+        "cap": "القبعة بعرض ٣–١٠ سم، نصف كروية إلى محدبة في الصغر ذات حافة ملساء ملتفة طويلاً نحو الداخل، ثم تتسع لتصبح محدبة عريضة أو شبه مسطحة أو مقعرة قليلاً مع التقدم في العمر، وغالباً ما تحمل حدبة عريضة منفرجة وحافة متموجة. قشرتها الرقيقة الملساء القابلة للانفصال تكون غزيرة اللزوجة عند الرطوبة، ولامعة أو مدهونة كالورنيش عند الجفاف. يتراوح لونها من الأبيض إلى العاجي أو الأصفر الكريمي الباهت مع مركز أشد ثراءً بلون أصفر باهت أو أصفر قشي أو أصفر مغري، وقد تغمق أحياناً لتغدو صفراء مغرية على كامل القبعة مع العمر. في مرحلة الفتوة تتصل الحافة بالساق عبر وشاح هلامي شفاف. يصبغ هيدروكسيد البوتاسيوم (KOH) جليدة القبعة مؤقتاً باللون الأصفر المغري.",
+        "hymenium": "الصفائح متصلة بالساق اتصالاً عريضاً إلى هابطة عليها، مقوسة، سميكة، شمعية، ومتباعدة إلى شبه متباعدة، مع ٢–٣ صفوف من الصفيحات وتفرع أو تعرق بيني عرضي. لونها أبيض إلى أبيض عاجي أو كريمي باهت أو مصفر، وأحياناً بمسحة وردية خفيفة، وحوافها ملساء. الدعامات (الباسيديومات) متطاولة أسطوانية هراوية، رباعية الأبواغ، تقيس ٥٠–٦٠ × ٦–٧ ميكرومتر، ولها مشابك قاعدية. السيستيدات الحقيقية في الغشاء البوغي غائبة.",
+        "stipe": "الساق بطول ٣–١٠ سم (وأحياناً حتى ١٢ سم) وسماكة ١–٢٫٥ سم، متينة، مصمتة، أسطوانية أو منتفخة قليلاً في الوسط، وكثيراً ما تستدق فجأة عند القاعدة أو تنتفخ قليلاً في الأسفل أحياناً. سطحها أبيض إلى أصفر كريمي، جاف ومغطى بزغب أبيض دقيق إلى حراشف صغيرة عند القمة، ومغلف بكثافة في الأسفل بوشاح لزج سميك شفاف إلى مصفر ينتهي بنطاق حلقي لزج واضح وضيق وسريع الزوال قرب الجزء العلوي من الساق.",
+        "flesh": "اللحم سميك ومتماسك في مركز القبعة، ويستدق فجأة نحو الحافة، طري ومائي بعض الشيء، أبيض إلى مصفر باهت أسفل جليدة القبعة، ولا يتغير لونه عند القطع. الرائحة خفيفة وغير مميزة أو لطيفة باعتدال، والطعم معتدل وحلو خفيف أو متبل قليلاً. يتحول اللحم ببطء إلى أخضر مزرق مع صبغة الغواياك، وإلى بنفسجي محمر مع السلفوفانيلين.",
+        "sporePrint": "أبيض. الأبواغ الدعامية ملساء، شفافة، رقيقة الجدار، إهليلجية إلى بيضوية متطاولة ذات نتوء قاعدي واضح، غير نشوية (غير أميلويدية)، وتقيس ٧–١٠ × ٤٫٥–٦ ميكرومتر (وأحياناً حتى ١١ ميكرومتر طولاً).",
+        "habitat": "متكافل جذرياً خارجياً (إكتوميكوريزي) مع الصنوبريات، مع تفضيل قوي لأشجار الصنوبر (أنواع جنس Pinus مثل الصنوبر البري والصنوبر الأسود)، أساساً على الترب الكلسية وأحياناً على الأراضي السيليسية، من الأراضي المنخفضة إلى الغابات الجبلية؛ وقد سُجّل نادراً قرب أشجار البتولا في الغابات المختلطة. يُثمر منفرداً أو متفرقاً أو في مجموعات صغيرة من أغسطس إلى نوفمبر في أوروبا المعتدلة، ويمتد حتى منتصف الشتاء وأواخره في المناخات المعتدلة لغرب أمريكا الشمالية.",
+        "uses": "صالح للأكل، وإن كانت قيمته الغذائية متواضعة بسبب طبقته اللزجة السميكة الدبقة ولحمه الطري المعتدل. في المناطق التي يُجمع فيها، تُمسح المادة المخاطية أو تُقشّر قبل الطهي، وتُقلّب الأجسام الثمرية في الزيت أو تُحفظ في الزيت أو الخل أو المحلول الملحي.",
+        "confusion": "يتميز Hygrophorus eburneus بكونه أنحف وأبيض عاجياً خالصاً، ويفتقر إلى النطاق الحلقي اللزج، وله رائحة مميزة، وينمو تحت الزان بدلاً من الصنوبر. ويُفرَّق Hygrophorus chrysodon بوجود حبيبات صفراء زاهية على طول حافة القبعة وقمة الساق. ويرتبط Hygrophorus discoxanthus بالزان على الترب الكلسية، وله رائحة قوية كريهة، وتتبقع صفائحه بالبني الصدئ مع التقدم في العمر. أما Hygrophorus piceae فينمو مع التنوب ويفتقر إلى الحلقة اللزجة. في الطقس الرطب، قد يخلط الجامعون غير المتمرسين بين العينات الفتية الباهتة وأنواع جنس Amanita البيضاء القاتلة مثل Amanita virosa أو Amanita verna، التي تمتلك صفائح حرة وحلقة غشائية تشبه التنورة وفولفا قاعدية.",
+        "notes": "سُجّل هذا النوع على نطاق واسع في المؤلفات الأوروبية والأمريكية الشمالية تحت المرادف Hygrophorus gliocyclus. ورغم شيوعه محلياً في بعض غابات الصنوبر في شبه الجزيرة الإيبيرية وغرب أمريكا الشمالية، فإنه نادر في وسط أوروبا وشمالها، حيث تصنفه القوائم الحمراء الوطنية ضمن فئة مهدد بالانقراض بشكل حرج (Critically Endangered) في جمهورية التشيك، ومعرض للخطر (Vulnerable) في بولندا والسويد، وقريب من الخطر (Near Threatened) في فنلندا والنرويج."
+      },
+      "bg": {
+        "description": "Едра, месеста ектомикоризна ламелна гъба, която плододава поединично, разпръснато или на малки групи върху варовити, а понякога и върху силикатни почви под иглолистни дървета, особено борове. Широко разпространена е в умерената и северната част на Европа и Северна Америка, но в по-голямата част от европейския си ареал е като цяло необичайна до рядка.",
+        "cap": "Гуглата е широка 3–10 см, в младост полукълбовидна до изпъкнала с дълго подвит, гладък ръб, по-късно се разперва до широко изпъкнала, почти плоска или леко вдлъбната в старост, често с широка, тъпа гърбица и вълновиден ръб. Гладката, обелваща се кожица е дебело слузеста при влажно време и лъскава или като лакирана при сухо. Оцветяването варира от бяло до цвят на слонова кост или бледо кремавожълто с по-наситено бледожълт, сламеножълт или жълто-охрен център, като с възрастта понякога потъмнява до жълтеникаво-охрено по цялата гугла. В младост ръбът е свързан с пънчето чрез прозрачно желатинозно покривало. Калиевата основа (KOH) оцветява кожицата на гуглата преходно в охреножълто.",
+        "hymenium": "Ламелите са широко прираснали до низбягащи, дъговидни, дебели, восъчни и сравнително редки до редки, с 2–3 реда ламелули и спорадично вилужно разклоняване или напречни жилки. Те са бели до цвят на слонова кост, бледокремави или жълтеникави, понякога със слаб розов оттенък, и имат гладки остриета. Базидиите са удължено цилиндрично-бухалковидни, четириспорови, с размери 50–60 × 6–7 мкм, с базални катарами. Истински химениални цистиди липсват.",
+        "stipe": "Пънчето е дълго 3–10 см (понякога до 12 см) и дебело 1–2,5 см, масивно, плътно, цилиндрично или леко издуто в средата, в основата често рязко изтънено или понякога слабо задебелено надолу. Повърхността е бяла до кремавожълта, при върха суха и фино бяло-памучеста до ситнолюспеста, а надолу обилно обвита в дебело, прозрачно до жълтеникаво желатинозно покривало, което завършва с отчетлива, тясна, нетрайна слузеста пръстеновидна зона в горната част на пънчето.",
+        "flesh": "Месото е дебело и плътно в центъра на гуглата, рязко тънко към ръба, меко и донякъде воднисто, бяло до бледожълтеникаво под кожицата на гуглата, непроменящо цвета си при разрез. Миризмата е слаба и нехарактерна или леко приятна, а вкусът е мек и сладникав или слабо пикантен. С гваякова тинктура месото бавно се оцветява в синкавозелено, а със сулфованилин — в червеновиолетово.",
+        "sporePrint": "Споровият прашец е бял. Базидиоспорите са гладки, хиалинни, тънкостенни, елипсоидни до яйцевидно-продълговати с отчетлив апикулус, неамилоидни, с размери 7–10 × 4,5–6 мкм (понякога до 11 мкм дължина).",
+        "habitat": "Ектомикоризна с иглолистни дървета, със силно предпочитание към борове (видове от род Pinus, като бял бор и черен бор), предимно на варовити почви и понякога на силикатни терени, от низините до планинските гори; рядко се съобщава в близост до брези в смесени насаждения. Плододава поединично, разпръснато или на малки групи от август до ноември в умерена Европа, а в мекия климат на западната част на Северна Америка — и до средата и края на зимата.",
+        "uses": "Ядлива, макар и със скромна кулинарна стойност заради дебелата, лепкава слузеста обвивка и мекото месо с нежен вкус. Там, където се събира, слузта се избърсва или обелва преди готвене, а плодните тела се задушават или консервират в олио, оцет или саламура.",
+        "confusion": "Hygrophorus eburneus е по-стройна, чисто бяла с цвят на слонова кост, няма слузеста пръстеновидна зона, притежава характерна миризма и расте под бук вместо под борове. Hygrophorus chrysodon се отличава по ярко жълтите зрънца по ръба на гуглата и върха на пънчето. Hygrophorus discoxanthus се среща под бук на варовити почви, има силна неприятна миризма, а ламелите му се обагрят ръждивокафяво с възрастта. Hygrophorus piceae расте със смърч и няма слузест пръстен. При влажно време неопитните гъбари могат да сбъркат младите бледи екземпляри със смъртоносно отровни бели видове от род Amanita, като бяла леплива мухоморка (Amanita virosa) или пролетна мухоморка (Amanita verna), които имат свободни ламели, ципесто полично пръстенче и базална волва.",
+        "notes": "В европейската и северноамериканската литература се отбелязва широко под синонима Hygrophorus gliocyclus. Макар да е локално честа в някои борови гори на Иберийския полуостров и западната част на Северна Америка, в Централна и Северна Европа е рядка, където националните червени списъци я оценяват като критично застрашен вид (Critically Endangered) в Чехия, уязвим (Vulnerable) в Полша и Швеция и почти застрашен (Near Threatened) във Финландия и Норвегия."
+      },
+      "cs": {
+        "description": "Statná, masitá ektomykorhizní lupenatá houba, která plodí jednotlivě, roztroušeně nebo v malých skupinách na vápnité a občas i na křemičité půdě pod jehličnany, zejména pod borovicemi. Je široce rozšířená v mírné a severní Evropě a v Severní Americe, přičemž ve většině svého evropského areálu bývá nehojná až vzácná.",
+        "cap": "3–10 cm široký, v mládí polokulovitý až vyklenutý s dlouho podvinutým, hladkým okrajem, později se rozprostírá do široce vyklenutého, téměř plochého nebo uprostřed mírně prohloubeného tvaru, často se širokým tupým hrbolem a zvlněným okrajem. Hladká, slupitelná pokožka je za vlhka silně slizká a za sucha lesklá nebo jakoby lakovaná. Zbarvení přechází od bílé přes slonovinovou k bledě krémově žluté se sytějším bledě žlutým, slámově žlutým nebo žlutookrovým středem, stářím někdy na celém klobouku tmavne do žlutookrové. V mládí spojuje okraj klobouku se třeněm průsvitné rosolovité vélum. Hydroxid draselný (KOH) zbarvuje pokožku klobouku přechodně okrově žlutě.",
+        "hymenium": "Lupeny jsou široce připojené až sbíhavé, obloukovité, tlusté, voskovité a poněkud řídké až řídké, se 2–3 řadami kratších lupénků a občasným větvením nebo žilkovitým propojováním. Jsou bílé až slonovinově bílé, bledě krémové nebo nažloutlé, občas se slabým narůžovělým nádechem, a mají hladké ostří. Bazidie jsou protáhle válcovitě kyjovité, čtyřvýtrusé, o rozměrech 50–60 × 6–7 µm a s bazálními přezkami. Pravé hymeniální cystidy chybějí.",
+        "stipe": "3–10 cm dlouhý (výjimečně až 12 cm) a 1–2,5 cm tlustý, statný, plný, válcovitý nebo mírně břichatý, k bázi se často náhle zužuje nebo bývá dole občas poněkud ztlustlý. Povrch je bílý až krémově žlutý, na vrcholu suchý a jemně bíle vločkatý až drobně šupinkatý, níže silně obalený tlustým, průsvitným až nažloutlým slizkým závojem, který v horní části třeně končí zřetelnou, úzkou, pomíjivou slizkou prstenovitou zónou.",
+        "flesh": "Ve středu klobouku tlustá a pevná, k okraji se náhle ztenčující, měkká a poněkud vodnatá, bílá až bledě nažloutlá pod pokožkou klobouku, na řezu neměnná. Vůně je slabá a nevýrazná nebo jemně příjemná a chuť mírná a nasládlá či slabě kořenitá. Guajakovou tinkturou se dužnina pomalu zbarvuje modrozeleně a sulfovanilinem červenofialově.",
+        "sporePrint": "Bílý. Bazidiospory jsou hladké, hyalinní, tenkostěnné, elipsoidní až vejčitě podlouhlé se zřetelným apikulem, neamyloidní, měří 7–10 × 4,5–6 µm (ojediněle až 11 µm na délku).",
+        "habitat": "Ektomykorhizní s jehličnany, výrazně upřednostňuje borovice (druhy rodu Pinus, jako borovice lesní a borovice černá), především na vápnitých půdách a občas na křemičitém podloží, od nížin až po horské lesy; vzácně je udávána u bříz ve smíšených porostech. Plodí jednotlivě, roztroušeně nebo v malých skupinách od srpna do listopadu v mírném pásu Evropy a v mírných oblastech západní Severní Ameriky až do poloviny či konce zimy.",
+        "uses": "Jedlá, i když kulinářsky jen skromné hodnoty kvůli silné, lepkavé slizké vrstvě a měkké, nevýrazné dužnině. Tam, kde se sbírá, se sliz před kuchyňskou úpravou otře nebo sloupne a plodnice se restují nebo nakládají do oleje, octa či slaného nálevu.",
+        "confusion": "Šťavnatka slonovinová (Hygrophorus eburneus) je štíhlejší, čistě slonovinově bílá, postrádá slizkou prstenovitou zónu, má výraznou vůni a roste pod buky nikoli pod borovicemi. Šťavnatka žlutolemá (Hygrophorus chrysodon) se vyznačuje jasně žlutými zrníčky při okraji klobouku a na vrcholu třeně. Šťavnatka rezavějící (Hygrophorus discoxanthus) je vázána na buky na vápnitých půdách, má silný nepříjemný pach a její lupeny se stářím zbarvují rezavě hnědě. Hygrophorus piceae roste se smrky a postrádá slizký prsten. Za vlhkého počasí by nezkušení houbaři mohli mladé světlé plodnice zaměnit se smrtelně jedovatými bílými druhy rodu Amanita, jako je muchomůrka jízlivá (Amanita virosa) nebo muchomůrka jarní (Amanita verna), které mají volné lupeny, blanitý sukénkovitý prsten a pochvu na bázi třeně.",
+        "notes": "V evropské i severoamerické literatuře je široce uváděna pod synonymem Hygrophorus gliocyclus. Ačkoli je místy hojná v některých borových lesích Pyrenejského poloostrova a západní Severní Ameriky, ve střední a severní Evropě je vzácná a národní červené seznamy ji hodnotí jako kriticky ohrožený druh (Critically Endangered) v České republice, zranitelný druh (Vulnerable) v Polsku a Švédsku a téměř ohrožený druh (Near Threatened) ve Finsku a Norsku."
+      },
+      "da": {
+        "description": "En kraftig, kødfuld, ektomykorrhizadannende lamelsvamp, der sætter frugtlegemer enkeltvis, spredt eller i små grupper på kalkrig og lejlighedsvis kiselholdig jordbund under nåletræer, især fyr. Den er vidt udbredt i tempereret og nordligt Europa samt Nordamerika, men er generelt mindre almindelig til sjælden i store dele af sit europæiske udbredelsesområde.",
+        "cap": "3–10 cm bred, som ung halvkugleformet til hvælvet med længe indrullet, glat rand, senere bredt hvælvet, næsten flad eller svagt nedtrykt med alderen, ofte med en bred, stump pukkel og en bølget rand. Den glatte, aftagelige hathud er tykt slimet i fugtigt vejr og skinnende eller lakeret som tør. Farven spænder fra hvid til elfenbenshvid eller blegt flødegul med en kraftigere bleg gul, strågul eller gulokker midte, sommetider mørknende til gulokker over hele hatten med alderen. Som ung er randen forbundet til stokken af et klart, geléagtigt slør. Kaliumhydroxid (KOH) farver hathuden forbigående okkergul.",
+        "hymenium": "Lamellerne er bredt tilvoksede til nedløbende, buede, tykke, voksagtige og temmelig fjerne til fjerne, med 2–3 rækker kortlameller og lejlighedsvis gaffeldeling eller tværribber. De er hvide til elfenbenshvide, blegt cremefarvede eller gullige, af og til med et svagt lyserødt skær, og har glatte ægge. Basidierne er langstrakte, cylindrisk-kølleformede, fire-sporede, 50–60 × 6–7 µm, med basale øskner. Ægte hymeniale cystider mangler.",
+        "stipe": "3–10 cm høj (lejlighedsvis op til 12 cm) og 1–2,5 cm tyk, kraftig, kompakt, cylindrisk eller svagt buget, ofte brat tilspidset ved basis eller af og til noget opsvulmet forneden. Overfladen er hvid til flødegul, tør og fint hvidfnugget til småskællet i toppen, og forneden kraftigt beklædt med en tyk, klar til gullig skede af slimet slør, der afsluttes i en tydelig, smal, flygtig slimet ringzone nær den øverste del af stokken.",
+        "flesh": "Tykt og fast i hattens midte, brat tyndt ud mod randen, blødt og noget vandigt, hvidt til blegt gulligt under hathuden, uforanderligt ved gennemskæring. Lugten er svag og ukarakteristisk eller mildt behagelig, og smagen er mild og sødlig eller svagt krydret. Med guajaktinktur bliver kødet langsomt blågrønt, og med sulfovanillin bliver det rødviolet.",
+        "sporePrint": "Hvidt. Basidiosporerne er glatte, hyaline, tyndvæggede, ellipsoide til ægformet-aflange med en tydelig apiculus, inamyloide, og måler 7–10 × 4,5–6 µm (lejlighedsvis op til 11 µm lange).",
+        "habitat": "Ektomykorrhizadannende med nåletræer, med stærk forkærlighed for fyr (Pinus-arter såsom skovfyr og sortfyr), hovedsageligt på kalkrig jord og lejlighedsvis på kiselholdig bund, fra lavland til bjergskove; sjældent angivet nær birk i blandede bevoksninger. Danner frugtlegemer enkeltvis, spredt eller i små grupper fra august til november i tempereret Europa, og ind i midt- til senvinter i milde klimaer i det vestlige Nordamerika.",
+        "uses": "Spiselig, men af beskeden kulinarisk værdi på grund af det tykke, klæbrige slimlag og det bløde, milde kød. Hvor den samles, tørres eller trækkes slimen af før tilberedning, og frugtlegemerne steges på pande eller konserveres i olie, eddike eller saltlage.",
+        "confusion": "Hygrophorus eburneus er slankere, rent elfenbenshvid, mangler en slimet ringzone, har en karakteristisk lugt og vokser under bøg frem for fyr. Gulfnugget sneglehat (Hygrophorus chrysodon) kendes på de klart gule korn langs hatranden og stoktoppen. Hygrophorus discoxanthus er knyttet til bøg på kalkbund, har en kraftig ubehagelig lugt, og dens lameller anløber rustbrunt med alderen. Hygrophorus piceae vokser med gran og mangler en slimet ring. I fugtigt vejr kan unge, blege eksemplarer af uerfarne samlere forveksles med dødeligt giftige hvide Amanita-arter som snehvid fluesvamp (Amanita virosa) eller Amanita verna, der har frie lameller, en hindeagtig skørtagtig ring og en slire ved basis.",
+        "notes": "Vidt omtalt i europæisk og nordamerikansk litteratur under synonymet Hygrophorus gliocyclus. Selv om den er lokalt hyppig i visse fyrreskove på Den Iberiske Halvø og i det vestlige Nordamerika, er den fåtallig i Mellem- og Nordeuropa, hvor nationale rødlister vurderer den som kritisk truet (Critically Endangered) i Tjekkiet, sårbar (Vulnerable) i Polen og Sverige, samt næsten truet (Near Threatened) i Finland og Norge."
+      },
+      "de": {
+        "description": "Ein kräftiger, fleischiger, ektomykorrhizabildender Blätterpilz, der einzeln, zerstreut oder in kleinen Gruppen auf kalkhaltigem und gelegentlich auf silikatischem Boden unter Nadelbäumen, besonders Kiefern, fruktifiziert. Er ist im gemäßigten und nördlichen Europa sowie in Nordamerika weit verbreitet, jedoch in weiten Teilen seines europäischen Verbreitungsgebiets im Allgemeinen selten bis zerstreut.",
+        "cap": "3–10 cm breit, jung halbkugelig bis gewölbt mit lange eingerolltem, glattem Rand, im Alter breit gewölbt, fast flach oder leicht niedergedrückt ausbreitend, oft mit einem breiten, stumpfen Buckel und welligem Rand. Die glatte, abziehbare Huthaut ist bei Feuchtigkeit dick schleimig und trocken glänzend oder wie lackiert. Die Farbe reicht von Weiß über Elfenbeinweiß bis Blasscremegelb mit kräftiger blassgelber, strohgelber oder gelbockerlicher Mitte; im Alter dunkelt bisweilen der gesamte Hut zu Gelblichocker nach. In der Jugend ist der Hutrand durch ein klares, gallertartiges Velum mit dem Stiel verbunden. Kaliumhydroxid (KOH) färbt die Huthaut vorübergehend ockergelb.",
+        "hymenium": "Lamellen breit angewachsen bis herablaufend, bogenförmig, dick, wachsartig und mäßig entfernt bis entfernt stehend, mit 2–3 Zwischenlamellen-Längen sowie gelegentlichen Gabelungen oder Querverbindungen. Sie sind weiß bis elfenbeinweiß, blass cremefarben oder gelblich, gelegentlich mit einem schwachen rosa Schimmer, und besitzen glatte Schneiden. Die Basidien sind verlängert zylindrisch-keulig, viersporig, messen 50–60 × 6–7 µm und tragen basale Schnallen. Echte Hymenialzystiden fehlen.",
+        "stipe": "3–10 cm lang (gelegentlich bis 12 cm) und 1–2,5 cm dick, stämmig, voll, zylindrisch oder leicht bauchig, an der Basis oft abrupt verjüngt oder unten gelegentlich etwas verdickt. Die Oberfläche ist weiß bis cremegelb, an der Spitze trocken und fein weißflockig bis winzig schuppig sowie weiter unten kräftig von einem dicken, klaren bis gelblichen Schleimvelum bescheidet, das im oberen Teil des Stiels in einer deutlichen, schmalen, vergänglichen schleimigen Ringzone endet.",
+        "flesh": "In der Hutmitte dick und fest, zum Rand hin abrupt dünn werdend, weich und etwas wässrig, unter der Huthaut weiß bis blassgelblich, im Schnitt unveränderlich. Der Geruch ist schwach und unauffällig oder mild angenehm, der Geschmack mild und süßlich oder schwach würzig. Mit Guajaktinktur verfärbt sich das Fleisch langsam blaugrün, mit Sulfovanillin rotviolett.",
+        "sporePrint": "Weiß. Die Basidiosporen sind glatt, hyalin, dünnwandig, ellipsoid bis eiförmig-länglich mit deutlichem Apikulus, inamyloid und messen 7–10 × 4,5–6 µm (gelegentlich bis 11 µm lang).",
+        "habitat": "Ektomykorrhizabildend mit Nadelbäumen, mit deutlicher Bevorzugung von Kiefern (Pinus-Arten wie Waldkiefer und Schwarzkiefer), vorwiegend auf kalkhaltigen Böden und gelegentlich auf silikatischem Untergrund, vom Tiefland bis in Bergwälder; selten in Mischbeständen in der Nähe von Birken gemeldet. Fruktifiziert einzeln, zerstreut oder in kleinen Gruppen von August bis November im gemäßigten Europa sowie bis in den mittleren bis späten Winter in milden Klimaten des westlichen Nordamerika.",
+        "uses": "Essbar, aufgrund der dicken, klebrigen Schleimschicht und des weichen, milden Fleisches jedoch nur von mäßigem kulinarischem Wert. Wo er gesammelt wird, wischt oder zieht man den Schleim vor der Zubereitung ab und brät die Fruchtkörper an oder legt sie in Öl, Essig oder Salzlake ein.",
+        "confusion": "Hygrophorus eburneus ist schlanker, rein elfenbeinweiß, besitzt keine schleimige Ringzone, hat einen charakteristischen Geruch und wächst unter Buchen statt unter Kiefern. Der Goldzahn-Schneckling (Hygrophorus chrysodon) unterscheidet sich durch leuchtend gelbe Körnchen entlang des Hutrands und an der Stielspitze. Hygrophorus discoxanthus ist an Buchen auf Kalkboden gebunden, riecht stark unangenehm und seine Lamellen verfärben sich im Alter rostbraun. Hygrophorus piceae wächst bei Fichten und besitzt keinen schleimigen Ring. Bei feuchter Witterung könnten unerfahrene Sammler junge, blasse Fruchtkörper mit tödlich giftigen weißen Knollenblätterpilzen (Gattung Amanita) wie dem Kegelhütigen Knollenblätterpilz (Amanita virosa) oder dem Frühlings-Knollenblätterpilz (Amanita verna) verwechseln, die jedoch freie Lamellen, einen häutigen, rockartigen Ring und eine knollige Scheide (Volva) an der Stielbasis aufweisen.",
+        "notes": "In der europäischen und nordamerikanischen Literatur wird die Art vielfach unter dem Synonym Hygrophorus gliocyclus geführt. Obwohl sie in einigen Kiefernwäldern der Iberischen Halbinsel und des westlichen Nordamerika lokal häufig ist, kommt sie in Mittel- und Nordeuropa nur spärlich vor; nationale Rote Listen stufen sie in der Tschechischen Republik als vom Aussterben bedroht (Critically Endangered), in Polen und Schweden als gefährdet (Vulnerable) sowie in Finnland und Norwegen als Art der Vorwarnliste (Near Threatened) ein."
+      },
+      "es": {
+        "description": "Seta de láminas robusta, carnosa y ectomicorrícica que fructifica solitaria, dispersa o en pequeños grupos sobre suelo calcáreo y ocasionalmente silíceo bajo coníferas, especialmente pinos. Ampliamente distribuida por la Europa templada y septentrional y por Norteamérica, resulta por lo general poco común o rara en gran parte de su área europea.",
+        "cap": "3–10 cm de anchura, hemisférico a convexo de joven con el margen liso y largamente enrollado, abriéndose hasta anchamente convexo, casi plano o ligeramente deprimido con la edad, a menudo con un mamelón ancho y obtuso y el margen ondulado. La cutícula, lisa y separable, es densamente glutinosa en tiempo húmedo y brillante o barnizada en seco. El color varía de blanco a marfil o amarillo crema pálido, con el centro más intenso de color amarillo pálido, amarillo paja o amarillo ocre, oscureciéndose en ocasiones a ocre amarillento por todo el sombrero con la edad. En la juventud, el margen está unido al pie por un velo gelatinoso transparente. El hidróxido de potasio (KOH) tiñe la cutícula del sombrero de amarillo ocre de forma transitoria.",
+        "hymenium": "Láminas anchamente adnatas a decurrentes, arqueadas, gruesas, céreas y subdistantes a distantes, con 2–3 series de lamélulas y bifurcaciones o interconexiones venosas ocasionales. Son blancas a blanco marfil, crema pálido o amarillentas, en ocasiones con un tenue matiz rosado, y de arista lisa. Los basidios son alargados, cilíndrico-claviformes, tetraspóricos, de 50–60 × 6–7 µm y con fíbulas basales. Carece de cistidios himeniales verdaderos.",
+        "stipe": "3–10 cm de largo (ocasionalmente hasta 12 cm) y 1–2,5 cm de grosor, robusto, macizo, cilíndrico o ligeramente ventricoso, a menudo bruscamente atenuado en la base u ocasionalmente algo engrosado hacia abajo. La superficie es blanca a amarillo crema, seca y finamente blanco-flocosa a diminutamente escamosa en el ápice, y densamente envainada por debajo en un velo glutinoso espeso, transparente a amarillento, que termina cerca de la parte superior del pie en una zona anular viscosa nítida, estrecha y evanescente.",
+        "flesh": "Gruesa y compacta en el centro del sombrero, bruscamente delgada hacia el margen, blanda y algo acuosa, blanca a amarillenta pálida bajo la cutícula del sombrero e inmutable al corte. El olor es débil e indistinto o suavemente agradable, y el sabor es suave y dulzón o ligeramente especiado. Con tintura de guayaco la carne vira lentamente a verde azulado, y con sulfovainillina se torna rojo violáceo.",
+        "sporePrint": "Blanca. Las basidiosporas son lisas, hialinas, de pared delgada, elipsoidales a ovoides-oblongas con un apículo patente, inamiloides y miden 7–10 × 4,5–6 µm (ocasionalmente hasta 11 µm de longitud).",
+        "habitat": "Ectomicorrícica con coníferas, con marcada predilección por los pinos (especies de Pinus como el pino albar y el pino laricio), principalmente sobre suelos calcáreos y ocasionalmente sobre terreno silíceo, desde tierras bajas hasta bosques montanos; raramente citada cerca de abedules en masas mixtas. Fructifica solitaria, dispersa o en pequeños grupos de agosto a noviembre en la Europa templada, y hasta mediados o finales del invierno en climas templados del oeste de Norteamérica.",
+        "uses": "Comestible, aunque de modesto valor culinario debido a su espesa capa viscosa y pegajosa y a su carne blanda y suave. Allí donde se recolecta, se limpia o se pela el mucílago antes de cocinarla, y los carpóforos se saltean o se conservan en aceite, vinagre o salmuera.",
+        "confusion": "Hygrophorus eburneus es más esbelto, de color blanco marfil puro, carece de zona anular glutinosa, desprende un olor característico y crece bajo hayas en lugar de bajo pinos. El higróforo de dientes dorados (Hygrophorus chrysodon) se distingue por sus gránulos amarillo vivo a lo largo del margen del sombrero y en el ápice del pie. Hygrophorus discoxanthus se asocia a hayas sobre suelo calcáreo, tiene un olor fuerte y desagradable y sus láminas se manchan de pardo herrumbroso con la edad. Hygrophorus piceae crece con píceas y carece de anillo viscoso. En tiempo húmedo, los ejemplares jóvenes y pálidos podrían ser confundidos por recolectores inexpertos con especies mortales de amanitas blancas (género Amanita), como la cicuta fétida (Amanita virosa) o la cicuta blanca (Amanita verna), que presentan láminas libres, un anillo membranoso a modo de faldellín y una volva basal.",
+        "notes": "Ampliamente registrada en la bibliografía europea y norteamericana bajo el sinónimo Hygrophorus gliocyclus. Aunque resulta localmente frecuente en algunos pinares de la península ibérica y del oeste de Norteamérica, es escasa en Europa central y septentrional, donde las listas rojas nacionales la evalúan como en peligro crítico (Critically Endangered) en la República Checa, vulnerable (Vulnerable) en Polonia y Suecia, y casi amenazada (Near Threatened) en Finlandia y Noruega."
+      },
+      "et": {
+        "description": "Tugeva ja lihaka viljakehaga ektomükoriisat moodustav lehikseen, mis viljub üksikult, hajusalt või väikeste rühmadena lubjarikkal ja vahel ka silikaatsel pinnasel okaspuude, eriti mändide all. Laialt levinud parasvöötme ja Põhja-Euroopas ning Põhja-Ameerikas, kuid suuremas osas oma Euroopa levilast üldiselt vähearvukas kuni haruldane.",
+        "cap": "3–10 cm lai, noorena poolkerajas kuni kumer kaua sissepoole keerdunud sileda servaga, vananedes laialt kumer, peaaegu lame või keskelt kergelt nõgus, sageli laia tömbi keskkühmu ja lainja servaga. Sile, eraldatav kübaranahk on niiskena paksult limane ja kuivana läikiv või lakitud ilmega. Värvus ulatub valgest elevandiluuvalge või kahvatukreemikaskollaseni, kusjuures keskosa on intensiivsemalt kahvatukollane, õlgkollane või kollakasooker; vananedes võib kogu kübar tumeneda kollakasookriks. Noorena ühendab kübara serva jalaga läbipaistev sültjas loor. Kaaliumhüdroksiid (KOH) värvib kübaranaha ajutiselt ookerkollaseks.",
+        "hymenium": "Eoslehed on laialt külgekasvanud kuni jalale laskuvad, kaarjad, paksud, vahajad ja hõredapoolsed kuni hõredad, 2–3 lühieoslehtede rea ning aeg-ajalt esineva harunemise või ristsoontega. Need on valged kuni elevandiluuvalged, kahvatukreemikad või kollakad, vahel õrna roosaka varjundiga, sileda servaga. Basiidiumid on piklikult silinderjas-nuiajad, neljaeoselised, mõõtmetega 50–60 × 6–7 µm, basaalsete pannaldega. Tõelised hümeeniumitsüstiidid puuduvad.",
+        "stipe": "3–10 cm pikk (vahel kuni 12 cm) ja 1–2,5 cm paks, tüse, täis, silinderjas või kergelt kõhukas, sageli alusel järsult ahenev või vahel allosas veidi jämenenud. Pind on valge kuni kreemikaskollane, tipust kuiv ja peenelt valgeebemeline kuni peensoomuseline ning altpoolt ümbritsetud paksu, läbipaistva kuni kollaka limaja tupega, mis lõpeb jala ülaosa lähedal selge, kitsa ja kaduva limarõngavöötmega.",
+        "flesh": "Kübara keskosas paks ja tihe, serva suunas järsult õhenev, pehme ja mõnevõrra vesine, valge kuni kübaranaha all kahvatukollakas, lõikepinnal muutumatu. Lõhn on nõrk ja ebamäärane või mahedalt meeldiv, maitse mahe ja magusavõitu või õrnalt vürtsikas. Guajakktinktuuriga värvub seeneliha aeglaselt sinakasroheliseks ning sulfovanilliiniga punakasvioletseks.",
+        "sporePrint": "Valge. Basiidieosed on siledad, värvitud, õhukeseseinalised, ellipsoididest kuni munajas-piklikeni selge apikulusega, mitteamüloidsed, mõõtmetega 7–10 × 4,5–6 µm (vahel kuni 11 µm pikad).",
+        "habitat": "Moodustab ektomükoriisat okaspuudega, eelistades tugevalt mände (Pinus-liike, nagu harilik mänd ja must mänd), kasvades peamiselt lubjarikastel muldadel ja vahel silikaatsel pinnasel madalikest mägimetsadeni; segapuistutes harva teatatud ka kaskede lähedusest. Viljub üksikult, hajusalt või väikeste rühmadena augustist novembrini parasvöötme Euroopas ning Põhja-Ameerika lääneosa pehme kliimaga aladel kuni kesk- ja hilistalveni.",
+        "uses": "Söödav, kuid tagasihoidliku kulinaarse väärtusega oma paksu kleepuva limakihi ning pehme ja maheda seeneliha tõttu. Seal, kus teda korjatakse, pühitakse või kooritakse lima enne valmistamist maha ning viljakehi praetakse või säilitatakse õlis, äädikas või soolvees.",
+        "confusion": "Hygrophorus eburneus on saledam, puhtalt elevandiluuvalge, ilma limarõngavöötmeta, iseloomuliku lõhnaga ning kasvab mändide asemel pöögi all. Hygrophorus chrysodon eristub kübara serval ja jalatipul asuvate erkkollaste terakeste poolest. Hygrophorus discoxanthus on seotud pöögiga lubjarikkal mullal, tal on tugev ebameeldiv lõhn ja tema eoslehed muutuvad vananedes roostepruunilaiguliseks. Hygrophorus piceae kasvab kuuse all ja tal puudub limarõngas. Niiske ilmaga võivad kogenematud korjajad noori kahvatuid eksemplare segi ajada surmavalt mürgiste valgete kärbseseeneliikidega, nagu valge kärbseseen (Amanita virosa) või haisev kärbseseen (Amanita verna), millel on vabad eoslehed, kilejas seelikutaoline rõngas ja tupp jala alusel.",
+        "notes": "Euroopa ja Põhja-Ameerika kirjanduses sageli registreeritud sünonüümi Hygrophorus gliocyclus all. Kuigi see liik on Pürenee poolsaare ja Põhja-Ameerika lääneosa mõnedes männikutes kohati sage, on ta Kesk- ja Põhja-Euroopas haruldane, kus riiklikud punased nimestikud liigitavad selle Tšehhis äärmiselt ohustatuks (Critically Endangered), Poolas ja Rootsis ohualtiks (Vulnerable) ning Soomes ja Norras ohulähedaseks (Near Threatened)."
+      },
+      "fa": {
+        "description": "قارچی تیغه‌دار، اکتومیکوریز، ستبر و گوشتی است که به‌صورت منفرد، پراکنده یا در گروه‌های کوچک بر روی زمین‌های آهکی و گاهی سیلیسی در زیر درختان سوزنی‌برگ، به‌ویژه کاج‌ها، می‌روید. این گونه در سراسر اروپای معتدل و شمالی و آمریکای شمالی پراکنش گسترده‌ای دارد، اما در بخش بزرگی از گسترهٔ اروپایی خود عموماً کم‌یاب تا کمیاب است.",
+        "cap": "کلاهک ۳–۱۰ سانتی‌متر عرض دارد؛ در جوانی نیم‌کروی تا محدب با لبه‌ای صاف و به‌مدت طولانی به داخل برگشته است و با افزایش سن به شکل محدب پهن، تقریباً مسطح یا اندکی فرورفته درمی‌آید و اغلب برآمدگی مرکزی پهن و کند و لبه‌ای موج‌دار دارد. پوستک صاف و قابل جداشدن آن در حالت مرطوب پوشیده از لعاب لزج ضخیم و در حالت خشک براق یا لاک‌خورده است. رنگ آن از سفید تا عاجی یا زرد کرمی کم‌رنگ با مرکزی پررنگ‌تر به رنگ زرد کم‌رنگ، زرد کاهی یا زرد اخرایی متغیر است و گاهی با افزایش سن در سراسر کلاهک به اخرایی مایل به زرد تیره می‌شود. در جوانی، لبهٔ کلاهک با پرده‌ای ژلاتینی و شفاف به ساقه متصل است. هیدروکسید پتاسیم (KOH) پوستک کلاهک را به‌طور موقت به رنگ زرد اخرایی درمی‌آورد.",
+        "hymenium": "تیغه‌ها به‌طور پهن به ساقه پیوسته تا پایین‌رونده، قوسی، ضخیم، مومی و با فاصلهٔ نسبتاً زیاد تا زیاد از هم هستند و دارای ۲–۳ ردیف تیغک و گاهی دوشاخه‌شدن یا رگه‌های میانی‌اند. رنگ آن‌ها سفید تا سفید عاجی، کرم کم‌رنگ یا مایل به زرد و گاهی با ته‌رنگ صورتی کمرنگ است و لبه‌ای صاف دارند. بازیدی‌ها کشیده و استوانه‌ای-گرزی، چهارهاگی، به اندازهٔ ۵۰–۶۰ × ۶–۷ میکرومتر و دارای پیوند چنگکی قاعده‌ای هستند. سیستیدهای حقیقی هیمنیوم وجود ندارند.",
+        "stipe": "ساقه ۳–۱۰ سانتی‌متر طول (گاهی تا ۱۲ سانتی‌متر) و ۱–۲٫۵ سانتی‌متر ضخامت دارد؛ ستبر، توپر، استوانه‌ای یا اندکی شکم‌دار است و اغلب در پایه به‌طور ناگهانی باریک یا گاهی در پایین کمی متورم می‌شود. سطح آن سفید تا زرد کرمی، در نوک خشک و پوشیده از پولک‌های ظریف سفید یا فلس‌های ریز است و در بخش پایینی به‌شدت در غلافی ضخیم از پردهٔ لزج شفاف تا مایل به زرد پیچیده شده که در نزدیکی بخش بالایی ساقه به ناحیهٔ حلقه‌ای لزج، باریک، مشخص و زودگذر ختم می‌شود.",
+        "flesh": "گوشت در مرکز کلاهک ضخیم و فشرده است و به سمت لبه به‌طور ناگهانی نازک می‌شود؛ نرم و تا حدی آبکی، به رنگ سفید تا زرد کم‌رنگ در زیر پوستک کلاهک است و هنگام برش تغییر رنگ نمی‌دهد. بوی آن ضعیف و نامشخص یا ملایم و مطبوع، و طعم آن ملایم و اندکی شیرین یا کمی تند و ادویه‌ای است. گوشت در مجاورت تنتور گایاک به‌آرامی به سبز مایل به آبی و با سولفووانیلین به بنفش مایل به قرمز تغییر رنگ می‌دهد.",
+        "sporePrint": "سفید. هاگ‌های بازیدی صاف، بی‌رنگ، نازک‌دیواره، بیضوی تا تخم‌مرغی-مستطیلی با زائدهٔ نافی مشخص و غیرآمیلوئید هستند و ۷–۱۰ × ۴٫۵–۶ میکرومتر (گاهی تا ۱۱ میکرومتر طول) اندازه دارند.",
+        "habitat": "به‌صورت اکتومیکوریز با سوزنی‌برگ‌ها، با گرایش شدید به درختان کاج (گونه‌های سردهٔ Pinus مانند کاج اسکاتلندی و کاج سیاه)، عمدتاً بر روی خاک‌های آهکی و گاهی زمین‌های سیلیسی از دشت‌ها تا جنگل‌های کوهستانی می‌روید؛ به‌ندرت در توده‌های آمیخته در نزدیکی درختان توس نیز گزارش شده است. در اروپای معتدل از اوت تا نوامبر و در اقلیم‌های معتدل غرب آمریکای شمالی تا میانه و اواخر زمستان به‌صورت منفرد، پراکنده یا در گروه‌های کوچک میوه می‌دهد.",
+        "uses": "خوراکی است، هرچند به دلیل پوشش لزج ضخیم و چسبناک و گوشت نرم و کم‌مزه، ارزش آشپزی متوسطی دارد. در جاهایی که جمع‌آوری می‌شود، پیش از پخت لایهٔ لزج آن را پاک کرده یا پوست می‌گیرند و اندام‌های بارده را تفت می‌دهند یا در روغن، سرکه یا آب‌نمک نگهداری می‌کنند.",
+        "confusion": "Hygrophorus eburneus باریک‌تر و سفید عاجی خالص است، فاقد ناحیهٔ حلقه‌ای لزج است، بوی متمایزی دارد و به‌جای کاج در زیر درختان راش می‌روید. Hygrophorus chrysodon با دانه‌های زرد روشن در امتداد لبهٔ کلاهک و نوک ساقه متمایز می‌شود. Hygrophorus discoxanthus بر روی خاک‌های آهکی با راش هم‌زیستی دارد، بوی تند و ناخوشایندی دارد و تیغه‌های آن با افزایش سن به قهوه‌ای زنگاری لکه‌دار می‌شوند. Hygrophorus piceae همراه با نوئل می‌روید و فاقد حلقهٔ لزج است. در هوای مرطوب، قارچ‌چین‌های کم‌تجربه ممکن است نمونه‌های جوان و کم‌رنگ را با گونه‌های کشنده و سفید سردهٔ Amanita مانند Amanita virosa یا Amanita verna اشتباه بگیرند که تیغه‌های آزاد، حلقهٔ غشایی دامن‌مانند و ولوای قاعده‌ای دارند.",
+        "notes": "این گونه در منابع علمی اروپا و آمریکای شمالی به‌طور گسترده با مترادف Hygrophorus gliocyclus ثبت شده است. اگرچه در برخی جنگل‌های کاج شبه‌جزیرهٔ ایبری و غرب آمریکای شمالی به‌صورت محلی فراوان است، در سراسر اروپای مرکزی و شمالی کمیاب بوده و در فهرست‌های سرخ ملی در جمهوری چک در ردهٔ در بحران انقراض (Critically Endangered)، در لهستان و سوئد در ردهٔ آسیب‌پذیر (Vulnerable) و در فنلاند و نروژ در ردهٔ در نزدیکی تهدید (Near Threatened) ارزیابی شده است."
+      },
+      "fi": {
+        "description": "Tanakkakasvuinen, maltoinen ektomykorritsainen helttasieni, joka tuottaa itiöemiä yksittäin, hajallaan tai pieninä ryhminä kalkkipitoisella ja toisinaan silikaattipitoisella maalla havupuiden, erityisesti mäntyjen alla. Se on laajalle levinnyt lauhkeassa ja pohjoisessa Euroopassa sekä Pohjois-Amerikassa, mutta on yleensä harvalukuinen tai harvinainen suuressa osassa eurooppalaista levinneisyysaluettaan.",
+        "cap": "3–10 cm leveä, nuorena puolipallomainen tai kupera, reunaltaan pitkään sisäänkiertynyt ja sileä, vanhemmiten laakean kupera, lähes tasainen tai hieman kuopalle painunut, usein leveästi ja tylpästi nipukallinen sekä reunaltaan aaltoileva. Sileä, irrotettavissa oleva pintakelmu on kosteana paksulti limainen ja kuivana kiiltävä tai lakkamainen. Väri vaihtelee valkoisesta norsunluunvalkoiseen tai vaalean kermankeltaiseen keskustan ollessa voimakkaammin vaaleankeltainen, oljenkeltainen tai keltaisenokra; vanhemmiten koko lakki voi tummua keltaisenokraksi. Nuorena reunaa yhdistää jalkaan kirkas hyytelömäinen suojus. Kaliumhydroksidi (KOH) värjää lakin pintakelmun hetkellisesti okrankeltaiseksi.",
+        "hymenium": "Heltat ovat leveästi tasatyviset tai johteiset, kaarevat, paksut, vahamaiset ja melko harvat tai harvat; niissä on 2–3 välihelttasarjaa sekä toisinaan haarautumista tai poikkisuonia. Heltat ovat valkoiset, norsunluunvalkoiset, vaalean kermanväriset tai kellertävät, joskus hennon punertavavivahteiset, ja niiden terä on sileä. Basidit ovat pitkänomaisen lieriömäis-nuijamaisia, neljäitiöisiä, kooltaan 50–60 × 6–7 µm, ja niissä on tyvisinkilät. Varsinaiset hymeniokystidit puuttuvat.",
+        "stipe": "3–10 cm pitkä (joskus jopa 12 cm) ja 1–2,5 cm paksu, tukeva, täyteinen, liereä tai keskeltä lievästi pullistunut, usein tyvestä äkisti kapeneva tai toisinaan alaosastaan hieman turvonnut. Pinta on valkoinen tai kermankeltainen, latvasta kuiva ja hienosti valkonukkainen tai pienisuomuinen, ja alaosastaan paksun, kirkkaan tai kellertävän limatupen verhoama; tuppi päättyy selvään, kapeaan, katoavaan limarengasvyöhykkeeseen jalan yläosassa.",
+        "flesh": "Lakin keskustassa paksua ja kiinteää, reunaan päin äkisti ohenevaa, pehmeää ja hieman vetistä, valkoista tai lakin pintakelmun alta vaaleankellertävää, leikkauspinnalta muuttumatonta. Haju on heikko ja epämääräinen tai miedon miellyttävä, ja maku on mieto ja makeahko tai hennon mausteinen. Guajakkitinktuuralla malto muuttuu hitaasti sinivihreäksi ja sulfovanilliinilla punavioletiksi.",
+        "sporePrint": "Valkoinen. Basidioitiöt ovat sileitä, värittömiä, ohutseinäisiä, soikeita tai pitkulaisen munanmuotoisia, niissä on selvä apikulus, ne ovat inamyloideja ja niiden koko on 7–10 × 4,5–6 µm (joskus jopa 11 µm pitkiä).",
+        "habitat": "Ektomykorritsainen havupuiden kanssa, suosien vahvasti mäntyjä (Pinus-lajeja, kuten metsämäntyä ja mustamäntyä), ensisijaisesti kalkkipitoisilla ja toisinaan silikaattipitoisilla mailla alangoilta vuoristometsiin; harvoin ilmoitettu koivujen läheisyydestä sekametsissä. Tuottaa itiöemiä yksittäin, hajallaan tai pieninä ryhminä elokuusta marraskuuhun lauhkeassa Euroopassa sekä keski- ja lopputalveen saakka leudoissa läntisen Pohjois-Amerikan ilmastoissa.",
+        "uses": "Syötävä, joskin ruokasienenä vaatimaton paksun, tahmean limakerroksensa sekä pehmeän ja miedon maltonsa vuoksi. Siellä missä sitä kerätään, lima pyyhitään tai kuoritaan pois ennen kypsentämistä, ja itiöemät paistetaan tai säilötään öljyyn, etikkaan tai suolaliemeen.",
+        "confusion": "Hygrophorus eburneus on hennompi, puhtaan norsunluunvalkoinen, vailla limarengasvyöhykettä, omintakeisen hajuinen ja kasvaa männyn sijaan pyökin alla. Hygrophorus chrysodon erottuu lakin reunan ja jalan latvan kirkkaankeltaisten rakeiden perusteella. Hygrophorus discoxanthus kasvaa pyökin seurassa kalkkipitoisella maalla, tuoksuu voimakkaasti epämiellyttävältä, ja sen heltat tahriintuvat iän myötä ruosteenruskeiksi. Hygrophorus piceae kasvaa kuusen seurassa eikä sillä ole limarengasta. Sateisella säällä kokemattomat sienestäjät voivat sekoittaa nuoret vaaleat itiöemät tappavan myrkyllisiin valkoisiin kärpässienilajeihin, kuten valkokärpässieneen (Amanita virosa) tai lajiin Amanita verna, joilla on irtotyviset heltat, kalvomainen helmanmuotoinen rengas ja tuppi tyvellä.",
+        "notes": "Mainittu laajalti eurooppalaisessa ja pohjoisamerikkalaisessa kirjallisuudessa synonyymillä Hygrophorus gliocyclus. Vaikka laji on paikoin yleinen eräissä Iberian niemimaan ja läntisen Pohjois-Amerikan mäntymetsissä, se on niukka Keski- ja Pohjois-Euroopassa, missä kansalliset punaiset listat luokittelevat sen Tšekissä äärimmäisen uhanalaiseksi (Critically Endangered), Puolassa ja Ruotsissa vaarantuneeksi (Vulnerable) sekä Suomessa ja Norjassa silmälläpidettäväksi (Near Threatened)."
+      },
+      "fr": {
+        "description": "Champignon à lames robuste, charnu et ectomycorhizien, fructifiant isolément, en ordre dispersé ou en petits groupes sur sol calcaire et parfois siliceux sous les conifères, en particulier les pins. Largement répandu en Europe tempérée et septentrionale ainsi qu'en Amérique du Nord, il est généralement peu commun à rare dans la majeure partie de son aire européenne.",
+        "cap": "3–10 cm de diamètre, hémisphérique à convexe jeune avec une marge lisse longtemps enroulée, s'étalant en largement convexe, presque plan ou légèrement déprimé avec l'âge, souvent muni d'un mamelon large et obtus et d'une marge ondulée. La pellicule lisse et séparable est épaisse et glutineuse à l'humidité, devenant brillante ou vernissée par temps sec. La couleur varie du blanc à l'ivoire ou au jaune crème pâle avec un centre plus soutenu jaune pâle, jaune paille ou ocre jaune, fonçant parfois en ocre jaunâtre sur tout le chapeau avec l'âge. Dans la jeunesse, la marge est reliée au pied par un voile gélatineux transparent. L'hydroxyde de potassium (KOH) colore fugitivement la cuticule du chapeau en jaune ocre.",
+        "hymenium": "Lames largement adnées à décurrentes, arquées, épaisses, cireuses et assez espacées à espacées, avec 2–3 rangées de lamellules et parfois des fourches ou des interveinures. Elles sont blanches à blanc ivoire, crème pâle ou jaunâtres, occasionnellement avec un faible reflet rosâtre, et à arête lisse. Les basides sont allongées cylindriques-clavées, tétrasporiques, mesurant 50–60 × 6–7 µm, avec des boucles basales. Les vraies cystides hyméniales sont absentes.",
+        "stipe": "3–10 cm de hauteur (parfois jusqu'à 12 cm) et 1–2,5 cm d'épaisseur, trapu, plein, cylindrique ou légèrement ventru, souvent brusquement atténué à la base ou parfois un peu renflé vers le bas. La surface est blanche à jaune crème, sèche et finement floconneuse de blanc à finement squamuleuse au sommet, et fortement engainée plus bas dans un voile glutineux épais, transparent à jaunâtre, qui se termine près de la partie supérieure du pied par une zone annulaire visqueuse nette, étroite et fugace.",
+        "flesh": "Épaisse et compacte au centre du chapeau, s'amincissant brusquement vers la marge, molle et quelque peu aqueuse, blanche à jaunâtre pâle sous la cuticule du chapeau, immuable à la coupe. L'odeur est faible et peu marquée ou doucement agréable, et la saveur est douce et sucrée ou faiblement épicée. Au contact de la teinture de gaïac, la chair vire lentement au bleu-vert, et avec la sulfovanilline elle devient rouge violacé.",
+        "sporePrint": "Blanche. Les basidiospores sont lisses, hyalines, à paroi mince, ellipsoïdes à ovoïdes-oblongues avec un apicule distinct, non amyloïdes, mesurant 7–10 × 4,5–6 µm (parfois jusqu'à 11 µm de long).",
+        "habitat": "Ectomycorhizien avec les conifères, marquant une nette préférence pour les pins (espèces de Pinus telles que le pin sylvestre et le pin noir), principalement sur sols calcaires et parfois sur terrain siliceux, des plaines aux forêts montagnardes ; rarement signalé près des bouleaux dans les peuplements mixtes. Fructifie isolément, en ordre dispersé ou en petits groupes d'août à novembre en Europe tempérée, et jusqu'au milieu ou à la fin de l'hiver dans les climats doux de l'ouest de l'Amérique du Nord.",
+        "uses": "Comestible, bien que d'intérêt culinaire modeste en raison de son épaisse couche de mucus collant et de sa chair molle et douce. Là où on le récolte, la mucosité est essuyée ou pelée avant la cuisson, et les carpophores sont sautés à la poêle ou conservés dans l'huile, le vinaigre ou la saumure.",
+        "confusion": "Hygrophorus eburneus est plus élancé, blanc ivoire pur, dépourvu de zone annulaire glutineuse, possède une odeur caractéristique et pousse sous le hêtre plutôt que sous les pins. L'hygrophore à dents d'or (Hygrophorus chrysodon) se distingue par ses granules jaune vif le long de la marge du chapeau et au sommet du pied. Hygrophorus discoxanthus s'associe au hêtre sur sol calcaire, dégage une forte odeur désagréable et ses lames se tachent de brun rouille avec l'âge. Hygrophorus piceae pousse avec l'épicéa et est dépourvu d'anneau visqueux. Par temps humide, de jeunes exemplaires pâles pourraient être confondus par des cueilleurs inexpérimentés avec des espèces mortelles d'amanites blanches (genre Amanita) telles que l'amanite vireuse (Amanita virosa) ou l'amanite printanière (Amanita verna), qui possèdent des lames libres, un anneau membraneux en jupe et une volve basale.",
+        "notes": "Largement mentionné dans la littérature européenne et nord-américaine sous le synonyme Hygrophorus gliocyclus. Bien que localement fréquent dans certaines pinèdes de la péninsule Ibérique et de l'ouest de l'Amérique du Nord, il est rare en Europe centrale et septentrionale, où les listes rouges nationales l'évaluent comme en danger critique (Critically Endangered) en République tchèque, vulnérable (Vulnerable) en Pologne et en Suède, et quasi menacé (Near Threatened) en Finlande et en Norvège."
+      },
+      "he": {
+        "description": "פטריית דפים אקטומיקוריזית חסונה ובשרנית המניבה גופי פרי ביחידות, בפזור או בקבוצות קטנות על קרקע גירנית ולעיתים צורנית תחת עצי מחט, ובמיוחד אורנים. היא נפוצה ברחבי אירופה הממוזגת והצפונית ובאמריקה הצפונית, אך ברוב תחום תפוצתה באירופה היא לרוב לא שכיחה עד נדירה.",
+        "cap": "רוחב הכובע 3–10 ס\"מ; בצעירותו הוא חצי-כדורי עד קמור עם שוליים חלקים המגולגלים פנימה לאורך זמן, ועם הגיל הוא נפתח לקמור רחב, כמעט שטוח או שקוע קלות, לעיתים קרובות עם פטמה רחבה וקהת-קצה ושוליים גליים. הקרומית החלקה והמתקלפת מכוסה בשכבה עבה של ריר דביק כשהיא לחה, ומבריקה או מצופה כלכה כשהיא יבשה. הצבע נע מלבן עד שנהב או צהוב-שמנת חיוור עם מרכז עשיר יותר בצבע צהוב חיוור, צהוב-קש או צהוב-אוקר, ולעיתים מתכהה עם הגיל לאוקר-צהבהב על פני הכובע כולו. בצעירותו מחוברים השוליים לרגל באמצעות צעיף ג'לטיני שקוף. אשלגן הידרוקסידי (KOH) צובע את קרומית הכובע באופן חולף בצהוב-אוקר.",
+        "hymenium": "הדפים מחוברים לרגל בחיבור רחב עד גולשים, קשתיים, עבים, שעוותיים ומרווחים למחצה עד מרווחים, עם 2–3 דרגות של דפי ביניים (למלולות) ולעיתים התפצלות או עורקי ביניים. צבעם לבן עד לבן-שנהב, שמנת חיוור או צהבהב, לעיתים עם גוון ורדרד קלוש, ושוליהם חלקים. הבסידיות מוארכות וגליליות-אלתיות, בעלות ארבעה נבגים, בגודל 50–60 × 6–7 מיקרומטר, ועם אבזמים בסיסיים. ציסטידיות הימניאליות אמיתיות נעדרות.",
+        "stipe": "אורך הרגל 3–10 ס\"מ (לעיתים עד 12 ס\"מ) ועובייה 1–2.5 ס\"מ; היא מוצקה, אטומה, גלילית או מעט תפוחה באמצע, לרוב מוצרת בפתאומיות בבסיס או לעיתים תפוחה מעט בחלקה התחתון. פני השטח לבנים עד צהוב-שמנת, יבשים ומכוסים פלומות לבנות עדינות עד קשקשים זעירים בקודקוד, ועטופים בצפיפות כלפי מטה בנדן עבה של צעיף דביק שקוף עד צהבהב המסתיים באזור טבעת רירי מובחן, צר וחולף סמוך לחלקה העליון של הרגל.",
+        "flesh": "הבשר עבה ודחוס במרכז הכובע, נעשה דק בפתאומיות כלפי השוליים, רך ומעט מימי, לבן עד צהבהב חיוור מתחת לקרומית הכובע ואינו משנה את צבעו בחיתוך. הריח קלוש ובלתי מובחן או נעים בעדינות, והטעם עדין ומתקתק או פיקנטי קלות. בתמיסת גואיאק הבשר הופך לאט לכחול-ירקרק, ובסולפוונילין הוא מקבל גוון אדום-סגול.",
+        "sporePrint": "לבן. הנבגים הבסידיאליים חלקים, שקופים, דקי-דופן, אליפסואידיים עד דמויי-ביצה מוארכים עם זיז חיבור (אפיקולוס) ברור ובלתי-עמילניים, בגודל 7–10 × 4.5–6 מיקרומטר (לעיתים עד 11 מיקרומטר אורך).",
+        "habitat": "אקטומיקוריזית עם מחטניים, עם העדפה חזקה לאורנים (מיני הסוג Pinus כגון אורן היערות ואורן שחור), בעיקר על קרקעות גירניות ולעיתים על קרקע צורנית, משפלות ועד יערות הרריים; דווחה לעיתים נדירות ליד עצי שדר בחורשות מעורבות. מניבה גופי פרי ביחידות, בפזור או בקבוצות קטנות מאוגוסט עד נובמבר ברחבי אירופה הממוזגת, ועד אמצע החורף וסופו באקלימים המתונים של מערב אמריקה הצפונית.",
+        "uses": "אכיל, אם כי ערכו הקולינרי צנוע בשל ציפוי הריר העבה והדביק ובשרו הרך והעדין. במקומות שבהם הוא נאסף מנגבים או מקלפים את הריר לפני הבישול, ואת גופי הפרי מקפיצים או משמרים בשמן, בחומץ או בתמלחת.",
+        "confusion": "Hygrophorus eburneus דק יותר, לבן-שנהב טהור, חסר אזור טבעת דביק, בעל ריח מובחן וגדל תחת אשור ולא תחת אורנים. Hygrophorus chrysodon נבדל בגרגירים צהובים עזים לאורך שולי הכובע וקודקוד הרגל. Hygrophorus discoxanthus נקשר לאשור על קרקע גירנית, מדיף ריח חזק ולא נעים, ודפיו מוכתמים בחום-חלודה עם הגיל. Hygrophorus piceae גדל עם אשוחית וחסר טבעת רירית. במזג אוויר רטוב, מלקטים חסרי ניסיון עלולים לטעות בין פרטים צעירים וחיוורים לבין מיני Amanita לבנים וקטלניים כגון Amanita virosa או Amanita verna, שלהם דפים חופשיים, טבעת קרומית דמוית חצאית ונרתיק בסיסי.",
+        "notes": "תועד בהרחבה בספרות האירופית והצפון-אמריקאית תחת השם הנרדף Hygrophorus gliocyclus. אף שהוא שכיח מקומית בכמה יערות אורן בחצי האי האיברי ובמערב אמריקה הצפונית, הוא נדיר ברחבי מרכז אירופה וצפונה, שם רשימות אדומות לאומיות מסווגות אותו בקטגוריית בסכנת הכחדה חמורה (Critically Endangered) בצ'כיה, פגיע (Vulnerable) בפולין ובשוודיה, וקרוב לסיכון (Near Threatened) בפינלנד ובנורווגיה."
+      },
+      "hi": {
+        "description": "यह एक मजबूत, मांसल बाह्यकवकमूलीय गिल्सयुक्त मशरूम है जो शंकुधारी वृक्षों, विशेषकर चीड़ के नीचे चूनायुक्त और कभी-कभी सिलिकामय भूमि पर अकेले, छिटपुट या छोटे समूहों में फलता है। समशीतोष्ण और उत्तरी यूरोप तथा उत्तरी अमेरिका में व्यापक रूप से वितरित होने के बावजूद, यह अपने अधिकांश यूरोपीय क्षेत्र में सामान्यतः कम पाया जाने वाला या दुर्लभ है।",
+        "cap": "टोपी 3–10 cm चौड़ी होती है; युवा अवस्था में यह लंबे अंदर मुड़े हुए चिकने किनारे के साथ अर्धगोलाकार से उत्तल होती है, और परिपक्व होने पर चौड़ी उत्तल, लगभग सपाट या थोड़ी धँसी हुई हो जाती है, जिस पर अक्सर एक चौड़ा, कुंद उभार और लहरदार किनारा होता है। इसकी चिकनी, अलग होने योग्य ऊपरी झिल्ली नम होने पर मोटी लसलसी और सूखने पर चमकदार या वार्निश जैसी होती है। रंग सफेद से हाथीदांत या हल्के क्रीम-पीले तक होता है, जिसमें केंद्र अधिक गहरा हल्का पीला, पुआल-पीला या पीला-गेरुआ होता है और कभी-कभी उम्र बढ़ने के साथ पूरी टोपी पीले-गेरुए रंग की हो जाती है। युवा अवस्था में किनारा एक पारदर्शी जिलेटिनी आवरण द्वारा डंठल से जुड़ा रहता है। पोटैशियम हाइड्रॉक्साइड (KOH) टोपी की ऊपरी त्वचा को अस्थायी रूप से गेरुआ-पीला रंग देता है।",
+        "hymenium": "गिल्स चौड़े रूप से डंठल से जुड़े हुए से लेकर अवरोही, धनुषाकार, मोटे, मोमी और थोड़े दूर से दूर-दूर होते हैं, जिनमें 2–3 स्तरों में छोटे उप-गिल्स तथा कभी-कभी विभाजन या परस्पर शिराएं पाई जाती हैं। इनका रंग सफेद से हाथीदांत-सफेद, हल्का क्रीम या पीलापन लिए होता है, कभी-कभी मंद गुलाबी आभा के साथ, और इनके किनारे चिकने होते हैं। बेसिडिया लंबे बेलनाकार-गदाकार, चार-बीजाणुयुक्त, 50–60 × 6–7 µm आकार के और आधार पर क्लैम्प संयोजन वाले होते हैं। वास्तविक हाइमीनियल सिस्टिडिया अनुपस्थित होते हैं।",
+        "stipe": "डंठल 3–10 cm लंबा (कभी-कभी 12 cm तक) और 1–2.5 cm मोटा, मजबूत, ठोस, बेलनाकार या थोड़ा फूला हुआ होता है, जो अक्सर आधार पर अचानक पतला हो जाता है या कभी-कभी नीचे कुछ सूजा हुआ होता है। सतह सफेद से क्रीम-पीली होती है, शीर्ष पर सूखी और बारीक सफेद-रुईदार से सूक्ष्म शल्की होती है, तथा नीचे की ओर एक मोटे, पारदर्शी से पीलेपन लिए लसलसे आवरण से घनी ढकी रहती है जो डंठल के ऊपरी भाग के पास एक स्पष्ट, संकरे, अस्थायी चिपचिपे वलय क्षेत्र में समाप्त होती है।",
+        "flesh": "गूदा टोपी के केंद्र में मोटा और सघन, किनारे की ओर अचानक पतला, नरम और कुछ जलीय, टोपी की ऊपरी त्वचा के नीचे सफेद से हल्का पीलापन लिए होता है तथा काटने पर रंग नहीं बदलता। गंध हल्की और अविशिष्ट या मंद सुहावनी होती है, और स्वाद हल्का व मीठापन लिए या मंद मसालेदार होता है। ग्वायाक टिंचर के साथ गूदा धीरे-धीरे नीला-हरा हो जाता है, और सल्फोवैनिलिन के साथ यह लाल-बैंगनी हो जाता है।",
+        "sporePrint": "सफेद। बेसिडियोबीजाणु चिकने, पारदर्शी, पतली भित्ति वाले, स्पष्ट एपिकुलस के साथ दीर्घवृत्ताकार से अंडाकार-आयताकार, अनैमाइलॉइड होते हैं और इनका आकार 7–10 × 4.5–6 µm (कभी-कभी 11 µm तक लंबे) होता है।",
+        "habitat": "यह शंकुधारी वृक्षों के साथ बाह्यकवकमूलीय संबंध बनाता है और विशेष रूप से चीड़ (Pinus प्रजातियाँ जैसे स्कॉट्स पाइन और ब्लैक पाइन) को पसंद करता है। यह मुख्यतः चूनायुक्त मिट्टी और कभी-कभी सिलिकामय भूमि पर, निचले इलाकों से लेकर पर्वतीय वनों तक पाया जाता है; मिश्रित वनों में भोजपत्र (बर्च) के पास विरले ही दर्ज किया गया है। समशीतोष्ण यूरोप में यह अगस्त से नवंबर तक अकेले, छिटपुट या छोटे समूहों में फलता है, और सौम्य पश्चिमी उत्तरी अमेरिकी जलवायु में मध्य से उत्तर शीत ऋतु तक पाया जाता है।",
+        "uses": "खाद्य है, हालांकि अपनी मोटी चिपचिपी लसलसी परत और नरम, हल्के स्वाद वाले गूदे के कारण इसका पाक महत्व सीमित है। जहाँ इसे एकत्र किया जाता है, वहाँ पकाने से पहले लसलसेपन को पोंछकर या छीलकर हटा दिया जाता है, और फलनकायों को भूनकर पकाया जाता है या तेल, सिरके या नमक के घोल में संरक्षित किया जाता है।",
+        "confusion": "Hygrophorus eburneus अधिक पतला, शुद्ध हाथीदांत-सफेद होता है, इसमें लसलसा वलय क्षेत्र नहीं होता, एक विशिष्ट गंध होती है, और यह चीड़ के बजाय बीच वृक्षों के नीचे उगता है। Hygrophorus chrysodon को टोपी के किनारे और डंठल के शीर्ष पर चमकीले पीले कणों से पहचाना जाता है। Hygrophorus discoxanthus चूनायुक्त मिट्टी पर बीच के साथ उगता है, इसमें तेज अप्रिय गंध होती है, और उम्र के साथ इसके गिल्स पर जंग-भूरे दाग पड़ जाते हैं। Hygrophorus piceae स्प्रूस के साथ उगता है और इसमें चिपचिपा वलय नहीं होता। नम मौसम में, अनुभवहीन संग्राहक युवा हल्के नमूनों को गलती से Amanita virosa या Amanita verna जैसी घातक सफेद Amanita प्रजातियों के रूप में समझ सकते हैं, जिनमें स्वतंत्र गिल्स, झिल्लीदार स्कर्ट जैसा वलय और आधार पर वॉल्वा होती है।",
+        "notes": "यूरोपीय और उत्तरी अमेरिकी साहित्य में इसे व्यापक रूप से Hygrophorus gliocyclus पर्याय नाम के अंतर्गत दर्ज किया गया है। यद्यपि इबेरियाई प्रायद्वीप और पश्चिमी उत्तरी अमेरिका के कुछ चीड़ वनों में यह स्थानीय रूप से प्रायः मिलता है, मध्य और उत्तरी यूरोप में यह दुर्लभ है, जहाँ राष्ट्रीय लाल सूचियाँ इसे चेक गणराज्य में गंभीर रूप से संकटग्रस्त (Critically Endangered), पोलैंड और स्वीडन में असुरक्षित (Vulnerable), तथा फ़िनलैंड और नॉर्वे में संकट के निकट (Near Threatened) श्रेणी में आंकती हैं।"
+      },
+      "hr": {
+        "description": "Robusna, mesnata ektomikorizna gljiva s listićima koja raste pojedinačno, raspršeno ili u manjim skupinama na vapnenačkom, a povremeno i na silikatnom tlu ispod četinjača, osobito borova. Široko je rasprostranjena u umjerenom i sjevernom pojasu Europe te u Sjevernoj Americi, no u većem dijelu europskog areala općenito je prilično rijetka do rijetka.",
+        "cap": "Klobuk je širok 3–10 cm, u mladosti polukuglast do konveksan s dugo podvijenim, glatkim rubom, a zatim se širi u široko konveksan, gotovo ravan ili u starosti blago ulegnut oblik, često sa širokim, tupim ispupčenjem i valovitim rubom. Glatka kožica koja se može guliti za vlažna je vremena debelo sluzava, a kad se osuši sjajna ili poput laka. Boja se kreće od bijele do boje bjelokosti ili blijedo kremastožute s izraženijom blijedožutom, slamnatožutom ili žutooker sredinom, a sa starošću katkad potamni u žućkastooker po cijelom klobuku. U mladosti je rub povezan sa stručkom prozirnim želatinoznim ovojem. Kalijev hidroksid (KOH) prolazno boji kožicu klobuka žutooker.",
+        "hymenium": "Listići su široko prirasli do silazni, lučni, debeli, voštani i prilično rijetki do rijetki, s 2–3 reda lamelula te povremenim račvanjem ili poprečnim žilicama. Bijeli su do bjelokosno bijeli, blijedokremasti ili žućkasti, povremeno sa slabim ružičastim daškom, a oštrice su im glatke. Bazidiji su izduženo valjkasto-batinasti, četverosporni, veličine 50–60 × 6–7 µm, s bazalnim kopčama. Prave himenijalne cistide nedostaju.",
+        "stipe": "Stručak je dug 3–10 cm (povremeno do 12 cm) i debeo 1–2,5 cm, snažan, pun, valjkast ili blago trbušast, često se pri dnu naglo sužava ili je povremeno u donjem dijelu nešto zadebljan. Površina je bijela do kremastožuta, pri vrhu suha i fino bijelo pahuljasta do sitno ljuskava, a u donjem dijelu obilno obavijena debelim, prozirnim do žućkastim želatinoznim ovojem koji u gornjem dijelu stručka završava jasnom, uskom, prolaznom sluzavom prstenastom zonom.",
+        "flesh": "Meso je u sredini klobuka debelo i čvrsto, prema rubu naglo tanko, mekano i donekle vodenasto, bijelo do blijedožućkasto ispod kožice klobuka, nepromjenjivo na prerezu. Miris je slab i neodređen ili blago ugodan, a okus blag i slatkast ili blago začinski. S tinkturom gvajaka meso polako postaje plavkastozeleno, a sa sulfovanilinom crvenoljubičasto.",
+        "sporePrint": "Otisak spora je bijel. Bazidiospore su glatke, hijaline, tankih stijenki, elipsoidne do jajoliko-duguljaste s izraženim apikulusom, neamiloidne, veličine 7–10 × 4,5–6 µm (povremeno do 11 µm duljine).",
+        "habitat": "Ektomikorizna vrsta sa četinjačama koja izrazito preferira borove (vrste roda Pinus, poput običnog i crnog bora), ponajprije na vapnenačkim tlima, a povremeno i na silikatnoj podlozi, od nizina do planinskih šuma; rijetko se bilježi u blizini breza u mješovitim sastojinama. Plodna tijela rastu pojedinačno, raspršeno ili u manjim skupinama od kolovoza do studenoga u umjerenoj Europi, a u blagim klimama zapadne Sjeverne Amerike sve do sredine i kraja zime.",
+        "uses": "Jestiva, premda skromne kulinarske vrijednosti zbog debelog, ljepljivog sluzavog sloja i mekanog, blagog mesa. Ondje gdje se skuplja, sluz se prije kuhanja obriše ili oguli, a plodna se tijela pirjaju ili konzerviraju u ulju, octu ili salamuri.",
+        "confusion": "Hygrophorus eburneus je vitkiji, čisto bjelokosno bijel, nema sluzavu prstenastu zonu, ima prepoznatljiv miris i raste pod bukvom umjesto pod borovima. Hygrophorus chrysodon prepoznaje se po jarkožutim zrncima uz rub klobuka i na vrhu stručka. Hygrophorus discoxanthus povezan je s bukvom na vapnenačkom tlu, ima snažan neugodan miris, a listići mu sa starošću dobivaju hrđavosmeđe mrlje. Hygrophorus piceae raste sa smrekom i nema sluzavi prsten. Za vlažna vremena neiskusni bi sakupljači mlade blijede primjerke mogli zamijeniti sa smrtno otrovnim bijelim vrstama roda Amanita, poput smrdljive pupavke (Amanita virosa) ili bijele pupavke (Amanita verna), koje imaju slobodne listiće, opnenasti vjenčić nalik suknjici i bazalnu volvu.",
+        "notes": "U europskoj i sjevernoameričkoj literaturi široko se bilježi pod sinonimom Hygrophorus gliocyclus. Iako je lokalno česta u nekim borovim šumama Pirenejskog poluotoka i zapadne Sjeverne Amerike, u srednjoj i sjevernoj Europi je rijetka, gdje je nacionalni crveni popisi ocjenjuju kao kritično ugroženu vrstu (Critically Endangered) u Češkoj, osjetljivu vrstu (Vulnerable) u Poljskoj i Švedskoj te gotovo ugroženu (Near Threatened) u Finskoj i Norveškoj."
+      },
+      "hu": {
+        "description": "Erőteljes, húsos, ektomikorrhizás lemezes gomba, amely egyesével, szórtan vagy kisebb csoportokban terem meszes és esetenként szilikátos talajon tűlevelű fák, különösen fenyők alatt. A mérsékelt övi és északi Európában, valamint Észak-Amerikában széles körben elterjedt, európai elterjedési területének nagy részén azonban általában ritkás vagy ritka.",
+        "cap": "3–10 cm széles, fiatalon félgömb alakú vagy domború, sokáig begöngyölt, sima széllel, idővel széles domborúra, majd közel laposra vagy enyhén bemélyedőre terül ki, gyakran széles, tompa központi púppal és hullámos széllel. Sima, lehúzható kalapbőre nedves időben vastagon nyálkás, szárazon pedig fényes vagy lakkozott hatású. Színe a fehértől az elefántcsontfehéren át a halvány krémsárgáig terjed, közepe élénkebb halványsárga, szalmasárga vagy okkersárga, idővel olykor az egész kalap sárgásokkerre sötétedik. Fiatalon a kalap szélét áttetsző, kocsonyás burok köti össze a tönkkel. A kálium-hidroxid (KOH) átmenetileg okkersárgára színezi a kalapbőrt.",
+        "hymenium": "A lemezek szélesen tönkhöz nőttek vagy lefutók, íveltek, vastagok, viaszosak és középritkák vagy ritkán állók, 2–3 rendbeli közteslemezzel, valamint olykor elágazással vagy harántösszeköttetéssel. Fehérek, elefántcsontfehérek, halvány krémszínűek vagy sárgásak, esetenként enyhe rózsás árnyalattal, élük sima. A bazídiumok megnyúlt, hengeres-buzogányos alakúak, négyspórásak, 50–60 × 6–7 µm méretűek, alapi csattal. Valódi himeniális cisztídiumok nincsenek.",
+        "stipe": "3–10 cm hosszú (esetenként akár 12 cm) és 1–2,5 cm vastag, zömök, tömör, hengeres vagy enyhén hasas, tövénél gyakran hirtelen elkeskenyedő vagy olykor alul kissé megvastagodott. Felszíne fehér vagy krémsárga, a csúcsán száraz és finoman fehér pelyhes vagy apró pikkelykés, alatta pedig vastag, áttetsző vagy sárgás nyálkás hüvely borítja, amely a tönk felső része közelében kifejezett, keskeny, múlékony nyálkás gallérzónában végződik.",
+        "flesh": "A kalap közepén vastag és tömör, a széle felé hirtelen elvékonyodó, puha és kissé vizenyős, fehér, a kalapbőr alatt halványsárgás, vágásra nem színeződik el. Szaga gyenge és jellegtelen vagy enyhén kellemes, íze pedig enyhe, édeskés vagy gyengén fűszeres. Gvajaktinktúra hatására a hús lassan kékeszöldre, szulfovanillinnel pedig vörösesibolyára színeződik.",
+        "sporePrint": "Fehér. A bazídiospórák simák, áttetszők, vékony falúak, ellipszoid vagy tojásdad-megnyúlt alakúak, kifejezett apikulusszal, nem amiloidok, méretük 7–10 × 4,5–6 µm (esetenként akár 11 µm hosszúak).",
+        "habitat": "Tűlevelű fákkal, kifejezetten a fenyőkkel (Pinus fajokkal, például erdeifenyővel és feketefenyővel) alkot ektomikorrhizát, elsősorban meszes talajon és esetenként szilikátos alapkőzeten, az alföldektől a hegyvidéki erdőkig; elegyes állományokban ritkán nyír közelében is feljegyezték. Egyesével, szórtan vagy kis csoportokban terem augusztustól novemberig a mérsékelt övi Európában, Észak-Amerika enyhe nyugati éghajlatán pedig akár a tél közepéig-végéig is.",
+        "uses": "Ehető, bár gasztronómiai értéke szerény vastag, ragadós nyálkabevonata és puha, enyhe húsa miatt. Ahol gyűjtik, elkészítés előtt letörlik vagy lehúzzák a nyálkaréteget, a termőtesteket pedig megpirítják, illetve olajban, ecetben vagy sós lében tartósítják.",
+        "confusion": "A Hygrophorus eburneus karcsúbb, tiszta elefántcsontfehér, hiányzik róla a nyálkás gallérzóna, jellegzetes szagú, és fenyők helyett bükk alatt terem. A Hygrophorus chrysodon a kalap szélén és a tönk csúcsán található élénksárga szemcsékről ismerhető fel. A Hygrophorus discoxanthus meszes talajú bükkösökhöz kötődik, erős, kellemetlen szagú, lemezei pedig idővel rozsdabarnán foltosodnak. A Hygrophorus piceae lucfenyő alatt nő, és nincs nyálkás gallérja. Nedves időben a tapasztalatlan gombászok a fiatal, halvány példányokat összetéveszthetik olyan halálosan mérgező fehér galócafajokkal, mint a hegyeskalapú galóca (Amanita virosa) vagy a fehér galóca (Amanita verna), amelyeknek szabadon álló lemezeik, hártyás, szoknyaszerű gallérjuk és a tönk tövén bocskoruk van.",
+        "notes": "Az európai és észak-amerikai szakirodalomban széles körben Hygrophorus gliocyclus szinonimaként szerepel. Bár az Ibériai-félsziget és Észak-Amerika nyugati részének egyes fenyveseiben helyenként gyakori, Közép- és Észak-Európában ritka, ahol a nemzeti vörös listák Csehországban kritikusan veszélyeztetettként (Critically Endangered), Lengyelországban és Svédországban sebezhetőként (Vulnerable), Finnországban és Norvégiában pedig mérsékelten fenyegetettként (Near Threatened) tartják nyilván."
+      },
+      "id": {
+        "description": "Jamur berlamela yang kokoh, berdaging, dan bersifat ektomikoriza, berbuah secara soliter, tersebar, atau dalam kelompok kecil di tanah berkapur dan sesekali tanah bersilika di bawah pohon konifer, terutama pinus. Tersebar luas di Eropa beriklim sedang hingga utara dan Amerika Utara, jamur ini umumnya tidak umum hingga langka di sebagian besar wilayah persebarannya di Eropa.",
+        "cap": "Tudung selebar 3–10 cm, berbentuk setengah bulat hingga cembung saat muda dengan tepi halus yang menggulung ke dalam cukup lama, lalu melebar menjadi cembung lebar, hampir datar, atau sedikit cekung seiring bertambahnya usia, sering kali dengan umbo yang lebar dan tumpul serta tepi yang bergelombang. Pelikel yang halus dan mudah dikelupas sangat berlendir tebal saat lembap dan mengilap atau seperti dipernis saat kering. Warnanya berkisar dari putih hingga gading atau kuning krem pucat dengan bagian tengah berwarna kuning pucat lebih pekat, kuning jerami, atau kuning oker, kadang-kadang menggelap menjadi kuning keokeran di seluruh tudung seiring usia. Pada masa muda, tepi tudung terhubung ke tangkai oleh selubung agar-agar bening. Kalium hidroksida (KOH) mewarnai kutikula tudung menjadi kuning oker untuk sementara.",
+        "hymenium": "Lamela melekat lebar pada tangkai hingga menurun, melengkung, tebal, berlilin, dan agak renggang hingga renggang, dengan 2–3 tingkatan lamela pendek serta sesekali bercabang atau memiliki urat penghubung. Warnanya putih hingga putih gading, krem pucat, atau kekuningan, sesekali dengan semburat merah muda samar, dan memiliki tepi yang halus. Basidium berbentuk silindris-gada memanjang, berspora empat, berukuran 50–60 × 6–7 µm, dengan sambungan klem di pangkal. Sistidia himenium sejati tidak ada.",
+        "stipe": "Tangkai sepanjang 3–10 cm (sesekali hingga 12 cm) dan setebal 1–2,5 cm, kokoh, padat, silindris atau sedikit menggembung di tengah, sering menyempit tiba-tiba di pangkal atau sesekali agak membengkak di bagian bawah. Permukaannya putih hingga kuning krem, kering dan berserabut putih halus hingga bersisik sangat kecil di bagian puncak, serta terbungkus tebal di bagian bawah oleh selubung berlendir tebal berwarna bening hingga kekuningan yang berakhir pada zona cincin berlendir yang jelas, sempit, dan mudah hilang di dekat bagian atas tangkai.",
+        "flesh": "Daging tebal dan padat di tengah tudung, mendadak tipis ke arah tepi, lunak dan agak berair, berwarna putih hingga kekuningan pucat di bawah kutikula tudung, dan tidak berubah warna saat dipotong. Baunya lemah dan tidak khas atau sedikit harum, sedangkan rasanya lembut dan agak manis atau sedikit pedas samar. Dengan tingtur guaiak, daging perlahan berubah menjadi hijau kebiruan, dan dengan sulfovanilin berubah menjadi ungu kemerahan.",
+        "sporePrint": "Putih. Basidiospora halus, hialin, berdinding tipis, berbentuk elipsoid hingga bulat telur memanjang dengan apikulus yang jelas, inamiloid, berukuran 7–10 × 4,5–6 µm (sesekali hingga panjang 11 µm).",
+        "habitat": "Bersifat ektomikoriza dengan konifer, sangat menyukai pinus (spesies Pinus seperti pinus skotlandia dan pinus hitam), terutama di tanah berkapur dan sesekali di tanah bersilika, dari dataran rendah hingga hutan pegunungan; jarang dilaporkan di dekat pohon birch di tegakan campuran. Berbuah secara soliter, tersebar, atau dalam kelompok kecil dari Agustus hingga November di seluruh Eropa beriklim sedang, dan hingga pertengahan hingga akhir musim dingin di iklim Amerika Utara bagian barat yang lebih sejuk.",
+        "uses": "Dapat dimakan, meskipun bernilai kuliner rendah karena lapisan lendirnya yang tebal dan lengket serta dagingnya yang lunak dan hambar. Di tempat jamur ini dikumpulkan, lendirnya dilap atau dikupas sebelum dimasak, lalu tubuh buah ditumis atau diawetkan dalam minyak, cuka, atau air garam.",
+        "confusion": "Hygrophorus eburneus lebih ramping, berwarna putih gading murni, tidak memiliki zona cincin berlendir, memiliki bau yang khas, dan tumbuh di bawah pohon beech alih-alih pinus. Hygrophorus chrysodon dibedakan oleh butiran kuning cerah di sepanjang tepi tudung dan puncak tangkai. Hygrophorus discoxanthus berasosiasi dengan beech di tanah berkapur, berbau kuat tidak sedap, dan lamelanya bernoda cokelat karat seiring usia. Hygrophorus piceae tumbuh bersama pohon spruce dan tidak memiliki cincin berlendir. Dalam cuaca basah, spesimen muda yang pucat dapat disalahartikan oleh pemetik yang kurang berpengalaman sebagai spesies Amanita putih yang mematikan seperti Amanita virosa atau Amanita verna, yang memiliki lamela bebas, cincin bermembran seperti rok, dan volva di pangkal.",
+        "notes": "Tercatat luas dalam literatur Eropa dan Amerika Utara dengan sinonim Hygrophorus gliocyclus. Meskipun cukup sering dijumpai secara lokal di beberapa hutan pinus di Semenanjung Iberia dan Amerika Utara bagian barat, spesies ini jarang ditemukan di Eropa tengah dan utara, tempat daftar merah nasional menilainya sebagai Kritis (Critically Endangered) di Republik Ceko, Rentan (Vulnerable) di Polandia dan Swedia, serta Hampir Terancam (Near Threatened) di Finlandia dan Norwegia."
+      },
+      "it": {
+        "description": "Fungo a lamelle robusto, carnoso ed ectomicorrizico che fruttifica isolato, sparso o in piccoli gruppi su terreno calcareo e occasionalmente siliceo sotto conifere, soprattutto pini. Ampiamente distribuito nell'Europa temperata e settentrionale e in Nord America, è generalmente poco comune o raro in gran parte del suo areale europeo.",
+        "cap": "Largo 3–10 cm, da emisferico a convesso nei giovani esemplari con margine liscio e a lungo involuto, poi espanso fino ad ampiamente convesso, quasi piano o leggermente depresso con l'età, spesso provvisto di un umbone largo e ottuso e di un margine ondulato. La cuticola liscia e separabile è fortemente glutinosa con l'umidità e lucida o verniciata a tempo secco. Il colore varia dal bianco all'avorio o al giallo crema pallido, con il centro più carico di tonalità giallo pallido, giallo paglierino o giallo ocra, talvolta scurendo al giallo-ocra su tutto il cappello negli esemplari maturi. Da giovane il margine è unito al gambo da un velo gelatinoso trasparente. L'idrossido di potassio (KOH) colora temporaneamente la cuticola del cappello di giallo ocra.",
+        "hymenium": "Le lamelle sono da ampiamente adnate a decorrenti, arcuate, spesse, ceracee e da subdistanziate a spaziate, con 2–3 serie di lamellule e occasionali biforcazioni o anastomosi. Sono di colore da bianco a bianco avorio, crema pallido o giallastro, talvolta con una lieve sfumatura rosata, e hanno il filo liscio. I basidi sono allungati, cilindrico-claviformi, tetrasporici, di 50–60 × 6–7 µm, con giunti a fibbia basali. I veri cistidi imeniali sono assenti.",
+        "stipe": "Lungo 3–10 cm (occasionalmente fino a 12 cm) e spesso 1–2,5 cm, robusto, pieno, cilindrico o leggermente ventricoso, spesso bruscamente attenuato alla base o talvolta un po' ingrossato in basso. La superficie è da bianca a giallo crema, asciutta e finemente fioccosa di bianco o minutamente squamosa all'apice, e abbondantemente rivestita in basso da una spessa guaina di velo glutinoso da trasparente a giallastro che termina in una distinta e stretta zona anulare vischiosa ed evanescente nella parte superiore del gambo.",
+        "flesh": "Spessa e compatta al centro del cappello, bruscamente sottile verso il margine, morbida e un po' acquosa, bianca o giallastra pallida sotto la cuticola del cappello, immutabile al taglio. L'odore è debole e indistinto oppure lievemente gradevole, e il sapore è dolce e delicato o appena speziato. Con la tintura di guaiaco la carne vira lentamente al verde-bluastro, mentre con la sulfovanillina diventa rosso-violetta.",
+        "sporePrint": "Bianca. Le basidiospore sono lisce, ialine, a parete sottile, da ellissoidali a ovoidali-oblunghe con un apicolo distinto, non amiloidi, e misurano 7–10 × 4,5–6 µm (occasionalmente fino a 11 µm di lunghezza).",
+        "habitat": "Ectomicorrizico con conifere, con spiccata preferenza per i pini (specie di Pinus come il pino silvestre e il pino nero), soprattutto su suoli calcarei e occasionalmente su terreni silicei, dalla pianura ai boschi montani; raramente segnalato presso betulle in popolamenti misti. Fruttifica isolato, sparso o in piccoli gruppi da agosto a novembre nell'Europa temperata, e fino a metà o fine inverno nei climi miti dell'America nordoccidentale.",
+        "uses": "Commestibile, sebbene di modesto valore gastronomico a causa dello spesso rivestimento mucillaginoso appiccicoso e della carne tenera e poco saporita. Dove viene raccolto, la mucillagine viene pulita o rimossa prima della cottura, e i corpi fruttiferi vengono saltati in padella oppure conservati sott'olio, sott'aceto o in salamoia.",
+        "confusion": "Hygrophorus eburneus è più slanciato, bianco avorio puro, privo di zona anulare glutinosa, ha un odore caratteristico e cresce sotto faggio anziché sotto pino. Hygrophorus chrysodon si distingue per i granuli giallo vivo lungo il margine del cappello e all'apice del gambo. Hygrophorus discoxanthus si associa al faggio su suolo calcareo, emana un forte odore sgradevole e le sue lamelle si macchiano di bruno ruggine con l'età. Hygrophorus piceae cresce con l'abete rosso ed è privo di anello vischioso. Con tempo umido, i giovani esemplari chiari possono essere scambiati da raccoglitori inesperti per specie mortali di Amanita bianche come la tignosa primaverile (Amanita virosa) o la tignosa di primavera (Amanita verna), che presentano lamelle libere, un anello membranoso a gonnellino e una volva basale.",
+        "notes": "Ampiamente registrato nella letteratura europea e nordamericana con il sinonimo Hygrophorus gliocyclus. Sebbene localmente frequente in alcune pinete della Penisola Iberica e del Nord America occidentale, è scarso nell'Europa centrale e settentrionale, dove le liste rosse nazionali lo valutano in pericolo critico (Critically Endangered) in Repubblica Ceca, vulnerabile (Vulnerable) in Polonia e Svezia, e quasi minacciato (Near Threatened) in Finlandia e Norvegia."
+      },
+      "ja": {
+        "description": "針葉樹、とくにマツ類の下の石灰質土壌、ときに珪質土壌に単生、散生、または小群生する、がっしりとした肉厚の外生菌根性のひだをもつきのこです。温帯および北部のヨーロッパと北アメリカに広く分布していますが、ヨーロッパの分布域の大部分では一般に少ないか稀です。",
+        "cap": "傘は幅3–10 cmで、幼時は縁が長く内側に巻いて平滑な半球形からまんじゅう形ですが、成長すると広まんじゅう形、ほぼ平ら、または中央がわずかにくぼむ形に開き、しばしば幅広で鈍い中央の突起と波打つ縁を伴います。滑らかで剥がれやすい表皮は、湿時には厚く粘液質で、乾くと光沢またはニスを塗ったようなつやがあります。色は白色から象牙色または淡クリーム黄色で、中央部はより濃い淡黄色、わら黄色、または黄土色を帯び、老成すると傘全体が黄土色みを帯びて暗色化することがあります。幼時には透明なゼラチン質の被膜が傘の縁と柄をつないでいます。水酸化カリウム（KOH）は傘の表皮を一時的に黄土黄色に染めます。",
+        "hymenium": "ひだは柄に広く直生から垂生し、弓形に湾曲し、厚くろう質で、やや疎から疎に並び、2–3段の小ひだを交え、ときに分岐や脈連絡があります。色は白色から象牙白色、淡クリーム色、または淡黄色で、まれにかすかな桃色を帯び、縁は平滑です。担子器は細長い円柱状こん棒形で4胞子性、大きさは50–60 × 6–7 µmで、基部にクランプを有します。真正の子実層シスチジアはありません。",
+        "stipe": "柄は長さ3–10 cm（ときに12 cmに達します）、太さ1–2.5 cmで、がっしりとして充実し、円柱形またはわずかに中央が膨らみ、基部で急に細くなることが多いですが、ときに下部がやや膨らみます。表面は白色からクリーム黄色で、頂部は乾いて細かい白色の綿毛状から微細な鱗片状となり、下部は厚く透明から帯黄色の粘液質被膜に厚く覆われ、柄の上部付近で明瞭で幅狭い消失性の粘液質つば状帯となって終わります。",
+        "flesh": "肉は傘の中央で厚く引き締まり、縁に向かって急に薄くなり、柔らかくやや水気があり、傘表皮の直下では白色から淡黄色で、切断しても変色しません。においはかすかで特徴がないか穏やかに快く、味は穏やかで甘みがあるかかすかに辛みがあります。グアヤクチンキで肉はゆっくりと青緑色に変わり、スルホバニリンでは赤紫色に変わります。",
+        "sporePrint": "白色です。担子胞子は平滑で無色透明、薄壁、明瞭な嘴状突起をもつ楕円形から卵状長楕円形で、非アミロイド性、大きさは7–10 × 4.5–6 µm（ときに長さ11 µmに達します）です。",
+        "habitat": "針葉樹と外生菌根を形成し、とくにマツ類（ヨーロッパアカマツやヨーロッパクロマツなどのPinus属）を強く好みます。低地から山地林にかけて主に石灰質土壌、ときに珪質土壌に生じ、混交林のカバノキ類の近くで報告されることはまれです。温帯ヨーロッパでは8月から11月にかけて単生、散生、または小群生で発生し、温暖な北アメリカ西部の気候では真冬から晩冬にかけても見られます。",
+        "uses": "食用になりますが、厚く粘着性の粘液層と柔らかく淡泊な肉のため、料理上の価値は控えめです。採取される地域では、調理前に粘液を拭き取るか剥がしてから、子実体を炒めたり、油漬け、酢漬け、塩漬けにして保存したりします。",
+        "confusion": "Hygrophorus eburneusはより細身で純粋な象牙白色をしており、粘液質のつば状帯を欠き、特有のにおいがあり、マツではなくブナの下に発生します。Hygrophorus chrysodonは傘の縁と柄の頂部に沿った鮮やかな黄色の粒によって区別されます。Hygrophorus discoxanthusは石灰質土壌のブナに随伴し、強い不快臭があり、老成するとひだがさび褐色に染まります。Hygrophorus piceaeはトウヒと共生し、粘液質のつばを欠きます。湿った天候では、経験の浅い採取者が幼い淡色の個体を、離生するひだ、膜質でスカート状のつば、および基部のつぼをもつAmanita virosaやAmanita vernaのような致死性の白色テングタケ属菌と誤認するおそれがあります。",
+        "notes": "ヨーロッパおよび北アメリカの文献では異名Hygrophorus gliocyclusの名で広く記録されています。イベリア半島や北アメリカ西部の一部のマツ林では局地的に普通にみられるものの、中央ヨーロッパおよび北ヨーロッパでは稀少であり、各国のレッドリストではチェコで深刻な絶滅危惧種（Critically Endangered）、ポーランドとスウェーデンで危急（Vulnerable）、フィンランドとノルウェーで準絶滅危惧（Near Threatened）と評価されています。"
+      },
+      "ko": {
+        "description": "침엽수, 특히 소나무 아래의 석회질 토양과 드물게 규질 토양에서 홀로, 흩어져 또는 작은 무리를 이루어 자실체를 형성하는 튼튼하고 살집이 두터운 외생균근성 주름버섯입니다. 온대 및 북부 유럽과 북아메리카에 널리 분포하지만, 유럽 분포 지역 대부분에서는 대체로 드물거나 희귀합니다.",
+        "cap": "갓은 지름 3–10 cm로, 어릴 때는 가장자리가 오래도록 안으로 말리고 매끄러운 반구형에서 볼록형이었다가, 자라면서 넓은 볼록형, 거의 편평형 또는 가운데가 약간 오목한 형태로 펴지며 흔히 넓고 둔한 중앙 볼록과 물결 모양 가장자리를 가집니다. 매끄럽고 잘 벗겨지는 표피는 습할 때 두껍고 끈적이는 점액질이며, 마르면 광택이 나거나 니스 칠을 한 듯 반짝입니다. 색은 흰색에서 상아색 또는 연한 크림 노란색을 띠며, 가운데는 더 짙은 연한 노란색, 짚노란색 또는 황토노란색이고 나이가 들면 때때로 갓 전체가 황토빛 노란색으로 어두워집니다. 어릴 때는 투명한 젤라틴질 피막이 가장자리와 대를 이어 줍니다. 수산화칼륨(KOH)을 떨어뜨리면 갓 표피가 일시적으로 황토노란색으로 물듭니다.",
+        "hymenium": "주름살은 대에 넓게 붙은주름살에서 내린주름살이며, 활처럼 휘어지고 두껍고 밀랍질이며 성기거나 매우 성기고, 2–3단의 짧은 주름살이 섞여 있으며 때때로 갈라지거나 맥으로 연결됩니다. 색은 흰색에서 상아빛 흰색, 연한 크림색 또는 노란빛을 띠며 드물게 희미한 분홍빛이 감돌고, 가장자리는 매끄럽습니다. 담자기는 길쭉한 원통상 곤봉형이고 4포자성이며 크기는 50–60 × 6–7 µm이고 기부에 꺾쇠연결이 있습니다. 진정한 자실층 낭상체는 없습니다.",
+        "stipe": "대는 길이 3–10 cm(드물게 12 cm까지), 굵기 1–2.5 cm로 굵고 속이 차 있으며, 원통형이거나 가운데가 약간 배부르고 밑동에서 갑자기 가늘어지는 경우가 많으며 때로는 아래쪽이 다소 부풀어 있습니다. 표면은 흰색에서 크림 노란색이며, 꼭대기 부분은 건조하고 가늘고 흰 솜털 모양에서 미세한 인편 모양을 띠고, 아래쪽은 두껍고 투명하거나 노란빛을 띤 점액질 피막으로 두텁게 싸여 대 위쪽 부근에서 뚜렷하고 좁으며 쉽게 사라지는 끈적이는 고리 구역으로 끝납니다.",
+        "flesh": "살은 갓 가운데에서는 두껍고 치밀하나 가장자리 쪽으로 급격히 얇아지며, 부드럽고 다소 물기가 있고 갓 표피 아래에서는 흰색에서 연한 노란빛을 띠며 잘라도 변색하지 않습니다. 냄새는 약하고 뚜렷하지 않거나 은은하게 기분 좋으며, 맛은 순하고 달콤하거나 희미하게 매콤합니다. 과이악 팅크를 떨어뜨리면 살이 천천히 청록색으로 변하고, 설포바닐린에는 적자색으로 변합니다.",
+        "sporePrint": "흰색입니다. 담자포자는 매끄럽고 투명하며 벽이 얇고, 뚜렷한 작은 돌기(소병)가 있는 타원형에서 난상 장타원형이며, 비아밀로이드성이고 크기는 7–10 × 4.5–6 µm(드물게 길이 11 µm까지)입니다.",
+        "habitat": "침엽수와 외생균근을 형성하며 특히 소나무류(구주소나무와 유럽흑송 같은 Pinus 속)를 강하게 선호합니다. 저지대에서 산지 숲에 걸쳐 주로 석회질 토양과 드물게 규질 토양에서 자라며, 혼효림의 자작나무류 부근에서 보고되는 경우는 드뭅니다. 온대 유럽에서는 8월부터 11월까지 홀로, 흩어져 또는 작은 무리를 이루어 발생하며, 온화한 북아메리카 서부 기후에서는 한겨울부터 늦겨울까지도 나타납니다.",
+        "uses": "식용할 수 있으나 두껍고 끈적이는 점액층과 부드럽고 순한 살 때문에 식재료로서의 가치는 보통 수준입니다. 채집하는 지역에서는 조리 전에 점액을 닦아내거나 벗겨낸 뒤 자실체를 볶아 먹거나 기름, 식초 또는 소금물에 절여 보관합니다.",
+        "confusion": "Hygrophorus eburneus는 더 가늘고 순수한 상아빛 흰색이며 점액질 고리 구역이 없고 독특한 냄새가 나며 소나무가 아닌 너도밤나무 아래에서 자랍니다. Hygrophorus chrysodon은 갓 가장자리와 대 꼭대기를 따라 자리한 밝은 노란색 과립으로 구별됩니다. Hygrophorus discoxanthus는 석회질 토양의 너도밤나무와 공생하며 강하고 불쾌한 냄새가 나고 노화함에 따라 주름살이 녹슨 갈색으로 얼룩집니다. Hygrophorus piceae는 가문비나무와 함께 자라며 끈적이는 고리가 없습니다. 습한 날씨에는 경험이 적은 채집자가 어리고 창백한 개체를 떨어진 주름살, 막질의 치마 모양 고리, 밑동의 대주머니를 지닌 Amanita virosa나 Amanita verna 같은 치명적인 흰색 Amanita 종으로 오인할 수 있습니다.",
+        "notes": "유럽과 북아메리카 문헌에서는 이명인 Hygrophorus gliocyclus로 널리 기록되어 있습니다. 이베리아반도와 북아메리카 서부의 일부 소나무 숲에서는 국지적으로 흔하지만, 중부 및 북부 유럽에서는 희귀하여 각국의 적색목록에서 체코는 위급(Critically Endangered), 폴란드와 스웨덴은 취약(Vulnerable), 핀란드와 노르웨이는 준위협(Near Threatened)으로 평가하고 있습니다."
+      },
+      "lt": {
+        "description": "Stambus, mėsingas ektomikorizinis lakštabudinis grybas, vaisiakūnius formuojantis pavieniui, pasklidusiai arba nedidelėmis grupėmis ant kalkingų ir kartais silikatinių dirvožemių po spygliuočiais, ypač pušimis. Plačiai paplitęs vidutinio klimato ir Šiaurės Europoje bei Šiaurės Amerikoje, tačiau didžiojoje Europos arealo dalyje paprastai yra ne dažnas arba retas.",
+        "cap": "3–10 cm skersmens, jauna pusrutuliška arba išgaubta, ilgai užsirietusiu lygiu kraštu, senstant išsiskleidžia iki plačiai išgaubtos, beveik plokščios arba kiek įdubusios, dažnai su plačiu, buku gūbreliu centre ir banguotu kraštu. Lygi, lengvai nulupama odelė drėgnu oru būna storai gleivėta, o sausu – blizgi arba lyg lakuota. Spalva svyruoja nuo baltos iki dramblio kaulo ar šviesiai kreminės geltonos su ryškesniu šviesiai geltonu, šiaudų geltonumo ar gelsvai ochriniu centru, senstant kartais patamsėja iki gelsvai ochrinės visoje kepurėlėje. Jauno grybo kepurėlės kraštą su kotu jungia skaidrus drebutinis šydas. Kalio hidroksidas (KOH) kepurėlės odelę trumpam nudažo ochriškai geltonai.",
+        "hymenium": "Lakšteliai plačiai priaugtiniai arba nuaugtiniai, lankstūs, stori, vaškiniai ir apyrečiai arba reti, su 2–3 eilių lakšteliukais ir retkarčiais pasitaikančiu šakojimusi ar skersinėmis gyslomis. Jie balti arba dramblio kaulo baltumo, šviesiai kreminiai arba gelsvi, kartais su silpnu rausvu atspalviu, lygiais pakraščiais. Bazidijos pailgai cilindriškos arba buožiškos, ketursporės, 50–60 × 6–7 µm dydžio, su pamatinėmis sąsagomis. Tikrųjų himenio cistidžių nėra.",
+        "stipe": "3–10 cm ilgio (kartais iki 12 cm) ir 1–2,5 cm storio, drūtas, pilnaviduris, cilindriškas arba kiek išsipūtęs per vidurį, prie pamato dažnai staigiai siaurėjantis arba kartais apačioje šiek tiek sustorėjęs. Paviršius baltas arba kreminės geltonumo spalvos, viršūnėje sausas ir smulkiai baltai dribsniuotas arba smulkiai žvynuotas, o žemiau gausiai apgaubtas storu, skaidriu arba gelsvu gleivėtu šydu, kuris prie viršutinės koto dalies baigiasi ryškia, siaura, nykstančia gleivėto žiedo zona.",
+        "flesh": "Kepurėlės centre stora ir standi, kraštų link staigiai suplonėjanti, minkšta ir kiek vandeninga, balta arba po kepurėlės odele šviesiai gelsva, perpjovus spalvos nekeičia. Kvapas silpnas ir neaiškus arba švelniai malonus, o skonis švelnus ir salstelėjęs arba vos aštrokas. Nuo gvajako tinktūros trama pamažu pažaliuoja melsvai žalia spalva, o nuo sulfovanilino parausta rausvai violetiniu atspalviu.",
+        "sporePrint": "Baltas. Bazidiosporos lygios, bespalvės, plonasienės, elipsiškos arba pailgai kiaušiniškos su ryškiu apikulu, neamiloidinės, 7–10 × 4,5–6 µm dydžio (kartais iki 11 µm ilgio).",
+        "habitat": "Ektomikorizinis grybas, susijęs su spygliuočiais, ypač mėgstantis pušis (Pinus rūšis, tokias kaip paprastoji pušis ir juodoji pušis), daugiausia augantis ant kalkingų dirvožemių, rečiau ant silikatinio grunto, nuo žemumų iki kalnų miškų; mišriuose medynuose retai aptinkamas šalia beržų. Vaisiakūnius formuoja pavieniui, pasklidusiai arba nedidelėmis grupėmis nuo rugpjūčio iki lapkričio vidutinio klimato Europoje, o švelnaus klimato vakarinėje Šiaurės Amerikoje – net iki žiemos vidurio ar pabaigos.",
+        "uses": "Valgomas, tačiau menkos kulinarinės vertės dėl storo, lipnaus gleivių sluoksnio ir minkštos, švelnios tramos. Ten, kur renkamas, gleivės prieš gaminant nuvalomos arba nulupamos, o vaisiakūniai kepami arba konservuojami aliejuje, acte ar sūryme.",
+        "confusion": "Hygrophorus eburneus yra lieknesnis, grynai dramblio kaulo baltumo, neturi gleivėto žiedo zonos, pasižymi savitu kvapu ir auga po bukais, o ne po pušimis. Hygrophorus chrysodon išsiskiria ryškiai geltonais grūdeliais palei kepurėlės kraštą ir koto viršūnėje. Hygrophorus discoxanthus susijęs su bukais kalkingoje dirvoje, skleidžia stiprų nemalonų kvapą, o jo lakšteliai senstant nusidažo rūdžių ruda spalva. Hygrophorus piceae auga su eglėmis ir neturi gleivėto žiedo. Lietingu oru nepatyrę grybautojai jaunus, šviesius egzempliorius gali supainioti su mirtinai nuodingų baltųjų musmirių rūšimis, tokiomis kaip smailiakepurė musmirė (Amanita virosa) ar baltoji musmirė (Amanita verna), kurios turi laisvus lakštelius, plėvišką sijono pavidalo žiedą ir išnarą (volvą) koto pamate.",
+        "notes": "Europos ir Šiaurės Amerikos literatūroje plačiai registruotas sinonimu Hygrophorus gliocyclus. Nors kai kuriuose Pirėnų pusiasalio ir vakarinės Šiaurės Amerikos pušynuose jis vietomis būna dažnas, Vidurio ir Šiaurės Europoje yra retas: nacionaliniuose raudonuosiuose sąrašuose Čekijoje priskirtas prie grėsmingai nykstančių (Critically Endangered), Lenkijoje ir Švedijoje – prie pažeidžiamų (Vulnerable), o Suomijoje ir Norvegijoje – prie beveik nykstančių (Near Threatened)."
+      },
+      "lv": {
+        "description": "Druva, gaļaina ektomikorizas lapiņu sēne, kas aug pa vienai, izklaidus vai nelielās grupās uz kaļķainām un reizēm silikātaugsnēm zem skujkokiem, īpaši priedēm. Plaši izplatīta mērenā klimata un Ziemeļeiropā, kā arī Ziemeļamerikā, taču lielākajā daļā Eiropas areāla tā kopumā ir mazizplatīta līdz reta.",
+        "cap": "3–10 cm plata, jaunībā puslodveida līdz izliekta ar ilgi ierullētu, gludu malu, ar vecumu izplešas līdz plati izliektai, gandrīz plakanai vai viegli ieliektai, bieži ar platu, strupu pauguru vidū un viļņainu malu. Gludā, viegli noņemamā virsmiziņa mitrā laikā ir biezi gļotaina, bet sausā laikā spīdīga vai lakota. Krāsa svārstās no baltas līdz ziloņkaula vai gaiši krēmdzeltenai ar piesātinātāku gaiši dzeltenu, salmu dzeltenu vai dzeltenokera centru, ar vecumu reizēm kļūstot dzeltenīgi okraina pa visu cepurīti. Jaunībā cepurītes malu ar kātiņu savieno dzidrs želejveida plīvurs. Kālija hidroksīds (KOH) uz cepurītes virsmiziņas īslaicīgi iekrāsojas okradzeltens.",
+        "hymenium": "Lapiņas ir plati pieaugušas līdz nolaidenas, izliektas, biezas, vaskainas un vidēji retas līdz retas, ar 2–3 starplapiņu kārtām un reizēm ar dakšošanos vai šķērssieniņām. Tās ir baltas līdz ziloņkaula baltas, gaiši krēmkrāsas vai dzeltenīgas, reizēm ar vieglu sārtu nokrāsu, ar gludu šķautni. Bazīdijas ir gareni cilindriskas līdz vālesveida, četrsporu, 50–60 × 6–7 µm lielas, ar skavām pie pamatnes. Īstās himēnija cistīdas nav sastopamas.",
+        "stipe": "3–10 cm garš (reizēm līdz 12 cm) un 1–2,5 cm resns, drukns, blīvs, cilindrisks vai viegli vēderains, pie pamatnes bieži pēkšņi sašaurināts vai reizēm apakšdaļā nedaudz paresnināts. Virsma ir balta līdz krēmdzeltena, augšgalā sausa un smalki balti pārslaina līdz sīkzvīņaina, bet zemāk biezā slānī ietverta dzidrā līdz dzeltenīgā gļotainā makstī, kas beidzas ar izteiktu, šauru, izzūdošu gļotainu gredzenveida joslu kātiņa augšdaļas tuvumā.",
+        "flesh": "Cepurītes centrā biezs un blīvs, malas virzienā strauji kļūst plānāks, mīksts un nedaudz ūdeņains, balts līdz gaiši dzeltenīgs zem cepurītes virsmiziņas, griezumā nemainīgs. Smarža ir vāja un neizteikta vai viegli patīkama, garša — maiga un saldena vai nedaudz pikanta. Ar gvajaka tinktūru mīkstums lēni iekrāsojas zilganzaļš, bet ar sulfovanilīnu kļūst sarkanviolets.",
+        "sporePrint": "Balts. Bazīdijsporas ir gludas, bezkrāsainas, plānsienainas, elipsoīdas līdz olveida iegarenas ar izteiktu apikulu, neamiloīdas, 7–10 × 4,5–6 µm lielas (reizēm līdz 11 µm garas).",
+        "habitat": "Veido ektomikorizu ar skujkokiem, izteikti dodot priekšroku priedēm (Pinus sugām, piemēram, parastajai priedei un melnajai priedei), galvenokārt uz kaļķainām augsnēm un reizēm uz silikātu pamatnes, no zemienēm līdz kalnu mežiem; jauktās audzēs reti ziņota bērzu tuvumā. Aug pa vienai, izklaidus vai nelielās grupās no augusta līdz novembrim mērenā klimata Eiropā, bet Ziemeļamerikas rietumu maigajā klimatā — līdz pat ziemas vidum un beigām.",
+        "uses": "Ēdama, lai gan ar pieticīgu kulināro vērtību biezā, lipīgā gļotu pārklājuma un mīkstā, maigā mīkstuma dēļ. Tur, kur to ievāc, gļotas pirms gatavošanas noslauka vai nomizo, un augļķermeņus apcep vai konservē eļļā, etiķī vai sālījumā.",
+        "confusion": "Hygrophorus eburneus ir slaidāka, tīri ziloņkaula balta, bez gļotainas gredzena joslas, ar raksturīgu smaržu un aug zem dižskābaržiem, nevis priedēm. Hygrophorus chrysodon atšķiras ar koši dzelteniem graudiņiem gar cepurītes malu un kātiņa augšdaļā. Hygrophorus discoxanthus ir saistīta ar dižskābaržiem uz kaļķainas augsnes, tai ir stipra nepatīkama smarža, un tās lapiņas ar vecumu iekrāsojas rūsas brūnas. Hygrophorus piceae aug kopā ar eglēm un tai nav gļotaina gredzena. Mitrā laikā nepieredzējuši sēņotāji jaunus, bālus eksemplārus var sajaukt ar nāvīgi indīgajām baltajām mušmiru sugām, piemēram, balto mušmiri (Amanita virosa) vai Amanita verna, kurām ir brīvas lapiņas, plēvains svārkveida gredzens un maksts pie pamatnes.",
+        "notes": "Eiropas un Ziemeļamerikas literatūrā plaši minēta ar sinonīmu Hygrophorus gliocyclus. Lai gan Pireneju pussalas un Ziemeļamerikas rietumu daļas atsevišķos priežu mežos tā vietām ir bieži sastopama, Centrāleiropā un Ziemeļeiropā tā ir reta, un valstu sarkanajos sarakstos novērtēta kā kritiski apdraudēta (Critically Endangered) Čehijā, jutīga jeb apdraudēta (Vulnerable) Polijā un Zviedrijā, kā arī gandrīz apdraudēta (Near Threatened) Somijā un Norvēģijā."
+      },
+      "nl": {
+        "description": "Een stevige, vlezige, ectomycorrhizavormende plaatjeszwam die alleenstaand, verspreid of in kleine groepjes vruchtlichamen vormt op kalkrijke en soms kiezelhoudende bodem onder naaldbomen, vooral dennen. Hij is wijdverspreid in gematigd en noordelijk Europa en Noord-Amerika, maar is in een groot deel van zijn Europese verspreidingsgebied vrij zeldzaam tot zeldzaam.",
+        "cap": "3–10 cm breed, jong halfbolvormig tot gewelfd met een lang ingerolde, gladde rand, later uitspreidend tot breed gewelfd, vrijwel vlak of iets verdiept, vaak met een brede, stompe bult en een golvende rand. De gladde, afpelbare opperhuid is bij vochtig weer dik slijmerig en bij droogte glanzend of gelakt. De kleur varieert van wit tot ivoorwit of bleek roomgeel met een dieper bleekgeel, strogeel of geeloker centrum, soms met de leeftijd over de hele hoed geeloker verdonkerend. In de jeugd is de hoedrand met de steel verbonden door een helder geleiachtig velum. Kaliumhydroxide (KOH) kleurt de hoedhuid voorbijgaand okergeel.",
+        "hymenium": "De plaatjes zijn breed aangehecht tot aflopend, gebogen, dik, wasachtig en matig wijd tot ver uiteenstaand, met 2–3 rijen tussenplaatjes en af en toe gevorkt of dwarsverbonden. Ze zijn wit tot ivoorwit, bleek crèmekleurig of gelig, soms met een zwakke roze zweem, en hebben gave sneden. De basidiën zijn langgerekt cilindrisch-knotsvormig, viersporig, meten 50–60 × 6–7 µm en hebben basale gespen. Echte hymeniale cystiden ontbreken.",
+        "stipe": "3–10 cm lang (soms tot 12 cm) en 1–2,5 cm dik, stevig, vol, cilindrisch of iets buikig, vaak abrupt versmald aan de basis of soms onderaan wat gezwollen. Het oppervlak is wit tot roomgeel, droog en fijn witvlokkig tot heel fijn schubbig aan de top, en daaronder rijkelijk omhuld door een dikke, heldere tot gelige slijmlaag van het velum die eindigt in een duidelijke, smalle, vergankelijke slijmerige ringzone nabij het bovenste deel van de steel.",
+        "flesh": "Dik en compact in het hoedcentrum, abrupt dun naar de rand toe, zacht en enigszins waterig, wit tot bleek gelig onder de hoedhuid, onveranderlijk bij doorsnijden. De geur is zwak en onopvallend of zacht aangenaam, en de smaak is mild en zoetig of zwak kruidig. Met guaiactinctuur kleurt het vlees langzaam blauwgroen, en met sulfovanilline roodviolet.",
+        "sporePrint": "Wit. De basidiosporen zijn glad, hyalien, dunwandig, ellipsoïde tot eivormig-langwerpig met een duidelijke apiculus, inamyloïde, en meten 7–10 × 4,5–6 µm (soms tot 11 µm lang).",
+        "habitat": "Ectomycorrhizavormend met naaldbomen, met een sterke voorkeur voor dennen (Pinus-soorten zoals grove den en zwarte den), hoofdzakelijk op kalkrijke bodems en soms op kiezelhoudende grond, van het laagland tot in bergbossen; zelden gemeld nabij berken in gemengde opstanden. Vormt alleenstaand, verspreid of in kleine groepjes vruchtlichamen van augustus tot november in gematigd Europa, en tot midden of laat in de winter in milde klimaten in westelijk Noord-Amerika.",
+        "uses": "Eetbaar, maar van bescheiden culinaire waarde door de dikke, kleverige slijmlaag en het zachte, milde vlees. Waar hij wordt verzameld, wordt het slijm voor bereiding weggeveegd of afgetrokken, en worden de vruchtlichamen gebakken of ingemaakt in olie, azijn of pekel.",
+        "confusion": "Hygrophorus eburneus is slanker, zuiver ivoorwit, mist een slijmerige ringzone, heeft een kenmerkende geur en groeit onder beuk in plaats van dennen. De goudgerande slijmkop (Hygrophorus chrysodon) onderscheidt zich door heldergele korreltjes langs de hoedrand en aan de steeltop. Hygrophorus discoxanthus groeit samen met beuk op kalkrijke bodem, heeft een sterke onaangename geur en zijn plaatjes verkleuren met de leeftijd roestbruin. Hygrophorus piceae groeit bij spar en mist een slijmerige ring. Bij nat weer kunnen jonge, bleke exemplaren door onervaren verzamelaars worden verward met dodelijk giftige witte Amanita-soorten zoals de kleverige knolamaniet (Amanita virosa) of de vroege knolamaniet (Amanita verna), die vrije plaatjes, een vliezige rokachtige ring en een beurs aan de voet hebben.",
+        "notes": "In de Europese en Noord-Amerikaanse literatuur veelvuldig vermeld onder het synoniem Hygrophorus gliocyclus. Hoewel plaatselijk talrijk in enkele dennenbossen op het Iberisch Schiereiland en in westelijk Noord-Amerika, is hij schaars in Midden- en Noord-Europa, waar nationale rode lijsten hem beoordelen als ernstig bedreigd (Critically Endangered) in Tsjechië, kwetsbaar (Vulnerable) in Polen en Zweden, en bijna bedreigd (Near Threatened) in Finland en Noorwegen."
+      },
+      "no": {
+        "description": "En kraftig, kjøttfull, ektomykorrhizadannende skivesopp som fruktifiserer enkeltvis, spredt eller i små grupper på kalkrik og av og til silikatrik grunn under bartrær, særlig furu. Vidt utbredt i tempererte og nordlige deler av Europa og Nord-Amerika, men generelt uvanlig til sjelden i store deler av sitt europeiske utbredelsesområde.",
+        "cap": "3–10 cm bred, halvkuleformet til hvelvet som ung med en lenge innrullet, glatt kant, senere utbredt til bredt hvelvet, nesten flat eller svakt nedsunket med alderen, ofte med en bred, butt midtpukkel og bølget kant. Den glatte, avtrekkbare hatthuden er tykt slimet i fuktig vær og glinsende eller lakkert når den er tørr. Fargen varierer fra hvit til elfenbenshvit eller blekt kremgul med en rikere blekgul, strågul eller guloker midte, og mørkner av og til til guloker over hele hatten med alderen. Som ung er hattkanten forbundet med stilken av et klart, geléaktig slør. Kaliumhydroksid (KOH) farger hatthuden forbigående okergul.",
+        "hymenium": "Skivene er bredt tilvokste til nedløpende, bueformede, tykke, voksaktige og middels fjerne til fjerne, med 2–3 rekker av mellomskiver og sporadisk gaffeldeling eller tverribber. De er hvite til elfenbenshvite, blekt kremfargede eller gulaktige, av og til med et svakt rosa skjær, og har glatt egg. Basidiene er langstrakt sylindrisk-kølleformede, firesporede, 50–60 × 6–7 µm, med basale bøyler. Ekte hymeniale cystider mangler.",
+        "stipe": "3–10 cm lang (av og til opptil 12 cm) og 1–2,5 cm tykk, kraftig, kompakt, sylindrisk eller svakt buket, ofte brått avsmalnende ved basis eller av og til noe oppsvulmet nederst. Overflaten er hvit til kremgul, tørr og fint hvitfnokket til småskjellet i toppen, og nedenfor kraftig omsluttet av en tykk, klar til gulaktig slimet slire som ender i en tydelig, smal, forgjengelig slimringsone nær den øvre delen av stilken.",
+        "flesh": "Tykt og fast i midten av hatten, brått tynt mot kanten, mykt og noe vannaktig, hvitt til blekt gulaktig under hatthuden, uforanderlig ved gjennomskjæring. Lukten er svak og ubestemmelig eller mildt behagelig, og smaken er mild og søtlig eller svakt krydret. Med guajaktinktur blir kjøttet langsomt blågrønt, og med sulfovanillin blir det rødfiolett.",
+        "sporePrint": "Hvitt. Basidiesporene er glatte, hyaline, tynnveggede, ellipsoide til eggformet-avlange med en tydelig apikulus, inamyloide og måler 7–10 × 4,5–6 µm (av og til opptil 11 µm lange).",
+        "habitat": "Ektomykorrhizadannende med bartrær, med sterk forkjærlighet for furu (Pinus-arter som vanlig furu og svartfuru), hovedsakelig på kalkrik jord og av og til på silikatrik grunn, fra lavlandet til fjellskoger; sjelden rapportert nær bjørk i blandingsskog. Fruktifiserer enkeltvis, spredt eller i små grupper fra august til november i tempererte deler av Europa, og utover midt- til senvinteren i milde kystklima i det vestlige Nord-Amerika.",
+        "uses": "Spiselig, men av beskjeden kulinarisk verdi på grunn av det tykke, klebrige slimlaget og det myke, milde kjøttet. Der den sankes, tørkes eller flås slimet av før tilberedning, og fruktlegemene stekes eller konserveres i olje, eddik eller saltlake.",
+        "confusion": "Hygrophorus eburneus er slankere, rent elfenbenshvit, mangler en slimet ringsone, har en særegen lukt og vokser under bøk fremfor furu. Hygrophorus chrysodon kjennes på klart gule korn langs hattkanten og stilkspissen. Hygrophorus discoxanthus er knyttet til bøk på kalkrik jord, har en sterk ubehagelig lukt, og skivene flekkes rustbrune med alderen. Hygrophorus piceae vokser med gran og mangler slimring. I vått vær kan unge, bleke eksemplarer forveksles av uerfarne sopplukkere med dødelig giftige hvite fluesopparter som hvit fluesopp (Amanita virosa) eller Amanita verna, som har frie skiver, en hinneaktig, skjørtlignende ring og en slire (volva) ved basis.",
+        "notes": "Ofte omtalt i europeisk og nordamerikansk litteratur under synonymet Hygrophorus gliocyclus. Selv om den lokalt er vanlig i enkelte furuskoger på Den iberiske halvøy og i det vestlige Nord-Amerika, er den sjelden i store deler av Mellom- og Nord-Europa, der nasjonale rødlister vurderer den som kritisk truet (Critically Endangered) i Tsjekkia, sårbar (Vulnerable) i Polen og Sverige og nær truet (Near Threatened) i Finland og Norge."
+      },
+      "pl": {
+        "description": "Masywny, mięsisty grzyb ektomikoryzowy o hymenoforze blaszkowym, owocujący pojedynczo, w rozproszeniu lub w niewielkich grupach na podłożu wapiennym, a sporadycznie krzemianowym, pod drzewami iglastymi, zwłaszcza pod sosnami. Szeroko rozpowszechniony w umiarkowanej i północnej strefie Europy oraz w Ameryce Północnej, w większości swojego europejskiego zasięgu jest zazwyczaj nieczęsty lub rzadki.",
+        "cap": "Średnicy 3–10 cm, za młodu półkulisty do wypukłego z długo podwiniętym, gładkim brzegiem, później rozpostarty do szeroko wypukłego, niemal płaskiego lub lekko wgłębionego na starość, często z szerokim, tępym garbkiem i falistym brzegiem. Gładka, dająca się ściągnąć skórka jest w stanie wilgotnym grubo śluzowata, a po wyschnięciu błyszcząca lub jak gdyby polakierowana. Barwa waha się od białej przez kość słoniową do bladokremowożółtej z wyraźniej zabarwionym bladożółtym, słomkowożółtym lub żółtoochrowym środkiem, czasem ciemniejąc z wiekiem do żółtawoochrowej na całym kapeluszu. Za młodu brzeg kapelusza łączy się z trzonem poprzez przezroczystą, galaretowatą osłonę. Wodorotlenek potasu (KOH) barwi skórkę kapelusza przejściowo na ochrowożółto.",
+        "hymenium": "Blaszki szeroko przyrośnięte do zbiegających, łukowate, grube, woskowate i dość rzadkie do rzadkich, z 2–3 rzędami blaszeczek i sporadycznym rozwidlaniem lub żyłkowatym łączeniem. Białe do kremowobiałych (barwy kości słoniowej), bladokremowe lub żółtawe, niekiedy z delikatnym różowawym odcieniem, o gładkich ostrzach. Podstawki wydłużone, cylindryczno-maczugowate, czterozarodnikowe, o wymiarach 50–60 × 6–7 µm, ze sprzążkami u podstawy. Brak prawdziwych cystyd hymenialnych.",
+        "stipe": "Wysokości 3–10 cm (sporadycznie do 12 cm) i grubości 1–2,5 cm, krępy, pełny, cylindryczny lub lekko brzuchaty, u podstawy często nagle zwężony lub czasem nieco zgrubiały u dołu. Powierzchnia biała do kremowożółtej, na szczycie sucha i delikatnie biało kłaczkowata do drobno łuseczkowatej, a poniżej obficie okryta grubą, przezroczystą do żółtawej śluzowatą osłoną, kończącą się wyraźną, wąską, zanikającą śluzowatą strefą pierścieniową w górnej części trzonu.",
+        "flesh": "Gruby i zwarty w środku kapelusza, nagle cieniejący ku brzegowi, miękki i nieco wodnisty, biały do bladożółtawego pod skórką kapelusza, niezmienny po przekrojeniu. Zapach słaby i mało wyrazisty lub lekko przyjemny, a smak łagodny i słodkawy lub słabo korzenny. Pod wpływem nalewki gwajakowej miąższ powoli barwi się na niebieskozielono, a pod wpływem sulfowaniliny na czerwonofioletowo.",
+        "sporePrint": "Biały. Zarodniki podstawkowe (bazydiospory) gładkie, bezbarwne (hialinowe), cienkościenne, elipsoidalne do jajowato-podłużnych z wyraźnym wyrostkiem wnęki (apiculusem), nieamyloidalne, o wymiarach 7–10 × 4,5–6 µm (sporadycznie do 11 µm długości).",
+        "habitat": "Ektomikoryzowy z drzewami iglastymi, wyraźnie preferujący sosny (gatunki z rodzaju Pinus, takie jak sosna zwyczajna i sosna czarna), głównie na glebach wapiennych i sporadycznie na podłożu krzemianowym, od niżu po lasy górskie; rzadko notowany w pobliżu brzóz w drzewostanach mieszanych. Owocuje pojedynczo, w rozproszeniu lub w małych grupach od sierpnia do listopada w umiarkowanej strefie Europy, a w łagodnym klimacie zachodniej Ameryki Północnej aż do połowy lub końca zimy.",
+        "uses": "Jadalny, choć o skromnej wartości kulinarnej ze względu na grubą, lepką warstwę śluzu oraz miękki, łagodny miąższ. Tam, gdzie jest zbierany, śluz wyciera się lub ściąga przed gotowaniem, a owocniki smaży się albo marynuje w oleju, occie lub solance.",
+        "confusion": "Wodnicha biała (Hygrophorus eburneus) jest smuklejsza, czysto biała (barwy kości słoniowej), pozbawiona śluzowatej strefy pierścieniowej, ma charakterystyczny zapach i rośnie pod bukami, a nie pod sosnami. Wodnicha złocista (Hygrophorus chrysodon) wyróżnia się jaskrawożółtymi ziarenkami wzdłuż brzegu kapelusza i na szczycie trzonu. Wodnicha żółtobrzega (Hygrophorus discoxanthus) jest związana z bukami na podłożu wapiennym, ma silny, nieprzyjemny zapach, a jej blaszki z wiekiem przebarwiają się rdzawobrązowo. Hygrophorus piceae rośnie pod świerkami i nie ma śluzowatego pierścienia. Podczas deszczowej pogody niedoświadczeni grzybiarze mogą pomylić młode, blade owocniki ze śmiertelnie trującymi białymi gatunkami z rodzaju Amanita, takimi jak muchomor jadowity (Amanita virosa) czy muchomor wiosenny (Amanita verna), które mają wolne blaszki, błoniasty, spódniczkowaty pierścień i pochwę u podstawy trzonu.",
+        "notes": "W literaturze europejskiej i północnoamerykańskiej szeroko opisywany pod synonimem Hygrophorus gliocyclus. Choć lokalnie bywa częsty w niektórych borach sosnowych Półwyspu Iberyjskiego i zachodniej Ameryki Północnej, w środkowej i północnej Europie jest rzadki, a krajowe czerwone listy klasyfikują go jako gatunek krytycznie zagrożony (Critically Endangered) w Czechach, narażony (Vulnerable) w Polsce i Szwecji oraz bliski zagrożenia (Near Threatened) w Finlandii i Norwegii."
+      },
+      "pt": {
+        "description": "Cogumelo de lâminas robusto, carnudo e ectomicorrízico que frutifica isoladamente, disperso ou em pequenos grupos em solos calcários e ocasionalmente siliciosos sob coníferas, sobretudo pinheiros. Amplamente distribuído pela Europa temperada e setentrional e pela América do Norte, é geralmente pouco comum a raro na maior parte da sua área europeia.",
+        "cap": "Com 3–10 cm de largura, hemisférico a convexo quando jovem com margem lisa e longamente enrolada, expandindo-se para amplamente convexo, quase plano ou ligeiramente deprimido com a idade, frequentemente com um umbo largo e obtuso e margem ondulada. A cutícula lisa e separável é espessamente glutinosa quando húmida e brilhante ou envernizada quando seca. A cor varia do branco ao marfim ou amarelo-creme pálido, com centro mais intenso de tom amarelo-pálido, amarelo-palha ou amarelo-ocre, escurecendo por vezes para ocre-amarelado em todo o chapéu com a idade. Na juventude, a margem está unida ao estipe por um véu gelatinoso transparente. O hidróxido de potássio (KOH) tinge transitoriamente a cutícula do chapéu de amarelo-ocre.",
+        "hymenium": "As lâminas são amplamente adnatas a decorrentes, arqueadas, espessas, cerosas e subdistantes a distantes, com 2–3 séries de lamélulas e ocasionais bifurcações ou veios transversais. São brancas a branco-marfim, creme-pálido ou amareladas, ocasionalmente com um ligeiro reflexo rosado, e têm o gume liso. Os basídios são alongados, cilíndrico-claviformes, tetraspóricos, medindo 50–60 × 6–7 µm, com ansas de anastomose basais. Faltam verdadeiros cistídios himeniais.",
+        "stipe": "Com 3–10 cm de comprimento (ocasionalmente até 12 cm) e 1–2,5 cm de espessura, robusto, maciço, cilíndrico ou ligeiramente ventricoso, muitas vezes atenuando abruptamente na base ou por vezes algo inchado em baixo. A superfície é branca a amarelo-creme, seca e finamente flocosa de branco a minuciosamente escamosa no ápice, e fortemente revestida em baixo por uma espessa bainha de véu glutinoso transparente a amarelado que termina numa zona anelar viscosa estreita, distinta e evanescente junto à parte superior do estipe.",
+        "flesh": "Espessa e compacta no centro do chapéu, abruptamente fina para a margem, macia e algo aquosa, branca a amarelada pálida sob a cutícula do chapéu, imutável ao corte. O odor é ténue e indistinto ou suavemente agradável, e o sabor é suave e adocicado ou levemente picante. Com tintura de guaiaco a carne torna-se lentamente verde-azulada, e com sulfovanilina vira a vermelho-violáceo.",
+        "sporePrint": "Branca. Os basidiósporos são lisos, hialinos, de parede fina, elipsoidais a ovoide-oblongos com um apículo distinto, inamiloides, medindo 7–10 × 4,5–6 µm (ocasionalmente até 11 µm de comprimento).",
+        "habitat": "Ectomicorrízico com coníferas, com forte preferência por pinheiros (espécies de Pinus como o pinheiro-silvestre e o pinheiro-larício), principalmente em solos calcários e ocasionalmente em terrenos siliciosos, desde as terras baixas às florestas montanhosas; raramente registado perto de bétulas em povoamentos mistos. Frutifica isoladamente, disperso ou em pequenos grupos de agosto a novembro na Europa temperada, e até meados ou finais do inverno nos climas amenos do oeste da América do Norte.",
+        "uses": "Comestível, embora de valor culinário modesto devido à sua espessa camada viscosa pegajosa e à carne macia e suave. Onde é colhido, a mucilagem é limpa ou pelada antes de cozinhar, e os corpos frutíferos são salteados ou conservados em azeite, vinagre ou salmoura.",
+        "confusion": "Hygrophorus eburneus é mais esguio, branco-marfim puro, carece de uma zona anelar glutinosa, possui um odor característico e cresce sob faias em vez de pinheiros. Hygrophorus chrysodon distingue-se pelos grânulos amarelo-vivo ao longo da margem do chapéu e do ápice do estipe. Hygrophorus discoxanthus associa-se a faias em solo calcário, tem um odor forte e desagradável e as suas lâminas mancham-se de castanho-ferrugíneo com a idade. Hygrophorus piceae cresce com espruces e não tem anel viscoso. Em tempo húmido, exemplares jovens pálidos podem ser confundidos por apanhadores inexperientes com espécies mortais de Amanita brancas, como o anjo-destruidor (Amanita virosa) ou o anjo-da-morte (Amanita verna), que apresentam lâminas livres, um anel membranoso em saia e uma volva basal.",
+        "notes": "Amplamente registado na literatura europeia e norte-americana sob o sinónimo Hygrophorus gliocyclus. Embora localmente frequente em alguns pinhais da Península Ibérica e do oeste da América do Norte, é escasso na Europa central e setentrional, onde listas vermelhas nacionais o avaliam como criticamente em perigo (Critically Endangered) na Chéquia, vulnerável (Vulnerable) na Polónia e na Suécia, e quase ameaçado (Near Threatened) na Finlândia e na Noruega."
+      },
+      "ro": {
+        "description": "O ciupercă cu lamele robustă, cărnoasă și ectomicorizică, care fructifică solitar, dispersat sau în grupuri mici pe soluri calcaroase și ocazional silicioase sub conifere, în special pini. Larg răspândită în Europa temperată și nordică și în America de Nord, este în general puțin comună până la rară în cea mai mare parte a arealului său european.",
+        "cap": "Cu lățimea de 3–10 cm, emisferică până la convexă în tinerețe cu marginea netedă și mult timp răsfrântă spre interior, deschizându-se apoi spre larg convexă, aproape plată sau ușor adâncită cu vârsta, adesea cu un gheb larg, obtuz și marginea ondulată. Cuticula netedă și detașabilă este puternic mucilaginoasă pe vreme umedă și lucioasă sau lăcuită pe vreme uscată. Culoarea variază de la alb la fildeșiu sau galben-crem pal, cu centrul mai intens galben-pal, galben-pai sau galben-ocru, închizându-se uneori la galben-ocru pe întreaga pălărie cu vârsta. În tinerețe, marginea este unită de picior printr-un văl gelatinos transparent. Hidroxidul de potasiu (KOH) pătează trecător cuticula pălăriei în galben-ocru.",
+        "hymenium": "Lamelele sunt larg adnate până la decurente, arcuite, groase, ceroase și subdepărtate până la depărtate, cu 2–3 rânduri de lamele scurte și bifurcații sau anastomozări ocazionale. Sunt albe până la alb-fildeșii, crem-pal sau gălbui, ocazional cu o ușoară tentă rozalie, și au muchiile netede. Bazidiile sunt alungite, cilindric-clavate, tetrasporice, măsurând 50–60 × 6–7 µm, cu anse de anastomoză bazale. Cistidele himeniale adevărate lipsesc.",
+        "stipe": "Lung de 3–10 cm (ocazional până la 12 cm) și gros de 1–2,5 cm, robust, plin, cilindric sau ușor ventricos, adesea îngustat brusc la bază sau ocazional puțin umflat spre bază. Suprafața este albă până la galben-crem, uscată și fin alb-flocoasă până la mărunt solzoasă la vârf, și îmbrăcată abundent în partea inferioară într-o teacă groasă de văl mucilaginos transparent până la gălbui care se termină într-o zonă inelară vâscoasă îngustă, distinctă și trecătoare spre partea superioară a piciorului.",
+        "flesh": "Groasă și compactă în centrul pălăriei, brusc subțire spre margine, moale și oarecum apoasă, albă până la gălbuie palidă sub cuticula pălăriei, neschimbătoare la tăiere. Mirosul este slab și indistinct sau ușor plăcut, iar gustul este blând și dulceag sau vag condimentat. Cu tinctură de guaiac carnea virează lent spre albastru-verzui, iar cu sulfovanilină devine roșu-violet.",
+        "sporePrint": "Albă. Bazidiosporii sunt netezi, hialini, cu perete subțire, elipsoidali până la ovoid-oblongi cu un apicul distinct, neamiloizi, măsurând 7–10 × 4,5–6 µm (ocazional până la 11 µm lungime).",
+        "habitat": "Ectomicorizică cu conifere, preferând puternic pinii (specii de Pinus precum pinul silvestru și pinul negru), în principal pe soluri calcaroase și ocazional pe terenuri silicioase, din zonele joase până în pădurile montane; rar semnalată lângă mesteceni în arborete mixte. Fructifică solitar, dispersat sau în grupuri mici din august până în noiembrie în Europa temperată, și până la mijlocul sau sfârșitul iernii în climatele blânde din vestul Americii de Nord.",
+        "uses": "Comestibilă, deși de valoare culinară modestă din cauza stratului gros, lipicios de mucilagiu și a cărnii moi, cu gust blând. Acolo unde este culeasă, mucilagiul este șters sau îndepărtat înainte de gătire, iar corpurile fructifere sunt sotate sau conservate în ulei, oțet sau saramură.",
+        "confusion": "Hygrophorus eburneus este mai zveltă, alb-fildeșie pură, nu are o zonă inelară mucilaginoasă, are un miros distinctiv și crește sub fag în loc de pini. Hygrophorus chrysodon se deosebește prin granulele galben viu de-a lungul marginii pălăriei și al vârfului piciorului. Hygrophorus discoxanthus se asociază cu fagul pe sol calcaros, are un miros puternic neplăcut, iar lamelele sale se pătează în brun-ruginiu cu vârsta. Hygrophorus piceae crește cu molidul și nu are inel vâscos. Pe vreme umedă, exemplarele tinere palide ar putea fi confundate de culegătorii neexperimentați cu specii albe mortale de Amanita, precum buretele tomnatic (Amanita virosa) sau buretele primăvăratic (Amanita verna), care au lamele libere, un inel membranos în formă de fustă și o volvă bazală.",
+        "notes": "Consemnată pe scară largă în literatura europeană și nord-americană sub sinonimul Hygrophorus gliocyclus. Deși local frecventă în unele pinete din Peninsula Iberică și vestul Americii de Nord, este rară în Europa centrală și nordică, unde listele roșii naționale o evaluează drept critic periclitată (Critically Endangered) în Republica Cehă, vulnerabilă (Vulnerable) în Polonia și Suedia și aproape amenințată (Near Threatened) în Finlanda și Norvegia."
+      },
+      "ru": {
+        "description": "Крупный мясистый эктомикоризный пластинчатый гриб, плодоносящий одиночно, рассеянно или небольшими группами на известковых, а иногда и на кремнистых почвах под хвойными деревьями, особенно соснами. Широко распространён в умеренной и северной Европе и в Северной Америке, однако на большей части европейского ареала встречается редко или спорадически.",
+        "cap": "Шляпка диаметром 3–10 см, в молодости полушаровидная или выпуклая с долго остающимся подвёрнутым гладким краем, с возрастом раскрывается до широковыпуклой, почти плоской или слегка вдавленной, часто с широким тупым бугорком и волнистым краем. Гладкая, легко снимающаяся кожица во влажную погоду покрыта толстым слоем слизи, а при высыхании блестящая или словно лакированная. Окраска варьирует от белой и цвета слоновой кости до бледно-кремово-жёлтой с более насыщенным бледно-жёлтым, соломенно-жёлтым или жёлто-охристым центром; с возрастом вся шляпка иногда темнеет до желтовато-охристого оттенка. У молодых плодовых тел край шляпки соединён с ножкой прозрачным студенистым покрывалом. Под действием гидроксида калия (KOH) кожица шляпки временно окрашивается в охристо-жёлтый цвет.",
+        "hymenium": "Пластинки от широко приросших до нисходящих, дугообразные, толстые, восковидные, от умеренно редких до редких, с 2–3 рядами пластиночек и отдельными разветвлениями или поперечными жилками. Они белые или цвета слоновой кости, бледно-кремовые либо желтоватые, иногда со слабым розоватым оттенком, с ровным краем. Базидии удлинённо-цилиндрически-булавовидные, четырёхспоровые, размером 50–60 × 6–7 мкм, с базальными пряжками. Истинные гимениальные цистиды отсутствуют.",
+        "stipe": "Ножка длиной 3–10 см (изредка до 12 см) и толщиной 1–2,5 см, крепкая, плотная, цилиндрическая или слегка вздутая посередине, нередко резко сужающаяся к основанию, а иногда немного утолщённая внизу. Поверхность белая до кремово-жёлтой, у верхушки сухая и тонко-белохлопьевидная до мелкочешуйчатой, ниже обильно одета в толстое, прозрачное или желтоватое студенистое покрывало, которое заканчивается отчётливой узкой исчезающей слизистой кольцевидной зоной в верхней части ножки.",
+        "flesh": "Мякоть в центре шляпки толстая и плотная, к краю резко утончающаяся, мягкая и слегка водянистая, белая или бледно-желтоватая под кожицей шляпки, на срезе не изменяется. Запах слабый и невыразительный либо приятно мягкий; вкус мягкий, сладковатый или слегка пряный. От настойки гваяка мякоть медленно сине-зеленеет, а от сульфованилина приобретает красновато-фиолетовую окраску.",
+        "sporePrint": "Белый. Базидиоспоры гладкие, бесцветные, тонкостенные, эллипсоидные до яйцевидно-продолговатых с отчётливым апикулюсом, неамилоидные, размером 7–10 × 4,5–6 мкм (изредка до 11 мкм длиной).",
+        "habitat": "Эктомикоризный гриб, связанный с хвойными породами, с выраженным предпочтением к соснам (видам рода Pinus, таким как сосна обыкновенная и сосна чёрная), преимущественно на известковых и изредка на кремнистых почвах от равнин до горных лесов; в смешанных древостоях изредка отмечается вблизи берёз. Плодоносит одиночно, рассеянно или небольшими группами с августа по ноябрь в умеренной Европе, а в мягком климате запада Северной Америки — вплоть до середины и конца зимы.",
+        "uses": "Съедобный гриб, хотя и невысокой кулинарной ценности из-за толстого липкого слоя слизи и мягкой, слабо выраженной по вкусу мякоти. Там, где его собирают, слизь перед приготовлением стирают или снимают вместе с кожицей, а плодовые тела обжаривают либо заготавливают в масле, уксусе или рассоле.",
+        "confusion": "Hygrophorus eburneus более стройный, чистого цвета слоновой кости, лишён слизистой кольцевидной зоны, обладает характерным запахом и растёт под буком, а не под соснами. Hygrophorus chrysodon отличается ярко-жёлтыми крупинками по краю шляпки и у верхушки ножки. Hygrophorus discoxanthus связан с буком на известковых почвах, имеет сильный неприятный запах, а его пластинки с возрастом буреют до ржаво-коричневых. Hygrophorus piceae растёт под елью и не имеет слизистого кольца. В сырую погоду неопытные грибники могут принять молодые светлые экземпляры за смертельно ядовитые белые виды рода Amanita, такие как Amanita virosa или Amanita verna, у которых пластинки свободные, кольцо перепончатое юбочковидное, а у основания ножки имеется вольва.",
+        "notes": "В европейской и североамериканской литературе вид широко фигурирует под синонимом Hygrophorus gliocyclus. Хотя в некоторых сосновых лесах Пиренейского полуострова и запада Северной Америки он местами обычен, в Центральной и Северной Европе гриб редок; в национальных красных списках он оценён как находящийся на грани полного исчезновения (Critically Endangered) в Чехии, уязвимый (Vulnerable) в Польше и Швеции и близкий к уязвимому положению (Near Threatened) в Финляндии и Норвегии."
+      },
+      "sk": {
+        "description": "Robustná, mäsitá ektomykorízna lupeňovitá huba, ktorá plodí jednotlivo, roztrúsene alebo v malých skupinách na vápenatej a občas aj na kremičitej pôde pod ihličnanmi, najmä pod borovicami. Je široko rozšírená v miernej a severnej Európe a v Severnej Amerike, pričom na väčšine svojho európskeho areálu je vo všeobecnosti neobvyklá až zriedkavá.",
+        "cap": "3–10 cm široký, za mladi polguľovitý až klenutý s dlho podvinutým, hladkým okrajom, neskôr sa rozprestiera na široko klenutý, takmer plochý alebo v strede mierne prehĺbený, často so širokým tupým hrboľom a zvlneným okrajom. Hladká, zlúpnuteľná pokožka je za vlhka hrubo slizká a za sucha lesklá alebo akoby lakovaná. Farba prechádza od bielej cez slonovinovú po bledokrémovožltú so sýtejším bledožltým, slamovožltým alebo žltookrastým stredom, pričom s vekom niekedy na celom klobúku tmavne do žltkastookrovej. Za mladi spája okraj klobúka s hlúbikom priehľadné rôsolovité vélum. Hydroxid draselný (KOH) sfarbuje pokožku klobúka prechodne okrovožlto.",
+        "hymenium": "Lupene sú široko prirastené až zbiehavé, oblúkovité, hrubé, voskovité a stredne riedke až riedke, s 2–3 radmi kratších lupienkov a občasným vidlením alebo žilkovitým prepájaním. Sú biele až slonovinovo biele, bledokrémové alebo žltkasté, občas so slabým ružovkastým nádychom, a majú hladké ostrie. Bazídiá sú predĺžene valcovito kyjakovité, štvorvýtrusné, s rozmermi 50–60 × 6–7 µm a s bazálnymi prackami. Pravé hymeniálne cystidy chýbajú.",
+        "stipe": "3–10 cm dlhý (občas až 12 cm) a 1–2,5 cm hrubý, mohutný, plný, valcovitý alebo mierne bruchatý, pri báze sa často náhle zužuje alebo je dole občas trochu zhrubnutý. Povrch je biely až krémovožltý, na vrchole suchý a jemne bielo vločkatý až drobno šupinkatý, zospodu silne obrastený hrubým, priehľadným až žltkastým slizkým závojom (vélom), ktorý sa v hornej časti hlúbika končí výraznou, úzkou, pomíjivou slizkou prsteňovou zónou.",
+        "flesh": "V strede klobúka hrubá a kompaktná, smerom k okraju sa náhle stenčuje, mäkká a trochu vodnatá, biela až bledožltkastá pod pokožkou klobúka, na reze nemenná. Vôňa je slabá a nevýrazná alebo jemne príjemná a chuť je mierna a sladkastá alebo slabo korenistá. Guajakovou tinktúrou sa dužina pomaly sfarbuje modrozeleno a sulfovanilínom červenofialovo.",
+        "sporePrint": "Biely. Bazídiospóry sú hladké, hyalínne, tenkostenné, elipsoidné až vajcovito podlhovasté so zreteľným apikulom, neamyloidné, s rozmermi 7–10 × 4,5–6 µm (občas až 11 µm dlhé).",
+        "habitat": "Ektomykorízna s ihličnanmi, výrazne uprednostňuje borovice (druhy rodu Pinus, ako borovica lesná a borovica čierna), predovšetkým na vápenatých pôdach a občas na kremičitom podloží, od nížin až po horské lesy; zriedkavo sa uvádza pri brezách v zmiešaných porastoch. Plodí jednotlivo, roztrúsene alebo v malých skupinách od augusta do novembra v miernom pásme Európy a v miernych oblastiach západnej Severnej Ameriky až do polovice až konca zimy.",
+        "uses": "Jedlá, hoci má len skromnú kulinársku hodnotu pre svoju hrubú, lepkavú slizkú vrstvu a mäkkú, miernu dužinu. Tam, kde sa zbiera, sa sliz pred varením zotrie alebo olúpe a plodnice sa opekajú alebo nakladajú do oleja, octu či slaného nálevu.",
+        "confusion": "Šťavnačka slonovinová (Hygrophorus eburneus) je štíhlejšia, čisto slonovinovo biela, nemá slizkú prsteňovú zónu, má výraznú vôňu a rastie pod bukmi, nie pod borovicami. Šťavnačka žltovločkatá (Hygrophorus chrysodon) sa odlišuje jasne žltými zrniečkami pozdĺž okraja klobúka a na vrchole hlúbika. Hygrophorus discoxanthus sa viaže na buky na vápenatej pôde, má silný nepríjemný zápach a jeho lupene sa starnutím sfarbujú hrdzavohnedo. Hygrophorus piceae rastie so smrekmi a nemá slizký prsteň. Za vlhkého počasia si neskúsení hubári môžu mladé bledé plodnice pomýliť so smrteľne jedovatými bielymi druhmi rodu Amanita, ako sú muchotrávka končistá (Amanita virosa) alebo muchotrávka biela (Amanita verna), ktoré majú voľné lupene, blanitý sukničkovitý prsteň a pošvu na báze hlúbika.",
+        "notes": "V európskej a severoamerickej literatúre sa široko uvádza pod synonymom Hygrophorus gliocyclus. Hoci je miestami hojná v niektorých borovicových lesoch Pyrenejského polostrova a západnej Severnej Ameriky, v strednej a severnej Európe je zriedkavá, pričom národné červené zoznamy ju hodnotia ako kriticky ohrozený druh (Critically Endangered) v Českej republike, zraniteľný druh (Vulnerable) v Poľsku a Švédsku a takmer ohrozený druh (Near Threatened) vo Fínsku a Nórsku."
+      },
+      "sl": {
+        "description": "Krepka, mesnata ektomikorizna lističarka, ki raste posamič, raztreseno ali v manjših skupinah na apnenčastih in občasno silikatnih tleh pod iglavci, zlasti bori. Široko je razširjena po zmerni in severni Evropi ter v Severni Ameriki, vendar je v večjem delu evropskega območja na splošno dokaj redka do redka.",
+        "cap": "Klobuk je širok 3–10 cm, v mladosti polkroglast do izbočen z dolgo podvihanim, gladkim robom, nato se razširi v široko izbočenega, skoraj ploskega ali v starosti rahlo udrtega, pogosto s široko, topo grbo in valovitim robom. Gladka, lupljiva kožica je v vlažnem vremenu debelo sluzasta, v suhem pa sijoča oziroma kot lakirana. Barva sega od bele do slonokoščeno bele ali bledo smetanasto rumene z izrazitejšim bledo rumenim, slamnato rumenim ali rumenkasto okrastim osredjem, s starostjo pa včasih po celem klobuku potemni v rumenkasto okrasto. V mladosti je rob z betom povezan s prozornim želatinastim zastiralcem. Kalijev hidroksid (KOH) kožico klobuka prehodno obarva okrasto rumeno.",
+        "hymenium": "Lističi so široko priraščeni do potekli, ločni, debeli, voskasti ter dokaj redki do redki, z 2–3 vrstami lamelul in občasnim viličenjem ali prečnimi žilicami. So beli do slonokoščeno beli, bledo smetanasti ali rumenkasti, včasih z rahlim rožnatim nadihom, njihova ostrinka pa je gladka. Bazidiji so podolgovato valjasto-kijasti, štiritrosni, veliki 50–60 × 6–7 µm, z bazalnimi zaponkami. Prave himenijske cistide manjkajo.",
+        "stipe": "Bet je dolg 3–10 cm (občasno do 12 cm) in debel 1–2,5 cm, čvrst, poln, valjast ali rahlo trebušast, pri dnu se pogosto nenadoma zoži ali pa je spodaj občasno nekoliko zadebeljen. Površina je bela do smetanasto rumena, v vrhu suha in drobno belo kosmičasta do drobnoluskasta, spodaj pa močno ovita v debelo, prozorno do rumenkasto želatinasto ovojnico, ki se v zgornjem delu beta konča z izrazitim, ozkim, minljivim sluzastim obročastim pasom.",
+        "flesh": "Meso je v osredju klobuka debelo in čvrsto, proti robu pa nenadoma tanko, mehko in nekoliko vodeno, pod kožico klobuka belo do bledo rumenkasto ter se na prerezu ne spreminja. Vonj je šibek in neizrazit ali blago prijeten, okus pa mil in sladkast ali rahlo začimben. Z gvajakovino se meso počasi obarva modrikasto zeleno, s sulfovanilinom pa rdečkasto vijoličasto.",
+        "sporePrint": "Trosni prah je bel. Bazidiospore so gladke, brezbarvne, tankostenske, elipsoidne do jajčasto-podolgovate z izrazitim apikulusom, neamiloidne, velike 7–10 × 4,5–6 µm (občasno do 11 µm v dolžino).",
+        "habitat": "Ektomikorizna vrsta z iglavci, ki izrazito daje prednost borom (vrstam rodu Pinus, kot sta rdeči in črni bor), predvsem na apnenčastih tleh in občasno na silikatni podlagi, od nižin do gorskih gozdov; redko jo navajajo v bližini brez v mešanih sestojih. Trosnjaki rastejo posamič, raztreseno ali v manjših skupinah od avgusta do novembra po zmerni Evropi, v milih podnebjih zahodne Severne Amerike pa tudi do sredine in konca zime.",
+        "uses": "Užitna, vendar skromne kulinarične vrednosti zaradi debele, lepljive sluzaste prevleke ter mehkega, blagega mesa. Kjer jo nabirajo, sluz pred kuhanjem obrišejo ali olupijo, trosnjake pa popražijo ali vložijo v olje, kis ali slanico.",
+        "confusion": "Slonokoščena polževka (Hygrophorus eburneus) je vitkejša, čisto slonokoščeno bela, nima sluzastega obročastega pasu, ima izrazit vonj in raste pod bukvijo namesto pod bori. Zlatozoba polževka (Hygrophorus chrysodon) se loči po živo rumenih zrncih ob robu klobuka in na vrhu beta. Hygrophorus discoxanthus se povezuje z bukvijo na apnenčastih tleh, ima močan neprijeten vonj, njegovi lističi pa s starostjo rjasto rjavijo. Hygrophorus piceae raste ob smreki in nima sluzastega obročka. V vlažnem vremenu bi neizkušeni nabiralci mlade blede primerke lahko zamenjali s smrtno strupenimi belimi mušnicami, kot sta koničasta mušnica (Amanita virosa) ali pomladanska mušnica (Amanita verna), ki imata proste lističe, kožnat krilast obroček in lupino v dnišču.",
+        "notes": "V evropski in severnoameriški literaturi jo pogosto navajajo pod sinonimom Hygrophorus gliocyclus. Čeprav je krajevno pogosta v nekaterih borovih gozdovih Iberskega polotoka in zahodne Severne Amerike, je v srednji in severni Evropi redka; nacionalni rdeči seznami jo ocenjujejo kot kritično ogroženo (Critically Endangered) na Češkem, ranljivo (Vulnerable) na Poljskem in Švedskem ter skoraj ogroženo (Near Threatened) na Finskem in Norveškem."
+      },
+      "sr": {
+        "description": "Робусна, месната ектомикоризна гљива са листићима која расте појединачно, расуто или у малим скупинама на кречњачком, а повремено и на силикатном земљишту испод четинара, нарочито борова. Широко је распрострањена широм умерене и северне Европе и Северне Америке, али је у већем делу свог европског ареала углавном неуобичајена до ретка.",
+        "cap": "Шешир је широк 3–10 cm, у младости полулоптаст до испупчен са дуго подвијеним, глатким ободом, а затим се шири у широко испупчен, готово раван или у старости благо улегнут облик, често са широким, тупим испупчењем и таласастим ободом. Глатка кожица која се може огулити по влажном времену је дебело слузава, а када се осуши сјајна или налик лаку. Боја се креће од беле до боје слоноваче или бледо кремастожуте са израженијом бледожутом, сламнастожутом или жутоокер средином, а са старошћу понекад потамни до жућкастоокер по целом шеширу. У младости је обод повезан са дршком прозирним желатинозним велом. Калијум-хидроксид (KOH) пролазно боји кожицу шешира у окержуто.",
+        "hymenium": "Листићи су широко прирасли до силазни, лучни, дебели, воштани и прилично ретки до ретки, са 2–3 реда ламелула и повременим гранањем или попречним жилицама. Бели су до боје слоноваче, бледокремасти или жућкасти, повремено са благим ружичастим преливом, а оштрице су им глатке. Базидије су издужено ваљкасто-батинасте, четвороспорне, величине 50–60 × 6–7 µm, са базалним копчама. Праве хименијалне цистиде недостају.",
+        "stipe": "Дршка је дуга 3–10 cm (повремено до 12 cm) и дебела 1–2,5 cm, снажна, пуна, ваљкаста или благо трбушаста, при основи се често нагло сужава или је повремено при дну нешто задебљана. Површина је бела до кремастожута, при врху сува и фино бело пахуљаста до ситно љускава, док је у доњем делу обилно обавијена дебелим, прозирним до жућкастим желатинозним велом који се у горњем делу дршке завршава јасном, уском, пролазном слузавом прстенастом зоном.",
+        "flesh": "Месо је у средини шешира дебело и чврсто, према ободу нагло танко, меко и донекле воденасто, бело до бледожућкасто испод кожице шешира, непроменљиво на пресеку. Мирис је слаб и неизразит или благо пријатан, а укус благ и сладуњав или благо зачински. Са тинктуром гвајака месо полако постаје плавкастозелено, а са сулфованилином црвенољубичасто.",
+        "sporePrint": "Отисак спора је бео. Базидиоспоре су глатке, хијалине, танкозиде, елипсоидне до јајасто-издужене са израженим апикулусом, неамилоидне, величине 7–10 × 4,5–6 µm (повремено до 11 µm дужине).",
+        "habitat": "Ектомикоризна врста са четинарима која изразито преферира борове (врсте рода Pinus, као што су бели и црни бор), пре свега на кречњачким земљиштима и повремено на силикатној подлози, од низија до планинских шума; ретко се бележи у близини бреза у мешовитим састојинама. Плодна тела расту појединачно, расуто или у малим скупинама од августа до новембра широм умерене Европе, а у благим климама западне Северне Америке и до средине и краја зиме.",
+        "uses": "Јестива, мада скромне кулинарске вредности због дебелог, лепљивог слузавог слоја и меког, благог меса. Тамо где се сакупља, слуз се пре припреме обрише или огули, а плодна тела се динстају или конзервирају у уљу, сирћету или саламури.",
+        "confusion": "Hygrophorus eburneus је виткији, чисто бео попут слоноваче, нема слузаву прстенасту зону, има препознатљив мирис и расте испод букве уместо испод борова. Hygrophorus chrysodon се разликује по јаркожутим зрнцима дуж обода шешира и на врху дршке. Hygrophorus discoxanthus расте уз букву на кречњачком земљишту, има јак непријатан мирис, а листићи му старењем попримају рђастосмеђе мрље. Hygrophorus piceae расте уз смрчу и нема слузав прстен. По влажном времену неискусни берачи би младе бледе примерке могли заменити са смртно отровним белим врстама рода Amanita, као што су смрдљива пупавка (Amanita virosa) или бела пупавка (Amanita verna), које имају слободне листиће, опнаст прстен налик сукњици и базалну волву.",
+        "notes": "У европској и северноамеричкој литератури широко се бележи под синонимом Hygrophorus gliocyclus. Иако је локално честа у појединим боровим шумама Пиринејског полуострва и западне Северне Америке, у средњој и северној Европи је ретка, где је националне црвене листе сврставају у категорију критично угрожене (Critically Endangered) у Чешкој, рањиве (Vulnerable) у Пољској и Шведској, те скоро угрожене (Near Threatened) у Финској и Норвешкој."
+      },
+      "sv": {
+        "description": "En kraftig, köttig, ektomykorrhizabildande skivling som växer enstaka, spridd eller i små grupper på kalkrik och ibland kiselhaltig mark under barrträd, särskilt tallar. Den är vitt utbredd i tempererade och nordliga delar av Europa samt i Nordamerika, men är i allmänhet mindre allmän till sällsynt i större delen av sitt europeiska utbredningsområde.",
+        "cap": "3–10 cm bred, som ung halvklotformig till välvd med länge inrullad, slät kant, senare brett välvd, nästan plan eller svagt nedsänkt med åldern, ofta med en bred, trubbig puckel och vågig kant. Den släta, avdragbara hatthuden är tjockt slemmig i fuktigt väder och glänsande eller lackartad när den torkar. Färgen varierar från vit till elfenbensvit eller ljust gräddgul med en djupare ljusgul, halmgul eller gulockra mitt, ibland mörknande till gulockra över hela hatten med åldern. Som ung är hattkanten förbunden med foten genom ett klart, geléartat hylle. Kaliumhydroxid (KOH) färgar hatthuden övergående ockragul.",
+        "hymenium": "Skivorna är brett vidväxta till nedlöpande, bågformade, tjocka, vaxartade och tämligen glesa till glesa, med 2–3 varv mellanskivor och enstaka gafflingar eller tvärådror. De är vita till elfenbensvita, blekt gräddfärgade eller gulaktiga, ibland med en svag rosa skiftning, och har släta eggar. Basidierna är utdraget cylindriskt klubbformade, fyrsporiga, 50–60 × 6–7 µm, med basala söljor. Äkta hymeniala cystidier saknas.",
+        "stipe": "3–10 cm lång (ibland upp till 12 cm) och 1–2,5 cm tjock, kraftig, tät, cylindrisk eller svagt bukig, ofta tvärt avsmalnande vid basen eller ibland något uppsvälld nedtill. Ytan är vit till gräddgul, torr och fint vitfnasig till småfjällig i toppen, och nedtill rikligt klädd i en tjock, klar till gulaktig strumpa av slemmigt hylle som avslutas i en tydlig, smal, försvinnande slemringzon nära övre delen av foten.",
+        "flesh": "Tjockt och fast i hattens mitt, tvärt tunt mot kanten, mjukt och något vattnigt, vitt till blekt gulaktigt under hatthuden, oföränderligt vid snitt. Lukten är svag och obestämd eller milt behaglig, och smaken är mild och sötaktig eller svagt kryddig. Med guajaktinktur blir köttet långsamt blågrönt, och med sulfovanillin blir det rödviolett.",
+        "sporePrint": "Vitt. Basidiosporerna är släta, hyalina, tunnväggiga, ellipsoida till äggformigt avlånga med en tydlig apiculus, inamyloida, och mäter 7–10 × 4,5–6 µm (ibland upp till 11 µm långa).",
+        "habitat": "Ektomykorrhizabildande med barrträd, med stark förkärlek för tallar (Pinus-arter som tall och svarttall), främst på kalkrika jordar och ibland på kiselhaltig mark, från lågland till bergsskogar; sällsynt rapporterad nära björkar i blandbestånd. Bildar fruktkroppar enstaka, spritt eller i små grupper från augusti till november i tempererade Europa, och in i mitten till slutet av vintern i milda klimat i västra Nordamerika.",
+        "uses": "Ätlig, men av blygsamt kulinariskt värde på grund av det tjocka, klibbiga slemlagret och det mjuka, milda köttet. Där den plockas torkas eller dras slemmet av före tillagning, och fruktkropparna steks eller läggs in i olja, ättika eller saltlag.",
+        "confusion": "Hygrophorus eburneus är spensligare, rent elfenbensvit, saknar en slemmig ringzon, har en utpräglad lukt och växer under bok i stället för tallar. Gulprickig vaxskivling (Hygrophorus chrysodon) kännetecknas av klart gula gryn längs hattkanten och fotspetsen. Hygrophorus discoxanthus är knuten till bok på kalkmark, har en stark obehaglig lukt och får rostbruna fläckar på skivorna med åldern. Hygrophorus piceae växer med gran och saknar slemring. I fuktigt väder kan unga, bleka exemplar av oerfarna plockare förväxlas med dödligt giftiga vita Amanita-arter som vit flugsvamp (Amanita virosa) eller Amanita verna, vilka har fria skivor, en hinnartad kjolliknande ring och en strumpa vid fotbasen.",
+        "notes": "Vitt dokumenterad i europeisk och nordamerikansk litteratur under synonymen Hygrophorus gliocyclus. Även om den är lokalt vanlig i vissa tallskogar på Iberiska halvön och i västra Nordamerika är den sällsynt i mellersta och norra Europa, där nationella rödlistor bedömer den som akut hotad (Critically Endangered) i Tjeckien, sårbar (Vulnerable) i Polen och Sverige samt nära hotad (Near Threatened) i Finland och Norge."
+      },
+      "tr": {
+        "description": "Başta çamlar olmak üzere kozalaklı ağaçların altında, kireçli ve zaman zaman silisli topraklarda tek tek, dağınık veya küçük gruplar hâlinde meyve veren iri, etli, ektomikorizal bir lamelli mantardır. Ilıman ve kuzey Avrupa ile Kuzey Amerika boyunca geniş bir yayılışa sahip olmakla birlikte, Avrupa dağılımının büyük bölümünde genellikle seyrek veya nadirdir.",
+        "cap": "Şapka 3–10 cm genişliğindedir; gençken yarım küre biçiminde ila dışbükey olup kenarı uzun süre içe kıvrık ve pürüzsüzdür, yaşlandıkça genişçe dışbükey, neredeyse düz veya hafifçe çökük bir biçime açılarak çoğu kez geniş, küt bir merkezî çıkıntı ve dalgalı bir kenar taşır. Pürüzsüz, soyulabilir şapka zarı nemliyken kalın ve yoğun yapışkan bir tabakayla kaplı, kuruyken parlak veya vernikli görünümlüdür. Rengi beyazdan fildişine veya soluk krem-sarıya kadar değişir; merkezi daha koyu soluk sarı, saman sarısı veya sarı okradır ve yaşlandıkça bazen tüm şapka sarımsı okraya koyulaşır. Gençken şapka kenarı sapa saydam, jelatinimsi bir örtüyle bağlıdır. Potasyum hidroksit (KOH), şapka kütikülasını geçici olarak okra sarısına boyar.",
+        "hymenium": "Lameller sapa genişçe bağlı ila aşağı inen, yay biçimli, kalın, mumsu ve seyreğe yakın ila seyrek aralıklıdır; 2–3 sıra lamelcik içerir ve zaman zaman çatallanma ya da ara damarlanma gösterir. Renkleri beyazdan fildişi beyazına, soluk kreme veya sarımsıya dek değişir, bazen hafif pembemsi bir yansıma taşır ve kenarları düzdür. Bazidiyumlar uzamış silindirik-çomak biçimli, dört sporlu, 50–60 × 6–7 µm ölçülerinde ve taban kancalıdır. Gerçek himeniyal sistidyumlar bulunmaz.",
+        "stipe": "Sap 3–10 cm uzunluğunda (bazen 12 cm'ye kadar) ve 1–2,5 cm kalınlığındadır; sağlam, içi dolu, silindirik veya hafifçe karınlıdır, tabanda çoğu kez aniden incelir ya da bazen alt kısımda biraz şişkindir. Yüzeyi beyaz ila krem-sarıdır; tepe kısmı kuru, ince beyaz pullu ila minik kepekli olup alt bölümü kalın, saydam ila sarımsı yapışkan bir örtü kılıfıyla yoğun biçimde kaplıdır ve bu kılıf sapın üst kısmına yakın belirgin, dar, geçici sümüksü bir halka kuşağıyla sonlanır.",
+        "flesh": "Etli kısım şapka merkezinde kalın ve sıkı, kenara doğru aniden incelen yapıda, yumuşak ve bir ölçüde suludur; beyaz ila şapka kütikülasının altında soluk sarımsı renktedir ve kesildiğinde renk değiştirmez. Kokusu hafif ve belirsiz ya da hoş bir biçimde hafiftir; tadı yumuşak ve tatlımsı veya hafif baharatlıdır. Etli kısım guayak tentürü ile yavaşça mavimsi yeşile, sülfovanilin ile kırmızımsı mora döner.",
+        "sporePrint": "Beyaz. Bazidiyosporlar düz, renksiz, ince çeperli, elipsoid ila yumurtamsı-uzun biçimli, belirgin apikuluslu ve inamiloiddir; 7–10 × 4,5–6 µm (bazen 11 µm uzunluğa kadar) ölçülerindedir.",
+        "habitat": "Kozalaklı ağaçlarla, özellikle de çamlarla (sarıçam ve karaçam gibi Pinus türleri) güçlü bir tercihle ektomikorizaldir; ovalardan dağ ormanlarına kadar başlıca kireçli topraklarda ve zaman zaman silisli zeminde yetişir, karışık meşcerelerde nadiren huş ağaçlarının yakınında da kaydedilmiştir. Ilıman Avrupa'da Ağustos'tan Kasım'a kadar, Batı Kuzey Amerika'nın ılıman iklimlerinde ise kış ortasından sonuna dek tek tek, dağınık veya küçük gruplar hâlinde meyve verir.",
+        "uses": "Yenilebilir bir mantardır; ancak kalın, yapışkan sümüksü kaplaması ve yumuşak, hafif aromalı etli kısmı nedeniyle mutfak değeri sınırlıdır. Toplandığı yerlerde pişirmeden önce üzerindeki sümüksü tabaka silinir veya soyulur; üreme yapıları sote edilerek ya da yağ, sirke veya salamura içinde saklanarak tüketilir.",
+        "confusion": "Hygrophorus eburneus daha narin ve saf fildişi beyazıdır, yapışkan bir halka kuşağından yoksundur, belirgin bir kokuya sahiptir ve çam yerine kayın altında yetişir. Hygrophorus chrysodon, şapka kenarı ve sap tepesi boyunca yer alan parlak sarı tanecikleriyle ayırt edilir. Hygrophorus discoxanthus kireçli topraklarda kayınla ortak yaşar, güçlü ve hoş olmayan bir kokusu vardır ve lamelleri yaşlandıkça pas kahverengisine lekelenir. Hygrophorus piceae ladin ile birlikte yetişir ve sümüksü bir halkası yoktur. Yağışlı havalarda deneyimsiz toplayıcılar genç, soluk renkli örnekleri serbest lamellere, etek biçiminde zarsı bir halkaya ve taban volvasına sahip Amanita virosa veya Amanita verna gibi ölümcül zehirli beyaz Amanita türleriyle karıştırabilir.",
+        "notes": "Avrupa ve Kuzey Amerika literatüründe yaygın olarak Hygrophorus gliocyclus sinonimi altında kaydedilmiştir. İber Yarımadası ile Batı Kuzey Amerika'daki bazı çam ormanlarında yerel olarak sık görülse de Orta ve Kuzey Avrupa genelinde nadirdir; ulusal kırmızı listelerde Çekya'da Kritik Tehlikede (Critically Endangered), Polonya ve İsveç'te Hassas (Vulnerable), Finlandiya ve Norveç'te ise Tehdide Yakın (Near Threatened) olarak değerlendirilmektedir."
+      },
+      "uk": {
+        "description": "Міцний, м'ясистий ектомікоризний пластинчастий гриб, що плодоносить поодинці, розсіяно або невеликими групами на вапнякових, а зрідка й на силікатних ґрунтах під хвойними деревами, особливо соснами. Широко розповсюджений у помірній та північній Європі й Північній Америці, проте в більшій частині європейського ареалу загалом трапляється нечасто або рідко.",
+        "cap": "Шапинка 3–10 см завширшки, у молодому віці напівкуляста до опуклої з довго загнутим усередину гладеньким краєм, згодом розпростирається до широкоопуклої, майже пласкої або злегка увігнутої в зрілості, часто із широким тупим горбочком та хвилястим краєм. Гладенька шкірка, що легко знімається, у вологу погоду товсто слизиста, а в суху — блискуча або немов лакована. Забарвлення варіює від білого до кольору слонової кістки чи блідо-кремово-жовтого з насиченішим блідо-жовтим, солом'яно-жовтим або жовто-вохристим центром, іноді з віком темніє до жовтувато-вохристого по всій шапинці. У молодому віці край з'єднаний із ніжкою прозорим драглистим покривалом. Гідроксид калію (KOH) тимчасово забарвлює шкірку шапинки у вохристо-жовтий колір.",
+        "hymenium": "Пластинки широко прирослі до збіжних, дугоподібні, товсті, воскоподібні, порівняно рідкі до рідких, із 2–3 ярусами пластиночок та поодиноким розгалуженням або поперечними жилками. Вони білі до білих кольору слонової кістки, блідо-кремові або жовтуваті, інколи зі слабким рожевуватим відтінком, із гладенькими краями. Базидії видовжено циліндрично-булавоподібні, чотириспорові, розміром 50–60 × 6–7 мкм, із базальними пряжками. Справжні гіменіальні цистиди відсутні.",
+        "stipe": "Ніжка 3–10 см завдовжки (іноді до 12 см) та 1–2,5 см завтовшки, міцна, суцільна, циліндрична або злегка здута, часто різко звужується в основі або подекуди дещо потовщена в нижній частині. Поверхня біла до кремово-жовтої, біля верхівки суха й дрібно біло-пластівчаста до дрібнолускатої, а нижче рясно одягнена в товсте, прозоре до жовтуватого драглисте покривало, що закінчується виразною, вузькою, скороминущою слизовою кільцеподібною зоною у верхній частині ніжки.",
+        "flesh": "М'якуш товстий і щільний у центрі шапинки, різко тоншає до краю, м'який і дещо водянистий, білий до блідо-жовтуватого під шкіркою шапинки, не змінює кольору на розрізі. Запах слабкий і невиразний або м'яко приємний, смак м'який і солодкуватий або злегка пряний. Від гваякової настоянки м'якуш повільно синьо-зеленіє, а від сульфованіліну стає червоно-фіолетовим.",
+        "sporePrint": "Споровий порошок білий. Базидіоспори гладенькі, гіалінові, тонкостінні, еліпсоїдні до яйцеподібно-довгастих із виразним апікулусом, неамілоїдні, розміром 7–10 × 4,5–6 мкм (іноді до 11 мкм завдовжки).",
+        "habitat": "Ектомікоризний гриб, пов'язаний із хвойними породами, з виразною перевагою сосен (видів роду Pinus, як-от сосна звичайна та сосна чорна), переважно на вапнякових ґрунтах і подекуди на силікатних, від рівнин до гірських лісів; зрідка трапляється поблизу беріз у мішаних насадженнях. Плодоносить поодинці, розсіяно або невеликими групами із серпня до листопада по всій помірній Європі, а в м'якому кліматі заходу Північної Америки — до середини й кінця зими.",
+        "uses": "Їстівний, хоча й невисокої кулінарної цінності через товстий липкий слизовий шар і м'який, ніжний на смак м'якуш. Там, де його збирають, перед приготуванням слиз витирають або знімають, а плодові тіла обсмажують чи консервують в олії, оцті або розсолі.",
+        "confusion": "Hygrophorus eburneus стрункіший, чисто-білий кольору слонової кістки, позбавлений слизової кільцеподібної зони, має характерний запах і росте під буком, а не під соснами. Гігрофор золотистий (Hygrophorus chrysodon) вирізняється яскраво-жовтими крупинками вздовж краю шапинки та на верхівці ніжки. Hygrophorus discoxanthus пов'язаний із буком на вапнякових ґрунтах, має сильний неприємний запах, а його пластинки з віком вкриваються іржаво-бурими плямами. Hygrophorus piceae росте з ялиною та не має слизового кільця. У сиру погоду недосвідчені грибники можуть сплутати молоді бліді екземпляри зі смертельно отруйними білими видами роду Amanita, такими як мухомор смердючий (Amanita virosa) або мухомор весняний (Amanita verna), які мають вільні пластинки, перетинчасте спідничкоподібне кільце та піхву в основі ніжки.",
+        "notes": "У європейській та північноамериканській літературі широко фігурує під синонімом Hygrophorus gliocyclus. Хоча вид локально частий у деяких соснових лісах Піренейського півострова та заходу Північної Америки, у Центральній та Північній Європі він рідкісний: національні червоні списки оцінюють його як вид під критичною загрозою зникнення (Critically Endangered) у Чехії, як уразливий (Vulnerable) у Польщі та Швеції й як близький до загрозливого (Near Threatened) у Фінляндії та Норвегії."
+      },
+      "zh": {
+        "description": "一種粗壯、肉質的菌褶型外生菌根真菌，單生、散生或小群生於針葉樹（尤其是松樹）下的鈣質及偶爾矽質土壤上。廣泛分布於溫帶與北部的歐洲及北美洲，但在其歐洲分布區的大部分地帶通常較少見至稀少。",
+        "cap": "菌蓋寬3–10 cm，幼時呈半球形至凸圓形，邊緣平滑且長時間內捲，隨成熟展開為寬凸圓形、近扁平或中央略凹陷，常具寬闊鈍凸起與波浪狀邊緣。平滑且易剝離的表皮在潮濕時呈厚重黏膠狀，乾燥時具光澤或似塗漆般亮澤。顏色從白色至象牙白或淡奶油黃色，中央呈現較濃的淡黃色、稻草黃色或黃赭色，老熟時偶爾全蓋轉深為黃赭色。幼時菌蓋邊緣藉由透明膠質菌幕與菌柄相連。氫氧化鉀（KOH）會使菌蓋表皮暫時染成赭黃色。",
+        "hymenium": "菌褶寬直生至延生，呈弓形彎曲、厚實且具蠟質，排列稍疏至稀疏，夾生2–3輪短菌褶，偶見分叉或橫脈相連。顏色白色至象牙白、淡奶油色或帶淡黃色，偶爾略帶微弱粉紅色調，褶緣平滑。擔子呈細長圓柱棒狀，具四個擔孢子，大小50–60 × 6–7 µm，基部具扣子體。無真正的子實層囊狀體。",
+        "stipe": "菌柄長3–10 cm（偶爾可達12 cm）、粗1–2.5 cm，粗壯、實心，呈圓柱形或略呈腹鼓狀，基部常驟然變細，或偶爾下部略微膨大。表面白色至奶油黃色，頂部乾燥並具細緻白色絮狀物至微細鱗片，下部則被一層厚實、透明至帶淡黃色的黏膠狀菌幕緊密包鞘，並在菌柄上部附近收束成一道明顯、狹窄且易消失的黏滑環帶。",
+        "flesh": "菌肉在菌蓋中央厚而緊密，向邊緣驟然變薄，柔軟且略帶水潤感，菌蓋表皮下呈白色至淡黃色，切開後不變色。氣味微弱而不顯著或略帶宜人香氣，味道溫和微甜或略帶微辣感。滴加癒創木酊後菌肉緩慢轉為藍綠色，遇磺酸香草醛則轉為紅紫色。",
+        "sporePrint": "白色。擔孢子平滑、無色透明、薄壁，呈橢圓形至卵狀長橢圓形，具明顯小尖突，非類澱粉質，大小7–10 × 4.5–6 µm（偶爾長達11 µm）。",
+        "habitat": "與針葉樹形成外生菌根，尤為偏好松樹（Pinus屬物種，如歐洲赤松與歐洲黑松），主要生於鈣質土壤，偶爾生於矽質地上，分布自低地至山地森林；在混交林中偶有見於樺樹附近的報告。在溫帶歐洲於8月至11月單生、散生或小群生出菇，在氣候溫和的北美洲西部則可延續至仲冬至晚冬。",
+        "uses": "可食，但因表面覆有厚重黏滑膠質層且菌肉軟而清淡，烹飪價值一般。在採集食用的地區，烹調前會先拭去或剝除黏液，再將子實體炒食，或以油、醋或鹽水醃漬保存。",
+        "confusion": "Hygrophorus eburneus體型較纖細、通體呈純象牙白色、缺乏黏膠狀環帶、具獨特氣味，且生長於山毛櫸下而非松樹下。Hygrophorus chrysodon的區別在於菌蓋邊緣與菌柄頂部沿線分布亮黃色顆粒。Hygrophorus discoxanthus在鈣質土壤上與山毛櫸伴生，具強烈不悅氣味，且菌褶隨老化會染成鏽褐色。Hygrophorus piceae與雲杉伴生且缺乏黏滑菌環。在潮濕天氣下，缺乏經驗的採集者可能將幼嫩淡色個體誤認為致命的白色Amanita物種，例如Amanita virosa或Amanita verna，但後兩者具有離生菌褶、膜質裙狀菌環及基部菌托。",
+        "notes": "在歐洲與北美洲文獻中常以異名Hygrophorus gliocyclus記載。儘管在伊比利半島及北美洲西部的部分松林中局部較為常見，但在中歐與北歐十分稀少，當地國家紅色名錄將其評估為：在捷克共和國為極危（Critically Endangered），在波蘭與瑞典為易危（Vulnerable），在芬蘭與挪威為近危（Near Threatened）。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Agaricus ligatus",
+        "author": "Fr.",
+        "year": 1821,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Limacium ligatum",
+        "author": "(Fr.) Wünsche",
+        "year": 1877,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Hygrophorus gliocyclus",
+        "author": "Fr.",
+        "year": 1861,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Limacium gliocyclum",
+        "author": "(Fr.) Ricken",
+        "year": 1910,
+        "rank": "species",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
   }
 ];
