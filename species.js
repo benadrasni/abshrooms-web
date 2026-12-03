@@ -295922,5 +295922,2193 @@ export const CATALOG = [
       }
     ],
     "reserved": false
-  }
+  },
+{
+  "name": "Stereum rugosum",
+  "author": "Pers.",
+  "family": "Stereaceae",
+  "genus": "Stereum",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Stereaceae",
+    "Stereum"
+  ],
+  "summary": [
+    "Russulales",
+    "Stereaceae",
+    "Stereum"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "yellow",
+    "brown",
+    "dark"
+  ],
+  "capFrom": 0.5,
+  "capTo": 2.0,
+  "stipeHeightFrom": null,
+  "stipeHeightTo": null,
+  "stipeThickFrom": null,
+  "stipeThickTo": null,
+  "fruitingFrom": 1,
+  "fruitingTo": 12,
+  "label": {
+    "en": "bleeding broadleaf crust",
+    "cs": "pevník korkovitý",
+    "da": "rynket lædersvamp",
+    "de": "Rötender Runzel-Schichtpilz",
+    "et": "mügarlik nahkis",
+    "fi": "ryppynahakka",
+    "fr": "stéreum rugueux",
+    "hu": "évelő réteggomba",
+    "ja": "シミダシカタウロコタケ",
+    "nl": "Gerimpelde korstzwam",
+    "no": "skorpelærsopp",
+    "pl": "skórnik pomarszczony",
+    "sk": "pevník zvrásený",
+    "sl": "grbančasta slojevka",
+    "sv": "styvskinn"
+  },
+  "names": {
+    "en": [
+      "broadleaf bleeding-crust"
+    ],
+    "de": [
+      "Runzeliger Schichtpilz"
+    ],
+    "pl": [
+      "skórnik leszczynowy",
+      "skórnik pomarańczowy"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=192347",
+        "detail": "192347"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=192347",
+        "detail": "192347"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2553117",
+        "detail": "2553117"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Stereum_rugosum"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q1498645"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/stereum-rugosum.php"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Stereum-rugosum/"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/R%C3%B6tender_Runzel-Schichtpilz",
+        "detail": "de"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Sk%C3%B3rnik_pomarszczony",
+        "detail": "pl"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gerimpelde_korstzwam",
+        "detail": "nl"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/%C3%89vel%C5%91_r%C3%A9teggomba",
+        "detail": "hu"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Stereum&espece=rugosum"
+      },
+      {
+        "group": "text",
+        "name": "Gobe.si",
+        "href": "https://www.gobe.si/Gobe/StereumRugosum"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Stereum-rugosum/"
+      }
+    ],
+    "da": [
+      {
+        "group": "text",
+        "name": "Danmarks Svampeatlas",
+        "href": "https://svampe.databasen.org/taxon/20632"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/R%C3%B6tender_Runzel-Schichtpilz"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/M%C3%BCgarlik_nahkis"
+      }
+    ],
+    "fi": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2553117",
+        "detail": "2553117"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Stereum&espece=rugosum"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Stereum_rugosum"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/%C3%89vel%C5%91_r%C3%A9teggomba"
+      }
+    ],
+    "ja": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2553117",
+        "detail": "2553117"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gerimpelde_korstzwam"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2553117",
+        "detail": "2553117"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Sk%C3%B3rnik_pomarszczony"
+      }
+    ],
+    "sl": [
+      {
+        "group": "text",
+        "name": "Gobe.si",
+        "href": "https://www.gobe.si/Gobe/StereumRugosum"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Styvskinn"
+      }
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "All rights reserved",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_1.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_(38569083860).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_102377790.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_(25995882198).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_4.webp",
+      "author": "Jean.claude",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_(St%C3%A9r%C3%A9e_rugueux).JPG"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_5.webp",
+      "author": "jensu",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_174536596.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum@1600.webp",
+      "author": "Gemini",
+      "license": "All rights reserved",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_1.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_(38569083860).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_102377790.jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_(25995882198).jpg",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_4.webp",
+      "author": "Jean.claude",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_(St%C3%A9r%C3%A9e_rugueux).JPG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Stereaceae/Stereum_rugosum/Stereum_rugosum_5.webp",
+      "author": "jensu",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stereum_rugosum_174536596.jpg",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "bleeding broadleaf crust",
+      "names": [
+        "broadleaf bleeding-crust"
+      ],
+      "wikipedia": null,
+      "description": "A perennial, wood-decaying crust fungus that forms tough, resupinate to narrowly reflexed patches on dead and occasionally living broadleaf wood. Widespread across the Holarctic, it occurs throughout Europe—including Britain, Ireland, and the Atlantic islands—and across temperate Asia and North America, as well as Australia and New Zealand.",
+      "cap": "Fruit bodies begin as small, roughly circular resupinate discs 0.5–2 cm across that soon coalesce into extensive crustose sheets spanning tens of centimetres or even several metres along branches and trunks, 1–4 mm thick (most commonly 1–3.5 mm). On horizontal substrates they remain tightly attached with only a slightly raised, wavy, pale growing margin, whereas on vertical wood they often develop narrow, shelf-like reflexed caps projecting 1–2 cm. These narrow upper surfaces are concentrically zoned and narrowly furrowed, initially covered in a pale or whitish to brownish felt that wears away with age, darkening from greyish-brown to dark brown or nearly black.",
+      "hymenium": "The spore-bearing surface is smooth to uneven, bumpy, or wrinkled, cracking radially or irregularly when dry or old. Colour ranges from whitish, buff, or pale ochre with a pinkish or reddish-yellow tinge when young to greyish, smoky-brown, or greyish-violet in damp weather and old age, bordered by a distinctly paler, whitish to cream growing rim. When fresh and moist, the fertile surface bleeds a blood-red liquid immediately where scratched or bruised, leaving dark red to brownish stains. Microscopically, the hymenium is stratified with annual growth layers and bears 2–4-spored basidia measuring 30–50 × 5–6 µm, abundant thick- or thin-walled conducting pseudocystidia (skeletocystidia) with yellowish-brownish contents that traverse older layers without projecting past the active surface, and occasional thin-walled pseudoacanthohyphidia with fine apical projections.",
+      "stipe": "Absent; the fruit body is sessile, growing flat against the wood or forming narrow, unstalked reflexed rims.",
+      "flesh": "Tough, leathery to corky when young and becoming hard and almost woody with age, ochre to pale brownish and visibly stratified in cross-section in perennial specimens. Beneath the upper felt of reflexed caps lies a thin, dark cortical layer of agglutinated hyphae. Fresh, moist flesh stains blood-red when cut or bruised. Odour and taste are indistinct.",
+      "sporePrint": "White. Basidiospores are cylindrical to ellipsoid-cylindrical, smooth, thin-walled, hyaline, amyloid, and measure 6–12 × 2.5–4.5 µm (typically 7–12 × 3–4.5 µm).",
+      "habitat": "Primarily saprotrophic on dead broadleaf wood—fallen and attached branches, stumps, and standing or lying trunks across initial to late stages of decay—most frequently on hazel (Corylus), beech (Fagus), oak (Quercus), alder (Alnus), birch (Betula), hornbeam (Carpinus), ash (Fraxinus), and poplar (Populus), and only very rarely on conifers. It thrives in deciduous and mixed forests, especially beech, oak-hornbeam, and mixed oak woodlands, from lowlands well into mountain elevations. Fruit bodies persist year-round, with active fresh growth mainly from spring into late autumn and spore discharge peaking in autumn.",
+      "uses": "Inedible; the fruit bodies are tough, leathery to corky, and tasteless, with no culinary value.",
+      "confusion": "Stereum gausapatum also bleeds red when scratched, but it grows almost exclusively on oak, forms thinner, more distinctly bracket-like fruit bodies with a more shaggy-hairy upper surface, and has somewhat smaller spores. Stereum sanguinolentum bleeds red as well, yet is thinner, forms more pronounced cap rims, and grows almost exclusively on conifer wood. Stereum hirsutum and Stereum subtomentosum form broader, more prominent brackets on hardwoods and do not bleed red when bruised; S. hirsutum has a distinctly bristly upper surface, while S. subtomentosum has a finely velvety cap with a narrower base and bruises yellow on the fresh underside. Amylostereum areolatum and Amylostereum chailletii occur on conifers and lack a red bleeding reaction, while Xylobolus frustulatus forms hard, mosaic-like cracked crusts on oak wood that do not bleed.",
+      "notes": "Fruit bodies are perennial and add a new hymenial layer over the previous one each year, often accumulating ten to twenty distinct layers and becoming easily detachable from the bark in old age. The diagnostic blood-red bleeding reaction requires moisture; dry fruit bodies bleed only after being wetted. In addition to causing white rot in dead wood, the fungus can act as an opportunistic wound parasite on living broadleaf trees, killing cambial tissue around branch stubs or injuries to form sunken, perennial stem cankers.",
+      "sourceUrls": [
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=192347",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=192347",
+        "https://www.gbif.org/species/2553117",
+        "https://species.wikimedia.org/wiki/Stereum_rugosum",
+        "https://www.wikidata.org/wiki/Q1498645",
+        "https://www.first-nature.com/fungi/stereum-rugosum.php",
+        "https://www.myko.cz/myko-atlas/Stereum-rugosum/",
+        "https://de.wikipedia.org/wiki/R%C3%B6tender_Runzel-Schichtpilz",
+        "https://pl.wikipedia.org/wiki/Sk%C3%B3rnik_pomarszczony",
+        "https://nl.wikipedia.org/wiki/Gerimpelde_korstzwam",
+        "https://hu.wikipedia.org/wiki/%C3%89vel%C5%91_r%C3%A9teggomba",
+        "https://www.mycodb.fr/fiche.php?genre=Stereum&espece=rugosum",
+        "https://www.gobe.si/Gobe/StereumRugosum"
+      ]
+    },
+    "ar": {
+      "description": "فطر قشري معمّر محلّل للخشب يشكّل بقعاً قاسية، منبسطة تماماً على الركيزة إلى منعكسة الحافة بشكل ضيّق، على خشب الأشجار عريضة الأوراق الميت وأحياناً الحي. ينتشر على نطاق واسع في المنطقة القطبية الشمالية الشاملة (الهولاركتيك)، إذ يوجد في جميع أنحاء أوروبا—بما في ذلك بريطانيا وأيرلندا وجزر الأطلسي—وعبر المناطق المعتدلة في آسيا وأمريكا الشمالية، وكذلك في أستراليا ونيوزيلندا.",
+      "cap": "تبدأ الأجسام الثمرية كأقراص منبسطة صغيرة شبه دائرية يبلغ قطرها ٠٫٥–٢ سم، وسرعان ما تندمج لتكوّن صفائح قشرية واسعة تمتد عشرات السنتيمترات أو حتى عدة أمتار على طول الأغصان والجذوع، بسمك ١–٤ مم (وغالباً ١–٣٫٥ مم). وعلى الركائز الأفقية تبقى ملتصقة بإحكام مع حافة نمو شاحبة متموّجة ومرتفعة قليلاً فقط، بينما تطوّر غالباً على الخشب العمودي قبعات ضيّقة منعكسة تشبه الرفوف وتبرز بمقدار ١–٢ سم. وتكون هذه السطوح العلوية الضيّقة ذات مناطق متحدة المركز وأخاديد ضيّقة، ومغطاة في البداية بلباد شاحب أو مبيض إلى بنيّ يتآكل مع التقدم في العمر، فيغمق اللون من بنيّ رمادي إلى بنيّ داكن أو شبه أسود.",
+      "hymenium": "السطح الحامل للأبواغ أملس إلى غير مستوٍ أو متكتّل أو مجعّد، ويتشقّق شعاعياً أو بشكل غير منتظم عند الجفاف أو التقدم في العمر. ويتراوح لونه بين المبيض والبرتقالي المصفرّ الشاحب أو المغرة الفاتحة مع مسحة وردية أو صفراء محمرّة في الصغر، إلى الرمادي أو البنيّ الدخاني أو البنفسجي الرمادي في الطقس الرطب والشيخوخة، تحيط به حافة نمو أفتح بوضوح ذات لون مبيض إلى كريمي. وعندما يكون السطح الخصب طازجاً ورطباً، ينزف فوراً سائلاً أحمر قانياً كالدم عند خدشه أو رضّه، تاركاً بقعاً حمراء داكنة إلى بنية. ومجهرياً، يكون الغشاء البوغي متطبّقاً بطبقات نمو سنوية ويحمل دعامات (بازيديات) ثنائية إلى رباعية الأبواغ أبعادها ٣٠–٥٠ × ٥–٦ ميكرومتر، وأعداداً وفيرة من الأكياس الكاذبة الموصِلة (skeletocystidia) ذات الجدران السميكة أو الرقيقة والمحتويات الصفراء البنية التي تخترق الطبقات الأقدم دون أن تبرز فوق السطح النشط، إضافة إلى خيوط كاذبة شوكية رقيقة الجدران (pseudoacanthohyphidia) عرضية ذات نتوءات قميّة دقيقة.",
+      "stipe": "غائبة؛ فالجسم الثمري لاطئ ينمو مسطحاً على الخشب أو يشكّل حواف منعكسة ضيّقة بلا ساق.",
+      "flesh": "قاسٍ وجلدي إلى فليني في الصغر، ويصبح صلباً وشبه خشبي مع التقدم في العمر، لونه مغري إلى بنيّ شاحب ويظهر متطبّقاً بوضوح في المقطع العرضي للعينات المعمّرة. وتحت اللباد العلوي للقبعات المنعكسة توجد طبقة قشرية داكنة رقيقة من الخيوط الفطرية المتلاصقة. ويتلوّن اللحم الطازج الرطب بلون أحمر قانٍ كالدم عند قطعه أو رضّه. والرائحة والطعم غير مميزين.",
+      "sporePrint": "أبيض. الأبواغ الدعامية أسطوانية إلى إهليلجية أسطوانية، ملساء، رقيقة الجدران، شفافة، نشوانية (أميلويدية)، وتبلغ أبعادها ٦–١٢ × ٢٫٥–٤٫٥ ميكرومتر (وعادةً ٧–١٢ × ٣–٤٫٥ ميكرومتر).",
+      "habitat": "رمّي بالدرجة الأولى على خشب الأشجار عريضة الأوراق الميت—من الأغصان الساقطة أو المتصلة بالأشجار، والأرومات، والجذوع القائمة أو الملقاة في مراحل التحلل الأولى إلى المتأخرة—وغالباً على البندق (Corylus)، والزان (Fagus)، والبلوط (Quercus)، والنغت (Alnus)، والبتولا (Betula)، والشرد (Carpinus)، والمران (Fraxinus)، والحور (Populus)، ونادراً جداً على الصنوبريات. ويزدهر في الغابات النفضية والمختلطة، ولا سيما غابات الزان وغابات البلوط والشرد وغابات البلوط المختلطة، من الأراضي المنخفضة وحتى المرتفعات الجبلية. وتستمر الأجسام الثمرية على مدار العام، مع نمو طازج نشط أساساً من الربيع حتى أواخر الخريف وذروة إطلاق الأبواغ في الخريف.",
+      "uses": "غير صالح للأكل؛ فالأجسام الثمرية قاسية وجلدية إلى فلينية وعديمة الطعم، ولا قيمة غذائية أو مطبخية لها.",
+      "confusion": "ينزف Stereum gausapatum أيضاً باللون الأحمر عند خدشه، لكنه ينمو حصراً تقريباً على البلوط، ويشكّل أجساماً ثمرية أرق وأكثر شبهاً بالرفوف مع سطح علوي أكثر وبراً وأشعث، كما أن أبواغه أصغر قليلاً. وينزف Stereum sanguinolentum أيضاً باللون الأحمر، إلا أنه أرق ويشكّل حواف قبعة أوضح، وينمو حصراً تقريباً على خشب الصنوبريات. ويشكّل كل من Stereum hirsutum وStereum subtomentosum رفوفاً أعرض وأبرز على الأخشاب الصلبة ولا ينزفان باللون الأحمر عند الرضّ؛ إذ يتميز S. hirsutum بسطح علوي خشن الشعر بوضوح، بينما يتميز S. subtomentosum بقبعة مخملية ناعمة ذات قاعدة أضيق ويصفرّ سطحه السفلي الطازج عند الرضّ. ويوجد Amylostereum areolatum وAmylostereum chailletii على الصنوبريات ويفتقران إلى تفاعل النزف الأحمر، في حين يشكّل Xylobolus frustulatus قشوراً صلبة متشققة كالفسيفساء على خشب البلوط ولا تنزف.",
+      "notes": "الأجسام الثمرية معمّرة وتضيف طبقة غشاء بوغي جديدة فوق السابقة كل عام، فتتراكم غالباً عشر إلى عشرين طبقة متميزة وتصبح سهلة الانفصال عن اللحاء عند التقدم في العمر. ويتطلب تفاعل النزف الأحمر الدموي المميّز وجود الرطوبة؛ فالأجسام الثمرية الجافة لا تنزف إلا بعد ترطيبها. وإلى جانب تسببه في العفن الأبيض في الخشب الميت، يمكن لهذا الفطر أن يعمل كمتطفل انتهازي عبر الجروح على الأشجار عريضة الأوراق الحية، فيقتل نسيج الكامبيوم حول بقايا الأغصان المقطوعة أو الإصابات ليشكّل تقرحات ساقية غائرة ومعمّرة.",
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Многогодишна дърворазрушаваща корова гъба, която образува жилави, разстлани до тясно отгънати петна върху мъртва и понякога жива широколистна дървесина. Широко разпространена в Холарктика, тя се среща в цяла Европа — включително Великобритания, Ирландия и атлантическите острови — както и в умерена Азия, Северна Америка, Австралия и Нова Зеландия.",
+      "cap": "Плодните тела започват като малки, приблизително кръгли разстлани дискове с диаметър 0,5–2 cm, които скоро се сливат в обширни коровидни пластове с дължина десетки сантиметри или дори няколко метра по клони и стъбла. Дебелината им е 1–4 mm (най-често 1–3,5 mm). Върху хоризонтални субстрати остават плътно прилепнали, само с леко надигнат, вълнообразен, блед нарастващ ръб, докато върху вертикална дървесина често развиват тесни, подобни на конзоли отгънати гугли, издаващи се на 1–2 cm. Тези тесни горни повърхности са концентрично зонирани и тясно набраздени, първоначално покрити с бледо или белезникаво до кафеникаво кече, което с възрастта се изтрива и потъмнява от сиво-кафяво до тъмнокафяво или почти черно.",
+      "hymenium": "Спороносната повърхност е гладка до неравна, нагъната или набръчкана, като при изсъхване или с възрастта се напуква радиално или неправилно. Цветът варира от белезникав, светложълтеникав или бледоохрен с розов или червеникавожълт оттенък при младите екземпляри до сивкав, опушенокафяв или сиво-виолетов при влажно време и в старост, с ясно по-блед, белезникав до кремав нарастващ ръб. Когато е свежа и влажна, плодоносната повърхност незабавно отделя кървавочервена течност при надраскване или нараняване, оставяйки тъмночервени до кафеникави петна. Микроскопски хименият е наслоен в годишни слоеве на нарастване и носи 2–4-спорови базидии с размери 30–50 × 5–6 µm, многобройни дебелостенни или тънкостенни проводящи псевдоцистидии (скелетоцистидии) с жълтеникаво-кафеникаво съдържимо, които преминават през по-старите слоеве, без да стърчат над активната повърхност, както и единични тънкостенни псевдоакантохифидии с фини връхни израстъци.",
+      "stipe": "Липсва; плодното тяло е приседнало, като расте плоско върху дървесината или образува тесни, отгънати ръбове без пънче.",
+      "flesh": "Жилаво, кожесто до корково в младост, с възрастта става твърдо и почти вдървено, охрено до бледокафеникаво и видимо наслоено в напречен разрез при многогодишните екземпляри. Под горното кече на отгънатите гугли се намира тънък, тъмен коров слой от слепени хифи. Свежото, влажно месо се оцветява кървавочервено при разрязване или нараняване. Миризмата и вкусът са неизразителни.",
+      "sporePrint": "Бял. Базидиоспорите са цилиндрични до елипсоидно-цилиндрични, гладки, тънкостенни, безцветни, амилоидни и с размери 6–12 × 2,5–4,5 µm (обикновено 7–12 × 3–4,5 µm).",
+      "habitat": "Предимно сапротрофна върху мъртва широколистна дървесина — паднали и все още прикрепени клони, пънове и изправени или повалени стъбла от начални до напреднали стадии на гниене — най-често върху леска (Corylus), бук (Fagus), дъб (Quercus), елша (Alnus), бреза (Betula), габър (Carpinus), ясен (Fraxinus) и топола (Populus), и само много рядко върху иглолистни. Вирее в широколистни и смесени гори, особено букови, дъбово-габърови и смесени дъбови гори, от низините до високите планински пояси. Плодните тела се запазват целогодишно, като активният свеж растеж е главно от пролетта до късна есен, а спороотделянето достига пик през есента.",
+      "uses": "Неядлива; плодните тела са жилави, кожести до коркови и безвкусни, без кулинарна стойност.",
+      "confusion": "Stereum gausapatum също кърви в червено при надраскване, но расте почти изключително върху дъб, образува по-тънки и по-ясно конзолни плодни тела с по-рошаво-влакнеста горна повърхност и има малко по-дребни спори. Stereum sanguinolentum също отделя червен сок, но е по-тънък, образува по-изразени ръбове на гуглата и расте почти изключително върху иглолистна дървесина. Stereum hirsutum и Stereum subtomentosum образуват по-широки и по-изпъкнали конзоли върху широколистна дървесина и не кървят в червено при нараняване; S. hirsutum има ясно четинесто-влакнеста горна повърхност, докато S. subtomentosum има фино кадифена гугла с по-тясна основа и пожълтява при допир по свежата долна повърхност. Amylostereum areolatum и Amylostereum chailletii се срещат върху иглолистни и нямат реакция на червено кървене, докато Xylobolus frustulatus образува твърди, мозаично напукани кори върху дъбова дървесина, които не кървят.",
+      "notes": "Плодните тела са многогодишни и всяка година добавят нов химениев слой върху предишния, като често натрупват от десет до двадесет ясно различими слоя и в старост лесно се отделят от кората. Диагностичната реакция с кървавочервено отделяне изисква влага; сухите плодни тела кървят едва след намокряне. Освен че причинява бяло гниене в мъртва дървесина, гъбата може да действа и като опортюнистичен раневи паразит по живи широколистни дървета, умъртвявайки камбиалната тъкан около чепове от клони или наранявания и образувайки хлътнали многогодишни ракови язви по стъблото.",
+      "sourceUrls": []
+    },
+    "cs": {
+      "label": "pevník korkovitý",
+      "description": "Vytrvalá dřevokazná kornatá houba, která vytváří tuhé, rozlité až úzce odstávající povlaky na odumřelém a příležitostně i živém dřevě listnáčů. Je široce rozšířená v celé holarktické oblasti, vyskytuje se po celé Evropě – včetně Británie, Irska a atlantických ostrovů – a v mírném pásmu Asie a Severní Ameriky, jakož i v Austrálii a na Novém Zélandu.",
+      "cap": "Plodnice začínají jako malé, přibližně okrouhlé rozlité terčíky o průměru 0,5–2 cm, které brzy splývají do rozsáhlých korovitých povlaků táhnoucích se na desítky centimetrů nebo i několik metrů podél větví a kmenů, o tloušťce 1–4 mm (nejčastěji 1–3,5 mm). Na vodorovných substrátech zůstávají pevně přirostlé jen s mírně zdviženým, zvlněným, světlým rostoucím okrajem, zatímco na svislém dřevě často vytvářejí úzké, kloboukatě odstávající lemy vyčnívající 1–2 cm. Tyto úzké horní povrchy jsou soustředně pásované a úzce rýhované, zpočátku pokryté světlou nebo bělavou až nahnědlou plstí, která se stářím ošoupává, přičemž povrch tmavne z šedohnědé na tmavě hnědou až téměř černou.",
+      "hymenium": "Výtrusorodý povrch je hladký až nerovný, hrbolkatý nebo zvrásněný, za sucha či ve stáří paprsčitě nebo nepravidelně praskající. Barva se pohybuje od bělavé, žlutohnědé nebo světle okrové s narůžovělým či červenožlutým nádechem v mládí po našedlou, kouřově hnědou nebo šedofialovou za vlhkého počasí a ve stáří, se zřetelně světlejším, bělavým až krémovým rostoucím okrajem. Za čerstva a vlhka plodný povrch po poškrábání nebo otlačení okamžitě roní krvavě červenou tekutinu a zanechává tmavě červené až nahnědlé skvrny. Mikroskopicky je hymenium vrstevnaté s ročními přírůstkovými vrstvami a nese 2–4výtrusé bazidie měřící 30–50 × 5–6 µm, hojné tlustostěnné či tenkostěnné vodivé pseudocystidy (skeletocystidy) se žlutohnědavým obsahem, které procházejí staršími vrstvami, aniž by přečnívaly nad aktivní povrch, a ojedinělé tenkostěnné pseudoakantohyfidy s jemnými vrcholovými výběžky.",
+      "stipe": "Chybí; plodnice je přisedlá, roste ploše přitisklá ke dřevu nebo vytváří úzké, beztřeňové odstávající okraje.",
+      "flesh": "Tuhá, kožovitá až korkovitá v mládí, stářím tvrdnoucí až téměř dřevnatá, okrová až světle nahnědlá a u vytrvalých plodnic na průřezu zřetelně vrstevnatá. Pod horní plstí odstávajících kloboučků leží tenká tmavá korová vrstva slepených hyf. Čerstvá, vlhká dužnina se po rozříznutí nebo otlačení barví krvavě červeně. Vůně i chuť jsou nevýrazné.",
+      "sporePrint": "Bílý. Bazidiospory jsou válcovité až elipsoidně válcovité, hladké, tenkostěnné, hyalinní, amyloidní a měří 6–12 × 2,5–4,5 µm (obvykle 7–12 × 3–4,5 µm).",
+      "habitat": "Převážně saprotrofní na odumřelém dřevě listnáčů – na spadených i připojených větvích, pařezech a stojících či ležících kmenech v počátečních až pokročilých stadiích rozkladu – nejčastěji na lísce (Corylus), buku (Fagus), dubu (Quercus), olši (Alnus), bříze (Betula), habru (Carpinus), jasanu (Fraxinus) a topolu (Populus), a jen velmi vzácně na jehličnanech. Daří se mu v listnatých a smíšených lesích, zejména v bučinách, dubohabřinách a smíšených doubravách, od nížin až vysoko do horských poloh. Plodnice vytrvávají celoročně, přičemž aktivní čerstvý růst probíhá hlavně od jara do pozdního podzimu a uvolňování výtrusů vrcholí na podzim.",
+      "uses": "Nejedlý; plodnice jsou tuhé, kožovité až korkovité a bez chuti, bez kulinářské hodnoty.",
+      "confusion": "Stereum gausapatum po poškrábání rovněž roní červenou tekutinu, roste však téměř výhradně na dubu, vytváří tenčí, výrazněji kloboukaté plodnice s huňatějším chlupatým horním povrchem a má poněkud menší výtrusy. Stereum sanguinolentum také roní červenou tekutinu, je však tenčí, vytváří výraznější kloboukaté okraje a roste téměř výhradně na dřevě jehličnanů. Stereum hirsutum a Stereum subtomentosum vytvářejí širší, nápadnější kloboukaté plodnice na listnáčích a po otlačení se nebarví červeně; S. hirsutum má výrazně štětinatě chlupatý horní povrch, zatímco S. subtomentosum má jemně sametový klobouk s užší bází a na čerstvé spodní straně po otlačení žloutne. Amylostereum areolatum a Amylostereum chailletii se vyskytují na jehličnanech a nevykazují červené krvácení, zatímco Xylobolus frustulatus vytváří tvrdé, mozaikovitě popraskané kůry na dubovém dřevě, které nekrvácejí.",
+      "notes": "Plodnice jsou vytrvalé a každý rok přidávají novou hymeniální vrstvu nad předchozí, přičemž často nahromadí deset až dvacet zřetelných vrstev a ve stáří se snadno oddělují od kůry. Diagnostická krvavě červená reakce vyžaduje vlhkost; suché plodnice krvácejí až po navlhčení. Kromě toho, že způsobuje bílou hnilobu odumřelého dřeva, může houba působit i jako příležitostný ranový parazit živých listnatých stromů, kdy usmrcuje kambiální pletivo kolem pahýlů větví nebo poranění a vytváří propadlé vytrvalé kmenové rakoviny.",
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Stereum-rugosum/"
+      ]
+    },
+    "da": {
+      "label": "rynket lædersvamp",
+      "description": "En flerårig, trænedbrydende skorpesvamp, der danner seje, resupinate til smalt hatdannende belægninger på dødt og lejlighedsvis levende løvtræ. Den er vidt udbredt i Holarktis og forekommer i hele Europa – herunder Storbritannien, Irland og de atlantiske øer – samt i tempererede dele af Asien og Nordamerika, ligesom i Australien og New Zealand.",
+      "cap": "Frugtlegemerne begynder som små, omtrent cirkelrunde resupinate skiver på 0,5–2 cm i diameter, som hurtigt flyder sammen til vidtstrakte skorpeformede belægninger over titals centimeter eller endda flere meter langs grene og stammer. Lagene er 1–4 mm tykke, oftest 1–3,5 mm. På vandrette substrater sidder de tæt tiltrykt med blot en svagt hævet, bølget og bleg vækstrand, mens de på lodret ved ofte danner smalle, hyldeformede udstående hatte, der rager 1–2 cm frem. Disse smalle oversider er koncentrisk zonerede og smalt furede, først dækket af en bleg eller hvidlig til brunlig filt, som slides af med alderen, så farven mørkner fra gråbrun til mørkebrun eller næsten sort.",
+      "hymenium": "Den sporebærende overflade er glat til ujævn, knudret eller rynket og revner radiært eller uregelmæssigt i tørt vejr eller høj alder. Farven spænder fra hvidlig, lædergul eller blegt okker med et rosa eller rødgult skær hos unge eksemplarer til grålig, røgbrun eller gråviolet i fugtigt vejr og med alderen, omgivet af en tydeligt lysere, hvidlig til cremefarvet vækstrand. Når den fertile overflade er frisk og fugtig, bløder den straks en blodrød væske ved ridsning eller tryk og efterlader mørkerøde til brunlige pletter. Mikroskopisk er hymeniet lagdelt i årlige vækstlag og bærer 2–4-sporede basidier på 30–50 × 5–6 µm, rigeligt med tyk- eller tyndvæggede ledende pseudocystider (skeletocystider) med gulbrunt indhold, der gennemtrænger ældre lag uden at rage ud over den aktive overflade, samt lejlighedsvise tyndvæggede pseudoacanthohyfidier med fine spidsudvækster.",
+      "stipe": "Mangler; frugtlegemet er ustilket og vokser fladt ind mod veddet eller danner smalle, ustilkede hatkanter.",
+      "flesh": "Sejt, læderagtigt til korkagtigt hos unge eksemplarer og bliver hårdt og næsten træagtigt med alderen, okkerfarvet til blegt brunligt og tydeligt lagdelt i tværsnit hos flerårige frugtlegemer. Under den øvre filt på udstående hatte ligger et tyndt, mørkt barklag af sammenklæbede hyfer. Frisk, fugtigt kød farves blodrødt ved snit eller tryk. Lugt og smag er utydelige.",
+      "sporePrint": "Hvidt. Basidiosporerne er cylindriske til ellipsoidisk-cylindriske, glatte, tyndvæggede, hyaline, amyloide og måler 6–12 × 2,5–4,5 µm (typisk 7–12 × 3–4,5 µm).",
+      "habitat": "Overvejende saprotrof på dødt løvtræ – nedfaldne og siddende grene, stubbe samt stående eller liggende stammer fra tidlige til sene nedbrydningsstadier – hyppigst på hassel (Corylus), bøg (Fagus), eg (Quercus), el (Alnus), birk (Betula), avnbøg (Carpinus), ask (Fraxinus) og poppel (Populus), og kun meget sjældent på nåletræ. Den trives i løv- og blandingsskove, især bøge-, ege-avnbøge- og blandede egeskove, fra lavlandet langt op i bjergegne. Frugtlegemerne er til stede året rundt med aktiv frisk vækst hovedsageligt fra forår til sent efterår og størst sporekastning om efteråret.",
+      "uses": "Uspiselig; frugtlegemerne er seje, læderagtige til korkagtige og smagløse uden kulinarisk værdi.",
+      "confusion": "Stereum gausapatum bløder også rødt ved ridsning, men vokser næsten udelukkende på eg, danner tyndere og tydeligere konsolformede frugtlegemer med en mere stridhåret overside og har noget mindre sporer. Stereum sanguinolentum bløder ligeledes rødt, men er tyndere, danner mere udprægede hatkanter og vokser næsten udelukkende på nåletræ. Stereum hirsutum og Stereum subtomentosum danner bredere og mere fremtrædende hatte på løvtræ og bløder ikke rødt ved beskadigelse; S. hirsutum har en tydeligt børstehåret overside, mens S. subtomentosum har en fint fløjlsagtig hat med smallere basis og gulner ved tryk på den friske underside. Amylostereum areolatum og Amylostereum chailletii forekommer på nåletræ og mangler rød blødningsreaktion, mens Xylobolus frustulatus danner hårde, mosaikagtigt opsprækkende skorper på egetræ, som ikke bløder.",
+      "notes": "Frugtlegemerne er flerårige og danner hvert år et nyt hymenielag oven på det foregående, ofte ti til tyve tydelige lag, og løsner sig med alderen let fra barken. Den karakteristiske blodrøde blødningsreaktion kræver fugt; tørre frugtlegemer bløder først, efter at de er blevet vædet. Ud over at forårsage hvidmuld i dødt ved kan svampen optræde som en opportunistisk sårparasit på levende løvtræer, hvor den dræber kambievæv omkring grenstumper eller sår og danner indsunkne, flerårige stammekræftsår.",
+      "sourceUrls": [
+        "https://svampe.databasen.org/taxon/20632"
+      ]
+    },
+    "de": {
+      "label": "Rötender Runzel-Schichtpilz",
+      "names": [
+        "Runzeliger Schichtpilz"
+      ],
+      "wikipedia": "https://de.wikipedia.org/wiki/R%C3%B6tender_Runzel-Schichtpilz",
+      "description": "Ein mehrjähriger, holzzersetzender Schichtpilz, der zähe, resupinate bis schmal abstehende Beläge auf totem und gelegentlich auch lebendem Laubholz bildet. Er ist in der gesamten Holarktis weit verbreitet und kommt in ganz Europa – einschließlich Großbritannien, Irland und der Atlantikinseln – sowie im gemäßigten Asien, Nordamerika, Australien und Neuseeland vor.",
+      "cap": "Die Fruchtkörper beginnen als kleine, etwa rundliche, resupinate Scheiben von 0,5–2 cm Durchmesser, die rasch zu ausgedehnten krustigen Überzügen von mehreren Dezimetern oder sogar einigen Metern Länge entlang von Ästen und Stämmen zusammenfließen und 1–4 mm (meist 1–3,5 mm) dick sind. Auf waagerechtem Substrat liegen sie dem Holz fest an und zeigen lediglich einen leicht abstehenden, welligen, blassen Zuwachsrand, während sie an senkrechtem Holz oft schmale, konsolenartige, 1–2 cm abstehende Hütchen ausbilden. Diese schmalen Oberseiten sind konzentrisch gezont und schmal gefurcht, anfangs von einem blassen oder weißlichen bis bräunlichen Filz bedeckt, der im Alter abgerieben wird, sodass die Oberfläche von graubraun über dunkelbraun bis fast schwarz nachdunkelt.",
+      "hymenium": "Die sporentragende Oberfläche ist glatt bis uneben, höckerig oder runzelig und reißt bei Trockenheit oder im Alter radial oder unregelmäßig auf. Die Farbe reicht von weißlich, ledergelb oder blassocker mit rosa oder rötlich-gelbem Schimmer in der Jugend bis zu gräulich, rauchbraun oder grauviolett bei feuchter Witterung und im Alter, gesäumt von einem deutlich helleren, weißlichen bis cremefarbenen Zuwachsrand. Im frischen, feuchten Zustand sondert die Fruchtschicht bei Verletzung oder Druck sofort eine blutrote Flüssigkeit ab und hinterlässt dunkelrote bis bräunliche Flecken. Mikroskopisch ist das Hymenium durch jährliche Zuwachsschichten geschichtet und trägt 2–4-sporige Basidien von 30–50 × 5–6 µm Größe, zahlreiche dick- oder dünnwandige leitende Pseudozystiden (Skeletozystiden) mit gelblich-bräunlichem Inhalt, die ältere Schichten durchziehen, ohne über die aktive Oberfläche hinauszuragen, sowie vereinzelte dünnwandige Pseudoakanthohyphiden mit feinen apikalen Fortsätzen.",
+      "stipe": "Fehlt; der Fruchtkörper ist sitzend und wächst flach dem Holz anliegend oder bildet schmale, ungestielte abstehende Ränder.",
+      "flesh": "Zäh, lederartig bis korkig in der Jugend, im Alter hart und fast holzig werdend, ockerfarben bis blassbräunlich und bei mehrjährigen Fruchtkörpern im Querschnitt deutlich geschichtet. Unter dem Filz der abstehenden Hutoberseiten liegt eine dünne, dunkle Rindenschicht aus verklebten Hyphen. Frisches, feuchtes Fleisch verfärbt sich bei Schnitt oder Druck blutrot. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Weiß. Die Basidiosporen sind zylindrisch bis ellipsoid-zylindrisch, glatt, dünnwandig, hyalin, amyloid und messen 6–12 × 2,5–4,5 µm (typischerweise 7–12 × 3–4,5 µm).",
+      "habitat": "Überwiegend saprotroph auf totem Laubholz – an liegenden und noch ansitzenden Ästen, Stümpfen sowie stehenden oder liegenden Stämmen von frühen bis späten Zersetzungsstadien – am häufigsten an Hasel (Corylus), Buche (Fagus), Eiche (Quercus), Erle (Alnus), Birke (Betula), Hainbuche (Carpinus), Esche (Fraxinus) und Pappel (Populus), nur sehr selten an Nadelholz. Er gedeiht in Laub- und Mischwäldern, insbesondere in Buchen-, Eichen-Hainbuchen- und Eichenmischwäldern, vom Tiefland bis weit in die Gebirgslagen. Die Fruchtkörper überdauern ganzjährig, wobei frisches Wachstum vor allem vom Frühjahr bis in den Spätherbst stattfindet und der Sporenabwurf im Herbst seinen Höhepunkt erreicht.",
+      "uses": "Ungenießbar; die Fruchtkörper sind zäh, lederartig bis korkig und geschmacklos, ohne kulinarischen Wert.",
+      "confusion": "Stereum gausapatum rötet beim Ankratzen ebenfalls, wächst jedoch fast ausschließlich an Eiche, bildet dünnere, ausgeprägter konsolenartige Fruchtkörper mit zottiger behaarter Oberseite und hat etwas kleinere Sporen. Stereum sanguinolentum blutet ebenfalls rot, ist jedoch dünner, bildet deutlicher ausgeprägte Hutränder und wächst fast ausschließlich auf Nadelholz. Stereum hirsutum und Stereum subtomentosum bilden breitere, auffälligere Konsolen auf Laubholz und röten bei Verletzung nicht; S. hirsutum besitzt eine deutlich striegelig behaarte Oberseite, während S. subtomentosum einen fein samtigen Hut mit schmalerer Basis aufweist und an der frischen Unterseite bei Druck gilbt. Amylostereum areolatum und Amylostereum chailletii kommen auf Nadelholz vor und zeigen keine rote Blutungsreaktion, während Xylobolus frustulatus harte, mosaikartig rissige Krusten auf Eichenholz bildet, die nicht bluten.",
+      "notes": "Die Fruchtkörper sind mehrjährig und legen jedes Jahr eine neue Hymenialschicht über die vorherige, sodass oft zehn bis zwanzig deutliche Schichten entstehen und sich die Fruchtkörper im Alter leicht von der Rinde lösen lassen. Die charakteristische blutrote Reaktion erfordert Feuchtigkeit; trockene Fruchtkörper bluten erst nach dem Befeuchten. Neben der Erzeugung einer Weißfäule an Totholz kann der Pilz auch als opportunistischer Wundparasit an lebenden Laubbäumen auftreten, wobei er das Kambium rund um Aststummel oder Verletzungen abtötet und eingesunkene, mehrjährige Stammkrebse verursacht.",
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/R%C3%B6tender_Runzel-Schichtpilz"
+      ]
+    },
+    "es": {
+      "description": "Hongo costroso lignícola y perenne que forma placas coriáceas, resupinadas a estrechamente reflejas, sobre madera muerta y ocasionalmente viva de frondosas. Ampliamente distribuido por el Holártico, aparece por toda Europa —incluidas Gran Bretaña, Irlanda y las islas atlánticas— y a través de Asia templada y Norteamérica, así como en Australia y Nueva Zelanda.",
+      "cap": "Los cuerpos fructíferos comienzan como pequeños discos resupinados aproximadamente circulares de 0,5–2 cm de diámetro que pronto confluyen formando extensas láminas costrosas de decenas de centímetros o incluso varios metros a lo largo de ramas y troncos. Tienen un grosor de 1–4 mm (más comúnmente 1–3,5 mm). Sobre sustratos horizontales permanecen firmemente adheridos, con tan solo un margen de crecimiento pálido, ondulado y ligeramente levantado, mientras que sobre madera vertical suelen desarrollar estrechos sombreros reflejos en forma de repisa que sobresalen 1–2 cm. Estas estrechas caras superiores están zonadas concéntricamente y estrechamente surcadas, cubiertas inicialmente por un fieltro pálido o blanquecino a parduzco que desaparece con la edad, oscureciéndose de pardo grisáceo a pardo oscuro o casi negro.",
+      "hymenium": "La superficie fértil es lisa a desigual, abollada o arrugada, agrietándose radial o irregularmente al secarse o envejecer. El color varía de blanquecino, crema ocráceo u ocre pálido con un matiz rosado o amarillo rojizo en ejemplares jóvenes a grisáceo, pardo ahumado o gris violáceo en tiempo húmedo y con la edad, bordeada por un margen de crecimiento netamente más pálido, de blanquecino a crema. Cuando está fresca y húmeda, la superficie fértil exuda de inmediato un líquido rojo sangre al rascarla o magullarla, dejando manchas de color rojo oscuro a parduzco. Microscópicamente, el himenio está estratificado en capas de crecimiento anuales y presenta basidios de 2–4 esporas que miden 30–50 × 5–6 µm, abundantes pseudocistidios conductores (esqueletocistidios) de pared gruesa o delgada con contenido pardo amarillento que atraviesan las capas más viejas sin sobresalir por encima de la superficie activa, y ocasionales pseudoacantohifidios de pared delgada con finas proyecciones apicales.",
+      "stipe": "Ausente; el cuerpo fructífero es sésil, creciendo plano sobre la madera o formando estrechos bordes reflejos sin pie.",
+      "flesh": "Tenaz, coriácea a suberosa en ejemplares jóvenes, volviéndose dura y casi leñosa con la edad, de color ocre a parduzco pálido y visiblemente estratificada en sección transversal en ejemplares perennes. Bajo el fieltro superior de los sombreros reflejos hay una fina capa cortical oscura de hifas aglutinadas. La carne fresca y húmeda se mancha de rojo sangre al cortarla o magullarla. El olor y el sabor son indistintos.",
+      "sporePrint": "Blanca. Las basidiosporas son cilíndricas a elipsoide-cilíndricas, lisas, de pared delgada, hialinas, amiloides y miden 6–12 × 2,5–4,5 µm (típicamente 7–12 × 3–4,5 µm).",
+      "habitat": "Principalmente saprótrofo sobre madera muerta de frondosas —ramas caídas o aún adheridas, tocones y troncos en pie o caídos desde fases iniciales hasta avanzadas de descomposición—, con mayor frecuencia sobre avellano (Corylus), haya (Fagus), roble (Quercus), aliso (Alnus), abedul (Betula), carpe (Carpinus), fresno (Fraxinus) y álamo (Populus), y solo muy raramente sobre coníferas. Prospera en bosques caducifolios y mixtos, especialmente hayedos, robledales-carpedales y robledales mixtos, desde las tierras bajas hasta bien entrada la montaña. Los cuerpos fructíferos persisten todo el año, con crecimiento fresco activo sobre todo desde la primavera hasta finales del otoño y liberación máxima de esporas en otoño.",
+      "uses": "No comestible; los cuerpos fructíferos son tenaces, de coriáceos a suberosos e insípidos, sin valor culinario.",
+      "confusion": "Stereum gausapatum también sangra en rojo al rascarlo, pero crece casi exclusivamente sobre roble, forma cuerpos fructíferos más delgados y con aspecto de repisa más marcado, con una superficie superior más peluda y erizada, y tiene esporas algo más pequeñas. Stereum sanguinolentum sangra igualmente en rojo, pero es más delgado, forma bordes de sombrero más pronunciados y crece casi exclusivamente sobre madera de coníferas. Stereum hirsutum y Stereum subtomentosum forman repisas más anchas y prominentes sobre frondosas y no sangran en rojo al magullarlos; S. hirsutum tiene una superficie superior claramente hirsuta, mientras que S. subtomentosum presenta un sombrero finamente aterciopelado con base más estrecha y amarillea al roce en la cara inferior fresca. Amylostereum areolatum y Amylostereum chailletii aparecen sobre coníferas y carecen de reacción sangrante roja, mientras que Xylobolus frustulatus forma costras duras y agrietadas en mosaico sobre madera de roble que no sangran.",
+      "notes": "Los cuerpos fructíferos son perennes y añaden cada año una nueva capa himenial sobre la anterior, acumulando a menudo entre diez y veinte capas distintas y desprendiéndose con facilidad de la corteza con la edad. La reacción diagnóstica de exudación rojo sangre requiere humedad; los cuerpos fructíferos secos solo sangran después de humedecerlos. Además de provocar podredumbre blanca en madera muerta, el hongo puede actuar como parásito oportunista de heridas en frondosas vivas, matando el tejido cambial alrededor de muñones de ramas o lesiones y formando chancros perennes hundidos en el tronco.",
+      "sourceUrls": []
+    },
+    "et": {
+      "label": "mügarlik nahkis",
+      "wikipedia": "https://et.wikipedia.org/wiki/M%C3%BCgarlik_nahkis",
+      "description": "Mitmeaastane puitu lagundav koorikseen, mis moodustab sitkeid, liibunud kuni kitsalt eemale hoidvaid katteid surnud ja kohati ka elusate lehtpuude puidul. See on laialt levinud kogu Holarktikas, esinedes kogu Euroopas – sealhulgas Suurbritannias, Iirimaal ja Atlandi saartel –, samuti parasvöötme Aasias ja Põhja-Ameerikas ning Austraalias ja Uus-Meremaal.",
+      "cap": "Viljakehad saavad alguse väikeste, ligikaudu ümarate liibunud ketastena läbimõõduga 0,5–2 cm, mis peagi liituvad ulatuslikeks koorikjateks kateteks, ulatudes piki oksi ja tüvesid kümnete sentimeetrite või isegi mitme meetri pikkuselt, paksusega 1–4 mm (enamasti 1–3,5 mm). Horisontaalsel substraadil jäävad need tihedalt kinnitunuks vaid kergelt tõusva, lainja ja kahvatu kasvuservaga, samas kui vertikaalsel puidul arenevad sageli kitsad, riiuljalt 1–2 cm eemale ulatuvad kübarad. Need kitsad ülapinnad on kontsentriliselt vöödilised ja kitsalt vagulised, algul kaetud kahvatu või valkja kuni pruunika vildiga, mis vanusega kulub, nii et pind tumeneb hallikaspruunist tumepruuniks või peaaegu mustaks.",
+      "hymenium": "Eoseid kandev pind on sile kuni ebaühtlane, mügarlik või kortsuline ning praguneb kuivades või vananedes radiaalselt või korrapäratult. Värvus ulatub noorelt valkjast, kollakaspruunist või kahvatuookrist roosaka või punakaskollase varjundiga kuni hallika, suitsupruuni või hallikaslillani niiske ilmaga ja vanemas eas, ääristatuna selgelt heledama valkja kuni kreemika kasvuservaga. Värskelt ja niiskelt eritab viljakas pind kriimustamisel või muljumisel kohe veripunast vedelikku, jättes tumepunaseid kuni pruunikaid laike. Mikroskoopiliselt on hümeenium kihistunud aastaste kasvukihtidega ning kannab 2–4-eoselisi basiidiume mõõtmetega 30–50 × 5–6 µm, rohkeid paksuseinalisi või õhukeseseinalisi kollakaspruuni sisuga juhtivaid pseudotsüstiide (skeletotsüstiide), mis läbivad vanemaid kihte ilma aktiivsest pinnast üle ulatumata, ning harva esinevaid õhukeseseinalisi peente tipujätketega pseudoakantohüfiide.",
+      "stipe": "Puudub; viljakeha on jalata, kasvades lamedalt vastu puitu või moodustades kitsaid varreta eemale hoidvaid servi.",
+      "flesh": "Noorelt sitke, nahkjas kuni korgijas, vanusega muutub kõvaks ja peaaegu puitunuks, ookerjas kuni kahvatupruunikas ning mitmeaastastel viljakehadel ristlõikes selgelt kihistunud. Eemale hoidvate kübarate ülemise vildi all asub õhuke tume kokkukleepunud hüüfidest koorikukiht. Värske, niiske seeneliha värvub lõikamisel või muljumisel veripunaseks. Lõhn ja maitse on silmapaistmatud.",
+      "sporePrint": "Valge. Basidiospoorid on silindrilised kuni ellipsoid-silindrilised, siledad, õhukeseseinalised, hüaliinsed, amüloidsed ja mõõtmetega 6–12 × 2,5–4,5 µm (tavaliselt 7–12 × 3–4,5 µm).",
+      "habitat": "Peamiselt saprotroofne surnud lehtpuupuidul – langenud ja veel puu küljes olevatel okstel, kändudel ning seisvatel või lamavatel tüvedel lagunemise alg- kuni hilisfaasis –, kõige sagedamini sarapuul (Corylus), pöögil (Fagus), tammel (Quercus), lepal (Alnus), kasel (Betula), valgepöögil (Carpinus), saarel (Fraxinus) ja paplil (Populus) ning vaid väga harva okaspuudel. Kasvab leht- ja segametsades, eriti pöögi-, tamme-valgepöögi- ja segatammikutes, madalikest kuni mägipiirkondadeni. Viljakehad püsivad aasta läbi, kusjuures aktiivne värske kasv toimub peamiselt kevadest hilissügiseni ja eoste eraldumine saavutab haripunkti sügisel.",
+      "uses": "Mittesöödav; viljakehad on sitked, nahkjad kuni korgijad ja maitsetud, kulinaarse väärtuseta.",
+      "confusion": "Stereum gausapatum veritseb kriimustamisel samuti punaselt, kuid kasvab peaaegu eranditult tammel, moodustab õhemaid ja selgemalt kübarjaid viljakehi takusema karvase ülapinnaga ning selle eosed on mõnevõrra väiksemad. Stereum sanguinolentum veritseb samuti punaselt, kuid on õhem, moodustab selgemaid kübaraservi ja kasvab peaaegu eranditult okaspuupuidul. Stereum hirsutum ja Stereum subtomentosum moodustavad lehtpuudel laiemaid ja silmatorkavamaid kübaraid ega veritse vigastamisel punaselt; S. hirsutum on selgelt harjaskarvase ülapinnaga, samas kui S. subtomentosum on peenelt sametise kübaraga, kitsama alusega ja muutub värskel alapinnal muljumisel kollaseks. Amylostereum areolatum ja Amylostereum chailletii esinevad okaspuudel ega anna punast veritsusreaktsiooni, samas kui Xylobolus frustulatus moodustab tammepuidul kõvasid, mosaiikselt pragunenud koorikuid, mis ei veritse.",
+      "notes": "Viljakehad on mitmeaastased ja kasvatavad igal aastal eelmise peale uue hümeeniumikihi, kogudes sageli kümme kuni kakskümmend eristatavat kihti ning eraldudes vanemas eas kergesti koore küljest. Iseloomulik veripunane reaktsioon vajab niiskust; kuivad viljakehad hakkavad veritsema alles pärast niisutamist. Lisaks surnud puidus valgemädaniku tekitamisele võib seen tegutseda ka oportunistliku haavaparasiidina elusatel lehtpuudel, hävitades kambiumikoe oksatüügaste või vigastuste ümber ja põhjustades sissevajunud mitmeaastaseid tüvevähke.",
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/M%C3%BCgarlik_nahkis"
+      ]
+    },
+    "fa": {
+      "description": "قارچی پوسته‌ای، چندساله و چوب‌خوار که لکه‌های سفتِ چسبیده به بستر تا با لبهٔ باریکِ برگشته روی چوب مرده و گاهی زندهٔ درختان پهن‌برگ می‌سازد. در سراسر منطقهٔ هولارکتیک گسترده است و در سرتاسر اروپا—از جمله بریتانیا، ایرلند و جزایر اطلس—و در مناطق معتدل آسیا و آمریکای شمالی و نیز در استرالیا و نیوزیلند یافت می‌شود.",
+      "cap": "اندام‌های میوه‌ای در آغاز به‌صورت دیسک‌های کوچک و کمابیش مدورِ چسبیده به بستر با قطر ۰٫۵–۲ سانتی‌متر پدید می‌آیند که به‌زودی به هم می‌پیوندند و ورقه‌های پوسته‌ای گسترده‌ای به طول ده‌ها سانتی‌متر یا حتی چند متر در امتداد شاخه‌ها و تنه‌ها با ضخامت ۱–۴ میلی‌متر (بیشتر ۱–۳٫۵ میلی‌متر) می‌سازند. روی بسترهای افقی محکم چسبیده می‌مانند و تنها حاشیهٔ رشدی کم‌رنگ، موج‌دار و اندکی برجسته دارند، اما روی چوب عمودی اغلب کلاهک‌های باریک و طاقچه‌مانندِ برگشته با پیش‌آمدگی ۱–۲ سانتی‌متر ایجاد می‌کنند. این سطوح بالاییِ باریک دارای نوارهای هم‌مرکز و شیارهای باریک‌اند و در ابتدا با نمدی کم‌رنگ یا سفیدمآب تا قهوه‌ای پوشیده شده‌اند که با افزایش سن ساییده می‌شود و رنگ آن از خاکستری-قهوه‌ای به قهوه‌ای تیره یا تقریباً سیاه تغییر می‌کند.",
+      "hymenium": "سطح هاگ‌زا صاف تا ناهموار، برآمده یا چروکیده است و هنگام خشکی یا پیری به‌صورت شعاعی یا نامنظم ترک می‌خورد. رنگ آن در جوانی از سفیدمآب، نخودی یا اخرایی کم‌رنگ با ته-رنگ صورتی یا زرد مایل به قرمز تا خاکستری، قهوه‌ای دودی یا بنفش-خاکستری در هوای مرطوب و پیری متغیر است و با حاشیهٔ رشدی آشکارا کم‌رنگ‌تر به رنگ سفیدمآب تا کرمی احاطه می‌شود. هنگامی که سطح بارور تازه و مرطوب باشد، در محل خراش یا کوفتگی بی‌درنگ مایعی به رنگ سرخ خونی تراوش می‌کند و لکه‌های قرمز تیره تا قهوه‌ای بر جای می‌گذارد. از نظر میکروسکوپی، هیمنیوم با لایه‌های رشد سالانه لایه‌لایه است و بازیدی‌های ۲–۴هاگی به اندازهٔ ۳۰–۵۰ × ۵–۶ میکرومتر، تعداد فراوانی شبه‌سیستیدیوم‌های هدایت‌کنندهٔ ضخیم‌دیواره یا نازک‌دیواره (اسکلتوسیستیدیوم) با محتویات زرد مایل به قهوه‌ای که از لایه‌های قدیمی‌تر می‌گذرند بی‌آنکه از سطح فعال بیرون بزنند، و گاهی شبه‌آکانتوهیفیدیوم‌های نازک‌دیواره با زوائد ظریف نوکی دارد.",
+      "stipe": "ندارد؛ اندام میوه‌ای بی‌ساقه است و به‌صورت تخت روی چوب می‌روید یا لبه‌های برگشتهٔ باریک و بی‌ساقه تشکیل می‌دهد.",
+      "flesh": "در جوانی سفت و چرمی تا چوب‌پنبه‌ای است و با افزایش سن سخت و تقریباً چوبی می‌شود؛ به رنگ اخرایی تا قهوه‌ای کم‌رنگ است و در برش عرضی نمونه‌های چندساله به‌وضوح لایه‌لایه دیده می‌شود. در زیر نمد بالایی کلاهک‌های برگشته، لایهٔ پوستی نازک و تیره‌ای از هیف‌های به‌هم‌چسبیده قرار دارد. گوشت تازه و مرطوب هنگام برش یا کوفتگی به رنگ سرخ خونی درمی‌آید. بو و طعم مشخصی ندارد.",
+      "sporePrint": "سفید. بازیدیوسپورها استوانه‌ای تا بیضی-استوانه‌ای، صاف، نازک‌دیواره، شفاف و آمیلوئید هستند و اندازهٔ آن‌ها ۶–۱۲ × ۲٫۵–۴٫۵ میکرومتر (معمولاً ۷–۱۲ × ۳–۴٫۵ میکرومتر) است.",
+      "habitat": "عمدتاً ساپروتروف روی چوب مردهٔ درختان پهن‌برگ—شاخه‌های افتاده و متصل، کنده‌ها و تنه‌های ایستاده یا افتاده از مراحل آغازین تا پایانی پوسیدگی—و بیشتر روی فندق (Corylus)، راش (Fagus)، بلوط (Quercus)، توسکا (Alnus)، توس (Betula)، ممرز (Carpinus)، زبان‌گنجشک (Fraxinus) و سپیدار (Populus)، و تنها به‌ندرت روی مخروطیان می‌روید. در جنگل‌های برگ‌ریز و آمیخته، به‌ویژه جنگل‌های راش، بلوط-ممرز و بلوط آمیخته، از دشت‌ها تا ارتفاعات کوهستانی به‌خوبی رشد می‌کند. اندام‌های میوه‌ای در تمام طول سال باقی می‌مانند، رشد تازه و فعال عمدتاً از بهار تا اواخر پاییز رخ می‌دهد و اوج رهاسازی هاگ در پاییز است.",
+      "uses": "غیرخوراکی؛ اندام‌های میوه‌ای سفت، چرمی تا چوب‌پنبه‌ای و بی‌مزه هستند و هیچ ارزش غذایی ندارند.",
+      "confusion": "Stereum gausapatum نیز هنگام خراشیدگی خون‌ریزی قرمز دارد، اما تقریباً منحصراً روی بلوط می‌روید، اندام‌های میوه‌ای نازک‌تر و طاقچه‌مانندتری با سطح بالایی پشمالوتر و کرک‌دارتر می‌سازد و هاگ‌های اندکی کوچک‌تری دارد. Stereum sanguinolentum هم خون‌ریزی قرمز دارد، اما نازک‌تر است، لبه‌های کلاهک برجسته‌تری ایجاد می‌کند و تقریباً منحصراً روی چوب مخروطیان می‌روید. Stereum hirsutum و Stereum subtomentosum روی چوب‌های سخت طاقچه‌های پهن‌تر و برجسته‌تری می‌سازند و هنگام کوفتگی خون‌ریزی قرمز ندارند؛ S. hirsutum سطح بالایی آشکارا زبر و مویی دارد، در حالی که S. subtomentosum کلاهکی با مخمل ظریف و قاعده‌ای باریک‌تر دارد و سطح زیرین تازهٔ آن هنگام کوفتگی زرد می‌شود. Amylostereum areolatum و Amylostereum chailletii روی مخروطیان می‌رویند و واکنش خون‌ریزی قرمز ندارند، در حالی که Xylobolus frustulatus پوسته‌های سخت و ترک‌خوردهٔ موزاییک‌مانند روی چوب بلوط می‌سازد که خون‌ریزی نمی‌کنند.",
+      "notes": "اندام‌های میوه‌ای چندساله‌اند و هر سال لایهٔ هیمنیومی تازه‌ای روی لایهٔ پیشین می‌افزایند که اغلب ده تا بیست لایهٔ متمایز انباشته می‌کند و در پیری به‌آسانی از پوست درخت جدا می‌شود. واکنش تشخیصی خون‌ریزی سرخ خونی نیازمند رطوبت است؛ اندام‌های میوه‌ای خشک تنها پس از خیس شدن خون‌ریزی می‌کنند. این قارچ افزون بر ایجاد پوسیدگی سفید در چوب مرده، می‌تواند به‌عنوان انگل فرصت‌طلب زخم روی درختان پهن‌برگ زنده عمل کند و بافت کامبیوم را پیرامون ته‌شاخه‌ها یا آسیب‌ها از بین ببرد تا شانکرهای فرورفته و چندساله روی تنه پدید آورد.",
+      "sourceUrls": []
+    },
+    "fi": {
+      "label": "ryppynahakka",
+      "description": "Monivuotinen, puuta lahottava orvakkamainen sieni, joka muodostaa sitkeitä, alustanmyötäisiä tai kapealakkisia kasvustoja kuolleelle ja ajoittain elävälle lehtipuulle. Se on laajalle levinnyt holarktisella alueella ja esiintyy kaikkialla Euroopassa – mukaan lukien Britannia, Irlanti ja Atlantin saaret – sekä lauhkeassa Aasiassa ja Pohjois-Amerikassa, samoin kuin Australiassa ja Uudessa-Seelannissa.",
+      "cap": "Itiöemät alkavat pieninä, suunnilleen pyöreinä alustanmyötäisinä kiekkoina, joiden läpimitta on 0,5–2 cm, ja ne sulautuvat pian yhteen laajoiksi, kymmenien senttimetrien tai jopa useiden metrien mittaisiksi kuorimaisiksi kasvustoiksi oksille ja rungoille. Kasvustot ovat 1–4 mm paksuja, tavallisimmin 1–3,5 mm. Vaakasuorilla pinnoilla ne pysyvät tiiviisti alustassa kiinni vain hieman kohonnein, aaltoilevin ja vaalein kasvureunoin, kun taas pystysuoralla puulla ne kehittävät usein kapeita, hyllymäisiä ulkonevia lakkeja, jotka ulottuvat 1–2 cm ulospäin. Nämä kapeat yläpinnat ovat samankeskisesti vyöhykkeisiä ja kapeasti uurteisia, aluksi vaalean tai valkeahkon ja ruskehtavan huovan peittämiä, joka kuluu iän myötä pois yläpinnan tummuessa harmaanruskeasta tummanruskeaksi tai lähes mustaksi.",
+      "hymenium": "Itiölava on sileä tai epätasainen, kyhmyinen tai ryppyinen ja halkeilee säteittäisesti tai epäsäännöllisesti kuivana tai vanhana. Väri vaihtelee nuorena valkeahkosta, säämiskänkeltaisesta tai vaaleanokrasta, jossa on vaaleanpunertavaa tai punakeltaista sävyä, kostealla säällä ja iän myötä harmahtavaan, savunruskeaan tai harmaanviolettiin, ja sitä reunustaa selvästi vaaleampi, valkeahko tai kermanvärinen kasvureuna. Tuoreena ja kosteana itiölava vuotaa raapaistaessa tai painettaessa välittömästi verenpunaista nestettä, joka jättää tummanpunaisia tai ruskehtavia tahroja. Mikroskooppisesti itiölava on kerroksellinen vuotuisten kasvukerrosten vuoksi, ja siinä on 2–4-itiöisiä basideja kooltaan 30–50 × 5–6 µm, runsaasti paksuseinäisiä tai ohutseinäisiä kellanruskeasisältöisiä johtavia pseudokystidejä (skeletokystidejä), jotka kulkevat vanhempien kerrosten läpi ulottumatta aktiivisen pinnan yläpuolelle, sekä satunnaisia ohutseinäisiä pseudoakantohyfidejä, joissa on hienoja kärkiulokkeita.",
+      "stipe": "Puuttuu; itiöemä on jalaton ja kasvaa litteästi puuta vasten tai muodostaa kapeita, jalattomia lakinreunoja.",
+      "flesh": "Malto on nuorena sitkeää, nahkeaa tai korkkimaista ja muuttuu vanhana kovaksi ja lähes puumaiseksi, väriltään okrasta vaaleanruskehtavaan ja monivuotisissa yksilöissä poikkileikkauksessa selvästi kerroksellista. Ulkonevien lakkien yläpinnan huovan alla on ohut, tumma yhteenliimautuneiden rihmojen kuorikerros. Tuore, kostea malto värjäytyy leikattaessa tai vahingoittuessa verenpunaiseksi. Haju ja maku ovat epämääräiset.",
+      "sporePrint": "Valkoinen. Basidioitiöt ovat lieriömäisiä tai pitkulaisen soikeita, sileitä, ohutseinäisiä, värittömiä, amyloideja ja kooltaan 6–12 × 2,5–4,5 µm (tyypillisesti 7–12 × 3–4,5 µm).",
+      "habitat": "Pääasiassa lahottaja kuolleella lehtipuulla – maahan pudonneilla ja puussa kiinni olevilla oksilla, kannoilla sekä pysty- ja maapuilla lahoamisen alkuvaiheesta myöhäisvaiheeseen – yleisimmin pähkinäpensaalla (Corylus), pyökillä (Fagus), tammella (Quercus), lepällä (Alnus), koivulla (Betula), valkopyökillä (Carpinus), saarnella (Fraxinus) ja poppelilla (Populus), ja vain hyvin harvoin havupuilla. Se viihtyy lehti- ja sekametsissä, erityisesti pyökki-, tammi-valkopyökki- ja sekatammimetsissä, alangoilta pitkälle vuoristovyöhykkeille. Itiöemät säilyvät ympäri vuoden; aktiivinen uusi kasvu tapahtuu pääasiassa keväästä myöhäissyksyyn ja itiöiden vapautuminen huipentuu syksyllä.",
+      "uses": "Syötäväksi kelpaamaton; itiöemät ovat sitkeitä, nahkeita tai korkkimaisia ja mauttomia ilman ruokasieniarvoa.",
+      "confusion": "Stereum gausapatum vuotaa myös punaista raapaistaessa, mutta se kasvaa lähes yksinomaan tammella, muodostaa ohuempia ja selvemmin kääpämäisiä itiöemiä, joiden yläpinta on karkeammin karvainen, ja sen itiöt ovat hieman pienempiä. Stereum sanguinolentum vuotaa niin ikään punaista, mutta on ohuempi, muodostaa selvempiä lakinreunoja ja kasvaa lähes yksinomaan havupuulla. Stereum hirsutum ja Stereum subtomentosum muodostavat leveämpiä ja kookkaampia lakkeja lehtipuulla eivätkä vuoda punaista vahingoittuessaan; S. hirsutum -lajilla on selvästi sukaskarvainen yläpinta, kun taas S. subtomentosum -lajilla on hienosti samettinen lakki kapeammalla tyvellä ja sen tuore alapinta kellastuu painettaessa. Amylostereum areolatum ja Amylostereum chailletii esiintyvät havupuulla eivätkä reagoi punaisella vuodolla, kun taas Xylobolus frustulatus muodostaa tammipuulle kovia, mosaiikkimaisesti halkeilevia kuoria, jotka eivät vuoda.",
+      "notes": "Itiöemät ovat monivuotisia ja kasvattavat joka vuosi uuden itiölavakerroksen edellisen päälle, keräten usein kymmenestä kahteenkymmeneen selvää kerrosta ja irroten vanhoina helposti kuoresta. Tuntomerkkinä toimiva verenpunainen vuoto edellyttää kosteutta; kuivat itiöemät vuotavat vasta kostuttamisen jälkeen. Kuolleen puun valkolahottamisen lisäksi sieni voi toimia opportunistisena haavaloisena elävillä lehtipuilla tappaen jälsisolukkoa oksantynkien tai vaurioiden ympäriltä ja muodostaen painuneita, monivuotisia runkokoroja.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/2553117"
+      ]
+    },
+    "fr": {
+      "label": "stéreum rugueux",
+      "wikipedia": "https://fr.wikipedia.org/wiki/Stereum_rugosum",
+      "description": "Champignon lignicole pérenne en croûte formant des plaques coriaces, résupinées à étroitement réfléchies, sur le bois mort et parfois vivant de feuillus. Largement répandu dans toute la région holarctique, il est présent dans toute l'Europe – y compris en Grande-Bretagne, en Irlande et dans les îles atlantiques – ainsi qu'en Asie tempérée, en Amérique du Nord, en Australie et en Nouvelle-Zélande.",
+      "cap": "Les sporophores débutent sous forme de petits disques résupinés approximativement circulaires de 0,5–2 cm de diamètre, qui confluent rapidement en vastes plaques encroûtantes s'étendant sur des dizaines de centimètres, voire plusieurs mètres le long des branches et des troncs, épaisses de 1–4 mm (le plus souvent 1–3,5 mm). Sur les substrats horizontaux, ils restent fermement appliqués avec seulement une marge de croissance pâle, ondulée et légèrement relevée, tandis que sur le bois vertical ils développent souvent d'étroits chapeaux réfléchis en console faisant saillie de 1–2 cm. Ces étroites faces supérieures sont concentriquement zonées et finement sillonnées, d'abord couvertes d'un feutrage pâle ou blanchâtre à brunâtre qui s'use avec l'âge, la surface s'assombrissant du gris-brun au brun foncé ou presque noir.",
+      "hymenium": "La surface sporifère est lisse à inégale, bosselée ou ridée, se fissurant radialement ou irrégulièrement par temps sec ou avec l'âge. Sa couleur va du blanchâtre, chamois ou ocre pâle teinté de rosâtre ou de jaune rougeâtre dans la jeunesse au grisâtre, brun fumée ou gris-violet par temps humide et à maturité, bordée d'une marge de croissance nettement plus pâle, blanchâtre à crème. À l'état frais et humide, la surface fertile exsude immédiatement un liquide rouge sang au grattage ou à la meurtrissure, laissant des taches rouge foncé à brunâtres. Au microscope, l'hyménium est stratifié en couches de croissance annuelles et porte des basides à 2–4 spores mesurant 30–50 × 5–6 µm, d'abondantes pseudocystides conductrices (skeletocystides) à paroi épaisse ou mince et à contenu jaune-brunâtre qui traversent les couches plus anciennes sans dépasser la surface active, ainsi que quelques pseudoacanthohyphides à paroi mince munies de fines excroissances apicales.",
+      "stipe": "Absent ; le sporophore est sessile, poussant à plat contre le bois ou formant d'étroits rebords réfléchis sans pied.",
+      "flesh": "Tenace, coriace à subéreuse dans la jeunesse, devenant dure et presque ligneuse avec l'âge, ocre à brunâtre pâle et visiblement stratifiée en coupe chez les spécimens pérennes. Sous le feutrage supérieur des chapeaux réfléchis se trouve une fine couche corticale sombre d'hyphes agglutinées. La chair fraîche et humide se tache de rouge sang à la coupe ou à la meurtrissure. L'odeur et la saveur sont indistinctes.",
+      "sporePrint": "Blanche. Les basidiospores sont cylindriques à ellipsoïdes-cylindriques, lisses, à paroi mince, hyalines, amyloïdes et mesurent 6–12 × 2,5–4,5 µm (typiquement 7–12 × 3–4,5 µm).",
+      "habitat": "Principalement saprotrophe sur bois mort de feuillus – branches tombées ou encore attachées, souches et troncs dressés ou couchés, des stades initiaux aux stades avancés de décomposition – le plus souvent sur noisetier (Corylus), hêtre (Fagus), chêne (Quercus), aulne (Alnus), bouleau (Betula), charme (Carpinus), frêne (Fraxinus) et peuplier (Populus), et très rarement sur conifères. Il prospère dans les forêts feuillues et mixtes, notamment les hêtraies, les chênaies-charmaies et les chênaies mixtes, des plaines jusqu'en montagne. Les sporophores persistent toute l'année, avec une croissance fraîche active surtout du printemps à la fin de l'automne et une sporulation culminant en automne.",
+      "uses": "Non comestible ; les sporophores sont tenaces, coriaces à subéreux et insipides, sans intérêt culinaire.",
+      "confusion": "Stereum gausapatum saigne également en rouge au grattage, mais pousse presque exclusivement sur chêne, forme des sporophores plus minces et plus nettement en console à face supérieure plus hirsute, et possède des spores légèrement plus petites. Stereum sanguinolentum saigne aussi en rouge, mais est plus mince, forme des rebords piléiques plus marqués et pousse presque exclusivement sur bois de conifères. Stereum hirsutum et Stereum subtomentosum forment des consoles plus larges et plus proéminentes sur feuillus et ne saignent pas en rouge à la blessure ; S. hirsutum présente une face supérieure nettement hérissée, tandis que S. subtomentosum a un chapeau finement velouté à base plus étroite et jaunit au toucher sur sa face inférieure fraîche. Amylostereum areolatum et Amylostereum chailletii poussent sur conifères et ne présentent pas de réaction rouge sang, tandis que Xylobolus frustulatus forme sur bois de chêne des croûtes dures craquelées en mosaïque qui ne saignent pas.",
+      "notes": "Les sporophores sont pérennes et ajoutent chaque année une nouvelle couche hyméniale par-dessus la précédente, accumulant souvent dix à vingt couches distinctes et se détachant facilement de l'écorce avec l'âge. La réaction diagnostique rouge sang nécessite de l'humidité ; les sporophores secs ne saignent qu'après avoir été humidifiés. En plus de provoquer une pourriture blanche du bois mort, le champignon peut agir comme parasite de blessure opportuniste sur les feuillus vivants, tuant le cambium autour des chicots de branches ou des plaies pour former des chancres pérennes enfoncés sur les troncs.",
+      "sourceUrls": [
+        "https://www.mycodb.fr/fiche.php?genre=Stereum&espece=rugosum",
+        "https://fr.wikipedia.org/wiki/Stereum_rugosum"
+      ]
+    },
+    "he": {
+      "description": "פטריית קרום רב־שנתית מפרקת עץ היוצרת כתמים קשיחים, שטוחים על המצע ועד מופשלים בשוליים באופן צר, על עץ מת ולעיתים גם חי של עצים רחבי־עלים. נפוצה ברחבי האזור ההולארקטי ומופיעה בכל אירופה—לרבות בריטניה, אירלנד והאיים האטלנטיים—וכן באזורים הממוזגים של אסיה וצפון אמריקה, וכן באוסטרליה ובניו זילנד.",
+      "cap": "גופי הפרי מתחילים כדיסקיות שטוחות קטנות ועגולות למחצה בקוטר 0.5–2 ס״מ, המתאחות במהרה ליריעות קרומיות נרחבות המשתרעות על פני עשרות סנטימטרים ואף מטרים אחדים לאורך ענפים וגזעים, בעובי 1–4 מ״מ (לרוב 1–3.5 מ״מ). על מצעים אופקיים הם נותרים צמודים היטב עם שולי גידול חיוורים, גליים ומוגבהים קלות בלבד, ואילו על עץ אנכי הם מפתחים לעיתים קרובות כובעים צרים ומופשלים דמויי מדף הבולטים 1–2 ס״מ. משטחים עליונים צרים אלה מחולקים לאזורים קונצנטריים וחרוצים בתלמים צרים, ומכוסים בתחילה בלבד חיוור או לבנבן עד חום המתבלה עם הגיל, כשהצבע מתכהה מחום־אפרפר לחום כהה או כמעט שחור.",
+      "hymenium": "המשטח נושא הנבגים חלק עד לא אחיד, גבשושי או מקומט, ונסדק באופן רדיאלי או בלתי סדיר כשהוא יבש או זקן. צבעו נע מלבנבן, צהוב־חום בהיר או אוכרה חיוורת עם גוון ורדרד או אדמדם־צהוב בצעירותו ועד אפרפר, חום־מעושן או אפור־סגלגל במזג אוויר לח ובגיל מבוגר, והוא תחום בשולי גידול בהירים יותר בבירור, לבנבנים עד שמנתיים. כשהמשטח הפורה טרי ולח, הוא מדמם מיד נוזל אדום כדם במקום שנשרט או נחבל, ומשאיר כתמים אדומים כהים עד חומים. במיקרוסקופ, ההימניום מרובד בשכבות גידול שנתיות ונושא בסידיות בעלות 2–4 נבגים במידות 30–50 × 5–6 מיקרומטר, שפע של פסאודוציסטידיות מוליכות (סקלטוציסטידיות) עבות־דופן או דקות־דופן בעלות תוכן צהבהב־חום החוצות שכבות ישנות יותר בלי לבלוט מעבר למשטח הפעיל, ופסאודואקנתוהיפידיות דקות־דופן מזדמנות בעלות זיזים קודקודיים עדינים.",
+      "stipe": "חסרה; גוף הפרי יושב ללא רגל, גדל שטוח על העץ או יוצר שוליים מופשלים צרים וחסרי רגל.",
+      "flesh": "קשיח, עורי עד שעם בצעירותו והופך קשה וכמעט עצי עם הגיל, בצבע אוכרה עד חום חיוור ומרובד בבירור בחתך רוחב בפרטים רב־שנתיים. מתחת ללבד העליון של כובעים מופשלים מצויה שכבת קליפה כהה ודקה של קורים מודבקים. בשר טרי ולח מוכתם באדום כדם בעת חיתוך או חבלה. הריח והטעם אינם מובהקים.",
+      "sporePrint": "לבן. הבסידיוספורות גליליות עד אליפסואידיות־גליליות, חלקות, דקות־דופן, שקופות, עמילואידיות, ומידותיהן 6–12 × 2.5–4.5 מיקרומטר (בדרך כלל 7–12 × 3–4.5 מיקרומטר).",
+      "habitat": "בעיקר סאפרוטרופי על עץ מת של רחבי־עלים—ענפים שנפלו וענפים מחוברים, גדמים וגזעים עומדים או שכובים משלבי ריקבון מוקדמים ועד מאוחרים—לרוב על לוז (Corylus), אשור (Fagus), אלון (Quercus), אלנוס (Alnus), שדר (Betula), קרפינוס (Carpinus), מילה (Fraxinus) וצפצפה (Populus), ורק לעיתים נדירות מאוד על מחטניים. משגשג ביערות נשירים ומעורבים, במיוחד ביערות אשור, יערות אלון־קרפינוס ויערות אלון מעורבים, משפלות ועד גבהים הרריים. גופי הפרי מתקיימים לאורך כל השנה, כאשר גידול טרי פעיל מתרחש בעיקר מהאביב עד שלהי הסתיו ושיא שחרור הנבגים הוא בסתיו.",
+      "uses": "לא למאכל; גופי הפרי קשיחים, עוריים עד שעם וחסרי טעם, ואין להם ערך קולינרי.",
+      "confusion": "Stereum gausapatum מדמם אף הוא באדום בעת שריטה, אך גדל כמעט בלעדית על אלון, יוצר גופי פרי דקים יותר ודמויי מדף מובהקים יותר בעלי משטח עליון שעיר־פרוע יותר, ונבגיו קטנים מעט יותר. Stereum sanguinolentum מדמם גם הוא באדום, אך דק יותר, יוצר שולי כובע בולטים יותר וגדל כמעט בלעדית על עץ מחטניים. Stereum hirsutum ו־Stereum subtomentosum יוצרים מדפים רחבים ובולטים יותר על עץ רחבי־עלים ואינם מדממים באדום בעת חבלה; ל־S. hirsutum משטח עליון זיפי בבירור, בעוד של־S. subtomentosum כובע קטיפתי עדין בעל בסיס צר יותר והצד התחתון הטרי שלו מצהיב בחבלה. Amylostereum areolatum ו־Amylostereum chailletii מופיעים על מחטניים וחסרים תגובת דימום אדומה, ואילו Xylobolus frustulatus יוצר קרומים קשים וסדוקים דמויי פסיפס על עץ אלון שאינם מדממים.",
+      "notes": "גופי הפרי רב־שנתיים ומוסיפים בכל שנה שכבת הימניום חדשה מעל קודמתה, ולעיתים קרובות צוברים עשר עד עשרים שכבות נפרדות ומתנתקים בקלות מקליפת העץ בגיל מבוגר. תגובת הדימום האדום כדם האבחנתית דורשת לחות; גופי פרי יבשים מדממים רק לאחר הרטבה. נוסף על גרימת ריקבון לבן בעץ מת, הפטרייה יכולה לשמש כטפיל פצעים אופורטוניסטי על עצים רחבי־עלים חיים, להמית רקמת קמביום סביב גדמי ענפים או פציעות וליצור סרטני גזע שקועים ורב־שנתיים.",
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक बहुवर्षीय, लकड़ी सड़ाने वाला पपड़ीदार कवक जो चौड़ी पत्ती वाले पेड़ों की मृत और कभी-कभी जीवित लकड़ी पर कठोर, सतह से चिपके हुए से लेकर संकीर्ण रूप से मुड़े हुए धब्बे बनाता है। यह संपूर्ण होलार्कटिक क्षेत्र में व्यापक रूप से फैला हुआ है और ब्रिटेन, आयरलैंड व अटलांटिक द्वीपों सहित पूरे यूरोप, शीतोष्ण एशिया व उत्तरी अमेरिका तथा ऑस्ट्रेलिया और न्यूज़ीलैंड में पाया जाता है।",
+      "cap": "फलनकाय पहले 0.5–2 सेमी व्यास वाली छोटी, लगभग गोलाकार चपटी टिकियों के रूप में शुरू होते हैं जो शीघ्र ही आपस में मिलकर शाखाओं और तनों के साथ दसियों सेंटीमीटर या कई मीटर तक फैली पपड़ीदार चादरें बना लेते हैं, जिनकी मोटाई 1–4 मिमी (अधिकतर 1–3.5 मिमी) होती है। क्षैतिज सतहों पर ये मजबूती से चिपके रहते हैं और केवल हल्की उठी हुई, लहरदार, पीली-सी बढ़वार वाली किनारी दिखाते हैं, जबकि ऊर्ध्वाधर लकड़ी पर ये अक्सर 1–2 सेमी बाहर निकली हुई संकीर्ण, शेल्फ जैसी मुड़ी हुई टोपियाँ बना लेते हैं। ये संकीर्ण ऊपरी सतहें संकेंद्रित धारियों और पतली खाँचों वाली होती हैं तथा शुरू में हल्के या सफ़ेद से भूरे रोएँदार आवरण से ढकी रहती हैं, जो उम्र के साथ घिस जाता है और रंग धूसर-भूरे से गहरे भूरे या लगभग काले में बदल जाता है।",
+      "hymenium": "बीजाणु-धारण करने वाली सतह चिकनी से असमान, उबड़-खाबड़ या झुर्रीदार होती है और सूखने या पुराने होने पर त्रिज्यीय या अनियमित रूप से फट जाती है। इसका रंग युवावस्था में सफ़ेदपन लिए, हल्के मटमैले या हल्के गेरुए (गुलाबी या लाल-पीली झलक के साथ) से लेकर नम मौसम और वृद्धावस्था में धूसर, धुएँदार-भूरे या धूसर-बैंगनी तक होता है, जिसके चारों ओर स्पष्ट रूप से हल्की, सफ़ेद से क्रीम रंग की बढ़वार वाली किनारी होती है। ताज़ा और नम होने पर, खरोंचने या चोट लगने पर यह उर्वर सतह तुरंत रक्त-लाल द्रव स्रावित करती है, जिससे गहरे लाल से भूरे धब्बे पड़ जाते हैं। सूक्ष्मदर्शी स्तर पर, हाइमीनियम वार्षिक वृद्धि परतों में स्तरित होता है और इसमें 30–50 × 5–6 µm आकार के 2–4-बीजाणु वाले बेसिडियम, प्रचुर मात्रा में मोटी या पतली भित्ति वाले संवाहक स्यूडोसिस्टिडिया (स्केलेटोसिस्टिडिया) होते हैं जिनमें पीलापन लिए भूरा द्रव्य भरा होता है और जो सक्रिय सतह से बाहर निकले बिना पुरानी परतों को पार करते हैं, साथ ही कभी-कभी पतली भित्ति वाले स्यूडोएकैंथोहाइफिडिया भी मिलते हैं जिनके सिरे पर सूक्ष्म उभार होते हैं।",
+      "stipe": "अनुपस्थित; फलनकाय डंठलविहीन होता है, जो लकड़ी पर चपटा उगता है या संकीर्ण, बिना डंठल वाले मुड़े हुए किनारे बनाता है।",
+      "flesh": "युवावस्था में कठोर, चमड़े जैसा से कॉर्क जैसा होता है और उम्र के साथ सख्त व लगभग लकड़ी जैसा बन जाता है; रंग गेरुए से हल्का भूरा होता है और बहुवर्षीय नमूनों के अनुप्रस्थ काट में स्पष्ट रूप से स्तरित दिखाई देता है। मुड़ी हुई टोपियों के ऊपरी रोएँदार आवरण के नीचे आपस में चिपके कवकतंतुओं की एक पतली, गहरी कॉर्टिकल परत होती है। ताज़ा, नम गूदा काटने या चोट लगने पर रक्त-लाल रंग का हो जाता है। गंध और स्वाद अस्पष्ट होते हैं।",
+      "sporePrint": "सफ़ेद। बेसिडियोबीजाणु बेलनाकार से दीर्घवृत्ताभ-बेलनाकार, चिकने, पतली भित्ति वाले, रंगहीन (हायलिन), एमाइलॉइड होते हैं और इनका आकार 6–12 × 2.5–4.5 µm (सामान्यतः 7–12 × 3–4.5 µm) होता है।",
+      "habitat": "मुख्यतः चौड़ी पत्ती वाले पेड़ों की मृत लकड़ी—सड़न के आरंभिक से अंतिम चरणों की गिरी या जुड़ी हुई शाखाओं, ठूँठों और खड़े या गिरे हुए तनों—पर मृतोपजीवी के रूप में उगता है; सबसे अधिक हेज़ल (Corylus), बीच (Fagus), ओक (Quercus), एल्डर (Alnus), बर्च (Betula), हॉर्नबीम (Carpinus), ऐश (Fraxinus) और पॉपलर (Populus) पर तथा बहुत ही कम शंकुधारी पेड़ों पर मिलता है। यह पर्णपाती और मिश्रित वनों में, विशेषकर बीच, ओक-हॉर्नबीम और मिश्रित ओक वनों में, निचले इलाकों से लेकर पर्वतीय ऊँचाइयों तक अच्छी तरह पनपता है। फलनकाय वर्ष भर बने रहते हैं, सक्रिय ताज़ी वृद्धि मुख्यतः वसंत से देर पतझड़ तक होती है और बीजाणु विसर्जन पतझड़ में चरम पर होता है।",
+      "uses": "अखाद्य; फलनकाय कठोर, चमड़े जैसे से कॉर्क जैसे और बेस्वाद होते हैं, तथा इनका कोई पाक महत्व नहीं है।",
+      "confusion": "Stereum gausapatum भी खरोंचने पर लाल रस छोड़ता है, लेकिन यह लगभग पूरी तरह ओक पर उगता है, अधिक स्पष्ट शेल्फ जैसे पतले फलनकाय बनाता है जिनकी ऊपरी सतह अधिक झबरीली-रोएँदार होती है, और इसके बीजाणु कुछ छोटे होते हैं। Stereum sanguinolentum से भी लाल रस निकलता है, परंतु यह पतला होता है, अधिक स्पष्ट टोपी किनारे बनाता है और लगभग पूरी तरह शंकुधारी लकड़ी पर उगता है। Stereum hirsutum और Stereum subtomentosum कठोर लकड़ी पर अधिक चौड़े और उभरे हुए शेल्फ बनाते हैं और चोट लगने पर लाल रस नहीं छोड़ते; S. hirsutum की ऊपरी सतह स्पष्ट रूप से कड़े रोएँदार होती है, जबकि S. subtomentosum की टोपी संकीर्ण आधार के साथ महीन मखमली होती है और चोट लगने पर इसकी ताज़ी निचली सतह पीली पड़ जाती है। Amylostereum areolatum और Amylostereum chailletii शंकुधारी पेड़ों पर पाए जाते हैं और इनमें लाल रस निकलने की प्रतिक्रिया नहीं होती, जबकि Xylobolus frustulatus ओक की लकड़ी पर कठोर, मोज़ेक जैसी दरारदार पपड़ी बनाता है जो रक्तस्राव नहीं करती।",
+      "notes": "फलनकाय बहुवर्षीय होते हैं और हर वर्ष पिछली परत के ऊपर एक नई हाइमीनियम परत जोड़ते हैं, जिससे अक्सर दस से बीस स्पष्ट परतें जमा हो जाती हैं और वृद्धावस्था में ये छाल से आसानी से अलग हो जाते हैं। पहचान के लिए महत्वपूर्ण रक्त-लाल स्राव प्रतिक्रिया के लिए नमी आवश्यक होती है; सूखे फलनकाय केवल भिगोने के बाद ही लाल रस छोड़ते हैं। मृत लकड़ी में सफ़ेद सड़न (व्हाइट रॉट) पैदा करने के अलावा, यह कवक जीवित चौड़ी पत्ती वाले पेड़ों पर अवसरवादी घाव-परजीवी के रूप में भी कार्य कर सकता है, जो शाखाओं के ठूँठों या चोटों के आसपास कैंबियम ऊतक को नष्ट करके धँसे हुए, बहुवर्षीय तना कैंकर बना देता है।",
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Višegodišnja lignikolna korasta gljiva koja na mrtvom, a povremeno i živom drvu bjelogorice tvori žilave, resupinatne do usko odignute prevlake. Široko je rasprostranjena diljem Holarktika te dolazi po cijeloj Europi – uključujući Britaniju, Irsku i atlantske otoke – kao i u umjerenim dijelovima Azije i Sjeverne Amerike, te u Australiji i na Novom Zelandu.",
+      "cap": "Plodna tijela započinju kao maleni, približno okrugli resupinatni diskovi promjera 0,5–2 cm koji se ubrzo spajaju u prostrane koraste prevlake što se protežu desecima centimetara ili čak nekoliko metara duž grana i debala. Slojevi su debeli 1–4 mm, najčešće 1–3,5 mm. Na vodoravnim podlogama ostaju čvrsto priljubljena tek s blago uzdignutim, valovitim i svijetlim rubom rasta, dok na okomitom drvu često razvijaju uske, poličaste odignute klobuke koji strše 1–2 cm. Te su uske gornje površine koncentrično zonirane i usko izbrazdane, u početku prekrivene blijedim ili bjelkastim do smećkastim pustom koji se starenjem troši, pa površina tamni od sivosmeđe do tamnosmeđe ili gotovo crne.",
+      "hymenium": "Plodna površina je glatka do neravna, grbava ili naborana te u suši ili starosti radijalno ili nepravilno puca. Boja se kreće od bjelkaste, okeržute ili blijedooker s ružičastom ili crvenkastožutom nijansom u mladosti do sivkaste, dimnosmeđe ili sivoljubičaste za vlažnog vremena i u starosti, obrubljena jasno svjetlijim, bjelkastim do krem rubom rasta. Kada je svježa i vlažna, plodna površina na mjestu ogrebotine ili nagnječenja odmah krvari krvavocrvenom tekućinom, ostavljajući tamnocrvene do smećkaste mrlje. Mikroskopski je himenij slojevit s godišnjim prirastima i nosi 2–4-sporne bazidije veličine 30–50 × 5–6 µm, brojne debelostijene ili tankostijene provodne pseudocistide (skeletocistide) sa žućkastosmećkastim sadržajem koje prolaze kroz starije slojeve ne stršeći iznad aktivne površine, te povremene tankostijene pseudoakantohifide s finim vršnim izraslinama.",
+      "stipe": "Nema ga; plodno tijelo je sjedeće, raste ravno priljubljeno uz drvo ili tvori uske odignute rubove bez stručka.",
+      "flesh": "Meso je u mladosti žilavo, kožasto do plutasto, a sa starošću postaje tvrdo i gotovo drvenasto, oker do blijedosmećkasto te u višegodišnjih primjeraka jasno slojevito na presjeku. Ispod gornjeg pusta odignutih klobuka nalazi se tanak, taman kortikalni sloj slijepljenih hifa. Svježe, vlažno meso na presjeku ili ozljedi poprima krvavocrvenu boju. Miris i okus su neizraziti.",
+      "sporePrint": "Bijel. Bazidiospore su valjkaste do elipsoidno-valjkaste, glatke, tankostijene, hijaline, amiloidne i veličine 6–12 × 2,5–4,5 µm (obično 7–12 × 3–4,5 µm).",
+      "habitat": "Pretežno saprotrofna na mrtvom drvu bjelogorice – palim i pričvršćenim granama, panjevima te stojećim ili ležećim deblima od početnih do kasnih stupnjeva razgradnje – najčešće na lijesci (Corylus), bukvi (Fagus), hrastu (Quercus), johi (Alnus), brezi (Betula), grabu (Carpinus), jasenu (Fraxinus) i topoli (Populus), a samo vrlo rijetko na četinjačama. Uspijeva u bjelogoričnim i mješovitim šumama, osobito bukovim, hrastovo-grabovim i mješovitim hrastovim šumama, od nizina pa visoko u planinska područja. Plodna tijela traju cijele godine, s aktivnim svježim rastom uglavnom od proljeća do kasne jeseni i vrhuncem otpuštanja spora u jesen.",
+      "uses": "Nejestiva; plodna su tijela žilava, kožasta do plutasta i bez okusa, bez ikakve kulinarske vrijednosti.",
+      "confusion": "Stereum gausapatum također krvari crveno pri grebanju, ali raste gotovo isključivo na hrastu, tvori tanja i izrazitije konzolasta plodna tijela s čupavije dlakavom gornjom površinom te ima nešto manje spore. Stereum sanguinolentum jednako tako krvari crveno, no tanja je, oblikuje izrazitije rubove klobuka i raste gotovo isključivo na drvu četinjača. Stereum hirsutum i Stereum subtomentosum na bjelogorici tvore šire, izraženije klobuke i ne krvare crveno pri ozljedi; S. hirsutum ima izrazito čekinjastu gornju površinu, dok S. subtomentosum ima fino baršunast klobuk s užom osnovom te na svježoj donjoj strani pri dodiru žuti. Amylostereum areolatum i Amylostereum chailletii dolaze na četinjačama i nemaju reakciju crvenog krvarenja, dok Xylobolus frustulatus na hrastovu drvu tvori tvrde, mozaično ispucale kore koje ne krvare.",
+      "notes": "Plodna tijela su višegodišnja i svake godine preko prethodnog dodaju novi sloj himenija, često nakupljajući deset do dvadeset jasnih slojeva te se u starosti lako odvajaju od kore. Dijagnostička krvavocrvena reakcija krvarenja zahtijeva vlagu; suha plodna tijela krvare tek nakon što se navlaže. Osim što uzrokuje bijelu trulež mrtvog drva, gljiva može djelovati i kao oportunistički parazit rana na živim bjelogoričnim stablima, usmrćujući kambijalno tkivo oko patrljaka grana ili ozljeda te stvarajući udubljene, višegodišnje rak-rane na deblu.",
+      "sourceUrls": []
+    },
+    "hu": {
+      "label": "évelő réteggomba",
+      "wikipedia": "https://hu.wikipedia.org/wiki/%C3%89vel%C5%91_r%C3%A9teggomba",
+      "description": "Évelő, fabontó réteggomba, amely szívós, elterülő vagy keskenyen elálló bevonatokat képez elhalt, esetenként élő lombos fák fáján. A holarktikus területen széles körben elterjedt: egész Európában – beleértve Nagy-Britanniát, Írországot és az atlanti szigeteket –, valamint Ázsia és Észak-Amerika mérsékelt övi részein, továbbá Ausztráliában és Új-Zélandon is előfordul.",
+      "cap": "A termőtestek kezdetben apró, nagyjából kerek, 0,5–2 cm átmérőjű, elterülő korongokként jelennek meg, amelyek hamarosan kiterjedt, kéregszerű bevonatokká olvadnak össze, több tíz centiméter vagy akár több méter hosszan bevonva az ágakat és törzseket, 1–4 mm (leggyakrabban 1–3,5 mm) vastagságban. Vízszintes aljzaton szorosan rátapadva maradnak, legfeljebb enyhén felhajló, hullámos, halvány növekedési szegéllyel, míg függőleges fán gyakran keskeny, polcszerűen elálló, 1–2 cm-re kinyúló kalapocskákat fejlesztenek. Ezek a keskeny felső felületek koncentrikusan zónázottak és keskenyen barázdáltak, kezdetben halvány vagy fehérestől barnásig terjedő nemez borítja őket, amely idővel lekopik, miközben a felszín szürkésbarnáról sötétbarnára vagy csaknem feketére sötétedik.",
+      "hymenium": "A termőréteg sima vagy egyenetlen, dudoros, ráncos, szárazon vagy idősen sugarasan vagy szabálytalanul megrepedezik. Színe fiatalon fehéres, sárgásbarna vagy halványokker, rózsás vagy vörösessárga árnyalattal, nedves időben és idősen pedig szürkés, füstbarna vagy szürkésibolya, határozottan világosabb, fehéres-krémszínű növekedési szegéllyel. Frissen és nedvesen a termőfelület karcolásra vagy nyomásra azonnal vérvörös folyadékot ereszt, sötétvörös-barnás foltokat hagyva maga után. Mikroszkopikusan a himénium évenkénti növekedési rétegekkel rétegzett; 2–4 spórás, 30–50 × 5–6 µm méretű bazídiumokat, bőséges, vastag- vagy vékonyfalú, sárgásbarnás tartalmú vezető pszeudocisztídiumokat (szkeletocisztídiumokat), amelyek az idősebb rétegeken áthaladnak anélkül, hogy az aktív felszín fölé nyúlnának, valamint elszórtan vékonyfalú, finom csúcsi nyúlványokkal ellátott pszeudoakantohifídiumokat hordoz.",
+      "stipe": "Nincs; a termőtest ülő, laposan rásimul a fára vagy keskeny, tönk nélküli elálló peremeket képez.",
+      "flesh": "Fiatalon szívós, bőrszerű-parás, idővel megkeményedik és szinte fássá válik; okkerszínű vagy halványbarnás, az évelő példányok keresztmetszetében jól láthatóan rétegzett. Az elálló kalapocskák felső nemezrétege alatt összetapadt hifákból álló vékony, sötét kéregréteg húzódik. A friss, nedves hús vágásra vagy nyomásra vérvörösre színeződik. Szaga és íze nem jellegzetes.",
+      "sporePrint": "Fehér. A bazídiospórák hengeresek vagy ellipszoid-hengeresek, simák, vékonyfalúak, hialinok, amiloidok, méretük 6–12 × 2,5–4,5 µm (jellemzően 7–12 × 3–4,5 µm).",
+      "habitat": "Elsősorban szaprotróf elhalt lombos fák fáján – lehullott és még a fán lévő ágakon, tuskókon, álló vagy fekvő törzseken a korhadás kezdeti és előrehaladott szakaszaiban –, leggyakrabban mogyorón (Corylus), bükkön (Fagus), tölgyön (Quercus), égeren (Alnus), nyíren (Betula), gyertyánon (Carpinus), kőrisen (Fraxinus) és nyáron (Populus), fenyőfélék fáján csak nagyon ritkán. Lomberdőkben és vegyes erdőkben, különösen bükkösökben, gyertyános-tölgyesekben és elegyes tölgyesekben él az alföldektől egészen a hegyvidéki övig. A termőtestek egész évben fennmaradnak; az aktív friss növekedés főként tavasztól késő őszig tart, a spóraszórás pedig ősszel tetőzik.",
+      "uses": "Nem ehető; a termőtestek szívósak, bőrszerűek-parásak és íztelenek, kulináris értékük nincs.",
+      "confusion": "A Stereum gausapatum karcolásra szintén vörösen vérzik, de szinte kizárólag tölgyön nő, vékonyabb, kifejezettebben konzolos termőtesteket fejleszt bozontosabban szőrös felső felszínnel, és spórái kissé kisebbek. A Stereum sanguinolentum ugyancsak vörösen vérzik, de vékonyabb, hangsúlyosabb kalapszegélyeket képez, és szinte kizárólag fenyőfélék fáján fordul elő. A Stereum hirsutum és a Stereum subtomentosum szélesebb, feltűnőbb konzolokat képez lombos fákon, és sérülésre nem vérzik vörösen; a S. hirsutum felső felszíne kifejezetten sörtés-szőrös, míg a S. subtomentosum finoman bársonyos kalapú, keskenyebb alapú, friss alsó felszíne pedig nyomásra sárgul. Az Amylostereum areolatum és az Amylostereum chailletii fenyőféléken él, és nem mutat vörös vérzési reakciót, míg a Xylobolus frustulatus tölgyfán kemény, mozaikszerűen repedezett, nem vérző kérgeket képez.",
+      "notes": "A termőtestek évelők, és minden évben új termőréteget növesztenek az előző fölé, gyakran tíz-húsz elkülönülő réteget halmozva fel, idősen pedig könnyen leválnak a kéregről. A meghatározó vérvörös reakcióhoz nedvesség szükséges; a száraz termőtestek csak benedvesítés után véreznek. Amellett, hogy az elhalt fában fehérkorhadást okoz, a gomba alkalmi sebparazitaként élő lombos fákon is felléphet, ahol az ágcsonkok vagy sérülések körüli kambiumszövetet elpusztítva besüppedő, évelő törzsrákokat hoz létre.",
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/%C3%89vel%C5%91_r%C3%A9teggomba"
+      ]
+    },
+    "id": {
+      "description": "Jamur kerak pelapuk kayu menahun yang membentuk bercak keras, melekat rata pada substrat hingga bertepi sempit yang melengkung keluar, pada kayu pohon berdaun lebar yang mati dan sesekali yang masih hidup. Tersebar luas di seluruh kawasan Holarktik, jamur ini ditemukan di seluruh Eropa—termasuk Britania, Irlandia, dan kepulauan Atlantik—serta di seluruh kawasan beriklim sedang di Asia dan Amerika Utara, maupun di Australia dan Selandia Baru.",
+      "cap": "Tubuh buah bermula sebagai cakram kecil resupinat yang agak membulat berdiameter 0,5–2 cm yang segera menyatu menjadi lembaran kerak luas sepanjang puluhan sentimeter atau bahkan beberapa meter di sepanjang cabang dan batang, dengan ketebalan 1–4 mm (paling umum 1–3,5 mm). Pada substrat horizontal tubuh buah tetap melekat erat dengan hanya tepi tumbuh yang pucat, bergelombang, dan sedikit terangkat, sedangkan pada kayu vertikal sering kali membentuk tudung sempit menyerupai rak yang melengkung keluar menonjol 1–2 cm. Permukaan atas yang sempit ini berzona konsentris dan beralur halus, awalnya tertutup bulu kempa pucat atau keputihan hingga kecokelatan yang luruh seiring bertambahnya usia, menggelap dari cokelat keabu-abuan menjadi cokelat tua atau hampir hitam.",
+      "hymenium": "Permukaan penghasil spora halus hingga tidak rata, berbenjol, atau berkerut, retak secara radial atau tidak beraturan saat kering atau tua. Warnanya berkisar dari keputihan, kuning kecokelatan pucat, atau oker pucat dengan semburat merah muda atau kuning kemerahan saat muda hingga keabu-abuan, cokelat asap, atau ungu keabu-abuan saat cuaca lembap dan menua, dibatasi oleh tepi tumbuh yang jelas lebih pucat berwarna keputihan hingga krem. Saat segar dan lembap, permukaan subur segera mengeluarkan cairan merah darah ketika digores atau memar, meninggalkan noda merah tua hingga kecokelatan. Secara mikroskopis, himenium berlapis-lapis dengan lapisan pertumbuhan tahunan dan memiliki basidium berspora 2–4 berukuran 30–50 × 5–6 µm, banyak pseudosistidia penghantar (skeletosistidia) berdinding tebal atau tipis dengan isi kuning kecokelatan yang menembus lapisan-lapisan lama tanpa menonjol melewati permukaan aktif, serta sesekali pseudoakantohifidia berdinding tipis dengan tonjolan ujung yang halus.",
+      "stipe": "Tidak ada; tubuh buah sesil, tumbuh rata menempel pada kayu atau membentuk tepian melengkung sempit tanpa tangkai.",
+      "flesh": "Keras, liat seperti kulit hingga seperti gabus saat muda dan menjadi keras hampir seperti kayu seiring usia, berwarna oker hingga kecokelatan pucat dan tampak jelas berlapis pada penampang melintang spesimen menahun. Di bawah bulu kempa atas tudung yang melengkung keluar terdapat lapisan korteks tipis berwarna gelap dari hifa yang saling melekat. Daging yang segar dan lembap berubah warna menjadi merah darah saat dipotong atau memar. Bau dan rasanya tidak khas.",
+      "sporePrint": "Putih. Basidiospora berbentuk silindris hingga elipsoid-silindris, halus, berdinding tipis, hialin, amiloid, dan berukuran 6–12 × 2,5–4,5 µm (umumnya 7–12 × 3–4,5 µm).",
+      "habitat": "Terutama bersifat saprotrof pada kayu berdaun lebar yang mati—cabang yang jatuh maupun yang masih menempel, tunggul, serta batang berdiri atau tumbang dari tahap pelapukan awal hingga lanjut—paling sering pada hazel (Corylus), bewuk (Fagus), ek (Quercus), alder (Alnus), birch (Betula), hornbeam (Carpinus), ash (Fraxinus), dan poplar (Populus), serta hanya sangat jarang pada konifer. Jamur ini tumbuh subur di hutan gugur dan hutan campuran, terutama hutan bewuk, ek-hornbeam, dan hutan ek campuran, dari dataran rendah hingga ketinggian pegunungan. Tubuh buah bertahan sepanjang tahun, dengan pertumbuhan segar yang aktif terutama sejak musim semi hingga akhir musim gugur dan puncak pelepasan spora pada musim gugur.",
+      "uses": "Tidak dapat dimakan; tubuh buahnya keras, liat seperti kulit hingga seperti gabus, dan hambar, tanpa nilai kuliner.",
+      "confusion": "Stereum gausapatum juga mengeluarkan cairan merah saat digores, tetapi tumbuh hampir eksklusif pada ek, membentuk tubuh buah yang lebih tipis dan lebih jelas berbentuk rak dengan permukaan atas yang lebih berbulu kasar, serta memiliki spora yang agak lebih kecil. Stereum sanguinolentum juga berdarah merah, namun lebih tipis, membentuk tepi tudung yang lebih menonjol, dan tumbuh hampir eksklusif pada kayu konifer. Stereum hirsutum dan Stereum subtomentosum membentuk rak yang lebih lebar dan lebih menonjol pada kayu keras serta tidak mengeluarkan cairan merah saat memar; S. hirsutum memiliki permukaan atas yang jelas berbulu kaku, sedangkan S. subtomentosum memiliki tudung berbulu beludru halus dengan pangkal lebih sempit dan sisi bawah segarnya memar kekuningan. Amylostereum areolatum dan Amylostereum chailletii tumbuh pada konifer dan tidak memiliki reaksi berdarah merah, sedangkan Xylobolus frustulatus membentuk kerak keras retak seperti mosaik pada kayu ek yang tidak berdarah.",
+      "notes": "Tubuh buah bersifat menahun dan menambahkan lapisan himenium baru di atas lapisan sebelumnya setiap tahun, sering kali menumpuk sepuluh hingga dua puluh lapisan yang berbeda dan menjadi mudah terkelupas dari kulit kayu pada usia tua. Reaksi berdarah merah darah yang diagnostik memerlukan kelembapan; tubuh buah yang kering hanya berdarah setelah dibasahi. Selain menyebabkan pelapukan putih pada kayu mati, jamur ini dapat bertindak sebagai parasit luka oportunistik pada pohon berdaun lebar yang hidup, mematikan jaringan kambium di sekitar pangkal cabang atau luka sehingga membentuk kanker batang yang cekung dan menahun.",
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Fungo crostoso lignicolo perenne che forma placche tenaci, da resupinate a strettamente reflesse, su legno morto e occasionalmente vivo di latifoglie. Ampiamente diffuso nella regione olartica, è presente in tutta Europa — comprese Gran Bretagna, Irlanda e le isole atlantiche — e attraverso l'Asia temperata e il Nord America, nonché in Australia e Nuova Zelanda.",
+      "cap": "I corpi fruttiferi iniziano come piccoli dischi resupinati grossolanamente circolari di 0,5–2 cm di diametro che presto confluiscono in estese lamine crostose lunghe decine di centimetri o persino diversi metri lungo rami e tronchi. Hanno uno spessore di 1–4 mm (più comunemente 1–3,5 mm). Su substrati orizzontali restano saldamente aderenti, con il solo margine di accrescimento pallido, ondulato e leggermente rialzato, mentre su legno verticale sviluppano spesso stretti cappelli reflessi a mensola sporgenti 1–2 cm. Queste strette superfici superiori sono zonate concentricamente e finemente solcate, inizialmente ricoperte da un feltro pallido o biancastro fino a brunastro che scompare con l'età, scurendosi dal bruno-grigiastro al bruno scuro o quasi nero.",
+      "hymenium": "La superficie fertile è da liscia a irregolare, bitorzoluta o rugosa, e si screpola radialmente o irregolarmente con il secco o la vecchiaia. Il colore varia dal biancastro, camoscio o ocra pallido con una sfumatura rosata o giallo-rossastra negli esemplari giovani fino al grigiastro, bruno-fumo o grigio-violaceo con tempo umido e in vecchiaia, bordato da un margine di accrescimento nettamente più pallido, da biancastro a crema. Da fresca e umida, la superficie fertile trasuda immediatamente un liquido rosso sangue nei punti graffiati o contusi, lasciando macchie dal rosso scuro al brunastro. Microscopicamente l'imenio è stratificato in strati di accrescimento annuali e porta basidi a 2–4 spore di 30–50 × 5–6 µm, abbondanti pseudocistidi conduttori (scheletocistidi) a parete spessa o sottile con contenuto bruno-giallastro che attraversano gli strati più vecchi senza sporgere oltre la superficie attiva, e occasionali pseudoacantoifidi a parete sottile con fini proiezioni apicali.",
+      "stipe": "Assente; il corpo fruttifero è sessile, cresce aderente al legno oppure forma stretti margini reflessi privi di gambo.",
+      "flesh": "Tenace, da coriacea a suberosa da giovane, diventando dura e quasi legnosa con l'età, da ocra a brunastra pallida e visibilmente stratificata in sezione trasversale negli esemplari perenni. Sotto il feltro superiore dei cappelli reflessi si trova un sottile strato corticale scuro di ife agglutinate. La carne fresca e umida si macchia di rosso sangue al taglio o alla contusione. Odore e sapore sono indistinti.",
+      "sporePrint": "Bianca. Le basidiospore sono da cilindriche a ellissoidali-cilindriche, lisce, a parete sottile, ialine, amiloidi e misurano 6–12 × 2,5–4,5 µm (tipicamente 7–12 × 3–4,5 µm).",
+      "habitat": "Principalmente saprotrofo su legno morto di latifoglie — rami caduti o ancora attaccati, ceppaie e tronchi in piedi o a terra dagli stadi iniziali fino a quelli avanzati di degradazione — più frequentemente su nocciolo (Corylus), faggio (Fagus), quercia (Quercus), ontano (Alnus), betulla (Betula), carpino (Carpinus), frassino (Fraxinus) e pioppo (Populus), e solo molto raramente su conifere. Prospera nei boschi di latifoglie e misti, in particolare faggete, querco-carpineti e querceti misti, dalla pianura fino a quote montane. I corpi fruttiferi persistono tutto l'anno, con accrescimento fresco attivo soprattutto dalla primavera fino al tardo autunno e rilascio sporale massimo in autunno.",
+      "uses": "Non commestibile; i corpi fruttiferi sono tenaci, da coriacei a suberosi e insipidi, privi di valore culinario.",
+      "confusion": "Stereum gausapatum sanguina anch'esso di rosso se graffiato, ma cresce quasi esclusivamente su quercia, forma corpi fruttiferi più sottili e più nettamente a mensola con superficie superiore più irsuta e pelosa, e possiede spore leggermente più piccole. Anche Stereum sanguinolentum sanguina di rosso, ma è più sottile, forma margini pileici più pronunciati e cresce quasi esclusivamente su legno di conifere. Stereum hirsutum e Stereum subtomentosum formano mensole più larghe e sporgenti su latifoglie e non sanguinano di rosso alla contusione; S. hirsutum ha la superficie superiore nettamente ispida, mentre S. subtomentosum presenta un cappello finemente vellutato con base più stretta e ingiallisce alla pressione sulla faccia inferiore fresca. Amylostereum areolatum e Amylostereum chailletii crescono su conifere e mancano della reazione sanguinante rossa, mentre Xylobolus frustulatus forma croste dure e fessurate a mosaico su legno di quercia che non sanguinano.",
+      "notes": "I corpi fruttiferi sono perenni e aggiungono ogni anno un nuovo strato imeniale sopra il precedente, accumulando spesso da dieci a venti strati distinti e diventando facilmente distaccabili dalla corteccia in vecchiaia. La caratteristica reazione sanguinante rosso sangue richiede umidità; i corpi fruttiferi secchi sanguinano solo dopo essere stati bagnati. Oltre a provocare carie bianca nel legno morto, il fungo può comportarsi come parassita opportunista da ferita su latifoglie vive, uccidendo il tessuto cambiale attorno a monconi di rami o lesioni e formando cancri perenni infossati sul fusto.",
+      "sourceUrls": []
+    },
+    "ja": {
+      "label": "シミダシカタウロコタケ",
+      "description": "枯死した広葉樹の材や、まれに生木の材上に強靭な背着生から狭く反転した斑状のコロニーを形成する、多年性の木材腐朽性こうやくたけ類です。全北区に広く分布し、イギリス、アイルランド、大西洋諸島を含むヨーロッパ全域のほか、アジアおよび北アメリカの温帯域、さらにオーストラリアやニュージーランドにも見られます。",
+      "cap": "子実体は最初、直径0.5–2 cmの小さくほぼ円形の背着生円盤として生じ、まもなく互いに癒合して枝や幹に沿って数十cmから数mにも及ぶ広範な膜状の広がりとなり、厚さは1–4 mm（最も一般的には1–3.5 mm）です。水平な基質上ではわずかに立ち上がった波状の淡色の成長縁のみを残して密着したままですが、垂直な材上では1–2 cmほど突き出す狭い棚状の反転した傘を形成することが多くあります。これらの狭い上面には同心円状の環紋と細い溝があり、当初は淡色または白っぽい色から褐色のフェルト状の毛に覆われますが、老成するにつれて摩耗し、灰褐色から暗褐色またはほぼ黒色へと暗色化します。",
+      "hymenium": "胞子を形成する面は平滑から不規則な凹凸、こぶ状またはしわ状で、乾燥時や老成時には放射状または不規則にひび割れます。色彩は幼時の白っぽい色、淡黄褐色、あるいは桃色や赤黄色を帯びた淡黄土色から、湿潤な天候や老成時には灰色、すす褐色、または灰紫色へと変化し、明らかに淡い白っぽい色からクリーム色の成長縁で縁取られます。新鮮で湿っているとき、子実層面は引っかいたり傷つけたりすると直ちに血赤色の液を滲み出し、暗赤色から褐色のしみ跡を残します。顕微鏡的には、子実層は年ごとの成長層による層状構造を示し、大きさ30–50 × 5–6 µmの2–4胞子性の担子器、黄褐色の内容物を持ち活性面より突出することなく古い層を貫通する多数の厚壁または薄壁の導管状偽シスチジア（骨格シスチジア）、および先端に微細な突起を持つ薄壁の偽棘状菌糸（pseudoacanthohyphidia）をまれに備えます。",
+      "stipe": "ありません。子実体は無柄で、材に平たく張り付いて生育するか、狭い無柄の反転縁を形成します。",
+      "flesh": "肉は幼時には強靭で革質からコルク質、老成すると硬くほぼ木質となり、黄土色から淡褐色で、多年生の個体では断面にはっきりと層状構造が見られます。反転した傘の上面のフェルト層の下には、密着した菌糸からなる薄く暗い皮層があります。新鮮で湿った肉は切ったり傷つけたりすると血赤色に変色します。においと味は特徴的ではありません。",
+      "sporePrint": "白色です。担子胞子は円筒形から楕円状円筒形、平滑、薄壁、無色透明、アミロイドで、大きさは6–12 × 2.5–4.5 µm（典型的には7–12 × 3–4.5 µm）です。",
+      "habitat": "主に広葉樹の枯死材—初期から後期の腐朽段階にある落ち枝や付いたままの枝、切り株、立ち枯れ木や倒木—に発生する腐生性菌で、ハシバミ属（Corylus）、ブナ属（Fagus）、コナラ属（Quercus）、ハンノキ属（Alnus）、カバノキ属（Betula）、クマシデ属（Carpinus）、トネリコ属（Fraxinus）、ヤマナラシ属（Populus）に最も多く見られ、針葉樹にはごくまれにしか発生しません。低地から山地帯にかけての落葉広葉樹林や混交林、特にブナ林、ナラ・シデ林、混交ナラ林でよく生育します。子実体は一年を通じて存続し、新鮮な活発な成長は主に春から晩秋にかけて見られ、胞子放出は秋に最盛期を迎えます。",
+      "uses": "不食です。子実体は強靭で革質からコルク質、無味であり、食用価値はありません。",
+      "confusion": "Stereum gausapatumも引っかくと赤く滲出しますが、ほぼナラ類（Quercus）に限って発生し、より薄く明確な棚状の子実体を形成し、上面がより粗毛状で、胞子がやや小型です。Stereum sanguinolentumも同様に赤く滲出しますが、より薄く、傘の縁がより明瞭で、ほぼ針葉樹材に限って発生します。Stereum hirsutumとStereum subtomentosumは広葉樹材上により幅広く目立つ棚状の傘を形成し、傷つけても赤く滲出しません。S. hirsutumは上面に明瞭な剛毛があり、S. subtomentosumは基部がより狭い細かなビロード状の傘を持ち、新鮮な下面は傷つけると黄変します。Amylostereum areolatumとAmylostereum chailletiiは針葉樹に発生し赤色滲出反応を欠き、Xylobolus frustulatusはナラ材上に硬くモザイク状にひび割れた痂状の子実体を形成しますが滲出しません。",
+      "notes": "子実体は多年性で、毎年前の層の上に新たな子実層を積み重ね、しばしば10から20の明瞭な層を形成して老成すると樹皮から容易に剥がれるようになります。識別上重要な血赤色の滲出反応には水分が必要であり、乾燥した子実体は湿らせた後にのみ滲出します。枯死材に白色腐朽を引き起こすことに加え、生きた広葉樹の機会的な傷口寄生菌としても働き、枝の切り口や傷の周囲の形成層組織を枯死させて陥没した多年性の幹がんしゅ病斑を形成することがあります。",
+      "sourceUrls": [
+        "https://www.gbif.org/species/2553117"
+      ]
+    },
+    "ko": {
+      "description": "죽은 활엽수재와 간혹 살아 있는 활엽수재 위에 질긴 배착성에서 가장자리가 좁게 반전된 반점 형태를 이루는 다년생 목재부후성 고약버섯류입니다. 전북구 전역에 널리 분포하며, 영국, 아일랜드 및 대서양 제도를 포함한 유럽 전역과 온대 아시아 및 북아메리카, 그리고 오스트레일리아와 뉴질랜드에도 서식합니다.",
+      "cap": "자실체는 처음에 지름 0.5–2 cm의 작고 대체로 둥근 배착성 원반 형태로 시작하여 곧 서로 합쳐져 가지와 줄기를 따라 수십 cm 또는 심지어 수 m에 이르는 넓은 껍질 모양의 판을 형성하며, 두께는 1–4 mm(가장 흔하게는 1–3.5 mm)입니다. 수평 기질에서는 약간 들려 있고 물결 모양의 연한 생장 가장자리만 남긴 채 단단히 부착된 상태를 유지하지만, 수직 목재에서는 1–2 cm 돌출하는 좁고 선반 모양으로 반전된 갓을 형성하는 경우가 많습니다. 이러한 좁은 윗면에는 동심원상의 고리 무늬와 좁은 홈이 있으며, 처음에는 연한 색이나 희끄무레한 색에서 갈색을 띠는 펠트 털로 덮여 있다가 노화하면서 닳아 없어지고 회갈색에서 암갈색 또는 거의 검은색으로 짙어집니다.",
+      "hymenium": "포자를 형성하는 표면은 매끄럽거나 울퉁불퉁하며 혹 모양 또는 주름져 있고, 건조하거나 오래되면 방사상 또는 불규칙하게 갈라집니다. 색상은 어릴 때의 희끄무레한 색, 담황갈색, 또는 분홍빛이나 적황색을 띤 연한 황토색에서 습한 날씨와 노화 시 회색, 훈연 갈색, 또는 회자색으로 변하며, 뚜렷하게 더 연한 희끄무레한 색에서 크림색의 생장 가장자리로 둘러싸입니다. 신선하고 습할 때 자실층 표면을 긁거나 상처를 내면 즉시 선혈색 액체가 배어 나와 암적색에서 갈색의 얼룩을 남깁니다. 현미경적으로 자실층은 매년 형성되는 생장층으로 층상 구조를 이루며, 크기 30–50 × 5–6 µm의 2–4포자성 담자기, 황갈색 내용물을 지니고 활성 표면 밖으로 돌출하지 않은 채 오래된 층을 관통하는 다수의 후벽 또는 박벽 전도성 위낭상체(골격낭상체), 그리고 끝에 미세한 돌기가 있는 박벽의 위극상균사(pseudoacanthohyphidia)를 간혹 가집니다.",
+      "stipe": "없습니다. 자실체는 대가 없는 무병성으로, 목재에 납작하게 붙어 자라거나 대가 없이 좁게 반전된 가장자리를 형성합니다.",
+      "flesh": "살은 어릴 때 질기고 가죽질에서 코르크질이며, 노화하면서 단단해져 거의 목질처럼 되고 황토색에서 연한 갈색을 띠며 다년생 개체의 단면에서는 뚜렷한 층상 구조가 보입니다. 반전된 갓의 윗면 펠트층 아래에는 서로 밀착된 균사로 이루어진 얇고 어두운 피층이 있습니다. 신선하고 습한 살은 자르거나 상처를 내면 선혈색으로 변합니다. 냄새와 맛은 뚜렷하지 않습니다.",
+      "sporePrint": "흰색입니다. 담자포자는 원통형에서 타원상 원통형이며, 매끄럽고 얇은 벽을 가지며 무색투명하고 아밀로이드 반응을 보이며 크기는 6–12 × 2.5–4.5 µm(전형적으로 7–12 × 3–4.5 µm)입니다.",
+      "habitat": "주로 죽은 활엽수재—초기부터 후기 부후 단계의 떨어진 가지와 붙어 있는 가지, 그루터기, 서 있거나 쓰러진 줄기—에서 자라는 부생성 균으로, 개암나무속(Corylus), 너도밤나무속(Fagus), 참나무속(Quercus), 오리나무속(Alnus), 자작나무속(Betula), 서어나무속(Carpinus), 물푸레나무속(Fraxinus), 사시나무속(Populus)에서 가장 흔하며 침엽수에서는 매우 드물게 나타납니다. 저지대에서 산지 고도에 이르는 낙엽활엽수림과 혼효림, 특히 너도밤나무숲, 참나무-서어나무숲, 혼합 참나무숲에서 잘 자랍니다. 자실체는 연중 유지되며, 신선하고 활발한 생장은 주로 봄부터 늦가을까지 이루어지고 포자 방출은 가을에 절정에 이릅니다.",
+      "uses": "식용 부적합합니다. 자실체는 질기고 가죽질에서 코르크질이며 맛이 없어 식용 가치가 없습니다.",
+      "confusion": "Stereum gausapatum 역시 긁으면 붉은 액체가 배어 나오지만 거의 참나무류에서만 자라고, 더 얇고 뚜렷한 선반 모양의 자실체를 이루며 윗면이 더 덥수룩하게 털이 많고 포자가 다소 작습니다. Stereum sanguinolentum도 마찬가지로 붉은 액체가 배어 나오지만 더 얇고 갓 가장자리가 더 뚜렷하며 거의 침엽수재에서만 자랍니다. Stereum hirsutum과 Stereum subtomentosum은 활엽수재에 더 넓고 두드러진 선반 모양을 형성하며 상처를 내도 붉은 액체가 배어 나오지 않습니다. S. hirsutum은 윗면에 뚜렷한 강모가 있는 반면, S. subtomentosum은 기부가 더 좁은 고운 벨벳 질감의 갓을 가지며 신선한 아랫면에 상처를 내면 황변합니다. Amylostereum areolatum과 Amylostereum chailletii는 침엽수에 발생하고 붉은 출혈 반응이 없으며, Xylobolus frustulatus는 참나무재 위에 단단하고 모자이크처럼 갈라진 껍질을 형성하지만 출혈 반응이 없습니다.",
+      "notes": "자실체는 다년생으로 매년 이전 층 위에 새로운 자실층을 더해 흔히 10개에서 20개의 뚜렷한 층을 축적하며 노화하면 나무껍질에서 쉽게 떨어집니다. 동정에 중요한 선혈색 출혈 반응에는 수분이 필요하므로 건조한 자실체는 물에 적신 뒤에야 출혈합니다. 죽은 목재에 백색부후를 일으키는 것 외에도, 살아 있는 활엽수에 기회적 상처 기생균으로 작용하여 가지 그루터기나 상처 주위의 형성층 조직을 괴사시켜 움푹 들어간 다년생 줄기 궤양을 형성할 수 있습니다.",
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Daugiametis, medieną ardantis plėvelinis grybas, sudarantis standžius, išsiplėtusius arba siaurai atlenktais kraštais telkinius ant negyvos, o kartais ir gyvos lapuočių medienos. Plačiai paplitęs Holarktikos regione, aptinkamas visoje Europoje – įskaitant Britaniją, Airiją ir Atlanto salas – taip pat vidutinio klimato Azijoje ir Šiaurės Amerikoje bei Australijoje ir Naujojoje Zelandijoje.",
+      "cap": "Vaisiakūniai iš pradžių būna nedideli, maždaug apskriti prie substrato prigludę 0,5–2 cm skersmens diskeliai, kurie netrukus susilieja į plačius žievėtus sluoksnius, besitęsiančius dešimtis centimetrų ar net kelis metrus išilgai šakų ir kamienų. Sluoksniai yra 1–4 mm storio, dažniausiai 1–3,5 mm. Ant horizontalių substratų jie išlieka tvirtai prigludę, tik su šiek tiek pakilusiu, banguotu, šviesiu augančiu kraštu, o ant vertikalios medienos dažnai suformuoja siauras, lentynėles primenančias atlenktas 1–2 cm atsikišusias kepurėles. Šie siauri viršutiniai paviršiai yra koncentriškai rievėti ir siaurai vagoti, iš pradžių padengti šviesiu arba balkšvu iki rusvo veltiniu, kuris su amžiumi nusitrina, o spalva tamsėja nuo pilkai rudos iki tamsiai rudos ar beveik juodos.",
+      "hymenium": "Sporas gaminantis paviršius yra lygus arba nelygus, gumburuotas ar raukšlėtas, sausas arba senas skeldėja spinduliškai ar netaisyklingai. Spalva svyruoja nuo balkšvos, gelsvai rudos ar šviesiai ochrinės su rausvu ar rausvai gelsvu atspalviu jaunystėje iki pilkšvos, dūminės rudos ar pilkai violetinės drėgnu oru ir senatvėje, su aiškiai šviesesniu, balkšvu iki kreminio augančiu pakraščiu. Šviežias ir drėgnas derlingas paviršius įbrėžtas ar pažeistas iškart išskiria kraujo raudonumo skystį, paliekantį tamsiai raudonas ar rusvas dėmes. Mikroskopiškai himenis yra sluoksniuotas dėl kasmetinių augimo sluoksnių ir turi 2–4 sporų bazidijas, kurių matmenys 30–50 × 5–6 µm, gausias storasienes arba plonasienes laidžiąsias pseudocistides (skeletocistides) su gelsvai rusvu turiniu, kertančias senesnius sluoksnius, bet neišsikišančias virš aktyvaus paviršiaus, ir pavienes plonasienes pseudoakantohifides su smulkiomis viršūninėmis išaugėlėmis.",
+      "stipe": "Nėra; vaisiakūnis bekotis, auga prigludęs prie medienos arba sudaro siaurus, bekočius atlenktus kraštus.",
+      "flesh": "Trama jauna būna standi, odiška ar kamštiška, o su amžiumi tampa kieta ir beveik sumedėjusi, ochrinė iki šviesiai rusvos, daugiamečių egzempliorių skerspjūvyje aiškiai sluoksniuota. Po atlenktų kepurėlių viršutiniu veltiniu yra plonas tamsus sukibusių hifų žievinis sluoksnis. Šviežia, drėgna trama perpjauta ar pažeista nusidažo kraujo raudonumu. Kvapas ir skonis neišraiškingi.",
+      "sporePrint": "Baltas. Bazidiosporos cilindriškos iki elipsiškai cilindriškų, lygios, plonasienės, bespalvės, amiloidinės, 6–12 × 2,5–4,5 µm dydžio (įprastai 7–12 × 3–4,5 µm).",
+      "habitat": "Daugiausia saprotrofinis grybas ant negyvos lapuočių medienos – nukritusių ir dar laikomų šakų, kelmų, stovinčių ar gulinčių kamienų nuo pradinių iki vėlyvųjų puvimo stadijų – dažniausiai ant lazdyno (Corylus), buko (Fagus), ąžuolo (Quercus), alksnio (Alnus), beržo (Betula), skroblo (Carpinus), uosio (Fraxinus) ir tuopos (Populus), ir tik labai retai ant spygliuočių. Auga lapuočių ir mišriuosiuose miškuose, ypač bukynuose, ąžuolynuose su skroblais ir mišriuose ąžuolynuose, nuo žemumų iki kalnų zonų. Vaisiakūniai išsilaiko ištisus metus, aktyvus šviežias augimas vyksta daugiausia nuo pavasario iki vėlyvo rudens, o sporų barstymas pasiekia piką rudenį.",
+      "uses": "Nevalgomas; vaisiakūniai standūs, odiški ar kamštiški ir beskoniai, neturintys jokios kulinarinės vertės.",
+      "confusion": "Stereum gausapatum įbrėžtas taip pat raudonai kraujuoja, tačiau auga beveik vien ant ąžuolo, sudaro plonesnius, ryškiau kepurėtus vaisiakūnius su šiurkščiau plaukuotu viršutiniu paviršiumi ir turi šiek tiek mažesnes sporas. Stereum sanguinolentum taip pat raudonai kraujuoja, tačiau yra plonesnis, formuoja ryškesnius kepurėlių kraštus ir auga beveik išimtinai ant spygliuočių medienos. Stereum hirsutum ir Stereum subtomentosum ant lapuočių medienos sudaro platesnes, ryškesnes kepurėles ir pažeisti raudonai nekraujuoja; S. hirsutum viršutinis paviršius ryškiai šeriuotas, o S. subtomentosum turi smulkiai aksominę kepurėlę siauresniu pamatu ir paspaustas šviežioje apatinėje pusėje pagelsta. Amylostereum areolatum ir Amylostereum chailletii auga ant spygliuočių ir neturi raudono kraujavimo reakcijos, o Xylobolus frustulatus ant ąžuolo medienos sudaro kietas, mozaikiškai suskeldėjusias nekraujuojančias žieveles.",
+      "notes": "Vaisiakūniai yra daugiamečiai ir kasmet ant ankstesniojo užaugina naują himenio sluoksnį, dažnai sukaupdami nuo dešimties iki dvidešimties aiškių sluoksnių ir senatvėje lengvai atsiskirdami nuo žievės. Diagnostinei kraujo raudonumo kraujavimo reakcijai būtina drėgmė; sausi vaisiakūniai pradeda kraujuoti tik sudrėkinti. Be to, kad negyvoje medienoje sukelia baltąjį puvinį, šis grybas gali veikti kaip oportunistinis žaizdų parazitas ant gyvų lapuočių medžių, naikindamas brazdo audinius aplink šakų kelmelius ar pažeidimus ir sukeldamas įdubusias, daugiametes kamienų žaizdas (vėžį).",
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Daudzgadīga, koksni noārdoša garozsēne, kas uz atmirušas un reizēm dzīvas lapkoku koksnes veido sīkstus, izplestus līdz šauri atliektus pārklājumus. Plaši izplatīta Holarktikā, sastopama visā Eiropā – tostarp Lielbritānijā, Īrijā un Atlantijas salās – kā arī mērenajā Āzijā un Ziemeļamerikā, turklāt arī Austrālijā un Jaunzēlandē.",
+      "cap": "Augļķermeņi sākumā ir nelieli, aptuveni apaļi, pie substrāta pieguloši 0,5–2 cm plati diski, kas drīz saplūst plašos garozveida klājumos desmitiem centimetru vai pat vairāku metru garumā gar zariem un stumbriem. Slāņi ir 1–4 mm biezi, visbiežāk 1–3,5 mm. Uz horizontāliem substrātiem tie paliek cieši pieauguši tikai ar nedaudz paceltu, viļņainu, gaišu augšanas malu, savukārt uz vertikālas koksnes bieži attīstās šauras, plauktveida atliektas cepurītes, kas izvirzās par 1–2 cm. Šīs šaurās virspuses ir koncentriski joslainas un šauri rievotas, sākotnēji klātas ar gaišu vai bālganu līdz brūnganu filcu, kas ar vecumu nodilst, krāsai kļūstot tumšākai no pelēkbrūnas līdz tumši brūnai vai gandrīz melnai.",
+      "hymenium": "Sporas veidojošā virsma ir gluda līdz nelīdzena, pauguraina vai krunkaina, sausumā vai vecumā radiāli vai neregulāri saplaisā. Krāsa mainās no bālganas, dzeltenīgi brūnganas vai gaiši okerkrāsas ar sārtu vai sarkanīgi dzeltenu nokrāsu jaunībā līdz pelēcīgai, dūmakaini brūnai vai pelēkvioletai mitrā laikā un vecumā, ar izteikti gaišāku, bālganu līdz krēmkrāsas augšanas malu. Svaiga un mitra auglīgā virsma ieskrāpēšanas vai saspiešanas vietā nekavējoties izdala asinssarkanu šķidrumu, atstājot tumši sarkanus līdz brūnganus plankumus. Mikroskopiski himēnijs ir slāņains ar ikgadējiem augšanas slāņiem un satur 2–4 sporu bazīdijas 30–50 × 5–6 µm izmērā, bagātīgas biezsienu vai plānsienu vadošās pseidocistīdas (skeletocistīdas) ar dzeltenbrūnu saturu, kas šķērso vecākus slāņus, neizvirzoties pāri aktīvajai virsmai, kā arī retas plānsienu pseidoakantohifīdas ar smalkiem galotnes izaugumiem.",
+      "stipe": "Nav; augļķermenis ir sēdošs, aug pieguloši koksnei vai veido šauras, bezkātiņa atliektas malas.",
+      "flesh": "Mīkstums jaunībā ir sīksts, ādains līdz korķains, ar vecumu kļūst ciets un gandrīz koksnains, okerkrāsas līdz gaiši brūngans un daudzgadīgiem eksemplāriem šķērsgriezumā redzami slāņains. Zem atliekto cepurīšu virsējā filca atrodas plāns, tumšs salipušu hifu garozas slānis. Svaigs, mitrs mīkstums griezumā vai bojājuma vietā iekrāsojas asinssarkans. Smarža un garša ir neizteiktas.",
+      "sporePrint": "Balts. Bazīdijsporas ir cilindriskas līdz elipsoīdi cilindriskas, gludas, plānsienu, bezkrāsainas, amiloīdas, 6–12 × 2,5–4,5 µm lielas (parasti 7–12 × 3–4,5 µm).",
+      "habitat": "Galvenokārt saprotrofa uz atmirušas lapkoku koksnes – nokritušiem un pie koka palikušiem zariem, celmiem, stāvošiem vai guļošiem stumbriem no agrīnām līdz vēlīnām trūdēšanas stadijām – visbiežāk uz lazdas (Corylus), dižskābarža (Fagus), ozola (Quercus), alkšņa (Alnus), bērza (Betula), skābarža (Carpinus), oša (Fraxinus) un papeles (Populus), un tikai ļoti reti uz skujkokiem. Labi aug lapkoku un jauktos mežos, īpaši dižskābaržu, ozolu-skābaržu un jauktos ozolu mežos, no zemienēm līdz pat kalnu apgabaliem. Augļķermeņi saglabājas visu gadu, aktīva svaiga augšana notiek galvenokārt no pavasara līdz vēlam rudenim, bet sporu izbiršana sasniedz maksimumu rudenī.",
+      "uses": "Neēdama; augļķermeņi ir sīksti, ādaini līdz korķaini un bezgaršīgi, bez kulināras vērtības.",
+      "confusion": "Stereum gausapatum ieskrāpējot arī asiņo sarkani, taču aug gandrīz tikai uz ozola, veido plānākus, izteiktāk konsolveida augļķermeņus ar pinkaini mataināku virspusi un tam ir nedaudz mazākas sporas. Arī Stereum sanguinolentum asiņo sarkani, tomēr ir plānāka, veido izteiktākas cepurīšu malas un aug gandrīz tikai uz skujkoku koksnes. Stereum hirsutum un Stereum subtomentosum uz lapkoku koksnes veido platākas, pamanāmākas cepurītes un bojājuma vietā neasiņo sarkani; S. hirsutum ir izteikti saraini mataina virspuse, savukārt S. subtomentosum ir smalki samtaina cepurīte ar šaurāku pamatu, un tās svaigā apakšpuse saspiežot dzeltē. Amylostereum areolatum un Amylostereum chailletii sastopamas uz skujkokiem un tām nav sarkanas asiņošanas reakcijas, savukārt Xylobolus frustulatus uz ozola koksnes veido cietas, mozaīkveidā saplaisājušas garozas, kas neasiņo.",
+      "notes": "Augļķermeņi ir daudzgadīgi un katru gadu virs iepriekšējā izveido jaunu himēnija slāni, bieži uzkrājot desmit līdz divdesmit skaidrus slāņus un vecumā viegli atdaloties no mizas. Raksturīgajai asinssarkanajai asiņošanas reakcijai nepieciešams mitrums; sausi augļķermeņi asiņo tikai pēc samitrināšanas. Papildus baltās trupes izraisīšanai atmirušā koksnē sēne var darboties kā oportūnistisks brūču parazīts uz dzīviem lapkokiem, nogalinot kambija audus ap zaru stumbeņiem vai ievainojumiem un veidojot iegrimušas, daudzgadīgas stumbra vēža brūces.",
+      "sourceUrls": []
+    },
+    "nl": {
+      "label": "Gerimpelde korstzwam",
+      "wikipedia": "https://nl.wikipedia.org/wiki/Gerimpelde_korstzwam",
+      "description": "Een meerjarige, houtafbrekende korstzwam die taaie, resupinate tot smal afstaande korsten vormt op dood en soms ook levend loofhout. De soort is wijdverbreid in de gehele Holarctis en komt voor in heel Europa – waaronder Groot-Brittannië, Ierland en de Atlantische eilanden – evenals in gematigd Azië, Noord-Amerika, Australië en Nieuw-Zeeland.",
+      "cap": "De vruchtlichamen beginnen als kleine, ongeveer ronde, resupinate schijfjes van 0,5–2 cm doorsnede die al snel samenvloeien tot uitgestrekte korstvormige plakkaten van tientallen centimeters of zelfs enkele meters langs takken en stammen, met een dikte van 1–4 mm (meestal 1–3,5 mm). Op horizontaal substraat blijven ze stevig aangehecht met slechts een licht opstaande, golvende, bleke groeirand, terwijl ze op verticaal hout vaak smalle, consolevormig afstaande hoedjes van 1–2 cm breed vormen. Deze smalle bovenzijden zijn concentrisch gezoneerd en smal gegroefd, aanvankelijk bedekt met een bleek of witachtig tot bruinachtig vilt dat met de leeftijd afslijt, waarbij het oppervlak verkleurt van grijsbruin naar donkerbruin of bijna zwart.",
+      "hymenium": "Het sporendragende oppervlak is glad tot oneffen, bultig of gerimpeld en barst bij droogte of ouderdom radiaal of onregelmatig. De kleur varieert van witachtig, okergeel of bleek oker met een roze of roodachtig gele zweem in de jeugd tot grijsachtig, rookbruin of grijsviolet bij vochtig weer en op oudere leeftijd, omzoomd door een duidelijk lichtere, witachtige tot crèmekleurige groeirand. In verse, vochtige toestand bloedt het vruchtbare oppervlak bij krassen of kneuzen onmiddellijk een bloedrode vloeistof, die donkerrode tot bruinachtige vlekken achterlaat. Microscopisch is het hymenium gelaagd met jaarlijkse groeilagen en draagt het 2–4-sporige basidiën van 30–50 × 5–6 µm, talrijke dik- of dunwandige geleidende pseudocystiden (skeletocystiden) met geelachtig bruinachtige inhoud die door oudere lagen lopen zonder boven het actieve oppervlak uit te steken, en verspreide dunwandige pseudoacanthohyphiden met fijne apicale uitsteeksels.",
+      "stipe": "Ontbreekt; het vruchtlichaam is zittend en groeit vlak tegen het hout aan of vormt smalle, ongesteelde afstaande randen.",
+      "flesh": "Taai, leerachtig tot kurkachtig in de jeugd en met de leeftijd hard en bijna houtig wordend, okerkleurig tot bleek bruinachtig en bij meerjarige exemplaren op doorsnede duidelijk gelaagd. Onder het vilt van de afstaande hoedjes ligt een dunne, donkere schorslaag van aaneengekleefde hyfen. Vers, vochtig vlees kleurt bloedrood bij snijden of kneuzen. Geur en smaak zijn onopvallend.",
+      "sporePrint": "Wit. De basidiosporen zijn cilindrisch tot ellipsoïde-cilindrisch, glad, dunwandig, hyalien, amyloïde en meten 6–12 × 2,5–4,5 µm (doorgaans 7–12 × 3–4,5 µm).",
+      "habitat": "Voornamelijk saprotroof op dood loofhout – op gevallen en nog aan de boom zittende takken, stronken en staande of liggende stammen van vroege tot late verteringsstadia – het vaakst op hazelaar (Corylus), beuk (Fagus), eik (Quercus), els (Alnus), berk (Betula), haagbeuk (Carpinus), es (Fraxinus) en populier (Populus), en slechts zeer zelden op naaldhout. De zwam gedijt in loof- en gemengde bossen, vooral in beuken-, eiken-haagbeuken- en gemengde eikenbossen, van het laagland tot hoog in de bergen. De vruchtlichamen blijven het hele jaar door aanwezig, met actieve verse groei vooral van het voorjaar tot in de late herfst en een piek in de sporenuitstoot in de herfst.",
+      "uses": "Niet eetbaar; de vruchtlichamen zijn taai, leerachtig tot kurkachtig en smakeloos, zonder culinaire waarde.",
+      "confusion": "Stereum gausapatum bloedt bij krassen eveneens rood, maar groeit vrijwel uitsluitend op eik, vormt dunnere, duidelijker consolevormige vruchtlichamen met een ruiger behaarde bovenzijde en heeft iets kleinere sporen. Stereum sanguinolentum bloedt ook rood, maar is dunner, vormt meer uitgesproken hoedranden en groeit vrijwel uitsluitend op naaldhout. Stereum hirsutum en Stereum subtomentosum vormen bredere, opvallendere consoles op loofhout en bloeden niet rood bij kneuzen; S. hirsutum heeft een duidelijk borstelig behaarde bovenzijde, terwijl S. subtomentosum een fijn fluwelige hoed met een smallere basis heeft en aan de verse onderzijde bij kneuzen geel verkleurt. Amylostereum areolatum en Amylostereum chailletii komen op naaldhout voor en vertonen geen rode bloedingsreactie, terwijl Xylobolus frustulatus harde, mozaïekachtig gebarsten korsten op eikenhout vormt die niet bloeden.",
+      "notes": "De vruchtlichamen zijn meerjarig en voegen elk jaar een nieuwe hymeniumlaag toe over de vorige, waardoor vaak tien tot twintig duidelijke lagen ontstaan en ze op oudere leeftijd gemakkelijk van de schors loslaten. De kenmerkende bloedrode reactie vereist vocht; droge vruchtlichamen bloeden pas nadat ze zijn bevochtigd. Naast het veroorzaken van witrot in dood hout kan de zwam ook optreden als opportunistische wondparasiet op levende loofbomen, waarbij hij het cambium rond takstompen of verwondingen doodt en ingezonken, meerjarige stamkankers vormt.",
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Gerimpelde_korstzwam"
+      ]
+    },
+    "no": {
+      "label": "skorpelærsopp",
+      "description": "En flerårig, vednedbrytende skorpesopp som danner seige, resupinate til smalt hattdannende belegg på død og av og til levende løvved. Den er vidt utbredt i Holarktis og forekommer i hele Europa – inkludert Storbritannia, Irland og de atlantiske øyene – samt i tempererte deler av Asia og Nord-Amerika, i tillegg til Australia og New Zealand.",
+      "cap": "Fruktlegemene begynner som små, omtrent sirkelrunde resupinate skiver på 0,5–2 cm i diameter som snart vokser sammen til vidstrakte skorpeaktige belegg over titalls centimeter eller til og med flere meter langs greiner og stammer. Lagene er 1–4 mm tykke, vanligst 1–3,5 mm. På vannrette underlag sitter de tett tiltrykt med bare en svakt hevet, bølget og lys vekstkant, mens de på loddrett ved ofte utvikler smalle, hylleformede utstående hatter som stikker 1–2 cm ut. Disse smale oversidene er konsentrisk sonerte og smalt furete, først dekket av en lys eller hvitaktig til brunaktig filt som slites bort med alderen, slik at fargen mørkner fra gråbrun til mørkebrun eller nesten svart.",
+      "hymenium": "Den sporebærende overflaten er glatt til ujevn, knudrete eller rynkete og sprekker opp radiært eller uregelmessig når den er tørr eller gammel. Fargen varierer fra hvitaktig, læraktig gulbrun eller blekt oker med et rosaaktig eller rødgult skjær hos unge eksemplarer til gråaktig, røykbrun eller gråfiolett i fuktig vær og med alderen, avgrenset av en tydelig lysere, hvitaktig til kremfarget vekstkant. Når den fertile overflaten er fersk og fuktig, blør den straks en blodrød væske der den ripes eller klemmes, og etterlater mørkerøde til brunaktige flekker. Mikroskopisk er hymeniet lagdelt med årlige vekstlag og bærer 2–4-sporede basidier på 30–50 × 5–6 µm, rikelig med tykk- eller tynnveggede ledende pseudocystider (skeletocystider) med gulbrunt innhold som går gjennom eldre lag uten å stikke ut over den aktive overflaten, samt spredte tynnveggede pseudoakantohyfidier med fine spissutvekster.",
+      "stipe": "Mangler; fruktlegemet er ustilket og vokser flatt mot veden eller danner smalle, ustilkede hattkanter.",
+      "flesh": "Seigt, læraktig til korkaktig hos unge eksemplarer og blir hardt og nesten vedaktig med alderen, okerfarget til blekt brunaktig og tydelig lagdelt i tverrsnitt hos flerårige fruktlegemer. Under den øvre filten på utstående hatter ligger et tynt, mørkt barklag av sammenklebede hyfer. Ferskt, fuktig kjøtt farges blodrødt ved snitt eller skade. Lukt og smak er utydelige.",
+      "sporePrint": "Hvitt. Basidiosporene er sylindriske til ellipsoidisk-sylindriske, glatte, tynnveggede, hyaline, amyloide og måler 6–12 × 2,5–4,5 µm (typisk 7–12 × 3–4,5 µm).",
+      "habitat": "Hovedsakelig saprotrof på død løvved – nedfalte og fastsittende greiner, stubber samt stående eller liggende stammer fra tidlige til sene nedbrytningsstadier – hyppigst på hassel (Corylus), bøk (Fagus), eik (Quercus), or (Alnus), bjørk (Betula), agnbøk (Carpinus), ask (Fraxinus) og poppel (Populus), og bare svært sjelden på bartrær. Den trives i løv- og blandingsskoger, særlig bøke-, eike-agnbøke- og blandede eikeskoger, fra lavlandet og langt opp i fjellstrøk. Fruktlegemene varer året rundt, med aktiv frisk vekst hovedsakelig fra vår til senhøst og størst sporespredning om høsten.",
+      "uses": "Ikke matsopp; fruktlegemene er seige, læraktige til korkaktige og smakløse uten kulinarisk verdi.",
+      "confusion": "Stereum gausapatum blør også rødt ved riping, men vokser nesten utelukkende på eik, danner tynnere og tydeligere hylleformede fruktlegemer med en mer raggete hårete overside og har noe mindre sporer. Stereum sanguinolentum blør likeledes rødt, men er tynnere, danner mer utpregede hattkanter og vokser nesten utelukkende på barved. Stereum hirsutum og Stereum subtomentosum danner bredere og mer fremtredende hatter på løvved og blør ikke rødt ved skade; S. hirsutum har en tydelig børstehåret overside, mens S. subtomentosum har en fint fløyelsaktig hatt med smalere basis og gulner ved trykk på den ferske undersiden. Amylostereum areolatum og Amylostereum chailletii forekommer på barved og mangler rød blødningsreaksjon, mens Xylobolus frustulatus danner harde, mosaikkaktig oppsprukne skorper på eikeved som ikke blør.",
+      "notes": "Fruktlegemene er flerårige og legger hvert år et nytt hymenielag over det forrige, ofte ti til tjue tydelige lag, og løsner med alderen lett fra barken. Den kjennetegnende blodrøde blødningsreaksjonen krever fuktighet; tørre fruktlegemer blør først etter å ha blitt fuktet. I tillegg til å forårsake hvitråte i død ved kan soppen opptre som en opportunistisk sårparasitt på levende løvtrær, der den dreper kambiumvev rundt greinstubber eller sår og danner innsunkne, flerårige stammekreftsår.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/2553117"
+      ]
+    },
+    "pl": {
+      "label": "skórnik pomarszczony",
+      "names": [
+        "skórnik leszczynowy",
+        "skórnik pomarańczowy"
+      ],
+      "wikipedia": "https://pl.wikipedia.org/wiki/Sk%C3%B3rnik_pomarszczony",
+      "description": "Wieloletni grzyb rozkładający drewno, tworzący twarde, rozpostarte lub wąsko odgięte płaty na martwym, a niekiedy także żywym drewnie drzew liściastych. Szeroko rozprzestrzeniony w całej Holarktyce, występuje w całej Europie – w tym w Wielkiej Brytanii, Irlandii i na wyspach atlantyckich – a także w strefie umiarkowanej Azji i Ameryki Północnej oraz w Australii i Nowej Zelandii.",
+      "cap": "Owocniki początkowo rozwijają się jako niewielkie, w przybliżeniu okrągłe, rozpostarte tarczki o średnicy 0,5–2 cm, które wkrótce zlewają się w rozległe, skorupiaste płaty ciągnące się na dziesiątki centymetrów, a nawet kilka metrów wzdłuż gałęzi i pni, o grubości 1–4 mm (najczęściej 1–3,5 mm). Na poziomych podłożach ściśle przylegają do drewna, mając jedynie lekko odstający, falisty, jasny brzeg przyrostowy, natomiast na drewnie pionowym często wykształcają wąskie, półeczkowato odgięte kapelusiki wystające na 1–2 cm. Te wąskie górne powierzchnie są koncentrycznie strefowane i wąsko bruzdowane, początkowo pokryte bladym lub białawym do brązowawego filcem, który z wiekiem się ściera, przez co powierzchnia ciemnieje od szarobrązowej po ciemnobrązową lub niemal czarną.",
+      "hymenium": "Powierzchnia zarodnikonośna jest gładka do nierównej, guzkowatej lub pomarszczonej, w czasie suszy lub na starość promieniście bądź nieregularnie spękana. Barwa waha się od białawej, płowej lub bladoochrowej z różowawym lub czerwonawym żółtym odcieniem za młodu po szarawą, dymnobrązową lub szarofioletową przy wilgotnej pogodzie i w starszym wieku, z wyraźnie jaśniejszym, białawym do kremowego brzegiem przyrostowym. W stanie świeżym i wilgotnym płodna powierzchnia po zadrapaniu lub uciśnięciu natychmiast wydziela krwistoczerwony płyn, pozostawiając ciemnoczerwone do brązowawych plamy. Mikroskopowo hymenium jest warstwowane z rocznymi warstwami przyrostowymi i zawiera 2–4-zarodnikowe podstawki o wymiarach 30–50 × 5–6 µm, liczne grubo- lub cienkościenne pseudocystydy przewodzące (skeletocystydy) o żółtawobrązowawej treści, przechodzące przez starsze warstwy bez wystawania ponad czynną powierzchnię, oraz nieliczne cienkościenne pseudoakantohyfidy z delikatnymi wierzchołkowymi wyrostkami.",
+      "stipe": "Brak; owocnik jest siedzący, rośnie płasko przyrośnięty do drewna lub tworzy wąskie, beztrzonowe, odgięte brzegi.",
+      "flesh": "Twardy, skórzasty do korkowatego za młodu, z wiekiem twardniejący i niemal zdrewniały, ochrowy do bladobrązowawego, u wieloletnich okazów wyraźnie warstwowany na przekroju. Pod górnym filcem odgiętych kapelusików znajduje się cienka, ciemna warstwa korowa ze zlepionych strzępek. Świeży, wilgotny miąższ po przecięciu lub uciśnięciu przebarwia się krwistoczerwono. Zapach i smak są niewyraźne.",
+      "sporePrint": "Biały. Zarodniki (bazydiospory) są cylindryczne do elipsoidalno-cylindrycznych, gładkie, cienkościenne, szkliste, amyloidalne i mierzą 6–12 × 2,5–4,5 µm (zazwyczaj 7–12 × 3–4,5 µm).",
+      "habitat": "Głównie saprotroficzny na martwym drewnie drzew liściastych – na opadłych i pozostających na drzewie gałęziach, pniakach oraz stojących lub leżących pniach od wczesnych po zaawansowane stadia rozkładu – najczęściej na leszczynie (Corylus), buku (Fagus), dębie (Quercus), olszy (Alnus), brzozie (Betula), grabie (Carpinus), jesionie (Fraxinus) i topoli (Populus), a tylko bardzo rzadko na drzewach iglastych. Rozwija się w lasach liściastych i mieszanych, zwłaszcza w buczynach, grądach i mieszanych lasach dębowych, od nizin aż wysoko w góry. Owocniki utrzymują się przez cały rok, przy czym aktywny świeży wzrost przypada głównie na okres od wiosny do późnej jesieni, a szczyt uwalniania zarodników na jesień.",
+      "uses": "Niejadalny; owocniki są twarde, skórzaste do korkowatych i pozbawione smaku, bez wartości kulinarnej.",
+      "confusion": "Stereum gausapatum również krwawi na czerwono po zadrapaniu, ale rośnie niemal wyłącznie na dębie, tworzy cieńsze, wyraźniej konsolowate owocniki o bardziej kosmato owłosionej górnej powierzchni i ma nieco mniejsze zarodniki. Stereum sanguinolentum także krwawi na czerwono, jest jednak cieńszy, tworzy wyraźniejsze brzegi kapelusza i rośnie niemal wyłącznie na drewnie iglastym. Stereum hirsutum i Stereum subtomentosum tworzą szersze, bardziej wydatne kapelusiki na drzewach liściastych i nie krwawią na czerwono po uszkodzeniu; S. hirsutum ma wyraźnie szczeciniasto owłosioną górną powierzchnię, podczas gdy S. subtomentosum ma delikatnie aksamitny kapelusz o węższej nasadzie i na świeżej dolnej stronie żółknie po uciśnięciu. Amylostereum areolatum i Amylostereum chailletii występują na drzewach iglastych i nie wykazują czerwonej reakcji krwawienia, natomiast Xylobolus frustulatus tworzy twarde, mozaikowato spękane skorupy na drewnie dębowym, które nie krwawią.",
+      "notes": "Owocniki są wieloletnie i każdego roku dokładają nową warstwę hymenialną na poprzednią, często gromadząc od dziesięciu do dwudziestu wyraźnych warstw i w starszym wieku łatwo oddzielając się od kory. Diagnostyczna krwistoczerwona reakcja wymaga wilgoci; suche owocniki krwawią dopiero po zwilżeniu. Oprócz powodowania białej zgnilizny martwego drewna grzyb może działać jako oportunistyczny pasożyt ranowy żywych drzew liściastych, zabijając tkankę kambialną wokół sęków lub zranień i prowadząc do powstawania zagłębionych, wieloletnich raków pniowych.",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Sk%C3%B3rnik_pomarszczony"
+      ]
+    },
+    "pt": {
+      "description": "Fungo crostoso lignícola perene que forma placas tenazes, ressupinadas a estreitamente reflexas, sobre madeira morta e ocasionalmente viva de folhosas. Amplamente distribuído pela região holártica, ocorre em toda a Europa — incluindo a Grã-Bretanha, a Irlanda e as ilhas atlânticas — e por toda a Ásia temperada e América do Norte, bem como na Austrália e na Nova Zelândia.",
+      "cap": "Os corpos frutíferos iniciam-se como pequenos discos ressupinados aproximadamente circulares com 0,5–2 cm de diâmetro que depressa se fundem em extensas lâminas crostosas com dezenas de centímetros ou mesmo vários metros ao longo de ramos e troncos. Têm 1–4 mm de espessura (mais frequentemente 1–3,5 mm). Em substratos horizontais mantêm-se firmemente aderentes, com apenas uma margem de crescimento pálida, ondulada e ligeiramente erguida, ao passo que em madeira vertical desenvolvem frequentemente estreitos chapéus reflexos em prateleira que sobressaem 1–2 cm. Estas estreitas faces superiores são zonadas concentricamente e estreitamente sulcadas, inicialmente cobertas por um feltro pálido ou esbranquiçado a acastanhado que se desgasta com a idade, escurecendo de castanho-acinzentado a castanho-escuro ou quase preto.",
+      "hymenium": "A superfície fértil é lisa a irregular, bosselada ou enrugada, fendendo-se radial ou irregularmente quando seca ou velha. A cor varia de esbranquiçada, camurça ou ocre-pálida com um matiz rosado ou amarelo-avermelhado em jovem até acinzentada, castanho-fumada ou cinzento-violácea em tempo húmido e em idade avançada, marginada por um rebordo de crescimento nitidamente mais pálido, esbranquiçado a creme. Quando fresca e húmida, a superfície fértil exsuda imediatamente um líquido vermelho-sangue no local onde é riscada ou pisada, deixando manchas vermelho-escuras a acastanhadas. Microscopicamente, o himénio é estratificado em camadas de crescimento anuais e apresenta basídios de 2–4 esporos medindo 30–50 × 5–6 µm, abundantes pseudocistídios condutores (esqueletocistídios) de parede espessa ou fina com conteúdo castanho-amarelado que atravessam as camadas mais antigas sem sobressair acima da superfície ativa, e ocasionais pseudoacanto-hifídios de parede fina com finas projeções apicais.",
+      "stipe": "Ausente; o corpo frutífero é séssil, crescendo plano contra a madeira ou formando estreitos rebordos reflexos sem estipe.",
+      "flesh": "Tenaz, coriácea a suberosa em jovem e tornando-se dura e quase lenhosa com a idade, ocre a acastanhada-pálida e visivelmente estratificada em corte transversal nos exemplares perenes. Sob o feltro superior dos chapéus reflexos existe uma fina camada cortical escura de hifas aglutinadas. A carne fresca e húmida mancha-se de vermelho-sangue ao corte ou à contusão. O odor e o sabor são indistintos.",
+      "sporePrint": "Branca. Os basidiósporos são cilíndricos a elipsoide-cilíndricos, lisos, de parede fina, hialinos, amiloides e medem 6–12 × 2,5–4,5 µm (tipicamente 7–12 × 3–4,5 µm).",
+      "habitat": "Principalmente saprotrófico em madeira morta de folhosas — ramos caídos ou ainda presos, cepos e troncos de pé ou prostrados desde fases iniciais até avançadas de decomposição —, mais frequentemente em aveleira (Corylus), faia (Fagus), carvalho (Quercus), amieiro (Alnus), bétula (Betula), carpa (Carpinus), freixo (Fraxinus) e choupo (Populus), e apenas muito raramente em coníferas. Prospera em florestas caducifólias e mistas, especialmente faiais, carvalhais-carpinais e carvalhais mistos, desde as terras baixas até altitudes montanhosas. Os corpos frutíferos persistem durante todo o ano, com crescimento fresco ativo sobretudo da primavera até ao final do outono e libertação máxima de esporos no outono.",
+      "uses": "Não comestível; os corpos frutíferos são tenazes, coriáceos a suberosos e insípidos, sem valor culinário.",
+      "confusion": "Stereum gausapatum também sangra a vermelho quando riscado, mas cresce quase exclusivamente em carvalho, forma corpos frutíferos mais finos e mais nitidamente em prateleira com a face superior mais hirsuta e felpuda, e possui esporos algo mais pequenos. Stereum sanguinolentum também sangra a vermelho, mas é mais fino, forma rebordos de chapéu mais pronunciados e cresce quase exclusivamente em madeira de coníferas. Stereum hirsutum e Stereum subtomentosum formam prateleiras mais largas e salientes em folhosas e não sangram a vermelho quando pisados; S. hirsutum tem a face superior nitidamente hirsuta, enquanto S. subtomentosum apresenta um chapéu finamente aveludado com base mais estreita e amarelece ao toque na face inferior fresca. Amylostereum areolatum e Amylostereum chailletii ocorrem em coníferas e não apresentam reação sangrante vermelha, ao passo que Xylobolus frustulatus forma crostas duras e gretadas em mosaico sobre madeira de carvalho que não sangram.",
+      "notes": "Os corpos frutíferos são perenes e acrescentam todos os anos uma nova camada himenial sobre a anterior, acumulando frequentemente dez a vinte camadas distintas e destacando-se facilmente da casca na velhice. A reação diagnóstica de exsudação vermelho-sangue requer humidade; os corpos frutíferos secos só sangram depois de molhados. Além de provocar podridão branca na madeira morta, o fungo pode atuar como parasita oportunista de feridas em folhosas vivas, matando o tecido cambial em torno de cotos de ramos ou lesões e formando cancros perenes afundados no tronco.",
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Ciupercă crustoasă lignicolă, perenă, care formează plăci tenace, de la resupinate până la îngust reflexe, pe lemn mort și ocazional viu de foioase. Larg răspândită în regiunea holarctică, apare în toată Europa — inclusiv în Marea Britanie, Irlanda și insulele atlantice — și în Asia temperată și America de Nord, precum și în Australia și Noua Zeelandă.",
+      "cap": "Corpurile de fructificație încep ca mici discuri resupinate aproximativ circulare de 0,5–2 cm în diametru, care confluează curând în cruste întinse de zeci de centimetri sau chiar câțiva metri de-a lungul ramurilor și trunchiurilor. Grosimea lor este de 1–4 mm (cel mai frecvent 1–3,5 mm). Pe substraturi orizontale rămân strâns lipite, având doar o margine de creștere palidă, ondulată și ușor ridicată, în timp ce pe lemn vertical formează adesea pălării înguste, reflexe, în formă de consolă, care ies în afară cu 1–2 cm. Aceste suprafețe superioare înguste sunt zonate concentric și îngust brăzdate, acoperite inițial cu o pâslă palidă sau albicioasă până la brunie care se uzează cu vârsta, închizându-se la culoare de la brun-cenușiu la brun-închis sau aproape negru.",
+      "hymenium": "Suprafața fertilă este de la netedă la neregulată, cu proeminențe sau zbârcită, crăpându-se radial ori neregulat la uscăciune sau la bătrânețe. Culoarea variază de la albicios, gălbui-bej sau ocru palid cu o nuanță rozalie ori roșcat-gălbuie la exemplarele tinere până la cenușiu, brun-fumuriu sau cenușiu-violaceu pe vreme umedă și la bătrânețe, fiind mărginită de un bord de creștere vizibil mai deschis, albicios până la crem. Când este proaspătă și umedă, suprafața fertilă sângerează imediat un lichid roșu-sângeriu la zgâriere sau lovire, lăsând pete roșu-închis până la brunii. Microscopic, himeniul este stratificat în straturi anuale de creștere și poartă bazidii cu 2–4 spori ce măsoară 30–50 × 5–6 µm, numeroase pseudocistidii conductoare (scheletocistidii) cu perete gros sau subțire și conținut gălbui-bruniu care traversează straturile mai vechi fără a depăși suprafața activă, precum și ocazionale pseudoacantohifidii cu perete subțire și proeminențe apicale fine.",
+      "stipe": "Absent; corpul de fructificație este sesil, crescând întins pe lemn sau formând margini înguste, reflexe, fără picior.",
+      "flesh": "Tenace, de la pieloasă la suberoasă în tinerețe, devenind tare și aproape lemnoasă cu vârsta, ocru până la bruniu palid și vizibil stratificată în secțiune transversală la exemplarele perene. Sub pâsla superioară a pălăriilor reflexe se află un strat cortical subțire, închis la culoare, din hife aglutinate. Carnea proaspătă și umedă se pătează în roșu-sângeriu la tăiere sau lovire. Mirosul și gustul sunt indistincte.",
+      "sporePrint": "Albă. Bazidiosporii sunt cilindrici până la elipsoidal-cilindrici, netezi, cu perete subțire, hialini, amiloizi și măsoară 6–12 × 2,5–4,5 µm (în mod tipic 7–12 × 3–4,5 µm).",
+      "habitat": "Preponderent saprotrofă pe lemn mort de foioase — ramuri căzute sau încă prinse, cioate și trunchiuri în picioare ori doborâte, din stadii inițiale până la stadii avansate de descompunere —, cel mai frecvent pe alun (Corylus), fag (Fagus), stejar (Quercus), arin (Alnus), mesteacăn (Betula), carpen (Carpinus), frasin (Fraxinus) și plop (Populus), și doar foarte rar pe conifere. Prosperă în păduri de foioase și mixte, mai ales în făgete, goruneto-cărpinete și stejărete mixte, de la câmpie până sus în zona montană. Corpurile de fructificație persistă tot timpul anului, cu creștere proaspătă activă mai ales din primăvară până toamna târziu și eliberare maximă de spori toamna.",
+      "uses": "Necomestibil; corpurile de fructificație sunt tenace, pieloase până la suberoase și lipsite de gust, fără valoare culinară.",
+      "confusion": "Stereum gausapatum sângerează de asemenea în roșu la zgâriere, dar crește aproape exclusiv pe stejar, formează corpuri de fructificație mai subțiri și mai pronunțat în formă de consolă, cu suprafața superioară mai zburlit-păroasă, și are spori ceva mai mici. Stereum sanguinolentum sângerează la rândul său în roșu, însă este mai subțire, formează margini de pălărie mai pronunțate și crește aproape exclusiv pe lemn de conifere. Stereum hirsutum și Stereum subtomentosum formează console mai late și mai proeminente pe foioase și nu sângerează în roșu la lovire; S. hirsutum are suprafața superioară distinct păroasă, cu peri aspri, în timp ce S. subtomentosum are pălăria fin catifelată, cu baza mai îngustă, și se îngălbenește la atingere pe fața inferioară proaspătă. Amylostereum areolatum și Amylostereum chailletii apar pe conifere și nu prezintă reacție de sângerare roșie, iar Xylobolus frustulatus formează cruste tari, crăpate în mozaic pe lemn de stejar, care nu sângerează.",
+      "notes": "Corpurile de fructificație sunt perene și adaugă în fiecare an un nou strat himenial peste cel anterior, acumulând adesea zece până la douăzeci de straturi distincte și desprinzându-se ușor de scoarță la bătrânețe. Reacția diagnostică de sângerare roșu-sângerie necesită umiditate; corpurile de fructificație uscate sângerează abia după ce sunt umezite. Pe lângă faptul că provoacă putregai alb în lemnul mort, ciuperca poate acționa ca parazit oportunist de răni pe foioase vii, omorând țesutul cambial din jurul cioturilor de ramuri sau al rănilor și formând cancere perene adâncite pe trunchi.",
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Многолетний дереворазрушающий корковый гриб, образующий плотные распростертые или узкоотогнутые корки на мертвой и изредка живой древесине лиственных пород. Широко распространен в Голарктике, встречается по всей Европе — включая Великобританию, Ирландию и Атлантические острова — а также в умеренной Азии, Северной Америке, Австралии и Новой Зеландии.",
+      "cap": "Плодовые тела сначала появляются в виде небольших, примерно округлых распростертых дисков диаметром 0,5–2 cm, которые вскоре сливаются в обширные корковидные пластины, тянущиеся на десятки сантиметров или даже несколько метров вдоль ветвей и стволов. Их толщина составляет 1–4 mm (чаще всего 1–3,5 mm). На горизонтальных субстратах они остаются плотно приросшими, лишь со слегка приподнятым, волнистым, бледным растущим краем, тогда как на вертикальной древесине часто образуют узкие полочковидные отогнутые шляпки, выступающие на 1–2 cm. Эти узкие верхние поверхности концентрически зональны и узкобороздчаты, сначала покрыты бледным или беловатым до буроватого войлоком, который с возрастом стирается, темнея от серо-бурого до темно-бурого или почти черного.",
+      "hymenium": "Спороносная поверхность от гладкой до неровной, бугорчатой или морщинистой, при высыхании или с возрастом растрескивающаяся радиально или беспорядочно. Окраска варьирует от беловатой, палевой или бледно-охристой с розоватым или красновато-желтым оттенком у молодых экземпляров до сероватой, дымчато-бурой или серо-фиолетовой в сырую погоду и в старости, с заметно более бледным, беловатым до кремового растущим краем. В свежем и влажном состоянии плодоносная поверхность при царапании или повреждении сразу выделяет кроваво-красную жидкость, оставляя темно-красные до буроватых пятна. Под микроскопом гимений слоистый, с годичными слоями прироста, несет 2–4-споровые базидии размером 30–50 × 5–6 µm, многочисленные толстостенные или тонкостенные проводящие псевдоцистиды (скелетоцистиды) с желтовато-буроватым содержимым, проходящие сквозь старые слои и не выступающие над активной поверхностью, а также редкие тонкостенные псевдоакантогифиды с тонкими верхушечными выростами.",
+      "stipe": "Отсутствует; плодовое тело сидячее, растет распростерто по древесине или образует узкие отогнутые края без ножки.",
+      "flesh": "Жесткая, кожистая до пробковой в молодости, с возрастом становится твердой и почти деревянистой, охристая до бледно-буроватой и заметно слоистая на поперечном срезе у многолетних экземпляров. Под верхним войлоком отогнутых шляпок лежит тонкий темный корковый слой из склеенных гиф. Свежая влажная мякоть при разрезании или повреждении окрашивается в кроваво-красный цвет. Запах и вкус невыразительные.",
+      "sporePrint": "Белый. Базидиоспоры от цилиндрических до эллипсоидно-цилиндрических, гладкие, тонкостенные, бесцветные, амилоидные, размером 6–12 × 2,5–4,5 µm (обычно 7–12 × 3–4,5 µm).",
+      "habitat": "Преимущественно сапротрофный на мертвой древесине лиственных пород — опавших и еще прикрепленных ветвях, пнях, стоящих и поваленных стволах от начальных до поздних стадий разложения — чаще всего на лещине (Corylus), буке (Fagus), дубе (Quercus), ольхе (Alnus), березе (Betula), грабе (Carpinus), ясене (Fraxinus) и тополе (Populus), и лишь очень редко на хвойных. Произрастает в лиственных и смешанных лесах, особенно в буковых, дубово-грабовых и смешанных дубовых лесах, от равнин до горных высот. Плодовые тела сохраняются круглый год; активный свежий рост приходится главным образом на период с весны до поздней осени, а пик спороношения — на осень.",
+      "uses": "Несъедобный; плодовые тела жесткие, кожистые до пробковых и безвкусные, кулинарной ценности не имеют.",
+      "confusion": "Stereum gausapatum также кровоточит красным при царапании, но растет почти исключительно на дубе, образует более тонкие и отчетливее консольные плодовые тела с более лохмато-волосистой верхней поверхностью и имеет несколько более мелкие споры. Stereum sanguinolentum тоже выделяет красный сок, однако он тоньше, образует более выраженные края шляпок и растет почти исключительно на древесине хвойных. Stereum hirsutum и Stereum subtomentosum образуют более широкие и заметные консоли на лиственной древесине и не кровоточат красным при повреждении; у S. hirsutum верхняя поверхность отчетливо щетинисто-волосистая, тогда как у S. subtomentosum шляпка тонкобархатистая с более узким основанием, а свежая нижняя поверхность желтеет при повреждении. Amylostereum areolatum и Amylostereum chailletii встречаются на хвойных и не дают красного кровоточения, а Xylobolus frustulatus образует твердые мозаично растрескавшиеся корки на дубовой древесине, которые не кровоточат.",
+      "notes": "Плодовые тела многолетние и каждый год наращивают новый гимениальный слой поверх предыдущего, нередко накапливая от десяти до двадцати отчетливых слоев и в старости легко отделяясь от коры. Диагностическая реакция кроваво-красного выделения требует влаги; сухие плодовые тела кровоточат только после увлажнения. Помимо того что гриб вызывает белую гниль мертвой древесины, он может выступать оппортунистическим раневым паразитом живых лиственных деревьев, убивая камбиальную ткань вокруг сучьев или повреждений и образуя вдавленные многолетние стволовые раковые язвы.",
+      "sourceUrls": []
+    },
+    "sk": {
+      "label": "pevník zvrásený",
+      "description": "Trváca drevokazná kôrnatá huba, ktorá vytvára tuhé, rozliate až úzko odstávajúce povlaky na mŕtvom a príležitostne aj živom dreve listnáčov. Je široko rozšírená v celej holarktickej oblasti, vyskytuje sa v celej Európe – vrátane Británie, Írska a atlantických ostrovov – ako aj v miernej Ázii, Severnej Amerike, Austrálii a na Novom Zélande.",
+      "cap": "Plodnice spočiatku vznikajú ako malé, približne okrúhle rozliate terčíky široké 0,5–2 cm, ktoré čoskoro splývajú do rozsiahlych kôrnatých povlakov tiahnucich sa na desiatky centimetrov či dokonca niekoľko metrov pozdĺž konárov a kmeňov, hrubých 1–4 mm (najčastejšie 1–3,5 mm). Na vodorovných substrátoch zostávajú pevne prirastené len s mierne zdvihnutým, zvlneným, bledým rastúcim okrajom, zatiaľ čo na zvislom dreve často vytvárajú úzke, konzolovito odstávajúce klobúčiky vyčnievajúce 1–2 cm. Tieto úzke horné povrchy sú sústredne pásikované a úzko brázdené, spočiatku pokryté bledou alebo belavou až hnedastou plsťou, ktorá sa vekom odiera, pričom povrch tmavne zo sivohnedej na tmavohnedú až takmer čiernu.",
+      "hymenium": "Výtrusorodý povrch je hladký až nerovný, hrboľatý alebo zvrásnený, za sucha alebo v starobe lúčovito či nepravidelne praskajúci. Farba sa pohybuje od belavej, žltkastohnedej alebo bledo okrovej s ružkastým alebo červenkastožltým nádychom za mladi až po sivastú, dymovohnedú alebo sivofialovú za vlhkého počasia a v starobe, s výrazne bledším, belavým až krémovým rastúcim okrajom. Za čerstva a vlhka plodný povrch po poškriabaní alebo otlačení okamžite roní krvavočervenú tekutinu a zanecháva tmavočervené až hnedasté škvrny. Mikroskopicky je hyménium vrstevnaté s ročnými prírastkovými vrstvami a nesie 2–4-výtrusné bazídiá merajúce 30–50 × 5–6 µm, hojné hrubostenné alebo tenkostenné vodivé pseudocystídy (skeletocystídy) so žltohnedastým obsahom, ktoré prechádzajú staršími vrstvami bez toho, aby prečnievali nad aktívny povrch, a zriedkavé tenkostenné pseudoakantohyfídy s jemnými vrcholovými výbežkami.",
+      "stipe": "Chýba; plodnica je sediaca, rastie plocho prirastená k drevu alebo vytvára úzke, bezhlúbikové odstávajúce okraje.",
+      "flesh": "Tuhá, kožovitá až korkovitá za mladi, vekom tvrdnúca až takmer drevnatá, okrová až bledohnedastá a u viacročných plodníc na priereze zreteľne vrstevnatá. Pod hornou plsťou odstávajúcich klobúčikov leží tenká tmavá kôrová vrstva zlepených hýf. Čerstvá, vlhká dužina sa po prerezaní alebo otlačení sfarbuje krvavočerveno. Vôňa a chuť sú nevýrazné.",
+      "sporePrint": "Biely. Bazídiospóry sú valcovité až elipsoidno-valcovité, hladké, tenkostenné, hyalínne, amyloidné a merajú 6–12 × 2,5–4,5 µm (zvyčajne 7–12 × 3–4,5 µm).",
+      "habitat": "Prevažne saprotrofný na mŕtvom dreve listnáčov – na opadaných aj pripojených konároch, pňoch a stojacich či ležiacich kmeňoch v počiatočných až pokročilých štádiách rozkladu – najčastejšie na lieske (Corylus), buku (Fagus), dube (Quercus), jelši (Alnus), breze (Betula), hrabe (Carpinus), jaseni (Fraxinus) a topoli (Populus), a len veľmi zriedka na ihličnanoch. Darí sa mu v listnatých a zmiešaných lesoch, najmä v bučinách, dubohrabinách a zmiešaných dubinách, od nížin až vysoko do horských polôh. Plodnice vytrvávajú celoročne, pričom aktívny čerstvý rast prebieha hlavne od jari do neskorej jesene a uvoľňovanie výtrusov vrcholí na jeseň.",
+      "uses": "Nejedlý; plodnice sú tuhé, kožovité až korkovité a bez chuti, bez kulinárskej hodnoty.",
+      "confusion": "Stereum gausapatum po poškriabaní tiež roní červenú tekutinu, rastie však takmer výlučne na dube, vytvára tenšie, výraznejšie konzolovité plodnice s huňatejším chlpatým horným povrchom a má o niečo menšie výtrusy. Stereum sanguinolentum rovnako roní červenú tekutinu, je však tenší, vytvára výraznejšie okraje klobúčikov a rastie takmer výlučne na dreve ihličnanov. Stereum hirsutum a Stereum subtomentosum vytvárajú širšie, nápadnejšie konzoly na listnáčoch a po otlačení sa nesfarbujú dočervena; S. hirsutum má výrazne štetinato chlpatý horný povrch, kým S. subtomentosum má jemne zamatový klobúk s užšou bázou a na čerstvej spodnej strane po otlačení žltne. Amylostereum areolatum a Amylostereum chailletii rastú na ihličnanoch a nevykazujú červené krvácanie, zatiaľ čo Xylobolus frustulatus vytvára tvrdé, mozaikovito popraskané kôry na dubovom dreve, ktoré nekrvácajú.",
+      "notes": "Plodnice sú trváce a každý rok pridávajú novú hymeniálnu vrstvu nad predchádzajúcu, pričom často nahromadia desať až dvadsať zreteľných vrstiev a v starobe sa ľahko oddeľujú od kôry. Diagnostická krvavočervená reakcia vyžaduje vlhkosť; suché plodnice krvácajú až po navlhčení. Okrem toho, že spôsobuje bielu hnilobu mŕtveho dreva, môže huba pôsobiť aj ako príležitostný ranový parazit živých listnatých stromov, kde usmrcuje kambiálne pletivo okolo pahýľov konárov alebo poranení a vytvára prepadnuté viacročné kmeňové rakoviny.",
+      "sourceUrls": []
+    },
+    "sl": {
+      "label": "grbančasta slojevka",
+      "description": "Večletna lesna gliva skorjaste rasti, ki tvori žilave, razprostrte do ozko odstopajoče prevleke na odmrlem in občasno tudi živem lesu listavcev. Široko je razširjena po vsej Holarktiki; pojavlja se po vsej Evropi – vključno z Veliko Britanijo, Irsko in atlantskimi otoki – ter v zmerni Aziji, Severni Ameriki, Avstraliji in na Novi Zelandiji.",
+      "cap": "Trosnjaki se začnejo kot majhni, približno okrogli razprostrti kolutki s premerom 0,5–2 cm, ki se kmalu zlijejo v obsežne skorjaste prevleke, dolge več deset centimetrov ali celo več metrov vzdolž vej in debel, debeline 1–4 mm (najpogosteje 1–3,5 mm). Na vodoravnih podlagah ostanejo tesno priraščeni le z rahlo privzdignjenim, valovitim, bledim rastnim robom, medtem ko na navpičnem lesu pogosto razvijejo ozke, poličasto odstopajoče klobučke, ki segajo 1–2 cm vstran. Te ozke zgornje površine so koncentrično pasaste in ozko brazdaste, sprva pokrite z bledim ali belkastim do rjavkastim polstom, ki se s starostjo obrabi, površina pa potemni iz sivorjave v temnorjavo ali skoraj črno.",
+      "hymenium": "Trosovna površina je gladka do neravna, grbinasta ali nagubana, v suhem vremenu ali v starosti žarkasto ali nepravilno razpokana. Barva sega od belkaste, okrasto rumenkaste ali bledo okraste z rožnatim ali rdečkasto rumenim pridihom v mladosti do sivkaste, dimasto rjave ali sivo vijoličaste v vlažnem vremenu in v starosti, z izrazito svetlejšim, belkastim do kremastim rastnim robom. Ko je sveža in vlažna, plodna površina ob praskanju ali pritisku takoj izloči krvavo rdečo tekočino in pusti temno rdeče do rjavkaste madeže. Mikroskopsko je himenij plastovit z letnimi prirastnimi plastmi in nosi 2–4-trosne bazidije velikosti 30–50 × 5–6 µm, številne debelo- ali tankostenske prevodne psevdocistide (skeletocistide) z rumenkasto rjavkasto vsebino, ki potekajo skozi starejše plasti, ne da bi segale nad aktivno površino, ter redke tankostenske psevdoakantohifide s finimi vršnimi izrastki.",
+      "stipe": "Manjka; trosnjak je sedeč, raste plosko priraščen na les ali tvori ozke, brezbetne odstopajoče robove.",
+      "flesh": "Žilavo, usnjato do plutasto v mladosti, s starostjo postane trdo in skoraj lesnato, okrasto do bledo rjavkasto in pri večletnih primerkih na prerezu jasno plastovito. Pod zgornjim polstom odstopajočih klobučkov leži tanka temna skorjasta plast zlepljenih hif. Sveže, vlažno meso se na prerezu ali ob pritisku obarva krvavo rdeče. Vonj in okus sta neizrazita.",
+      "sporePrint": "Bel. Bazidiospore so valjaste do elipsoidno-valjaste, gladke, tankostenske, hialine, amiloidne in merijo 6–12 × 2,5–4,5 µm (običajno 7–12 × 3–4,5 µm).",
+      "habitat": "Pretežno saprotrofna na odmrlem lesu listavcev – na odpadlih in še pritrjenih vejah, štorih ter stoječih ali ležečih deblih v zgodnjih do poznih fazah razkroja – najpogosteje na leski (Corylus), bukvi (Fagus), hrastu (Quercus), jelši (Alnus), brezi (Betula), gabru (Carpinus), jesenu (Fraxinus) in topolu (Populus), le zelo redko pa na iglavcih. Uspeva v listnatih in mešanih gozdovih, zlasti v bukovih, hrastovo-gabrovih in mešanih hrastovih gozdovih, od nižin pa visoko v gorski pas. Trosnjaki vztrajajo vse leto, pri čemer poteka aktivna sveža rast predvsem od pomladi do pozne jeseni, sproščanje trosov pa doseže vrhunec jeseni.",
+      "uses": "Neuživna; trosnjaki so žilavi, usnjati do plutasti in brez okusa, brez kulinarične vrednosti.",
+      "confusion": "Stereum gausapatum ob praskanju prav tako krvavi rdeče, vendar raste skoraj izključno na hrastu, tvori tanjše, izraziteje klobučaste trosnjake z bolj kosmato dlakavo zgornjo površino in ima nekoliko manjše trose. Stereum sanguinolentum prav tako krvavi rdeče, vendar je tanjša, tvori izrazitejše klobučaste robove in raste skoraj izključno na lesu iglavcev. Stereum hirsutum in Stereum subtomentosum tvorita širše, opaznejše poličaste trosnjake na listavcih in ob poškodbi ne krvavita rdeče; S. hirsutum ima izrazito ščetinasto dlakavo zgornjo površino, medtem ko ima S. subtomentosum fino žameten klobuk z ožjo osnovo in na sveži spodnji strani ob pritisku porumeni. Amylostereum areolatum in Amylostereum chailletii rasteta na iglavcih in nimata rdeče reakcije krvavenja, medtem ko Xylobolus frustulatus na hrastovem lesu tvori trde, mozaično razpokane skorje, ki ne krvavijo.",
+      "notes": "Trosnjaki so večletni in vsako leto dodajo novo himenijsko plast čez prejšnjo, pri čemer pogosto nakopičijo deset do dvajset izrazitih plasti in se v starosti zlahka ločijo od lubja. Značilna krvavo rdeča reakcija zahteva vlago; suhi trosnjaki zakrvavijo šele po navlažitvi. Poleg povzročanja bele trohnobe odmrlega lesa lahko gliva deluje tudi kot priložnostni ranjeni zajedavec na živih listavcih, kjer uničuje kambijevo tkivo okoli vejnih štrcljev ali poškodb ter povzroča udrte, večletne rakaste rane na deblih.",
+      "sourceUrls": [
+        "https://www.gobe.si/Gobe/StereumRugosum"
+      ]
+    },
+    "sr": {
+      "description": "Вишегодишња лигниколна кораста гљива која на мртвом, а повремено и живом дрвету лишћара образује жилаве, ресупинатне до уско одвојене превлаке. Широко је распрострањена широм Холарктика и јавља се у целој Европи – укључујући Британију, Ирску и атлантска острва – као и у умереним деловима Азије и Северне Америке, а такође и у Аустралији и на Новом Зеланду.",
+      "cap": "Плодна тела започињу као мали, приближно округли ресупинатни дискови пречника 0,5–2 cm који се убрзо спајају у простране корасте превлаке које се протежу десетинама центиметара или чак неколико метара дуж грана и стабала. Слојеви су дебели 1–4 mm, најчешће 1–3,5 mm. На водоравним подлогама остају чврсто приљубљена са тек благо уздигнутом, таласастом и бледом ивицом раста, док на усправном дрвету често развијају уске, поличасте одвојене шешире који штрче 1–2 cm. Те уске горње површине су концентрично зониране и уско избраздане, у почетку прекривене бледим или беличастим до смеђкастим филцом који се са старошћу троши, па површина тамни од сивосмеђе до тамносмеђе или готово црне.",
+      "hymenium": "Плодна површина је глатка до неравна, квргава или наборана и по сувом времену или у старости пуца радијално или неправилно. Боја се креће од беличасте, кожножуте или бледоокер са ружичастом или црвенкастожутом нијансом у младости до сивкасте, димносмеђе или сивољубичасте по влажном времену и у старости, оивичена изразито светлијим, беличастим до крем рубом раста. Када је свежа и влажна, плодна површина на месту огреботине или нагњечења одмах крвари крвавоцрвеном течношћу, остављајући тамноцрвене до смеђкасте мрље. Микроскопски је химениј слојевит са годишњим прирастима и носи 2–4-спорне базидије величине 30–50 × 5–6 µm, бројне дебелозидне или танкозидне проводне псеудоцистидије (скелетоцистидије) са жућкастосмеђкастим садржајем које пролазе кроз старије слојеве не штрчећи изнад активне површине, као и повремене танкозидне псеудоакантохифидије са финим вршним израштајима.",
+      "stipe": "Нема је; плодно тело је седеће, расте равно приљубљено уз дрво или образује уске одвојене рубове без дршке.",
+      "flesh": "Месо је у младости жилаво, кожасто до плутасто, а са старошћу постаје тврдо и готово дрвенасто, окер до бледосмеђкасто и код вишегодишњих примерака јасно слојевито на пресеку. Испод горњег филца одвојених шешира налази се танак, таман кортикални слој слепљених хифа. Свеже, влажно месо на пресеку или повреди поприма крвавоцрвену боју. Мирис и укус су неизразити.",
+      "sporePrint": "Бео. Базидиоспоре су ваљкасте до елипсоидно-ваљкасте, глатке, танкозидне, хијалине, амилоидне и величине 6–12 × 2,5–4,5 µm (обично 7–12 × 3–4,5 µm).",
+      "habitat": "Претежно сапротрофна на мртвом дрвету лишћара – палим и причвршћеним гранама, пањевима и стојећим или лежећим стаблима од почетних до касних стадијума разградње – најчешће на лески (Corylus), букви (Fagus), храсту (Quercus), јови (Alnus), брези (Betula), грабу (Carpinus), јасену (Fraxinus) и тополи (Populus), а само веома ретко на четинарима. Успева у листопадним и мешовитим шумама, нарочито буковим, храстово-грабовим и мешовитим храстовим шумама, од низија па високо у планинске пределе. Плодна тела опстају током целе године, уз активан свеж раст углавном од пролећа до касне јесени и врхунац ослобађања спора у јесен.",
+      "uses": "Нејестива; плодна тела су жилава, кожаста до плутаста и без укуса, без икакве кулинарске вредности.",
+      "confusion": "Stereum gausapatum такође крвари црвено при гребању, али расте готово искључиво на храсту, образује тања и изразитије конзоласта плодна тела са чупавије длакавом горњом површином и има нешто мање споре. Stereum sanguinolentum такође крвари црвено, али је тања, образује изразитије рубове шешира и расте готово искључиво на дрвету четинара. Stereum hirsutum и Stereum subtomentosum на лишћарима образују шире, израженије шешире и не крваре црвено при повреди; S. hirsutum има изразито чекињасту горњу површину, док S. subtomentosum има фино баршунаст шешир са ужом основом и на свежој доњој страни при додиру жути. Amylostereum areolatum и Amylostereum chailletii јављају се на четинарима и немају реакцију црвеног крварења, док Xylobolus frustulatus на храстовом дрвету образује тврде, мозаично испуцале коре које не крваре.",
+      "notes": "Плодна тела су вишегодишња и сваке године преко претходног додају нови слој хименија, често накупљајући десет до двадесет јасних слојева и у старости се лако одвајају од коре. Дијагностичка крвавоцрвена реакција крварења захтева влагу; сува плодна тела крваре тек након што се навлаже. Поред тога што изазива белу трулеж мртвог дрвета, гљива може деловати и као опортунистички паразит рана на живим листопадним стаблима, уништавајући камбијално ткиво око патрљака грана или повреда и образујући удубљене, вишегодишње рак-ране на стаблу.",
+      "sourceUrls": []
+    },
+    "sv": {
+      "label": "styvskinn",
+      "wikipedia": "https://sv.wikipedia.org/wiki/Styvskinn",
+      "description": "En flerårig, vedlevande skinnsvamp som bildar sega, resupinata till smalt hattbildande överdrag på död och ibland levande lövved. Den är vitt utbredd i Holarktis och förekommer i hela Europa – inklusive Storbritannien, Irland och de atlantiska öarna – samt i tempererade delar av Asien och Nordamerika, liksom i Australien och Nya Zeeland.",
+      "cap": "Fruktkropparna börjar som små, ungefär runda resupinata skivor på 0,5–2 cm i diameter som snart flyter samman till vidsträckta skorplika överdrag över tiotals centimeter eller till och med flera meter längs grenar och stammar. Skikten är 1–4 mm tjocka, vanligast 1–3,5 mm. På horisontella underlag sitter de tätt antryckta med endast en svagt upphöjd, vågig och ljus tillväxtkant, medan de på lodrät ved ofta bildar smala, hyllika utstående hattkanter som skjuter ut 1–2 cm. Dessa smala ovansidor är koncentriskt zonerade och smalt fårade, till en början täckta av en ljus eller vitaktig till brunaktig filt som nöts bort med åldern, varvid färgen mörknar från gråbrun till mörkbrun eller nästan svart.",
+      "hymenium": "Den sporbärande ytan är slät till ojämn, knottrig eller rynkig och spricker upp radiärt eller oregelbundet vid torka eller hög ålder. Färgen varierar från vitaktig, sämskskinnsfärgad eller blekt ockra med en rosaaktig eller rödgul anstrykning hos unga exemplar till gråaktig, rökbrun eller gråviolett i fuktigt väder och med åldern, omgiven av en tydligt ljusare, vitaktig till gräddfärgad tillväxtkant. När ytan är färsk och fuktig blöder den omedelbart en blodröd vätska vid repning eller tryck, vilket lämnar mörkröda till brunaktiga fläckar. Mikroskopiskt är hymeniet skiktat i årliga tillväxtlager och bär 2–4-sporiga basidier på 30–50 × 5–6 µm, rikligt med tjock- eller tunnväggiga ledande pseudocystider (skeletocystider) med gulbrunt innehåll som löper genom äldre lager utan att skjuta ut över den aktiva ytan, samt enstaka tunnväggiga pseudoakantohyfidier med fina spetsutskott.",
+      "stipe": "Saknas; fruktkroppen är oskaftad och växer platt mot veden eller bildar smala, oskaftade hattkanter.",
+      "flesh": "Segt, läderartat till korkartat hos unga exemplar och hårt samt nästan vedartat med åldern, ockrafärgat till blekt brunaktigt och tydligt skiktat i tvärsnitt hos fleråriga fruktkroppar. Under den övre filten på utstående hattkanter finns ett tunt, mörkt barkskikt av sammanklibbade hyfer. Färskt, fuktigt kött färgas blodrött vid snitt eller skada. Lukt och smak är otydliga.",
+      "sporePrint": "Vitt. Basidiosporerna är cylindriska till ellipsoidalt cylindriska, släta, tunnväggiga, hyalina, amyloida och mäter 6–12 × 2,5–4,5 µm (vanligen 7–12 × 3–4,5 µm).",
+      "habitat": "Främst saprotrof på död lövved – nedfallna och kvarsittande grenar, stubbar samt stående eller liggande stammar i tidiga till sena nedbrytningsstadier – vanligast på hassel (Corylus), bok (Fagus), ek (Quercus), al (Alnus), björk (Betula), avenbok (Carpinus), ask (Fraxinus) och poppel (Populus), och endast mycket sällan på barrved. Den trivs i löv- och blandskogar, särskilt bok-, ek-avenbok- och blandade ekskogar, från låglandet långt upp i bergstrakter. Fruktkropparna lever kvar året runt, med aktiv nytillväxt främst från våren till senhösten och störst sporspridning på hösten.",
+      "uses": "Oätlig; fruktkropparna är sega, läderartade till korkartade och smaklösa utan kulinariskt värde.",
+      "confusion": "Stereum gausapatum blöder också rött vid repning, men växer nästan uteslutande på ek, bildar tunnare och tydligare hattbildande fruktkroppar med en mer raggigt hårig ovansida samt har något mindre sporer. Stereum sanguinolentum blöder likaså rött, men är tunnare, bildar mer utpräglade hattkanter och växer nästan uteslutande på barrved. Stereum hirsutum och Stereum subtomentosum bildar bredare och mer framträdande hattar på lövved och blöder inte rött vid skada; S. hirsutum har en tydligt borsthårig ovansida, medan S. subtomentosum har en fint sammetsluden hatt med smalare bas och gulnar vid tryck på den färska undersidan. Amylostereum areolatum och Amylostereum chailletii förekommer på barrved och saknar röd blödningsreaktion, medan Xylobolus frustulatus bildar hårda, mosaikartat spruckna skorpor på ekved som inte blöder.",
+      "notes": "Fruktkropparna är fleråriga och lägger varje år ett nytt hymenieskikt över det föregående, ofta tio till tjugo tydliga skikt, och lossnar med åldern lätt från barken. Den kännetecknande blodröda blödningsreaktionen kräver fukt; torra fruktkroppar blöder först efter att de har fuktats. Förutom att orsaka vitröta i död ved kan svampen uppträda som en opportunistisk sårparasit på levande lövträd, där den dödar kambievävnad kring grenstumpar eller skador och ger upphov till insjunkna, fleråriga stamkräftor.",
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Styvskinn"
+      ]
+    },
+    "tr": {
+      "description": "Ölü ve zaman zaman canlı geniş yapraklı ağaç odunları üzerinde sert, yüzeye yapışık (resupinat) ile darca dışa kıvrık yamalar oluşturan çok yıllık, odun çürüten bir kabuk mantarıdır. Holarktik bölge boyunca yaygın olup Britanya, İrlanda ve Atlantik adaları dâhil tüm Avrupa'da, ılıman Asya ve Kuzey Amerika'da, ayrıca Avustralya ve Yeni Zelanda'da görülür.",
+      "cap": "Meyve gövdeleri başlangıçta 0,5–2 cm çapında küçük, kabaca dairesel ve yüzeye yapışık diskler hâlinde gelişir; kısa sürede birleşerek dallar ve gövdeler boyunca onlarca santimetreye, hatta birkaç metreye uzanan geniş kabuksu tabakalar oluşturur. Kalınlıkları 1–4 mm'dir (en yaygın olarak 1–3,5 mm). Yatay yüzeylerde yalnızca hafifçe kalkık, dalgalı ve soluk bir büyüme kenarıyla oduna sıkıca tutunmuş hâlde kalır; dikey odunlarda ise çoğunlukla 1–2 cm dışarı taşan, raf benzeri dar kıvrık şapkalar geliştirir. Bu dar üst yüzeyler eş merkezli kuşaklı ve ince olukludur; başlangıçta soluk ya da beyazımsı ile kahverengimsi arası bir keçe ile örtülüdür, yaşla birlikte bu örtü aşınarak gri-kahverengiden koyu kahverengiye veya neredeyse siyaha koyulaşır.",
+      "hymenium": "Spor taşıyan yüzey düz ile engebeli, yumrulu veya kırışık arasında değişir; kuruduğunda ya da yaşlandığında ışınsal veya düzensiz biçimde çatlar. Rengi gençken beyazımsı, devetüyü veya pembemsi ya da kırmızımsı sarı tonlu soluk aşıboyası iken, nemli havalarda ve yaşlandıkça grimsi, dumanlı kahverengi veya grimsi menekşeye döner; çevresinde belirgin biçimde daha soluk, beyazımsı ile krem arası bir büyüme kenarı bulunur. Taze ve nemliyken verimli yüzey çizildiğinde veya zedelendiğinde hemen kan kırmızısı bir sıvı sızdırır ve koyu kırmızı ile kahverengimsi arası lekeler bırakır. Mikroskobik olarak himenyum yıllık büyüme katmanlarıyla tabakalıdır; 30–50 × 5–6 µm boyutlarında 2–4 sporlu bazidiyumlar, yaşlı katmanları aktif yüzeyin ötesine taşmadan kateden sarımsı-kahverengimsi içerikli bol miktarda kalın veya ince çeperli iletken psödosistidiyumlar (iskeletosistidiyumlar) ve ince uç çıkıntılara sahip seyrek ince çeperli psödoakantohifidiyumlar taşır.",
+      "stipe": "Yoktur; meyve gövdesi sapsızdır, oduna düz biçimde yapışık büyür veya sapsız, dar dışa kıvrık kenarlar oluşturur.",
+      "flesh": "Gençken sert, derimsi ile mantarımsı arasındadır; yaşlandıkça sertleşip neredeyse odunsu bir hâl alır, aşıboyası ile soluk kahverengimsi arası renktedir ve çok yıllık örneklerde enine kesitte belirgin biçimde tabakalıdır. Kıvrık şapkaların üst keçesinin altında, birbirine yapışmış hiflerden oluşan ince ve koyu bir korteks tabakası bulunur. Taze ve nemli etli kısım kesildiğinde veya zedelendiğinde kan kırmızısına boyanır. Koku ve tat belirgin değildir.",
+      "sporePrint": "Beyazdır. Bazidiyosporlar silindirik ile elipsoit-silindirik arası, düz, ince çeperli, saydam, amiloid olup 6–12 × 2,5–4,5 µm (tipik olarak 7–12 × 3–4,5 µm) boyutlarındadır.",
+      "habitat": "Ağırlıklı olarak ölü geniş yapraklı ağaç odunlarında — çürümenin başlangıç aşamalarından ileri aşamalarına kadar düşmüş veya ağaçta asılı dallar, kütükler ve ayakta ya da devrilmiş gövdeler üzerinde — saprotrof olarak gelişir; en sık fındık (Corylus), kayın (Fagus), meşe (Quercus), kızılağaç (Alnus), huş (Betula), gürgen (Carpinus), dişbudak (Fraxinus) ve kavak (Populus) üzerinde, iğne yapraklılarda ise yalnızca çok nadiren görülür. Alçak bölgelerden dağlık yüksekliklere kadar yaprak döken ve karışık ormanlarda, özellikle kayın, meşe-gürgen ve karışık meşe ormanlarında iyi gelişir. Meyve gövdeleri yıl boyunca kalıcıdır; aktif taze büyüme başlıca ilkbahardan geç sonbahara kadar sürer ve spor salımı sonbaharda zirveye ulaşır.",
+      "uses": "Yenmez; meyve gövdeleri sert, derimsi ile mantarımsı arası ve tatsızdır, mutfak değeri yoktur.",
+      "confusion": "Stereum gausapatum da çizildiğinde kırmızı kanar, ancak neredeyse yalnızca meşe üzerinde yetişir, üst yüzeyi daha kaba tüylü, daha ince ve daha belirgin raf biçimli meyve gövdeleri oluşturur ve sporları biraz daha küçüktür. Stereum sanguinolentum da kırmızı kanar, fakat daha incedir, daha belirgin şapka kenarları oluşturur ve neredeyse yalnızca iğne yapraklı odunlarda yetişir. Stereum hirsutum ve Stereum subtomentosum geniş yapraklı ağaçlarda daha geniş ve daha çıkıntılı raflar oluşturur ve zedelendiğinde kırmızı kanamaz; S. hirsutum'un üst yüzeyi belirgin biçimde sert tüylüdür, S. subtomentosum ise daha dar tabanlı, ince kadifemsi şapkalıdır ve taze alt yüzeyi zedelendiğinde sararır. Amylostereum areolatum ve Amylostereum chailletii iğne yapraklılarda görülür ve kırmızı kanama tepkisi göstermez; Xylobolus frustulatus ise meşe odunu üzerinde kanamayan, sert ve mozaik gibi çatlak kabuklar oluşturur.",
+      "notes": "Meyve gövdeleri çok yıllıktır ve her yıl bir öncekinin üzerine yeni bir himenyum katmanı ekler; sıklıkla on ila yirmi ayrı katman biriktirir ve yaşlandığında kabuktan kolayca ayrılabilir hâle gelir. Ayırt edici kan kırmızısı kanama tepkisi için nem gerekir; kuru meyve gövdeleri yalnızca ıslatıldıktan sonra kanar. Ölü odunda beyaz çürüklüğe yol açmasının yanı sıra mantar, canlı geniş yapraklı ağaçlarda fırsatçı bir yara paraziti olarak da davranabilir; dal kütükleri veya yaralar çevresindeki kambiyum dokusunu öldürerek gövdede çökük, çok yıllık kanser yaraları oluşturur.",
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Багаторічний дереворуйнівний кірковий гриб, що утворює цупкі розпростерті або вузьковідігнуті кірки на мертвій та інколи живій деревині листяних порід. Широко поширений у Голарктиці, трапляється по всій Європі — включно з Великою Британією, Ірландією та Атлантичними островами — а також у помірній Азії, Північній Америці, Австралії та Новій Зеландії.",
+      "cap": "Плодові тіла спершу з'являються як невеликі, приблизно округлі розпростерті диски діаметром 0,5–2 cm, які незабаром зливаються у великі кіркоподібні пластини завдовжки десятки сантиметрів або навіть кілька метрів уздовж гілок і стовбурів. Їхня товщина становить 1–4 mm (найчастіше 1–3,5 mm). На горизонтальних субстратах вони залишаються щільно притиснутими, лише зі злегка піднятим, хвилястим, блідим ростовим краєм, тоді як на вертикальній деревині часто утворюють вузькі поличкоподібні відігнуті шапинки, що виступають на 1–2 cm. Ці вузькі верхні поверхні концентрично зональні та вузькоборозенчасті, спершу вкриті блідою або білуватою до коричнюватої повстю, яка з віком стирається, темнішаючи від сіро-коричневого до темно-коричневого чи майже чорного кольору.",
+      "hymenium": "Спороносна поверхня від гладенької до нерівної, горбкуватої або зморшкуватої, при висиханні чи з віком розтріскується радіально або безладно. Забарвлення варіює від білуватого, палевого або блідо-охристого з рожевуватим чи червонувато-жовтим відтінком у молодих екземплярів до сіруватого, димчасто-коричневого або сіро-фіолетового у вологу погоду та в старості, з помітно блідішим, білуватим до кремового ростовим краєм. У свіжому та вологому стані плодоносна поверхня при подряпуванні чи пошкодженні одразу виділяє криваво-червону рідину, залишаючи темно-червоні до коричнюватих плями. Під мікроскопом гіменій шаруватий, із річними шарами приросту, несе 2–4-спорові базидії розміром 30–50 × 5–6 µm, численні товстостінні або тонкостінні провідні псевдоцистиди (скелетоцистиди) з жовтувато-коричнюватим вмістом, які проходять крізь старіші шари й не виступають над активною поверхнею, а також поодинокі тонкостінні псевдоакантогіфіди з тонкими верхівковими виростами.",
+      "stipe": "Відсутня; плодове тіло сидяче, росте розпростерто по деревині або утворює вузькі відігнуті краї без ніжки.",
+      "flesh": "Цупкий, шкірястий до коркового в молодості, з віком стає твердим і майже дерев'янистим, охристий до блідо-коричнюватого та помітно шаруватий на поперечному зрізі в багаторічних екземплярів. Під верхньою повстю відігнутих шапинок лежить тонкий темний кірковий шар зі склеєних гіф. Свіжий вологий м'якуш при розрізанні чи пошкодженні забарвлюється у криваво-червоний колір. Запах і смак невиразні.",
+      "sporePrint": "Білий. Базидіоспори від циліндричних до еліпсоїдно-циліндричних, гладенькі, тонкостінні, безбарвні, амілоїдні, розміром 6–12 × 2,5–4,5 µm (зазвичай 7–12 × 3–4,5 µm).",
+      "habitat": "Переважно сапротрофний на мертвій деревині листяних порід — опалих і ще прикріплених гілках, пнях, стоячих і повалених стовбурах від початкових до пізніх стадій розкладу — найчастіше на ліщині (Corylus), буку (Fagus), дубі (Quercus), вільсі (Alnus), березі (Betula), грабі (Carpinus), ясені (Fraxinus) і тополі (Populus), і лише дуже рідко на хвойних. Росте в листяних і мішаних лісах, особливо в букових, дубово-грабових і мішаних дубових лісах, від рівнин до гірських висот. Плодові тіла зберігаються цілорічно; активний свіжий ріст триває переважно з весни до пізньої осені, а пік спороношення припадає на осінь.",
+      "uses": "Неїстівний; плодові тіла цупкі, шкірясті до коркових і безсмакові, кулінарної цінності не мають.",
+      "confusion": "Stereum gausapatum також кровоточить червоним при подряпуванні, але росте майже виключно на дубі, утворює тонші й виразніше консольні плодові тіла з більш кошлато-волосистою верхньою поверхнею та має дещо дрібніші спори. Stereum sanguinolentum теж виділяє червоний сік, однак він тонший, утворює виразніші краї шапинок і росте майже виключно на деревині хвойних. Stereum hirsutum і Stereum subtomentosum утворюють ширші й помітніші консолі на листяній деревині та не кровоточать червоним при пошкодженні; у S. hirsutum верхня поверхня виразно щетинисто-волосиста, тоді як у S. subtomentosum шапинка тонкооксамитова з вужчою основою, а свіжа нижня поверхня жовтіє при натисканні. Amylostereum areolatum і Amylostereum chailletii трапляються на хвойних і не мають реакції червоного кровоточіння, тоді як Xylobolus frustulatus утворює тверді мозаїчно розтріскані кірки на дубовій деревині, які не кровоточать.",
+      "notes": "Плодові тіла багаторічні й щороку нарощують новий гіменіальний шар поверх попереднього, часто накопичуючи від десяти до двадцяти виразних шарів і в старості легко відокремлюючись від кори. Діагностична реакція криваво-червоного виділення потребує вологи; сухі плодові тіла кровоточать лише після зволоження. Окрім спричинення білої гнилі в мертвій деревині, гриб може діяти як опортуністичний рановий паразит живих листяних дерев, убиваючи камбіальну тканину навколо обломків гілок чи пошкоджень і утворюючи втиснені багаторічні стовбурові ракові виразки.",
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種多年生、具木腐能力的革菌，在枯死及偶爾存活的闊葉樹木材上形成堅韌、平伏貼生至邊緣狹窄反捲的斑塊。廣泛分布於全北區，見於歐洲各地——包括不列顛、愛爾蘭與大西洋群島——以及亞洲與北美洲溫帶地區，亦分布於澳洲與紐西蘭。",
+      "cap": "子實體起初為直徑0.5–2 cm的小型近圓形平伏圓盤，很快相互癒合，沿著樹枝與樹幹形成延伸數十公分甚至數公尺的廣闊殼狀薄片，厚1–4 mm（最常見為1–3.5 mm）。在水平基質上緊密貼附，僅具略微翹起、波狀的淡色生長邊緣；而在垂直木材上則常形成向外突出1–2 cm的狹窄架狀反捲菌蓋。這些狹窄的上表面具同心環帶與細溝紋，初期覆有淡色或微白至褐色的絨毛，隨老化逐漸磨耗，顏色由灰褐色轉暗為深褐色或近黑色。",
+      "hymenium": "產孢表面平滑至不平整、具瘤狀突起或皺紋，乾燥或老化時呈放射狀或不規則龜裂。顏色幼時呈微白色、淡黃褐色或帶粉紅或紅黃色調的淡赭色，在潮濕天氣及老化時轉為灰色、煙褐色或灰紫色，外圍具有明顯較淡、微白至乳白色的生長邊緣。新鮮且濕潤時，可育表面一旦被刮傷或碰傷便會立即滲出血紅色液體，留下暗紅色至褐色污斑。顯微特徵上，子實層具年度生長層而呈層狀構造，著生大小為30–50 × 5–6 µm的2–4孢擔子、大量含黃褐色內含物的厚壁或薄壁導管狀擬囊狀體（骨骼囊狀體，貫穿較老菌層而不突出於活躍表面之外），以及偶見具細小頂端突起的薄壁擬刺狀菌絲（pseudoacanthohyphidia）。",
+      "stipe": "無菌柄；子實體無柄貼生，平貼木材生長或形成無柄的狹窄反捲邊緣。",
+      "flesh": "幼時堅韌、呈革質至木栓質，隨老化變硬而近木質，呈赭色至淡褐色，多年生標本的橫切面可見明顯分層。反捲菌蓋上表面絨毛下方有一層由黏結菌絲構成的薄而暗色的皮層。新鮮濕潤的菌肉在切開或碰傷時會染成血紅色。氣味與味道不明顯。",
+      "sporePrint": "白色。擔孢子呈圓柱形至橢圓狀圓柱形，平滑、薄壁、無色透明、具類澱粉反應，大小為6–12 × 2.5–4.5 µm（典型為7–12 × 3–4.5 µm）。",
+      "habitat": "主要為腐生菌，生長於枯死的闊葉樹木材——包括處於腐朽初期至晚期的落枝、樹上枯枝、樹樁以及直立或倒伏的樹幹——最常見於榛屬（Corylus）、水青岡屬（Fagus）、櫟屬（Quercus）、榿木屬（Alnus）、樺木屬（Betula）、鵝耳櫪屬（Carpinus）、梣屬（Fraxinus）與楊屬（Populus），僅極少見於針葉樹。繁盛於落葉林與混交林，特別是水青岡林、櫟－鵝耳櫪林與混合櫟林，從低地延伸至山地海拔。子實體全年存在，新鮮活躍的生長主要發生於春季至深秋，孢子釋放於秋季達到高峰。",
+      "uses": "不可食；子實體堅韌、革質至木栓質且無味，沒有食用價值。",
+      "confusion": "Stereum gausapatum刮傷時同樣會滲出紅液，但幾乎專一性生長於櫟屬木材上，形成較薄且更明顯呈架狀的子實體，上表面毛茸更粗長雜亂，且孢子略小。Stereum sanguinolentum同樣會滲出紅液，但較薄、菌蓋邊緣更明顯，且幾乎專一性生長於針葉樹木材上。Stereum hirsutum與Stereum subtomentosum在闊葉硬木上形成更寬大突出的架狀菌蓋，且碰傷時不會滲出紅液；S. hirsutum上表面具明顯硬毛，而S. subtomentosum菌蓋具細緻天鵝絨狀短毛且基部較窄，新鮮下表面碰傷時會變黃。Amylostereum areolatum與Amylostereum chailletii生於針葉樹且無滲紅反應，而Xylobolus frustulatus在櫟木上形成堅硬、呈鑲嵌狀龜裂且不會滲液的殼狀子實體。",
+      "notes": "子實體為多年生，每年都會在前一層之上增添一層新的子實層，常累積十至二十層明顯分層，且在老化時容易自樹皮剝離。具鑑定意義的血紅色滲液反應需要水分；乾燥的子實體必須沾濕後才會滲液。除在枯木中引起白色腐朽外，本菌亦可在存活的闊葉樹上作為機會性傷口寄生菌，殺死斷枝殘樁或傷口周圍的形成層組織，形成凹陷的多年生樹幹潰瘍。",
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Thelephora rugulosa",
+      "author": "(Pers.) Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Thelephora rugosa",
+      "author": "(Pers.) Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Gymnoderma rugosum",
+      "author": "(Pers.) Hoffm.",
+      "year": 1811,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Haematostereum rugosum",
+      "author": "(Pers.) Pouzar",
+      "year": 1959,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Stereum coryli",
+      "author": "Pers.",
+      "year": 1796,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora rugosa var. coryli",
+      "author": "(Pers.) Pers.",
+      "year": 1801,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora coryli",
+      "author": "(Pers.) Pers.",
+      "year": 1822,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Auricularia corylea",
+      "author": "(Pers.) Johnst.",
+      "year": 1831,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum var. coryli",
+      "author": "(Pers.) Sacc. & Traverso",
+      "year": 1911,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora laurocerasi",
+      "author": "Berk.",
+      "year": 1836,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum var. laurocerasi",
+      "author": "(Berk.) Stev.",
+      "year": 1886,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum var. liquidambaris",
+      "author": "J. Kickx f.",
+      "year": 1867,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum var. aurantiacum",
+      "author": "P. Karst.",
+      "year": 1882,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum stratosum",
+      "author": "Berk. & Broome",
+      "year": 1883,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereofomes stratosus",
+      "author": "(Berk. & Broome) Rick",
+      "year": 1930,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum stratosum",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum f. stratosum",
+      "author": "Pilát",
+      "year": 1930,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum aculeatum",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum subsp. aculeatum",
+      "author": "Pilát",
+      "year": 1930,
+      "rank": "subspecies",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum f. lutescens",
+      "author": "Killerm.",
+      "year": 1922,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum f. conchiforme",
+      "author": "Pilát",
+      "year": 1926,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereum rugosum f. nummularium",
+      "author": "Pilát",
+      "year": 1930,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Stereofomes stratosus var. brasiliensis",
+      "author": "Rick",
+      "year": 1934,
+      "rank": "variety",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 296,
+  "citation": "Neues Mag. Bot. 1: 110 (1794)"
+},
+{
+  "name": "Trichaptum abietinum",
+  "author": "(Pers. ex J.F. Gmel.) Ryvarden",
+  "family": "Incertae sedis",
+  "genus": "Trichaptum",
+  "order": "Hymenochaetales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Hymenochaetales",
+    "Incertae sedis",
+    "Trichaptum"
+  ],
+  "summary": [
+    "Hymenochaetales",
+    "Incertae sedis",
+    "Trichaptum"
+  ],
+  "edibility": "inedible",
+  "hymenium": "tubes",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "white",
+    "dark",
+    "brown",
+    "purple",
+    "green"
+  ],
+  "capFrom": 1.0,
+  "capTo": 4.0,
+  "stipeHeightFrom": null,
+  "stipeHeightTo": null,
+  "stipeThickFrom": null,
+  "stipeThickTo": null,
+  "fruitingFrom": 1,
+  "fruitingTo": 12,
+  "label": {
+    "cs": "bránovitec jedlový",
+    "da": "almindelig violporesvamp",
+    "de": "Gemeiner Violettporling",
+    "en": "purplepore bracket",
+    "et": "kuusekõbjuk",
+    "fi": "kuusenkynsikääpä",
+    "fr": "Tramète lilas",
+    "hu": "fenyő-egyrétűtapló",
+    "ja": "シハイタケ",
+    "ko": "옷솔버섯",
+    "lt": "eglinė kempelė",
+    "lv": "egļu violetpiepe",
+    "nl": "paarse dennenzwam",
+    "no": "fiolkjuke",
+    "pl": "niszczyk iglastodrzewny",
+    "ru": "трихаптум еловый",
+    "sk": "ryhovec jedľový",
+    "sl": "jelkova apnenka",
+    "sv": "violticka",
+    "zh": "冷杉附毛孔菌"
+  },
+  "names": {
+    "de": [
+      "Violetter Lederporling",
+      "Tannen-Tramete"
+    ],
+    "en": [
+      "violet-toothed polypore",
+      "violet-pored bracket"
+    ],
+    "fr": [
+      "Polypore du sapin"
+    ],
+    "nl": [
+      "paarse dennezwam"
+    ],
+    "zh": [
+      "冷杉附毛菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=324865",
+        "detail": "324865"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=324865",
+        "detail": "324865"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/trichaptum-abietinum.php"
+      },
+      {
+        "group": "text",
+        "name": "MushroomExpert",
+        "href": "https://www.mushroomexpert.com/trichaptum_abietinum.html"
+      },
+      {
+        "group": "text",
+        "name": "MykoWeb",
+        "href": "https://www.mykoweb.com/CAF/species/Trichaptum_abietinum.html"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Trichaptum_abietinum"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Trichaptum-abietinum/"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Trichaptum&espece=abietinum"
+      },
+      {
+        "group": "text",
+        "name": "Gobe.si",
+        "href": "https://www.gobe.si/Gobe/TrichaptumAbietinum"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Gemeiner_Violettporling",
+        "detail": "de"
+      },
+      {
+        "group": "text",
+        "name": "Danmarks Svampeatlas",
+        "href": "https://svampe.databasen.org/taxon/21053"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Trichaptum-abietinum/"
+      }
+    ],
+    "da": [
+      {
+        "group": "text",
+        "name": "Danmarks Svampeatlas",
+        "href": "https://svampe.databasen.org/taxon/21053"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Gemeiner_Violettporling"
+      }
+    ],
+    "es": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://es.wikipedia.org/wiki/Trichaptum_abietinum"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Kuusek%C3%B5bjuk"
+      }
+    ],
+    "fi": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Kuusenkynsik%C3%A4%C3%A4p%C3%A4"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Trichaptum&espece=abietinum"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Tram%C3%A8te_lilas"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Feny%C5%91-egyr%C3%A9t%C5%B1tapl%C3%B3"
+      }
+    ],
+    "ja": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ],
+    "ko": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ],
+    "lt": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ],
+    "lv": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Paarse_dennenzwam"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Niszczyk_iglastodrzewny"
+      }
+    ],
+    "ru": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ],
+    "sl": [
+      {
+        "group": "text",
+        "name": "Gobe.si",
+        "href": "https://www.gobe.si/Gobe/TrichaptumAbietinum"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sl.wikipedia.org/wiki/Jelkova_apnenka"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Violticka"
+      }
+    ],
+    "zh": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8690832",
+        "detail": "8690832"
+      }
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_1.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trichaptum_abietinum_(37239465244).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_2.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trichaptum_abietinum_(37662893712).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trichaptum_abietinum_(37917933572).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_4.webp",
+      "author": "Svencapoeira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kuusek%C3%B5bjuk3.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_5.webp",
+      "author": "Rudolphous",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Klein_Leeuwenhorst_-_Paarse_dennenzwam_(Trichaptum_abietinum)_v1.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_1.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichaptum_abietinum_(37239465244).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_2.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichaptum_abietinum_(37662893712).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Trichaptum_abietinum_(37917933572).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_4.webp",
+      "author": "Svencapoeira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuusek%C3%B5bjuk3.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Hymenochaetales/Incertae_sedis/Trichaptum_abietinum/Trichaptum_abietinum_5.webp",
+      "author": "Rudolphous",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Klein_Leeuwenhorst_-_Paarse_dennenzwam_(Trichaptum_abietinum)_v1.jpg"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "purplepore bracket",
+      "names": [
+        "violet-toothed polypore",
+        "violet-pored bracket"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Trichaptum_abietinum",
+      "description": "An annual, saprotrophic polypore that grows in overlapping tiers or fused, resupinate patches on dead conifer wood, causing a white rot. Widespread across the Northern Hemisphere, it is common throughout Britain, Ireland, continental Europe, and North America, and also extends into temperate Asia.",
+      "cap": "Individual caps are 1–4 cm wide (occasionally to 5 cm), projecting up to 2–3 cm from the wood and 1–4 mm thick (most commonly 1–2 mm). They grow in dense, overlapping shelves or fuse laterally, and frequently spread as resupinate or effused-reflexed sheets on the undersides of fallen trunks and branches. Semicircular to fan-shaped with a thin, wavy, or lobed sharp margin, the upper surface is dry, lumpy, and finely hairy to felty, concentrically zoned in whitish, pale to dark grey, and light brownish shades. Fresh growing margins are often tinged violet or purplish, while older caps weather smoother and are frequently stained green by algae, especially near the base.",
+      "hymenium": "The pore surface is vivid violet to bright purple when young and fresh, especially near the margin, gradually fading with age to lilac, greyish, ochraceous, or reddish-brown, and does not bruise when handled. Pores are rounded to angular at first, 2–5 per mm (typically 2–4 per mm), with short tubes 1–3 mm deep (occasionally to 5 mm), soon splitting and becoming deeply lacerated and tooth-like with age or on capless resupinate portions. Basidia are clavate, 4-spored, 13–20 × 5–6 µm, with basal clamps; hymenial cystidia are abundant, clavate to cylindrical, 20–30 × 3–10 µm, often encrusted with crystals at the apex.",
+      "stipe": "Absent; the fruit bodies are sessile, broadly attached directly to the wood or spreading flat across the substrate.",
+      "flesh": "Very thin (1–2 mm), tough, flexible, and leathery when fresh, becoming rigid and brittle on drying; whitish to pale brownish or faintly purplish, duplex (upper layer whitish, lower layer yellowish-brown), with no distinctive odour or taste. Negative with KOH. The hyphal system is dimitic, composed of thick-walled, unclamped skeletal hyphae and thin-walled, clamped generative hyphae.",
+      "sporePrint": "White to creamy white. Basidiospores are cylindrical to narrowly ellipsoid, often slightly curved (allantoid), smooth, thin-walled, hyaline, inamyloid, and measure 6–8.5 × 2–3 µm (occasionally to 9 × 4 µm).",
+      "habitat": "Saprotrophic on dead or dying conifer wood—fallen logs, stumps, and branches—especially fir, spruce, and pine, and occasionally larch or juniper; very rarely on dead broadleaf wood. It fruits year-round whenever conditions are favourable, peaking during the cooler months of autumn and mild winter. Although annual, new brackets occasionally regrow on old fruit bodies.",
+      "uses": "Inedible; the thin, tough, leathery fruit bodies have no culinary value.",
+      "confusion": "Trichaptum biforme looks nearly identical in colour and toothed pore development, but grows on hardwood rather than conifer wood and typically forms slightly larger, thinner, more fan-shaped brackets. Trichaptum fuscoviolaceum also inhabits dead conifers, especially pine, but develops distinctly toothed to gill-like spines from the start rather than regular round or angular pores near the young margin. Trichaptum laricinum, found on dead larch and tamarack in boreal regions, has a lamellate or radially slot-like undersurface. Viewed from above, Trametes versicolor can appear similar, but it grows predominantly on hardwoods, has more vibrantly multicoloured zones, and bears a white to cream pore surface without violet tones. Bjerkandera adusta has smoky-grey to blackish pores separated from the white flesh by a dark line, and Schizophyllum commune has pale, split gill-like folds rather than purple pores.",
+      "notes": "Causes a white rot of conifer sapwood and serves as a host for specialized wood-inhabiting fungi such as Antrodiella parasitica and Skeletocutis carneogrisea. Molecular and mating studies reveal considerable genetic variation across its range, suggesting that more than one cryptic species may be involved.",
+      "sourceUrls": [
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=324865",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=324865",
+        "https://www.gbif.org/species/8690832",
+        "https://www.first-nature.com/fungi/trichaptum-abietinum.php",
+        "https://www.mushroomexpert.com/trichaptum_abietinum.html",
+        "https://www.mykoweb.com/CAF/species/Trichaptum_abietinum.html",
+        "https://en.wikipedia.org/wiki/Trichaptum_abietinum",
+        "https://www.myko.cz/myko-atlas/Trichaptum-abietinum/",
+        "https://www.mycodb.fr/fiche.php?genre=Trichaptum&espece=abietinum",
+        "https://www.gobe.si/Gobe/TrichaptumAbietinum",
+        "https://de.wikipedia.org/wiki/Gemeiner_Violettporling",
+        "https://svampe.databasen.org/taxon/21053"
+      ]
+    },
+    "ar": {
+      "sourceUrls": [],
+      "description": "فطر مسامي حوليّ رمّي ينمو في صفوف متراكبة أو رقع ملتحمة منبسطة على أخشاب الصنوبريات الميتة، مسبباً عفناً أبيض. ينتشر على نطاق واسع في نصف الكرة الشمالي، وهو شائع في أنحاء بريطانيا وأيرلندا وأوروبا القارية وأمريكا الشمالية، ويمتد أيضاً إلى المناطق المعتدلة في آسيا.",
+      "cap": "يبلغ عرض القبعات الفردية ١–٤ سم (وأحياناً حتى ٥ سم)، وتبرز من الخشب بمقدار يصل إلى ٢–٣ سم، وبسمك ١–٤ مم (وغالباً ١–٢ مم). تنمو في رفوف كثيفة متراكبة أو تلتحم جانبياً، وكثيراً ما تمتد على هيئة صفائح منبسطة أو منبسطة-منعكسة على السطوح السفلية للجذوع والأغصان الساقطة. يتراوح شكلها من نصف دائري إلى مروحي ذي حافة رقيقة متموجة أو مفصصة وحادة؛ والسطح العلوي جاف، متكتل، وناعم الوبر إلى لبادي، ومخطط بنطاقات متحدة المركز بدرجات مبيضة ورمادية باهتة إلى داكنة وبنية فاتحة. كثيراً ما تشوب الحواف النامية الطازجة مسحة بنفسجية أو أرجوانية، بينما تصبح القبعات الأقدم أكثر نعومة بفعل العوامل الجوية، وغالباً ما تتلون بالأخضر بفعل الطحالب، ولا سيما قرب القاعدة.",
+      "hymenium": "يكون السطح المسامي بنفسجياً زاهياً إلى أرجوانياً لامعاً عندما يكون فتياً وطازجاً، خاصة قرب الحافة، ثم يبهت تدريجياً مع التقدم في العمر إلى ليلكي أو رمادي أو مغري أو بني محمر، ولا يتبقع عند لمسه. تكون المسام مستديرة إلى مضلعة في البداية بمعدل ٢–٥ مسام في المليمتر (وعادة ٢–٤ في المليمتر)، مع أنابيب قصيرة بعمق ١–٣ مم (وأحياناً حتى ٥ مم)، ثم سرعان ما تنشق وتصبح متمزقة بعمق وشبيهة بالأسنان مع العمر أو في الأجزاء المنبسطة العديمة القبعة. البازيديات هراوية الشكل، رباعية الأبواغ (٤ أبواغ)، بأبعاد ١٣–٢٠ × ٥–٦ ميكرومتر، ولها وصلات مشبكية قاعدية؛ أما السيستيدات الغشائية فوفيرة، هراوية إلى أسطوانية، بأبعاد ٢٠–٣٠ × ٣–١٠ ميكرومتر، وغالباً ما تكون مغلفة ببلورات عند قمتها.",
+      "stipe": "غائبة؛ فالأجسام الثمرية عديمة الساق، متصلة اتصالاً عريضاً ومباشراً بالخشب أو ممتدة بشكل مسطح عبر الركيزة.",
+      "flesh": "رقيق جداً (١–٢ مم)، قاسٍ، مرن، وجلدي عند الطراوة، ثم يصبح صلباً وهشاً عند الجفاف؛ لونه مبيض إلى بني باهت أو أرجواني خفيف، مزدوج الطبقة (الطبقة العليا مبيضة، والطبقة السفلى بنية مصفرة)، دون رائحة أو طعم مميزين. يعطي تفاعلاً سلبياً مع هيدروكسيد البوتاسيوم (KOH). النظام الخيطي ثنائي الخيوط، ويتألف من خيوط هيكلية سميكة الجدران عديمة الوصلات المشبكية وخيوط مولدة رقيقة الجدران ذات وصلات مشبكية.",
+      "sporePrint": "أبيض إلى أبيض كريمي. الأبواغ البازيدية أسطوانية إلى إهليلجية ضيقة، وغالباً ما تكون منحنية قليلاً (شبيهة بالنقانق)، ملساء، رقيقة الجدران، شفافة، غير أميلويدية، وتبلغ أبعادها ٦–٨٫٥ × ٢–٣ ميكرومتر (وأحياناً حتى ٩ × ٤ ميكرومتر).",
+      "habitat": "رمّي على أخشاب الصنوبريات الميتة أو المحتضرة — الجذوع الساقطة والأرومات والأغصان — ولا سيما الشوح والتنوب والصنوبر، وأحياناً الأرزية أو العرعر؛ ونادراً جداً على أخشاب الأشجار عريضة الأوراق الميتة. يثمر على مدار العام متى ما كانت الظروف مواتية، ويبلغ ذروته خلال الأشهر الباردة من الخريف والشتاء المعتدل. ورغم أنه فطر حوليّ، فقد تنمو أحياناً رفوف جديدة فوق الأجسام الثمرية القديمة.",
+      "uses": "غير صالح للأكل؛ فالأجسام الثمرية الرقيقة القاسية والجلدية ليست لها أي قيمة طهوية.",
+      "confusion": "يشبهه Trichaptum biforme شبهاً يكاد يكون متطابقاً في اللون وتكون المسام المسننة، لكنه ينمو على أخشاب الأشجار الصلدة بدلاً من الصنوبريات، ويكوّن عادة رفوفاً أكبر قليلاً وأرق وأكثر مروحية الشكل. كما يعيش Trichaptum fuscoviolaceum على الصنوبريات الميتة، خاصة الصنوبر، غير أنه يكوّن أشواكاً مسننة واضحة أو صفائحية منذ البداية بدلاً من مسام منتظمة مستديرة أو مضلعة قرب الحافة الفتية. أما Trichaptum laricinum، الموجود على الأرزية الميتة وأرزية المستنقعات في المناطق الشمالية، فله سطح سفلي صفائحي أو ذو شقوق شعاعية. وعند النظر من الأعلى، قد يبدو Trametes versicolor مشابهاً، لكنه ينمو غالباً على الأشجار الصلدة، وله نطاقات لونية أكثر حيوية وتعدداً، ويحمل سطحاً مسامياً أبيض إلى كريمي خالياً من الدرجات البنفسجية. بينما يمتلك Bjerkandera adusta مساماً رمادية دخانية إلى مسودة يفصلها عن اللحم الأبيض خط داكن، ولدى Schizophyllum commune طيات شاحبة مشقوقة شبيهة بالصفائح بدلاً من المسام الأرجوانية.",
+      "notes": "يسبب عفناً أبيض في خشب العصارة للصنوبريات، ويعمل مضيفاً لفطريات متخصصة قاطنة للخشب مثل Antrodiella parasitica وSkeletocutis carneogrisea. وتكشف الدراسات الجزيئية ودراسات التزاوج عن تباين وراثي كبير عبر نطاق انتشاره، مما يشير إلى احتمال وجود أكثر من نوع خفي ضمن هذا المفهوم."
+    },
+    "bg": {
+      "description": "Едногодишна сапротрофна трътовидна гъба, която расте на припокриващи се редове или слети разстлани петна върху мъртва иглолистна дървесина, причинявайки бяло гниене. Широко разпространена в Северното полукълбо, обичайна в цяла Великобритания, Ирландия, континентална Европа и Северна Америка, като достига и умерените ширини на Азия.",
+      "cap": "Отделните гугли са широки 1–4 cm (понякога до 5 cm) и се издават от дървесината до 2–3 cm. Дебелината им е 1–4 mm (най-често 1–2 mm). Те растат на гъсти, припокриващи се лавици или се срастват странично и често се разпростират като разстлани или разстлано-отгънати кори по долната страна на паднали стволове и клони. Полукръгли до ветрилообразни, с тънък, вълнообразен или наделен на дялове остър ръб; горната повърхност е суха, неравна и фино влакнеста до плъстена, концентрично зонирана в белезникави, бледо- до тъмносиви и светлокафяви нюанси. Свежо растящите ръбове често са с виолетов или пурпурен оттенък, докато по-старите гугли изветряват до по-гладки и често позеленяват от водорасли, особено близо до основата.",
+      "hymenium": "Порестата повърхност е ярко виолетова до наситено пурпурна, когато е млада и свежа, особено близо до ръба, като с възрастта постепенно избледнява до люлякова, сивкава, охрена или червеникаво-кафява и не променя цвета си при допир. Порите отначало са закръглени до ъгловати, 2–5 на mm (обикновено 2–4 на mm), с къси тръбички, дълбоки 1–3 mm (понякога до 5 mm), които скоро се разцепват и с възрастта или върху разстланите участъци без гугла стават дълбоко разкъсани и зъбовидни. Базидиите са бухалковидни, четириспорови, 13–20 × 5–6 µm, с базални катарами; химениалните цистидии са многобройни, бухалковидни до цилиндрични, 20–30 × 3–10 µm, често инкрустирани с кристали на върха.",
+      "stipe": "Липсва; плодните тела са приседнали, широко прикрепени направо към дървесината или разстлани плоско по субстрата.",
+      "flesh": "Много тънко (1–2 mm), жилаво, гъвкаво и кожесто в свежо състояние, при изсъхване става твърдо и чупливо; белезникаво до бледокафеникаво или слабо пурпурно, двуслойно (горният слой е белезникав, долният жълтеникаво-кафяв), без отличителна миризма или вкус. Реакцията с KOH е отрицателна. Хифната система е димитична, съставена от дебелостенни скелетни хифи без катарами и тънкостенни генеративни хифи с катарами.",
+      "sporePrint": "Бял до кремавобял. Базидиоспорите са цилиндрични до тясно елипсовидни, често леко извити (алантоидни), гладки, тънкостенни, хиалинни, неамилоидни и с размери 6–8,5 × 2–3 µm (понякога до 9 × 4 µm).",
+      "habitat": "Сапротроф върху мъртва или умираща иглолистна дървесина — паднали трупи, пънове и клони — особено ела, смърч и бор, а понякога лиственица или хвойна; много рядко върху мъртва широколистна дървесина. Плододава целогодишно при благоприятни условия, с пик през по-хладните есенни месеци и меката зима. Въпреки че е едногодишен вид, понякога върху старите плодни тела израстват нови гугли.",
+      "uses": "Неядлива; тънките, жилави и кожести плодни тела нямат кулинарна стойност.",
+      "confusion": "Trichaptum biforme изглежда почти идентично по цвят и развитие на зъбовидни пори, но расте върху широколистна, а не върху иглолистна дървесина и обикновено образува малко по-едри, по-тънки и по-ветрилообразни гугли. Trichaptum fuscoviolaceum също обитава мъртви иглолистни дървета, особено бор, но още отначало развива ясно зъбовидни до ламеловидни шипчета, вместо правилни кръгли или ъгловати пори близо до младия ръб. Trichaptum laricinum, срещащ се върху мъртва лиственица и американска лиственица в бореалните райони, има ламеларна или радиално цепнатиновидна долна повърхност. Погледната отгоре, Trametes versicolor може да изглежда сходно, но тя расте предимно върху широколистни дървета, има по-ярко многоцветни зони и носи бяла до кремава пореста повърхност без виолетови тонове. Bjerkandera adusta има опушеносиви до черникави пори, отделени от бялото месо с тъмна линия, а Schizophyllum commune има бледи, разцепени ламелоподобни гънки вместо пурпурни пори.",
+      "notes": "Причинява бяло гниене на беловината на иглолистните дървета и служи като гостоприемник за специализирани дървообитаващи гъби като Antrodiella parasitica и Skeletocutis carneogrisea. Молекулярните и кръстосаните изследвания разкриват значително генетично разнообразие в целия ареал, което предполага, че може да участва повече от един криптичен вид.",
+      "sourceUrls": []
+    },
+    "cs": {
+      "label": "bránovitec jedlový",
+      "description": "Jednoletý saprotrofní choroš rostoucí ve střechovitě uspořádaných vrstvách nebo jako srostlé rozlité povlaky na odumřelém dřevě jehličnanů, kde způsobuje bílou hnilobu. Je široce rozšířený po celé severní polokouli, hojný v Británii, Irsku, kontinentální Evropě i Severní Americe a zasahuje také do mírného pásu Asie.",
+      "cap": "Jednotlivé klobouky jsou 1–4 cm široké (ojediněle až 5 cm), odstávají od dřeva 2–3 cm a jsou 1–4 mm tlusté (nejčastěji 1–2 mm). Rostou v hustých, střechovitě se překrývajících policích nebo bočně srůstají a na spodní straně padlých kmenů a větví se často rozprostírají jako rozlité či polorozlité povlaky. Mají polokruhovitý až vějířovitý tvar s tenkým, zvlněným nebo laločnatým ostrým okrajem; svrchní povrch je suchý, hrbolatý a jemně chlupatý až plstnatý, soustředně pásovaný v bělavých, světle až tmavě šedých a světle hnědavých odstínech. Čerstvé rostoucí okraje mívají fialový či purpurový nádech, zatímco starší klobouky zvětráváním ohlazují a zejména u báze bývají často zbarveny nazeleno řasami.",
+      "hymenium": "Ústí rourek jsou za mlada a za čerstva živě fialová až jasně purpurová, zejména u okraje, stářím postupně blednou do lila, šedavých, okrových nebo červenohnědých tónů a po otlačení nemění barvu. Póry jsou zpočátku okrouhlé až hranaté, v počtu 2–5 na mm (obvykle 2–4 na mm), s krátkými rourkami hlubokými 1–3 mm (ojediněle až 5 mm), které se záhy trhají a stářím nebo na bezkloboukových rozlitých částech se stávají hluboce roztřepenými a zoubkatými. Bazidie jsou kyjovité, čtyřvýtrusé, 13–20 × 5–6 µm, s bazálními přezkami; hymeniální cystidy jsou hojné, kyjovité až válcovité, 20–30 × 3–10 µm, na vrcholu často inkrustované krystalky.",
+      "stipe": "Chybí; plodnice jsou přisedlé, široce přirostlé přímo ke dřevu nebo plošně rozlité po substrátu.",
+      "flesh": "Velmi tenká (1–2 mm), za čerstva tuhá, ohebná a kožovitá, po vysušení pevná a křehká; bělavá až světle nahnědlá nebo slabě nafialovělá, dvouvrstevná (horní vrstva bělavá, spodní žlutohnědá), bez výrazné vůně a chuti. S KOH reaguje negativně. Hyfový systém je dimitický, složený ze silnostěnných skeletových hyf bez přezek a tenkostěnných generativních hyf s přezkami.",
+      "sporePrint": "Bílý až krémově bílý. Bazidiospory jsou válcovité až úzce elipsoidní, často mírně zakřivené (alantoidní), hladké, tenkostěnné, hyalinní, neamyloidní a měří 6–8,5 × 2–3 µm (ojediněle až 9 × 4 µm).",
+      "habitat": "Saprotrofní na odumřelém nebo odumírajícím dřevě jehličnanů – na padlých kmenech, pařezech a větvích – zejména na jedli, smrku a borovici, občas na modřínu nebo jalovci; velmi vzácně na odumřelém dřevě listnáčů. Plodí celoročně, kdykoli jsou příznivé podmínky, s vrcholem v chladnějších měsících podzimu a mírné zimy. Ačkoli je jednoletý, na starých plodnicích občas vyrůstají nové klobouky.",
+      "uses": "Nejedlá; tenké, tuhé a kožovité plodnice nemají žádnou kulinářskou hodnotu.",
+      "confusion": "Trichaptum biforme vypadá zbarvením i vývojem zoubkatých pórů téměř stejně, ale roste na dřevě listnáčů místo jehličnanů a obvykle vytváří o něco větší, tenčí a výrazněji vějířovité klobouky. Trichaptum fuscoviolaceum rovněž obývá odumřelé jehličnany, zejména borovici, avšak od počátku vytváří zřetelně zoubkaté až lupenovité ostny namísto pravidelných okrouhlých či hranatých pórů u mladého okraje. Trichaptum laricinum, rostoucí na odumřelém modřínu včetně modřínu amerického v boreálních oblastech, má lupenovitou nebo radiálně štěrbinovitou spodní stranu. Při pohledu shora se může podobat Trametes versicolor, který však roste převážně na listnáčích, má výrazněji pestrobarevné zóny a bílý až krémový povrch pórů bez fialových odstínů. Bjerkandera adusta má kouřově šedé až černavé póry oddělené od bílé dužniny tmavou linií a Schizophyllum commune má světlé, podélně rozštěpené lupenovité lišty namísto fialových pórů.",
+      "notes": "Způsobuje bílou hnilobu bělového dřeva jehličnanů a slouží jako hostitel specializovaných dřevokazných hub, jako jsou Antrodiella parasitica a Skeletocutis carneogrisea. Molekulární studie a testy křížení odhalují v rámci areálu značnou genetickou proměnlivost, což naznačuje, že může jít o více než jeden kryptický druh.",
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Trichaptum-abietinum/"
+      ]
+    },
+    "da": {
+      "label": "almindelig violporesvamp",
+      "description": "En enårig, saprotrof poresvamp, der vokser i taglagte rækker eller sammenflydende, resupinate belægninger på dødt nåletræ og forårsager hvidmuld. Den er vidt udbredt på den nordlige halvkugle, er almindelig i Storbritannien, Irland, det kontinentale Europa og Nordamerika og strækker sig desuden ind i tempereret Asien.",
+      "cap": "Enkelthattene er 1–4 cm (lejlighedsvis op til 5 cm) brede og rager op til 2–3 cm ud fra veddet. De er 1–4 mm tykke (hyppigst 1–2 mm). De vokser i tætte, overlappende konsoller eller flyder sammen sideværts og breder sig ofte som resupinate eller effust-reflekse belægninger på undersiden af væltede stammer og grene. Hattene er halvkreds- til vifteformede med en tynd, bølget eller lappet, skarp rand; oversiden er tør, ujævn til knudret og fint håret til filtet samt koncentrisk zoneret i hvidlige, bleg- til mørkegrå og lysebrune nuancer. Friske vækstrande har ofte et violet eller purpur skær, mens ældre hatte forvitrer glattere og hyppigt farves grønne af alger, især nær basis.",
+      "hymenium": "Porelaget er livligt violet til klart purpur hos unge og friske eksemplarer, især nær randen, og falmer gradvist med alderen til lilla, grålig, okker eller rødbrun uden at misfarves ved berøring. Porerne er først rundagtige til kantede, 2–5 pr. mm (typisk 2–4 pr. mm), med korte rør på 1–3 mm (lejlighedsvis op til 5 mm) i dybden, og flækker hurtigt op, så de med alderen eller på hatløse resupinate partier bliver dybt lasede og tandformede. Basidierne er kølleformede, 4-sporede, 13–20 × 5–6 µm, med basale øskner; hymenialcystiderne er talrige, kølleformede til cylindriske, 20–30 × 3–10 µm, ofte med krystalinkrustation i spidsen.",
+      "stipe": "Mangler; frugtlegemerne er ustilkede, bredt fæstet direkte til veddet eller udbredt fladt hen over substratet.",
+      "flesh": "Meget tyndt (1–2 mm), sejt, bøjeligt og læderagtigt i frisk tilstand og bliver stift og skørt ved tørring; hvidligt til blegt brunligt eller svagt purpur, tolags (øvre lag hvidligt, nedre lag gulbrunt), uden særlig lugt eller smag. Negativ med KOH. Hyfesystemet er dimitisk og består af tykvæggede skelethyfer uden øskner og tyndvæggede generative hyfer med øskner.",
+      "sporePrint": "Hvidt til flødehvidt. Basidiosporerne er cylindriske til smalt ellipsoidiske, ofte svagt krumme (allantoide), glatte, tyndvæggede, hyaline, inamyloide og måler 6–8,5 × 2–3 µm (lejlighedsvis op til 9 × 4 µm).",
+      "habitat": "Saprotrof på dødt eller døende nåletræ – væltede stammer, stubbe og grene – især ædelgran, gran og fyr samt lejlighedsvis lærk eller ene; meget sjældent på dødt løvtræ. Den danner frugtlegemer året rundt under gunstige forhold med højdepunkt i de køligere måneder om efteråret og i milde vintre. Selvom den er enårig, vokser der af og til nye konsoller frem på gamle frugtlegemer.",
+      "uses": "Uspiselig; de tynde, seje, læderagtige frugtlegemer har ingen kulinarisk værdi.",
+      "confusion": "Trichaptum biforme ligner næsten til forveksling i farve og dannelse af tandede porer, men vokser på løvtræ frem for nåletræ og danner typisk lidt større, tyndere og mere vifteformede hatte. Trichaptum fuscoviolaceum lever ligeledes på dødt nåletræ, især fyr, men udvikler tydeligt tand- til lamelagtige pigge helt fra begyndelsen i stedet for regelmæssige runde eller kantede porer nær den unge rand. Trichaptum laricinum, som findes på død lærk i boreale egne, har en lamelformet eller radiært spaltet underside. Set ovenfra kan Trametes versicolor ligne, men den vokser overvejende på løvtræ, har kraftigere mangefarvede zoner og bærer et hvidt til cremefarvet porelag uden violette toner. Bjerkandera adusta har røggrå til sortagtige porer adskilt fra det hvide kød af en mørk linje, og Schizophyllum commune har blege, spaltede lamelagtige folder frem for purpur porer.",
+      "notes": "Forårsager hvidmuld i nåletræers splintved og fungerer som vært for specialiserede vedboende svampe som Antrodiella parasitica og Skeletocutis carneogrisea. Molekylære studier og krydsningsforsøg viser betydelig genetisk variation gennem udbredelsesområdet, hvilket tyder på, at der kan være tale om mere end én kryptisk art.",
+      "sourceUrls": [
+        "https://svampe.databasen.org/taxon/21053",
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "de": {
+      "label": "Gemeiner Violettporling",
+      "names": [
+        "Violetter Lederporling",
+        "Tannen-Tramete"
+      ],
+      "description": "Ein einjähriger, saprotropher Porling, der in dachziegelartig überlappenden Reihen oder zusammenfließenden, resupinaten Überzügen auf totem Nadelholz wächst und eine Weißfäule verursacht. Er ist auf der gesamten Nordhalbkugel weit verbreitet, kommt in Großbritannien, Irland, Kontinentaleuropa und Nordamerika häufig vor und reicht bis in das gemäßigte Asien.",
+      "cap": "Die einzelnen Hüte sind 1–4 cm (gelegentlich bis 5 cm) breit und stehen bis zu 2–3 cm vom Holz ab. Sie erreichen eine Dicke von 1–4 mm (meist 1–2 mm). Die Fruchtkörper wachsen in dichten, überlappenden Konsolen oder fließen seitlich zusammen und breiten sich an der Unterseite liegender Stämme und Äste häufig als resupinate oder effus-reflexe Beläge aus. Sie sind halbkreis- bis fächerförmig mit dünnem, welligem oder gelapptem, scharfem Rand; die Oberseite ist trocken, uneben bis höckerig und fein haarig bis filzig sowie konzentrisch in weißlichen, hell- bis dunkelgrauen und hellbräunlichen Tönen gezont. Frische Zuwachsränder sind oft violett oder purpurn überhaucht, während ältere Hüte glatter abwittern und besonders nahe der Basis häufig durch Algen grün verfärbt sind.",
+      "hymenium": "Die Porenschicht ist jung und frisch leuchtend violett bis kräftig purpurn, besonders nahe dem Rand, verblasst mit dem Alter allmählich zu lila, gräulich, ockerfarben oder rotbraun und verfärbt sich bei Berührung nicht. Die Poren sind anfangs rundlich bis eckig mit 2–5 Poren pro mm (typischerweise 2–4 pro mm) und kurzen, 1–3 mm (gelegentlich bis 5 mm) langen Röhren; sie reißen jedoch bald auf und werden im Alter oder an hutlosen, resupinaten Partien tief zerschlitzt bis zahnartig. Die Basidien sind keulenförmig, 4-sporig, 13–20 × 5–6 µm groß und besitzen Basalschnallen; die Hymenialzystiden sind zahlreich, keulenförmig bis zylindrisch, 20–30 × 3–10 µm groß und an der Spitze oft kristallin inkrustiert.",
+      "stipe": "Fehlt; die Fruchtkörper sind sitzend, breit direkt am Holz angewachsen oder flach auf dem Substrat ausgebreitet.",
+      "flesh": "Sehr dünn (1–2 mm), frisch zäh, biegsam und lederartig, beim Trocknen starr und brüchig werdend; weißlich bis blassbräunlich oder schwach purpurn, zweischichtig (obere Schicht weißlich, untere Schicht gelblich-braun), ohne auffälligen Geruch oder Geschmack. Mit KOH negativ. Das Hyphensystem ist dimitisch und besteht aus dickwandigen, schnallenlosen Skeletthyphen sowie dünnwandigen, schnallentragenden generativen Hyphen.",
+      "sporePrint": "Weiß bis cremeweiß. Die Basidiosporen sind zylindrisch bis schmal ellipsoid, oft leicht gebogen (allantoid), glatt, dünnwandig, hyalin, inamyloid und messen 6–8,5 × 2–3 µm (gelegentlich bis 9 × 4 µm).",
+      "habitat": "Saprotroph auf totem oder absterbendem Nadelholz – an liegenden Stämmen, Stümpfen und Ästen – besonders an Tanne, Fichte und Kiefer, gelegentlich an Lärche oder Wacholder, sehr selten an totem Laubholz. Er fruktifiziert bei günstigen Bedingungen das ganze Jahr über, mit einem Schwerpunkt in den kühleren Herbstmonaten und milden Wintern. Obwohl er einjährig ist, wachsen gelegentlich neue Hüte auf alten Fruchtkörpern nach.",
+      "uses": "Ungenießbar; die dünnen, zähen, lederartigen Fruchtkörper besitzen keinen Speisewert.",
+      "confusion": "Trichaptum biforme sieht in Farbe und Ausbildung zahnartiger Poren nahezu identisch aus, wächst jedoch an Laub- statt an Nadelholz und bildet typischerweise etwas größere, dünnere und stärker fächerförmige Hüte. Trichaptum fuscoviolaceum besiedelt ebenfalls totes Nadelholz, vor allem Kiefer, entwickelt jedoch von Anfang an deutlich zahn- bis lamellenartige Auswüchse statt regelmäßiger runder oder eckiger Poren nahe dem jungen Rand. Trichaptum laricinum, der in borealen Regionen auf toter Lärche vorkommt, besitzt eine lamellige oder radial schlitzförmige Unterseite. Von oben betrachtet kann Trametes versicolor ähnlich wirken, wächst jedoch überwiegend auf Laubholz, zeigt kräftiger vielfarbige Zonen und hat eine weiße bis cremefarbene Porenschicht ohne Violetttöne. Bjerkandera adusta besitzt rauchgraue bis schwärzliche Poren, die durch eine dunkle Linie vom weißen Fleisch getrennt sind, und Schizophyllum commune hat blasse, gespaltene lamellenartige Falten statt purpurner Poren.",
+      "notes": "Erzeugt eine Weißfäule im Splintholz von Nadelbäumen und dient spezialisierten holzbewohnenden Pilzen wie Antrodiella parasitica und Skeletocutis carneogrisea als Wirt. Molekulare Untersuchungen und Kreuzungsversuche zeigen eine beträchtliche genetische Variation innerhalb des Verbreitungsgebiets, was darauf hindeutet, dass mehr als eine kryptische Art beteiligt sein könnte.",
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Gemeiner_Violettporling"
+      ]
+    },
+    "es": {
+      "description": "Políporo anual y saprótrofo que crece en sombreros imbricados o en costras resupinadas fusionadas sobre madera muerta de coníferas, provocando una pudrición blanca. Ampliamente distribuido por el hemisferio norte, es común en Gran Bretaña, Irlanda, Europa continental y Norteamérica, y también se extiende por la Asia templada.",
+      "cap": "Los sombreros individuales miden 1–4 cm de anchura (ocasionalmente hasta 5 cm) y sobresalen hasta 2–3 cm de la madera. Tienen 1–4 mm de grosor (lo más habitual 1–2 mm). Crecen en repisas densas e imbricadas o se fusionan lateralmente, y con frecuencia se extienden como láminas resupinadas o efuso-reflejas por la cara inferior de troncos y ramas caídos. De semicirculares a flabeliformes, con un margen delgado, ondulado o lobulado y agudo, presentan una superficie superior seca, abollada y finamente pelosa a fieltrada, zonada concéntricamente en tonos blanquecinos, gris pálido a oscuro y pardo claro. Los márgenes en crecimiento fresco suelen estar teñidos de violeta o purpúreo, mientras que los sombreros viejos se alisan con la intemperie y a menudo quedan teñidos de verde por algas, sobre todo cerca de la base.",
+      "hymenium": "La superficie porosa es de color violeta vivo a púrpura brillante cuando es joven y fresca, especialmente cerca del margen, palideciendo gradualmente con la edad a lila, grisáceo, ocráceo o pardo rojizo, y no se mancha al manipularla. Los poros son al principio redondeados a angulosos, de 2–5 por mm (típicamente 2–4 por mm), con tubos cortos de 1–3 mm de profundidad (ocasionalmente hasta 5 mm), que pronto se hienden y se vuelven profundamente lacerados y dentiformes con la edad o en las porciones resupinadas sin sombrero. Los basidios son claviformes, tetraspóricos, de 13–20 × 5–6 µm, con fíbulas basales; los cistidios himeniales son abundantes, claviformes a cilíndricos, de 20–30 × 3–10 µm, a menudo incrustados de cristales en el ápice.",
+      "stipe": "Ausente; los cuerpos fructíferos son sésiles, adheridos ampliamente de forma directa a la madera o extendidos planos sobre el sustrato.",
+      "flesh": "Muy delgada (1–2 mm), tenaz, flexible y coriácea en fresco, volviéndose rígida y quebradiza al secarse; de blanquecina a pardo pálido o débilmente purpúrea, dúplex (capa superior blanquecina, capa inferior pardo amarillenta), sin olor ni sabor distintivos. Negativa con KOH. El sistema hifal es dimítico, compuesto por hifas esqueléticas de pared gruesa y sin fíbulas e hifas generativas de pared delgada y con fíbulas.",
+      "sporePrint": "Blanca a blanco cremosa. Las basidiosporas son cilíndricas a estrechamente elipsoides, a menudo ligeramente curvadas (alantoides), lisas, de pared delgada, hialinas, inamiloides, y miden 6–8,5 × 2–3 µm (ocasionalmente hasta 9 × 4 µm).",
+      "habitat": "Saprótrofo sobre madera muerta o moribunda de coníferas —troncos caídos, tocones y ramas—, especialmente abeto, pícea y pino, y ocasionalmente alerce o enebro; muy rara vez sobre madera muerta de frondosas. Fructifica durante todo el año siempre que las condiciones son favorables, con un máximo en los meses más fríos del otoño y en inviernos suaves. Aunque es anual, ocasionalmente rebrotan nuevos sombreros sobre cuerpos fructíferos viejos.",
+      "uses": "No comestible; los cuerpos fructíferos delgados, tenaces y coriáceos carecen de valor culinario.",
+      "confusion": "Trichaptum biforme presenta una coloración y un desarrollo dentado de los poros casi idénticos, pero crece sobre madera de frondosas en lugar de coníferas y suele formar sombreros ligeramente más grandes, más delgados y más en forma de abanico. Trichaptum fuscoviolaceum también habita coníferas muertas, especialmente pino, pero desarrolla desde el principio espinas claramente dentadas a laminares en lugar de poros regulares redondeados o angulosos cerca del margen joven. Trichaptum laricinum, propio de alerces y alerces americanos muertos en regiones boreales, tiene una cara inferior lamelada o con hendiduras radiales. Visto desde arriba, Trametes versicolor puede parecer similar, pero crece predominantemente sobre frondosas, muestra zonas multicolores más llamativas y presenta una superficie porosa de blanca a crema sin tonos violetas. Bjerkandera adusta tiene poros gris humo a negruzcos separados de la carne blanca por una línea oscura, y Schizophyllum commune posee pliegues laminares pálidos y hendidos en lugar de poros púrpura.",
+      "notes": "Causa una pudrición blanca de la albura de las coníferas y sirve de hospedador a hongos lignícolas especializados como Antrodiella parasitica y Skeletocutis carneogrisea. Los estudios moleculares y de compatibilidad revelan una considerable variación genética en toda su área de distribución, lo que sugiere que puede haber más de una especie críptica implicada.",
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Trichaptum_abietinum"
+      ]
+    },
+    "et": {
+      "label": "kuusekõbjuk",
+      "description": "Üheaastane saprotroofne torikseen, mis kasvab katusekivijalt ülestikku asetsevate ridadena või kokkukasvanud liibuvate laikudena surnud okaspuupuidul, tekitades valgemädanikku. Laialt levinud põhjapoolkeral, tavaline kogu Suurbritannias, Iirimaal, Mandri-Euroopas ja Põhja-Ameerikas ning ulatub ka parasvöötme Aasiasse.",
+      "cap": "Üksikud kübarad on 1–4 cm laiad (harva kuni 5 cm) ja ulatuvad puidust kuni 2–3 cm välja. Paksus on 1–4 mm (enamasti 1–2 mm). Need kasvavad tihedate üksteist katvate riiulitena või kasvavad külgsuunas kokku ning levivad sageli liibuvate või poolliibuvate koorikutena lamavate tüvede ja okste alakülgedel. Poolringjad kuni lehvikjad õhukese, lainja või hõlmise terava servaga kübarad on pealt kuivad, kühmulised ja peenkarvased kuni viltjad, kontsentriliselt vöödilised valkjas, hele- kuni tumehallis ja helepruunikas toonis. Värskelt kasvavad servad on sageli violetse või purpurse varjundiga, samas kui vanemad kübarad kuluvad siledamaks ja värvuvad vetikatest sageli roheliseks, eriti aluse lähedal.",
+      "hymenium": "Torukeste pind on noorelt ja värskelt ereviolett kuni säravpurpurne, eriti serva lähedal, tuhmudes vanusega järk-järgult lillakaks, hallikaks, ookerjaks või punakaspruuniks ega muuda puudutamisel värvi. Poorid on algul ümarad kuni nurgelised, 2–5 mm kohta (tüüpiliselt 2–4 mm kohta), lühikeste 1–3 mm sügavuste torukestega (harva kuni 5 mm), mis lõhenevad peagi ning muutuvad vanusega või kübarata liibuvatel osadel sügavalt narmastunuks ja hambakujuliseks. Basiidid on nuijad, nelja eosiga, 13–20 × 5–6 µm, alusel pandlaga; hümeeniumi tsüstiidid on rohkearvulised, nuijad kuni silinderjad, 20–30 × 3–10 µm, tipus sageli kristallidega kaetud.",
+      "stipe": "Puudub; viljakehad on jalata, kinnitudes laialt otse puidule või levides lamedalt mööda substraati.",
+      "flesh": "Väga õhuke (1–2 mm), värskelt sitke, painduv ja nahkjas, kuivades muutub jäigaks ja hapraks; valkjas kuni helepruunikas või nõrgalt lillakas, kahekihiline (ülemine kiht valkjas, alumine kollakaspruun), ilma iseloomuliku lõhna või maitseta. Reaktsioon KOH-ga negatiivne. Hüüfisüsteem on dimiitiline, koosnedes paksuseinalistest pandlata skeletthüüfidest ja õhukeseinalistest pandlaga generatiivhüüfidest.",
+      "sporePrint": "Valge kuni kreemjasvalge. Basidiospoorid on silinderjad kuni kitsasellipsoidsed, sageli kergelt kõverdunud (allantoidsed), siledad, õhukeseinalised, hüaliinsed, mitte-amüloidsed ja mõõtmetega 6–8,5 × 2–3 µm (harva kuni 9 × 4 µm).",
+      "habitat": "Saprotroofne surnud või sureval okaspuupuidul — lamavatel tüvedel, kändudel ja okstel — eriti nulul, kuusel ja männil, harvemini lehisel või kadakal; väga harva surnud lehtpuupuidul. Viljub soodsates tingimustes aasta läbi, saavutades haripunkti jahedamatel sügiskuudel ja pehmel talvel. Kuigi liik on üheaastane, kasvavad vanadele viljakehadele mõnikord uued kübarad.",
+      "uses": "Mittesöödav; õhukestel, sitketel ja nahkjatel viljakehadel puudub kulinaarne väärtus.",
+      "confusion": "Trichaptum biforme on värvuse ja hambaliste pooride arengu poolest peaaegu identne, kuid kasvab okaspuupuidu asemel lehtpuul ning moodustab tavaliselt veidi suuremaid, õhemaid ja lehvikjamaid kübaraid. Trichaptum fuscoviolaceum asustab samuti surnud okaspuid, eriti mände, kuid arendab juba algusest peale selgelt hambalisi kuni eoslehekujulisi narmaid, mitte korrapäraseid ümaraid või nurgelisi poore noore serva lähedal. Boreaalsetel aladel surnud lehisel ja ameerika lehisel kasvaval liigil Trichaptum laricinum on lamellaarne või radiaalselt pilujas alakülg. Pealtvaates võib sarnaneda Trametes versicolor, kuid see kasvab valdavalt lehtpuudel, on erksamalt mitmevärviliste vöönditega ning selle pooride pind on valge kuni kreemjas ilma violetsete toonideta. Liigil Bjerkandera adusta on suitsuhallid kuni mustjad poorid, mida eraldab valgest seenelihast tume joon, ning Schizophyllum commune kannab lillade pooride asemel kahvatuid lõhestunud eoslehetaolisi volte.",
+      "notes": "Tekitab okaspuude maltspuidus valgemädanikku ja on peremeesorganismiks sellistele spetsialiseerunud puiduseentele nagu Antrodiella parasitica ja Skeletocutis carneogrisea. Molekulaarsed ja ristamisuuringud näitavad kogu levila ulatuses märkimisväärset geneetilist varieeruvust, mis viitab võimalusele, et tegu võib olla enam kui ühe krüptilise liigiga.",
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Kuusek%C3%B5bjuk"
+      ]
+    },
+    "fa": {
+      "sourceUrls": [],
+      "description": "قارچی منفذدار، یک‌ساله و ساپروتروف است که به‌صورت طبقات هم‌پوشان یا لکه‌های به‌هم‌چسبیده و گسترده روی چوب مردهٔ مخروطیان می‌روید و پوسیدگی سفید ایجاد می‌کند. این گونه در سراسر نیم‌کرهٔ شمالی پراکندگی گسترده‌ای دارد، در سرتاسر بریتانیا، ایرلند، اروپای قاره‌ای و آمریکای شمالی فراوان است و تا بخش‌های معتدل آسیا نیز گسترش می‌یابد.",
+      "cap": "کلاهک‌های منفرد ۱–۴ سانتی‌متر پهنا (گاهی تا ۵ سانتی‌متر) دارند، تا ۲–۳ سانتی‌متر از چوب بیرون می‌زنند و ضخامت آن‌ها ۱–۴ میلی‌متر (اغلب ۱–۲ میلی‌متر) است. این کلاهک‌ها به‌صورت تاقچه‌های متراکم و هم‌پوشان می‌رویند یا از پهلو به هم می‌پیوندند و اغلب در سطح زیرین تنه‌ها و شاخه‌های افتاده به‌شکل صفحات گسترده یا گسترده-برگشته پهن می‌شوند. شکل آن‌ها نیم‌دایره‌ای تا بادبزنی با لبه‌ای نازک، موج‌دار یا لوب‌دار و تیز است؛ سطح بالایی خشک، ناهموار و دارای کرک‌های ظریف تا نمدی است و با نوارهای هم‌مرکز به رنگ‌های مایل به سفید، خاکستری کم‌رنگ تا تیره و سایه‌های قهوه‌ای روشن دیده می‌شود. لبه‌های تازه و در حال رشد اغلب ته‌رنگ بنفش یا ارغوانی دارند، در حالی که کلاهک‌های مسن‌تر در اثر هوازدگی صاف‌تر می‌شوند و اغلب به‌ویژه در نزدیکی قاعده توسط جلبک‌ها به رنگ سبز لکه‌دار می‌شوند.",
+      "hymenium": "سطح روزنه‌ها در حالت جوان و تازه بنفش زنده تا ارغوانی روشن است، به‌ویژه در نزدیکی لبه، و با افزایش سن به‌تدریج به یاسی، خاکستری مایل، حنایی یا قهوه‌ای مایل به قرمز کم‌رنگ می‌شود و هنگام لمس تغییر رنگ نمی‌دهد. روزنه‌ها در ابتدا گرد تا زاویه‌دار و به تعداد ۲–۵ عدد در هر میلی‌متر (معمولاً ۲–۴ عدد در هر میلی‌متر) هستند، با لوله‌های کوتاه به عمق ۱–۳ میلی‌متر (گاهی تا ۵ میلی‌متر)، که به‌زودی شکافته می‌شوند و با افزایش سن یا در بخش‌های گستردهٔ بی‌کلاهک، عمیقاً ریش‌ریش و دندانه‌مانند می‌گردند. بازیدی‌ها گرزشکل، ۴-هاگه و به ابعاد ۱۳–۲۰ × ۵–۶ میکرومتر و دارای اتصالات گیره‌ای قاعده‌ای هستند؛ سیستیدهای هیمنی فراوان، گرزشکل تا استوانه‌ای و به ابعاد ۲۰–۳۰ × ۳–۱۰ میکرومتر بوده و اغلب در راس با بلورها پوشیده شده‌اند.",
+      "stipe": "ندارد؛ اندام‌های بارده بی‌ساقه هستند و با قاعده‌ای پهن مستقیماً به چوب متصل می‌شوند یا به‌صورت مسطح روی بستر گسترش می‌یابند.",
+      "flesh": "بسیار نازک (۱–۲ میلی‌متر)، چغر، انعطاف‌پذیر و چرمی در حالت تازه است و هنگام خشک شدن سفت و شکننده می‌شود؛ رنگ آن مایل به سفید تا قهوه‌ای کم‌رنگ یا اندکی ارغوانی و دولایه است (لایهٔ بالایی مایل به سفید و لایهٔ پایینی زردقهوه‌ای)، بدون بو یا مزهٔ مشخص. با هیدروکسید پتاسیم (KOH) واکنش منفی نشان می‌دهد. سامانهٔ هیفی دوریخت (دیمیتیک) است و از هیف‌های اسکلتی ضخیم‌دیواره و فاقد اتصالات گیره‌ای و هیف‌های زایا با دیوارهٔ نازک و دارای اتصالات گیره‌ای تشکیل شده است.",
+      "sporePrint": "سفید تا سفید کرمی. بازیدیوهاگ‌ها استوانه‌ای تا بیضوی باریک، اغلب کمی خمیده (آلانتوئید)، صاف، نازک‌دیواره، شفاف، غیرامیلوئید و به ابعاد ۶–۸٫۵ × ۲–۳ میکرومتر (گاهی تا ۹ × ۴ میکرومتر) هستند.",
+      "habitat": "ساپروتروف روی چوب مرده یا در حال مرگ مخروطیان — تنه‌های افتاده، کنده‌ها و شاخه‌ها — به‌ویژه نراد، نوئل و کاج و گاهی سیاه‌کاج یا ارس؛ بسیار به‌ندرت روی چوب مردهٔ پهن‌برگان. هر زمان که شرایط مساعد باشد در تمام طول سال باردهی دارد و اوج آن در ماه‌های خنک‌تر پاییز و زمستان‌های ملایم است. اگرچه یک‌ساله است، گاهی تاقچه‌های جدید روی اندام‌های باردهٔ قدیمی دوباره می‌رویند.",
+      "uses": "غیرخوراکی؛ اندام‌های باردهٔ نازک، چغر و چرمی هیچ ارزش خوراکی ندارند.",
+      "confusion": "گونهٔ Trichaptum biforme از نظر رنگ و رشد روزنه‌های دندانه‌دار تقریباً همسان به نظر می‌رسد، اما به‌جای چوب مخروطیان روی چوب پهن‌برگان می‌روید و معمولاً تاقچه‌هایی اندکی بزرگ‌تر، نازک‌تر و بادبزنی‌تر می‌سازد. گونهٔ Trichaptum fuscoviolaceum نیز روی مخروطیان مرده به‌ویژه کاج زندگی می‌کند، اما به‌جای روزنه‌های منظم گرد یا زاویه‌دار در نزدیکی لبهٔ جوان، از همان ابتدا خارهای مشخص دندانه‌دار تا تیغه‌مانند پدید می‌آورد. گونهٔ Trichaptum laricinum که روی سیاه‌کاج و تاماراک مرده در مناطق شمالی یافت می‌شود، سطح زیرینی تیغه‌دار یا دارای شکاف‌های شعاعی دارد. گونهٔ Trametes versicolor هنگام نگاه از بالا ممکن است مشابه به نظر برسد، اما عمدتاً روی پهن‌برگان می‌روید، نوارهای چندرنگ درخشان‌تری دارد و سطح روزنه‌ای سفید تا کرم بدون ته‌رنگ بنفش دارد. گونهٔ Bjerkandera adusta دارای روزنه‌های خاکستری دودی تا متمایل به سیاه است که با خطی تیره از گوشت سفید جدا می‌شوند، و گونهٔ Schizophyllum commune به‌جای روزنه‌های ارغوانی، چین‌های کم‌رنگ و شکافتهٔ شبیه به تیغه دارد.",
+      "notes": "در چوب برون مخروطیان پوسیدگی سفید ایجاد می‌کند و به‌عنوان میزبان برای قارچ‌های چوب‌زی تخصصی مانند Antrodiella parasitica و Skeletocutis carneogrisea عمل می‌نماید. پژوهش‌های مولکولی و آمیزشی تنوع ژنتیکی قابل‌توجهی را در سراسر گسترهٔ پراکنش آن نشان می‌دهند که حاکی از احتمال وجود بیش از یک گونهٔ نهفته در این مجموعه است."
+    },
+    "fi": {
+      "label": "kuusenkynsikääpä",
+      "description": "Yksivuotinen, lahottava kääpä, joka kasvaa limittäisinä riveinä tai yhteen sulautuneina alustanmyötäisinä kasvustoina kuolleella havupuulla ja aiheuttaa valkolahoa. Laji on laajalle levinnyt pohjoisella pallonpuoliskolla; se on yleinen koko Britanniassa, Irlannissa, Manner-Euroopassa ja Pohjois-Amerikassa, ja sen levinneisyys ulottuu myös lauhkeaan Aasiaan.",
+      "cap": "Yksittäiset lakit ovat 1–4 cm (joskus jopa 5 cm) leveitä ja ulottuvat puusta ulospäin enintään 2–3 cm. Ne ovat 1–4 mm paksuja (tavallisimmin 1–2 mm). Ne kasvavat tiheinä, limittäisinä hyllyinä tai sulautuvat sivuiltaan yhteen ja leviävät usein alustanmyötäisinä tai puoliresupinaatteina mattoina kaatuneiden runkojen ja oksien alapinnoille. Puolipyöreiden tai viuhkamaisten lakkien reuna on ohut, aaltoileva tai liuskainen ja terävä; yläpinta on kuiva, muhkurainen ja hienokarvainen tai huopainen sekä samankeskisesti vyöhykkeinen valkeahkoissa, vaalean- tai tummanharmaissa ja vaaleanruskehtavissa sävyissä. Tuoreissa kasvureunoissa on usein violettia tai purppuraista sävyä, kun taas vanhemmat lakit kuluvat sileämmiksi ja värjäytyvät etenkin tyveltä usein levien vuoksi vihreiksi.",
+      "hymenium": "Pillistö on nuorena ja tuoreena kirkkaan violetti tai heleän purppura erityisesti reunan läheltä, haalistuen iän myötä vähitellen lilaksi, harmahtavaksi, okranväriseksi tai punaruskeaksi, eikä se tummu kosketeltaessa. Pillit ovat aluksi pyöreähköjä tai kulmikkaita, ja niitä on 2–5 millimetrillä (tyypillisesti 2–4 millimetrillä); pillit ovat 1–3 mm (joskus jopa 5 mm) syviä, mutta halkeilevat pian ja muuttuvat vanhemmiten tai lakittomilla alustanmyötäisillä osilla syvästi liuskaisiksi ja hammasmaisiksi. Basidiot ovat nuijamaisia, 4-itiöisiä, kooltaan 13–20 × 5–6 µm, ja niissä on tyvisinkilä; hymeniokystidejä on runsaasti, ja ne ovat nuijamaisia tai lieriömäisiä, kooltaan 20–30 × 3–10 µm, ja kärjestään usein kiteiden peittämiä.",
+      "stipe": "Puuttuu; itiöemät ovat jalattomia ja kiinnittyvät leveälti suoraan puuhun tai leviävät litteästi kasvualustalle.",
+      "flesh": "Hyvin ohut (1–2 mm), tuoreena sitkeä, taipuisa ja nahkamainen, kuivuessaan jäykkä ja hauras; väriltään valkeahko, vaaleanruskehtava tai heikosti purppurainen, kaksikerroksinen (ylempi kerros valkeahko, alempi kerros kellanruskea), eikä sillä ole erottuvaa hajua tai makua. KOH-reaktio negatiivinen. Rihmarakenne on dimiittinen ja koostuu paksuseinäisistä, sinkilättömistä tukirihmoista sekä ohutseinäisistä, sinkilällisistä alkeisrihmoista.",
+      "sporePrint": "Valkoinen tai kermanvalkoinen. Basidioitiöt ovat lieriömäisiä tai kapean soikeita, usein lievästi käyriä (allantoidisia), sileitä, ohutseinäisiä, värittömiä, inamyloideja ja kooltaan 6–8,5 × 2–3 µm (joskus jopa 9 × 4 µm).",
+      "habitat": "Lahottaja kuolleella tai kuolevalla havupuulla – maahan kaatuneilla rungoilla, kannoilla ja oksilla – erityisesti pihdalla, kuusella ja männyllä sekä toisinaan lehtikuusella tai katajalla; hyvin harvoin kuolleella lehtipuulla. Se tuottaa itiöemiä ympäri vuoden olosuhteiden ollessa suotuisat, ja runsaimmillaan se on syksyn viileinä kuukausina sekä leutoina talvina. Vaikka laji on yksivuotinen, vanhoihin itiöemiin kasvaa toisinaan uusia lakkeja.",
+      "uses": "Syötäväksi kelpaamaton; ohuilla, sitkeillä ja nahkamaisilla itiöemillä ei ole ruokasieniarvoa.",
+      "confusion": "Trichaptum biforme on väriltään ja hammasmaisten pillien kehitykseltään lähes identtinen, mutta kasvaa lehtipuulla havupuun sijaan ja muodostaa tyypillisesti hieman kookkaampia, ohuempia ja selkeämmin viuhkamaisia lakkeja. Trichaptum fuscoviolaceum elää sekin kuolleella havupuulla, erityisesti männyllä, mutta kehittää alusta alkaen selvästi hammas- tai helttamaisia piikkejä säännöllisten pyöreiden tai kulmikkaiden pillien sijaan nuoren reunan lähellä. Boreaalisen vyöhykkeen kuolleella lehtikuusella kasvavalla Trichaptum laricinum -lajilla on helttamainen tai säteittäisesti rakomainen alapinta. Päältä katsottuna Trametes versicolor voi muistuttaa lajia, mutta se kasvaa pääosin lehtipuulla, sillä on voimakkaamman moniväriset vyöhykkeet ja valkoinen tai kermanvärinen pillistö ilman violetteja sävyjä. Bjerkandera adusta -lajilla on savunharmaat tai mustahkot pillit, jotka erottaa valkoisesta mallosta tumma viiva, ja Schizophyllum commune -lajilla on vaaleat, halkeilleet helttamaiset poimut purppuraisten pillien sijaan.",
+      "notes": "Aiheuttaa valkolahoa havupuiden pintapuussa ja toimii isäntänä erikoistuneille puussa eläville sienille, kuten Antrodiella parasitica ja Skeletocutis carneogrisea. Molekyylitutkimukset ja risteytyskokeet osoittavat huomattavaa geneettistä vaihtelua levinneisyysalueen sisällä, mikä viittaa siihen, että kyseessä saattaa olla useampi kuin yksi kryptinen laji.",
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Kuusenkynsik%C3%A4%C3%A4p%C3%A4"
+      ]
+    },
+    "fr": {
+      "label": "Tramète lilas",
+      "names": [
+        "Polypore du sapin"
+      ],
+      "description": "Polypore annuel et saprotrophe qui pousse en consoles imbriquées ou en plaques résupinées fusionnées sur le bois mort de conifères, provoquant une pourriture blanche. Largement répandu dans l'hémisphère Nord, il est commun en Grande-Bretagne, en Irlande, en Europe continentale et en Amérique du Nord, et son aire s'étend également à l'Asie tempérée.",
+      "cap": "Les chapeaux individuels mesurent 1–4 cm de large (occasionnellement jusqu'à 5 cm) et font saillie jusqu'à 2–3 cm par rapport au bois. Leur épaisseur est de 1–4 mm (le plus souvent 1–2 mm). Ils poussent en consoles denses et imbriquées ou fusionnent latéralement, et s'étendent fréquemment en nappes résupinées ou effusées-réfléchies sous les troncs et les branches tombés. Semi-circulaires à flabelliformes avec une marge mince, ondulée ou lobée et aiguë, ils présentent une surface supérieure sèche, bosselée et finement velue à feutrée, zonée concentriquement dans des tons blanchâtres, gris pâle à gris foncé et brunâtre clair. Les marges en croissance active sont souvent teintées de violet ou de violacé, tandis que les chapeaux âgés deviennent plus lisses avec les intempéries et sont fréquemment verdis par des algues, surtout près de la base.",
+      "hymenium": "La surface porée est d'un violet vif à pourpre intense lorsqu'elle est jeune et fraîche, en particulier près de la marge, puis pâlit progressivement avec l'âge vers le lilas, le grisâtre, l'ochracé ou le brun rougeâtre, et ne se tache pas au toucher. Les pores sont d'abord arrondis à anguleux, à raison de 2–5 par mm (généralement 2–4 par mm), avec des tubes courts de 1–3 mm de profondeur (occasionnellement jusqu'à 5 mm), se fendant bientôt et devenant profondément lacérés et dentiformes avec l'âge ou sur les parties résupinées dépourvues de chapeau. Les basides sont clavées, tétrasporiques, de 13–20 × 5–6 µm, avec des boucles basales ; les cystides hyméniales sont abondantes, clavées à cylindriques, de 20–30 × 3–10 µm, souvent incrustées de cristaux à l'apex.",
+      "stipe": "Absent ; les fructifications sont sessiles, largement fixées directement sur le bois ou étalées à plat sur le substrat.",
+      "flesh": "Très mince (1–2 mm), tenace, souple et coriace à l'état frais, devenant rigide et cassante en séchant ; blanchâtre à brunâtre pâle ou faiblement violacée, duplex (couche supérieure blanchâtre, couche inférieure brun jaunâtre), sans odeur ni saveur particulières. Négative au KOH. Le système hyphal est dimitique, composé d'hyphes squelettiques à paroi épaisse sans boucles et d'hyphes génératrices à paroi mince et bouclées.",
+      "sporePrint": "Blanche à blanc crème. Les basidiospores sont cylindriques à étroitement ellipsoïdes, souvent légèrement courbées (allantoïdes), lisses, à paroi mince, hyalines, inamyloïdes, et mesurent 6–8,5 × 2–3 µm (occasionnellement jusqu'à 9 × 4 µm).",
+      "habitat": "Saprotrophe sur bois mort ou dépérissant de conifères — troncs tombés, souches et branches — surtout sur sapin, épicéa et pin, et occasionnellement sur mélèze ou genévrier ; très rarement sur bois mort de feuillus. Il fructifie toute l'année dès que les conditions sont favorables, avec un pic durant les mois plus frais de l'automne et les hivers doux. Bien qu'annuel, de nouvelles consoles repoussent parfois sur d'anciennes fructifications.",
+      "uses": "Non comestible ; les fructifications minces, tenaces et coriaces n'ont aucune valeur culinaire.",
+      "confusion": "Trichaptum biforme présente une coloration et un développement denté des pores presque identiques, mais il pousse sur bois de feuillus plutôt que sur conifères et forme généralement des consoles un peu plus grandes, plus minces et plus en éventail. Trichaptum fuscoviolaceum colonise également les conifères morts, surtout le pin, mais développe d'emblée des aiguillons nettement dentés à lamelliformes plutôt que des pores réguliers arrondis ou anguleux près de la marge jeune. Trichaptum laricinum, présent sur mélèze et mélèze laricin morts en région boréale, possède une face inférieure lamellée ou fendu-radiée. Vu de dessus, Trametes versicolor peut paraître semblable, mais il croît principalement sur feuillus, montre des zones multicolores plus vives et porte une surface porée blanche à crème dépourvue de tons violets. Bjerkandera adusta possède des pores gris fumé à noirâtres séparés de la chair blanche par une ligne sombre, et Schizophyllum commune présente des plis lamelliformes pâles et fendus plutôt que des pores pourpres.",
+      "notes": "Provoque une pourriture blanche de l'aubier des conifères et sert d'hôte à des champignons lignicoles spécialisés tels que Antrodiella parasitica et Skeletocutis carneogrisea. Les études moléculaires et d'intercompatibilité révèlent une variation génétique considérable à travers son aire de répartition, suggérant que plus d'une espèce cryptique pourrait être impliquée.",
+      "sourceUrls": [
+        "https://www.mycodb.fr/fiche.php?genre=Trichaptum&espece=abietinum",
+        "https://fr.wikipedia.org/wiki/Tram%C3%A8te_lilas"
+      ]
+    },
+    "he": {
+      "sourceUrls": [],
+      "description": "פטריית מדף נקבובית שנתית וסאפרוטרופית, הגדלה במדפים חופפים או בטלאים מאוחים ושטוחים על עץ מת של מחטניים, שם היא גורמת לרקב לבן. היא נפוצה ברחבי חצי הכדור הצפוני, שכיחה בבריטניה, באירלנד, ביבשת אירופה ובאמריקה הצפונית, ומגיעה גם לאזורים הממוזגים של אסיה.",
+      "cap": "רוחב הכובעים הבודדים 1–4 cm (לעיתים עד 5 cm), הם בולטים מן העץ עד 2–3 cm ועוביים 1–4 mm (על פי רוב 1–2 mm). הם גדלים במדפים צפופים וחופפים או מתאחים לרוחב, ולעיתים קרובות מתפשטים כיריעות שטוחות או שטוחות-כפופות בצדם התחתון של גזעים וענפים שנפלו. צורתם חצי-עגולה עד דמוית מניפה עם שוליים דקים, גליים או אונתיים וחדים; פני השטח העליונים יבשים, גבשושיים ושעירים בעדינות עד לבדיים, ומפוספסים באזורים קונצנטריים בגווני לבנבן, אפור חיוור עד כהה וחום בהיר. שוליים צעירים וצומחים נוטים לגוון סגול או ארגמני, ואילו כובעים מבוגרים מתבלים ונעשים חלקים יותר ולעיתים קרובות מוכתמים בירוק מאצות, במיוחד סמוך לבסיס.",
+      "hymenium": "משטח הנקבוביות סגול עז עד ארגמני בוהק בצעירותו ובטריותו, במיוחד סמוך לשוליים, דוהה בהדרגה עם הגיל ללילך, אפרפר, אוכרה או חום-אדמדם, ואינו מכתים בחבורה במגע. הנקבוביות עגולות עד זוויתיות בתחילה, 2–5 למילימטר (בדרך כלל 2–4 למילימטר), עם צינורות קצרים בעומק 1–3 mm (לעיתים עד 5 mm), אשר נקרעים במהרה ונעשים שסועים עמוקות ודמויי שיניים עם הגיל או בחלקים השטוחים חסרי הכובע. הבסידיות דמויות אלה, בעלות 4 נבגים, במידות 13–20 × 5–6 µm ובעלות אבזמי בסיס; הציסטידות ההימניאליות שכיחות, דמויות אלה עד גליליות, במידות 20–30 × 3–10 µm, ולעיתים קרובות מצופות גבישים בקודקודן.",
+      "stipe": "חסרה; גופי הפרי יושבים, מחוברים ישירות לעץ בבסיס רחב או מתפשטים שטוחים לאורך המצע.",
+      "flesh": "דק מאוד (1–2 mm), קשיח, גמיש וגלדני בטריותו, ונעשה נוקשה ושביר בייבוש; צבעו לבנבן עד חום חיוור או סגלגל קלוש, דו-שכבתי (השכבה העליונה לבנבנה והשכבה התחתונה חומה-צהבהבה), ללא ריח או טעם מיוחדים. שלילי ב-KOH. מערכת הקורים דו-טיפוסית (דימיטית), ומורכבת מקורי שלד עבי-דופן וחסרי אבזמים ומקורים גנרטיביים דקי-דופן בעלי אבזמים.",
+      "sporePrint": "לבן עד לבן-קרמי. נבגי הבסידיה גליליים עד אליפסואידיים צרים, לעיתים קרובות כפופים קלות (אלנטואידיים), חלקים, דקי-דופן, שקופים, בלתי עמילניים, ומידותיהם 6–8.5 × 2–3 µm (לעיתים עד 9 × 4 µm).",
+      "habitat": "סאפרוטרופית על עץ מת או גוסס של מחטניים — גזעים שנפלו, גדמים וענפים — בעיקר של אשוח, אשוחית ואורן, ולעיתים ארזית או ערער; לעיתים נדירות ביותר על עץ מת של עצים רחבי-עלים. הפטרייה מניבה פרי לאורך כל השנה כאשר התנאים מתאימים, בשיאה בחודשים הקרים של הסתיו ובחורף מתון. אף על פי שהיא שנתית, מדפים חדשים שבים וגדלים לעיתים על גופי פרי ישנים.",
+      "uses": "לא למאכל; לגופי הפרי הדקים, הקשיחים והגלדניים אין ערך קולינרי.",
+      "confusion": "Trichaptum biforme דומה כמעט לחלוטין בצבע ובהתפתחות הנקבוביות המשוננות, אך גדלה על עץ של עצים רחבי-עלים ולא על עץ מחטניים, ובדרך כלל יוצרת מדפים גדולים יותר, דקים יותר ודמויי מניפה יותר. Trichaptum fuscoviolaceum שוכנת אף היא על מחטניים מתים, במיוחד אורן, אך מפתחת מן ההתחלה שיניים מובהקות או קוצים דמויי דפים במקום נקבוביות עגולות או זוויתיות סדירות סמוך לשוליים הצעירים. ל-Trichaptum laricinum, המצויה על ארזית וטמרק מתים באזורים בוריאליים, יש צד תחתון דמוי דפים או בעל חריצים רדיאליים. במבט מלמעלה עשויה Trametes versicolor להיראות דומה, אך היא גדלה בעיקר על עצים רחבי-עלים, בעלת אזורים ססגוניים בולטים יותר ונושאת משטח נקבוביות לבן עד קרם ללא גוונים סגולים. ל-Bjerkandera adusta נקבוביות בגוון אפור-עשן עד שחרחר המופרדות מן הבשר הלבן בקו כהה, ול-Schizophyllum commune קפלים חיוורים ושסועים דמויי דפים במקום נקבוביות ארגמניות.",
+      "notes": "המין גורם לרקב לבן בעצת הירק של מחטניים ומשמש פונדקאי לפטריות מתמחות שוכנות-עץ כגון Antrodiella parasitica ו-Skeletocutis carneogrisea. מחקרים מולקולריים ומחקרי זיווג חושפים שונות גנטית ניכרת לאורך תחום תפוצתו, דבר המרמז כי ייתכן שמעורב יותר ממין קריפטי אחד."
+    },
+    "hi": {
+      "sourceUrls": [],
+      "description": "एक वार्षिक, मृतोपजीवी छिद्रिल कवक है जो मृत शंकुधारी लकड़ी पर अतिव्यापी स्तरों या आपस में जुड़े, समतल चिपके हुए धब्बों के रूप में उगता है और श्वेत विगलन उत्पन्न करता है। उत्तरी गोलार्ध में व्यापक रूप से वितरित यह कवक ब्रिटेन, आयरलैंड, महाद्वीपीय यूरोप और उत्तरी अमेरिका में आम है तथा समशीतोष्ण एशिया तक भी फैला हुआ है।",
+      "cap": "अलग-अलग टोपियाँ 1–4 cm चौड़ी (कभी-कभी 5 cm तक), लकड़ी से 2–3 cm तक बाहर निकली हुई और 1–4 mm मोटी (आमतौर पर 1–2 mm) होती हैं। ये घने, अतिव्यापी शेल्फ जैसे स्तरों में उगती हैं या पार्श्व रूप से जुड़ जाती हैं, और अक्सर गिरे हुए तनों व शाखाओं की निचली सतह पर समतल चिपकी हुई या फैली-मुड़ी चादरों के रूप में फैल जाती हैं। अर्धवृत्ताकार से पंखे के आकार की इन टोपियों का किनारा पतला, लहरदार या लोबदार और तीखा होता है; ऊपरी सतह सूखी, ऊबड़-खाबड़ और महीन रोएँदार से मखमली होती है तथा इस पर सफेदी लिए, हल्के से गहरे धूसर और हल्के भूरे रंगों के संकेंद्रित घेरे बने होते हैं। ताजे बढ़ते हुए किनारों पर अक्सर बैंगनी या जामुनी आभा होती है, जबकि पुरानी टोपियाँ मौसम के प्रभाव से अधिक चिकनी हो जाती हैं और विशेष रूप से आधार के पास शैवाल के कारण अक्सर हरे रंग से दागदार हो जाती हैं।",
+      "hymenium": "युवा और ताजा अवस्था में छिद्र सतह विशेष रूप से किनारे के पास चमकीले बैंगनी से उज्ज्वल जामुनी रंग की होती है, जो उम्र के साथ धीरे-धीरे फीकी पड़कर लिलाक, धूसर लिए, गेरुआ या लाल-भूरे रंग की हो जाती है और छूने पर चोट के निशान नहीं बनाती। छिद्र शुरू में गोल से कोणीय होते हैं और प्रति mm इनकी संख्या 2–5 (आमतौर पर 2–4 प्रति mm) होती है, जिनमें 1–3 mm गहरी (कभी-कभी 5 mm तक) छोटी नलिकाएं होती हैं, जो उम्र बढ़ने पर या टोपी-रहित समतल चिपके हुए भागों में शीघ्र ही फटकर गहरी कटी-फटी और दाँतों जैसी हो जाती हैं। बेसिडिया गदाकार, 4-बीजाणु युक्त, 13–20 × 5–6 µm माप के और आधारीय क्लैंप युक्त होते हैं; हाइमीनियल सिस्टिडिया प्रचुर मात्रा में, गदाकार से बेलनाकार, 20–30 × 3–10 µm माप के होते हैं और अक्सर इनके शीर्ष पर क्रिस्टल जमे रहते हैं।",
+      "stipe": "अनुपस्थित; फलनकाय डंठल-रहित होते हैं और चौड़े आधार द्वारा सीधे लकड़ी से जुड़े रहते हैं या आधार पर समतल रूप से फैले रहते हैं।",
+      "flesh": "ताजी अवस्था में बहुत पतला (1–2 mm), कड़ा, लचीला और चमड़े जैसा होता है, जो सूखने पर कठोर और भंगुर हो जाता है; सफेदी लिए से हल्के भूरे या हल्के बैंगनी रंग का, द्विस्तरीय (ऊपरी परत सफेदी लिए, निचली परत पीली-भूरी), तथा इसमें कोई विशिष्ट गंध या स्वाद नहीं होता। पोटैशियम हाइड्रॉक्साइड (KOH) के साथ नकारात्मक प्रतिक्रिया देता है। कवकतंतु प्रणाली द्विमितीय होती है, जो मोटी भित्ति वाले, क्लैंप-रहित कंकालीय कवकतंतुओं और पतली भित्ति वाले, क्लैंप-युक्त जनन कवकतंतुओं से बनी होती है।",
+      "sporePrint": "सफेद से क्रीमी सफेद। बेसिडियोबीजाणु बेलनाकार से संकीर्ण दीर्घवृत्ताकार, अक्सर हल्के मुड़े हुए (एलैंटॉइड), चिकने, पतली भित्ति वाले, पारदर्शी, अ-एमिलॉइड होते हैं और इनका माप 6–8.5 × 2–3 µm (कभी-कभी 9 × 4 µm तक) होता है।",
+      "habitat": "मृत या मरती हुई शंकुधारी लकड़ी — गिरे हुए लट्ठों, ठूँठों और शाखाओं — विशेष रूप से फर, स्प्रूस और चीड़, तथा कभी-कभी लार्च या जुनिपर पर मृतोपजीवी के रूप में उगता है; मृत चौड़ी पत्ती वाली लकड़ी पर बहुत ही दुर्लभ रूप से पाया जाता है। अनुकूल परिस्थितियाँ मिलने पर यह पूरे वर्ष फलन करता है, और पतझड़ के ठंडे महीनों तथा हल्की सर्दियों में अपने चरम पर होता है। यद्यपि यह वार्षिक है, फिर भी कभी-कभी पुराने फलनकायों पर नए ब्रैकेट दोबारा उग आते हैं।",
+      "uses": "अखाद्य; पतले, कड़े और चमड़े जैसे फलनकायों का कोई पाक महत्व नहीं है।",
+      "confusion": "Trichaptum biforme रंग और दाँतेदार छिद्रों के विकास में लगभग एक जैसा दिखता है, लेकिन यह शंकुधारी लकड़ी के बजाय कठोर पर्णपाती लकड़ी पर उगता है और आमतौर पर थोड़े बड़े, पतले और अधिक पंखे के आकार के ब्रैकेट बनाता है। Trichaptum fuscoviolaceum भी मृत शंकुधारियों, विशेषकर चीड़ पर पाया जाता है, किंतु यह युवा किनारे के पास नियमित गोल या कोणीय छिद्रों के बजाय शुरू से ही स्पष्ट दाँतेदार से गिल जैसे काँटे विकसित करता है। बोरियल क्षेत्रों में मृत लार्च और टैमारैक पर पाए जाने वाले Trichaptum laricinum की निचली सतह गिल-जैसी पट्टियों वाली या त्रिज्यीय खाँचों जैसी होती है। ऊपर से देखने पर Trametes versicolor समान लग सकता है, परंतु यह मुख्यतः कठोर लकड़ी पर उगता है, इसमें अधिक चमकीले बहुरंगी घेरे होते हैं और इसकी छिद्र सतह बिना बैंगनी आभा के सफेद से क्रीम रंग की होती है। Bjerkandera adusta में धुएँ जैसे धूसर से काले पड़ते हुए छिद्र होते हैं जो एक गहरी रेखा द्वारा सफेद गूदे से अलग रहते हैं, और Schizophyllum commune में बैंगनी छिद्रों के बजाय हल्की, फटी हुई गिल जैसी तहें होती हैं।",
+      "notes": "यह शंकुधारियों के रसकाष्ठ में श्वेत विगलन उत्पन्न करता है और Antrodiella parasitica तथा Skeletocutis carneogrisea जैसे विशिष्ट काष्ठवासी कवकों के लिए परपोषी का कार्य करता है। आणविक और संगम अध्ययनों से इसके वितरण क्षेत्र में काफी आनुवंशिक विविधता सामने आई है, जिससे संकेत मिलता है कि इसमें एक से अधिक गूढ़ प्रजातियाँ शामिल हो सकती हैं।"
+    },
+    "hr": {
+      "description": "Jednogodišnja saprotrofna rupičavka koja raste u crijepasto poredanim nizovima ili kao srasle, razlivene nakupine na mrtvom drvu četinjača, uzrokujući bijelu trulež. Široko je rasprostranjena na sjevernoj polutki, česta diljem Britanije, Irske, kontinentalne Europe i Sjeverne Amerike, a dopire i do umjerene Azije.",
+      "cap": "Pojedinačni klobuci široki su 1–4 cm (povremeno do 5 cm), strše 2–3 cm od drva i debeli su 1–4 mm (najčešće 1–2 mm). Rastu u gustim, crijepasto preklopljenim policama ili se bočno srašćuju, a na donjoj strani srušenih debala i grana često se šire kao razliveni ili polurazliveni slojevi. Polukružni su do lepezasti, s tankim, valovitim ili režnjevitim oštrim rubom; gornja je površina suha, kvrgava i sitno dlakava do pustenasta, koncentrično pojasasta u bjelkastim, blijedosivim do tamnosivim te svijetlosmeđim nijansama. Svježi rubovi u rastu često imaju ljubičastu ili purpurnu primjesu, dok stariji klobuci uslijed vremenskih prilika postaju glađi i često su obojeni zeleno od algi, osobito pri osnovi.",
+      "hymenium": "Površina pora kod mladih i svježih plodišta živo je ljubičasta do jarko purpurna, osobito uz rub, te starenjem postupno blijedi u lila, sivkastu, oker ili crvenkastosmeđu boju i ne mijenja boju na dodir. Pore su isprva okruglaste do uglate, 2–5 po mm (obično 2–4 po mm), s kratkim cjevčicama dubokim 1–3 mm (povremeno do 5 mm), koje se ubrzo cijepaju te sa starošću ili na razlivenim dijelovima bez klobuka postaju duboko rastrgane i zubaste. Bazidiji su batinasti, četverosporni, 13–20 × 5–6 µm, s bazalnim kopčama; himenijske cistide su brojne, batinaste do valjkaste, 20–30 × 3–10 µm, često inkrustirane kristalima na vrhu.",
+      "stipe": "Nedostaje; plodišta su sjedeća, široko prirasla izravno uz drvo ili položeno razlivena po podlozi.",
+      "flesh": "Vrlo tanko (1–2 mm), žilavo, savitljivo i kožasto u svježem stanju, a sušenjem postaje kruto i krhko; bjelkasto do blijedosmeđasto ili slabo ljubičasto, dvoslojno (gornji sloj bjelkast, donji žućkastosmeđ), bez izražena mirisa ili okusa. Negativno s KOH. Hifni je sustav dimitičan, sastavljen od debelostijenih skeletnih hifa bez kopči i tankostijenih generativnih hifa s kopčama.",
+      "sporePrint": "Bijel do kremastobijel. Bazidiospore su valjkaste do usko elipsoidne, često blago savijene (alantoidne), glatke, tankostijene, hijaline, neamiloidne, dimenzija 6–8,5 × 2–3 µm (povremeno do 9 × 4 µm).",
+      "habitat": "Saprotrofna na mrtvom ili umirućem drvu četinjača – srušenim deblima, panjevima i granama – osobito na jeli, smreci i boru, povremeno na arišu ili borovici; vrlo rijetko na mrtvom drvu listača. Plodi tijekom cijele godine kad god su uvjeti povoljni, s vrhuncem tijekom hladnijih mjeseci jeseni i blage zime. Iako je jednogodišnja, na starim plodištima povremeno izrastaju nove police.",
+      "uses": "Nejestiva; tanka, žilava i kožasta plodišta nemaju nikakvu kulinarsku vrijednost.",
+      "confusion": "Trichaptum biforme izgleda gotovo identično po boji i razvoju zubastih pora, ali raste na drvu listača umjesto četinjača te obično tvori nešto veće, tanje i izrazitije lepezaste klobuke. Trichaptum fuscoviolaceum također nastanjuje mrtve četinjače, osobito bor, ali od samog početka razvija jasno zubaste do listićaste bodlje umjesto pravilnih okruglastih ili uglatih pora uz mladi rub. Trichaptum laricinum, koji se nalazi na mrtvom arišu i američkom arišu u borealnim područjima, ima listićastu ili radijalno prorezastu donju stranu. Promatrana odozgo, Trametes versicolor može izgledati slično, no raste pretežno na listačama, ima živopisnije višebojne pojaseve te bijelu do kremastu površinu pora bez ljubičastih tonova. Bjerkandera adusta ima dimnosive do crnkaste pore odvojene od bijelog mesa tamnom crtom, a Schizophyllum commune ima blijede, uzdužno rascijepljene listićaste nabore umjesto ljubičastih pora.",
+      "notes": "Uzrokuje bijelu trulež bjeljike četinjača i služi kao domaćin specijaliziranim drvnim gljivama kao što su Antrodiella parasitica i Skeletocutis carneogrisea. Molekularna istraživanja i pokusi križanja otkrivaju znatnu genetsku raznolikost unutar njezina areala, što upućuje na to da bi moglo biti uključeno više od jedne kriptične vrste.",
+      "sourceUrls": []
+    },
+    "hu": {
+      "label": "fenyő-egyrétűtapló",
+      "description": "Egyéves, szaprotróf taplógomba, amely elhalt tűlevelű fák faanyagán egymás fölé boruló konzolokban vagy összefüggő, szétterülő foltokban nő, fehérkorhadást okozva. Az északi féltekén széles körben elterjedt; gyakori Nagy-Britanniában, Írországban, a kontinentális Európában és Észak-Amerikában, és Ázsia mérsékelt övi részeire is kiterjed.",
+      "cap": "Az egyes kalapok 1–4 cm szélesek (esetenként akár 5 cm), és legfeljebb 2–3 cm-re állnak el a fától. Vastagságuk 1–4 mm (leggyakrabban 1–2 mm). Sűrű, egymás fölé boruló polcokban nőnek vagy oldalirányban összenőnek, és kidőlt törzsek, ágak alsó oldalán gyakran teljesen szétterülő vagy félig visszahajló rétegekként terjednek. Félkör vagy legyező alakúak, vékony, hullámos vagy karéjos, éles peremmel; felső felszínük száraz, dudoros, finoman szőröstől nemezesig terjedő, körkörösen zónázott fehéres, halvány- vagy sötétszürke és világosbarnás árnyalatokkal. A friss, növekvő szegély gyakran ibolyás vagy lilás árnyalatú, míg az idősebb kalapok az időjárás hatására simábbá válnak, és különösen a tövük közelében gyakran megzöldülnek az algáktól.",
+      "hymenium": "A termőréteg pórusszíne fiatalon és frissen élénk ibolyaszínűtől ragyogó liláig terjed, különösen a perem közelében, majd idővel fokozatosan halványul orgonaszínűre, szürkésre, okkeresre vagy vörösbarnásra, és érintésre nem színeződik el. A pórusok eleinte kerekdedektől szögletesekig alakulnak, 2–5/mm sűrűségben (jellemzően 2–4/mm), 1–3 mm (esetenként akár 5 mm) mély, rövid csövekkel, amelyek hamar felhasadoznak, és idősebb korban vagy a kalap nélküli, szétterülő részeken mélyen felszakadozottá, fogszerűvé válnak. A bazídiumok bunkó alakúak, négyspórásak, 13–20 × 5–6 µm méretűek, alapi csattal; a himéniumcisztídiumok bőségesek, bunkó vagy hengeres alakúak, 20–30 × 3–10 µm-esek, csúcsukon gyakran kristályokkal kérgezettek.",
+      "stipe": "Nincs; a termőtestek ülők, széles alappal közvetlenül a fához tapadnak vagy laposan elterülnek az aljzaton.",
+      "flesh": "Nagyon vékony (1–2 mm), frissen szívós, rugalmas és bőrszerű, kiszáradva merev és törékeny; fehérestől halványbarnásig vagy enyhén lilásig terjedő, kétrétegű (a felső réteg fehéres, az alsó sárgásbarna), jellegzetes szag és íz nélkül. KOH-val negatív reakciót ad. A hifarendszer dimitikus, vastag falú, csat nélküli vázhifákból és vékony falú, csatos generatív hifákból áll.",
+      "sporePrint": "Fehértől krémfehérig terjedő. A bazídiospórák hengeresektől keskeny ellipszoid alakúakig terjednek, gyakran enyhén görbültek (allantoidok), simák, vékony falúak, hialinok, inamiloidok, méretük 6–8,5 × 2–3 µm (esetenként akár 9 × 4 µm).",
+      "habitat": "Szaprotróf elhalt vagy haldokló tűlevelűek faanyagán — kidőlt törzseken, tuskókon és ágakon —, különösen jegenyefenyőn, lucfenyőn és fenyőkön, ritkábban vörösfenyőn vagy borókán; nagyon ritkán elhalt lombos fán is előfordul. Egész évben terem, valahányszor kedvezők a körülmények, csúcsa az ősz hűvösebb hónapjaira és az enyhe telekre esik. Bár egyéves, időnként új termőtestek nőnek a régi termőtesteken.",
+      "uses": "Nem ehető; a vékony, szívós, bőrszerű termőtesteknek nincs kulináris értékük.",
+      "confusion": "A Trichaptum biforme színe és fogazott pórusfejlődése szinte teljesen azonos, de tűlevelűek helyett lombos fák faanyagán nő, és jellemzően valamivel nagyobb, vékonyabb, legyező alakúbb termőtesteket képez. A Trichaptum fuscoviolaceum szintén elhalt tűlevelűeken, főként fenyőn él, azonban már kezdettől kifejezetten fogazott–lemezes tüskéket fejleszt a fiatal perem közeli szabályos kerek vagy szögletes pórusok helyett. A boreális területeken elhalt vörösfenyőn és amerikai vörösfenyőn előforduló Trichaptum laricinum alsó felszíne lemezes vagy sugarasan réselt. Felülről nézve a Trametes versicolor hasonlónak tűnhet, de túlnyomórészt lombos fákon nő, élénkebb többszínű zónái vannak, és pórusfelszíne fehér vagy krémszínű, ibolyás árnyalatok nélkül. A Bjerkandera adusta füstszürkétől feketésig terjedő pórusait sötét vonal választja el a fehér hústól, a Schizophyllum commune pedig lila pórusok helyett halvány, hasadt lemezszerű redőket visel.",
+      "notes": "A tűlevelűek szijácsában fehérkorhadást okoz, és olyan specializált fabontó gombák gazdája, mint az Antrodiella parasitica és a Skeletocutis carneogrisea. A molekuláris és párosítási vizsgálatok jelentős genetikai változatosságot tárnak fel elterjedési területén, ami arra utal, hogy egynél több rejtett faj is érintett lehet.",
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Feny%C5%91-egyr%C3%A9t%C5%B1tapl%C3%B3"
+      ]
+    },
+    "id": {
+      "description": "Polipor saprotrof semusim yang tumbuh bertingkat saling tumpang tindih atau membentuk bercak resupinat yang menyatu pada kayu konifer mati dan menyebabkan pelapukan putih. Tersebar luas di seluruh Belahan Bumi Utara, jamur ini umum ditemukan di Britania, Irlandia, daratan Eropa, dan Amerika Utara, serta meluas hingga ke Asia beriklim sedang.",
+      "cap": "Tudung tunggal berlebar 1–4 cm (sesekali hingga 5 cm), menonjol hingga 2–3 cm dari kayu dan tebal 1–4 mm (paling umum 1–2 mm). Tubuh buah tumbuh dalam deretan rak yang rapat dan saling tumpang tindih atau menyatu secara menyamping, serta sering menyebar sebagai lembaran resupinat atau efus-refleks di sisi bawah batang dan dahan yang tumbang. Berbentuk setengah lingkaran hingga kipas dengan tepi tipis, bergelombang, atau berlekuk tajam, permukaan atasnya kering, berbenjol, dan berbulu halus hingga seperti kain kempa, berzona konsentris dalam nuansa keputihan, abu-abu pucat hingga tua, dan kecokelatan muda. Tepi tumbuh yang segar sering bersemu ungu atau violet, sedangkan tudung yang lebih tua melapuk menjadi lebih licin dan sering ternoda hijau oleh alga, terutama di dekat pangkal.",
+      "hymenium": "Permukaan pori berwarna violet cerah hingga ungu terang saat muda dan segar, terutama di dekat tepi, lalu perlahan memudar seiring usia menjadi ungu muda, keabu-abuan, oker, atau cokelat kemerahan, dan tidak memar saat dipegang. Pori mula-mula bulat hingga bersudut, 2–5 per mm (tipikal 2–4 per mm), dengan tabung pendek sedalam 1–3 mm (sesekali hingga 5 mm), yang segera terbelah serta menjadi terkoyak dalam dan menyerupai gigi seiring usia atau pada bagian resupinat tanpa tudung. Basidium berbentuk gada, berspora 4, berukuran 13–20 × 5–6 µm, dengan sambungan apit di bagian pangkal; sistidium himenium melimpah, berbentuk gada hingga silindris, berukuran 20–30 × 3–10 µm, sering berkerak kristal di bagian ujung.",
+      "stipe": "Tidak ada; tubuh buah sesil, menempel lebar secara langsung pada kayu atau tumbuh menyebar rata di atas substrat.",
+      "flesh": "Sangat tipis (1–2 mm), liat, lentur, dan seperti kulit saat segar, lalu menjadi kaku dan rapuh saat mengering; berwarna keputihan hingga kecokelatan pucat atau sedikit keunguan, berlapis ganda (lapisan atas keputihan, lapisan bawah cokelat kekuningan), tanpa bau maupun rasa yang khas. Bereaksi negatif terhadap KOH. Sistem hifanya dimitik, tersusun atas hifa rangka berdinding tebal tanpa sambungan apit dan hifa generatif berdinding tipis dengan sambungan apit.",
+      "sporePrint": "Putih hingga putih krem. Basidiospora berbentuk silindris hingga elipsoid sempit, sering agak melengkung (alantoid), licin, berdinding tipis, hialin, inamiloid, dan berukuran 6–8,5 × 2–3 µm (sesekali hingga 9 × 4 µm).",
+      "habitat": "Saprotrof pada kayu konifer yang mati atau sekarat—batang tumbang, tunggul, dan dahan—terutama fir, spruce, dan pinus, serta sesekali larch atau juniper; sangat jarang pada kayu berdaun lebar yang mati. Jamur ini berbuah sepanjang tahun setiap kali kondisi mendukung, dengan puncak pada bulan-bulan yang lebih sejuk di musim gugur dan musim dingin yang ringan. Meskipun semusim, tudung baru sesekali tumbuh kembali pada tubuh buah lama.",
+      "uses": "Tidak dapat dimakan; tubuh buah yang tipis, liat, dan seperti kulit tidak memiliki nilai kuliner.",
+      "confusion": "Trichaptum biforme tampak hampir identik dalam hal warna dan perkembangan pori bergigi, tetapi tumbuh pada kayu keras, bukan kayu konifer, dan umumnya membentuk tudung yang sedikit lebih besar, lebih tipis, serta lebih berbentuk kipas. Trichaptum fuscoviolaceum juga mendiami konifer mati, terutama pinus, tetapi sejak awal membentuk duri bergigi hingga menyerupai lamela yang jelas, bukan pori bulat atau bersudut yang teratur di dekat tepi muda. Trichaptum laricinum, yang ditemukan pada larch dan tamarack mati di wilayah boreal, memiliki permukaan bawah berbentuk lamela atau bercelah radial. Dilihat dari atas, Trametes versicolor dapat tampak serupa, tetapi tumbuh terutama pada kayu keras, memiliki zona warna-warni yang lebih cerah, serta permukaan pori putih hingga krem tanpa nada violet. Bjerkandera adusta memiliki pori abu-abu asap hingga kehitaman yang dipisahkan dari daging putih oleh garis gelap, sedangkan Schizophyllum commune memiliki lipatan pucat terbelah yang menyerupai lamela, bukan pori ungu.",
+      "notes": "Menyebabkan pelapukan putih pada kayu gubal konifer dan berperan sebagai inang bagi jamur penghuni kayu khusus seperti Antrodiella parasitica dan Skeletocutis carneogrisea. Kajian molekuler dan perkawinan mengungkap variasi genetik yang cukup besar di seluruh wilayah persebarannya, yang menunjukkan kemungkinan adanya lebih dari satu spesies kriptik.",
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Poliporo annuale e saprotrofo che cresce in mensole sovrapposte o in chiazze resupinate fuse su legno morto di conifere, provocando una carie bianca. Ampiamente diffuso nell'emisfero boreale, è comune in Gran Bretagna, Irlanda, Europa continentale e Nord America, e si estende anche all'Asia temperata.",
+      "cap": "I singoli cappelli sono larghi 1–4 cm (occasionalmente fino a 5 cm) e sporgono fino a 2–3 cm dal legno. Sono spessi 1–4 mm (più comunemente 1–2 mm). Crescono in mensole dense e sovrapposte oppure si fondono lateralmente, estendendosi spesso come lamine resupinate o effuso-riflesse sulla pagina inferiore di tronchi e rami caduti. Da semicircolari a flabelliformi con margine sottile, ondulato o lobato e tagliente, hanno una superficie superiore asciutta, bitorzoluta e da finemente pelosa a feltrata, zonata concentricamente in tonalità biancastre, dal grigio pallido al grigio scuro e bruno chiaro. I margini freschi in accrescimento sono spesso sfumati di violetto o porpora, mentre i cappelli più vecchi diventano più lisci con gli agenti atmosferici e risultano spesso macchiati di verde da alghe, soprattutto vicino alla base.",
+      "hymenium": "La superficie poroide è da violetto vivo a porpora brillante da giovane e fresca, specialmente vicino al margine, scolorendo gradualmente con l'età verso il lilla, il grigiastro, l'ocraceo o il bruno-rossastro, e non si macchia al tatto. I pori sono inizialmente arrotondati o angolosi, 2–5 per mm (tipicamente 2–4 per mm), con tubuli corti profondi 1–3 mm (occasionalmente fino a 5 mm), che presto si fendono diventando profondamente lacerati e dentiformi con l'età o sulle porzioni resupinate prive di cappello. I basidi sono clavati, tetrasporici, di 13–20 × 5–6 µm, con giunti a fibbia basali; i cistidi imeniali sono abbondanti, da clavati a cilindrici, di 20–30 × 3–10 µm, spesso incrostati di cristalli all'apice.",
+      "stipe": "Assente; i corpi fruttiferi sono sessili, largamente attaccati direttamente al legno o distesi piatti sul substrato.",
+      "flesh": "Molto sottile (1–2 mm), tenace, flessibile e coriacea da fresca, che diventa rigida e fragile essiccando; da biancastra a bruno pallido o debolmente violacea, duplice (strato superiore biancastro, strato inferiore bruno-giallastro), priva di odore o sapore distintivi. Negativa con KOH. Il sistema ifale è dimitico, composto da ife scheletriche a parete spessa prive di giunti a fibbia e da ife generatrici a parete sottile con giunti a fibbia.",
+      "sporePrint": "Da bianca a bianco crema. Le basidiospore sono da cilindriche a strettamente ellissoidi, spesso leggermente ricurve (allantoidi), lisce, a parete sottile, ialine, inamiloidi, e misurano 6–8,5 × 2–3 µm (occasionalmente fino a 9 × 4 µm).",
+      "habitat": "Saprotrofo su legno morto o deperiente di conifere — tronchi caduti, ceppaie e rami — specialmente abete, abete rosso e pino, e occasionalmente larice o ginepro; molto raramente su legno morto di latifoglie. Fruttifica tutto l'anno ogniqualvolta le condizioni sono favorevoli, con un picco nei mesi più freschi dell'autunno e negli inverni miti. Sebbene sia annuale, occasionalmente nuovi cappelli ricrescono su vecchi corpi fruttiferi.",
+      "uses": "Non commestibile; i corpi fruttiferi sottili, tenaci e coriacei non hanno alcun valore culinario.",
+      "confusion": "Trichaptum biforme ha un aspetto quasi identico per colore e sviluppo dentato dei pori, ma cresce su legno di latifoglie anziché di conifere e forma tipicamente mensole leggermente più grandi, più sottili e più a ventaglio. Trichaptum fuscoviolaceum cresce anch'esso su conifere morte, soprattutto pino, ma sviluppa fin dall'inizio aculei nettamente dentati o lamelliformi invece di pori regolari rotondi o angolosi vicino al margine giovane. Trichaptum laricinum, presente su larice e larice americano morti nelle regioni boreali, ha una faccia inferiore lamellata o con fessure radiali. Visto dall'alto, Trametes versicolor può apparire simile, ma cresce prevalentemente su latifoglie, presenta zone multicolori più vivaci e porta una superficie poroide da bianca a crema priva di toni violetti. Bjerkandera adusta ha pori grigio fumo o nerastri separati dalla carne bianca da una linea scura, e Schizophyllum commune presenta pieghe lamelliformi pallide e fessurate anziché pori porpora.",
+      "notes": "Provoca una carie bianca dell'alburno delle conifere e funge da ospite per funghi lignicoli specializzati come Antrodiella parasitica e Skeletocutis carneogrisea. Studi molecolari e di compatibilità rivelano una notevole variazione genetica lungo il suo areale, suggerendo che possa essere coinvolta più di una specie criptica.",
+      "sourceUrls": []
+    },
+    "ja": {
+      "label": "シハイタケ",
+      "description": "枯死した針葉樹材上に重なり合う棚状、または癒合した背着生の斑状となって発生し、白色腐朽を引き起こす一年生・腐生性の多孔菌です。北半球に広く分布し、イギリス、アイルランド、ヨーロッパ大陸および北アメリカ全域で普通に見られるほか、アジアの温帯域にも分布を広げています。",
+      "cap": "個々の傘は幅1–4 cm（ときに5 cmに達します）、材からの突出は最大2–3 cm、厚さは1–4 mm（最も一般的には1–2 mm）です。密に重なり合う棚状をなすか側方で癒合し、倒木や落ち枝の下面では背着生または半背着生の広がりとしてよく発達します。半円形から扇形で、薄く波状または浅く切れ込んだ鋭い縁を持ち、上面は乾いていて凹凸があり、微毛からフェルト状を帯び、白っぽい色、淡灰〜暗灰色、淡褐色の同心円状の環紋があります。新しく伸びている縁辺部はしばしばスミレ色または帯紫色を帯びますが、古い傘は風化してより平滑になり、特に基部付近では藻類によって緑色に染まることが多くあります。",
+      "hymenium": "管孔面は幼時で新鮮なうちは鮮やかなスミレ色から明るい紫色で、特に縁辺部付近で顕著ですが、老成とともに次第にライラック色、灰色がかった色、黄土色、または赤褐色へと褪色し、触れても変色しません。孔口は初め円形から角形で1 mmあたり2–5個（典型的には1 mmあたり2–4個）、管孔は深さ1–3 mm（ときに5 mmに達します）と短く、老成すると、あるいは傘を欠く背着生の部分では、まもなく裂けて深く切れ込んだ歯状になります。担子器はこん棒形で4胞子性、大きさは13–20 × 5–6 µm、基部にクランプを備えます。子実層シスチジアは豊富で、こん棒形から円筒形、大きさは20–30 × 3–10 µmで、しばしば先端に結晶が付着しています。",
+      "stipe": "ありません。子実体は無柄で、材に直接幅広く付着するか、基質上に平たく広がります。",
+      "flesh": "非常に薄く（1–2 mm）、新鮮なうちは強靭で柔軟かつ革質ですが、乾燥すると硬くもろくなります。色は白っぽい色から淡褐色またはわずかに帯紫色で、二層構造（上層は白っぽく、下層は黄褐色）をなし、特有のにおいや味はありません。KOH反応は陰性です。菌糸型は二菌糸型で、厚壁でクランプのない骨格菌糸と、薄壁でクランプのある生殖菌糸からなります。",
+      "sporePrint": "白色からクリーム白色です。担子胞子は円筒形から狭楕円形で、しばしばわずかに湾曲し（ソーセージ形）、平滑、薄壁、無色透明、非アミロイドで、大きさは6–8.5 × 2–3 µm（ときに9 × 4 µmに達します）です。",
+      "habitat": "枯死した針葉樹や枯れかけの針葉樹の材（倒木、切り株、枝）に発生する腐生性菌で、特にモミ類、トウヒ類、マツ類に多く、ときにカラマツ類やビャクシン類にも発生し、枯死した広葉樹材にはごくまれです。条件が整えば一年を通じて子実体を形成し、秋から温暖な冬の涼しい時期に最盛期を迎えます。一年生ですが、古い子実体の上に新しい傘が再び生じることがあります。",
+      "uses": "不食です。薄く強靭で革質の子実体には食用価値がありません。",
+      "confusion": "Trichaptum biformeは色彩や歯状の管孔の発達においてほぼそっくりですが、針葉樹材ではなく広葉樹材に発生し、典型的にはやや大型で薄く、より扇形の傘を形成します。Trichaptum fuscoviolaceumも枯死した針葉樹（特にマツ類）に生息しますが、幼い縁辺部付近に規則的な円形や角形の管孔を作るのではなく、最初から明瞭な歯状からひだ状の針状突起を発達させます。北方域の枯死したカラマツ類やアメリカカラマツに生じるTrichaptum laricinumは、下面がひだ状または放射状の溝状になります。上から見た場合、Trametes versicolorが似て見えることがありますが、主に広葉樹に発生し、より鮮やかな多色の環紋を持ち、スミレ色味を欠く白色からクリーム色の管孔面を備えます。Bjerkandera adustaは白色の肉との間に暗色の線で隔てられた煙灰色から黒っぽい管孔を持ち、Schizophyllum communeは紫色の管孔ではなく淡色で縦に裂けたひだ状のしわを持ちます。",
+      "notes": "針葉樹の辺材に白色腐朽を引き起こし、Antrodiella parasiticaやSkeletocutis carneogriseaなどの特殊な木材生息菌の宿主となります。分子系統解析および交配試験では分布域全体でかなりの遺伝的変異が明らかになっており、複数の隠蔽種が含まれている可能性が示唆されています。",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "ko": {
+      "label": "옷솔버섯",
+      "description": "죽은 침엽수재 위에서 겹쳐진 층을 이루거나 서로 합쳐진 배착성 반점 형태로 자라며 백색부후를 일으키는 일년생 부생성 구멍장이버섯입니다. 북반구 전역에 널리 분포하며, 영국, 아일랜드, 유럽 대륙 및 북아메리카 전역에서 흔하고 온대 아시아까지 분포가 이어집니다.",
+      "cap": "개개의 갓은 너비 1–4 cm(간혹 최대 5 cm)이고 목재에서 최대 2–3 cm 돌출하며 두께는 1–4 mm(가장 흔하게는 1–2 mm)입니다. 빽빽하게 겹친 선반 모양으로 자라거나 옆으로 서로 합쳐지며, 쓰러진 줄기와 가지의 아랫면에서는 배착성 또는 반배착성 판 모양으로 자주 퍼집니다. 반원형에서 부채꼴이며 얇고 물결 모양이거나 얕게 갈라진 날카로운 가장자리를 가집니다. 윗면은 건조하고 울퉁불퉁하며 고운 털에서 펠트 질감이고, 희끄무레한 색, 연한 회색에서 짙은 회색, 옅은 갈색 계열의 동심원상 고리 무늬를 띱니다. 새로 자라는 가장자리는 흔히 보라색이나 자주색 기운을 띠는 반면, 오래된 갓은 풍화되어 더 매끄러워지고 특히 기부 부근에서 조류에 의해 녹색으로 물드는 경우가 많습니다.",
+      "hymenium": "구멍 표면은 어리고 신선할 때 선명한 보라색에서 밝은 자주색을 띠며 특히 가장자리 부근에서 두드러지다가, 나이가 들면서 점차 라일락색, 회색빛, 황토색 또는 적갈색으로 바래고 만져도 변색하지 않습니다. 구멍은 처음에 원형에서 각형이며 1 mm당 2–5개(전형적으로 1 mm당 2–4개)이고, 관은 깊이 1–3 mm(간혹 최대 5 mm)로 짧으나, 나이가 들거나 갓이 없는 배착성 부분에서는 곧 찢어져 깊게 갈라진 이빨 모양으로 변합니다. 담자기는 곤봉형이며 4포자성이고 크기는 13–20 × 5–6 µm이며 기부에 꺾쇠연결이 있습니다. 자실층 낭상체는 풍부하고 곤봉형에서 원통형이며 크기는 20–30 × 3–10 µm이고 끝에 흔히 결정이 덮여 있습니다.",
+      "stipe": "없습니다. 자실체는 대가 없는 무병성으로, 목재에 넓게 직접 부착하거나 기질 표면에 납작하게 퍼집니다.",
+      "flesh": "매우 얇고(1–2 mm) 신선할 때는 질기고 유연하며 가죽질이지만 마르면 단단하고 부서지기 쉬워집니다. 색상은 희끄무레한 색에서 연한 갈색 또는 희미한 자주색을 띠며 이중층 구조(위층은 희끄무레하고 아래층은 황갈색)이고 뚜렷한 냄새나 맛은 없습니다. KOH 반응은 음성입니다. 균사계는 이균사형으로, 두꺼운 벽을 가지며 꺾쇠연결이 없는 골격균사와 얇은 벽을 가지며 꺾쇠연결이 있는 생식균사로 구성됩니다.",
+      "sporePrint": "흰색에서 크림빛 흰색입니다. 담자포자는 원통형에서 좁은 타원형이며 흔히 약간 굽어 있고(소시지형) 매끄러우며 얇은 벽을 가지고 무색투명하며 비아밀로이드이고, 크기는 6–8.5 × 2–3 µm(간혹 최대 9 × 4 µm)입니다.",
+      "habitat": "쓰러진 통나무, 그루터기, 가지 등 죽었거나 죽어가는 침엽수재—특히 전나무류, 가문비나무류, 소나무류, 그리고 간혹 낙엽송류나 향나무류—에서 자라는 부생성 버섯이며, 죽은 활엽수재에서는 매우 드뭅니다. 조건이 알맞으면 연중 내내 자실체를 형성하며 가을과 온화한 겨울의 서늘한 시기에 절정을 이룹니다. 일년생이지만 오래된 자실체 위에 간혹 새로운 갓이 다시 자라기도 합니다.",
+      "uses": "식용 부적합합니다. 얇고 질기며 가죽질인 자실체는 식용 가치가 없습니다.",
+      "confusion": "Trichaptum biforme는 색상과 이빨 모양 구멍의 발달 면에서 거의 흡사하지만, 침엽수재가 아닌 활엽수재에서 자라며 전형적으로 약간 더 크고 얇으며 더 부채꼴인 갓을 형성합니다. Trichaptum fuscoviolaceum 역시 죽은 침엽수, 특히 소나무류에 서식하지만, 어린 가장자리 부근에 규칙적인 원형 또는 각형 구멍을 만드는 대신 처음부터 뚜렷한 이빨 모양에서 주름살 모양의 가시를 발달시킵니다. 아한대 지역의 죽은 낙엽송류와 미국낙엽송에서 발견되는 Trichaptum laricinum은 아랫면이 주름살 모양이거나 방사상으로 틈이 갈라진 형태입니다. 위에서 보았을 때 Trametes versicolor가 비슷해 보일 수 있으나, 주로 활엽수에서 자라며 더 선명한 다채로운 고리 무늬를 지니고 보라색 기운 없이 흰색에서 크림색인 구멍 표면을 가집니다. Bjerkandera adusta는 흰 살과 어두운 선으로 구분되는 연회색에서 흑색을 띤 구멍을 가지며, Schizophyllum commune는 보라색 구멍이 아니라 연한 색의 갈라진 주름살 모양 주름을 가집니다.",
+      "notes": "침엽수 변재에 백색부후를 일으키며 Antrodiella parasitica와 Skeletocutis carneogrisea 같은 특수 목재 서식 균류의 숙주 역할을 합니다. 분자생물학적 연구와 교배 연구에서는 분포 범위 전반에 걸쳐 상당한 유전적 변이가 나타나, 둘 이상의 은폐종이 관여하고 있을 가능성이 시사됩니다.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "lt": {
+      "label": "eglinė kempelė",
+      "description": "Vienmetis saprotrofinis kempininis grybas, augantis čerpiškomis eilėmis arba susiliejusiomis išsikėtojusiomis dėmėmis ant negyvos spygliuočių medienos ir sukeliantis baltąjį puvinį. Plačiai paplitęs Šiaurės pusrutulyje, dažnas visoje Didžiojoje Britanijoje, Airijoje, žemyninėje Europoje ir Šiaurės Amerikoje, taip pat siekia vidutinio klimato Aziją.",
+      "cap": "Atskiros kepurėlės yra 1–4 cm pločio (kartais iki 5 cm) ir išsikiša nuo medienos iki 2–3 cm. Jų storis yra 1–4 mm (dažniausiai 1–2 mm). Jos auga tankiomis, viena kitą dengiančiomis lentynėlėmis arba suauga šonais ir dažnai išplinta kaip prisiglaudę ar atlinkę lakštai apatinėje nuvirtusių kamienų ir šakų pusėje. Pusapvalės iki vėduokliškos, plonu, banguotu arba skiautėtu aštriu kraštu; viršutinis paviršius sausas, gumbuotas ir smulkiai plaukuotas iki veltiniško, koncentriškai juostuotas balsvais, šviesiai iki tamsiai pilkais ir šviesiai rusvais atspalviais. Šviežiai augantys kraštai dažnai būna violetinio ar purpurinio atspalvio, o senesnės kepurėlės nudūla lygesnės ir dėl dumblių neretai pažaliuoja, ypač ties pagrindu.",
+      "hymenium": "Porų paviršius jauname ir šviežiame amžiuje yra ryškiai violetinis iki skaisčiai purpurinis, ypač ties kraštu, senstant pamažu išblunka iki alyvinio, pilkšvo, ochrinio arba rausvai rudo, o liečiamas spalvos nekeičia. Poros iš pradžių apvalios iki kampuotų, po 2–5 viename mm (paprastai 2–4 viename mm), su trumpais 1–3 mm gylio vamzdeliais (kartais iki 5 mm), kurie greitai suskyla ir senstant arba ant bekepurių išsikėtojusių dalių tampa giliai sukarpyti ir dantyti. Bazidijos buožiškos, ketursporės, 13–20 × 5–6 µm, su sąsagomis ties pagrindu; himenio cistidės gausios, buožiškos iki cilindriškos, 20–30 × 3–10 µm, viršūnėje dažnai apaugusios kristalais.",
+      "stipe": "Nėra; vaisiakūniai bekočiai, plačiai priaugę tiesiai prie medienos arba plokščiai išplitę ant substrato.",
+      "flesh": "Labai plona (1–2 mm), šviežia yra tąsi, lanksti ir odiška, džiūdama tampa standi ir trapi; balsva iki šviesiai rusvos ar silpnai purpurinės spalvos, dvisluoksnė (viršutinis sluoksnis balsvas, apatinis gelsvai rudas), be išskirtinio kvapo ar skonio. Reakcija su KOH neigiama. Hifų sistema dimitinė, sudaryta iš storasienių skeletinių hifų be sąsagų ir plonasienių generatyvinių hifų su sąsagomis.",
+      "sporePrint": "Baltas iki kreminės baltos spalvos. Bazidiosporos cilindriškos iki siaurai elipsiškų, dažnai lengvai išlenktos (alantoidinės), lygios, plonasienės, hialininės, neamiloidinės, 6–8,5 × 2–3 µm dydžio (kartais iki 9 × 4 µm).",
+      "habitat": "Saprotrofas ant negyvos ar džiūstančios spygliuočių medienos — nuvirtusių rąstų, kelmų ir šakų — ypač kėnių, eglių ir pušų, rečiau maumedžių ar kadagių; labai retai ant negyvos lapuočių medienos. Palankiomis sąlygomis vaisiakūniai auga ištisus metus, pasiekdami piką vėsesniais rudens mėnesiais ir švelnią žiemą. Nors rūšis vienmetė, ant senų vaisiakūnių kartais išauga naujos kepurėlės.",
+      "uses": "Nevalgomas; ploni, tąsūs ir odiški vaisiakūniai neturi kulinarinės vertės.",
+      "confusion": "Trichaptum biforme spalva ir dantytų porų raida atrodo beveik identiškai, tačiau auga ant lapuočių, o ne spygliuočių medienos ir paprastai sudaro šiek tiek didesnes, plonesnes, labiau vėduokliškas kepurėles. Trichaptum fuscoviolaceum taip pat apsigyvena ant negyvų spygliuočių, ypač pušų, bet nuo pat pradžių formuoja aiškiai dantytus iki lakšteliškų dygliukus, o ne taisyklingas apvalias ar kampuotas poras prie jauno krašto. Borealiniuose regionuose ant negyvų maumedžių ir amerikinių maumedžių randamos Trichaptum laricinum apatinė pusė yra lakšteliška arba spinduliškai plyšiška. Žvelgiant iš viršaus, panaši gali atrodyti Trametes versicolor, tačiau ji daugiausia auga ant lapuočių, turi ryškesnes įvairiaspalves juostas ir baltą iki kreminės spalvos porų paviršių be violetinių atspalvių. Bjerkandera adusta turi dūmiškai pilkas iki juosvų poras, nuo baltos tramos atskirtas tamsia linija, o Schizophyllum commune vietoj purpurinių porų turi šviesias, skeltas lakšteliškas klostes.",
+      "notes": "Sukelia spygliuočių balanos baltąjį puvinį ir tarnauja kaip šeimininkas specializuotiems medienoje gyvenantiems grybams, tokiems kaip Antrodiella parasitica ir Skeletocutis carneogrisea. Molekuliniai ir kryžminimo tyrimai visame areale atskleidžia didelę genetinę įvairovę, leidžiančią manyti, kad čia gali būti daugiau nei viena kriptinė rūšis.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "lv": {
+      "label": "egļu violetpiepe",
+      "description": "Viengadīga, saprotrofa piepju sēne, kas aug dakstiņveida rindās vai saaugušos, klājeniskos plankumos uz atmirušas skujkoku koksnes, izraisot balto trupi. Plaši izplatīta Ziemeļu puslodē, bieži sastopama visā Lielbritānijā, Īrijā, kontinentālajā Eiropā un Ziemeļamerikā, kā arī sniedzas mērenās joslas Āzijā.",
+      "cap": "Atsevišķas cepurītes ir 1–4 cm platas (reizēm līdz 5 cm) un izvirzās no koksnes līdz 2–3 cm. To biezums ir 1–4 mm (visbiežāk 1–2 mm). Tās aug blīvos, pārklājošos plauktos vai saaug sāniem un bieži izplešas kā klājeniskas vai atliektas plātnes uz kritušu stumbru un zaru apakšpuses. Pusapaļas līdz vēdekļveidīgas ar plānu, viļņainu vai daivainu asu malu; virspuse ir sausa, kunkulaina un smalki mataina līdz tūbaina, koncentriski joslaina bālganos, gaiši līdz tumši pelēkos un gaiši brūnganos toņos. Svaigi augošās malas bieži ir ar violetu vai purpurainu nokrāsu, turpretim vecākas cepurītes noberžas gludākas un aļģu dēļ nereti iekrāsojas zaļas, īpaši pie pamatnes.",
+      "hymenium": "Poru virsma jaunībā un svaigā stāvoklī ir koši violeta līdz spilgti purpuraina, īpaši pie malas, ar vecumu pakāpeniski izbalējot līdz ceriņkrāsai, pelēcīgai, okerkrāsai vai sarkanbrūnai, un pieskaroties nemaina krāsu. Poras sākumā ir apaļas līdz stūrainas, pa 2–5 uz mm (parasti 2–4 uz mm), ar īsiem 1–3 mm dziļiem stobriņiem (reizēm līdz 5 mm), kas drīz vien sašķeļas un ar vecumu vai uz daļām bez cepurītes kļūst dziļi saplosīti un zobveida. Bazīdijas ir vālesveida, ar četrām sporām, 13–20 × 5–6 µm, ar skavu pie pamatnes; himēnija cistīdas ir bagātīgas, vālesveida līdz cilindriskas, 20–30 × 3–10 µm, galotnē bieži klātas ar kristāliem.",
+      "stipe": "Nav; augļķermeņi ir sēdoši, plaši piestiprināti tieši pie koksnes vai plakaniski izklāti pa substrātu.",
+      "flesh": "Ļoti plāns (1–2 mm), svaigs ir sīksts, elastīgs un ādains, izžūstot kļūst ciets un trausls; bālgans līdz gaiši brūngans vai vāji purpurains, divslāņains (augšējais slānis bālgans, apakšējais dzeltenbrūns), bez izteiktas smaržas vai garšas. Ar KOH negatīva reakcija. Hifu sistēma ir dimītiska, veidota no biezsienu skeleta hifām bez skavām un plānsienu ģeneratīvām hifām ar skavām.",
+      "sporePrint": "Balts līdz krēmbalts. Bazīdijsporas ir cilindriskas līdz šauri elipsoīdas, bieži viegli izliektas (alantoīdas), gludas, plānsienu, hialīnas, neamiloīdas, 6–8,5 × 2–3 µm lielas (reizēm līdz 9 × 4 µm).",
+      "habitat": "Saprotrofa uz atmirušas vai mirstošas skujkoku koksnes — kritušiem stumbriem, celmiem un zariem — īpaši uz balteglēm, eglēm un priedēm, retāk uz lapeglēm vai kadiķiem; ļoti reti uz atmirušas lapu koku koksnes. Labvēlīgos apstākļos augļķermeņus veido visu gadu, sasniedzot maksimumu vēsākajos rudens mēnešos un maigā ziemā. Lai gan suga ir viengadīga, uz veciem augļķermeņiem dažkārt izaug jaunas cepurītes.",
+      "uses": "Neēdama; plānajiem, sīkstajiem un ādainajiem augļķermeņiem nav kulināras vērtības.",
+      "confusion": "Trichaptum biforme pēc krāsas un zobaino poru attīstības izskatās gandrīz identiska, taču aug uz lapu koku, nevis skujkoku koksnes un parasti veido nedaudz lielākas, plānākas un vēdekļveidīgākas cepurītes. Trichaptum fuscoviolaceum arī apdzīvo atmirušus skujkokus, īpaši priedes, bet jau no sākuma attīsta izteikti zobainus līdz lapiņveida dzelonīšus, nevis regulāras apaļas vai stūrainas poras pie jaunās malas. Boreālajos reģionos uz atmirušām lapeglēm un Amerikas lapeglēm sastopamajai Trichaptum laricinum apakšpuse ir lapiņveida vai radiāli spraugveida. Skatoties no augšpuses, līdzīga var šķist Trametes versicolor, taču tā pārsvarā aug uz lapu kokiem, tai ir košāk daudzkrāsainas joslas un balta līdz krēmkrāsas poru virsma bez violetiem toņiem. Sugai Bjerkandera adusta ir dūmaini pelēkas līdz melnganas poras, ko no baltā mīkstuma atdala tumša līnija, savukārt Schizophyllum commune purpuraino poru vietā ir bālas, šķeltas lapiņveida krokas.",
+      "notes": "Izraisa skujkoku aplievas balto trupi un kalpo par saimniekorganismu specializētām koksnē dzīvojošām sēnēm, piemēram, Antrodiella parasitica un Skeletocutis carneogrisea. Molekulārie un krustošanas pētījumi visā izplatības areālā atklāj ievērojamu ģenētisko mainību, kas liek domāt, ka varētu būt iesaistīta vairāk nekā viena kriptiskā suga.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "nl": {
+      "label": "paarse dennenzwam",
+      "names": [
+        "paarse dennezwam"
+      ],
+      "description": "Een eenjarige, saprotrofe buisjeszwam die in dakpansgewijs over elkaar groeiende rijen of samenvloeiende, resupinate plakkaten op dood naaldhout groeit en witrot veroorzaakt. De soort is wijdverbreid op het noordelijk halfrond, komt algemeen voor in Groot-Brittannië, Ierland, continentaal Europa en Noord-Amerika, en reikt tot in gematigd Azië.",
+      "cap": "De afzonderlijke hoeden zijn 1–4 cm (soms tot 5 cm) breed en steken tot 2–3 cm uit het hout. Ze zijn 1–4 mm dik (meestal 1–2 mm). Ze groeien in dichte, elkaar overlappende consoles of vergroeien zijdelings en breiden zich aan de onderzijde van gevallen stammen en takken vaak uit als resupinate of effuus-reflexe korsten. De hoeden zijn halfrond tot waaiervormig met een dunne, golvende of gelobde, scherpe rand; de bovenzijde is droog, bobbelig en fijn harig tot viltig, concentrisch gezoneerd in witachtige, bleek- tot donkergrijze en lichtbruinachtige tinten. Verse groeiranden zijn vaak violet of paarsachtig getint, terwijl oudere hoeden gladder verweren en vooral nabij de basis vaak groen verkleurd zijn door algen.",
+      "hymenium": "Het poriënoppervlak is in jonge en verse toestand helder violet tot fel paars, vooral nabij de rand, verbleekt met de leeftijd geleidelijk tot lila, grijsachtig, okerkleurig of roodbruin en verkleurt niet bij aanraking. De poriën zijn aanvankelijk rond tot hoekig, 2–5 per mm (doorgaans 2–4 per mm), met korte buisjes van 1–3 mm (soms tot 5 mm) diep, en scheuren al snel in, waardoor ze bij ouderdom of op hoedloze, resupinate delen diep ingesneden en tandvormig worden. De basidiën zijn knotsvormig, 4-sporig, 13–20 × 5–6 µm, met basale gespen; hymeniale cystiden zijn talrijk, knotsvormig tot cilindrisch, 20–30 × 3–10 µm, en aan de top vaak bezet met kristallen.",
+      "stipe": "Ontbreekt; de vruchtlichamen zijn zittend, breed rechtstreeks op het hout aangehecht of vlak over het substraat uitgespreid.",
+      "flesh": "Zeer dun (1–2 mm), taai, buigzaam en leerachtig in verse toestand, stijf en bros wordend bij indrogen; witachtig tot bleek bruinachtig of zwak paarsig, tweelagig (bovenste laag witachtig, onderste laag geelbruin), zonder opvallende geur of smaak. Negatief met KOH. Het hyfensysteem is dimitisch en bestaat uit dikwandige skelethyfen zonder gespen en dunwandige generatieve hyfen met gespen.",
+      "sporePrint": "Wit tot roomwit. De basidiosporen zijn cilindrisch tot smal ellipsoïde, vaak licht gebogen (allantoïde), glad, dunwandig, hyalien, inamyloïde en meten 6–8,5 × 2–3 µm (soms tot 9 × 4 µm).",
+      "habitat": "Saprotroof op dood of stervend naaldhout – gevallen stammen, stronken en takken – vooral op spar, zilverspar en den, en soms op lariks of jeneverbes; zeer zelden op dood loofhout. De zwam vormt onder gunstige omstandigheden het hele jaar door vruchtlichamen, met een piek in de koelere herfstmaanden en zachte winters. Hoewel de soort eenjarig is, groeien er soms nieuwe hoedjes op oude vruchtlichamen.",
+      "uses": "Niet eetbaar; de dunne, taaie, leerachtige vruchtlichamen hebben geen culinaire waarde.",
+      "confusion": "Trichaptum biforme lijkt qua kleur en getande poriënontwikkeling vrijwel identiek, maar groeit op loofhout in plaats van naaldhout en vormt doorgaans iets grotere, dunnere en sterker waaiervormige hoeden. Trichaptum fuscoviolaceum bewoont eveneens dood naaldhout, vooral den, maar ontwikkelt van meet af aan duidelijk tand- tot plaatjesachtige stekels in plaats van regelmatige ronde of hoekige poriën nabij de jonge rand. Trichaptum laricinum, die voorkomt op dode lariks in boreale gebieden, heeft een plaatjesachtige of radiaal spleetvormige onderzijde. Van bovenaf bekeken kan Trametes versicolor erop lijken, maar die groeit hoofdzakelijk op loofhout, heeft levendiger veelkleurige zones en draagt een wit tot crèmekleurig poriënoppervlak zonder paarse tinten. Bjerkandera adusta heeft rookgrijze tot zwartachtige poriën die door een donkere lijn van het witte vlees zijn gescheiden, en Schizophyllum commune heeft bleke, gespleten plaatjesachtige plooien in plaats van paarse poriën.",
+      "notes": "Veroorzaakt witrot in het spinthout van naaldbomen en dient als gastheer voor gespecialiseerde houtbewonende zwammen zoals Antrodiella parasitica en Skeletocutis carneogrisea. Moleculaire studies en kruisingsproeven wijzen op aanzienlijke genetische variatie binnen het verspreidingsgebied, wat suggereert dat er mogelijk meer dan één cryptische soort betrokken is.",
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Paarse_dennenzwam"
+      ]
+    },
+    "no": {
+      "label": "fiolkjuke",
+      "description": "En ettårig, saprotrof kjuke som vokser i taklagte rekker eller sammenvokste, resupinate flak på død barved og forårsaker hvitråte. Den er vidt utbredt på den nordlige halvkule, er vanlig i hele Storbritannia, Irland, det kontinentale Europa og Nord-Amerika, og strekker seg også inn i tempererte deler av Asia.",
+      "cap": "Enkelthattene er 1–4 cm (av og til opptil 5 cm) brede og stikker opptil 2–3 cm ut fra veden. De er 1–4 mm tykke (vanligst 1–2 mm). De vokser i tette, overlappende hylleformer eller smelter sammen sideveis og brer seg ofte ut som resupinate eller effus-reflekse matter på undersiden av falne stammer og greiner. Hattene er halvsirkel- til vifteformede med en tynn, bølget eller lappet, skarp kant; oversiden er tørr, ujevn til knudrete og fint håret til filtet, konsentrisk sonert i hvitaktige, blek- til mørkegrå og lysebrune nyanser. Friske vekstkanter har ofte et fiolett eller purpur skjær, mens eldre hatter forvitrer glattere og ofte farges grønne av alger, særlig nær basis.",
+      "hymenium": "Porelaget er livlig fiolett til klart purpur når det er ungt og friskt, særlig nær kanten, blekner gradvis med alderen til lilla, gråaktig, oker eller rødbrun og misfarges ikke ved berøring. Porene er først avrundede til kantede, 2–5 per mm (typisk 2–4 per mm), med korte rør på 1–3 mm (av og til opptil 5 mm) i dybde, og sprekker snart opp slik at de med alderen eller på hattløse resupinate partier blir dypt opprevede og tannlignende. Basidiene er kølleformede, 4-sporede, 13–20 × 5–6 µm, med basale bøyler; hymenialcystidene er tallrike, kølleformede til sylindriske, 20–30 × 3–10 µm, ofte dekket av krystaller i spissen.",
+      "stipe": "Mangler; fruktlegemene er ustilkede, bredt festet direkte til veden eller utbredt flatt over substratet.",
+      "flesh": "Svært tynt (1–2 mm), seigt, bøyelig og læraktig som ferskt og blir stivt og sprøtt ved tørking; hvitaktig til blekt brunaktig eller svakt purpur, tolagig (øvre lag hvitaktig, nedre lag gulbrunt), uten spesiell lukt eller smak. Negativ med KOH. Hyfesystemet er dimitisk og består av tykkveggede skjeletthyfer uten bøyler og tynnveggede generative hyfer med bøyler.",
+      "sporePrint": "Hvitt til fløtehvitt. Basidiosporene er sylindriske til smalt ellipsoidiske, ofte svakt krummede (allantoide), glatte, tynnveggede, hyaline, inamyloide og måler 6–8,5 × 2–3 µm (av og til opptil 9 × 4 µm).",
+      "habitat": "Saprotrof på død eller døende barved – falne stammer, stubber og greiner – særlig edelgran, gran og furu, og av og til lerk eller einer; svært sjelden på død løvved. Den danner fruktlegemer året rundt når forholdene er gunstige, med en topp i de kjøligere høstmånedene og milde vintre. Selv om den er ettårig, vokser det av og til nye hatter ut på gamle fruktlegemer.",
+      "uses": "Ikke matsopp; de tynne, seige, læraktige fruktlegemene har ingen kulinarisk verdi.",
+      "confusion": "Trichaptum biforme ser nesten identisk ut i farge og tannet poreutvikling, men vokser på løvved fremfor barved og danner typisk litt større, tynnere og mer vifteformede hatter. Trichaptum fuscoviolaceum lever også på død barved, særlig furu, men utvikler tydelig tann- til skivelignende pigger helt fra starten i stedet for regelmessige runde eller kantede porer nær den unge kanten. Trichaptum laricinum, som finnes på død lerk i boreale strøk, har en skiveformet eller radiært spaltet underside. Sett ovenfra kan Trametes versicolor virke lik, men den vokser hovedsakelig på løvved, har kraftigere flerfargede soner og har et hvitt til kremfarget porelag uten fiolette toner. Bjerkandera adusta har røykgrå til svartaktige porer atskilt fra det hvite kjøttet av en mørk linje, og Schizophyllum commune har bleke, spaltede skivelignende folder i stedet for purpur porer.",
+      "notes": "Forårsaker hvitråte i yteveden hos bartrær og fungerer som vert for spesialiserte vedboende sopper som Antrodiella parasitica og Skeletocutis carneogrisea. Molekylære studier og paringsforsøk avslører betydelig genetisk variasjon på tvers av utbredelsesområdet, noe som tyder på at mer enn én kryptisk art kan være involvert.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "pl": {
+      "label": "niszczyk iglastodrzewny",
+      "description": "Jednoroczny grzyb saprotroficzny o rurkowym hymenoforze, rosnący w dachówkowatych skupieniach lub w postaci zlanych, rozpostartych płatów na martwym drewnie drzew iglastych i wywołujący jego białą zgniliznę. Szeroko rozpowszechniony na półkuli północnej, pospolity w Wielkiej Brytanii, Irlandii, kontynentalnej Europie i Ameryce Północnej, sięga również do strefy umiarkowanej Azji.",
+      "cap": "Pojedyncze kapelusze mają 1–4 cm szerokości (wyjątkowo do 5 cm), odstają od drewna na 2–3 cm i mają 1–4 mm grubości (najczęściej 1–2 mm). Rosną w gęstych, dachówkowato ułożonych półkach lub zrastają się bokami, a na spodniej stronie powalonych pni i gałęzi często rozpościerają się jako płaty rozpostarte albo rozpostarto-odgięte. Są półkoliste do wachlarzowatych, z cienkim, falistym lub klapowanym, ostrym brzegiem; górna powierzchnia jest sucha, guzkowata i drobno owłosiona do filcowatej, koncentrycznie strefowana w odcieniach białawych, blado- do ciemnoszarych oraz jasnobrunatnych. Świeże, rosnące brzegi mają często fioletowy lub purpurowy odcień, natomiast starsze kapelusze wietrzeją, stają się gładsze i bywają często zazielenione przez glony, zwłaszcza u podstawy.",
+      "hymenium": "Powierzchnia porów u młodych i świeżych owocników jest żywo fioletowa do jaskrawopurpurowej, zwłaszcza przy brzegu, z wiekiem stopniowo płowieje do liliowej, szarawej, ochrowej lub czerwonobrązowej i nie sinieje przy dotyku. Pory są początkowo okrągławe do kanciastych, 2–5 na mm (zwykle 2–4 na mm), z krótkimi rurkami głębokości 1–3 mm (wyjątkowo do 5 mm), które wkrótce pękają i z wiekiem lub na bezkapeluszowych częściach rozpostartych stają się głęboko postrzępione i ząbkowate. Podstawki są maczugowate, czterozarodnikowe, 13–20 × 5–6 µm, ze sprzążkami u podstawy; cystydy hymenialne są liczne, maczugowate do cylindrycznych, 20–30 × 3–10 µm, często inkrustowane kryształkami na wierzchołku.",
+      "stipe": "Brak; owocniki są siedzące, przyrośnięte szeroko bezpośrednio do drewna albo rozpostarte płasko na podłożu.",
+      "flesh": "Bardzo cienki (1–2 mm), za świeża łykowaty, giętki i skórzasty, po wyschnięciu sztywny i kruchy; białawy do jasnobrązowawego lub słabo fioletowawego, dwuwarstwowy (warstwa górna biaława, dolna żółtobrązowa), bez wyraźnego zapachu i smaku. Z KOH reaguje ujemnie. Układ strzępkowy jest dimityczny, złożony z grubościennych strzępek szkieletowych bez sprzążek oraz cienkościennych strzępek generatywnych ze sprzążkami.",
+      "sporePrint": "Biały do kremowobiałego. Zarodniki podstawkowe są cylindryczne do wąsko elipsoidalnych, często lekko wygięte (alantoidalne), gładkie, cienkościenne, bezbarwne (hialinowe), nieamyloidalne i mierzą 6–8,5 × 2–3 µm (wyjątkowo do 9 × 4 µm).",
+      "habitat": "Saprotroficzny na martwym lub zamierającym drewnie drzew iglastych — powalonych pniach, pniakach i gałęziach — zwłaszcza jodły, świerka i sosny, sporadycznie modrzewia lub jałowca; bardzo rzadko na martwym drewnie drzew liściastych. Owocnikuje przez cały rok, gdy warunki są sprzyjające, ze szczytem w chłodniejszych miesiącach jesieni i łagodnej zimy. Mimo że jest gatunkiem jednorocznym, na starych owocnikach wyrastają czasem nowe kapelusze.",
+      "uses": "Niejadalny; cienkie, łykowate i skórzaste owocniki nie mają żadnej wartości kulinarnej.",
+      "confusion": "Trichaptum biforme wygląda niemal identycznie pod względem barwy i powstawania ząbkowatych porów, lecz rośnie na drewnie drzew liściastych zamiast iglastych i zwykle tworzy nieco większe, cieńsze, bardziej wachlarzowate kapelusze. Trichaptum fuscoviolaceum również zasiedla martwe drzewa iglaste, szczególnie sosny, ale od samego początku wykształca wyraźnie ząbkowate do blaszkowatych kolce zamiast regularnych okrągłych lub kanciastych porów przy młodym brzegu. Trichaptum laricinum, występujący w strefie borealnej na martwym drewnie modrzewia (w tym modrzewia amerykańskiego), ma spód blaszkowaty lub promieniście szczelinowaty. Patrząc z góry, podobnie może wyglądać Trametes versicolor, jednak rośnie on głównie na drzewach liściastych, ma bardziej żywo wielobarwne strefy i biały do kremowego hymenofor bez fioletowych tonów. Bjerkandera adusta ma dymnoszare do czarniawych pory oddzielone od białego miąższu ciemną linią, a Schizophyllum commune ma jasne, podłużnie rozszczepione fałdy przypominające blaszki zamiast fioletowych porów.",
+      "notes": "Wywołuje białą zgniliznę drewna bielastego drzew iglastych i służy jako żywiciel dla wyspecjalizowanych grzybów nadrzewnych, takich jak Antrodiella parasitica i Skeletocutis carneogrisea. Badania molekularne i testy krzyżowania wykazują znaczną zmienność genetyczną w obrębie zasięgu, co sugeruje, że w grę może wchodzić więcej niż jeden gatunek kryptyczny.",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Niszczyk_iglastodrzewny",
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "pt": {
+      "description": "Políporo anual e saprotrófico que cresce em prateleiras sobrepostas ou em manchas ressupinadas fundidas sobre madeira morta de coníferas, provocando uma podridão branca. Amplamente distribuído pelo Hemisfério Norte, é comum na Grã-Bretanha, na Irlanda, na Europa continental e na América do Norte, estendendo-se também à Ásia temperada.",
+      "cap": "Os chapéus individuais têm 1–4 cm de largura (ocasionalmente até 5 cm), projetando-se até 2–3 cm a partir da madeira. A espessura é de 1–4 mm (mais frequentemente 1–2 mm). Crescem em prateleiras densas e sobrepostas ou fundem-se lateralmente, estendendo-se com frequência como lâminas ressupinadas ou efuso-refletidas na face inferior de troncos e ramos caídos. Semicirculares a flabeliformes, com margem fina, ondulada ou lobada e cortante, apresentam uma superfície superior seca, irregular e finamente pilosa a aveludada, zonada concentricamente em tons esbranquiçados, cinzento-pálidos a escuros e acastanhados claros. As margens jovens em crescimento são frequentemente tingidas de violeta ou púrpura, enquanto os chapéus mais velhos se tornam mais lisos com a meteorização e ficam muitas vezes manchados de verde por algas, sobretudo junto à base.",
+      "hymenium": "A superfície porosa é violeta-viva a púrpura-brilhante quando jovem e fresca, sobretudo perto da margem, desvanecendo gradualmente com a idade para lilás, acinzentada, ocrácea ou castanho-avermelhada, e não mancha ao toque. Os poros são inicialmente arredondados a angulosos, 2–5 por mm (tipicamente 2–4 por mm), com tubos curtos de 1–3 mm de profundidade (ocasionalmente até 5 mm), fendendo-se rapidamente e tornando-se profundamente lacerados e dentiformes com a idade ou nas porções ressupinadas sem chapéu. Os basídios são clavados, tetraspóricos, de 13–20 × 5–6 µm, com fíbulas basais; os cistídios himeniais são abundantes, clavados a cilíndricos, de 20–30 × 3–10 µm, frequentemente incrustados de cristais no ápice.",
+      "stipe": "Ausente; os corpos frutíferos são sésseis, largamente fixos diretamente à madeira ou estendidos planos sobre o substrato.",
+      "flesh": "Muito fina (1–2 mm), tenaz, flexível e coriácea quando fresca, tornando-se rígida e quebradiça ao secar; esbranquiçada a acastanhada pálida ou ligeiramente arroxeada, dúplex (camada superior esbranquiçada, camada inferior castanho-amarelada), sem odor nem sabor distintos. Negativa com KOH. O sistema hifal é dimítico, composto por hifas esqueléticas de parede espessa e sem fíbulas e hifas generativas de parede fina e com fíbulas.",
+      "sporePrint": "Branca a branco-creme. Os basidiósporos são cilíndricos a estreitamente elipsoides, frequentemente ligeiramente encurvados (alantoides), lisos, de parede fina, hialinos, inamiloides, medindo 6–8,5 × 2–3 µm (ocasionalmente até 9 × 4 µm).",
+      "habitat": "Saprotrófico em madeira morta ou moribunda de coníferas — troncos caídos, cepos e ramos — especialmente abeto, espruce e pinheiro, e ocasionalmente lariço ou zimbro; muito raramente em madeira morta de folhosas. Frutifica durante todo o ano sempre que as condições são favoráveis, com pico nos meses mais frescos do outono e em invernos amenos. Embora seja anual, ocasionalmente voltam a crescer novos chapéus sobre corpos frutíferos antigos.",
+      "uses": "Não comestível; os corpos frutíferos finos, tenazes e coriáceos não têm valor culinário.",
+      "confusion": "Trichaptum biforme tem aspeto quase idêntico na cor e no desenvolvimento dentado dos poros, mas cresce em madeira de folhosas em vez de coníferas e forma tipicamente prateleiras ligeiramente maiores, mais finas e mais em forma de leque. Trichaptum fuscoviolaceum também habita coníferas mortas, sobretudo pinheiro, mas desenvolve desde o início espinhos nitidamente dentados a lamelares em vez de poros regulares arredondados ou angulosos junto à margem jovem. Trichaptum laricinum, encontrado em lariço e lariço-americano mortos em regiões boreais, tem uma face inferior lamelada ou com fendas radiais. Visto de cima, Trametes versicolor pode parecer semelhante, mas cresce predominantemente em folhosas, apresenta zonas multicoloridas mais vivas e possui uma superfície porosa branca a creme sem tons violeta. Bjerkandera adusta tem poros cinzento-fumados a enegrecidos separados da carne branca por uma linha escura, e Schizophyllum commune apresenta pregas lameliformes pálidas e fendidas em vez de poros púrpura.",
+      "notes": "Provoca uma podridão branca no alburno de coníferas e serve de hospedeiro a fungos lignícolas especializados como Antrodiella parasitica e Skeletocutis carneogrisea. Estudos moleculares e de compatibilidade revelam uma variação genética considerável ao longo da sua área de distribuição, sugerindo que pode estar envolvida mais do que uma espécie críptica.",
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Polipor anual, saprotrof, care crește în console suprapuse sau în plăci resupinate fuzionate pe lemn mort de conifere, provocând un putregai alb. Larg răspândit în emisfera nordică, este comun în Marea Britanie, Irlanda, Europa continentală și America de Nord, extinzându-se și în Asia temperată.",
+      "cap": "Pălăriile individuale au 1–4 cm lățime (ocazional până la 5 cm) și ies cu până la 2–3 cm din lemn. Au 1–4 mm grosime (cel mai adesea 1–2 mm). Cresc în etaje dense, suprapuse, sau fuzionează lateral și se întind frecvent ca straturi resupinate sau efuz-reflexe pe partea inferioară a trunchiurilor și ramurilor căzute. Semicirculare până la în formă de evantai, cu marginea subțire, ondulată sau lobată și tăioasă, au suprafața superioară uscată, denivelată și fin păroasă până la pâsloasă, zonată concentric în nuanțe albicioase, gri-pal până la gri-închis și brun-deschis. Marginile tinere aflate în creștere sunt adesea nuanțate cu violet sau purpuriu, în timp ce pălăriile bătrâne devin mai netede sub acțiunea intemperiilor și sunt frecvent pătate în verde de alge, mai ales spre bază.",
+      "hymenium": "Suprafața porilor este violet-intens până la purpuriu-aprins când este tânără și proaspătă, mai ales spre margine, decolorându-se treptat odată cu vârsta spre liliachiu, cenușiu, ocru sau brun-roșcat, și nu se pătează la atingere. Porii sunt la început rotunjiți până la unghiulari, 2–5 pe mm (de obicei 2–4 pe mm), cu tuburi scurte de 1–3 mm adâncime (ocazional până la 5 mm), despicându-se curând și devenind adânc lacerați și dințați odată cu vârsta sau pe porțiunile resupinate fără pălărie. Bazidiile sunt clavate, cu 4 spori, de 13–20 × 5–6 µm, cu anse bazale; cistidele himeniale sunt abundente, clavate până la cilindrice, de 20–30 × 3–10 µm, adesea încrustate cu cristale la vârf.",
+      "stipe": "Absent; corpurile fructifere sunt sesile, prinse lat direct de lemn sau întinse plat pe substrat.",
+      "flesh": "Foarte subțire (1–2 mm), rezistentă, flexibilă și pieloasă în stare proaspătă, devenind rigidă și casantă la uscare; albicioasă până la brun-pal sau slab purpurie, duplexă (stratul superior albicios, stratul inferior brun-gălbui), fără miros sau gust distinctiv. Negativă cu KOH. Sistemul hifal este dimitic, format din hife scheletice cu pereți groși, fără anse, și hife generative cu pereți subțiri și cu anse.",
+      "sporePrint": "Albă până la alb-crem. Bazidiosporii sunt cilindrici până la îngust elipsoidali, adesea ușor curbați (alantoizi), netezi, cu pereți subțiri, hialini, inamiloizi, măsurând 6–8,5 × 2–3 µm (ocazional până la 9 × 4 µm).",
+      "habitat": "Saprotrof pe lemn mort sau muribund de conifere — bușteni căzuți, cioate și ramuri — în special brad, molid și pin, și ocazional zadă sau ienupăr; foarte rar pe lemn mort de foioase. Fructifică tot anul ori de câte ori condițiile sunt favorabile, cu un vârf în lunile mai răcoroase de toamnă și iernile blânde. Deși este anual, ocazional cresc console noi pe corpurile fructifere vechi.",
+      "uses": "Necomestibil; corpurile fructifere subțiri, rezistente și pieloase nu au valoare culinară.",
+      "confusion": "Trichaptum biforme are o culoare și o dezvoltare dințată a porilor aproape identice, dar crește pe lemn de foioase, nu de conifere, și formează de obicei console puțin mai mari, mai subțiri și mai în formă de evantai. Trichaptum fuscoviolaceum trăiește și el pe conifere moarte, în special pe pin, dar dezvoltă încă de la început țepi clar dințați până la lameliformi, în locul porilor regulați rotunzi sau unghiulari de lângă marginea tânără. Trichaptum laricinum, întâlnit pe zadă și zadă americană moartă în regiunile boreale, are o față inferioară lamelată sau cu fante radiale. Privit de sus, Trametes versicolor poate părea asemănător, însă crește predominant pe foioase, are zone multicolore mai vii și poartă o suprafață a porilor albă până la crem, fără tonuri violete. Bjerkandera adusta are pori gri-fumurii până la negricioși, separați de carnea albă printr-o linie întunecată, iar Schizophyllum commune are pliuri lameliforme pale și despicate, nu pori purpurii.",
+      "notes": "Provoacă un putregai alb al alburnului de conifere și servește drept gazdă pentru ciuperci lignicole specializate precum Antrodiella parasitica și Skeletocutis carneogrisea. Studiile moleculare și de împerechere relevă o variație genetică considerabilă pe întreg arealul său, sugerând că ar putea fi implicată mai mult de o specie criptică.",
+      "sourceUrls": []
+    },
+    "ru": {
+      "label": "трихаптум еловый",
+      "description": "Однолетний сапротрофный трутовик, растущий черепитчатыми рядами или сливающимися распростертыми участками на мертвой древесине хвойных пород, вызывая белую гниль. Широко распространен в Северном полушарии, обычен по всей Великобритании, Ирландии, континентальной Европе и Северной Америке, а также заходит в умеренную зону Азии.",
+      "cap": "Отдельные шляпки шириной 1–4 см (изредка до 5 см) и выдаются от древесины до 2–3 см. Их толщина составляет 1–4 мм (чаще всего 1–2 мм). Они растут плотными, перекрывающими друг друга полками или срастаются краями и нередко распростираются в виде приросших или распростерто-отогнутых пленок по нижней стороне упавших стволов и ветвей. Полукруглые до вееровидных с тонким, волнистым или лопастным острым краем; верхняя поверхность сухая, бугорчатая и мелковолосистая до войлочной, концентрически зональная в беловатых, от бледно- до темно-серых и светло-буроватых тонах. Свежие растущие края часто с фиолетовым или пурпурным оттенком, тогда как старые шляпки со временем сглаживаются и нередко зеленеют от водорослей, особенно у основания.",
+      "hymenium": "Поверхность пор у молодых и свежих плодовых тел ярко-фиолетовая до насыщенно-пурпурной, особенно у края, с возрастом постепенно выцветает до лиловой, сероватой, охристой или красновато-бурой и не меняет окраску при повреждении. Поры сначала округлые до угловатых, 2–5 на мм (обычно 2–4 на мм), с короткими трубочками глубиной 1–3 мм (изредка до 5 мм), которые вскоре расщепляются и с возрастом или на лишенных шляпок распростертых участках становятся глубоко разорванными и зубовидными. Базидии булавовидные, четырехспоровые, 13–20 × 5–6 мкм, с пряжками у основания; гимениальные цистиды многочисленные, булавовидные до цилиндрических, 20–30 × 3–10 мкм, на вершине часто инкрустированы кристаллами.",
+      "stipe": "Отсутствует; плодовые тела сидячие, широко прикрепленные непосредственно к древесине или плоско распростертые по субстрату.",
+      "flesh": "Очень тонкая (1–2 мм), в свежем состоянии жесткая, гибкая и кожистая, при высыхании становится твердой и ломкой; беловатая до бледно-буроватой или слабо пурпурной, двухслойная (верхний слой беловатый, нижний желтовато-бурый), без выраженного запаха и вкуса. Реакция с КОН отрицательная. Гифальная система димитическая, состоит из толстостенных скелетных гиф без пряжек и тонкостенных генеративных гиф с пряжками.",
+      "sporePrint": "От белого до кремово-белого. Базидиоспоры цилиндрические до узкоэллипсоидных, часто слегка изогнутые (аллантоидные), гладкие, тонкостенные, гиалиновые, неамилоидные, размером 6–8,5 × 2–3 мкм (изредка до 9 × 4 мкм).",
+      "habitat": "Сапротроф на мертвой или отмирающей древесине хвойных пород — валежных стволах, пнях и ветвях — особенно пихты, ели и сосны, реже лиственницы или можжевельника; очень редко на мертвой древесине лиственных пород. Плодоносит круглый год при благоприятных условиях, достигая пика в прохладные осенние месяцы и мягкую зиму. Хотя вид однолетний, на старых плодовых телах иногда вырастают новые шляпки.",
+      "uses": "Несъедобен; тонкие, жесткие и кожистые плодовые тела не имеют пищевой ценности.",
+      "confusion": "Trichaptum biforme выглядит почти идентично по окраске и формированию зубчатых пор, но растет на лиственной, а не на хвойной древесине и обычно образует чуть более крупные, тонкие и более вееровидные шляпки. Trichaptum fuscoviolaceum также обитает на мертвых хвойных породах, особенно на сосне, но с самого начала развивает отчетливо зубчатые до пластинчатых шипы, а не правильные округлые или угловатые поры у молодого края. У Trichaptum laricinum, встречающегося на мертвой лиственнице и американской лиственнице в бореальных регионах, нижняя поверхность пластинчатая или радиально щелевидная. Сверху похожим может казаться Trametes versicolor, но он растет преимущественно на лиственных породах, имеет более яркие разноцветные зоны и белую до кремовой поверхность пор без фиолетовых тонов. Bjerkandera adusta отличается дымчато-серыми до черноватых порами, отделенными от белой мякоти темной линией, а Schizophyllum commune вместо пурпурных пор имеет бледные расщепленные пластинковидные складки.",
+      "notes": "Вызывает белую гниль заболони хвойных пород и служит хозяином для специализированных ксилофильных грибов, таких как Antrodiella parasitica и Skeletocutis carneogrisea. Молекулярные исследования и опыты по скрещиванию выявляют значительную генетическую изменчивость по всему ареалу, что позволяет предполагать наличие более чем одного криптического вида.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "sk": {
+      "label": "ryhovec jedľový",
+      "description": "Jednoročná saprotrofná pórovitá huba, ktorá rastie v strechovito usporiadaných trsoch alebo ako zliate rozliate povlaky na odumretom dreve ihličnanov a spôsobuje bielu hnilobu. Je široko rozšírená na celej severnej pologuli, hojne sa vyskytuje v Británii, Írsku, kontinentálnej Európe aj v Severnej Amerike a zasahuje aj do mierneho pásma Ázie.",
+      "cap": "Jednotlivé klobúky sú 1–4 cm široké (ojedinele až 5 cm), od dreva odstávajú 2–3 cm a sú 1–4 mm hrubé (najčastejšie 1–2 mm). Rastú v hustých strechovitých trsoch alebo sa bočne zrastajú a na spodnej strane padnutých kmeňov a konárov sa často rozprestierajú ako rozliate alebo polorozliate povlaky. Majú polkruhovitý až vejárovitý tvar s tenkým, zvlneným alebo laločnatým ostrým okrajom; vrchný povrch je suchý, hrboľatý a jemne chlpatý až plstnatý, sústredne pásovaný v belavých, svetlo až tmavosivých a svetlohnedastých odtieňoch. Čerstvé rastúce okraje bývajú často fialovkasté až purpurové, zatiaľ čo staršie klobúky zvetrávaním ohládzajú a najmä pri báze ich často sfarbujú nazeleno riasy.",
+      "hymenium": "Pórovitý povrch je za mladi a v čerstvom stave živo fialový až jasno purpurový, najmä pri okraji, vekom postupne bledne do lilava, sivasta, okrova alebo červenkastohneda a pri dotyku nemení farbu. Póry sú spočiatku okrúhle až hranaté, v počte 2–5 na mm (zvyčajne 2–4 na mm), s krátkymi rúrkami hlbokými 1–3 mm (ojedinele až 5 mm), ktoré sa čoskoro trhajú a vekom alebo na bezklobúkových rozliatych častiach nadobúdajú hlboko rozstrapkaný, zúbkatý vzhľad. Bazídiá sú kyjakovité, 4-výtrusné, 13–20 × 5–6 µm, s bazálnymi prackami; hymeniálne cystidy sú hojné, kyjakovité až valcovité, 20–30 × 3–10 µm, na vrchole často inkrustované kryštálikmi.",
+      "stipe": "Chýba; plodnice sú sediace, široko prirastené priamo k drevu alebo rozprestreté naplocho po substráte.",
+      "flesh": "Veľmi tenká (1–2 mm), za čerstva tuhá, ohybná a kožovitá, po vysušení tvrdá a krehká; belavá až svetlohnedastá alebo slabo fialkastá, dvojvrstvová (horná vrstva belavá, spodná žltohnedá), bez výraznej vône a chuti. S KOH reaguje negatívne. Hýfový systém je dimitický, tvorený hrubostennými skeletovými hýfami bez praciek a tenkostennými generatívnymi hýfami s prackami.",
+      "sporePrint": "Biely až krémovobiely. Bazídiospóry sú valcovité až úzko elipsoidné, často mierne zakrivené (alantoidné), hladké, tenkostenné, hyalínne, neamyloidné a merajú 6–8,5 × 2–3 µm (ojedinele až 9 × 4 µm).",
+      "habitat": "Saprotrofná huba na odumretom alebo odumierajúcom dreve ihličnanov – na padnutých kmeňoch, pňoch a konároch – najmä na jedli, smreku a borovici, ojedinele na smrekovci alebo borievke; veľmi zriedkavo na odumretom dreve listnáčov. Plodí celoročne, kedykoľvek sú priaznivé podmienky, s vrcholom v chladnejších mesiacoch jesene a miernej zimy. Hoci je jednoročná, na starých plodniciach občas vyrastajú nové klobúky.",
+      "uses": "Nejedlá; tenké, tuhé a kožovité plodnice nemajú žiadnu kulinársku hodnotu.",
+      "confusion": "Trichaptum biforme vyzerá sfarbením aj tvorbou zúbkatých pórov takmer rovnako, no rastie na dreve listnáčov namiesto ihličnanov a spravidla tvorí o niečo väčšie, tenšie a výraznejšie vejárovité klobúky. Trichaptum fuscoviolaceum takisto osídľuje odumreté ihličnany, najmä borovicu, ale od začiatku vytvára zreteľne zúbkaté až lupeňovité ostne namiesto pravidelných okrúhlych alebo hranatých pórov pri mladom okraji. Trichaptum laricinum, ktorý sa vyskytuje na odumretom smrekovci vrátane amerického smrekovca v boreálnych oblastiach, má lupeňovitú alebo radiálne štrbinovitú spodnú stranu. Pri pohľade zhora sa môže podobať Trametes versicolor, ten však rastie prevažne na listnáčoch, má pestrejšie viacfarebné pásy a biely až krémový pórovitý povrch bez fialových tónov. Bjerkandera adusta má dymovosivé až čiernavé póry oddelené od bielej dužiny tmavou líniou a Schizophyllum commune má svetlé, pozdĺžne rozštiepené lupeňovité lišty namiesto fialových pórov.",
+      "notes": "Spôsobuje bielu hnilobu beľového dreva ihličnanov a slúži ako hostiteľ pre špecializované drevné huby, ako sú Antrodiella parasitica a Skeletocutis carneogrisea. Molekulárne štúdie a kríženia odhaľujú v rámci areálu značnú genetickú variabilitu, čo naznačuje, že môže ísť o viac než jeden kryptický druh.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    },
+    "sl": {
+      "label": "jelkova apnenka",
+      "description": "Enoletna saprotrofna luknjičarka, ki raste v strešasto prekrivajočih se vrstah ali kot zraščene razprostrte prevleke na odmrlem lesu iglavcev in povzroča belo trohnobo. Široko je razširjena po severni polobli, pogosta v Veliki Britaniji, na Irskem, v celinski Evropi in Severni Ameriki ter sega tudi v zmerni pas Azije.",
+      "cap": "Posamezni klobuki so široki 1–4 cm (občasno do 5 cm), štrlijo 2–3 cm iz lesa in so debeli 1–4 mm (najpogosteje 1–2 mm). Rastejo v gostih, strešasto prekrivajočih se policah ali se bočno zraščajo, na spodnji strani podrtih debel in vej pa se pogosto razraščajo kot razprostrte ali razprostrto-zavrnjene plošče. So polkrožni do pahljačasti s tankim, valovitim ali krpatim ostrim robom; zgornja površina je suha, grbasta in drobno dlakava do polstena, koncentrično pasasta v belkastih, bledo do temno sivih in svetlo rjavkastih odtenkih. Sveži rastoči robovi imajo pogosto vijoličast ali škrlaten nadih, starejši klobuki pa zaradi vremenskih vplivov postanejo bolj gladki in so pogosto zeleno obarvani zaradi alg, zlasti pri dnišču.",
+      "hymenium": "Površina por je pri mladih in svežih trosiščih živo vijoličasta do svetlo škrlatna, zlasti ob robu, s starostjo pa postopoma bledi v lila, sivkaste, okraste ali rdečerjave odtenke in ob dotiku ne spremeni barve. Pore so sprva okrogle do oglate, 2–5 na mm (običajno 2–4 na mm), s kratkimi cevkami, globokimi 1–3 mm (občasno do 5 mm), ki se kmalu razcepijo ter s starostjo ali na razprostrtih delih brez klobuka postanejo globoko raztrgane in zobčaste. Bazidiji so kijasti, štiritrosni, 13–20 × 5–6 µm, z zaponkami ob bazi; himenijske cistide so številne, kijaste do valjaste, 20–30 × 3–10 µm, na vrhu pogosto obložene s kristali.",
+      "stipe": "Manjka; trosišča so sedeča, široko priraščena neposredno na les ali plosko razprostrta po podlagi.",
+      "flesh": "Zelo tanko (1–2 mm), v svežem stanju žilavo, prožno in usnjato, ob sušenju pa postane togo in krhko; belkasto do bledo rjavkasto ali rahlo vijoličasto, dvoslojno (zgornja plast belkasta, spodnja rumenkastorjava), brez izrazitega vonja ali okusa. S KOH reagira negativno. Hifni sistem je dimitičen, sestavljen iz debelostenskih skeletnih hif brez zaponk in tankostenskih generativnih hif z zaponkami.",
+      "sporePrint": "Bel do kremno bel. Bazidiospore so valjaste do ozko elipsoidne, pogosto rahlo ukrivljene (alantoidne), gladke, tankostenske, hialine, neamiloidne in merijo 6–8,5 × 2–3 µm (občasno do 9 × 4 µm).",
+      "habitat": "Saprotrofna na odmrlem ali odmirajočem lesu iglavcev – na podrtih deblih, štorih in vejah – zlasti na jelki, smreki in boru, občasno na macesnu ali brinu; zelo redko na odmrlem lesu listavcev. Trosišča tvori vse leto, kadarkoli so ugodne razmere, z vrhuncem v hladnejših mesecih jeseni in mile zime. Čeprav je enoletna, na starih trosiščih občasno zrastejo novi klobuki.",
+      "uses": "Neužitna; tanka, žilava in usnjata trosišča nimajo nobene kulinarične vrednosti.",
+      "confusion": "Trichaptum biforme je po barvi in razvoju zobčastih por skoraj povsem enak, vendar raste na lesu listavcev namesto iglavcev in običajno tvori nekoliko večje, tanjše in bolj pahljačaste klobuke. Trichaptum fuscoviolaceum prav tako uspeva na odmrlih iglavcih, zlasti na boru, vendar že od začetka razvije izrazito zobčaste do lističaste bodice namesto pravilnih okroglih ali oglatih por ob mladem robu. Trichaptum laricinum, ki raste na odmrlem macesnu in ameriškem macesnu v borealnih območjih, ima lističasto ali radialno režasto spodnjo stran. Od zgoraj je lahko podoben Trametes versicolor, ki pa raste pretežno na listavcih, ima živahnejše večbarvne pasove ter belo do kremasto površino por brez vijoličastih tonov. Bjerkandera adusta ima dimasto sive do črnkaste pore, ločene od belega mesa s temno črto, Schizophyllum commune pa ima blede, vzdolžno razcepljene lističaste gube namesto vijoličastih por.",
+      "notes": "Povzroča belo trohnobo beljave iglavcev in služi kot gostitelj specializiranim lesnim glivam, kot sta Antrodiella parasitica in Skeletocutis carneogrisea. Molekularne raziskave in študije parjenja razkrivajo precejšnjo genetsko raznolikost znotraj območja razširjenosti, kar kaže, da bi lahko šlo za več kot eno kriptično vrsto.",
+      "sourceUrls": [
+        "https://www.gobe.si/Gobe/TrichaptumAbietinum",
+        "https://sl.wikipedia.org/wiki/Jelkova_apnenka"
+      ]
+    },
+    "sr": {
+      "description": "Једногодишња сапротрофна рупичавка која расте у црепасто поређаним низовима или као срасле, разливене превлаке на мртвом дрвету четинара, изазивајући белу трулеж. Широко је распрострањена на северној полулопти, честа широм Британије, Ирске, континенталне Европе и Северне Америке, а допире и до умерене Азије.",
+      "cap": "Појединачни шешири су широки 1–4 cm (повремено до 5 cm), штрче 2–3 cm од дрвета и дебели су 1–4 mm (најчешће 1–2 mm). Расту у густим, црепасто преклопљеним полицама или се бочно срастају, а на доњој страни оборених стабала и грана често се шире као разливени или полуразливени слојеви. Полукружни су до лепезасти, с танким, таласастим или режњевитим оштрим рубом; горња површина је сува, грбава и ситно длакава до пустенаста, концентрично појасаста у беличастим, бледосивим до тамносивим и светлосмеђим нијансама. Свежи растући рубови често имају љубичаст или пурпуран прелив, док старији шешири услед временских утицаја постају глађи и често буду зелено обојени од алги, нарочито при основи.",
+      "hymenium": "Површина пора је код младих и свежих плодних тела живо љубичаста до јарко пурпурна, нарочито уз руб, с временом постепено бледи у лила, сивкасту, окер или црвенкастосмеђу боју и не мења боју на додир. Поре су у почетку округласте до угласте, 2–5 по mm (обично 2–4 по mm), с кратким цевчицама дубоким 1–3 mm (повремено до 5 mm), које се убрзо цепају и са старошћу или на разливеним деловима без шешира постају дубоко раскидане и зубасте. Базидије су батинасте, четвороспорне, 13–20 × 5–6 µm, с базалним копчама; хименијалне цистиде су бројне, батинасте до цилиндричне, 20–30 × 3–10 µm, често инкрустиране кристалима на врху.",
+      "stipe": "Недостаје; плодна тела су седећа, широко прирасла директно уз дрво или положено разливена по подлози.",
+      "flesh": "Веома танко (1–2 mm), жилаво, савитљиво и кожасто док је свеже, а сушењем постаје круто и крто; беличасто до бледосмеђкасто или благо љубичасто, двослојно (горњи слој беличаст, доњи жућкастосмеђ), без израженог мириса или укуса. Негативно с KOH. Хифни систем је димитичан, састављен од дебелозидних скелетних хифа без копчи и танкозидних генеративних хифа с копчама.",
+      "sporePrint": "Бео до кремастобео. Базидиоспоре су цилиндричне до уско елипсоидне, често благо савијене (алантоидне), глатке, танкозидне, хијалине, неамилоидне, димензија 6–8,5 × 2–3 µm (повремено до 9 × 4 µm).",
+      "habitat": "Сапротрофна на мртвом или одумирућем дрвету четинара — обореним стаблима, пањевима и гранама — нарочито на јели, смрчи и бору, повремено на аришу или клеци; веома ретко на мртвом дрвету лишћара. Плодоноси током целе године кад год су услови повољни, с врхунцем током хладнијих месеци јесени и благе зиме. Иако је једногодишња, на старим плодним телима повремено израстају нове полице.",
+      "uses": "Нејестива; танка, жилава и кожаста плодна тела немају никакву кулинарску вредност.",
+      "confusion": "Trichaptum biforme изгледа готово идентично по боји и развоју зубастих пора, али расте на дрвету лишћара уместо четинара и обично образује нешто веће, тање и изразитије лепезасте шешире. Trichaptum fuscoviolaceum такође настањује мртве четинаре, нарочито бор, али од самог почетка развија изразито зубасте до листићасте бодље уместо правилних округластих или угластих пора уз млади руб. Trichaptum laricinum, који се налази на мртвом аришу и америчком аришу у бореалним областима, има листићасту или радијално прорезану доњу страну. Посматрана одозго, Trametes versicolor може изгледати слично, али расте претежно на лишћарима, има живописније вишебојне појасеве и белу до кремасту површину пора без љубичастих тонова. Bjerkandera adusta има димносиве до црнкасте поре одвојене од белог меса тамном линијом, док Schizophyllum commune има бледе, уздужно расцепљене листићасте наборе уместо љубичастих пора.",
+      "notes": "Изазива белу трулеж бељике четинара и служи као домаћин специјализованим дрвним гљивама као што су Antrodiella parasitica и Skeletocutis carneogrisea. Молекуларна истраживања и огледи укрштања показују значајну генетску разноврсност у оквиру њеног ареала, што указује на то да може бити укључено више од једне криптичне врсте.",
+      "sourceUrls": []
+    },
+    "sv": {
+      "label": "violticka",
+      "description": "En ettårig, saprotrof ticka som växer i överlappande rader eller sammanflytande, resupinata sjok på död barrved och orsakar vitröta. Den är vitt utbredd på norra halvklotet, är vanlig i hela Storbritannien, Irland, kontinentala Europa och Nordamerika och sträcker sig även in i tempererade delar av Asien.",
+      "cap": "Enskilda hattar är 1–4 cm (ibland upp till 5 cm) breda och skjuter ut upp till 2–3 cm från veden. De är 1–4 mm tjocka (vanligast 1–2 mm). De växer i täta, överlappande hyllor eller flyter samman i sidled och breder ofta ut sig som resupinata eller effust-reflexa mattor på undersidan av fallna stammar och grenar. Hattarna är halvcirkel- till solfjäderformade med en tunn, vågig eller flikig, skarp kant; ovansidan är torr, knölig och fint hårig till filtartad, koncentriskt zonerad i vitaktiga, blekt till mörkt grå och ljust brunaktiga nyanser. Färska tillväxtkanter har ofta en violett eller purpurfärgad anstrykning, medan äldre hattar vittrar till en slätare yta och ofta färgas gröna av alger, särskilt nära basen.",
+      "hymenium": "Porlagret är livligt violett till klart purpurfärgat hos unga och färska exemplar, särskilt nära kanten, och bleknar gradvis med åldern till lila, gråaktigt, ockrafärgat eller rödbrunt utan att missfärgas vid beröring. Porerna är till en början rundade till kantiga, 2–5 per mm (typiskt 2–4 per mm), med korta rör på 1–3 mm (ibland upp till 5 mm) i djup, och spricker snart upp så att de med åldern eller på hattlösa resupinata partier blir djupt flikiga och tandlika. Basidierna är klubbformade, 4-sporiga, 13–20 × 5–6 µm, med basala söljor; hymenialcystiderna är rikliga, klubbformade till cylindriska, 20–30 × 3–10 µm, ofta med kristallinkrustation i spetsen.",
+      "stipe": "Saknas; fruktkropparna är oskaftade, brett fästa direkt vid veden eller utbredda platt över substratet.",
+      "flesh": "Mycket tunt (1–2 mm), segt, böjligt och läderartat som färskt och blir styvt och sprött vid torkning; vitaktigt till blekt brunaktigt eller svagt purpurfärgat, tvåskiktat (övre skiktet vitaktigt, undre skiktet gulbrunt), utan påfallande lukt eller smak. Negativ med KOH. Hyfsystemet är dimitiskt och består av tjockväggiga skelettyfer utan söljor samt tunnväggiga generativa hyfer med söljor.",
+      "sporePrint": "Vitt till gräddvitt. Basidiosporerna är cylindriska till smalt ellipsoidala, ofta svagt krökta (allantoida), släta, tunnväggiga, hyalina, inamyloida och mäter 6–8,5 × 2–3 µm (ibland upp till 9 × 4 µm).",
+      "habitat": "Saprotrof på död eller döende barrved – fallna stammar, stubbar och grenar – särskilt ädelgran, gran och tall, och ibland lärk eller en; mycket sällan på död lövved. Den bildar fruktkroppar året runt när förhållandena är gynnsamma, med en topp under de svalare höstmånaderna och milda vintrar. Trots att den är ettårig växer ibland nya konsoler ut på gamla fruktkroppar.",
+      "uses": "Oätlig; de tunna, sega, läderartade fruktkropparna saknar kulinariskt värde.",
+      "confusion": "Trichaptum biforme är nästan identisk till färg och tandlik porutveckling, men växer på lövved i stället för barrved och bildar vanligen något större, tunnare och mer solfjäderformade hattar. Trichaptum fuscoviolaceum lever också på död barrved, särskilt tall, men utvecklar tydligt tand- till skivlika taggar från början i stället för regelbundna runda eller kantiga porer nära den unga kanten. Trichaptum laricinum, som förekommer på död lärk i boreala områden, har en skivlik eller radiärt slitsad undersida. Sedd ovanifrån kan Trametes versicolor verka lik, men den växer huvudsakligen på lövved, har kraftigare mångfärgade zoner och har ett vitt till gräddfärgat porlager utan violetta toner. Bjerkandera adusta har rökgrå till svartaktiga porer skilda från det vita köttet av en mörk linje, och Schizophyllum commune har bleka, kluvna skivlika veck i stället för purpurfärgade porer.",
+      "notes": "Orsakar vitröta i barrvedens splintved och fungerar som värd för specialiserade vedlevande svampar som Antrodiella parasitica och Skeletocutis carneogrisea. Molekylära studier och korsningsförsök visar betydande genetisk variation över utbredningsområdet, vilket tyder på att mer än en kryptisk art kan vara inblandad.",
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Violticka"
+      ]
+    },
+    "tr": {
+      "sourceUrls": [],
+      "description": "Ölü iğne yapraklı ağaç odunu üzerinde üst üste binen katmanlar ya da kaynaşmış, yayılıcı lekeler hâlinde büyüyen ve beyaz çürüklüğe yol açan tek yıllık, saprotrof bir delikli mantardır. Kuzey Yarımküre genelinde yaygın olup Britanya, İrlanda, kıta Avrupası ve Kuzey Amerika boyunca sık görülür; ayrıca Asya'nın ılıman bölgelerine kadar uzanır.",
+      "cap": "Tekil şapkalar 1–4 cm genişliğinde (bazen 5 cm'ye kadar), odundan 2–3 cm'ye kadar öne çıkıntılı ve 1–4 mm kalınlığındadır (çoğunlukla 1–2 mm). Yoğun, üst üste binen raflar oluşturur ya da yanlardan kaynaşır ve sıklıkla devrilmiş gövdelerin ve dalların alt yüzlerinde yayılıcı veya yayılıcı-kıvrık tabakalar biçiminde yayılır. Yarım dairemsiden yelpaze biçimine kadar değişen şapkaların kenarı ince, dalgalı veya loplu ve keskindir; üst yüzey kuru, yumrulu ve ince tüylüden keçemsiye kadar değişir, beyazımsı, soluktan koyu griye ve açık kahverengimsi tonlarda eş merkezli kuşaklıdır. Taze büyüyen kenarlar çoğunlukla menekşe veya morumsu renk taşırken yaşlı şapkalar hava koşullarıyla düzleşir ve özellikle tabana yakın kısımlarda sık sık alglerle yeşil lekelenir.",
+      "hymenium": "Gözenek yüzeyi genç ve tazeyken özellikle kenara yakın yerlerde canlı menekşeden parlak mora kadar değişir, yaşlandıkça yavaş yavaş leylak, grimsi, sarımsı toprak rengi veya kırmızımsı kahverengiye solar ve dokunulduğunda renk değiştirmez. Gözenekler başlangıçta yuvarlak ila köşeli, milimetrede 2–5 adet (tipik olarak milimetrede 2–4 adet) olup 1–3 mm derinliğinde (bazen 5 mm'ye kadar) kısa borucuklara sahiptir; yaşlandıkça veya şapkasız yayılıcı kısımlarda kısa sürede yarılıp derin biçimde parçalanmış ve diş benzeri bir hâl alır. Bazidiyumlar çomak biçimli, 4 sporlu, 13–20 × 5–6 µm boyutlarında ve taban kancalıdır; himenyal sistidiyumlar bol, çomak biçiminden silindiriğe kadar değişen yapıda, 20–30 × 3–10 µm boyutlarında ve çoğu kez uç kısmında kristallerle kaplıdır.",
+      "stipe": "Yoktur; üreme yapıları sapsızdır, doğrudan oduna geniş bir tabanla tutunur veya substrat boyunca düz olarak yayılır.",
+      "flesh": "Tazeyken çok ince (1–2 mm), sert, esnek ve derimsidir; kuruduğunda katılaşır ve kırılganlaşır. Beyazımsıdan soluk kahverengimsiye veya hafif morumsuya çalar, iki katmanlıdır (üst katman beyazımsı, alt katman sarımsı kahverengi) ve belirgin bir kokusu ya da tadı yoktur. Potasyum hidroksit (KOH) ile tepkimesi negatiftir. Hif sistemi dimitiktir; kalın çeperli, kancasız iskelet hifleri ile ince çeperli, kancalı generatif hiflerden oluşur.",
+      "sporePrint": "Beyazdan krem beyazına. Bazidiyosporlar silindirikten dar elipsoide kadar değişir, çoğu kez hafifçe kıvrıktır (allantoid), düz, ince çeperli, saydam ve inamiloid olup 6–8,5 × 2–3 µm (bazen 9 × 4 µm'ye kadar) ölçülerindedir.",
+      "habitat": "Ölü veya ölmekte olan iğne yapraklı ağaç odunu üzerinde — devrilmiş kütükler, ağaç dipleri ve dallar — özellikle göknar, ladin ve çam, bazen de melez veya ardıç üzerinde, çok nadiren ise ölü geniş yapraklı odunlarda saprotrof olarak gelişir. Koşullar elverişli olduğunda yıl boyunca meyve verir ve sonbaharın serin ayları ile ılıman kış dönemlerinde en yoğun hâline ulaşır. Tek yıllık olmasına karşın, eski üreme yapılarının üzerinde zaman zaman yeni raflar gelişebilir.",
+      "uses": "Yenmez; ince, sert ve derimsi üreme yapılarının mutfak değeri yoktur.",
+      "confusion": "Trichaptum biforme renk ve dişli gözenek gelişimi bakımından neredeyse birebir benzer görünür, ancak iğne yapraklı odun yerine sert ağaç odununda büyür ve genellikle biraz daha büyük, daha ince ve daha yelpaze biçimli raflar oluşturur. Trichaptum fuscoviolaceum da ölü iğne yapraklılarda, özellikle çamda yaşar; fakat genç kenar yakınında düzenli yuvarlak veya köşeli gözenekler yerine başlangıçtan itibaren belirgin biçimde dişliden lamel benzerine uzanan dikenler geliştirir. Kuzey bölgelerdeki ölü melez ve doğu melez ağacında bulunan Trichaptum laricinum lamelli veya ışınsal yarık biçimli bir alt yüzeye sahiptir. Üstten bakıldığında Trametes versicolor benzer görünebilir, ancak ağırlıklı olarak sert ağaçlarda yetişir, daha canlı çok renkli kuşaklara sahiptir ve mor tonlar içermeyen beyazdan kreme kadar bir gözenek yüzeyi taşır. Bjerkandera adusta ise beyaz etli kısımdan koyu bir çizgiyle ayrılan duman grisinden siyahımsıya dönük gözeneklere sahipken, Schizophyllum commune mor gözenekler yerine soluk, yarık lamel benzeri kıvrımlar taşır.",
+      "notes": "İğne yapraklıların diri odununda beyaz çürüklüğe neden olur ve Antrodiella parasitica ile Skeletocutis carneogrisea gibi özelleşmiş odun içi mantarlar için konak görevi görür. Moleküler ve eşleşme çalışmaları, yayılış alanı boyunca kayda değer bir genetik çeşitlilik ortaya koyarak birden fazla kriptik türün söz konusu olabileceğine işaret etmektedir."
+    },
+    "uk": {
+      "description": "Однорічний сапротрофний трутовик, що росте черепичастими рядами або зрослими розпростертими плямами на мертвій деревині хвойних порід, спричиняючи білу гниль. Широко поширений у Північній півкулі, звичайний по всій Великій Британії, Ірландії, континентальній Європі та Північній Америці, а також заходить у помірну зону Азії.",
+      "cap": "Окремі шапинки 1–4 см завширшки (інколи до 5 см) і виступають від деревини до 2–3 см. Їхня товщина становить 1–4 мм (найчастіше 1–2 мм). Вони ростуть щільними рядами, що перекривають один одного, або зростаються боками й часто розростаються у вигляді розпростертих чи розпростерто-відігнутих плівок на нижньому боці повалених стовбурів і гілок. Напівкруглі до віялоподібних із тонким, хвилястим або лопатевим гострим краєм; верхня поверхня суха, горбкувата й дрібноволосиста до повстистої, концентрично зональна в білуватих, від блідо- до темно-сірих і світло-буруватих відтінках. Свіжі ростучі краї часто мають фіолетовий чи пурпуровий відтінок, тоді як старі шапинки згодом вивітрюються до гладеньких і нерідко зеленіють від водоростей, особливо біля основи.",
+      "hymenium": "Поверхня пор у молодих і свіжих плодових тіл яскраво-фіолетова до насичено-пурпурової, особливо біля краю, з віком поступово вицвітає до лілової, сіруватої, охристої або червонувато-бурої та не змінює кольору при натисканні. Пори спочатку округлі до кутастих, 2–5 на мм (зазвичай 2–4 на мм), з короткими трубочками завглибшки 1–3 мм (інколи до 5 мм), які невдовзі розщеплюються й з віком або на безшапинкових розпростертих ділянках стають глибоко розірваними та зубоподібними. Базидії булавоподібні, чотириспорові, 13–20 × 5–6 мкм, із пряжками при основі; гіменіальні цистиди численні, булавоподібні до циліндричних, 20–30 × 3–10 мкм, на верхівці часто інкрустовані кристалами.",
+      "stipe": "Відсутня; плодові тіла сидячі, широко прикріплені безпосередньо до деревини або пласко розпростерті по субстрату.",
+      "flesh": "Дуже тонка (1–2 мм), у свіжому стані жорстка, гнучка й шкіряста, при висиханні стає твердою та ламкою; білувата до блідо-буруватої чи слабко пурпурової, двошарова (верхній шар білуватий, нижній жовтувато-бурий), без виразного запаху й смаку. Реакція з KOH негативна. Гіфальна система димітична, складається з товстостінних скелетних гіф без пряжок і тонкостінних генеративних гіф із пряжками.",
+      "sporePrint": "Від білого до кремово-білого. Базидіоспори циліндричні до вузькоеліпсоїдних, часто злегка зігнуті (алантоїдні), гладенькі, тонкостінні, гіалінові, неамілоїдні, розміром 6–8,5 × 2–3 мкм (інколи до 9 × 4 мкм).",
+      "habitat": "Сапротроф на мертвій або відмираючій деревині хвойних порід — повалених стовбурах, пнях і гілках — особливо ялиці, ялини й сосни, рідше модрини чи ялівцю; дуже рідко на мертвій деревині листяних порід. Плодоносить цілорічно за сприятливих умов, із піком у прохолодні осінні місяці та м'яку зиму. Хоча вид однорічний, на старих плодових тілах іноді відростають нові шапинки.",
+      "uses": "Неїстівний; тонкі, жорсткі й шкірясті плодові тіла не мають кулінарної цінності.",
+      "confusion": "Trichaptum biforme виглядає майже ідентично за забарвленням і розвитком зубчастих пор, але росте на листяній, а не на хвойній деревині й зазвичай утворює дещо більші, тонші та більш віялоподібні шапинки. Trichaptum fuscoviolaceum також заселяє мертві хвойні породи, особливо сосну, але від самого початку розвиває виразно зубчасті до пластинчастих шипи, а не правильні округлі чи кутасті пори біля молодого краю. У Trichaptum laricinum, що трапляється на мертвій модрині й американській модрині в бореальних регіонах, нижній бік пластинчастий або радіально щілиноподібний. Зверху подібним може здаватися Trametes versicolor, однак він росте переважно на листяних породах, має яскравіші різнобарвні зони й білу до кремової поверхню пор без фіолетових відтінків. Bjerkandera adusta має димчасто-сірі до чорнуватих пори, відокремлені від білого м'якуша темною лінією, а Schizophyllum commune замість пурпурових пор несе бліді розщеплені пластинкоподібні складки.",
+      "notes": "Спричиняє білу гниль заболоні хвойних порід і слугує хазяїном для спеціалізованих дереворуйнівних грибів, таких як Antrodiella parasitica та Skeletocutis carneogrisea. Молекулярні й схрещувальні дослідження виявляють значну генетичну мінливість по всьому ареалу, що свідчить про можливу наявність більш ніж одного криптичного виду.",
+      "sourceUrls": []
+    },
+    "zh": {
+      "label": "冷杉附毛孔菌",
+      "names": [
+        "冷杉附毛菌"
+      ],
+      "description": "一種一年生、腐生的多孔菌，在枯死針葉樹木材上呈覆瓦狀疊生或癒合成平伏貼生斑塊生長，並引起白色腐朽。廣泛分布於北半球，常見於不列顛、愛爾蘭、歐洲大陸及北美洲各地，亦延伸分布至溫帶亞洲。",
+      "cap": "單個菌蓋寬1–4 cm（偶爾可達5 cm），自木材向外突出可達2–3 cm，厚1–4 mm（最常見為1–2 mm）。菌蓋常密集呈覆瓦狀架狀排列或側向癒合，且經常在倒伏樹幹與樹枝的下方平伏貼生或呈平伏反捲片狀延展。菌蓋半圓形至扇形，邊緣薄、呈波浪狀或淺裂且銳利；上表面乾燥、凹凸不平，具細毛至絨毛狀，並帶有微白色、淺灰至深灰及淡褐色調的同心環帶。新鮮生長的邊緣常帶紫羅蘭色或淡紫色調，而老熟菌蓋經風化後較為平滑，且常被藻類染綠，尤以基部附近為甚。",
+      "hymenium": "菌管孔面幼嫩新鮮時呈鮮豔紫羅蘭色至亮紫色，尤以近邊緣處為顯，隨老化漸褪為淡紫、灰白、赭黃或紅褐色，觸摸後不會變色。管孔初呈圓形至角形，每 mm 2–5個（典型為每 mm 2–4個），菌管短，深1–3 mm（偶爾可達5 mm），隨老化或在無菌蓋的平伏貼生部位很快破裂並深裂成齒狀突起。擔子呈棍棒狀，具4孢，大小為13–20 × 5–6 µm，基部具鎖狀聯合；子實層囊狀體豐富，呈棍棒狀至圓柱形，大小為20–30 × 3–10 µm，頂端常覆有結晶。",
+      "stipe": "無菌柄；子實體無柄，寬闊地直接附著於木材上，或平鋪延展於基質表面。",
+      "flesh": "菌肉極薄（1–2 mm），新鮮時堅韌、具彈性且呈革質，乾燥後變硬且脆；呈微白色至淡褐色或微帶紫色調，具雙層構造（上層微白色，下層黃褐色），無明顯氣味或味道。KOH反應呈陰性。菌絲系統為雙菌絲型，由厚壁、無鎖狀聯合的骨架菌絲與薄壁、具鎖狀聯合的生殖菌絲組成。",
+      "sporePrint": "白色至乳白色。擔孢子呈圓柱形至狹橢圓形，常微彎曲（臘腸形），平滑、薄壁、無色透明、非類澱粉反應，大小為6–8.5 × 2–3 µm（偶爾可達9 × 4 µm）。",
+      "habitat": "腐生於枯死或瀕死針葉樹木材上——包括倒木、樹樁與樹枝——特別是冷杉、雲杉與松樹，偶見於落葉松或刺柏上；極罕見於枯死闊葉樹木材。只要條件適宜全年皆可結實，並於秋季及溫和冬季的較涼爽月份達到高峰。雖為一年生，舊子實體上偶爾仍會長出新的菌蓋。",
+      "uses": "不可食；薄而堅韌、呈革質的子實體沒有食用價值。",
+      "confusion": "Trichaptum biforme在顏色與齒狀孔發育方面幾乎完全相似，但生長於闊葉硬木而非針葉樹木材上，且通常形成略大、較薄、更呈扇形的菌蓋。Trichaptum fuscoviolaceum亦棲息於枯死針葉樹（特別是松樹）上，但自始即發育出明顯的齒狀至類菌褶刺突，而非幼嫩邊緣附近規則的圓形或角形管孔。分布於北方地區枯死落葉松與美洲落葉松上的Trichaptum laricinum，其下表面呈褶片狀或放射狀狹縫狀。自上方觀察時，雲芝（Trametes versicolor）外觀可能相似，但其主要生長於闊葉硬木上，具有更鮮豔的多彩環帶，且下方為白色至乳白色而不帶紫羅蘭色調的管孔面。Bjerkandera adusta具有煙灰色至黑褐色的管孔，並以一條深色線與白色菌肉相隔；Schizophyllum commune則具有淡色、縱向開裂的類菌褶皺褶，而非紫色管孔。",
+      "notes": "會引起針葉樹邊材的白色腐朽，並作為Antrodiella parasitica與Skeletocutis carneogrisea等專性木棲真菌的寄主。分子生物學與交配研究顯示其分布範圍內存在相當高的遺傳變異，暗示其中可能包含不只一個隱存種。",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8690832"
+      ]
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Boletus abietinus",
+      "author": "Pers. ex J.F. Gmel.",
+      "year": 1792,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polyporus abietinus",
+      "author": "(Pers. ex J.F. Gmel.) Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Bjerkandera abietina",
+      "author": "(Pers. ex J.F. Gmel.) P. Karst.",
+      "year": 1881,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polystictus abietinus",
+      "author": "(Pers. ex J.F. Gmel.) Cooke",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Coriolus abietinus",
+      "author": "(Pers. ex J.F. Gmel.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hansenia abietina",
+      "author": "(Pers. ex J.F. Gmel.) P. Karst.",
+      "year": 1889,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Microporus abietinus",
+      "author": "(Pers. ex J.F. Gmel.) Kuntze",
+      "year": 1898,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polystictoides abietinus",
+      "author": "(Pers. ex J.F. Gmel.) Lázaro Ibiza",
+      "year": 1916,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hirschioporus abietinus",
+      "author": "(Pers. ex J.F. Gmel.) Donk",
+      "year": 1933,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Trametes abietina",
+      "author": "(Pers. ex J.F. Gmel.) Pilát",
+      "year": 1939,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Boletus purpurascens",
+      "author": "Pers.",
+      "year": 1796,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum parasiticum",
+      "author": "Pers.",
+      "year": 1800,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Boletus incarnatus",
+      "author": "Schumach.",
+      "year": 1803,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus abietinus var. incarnatus",
+      "author": "Pers.",
+      "year": 1825,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus dentiporus",
+      "author": "Pers.",
+      "year": 1825,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Poria dentipora",
+      "author": "(Pers.) Cooke",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Coriolus dentiporus",
+      "author": "(Pers.) Bondartsev & Singer",
+      "year": 1941,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus parvulus",
+      "author": "Schwein.",
+      "year": 1832,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polystictus parvulus",
+      "author": "(Schwein.) Cooke",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polystictus pusio",
+      "author": "Sacc. & Cub.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus favillaceus",
+      "author": "Berk. & M.A. Curtis",
+      "year": 1872,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Poria favillacea",
+      "author": "(Berk. & M.A. Curtis) Sacc.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus parvulus var. deformatus",
+      "author": "Peck",
+      "year": 1880,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Physisporus caesioalbus",
+      "author": "P. Karst.",
+      "year": 1883,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Microporus pusio",
+      "author": "(Sacc. & Cub.) Kuntze",
+      "year": 1898,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus abietinus var. irpiciformis",
+      "author": "Peck",
+      "year": 1889,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polystictus abietinus f. resupinatus",
+      "author": "Henn.",
+      "year": 1891,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Daedalea unicolor var. violacea",
+      "author": "Clem.",
+      "year": 1906,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Coriolus abietinus var. lenzitoideus",
+      "author": "Pilát",
+      "year": 1936,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hirschioporus fuscoviolaceus f. lenzitoideus",
+      "author": "(Pilát) Bondartsev",
+      "year": 1953,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus abietinus f. thelephoroides",
+      "author": "D.V. Baxter",
+      "year": 1948,
+      "rank": "forma",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 297,
+  "citation": "Norw. Jl Bot. 19: 237 (1972)"
+}
 ];

@@ -1360,5 +1360,8 @@ export const TAXA = {
   },
   Porphyrellus: {
     rank: "genus"
+  },
+  Trichaptum: {
+    rank: "genus"
   }
 };
