@@ -1363,5 +1363,8 @@ export const TAXA = {
   },
   Trichaptum: {
     rank: "genus"
+  },
+  Lentinus: {
+    rank: "genus"
   }
 };

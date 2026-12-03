@@ -296949,7 +296949,7 @@ export const CATALOG = [
 {
   "name": "Trichaptum abietinum",
   "author": "(Pers. ex J.F. Gmel.) Ryvarden",
-  "family": "Incertae sedis",
+  "family": "Hymenochaetaceae",
   "genus": "Trichaptum",
   "order": "Hymenochaetales",
   "path": [
@@ -296960,12 +296960,12 @@ export const CATALOG = [
     "Agaricomycetes",
     "Agaricomycetidae",
     "Hymenochaetales",
-    "Incertae sedis",
+    "Hymenochaetaceae",
     "Trichaptum"
   ],
   "summary": [
     "Hymenochaetales",
-    "Incertae sedis",
+    "Hymenochaetaceae",
     "Trichaptum"
   ],
   "edibility": "inedible",
@@ -298110,5 +298110,2046 @@ export const CATALOG = [
   "reserved": false,
   "id": 297,
   "citation": "Norw. Jl Bot. 19: 237 (1972)"
+},
+{
+  "name": "Polyporus tuberaster",
+  "author": "(Jacq. ex Pers.) Fr.",
+  "family": "Polyporaceae",
+  "genus": "Polyporus",
+  "order": "Polyporales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Polyporales",
+    "Polyporaceae",
+    "Polyporus"
+  ],
+  "summary": [
+    "Polyporales",
+    "Polyporaceae",
+    "Polyporus"
+  ],
+  "edibility": "edible",
+  "hymenium": "tubes",
+  "where": [
+    "wood",
+    "ground"
+  ],
+  "color": [
+    "white",
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 2.0,
+  "capTo": 15.0,
+  "stipeHeightFrom": 1.0,
+  "stipeHeightTo": 8.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 5,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "choroš štětičkatý",
+    "de": "Sklerotien-Stielporling",
+    "en": "tuberous polypore",
+    "et": "mugultorik",
+    "hu": "olaszgomba",
+    "ko": "결절구멍장이버섯",
+    "nl": "franjeporiezwam",
+    "pl": "żagiew guzowata",
+    "ru": "трутовик клубненосный",
+    "sk": "trúdnik hľuzovitý",
+    "sl": "gomoljavi luknjičar",
+    "sv": "stenticka"
+  },
+  "names": {
+    "de": [
+      "Sklerotien-Porling",
+      "Kleiner Schuppen-Porling",
+      "Klumpen-Stielporling"
+    ],
+    "en": [
+      "stone fungus"
+    ],
+    "pl": [
+      "żagiew Forquignona",
+      "żagiew wieńcowa",
+      "żagiew bulwiasta"
+    ],
+    "ru": [
+      "полипорус клубненосный"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=201272",
+        "detail": "201272"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=201272",
+        "detail": "201272"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/201272"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8666066",
+        "detail": "8666066"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Polyporus_tuberaster"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Polyporus_tuberaster"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/polyporus-tuberaster.php"
+      },
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Polyporus-tuberaster/"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Sklerotien-Stielporling",
+        "detail": "de"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/%C5%BBagiew_guzowata",
+        "detail": "pl"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Myko.cz",
+        "href": "https://www.myko.cz/myko-atlas/Polyporus-tuberaster/"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Sklerotien-Stielporling"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Polyporus_tuberaster"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Mugultorik"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Olaszgomba"
+      }
+    ],
+    "ko": [
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Polyporus_tuberaster"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Franjeporiezwam"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/%C5%BBagiew_guzowata"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D1%83%D1%82%D0%BE%D0%B2%D0%B8%D0%BA_%D0%BA%D0%BB%D1%83%D0%B1%D0%BD%D0%B5%D0%BD%D0%BE%D1%81%D0%BD%D1%8B%D0%B9"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Polyporus_tuberaster"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/8666066",
+        "detail": "8666066"
+      }
+    ],
+    "sl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sl.wikipedia.org/wiki/Gomoljavi_luknji%C4%8Dar"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Stenticka"
+      }
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_1.webp",
+      "author": "Achim Lammerts (Syntaxys) / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2026-07-24_Polyporus_tuberaster_(Z5-10330E)_by_Achim-Lammerts.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_2.webp",
+      "author": "Svencapoeira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mugultorik1.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Polyporus_tuberaster_(30242269917).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_4.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Polyporus_tuberaster_(30174760577).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_5.webp",
+      "author": "Vladimirdobretic",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mushrooms_-_link_in_nutrient_cycles_4.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_1.webp",
+      "author": "Achim Lammerts (Syntaxys) / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:2026-07-24_Polyporus_tuberaster_(Z5-10330E)_by_Achim-Lammerts.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_2.webp",
+      "author": "Svencapoeira",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mugultorik1.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polyporus_tuberaster_(30242269917).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_4.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Polyporus_tuberaster_(30174760577).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Polyporales/Polyporaceae/Polyporus_tuberaster/Polyporus_tuberaster_5.webp",
+      "author": "Vladimirdobretic",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mushrooms_-_link_in_nutrient_cycles_4.jpg"
+    }
+  ],
+  "text": {
+    "en": {
+      "label": "tuberous polypore",
+      "names": [
+        "stone fungus"
+      ],
+      "wikipedia": "https://en.wikipedia.org/wiki/Polyporus_tuberaster",
+      "description": "An annual, saprotrophic, stemmed polypore that fruits singly or in small groups on decaying hardwood or directly from a buried underground sclerotium, causing a white rot. Widely distributed across the Northern Hemisphere in temperate and Mediterranean regions, it occurs throughout continental Europe, Britain, Ireland, temperate Asia, and North America.",
+      "cap": "Caps are 2–15 cm across (most commonly 3–10 cm), circular to rounded rather than bracket-shaped, convex with an inrolled margin when young, and soon flattening to centrally depressed or distinctly funnel-shaped. The margin is thin, sharp, often downturned, and shortly fringed with fine bristles. The dry upper surface ranges from whitish and pale yellowish or creamy ochre to orange-ochre and tawny-brown, breaking up into darker ochraceous to reddish-brown, radially arranged fibrous scales that may stand slightly upright or form faint concentric zones.",
+      "hymenium": "Tubes are whitish to cream, 1–4 mm deep, and long-decurrent down the stipe, sometimes extending nearly to the base. Pores are white to cream, yellowing with age, relatively large and irregularly angular to radially elongated, measuring 0.5–2 × 0.5–1 mm (1–3 per mm). Basidia are clavate, 4-spored, with basal clamp connections; true cystidia are absent, though slender sterile cystidioles may be present.",
+      "stipe": "Well-developed, central to eccentric (less often lateral), cylindrical, straight or curved, 1–8 cm tall (occasionally to 10 cm) and 0.5–1.5 cm thick (stouter, up to 4 cm, when arising from large sclerotia). It is solid, whitish to cream or pale ochraceous, smooth or covered with a fine whitish to ochraceous felty down toward the base, and lacks any black crust at the base; decurrent pores frequently clothe much of its length. Where host wood contacts the soil, the stipe may emerge directly from a dark, underground sclerotium.",
+      "flesh": "Whitish, supple and somewhat elastic or leathery when young, becoming tough and corky with age. The odour is faint or slightly mushroomy, and the taste is mild and indistinctive. The hyphal system is dimitic, composed of thin-walled, clamped generative hyphae and thick-walled, branching skeleto-binding hyphae.",
+      "sporePrint": "White. Basidiospores are cylindrical to oblong-ellipsoid, smooth, thin-walled, hyaline, inamyloid, and measure 9.5–16 × 3.5–6.5 µm.",
+      "habitat": "Saprotrophic on dead, decaying deciduous hardwood—fallen branches, logs, standing dead trunks, and buried roots—most frequently beech, oak, and lime, and also ash, hornbeam, and elm. It favours open, warm deciduous and floodplain woodlands on fresh to moist, base- and nutrient-rich soils. Fruit bodies appear singly, in small groups, or in small clusters from May to October, either directly on rotting wood or emerging from soil via a buried sclerotium.",
+      "uses": "Edible when very young and tender if thoroughly cooked, though the flesh quickly becomes tough and fibrous with age and has limited culinary appeal.",
+      "confusion": "Cerioporus squamosus grows much larger (caps up to 40 cm), bears broader dark scales, has a strong farinaceous or cucumber-like odour, attaches by an eccentric or lateral stipe with a black base, and never forms a sclerotium. Lentinus brumalis has smaller, more regular pores, fruits mainly from late autumn into spring, and lacks a sclerotium. Lentinus arcularius has slightly larger hexagonal pores that are only shortly decurrent on the stipe. Neofavolus alveolaris is typically brighter orange-ochre, has much larger diamond-shaped pores, and has a very short lateral stipe or none at all. Polyporus umbellatus also fruits from an underground sclerotium, but produces a dense, branched cluster of many small circular caps rather than a single cap.",
+      "notes": "In regions with warm, dry summers, it frequently develops a dense, perennial underground sclerotium—a compacted mass of mycelium embedding soil, stones, and root fragments that can occasionally reach up to 15 kg—serving as a nutrient and moisture reserve that enables fruiting even after the host wood has decayed. In cooler, wetter oceanic climates such as Britain and Ireland, fruit bodies more often grow directly from fallen wood without a visible sclerotium. Historically in southern Italy, these sclerotia were collected, kept in damp soil, and watered to produce repeated flushes of fresh fruit bodies over several years.",
+      "sourceUrls": [
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=201272",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=201272",
+        "https://www.mycobank.org/page/Name%20details%20page/201272",
+        "https://www.gbif.org/species/8666066",
+        "https://species.wikimedia.org/wiki/Polyporus_tuberaster",
+        "https://en.wikipedia.org/wiki/Polyporus_tuberaster",
+        "https://www.first-nature.com/fungi/polyporus-tuberaster.php",
+        "https://www.myko.cz/myko-atlas/Polyporus-tuberaster/",
+        "https://de.wikipedia.org/wiki/Sklerotien-Stielporling",
+        "https://pl.wikipedia.org/wiki/%C5%BBagiew_guzowata"
+      ]
+    },
+    "ar": {
+      "description": "فطر مسامي حولي رمّي ذو ساق، يثمر منفردًا أو في مجموعات صغيرة على الأخشاب الصلبة المتحللة أو مباشرة من تصلب فطري مدفون تحت الأرض، مسببًا عفنًا أبيض. واسع الانتشار عبر نصف الكرة الشمالي في المناطق المعتدلة والمتوسطية، ويوجد في جميع أنحاء أوروبا القارية وبريطانيا وأيرلندا وآسيا المعتدلة وأمريكا الشمالية.",
+      "cap": "القبعة بقطر ٢–١٥ سم (وغالبًا ٣–١٠ سم)، دائرية إلى مستديرة بدلًا من أن تكون رفية الشكل، محدبة ذات حافة ملتفة إلى الداخل في الصغر، وسرعان ما تنبسط لتصبح منخفضة في المركز أو قمعية بوضوح. الحافة رقيقة وحادة، وغالبًا ما تكون منحنية إلى الأسفل ومهدبة قليلًا بأشعار دقيقة. يتدرج السطح العلوي الجاف من المبيض والأصفر الباهت أو الأصفر الترابي الكريمي إلى الأصفر الترابي البرتقالي والبني الأسمر، متشققًا إلى حراشف ليفية أغمق يتراوح لونها بين الأصفر الترابي والبني المحمر، مرتبة شعاعيًا، وقد تنتصب قليلًا أو تشكل نطاقات متحدة المركز باهتة.",
+      "hymenium": "الأنابيب مبيضة إلى كريمية، بعمق ١–٤ مم، وتنحدر طويلًا على طول الساق وقد تمتد أحيانًا حتى قرب القاعدة. المسام بيضاء إلى كريمية وتصفر مع العمر، كبيرة نسبيًا ومضلعة بشكل غير منتظم إلى مستطيلة شعاعيًا، وتقيس ٠٫٥–٢ × ٠٫٥–١ مم (١–٣ لكل مم). الدعامات هراوية الشكل، رباعية الأبواغ، مزودة بوصلات مشبكية قاعدية؛ وتغيب السيستيدات الحقيقية، وإن قد توجد سيستيديولات عقيمة نحيلة.",
+      "stipe": "الساق نامية جيدًا، مركزية إلى لا مركزية (وأقل شيوعًا أن تكون جانبية)، أسطوانية، مستقيمة أو منحنية، بارتفاع ١–٨ سم (وأحيانًا حتى ١٠ سم) وسمك ٠٫٥–١٫٥ سم (وأغلظ، حتى ٤ سم، عندما تنشأ من تصلبات فطرية كبيرة). وهي مصمتة، مبيضة إلى كريمية أو صفراء ترابية باهتة، ملساء أو مغطاة بزغب لبادي دقيق مبيض إلى أصفر ترابي نحو القاعدة، وتخلو من أي قشرة سوداء عند القاعدة؛ وغالبًا ما تكسو المسام المنحدرة جزءًا كبيرًا من طولها. وحيث يلامس الخشب العائل التربة، قد تنبثق الساق مباشرة من تصلب فطري داكن تحت الأرض.",
+      "flesh": "اللحم مبيض، لين ومرن بعض الشيء أو جلدي في الصغر، ويصبح قاسيًا وفلينيًا مع التقدم في العمر. الرائحة خفيفة أو فطرية قليلًا، والطعم معتدل غير مميز. النظام الخيطي ثنائي الخيوط، يتألف من خيوط مولدة رقيقة الجدران ذات وصلات مشبكية، وخيوط هيكلية-رابطة متفرعة سميكة الجدران.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ الدعامية أسطوانية إلى مستطيلة إهليلجية، ملساء، رقيقة الجدران، شفافة، غير نشوية، وتقيس ٩٫٥–١٦ × ٣٫٥–٦٫٥ ميكرومتر.",
+      "habitat": "رمّي على الأخشاب الصلبة الميتة والمتحللة للأشجار النفضية — الأغصان الساقطة، والجذوع الملقاة، والجذوع الميتة القائمة، والجذور المدفونة — وأكثرها شيوعًا الزان والبلوط والزيزفون، وكذلك المران والشرد والدردار. يفضل الغابات النفضية المفتوحة والدافئة وغابات السهول الفيضية على تربة طرية إلى رطبة، قاعدية وغنية بالمغذيات. تظهر الأجسام الثمرية منفردة أو في مجموعات صغيرة أو في عناقيد صغيرة من مايو إلى أكتوبر، إما مباشرة على الخشب المتعفن أو منبثقة من التربة عبر تصلب فطري مدفون.",
+      "uses": "صالح للأكل عندما يكون صغيرًا جدًا وطريًا إذا طُهي جيدًا، غير أن اللحم يصبح قاسيًا وليفيًا بسرعة مع العمر وله قيمة مطبخية محدودة.",
+      "confusion": "ينمو الفطر Cerioporus squamosus بحجم أكبر بكثير (القبعة حتى ٤٠ سم)، ويحمل حراشف داكنة أعرض، وله رائحة قوية تشبه الدقيق أو الخيار، ويتصل بساق لا مركزية أو جانبية ذات قاعدة سوداء، ولا يكوّن تصلبًا فطريًا أبدًا. أما Lentinus brumalis فله مسام أصغر وأكثر انتظامًا، ويثمر أساسًا من أواخر الخريف إلى الربيع، ويفتقر إلى التصلب الفطري. وللفطر Lentinus arcularius مسام سداسية أكبر قليلًا ولا تنحدر على الساق إلا لمسافة قصيرة. ويكون Neofavolus alveolaris عادة بلون أصفر ترابي برتقالي أزهى، وله مسام معينية الشكل أكبر بكثير، وساق جانبية قصيرة جدًا أو منعدمة. كما يثمر Polyporus umbellatus أيضًا من تصلب فطري تحت الأرض، لكنه ينتج عنقودًا كثيفًا متفرعًا من قبعات دائرية صغيرة عديدة بدلًا من قبعة واحدة.",
+      "notes": "في المناطق ذات الصيف الحار والجاف، كثيرًا ما يطوّر تصلبًا فطريًا معمرًا كثيفًا تحت الأرض — وهو كتلة متراصة من الغزل الفطري تدمج التربة والحجارة وشظايا الجذور وقد يصل وزنها أحيانًا إلى ١٥ كغ — يعمل بوصفه مخزونًا للمغذيات والرطوبة يمكّن من الإثمار حتى بعد تحلل الخشب العائل. أما في المناخات المحيطية الأبرد والأكثر رطوبة مثل بريطانيا وأيرلندا، فغالبًا ما تنمو الأجسام الثمرية مباشرة من الخشب المتساقط دون تصلب فطري ظاهر. وتاريخيًا في جنوب إيطاليا، كانت هذه التصلبات الفطرية تُجمع وتُحفظ في تربة رطبة وتُسقى لإنتاج موجات متكررة من الأجسام الثمرية الطازجة على مدى عدة سنوات.",
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Едногодишна, сапротрофна тръбеста гъба с пънче, която плододава поединично или на малки групи върху гниеща широколистна дървесина или направо от заровен подземен склероций, причинявайки бяло гниене. Широко разпространена в Северното полукълбо в умерените и средиземноморските области, тя се среща из цяла континентална Европа, Британия, Ирландия, умерена Азия и Северна Америка.",
+      "cap": "Гуглата е широка 2–15 cm (най-често 3–10 cm), кръгла до заоблена, а не конзоловидна, в младост изпъкнала с подвит ръб, като скоро се изравнява до вдлъбната в средата или ясно фуниевидна. Ръбът е тънък, остър, често наведен надолу и накратко ресничест с фини четинки. Сухата горна повърхност варира от белезникава и бледожълтеникава или кремавоохрена до оранжево-охрена и жълто-кафява, като се разпада на по-тъмни охрени до червеникавокафяви, радиално подредени влакнести люспи, които могат леко да стърчат нагоре или да образуват неясни концентрични зони.",
+      "hymenium": "Тръбичките са белезникави до кремави, дълбоки 1–4 mm и дълго низходящи по пънчето, понякога достигайки почти до основата. Порите са бели до кремави, пожълтяващи с възрастта, сравнително едри и неправилно ъгловати до радиално удължени, с размери 0,5–2 × 0,5–1 mm (1–3 на mm). Базидиите са бухалковидни, четириспорови, с базални катарами; същински цистиди липсват, макар да може да присъстват тънки стерилни цистидиоли.",
+      "stipe": "Пънчето е добре развито, централно до ексцентрично (по-рядко странично), цилиндрично, право или извито, високо 1–8 cm (понякога до 10 cm) и дебело 0,5–1,5 cm (по-масивно, до 4 cm, когато израства от едър склероций). То е плътно, белезникаво до кремаво или бледоохрено, гладко или към основата покрито с фин белезникав до охрен плъстен мъх и без черна кора в основата; низходящите пори често покриват голяма част от дължината му. Там, където дървесината гостоприемник докосва почвата, пънчето може да излиза направо от тъмен подземен склероций.",
+      "flesh": "Месото е белезникаво, в младост гъвкаво и донякъде еластично или кожесто, като с възрастта става жилаво и корково. Миризмата е слаба или леко гъбена, а вкусът е мек и неизразен. Хифната система е димитична, съставена от тънкостенни генеративни хифи с катарами и дебелостенни, разклонени скелетно-свързващи хифи.",
+      "sporePrint": "Бял. Базидиоспорите са цилиндрични до продълговато елипсоидни, гладки, тънкостенни, хиалинни и неамилоидни, с размери 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Сапротрофна върху мъртва, гниеща широколистна дървесина — паднали клони, трупи, стоящи мъртви стволове и заровени корени — най-често по бук, дъб и липа, а също и по ясен, габър и бряст. Предпочита светли, топли широколистни и крайречни гори върху свежи до влажни, богати на бази и хранителни вещества почви. Плодните тела се появяват поединично, на малки групи или на малки туфи от май до октомври, направо върху гниеща дървесина или излизащи от почвата чрез заровен склероций.",
+      "uses": "Ядлива, когато е съвсем млада и крехка и при щателна термична обработка, макар че месото с възрастта бързо става жилаво и влакнесто и има ограничена кулинарна стойност.",
+      "confusion": "Пъстървата (Cerioporus squamosus) достига много по-големи размери (гугли до 40 cm), носи по-широки тъмни люспи, има силна миризма на брашно или краставици, прикрепва се с ексцентрично или странично пънче с черна основа и никога не образува склероций. Lentinus brumalis има по-дребни, по-правилни пори, плододава главно от късна есен до пролет и няма склероций. Lentinus arcularius има малко по-едри шестоъгълни пори, които се спускат само накратко по пънчето. Neofavolus alveolaris обикновено е по-ярко оранжево-охрен, има много по-едри ромбовидни пори и много късо странично пънче или изобщо няма пънче. Сенниковидният полипорус (Polyporus umbellatus) също плододава от подземен склероций, но образува гъста, разклонена туфа от множество малки кръгли гуглички вместо единична гугла.",
+      "notes": "В райони с топло и сухо лято често развива плътен, многогодишен подземен склероций — сбита маса от мицел, включваща почва, камъчета и частици от корени, която понякога може да достигне до 15 kg — служещ като резерв от хранителни вещества и влага, който позволява плододаване дори след разлагането на дървесината гостоприемник. В по-хладните и влажни океански климати, като Британия и Ирландия, плодните тела по-често растат направо от паднала дървесина без видим склероций. В миналото в Южна Италия тези склероции са били събирани, държани във влажна почва и поливани, за да дават многократни реколти от свежи плодни тела в продължение на няколко години.",
+      "sourceUrls": []
+    },
+    "cs": {
+      "label": "choroš štětičkatý",
+      "description": "Jednoletý saprotrofní choroš s třeněm, který plodí jednotlivě nebo v malých skupinách na rozkládajícím se dřevě listnáčů nebo přímo z podzemního sklerocia a způsobuje bílou hnilobu. Je široce rozšířen na severní polokouli v mírných a středomořských oblastech; vyskytuje se v celé kontinentální Evropě, Británii, Irsku, mírné Asii a Severní Americe.",
+      "cap": "Klobouk má v průměru 2–15 cm (nejčastěji 3–10 cm), je okrouhlý až zaoblený, nikoli konzolovitý, v mládí vyklenutý s podvinutým okrajem a brzy se rozprostírá do ploše vtlačeného až výrazně nálevkovitého tvaru. Okraj je tenký, ostrý, často skloněný dolů a krátce obrvený jemnými štětinkami. Suchý svrchní povrch má barvu od bělavé a světle nažloutlé nebo krémově okrové až po oranžově okrovou a žlutohnědou, přičemž se rozpadá na tmavší okrové až červenohnědé, paprsčitě uspořádané vláknité šupiny, které mohou mírně odstávat nebo tvořit nevýrazné soustředné pásy.",
+      "hymenium": "Rourky jsou bělavé až krémové, 1–4 mm vysoké a dlouze sbíhavé na třeň, někdy sahají téměř až k bázi. Póry jsou bílé až krémové, stářím žloutnoucí, poměrně velké a nepravidelně hranaté až radiálně protáhlé, o rozměrech 0,5–2 × 0,5–1 mm (1–3 na mm). Bazidie jsou kyjovité, čtyřvýtrusé, s bazálními přezkami; pravé cystidy chybějí, ačkoli mohou být přítomny štíhlé sterilní cystidioly.",
+      "stipe": "Třeň je dobře vyvinutý, středový až excentrický (méně často boční), válcovitý, rovný nebo prohnutý, 1–8 cm vysoký (ojediněle až 10 cm) a 0,5–1,5 cm tlustý (silnější, až do 4 cm, vyrůstá-li z velkého sklerocia). Je plný, bělavý až krémový nebo světle okrový, hladký nebo směrem k bázi pokrytý jemným bělavým až okrovým plstnatým povlakem, bez černé kůry na bázi; sbíhavé póry často pokrývají velkou část jeho délky. Tam, kde se hostitelské dřevo dotýká půdy, může třeň vyrůstat přímo z tmavého podzemního sklerocia.",
+      "flesh": "Dužnina je bělavá, v mládí poddajná a mírně pružná nebo kožovitá, stářím tuhne a stává se korkovitou. Vůně je nevýrazná nebo slabě houbová, chuť mírná a nevýrazná. Hyfový systém je dimitický, tvořený tenkostěnnými generativními hyfami s přezkami a silnostěnnými větvenými skeletovazebními hyfami.",
+      "sporePrint": "Bílý. Bazidiospory jsou válcovité až podlouhle elipsoidní, hladké, tenkostěnné, hyalinní, neamyloidní, o rozměrech 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrofní na odumřelém, rozkládajícím se dřevě listnáčů — na padlých větvích, kmenech, stojících odumřelých kmenech a v půdě uložených kořenech — nejčastěji na buku, dubu a lípě, ale také na jasanu, habru a jilmu. Upřednostňuje světlé, teplé listnaté a lužní lesy na čerstvých až vlhkých, bazických a na živiny bohatých půdách. Plodnice se objevují jednotlivě, v malých skupinách nebo v menších trsech od května do října, buď přímo na tlejícím dřevě, nebo vyrůstají z půdy prostřednictvím podzemního sklerocia.",
+      "uses": "Jedlá ve velmi mladém a křehkém stavu po důkladné tepelné úpravě, ačkoli dužnina stářím rychle tuhne, stává se vláknitou a má jen omezený kulinářský význam.",
+      "confusion": "Choroš šupinatý (Cerioporus squamosus) dorůstá mnohem větších rozměrů (klobouky až 40 cm), nese širší tmavé šupiny, má silnou moučnou nebo okurkovou vůni, přirůstá excentrickým či bočním třeněm s černou bází a nikdy netvoří sklerocium. Lentinus brumalis má menší, pravidelnější póry, plodí hlavně od pozdního podzimu do jara a postrádá sklerocium. Lentinus arcularius má o něco větší šestiboké póry, které na třeň sbíhají jen krátce. Neofavolus alveolaris bývá jasněji oranžově okrový, má mnohem větší kosočtverečné póry a velmi krátký boční třeň nebo třeň zcela chybí. Choroš oříš (Polyporus umbellatus) rovněž vyrůstá z podzemního sklerocia, ale vytváří hustý větvený trs mnoha drobných okrouhlých klobouků namísto jediného klobouku.",
+      "notes": "V oblastech s teplými a suchými léty často vytváří husté vytrvalé podzemní sklerocium — hutnou masu mycelia prorostlou půdou, kamínky a zbytky kořenů, která může výjimečně dosáhnout hmotnosti až 15 kg — sloužící jako zásobárna živin a vláhy, jež umožňuje plodit i po rozložení hostitelského dřeva. V chladnějších a vlhčích oceánických klimatech, jako je Británie a Irsko, plodnice častěji vyrůstají přímo z padlého dřeva bez viditelného sklerocia. Historicky se tato sklerocia v jižní Itálii sbírala, uchovávala ve vlhké půdě a zalévala, aby po několik let opakovaně přinášela nové vlny čerstvých plodnic.",
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Polyporus-tuberaster/"
+      ]
+    },
+    "da": {
+      "description": "En enårig, saprotrof, stilket poresvamp, der danner frugtlegemer enkeltvis eller i små grupper på rådnende løvved eller direkte fra et nedgravet, underjordisk sklerotium og forårsager hvidmuld. Den er vidt udbredt på den nordlige halvkugle i tempererede og mediterrane egne og forekommer i hele det kontinentale Europa, Storbritannien, Irland, tempereret Asien og Nordamerika.",
+      "cap": "Hattene er 2–15 cm brede (hyppigst 3–10 cm), cirkelrunde til afrundede snarere end konsolformede, hvælvede med indrullet rand som unge og flader snart ud til centralt nedtrykte eller tydeligt tragtformede. Randen er tynd, skarp, ofte nedadbøjet og kort frynset med fine børstehår. Den tørre overside spænder fra hvidlig og bleg gullig eller cremeokker til orangeokker og rødbrun og bryder op i mørkere okkerfarvede til rødbrune, radiært ordnede trevlede skæl, der kan stå let opret eller danne svage koncentriske zoner.",
+      "hymenium": "Rørene er hvidlige til cremefarvede, 1–4 mm dybe og løber langt ned ad stokken, undertiden næsten til basis. Porerne er hvide til cremefarvede, gulnende med alderen, forholdsvis store og uregelmæssigt kantede til radiært forlængede, og måler 0,5–2 × 0,5–1 mm (1–3 pr. mm). Basidierne er kølleformede, 4-sporede, med basale øskner; ægte cystider mangler, selvom slanke sterile cystidioler kan forekomme.",
+      "stipe": "Veludviklet, central til excentrisk (sjældnere sidestillet), cylindrisk, ret eller krum, 1–8 cm høj (lejlighedsvis op til 10 cm) og 0,5–1,5 cm tyk (kraftigere, op til 4 cm, når den udgår fra store sklerotier). Den er massiv, hvidlig til cremefarvet eller blegt okkerfarvet, glat eller dækket af et fint hvidligt til okkerfarvet filtlag mod basis og mangler enhver sort skorpe ved basis; nedløbende porer beklæder ofte en stor del af dens længde. Hvor værtsveddet rører jorden, kan stokken skyde direkte frem fra et mørkt, underjordisk sklerotium.",
+      "flesh": "Hvidligt, smidigt og noget elastisk eller læderagtigt som ungt, men bliver sejt og korkagtigt med alderen. Lugten er svag eller let svampeagtig, og smagen er mild og ukarakteristisk. Hyfesystemet er dimitisk og består af tyndvæggede generative hyfer med øskner samt tykvæggede, grenede skeletbindehyfer.",
+      "sporePrint": "Hvidt. Basidiosporerne er cylindriske til aflangt ellipsoidiske, glatte, tyndvæggede, hyaline, inamyloide og måler 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrof på dødt, rådnende løvved – nedfaldne grene, stammer, stående døde stammer og nedgravede rødder – hyppigst bøg, eg og lind samt også ask, avnbøg og elm. Den foretrækker lyse, varme løv- og flodskove på frisk til fugtig, base- og næringsrig jordbund. Frugtlegemerne viser sig enkeltvis, i små grupper eller i små knipper fra maj til oktober, enten direkte på rådnende ved eller kommende op af jorden fra et nedgravet sklerotium.",
+      "uses": "Spiselig som meget ung og mør ved grundig tilberedning, men kødet bliver hurtigt sejt og trævlet med alderen og har begrænset kulinarisk værdi.",
+      "confusion": "Cerioporus squamosus bliver langt større (hatte op til 40 cm), bærer bredere mørke skæl, har en stærk mel- eller agurkeagtig lugt, sidder fæstnet med en excentrisk eller sidestillet stok med sort basis og danner aldrig et sklerotium. Lentinus brumalis har mindre, mere regelmæssige porer, danner hovedsageligt frugtlegemer fra sent efterår ind i foråret og mangler sklerotium. Lentinus arcularius har lidt større sekskantede porer, der kun er kort nedløbende på stokken. Neofavolus alveolaris er typisk klarere orangeokker, har langt større rudeformede porer og en meget kort sidestillet eller helt manglende stok. Polyporus umbellatus vokser ligeledes frem fra et underjordisk sklerotium, men danner en tæt, grenet klynge af mange små cirkelrunde hatte frem for en enkelt hat.",
+      "notes": "I egne med varme, tørre somre udvikler den ofte et tæt, flerårigt underjordisk sklerotium – en sammenpresset masse af mycelium med indlejret jord, sten og rodstumper, som lejlighedsvis kan nå op på 15 kg – der fungerer som nærings- og fugtreserve og muliggør fruktificering, selv efter at værtsveddet er nedbrudt. I køligere, vådere oceaniske klimaer som Storbritannien og Irland vokser frugtlegemerne hyppigere direkte fra nedfaldet ved uden et synligt sklerotium. Historisk blev disse sklerotier i Syditalien indsamlet, holdt i fugtig jord og vandet for at give gentagne hold friske frugtlegemer gennem flere år.",
+      "sourceUrls": []
+    },
+    "de": {
+      "label": "Sklerotien-Stielporling",
+      "names": [
+        "Sklerotien-Porling",
+        "Kleiner Schuppen-Porling",
+        "Klumpen-Stielporling"
+      ],
+      "wikipedia": "https://de.wikipedia.org/wiki/Sklerotien-Stielporling",
+      "description": "Ein einjähriger, saprotropher, gestielter Porling, der einzeln oder in kleinen Gruppen auf verrottendem Laubholz oder direkt aus einem unterirdischen Sklerotium fruktifiziert und eine Weißfäule verursacht. Er ist auf der Nordhalbkugel in gemäßigten und mediterranen Regionen weit verbreitet und kommt in ganz Kontinentaleuropa, Großbritannien, Irland, dem gemäßigten Asien und Nordamerika vor.",
+      "cap": "Die Hüte sind 2–15 cm (meist 3–10 cm) breit, eher kreisrund bis abgerundet statt konsolenförmig, jung gewölbt mit eingerolltem Rand und verflachen bald zu mittig vertieft oder deutlich trichterförmig. Der Rand ist dünn, scharf, oft abwärts gebogen und kurz mit feinen Borsten bewimpert. Die trockene Oberseite reicht von weißlich und blass gelblich oder cremeocker bis zu orangeocker und fuchsbraun und reißt in dunklere ocker- bis rotbraune, radial angeordnete faserige Schuppen auf, die leicht abstehen oder schwache konzentrische Zonen bilden können.",
+      "hymenium": "Die Röhren sind weißlich bis cremefarben, 1–4 mm tief und laufen weit am Stiel herab, mitunter fast bis zur Basis. Die Poren sind weiß bis cremefarben, im Alter gilbend, verhältnismäßig groß und unregelmäßig eckig bis radial gestreckt, 0,5–2 × 0,5–1 mm groß (1–3 pro mm). Die Basidien sind keulenförmig, 4-sporig und besitzen Basalschnallen; echte Zystiden fehlen, doch können schlanke sterile Zystidiolen vorhanden sein.",
+      "stipe": "Gut entwickelt, zentral bis exzentrisch (seltener seitlich), zylindrisch, gerade oder gebogen, 1–8 cm (gelegentlich bis 10 cm) lang und 0,5–1,5 cm dick (kräftiger, bis 4 cm, wenn er aus großen Sklerotien entspringt). Er ist voll, weißlich bis cremefarben oder blass ockerlich, glatt oder zur Basis hin mit einem feinen weißlichen bis ockerlichen Filz überzogen und weist an der Basis keine schwarze Kruste auf; herablaufende Poren überziehen häufig einen Großteil seiner Länge. Wo das Wirtsholz den Boden berührt, kann der Stiel direkt aus einem dunklen, unterirdischen Sklerotium hervorgehen.",
+      "flesh": "Weißlich, jung geschmeidig und etwas elastisch oder lederartig, im Alter zäh und korkig werdend. Der Geruch ist schwach oder leicht pilzartig, der Geschmack mild und unauffällig. Das Hyphensystem ist dimitisch und besteht aus dünnwandigen, schnallentragenden generativen Hyphen sowie dickwandigen, verzweigten Skelettbindehyphen.",
+      "sporePrint": "Weiß. Die Basidiosporen sind zylindrisch bis länglich-ellipsoid, glatt, dünnwandig, hyalin, inamyloid und messen 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotroph auf totem, verrottendem Laubholz – an liegenden Ästen, Stämmen, stehendem Totholz und vergrabenen Wurzeln –, am häufigsten an Buche, Eiche und Linde sowie auch an Esche, Hainbuche und Ulme. Er bevorzugt lichte, warme Laub- und Auwälder auf frischen bis feuchten, basen- und nährstoffreichen Böden. Die Fruchtkörper erscheinen einzeln, in kleinen Gruppen oder in kleinen Büscheln von Mai bis Oktober, entweder direkt auf faulendem Holz oder über ein vergrabenes Sklerotium aus dem Boden.",
+      "uses": "Sehr jung und zart bei gründlichem Durchgaren essbar, doch wird das Fleisch mit dem Alter rasch zäh und faserig und hat nur einen begrenzten kulinarischen Wert.",
+      "confusion": "Cerioporus squamosus wird deutlich größer (Hüte bis 40 cm), trägt breitere dunkle Schuppen, riecht stark mehl- oder gurkenartig, besitzt einen exzentrischen oder seitlichen Stiel mit schwarzer Basis und bildet niemals ein Sklerotium. Lentinus brumalis hat kleinere, regelmäßigere Poren, fruktifiziert vorwiegend vom Spätherbst bis ins Frühjahr und besitzt kein Sklerotium. Lentinus arcularius hat etwas größere sechseckige Poren, die am Stiel nur kurz herablaufen. Neofavolus alveolaris ist typischerweise lebhafter orangeocker gefärbt, weist deutlich größere rautenförmige Poren auf und hat einen sehr kurzen seitlichen oder gar keinen Stiel. Polyporus umbellatus fruktifiziert ebenfalls aus einem unterirdischen Sklerotium, bildet jedoch statt eines einzelnen Hutes ein dichtes, verzweigtes Büschel aus vielen kleinen kreisrunden Hüten.",
+      "notes": "In Regionen mit warmen, trockenen Sommern entwickelt er häufig ein dichtes, ausdauerndes unterirdisches Sklerotium – eine kompakte Myzelmasse, die Erde, Steine und Wurzelreste einschließt und gelegentlich bis zu 15 kg erreichen kann –, das als Nährstoff- und Feuchtigkeitsreserve dient und auch dann noch Fruktifikationen ermöglicht, wenn das Wirtsholz bereits vergangen ist. In kühleren, feuchteren ozeanischen Klimaten wie in Großbritannien und Irland wachsen die Fruchtkörper häufiger direkt auf liegendem Holz ohne sichtbares Sklerotium. Historisch wurden diese Sklerotien in Süditalien gesammelt, in feuchter Erde gehalten und gewässert, um über mehrere Jahre hinweg wiederholt Schübe frischer Fruchtkörper zu erzielen.",
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Sklerotien-Stielporling",
+        "https://species.wikimedia.org/wiki/Polyporus_tuberaster"
+      ]
+    },
+    "es": {
+      "description": "Políporo anual, saprótrofo y estipitado que fructifica aislado o en pequeños grupos sobre madera muerta de frondosas o directamente a partir de un esclerocio subterráneo enterrado, provocando una podredumbre blanca. Ampliamente distribuido por el hemisferio norte en regiones templadas y mediterráneas, aparece por toda Europa continental, Gran Bretaña, Irlanda, Asia templada y Norteamérica.",
+      "cap": "Sombrero de 2–15 cm de diámetro (más habitualmente 3–10 cm), de circular a redondeado más que en forma de repisa, convexo con el margen enrollado en la juventud, y pronto aplanado hasta quedar deprimido en el centro o claramente infundibuliforme. El margen es fino, agudo, a menudo vuelto hacia abajo y brevemente fimbriado por finas cerdas. La superficie superior, seca, varía de blanquecina y amarillenta pálida o crema ocrácea a ocre anaranjado y pardo leonado, disgregándose en escamas fibrosas más oscuras, ocráceas a pardo rojizas, dispuestas radialmente, que pueden erguirse ligeramente o formar tenues zonas concéntricas.",
+      "hymenium": "Tubos de blanquecinos a crema, de 1–4 mm de profundidad y largamente decurrentes por el pie, extendiéndose a veces casi hasta la base. Poros de blancos a crema, amarilleando con la edad, relativamente grandes y de irregularmente angulosos a radialmente alargados, de 0,5–2 × 0,5–1 mm (1–3 por mm). Basidios claviformes, tetraspóricos, con fíbulas basales; carece de cistidios verdaderos, aunque puede presentar cistidiolos estériles esbeltos.",
+      "stipe": "Pie bien desarrollado, de central a excéntrico (con menor frecuencia lateral), cilíndrico, recto o curvado, de 1–8 cm de altura (ocasionalmente hasta 10 cm) y 0,5–1,5 cm de grosor (más robusto, hasta 4 cm, cuando nace de grandes esclerocios). Es macizo, de blanquecino a crema u ocráceo pálido, liso o cubierto de una fina vellosidad afieltrada de blanquecina a ocrácea hacia la base, y carece de costra negra en la base; los poros decurrentes revisten con frecuencia gran parte de su longitud. Donde la madera hospedadora entra en contacto con el suelo, el pie puede emerger directamente de un esclerocio subterráneo oscuro.",
+      "flesh": "Carne blanquecina, flexible y algo elástica o correosa cuando es joven, volviéndose dura y suberosa con la edad. El olor es débil o ligeramente fúngico y el sabor suave y poco distintivo. El sistema hifal es dimítico, compuesto por hifas generativas de pared delgada y fibuladas e hifas esquelético-ligadoras ramificadas de pared gruesa.",
+      "sporePrint": "Esporada blanca. Basidiosporas de cilíndricas a oblongo-elipsoides, lisas, de pared delgada, hialinas, inamiloides, de 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprótrofo sobre madera muerta y en descomposición de árboles frondosos —ramas caídas, troncos abatidos, fustes muertos en pie y raíces enterradas—, con mayor frecuencia haya, roble y tilo, y también fresno, carpe y olmo. Prefiere bosques caducifolios abiertos y cálidos y sotos fluviales sobre suelos de frescos a húmedos, básicos y ricos en nutrientes. Los cuerpos fructíferos aparecen aislados, en pequeños grupos o en pequeños ramilletes de mayo a octubre, bien directamente sobre madera podrida o emergiendo del suelo desde un esclerocio enterrado.",
+      "uses": "Comestible cuando es muy joven y tierno si se cocina completamente, aunque la carne se vuelve rápidamente dura y fibrosa con la edad y tiene escaso atractivo culinario.",
+      "confusion": "Cerioporus squamosus alcanza un tamaño mucho mayor (sombrero de hasta 40 cm), presenta escamas oscuras más anchas, desprende un intenso olor harinoso o a pepino, se fija mediante un pie excéntrico o lateral con base negra y nunca forma esclerocio. Lentinus brumalis tiene poros más pequeños y regulares, fructifica sobre todo desde finales del otoño hasta la primavera y carece de esclerocio. Lentinus arcularius presenta poros hexagonales algo mayores y solo brevemente decurrentes por el pie. Neofavolus alveolaris suele ser de un ocre anaranjado más vivo, posee poros romboidales mucho mayores y un pie lateral muy corto o ausente. Polyporus umbellatus también fructifica a partir de un esclerocio subterráneo, pero produce un racimo denso y ramificado de numerosos sombreros circulares pequeños en lugar de un único sombrero.",
+      "notes": "En regiones de veranos cálidos y secos desarrolla con frecuencia un esclerocio subterráneo denso y perenne —una masa compacta de micelio que engloba tierra, piedras y fragmentos de raíces y que en ocasiones puede alcanzar hasta 15 kg—, el cual actúa como reserva de nutrientes y humedad que permite la fructificación incluso tras haberse descompuesto la madera hospedadora. En climas oceánicos más frescos y húmedos, como Gran Bretaña e Irlanda, los cuerpos fructíferos crecen con mayor frecuencia directamente sobre madera caída sin un esclerocio visible. Históricamente, en el sur de Italia estos esclerocios se recolectaban, se mantenían en tierra húmeda y se regaban para obtener sucesivas cosechas de cuerpos fructíferos frescos durante varios años.",
+      "sourceUrls": []
+    },
+    "et": {
+      "label": "mugultorik",
+      "wikipedia": "https://et.wikipedia.org/wiki/Mugultorik",
+      "description": "Üheaastane saprotroofne jalaga torikseen, mis viljub üksikult või väikeste rühmadena kõduneval lehtpuupuidul või otse maa-alusest sklerootsiumist, tekitades valgemädanikku. Laialt levinud põhjapoolkera parasvöötme ja Vahemere piirkondades, esinedes kogu Mandri-Euroopas, Suurbritannias, Iirimaal, parasvöötme Aasias ja Põhja-Ameerikas.",
+      "cap": "Kübarad on 2–15 cm läbimõõduga (kõige sagedamini 3–10 cm), pigem ümarad kuni ümardunud kui konsoljad, noorelt kumerad ja sissepoole rullunud servaga, lamenedes peagi keskelt nõgusaks või selgelt lehtrikujuliseks. Serv on õhuke, terav, sageli allapoole pöördunud ja lühidalt ääristatud peente harjastega. Kuiv pealispind ulatub valkjast ja kahvatukollakast või kreemjasookrist oranžikasookri ja kollakaspruunini, lagunedes tumedamateks ookerjaspruunideks kuni punakaspruunideks, radiaalselt paiknevateks kiulisteks soomusteks, mis võivad pisut püsti seista või moodustada nõrku kontsentrilisi vööte.",
+      "hymenium": "Torukesed on valkjad kuni kreemjad, 1–4 mm sügavad ja pikalt jalale laskuvad, ulatudes mõnikord peaaegu aluseni. Poorid on valged kuni kreemjad, vananedes kolletuvad, suhteliselt suured ja ebakorrapäraselt nurgelised kuni radiaalselt piklikud, mõõtmetega 0,5–2 × 0,5–1 mm (1–3 poori millimeetri kohta). Basiidid on nuijad, nelja eosiga, alusel pandlaga; päris tsüstiidid puuduvad, kuid esineda võivad peened steriilsed tsüstiidioolid.",
+      "stipe": "Hästi arenenud, tsentraalne kuni ekstsentriline (harvem külgmine), silinderjas, sirge või kõver, 1–8 cm kõrge (harva kuni 10 cm) ja 0,5–1,5 cm jäme (suurtest sklerootsiumidest kasvades jässakam, kuni 4 cm). Jalg on täis, valkjas kuni kreemjas või kahvatuookerjas, sile või aluse suunas kaetud peene valkja kuni ookerja viltja karvasusega, ning alusel puudub igasugune must koorik; laskuvad poorid katavad sageli suure osa selle pikkusest. Seal, kus peremeespuit puutub kokku mullaga, võib jalg kasvada otse tumedast maa-alusest sklerootsiumist.",
+      "flesh": "Valkjas, noorelt painduv ja mõnevõrra elastne või nahkjas, muutudes vanusega sitkeks ja korkjaks. Lõhn on nõrk või kergelt seeneline ning maitse mahe ja väheütlev. Hüüfisüsteem on dimiitiline, koosnedes õhukeseinalistest pandlaga generatiivhüüfidest ja paksuseinalistest harunevatest skelett-siduvhüüfidest.",
+      "sporePrint": "Valge. Basidiospoorid on silinderjad kuni piklik-ellipsoidsed, siledad, õhukeseinalised, hüaliinsed, mitte-amüloidsed ja mõõtmetega 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotroofne surnud, kõduneval lehtpuupuidul — lamavatel okstel, tüvedel, seisvatel surnud tüvedel ja maasse mattunud juurtel — kõige sagedamini pöögil, tammel ja pärnal, aga ka saarel, valgepöögil ja jalakal. Eelistab avatud, sooje leht- ja lammimetsi värskel kuni niiskel, aluste- ja toitainerikkal mullal. Viljakehad ilmuvad üksikult, väikeste rühmadena või väikeste kimpudena maist oktoobrini kas otse kõduneval puidul või mullast maa-aluse sklerootsiumi kaudu.",
+      "uses": "Väga noorelt ja pehmelt põhjalikult kuumtöödelduna söödav, kuigi seeneliha muutub vanusega kiiresti sitkeks ja kiuliseks ning kulinaarne väärtus on tagasihoidlik.",
+      "confusion": "Cerioporus squamosus kasvab palju suuremaks (kübar kuni 40 cm), kannab laiemaid tumedaid soomuseid, on tugeva jahuse või kurgilaadse lõhnaga, kinnitub musta alusega ekstsentrilise või külgmise jalaga ega moodusta kunagi sklerootsiumi. Liigil Lentinus brumalis on väiksemad ja korrapärasemad poorid, ta viljub peamiselt hilissügisest kevadeni ning tal puudub sklerootsium. Liigil Lentinus arcularius on veidi suuremad kuusnurksed poorid, mis laskuvad jalale vaid lühidalt. Neofavolus alveolaris on tavaliselt erksama oranžikasookri värvusega, tal on palju suuremad rombjad poorid ning väga lühike külgmine jalg või puudub see üldse. Polyporus umbellatus viljub samuti maa-alusest sklerootsiumist, kuid moodustab ühe kübara asemel tiheda harunenud kobara paljudest väikestest ümaratest kübaratest.",
+      "notes": "Soojade ja kuivade suvedega piirkondades arendab see sageli tiheda mitmeaastase maa-aluse sklerootsiumi — mulda, kive ja juuretükke endasse põimiva tiheda mütseelimassi, mis võib mõnikord ulatuda kuni 15 kg-ni — ning see toimib toitaine- ja niiskusvaruna, mis võimaldab viljumist isegi pärast peremeespuidu kõdunemist. Jahedama ja niiskema merelise kliimaga aladel, nagu Suurbritannia ja Iirimaa, kasvavad viljakehad sagedamini otse lamavalt puidult ilma nähtava sklerootsiumita. Ajalooliselt koguti neid sklerootsiume Lõuna-Itaalias, hoiti neid niiskes mullas ja kasteti, et saada mitme aasta vältel korduvaid värskete viljakehade saake.",
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Mugultorik"
+      ]
+    },
+    "fa": {
+      "description": "قارچی منفذدار، یک‌ساله، ساپروتروف و ساقه‌دار است که به‌صورت منفرد یا در گروه‌های کوچک روی چوب در حال پوسیدگی درختان پهن‌برگ سخت‌چوب یا مستقیماً از یک اسکلروتیوم مدفون در زیر خاک می‌روید و سبب پوسیدگی سفید می‌شود. در سراسر نیمکرهٔ شمالی در مناطق معتدل و مدیترانه‌ای پراکنش گسترده‌ای دارد و در سرتاسر اروپای قاره‌ای، بریتانیا، ایرلند، آسیای معتدل و آمریکای شمالی یافت می‌شود.",
+      "cap": "کلاهک ۲–۱۵ سانتی‌متر پهنا دارد (معمولاً ۳–۱۰ سانتی‌متر)، به‌جای کنسول‌مانند بودن، دایره‌ای تا گرد است، در جوانی محدب با لبهٔ به داخل پیچیده است و به‌زودی تخت شده، در مرکز فرورفته یا به‌وضوح قیفی‌شکل می‌شود. لبه نازک، تیز، اغلب رو به پایین و در حاشیه به‌کوتاهی دارای ریشه‌های مژک‌مانند ظریف است. سطح بالایی خشک آن از سفیدفام و زرد کم‌رنگ یا اخرایی کرمی تا اخرایی نارنجی و قهوه‌ای حنایی متغیر است و به فلس‌های رشته‌ای تیره‌ترِ اخرایی تا قهوه‌ای مایل به قرمز و با آرایش شعاعی تجزیه می‌شود که ممکن است اندکی برجسته بمانند یا نوارهای هم‌مرکز کمرنگی بسازند.",
+      "hymenium": "لوله‌ها سفیدفام تا کرمی، به عمق ۱–۴ میلی‌متر و در امتداد ساقه به‌طول زیاد فرورونده‌اند و گاهی تقریباً تا قاعده امتداد می‌یابند. روزنه‌ها سفید تا کرمی‌اند و با پیری زرد می‌شوند؛ نسبتاً درشت و از گوشه‌دار نامنظم تا کشیدهٔ شعاعی‌اند و اندازهٔ آن‌ها ۰٫۵–۲ × ۰٫۵–۱ میلی‌متر (۱–۳ عدد در میلی‌متر) است. بازیدی‌ها گرزشکل و چهارهاگی‌اند و در قاعده دارای اتصال سگکی هستند؛ سیستیدیای حقیقی وجود ندارد، هرچند ممکن است سیستیدیول‌های عقیم باریکی دیده شوند.",
+      "stipe": "ساقه به‌خوبی رشد کرده، مرکزی تا نامتقارن (و کمتر جانبی)، استوانه‌ای، صاف یا خمیده است و ۱–۸ سانتی‌متر ارتفاع (گاه تا ۱۰ سانتی‌متر) و ۰٫۵–۱٫۵ سانتی‌متر ضخامت دارد (هنگام رویش از اسکلروتیوم‌های بزرگ تنومندتر و تا ۴ سانتی‌متر می‌شود). توپر، سفیدفام تا کرمی یا اخرایی کم‌رنگ، صاف یا به سوی قاعده پوشیده از کرک نمدی ظریف سفیدفام تا اخرایی است و در قاعده هیچ پوستهٔ سیاهی ندارد؛ روزنه‌های فرورونده غالباً بخش زیادی از طول آن را می‌پوشانند. در جایی که چوب میزبان با خاک در تماس است، ساقه ممکن است مستقیماً از یک اسکلروتیوم زیرزمینی تیره سر برآورد.",
+      "flesh": "گوشت سفیدفام است، در جوانی نرم و تا حدی کشسان یا چرمی است و با پیری سفت و چوب‌پنبه‌ای می‌شود. بو ضعیف یا اندکی قارچ‌مانند و مزه ملایم و نامشخص است. سامانهٔ ریسه دوگانه‌ریسه‌ای (دیمیتیک) است و از ریسه‌های زایا با دیوارهٔ نازک و دارای اتصال سگکی و ریسه‌های اسکلتی-پیوندی شاخه‌دار با دیوارهٔ ضخیم تشکیل شده است.",
+      "sporePrint": "نقش هاگ سفید است. بازیدیوسپورها استوانه‌ای تا مستطیلی‌بیضوی، صاف، نازک‌دیواره، بی‌رنگ و غیرآمیلوئیدند و ۹٫۵–۱۶ × ۳٫۵–۶٫۵ میکرومتر اندازه دارند.",
+      "habitat": "ساپروتروف بر روی چوب مرده و در حال پوسیدگی درختان پهن‌برگ سخت‌چوب — شاخه‌های افتاده، کنده‌ها، تنه‌های مردهٔ سرپا و ریشه‌های مدفون — بیشتر روی راش، بلوط و نمدار و همچنین زبان‌گنجشک، ممرز و نارون می‌روید. جنگل‌های پهن‌برگ باز و گرم و جنگل‌های دشت سیلابی بر روی خاک‌های تازه تا مرطوب، بازی و غنی از مواد غذایی را ترجیح می‌دهد. اندام‌های بارده از مه تا اکتبر به‌صورت منفرد، در گروه‌های کوچک یا دسته‌های کوچک، یا مستقیماً روی چوب پوسیده و یا از طریق اسکلروتیوم مدفون از خاک سر برمی‌آورند.",
+      "uses": "وقتی بسیار جوان و ترد است، اگر به‌طور کامل پخته شود خوراکی است، هرچند گوشت آن با افزایش سن به‌سرعت سفت و رشته‌ای می‌شود و ارزش آشپزی محدودی دارد.",
+      "confusion": "گونهٔ Cerioporus squamosus بسیار بزرگ‌تر رشد می‌کند (کلاهک تا ۴۰ سانتی‌متر)، فلس‌های تیرهٔ پهن‌تری دارد، بوی تند آرد یا خیار می‌دهد، با ساقه‌ای نامتقارن یا جانبی با قاعدهٔ سیاه متصل می‌شود و هرگز اسکلروتیوم نمی‌سازد. گونهٔ Lentinus brumalis روزنه‌های کوچک‌تر و منظم‌تری دارد، عمدتاً از اواخر پاییز تا بهار میوه می‌دهد و فاقد اسکلروتیوم است. گونهٔ Lentinus arcularius روزنه‌های شش‌ضلعی اندکی بزرگ‌تری دارد که تنها به‌طور کوتاه روی ساقه فروروندگی دارند. گونهٔ Neofavolus alveolaris معمولاً اخرایی نارنجی روشن‌تری دارد، روزنه‌های لوزی‌شکل بسیار بزرگ‌تری دارد و ساقهٔ جانبی بسیار کوتاه یا فاقد ساقه است. گونهٔ Polyporus umbellatus نیز از یک اسکلروتیوم زیرزمینی میوه می‌دهد، اما به‌جای یک کلاهک منفرد، توده‌ای متراکم و شاخه‌دار از بسیاری کلاهک‌های دایره‌ای کوچک تولید می‌کند.",
+      "notes": "در مناطقی با تابستان‌های گرم و خشک، اغلب یک اسکلروتیوم زیرزمینی متراکم و چندساله تولید می‌کند — توده‌ای فشرده از میسلیوم که خاک، سنگ‌ریزه و قطعات ریشه را در بر می‌گیرد و گاه می‌تواند به ۱۵ کیلوگرم برسد — و به‌عنوان ذخیرهٔ مواد غذایی و رطوبت عمل کرده، حتی پس از پوسیده شدن چوب میزبان امکان باردهی را فراهم می‌آورد. در اقلیم‌های اقیانوسی خنک‌تر و مرطوب‌تر مانند بریتانیا و ایرلند، اندام‌های بارده بیشتر مستقیماً از چوب افتاده و بدون اسکلروتیوم آشکار رشد می‌کنند. به‌طور تاریخی در جنوب ایتالیا، این اسکلروتیوم‌ها را جمع‌آوری کرده، در خاک مرطوب نگه می‌داشتند و با آبیاری آن‌ها طی چندین سال به‌طور مکرر اندام‌های باردهٔ تازه برداشت می‌کردند.",
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Yksivuotinen, lahottava jalallinen kääpä, joka tuottaa itiöemiä yksittäin tai pieninä ryhminä lahoavalla lehtipuulla tai suoraan maahan hautautuneesta maanalaisesta rihmastopahkasta aiheuttaen valkolahoa. Laji on laajalle levinnyt pohjoisella pallonpuoliskolla lauhkeilla ja välimerellisillä alueilla, ja sitä esiintyy koko Manner-Euroopassa, Britanniassa, Irlannissa, lauhkeassa Aasiassa ja Pohjois-Amerikassa.",
+      "cap": "Lakki on 2–15 cm leveä (tavallisimmin 3–10 cm), muodoltaan pyöreä tai pyöristynyt pikemminkin kuin kääpämäisen hyllymäinen, nuorena kupera ja sisäänkiertyneestä reunastaan pian laakeneva keskeltä kuoppaiseksi tai selvästi suppilomaiseksi. Reuna on ohut, terävä, usein alaspäin taipunut ja lyhyesti hienojen sukasten reunustama. Kuiva yläpinta vaihtelee valkeahkosta ja vaaleankellertävästä tai kermanokrasta oranssinokraan ja keltaruskeaan, ja se rikkoutuu tummemmiksi okranruskeiksi tai punaruskeiksi, säteittäisesti järjestyneiksi kuituisiksi suomuiksi, jotka voivat nousta hieman pystyyn tai muodostaa heikkoja samankeskisiä vyöhykkeitä.",
+      "hymenium": "Pillit ovat valkeahkoja tai kermanvärisiä, 1–4 mm syviä ja pitkälti jalkaan johteisia, joskus lähes tyveen saakka. Pillien suut ovat valkoisia tai kermanvärisiä ja kellastuvat iän myötä; ne ovat suhteellisen suuria ja epäsäännöllisen kulmikkaita tai säteittäisesti pitkulaisia, kooltaan 0,5–2 × 0,5–1 mm (1–3 millimetriä kohti). Basidiot ovat nuijamaisia, 4-itiöisiä, ja niissä on tyvisinkilät; varsinaiset kystidit puuttuvat, vaikka hoikkia steriilejä kystidioleja saattaa esiintyä.",
+      "stipe": "Hyvin kehittynyt, keskinen tai epäkeskinen (harvemmin sivullinen), lieriömäinen, suora tai käyrä, 1–8 cm korkea (toisinan jopa 10 cm) ja 0,5–1,5 cm paksu (tanakampi, jopa 4 cm, kasvaessaan suurista rihmastopahkoista). Se on täyteinen, valkeahkosta kermanväriseen tai vaalean okranväriseen, sileä tai tyveä kohti hienon valkeahkon tai okranvärisen huopamaisen nukan peittämä, ja siitä puuttuu tyven musta kuori; johteiset pillit peittävät usein suuren osan sen pituudesta. Siellä missä isäntäpuu koskettaa maata, jalka voi nousta suoraan tummasta maanalaisesta rihmastopahkasta.",
+      "flesh": "Malto on valkeahkoa, nuorena taipuisaa ja jonkin verran kimmoisaa tai nahkamaista, vanhetessaan sitkeää ja korkkimaista. Haju on heikko tai lievästi sienimäinen ja maku mieto ja huomaamaton. Rihmarakenne on dimiittinen ja koostuu ohutseinäisistä, sinkilällisistä alkeisrihmoista sekä paksuseinäisistä, haarautuvista tukisiderihmoista.",
+      "sporePrint": "Valkoinen. Basidioitiöt ovat lieriömäisiä tai pitkulaisen soikeita, sileitä, ohutseinäisiä, värittömiä, inamyloideja ja kooltaan 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Lahottaja kuolleella, lahoavalla lehtipuulla – kaatuneilla oksilla, maapuilla, pystyyn kuolleilla rungoilla ja maahan hautautuneilla juurilla – yleisimmin pyökillä, tammella ja lehmuksella sekä myös saarnella, valkopyökillä ja jalavalla. Se suosii avoimia, lämpimiä lehti- ja tulvametsiä tuoreella tai kostealla, emäksisellä ja ravinteikkaalla maaperällä. Itiöemiä ilmestyy yksittäin, pieninä ryhminä tai pieninä kimppuina toukokuusta lokakuuhun joko suoraan lahoavalle puulle tai maasta hautautuneen rihmastopahkan kautta.",
+      "uses": "Syötävä hyvin nuorena ja mureana perusteellisesti kypsennettynä, vaikka malto muuttuu iän myötä nopeasti sitkeäksi ja säikeiseksi ja lajin ruokasieniarvo on vähäinen.",
+      "confusion": "Cerioporus squamosus kasvaa paljon suuremmaksi (lakki jopa 40 cm), sillä on leveämmät tummat suomut, voimakas jauhoinen tai kurkkumainen haju, epäkeskinen tai sivullinen mustatyvinen jalka, eikä se koskaan muodosta rihmastopahkaa. Lentinus brumalis -lajilla on pienemmät, säännöllisemmät pillit, se tuottaa itiöemiä pääosin loppusyksystä kevääseen eikä sillä ole rihmastopahkaa. Lentinus arcularius -lajilla on hieman suuremmat kuusikulmaiset pillit, jotka ovat jalkaan vain lyhyesti johteisia. Neofavolus alveolaris on tyypillisesti kirkkaamman oranssinokra, sillä on paljon suuremmat vinoneliömäiset pillit ja hyvin lyhyt sivullinen jalka tai ei jalkaa lainkaan. Polyporus umbellatus kasvaa sekin maanalaisesta rihmastopahkasta, mutta muodostaa yhden lakin sijasta tiheän, haarautuneen rykelmän monista pienistä pyöreistä lakeista.",
+      "notes": "Alueilla, joilla kesät ovat lämpimiä ja kuivia, laji kehittää usein tiiviin, monivuotisen maanalaisen rihmastopahkan – maata, kiviä ja juurenpalasia sisäänsä sulkevan tiivistyneen rihmastomassan, joka voi toisinaan painaa jopa 15 kg – ja se toimii ravinto- ja kosteusvarastona mahdollistaen itiöemien muodostumisen vielä isäntäpuun lahottuakin. Viileämmissä ja kosteammissa merellisissä ilmastoissa, kuten Britanniassa ja Irlannissa, itiöemät kasvavat useammin suoraan kaatuneesta puusta ilman näkyvää rihmastopahkaa. Historiallisesti Etelä-Italiassa näitä rihmastopahkoja kerättiin, pidettiin kosteassa maassa ja kasteltiin tuottamaan toistuvia tuoreita itiöemäsatoja useiden vuosien ajan.",
+      "sourceUrls": []
+    },
+    "fr": {
+      "description": "Polypore annuel, saprotrophe et stipité qui fructifie isolément ou en petits groupes sur du bois mort de feuillus ou directement à partir d’un sclérote souterrain enfoui, en provoquant une pourriture blanche. Largement réparti dans l’hémisphère Nord dans les régions tempérées et méditerranéennes, il est présent dans toute l’Europe continentale, en Grande-Bretagne, en Irlande, en Asie tempérée et en Amérique du Nord.",
+      "cap": "Chapeau de 2–15 cm de diamètre (le plus souvent 3–10 cm), circulaire à arrondi plutôt qu’en console, convexe à marge enroulée dans la jeunesse, puis s’étalant rapidement pour devenir déprimé au centre ou nettement en entonnoir. La marge est mince, aiguë, souvent incurvée vers le bas et brièvement frangée de fins cils. La surface supérieure, sèche, varie du blanchâtre et jaune pâle ou ocre crème à l’ocre orangé et au brun fauve, se fragmentant en squames fibreuses plus foncées, ocracées à brun rougeâtre, disposées radialement, qui peuvent être légèrement dressées ou former de vagues zones concentriques.",
+      "hymenium": "Tubes blanchâtres à crème, profonds de 1–4 mm et longuement décurrents sur le pied, descendant parfois presque jusqu’à la base. Pores blancs à crème, jaunissant avec l’âge, relativement grands et irrégulièrement anguleux à allongés radialement, mesurant 0,5–2 × 0,5–1 mm (1–3 par mm). Basides clavées, tétrasporiques, bouclées à la base ; les vraies cystides sont absentes, bien que de minces cystidioles stériles puissent être présentes.",
+      "stipe": "Pied bien développé, central à excentré (plus rarement latéral), cylindrique, droit ou courbé, haut de 1–8 cm (parfois jusqu’à 10 cm) et épais de 0,5–1,5 cm (plus robuste, jusqu’à 4 cm, lorsqu’il naît d’un gros sclérote). Il est plein, blanchâtre à crème ou ocre pâle, lisse ou couvert d’un fin duvet feutré blanchâtre à ocracé vers la base, et dépourvu de toute croûte noire à la base ; les pores décurrents en revêtent fréquemment une grande partie de la longueur. Là où le bois hôte est en contact avec le sol, le pied peut émerger directement d’un sclérote souterrain sombre.",
+      "flesh": "Chair blanchâtre, souple et quelque peu élastique ou coriace dans la jeunesse, devenant dure et subéreuse avec l’âge. L’odeur est faible ou légèrement fongique, et la saveur douce et peu marquée. Le système hyphal est dimitique, composé d’hyphes génératrices à paroi mince et bouclées ainsi que d’hyphes squeletto-ligatives ramifiées à paroi épaisse.",
+      "sporePrint": "Sporée blanche. Basidiospores cylindriques à oblongues-ellipsoïdes, lisses, à paroi mince, hyalines, non amyloïdes, mesurant 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrophe sur du bois mort et pourrissant de feuillus — branches tombées, grumes, troncs morts sur pied et racines enfouies — le plus souvent hêtre, chêne et tilleul, ainsi que frêne, charme et orme. Il affectionne les forêts de feuillus claires et chaudes et les forêts alluviales sur des sols frais à humides, basiques et riches en nutriments. Les fructifications apparaissent isolément, en petits groupes ou en petites touffes de mai à octobre, soit directement sur le bois en décomposition, soit en émergeant du sol à partir d’un sclérote enfoui.",
+      "uses": "Comestible lorsqu’il est très jeune et tendre, à condition d’être bien cuit, bien que la chair devienne rapidement coriace et fibreuse avec l’âge et n’offre qu’un intérêt culinaire limité.",
+      "confusion": "Cerioporus squamosus atteint une taille bien plus grande (chapeau jusqu’à 40 cm), porte des squames sombres plus larges, dégage une forte odeur de farine ou de concombre, s’attache par un pied excentré ou latéral à base noire et ne forme jamais de sclérote. Lentinus brumalis présente des pores plus petits et plus réguliers, fructifie surtout de la fin de l’automne au printemps et est dépourvu de sclérote. Lentinus arcularius a des pores hexagonaux légèrement plus grands qui ne sont que brièvement décurrents sur le pied. Neofavolus alveolaris est typiquement d’un ocre orangé plus vif, possède des pores losangiques beaucoup plus grands et un pied latéral très court ou absent. Polyporus umbellatus fructifie lui aussi à partir d’un sclérote souterrain, mais forme une touffe dense et ramifiée de nombreux petits chapeaux circulaires plutôt qu’un chapeau unique.",
+      "notes": "Dans les régions aux étés chauds et secs, il développe fréquemment un sclérote souterrain dense et pérenne — une masse compacte de mycélium englobant terre, cailloux et fragments de racines pouvant atteindre occasionnellement jusqu’à 15 kg — qui sert de réserve de nutriments et d’humidité permettant la fructification même après la décomposition du bois hôte. Dans les climats océaniques plus frais et plus humides, comme en Grande-Bretagne et en Irlande, les fructifications poussent plus souvent directement sur du bois tombé, sans sclérote visible. Historiquement, dans le sud de l’Italie, ces sclérotes étaient récoltés, conservés en terre humide et arrosés pour produire des poussées répétées de fructifications fraîches pendant plusieurs années.",
+      "sourceUrls": []
+    },
+    "he": {
+      "description": "פטריית נקבוביות חד-שנתית סאפרוטרופית בעלת רגל, המניבה גופי פרי יחידים או בקבוצות קטנות על עץ מתפרק של עצים רחבי עלים או ישירות מתוך סקלרוטיום תת-קרקעי קבור, וגורמת לריקבון לבן. תפוצתה רחבה בחצי הכדור הצפוני באזורים ממוזגים וים-תיכוניים, והיא מצויה ברחבי אירופה היבשתית, בריטניה, אירלנד, אסיה הממוזגת וצפון אמריקה.",
+      "cap": "קוטר הכובע 2–15 cm (לרוב 3–10 cm), צורתו עגולה עד מעוגלת ולא מדפית; בצעירותו הוא קמור ושוליו גלולים פנימה, ובמהרה הוא משתטח ונעשה שקוע במרכזו או דמוי משפך מובהק. השוליים דקים, חדים, לעיתים קרובות כפופים כלפי מטה, ומעוטרים בשוליים קצרים של זיפים עדינים. פני השטח העליונים יבשים וצבעם נע מלבנבן וצהבהב חיוור או אוכרה-קרם ועד אוכרה-כתום וחום-צהבהב, והם מתפרקים לקשקשים סיביים כהים יותר בגוון אוכרה עד חום-אדמדם המסודרים באופן רדיאלי, העשויים להזדקר מעט או ליצור אזורים קונצנטריים עמומים.",
+      "hymenium": "הצינורות לבנבנים עד בצבע קרם, בעומק 1–4 mm, וגולשים לאורך הרגל, לעיתים כמעט עד לבסיס. הנקבוביות לבנות עד בצבע קרם, מצהיבות עם הגיל, גדולות יחסית וזוויתיות באופן לא סדיר עד מוארכות רדיאלית, בגודל 0.5–2 × 0.5–1 mm (1–3 לכל mm). הבסידיות דמויות אלה, בעלות 4 נבגים ועם חיבורי אבזם בבסיסן; ציסטידיות אמיתיות נעדרות, אך ייתכנו ציסטידיולות עקרות ודקות.",
+      "stipe": "הרגל מפותחת היטב, מרכזית עד אקסצנטרית (לעיתים רחוקות יותר צדית), גלילית, ישרה או כפופה, גובהה 1–8 cm (לעיתים עד 10 cm) ועובייה 0.5–1.5 cm (עבה יותר, עד 4 cm, כשהיא צומחת מסקלרוטיא גדולים). היא מלאה, לבנבנה עד קרם או אוכרה חיוורת, חלקה או מכוסה פלומה לבדית עדינה לבנבנה עד אוכרה כלפי הבסיס, וחסרת קרום שחור בבסיס; נקבוביות גולשות מכסות לעיתים קרובות חלק ניכר מאורכה. במקום שבו עץ הפונדקאי נוגע בקרקע, הרגל עשויה לצמוח ישירות מתוך סקלרוטיום תת-קרקעי כהה.",
+      "flesh": "הבשר לבנבן, גמיש ומעט אלסטי או גלדני בצעירותו, ונעשה קשיח ושעמי עם הגיל. הריח חלש או מעט פטרייתי, והטעם עדין ולא מובהק. מערכת הקורים דימיטית, ומורכבת מקורים יוצרים דקי-דופן עם חיבורי אבזם ומקורים שלדיים-קושרים עבי-דופן ומסועפים.",
+      "sporePrint": "הדפס הנבגים לבן. הבסידיוספורות גליליות עד מוארכות-אליפסואידיות, חלקות, דקות-דופן, שקופות, אינן עמילניות, ומידותיהן 9.5–16 × 3.5–6.5 µm.",
+      "habitat": "סאפרוטרופית על עץ מת ומתפרק של עצים רחבי עלים נשירים — ענפים שנפלו, גזעים, גזעים מתים עומדים ושורשים קבורים — בתדירות הגבוהה ביותר על אשור, אלון ותרזה, וכן על מילה, קרפינוס ובוקיצה. היא מעדיפה חורשות נשירות פתוחות וחמימות ויערות הצפה על קרקעות טריות עד לחות, עשירות בבסיסים ובחומרי הזנה. גופי הפרי מופיעים ביחידות, בקבוצות קטנות או באשכולות קטנים ממאי עד אוקטובר, ישירות על עץ רקוב או כשהם בוקעים מן הקרקע מתוך סקלרוטיום קבור.",
+      "uses": "אכילה כשהיא צעירה מאוד ורכה ולאחר בישול יסודי, אם כי הבשר נעשה במהרה קשיח וסיבי עם הגיל וערכה הקולינרי מוגבל.",
+      "confusion": "Cerioporus squamosus גדל לממדים גדולים בהרבה (כובעים עד קוטר 40 cm), נושא קשקשים כהים רחבים יותר, מפיץ ריח עז של קמח או מלפפון, נצמד באמצעות רגל אקסצנטרית או צדית בעלת בסיס שחור, ואינו יוצר סקלרוטיום לעולם. ל־Lentinus brumalis נקבוביות קטנות וסדירות יותר, הוא מניב גופי פרי בעיקר מסוף הסתיו ועד האביב, וחסר סקלרוטיום. ל־Lentinus arcularius נקבוביות משושות גדולות מעט יותר הגולשות רק מעט על הרגל. Neofavolus alveolaris הוא לרוב בגוון אוכרה-כתום בהיר יותר, בעל נקבוביות גדולות בהרבה בצורת מעוין, ורגל צדית קצרה מאוד או נעדרת לחלוטין. גם Polyporus umbellatus מניב גופי פרי מתוך סקלרוטיום תת-קרקעי, אך הוא יוצר אשכול צפוף ומסועף של כובעים עגולים קטנים רבים במקום כובע יחיד.",
+      "notes": "באזורים שבהם הקיץ חם ויבש, הפטרייה מפתחת לעיתים קרובות סקלרוטיום תת-קרקעי צפוף ורב-שנתי — גוש דחוס של תפטיר המשלב בתוכו אדמה, אבנים ושברי שורשים, העשוי להגיע לעיתים עד משקל 15 kg — המשמש כמאגר חומרי הזנה ולחות ומאפשר הנבת גופי פרי גם לאחר שעץ הפונדקאי התפרק. באקלימים אוקיאניים קרירים ולחים יותר כגון בריטניה ואירלנד, גופי הפרי גדלים לרוב ישירות מעץ שנפל ללא סקלרוטיום נראה לעין. בעבר בדרום איטליה היו אוספים סקלרוטיא אלה, שומרים אותם באדמה לחה ומשקים אותם כדי להפיק מחזורים חוזרים של גופי פרי טריים במשך כמה שנים.",
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक वार्षिक, मृतोपजीवी, डंठल युक्त छिद्रिल कवक, जो सड़ती हुई कठोर लकड़ी पर या सीधे भूमि में दबे भूमिगत स्क्लेरोशियम से अकेले या छोटे समूहों में फलता है और सफेद सड़न उत्पन्न करता है। यह उत्तरी गोलार्ध के समशीतोष्ण और भूमध्यसागरीय क्षेत्रों में व्यापक रूप से वितरित है, तथा महाद्वीपीय यूरोप, ब्रिटेन, आयरलैंड, समशीतोष्ण एशिया और उत्तरी अमेरिका में पाया जाता है।",
+      "cap": "टोपी 2–15 cm चौड़ी (अधिकांशतः 3–10 cm) होती है, जो ब्रैकेट के आकार की बजाय वृत्ताकार से गोल होती है; युवा अवस्था में भीतर मुड़े किनारे के साथ उत्तल रहती है और शीघ्र ही चपटी होकर केंद्र में धंसी हुई या स्पष्ट रूप से कीपाकार हो जाती है। किनारा पतला, तीक्ष्ण, अक्सर नीचे की ओर मुड़ा हुआ और बारीक कड़े रोओं से छोटे झालर जैसा होता है। सूखी ऊपरी सतह सफेद-सी और हल्के पीले या क्रीमी गेरुए रंग से लेकर नारंगी-गेरुए और पीले-भूरे रंग तक की होती है, जो गहरे गेरुए से लाल-भूरे रंग के अरीय रूप से व्यवस्थित रेशेदार शल्कों में टूट जाती है; ये शल्क थोड़े खड़े रह सकते हैं या हल्के संकेंद्रित वलय बना सकते हैं।",
+      "hymenium": "नलिकाएं सफेद-सी से क्रीम रंग की, 1–4 mm गहरी होती हैं और डंठल पर नीचे की ओर दूर तक फैली रहती हैं, कभी-कभी लगभग आधार तक पहुंच जाती हैं। छिद्र सफेद से क्रीम रंग के होते हैं, आयु के साथ पीले पड़ते हैं, अपेक्षाकृत बड़े और अनियमित कोणीय से अरीय रूप से लंबे होते हैं, जिनका माप 0.5–2 × 0.5–1 mm (1–3 प्रति mm) होता है। बेसिडियम मुगदराकार, 4-बीजाणु वाले और आधार पर क्लैम्प संयोजन युक्त होते हैं; वास्तविक सिस्टिडिया अनुपस्थित होते हैं, यद्यपि पतले बंध्य सिस्टिडिओल उपस्थित हो सकते हैं।",
+      "stipe": "डंठल सुविकसित, केंद्रीय से उत्केंद्र (कम ही पार्श्व), बेलनाकार, सीधा या मुड़ा हुआ, 1–8 cm ऊंचा (कभी-कभी 10 cm तक) और 0.5–1.5 cm मोटा (बड़े स्क्लेरोशिया से निकलने पर अधिक स्थूल, 4 cm तक) होता है। यह ठोस, सफेद-सी से क्रीम या हल्के गेरुए रंग का, चिकना या आधार की ओर बारीक सफेद-से-गेरुए मखमली रोओं से ढका होता है, और आधार पर किसी काले आवरण से रहित होता है; डंठल की अधिकांश लंबाई पर अक्सर नीचे की ओर फैले छिद्र लगे रहते हैं। जहां पोषी लकड़ी मिट्टी के संपर्क में आती है, वहां डंठल सीधे एक गहरे रंग के भूमिगत स्क्लेरोशियम से निकल सकता है।",
+      "flesh": "गूदा सफेद-सा, युवा अवस्था में कोमल और कुछ लचीला या चमड़े जैसा होता है, तथा आयु के साथ कठोर और कॉर्क जैसा हो जाता है। गंध हल्की या कुछ मशरूम जैसी होती है, और स्वाद सौम्य तथा विशिष्टता-रहित होता है। कवकतंतु तंत्र द्विमितीय होता है, जो पतली भित्ति वाले क्लैम्प-युक्त जनन कवकतंतुओं और मोटी भित्ति वाले शाखित कंकाली-बंधक कवकतंतुओं से बना होता है।",
+      "sporePrint": "बीजाणु छाप सफेद। बेसिडियम बीजाणु बेलनाकार से लंबे-दीर्घवृत्ताभ, चिकने, पतली भित्ति वाले, पारदर्शी, अन-एमिलॉइड होते हैं और इनका माप 9.5–16 × 3.5–6.5 µm होता है।",
+      "habitat": "मृत, सड़ती हुई पर्णपाती कठोर लकड़ी — गिरी शाखाओं, लट्ठों, खड़े मृत तनों और दबी जड़ों — पर मृतोपजीवी, विशेष रूप से बीच, ओक और लिंडन पर, तथा ऐश, हॉर्नबीम और एल्म पर भी। यह ताजी से नम, क्षार- और पोषक-तत्व-समृद्ध मिट्टी वाले खुले, गर्म पर्णपाती और बाढ़ के मैदानों के वनों को पसंद करता है। फलनकाय मई से अक्टूबर तक अकेले, छोटे समूहों या छोटे गुच्छों में निकलते हैं, या तो सीधे सड़ती लकड़ी पर या दबे हुए स्क्लेरोशियम के माध्यम से मिट्टी से उभरते हुए।",
+      "uses": "अत्यंत युवा और कोमल अवस्था में अच्छी तरह पकाने पर खाद्य है, हालांकि आयु के साथ गूदा शीघ्र ही कठोर और रेशेदार हो जाता है और इसका पाक आकर्षण सीमित होता है।",
+      "confusion": "Cerioporus squamosus आकार में बहुत बड़ा होता है (टोपी 40 cm तक), इस पर चौड़े गहरे शल्क होते हैं, इसमें आटे या खीरे जैसी तीव्र गंध होती है, यह काले आधार वाले उत्केंद्र या पार्श्व डंठल से जुड़ा होता है, और कभी स्क्लेरोशियम नहीं बनाता। Lentinus brumalis के छिद्र छोटे और अधिक नियमित होते हैं, यह मुख्यतः देर शरद से वसंत तक फलता है, और इसमें स्क्लेरोशियम नहीं होता। Lentinus arcularius के षट्कोणीय छिद्र थोड़े बड़े होते हैं जो डंठल पर केवल थोड़ी ही दूर तक नीचे फैलते हैं। Neofavolus alveolaris सामान्यतः अधिक चमकीले नारंगी-गेरुए रंग का होता है, इसके हीरे जैसे आकार के छिद्र बहुत बड़े होते हैं, और इसका पार्श्व डंठल बहुत छोटा होता है या बिल्कुल नहीं होता। Polyporus umbellatus भी भूमिगत स्क्लेरोशियम से फलता है, लेकिन एकल टोपी के बजाय कई छोटी गोल टोपियों का घना, शाखित गुच्छा बनाता है।",
+      "notes": "गर्म, शुष्क ग्रीष्म ऋतु वाले क्षेत्रों में यह प्रायः एक घना, बहुवर्षीय भूमिगत स्क्लेरोशियम विकसित करता है — मिट्टी, पत्थरों और जड़ों के टुकड़ों को समेटे हुए कवकजाल का एक ठोस पिंड, जो कभी-कभी 15 kg तक पहुंच सकता है — जो पोषक तत्व और नमी के भंडार के रूप में कार्य करता है और पोषी लकड़ी के सड़ जाने के बाद भी फलन संभव बनाता है। ब्रिटेन और आयरलैंड जैसी ठंडी, अधिक आर्द्र महासागरीय जलवायु में फलनकाय अधिकतर बिना किसी दृश्यमान स्क्लेरोशियम के सीधे गिरी हुई लकड़ी पर उगते हैं। ऐतिहासिक रूप से दक्षिणी इटली में इन स्क्लेरोशिया को एकत्र करके नम मिट्टी में रखा जाता था और कई वर्षों तक ताजे फलनकायों की बार-बार फसल लेने के लिए सींचा जाता था।",
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Jednogodišnja, saprotrofna gljiva s cjevčicama i stručkom koja plodonosi pojedinačno ili u malim skupinama na trulom bjelogoričnom drvu ili izravno iz podzemnog sklerocija, uzrokujući bijelu trulež. Široko je rasprostranjena na sjevernoj polutki u umjerenim i sredozemnim područjima, a javlja se diljem kontinentalne Europe, u Britaniji, Irskoj, umjerenoj Aziji i Sjevernoj Americi.",
+      "cap": "Klobuk je promjera 2–15 cm (najčešće 3–10 cm), kružan do okrugao radije nego konzolast, u mladosti ispupčen s uvijenim rubom, a uskoro se izravnava u središnje udubljen ili izrazito ljevkast oblik. Rub je tanak, oštar, često povijen prema dolje i kratko obrubljen finim čekinjicama. Suha gornja površina varira od bjelkaste i blijedožućkaste ili kremasto oker do narančasto-oker i žućkastosmeđe boje te se razlaže u tamnije oker do crvenosmeđe, radijalno raspoređene vlaknaste ljuske koje mogu blago stršati uspravno ili tvoriti nejasne koncentrične pojaseve.",
+      "hymenium": "Cjevčice su bjelkaste do krem, duboke 1–4 mm i dugo silazne niz stručak, ponekad sežući gotovo do same baze. Pore su bijele do krem, sa starenjem žute, relativno velike i nepravilno kutaste do radijalno izdužene, veličine 0,5–2 × 0,5–1 mm (1–3 po mm). Bazidiji su batinasti, četverosporni, s bazalnim kopčama; prave cistide nedostaju, iako mogu biti prisutne vitke sterilne cistidiole.",
+      "stipe": "Stručak je dobro razvijen, središnji do ekscentričan (rjeđe bočan), valjkast, ravan ili savijen, visok 1–8 cm (povremeno do 10 cm) i debeo 0,5–1,5 cm (zdepastiji, do 4 cm, kada izrasta iz velikog sklerocija). Pun je, bjelkast do krem ili blijedooker, gladak ili prema bazi prekriven finim bjelkastim do oker pustenastim maljama, bez crne kore na bazi; silazne pore često prekrivaju velik dio njegove duljine. Tamo gdje drvo domaćina dotiče tlo, stručak može izrasti izravno iz tamnog podzemnog sklerocija.",
+      "flesh": "Meso je bjelkasto, u mladosti savitljivo i donekle elastično ili kožasto, a sa starenjem postaje žilavo i plutasto. Miris je slab ili blago gljivast, a okus blag i neizražen. Hifni sustav je dimitički, sastavljen od tankostijenih generativnih hifa s kopčama i debelostijenih, razgranatih skeletno-vezivnih hifa.",
+      "sporePrint": "Bijel. Bazidiospore su valjkaste do duguljasto elipsoidne, glatke, tankostijene, hijaline i neamiloidne, dimenzija 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrofna na mrtvom, trulom bjelogoričnom drvu — palim granama, trupcima, stojećim mrtvim deblima i zakopanim korijenjem — najčešće na bukvi, hrastu i lipi, a također i na jasenu, grabu i brijestu. Voli svijetle, tople listopadne i poplavne šume na svježim do vlažnim, bazičnim i hranjivima bogatim tlima. Plodišta se pojavljuju pojedinačno, u malim skupinama ili manjim čupovima od svibnja do listopada, bilo izravno na trulom drvu ili izbijajući iz tla iz podzemnog sklerocija.",
+      "uses": "Jestiva kada je vrlo mlada i mekana uz temeljitu termičku obradu, iako meso sa starenjem brzo postaje žilavo i vlaknato te ima ograničenu kulinarsku vrijednost.",
+      "confusion": "Cerioporus squamosus naraste znatno veći (klobuci do 40 cm), nosi šire tamne ljuske, ima snažan miris po brašnu ili krastavcima, prirasta ekscentričnim ili bočnim stručkom s crnom bazom i nikada ne tvori sklerocij. Lentinus brumalis ima manje, pravilnije pore, plodonosi uglavnom od kasne jeseni do proljeća i nema sklerocij. Lentinus arcularius ima nešto veće šesterokutne pore koje su samo kratko silazne niz stručak. Neofavolus alveolaris obično je svjetlije narančasto-oker boje, ima mnogo veće romboidne pore te vrlo kratak bočni stručak ili ga uopće nema. Jelenovo uho (Polyporus umbellatus) također plodonosi iz podzemnog sklerocija, ali tvori gust, razgranat busen mnogih sitnih okruglih klobuka umjesto jednog klobuka.",
+      "notes": "U područjima s toplim i suhim ljetima često razvija gust, višegodišnji podzemni sklerocij — zbijenu masu micelija koja obuhvaća tlo, kamenčiće i djeliće korijenja te povremeno može doseći do 15 kg — služeći kao pričuva hranjivih tvari i vlage koja omogućuje plodonošenje i nakon što se drvo domaćina razgradi. U hladnijim i vlažnijim oceanskim klimama, poput Britanije i Irske, plodišta češće rastu izravno iz palog drva bez vidljivog sklerocija. U južnoj Italiji ovi su se sklerociji u prošlosti skupljali, čuvali u vlažnoj zemlji i zalijevali kako bi tijekom više godina davala ponovljene valove svježih plodišta.",
+      "sourceUrls": []
+    },
+    "hu": {
+      "label": "olaszgomba",
+      "wikipedia": "https://hu.wikipedia.org/wiki/Olaszgomba",
+      "description": "Egyéves, szaprotróf, tönkös likacsosgomba, amely egyesével vagy kisebb csoportokban terem korhadó lombos faanyagon vagy közvetlenül a talajban rejtőző föld alatti szkleróciumból, fehérkorhadást okozva. Széles körben elterjedt az északi félteke mérsékelt övi és mediterrán területein; előfordul a kontinentális Európában, Nagy-Britanniában, Írországban, Ázsia mérsékelt övi részein és Észak-Amerikában is.",
+      "cap": "A kalap 2–15 cm átmérőjű (leggyakrabban 3–10 cm), inkább kör alakú vagy kerekded, mint konzolos; fiatalon domború, begöngyölt szélű, majd hamar ellaposodik, közepe bemélyedővé vagy kifejezetten tölcsér alakúvá válik. A perem vékony, éles, gyakran lehajló, és röviden finom serteszőrökkel pillás. Száraz felső felszíne a fehérestől és halványsárgástól vagy krémokkertől a narancsokkerig és sárgásbarnáig terjed, és sötétebb okkeres vagy vörösesbarna, sugarasan rendezett szálas pikkelyekre szakadozik, amelyek kissé felállhatnak vagy halvány körkörös zónákat alkothatnak.",
+      "hymenium": "A csövek fehéresek vagy krémszínűek, 1–4 mm mélyek, és hosszan lefutnak a tönkre, néha majdnem annak tövéig. A pórusok fehérek vagy krémszínűek, idővel sárgulnak, viszonylag tágak, szabálytalanul szögletesek vagy sugarasan megnyúltak, méretük 0,5–2 × 0,5–1 mm (1–3 pórus milliméterenként). A bazídiumok bunkó alakúak, négyspórásak, alapi csattal; valódi cisztídiumok hiányoznak, bár karcsú, steril cisztidiolák jelen lehetnek.",
+      "stipe": "Jól fejlett, központi vagy excentrikus (ritkábban oldalsó), hengeres, egyenes vagy görbült, 1–8 cm magas (esetenként akár 10 cm) és 0,5–1,5 cm vastag (nagy szkleróciumokból eredve vaskosabb, akár 4 cm is lehet). Tömör, fehérestől krémszínűig vagy halványokkerig terjedő, sima vagy a töve felé finom fehéres–okkeres nemezes pihével borított, és a tövén nincs fekete kéreg; a lefutó pórusok gyakran a hosszának nagy részét beborítják. Ahol a gazdafa érintkezik a talajjal, a tönk közvetlenül egy sötét, föld alatti szkleróciumból is előtörhet.",
+      "flesh": "Fehéres, fiatalon hajlékony és kissé rugalmas vagy bőrszerű, idővel szívóssá és parafás jellegűvé válik. Szaga gyenge vagy enyhén gombaszerű, íze enyhe és jellegtelen. A hifarendszer dimitikus, vékony falú, csatos generatív hifákból és vastag falú, elágazó váz-kötőhifákból áll.",
+      "sporePrint": "Fehér. A bazídiospórák hengeresek vagy megnyúlt ellipszoid alakúak, simák, vékony falúak, hialinok, inamiloidok, méretük 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Szaprotróf elhalt, korhadó lombos fák faanyagán — lehullott ágakon, törzseken, álló holt fákon és eltemetett gyökereken — leggyakrabban bükön, tölgyön és hárson, valamint kőrisen, gyertyánon és szilen. Kedveli a nyílt, meleg lombos és ártéri erdőket friss vagy nedves, bázisokban és tápanyagokban gazdag talajokon. A termőtestek májustól októberig jelennek meg egyesével, kisebb csoportokban vagy kis csomókban, közvetlenül a korhadó fán vagy a talajból egy föld alatti szkleróciumon keresztül.",
+      "uses": "Nagyon fiatalon és zsengén, alaposan megfőzve ehető, bár húsa idővel gyorsan szívóssá és rostossá válik, és kulináris értéke korlátozott.",
+      "confusion": "A Cerioporus squamosus sokkal nagyobbra nő (kalapja akár 40 cm), szélesebb sötét pikkelyeket visel, erős lisztes vagy uborkaszerű szaga van, fekete tövű excentrikus vagy oldalsó tönkkel kapcsolódik az aljzathoz, és soha nem képez szkleróciumot. A Lentinus brumalis pórusai kisebbek és szabályosabbak, főként késő ősztől tavaszig terem, és nincs szkleróciuma. A Lentinus arcularius valamivel nagyobb, hatszögletű pórusokkal rendelkezik, amelyek csak röviden futnak le a tönkre. A Neofavolus alveolaris jellemzően élénkebb narancsokker színű, sokkal nagyobb, rombusz alakú pórusai vannak, tönkje pedig nagyon rövid és oldalsó, vagy teljesen hiányzik. A Polyporus umbellatus szintén föld alatti szkleróciumból terem, de egyetlen kalap helyett sok apró, kerekded kalapból álló sűrű, elágazó csoportot alkot.",
+      "notes": "A meleg, száraz nyarú területeken gyakran sűrű, évelő föld alatti szkleróciumot fejleszt — talajt, köveket és gyökérmaradványokat magába foglaló tömör micéliumtömeget, amely esetenként elérheti a 15 kg-ot is —, amely tápanyag- és nedvességraktárként szolgál, lehetővé téve a termőtestképzést még a gazdafa elkorhadása után is. A hűvösebb, csapadékosabb óceáni éghajlaton, például Nagy-Britanniában és Írországban a termőtestek gyakrabban nőnek közvetlenül a lehullott fán, látható szklerócium nélkül. Dél-Olaszországban történelmileg ezeket a szkleróciumokat begyűjtötték, nedves talajban tartották és öntözték, hogy több éven át ismétlődő, friss termőtest-hullámokat hozzanak létre.",
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Olaszgomba"
+      ]
+    },
+    "id": {
+      "description": "Jamur pori tahunan bersifat saprotrof dan bertangkai yang berbuah tunggal atau dalam kelompok kecil pada kayu keras yang membusuk atau langsung dari sklerotium bawah tanah yang terkubur, serta menyebabkan pelapukan putih. Tersebar luas di Belahan Bumi Utara pada kawasan beriklim sedang dan Mediterania, jamur ini terdapat di seluruh daratan Eropa, Britania, Irlandia, Asia beriklim sedang, dan Amerika Utara.",
+      "cap": "Tudung berdiameter 2–15 cm (paling sering 3–10 cm), berbentuk bulat hingga membulat alih-alih seperti rak, cembung dengan tepi menggulung ke dalam saat muda, lalu segera mendatar hingga cekung di tengah atau berbentuk corong yang jelas. Tepinya tipis, tajam, sering melengkung ke bawah, dan berjumbai pendek oleh bulu-bulu halus. Permukaan atas yang kering berkisar dari keputihan dan kekuningan pucat atau oker krem hingga oker jingga dan cokelat kekuningan, kemudian pecah menjadi sisik-sisik berserat berwarna oker lebih gelap hingga cokelat kemerahan yang tersusun radial dan dapat sedikit berdiri tegak atau membentuk zona konsentris samar.",
+      "hymenium": "Tabung keputihan hingga krem, sedalam 1–4 mm, dan menurun jauh ke sepanjang tangkai, terkadang hampir mencapai pangkal. Pori putih hingga krem, menguning seiring usia, relatif besar dan bersudut tidak beraturan hingga memanjang secara radial, berukuran 0,5–2 × 0,5–1 mm (1–3 per mm). Basidium berbentuk gada, berspora 4, dengan sambungan apit di pangkal; sistidia sejati tidak ada, meskipun sistidiola steril yang ramping dapat ditemukan.",
+      "stipe": "Berkembang baik, terletak di tengah hingga eksentrik (lebih jarang di tepi), silindris, lurus atau melengkung, tinggi 1–8 cm (terkadang hingga 10 cm) dan tebal 0,5–1,5 cm (lebih kekar, hingga 4 cm, bila tumbuh dari sklerotium besar). Tangkai padat, keputihan hingga krem atau oker pucat, halus atau tertutup bulu halus seperti kain felt berwarna keputihan hingga oker ke arah pangkal, dan tidak memiliki kerak hitam di pangkal; pori yang menurun sering menutupi sebagian besar panjangnya. Di tempat kayu inang bersentuhan dengan tanah, tangkai dapat muncul langsung dari sklerotium bawah tanah yang gelap.",
+      "flesh": "Daging keputihan, lentur dan agak elastis atau seperti kulit saat muda, menjadi liat dan seperti gabus seiring usia. Baunya samar atau sedikit seperti jamur, dan rasanya ringan serta tidak khas. Sistem hifanya dimitik, tersusun atas hifa generatif berdinding tipis yang memiliki sambungan apit serta hifa rangka-pengikat berdinding tebal yang bercabang.",
+      "sporePrint": "Putih. Basidiospora berbentuk silindris hingga lonjong-elipsoid, halus, berdinding tipis, hialin, inamiloid, dan berukuran 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrof pada kayu keras pohon gugur yang mati dan membusuk—cabang tumbang, batang kayu, batang mati yang masih berdiri, dan akar yang terkubur—paling sering pada beech, ek, dan linden, serta juga ash, hornbeam, dan elm. Jamur ini menyukai hutan pohon gugur terbuka yang hangat dan hutan dataran banjir pada tanah yang segar hingga lembap, kaya basa dan hara. Tubuh buah muncul tunggal, dalam kelompok kecil, atau dalam rumpun kecil dari Mei hingga Oktober, baik langsung pada kayu lapuk maupun muncul dari tanah melalui sklerotium yang terkubur.",
+      "uses": "Dapat dimakan saat masih sangat muda dan lunak jika dimasak hingga matang sempurna, meskipun dagingnya cepat menjadi liat dan berserat seiring usia dan memiliki nilai kuliner yang terbatas.",
+      "confusion": "Cerioporus squamosus tumbuh jauh lebih besar (tudung hingga 40 cm), memiliki sisik gelap yang lebih lebar, berbau kuat seperti tepung atau mentimun, melekat melalui tangkai eksentrik atau samping berpangkal hitam, dan tidak pernah membentuk sklerotium. Lentinus brumalis memiliki pori yang lebih kecil dan lebih teratur, berbuah terutama dari akhir musim gugur hingga musim semi, dan tidak memiliki sklerotium. Lentinus arcularius memiliki pori heksagonal yang sedikit lebih besar dan hanya sedikit menurun pada tangkai. Neofavolus alveolaris biasanya berwarna oker jingga lebih cerah, memiliki pori berbentuk belah ketupat yang jauh lebih besar, dan memiliki tangkai samping yang sangat pendek atau tidak bertangkai sama sekali. Polyporus umbellatus juga berbuah dari sklerotium bawah tanah, tetapi menghasilkan rumpun padat bercabang yang terdiri atas banyak tudung bulat kecil alih-alih satu tudung tunggal.",
+      "notes": "Di wilayah dengan musim panas yang hangat dan kering, jamur ini sering membentuk sklerotium bawah tanah yang padat dan menahun—massa miselium padat yang mengikat tanah, batu, dan potongan akar yang sesekali dapat mencapai hingga 15 kg—yang berfungsi sebagai cadangan hara dan kelembapan sehingga memungkinkan pembuahan bahkan setelah kayu inangnya lapuk. Di iklim samudra yang lebih sejuk dan basah seperti Britania dan Irlandia, tubuh buah lebih sering tumbuh langsung dari kayu tumbang tanpa sklerotium yang tampak. Secara historis di Italia selatan, sklerotium ini dikumpulkan, disimpan dalam tanah lembap, dan disiram untuk menghasilkan panen berulang tubuh buah segar selama beberapa tahun.",
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Poliporo annuale, saprotrofo e stipitato che fruttifica isolato o in piccoli gruppi su legno marcescente di latifoglie oppure direttamente da uno sclerozio sotterraneo interrato, provocando una carie bianca. Ampiamente distribuito nell’emisfero settentrionale nelle regioni temperate e mediterranee, è presente in tutta l’Europa continentale, in Gran Bretagna, in Irlanda, nell’Asia temperata e in Nord America.",
+      "cap": "Cappello di 2–15 cm di diametro (più comunemente 3–10 cm), da circolare ad arrotondato anziché a mensola, convesso con margine involuto nel giovane, poi presto spianato fino a depresso al centro o nettamente imbutiforme. Il margine è sottile, acuto, spesso rivolto verso il basso e brevemente cigliato da fini setole. La superficie superiore, asciutta, varia dal biancastro e giallastro pallido o ocra crema all’ocra aranciato e bruno fulvo, dissociandosi in squame fibrose più scure, ocracee o bruno-rossastre, disposte radialmente, che possono sollevarsi leggermente o formare tenui zone concentriche.",
+      "hymenium": "Tubuli da biancastri a crema, profondi 1–4 mm e lungamente decorrenti lungo il gambo, talvolta fino quasi alla base. Pori da bianchi a crema, ingiallenti con l’età, relativamente grandi e da irregolarmente angolosi a radialmente allungati, di 0,5–2 × 0,5–1 mm (1–3 per mm). Basidi clavati, tetrasporici, con giunti a fibbia basali; i veri cistidi sono assenti, sebbene possano essere presenti esili cistidioli sterili.",
+      "stipe": "Gambo ben sviluppato, da centrale a eccentrico (più raramente laterale), cilindrico, diritto o ricurvo, alto 1–8 cm (occasionalmente fino a 10 cm) e spesso 0,5–1,5 cm (più robusto, fino a 4 cm, quando si origina da grandi sclerozi). È pieno, da biancastro a crema o ocraceo pallido, liscio o rivestito verso la base da una fine peluria feltrata da biancastra a ocracea, e privo di qualsiasi crosta nera alla base; i pori decorrenti ne rivestono frequentemente gran parte della lunghezza. Dove il legno ospite è a contatto con il suolo, il gambo può emergere direttamente da uno sclerozio sotterraneo scuro.",
+      "flesh": "Carne biancastra, flessibile e alquanto elastica o coriacea da giovane, che diventa tenace e suberosa con l’età. L’odore è debole o leggermente fungino e il sapore è mite e indistinto. Il sistema ifale è dimitico, composto da ife generatrici a parete sottile con giunti a fibbia e da ife scheletro-leganti ramificate a parete spessa.",
+      "sporePrint": "Impronta sporale bianca. Basidiospore da cilindriche a oblungo-ellissoidali, lisce, a parete sottile, ialine, inamiloidi, di 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrofo su legno morto e in decomposizione di latifoglie — rami caduti, tronchi a terra, fusti morti in piedi e radici interrate — più frequentemente faggio, quercia e tiglio, nonché frassino, carpino e olmo. Predilige boschi di latifoglie aperti e caldi e boschi planiziali e ripariali su suoli da freschi a umidi, basici e ricchi di nutrienti. I corpi fruttiferi compaiono isolati, in piccoli gruppi o in piccoli cespi da maggio a ottobre, direttamente sul legno marcescente oppure emergendo dal terreno tramite uno sclerozio interrato.",
+      "uses": "Commestibile quando è molto giovane e tenero, purché ben cotto, sebbene la carne diventi rapidamente tenace e fibrosa con l’età e abbia scarso interesse culinario.",
+      "confusion": "Cerioporus squamosus raggiunge dimensioni molto maggiori (cappello fino a 40 cm), porta squame scure più larghe, emana un forte odore farinaceo o di cetriolo, si inserisce con un gambo eccentrico o laterale a base nera e non forma mai uno sclerozio. Lentinus brumalis ha pori più piccoli e regolari, fruttifica soprattutto dal tardo autunno alla primavera ed è privo di sclerozio. Lentinus arcularius presenta pori esagonali leggermente più grandi e solo brevemente decorrenti sul gambo. Neofavolus alveolaris è tipicamente di un ocra aranciato più vivace, ha pori romboidali molto più grandi e un gambo laterale brevissimo o assente. Polyporus umbellatus fruttifica anch’esso da uno sclerozio sotterraneo, ma produce un cespo denso e ramificato di molti piccoli cappelli circolari anziché un cappello singolo.",
+      "notes": "Nelle regioni con estati calde e secche sviluppa frequentemente uno sclerozio sotterraneo denso e perenne — una massa compatta di micelio che ingloba terra, sassi e frammenti di radici e può occasionalmente raggiungere fino a 15 kg — che funge da riserva di nutrienti e umidità consentendo la fruttificazione anche dopo che il legno ospite si è decomposto. Nei climi oceanici più freschi e piovosi, come in Gran Bretagna e Irlanda, i corpi fruttiferi crescono più spesso direttamente dal legno caduto senza uno sclerozio visibile. Storicamente nell’Italia meridionale questi sclerozi venivano raccolti, conservati in terreno umido e annaffiati per ottenere ripetute fruttificazioni fresche nell’arco di più anni.",
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "腐朽した広葉樹材上、または地中に埋まった菌核から直接、単生または小群生する一年生・腐生性で有柄の多孔菌で、白色腐朽を引き起こします。北半球の温帯および地中海性気候の地域に広く分布し、ヨーロッパ大陸全域、イギリス、アイルランド、アジアの温帯地域、および北アメリカに生育します。",
+      "cap": "傘は直径2–15 cm（最も一般的には3–10 cm）で、棚形ではなく円形から丸みを帯びた形です。幼時は縁が内側に巻いたまんじゅう形で、まもなく平らになり、中央がくぼむか明瞭な漏斗形になります。縁は薄く鋭く、しばしば下向きに垂れ、細かい剛毛で短く縁取られます。乾いた上面は帯白色や淡黄白色、クリーム色を帯びた黄土色から橙黄土色、黄褐色を呈し、より濃い黄土色から赤褐色の放射状に並んだ繊維状の鱗片に裂け、鱗片はわずかに立ち上がったり淡い環紋を形成したりします。",
+      "hymenium": "管孔は帯白色からクリーム色で深さ1–4 mm、柄に長く垂生し、ときに基部近くまで達します。孔口は白色からクリーム色で老成すると黄変し、比較的大形で不規則な角形から放射状に細長い形を呈し、大きさは0.5–2 × 0.5–1 mm（1 mmあたり1–3個）です。担子器はこん棒形で4胞子性、基部にクランプ結合があります。真のシスチジアは欠きますが、細長い不稔のシスチジオールが存在することがあります。",
+      "stipe": "よく発達し、中心生から偏心生（よりまれに側生）、円筒形で直立または湾曲し、高さ1–8 cm（ときに10 cmまで）、太さ0.5–1.5 cm（大型の菌核から生じる場合はより太く4 cmまで）です。中実で、帯白色からクリーム色または淡黄土色を帯び、平滑または基部に向かって帯白色から黄土色の細かいフェルト状の綿毛に覆われ、基部に黒色被殻はありません。垂生する管孔が柄の長さの多くを覆うことがよくあります。宿主材が土壌と接する場所では、柄は暗色の地下菌核から直接発生することがあります。",
+      "flesh": "肉は帯白色で、幼時はしなやかでやや弾力があるか革質ですが、老成すると強靱でコルク質になります。においは弱いかわずかにきのこ臭があり、味は穏やかで特徴がありません。菌糸系は二菌糸型で、薄壁でクランプを持つ生殖菌糸と、厚壁で分岐する骨格結合菌糸から構成されます。",
+      "sporePrint": "胞子紋は白色です。担子胞子は円筒形から長楕円形で、平滑、薄壁、無色、非アミロイドで、大きさは9.5–16 × 3.5–6.5 µmです。",
+      "habitat": "枯死・腐朽した落葉広葉樹材（落枝、倒木、枯死立木、埋没根）上に生える腐生菌で、特にブナ、ナラ類、シナノキ類に多く、トネリコ、シデ類、ニレにも発生します。新鮮から湿潤で塩基や養分に富む土壌上の、明るく暖かい落葉広葉樹林や氾濫原林を好みます。子実体は5–10月に単生、小群生、または小束生し、腐朽材上に直接生えるか、地中に埋まった菌核を経て土壌から出現します。",
+      "uses": "ごく若く柔らかい時期に十分加熱すれば食用になりますが、肉は加齢とともに急速に硬く繊維質になるため、料理としての価値は限定的です。",
+      "confusion": "Cerioporus squamosusははるかに大型になり（傘は最大40 cm）、より幅広い暗色の鱗片を持ち、強い穀粉臭やキュウリのようなにおいがあり、基部が黒い偏心生または側生の柄で付着し、菌核をまったく形成しません。Lentinus brumalisはより小さく規則的な孔口を持ち、主に晩秋から春にかけて発生し、菌核を欠きます。Lentinus arculariusはやや大きな六角形の孔口を持ち、柄への垂生は短めです。Neofavolus alveolarisは通常より鮮やかな橙黄土色で、はるかに大きな菱形の孔口を持ち、柄はごく短い側生か無柄です。Polyporus umbellatusも地下菌核から子実体を生じますが、単一の傘ではなく多数の小さな円形の傘が密に分岐した株を作ります。",
+      "notes": "夏が暖かく乾燥する地域では、密で多年生の地下菌核—土壌や石、根の破片を取り込んだ菌糸の緻密な塊で、ときに最大15 kgに達することがあります—をよく発達させ、宿主の木材が腐朽した後も子実体形成を可能にする養分および水分の貯蔵器官として機能します。イギリスやアイルランドなどより冷涼で湿潤な海洋性気候では、子実体は目に見える菌核を作らず倒木から直接発生することが多くなります。かつて南イタリアでは、これらの菌核を採取して湿った土中に保ち、水やりをすることで数年にわたり新鮮な子実体を繰り返し発生させていました。",
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "부후하는 활엽수 목재에서 직접 자라거나 땅속에 묻힌 균핵에서 직접 자라며, 백색부후를 일으키는 일년생 부생성 유병 관공버섯입니다. 북반구의 온대 및 지중해성 지역에 널리 분포하며, 유럽 대륙 전역과 영국, 아일랜드, 온대 아시아, 북아메리카에 걸쳐 발생합니다.",
+      "cap": "갓은 지름 2–15 cm(가장 흔하게는 3–10 cm)이며, 선반 모양이 아니라 원형에서 둥근 모양입니다. 어릴 때는 가장자리가 안쪽으로 말린 볼록한 모양이지만 곧 편평해져 중앙이 오목하거나 뚜렷한 깔때기 모양이 됩니다. 가장자리는 얇고 날카로우며 흔히 아래로 굽고 가는 센털이 짧게 둘려 있습니다. 건조한 윗면은 희끄무레한 색과 옅은 황색 또는 크림빛 황토색에서 주황빛 황토색과 황갈색에 이르며, 더 어두운 황토색에서 적갈색을 띠고 방사상으로 배열된 섬유질 인편으로 갈라져 약간 서 있거나 희미한 동심원 무늬를 이룰 수 있습니다.",
+      "hymenium": "관은 희끄무레한 색에서 크림색이며 깊이 1–4 mm이고, 대를 따라 길게 내린모양으로 이어져 때로는 밑동 가까이까지 뻗습니다. 관공은 흰색에서 크림색이며 나이가 들수록 노래지고, 비교적 크며 불규칙한 각진 모양에서 방사상으로 길쭉한 모양이고, 크기는 0.5–2 × 0.5–1 mm(mm당 1–3개)입니다. 담자기는 곤봉형이며 4포자성이고 기부에 꺾쇠연결이 있습니다. 진정한 낭상체는 없으나 가늘고 불임성인 낭상체유사세포가 있을 수 있습니다.",
+      "stipe": "잘 발달해 있으며 중심생에서 편심생(드물게 측생)이고, 원통형으로 곧거나 휘었으며 높이 1–8 cm(때로는 10 cm까지), 굵기 0.5–1.5 cm(큰 균핵에서 나올 때는 더 굵어 4 cm까지)입니다. 속이 차 있고 희끄무레한 색에서 크림색 또는 옅은 황토색이며, 매끄럽거나 밑동을 향해 희끄무레한 색에서 황토색의 고운 펠트 모양 솜털로 덮여 있고, 밑동에 검은 껍질은 없습니다. 내린모양 관공이 종종 대 길이의 상당 부분을 덮습니다. 기주 목재가 토양과 닿는 곳에서는 대가 어두운 땅속 균핵에서 직접 나올 수 있습니다.",
+      "flesh": "살은 희끄무레하고 어릴 때는 유연하며 약간 탄력이 있거나 가죽질이지만, 나이가 들면서 질기고 코르크질로 변합니다. 냄새는 약하거나 약간 버섯 냄새가 나며 맛은 순하고 특징이 없습니다. 균사계는 이균사형으로, 얇은 벽에 꺾쇠가 있는 생식균사와 두꺼운 벽에 가지를 치는 골격결합균사로 이루어집니다.",
+      "sporePrint": "포자문은 흰색입니다. 담자포자는 원통형에서 긴 타원체형이며, 매끄럽고 벽이 얇으며 투명하고 비아밀로이드성이며 크기는 9.5–16 × 3.5–6.5 µm입니다.",
+      "habitat": "죽어 썩어 가는 낙엽 활엽수 목재(쓰러진 가지, 통나무, 서 있는 고사목, 땅속에 묻힌 뿌리)에서 자라는 부생성 버섯으로, 너도밤나무, 참나무, 피나무에서 가장 흔하며 물푸레나무, 서어나무, 느릅나무에서도 발생합니다. 수분이 적당하거나 습하고 염기와 영양분이 풍부한 토양 위의 트여 있고 따뜻한 활엽수림과 범람원 숲을 선호합니다. 자실체는 5–10월에 홀로 또는 작은 무리나 작은 다발을 이루어 썩는 나무 위에서 직접 나오거나 땅속에 묻힌 균핵을 통해 흙에서 올라옵니다.",
+      "uses": "아주 어리고 연할 때 충분히 익히면 식용할 수 있으나, 나이가 들면서 살이 빠르게 질기고 섬유질로 변하여 요리 가치는 제한적입니다.",
+      "confusion": "Cerioporus squamosus는 훨씬 크게 자라며(갓 최대 40 cm), 더 넓은 어두운 인편을 지니고 강한 밀가루 또는 오이 같은 냄새가 나며, 밑동이 검은 편심생 또는 측생 대로 붙고 균핵을 전혀 형성하지 않습니다. Lentinus brumalis는 구멍이 더 작고 규칙적이며 주로 늦가을부터 봄까지 자실체를 형성하고 균핵이 없습니다. Lentinus arcularius는 육각형 구멍이 약간 더 크고 대에 내리는 길이가 짧습니다. Neofavolus alveolaris는 일반적으로 더 선명한 주황빛 황토색이며 훨씬 큰 마름모꼴 구멍을 가지고 매우 짧은 측생 대를 가지거나 대가 아예 없습니다. Polyporus umbellatus 역시 땅속 균핵에서 자실체를 형성하지만, 단일 갓 대신 많은 작은 원형 갓들이 빽빽하게 가지를 친 다발을 만듭니다.",
+      "notes": "여름이 따뜻하고 건조한 지역에서는 치밀한 다년생 땅속 균핵을 자주 형성하는데, 이는 흙과 돌, 뿌리 조각을 감싸 안은 단단한 균사 덩어리로 때로는 15 kg까지 자랄 수 있으며, 기주 목재가 썩어 없어진 뒤에도 자실체를 형성할 수 있게 하는 영양분과 수분 저장고 역할을 합니다. 영국이나 아일랜드처럼 더 서늘하고 습한 해양성 기후에서는 눈에 띄는 균핵 없이 쓰러진 나무에서 자실체가 직접 자라는 경우가 더 많습니다. 역사적으로 이탈리아 남부에서는 이러한 균핵을 채집해 습한 흙에 보관하고 물을 주어 수년에 걸쳐 신선한 자실체를 반복적으로 얻곤 했습니다.",
+      "label": "결절구멍장이버섯",
+      "sourceUrls": [
+        "https://species.wikimedia.org/wiki/Polyporus_tuberaster"
+      ]
+    },
+    "lt": {
+      "description": "Vienmetis saprotrofinis kotuotas kempininis grybas, augantis pavieniui arba nedidelėmis grupėmis ant trūnijančios lapuočių medienos arba tiesiai iš po žeme esančio skleročio ir sukeliantis baltąjį puvinį. Plačiai paplitęs Šiaurės pusrutulio vidutinio klimato ir Viduržemio jūros regionuose, aptinkamas visoje žemyninėje Europoje, Didžiojoje Britanijoje, Airijoje, vidutinio klimato Azijoje ir Šiaurės Amerikoje.",
+      "cap": "Kepurėlės yra 2–15 cm skersmens (dažniausiai 3–10 cm), labiau apskritos ar suapvalintos nei kanopos formos, jaunos iškilios su užsirietusiu kraštu, o netrukus išsilygina ir tampa įdubusios viduryje arba ryškiai piltuviškos. Kraštas plonas, aštrus, dažnai nulinkęs žemyn ir trumpai apaugęs plonais šereliais. Sausas viršutinis paviršius varijuoja nuo balsvo ir šviesiai gelsvo ar kreminės ochros iki oranžinės ochros ir gelsvai rudos spalvos, suskeldėdamas į tamsesnius ochrinius ar rausvai rudus, spinduliškai išsidėsčiusius plaušinius žvynelius, kurie gali būti šiek tiek pasišiaušę arba sudaryti neryškias koncentrines juostas.",
+      "hymenium": "Vamzdeliai balsvi arba kreminiai, 1–4 mm gylio ir toli nuaugę kotu žemyn, kartais beveik iki pat pagrindo. Poros baltos arba kreminės, senstant pagelsta, gana didelės ir netaisyklingai kampuotos iki spinduliškai pailgų, 0,5–2 × 0,5–1 mm dydžio (1–3 viename mm). Bazidijos buožiškos, ketursporės, su sąsagomis ties pagrindu; tikrųjų cistidžių nėra, nors gali pasitaikyti lieknų sterilių cistidiolių.",
+      "stipe": "Gerai išsivystęs, centrinis arba ekscentrinis (rečiau šoninis), cilindriškas, tiesus arba lenktas, 1–8 cm aukščio (kartais iki 10 cm) ir 0,5–1,5 cm storio (stambesnis, iki 4 cm, kai išauga iš didelių skleročių). Jis pilnaviduris, balsvas iki kreminio ar šviesiai ochrinio atspalvio, lygus arba link pagrindo padengtas smulkiu balsvu ar ochriniu veltinišku pūkeliu, be jokios juodos žievelės ties pagrindu; nuaugusios poros dažnai dengia didžiąją jo ilgio dalį. Ten, kur mediena liečiasi su dirvožemiu, kotas gali išaugti tiesiai iš tamsaus požeminio skleročio.",
+      "flesh": "Balsva, jauna elastinga ir kiek lanksti ar odiška, senstant tampa kieta ir kamštiška. Kvapas silpnas arba šiek tiek grybiškas, o skonis švelnus ir neišskirtinis. Hifų sistema dimitinė, sudaryta iš plonasienių generatyvinių hifų su sąsagomis ir storasienių šakotų skeletinių-jungiamųjų hifų.",
+      "sporePrint": "Baltas. Bazidiosporos cilindriškos iki pailgai elipsiškų, lygios, plonasienės, hialininės, neamiloidinės, 9,5–16 × 3,5–6,5 µm dydžio.",
+      "habitat": "Saprotrofas ant negyvos, trūnijančios lapuočių medienos — nukritusių šakų, rąstų, stovinčių nudžiūvusių kamienų ir žemėje esančių šaknų — dažniausiai ant bukų, ąžuolų ir liepų, taip pat uosių, skroblų ir guobų. Mėgsta atvirus, šiltus lapuočių ir užliejamųjų pievų miškus derlinguose, šarminguose ir pakankamai drėgnuose dirvožemiuose. Vaisiakūniai pasirodo pavieniui, nedidelėmis grupėmis arba mažais kuokštais nuo gegužės iki spalio, tiesiogiai ant trūnijančios medienos arba išaugdami iš dirvos per požeminį sklerotį.",
+      "uses": "Valgomas labai jaunas ir minkštas, kruopščiai termiškai apdorotas, tačiau trama senstant greitai sukietėja, tampa plaušinga ir turi ribotą kulinarinę vertę.",
+      "confusion": "Cerioporus squamosus užauga daug didesnis (kepurėlė iki 40 cm), turi platesnius tamsius žvynus, pasižymi stipriu miltų arba agurkų kvapu, tvirtinasi ekscentriniu ar šoniniu kotu su juodu pagrindu ir niekada nesudaro skleročio. Lentinus brumalis turi mažesnes, taisyklingesnes poras, vaisiakūnius dažniausiai formuoja nuo vėlyvo rudens iki pavasario ir neturi skleročio. Lentinus arcularius turi šiek tiek didesnes šešiakampes poras, kurios kotu nuauga tik trumpai. Neofavolus alveolaris paprastai yra ryškiau oranžiškai ochrinis, turi daug didesnes rombo formos poras ir labai trumpą šoninį kotą arba jo visai neturi. Polyporus umbellatus taip pat išauga iš požeminio skleročio, tačiau vietoj vienos kepurėlės sudaro tankų šakotą daugybės mažų apskritų kepurėlių kuokštą.",
+      "notes": "Regionuose su šiltomis, sausomis vasaromis dažnai suformuoja tankų daugiametį požeminį sklerotį — suspaustą micelio masę, apgaubiančią žemę, akmenis ir šaknų nuolaužas, kartais galinčią sverti iki 15 kg — kuris tarnauja kaip maisto medžiagų ir drėgmės atsarga, leidžianti derėti net ir suirus medienai. Vėsesnio ir drėgnesnio jūrinio klimato srityse, pavyzdžiui, Didžiojoje Britanijoje ir Airijoje, vaisiakūniai dažniau auga tiesiai iš nukritusios medienos be matomo skleročio. Istoriškai Pietų Italijoje šie skleročiai buvo renkami, laikomi drėgnoje dirvoje ir laistomi, kad kelerius metus iš eilės duotų pakartotinius šviežių vaisiakūnių derlius.",
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Viengadīga, saprotrofa piepju sēne ar kātiņu, kas veido augļķermeņus pa vienam vai nelielās grupās uz trūdošas lapu koku koksnes vai tieši no zemē ierakta pazemes sklerocija, izraisot balto trupi. Plaši izplatīta Ziemeļu puslodes mērenajos un Vidusjūras reģionos, sastopama visā kontinentālajā Eiropā, Lielbritānijā, Īrijā, mērenās joslas Āzijā un Ziemeļamerikā.",
+      "cap": "Cepurīte ir 2–15 cm plata (visbiežāk 3–10 cm), drīzāk apaļa līdz noapaļota nekā konsolveida, jaunībā izliekta ar ieritinātu malu, bet drīz saplacinās līdz centrā ieliektai vai izteikti piltuvveida formai. Mala ir plāna, asa, bieži noliekta uz leju un īsi skropstaina ar smalkiem sariņiem. Sausā virspuse variē no bālganas un bāli dzeltenīgas vai krēmokera līdz oranžokeram un dzeltenbrūnai, sadaloties tumšāk okerkrāsas līdz sarkanbrūnās, radiāli izkārtotās šķiedrainās zvīņās, kas var būt nedaudz atstāvošas vai veidot vājas koncentriskas joslas.",
+      "hymenium": "Stobriņi ir bālgani līdz krēmkrāsas, 1–4 mm dziļi un tālu nolaideni gar kātiņu, reizēm sniedzoties gandrīz līdz pamatnei. Poras ir baltas līdz krēmkrāsas, ar vecumu dzeltē, samērā lielas un neregulāri stūrainas līdz radiāli izstieptas, 0,5–2 × 0,5–1 mm lielas (1–3 uz mm). Bazīdijas ir vālesveida, ar 4 sporām un skavām pie pamatnes; īsto cistīdu nav, lai gan var būt sastopamas slaidas sterilas cistidiolas.",
+      "stipe": "Labi attīstīts, centrāls līdz ekscentrisks (retāk sānu), cilindrisks, taisns vai izliekts, 1–8 cm garš (reizēm līdz 10 cm) un 0,5–1,5 cm resns (resnāks, līdz 4 cm, izaugot no lieliem sklerocijiem). Tas ir blīvs, bālgans līdz krēmkrāsas vai bāli okerkrāsas, gluds vai pret pamatni klāts ar smalku bālganu līdz okerkrāsas tūbainu pūkojumu, un pie pamatnes tam nav melnas garozas; nolaidenās poras bieži klāj lielu tā garuma daļu. Vietās, kur saimniekkoksne saskaras ar augsni, kātiņš var izaugt tieši no tumša pazemes sklerocija.",
+      "flesh": "Bālgans, jaunībā lokans un nedaudz elastīgs vai ādains, ar vecumu kļūst sīksts un korķveida. Smarža ir vāja vai viegli sēņaina, bet garša maiga un neizteikta. Hifu sistēma ir dimītiska, veidota no plānsienu ģeneratīvām hifām ar skavām un biezsienu zarotām skeleta-saistošajām hifām.",
+      "sporePrint": "Balts. Bazīdijsporas ir cilindriskas līdz gareni elipsoīdas, gludas, plānsienu, hialīnas, neamiloīdas, 9,5–16 × 3,5–6,5 µm lielas.",
+      "habitat": "Saprotrofa uz atmirušas, trūdošas lapu koku koksnes — kritušiem zariem, stumbriem, stāvošiem nokaltušiem kokiem un zemē apslēptām saknēm — visbiežāk uz dižskābaržiem, ozoliem un liepām, kā arī uz ošiem, skābaržiem un gobām. Dod priekšroku gaišiem, siltiem lapu koku un palieņu mežiem uz svaigām līdz mitrām, bāzēm un barības vielām bagātām augsnēm. Augļķermeņi parādās pa vienam, nelielās grupās vai nelielos pušķos no maija līdz oktobrim vai nu tieši uz trūdošas koksnes, vai iznākot no augsnes caur pazemes sklerociju.",
+      "uses": "Ēdama ļoti jauna un maiga pēc rūpīgas termiskās apstrādes, lai gan mīkstums ar vecumu ātri kļūst sīksts un šķiedrains un tai ir ierobežota kulināra vērtība.",
+      "confusion": "Cerioporus squamosus izaug daudz lielāka (cepurīte līdz 40 cm), tai ir platākas tumšas zvīņas, spēcīga miltaina vai gurķiem līdzīga smarža, tā piestiprinās ar ekscentrisku vai sānu kātiņu ar melnu pamatni un nekad neveido sklerociju. Lentinus brumalis ir mazākas, regulārākas poras, tā augļķermeņus veido galvenokārt no vēla rudens līdz pavasarim un tai nav sklerocija. Lentinus arcularius ir nedaudz lielākas sešstūrainas poras, kas gar kātiņu ir tikai īsi nolaidenas. Neofavolus alveolaris parasti ir košāk oranžokerkrāsas, tai ir daudz lielākas rombveida poras un ļoti īss sānu kātiņš vai kātiņa nav vispār. Polyporus umbellatus arī veido augļķermeņus no pazemes sklerocija, taču vienas cepurītes vietā izveido blīvu, zarotu puduri ar daudzām mazām apaļām cepurītēm.",
+      "notes": "Reģionos ar siltām, sausām vasarām tā bieži attīsta blīvu, daudzgadīgu pazemes sklerociju — sablīvētu micēlija masu, kas ieslēdz augsni, akmeņus un sakņu fragmentus un reizēm var sasniegt līdz 15 kg —, kas kalpo par barības vielu un mitruma rezervi un ļauj veidot augļķermeņus pat pēc saimniekkoksnes satrūdēšanas. Vēsākos un mitrākos okeāniskos klimatos, piemēram, Lielbritānijā un Īrijā, augļķermeņi biežāk aug tieši uz kritušas koksnes bez redzama sklerocija. Vēsturiski Dienviditālijā šos sklerocijus vāca, turēja mitrā augsnē un laistīja, lai vairāku gadu garumā iegūtu atkārtotas svaigu augļķermeņu ražas.",
+      "sourceUrls": []
+    },
+    "nl": {
+      "label": "franjeporiezwam",
+      "wikipedia": "https://nl.wikipedia.org/wiki/Franjeporiezwam",
+      "description": "Een eenjarige, saprotrofe, gesteelde buisjeszwam die alleenstaand of in kleine groepjes vruchtlichamen vormt op rottend loofhout of rechtstreeks vanuit een ondergronds sclerotium, waarbij witrot wordt veroorzaakt. De soort is wijdverbreid op het noordelijk halfrond in gematigde en mediterrane gebieden en komt voor in heel continentaal Europa, Groot-Brittannië, Ierland, gematigd Azië en Noord-Amerika.",
+      "cap": "De hoeden zijn 2–15 cm breed (meestal 3–10 cm), eerder cirkelvormig tot afgerond dan consolevormig, jong gewelfd met een ingerolde rand en al snel afvlakkend tot in het midden verdiept of duidelijk trechtervormig. De rand is dun, scherp, vaak naar beneden gebogen en kort gewimperd met fijne borstelharen. De droge bovenzijde varieert van witachtig en bleek geelachtig of crème-oker tot oranje-oker en roodbruinig, en breekt open in donkerder okerkleurige tot roodbruine, radiaal gerangschikte vezelige schubben die iets opgericht kunnen staan of vage concentrische zones kunnen vormen.",
+      "hymenium": "De buisjes zijn witachtig tot crèmekleurig, 1–4 mm diep en lopen ver af op de steel, soms bijna tot aan de basis. De poriën zijn wit tot crèmekleurig, vergelend met de leeftijd, vrij groot en onregelmatig hoekig tot radiaal langgerekt, 0,5–2 × 0,5–1 mm groot (1–3 per mm). De basidiën zijn knotsvormig, 4-sporig en hebben basale gespen; echte cystiden ontbreken, al kunnen slanke steriele cystidiolen aanwezig zijn.",
+      "stipe": "Goed ontwikkeld, centraal tot excentrisch (minder vaak zijdelings), cilindrisch, recht of gebogen, 1–8 cm hoog (soms tot 10 cm) en 0,5–1,5 cm dik (forser, tot 4 cm, wanneer hij uit grote sclerotiën ontspringt). Hij is gevuld, witachtig tot crèmekleurig of bleek okerkleurig, glad of naar de basis toe bedekt met een fijn witachtig tot okerkleurig viltig dons en mist elke zwarte korst aan de basis; aflopende poriën bekleden vaak een groot deel van de lengte. Waar het waardhout de bodem raakt, kan de steel rechtstreeks uit een donker, ondergronds sclerotium opkomen.",
+      "flesh": "Witachtig, jong soepel en enigszins elastisch of leerachtig, met de leeftijd taai en kurkachtig wordend. De geur is zwak of licht paddenstoelachtig en de smaak is mild en onopvallend. Het hyfensysteem is dimitisch en bestaat uit dunwandige generatieve hyfen met gespen en dikwandige, vertakte skeletbindhyfen.",
+      "sporePrint": "Wit. De basidiosporen zijn cilindrisch tot langwerpig-ellipsoïde, glad, dunwandig, hyalien, inamyloïde en meten 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotroof op dood, rottend loofhout – gevallen takken, stammen, staand dood hout en begraven wortels – het vaakst op beuk, eik en linde, en ook op es, haagbeuk en iep. De soort verkiest open, warme loof- en ooibossen op frisse tot vochtige, basen- en voedselrijke bodems. De vruchtlichamen verschijnen alleenstaand, in kleine groepjes of in kleine bundels van mei tot oktober, hetzij rechtstreeks op rottend hout, hetzij vanuit de grond via een begraven sclerotium.",
+      "uses": "Eetbaar als hij heel jong en mals is en mits grondig verhit, maar het vlees wordt met de leeftijd snel taai en vezelig en heeft slechts beperkte culinaire waarde.",
+      "confusion": "Cerioporus squamosus wordt veel groter (hoeden tot 40 cm), draagt bredere donkere schubben, heeft een sterke melige of komkommerachtige geur, hecht zich vast met een excentrische of zijdelingse steel met zwarte basis en vormt nooit een sclerotium. Lentinus brumalis heeft kleinere, regelmatigere poriën, vormt vooral vruchtlichamen van laat in de herfst tot in het voorjaar en heeft geen sclerotium. Lentinus arcularius heeft iets grotere zeshoekige poriën die slechts kort op de steel aflopen. Neofavolus alveolaris is doorgaans helderder oranje-oker, heeft veel grotere ruitvormige poriën en bezit een zeer korte zijdelingse steel of helemaal geen steel. Polyporus umbellatus groeit eveneens uit een ondergronds sclerotium, maar vormt een dichte, vertakte bos van vele kleine cirkelvormige hoedjes in plaats van één enkele hoed.",
+      "notes": "In streken met warme, droge zomers ontwikkelt hij vaak een dicht, meerjarig ondergronds sclerotium – een compacte massa mycelium met ingesloten grond, stenen en wortelfragmenten die soms tot 15 kg kan wegen – dat als voedings- en vochtreserve dient en vruchtvorming mogelijk maakt zelfs nadat het waardhout is vergaan. In koelere, nattere zeeklimaten zoals in Groot-Brittannië en Ierland groeien de vruchtlichamen vaker rechtstreeks op gevallen hout zonder zichtbaar sclerotium. Historisch werden deze sclerotiën in Zuid-Italië verzameld, in vochtige grond bewaard en begoten om gedurende meerdere jaren herhaaldelijk nieuwe vluchten verse vruchtlichamen te oogsten.",
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Franjeporiezwam"
+      ]
+    },
+    "no": {
+      "description": "En ettårig, saprotrof, stilket kjuke som danner fruktlegemer enkeltvis eller i små grupper på råtnende løvved eller direkte fra et nedgravd underjordisk sklerotium, og forårsaker hvitråte. Vidt utbredt på den nordlige halvkule i tempererte og mediterrane områder, og forekommer i hele det kontinentale Europa, Storbritannia, Irland, tempererte deler av Asia og Nord-Amerika.",
+      "cap": "Hatten er 2–15 cm bred (vanligst 3–10 cm), sirkelrund til avrundet snarere enn hylleformet, hvelvet med innrullet kant som ung, og flater snart ut til å bli nedsunket i midten eller tydelig traktformet. Kanten er tynn, skarp, ofte nedbøyd og kort frynset med fine børstehår. Den tørre oversiden varierer fra hvitaktig og blekgulaktig eller kremoker til oransjeoker og gulbrun, og sprekker opp i mørkere okerfargede til rødbrune, radiært ordnede trådete skjell som kan stå litt opprett eller danne svake konsentriske soner.",
+      "hymenium": "Rørene er hvitaktige til kremfargede, 1–4 mm dype og langt nedløpende på stilken, av og til nesten helt ned til basis. Porene er hvite til kremfargede og gulner med alderen; de er forholdsvis store og uregelmessig kantede til radiært langstrakte, og måler 0,5–2 × 0,5–1 mm (1–3 per mm). Basidiene er kølleformede, 4-sporede, med basale bøyler; ekte cystider mangler, men slanke, sterile cystidioler kan forekomme.",
+      "stipe": "Velutviklet, sentral til eksentrisk (sjeldnere sidestilt), sylindrisk, rett eller krummet, 1–8 cm høy (av og til opptil 10 cm) og 0,5–1,5 cm tykk (kraftigere, opptil 4 cm, når den vokser ut fra store sklerotier). Den er kompakt, hvitaktig til kremfarget eller blekt okerfarget, glatt eller dekket av et fint hvitaktig til okerfarget filtaktig dun mot basis, og mangler enhver svart skorpe ved basis; nedløpende porer kler ofte store deler av lengden. Der vertsveden er i kontakt med jorden, kan stilken komme direkte opp fra et mørkt, underjordisk sklerotium.",
+      "flesh": "Hvitaktig, smidig og noe elastisk eller læraktig som ung, og blir seig og korkaktig med alderen. Lukten er svak eller svakt soppaktig, og smaken er mild og ukarakteristisk. Hyfesystemet er dimitisk og består av tynnveggede, generative hyfer med bøyler og tykkveggede, forgrenede skjelett-bindehyfer.",
+      "sporePrint": "Hvitt. Basidiosporene er sylindriske til avlangt ellipsoidiske, glatte, tynnveggede, hyaline, inamyloide og måler 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrof på død, råtnende løvved – falne greiner, læger, stående døde stammer og nedgravde røtter – hyppigst på bøk, eik og lind, og også på ask, agnbøk og alm. Den foretrekker åpne, varme løvskoger og flommarksskoger på frisk til fuktig, baserik og næringsrik jord. Fruktlegemer opptrer enkeltvis, i små grupper eller i små knipper fra mai til oktober, enten direkte på råtnende ved eller ved å vokse opp av jorden fra et nedgravd sklerotium.",
+      "uses": "Spiselig når den er svært ung og mør dersom den gjennomstekes eller gjennomkokes, men kjøttet blir raskt seigt og trevlet med alderen og har begrenset kulinarisk verdi.",
+      "confusion": "Cerioporus squamosus blir mye større (hatt opptil 40 cm), har bredere mørke skjell, har en sterk melaktig eller agurklignende lukt, er festet med en eksentrisk eller sidestilt stilk med svart basis og danner aldri sklerotium. Lentinus brumalis har mindre, mer regelmessige porer, danner fruktlegemer hovedsakelig fra senhøsten og utover våren og mangler sklerotium. Lentinus arcularius har litt større, sekskantede porer som bare er kort nedløpende på stilken. Neofavolus alveolaris er typisk klarere oransjeoker, har mye større rombeformede porer og har en svært kort sidestilt stilk eller mangler stilk helt. Polyporus umbellatus danner også fruktlegemer fra et underjordisk sklerotium, men produserer en tett, grenet klynge av mange små, runde hatter fremfor en enkelt hatt.",
+      "notes": "I områder med varme, tørre somre utvikler den ofte et tett, flerårig underjordisk sklerotium – en sammenpakket masse av mycel som omslutter jord, stein og rotrester og av og til kan nå opptil 15 kg – som fungerer som nærings- og fuktighetsreserve og gjør fruktsetting mulig selv etter at vertsveden er brutt ned. I kjøligere, våtere oseanisk klima som i Storbritannia og Irland vokser fruktlegemene oftere direkte ut fra fallen ved uten noe synlig sklerotium. Historisk i Sør-Italia ble slike sklerotier samlet inn, holdt i fuktig jord og vannet for å gi gjentatte flor av ferske fruktlegemer gjennom flere år.",
+      "sourceUrls": []
+    },
+    "pl": {
+      "label": "żagiew guzowata",
+      "names": [
+        "żagiew Forquignona",
+        "żagiew wieńcowa",
+        "żagiew bulwiasta"
+      ],
+      "wikipedia": "https://pl.wikipedia.org/wiki/%C5%BBagiew_guzowata",
+      "description": "Jednoroczny, saprotroficzny grzyb poliporoidalny o wyraźnym trzonie, owocnikujący pojedynczo lub w małych grupach na rozkładającym się drewnie drzew liściastych lub bezpośrednio z podziemnego sklerocjum i wywołujący białą zgniliznę drewna. Szeroko rozpowszechniony na półkuli północnej w strefie umiarkowanej i śródziemnomorskiej; występuje w całej Europie kontynentalnej, Wielkiej Brytanii, Irlandii, umiarkowanej części Azji oraz Ameryce Północnej.",
+      "cap": "Kapelusz ma 2–15 cm średnicy (najczęściej 3–10 cm), jest kolisty do zaokrąglonego, a nie konsolowaty, za młodu wypukły z podwiniętym brzegiem, szybko spłaszczający się do zagłębionego pośrodku lub wyraźnie lejkowatego. Brzeg jest cienki, ostry, często podwinięty w dół i krótko orzęsiony drobnymi szczecinkami. Sucha górna powierzchnia ma barwę od białawej i bladożółtawej lub kremowoochrowej po pomarańczowoochrową i płowobrązową, pękając na ciemniejsze, ochrowe do czerwonobrązowych, promieniście ułożone włókniste łuski, które mogą lekko odstawać lub tworzyć niewyraźne koncentryczne strefy.",
+      "hymenium": "Rurki są białawe do kremowych, głębokie na 1–4 mm i długo zbiegające po trzonie, niekiedy sięgające niemal do samej podstawy. Pory są białe do kremowych, z wiekiem żółknące, stosunkowo duże i nieregularnie kanciaste do promieniście wydłużonych, o wymiarach 0,5–2 × 0,5–1 mm (1–3 na mm). Podstawki są maczugowate, czterozarodnikowe, ze sprzążkami u podstawy; prawdziwych cystyd brak, choć mogą występować smukłe, płonne cystydiole.",
+      "stipe": "Trzon jest dobrze wykształcony, centralny do ekscentrycznego (rzadziej boczny), cylindryczny, prosty lub wygięty, 1–8 cm wysokości (sporadycznie do 10 cm) i 0,5–1,5 cm grubości (grubszy, do 4 cm, gdy wyrasta z dużego sklerocjum). Jest pełny, białawy do kremowego lub bladoochrowego, gładki lub ku podstawie pokryty drobnym, białawym do ochrowego kutnerem, bez czarnej skorupy u podstawy; zbiegające pory często pokrywają znaczną część jego długości. Tam, gdzie drewno żywiciela styka się z glebą, trzon może wyrastać bezpośrednio z ciemnego, podziemnego sklerocjum.",
+      "flesh": "Miąższ jest białawy, za młodu giętki i nieco elastyczny lub skórzasty, z wiekiem twardniejący i korkowaty. Zapach jest słaby lub lekko grzybowy, a smak łagodny i niewyraźny. System strzępkowy jest dimityczny, złożony z cienkościennych strzępek generatywnych ze sprzążkami oraz grubościennych, rozgałęzionych strzępek szkieletowo-łącznikowych.",
+      "sporePrint": "Biały. Bazydiospory są cylindryczne do podłużnie elipsoidalnych, gładkie, cienkościenne, hialinowe, nieamyloidalne, o wymiarach 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrof na martwym, rozkładającym się drewnie drzew liściastych — opadłych gałęziach, kłodach, stojących martwych pniach i zakopanych korzeniach — najczęściej na buku, dębie i lipie, a także na jesionie, grabie i wiązie. Preferuje widne, ciepłe lasy liściaste i łęgowe na świeżych do wilgotnych, zasobnych w zasady i składniki odżywcze glebach. Owocniki pojawiają się pojedynczo, w małych grupach lub niewielkich wiązkach od maja do października, wyrastając bezpośrednio z próchniejącego drewna albo z gleby z ukrytego sklerocjum.",
+      "uses": "Jadalny wyłącznie za młodu, gdy owocniki są bardzo delikatne i zostaną dokładnie ugotowane, ponieważ miąższ z wiekiem szybko staje się twardy oraz włóknisty i ma ograniczoną wartość kulinarną.",
+      "confusion": "Żagwiak łuskowaty (Cerioporus squamosus) osiąga znacznie większe rozmiary (kapelusze do 40 cm), ma szersze ciemne łuski, silny zapach mąki lub ogórka, ekscentryczny lub boczny trzon o czarnej podstawie i nigdy nie wytwarza sklerocjum. Lentinus brumalis ma mniejsze, bardziej regularne pory, owocnikuje głównie od późnej jesieni do wiosny i nie tworzy sklerocjum. Lentinus arcularius ma nieco większe, sześciokątne pory, które tylko krótko zbiegają po trzonie. Neofavolus alveolaris jest zazwyczaj jaskrawiej pomarańczowoochrowy, ma znacznie większe romboidalne pory oraz bardzo krótki boczny trzon lub nie ma go wcale. Żagiew wielogłowa (Polyporus umbellatus) również wyrasta z podziemnego sklerocjum, lecz tworzy gęsty, rozgałęziony pęk wielu drobnych, kolistych kapeluszy zamiast pojedynczego kapelusza.",
+      "notes": "Na obszarach o ciepłym, suchym lecie często wytwarza gęste, wieloletnie podziemne sklerocjum — zwartą masę grzybni przerastającą glebę, kamienie i fragmenty korzeni, mogącą wyjątkowo osiągać masę do 15 kg — pełniącą funkcję magazynu składników odżywczych i wilgoci, który umożliwia owocnikowanie nawet po rozłożeniu drewna żywiciela. W chłodniejszym i wilgotniejszym klimacie oceanicznym, na przykład w Wielkiej Brytanii i Irlandii, owocniki częściej wyrastają bezpośrednio z leżącego drewna bez widocznego sklerocjum. W południowych Włoszech sklerocja te dawniej zbierano, przechowywano w wilgotnej glebie i podlewano, aby przez kolejne lata uzyskiwać powtarzające się wysypy świeżych owocników.",
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/%C5%BBagiew_guzowata"
+      ]
+    },
+    "pt": {
+      "description": "Políporo anual, saprotrófico e estipitado, que frutifica isoladamente ou em pequenos grupos sobre madeira morta de folhosas ou diretamente a partir de um esclerócio subterrâneo enterrado, causando podridão branca. Amplamente distribuído pelo hemisfério norte em regiões temperadas e mediterrânicas, ocorre em toda a Europa continental, Grã-Bretanha, Irlanda, Ásia temperada e América do Norte.",
+      "cap": "Chapéu com 2–15 cm de diâmetro (mais frequentemente 3–10 cm), circular a arredondado em vez de em forma de consola, convexo e com a margem enrolada para dentro quando jovem, aplanando-se rapidamente até ficar deprimido no centro ou distintamente infundibuliforme. A margem é fina, aguda, frequentemente voltada para baixo e brevemente franjada por cerdas finas. A superfície superior, seca, varia do esbranquiçado e amarelado-pálido ou ocre-creme ao ocre-alaranjado e castanho-fulvo, fragmentando-se em escamas fibrosas mais escuras, ocráceas a castanho-avermelhadas, dispostas radialmente, que podem erguer-se ligeiramente ou formar zonas concêntricas ténues.",
+      "hymenium": "Tubos esbranquiçados a creme, com 1–4 mm de profundidade e longamente decorrentes pelo estipe, estendendo-se por vezes quase até à base. Poros brancos a creme, amarelecendo com a idade, relativamente grandes e irregularmente angulosos a radialmente alongados, medindo 0,5–2 × 0,5–1 mm (1–3 por mm). Basídios clavados, tetraspóricos, com fíbulas basais; não existem cistídios verdadeiros, embora possam estar presentes cistidíolos estéreis e esguios.",
+      "stipe": "Estipe bem desenvolvido, central a excêntrico (menos vezes lateral), cilíndrico, direito ou encurvado, com 1–8 cm de altura (ocasionalmente até 10 cm) e 0,5–1,5 cm de espessura (mais robusto, até 4 cm, quando nasce de grandes esclerócios). É maciço, esbranquiçado a creme ou ocráceo-pálido, liso ou revestido por uma penugem aveludada esbranquiçada a ocrácea junto à base, e desprovido de qualquer crosta negra na base; os poros decorrentes revestem frequentemente grande parte do seu comprimento. Onde a madeira hospedeira contacta com o solo, o estipe pode emergir diretamente de um esclerócio subterrâneo escuro.",
+      "flesh": "Carne esbranquiçada, flexível e algo elástica ou coriácea quando jovem, tornando-se rija e suberosa com a idade. O odor é ténue ou ligeiramente fúngico e o sabor é suave e incaracterístico. O sistema hifal é dimítico, composto por hifas generativas de parede fina com fíbulas e hifas esquelético-ligadoras ramificadas de parede espessa.",
+      "sporePrint": "Esporada branca. Basidiósporos cilíndricos a oblongo-elipsoides, lisos, de parede fina, hialinos e inamiloides, medindo 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrófico sobre madeira morta em decomposição de folhosas — ramos caídos, toros, troncos mortos em pé e raízes enterradas — mais frequentemente faia, carvalho e tília, e também freixo, cárpino e ulmeiro. Prefere bosques de folhosas abertos e quentes e matas aluviais em solos frescos a húmidos, básicos e ricos em nutrientes. Os corpos frutíferos surgem isoladamente, em pequenos grupos ou em pequenos tufos de maio a outubro, quer diretamente sobre madeira em decomposição, quer emergindo do solo a partir de um esclerócio enterrado.",
+      "uses": "Comestível quando muito jovem e tenro, se bem cozinhado, embora a carne se torne rapidamente rija e fibrosa com a idade e tenha interesse culinário limitado.",
+      "confusion": "Cerioporus squamosus atinge dimensões muito maiores (chapéu até 40 cm), ostenta escamas escuras mais largas, possui um forte odor farináceo ou a pepino, fixa-se por um estipe excêntrico ou lateral com base negra e nunca forma esclerócio. Lentinus brumalis tem poros mais pequenos e regulares, frutifica sobretudo do fim do outono até à primavera e não forma esclerócio. Lentinus arcularius apresenta poros hexagonais ligeiramente maiores e apenas brevemente decorrentes no estipe. Neofavolus alveolaris é tipicamente de um ocre-alaranjado mais vivo, tem poros losangulares muito maiores e um estipe lateral muito curto ou ausente. Polyporus umbellatus também frutifica a partir de um esclerócio subterrâneo, mas produz um cacho denso e ramificado de muitos pequenos chapéus circulares em vez de um único chapéu.",
+      "notes": "Em regiões com verões quentes e secos desenvolve frequentemente um esclerócio subterrâneo denso e perene — uma massa compacta de micélio que engloba solo, pedras e fragmentos de raízes, podendo ocasionalmente atingir até 15 kg — servindo como reserva de nutrientes e humidade que permite a frutificação mesmo depois de a madeira hospedeira se ter decomposto. Em climas oceânicos mais frescos e húmidos, como na Grã-Bretanha e na Irlanda, os corpos frutíferos crescem mais frequentemente diretamente sobre madeira caída, sem esclerócio visível. Historicamente, no sul de Itália, estes esclerócios eram colhidos, mantidos em solo húmido e regados para produzir sucessivas colheitas de corpos frutíferos frescos ao longo de vários anos.",
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Polipor anual, saprotrof, cu picior, care fructifică solitar sau în grupuri mici pe lemn de foioase în descompunere ori direct dintr-un sclerot subteran îngropat, provocând un putregai alb. Larg răspândit în emisfera nordică, în regiunile temperate și mediteraneene, apare în toată Europa continentală, Marea Britanie, Irlanda, Asia temperată și America de Nord.",
+      "cap": "Pălăriile au 2–15 cm în diametru (cel mai frecvent 3–10 cm), fiind circulare până la rotunjite mai degrabă decât în formă de consolă, convexe cu marginea răsfrântă spre interior în tinerețe, apoi aplatizându-se rapid până devin adâncite central sau clar în formă de pâlnie. Marginea este subțire, ascuțită, adesea orientată în jos și scurt franjurată cu peri fini. Suprafața superioară uscată variază de la albicioasă și gălbuie-pal sau ocru-crem până la ocru-portocalie și brun-roșcat-aurie, fragmentându-se în solzi fibroși dispuși radial, ocru mai închis până la brun-roșcați, care pot sta ușor ridicați sau pot forma zone concentrice slabe.",
+      "hymenium": "Tuburile sunt albicioase până la crem, adânci de 1–4 mm și lung decurente pe picior, ajungând uneori aproape până la bază. Porii sunt albi până la crem, îngălbenindu-se cu vârsta, relativ mari și neregulat unghiulari până la alungiți radial, măsurând 0,5–2 × 0,5–1 mm (1–3 pe mm). Bazidiile sunt clavate, cu 4 spori și anse bazale; cistidele adevărate lipsesc, deși pot fi prezente cistidiole sterile zvelte.",
+      "stipe": "Bine dezvoltat, central până la excentric (mai rar lateral), cilindric, drept sau curbat, înalt de 1–8 cm (ocazional până la 10 cm) și gros de 0,5–1,5 cm (mai robust, până la 4 cm, când pornește din scleroți mari). Este plin, albicios până la crem sau ocru-pal, neted sau acoperit spre bază cu un puf pâslos fin, albicios până la ocru, și nu prezintă nicio crustă neagră la bază; porii decurenți acoperă frecvent o mare parte din lungimea sa. Acolo unde lemnul-gazdă intră în contact cu solul, piciorul poate ieși direct dintr-un sclerot subteran întunecat.",
+      "flesh": "Albicioasă, suplă și oarecum elastică sau pieloasă în tinerețe, devenind tare și suberoasă cu vârsta. Mirosul este slab sau ușor de ciupercă, iar gustul este blând și indistinct. Sistemul hifal este dimitic, alcătuit din hife generative cu pereți subțiri și anse și din hife scheleto-conective ramificate, cu pereți groși.",
+      "sporePrint": "Albă. Bazidiosporii sunt cilindrici până la alungit-elipsoidali, netezi, cu pereți subțiri, hialini, inamiloizi și măsoară 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrofă pe lemn mort, în descompunere, de foioase — ramuri căzute, bușteni, trunchiuri moarte în picioare și rădăcini îngropate — cel mai frecvent pe fag, stejar și tei, dar și pe frasin, carpen și ulm. Preferă pădurile deschise, calde, de foioase și de luncă, pe soluri proaspete până la umede, bogate în baze și nutrienți. Corpurile fructifere apar solitar, în grupuri mici sau în buchete mici din mai până în octombrie, fie direct pe lemnul putrezit, fie ieșind din sol printr-un sclerot îngropat.",
+      "uses": "Comestibilă când este foarte tânără și fragedă, dacă este bine gătită, deși carnea devine rapid tare și fibroasă cu vârsta și are un interes culinar limitat.",
+      "confusion": "Cerioporus squamosus crește mult mai mare (pălării până la 40 cm), poartă solzi întunecați mai lați, are un miros puternic de făină sau de castravete, se prinde printr-un picior excentric sau lateral cu baza neagră și nu formează niciodată sclerot. Lentinus brumalis are pori mai mici și mai regulați, fructifică în principal de la sfârșitul toamnei până primăvara și nu are sclerot. Lentinus arcularius are pori hexagonali puțin mai mari, care sunt doar scurt decurenți pe picior. Neofavolus alveolaris este de obicei mai intens ocru-portocalie, are pori mult mai mari, romboidali, și un picior lateral foarte scurt sau absent. Polyporus umbellatus fructifică de asemenea dintr-un sclerot subteran, dar produce o tufă densă, ramificată, formată din numeroase pălării mici și circulare, în locul unei singure pălării.",
+      "notes": "În regiunile cu veri calde și uscate, dezvoltă frecvent un sclerot subteran dens, peren — o masă compactă de miceliu care înglobează sol, pietre și fragmente de rădăcini și care poate ajunge ocazional până la 15 kg — servind drept rezervă de nutrienți și umiditate ce permite fructificarea chiar și după descompunerea lemnului-gazdă. În climatele oceanice mai răcoroase și mai umede, precum Marea Britanie și Irlanda, corpurile fructifere cresc mai des direct din lemnul căzut, fără un sclerot vizibil. Istoric, în sudul Italiei, acești scleroți erau culeși, ținuți în sol umed și udați pentru a produce valuri repetate de corpuri fructifere proaspete pe parcursul mai multor ani.",
+      "sourceUrls": []
+    },
+    "ru": {
+      "label": "трутовик клубненосный",
+      "names": [
+        "полипорус клубненосный"
+      ],
+      "wikipedia": "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D1%83%D1%82%D0%BE%D0%B2%D0%B8%D0%BA_%D0%BA%D0%BB%D1%83%D0%B1%D0%BD%D0%B5%D0%BD%D0%BE%D1%81%D0%BD%D1%8B%D0%B9",
+      "description": "Однолетний сапротрофный трубчатый гриб с ножкой, плодоносящий одиночно или небольшими группами на разлагающейся лиственной древесине либо непосредственно из подземного склероция, вызывая белую гниль. Широко распространен в Северном полушарии в умеренных и средиземноморских областях; встречается по всей континентальной Европе, в Великобритании, Ирландии, умеренной Азии и Северной Америке.",
+      "cap": "Шляпка диаметром 2–15 см (чаще всего 3–10 см), округлая или закругленная, а не консолевидная, в молодости выпуклая с подвернутым краем, вскоре расправляющаяся до вдавленной в центре или отчетливо воронковидной. Край тонкий, острый, часто подогнутый книзу и коротко бахромчатый от тонких щетинок. Сухая верхняя поверхность окрашена от беловатого и бледно-желтоватого или кремово-охристого до оранжево-охристого и рыжевато-бурого цвета; она растрескивается на более темные охристые или красновато-бурые, радиально расположенные волокнистые чешуйки, которые могут слегка приподниматься или образовывать слабые концентрические зоны.",
+      "hymenium": "Трубочки беловатые до кремовых, глубиной 1–4 мм, далеко низбегающие по ножке, иногда почти до самого основания. Поры белые до кремовых, с возрастом желтеющие, относительно крупные, от неправильно угловатых до радиально вытянутых, размером 0,5–2 × 0,5–1 мм (1–3 на мм). Базидии булавовидные, четырехспоровые, с пряжками у основания; настоящие цистиды отсутствуют, хотя могут присутствовать тонкие стерильные цистидиолы.",
+      "stipe": "Хорошо развита, от центральной до эксцентрической (реже боковая), цилиндрическая, прямая или изогнутая, высотой 1–8 см (изредка до 10 см) и толщиной 0,5–1,5 см (более мощная, до 4 см, при росте из крупных склероциев). Ножка плотная, беловатая до кремовой или бледно-охристой, гладкая либо покрытая тонким беловатым или охристым войлочным пушком к основанию и лишена черной корки у основания; низбегающие поры нередко покрывают значительную часть ее длины. Там, где пораженная древесина соприкасается с почвой, ножка может вырастать прямо из темного подземного склероция.",
+      "flesh": "Беловатая, в молодости гибкая и несколько эластичная или кожистая, с возрастом становится жесткой и пробковатой. Запах слабый или слегка грибной, вкус мягкий и невыразительный. Гифальная система димитическая, состоит из тонкостенных генеративных гиф с пряжками и толстостенных ветвящихся скелетно-связывающих гиф.",
+      "sporePrint": "Белый. Базидиоспоры от цилиндрических до продолговато-эллипсоидных, гладкие, тонкостенные, гиалиновые, неамилоидные, размером 9,5–16 × 3,5–6,5 мкм.",
+      "habitat": "Сапротроф на мертвой, разлагающейся древесине лиственных пород — валежных ветвях, стволах, сухостое и погребенных корнях — чаще всего бука, дуба и липы, а также ясеня, граба и вяза. Предпочитает светлые, теплые широколиственные и пойменные леса на свежих до влажных, богатых основаниями и питательными веществами почвах. Плодовые тела появляются одиночно, небольшими группами или пучками с мая по октябрь как непосредственно на гниющей древесине, так и выходя из почвы через подземный склероций.",
+      "uses": "Съедобен в очень молодом и нежном возрасте при условии тщательной тепловой обработки, однако мякоть с возрастом быстро становится жесткой и волокнистой и представляет ограниченную кулинарную ценность.",
+      "confusion": "Cerioporus squamosus вырастает намного крупнее (шляпки до 40 см), несет более широкие темные чешуйки, обладает сильным мучнистым или огуречным запахом, прикрепляется эксцентрической или боковой ножкой с черным основанием и никогда не образует склероция. Lentinus brumalis имеет более мелкие и правильные поры, плодоносит преимущественно с поздней осени до весны и не формирует склероция. У Lentinus arcularius поры немного крупнее, шестиугольные и лишь коротко низбегающие по ножке. Neofavolus alveolaris обычно ярче оранжево-охристый, имеет значительно более крупные ромбовидные поры и очень короткую боковую ножку или вовсе лишен ее. Polyporus umbellatus также вырастает из подземного склероция, но образует густой разветвленный пучок из множества мелких округлых шляпок, а не одиночную шляпку.",
+      "notes": "В регионах с теплым и сухим летом этот вид нередко развивает плотный многолетний подземный склероций — уплотненную массу мицелия, включающую почву, камни и обрывки корней, которая изредка может достигать 15 кг и служит запасом питательных веществ и влаги, позволяя плодоносить даже после разложения древесины-хозяина. В более прохладном и влажном океаническом климате, например в Великобритании и Ирландии, плодовые тела чаще вырастают прямо из валежной древесины без заметного склероция. В прошлом на юге Италии такие склероции собирали, держали во влажной почве и поливали, получая повторные урожаи свежих плодовых тел на протяжении нескольких лет.",
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%A2%D1%80%D1%83%D1%82%D0%BE%D0%B2%D0%B8%D0%BA_%D0%BA%D0%BB%D1%83%D0%B1%D0%BD%D0%B5%D0%BD%D0%BE%D1%81%D0%BD%D1%8B%D0%B9",
+        "https://species.wikimedia.org/wiki/Polyporus_tuberaster"
+      ]
+    },
+    "sk": {
+      "label": "trúdnik hľuzovitý",
+      "description": "Jednoročná saprotrofná pórovitá huba s hlúbikom, ktorá plodí jednotlivo alebo v malých skupinách na rozkladajúcom sa listnatom dreve alebo priamo z podzemného sklerócia a spôsobuje bielu hnilobu. Je široko rozšírená na severnej pologuli v miernych a stredomorských oblastiach; vyskytuje sa v celej kontinentálnej Európe, Británii, Írsku, miernej Ázii a Severnej Amerike.",
+      "cap": "Klobúk má v priemere 2–15 cm (najčastejšie 3–10 cm), je okrúhly až zaoblený, nie konzolovitý, za mladi klenutý s podvinutým okrajom, čoskoro sa rozprestiera až do stredovo vtlačeného alebo výrazne lievikovitého tvaru. Okraj je tenký, ostrý, často sklonený nadol a krátko obrvený jemnými štetinkami. Suchý vrchný povrch má farbu od belavej a bledožltkastej alebo krémovookrovej až po oranžovookrovú a žltohnedú, pričom sa rozpadáva na tmavšie okrové až červenohnedé, lúčovito usporiadané vláknité šupiny, ktoré môžu mierne odstávať alebo tvoriť nevýrazné sústredné pásy.",
+      "hymenium": "Rúrky sú belavé až krémové, 1–4 mm vysoké a dlho zbiehavé na hlúbik, niekedy siahajú takmer až k jeho báze. Póry sú biele až krémové, vekom žltnúce, pomerne veľké a nepravidelne hranaté až radiálne pretiahnuté, s rozmermi 0,5–2 × 0,5–1 mm (1–3 na mm). Bazídiá sú kyjakovité, štvorvýtrusné, s bazálnymi prackami; pravé cystidy chýbajú, hoci môžu byť prítomné štíhle sterilné cystidioly.",
+      "stipe": "Hlúbik je dobre vyvinutý, stredový až excentrický (menej často bočný), valcovitý, rovný alebo zakrivený, 1–8 cm vysoký (ojedinele do 10 cm) a 0,5–1,5 cm hrubý (mohutnejší, až do 4 cm, ak vyrastá z veľkého sklerócia). Je plný, belavý až krémový alebo svetlookrový, hladký alebo smerom k báze pokrytý jemným belavým až okrovým plstnatým povlakom, bez čiernej kôry na báze; zbiehavé póry často pokrývajú veľkú časť jeho dĺžky. Tam, kde sa hostiteľské drevo dotýka pôdy, môže hlúbik vyrastať priamo z tmavého podzemného sklerócia.",
+      "flesh": "Dužina je belavá, za mladi poddajná a mierne pružná alebo kožovitá, vekom tuhne a stáva sa korkovitou. Vôňa je nevýrazná alebo slabo hubová a chuť mierna a nevýrazná. Hýfový systém je dimitický, zložený z tenkostenných generatívnych hýf s prackami a hrubostenných rozkonárených skeletovo-väzbových hýf.",
+      "sporePrint": "Biely. Bazídiospóry sú valcovité až podlhovasto elipsoidné, hladké, tenkostenné, hyalínne, neamyloidné, s rozmermi 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrofná na odumretom, rozkladajúcom sa listnatom dreve — na popadaných konároch, kmeňoch, stojacich odumretých pňoch a kmeňoch i v pôde zakopaných koreňoch — najčastejšie na buku, dube a lipe, ale aj na jaseni, hrabe a breste. Uprednostňuje svetlé, teplé listnaté a lužné lesy na čerstvých až vlhkých, zásaditých a na živiny bohatých pôdach. Plodnice sa objavujú jednotlivo, v malých skupinách alebo v menších trsoch od mája do októbra, buď priamo na hnijúcom dreve, alebo vyrastajú z pôdy z podzemného sklerócia.",
+      "uses": "Jedlá za mladi, keď je ešte krehká a dôkladne tepelne upravená, hoci dužina vekom rýchlo tuhne, stáva sa vláknitou a má len obmedzenú kulinársku hodnotu.",
+      "confusion": "Trúdnik šupinatý (Cerioporus squamosus) dorastá do oveľa väčších rozmerov (klobúky do 40 cm), má širšie tmavé šupiny, silnú múčnu alebo uhorkovú vôňu, prirastá excentrickým alebo bočným hlúbikom s čiernou bázou a nikdy netvorí sklerócium. Lentinus brumalis má menšie, pravidelnejšie póry, plodí najmä od neskorej jesene do jari a nemá sklerócium. Lentinus arcularius má o niečo väčšie šesťuholníkové póry, ktoré sú na hlúbik zbiehavé len krátko. Neofavolus alveolaris býva jasnejšie oranžovookrový, má oveľa väčšie kosoštvorcové póry a veľmi krátky bočný hlúbik alebo mu hlúbik úplne chýba. Trúdnik klobúčkatý (Polyporus umbellatus) tiež vyrastá z podzemného sklerócia, no vytvára hustý rozkonárený trs mnohých malých okrúhlych klobúkov namiesto jediného klobúka.",
+      "notes": "V oblastiach s teplým a suchým letom často vytvára husté vytrvalé podzemné sklerócium — stlačenú masu mycélia prestúpenú pôdou, kamienkami a zvyškami koreňov, ktoré môže výnimočne dosiahnuť hmotnosť až 15 kg — slúžiacu ako zásobáreň živín a vlahy, ktorá umožňuje tvorbu plodníc aj po rozklade hostiteľského dreva. V chladnejších a vlhkejších oceánskych klímach, ako napríklad v Británii a Írsku, plodnice častejšie vyrastajú priamo z padnutého dreva bez viditeľného sklerócia. V južnom Taliansku sa tieto skleróciá v minulosti zbierali, uchovávali vo vlhkej pôde a polievali, aby počas viacerých rokov opakovane dávali nové úrody čerstvých plodníc.",
+      "sourceUrls": [
+        "https://www.gbif.org/species/8666066"
+      ]
+    },
+    "sl": {
+      "label": "gomoljavi luknjičar",
+      "wikipedia": "https://sl.wikipedia.org/wiki/Gomoljavi_luknji%C4%8Dar",
+      "description": "Enoletna, saprotrofna luknjičasta goba z betom, ki obrodi posamično ali v majhnih skupinah na trohnečem listnatem lesu ali neposredno iz podzemnega sklerocija in povzroča belo trohnobo. Široko je razširjena na severni polobli v zmernih in sredozemskih območjih ter uspeva po vsej celinski Evropi, v Veliki Britaniji, na Irskem, v zmerni Aziji in Severni Ameriki.",
+      "cap": "Klobuk meri 2–15 cm v premeru (najpogosteje 3–10 cm), je krožen do okrogel in ne konzolast, v mladosti izbočen s spodvihanim robom, nato pa se kmalu splošči do osrednje udrte ali izrazito lijakaste oblike. Rob je tanek, oster, pogosto navzdol upognjen in na kratko obrobljen z drobnimi ščetinicami. Suha zgornja površina je od belkaste in bledo rumenkaste ali kremasto okraste do oranžno okraste in rjavkasto rumene barve ter razpada v temnejše okraste do rdečerjave, radialno razporejene vlaknate luske, ki lahko rahlo štrlijo navzgor ali tvorijo neizrazite koncentrične pasove.",
+      "hymenium": "Cevke so belkaste do kremaste, globoke 1–4 mm in daleč spuščene po betu, včasih skoraj do dna. Luknjice so bele do kremaste, s starostjo rumeneče, razmeroma velike in nepravilno oglate do radialno podolgovate, velike 0,5–2 × 0,5–1 mm (1–3 na mm). Bazidiji so kijasti, štiritrosni, z bazalnimi zaponkami; pravih cistid ni, lahko pa so prisotne vitke sterilne cistidiole.",
+      "stipe": "Bet je dobro razvit, osrednji do izsreden (redkeje stranski), valjast, raven ali ukrivljen, visok 1–8 cm (občasno do 10 cm) in debel 0,5–1,5 cm (čokatejši, do 4 cm, kadar požene iz velikega sklerocija). Je poln, belkast do kremast ali bledo okrast, gladek ali proti dnišču pokrit s finim belkastim do okrastim polstenim puhom, brez črne skorje na dnu; spuščajoče se luknjice pogosto prekrivajo velik del njegove dolžine. Kjer se gostiteljski les dotika tal, lahko bet požene neposredno iz temnega podzemnega sklerocija.",
+      "flesh": "Meso je belkasto, v mladosti prožno ter nekoliko elastično ali usnjato, s starostjo pa postane žilavo in plutasto. Vonj je šibak ali rahlo gobji, okus pa blag in neizrazit. Hifni sistem je dimitičen, sestavljen iz tankostenskih generativnih hif z zaponkami in debelostenskih, razvejanih skeletno-vezivnih hif.",
+      "sporePrint": "Bel. Bazidiospore so valjaste do podolgovato elipsoidne, gladke, tankostenske, hialine in neamiloidne, velike 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrofna vrsta na odmrlem, trohnečem lesu listavcev — na odpadlih vejah, deblih, stoječih odmrlih deblih in zakopanih koreninah — najpogosteje na bukvi, hrastu in lipi, pa tudi na jesenu, gabru in brestu. Rada ima svetle, tople listnate in poplavne gozdove na svežih do vlažnih, bazičnih in s hranili bogatih tleh. Trosnjaki se pojavljajo posamično, v majhnih skupinah ali manjših šopih od maja do oktobra, bodisi neposredno na trohnečem lesu bodisi iz tal prek podzemnega sklerocija.",
+      "uses": "Užitna zelo mlada in mehka ob temeljiti toplotni obdelavi, vendar meso s starostjo hitro postane žilavo in vlaknato ter ima omejeno kulinarično vrednost.",
+      "confusion": "Luskasti luknjičar (Cerioporus squamosus) zraste precej večji (klobuki do 40 cm), ima širše temne luske, močan vonj po moki ali kumarah, izsreden ali stranski bet s črnim dniščem in nikoli ne tvori sklerocija. Lentinus brumalis ima manjše, pravilnejše luknjice, obrodi predvsem od pozne jeseni do pomladi in nima sklerocija. Lentinus arcularius ima nekoliko večje šestkotne luknjice, ki so po betu le na kratko spuščene. Neofavolus alveolaris je običajno svetlejše oranžno okrast, ima veliko večje rombične luknjice in zelo kratek stranski bet ali je brez njega. Razvejani luknjičar (Polyporus umbellatus) prav tako požene iz podzemnega sklerocija, vendar namesto enega klobuka tvori gost, razvejan šop številnih majhnih okroglih klobučkov.",
+      "notes": "V območjih s toplimi in suhimi poletji pogosto razvije gost, večleten podzemni sklerocij — stisnjeno gmoto micelija, ki vključuje prst, kamenčke in delce korenin ter lahko izjemoma doseže do 15 kg — in služi kot zaloga hranil ter vlage, ki omogoča obroditev tudi po razpadu gostiteljskega lesa. V hladnejših in bolj vlažnih oceanskih podnebjih, kot sta Velika Britanija in Irska, trosnjaki pogosteje rastejo neposredno iz odpadlega lesa brez vidnega sklerocija. V južni Italiji so te sklerocije nekoč nabirali, hranili v vlažni prsti in zalivali, da so več let zapored dajali več valov svežih trosnjakov.",
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Gomoljavi_luknji%C4%8Dar"
+      ]
+    },
+    "sr": {
+      "description": "Једногодишња, сапротрофна гљива са цевчицама и дршком која плодоноси појединачно или у малим групама на трулом дрвету лишћара или директно из подземног склероцијума, изазивајући белу трулеж. Широко је распрострањена на северној полулопти у умереним и средоземним областима и јавља се широм континенталне Европе, у Британији, Ирској, умереној Азији и Северној Америци.",
+      "cap": "Шешир је пречника 2–15 cm (најчешће 3–10 cm), кружан до округао радије него конзоласт, у младости испупчен са повијеним рубом, а убрзо се изравнава у средишње удубљен или изразито левкаст облик. Ивица је танка, оштра, често савијена надоле и кратко обрубљена финим чекињицама. Сува горња површина креће се од беличасте и бледожућкасте или кремастоокер до наранџастоокер и жућкастосмеђе боје, распадајући се у тамније окер до црвеносмеђе, радијално распоређене влакнасте љуспе које могу благо штрчати усправно или образовати нејасне концентричне зоне.",
+      "hymenium": "Цевчице су беличасте до крем, дубоке 1–4 mm и дуго силазне низ дршку, понекад допирући готово до основе. Поре су беле до крем, са старењем жуте, релативно велике и неправилно угласте до радијално издужене, величине 0,5–2 × 0,5–1 mm (1–3 по mm). Базидије су буздовасте, четвороспорне, са базалним копчама; праве цистиде недостају, иако могу бити присутне витке стерилне цистидиоле.",
+      "stipe": "Дршка је добро развијена, средишња до ексцентрична (ређе бочна), цилиндрична, права или савијена, висока 1–8 cm (повремено до 10 cm) и дебела 0,5–1,5 cm (здепастија, до 4 cm, када израста из великог склероцијума). Пуна је, беличаста до крем или бледоокер, глатка или према основи прекривена финим беличастим до окер пустенастим маљама, без црне коре при основи; силазне поре често прекривају велики део њене дужине. Тамо где дрво домаћина додирује земљиште, дршка може израсти директно из тамног подземног склероцијума.",
+      "flesh": "Месо је беличасто, у младости савитљиво и донекле еластично или кожасто, а са старењем постаје жилаво и плутасто. Мирис је слаб или благо гљиваст, а укус благ и неизражен. Хифни систем је димитички, састављен од танкозидних генеративних хифа са копчама и дебелозидних, разгранатих скелетно-везивних хифа.",
+      "sporePrint": "Бео. Базидиоспоре су цилиндричне до дугуљасто елипсоидне, глатке, танкозидне, хијалине и неамилоидне, величине 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Сапротрофна на мртвом, распадајућем дрвету лишћара — палим гранама, деблима, стојећим мртвим стаблима и закопаном корењу — најчешће на букви, храсту и липи, а такође на јасену, грабу и бресту. Погодне су јој светле, топле листопадне и плавне шуме на свежим до влажним, базним и хранљивим материјама богатим земљиштима. Плодна тела појављују се појединачно, у малим групама или мањим бусенима од маја до октобра, директно на трулом дрвету или избијајући из тла преко закопаног склероцијума.",
+      "uses": "Јестива када је веома млада и мекана уз темељну термичку обраду, иако месо са старењем брзо постаје жилаво и влакнасто те има ограничену кулинарску вредност.",
+      "confusion": "Шкрипавац (Cerioporus squamosus) расте знатно већи (шешири до 40 cm), носи шире тамне љуспе, има снажан мирис на брашно или краставце, прираста ексцентричном или бочном дршком са црном основом и никада не образује склероцијум. Lentinus brumalis има мање, правилније поре, плодоноси углавном од касне јесени до пролећа и нема склероцијум. Lentinus arcularius има нешто веће шестоугаоне поре које су само кратко силазне низ дршку. Neofavolus alveolaris обично је светлије наранџастоокер боје, има много веће ромбоидне поре и веома кратку бочну дршку или је уопште нема. Јеленово уво (Polyporus umbellatus) такође плодоноси из подземног склероцијума, али ствара густ, разгранат бусен многих ситних кружних шешира уместо једног шешира.",
+      "notes": "У областима са топлим и сувим летима често развија густ, вишегодишњи подземни склероцијум — збијену масу мицелијума која обухвата земљу, каменчиће и делиће корења и повремено може достићи до 15 kg — који служи као резерва хранљивих материја и влаге и омогућава плодоношење чак и након распада дрвета домаћина. У хладнијим и влажнијим океанским климама, као што су Британија и Ирска, плодна тела чешће расту директно из палог дрвета без видљивог склероцијума. У јужној Италији су се ови склероцијуми у прошлости сакупљали, чували у влажној земљи и заливали како би током више година давали поновљене таласе свежих плодних тела.",
+      "sourceUrls": []
+    },
+    "sv": {
+      "label": "stenticka",
+      "wikipedia": "https://sv.wikipedia.org/wiki/Stenticka",
+      "description": "En ettårig, saprotrof, skaftad ticka som bildar fruktkroppar enstaka eller i små grupper på murknande lövved eller direkt från ett underjordiskt sklerotium och orsakar vitröta. Den är vitt spridd på norra halvklotet i tempererade och mediterrana områden och förekommer i hela kontinentala Europa, Storbritannien, Irland, tempererade delar av Asien samt Nordamerika.",
+      "cap": "Hattarna är 2–15 cm breda (vanligast 3–10 cm), cirkelrunda till rundade snarare än konsolformade, som unga välvda med inrullad kant och snart utbredda till centralt nedtryckta eller tydligt trattformade. Kanten är tunn, skarp, ofta nedåtböjd och kort fransad med fina borst. Den torra ovansidan varierar från vitaktig och blekt gulaktig eller gräddockra till orangeockra och gulbrun och spricker upp i mörkare ockrafärgade till rödbruna, radiärt ordnade trådiga fjäll som kan stå något upp eller bilda svaga koncentriska zoner.",
+      "hymenium": "Rören är vitaktiga till gräddfärgade, 1–4 mm djupa och långt nedlöpande på foten, ibland nästan ända till basen. Porerna är vita till gräddfärgade, gulnar med åldern, förhållandevis stora och oregelbundet kantiga till radiärt utdragna, och mäter 0,5–2 × 0,5–1 mm (1–3 per mm). Basidierna är klubbformade, 4-sporiga, med basala söljor; äkta cystider saknas, även om smala sterila cystidioler kan förekomma.",
+      "stipe": "Välutvecklad, central till excentrisk (mer sällan sidoställd), cylindrisk, rak eller krökt, 1–8 cm hög (ibland upp till 10 cm) och 0,5–1,5 cm tjock (kraftigare, upp till 4 cm, när den utgår från stora sklerotier). Den är tät, vitaktig till gräddfärgad eller blekt ockrafärgad, slät eller täckt av ett fint vitaktigt till ockrafärgat filtludd mot basen och saknar svart skorpa vid basen; nedlöpande porer klär ofta en stor del av dess längd. Där värdveden når marken kan foten skjuta upp direkt från ett mörkt, underjordiskt sklerotium.",
+      "flesh": "Vitaktigt, smidigt och något elastiskt eller läderartat som ungt, men blir segt och korkartat med åldern. Lukten är svag eller lätt svampartad och smaken är mild och intetsägande. Hyfsystemet är dimitiskt och består av tunnväggiga generativa hyfer med söljor samt tjockväggiga, grenade skelettbindehyfer.",
+      "sporePrint": "Vitt. Basidiosporerna är cylindriska till avlångt ellipsoidala, släta, tunnväggiga, hyalina, inamyloida och mäter 9,5–16 × 3,5–6,5 µm.",
+      "habitat": "Saprotrof på död, murknande lövved – fallna grenar, lågor, stående döda stammar och begravda rötter – oftast på bok, ek och lind samt även på ask, avenbok och alm. Den föredrar ljusa, varma löv- och svämskogar på frisk till fuktig, bas- och näringsrik mark. Fruktkropparna uppträder enstaka, i små grupper eller i små gyttringar från maj till oktober, antingen direkt på ruttnande ved eller växande upp ur marken från ett begravt sklerotium.",
+      "uses": "Ätlig som mycket ung och späd om den tillagas väl, men köttet blir snabbt segt och trådigt med åldern och har begränsat kulinariskt värde.",
+      "confusion": "Cerioporus squamosus blir mycket större (hattar upp till 40 cm), har bredare mörka fjäll, en stark mjöl- eller gurkliknande lukt, sitter fäst med en excentrisk eller sidoställd fot med svart bas och bildar aldrig ett sklerotium. Lentinus brumalis har mindre, mer regelbundna porer, bildar fruktkroppar främst från senhösten in på våren och saknar sklerotium. Lentinus arcularius har något större sexkantiga porer som endast är kort nedlöpande på foten. Neofavolus alveolaris är vanligen klarare orangeockra, har mycket större rutformade porer och en mycket kort sidoställd fot eller ingen alls. Polyporus umbellatus växer också upp från ett underjordiskt sklerotium, men bildar ett tätt, grenat knippe av många små cirkelrunda hattar i stället för en enstaka hatt.",
+      "notes": "I trakter med varma, torra somrar utvecklar den ofta ett tätt, flerårigt underjordiskt sklerotium – en kompakt massa av mycel som bäddar in jord, stenar och rotfragment och ibland kan nå upp till 15 kg – vilket fungerar som en närings- och fuktreserv som möjliggör fruktbildning även efter att värdveden har brutits ned. I svalare, fuktigare oceaniska klimat som Storbritannien och Irland växer fruktkropparna oftare direkt från fallen ved utan synligt sklerotium. Historiskt samlades dessa sklerotier in i södra Italien, hölls i fuktig jord och vattnades för att ge upprepade skördar av färska fruktkroppar under flera år.",
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Stenticka"
+      ]
+    },
+    "tr": {
+      "description": "Çürüyen sert ağaç odunları üzerinde ya da doğrudan toprağa gömülü bir yeraltı sklerotundan tek tek veya küçük gruplar hâlinde meyve veren, beyaz çürüklüğe yol açan, saprotrof, saplı ve tek yıllık bir polipor mantarıdır. Kuzey Yarımküre’nin ılıman ve Akdeniz kuşaklarında geniş bir yayılışa sahiptir; kıta Avrupası’nın tamamında, Britanya’da, İrlanda’da, ılıman Asya’da ve Kuzey Amerika’da görülür.",
+      "cap": "Şapka 2–15 cm çapındadır (çoğunlukla 3–10 cm); raf biçimli olmaktan ziyade dairesel ya da yuvarlaktır, gençken kenarı içe kıvrık ve dışbükeydir, kısa sürede düzleşerek ortası çökük veya belirgin biçimde huni şeklini alır. Kenar ince, keskin, çoğu kez aşağı kıvrık ve ince kıllarla kısa saçaklıdır. Kuru üst yüzey beyazımsı ve soluk sarımsı ya da krem okradan turuncu okraya ve açık tarçın kahverengisine kadar değişir; ışınsal dizilmiş, hafifçe dikleşebilen veya belirsiz eşmerkezli kuşaklar oluşturabilen daha koyu okradan kızıl kahverengiye çalan lifsi pullara ayrılır.",
+      "hymenium": "Borucuklar beyazımsıdan kreme değişir, 1–4 mm derinliğindedir ve sap boyunca uzunlamasına iner, bazen neredeyse tabana kadar uzanır. Gözenekler beyazdan kreme değişir, yaşlandıkça sararır, görece iri ve düzensiz köşeliden ışınsal uzamış biçime kadardır; 0,5–2 × 0,5–1 mm (mm’de 1–3 adet) ölçülerindedir. Bazidiyumlar lobut biçimli, 4 sporlu ve tabanlarında kanca bağlantılıdır; gerçek sistitler yoktur, ancak ince ve kısır sistidiyoller bulunabilir.",
+      "stipe": "Sap iyi gelişmiştir; merkezîden eksantriğe (daha seyrek olarak yan) konumludur, silindirik, düz veya kıvrık, 1–8 cm boyunda (bazen 10 cm’ye kadar) ve 0,5–1,5 cm kalınlığındadır (büyük sklerotlardan çıktığında daha kalın, 4 cm’ye kadar ulaşır). İçi dolu, beyazımsıdan kreme veya soluk okraya dönüktür; düz ya da tabana doğru ince, beyazımsıdan okraya çalan keçemsi bir havla örtülüdür ve tabanında siyah bir kabuk bulunmaz; sapa inen gözenekler çoğu kez boyunun büyük bölümünü kaplar. Konakçı odunun toprakla temas ettiği yerlerde sap doğrudan koyu renkli bir yeraltı sklerotundan çıkabilir.",
+      "flesh": "Etli kısım beyazımsıdır; gençken esnek, bir ölçüde elastik veya derimsidir, yaşlandıkça sertleşip mantarımsı bir yapı kazanır. Koku hafif veya belli belirsiz mantarsı, tat ise yumuşak ve ayırt edici değildir. Hif sistemi dimitiktir; ince çeperli, kanca bağlantılı generatif hiflerden ve kalın çeperli, dallanan iskelet-bağlayıcı hiflerden oluşur.",
+      "sporePrint": "Spor izi beyazdır. Bazidiyosporlar silindirikten uzunca elipsoide kadar değişir; pürüzsüz, ince çeperli, hiyalin ve inamiloiddir; 9,5–16 × 3,5–6,5 µm ölçülerindedir.",
+      "habitat": "Ölü, çürümekte olan yapraklı sert ağaç odunlarında — devrik dallar, kütükler, ayakta duran ölü gövdeler ve gömülü kökler — en sık kayın, meşe ve ıhlamur üzerinde, ayrıca dişbudak, gürgen ve karaağaçta saprotroftur. Taze ile nemli arası, bazik ve besince zengin topraklardaki açık, ılık yapraklı ormanları ve taşkın ovası ormanlarını tercih eder. Meyve gövdeleri mayıstan ekime kadar doğrudan çürüyen odun üzerinde ya da gömülü bir sklerot aracılığıyla topraktan çıkarak tek tek, küçük gruplar veya küçük kümeler hâlinde görülür.",
+      "uses": "Çok genç ve tazeyken iyice pişirildiğinde yenilebilir; ancak etli kısım yaşlandıkça hızla sertleşip lifleşir ve mutfak değeri sınırlıdır.",
+      "confusion": "Cerioporus squamosus çok daha iridir (şapka 40 cm’ye kadar), daha geniş koyu pullar taşır, güçlü bir un veya salatalık kokusuna sahiptir, tabanı siyah olan eksantrik veya yan bir sapla tutunur ve hiçbir zaman sklerot oluşturmaz. Lentinus brumalis daha küçük ve daha düzenli gözeneklidir, başlıca sonbahar sonundan ilkbahara kadar meyve verir ve sklerottan yoksundur. Lentinus arcularius biraz daha iri altıgen gözeneklere sahiptir ve gözenekler sapa yalnızca kısaca iner. Neofavolus alveolaris tipik olarak daha parlak turuncu okradır, çok daha iri baklava biçimli gözeneklere ve çok kısa yan bir sapa sahiptir ya da hiç sapı yoktur. Polyporus umbellatus da bir yeraltı sklerotundan meyve verir, ancak tek bir şapka yerine çok sayıda küçük dairesel şapkadan oluşan yoğun ve dallanmış bir küme oluşturur.",
+      "notes": "Yazları sıcak ve kurak geçen bölgelerde sıklıkla yoğun, çok yıllık bir yeraltı sklerotu geliştirir — toprak, taş ve kök parçalarını içine alan sıkışmış bir miselyum kütlesi olup zaman zaman 15 kg’a kadar ulaşabilir — ve konakçı odun çürüdükten sonra bile meyve vermeyi sağlayan bir besin ve nem rezervi görevi görür. Britanya ve İrlanda gibi daha serin ve yağışlı okyanusal iklimlerde ise meyve gövdeleri çoğunlukla görünür bir sklerot olmaksızın doğrudan devrik odun üzerinde büyür. Tarihsel olarak güney İtalya’da bu sklerotlar toplanır, nemli toprakta saklanır ve birkaç yıl boyunca tekrar tekrar taze meyve gövdeleri elde etmek için sulanırdı.",
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Однорічний сапротрофний трубчастий гриб із ніжкою, що плодоносить поодинці або невеликими групами на відмерлій листяній деревині чи безпосередньо з підземного склероція, спричиняючи білу гниль. Широко поширений у помірних і середземноморських регіонах Північної півкулі; трапляється по всій континентальній Європі, у Великій Британії, Ірландії, помірній Азії та Північній Америці.",
+      "cap": "Шапинка 2–15 см у діаметрі (найчастіше 3–10 см), округла або заокруглена, а не консолеподібна, у молодості опукла із загнутим досередини краєм, згодом розпростерта до увігнутої в центрі або виразно лійкоподібної. Край тонкий, гострий, часто підігнутий донизу й коротко облямований тонкими щетинками. Суха верхня поверхня забарвлена від білуватої та блідо-жовтуватої чи кремово-вохристої до оранжево-вохристої й рудувато-бурої; вона розтріскується на темніші вохристі або червонувато-бурі, радіально розташовані волокнисті лусочки, які можуть злегка підійматися або утворювати слабкі концентричні зони.",
+      "hymenium": "Трубочки білуваті до кремових, завглибшки 1–4 мм, далеко збіжні по ніжці, іноді майже до самої основи. Пори білі до кремових, із віком жовтіють, відносно великі, від неправильно кутастих до радіально витягнутих, розміром 0,5–2 × 0,5–1 мм (1–3 на мм). Базидії булавоподібні, чотириспорові, з пряжками при основі; справжні цистиди відсутні, хоча можуть бути присутні тонкі стерильні цистидіоли.",
+      "stipe": "Добре розвинена, від центральної до ексцентричної (рідше бічна), циліндрична, пряма або вигнута, заввишки 1–8 см (інколи до 10 см) і завтовшки 0,5–1,5 см (товща, до 4 см, коли виростає з великих склероціїв). Ніжка суцільна, білувата до кремової або блідо-вохристої, гладенька чи вкрита тонким білуватим або вохристим повстистим пушком ближче до основи та без чорної кірки в основі; збіжні пори часто вкривають значну частину її довжини. Там, де уражена деревина торкається ґрунту, ніжка може виростати безпосередньо з темного підземного склероція.",
+      "flesh": "Білувата, у молодості гнучка та дещо еластична або шкіряста, з віком стає жорсткою й коркуватою. Запах слабкий або злегка грибний, смак м'який і невиразний. Гіфальна система димітична, складається з тонкостінних генеративних гіф із пряжками та товстостінних розгалужених скелетно-зв'язувальних гіф.",
+      "sporePrint": "Білий. Базидіоспори від циліндричних до видовжено-еліпсоїдних, гладенькі, тонкостінні, гіалінові, неамілоїдні, розміром 9,5–16 × 3,5–6,5 мкм.",
+      "habitat": "Сапротроф на мертвій, відмерлій деревині листяних порід — повалених гілках, стовбурах, сухостої та зануреному в ґрунт корінні — найчастіше бука, дуба й липи, а також ясена, граба та в'яза. Надає перевагу світлим, теплим широколистяним і заплавним лісам на свіжих до вологих, багатих на основи та поживні речовини ґрунтах. Плодові тіла з'являються поодинці, невеликими групами або пучками з травня по жовтень безпосередньо на гнилій деревині або виростають із ґрунту з підземного склероція.",
+      "uses": "Їстівний у дуже молодому й ніжному віці за умови ретельної термічної обробки, проте м'якуш із віком швидко стає жорстким і волокнистим та має обмежену кулінарну цінність.",
+      "confusion": "Cerioporus squamosus виростає значно більшим (шапинки до 40 см), має ширші темні лусочки, сильний борошнистий або огірковий запах, кріпиться ексцентричною чи бічною ніжкою з чорною основою і ніколи не утворює склероція. Lentinus brumalis має дрібніші, правильніші пори, плодоносить переважно з пізньої осені до весни й не формує склероція. У Lentinus arcularius пори трохи більші, шестикутні та лише коротко збігають по ніжці. Neofavolus alveolaris зазвичай яскравіше оранжево-вохристий, має значно більші ромбоподібні пори й дуже коротку бічну ніжку або зовсім позбавлений її. Polyporus umbellatus також плодоносить із підземного склероція, але утворює густий розгалужений пучок із багатьох дрібних округлих шапинок замість однієї шапинки.",
+      "notes": "У регіонах із теплим сухим літом часто формує щільний багаторічний підземний склероцій — збиту масу міцелію, що охоплює ґрунт, камінці й рештки коріння та інколи може сягати до 15 кг, слугуючи запасом поживних речовин і вологи, який дає змогу плодоносити навіть після повного розкладання деревини-господаря. У прохолоднішому й вологішому океанічному кліматі, такому як у Великій Британії та Ірландії, плодові тіла частіше ростуть безпосередньо з поваленої деревини без помітного склероція. Історично на півдні Італії такі склероції збирали, тримали у вологому ґрунті й поливали, отримуючи повторні хвилі свіжих плодових тіл протягом кількох років.",
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一年生腐生具柄多孔菌，單生或小群生於腐朽闊葉樹木材上，或直接自地下埋藏的菌核長出，並引起白色腐朽。廣泛分布於北半球溫帶及地中海型氣候區，見於歐洲大陸各地、英國、愛爾蘭、溫帶亞洲及北美洲。",
+      "cap": "菌蓋寬2–15 cm（最常見為3–10 cm），呈圓形至近圓形而非扇架狀，幼時呈凸形且邊緣內捲，不久後平展並轉為中央下凹或明顯漏斗狀。邊緣薄而銳利，常向下反捲，並帶有細剛毛構成的短緣毛。乾燥的上表面呈帶白色、淡黃色或乳黃赭色至橙赭色與黃褐色，會裂開形成較深赭色至紅褐色、呈放射狀排列的纖維狀鱗片，這些鱗片可能略微直立或形成隱約的同心環帶。",
+      "hymenium": "菌管帶白色至乳白色，深1–4 mm，長延生於菌柄上，有時幾乎延伸至基部。菌孔白色至乳白色，隨老化而變黃，相對較大，呈不規則角形至放射狀延長，大小為0.5–2 × 0.5–1 mm（每mm有1–3個）。擔子呈棒狀，具4枚擔孢子，基部具扣子體；缺乏真正的囊狀體，但可能存在細長不育的擬囊狀體。",
+      "stipe": "發育良好，中生至偏生（較少側生），呈圓柱形，直立或彎曲，高1–8 cm（偶可達10 cm），粗0.5–1.5 cm（自大型菌核長出時較粗壯，可達4 cm）。菌柄實心，帶白色至乳白色或淡赭色，表面平滑或朝基部覆有細緻的帶白色至赭色氈狀絨毛，基部無黑色硬皮；延生的菌孔常覆蓋菌柄大部分長度。在寄主木材接觸土壤之處，菌柄可能直接自深色的地下菌核長出。",
+      "flesh": "菌肉帶白色，幼時柔韌且略具彈性或呈革質，隨老化變得堅韌而呈木栓質。氣味微弱或略帶菇類氣息，味道溫和且無特殊氣味。菌絲系統為雙菌絲型，由薄壁具扣子體的生殖菌絲及厚壁分枝的骨架結合菌絲組成。",
+      "sporePrint": "白色。擔孢子呈圓柱形至長橢球形，平滑、薄壁、透明、非類澱粉反應，大小為9.5–16 × 3.5–6.5 µm。",
+      "habitat": "腐生於枯死腐朽的落葉闊葉樹木材上——包括倒枝、倒木、枯立木及埋藏根部——最常見於山毛櫸、櫟樹及椴樹，亦見於梣樹、鵝耳櫪及榆樹。偏好開闊、溫暖的落葉闊葉林及氾濫平原林地，生於濕潤適中至潮濕、富含鹽基與養分的土壤上。子實體於5–10月單生、小群生或小叢生，直接長於朽木上或經由埋藏的菌核自土壤長出。",
+      "uses": "極幼嫩時徹底煮熟後可食，但菌肉隨老化會迅速變得堅韌多纖維，烹飪價值有限。",
+      "confusion": "Cerioporus squamosus體型大得多（菌蓋可達40 cm），具更寬大的深色鱗片，帶有濃烈的麵粉或黃瓜氣味，以基部呈黑色的偏生或側生菌柄附著，且從不形成菌核。Lentinus brumalis菌孔較小且較規則，主要於晚秋至春季結實，且無菌核。Lentinus arcularius具有略大的六角形菌孔，且僅短距離延生於菌柄上。Neofavolus alveolaris通常呈較鮮明的橙赭色，具有大得多的菱形菌孔，且側生菌柄極短或完全無柄。Polyporus umbellatus同樣自地下菌核結實，但會形成由許多小型圓形菌蓋組成的密集分枝叢，而非單一菌蓋。",
+      "notes": "在夏季溫暖乾燥的地區，常會發育出緻密的多年生地下菌核——由菌絲體緊密包裹土壤、石塊與根段而成的團塊，偶可重達15 kg——作為養分與水分的儲備庫，使其在寄主木材腐朽後仍能繼續出菇。在英國及愛爾蘭等較涼爽潮濕的海洋性氣候區，子實體較常直接從倒木長出，而不見明顯的菌核。歷史上在義大利南部，人們會採集這些菌核，保存於潮濕土壤中並定期澆水，以在數年間反覆收穫新鮮子實體。",
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Boletus tuberaster",
+      "author": "Jacq. ex Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polyporellus tuberaster",
+      "author": "(Jacq. ex Pers.) Pilát",
+      "year": 1936,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Favolus boucheanus",
+      "author": "Klotzsch",
+      "year": 1833,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus boucheanus",
+      "author": "(Klotzsch) Rabenh.",
+      "year": 1844,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus boucheanus",
+      "author": "(Klotzsch) Berk.",
+      "year": 1874,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporellus boucheanus",
+      "author": "(Klotzsch) P. Karst.",
+      "year": 1882,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Cerioporus boucheanus",
+      "author": "(Klotzsch) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus squamosus var. boucheanus",
+      "author": "(Klotzsch) Cleland & Cheel",
+      "year": 1917,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Mycelithe fungifera",
+      "author": "Gasp.",
+      "year": 1841,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus floccipes",
+      "author": "Rostk.",
+      "year": 1848,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus coronatus",
+      "author": "Rostk.",
+      "year": 1848,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus coronatus",
+      "author": "(Rostk.) Bourdot & Galzin",
+      "year": 1925,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus squamosus var. coronatus",
+      "author": "(Rostk.) Bourdot & Galzin",
+      "year": 1925,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus squamosus subsp. coronatus",
+      "author": "(Rostk.) Bourdot & Galzin",
+      "year": 1928,
+      "rank": "subspecies",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus boucheanus var. peponinus",
+      "author": "Berk. & M.A. Curtis",
+      "year": 1853,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Favolus boucheanus var. peponinus",
+      "author": "(Berk. & M.A. Curtis) Sacc.",
+      "year": 1888,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus lentus",
+      "author": "Berk.",
+      "year": 1860,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Leucoporus lentus",
+      "author": "(Berk.) Pat.",
+      "year": 1900,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus squamosus var. lentus",
+      "author": "(Berk.) Bourdot & Galzin",
+      "year": 1925,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus lentus",
+      "author": "(Berk.) Bourdot & Galzin",
+      "year": 1925,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporellus squamosus f. lentus",
+      "author": "(Berk.) Pilát",
+      "year": 1936,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus forquignonii",
+      "author": "Quél.",
+      "year": 1885,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Cerioporus forquignonii",
+      "author": "(Quél.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Rhodophyllus forquignonii",
+      "author": "(Quél.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Leucoporus forquignonii",
+      "author": "(Quél.) Pat.",
+      "year": 1900,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus forquignonii",
+      "author": "(Quél.) Bourdot & Galzin",
+      "year": 1925,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus squamosus var. forquignonii",
+      "author": "(Quél.) Bourdot & Galzin",
+      "year": 1925,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Melanopus squamosus subsp. forquignonii",
+      "author": "(Quél.) Bourdot & Galzin",
+      "year": 1925,
+      "rank": "subspecies",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporellus squamosus f. forquignonii",
+      "author": "(Quél.) Pilát",
+      "year": 1936,
+      "rank": "forma",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus lentus var. derbschii",
+      "author": "J.Aug. Schmitt",
+      "year": 2022,
+      "rank": "variety",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 298,
+  "citation": "Systema Mycologicum (Lundae) 1: 347 (1821)"
+},
+{
+  "name": "Lentinus brumalis",
+  "author": "(Pers.) Zmitr.",
+  "family": "Polyporaceae",
+  "genus": "Lentinus",
+  "order": "Polyporales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Polyporales",
+    "Polyporaceae",
+    "Lentinus"
+  ],
+  "summary": [
+    "Polyporales",
+    "Polyporaceae",
+    "Lentinus"
+  ],
+  "edibility": "inedible",
+  "hymenium": "tubes",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "white",
+    "dark"
+  ],
+  "capFrom": 2.0,
+  "capTo": 8.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 4.0,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.5,
+  "fruitingFrom": 10,
+  "fruitingTo": 5,
+  "label": {
+    "bg": "Късен полипорус",
+    "cs": "choroš poloplástvový",
+    "da": "Vinter-stilkporesvamp",
+    "de": "Winter-Stielporling",
+    "en": "winter polypore",
+    "et": "silmtorik",
+    "fi": "talvikääpä",
+    "fr": "Polypore d'hiver",
+    "hu": "téli likacsosgomba",
+    "ja": "オツネンタケモドキ",
+    "lt": "žieminė skylėtbudė",
+    "lv": "Ziemas kātiņpiepe",
+    "nl": "winterhoutzwam",
+    "no": "grovporet vinterstilkkjuke",
+    "pl": "Twardziak zimowy",
+    "ru": "Трутовик зимний",
+    "sk": "trúdnik zimný",
+    "sl": "zimska strnjenka",
+    "sv": "vinterticka",
+    "uk": "Трутовик зимовий",
+    "zh": "冬生多孔菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Winter-Porling",
+      "Winterporling"
+    ],
+    "en": [
+      "Winter Polypore"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/polyporus-brumalis.php",
+      "https://www.mushroomexpert.com/polyporus_brumalis.html",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=543133",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=543133",
+      "https://www.nahuby.sk/atlas-hub/Lentinus-brumalis/trudnik-zimny/choros-poloplastvovy/ID1824",
+      "https://botany.cz/cs/polyporus-brumalis/",
+      "https://fotonet.sk/atlas/fungi_huby/lentinus-brumalis",
+      "https://www.myko.cz/myko-atlas/Polyporus-brumalis/",
+      "https://www.englishfungi.org/Species/Lentinus%20brumalis",
+      "https://api.gbif.org/v1/species/7838425",
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.gbif.org/v1/species/7838425/synonyms",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://www.wikidata.org/wiki/Q96895499",
+      "https://en.wikipedia.org/wiki/Lentinus_brumalis",
+      "https://www.inaturalist.org/taxa/947949-Lentinus-brumalis",
+      "https://www.first-nature.com/fungi/polyporus-squamosus.php",
+      "https://www.first-nature.com/fungi/polyporus-tuberaster.php",
+      "https://www.first-nature.com/fungi/polyporus-umbellatus.php",
+      "https://redlist.info/iucn/species_view/150169",
+      "https://species.wikimedia.org/wiki/Polyporus_brumalis"
+    ],
+    "ar": [],
+    "bg": [
+      "https://bg.wikipedia.org/wiki/Късен_полипорус",
+      "https://www.wikidata.org/wiki/Q96895499"
+    ],
+    "cs": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://botany.cz/cs/polyporus-brumalis/",
+      "https://www.myko.cz/myko-atlas/Polyporus-brumalis/",
+      "https://www.nahuby.sk/atlas-hub/Lentinus-brumalis/trudnik-zimny/choros-poloplastvovy/ID1824"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "de": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://de.wikipedia.org/wiki/Winter-Stielporling",
+      "https://www.wikidata.org/wiki/Q96895499"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Silmtorik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://www.wikidata.org/wiki/Q96895499"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://fr.wikipedia.org/wiki/Polypore_d'hiver"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://www.wikidata.org/wiki/Q96895499",
+      "https://hu.wikipedia.org/wiki/Téli_likacsosgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "ko": [],
+    "lt": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "lv": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://www.wikidata.org/wiki/Q96895499",
+      "https://nl.wikipedia.org/wiki/Winterhoutzwam"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Twardziak_zimowy"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://www.wikidata.org/wiki/Q96895499",
+      "https://ru.wikipedia.org/wiki/Трутовик_зимний"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Lentinus-brumalis/trudnik-zimny/choros-poloplastvovy/ID1824",
+      "https://botany.cz/cs/polyporus-brumalis/",
+      "https://fotonet.sk/atlas/fungi_huby/lentinus-brumalis",
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "sr": [],
+    "sv": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+      "https://www.wikidata.org/wiki/Q96895499",
+      "https://sv.wikipedia.org/wiki/Vinterticka"
+    ],
+    "tr": [],
+    "uk": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ],
+    "zh": [
+      "https://api.gbif.org/v1/species/7838425/vernacularNames",
+      "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Grok Imagine)",
+    "license": "not stated",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_1.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/452742683/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_2.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/259656932/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_3.webp",
+      "author": "Vincent B.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/613662773/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_4.webp",
+      "author": "Fraser Higgins",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/357257942/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_5.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/263084577/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis@1600.webp",
+      "author": "Adrian Benko (Grok Imagine)",
+      "license": "not stated",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis@1600.webp",
+      "basedOn": [],
+      "existingMark": "Plate rearranged at Adrian’s request (t248u): underside and vertical section in the upper part, wood with mushrooms in the lower centre; signed “Grok Imagine”. This source supersedes the typified earlier plate used in contentHash 41c38b5b…, which must not be published. typified source /workspace/jobs/Lentinus_brumalis/plate_source/Lentinus_brumalis_grok_imagine_v3.jpg, 864×1152 RGB JPEG, 309960 bytes, SHA-256 dcfddc2e38dbbbee32bb77489212ec8c5042e4961835f4b9c3515942565fddcb, Exif Orientation none, already on a paper background. typified rightmost signature ink on that source is 45 px from the right edge (only a few tip pixels of the final “e” of Imagine fall inside a 48 px strip), so a centred official 48 px left-and-right trim would clip the signature. The art interior was not regenerated or repainted beyond this typified v3 source. A paper-only margin of 32 px on the right and 48 px on the bottom was added, using typified source-corner paper RGB (243, 223, 190), giving 896×1200 (SHA-256 0e5b9ebab6500756c5650264866947f8107d5942936da63cc89d0950bd824f9f) so that a centred 48 px trim (896−96=800 × 1200, exact 2:3) leaves typified clearance: after pad, source ink is 77 px from the right edge; on the official @1600, typified signature ink luminance is 58–59 px from the right edge and about 165–166 px from the bottom, unclipped. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c), trimPxPerSide 48, artScale 2.0 (2× upscale softness disclosed). Anatomy accepted after the official 1600 multiply: a detached pore-underside view with fine pores in the upper left; a small vertical section in the upper right; and, in the lower centre, a mature tomentose brown cap with a darker centre and a young dark convex fruit body on a mossy birch log. Generous empty margins; no title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten “Grok Imagine” signature is clearly inset in the bottom-right corner and is not clipped by the 48 px trim. Official plate@1600 SHA-256 74aeffb9a852c9e851287a1d4c5bce53e3c733c522cdd091dd532bccc7e8c34f; plate@400 SHA-256 98b8e20cc268711bd65f9a76a6eae4d30018ec9f92f7b525b23972ff6a124f3c. plateCredit author “Adrian Benko (Grok Imagine)”; license “not stated”, matching the typified live Leucocoprinus birnbaumii plate credit license, because no official Grok Imagine license string is sourced."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_1.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/452742683/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_2.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/259656932/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_3.webp",
+      "author": "Vincent B.",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613662773/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_4.webp",
+      "author": "Fraser Higgins",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/357257942/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_brumalis/Lentinus_brumalis_5.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/263084577/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "Lentinus brumalis فطر مسامي صغير قاسٍ رمّي يثمر على خشب الأشجار المتساقطة الميت، ولا سيما على الأغصان المتساقطة من البتولا والزان. يُعثر عليه في الغالب من أواخر الخريف إلى الربيع، وإن كانت الأجسام الثمرية المتآكلة قد تبقى جزءًا كبيرًا من السنة. القبعة الرمادية البنية إلى البنية الداكنة تستند إلى ساق نحيلة مركزية في العادة، والوجه السفلي الشاحب مكتظ بأنابيب دقيقة.",
+      "cap": "القبعة عرضها 2–8 cm، محدبة في البداية ذات حافة ملتفة إلى الداخل، ثم تتسطح أو تنخسف قليلاً، وغالباً بحافة متموجة بعض الشيء. السطح الجاف أملس أو مشعر بدقة شديدة، عادة رمادي بني إلى أصفر بني داكن أو بني داكن، وغالباً مخططٌ نطاقياً؛ وتصبح القبعات الأقدم أشد قتامة. لحم القبعة أبيض وجلدي، سمكه 1–5 mm، ويصلب جداً في الطقس الجاف.",
+      "hymenium": "الأنابيب بيضاء في البداية، مكتظة بمعدل 2–3 في كل mm، وتنحدر قليلاً على الساق. المسام دائرية إلى زاوية قليلاً، مبيضة، وتتحول إلى لون الجلد أو الكريم مع التقدم في العمر. تختلف المصادر في عمق الأنابيب: First Nature يعطي 0,1–0,4 mm، بينما يسجل MushroomExpert أنابيب تصل إلى 3 mm.",
+      "stipe": "الساق مركزية أو منحرفة بعض الشيء، طولها 2–4 cm وسمكها 0,2–0,5 cm، متساوية، جافة، ملساء أو مشعرة بدقة، ومبيضة أو رمادية أو بنية باهتة إلى داكنة. وهي قاسية ولا تسود.",
+      "flesh": "اللحم مبيض، رقيق وقاسٍ جداً، جلدي في القبعة وصلب في الطقس الجاف. الرائحة فطرية خفيفة والطعم غير مميز.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ ملساء وأسطوانية إلى شبه سجقية. First Nature يعطيها 4–7 × 2–2,5 µm؛ وMushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "رمّي على خشب الأشجار المتساقطة الميت، عادة على الأغصان المتساقطة والجذوع والجزوع، وهو شائع خاصة على البتولا والزان. تظهر الأجسام الثمرية من أواخر الخريف إلى نهاية الربيع، غالباً في مجموعات صغيرة على الجذع نفسه، وقد تبقى القبعات القاسية طويلاً بعد توقف إنتاج الأبواغ.",
+      "uses": "غير صالح للأكل. اللحم أقسى وأضأل من أن يكون له قيمة طهوية.",
+      "confusion": "Cerioporus squamosus أكبر بكثير، بقبعات 10–60 cm، وسطح أصفر إلى أسمر مرسوم بحراشف بنية كبيرة، وساق قصيرة تزداد قتامة نحو القاعدة؛ يثمر عادة من الربيع إلى أواخر الصيف على أشجار متساقطة حية أو ميتة، غالباً كرفوف أو طبقات، لا كقبعة صغيرة ذات ساق مركزية على أغصان متساقطة. Polyporus tuberaster فطر مسامي مشابه قمعي الشكل وذو ساق مركزية على خشب المتساقطة، لكن قبعته 5–10 cm ومغطاة بحراشف صغيرة، وقد ينشأ من جسم حجري درني، ويثمر في الصيف والخريف. Polyporus umbellatus يشكل وردة مركبة كبيرة، يصل قطرها إلى 50 cm، من قبعات صغيرة كثيرة قمعية الشكل على ساق قاعدية متفرعة تكراراً، عادة عند قواعد الأشجار المتساقطة أو على جذور تحت أرضية غليظة، وغالباً على البلوط، في الصيف والخريف. Picipes rhizophilus فطر مسامي صغير بقبعة رمادية وقاعدة ساق مسودة ينمو على جذامير أعشاب السهوب، لا على خشب المتساقطة المتساقط.",
+      "notes": "الأحجام المخزونة تتبع First Nature للقبعة (2–8 cm) وMushroomExpert للساق (2–4 × 0,2–0,5 cm)؛ وFirst Nature لا يعطي أبعاد الساق. botany.cz يعطي قبعة 2–7 cm ومساماً نحو 0,5–1 mm؛ وmyko.cz يعطي قبعة 20–60 mm وساقاً 20–60 × 4–8 mm ومساماً 1–3 في كل mm وأنابيباً 1–3 mm. لا تُخزَّن هذه الأرقام. خلاف عمق الأنابيب وحجم الأبواغ بين First Nature وMushroomExpert وارد في حقلي الغشاء الخصيبي وطبعة الأبواغ دون توسيط. موسم الإثمار المخزون من أواخر الخريف إلى الربيع (الشهور 10–5). nahuby.sk يسجل النوع طوال السنة (I–XII)؛ وbotany.cz يبرز فبراير–أبريل وأكتوبر–نوفمبر؛ ويلاحظ MushroomExpert أن الأجسام الثمرية يمكن العثور عليها طوال السنة تقريباً.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Lentinus brumalis е малък, жилав, сапротрофен полипор, който плододава върху мъртва широколистна дървесина, особено върху паднали клони на бреза и бук. Най-често се среща от късна есен до пролет, макар изветрелите плодни тела да могат да се задържат голяма част от годината. Сивокафявата до тъмнокафява шапка седи на тънко, обикновено централно пънче, а бледата долна страна е гъсто покрита с дребни тръбички.",
+      "cap": "Шапката е 2–8 cm широка, отначало изпъкнала с подвит ръб, после се сплесква или става плитко вдлъбната, често с леко вълнист ръб. Сухата повърхност е гола или много фино окосмена, обикновено сивокафява до тъмно жълтокафява или тъмнокафява и често зонирана; по-старите шапки потъмняват значително. Месото на шапката е бяло и кожесто, дебело 1–5 mm, и при сухо време става много твърдо.",
+      "hymenium": "Тръбичките са отначало бели, гъсто разположени по 2–3 на 1 mm, и слизат малко по пънчето. Порите са закръглени до леко ъглести, белезникави и с възрастта стават охра или кремави. Източниците се разминават за дълбочината на тръбичките: First Nature дава 0,1–0,4 mm, а MushroomExpert посочва тръбички до 3 mm.",
+      "stipe": "Пънчето е централно или донякъде ексцентрично, дълго 2–4 cm и дебело 0,2–0,5 cm, равно, сухо, голо или фино окосмено, белезникаво, сивкаво или светло- до тъмнокафяво. То е жилаво и не почернява.",
+      "flesh": "Месото е белезникаво, тънко и много жилаво, в шапката кожесто и при сухо време твърдо. Миризмата е слабо гъбна, а вкусът не е характерен.",
+      "sporePrint": "Споровият прах е бял. Спорите са гладки, цилиндрични до наденичковидни. First Nature ги дава като 4–7 × 2–2,5 µm; MushroomExpert като 6–7 × 1–1,5 µm.",
+      "habitat": "Сапротрофен върху мъртва широколистна дървесина, обикновено върху паднали клони, стволове и пънове, и особено често върху бреза и бук. Плодните тела се появяват от късна есен до края на пролетта, често на малки групи върху същия ствол, а жилавите шапки могат да се задържат дълго след като спрат да образуват спори.",
+      "uses": "Неядлив. Месото е твърде жилаво и незначително, за да има кулинарен интерес.",
+      "confusion": "Cerioporus squamosus е много по-голям, с шапки 10–60 cm, жълта до охра повърхност, покрита с едри кафяви люспи, и късо пънче, което потъмнява към основата; обикновено плододава от пролет до късно лято върху живи или мъртви широколистни дървета, често като конзоли или на етажи, а не като малка шапка с централно пънче върху паднали клони. Polyporus tuberaster е подобен фуниевиден полипор с централно пънче върху широколистна дървесина, но шапката му е 5–10 cm и е покрита с дребни люспи, може да израства от грудковидно склероций и плододава през лятото и есента. Polyporus umbellatus образува голяма сложна розетка до 50 cm в диаметър от много малки фуниевидни шапки върху многократно разклонено базисно пънче, обикновено при основите или върху дебели подземни корени на широколистни дървета, най-често дъбове, през лятото и есента. Picipes rhizophilus е малък полипор със сивкава шапка и чернееща основа на пънчето, който расте върху коренища на степни треви, а не върху паднала широколистна дървесина.",
+      "notes": "Запазените размери следват First Nature за шапката (2–8 cm) и MushroomExpert за пънчето (2–4 × 0,2–0,5 cm); First Nature не дава размери на пънчето. botany.cz дава шапка 2–7 cm и пори около 0,5–1 mm; myko.cz дава шапка 20–60 mm, пънче 20–60 × 4–8 mm, пори 1–3 на 1 mm и тръбички 1–3 mm. Тези числа не се запазват. Различията за дълбочината на тръбичките и размера на спорите между First Nature и MushroomExpert са дадени в полетата химениум и споров прах, без осредняване. Запазеният сезон на плододаване е късна есен до пролет (месеци 10–5). nahuby.sk посочва вида през цялата година (I–XII); botany.cz подчертава февруари–април и октомври–ноември; MushroomExpert отбелязва, че плодни тела могат да се намират почти през цялата година.",
+      "names": [],
+      "sourceUrls": [
+        "https://bg.wikipedia.org/wiki/Късен_полипорус",
+        "https://www.wikidata.org/wiki/Q96895499"
+      ],
+      "label": "Късен полипорус"
+    },
+    "cs": {
+      "description": "Lentinus brumalis je malý, tuhý, saprotrofní choroš, který roste na mrtvém dřevě listnáčů, zvláště na padlých větvích břízy a buku. Nejčastěji se objevuje od pozdního podzimu do jara, ale zvětralé plodnice mohou přetrvávat po velkou část roku. Šedohnědý až tmavohnědý klobouk sedí na tenkém, obvykle středovém třeni a světlá spodní strana je hustě pokryta drobnými rourkami.",
+      "cap": "Klobouk je 2–8 cm široký, zprvu vypouklý s podvinutým okrajem, později zplošťuje nebo se mělce prohlubuje, často s trochu zvlněným okrajem. Suchý povrch je lysý nebo velmi jemně chlupatý, obvykle šedohnědý až tmavě žlutohnědý nebo tmavohnědý a často pásovaný; starší klobouky výrazně tmavnou. Dužnina klobouku je bílá a kožovitá, 1–5 mm silná, a za sucha velmi tvrdne.",
+      "hymenium": "Rourky jsou zprvu bílé, hustě nahloučené po 2–3 na 1 mm, a trochu sbíhají na třeň. Póry jsou okrouhlé až mírně hranaté, bělavé a stárnutím přecházejí do okrové nebo krémové. Zdroje se rozcházejí v hloubce rourek: First Nature uvádí 0,1–0,4 mm, zatímco MushroomExpert uvádí rourky až 3 mm.",
+      "stipe": "Třeň je středový nebo poněkud výstředný, 2–4 cm dlouhý a 0,2–0,5 cm tlustý, válcovitý, suchý, lysý nebo jemně chlupatý, bělavý, šedavý nebo světle až tmavě hnědý. Je tuhý a nečerná.",
+      "flesh": "Dužnina je bělavá, tenká a velmi tuhá, v klobouku kožovitá a za sucha tvrdá. Vůně je slabě houbová a chuť není výrazná.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou hladké, válcovité až uzenkovité. First Nature je uvádí 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofní na mrtvém dřevě listnáčů, obvykle na padlých větvích, kmenech a pařezech, zvláště často na bříze a buku. Plodnice se objevují od pozdního podzimu do konce jara, často v malých skupinkách na témže kmeni, a tuhé klobouky mohou přetrvávat dlouho po skončení tvorby výtrusů.",
+      "uses": "Nejedlý. Dužnina je příliš tuhá a nevýrazná, než aby měla kuchyňský význam.",
+      "confusion": "Cerioporus squamosus je mnohem větší, s klobouky 10–60 cm, žlutým až světle hnědým povrchem pokrytým velkými hnědými šupinami a krátkým třeněm, který směrem k bázi tmavne; obvykle roste na jaře až v pozdním létě na živých nebo mrtvých listnáčích, často jako konzoly nebo v patrech, spíše než jako malý klobouk se středovým třeněm na padlých větvích. Polyporus tuberaster je podobný nálevkovitý choroš se středovým třeněm na dřevě listnáčů, ale jeho klobouk je 5–10 cm a pokrytý drobnými šupinami, může vyrůstat z hlízovitého sklerocia a plodí v létě a na podzim. Polyporus umbellatus tvoří velkou složenou růžici až 50 cm napříč, složenou z mnoha malých nálevkovitých klobouků na opakovaně větveném bazálním třeni, typicky u bází nebo na silných podzemních kořenech listnáčů, nejčastěji dubů, v létě a na podzim. Picipes rhizophilus je malý choroš s šedavým kloboukem a černající bází třeně, který roste na oddencích stepních trav, nikoli na padlém dřevě listnáčů.",
+      "notes": "Uložené rozměry se řídí First Nature pro klobouk (2–8 cm) a MushroomExpert pro třeň (2–4 × 0,2–0,5 cm); First Nature třeň neuvádí. botany.cz uvádí klobouk 2–7 cm a póry asi 0,5–1 mm; myko.cz uvádí klobouk 20–60 mm, třeň 20–60 × 4–8 mm, póry 1–3 na 1 mm a rourky 1–3 mm. Tyto údaje nejsou uloženy. Rozpory v hloubce rourek a ve velikosti výtrusů mezi First Nature a MushroomExpert jsou uvedeny v polích hymenium a výtrusný prach, nikoli zprůměrovány. Uložená doba výskytu je pozdní podzim až jaro (měsíce 10–5). nahuby.sk uvádí druh po celý rok (I–XII); botany.cz zdůrazňuje únor–duben a říjen–listopad; MushroomExpert poznamenává, že plodnice lze nacházet téměř po celý rok.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://botany.cz/cs/polyporus-brumalis/",
+        "https://www.myko.cz/myko-atlas/Polyporus-brumalis/",
+        "https://www.nahuby.sk/atlas-hub/Lentinus-brumalis/trudnik-zimny/choros-poloplastvovy/ID1824"
+      ],
+      "label": "choroš poloplástvový"
+    },
+    "da": {
+      "description": "Lentinus brumalis er en lille, sej, saprotrof poresvamp, der danner frugtlegemer på dødt løvtræ, især på faldne grene af birk og bøg. Den findes oftest fra det sene efterår til foråret, selv om vejrbidte frugtlegemer kan holde sig store dele af året. Den gråbrune til mørkebrune hat sidder på en slank, som regel central stok, og den lyse underside er tæt pakket med bittesmå rør.",
+      "cap": "Hatten er 2–8 cm bred, først hvælvet med indrullet rand, derefter fladtrykt eller lavt nedtrykt, ofte med en noget bølget rand. Den tørre overflade er glat eller meget fint behåret, sædvanligvis gråbrun til mørkt gulbrun eller mørkebrun og ofte zoneret; ældre hatte bliver meget mørkere. Hatkødet er hvidt og læderagtigt, 1–5 mm tykt, og bliver meget hårdt i tørt vejr.",
+      "hymenium": "Rørene er først hvide, tæt pakket med 2–3 pr. mm, og løber lidt ned ad stokken. Porerne er runde til lidt kantede, hvidlige og bliver med alderen buff- eller cremefarvede. Kilderne er uenige om rørenes dybde: First Nature angiver 0,1–0,4 mm, mens MushroomExpert angiver rør op til 3 mm.",
+      "stipe": "Stokken er central eller noget excentrisk, 2–4 cm lang og 0,2–0,5 cm tyk, jævn, tør, glat eller fint behåret, og hvidlig, grålig eller lyst til mørkt brun. Den er sej og bliver ikke sort.",
+      "flesh": "Kødet er hvidligt, tyndt og meget sejt, læderagtigt i hatten og hårdt i tørt vejr. Lugten er svagt svampeagtig, og smagen er ikke karakteristisk.",
+      "sporePrint": "Sporeaftrykket er hvidt. Sporerne er glatte og cylindriske til pølseformede. First Nature angiver dem som 4–7 × 2–2,5 µm; MushroomExpert som 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrof på dødt løvtræ, sædvanligvis på faldne grene, stammer og stubbe, og især hyppigt på birk og bøg. Frugtlegemerne kommer frem fra det sene efterår til slutningen af foråret, ofte i små grupper på samme stamme, og de seje hatte kan blive stående længe efter at de er holdt op med at danne sporer.",
+      "uses": "Uspiselig. Kødet er for sejt og uanseligt til at have kulinarisk interesse.",
+      "confusion": "Cerioporus squamosus er meget større, med hatte på 10–60 cm, en gul til tanfarvet overflade mønstret med store brune skæl og en kort stok, der mørkner mod basis; den fruktificerer sædvanligvis fra forår til sensommer på levende eller dødt løvtræ, ofte som konsoller eller i etager, og ikke som en lille centralt stokket hat på faldne grene. Polyporus tuberaster er en lignende tragtformet, centralt stokket poresvamp på løvtræ, men hatten er 5–10 cm og dækket af små skæl, den kan udgå fra et knoldagtigt sklerotium, og den fruktificerer om sommeren og efteråret. Polyporus umbellatus danner en stor sammensat roset på op til 50 cm i tværsnit af mange små, tragtformede hatte fra en gentagne gange forgrenet basisstok, typisk ved basis eller på store underjordiske rødder af løvtræer, oftest eg, om sommeren og efteråret. Picipes rhizophilus er en lille poresvamp med grålig hat og sortagtig stokbasis, der vokser på jordstængler af steppegræsser, ikke på faldet løvtræ.",
+      "notes": "De gemte mål følger First Nature for hatten (2–8 cm) og MushroomExpert for stokken (2–4 × 0,2–0,5 cm); First Nature angiver ikke stokmål. botany.cz angiver hat 2–7 cm og porer på omkring 0,5–1 mm; myko.cz angiver hat 20–60 mm, stok 20–60 × 4–8 mm, porer 1–3 pr. mm og rør 1–3 mm. Disse tal gemmes ikke. Uenigheder om rørdybde og sporestørrelse mellem First Nature og MushroomExpert står i felterne hymenium og sporeaftryk og gennemsnitliggøres ikke. Den gemte frugtsæson er sent efterår til forår (måneder 10–5). nahuby.sk angiver arten hele året (I–XII); botany.cz fremhæver februar–april og oktober–november; MushroomExpert bemærker, at frugtlegemer næsten kan findes året rundt.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "Vinter-stilkporesvamp"
+    },
+    "de": {
+      "description": "Lentinus brumalis ist ein kleiner, zäher, saprotropher Porling, der auf totem Laubholz fruktifiziert, besonders auf abgefallenen Ästen von Birke und Buche. Er wird am häufigsten vom Spätherbst bis zum Frühling gefunden, obwohl verwitterte Fruchtkörper einen großen Teil des Jahres überdauern können. Der graubraune bis dunkelbraune Hut sitzt auf einem schlanken, meist zentralen Stiel, und die blasse Unterseite ist dicht mit winzigen Röhren besetzt.",
+      "cap": "Der Hut ist 2–8 cm breit, zuerst gewölbt mit eingerolltem Rand, danach abgeflacht oder flach niedergedrückt, oft mit etwas welligem Rand. Die trockene Oberfläche ist kahl oder sehr fein behaart, meist graubraun bis dunkel gelbbraun oder dunkelbraun und oft gezont; ältere Hüte werden deutlich dunkler. Das Hutfleisch ist weiß und lederig, 1–5 mm dick, und wird bei Trockenheit sehr hart.",
+      "hymenium": "Die Röhren sind zuerst weiß, dicht gedrängt mit 2–3 pro mm, und laufen etwas am Stiel herab. Die Poren sind rundlich bis leicht eckig, weißlich und werden im Alter bufffarben oder cremefarben. Die Quellen widersprechen sich bei der Röhrentiefe: First Nature gibt 0,1–0,4 mm an, MushroomExpert dagegen Röhren bis 3 mm.",
+      "stipe": "Der Stiel ist zentral oder etwas exzentrisch, 2–4 cm lang und 0,2–0,5 cm dick, gleichmäßig, trocken, kahl oder fein behaart und weißlich, graulich oder hell- bis dunkelbraun. Er ist zäh und wird nicht schwarz.",
+      "flesh": "Das Fleisch ist weißlich, dünn und sehr zäh, im Hut lederig und bei Trockenheit hart. Der Geruch ist schwach pilzig, der Geschmack nicht besonders.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind glatt und zylindrisch bis würstchenförmig. First Nature gibt sie mit 4–7 × 2–2,5 µm an; MushroomExpert mit 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotroph auf totem Laubholz, meist auf abgefallenen Ästen, Stämmen und Stümpfen, besonders häufig an Birke und Buche. Die Fruchtkörper erscheinen vom Spätherbst bis zum Ende des Frühlings, oft in kleinen Gruppen am selben Stamm, und die zähen Hüte können lange nach dem Ende der Sporenbildung stehen bleiben.",
+      "uses": "Ungenießbar. Das Fleisch ist zu zäh und unscheinbar, um kulinarisch von Interesse zu sein.",
+      "confusion": "Cerioporus squamosus ist viel größer, mit Hüten von 10–60 cm, einer gelben bis lohfarbenen, mit großen braunen Schuppen gemusterten Oberfläche und einem kurzen Stiel, der zur Basis hin dunkler wird; er fruktifiziert meist vom Frühling bis zum Spätsommer an lebenden oder toten Laubbäumen, oft als Konsolen oder in Etagen, nicht als kleiner zentral gestielter Hut auf abgefallenen Ästen. Polyporus tuberaster ist ein ähnlicher trichterförmiger, zentral gestielter Porling auf Laubholz, aber sein Hut ist 5–10 cm groß und mit kleinen Schuppen bedeckt, er kann aus einem knollenartigen Sklerotium entspringen und fruktifiziert im Sommer und Herbst. Polyporus umbellatus bildet eine große zusammengesetzte Rosette von bis zu 50 cm Durchmesser aus vielen kleinen, trichterigen Hüten an einem wiederholt verzweigten basalen Stiel, typischerweise an den Stammbasen oder an starken unterirdischen Wurzeln von Laubbäumen, am häufigsten Eichen, im Sommer und Herbst. Picipes rhizophilus ist ein kleiner Porling mit graublichem Hut und schwärzlicher Stielbasis, der an den Rhizomen von Steppengräsern wächst, nicht auf gefallenem Laubholz.",
+      "notes": "Die gespeicherten Maße folgen First Nature für den Hut (2–8 cm) und MushroomExpert für den Stiel (2–4 × 0,2–0,5 cm); First Nature gibt keine Stielmaße an. botany.cz gibt den Hut mit 2–7 cm und Poren von etwa 0,5–1 mm an; myko.cz gibt Hut 20–60 mm, Stiel 20–60 × 4–8 mm, Poren 1–3 pro mm und Röhren 1–3 mm an. Diese Zahlen werden nicht gespeichert. Widersprüche zur Röhrentiefe und Sporengröße zwischen First Nature und MushroomExpert stehen in den Feldern Hymenium und Sporenpulver und werden nicht gemittelt. Die gespeicherte Fruktifikationszeit ist Spätherbst bis Frühling (Monate 10–5). nahuby.sk führt die Art das ganze Jahr (I–XII); botany.cz betont Februar–April und Oktober–November; MushroomExpert merkt an, dass Fruchtkörper fast das ganze Jahr zu finden sind.",
+      "names": [
+        "Winter-Porling",
+        "Winterporling"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://de.wikipedia.org/wiki/Winter-Stielporling",
+        "https://www.wikidata.org/wiki/Q96895499"
+      ],
+      "label": "Winter-Stielporling"
+    },
+    "en": {
+      "description": "Lentinus brumalis is a small, tough, saprobic polypore that fruits on dead deciduous wood, especially fallen branches of birch and beech. It is most often found from late autumn through spring, though weathered fruit bodies can persist for much of the year. The grey-brown to dark brown cap sits on a slender, usually central stem, and the pale underside is densely packed with tiny tubes.",
+      "cap": "The cap is 2–8 cm across, at first convex with an inrolled margin, then flattening or becoming shallowly depressed, often with a somewhat wavy edge. The dry surface is bald or very finely hairy, usually grey-brown to dark yellowish brown or dark brown, and often zonate; older caps become much darker. Cap flesh is white and leathery, 1–5 mm thick, and becomes very hard when dry.",
+      "hymenium": "The tubes are white at first, densely packed at 2–3 per mm, and run slightly down the stem. The pores are circular to slightly angular, whitish, and turn buff or cream as they age. Sources disagree on tube depth: First Nature gives 0.1–0.4 mm, while MushroomExpert records tubes to 3 mm.",
+      "stipe": "The stem is central or somewhat eccentric, 2–4 cm long and 0.2–0.5 cm thick, equal, dry, bald or finely hairy, and whitish, greyish or pale to dark brown. It is tough and does not become black.",
+      "flesh": "The flesh is whitish, thin and very tough, leathery in the cap and hard in dry weather. The odour is faintly mushroomy and the taste is not distinctive.",
+      "sporePrint": "The spore print is white. Spores are smooth and cylindrical to sausage-shaped. First Nature gives them as 4–7 × 2–2.5 µm; MushroomExpert gives 6–7 × 1–1.5 µm.",
+      "habitat": "Saprobic on dead hardwood, usually fallen branches, logs and stumps of deciduous trees, and especially frequent on birch and beech. Fruit bodies appear from late autumn through to the end of spring, often in small groups on the same log, and the tough caps can persist long after they have stopped producing spores.",
+      "uses": "Inedible. The flesh is too tough and insubstantial to be of culinary interest.",
+      "confusion": "Cerioporus squamosus is much larger, with caps 10–60 cm across, a yellow to tan surface patterned with large brown scales, and a short stem that darkens towards the base; it usually fruits in spring to late summer on living or dead hardwoods, often as brackets or tiers rather than as a small central-stemmed cap on fallen branches. Polyporus tuberaster is a similar funnel-shaped, central-stemmed polypore on deciduous wood, but its cap is 5–10 cm and covered in small scales, it may arise from a tuber-like sclerotium, and it fruits in summer and autumn. Polyporus umbellatus forms a large compound rosette, up to 50 cm across, of many small funnelled caps from a repeatedly branched basal stem, typically at the bases or on large underground roots of deciduous trees, most often oaks, in summer and autumn. Picipes rhizophilus is a small polypore with a greyish cap and a blackish stem base that grows on the rhizomes of steppe grasses, not on fallen hardwood.",
+      "notes": "Stored sizes follow First Nature for the cap (2–8 cm) and MushroomExpert for the stem (2–4 × 0.2–0.5 cm); First Nature does not give a stem size. botany.cz gives cap 2–7 cm and pores about 0.5–1 mm; myko.cz gives cap 20–60 mm, stem 20–60 × 4–8 mm, pores 1–3 per mm and tubes 1–3 mm. Those figures are not stored. Tube depth and spore size disagreements between First Nature and MushroomExpert are given in the hymenium and spore-print fields rather than averaged. The stored fruiting season is late autumn through spring (months 10–5). nahuby.sk records the species throughout the year (I–XII); botany.cz emphasises February–April and October–November; MushroomExpert notes that fruit bodies can be found nearly year-round.",
+      "names": [
+        "Winter Polypore"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/polyporus-brumalis.php",
+        "https://www.mushroomexpert.com/polyporus_brumalis.html",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=543133",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=543133",
+        "https://www.nahuby.sk/atlas-hub/Lentinus-brumalis/trudnik-zimny/choros-poloplastvovy/ID1824",
+        "https://botany.cz/cs/polyporus-brumalis/",
+        "https://fotonet.sk/atlas/fungi_huby/lentinus-brumalis",
+        "https://www.myko.cz/myko-atlas/Polyporus-brumalis/",
+        "https://www.englishfungi.org/Species/Lentinus%20brumalis",
+        "https://api.gbif.org/v1/species/7838425",
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.gbif.org/v1/species/7838425/synonyms",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://www.wikidata.org/wiki/Q96895499",
+        "https://en.wikipedia.org/wiki/Lentinus_brumalis",
+        "https://www.inaturalist.org/taxa/947949-Lentinus-brumalis",
+        "https://www.first-nature.com/fungi/polyporus-squamosus.php",
+        "https://www.first-nature.com/fungi/polyporus-tuberaster.php",
+        "https://www.first-nature.com/fungi/polyporus-umbellatus.php",
+        "https://redlist.info/iucn/species_view/150169",
+        "https://species.wikimedia.org/wiki/Polyporus_brumalis"
+      ],
+      "label": "winter polypore"
+    },
+    "es": {
+      "description": "Lentinus brumalis es un poliporo pequeño, correoso y saprótrofo que fructifica en madera muerta de planifolios, especialmente en ramas caídas de abedul y haya. Se encuentra sobre todo desde finales de otoño hasta la primavera, aunque los carpóforos alterados pueden persistir gran parte del año. El sombrero pardo grisáceo a pardo oscuro se asienta sobre un pie delgado, por lo general central, y la cara inferior pálida está densamente ocupada por tubitos diminutos.",
+      "cap": "El sombrero mide 2–8 cm de diámetro, al principio convexo con el margen enrollado, después aplanado o ligeramente deprimido, a menudo con el borde algo ondulado. La superficie seca es glabra o muy finamente velosa, por lo general pardo grisácea a pardo amarillento oscuro o pardo oscuro, y a menudo zonada; los sombreros viejos se oscurecen mucho. La carne del sombrero es blanca y correosa, de 1–5 mm de grosor, y se vuelve muy dura en tiempo seco.",
+      "hymenium": "Los tubos son al principio blancos, densamente apiñados a razón de 2–3 por mm, y descienden un poco por el pie. Los poros son circulares a ligeramente angulosos, blanquecinos, y pasan a ante o crema al envejecer. Las fuentes discrepan sobre la profundidad de los tubos: First Nature indica 0,1–0,4 mm, mientras que MushroomExpert registra tubos de hasta 3 mm.",
+      "stipe": "El pie es central o algo excéntrico, de 2–4 cm de largo y 0,2–0,5 cm de grosor, igual, seco, glabro o finamente veloso, y blanquecino, grisáceo o pardo claro a oscuro. Es correoso y no se ennegrece.",
+      "flesh": "La carne es blanquecina, delgada y muy correosa, correosa en el sombrero y dura en tiempo seco. El olor es débilmente fúngico y el sabor no es distintivo.",
+      "sporePrint": "La esporada es blanca. Las esporas son lisas y cilíndricas a alantoides. First Nature las da como 4–7 × 2–2,5 µm; MushroomExpert como 6–7 × 1–1,5 µm.",
+      "habitat": "Saprótrofo sobre madera muerta de planifolios, habitualmente en ramas caídas, troncos y tocones, y especialmente frecuente en abedul y haya. Los carpóforos aparecen desde finales de otoño hasta el final de la primavera, a menudo en pequeños grupos sobre el mismo tronco, y los sombreros correosos pueden persistir mucho después de dejar de producir esporas.",
+      "uses": "No comestible. La carne es demasiado correosa e insubstancial para tener interés culinario.",
+      "confusion": "Cerioporus squamosus es mucho mayor, con sombreros de 10–60 cm, una superficie amarilla a ante marcada con grandes escamas pardas y un pie corto que se oscurece hacia la base; suele fructificar de primavera a finales de verano en planifolios vivos o muertos, a menudo como ménsulas o en pisos, y no como un sombrero pequeño de pie central en ramas caídas. Polyporus tuberaster es un poliporo similar, infundibuliforme y de pie central, sobre madera de planifolios, pero su sombrero mide 5–10 cm y está cubierto de escamas pequeñas; puede surgir de un esclerocio tuberiforme y fructifica en verano y otoño. Polyporus umbellatus forma una gran roseta compuesta, de hasta 50 cm de diámetro, de muchos sombreros pequeños infundibuliformes sobre un pie basal ramificado repetidamente, por lo general en la base o en raíces subterráneas gruesas de planifolios, sobre todo robles, en verano y otoño. Picipes rhizophilus es un poliporo pequeño de sombrero grisáceo y base del pie negruzca que crece en los rizomas de gramíneas esteparias, no en madera caída de planifolios.",
+      "notes": "Los tamaños almacenados siguen a First Nature para el sombrero (2–8 cm) y a MushroomExpert para el pie (2–4 × 0,2–0,5 cm); First Nature no da medidas del pie. botany.cz da un sombrero de 2–7 cm y poros de unos 0,5–1 mm; myko.cz da sombrero 20–60 mm, pie 20–60 × 4–8 mm, poros 1–3 por mm y tubos 1–3 mm. Esas cifras no se almacenan. Las discrepancias sobre la profundidad de los tubos y el tamaño de las esporas entre First Nature y MushroomExpert figuran en los campos himenio y esporada, sin promediarse. La temporada de fructificación almacenada va de finales de otoño a la primavera (meses 10–5). nahuby.sk registra la especie todo el año (I–XII); botany.cz destaca febrero–abril y octubre–noviembre; MushroomExpert indica que los carpóforos pueden encontrarse casi todo el año.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Lentinus brumalis on väike, sitke, saprotroofne torik, mis viljub surnud lehtpuudel, eriti kase ja pöögi langenud okstel. Teda leitakse kõige sagedamini hilissügisest kevadeni, kuigi ilmastunud viljakehad võivad püsida suure osa aastast. Hallikaspruun kuni tumepruun kübar istub saledal, tavaliselt kesksel jalal ning hele alakülg on tihedalt täidetud pisikeste torukestega.",
+      "cap": "Kübar on 2–8 cm lai, algul kumer sisserullunud servaga, hiljem lapik või madalalt lohkunud, sageli veidi lainelise servaga. Kuiv pind on paljas või väga peenelt karvane, tavaliselt hallikaspruun kuni tume kollakaspruun või tumepruun ja sageli võõdiline; vanemad kübarad tumenevad märgatavalt. Kübara liha on valge ja nahkjas, 1–5 mm paksune, ning kuivaga muutub väga kõvaks.",
+      "hymenium": "Torukesed on algul valged, tihedalt 2–3 mm kohta, ja jooksevad veidi jalale alla. Poorid on ümmargused kuni veidi nurgelised, valkjad ning vananedes muutuvad beežikaks või kreemikaks. Allikad ei nõustu torukeste sügavuses: First Nature annab 0,1–0,4 mm, MushroomExpert aga torukesi kuni 3 mm.",
+      "stipe": "Jalg on keskne või mõnevõrra ekstsentriline, 2–4 cm pikk ja 0,2–0,5 cm jäme, ühtlane, kuiv, paljas või peenelt karvane ning valkjas, hallikas või hele- kuni tumepruun. See on sitke ega muutu mustaks.",
+      "flesh": "Liha on valkjas, õhuke ja väga sitke, kübaras nahkjas ja kuiva ilmaga kõva. Lõhn on nõrgalt seeneline ning maitse ei ole iseloomulik.",
+      "sporePrint": "Eospihustus on valge. Eosed on siledad, silindrilised kuni vorstjad. First Nature annab need 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotroofne surnud lehtpuudel, tavaliselt langenud okstel, tüvedel ja kändudel, ning eriti sageli kasel ja pöögil. Viljakehad ilmuvad hilissügisest kevade lõpuni, sageli väikeste rühmadena samal tüvel, ning sitked kübarad võivad püsida kaua pärast eoste moodustamise lõppu.",
+      "uses": "Mittesöödav. Liha on liiga sitke ja väheütlev, et olla kulinaarselt huvipakkuv.",
+      "confusion": "Cerioporus squamosus on palju suurem, kübaratega 10–60 cm, kollase kuni pruunikaskollase pinnaga, millel on suured pruunid soomused, ja lühikese jalaga, mis tumeneb aluse suunas; ta viljub tavaliselt kevadest hilissuveni elavatel või surnud lehtpuudel, sageli konsoolide või ridadena, mitte väikese keskjalgse kübarana langenud okstel. Polyporus tuberaster on sarnane lehterjas, keskjalgne torik lehtpuudel, kuid tema kübar on 5–10 cm ja kaetud väikeste soomustega, ta võib kasvada muguljast sklerootiumist ning viljub suvel ja sügisel. Polyporus umbellatus moodustab suure, kuni 50 cm läbimõõduga liitroseti paljudest väikestest lehterjatest kübaratest korduvalt haruneval tüvijaal, tüüpiliselt lehtpuude tüvealustel või jämedatel maa-alustel juurtel, kõige sagedamini tammel, suvel ja sügisel. Picipes rhizophilus on väike torik hallika kübara ja mustjas jalaalusega, mis kasvab stepirohtude risoomidel, mitte langenud lehtpuudel.",
+      "notes": "Salvestatud mõõdud järgivad First Nature’t kübara osas (2–8 cm) ja MushroomExperti jala osas (2–4 × 0,2–0,5 cm); First Nature ei anna jala mõõte. botany.cz annab kübaraks 2–7 cm ja poorideks umbes 0,5–1 mm; myko.cz annab kübaraks 20–60 mm, jalaks 20–60 × 4–8 mm, poorideks 1–3 mm kohta ja torukesteks 1–3 mm. Neid arve ei salvestata. First Nature’i ja MushroomExperti erimeelsused torukeste sügavuse ja eoste suuruse kohta on toodud hymeniumi ja eospihustuse väljades, neid ei keskmistata. Salvestatud viljahooaeg on hilissügisest kevadeni (kuud 10–5). nahuby.sk märgib liiki aastaringselt (I–XII); botany.cz rõhutab veebruari–aprilli ja oktoobrit–novembrit; MushroomExpert märgib, et viljakehi võib leida peaaegu aastaringselt.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Silmtorik"
+      ],
+      "label": "silmtorik"
+    },
+    "fa": {
+      "description": "Lentinus brumalis پلی‌پور کوچک، سخت و ساپروتروف است که روی چوب مرده درختان پهن‌برگ، به‌ویژه شاخه‌های افتادهٔ توس و راش، میوه می‌دهد. بیشتر از اواخر پاییز تا بهار یافت می‌شود، هرچند اندام‌های میوه‌ای فرسوده ممکن است بخش بزرگی از سال باقی بمانند. کلاهک خاکستری‌قهوه‌ای تا قهوه‌ای تیره روی پایهٔ باریک و معمولاً مرکزی می‌نشیند و سطح زیرین کم‌رنگ با لوله‌های ریز به‌طور فشرده پوشیده است.",
+      "cap": "کلاهک ۲–۸ cm پهنا دارد، نخست محدب با حاشیهٔ پیچ‌خورده به درون، سپس پهن یا کم‌عمق فرورفته می‌شود و اغلب حاشیهٔ کمی موج‌دار دارد. سطح خشک برهنه یا بسیار ریزکرک است، معمولاً خاکستری‌قهوه‌ای تا زردقهوه‌ای تیره یا قهوه‌ای تیره و اغلب نواربندی‌شده؛ کلاهک‌های کهنه‌تر بسیار تیره‌تر می‌شوند. گوشت کلاهک سفید و چرمی، به ضخامت ۱–۵ mm است و در هوای خشک بسیار سخت می‌شود.",
+      "hymenium": "لوله‌ها نخست سفیدند، با تراکم ۲–۳ در هر mm، و کمی روی پایه پایین می‌روند. منافذ دایره‌ای تا اندکی زاویه‌دار، سفیدک‌اند و با پیری به رنگ نخودی یا کرم درمی‌آیند. منابع در عمق لوله اختلاف دارند: First Nature مقدار ۰٫۱–۰٫۴ mm را می‌دهد، در حالی که MushroomExpert لوله‌ها را تا ۳ mm ثبت می‌کند.",
+      "stipe": "پایه مرکزی یا اندکی خارج از مرکز است، ۲–۴ cm طول و ۰٫۲–۰٫۵ cm ضخامت دارد، یکنواخت، خشک، برهنه یا ریزکرک، و سفیدک، خاکستری یا قهوه‌ای روشن تا تیره است. سخت است و سیاه نمی‌شود.",
+      "flesh": "گوشت سفیدک، نازک و بسیار سخت است، در کلاهک چرمی و در هوای خشک سفت. بو اندکی قارچی است و طعم مشخص نیست.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها صاف و استوانه‌ای تا سوسیس‌مانندند. First Nature آنها را ۴–۷ × ۲–۲٫۵ µm می‌دهد؛ MushroomExpert ۶–۷ × ۱–۱٫۵ µm.",
+      "habitat": "ساپروتروف روی چوب مردهٔ پهن‌برگان، معمولاً روی شاخه‌های افتاده، تنه‌ها و کنده‌ها، و به‌ویژه فراوان روی توس و راش. اندام‌های میوه‌ای از اواخر پاییز تا پایان بهار ظاهر می‌شوند، اغلب در گروه‌های کوچک روی همان تنه، و کلاهک‌های سخت می‌توانند مدت‌ها پس از توقف تولید هاگ باقی بمانند.",
+      "uses": "غیرخوراکی. گوشت بیش از حد سخت و ناچیز است که ارزش آشپزی داشته باشد.",
+      "confusion": "Cerioporus squamosus بسیار بزرگ‌تر است، با کلاهک‌های ۱۰–۶۰ cm، سطحی زرد تا نخودی که با پولک‌های قهوه‌ای بزرگ نقش دارد و پایه‌ای کوتاه که به سوی قاعده تیره‌تر می‌شود؛ معمولاً از بهار تا اواخر تابستان روی پهن‌برگان زنده یا مرده میوه می‌دهد، اغلب به‌صورت طاقچه یا طبقاتی، نه به‌صورت کلاهک کوچک با پایهٔ مرکزی روی شاخه‌های افتاده. Polyporus tuberaster پلی‌پور مشابه قیفی‌شکل با پایهٔ مرکزی روی چوب پهن‌برگ است، اما کلاهک آن ۵–۱۰ cm و پوشیده از پولک‌های کوچک است، ممکن است از اسکلروت غده‌مانند برآید و در تابستان و پاییز میوه دهد. Polyporus umbellatus رزت مرکب بزرگی تا ۵۰ cm قطر از کلاهک‌های قیفی کوچک بسیار روی پایهٔ قاعده‌ای بارها منشعب می‌سازد، معمولاً در پای درختان پهن‌برگ یا روی ریشه‌های زیرزمینی ستبر، بیش از همه بلوط، در تابستان و پاییز. Picipes rhizophilus پلی‌پور کوچکی با کلاهک خاکستری و قاعدهٔ پایهٔ سیاه‌فام است که روی ریزوم علف‌های استپی می‌روید، نه روی چوب افتادهٔ پهن‌برگ.",
+      "notes": "اندازه‌های ذخیره‌شده برای کلاهک از First Nature (۲–۸ cm) و برای پایه از MushroomExpert (۲–۴ × ۰٫۲–۰٫۵ cm) پیروی می‌کنند؛ First Nature اندازهٔ پایه را نمی‌دهد. botany.cz کلاهک ۲–۷ cm و منافذ حدود ۰٫۵–۱ mm را می‌دهد؛ myko.cz کلاهک ۲۰–۶۰ mm، پایه ۲۰–۶۰ × ۴–۸ mm، منافذ ۱–۳ در هر mm و لوله‌های ۱–۳ mm را می‌دهد. این ارقام ذخیره نمی‌شوند. اختلاف عمق لوله و اندازهٔ هاگ میان First Nature و MushroomExpert در میدان‌های هیمنیوم و اثر هاگ آمده و میانگین گرفته نمی‌شود. فصل میوه‌دهی ذخیره‌شده از اواخر پاییز تا بهار است (ماه‌های ۱۰–۵). nahuby.sk گونه را در تمام سال (I–XII) ثبت می‌کند؛ botany.cz بر فوریه–آوریل و اکتبر–نوامبر تأکید دارد؛ MushroomExpert یادآور می‌شود که اندام‌های میوه‌ای تقریباً در تمام سال یافت می‌شوند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Lentinus brumalis on pieni, sitkeä, saprotrofinen kääpä, joka kasvaa kuolleella lehtipuulla, etenkin koivun ja pyökin maahan pudonneilla oksilla. Sitä tavataan useimmiten myöhäissyksystä kevääseen, vaikka rapistuneet itiöemät voivat säilyä suuren osan vuotta. Harmaanruskea tai tummanruskea lakki istuu hoikan, tavallisesti keskellä olevan jalan päällä, ja vaalea alapinta on tiheästi pienten pillien peitossa.",
+      "cap": "Lakki on 2–8 cm leveä, aluksi kupera sisäänkiertyneellä reunalla, myöhemmin litistynyt tai matalasti painunut, usein hieman aaltoilevalla reunalla. Kuiva pinta on paljas tai hyvin hienokarvainen, tavallisesti harmaanruskea tai tumman kellanruskea tai tummanruskea ja usein vyöhykkeinen; vanhemmat lakit tummuvat selvästi. Lakin malto on valkoista ja nahkamaista, 1–5 mm paksua, ja kuivana se kovettuu hyvin.",
+      "hymenium": "Pillit ovat aluksi valkoisia, tiheässä 2–3 millimetrillä, ja ne juoksevat hieman jalkaa pitkin alas. Huokoset ovat pyöreitä tai hieman kulmikkaita, vaaleita ja muuttuvat vanhetessaan buff- tai kermanvärisiksi. Lähteet ovat eri mieltä pillien syvyydestä: First Nature antaa 0,1–0,4 mm, MushroomExpert taas pillejä aina 3 mm asti.",
+      "stipe": "Jalka on keskinen tai hieman epäkeskinen, 2–4 cm pitkä ja 0,2–0,5 cm paksu, tasapaksu, kuiva, paljas tai hienokarvainen sekä vaalea, harmahtava tai vaalean- tai tummanruskea. Se on sitkeä eikä mustu.",
+      "flesh": "Malto on vaaleaa, ohutta ja hyvin sitkeää, lakissa nahkamaista ja kuivalla säällä kovaa. Haju on heikosti sienenomainen, maku ei ole erikoinen.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat sileitä ja lieriömäisiä tai makkaramaisia. First Nature antaa ne 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofinen kuolleella lehtipuulla, tavallisesti pudonneilla oksilla, rungoilla ja kannoilla, ja erityisen usein koivulla ja pyökillä. Itiöemät ilmestyvät myöhäissyksystä kevään loppuun, usein pieninä ryhminä samalla rungolla, ja sitkeät lakit voivat pysyä kauan sen jälkeen, kun itiöiden muodostus on päättynyt.",
+      "uses": "Syötäväksi kelpaamaton. Malto on liian sitkeää ja vähäpätöistä ollakseen kulinaarisesti kiinnostavaa.",
+      "confusion": "Cerioporus squamosus on paljon kookkaampi, lakit 10–60 cm, keltainen tai tan-värinen pinta suurten ruskeiden suomujen kuvioima ja lyhyt jalka, joka tummenee tyveä kohti; se hedelmöityy tavallisesti keväästä loppukesään elävällä tai kuolleella lehtipuulla, usein konsolina tai kerroksina, ei pienenä keskisjalkaisena lakkina pudonneilla oksilla. Polyporus tuberaster on samantapainen suppilomainen, keskisjalkainen kääpä lehtipuulla, mutta sen lakki on 5–10 cm ja pienten suomujen peitossa, se voi kasvaa mukulamaisesta sklerotiosta, ja se hedelmöityy kesällä ja syksyllä. Polyporus umbellatus muodostaa suuren, jopa 50 cm leveän yhdistelmäruusukkeen monista pienistä suppilomaisista lakeista toistuvasti haaroittuneessa tyvijalassa, tyypillisesti lehtipuiden tyvillä tai paksuilla maanalaisilla juurilla, useimmiten tammilla, kesällä ja syksyllä. Picipes rhizophilus on pieni kääpä, jolla on harmahtava lakki ja mustahko jalantyvi, ja se kasvaa aroheinien juurakoilla, ei pudonneella lehtipuulla.",
+      "notes": "Tallennetut mitat noudattavat First Naturea lakille (2–8 cm) ja MushroomExpertia jalalle (2–4 × 0,2–0,5 cm); First Nature ei anna jalan mittoja. botany.cz antaa lakin 2–7 cm ja huokoset noin 0,5–1 mm; myko.cz antaa lakin 20–60 mm, jalan 20–60 × 4–8 mm, huokoset 1–3 millimetrillä ja pillit 1–3 mm. Näitä lukuja ei tallenneta. First Naturen ja MushroomExpertin erimielisyydet pillien syvyydestä ja itiöiden koosta on merkitty hymenium- ja itiöpölykenttiin, niitä ei keskiarvoisteta. Tallennettu hedelmöityskausi on myöhäissyksy–kevät (kuukaudet 10–5). nahuby.sk ilmoittaa lajin ympäri vuoden (I–XII); botany.cz korostaa helmi–huhtikuuta ja loka–marraskuuta; MushroomExpert huomauttaa, että itiöemiä voi löytyä lähes ympäri vuoden.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://www.wikidata.org/wiki/Q96895499"
+      ],
+      "label": "talvikääpä"
+    },
+    "fr": {
+      "description": "Lentinus brumalis est un petit polypore coriace et saprotrophe qui fructifie sur le bois mort de feuillus, surtout sur les branches tombées de bouleau et de hêtre. On le trouve surtout de la fin de l'automne jusqu'au printemps, bien que des sporophores altérés puissent persister une grande partie de l'année. Le chapeau gris-brun à brun foncé est porté par un stipe grêle, généralement central, et la face inférieure pâle est densément occupée par de minuscules tubes.",
+      "cap": "Le chapeau mesure 2–8 cm de diamètre, d'abord convexe à marge enroulée, puis s'aplatissant ou devenant légèrement déprimé, souvent à bord un peu ondulé. La surface sèche est glabre ou très finement velue, généralement gris-brun à jaune-brun foncé ou brun foncé, souvent zonée ; les chapeaux âgés deviennent beaucoup plus foncés. La chair du chapeau est blanche et coriace, épaisse de 1–5 mm, et devient très dure par temps sec.",
+      "hymenium": "Les tubes sont d'abord blancs, densément serrés à raison de 2–3 par mm, et descendent un peu le long du stipe. Les pores sont circulaires à légèrement anguleux, blanchâtres, et passent au chamois ou à la crème en vieillissant. Les sources divergent sur la profondeur des tubes : First Nature indique 0,1–0,4 mm, tandis que MushroomExpert mentionne des tubes atteignant 3 mm.",
+      "stipe": "Le stipe est central ou un peu excentré, long de 2–4 cm et épais de 0,2–0,5 cm, égal, sec, glabre ou finement velu, et blanchâtre, grisâtre ou brun pâle à foncé. Il est coriace et ne noircit pas.",
+      "flesh": "La chair est blanchâtre, mince et très coriace, cuiracée dans le chapeau et dure par temps sec. L'odeur est faiblement fongique et la saveur n'est pas caractéristique.",
+      "sporePrint": "La sporée est blanche. Les spores sont lisses, cylindriques à allantoïdes. First Nature les donne comme 4–7 × 2–2,5 µm ; MushroomExpert comme 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrophe sur le bois mort de feuillus, habituellement sur branches tombées, troncs et souches, et surtout fréquent sur le bouleau et le hêtre. Les sporophores apparaissent de la fin de l'automne jusqu'à la fin du printemps, souvent en petits groupes sur le même tronc, et les chapeaux coriaces peuvent persister longtemps après l'arrêt de la sporulation.",
+      "uses": "Non comestible. La chair est trop coriace et trop mince pour présenter un intérêt culinaire.",
+      "confusion": "Cerioporus squamosus est beaucoup plus grand, avec des chapeaux de 10–60 cm, une surface jaune à fauve ornée de grandes écailles brunes et un stipe court qui s'assombrit vers la base ; il fructifie généralement du printemps à la fin de l'été sur des feuillus vivants ou morts, souvent en consoles ou en étages, plutôt que comme un petit chapeau à stipe central sur des branches tombées. Polyporus tuberaster est un polypore similaire, infundibuliforme, à stipe central, sur bois de feuillus, mais son chapeau mesure 5–10 cm et est couvert de petites écailles ; il peut naître d'un sclérote tubéreux et fructifie en été et en automne. Polyporus umbellatus forme une grande rosette composée, jusqu'à 50 cm de diamètre, de nombreux petits chapeaux en entonnoir portés par un stipe basal ramifié à plusieurs reprises, typiquement à la base ou sur de grosses racines souterraines de feuillus, le plus souvent des chênes, en été et en automne. Picipes rhizophilus est un petit polypore à chapeau grisâtre et base du stipe noirâtre, qui pousse sur les rhizomes de graminées steppiques, et non sur le bois mort de feuillus tombé.",
+      "notes": "Les tailles retenues suivent First Nature pour le chapeau (2–8 cm) et MushroomExpert pour le stipe (2–4 × 0,2–0,5 cm) ; First Nature ne donne pas de dimensions du stipe. botany.cz donne un chapeau de 2–7 cm et des pores d'environ 0,5–1 mm ; myko.cz donne un chapeau de 20–60 mm, un stipe de 20–60 × 4–8 mm, des pores de 1–3 par mm et des tubes de 1–3 mm. Ces chiffres ne sont pas retenus. Les désaccords sur la profondeur des tubes et la taille des spores entre First Nature et MushroomExpert figurent dans les champs hyménium et sporée, sans moyenne. La saison de fructification retenue va de la fin de l'automne au printemps (mois 10–5). nahuby.sk indique l'espèce toute l'année (I–XII) ; botany.cz souligne février–avril et octobre–novembre ; MushroomExpert note que l'on peut trouver des sporophores presque toute l'année.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://fr.wikipedia.org/wiki/Polypore_d'hiver"
+      ],
+      "label": "Polypore d'hiver"
+    },
+    "he": {
+      "description": "Lentinus brumalis הוא נקובית קטנה, קשה וספרוטרופית, הפורייה על עץ נשיר מת, במיוחד על ענפים שנשרו של שדר ואשור. היא נמצאת לרוב מסוף הסתיו עד האביב, אף שגופי פרי בלויים יכולים להישאר חלק גדול מן השנה. הכובע האפור-חום עד החום הכהה יושב על רגל דקה, בדרך כלל מרכזית, והצד התחתון הבהיר מכוסה בצפיפות בצינוריות זעירות.",
+      "cap": "הכובע בקוטר 2–8 cm, תחילה קמור ושוליו מגולגלים פנימה, אחר כך משתטח או נעשה שקוע במקצת, לעיתים קרובות עם שוליים גליים במקצת. פני השטח היבשים קירחים או שעירים דק מאוד, בדרך כלל אפור-חום עד צהוב-חום כהה או חום כהה, ולעיתים קרובות מזוהים; כובעים ישנים מחשיכים מאוד. בשר הכובע לבן ועורי, בעובי 1–5 mm, ובתנאי יובש הוא מתקשה מאוד.",
+      "hymenium": "הצינוריות לבנות תחילה, צפופות בשיעור 2–3 ל־mm, ויורדות מעט לאורך הרגל. הנקבים עגולים עד זוויתיים מעט, לבנבנים, ובהזדקנותם הופכים לצבע באף או קרם. המקורות חלוקים לגבי עומק הצינוריות: First Nature נותן 0,1–0,4 mm, ואילו MushroomExpert רושם צינוריות עד 3 mm.",
+      "stipe": "הרגל מרכזית או מעט אקסצנטרית, באורך 2–4 cm ובעובי 0,2–0,5 cm, שווה, יבשה, קירחת או שעירה דק, ולבנבנה, אפרפרה או חומה בהירה עד כהה. היא קשה ואינה משחירה.",
+      "flesh": "הבשר לבנבן, דק וקשה מאוד, עורי בכובע וקשה במזג אוויר יבש. הריח פטרייתי חלש והטעם אינו ייחודי.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים חלקים, גליליים עד דמויי נקניק. First Nature נותן אותם כ־4–7 × 2–2,5 µm; MushroomExpert כ־6–7 × 1–1,5 µm.",
+      "habitat": "ספרוטרופי על עץ נשיר מת, בדרך כלל על ענפים שנשרו, גזעים וגדמים, ובמיוחד שכיח על שדר ואשור. גופי הפרי מופיעים מסוף הסתיו עד סוף האביב, לעיתים קרובות בקבוצות קטנות על אותו גזע, והכובעים הקשים יכולים להישאר זמן רב לאחר שהפסיקו לייצר נבגים.",
+      "uses": "בלתי אכיל. הבשר קשה ודל מדי מכדי שיהיה לו ערך קולינרי.",
+      "confusion": "Cerioporus squamosus גדול בהרבה, עם כובעים של 10–60 cm, משטח צהוב עד חום-צהבהב המעוטר בקשקשים חומים גדולים, ורגל קצרה המחשיכה כלפי הבסיס; הוא פורה בדרך כלל מהאביב עד סוף הקיץ על עצים נשירים חיים או מתים, לעיתים קרובות כמדפים או בקומות, ולא ככובע קטן בעל רגל מרכזית על ענפים שנשרו. Polyporus tuberaster הוא נקובית דומה, דמוית משפך ובעלת רגל מרכזית, על עץ נשיר, אך כובעו 5–10 cm ומכוסה בקשקשים קטנים, הוא עשוי לצמוח מסקלרוטיום דמוי פקעת, והוא פורה בקיץ ובסתיו. Polyporus umbellatus יוצר שושנה מורכבת גדולה, עד 50 cm בקוטר, של כובעים קטנים רבים דמויי משפך על רגל בסיסית מסועפת שוב ושוב, בדרך כלל בבסיסי עצים נשירים או על שורשים תת-קרקעיים עבים, לרוב אלונים, בקיץ ובסתיו. Picipes rhizophilus הוא נקובית קטנה עם כובע אפרפר ובסיס רגל שחרחר, הגדלה על קני שורש של עשבי ערבה, ולא על עץ נשיר שנשר.",
+      "notes": "המידות השמורות עוקבות אחר First Nature לכובע (2–8 cm) ואחר MushroomExpert לרגל (2–4 × 0,2–0,5 cm); First Nature אינו נותן מידות לרגל. botany.cz נותן כובע 2–7 cm ונקבים של כ־0,5–1 mm; myko.cz נותן כובע 20–60 mm, רגל 20–60 × 4–8 mm, נקבים 1–3 ל־mm וצינוריות 1–3 mm. מספרים אלה אינם נשמרים. חילוקי הדעות על עומק הצינוריות ועל גודל הנבגים בין First Nature ל־MushroomExpert מופיעים בשדות ההימניום וטביעת הנבגים, בלי ממוצע. עונת הפרי השמורה היא מסוף הסתיו עד האביב (חודשים 10–5). nahuby.sk רושם את המין כל השנה (I–XII); botany.cz מדגיש פברואר–אפריל ואוקטובר–נובמבר; MushroomExpert מציין שניתן למצוא גופי פרי כמעט כל השנה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "Lentinus brumalis एक छोटा, कठोर, मृतजीवी पॉलीपोर है जो मृत पर्णपाती काष्ठ पर फलता है, विशेषकर भूर्ज और बीच की गिरी शाखाओं पर। यह सबसे अधिक देर पतझड़ से वसंत तक मिलता है, यद्यपि झुलसे फलन-पिंड वर्ष के बड़े भाग तक बने रह सकते हैं। धूसर-भूरे से गहरे भूरे टोपी पतले, प्रायः केंद्रीय दंड पर बैठती है, और फीकी निचली सतह सूक्ष्म नलिकाओं से घनी भरी होती है।",
+      "cap": "टोपी 2–8 cm चौड़ी होती है, पहले अंदर की ओर मुड़ी किनारी वाली उत्तल, फिर चपटी या हल्की धँसी, अक्सर कुछ लहरदार किनारे वाली। सूखी सतह नग्न या अत्यंत महीन रोएँदार होती है, आमतौर पर धूसर-भूरी से गहरी पीली-भूरी या गहरी भूरी और अक्सर क्षेत्रित; पुरानी टोपियाँ बहुत गहरी हो जाती हैं। टोपी का गूदा सफेद और चमड़े जैसा, 1–5 mm मोटा होता है, और सूखे मौसम में बहुत कठोर हो जाता है।",
+      "hymenium": "नलिकाएँ पहले सफेद होती हैं, 2–3 प्रति mm के घनत्व से भरी, और दंड पर थोड़ी उतरती हैं। रंध्र गोलाकार से थोड़े कोणीय, सफेदी लिये होते हैं और उम्र के साथ बफ़ या क्रीम रंग के हो जाते हैं। नलिका की गहराई पर स्रोत असहमत हैं: First Nature 0.1–0.4 mm देता है, जबकि MushroomExpert नलिकाएँ 3 mm तक बताता है।",
+      "stipe": "दंड केंद्रीय या कुछ उत्केंद्रित होता है, 2–4 cm लंबा और 0.2–0.5 cm मोटा, समान, सूखा, नग्न या महीन रोएँदार, और सफेदी लिये, धूसर या हल्के से गहरे भूरे रंग का। यह कठोर होता है और काला नहीं पड़ता।",
+      "flesh": "गूदा सफेदी लिये, पतला और बहुत कठोर होता है, टोपी में चमड़े जैसा और सूखे मौसम में सख्त। गंध हल्की कवकीय है और स्वाद विशिष्ट नहीं है।",
+      "sporePrint": "बीजाणु-छाप सफेद है। बीजाणु चिकने और बेलनाकार से सॉसेज-आकार के हैं। First Nature उन्हें 4–7 × 2–2.5 µm देता है; MushroomExpert 6–7 × 1–1.5 µm।",
+      "habitat": "मृत पर्णपाती काष्ठ पर मृतजीवी, आमतौर पर गिरी शाखाओं, तनों और ठूँठों पर, और विशेषकर भूर्ज तथा बीच पर आम। फलन-पिंड देर पतझड़ से वसंत के अंत तक आते हैं, अक्सर उसी तने पर छोटे समूहों में, और कठोर टोपियाँ बीजाणु बनना बंद होने के बहुत बाद तक बनी रह सकती हैं।",
+      "uses": "अखाद्य। गूदा रसोई के उपयोग के लिए बहुत कठोर और नगण्य है।",
+      "confusion": "Cerioporus squamosus कहीं बड़ा है, 10–60 cm की टोपियों, बड़े भूरे शल्कों से चित्रित पीले से टैन सतह, और आधार की ओर गहरी होती छोटी दंड के साथ; यह आमतौर पर वसंत से देर गर्मी तक जीवित या मृत पर्णपाती वृक्षों पर फलता है, अक्सर ब्रैकेट या तहों के रूप में, न कि गिरी शाखाओं पर केंद्रीय दंड वाली छोटी टोपी के रूप में। Polyporus tuberaster पर्णपाती काष्ठ पर समान कीप जैसी, केंद्रीय-दंड वाला पॉलीपोर है, पर उसकी टोपी 5–10 cm की है और छोटे शल्कों से ढकी होती है, वह कंदनुमा स्क्लेरोशियम से भी निकल सकता है, और ग्रीष्म तथा पतझड़ में फलता है। Polyporus umbellatus बार-बार शाखित आधारीय दंड पर अनेक छोटी कीप जैसी टोपियों की, 50 cm व्यास तक की, बड़ी संयुक्त गुच्छ-रचना बनाता है, आमतौर पर पर्णपाती वृक्षों, सबसे अधिक बांज, के आधारों या मोटी भूमिगत जड़ों पर, ग्रीष्म और पतझड़ में। Picipes rhizophilus धूसर टोपी और काली पड़ती दंड-आधार वाला छोटा पॉलीपोर है, जो गिरी पर्णपाती काष्ठ पर नहीं, बल्कि स्टेप घासों के प्रकंदों पर उगता है।",
+      "notes": "संग्रहीत आकार टोपी के लिए First Nature (2–8 cm) और दंड के लिए MushroomExpert (2–4 × 0.2–0.5 cm) का अनुसरण करते हैं; First Nature दंड का आकार नहीं देता। botany.cz टोपी 2–7 cm और रंध्र लगभग 0.5–1 mm देता है; myko.cz टोपी 20–60 mm, दंड 20–60 × 4–8 mm, रंध्र 1–3 प्रति mm और नलिकाएँ 1–3 mm देता है। ये अंक संग्रहीत नहीं होते। First Nature और MushroomExpert के बीच नलिका-गहराई और बीजाणु-आकार के मतभेद हिमेनियम और बीजाणु-छाप क्षेत्रों में दिए गए हैं, औसत नहीं निकाले गए। संग्रहीत फलन ऋतु देर पतझड़ से वसंत है (माह 10–5)। nahuby.sk इस जाति को पूरे वर्ष (I–XII) दर्ज करता है; botany.cz फरवरी–अप्रैल और अक्टूबर–नवंबर पर बल देता है; MushroomExpert नोट करता है कि फलन-पिंड लगभग पूरे वर्ष मिल सकते हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Lentinus brumalis je mala, čvrsta, saprotrofna rupičarka koja raste na mrtvom drvu listača, osobito na palim granama breze i bukve. Najčešće se pojavljuje od kasne jeseni do proljeća, iako vremenski oštećena plodišta mogu potrajati velik dio godine. Sivosmeđi do tamnosmeđi klobuk sjedi na vitkoj, obično središnjoj stručku, a svijetla donja strana gusto je ispunjena sitnim cjevčicama.",
+      "cap": "Klobuk je širok 2–8 cm, isprva ispupčen s podvinutim rubom, zatim se spljošti ili plitko udubi, često s donekle valovitim rubom. Suha površina je gola ili vrlo fino dlakava, obično sivosmeđa do tamno žutosmeđe ili tamnosmeđe i često zonirana; stariji klobuci znatno potamne. Meso klobuka je bijelo i kožasto, debljine 1–5 mm, i na suhom postaje vrlo tvrdo.",
+      "hymenium": "Cjevčice su isprva bijele, gusto zbijene po 2–3 na 1 mm, i malo silaze niz stručak. Pore su okrugle do blago uglate, bjelkaste i starenjem prelaze u žućkastosmeđu ili krem. Izvori se ne slažu o dubini cjevčica: First Nature navodi 0,1–0,4 mm, dok MushroomExpert navodi cjevčice do 3 mm.",
+      "stipe": "Stručak je središnji ili donekle ekscentričan, dug 2–4 cm i debel 0,2–0,5 cm, valjkast, suh, gol ili fino dlakav, bjelkast, sivkast ili svijetlo do tamnosmeđ. Čvrst je i ne pocrni.",
+      "flesh": "Meso je bjelkasto, tanko i vrlo čvrsto, u klobuku kožasto, a na suhom tvrdo. Miris je slabo gljivlji, a okus nije osobit.",
+      "sporePrint": "Otisak spora je bijel. Spore su glatke, cilindrične do kobasičaste. First Nature ih navodi 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofna na mrtvom drvu listača, obično na palim granama, deblima i panjevima, osobito često na brezi i bukvi. Plodišta se pojavljuju od kasne jeseni do kraja proljeća, često u malim skupinama na istom deblu, a čvrsti klobuci mogu ostati dugo nakon prestanka stvaranja spora.",
+      "uses": "Nejestiva. Meso je previše čvrsto i nezamjetno da bi imalo kulinarsko značenje.",
+      "confusion": "Cerioporus squamosus znatno je veći, s klobucima 10–60 cm, žutom do žutosmeđom površinom pokrivenom velikim smeđim ljuskama i kratkim stručkom koji prema dnu tamni; obično plodi od proljeća do kasnog ljeta na živim ili mrtvim listačama, često kao konzole ili u katovima, a ne kao mali klobuk sa središnjim stručkom na palim granama. Polyporus tuberaster slična je lijevkasta rupičarka sa središnjim stručkom na drvu listača, ali njezin klobuk ima 5–10 cm i pokriven je sitnim ljuskama, može izrasti iz gomoljastog sklerocija i plodi ljeti i u jesen. Polyporus umbellatus tvori veliku složenu rozetu, do 50 cm u promjeru, od mnogo malih lijevkastih klobuka na višestruko razgranatom bazalnom stručku, tipično pri bazama ili na debelim podzemnim korijenima listača, najčešće hrastova, ljeti i u jesen. Picipes rhizophilus mala je rupičarka sa sivkastim klobukom i crnjućom bazom stručka, koja raste na rizomima stepskih trava, a ne na palom drvu listača.",
+      "notes": "Pohranjene veličine slijede First Nature za klobuk (2–8 cm) i MushroomExpert za stručak (2–4 × 0,2–0,5 cm); First Nature ne navodi veličinu stručka. botany.cz navodi klobuk 2–7 cm i pore oko 0,5–1 mm; myko.cz navodi klobuk 20–60 mm, stručak 20–60 × 4–8 mm, pore 1–3 na 1 mm i cjevčice 1–3 mm. Te se brojke ne pohranjuju. Neslaganja o dubini cjevčica i veličini spora između First Nature i MushroomExpert navedena su u poljima hymenium i otiska spora, bez usrednjavanja. Pohranjena sezona plodonošenja je kasna jesen do proljeća (mjeseci 10–5). nahuby.sk navodi vrstu tijekom cijele godine (I–XII); botany.cz naglašava veljaču–travanj i listopad–studeni; MushroomExpert napominje da se plodišta mogu nalaziti gotovo tijekom cijele godine.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "A Lentinus brumalis kis termetű, szívós, szaprotróf likacsosgomba, amely elhalt lomblevelű fákon terem, különösen nyír és bükk lehullott ágain. Leggyakrabban késő ősztől tavaszig található, bár az időjárta termőtestek az év nagy részében megmaradhatnak. A szürkésbarna vagy sötétbarna kalap karcsú, általában középső tönkön ül, a halvány alsó oldal pedig sűrűn tele van apró csövecskékkel.",
+      "cap": "A kalap 2–8 cm széles, eleinte domború, begöngyölt szélű, később lapított vagy sekélyen bemélyedő, gyakran kissé hullámos szélű. A száraz felszín csupasz vagy nagyon finoman szőrös, általában szürkésbarna vagy sötét sárgásbarna, illetve sötétbarna, gyakran zónázott; az idősebb kalapok jelentősen sötétednek. A kalap húsa fehér és bőrszerű, 1–5 mm vastag, száraz időben nagyon keménnyé válik.",
+      "hymenium": "A csövecskék eleinte fehérek, sűrűn állnak, 2–3 mm-enként, és kissé lefutnak a tönkre. A pórusok kerekdedek vagy kissé szögletesek, fehéres színűek, és öregedve buff- vagy krémszínűek lesznek. A források nem egyeznek a csövek mélységében: a First Nature 0,1–0,4 mm-t ad meg, a MushroomExpert viszont akár 3 mm-es csöveket.",
+      "stipe": "A tönk középső vagy kissé excentrikus, 2–4 cm hosszú és 0,2–0,5 cm vastag, egyenletes, száraz, csupasz vagy finoman szőrös, fehéres, szürkés vagy világos-sötétbarna. Szívós, és nem feketedik.",
+      "flesh": "A hús fehéres, vékony és nagyon szívós, a kalapban bőrszerű, száraz időben kemény. Az illat gyengén gombaszerű, az íz nem jellegzetes.",
+      "sporePrint": "A spórapor fehér. A spórák simák, hengeresek vagy kolbász alakúak. A First Nature szerint 4–7 × 2–2,5 µm; a MushroomExpert szerint 6–7 × 1–1,5 µm.",
+      "habitat": "Szaprotróf elhalt lomblevelű fákon, általában lehullott ágakon, törzseken és tuskókon, különösen gyakran nyíren és bükkön. A termőtestek késő ősztől a tavasz végéig jelennek meg, gyakran kis csoportokban ugyanazon a törzsön, és a szívós kalapok hosszú ideig megmaradhatnak a spóraképzés megszűnése után is.",
+      "uses": "Ehetetlen. A hús túl szívós és jelentéktelen ahhoz, hogy konyhai értéke legyen.",
+      "confusion": "A Cerioporus squamosus jóval nagyobb, 10–60 cm-es kalapokkal, sárga vagy sárgásbarna, nagy barna pikkelyekkel mintázott felszínnel és rövid, a töve felé sötétedő tönkkel; általában tavasztól késő nyárig terem élő vagy elhalt lomblevelűeken, gyakran konzolként vagy emeletekben, nem pedig kis, középtönkű kalapként lehullott ágakon. A Polyporus tuberaster hasonló, tölcséres, középtönkű likacsosgomba lomblevelű fán, de kalapja 5–10 cm-es és apró pikkelyes, gumószerű szkleróciumból is nőhet, és nyáron valamint ősszel terem. A Polyporus umbellatus nagy, akár 50 cm átmérőjű összetett rozettát alkot sok kis tölcséres kalapból, ismételten elágazó alapi tönkön, tipikusan lomblevelű fák tövénél vagy vastag föld alatti gyökerein, leggyakrabban tölgyeken, nyáron és ősszel. A Picipes rhizophilus kis likacsosgomba szürkés kalappal és feketedő tönktővel, amely sztyeppi füvek rizómáin nő, nem lehullott lomblevelű fán.",
+      "notes": "A tárolt méretek a First Nature-t követik a kalapnál (2–8 cm) és a MushroomExpertet a tönknél (2–4 × 0,2–0,5 cm); a First Nature nem ad tönkméretet. A botany.cz 2–7 cm-es kalapot és körülbelül 0,5–1 mm-es pórusokat ad meg; a myko.cz 20–60 mm-es kalapot, 20–60 × 4–8 mm-es tönköt, 1–3 pórust mm-enként és 1–3 mm-es csöveket. Ezeket a számokat nem tároljuk. A csőmélységre és a spóraméretre vonatkozó eltérések a First Nature és a MushroomExpert között a himénium és a spórapor mezőkben szerepelnek, átlagolás nélkül. A tárolt termőidőszak a késő ősztől tavaszig tart (10–5. hónap). A nahuby.sk a fajt egész évben (I–XII) említi; a botany.cz a február–áprilist és az október–novembert emeli ki; a MushroomExpert megjegyzi, hogy termőtestek szinte egész évben találhatók.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://www.wikidata.org/wiki/Q96895499",
+        "https://hu.wikipedia.org/wiki/Téli_likacsosgomba"
+      ],
+      "label": "téli likacsosgomba"
+    },
+    "id": {
+      "description": "Lentinus brumalis adalah polipor kecil, liat, dan saprotrof yang berbuah pada kayu daun berdaun lebar yang mati, terutama pada cabang rebah birch dan beech. Ia paling sering ditemukan dari akhir musim gugur hingga musim semi, meskipun tubuh buah yang lapuk dapat bertahan sebagian besar tahun. Tudung abu-abu cokelat hingga cokelat tua duduk pada batang ramping yang biasanya sentral, dan sisi bawah pucat dipadati tabung-tabung amat kecil.",
+      "cap": "Tudung berdiameter 2–8 cm, mula-mula cembung dengan tepi tergulung ke dalam, kemudian mendatar atau cekung dangkal, sering dengan tepi agak berombak. Permukaan kering gundul atau berambut sangat halus, biasanya abu-abu cokelat hingga kuning-cokelat tua atau cokelat tua, dan sering berzona; tudung yang lebih tua menjadi jauh lebih gelap. Daging tudung putih dan seperti kulit, tebal 1–5 mm, dan menjadi sangat keras pada cuaca kering.",
+      "hymenium": "Tabung mula-mula putih, rapat 2–3 per mm, dan sedikit menurun di batang. Pori bundar hingga agak bersudut, keputihan, dan berubah menjadi buff atau krem seiring usia. Sumber-sumber berbeda mengenai kedalaman tabung: First Nature memberi 0,1–0,4 mm, sedangkan MushroomExpert mencatat tabung hingga 3 mm.",
+      "stipe": "Batang sentral atau agak eksentrik, panjang 2–4 cm dan tebal 0,2–0,5 cm, sama, kering, gundul atau berambut halus, dan keputihan, keabuan, atau cokelat muda hingga tua. Ia liat dan tidak menghitam.",
+      "flesh": "Daging keputihan, tipis, dan sangat liat, seperti kulit pada tudung dan keras pada cuaca kering. Bau lemah seperti jamur dan rasa tidak khas.",
+      "sporePrint": "Jejak spora berwarna putih. Spora halus, silindris hingga berbentuk sosis. First Nature memberikannya sebagai 4–7 × 2–2,5 µm; MushroomExpert sebagai 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrof pada kayu daun berdaun lebar yang mati, biasanya pada cabang rebah, batang, dan tunggul, dan terutama sering pada birch dan beech. Tubuh buah muncul dari akhir musim gugur hingga akhir musim semi, sering dalam kelompok kecil pada batang yang sama, dan tudung yang liat dapat bertahan lama setelah berhenti menghasilkan spora.",
+      "uses": "Tidak dapat dimakan. Daging terlalu liat dan tidak berarti untuk memiliki nilai kuliner.",
+      "confusion": "Cerioporus squamosus jauh lebih besar, dengan tudung 10–60 cm, permukaan kuning hingga tan yang berpola sisik cokelat besar, dan batang pendek yang menggelap ke arah pangkal; biasanya berbuah dari musim semi hingga akhir musim panas pada pohon berdaun lebar hidup atau mati, sering sebagai konsol atau bertingkat, bukan sebagai tudung kecil bertangkai sentral pada cabang rebah. Polyporus tuberaster adalah polipor serupa berbentuk corong, bertangkai sentral, pada kayu daun berdaun lebar, tetapi tudungnya 5–10 cm dan tertutup sisik kecil, dapat tumbuh dari sklerotium seperti umbi, dan berbuah pada musim panas dan musim gugur. Polyporus umbellatus membentuk roset majemuk besar, hingga 50 cm diameter, dari banyak tudung kecil berbentuk corong pada batang basal yang bercabang berulang, biasanya di pangkal atau pada akar bawah tanah yang tebal dari pohon berdaun lebar, paling sering oak, pada musim panas dan musim gugur. Picipes rhizophilus adalah polipor kecil dengan tudung keabuan dan pangkal batang kehitaman yang tumbuh pada rimpang rumput stepa, bukan pada kayu daun berdaun lebar yang rebah.",
+      "notes": "Ukuran tersimpan mengikuti First Nature untuk tudung (2–8 cm) dan MushroomExpert untuk batang (2–4 × 0,2–0,5 cm); First Nature tidak memberi ukuran batang. botany.cz memberi tudung 2–7 cm dan pori sekitar 0,5–1 mm; myko.cz memberi tudung 20–60 mm, batang 20–60 × 4–8 mm, pori 1–3 per mm, dan tabung 1–3 mm. Angka-angka itu tidak disimpan. Ketidaksepakatan kedalaman tabung dan ukuran spora antara First Nature dan MushroomExpert tercantum di medan himenium dan jejak spora, tanpa dirata-ratakan. Musim berbuah tersimpan adalah akhir musim gugur hingga musim semi (bulan 10–5). nahuby.sk mencatat spesies sepanjang tahun (I–XII); botany.cz menekankan Februari–April dan Oktober–November; MushroomExpert mencatat bahwa tubuh buah hampir dapat ditemukan sepanjang tahun.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Lentinus brumalis è un piccolo poliporo coriaceo e saprotrofo che fruttifica sul legno morto di latifoglie, soprattutto su rami caduti di betulla e faggio. Si trova più spesso dal tardo autunno alla primavera, sebbene i carpofori alterati possano persistere per gran parte dell'anno. Il cappello grigio-brunastro o bruno scuro siede su un gambo esile, di solito centrale, e la faccia inferiore chiara è densamente occupata da tubuli minuscoli.",
+      "cap": "Il cappello misura 2–8 cm di diametro, dapprima convesso con il margine involuto, poi appiattito o poco depresso, spesso con il bordo alquanto ondulato. La superficie secca è glabra o finissimamente pelosa, di solito grigio-brunastra fino a giallo-bruno scuro o bruno scuro, e spesso zonata; i cappelli vecchi diventano molto più scuri. La carne del cappello è bianca e coriacea, spessa 1–5 mm, e diventa molto dura con il tempo secco.",
+      "hymenium": "I tubuli sono dapprima bianchi, densamente ravvicinati a 2–3 per mm, e scendono un poco sul gambo. I pori sono circolari o leggermente angolosi, biancastri, e passano al color camoscio o crema con l'età. Le fonti discordano sulla profondità dei tubuli: First Nature indica 0,1–0,4 mm, mentre MushroomExpert riporta tubuli fino a 3 mm.",
+      "stipe": "Il gambo è centrale o un po' eccentrico, lungo 2–4 cm e spesso 0,2–0,5 cm, uguale, asciutto, glabro o finemente peloso, e biancastro, grigiastro o bruno chiaro o scuro. È coriaceo e non annerisce.",
+      "flesh": "La carne è biancastra, sottile e molto coriacea, coriacea nel cappello e dura con il tempo secco. L'odore è debolmente fungino e il sapore non è distintivo.",
+      "sporePrint": "La sporata è bianca. Le spore sono lisce e cilindriche o allantoidi. First Nature le indica come 4–7 × 2–2,5 µm; MushroomExpert come 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofo sul legno morto di latifoglie, di solito su rami caduti, tronchi e ceppi, e specialmente frequente su betulla e faggio. I carpofori compaiono dal tardo autunno fino alla fine della primavera, spesso in piccoli gruppi sullo stesso tronco, e i cappelli coriacei possono persistere a lungo dopo la fine della sporulazione.",
+      "uses": "Non commestibile. La carne è troppo coriacea e inconsistente per avere interesse culinario.",
+      "confusion": "Cerioporus squamosus è molto più grande, con cappelli di 10–60 cm, una superficie gialla o fulva ornata di grandi squame brune e un gambo corto che si scurisce verso la base; fruttifica di solito dalla primavera alla tarda estate su latifoglie vive o morte, spesso a mensola o a piani, e non come un piccolo cappello a gambo centrale su rami caduti. Polyporus tuberaster è un poliporo simile, infundibuliforme e a gambo centrale, su legno di latifoglie, ma il cappello misura 5–10 cm ed è coperto di piccole squame; può originarsi da uno sclerozio tuberiforme e fruttifica in estate e in autunno. Polyporus umbellatus forma una grande rosetta composta, fino a 50 cm di diametro, di molti piccoli cappelli a imbuto su un gambo basale ripetutamente ramificato, tipicamente alla base o su grosse radici sotterranee di latifoglie, più spesso querce, in estate e in autunno. Picipes rhizophilus è un piccolo poliporo con cappello grigiastro e base del gambo nerastra, che cresce sui rizomi di graminacee steppiche, non sul legno caduto di latifoglie.",
+      "notes": "Le dimensioni conservate seguono First Nature per il cappello (2–8 cm) e MushroomExpert per il gambo (2–4 × 0,2–0,5 cm); First Nature non dà le misure del gambo. botany.cz indica un cappello di 2–7 cm e pori di circa 0,5–1 mm; myko.cz indica cappello 20–60 mm, gambo 20–60 × 4–8 mm, pori 1–3 per mm e tubuli 1–3 mm. Tali cifre non sono conservate. I disaccordi sulla profondità dei tubuli e sulla dimensione delle spore tra First Nature e MushroomExpert figurano nei campi imenio e sporata, senza media. La stagione di fruttificazione conservata va dal tardo autunno alla primavera (mesi 10–5). nahuby.sk registra la specie tutto l'anno (I–XII); botany.cz sottolinea febbraio–aprile e ottobre–novembre; MushroomExpert nota che i carpofori si possono trovare quasi tutto l'anno.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "Lentinus brumalis は小型で強靭な腐生性の多孔菌で、落葉樹の枯死材、とくにシラカンバやブナの落下枝に子実体をつける。晚秋から春にかけて最もよく見られるが、風化した子実体は一年の大半残ることがある。灰褐色から暗褐色の傘は細く、ふつう中心生の柄の上にあり、淡色の下面は微小な管孔で密に埋まっている。",
+      "cap": "傘は径 2–8 cm、初めは縁が内巻きの凸形、のちに扁平または浅く窪み、縁はしばしばやや波打つ。乾燥した表面は無毛かごく微細な毛があり、ふつう灰褐色から暗い黄褐色または暗褐色で、しばしば環紋がある。古い傘はかなり黒ずむ。傘肉は白く革質で厚さ 1–5 mm、乾燥すると非常に硬くなる。",
+      "hymenium": "管孔は初め白く、1 mm あたり 2–3 個と密で、柄にやや垂生する。孔口は円形からやや角形、白っぽく、老成するとバフ色やクリーム色になる。管孔の深さについては資料が一致しない。First Nature は 0.1–0.4 mm、MushroomExpert は管孔を 3 mm までとする。",
+      "stipe": "柄は中心生またはやや偏心生で、長さ 2–4 cm、太さ 0.2–0.5 cm、上下同大、乾燥し、無毛か微細な毛があり、白っぽい、灰色がかった、または淡褐色から暗褐色。強靭で黒変しない。",
+      "flesh": "肉は白っぽく、薄く非常に強靭で、傘では革質、乾燥時には硬い。においはややキノコ臭く、味は特徴的でない。",
+      "sporePrint": "胞子紋は白色。胞子は平滑で円筒形からソーセージ形。First Nature は 4–7 × 2–2.5 µm、MushroomExpert は 6–7 × 1–1.5 µm とする。",
+      "habitat": "落葉樹の枯死材上の腐生菌で、ふつう落下枝、幹、切り株に生じ、とくにシラカンバとブナに多い。子実体は晚秋から春の終わりに現れ、同じ材の上に小さな群れになることが多く、強靭な傘は胞子形成が終わったあとも長く残ることがある。",
+      "uses": "食用にならない。肉は強靭で貧弱すぎて料理の対象にならない。",
+      "confusion": "Cerioporus squamosus ははるかに大きく、傘は 10–60 cm、黄から黄褐色の表面に大きな褐色の鱗片があり、短い柄は基部に向かって黒ずむ。ふつう春から晚夏にかけて生きたまたは枯れた落葉樹に、棚状や段状になることが多く、落下枝上の小さな中心生の傘としては生じない。Polyporus tuberaster は落葉樹材上の同様の漏斗形で中心生の多孔菌だが、傘は 5–10 cm で小さな鱗片に覆われ、塊茎状の菌核から生じることもあり、夏と秋に子実体をつける。Polyporus umbellatus は、繰り返し分枝する基部の柄の上に多くの小さな漏斗形の傘をつけ、径 50 cm に達する大きな複合ロゼットをなし、ふつう落葉樹、とくにカシ類の基部や太い地下根に、夏と秋に生じる。Picipes rhizophilus は灰みを帯びた傘と黒ずむ柄の基部をもつ小型の多孔菌で、落下した落葉樹材ではなく、ステップのイネ科植物の根茎に生じる。",
+      "notes": "記録するサイズは傘について First Nature（2–8 cm）、柄について MushroomExpert（2–4 × 0.2–0.5 cm）に従う。First Nature は柄のサイズを示さない。botany.cz は傘 2–7 cm、孔口約 0.5–1 mm、myko.cz は傘 20–60 mm、柄 20–60 × 4–8 mm、孔口 1–3 個/mm、管孔 1–3 mm とする。これらの数値は採用しない。First Nature と MushroomExpert の管孔の深さと胞子の大きさの不一致は、子実層と胞子紋の欄に示し、平均しない。記録する発生期は晚秋から春（月 10–5）である。nahuby.sk は本種を通年（I–XII）とし、botany.cz は 2–4 月と 10–11 月を強調し、MushroomExpert は子実体がほぼ通年見つかると記す。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "オツネンタケモドキ"
+    },
+    "ko": {
+      "description": "Lentinus brumalis는 죽은 활엽수 목재, 특히 자작나무와 너도밤나무의 떨어진 가지에서 자실체를 만드는 작고 질긴 부생 구멍장이버섯이다. 늦은 가을부터 봄까지 가장 흔히 보이며, 풍화된 자실체는 한 해의 상당 기간 남아 있을 수 있다. 회갈색에서 암갈색의 갓은 가늘고 대개 중심생인 대 위에 있고, 옅은 아랫면은 아주 작은 관공으로 빽빽하다.",
+      "cap": "갓은 지름 2–8 cm로, 처음에는 가장자리가 안쪽으로 말린 볼록형이다가 나중에 납작해지거나 얕게 패이며, 가장자리가 약간 물결치는 경우가 많다. 마른 표면은 민둥하거나 매우 미세한 털이 있고, 대개 회갈색에서 어두운 황갈색 또는 암갈색이며 종종 테가 있다. 오래된 갓은 훨씬 어두워진다. 갓 살은 하얗고 가죽질이며 두께 1–5 mm이고, 건조할 때 매우 단단해진다.",
+      "hymenium": "관공은 처음에는 하얗고, 1 mm당 2–3개로 빽빽하며 대를 따라 조금 내린다. 구멍은 원형에서 약간 각진 형태, 흰빛을 띠며 늙으면 버프색이나 크림색이 된다. 관공 깊이에 대해 자료가 엇갈린다. First Nature는 0.1–0.4 mm, MushroomExpert는 관공을 3 mm까지로 적는다.",
+      "stipe": "대는 중심생이거나 약간 편심생이며, 길이 2–4 cm, 굵기 0.2–0.5 cm로 위아래가 같고, 마르고, 민둥하거나 미세한 털이 있으며, 흰빛, 잿빛 또는 연한 갈색에서 암갈색이다. 질기며 검게 변하지 않는다.",
+      "flesh": "살은 흰빛이고 얇으며 매우 질기고, 갓에서는 가죽질이며 건조할 때는 단단하다. 냄새는 약한 버섯 냄새이고 맛은 뚜렷하지 않다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 매끈하고 원통형에서 소시지형이다. First Nature는 4–7 × 2–2.5 µm, MushroomExpert는 6–7 × 1–1.5 µm로 적는다.",
+      "habitat": "죽은 활엽수 목재의 부생균으로, 보통 떨어진 가지, 줄기, 그루터기에 나며 특히 자작나무와 너도밤나무에 흔하다. 자실체는 늦은 가을부터 봄 끝까지 나타나며, 같은 줄기 위에 작은 무리를 이루는 경우가 많고, 질긴 갓은 포자 형성이 끝난 뒤에도 오래 남을 수 있다.",
+      "uses": "식용할 수 없다. 살은 너무 질기고 빈약하여 요리에 쓸 만하지 않다.",
+      "confusion": "Cerioporus squamosus는 훨씬 크며, 갓은 10–60 cm, 노랑에서 황갈색 표면에 큰 갈색 비늘이 있고, 짧은 대는 밑으로 갈수록 어두워진다. 보통 봄부터 늦은 여름까지 살아 있거나 죽은 활엽수에, 흔히 선반처럼 또는 층층이 나며, 떨어진 가지 위의 작은 중심생 갓으로 나지는 않는다. Polyporus tuberaster는 활엽수 목재의 비슷한 깔때기형 중심생 구멍장이버섯이지만, 갓은 5–10 cm이고 작은 비늘로 덮이며, 덩이줄기 같은 균핵에서 나기도 하고, 여름과 가을에 자실체를 만든다. Polyporus umbellatus는 여러 차례 갈라진 기부 대 위에 많은 작은 깔때기형 갓으로, 지름 50 cm에 이르는 큰 복합 로제트를 이루며, 보통 활엽수, 특히 참나무의 기부나 굵은 지하 뿌리에 여름과 가을에 난다. Picipes rhizophilus는 잿빛 갓과 검어지는 대 밑동을 가진 작은 구멍장이버섯으로, 떨어진 활엽수 목재가 아니라 초원 벼과의 뿌리줄기에 난다.",
+      "notes": "저장된 크기는 갓은 First Nature(2–8 cm), 대는 MushroomExpert(2–4 × 0.2–0.5 cm)를 따른다. First Nature는 대 크기를 주지 않는다. botany.cz는 갓 2–7 cm, 구멍 약 0.5–1 mm, myko.cz는 갓 20–60 mm, 대 20–60 × 4–8 mm, 구멍 1–3개/mm, 관공 1–3 mm를 준다. 이 수치들은 저장하지 않는다. First Nature와 MushroomExpert의 관공 깊이와 포자 크기 차이는 자실층과 포자문 난에 적고 평균하지 않는다. 저장된 발생 시기는 늦은 가을부터 봄까지(월 10–5)이다. nahuby.sk는 이 종을 연중(I–XII)으로 적고, botany.cz는 2–4월과 10–11월을 강조하며, MushroomExpert는 자실체를 거의 연중 찾을 수 있다고 적는다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Lentinus brumalis yra mažas, kietas, saprotrofinis kempinukas, derantis ant negyvos lapuočių medienos, ypač ant nukritusių beržo ir buko šakų. Dažniausiai aptinkamas nuo vėlyvo rudens iki pavasario, nors apirę vaisiakūniai gali išsilaikyti didžiąją metų dalį. Pilkai ruda ar tamsiai ruda kepurėlė sėdi ant plono, paprastai centrinio koto, o šviesi apatinė pusė tankiai išklota smulkiais vamzdeliais.",
+      "cap": "Kepurėlė yra 2–8 cm skersmens, iš pradžių iškili, su užsirietusiu kraštu, vėliau suplokštėja arba būna sekliai įdubusi, dažnai šiek tiek banguotu kraštu. Sausas paviršius plikas arba labai smulkiai plaukuotas, paprastai pilkai rudas iki tamsiai gelsvai rudo ar tamsiai rudo ir dažnai juostuotas; senesnės kepurėlės gerokai patamsėja. Kepurėlės mėsa balta ir odiška, 1–5 mm storio, ir sausu oru labai sukietėja.",
+      "hymenium": "Vamzdeliai iš pradžių balti, tankiai suciupti po 2–3 mm, ir šiek tiek nutįsta kotu žemyn. Poros apvalios iki šiek tiek kampuotų, balsvos ir senstant tampa gelsvai rudai arba kreminės. Šaltiniai nesutaria dėl vamzdelių gylio: First Nature nurodo 0,1–0,4 mm, o MushroomExpert – vamzdelius iki 3 mm.",
+      "stipe": "Kotas centrinis arba šiek tiek ekscentriškas, 2–4 cm ilgio ir 0,2–0,5 cm storio, lygus, sausas, plikas arba smulkiai plaukuotas, balsvas, pilkšvas arba šviesiai iki tamsiai rudas. Jis kietas ir nejuoduoja.",
+      "flesh": "Mėsa balsva, plona ir labai kieta, kepurėlėje odiška, o sausu oru kieta. Kvapas silpnai grybiškas, skonis nėra išskirtinis.",
+      "sporePrint": "Sporų milteliai balti. Sporos lygios, cilindriškos iki dešrelės pavidalo. First Nature jas nurodo 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofinis ant negyvos lapuočių medienos, paprastai ant nukritusių šakų, kamienų ir kelmų, ypač dažnai ant beržo ir buko. Vaisiakūniai pasirodo nuo vėlyvo rudens iki pavasario pabaigos, dažnai mažomis grupelėmis ant to paties kamieno, o kietos kepurėlės gali išsilaikyti ilgai po to, kai nustoja gaminti sporas.",
+      "uses": "Nevalgomas. Mėsa per kieta ir nepastebima, kad turėtų kulinarinę reikšmę.",
+      "confusion": "Cerioporus squamosus yra daug didesnis, su 10–60 cm kepurėlėmis, geltonu ar gelsvai rudu paviršiumi, išmargintu dideliais rudais žvyneliais, ir trumpu kotu, tamsėjančiu link pagrindo; paprastai dera nuo pavasario iki vėlyvos vasaros ant gyvų ar negyvų lapuočių, dažnai kaip konsolės ar aukštais, o ne kaip maža centriniu kotu kepurėlė ant nukritusių šakų. Polyporus tuberaster yra panašus piltuvėlio pavidalo, centriniu kotu kempinukas ant lapuočių medienos, bet jo kepurėlė 5–10 cm ir apaugusi smulkiais žvyneliais, jis gali išaugti iš gumbinio skleročio ir dera vasarą bei rudenį. Polyporus umbellatus sudaro didelę sudėtinę rozetę, iki 50 cm skersmens, iš daugelio mažų piltuvėlio pavidalo kepurėlių ant pakartotinai šakoto pamatinio koto, paprastai prie lapuočių kamienų pagrindo ar ant storų požeminių šaknų, dažniausiai ąžuolų, vasarą ir rudenį. Picipes rhizophilus yra mažas kempinukas su pilkšva kepurėle ir juosvu koto pagrindu, augantis stepių žolių šakniastiebiuose, o ne ant nukritusios lapuočių medienos.",
+      "notes": "Išsaugoti dydžiai seka First Nature kepurėlei (2–8 cm) ir MushroomExpert kotui (2–4 × 0,2–0,5 cm); First Nature koto dydžio nenurodo. botany.cz nurodo kepurėlę 2–7 cm ir poras apie 0,5–1 mm; myko.cz nurodo kepurėlę 20–60 mm, kotą 20–60 × 4–8 mm, poras 1–3 mm ir vamzdelius 1–3 mm. Šie skaičiai neišsaugomi. Nesutarimai dėl vamzdelių gylio ir sporų dydžio tarp First Nature ir MushroomExpert pateikti himenio ir sporų miltelių laukuose, jų vidurkis neskaičiuojamas. Išsaugotas derėjimo laikotarpis yra vėlyvas ruduo iki pavasario (mėnesiai 10–5). nahuby.sk nurodo rūšį ištisus metus (I–XII); botany.cz pabrėžia vasarį–balandį ir spalį–lapkritį; MushroomExpert pažymi, kad vaisiakūnių galima rasti beveik ištisus metus.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "žieminė skylėtbudė"
+    },
+    "lv": {
+      "description": "Lentinus brumalis ir neliela, sīksta, saprotrofa piepe, kas aug uz atmirušas lapkoku koksnes, īpaši uz bērza un dižskābarža nokritušiem zariem. To visbiežāk atrod no vēla rudens līdz pavasarim, lai gan nobružāti augļķermeņi var saglabāties lielāko daļu gada. Pelēkbrūna līdz tumši brūna cepurīte sēž uz tieva, parasti centrāla kātiņa, un gaišā apakšpuse ir blīvi piepildīta ar sīkām stobriņām.",
+      "cap": "Cepurīte ir 2–8 cm plata, sākumā izliekta ar ieritinātu malu, vēlāk saplacināta vai seklu iedobumu, bieži ar nedaudz viļņotu malu. Sausā virsma ir kaila vai ļoti sīki apmatota, parasti pelēkbrūna līdz tumši dzeltenbrūnai vai tumši brūnai un bieži joslaina; vecākas cepurītes kļūst daudz tumšākas. Cepurītes mīkstums ir balts un ādiņveidīgs, 1–5 mm biezs, un sausā laikā kļūst ļoti ciets.",
+      "hymenium": "Stobriņas sākumā ir baltas, blīvi sakārtotas 2–3 uz 1 mm, un nedaudz nolaidās pa kātiņu. Poras ir apaļas līdz nedaudz stūrainām, bālganas, un novecojot kļūst dzeltenbrūnas vai krēmkrāsas. Avoti nesaskan par stobriņu dziļumu: First Nature norāda 0,1–0,4 mm, bet MushroomExpert – stobriņas līdz 3 mm.",
+      "stipe": "Kātiņš ir centrāls vai nedaudz ekscentrisks, 2–4 cm garš un 0,2–0,5 cm resns, vienāds, sauss, kails vai sīki apmatots, un bālgani, pelēcīgi vai gaiši līdz tumši brūns. Tas ir sīksts un nekļūst melns.",
+      "flesh": "Mīkstums ir bālgans, plāns un ļoti sīksts, cepurītē ādiņveidīgs un sausā laikā ciets. Smarža ir vāji sēņaina, un garša nav raksturīga.",
+      "sporePrint": "Sporu nobira ir balta. Sporas ir gludas, cilindriskas līdz desiņveida. First Nature tās norāda kā 4–7 × 2–2,5 µm; MushroomExpert kā 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofa uz atmirušas lapkoku koksnes, parasti uz nokritušiem zariem, stumbriem un celmiem, un īpaši bieži uz bērza un dižskābarža. Augļķermeņi parādās no vēla rudens līdz pavasara beigām, bieži nelielās grupās uz tā paša stumbra, un sīkstās cepurītes var saglabāties ilgi pēc sporu veidošanās beigām.",
+      "uses": "Neēdama. Mīkstums ir pārāk sīksts un nenozīmīgs, lai tam būtu kulinārs interese.",
+      "confusion": "Cerioporus squamosus ir daudz lielāks, ar 10–60 cm cepurītēm, dzeltenu līdz dzeltenbrūnu virsmu, kas izraibināta ar lielām brūnām zvīņām, un īsu kātiņu, kas pret pamatni kļūst tumšāks; tas parasti aug no pavasara līdz vēlam vasaram uz dzīviem vai atmirušiem lapkokiem, bieži kā konsoles vai stāvos, nevis kā maza centrāli kātaina cepurīte uz nokritušiem zariem. Polyporus tuberaster ir līdzīga piltuvveida, centrāli kātaina piepe uz lapkoku koksnes, bet tās cepurīte ir 5–10 cm un klāta ar sīkām zvīņām, tā var izaugt no bumbuļveida sklerocija un aug vasarā un rudenī. Polyporus umbellatus veido lielu saliktu rozeti, līdz 50 cm diametrā, no daudzām mazām piltuvveida cepurītēm uz atkārtoti sazarota pamatkātiņa, parasti pie lapkoku stumbru pamatnes vai uz resnām pazemes saknēm, visbiežāk ozoliem, vasarā un rudenī. Picipes rhizophilus ir maza piepe ar pelēcīgu cepurīti un melnīganu kātiņa pamatni, kas aug uz stepes stiebrzāļu sakneņiem, nevis uz nokritušas lapkoku koksnes.",
+      "notes": "Saglabātie izmēri seko First Nature cepurītei (2–8 cm) un MushroomExpert kātiņam (2–4 × 0,2–0,5 cm); First Nature nenorāda kātiņa izmērus. botany.cz norāda cepurīti 2–7 cm un poras ap 0,5–1 mm; myko.cz norāda cepurīti 20–60 mm, kātiņu 20–60 × 4–8 mm, poras 1–3 uz mm un stobriņas 1–3 mm. Šie skaitļi netiek saglabāti. Nesaskaņas par stobriņu dziļumu un sporu lielumu starp First Nature un MushroomExpert ir norādītas himenija un sporu nobiras laukos, tās netiek vidēotas. Saglabātā augšanas sezona ir vēls rudens līdz pavasarim (mēneši 10–5). nahuby.sk norāda sugu visu gadu (I–XII); botany.cz uzsver februāri–aprīli un oktobri–novembri; MushroomExpert atzīmē, ka augļķermeņus var atrast gandrīz visu gadu.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "Ziemas kātiņpiepe"
+    },
+    "nl": {
+      "description": "Lentinus brumalis is een kleine, taaie, saprotrofe gaatjeszwam die op dood loofhout vruchtlichamen vormt, vooral op afgevallen takken van berk en beuk. Hij wordt het vaakst gevonden van de late herfst tot de lente, hoewel verwitterde vruchtlichamen een groot deel van het jaar kunnen blijven staan. De grijbruine tot donkerbruine hoed zit op een slanke, meestal centrale steel, en de bleke onderzijde is dicht bezet met minuscule buisjes.",
+      "cap": "De hoed is 2–8 cm breed, eerst gewelfd met een ingerolde rand, daarna afgeplat of ondiep ingedeukt, vaak met een wat golvende rand. Het droge oppervlak is kaal of zeer fijn behaard, gewoonlijk grijbruin tot donker geelbruin of donkerbruin en vaak gezoneerd; oudere hoeden worden veel donkerder. Het hoedvlees is wit en leerachtig, 1–5 mm dik, en wordt bij droogte zeer hard.",
+      "hymenium": "De buisjes zijn eerst wit, dicht opeengepakt met 2–3 per mm, en lopen iets langs de steel af. De poriën zijn rond tot iets hoekig, witachtig, en worden bij het ouder worden buffkleurig of roomkleurig. Bronnen verschillen over de buisjesdiepte: First Nature geeft 0,1–0,4 mm, terwijl MushroomExpert buisjes tot 3 mm vermeldt.",
+      "stipe": "De steel is centraal of enigszins excentrisch, 2–4 cm lang en 0,2–0,5 cm dik, gelijk, droog, kaal of fijn behaard, en witachtig, grijsachtig of licht- tot donkerbruin. Hij is taai en wordt niet zwart.",
+      "flesh": "Het vlees is witachtig, dun en zeer taai, leerachtig in de hoed en hard bij droogte. De geur is zwak paddenstoelachtig en de smaak is niet kenmerkend.",
+      "sporePrint": "De sporenafdruk is wit. De sporen zijn glad en cilindrisch tot worstvormig. First Nature geeft ze als 4–7 × 2–2,5 µm; MushroomExpert als 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotroof op dood loofhout, meestal op afgevallen takken, stammen en stobben, en vooral vaak op berk en beuk. Vruchtlichamen verschijnen van de late herfst tot het einde van de lente, vaak in kleine groepjes op dezelfde stam, en de taaie hoeden kunnen lang blijven staan nadat ze geen sporen meer vormen.",
+      "uses": "Oneetbaar. Het vlees is te taai en te onaanzienlijk om culinair van belang te zijn.",
+      "confusion": "Cerioporus squamosus is veel groter, met hoeden van 10–60 cm, een geel tot tan oppervlak met grote bruine schubben en een korte steel die naar de basis donkerder wordt; hij vrucht meestal van de lente tot de late zomer op levend of dood loofhout, vaak als consoles of in etages, niet als een kleine centraal gesteelde hoed op afgevallen takken. Polyporus tuberaster is een vergelijkbare trechtervormige, centraal gesteelde gaatjeszwam op loofhout, maar de hoed is 5–10 cm en bedekt met kleine schubben, hij kan uit een knolachtig sclerotium groeien en vrucht in de zomer en de herfst. Polyporus umbellatus vormt een grote samengestelde rozet van tot 50 cm doorsnee, met vele kleine trechtervormige hoeden aan een herhaaldelijk vertakte basale steel, typisch aan de voet of op dikke ondergrondse wortels van loofbomen, meestal eiken, in de zomer en de herfst. Picipes rhizophilus is een kleine gaatjeszwam met een grijsachtige hoed en een zwartachtige steelbasis, die op de wortelstokken van steppegrassen groeit, niet op gevallen loofhout.",
+      "notes": "De opgeslagen maten volgen First Nature voor de hoed (2–8 cm) en MushroomExpert voor de steel (2–4 × 0,2–0,5 cm); First Nature geeft geen steelmaten. botany.cz geeft hoed 2–7 cm en poriën van ongeveer 0,5–1 mm; myko.cz geeft hoed 20–60 mm, steel 20–60 × 4–8 mm, poriën 1–3 per mm en buisjes 1–3 mm. Die cijfers worden niet opgeslagen. Verschillen in buisjesdiepte en sporengrootte tussen First Nature en MushroomExpert staan in de velden hymenium en sporenafdruk en worden niet gemiddeld. Het opgeslagen vruchtseizoen is late herfst tot lente (maanden 10–5). nahuby.sk vermeldt de soort het hele jaar (I–XII); botany.cz benadrukt februari–april en oktober–november; MushroomExpert merkt op dat vruchtlichamen bijna het hele jaar te vinden zijn.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://www.wikidata.org/wiki/Q96895499",
+        "https://nl.wikipedia.org/wiki/Winterhoutzwam"
+      ],
+      "label": "winterhoutzwam"
+    },
+    "no": {
+      "description": "Lentinus brumalis er en liten, seig, saprotrof poresopp som danner fruktlegemer på død lauvved, særlig på falne greiner av bjørk og bøk. Den finnes oftest fra sein høst til vår, selv om værslitte fruktlegemer kan stå gjennom store deler av året. Den gråbrune til mørkebrune hatten sitter på en slank, vanligvis sentral stilk, og den lyse undersiden er tett pakket med bitte små rør.",
+      "cap": "Hatten er 2–8 cm bred, først hvelvet med innrullet kant, deretter avflatet eller grunt nedtrykt, ofte med en noe bølget kant. Den tørre overflaten er naken eller svært fint håret, vanligvis gråbrun til mørkt gulbrun eller mørkebrun og ofte sonet; eldre hatter blir mye mørkere. Hattkjøttet er hvitt og læraktig, 1–5 mm tykt, og blir svært hardt i tørt vær.",
+      "hymenium": "Rørene er først hvite, tett pakket med 2–3 per mm, og løper litt nedover stilken. Porene er runde til litt kantete, hvitaktige og blir med alderen buff- eller kremfargede. Kildene er uenige om rørdybden: First Nature angir 0,1–0,4 mm, mens MushroomExpert angir rør opptil 3 mm.",
+      "stipe": "Stilken er sentral eller noe eksentrisk, 2–4 cm lang og 0,2–0,5 cm tykk, jevn, tørr, naken eller fint håret, og hvitaktig, gråaktig eller lyst til mørkt brun. Den er seig og blir ikke svart.",
+      "flesh": "Kjøttet er hvitaktig, tynt og svært seigt, læraktig i hatten og hardt i tørt vær. Lukten er svakt soppaktig, og smaken er ikke særegen.",
+      "sporePrint": "Sporeavtrykket er hvitt. Sporene er glatte og sylindriske til pølseformede. First Nature angir dem som 4–7 × 2–2,5 µm; MushroomExpert som 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrof på død lauvved, vanligvis på falne greiner, stammer og stubber, og særlig ofte på bjørk og bøk. Fruktlegemene kommer fra sein høst til slutten av våren, ofte i små grupper på samme stamme, og de seige hattene kan bli stående lenge etter at de har sluttet å danne sporer.",
+      "uses": "Uspiselig. Kjøttet er for seigt og uanselig til å ha kulinarisk interesse.",
+      "confusion": "Cerioporus squamosus er mye større, med hatter på 10–60 cm, en gul til tanfarget overflate mønstret med store brune skjell og en kort stilk som mørkner mot basis; den fruktifiserer vanligvis fra vår til seinsommer på levende eller død lauvved, ofte som konsoller eller i etasjer, og ikke som en liten sentralt stilket hatt på falne greiner. Polyporus tuberaster er en liknende traktformet, sentralt stilket poresopp på lauvved, men hatten er 5–10 cm og dekket av små skjell, den kan utgå fra et knollaktig sklerotium, og den fruktifiserer om sommeren og høsten. Polyporus umbellatus danner en stor sammensatt rosett på opptil 50 cm tvers over av mange små, traktformede hatter fra en gjentatte ganger forgreinet basisstilk, typisk ved basis eller på tykke underjordiske røtter av lauvtrær, oftest eik, om sommeren og høsten. Picipes rhizophilus er en liten poresopp med gråaktig hatt og svartaktig stilkbasis som vokser på jordstengler av steppegress, ikke på fallen lauvved.",
+      "notes": "De lagrede målene følger First Nature for hatten (2–8 cm) og MushroomExpert for stilken (2–4 × 0,2–0,5 cm); First Nature oppgir ikke stilkmål. botany.cz oppgir hatt 2–7 cm og porer på omkring 0,5–1 mm; myko.cz oppgir hatt 20–60 mm, stilk 20–60 × 4–8 mm, porer 1–3 per mm og rør 1–3 mm. Disse tallene lagres ikke. Uenigheter om rørdybde og sporestørrelse mellom First Nature og MushroomExpert står i feltene hymenium og sporeavtrykk og gjennomsnittsberegnes ikke. Den lagrede fruktsesongen er sein høst til vår (månedene 10–5). nahuby.sk oppgir arten hele året (I–XII); botany.cz framhever februar–april og oktober–november; MushroomExpert merker at fruktlegemer nesten kan finnes året rundt.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "grovporet vinterstilkkjuke"
+    },
+    "pl": {
+      "description": "Lentinus brumalis to mały, twardy, saprotroficzny twardziak, który rośnie na martwym drewnie drzew liściastych, zwłaszcza na opadłych gałęziach brzozy i buku. Najczęściej pojawia się od późnej jesieni do wiosny, choć zwietrzałe owocniki mogą przetrwać przez znaczną część roku. Szarobrązowy do ciemnobrązowego kapelusz siedzi na smukłym, zwykle centralnym trzonie, a jasna spodnia strona jest gęsto upakowana drobnymi rurkami.",
+      "cap": "Kapelusz ma 2–8 cm średnicy, początkowo wypukły z podwiniętym brzegiem, później spłaszcza się lub staje się płytko wklęsły, często z trochę falistym brzegiem. Sucha powierzchnia jest naga lub bardzo drobno owłosiona, zwykle szarobrązowa do ciemnożółtobrązowej lub ciemnobrązowej i często strefowana; starsze kapelusze wyraźnie ciemnieją. Miąższ kapelusza jest biały i skórzasty, grubości 1–5 mm, i na sucho staje się bardzo twardy.",
+      "hymenium": "Rurki są początkowo białe, gęsto upakowane po 2–3 na 1 mm, i nieco zbiegają na trzon. Pory są okrągławe do lekko kanciastych, białawawe i z wiekiem przechodzą w płowe lub kremowe. Źródła rozchodzą się co do głębokości rurek: First Nature podaje 0,1–0,4 mm, natomiast MushroomExpert podaje rurki do 3 mm.",
+      "stipe": "Trzon jest centralny lub nieco mimośrodowy, długości 2–4 cm i grubości 0,2–0,5 cm, walcowaty, suchy, nagi lub drobno owłosiony, białawy, szarawy albo jasno- do ciemnobrązowego. Jest twardy i nie czernieje.",
+      "flesh": "Miąższ jest białawy, cienki i bardzo twardy, w kapeluszu skórzasty, a na sucho twardy. Zapach jest słabo grzybowy, a smak nie jest charakterystyczny.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są gładkie, cylindryczne do kiełbaskowatych. First Nature podaje 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotroficzny na martwym drewnie drzew liściastych, zwykle na opadłych gałęziach, kłodach i pniakach, szczególnie często na brzozie i buku. Owocniki pojawiają się od późnej jesieni do końca wiosny, często w małych grupach na tej samej kłodzie, a twarde kapelusze mogą przetrwać długo po zakończeniu wytwarzania zarodników.",
+      "uses": "Niejadalny. Miąższ jest zbyt twardy i niepozorny, by miał znaczenie kulinarne.",
+      "confusion": "Cerioporus squamosus jest znacznie większy, z kapeluszami 10–60 cm, żółtą do płowobrązowej powierzchnią pokrytą dużymi brązowymi łuskami i krótkim trzonem ciemniejącym ku podstawie; zwykle owocnikuje od wiosny do późnego lata na żywych lub martwych drzewach liściastych, często jako konsola lub w piętrach, a nie jako mały kapelusz z centralnym trzonem na opadłych gałęziach. Polyporus tuberaster to podobny lejkowaty twardziak z centralnym trzonem na drewnie liściastym, ale jego kapelusz ma 5–10 cm i jest pokryty drobnymi łuskami, może wyrastać z bulwiastego skleroty i owocnikuje latem i jesienią. Polyporus umbellatus tworzy dużą złożoną rozetę, do 50 cm średnicy, złożoną z wielu małych lejkowatych kapeluszy na wielokrotnie rozgałęzionym trzonie nasadowym, typowo u podstaw lub na grubych podziemnych korzeniach drzew liściastych, najczęściej dębów, latem i jesienią. Picipes rhizophilus to mały twardziak z szarawym kapeluszem i czarniejącą podstawą trzonu, który rośnie na kłączach traw stepowych, a nie na opadłym drewnie liściastym.",
+      "notes": "Zapisane wymiary pochodzą z First Nature dla kapelusza (2–8 cm) i z MushroomExpert dla trzonu (2–4 × 0,2–0,5 cm); First Nature nie podaje wymiarów trzonu. botany.cz podaje kapelusz 2–7 cm i pory około 0,5–1 mm; myko.cz podaje kapelusz 20–60 mm, trzon 20–60 × 4–8 mm, pory 1–3 na 1 mm i rurki 1–3 mm. Tych wartości się nie zapisuje. Rozbieżności w głębokości rurek i w wielkości zarodników między First Nature a MushroomExpert podano w polach hymenium i wysypu, bez uśredniania. Zapisany sezon owocnikowania to późna jesień do wiosny (miesiące 10–5). nahuby.sk podaje gatunek przez cały rok (I–XII); botany.cz podkreśla luty–kwiecień oraz październik–listopad; MushroomExpert zauważa, że owocniki można znajdować niemal przez cały rok.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Twardziak_zimowy"
+      ],
+      "label": "Twardziak zimowy"
+    },
+    "pt": {
+      "description": "Lentinus brumalis é um políporo pequeno, coriáceo e saprótrofo que frutifica em madeira morta de folhosas, especialmente em ramos caídos de bétula e faia. Encontra-se sobretudo do fim do outono até à primavera, embora os basidiomas alterados possam persistir grande parte do ano. O chapéu pardo-acinzentado a pardo-escuro assenta num pé delgado, geralmente central, e a face inferior pálida está densamente ocupada por tubinhos minúsculos.",
+      "cap": "O chapéu mede 2–8 cm de diâmetro, a princípio convexo com a margem enrolada, depois aplanado ou pouco deprimido, muitas vezes com o bordo um tanto ondulado. A superfície seca é glabra ou muito finamente velosa, em geral pardo-acinzentada a pardo-amarelado-escuro ou pardo-escuro, e frequentemente zonada; os chapéus velhos tornam-se muito mais escuros. A carne do chapéu é branca e coriácea, com 1–5 mm de espessura, e fica muito dura com o tempo seco.",
+      "hymenium": "Os tubos são a princípio brancos, densamente agrupados a 2–3 por mm, e descem um pouco pelo pé. Os poros são circulares a ligeiramente angulosos, esbranquiçados, e passam a cor de camurça ou de creme com a idade. As fontes divergem quanto à profundidade dos tubos: First Nature indica 0,1–0,4 mm, enquanto MushroomExpert regista tubos até 3 mm.",
+      "stipe": "O pé é central ou um pouco excêntrico, com 2–4 cm de comprimento e 0,2–0,5 cm de espessura, igual, seco, glabro ou finamente veloso, e esbranquiçado, acinzentado ou pardo-claro a escuro. É coriáceo e não enegrece.",
+      "flesh": "A carne é esbranquiçada, fina e muito coriácea, coriácea no chapéu e dura com o tempo seco. O cheiro é fracamente fúngico e o sabor não é distintivo.",
+      "sporePrint": "A esporada é branca. Os esporos são lisos e cilíndricos a alantoides. First Nature dá-os como 4–7 × 2–2,5 µm; MushroomExpert como 6–7 × 1–1,5 µm.",
+      "habitat": "Saprótrofo em madeira morta de folhosas, habitualmente em ramos caídos, troncos e cepos, e especialmente frequente em bétula e faia. Os basidiomas aparecem do fim do outono até ao fim da primavera, muitas vezes em pequenos grupos no mesmo tronco, e os chapéus coriáceos podem persistir muito depois de deixarem de produzir esporos.",
+      "uses": "Não comestível. A carne é demasiado coriácea e insignificante para ter interesse culinário.",
+      "confusion": "Cerioporus squamosus é muito maior, com chapéus de 10–60 cm, superfície amarela a acamurçada marcada por grandes escamas pardas e um pé curto que escurece para a base; frutifica geralmente da primavera ao fim do verão em folhosas vivas ou mortas, muitas vezes como consola ou em andares, e não como um chapéu pequeno de pé central em ramos caídos. Polyporus tuberaster é um políporo semelhante, infundibuliforme e de pé central, em madeira de folhosas, mas o chapéu mede 5–10 cm e está coberto de pequenas escamas; pode nascer de um esclerócio tuberiforme e frutifica no verão e no outono. Polyporus umbellatus forma uma grande roseta composta, até 50 cm de diâmetro, de muitos chapéus pequenos em funil sobre um pé basal repetidamente ramificado, tipicamente na base ou em raízes subterrâneas grossas de folhosas, sobretudo carvalhos, no verão e no outono. Picipes rhizophilus é um políporo pequeno de chapéu acinzentado e base do pé negrenta que cresce nos rizomas de gramíneas estepe, não em madeira caída de folhosas.",
+      "notes": "Os tamanhos guardados seguem First Nature para o chapéu (2–8 cm) e MushroomExpert para o pé (2–4 × 0,2–0,5 cm); First Nature não indica medidas do pé. botany.cz indica chapéu de 2–7 cm e poros de cerca de 0,5–1 mm; myko.cz indica chapéu 20–60 mm, pé 20–60 × 4–8 mm, poros 1–3 por mm e tubos 1–3 mm. Esses números não são guardados. As divergências sobre a profundidade dos tubos e o tamanho dos esporos entre First Nature e MushroomExpert figuram nos campos himénio e esporada, sem média. A época de frutificação guardada vai do fim do outono à primavera (meses 10–5). nahuby.sk regista a espécie o ano inteiro (I–XII); botany.cz destaca fevereiro–abril e outubro–novembro; MushroomExpert nota que os basidiomas podem encontrar-se quase o ano inteiro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Lentinus brumalis este un polipor mic, tenace și saprotrof, care fructifică pe lemnul mort de foioase, mai ales pe ramurile căzute de mesteacăn și fag. Se găsește cel mai adesea de la sfârșitul toamnei până în primăvară, deși carpoforele alterate pot persista o mare parte din an. Pălăria cenușiu-brună până la brun-închisă stă pe un picior subțire, de obicei central, iar fața inferioară palidă este dens ocupată de tuburi minuscule.",
+      "cap": "Pălăria are 2–8 cm în diametru, mai întâi convexă, cu marginea răsfrântă înăuntru, apoi se aplatizează sau devine puțin adâncită, adesea cu marginea oarecum ondulată. Suprafața uscată este glabră sau foarte fin păroasă, de obicei cenușiu-brună până la galben-brun închis sau brun-închis, adesea zonată; pălăriile bătrâne se întunecă mult. Carnea pălăriei este albă și pieleasă, groasă de 1–5 mm, și devine foarte dură pe vreme uscată.",
+      "hymenium": "Tuburile sunt la început albe, dens înghesuite, 2–3 pe mm, și coboară puțin pe picior. Porii sunt circulari până la ușor unghiulari, albicioși, și trec spre culoarea buff sau crem pe măsură ce îmbătrânesc. Sursele nu se pun de acord asupra adâncimii tuburilor: First Nature dă 0,1–0,4 mm, în timp ce MushroomExpert consemnează tuburi de până la 3 mm.",
+      "stipe": "Piciorul este central sau oarecum excentric, lung de 2–4 cm și gros de 0,2–0,5 cm, egal, uscat, glabru sau fin păros, și albicios, cenușiu sau brun deschis până la închis. Este tenace și nu se înnegrește.",
+      "flesh": "Carnea este albicioasă, subțire și foarte tenace, pieleasă în pălărie și dură pe vreme uscată. Mirosul este slab fungic, iar gustul nu este distinctiv.",
+      "sporePrint": "Sporata este albă. Sporii sunt netezi, cilindrici până la alantoizi. First Nature îi dă ca 4–7 × 2–2,5 µm; MushroomExpert ca 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrof pe lemn mort de foioase, de obicei pe ramuri căzute, trunchiuri și cioate, și mai ales frecvent pe mesteacăn și fag. Carpoforele apar de la sfârșitul toamnei până la sfârșitul primăverii, adesea în grupuri mici pe același trunchi, iar pălăriile tenace pot persista mult după ce au încetat să producă spori.",
+      "uses": "Necomestibil. Carnea este prea tenace și neînsemnată pentru a avea interes culinar.",
+      "confusion": "Cerioporus squamosus este mult mai mare, cu pălării de 10–60 cm, o suprafață galbenă până la culoarea tan, desenată cu solzi bruni mari, și un picior scurt care se întunecă spre bază; fructifică de obicei din primăvară până la sfârșitul verii pe foioase vii sau moarte, adesea ca console sau în etaje, nu ca o pălărie mică cu picior central pe ramuri căzute. Polyporus tuberaster este un polipor asemănător, infundibuliform, cu picior central, pe lemn de foioase, dar pălăria are 5–10 cm și este acoperită cu solzi mici; poate porni dintr-un sclerot tuberiform și fructifică vara și toamna. Polyporus umbellatus formează o rozetă compusă mare, de până la 50 cm în diametru, din multe pălării mici în pâlnie pe un picior bazal ramificat repetat, de obicei la baza sau pe rădăcini subterane groase de foioase, cel mai adesea stejari, vara și toamna. Picipes rhizophilus este un polipor mic, cu pălărie cenușie și baza piciorului negricioasă, care crește pe rizomii ierburilor de stepă, nu pe lemnul căzut de foioase.",
+      "notes": "Mărimile păstrate urmează First Nature pentru pălărie (2–8 cm) și MushroomExpert pentru picior (2–4 × 0,2–0,5 cm); First Nature nu dă dimensiunile piciorului. botany.cz dă pălăria de 2–7 cm și pori de circa 0,5–1 mm; myko.cz dă pălăria 20–60 mm, piciorul 20–60 × 4–8 mm, pori 1–3 pe mm și tuburi 1–3 mm. Aceste cifre nu sunt păstrate. Dezacordurile privind adâncimea tuburilor și mărimea sporilor dintre First Nature și MushroomExpert figurează în câmpurile himeniu și sporată, fără a fi mediate. Sezonul de fructificare păstrat este sfârșitul toamnei până în primăvară (lunile 10–5). nahuby.sk consemnează specia tot anul (I–XII); botany.cz subliniază februarie–aprilie și octombrie–noiembrie; MushroomExpert notează că basidiomaele pot fi găsite aproape tot anul.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Lentinus brumalis — небольшой, жёсткий, сапротрофный трутовик, плодоносящий на мёртвой древесине лиственных пород, особенно на опавших ветвях берёзы и бука. Чаще всего его находят с поздней осени до весны, хотя обветренные плодовые тела могут сохраняться большую часть года. Серо-коричневая до тёмно-коричневой шляпка сидит на тонкой, обычно центральной ножке, а бледная нижняя сторона густо покрыта крошечными трубочками.",
+      "cap": "Шляпка 2–8 см в диаметре, сначала выпуклая с подвёрнутым краем, затем уплощающаяся или мелко вдавленная, часто с слегка волнистым краем. Сухая поверхность голая или очень тонко опушённая, обычно серо-коричневая до тёмно-желто-коричневой или тёмно-коричневой и часто зональная; старые шляпки сильно темнеют. Мякоть шляпки белая и кожистая, толщиной 1–5 mm, и в сухую погоду становится очень твёрдой.",
+      "hymenium": "Трубочки сначала белые, плотно расположенные по 2–3 на 1 mm, и немного нисходят на ножку. Поры округлые до слегка угловатых, беловатые и с возрастом становятся палевыми или кремовыми. Источники расходятся в глубине трубочек: First Nature указывает 0,1–0,4 mm, тогда как MushroomExpert приводит трубочки до 3 mm.",
+      "stipe": "Ножка центральная или несколько эксцентрическая, длиной 2–4 cm и толщиной 0,2–0,5 cm, ровная, сухая, голая или тонко опушённая, беловатая, сероватая или светло- до тёмно-коричневой. Она жёсткая и не чернеет.",
+      "flesh": "Мякоть беловатая, тонкая и очень жёсткая, в шляпке кожистая и в сухую погоду твёрдая. Запах слабо грибной, вкус не характерный.",
+      "sporePrint": "Споровый порошок белый. Споры гладкие, цилиндрические до колбасовидных. First Nature даёт их как 4–7 × 2–2,5 µm; MushroomExpert как 6–7 × 1–1,5 µm.",
+      "habitat": "Сапротроф на мёртвой древесине лиственных пород, обычно на опавших ветвях, стволах и пнях, и особенно часто на берёзе и буке. Плодовые тела появляются с поздней осени до конца весны, часто небольшими группами на одном и том же стволе, а жёсткие шляпки могут сохраняться долго после окончания спороношения.",
+      "uses": "Несъедобен. Мякоть слишком жёсткая и незначительная, чтобы представлять кулинарный интерес.",
+      "confusion": "Cerioporus squamosus гораздо крупнее, со шляпками 10–60 cm, жёлтой до палевой поверхностью, покрытой крупными коричневыми чешуйками, и короткой ножкой, темнеющей к основанию; обычно плодоносит с весны до позднего лета на живых или мёртвых лиственных деревьях, часто консолями или ярусами, а не как небольшая шляпка с центральной ножкой на опавших ветвях. Polyporus tuberaster — сходный воронковидный трутовик с центральной ножкой на лиственной древесине, но его шляпка 5–10 cm и покрыта мелкими чешуйками, он может вырастать из клубневидного склероция и плодоносит летом и осенью. Polyporus umbellatus образует крупную сложную розетку до 50 cm в поперечнике из множества небольших воронковидных шляпок на многократно ветвящейся базальной ножке, обычно у оснований или на толстых подземных корнях лиственных деревьев, чаще всего дубов, летом и осенью. Picipes rhizophilus — небольшой трутовик с сероватой шляпкой и чернеющим основанием ножки, растущий на корневищах степных злаков, а не на опавшей лиственной древесине.",
+      "notes": "Сохранённые размеры следуют First Nature для шляпки (2–8 cm) и MushroomExpert для ножки (2–4 × 0,2–0,5 cm); First Nature не приводит размеров ножки. botany.cz даёт шляпку 2–7 cm и поры около 0,5–1 mm; myko.cz даёт шляпку 20–60 mm, ножку 20–60 × 4–8 mm, поры 1–3 на 1 mm и трубочки 1–3 mm. Эти цифры не сохраняются. Расхождения в глубине трубочек и размере спор между First Nature и MushroomExpert приведены в полях гимения и спорового порошка, без усреднения. Сохранённый сезон плодоношения — поздняя осень до весны (месяцы 10–5). nahuby.sk указывает вид в течение всего года (I–XII); botany.cz подчёркивает февраль–апрель и октябрь–ноябрь; MushroomExpert отмечает, что плодовые тела можно находить почти круглый год.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://www.wikidata.org/wiki/Q96895499",
+        "https://ru.wikipedia.org/wiki/Трутовик_зимний"
+      ],
+      "label": "Трутовик зимний"
+    },
+    "sk": {
+      "description": "Lentinus brumalis je malý, tuhý, saprotrofný trúdnik, ktorý rastie na odumretom dreve listnáčov, najmä na padnutých konároch brezy a buka. Najčastejšie sa objavuje od neskorej jesene do jari, ale zvetrané plodnice môžu pretrvávať veľkú časť roka. Sivo-hnedý až tmavohnedý klobúk sedí na tenkom, zvyčajne stredovom hlúbiku a bledá spodná strana je husto pokrytá drobnými rúrkami.",
+      "cap": "Klobúk má 2–8 cm v priemere, spočiatku vypuklý s podvinutým okrajom, neskôr sa splošťuje alebo plytko prehĺbi, často s trochu zvlneným okrajom. Suchý povrch je lysý alebo veľmi jemne chlpatý, zvyčajne sivo-hnedý až tmavo žltohnedý alebo tmavohnedý a často pásikavý; staršie klobúky výrazne tmavnú. Dužina klobúka je biela a kožovitá, 1–5 mm hrubá, a v suchu veľmi tvrdne.",
+      "hymenium": "Rúrky sú spočiatku biele, husto zoskupené po 2–3 na 1 mm, a trochu zbiehajú na hlúbik. Póry sú okrúhle až mierne hranaté, belavé a starnutím prechádzajú do okrovej alebo krémovej. Zdroje sa rozchádzajú v hĺbke rúrok: First Nature uvádza 0,1–0,4 mm, kým MushroomExpert uvádza rúrky až 3 mm.",
+      "stipe": "Hlúbik je stredový alebo trochu výstredný, 2–4 cm dlhý a 0,2–0,5 cm hrubý, valcovitý, suchý, lysý alebo jemne chlpatý, belavý, sivastý alebo svetlo až tmavo hnedý. Je tuhý a nečernie.",
+      "flesh": "Dužina je belavá, tenká a veľmi tuhá, v klobúku kožovitá a v suchu tvrdá. Vôňa je slabo hubová a chuť nie je výrazná.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú hladké, valcovité až párkovité. First Nature ich uvádza 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofný na odumretom dreve listnáčov, zvyčajne na padnutých konároch, kmeňoch a pňoch, najmä často na breze a buku. Plodnice sa objavujú od neskorej jesene do konca jari, často v malých skupinkách na tom istom kmeni, a tuhé klobúky môžu pretrvávať dlho po skončení tvorby výtrusov.",
+      "uses": "Nejedlá. Dužina je príliš tuhá a nevýrazná na to, aby mala kuchynský význam.",
+      "confusion": "Cerioporus squamosus je oveľa väčší, s klobúkmi 10–60 cm, žltým až svetlohnedým povrchom pokrytým veľkými hnedými šupinami a krátkym hlúbikom, ktorý smerom k báze tmavne; zvyčajne rastie na jar až v neskorom lete na živých alebo odumretých listnáčoch, často ako konzoly alebo v poschodiach, skôr než ako malý klobúk so stredovým hlúbikom na padnutých konároch. Polyporus tuberaster je podobný lievikovitý trúdnik so stredovým hlúbikom na dreve listnáčov, ale jeho klobúk má 5–10 cm a je pokrytý drobnými šupinami, môže vyrastať z hľuzovitého sklerócia a plodí v lete a na jeseň. Polyporus umbellatus tvorí veľkú zloženú ružicu až 50 cm naprieč, zloženú z mnohých malých lievikovitých klobúkov na opakovane rozkonárenom bazálnom hlúbiku, typicky pri bázach alebo na silných podzemných koreňoch listnáčov, najčastejšie dubov, v lete a na jeseň. Picipes rhizophilus je malý trúdnik so sivastým klobúkom a černejúcou bázou hlúbika, ktorý rastie na podzemkoch stepných tráv, nie na padnutom dreve listnáčov.",
+      "notes": "Uložené rozmery sa riadia First Nature pre klobúk (2–8 cm) a MushroomExpert pre hlúbik (2–4 × 0,2–0,5 cm); First Nature hlúbik neuvádza. botany.cz uvádza klobúk 2–7 cm a póry asi 0,5–1 mm; myko.cz uvádza klobúk 20–60 mm, hlúbik 20–60 × 4–8 mm, póry 1–3 na 1 mm a rúrky 1–3 mm. Tieto údaje nie sú uložené. Rozpory v hĺbke rúrok a vo veľkosti výtrusov medzi First Nature a MushroomExpert sú uvedené v poliach hymenium a výtrusný prach, nie spriemerované. Uložené obdobie výskytu je neskorá jeseň až jar (mesiace 10–5). nahuby.sk uvádza druh po celý rok (I–XII); botany.cz zdôrazňuje február–apríl a október–november; MushroomExpert poznamenáva, že plodnice možno nachádzať takmer po celý rok.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Lentinus-brumalis/trudnik-zimny/choros-poloplastvovy/ID1824",
+        "https://botany.cz/cs/polyporus-brumalis/",
+        "https://fotonet.sk/atlas/fungi_huby/lentinus-brumalis",
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "trúdnik zimný"
+    },
+    "sl": {
+      "description": "Lentinus brumalis je majhen, čvrst, saprotrofen luknjičar, ki raste na odmrlem lesu listavcev, zlasti na odpadlih vejah breze in bukve. Najpogosteje se pojavlja od pozne jeseni do pomladi, čeprav lahko preperele trosnjake vztrajajo velik del leta. Sivo rjav do temno rjav klobuk sedi na vitkem, običajno osrednjem betu, svetla spodnja stran pa je gosto posejana z drobnimi cevčicami.",
+      "cap": "Klobuk meri 2–8 cm v premeru, sprva je izbočen z zavihanim robom, pozneje se splošči ali plitvo udre, pogosto z nekoliko valovitim robom. Suha površina je gola ali zelo fino dlakava, običajno sivo rjava do temno rumenorjava ali temno rjava in pogosto pasasta; starejši klobuki močno potemijo. Meso klobuka je belo in usnjato, debelo 1–5 mm, in v suhem vremenu zelo otrdi.",
+      "hymenium": "Cevčice so sprva bele, gosto zložene po 2–3 na 1 mm, in nekoliko pritečejo po betu navzdol. Luknjice so okrogle do rahlo oglate, belkaste in s staranjem preidejo v rumenkastorjavo ali smetano. Viri se razhajajo glede globine cevčic: First Nature navaja 0,1–0,4 mm, MushroomExpert pa cevčice do 3 mm.",
+      "stipe": "Bet je osrednji ali nekoliko ekscentričen, dolg 2–4 cm in debel 0,2–0,5 cm, valjast, suh, gol ali fino dlakav, belkast, sivkast ali svetlo do temno rjav. Je čvrst in ne počrni.",
+      "flesh": "Meso je belkasto, tanko in zelo čvrsto, v klobuku usnjato in v suhem vremenu trdo. Vonj je šibko gobji, okus pa ni značilen.",
+      "sporePrint": "Trosni prah je bel. Trose so gladki, valjasti do klobasasti. First Nature jih navaja 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrofen na odmrlem lesu listavcev, običajno na odpadlih vejah, deblih in panjih, zlasti pogosto na brezi in bukvi. Trosnjaki se pojavijo od pozne jeseni do konca pomladi, pogosto v majhnih skupinah na istem deblu, čvrsti klobuki pa lahko vztrajajo še dolgo po koncu tvorjenja trosov.",
+      "uses": "Neužiten. Meso je prečvrsto in preveč neizrazito, da bi imelo kulinarični pomen.",
+      "confusion": "Cerioporus squamosus je veliko večji, s klobuki 10–60 cm, rumeno do rumenorjavo površino, pokrito z velikimi rjavimi luskami, in kratkim betom, ki proti dnu potemni; običajno trosi spomladi do poznega poletja na živih ali odmrlih listavcih, pogosto kot konzole ali v nadstropjih, ne pa kot majhen klobuk z osrednjim betom na odpadlih vejah. Polyporus tuberaster je podoben lijakast luknjičar z osrednjim betom na lesu listavcev, vendar je njegov klobuk 5–10 cm in pokrit z drobnimi luskami, lahko zraste iz gomoljastega sklerocija in trosi poleti in jeseni. Polyporus umbellatus tvori veliko sestavljeno rozeto, do 50 cm v premeru, iz številnih majhnih lijakastih klobukov na večkrat razvejanem bazalnem betu, značilno ob drevesnih osnovah ali na debelih podzemnih koreninah listavcev, najpogosteje hrastov, poleti in jeseni. Picipes rhizophilus je majhen luknjičar s sivkastim klobukom in črnečo bazo beta, ki raste na korenikah stepskih trav, ne na odpadlem lesu listavcev.",
+      "notes": "Shranjene mere sledijo First Nature za klobuk (2–8 cm) in MushroomExpert za bet (2–4 × 0,2–0,5 cm); First Nature beta ne navaja. botany.cz navaja klobuk 2–7 cm in luknjice okoli 0,5–1 mm; myko.cz navaja klobuk 20–60 mm, bet 20–60 × 4–8 mm, luknjice 1–3 na 1 mm in cevčice 1–3 mm. Teh številk ne shranjujemo. Nestrinjanja o globini cevčic in velikosti trosov med First Nature in MushroomExpert so navedena v poljih hymenium in trosnega prahu, ne pa povprečena. Shranjena sezona trosnjakov je pozna jesen do pomladi (meseci 10–5). nahuby.sk vrsto navaja vse leto (I–XII); botany.cz poudarja februar–april in oktober–november; MushroomExpert ugotavlja, da trosnjake lahko najdemo skoraj vse leto.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "zimska strnjenka"
+    },
+    "sr": {
+      "description": "Lentinus brumalis је мала, чврста, сапротрофна рупичарка која расте на мртвом дрвету лишћара, посебно на палим гранама брезе и букве. Најчешће се јавља од касне јесени до пролећа, мада изветрели плодоносна тела могу да потрају велики део године. Сивосмеђи до тамносмеђи шешир седи на витком, обично средишњем стручку, а светао доњи део густо је испуњен ситним цевчицама.",
+      "cap": "Шешир је широк 2–8 cm, најпре испупчен са повијеним ободом, затим се спљошти или плитко удуби, често са помало таласастим ободом. Сува површина је гола или врло фино длакава, обично сивосмеђа до тамно жутосмеђе или тамносмеђе и често зонирана; старији шешири знатно потамне. Месо шешира је бело и кожасто, дебљине 1–5 mm, и на сувом постаје врло тврдо.",
+      "hymenium": "Цевчице су најпре беле, густо збијене по 2–3 на 1 mm, и мало силазе низ стручак. Поре су округле до благо угласте, беличасте и старењем прелазе у жућкастосмеђу или крем. Извори се не слажу о дубини цевчица: First Nature наводи 0,1–0,4 mm, док MushroomExpert наводи цевчице до 3 mm.",
+      "stipe": "Стручак је средишњи или помало ексцентричан, дуг 2–4 cm и дебео 0,2–0,5 cm, ваљкаст, сув, го или фино длакав, беличаст, сивкаст или светло до тамносмеђ. Чврст је и не поцрни.",
+      "flesh": "Месо је беличасто, танко и врло чврсто, у шеширу кожасто, а на сувом тврдо. Мирис је слабо печурски, а укус није посебан.",
+      "sporePrint": "Отисак спора је бео. Споре су глатке, цилиндричне до кобасичасте. First Nature их наводи 4–7 × 2–2,5 µm; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Сапротрофна на мртвом дрвету лишћара, обично на палим гранама, деблима и пањевима, посебно често на брези и букви. Плодоносна тела се јављају од касне јесени до краја пролећа, често у малим групама на истом деблу, а чврсти шешири могу остати дуго након што престану да стварају споре.",
+      "uses": "Нејестива. Месо је превише чврсто и неприметно да би имало кулинарски значај.",
+      "confusion": "Cerioporus squamosus знатно је већи, са шеширима 10–60 cm, жутом до жутосмеђом површином покривеном великим смеђим љускама и кратким стручком који према основи тамни; обично плодоноси од пролећа до касног лета на живим или мртвим лишћарима, често као конзоле или у спратовима, а не као мали шешир са средишњим стручком на палим гранама. Polyporus tuberaster је слична левкаста рупичарка са средишњим стручком на дрвету лишћара, али њен шешир има 5–10 cm и покривен је ситним љускама, може израстати из кртоластог склероција и плодоноси лети и у јесен. Polyporus umbellatus образује велику сложену розету, до 50 cm у пречнику, од многих малих левкастих шешира на вишеструко разгранатом базалном стручку, типично при основама или на дебелим подземним коренима лишћара, најчешће храстова, лети и у јесен. Picipes rhizophilus је мала рупичарка са сивкастим шеширом и црнећом основом стручка, која расте на ризомима степских трава, а не на палом дрвету лишћара.",
+      "notes": "Сачуване величине следе First Nature за шешир (2–8 cm) и MushroomExpert за стручак (2–4 × 0,2–0,5 cm); First Nature не наводи величину стручка. botany.cz наводи шешир 2–7 cm и поре око 0,5–1 mm; myko.cz наводи шешир 20–60 mm, стручак 20–60 × 4–8 mm, поре 1–3 на 1 mm и цевчице 1–3 mm. Те бројке се не чувају. Неслагања о дубини цевчица и величини спора између First Nature и MushroomExpert наведена су у пољима hymenium и отиска спора, без усредњавања. Сачувана сезона плодоношења је касна јесен до пролећа (месеци 10–5). nahuby.sk наводи врсту током целе године (I–XII); botany.cz наглашава фебруар–април и октобар–новембар; MushroomExpert напомиње да се плодоносна тела могу налазити готово током целе године.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "Lentinus brumalis är en liten, seg, saprotrof ticka som bildar fruktkroppar på död lövved, särskilt på fallna grenar av björk och bok. Den påträffas oftast från sen höst till vår, även om vittrade fruktkroppar kan stå kvar en stor del av året. Den gråbruna till mörkbruna hatten sitter på en slank, vanligen central fot, och den ljusa undersidan är tätt packad med mycket små rör.",
+      "cap": "Hatten är 2–8 cm bred, först välvd med invikt kant, därefter tillplattad eller grunt nedsänkt, ofta med något vågig kant. Den torra ytan är kal eller mycket fint hårig, vanligen gråbrun till mörkt gulbrun eller mörkbrun och ofta zonerad; äldre hattar blir mycket mörkare. Hatköttet är vitt och läderartat, 1–5 mm tjockt, och blir mycket hårt i torrt väder.",
+      "hymenium": "Rören är först vita, tätt packade med 2–3 per mm, och löper något nedför foten. Porerna är runda till något kantiga, vitaktiga och blir med åldern buff- eller gräddfärgade. Källorna är oense om rörens djup: First Nature anger 0,1–0,4 mm, medan MushroomExpert anger rör upp till 3 mm.",
+      "stipe": "Foten är central eller något excentrisk, 2–4 cm lång och 0,2–0,5 cm tjock, jämntjock, torr, kal eller fint hårig, och vitaktig, gråaktig eller ljust till mörkt brun. Den är seg och blir inte svart.",
+      "flesh": "Köttet är vitaktigt, tunt och mycket segt, läderartat i hatten och hårt i torrt väder. Lukten är svagt svampartad och smaken inte särpräglad.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är släta och cylindriska till korvformade. First Nature anger dem som 4–7 × 2–2,5 µm; MushroomExpert som 6–7 × 1–1,5 µm.",
+      "habitat": "Saprotrof på död lövved, vanligen på fallna grenar, stammar och stubbar, och särskilt ofta på björk och bok. Fruktkropparna kommer från sen höst till slutet av våren, ofta i små grupper på samma stock, och de sega hattarna kan stå kvar länge efter att de slutat bilda sporer.",
+      "uses": "Oätlig. Köttet är för segt och obetydligt för att ha kulinariskt intresse.",
+      "confusion": "Cerioporus squamosus är mycket större, med hattar på 10–60 cm, en gul till tanfärgad yta mönstrad med stora bruna fjäll och en kort fot som mörknar mot basen; den fruktifierar vanligen från vår till sensommar på levande eller död lövved, ofta som konsoler eller i våningar, inte som en liten centralt skaftad hatt på fallna grenar. Polyporus tuberaster är en liknande trattformad, centralt skaftad ticka på lövved, men hatten är 5–10 cm och täckt av små fjäll, den kan utgå från ett knöllikt sklerotium och fruktifierar på sommaren och hösten. Polyporus umbellatus bildar en stor sammansatt rosett på upp till 50 cm tvärsöver av många små, trattformade hattar från en upprepat grenad basal fot, typiskt vid basen eller på tjocka underjordiska rötter av lövträd, oftast ek, på sommaren och hösten. Picipes rhizophilus är en liten ticka med gråaktig hatt och svartaktig fotbas som växer på jordstammar av stäppgräs, inte på fallen lövved.",
+      "notes": "De lagrade måtten följer First Nature för hatten (2–8 cm) och MushroomExpert för foten (2–4 × 0,2–0,5 cm); First Nature anger inga fotmått. botany.cz anger hatt 2–7 cm och porer omkring 0,5–1 mm; myko.cz anger hatt 20–60 mm, fot 20–60 × 4–8 mm, porer 1–3 per mm och rör 1–3 mm. Dessa siffror lagras inte. Meningsskiljaktigheter om rördjup och sporstorlek mellan First Nature och MushroomExpert står i fälten hymenium och sporavtryck och medelvärdesbildas inte. Den lagrade fruktsäsongen är sen höst till vår (månaderna 10–5). nahuby.sk anger arten året om (I–XII); botany.cz framhåller februari–april och oktober–november; MushroomExpert noterar att fruktkroppar nästan kan hittas året om.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH",
+        "https://www.wikidata.org/wiki/Q96895499",
+        "https://sv.wikipedia.org/wiki/Vinterticka"
+      ],
+      "label": "vinterticka"
+    },
+    "tr": {
+      "description": "Lentinus brumalis, özellikle huş ve kayının düşmüş dallarında olmak üzere ölü yapraklı ağaç odununda meyve veren küçük, sert, saprotrof bir polipordur. En sık geç sonbahardan ilkbahara kadar bulunur; bozulmuş meyve gövdeleri ise yılın büyük bölümünde kalabilir. Gri-kahverengiden koyu kahverengiye şapka, ince, genellikle merkezi bir sapın üzerindedir ve soluk alt yüz çok küçük tüplerle sıkça doludur.",
+      "cap": "Şapka 2–8 cm genişliğindedir; önce kıvrık kenarlı dışbükeydir, sonra yassılaşır veya sığ biçimde çöker, kenarı çoğu zaman biraz dalgalıdır. Kuru yüzey çıplak veya çok ince tüylüdür, genellikle gri-kahverengiden koyu sarı-kahverengiye veya koyu kahverengiye değişir ve çoğu zaman kuşaklıdır; yaşlı şapkalar belirgin biçimde koyulaşır. Şapka eti beyaz ve derimsidir, 1–5 mm kalınlığındadır ve kuru havada çok sertleşir.",
+      "hymenium": "Tüpler önce beyazdır, milimetrede 2–3 olacak şekilde sık durur ve sap boyunca biraz iner. Gözenekler yuvarlaktan hafif köşeliye, beyazımsıdır ve yaşlandıkça buff veya krem rengine döner. Kaynaklar tüp derinliği konusunda ayrılır: First Nature 0,1–0,4 mm verir, MushroomExpert ise tüpleri 3 mm'ye kadar kaydeder.",
+      "stipe": "Sap merkezi veya biraz eksantriktir, 2–4 cm uzunluğunda ve 0,2–0,5 cm kalınlığındadır, düz, kuru, çıplak veya ince tüylü, beyazımsı, grimsi veya açık ile koyu kahverengi arasındadır. Serttir ve kararmaz.",
+      "flesh": "Et beyazımsı, ince ve çok serttir, şapkada derimsi, kuru havada serttir. Koku zayıf mantarımsıdır, tat ayırt edici değildir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar pürüzsüz, silindirik ile sosis biçimli arasındadır. First Nature bunları 4–7 × 2–2,5 µm olarak verir; MushroomExpert 6–7 × 1–1,5 µm.",
+      "habitat": "Ölü yapraklı ağaç odununda saprotroftur, genellikle düşmüş dallarda, gövdelerde ve kütüklerde, özellikle huş ve kayında sıktır. Meyve gövdeleri geç sonbahardan ilkbahar sonuna kadar ortaya çıkar, çoğu zaman aynı gövde üzerinde küçük gruplar halinde, ve sert şapkalar spor üretimini durdurduktan uzun süre sonra da kalabilir.",
+      "uses": "Yenmez. Et, mutfak açısından ilgi uyandırmayacak kadar sert ve önemsizdir.",
+      "confusion": "Cerioporus squamosus çok daha büyüktür, 10–60 cm şapkaları, büyük kahverengi pullarla desenlenmiş sarı ile tan renkli yüzeyi ve tabana doğru koyulaşan kısa sapı vardır; genellikle ilkbahardan geç yaza kadar canlı veya ölü yapraklı ağaçlarda, çoğu zaman konsol veya katmanlar halinde meyve verir, düşmüş dallardaki küçük merkezi saplı bir şapka olarak değil. Polyporus tuberaster, yapraklı odun üzerindeki benzer huni biçimli, merkezi saplı bir polipordur ancak şapkası 5–10 cm'dir ve küçük pullarla örtülüdür, yumru benzeri bir sklerottan çıkabilir ve yaz ile sonbaharda meyve verir. Polyporus umbellatus, tekrar tekrar dallanan bazal bir sap üzerindeki birçok küçük huni biçimli şapkadan, 50 cm çapa kadar büyük bir bileşik rozet oluşturur; tipik olarak yapraklı ağaçların, en sık meşelerin, tabanlarında veya kalın yeraltı köklerinde, yaz ve sonbaharda görülür. Picipes rhizophilus, boz şapkası ve siyahımsı sap tabanı olan küçük bir polipordur; düşmüş yapraklı odunda değil, bozkır otlarının rizomlarında büyür.",
+      "notes": "Saklanan ölçüler şapka için First Nature'ı (2–8 cm), sap için MushroomExpert'i (2–4 × 0,2–0,5 cm) izler; First Nature sap ölçüsü vermez. botany.cz şapkayı 2–7 cm, gözenekleri yaklaşık 0,5–1 mm verir; myko.cz şapka 20–60 mm, sap 20–60 × 4–8 mm, gözenekler milimetrede 1–3 ve tüpler 1–3 mm verir. Bu sayılar saklanmaz. First Nature ile MushroomExpert arasındaki tüp derinliği ve spor boyutu anlaşmazlıkları himenyum ve spor izi alanlarında verilir, ortalanmaz. Saklanan meyve mevsimi geç sonbahardan ilkbahara kadardır (aylar 10–5). nahuby.sk türü tüm yıl (I–XII) kaydeder; botany.cz Şubat–Nisan ve Ekim–Kasım'ı vurgular; MushroomExpert meyve gövdelerinin neredeyse tüm yıl bulunabileceğini not eder.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Lentinus brumalis — невеликий, жорсткий, сапротрофний трутовик, що плодоносить на мертвій деревині листяних порід, особливо на опалих гілках берези та бука. Найчастіше його знаходять із пізньої осені до весни, хоча вивітрілі плодові тіла можуть зберігатися більшу частину року. Сіро-коричнева до темно-коричневої шапинка сидить на тонкій, зазвичай центральній ніжці, а бліда нижня сторона густо вкрита крихітними трубочками.",
+      "cap": "Шапинка 2–8 cm у діаметрі, спочатку опукла з підгорнутим краєм, потім сплощується або стає мілко вдавленою, часто з трохи хвилястим краєм. Суха поверхня гола або дуже тонко опушена, зазвичай сіро-коричнева до темно-жовто-коричневої або темно-коричневої й часто зональна; старі шапинки помітно темнішають. М'якоть шапинки біла й шкіряста, завтовшки 1–5 mm, і в суху погоду стає дуже твердою.",
+      "hymenium": "Трубочки спочатку білі, щільно розташовані по 2–3 на 1 mm, і трохи сходять на ніжку. Пори округлі до трохи кутастих, білуваті й з віком стають палевими або кремовими. Джерела розходяться щодо глибини трубочок: First Nature вказує 0,1–0,4 mm, тоді як MushroomExpert наводить трубочки до 3 mm.",
+      "stipe": "Ніжка центральна або дещо ексцентрична, завдовжки 2–4 cm і завтовшки 0,2–0,5 cm, рівна, суха, гола або тонко опушена, білувата, сірувата або світло- до темно-коричневої. Вона жорстка й не чорніє.",
+      "flesh": "М'якоть білувата, тонка й дуже жорстка, у шапинці шкіряста і в суху погоду тверда. Запах слабко грибний, смак не характерний.",
+      "sporePrint": "Споровий порошок білий. Спори гладкі, циліндричні до ковбасоподібних. First Nature подає їх як 4–7 × 2–2,5 µm; MushroomExpert як 6–7 × 1–1,5 µm.",
+      "habitat": "Сапротроф на мертвій деревині листяних порід, зазвичай на опалих гілках, стовбурах і пнях, і особливо часто на березі та буку. Плодові тіла з'являються з пізньої осені до кінця весни, часто невеликими групами на тому самому стовбурі, а жорсткі шапинки можуть зберігатися довго після закінчення спороношення.",
+      "uses": "Неїстівний. М'якоть надто жорстка й незначна, щоб мати кулінарний інтерес.",
+      "confusion": "Cerioporus squamosus набагато більший, із шапинками 10–60 cm, жовтою до палевої поверхнею, вкритою великими коричневими лусочками, і короткою ніжкою, що темнішає до основи; зазвичай плодоносить від весни до пізнього літа на живих або мертвих листяних деревах, часто консолями чи ярусами, а не як невелика шапинка з центральною ніжкою на опалих гілках. Polyporus tuberaster — подібний лійкоподібний трутовик із центральною ніжкою на листяній деревині, але його шапинка 5–10 cm і вкрита дрібними лусочками, він може виростати з бульбоподібного склероція і плодоносить улітку та восени. Polyporus umbellatus утворює велику складну розетку до 50 cm у поперечнику з багатьох невеликих лійкоподібних шапинок на багаторазово розгалуженій базальній ніжці, зазвичай біля основ або на товстих підземних коренях листяних дерев, найчастіше дубів, улітку та восени. Picipes rhizophilus — невеликий трутовик із сіруватою шапинкою і чорнішою основою ніжки, що росте на кореневищах степових злаків, а не на опалій листяній деревині.",
+      "notes": "Збережені розміри відповідають First Nature для шапинки (2–8 cm) і MushroomExpert для ніжки (2–4 × 0,2–0,5 cm); First Nature не наводить розмірів ніжки. botany.cz дає шапинку 2–7 cm і пори близько 0,5–1 mm; myko.cz дає шапинку 20–60 mm, ніжку 20–60 × 4–8 mm, пори 1–3 на 1 mm і трубочки 1–3 mm. Ці цифри не зберігаються. Розбіжності щодо глибини трубочок і розміру спор між First Nature і MushroomExpert наведено в полях гіменію та спорового порошку, без усереднення. Збережений сезон плодоношення — пізня осінь до весни (місяці 10–5). nahuby.sk вказує вид протягом усього року (I–XII); botany.cz підкреслює лютий–квітень і жовтень–листопад; MushroomExpert зазначає, що плодові тіла можна знаходити майже цілий рік.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "Трутовик зимовий"
+    },
+    "zh": {
+      "description": "Lentinus brumalis 是一种小型、坚韧的腐生多孔菌，生于阔叶树枯木上，尤其是桦树和山毛榉的落地枝条。最常见于晚秋至春季，但风化的子实体可存留一年中的大部分时间。灰褐色至深褐色的菌盖着生于细长、通常中生的菌柄上，浅色的腹面密布微小的管孔。",
+      "cap": "菌盖直径 2–8 cm，起初凸起、边缘内卷，随后变平或浅凹，边缘常略呈波状。干燥表面光滑或有极细的毛，通常灰褐至深黄褐或深褐色，常有环带；老菌盖明显变深。菌盖肉白色、革质，厚 1–5 mm，干燥时变得非常硬。",
+      "hymenium": "管孔起初白色，密度为每 mm 2–3 个，并略沿菌柄下延。孔口圆形至稍呈多角形，近白色，老后转为浅黄褐或奶油色。各来源对管孔深度不一致：First Nature 给出 0.1–0.4 mm，而 MushroomExpert 记录管孔可达 3 mm。",
+      "stipe": "菌柄中生或稍偏生，长 2–4 cm，粗 0.2–0.5 cm，等粗、干燥、光滑或有细毛，近白、灰白或浅褐至深褐色。质地坚韧，不变黑。",
+      "flesh": "菌肉近白色，薄而非常坚韧，在菌盖中呈革质，干燥时坚硬。气味微有菇香，味道不显著。",
+      "sporePrint": "孢子印白色。孢子平滑，圆柱形至腊肠形。First Nature 给出 4–7 × 2–2.5 µm；MushroomExpert 给出 6–7 × 1–1.5 µm。",
+      "habitat": "腐生于阔叶树枯木，通常在落地枝条、树干和树桩上，尤其常见于桦树和山毛榉。子实体自晚秋出现至春末，常在同一树干上成小群，坚韧的菌盖在停止产孢后仍可长时间存留。",
+      "uses": "不可食用。菌肉过于坚韧单薄，没有烹饪价值。",
+      "confusion": "Cerioporus squamosus 大得多，菌盖 10–60 cm，表面黄至浅褐色并有大型褐色鳞片，短柄向基部变深；通常在春至晚夏生于活的或死的阔叶树上，常呈托架状或层叠，而不是落地枝上的小型中生菌盖。Polyporus tuberaster 是阔叶木材上类似的漏斗形、中生柄多孔菌，但菌盖 5–10 cm 并覆有小鳞片，可由块茎状菌核长出，并在夏秋出菇。Polyporus umbellatus 在反复分枝的基部柄上形成由许多小型漏斗状菌盖组成的大型复合莲座，直径可达 50 cm，通常在阔叶树基部或粗大地下根上，最常见于橡树，于夏秋出现。Picipes rhizophilus 是小型多孔菌，菌盖带灰色、柄基变黑，生于草原禾草的根状茎上，而非落地的阔叶枯木。",
+      "notes": "所存尺寸菌盖依 First Nature（2–8 cm），菌柄依 MushroomExpert（2–4 × 0.2–0.5 cm）；First Nature 未给出菌柄尺寸。botany.cz 给出菌盖 2–7 cm、孔口约 0.5–1 mm；myko.cz 给出菌盖 20–60 mm、菌柄 20–60 × 4–8 mm、孔口每 mm 1–3 个、管孔 1–3 mm。这些数字不予保存。First Nature 与 MushroomExpert 在管孔深度和孢子大小上的分歧写在子实层和孢子印栏中，不予平均。所存出菇季节为晚秋至春季（月份 10–5）。nahuby.sk 记载本种全年可见（I–XII）；botany.cz 强调 2–4 月和 10–11 月；MushroomExpert 指出几乎全年都可找到子实体。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7838425/vernacularNames",
+        "https://api.catalogueoflife.org/dataset/3LR/taxon/3T5MH"
+      ],
+      "label": "冬生多孔菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Boletus brumalis",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Polyporus brumalis",
+      "author": "(Pers.) Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polyporellus brumalis",
+      "author": "(Pers.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Leucoporus brumalis",
+      "author": "(Pers.) Speg.",
+      "year": 1926,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polystictus brumalis",
+      "author": "(Pers.) Fr.",
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Boletus fuscidulus",
+      "author": "Schrad.",
+      "year": 1792,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Polyporus fuscidulus",
+      "author": "(Schrad. ex J.F. Gmel.) Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 299,
+  "citation": "International Journal of Medicinal Mushrooms (Redding) 12(1): 88 (2010)"
 }
 ];
