@@ -1351,5 +1351,14 @@ export const TAXA = {
   },
   Psilocybe: {
     rank: "genus"
+  },
+  Hemileccinum: {
+    rank: "genus"
+  },
+  Leccinellum: {
+    rank: "genus"
+  },
+  Porphyrellus: {
+    rank: "genus"
   }
 };

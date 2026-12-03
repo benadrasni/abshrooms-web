@@ -293043,5 +293043,2884 @@ export const CATALOG = [
       }
     ],
     "reserved": false
+  },
+  {
+    "id": 293,
+    "name": "Hemileccinum impolitum",
+    "author": "(Fr.) Šutara",
+    "citation": "Czech Mycol. 60(1): 55 (2008)",
+    "family": "Boletaceae",
+    "genus": "Hemileccinum",
+    "order": "Boletales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Agaricomycetidae",
+      "Boletales",
+      "Boletaceae",
+      "Hemileccinum"
+    ],
+    "summary": [
+      "Boletales",
+      "Boletaceae",
+      "Hemileccinum"
+    ],
+    "edibility": "edible",
+    "hymenium": "tubes",
+    "where": [
+      "ground"
+    ],
+    "color": [
+      "brown",
+      "yellow",
+      "dark"
+    ],
+    "capFrom": 5,
+    "capTo": 15,
+    "stipeHeightFrom": 5,
+    "stipeHeightTo": 15,
+    "stipeThickFrom": 2,
+    "stipeThickTo": 6,
+    "fruitingFrom": 5,
+    "fruitingTo": 11,
+    "added": "2026-12-02",
+    "label": {
+      "en": "iodine bolete",
+      "bg": "сиво-жълта манатарка",
+      "cs": "hřib plavý",
+      "da": "bleg rørhat",
+      "de": "Fahler Röhrling",
+      "et": "kollane kivipuravik",
+      "fi": "kalvastatti",
+      "fr": "bolet dépoli",
+      "he": "גושית צהבהבה",
+      "hu": "okkerszínű tinóru",
+      "lt": "blyškusis baravykas",
+      "nl": "goudporieboleet",
+      "no": "gul rørsopp",
+      "pl": "płowiec jodoformowy",
+      "ru": "полубелый гриб",
+      "sk": "hríb plavý",
+      "sl": "preprosti turkovec",
+      "sv": "bleksopp",
+      "uk": "боровик жовтий",
+      "zh": "黃褐牛肝菌"
+    },
+    "names": {
+      "en": [],
+      "ar": [],
+      "bg": [],
+      "cs": [
+        "hřib nelesklý"
+      ],
+      "da": [],
+      "de": [],
+      "es": [],
+      "et": [],
+      "fa": [],
+      "fi": [],
+      "fr": [
+        "bolet feutré",
+        "bolet à odeur d'iode"
+      ],
+      "he": [],
+      "hi": [],
+      "hr": [],
+      "hu": [
+        "okkervargánya"
+      ],
+      "id": [],
+      "it": [],
+      "ja": [],
+      "ko": [],
+      "lt": [
+        "blyškusis puslepšis"
+      ],
+      "lv": [],
+      "nl": [],
+      "no": [],
+      "pl": [
+        "borowik płowy"
+      ],
+      "pt": [],
+      "ro": [],
+      "ru": [
+        "желтожебрик",
+        "гемилекцинум грубый",
+        "лимонник"
+      ],
+      "sk": [],
+      "sl": [],
+      "sr": [],
+      "sv": [],
+      "tr": [],
+      "uk": [],
+      "zh": []
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=511902",
+          "detail": "511902"
+        },
+        {
+          "group": "name",
+          "name": "Species Fungorum",
+          "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=511902",
+          "detail": "511902"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/511902"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q1323787"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Hemileccinum_impolitum"
+        },
+        {
+          "group": "text",
+          "name": "Boletales.com",
+          "href": "https://boletales.com/genera/boletus/b-impolitus/"
+        },
+        {
+          "group": "text",
+          "name": "First Nature",
+          "href": "https://www.first-nature.com/fungi/hemileccinum-impolitum.php"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Hemileccinum-impolitum/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Fahler_R%C3%B6hrling",
+          "detail": "German"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Bolet_d%C3%A9poli",
+          "detail": "French"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/H%C5%99ib_plav%C3%BD",
+          "detail": "Czech"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/P%C5%82owiec_jodoformowy",
+          "detail": "Polish"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9_%D0%B3%D1%80%D0%B8%D0%B1",
+          "detail": "Russian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/Okkersz%C3%ADn%C5%B1_tin%C3%B3ru",
+          "detail": "Hungarian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://et.wikipedia.org/wiki/Kollane_kivipuravik",
+          "detail": "Estonian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://lt.wikipedia.org/wiki/Bly%C5%A1kusis_baravykas",
+          "detail": "Lithuanian"
+        }
+      ],
+      "bg": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://bg.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B2%D0%BE-%D0%B6%D1%8A%D0%BB%D1%82%D0%B0_%D0%BC%D0%B0%D0%BD%D0%B0%D1%82%D0%B0%D1%80%D0%BA%D0%B0"
+        }
+      ],
+      "cs": [
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Hemileccinum-impolitum/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/H%C5%99ib_plav%C3%BD"
+        }
+      ],
+      "da": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://da.wikipedia.org/wiki/Bleg_r%C3%B8rhat"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "de": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Fahler_R%C3%B6hrling"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "es": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://es.wikipedia.org/wiki/Boletus_impolitus"
+        }
+      ],
+      "et": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://et.wikipedia.org/wiki/Kollane_kivipuravik"
+        }
+      ],
+      "fi": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fi.wikipedia.org/wiki/Kalvastatti"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "fr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Bolet_d%C3%A9poli"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "he": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "hu": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/Okkersz%C3%ADn%C5%B1_tin%C3%B3ru"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "it": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://it.wikipedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "lt": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://lt.wikipedia.org/wiki/Bly%C5%A1kusis_baravykas"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "nl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://nl.wikipedia.org/wiki/Goudporieboleet"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "no": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "pl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/P%C5%82owiec_jodoformowy"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "pt": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pt.wikipedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "ro": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Boletus_impolitus"
+        }
+      ],
+      "ru": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%BB%D1%83%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9_%D0%B3%D1%80%D0%B8%D0%B1"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "sk": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "sl": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "sr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sr.wikipedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "sv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Bleksopp"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/9108288",
+          "detail": "9108288"
+        }
+      ],
+      "uk": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%BA_%D0%B6%D0%BE%D0%B2%D1%82%D0%B8%D0%B9"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ],
+      "zh": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://zh.wikipedia.org/wiki/%E9%BB%83%E8%A4%90%E7%89%9B%E8%82%9D%E8%8F%8C"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Hemileccinum_impolitum"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum@400.webp",
+    "plateCredit": {
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_1.webp",
+        "author": "Barry Walter",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/324856036",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_2.webp",
+        "author": "Dimitǎr Boevski",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/118032263",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_3.webp",
+        "author": "Enrico Tomschke",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/49641862",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_4.webp",
+        "author": "Barry Walter",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/324856036",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_5.webp",
+        "author": "Virn Stothers",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/305013272",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "figures": [
+      {
+        "role": "illustration",
+        "path": "photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum@1600.webp",
+        "author": "Adrian Benko (Gemini)",
+        "license": "All rights reserved",
+        "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum@1600.webp"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_1.webp",
+        "author": "Barry Walter",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/324856036"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_2.webp",
+        "author": "Dimitǎr Boevski",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/118032263"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_3.webp",
+        "author": "Enrico Tomschke",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/49641862"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_4.webp",
+        "author": "Barry Walter",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/324856036"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Boletaceae/Hemileccinum_impolitum/Hemileccinum_impolitum_5.webp",
+        "author": "Virn Stothers",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/305013272"
+      }
+    ],
+    "text": {
+      "en": {
+        "description": "An uncommon ectomycorrhizal bolete native to temperate and southern Europe, with its main strongholds in central and Mediterranean regions and sparser occurrences northwards into southern Britain, southern Scandinavia, and the Baltic states. It grows on the ground in warm broad-leaved woodlands, parks, and woodland edges, chiefly with oaks.",
+        "cap": "Measuring 5–15 cm across (occasionally reaching 20 cm), the cap starts hemispherical with an angular, slightly inrolled margin before expanding to convex and finally nearly flat, sometimes with a gently uplifted or lobed edge. The surface is dry, matte, and unpolished, at first finely felted with a dense silvery-grey filamentous coating that wears away with age, and may crack in dry weather. Colour ranges from greyish-ochre, pale tan, and clay-buff to pale brown, chestnut-brown, or olivaceous-brown, typically unchanging or darkening slightly where damaged; a drop of ammonium hydroxide turns the cap cuticle violet.",
+        "hymenium": "The tubes are 5–20 mm (occasionally to 30 mm) deep, adnate to almost free and rounded around the stipe, easily separable from the cap flesh, pale yellow to bright lemon-yellow at first and becoming greenish-yellow to olivaceous with age, unchanging when cut or rarely staining faintly greenish-brown. The pores are small (0.5–1 mm), rounded to slightly angular with age, lemon-yellow to chrome-yellow, unchanging on bruising or rarely turning faintly brownish-green. Basidia are 4-spored and clavate, and the hymenium bears both cheilocystidia and pleurocystidia.",
+        "stipe": "The solid, sturdy stipe is 5–15 cm tall and 2–6 cm thick, cylindrical, club-shaped, or swollen-ventricose, usually tapering slightly or rounded at the base without rooting. It is pale yellow to cream, brighter lemon-yellow near the apex, and often marked below the tubes with a discreet reddish-brown or vinaceous band or flush, sometimes also reddish-spotted toward the base. The surface lacks any reticulation and is instead covered with fine concolorous to darker granules or minute pustules (scabrosities) that can brown with age.",
+        "flesh": "Thick, firm when young and softening in mature caps, the flesh is whitish to pale yellow, deeper lemon-yellow above the tubes, under the stipe cuticle, and sometimes at the very base, where it may also show reddish or brownish tinges. It does not turn blue when cut, remaining unchanged or rarely flushing faintly pinkish-brown above the tubes and in the stipe base. The taste is mild to faintly acidic or slightly sweetish; the odour is weak in young specimens but develops a distinctive, sharp iodine, iodoform, or carbolic smell, strongest at the cut stipe base and in older fruit bodies. Hyphae in the stipe base are inamyloid in Melzer's reagent.",
+        "sporePrint": "The spore print is olive-brown to walnut-brown. Basidiospores are fusiform to elongated ellipsoid, measuring 10–16 × 4–6 µm (commonly 11–14 × 4.5–5.5 µm); they appear smooth under light microscopy, though scanning electron microscopy reveals fine warts and minute pits on the surface.",
+        "habitat": "Ectomycorrhizal primarily with oaks (Quercus), and less frequently with hornbeam (Carpinus), beech (Fagus), sweet chestnut (Castanea), lime (Tilia), or occasionally pines (Pinus). It prefers warm, sunlit deciduous woods, forest margins, wooded meadows, pond embankments, and parks on calcareous, clayey, or occasionally acidic soils. Fruit bodies appear singly or in small groups from late May to November, peaking between June and October.",
+        "uses": "Edible, though opinions on its culinary appeal vary because of its pronounced raw iodoform odour; some regional guides regard it as inedible for that reason. The chemical smell dissipates on boiling, thorough cooking, or drying, leaving a mild flavour, and young specimens are valued in parts of Eastern and Southern Europe. Because it is rare and threatened across much of its northern and central European range, leaving it unpicked is widely recommended.",
+        "confusion": "Hemileccinum depilatum shares the yellow pores, non-bluing flesh, and iodine odour at the stipe base, but has a distinctly wrinkled or hammered cap surface, a palisadoderm cuticle of short rounded cells rather than a filamentous trichodermium, and associates mainly with Carpinus and Ostrya. Butyriboletus appendiculatus and other Butyriboletus species have a clearly reticulate stipe, lack the iodine odour, and typically bruise weakly blue. Caloboletus radicans and Caloboletus calopus are bitter, have a reticulate stipe, and stain strongly blue when cut or bruised. Leccinellum lepidum has a viscid, hammered cap that does not turn violet with ammonia, flesh that slowly turns violaceous-grey to blackish, and longer spores up to 20 µm. Xerocomus subtomentosus has larger, angular pores that bruise bluish, lacks stipe scabrosities, and shows pinkish-brown flesh in the lower stipe.",
+        "notes": "Listed as threatened or near threatened on several national red lists across northern and central Europe, including Near Threatened in the Czech Republic, and red-listed in Estonia and Lithuania. Phylogenetic studies place it outside Boletus, Xerocomus, and Leccinum in a small lineage within the subfamily Xerocomoideae that includes only two European species (Hemileccinum impolitum and Hemileccinum depilatum)."
+      },
+      "ar": {
+        "description": "فطر بوليْتي غير شائع ذو تكافل فطري جذري خارجي، موطنه الأصلي أوروبا المعتدلة والجنوبية، وتتركز معاقله الرئيسية في المناطق الوسطى والمتوسطية مع حضور أكثر ندرة باتجاه الشمال حتى جنوب بريطانيا وجنوب إسكندنافيا ودول البلطيق. ينمو على التربة في الغابات عريضة الأوراق الدافئة والحدائق وحواف الغابات، وخاصةً مع أشجار البلوط.",
+        "cap": "بعرض ٥–١٥ سم (وقد تصل أحياناً إلى ٢٠ سم)، تبدأ القبعة نصف كروية بحافة زاوية ملتفة قليلاً إلى الداخل قبل أن تتسع لتصبح محدبة ثم شبه مسطحة في النهاية، وأحياناً بحافة مرفوعة برفق أو مفصصة. سطحها جاف وغير لامع وخشن الملمس، ويكون في البداية لبادياً ناعماً مغطى بطبقة ليفية كثيفة رمادية فضية تتآكل مع التقدم في العمر، وقد يتشقق في الطقس الجاف. يتدرج اللون من المغري الرمادي والأسمر الفاتح والبيج الطيني إلى البني الفاتح أو البني الكستنائي أو البني الزيتوني، وعادةً لا يتغير أو يغمق قليلاً عند التلف؛ وتُحوِّل قطرة من هيدروكسيد الأمونيوم بشرة القبعة إلى اللون البنفسجي.",
+        "hymenium": "تبلغ الأنابيب عمق ٥–٢٠ مم (وأحياناً حتى ٣٠ مم)، وهي ملتصقة إلى شبه حرة ومستديرة حول الساق، وتنفصل بسهولة عن لحم القبعة؛ لونها أصفر باهت إلى أصفر ليموني زاهٍ في البداية ثم يصبح أصفر مخضراً إلى زيتوني مع التقدم في العمر، ولا يتغير عند القطع أو يتلطخ نادراً بلون بني مخضر باهت. المسام صغيرة (٠٫٥–١ مم)، مستديرة ثم تصبح زاوية قليلاً مع العمر، ولونها أصفر ليموني إلى أصفر كرومي، لا يتغير عند الرض أو يتحول نادراً إلى أخضر بني باهت. الدعامات رباعية الأبواغ وهراوية الشكل، ويحمل الغشاء البوغي كلاً من السيستيدات الحافية والسيستيدات الجانبية.",
+        "stipe": "الساق مصمتة وقوية بارتفاع ٥–١٥ سم وسماكة ٢–٦ سم، أسطوانية أو هراوية أو منتفخة بطنية، وتضيق عادةً قليلاً أو تستدير عند القاعدة دون تجذر. لونها أصفر باهت إلى كريمي، وأكثر إشراقاً بالأصفر الليموني قرب القمة، وغالباً ما تحمل أسفل الأنابيب شريطاً أو مسحة خفيفة بلون بني محمر أو نبيذي، وأحياناً بقعاً محمرة نحو القاعدة. يخلو السطح من أي تشبيك، وبدلاً من ذلك يغطى بحبيبات دقيقة من اللون نفسه أو أغمق أو ببثور خشنة دقيقة قد تسمر مع التقدم في العمر.",
+        "flesh": "اللحم سميك وصلب في الصغر ويلين في القبعات الناضجة، لونه مبيض إلى أصفر باهت، وأعمق بالأصفر الليموني فوق الأنابيب وتحت بشرة الساق وأحياناً في القاعدة تماماً، حيث قد يُظهر أيضاً مسحات محمرة أو بنية. لا يزرق عند القطع، فيبقى دون تغيير أو يكتسب نادراً مسحة بنية وردية باهتة فوق الأنابيب وفي قاعدة الساق. طعمه خفيف إلى حامض قليلاً أو حلو خفيف؛ ورائحته ضعيفة في العينات الصغيرة لكنها تطور رائحة مميزة حادة تشبه اليود أو اليودوفورم أو حمض الكربوليك، وتكون في أقوى حالاتها عند قاعدة الساق المقطوعة وفي الأجسام الثمرية الأكبر سناً. الخيوط الفطرية في قاعدة الساق غير نشوية في كاشف ميلتزر.",
+        "sporePrint": "طبعة الأبواغ بنية زيتونية إلى بنية جوزية. الأبواغ الدعامية مغزلية إلى إهليلجية مستطيلة، بأبعاد ١٠–١٦ × ٤–٦ ميكرومتر (وشائعاً ١١–١٤ × ٤٫٥–٥٫٥ ميكرومتر)؛ تبدو ملساء تحت المجهر الضوئي، لكن المجهر الإلكتروني الماسح يكشف عن ثآليل دقيقة وحفر مجهرية على السطح.",
+        "habitat": "تكافلي جذري خارجي أساساً مع البلوط (Quercus)، وبدرجة أقل مع الشرد (Carpinus) والزان (Fagus) والكستناء الحلو (Castanea) والزيزفون (Tilia)، أو أحياناً مع الصنوبر (Pinus). يفضل الغابات النفضية الدافئة المشمسة وحواف الغابات والمروج المشجرة وضفاف البرك والحدائق في التربة الكلسية أو الطينية أو أحياناً الحمضية. تظهر الأجسام الثمرية منفردة أو في مجموعات صغيرة من أواخر مايو حتى نوفمبر، وتبلغ ذروتها بين يونيو وأكتوبر.",
+        "uses": "صالح للأكل، غير أن الآراء حول قيمته الغذائية تتباين بسبب رائحة اليودوفورم القوية في حالته النيئة؛ وتعده بعض الأدلة الإقليمية غير صالح للأكل لهذا السبب. تتبدد الرائحة الكيميائية عند السلق أو الطهي الجيد أو التجفيف، تاركةً نكهة خفيفة، وتحظى العينات الفتية بتقدير في أجزاء من أوروبا الشرقية والجنوبية. ونظراً لندرته وتعرضه للتهديد في معظم نطاق انتشاره بشمال ووسط أوروبا، يُوصى على نطاق واسع بتركه دون قطف.",
+        "confusion": "يشترك Hemileccinum depilatum في المسام الصفراء واللحم غير المزرق ورائحة اليود عند قاعدة الساق، لكنه يتميز بسطح قبعة مجعد أو مطروق بوضوح، وبشرة من خلايا قصيرة مستديرة (بشرة حاجزية) بدلاً من طبقة شعرية ليفية، ويرتبط أساساً بـ Carpinus وOstrya. أما Butyriboletus appendiculatus وأنواع Butyriboletus الأخرى فلها ساق ذات تشبيك واضح، وتفتقر إلى رائحة اليود، وتزرق عادةً بضعف عند الرض. ويتميز كل من Caloboletus radicans وCaloboletus calopus بطعم مر وساق شبكية وتلون أزرق قوي عند القطع أو الرض. ولـ Leccinellum lepidum قبعة لزجة مطروقة لا تتحول إلى البنفسجي مع الأمونيا، ولحم يتحول ببطء إلى الرمادي البنفسجي فالسواد، وأبواغ أطول تصل إلى ٢٠ ميكرومتر. أما Xerocomus subtomentosus فله مسام أكبر وزاوية تزرق عند الرض، ويخلو من الحبيبات الخشنة على الساق، ويُظهر لحماً بنياً وردياً في أسفل الساق.",
+        "notes": "مدرج ضمن الأنواع المهددة أو القريبة من التهديد في عدة قوائم حمراء وطنية عبر شمال ووسط أوروبا، بما في ذلك فئة قريب من التهديد (Near Threatened) في جمهورية التشيك، ومدرج في القائمتين الحمراوين لإستونيا وليتوانيا. وتضعه الدراسات الفيلوجينية خارج أجناس Boletus وXerocomus وLeccinum في سلالة صغيرة ضمن تحت الفصيلة Xerocomoideae لا تضم في أوروبا سوى نوعين فقط (Hemileccinum impolitum وHemileccinum depilatum)."
+      },
+      "bg": {
+        "description": "Рядък ектомикоризен вид манатарка, разпространен естествено в умерена и южна Европа, с основни находища в централните и средиземноморските райони и по-редки срещания на север до Южна Великобритания, Южна Скандинавия и балтийските страни. Расте на почва в топли широколистни гори, паркове и горски покрайнини, предимно с дъбове.",
+        "cap": "С диаметър 5–15 cm (понякога достига 20 cm), гуглата отначало е полусферична с ъгловат, леко подвит ръб, след което се разперва до изпъкнала и накрая почти плоска, понякога с леко повдигнат или нагънат край. Повърхността е суха, матова и грапава, отначало фино плъстена с гъст сребристосив влакнест налеп, който с възрастта изчезва, а при сухо време може да се напука. Цветът варира от сивоохрен, бледожълтокафяв и глинестобежов до светлокафяв, кестенявокафяв или маслиненокафяв, обикновено непроменлив или леко потъмняващ при нараняване; капка амониев хидроксид оцветява кожицата на гуглата във виолетово.",
+        "hymenium": "Тръбичките са дълбоки 5–20 mm (понякога до 30 mm), прираснали до почти свободни и заоблени около пънчето, лесно отделими от месото на гуглата, отначало бледожълти до ярко лимоненожълти, а с възрастта стават зеленикавожълти до маслинени, непроменливи при разрязване или рядко придобиващи блед зеленикавокафяв оттенък. Порите са дребни (0,5–1 mm), закръглени до леко ъгловати с възрастта, лимоненожълти до хромовожълти, непроменливи при натиск или рядко леко кафеникавозелени. Базидиите са четириспорови и бухалковидни, а хименият носи както хейлоцистидии, така и плевроцистидии.",
+        "stipe": "Плътното и здраво пънче е високо 5–15 cm и дебело 2–6 cm, цилиндрично, бухалковидно или коремчесто задебелено, обикновено леко стеснено или заоблено в основата, без да се вкоренява. То е бледожълто до кремаво, по-ярко лимоненожълто към върха и често белязано под тръбичките с дискретна червеникавокафява или винена ивица или руменина, понякога и с червеникави петна към основата. Повърхността е напълно лишена от мрежа и вместо това е покрита с фини зрънца или дребни брадавички (грапавини) със същия или по-тъмен цвят, които с възрастта могат да покафенеят.",
+        "flesh": "Дебело, плътно при младите гъби и омекващо в зрелите гугли, месото е белезникаво до бледожълто, по-наситено лимоненожълто над тръбичките, под кожицата на пънчето и понякога в самата основа, където може да има и червеникави или кафеникави оттенъци. При разрязване не посинява, остава непроменено или рядко добива блед розовокафяв оттенък над тръбичките и в основата на пънчето. Вкусът е мек до слабо кисел или леко сладникав; миризмата е слаба при младите екземпляри, но развива характерна остра миризма на йод, йодоформ или карбол, най-силна при разрязаната основа на пънчето и при по-старите плодни тела. Хифите в основата на пънчето са неамилоидни в реактива на Мелцер.",
+        "sporePrint": "Споровият прашец е маслиненокафяв до ореховокафяв. Базидиоспорите са вретеновидни до удължено елипсовидни, с размери 10–16 × 4–6 µm (обикновено 11–14 × 4,5–5,5 µm); под светлинен микроскоп изглеждат гладки, но сканиращата електронна микроскопия разкрива фини брадавици и миниатюрни ямки по повърхността.",
+        "habitat": "Ектомикоризен вид предимно с дъбове (Quercus), а по-рядко с габър (Carpinus), бук (Fagus), обикновен кестен (Castanea), липа (Tilia) или понякога борове (Pinus). Предпочита топли, слънчеви широколистни гори, горски покрайнини, гористи ливади, диги на водоеми и паркове върху варовити, глинести или понякога кисели почви. Плодните тела се появяват поединично или на малки групи от края на май до ноември, с пик между юни и октомври.",
+        "uses": "Ядлива, макар че мненията за кулинарните ѝ качества се различават заради изразената сурова миризма на йодоформ; някои регионални справочници я определят като неядлива по тази причина. Химичната миризма изчезва при изваряване, старателна термична обработка или сушене, оставяйки мек вкус, а младите екземпляри са ценени в части от Източна и Южна Европа. Тъй като е рядка и застрашена в голяма част от северно- и централноевропейския си ареал, широко се препоръчва да не се събира.",
+        "confusion": "Hemileccinum depilatum споделя жълтите пори, непосиняващото месо и миризмата на йод в основата на пънчето, но има отчетливо набръчкана или начукана повърхност на гуглата, кожица тип палисадодерм от къси закръглени клетки вместо влакнест триходерм и се среща главно с Carpinus и Ostrya. Butyriboletus appendiculatus и други видове от род Butyriboletus имат ясно изразена мрежа по пънчето, нямат миризма на йод и обикновено посиняват слабо при натиск. Caloboletus radicans и Caloboletus calopus са горчиви, имат мрежесто пънче и посиняват силно при разрязване или натиск. Leccinellum lepidum има слузеста, начукана гугла, която не става виолетова с амоняк, месо, което бавно потъмнява до виолетовосиво и черникаво, и по-дълги спори до 20 µm. Xerocomus subtomentosus има по-едри, ъгловати пори, които посиняват при натиск, няма грапавини по пънчето и има розовокафяво месо в долната част на пънчето.",
+        "notes": "Вписан е като застрашен или почти застрашен в редица национални червени списъци в Северна и Централна Европа, включително Почти застрашен (Near Threatened) в Чехия, както и в червените списъци на Естония и Литва. Филогенетичните изследвания го поставят извън родовете Boletus, Xerocomus и Leccinum в малка еволюционна линия в подсемейство Xerocomoideae, която включва само два европейски вида (Hemileccinum impolitum и Hemileccinum depilatum)."
+      },
+      "cs": {
+        "description": "Méně hojný ektomykorhizní hřib původní v mírné a jižní Evropě, s hlavním těžištěm výskytu ve středoevropských a středomořských oblastech a řidším výskytem směrem na sever do jižní Británie, jižní Skandinávie a pobaltských států. Roste na zemi v teplých listnatých lesích, parcích a na okrajích lesů, především pod duby.",
+        "cap": "Klobouk má průměr 5–15 cm (ojediněle až 20 cm), zpočátku je polokulovitý s hranatým, mírně podvinutým okrajem, poté se rozprostírá v klenutý až téměř plochý, někdy s lehce zvednutým nebo laločnatým okrajem. Povrch je suchý, matný a nelesklý, zpočátku jemně plstnatý s hustým stříbřitě šedým vláknitým povlakem, který stářím mizí, a za suchého počasí může praskat. Barva kolísá od šedookrové, světle žlutohnědé a hlinitě okrové po světle hnědou, kaštanově hnědou nebo olivově hnědou, při poranění se obvykle nemění nebo jen lehce tmavne; kapka roztoku hydroxidu amonného zbarví pokožku klobouku fialově.",
+        "hymenium": "Rourky jsou 5–20 mm (ojediněle až 30 mm) vysoké, přirostlé až téměř volné a u třeně vykrojené, snadno oddělitelné od dužniny klobouku, zpočátku světle žluté až jasně citronově žluté, stářím zelenavě žluté až olivové, na řezu neměnné nebo jen vzácně slabě zelenohnědě nabíhající. Póry jsou drobné (0,5–1 mm), okrouhlé, stářím mírně hranaté, citronově žluté až chromově žluté, po otlačení neměnné nebo jen vzácně slabě hnědozeleně se zbarvující. Bazidie jsou 4výtrusé a kyjovité, v hymeniu jsou přítomny cheilocystidy i pleurocystidy.",
+        "stipe": "Pevný, statný třeň je 5–15 cm vysoký a 2–6 cm tlustý, válcovitý, kyjovitý nebo břichatý, na bázi obvykle mírně zúžený nebo zaoblený, nekořenující. Je světle žlutý až krémový, u vrcholu jasněji citronově žlutý a pod rourkami často označený nenápadným červenohnědým nebo vínovým páskem či nádechem, někdy také červenavě skvrnitý směrem k bázi. Povrch nemá žádnou síťku a místo ní je pokrytý jemnými stejně zbarvenými až tmavšími zrníčky nebo drobnými šupinkami, které mohou stářím hnědnout.",
+        "flesh": "Dužnina je silná, v mládí pevná, ve zralých kloboucích měkne; je bělavá až světle žlutá, sytěji citronově žlutá nad rourkami, pod pokožkou třeně a někdy i na samé bázi, kde může vykazovat také červenavé nebo nahnědlé odstíny. Na řezu nemodrá, zůstává neměnná nebo jen vzácně slabě růžovohnědě nabíhá nad rourkami a v bázi třeně. Chuť je mírná až slabě nakyslá nebo lehce nasládlá; vůně je u mladých plodnic slabá, ale postupně se rozvíjí výrazný ostrý pach jódu, jodoformu nebo karbolu, nejsilnější v rozříznuté bázi třeně a u starších plodnic. Hyfy v bázi třeně jsou v Melzerově činidle neamyloidní.",
+        "sporePrint": "Výtrusný prach je olivově hnědý až ořechově hnědý. Bazidiospory jsou vřetenovité až prodlouženě elipsoidní, měří 10–16 × 4–6 µm (obvykle 11–14 × 4,5–5,5 µm); pod světelným mikroskopem se jeví hladké, ačkoli rastrovací elektronová mikroskopie odhaluje jemné bradavky a drobné jamky na povrchu.",
+        "habitat": "Tvoří ektomykorhizu především s duby (Quercus), méně často s habrem (Carpinus), bukem (Fagus), kaštanovníkem setým (Castanea), lípou (Tilia) nebo ojediněle s borovicemi (Pinus). Upřednostňuje teplé, prosluněné listnaté lesy, okraje lesů, lesní louky, hráze rybníků a parky na vápnitých, jílovitých nebo ojediněle kyselých půdách. Plodnice vyrůstají jednotlivě nebo v menších skupinách od konce května do listopadu, s vrcholem mezi červnem a říjnem.",
+        "uses": "Jedlá houba, ačkoli názory na její kuchyňskou hodnotu se různí kvůli výraznému syrovému pachu po jodoformu; některé regionální příručky ji z tohoto důvodu považují za nejedlou. Chemický pach mizí při vaření, důkladné tepelné úpravě nebo sušení a zanechává mírnou chuť, přičemž mladé plodnice jsou ceněny v částech východní a jižní Evropy. Protože je ve velké části svého severoevropského a středoevropského areálu vzácná a ohrožená, obecně se doporučuje ji nesbírat.",
+        "confusion": "Hemileccinum depilatum sdílí žluté póry, nemodrající dužninu a jódový pach v bázi třeně, ale má zřetelně vrásčitý nebo tepaný povrch klobouku, pokožku typu palisádodermu tvořenou krátkými zaoblenými buňkami místo vláknitého trichodermu a váže se hlavně na habr (Carpinus) a habrovec (Ostrya). Butyriboletus appendiculatus a další druhy rodu Butyriboletus mají zřetelně síťkovaný třeň, postrádají jódový pach a po otlačení obvykle slabě modrají. Caloboletus radicans a Caloboletus calopus jsou hořké, mají síťkovaný třeň a na řezu nebo po otlačení silně modrají. Leccinellum lepidum má slizký, tepaný klobouk, který se s amoniakem nezbarvuje fialově, dužninu pomalu se zbarvující fialově šedě až černě a delší výtrusy až do 20 µm. Xerocomus subtomentosus má větší, hranaté póry, které po otlačení modrají, postrádá zrnitost na třeni a ve spodní části třeně má růžovohnědou dužninu.",
+        "notes": "Je veden jako ohrožený nebo téměř ohrožený na několika národních červených seznamech v severní a střední Evropě, včetně kategorie téměř ohrožený (Near Threatened) v České republice, a je uveden na červených seznamech v Estonsku a Litvě. Fylogenetické studie jej řadí mimo rody Boletus, Xerocomus a Leccinum do malé vývojové linie v rámci podčeledi Xerocomoideae, která zahrnuje pouze dva evropské druhy (Hemileccinum impolitum a Hemileccinum depilatum)."
+      },
+      "da": {
+        "description": "En sjælden ektomykorrhizadannende rørhat hjemmehørende i det tempererede og sydlige Europa med hovedudbredelse i Centraleuropa og Middelhavsområdet samt mere spredte forekomster mod nord i det sydlige Storbritannien, det sydlige Skandinavien og de baltiske lande. Den vokser på jorden i varme løvskove, parker og skovbryn, hovedsageligt sammen med eg.",
+        "cap": "Hatten måler 5–15 cm i diameter (undtagelsesvis op til 20 cm) og er først halvkugleformet med en kantet, let indrullet rand, hvorefter den breder sig ud til hvælvet og til sidst næsten flad, sommetider med en svagt opadbøjet eller lappet rand. Overfladen er tør, mat og upoleret, først fint filtet med en tæt, sølvgrå, trådformet belægning, som slides af med alderen, og kan sprække i tørt vejr. Farven varierer fra gråokker, bleg gulbrun og lerfarvet til lysebrun, kastanjebrun eller olivenbrun, som regel uforandret eller kun svagt mørknende ved beskadigelse; en dråbe ammoniumhydroxid farver hathuden violet.",
+        "hymenium": "Rørene er 5–20 mm (undtagelsesvis op til 30 mm) dybe, tilvoksede til næsten frie og afrundede omkring stokken, lette at løsne fra hatkødet, først bleg- til klar citrongule og med alderen grøngule til olivenfarvede, uforandrede ved gennemskæring eller sjældent svagt grønbrunt farvende. Porerne er små (0,5–1 mm), runde til let kantede med alderen, citrongule til kromgule, uforandrede ved tryk eller sjældent svagt brungrønt misfarvede. Basidierne er 4-sporede og kølleformede, og hymeniet bærer både cheilocystider og pleurocystider.",
+        "stipe": "Den faste, kraftige stok er 5–15 cm høj og 2–6 cm tyk, cylindrisk, kølleformet eller bugtet-opsvulmet, som regel svagt afsmalnende eller afrundet ved basis uden rodslående forlængelse. Den er bleg gul til cremefarvet, klarere citrongul øverst og ofte markeret under rørene med et diskret rødbrunt eller vinrødt bånd eller skær, sommetider også rødplettet mod basis. Overfladen mangler nettegning og er i stedet dækket af fine, ensfarvede til mørkere korn eller små vorter (skælprikker), der kan brunes med alderen.",
+        "flesh": "Kødet er tykt, fast hos unge frugtlegemer og blødere i modne hatte, hvidligt til blegt gult, kraftigere citrongult over rørene, under stokhuden og sommetider helt ved basis, hvor det også kan have rødlige eller brunlige nuancer. Det blåner ikke ved gennemskæring, men forbliver uforandret eller får sjældent et svagt rosabrunt skær over rørene og i stokbasis. Smagen er mild til svagt syrlig eller let sødlig; lugten er svag hos unge eksemplarer, men udvikler en karakteristisk, skarp lugt af jod, jodoform eller karbol, kraftigst ved den overskårne stokbasis og hos ældre frugtlegemer. Hyferne i stokbasis er inamyloide i Melzers reagens.",
+        "sporePrint": "Sporeaftrykket er olivenbrunt til valnøddebrunt. Basidiosporerne er tenformede til aflangt ellipsoide og måler 10–16 × 4–6 µm (almindeligvis 11–14 × 4,5–5,5 µm); de fremstår glatte i lysmikroskop, men skanningselektronmikroskopi afslører fine vorter og bittesmå gruber på overfladen.",
+        "habitat": "Ektomykorrhizadannende primært med eg (Quercus) og sjældnere med avnbøg (Carpinus), bøg (Fagus), ægte kastanje (Castanea), lind (Tilia) eller lejlighedsvis fyr (Pinus). Den foretrækker varme, solbeskinnede løvskove, skovbryn, løvenge, damdæmninger og parker på kalkholdig, leret eller undertiden sur jord. Frugtlegemerne fremkommer enkeltvis eller i små grupper fra slutningen af maj til november med hovedsæson mellem juni og oktober.",
+        "uses": "Spiselig, selvom meningerne om dens kulinariske værdi varierer på grund af den markante jodoformlugt i rå tilstand; nogle regionale svampebøger betragter den af denne grund som uspiselig. Den kemiske lugt forsvinder ved kogning, grundig tilberedning eller tørring og efterlader en mild smag, og unge frugtlegemer værdsættes i dele af Øst- og Sydeuropa. Da arten er sjælden og truet i store dele af sin nord- og centraleuropæiske udbredelse, anbefales det bredt at lade den stå.",
+        "confusion": "Hemileccinum depilatum har ligeledes gule porer, ikke-blånende kød og jodlugt ved stokbasis, men har en tydeligt rynket eller hamret hatoverflade, en hathud opbygget som palisadoderm af korte, afrundede celler i stedet for et trådformet trikodermium og er hovedsageligt knyttet til Carpinus og Ostrya. Butyriboletus appendiculatus og andre Butyriboletus-arter har tydelig nettegning på stokken, mangler jodlugten og blåner typisk svagt ved tryk. Caloboletus radicans og Caloboletus calopus er bitre, har nettegnet stok og blåner kraftigt ved gennemskæring eller tryk. Leccinellum lepidum har en klæbrig, hamret hat, der ikke bliver violet med ammoniak, kød der langsomt bliver violetgråt til sortagtigt, samt længere sporer på op til 20 µm. Xerocomus subtomentosus har større, kantede porer, der blåner ved tryk, mangler kornede skæl på stokken og har rosabrunt kød i den nederste del af stokken.",
+        "notes": "Opført som truet eller næsten truet på flere nationale rødlister i Nord- og Centraleuropa, herunder som næsten truet (Near Threatened) i Tjekkiet samt rødlistet i Estland og Litauen. Fylogenetiske studier placerer arten uden for Boletus, Xerocomus og Leccinum i en lille udviklingslinje inden for underfamilien Xerocomoideae, som kun omfatter to europæiske arter (Hemileccinum impolitum og Hemileccinum depilatum)."
+      },
+      "de": {
+        "description": "Ein wenig verbreiteter ektomykorrhizabildender Röhrling, der im gemäßigten und südlichen Europa heimisch ist, mit Verbreitungsschwerpunkten in Mitteleuropa und im Mittelmeerraum sowie spärlicheren Vorkommen nach Norden bis Südbritannien, Südskandinavien und in die baltischen Staaten. Er wächst am Boden in warmen Laubwäldern, Parks und an Waldrändern, vorwiegend bei Eichen.",
+        "cap": "Der Hut misst 5–15 cm im Durchmesser (gelegentlich bis 20 cm); er ist anfangs halbkugelig mit kantigem, leicht eingerolltem Rand, breitet sich dann gewölbt aus und wird schließlich fast flach, bisweilen mit leicht aufgebogenem oder gelapptem Rand. Die Oberfläche ist trocken, matt und glanzlos, anfangs fein filzig mit einem dichten silbergrauen fädigen Überzug, der sich im Alter abreibt, und kann bei trockenem Wetter aufreißen. Die Farbe reicht von grauocker, blass hellbraun und tonfarben bis hellbraun, kastanienbraun oder olivbraun und bleibt bei Verletzung meist unverändert oder dunkelt leicht nach; ein Tropfen Ammoniumhydroxid färbt die Huthaut violett.",
+        "hymenium": "Die Röhren sind 5–20 mm (gelegentlich bis 30 mm) lang, angewachsen bis fast frei und um den Stiel ausgebuchtet, leicht vom Hutfleisch ablösbar, anfangs blassgelb bis leuchtend zitronengelb und im Alter grünlichgelb bis olivfarben, im Schnitt unveränderlich oder selten schwach grünlichbraun anlaufend. Die Poren sind klein (0,5–1 mm), rundlich bis im Alter leicht eckig, zitronengelb bis chromgelb, auf Druck unveränderlich oder selten schwach bräunlichgrün verfärbend. Die Basidien sind 4-sporig und keulig, und das Hymenium trägt sowohl Cheilozystiden als auch Pleurozystiden.",
+        "stipe": "Der volle, kräftige Stiel ist 5–15 cm hoch und 2–6 cm dick, zylindrisch, keulig oder bauchig angeschwollen, an der Basis meist leicht verjüngt oder abgerundet, nicht wurzelnd. Er ist blassgelb bis cremefarben, nahe der Spitze leuchtender zitronengelb und unterhalb der Röhren oft mit einer unauffälligen rotbraunen oder weinroten Zone oder Tönung versehen, mitunter auch gegen die Basis hin rötlich gefleckt. Die Oberfläche besitzt keinerlei Netzzeichnung, sondern ist stattdessen mit feinen, gleichfarbigen bis dunkleren Körnchen oder winzigen Pusteln (Schüppchen) besetzt, die im Alter bräunen können.",
+        "flesh": "Das Fleisch ist dick, jung fest und in reifen Hüten weicher werdend, weißlich bis blassgelb, kräftiger zitronengelb über den Röhren, unter der Stielrinde und manchmal ganz an der Basis, wo es auch rötliche oder bräunliche Töne zeigen kann. Es blaut im Schnitt nicht, sondern bleibt unverändert oder läuft nur selten über den Röhren und in der Stielbasis schwach rosabraun an. Der Geschmack ist mild bis schwach säuerlich oder leicht süßlich; der Geruch ist bei jungen Fruchtkörpern schwach, entwickelt aber einen charakteristischen, scharfen Jod-, Jodoform- oder Karbolgeruch, der an der angeschnittenen Stielbasis und bei älteren Fruchtkörpern am stärksten ist. Die Hyphen in der Stielbasis sind in Melzers Reagenz inamyloid.",
+        "sporePrint": "Das Sporenpulver ist olivbraun bis nussbraun. Die Basidiosporen sind spindelig bis langellipsoid, 10–16 × 4–6 µm groß (meist 11–14 × 4,5–5,5 µm); unter dem Lichtmikroskop erscheinen sie glatt, doch zeigt die Rasterelektronenmikroskopie feine Warzen und winzige Grübchen auf der Oberfläche.",
+        "habitat": "Ektomykorrhizabildend vor allem mit Eichen (Quercus), seltener mit Hainbuche (Carpinus), Buche (Fagus), Esskastanie (Castanea), Linde (Tilia) oder gelegentlich Kiefern (Pinus). Er bevorzugt warme, sonnige Laubwälder, Waldränder, bewaldete Wiesen, Teichdämme und Parks auf kalkhaltigen, lehmigen oder gelegentlich sauren Böden. Die Fruchtkörper erscheinen einzeln oder in kleinen Gruppen von Ende Mai bis November, mit einem Höhepunkt zwischen Juni und Oktober.",
+        "uses": "Essbar, doch gehen die Meinungen über den Speisewert wegen des ausgeprägten Jodoformgeruchs im rohen Zustand auseinander; manche regionalen Bestimmungsbücher führen ihn aus diesem Grund als ungenießbar. Der chemische Geruch verflüchtigt sich beim Abkochen, gründlichen Garen oder Trocknen und hinterlässt einen milden Geschmack, sodass junge Fruchtkörper in Teilen Ost- und Südeuropas geschätzt werden. Da die Art in großen Teilen ihres nord- und mitteleuropäischen Verbreitungsgebiets selten und gefährdet ist, wird weithin empfohlen, sie stehen zu lassen.",
+        "confusion": "Hemileccinum depilatum teilt die gelben Poren, das nicht blauende Fleisch und den Jodgeruch an der Stielbasis, besitzt jedoch eine deutlich gerunzelte oder gehämmerte Hutoberfläche, eine Palisadoderm-Huthaut aus kurzen rundlichen Zellen statt eines fädigen Trichoderms und ist vor allem mit Carpinus und Ostrya vergesellschaftet. Butyriboletus appendiculatus und andere Butyriboletus-Arten haben einen deutlich genetzten Stiel, keinen Jodgeruch und blauen auf Druck meist schwach. Caloboletus radicans und Caloboletus calopus schmecken bitter, haben einen genetzten Stiel und blauen im Schnitt oder auf Druck stark. Leccinellum lepidum hat einen schmierigen, gehämmerten Hut, der mit Ammoniak nicht violett reagiert, Fleisch, das langsam violettgrau bis schwärzlich anläuft, und längere Sporen bis 20 µm. Xerocomus subtomentosus hat größere, eckige Poren, die auf Druck blauen, keine Stielkörnelung und rosabraunes Fleisch im unteren Stielteil.",
+        "notes": "Auf mehreren nationalen Roten Listen Nord- und Mitteleuropas als gefährdet oder potenziell gefährdet geführt, darunter als potenziell gefährdet (Near Threatened) in Tschechien sowie auf den Roten Listen in Estland und Litauen. Phylogenetische Studien stellen die Art außerhalb von Boletus, Xerocomus und Leccinum in eine kleine Entwicklungslinie innerhalb der Unterfamilie Xerocomoideae, die nur zwei europäische Arten umfasst (Hemileccinum impolitum und Hemileccinum depilatum)."
+      },
+      "es": {
+        "description": "Boleto ectomicorrícico poco común, nativo de la Europa templada y meridional, con sus principales núcleos en las regiones centrales y mediterráneas y presencia más escasa hacia el norte hasta el sur de Gran Bretaña, el sur de Escandinavia y los países bálticos. Crece en el suelo en bosques caducifolios cálidos, parques y linderos forestales, principalmente asociado a robles.",
+        "cap": "De 5–15 cm de diámetro (ocasionalmente hasta 20 cm), el sombrero es inicialmente hemisférico, con el margen angular y ligeramente incurvado, antes de expandirse a convexo y finalmente casi plano, a veces con el borde suavemente levantado o lobulado. La superficie es seca, mate y sin brillo, al principio finamente afieltrada con un denso revestimiento filamentoso gris plateado que desaparece con la edad, y puede agrietarse en tiempo seco. El color varía del ocre grisáceo, tostado pálido y arcilloso claro al marrón pálido, marrón castaño o marrón oliváceo, por lo general inmutable o oscureciéndose ligeramente al dañarse; una gota de hidróxido de amonio tiñe la cutícula del sombrero de violeta.",
+        "hymenium": "Los tubos miden 5–20 mm (ocasionalmente hasta 30 mm) de longitud, son adnatos a casi libres y redondeados alrededor del pie, fácilmente separables de la carne del sombrero, de color amarillo pálido a amarillo limón vivo al principio y tornándose amarillo verdoso a oliváceo con la edad, inmutables al corte o raramente manchándose de un pardo verdoso tenue. Los poros son pequeños (0,5–1 mm), redondeados a ligeramente angulosos con la edad, de color amarillo limón a amarillo cromo, inmutables al roce o raramente tornándose ligeramente verde parduzco. Los basidios son tetraspóricos y claviformes, y el himenio presenta tanto queilocistidios como pleurocistidios.",
+        "stipe": "El pie, macizo y robusto, mide 5–15 cm de altura y 2–6 cm de grosor, es cilíndrico, claviforme o ventrudo-engrosado, generalmente algo atenuado o redondeado en la base y no radicante. Es de color amarillo pálido a crema, de un amarillo limón más vivo cerca del ápice, y a menudo presenta bajo los tubos una discreta banda o rubor pardo rojizo o vináceo, a veces también con manchas rojizas hacia la base. La superficie carece por completo de retículo y está cubierta en su lugar de finos gránulos o diminutas pústulas (escabrosidades) concolores o más oscuras que pueden pardear con la edad.",
+        "flesh": "Gruesa, firme en los ejemplares jóvenes y más blanda en los sombreros maduros, la carne es blanquecina a amarillo pálido, de un amarillo limón más intenso sobre los tubos, bajo la cutícula del pie y a veces en el extremo basal, donde también puede mostrar matices rojizos o parduzcos. No azulea al corte, permaneciendo inmutable o raramente adquiriendo un tenue tono pardo rosado sobre los tubos y en la base del pie. El sabor es suave a ligeramente ácido o algo dulzón; el olor es débil en los ejemplares jóvenes, pero desarrolla un característico aroma penetrante a yodo, yodoformo o ácido fénico, más intenso al cortar la base del pie y en los cuerpos fructíferos viejos. Las hifas de la base del pie son inamiloides en reactivo de Melzer.",
+        "sporePrint": "La esporada es de color marrón oliva a marrón nogal. Las basidiosporas son fusiformes a elipsoides alargadas, de 10–16 × 4–6 µm (habitualmente 11–14 × 4,5–5,5 µm); parecen lisas al microscopio óptico, aunque la microscopía electrónica de barrido revela finas verrugas y diminutas fosetas en su superficie.",
+        "habitat": "Ectomicorrícico principalmente con robles (Quercus), y con menor frecuencia con carpes (Carpinus), hayas (Fagus), castaños (Castanea), tilos (Tilia) u ocasionalmente pinos (Pinus). Prefiere bosques caducifolios cálidos y soleados, linderos forestales, praderas arboladas, taludes de estanques y parques sobre suelos calizos, arcillosos u ocasionalmente ácidos. Los cuerpos fructíferos aparecen aislados o en pequeños grupos desde finales de mayo hasta noviembre, con un máximo entre junio y octubre.",
+        "uses": "Comestible, aunque las opiniones sobre su valor culinario varían debido a su acusado olor a yodoformo en crudo; algunas guías regionales lo consideran no comestible por este motivo. El olor químico se disipa con la ebullición, una cocción prolongada o el secado, dejando un sabor suave, y los ejemplares jóvenes son apreciados en partes de Europa oriental y meridional. Dado que es raro y está amenazado en gran parte de su área de distribución en el norte y centro de Europa, se recomienda ampliamente no recolectarlo.",
+        "confusion": "Hemileccinum depilatum comparte los poros amarillos, la carne que no azulea y el olor a yodo en la base del pie, pero presenta una superficie del sombrero claramente arrugada o martillada, una cutícula en palisadodermo formada por células cortas y redondeadas en lugar de un tricodermo filamentoso, y se asocia principalmente con Carpinus y Ostrya. Butyriboletus appendiculatus y otras especies de Butyriboletus tienen un pie claramente reticulado, carecen de olor a yodo y suelen azulear ligeramente al roce. Caloboletus radicans y Caloboletus calopus son amargos, presentan un pie reticulado y azulean intensamente al corte o al roce. Leccinellum lepidum tiene un sombrero viscoso y martillado que no vira al violeta con amoníaco, carne que se vuelve lentamente gris violáceo a negruzco y esporas más largas de hasta 20 µm. Xerocomus subtomentosus posee poros más grandes y angulosos que azulean al roce, carece de escabrosidades en el pie y muestra carne pardo rosada en la parte inferior del pie.",
+        "notes": "Figura como amenazado o casi amenazado en varias listas rojas nacionales del norte y centro de Europa, incluida la categoría Casi Amenazada (Near Threatened) en la República Checa, y está incluido en las listas rojas de Estonia y Lituania. Los estudios filogenéticos lo sitúan fuera de Boletus, Xerocomus y Leccinum, en un pequeño linaje dentro de la subfamilia Xerocomoideae que incluye únicamente dos especies europeas (Hemileccinum impolitum y Hemileccinum depilatum)."
+      },
+      "et": {
+        "description": "Haruldane ektomükoriisat moodustav puravik, mis on looduslikult levinud parasvöötme ja Lõuna-Euroopas, peamise levikualaga Kesk-Euroopas ja Vahemere piirkonnas ning hõredamate leiukohtadega põhja pool Lõuna-Suurbritannias, Lõuna-Skandinaavias ja Balti riikides. Ta kasvab maapinnal soojades lehtmetsades, parkides ja metsaservas, peamiselt tammede all.",
+        "cap": "Kübar on läbimõõduga 5–15 cm (harva kuni 20 cm), algul poolkerajas, kandilise ja kergelt sissepoole keerdunud servaga, hiljem kumer ning lõpuks peaaegu lame, mõnikord kergelt ülespoole kaarduva või hõlmise servaga. Pind on kuiv, matt ja tuhm, algul peene viltja ning tiheda hõbehalli niitja kihiga, mis vanusega kulub, ning võib kuiva ilmaga lõheneda. Värvus ulatub hallikasookrist, kahvatust kollakaspruunist ja savibeežist helepruuni, kastanpruuni või oliivpruunini, jäädes vigastuskohal enamasti muutumatuks või tumenedes vaid kergelt; tilk ammooniumhüdroksiidi värvib kübaranaha violetseks.",
+        "hymenium": "Torukesed on 5–20 mm (harva kuni 30 mm) pikad, jalale külgekasvanud kuni peaaegu vabad ja jala ümber ümardunud, kübara seenelihast kergesti eraldatavad, algul kahvatukollased kuni eredad sidrunkollased ning vanusega rohekaskollased kuni oliivjad, lõikepinnal värvi muutmata või harva nõrgalt rohekaspruuniks tõmbudes. Poorid on väikesed (0,5–1 mm), ümarad kuni vanusega kergelt nurgelised, sidrunkollased kuni kroomkollased, muljumisel muutumatud või harva nõrgalt pruunikasroheliseks värvuvad. Basiidiumid on 4-eoselised ja nuiakujulised ning hümeeniumis esinevad nii heilotsüstiidid kui ka pleurotsüstiidid.",
+        "stipe": "Tugev, seest täis jalg on 5–15 cm pikk ja 2–6 cm jäme, silindriline, nuiakujuline või kõhukalt jämenenud, alusel tavaliselt kergelt ahenev või ümardunud ilma juurduva pikenduseta. See on kahvatukollane kuni kreemikas, tipu pool eredamalt sidrunkollane ning sageli torukeste all tagasihoidliku punakaspruuni või veinipunase vöödi või varjundiga, vahel ka aluse suunas punakate laikudega. Pinnal puudub võrkmuster ning selle asemel katavad seda peened, jalaga sama värvi või tumedamad terakesed või väikesed näsad, mis võivad vanusega pruunistuda.",
+        "flesh": "Seeneliha on paks, noorelt tihke ja vanemates kübarates pehmenev, valkjas kuni kahvatukollane, sügavamalt sidrunkollane torukeste kohal, jalanaha all ning vahel päris jala alusel, kus võib esineda ka punakaid või pruunikaid toone. Lõikamisel see ei sinetu, jäädes muutumatuks või omandades harva nõrga roosakaspruuni varjundi torukeste kohal ja jala alusel. Maitse on mahe kuni nõrgalt hapukas või kergelt magusavõitu; lõhn on noortel viljakehadel nõrk, kuid kujuneb iseloomulikuks teravaks joodi-, jodoformi- või karboolilõhnaks, mis on tugevaim läbilõigatud jala alusel ja vanematel viljakehadel. Jala aluse hüüfid on Melzeri reagendis inamüloidsed.",
+        "sporePrint": "Eosetolm on oliivpruun kuni pähklipruun. Basidiospoorid on käävjad kuni piklik-ellipsoidsed ja mõõtmetega 10–16 × 4–6 µm (tavaliselt 11–14 × 4,5–5,5 µm); valgusmikroskoobis paistavad need siledad, kuid skaneeriv elektronmikroskoopia toob pinnal esile peened näsad ja tillukesed lohukesed.",
+        "habitat": "Ektomükoriisat moodustav peamiselt tammedega (Quercus) ning harvemini valgepöögi (Carpinus), pöögi (Fagus), hariliku kastanipuu (Castanea), pärna (Tilia) või üksikutel juhtudel mändidega (Pinus). Eelistab sooje, päikeseküllaseid lehtmetsi, metsaservi, puisniite, tiigitamme ja parke lubjarikastel, savistel või vahel ka happelistel muldadel. Viljakehad ilmuvad üksikult või väikeste rühmadena mai lõpust novembrini, kõige rikkalikumalt juunist oktoobrini.",
+        "uses": "Söödav, kuigi arvamused selle kulinaarse väärtuse kohta erinevad tugeva toore jodoformilõhna tõttu; mõned piirkondlikud seenemäärajad peavad seda sel põhjusel mittesöödavaks. Keemiline lõhn kaob keetmisel, põhjalikul kuumtöötlemisel või kuivatamisel, jättes maheda maitse, ning noori viljakehi hinnatakse osades Ida- ja Lõuna-Euroopa piirkondades. Kuna liik on suures osas oma Põhja- ja Kesk-Euroopa levikualast haruldane ja ohustatud, soovitatakse laialdaselt jätta see korjamata.",
+        "confusion": "Hemileccinum depilatum on samuti kollaste pooride, mittesinetuva seeneliha ja jala aluse joodilõhnaga, kuid sellel on selgelt kortsuline või haamerdatud kübarapind, lühikestest ümaratest rakkudest palissaadodermiline kübaranahk niitja trihhodermi asemel ning see on seotud peamiselt perekondadega Carpinus ja Ostrya. Butyriboletus appendiculatus ja teised Butyriboletus-liigid on selge võrkmustriga jalaga, neil puudub joodilõhn ning nad sinetuvad muljumisel tavaliselt nõrgalt. Caloboletus radicans ja Caloboletus calopus on kibeda maitsega, võrkmustriga jalaga ning sinetuvad lõikamisel või muljumisel tugevalt. Leccinellum lepidum on kleepuva, haamerdatud kübaraga, mis ei muutu ammoniaagiga violetseks, selle seeneliha muutub aeglaselt violetjashalliks kuni mustjaks ning eosed on pikemad, kuni 20 µm. Xerocomus subtomentosus on suuremate, nurgeliste ja muljumisel sinetuvate pooridega, selle jalal puuduvad teralised näsad ning jala alaosas on roosakaspruun seeneliha.",
+        "notes": "Kantud ohustatud või ohulähedase liigina mitmesse Põhja- ja Kesk-Euroopa riiklikku punasesse nimestikku, sealhulgas ohulähedasena (Near Threatened) Tšehhis, samuti punasesse nimestikku Eestis ja Leedus. Fülogeneetilised uuringud paigutavad selle väljapoole perekondi Boletus, Xerocomus ja Leccinum väikesesse arenguliini alamsugukonnas Xerocomoideae, kuhu kuulub vaid kaks Euroopa liiki (Hemileccinum impolitum ja Hemileccinum depilatum)."
+      },
+      "fa": {
+        "description": "قارچ بولتی اکتومیکوریز و نسبتاً کمیاب بومی اروپای معتدل و جنوبی است که کانون‌های اصلی پراکنش آن در نواحی مرکزی و مدیترانه‌ای قرار دارد و به‌سوی شمال با فراوانی کمتر تا جنوب بریتانیا، جنوب اسکاندیناوی و کشورهای بالتیک گسترش می‌یابد. بر روی خاک در جنگل‌های گرم پهن‌برگ، پارک‌ها و حاشیهٔ جنگل‌ها، به‌ویژه در کنار درختان بلوط می‌روید.",
+        "cap": "کلاهک به قطر ۵–۱۵ سانتی‌متر (گاهی تا ۲۰ سانتی‌متر)، در آغاز نیم‌کروی با لبه‌ای زاویه‌دار و اندکی برگشته به داخل است و سپس به شکل محدب و در نهایت تقریباً تخت باز می‌شود و گاهی لبه‌ای به‌آرامی رو به بالا یا لوب‌دار دارد. سطح آن خشک، مات و صیقل‌نخورده است؛ در ابتدا نمدی ظریف با پوششی متراکم و رشته‌ای به رنگ خاکستری نقره‌ای دارد که با افزایش سن ساییده می‌شود و ممکن است در هوای خشک ترک بخورد. رنگ آن از اخرایی خاکستری، قهوه‌ای روشن و بژ رسی تا قهوه‌ای کم‌رنگ، قهوه‌ای بلوطی یا قهوه‌ای زیتونی متغیر است و در محل آسیب معمولاً تغییر رنگ نمی‌دهد یا اندکی تیره می‌شود؛ یک قطره هیدروکسید آمونیوم پوستک کلاهک را بنفش می‌کند.",
+        "hymenium": "لوله‌ها به عمق ۵–۲۰ میلی‌متر (گاهی تا ۳۰ میلی‌متر)، چسبیده تا تقریباً آزاد و در پیرامون ساقه گردشده‌اند و به‌آسانی از گوشت کلاهک جدا می‌شوند؛ در آغاز زرد کم‌رنگ تا زرد لیمویی روشن‌اند و با افزایش سن زرد مایل به سبز تا زیتونی می‌شوند و هنگام برش تغییر رنگ نمی‌دهند یا به‌ندرت کمی سبز قهوه‌ای می‌شوند. روزنه‌ها کوچک (۰٫۵–۱ میلی‌متر)، گرد و با افزایش سن اندکی زاویه‌دار، به رنگ زرد لیمویی تا زرد کرومی هستند و در اثر کوبیدگی تغییر رنگ نمی‌دهند یا به‌ندرت اندکی سبز قهوه‌ای می‌شوند. بازیدی‌ها ۴هاگی و گرزشکل‌اند و هیمنیوم هم دارای کیلوسیستید و هم پلوروسیستید است.",
+        "stipe": "ساقهٔ توپر و ستبر به بلندی ۵–۱۵ سانتی‌متر و ضخامت ۲–۶ سانتی‌متر، استوانه‌ای، گرزشکل یا شکم‌دار و متورم است و معمولاً در پایه اندکی باریک یا گرد می‌شود بی‌آنکه ریشه‌مانند باشد. رنگ آن زرد کم‌رنگ تا کرم و در نزدیکی راس زرد لیمویی روشن‌تر است و اغلب درست زیر لوله‌ها نوار یا ته‌رنگ ملایم قهوه‌ای مایل به قرمز یا شرابی دارد و گاهی نیز به‌سوی پایه لکه‌های مایل به قرمز نشان می‌دهد. سطح آن فاقد هرگونه شبکه است و در عوض با دانه‌های ریز هم‌رنگ یا تیره‌تر یا برجستگی‌های خشن بسیار کوچک پوشیده شده که ممکن است با افزایش سن قهوه‌ای شوند.",
+        "flesh": "گوشت ضخیم، در جوانی سفت و در کلاهک‌های بالغ نرم‌تر، سفیدرنگ تا زرد کم‌رنگ است و در بالای لوله‌ها، زیر پوستک ساقه و گاهی در انتهای پایه زرد لیمویی پررنگ‌تر است و در پایه ممکن است ته‌رنگ‌های مایل به قرمز یا قهوه‌ای نیز نشان دهد. هنگام برش آبی نمی‌شود و بی‌تغییر می‌ماند یا به‌ندرت در بالای لوله‌ها و پایهٔ ساقه اندکی صورتی قهوه‌ای می‌شود. مزهٔ آن ملایم تا اندکی اسیدی یا کمی شیرین است؛ بوی آن در نمونه‌های جوان ضعیف است اما بوی مشخص و تند ید، یدوفرم یا کربولیک پدید می‌آورد که در پایهٔ بریده‌شدهٔ ساقه و در اندام‌های بارده مسن‌تر شدیدتر است. ریسه‌های پایهٔ ساقه در معرف ملتزر غیرامیلوئید هستند.",
+        "sporePrint": "نقش هاگ قهوه‌ای زیتونی تا قهوه‌ای گردویی است. هاگ‌های بازیدی دوکی‌شکل تا بیضوی کشیده به اندازهٔ ۱۰–۱۶ × ۴–۶ میکرومتر (معمولاً ۱۱–۱۴ × ۴٫۵–۵٫۵ میکرومتر) هستند؛ زیر میکروسکوپ نوری صاف به نظر می‌رسند، اما میکروسکوپ الکترونی روبشی زگیل‌های ظریف و حفره‌های بسیار ریز را بر سطح آن‌ها آشکار می‌کند.",
+        "habitat": "اکتومیکوریز عمدتاً با درختان بلوط (Quercus) و با فراوانی کمتر با ممرز (Carpinus)، راش (Fagus)، شاه‌بلوط شیرین (Castanea)، نمدار (Tilia) یا گاهی کاج‌ها (Pinus) است. جنگل‌های پهن‌برگ گرم و آفتاب‌گیر، حاشیهٔ جنگل‌ها، چمنزارهای درخت‌دار، لبه‌های برکه‌ها و پارک‌ها را بر خاک‌های آهکی، رسی یا گاهی اسیدی ترجیح می‌دهد. اندام‌های بارده به‌صورت تکی یا در گروه‌های کوچک از اواخر مه تا نوامبر ظاهر می‌شوند و اوج آن‌ها میان ژوئن و اکتبر است.",
+        "uses": "خوراکی است، هرچند دیدگاه‌ها دربارهٔ ارزش آشپزی آن به‌سبب بوی تند یدوفرم در حالت خام متفاوت است و برخی راهنماهای منطقه‌ای به همین دلیل آن را غیرخوراکی می‌دانند. بوی شیمیایی هنگام جوشاندن، پخت کامل یا خشک کردن از میان می‌رود و طعمی ملایم بر جای می‌گذارد، و نمونه‌های جوان در بخش‌هایی از اروپای شرقی و جنوبی ارزشمند شمرده می‌شوند. از آنجا که در بخش عمدهٔ گسترهٔ شمال و مرکز اروپا کمیاب و در معرض تهدید است، به‌طور گسترده توصیه می‌شود که چیده نشود.",
+        "confusion": "گونهٔ Hemileccinum depilatum در روزنه‌های زرد، گوشت بدون آبی‌شدگی و بوی ید در پایهٔ ساقه مشترک است، اما سطح کلاهک آن به‌وضوح چروکیده یا چکشی است، پوستک آن به‌جای تریکودرم رشته‌ای از نوع پالیسادودرم با یاخته‌های کوتاه گرد است و عمدتاً با Carpinus و Ostrya همزیستی دارد. Butyriboletus appendiculatus و دیگر گونه‌های Butyriboletus ساقه‌ای با شبکهٔ مشخص دارند، فاقد بوی ید هستند و معمولاً در اثر کوبیدگی اندکی آبی می‌شوند. Caloboletus radicans و Caloboletus calopus تلخ‌اند، ساقهٔ شبکه‌دار دارند و هنگام برش یا کوبیدگی به‌شدت آبی می‌شوند. Leccinellum lepidum کلاهکی چسبناک و چکشی دارد که با آمونیاک بنفش نمی‌شود، گوشت آن به‌آهستگی خاکستری بنفش تا مایل به سیاه می‌شود و هاگ‌های بلندتری تا ۲۰ میکرومتر دارد. Xerocomus subtomentosus روزنه‌های بزرگ‌تر و زاویه‌دار دارد که در اثر کوبیدگی آبی می‌شوند، فاقد دانه‌های خشن روی ساقه است و گوشت بخش پایینی ساقهٔ آن قهوه‌ای مایل به صورتی است.",
+        "notes": "در چندین فهرست سرخ ملی در سراسر شمال و مرکز اروپا در زمرهٔ گونه‌های در معرض تهدید یا نزدیک به تهدید قرار دارد، از جمله نزدیک به تهدید (Near Threatened) در جمهوری چک، و همچنین در فهرست‌های سرخ استونی و لیتوانی ثبت شده است. مطالعات فیلوژنتیکی این گونه را بیرون از جنس‌های Boletus، Xerocomus و Leccinum در دودمانی کوچک در زیرخانوادهٔ Xerocomoideae قرار می‌دهند که در اروپا تنها دو گونه (Hemileccinum impolitum و Hemileccinum depilatum) را در بر می‌گیرد."
+      },
+      "fi": {
+        "description": "Harvinainen ektomykorritsainen tatti, joka esiintyy luontaisesti lauhkeassa ja eteläisessä Euroopassa; pääesiintymisalue on Keski-Euroopassa ja Välimeren alueella, ja pohjoisempana sitä tavataan harvemmin Etelä-Britanniassa, Etelä-Skandinaviassa ja Baltian maissa. Se kasvaa maassa lämpimissä lehtimetsissä, puistoissa ja metsänreunoissa, pääasiassa tammien seurassa.",
+        "cap": "Lakki on leveydeltään 5–15 cm (satunnaisesti jopa 20 cm), aluksi puolipallomainen ja reunaltaan kulmikas sekä lievästi sisäänkiertynyt, myöhemmin kupera ja lopulta lähes laakea, joskus reunaltaan loivasti kohoava tai liuskainen. Pinta on kuiva, himmeä ja kiilloton, aluksi hienonukkamainen tiheän hopeanharmaan säiemäisen kerroksen peittämä, mikä kuluu pois iän myötä, ja voi halkeilla kuivalla säällä. Väri vaihtelee harmaanokrasta, vaalean kellanruskeasta ja savenkeltaisesta vaaleanruskeaan, kastanjanruskeaan tai oliivinruskeaan, eikä pinta yleensä muuta väriä tai tummuu vain hieman vahingoittuessaan; pisara ammoniumhydroksidia värjää pintakelmun violetiksi.",
+        "hymenium": "Pillistön pillit ovat 5–20 mm (satunnaisesti jopa 30 mm) pitkiä, tasatyvisiä tai lähes irtotyvisiä ja jalan ympäriltä pyöristyneitä, helposti lakin maltokerroksesta irtoavia, aluksi vaaleankeltaisia tai kirkkaan sitruunankeltaisia ja vanhemmiten vihertävänkeltaisia tai oliivinsävyisiä; leikkauspinta ei yleensä muuta väriä tai värjäytyy harvoin hennon vihertävänruskeaksi. Pillin suut ovat pieniä (0,5–1 mm), pyöreitä tai vanhemmiten hieman kulmikkaita, sitruunankeltaisia tai krominkeltaisia, kosketettaessa muuttumattomia tai harvoin hennon ruskeanvihreiksi värjäytyviä. Basidit ovat 4-itiöisiä ja nuijamaisia, ja hymeniossa on sekä keilosystidejä että pleurosystidejä.",
+        "stipe": "Tukeva, täyteinen jalka on 5–15 cm korkea ja 2–6 cm paksu, tasapaksu, nuijamainen tai pullean vatsakas, tyvestä yleensä hieman suippeneva tai pyöristynyt ilman juurehtivaa jatketta. Se on vaaleankeltainen tai kermanvärinen, yläosastaan kirkkaamman sitruunankeltainen, ja pillistön alapuolella on usein hillitty punaruskea tai viininpunainen vyö tai häivähdys, joskus myös punertavia laikkuja tyveä kohti. Pinnassa ei ole verkkokuviota, vaan se on hienojen, samanväristen tai tummempien jyvästen tai pienten nyppyjen peittämä, jotka voivat ruskettua iän myötä.",
+        "flesh": "Malto on paksua, nuorena kiinteää ja vanhoissa lakeissa pehmenevää, valkeahkoa tai vaaleankeltaista, syvemmän sitruunankeltaista pillistön yläpuolella, jalan pintakelmun alla ja joskus aivan tyvessä, missä voi esiintyä myös punertavia tai rusehtavia sävyjä. Se ei sinisty leikattaessa, vaan pysyy muuttumattomana tai saa harvoin hennon punertavanruskean sävyn pillistön yläpuolella ja jalan tyvessä. Maku on mieto tai hennon hapahko tai lievästi makeahko; tuoksu on nuorissa itiöemissä heikko, mutta kehittyy selväksi, pistäväksi jodin, jodoformin tai karbolin hajuksi, joka on voimakkain leikatussa jalan tyvessä ja vanhemmissa itiöemissä. Jalan tyven rihmat ovat inamyloideja Melzerin reagenssissa.",
+        "sporePrint": "Itiöpöly on oliivinruskeaa tai saksanpähkinänruskeaa. Basidiosporit ovat sukkulamaisia tai pitkulaisen soikeita ja kooltaan 10–16 × 4–6 µm (yleensä 11–14 × 4,5–5,5 µm); valomikroskoopissa ne näyttävät sileiltä, mutta pyyhkäisyelektronimikroskopia paljastaa pinnalla hienoja nystyjä ja pieniä kuoppia.",
+        "habitat": "Ektomykorritsainen pääasiassa tammien (Quercus) kanssa ja harvemmin valkopyökin (Carpinus), pyökin (Fagus), jalokastanjan (Castanea), lehmuksen (Tilia) tai satunnaisesti mäntyjen (Pinus) seurassa. Se suosii lämpimiä, aurinkoisia lehtimetsiä, metsänreunoja, lehdesniittyjä, lampien penkereitä ja puistoja kalkkipitoisilla, savisilla tai ajoittain happamilla mailla. Itiöemiä ilmaantuu yksittäin tai pieninä ryhminä toukokuun lopusta marraskuuhun, runsaimmin kesä- ja lokakuun välillä.",
+        "uses": "Syötävä, vaikka arviot sen ruoka-arvosta vaihtelevat raa'an sienen voimakkaan jodoformin hajun vuoksi; eräissä alueellisissa sienioppaissa sitä pidetään tästä syystä syötäväksi kelpaamattomana. Kemiallinen haju haihtuu keitettäessä, perusteellisesti kypsennettäessä tai kuivattaessa jättäen miedon maun, ja nuoria itiöemiä arvostetaan osissa Itä- ja Etelä-Eurooppaa. Koska laji on harvinainen ja uhanalainen suuressa osassa Pohjois- ja Keski-Euroopan levinneisyysaluettaan, sen jättämistä poimimatta suositellaan laajasti.",
+        "confusion": "Hemileccinum depilatum muistuttaa lajia keltaisten pillin suiden, sinistymättömän malton ja jalan tyven jodinhajun osalta, mutta sen lakki on selvästi ryppyinen tai vasaroitu, pintakelmu koostuu lyhyistä pyöreähköistä soluista muodostuvasta palisadodermista säiemäisen trikodermin sijaan, ja se kasvaa pääasiassa Carpinus- ja Ostrya-lajien kanssa. Butyriboletus appendiculatus ja muut Butyriboletus-lajit erottuvat selvästi verkkokuvioisesta jalastaan, jodinhajun puuttumisesta ja yleensä lievästä sinistymisestä vahingoittuessaan. Caloboletus radicans ja Caloboletus calopus ovat kitkeriä, niillä on verkkokuvioinen jalka ja ne sinistyvät voimakkaasti leikattaessa tai kolhiintuessaan. Leccinellum lepidum -lajilla on limainen, vasaroitu lakki, joka ei värjäydy violetiksi ammoniakilla, hitaasti violetinharmaaksi tai mustahkoksi tummuva malto sekä pidemmät, jopa 20 µm pitkät itiöt. Xerocomus subtomentosus erottuu suuremmista, kulmikkaista ja sinertyvistä pillin suistaan, jalan nyppyjen puuttumisesta sekä jalan alaosan punertavanruskeasta maltokerroksesta.",
+        "notes": "Luokiteltu uhanalaiseksi tai silmälläpidettäväksi useilla Pohjois- ja Keski-Euroopan kansallisilla punaisilla listoilla, mukaan lukien silmälläpidettäväksi (Near Threatened) Tšekissä, sekä punaisten listojen lajiksi Virossa ja Liettuassa. Fylogeneettiset tutkimukset sijoittavat sen sukujen Boletus, Xerocomus ja Leccinum ulkopuolelle pieneen kehityslinjaan alaheimossa Xerocomoideae, johon kuuluu vain kaksi eurooppalaista lajia (Hemileccinum impolitum ja Hemileccinum depilatum)."
+      },
+      "fr": {
+        "description": "Bolet ectomycorhizien peu commun, indigène d'Europe tempérée et méridionale, avec ses principaux bastions dans les régions d'Europe centrale et méditerranéenne et des apparitions plus clairsemées vers le nord jusqu'au sud de la Grande-Bretagne, au sud de la Scandinavie et aux pays baltes. Il pousse au sol dans les bois feuillus chauds, les parcs et les lisières forestières, principalement sous les chênes.",
+        "cap": "Mesurant 5–15 cm de diamètre (atteignant parfois 20 cm), le chapeau est d'abord hémisphérique avec une marge anguleuse et légèrement enroulée, avant de s'étaler en convexe puis presque plan, parfois avec un bord légèrement relevé ou lobé. La surface est sèche, mate et terne, d'abord finement feutrée d'un revêtement filamenteux gris argenté dense qui s'efface avec l'âge, et peut se craqueler par temps sec. La couleur varie du gris ocre, beige pâle et argile chamois au brun pâle, brun châtain ou brun olivacé, généralement immuable ou fonçant légèrement aux blessures ; une goutte d'hydroxyde d'ammonium colore la cuticule du chapeau en violet.",
+        "hymenium": "Les tubes mesurent 5–20 mm (parfois jusqu'à 30 mm) de hauteur, adnés à presque libres et échancrés autour du pied, facilement séparables de la chair du chapeau, jaune pâle à jaune citron vif au début puis jaune verdâtre à olivacé avec l'âge, immuables à la coupe ou se teintant rarement d'un faible brun verdâtre. Les pores sont petits (0,5–1 mm), arrondis à légèrement anguleux avec l'âge, jaune citron à jaune chrome, immuables au froissement ou virant rarement au vert brunâtre pâle. Les basides sont à 4 spores et clavées, et l'hyménium porte à la fois des cheilocystides et des pleurocystides.",
+        "stipe": "Le pied plein et robuste mesure 5–15 cm de hauteur pour 2–6 cm d'épaisseur, cylindrique, clavé ou renflé-ventru, généralement légèrement atténué ou arrondi à la base sans être radicant. Il est jaune pâle à crème, d'un jaune citron plus vif vers le sommet, et souvent marqué sous les tubes d'une bande ou d'une teinte discrète brun rougeâtre ou vineuse, parfois aussi taché de rougeâtre vers la base. La surface est dépourvue de tout réseau et est plutôt couverte de fines granulations ou de minuscules pustules (scabrosités) concolores à plus sombres pouvant brunir avec l'âge.",
+        "flesh": "Épaisse, ferme chez les jeunes sujets et ramollissant dans les chapeaux mûrs, la chair est blanchâtre à jaune pâle, d'un jaune citron plus soutenu au-dessus des tubes, sous la cuticule du pied et parfois tout à la base, où elle peut aussi présenter des nuances rougeâtres ou brunâtres. Elle ne bleuit pas à la coupe, restant immuable ou se teintant rarement d'un léger brun rosé au-dessus des tubes et dans la base du pied. La saveur est douce à faiblement acidulée ou légèrement douceâtre ; l'odeur est faible chez les jeunes spécimens mais développe une odeur distinctive et piquante d'iode, d'iodoforme ou de phénol, plus marquée à la base coupée du pied et chez les carpophores âgés. Les hyphes de la base du pied sont inamyloïdes dans le réactif de Melzer.",
+        "sporePrint": "La sporée est brun olive à brun noyer. Les basidiospores sont fusiformes à ellipsoïdes allongées, mesurant 10–16 × 4–6 µm (généralement 11–14 × 4,5–5,5 µm) ; elles paraissent lisses au microscope optique, bien que la microscopie électronique à balayage révèle de fines verrues et de minuscules fossettes à la surface.",
+        "habitat": "Ectomycorhizien principalement avec les chênes (Quercus), et moins fréquemment avec le charme (Carpinus), le hêtre (Fagus), le châtaignier (Castanea), le tilleul (Tilia) ou occasionnellement les pins (Pinus). Il préfère les bois feuillus chauds et ensoleillés, les lisières forestières, les prés boisés, les digues d'étangs et les parcs sur sols calcaires, argileux ou occasionnellement acides. Les carpophores apparaissent isolément ou en petits groupes de fin mai à novembre, avec un pic entre juin et octobre.",
+        "uses": "Comestible, bien que les avis sur son intérêt culinaire varient en raison de son odeur prononcée d'iodoforme à l'état cru ; certains guides régionaux le considèrent comme non comestible pour cette raison. L'odeur chimique se dissipe à l'ébullition, à la cuisson prolongée ou au séchage, laissant une saveur douce, et les jeunes spécimens sont appréciés dans certaines régions d'Europe de l'Est et du Sud. Comme il est rare et menacé dans une grande partie de son aire de répartition d'Europe du Nord et centrale, il est largement recommandé de ne pas le cueillir.",
+        "confusion": "Hemileccinum depilatum partage les pores jaunes, la chair non bleuissante et l'odeur d'iode à la base du pied, mais présente une surface piléique nettement ridée ou martelée, une cuticule en palissadoderme composée de courtes cellules arrondies plutôt qu'un trichoderme filamenteux, et s'associe principalement à Carpinus et Ostrya. Butyriboletus appendiculatus et d'autres espèces du genre Butyriboletus ont un pied nettement réticulé, sont dépourvus d'odeur d'iode et bleuissent généralement faiblement au froissement. Caloboletus radicans et Caloboletus calopus sont amers, possèdent un pied réticulé et bleuissent fortement à la coupe ou au toucher. Leccinellum lepidum a un chapeau visqueux et martelé qui ne vire pas au violet avec l'ammoniaque, une chair virant lentement au gris violacé puis noirâtre, et des spores plus longues atteignant 20 µm. Xerocomus subtomentosus a des pores plus grands et anguleux bleuissant au froissement, ne présente pas de scabrosités sur le pied et montre une chair brun rosé dans la partie inférieure du pied.",
+        "notes": "Inscrit comme menacé ou quasi menacé sur plusieurs listes rouges nationales d'Europe du Nord et centrale, notamment comme quasi menacé (Near Threatened) en République tchèque, et figurant sur les listes rouges d'Estonie et de Lituanie. Les études phylogénétiques le placent en dehors des genres Boletus, Xerocomus et Leccinum, dans une petite lignée au sein de la sous-famille des Xerocomoideae qui ne comprend que deux espèces européennes (Hemileccinum impolitum et Hemileccinum depilatum)."
+      },
+      "he": {
+        "description": "פטריית בולטוס אקטומיקוריזית נדירה יחסית, שמקורה באירופה הממוזגת והדרומית, עם מוקדי התפוצה העיקריים במרכז אירופה ובאזור הים התיכון והופעות דלילות יותר צפונה אל דרום בריטניה, דרום סקנדינביה והמדינות הבלטיות. היא גדלה על הקרקע ביערות רחבי עלים חמים, בפארקים ובשולי יער, בעיקר לצד עצי אלון.",
+        "cap": "קוטר הכובע 5–15 ס\"מ (ולעיתים מגיע עד 20 ס\"מ); בתחילה הוא חצי-כדורי עם שוליים זוויתיים ומעט מגולגלים פנימה, ובהמשך נפתח לקמור ולבסוף לכמעט שטוח, לעיתים עם שוליים מורמים קלות או אונתיים. פני השטח יבשים, מאט ולא מבריקים, בתחילה מלופדים בעדינות בציפוי סיבי צפוף בצבע אפור-כסוף הנשחק עם הגיל, ועלולים להיסדק במזג אוויר יבש. הצבע נע מאוקר-אפרפר, חום-צהבהב בהיר וחמר-בז' עד חום בהיר, חום-ערמוני או חום-זיתי, לרוב ללא שינוי צבע או מתכהה קלות במקום פגיעה; טיפת אמוניום הידרוקסיד צובעת את קליפת הכובע בסגול.",
+        "hymenium": "הצינורות בעומק 5–20 מ\"מ (ולעיתים עד 30 מ\"מ), צמודים עד כמעט חופשיים ומעוגלים סביב הרגל, נפרדים בקלות מבשר הכובע, צהובים בהירים עד צהוב-לימון עז בתחילה ונהיים צהובים-ירקרקים עד זיתיים עם הגיל, ואינם משנים צבע בחיתוך או לעיתים נדירות מקבלים גוון חום-ירקרק קלוש. הנקבוביות קטנות (0.5–1 מ\"מ), מעוגלות עד זוויתיות מעט עם הגיל, צהוב-לימון עד צהוב-כרום, ואינן משנות צבע בלחיצה או לעיתים נדירות הופכות לחום-ירקרק קלוש. הבסידיות בעלות 4 נבגים ודמויות אלה, וההימניום נושא הן כיילוציסטידות והן פלאורוציסטידות.",
+        "stipe": "הרגל המוצקה והחסונה בגובה 5–15 ס\"מ ובעובי 2–6 ס\"מ, גלילית, דמוית אלה או תפוחה-כרסתנית, לרוב צרה מעט או מעוגלת בבסיסה ואינה משתרשת. צבעה צהוב בהיר עד שמנת, צהוב-לימון עז יותר סמוך לקצה העליון, ולעיתים קרובות מסומנת מתחת לצינורות בפס או סומק עדין בצבע חום-אדמדם או יין, ולעיתים גם מנוקדת באדמדם כלפי הבסיס. פני השטח חסרים כל רשתית ומכוסים במקום זאת בגרגירים עדינים בצבע זהה או כהה יותר או ביבלות זעירות העשויות להשחים עם הגיל.",
+        "flesh": "הבשר עבה, מוצק בגופי פרי צעירים ומתרכך בכובעים בוגרים; צבעו לבנבן עד צהוב בהיר, צהוב-לימון עמוק יותר מעל הצינורות, מתחת לקליפת הרגל ולעיתים ממש בבסיס, שם עשויים להופיע גם גוונים אדמדמים או חומים. הבשר אינו מכחיל בחיתוך, אלא נותר ללא שינוי או לעיתים נדירות מקבל סומק חום-ורדרד קלוש מעל הצינורות ובבסיס הרגל. הטעם עדין עד חמצמץ קלות או מתקתק מעט; הריח חלש בפרטים צעירים אך מתפתח לריח מובחן וחד של יוד, יודופורם או קרבול, החזק ביותר בבסיס הרגל החתוך ובגופי פרי מבוגרים. ההיפות בבסיס הרגל אינן עמילואידיות במגיב מלצר.",
+        "sporePrint": "הדפס הנבגים חום-זיתי עד חום-אגוז. הבסידיוספורות כישוריות עד אליפסואידיות מוארכות, במידות 10–16 × 4–6 µm (לרוב 11–14 × 4.5–5.5 µm); הן נראות חלקות במיקרוסקופ אור, אך מיקרוסקופ אלקטרונים סורק חושף יבלות עדינות וגומות זעירות על פני השטח.",
+        "habitat": "אקטומיקוריזית בעיקר עם עצי אלון (Quercus), ובשכיחות נמוכה יותר עם קרפינוס (Carpinus), אשור (Fagus), ערמון (Castanea), תרזה (Tilia), או לעיתים אורנים (Pinus). היא מעדיפה יערות נשירים חמים ושטופי שמש, שולי יער, כרי דשא מיוערים, סוללות בריכות ופארקים על קרקעות גירניות, חרסיתיות או לעיתים חומציות. גופי הפרי מופיעים בבודדים או בקבוצות קטנות מסוף מאי עד נובמבר, עם שיא בין יוני לאוקטובר.",
+        "uses": "אכילה, אם כי הדעות על איכותה הקולינרית חלוקות בשל ריח היודופורם הבולט שלה במצב טרי; חלק מהמדריכים האזוריים מחשיבים אותה ללא למאכל מסיבה זו. הריח הכימי מתפוגג בהרתחה, בבישול יסודי או בייבוש, ומותיר טעם עדין, ופרטים צעירים מוערכים בחלקים ממזרח אירופה ומדרומה. מאחר שהיא נדירה ומאוימת בחלק ניכר מתפוצתה בצפון אירופה ובמרכזה, מומלץ בדרך כלל להשאירה בלתי קטופה.",
+        "confusion": "Hemileccinum depilatum חולק עמה את הנקבוביות הצהובות, הבשר שאינו מכחיל וריח היוד בבסיס הרגל, אך מתאפיין בפני כובע מקומטים או מרוקעים בבירור, בקליפת כובע מסוג פליסדודרם של תאים קצרים ומעוגלים במקום טריכודרמיום סיבי, ובקשר בעיקר עם Carpinus ו-Ostrya. ל-Butyriboletus appendiculatus ולמיני Butyriboletus אחרים יש רשתית ברורה על הרגל, אין להם ריח יוד, והם לרוב מכחילים קלות בלחיצה. Caloboletus radicans ו-Caloboletus calopus מרים בטעמם, בעלי רגל מרושתת, ומכחילים בחוזקה בחיתוך או בלחיצה. ל-Leccinellum lepidum כובע רירי ומרוקע שאינו הופך לסגול באמוניה, בשר ההופך באיטיות לאפור-סגלגל עד שחור, ונבגים ארוכים יותר עד 20 µm. ל-Xerocomus subtomentosus נקבוביות גדולות וזוויתיות יותר המכחילות בלחיצה, רגלו חסרה גרגירים בולטים, ובשרו מראה גוון חום-ורדרד בחלק התחתון של הרגל.",
+        "notes": "רשומה כמאוימת או קרובה לסיכון בכמה רשימות אדומות לאומיות בצפון אירופה ובמרכזה, כולל קרוב לסיכון (Near Threatened) בצ'כיה, וכן ברשימות האדומות של אסטוניה ושל ליטא. מחקרים פילוגנטיים ממקמים אותה מחוץ לסוגים Boletus, Xerocomus ו-Leccinum בשושלת קטנה בתוך תת-המשפחה Xerocomoideae הכוללת רק שני מינים אירופיים (Hemileccinum impolitum ו-Hemileccinum depilatum)."
+      },
+      "hi": {
+        "description": "यह एक असामान्य बाह्य-कवकमूली (एक्टोमाइकोराइजल) बोलेट कवक है, जो समशीतोष्ण और दक्षिणी यूरोप का मूल निवासी है। इसका मुख्य विस्तार मध्य और भूमध्यसागरीय यूरोप में है, जबकि उत्तर की ओर दक्षिणी ब्रिटेन, दक्षिणी स्कैंडिनेविया और बाल्टिक राज्यों में यह कम संख्या में मिलता है। यह गर्म चौड़ी पत्ती वाले वनों, पार्कों और वन किनारों की ज़मीन पर, मुख्य रूप से ओक के पेड़ों के साथ उगता है।",
+        "cap": "टोपी का व्यास 5–15 सेमी (कभी-कभी 20 सेमी तक) होता है। शुरुआत में यह अर्धगोलाकार होती है और इसका किनारा कोणीय व हल्का अंदर की ओर मुड़ा होता है, जो बाद में उत्तल और अंततः लगभग चपटा हो जाता है, कभी-कभी हल्के उठे हुए या पालियुक्त किनारे के साथ। सतह सूखी, मैट और बिना चमक वाली होती है; शुरू में यह घने चांदी-धूसर तंतुमय आवरण से महीन मखमली होती है जो उम्र के साथ घिस जाता है, और शुष्क मौसम में इसमें दरारें पड़ सकती हैं। रंग धूसर-गेरुआ, हल्के भूरे-पीले और मिट्टी जैसे मटमैले से लेकर हल्के भूरे, चेस्टनट-भूरे या जैतूनी-भूरे तक होता है, जो क्षतिग्रस्त होने पर सामान्यतः नहीं बदलता या हल्का गहरा हो जाता है; अमोनियम हाइड्रॉक्साइड की एक बूंद से टोपी की बाहरी परत बैंगनी हो जाती है।",
+        "hymenium": "नलिकाएं 5–20 मिमी (कभी-कभी 30 मिमी तक) गहरी होती हैं, डंठल से जुड़ी से लेकर लगभग मुक्त और डंठल के चारों ओर गोल होती हैं, तथा टोपी के गूदे से आसानी से अलग हो जाती हैं। ये शुरू में हल्के पीले से चमकीले नींबू-पीले रंग की होती हैं और उम्र के साथ हरे-पीले से जैतूनी हो जाती हैं; काटने पर रंग नहीं बदलता या विरले ही हल्का हरा-भूरा दाग पड़ता है। छिद्र छोटे (0.5–1 मिमी), गोल से लेकर उम्र के साथ थोड़े कोणीय, नींबू-पीले से क्रोम-पीले होते हैं, और दबने पर नहीं बदलते या विरले ही हल्के भूरे-हरे हो जाते हैं। बेसिडिया 4-बीजाणु वाले और गदाकार होते हैं, और हाइमीनियम में काइलोसिस्टिडिया तथा प्ल्यूरोसिस्टिडिया दोनों मौजूद होते हैं।",
+        "stipe": "ठोस और मज़बूत डंठल 5–15 सेमी लंबा और 2–6 सेमी मोटा होता है, जो बेलनाकार, गदाकार या बीच से फूला हुआ होता है और आमतौर पर आधार पर हल्का पतला या गोल होता है, बिना जड़ जैसी बनावट के। इसका रंग हल्का पीला से क्रीम होता है, शीर्ष के पास चमकीला नींबू-पीला, और नलिकाओं के नीचे अक्सर एक हल्की लाल-भूरी या वाइन जैसी पट्टी या आभा होती है; कभी-कभी आधार की ओर लाल चित्तियां भी दिखती हैं। सतह पर कोई जालीदार संरचना नहीं होती, बल्कि यह समान रंग या गहरे रंग के महीन दानों या सूक्ष्म उभारों से ढकी होती है जो उम्र के साथ भूरे हो सकते हैं।",
+        "flesh": "गूदा मोटा होता है, युवा अवस्था में सख्त और परिपक्व टोपियों में नरम पड़ जाता है। इसका रंग सफेदी लिए से हल्का पीला होता है, तथा नलिकाओं के ऊपर, डंठल की बाहरी परत के नीचे और कभी-कभी बिल्कुल आधार पर गहरा नींबू-पीला होता है, जहां लाल या भूरी झलक भी दिख सकती है। काटने पर यह नीला नहीं पड़ता, बल्कि अपरिवर्तित रहता है या विरले ही नलिकाओं के ऊपर और डंठल के आधार में हल्का गुलाबी-भूरा हो जाता है। स्वाद हल्का से थोड़ा अम्लीय या हल्का मीठा होता है; गंध युवा नमूनों में कम होती है लेकिन बाद में आयोडीन, आयोडोफॉर्म या कार्बोलिक जैसी विशिष्ट और तीखी गंध विकसित होती है, जो डंठल के कटे हुए आधार और पुराने फलनकायों में सबसे तेज़ होती है। डंठल के आधार में कवकतंतु मेल्ज़र अभिकर्मक में गैर-एमाइलॉइड होते हैं।",
+        "sporePrint": "बीजाणु छाप जैतूनी-भूरे से अखरोटी-भूरे रंग की होती है। बेसिडियोबीजाणु तर्कुरूपी से लंबे दीर्घवृत्ताकार होते हैं, जिनका आकार 10–16 × 4–6 µm (आमतौर पर 11–14 × 4.5–5.5 µm) होता है। प्रकाश सूक्ष्मदर्शी में ये चिकने दिखते हैं, हालांकि स्कैनिंग इलेक्ट्रॉन सूक्ष्मदर्शी से सतह पर महीन मस्से और सूक्ष्म गड्ढे दिखाई देते हैं।",
+        "habitat": "यह मुख्य रूप से ओक (Quercus) के साथ बाह्य-कवकमूली संबंध बनाता है, और कम आवृत्ति से हॉर्नबीम (Carpinus), बीच (Fagus), मीठे चेस्टनट (Castanea), लिंडेन (Tilia), या कभी-कभी चीड़ (Pinus) के साथ भी मिलता है। यह चूनायुक्त, चिकनी मिट्टी या कभी-कभी अम्लीय मिट्टी वाले गर्म, धूपदार पर्णपाती वनों, वन किनारों, वृक्षयुक्त घास के मैदानों, तालाबों के तटबंधों और पार्कों को पसंद करता है। फलनकाय अकेले या छोटे समूहों में मई के अंत से नवंबर तक निकलते हैं, और जून से अक्टूबर के बीच इनकी संख्या सर्वाधिक होती है।",
+        "uses": "यह खाद्य है, हालांकि कच्ची अवस्था में इसकी स्पष्ट आयोडोफॉर्म गंध के कारण इसके पाक स्वाद पर राय अलग-अलग हैं; इसी कारण कुछ क्षेत्रीय मार्गदर्शिकाएं इसे अखाद्य मानती हैं। उबालने, अच्छी तरह पकाने या सुखाने पर रासायनिक गंध दूर हो जाती है और हल्का स्वाद रह जाता है, तथा पूर्वी और दक्षिणी यूरोप के कुछ हिस्सों में युवा नमूनों को पसंद किया जाता है। चूंकि यह उत्तरी और मध्य यूरोप के अधिकांश हिस्सों में दुर्लभ और संकटग्रस्त है, इसलिए इसे न तोड़ने की व्यापक सलाह दी जाती है।",
+        "confusion": "Hemileccinum depilatum में भी पीले छिद्र, नीला न पड़ने वाला गूदा और डंठल के आधार पर आयोडीन की गंध होती है, लेकिन इसकी टोपी की सतह स्पष्ट रूप से झुर्रीदार या हथौड़े से पीटी हुई जैसी होती है, इसकी बाहरी परत तंतुमय ट्राइकोडर्मियम के बजाय छोटे गोल कोशिकाओं वाले पैलिसाडोडर्म की होती है, और यह मुख्यतः Carpinus तथा Ostrya के साथ उगता है। Butyriboletus appendiculatus और अन्य Butyriboletus प्रजातियों के डंठल पर स्पष्ट जाली होती है, उनमें आयोडीन की गंध नहीं होती, और दबने पर वे सामान्यतः हल्का नीला रंग पकड़ते हैं। Caloboletus radicans और Caloboletus calopus कड़वे होते हैं, उनके डंठल पर जाली होती है, और काटने या दबने पर वे गहरा नीला हो जाते हैं। Leccinellum lepidum की टोपी चिपचिपी व उभरी-झुर्रीदार होती है जो अमोनिया से बैंगनी नहीं होती, इसका गूदा धीरे-धीरे बैंगनी-धूसर से काला पड़ जाता है, और इसके बीजाणु 20 µm तक लंबे होते हैं। Xerocomus subtomentosus के छिद्र बड़े व कोणीय होते हैं जो दबने पर नीले पड़ते हैं, इसके डंठल पर दानेदार उभार नहीं होते, और निचले डंठल में गूदा गुलाबी-भूरा दिखता है।",
+        "notes": "उत्तरी और मध्य यूरोप की कई राष्ट्रीय लाल सूचियों में इसे संकटग्रस्त या संकट के निकट श्रेणी में रखा गया है, जिनमें चेक गणराज्य में संकट के निकट (Near Threatened) के रूप में तथा एस्टोनिया और लिथुआनिया की लाल सूचियों में शामिल होना उल्लेखनीय है। जातिवृत्तीय अध्ययनों से यह Boletus, Xerocomus और Leccinum से बाहर उपकुल Xerocomoideae के भीतर एक छोटे वंश में रखा गया है, जिसमें केवल दो यूरोपीय प्रजातियां (Hemileccinum impolitum और Hemileccinum depilatum) शामिल हैं।"
+      },
+      "hr": {
+        "description": "Rijetka ektomikorizna vrsta vrganja autohtona u umjerenoj i južnoj Europi, s glavnim uporištima u srednjoeuropskim i sredozemnim područjima te rjeđim nalazima prema sjeveru sve do južne Britanije, južne Skandinavije i baltičkih zemalja. Raste na tlu u toplim bjelogoričnim šumama, parkovima i na šumskim rubovima, ponajprije uz hrastove.",
+        "cap": "Promjera 5–15 cm (povremeno do 20 cm), klobuk je u početku polukuglast s uglatim, blago podvrnutim rubom, zatim se širi u ispupčen i naposljetku gotovo ravan, katkad s lagano uzdignutim ili valovito režnjastim rubom. Površina je suha, bez sjaja i hrapava, isprva fino baršunasta s gustim srebrnosivim nitastim slojem koji se s vremenom gubi, a za suha vremena može popucati. Boja se kreće od sivo-oker, blijedožućkastosmeđe i glineno-smećkaste do svijetlosmeđe, kestenjastosmeđe ili maslinastosmeđe, obično nepromjenjiva ili blago tamni na oštećenim mjestima; kap amonijevog hidroksida boji kožicu klobuka u ljubičasto.",
+        "hymenium": "Cjevčice su duboke 5–20 mm (povremeno do 30 mm), prirasle do gotovo slobodne i zaobljene oko stručka, lako odvojive od mesa klobuka, isprva blijedožute do jarko limunžute, a starenjem postaju zelenkastožute do maslinaste, ne mijenjaju boju na presjeku ili rijetko poprimaju slab zelenkastosmeđi ton. Pore su sitne (0,5–1 mm), okrugle do blago uglate u starosti, limunžute do kromžute, ne mijenjaju boju na pritisak ili rijetko postaju blago smeđezelene. Bazidiji su četverosporni i batinasti, a himenij sadrži i heilocistide i pleurocistide.",
+        "stipe": "Pun i čvrst stručak visok je 5–15 cm i debeo 2–6 cm, valjkast, batinast ili trbušasto zadebljan, obično blago sužen ili zaobljen pri dnu bez korjenastog nastavka. Blijedožute je do krem boje, jarkije limunžut pri vrhu, a ispod cjevčica često ima diskretnu crvenkastosmeđu ili vinsku prugu ili dašak boje, katkad i crvenkasto pjegav prema dnu. Površina nema nikakvu mrežicu, nego je prekrivena sitnim zrncima ili sitnim bradavicama (hrapavostima) iste ili tamnije boje koje starenjem mogu posmeđiti.",
+        "flesh": "Debelo, u mladosti čvrsto, a u zrelim klobucima mekše, meso je bjelkasto do blijedožuto, intenzivnije limunžuto iznad cjevčica, ispod kožice stručka i katkad pri samom dnu, gdje može pokazivati i crvenkaste ili smećkaste nijanse. Na presjeku ne plavi, ostaje nepromijenjeno ili rijetko poprima blagu ružičastosmeđu nijansu iznad cjevčica i u dnu stručka. Okus je blag do slabo kiselkast ili blago slatkast; miris je u mladih primjeraka slab, ali razvija prepoznatljiv, oštar miris po jodu, jodoformu ili karbolu, najjači na prerezanom dnu stručka i u starijih plodnih tijela. Hife u dnu stručka su neamiloidne u Melzerovu reagensu.",
+        "sporePrint": "Otisak spora je maslinastosmeđ do orahovosmeđ. Bazidiospore su vretenaste do izduženo elipsoidne, veličine 10–16 × 4–6 µm (najčešće 11–14 × 4,5–5,5 µm); pod svjetlosnim mikroskopom izgledaju glatko, dok skenirajuća elektronska mikroskopija otkriva sitne bradavice i sićušne jamice na površini.",
+        "habitat": "Ektomikorizna vrsta ponajprije s hrastovima (Quercus), a rjeđe s grabom (Carpinus), bukvom (Fagus), pitomim kestenom (Castanea), lipom (Tilia) ili povremeno borovima (Pinus). Preferira tople, osunčane listopadne šume, šumske rubove, šumske livade, nasipe ribnjaka i parkove na vapnenačkim, glinenim ili povremeno kiselim tlima. Plodna tijela pojavljuju se pojedinačno ili u manjim skupinama od kraja svibnja do studenoga, s vrhuncem između lipnja i listopada.",
+        "uses": "Jestiva, premda se mišljenja o njezinoj kulinarskoj vrijednosti razlikuju zbog izraženog mirisa po jodoformu u sirovom stanju; neki je regionalni priručnici iz tog razloga smatraju nejestivom. Kemijski miris nestaje prokuhavanjem, temeljitom termičkom obradom ili sušenjem, ostavljajući blag okus, pa se mladi primjerci cijene u dijelovima istočne i južne Europe. Budući da je rijetka i ugrožena u većem dijelu svog sjevernoeuropskog i srednjoeuropskog areala, široko se preporučuje ne brati je.",
+        "confusion": "Hemileccinum depilatum dijeli žute pore, meso koje ne plavi i miris po jodu u dnu stručka, ali ima izrazito naboranu ili utučenu površinu klobuka, kožicu tipa palisadoderma od kratkih zaobljenih stanica umjesto nitastog trihoderma te se uglavnom veže uz Carpinus i Ostrya. Butyriboletus appendiculatus i druge vrste roda Butyriboletus imaju jasno mrežast stručak, nemaju miris po jodu i obično slabo plave na pritisak. Caloboletus radicans i Caloboletus calopus su gorki, imaju mrežast stručak i snažno plave na presjeku ili pritisak. Leccinellum lepidum ima ljepljiv, utučen klobuk koji ne postaje ljubičast s amonijakom, meso koje polako prelazi u ljubičastosivo do crnkasto te dulje spore do 20 µm. Xerocomus subtomentosus ima krupnije, uglate pore koje plave na pritisak, nema hrapavosti na stručku i ima ružičastosmeđe meso u donjem dijelu stručka.",
+        "notes": "Navedena je kao ugrožena ili gotovo ugrožena na nekoliko nacionalnih crvenih popisa diljem sjeverne i srednje Europe, uključujući kategoriju Gotovo ugrožena (Near Threatened) u Češkoj, te se nalazi na crvenim popisima Estonije i Litve. Filogenetska istraživanja svrstavaju je izvan rodova Boletus, Xerocomus i Leccinum u malu razvojnu liniju unutar potporodice Xerocomoideae koja obuhvaća samo dvije europske vrste (Hemileccinum impolitum i Hemileccinum depilatum)."
+      },
+      "hu": {
+        "description": "Mérsékelten ritka ektomikorrhizás tinórúgomba, amely a mérsékelt égövi és déli Európában őshonos; fő elterjedési területei Közép-Európában és a Földközi-tenger térségében találhatók, észak felé pedig ritkábban fordul elő Dél-Britanniáig, Dél-Skandináviáig és a balti államokig. Meleg lomberdőkben, parkokban és erdőszéleken terem a talajon, elsősorban tölgyek alatt.",
+        "cap": "A kalap 5–15 cm átmérőjű (alkalmanként elérheti a 20 cm-t is), kezdetben félgömb alakú, szögletes, kissé begöngyölt peremmel, később domborúvá, végül közel lapossá terül ki, olykor enyhén felhajló vagy karéjos széllel. Felülete száraz, matt és fénytelen, kezdetben finoman nemezes, sűrű ezüstösszürke fonalas bevonattal, amely idővel lekopik, száraz időben pedig felrepedezhet. Színe a szürkésokker, halvány barnássárga és agyagsárga árnyalatoktól a halványbarnáig, gesztenyebarnáig vagy olívbarnáig terjed, sérülésre általában változatlan marad vagy enyhén sötétedik; egy csepp ammónium-hidroxid hatására a kalapbőr ibolyaszínűvé válik.",
+        "hymenium": "A csövek 5–20 mm (alkalmanként akár 30 mm) hosszúak, a tönkhöz nőttek vagy közel szabadon állók, a tönk körül felkanyarodók, a kalap húsától könnyen elválaszthatók; kezdetben halványsárgák vagy élénk citromsárgák, idővel zöldessárgák vagy olívszínűek, vágásra változatlanok vagy ritkán halvány zöldesbarnára színeződnek. A pórusok aprók (0,5–1 mm), kerekdedek, idővel kissé szögletesek, citromsárgák vagy krómsárgák, nyomásra nem változnak vagy ritkán halvány barnászöldre sötétednek. A bazídiumok 4 spórásak és bunkó alakúak, a termőrétegben cheilocisztídiumok és pleurocisztídiumok egyaránt találhatók.",
+        "stipe": "A tömör, zömök tönk 5–15 cm magas és 2–6 cm vastag, hengeres, bunkós vagy hasasan duzzadt, töve általában enyhén elkeskenyedő vagy lekerekített, nem gyökerező. Halványsárga vagy krémszínű, a csúcsán élénkebb citromsárga, a csövek alatt gyakran visszafogott vörösesbarna vagy borvörös övvel vagy árnyalattal, olykor a töve felé is vörösesen foltos. Felületén nincs hálózat, ehelyett finom, alapszínű vagy sötétebb szemcsék, illetve apró pelyhecskék borítják, amelyek idővel megbarnulhatnak.",
+        "flesh": "A hús vastag, fiatalon kemény, az érett kalapokban megpuhul; fehéres vagy halványsárga, a csövek felett, a tönk bőre alatt és olykor egészen a tövében élénkebb citromsárga, ahol vöröses vagy barnás árnyalatok is mutatkozhatnak. Vágásra nem kékül, változatlan marad vagy ritkán halvány rózsásbarnára fut ki a csövek felett és a tönk tövében. Íze enyhe, enyhén savanykás vagy kissé édeskés; szaga fiatal példányokon gyenge, de idővel jellegzetes, csípős jód-, jodoform- vagy karbolszaggá erősödik, amely leginkább a megvágott tönktőben és az idősebb termőtesteken érezhető. A tönk tövében lévő hifák Melzer-reagensben nem amiloidok.",
+        "sporePrint": "A spórapor olívbarna vagy dióbarna. A bazídiospórák orsósak vagy megnyúlt ellipszoid alakúak, 10–16 × 4–6 µm (általában 11–14 × 4,5–5,5 µm) méretűek; fénymikroszkóp alatt simának tűnnek, bár a pásztázó elektronmikroszkópia finom szemölcsöket és apró gödröcskéket mutat ki a felszínükön.",
+        "habitat": "Elsősorban tölgyekkel (Quercus), ritkábban gyertyánnal (Carpinus), bükkel (Fagus), szelídgesztenyével (Castanea), hárssal (Tilia) vagy alkalmanként fenyőkkel (Pinus) alkot ektomikorrhizát. A meleg, napfényes lomberdőket, erdőszéleket, fás legelőket, tópartok töltéseit és parkokat kedveli meszes, agyagos vagy alkalmanként savanyú talajon. A termőtestek egyesével vagy kisebb csoportokban jelennek meg május végétől novemberig, főként június és október között.",
+        "uses": "Ehető, bár kulináris értékéről megoszlanak a vélemények a nyersen érezhető erős jodoformszag miatt; egyes regionális határozók emiatt nem ehetőnek tekintik. A vegyszeres szag forralás, alapos hőkezelés vagy szárítás során eltűnik, enyhe ízt hagyva maga után, így a fiatal példányokat Kelet- és Dél-Európa egyes részein nagyra értékelik. Mivel észak- és közép-európai elterjedési területének nagy részén ritka és veszélyeztetett, széles körben ajánlott a kímélése.",
+        "confusion": "A Hemileccinum depilatum szintén sárga pórusú, nem kékülő húsú és jód szagú a tönktőben, de kalapfelszíne kifejezetten ráncos vagy kalapált, kalapbőre fonalas trichoderm helyett rövid, kerekded sejtekből álló paliszádoderm, és főként gyertyánhoz (Carpinus) és komlógyertyánhoz (Ostrya) kötődik. A Butyriboletus appendiculatus és más Butyriboletus-fajok tönkje jól láthatóan hálózatos, nincs jódszaguk, és nyomásra általában gyengén kékülnek. A Caloboletus radicans és a Caloboletus calopus keserű ízű, hálózatos tönkű, vágásra vagy nyomásra erősen kékül. A Leccinellum lepidum kalapja nyálkás, kalapált, ammóniára nem ibolyásodik, húsa lassan ibolyásszürkére vagy feketésre színeződik, spórái pedig hosszabbak, akár 20 µm-esek. A Xerocomus subtomentosus pórusai nagyobbak, szögletesek és nyomásra kékülnek, tönkje nem szemcsézett, alsó részében pedig rózsásbarna a húsa.",
+        "notes": "Észak- és Közép-Európa több nemzeti vörös listáján fenyegetettként vagy mérsékelten fenyegetettként szerepel, többek között mérsékelten fenyegetett (Near Threatened) besorolással Csehországban, valamint vörös listás Észtországban és Litvániában. A filogenetikai vizsgálatok a Boletus, a Xerocomus és a Leccinum nemzetségeken kívülre, a Xerocomoideae alcsaládon belüli kis leszármazási ágba helyezik, amely mindössze két európai fajt foglal magában (Hemileccinum impolitum és Hemileccinum depilatum)."
+      },
+      "id": {
+        "description": "Jamur bolete ektomikoriza yang jarang ditemui dan berasal dari Eropa beriklim sedang serta Eropa selatan, dengan persebaran utama di kawasan Eropa tengah dan Mediterania serta kemunculan yang lebih jarang ke utara hingga Inggris bagian selatan, Skandinavia bagian selatan, dan negara-negara Baltik. Jamur ini tumbuh di tanah pada hutan berdaun lebar yang hangat, taman, dan tepi hutan, terutama berasosiasi dengan pohon ek.",
+        "cap": "Tudung berdiameter 5–15 cm (sesekali mencapai 20 cm), mula-mula berbentuk setengah bola dengan tepi bersudut dan sedikit menggulung ke dalam sebelum melebar menjadi cembung dan akhirnya hampir datar, kadang dengan tepi yang sedikit terangkat atau berlekuk. Permukaannya kering, kusam, dan tidak mengilap, pada awalnya berbulu halus dengan lapisan filamen kelabu keperakan yang rapat dan luruh seiring bertambahnya usia, serta dapat retak saat cuaca kering. Warnanya berkisar dari oker keabu-abuan, cokelat muda kekuningan, dan kuning tanah hingga cokelat pucat, cokelat kastanye, atau cokelat zaitun, umumnya tidak berubah atau sedikit menggelap bila terluka; setetes amonium hidroksida mengubah kutikula tudung menjadi ungu.",
+        "hymenium": "Tabungnya sedalam 5–20 mm (sesekali hingga 30 mm), menempel hingga hampir bebas dan membulat di sekitar tangkai, mudah dipisahkan dari daging tudung, mula-mula kuning pucat hingga kuning lemon cerah lalu berubah menjadi kuning kehijauan hingga zaitun seiring usia, tidak berubah saat dipotong atau jarang sekali ternoda cokelat kehijauan samar. Pori-porinya kecil (0,5–1 mm), membulat hingga sedikit bersudut saat tua, berwarna kuning lemon hingga kuning krom, tidak berubah bila memar atau jarang sekali berubah menjadi hijau kecokelatan samar. Basidium berspora 4 dan berbentuk gada, sedangkan himenium memiliki baik keilosistidia maupun pleurosistidia.",
+        "stipe": "Tangkainya padat dan kokoh, tinggi 5–15 cm dan tebal 2–6 cm, berbentuk silindris, gada, atau menggembung di bagian tengah, biasanya sedikit meruncing atau membulat di pangkal tanpa mengakar. Warnanya kuning pucat hingga krem, lebih cerah kuning lemon di dekat puncak, dan sering ditandai di bawah tabung oleh pita atau semburat cokelat kemerahan atau merah anggur yang samar, kadang juga berbintik kemerahan ke arah pangkal. Permukaannya tidak memiliki pola jala sama sekali, melainkan tertutup butiran halus sewarna atau lebih gelap atau bintil-bintil kecil yang dapat menjadi kecokelatan seiring usia.",
+        "flesh": "Dagingnya tebal, keras saat muda dan melunak pada tudung yang dewasa, berwarna keputihan hingga kuning pucat, lebih pekat kuning lemon di atas tabung, di bawah kutikula tangkai, dan kadang tepat di bagian pangkal, tempat semburat kemerahan atau kecokelatan juga dapat muncul. Daging tidak membiru saat dipotong, tetap tidak berubah atau jarang sekali memerah kecokelatan samar di atas tabung dan di pangkal tangkai. Rasanya lembut hingga agak asam atau sedikit manis; baunya lemah pada spesimen muda tetapi berkembang menjadi bau yodium, iodoform, atau karbol yang khas dan tajam, paling kuat di pangkal tangkai yang terpotong serta pada tubuh buah yang tua. Hifa di pangkal tangkai bersifat inamiloid dalam reagen Melzer.",
+        "sporePrint": "Jejak sporanya berwarna cokelat zaitun hingga cokelat kenari. Basidiospora berbentuk gelendong hingga elipsoid memanjang, berukuran 10–16 × 4–6 µm (umumnya 11–14 × 4,5–5,5 µm); di bawah mikroskop cahaya tampak halus, meskipun mikroskop elektron pemindai menyingkap kutil-kutil halus dan lekukan renik pada permukaannya.",
+        "habitat": "Bersifat ektomikoriza terutama dengan pohon ek (Quercus), dan lebih jarang dengan hornbeam (Carpinus), beech (Fagus), kastanye manis (Castanea), linden (Tilia), atau sesekali pinus (Pinus). Jamur ini menyukai hutan gugur yang hangat dan bermandikan matahari, tepi hutan, padang rumput berpohon, tanggul kolam, dan taman di atas tanah berkapur, liat, atau sesekali masam. Tubuh buah muncul tunggal atau dalam kelompok kecil dari akhir Mei hingga November, dengan puncak antara Juni dan Oktober.",
+        "uses": "Dapat dimakan, meskipun pendapat mengenai nilai kulinernya beragam karena bau iodoform mentahnya yang mencolok; beberapa panduan regional menganggapnya tidak dapat dimakan karena alasan tersebut. Bau kimiawi itu hilang saat direbus, dimasak hingga matang, atau dikeringkan, meninggalkan rasa yang lembut, dan spesimen muda dihargai di sebagian Eropa Timur dan Selatan. Karena jarang dan terancam di sebagian besar wilayah persebarannya di Eropa utara dan tengah, membiarkannya tidak dipetik sangat dianjurkan.",
+        "confusion": "Hemileccinum depilatum sama-sama memiliki pori kuning, daging yang tidak membiru, dan bau yodium di pangkal tangkai, tetapi permukaan tudungnya jelas berkerut atau berlekuk seperti ditempa, kutikulanya berupa palisadoderm dari sel-sel pendek membulat alih-alih trikodermium berfilamen, dan terutama berasosiasi dengan Carpinus serta Ostrya. Butyriboletus appendiculatus dan spesies Butyriboletus lainnya memiliki tangkai berjala jelas, tidak berbau yodium, dan biasanya memar kebiruan lemah. Caloboletus radicans dan Caloboletus calopus berasa pahit, memiliki tangkai berjala, dan berubah biru kuat saat dipotong atau memar. Leccinellum lepidum memiliki tudung berlendir dan berlekuk seperti ditempa yang tidak berubah ungu dengan amonia, daging yang perlahan berubah kelabu keunguan hingga kehitaman, serta spora lebih panjang hingga 20 µm. Xerocomus subtomentosus memiliki pori yang lebih besar dan bersudut yang memar kebiruan, tidak memiliki bintil kasar pada tangkai, dan memperlihatkan daging cokelat kemerahan muda di bagian bawah tangkai.",
+        "notes": "Tercatat sebagai terancam atau hampir terancam dalam beberapa daftar merah nasional di Eropa utara dan tengah, termasuk kategori Hampir Terancam (Near Threatened) di Ceko, serta masuk daftar merah di Estonia dan Lituania. Kajian filogenetik menempatkannya di luar genus Boletus, Xerocomus, dan Leccinum dalam garis keturunan kecil pada subfamili Xerocomoideae yang hanya mencakup dua spesies Eropa (Hemileccinum impolitum dan Hemileccinum depilatum)."
+      },
+      "it": {
+        "description": "Boleto ectomicorrizico non comune, nativo dell'Europa temperata e meridionale, con le sue principali aree di presenza nelle regioni centrali e mediterranee e ritrovamenti più sparsi verso nord fino alla Gran Bretagna meridionale, alla Scandinavia meridionale e agli Stati baltici. Cresce sul terreno in boschi caldi di latifoglie, parchi e margini boschivi, principalmente sotto querce.",
+        "cap": "Con un diametro di 5–15 cm (occasionalmente fino a 20 cm), il cappello è inizialmente emisferico, con margine angoloso e leggermente involuto, prima di distendersi a convesso e infine quasi piano, talvolta con bordo leggermente rialzato o lobato. La superficie è asciutta, opaca e ruvida, dapprima finemente feltrata da un denso rivestimento filamentoso grigio-argenteo che scompare con l'età, e può screpolarsi con tempo secco. Il colore varia dal grigio-ocra, nocciola pallido e beige argilloso al bruno pallido, bruno castano o bruno-olivastro, solitamente immutabile o leggermente più scuro dove danneggiato; una goccia di idrossido di ammonio colora di violetto la cuticola del cappello.",
+        "hymenium": "I tubuli sono lunghi 5–20 mm (occasionalmente fino a 30 mm), adnati fino a quasi liberi e arrotondati attorno al gambo, facilmente separabili dalla carne del cappello, dapprima giallo pallido fino a giallo limone vivo e poi giallo-verdastri fino a olivastri con l'età, immutabili al taglio o raramente soffusi di un tenue bruno-verdastro. I pori sono piccoli (0,5–1 mm), arrotondati fino a leggermente angolosi con la maturazione, giallo limone fino a giallo cromo, immutabili al tocco o raramente leggermente verde-brunastri. I basidi sono tetrasporici e clavati, e l'imenio presenta sia cheilocistidi sia pleurocistidi.",
+        "stipe": "Il gambo, pieno e robusto, è alto 5–15 cm e spesso 2–6 cm, cilindrico, clavato o panciuto-rigonfio, di solito leggermente attenuato o arrotondato alla base e non radicante. È giallo pallido fino a crema, giallo limone più brillante verso l'apice, e spesso percorso sotto i tubuli da una discreta fascia o sfumatura bruno-rossastra o vinosa, talvolta anche macchiato di rossastro verso la base. La superficie è del tutto priva di reticolo ed è invece ricoperta da fini granulazioni o minute pustole (scabrosità) concolori o più scure che possono imbrunire con l'età.",
+        "flesh": "Spessa, soda da giovane e più molle nei cappelli maturi, la carne è biancastra fino a giallo pallido, di un giallo limone più intenso sopra i tubuli, sotto la cuticola del gambo e talvolta all'estrema base, dove può mostrare anche sfumature rossastre o brunastre. Non vira al blu al taglio, rimanendo immutabile o raramente assumendo una lieve sfumatura bruno-rosata sopra i tubuli e alla base del gambo. Il sapore è dolce fino a leggermente acidulo o un po' dolciastro; l'odore è debole negli esemplari giovani, ma sviluppa un caratteristico odore pungente di iodio, iodoformio o acido fenico, più marcato al taglio della base del gambo e nei carpofori vecchi. Le ife della base del gambo sono inamiloidi nel reagente di Melzer.",
+        "sporePrint": "L'impronta sporale è bruno-oliva fino a bruno noce. Le basidiospore sono fusiformi fino a ellissoidi allungate e misurano 10–16 × 4–6 µm (comunemente 11–14 × 4,5–5,5 µm); appaiono lisce al microscopio ottico, sebbene la microscopia elettronica a scansione riveli fini verruche e minuscole fossette sulla superficie.",
+        "habitat": "Ectomicorrizico principalmente con querce (Quercus), e meno frequentemente con carpino (Carpinus), faggio (Fagus), castagno (Castanea), tiglio (Tilia) o occasionalmente pini (Pinus). Predilige boschi caldi e soleggiati di latifoglie, margini forestali, prati alberati, argini di stagni e parchi su suoli calcarei, argillosi o occasionalmente acidi. I carpofori compaiono isolati o in piccoli gruppi da fine maggio a novembre, con un picco tra giugno e ottobre.",
+        "uses": "Commestibile, sebbene i giudizi sul suo valore gastronomico varino a causa del marcato odore di iodoformio da crudo; per questo motivo alcune guide regionali lo considerano non commestibile. L'odore chimico si dissolve con la bollitura, una cottura accurata o l'essiccazione, lasciando un sapore delicato, e gli esemplari giovani sono apprezzati in alcune zone dell'Europa orientale e meridionale. Poiché è raro e minacciato in gran parte del suo areale dell'Europa settentrionale e centrale, si raccomanda ampiamente di non raccoglierlo.",
+        "confusion": "Hemileccinum depilatum condivide i pori gialli, la carne immutabile al blu e l'odore di iodio alla base del gambo, ma presenta una superficie del cappello nettamente rugosa o martellata, una cuticola a palisadoderma composta da cellule corte e arrotondate anziché un tricoderma filamentoso, e si associa principalmente a Carpinus e Ostrya. Butyriboletus appendiculatus e altre specie di Butyriboletus hanno un gambo chiaramente reticolato, sono privi di odore di iodio e tendono a virare debolmente al blu al tocco. Caloboletus radicans e Caloboletus calopus sono amari, hanno il gambo reticolato e virano intensamente al blu al taglio o al tocco. Leccinellum lepidum ha un cappello viscido e martellato che non diventa violetto con l'ammoniaca, carne che vira lentamente al grigio-violaceo fino al nerastro e spore più lunghe fino a 20 µm. Xerocomus subtomentosus ha pori più grandi e angolosi che si macchiano di bluastro, è privo di scabrosità sul gambo e presenta carne bruno-rosata nella parte inferiore del gambo.",
+        "notes": "Incluso come minacciato o quasi minacciato in diverse liste rosse nazionali dell'Europa settentrionale e centrale, tra cui Quasi minacciata (Near Threatened) nella Repubblica Ceca, ed è inserito nelle liste rosse di Estonia e Lituania. Gli studi filogenetici lo collocano al di fuori di Boletus, Xerocomus e Leccinum in un piccolo lignaggio all'interno della sottofamiglia Xerocomoideae che comprende soltanto due specie europee (Hemileccinum impolitum e Hemileccinum depilatum)."
+      },
+      "ja": {
+        "description": "温帯ヨーロッパから南ヨーロッパにかけて自生する、やや稀な外生菌根性のイグチ類です。主な分布域は中央ヨーロッパおよび地中海地域で、北はイギリス南部、スカンジナビア南部、バルト諸国にかけて点在します。温暖な広葉樹林、公園、林縁などの地上に発生し、主にナラ類と共生します。",
+        "cap": "傘の直径は5–15 cm（まれに20 cmに達します）です。初めは半球形で、縁は角張ってわずかに内側に巻き込みますが、やがてまんじゅう形に開き、最終的にはほぼ平らになり、ときに縁がわずかに反り返ったり波打ったりします。表面は乾燥してつやがなく、初めは緻密な銀灰色の繊維状の被膜に覆われて細かいフェルト状ですが、老成とともに剥がれ、乾燥時にはひび割れることがあります。色は灰黄土色、淡い黄褐色、粘土色から淡褐色、栗褐色、あるいはオリーブ褐色まで変化し、傷ついても通常は変色しないか、わずかに暗色になる程度です。水酸化アンモニウムを1滴落とすと傘の表皮は紫色に変わります。",
+        "hymenium": "管孔の管は深さ5–20 mm（まれに30 mm）で、柄に直生からほぼ離生して柄の周囲で丸くくぼみ、傘の肉から容易に離れます。初めは淡黄色から鮮やかなレモンイエローですが、成熟すると黄緑色からオリーブ色になり、切断しても変色しないか、まれにかすかに緑褐色を帯びます。孔口は小さく（0.5–1 mm）、円形から老成するとやや角張り、レモンイエローからクロムイエローで、傷つけても変色しないか、まれにかすかに褐緑色になります。担子器は4胞子性でこん棒形であり、子実層には縁シスチジアと側シスチジアの両方を備えます。",
+        "stipe": "柄は中実で頑丈、高さ5–15 cm、太さ2–6 cmで、円柱形、こん棒形、または中央が膨らんだ紡錘形となり、基部は通常わずかに細まるか丸みを帯びて根状には伸びません。色は淡黄色からクリーム色で、頂部付近はより鮮やかなレモンイエローとなり、管孔の下に控えめな赤褐色またはワインレッドの帯やぼかしが入ることが多く、ときに基部に向かって赤褐色の斑点も見られます。表面に網目模様はまったくなく、代わりに地色と同色から暗色の細かい粒状物や微小な突起（鱗片状粒点）に覆われ、これらは老成とともに褐変することがあります。",
+        "flesh": "肉は厚く、幼菌では硬いものの成熟した傘では軟らかくなります。色は帯白色から淡黄色で、管孔の上部、柄の表皮直下、およびときに基部最下部ではより濃いレモンイエローとなり、基部には赤みや褐色を帯びることもあります。切断しても青変せず、そのまま変化しないか、まれに管孔の上部や柄の基部でかすかに帯桃褐色を帯びる程度です。味は穏やかでかすかに酸味または甘みがあり、匂いは幼菌では弱いものの、次第に特徴的で鋭いヨード、ヨードホルム、あるいは石炭酸のような匂いが発達し、切断した柄の基部や老成した子実体で最も強くなります。柄の基部の菌糸はメルツァー試薬で非アミロイドです。",
+        "sporePrint": "胞子紋はオリーブ褐色からクルミ褐色です。担子胞子は紡錘形から長楕円形で、大きさは10–16 × 4–6 µm（通常は11–14 × 4.5–5.5 µm）です。光学顕微鏡下では平滑に見えますが、走査型電子顕微鏡では表面に微細ないぼとくぼみが認められます。",
+        "habitat": "主にコナラ属（Quercus）と外生菌根を形成し、頻度は下がりますがクマシデ属（Carpinus）、ブナ属（Fagus）、クリ属（Castanea）、シナノキ属（Tilia）、まれにマツ属（Pinus）とも共生します。石灰質土壌、粘土質土壌、あるいはときに酸性土壌上の、温暖で日当たりのよい落葉広葉樹林、林縁、疎林の草地、池の堤防、公園などを好みます。子実体は5月下旬から11月にかけて単生または少数群生し、発生の最盛期は6月から10月です。",
+        "uses": "食用になりますが、生の状態でヨードホルム臭が顕著なため食味に対する評価は分かれ、地域の図鑑によってはこの匂いのために不食とされています。この化学的な匂いは茹でる、十分に加熱調理する、あるいは乾燥させることで消え、穏やかな風味が残るため、東ヨーロッパおよび南ヨーロッパの一部では幼菌が珍重されます。しかし、北ヨーロッパおよび中央ヨーロッパの分布域の大部分で稀少かつ絶滅のおそれがあるため、採取せずに残すことが広く推奨されています。",
+        "confusion": "Hemileccinum depilatumは黄色い孔口、青変しない肉、柄の基部のヨード臭を共有しますが、傘の表面が明瞭にしわ状またはハンマー打ち状であり、表皮が繊維状のトリコデルミウムではなく短く丸い細胞からなるパリサドデルムである点、および主にCarpinusやOstryaと共生する点で異なります。Butyriboletus appendiculatusやその他のButyriboletus属の種は柄に明瞭な網目があり、ヨード臭を欠き、通常は傷つけると弱く青変します。Caloboletus radicansおよびCaloboletus calopusは苦味があり、柄に網目があり、切断や打撲で強く青変します。Leccinellum lepidumは粘性のあるハンマー打ち状の傘をもちアンモニアで紫変せず、肉がゆっくりと紫灰色から黒色に変わり、胞子が20 µmまで長くなります。Xerocomus subtomentosusは孔口がより大きくて角張り傷つくと青みを帯び、柄に粒状突起がなく、柄の下部の肉が帯桃褐色を示します。",
+        "notes": "北ヨーロッパおよび中央ヨーロッパの複数の国のレッドリストで絶滅危惧または準絶滅危惧に挙げられており、チェコでは準絶滅危惧（Near Threatened）とされ、エストニアおよびリトアニアでもレッドリストに掲載されています。分子系統学的研究により、Boletus属、Xerocomus属、Leccinum属とは独立した、Xerocomoideae亜科内の小さな系統に置かれており、ヨーロッパにはわずか2種（Hemileccinum impolitumおよびHemileccinum depilatum）のみが含まれます。"
+      },
+      "ko": {
+        "description": "온대 및 남부 유럽이 원산지인 드문 외생균근성 그물버섯류입니다. 주된 분포 중심지는 중부 유럽과 지중해 지역이며, 북쪽으로는 영국 남부, 스칸디나비아 남부, 발트 3국에 걸쳐 드물게 나타납니다. 따뜻한 활엽수림, 공원, 숲 가장자리의 땅 위에서 주로 참나무류와 공생하며 자랍니다.",
+        "cap": "갓의 지름은 5–15 cm(드물게 20 cm에 달함)입니다. 처음에는 각지고 약간 안쪽으로 말린 가장자리를 지닌 반구형이었다가 볼록형으로 펴지고 마침내 거의 편평해지며, 때로는 가장자리가 완만하게 들리거나 갈라집니다. 표면은 건조하고 광택이 없으며 매끄럽지 않고, 처음에는 치밀한 은회색 섬유질 피막으로 덮여 미세한 펠트 질감을 띠다가 성숙하면서 벗겨지며 건조한 날씨에는 갈라질 수 있습니다. 색은 회황토색, 연한 황갈색, 점토빛 담황색에서 연갈색, 밤갈색 또는 올리브갈색에 이르며, 상처를 입어도 보통 변색하지 않거나 약간 어두워집니다. 암모니아수 한 방울을 떨어뜨리면 갓 표피가 보라색으로 변합니다.",
+        "hymenium": "관공의 관은 깊이가 5–20 mm(드물게 30 mm)이며, 대에 바른붙은형에서 거의 떨어진형으로 대 주변이 둥글게 파여 있고 갓의 살과 쉽게 분리됩니다. 처음에는 연노란색에서 선명한 레몬노란색이었다가 나이가 들면서 녹황색에서 올리브색으로 변하며, 자를 때 변색하지 않거나 드물게 희미한 녹갈색을 띱니다. 구멍은 작고(0.5–1 mm) 둥근 모양에서 점차 약간 각진 모양이 되며, 레몬노란색에서 크롬노란색을 띠고 눌려도 변색하지 않거나 드물게 희미한 갈녹색으로 변합니다. 담자기는 4포자성 곤봉형이며, 자실층에는 연시스티디아와 측시스티디아가 모두 존재합니다.",
+        "stipe": "속이 차고 단단한 대는 높이 5–15 cm, 굵기 2–6 cm로 원통형, 곤봉형 또는 배불뚝이형이며, 보통 밑동이 약간 가늘어지거나 둥글고 뿌리 모양으로 뻗지 않습니다. 색은 연노란색에서 크림색이며 꼭대기 부근은 더 선명한 레몬노란색을 띠고, 관공 바로 아래에는 은은한 적갈색 또는 포도주색의 띠나 홍조가 나타나는 경우가 많으며 때로는 밑동 쪽으로 붉은 반점이 보이기도 합니다. 표면에는 그물눈 무늬가 전혀 없으며, 대신 대와 같은 색이거나 더 어두운 미세한 알갱이나 작은 돌기들로 덮여 있고 이는 나이가 들며 갈색으로 변할 수 있습니다.",
+        "flesh": "살은 두껍고 어릴 때는 단단하다가 성숙한 갓에서는 부드러워집니다. 색은 희끄무레한 색에서 연노란색이며, 관공 위쪽과 대 표피 아래, 그리고 때로는 맨 밑동에서 더 짙은 레몬노란색을 띠고 밑동에는 붉은빛이나 갈색빛이 감돌기도 합니다. 자를 때 청변하지 않고 그대로 유지되거나 드물게 관공 위쪽과 대 밑동에서 희미한 분홍갈색을 띱니다. 맛은 순하거나 약간 시큼하거나 미세하게 달며, 냄새는 어린 개체에서는 약하지만 점차 독특하고 톡 쏘는 요오드, 요오도포름 또는 석탄산 냄새로 발달하여 자른 대 밑동과 노숙한 자실체에서 가장 강하게 납니다. 대 밑동의 균사는 멜저 시약에서 비아밀로이드 반응을 보입니다.",
+        "sporePrint": "포자문은 올리브갈색에서 호두갈색입니다. 담자포자는 방추형에서 긴 타원형이며 크기는 10–16 × 4–6 µm(보통 11–14 × 4.5–5.5 µm)입니다. 광학현미경으로는 매끄럽게 보이지만, 주사전자현미경으로 관찰하면 표면에 미세한 사마귀와 작은 패임이 드러납니다.",
+        "habitat": "주로 참나무속(Quercus)과 외생균근을 형성하며, 덜 빈번하게 서어나무속(Carpinus), 너도밤나무속(Fagus), 밤나무속(Castanea), 피나무속(Tilia), 또는 드물게 소나무속(Pinus)과도 공생합니다. 석회질, 점토질 또는 때로 산성 토양 위의 따뜻하고 햇볕이 잘 드는 낙엽활엽수림, 숲 가장자리, 나무가 있는 초지, 연못 제방, 공원을 선호합니다. 자실체는 5월 말부터 11월까지 홀로 또는 작은 무리를 이루어 발생하며 6월에서 10월 사이에 가장 많이 나타납니다.",
+        "uses": "식용이지만 생것일 때 뚜렷한 요오도포름 냄새가 나기 때문에 식용 가치에 대한 평가는 엇갈리며, 일부 지역 도감에서는 이러한 이유로 식용 부적합으로 분류합니다. 이 화학적인 냄새는 삶거나 충분히 익히거나 건조하면 사라져 순한 맛을 남기며, 동유럽과 남유럽 일부 지역에서는 어린 개체를 즐겨 먹습니다. 그러나 북부 및 중부 유럽 분포역 대부분에서 희귀하고 위협받고 있으므로 채취하지 않고 그대로 두는 것이 널리 권장됩니다.",
+        "confusion": "Hemileccinum depilatum은 노란색 관공 구멍, 청변하지 않는 살, 대 밑동의 요오드 냄새를 공유하지만, 갓 표면이 뚜렷하게 주름지거나 망치로 두드린 듯 울퉁불퉁하고, 표피가 섬유상 트리코데르뮴이 아니라 짧고 둥근 세포로 이루어진 팔리사도데름이며, 주로 Carpinus와 Ostrya와 공생한다는 점에서 구별됩니다. Butyriboletus appendiculatus와 다른 Butyriboletus속 종들은 대에 뚜렷한 그물눈이 있고 요오드 냄새가 없으며 보통 상처가 나면 약하게 청변합니다. Caloboletus radicans와 Caloboletus calopus는 쓴맛이 나고 대에 그물눈이 있으며 자르거나 눌리면 강하게 청변합니다. Leccinellum lepidum은 암모니아에 보라색으로 변하지 않는 점성 있고 울퉁불퉁한 갓을 가지며, 살이 서서히 자회색에서 흑색으로 변하고, 포자가 최대 20 µm로 더 깁니다. Xerocomus subtomentosus는 구멍이 더 크고 각져 있으며 눌리면 푸르스름하게 변하고, 대에 거친 알갱이 돌기가 없으며, 대 아랫부분의 살이 분홍갈색을 띱니다.",
+        "notes": "북부 및 중부 유럽의 여러 국가 적색목록에 위협 또는 준위협 종으로 등재되어 있으며, 체코에서는 준위협(Near Threatened)으로 지정되었고 에스토니아와 리투아니아의 적색목록에도 올라 있습니다. 계통발생학 연구에 따르면 Boletus, Xerocomus, Leccinum 밖에 위치한 Xerocomoideae 아과 내의 작은 계통에 속하며, 이 계통에는 유럽 종이 단 두 종(Hemileccinum impolitum과 Hemileccinum depilatum)만 포함됩니다."
+      },
+      "lt": {
+        "description": "Retas ektomikorizinis vamzdelinis grybas, natūraliai paplitęs vidutinio klimato ir Pietų Europoje; pagrindinė jo paplitimo sritis yra Vidurio Europa ir Viduržemio jūros regionas, o šiauriau pasitaiko rečiau – pietinėje Didžiojoje Britanijoje, pietinėje Skandinavijoje ir Baltijos šalyse. Auga ant žemės šiltuose lapuočių miškuose, parkuose ir pamiškėse, daugiausia po ąžuolais.",
+        "cap": "Kepurėlė 5–15 cm skersmens (retkarčiais iki 20 cm), iš pradžių pusrutuliška, kampuotu, šiek tiek užlenktu kraštu, vėliau iškili ir galiausiai beveik plokščia, kartais lengvai užsirietusiu ar skiautėtu kraštu. Paviršius sausas, matinis, neblizgus, iš pradžių smulkiai veltiniškas, padengtas tankiu sidabriškai pilku siūlišku apnašu, kuris senstant nusitrina, o sausu oru gali suskeldėti. Spalva svyruoja nuo pilkšvai ochrinės, šviesiai gelsvai rudos ir molio atspalvio iki šviesiai rudos, kaštoninės ar alyviškai rudos, pažeidus dažniausiai nekinta arba tik šiek tiek patamsėja; užlašinus amonio hidroksido, kepurėlės odelė tampa violetinė.",
+        "hymenium": "Vamzdeliai 5–20 mm (retkarčiais iki 30 mm) ilgio, priaugę prie koto arba beveik laisvi, prie koto suapvalinti, lengvai atsiskiriantys nuo kepurėlės tramos, iš pradžių šviesiai geltoni ar ryškiai citriniškai geltoni, senstant tampa žalsvai geltoni ar alyviniai, perpjovus spalvos nekeičia arba retai silpnai pažaliuoja rusvai. Poros smulkios (0,5–1 mm), apskritos, senstant šiek tiek kampuotos, citriniškai geltonos ar chromo geltonumo, paspaudus nekinta arba retai tampa švelniai rusvai žalsvos. Bazidijos ketursporės, buožiškos, himenyje yra ir cheilocistidžių, ir pleurocistidžių.",
+        "stipe": "Tvirtas, pilnaviduris kotas 5–15 cm aukščio ir 2–6 cm storio, cilindriškas, buožiškas arba pilvotai sustorėjęs, prie pagrindo paprastai šiek tiek siaurėjantis ar suapvalintas, be šakniškos ataugos. Jis šviesiai geltonas ar kreminis, prie viršūnės ryškiau citriniškai geltonas, po vamzdeliais dažnai su neryškia rausvai ruda ar vyno spalvos juosta arba atspalviu, kartais rausvai dėmėtas link pagrindo. Paviršius be tinklelio, padengtas smulkiais tokios pat spalvos ar tamsesniais grūdeliais arba smulkiais spuogeliais (šiurkščiais žvyneliais), kurie senstant gali paruduoti.",
+        "flesh": "Trama stora, jaunų vaisiakūnių tvirta, o subrendusių kepurėlėse minkštėjanti, balkšva ar šviesiai geltona, sodriau citriniškai geltona virš vamzdelių, po koto odele ir kartais pačiame pagrinde, kur gali matytis ir rausvų ar rusvų atspalvių. Perpjovus nemėlynuoja – spalva nekinta arba retai virš vamzdelių ir koto pagrinde pasirodo silpnas rausvai rudas atspalvis. Skonis švelnus, vos rūgštokas ar silpnai salstelėjęs; jaunų grybų kvapas silpnas, tačiau vėliau išryškėja būdingas aštrus jodo, jodoformo ar karbolio kvapas, stipriausias perpjautame koto pagrinde ir senesniuose vaisiakūniuose. Koto pagrindo hifai Melzerio reagente neamiloidiniai.",
+        "sporePrint": "Sporų atspaudas alyviškai rudas ar graikinio riešuto spalvos. Bazidiosporos verpstiškos arba pailgai elipsiškos, 10–16 × 4–6 µm dydžio (dažniausiai 11–14 × 4,5–5,5 µm); pro šviesinį mikroskopą atrodo lygios, tačiau skenuojančioji elektroninė mikroskopija paviršiuje atskleidžia smulkias karpeles ir mažutes duobutes.",
+        "habitat": "Ektomikorizinis grybas, daugiausia sudarantis mikorizę su ąžuolais (Quercus), rečiau su skroblais (Carpinus), bukais (Fagus), kaštainiais (Castanea), liepomis (Tilia) arba pavieniais atvejais su pušimis (Pinus). Mėgsta šiltus, saulėtus lapuočių miškus, pamiškes, miškapieves, tvenkinių pylimus ir parkus kalkinguose, molinguose arba kartais rūgščiuose dirvožemiuose. Vaisiakūniai išauga pavieniui arba nedidelėmis grupėmis nuo gegužės pabaigos iki lapkričio, gausiausiai nuo birželio iki spalio.",
+        "uses": "Valgomas, tačiau nuomonės dėl jo kulinarinės vertės skiriasi dėl ryškaus žalio grybo jodoformo kvapo; dėl šios priežasties kai kuriuose regioniniuose vadovuose jis nurodomas kaip nevalgomas. Cheminis kvapas išnyksta verdant, gerai termiškai apdorojant arba džiovinant ir palieka švelnų skonį, o jauni vaisiakūniai vertinami dalyje Rytų ir Pietų Europos. Kadangi didžiojoje Šiaurės ir Vidurio Europos arealo dalyje rūšis yra reta ir nykstanti, plačiai rekomenduojama jos nerinkti.",
+        "confusion": "Hemileccinum depilatum taip pat turi geltonas poras, nemėlynuojančią tramą ir jodo kvapą koto pagrinde, tačiau jo kepurėlės paviršius aiškiai raukšlėtas arba tarsi nudaužytas plaktuku, kepurėlės odelė yra palisadoderminė iš trumpų suapvalintų ląstelių, o ne siūliškas trichodermis, be to, jis daugiausia susijęs su Carpinus ir Ostrya. Butyriboletus appendiculatus ir kitos Butyriboletus rūšys turi aiškų tinklelį ant koto, neturi jodo kvapo ir paspaudus paprastai silpnai mėlynuoja. Caloboletus radicans ir Caloboletus calopus yra kartūs, turi tinklelį ant koto ir perpjovus ar paspaudus stipriai mėlynuoja. Leccinellum lepidum pasižymi gleivėta, nelygia kepurėle, kuri nuo amoniako netampa violetinė, lėtai į violetiškai pilką ar juosvą spalvą keičiančia trama ir ilgesnėmis, iki 20 µm siekiančiomis sporomis. Xerocomus subtomentosus turi didesnes, kampuotas, paspaudus mėlynuojančias poras, neturi koto grūdelių, o apatinėje koto dalyje jo trama yra rausvai ruda.",
+        "notes": "Įtrauktas kaip nykstantis arba beveik nykstantis į kelių Šiaurės ir Vidurio Europos šalių nacionalines raudonąsias knygas, įskaitant beveik nykstančios (Near Threatened) kategoriją Čekijoje, taip pat įrašytas į Estijos ir Lietuvos raudonąsias knygas. Filogenetiniai tyrimai šią rūšį išskiria iš Boletus, Xerocomus ir Leccinum genčių į nedidelę evoliucinę liniją Xerocomoideae pošeimyje, kurią sudaro tik dvi europinės rūšys (Hemileccinum impolitum ir Hemileccinum depilatum)."
+      },
+      "lv": {
+        "description": "Nereti sastopama, bet kopumā reta ektomikorizas stobriņsēne, kas izplatīta mērenajā un Dienvideiropā; galvenie tās izplatības apgabali atrodas Centrāleiropā un Vidusjūras reģionā, savukārt uz ziemeļiem tā sastopama retāk līdz pat Lielbritānijas dienvidiem, Skandināvijas dienvidiem un Baltijas valstīm. Aug uz augsnes siltos platlapju mežos, parkos un mežmalās, galvenokārt zem ozoliem.",
+        "cap": "Cepurīte ir 5–15 cm plata (retāk līdz 20 cm), sākumā puslodveida ar stūrainu, nedaudz ieritinātu malu, vēlāk izplešas līdz izliektai un visbeidzot gandrīz plakanai, reizēm ar viegli uzliektu vai daivainu malu. Virsma ir sausa, matēta un nepulēta, sākotnēji smalki tūbaina ar blīvu sudrabaini pelēku šķiedrainu apsarmi, kas ar vecumu noberžas, bet sausā laikā var saplaisāt. Krāsa variē no pelēcīgi okerkrāsas, bāli dzeltenbrūnas un mālaini okerbrūnas līdz gaiši brūnai, kastaņbrūnai vai olīvbrūnai, bojājuma vietās parasti nemainās vai nedaudz satumst; amonija hidroksīda piliens cepurītes virsmiziņu iekrāso violetu.",
+        "hymenium": "Stobriņi ir 5–20 mm (retāk līdz 30 mm) gari, pieauguši līdz gandrīz brīvi un pie kātiņa noapaļoti, viegli atdalāmi no cepurītes mīkstuma; sākumā gaiši dzelteni līdz koši citrondzelteni, ar vecumu kļūst zaļgandzelteni līdz olīvkrāsas, griezumā krāsu nemaina vai reti viegli iekrāsojas zaļganbrūni. Poras ir sīkas (0,5–1 mm), apaļas, ar vecumu nedaudz stūrainas, citrondzeltenas līdz hromdzeltenas, iespiedumu vietās nemainās vai reti kļūst viegli brūnganzaļas. Bazīdijas ir četrsporu un vālesveida, un himēnijā ir gan heilocistīdas, gan pleirocistīdas.",
+        "stipe": "Blīvais, spēcīgais kātiņš ir 5–15 cm garš un 2–6 cm resns, cilindrisks, vālesveida vai vēderaini paresnināts, pie pamatnes parasti nedaudz sašaurināts vai noapaļots, bez sakņveida pagarinājuma. Tas ir gaiši dzeltens līdz krēmkrāsas, pie augšdaļas košāk citrondzeltens, un zem stobriņiem bieži ar neuzkrītošu sarkanbrūnu vai vīnsarkanu joslu vai nokrāsu, reizēm arī ar sarkanīgiem plankumiem pamatnes virzienā. Virsmai nav tīklojuma; tās vietā to klāj smalki tādas pašas krāsas vai tumšāki graudiņi vai sīkas zvīņveida kārpiņas, kas ar vecumu var nobrūnēt.",
+        "flesh": "Biezs, jaunībā blīvs un nobriedušās cepurītēs mīkstāks mīkstums ir bālgans līdz gaiši dzeltens, piesātinātāk citrondzeltens virs stobriņiem, zem kātiņa virsmiziņas un reizēm pašā pamatnē, kur var parādīties arī sarkanīgas vai brūnganas nokrāsas. Griezumā nezilē, paliek nemainīgs vai reti viegli iekrāsojas sārti brūns virs stobriņiem un kātiņa pamatnē. Garša ir maiga līdz viegli skābenai vai nedaudz saldenai; smarža jauniem augļķermeņiem ir vāja, bet vēlāk attīstās izteikta, asa joda, jodoforma vai karbolskābes smarža, visspēcīgākā pārgrieztā kātiņa pamatnē un vecākos augļķermeņos. Hifas kātiņa pamatnē Melcera reaģentā ir neamiloīdas.",
+        "sporePrint": "Sporu nospiedums ir olīvbrūns līdz riekstbrūns. Bazīdijsporas ir vārpstveida līdz iegareni elipsoīdas, 10–16 × 4–6 µm lielas (parasti 11–14 × 4,5–5,5 µm); gaismas mikroskopā tās izskatās gludas, taču skenējošā elektronu mikroskopijā uz virsmas redzamas smalkas kārpiņas un sīkas bedrītes.",
+        "habitat": "Ektomikorizas veidotājs galvenokārt ar ozoliem (Quercus), retāk ar skābardi (Carpinus), dižskābardi (Fagus), ēdamo kastaņu (Castanea), liepu (Tilia) vai retumis ar priedēm (Pinus). Priekšroku dod siltiem, saulainiem lapkoku mežiem, mežmalām, mežainām pļavām, dīķu uzbērumiem un parkiem kaļķainās, mālainās vai reizēm skābās augsnēs. Augļķermeņi parādās pa vienam vai nelielās grupās no maija beigām līdz novembrim, visvairāk no jūnija līdz oktobrim.",
+        "uses": "Ēdama sēne, lai gan viedokļi par tās kulināro vērtību atšķiras izteiktās neapstrādāta jodoforma smaržas dēļ; daži reģionālie noteicēji šī iemesla dēļ to uzskata par neēdamu. Ķīmiskā smarža vārot, kārtīgi termiski apstrādājot vai žāvējot izzūd, atstājot maigu garšu, un jauni augļķermeņi tiek augstu vērtēti daļā Austrumeiropas un Dienvideiropas. Tā kā suga ir reta un apdraudēta lielākajā daļā sava Ziemeļeiropas un Centrāleiropas izplatības areāla, to plaši iesaka nelasīt.",
+        "confusion": "Hemileccinum depilatum arī ir dzeltenas poras, nezilējošs mīkstums un joda smarža kātiņa pamatnē, taču tam ir izteikti krunkaina vai it kā āmurēta cepurītes virsma, īsu noapaļotu šūnu palisādodermas virsmiziņa šķiedraina trihodermija vietā, un tas saistīts galvenokārt ar skābardi (Carpinus) un apiņskābardi (Ostrya). Butyriboletus appendiculatus un citām Butyriboletus sugām ir skaidrs tīklojums uz kātiņa, nav joda smaržas, un bojājuma vietās tās parasti vāji zilē. Caloboletus radicans un Caloboletus calopus ir rūgtas, ar tīklotu kātiņu un griezumā vai iespieduma vietās spēcīgi zilē. Leccinellum lepidum ir lipīga, bedraina cepurīte, kas amonjaka ietekmē nekļūst violeta, mīkstums, kas lēnām kļūst violetpelēks līdz melngans, un garākas sporas līdz 20 µm. Xerocomus subtomentosus ir lielākas, stūrainas poras, kas iespieduma vietās zilē, kātiņam nav graudainu kārpiņu, un kātiņa apakšdaļā mīkstums ir sārti brūns.",
+        "notes": "Iekļauta kā apdraudēta vai gandrīz apdraudēta vairākos Ziemeļeiropas un Centrāleiropas nacionālajos sarkanajos sarakstos, tostarp kategorijā gandrīz apdraudēta (Near Threatened) Čehijā, kā arī Igaunijas un Lietuvas sarkanajos sarakstos. Filoģenētiskie pētījumi to novieto ārpus ģintīm Boletus, Xerocomus un Leccinum nelielā evolūcijas līnijā apakšdzimtā Xerocomoideae, kurā ietilpst tikai divas Eiropas sugas (Hemileccinum impolitum un Hemileccinum depilatum)."
+      },
+      "nl": {
+        "description": "Een zeldzame ectomycorrhizavormende boleet die inheems is in gematigd en Zuid-Europa, met haar belangrijkste verspreidingsgebied in Midden-Europa en het Middellandse Zeegebied en schaarsere waarnemingen noordwaarts tot in Zuid-Brittannië, Zuid-Scandinavië en de Baltische staten. Zij groeit op de grond in warme loofbossen, parken en bosranden, voornamelijk bij eiken.",
+        "cap": "De hoed is 5–15 cm breed (bij uitzondering tot 20 cm), aanvankelijk halfbolvormig met een hoekige, licht ingerolde rand, daarna gewelfd en uiteindelijk vrijwel vlak, soms met een licht opgewipte of gelobde rand. Het oppervlak is droog, mat en dof, aanvankelijk fijnviltig met een dichte, zilvergrijze, draadvormige bekleding die met de leeftijd afslijt, en kan bij droog weer openbarsten. De kleur varieert van grijsoker, bleek geelbruin en kleikleurig tot lichtbruin, kastanjebruin of olijfbruin, meestal onveranderlijk of slechts licht donkerder verkleurend bij beschadiging; een druppel ammoniumhydroxide kleurt de hoedhuid violet.",
+        "hymenium": "De buizen zijn 5–20 mm (bij uitzondering tot 30 mm) lang, aangehecht tot bijna vrij en rond de steel afgerond, gemakkelijk los te maken van het hoedvlees, aanvankelijk bleekgeel tot helder citroengeel en met de leeftijd groengeel tot olijfkleurig, onveranderlijk bij doorsnijden of zelden zwak groenbruin verkleurend. De poriën zijn klein (0,5–1 mm), rond tot met de leeftijd licht hoekig, citroengeel tot chroomgeel, onveranderlijk bij kneuzing of zelden zwak bruingroen verkleurend. De basidiën zijn 4-sporig en knotsvormig, en het hymenium draagt zowel cheilocystiden als pleurocystiden.",
+        "stipe": "De stevige, volle steel is 5–15 cm lang en 2–6 cm dik, cilindrisch, knotsvormig of buikig gezwollen, aan de basis meestal licht versmald of afgerond zonder te wortelen. Hij is bleekgeel tot crèmekleurig, aan de top helderder citroengeel en onder de buizen vaak voorzien van een subtiele roodbruine of wijnrode band of zweem, soms ook rood gevlekt richting de basis. Het oppervlak mist elk netwerk en is in plaats daarvan bedekt met fijne, gelijkkleurige tot donkerdere korreltjes of kleine wratjes (ruwheidjes) die met de leeftijd bruin kunnen worden.",
+        "flesh": "Het vlees is dik, jong stevig en in volwassen hoeden zachter wordend, witachtig tot bleekgeel, dieper citroengeel boven de buizen, onder de steelhuid en soms helemaal aan de basis, waar ook roodachtige of bruinachtige tinten kunnen voorkomen. Het verkleurt bij doorsnijden niet blauw, maar blijft onveranderd of krijgt zelden een zwakke rozebruine zweem boven de buizen en in de steelbasis. De smaak is mild tot zwak zuur of licht zoetig; de geur is bij jonge exemplaren zwak, maar ontwikkelt een kenmerkende, scherpe jodium-, jodoform- of carbolgeur, het sterkst aan de doorgesneden steelbasis en bij oudere vruchtlichamen. De hyfen in de steelbasis zijn inamyloïde in Melzers reagens.",
+        "sporePrint": "De sporenprint is olijfbruin tot walnootbruin. De basidiosporen zijn spoelvormig tot langwerpig ellipsoïde en meten 10–16 × 4–6 µm (gewoonlijk 11–14 × 4,5–5,5 µm); onder de lichtmicroscoop lijken zij glad, maar met scanning-elektronenmicroscopie zijn fijne wratjes en minieme putjes op het oppervlak zichtbaar.",
+        "habitat": "Ectomycorrhizavormend voornamelijk met eiken (Quercus) en minder vaak met haagbeuk (Carpinus), beuk (Fagus), tamme kastanje (Castanea), linde (Tilia) of incidenteel dennen (Pinus). De soort geeft de voorkeur aan warme, zonnige loofbossen, bosranden, bosweiden, vijverdijken en parken op kalkrijke, kleiige of soms zure bodems. De vruchtlichamen verschijnen alleenstaand of in kleine groepen van eind mei tot november, met een piek tussen juni en oktober.",
+        "uses": "Eetbaar, hoewel de meningen over de culinaire waarde uiteenlopen vanwege de uitgesproken rauwe jodoformgeur; sommige regionale gidsen beschouwen de soort om die reden als niet eetbaar. De chemische geur verdwijnt bij koken, goed verhitten of drogen en laat een milde smaak achter, en jonge exemplaren worden in delen van Oost- en Zuid-Europa gewaardeerd. Omdat de soort in een groot deel van haar Noord- en Midden-Europese verspreidingsgebied zeldzaam en bedreigd is, wordt breed aanbevolen haar ongemoeid te laten.",
+        "confusion": "Hemileccinum depilatum deelt de gele poriën, het niet-blauwende vlees en de jodiumgeur aan de steelbasis, maar heeft een duidelijk gerimpeld of gehamerd hoedoppervlak, een palissadodermale hoedhuid van korte afgeronde cellen in plaats van een draadvormig trichodermium en is vooral gebonden aan Carpinus en Ostrya. Butyriboletus appendiculatus en andere Butyriboletus-soorten hebben een duidelijk netwerk op de steel, missen de jodiumgeur en verkleuren bij kneuzing doorgaans zwak blauw. Caloboletus radicans en Caloboletus calopus zijn bitter, hebben een netvormig getekende steel en verkleuren sterk blauw bij doorsnijden of kneuzing. Leccinellum lepidum heeft een kleverige, gehamerde hoed die met ammoniak niet violet kleurt, vlees dat langzaam violetgrijs tot zwartachtig verkleurt en langere sporen tot 20 µm. Xerocomus subtomentosus heeft grotere, hoekige poriën die blauwachtig verkleuren bij kneuzing, mist steelkorreltjes en heeft rozebruin vlees onder in de steel.",
+        "notes": "Opgenomen als bedreigd of bijna bedreigd op verschillende nationale rode lijsten in Noord- en Midden-Europa, waaronder bijna bedreigd (Near Threatened) in Tsjechië, en opgenomen op de rode lijsten van Estland en Litouwen. Fylogenetisch onderzoek plaatst de soort buiten Boletus, Xerocomus en Leccinum in een kleine ontwikkelingslijn binnen de onderfamilie Xerocomoideae die slechts twee Europese soorten omvat (Hemileccinum impolitum en Hemileccinum depilatum)."
+      },
+      "no": {
+        "description": "En uvanlig ektomykorrhizadannende rørsopp hjemmehørende i tempererte deler av Europa og Sør-Europa, med tyngdepunkt i Sentral-Europa og middelhavsområdet samt mer spredte forekomster nordover i Sør-Storbritannia, Sør-Skandinavia og Baltikum. Den vokser på bakken i varme løvskoger, parker og skogkanter, hovedsakelig sammen med eik.",
+        "cap": "Hatten er 5–15 cm bred (unntaksvis opptil 20 cm) og begynner halvkuleformet med en kantete, svakt innrullet kant før den brer seg ut til hvelvet og til slutt nesten flat, av og til med en lett oppbøyd eller lappet kant. Overflaten er tørr, matt og upolert, først fint filtet med et tett, sølvgrått, trådformet belegg som slites bort med alderen, og kan sprekke opp i tørt vær. Fargen varierer fra gråoker, blek gulbrun og leirebrun til lysebrun, kastanjebrun eller olivenbrun, vanligvis uforandret eller bare svakt mørknende ved skade; en dråpe ammoniumhydroksid farger hattehuden fiolett.",
+        "hymenium": "Rørene er 5–20 mm (unntaksvis opptil 30 mm) dype, tilvokste til nesten frie og avrundet rundt stilken, lette å løsne fra hattekjøttet, først blekgule til klart sitrongule og med alderen grønngule til olivenfargede, uforandret ved gjennomskjæring eller sjelden svakt grønnbrunt anløpende. Porene er små (0,5–1 mm), runde til svakt kantete med alderen, sitrongule til kromgule, uforandret ved trykk eller sjelden svakt brungrønt misfarget. Basidiene er 4-sporede og kølleformede, og hymeniet har både cheilocystider og pleurocystider.",
+        "stipe": "Den faste, kraftige stilken er 5–15 cm høy og 2–6 cm tykk, sylindrisk, kølleformet eller buket oppsvulmet, vanligvis svakt avsmalnende eller avrundet ved basis uten rotforlengelse. Den er blekgul til kremfarget, klarere sitrongul nær toppen og ofte markert under rørene med et diskret rødbrunt eller vinrødt bånd eller skjær, av og til også rødflekket mot basis. Overflaten mangler årenett og er i stedet dekket av fine, jevnfargede til mørkere korn eller små nupper som kan brunes med alderen.",
+        "flesh": "Kjøttet er tykt, fast hos unge fruktlegemer og mykner i modne hatter, hvitaktig til blekgult, dypere sitrongult over rørene, under stilkhuden og av og til helt ved basis, der det også kan ha rødlige eller brunlige toner. Det blåner ikke ved gjennomskjæring, men forblir uforandret eller får sjelden et svakt rosabrunt skjær over rørene og i stilkbasis. Smaken er mild til svakt syrlig eller lett søtlig; lukten er svak hos unge eksemplarer, men utvikler en karakteristisk, skarp jod-, jodoform- eller karbollukt, sterkest ved den avskårne stilkbasis og hos eldre fruktlegemer. Hyfene i stilkbasis er inamyloide i Melzers reagens.",
+        "sporePrint": "Sporeavtrykket er olivenbrunt til valnøttbrunt. Basidiosporene er spoleformede til langstrakt ellipsoide og måler 10–16 × 4–6 µm (vanligvis 11–14 × 4,5–5,5 µm); de ser glatte ut i lysmikroskop, men skanningelektronmikroskopi avslører fine vorter og ørsmå groper på overflaten.",
+        "habitat": "Ektomykorrhizadannende primært med eik (Quercus) og sjeldnere med agnbøk (Carpinus), bøk (Fagus), edelkastanje (Castanea), lind (Tilia) eller av og til furu (Pinus). Den foretrekker varme, solrike løvskoger, skogkanter, løvenger, damvoller og parker på kalkholdig, leirholdig eller av og til sur jord. Fruktlegemene opptrer enkeltvis eller i små grupper fra slutten av mai til november, med topp mellom juni og oktober.",
+        "uses": "Spiselig, men meningene om dens matverdi varierer på grunn av den utpregede jodoformlukten i rå tilstand; enkelte regionale soppbøker regner den derfor som ikke matsopp. Den kjemiske lukten forsvinner ved koking, grundig varmebehandling eller tørking og etterlater en mild smak, og unge fruktlegemer verdsettes i deler av Øst- og Sør-Europa. Fordi arten er sjelden og truet i store deler av sitt nord- og sentraleuropeiske utbredelsesområde, anbefales det bredt å la den stå urørt.",
+        "confusion": "Hemileccinum depilatum deler de gule porene, det ikke-blånende kjøttet og jodlukten ved stilkbasis, men har en tydelig rynket eller hamret hatteoverflate, en hattehud av palisadoderm med korte, avrundede celler i stedet for et trådformet trikodermium og er hovedsakelig knyttet til Carpinus og Ostrya. Butyriboletus appendiculatus og andre Butyriboletus-arter har tydelig årenett på stilken, mangler jodlukten og blåner vanligvis svakt ved trykk. Caloboletus radicans og Caloboletus calopus er bitre, har årenett på stilken og blåner kraftig ved gjennomskjæring eller trykk. Leccinellum lepidum har en klebrig, hamret hatt som ikke blir fiolett med ammoniakk, kjøtt som langsomt blir fiolettgrått til svartaktig, og lengre sporer opptil 20 µm. Xerocomus subtomentosus har større, kantete porer som blåner ved trykk, mangler stilknupper og har rosabrunt kjøtt nederst i stilken.",
+        "notes": "Oppført som truet eller nær truet på flere nasjonale rødlister i Nord- og Sentral-Europa, deriblant som nær truet (Near Threatened) i Tsjekkia, samt rødlistet i Estland og Litauen. Fylogenetiske studier plasserer arten utenfor Boletus, Xerocomus og Leccinum i en liten utviklingslinje innen underfamilien Xerocomoideae som bare omfatter to europeiske arter (Hemileccinum impolitum og Hemileccinum depilatum)."
+      },
+      "pl": {
+        "description": "Niezbyt częsty gatunek ektomikoryzowy z grupy borowików, rodzimy dla umiarkowanej i południowej Europy, z głównymi ostojami w regionach środkowoeuropejskich i śródziemnomorskich oraz rzadszymi stanowiskami dalej na północ aż po południową Wielką Brytanię, południową Skandynawię i kraje bałtyckie. Rośnie na ziemi w ciepłych lasach liściastych, parkach i na skrajach lasów, głównie pod dębami.",
+        "cap": "Kapelusz o średnicy 5–15 cm (wyjątkowo do 20 cm) jest początkowo półkulisty z kanciastym, lekko podwiniętym brzegiem, następnie rozpościera się do wypukłego i w końcu niemal płaskiego, czasem z delikatnie uniesionym lub pofalowanym brzegiem. Powierzchnia jest sucha, matowa i bez połysku, początkowo drobno filcowata z gęstym srebrzystoszarym włóknistym nalotem, który z wiekiem zanika, a podczas suchej pogody może pękać. Barwa waha się od szaroochrowej, jasnobrązowawej i gliniastopłowej po jasnobrązową, kasztanowobrązową lub oliwkowobrązową, zazwyczaj niezmienna lub lekko ciemniejąca w miejscu uszkodzenia; kropla wodorotlenku amonu barwi skórkę kapelusza na fioletowo.",
+        "hymenium": "Rurki mają 5–20 mm (wyjątkowo do 30 mm) długości, są przyrośnięte do niemal wolnych i zatokowato wycięte przy trzonie, łatwo oddzielają się od miąższu kapelusza, początkowo jasnożółte do jaskrawocytrynowożółtych, z wiekiem stają się zielonkawożółte do oliwkowych, niezmienne na przekroju lub rzadko słabo przebarwiające się na zielonkawobrązowo. Pory są drobne (0,5–1 mm), okrągłe, z wiekiem lekko kanciaste, cytrynowożółte do chromowożółtych, niezmienne po uciśnięciu lub rzadko lekko brązowawozielone. Podstawki są 4-zarodnikowe i maczugowate, a w hymenium występują zarówno cheilocystydy, jak i pleurocystydy.",
+        "stipe": "Pełny, masywny trzon ma 5–15 cm wysokości i 2–6 cm grubości, jest walcowaty, maczugowaty lub brzuchato zgrubiały, zazwyczaj lekko zwężony lub zaokrąglony u podstawy, bez korzeniastego przedłużenia. Jest jasnożółty do kremowego, jaskrawiej cytrynowożółty przy wierzchołku, a pod rurkami często zaznaczony dyskretną czerwonobrązową lub winnowoczerwoną strefą albo nalotem, czasem także czerwonawymi plamkami ku podstawie. Powierzchnia jest pozbawiona siateczki, a zamiast niej pokryta drobnymi, równobarwnymi do ciemniejszych ziarenkami lub drobnymi krostkami, które z wiekiem mogą brązowieć.",
+        "flesh": "Miąższ jest gruby, u młodych owocników zwarty, u dojrzałych kapeluszy mięknący, białawy do jasnożółtego, intensywniej cytrynowożółty nad rurkami, pod skórką trzonu i czasem u samej podstawy, gdzie może wykazywać także czerwonawe lub brązowawe odcienie. Nie sinieje na przekroju, pozostając niezmiennym lub rzadko słabo przebarwiając się różowawobrązowo nad rurkami i w podstawie trzonu. Smak jest łagodny do lekko kwaskowatego lub delikatnie słodkawego; zapach u młodych okazów jest słaby, ale rozwija się w charakterystyczną, ostrą woń jodu, jodoformu lub karbolu, najsilniejszą u przeciętej podstawy trzonu i w starszych owocnikach. Strzępki w podstawie trzonu są nieamyloidalne w odczynniku Melzera.",
+        "sporePrint": "Wysyp zarodników jest oliwkowobrązowy do orzechowobrązowego. Bazydiospory są wrzecionowate do wydłużono-elipsoidalnych, o wymiarach 10–16 × 4–6 µm (zwykle 11–14 × 4,5–5,5 µm); pod mikroskopem świetlnym wydają się gładkie, choć skaningowa mikroskopia elektronowa ujawnia drobne brodawki i maleńkie zagłębienia na powierzchni.",
+        "habitat": "Grzyb ektomikoryzowy, związany przede wszystkim z dębami (Quercus), rzadziej z grabem (Carpinus), bukiem (Fagus), kasztanem jadalnym (Castanea), lipą (Tilia) lub sporadycznie z sosnami (Pinus). Preferuje ciepłe, nasłonecznione lasy liściaste, skraje lasów, zadrzewione łąki, groble stawów i parki na glebach wapiennych, gliniastych lub sporadycznie kwaśnych. Owocniki pojawiają się pojedynczo lub w małych grupach od końca maja do listopada, ze szczytem między czerwcem a październikiem.",
+        "uses": "Jadalny, choć opinie o jego walorach kulinarnych są podzielone z powodu wyraźnego zapachu jodoformu w stanie surowym; niektóre regionalne przewodniki uznają go z tego względu za niejadalny. Chemiczny zapach ulatnia się podczas gotowania, dokładnej obróbki termicznej lub suszenia, pozostawiając łagodny smak, a młode owocniki są cenione w części Europy Wschodniej i Południowej. Ponieważ jest rzadki i zagrożony w dużej części swojego północno- i środkowoeuropejskiego zasięgu, powszechnie zaleca się pozostawianie go w lesie.",
+        "confusion": "Hemileccinum depilatum również ma żółte pory, niesiniejący miąższ i zapach jodu w podstawie trzonu, ale odznacza się wyraźnie pomarszczoną lub młotkowaną powierzchnią kapelusza, skórką typu palisadodermy z krótkich zaokrąglonych komórek zamiast włóknistej trychodermy oraz związaniem głównie z grabem (Carpinus) i chmielograbem (Ostrya). Butyriboletus appendiculatus i inne gatunki z rodzaju Butyriboletus mają wyraźnie siateczkowany trzon, nie mają zapachu jodu i zazwyczaj słabo sinieją po uciśnięciu. Caloboletus radicans i Caloboletus calopus są gorzkie, mają siateczkowany trzon i silnie sinieją po przekrojeniu lub uciśnięciu. Leccinellum lepidum ma lepki, młotkowany kapelusz, który nie barwi się na fioletowo pod wpływem amoniaku, miąższ powoli przebarwiający się na fioletowoszaro do czarniawego oraz dłuższe zarodniki do 20 µm. Xerocomus subtomentosus ma większe, kanciaste pory siniejące po uciśnięciu, brak mu ziarnistości na trzonie, a w dolnej części trzonu ma różowawobrązowy miąższ.",
+        "notes": "Umieszczony jako zagrożony lub bliski zagrożenia na kilku krajowych czerwonych listach w północnej i środkowej Europie, w tym w kategorii bliski zagrożenia (Near Threatened) w Czechach, oraz na czerwonych listach w Estonii i na Litwie. Badania filogenetyczne umieszczają go poza rodzajami Boletus, Xerocomus i Leccinum w niewielkiej linii rozwojowej w obrębie podrodziny Xerocomoideae, obejmującej zaledwie dwa gatunki europejskie (Hemileccinum impolitum i Hemileccinum depilatum)."
+      },
+      "pt": {
+        "description": "Boleto ectomicorrízico pouco comum, nativo da Europa temperada e meridional, com os seus principais redutos nas regiões centrais e mediterrânicas e ocorrências mais esparsas para norte até ao sul da Grã-Bretanha, sul da Escandinávia e países bálticos. Cresce no solo em bosques quentes de folhosas, parques e orlas florestais, sobretudo associado a carvalhos.",
+        "cap": "Medindo 5–15 cm de diâmetro (atingindo ocasionalmente 20 cm), o chapéu é inicialmente hemisférico, com margem angulosa e ligeiramente encurvada para dentro, expandindo-se depois para convexo e por fim quase plano, por vezes com o bordo suavemente levantado ou lobado. A superfície é seca, mate e baça, de início finamente aveludada por um revestimento filamentoso cinzento-prateado denso que desaparece com a idade, podendo gretar em tempo seco. A cor varia de ocre-acinzentado, castanho-claro pálido e argiloso-claro a castanho pálido, castanho-escuro ou castanho-oliváceo, geralmente imutável ou escurecendo ligeiramente onde danificada; uma gota de hidróxido de amónio torna a cutícula do chapéu violeta.",
+        "hymenium": "Os tubos têm 5–20 mm (ocasionalmente até 30 mm) de profundidade, são adnatos a quase livres e arredondados em torno do estipe, facilmente separáveis da carne do chapéu, de amarelo-pálido a amarelo-limão vivo no início, passando a amarelo-esverdeado a oliváceo com a idade, imutáveis ao corte ou raramente manchando-se de castanho-esverdeado ténue. Os poros são pequenos (0,5–1 mm), arredondados a ligeiramente angulosos com a idade, amarelo-limão a amarelo-crómio, imutáveis ao toque ou raramente adquirindo um tom verde-acastanhado ténue. Os basídios são tetraspóricos e claviformes, e o himénio possui tanto queilocistídios como pleurocistídios.",
+        "stipe": "O estipe, maciço e robusto, mede 5–15 cm de altura e 2–6 cm de espessura, é cilíndrico, claviforme ou ventrudo-inchado, geralmente estreitando-se ligeiramente ou arredondado na base e não radicante. É amarelo-pálido a creme, amarelo-limão mais vivo junto ao ápice, e frequentemente marcado sob os tubos por uma faixa ou rubor discreto castanho-avermelhado ou vinoso, por vezes também manchado de avermelhado para a base. A superfície não apresenta qualquer retículo, sendo antes coberta por grânulos finos ou pústulas diminutas (escabrosidades) concolores a mais escuras que podem acastanhar com a idade.",
+        "flesh": "Espessa, firme nos exemplares jovens e amolecendo nos chapéus maduros, a carne é esbranquiçada a amarelo-pálido, de amarelo-limão mais intenso acima dos tubos, sob a cutícula do estipe e por vezes na própria base, onde também pode exibir tons avermelhados ou acastanhados. Não azula ao corte, permanecendo inalterada ou raramente adquirindo um ténue tom castanho-rosado acima dos tubos e na base do estipe. O sabor é suave a ligeiramente ácido ou um pouco adocicado; o odor é fraco nos exemplares jovens, mas desenvolve um cheiro distinto e penetrante a iodo, iodofórmio ou ácido fénico, mais forte na base cortada do estipe e em carpóforos velhos. As hifas da base do estipe são inamiloides no reagente de Melzer.",
+        "sporePrint": "A esporada é castanho-oliva a castanho-nogueira. Os basidiósporos são fusiformes a elipsoides alongados, medindo 10–16 × 4–6 µm (comummente 11–14 × 4,5–5,5 µm); parecem lisos ao microscópio ótico, embora a microscopia eletrónica de varrimento revele verrugas finas e pequenas depressões na superfície.",
+        "habitat": "Ectomicorrízico sobretudo com carvalhos (Quercus), e menos frequentemente com cárpinos (Carpinus), faias (Fagus), castanheiros (Castanea), tílias (Tilia) ou ocasionalmente pinheiros (Pinus). Prefere bosques caducifólios quentes e soalheiros, orlas de floresta, prados arborizados, taludes de lagoas e parques em solos calcários, argilosos ou ocasionalmente ácidos. Os carpóforos surgem isolados ou em pequenos grupos desde o final de maio até novembro, com pico entre junho e outubro.",
+        "uses": "Comestível, embora as opiniões sobre o seu interesse culinário variem devido ao pronunciado cheiro a iodofórmio em cru; alguns guias regionais consideram-no não comestível por esse motivo. O cheiro químico dissipa-se com a fervura, a cozedura prolongada ou a secagem, deixando um sabor suave, e os exemplares jovens são apreciados em partes da Europa Oriental e Meridional. Por ser raro e estar ameaçado em grande parte da sua área de distribuição no norte e centro da Europa, recomenda-se amplamente não o colher.",
+        "confusion": "Hemileccinum depilatum partilha os poros amarelos, a carne que não azula e o cheiro a iodo na base do estipe, mas apresenta uma superfície do chapéu nitidamente enrugada ou martelada, uma cutícula em palissadoderma de células curtas e arredondadas em vez de um tricoderma filamentoso, e associa-se sobretudo a Carpinus e Ostrya. Butyriboletus appendiculatus e outras espécies de Butyriboletus têm um estipe claramente reticulado, não têm cheiro a iodo e costumam azular ligeiramente ao toque. Caloboletus radicans e Caloboletus calopus são amargos, têm estipe reticulado e azulam intensamente ao corte ou ao toque. Leccinellum lepidum tem um chapéu viscoso e martelado que não fica violeta com amoníaco, carne que vira lentamente a cinzento-violáceo a enegrecido e esporos mais longos até 20 µm. Xerocomus subtomentosus possui poros maiores e angulosos que ficam azulados ao toque, não tem escabrosidades no estipe e apresenta carne castanho-rosada na parte inferior do estipe.",
+        "notes": "Consta como ameaçado ou quase ameaçado em várias listas vermelhas nacionais do norte e centro da Europa, incluindo Quase Ameaçada (Near Threatened) na República Checa, e figura nas listas vermelhas da Estónia e da Lituânia. Estudos filogenéticos colocam-no fora de Boletus, Xerocomus e Leccinum, numa pequena linhagem dentro da subfamília Xerocomoideae que inclui apenas duas espécies europeias (Hemileccinum impolitum e Hemileccinum depilatum)."
+      },
+      "ro": {
+        "description": "O ciupercă ectomicorizică cu pori mai puțin frecventă, nativă în Europa temperată și meridională, cu nucleele principale de răspândire în regiunile central-europene și mediteraneene și cu apariții mai rare spre nord, până în sudul Marii Britanii, sudul Scandinaviei și statele baltice. Crește pe sol în păduri calde de foioase, parcuri și la margini de pădure, mai ales sub stejari.",
+        "cap": "Cu un diametru de 5–15 cm (atingând ocazional 20 cm), pălăria este la început emisferică, cu marginea unghiulară și ușor răsfrântă spre interior, apoi devine convexă și în cele din urmă aproape plană, uneori cu marginea ușor ridicată sau lobată. Suprafața este uscată, mată și lipsită de luciu, inițial fin pâsloasă, cu un strat dens, filamentos, gri-argintiu, care dispare cu vârsta, și se poate crăpa pe vreme uscată. Culoarea variază de la gri-ocru, bej pal și galben-argilos până la brun pal, brun-castaniu sau brun-olivaceu, de obicei neschimbătoare sau închizându-se ușor la rănire; o picătură de hidroxid de amoniu colorează cuticula pălăriei în violet.",
+        "hymenium": "Tuburile au 5–20 mm (ocazional până la 30 mm) lungime, sunt adnate până la aproape libere și rotunjite în jurul piciorului, ușor separabile de carnea pălăriei, galben-pal până la galben-lămâie viu la început și devenind galben-verzui până la olivacee cu vârsta, neschimbătoare la tăiere sau colorându-se rar într-un brun-verzui discret. Porii sunt mici (0,5–1 mm), rotunjiți până la ușor unghiulari cu vârsta, galben-lămâie până la galben-crom, neschimbători la atingere sau virând rar spre un verde-brun pal. Bazidiile sunt cu 4 spori și clavate, iar himeniul prezintă atât cheilocistide, cât și pleurocistide.",
+        "stipe": "Piciorul plin și robust are 5–15 cm înălțime și 2–6 cm grosime, fiind cilindric, clavat sau bombat-ventricos, de obicei ușor îngustat sau rotunjit la bază, fără a fi radicant. Este galben-pal până la crem, galben-lămâie mai viu spre vârf și adesea marcat sub tuburi de o bandă sau o nuanță discretă brun-roșiatică ori vinacie, uneori și pătat cu roșiatic spre bază. Suprafața este lipsită de orice rețea, fiind în schimb acoperită cu granule fine concolore până la mai închise sau cu pustule minuscule (scabrozități) care pot deveni brune cu vârsta.",
+        "flesh": "Groasă, fermă în tinerețe și înmuindu-se în pălăriile mature, carnea este albicioasă până la galben-pal, de un galben-lămâie mai intens deasupra tuburilor, sub cuticula piciorului și uneori chiar la bază, unde poate prezenta și tente roșiatice sau brunii. Nu albăstrește la tăiere, rămânând neschimbată sau virând rar și discret spre brun-rozaliu deasupra tuburilor și la baza piciorului. Gustul este blând până la ușor acidulat sau vag dulcișor; mirosul este slab la exemplarele tinere, dar dezvoltă o aromă distinctivă, înțepătoare, de iod, iodoform sau fenol, cea mai puternică la baza tăiată a piciorului și la corpurile fructifere bătrâne. Hifele din baza piciorului sunt inamiloide în reactivul Melzer.",
+        "sporePrint": "Amprenta sporală este brun-oliv până la brun-nucă. Bazidiosporii sunt fusiformi până la elipsoidali alungiți, măsurând 10–16 × 4–6 µm (de obicei 11–14 × 4,5–5,5 µm); par netezi la microscopul optic, deși microscopia electronică de baleiaj dezvăluie veruci fine și adâncituri minuscule pe suprafață.",
+        "habitat": "Ectomicorizică în principal cu stejari (Quercus), și mai rar cu carpen (Carpinus), fag (Fagus), castan comestibil (Castanea), tei (Tilia) sau ocazional cu pini (Pinus). Preferă pădurile calde și însorite de foioase, marginile de pădure, pajiștile împădurite, digurile iazurilor și parcurile pe soluri calcaroase, argiloase sau ocazional acide. Corpurile fructifere apar solitar sau în grupuri mici de la sfârșitul lunii mai până în noiembrie, cu un vârf între iunie și octombrie.",
+        "uses": "Comestibilă, deși opiniile privind valoarea sa culinară variază din cauza mirosului pronunțat de iodoform în stare crudă; unele ghiduri regionale o consideră necomestibilă din acest motiv. Mirosul chimic dispare prin fierbere, gătire temeinică sau uscare, lăsând un gust blând, iar exemplarele tinere sunt apreciate în părți din Europa de Est și de Sud. Deoarece este rară și amenințată în mare parte din arealul său din Europa de Nord și Centrală, se recomandă pe scară largă să fie lăsată neculeasă.",
+        "confusion": "Hemileccinum depilatum are în comun porii galbeni, carnea care nu albăstrește și mirosul de iod la baza piciorului, dar prezintă o suprafață a pălăriei distinct încrețită sau ciocănită, o cuticulă de tip palisadoderm alcătuită din celule scurte și rotunjite în locul unui tricoderm filamentos, și se asociază în principal cu Carpinus și Ostrya. Butyriboletus appendiculatus și alte specii de Butyriboletus au un picior clar reticulat, nu au miros de iod și de obicei albăstresc slab la atingere. Caloboletus radicans și Caloboletus calopus sunt amare, au picior reticulat și albăstresc puternic la tăiere sau atingere. Leccinellum lepidum are o pălărie vâscoasă și ciocănită care nu virează în violet cu amoniacul, o carne care virează lent spre gri-violaceu până la negricios și spori mai lungi, de până la 20 µm. Xerocomus subtomentosus are pori mai mari și unghiulari care albăstresc la atingere, nu are scabrozități pe picior și prezintă carne brun-rozalie în partea inferioară a piciorului.",
+        "notes": "Inclusă ca amenințată sau aproape amenințată pe mai multe liste roșii naționale din Europa de Nord și Centrală, inclusiv ca aproape amenințată (Near Threatened) în Republica Cehă, și figurând pe listele roșii din Estonia și Lituania. Studiile filogenetice o plasează în afara genurilor Boletus, Xerocomus și Leccinum, într-o mică linie evolutivă din cadrul subfamiliei Xerocomoideae care include doar două specii europene (Hemileccinum impolitum și Hemileccinum depilatum)."
+      },
+      "ru": {
+        "description": "Нечастый эктомикоризный трубчатый гриб, произрастающий в умеренной и южной Европе; основные очаги его распространения сосредоточены в центральных и средиземноморских регионах, а к северу он встречается реже — вплоть до юга Великобритании, юга Скандинавии и стран Балтии. Растет на почве в теплых лиственных лесах, парках и на опушках, преимущественно под дубами.",
+        "cap": "Шляпка диаметром 5–15 см (изредка до 20 см) сначала полушаровидная с угловатым, слегка подвернутым краем, затем раскрывается до выпуклой и, наконец, почти плоской, иногда с мягко приподнятым или лопастным краем. Поверхность сухая, матовая и неровная, вначале тонковойлочная с плотным серебристо-серым волокнистым налетом, который с возрастом стирается, а в сухую погоду может растрескиваться. Окраска варьирует от серовато-охристой, бледно-желтовато-коричневой и глинисто-бурой до светло-коричневой, каштаново-коричневой или оливково-коричневой, обычно не меняется или слегка темнеет при повреждении; капля гидроксида аммония окрашивает кожицу шляпки в фиолетовый цвет.",
+        "hymenium": "Трубочки глубиной 5–20 мм (изредка до 30 мм), приросшие или почти свободные и округленные у ножки, легко отделяются от мякоти шляпки; сначала бледно-желтые до ярко-лимонно-желтых, с возрастом становятся зеленовато-желтыми до оливковых, на срезе не меняют окраску или редко слегка окрашиваются в зеленовато-коричневый цвет. Поры мелкие (0,5–1 мм), округлые, с возрастом слегка угловатые, лимонно-желтые до хромово-желтых, при надавливании не меняют цвет или редко становятся слабо коричневато-зелеными. Базидии 4-споровые, булавовидные; в гимении имеются как хейлоцистиды, так и плевроцистиды.",
+        "stipe": "Плотная, крепкая ножка высотой 5–15 см и толщиной 2–6 см, цилиндрическая, булавовидная или вздуто-бочонковидная, обычно слегка сужающаяся или округлая в основании, без корневидного отростка. Она бледно-желтая до кремовой, у вершины более яркого лимонно-желтого оттенка, и часто отмечена под трубочками неброским красновато-коричневым или винно-красным пояском или оттенком, иногда также с красноватыми пятнами к основанию. Поверхность лишена сеточки и вместо этого покрыта мелкими одноцветными или более темными зернышками либо крошечными чешуйками, которые с возрастом могут буреть.",
+        "flesh": "Толстая, плотная в молодости и размягчающаяся в зрелых шляпках мякоть от беловатой до бледно-желтой, более насыщенного лимонно-желтого цвета над трубочками, под кожицей ножки и иногда в самом основании, где также могут проявляться красноватые или буроватые оттенки. На срезе не синеет, оставаясь неизменной или редко приобретая слабый розовато-коричневый оттенок над трубочками и в основании ножки. Вкус мягкий до слегка кисловатого или чуть сладковатого; запах у молодых плодовых тел слабый, но затем развивается характерный резкий запах йода, йодоформа или карболовой кислоты, наиболее сильный на срезе основания ножки и у зрелых грибов. Гифы в основании ножки неамилоидные в реактиве Мельцера.",
+        "sporePrint": "Споровый порошок оливково-коричневый до орехово-коричневого. Базидиоспоры веретеновидные до удлиненно-эллипсоидных, размером 10–16 × 4–6 мкм (обычно 11–14 × 4,5–5,5 мкм); под световым микроскопом кажутся гладкими, однако сканирующая электронная микроскопия выявляет на поверхности мелкие бородавки и крошечные ямки.",
+        "habitat": "Образует эктомикоризу преимущественно с дубами (Quercus), реже с грабом (Carpinus), буком (Fagus), каштаном съедобным (Castanea), липой (Tilia) или изредка с соснами (Pinus). Предпочитает теплые, хорошо освещенные лиственные леса, лесные опушки, лесные луга, дамбы прудов и парки на известковых, глинистых или изредка кислых почвах. Плодовые тела появляются одиночно или небольшими группами с конца мая по ноябрь, с пиком между июнем и октябрем.",
+        "uses": "Съедобный гриб, хотя оценки его кулинарных качеств расходятся из-за выраженного запаха йодоформа в сыром виде; некоторые региональные определители по этой причине считают его несъедобным. Химический запах исчезает при отваривании, тщательной термической обработке или сушке, оставляя мягкий вкус, и молодые экземпляры ценятся в ряде регионов Восточной и Южной Европы. Поскольку вид редок и находится под угрозой исчезновения на большей части своего северо- и центральноевропейского ареала, его обычно рекомендуют не собирать.",
+        "confusion": "Hemileccinum depilatum также имеет желтые поры, несинеющую мякоть и йодный запах в основании ножки, но отличается отчетливо морщинистой или ямчатой поверхностью шляпки, кожицей палисадодермального типа из коротких округлых клеток вместо волокнистого триходермия и связью преимущественно с грабом (Carpinus) и хмелеграбом (Ostrya). Butyriboletus appendiculatus и другие виды рода Butyriboletus имеют отчетливую сеточку на ножке, лишены йодного запаха и обычно слабо синеют при надавливании. Caloboletus radicans и Caloboletus calopus горькие на вкус, имеют сетчатую ножку и интенсивно синеют на срезе или при надавливании. Leccinellum lepidum отличается клейкой ямчатой шляпкой, не окрашивающейся в фиолетовый цвет от аммиака, мякотью, медленно темнеющей до фиолетово-серой или черноватой, и более длинными спорами до 20 мкм. Xerocomus subtomentosus имеет более крупные угловатые поры, синеющие при надавливании, лишен зернистых чешуек на ножке и имеет розовато-коричневую мякоть в нижней части ножки.",
+        "notes": "Включен как находящийся под угрозой исчезновения или близкий к уязвимому положению в ряд национальных красных списков Северной и Центральной Европы, включая категорию близкого к уязвимому положению (Near Threatened) в Чехии, а также красные списки Эстонии и Литвы. Филогенетические исследования выводят этот вид за пределы родов Boletus, Xerocomus и Leccinum в небольшую эволюционную линию внутри подсемейства Xerocomoideae, насчитывающую в Европе всего два вида (Hemileccinum impolitum и Hemileccinum depilatum)."
+      },
+      "sk": {
+        "description": "Menej hojný ektomykorízny hríb pôvodný v miernej a južnej Európe, s hlavným ťažiskom výskytu v stredoeurópskych a stredomorských oblastiach a redším výskytom smerom na sever do južnej Británie, južnej Škandinávie a pobaltských štátov. Rastie na zemi v teplých listnatých lesoch, parkoch a na okrajoch lesov, predovšetkým pod dubmi.",
+        "cap": "Klobúk má priemer 5–15 cm (zriedkavo až 20 cm), za mladi je polguľovitý s hranatým, mierne podvinutým okrajom, neskôr sa rozprestiera na klenutý až takmer plochý, niekedy s jemne zdvihnutým alebo laločnatým okrajom. Povrch je suchý, matný a nelesklý, spočiatku jemne plstnatý s hustým striebristosivým vláknitým povlakom, ktorý vekom mizne, a za suchého počasia môže praskať. Farba kolíše od sivookrovej, bledožltohnedej a hlinitookrovej po bledohnedú, gaštanovohnedú alebo olivovohnedú, pri poranení sa zvyčajne nemení alebo len slabo stmavne; kvapka roztoku hydroxidu amónneho sfarbí pokožku klobúka dofialova.",
+        "hymenium": "Rúrky sú 5–20 mm (zriedkavo až 30 mm) vysoké, prirastené až takmer voľné a pri hlúbiku vykrojené, ľahko oddeliteľné od dužiny klobúka, spočiatku bledožlté až žiarivo citrónovožlté, vekom zelenkastožlté až olivové, na reze sa nemenia alebo len zriedka slabo zelenkastohnedo nabiehajú. Póry sú drobné (0,5–1 mm), okrúhle, vekom mierne hranaté, citrónovožlté až chrómovožlté, po otlačení sa nemenia alebo len zriedka slabo hnedastozeleno sfarbujú. Bazídiá sú 4-výtrusné a kyjakovité, v hyméniu sa nachádzajú cheilocystidy aj pleurocystidy.",
+        "stipe": "Pevný, statný hlúbik je 5–15 cm vysoký a 2–6 cm hrubý, valcovitý, kyjakovitý alebo bruškatý, na báze zvyčajne mierne zúžený alebo zaoblený, nekoreňujúci. Je bledožltý až krémový, pri vrchole žiarivejšie citrónovožltý a pod rúrkami často označený nenápadným červenohnedým alebo vínovočerveným pásikom či nádychom, niekedy aj červenkasto škvrnitý smerom k báze. Povrch nemá sieťku a namiesto nej je pokrytý jemnými rovnako sfarbenými až tmavšími zrniečkami alebo drobnými šupinkami, ktoré môžu vekom hnednúť.",
+        "flesh": "Dužina je hrubá, za mladi pevná, v zrelých klobúkoch mäkne; je belavá až bledožltá, sýtejšie citrónovožltá nad rúrkami, pod pokožkou hlúbika a niekedy aj na samej báze, kde môže mať aj červenkasté alebo hnedasté odtiene. Na reze nemodrie, zostáva nezmenená alebo len zriedka slabo ružovkastohnedo nabieha nad rúrkami a v báze hlúbika. Chuť je mierna až slabo kyslastá alebo jemne sladkastá; vôňa je u mladých plodníc slabá, no postupne sa vyvíja výrazný ostrý zápach jódu, jodoformu alebo karbolu, najsilnejší v prekrojenej báze hlúbika a u starších plodníc. Hýfy v báze hlúbika sú v Melzerovom činidle neamyloidné.",
+        "sporePrint": "Výtrusný prach je olivovohnedý až orechovohnedý. Bazídiospóry sú vretenovité až predĺžene elipsoidné, s rozmermi 10–16 × 4–6 µm (zvyčajne 11–14 × 4,5–5,5 µm); pod svetelným mikroskopom sa javia hladké, hoci rastrovacia elektrónová mikroskopia odhaľuje jemné bradavky a drobné jamky na povrchu.",
+        "habitat": "Tvorí ektomykorízu predovšetkým s dubmi (Quercus), menej často s hrabom (Carpinus), bukom (Fagus), gaštanom jedlým (Castanea), lipou (Tilia) alebo ojedinele s borovicami (Pinus). Obľubuje teplé, presvetlené listnaté lesy, okraje lesov, lesné lúky, hrádze rybníkov a parky na vápenatých, ílovitých alebo ojedinele kyslých pôdach. Plodnice vyrastajú jednotlivo alebo v menších skupinách od konca mája do novembra, s vrcholom výskytu medzi júnom a októbrom.",
+        "uses": "Jedlá huba, hoci názory na jej kuchynskú hodnotu sa líšia pre výrazný surový zápach po jodoforme; niektoré regionálne atlasy ju z tohto dôvodu uvádzajú ako nejedlú. Chemický zápach sa pri varení, dôkladnej tepelnej úprave alebo sušení stráca a zanecháva jemnú chuť, pričom mladé plodnice sú cenené v častiach východnej a južnej Európy. Keďže je vo veľkej časti svojho severoeurópskeho a stredoeurópskeho areálu vzácna a ohrozená, vo všeobecnosti sa odporúča nezbierať ju.",
+        "confusion": "Hemileccinum depilatum má rovnako žlté póry, nemodrejúcu dužinu a jódový zápach v báze hlúbika, ale vyznačuje sa zreteľne vrásčitým alebo tepaným povrchom klobúka, pokožkou typu palisádodermy tvorenou krátkymi zaoblenými bunkami namiesto vláknitého trichodermu a viaže sa najmä na hrab (Carpinus) a hrabovec (Ostrya). Butyriboletus appendiculatus a ďalšie druhy rodu Butyriboletus majú zreteľne sieťkovaný hlúbik, chýba im jódový zápach a po otlačení zvyčajne slabo modrejú. Caloboletus radicans a Caloboletus calopus sú horké, majú sieťkovaný hlúbik a na reze alebo po otlačení silno modrejú. Leccinellum lepidum má slizký, tepaný klobúk, ktorý sa s amoniakom nesfarbuje dofialova, dužinu pomaly sa sfarbujúcu fialovosivo až čierno a dlhšie výtrusy až do 20 µm. Xerocomus subtomentosus má väčšie, hranaté póry, ktoré po otlačení modrejú, chýba mu zrnitosť na hlúbiku a v spodnej časti hlúbika má ružovkastohnedú dužinu.",
+        "notes": "Na viacerých národných červených zoznamoch v severnej a strednej Európe je vedený ako ohrozený alebo takmer ohrozený druh, vrátane kategórie takmer ohrozený druh (Near Threatened) v Českej republike, a je zaradený aj do červených zoznamov v Estónsku a Litve. Fylogenetické štúdie ho zaraďujú mimo rodov Boletus, Xerocomus a Leccinum do malej vývojovej línie v rámci podčeľade Xerocomoideae, ktorá zahŕňa iba dva európske druhy (Hemileccinum impolitum a Hemileccinum depilatum)."
+      },
+      "sl": {
+        "description": "Redka ektomikorizna vrsta gobana, domorodna v zmerni in južni Evropi, z glavnimi območji razširjenosti v srednji Evropi in Sredozemlju ter redkejšimi najdbami proti severu do južne Britanije, južne Skandinavije in baltskih držav. Raste na tleh v toplih listnatih gozdovih, parkih in na gozdnih robovih, predvsem pod hrasti.",
+        "cap": "Klobuk meri 5–15 cm v premeru (občasno doseže 20 cm); sprva je polkroglast z oglatim, rahlo podvihanim robom, nato se razpre v izbočenega in naposled skoraj ravnega, včasih z rahlo privzdignjenim ali krpastim robom. Površina je suha, brez leska in hrapava, sprva drobno polstena z gostim srebrnosivim nitastim poprhom, ki s starostjo izgine, v suhem vremenu pa lahko razpoka. Barva sega od sivookraste, bledo rjavkaste in glineno rumenkaste do svetlo rjave, kostanjevo rjave ali olivno rjave, ob poškodbah pa se običajno ne spremeni ali le rahlo potemni; kapljica amonijevega hidroksida obarva kožico klobuka vijoličasto.",
+        "hymenium": "Cevke so globoke 5–20 mm (občasno do 30 mm), priraščene do skoraj proste in zaokrožene ob betu, zlahka ločljive od mesa klobuka, sprva bledo rumene do živo limonasto rumene, s starostjo pa postanejo zelenkasto rumene do olivne; na prerezu ne spremenijo barve ali se le redko rahlo zelenkasto rjavo obarvajo. Luknjice so drobne (0,5–1 mm), okrogle do rahlo oglate v starosti, limonasto rumene do kromasto rumene, na pritisk nespremenljive ali redko rahlo rjavkasto zelene. Bazidiji so štiritrosni in kijasti, himenij pa ima tako heilocistide kot pleurocistide.",
+        "stipe": "Poln in čvrst bet je visok 5–15 cm ter debel 2–6 cm, valjast, kijast ali trebušasto zadebeljen, pri dnišču običajno rahlo zožen ali zaobljen in ne korenini. Je bledo rumen do smetanast, proti vrhu živeje limonasto rumen in pod cevkami pogosto označen z diskretnim rdečkasto rjavim ali vinskim pasom oziroma nadihom, včasih tudi rdečkasto lisast proti dnišču. Površina je povsem brez mrežice in je namesto tega prekrita z drobnimi zrnovitimi luskicami oziroma drobnimi bradavicami (hrapavostmi) enake ali temnejše barve, ki s starostjo lahko porjavijo.",
+        "flesh": "Meso je debelo, v mladosti čvrsto, v zrelih klobukih pa mehkejše, belkasto do bledo rumeno, močneje limonasto rumeno nad cevkami, pod kožico beta in včasih čisto pri dnišču, kjer lahko kaže tudi rdečkaste ali rjavkaste odtenke. Na prerezu ne pomodri, ostane nespremenjeno ali le redko rahlo rožnato rjavo pordeči nad cevkami in v dnišču beta. Okus je mil do rahlo kiselkast ali rahlo sladkast; vonj je pri mladih primerkih šibak, nato pa se razvije izrazit, oster vonj po jodu, jodoformu ali karbolu, ki je najmočnejši na prerezanem dnišču beta in pri starejših trosnjakih. Hife v dnišču beta so v Melzerjevem reagentu neamiloidne.",
+        "sporePrint": "Trosni prah je olivno rjav do orehovo rjav. Bazidiospore so vretenaste do podolgovato elipsoidne in merijo 10–16 × 4–6 µm (običajno 11–14 × 4,5–5,5 µm); pod svetlobnim mikroskopom so videti gladke, vrstična elektronska mikroskopija pa na površini razkrije drobne bradavice in drobcene jamice.",
+        "habitat": "Ektomikorizna vrsta predvsem s hrasti (Quercus), redkeje z gabrom (Carpinus), bukvijo (Fagus), pravim kostanjem (Castanea), lipo (Tilia) ali občasno bori (Pinus). Najraje ima tople, osončene listnate gozdove, gozdne robove, gozdne travnike, nasipe ribnikov in parke na apnenčastih, ilovnatih ali občasno kislih tleh. Trosnjaki se pojavljajo posamično ali v manjših skupinah od konca maja do novembra, z vrhuncem med junijem in oktobrom.",
+        "uses": "Užitna, vendar so mnenja o njeni kulinarični vrednosti deljena zaradi izrazitega vonja po jodoformu v surovem stanju; nekateri regionalni priročniki jo iz tega razloga obravnavajo kot neužitno. Kemični vonj pri prekuhavanju, temeljiti toplotni obdelavi ali sušenju izgine in pusti mil okus, zato so mladi primerki cenjeni v delih vzhodne in južne Evrope. Ker je v večjem delu svojega severnoevropskega in srednjeevropskega areala redka in ogrožena, se na splošno priporoča, da je ne nabiramo.",
+        "confusion": "Hemileccinum depilatum ima prav tako rumene luknjice, meso, ki ne pomodri, in vonj po jodu v dnišču beta, vendar ima izrazito nagubano oziroma ztolčeno površino klobuka, kožico iz palisadoderma kratkih zaobljenih celic namesto nitastega trihoderma ter se veže predvsem na Carpinus in Ostrya. Butyriboletus appendiculatus in druge vrste rodu Butyriboletus imajo izrazito mrežast bet, nimajo vonja po jodu in na pritisk običajno rahlo pomodrijo. Caloboletus radicans in Caloboletus calopus sta grenka, imata mrežast bet in na prerezu ali pritisk močno pomodrita. Leccinellum lepidum ima sluzast, ztolčen klobuk, ki z amonijakom ne postane vijoličast, meso, ki počasi potemni v vijoličasto sivo do črnkasto, in daljše trose do 20 µm. Xerocomus subtomentosus ima večje, oglate luknjice, ki na pritisk pomodrijo, nima hrapavosti na betu in ima rožnato rjavo meso v spodnjem delu beta.",
+        "notes": "Na več nacionalnih rdečih seznamih po severni in srednji Evropi je uvrščena kot ogrožena ali potencialno ogrožena, med drugim kot Potencialno ogrožena (Near Threatened) na Češkem, na rdečih seznamih pa je tudi v Estoniji in Litvi. Filogenetske raziskave jo uvrščajo zunaj rodov Boletus, Xerocomus in Leccinum v majhno razvojno linijo znotraj poddružine Xerocomoideae, ki vključuje le dve evropski vrsti (Hemileccinum impolitum in Hemileccinum depilatum)."
+      },
+      "sr": {
+        "description": "Ретка ектомикоризна врста вргања аутохтона у умереној и јужној Европи, са главним упориштима у средњоевропским и средоземним областима и ређим налазима према северу до јужне Британије, јужне Скандинавије и балтичких земаља. Расте на тлу у топлим листопадним шумама, парковима и на шумским ободима, првенствено уз храстове.",
+        "cap": "Пречника 5–15 cm (повремено достиже 20 cm), шешир је у почетку полулоптаст са угластом, благо подвијеном ивицом, пре него што се рашири у испупчен и на крају готово раван, понекад са благо уздигнутим или режњевитим ободом. Површина је сува, без сјаја и неглатка, испрва фино баршунаста са густим сребрносивим нитастим слојем који се са старошћу губи, а по сувом времену може да испуца. Боја се креће од сивоокер, бледожућкастосмеђе и глиненосмеђкасте до светлосмеђе, кестењастосмеђе или маслинастосмеђе, обично непроменљива или благо тамни на оштећеним местима; кап амонијум-хидроксида боји кожицу шешира у љубичасто.",
+        "hymenium": "Цевчице су дубоке 5–20 mm (повремено до 30 mm), прирасле до готово слободне и заобљене око дршке, лако одвојиве од меса шешира, у почетку бледожуте до јарко лимунжуте, а са старошћу постају зеленкастожуте до маслинасте, не мењају боју на пресеку или ретко попримају слаб зеленкастосмеђи тон. Поре су ситне (0,5–1 mm), округле до благо угласте у старости, лимунжуте до хромжуте, не мењају боју на притисак или ретко постају благо смеђезелене. Базидије су четвороспорне и батинасте, а хименијум носи и хеилоцистиде и плеуроцистиде.",
+        "stipe": "Пуна и чврста дршка висока је 5–15 cm и дебела 2–6 cm, ваљкаста, батинаста или трбушасто задебљана, обично благо сужена или заобљена у основи без корењастог наставка. Бледожуте је до крем боје, јаркије лимунжута при врху, а испод цевчица често има дискретну црвенкастосмеђу или винску пругу или прелив, понекад и црвенкасто пегава према основи. Површина нема никакву мрежицу, већ је прекривена финим зрнцима или ситним брадавицама (храпавостима) исте или тамније боје које са старошћу могу посмеђити.",
+        "flesh": "Дебело, чврсто у младости, а мекше у зрелим шеширима, месо је беличасто до бледожуто, интензивније лимунжуто изнад цевчица, испод кожице дршке и понекад у самој основи, где може показивати и црвенкасте или смеђкасте нијансе. На пресеку не плави, остаје непромењено или ретко поприма благу ружичастосмеђу нијансу изнад цевчица и у основи дршке. Укус је благ до слабо киселкаст или благо слаткаст; мирис је код младих примерака слаб, али развија препознатљив, оштар мирис на јод, јодоформ или карбол, најјачи на пререзаној основи дршке и код старијих плодних тела. Хифе у основи дршке су неамилоидне у Мелзеровом реагенсу.",
+        "sporePrint": "Отисак спора је маслинастосмеђ до ораховосмеђ. Базидиоспоре су вретенасте до издужено елипсоидне, димензија 10–16 × 4–6 µm (најчешће 11–14 × 4,5–5,5 µm); под светлосним микроскопом изгледају глатко, док скенирајућа електронска микроскопија открива ситне брадавице и сићушне јамице на површини.",
+        "habitat": "Ектомикоризна врста првенствено са храстовима (Quercus), а ређе са грабом (Carpinus), буквом (Fagus), питомим кестеном (Castanea), липом (Tilia) или повремено боровима (Pinus). Преферира топле, осунчане листопадне шуме, шумске ободе, шумске ливаде, насипе рибњака и паркове на кречњачким, глиновитим или повремено киселим земљиштима. Плодна тела се појављују појединачно или у мањим групама од краја маја до новембра, са врхунцем између јуна и октобра.",
+        "uses": "Јестива, иако се мишљења о њеној кулинарској вредности разликују због израженог мириса на јодоформ у сировом стању; неки регионални водичи је из тог разлога сматрају нејестивом. Хемијски мирис нестаје кувањем, темељном термичком обрадом или сушењем, остављајући благ укус, па се млади примерци цене у деловима источне и јужне Европе. Пошто је ретка и угрожена у већем делу свог северноевропског и средњоевропског ареала, широко се препоручује да се не бере.",
+        "confusion": "Hemileccinum depilatum дели жуте поре, месо које не плави и мирис на јод у основи дршке, али има изразито наборану или утучену површину шешира, кожицу типа палисадодерма од кратких заобљених ћелија уместо нитастог триходерма и везује се углавном за Carpinus и Ostrya. Butyriboletus appendiculatus и друге врсте рода Butyriboletus имају јасно мрежасту дршку, немају мирис на јод и обично слабо плаве на притисак. Caloboletus radicans и Caloboletus calopus су горки, имају мрежасту дршку и снажно плаве на пресеку или притисак. Leccinellum lepidum има слузав, утучен шешир који не постаје љубичаст са амонијаком, месо које полако прелази у љубичастосиво до црнкасто и дуже споре до 20 µm. Xerocomus subtomentosus има крупније, угласте поре које плаве на притисак, нема храпавости на дршци и показује ружичастосмеђе месо у доњем делу дршке.",
+        "notes": "Наведена је као угрожена или готово угрожена на неколико националних црвених листа широм северне и средње Европе, укључујући категорију Готово угрожена (Near Threatened) у Чешкој, а налази се и на црвеним листама Естоније и Литваније. Филогенетске студије сврставају је изван родова Boletus, Xerocomus и Leccinum у малу развојну линију унутар потпородице Xerocomoideae која обухвата само две европске врсте (Hemileccinum impolitum и Hemileccinum depilatum)."
+      },
+      "sv": {
+        "description": "En ovanlig ektomykorrhizabildande rörsopp hemmahörande i tempererade och södra Europa, med tyngdpunkt i Centraleuropa och Medelhavsområdet samt glesare förekomster norrut i södra Storbritannien, södra Skandinavien och Baltikum. Den växer på marken i varma lövskogar, parker och skogsbryn, främst tillsammans med ek.",
+        "cap": "Hatten är 5–15 cm bred (enstaka gånger upp till 20 cm) och till en början halvklotformig med kantig, lätt inrullad kant, innan den breder ut sig till välvd och slutligen nästan plan, ibland med svagt uppböjd eller flikig kant. Ytan är torr, matt och opolerad, först fint filtluden med en tät, silvergrå, trådlik beläggning som nöts bort med åldern, och kan spricka upp i torrt väder. Färgen varierar från gråockra, ljust gulbrun och lerbrun till ljusbrun, kastanjebrun eller olivbrun, i regel oförändrad eller lätt mörknande vid skada; en droppe ammoniumhydroxid färgar hatthuden violett.",
+        "hymenium": "Rören är 5–20 mm (ibland upp till 30 mm) djupa, vidvuxna till nästan fria och avrundade kring foten, lätta att skilja från hattköttet, först blekgula till klart citrongula och med åldern gröngula till olivfärgade, oförändrade vid snitt eller sällan svagt grönbrunt missfärgade. Porerna är små (0,5–1 mm), runda till lätt kantiga med åldern, citrongula till kromgula, oförändrade vid beröring eller sällan svagt brungrönt färgade. Basidierna är 4-sporiga och klubblika, och hymeniet har både cheilocystider och pleurocystider.",
+        "stipe": "Den kompakta, stadiga foten är 5–15 cm hög och 2–6 cm tjock, cylindrisk, klubblik eller bukigt uppsvälld, vanligtvis svagt avsmalnande eller avrundad vid basen utan rotlik förlängning. Den är blekgul till gräddfärgad, klarare citrongul nära toppen och ofta försedd med ett diskret rödbrunt eller vinrött band eller anstrykning under rören, ibland även rödfläckig mot basen. Ytan saknar ådernät och är i stället täckt av fina, likfärgade till mörkare gryn eller små knottror som kan brunna med åldern.",
+        "flesh": "Köttet är tjockt, fast hos unga exemplar och mjuknar i mogna hattar, vitaktigt till blekgult, djupare citrongult ovanför rören, under fothuden och ibland längst ned i basen, där det även kan ha rödaktiga eller brunaktiga toner. Det blånar inte vid snitt utan förblir oförändrat eller får sällan en svagt rosabrun anstrykning ovanför rören och i fotbasen. Smaken är mild till svagt syrlig eller lätt sötaktig; lukten är svag hos unga exemplar men utvecklar en tydlig, skarp doft av jod, jodoform eller karbol, starkast vid den avskurna fotbasen och hos äldre fruktkroppar. Hyferna i fotbasen är inamyloida i Melzers reagens.",
+        "sporePrint": "Sporavtrycket är olivbrunt till valnötsbrunt. Basidiosporerna är spolformiga till långsträckt ellipsoida och mäter 10–16 × 4–6 µm (vanligen 11–14 × 4,5–5,5 µm); de ser släta ut i ljusmikroskop, men svepelektronmikroskopi avslöjar fina vårtor och minimala gropar på ytan.",
+        "habitat": "Ektomykorrhizabildande främst med ek (Quercus) och mer sällan med avenbok (Carpinus), bok (Fagus), äkta kastanj (Castanea), lind (Tilia) eller någon gång tall (Pinus). Den föredrar varma, solbelysta lövskogar, skogsbryn, lövängar, dammvallar och parker på kalkrik, lerig eller ibland sur mark. Fruktkropparna uppträder enstaka eller i små grupper från slutet av maj till november, med topp mellan juni och oktober.",
+        "uses": "Ätlig, även om åsikterna om dess matvärde går isär på grund av den utpräglade råa jodoformlukten; vissa regionala svampguider betraktar den därför som oätlig. Den kemiska lukten försvinner vid kokning, noggrann tillagning eller torkning och lämnar en mild smak, och unga exemplar uppskattas i delar av Öst- och Sydeuropa. Eftersom arten är sällsynt och hotad i stora delar av sitt nord- och centraleuropeiska utbredningsområde rekommenderas det allmänt att lämna den oplockad.",
+        "confusion": "Hemileccinum depilatum delar de gula porerna, det icke-blånande köttet och jodlukten vid fotbasen, men har en tydligt rynkig eller hamrad hattyta, en hatthud av palissadodermtyp med korta, rundade celler i stället för ett trådlikt trikodermium samt växer främst med Carpinus och Ostrya. Butyriboletus appendiculatus och andra Butyriboletus-arter har tydligt ådernät på foten, saknar jodlukten och blånar typiskt svagt vid beröring. Caloboletus radicans och Caloboletus calopus är bittra, har ådernät på foten och blånar kraftigt vid snitt eller tryck. Leccinellum lepidum har en klibbig, hamrad hatt som inte färgas violett av ammoniak, kött som långsamt blir violettgrått till svartaktigt samt längre sporer upp till 20 µm. Xerocomus subtomentosus har större, kantiga porer som blånar vid beröring, saknar fotknottror och har rosabrunt kött i nedre delen av foten.",
+        "notes": "Upptagen som hotad eller nära hotad på flera nationella rödlistor i Nord- och Centraleuropa, däribland som nära hotad (Near Threatened) i Tjeckien samt rödlistad i Estland och Litauen. Fylogenetiska studier placerar arten utanför Boletus, Xerocomus och Leccinum i en liten utvecklingslinje inom underfamiljen Xerocomoideae som endast omfattar två europeiska arter (Hemileccinum impolitum och Hemileccinum depilatum)."
+      },
+      "tr": {
+        "description": "Ilıman ve Güney Avrupa'ya özgü, nadir görülen ektomikorizal bir bolettir; başlıca yayılış alanları Orta Avrupa ve Akdeniz bölgeleridir, kuzeye doğru ise Güney Britanya, Güney İskandinavya ve Baltık ülkelerine kadar daha seyrek olarak uzanır. Sıcak geniş yapraklı ormanlarda, parklarda ve orman kenarlarında, ağırlıklı olarak meşelerin altında toprak üzerinde yetişir.",
+        "cap": "Çapı 5–15 cm (nadiren 20 cm'ye kadar) olan şapka, başlangıçta köşeli ve hafifçe içe kıvrık bir kenarla yarım küre biçimindedir; ardından dışbükeyleşir ve sonunda bazen hafifçe yukarı kıvrık veya loblu bir kenarla neredeyse düzleşir. Yüzeyi kuru, mat ve pürüzlüdür; başlangıçta yaşla birlikte aşınan yoğun gümüşi gri lifli, ince keçemsi bir tabakayla kaplıdır ve kurak havalarda çatlayabilir. Rengi grimsi aşı boyası, soluk ten ve kil sarısından açık kahverengiye, kestane kahverengisine veya zeytin kahverengisine kadar değişir; zedelendiğinde genellikle değişmez ya da hafifçe koyulaşır; bir damla amonyum hidroksit şapka kütikülasını mora çevirir.",
+        "hymenium": "Borucuklar 5–20 mm (nadiren 30 mm'ye kadar) derinliğinde, sapa bitişik ila neredeyse serbest ve sap çevresinde yuvarlatılmıştır; şapka etinden kolayca ayrılır. Başlangıçta soluk sarıdan parlak limon sarısına dönük olup yaşlandıkça yeşilimsi sarıya ve zeytin rengine döner; kesildiğinde renk değiştirmez ya da nadiren hafif yeşilimsi kahverengiye boyanır. Gözenekler küçük (0,5–1 mm), yuvarlak ve yaşla birlikte hafif köşeli, limon sarısından krom sarısına dönüktür; berelendiğinde değişmez ya da nadiren hafif kahverengimsi yeşile döner. Bazidiyumlar 4 sporlu ve çomak biçimlidir; himenyum hem keylosistidyumlar hem de plevrosistidyumlar taşır.",
+        "stipe": "Sert ve dolgun sap 5–15 cm boyunda ve 2–6 cm kalınlığında, silindirik, çomak biçimli veya şişkin karınlıdır; genellikle tabana doğru hafifçe incelir ya da köksüz biçimde yuvarlaklaşır. Soluk sarıdan krem rengine dönük, tepeye yakın daha parlak limon sarısıdır ve borucukların hemen altında çoğu zaman belirgin olmayan kırmızımsı kahverengi veya şarap kırmızısı bir bant ya da renk geçişi taşır; bazen tabana doğru kırmızımsı lekeler de görülür. Yüzeyde ağsı desen bulunmaz; bunun yerine yaşla birlikte kahverengileşebilen, sapla aynı renkte ya da daha koyu ince tanecikler veya minik pütürlerle kaplıdır.",
+        "flesh": "Kalın, gençken sert olup olgun şapkalarda yumuşayan etli kısım beyazımsıdan soluk sarıya dönüktür; borucukların üzerinde, sap kütikülasının altında ve bazen en tabanda daha koyu limon sarısıdır ve tabanda kırmızımsı ya da kahverengimsi tonlar da gösterebilir. Kesildiğinde mavileşmez; değişmeden kalır veya nadiren borucukların üzerinde ve sap tabanında hafif pembemsi kahverengiye çalar. Tadı yumuşaktan hafif asidik ya da hafif tatlımsıya dönüktür; kokusu genç örneklerde zayıftır ancak özellikle kesilmiş sap tabanında ve yaşlı meyve gövdelerinde en güçlü hissedilen belirgin, keskin bir iyot, iyodoform veya karbolik koku geliştirir. Sap tabanındaki hifler Melzer reaktifinde inamiloittir.",
+        "sporePrint": "Spor izi zeytin kahverengisinden ceviz kahverengisine dönüktür. Bazidiyosporlar iğ biçimliden uzamış elipsoide değişir ve 10–16 × 4–6 µm (çoğunlukla 11–14 × 4,5–5,5 µm) boyutlarındadır; ışık mikroskobu altında düz görünürler, ancak taramalı elektron mikroskobu yüzeyde ince siğiller ve minik çukurcuklar ortaya koyar.",
+        "habitat": "Öncelikle meşelerle (Quercus), daha seyrek olarak gürgen (Carpinus), kayın (Fagus), kestane (Castanea), ıhlamur (Tilia) veya zaman zaman çamlarla (Pinus) ektomikorizaldir. Kireçli, killi ya da zaman zaman asidik topraklardaki sıcak, güneşli yaprak döken ormanları, orman kenarlarını, ağaçlı çayırları, gölet setlerini ve parkları tercih eder. Meyve gövdeleri mayıs sonundan kasım ayına kadar, haziran ile ekim arasında zirve yaparak tek tek veya küçük gruplar hâlinde ortaya çıkar.",
+        "uses": "Yenilebilir bir türdür, ancak çiğ hâldeki belirgin iyodoform kokusu nedeniyle mutfak değeri konusunda görüşler farklılık gösterir; bazı bölgesel rehberler bu nedenle yenmez kabul eder. Kimyasal koku haşlama, iyice pişirme veya kurutma sırasında dağılarak yumuşak bir tat bırakır ve genç örnekler Doğu ve Güney Avrupa'nın bazı bölgelerinde değer görür. Kuzey ve Orta Avrupa'daki yayılış alanının büyük bölümünde nadir ve tehdit altında olduğundan toplanmaması yaygın biçimde önerilir.",
+        "confusion": "Hemileccinum depilatum sarı gözenekleri, mavileşmeyen etli kısmı ve sap tabanındaki iyot kokusunu paylaşır, ancak belirgin biçimde buruşuk veya çekiçlenmiş görünümlü şapka yüzeyi, lifli bir trikodermiyum yerine kısa yuvarlak hücrelerden oluşan palizatoderm kütikülası ve ağırlıklı olarak Carpinus ile Ostrya ile kurduğu ortakyaşamla ayrılır. Butyriboletus appendiculatus ve diğer Butyriboletus türleri belirgin ağsı desenli bir sapa sahiptir, iyot kokusundan yoksundur ve zedelendiğinde tipik olarak hafifçe mavileşir. Caloboletus radicans ve Caloboletus calopus acıdır, ağsı desenli bir sap taşır ve kesildiğinde ya da berelendiğinde kuvvetle mavileşir. Leccinellum lepidum amonyakla mora dönmeyen yapışkan, çekiçlenmiş bir şapkaya, yavaşça menekşe grisinden siyahımsıya dönen ete ve 20 µm'ye ulaşan daha uzun sporlara sahiptir. Xerocomus subtomentosus berelendiğinde mavileşen daha büyük, köşeli gözeneklere sahiptir, sap pütürlerinden yoksundur ve alt sapta pembemsi kahverengi et gösterir.",
+        "notes": "Çekya'da Neredeyse Tehdit Altında (Near Threatened) kategorisi ile Estonya ve Litvanya'daki kırmızı listeler dâhil olmak üzere Kuzey ve Orta Avrupa'daki birçok ulusal kırmızı listede tehdit altında veya neredeyse tehdit altında olarak yer alır. Filogenetik çalışmalar türü Boletus, Xerocomus ve Leccinum cinslerinin dışına, Xerocomoideae altfamilyası içinde Avrupa'da yalnızca iki türü (Hemileccinum impolitum ve Hemileccinum depilatum) barındıran küçük bir soya yerleştirir."
+      },
+      "uk": {
+        "description": "Нечастий ектомікоризний трубчастий гриб, поширений у помірній і південній Європі; основні осередки його трапляння зосереджені в центральних і середземноморських регіонах, а на північ він трапляється рідше — аж до півдня Великої Британії, півдня Скандинавії та країн Балтії. Росте на ґрунті в теплих листяних лісах, парках і на узліссях, переважно під дубами.",
+        "cap": "Шапинка діаметром 5–15 см (зрідка до 20 см) спочатку напівкуляста з кутастим, злегка підгорнутим краєм, згодом розкривається до опуклої і врешті майже плоскої, іноді з м'яко піднятим або лопатевим краєм. Поверхня суха, матова й шорсткувата, спочатку тонковолокнисто-повстиста зі щільним сріблясто-сірим нитчастим нальотом, який з віком стирається, а в суху погоду може розтріскуватися. Забарвлення варіює від сірувато-охристого, блідо-жовтувато-коричневого та глинисто-вохристого до світло-коричневого, каштаново-коричневого або оливково-коричневого, зазвичай не змінюється або злегка темнішає при пошкодженні; крапля гідроксиду амонію забарвлює шкірку шапинки у фіолетовий колір.",
+        "hymenium": "Трубочки завглибшки 5–20 мм (зрідка до 30 мм), прирослі або майже вільні й заокруглені біля ніжки, легко відокремлюються від м'якуша шапинки; спочатку блідо-жовті до яскраво-лимонно-жовтих, з віком стають зеленувато-жовтими до оливкових, на зрізі не змінюють забарвлення або рідко набувають слабкого зеленувато-коричневого відтінку. Пори дрібні (0,5–1 мм), округлі, з віком злегка кутасті, лимонно-жовті до хромово-жовтих, при натисканні не змінюють кольору або рідко стають слабко коричневато-зеленими. Базидії 4-спорові, булавоподібні; у гіменії наявні як хейлоцистиди, так і плевроцистиди.",
+        "stipe": "Щільна, міцна ніжка заввишки 5–15 см і завтовшки 2–6 см, циліндрична, булавоподібна або здуто-черевчаста, зазвичай злегка звужена чи заокруглена в основі, без коренеподібного відростка. Вона блідо-жовта до кремової, яскравішого лимонно-жовтого кольору біля верхівки й часто має під трубочками непомітний червонувато-коричневий або винно-червоний поясок чи відтінок, іноді також із червонуватими плямами ближче до основи. Поверхня позбавлена сіточки й натомість укрита дрібними одноколірними або темнішими зернятками чи крихітними лусочками, які з віком можуть буріти.",
+        "flesh": "Товстий, щільний у молодості м'якуш, що розм'якшується в зрілих шапинках, має білуватий до блідо-жовтого колір, насиченіший лимонно-жовтий над трубочками, під шкіркою ніжки та іноді в самій основі, де можуть з'являтися також червонуваті або буруваті відтінки. На зрізі не синіє, залишаючись незмінним або рідко набуваючи слабкого рожевувато-коричневого відтінку над трубочками й в основі ніжки. Смак м'який до злегка кислуватого або трохи солодкуватого; запах у молодих екземплярів слабкий, але згодом розвивається характерний різкий запах йоду, йодоформу або карболової кислоти, найсильніший на зрізі основи ніжки та у старіших плодових тіл. Гіфи в основі ніжки неамілоїдні в реактиві Мельцера.",
+        "sporePrint": "Споровий порошок оливково-коричневий до горіхово-коричневого. Базидіоспори веретеноподібні до видовжено-еліпсоїдних, розміром 10–16 × 4–6 мкм (зазвичай 11–14 × 4,5–5,5 мкм); під світловим мікроскопом здаються гладкими, однак сканувальна електронна мікроскопія виявляє на поверхні дрібні бородавки та крихітні ямки.",
+        "habitat": "Утворює ектомікоризу переважно з дубами (Quercus), рідше з грабом (Carpinus), буком (Fagus), каштаном їстівним (Castanea), липою (Tilia) або зрідка із соснами (Pinus). Віддає перевагу теплим, добре освітленим листяним лісам, узліссям, лісовим лукам, греблям ставків і паркам на вапнякових, глинистих або зрідка кислих ґрунтах. Плодові тіла з'являються поодинці або невеликими групами з кінця травня до листопада, з піком між червнем і жовтнем.",
+        "uses": "Їстівний гриб, хоча оцінки його кулінарної привабливості різняться через виражений запах йодоформу в сирому вигляді; деякі регіональні визначники з цієї причини вважають його неїстівним. Хімічний запах зникає під час відварювання, ретельної термічної обробки або сушіння, залишаючи м'який смак, і молоді плодові тіла цінуються в окремих регіонах Східної та Південної Європи. Оскільки вид є рідкісним і перебуває під загрозою на більшій частині свого північно- та центральноєвропейського ареалу, його зазвичай рекомендують не збирати.",
+        "confusion": "Hemileccinum depilatum також має жовті пори, м'якуш, що не синіє, і йодний запах в основі ніжки, але вирізняється виразно зморшкуватою або ямчастою поверхнею шапинки, шкіркою палісадодермального типу з коротких округлих клітин замість нитчастого триходермію та зв'язком переважно з грабом (Carpinus) і хмелеграбом (Ostrya). Butyriboletus appendiculatus та інші види роду Butyriboletus мають чітку сіточку на ніжці, не мають йодного запаху й зазвичай слабко синіють при пошкодженні. Caloboletus radicans і Caloboletus calopus гіркі на смак, мають сітчасту ніжку й інтенсивно синіють на зрізі або при натисканні. Leccinellum lepidum має клейку ямчасту шапинку, яка не стає фіолетовою від аміаку, м'якуш, що повільно темніє до фіолетово-сірого або чорнуватого, і довші спори до 20 мкм. Xerocomus subtomentosus має більші кутасті пори, які синіють при пошкодженні, позбавлений зернистих лусочок на ніжці й має рожевувато-коричневий м'якуш у нижній частині ніжки.",
+        "notes": "Занесений як вид під загрозою зникнення або близький до загрозливого стану до низки національних червоних списків Північної та Центральної Європи, зокрема до категорії близького до загрозливого стану (Near Threatened) у Чехії, а також до червоних списків Естонії та Литви. Філогенетичні дослідження виводять цей вид за межі родів Boletus, Xerocomus і Leccinum до невеликої еволюційної лінії в межах підродини Xerocomoideae, яка в Європі налічує лише два види (Hemileccinum impolitum і Hemileccinum depilatum)."
+      },
+      "zh": {
+        "description": "一種較為少見的外生菌根牛肝菌，原產於溫帶及南歐地區，主要分布核心在中歐與地中海區域，向北則零星見於英國南部、斯堪地那維亞南部及波羅的海國家。生長於溫暖闊葉林、公園與林緣的地面上，主要與櫟屬樹木共生。",
+        "cap": "菌蓋直徑5–15 cm（偶爾可達20 cm），初呈半球形，邊緣具稜角且略微內捲，隨後展開呈凸鏡形，最終近乎平展，有時邊緣略微上翹或呈波狀裂片。表面乾燥、無光澤且粗糙，幼時覆有緻密的銀灰色細絲狀絨毛層，隨成熟逐漸脫落，乾燥天氣下可能龜裂。顏色自灰赭色、淡黃褐色、黏土黃褐色至淡褐色、栗褐色或橄欖褐色不等，受傷處通常不變色或僅略微變暗；滴加氫氧化銨會使菌蓋表皮轉為紫色。",
+        "hymenium": "菌管深5–20 mm（偶爾達30 mm），直生至近離生並在菌柄周圍呈圓弧狀凹陷，易與菌蓋菌肉分離；初為淡黃色至亮檸檬黃色，隨成熟轉為黃綠色至橄欖色，切開後不變色，或極少數呈現微弱的綠褐色。菌孔細小（0.5–1 mm），圓形至老熟時略具稜角，呈檸檬黃色至鉻黃色，碰傷不變色或極少數略轉褐綠色。擔子具4孢子、呈棒狀，子實層同時具有緣囊狀體與側囊狀體。",
+        "stipe": "菌柄實心粗壯，高5–15 cm、粗2–6 cm，呈圓柱形、棒狀或中下部膨大呈腹鼓狀，基部通常略微收窄或鈍圓而不呈根狀延伸。顏色為淡黃色至奶油色，近頂端為較明亮的檸檬黃色，菌管下方常有一道不顯眼的紅褐色或葡萄酒紅色環帶或暈色，有時近基部亦帶紅色斑點。表面完全無網紋，而是覆有細小的同色至深色顆粒或微小突起（粗點），隨成熟可能轉褐。",
+        "flesh": "菌肉厚實，幼時緊實，成熟菌蓋中逐漸變軟；呈帶白色至淡黃色，在菌管上方、菌柄表皮下方以及有時在最基部呈較深的檸檬黃色，基部亦可能帶有紅色或褐色調。切開後不變藍，維持不變色或極少數在菌管上方與菌柄基部泛出微弱的粉褐色。味道溫和至微酸或略帶甜味；幼嫩個體氣味微弱，隨後發展出獨特而刺鼻的碘、碘仿或石炭酸氣味，以切開的菌柄基部及老熟子實體中最為強烈。菌柄基部菌絲在梅爾澤試劑中呈非澱粉質反應。",
+        "sporePrint": "孢子印呈橄欖褐色至核桃褐色。擔孢子紡錘形至長橢圓形，大小為10–16 × 4–6 µm（常見為11–14 × 4.5–5.5 µm）；光學顯微鏡下呈平滑狀，但掃描式電子顯微鏡可顯示其表面具有細微瘤突與微小凹點。",
+        "habitat": "主要與櫟屬（Quercus）形成外生菌根，較少與鵝耳櫪屬（Carpinus）、山毛櫸屬（Fagus）、栗屬（Castanea）、椴樹屬（Tilia）或偶爾與松屬（Pinus）共生。偏好石灰質、黏土質或偶爾酸性土壤上溫暖且陽光充足的落葉林、林緣、疏林草地、池塘堤岸及公園。子實體於五月下旬至十一月單生或小群散生，六月至十月為發生高峰。",
+        "uses": "可食，但因生鮮時具有明顯的碘仿氣味，人們對其食用價值的評價不一，部分地區圖鑑也因此將其列為不可食。此種化學氣味在煮沸、徹底烹煮或乾燥後會消散，留下溫和的風味，東歐與南歐部分地區頗為珍視幼嫩個體。由於它在北歐與中歐大部分分布區均屬稀有且受威脅物種，普遍建議保留不採。",
+        "confusion": "Hemileccinum depilatum同樣具有黃色菌孔、不變藍的菌肉及菌柄基部的碘味，但其菌蓋表面明顯起皺或呈錘擊狀凹紋，表皮為短圓細胞構成的柵狀皮層而非絲狀毛狀皮層，且主要與Carpinus及Ostrya共生。Butyriboletus appendiculatus及其他Butyriboletus屬物種具有明顯的菌柄網紋、缺乏碘味，且通常碰傷會微弱變藍。Caloboletus radicans與Caloboletus calopus具苦味、菌柄具網紋，切傷或碰傷時會強烈變藍。Leccinellum lepidum具有黏滑且呈錘擊狀的菌蓋，滴加氨水不轉紫，菌肉會緩慢轉為紫灰色至黑褐色，且孢子較長可達20 µm。Xerocomus subtomentosus的菌孔較大且具稜角、碰傷會泛藍，菌柄缺乏粗糙顆粒，且菌柄下部菌肉呈粉褐色。",
+        "notes": "在北歐與中歐多個國家的紅色名錄中被列為受威脅或近危物種，包括在捷克列為近危（Near Threatened），亦名列愛沙尼亞與立陶宛的紅色名錄。親緣發育研究將其置於Boletus、Xerocomus與Leccinum之外，屬於Xerocomoideae亞科中的一個小型支系，該支系在歐洲僅包含兩個物種（Hemileccinum impolitum與Hemileccinum depilatum）。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Boletus impolitus",
+        "author": "Fr.",
+        "year": 1838,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Tubiporus impolitus",
+        "author": "(Fr.) P. Karst.",
+        "year": 1882,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Versipellis impolita",
+        "author": "(Fr.) Quél.",
+        "year": 1886,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Versipellis fragrans var. impolita",
+        "author": "(Fr.) Quél.",
+        "year": 1886,
+        "rank": "variety",
+        "type": "homotypic"
+      },
+      {
+        "name": "Xerocomus impolitus",
+        "author": "(Fr.) Quél.",
+        "year": 1888,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Leccinum impolitum",
+        "author": "(Fr.) Bertault",
+        "year": 1980,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Boletus suspectus",
+        "author": "Krombh.",
+        "year": 1836,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Boletus buxeus",
+        "author": "Rostk.",
+        "year": 1844,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Boletus obsonium var. buxeus",
+        "author": "(Rostk.) Costantin & L.M. Dufour",
+        "year": 1891,
+        "rank": "variety",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
+  },
+  {
+    "id": 294,
+    "name": "Leccinellum crocipodium",
+    "author": "(Letell.) Della Magg. & Trassin.",
+    "citation": "Index Fungorum 171: 1 (2014)",
+    "family": "Boletaceae",
+    "genus": "Leccinellum",
+    "order": "Boletales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Agaricomycetidae",
+      "Boletales",
+      "Boletaceae",
+      "Leccinellum"
+    ],
+    "summary": [
+      "Boletales",
+      "Boletaceae",
+      "Leccinellum"
+    ],
+    "edibility": "edible",
+    "hymenium": "tubes",
+    "where": [
+      "ground"
+    ],
+    "color": [
+      "yellow",
+      "brown"
+    ],
+    "capFrom": 4,
+    "capTo": 15,
+    "stipeHeightFrom": 5,
+    "stipeHeightTo": 15,
+    "stipeThickFrom": 1.5,
+    "stipeThickTo": 4,
+    "fruitingFrom": 6,
+    "fruitingTo": 9,
+    "added": "2026-12-02",
+    "label": {
+      "en": "saffron bolete",
+      "bg": "жълта брезовка",
+      "cs": "kozák dubový",
+      "da": "gul skælrørhat",
+      "de": "Gelbporiger Raufußröhrling",
+      "et": "safranpuravik",
+      "fi": "keltalehmäntatti",
+      "fr": "bolet craquelé",
+      "hu": "sárga érdestinóru",
+      "lt": "geltonporis raudonviršis",
+      "lv": "dzeltenkāta lācītis",
+      "nl": "gelige ruigsteelboleet",
+      "no": "gulskrubb",
+      "pl": "koźlarek bruzdkowany",
+      "ru": "обабок чернеющий",
+      "sk": "kozák žltopórový",
+      "sl": "žlahtni dedek",
+      "sv": "gul strävsopp",
+      "uk": "бабка жовтопорова"
+    },
+    "names": {
+      "en": [],
+      "ar": [],
+      "bg": [
+        "жълта брезова манатарка"
+      ],
+      "cs": [],
+      "da": [],
+      "de": [
+        "Gelber Raufuß"
+      ],
+      "es": [],
+      "et": [],
+      "fa": [],
+      "fi": [],
+      "fr": [
+        "bolet rude à pied jaune-safran",
+        "bolet à pied safrané",
+        "bolet noircissant"
+      ],
+      "he": [],
+      "hi": [],
+      "hr": [],
+      "hu": [],
+      "id": [],
+      "it": [],
+      "ja": [],
+      "ko": [],
+      "lt": [
+        "geltonporis rudaviršis"
+      ],
+      "lv": [],
+      "nl": [],
+      "no": [],
+      "pl": [
+        "koźlarz bruzdkowany"
+      ],
+      "pt": [],
+      "ro": [],
+      "ru": [
+        "обабок шахматный"
+      ],
+      "sk": [],
+      "sl": [
+        "žlahtni ded"
+      ],
+      "sr": [],
+      "sv": [],
+      "tr": [],
+      "uk": [],
+      "zh": []
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=550655",
+          "detail": "550655"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/550655"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q2523867"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Leccinellum_crocipodium"
+        },
+        {
+          "group": "text",
+          "name": "Boletales.com",
+          "href": "https://boletales.com/genera/leccinum/l-crocipodium/"
+        },
+        {
+          "group": "text",
+          "name": "First Nature",
+          "href": "https://www.first-nature.com/fungi/leccinum-crocipodium.php"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Leccinellum-crocipodium/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sk.wikipedia.org/wiki/Koz%C3%A1k_%C5%BEltop%C3%B3rov%C3%BD",
+          "detail": "Slovak"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/Koz%C3%A1k_dubov%C3%BD",
+          "detail": "Czech"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Leccinellum_crocipodium",
+          "detail": "French"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://it.wikipedia.org/wiki/Leccinellum_crocipodium",
+          "detail": "Italian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Ko%C5%BAlarek_bruzdkowany",
+          "detail": "Polish"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%B0%D0%B1%D0%BE%D0%BA_%D1%87%D0%B5%D1%80%D0%BD%D0%B5%D1%8E%D1%89%D0%B8%D0%B9",
+          "detail": "Russian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/S%C3%A1rga_%C3%A9rdestin%C3%B3ru",
+          "detail": "Hungarian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Gul_str%C3%A4vsopp",
+          "detail": "Swedish"
+        }
+      ],
+      "bg": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://bg.wikipedia.org/wiki/%D0%96%D1%8A%D0%BB%D1%82%D0%B0_%D0%B1%D1%80%D0%B5%D0%B7%D0%BE%D0%B2%D0%BA%D0%B0"
+        }
+      ],
+      "cs": [
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Leccinellum-crocipodium/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/Koz%C3%A1k_dubov%C3%BD"
+        }
+      ],
+      "da": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "de": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "et": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://et.wikipedia.org/wiki/Safranpuravik"
+        }
+      ],
+      "fi": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "fr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Leccinellum_crocipodium"
+        }
+      ],
+      "hu": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/S%C3%A1rga_%C3%A9rdestin%C3%B3ru"
+        }
+      ],
+      "it": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://it.wikipedia.org/wiki/Leccinellum_crocipodium"
+        }
+      ],
+      "lt": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://lt.wikipedia.org/wiki/Geltonporis_raudonvir%C5%A1is"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "lv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://lv.wikipedia.org/wiki/Dzeltenk%C4%81ta_l%C4%81c%C4%ABtis"
+        }
+      ],
+      "nl": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "no": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "pl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Ko%C5%BAlarek_bruzdkowany"
+        }
+      ],
+      "ro": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Leccinellum_crocipodium"
+        }
+      ],
+      "ru": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9E%D0%B1%D0%B0%D0%B1%D0%BE%D0%BA_%D1%87%D0%B5%D1%80%D0%BD%D0%B5%D1%8E%D1%89%D0%B8%D0%B9"
+        }
+      ],
+      "sk": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sk.wikipedia.org/wiki/Koz%C3%A1k_%C5%BEltop%C3%B3rov%C3%BD"
+        }
+      ],
+      "sl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sl.wikipedia.org/wiki/%C5%BDlahtni_dedek"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "sv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Gul_str%C3%A4vsopp"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ],
+      "uk": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://uk.wikipedia.org/wiki/Leccinellum_crocipodium"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/7638487",
+          "detail": "7638487"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium@400.webp",
+    "plateCredit": {
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium_1.webp",
+        "author": "Matej Frančeškin",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leccinellum_crocipodium_542993731.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium_2.webp",
+        "author": "Matej Frančeškin",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leccinellum_crocipodium_542993738.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium_3.webp",
+        "author": "Matej Frančeškin",
+        "license": "CC BY 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leccinellum_crocipodium_342575431.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium_4.webp",
+        "author": "Jose Angel Urquia Goitia",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leccinellum_crocipodium_4.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Leccinellum_crocipodium/Leccinellum_crocipodium_5.webp",
+        "author": "Claude PAGE",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Leccinum_crocipodium_(21355850946).jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    ],
+    "text": {
+      "en": {
+        "description": "An uncommon, thermophilic ectomycorrhizal bolete native to temperate and southern Europe, ranging from Britain and France through central and southern Europe eastwards to the Caucasus. It grows on the ground in warm broad-leaved woodlands, woodland edges, and clearings, chiefly in association with deciduous oaks.",
+        "cap": "Measuring 4–15 cm across (occasionally reaching 18–20 cm), the cap begins hemispherical before expanding to convex and finally cushion-shaped or flattened. Its blunt margin has a cuticle that slightly overhangs the tubes by about 1 mm. The dry, velvety to matte surface is bright yellow, lemon-yellow, or ochre-yellow when young, darkening with age to yellow-brown, olive-ochre, or chestnut-brown, and turning darker where bruised. In maturity and dry weather, the cuticle characteristically cracks into irregular polygonal patches, revealing the paler flesh beneath.",
+        "hymenium": "The tubes are 1.5–2.5 cm deep, adnate to narrowly attached or depressed around the stipe, and easily separable from the cap flesh; they are bright lemon-yellow to sulphur-yellow when young, becoming dingy olive-yellow or greyish with age. The pores are tiny (0.3–0.5 mm), rounded to slightly angular, bright lemon-yellow at first and bruising reddish-brown, purplish-brown, or brownish-black. Basidia are 4-spored and clavate (18–35 × 5–9 µm), cystidia are lageniform to fusiform (20–55 × 4.5–11 µm), and clamp connections are absent.",
+        "stipe": "The solid stipe is 5–15 cm tall (occasionally to 20 cm) and 1.5–4 cm thick, club-shaped or swollen-ventricose when young, becoming cylindrical to fusiform and often tapering toward the base. It is whitish-yellow to pale lemon-yellow or saffron-yellow, longitudinally ribbed or grooved, and covered with fine ochre-yellow to brownish or blackish-brown granular scales (scabrosities) often aligned along the ribs and sometimes forming a loose pseudo-reticulation; the surface darkens where handled.",
+        "flesh": "Firm when young, becoming softer in mature caps and tough and fibrous in the stipe, the flesh is whitish to pale cream or straw-yellow. When cut or exposed to air, it flushes pinkish, salmon, or reddish-violet before slowly darkening to greyish-violet and eventually blackish. The odour is mild and indistinct and the taste is mild and pleasant. With chemical reagents, the flesh turns orange-red with formalin and pale green with ferrous sulfate.",
+        "sporePrint": "The spore print is ochre to olive-ochre. Basidiospores are smooth, fusiform to almond-shaped, measuring 12–18 × 5–7.5 µm.",
+        "habitat": "Ectomycorrhizal primarily with deciduous oaks (Quercus, especially Q. robur), and less often with hornbeam (Carpinus) or beech (Fagus). It grows singly or in small groups on warm, calcareous, clayey, or compacted loamy soils in sunlit deciduous woodlands, forest margins, clearings, and along paths, tolerating hot, dry summer weather better than many other boletes. Fruit bodies appear from June to September.",
+        "uses": "Edible after thorough cooking, though the tough, fibrous stipes are usually discarded and young caps are preferred; like other rough-stemmed boletes, it can cause gastrointestinal upset if eaten raw or undercooked. It can be cooked fresh, pickled, or dried, blackening on drying. Because it is uncommon and locally threatened across much of Europe, leaving it unpicked is widely recommended.",
+        "confusion": "Leccinellum pseudoscabrum can also have a cracked, dimpled cap and dark-staining flesh, but associates with Carpinus and has whitish to greyish rather than bright yellow pores. Leccinellum lepidum and Leccinellum corsicum have darker brown caps with little or no yellow, associate with Mediterranean evergreen oaks or Cistus, and fruit mainly in autumn and winter. Butyriboletus species share yellow pores and yellowish stipes, but bear a true fine reticulum on the stipe rather than granular scabrosities and stain blue rather than pinkish-violet to black. Leccinum scabrum associates with Betula, has whitish to greyish pores, an uncracked cap, and flesh that does not blacken. Tylopilus felleus has a reticulate stipe, pores that turn pink with age, white non-blackening flesh, and a strongly bitter taste.",
+        "notes": "Fruit bodies contain crocipodin, a benzotropolone pigment. It is listed as Vulnerable on the Czech national red list and is regarded as uncommon or threatened across much of northern and central Europe."
+      },
+      "ar": {
+        "description": "فطر بوليْتي غير شائع محب للحرارة وذو تكافل فطري جذري خارجي، موطنه الأصلي أوروبا المعتدلة والجنوبية، ويمتد نطاقه من بريطانيا وفرنسا عبر وسط أوروبا وجنوبها شرقاً حتى القوقاز. ينمو على التربة في الغابات عريضة الأوراق الدافئة وحواف الغابات والفسحات، ولا سيما بالتكافل مع أشجار البلوط النفضية.",
+        "cap": "بعرض ٤–١٥ سم (وقد تصل أحياناً إلى ١٨–٢٠ سم)، تبدأ القبعة نصف كروية قبل أن تتسع لتصبح محدبة ثم وسادية الشكل أو مسطحة في النهاية، ذات حافة غير حادة. وتتجاوز بشرة القبعة عند الحافة الأنابيبَ قليلاً بمقدار نحو ١ مم. سطحها الجاف المخملي إلى غير اللامع يكون أصفر زاهياً أو أصفر ليمونياً أو أصفر مغرياً في الصغر، ويغمق مع التقدم في العمر إلى البني المصفر أو المغري الزيتوني أو البني الكستنائي، ويزداد دكنةً عند الرض. وعند النضج وفي الطقس الجاف، تتشقق البشرة على نحو مميز إلى رقع متعددة الأضلاع غير منتظمة، كاشفةً عن اللحم الأفتح تحتها.",
+        "hymenium": "تبلغ الأنابيب عمق ١٫٥–٢٫٥ سم، وهي ملتصقة إلى ضيقة الالتصاق أو منخفضة حول الساق، وتنفصل بسهولة عن لحم القبعة؛ لونها أصفر ليموني زاهٍ إلى أصفر كبريتي في الصغر، وتصبح صفراء زيتونية باهتة أو رمادية مع العمر. المسام دقيقة جداً (٠٫٣–٠٫٥ مم)، مستديرة إلى زاوية قليلاً، صفراء ليمونية زاهية في البداية وتتكدم بلون بني محمر أو بني أرجواني أو أسود بني. الدعامات رباعية الأبواغ وهراوية الشكل (١٨–٣٥ × ٥–٩ ميكرومتر)، والسيستيدات قارورية إلى مغزلية (٢٠–٥٥ × ٤٫٥–١١ ميكرومتر)، وتغيب الوصلات الكلابية.",
+        "stipe": "الساق مصمتة بارتفاع ٥–١٥ سم (وأحياناً حتى ٢٠ سم) وسماكة ١٫٥–٤ سم، هراوية أو منتفخة بطنية في الصغر، ثم تصبح أسطوانية إلى مغزلية وغالباً ما تضيق نحو القاعدة. لونها أصفر مبيض إلى أصفر ليموني باهت أو أصفر زعفراني، وهي مضلعة أو محززة طولياً، ومغطاة بقشور حبيبية دقيقة (خشونات) بلون أصفر مغري إلى بني أو بني مسود تصطف غالباً على طول الأضلاع وتشكّل أحياناً تشبيكاً كاذباً مفككاً؛ ويغمق السطح عند لمسه.",
+        "flesh": "اللحم صلب في الصغر، ويصبح أطرى في القبعات الناضجة وقاسياً ليفياً في الساق، ولونه مبيض إلى كريمي باهت أو أصفر قشي. وعند القطع أو التعرض للهواء يحمر بلون وردي أو سلموني أو بنفسجي محمر قبل أن يغمق ببطء إلى الرمادي البنفسجي ثم المسود في النهاية. رائحته خفيفة وغير مميزة، وطعمه خفيف ولطيف. ومع الكواشف الكيميائية يتحول اللحم إلى الأحمر البرتقالي مع الفورمالين وإلى الأخضر الباهت مع كبريتات الحديدوز.",
+        "sporePrint": "طبعة الأبواغ مغرية إلى مغرية زيتونية. الأبواغ الدعامية ملساء، مغزلية إلى لوزية الشكل، بأبعاد ١٢–١٨ × ٥–٧٫٥ ميكرومتر.",
+        "habitat": "تكافلي جذري خارجي أساساً مع البلوط النفضي (Quercus، ولا سيما Q. robur)، وبدرجة أقل مع الشرد (Carpinus) أو الزان (Fagus). ينمو منفرداً أو في مجموعات صغيرة على التربة الدافئة الكلسية أو الطينية أو الطفلية المتماسكة في الغابات النفضية المشمسة وحواف الغابات والفسحات وعلى طول المسارات، متحملاً طقس الصيف الحار والجاف على نحو أفضل من كثير من الفطريات البوليتية الأخرى. وتظهر الأجسام الثمرية من يونيو إلى سبتمبر.",
+        "uses": "صالح للأكل بعد الطهي الجيد، مع أن السيقان القاسية الليفية تُستبعد عادةً وتُفضَّل القبعات الفتية؛ ومثل غيره من البوليتات خشنة الساق، قد يسبب اضطراباً معوياً إذا أُكل نيئاً أو غير مطهو جيداً. يمكن طهيه طازجاً أو تخليله أو تجفيفه، وهو يسود عند التجفيف. ونظراً لأنه غير شائع ومهدد محلياً في معظم أنحاء أوروبا، يُوصى على نطاق واسع بتركه دون قطف.",
+        "confusion": "قد يمتلك Leccinellum pseudoscabrum أيضاً قبعة متشققة ومنقرة ولحماً يغمق لونه، لكنه يرتبط بالشرد (Carpinus) وله مسام مبيضة إلى رمادية بدلاً من الصفراء الزاهية. ويتميز كل من Leccinellum lepidum وLeccinellum corsicum بقبعات بنية أغمق مع قليل من اللون الأصفر أو بدونه، ويرتبطان بأشجار البلوط المتوسطية دائمة الخضرة أو القستوس (Cistus)، ويثمران أساساً في الخريف والشتاء. وتشترك أنواع Butyriboletus في المسام الصفراء والسيقان المصفرة، لكنها تحمل تشبيكاً حقيقياً دقيقاً على الساق بدلاً من القشور الحبيبية وتزرق بدلاً من التحول من البنفسجي الوردي إلى الأسود. أما Leccinum scabrum فيرتبط بالبتولا (Betula)، وله مسام مبيضة إلى رمادية وقبعة غير متشققة ولحم لا يسود. بينما يتميز Tylopilus felleus بساق شبكية ومسام تتحول إلى الوردي مع العمر ولحم أبيض لا يسود وطعم مر بقوة.",
+        "notes": "تحتوي الأجسام الثمرية على الكروسيبودين، وهو صبغة من مركبات البنزوتروبولون. وهو مدرج ضمن فئة معرض للخطر (Vulnerable) في القائمة الحمراء الوطنية التشيكية، ويُعد غير شائع أو مهدداً في معظم أنحاء شمال ووسط أوروبا."
+      },
+      "bg": {
+        "description": "Рядка, топлолюбива ектомикоризна тръбеста гъба, разпространена в умерена и Южна Европа от Великобритания и Франция през Централна и Южна Европа на изток до Кавказ. Расте на почва в топли широколистни гори, горски покрайнини и поляни, главно в симбиоза с листопадни дъбове.",
+        "cap": "Гуглата е с диаметър 4–15 cm (понякога достига 18–20 cm), отначало полусферична, след това изпъкнала и накрая възглавничеста или плоска. Ръбът е тъп, а кожицата леко надвисва над тръбичките с около 1 mm. Сухата, кадифена до матова повърхност е ярко жълта, лимоненожълта или охреножълта при младите плодни тела, като с възрастта потъмнява до жълто-кафява, маслиненоохрена или кестенявокафява и потъмнява при нараняване. В зрялост и при сухо време кожицата характерно се напуква на неправилни многоъгълни плочки, разкривайки по-светлото месо отдолу.",
+        "hymenium": "Тръбичките са дълбоки 1,5–2,5 cm, прираснали до тясно прикрепени или вдлъбнати около пънчето и лесно се отделят от месото на гуглата; при младите гъби са ярко лимоненожълти до сярножълти, а с възрастта стават мръсно маслиненожълти или сивкави. Порите са дребни (0,3–0,5 mm), закръглени до леко ъгловати, първоначално ярко лимоненожълти, като при натиск стават червеникаво-кафяви, пурпурно-кафяви или кафеникаво-черни. Базидиите са 4-спорови и бухалковидни (18–35 × 5–9 µm), цистидиите са бутилковидни до вретеновидни (20–55 × 4,5–11 µm), а ключета липсват.",
+        "stipe": "Плътното пънче е високо 5–15 cm (понякога до 20 cm) и дебело 1,5–4 cm, бухалковидно или коремчесто разширено при младите екземпляри, а по-късно цилиндрично до вретеновидно и често изтъняващо към основата. Оцветено е белезникаво-жълто до бледо лимоненожълто или шафрановожълто, надлъжно оребрено или набраздено и покрито с фини охреножълти до кафеникави или черно-кафяви зърнести люспици, често подредени по ребрата и понякога образуващи рехава псевдомрежа; повърхността потъмнява при допир.",
+        "flesh": "Месото е плътно при младите гъби, омеква в зрелите гугли и е жилаво и влакнесто в пънчето; на цвят е белезникаво до бледо кремаво или сламеножълто. При разрязване или излагане на въздух порозовява до розово, сьомгово или червеникаво-виолетово, след което бавно потъмнява до сиво-виолетово и накрая до черникаво. Миризмата е слаба и неопределена, а вкусът е мек и приятен. С химични реактиви месото се оцветява оранжево-червено с формалин и бледозелено с железен сулфат.",
+        "sporePrint": "Споровият прашец е охрен до маслиненоохрен. Базидиоспорите са гладки, вретеновидни до бадемовидни, с размери 12–18 × 5–7,5 µm.",
+        "habitat": "Образува ектомикориза предимно с листопадни дъбове (Quercus, особено Q. robur) и по-рядко с габър (Carpinus) или бук (Fagus). Расте поединично или на малки групи върху топли варовити, глинести или уплътнени глинесто-песъчливи почви в слънчеви широколистни гори, горски покрайнини, поляни и край пътеки, като понася горещо и сухо лятно време по-добре от много други манатаркови гъби. Плодните тела се появяват от юни до септември.",
+        "uses": "Ядлива след щателна термична обработка, макар че жилавите и влакнести пънчета обикновено се отстраняват и се предпочитат младите гугли; подобно на другите брезовки може да предизвика стомашно-чревно неразположение, ако се консумира сурова или недосготвена. Може да се приготвя прясна, да се маринова или суши, като при сушене почернява. Тъй като е рядка и локално застрашена в голяма част от Европа, широко се препоръчва да не се събира.",
+        "confusion": "Leccinellum pseudoscabrum също може да има напукана, трапчинкова гугла и потъмняващо месо, но е свързана с габър (Carpinus) и има белезникави до сивкави, а не ярко жълти пори. Leccinellum lepidum и Leccinellum corsicum имат по-тъмно кафяви гугли с малко или никакво жълто, образуват микориза със средиземноморски вечнозелени дъбове или памуклийка (Cistus) и плододават главно през есента и зимата. Видовете от род Butyriboletus също имат жълти пори и жълтеникави пънчета, но по пънчето носят истинска фина мрежичка вместо зърнести люспици и посиняват, вместо да стават розово-виолетови до черни. Обикновената брезовка (Leccinum scabrum) расте под брези (Betula), има белезникави до сивкави пори, ненапукана гугла и месо, което не почернява. Горчивата манатарка (Tylopilus felleus) има мрежесто пънче, пори, които порозовяват с възрастта, бяло непочерняващо месо и силно горчив вкус.",
+        "notes": "Плодните тела съдържат кроциподин — бензотрополонов пигмент. Включена е като уязвим вид (Vulnerable) в националния червен списък на Чехия и се смята за рядка или застрашена в голяма част от Северна и Централна Европа."
+      },
+      "cs": {
+        "description": "Vzácnější, teplomilná ektomykorhizní hřibovitá houba původní v mírné a jižní Evropě, rozšířená od Británie a Francie přes střední a jižní Evropu na východ až po Kavkaz. Roste na zemi v teplých listnatých lesích, na okrajích lesů a lesních pasekách, především v symbióze s opadavými duby.",
+        "cap": "Klobouk má v průměru 4–15 cm (ojediněle dosahuje 18–20 cm), zpočátku je polokulovitý, poté se rozprostírá do klenutého a nakonec polštářovitého až plochého tvaru s tupým okrajem. Pokožka mírně přesahuje přes rourky zhruba o 1 mm. Suchý, sametový až matný povrch je v mládí jasně žlutý, citronově žlutý nebo okrově žlutý, stářím tmavne do žlutohnědé, olivově okrové nebo kaštanově hnědé barvy a po otlačení tmavne. V dospělosti a za suchého počasí pokožka charakteristicky rozpraskává na nepravidelná mnohoúhelníková políčka, čímž odhaluje světlejší dužninu pod sebou.",
+        "hymenium": "Rourky jsou 1,5–2,5 cm vysoké, přirostlé až úzce připojené nebo u třeně vykrojené a snadno oddělitelné od dužniny klobouku; v mládí jsou jasně citronově žluté až sírově žluté, stářím špinavě olivově žluté nebo našedlé. Póry jsou drobné (0,3–0,5 mm), okrouhlé až mírně hranaté, nejprve jasně citronově žluté a po otlačení se zbarvují červenohnědě, purpurově hnědě až hnědočerně. Bazidie jsou čtyřvýtrusné a kyjovité (18–35 × 5–9 µm), cystidy jsou lahvicovité až vřetenovité (20–55 × 4,5–11 µm) a přezky chybějí.",
+        "stipe": "Plný třeň je 5–15 cm vysoký (ojediněle až 20 cm) a 1,5–4 cm tlustý, v mládí kyjovitý nebo břichatý, později válcovitý až vřetenovitý a často zúžený směrem k bázi. Je bělavě žlutý až světle citronově žlutý nebo šafránově žlutý, podélně žebrovaný nebo rýhovaný a pokrytý drobnými okrově žlutými až nahnědlými či černohnědými zrnitými šupinkami, často uspořádanými podél žeber a někdy tvořícími řídkou nepravou síťku; povrch po doteku tmavne.",
+        "flesh": "Dužnina je v mládí pevná, v dospělých kloboucích měkne a ve třeni je tuhá a vláknitá; má bělavou až světle krémovou nebo slámově žlutou barvu. Na řezu nebo na vzduchu se zbarvuje narůžověle, lososově či červenofialově a poté pomalu tmavne do šedofialova až nakonec dočerna. Vůně je mírná a nevýrazná, chuť je mírná a příjemná. S chemickými činidly dužnina reaguje oranžově červeně s formalinem a světle zeleně se síranem železnatým.",
+        "sporePrint": "Výtrusný prach je okrový až olivově okrový. Bazidiospory jsou hladké, vřetenovité až mandlovité, o rozměrech 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomykorhizní druh vázaný především na opadavé duby (Quercus, zejména Q. robur), méně často na habr (Carpinus) nebo buk (Fagus). Roste jednotlivě nebo v malých skupinách na teplých, vápenitých, jílovitých nebo ulehlých hlinitých půdách v prosvětlených listnatých lesích, na lesních okrajích, pasekách a podél cest, přičemž horké a suché letní počasí snáší lépe než mnohé jiné hřibovité houby. Plodnice se objevují od června do září.",
+        "uses": "Jedlá po důkladné tepelné úpravě, ačkoli tuhé, vláknité třeně se obvykle odstraňují a upřednostňují se mladé klobouky; podobně jako ostatní kozáky může v syrovém nebo nedostatečně tepelně upraveném stavu způsobit zažívací potíže. Lze ji připravovat čerstvou, nakládat nebo sušit, přičemž při sušení černá. Protože je na velké části Evropy vzácná a místy ohrožená, doporučuje se ponechávat ji v přírodě bez sběru.",
+        "confusion": "Kozák habrový (Leccinellum pseudoscabrum) může mít rovněž rozpraskaný, důlkatý klobouk a tmavnoucí dužninu, váže se však na habr (Carpinus) a má bělavé až našedlé, nikoli jasně žluté póry. Leccinellum lepidum a Leccinellum corsicum mají tmavší hnědé klobouky s malým nebo žádným podílem žluté barvy, vážou se na středomořské stálezelené duby nebo cisty (Cistus) a plodí hlavně na podzim a v zimě. Druhy rodu Butyriboletus mají rovněž žluté póry a nažloutlé třeně, nesou však na třeni pravou jemnou síťku místo zrnitých šupinek a modrají místo růžovofialového až černého zbarvení. Kozák březový (Leccinum scabrum) se váže na břízu (Betula), má bělavé až našedlé póry, nerozpraskaný klobouk a dužninu, která nečerná. Hřib žlučník (Tylopilus felleus) má síťkovaný třeň, póry stářím růžovějící, bílou nečernající dužninu a silně hořkou chuť.",
+        "notes": "Plodnice obsahují krocipodin, benzotropolonové barvivo. V českém národním červeném seznamu je uveden jako zranitelný druh (Vulnerable) a na velké části severní a střední Evropy je považován za vzácný nebo ohrožený."
+      },
+      "da": {
+        "description": "En ualmindelig, varmekrævende ektomykorrhizadannende rørhat hjemmehørende i det tempererede og sydlige Europa, udbredt fra Storbritannien og Frankrig gennem Central- og Sydeuropa mod øst til Kaukasus. Den vokser på jorden i varme løvskove, skovbryn og lysninger, hovedsageligt i samliv med løvfældende ege.",
+        "cap": "Hatten måler 4–15 cm i diameter (undtagelsesvis 18–20 cm) og er først halvkugleformet, siden hvælvet og til sidst pudeformet eller affladet. Randen er but, og hathuden rager en smule ud over rørene med omkring 1 mm. Den tørre, fløjlsagtige til matte overflade er som ung klart gul, citrongul eller okkergul, men mørkner med alderen til gulbrun, olivenokker eller kastanjebrun og bliver mørkere ved tryk. Ved modenhed og i tørt vejr sprækker hathuden karakteristisk op i uregelmæssige, mangekantede felter, så det lysere kød ses nedenunder.",
+        "hymenium": "Rørene er 1,5–2,5 cm lange, tilvoksede til smalt tilhæftede eller indbugtede omkring stokken og løsner sig let fra hatkødet; de er som unge klart citrongule til svovlgule og bliver med alderen snavset olivengule eller grålige. Porerne er meget fine (0,3–0,5 mm), afrundede til svagt kantede, først klart citrongule og ved tryk anløbende rødbrune, purpurbrune eller brunsorte. Basidierne er 4-sporede og kølleformede (18–35 × 5–9 µm), cystiderne er flaske- til tenformede (20–55 × 4,5–11 µm), og øskner mangler.",
+        "stipe": "Den faste stok er 5–15 cm høj (undtagelsesvis op til 20 cm) og 1,5–4 cm tyk, som ung kølleformet eller bugtet opsvulmet, senere cylindrisk til tenformet og ofte tilspidset mod basis. Den er hvidgul til blegt citrongul eller safrangul, længderibbet eller furet og dækket af fine okkergule til brunlige eller sortbrune kornede skæl, som ofte sidder langs ribberne og undertiden danner et løst falsk netværk; overfladen mørkner ved berøring.",
+        "flesh": "Kødet er fast som ungt, men bliver blødere i modne hatte og sejt og trævlet i stokken, og farven er hvidlig til blegt flødefarvet eller strågul. Ved gennemskæring eller i kontakt med luft rødmer det svagt rosa, laksefarvet eller rødviolet, før det langsomt mørkner til gråviolet og til sidst sortagtigt. Lugten er mild og ubetydelig, og smagen er mild og behagelig. Med kemiske reagenser farves kødet orangerødt med formalin og lysegrønt med jernsulfat.",
+        "sporePrint": "Sporeaftrykket er okkerfarvet til olivenokker. Basidiesporerne er glatte, ten- til mandelformede og måler 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomykorrhizadannende primært med løvfældende ege (Quercus, især Q. robur) og sjældnere med avnbøg (Carpinus) eller bøg (Fagus). Den vokser enkeltvis eller i små grupper på varme, kalkholdige, lerede eller faste muldjorde i solrige løvskove, skovbryn, lysninger og langs stier og tåler varmt, tørt sommervejr bedre end mange andre rørhatte. Frugtlegemerne fremkommer fra juni til september.",
+        "uses": "Spiselig efter grundig tilberedning, men de seje, trævlede stokke kasseres som regel, og unge hatte foretrækkes; ligesom andre skælrørhatte kan den give mave-tarmbesvær, hvis den spises rå eller utilstrækkeligt tilberedt. Den kan tilberedes frisk, syltes eller tørres, hvor den sortner under tørring. Da arten er ualmindelig og lokalt truet i store dele af Europa, anbefales det bredt at lade den stå urørt.",
+        "confusion": "Leccinellum pseudoscabrum kan ligeledes have en opsprækkende, grubet hat og mørknende kød, men danner mykorrhiza med Carpinus og har hvidlige til grålige frem for klart gule porer. Leccinellum lepidum og Leccinellum corsicum har mørkere brune hatte med lidt eller intet gult, vokser ved stedsegrønne middelhavsege eller Cistus og sætter især frugtlegemer om efteråret og vinteren. Arter i slægten Butyriboletus har også gule porer og gullige stokke, men bærer et ægte fint net på stokken i stedet for kornede skæl og blånner i stedet for at anløbe rosaviolet til sort. Leccinum scabrum er knyttet til Betula, har hvidlige til grålige porer, en hel hat og kød, der ikke sortner. Tylopilus felleus har netmønstret stok, porer der bliver rosa med alderen, hvidt kød som ikke sortner og en stærkt bitter smag.",
+        "notes": "Frugtlegemerne indeholder crocipodin, et benzotropolonpigment. Arten er opført som Sårbar (Vulnerable) på den tjekkiske nationale rødliste og regnes som ualmindelig eller truet i store dele af Nord- og Centraleuropa."
+      },
+      "de": {
+        "description": "Ein seltener, wärmeliebender ektomykorrhizabildender Röhrling, der im gemäßigten und südlichen Europa heimisch ist und von Großbritannien und Frankreich über Mittel- und Südeuropa ostwärts bis in den Kaukasus vorkommt. Er wächst auf dem Boden in warmen Laubwäldern, an Waldrändern und auf Lichtungen, hauptsächlich in Symbiose mit sommergrünen Eichen.",
+        "cap": "Der Hut hat einen Durchmesser von 4–15 cm (gelegentlich bis 18–20 cm), ist jung halbkugelig, breitet sich später gewölbt und schließlich polsterförmig oder verflacht aus und besitzt einen stumpfen Rand. Die Huthaut überragt die Röhren geringfügig um etwa 1 mm. Die trockene, samtige bis matte Oberfläche ist jung leuchtend gelb, zitronengelb oder ockergelb, dunkelt mit dem Alter zu gelbbraun, olivocker oder kastanienbraun nach und verfärbt sich auf Druck dunkler. Im Alter und bei trockenem Wetter reißt die Huthaut charakteristisch in unregelmäßige vieleckige Felder auf und legt das hellere Fleisch darunter frei.",
+        "hymenium": "Die Röhren sind 1,5–2,5 cm lang, angewachsen bis schmal angeheftet oder um den Stiel ausgebuchtet und leicht vom Hutfleisch ablösbar; jung sind sie leuchtend zitronengelb bis schwefelgelb, im Alter schmutzig olivgelb oder gräulich. Die Poren sind sehr fein (0,3–0,5 mm), rundlich bis leicht eckig, anfangs leuchtend zitronengelb und verfärben sich auf Druck rotbraun, purpurbraun oder braunschwarz. Die Basidien sind 4-sporig und keulig (18–35 × 5–9 µm), die Zystiden flaschenförmig bis spindelig (20–55 × 4,5–11 µm), und Schnallen fehlen.",
+        "stipe": "Der volle Stiel ist 5–15 cm hoch (gelegentlich bis 20 cm) und 1,5–4 cm dick, jung keulig oder bauchig verdickt, später zylindrisch bis spindelig und oft zur Basis hin verjüngt. Er ist weißlichgelb bis blass zitronengelb oder safrangelb, längsrippig oder gefurcht und mit feinen ockergelben bis bräunlichen oder schwarzbraunen körnigen Schüppchen besetzt, die häufig entlang der Rippen angeordnet sind und manchmal eine lockere Pseudonetzzeichnung bilden; bei Berührung dunkelt die Oberfläche nach.",
+        "flesh": "Das Fleisch ist jung fest, wird in reifen Hüten weicher und ist im Stiel zäh und faserig; es ist weißlich bis blass cremefarben oder strohgelb. Im Schnitt oder an der Luft läuft es rosa, lachsfarben oder rotviolett an, bevor es langsam grauviolett und schließlich schwärzlich nachdunkelt. Der Geruch ist mild und unauffällig, der Geschmack mild und angenehm. Mit chemischen Reagenzien verfärbt sich das Fleisch mit Formalin orangerot und mit Eisensulfat blassgrün.",
+        "sporePrint": "Das Sporenpulver ist ockerfarben bis olivocker. Die Basidiosporen sind glatt, spindelig bis mandelförmig und messen 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomykorrhizabildend vor allem mit sommergrünen Eichen (Quercus, insbesondere Q. robur), seltener mit Hainbuche (Carpinus) oder Buche (Fagus). Er wächst einzeln oder in kleinen Gruppen auf warmen, kalkhaltigen, tonigen oder verdichteten lehmigen Böden in lichten Laubwäldern, an Waldrändern, auf Lichtungen und an Wegrändern und verträgt heißes, trockenes Sommerwetter besser als viele andere Röhrlinge. Fruchtkörper erscheinen von Juni bis September.",
+        "uses": "Nach gründlichem Durchgaren essbar, wobei die zähen, faserigen Stiele meist verworfen und junge Hüte bevorzugt werden; wie andere Raufußröhrlinge kann er roh oder unzureichend gegart Magen-Darm-Beschwerden auslösen. Er lässt sich frisch zubereiten, einlegen oder trocknen, wobei er beim Trocknen schwärzt. Da er in weiten Teilen Europas selten und lokal gefährdet ist, wird allgemein empfohlen, ihn nicht zu sammeln.",
+        "confusion": "Der Hainbuchen-Raufußröhrling (Leccinellum pseudoscabrum) kann ebenfalls einen aufgerissenen, grubigen Hut und dunkelndes Fleisch aufweisen, ist jedoch an Hainbuche (Carpinus) gebunden und besitzt weißliche bis gräuliche statt leuchtend gelber Poren. Leccinellum lepidum und Leccinellum corsicum haben dunkler braune Hüte mit wenig oder gar keinem Gelbanteil, wachsen bei mediterranen immergrünen Eichen oder Zistrosen (Cistus) und fruchten hauptsächlich im Herbst und Winter. Arten der Gattung Butyriboletus teilen gelbe Poren und gelbliche Stiele, tragen aber ein echtes feines Stielnetz statt körniger Schüppchen und blauen statt sich rosaviolett bis schwarz zu verfärben. Der Gemeine Birkenpilz (Leccinum scabrum) ist an Birke (Betula) gebunden, hat weißliche bis gräuliche Poren, einen unaufgerissenen Hut und nicht schwärzendes Fleisch. Der Gemeine Gallenröhrling (Tylopilus felleus) besitzt einen genetzten Stiel, im Alter rosa werdende Poren, weißes, nicht schwärzendes Fleisch und einen stark bitteren Geschmack.",
+        "notes": "Die Fruchtkörper enthalten Crocipodin, ein Benzotropolon-Pigment. Auf der tschechischen Roten Liste wird die Art als gefährdet (Vulnerable) geführt und gilt in weiten Teilen Nord- und Mitteleuropas als selten oder bedroht."
+      },
+      "es": {
+        "description": "Boleto ectomicorrícico termófilo y poco común, nativo de la Europa templada y meridional, distribuido desde Gran Bretaña y Francia a través de Europa central y del sur hacia el este hasta el Cáucaso. Crece en el suelo de bosques cálidos de frondosas, lindes forestales y claros, principalmente asociado con robles caducifolios.",
+        "cap": "Con un diámetro de 4–15 cm (ocasionalmente hasta 18–20 cm), el sombrero es primero hemisférico, luego convexo y finalmente almohadillado o aplanado. El margen es obtuso, con una cutícula que sobresale ligeramente sobre los tubos alrededor de 1 mm. La superficie, seca y de aterciopelada a mate, es de color amarillo vivo, amarillo limón o amarillo ocre en los ejemplares jóvenes, oscureciéndose con la edad hacia pardo amarillento, ocre oliváceo o pardo castaño, y tornándose más oscura al roce. En la madurez y con tiempo seco, la cutícula se agrieta característicamente en placas poligonales irregulares que dejan ver la carne más pálida del interior.",
+        "hymenium": "Los tubos miden 1,5–2,5 cm de profundidad, son adnatos o estrechamente adheridos hasta deprimidos alrededor del pie, y se separan con facilidad de la carne del sombrero; son de color amarillo limón vivo a amarillo azufre de jóvenes, volviéndose amarillo oliváceo sucio o grisáceos con la edad. Los poros son diminutos (0,3–0,5 mm), redondeados a ligeramente angulosos, amarillo limón vivo al principio y virando a pardo rojizo, pardo purpúreo o pardo negruzco al presionarlos. Los basidios son tetraspóricos y claviformes (18–35 × 5–9 µm), los cistidios son lageniformes a fusiformes (20–55 × 4,5–11 µm) y carece de fíbulas.",
+        "stipe": "El pie, macizo, mide 5–15 cm de altura (ocasionalmente hasta 20 cm) y 1,5–4 cm de grosor; es claviforme o ventrudo-engrosado de joven y luego cilíndrico a fusiforme, a menudo atenuado hacia la base. Es de color amarillo blanquecino a amarillo limón pálido o amarillo azafrán, longitudinalmente acanalado o acostillado, y está cubierto de finas escamillas granulosas (escabrosidades) de color amarillo ocre a pardusco o pardo negruzco, a menudo alineadas sobre las costillas y formando a veces un pseudoretículo laxo; la superficie se oscurece al manipularla.",
+        "flesh": "Firme de joven, más blanda en los sombreros maduros y dura y fibrosa en el pie, la carne es blanquecina a crema pálido o amarillo pajizo. Al corte o al contacto con el aire vira a rosado, salmón o rojo violáceo, para luego oscurecerse lentamente a gris violáceo y finalmente a negruzco. El olor es suave e indistinto y el sabor es suave y agradable. Con reactivos químicos, la carne se tiñe de rojo anaranjado con formol y de verde pálido con sulfato ferroso.",
+        "sporePrint": "La esporada es de color ocre a ocre oliváceo. Las basidiosporas son lisas, fusiformes a amigdaliformes, y miden 12–18 × 5–7,5 µm.",
+        "habitat": "Ectomicorrícico principalmente con robles caducifolios (Quercus, especialmente Q. robur) y con menor frecuencia con carpe (Carpinus) o haya (Fagus). Crece aislado o en pequeños grupos sobre suelos cálidos, calcáreos, arcillosos o francos compactados en bosques caducifolios soleados, lindes, claros y bordes de caminos, tolerando el verano caluroso y seco mejor que muchos otros boletos. Los cuerpos fructíferos aparecen de junio a septiembre.",
+        "uses": "Comestible tras una cocción prolongada, aunque los pies duros y fibrosos suelen desecharse y se prefieren los sombreros jóvenes; al igual que otros boletos de pie escabroso, puede causar trastornos gastrointestinales si se consume crudo o poco cocinado. Puede prepararse fresco, encurtido o seco, ennegreciéndose al secarse. Dado que es poco común y está localmente amenazado en gran parte de Europa, se recomienda ampliamente no recolectarlo.",
+        "confusion": "Leccinellum pseudoscabrum también puede tener un sombrero agrietado y abollado y carne que se oscurece, pero se asocia con Carpinus y tiene poros blanquecinos a grisáceos en lugar de amarillo vivo. Leccinellum lepidum y Leccinellum corsicum presentan sombreros pardo más oscuros con poco o nada de amarillo, se asocian con quercíneas perennifolias mediterráneas o Cistus y fructifican sobre todo en otoño e invierno. Las especies de Butyriboletus comparten los poros amarillos y los pies amarillentos, pero poseen un verdadero retículo fino en el pie en lugar de escabrosidades granulosas y azulean en vez de virar de rosa violáceo a negro. Leccinum scabrum se asocia con Betula, tiene poros blanquecinos a grisáceos, sombrero no agrietado y carne que no ennegrece. Tylopilus felleus tiene el pie reticulado, poros que se vuelven rosados con la edad, carne blanca que no ennegrece y sabor intensamente amargo.",
+        "notes": "Los cuerpos fructíferos contienen crocipodina, un pigmento benzotropolónico. Figura como Vulnerable en la Lista Roja nacional de la República Checa y se considera poco común o amenazado en gran parte de Europa septentrional y central."
+      },
+      "et": {
+        "description": "Haruldane soojalembene ektomükoriisat moodustav puravik, mis on levinud parasvöötme- ja Lõuna-Euroopas Suurbritanniast ja Prantsusmaast üle Kesk- ja Lõuna-Euroopa itta kuni Kaukaasiani. Kasvab maapinnal soojades laialehistes metsades, metsaservadel ja lagendikel, peamiselt heitlehiste tammede all.",
+        "cap": "Kübar on 4–15 cm (harva kuni 18–20 cm) lai, algul poolkerajas, seejärel kumer ning lõpuks padjakujuline või lame. Kübara serv on tömp ja kübaranahk ulatub umbes 1 mm üle torukeste. Kuiv, sametine kuni matt pind on noorelt erekollane, sidrunkollane või ookerkollane, vananedes tumeneb kollakaspruuniks, oliivookriks või kastanpruuniks ning muutub muljumiskohtades tumedamaks. Küpsena ja kuiva ilmaga praguneb kübaranahk iseloomulikult ebakorrapärasteks hulknurkseteks laikudeks, paljastades alt heledama seeneliha.",
+        "hymenium": "Torukesed on 1,5–2,5 cm pikad, jalale kitsalt külge kasvanud või jala ümber nõgusad ning kübara seenelihast kergesti eraldatavad; noorelt on need eresidrunikollased kuni väävelkollased, vananedes muutuvad määrdunud oliivkollaseks või hallikaks. Poorid on pisikesed (0,3–0,5 mm), ümarad kuni kergelt nurgelised, algul eresidrunikollased ja muljumisel punakaspruuniks, lillakaspruuniks või pruunikasmustaks muutuvad. Basiidid on 4-eoselised ja nuikujulised (18–35 × 5–9 µm), tsüstiidid pudeljad kuni värtnajad (20–55 × 4,5–11 µm) ning pandlad puuduvad.",
+        "stipe": "Täis jalg on 5–15 cm pikk (harva kuni 20 cm) ja 1,5–4 cm jäme, noorelt nuikujuline või kõhukalt paisunud, hiljem silindriline kuni värtnajas ning aheneb sageli aluse poole. See on valkjaskollane kuni kahvatusidrunikollane või safrankollane, pikisuunas ribiline või vaoline ning kaetud peente ookerkollaste, pruunikate või mustjaspruunide teraliste soomustega, mis paiknevad sageli piki ribisid ja moodustavad kohati hõreda võrkja mustri; puudutamisel pind tumeneb.",
+        "flesh": "Seeneliha on noorelt tugev, muutub küpses kübaras pehmemaks ning on jalas sitke ja kiuline; värvuselt on see valkjas kuni kahvatukreemjas või õlgkollane. Lõikekohal või õhuga kokku puutudes värvub see roosakaks, lõheroosaks või punakasvioletseks ning tumeneb seejärel aeglaselt hallikasvioletseks ja lõpuks mustjaks. Lõhn on nõrk ja eristamatu, maitse mahe ja meeldiv. Keemiliste reagentidega värvub seeneliha formaliiniga oranžpunaseks ja raudsulfaadiga kahvaturoheliseks.",
+        "sporePrint": "Eosetolm on ookerjas kuni oliivookerjas. Basidioospoorid on siledad, värtnajad kuni mandlikujulised, mõõtmetega 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomükoriisat moodustav peamiselt heitlehiste tammedega (Quercus, eriti Q. robur), harvem valgepöögi (Carpinus) või pöögiga (Fagus). Kasvab üksikult või väikeste rühmadena soojadel lubjarikastel, savikatel või tihenenud liivsavimuldadel päikeselistes lehtmetsades, metsaservadel, lagendikel ja radade ääres, taludes kuuma ja kuiva suveilma paremini kui paljud teised puravikud. Viljakehad ilmuvad juunist septembrini.",
+        "uses": "Pärast põhjalikku kuumtöötlemist söödav, kuigi sitked ja kiulised jalad jäetakse tavaliselt kõrvale ning eelistatakse noori kübaraid; nagu teisedki karejalgsed puravikud, võib see toorelt või pooltoorelt söömisel põhjustada seedehäireid. Seda saab valmistada värskelt, marineerida või kuivatada, kusjuures kuivatamisel see mustub. Kuna liik on suures osas Euroopas haruldane ja paiguti ohustatud, soovitatakse laialdaselt seda korjamata jätta.",
+        "confusion": "Leccinellum pseudoscabrum võib samuti olla pragunenud ja lohkliku kübaraga ning tumeneva seenelihaga, kuid on seotud valgepöögiga (Carpinus) ja selle poorid on valkjad kuni hallikad, mitte erekollased. Liikidel Leccinellum lepidum ja Leccinellum corsicum on tumedam pruun kübar vähese kollasega või ilma selleta, need on seotud Vahemere igihaljaste tammede või kiviroosikutega (Cistus) ning viljuvad peamiselt sügisel ja talvel. Perekonna Butyriboletus liikidel on samuti kollased poorid ja kollakas jalg, kuid nende jalal on teraliste soomuste asemel tõeline peen võrgustik ning seeneliha sinetub, mitte ei muutu roosakasvioletsest mustaks. Kasepuravik (Leccinum scabrum) on seotud kaskedega (Betula), selle poorid on valkjad kuni hallikad, kübar ei pragune ja seeneliha ei mustu. Sapipuravikul (Tylopilus felleus) on võrkjas jalg, vananedes roosakaks muutuvad poorid, valge mittemustuv seeneliha ja tugevalt kibe maitse.",
+        "notes": "Viljakehad sisaldavad bensotropoloonpigmenti krokipodiini. Tšehhi riiklikus punases nimestikus on liik arvatud ohualtiks (Vulnerable) ning suures osas Põhja- ja Kesk-Euroopas peetakse seda haruldaseks või ohustatuks."
+      },
+      "fa": {
+        "description": "قارچ بولتی اکتومیکوریز، گرمادوست و نسبتاً کمیاب بومی اروپای معتدل و جنوبی است که گسترهٔ پراکنش آن از بریتانیا و فرانسه از طریق اروپای مرکزی و جنوبی به‌سوی شرق تا قفقاز امتداد می‌یابد. بر روی خاک در جنگل‌های گرم پهن‌برگ، حاشیهٔ جنگل‌ها و فضاهای باز جنگلی، عمدتاً در همزیستی با بلوط‌های خزان‌دار می‌روید.",
+        "cap": "کلاهک به قطر ۴–۱۵ سانتی‌متر (گاهی تا ۱۸–۲۰ سانتی‌متر)، در آغاز نیم‌کروی است و سپس به شکل محدب و در نهایت بالشتکی یا تخت باز می‌شود و لبه‌ای کند دارد. پوستک کلاهک در لبه حدود ۱ میلی‌متر اندکی از لوله‌ها فراتر می‌آید. سطح خشک و مخملی تا مات آن در جوانی زرد روشن، زرد لیمویی یا زرد اخرایی است و با افزایش سن به زرد قهوه‌ای، اخرایی زیتونی یا قهوه‌ای بلوطی تیره می‌شود و در محل کوبیدگی تیره‌تر می‌گردد. در بلوغ و هوای خشک، پوستک به‌طور مشخص به تکه‌های چندضلعی نامنظم ترک می‌خورد و گوشت کم‌رنگ‌تر زیر آن را نمایان می‌سازد.",
+        "hymenium": "لوله‌ها به عمق ۱٫۵–۲٫۵ سانتی‌متر، چسبیده تا با اتصال باریک یا در پیرامون ساقه فرورفته‌اند و به‌آسانی از گوشت کلاهک جدا می‌شوند؛ در جوانی زرد لیمویی روشن تا زرد گوگردی‌اند و با افزایش سن زرد زیتونی کدر یا مایل به خاکستری می‌شوند. روزنه‌ها بسیار ریز (۰٫۳–۰٫۵ میلی‌متر)، گرد تا اندکی زاویه‌دار، در آغاز زرد لیمویی روشن‌اند و در اثر کوبیدگی به قهوه‌ای مایل به قرمز، قهوه‌ای ارغوانی یا سیاه قهوه‌ای تغییر رنگ می‌دهند. بازیدی‌ها ۴هاگی و گرزشکل‌اند (۱۸–۳۵ × ۵–۹ میکرومتر)، سیستیدها بطری‌شکل تا دوکی‌اند (۲۰–۵۵ × ۴٫۵–۱۱ میکرومتر) و اتصالات قلاب‌مانند وجود ندارد.",
+        "stipe": "ساقهٔ توپر ۵–۱۵ سانتی‌متر بلندی (گاهی تا ۲۰ سانتی‌متر) و ۱٫۵–۴ سانتی‌متر ضخامت دارد؛ در جوانی گرزشکل یا شکم‌دار و متورم است و سپس استوانه‌ای تا دوکی می‌شود و اغلب به‌سوی پایه باریک می‌گردد. رنگ آن زرد مایل به سفید تا زرد لیمویی کم‌رنگ یا زرد زعفرانی است، شیارها یا دنده‌های طولی دارد و با فلس‌های دانه‌ای ظریف (زبری‌ها) به رنگ زرد اخرایی تا قهوه‌ای یا قهوه‌ای مایل به سیاه پوشیده شده که اغلب در امتداد دنده‌ها ردیف شده‌اند و گاهی شبکه‌ای کاذب و سست پدید می‌آورند؛ سطح آن در محل لمس تیره می‌شود.",
+        "flesh": "گوشت در جوانی سفت است و در کلاهک‌های بالغ نرم‌تر و در ساقه سفت و رشته‌ای می‌شود؛ رنگ آن سفید مایل به کرم کم‌رنگ یا زرد کاهی است. هنگام برش یا در معرض هوا ابتدا ته‌رنگ صورتی، سالمونی یا بنفش مایل به قرمز می‌گیرد و سپس به‌آرامی به بنفش خاکستری و سرانجام مایل به سیاه تیره می‌شود. بوی آن ملایم و نامشخص و طعمش ملایم و خوشایند است. در واکنش با معرف‌های شیمیایی، گوشت با فرمالین نارنجی مایل به قرمز و با سولفات آهن سبز کم‌رنگ می‌شود.",
+        "sporePrint": "نقش هاگ اخرایی تا اخرایی زیتونی است. بازیدیوسپورها صاف، دوکی تا بادامی‌شکل و به اندازهٔ ۱۲–۱۸ × ۵–۷٫۵ میکرومتر هستند.",
+        "habitat": "عمدتاً با بلوط‌های خزان‌دار (Quercus، به‌ویژه Q. robur) و با فراوانی کمتر با ممرز (Carpinus) یا راش (Fagus) همزیستی اکتومیکوریز دارد. به‌صورت منفرد یا در گروه‌های کوچک بر روی خاک‌های گرم، آهکی، رسی یا لومی فشرده در جنگل‌های خزان‌دار آفتاب‌گیر، حاشیهٔ جنگل‌ها، فضاهای باز و کنار مسیرها می‌روید و هوای گرم و خشک تابستان را بهتر از بسیاری دیگر از بولت‌ها تحمل می‌کند. اندام‌های بارده از ژوئن تا سپتامبر ظاهر می‌شوند.",
+        "uses": "پس از پخت کامل خوراکی است، هرچند ساقه‌های سفت و رشته‌ای معمولاً دور انداخته می‌شوند و کلاهک‌های جوان ترجیح داده می‌شوند؛ همانند دیگر بولت‌های ساقه‌زبر، اگر خام یا نیم‌پز مصرف شود می‌تواند موجب ناراحتی گوارشی گردد. می‌توان آن را تازه پخت، ترشی انداخت یا خشک کرد که هنگام خشک شدن سیاه می‌شود. از آنجا که در بخش بزرگی از اروپا کمیاب و به‌طور محلی در معرض تهدید است، به‌طور گسترده توصیه می‌شود که چیده نشود.",
+        "confusion": "Leccinellum pseudoscabrum نیز ممکن است کلاهک ترک‌خورده و فرورفته و گوشت تیره‌شونده داشته باشد، اما با ممرز (Carpinus) همزیست است و به‌جای روزنه‌های زرد روشن، روزنه‌های سفید مایل به خاکستری دارد. Leccinellum lepidum و Leccinellum corsicum کلاهک‌های قهوه‌ای تیره‌تر با اندکی رنگ زرد یا بی‌رنگ زرد دارند، با بلوط‌های همیشه‌سبز مدیترانه‌ای یا سیستوس (Cistus) همزیست‌اند و عمدتاً در پاییز و زمستان بار می‌دهند. گونه‌های Butyriboletus در روزنه‌های زرد و ساقه‌های مایل به زرد مشترک‌اند، اما بر روی ساقه به‌جای فلس‌های دانه‌ای، شبکهٔ ظریف واقعی دارند و به‌جای تغییر رنگ از بنفش صورتی به سیاه، آبی می‌شوند. Leccinum scabrum با غان (Betula) همزیست است، روزنه‌های سفید مایل به خاکستری، کلاهک ترک‌نخورده و گوشتی دارد که سیاه نمی‌شود. Tylopilus felleus ساقه‌ای شبکه‌دار، روزنه‌هایی که با افزایش سن صورتی می‌شوند، گوشت سفید بدون سیاه‌شدن و طعمی به‌شدت تلخ دارد.",
+        "notes": "اندام‌های بارده حاوی کروسیپودین، یک رنگ‌دانهٔ بنزوتروپولون، هستند. در فهرست سرخ ملی جمهوری چک در ردهٔ آسیب‌پذیر (Vulnerable) ثبت شده است و در بخش بزرگی از اروپای شمالی و مرکزی کمیاب یا در معرض تهدید به‌شمار می‌رود."
+      },
+      "fi": {
+        "description": "Harvinainen, lämpöä suosiva ektomykorritsainen tatti, joka esiintyy lauhkeassa ja eteläisessä Euroopassa Britanniasta ja Ranskasta Keski- ja Etelä-Euroopan kautta itään Kaukasukselle asti. Se kasvaa maassa lämpimissä lehtimetsissä, metsänreunoilla ja aukioilla, pääasiassa kesävihantien tammien seuralaisena.",
+        "cap": "Lakki on läpimitaltaan 4–15 cm (harvoin 18–20 cm), nuorena puolipallomainen, myöhemmin kupera ja lopulta tyynymäinen tai laakea. Reuna on tylppä, ja pintakelmu ulottuu noin 1 mm pillistön yli. Kuiva, samettinen tai himmeä pinta on nuorena kirkkaankeltainen, sitruunankeltainen tai okrankeltainen, tummuu vanhemmiten keltaisenruskeaksi, oliivinokraiseksi tai kastanjanruskeaksi ja tummuu myös kolhiintuneista kohdista. Vanhemmiten ja kuivalla säällä pintakelmu halkeilee luonteenomaisesti epäsäännöllisiksi monikulmaisiksi ruuduiksi paljastaen alta vaaleamman mallon.",
+        "hymenium": "Pillistö on 1,5–2,5 cm paksu, jalkaan kapeasti kiinnittynyt tai jalan ympäriltä kuopalla ja irtoaa helposti lakin mallosta; nuorena se on kirkkaan sitruunankeltainen tai rikinkeltainen, mutta muuttuu vanhemmiten likaiseksi oliivinkeltaiseksi tai harmahtavaksi. Pillit ovat hyvin pieniä (0,3–0,5 mm), pyöreähköjä tai hieman kulmikkaita, aluksi kirkkaan sitruunankeltaisia ja tummuvat kosketuksesta punertavanruskeiksi, purppuranruskeiksi tai ruskeanmustiksi. Basidiot ovat 4-itiöisiä ja nuijamaisia (18–35 × 5–9 µm), kystidit pullomaisia tai sukkulamaisia (20–55 × 4,5–11 µm), ja sinkilät puuttuvat.",
+        "stipe": "Täyteinen jalka on 5–15 cm korkea (harvoin jopa 20 cm) ja 1,5–4 cm paksu, nuorena nuijamainen tai pullean tynnyrimäinen, myöhemmin lieriömäinen tai sukkulamainen ja usein tyveä kohti kapeneva. Se on valkeahkankeltainen, vaalean sitruunankeltainen tai sahraminkeltainen, pitkittäisharjuinen tai -uurteinen ja kauttaaltaan hienojen okrankeltaisten, ruskehtavien tai mustanruskeiden jyväsmäisten suomujen peittämä; suomut asettuvat usein harjujen suuntaisesti ja muodostavat toisinaan harvaa verkkomaista kuviointia, ja pinta tummuu kosketuksesta.",
+        "flesh": "Malto on nuorena kiinteää, pehmenee vanhoissa lakeissa ja on jalassa sitkeää ja säikeistä; väriltään se on valkeahkoa, vaaleankermanväristä tai oljenkeltaista. Leikkauspinnassa ja ilman kanssa kosketuksiin joutuessaan se punertuu vaaleanpunaiseksi, lohenpunaiseksi tai punavioletiksi ja tummuu sitten hitaasti harmaanvioletiksi ja lopulta mustahkoksi. Haju on mieto ja huomaamaton, maku mieto ja miellyttävä. Kemiallisissa reaktioissa malto värjäytyy formaliinilla oranssinpunaiseksi ja rautasulfaatilla vaaleanvihreäksi.",
+        "sporePrint": "Itiöpöly on okrankeltaista tai oliivinokraista. Basidioitiöt ovat sileitä, sukkulamaisia tai mantelinmuotoisia, kooltaan 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomykorritsasieni, joka elää pääasiassa kesävihantien tammien (Quercus, erityisesti Q. robur) ja harvemmin valkopyökin (Carpinus) tai pyökin (Fagus) kanssa. Se kasvaa yksittäin tai pieninä ryhminä lämpimillä kalkkipitoisilla, savisilla tai tiiviillä hiesumailla valoisissa lehtimetsissä, metsänreunoilla, aukioilla ja polkujen varsilla, ja sietää kuumaa ja kuivaa kesäsäätä paremmin kuin monet muut tatit. Itiöemiä esiintyy kesäkuusta syyskuuhun.",
+        "uses": "Syötävä perusteellisesti kypsennettynä, joskin sitkeä ja säikeinen jalka yleensä hylätään ja nuoria lakkeja suositaan; muiden lehmäntattien tavoin se voi aiheuttaa vatsavaivoja raakana tai huonosti kypsennettynä syötynä. Sitä voidaan valmistaa tuoreena, marinoida tai kuivata, jolloin se mustuu. Koska laji on harvinainen ja paikallisesti uhanalainen suuressa osassa Eurooppaa, sen keräämättä jättämistä suositellaan laajasti.",
+        "confusion": "Leccinellum pseudoscabrum voi myös olla halkeileva- ja kuoppapintainen ja tummuvamaltonen, mutta se kasvaa valkopyökin (Carpinus) seurassa ja sen pillit ovat valkeahkoja tai harmahtavia eivätkä kirkkaankeltaisia. Leccinellum lepidum ja Leccinellum corsicum ovat lakiltaan tummemman ruskeita ilman keltaista sävyä tai vain vähäisin keltaisin sävyin, ne kasvavat Välimeren alueen ainavihantien tammien tai kistusten (Cistus) seurassa ja tuottavat itiöemiä pääasiassa syksyllä ja talvella. Butyriboletus-lajeilla on myös keltaiset pillit ja kellertävä jalka, mutta niiden jalassa on aito hieno verkkokuvio jyväsmäisten suomujen sijaan ja malto sinistyy punaviolettiin ja mustaan tummumisen asemesta. Lehmäntatti (Leccinum scabrum) kasvaa koivujen (Betula) seurassa, sen pillit ovat valkeahkoja tai harmahtavia, lakki ei halkeile eikä malto mustu. Sappitatilla (Tylopilus felleus) on verkkokuvioinen jalka, vanhemmiten vaaleanpunaisiksi muuttuvat pillit, valkoinen tummumaton malto ja voimakkaan karvas maku.",
+        "notes": "Itiöemät sisältävät krokipodiinia, joka on bentsotropolonipigmentti. Laji on luokiteltu Tšekin kansallisessa punaisessa listassa vaarantuneeksi (Vulnerable), ja sitä pidetään harvinaisena tai uhanalaisena suuressa osassa Pohjois- ja Keski-Eurooppaa."
+      },
+      "fr": {
+        "description": "Un bolet ectomycorhizien thermophile et peu commun, originaire d'Europe tempérée et méridionale, réparti de la Grande-Bretagne et de la France à travers l'Europe centrale et méridionale vers l'est jusqu'au Caucase. Il pousse au sol dans les bois feuillus chauds, les lisières et les clairières, principalement en association avec les chênes caducifoliés.",
+        "cap": "Mesurant 4–15 cm de diamètre (atteignant parfois 18–20 cm), le chapeau est d'abord hémisphérique avant de devenir convexe puis pulviné ou aplani, avec une marge obtuse. La cuticule déborde légèrement les tubes d'environ 1 mm. Sa surface sèche, veloutée à mate, est jaune vif, jaune citron ou jaune ocre chez les jeunes sujets, fonçant avec l'âge vers le brun-jaune, l'ocre olivâtre ou le brun châtain, et s'assombrissant au froissement. À maturité et par temps sec, la cuticule se craquelle de façon caractéristique en plaques polygonales irrégulières, laissant apparaître la chair plus pâle en dessous.",
+        "hymenium": "Les tubes mesurent 1,5–2,5 cm de longueur, sont adnés à étroitement attachés ou déprimés autour du pied, et facilement séparables de la chair du chapeau ; ils sont jaune citron vif à jaune soufre dans la jeunesse, devenant jaune olivâtre terne ou grisâtres avec l'âge. Les pores sont minuscules (0,3–0,5 mm), arrondis à légèrement anguleux, jaune citron vif au début et virant au brun rougeâtre, brun violacé ou brun noirâtre au froissement. Les basides sont tétrasporiques et clavées (18–35 × 5–9 µm), les cystides sont lagéniformes à fusiformes (20–55 × 4,5–11 µm) et les boucles sont absentes.",
+        "stipe": "Le pied plein mesure 5–15 cm de hauteur (parfois jusqu'à 20 cm) et 1,5–4 cm d'épaisseur ; il est clavé ou ventru-renflé dans la jeunesse, devenant cylindrique à fusiforme et souvent atténué vers la base. Il est jaune blanchâtre à jaune citron pâle ou jaune safran, longitudinalement côtelé ou sillonné, et couvert de fines granulations écailleuses jaune ocre à brunâtres ou brun noirâtre, souvent alignées le long des côtes et formant parfois un pseudo-réseau lâche ; sa surface fonce à la manipulation.",
+        "flesh": "Ferme dans la jeunesse, la chair devient plus molle dans les chapeaux matures tout en restant tenace et fibreuse dans le pied ; elle est blanchâtre à crème pâle ou jaune paille. À la coupe ou à l'air, elle rosit, prend une teinte saumon ou rouge violacé avant de foncer lentement vers le gris-violet puis le noirâtre. L'odeur est faible et indistincte, et la saveur est douce et agréable. Avec les réactifs chimiques, la chair vire au rouge orangé avec le formol et au vert pâle avec le sulfate ferreux.",
+        "sporePrint": "La sporée est ocre à ocre olivâtre. Les basidiospores sont lisses, fusiformes à amygdaliformes, et mesurent 12–18 × 5–7,5 µm.",
+        "habitat": "Espèce ectomycorhizienne principalement associée aux chênes caducifoliés (Quercus, notamment Q. robur), plus rarement au charme (Carpinus) ou au hêtre (Fagus). Elle pousse isolément ou en petits groupes sur sols chauds, calcaires, argileux ou limoneux compactés, dans les forêts feuillues ensoleillées, les lisières, les clairières et le long des sentiers, tolérant mieux les étés chauds et secs que nombre d'autres bolets. Les sporophores apparaissent de juin à septembre.",
+        "uses": "Comestible après cuisson complète, bien que les pieds tenaces et fibreux soient généralement écartés et que les jeunes chapeaux soient préférés ; comme d'autres bolets à pied rude, il peut provoquer des troubles gastro-intestinaux s'il est consommé cru ou insuffisamment cuit. Il peut être cuisiné frais, mariné ou séché, noircissant au séchage. Comme il est peu commun et localement menacé dans une grande partie de l'Europe, il est largement recommandé de le laisser sur place.",
+        "confusion": "Le bolet des charmes (Leccinellum pseudoscabrum) peut également présenter un chapeau craquelé et cabossé ainsi qu'une chair noircissante, mais il est associé au charme (Carpinus) et possède des pores blanchâtres à grisâtres plutôt que jaune vif. Leccinellum lepidum et Leccinellum corsicum ont des chapeaux brun plus foncé avec peu ou pas de jaune, s'associent aux chênes sempervirents méditerranéens ou aux cistes (Cistus) et fructifient surtout en automne et en hiver. Les espèces du genre Butyriboletus partagent des pores jaunes et des pieds jaunâtres, mais portent un véritable réseau fin sur le pied au lieu de granulations écailleuses et bleuissent au lieu de virer au rose violacé puis au noir. Le bolet rude (Leccinum scabrum) est associé au bouleau (Betula), possède des pores blanchâtres à grisâtres, un chapeau non craquelé et une chair qui ne noircit pas. Le bolet de fiel (Tylopilus felleus) présente un pied réticulé, des pores devenant roses avec l'âge, une chair blanche non noircissante et une saveur très amère.",
+        "notes": "Les sporophores contiennent de la crocipodine, un pigment benzotropolonique. L'espèce est classée comme vulnérable (Vulnerable) sur la liste rouge nationale tchèque et est considérée comme peu commune ou menacée dans une grande partie de l'Europe du Nord et centrale."
+      },
+      "he": {
+        "description": "פטריית גושית אקטומיקוריזית אוהבת חום ולא שכיחה, שמקורה באירופה הממוזגת והדרומית, ומשתרעת מבריטניה ומצרפת דרך מרכז אירופה ודרומה מזרחה עד לקווקז. היא גדלה על הקרקע ביערות רחבי עלים חמים, בשולי יער ובקרחות יער, בעיקר בשותפות עם אלונים נשירים.",
+        "cap": "קוטר הכובע 4–15 cm (ולעיתים מגיע ל-18–20 cm); בתחילה הוא חצי-כדורי, בהמשך מתרחב לקמור ולבסוף נעשה כריתי או שטוח. שוליו קהים, והקרום שלהם בולט מעט מעבר לצינורות בכ-1 mm. פני השטח היבשים, הקטיפתיים עד עמומים, הם צהובים בהירים, צהובים-לימוניים או צהובים-אוכריים בצעירותם, מתכהים עם הגיל לחום-צהבהב, זית-אוכרי או חום-ערמוני, ומתכהים במקום הפגיעה. בבגרות ובמזג אוויר יבש הקרום נסדק באופן אופייני לקשקשים מצולעים בלתי סדירים, החושפים את הבשר הבהיר יותר שמתחתיו.",
+        "hymenium": "הצינורות בעומק 1.5–2.5 cm, מחוברים לרגל בחיבור רחב עד צר או שקועים סביבה, ונפרדים בקלות מבשר הכובע; צבעם צהוב-לימוני עז עד צהוב-גופריתי בצעירותם, והם נעשים צהובים-זיתיים עמומים או אפרפרים עם הגיל. הנקבוביות זעירות (0.3–0.5 mm), עגולות עד מעט מצולעות, בתחילה צהובות-לימוניות עזות ומכתימות במגע לחום-אדמדם, חום-סגלגל או חום-שחור. הבסידיות הן בעלות 4 נבגים ודמויות אלה (18–35 × 5–9 µm), הציסטידיות דמויות בקבוק עד כישוריות (20–55 × 4.5–11 µm), ואבזמי חיבור חסרים.",
+        "stipe": "הרגל המוצקה היא בגובה 5–15 cm (לעיתים עד 20 cm) ובעובי 1.5–4 cm, דמוית אלה או תפוחה בצעירותה, והופכת לגלילית עד כישורית ולעיתים קרובות הולכת ונעשית צרה כלפי הבסיס. צבעה לבן-צהבהב עד צהוב-לימוני חיוור או צהוב-זעפרני, היא מצולעת או מחורצת לאורכה ומכוסה קשקשים גרגיריים עדינים בצבע צהוב-אוכרי עד חום או חום-שחור המסודרים לעיתים קרובות לאורך הצלעות ויוצרים לעיתים דמוי-רשת רופפת; פני השטח מתכהים במגע.",
+        "flesh": "הבשר מוצק בצעירותו, מתרכך בכובעים בוגרים וקשה וסיבי ברגל, וצבעו לבנבן עד שמנת חיוור או צהוב-קש. בחיתוך או בחשיפה לאוויר הוא מסמיק לוורדרד, סלמון או סגול-אדמדם, ואז מתכהה בהדרגה לאפור-סגלגל ולבסוף לשחור. הריח עדין ובלתי מובהק והטעם עדין ונעים. במגע עם מגיבים כימיים הבשר מקבל גוון אדום-כתום עם פורמלין וירוק חיוור עם ברזל גופרתי.",
+        "sporePrint": "הדפס הנבגים אוכרי עד אוכרי-זיתי. נבגי הבסידיה חלקים, כישוריים עד דמויי שקד, וגודלם 12–18 × 5–7.5 µm.",
+        "habitat": "אקטומיקוריזית בעיקר עם אלונים נשירים (Quercus, ובמיוחד Q. robur), ולעיתים רחוקות יותר עם קרפינוס (Carpinus) או אשור (Fagus). היא גדלה ביחידות או בקבוצות קטנות על קרקעות חמות, גירניות, חרסיתיות או חמרה מהודקת ביערות נשירים מוארי שמש, בשולי יער, בקרחות יער ולאורך שבילים, ועמידה למזג אוויר קייצי חם ויבש טוב יותר ממיני גושיות רבים אחרים. גופי הפרי מופיעים מיוני עד ספטמבר.",
+        "uses": "אכילה לאחר בישול יסודי, אם כי את הרגליים הקשות והסיביות נוהגים להשליך ומעדיפים כובעים צעירים; כמו מיני גושיות מחוספסות רגל אחרים, היא עלולה לגרום להפרעות במערכת העיכול אם נאכלת נאה או מבושלת חלקית. ניתן לבשל אותה טרייה, לכבוש אותה או לייבש אותה, והיא משחירה בייבוש. מאחר שהיא לא שכיחה ומאוימת באופן מקומי בחלק גדול מאירופה, מומלץ בדרך כלל להשאירה ללא קטיף.",
+        "confusion": "ל-Leccinellum pseudoscabrum יכולים להיות גם כובע סדוק וגוממתי ובשר המתכהה, אך היא קשורה לקרפינוס (Carpinus) ונקבוביותיה לבנבנות עד אפרפרות ולא צהובות עזות. ל-Leccinellum lepidum ול-Leccinellum corsicum כובעים חומים כהים יותר כמעט ללא צהוב, הם קשורים לאלונים ירוקי-עד ים-תיכוניים או ללוטם (Cistus), ומניבים גופי פרי בעיקר בסתיו ובחורף. מיני Butyriboletus חולקים נקבוביות צהובות ורגליים צהבהבות, אך נושאים רשת עדינה אמיתית על הרגל במקום קשקשים גרגיריים ומכחילים במקום להאדים-להסגיל עד שחור. Leccinum scabrum קשורה לשדר (Betula), בעלת נקבוביות לבנבנות עד אפרפרות, כובע שאינו סדוק ובשר שאינו משחיר. ל-Tylopilus felleus רגל מרושתת, נקבוביות המתוורדות עם הגיל, בשר לבן שאינו משחיר וטעם מר עז.",
+        "notes": "גופי הפרי מכילים קרוציפודין, פיגמנט מסוג בנזוטרופולון. המין מסווג כפגיע (Vulnerable) ברשימה האדומה הלאומית של צ'כיה ונחשב לא שכיח או מאוים בחלק גדול מצפון אירופה ומרכזה."
+      },
+      "hi": {
+        "description": "यह एक असामान्य, तापप्रिय और बाह्यकवकमूलीय (ectomycorrhizal) बोलेट मशरूम है, जो मूल रूप से समशीतोष्ण और दक्षिणी यूरोप में पाया जाता है तथा ब्रिटेन और फ्रांस से होकर मध्य और दक्षिणी यूरोप होते हुए पूर्व में कॉकेशस तक फैला है। यह गर्म चौड़ी पत्ती वाले जंगलों, वन किनारों और खुली जगहों में जमीन पर मुख्य रूप से पर्णपाती ओक के पेड़ों के साथ सहजीवन में उगता है।",
+        "cap": "टोपी का व्यास 4–15 cm (कभी-कभी 18–20 cm तक) होता है; यह शुरुआत में अर्धगोलाकार होती है, फिर फैलकर उत्तल और अंत में गद्देदार या चपटी हो जाती है। इसका किनारा भोथरा होता है और इसकी बाहरी झिल्ली नलिकाओं से लगभग 1 mm बाहर निकली रहती है। इसकी सूखी, मखमली से मैट सतह युवा अवस्था में चमकीले पीले, नींबू-पीले या गेरुआ-पीले रंग की होती है, जो उम्र बढ़ने पर पीले-भूरे, जैतूनी-गेरुए या अखरोटी-भूरे रंग की हो जाती है और चोट लगने पर अधिक गहरी पड़ जाती है। परिपक्व अवस्था और शुष्क मौसम में बाहरी झिल्ली विशेष रूप से अनियमित बहुभुजीय टुकड़ों में फट जाती है, जिससे नीचे का हल्का गूदा दिखाई देता है।",
+        "hymenium": "नलिकाएं 1.5–2.5 cm गहरी होती हैं, डंठल से संलग्न से संकीर्ण रूप से जुड़ी या उसके चारों ओर धंसी होती हैं, और टोपी के गूदे से आसानी से अलग हो जाती हैं; ये युवा अवस्था में चमकीले नींबू-पीले से गंधक-पीले रंग की होती हैं और उम्र के साथ फीके जैतूनी-पीले या धूसर हो जाती हैं। छिद्र बहुत छोटे (0.3–0.5 mm), गोल से हल्के कोणीय और शुरुआत में चमकीले नींबू-पीले होते हैं, जो दबाने या चोट लगने पर लाल-भूरे, बैंगनी-भूरे या भूरे-काले पड़ जाते हैं। बेसिडियम 4-बीजाणु वाले और गदाकार (18–35 × 5–9 µm) होते हैं, सिस्टिडिया फ्लास्कनुमा से तर्कुरूपी (20–55 × 4.5–11 µm) होते हैं, और क्लैंप कनेक्शन अनुपस्थित होते हैं।",
+        "stipe": "ठोस डंठल 5–15 cm लंबा (कभी-कभी 20 cm तक) और 1.5–4 cm मोटा होता है, जो युवा अवस्था में गदाकार या फूला हुआ होता है और बाद में बेलनाकार से तर्कुरूपी होकर अक्सर आधार की ओर पतला होता जाता है। इसका रंग सफेद-पीले से हल्के नींबू-पीले या केसरिया-पीले तक होता है; इस पर लंबाई में उभार या खांचे होते हैं और गेरुआ-पीले से भूरे या काले-भूरे रंग के बारीक दानेदार शल्क (खुरदुरे उभार) फैले रहते हैं, जो अक्सर उभारों के सहारे पंक्तिबद्ध होकर कभी-कभी ढीला आभासी जाल बनाते हैं; छूने पर सतह गहरी पड़ जाती है।",
+        "flesh": "युवा अवस्था में गूदा ठोस होता है, परिपक्व टोपी में नरम तथा डंठल में सख्त और रेशेदार हो जाता है; इसका रंग सफेद से हल्का क्रीम या भूसे जैसा पीला होता है। काटने या हवा के संपर्क में आने पर यह गुलाबी, सालमन या लाल-बैंगनी रंग का हो जाता है और फिर धीरे-धीरे धूसर-बैंगनी तथा अंततः काला पड़ जाता है। इसकी गंध हल्की और अस्पष्ट होती है तथा स्वाद सौम्य और सुखद होता है। रासायनिक अभिकर्मकों के साथ यह गूदा फॉर्मेलिन से नारंगी-लाल और फेरस सल्फेट से हल्का हरा रंग देता है।",
+        "sporePrint": "बीजाणु छाप गेरुआ से जैतूनी-गेरुआ रंग की होती है। बेसिडियोबीजाणु चिकने, तर्कुरूपी से बादाम के आकार के और 12–18 × 5–7.5 µm माप के होते हैं।",
+        "habitat": "यह मुख्य रूप से पर्णपाती ओक (Quercus, विशेषकर Q. robur) के साथ और कम बार हॉर्नबीम (Carpinus) या बीच (Fagus) के साथ बाह्यकवकमूलीय संबंध बनाता है। यह धूप वाले पर्णपाती जंगलों, वन किनारों, खुली जगहों और पगडंडियों के किनारे गर्म, चूनायुक्त, चिकनी या सख्त दोमट मिट्टी पर अकेले या छोटे समूहों में उगता है और कई अन्य बोलेट मशरूमों की तुलना में गर्म, शुष्क ग्रीष्मकालीन मौसम को बेहतर सहन करता है। इसके फलनकाय जून से सितंबर तक दिखाई देते हैं।",
+        "uses": "अच्छी तरह पकाने के बाद यह खाद्य है, हालांकि सख्त और रेशेदार डंठल आमतौर पर हटा दिए जाते हैं और युवा टोपियां पसंद की जाती हैं; अन्य खुरदुरे डंठल वाले बोलेट की तरह कच्चा या अधपका खाने पर यह जठरांत्र संबंधी परेशानी पैदा कर सकता है। इसे ताजा पकाया, अचार बनाया या सुखाया जा सकता है, और सूखने पर यह काला पड़ जाता है। चूंकि यह यूरोप के अधिकांश हिस्सों में असामान्य और स्थानीय रूप से संकटग्रस्त है, इसलिए इसे न तोड़ने की व्यापक सिफारिश की जाती है।",
+        "confusion": "Leccinellum pseudoscabrum में भी फटी हुई, गड्ढेदार टोपी और गहरा पड़ने वाला गूदा हो सकता है, लेकिन यह Carpinus के साथ उगता है और इसके छिद्र चमकीले पीले के बजाय सफेद से धूसर होते हैं। Leccinellum lepidum और Leccinellum corsicum की टोपियां अधिक गहरे भूरे रंग की होती हैं जिनमें पीलापन कम या बिल्कुल नहीं होता, ये भूमध्यसागरीय सदाबहार ओक या Cistus के साथ उगते हैं और मुख्य रूप से शरद और शीत ऋतु में फलते हैं। Butyriboletus की प्रजातियों में पीले छिद्र और पीले रंग का डंठल होता है, लेकिन डंठल पर दानेदार शल्कों के बजाय वास्तविक बारीक जाल होता है और चोट लगने पर ये गुलाबी-बैंगनी से काले होने के बजाय नीले पड़ते हैं। Leccinum scabrum का संबंध Betula से होता है, इसके छिद्र सफेद से धूसर होते हैं, टोपी बिना फटी होती है और गूदा काला नहीं पड़ता। Tylopilus felleus में जालीदार डंठल, उम्र के साथ गुलाबी होने वाले छिद्र, सफेद और काला न पड़ने वाला गूदा तथा अत्यधिक कड़वा स्वाद होता है।",
+        "notes": "इसके फलनकायों में क्रोसीपोडिन नामक एक बेंज़ोट्रोपोलोन वर्णक पाया जाता है। इसे चेक राष्ट्रीय लाल सूची में सुभेद्य (Vulnerable) के रूप में सूचीबद्ध किया गया है और उत्तरी तथा मध्य यूरोप के अधिकांश हिस्सों में इसे असामान्य या संकटग्रस्त माना जाता है।"
+      },
+      "hr": {
+        "description": "Rijetka, termofilna ektomikorizna vrsta vrganja porijeklom iz umjerene i južne Europe, rasprostranjena od Britanije i Francuske preko srednje i južne Europe na istok sve do Kavkaza. Raste na tlu u toplim bjelogoričnim šumama, na šumskim rubovima i čistinama, ponajprije u zajednici s listopadnim hrastovima.",
+        "cap": "Promjera 4–15 cm (povremeno doseže 18–20 cm), klobuk je u početku polukuglast, zatim se širi u ispupčen i naposljetku jastučast ili spljošten, s tupim rubom. Kožica klobuka na rubu blago prelazi preko cjevčica za oko 1 mm. Suha, baršunasta do mat površina u mladosti je jarkožuta, limunastožuta ili okeržuta, s dobi tamni u žutosmeđu, maslinastooker ili kestenjastosmeđu, a na pritisak postaje tamnija. U zrelosti i po suhom vremenu kožica se karakteristično raspucava u nepravilna mnogokutna polja, otkrivajući svjetlije meso ispod sebe.",
+        "hymenium": "Cjevčice su duboke 1,5–2,5 cm, prirasle do usko prirasle ili udubljene oko stručka te se lako odvajaju od mesa klobuka; u mladosti su jarko limunastožute do sumpornožute, a s dobi postaju mutno maslinastožute ili sivkaste. Pore su sitne (0,3–0,5 mm), okruglaste do blago uglate, isprva jarko limunastožute, a na pritisak poprimaju crvenkastosmeđu, ljubičastosmeđu ili smeđecrnkastu boju. Bazidiji su četverosporni i batinasti (18–35 × 5–9 µm), cistide su bočaste do vretenaste (20–55 × 4,5–11 µm), a kopče na hifama nedostaju.",
+        "stipe": "Pun stručak visok je 5–15 cm (povremeno do 20 cm) i debeo 1,5–4 cm, u mladosti batinast ili trbušasto zadebljan, poslije valjkast do vretenast te se često sužava prema osnovi. Bjelkastožut je do blijedo limunastožut ili šafranastožut, uzdužno rebrast ili žljebast i prekriven finim okeržutim do smećkastim ili crnosmeđim zrnastim ljuskicama (hrapavostima), često poredanim duž rebara i katkad spojenim u rastresitu lažnu mrežicu; površina tamni na dodir.",
+        "flesh": "U mladosti čvrsto, u zrelim klobucima postaje mekše, a u stručku žilavo i vlaknasto; meso je bjelkasto do blijedokrem ili slamnatožuto. Na presjeku ili u dodiru sa zrakom porumeni u ružičastu, lososastu ili crvenoljubičastu boju, zatim polako tamni u sivoljubičastu i naposljetku u crnkastu. Miris je blag i neizrazit, a okus blag i ugodan. U dodiru s kemijskim reagensima meso s formalinom postaje narančastocrveno, a sa željezovim sulfatom blijedozeleno.",
+        "sporePrint": "Otisak spora je oker do maslinastooker. Bazidiospore su glatke, vretenaste do bademaste, veličine 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomikorizna je ponajprije s listopadnim hrastovima (Quercus, osobito Q. robur), a rjeđe s grabom (Carpinus) ili bukvom (Fagus). Raste pojedinačno ili u manjim skupinama na toplim, vapnenačkim, glinastim ili zbijenim ilovastim tlima u osunčanim listopadnim šumama, na šumskim rubovima, čistinama i uz putove, podnoseći vruće i suho ljetno vrijeme bolje od mnogih drugih vrganja. Plodišta se pojavljuju od lipnja do rujna.",
+        "uses": "Jestiva je nakon temeljitog kuhanja, premda se žilavi, vlaknasti stručci obično odbacuju, a prednost se daje mladim klobucima; poput drugih hrapavaca, može izazvati probavne tegobe ako se jede sirova ili nedovoljno termički obrađena. Može se pripremati svježa, kiseliti ili sušiti, pri čemu sušenjem pocrni. Budući da je rijetka i lokalno ugrožena u velikom dijelu Europe, općenito se preporučuje ostaviti je neubranu.",
+        "confusion": "Leccinellum pseudoscabrum također može imati raspucan, udubljen klobuk i meso koje tamni, ali živi u zajednici s grabom (Carpinus) i ima bjelkaste do sivkaste, a ne jarkožute pore. Leccinellum lepidum i Leccinellum corsicum imaju tamnije smeđe klobuke s malo ili nimalo žute boje, povezane su sa sredozemnim zimzelenim hrastovima ili bušinom (Cistus) te plodonose uglavnom u jesen i zimi. Vrste roda Butyriboletus dijele žute pore i žućkaste stručke, ali na stručku nose pravu finu mrežicu umjesto zrnastih hrapavosti i plave umjesto da mijenjaju boju iz ružičastoljubičaste u crnu. Leccinum scabrum povezan je s brezom (Betula), ima bjelkaste do sivkaste pore, neraspucan klobuk i meso koje ne crni. Tylopilus felleus ima mrežast stručak, pore koje s dobi postaju ružičaste, bijelo meso koje ne crni i izrazito gorak okus.",
+        "notes": "Plodišta sadrže krocipodin, benzotropolonski pigment. Uvrštena je kao osjetljiva (Vulnerable) na češkom nacionalnom crvenom popisu te se smatra rijetkom ili ugroženom u velikom dijelu sjeverne i srednje Europe."
+      },
+      "hu": {
+        "description": "Ritkább, melegkedvelő, ektomikorrhizás tinórufaj, amely a mérsékelt égövi és déli Európában őshonos, Nagy-Britanniától és Franciaországtól Közép- és Dél-Európán át kelet felé egészen a Kaukázusig. Meleg lomberdők, erdőszélek és tisztások talaján nő, elsősorban lombhullató tölgyekkel együttélve.",
+        "cap": "A 4–15 cm átmérőjű (olykor 18–20 cm-t is elérő) kalap fiatalon félgömb alakú, később domborúvá, majd párna alakúvá vagy ellaposodóvá válik, széle tompa. A kalapbőr mintegy 1 mm-rel kissé túlnyúlik a csöveken. Száraz, bársonyos vagy matt felülete fiatalon élénksárga, citromsárga vagy okkersárga, idősebben sárgásbarnára, olívokkerre vagy gesztenyebarnára sötétedik, nyomásra pedig sötétebbre színeződik. Érett korban és száraz időben a kalapbőr jellegzetesen szabálytalan sokszögű mezőkre repedezik fel, láthatóvá téve az alatta lévő halványabb húst.",
+        "hymenium": "A csövek 1,5–2,5 cm hosszúak, tönkhöz nőttek, szűken illeszkedők vagy a tönk körül bemélyedők, és könnyen elválaszthatók a kalap húsától; fiatalon élénk citromsárgák vagy kénsárgák, idősebben piszkos olívsárgává vagy szürkéssé válnak. A pórusok aprók (0,3–0,5 mm), kerekdedek vagy enyhén szögletesek, kezdetben élénk citromsárgák, nyomásra vörösesbarnára, bíborbarnára vagy barnásfeketére színeződnek. A bazídiumok négyspórásak és bunkó alakúak (18–35 × 5–9 µm), a cisztídiumok palack vagy orsó alakúak (20–55 × 4,5–11 µm), a csatok hiányoznak.",
+        "stipe": "A tömör tönk 5–15 cm magas (olykor 20 cm-ig) és 1,5–4 cm vastag, fiatalon bunkó alakú vagy hasasan duzzadt, később hengeres vagy orsó alakú, a töve felé gyakran elvékonyodik. Fehéressárga, halvány citromsárga vagy sáfránysárga, hosszanti irányban bordázott vagy barázdált, és finom okkersárga, barnás vagy feketésbarna szemcsés pikkelykék borítják, amelyek gyakran a bordák mentén rendeződnek el, és néha laza álhálózatot alkotnak; a felület érintésre sötétedik.",
+        "flesh": "A hús fiatalon kemény, az idős kalapokban megpuhul, a tönkben pedig szívós és szálas; fehéres, halvány krémszínű vagy szalmasárga. Vágásra vagy levegő hatására rózsaszínes, lazacszínű vagy vörösesibolyás árnyalatot vesz fel, majd lassan szürkésibolyásra és végül feketésre sötétedik. Szaga gyenge és nem jellegzetes, íze enyhe és kellemes. Kémiai reagensekkel a hús formalin hatására narancsvörösre, vas-szulfáttal halványzöldre színeződik.",
+        "sporePrint": "A spórapor okker vagy olívokker színű. A bazídiospórák simák, orsó vagy mandula alakúak, méretük 12–18 × 5–7,5 µm.",
+        "habitat": "Elsősorban lombhullató tölgyekkel (Quercus, különösen Q. robur), ritkábban gyertyánnal (Carpinus) vagy bükkel (Fagus) alkot ektomikorrhizát. Egyesével vagy kisebb csoportokban terem meleg, meszes, agyagos vagy tömörödött vályogtalajokon, napfényes lomberdőkben, erdőszéleken, tisztásokon és ösvények mentén; a forró, száraz nyári időjárást sok más tinórúnál jobban tűri. A termőtestek júniustól szeptemberig jelennek meg.",
+        "uses": "Alapos hőkezelés után ehető, bár a szívós, szálas tönköket rendszerint eltávolítják, és inkább a fiatal kalapokat használják fel; más érdestinórukhoz hasonlóan nyersen vagy nem kellően megfőzve gyomor- és bélrendszeri panaszokat okozhat. Elkészíthető frissen, savanyítva vagy szárítva, szárítás közben megfeketedik. Mivel Európa nagy részén ritka és helyenként veszélyeztetett, általánosan ajánlott a termőhelyén hagyni.",
+        "confusion": "A sötét érdestinóru (Leccinellum pseudoscabrum) kalapja szintén lehet felrepedező, gödröcskés, húsa pedig sötétedő, de gyertyánhoz (Carpinus) kötődik, pórusai pedig élénksárga helyett fehéresek vagy szürkések. A Leccinellum lepidum és a Leccinellum corsicum kalapja sötétebb barna, kevés sárgával vagy sárga árnyalat nélkül, mediterrán örökzöld tölgyekhez vagy szuharokhoz (Cistus) kötődnek, és főként ősszel, valamint télen teremnek. A Butyriboletus nemzetség fajai szintén sárga pórusúak és sárgás tönkűek, azonban a tönkjükön szemcsés pikkelykék helyett valódi finom hálózat látható, és rózsaszínesibolyás-fekete helyett kékülnek. A barna érdestinóru (Leccinum scabrum) nyírhez (Betula) kötődik, pórusai fehéresek vagy szürkések, kalapja nem repedezik fel, húsa pedig nem feketedik. Az epeízű tinóru (Tylopilus felleus) tönkje hálózatos, pórusai idővel rózsaszínűvé válnak, fehér húsa nem feketedik, íze pedig erősen keserű.",
+        "notes": "A termőtestek krocipodint, egy benzotropolon-pigmentet tartalmaznak. A cseh nemzeti vörös listán sebezhető (Vulnerable) besorolású, és Észak-, valamint Közép-Európa nagy részén ritkának vagy veszélyeztetettnek tekintik."
+      },
+      "id": {
+        "description": "Jamur bolete ektomikoriza termofilik yang tidak umum dan berasal dari Eropa beriklim sedang serta Eropa selatan, tersebar dari Inggris dan Prancis melintasi Eropa tengah dan selatan ke arah timur hingga Kaukasus. Jamur ini tumbuh di tanah pada hutan berdaun lebar yang hangat, tepi hutan, dan lahan terbuka, terutama berasosiasi dengan pohon ek gugur.",
+        "cap": "Tudungnya berdiameter 4–15 cm (sesekali mencapai 18–20 cm), mula-mula berbentuk setengah bola sebelum melebar menjadi cembung dan akhirnya berbentuk bantalan atau mendatar. Tepinya tumpul dengan kutikula yang sedikit menjorok melewati tabung sekitar 1 mm. Permukaannya yang kering, seperti beludru hingga kusam, berwarna kuning cerah, kuning lemon, atau kuning oker saat muda, lalu menggelap seiring usia menjadi kuning kecokelatan, zaitun-oker, atau cokelat kastanye, serta menjadi lebih gelap di bagian yang memar. Saat dewasa dan dalam cuaca kering, kutikulanya secara khas retak menjadi bercak-bercak poligonal tak beraturan yang menampakkan daging lebih pucat di bawahnya.",
+        "hymenium": "Tabungnya sedalam 1,5–2,5 cm, melekat penuh hingga melekat sempit atau melekuk di sekitar tangkai, dan mudah dipisahkan dari daging tudung; warnanya kuning lemon cerah hingga kuning belerang saat muda, berubah menjadi kuning zaitun kusam atau keabu-abuan seiring usia. Porinya sangat kecil (0,3–0,5 mm), membulat hingga agak menyudut, mula-mula kuning lemon cerah dan memar menjadi cokelat kemerahan, cokelat keunguan, atau hitam kecokelatan. Basidiumnya berspora 4 dan berbentuk gada (18–35 × 5–9 µm), sistidianya berbentuk seperti botol hingga gelendong (20–55 × 4,5–11 µm), dan tidak memiliki sambungan apit.",
+        "stipe": "Tangkainya padat, setinggi 5–15 cm (sesekali hingga 20 cm) dan setebal 1,5–4 cm, berbentuk gada atau menggembung saat muda, kemudian menjadi silindris hingga gelendong dan sering menyempit ke arah pangkal. Warnanya kuning keputihan hingga kuning lemon pucat atau kuning safron, beralur atau berusuk memanjang, dan ditutupi sisik-sisik berbutir halus berwarna kuning oker hingga kecokelatan atau cokelat kehitaman yang sering tersusun sejajar sepanjang rusuk dan kadang membentuk jala semu yang longgar; permukaannya menggelap saat dipegang.",
+        "flesh": "Dagingnya padat saat muda, melunak pada tudung yang dewasa serta liat dan berserat pada tangkai, berwarna keputihan hingga krem pucat atau kuning jerami. Saat dipotong atau terpapar udara, dagingnya memerah jambu, merah salmon, atau ungu kemerahan sebelum perlahan menggelap menjadi ungu keabu-abuan dan akhirnya kehitaman. Baunya ringan dan tidak khas, sedangkan rasanya lembut dan enak. Dengan reagen kimia, dagingnya berubah menjadi merah jingga dengan formalin dan hijau pucat dengan fero sulfat.",
+        "sporePrint": "Jejak sporanya berwarna oker hingga oker-zaitun. Basidiosporanya halus, berbentuk gelendong hingga seperti almon, berukuran 12–18 × 5–7,5 µm.",
+        "habitat": "Bersifat ektomikoriza terutama dengan pohon ek gugur (Quercus, khususnya Q. robur), dan lebih jarang dengan hornbeam (Carpinus) atau beech (Fagus). Jamur ini tumbuh tunggal atau dalam kelompok kecil di tanah hangat, berkapur, berlempung, atau liat padat di hutan gugur yang tersinari matahari, tepi hutan, lahan terbuka, dan di sepanjang jalan setapak, serta lebih tahan terhadap cuaca musim panas yang panas dan kering dibandingkan banyak bolete lainnya. Tubuh buahnya muncul dari Juni hingga September.",
+        "uses": "Dapat dimakan setelah dimasak secara menyeluruh, meskipun tangkai yang liat dan berserat biasanya dibuang dan tudung muda lebih disukai; seperti bolete bertangkai kasar lainnya, jamur ini dapat menyebabkan gangguan pencernaan jika dimakan mentah atau kurang matang. Jamur ini dapat dimasak segar, diasinkan dalam acar, atau dikeringkan, dan menghitam saat dikeringkan. Karena tidak umum dan terancam secara lokal di sebagian besar Eropa, sangat dianjurkan untuk tidak memetiknya.",
+        "confusion": "Leccinellum pseudoscabrum juga dapat memiliki tudung yang retak berlesung dan daging yang menggelap, tetapi berasosiasi dengan Carpinus serta memiliki pori keputihan hingga keabu-abuan alih-alih kuning cerah. Leccinellum lepidum dan Leccinellum corsicum memiliki tudung cokelat lebih gelap dengan sedikit atau tanpa warna kuning, berasosiasi dengan ek hijau abadi Mediterania atau Cistus, dan berbuah terutama pada musim gugur serta musim dingin. Spesies Butyriboletus sama-sama memiliki pori kuning dan tangkai kekuningan, tetapi memiliki jala halus sejati pada tangkainya alih-alih sisik berbutir kasar serta memar membiru alih-alih ungu kemerahan hingga hitam. Leccinum scabrum berasosiasi dengan Betula, memiliki pori keputihan hingga keabu-abuan, tudung yang tidak retak, dan daging yang tidak menghitam. Tylopilus felleus memiliki tangkai berjala, pori yang memerah jambu seiring usia, daging putih yang tidak menghitam, dan rasa sangat pahit.",
+        "notes": "Tubuh buahnya mengandung krosipodin, suatu pigmen benzotropolon. Spesies ini tercantum sebagai Rentan (Vulnerable) dalam daftar merah nasional Ceko dan dianggap tidak umum atau terancam di sebagian besar Eropa utara dan tengah."
+      },
+      "it": {
+        "description": "Boleto ectomicorrizico termofilo e poco comune, originario dell'Europa temperata e meridionale, diffuso dalla Gran Bretagna e dalla Francia attraverso l'Europa centrale e meridionale verso est fino al Caucaso. Cresce sul terreno in boschi caldi di latifoglie, ai margini boschivi e nelle radure, principalmente in associazione con querce caducifoglie.",
+        "cap": "Con un diametro di 4–15 cm (occasionalmente fino a 18–20 cm), il cappello è dapprima emisferico, poi convesso e infine pulvinato o appianato. Il margine è ottuso, con la cuticola che deborda leggermente oltre i tubuli per circa 1 mm. La superficie, asciutta e da vellutata a opaca, è giallo vivo, giallo limone o giallo ocra nei giovani esemplari, per poi scurirsi con l'età verso il giallo-bruno, l'ocra-oliva o il bruno castano, diventando più scura allo sfregamento. A maturità e con tempo asciutto la cuticola si fessura caratteristicamente in areole poligonali irregolari, lasciando intravedere la carne più chiara sottostante.",
+        "hymenium": "I tubuli sono lunghi 1,5–2,5 cm, adnati o strettamente annessi fino a depressi attorno al gambo, e facilmente separabili dalla carne del cappello; sono giallo limone vivo o giallo zolfo da giovani, poi giallo-oliva sporco o grigiastri con l'età. I pori sono minuti (0,3–0,5 mm), rotondeggianti o leggermente angolosi, inizialmente giallo limone vivo e viranti al bruno-rossastro, bruno-porpora o bruno-nerastro alla pressione. I basidi sono tetrasporici e clavati (18–35 × 5–9 µm), i cistidi sono lageniformi o fusiformi (20–55 × 4,5–11 µm) e i giunti a fibbia sono assenti.",
+        "stipe": "Il gambo, pieno, è alto 5–15 cm (occasionalmente fino a 20 cm) e spesso 1,5–4 cm, clavato o panciuto-ingrossato da giovane, poi cilindrico o fusiforme e spesso attenuato verso la base. È giallo biancastro fino a giallo limone pallido o giallo zafferano, longitudinalmente costoluto o solcato, e ricoperto di fini squamule granulari (scabrosità) da giallo ocra a brunastre o bruno-nerastre, spesso allineate lungo le costolature e talvolta disposte a formare un lasso pseudoreticolo; la superficie si scurisce alla manipolazione.",
+        "flesh": "Soda da giovane, più molle nei cappelli maturi e tenace e fibrosa nel gambo, la carne è biancastra fino a crema pallido o giallo paglierino. Al taglio o all'esposizione all'aria vira al rosato, salmone o rosso-violaceo, per poi scurirsi lentamente al grigio-violaceo e infine al nerastro. L'odore è lieve e indistinto e il sapore è dolce e gradevole. Con i reagenti chimici la carne vira al rosso-arancio con la formalina e al verde pallido con il solfato ferroso.",
+        "sporePrint": "L'impronta sporale è ocra fino a ocra-oliva. Le basidiospore sono lisce, da fusiformi ad amigdaliformi, e misurano 12–18 × 5–7,5 µm.",
+        "habitat": "Ectomicorrizico soprattutto con querce caducifoglie (Quercus, in particolare Q. robur) e meno spesso con carpino (Carpinus) o faggio (Fagus). Cresce isolato o in piccoli gruppi su suoli caldi, calcarei, argillosi o limosi compatti, in boschi di latifoglie soleggiati, margini boschivi, radure e lungo i sentieri, tollerando il caldo e la siccità estivi meglio di molti altri boleti. I corpi fruttiferi compaiono da giugno a settembre.",
+        "uses": "Commestibile previa cottura prolungata, sebbene i gambi tenaci e fibrosi vengano di solito scartati e si preferiscano i cappelli giovani; come altri boleti dal gambo squamuloso, può provocare disturbi gastrointestinali se consumato crudo o poco cotto. Può essere cucinato fresco, conservato sott'aceto o essiccato, annerendo durante l'essiccazione. Poiché è poco comune e localmente minacciato in gran parte d'Europa, è ampiamente consigliato non raccoglierlo.",
+        "confusion": "Leccinellum pseudoscabrum può presentare anch'esso un cappello fessurato e bucherellato e carne annerente, ma si associa a Carpinus e ha pori biancastri o grigiastri anziché giallo vivo. Leccinellum lepidum e Leccinellum corsicum hanno cappelli bruno più scuro con poco o nessun giallo, si associano a querce sempreverdi mediterranee o a Cistus e fruttificano soprattutto in autunno e in inverno. Le specie del genere Butyriboletus condividono i pori gialli e il gambo giallastro, ma presentano un vero reticolo fine sul gambo anziché scabrosità granulari e virano al blu anziché dal rosa-violaceo al nero. Leccinum scabrum si associa a Betula, ha pori biancastri o grigiastri, cappello non fessurato e carne che non annerisce. Tylopilus felleus ha gambo reticolato, pori che diventano rosati con l'età, carne bianca non annerente e sapore fortemente amaro.",
+        "notes": "I corpi fruttiferi contengono crocipodina, un pigmento benzotropolonico. È inserito nella categoria Vulnerabile (Vulnerable) della Lista Rossa nazionale ceca ed è considerato poco comune o minacciato in gran parte dell'Europa settentrionale e centrale."
+      },
+      "ja": {
+        "description": "ヨーロッパ温帯および南部に自生する、まれで好温性の外生菌根性イグチ類です。イギリスやフランスから中部・南部ヨーロッパを経て東はコーカサスまで分布します。温暖な広葉樹林、林縁、林内の開けた場所の地上に発生し、主に落葉性のナラ類と共生します。",
+        "cap": "傘の直径は4–15 cm（まれに18–20 cmに達します）で、幼時は半球形、のちにまんじゅう形に開き、最終的にはクッション形または平らになります。縁は鈍く、表皮は管孔を約1 mmわずかに覆い越します。表面は乾燥してビロード状からつや消しで、幼時は鮮やかな黄色、レモンイエロー、または黄土色を帯び、成熟すると黄褐色、オリーブ黄土色、または栗褐色へと暗色化し、傷つくとさらに暗色になります。成熟時や乾燥した天候下では、表皮が特徴的に不規則な多角形の小片にひび割れ、下部の淡色の肉が露出します。",
+        "hymenium": "管孔は深さ1.5–2.5 cmで、柄に対して直生から狭く付着するか周囲がくぼみ、傘の肉から容易に剥がれます。幼時は鮮やかなレモンイエローから硫黄色で、老成するとくすんだオリーブ黄色や灰褐色になります。孔口は微小（0.3–0.5 mm）で円形からやや角ばり、初めは鮮やかなレモンイエローですが、傷つくと赤褐色、紫褐色、または黒褐色に変色します。担子器は4胞子性でこん棒形（18–35 × 5–9 µm）、シスチジアは徳利形から紡錘形（20–55 × 4.5–11 µm）で、クランプは欠きます。",
+        "stipe": "中実の柄は高さ5–15 cm（まれに20 cmまで）、太さ1.5–4 cmで、幼時はこん棒形または中央が膨らみ、のちに円柱形から紡錘形となって基部へ向かって細まることが多いです。色は白黄色から淡いレモンイエローまたはサフランイエローで、縦方向の肋や溝があり、黄土色から褐色または黒褐色の細かい粒状鱗片に覆われます。鱗片はしばしば肋に沿って並び、ときに緩やかな偽網目模様を形成します。また、触れた部分は暗色に変色します。",
+        "flesh": "肉は幼時には締まっていますが、成熟した傘では柔らかくなり、柄では硬く繊維質になります。色は帯白色から淡クリーム色または麦わら色です。切断したり空気に触れたりすると、桃色、サーモンピンク、または赤紫色を帯びたあと、ゆっくりと灰紫色を経て最終的に黒っぽく変色します。においは穏やかで目立たず、味は温和で良好です。化学試薬では、ホルマリンで橙赤色に、硫酸第一鉄で淡緑色に反応します。",
+        "sporePrint": "胞子紋は黄土色からオリーブ黄土色です。担子胞子は平滑で紡錘形からアーモンド形をしており、大きさは12–18 × 5–7.5 µmです。",
+        "habitat": "主に落葉性のナラ類（Quercus、特にQ. robur）と、まれにシデ類（Carpinus）やブナ類（Fagus）と外生菌根を形成します。日当たりのよい落葉樹林、林縁、開けた場所、小道沿いの温暖で石灰質、粘土質、または締まった壌土に単生または少数の群生で発生し、他の多くのイグチ類よりも暑く乾燥した夏の天候によく耐えます。子実体は6月から9月にかけて現れます。",
+        "uses": "十分に加熱すれば食用になりますが、硬く繊維質な柄は通常取り除かれ、若い傘が好まれます。他の柄に鱗片のあるイグチ類と同様、生食や加熱不足では胃腸障害を起こすことがあります。生鮮のまま調理するほか、酢漬けや乾燥にも利用でき、乾燥させると黒変します。ヨーロッパの広い地域でまれであり局所的に脅威にさらされているため、採取せずそのままにしておくことが広く勧められています。",
+        "confusion": "Leccinellum pseudoscabrumもひび割れてくぼみのある傘と暗変する肉をもちますが、シデ類（Carpinus）と共生し、孔口は鮮やかな黄色ではなく帯白色から灰白色です。Leccinellum lepidumおよびLeccinellum corsicumは黄色みをほとんど、またはまったく欠くより暗い褐色の傘をもち、地中海性の常緑ナラ類やゴジアオイ属（Cistus）と共生し、主に秋から冬に発生します。Butyriboletus属の種は黄色い孔口と黄色みを帯びた柄を共有しますが、柄には粒状鱗片ではなく真の細かい網目模様があり、傷つくと桃紫色から黒色ではなく青変します。Leccinum scabrumはカバノキ類（Betula）と共生し、帯白色から灰白色の孔口、ひび割れない傘、黒変しない肉をもちます。Tylopilus felleusは網目のある柄、老成すると桃色になる孔口、黒変しない白い肉、そして強い苦みをもちます。",
+        "notes": "子実体にはベンゾトロポロン系色素であるクロシポジンが含まれています。チェコの国別レッドリストでは危急（Vulnerable）に指定されており、北欧および中欧の大部分でまれまたは絶滅のおそれがあるとみなされています。"
+      },
+      "ko": {
+        "description": "온대 및 남부 유럽이 원산지인 드물고 호온성인 외생균근성 그물버섯류로, 영국과 프랑스에서 중부 및 남부 유럽을 거쳐 동쪽으로 코카서스까지 분포합니다. 따뜻한 활엽수림, 숲 가장자리, 개활지의 땅 위에서 주로 낙엽성 참나무류와 공생하며 자랍니다.",
+        "cap": "갓의 지름은 4–15 cm(드물게 18–20 cm에 이름)이며, 처음에는 반구형이다가 점차 볼록형으로 퍼지고 마침내 쿠션형 또는 편평형이 됩니다. 가장자리는 둔하며 표피가 관공을 약 1 mm 살짝 덮고 넘어갑니다. 건조하고 벨벳 같거나 무광인 표면은 어릴 때 밝은 노란색, 레몬 노란색 또는 황토 노란색을 띠다가 자라면서 황갈색, 올리브황토색 또는 밤갈색으로 어두워지며, 상처가 나면 더 짙어집니다. 성숙하거나 건조한 날씨에는 표피가 특징적으로 불규칙한 다각형 조각으로 갈라져 아래쪽의 더 연한 살이 드러납니다.",
+        "hymenium": "관공의 깊이는 1.5–2.5 cm로, 대에 바른붙은형에서 좁게 붙거나 대 주위가 오목하게 들어가 있으며 갓의 살에서 쉽게 분리됩니다. 어릴 때는 밝은 레몬 노란색에서 유황 노란색을 띠다가 노화하면 탁한 올리브 노란색이나 회색빛으로 변합니다. 구멍은 매우 작고(0.3–0.5 mm) 둥글거나 약간 각이 져 있으며, 처음에는 밝은 레몬 노란색이지만 상처가 나면 적갈색, 자갈색 또는 흑갈색으로 변색합니다. 담자기는 4포자성 곤봉형(18–35 × 5–9 µm)이고, 낭상체는 병 모양에서 방추형(20–55 × 4.5–11 µm)이며, 꺾쇠연결은 없습니다.",
+        "stipe": "속이 찬 대는 높이 5–15 cm(드물게 20 cm까지), 굵기 1.5–4 cm로, 어릴 때는 곤봉형이거나 배가 불룩하다가 점차 원통형에서 방추형이 되며 흔히 밑동 쪽으로 가늘어집니다. 색은 흰노란색에서 연한 레몬 노란색 또는 사프란 노란색을 띠고, 세로로 능선이나 홈이 있으며, 황토 노란색에서 갈색 또는 흑갈색을 띠는 미세한 알갱이 모양 비늘(거친 돌기)로 덮여 있습니다. 이 비늘은 흔히 능선을 따라 배열되어 때로 느슨한 가짜 그물무늬를 이루며, 손이 닿은 표면은 어두워집니다.",
+        "flesh": "살은 어릴 때 단단하지만 성숙한 갓에서는 부드러워지고 대에서는 질기고 섬유질이 되며, 색은 희끄무레하거나 연한 크림색 또는 밀짚 노란색입니다. 자르거나 공기에 노출되면 분홍빛, 연어색 또는 적자색으로 물든 뒤 서서히 회자색을 거쳐 결국 검게 어두워집니다. 냄새는 순하고 뚜렷하지 않으며 맛은 순하고 좋습니다. 화학 시약과 반응하면 포르말린에서 주황적색으로, 황산제일철에서 연한 녹색으로 변합니다.",
+        "sporePrint": "포자문은 황토색에서 올리브황토색입니다. 담자포자는 매끄럽고 방추형에서 아몬드 모양이며, 크기는 12–18 × 5–7.5 µm입니다.",
+        "habitat": "주로 낙엽성 참나무속(Quercus, 특히 Q. robur)과, 드물게 서어나무속(Carpinus)이나 너도밤나무속(Fagus)과 외생균근을 형성합니다. 햇빛이 잘 드는 낙엽수림, 숲 가장자리, 개활지 및 오솔길 주변의 따뜻하고 석회질이거나 점토질 또는 단단한 양토에서 홀로 또는 작은 무리를 지어 자라며, 다른 많은 그물버섯류보다 덥고 건조한 여름 날씨를 잘 견딥니다. 자실체는 6월부터 9월까지 나타납니다.",
+        "uses": "충분히 익히면 식용할 수 있으나 질기고 섬유질인 대는 대개 버리고 어린 갓을 선호합니다. 다른 거친 대를 가진 그물버섯류와 마찬가지로 날것이나 덜 익힌 상태로 먹으면 위장 장애를 일으킬 수 있습니다. 신선한 상태로 조리하거나 절임 또는 건조하여 이용할 수 있으며, 건조하면 검게 변합니다. 유럽 대부분 지역에서 드물고 국지적으로 위협받고 있어 채취하지 않고 그대로 두는 것이 널리 권장됩니다.",
+        "confusion": "Leccinellum pseudoscabrum 역시 갈라지고 패인 갓과 어둡게 변색하는 살을 가질 수 있으나 서어나무속(Carpinus)과 공생하며 구멍이 밝은 노란색이 아니라 희끄무레하거나 회색빛입니다. Leccinellum lepidum과 Leccinellum corsicum은 노란색이 거의 없거나 전혀 없는 더 어두운 갈색 갓을 가지며 지중해성 상록 참나무류나 시스투스속(Cistus)과 공생하고 주로 가을과 겨울에 자실체를 형성합니다. Butyriboletus속 종들은 노란 구멍과 노르스름한 대를 공유하지만 대에 알갱이 모양의 거친 돌기 대신 실제 미세한 그물무늬가 있으며 분홍자색에서 검은색이 아니라 파란색으로 변색합니다. Leccinum scabrum은 자작나무속(Betula)과 공생하며 희끄무레하거나 회색빛 구멍, 갈라지지 않는 갓, 검게 변하지 않는 살을 가집니다. Tylopilus felleus는 그물무늬가 있는 대, 나이가 들며 분홍색으로 변하는 구멍, 검게 변하지 않는 흰 살, 그리고 매우 쓴맛을 가집니다.",
+        "notes": "자실체에는 벤조트로폴론 계열 색소인 크로시포딘이 들어 있습니다. 체코 국가 적색목록에 취약(Vulnerable)으로 등재되어 있으며 북부 및 중부 유럽 대부분 지역에서 드물거나 위협받는 종으로 여겨집니다."
+      },
+      "lt": {
+        "description": "Retas, šilumamėgis ektomikorizinis baravykinis grybas, paplitęs vidutinio klimato ir Pietų Europoje nuo Didžiosios Britanijos ir Prancūzijos per Vidurio ir Pietų Europą į rytus iki Kaukazo. Auga ant žemės šiltuose plačialapių miškuose, pamiškėse ir aikštelėse, daugiausia su vasaržaliais ąžuolais.",
+        "cap": "Kepurėlė 4–15 cm skersmens (retai siekia 18–20 cm), iš pradžių pusrutuliška, vėliau iškili ir galiausiai pagalviška arba plokščia. Jos kraštas bukas, o luobelė maždaug 1 mm užsilenkia virš vamzdelių. Sausas, aksomiškas ar matinis paviršius jaunystėje būna ryškiai geltonas, citrinų arba ochros geltonumo, senstant tamsėja iki gelsvai rudo, alyviškai ochrinio ar kaštoninio, o paspaustose vietose dar labiau patamsėja. Subrendus ir sausu oru luobelė būdingai sueižėja į netaisyklingus daugiakampius lopinėlius, atidengdama šviesesnę tramą.",
+        "hymenium": "Vamzdeliai 1,5–2,5 cm gylio, siaurai priaugę prie koto arba prie jo įdubę, lengvai atsiskiria nuo kepurėlės tramos; jaunystėje ryškiai citrinų ar sieros geltonumo, senstant tampa nešvariai alyviškai geltoni arba pilkšvi. Poros labai smulkios (0,3–0,5 mm), apvalios arba šiek tiek kampuotos, iš pradžių ryškiai citrinų geltonumo, o paspaustos tampa rausvai rudos, purpuriškai rudos arba rusvai juodos. Bazidijos ketursporės, buožiškos (18–35 × 5–9 µm), cistidės buteliškos arba verpstiškos (20–55 × 4,5–11 µm), sagčių nėra.",
+        "stipe": "Pilnaviduris kotas 5–15 cm aukščio (retai iki 20 cm) ir 1,5–4 cm storio, jaunystėje buožiškas arba pilvotas, vėliau cilindriškas ar verpstiškas ir dažnai siaurėjantis į pagrindą. Jis balkšvai geltonas iki šviesiai citrinų ar šafrano geltonumo, išilgai briaunotas arba vagotas ir padengtas smulkiais ochros geltonumo, rusvais ar juodai rudais grūdėtais žvyneliais, dažnai išsidėsčiusiais išilgai briaunų ir kartais sudarančiais retą netikrą tinklelio raštą; liečiant paviršius tamsėja.",
+        "flesh": "Trama jaunystėje kieta, subrendusiose kepurėlėse suminkštėja, o kote yra kieta ir plaušinga; jos spalva balkšva iki šviesiai kreminės arba šiaudų geltonumo. Pjūvyje ar sąlytyje su oru ji parausta iki rausvos, lašišinės ar rausvai violetinės spalvos, paskui pamažu tamsėja iki pilkšvai violetinės ir galiausiai pajuosta. Kvapas silpnas, neišreikštas, skonis švelnus ir malonus. Veikiama cheminių reagentų, trama nuo formalino parausta iki oranžiškai raudonos, o nuo geležies sulfato tampa šviesiai žalia.",
+        "sporePrint": "Sporų atspaudas ochrinis arba alyviškai ochrinis. Bazidiosporos lygios, verpstiškos arba migdolo formos, 12–18 × 5–7,5 µm dydžio.",
+        "habitat": "Sudaro ektomikorizą daugiausia su vasaržaliais ąžuolais (Quercus, ypač Q. robur), rečiau su skroblu (Carpinus) ar buku (Fagus). Auga pavieniui arba nedidelėmis grupėmis šiltose kalkingose, molingose arba suslėgtose priemolio dirvose saulėtuose lapuočių miškuose, pamiškėse, aikštelėse ir palei takus, karštą ir sausą vasaros orą pakeldamas geriau nei daugelis kitų baravykinių grybų. Vaisiakūniai pasirodo nuo birželio iki rugsėjo.",
+        "uses": "Valgomas gerai termiškai apdorojus, nors kieti ir plaušingi kotai paprastai atmetami, o pirmenybė teikiama jaunoms kepurėlėms; kaip ir kiti šiurkščiakočiai raudonviršiai, žalias arba nepakankamai išvirtas gali sukelti virškinimo sutrikimų. Galima ruošti šviežią, marinuoti arba džiovinti, tačiau džiūdamas jis pajuosta. Kadangi didžiojoje Europos dalyje ši rūšis yra reta ir vietomis nykstanti, plačiai rekomenduojama jos nerinkti.",
+        "confusion": "Leccinellum pseudoscabrum taip pat gali turėti sueižėjusią, duobėtą kepurėlę ir tamsėjančią tramą, tačiau sudaro mikorizą su skroblu (Carpinus) ir turi balkšvas ar pilkšvas, o ne ryškiai geltonas poras. Rūšys Leccinellum lepidum ir Leccinellum corsicum pasižymi tamsesnėmis rudomis kepurėlėmis be geltono atspalvio arba su labai nežymiu geltonumu, auga su Viduržemio jūros regiono visžaliais ąžuolais ar švitrūnais (Cistus) ir dera daugiausia rudenį bei žiemą. Genties Butyriboletus rūšys taip pat turi geltonas poras ir gelsvus kotus, tačiau ant jų koto vietoj grūdėtų žvynelių yra tikras smulkus tinklelis, o trama mėlynuoja, o ne tampa rausvai violetinė ir juoda. Beržų raudonviršis (Leccinum scabrum) auga su beržais (Betula), turi balkšvas ar pilkšvas poras, nesueižėjusią kepurėlę ir nepajuostančią tramą. Kartusis pušynbaravykis (Tylopilus felleus) turi tinklišką kotą, senstant rausvėjančias poras, baltą netamsėjančią tramą ir labai kartų skonį.",
+        "notes": "Vaisiakūniuose yra krokipodino — benzotropolono pigmento. Čekijos nacionaliniame raudonajame sąraše rūšis priskirta pažeidžiamų (Vulnerable) kategorijai, o didžiojoje Šiaurės ir Vidurio Europos dalyje laikoma reta arba nykstančia."
+      },
+      "lv": {
+        "description": "Reta, siltummīloša ektomikorizas sēne, kas sastopama mērenajā un Dienvideiropā no Lielbritānijas un Francijas cauri Centrālajai un Dienvideiropai uz austrumiem līdz Kaukāzam. Aug uz augsnes siltos platlapju mežos, mežmalās un izcirtumos, galvenokārt kopā ar vasarzaļajiem ozoliem.",
+        "cap": "Cepurīte ir 4–15 cm (retāk līdz 18–20 cm) plata, sākumā puslodveida, vēlāk izliekta un visbeidzot spilvenveida vai plakana. Mala ir trula, un virsmiziņa par aptuveni 1 mm pārkāras pāri stobriņiem. Sausā, samtainā līdz matētā virsma jaunībā ir spilgti dzeltena, citrondzeltena vai okera dzeltena, ar vecumu kļūst tumšāka — dzeltenbrūna, olīvokera vai kastaņbrūna — un iespiedumu vietās satumst. Nobriedušiem augļķermeņiem un sausā laikā virsmiziņa raksturīgi saplaisā neregulāros daudzstūrainos laukumos, atsedzot gaišāko mīkstumu.",
+        "hymenium": "Stobriņi ir 1,5–2,5 cm gari, šauri pieauguši vai ap kātiņu ieliekti un viegli atdalāmi no cepurītes mīkstuma; jaunībā tie ir spilgti citrondzelteni līdz sērdzelteni, ar vecumu kļūst netīri olīvdzelteni vai pelēcīgi. Poras ir sīkas (0,3–0,5 mm), apaļas līdz nedaudz stūrainas, sākumā spilgti citrondzeltenas, bet iespiedumu vietās kļūst sarkanbrūnas, purpurbrūnas vai brūnganmelnas. Bazīdijas ir četrsporu, vālīšveida (18–35 × 5–9 µm), cistīdas — pudeļveida līdz vārpstveida (20–55 × 4,5–11 µm), un skavu nav.",
+        "stipe": "Blīvais kātiņš ir 5–15 cm garš (retāk līdz 20 cm) un 1,5–4 cm resns, jaunībā vālīšveida vai vēderaini uzpūsts, vēlāk cilindrisks līdz vārpstveida un bieži sašaurinās virzienā uz pamatni. Tas ir bālgani dzeltens līdz gaiši citrondzeltens vai safrāndzeltens, gareniski rievots vai šķautņains un klāts ar smalkām okera dzeltenām līdz brūnganām vai melnbrūnām graudainām zvīņām, kas bieži izvietotas gar šķautnēm un vietām veido irdenu pseidotīklojumu; pieskaroties virsma satumst.",
+        "flesh": "Mīkstums jaunībā ir stingrs, nobriedušās cepurītēs kļūst mīkstāks, bet kātiņā ir sīksts un šķiedrains; tā krāsa ir bālgana līdz gaiši krēmkrāsas vai salmu dzeltena. Griezumā vai saskarē ar gaisu tas iekrāsojas sārts, laškrāsas vai sarkanviolets, tad lēnām kļūst pelēkviolets un visbeidzot melngans. Smarža ir vāja un neizteikta, garša maiga un patīkama. Reaģējot ar ķīmiskajiem reaģentiem, mīkstums ar formalīnu iekrāsojas oranžsarkans, bet ar dzelzs sulfātu — gaiši zaļš.",
+        "sporePrint": "Sporu nospiedums ir okera līdz olīvokera krāsā. Bazīdijsporas ir gludas, vārpstveida līdz mandeļveida, 12–18 × 5–7,5 µm lielas.",
+        "habitat": "Veido ektomikorizu galvenokārt ar vasarzaļajiem ozoliem (Quercus, īpaši Q. robur), retāk ar skābardi (Carpinus) vai dižskābardi (Fagus). Aug pa vienai vai nelielās grupās siltās kaļķainās, mālainās vai blīvās smilšmāla augsnēs saulainos lapu koku mežos, mežmalās, laucēs un gar takām, labāk nekā daudzas citas bekas panesot karstu un sausu vasaras laiku. Augļķermeņi parādās no jūnija līdz septembrim.",
+        "uses": "Ēdama pēc rūpīgas termiskās apstrādes, lai gan sīkstos un šķiedrainos kātiņus parasti atmet un dod priekšroku jaunām cepurītēm; tāpat kā citi raupjkāta lācīši, tā var izraisīt kuņģa un zarnu trakta traucējumus, ja tiek ēsta neapstrādāta vai nepietiekami pagatavota. Var gatavot svaigu, marinēt vai žāvēt, taču žāvējot tā nomelnē. Tā kā suga lielā daļā Eiropas ir reta un vietām apdraudēta, plaši iesaka to nevākt.",
+        "confusion": "Leccinellum pseudoscabrum arī var būt saplaisājusi, bedraina cepurīte un tumšojošs mīkstums, taču tā veido mikorizu ar skābardi (Carpinus) un tai ir bālganas līdz pelēcīgas, nevis spilgti dzeltenas poras. Sugām Leccinellum lepidum un Leccinellum corsicum ir tumšāk brūna cepurīte bez dzeltena toņa vai ar ļoti nelielu dzeltenumu, tās saistītas ar Vidusjūras mūžzaļajiem ozoliem vai klinšrozēm (Cistus) un augļķermeņus veido galvenokārt rudenī un ziemā. Ģints Butyriboletus sugām arī ir dzeltenas poras un dzeltenīgs kātiņš, taču uz kātiņa graudainu zvīņu vietā ir īsts smalks tīklojums, un mīkstums griezumā zilē, nevis kļūst sārtviolets līdz melns. Bērzu lācītis (Leccinum scabrum) saistīts ar bērziem (Betula), tam ir bālganas līdz pelēcīgas poras, nesaplaisājusi cepurīte un mīkstums, kas nemelnē. Rūgtajai bekai (Tylopilus felleus) ir tīklots kātiņš, poras ar vecumu kļūst sārtas, mīkstums ir balts un nemelnē, bet garša ir stipri rūgta.",
+        "notes": "Augļķermeņi satur krokipodīnu — benzotropolona pigmentu. Čehijas nacionālajā Sarkanajā sarakstā suga iekļauta kā jutīga (Vulnerable), un lielā daļā Ziemeļeiropas un Centrāleiropas tā tiek uzskatīta par retu vai apdraudētu."
+      },
+      "nl": {
+        "description": "Een zeldzame, warmteminnende ectomycorrhizavormende boleet uit gematigd en zuidelijk Europa, voorkomend van Groot-Brittannië en Frankrijk via Midden- en Zuid-Europa oostwaarts tot in de Kaukasus. Hij groeit op de grond in warme loofbossen, bosranden en open plekken, voornamelijk in symbiose met bladverliezende eiken.",
+        "cap": "Met een diameter van 4–15 cm (soms tot 18–20 cm) is de hoed aanvankelijk halfbolvormig, later gewelfd en uiteindelijk kussenvormig of vlak uitgespreid. De rand is stomp, met een hoedhuid die ongeveer 1 mm over de buizen hangt. Het droge, fluwelige tot matte oppervlak is bij jonge exemplaren heldergeel, citroengeel of okergeel, verdonkert met de leeftijd tot geelbruin, olijfoker of kastanjebruin en kleurt donkerder op drukplekken. Bij rijpheid en droog weer barst de hoedhuid kenmerkend open in onregelmatige veelhoekige velden, waardoor het blekere vlees zichtbaar wordt.",
+        "hymenium": "De buizen zijn 1,5–2,5 cm lang, aangehecht tot smal aangehecht of rond de steel uitgerand, en laten gemakkelijk los van het hoedvlees; ze zijn bij jonge vruchtlichamen helder citroengeel tot zwavelgeel en worden later vuil olijfgeel of grijsachtig. De poriën zijn zeer fijn (0,3–0,5 mm), rond tot zwak hoekig, aanvankelijk helder citroengeel en bij kneuzing roodbruin, purperbruin of bruinzwart verkleurend. De basidiën zijn viersporig en knotsvormig (18–35 × 5–9 µm), de cystiden zijn fles- tot spoelvormig (20–55 × 4,5–11 µm) en gespen ontbreken.",
+        "stipe": "De stevige steel is 5–15 cm hoog (soms tot 20 cm) en 1,5–4 cm dik, in de jeugd knotsvormig of buikig gezwollen, later cilindrisch tot spoelvormig en vaak naar de basis toe versmald. Hij is witgeel tot bleek citroengeel of saffraangeel, overlangs geribd of gegroefd en bezet met fijne okergele tot bruinachtige of zwartbruine korrelige schubjes, vaak langs de ribben gerangschikt en soms een los schijnnet vormend; het oppervlak wordt donkerder bij aanraking.",
+        "flesh": "Het vlees is jong stevig, wordt in rijpe hoeden zachter en in de steel taai en vezelig, en is witachtig tot bleek crème of strogeel. Bij doorsnijden of blootstelling aan de lucht loopt het roze, zalmkleurig of roodviolet aan, waarna het langzaam verdonkert tot grijsviolet en uiteindelijk zwartachtig. De geur is zwak en onopvallend en de smaak is mild en aangenaam. Met chemische reagentia kleurt het vlees oranjerood met formaline en lichtgroen met ijzersulfaat.",
+        "sporePrint": "De sporenprint is okerkleurig tot olijfoker. De basidiosporen zijn glad, spoel- tot amandelvormig en meten 12–18 × 5–7,5 µm.",
+        "habitat": "Ectomycorrhizavormend, voornamelijk met bladverliezende eiken (Quercus, vooral Q. robur), en minder vaak met haagbeuk (Carpinus) of beuk (Fagus). Hij groeit alleen of in kleine groepen op warme, kalkrijke, kleiige of verdichte leembodems in zonnige loofbossen, bosranden, open plekken en langs paden, en verdraagt warm, droog zomerweer beter dan veel andere boleten. Vruchtlichamen verschijnen van juni tot september.",
+        "uses": "Eetbaar na grondig verhitten, al worden de taaie, vezelige stelen meestal weggegooid en hebben jonge hoeden de voorkeur; net als andere ruigsteelboleten kan hij rauw of onvoldoende verhit maag-darmklachten veroorzaken. Hij kan vers worden bereid, ingelegd of gedroogd, waarbij hij tijdens het drogen zwart kleurt. Omdat de soort in grote delen van Europa zeldzaam en plaatselijk bedreigd is, wordt breed aangeraden hem niet te plukken.",
+        "confusion": "Leccinellum pseudoscabrum kan eveneens een gebarsten, oneffen hoed en donker verkleurend vlees hebben, maar groeit bij Carpinus en heeft witachtige tot grijsachtige in plaats van heldergele poriën. Leccinellum lepidum en Leccinellum corsicum hebben donkerder bruine hoeden met weinig of geen geel, groeien bij mediterrane groenblijvende eiken of Cistus en verschijnen vooral in de herfst en winter. Soorten van Butyriboletus hebben ook gele poriën en gelige stelen, maar dragen een echt fijn netwerk op de steel in plaats van korrelige schubjes en verkleuren blauw in plaats van rozeviolet tot zwart. Leccinum scabrum groeit bij Betula, heeft witachtige tot grijsachtige poriën, een ongebarsten hoed en vlees dat niet zwart wordt. Tylopilus felleus heeft een netvormige steel, poriën die met de leeftijd roze worden, wit niet-zwartwordend vlees en een sterk bittere smaak.",
+        "notes": "De vruchtlichamen bevatten crocipodine, een benzotropolonpigment. De soort staat als Kwetsbaar (Vulnerable) op de Tsjechische nationale rode lijst en wordt in grote delen van Noord- en Midden-Europa als zeldzaam of bedreigd beschouwd."
+      },
+      "no": {
+        "description": "En uvanlig, varmekjær ektomykorrhizadannende rørsopp som hører hjemme i tempererte og sørlige Europa, utbredt fra Storbritannia og Frankrike gjennom Mellom- og Sør-Europa østover til Kaukasus. Den vokser på bakken i varme løvskoger, skogkanter og lysninger, hovedsakelig i samliv med løvfellende eikearter.",
+        "cap": "Hatten måler 4–15 cm i diameter (enkelte ganger 18–20 cm) og begynner halvkuleformet før den brer seg ut til hvelvet og til slutt puteformet eller avflatet. Kanten er butt, med en hatthud som henger litt ut over rørene med omkring 1 mm. Den tørre, fløyelsaktige til matte overflaten er som ung klargul, sitrongul eller okergul, men mørkner med alderen til gulbrun, olivenoker eller kastanjebrun og blir mørkere ved trykk. Ved modenhet og i tørt vær sprekker hatthuden karakteristisk opp i uregelmessige, mangekantede felt som avdekker det lysere kjøttet under.",
+        "hymenium": "Rørene er 1,5–2,5 cm dype, tilvokste til smalt festede eller nedtrykte rundt stilken, og lette å løsne fra hattkjøttet; de er klart sitrongule til svovelgule som unge og blir skittent olivengule eller gråaktige med alderen. Porene er svært små (0,3–0,5 mm), avrundede til svakt kantete, først klart sitrongule og anløpende rødbrune, purpurbrune eller brunsvarte ved trykk. Basidiene er 4-sporede og kølleformede (18–35 × 5–9 µm), cystidene er flaske- til spoleformede (20–55 × 4,5–11 µm), og bøyler mangler.",
+        "stipe": "Den kompakte stilken er 5–15 cm høy (av og til opptil 20 cm) og 1,5–4 cm tykk, kølleformet eller buket oppsvulmet som ung, senere sylindrisk til spoleformet og ofte avsmalnende mot basis. Den er hvitgul til blekt sitrongul eller safrangul, lengderibbet eller furet og dekket av fine okergule til brunlige eller svartbrune kornede skjell som ofte står langs ribbene og noen ganger danner et løst falskt årenett; overflaten mørkner ved berøring.",
+        "flesh": "Kjøttet er fast som ungt, men blir bløtere i modne hatter og seigt og trevlete i stilken, og fargen er hvitaktig til blekt kremfarget eller strågul. Ved overskjæring eller kontakt med luft slår det over i rosa, laksefarget eller rødfiolett før det langsomt mørkner til gråfiolett og til slutt svartaktig. Lukten er mild og utydelig, og smaken er mild og behagelig. Med kjemiske reagenser farges kjøttet oransjerødt av formalin og lysegrønt av jernsulfat.",
+        "sporePrint": "Sporeavtrykket er okerfarget til olivenoker. Basidiesporene er glatte, spole- til mandelformede og måler 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomykorrhizadannende hovedsakelig med løvfellende eikearter (Quercus, særlig Q. robur), og sjeldnere med agnbøk (Carpinus) eller bøk (Fagus). Den vokser enkeltvis eller i små grupper på varme, kalkrike, leirholdige eller faste moldjorder i solrike løvskoger, skogkanter, lysninger og langs stier, og tåler varmt, tørt sommervær bedre enn mange andre rørsopper. Fruktlegemene kommer fra juni til september.",
+        "uses": "Spiselig etter grundig varmebehandling, men de seige, trevlete stilkene kastes som regel, og unge hatter foretrekkes; i likhet med andre skrubbsopper kan den gi mage- og tarmplager dersom den spises rå eller utilstrekkelig varmebehandlet. Den kan tilberedes fersk, syltes eller tørkes, og den svartner ved tørking. Fordi arten er uvanlig og lokalt truet i store deler av Europa, anbefales det bredt å la den stå uplukket.",
+        "confusion": "Leccinellum pseudoscabrum kan også ha en oppsprukket, gropete hatt og mørknende kjøtt, men danner mykorrhiza med Carpinus og har hvitaktige til gråaktige fremfor klargule porer. Leccinellum lepidum og Leccinellum corsicum har mørkere brune hatter med lite eller intet gult, vokser med eviggrønne middelhavseiker eller Cistus og danner fruktlegemer hovedsakelig om høsten og vinteren. Arter i slekten Butyriboletus har også gule porer og gulaktige stilker, men bærer et ekte fint årenett på stilken i stedet for kornede skjell og blåner i stedet for å skifte fra rosafiolett til svart. Leccinum scabrum er knyttet til Betula, har hvitaktige til gråaktige porer, hel hatt og kjøtt som ikke svartner. Tylopilus felleus har årenett på stilken, porer som blir rosa med alderen, hvitt kjøtt som ikke svartner og en sterkt bitter smak.",
+        "notes": "Fruktlegemene inneholder crocipodin, et benzotropolonpigment. Arten er oppført som Sårbar (Vulnerable) på den tsjekkiske nasjonale rødlisten og regnes som uvanlig eller truet i store deler av Nord- og Mellom-Europa."
+      },
+      "pl": {
+        "description": "Niezbyt częsty, ciepłolubny grzyb ektomikoryzowy z grupy borowikowatych, rodzimy dla umiarkowanej i południowej Europy, występujący od Wielkiej Brytanii i Francji przez Europę Środkową i Południową na wschód aż po Kaukaz. Rośnie na ziemi w ciepłych lasach liściastych, na skrajach lasów i polanach, głównie w symbiozie z dębami zrzucającymi liście.",
+        "cap": "Kapelusz o średnicy 4–15 cm (wyjątkowo osiągający 18–20 cm) jest początkowo półkulisty, następnie wypukły, a w końcu poduszkowaty lub spłaszczony, o tępym brzegu. Skórka nieznacznie wystaje poza rurki na około 1 mm. Sucha, aksamitna do matowej powierzchnia jest za młodu jasnożółta, cytrynowożółta lub ochrowożółta, z wiekiem ciemnieje do żółtobrązowej, oliwkowoochrowej lub kasztanowobrązowej i ciemnieje w miejscach uciśnięcia. U dojrzałych owocników i podczas suchej pogody skórka charakterystycznie pęka na nieregularne wielokątne poletka, odsłaniając jaśniejszy miąższ pod spodem.",
+        "hymenium": "Rurki mają 1,5–2,5 cm długości, są przyrośnięte do wąsko przyczepionych lub wycięte przy trzonie i łatwo oddzielają się od miąższu kapelusza; za młodu są jasno cytrynowożółte do siarkowożółtych, z wiekiem stają się brudno oliwkowożółte lub szarawe. Pory są drobne (0,3–0,5 mm), okrągławe do lekko kanciastych, początkowo jasno cytrynowożółte, a po uciśnięciu przebarwiają się na czerwonobrązowo, purpurowobrązowo lub brązowoczarno. Podstawki są 4-zarodnikowe i maczugowate (18–35 × 5–9 µm), cystydy są butelkowate do wrzecionowatych (20–55 × 4,5–11 µm), a sprzążek brak.",
+        "stipe": "Pełny trzon ma 5–15 cm wysokości (wyjątkowo do 20 cm) i 1,5–4 cm grubości; za młodu jest maczugowaty lub brzuchato zgrubiały, z czasem staje się walcowaty do wrzecionowatego i często zwęża się ku podstawie. Ma barwę białawą z żółtym odcieniem do jasno cytrynowożółtej lub szafranowożółtej, jest podłużnie żeberkowany lub bruzdkowany i pokryty drobnymi ochrowożółtymi do brązowawych lub czarnobrązowych ziarnistymi łuseczkami, często ułożonymi wzdłuż żeberek i czasem tworzącymi luźną rzekomą siateczkę; powierzchnia ciemnieje w miejscach dotknięcia.",
+        "flesh": "Miąższ jest za młodu jędrny, w dojrzałych kapeluszach mięknie, a w trzonie jest twardy i włóknisty; ma barwę białawą do jasnokremowej lub słomkowożółtej. Po przekrojeniu lub wystawieniu na działanie powietrza nabiera barwy różowawej, łososiowej lub czerwonofioletowej, po czym powoli ciemnieje do szarofioletowej, a ostatecznie czarniawej. Zapach jest łagodny i niewyraźny, a smak łagodny i przyjemny. Pod wpływem odczynników chemicznych miąższ barwi się na pomarańczowoczerwono z formaliną oraz na bladozielono z siarczanem żelaza(II).",
+        "sporePrint": "Wysyp zarodników jest ochrowy do oliwkowoochrowego. Bazydiospory są gładkie, wrzecionowate do migdałowatych, o wymiarach 12–18 × 5–7,5 µm.",
+        "habitat": "Grzyb ektomikoryzowy, związany przede wszystkim z dębami zrzucającymi liście (Quercus, zwłaszcza Q. robur), rzadziej z grabem (Carpinus) lub bukiem (Fagus). Rośnie pojedynczo lub w niewielkich grupach na ciepłych, wapiennych, gliniastych lub zbitych glebach iłowych w nasłonecznionych lasach liściastych, na skrajach lasów, polanach i wzdłuż ścieżek, znosząc gorącą i suchą letnią pogodę lepiej niż wiele innych grzybów rurkowych. Owocniki pojawiają się od czerwca do września.",
+        "uses": "Jadalny po dokładnej obróbce termicznej, choć twarde, włókniste trzony zazwyczaj się odrzuca, a najbardziej cenione są młode kapelusze; podobnie jak inne grzyby o szorstkim trzonie, spożyty na surowo lub niedogotowany może powodować dolegliwości żołądkowo-jelitowe. Można go przyrządzać na świeżo, marynować lub suszyć, przy czym podczas suszenia czernieje. Ponieważ w znacznej części Europy jest rzadki i lokalnie zagrożony, powszechnie zaleca się pozostawianie go w naturze.",
+        "confusion": "Koźlarek grabowy (Leccinellum pseudoscabrum) również może mieć popękany, dołkowaty kapelusz i ciemniejący miąższ, ale współżyje z grabem (Carpinus) i ma białawe do szarawych, a nie jasnożółte pory. Leccinellum lepidum i Leccinellum corsicum mają ciemniejsze, brązowe kapelusze z niewielkim udziałem barwy żółtej lub bez niej, współżyją ze śródziemnomorskimi zimozielonymi dębami lub czystkami (Cistus) i owocnikują głównie jesienią oraz zimą. Gatunki z rodzaju Butyriboletus mają podobnie żółte pory i żółtawe trzony, lecz posiadają na trzonie prawdziwą drobną siateczkę zamiast ziarnistych łuseczek i sinieją, a nie przebarwiają się na różowofioletowo do czarnego. Koźlarz babka (Leccinum scabrum) wiąże się z brzozą (Betula), ma białawe do szarawych pory, niepopękany kapelusz i nieczerniejący miąższ. Goryczak żółciowy (Tylopilus felleus) ma siateczkowany trzon, pory różowiejące z wiekiem, biały nieczerniejący miąższ i silnie gorzki smak.",
+        "notes": "Owocniki zawierają krocypodynę, barwnik benzotropolonowy. Na czeskiej krajowej czerwonej liście ma status gatunku narażonego (Vulnerable), a w dużej części północnej i środkowej Europy uznawany jest za rzadki lub zagrożony."
+      },
+      "pt": {
+        "description": "Um boleto ectomicorrízico termófilo e pouco comum, nativo da Europa temperada e meridional, com distribuição desde a Grã-Bretanha e a França pela Europa central e do sul para leste até ao Cáucaso. Cresce no solo em bosques quentes de folhosas, orlas florestais e clareiras, sobretudo em associação com carvalhos caducifólios.",
+        "cap": "Com 4–15 cm de diâmetro (atingindo ocasionalmente 18–20 cm), o chapéu começa por ser hemisférico, expandindo-se depois para convexo e por fim almofadado ou aplanado. A margem é obtusa, com a cutícula a sobressair ligeiramente sobre os tubos cerca de 1 mm. A superfície, seca e aveludada a mate, é amarelo-vivo, amarelo-limão ou amarelo-ocre nos exemplares jovens, escurecendo com a idade para castanho-amarelado, ocre-oliváceo ou castanho-escuro, e tornando-se mais escura quando magoada. Na maturidade e em tempo seco, a cutícula greta caracteristicamente em placas poligonais irregulares, revelando a carne mais pálida por baixo.",
+        "hymenium": "Os tubos têm 1,5–2,5 cm de profundidade, são adnatos a estreitamente ligados ou deprimidos em torno do estipe, e separam-se facilmente da carne do chapéu; são amarelo-limão vivo a amarelo-enxofre nos jovens, tornando-se amarelo-oliváceo sujo ou acinzentados com a idade. Os poros são diminutos (0,3–0,5 mm), arredondados a ligeiramente angulosos, amarelo-limão vivo de início e manchando-se de castanho-avermelhado, castanho-arroxeado ou castanho-anegrado ao toque. Os basídios são tetraspóricos e claviformes (18–35 × 5–9 µm), os cistídios são lageniformes a fusiformes (20–55 × 4,5–11 µm) e não existem ansas de anastomose.",
+        "stipe": "O estipe, maciço, mede 5–15 cm de altura (ocasionalmente até 20 cm) e 1,5–4 cm de espessura, sendo claviforme ou ventricoso-inchado nos jovens e tornando-se cilíndrico a fusiforme, frequentemente atenuado para a base. É amarelo-esbranquiçado a amarelo-limão pálido ou amarelo-açafrão, longitudinalmente estriado ou sulcado, e coberto por finas escamas granulosas (escabrosidades) amarelo-ocre a acastanhadas ou castanho-anegradas, frequentemente alinhadas ao longo das costelas e formando por vezes um pseudoretículo frouxo; a superfície escurece quando manuseada.",
+        "flesh": "Firme nos jovens, tornando-se mais mole nos chapéus maduros e dura e fibrosa no estipe, a carne é esbranquiçada a creme pálido ou amarelo-palha. Ao corte ou em contacto com o ar, tinge-se de rosado, salmão ou vermelho-violáceo antes de escurecer lentamente para cinzento-violáceo e por fim enegrecido. O odor é suave e indistinto e o sabor é suave e agradável. Com reagentes químicos, a carne fica vermelho-alaranjada com formol e verde-pálida com sulfato ferroso.",
+        "sporePrint": "A esporada é ocre a ocre-olivácea. Os basidiósporos são lisos, fusiformes a amigdaliformes, medindo 12–18 × 5–7,5 µm.",
+        "habitat": "Ectomicorrízico sobretudo com carvalhos caducifólios (Quercus, especialmente Q. robur) e menos frequentemente com carpino (Carpinus) ou faia (Fagus). Cresce isolado ou em pequenos grupos em solos quentes, calcários, argilosos ou franco-compactados, em bosques caducifólios soalheiros, orlas florestais, clareiras e ao longo de caminhos, tolerando o tempo quente e seco de verão melhor do que muitos outros boletos. Os corpos frutíferos surgem de junho a setembro.",
+        "uses": "Comestível após cozedura prolongada, embora os estipes duros e fibrosos sejam normalmente descartados e se prefiram os chapéus jovens; tal como outros boletos de estipe escabroso, pode causar perturbações gastrointestinais se for consumido cru ou mal cozinhado. Pode ser cozinhado fresco, conservado em vinagre ou seco, escurecendo para preto durante a secagem. Por ser pouco comum e localmente ameaçado em grande parte da Europa, recomenda-se amplamente que não seja colhido.",
+        "confusion": "Leccinellum pseudoscabrum pode também apresentar chapéu gretado e irregularmente deprimido e carne que escurece, mas associa-se a Carpinus e tem poros esbranquiçados a acinzentados em vez de amarelo-vivo. Leccinellum lepidum e Leccinellum corsicum têm chapéus castanhos mais escuros com pouco ou nenhum amarelo, associam-se a carvalhos perenifólios mediterrânicos ou a Cistus e frutificam sobretudo no outono e no inverno. As espécies de Butyriboletus partilham poros amarelos e estipes amarelados, mas possuem um verdadeiro retículo fino no estipe em vez de escabrosidades granulosas e azuleiam em vez de virar de rosa-violáceo a preto. Leccinum scabrum associa-se a Betula, tem poros esbranquiçados a acinzentados, chapéu não gretado e carne que não enegrece. Tylopilus felleus tem estipe reticulado, poros que se tornam rosados com a idade, carne branca que não enegrece e sabor fortemente amargo.",
+        "notes": "Os corpos frutíferos contêm crocipodina, um pigmento benzotropolónico. Está listado como Vulnerável (Vulnerable) na Lista Vermelha nacional checa e é considerado pouco comum ou ameaçado em grande parte da Europa setentrional e central."
+      },
+      "ro": {
+        "description": "Un bolet ectomicorizic termofil, puțin comun, nativ în Europa temperată și meridională, răspândit din Marea Britanie și Franța prin Europa Centrală și de Sud spre est până în Caucaz. Crește pe sol în păduri calde de foioase, la margini de pădure și în luminișuri, în principal în asociere cu stejari cu frunze căzătoare.",
+        "cap": "Măsurând 4–15 cm în diametru (atingând ocazional 18–20 cm), pălăria este inițial emisferică, apoi se extinde devenind convexă și în cele din urmă pernițată sau aplatizată, cu marginea obtuză. Cuticula depășește ușor tuburile cu aproximativ 1 mm. Suprafața uscată, catifelată până la mată, este galben-aprins, galben-lămâie sau galben-ocru în tinerețe, închizându-se cu vârsta spre galben-brun, ocru-măsliniu sau brun-castaniu și devenind mai închisă la atingere. La maturitate și pe vreme uscată, cuticula crapă caracteristic în plăci poligonale neregulate, lăsând să se vadă carnea mai deschisă dedesubt.",
+        "hymenium": "Tuburile au 1,5–2,5 cm lungime, sunt adnate până la îngust prinse sau adâncite în jurul piciorului și ușor detașabile de carnea pălăriei; în tinerețe sunt galben-lămâie aprins până la galben-sulf, devenind cu vârsta galben-măsliniu tern sau cenușii. Porii sunt foarte fini (0,3–0,5 mm), rotunjiți până la ușor unghiulari, inițial galben-lămâie aprins, pătându-se la apăsare în brun-roșcat, brun-purpuriu sau brun-negricios. Bazidiile sunt tetrasporice și clavate (18–35 × 5–9 µm), cistidele sunt lageniforme până la fusiforme (20–55 × 4,5–11 µm), iar fibulele lipsesc.",
+        "stipe": "Piciorul plin are 5–15 cm înălțime (ocazional până la 20 cm) și 1,5–4 cm grosime, fiind claviform sau umflat-ventricos în tinerețe, devenind cilindric până la fusiform și adesea subțiat spre bază. Este galben-albicios până la galben-lămâie pal sau galben-șofran, striat sau brăzdat longitudinal și acoperit cu solzișori granulari fini de culoare galben-ocru până la brunie sau brun-negricioasă, adesea aliniați de-a lungul coastelor și formând uneori o pseudo-rețea laxă; suprafața se închide la culoare la manipulare.",
+        "flesh": "Fermă în tinerețe, devenind mai moale în pălăriile mature și tare, fibroasă în picior, carnea este albicioasă până la crem-pal sau galben-pai. La tăiere sau la contactul cu aerul, capătă o nuanță rozalie, somon sau roșu-violet, apoi se închide lent spre cenușiu-violet și în cele din urmă negricios. Mirosul este slab și nedistinct, iar gustul este blând și plăcut. Cu reactivi chimici, carnea se colorează în roșu-portocaliu cu formol și în verde-pal cu sulfat feros.",
+        "sporePrint": "Amprenta sporală este ocru până la ocru-măsliniu. Bazidiosporii sunt netezi, fusiformi până la amigdaliformi, măsurând 12–18 × 5–7,5 µm.",
+        "habitat": "Specie ectomicorizică asociată în principal cu stejari cu frunze căzătoare (Quercus, în special Q. robur), mai rar cu carpen (Carpinus) sau fag (Fagus). Crește izolat sau în grupuri mici pe soluri calde, calcaroase, argiloase sau lutoase compactate, în păduri de foioase însorite, la margini de pădure, în luminișuri și de-a lungul potecilor, tolerând verile calde și uscate mai bine decât mulți alți boleți. Corpurile de fructificare apar din iunie până în septembrie.",
+        "uses": "Comestibilă după o preparare termică temeinică, deși picioarele tari și fibroase sunt de obicei înlăturate și se preferă pălăriile tinere; la fel ca alți boleți cu picior solzos, poate provoca tulburări gastrointestinale dacă este consumată crudă sau insuficient gătită. Poate fi gătită proaspătă, murată sau uscată, înnegrindu-se la uscare. Deoarece este rară și amenințată local în mare parte din Europa, se recomandă în general să nu fie culeasă.",
+        "confusion": "Leccinellum pseudoscabrum poate avea, de asemenea, pălăria crăpată și cu gropițe, precum și carnea care se închide la culoare, dar se asociază cu carpenul (Carpinus) și are pori albicioși până la cenușii, nu galben-aprinși. Leccinellum lepidum și Leccinellum corsicum au pălării brun mai închis, cu puțin sau deloc galben, se asociază cu stejari mediteraneeni sempervirescenți sau cu cistus (Cistus) și fructifică în principal toamna și iarna. Speciile genului Butyriboletus au în comun porii galbeni și picioarele gălbui, dar prezintă o rețea fină adevărată pe picior în locul solzișorilor granulari și se albăstresc în loc să vireze în roz-violet și apoi negru. Buretele călugăresc (Leccinum scabrum) se asociază cu mesteacănul (Betula), are pori albicioși până la cenușii, pălărie necrăpată și carne care nu se înnegrește. Hribul amar (Tylopilus felleus) are picior reticulat, pori care devin roz cu vârsta, carne albă care nu se înnegrește și gust puternic amar.",
+        "notes": "Corpurile de fructificare conțin crocipodină, un pigment benzotropolonic. Este inclusă în categoria vulnerabilă (Vulnerable) pe lista roșie națională a Cehiei și este considerată rară sau amenințată în mare parte din Europa de Nord și Centrală."
+      },
+      "ru": {
+        "description": "Редкий теплолюбивый эктомикоризный трубчатый гриб, распространенный в умеренной и южной Европе от Великобритании и Франции через Центральную и Южную Европу на восток до Кавказа. Растет на почве в теплых широколиственных лесах, на опушках и полянах, главным образом в симбиозе с листопадными дубами.",
+        "cap": "Шляпка диаметром 4–15 см (изредка до 18–20 см), сначала полушаровидная, затем выпуклая и наконец подушковидная или распростертая. Край тупой, а кожица слегка свисает над трубочками примерно на 1 мм. Сухая, бархатистая до матовой поверхность у молодых грибов ярко-желтая, лимонно-желтая или охристо-желтая, с возрастом темнеет до желто-бурой, оливково-охристой или каштаново-коричневой и темнеет в местах повреждений. В зрелости и в сухую погоду кожица характерно растрескивается на неправильные многоугольные участки, обнажая более светлую мякоть.",
+        "hymenium": "Трубочки длиной 1,5–2,5 см, приросшие, узко прикрепленные или выемчатые у ножки и легко отделяются от мякоти шляпки; у молодых плодовых тел ярко-лимонно-желтые до серно-желтых, с возрастом становятся грязно-оливково-желтыми или сероватыми. Поры мелкие (0,3–0,5 мм), округлые до слегка угловатых, сначала ярко-лимонно-желтые, при надавливании буреют до красновато-коричневых, пурпурно-коричневых или коричневато-черных. Базидии 4-споровые, булавовидные (18–35 × 5–9 мкм), цистиды бутылковидные до веретеновидных (20–55 × 4,5–11 мкм), пряжки отсутствуют.",
+        "stipe": "Плотная ножка высотой 5–15 см (изредка до 20 см) и толщиной 1,5–4 см, у молодых грибов булавовидная или вздутая, позднее цилиндрическая до веретеновидной и часто сужающаяся к основанию. Она беловато-желтая до бледно-лимонно-желтой или шафраново-желтой, продольно-ребристая или бороздчатая и покрыта мелкими охристо-желтыми, буроватыми или черно-бурыми зернистыми чешуйками, часто расположенными вдоль ребер и иногда образующими рыхлую ложную сеточку; при прикосновении поверхность темнеет.",
+        "flesh": "Мякоть в молодости плотная, в зрелых шляпках становится мягче, а в ножке жесткая и волокнистая; цвет беловатый до бледно-кремового или соломенно-желтого. На срезе и на воздухе она розовеет до розовой, лососевой или красновато-фиолетовой, затем медленно темнеет до серовато-фиолетовой и в конце концов чернеет. Запах слабый, невыраженный, вкус мягкий и приятный. Под действием химических реактивов мякоть окрашивается в оранжево-красный цвет от формалина и в бледно-зеленый от сульфата железа.",
+        "sporePrint": "Споровый порошок охристый до оливково-охристого. Базидиоспоры гладкие, веретеновидные до миндалевидных, размером 12–18 × 5–7,5 мкм.",
+        "habitat": "Образует эктомикоризу преимущественно с листопадными дубами (Quercus, особенно Q. robur), реже с грабом (Carpinus) или буком (Fagus). Растет одиночно или небольшими группами на теплых известковых, глинистых или уплотненных суглинистых почвах в солнечных лиственных лесах, на опушках, полянах и вдоль троп, перенося жаркую и сухую летнюю погоду лучше многих других трубчатых грибов. Плодовые тела появляются с июня по сентябрь.",
+        "uses": "Съедобен после тщательной термической обработки, хотя жесткие волокнистые ножки обычно удаляют и предпочитают молодые шляпки; как и другие обабки, в сыром или недоготовленном виде может вызывать расстройство желудочно-кишечного тракта. Его можно готовить свежим, мариновать или сушить, причем при сушке он чернеет. Поскольку вид редок и местами находится под угрозой исчезновения на значительной части Европы, широко рекомендуется воздерживаться от его сбора.",
+        "confusion": "Leccinellum pseudoscabrum также может иметь растрескивающуюся, ямчатую шляпку и темнеющую мякоть, но связан с грабом (Carpinus) и отличается беловатыми или сероватыми, а не ярко-желтыми порами. У Leccinellum lepidum и Leccinellum corsicum более темные коричневые шляпки почти без желтого оттенка, они образуют микоризу со средиземноморскими вечнозелеными дубами или ладанником (Cistus) и плодоносят главным образом осенью и зимой. Виды рода Butyriboletus также имеют желтые поры и желтоватые ножки, но несут на ножке настоящую тонкую сеточку вместо зернистых чешуек и синеют на срезе, а не меняют цвет через розово-фиолетовый к черному. Подберезовик обыкновенный (Leccinum scabrum) связан с березами (Betula), имеет беловатые или сероватые поры, нерастрескивающуюся шляпку и нечернеющую мякоть. Желчный гриб (Tylopilus felleus) отличается сетчатой ножкой, розовеющими с возрастом порами, белой нечернеющей мякотью и сильно горьким вкусом.",
+        "notes": "Плодовые тела содержат кроциподин — бензотрополоновый пигмент. Вид включен как уязвимый (Vulnerable) в национальный Красный список Чехии и считается редким или находящимся под угрозой исчезновения на значительной части Северной и Центральной Европы."
+      },
+      "sk": {
+        "description": "Nezvyčajná, teplomilná ektomykorízna hríbovitá huba pôvodná v miernej a južnej Európe, s výskytom od Británie a Francúzska cez strednú a južnú Európu na východ až po Kaukaz. Rastie na zemi v teplých listnatých lesoch, na okrajoch lesov a lesných čistinkách, najmä v symbióze s opadavými dubmi.",
+        "cap": "Klobúk má priemer 4–15 cm (zriedkavo dosahuje 18–20 cm), za mladi je polguľovitý, neskôr sa rozprestiera do klenutého a nakoniec poduškovitého až plochého tvaru s tupým okrajom. Pokožka mierne presahuje cez rúrky približne o 1 mm. Suchý, zamatový až matný povrch je za mladi jasnožltý, citrónovožltý alebo okrovožltý, vekom tmavne do žltohnedej, olivovookrovej alebo gaštanovohnedej farby a po otlačení tmavne. V dospelosti a za suchého počasia pokožka charakteristicky praská na nepravidelné mnohouholníkové políčka, čím odhaľuje svetlejšiu dužinu pod ňou.",
+        "hymenium": "Rúrky sú 1,5–2,5 cm dlhé, prirastené až úzko pripojené alebo okolo hlúbika vykrojené a ľahko oddeliteľné od dužiny klobúka; za mladi sú jasne citrónovožlté až sírovožlté, vekom špinavo olivovožlté alebo sivasté. Póry sú drobné (0,3–0,5 mm), okrúhle až mierne hranaté, spočiatku jasne citrónovožlté a po otlačení sa sfarbujú červenohnedo, purpurovohnedo až hnedočierno. Bazídiá sú štvorvýtrusné a kyjakovité (18–35 × 5–9 µm), cystidy sú fľaškovité až vretenovité (20–55 × 4,5–11 µm) a pracky chýbajú.",
+        "stipe": "Plný hlúbik je 5–15 cm vysoký (zriedkavo až 20 cm) a 1,5–4 cm hrubý, za mladi kyjakovitý alebo bruškatý, neskôr valcovitý až vretenovitý a často zúžený smerom k báze. Je belavožltý až bledocitrónovožltý alebo šafranovožltý, pozdĺžne rebrovaný alebo ryhovaný a pokrytý drobnými okrovožltými až hnedastými či černastohnedými zrnitými šupinkami, často usporiadanými pozdĺž rebier a niekedy tvoriacimi voľnú nepravú sieťku; na povrchu po dotyku tmavne.",
+        "flesh": "Dužina je za mladi pevná, v dospelých klobúkoch mäkne a v hlúbiku je húževnatá a vláknitá; má belavú až bledokrémovú alebo slamovožltú farbu. Na reze alebo po vystavení vzduchu sa sfarbuje ružovkasto, lososovo alebo červenofialovo a potom pomaly tmavne do sivofialova až napokon dočierna. Vôňa je mierna a nevýrazná, chuť je mierna a príjemná. S chemickými činidlami dužina reaguje oranžovočerveno s formalínom a bledozeleno so síranom železnatým.",
+        "sporePrint": "Výtrusný prach je okrový až olivovookrový. Bazídiospóry sú hladké, vretenovité až mandľovité, s rozmermi 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomykorízna huba viazaná predovšetkým na opadavé duby (Quercus, najmä Q. robur), menej často na hrab (Carpinus) alebo buk (Fagus). Rastie jednotlivo alebo v malých skupinách na teplých, vápenatých, ílovitých alebo uľahnutých hlinitých pôdach v presvetlených listnatých lesoch, na okrajoch lesov, čistinkách a pozdĺž ciest, pričom horúce a suché letné počasie znáša lepšie než mnohé iné hríbovité huby. Plodnice sa objavujú od júna do septembra.",
+        "uses": "Jedlá po dôkladnej tepelnej úprave, hoci húževnaté, vláknité hlúbiky sa zvyčajne odstraňujú a uprednostňujú sa mladé klobúky; podobne ako iné drsnohlúbikové hríbovité huby môže v surovom alebo nedostatočne tepelne upravenom stave spôsobiť tráviace ťažkosti. Možno ju pripravovať čerstvú, nakladať alebo sušiť, pričom pri sušení černie. Keďže je na veľkej časti Európy zriedkavá a miestami ohrozená, vo všeobecnosti sa odporúča nezbierať ju.",
+        "confusion": "Kozák hrabový (Leccinellum pseudoscabrum) môže mať takisto rozpukaný, jamkovitý klobúk a tmavnúcu dužinu, viaže sa však na hrab (Carpinus) a má belavé až sivasté, nie jasnožlté póry. Leccinellum lepidum a Leccinellum corsicum majú tmavšie hnedé klobúky s malým alebo žiadnym podielom žltej farby, viažu sa na stredomorské vždyzelené duby alebo cisty (Cistus) a plodia najmä na jeseň a v zime. Druhy rodu Butyriboletus majú takisto žlté póry a žltkasté hlúbiky, nesú však na hlúbiku pravú jemnú sieťku namiesto zrnitých šupiniek a modrejú namiesto ružovofialového až čierneho sfarbenia. Kozák brezový (Leccinum scabrum) sa viaže na brezu (Betula), má belavé až sivasté póry, nerozpukaný klobúk a dužinu, ktorá nečernie. Podhríb žlčový (Tylopilus felleus) má sieťkovaný hlúbik, póry vekom ružovejúce, bielu nečernajúcu dužinu a silne horkú chuť.",
+        "notes": "Plodnice obsahujú krocipodín, benzotropolónové farbivo. V českom národnom červenom zozname je vedená ako zraniteľný druh (Vulnerable) a na veľkej časti severnej a strednej Európy sa považuje za zriedkavú alebo ohrozenú."
+      },
+      "sl": {
+        "description": "Redka, toploljubna ektomikorizna vrsta cevarke, domorodna v zmerni in južni Evropi, ki se razteza od Britanije in Francije prek srednje in južne Evrope proti vzhodu do Kavkaza. Raste na tleh v toplih listnatih gozdovih, na gozdnih robovih in jasah, predvsem v sožitju z listopadnimi hrasti.",
+        "cap": "Klobuk meri 4–15 cm v premeru (občasno doseže 18–20 cm); sprva je polkroglast, nato se razpre v izbočenega in naposled blazinastega ali sploščenega s topim robom. Kožica klobuka na robu rahlo sega čez cevke za približno 1 mm. Suha, žametasta do mat površina je v mladosti živo rumena, limonasto rumena ali okrasto rumena, s starostjo pa potemni v rumeno rjavo, olivno okrasto ali kostanjevo rjavo in na mestih pritiska še dodatno potemni. V zrelosti in suhem vremenu kožica značilno razpoka v nepravilna mnogokotna polja, med katerimi proseva svetlejše meso.",
+        "hymenium": "Cevke so globoke 1,5–2,5 cm, priraščene do ozko priraščene ali zaokroženo izrezane ob betu ter se zlahka ločijo od mesa klobuka; v mladosti so živo limonasto rumene do žvepleno rumene, s starostjo pa postanejo umazano olivno rumene ali sivkaste. Luknjice so drobne (0,3–0,5 mm), okrogle do rahlo oglate, sprva živo limonasto rumene, ob pritisku pa postanejo rdečkasto rjave, škrlatno rjave ali rjavo črne. Bazidiji so štiritrosni in kijasti (18–35 × 5–9 µm), cistide so stekleničaste do vretenaste (20–55 × 4,5–11 µm), zaponke na hifah pa manjkajo.",
+        "stipe": "Poln bet je visok 5–15 cm (občasno do 20 cm) in debel 1,5–4 cm, v mladosti kijast ali trebušasto odebeljen, pozneje valjast do vretenast in proti dnišču pogosto zožen. Je belkasto rumen do bledo limonasto rumen ali žafranasto rumen, vzdolžno rebrast ali žlebast ter prekrit z drobnimi okrasto rumenimi do rjavkastimi ali črno rjavimi zrnastimi luskicami, ki so pogosto razporejene vzdolž reber in včasih tvorijo rahlo lažno mrežico; površina ob dotiku potemni.",
+        "flesh": "V mladosti čvrsto meso postane v zrelih klobukih mehkejše, v betu pa žilavo in vlaknasto; je belkasto do bledo smetanovo ali slamnato rumeno. Na prerezu ali zraku najprej pordeči v rožnato, lososovo ali rdečkasto vijolično barvo, nato pa počasi potemni v sivo vijolično in naposled v črnkasto. Vonj je blag in neizrazit, okus pa mil in prijeten. S kemičnimi reagenti se meso s formalinom obarva oranžno rdeče, z železovim sulfatom pa bledo zeleno.",
+        "sporePrint": "Trosni prah je okrast do olivno okrast. Bazidiospore so gladke, vretenaste do mandljaste in merijo 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomikorizna je predvsem z listopadnimi hrasti (Quercus, zlasti Q. robur), redkeje z gabrom (Carpinus) ali bukvijo (Fagus). Raste posamično ali v manjših skupinah na toplih, apnenčastih, glinastih ali zbitih ilovnatih tleh v sončnih listnatih gozdovih, na gozdnih robovih, jasah in ob poteh ter bolje prenaša vroče, suho poletno vreme kot številne druge cevarke. Trosnjaki se pojavljajo od junija do septembra.",
+        "uses": "Užitna je po temeljiti toplotni obdelavi, čeprav se žilavi, vlaknasti beti običajno zavržejo, prednost pa imajo mladi klobuki; tako kot druge cevarke s hrapavim betom lahko surova ali premalo kuhana povzroči prebavne motnje. Pripravljamo jo svežo, vlagamo v kis ali sušimo, pri čemer pri sušenju počrni. Ker je v večjem delu Evrope redka in lokalno ogrožena, je splošno priporočljivo, da je ne nabiramo.",
+        "confusion": "Leccinellum pseudoscabrum ima lahko prav tako razpokan, jamičast klobuk in temneče meso, vendar raste z gabrom (Carpinus) in ima belkaste do sivkaste namesto živo rumenih luknjic. Leccinellum lepidum in Leccinellum corsicum imata temnejše rjava klobuka z malo ali nič rumene barve, rasteta pod sredozemskimi zimzelenimi hrasti ali brškinom (Cistus) ter obrodita predvsem jeseni in pozimi. Vrste rodu Butyriboletus imajo prav tako rumene luknjice in rumenkaste bete, vendar nosijo na betu pravo drobno mrežico namesto zrnastih luskic in pomodrijo, namesto da bi se obarvale rožnato vijolično do črno. Leccinum scabrum raste z brezo (Betula), ima belkaste do sivkaste luknjice, nerazpokan klobuk in meso, ki ne počrni. Tylopilus felleus ima mrežast bet, luknjice, ki s starostjo postanejo rožnate, belo meso, ki ne počrni, in močno grenak okus.",
+        "notes": "Trosnjaki vsebujejo krocipodin, benzotropolonski pigment. Na češkem nacionalnem rdečem seznamu je uvrščena kot Ranljiva (Vulnerable) in velja za redko ali ogroženo v večjem delu severne in srednje Evrope."
+      },
+      "sr": {
+        "description": "Ретка, термофилна ектомикоризна врста вргања пореклом из умерене и јужне Европе, распрострањена од Британије и Француске преко средње и јужне Европе на исток све до Кавказа. Расте на тлу у топлим листопадним шумама, на шумским рубовима и пропланцима, првенствено у заједници са листопадним храстовима.",
+        "cap": "Пречника 4–15 cm (повремено достиже 18–20 cm), шешир је у почетку полулоптаст, затим се шири у испупчен и на крају јастучаст или спљоштен, са тупом ивицом. Кожица шешира на ивици благо прелази преко цевчица за око 1 mm. Сува, баршунаста до мат површина у младости је јаркожута, лимунжута или окержута, са старошћу тамни у жутосмеђу, маслинастоокер или кестењастосмеђу, а на притисак постаје тамнија. У зрелости и по сувом времену кожица карактеристично пуца у неправилна многоугаона поља, откривајући светлије месо испод.",
+        "hymenium": "Цевчице су дубоке 1,5–2,5 cm, прирасле до уско прирасле или удубљене око дршке и лако се одвајају од меса шешира; у младости су јарко лимунжуте до сумпорножуте, а са старошћу постају мутно маслинастожуте или сивкасте. Поре су ситне (0,3–0,5 mm), округласте до благо угласте, у почетку јарко лимунжуте, а на притисак попримају црвенкастосмеђу, љубичастосмеђу или смеђецрну боју. Базидије су четвороспорне и батинасте (18–35 × 5–9 µm), цистиде су бочасте до вретенасте (20–55 × 4,5–11 µm), док копче на хифама недостају.",
+        "stipe": "Пуна дршка је висока 5–15 cm (повремено до 20 cm) и дебела 1,5–4 cm, у младости батинаста или трбушасто задебљана, касније ваљкаста до вретенаста и често се сужава ка основи. Беличастожута је до бледо лимунжута или шафранжута, уздужно ребраста или жлебљена и прекривена финим окержутим до смећкастим или црносмеђим зрнастим љуспицама, често поређаним дуж ребара и понекад повезаним у растреситу лажну мрежицу; површина тамни на додир.",
+        "flesh": "У младости чврсто, у зрелим шеширима постаје мекше, а у дршци жилаво и влакнасто; месо је беличасто до бледокрем или сламнатожуто. На пресеку или у додиру са ваздухом добија ружичасту, лососасту или црвенкастољубичасту нијансу, пре него што полако потамни у сивољубичасту и на крају црнкасту. Мирис је благ и неизразит, а укус благ и пријатан. Са хемијским реагенсима месо постаје наранџастоцрвено са формалином и бледозелено са гвожђе-сулфатом.",
+        "sporePrint": "Отисак спора је окер до маслинастоокер. Базидиоспоре су глатке, вретенасте до бадемасте, димензија 12–18 × 5–7,5 µm.",
+        "habitat": "Ектомикоризна је првенствено са листопадним храстовима (Quercus, нарочито Q. robur), а ређе са грабом (Carpinus) или буквом (Fagus). Расте појединачно или у мањим групама на топлим, кречњачким, глиновитим или збијеним иловастим земљиштима у осунчаним листопадним шумама, на шумским рубовима, пропланцима и дуж стаза, подносећи топло и суво летње време боље од многих других вргања. Плодна тела се појављују од јуна до септембра.",
+        "uses": "Јестива је након темељне термичке обраде, иако се жилаве, влакнасте дршке обично одбацују, а предност се даје младим шеширима; као и други вргањи храпаве дршке, може изазвати гастроинтестиналне тегобе ако се једе сирова или недовољно кувана. Може се припремати свежа, маринирати или сушити, при чему током сушења поцрни. Пошто је ретка и локално угрожена у већем делу Европе, нашироко се препоручује да се не бере.",
+        "confusion": "Leccinellum pseudoscabrum такође може имати испуцао, удубљен шешир и месо које тамни, али се везује за граб (Carpinus) и има беличасте до сивкасте уместо јаркожутих пора. Leccinellum lepidum и Leccinellum corsicum имају тамније смеђе шешире са мало или нимало жуте боје, везују се за средоземне зимзелене храстове или бушин (Cistus) и плодоносе углавном у јесен и зими. Врсте рода Butyriboletus имају жуте поре и жућкасте дршке, али на дршци носе праву фину мрежицу уместо зрнастих љуспица и плаве уместо да мењају боју из ружичастољубичасте у црну. Leccinum scabrum везује се за брезу (Betula), има беличасте до сивкасте поре, неиспуцао шешир и месо које не црни. Tylopilus felleus има мрежасту дршку, поре које са старошћу постају ружичасте, бело месо које не црни и изразито горак укус.",
+        "notes": "Плодна тела садрже кроциподин, бензотрополонски пигмент. Наведена је као рањива (Vulnerable) на чешкој националној црвеној листи и сматра се ретком или угроженом у већем делу северне и средње Европе."
+      },
+      "sv": {
+        "description": "En ovanlig, värmeälskande ektomykorrhizabildande rörsvamp som hör hemma i tempererade och södra Europa, från Storbritannien och Frankrike genom Central- och Sydeuropa österut till Kaukasus. Den växer på marken i varma lövskogar, skogsbryn och gläntor, främst i symbios med lövfällande ekar.",
+        "cap": "Hatten är 4–15 cm bred (enstaka gånger 18–20 cm) och börjar halvklotformad innan den breder ut sig till välvd och slutligen dynlik eller utplanad. Kanten är trubbig, med en hatthud som hänger ut omkring 1 mm över rören. Den torra, sammetslena till matta ytan är som ung klargul, citrongul eller ockragul, men mörknar med åldern till gulbrun, olivockra eller kastanjebrun och blir mörkare vid tryck. Vid mognad och i torrt väder spricker hatthuden karakteristiskt upp i oregelbundna mångkantiga fält som blottar det ljusare köttet under.",
+        "hymenium": "Rören är 1,5–2,5 cm långa, vidvuxna till smalt fästa eller urnupna kring foten och lätta att skilja från hattköttet; de är klargula till svavelgula som unga och blir smutsigt olivgula eller gråaktiga med åldern. Porerna är mycket små (0,3–0,5 mm), rundade till svagt kantiga, först klart citrongula och mörknande till rödbrunt, purpurbrunt eller brunsvart vid beröring. Basidierna är 4-sporiga och klubblika (18–35 × 5–9 µm), cystiderna är flask- till spolformade (20–55 × 4,5–11 µm) och söljor saknas.",
+        "stipe": "Den kompakta foten är 5–15 cm hög (ibland upp till 20 cm) och 1,5–4 cm tjock, klubblik eller bukigt uppsvälld som ung, senare cylindrisk till spolformad och ofta avsmalnande mot basen. Den är vitgul till blekt citrongul eller saffransgul, längsräfflad eller fårad och klädd med fina ockragula till brunaktiga eller svartbruna korniga fjäll som ofta sitter längs åsarna och ibland bildar ett glest falskt ådernät; ytan mörknar vid hantering.",
+        "flesh": "Köttet är fast som ungt, men blir mjukare i mogna hattar och segt och trådaktigt i foten, och färgen är vitaktig till blekt gräddvit eller halmgul. Vid snitt eller kontakt med luft rodnar det i rosa, laxfärgat eller rödviolett innan det långsamt mörknar till gråviolett och slutligen svartaktigt. Lukten är mild och otydlig och smaken är mild och behaglig. Med kemiska reagens färgas köttet orangerött av formalin och ljusgrönt av järnsulfat.",
+        "sporePrint": "Sporavtrycket är ockrafärgat till olivockra. Basidiesporerna är släta, spol- till mandelformade och mäter 12–18 × 5–7,5 µm.",
+        "habitat": "Ektomykorrhizabildande främst med lövfällande ekar (Quercus, särskilt Q. robur) och mer sällan med avenbok (Carpinus) eller bok (Fagus). Den växer enstaka eller i små grupper på varma, kalkrika, leriga eller packade mulljordar i soliga lövskogar, skogsbryn, gläntor och längs stigar och tål varmt, torrt sommarväder bättre än många andra rörsvampar. Fruktkropparna visar sig från juni till september.",
+        "uses": "Ätlig efter noggrann tillagning, även om de sega, trådiga fötterna vanligen rensas bort och unga hattar föredras; liksom andra sträva rörsvampar kan den orsaka mag-tarmbesvär om den äts rå eller otillräckligt tillagad. Den kan tillagas färsk, läggas in eller torkas, varvid den svartnar vid torkning. Eftersom arten är ovanlig och lokalt hotad i stora delar av Europa rekommenderas allmänt att lämna den oplockad.",
+        "confusion": "Leccinellum pseudoscabrum kan också ha en sprucken, gropig hatt och mörknande kött, men bildar mykorrhiza med Carpinus och har vitaktiga till gråaktiga i stället för klargula porer. Leccinellum lepidum och Leccinellum corsicum har mörkare bruna hattar med lite eller inget gult, växer med städsegröna medelhavsekar eller Cistus och bildar fruktkroppar främst på hösten och vintern. Arter i släktet Butyriboletus har också gula porer och gulaktiga fötter, men bär ett äkta fint ådernät på foten i stället för korniga fjäll och blånar i stället för att skifta från rosaviolett till svart. Leccinum scabrum är knuten till Betula, har vitaktiga till gråaktiga porer, osprucken hatt och kött som inte svartnar. Tylopilus felleus har ådernät på foten, porer som blir rosa med åldern, vitt kött som inte svartnar och en starkt bitter smak.",
+        "notes": "Fruktkropparna innehåller crocipodin, ett bensotropolonpigment. Arten är upptagen som Sårbar (Vulnerable) på den tjeckiska nationella rödlistan och betraktas som ovanlig eller hotad i stora delar av Nord- och Centraleuropa."
+      },
+      "tr": {
+        "description": "Ilıman ve Güney Avrupa'ya özgü, Britanya ve Fransa'dan Orta ve Güney Avrupa üzerinden doğuda Kafkasya'ya kadar yayılan, nadir ve sıcağı seven ektomikorizal bir bolettir. Sıcak geniş yapraklı ormanlarda, orman kenarlarında ve açıklıklarda, başlıca yaprak döken meşelerle birlikte toprak üzerinde yetişir.",
+        "cap": "Çapı 4–15 cm (zaman zaman 18–20 cm'ye ulaşan) olan şapka, başlangıçta yarım küre biçimindedir; ardından dışbükeyleşir ve sonunda küt bir kenarla yastık biçimli ya da düzleşmiş bir hâl alır. Şapka kütikülası kenarda borucukların üzerinden yaklaşık 1 mm taşar. Kuru, kadifemsi ila mat yüzeyi gençken parlak sarı, limon sarısı veya aşı boyası sarısıdır; yaşlandıkça sarı kahverengiye, zeytin aşı boyasına veya kestane kahverengisine doğru koyulaşır ve berelenen yerlerde daha da koyulaşır. Olgunlukta ve kurak havalarda kütiküla karakteristik biçimde düzensiz çokgen parçalar hâlinde çatlayarak alttaki daha soluk etli kısmı ortaya çıkarır.",
+        "hymenium": "Borucuklar 1,5–2,5 cm derinliğinde, sapa bitişik ila darca tutunmuş veya sap çevresinde çöküktür ve şapka etinden kolayca ayrılır; gençken parlak limon sarısından kükürt sarısına dönük olup yaşla birlikte mat zeytin sarısına veya grimsiye döner. Gözenekler minik (0,3–0,5 mm), yuvarlaktan hafif köşeliye değişen biçimde, başlangıçta parlak limon sarısıdır ve berelendiğinde kırmızımsı kahverengiye, morumsu kahverengiye veya kahverengimsi siyaha döner. Bazidiyumlar 4 sporlu ve çomak biçimlidir (18–35 × 5–9 µm), sistidyumlar şişe biçimliden iğ biçimliye değişir (20–55 × 4,5–11 µm) ve hiflerde kenet bağlantıları bulunmaz.",
+        "stipe": "Dolgun sap 5–15 cm boyunda (zaman zaman 20 cm'ye kadar) ve 1,5–4 cm kalınlığında, gençken çomak biçimli veya şişkin karınlıdır; sonradan silindirikten iğ biçimliye döner ve çoğunlukla tabana doğru incelir. Beyazımsı sarıdan soluk limon sarısına veya safran sarısına dönüktür, boyuna kaburgalı ya da olukludur ve sıklıkla kaburgalar boyunca dizilen, bazen gevşek bir sahte ağ görünümü oluşturan ince aşı boyası sarısı ila kahverengimsi ya da siyahımsı kahverengi tanecikli pullarla kaplıdır; yüzey tutulduğu yerlerde koyulaşır.",
+        "flesh": "Gençken sert, olgun şapkalarda daha yumuşak ve sapta sert ile lifli olan etli kısım beyazımsıdan soluk kreme veya saman sarısına dönüktür. Kesildiğinde ya da havayla temas ettiğinde önce pembemsi, somon rengi veya kırmızımsı menekşe bir renk alır, ardından yavaşça grimsi menekşeye ve sonunda siyahımsıya koyulaşır. Kokusu hafif ve belirsiz, tadı yumuşak ve hoştur. Kimyasal reaktiflerle etli kısım formalin ile turuncu kırmızıya, demir sülfat ile soluk yeşile döner.",
+        "sporePrint": "Spor izi aşı boyasından zeytin aşı boyasına dönüktür. Bazidiyosporlar düz, iğ biçimliden badem biçimliye değişen yapıda ve 12–18 × 5–7,5 µm boyutlarındadır.",
+        "habitat": "Öncelikle yaprak döken meşelerle (Quercus, özellikle Q. robur), daha seyrek olarak gürgen (Carpinus) veya kayınla (Fagus) ektomikorizaldir. Güneşli yaprak döken ormanlarda, orman kenarlarında, açıklıklarda ve patika boylarında sıcak, kireçli, killi veya sıkışmış tınlı topraklarda tek tek ya da küçük gruplar hâlinde yetişir ve sıcak, kurak yaz havalarına diğer birçok boletten daha iyi dayanır. Meyve gövdeleri hazirandan eylüle kadar ortaya çıkar.",
+        "uses": "İyice pişirildikten sonra yenilebilir, ancak sert ve lifli saplar genellikle atılır ve genç şapkalar tercih edilir; diğer pütürlü saplı boletler gibi çiğ veya az pişmiş yenirse mide-bağırsak rahatsızlığına yol açabilir. Taze pişirilebilir, turşusu kurulabilir veya kurutulabilir; kurutulurken kararır. Avrupa'nın büyük bölümünde nadir ve yerel olarak tehdit altında olduğu için toplanmaması yaygın biçimde önerilir.",
+        "confusion": "Leccinellum pseudoscabrum da çatlak, çukurcuklu bir şapkaya ve koyulaşan ete sahip olabilir, ancak gürgenle (Carpinus) ortakyaşam kurar ve parlak sarı yerine beyazımsı ila grimsi gözeneklere sahiptir. Leccinellum lepidum ve Leccinellum corsicum çok az sarı içeren ya da hiç sarı içermeyen daha koyu kahverengi şapkalara sahiptir, Akdeniz'in herdem yeşil meşeleri veya laden (Cistus) ile ilişkilidir ve başlıca sonbahar ile kışın meyve verir. Butyriboletus türleri sarı gözenekleri ve sarımsı sapları paylaşır, ancak sap üzerinde tanecikli pullar yerine gerçek ince bir ağ taşır ve pembemsi menekşeden siyaha dönmek yerine mavileşir. Leccinum scabrum huş (Betula) ile ilişkilidir; beyazımsı ila grimsi gözeneklere, çatlamayan bir şapkaya ve kararmayan ete sahiptir. Tylopilus felleus ağsı desenli bir sapa, yaşla pembeleşen gözeneklere, kararmayan beyaz ete ve kuvvetle acı bir tada sahiptir.",
+        "notes": "Meyve gövdeleri bir benzotropolon pigmenti olan krosipodin içerir. Çekya ulusal kırmızı listesinde Hassas (Vulnerable) kategorisinde yer alır ve Kuzey ile Orta Avrupa'nın büyük bölümünde nadir veya tehdit altında kabul edilir."
+      },
+      "uk": {
+        "description": "Рідкісний теплолюбний ектомікоризний трубчастий гриб, поширений у помірній і південній Європі від Великої Британії та Франції через Центральну і Південну Європу на схід до Кавказу. Росте на ґрунті в теплих широколистяних лісах, на узліссях і галявинах, переважно в симбіозі з листопадними дубами.",
+        "cap": "Шапинка діаметром 4–15 см (зрідка до 18–20 см), спочатку напівкуляста, згодом опукла і зрештою подушкоподібна або розпростерта. Край тупий, а шкірка злегка звисає над трубочками приблизно на 1 мм. Суха, оксамитова або матова поверхня в молодих грибів яскраво-жовта, лимонно-жовта або вохристо-жовта, з віком темніє до жовто-бурої, оливково-вохристої чи каштаново-коричневої та темнішає в місцях пошкоджень. У зрілості та в суху погоду шкірка характерно розтріскується на неправильні багатокутні ділянки, оголюючи світліший м'якуш.",
+        "hymenium": "Трубочки завглибшки 1,5–2,5 см, прирослі, вузько прикріплені або виїмчасті біля ніжки й легко відокремлюються від м'якуша шапинки; у молодих плодових тіл яскраво-лимонно-жовті до сірчано-жовтих, із віком стають брудно-оливково-жовтими або сіруватими. Пори дрібні (0,3–0,5 мм), округлі до злегка кутастих, спершу яскраво-лимонно-жовті, а при натисканні стають червонувато-коричневими, пурпурово-коричневими або коричнювато-чорними. Базидії 4-спорові, булавоподібні (18–35 × 5–9 мкм), цистиди пляшкоподібні до веретеноподібних (20–55 × 4,5–11 мкм), пряжки відсутні.",
+        "stipe": "Щільна ніжка заввишки 5–15 см (зрідка до 20 см) і завтовшки 1,5–4 см, у молодих грибів булавоподібна або здута, пізніше циліндрична до веретеноподібної й часто звужується до основи. Вона білувато-жовта до блідо-лимонно-жовтої або шафраново-жовтої, поздовжньо ребриста чи борозенчаста і вкрита дрібними вохристо-жовтими, буруватими або чорно-бурими зернистими лусочками, які часто розташовані вздовж ребер і подекуди утворюють пухку псевдосіточку; від дотику поверхня темніє.",
+        "flesh": "М'якуш у молодості щільний, у зрілих шапинках м'якшає, а в ніжці жорсткий і волокнистий; за кольором білуватий до блідо-кремового або солом'яно-жовтого. На зрізі та на повітрі він рожевіє до рожевого, лососевого чи червонувато-фіолетового відтінку, потім повільно темніє до сірувато-фіолетового і зрештою чорніє. Запах слабкий, невиразний, смак м'який і приємний. Під дією хімічних реактивів м'якуш забарвлюється в оранжево-червоний колір від формаліну та в блідо-зелений від сульфату заліза.",
+        "sporePrint": "Споровий порошок вохристий до оливково-вохристого. Базидіоспори гладенькі, веретеноподібні до мигдалеподібних, розміром 12–18 × 5–7,5 мкм.",
+        "habitat": "Утворює ектомікоризу переважно з листопадними дубами (Quercus, особливо Q. robur), рідше з грабом (Carpinus) або буком (Fagus). Росте поодинці або невеликими групами на теплих вапнякових, глинистих або ущільнених суглинкових ґрунтах у сонячних листяних лісах, на узліссях, галявинах і вздовж стежок, краще за багато інших трубчастих грибів переносячи спекотну й суху літню погоду. Плодові тіла з'являються з червня по вересень.",
+        "uses": "Їстівний після ретельної термічної обробки, хоча жорсткі волокнисті ніжки зазвичай відкидають і віддають перевагу молодим шапинкам; як і інші шорстконіжкові бабки, може спричинити розлад шлунково-кишкового тракту при споживанні сирим або недостатньо приготованим. Його можна готувати свіжим, маринувати або сушити, причому під час сушіння він чорніє. Оскільки вид рідкісний і локально вразливий на значній частині Європи, широко рекомендується залишати його незібраним.",
+        "confusion": "Leccinellum pseudoscabrum також може мати розтріскану, ямчасту шапинку і м'якуш, що темніє, але пов'язаний із грабом (Carpinus) та має білуваті або сіруваті, а не яскраво-жовті пори. Leccinellum lepidum і Leccinellum corsicum мають темніші коричневі шапинки майже без жовтого відтінку, утворюють мікоризу із середземноморськими вічнозеленими дубами або ладанником (Cistus) та плодоносять переважно восени й узимку. Види роду Butyriboletus також мають жовті пори й жовтуваті ніжки, але на ніжці несуть справжню тонку сіточку замість зернистих лусочок і синіють, а не змінюють колір через рожево-фіолетовий до чорного. Підберезник звичайний (Leccinum scabrum) пов'язаний із березами (Betula), має білуваті або сіруваті пори, нерозтріскану шапинку та м'якуш, що не чорніє. Гірчак (Tylopilus felleus) має сітчасту ніжку, пори, які рожевіють із віком, білий нечорніючий м'якуш і дуже гіркий смак.",
+        "notes": "Плодові тіла містять кроциподин — бензотрополоновий пігмент. Вид занесений як вразливий (Vulnerable) до національного Червоного списку Чехії та вважається рідкісним або таким, що перебуває під загрозою, на значній частині Північної та Центральної Європи."
+      },
+      "zh": {
+        "description": "這是一種不常見、喜溫的外生菌根牛肝菌，原產於歐洲溫帶與南部，分布範圍自英國與法國經中歐與南歐向東延伸至高加索地區。它生長於溫暖闊葉林、林緣與林間空地的地面上，主要與落葉櫟樹共生。",
+        "cap": "菌蓋直徑為4–15 cm（偶爾可達18–20 cm），幼時呈半球形，隨後展開為凸鏡形，最終成墊狀或平展。菌蓋邊緣鈍圓，表皮略微超出菌管約1 mm。表面乾燥，呈絨毛狀至霧面，幼時為鮮黃色、檸檬黃或赭黃色，隨成熟變深為黃褐色、橄欖赭色或栗褐色，受傷處顏色會加深。成熟時及乾燥天氣下，表皮會特徵性地龜裂為不規則多邊形裂塊，露出下方較淺色的菌肉。",
+        "hymenium": "菌管深1.5–2.5 cm，直生至狹附生或在菌柄周圍下陷，易與菌蓋菌肉分離；幼時為鮮檸檬黃至硫磺黃色，隨成熟轉為暗淡的橄欖黃或灰褐色。菌孔極小（0.3–0.5 mm），圓形至略帶稜角，初為鮮檸檬黃色，碰傷後轉為紅褐色、紫褐色或黑褐色。擔子具4枚孢子，呈棍棒狀（18–35 × 5–9 µm）；囊狀體呈瓶狀至紡錘形（20–55 × 4.5–11 µm）；無扣子體。",
+        "stipe": "實心菌柄高5–15 cm（偶爾可達20 cm）、粗1.5–4 cm，幼時呈棍棒狀或中部膨大，後轉為圓柱形至紡錘形，常向基部漸細。表面為白黃色至淡檸檬黃或番紅花黃色，具縱向稜紋或溝槽，覆有細小的赭黃色至褐色或黑褐色顆粒狀鱗片，常沿稜紋排列，有時形成鬆散的擬網紋；觸碰處表面會變暗。",
+        "flesh": "菌肉幼時緊實，成熟菌蓋中變軟，菌柄中則堅韌且富纖維質，呈淡白色至淡奶油色或稻草黃色。切開或暴露於空氣中時，先轉為粉紅色、鮭魚色或紅紫色，隨後緩慢變深為灰紫色，最終呈黑褐色。氣味溫和不明顯，味道柔和宜人。與化學試劑反應時，遇福馬林轉為橘紅色，遇硫酸亞鐵轉為淡綠色。",
+        "sporePrint": "孢子印呈赭色至橄欖赭色。擔孢子平滑，紡錘形至杏仁形，大小為12–18 × 5–7.5 µm。",
+        "habitat": "主要與落葉櫟屬（Quercus，特別是Q. robur）形成外生菌根，較少與鵝耳櫪屬（Carpinus）或水青岡屬（Fagus）共生。單生或小群生於陽光充足的落葉林、林緣、空地及小徑旁的溫暖石灰質、黏土質或緊實壤土上，比許多其他牛肝菌更能耐受炎熱乾燥的夏季天氣。子實體於6月至9月間出現。",
+        "uses": "徹底煮熟後可食，但堅韌富纖維質的菌柄通常會捨棄，以幼嫩菌蓋較受青睞；與其他具粗糙菌柄的牛肝菌相同，生食或未煮熟可能引起腸胃不適。可新鮮烹調、醃漬或乾燥，乾燥時會變黑。由於它在歐洲大部分地區並不常見且在局部地區面臨威脅，普遍建議留存不予採摘。",
+        "confusion": "Leccinellum pseudoscabrum也可能具有龜裂且帶凹坑的菌蓋與會變暗的菌肉，但它與鵝耳櫪屬（Carpinus）共生，且菌孔為淡白色至灰白色而非鮮黃色。Leccinellum lepidum與Leccinellum corsicum的菌蓋呈更深的褐色，幾乎或完全不帶黃色，與地中海常綠櫟樹或岩薔薇屬（Cistus）共生，且主要於秋冬季結果。Butyriboletus屬物種同樣具有黃色菌孔與偏黃色菌柄，但菌柄上具真正的細密網紋而非顆粒狀粗糙鱗片，且傷變呈藍色而非粉紫色至黑色。Leccinum scabrum與樺木屬（Betula）共生，具淡白色至灰白色菌孔、不龜裂的菌蓋及不變黑的菌肉。Tylopilus felleus具網紋菌柄、隨成熟轉粉紅色的菌孔、不變黑的白色菌肉，以及強烈的苦味。",
+        "notes": "子實體含有苯并卓酚酮類色素crocipodin。該物種在捷克國家紅皮書中被列為易危（Vulnerable），並在北歐與中歐大部分地區被視為不常見或受威脅物種。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Boletus crocipodius",
+        "author": "Letell.",
+        "year": 1839,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Krombholzia crocipodia",
+        "author": "(Letell.) E.-J. Gilbert",
+        "year": 1931,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Krombholziella crocipodia",
+        "author": "(Letell.) Maire",
+        "year": 1937,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Trachypus crocipodius",
+        "author": "(Letell.) Romagn.",
+        "year": 1939,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Leccinum crocipodium",
+        "author": "(Letell.) Watling",
+        "year": 1961,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Boletus tessellatus",
+        "author": "Gillet",
+        "year": 1878,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Boletus nigrescens",
+        "author": "Richon & Roze",
+        "year": 1888,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Suillus tessellatus",
+        "author": "Kuntze",
+        "year": 1898,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Krombholzia tessellata",
+        "author": "(Kuntze) Maire",
+        "year": 1933,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Leccinum nigrescens",
+        "author": "Singer",
+        "year": 1947,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Krombholziella nigrescens",
+        "author": "(Singer) Šutara",
+        "year": 1982,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Leccinellum nigrescens",
+        "author": "(Singer) Bresinsky & Manfr. Binder",
+        "year": 2003,
+        "rank": "species",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
+  },
+  {
+    "id": 295,
+    "name": "Porphyrellus porphyrosporus",
+    "author": "(Fr.) E.-J. Gilbert",
+    "citation": "Les Livres du Mycologue Tome I-IV, Tom. III: Les Bolets: 99 (1931)",
+    "family": "Boletaceae",
+    "genus": "Porphyrellus",
+    "order": "Boletales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Agaricomycetidae",
+      "Boletales",
+      "Boletaceae",
+      "Porphyrellus"
+    ],
+    "summary": [
+      "Boletales",
+      "Boletaceae",
+      "Porphyrellus"
+    ],
+    "edibility": "inedible",
+    "hymenium": "tubes",
+    "where": [
+      "ground"
+    ],
+    "color": [
+      "brown",
+      "dark"
+    ],
+    "capFrom": 5,
+    "capTo": 15,
+    "stipeHeightFrom": 5,
+    "stipeHeightTo": 16,
+    "stipeThickFrom": 1,
+    "stipeThickTo": 4,
+    "fruitingFrom": 6,
+    "fruitingTo": 10,
+    "added": "2026-12-02",
+    "label": {
+      "en": "dusky bolete",
+      "cs": "hřib nachovýtrusý",
+      "da": "sodrørhat",
+      "de": "Düsterer Röhrling",
+      "et": "tahmpuravik",
+      "fi": "tummatatti",
+      "fr": "bolet porphyre",
+      "hu": "sötét tinóru",
+      "ja": "クロイグチ",
+      "ko": "미친그물버섯",
+      "lt": "tikrasis juodbaravykis",
+      "lv": "raupjā tumšbeka",
+      "no": "falsk brunskrubb",
+      "pl": "grzybiec purpurowozarodnikowy",
+      "ru": "порфировик красноспоровый",
+      "sk": "tmavohríb obyčajný",
+      "sl": "navadni porfirnik",
+      "sv": "dystersopp",
+      "uk": "боровик пурпурово-споровий",
+      "zh": "紫孢粉孢牛肝菌"
+    },
+    "names": {
+      "en": [],
+      "sk": [],
+      "ar": [],
+      "bg": [],
+      "cs": [],
+      "da": [],
+      "de": [
+        "Porphyr-Röhrling",
+        "Düsterer Porphyrröhrling"
+      ],
+      "es": [],
+      "et": [],
+      "fa": [],
+      "fi": [],
+      "fr": [
+        "bolet à spores pourpres"
+      ],
+      "he": [],
+      "hi": [],
+      "hr": [],
+      "hu": [
+        "bíboros sötéttinóru"
+      ],
+      "id": [],
+      "it": [],
+      "ja": [],
+      "ko": [],
+      "lt": [],
+      "lv": [],
+      "nl": [],
+      "no": [],
+      "pl": [
+        "goryczak purpurowozarodnikowy"
+      ],
+      "pt": [],
+      "ro": [],
+      "ru": [],
+      "sl": [],
+      "sr": [],
+      "sv": [],
+      "tr": [],
+      "uk": [
+        "боровик пурпуровоспоровий"
+      ],
+      "zh": [
+        "紅孢牛肝菌"
+      ]
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=254070",
+          "detail": "254070"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/254070"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Tylopilus_porphyrosporus"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q1187583"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Porphyrellus_porphyrosporus"
+        },
+        {
+          "group": "text",
+          "name": "Boletales.com",
+          "href": "https://boletales.com/genera/porphyrellus/p-porphyrosporus/"
+        },
+        {
+          "group": "text",
+          "name": "First Nature",
+          "href": "https://www.first-nature.com/fungi/porphyrellus-porphyrosporus.php"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Porphyrellus-porphyrosporus/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/D%C3%BCsterer_R%C3%B6hrling",
+          "detail": "German"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/H%C5%99ib_nachov%C3%BDtrus%C3%BD",
+          "detail": "Czech"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Porphyrellus_porphyrosporus",
+          "detail": "French"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Grzybiec_purpurowozarodnikowy",
+          "detail": "Polish"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%84%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D0%BA_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D0%BF%D0%BE%D1%80%D0%BE%D0%B2%D1%8B%D0%B9",
+          "detail": "Russian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/S%C3%B6t%C3%A9t_tin%C3%B3ru",
+          "detail": "Hungarian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Dystersopp",
+          "detail": "Swedish"
+        }
+      ],
+      "cs": [
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Porphyrellus-porphyrosporus/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/H%C5%99ib_nachov%C3%BDtrus%C3%BD",
+          "detail": "Czech"
+        }
+      ],
+      "da": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "de": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/D%C3%BCsterer_R%C3%B6hrling",
+          "detail": "German"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "et": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://et.wikipedia.org/wiki/Tahmpuravik",
+          "detail": "Estonian"
+        }
+      ],
+      "fi": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fi.wikipedia.org/wiki/Tummatatti",
+          "detail": "Finnish"
+        }
+      ],
+      "fr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Porphyrellus_porphyrosporus",
+          "detail": "French"
+        }
+      ],
+      "hu": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/S%C3%B6t%C3%A9t_tin%C3%B3ru",
+          "detail": "Hungarian"
+        }
+      ],
+      "ja": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "ko": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "lt": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://lt.wikipedia.org/wiki/Tikrasis_juodbaravykis",
+          "detail": "Lithuanian"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "lv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://lv.wikipedia.org/wiki/Raupj%C4%81_tum%C5%A1beka",
+          "detail": "Latvian"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "no": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "pl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Grzybiec_purpurowozarodnikowy",
+          "detail": "Polish"
+        }
+      ],
+      "ru": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D1%80%D1%84%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D0%BA_%D0%BA%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D0%BF%D0%BE%D1%80%D0%BE%D0%B2%D1%8B%D0%B9",
+          "detail": "Russian"
+        }
+      ],
+      "sk": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "sl": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "sv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Dystersopp",
+          "detail": "Swedish"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "uk": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%BA_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%BE-%D1%81%D0%BF%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D0%B9",
+          "detail": "Ukrainian"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ],
+      "zh": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2524797",
+          "detail": "2524797"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus@400.webp",
+    "plateCredit": {
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus_1.webp",
+        "author": "Andreas Kunze",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3A2006-09-03_Tylopilus_porphyrosporus_1.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus_2.webp",
+        "author": "Björn S...",
+        "license": "CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3APorphyrellus_porphyrosporus_%2836947641080%29.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus_3.webp",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ATylopilus_porphyrosporus_a1_%281%29.JPG",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus_4.webp",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3ATylopilus_porphyrosporus_MS7_%281%29.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Boletaceae/Porphyrellus_porphyrosporus/Porphyrellus_porphyrosporus_5.webp",
+        "author": "Andreas Kunze",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File%3A2006-09-03_Tylopilus_porphyrosporus_2.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    ],
+    "text": {
+      "en": {
+        "description": "A sombre, dark-coloured ectomycorrhizal bolete widespread across Europe, northern North America, and East Asia, though uncommon or localized across much of its range. It fruits on the ground in coniferous, mixed, and deciduous woodlands, favouring montane and acidic soils beneath conifers as well as broad-leaved forest stands.",
+        "cap": "Measuring 5–15 cm across (occasionally 4–16 cm), the cap is hemispherical when young before expanding to convex, cushion-shaped, or nearly flat, sometimes becoming irregularly wavy or lobed with age, with an incurved or downturned margin that is often slightly paler. Its dry, matte, finely velvety to suede-like surface starts pale grey-brown and soon darkens to deep grey-brown, olive-brown, purplish-brown, or blackish-brown; the non-peeling cuticle may crack with age.",
+        "hymenium": "The tubes are 1–2 cm deep, adnate to notched or depressed around the stipe, and easily separable from the cap flesh; they begin whitish to pale greyish or greyish-yellow before darkening to greyish-brown or dark brown. The pores are concolorous, small when young and becoming wider and angular in maturity; when cut or bruised, both tubes and pores stain bluish-green, reddish, or dark brown to blackish. Basidia are clavate (32–50.5 × 12.2–15.3 µm) and cystidia are fusiform to clavate (42.8–62.4 × 10.7–18.5 µm).",
+        "stipe": "The solid stipe is 5–16 cm tall (occasionally 4–18 cm) and 1–4 cm thick, club-shaped or swollen-ventricose when young and becoming cylindrical with age. Nearly concolorous with the cap or slightly paler, it is tobacco-brown, grey-brown, or blackish-brown with a whitish, finely felted base and white basal mycelium. Its dry surface is finely velvety to pruinose at first, becoming smoother or longitudinally wrinkled with age, lacking a true network, and darkening where handled.",
+        "flesh": "Thick and firm when young, becoming softer in mature caps and tough and fibrous in the stipe, the flesh is white to dirty greyish-white or pale buff with a faint vinaceous tinge. When cut or exposed to air, it slowly stains bluish-green—especially above the tubes—and flushes pinkish, vinaceous-red, or greyish-brown before darkening; the juice stains white paper green. The odour is weak, earthy, or slightly sour and unpleasant, and the taste is mild to sour, bitter, or faintly burning.",
+        "sporePrint": "The spore print is dark reddish-brown to purplish-brown. Basidiospores are smooth, thick-walled, ellipsoid to subfusiform, measuring 12–18 × 5.5–7.5 µm (occasionally up to 20 × 8 µm).",
+        "habitat": "Ectomycorrhizal with both coniferous and deciduous trees, associating most frequently with spruce (Picea), fir (Abies), and pine (Pinus), as well as beech (Fagus), oak (Quercus), and lime (Tilia). It grows singly or in small groups on nutrient-poor, acidic, sandy, or humus-rich woodland soils—and occasionally on richer calcareous soils in northern deciduous woods—primarily in upland and montane forests but also in lowlands. Fruit bodies appear from June to October.",
+        "uses": "Non-toxic, but generally considered inedible and of little culinary value because of its fibrous flesh, unpleasant sour or bitter taste, and off-putting odour, as well as its scarcity in many regions. A few central European traditions note that young fruit bodies are occasionally used in mixed mushroom dishes.",
+        "confusion": "Its uniformly dark, velvety cap, greyish-brown pores, and purplish-brown spore print make it largely unmistakable. Imleria badia has a glossier chestnut-brown cap when mature and bright yellow pores that bruise vividly blue. Suillus variegatus is paler ochre-yellow with a speckled cap and smaller olive-brown pores. In North America, closely related dark species such as Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus, and Tylopilus indecisus may overlap in appearance and are separated by subtle differences in bruising reactions, stipe reticulation, and spore dimensions.",
+        "notes": "This species is the sole European representative of its genus. Across much of northern and central Europe it is rare or declining, and it is assessed as Near Threatened on regional red lists in Great Britain, Sweden, and Norway. A distinctive field test is that juice from the cut flesh stains white paper green. In North America, populations traditionally assigned to this species may include cryptic regional taxa, and European conifer- and broad-leaf-associated forms were historically treated as separate species before being unified."
+      },
+      "sk": {
+        "description": "Tmavo sfarbený ektomykorízny hríbovitý druh, rozšírený v Európe, severnej časti Severnej Ameriky a východnej Ázii, hoci vo veľkej časti svojho areálu je zriedkavý alebo roztrúsený. Plodnice vyrastajú na zemi v ihličnatých, zmiešaných a listnatých lesoch, pričom uprednostňuje horské a kyslé pôdy pod ihličnanmi, ale vyskytuje sa aj v listnatých porastoch.",
+        "cap": "Klobúk má priemer 5–15 cm (zriedkavejšie 4–16 cm), za mladi je polguľovitý, neskôr klenutý, vankúšovitý až takmer plochý, v dospelosti býva nepravidelne zvlnený alebo laločnatý, s podvinutým alebo nadol ohnutým okrajom, ktorý je často o niečo bledší. Jeho suchý, matný, jemne zamatový až semišový povrch je spočiatku bledosivohnedý a čoskoro tmavne do sýto sivohnedej, olivovohnedej, purpurovohnedej až čiernohnedej farby; pokožka sa nedá zlupovať a v starobe môže popraskať.",
+        "hymenium": "Rúrky sú 1–2 cm dlhé, pri hlúbiku prirastené až vykrojené alebo vtlačené a dajú sa ľahko oddeliť od dužiny klobúka; spočiatku sú belavé až bledosivé alebo sivožlté, neskôr tmavnú do sivohneda až tmavohneda. Póry sú rovnakej farby, za mladi drobné, v dospelosti širšie a hranaté; po rozkrojení alebo otlačení sa rúrky aj póry sfarbujú modrozeleno, červenkasto alebo tmavohnedo až čierno. Bazídiá sú kyjakovité (32–50,5 × 12,2–15,3 µm) a cystidy vretenovité až kyjakovité (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Plný hlúbik je 5–16 cm vysoký (zriedkavejšie 4–18 cm) a 1–4 cm hrubý, za mladi kyjakovitý alebo bruškatý, neskôr valcovitý. Farbou sa takmer zhoduje s klobúkom alebo je mierne bledší, tabakovohnedý, sivohnedý až čiernohnedý, s belavou, jemne plstnatou bázou a bielym podhubím na báze. Jeho suchý povrch je najprv jemne zamatový až oinovatený, neskôr hladší alebo pozdĺžne vráskavý, bez pravej sieťky, a na otlačených miestach tmavne.",
+        "flesh": "Dužina je za mladi hrubá a pevná, v starších klobúkoch mäkne, zatiaľ čo v hlúbiku je tuhá a vláknitá; má bielu až špinavo sivobielu alebo bledo okrovú farbu so slabým vínovým nádychom. Na reze alebo na vzduchu sa pomaly sfarbuje modrozeleno, najmä nad rúrkami, a nadobúda ružovkastý, vínovočervený alebo sivohnedý odtieň, kým napokon nestmavne; šťava sfarbuje biely papier nazeleno. Vôňa je slabá, zemitá alebo mierne kyslastá a nepríjemná, chuť mierna až kyslastá, horkastá alebo slabo štipľavá.",
+        "sporePrint": "Výtrusný prach je tmavo červenohnedý až purpurovohnedý. Bazídiospóry sú hladké, hrubostenné, elipsoidné až takmer vretenovité, s rozmermi 12–18 × 5,5–7,5 µm (ojedinele až 20 × 8 µm).",
+        "habitat": "Ektomykorízna huba viazaná na ihličnaté aj listnaté dreviny, najčastejšie na smrek (Picea), jedľu (Abies) a borovicu (Pinus), ako aj na buk (Fagus), dub (Quercus) a lipu (Tilia). Rastie jednotlivo alebo v menších skupinách na živinami chudobných, kyslých, piesočnatých alebo humóznych lesných pôdach — ojedinele aj na bohatších vápenatých pôdach v severných listnatých lesoch — predovšetkým v podhorských a horských oblastiach, no aj v nížinách. Plodnice sa objavujú od júna do októbra.",
+        "uses": "Nie je jedovatá, ale pre vláknitú dužinu, nepríjemnú kyslastú alebo horkastú chuť, nevábnu vôňu a v mnohých oblastiach aj pre zriedkavý výskyt sa všeobecne pokladá za nejedlú a kuchynsky bezcennú. Niekoľko stredoeurópskych tradícií uvádza, že mladé plodnice sa príležitostne používajú do hubových zmesí.",
+        "confusion": "Jednotne tmavý zamatový klobúk, sivohnedé póry a purpurovohnedý výtrusný prach z nej robia takmer nezameniteľný druh. Suchohríb hnedý (Imleria badia) má v dospelosti lesklejší gaštanovohnedý klobúk a jasnožlté póry, ktoré sa po otlačení výrazne modro sfarbujú. Masliak strakatý (Suillus variegatus) je bledší, okrovožltý, s jemne šupinatým klobúkom a menšími olivovohnedými pórmi. V Severnej Amerike sa mu vzhľadom môžu približovať blízko príbuzné tmavé druhy ako Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus a Tylopilus indecisus, ktoré sa odlišujú jemnými rozdielmi v farebných zmenách po poranení, sieťkovaní hlúbika a rozmeroch výtrusov.",
+        "notes": "Tento druh je jediným európskym zástupcom svojho rodu. Vo veľkej časti severnej a strednej Európy je zriedkavý alebo na ústupe a v regionálnych červených zoznamoch v severských krajinách, napríklad vo Švédsku a Nórsku, je vedený ako takmer ohrozený druh (Near Threatened). Charakteristickým terénnym znakom je, že šťava z rozkrojenej dužiny sfarbuje biely papier nazeleno. V Severnej Amerike môžu populácie tradične priraďované k tomuto druhu zahŕňať kryptické regionálne taxóny a európske formy viazané na ihličnany a listnáče sa v minulosti pokladali za samostatné druhy, kým neboli zlúčené."
+      },
+      "ar": {
+        "description": "فطر أنبوبي داكن اللون قاتم المظهر، ذو جذر فطري خارجي (إكتوميكوريزي)، واسع الانتشار في أنحاء أوروبا وشمال أمريكا الشمالية وشرق آسيا، غير أنه غير شائع أو محدود التوزيع في معظم نطاقه. يثمر على الأرض في الغابات الصنوبرية والمختلطة والمتساقطة الأوراق، مفضّلاً التربة الجبلية والحمضية تحت الأشجار الصنوبرية وكذلك في غابات الأشجار عريضة الأوراق.",
+        "cap": "يبلغ قطر القبعة ٥–١٥ سم (وأحياناً ٤–١٦ سم)، وتكون نصف كروية عند الصغر ثم تتسع لتصبح محدبة أو وسادية الشكل أو شبه مسطحة، وقد تصبح متموجة أو مفصصة بشكل غير منتظم مع التقدم في العمر، مع حافة منعطفة إلى الداخل أو متدلية غالباً ما تكون أفتح لوناً قليلاً. سطحها جاف وغير لامع، مخملي ناعم إلى شبيه بجلد الغزال، يبدأ بلون بني رمادي باهت وسرعان ما يغمق إلى بني رمادي داكن أو بني زيتوني أو بني أرجواني أو بني مسود؛ ولا تنفصل القشرة عن القبعة وقد تتشقق مع العمر.",
+        "hymenium": "يبلغ عمق الأنابيب ١–٢ سم، وهي ملتحمة بالساق أو مثلمة أو منخفضة حولها، وتنفصل بسهولة عن لحم القبعة؛ تبدأ مبيضة إلى رمادية باهتة أو صفراء رمادية قبل أن تغمق إلى بني رمادي أو بني داكن. المسام مماثلة لها في اللون، صغيرة عند الصغر وتتسع وتصبح مضلعة عند النضج؛ وعند القطع أو الكدم تتلون الأنابيب والمسام بالأزرق المخضر أو المحمر أو البني الداكن إلى المسود. الدعامات (البازيديا) هراوية الشكل (٣٢–٥٠٫٥ × ١٢٫٢–١٥٫٣ ميكرومتر)، والسيستيديا مغزلية إلى هراوية (٤٢٫٨–٦٢٫٤ × ١٠٫٧–١٨٫٥ ميكرومتر).",
+        "stipe": "الساق مصمتة، طولها ٥–١٦ سم (وأحياناً ٤–١٨ سم) وسمكها ١–٤ سم، هراوية أو منتفخة البطن عند الصغر وتصبح أسطوانية مع التقدم في العمر. لونها مقارب جداً للون القبعة أو أفتح قليلاً، بني تبغي أو بني رمادي أو بني مسود، مع قاعدة مبيضة مكسوة بزغب لبدي ناعم وغزل فطري قاعدي أبيض. سطحها الجاف مخملي ناعم إلى مغبّر في البداية، ثم يصبح أكثر ملاسة أو مجعداً طولياً مع العمر، ويخلو من شبكة حقيقية، ويغمق لونه عند اللمس.",
+        "flesh": "اللحم سميك ومتماسك عند الصغر، ويصبح أطرى في القبعات الناضجة وقاسياً ليفياً في الساق، ولونه أبيض إلى أبيض رمادي قذر أو أصفر برتقالي باهت بمسحة نبيذية خفيفة. عند القطع أو التعرض للهواء، يتلون ببطء بالأزرق المخضر — خصوصاً فوق الأنابيب — ويتورد بلون وردي أو أحمر نبيذي أو بني رمادي قبل أن يغمق؛ كما يصبغ عصيره الورق الأبيض باللون الأخضر. الرائحة ضعيفة أو ترابية أو حامضة قليلاً وغير مستساغة، والطعم معتدل إلى حامض أو مر أو لاذع بخفة.",
+        "sporePrint": "طبعة الأبواغ بنية محمرة داكنة إلى بنية أرجوانية. الأبواغ الدعامية ملساء وسميكة الجدران، إهليلجية إلى شبه مغزلية، وأبعادها ١٢–١٨ × ٥٫٥–٧٫٥ ميكرومتر (وأحياناً حتى ٢٠ × ٨ ميكرومتر).",
+        "habitat": "يعيش في علاقة جذر فطري خارجي (إكتوميكوريزية) مع الأشجار الصنوبرية والمتساقطة الأوراق على حد سواء، ويرتبط في الغالب بأشجار التنوب (Picea) والشوح (Abies) والصنوبر (Pinus)، وكذلك الزان (Fagus) والبلوط (Quercus) والزيزفون (Tilia). ينمو منفرداً أو في مجموعات صغيرة على تربة الغابات الفقيرة بالعناصر الغذائية أو الحمضية أو الرملية أو الغنية بالدبال — وأحياناً على تربة كلسية أكثر خصوبة في الغابات المتساقطة الأوراق الشمالية — أساساً في الغابات المرتفعة والجبلية، كما يظهر في الأراضي المنخفضة. تظهر الأجسام الثمرية من يونيو إلى أكتوبر.",
+        "uses": "غير سام، لكنه يُعد عموماً غير صالح للأكل وذا قيمة مطبخية ضئيلة بسبب لحمه الليفي، وطعمه الحامض أو المر غير المستساغ، ورائحته المنفرة، فضلاً عن ندرته في كثير من المناطق. وتشير بعض التقاليد في وسط أوروبا إلى أن الأجسام الثمرية الفتية تُستخدم أحياناً في أطباق الفطر المختلطة.",
+        "confusion": "تجعله قبعته الداكنة المخملية المتجانسة اللون ومسامه البنية الرمادية وطبعة أبواغه البنية الأرجوانية مميزاً إلى حد كبير ويصعب الخلط بينه وبين غيره. يتميز النوع (Imleria badia) بقبعة بنية كستنائية أكثر لمعاناً عند النضج ومسام صفراء زاهية تزرق بشدة عند الكدم. أما النوع (Suillus variegatus) فأفتح لوناً وأصفر مغري مع قبعة مرقطة ومسام أصغر بنية زيتونية. وفي أمريكا الشمالية، قد تتداخل في المظهر أنواع داكنة وثيقة الصلة مثل (Porphyrellus atrofuscus) و(Porphyrellus olivaceobrunneus) و(Tylopilus griseocarneus) و(Tylopilus indecisus)، ويُفرّق بينها عبر اختلافات دقيقة في تفاعلات التلون عند الكدم، والشبكة على الساق، وأبعاد الأبواغ.",
+        "notes": "هذا النوع هو الممثل الأوروبي الوحيد لجنسه. وهو نادر أو في تراجع في معظم شمال أوروبا ووسطها، وقد صُنف ضمن فئة قريب من التهديد (Near Threatened) في القوائم الحمراء الإقليمية في بريطانيا العظمى والسويد والنرويج. ومن الاختبارات الميدانية المميزة أن العصير الناتج عن قطع اللحم يصبغ الورق الأبيض باللون الأخضر. وفي أمريكا الشمالية، قد تضم الجماعات المنسوبة تقليدياً إلى هذا النوع أصنافاً إقليمية خفية، كما عوملت الأشكال الأوروبية المرتبطة بالصنوبريات وتلك المرتبطة بالأشجار عريضة الأوراق تاريخياً كنوعين منفصلين قبل توحيدهما."
+      },
+      "bg": {
+        "description": "Мрачна, тъмнооцветена ектомикоризна манатарка, широко разпространена в Европа, северната част на Северна Америка и Източна Азия, макар и рядка или локализирана в голяма част от ареала си. Плододава на земята в иглолистни, смесени и широколистни гори, като предпочита планински и кисели почви под иглолистни дървета, както и в широколистни горски насаждения.",
+        "cap": "С диаметър 5–15 cm (понякога 4–16 cm), гуглата е полусферична в младост, след което се разперва до изпъкнала, възглавничковидна или почти плоска, понякога с възрастта става неправилно вълновидна или нарязана на дялове, с подвит или наведен надолу ръб, който често е малко по-блед. Сухата ѝ, матова, фино кадифена до велурена повърхност започва като бледо сиво-кафява и скоро потъмнява до наситено сиво-кафява, маслиненокафява, пурпурнокафява или черно-кафява; кожицата не се обелва и с възрастта може да се напуква.",
+        "hymenium": "Тръбичките са дълбоки 1–2 cm, прираснали до врязани или вдлъбнати около пънчето и лесно се отделят от месото на гуглата; отначало са белезникави до бледо сивкави или сивкавожълти, след което потъмняват до сивкавокафяви или тъмнокафяви. Порите са едноцветни с тръбичките, дребни в младост, а при зрелост стават по-широки и ъгловати; при разрез или нараняване както тръбичките, така и порите се обагрят в синьо-зелено, червеникаво или тъмнокафяво до черно. Базидиите са бухалковидни (32–50,5 × 12,2–15,3 µm), а цистидиите са вретеновидни до бухалковидни (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Плътното пънче е високо 5–16 cm (понякога 4–18 cm) и дебело 1–4 cm, бухалковидно или издуто в младост, а с възрастта става цилиндрично. Почти едноцветно с гуглата или малко по-бледо, то е тютюневокафяво, сиво-кафяво или черно-кафяво с белезникава, фино плъстена основа и бял базален мицел. Сухата му повърхност е фино кадифена до напрашена отначало, с възрастта става по-гладка или надлъжно набръчкана, без истинска мрежица, и потъмнява при допир.",
+        "flesh": "Дебело и твърдо в младост, по-меко в зрелите гугли и жилаво и влакнесто в пънчето, месото е бяло до мръсно сивкавобяло или бледо охраво със слаб винен оттенък. При разрез или излагане на въздух то бавно се обагря в синьо-зелено — особено над тръбичките — и порозовява или придобива виненочервен до сивкавокафяв оттенък, преди да потъмнее; сокът оцветява бялата хартия в зелено. Миризмата е слаба, земна или леко кисела и неприятна, а вкусът е мек до кисел, горчив или слабо лютив.",
+        "sporePrint": "Споровият прашец е тъмно червеникавокафяв до пурпурнокафяв. Базидиоспорите са гладки, дебелостенни, елипсовидни до почти вретеновидни, с размери 12–18 × 5,5–7,5 µm (понякога до 20 × 8 µm).",
+        "habitat": "Ектомикоризна както с иглолистни, така и с широколистни дървета, като най-често се свързва със смърч (Picea), ела (Abies) и бор (Pinus), както и с бук (Fagus), дъб (Quercus) и липа (Tilia). Расте единично или на малки групи върху бедни на хранителни вещества, кисели, песъчливи или богати на хумус горски почви — а понякога и върху по-богати варовити почви в северните широколистни гори — предимно в предпланински и планински гори, но и в низините. Плодните тела се появяват от юни до октомври.",
+        "uses": "Неотровна, но като цяло се смята за неядлива и с малка кулинарна стойност заради влакнестото си месо, неприятния кисел или горчив вкус и отблъскващата миризма, както и заради рядкостта си в много региони. Няколко централноевропейски традиции отбелязват, че млади плодни тела понякога се използват в смесени гъбени ястия.",
+        "confusion": "Еднородно тъмната ѝ кадифена гугла, сивкавокафявите пори и пурпурнокафявият споров прашец я правят до голяма степен невъзможна за объркване. Канеленокафявата манатарка (Imleria badia) има по-лъскава кестенявокафява гугла в зрелост и ярко жълти пори, които посиняват интензивно при натиск. Suillus variegatus е по-блед, охреножълт, с напетнена гугла и по-дребни маслиненокафяви пори. В Северна Америка близкородствени тъмни видове като Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus и Tylopilus indecisus могат да се припокриват на външен вид и се различават по фини разлики в реакциите при нараняване, мрежицата по пънчето и размерите на спорите.",
+        "notes": "Този вид е единственият европейски представител на своя род. В голяма част от Северна и Централна Европа е рядък или с намаляваща численост, като е оценен като почти застрашен (Near Threatened) в регионалните червени списъци на Великобритания, Швеция и Норвегия. Характерен полеви тест е, че сокът от отрязаното месо оцветява бялата хартия в зелено. В Северна Америка популациите, традиционно отнасяни към този вид, може да включват криптични регионални таксони, а европейските форми, свързани с иглолистни и широколистни дървета, исторически са били разглеждани като отделни видове, преди да бъдат обединени."
+      },
+      "cs": {
+        "description": "Tmavě zbarvená ektomykorhizní hřibovitá houba rozšířená v Evropě, severní části Severní Ameriky a východní Asii, ačkoli ve velké části svého areálu je vzácná nebo roztroušená. Plodnice rostou na zemi v jehličnatých, smíšených i listnatých lesích, přičemž upřednostňuje horské a kyselé půdy pod jehličnany, ale vyskytuje se i v listnatých porostech.",
+        "cap": "Klobouk má průměr 5–15 cm (ojediněle 4–16 cm), v mládí je polokulovitý, později klenutý, poduškovitý až téměř plochý, ve stáří bývá nepravidelně zvlněný nebo laločnatý, s podvinutým nebo sklopeným okrajem, který bývá o něco světlejší. Jeho suchý, matný, jemně sametový až semišový povrch je zpočátku světle šedohnědý a brzy tmavne do sytě šedohnědé, olivově hnědé, purpurově hnědé až černohnědé barvy; pokožka je neslupitelná a ve stáří může rozpraskat.",
+        "hymenium": "Rourky jsou 1–2 cm dlouhé, u třeně přirostlé až vykrojené nebo vmáčklé a snadno oddělitelné od dužniny klobouku; zpočátku jsou bělavé až světle šedavé či šedožluté a později tmavnou do šedohněda až tmavohněda. Póry jsou stejně zbarvené, v mládí drobné, v dospělosti širší a hranaté; po rozkrojení nebo otlačení se rourky i póry zbarvují modrozeleně, načervenale nebo tmavohnědě až černavě. Bazidie jsou kyjovité (32–50,5 × 12,2–15,3 µm) a cystidy vřetenovité až kyjovité (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Plný třeň je 5–16 cm vysoký (ojediněle 4–18 cm) a 1–4 cm silný, v mládí kyjovitý nebo břichatě ztlustlý, později válcovitý. Barvou se téměř shoduje s kloboukem nebo je o něco světlejší, tabákově hnědý, šedohnědý až černohnědý, s bělavou, jemně plstnatou bází a bílým podhoubím na bázi. Jeho suchý povrch je zpočátku jemně sametový až ojíněný, stářím ohlazenější nebo podélně vrásčitý, bez pravé síťky, a na otlačených místech tmavne.",
+        "flesh": "Dužnina je v mládí masitá a pevná, v dospělých kloboucích měkne, zatímco ve třeni je tuhá a vláknitá; má bílou až špinavě šedobílou nebo světle okrovou barvu se slabým vínovým nádechem. Na řezu nebo na vzduchu se pomalu zbarvuje modrozeleně — zejména nad rourkami — a dostává narůžovělý, vínově červený nebo šedohnědý odstín, než postupně ztmavne; šťáva barví bílý papír zeleně. Vůně je slabá, zemitá nebo mírně nakyslá a nepříjemná, chuť mírná až nakyslá, nahořklá nebo slabě palčivá.",
+        "sporePrint": "Výtrusný prach je tmavě červenohnědý až purpurově hnědý. Bazidiospory jsou hladké, tlustostěnné, elipsoidní až téměř vřetenovité, o rozměrech 12–18 × 5,5–7,5 µm (ojediněle až 20 × 8 µm).",
+        "habitat": "Ektomykorhizní druh vázaný na jehličnaté i listnaté stromy, nejčastěji na smrk (Picea), jedli (Abies) a borovici (Pinus), stejně jako na buk (Fagus), dub (Quercus) a lípu (Tilia). Roste jednotlivě nebo v menších skupinách na živinami chudých, kyselých, písčitých nebo humózních lesních půdách — ojediněle i na bohatších vápnitých půdách v severních listnatých lesích — převážně v podhorských a horských lesích, ale i v nížinách. Plodnice se objevují od června do října.",
+        "uses": "Není jedovatá, ale pro svou vláknitou dužninu, nepříjemnou nakyslou nebo nahořklou chuť, nelibou vůni a v mnoha oblastech i pro vzácný výskyt je všeobecně považována za nejedlou a kuchyňsky bezcennou. Některé středoevropské tradice uvádějí, že mladé plodnice se občas používají do houbových směsí.",
+        "confusion": "Jednotně tmavý sametový klobouk, šedohnědé póry a purpurově hnědý výtrusný prach z ní činí téměř nezaměnitelný druh. Hřib hnědý (Imleria badia) má v dospělosti lesklejší kaštanově hnědý klobouk a jasně žluté póry, které po otlačení výrazně modrají. Klouzek strakoš (Suillus variegatus) je světlejší, okrově žlutý, s jemně šupinkatým kloboukem a menšími olivově hnědými póry. V Severní Americe se mohou vzhledem překrývat blízce příbuzné tmavé druhy jako Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus a Tylopilus indecisus, které se liší jemnými rozdíly v barevných reakcích po poranění, síťkování třeně a rozměrech výtrusů.",
+        "notes": "Tento druh je jediným evropským zástupcem svého rodu. Ve velké části severní a střední Evropy je vzácný nebo na ústupu a v regionálních červených seznamech v severských zemích, například ve Švédsku a Norsku, je hodnocen jako téměř ohrožený druh (Near Threatened). Charakteristickým terénním znakem je, že šťáva z rozkrojené dužniny barví bílý papír zeleně. V Severní Americe mohou populace tradičně řazené k tomuto druhu zahrnovat kryptické regionální taxony a evropské formy vázané na jehličnany a listnáče byly v minulosti považovány za samostatné druhy, než byly sloučeny."
+      },
+      "da": {
+        "description": "En mørk, dyster ektomykorrhizadannende rørhat, der er vidt udbredt i Europa, det nordlige Nordamerika og Østasien, men ualmindelig eller lokal i store dele af sit udbredelsesområde. Den frugtificerer på jorden i nåle-, blandings- og løvskove og foretrækker bjergrige og sure jorde under nåletræer såvel som løvskovsbevoksninger.",
+        "cap": "Hatten måler 5–15 cm i bredden (undertiden 4–16 cm) og er halvkugleformet som ung, før den breder sig ud til hvælvet, pudeformet eller næsten flad, med alderen undertiden uregelmæssigt bølget eller lappet, med en indadbøjet eller nedadbøjet rand, som ofte er lidt lysere. Den tørre, matte, fint fløjlsagtige til ruskindsagtige overflade begynder blegt gråbrun og mørkner hurtigt til dybt gråbrun, olivenbrun, purpurbrun eller sortbrun; den ikke-aftagelige hathud kan sprække med alderen.",
+        "hymenium": "Rørene er 1–2 cm dybe, tilvoksede til udrandede eller nedsænkede omkring stokken og lette at skille fra hatkødet; de begynder hvidlige til blegt grålige eller grågule, før de mørkner til gråbrune eller mørkebrune. Porerne har samme farve, er små som unge og bliver bredere og kantede ved modenhed; ved gennemskæring eller tryk farves både rør og porer blågrønne, rødlige eller mørkebrune til sortagtige. Basidierne er kølleformede (32–50,5 × 12,2–15,3 µm), og cystiderne er tenformede til kølleformede (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Den kompakte stok er 5–16 cm høj (undertiden 4–18 cm) og 1–4 cm tyk, kølleformet eller opsvulmet-buget som ung og cylindrisk med alderen. Den er næsten samme farve som hatten eller lidt lysere, tobaksbrun, gråbrun eller sortbrun med en hvidlig, fint filtet basis og hvidt basalmycelium. Den tørre overflade er først fint fløjlsagtig til dugget og bliver glattere eller længderynket med alderen uden et egentligt netværk, og den mørkner ved berøring.",
+        "flesh": "Kødet er tykt og fast som ungt, bliver blødere i modne hatte og sejt og trevlet i stokken; det er hvidt til snavset gråhvidt eller blegt læderfarvet med et svagt vinrødt skær. Ved gennemskæring eller udsættelse for luft farves det langsomt blågrønt — især over rørene — og anløber rosa, vinrødt eller gråbrunt, før det mørkner; saften farver hvidt papir grønt. Lugten er svag, jordagtig eller let syrlig og ubehagelig, og smagen er mild til syrlig, bitter eller svagt brændende.",
+        "sporePrint": "Sporeaftrykket er mørkt rødbrunt til purpurbrunt. Basidiesporerne er glatte, tykvæggede, ellipsoide til næsten tenformede og måler 12–18 × 5,5–7,5 µm (undertiden op til 20 × 8 µm).",
+        "habitat": "Ektomykorrhizadannende med både nåle- og løvtræer, oftest knyttet til gran (Picea), ædelgran (Abies) og fyr (Pinus) samt bøg (Fagus), eg (Quercus) og lind (Tilia). Den vokser enkeltvis eller i små grupper på næringsfattige, sure, sandede eller humusrige skovjorde — og undertiden på rigere kalkholdige jorde i nordlige løvskove — primært i højlands- og bjergskove, men også i lavlandet. Frugtlegemerne viser sig fra juni til oktober.",
+        "uses": "Ikke giftig, men anses generelt for uspiselig og af ringe kulinarisk værdi på grund af det trevlede kød, den ubehagelige syrlige eller bitre smag og den frastødende lugt samt sin sjældenhed i mange egne. Enkelte centraleuropæiske traditioner nævner, at unge frugtlegemer lejlighedsvis anvendes i blandede svamperetter.",
+        "confusion": "Den ensartet mørke, fløjlsagtige hat, de gråbrune porer og det purpurbrune sporeaftryk gør den i vid udstrækning uforvekslelig. Brunstokket rørhat (Imleria badia) har som moden en mere blank, kastanjebrun hat og klart gule porer, der blåner kraftigt ved tryk. Broget slimrørhat (Suillus variegatus) er lysere okkergul med en småskællet hat og mindre olivenbrune porer. I Nordamerika kan nært beslægtede mørke arter som Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus og Tylopilus indecisus ligne den og adskilles ved subtile forskelle i anløbningsreaktioner, stoknet og sporemål.",
+        "notes": "Denne art er den eneste europæiske repræsentant for sin slægt. I store dele af Nord- og Centraleuropa er den sjælden eller i tilbagegang, og den er vurderet som Næsten truet (Near Threatened) på regionale rødlister i Storbritannien, Sverige og Norge. En karakteristisk felttest er, at saft fra det gennemskårne kød farver hvidt papir grønt. I Nordamerika kan populationer, der traditionelt henføres til denne art, rumme kryptiske regionale taxa, og europæiske former knyttet til nåle- og løvtræer blev historisk behandlet som særskilte arter, før de blev samlet."
+      },
+      "de": {
+        "description": "Ein düster, dunkel gefärbter ektomykorrhizabildender Röhrling, der in Europa, dem nördlichen Nordamerika und Ostasien weit verbreitet, in weiten Teilen seines Verbreitungsgebiets jedoch selten oder nur lokal anzutreffen ist. Er fruchtet auf dem Boden in Nadel-, Misch- und Laubwäldern und bevorzugt montane und saure Böden unter Nadelbäumen, kommt aber ebenso in Laubwaldbeständen vor.",
+        "cap": "Der Hut erreicht 5–15 cm im Durchmesser (vereinzelt 4–16 cm) und ist jung halbkugelig, bevor er sich konvex, polsterförmig oder fast flach ausbreitet; im Alter wird er mitunter unregelmäßig wellig oder gelappt, mit eingebogenem oder herabgebogenem, oft etwas hellerem Rand. Seine trockene, matte, fein samtige bis wildlederartige Oberfläche ist anfangs blass graubraun und dunkelt bald zu tiefem Graubraun, Olivbraun, Purpurbraun oder Schwarzbraun nach; die nicht abziehbare Huthaut kann im Alter aufreißen.",
+        "hymenium": "Die Röhren sind 1–2 cm lang, am Stiel angewachsen bis ausgebuchtet oder niedergedrückt und leicht vom Hutfleisch ablösbar; sie beginnen weißlich bis blass gräulich oder graugelblich und dunkeln später zu Graubraun oder Dunkelbraun nach. Die Poren sind gleichfarbig, jung fein und im Alter weiter und eckig; bei Schnitt oder Druck verfärben sich Röhren und Poren blaugrün, rötlich oder dunkelbraun bis schwärzlich. Die Basidien sind keulig (32–50,5 × 12,2–15,3 µm) und die Zystiden spindelig bis keulig (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Der volle Stiel ist 5–16 cm hoch (vereinzelt 4–18 cm) und 1–4 cm dick, jung keulig oder bauchig geschwollen und im Alter zylindrisch. Er ist fast gleichfarbig mit dem Hut oder etwas heller, tabakbraun, graubraun oder schwarzbraun, mit weißlicher, fein filziger Basis und weißem Basalmyzel. Seine trockene Oberfläche ist anfangs fein samtig bis bereift, wird mit dem Alter glatter oder längsrunzelig, besitzt kein echtes Netz und dunkelt bei Berührung nach.",
+        "flesh": "Das Fleisch ist jung dick und fest, wird in reifen Hüten weicher und im Stiel zäh und faserig; es ist weiß bis schmutzig grauweiß oder blass lederfarben mit einem schwachen weinrötlichen Ton. Bei Schnitt oder Luftkontakt verfärbt es sich langsam blaugrün — besonders über den Röhren — und läuft rosa, weinrot oder graubraun an, bevor es nachdunkelt; der Saft färbt weißes Papier grün. Der Geruch ist schwach, erdig oder leicht säuerlich und unangenehm, der Geschmack mild bis säuerlich, bitter oder schwach brennend.",
+        "sporePrint": "Das Sporenpulver ist dunkel rotbraun bis purpurbraun. Die Basidiosporen sind glatt, dickwandig, ellipsoid bis fast spindelig und messen 12–18 × 5,5–7,5 µm (vereinzelt bis 20 × 8 µm).",
+        "habitat": "Ektomykorrhizabildend sowohl mit Nadel- als auch mit Laubbäumen, am häufigsten mit Fichte (Picea), Tanne (Abies) und Kiefer (Pinus) sowie mit Buche (Fagus), Eiche (Quercus) und Linde (Tilia). Er wächst einzeln oder in kleinen Gruppen auf nährstoffarmen, sauren, sandigen oder humusreichen Waldböden — gelegentlich auch auf reicheren kalkhaltigen Böden in nördlichen Laubwäldern — vorwiegend im Hügel- und Bergland, aber auch im Tiefland. Die Fruchtkörper erscheinen von Juni bis Oktober.",
+        "uses": "Ungiftig, gilt jedoch wegen des faserigen Fleisches, des unangenehmen säuerlichen oder bitteren Geschmacks, des wenig einladenden Geruchs sowie seiner Seltenheit in vielen Regionen allgemein als ungenießbar und kulinarisch wertlos. Einzelne mitteleuropäische Traditionen erwähnen, dass junge Fruchtkörper gelegentlich in Mischpilzgerichten verwendet werden.",
+        "confusion": "Durch den einheitlich dunklen, samtigen Hut, die graubraunen Poren und das purpurbraune Sporenpulver ist er weitgehend unverwechselbar. Der Maronen-Röhrling (Imleria badia) hat im Alter einen glänzenderen kastanienbraunen Hut und leuchtend gelbe Poren, die auf Druck kräftig blauen. Der Sand-Röhrling (Suillus variegatus) ist blasser ockergelb mit gesprenkeltem Hut und kleineren olivbraunen Poren. In Nordamerika können nahe verwandte dunkle Arten wie Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus und Tylopilus indecisus ähnlich aussehen und lassen sich anhand feiner Unterschiede bei den Verfärbungsreaktionen, der Stielnetzzeichnung und den Sporenmaßen trennen.",
+        "notes": "Diese Art ist der einzige europäische Vertreter ihrer Gattung. In weiten Teilen Nord- und Mitteleuropas ist sie selten oder im Rückgang begriffen und wird auf regionalen Roten Listen in Nordeuropa, etwa in Schweden und Norwegen, als potenziell gefährdet (Near Threatened) eingestuft. Ein charakteristisches Feldmerkmal ist, dass der Saft aus dem angeschnittenen Fleisch weißes Papier grün färbt. In Nordamerika können traditionell zu dieser Art gestellte Populationen kryptische regionale Taxa umfassen, und die an Nadel- beziehungsweise Laubbäume gebundenen europäischen Formen wurden früher als getrennte Arten geführt, bevor sie vereinigt wurden."
+      },
+      "es": {
+        "description": "Un boleto ectomicorrícico sombrío y de coloración oscura, ampliamente distribuido por Europa, el norte de Norteamérica y Asia Oriental, aunque escaso o localizado en gran parte de su área. Fructifica en el suelo de bosques de coníferas, mixtos y de frondosas, con preferencia por suelos montanos y ácidos bajo coníferas, aunque también aparece en masas de frondosas.",
+        "cap": "Con un diámetro de 5–15 cm (ocasionalmente 4–16 cm), el sombrero es hemisférico de joven antes de expandirse a convexo, almohadillado o casi plano, volviéndose a veces irregularmente ondulado o lobulado con la edad, con el margen incurvado o revuelto hacia abajo y a menudo algo más pálido. Su superficie seca, mate, finamente aterciopelada o agamuzada comienza pardo grisáceo pálida y pronto se oscurece a pardo grisáceo intenso, pardo oliváceo, pardo purpúreo o pardo negruzco; la cutícula no es separable y puede agrietarse con la edad.",
+        "hymenium": "Los tubos miden 1–2 cm de longitud, son adnatos a escotados o deprimidos junto al pie y se separan fácilmente de la carne del sombrero; comienzan blanquecinos a grisáceo pálido o amarillo grisáceo antes de oscurecerse a pardo grisáceo o pardo oscuro. Los poros son concoloros, pequeños de jóvenes y más anchos y angulosos en la madurez; al corte o al roce, tanto los tubos como los poros se manchan de verde azulado, rojizo o pardo oscuro a negruzco. Los basidios son claviformes (32–50,5 × 12,2–15,3 µm) y los cistidios fusiformes a claviformes (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "El pie macizo mide 5–16 cm de altura (ocasionalmente 4–18 cm) por 1–4 cm de grosor, claviforme o ventrudo-engrosado de joven y cilíndrico con la edad. Casi concoloro con el sombrero o ligeramente más pálido, es pardo tabaco, pardo grisáceo o pardo negruzco, con la base blanquecina, finamente afieltrada, y micelio basal blanco. Su superficie seca es al principio finamente aterciopelada a pruinosa, volviéndose más lisa o longitudinalmente arrugada con la edad, sin retículo verdadero, y se oscurece al manipularlo.",
+        "flesh": "Gruesa y firme de joven, más blanda en los sombreros maduros y tenaz y fibrosa en el pie, la carne es blanca a blanco grisáceo sucio o beige pálido con un ligero matiz vináceo. Al corte o al contacto con el aire se tiñe lentamente de verde azulado —especialmente sobre los tubos— y vira a rosado, rojo vináceo o pardo grisáceo antes de oscurecerse; el jugo mancha de verde el papel blanco. El olor es débil, terroso o ligeramente ácido y desagradable, y el sabor de suave a ácido, amargo o levemente picante.",
+        "sporePrint": "La esporada es pardo rojizo oscura a pardo purpúrea. Las basidiosporas son lisas, de pared gruesa, elipsoides a subfusiformes, de 12–18 × 5,5–7,5 µm (ocasionalmente hasta 20 × 8 µm).",
+        "habitat": "Ectomicorrícico tanto con coníferas como con frondosas, asociándose con mayor frecuencia a pícea (Picea), abeto (Abies) y pino (Pinus), así como a haya (Fagus), roble (Quercus) y tilo (Tilia). Crece solitario o en pequeños grupos en suelos forestales pobres en nutrientes, ácidos, arenosos o ricos en humus —y ocasionalmente en suelos calcáreos más ricos en bosques caducifolios septentrionales—, sobre todo en bosques submontanos y montanos, pero también en tierras bajas. Los cuerpos fructíferos aparecen de junio a octubre.",
+        "uses": "No es tóxico, pero suele considerarse no comestible y de escaso valor culinario debido a su carne fibrosa, su sabor desagradable ácido o amargo, su olor poco atractivo y su escasez en muchas regiones. Algunas tradiciones centroeuropeas señalan el uso ocasional de ejemplares jóvenes en revueltos o guisos variados de setas.",
+        "confusion": "Su sombrero uniformemente oscuro y aterciopelado, sus poros pardo grisáceos y su esporada pardo purpúrea lo hacen en gran medida inconfundible. El boleto bayo (Imleria badia) tiene un sombrero pardo castaño más brillante en la madurez y poros amarillo vivo que azulean intensamente al roce. Suillus variegatus es amarillo ocráceo más pálido, con sombrero moteado y poros pardo oliváceos más pequeños. En Norteamérica, especies oscuras estrechamente emparentadas como Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus y Tylopilus indecisus pueden solaparse en aspecto y se separan por diferencias sutiles en las reacciones al roce, el retículo del pie y las dimensiones esporales.",
+        "notes": "Esta especie es la única representante europea de su género. En gran parte del norte y centro de Europa es rara o está en declive, y figura como casi amenazado (Near Threatened) en listas rojas regionales del norte de Europa, como las de Suecia y Noruega. Una prueba de campo característica es que el jugo de la carne cortada tiñe de verde el papel blanco. En Norteamérica, las poblaciones tradicionalmente asignadas a esta especie pueden incluir taxones regionales crípticos, y las formas europeas asociadas a coníferas y a frondosas se trataron históricamente como especies separadas antes de reunirse."
+      },
+      "et": {
+        "description": "Tume, sünge välimusega ektomükoriisat moodustav puravikuline, mis on laialt levinud Euroopas, Põhja-Ameerika põhjaosas ja Ida-Aasias, kuid suuremas osas levilast haruldane või lokaalne. Viljakehad kasvavad maapinnal okas-, sega- ja lehtmetsades, eelistades mägiseid ja happelisi muldi nii okaspuude all kui ka lehtpuupuistutes.",
+        "cap": "Kübara läbimõõt on 5–15 cm (harva 4–16 cm); noorelt on see poolkerajas, seejärel kumer, padjandjas või peaaegu lame, vanemas eas vahel ebakorrapäraselt laineline või hõlmine, sageli veidi heledama sissepoole või allapoole pöördunud servaga. Kuiv, matt, peensametjas kuni seemisnahkne pealispind on algul helehallikaspruun, kuid tumeneb peagi sügavaks hallikaspruuniks, oliivpruuniks, purpurpruuniks või mustjaspruuniks; koorumatu kübaranahk võib vananedes praguneda.",
+        "hymenium": "Torukesed on 1–2 cm pikkused, jalale külge kasvanud kuni sälguga või jala ümber sissevajunud ning kergesti kübara seenelihast eraldatavad; algul valkjad kuni kahvatuhallikad või hallikaskollased, hiljem tumenevad hallikaspruuniks või tumepruuniks. Poorid on torukestega sama värvi, noorelt väikesed ning küpsedes laiemad ja nurgelised; lõikamisel või muljumisel värvuvad nii torukesed kui ka poorid sinakasroheliseks, punakaks või tumepruunist mustjaks. Basiidiumid on nuikjad (32–50,5 × 12,2–15,3 µm) ja tsüstiidid käävjad kuni nuikjad (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Täidisjalg on 5–16 cm pikk (harva 4–18 cm) ja 1–4 cm jäme, noorelt nuikjas või kõhukalt paisunud, vananedes silinderjas. Jalg on kübaraga peaaegu sama värvi või veidi heledam — tubakapruun, hallikaspruun või mustjaspruun —, valkja peenviltja aluse ja valge basaalniidistikuga. Kuiv pealispind on algul peensametjas kuni kirmeline, muutudes vananedes siledamaks või pikikortsuliseks, ilma tõelise võrkmustrita, ning tumeneb puudutamisel.",
+        "flesh": "Noorelt paks ja tugev, küpses kübaras pehmem ning jalas sitke ja kiuline seeneliha on valge kuni määrdunud hallikasvalge või kahvatukollakaspruun nõrga veinipunaka varjundiga. Lõikamisel või õhuga kokku puutudes värvub see aeglaselt sinakasroheliseks — eriti torukeste kohal — ja õhetab roosakalt, veinipunaselt või hallikaspruunilt enne tumenemist; mahl värvib valge paberi roheliseks. Lõhn on nõrk, mullane või kergelt hapukas ja ebameeldiv, maitse mahedast hapuka, mõrkja või kergelt põletavani.",
+        "sporePrint": "Eosetolm on tumepunakaspruun kuni purpurpruun. Eosed on siledad, paksuseinalised, ellipsoidsed kuni peaaegu käävjad, mõõtmetega 12–18 × 5,5–7,5 µm (harva kuni 20 × 8 µm).",
+        "habitat": "Ektomükoriisat moodustav nii okas- kui ka lehtpuudega, seostudes kõige sagedamini kuuse (Picea), nulu (Abies) ja männiga (Pinus), samuti pöögi (Fagus), tamme (Quercus) ja pärnaga (Tilia). Kasvab üksikult või väikeste rühmadena toitainevaestel, happelistel, liivastel või huumusrikastel metsamuldadel — ja vahel ka toitainerikkamatel lubjarikastel muldadel põhjapoolsetes lehtmetsades — eelkõige kõrgustike ja mägede metsades, kuid ka tasandikel. Viljakehad ilmuvad juunist oktoobrini.",
+        "uses": "Mittemürgine, kuid peetakse üldiselt mittesöödavaks ja vähese kulinaarse väärtusega seeneks kiulise seeneliha, ebameeldiva hapuka või mõrkja maitse ja eemaletõukava lõhna ning paljudes piirkondades harulduse tõttu. Mõned Kesk-Euroopa traditsioonid mainivad siiski noorte viljakehade juhuslikku kasutamist segaseeneroogades.",
+        "confusion": "Ühtlaselt tume sametjas kübar, hallikaspruunid poorid ja purpurpruun eosetolm muudavad selle liigi suuresti eksimatult äratuntavaks. Pruunil sametpuravikul (Imleria badia) on küpsena läikivam kastanpruun kübar ja erkkollased poorid, mis muljumisel tugevalt siniseks värvuvad. Liivtatik (Suillus variegatus) on heledam ookerkollane, täpilise kübara ja väiksemate oliivpruunide pooridega. Põhja-Ameerikas võivad välimuselt kattuda lähedased tumedad liigid Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus ja Tylopilus indecisus, mida eristatakse peente erinevuste järgi värvusreaktsioonides, jala võrkmustris ja eoste mõõtmetes.",
+        "notes": "See liik on oma perekonna ainus esindaja Euroopas. Suuremas osas Põhja- ja Kesk-Euroopast on see haruldane või taanduv ning Suurbritannia, Rootsi ja Norra piirkondlikes punastes nimestikes on see hinnatud ohulähedaseks (Near Threatened). Iseloomulik välitunnus on see, et lõigatud seeneliha mahl värvib valge paberi roheliseks. Põhja-Ameerikas võivad traditsiooniliselt selle liigi alla arvatud populatsioonid hõlmata krüptilisi piirkondlikke taksoneid ning Euroopa okaspuu- ja lehtpuuvorme käsitleti enne ühendamist ajalooliselt eraldi liikidena."
+      },
+      "fa": {
+        "description": "قارچی بولت، تیره‌رنگ و کم‌فروغ از نوع اکتومیکوریز است که در سراسر اروپا، شمال آمریکای شمالی و شرق آسیا پراکندگی گسترده‌ای دارد، هرچند در بخش بزرگی از گسترهٔ خود کمیاب یا محلی است. این قارچ روی زمین در جنگل‌های سوزنی‌برگ، آمیخته و پهن‌برگ می‌روید و خاک‌های کوهستانی و اسیدی زیر درختان سوزنی‌برگ و نیز توده‌های جنگلی پهن‌برگ را ترجیح می‌دهد.",
+        "cap": "کلاهک ۵–۱۵ سانتی‌متر پهنا دارد (گاهی ۴–۱۶ سانتی‌متر) و در جوانی نیم‌کروی است، سپس به شکل محدب، بالشتکی یا تقریباً تخت گسترده می‌شود و با افزایش سن گاهی به طور نامنظم موج‌دار یا لب‌دار می‌گردد؛ حاشیهٔ آن به داخل خمیده یا رو به پایین است و اغلب کمی کم‌رنگ‌تر می‌باشد. سطح خشک، مات و مخملی ریز تا جیرمانند آن در آغاز خاکستری‌قهوه‌ای روشن است و به‌زودی به خاکستری‌قهوه‌ای تیره، زیتونی‌قهوه‌ای، ارغوانی‌قهوه‌ای یا سیاه‌قهوه‌ای تیره می‌شود؛ پوستک آن جداشدنی نیست و ممکن است با افزایش سن ترک بخورد.",
+        "hymenium": "لوله‌ها ۱–۲ سانتی‌متر عمق دارند، چسبیده به ساقه تا دندانه‌دار یا فرورفته در اطراف ساقه‌اند و به‌آسانی از گوشت کلاهک جدا می‌شوند؛ رنگ آن‌ها در ابتدا سفیدمآب تا خاکستری روشن یا خاکستری‌زرد است و سپس به خاکستری‌قهوه‌ای یا قهوه‌ای تیره می‌گراید. روزنه‌ها هم‌رنگ لوله‌ها هستند، در جوانی ریزند و در بلوغ گشادتر و گوشه‌دار می‌شوند؛ هنگام برش یا کوفتگی، هم لوله‌ها و هم روزنه‌ها به آبی‌سبز، سرخ‌فام یا قهوه‌ای تیره تا سیاه تغییر رنگ می‌دهند. بازیدی‌ها گرزمانند (۳۲–۵۰٫۵ × ۱۲٫۲–۱۵٫۳ میکرومتر) و سیستیدی‌ها دوکی تا گرزمانند (۴۲٫۸–۶۲٫۴ × ۱۰٫۷–۱۸٫۵ میکرومتر) هستند.",
+        "stipe": "ساقه توپر است، ۵–۱۶ سانتی‌متر بلندی (گاهی ۴–۱۸ سانتی‌متر) و ۱–۴ سانتی‌متر کلفتی دارد، در جوانی گرزمانند یا شکم‌دار و متورم است و با افزایش سن استوانه‌ای می‌شود. رنگ آن تقریباً هم‌رنگ کلاهک یا اندکی روشن‌تر، یعنی قهوه‌ای تنباکویی، خاکستری‌قهوه‌ای یا سیاه‌قهوه‌ای است و قاعده‌ای سفیدمآب و نمدی ریز با میسلیوم قاعده‌ای سفید دارد. سطح خشک آن در آغاز مخملی ریز تا گردآلود است و با افزایش سن صاف‌تر یا دارای چین‌وچروک‌های طولی می‌شود، فاقد شبکهٔ واقعی است و در محل لمس تیره می‌گردد.",
+        "flesh": "گوشت در جوانی ضخیم و سفت است، در کلاهک‌های بالغ نرم‌تر و در ساقه سخت و رشته‌ای می‌شود؛ رنگ آن سفید تا سفیدِ خاکستریِ کدر یا نخودی روشن با ته‌رنگ شراب‌گون ملایم است. هنگام برش یا قرار گرفتن در معرض هوا به‌آرامی به آبی‌سبز — به‌ویژه در بالای لوله‌ها — تغییر رنگ می‌دهد و پیش از تیره شدن، ته‌رنگ صورتی، سرخ شراب‌گون یا خاکستری‌قهوه‌ای پیدا می‌کند؛ شیرابهٔ آن کاغذ سفید را سبز رنگ می‌کند. بوی آن ضعیف، خاکی یا کمی ترش و ناخوشایند است و مزه‌اش ملایم تا ترش، تلخ یا اندکی سوزاننده می‌باشد.",
+        "sporePrint": "نقش هاگ قهوه‌ای مایل به سرخ تیره تا ارغوانی‌قهوه‌ای است. بازیدیوسپورها صاف، ضخیم‌دیواره و بیضوی تا نیمه‌دوکی هستند و اندازهٔ آن‌ها ۱۲–۱۸ × ۵٫۵–۷٫۵ میکرومتر (گاهی تا ۲۰ × ۸ میکرومتر) است.",
+        "habitat": "با هر دو گروه درختان سوزنی‌برگ و پهن‌برگ رابطهٔ اکتومیکوریز دارد و بیش از همه با نوئل (Picea)، نراد (Abies) و کاج (Pinus) و نیز راش (Fagus)، بلوط (Quercus) و نمدار (Tilia) هم‌زیست می‌شود. به‌صورت تکی یا در دسته‌های کوچک روی خاک‌های جنگلی کم‌مادهٔ غذایی، اسیدی، شنی یا غنی از هوموس — و گاهی روی خاک‌های آهکی غنی‌تر در جنگل‌های پهن‌برگ شمالی — عمدتاً در جنگل‌های مرتفع و کوهستانی و همچنین در دشت‌ها می‌روید. اندام‌های بارده از ژوئن تا اکتبر ظاهر می‌شوند.",
+        "uses": "غیرسمی است، اما به دلیل گوشت رشته‌ای، مزهٔ ترش یا تلخ ناخوشایند، بوی نامطبوع و نیز کمیابی در بسیاری از مناطق، عموماً غیرخوراکی و کم‌ارزش از نظر آشپزی شمرده می‌شود. در چند سنت اروپای مرکزی اشاره شده است که اندام‌های باردهٔ جوان گاهی در غذاهای قارچی مخلوط به کار می‌روند.",
+        "confusion": "کلاهک یکنواخت تیره و مخملی، روزنه‌های خاکستری‌قهوه‌ای و نقش هاگ ارغوانی‌قهوه‌ای آن باعث می‌شود تا حد زیادی اشتباه‌ناپذیر باشد. گونهٔ Imleria badia در بلوغ کلاهک قهوه‌ای شاه‌بلوطی براق‌تر و روزنه‌های زرد روشن دارد که با کوفتگی به آبی تند تغییر رنگ می‌دهند. گونهٔ Suillus variegatus کم‌رنگ‌تر و زرد اخرایی با کلاهک خال‌دار و روزنه‌های کوچک‌تر زیتونی‌قهوه‌ای است. در آمریکای شمالی، گونه‌های تیرهٔ خویشاوند مانند Porphyrellus atrofuscus، Porphyrellus olivaceobrunneus، Tylopilus griseocarneus و Tylopilus indecisus ممکن است ظاهر مشابهی داشته باشند و با تفاوت‌های ظریف در واکنش‌های تغییر رنگ هنگام کوفتگی، شبکه‌دار بودن ساقه و ابعاد هاگ از هم جدا می‌شوند.",
+        "notes": "این گونه تنها نمایندهٔ اروپایی سردهٔ خود است. در بخش بزرگی از شمال و مرکز اروپا کمیاب یا در حال کاهش است و در فهرست‌های سرخ منطقه‌ای بریتانیای کبیر، سوئد و نروژ در ردهٔ نزدیک به تهدید (Near Threatened) ارزیابی شده است. یک آزمون میدانی متمایز این است که شیرابهٔ گوشت بریده‌شده، کاغذ سفید را سبز رنگ می‌کند. در آمریکای شمالی، جمعیت‌هایی که به‌طور سنتی به این گونه نسبت داده شده‌اند ممکن است شامل آرایه‌های منطقه‌ای نهفته باشند، و شکل‌های اروپایی وابسته به سوزنی‌برگ‌ها و پهن‌برگ‌ها پیش از یکی شدن، در گذشته به‌عنوان دو گونهٔ جداگانه در نظر گرفته می‌شدند."
+      },
+      "fi": {
+        "description": "Tumma ja synkkäsävyinen ektomykorritsainen tatti, joka on laajalle levinnyt Euroopassa, Pohjois-Amerikan pohjoisosissa ja Itä-Aasiassa, mutta harvinainen tai paikallinen suuressa osassa levinneisyysaluettaan. Se tuottaa itiöemiä maassa havu-, seka- ja lehtimetsissä ja suosii vuoristoisia ja happamia maita havupuiden alla sekä lehtipuumetsiköitä.",
+        "cap": "Lakki on leveydeltään 5–15 cm (joskus 4–16 cm), nuorena puolipallomainen ja laajenee myöhemmin kuperaksi, tyynymäiseksi tai lähes laakeaksi, vanhemmiten joskus epäsäännöllisesti aaltoilevaksi tai liuskaiseksi; reuna on sisään- tai alaspäin kääntynyt ja usein hieman vaaleampi. Kuiva, himmeä, hienon samettinen tai mokkamainen pinta on aluksi vaalean harmaanruskea ja tummenee pian syvän harmaanruskeaksi, oliivinruskeaksi, purppuranruskeaksi tai mustanruskeaksi; irtoamaton pintakelmu voi vanhemmiten halkeilla.",
+        "hymenium": "Pillistön pillit ovat 1–2 cm pitkiä, jalasta tasatyvisiä, kolotyvisiä tai kuopalle painuneita ja irtoavat helposti lakin mallosta; ne ovat aluksi valkeahkoja tai vaalean harmahtavia tai harmaankeltaisia ja tummenevat harmaanruskeiksi tai tummanruskeiksi. Pillien suut ovat samanvärisiä, nuorena pieniä ja vanhemmiten väljempiä ja kulmikkaita; leikatessa tai kolhiintuessa sekä pillit että niiden suut värjäytyvät sinivihreiksi, punertaviksi tai tummanruskeista mustahkoiksi. Basidit ovat nuijamaisia (32–50,5 × 12,2–15,3 µm) ja kystidit sukkulamaisia tai nuijamaisia (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Täyteinen jalka on 5–16 cm pitkä (joskus 4–18 cm) ja 1–4 cm paksu, nuorena nuijamainen tai pullean vatsakas ja vanhemmiten lieriömäinen. Se on lähes lakin värinen tai hieman vaaleampi, tupakanruskea, harmaanruskea tai mustanruskea, ja sen tyvi on valkeahko, hienon huopainen ja tyvirihmasto valkoinen. Kuiva pinta on aluksi hienon samettinen tai härmäinen, muuttuu vanhemmiten sileämmäksi tai pitkittäisryppyiseksi vailla varsinaista verkkokuviota ja tummenee kosketuskohdista.",
+        "flesh": "Malto on nuorena paksua ja kiinteää, pehmenee kypsissä lakeissa ja on jalassa sitkeää ja säikeistä; väriltään se on valkoista tai likaisen harmaanvalkoista tai vaalean säämiskänväristä ja siinä on heikko viininpunainen häivähdys. Leikatessa tai joutuessaan ilman kanssa kosketuksiin se värjäytyy hitaasti sinivihreäksi — erityisesti pillistön yläpuolelta — ja punertuu vaaleanpunaiseksi, viininpunaiseksi tai harmaanruskeaksi ennen tummumistaan; neste värjää valkoisen paperin vihreäksi. Haju on heikko, multamainen tai lievästi hapan ja epämiellyttävä, ja maku on mieto, hapan, kitkerä tai heikosti polttava.",
+        "sporePrint": "Itiöpöly on tumman punaruskeasta purppuranruskeaan. Basidioitiöt ovat sileitä, paksuseinäisiä, soikeita tai lähes sukkulamaisia ja kooltaan 12–18 × 5,5–7,5 µm (joskus enintään 20 × 8 µm).",
+        "habitat": "Ektomykorritsainen sekä havu- että lehtipuiden kanssa, yleisimmin kuusen (Picea), pihdan (Abies) ja männyn (Pinus) sekä pyökin (Fagus), tammen (Quercus) ja lehmuksen (Tilia) seuralaisena. Se kasvaa yksittäin tai pieninä ryhminä vähäravinteisilla, happamilla, hiekkaisilla tai runsashumuksisilla metsämailla — ja toisinaan rehevämmillä kalkkipitoisilla mailla pohjoisissa lehtimetsissä — pääasiassa ylänkö- ja vuoristometsissä mutta myös alangoilla. Itiöemiä esiintyy kesäkuusta lokakuuhun.",
+        "uses": "Myrkytön, mutta pidetään yleisesti syötäväksi kelpaamattomana ja ruokasienenä vähäarvoisena säikeisen maltonsa, epämiellyttävän happaman tai kitkerän makunsa ja luotaantyöntävän hajunsa sekä monin paikoin harvinaisuutensa vuoksi. Eräiden keskieurooppalaisten perinteiden mukaan nuoria itiöemiä käytetään satunnaisesti sekasieniruoissa.",
+        "confusion": "Tasaisen tumma, samettinen lakki, harmaanruskeat pillien suut ja purppuranruskea itiöpöly tekevät siitä suurelta osin erehtymättömän. Ruskotatilla (Imleria badia) on kypsänä kiiltävämpi kastanjanruskea lakki ja kirkkaankeltaiset pillien suut, jotka sinertyvät voimakkaasti kosketuksesta. Kangastatti (Suillus variegatus) on vaaleampi, okrankeltainen, hienosuomulakkinen ja sen oliivinruskeat pillien suut ovat pienemmät. Pohjois-Amerikassa lähisukuiset tummat lajit, kuten Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus ja Tylopilus indecisus, voivat muistuttaa sitä ulkonäöltään, ja ne erotetaan hienovaraisista eroista värjäytymisreaktioissa, jalan verkkokuviossa ja itiöiden mitoissa.",
+        "notes": "Tämä laji on sukunsa ainoa eurooppalainen edustaja. Suuressa osassa Pohjois- ja Keski-Eurooppaa se on harvinainen tai taantumassa, ja se on arvioitu luokkaan Silmälläpidettävä (Near Threatened) alueellisissa punaisissa listoissa Isossa-Britanniassa, Ruotsissa ja Norjassa. Tunnusomainen maastokoe on, että leikatun malton neste värjää valkoisen paperin vihreäksi. Pohjois-Amerikassa tähän lajiin perinteisesti luetut populaatiot saattavat sisältää kryptisiä alueellisia taksoneita, ja eurooppalaisia havu- ja lehtimetsiin liittyviä muotoja pidettiin aiemmin erillisinä lajeina ennen niiden yhdistämistä."
+      },
+      "fr": {
+        "description": "Un bolet ectomycorhizien sombre et de teinte foncée, largement répandu en Europe, dans le nord de l'Amérique du Nord et en Asie de l'Est, bien que peu commun ou localisé sur une grande partie de son aire. Il fructifie au sol dans les forêts de conifères, mixtes et feuillues, privilégiant les sols montagnards et acides sous résineux tout en fréquentant aussi les peuplements feuillus.",
+        "cap": "Mesurant 5–15 cm de diamètre (occasionnellement 4–16 cm), le chapeau est hémisphérique dans sa jeunesse avant de devenir convexe, pulviné ou presque plat, parfois irrégulièrement ondulé ou lobé avec l'âge, avec une marge incurvée ou rabattue souvent légèrement plus pâle. Sa surface sèche, mate, finement veloutée à aspect de daim débute gris-brun pâle et fonce rapidement vers le gris-brun profond, le brun olive, le brun pourpré ou le brun noirâtre ; la cuticule, non séparable, peut se craqueler avec l'âge.",
+        "hymenium": "Les tubes mesurent 1–2 cm de longueur, sont adnés à échancrés ou déprimés autour du pied et se séparent facilement de la chair du chapeau ; d'abord blanchâtres à grisâtre pâle ou jaune grisâtre, ils foncent ensuite vers le gris-brun ou le brun foncé. Les pores sont concolores, petits au début puis plus larges et anguleux à maturité ; à la coupe ou au froissement, tubes et pores se tachent de bleu-vert, de rougeâtre ou de brun foncé à noirâtre. Les basides sont clavées (32–50,5 × 12,2–15,3 µm) et les cystides fusiformes à clavées (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Le pied plein mesure 5–16 cm de hauteur (occasionnellement 4–18 cm) sur 1–4 cm d'épaisseur, clavé ou ventru-renflé au début puis cylindrique avec l'âge. Presque concolore au chapeau ou légèrement plus pâle, il est brun tabac, gris-brun ou brun noirâtre, avec une base blanchâtre finement feutrée et un mycélium basal blanc. Sa surface sèche est d'abord finement veloutée à pruineuse, devenant plus lisse ou ridée longitudinalement avec l'âge, dépourvue de véritable réseau et noircissant au toucher.",
+        "flesh": "Épaisse et ferme dans la jeunesse, devenant plus molle dans les chapeaux mûrs et coriace et fibreuse dans le pied, la chair est blanche à blanc grisâtre sale ou chamois pâle avec une légère teinte vineuse. À la coupe ou à l'air, elle se teinte lentement de bleu-vert — surtout au-dessus des tubes — et rougit de rose, de rouge vineux ou de gris-brun avant de foncer ; le suc tache le papier blanc en vert. L'odeur est faible, terreuse ou légèrement acide et désagréable, et la saveur douce à acide, amère ou légèrement brûlante.",
+        "sporePrint": "La sporée est brun-rouge foncé à brun pourpré. Les basidiospores sont lisses, à paroi épaisse, ellipsoïdes à subfusiformes, mesurant 12–18 × 5,5–7,5 µm (occasionnellement jusqu'à 20 × 8 µm).",
+        "habitat": "Ectomycorhizien avec des arbres tant conifères que feuillus, il s'associe le plus souvent à l'épicéa (Picea), au sapin (Abies) et au pin (Pinus), ainsi qu'au hêtre (Fagus), au chêne (Quercus) et au tilleul (Tilia). Il pousse isolément ou en petits groupes sur des sols forestiers pauvres en nutriments, acides, sableux ou humifères — et parfois sur des sols calcaires plus riches dans les forêts feuillues nordiques — surtout en collines et en montagne, mais aussi en plaine. Les sporophores apparaissent de juin à octobre.",
+        "uses": "Non toxique, mais généralement considéré comme non comestible et sans intérêt culinaire en raison de sa chair fibreuse, de sa saveur désagréable acide ou amère, de son odeur rebutante ainsi que de sa rareté dans de nombreuses régions. Quelques traditions d'Europe centrale mentionnent l'emploi occasionnel de jeunes exemplaires dans des poêlées mélangées.",
+        "confusion": "Son chapeau uniformément sombre et velouté, ses pores gris-brun et sa sporée brun pourpré le rendent largement reconnaissable. Le bolet bai (Imleria badia) présente à maturité un chapeau brun châtain plus brillant et des pores jaune vif bleuissant nettement au toucher. Le bolet moucheté (Suillus variegatus) est plus pâle, jaune ocre, avec un chapeau moucheté et des pores brun olive plus petits. En Amérique du Nord, des espèces sombres étroitement apparentées telles que Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus et Tylopilus indecisus peuvent présenter une apparence proche et se distinguent par de fines différences dans les réactions de coloration, la réticulation du pied et les dimensions sporales.",
+        "notes": "Cette espèce est l'unique représentante européenne de son genre. Dans une grande partie de l'Europe du Nord et centrale, elle est rare ou en déclin et figure comme quasi menacé (Near Threatened) sur des listes rouges régionales d'Europe du Nord, notamment en Suède et en Norvège. Un test de terrain caractéristique est que le suc de la chair coupée tache le papier blanc en vert. En Amérique du Nord, les populations traditionnellement rattachées à cette espèce pourraient englober des taxons régionaux cryptiques, et les formes européennes liées aux conifères et aux feuillus étaient autrefois traitées comme des espèces distinctes avant d'être réunies."
+      },
+      "he": {
+        "description": "פטריית בולט כהה וקודרת, אקטומיקוריזית, בעלת תפוצה רחבה ברחבי אירופה, צפון אמריקה הצפונית ומזרח אסיה, אם כי היא אינה נפוצה או שהיא מקומית בחלק ניכר מתחום תפוצתה. היא מניבה גופי פרי על הקרקע ביערות מחטניים, מעורבים ונשירים, ומעדיפה קרקעות הרריות וחומציות מתחת למחטניים וכן חורשות של עצים רחבי עלים.",
+        "cap": "קוטר הכובע 5–15 ס״מ (ולעיתים 4–16 ס״מ); בצעירותו הוא חצי־כדורי ובהמשך מתרחב לקמור, דמוי כרית או כמעט שטוח, ולעיתים נעשה גלי או אונתי באופן בלתי סדיר עם הגיל, עם שוליים כפופים פנימה או כלפי מטה שלרוב בהירים מעט יותר. פני השטח היבשים, העמומים והקטיפתיים־עדינים עד דמויי זמש מתחילים בחום־אפור בהיר ומתכהים במהרה לחום־אפור עמוק, חום־זית, חום־ארגמני או חום־שחרחר; הקוטיקולה אינה מתקלפת ועלולה להיסדק עם הגיל.",
+        "hymenium": "עומק הצינורות 1–2 ס״מ, הם מחוברים לרגל עד חרוצים או שקועים סביבה ונפרדים בקלות מבשר הכובע; צבעם בתחילה לבנבן עד אפרפר בהיר או צהוב־אפרפר, ובהמשך הם מתכהים לחום־אפרפר או חום כהה. הנקבוביות בעלות אותו צבע, קטנות בצעירותן ונעשות רחבות ומצולעות יותר בבגרות; בעת חיתוך או חבלה גם הצינורות וגם הנקבוביות מוכתמים בכחול־ירקרק, אדמדם או חום כהה עד שחרחר. הבסידיות דמויות אלה (32–50.5 × 12.2–15.3 µm) והציסטידיות כישוריות עד דמויות אלה (42.8–62.4 × 10.7–18.5 µm).",
+        "stipe": "הרגל המלאה היא בגובה 5–16 ס״מ (ולעיתים 4–18 ס״מ) ובעובי 1–4 ס״מ, דמוית אלה או תפוחה־בטנית בצעירותה ונעשית גלילית עם הגיל. צבעה כמעט זהה לזה של הכובע או מעט בהיר יותר — חום־טבק, חום־אפור או חום־שחרחר — עם בסיס לבנבן מלופף לבד עדין ותפטיר בסיסי לבן. פני השטח היבשים שלה קטיפתיים־עדינים עד מאובקים בתחילה, ונעשים חלקים יותר או מקומטים לאורך עם הגיל, ללא רשת אמיתית, ומתכהים במקום המגע.",
+        "flesh": "הבשר עבה ומוצק בצעירותו, מתרכך בכובעים בוגרים ונעשה קשיח וסיבי ברגל; צבעו לבן עד לבן־אפרפר מלוכלך או צהוב־חום בהיר עם גוון ייני קלוש. בחיתוך או בחשיפה לאוויר הוא מוכתם באיטיות בכחול־ירקרק — במיוחד מעל הצינורות — ומסמיק בוורדרד, אדום־ייני או חום־אפרפר לפני שהוא מתכהה; המיץ שלו מכתים נייר לבן בירוק. הריח חלש, אדמתי או חמצמץ במקצת ובלתי נעים, והטעם עדין עד חמצמץ, מר או צורב קלות.",
+        "sporePrint": "הדפס הנבגים בצבע חום־אדמדם כהה עד חום־ארגמני. הבסידיוספורים חלקים, בעלי דופן עבה, אליפסואידיים עד דמויי כישור חלקית, ומידותיהם 12–18 × 5.5–7.5 µm (לעיתים עד 20 × 8 µm).",
+        "habitat": "המין מקיים קשר אקטומיקוריזי עם עצים מחטניים ונשירים כאחד, ונקשר לרוב לאשוחית (Picea), אשוח (Abies) ואורן (Pinus), וכן לאשור (Fagus), אלון (Quercus) ותרזה (Tilia). הוא גדל ביחידים או בקבוצות קטנות על קרקעות יער דלות בחומרי הזנה, חומציות, חוליות או עשירות בהומוס — ולעיתים על קרקעות גירניות עשירות יותר ביערות נשירים צפוניים — בעיקר ביערות גבוהים והרריים אך גם בשפלות. גופי הפרי מופיעים מיוני עד אוקטובר.",
+        "uses": "אינה רעילה, אך נחשבת בדרך כלל לא למאכל ובעלת ערך קולינרי מועט בשל בשרה הסיבי, טעמה החמצמץ או המר הבלתי נעים וריחה הדוחה, וכן בשל נדירותה באזורים רבים. כמה מסורות במרכז אירופה מציינות כי גופי פרי צעירים משמשים לעיתים בתבשילי פטריות מעורבים.",
+        "confusion": "הכובע הכהה והקטיפתי האחיד, הנקבוביות החומות־אפרפרות והדפס הנבגים החום־ארגמני הופכים אותה לקלה יחסית לזיהוי. למין Imleria badia יש כובע חום־ערמוני מבריק יותר בבגרותו ונקבוביות צהובות עזות המוכתמות בכחול עז בחבלה. המין Suillus variegatus בהיר יותר, בצבע צהוב־אוכרה עם כובע מנוקד ונקבוביות קטנות יותר בצבע חום־זית. בצפון אמריקה, מינים כהים קרובים כגון Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus ו־Tylopilus indecisus עשויים להיות דומים במראם, ומובחנים באמצעות הבדלים עדינים בתגובות ההכתמה בחבלה, ברשת שעל הרגל ובמידות הנבגים.",
+        "notes": "מין זה הוא הנציג האירופי היחיד של סוגו. בחלק ניכר מצפון אירופה וממרכזה הוא נדיר או במגמת ירידה, והוא מסווג בקטגוריה קרוב לסיכון (Near Threatened) ברשימות אדומות אזוריות בבריטניה הגדולה, בשוודיה ובנורווגיה. בדיקת שדה ייחודית היא שהמיץ מבשר חתוך מכתים נייר לבן בירוק. בצפון אמריקה, אוכלוסיות המשויכות באופן מסורתי למין זה עשויות לכלול טקסונים אזוריים סמויים, והצורות האירופיות הקשורות למחטניים ולעצים רחבי עלים נחשבו בעבר לשני מינים נפרדים לפני שאוחדו."
+      },
+      "hi": {
+        "description": "यह एक गहरे और धुंधले रंग का बाह्यकवकमूलीय बोलेट मशरूम है, जो यूरोप, उत्तरी अमेरिका के उत्तरी भाग और पूर्वी एशिया में व्यापक रूप से पाया जाता है, हालांकि इसके अधिकांश वितरण क्षेत्र में यह दुर्लभ या सीमित स्थानों तक ही सिमटा हुआ है। यह शंकुधारी, मिश्रित और पर्णपाती वनों की ज़मीन पर उगता है और शंकुधारी वृक्षों के नीचे पर्वतीय व अम्लीय मिट्टी के साथ-साथ चौड़ी पत्ती वाले वन क्षेत्रों को भी पसंद करता है।",
+        "cap": "5–15 cm (कभी-कभी 4–16 cm) व्यास वाली इसकी टोपी युवा अवस्था में अर्धगोलाकार होती है, जो बाद में फैलकर उत्तल, गद्दीदार या लगभग चपटी हो जाती है और उम्र के साथ कभी-कभी अनियमित रूप से लहरदार या पालियुक्त हो सकती है; इसका किनारा अंदर या नीचे की ओर मुड़ा होता है और अक्सर थोड़ा हल्के रंग का होता है। इसकी सूखी, चमकहीन और बारीक मखमली से साबर जैसी सतह शुरू में हल्की धूसर-भूरी होती है और जल्द ही गहरे धूसर-भूरे, जैतूनी-भूरे, बैंगनी-भूरे या काले-भूरे रंग में बदल जाती है; इसकी न छिलने वाली बाहरी त्वचा उम्र के साथ फट सकती है।",
+        "hymenium": "नलिकाएं 1–2 cm गहरी होती हैं, डंठल के पास जुड़ी हुई, खांचेदार या धंसी हुई होती हैं और टोपी के गूदे से आसानी से अलग हो जाती हैं; ये शुरू में सफ़ेदी लिए हुए से हल्की धूसर या धूसर-पीली होती हैं और बाद में गहरी होकर धूसर-भूरी या गहरी भूरी हो जाती हैं। छिद्र भी समान रंग के होते हैं, युवा अवस्था में छोटे रहते हैं और परिपक्व होने पर चौड़े व कोणीय हो जाते हैं; काटने या दबने पर नलिकाएं और छिद्र दोनों नीले-हरे, लालिमा लिए हुए या गहरे भूरे से काले रंग के हो जाते हैं। बेसिडिया गदाकार (32–50.5 × 12.2–15.3 µm) और सिस्टिडिया तर्कुरूपी से गदाकार (42.8–62.4 × 10.7–18.5 µm) होते हैं।",
+        "stipe": "ठोस डंठल 5–16 cm लंबा (कभी-कभी 4–18 cm) और 1–4 cm मोटा होता है, जो युवा अवस्था में गदाकार या बीच से फूला हुआ होता है और उम्र के साथ बेलनाकार हो जाता है। लगभग टोपी के समान रंग या थोड़ा हल्का, यह तंबाकू-भूरा, धूसर-भूरा या काला-भूरा होता है, जिसका आधार सफ़ेदी लिए हुए, बारीक रोएंदार होता है और आधारीय कवकजाल सफ़ेद होता है। इसकी सूखी सतह शुरू में बारीक मखमली से चूर्णिल होती है, उम्र के साथ अधिक चिकनी या लंबाई में झुर्रीदार हो जाती है, इसमें वास्तविक जाल नहीं होता और छूने पर यह गहरी पड़ जाती है।",
+        "flesh": "युवा अवस्था में मोटा और सख़्त, परिपक्व टोपियों में नरम तथा डंठल में कड़ा व रेशेदार होने वाला इसका गूदा सफ़ेद से मटमैला धूसर-सफ़ेद या हल्की मदिरा आभा वाला हल्का पांडु होता है। काटने या हवा के संपर्क में आने पर यह धीरे-धीरे नीला-हरा पड़ता है—विशेष रूप से नलिकाओं के ऊपर—और गहरा होने से पहले गुलाबी, मदिरा-लाल या धूसर-भूरा रंग पकड़ता है; इसका रस सफ़ेद कागज़ पर हरा दाग छोड़ता है। इसकी गंध हल्की, मिट्टी जैसी या थोड़ी खट्टी व अप्रिय होती है, और स्वाद सौम्य से खट्टा, कड़वा या हल्का जलन वाला होता है।",
+        "sporePrint": "बीजाणु छाप गहरे लाल-भूरे से बैंगनी-भूरे रंग की होती है। बेसिडियोबीजाणु चिकने, मोटी भित्ति वाले, दीर्घवृत्ताकार से उप-तर्कुरूपी होते हैं और इनका माप 12–18 × 5.5–7.5 µm (कभी-कभी 20 × 8 µm तक) होता है।",
+        "habitat": "यह शंकुधारी और पर्णपाती दोनों प्रकार के वृक्षों के साथ बाह्यकवकमूलीय संबंध बनाता है, और सबसे अधिक स्प्रूस (Picea), फ़र (Abies) तथा चीड़ (Pinus) के साथ-साथ बीच (Fagus), बलूत (Quercus) और लिंडेन (Tilia) से जुड़ा होता है। यह पोषक-तत्वों से कमज़ोर, अम्लीय, रेतीली या ह्यूमस-समृद्ध वन मिट्टी—और उत्तरी पर्णपाती वनों में कभी-कभी अधिक समृद्ध चूनेदार मिट्टी—पर अकेले या छोटे समूहों में, मुख्य रूप से उच्चभूमि और पर्वतीय वनों में, लेकिन मैदानी क्षेत्रों में भी उगता है। फलनकाय जून से अक्टूबर के बीच दिखाई देते हैं।",
+        "uses": "यह विषैला नहीं है, लेकिन इसके रेशेदार गूदे, अप्रिय खट्टे या कड़वे स्वाद, अरुचिकर गंध और कई क्षेत्रों में इसकी दुर्लभता के कारण इसे सामान्यतः अखाद्य और कम पाक-महत्व का माना जाता है। मध्य यूरोप की कुछ परंपराओं में उल्लेख मिलता है कि युवा फलनकायों का उपयोग कभी-कभी मिश्रित मशरूम व्यंजनों में किया जाता है।",
+        "confusion": "इसकी एकसमान गहरी मखमली टोपी, धूसर-भूरे छिद्र और बैंगनी-भूरी बीजाणु छाप इसे अधिकांशतः पहचानने में आसान बनाती हैं। Imleria badia की परिपक्व टोपी अधिक चमकदार शाहबलूत-भूरी होती है और इसके चमकीले पीले छिद्र दबने पर गाढ़े नीले पड़ जाते हैं। Suillus variegatus अधिक हल्के गेरुआ-पीले रंग का होता है, जिसकी टोपी चित्तीदार और जैतूनी-भूरे छिद्र छोटे होते हैं। उत्तरी अमेरिका में Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus और Tylopilus indecisus जैसी निकट संबंधी गहरे रंग की प्रजातियां देखने में इससे मेल खा सकती हैं और इन्हें दबने पर रंग बदलने की सूक्ष्म प्रतिक्रियाओं, डंठल की जालीदार संरचना और बीजाणुओं के माप के आधार पर अलग किया जाता है।",
+        "notes": "यह प्रजाति यूरोप में अपने वंश की एकमात्र प्रतिनिधि है। उत्तरी और मध्य यूरोप के अधिकांश हिस्सों में यह दुर्लभ है या इसकी संख्या घट रही है, और ग्रेट ब्रिटेन, स्वीडन तथा नॉर्वे की क्षेत्रीय लाल सूचियों में इसे संकटासन्न के निकट (Near Threatened) के रूप में आंका गया है। कटे हुए गूदे के रस से सफ़ेद कागज़ पर हरा दाग पड़ना इसकी एक विशिष्ट क्षेत्रीय पहचान है। उत्तरी अमेरिका में पारंपरिक रूप से इस प्रजाति के अंतर्गत मानी जाने वाली आबादियों में गुप्त क्षेत्रीय वर्गक शामिल हो सकते हैं, और यूरोप में शंकुधारी व चौड़ी पत्ती वाले वृक्षों से जुड़े रूपों को एकीकृत किए जाने से पहले ऐतिहासिक रूप से अलग-अलग प्रजातियों के रूप में माना जाता था।"
+      },
+      "hr": {
+        "description": "Tamna, zagasito obojena ektomikorizna vrganjevka široko rasprostranjena diljem Europe, sjevernog dijela Sjeverne Amerike i istočne Azije, iako je u većem dijelu svog areala rijetka ili lokalizirana. Plodonosi na tlu u crnogoričnim, mješovitim i bjelogoričnim šumama, preferirajući planinska i kisela tla pod četinjačama, kao i u sastojinama listača.",
+        "cap": "Klobuk je promjera 5–15 cm (povremeno 4–16 cm), u mladosti polukuglast, zatim se širi u ispupčen, jastučast ili gotovo ravan, a u starosti ponekad postaje nepravilno valovit ili režnjevit, s podvinutim ili prema dolje savijenim rubom koji je često nešto svjetliji. Njegova suha, bezsjajna, fino baršunasta do antilopasta površina u početku je blijedo sivosmeđa, a ubrzo potamni do duboko sivosmeđe, maslinastosmeđe, purpurnosmeđe ili crnosmeđe; kožica se ne guli i u starosti može raspucati.",
+        "hymenium": "Cjevčice su duboke 1–2 cm, prirasle do urezane ili udubljene oko stručka te lako odvojive od mesa klobuka; isprva su bjelkaste do blijedosivkaste ili sivkastožute, a potom tamne u sivosmeđe ili tamnosmeđe. Pore su iste boje kao cjevčice, u mladosti sitne, a u zrelosti postaju šire i uglate; na prerezu ili pritisak i cjevčice i pore poprimaju plavozelenu, crvenkastu ili tamnosmeđu do crnkastu boju. Bazidiji su batinasti (32–50,5 × 12,2–15,3 µm), a cistide vretenaste do batinaste (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Puni stručak visok je 5–16 cm (povremeno 4–18 cm) i debeo 1–4 cm, u mladosti batinast ili trbušasto zadebljan, a sa starošću postaje valjkast. Gotovo je iste boje kao klobuk ili nešto svjetliji — duhanskosmeđ, sivosmeđ ili crnosmeđ — s bjelkastom, fino pustenastom bazom i bijelim bazalnim micelijem. Njegova suha površina u početku je fino baršunasta do nahukana, u starosti postaje glađa ili uzdužno naborana, bez prave mrežice, i tamni na mjestima dodira.",
+        "flesh": "Meso je u mladosti debelo i čvrsto, u zrelim klobucima postaje mekše, a u stručku žilavo i vlaknasto; bijelo je do prljavo sivobijelo ili blijedo žućkastosmeđe sa slabim vinskim daškom. Na prerezu ili u dodiru sa zrakom sporo poprima plavozelenu boju — osobito iznad cjevčica — te prelazi u ružičastu, vinsko crvenu ili sivosmeđu prije nego što potamni; sok boji bijeli papir u zeleno. Miris je slab, zemljast ili blago kiselkast i neugodan, a okus blag do kiselkast, gorak ili blago peckav.",
+        "sporePrint": "Otisak spora je tamno crvenkastosmeđ do purpurnosmeđ. Bazidiospore su glatke, debelih stijenki, elipsoidne do gotovo vretenaste, dimenzija 12–18 × 5,5–7,5 µm (povremeno do 20 × 8 µm).",
+        "habitat": "Ektomikorizna vrsta povezana i s četinjačama i s listačama, najčešće sa smrekom (Picea), jelom (Abies) i borom (Pinus), kao i s bukvom (Fagus), hrastom (Quercus) i lipom (Tilia). Raste pojedinačno ili u manjim skupinama na hranjivima siromašnim, kiselim, pjeskovitim ili humusom bogatim šumskim tlima — a povremeno i na bogatijim vapnenačkim tlima u sjevernim bjelogoričnim šumama — ponajprije u brdskim i planinskim šumama, ali i u nizinama. Plodna tijela pojavljuju se od lipnja do listopada.",
+        "uses": "Nije otrovna, ali se općenito smatra nejestivom i male kulinarske vrijednosti zbog vlaknastog mesa, neugodnog kiselkastog ili gorkog okusa i odbojnog mirisa, kao i zbog rijetkosti u mnogim područjima. Nekoliko srednjoeuropskih tradicija bilježi da se mlada plodna tijela povremeno koriste u miješanim jelima od gljiva.",
+        "confusion": "Ravnomjerno taman, baršunast klobuk, sivosmeđe pore i purpurnosmeđi otisak spora čine je uglavnom nepogrešivo prepoznatljivom. Kestenjasti baršunovac (Imleria badia) u zrelosti ima sjajniji kestenjastosmeđi klobuk i jarkožute pore koje na pritisak snažno poplave. Suillus variegatus je svjetliji, okeržut, s pjegavim klobukom i sitnijim maslinastosmeđim porama. U Sjevernoj Americi izgledom se mogu preklapati blisko srodne tamne vrste poput Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus i Tylopilus indecisus, koje se razlikuju po suptilnim razlikama u reakcijama promjene boje na pritisak, mrežici na stručku i dimenzijama spora.",
+        "notes": "Ova je vrsta jedini europski predstavnik svoga roda. U većem dijelu sjeverne i srednje Europe rijetka je ili u opadanju, a na regionalnim crvenim popisima Velike Britanije, Švedske i Norveške procijenjena je kao gotovo ugrožena (Near Threatened). Prepoznatljiv terenski test jest to da sok iz prerezanog mesa boji bijeli papir u zeleno. U Sjevernoj Americi populacije koje se tradicionalno pripisuju ovoj vrsti mogu obuhvaćati kriptične regionalne taksone, dok su se europski oblici vezani uz četinjače i listače povijesno smatrali zasebnim vrstama prije nego što su objedinjeni."
+      },
+      "hu": {
+        "description": "Komor, sötét színű ektomikorrhizás tinórúfaj, amely széles körben elterjedt Európában, Észak-Amerika északi részén és Kelet-Ázsiában, bár elterjedési területének nagy részén ritka vagy csak helyenként fordul elő. Termőtestei a talajon jelennek meg fenyvesekben, vegyes és lombos erdőkben, előnyben részesítve a hegyvidéki és savanyú talajokat mind tűlevelűek alatt, mind lombos állományokban.",
+        "cap": "A kalap átmérője 5–15 cm (ritkán 4–16 cm), fiatalon félgömb alakú, később domború, párnás vagy majdnem lapos, idősödve olykor szabálytalanul hullámos vagy karéjos; begöngyölt vagy lehajló széle gyakran kissé halványabb. Száraz, matt, finoman bársonyos vagy szarvasbőrszerű felülete kezdetben halvány szürkésbarna, majd hamar mély szürkésbarnává, olívbarnává, bíborbarnává vagy feketésbarnává sötétedik; le nem húzható bőre idős korában felrepedezhet.",
+        "hymenium": "A csövek 1–2 cm mélyek, a tönkre ránőttek, felkanyarodók vagy a tönk körül bemélyedők, és könnyen leválaszthatók a kalap húsáról; kezdetben fehéresek, halványszürkék vagy szürkéssárgák, később szürkésbarnává vagy sötétbarnává sötétednek. A pórusok a csövekkel megegyező színűek, fiatalon szűkek, éretten tágabbak és szögletesek; vágásra vagy nyomásra mind a csövek, mind a pórusok kékeszöldre, vörösesre vagy sötétbarnától feketésre színeződnek. A bazídiumok bunkó alakúak (32–50,5 × 12,2–15,3 µm), a cisztídiumok pedig orsósak vagy bunkósak (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "A tömör tönk 5–16 cm magas (ritkán 4–18 cm) és 1–4 cm vastag, fiatalon bunkós vagy hasasan megvastagodott, idősödve hengeres. Színe majdnem megegyezik a kalapéval vagy kissé halványabb: dohánybarna, szürkésbarna vagy feketésbarna, fehéres, finoman nemezes tövén fehér micéliummal. Száraz felülete kezdetben finoman bársonyos vagy hamvas, idősödve simábbá vagy hosszanti irányban ráncossá válik, valódi hálózatos rajzolata nincs, és megfogásra sötétedik.",
+        "flesh": "A hús fiatalon vastag és kemény, érett kalapban puhább, a tönkben szívós és rostos; színe fehértől piszkos szürkésfehérig vagy halvány okkeresig terjed, gyenge borvöröses árnyalattal. Vágásra vagy levegő hatására lassan kékeszöldre színeződik – különösen a csövek felett –, majd rózsaszínes, borvöröses vagy szürkésbarna árnyalatot vesz fel, mielőtt megfeketedne; leve a fehér papírt zöldre festi. Szaga gyenge, földes vagy enyhén savanykás és kellemetlen, íze enyhétől savanykásig, keserűig vagy gyengén csípősig változik.",
+        "sporePrint": "A spórapor sötét vörösesbarna vagy bíborbarna. A bazidiospórák simák, vastag falúak, ellipszoidtól közel orsós alakúig terjednek, méretük 12–18 × 5,5–7,5 µm (ritkán akár 20 × 8 µm).",
+        "habitat": "Ektomikorrhizás kapcsolatot alkot mind tűlevelű, mind lombos fákkal, leggyakrabban lucfenyővel (Picea), jegenyefenyővel (Abies) és fenyővel (Pinus), valamint bükkel (Fagus), tölggyel (Quercus) és hárssal (Tilia). Egyesével vagy kisebb csoportokban nő tápanyagszegény, savanyú, homokos vagy humuszban gazdag erdei talajokon – északi lombos erdőkben olykor gazdagabb, meszes talajokon is –, főként domb- és hegyvidéki erdőkben, de síkságokon is előfordul. Termőtestei júniustól októberig jelennek meg.",
+        "uses": "Nem mérgező, de rostos húsa, kellemetlen savanykás vagy keserű íze, visszataszító szaga, valamint számos területen való ritkasága miatt általában nem ehetőnek és csekély kulináris értékűnek tartják. Néhány közép-európai hagyomány szerint a fiatal termőtesteket olykor vegyes gombaételekben használják.",
+        "confusion": "Egységesen sötét, bársonyos kalapja, szürkésbarna pórusai és bíborbarna spórapora alapján többnyire összetéveszthetetlen. A barna tinóru (Imleria badia) éretten fényesebb gesztenyebarna kalapú, élénksárga pórusai pedig nyomásra élénken kékülnek. A tarka tinóru (Suillus variegatus) halványabb okkersárga, pikkelykés-foltos kalapú és kisebb, olívbarna pórusú. Észak-Amerikában hasonló megjelenésű közeli rokon sötét fajok, például a Porphyrellus atrofuscus, a Porphyrellus olivaceobrunneus, a Tylopilus griseocarneus és a Tylopilus indecisus fordulnak elő, amelyek a nyomásra adott elszíneződési reakciók, a tönk hálózata és a spóraméretek apró eltérései alapján különíthetők el.",
+        "notes": "Ez a faj nemzetségének egyetlen európai képviselője. Észak- és Közép-Európa nagy részén ritka vagy visszaszorulóban van, és Nagy-Britannia, Svédország, valamint Norvégia regionális vörös listáin mérsékelten fenyegetett (Near Threatened) besorolást kapott. Jellegzetes terepi próba, hogy a megvágott hús leve a fehér papírt zöldre színezi. Észak-Amerikában a hagyományosan ehhez a fajhoz sorolt populációk rejtett regionális taxonokat is magukban foglalhatnak, Európában pedig a tűlevelűekhez és lombos fákhoz kötődő formákat korábban külön fajokként tartották nyilván, mielőtt egyesítették őket."
+      },
+      "id": {
+        "description": "Jamur bolete ektomikoriza berwarna gelap dan suram yang tersebar luas di seluruh Eropa, Amerika Utara bagian utara, dan Asia Timur, meskipun jarang atau terbatas secara lokal di sebagian besar wilayah sebarannya. Jamur ini berbuah di atas tanah di hutan konifer, hutan campuran, dan hutan gugur, menyukai tanah pegunungan dan tanah asam di bawah pohon konifer maupun tegakan hutan berdaun lebar.",
+        "cap": "Berukuran 5–15 cm melintang (terkadang 4–16 cm), tudungnya berbentuk setengah bola saat muda sebelum melebar menjadi cembung, berbentuk bantalan, atau hampir datar, terkadang menjadi bergelombang tidak teratur atau berlobus seiring bertambahnya usia, dengan tepi melengkung ke dalam atau menunduk yang sering kali sedikit lebih pucat. Permukaannya yang kering, buram, dan berbulu halus seperti beludru hingga suede bermula dari cokelat keabu-abuan pucat lalu segera menggelap menjadi cokelat keabu-abuan tua, cokelat zaitun, cokelat keunguan, atau cokelat kehitaman; kutikulanya tidak dapat dikupas dan dapat retak seiring bertambahnya usia.",
+        "hymenium": "Tabungnya sedalam 1–2 cm, melekat hingga berlekuk atau mencekung di sekitar tangkai, dan mudah dipisahkan dari daging tudung; warnanya bermula dari keputihan hingga keabu-abuan pucat atau kuning keabu-abuan sebelum menggelap menjadi cokelat keabu-abuan atau cokelat tua. Pori-porinya sewarna, kecil saat muda lalu melebar dan bersudut saat dewasa; saat dipotong atau memar, baik tabung maupun pori-porinya berubah warna menjadi hijau kebiruan, kemerahan, atau cokelat tua hingga kehitaman. Basidium berbentuk gada (32–50,5 × 12,2–15,3 µm) dan sistidium berbentuk gelendong hingga gada (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Tangkainya padat, setinggi 5–16 cm (terkadang 4–18 cm) dan setebal 1–4 cm, berbentuk gada atau menggembung saat muda lalu menjadi silindris seiring bertambahnya usia. Hampir sewarna dengan tudung atau sedikit lebih pucat, tangkainya berwarna cokelat tembakau, cokelat keabu-abuan, atau cokelat kehitaman dengan pangkal keputihan yang berbulu halus seperti kain flanel dan miselium pangkal berwarna putih. Permukaannya yang kering mula-mula berbulu halus seperti beludru hingga berserbuk tipis, kemudian menjadi lebih halus atau berkerut memanjang seiring bertambahnya usia, tanpa pola jaring sejati, dan menggelap di bagian yang disentuh.",
+        "flesh": "Tebal dan keras saat muda, lalu melunak pada tudung yang dewasa serta liat dan berserat pada tangkai, dagingnya berwarna putih hingga putih keabu-abuan kotor atau kuning kecokelatan pucat dengan semburat merah anggur yang samar. Saat dipotong atau terpapar udara, dagingnya perlahan berubah menjadi hijau kebiruan—terutama di atas tabung—dan merona merah muda, merah anggur, atau cokelat keabu-abuan sebelum menggelap; getahnya menodai kertas putih menjadi hijau. Baunya lemah, seperti tanah, atau sedikit asam dan tidak sedap, sedangkan rasanya hambar hingga asam, pahit, atau sedikit pedas membakar.",
+        "sporePrint": "Jejak sporanya berwarna cokelat kemerahan tua hingga cokelat keunguan. Basidiosporanya halus, berdinding tebal, berbentuk elipsoid hingga agak gelendong, berukuran 12–18 × 5,5–7,5 µm (terkadang hingga 20 × 8 µm).",
+        "habitat": "Bersifat ektomikoriza dengan pohon konifer maupun pohon gugur, paling sering berasosiasi dengan spruce (Picea), fir (Abies), dan pinus (Pinus), serta beech (Fagus), ek (Quercus), dan linden (Tilia). Jamur ini tumbuh soliter atau dalam kelompok kecil pada tanah hutan yang miskin hara, asam, berpasir, atau kaya humus—dan sesekali pada tanah berkapur yang lebih subur di hutan gugur bagian utara—terutama di hutan dataran tinggi dan pegunungan, tetapi juga di dataran rendah. Tubuh buah muncul dari Juni hingga Oktober.",
+        "uses": "Tidak beracun, tetapi secara umum dianggap tidak dapat dimakan dan bernilai kuliner rendah karena dagingnya yang berserat, rasanya yang asam atau pahit tidak sedap, dan baunya yang kurang menyenangkan, serta kelangkaannya di banyak wilayah. Beberapa tradisi di Eropa Tengah mencatat bahwa tubuh buah yang masih muda sesekali digunakan dalam hidangan jamur campuran.",
+        "confusion": "Tudungnya yang gelap merata dan seperti beludru, pori-pori cokelat keabu-abuan, serta jejak spora cokelat keunguan membuatnya sebagian besar tidak mudah tertukar. Imleria badia memiliki tudung cokelat kastanye yang lebih mengilap saat dewasa dan pori-pori kuning cerah yang memar menjadi biru mencolok. Suillus variegatus berwarna kuning oker lebih pucat dengan tudung berbintik dan pori-pori cokelat zaitun yang lebih kecil. Di Amerika Utara, spesies gelap yang berkerabat dekat seperti Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus, dan Tylopilus indecisus dapat tampak serupa dan dibedakan melalui perbedaan halus pada reaksi memar, pola jaring pada tangkai, serta ukuran spora.",
+        "notes": "Spesies ini merupakan satu-satunya wakil genusnya di Eropa. Di sebagian besar Eropa bagian utara dan tengah, jamur ini jarang atau populasinya menurun, dan dinilai sebagai Hampir Terancam (Near Threatened) dalam daftar merah regional di Britania Raya, Swedia, dan Norwegia. Uji lapangan yang khas adalah getah dari daging yang dipotong akan menodai kertas putih menjadi hijau. Di Amerika Utara, populasi yang secara tradisional dimasukkan ke dalam spesies ini kemungkinan mencakup taksa regional yang kriptik, sedangkan bentuk Eropa yang berasosiasi dengan konifer dan pohon berdaun lebar dulunya diperlakukan sebagai spesies terpisah sebelum disatukan."
+      },
+      "it": {
+        "description": "Un boleto ectomicorrizico cupo e di colorazione scura, ampiamente diffuso in Europa, nel nord del Nord America e nell'Asia orientale, sebbene raro o localizzato in gran parte del suo areale. Fruttifica sul terreno in boschi di conifere, misti e di latifoglie, prediligendo suoli montani e acidi sotto conifere ma crescendo anche in popolamenti di latifoglie.",
+        "cap": "Con un diametro di 5–15 cm (occasionalmente 4–16 cm), il cappello è emisferico da giovane per poi espandersi a convesso, pulvinato o quasi piano, talvolta irregolarmente ondulato o lobato con l'età, con margine involuto o ripiegato verso il basso e spesso leggermente più pallido. La superficie asciutta, opaca, finemente vellutata o scamosciata è inizialmente bruno-grigiastra pallida e scurisce presto verso il bruno-grigiastro carico, bruno-olivastro, bruno-porporino o bruno-nerastro; la cuticola non è asportabile e può screpolarsi con l'età.",
+        "hymenium": "I tubuli sono lunghi 1–2 cm, adnati o smarginati fino a depressi attorno al gambo e facilmente separabili dalla carne del cappello; inizialmente biancastri fino a grigiastro pallidi o giallo-grigiastri, scuriscono poi verso il bruno-grigiastro o bruno scuro. I pori sono concolori, piccoli da giovani e più ampi e angolosi a maturità; al taglio o alla pressione sia i tubuli sia i pori virano al verde-bluastro, al rossastro o al bruno scuro fino al nerastro. I basidi sono clavati (32–50,5 × 12,2–15,3 µm) e i cistidi fusiformi o clavati (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Il gambo pieno è alto 5–16 cm (occasionalmente 4–18 cm) e spesso 1–4 cm, clavato o rigonfio-ventricoso da giovane e cilindrico con l'età. Quasi concolore al cappello o leggermente più pallido, è bruno tabacco, bruno-grigiastro o bruno-nerastro, con base biancastra, finemente feltrata, e micelio basale bianco. La superficie asciutta è dapprima finemente vellutata o pruinosa, diventando più liscia o longitudinalmente rugosa con l'età, priva di un vero reticolo, e scurisce al tocco.",
+        "flesh": "Spessa e soda da giovane, più molle nei cappelli maturi e tenace e fibrosa nel gambo, la carne è bianca fino a bianco-grigiastra sporca o camoscio pallido con una lieve sfumatura vinata. Al taglio o all'esposizione all'aria si macchia lentamente di verde-bluastro — soprattutto sopra i tubuli — e vira al rosato, rosso vinato o bruno-grigiastro prima di scurire; il succo macchia di verde la carta bianca. L'odore è debole, terroso o leggermente acidulo e sgradevole, e il sapore da mite ad acidulo, amaro o debolmente bruciante.",
+        "sporePrint": "L'impronta sporale è bruno-rossastra scura fino a bruno-porporina. Le basidiospore sono lisce, a parete spessa, ellissoidali fino a subfusiformi, di 12–18 × 5,5–7,5 µm (occasionalmente fino a 20 × 8 µm).",
+        "habitat": "Ectomicorrizico sia con conifere sia con latifoglie, si associa più frequentemente ad abete rosso (Picea), abete bianco (Abies) e pino (Pinus), nonché a faggio (Fagus), quercia (Quercus) e tiglio (Tilia). Cresce isolato o in piccoli gruppi su suoli boschivi poveri di nutrienti, acidi, sabbiosi o ricchi di humus — e occasionalmente su suoli calcarei più ricchi nei boschi di latifoglie settentrionali — principalmente in boschi collinari e montani, ma anche in pianura. I corpi fruttiferi compaiono da giugno a ottobre.",
+        "uses": "Non è tossico, ma è generalmente considerato non commestibile e di scarso valore culinario per la carne fibrosa, il sapore sgradevole acidulo o amaro, l'odore poco invitante e la sua rarità in molte regioni. Alcune tradizioni dell'Europa centrale segnalano l'impiego occasionale di esemplari giovani in piatti misti di funghi.",
+        "confusion": "Il cappello uniformemente scuro e vellutato, i pori bruno-grigiastri e l'impronta sporale bruno-porporina lo rendono in gran parte inconfondibile. Il boleto baio (Imleria badia) presenta a maturità un cappello bruno castano più lucido e pori giallo vivo che virano intensamente al blu al tocco. Suillus variegatus è giallo-ocraceo più pallido, con cappello picchiettato e pori bruno-olivastri più piccoli. In Nord America specie scure strettamente affini come Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus e Tylopilus indecisus possono sovrapporsi nell'aspetto e si separano per sottili differenze nelle reazioni di viraggio, nella reticolatura del gambo e nelle dimensioni sporali.",
+        "notes": "Questa specie è l'unica rappresentante europea del suo genere. In gran parte dell'Europa settentrionale e centrale è rara o in declino ed è valutata come prossimo alla minaccia (Near Threatened) nelle liste rosse regionali dell'Europa settentrionale, tra cui Svezia e Norvegia. Una prova sul campo caratteristica è che il succo della carne tagliata macchia di verde la carta bianca. In Nord America le popolazioni tradizionalmente attribuite a questa specie possono includere taxa regionali criptici, e le forme europee associate a conifere e a latifoglie erano storicamente trattate come specie distinte prima di essere riunite."
+      },
+      "ja": {
+        "description": "ヨーロッパ、北アメリカ北部、東アジアに広く分布する暗色で地味な外生菌根性のイグチ類ですが、分布域の大部分ではまれ、あるいは局所的です。針葉樹林、混交林、広葉樹林の地上に発生し、針葉樹下や広葉樹林内の山地帯および酸性土壌を好みます。",
+        "cap": "傘の直径は5〜15 cm（まれに4〜16 cm）で、幼菌時は半球形ですが、やがてまんじゅう形、クッション形、あるいはほぼ平らに開き、老成すると不規則に波打ったり裂けたりすることがあります。縁は内側に巻くか下向きになり、しばしばやや淡色です。表面は乾いてつやがなく、細かいビロード状からスエード状で、初めは淡い灰褐色ですが、すぐに濃い灰褐色、オリーブ褐色、紫褐色、あるいは黒褐色へと暗色化します。表皮は剥がれにくく、老成するとひび割れることがあります。",
+        "hymenium": "管孔は深さ1〜2 cmで、柄に対して直生から湾生または陥入し、傘の肉から容易に分離します。初めは類白色から淡い灰色または灰黄色ですが、のちに灰褐色から暗褐色へと暗色化します。孔口は管孔と同色で、若いうちは細かく、成熟すると広がって角張ります。切断や傷により、管孔も孔口も青緑色、赤褐色、あるいは暗褐色から黒色に変色します。担子器はこん棒形（32〜50.5 × 12.2〜15.3 µm）、シスチジアは紡錘形からこん棒形（42.8〜62.4 × 10.7〜18.5 µm）です。",
+        "stipe": "中実の柄は高さ5〜16 cm（まれに4〜18 cm）、太さ1〜4 cmで、若いうちはこん棒形または下部が膨らんだ腹太形ですが、老成すると円柱形になります。傘とほぼ同色かやや淡色で、タバコ褐色、灰褐色、あるいは黒褐色を帯び、基部は類白色で細かいフェルト状の毛に覆われ、白色の菌糸体がつきます。乾いた表面は初め細かいビロード状から粉状ですが、老成するにつれて平滑になるか縦じわが生じ、明瞭な網目模様は欠き、触れた部分は暗色化します。",
+        "flesh": "肉は若いうちは厚く締まっていますが、成熟した傘では柔らかくなり、柄では硬く繊維質になります。色は白色から汚れた灰白色または淡いバフ色で、かすかにぶどう酒色を帯びます。切断したり空気にさらしたりすると、特に管孔の上部でゆっくりと青緑色に変わり、ピンク色、ぶどう酒赤色、または灰褐色を帯びたのちに暗色化します。汁は白い紙を緑色に染めます。臭いは弱く、土臭いかやや酸味のある不快なもので、味は温和から酸味、苦味、またはかすかな辛みがあります。",
+        "sporePrint": "胞子紋は暗赤褐色から紫褐色です。担子胞子は平滑で厚壁、楕円形から亜紡錘形で、大きさは12〜18 × 5.5〜7.5 µm（まれに20 × 8 µmに達します）です。",
+        "habitat": "針葉樹と広葉樹の双方と外生菌根を形成し、トウヒ属（Picea）、モミ属（Abies）、マツ属（Pinus）のほか、ブナ属（Fagus）、コナラ属（Quercus）、シナノキ属（Tilia）と最も頻繁に結びつきます。貧栄養で酸性、砂質、あるいは腐植質に富む森林土壌（北部の広葉樹林ではまれにより肥沃な石灰質土壌にも）に単生または小群生し、主に高地や山地の森林に発生しますが、低地にも見られます。子実体は6月から10月に発生します。",
+        "uses": "無毒ですが、繊維質の肉、不快な酸味や苦味、好ましくない臭いに加え、多くの地域で希少であることから、一般には不食で食用価値はほとんどないとされます。中央ヨーロッパの一部地域では、幼菌を混ぜ合わせのキノコ料理にまれに利用する伝統が記録されています。",
+        "confusion": "一様に暗色でビロード状の傘、灰褐色の孔口、紫褐色の胞子紋により、おおむね他種と見誤ることはありません。ニセイロガワリ（Imleria badia）は成熟するとより光沢のある栗褐色の傘をもち、鮮やかな黄色の孔口が傷つくと明瞭に青変します。Suillus variegatusはより淡い黄土色で、傘に斑点があり、より細かいオリーブ褐色の孔口をもちます。北アメリカでは、Porphyrellus atrofuscus、Porphyrellus olivaceobrunneus、Tylopilus griseocarneus、Tylopilus indecisusといった近縁の暗色種と外見が重なる場合があり、変色反応、柄の網目模様、胞子寸法の微妙な違いによって区別されます。",
+        "notes": "本種はその属におけるヨーロッパ唯一の代表種です。北部および中央ヨーロッパの大部分で希少または減少傾向にあり、グレートブリテン、スウェーデン、ノルウェーの地域レッドリストでは準絶滅危惧（Near Threatened）と評価されています。特徴的な野外判定法として、切断した肉の汁が白い紙を緑色に染める点が挙げられます。北アメリカでは従来本種とされてきた個体群に地域の隠蔽種が含まれている可能性があり、ヨーロッパでも針葉樹林型と広葉樹林型は統合される以前、歴史的に別種として扱われていました。"
+      },
+      "ko": {
+        "description": "유럽, 북아메리카 북부, 동아시아에 걸쳐 널리 분포하는 어둡고 칙칙한 색의 외생균근성 그물버섯류이지만, 분포 지역의 상당 부분에서는 드물거나 국지적으로 나타납니다. 침엽수림, 혼효림, 활엽수림의 땅 위에서 자실체를 형성하며, 침엽수 아래의 산지 및 산성 토양은 물론 활엽수림에서도 잘 자랍니다.",
+        "cap": "갓은 지름 5–15 cm(드물게 4–16 cm)이며, 어릴 때는 반구형이다가 점차 볼록형, 쿠션형 또는 거의 편평하게 펴지고, 노숙하면 불규칙하게 물결치거나 갈라지기도 하며, 안쪽으로 말리거나 아래로 향한 가장자리는 흔히 약간 더 옅습니다. 건조하고 광택이 없으며 미세한 벨벳상에서 스웨이드 같은 표면은 처음에 옅은 회갈색이었다가 곧 짙은 회갈색, 올리브갈색, 자갈색 또는 흑갈색으로 어두워집니다. 표피는 벗겨지지 않으며 노숙하면 갈라질 수 있습니다.",
+        "hymenium": "관공은 깊이 1–2 cm이고 대에 완전붙은형에서 홈형 또는 오목형으로 붙으며 갓의 살에서 쉽게 떨어집니다. 처음에는 희끄무레하거나 옅은 회색 또는 회황색이었다가 회갈색이나 암갈색으로 어두워집니다. 관공구는 관공과 같은 색이며 어릴 때는 작다가 성숙하면 넓어지고 각이 집니다. 자르거나 상처를 내면 관공과 관공구 모두 청록색, 붉은빛 또는 암갈색에서 흑색으로 변색됩니다. 담자기는 곤봉형(32–50.5 × 12.2–15.3 µm)이고, 낭상체는 방추형에서 곤봉형(42.8–62.4 × 10.7–18.5 µm)입니다.",
+        "stipe": "속이 찬 대는 높이 5–16 cm(드물게 4–18 cm), 굵기 1–4 cm이며, 어릴 때는 곤봉형이거나 배가 불룩하다가 노숙하면서 원통형이 됩니다. 갓과 거의 같은 색이거나 약간 더 옅은 담배갈색, 회갈색 또는 흑갈색을 띠며, 밑동은 희끄무레하고 미세한 펠트상 털이 덮여 있고 흰색 기저균사체가 있습니다. 건조한 표면은 처음에 미세한 벨벳상에서 가루상이었다가 노숙하면 더 매끄러워지거나 세로로 주름이 지며, 뚜렷한 그물눈은 없고 손이 닿은 부분은 어두워집니다.",
+        "flesh": "살은 어릴 때 두껍고 단단하지만 성숙한 갓에서는 더 부드러워지고 대에서는 질기고 섬유질이 됩니다. 색은 흰색에서 탁한 회백색 또는 희미한 포도주빛을 띤 옅은 담황갈색입니다. 자르거나 공기에 노출하면 특히 관공 위쪽에서 천천히 청록색으로 변하고, 어두워지기 전에 분홍빛, 포도주적색 또는 회갈색으로 물듭니다. 즙은 흰 종이를 녹색으로 물들입니다. 냄새는 약하고 흙냄새가 나거나 약간 시큼하고 불쾌하며, 맛은 순하거나 시큼하고 쓰며 또는 희미하게 아린 맛이 납니다.",
+        "sporePrint": "포자문은 암적갈색에서 자갈색입니다. 담자포자는 매끄럽고 벽이 두꺼우며 타원형에서 아방추형이고, 크기는 12–18 × 5.5–7.5 µm(드물게 최대 20 × 8 µm)입니다.",
+        "habitat": "침엽수와 활엽수 모두와 외생균근을 형성하며, 가문비나무속(Picea), 전나무속(Abies), 소나무속(Pinus)뿐만 아니라 너도밤나무속(Fagus), 참나무속(Quercus), 피나무속(Tilia)과 가장 자주 공생합니다. 영양이 빈약하고 산성인 모래 토양이나 부식질이 풍부한 숲 토양(북부 활엽수림에서는 드물게 더 비옥한 석회질 토양에도)에서 단생하거나 소규모로 무리 지어 자라며, 주로 고지대와 산지 숲에 나타나지만 저지대에서도 발견됩니다. 자실체는 6월부터 10월까지 발생합니다.",
+        "uses": "독성은 없으나 섬유질의 살, 불쾌한 신맛이나 쓴맛, 거부감이 드는 냄새와 더불어 여러 지역에서의 희소성 때문에 일반적으로 식용 부적합으로 여겨지며 요리 가치가 거의 없습니다. 일부 중앙유럽 전통에서는 어린 자실체를 혼합 버섯 요리에 드물게 사용하기도 한다는 기록이 있습니다.",
+        "confusion": "균일하게 어둡고 벨벳 같은 갓, 회갈색 관공구, 자갈색 포자문 덕분에 대체로 다른 종과 혼동하기 어렵습니다. 갈색그물버섯(Imleria badia)은 성숙했을 때 더 광택이 있는 밤갈색 갓을 가지며, 선명한 노란색 관공구가 상처를 입으면 뚜렷하게 청변합니다. Suillus variegatus는 더 옅은 황토색이며 반점이 있는 갓과 더 작은 올리브갈색 관공구를 가집니다. 북아메리카에서는 Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus, Tylopilus indecisus 같은 근연 어두운 종들과 외형이 겹칠 수 있으며, 상처 시 변색 반응, 대의 그물눈 유무, 포자 크기의 미세한 차이로 구별됩니다.",
+        "notes": "이 종은 해당 속의 유일한 유럽 대표종입니다. 북유럽과 중앙유럽 상당 지역에서 희귀하거나 감소 추세에 있으며, 영국 본토(그레이트브리튼), 스웨덴, 노르웨이의 지역 적색목록에서 준위협(Near Threatened)으로 평가됩니다. 특징적인 야외 판별법은 자른 살에서 나온 즙이 흰 종이를 녹색으로 물들이는 것입니다. 북아메리카에서는 전통적으로 이 종으로 분류되어 온 개체군에 지역의 은폐 분류군이 포함되어 있을 가능성이 있으며, 유럽의 침엽수 연관형과 활엽수 연관형은 하나로 통합되기 전에 역사적으로 별개의 종으로 취급되었습니다."
+      },
+      "lt": {
+        "description": "Tamsus, niūrių spalvų ektomikorizinis baravykinis grybas, plačiai paplitęs Europoje, šiaurinėje Šiaurės Amerikoje ir Rytų Azijoje, tačiau didžiojoje arealo dalyje retas arba aptinkamas lokaliai. Vaisiakūniai auga ant žemės spygliuočių, mišriuose ir lapuočių miškuose, teikdami pirmenybę kalnuotoms ir rūgščioms dirvoms po spygliuočiais bei lapuočių medynuose.",
+        "cap": "Kepurėlė 5–15 cm skersmens (retkarčiais 4–16 cm), jauna pusrutuliška, vėliau iškili, pagalvėlės pavidalo arba beveik plokščia, senstant kartais netaisyklingai banguota ar skiautėta, užsirietusiu arba nulinkusiu kraštu, kuris dažnai būna šiek tiek šviesesnis. Sausas, matinis, smulkiai aksomiškas arba zomšą primenantis paviršius iš pradžių šviesiai pilkai rudas, netrukus patamsėja iki sodriai pilkai rudo, alyviškai rudo, purpuriškai rudo arba juosvai rudo; nesilupanti odelė senstant gali sutrūkinėti.",
+        "hymenium": "Vamzdeliai 1–2 cm gylio, priaugę prie koto arba su įlanka ir įdubę aplink kotą, lengvai atsiskiriantys nuo kepurėlės tramos; iš pradžių balkšvi iki blyškiai pilkšvų ar pilkšvai gelsvų, vėliau tamsėja iki pilkai rudų ar tamsiai rudų. Poros tokios pat spalvos kaip vamzdeliai, jaunos smulkios, o subrendusios tampa platesnės ir kampuotos; perpjovus ar paspaudus tiek vamzdeliai, tiek poros nusidažo melsvai žaliai, rausvai arba nuo tamsiai rudos iki juosvos spalvos. Bazidijos buožiškos (32–50,5 × 12,2–15,3 µm), o cistidės verpstiškos arba buožiškos (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Pilnaviduris kotas 5–16 cm aukščio (retkarčiais 4–18 cm) ir 1–4 cm storio, jaunas buožiškas arba pilviškai išsipūtęs, senstant tampa cilindriškas. Jis beveik tokios pat spalvos kaip kepurėlė arba šiek tiek šviesesnis – tabako rudos, pilkai rudos ar juosvai rudos spalvos – su balkšvu, smulkiai veltinišku pagrindu ir balta pamatine grybiena. Sausas paviršius iš pradžių smulkiai aksomiškas arba apšarmojęs, senstant tampa lygesnis ar išilgai raukšlėtas, be tikro tinklelio, o liečiant patamsėja.",
+        "flesh": "Jauna trama stora ir tvirta, subrendusiose kepurėlėse suminkštėja, o kote tampa kieta ir plaušinga; ji balta iki nešvariai pilkšvai baltos ar blyškiai gelsvai rusvos spalvos su silpnu vyno atspalviu. Perpjovus arba patekus į orą, ji lėtai nusidažo melsvai žaliai – ypač virš vamzdelių – ir parausta, tampa vyno raudonumo ar pilkai ruda, kol galiausiai patamsėja; sultys baltą popierių nudažo žaliai. Kvapas silpnas, žemiškas arba lengvai rūgštokas ir nemalonus, o skonis nuo švelnaus iki rūgštaus, kartaus arba vos deginančio.",
+        "sporePrint": "Sporų atspaudas tamsiai rausvai rudas iki purpuriškai rudo. Bazidiosporos lygios, storasienės, elipsiškos arba beveik verpstiškos, 12–18 × 5,5–7,5 µm dydžio (retkarčiais iki 20 × 8 µm).",
+        "habitat": "Ektomikorizinis grybas, sudarantis simbiozę tiek su spygliuočiais, tiek su lapuočiais medžiais, dažniausiai su egle (Picea), kėniu (Abies) ir pušimi (Pinus), taip pat su buku (Fagus), ąžuolu (Quercus) ir liepa (Tilia). Auga pavieniui arba nedidelėmis grupėmis neturtingose maisto medžiagų, rūgščiose, smėlingose arba humusingose miško dirvose – o kartais ir derlingesnėse kalkingose dirvose šiauriniuose lapuočių miškuose – daugiausia aukštumų ir kalnų miškuose, bet taip pat ir žemumose. Vaisiakūniai pasirodo nuo birželio iki spalio mėnesio.",
+        "uses": "Nenuodingas, tačiau paprastai laikomas nevalgomu ir mažos kulinarinės vertės dėl plaušingos tramos, nemalonaus rūgštaus ar kartaus skonio, atstumiančio kvapo bei retumo daugelyje regionų. Keliose Vidurio Europos tradicijose minima, kad jauni vaisiakūniai retkarčiais naudojami mišriuose grybų patiekaluose.",
+        "confusion": "Tolygiai tamsi, aksomiška kepurėlė, pilkai rudos poros ir purpuriškai rudas sporų atspaudas leidžia šią rūšį lengvai atpažinti. Rudakepuris šilgrybis (Imleria badia) subrendęs turi blizgesnę kaštoninio rudumo kepurėlę ir ryškiai geltonas poras, kurios paspaustos ryškiai pamėlynuoja. Geltonasis kazlėkas (Suillus variegatus) yra šviesesnis, ochriškai geltonas, su taškuota kepurėle ir smulkesnėmis alyviškai rudomis poromis. Šiaurės Amerikoje išvaizda gali sutapti artimos tamsios rūšys, tokios kaip Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus ir Tylopilus indecisus, kurias skiria subtilūs spalvos kitimo paspaudus, koto tinklelio ir sporų matmenų skirtumai.",
+        "notes": "Ši rūšis yra vienintelė savo genties atstovė Europoje. Didžiojoje Šiaurės ir Vidurio Europos dalyje ji reta arba nykstanti, o Didžiosios Britanijos, Švedijos ir Norvegijos regioniniuose raudonuosiuose sąrašuose įvertinta kaip beveik nykstanti (Near Threatened). Būdingas lauko požymis – perpjautos tramos sultys baltą popierių nudažo žaliai. Šiaurės Amerikoje populiacijos, tradiciškai priskiriamos šiai rūšiai, gali apimti kriptinius regioninius taksonus, o Europos spygliuočių ir lapuočių miškų formos istoriškai buvo laikomos atskiromis rūšimis, kol buvo sujungtos."
+      },
+      "lv": {
+        "description": "Tumša, drūmas krāsas ektomikorizas sēne, kas plaši izplatīta Eiropā, Ziemeļamerikas ziemeļdaļā un Austrumāzijā, lai gan lielākajā daļā areāla ir reta vai sastopama lokāli. Augļķermeņi aug uz augsnes skujkoku, jauktos un lapu koku mežos, dodot priekšroku kalnainām un skābām augsnēm gan zem skujkokiem, gan lapu koku audzēs.",
+        "cap": "Cepurīte ir 5–15 cm plata (reti 4–16 cm), jaunībā puslodveida, vēlāk izliekta, spilvenveida vai gandrīz plakana, vecumā reizēm neregulāri viļņaina vai daivaina, ar ieliektu vai uz leju noliekto malu, kas bieži ir nedaudz gaišāka. Tās sausā, matētā, smalki samtainā līdz zamšveida virsma sākumā ir bāli pelēkbrūna un drīz satumst līdz dziļi pelēkbrūnai, olīvbrūnai, purpurbrūnai vai melnbrūnai; nenovelkamā virsmiziņa vecumā var saplaisāt.",
+        "hymenium": "Stobriņi ir 1–2 cm dziļi, pieauguši līdz ar jomu vai ieliekti ap kātiņu un viegli atdalāmi no cepurītes mīkstuma; tie sākumā ir bālgani līdz bāli pelēcīgi vai pelēkdzelteni, bet vēlāk satumst līdz pelēkbrūniem vai tumši brūniem. Poras ir vienā krāsā ar stobriņiem, jaunībā sīkas, bet briedumā kļūst platākas un stūrainas; pārgriežot vai iespiežot, gan stobriņi, gan poras krāsojas zilganzaļas, sārtas vai no tumši brūnām līdz melnām. Bazīdijas ir vālesveida (32–50,5 × 12,2–15,3 µm), bet cistīdas — vārpstveida līdz vālesveida (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Blīvais kātiņš ir 5–16 cm garš (reti 4–18 cm) un 1–4 cm resns, jaunībā vālesveida vai vēderaini uzpūsts, vecumā kļūst cilindrisks. Tas ir gandrīz vienā krāsā ar cepurīti vai nedaudz gaišāks — tabakas brūns, pelēkbrūns vai melnbrūns — ar bālganu, smalki tūbainu pamatni un baltu pamatnes micēliju. Tā sausā virsma sākumā ir smalki samtaina līdz apsarmota, vecumā kļūst gludāka vai gareniski grumbaina, bez īsta tīklojuma, un pieskaroties satumst.",
+        "flesh": "Jaunībā biezais un stingrais mīkstums nobriedušās cepurītēs kļūst mīkstāks, bet kātiņā — sīksts un šķiedrains; tas ir balts līdz netīri pelēkbalts vai bāli dzeltenbrūns ar vāju vīnsarkanu nokrāsu. Pārgriežot vai saskaroties ar gaisu, tas lēni krāsojas zilganzaļš — īpaši virs stobriņiem — un iekrāsojas sārts, vīnsarkans vai pelēkbrūns, pirms satumst; sula nokrāso baltu papīru zaļu. Smarža ir vāja, zemes vai nedaudz skābena un nepatīkama, bet garša — maiga līdz skābena, rūgta vai viegli dedzinoša.",
+        "sporePrint": "Sporu nospiedums ir tumši sarkanbrūns līdz purpurbrūns. Bazīdijsporas ir gludas, ar biezām sieniņām, elipsoīdas līdz gandrīz vārpstveida, 12–18 × 5,5–7,5 µm lielas (reti līdz 20 × 8 µm).",
+        "habitat": "Ektomikorizas veidotājs gan ar skujkokiem, gan lapu kokiem, visbiežāk saistoties ar egli (Picea), baltegli (Abies) un priedi (Pinus), kā arī ar dižskābardi (Fagus), ozolu (Quercus) un liepu (Tilia). Aug pa vienai vai nelielās grupās barības vielām nabadzīgās, skābās, smilšainās vai humusam bagātās meža augsnēs — un reizēm bagātākās kaļķainās augsnēs ziemeļu lapu koku mežos — galvenokārt augstieņu un kalnu mežos, bet arī zemienēs. Augļķermeņi parādās no jūnija līdz oktobrim.",
+        "uses": "Nav indīga, taču parasti tiek uzskatīta par neēdamu un mazvērtīgu kulinārijā šķiedrainā mīkstuma, nepatīkamās skābenās vai rūgtās garšas un atbaidošās smaržas, kā arī retuma dēļ daudzos reģionos. Dažās Centrāleiropas tradīcijās minēts, ka jaunus augļķermeņus reizēm izmanto jauktos sēņu ēdienos.",
+        "confusion": "Vienmērīgi tumšā, samtainā cepurīte, pelēkbrūnās poras un purpurbrūnais sporu nospiedums padara šo sugu lielākoties nekļūdīgi atpazīstamu. Lāču samtbekai (Imleria badia) briedumā ir spīdīgāka kastaņbrūna cepurīte un koši dzeltenas poras, kas iespiežot spilgti zilē. Priežu sviestbeka (Suillus variegatus) ir gaišāk okerdzeltena ar plankumainu cepurīti un sīkākām olīvbrūnām porām. Ziemeļamerikā izskatā var pārklāties tuvu radniecīgas tumšas sugas, piemēram, Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus un Tylopilus indecisus, kuras nošķir pēc smalkām atšķirībām krāsošanās reakcijās, kātiņa tīklojumā un sporu izmēros.",
+        "notes": "Šī suga ir vienīgā savas ģints pārstāve Eiropā. Lielākajā daļā Ziemeļeiropas un Centrāleiropas tā ir reta vai sarūkoša, un Lielbritānijas, Zviedrijas un Norvēģijas reģionālajos sarkanajos sarakstos novērtēta kā gandrīz apdraudēta (Near Threatened). Raksturīgs lauka tests ir tas, ka pārgrieztā mīkstuma sula nokrāso baltu papīru zaļu. Ziemeļamerikā populācijas, kas tradicionāli pieskaitītas šai sugai, var ietvert kriptiskus reģionālus taksonus, savukārt Eiropas skujkoku un lapu koku formas vēsturiski tika uzskatītas par atsevišķām sugām, pirms tās apvienoja."
+      },
+      "nl": {
+        "description": "Een sombere, donkergekleurde ectomycorrhizavormende boleet die wijdverspreid voorkomt in Europa, het noorden van Noord-Amerika en Oost-Azië, maar in een groot deel van zijn verspreidingsgebied zeldzaam of lokaal is. De paddenstoel groeit op de grond in naald-, gemengde en loofbossen, met een voorkeur voor bergachtige en zure bodems onder naaldbomen en voor loofbosopstanden.",
+        "cap": "Met een breedte van 5–15 cm (soms 4–16 cm) is de hoed aanvankelijk halfbolvormig en spreidt daarna uit tot gewelfd, kussenvormig of bijna vlak, op latere leeftijd soms onregelmatig golvend of gelobd, met een ingebogen of naar beneden gerichte rand die vaak iets lichter is. Het droge, matte, fijn fluwelige tot suèdeachtige oppervlak is eerst licht grijsbruin en wordt al snel donker grijsbruin, olijfbruin, purperbruin of zwartbruin; de niet-aftrekbare hoedhuid kan bij ouderdom barsten.",
+        "hymenium": "De buizen zijn 1–2 cm diep, aangehecht tot uitgerand of ingedrukt rond de steel en gemakkelijk los te maken van het hoedvlees; ze beginnen witachtig tot licht grijsachtig of grijsgeel en kleuren later donkerder naar grijsbruin of donkerbruin. De poriën hebben dezelfde kleur, zijn jong klein en worden bij rijpheid wijder en hoekiger; bij doorsnijden of kneuzen verkleuren zowel de buizen als de poriën blauwgroen, roodachtig of donkerbruin tot zwartachtig. De basidiën zijn knotsvormig (32–50,5 × 12,2–15,3 µm) en de cystiden zijn spoelvormig tot knotsvormig (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "De volle steel is 5–16 cm hoog (soms 4–18 cm) en 1–4 cm dik, jong knotsvormig of buikig gezwollen en op latere leeftijd cilindrisch. Hij heeft bijna dezelfde kleur als de hoed of is iets lichter, tabaksbruin, grijsbruin of zwartbruin, met een witachtige, fijn viltige voet en wit basaal mycelium. Het droge oppervlak is eerst fijn fluwelig tot berijpt, wordt later gladder of overlangs gerimpeld zonder echt netwerk en kleurt donkerder op plaatsen waar de steel wordt aangeraakt.",
+        "flesh": "Dik en stevig in jonge exemplaren, maar zachter in rijpe hoeden en taai en vezelig in de steel; het vlees is wit tot vuil grijswit of licht zeemkleurig met een zwakke wijnrode zweem. Bij doorsnijden of blootstelling aan de lucht kleurt het langzaam blauwgroen — vooral boven de buizen — en loopt rozeachtig, wijnrood of grijsbruin aan voordat het donkerder wordt; het sap kleurt wit papier groen. De geur is zwak, aards of licht zuur en onaangenaam, en de smaak is mild tot zuur, bitter of zwak branderig.",
+        "sporePrint": "De sporenprint is donker roodbruin tot purperbruin. De basidiosporen zijn glad, dikwandig, ellipsoïde tot bijna spoelvormig en meten 12–18 × 5,5–7,5 µm (soms tot 20 × 8 µm).",
+        "habitat": "Ectomycorrhizavormend met zowel naald- als loofbomen, het vaakst geassocieerd met spar (Picea), zilverspar (Abies) en den (Pinus), evenals met beuk (Fagus), eik (Quercus) en linde (Tilia). Hij groeit afzonderlijk of in kleine groepen op voedselarme, zure, zandige of humusrijke bosbodems — en soms op rijkere kalkhoudende bodems in noordelijke loofbossen — voornamelijk in heuvel- en bergbossen, maar ook in het laagland. De vruchtlichamen verschijnen van juni tot oktober.",
+        "uses": "Niet giftig, maar doorgaans als niet eetbaar beschouwd en van geringe culinaire waarde vanwege het vezelige vlees, de onaangename zure of bittere smaak en de afstotende geur, evenals de schaarste in veel streken. Enkele Midden-Europese tradities vermelden dat jonge vruchtlichamen soms in gemengde paddenstoelengerechten worden gebruikt.",
+        "confusion": "Door de gelijkmatig donkere, fluwelige hoed, de grijsbruine poriën en de purperbruine sporenprint is hij grotendeels onmiskenbaar. De kastanjeboleet (Imleria badia) heeft in rijpe toestand een glanzender kastanjebruine hoed en heldergele poriën die bij kneuzen felblauw verkleuren. De fijnschubbige boleet (Suillus variegatus) is lichter okergeel met een fijn gespikkelde hoed en kleinere olijfbruine poriën. In Noord-Amerika kunnen nauw verwante donkere soorten zoals Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus en Tylopilus indecisus op elkaar lijken; zij worden onderscheiden door subtiele verschillen in verkleuringsreacties bij kneuzen, steelnetwerk en sporenmaten.",
+        "notes": "Deze soort is de enige Europese vertegenwoordiger van zijn geslacht. In een groot deel van Noord- en Midden-Europa is hij zeldzaam of achteruitgaand, en op regionale rode lijsten in Groot-Brittannië, Zweden en Noorwegen wordt hij beoordeeld als Bijna bedreigd (Near Threatened). Een kenmerkende veldtest is dat het sap uit het doorgesneden vlees wit papier groen kleurt. In Noord-Amerika kunnen populaties die traditioneel tot deze soort worden gerekend cryptische regionale taxa omvatten, en Europese vormen bij naaldbomen en loofbomen werden vroeger als afzonderlijke soorten beschouwd voordat ze werden samengevoegd."
+      },
+      "no": {
+        "description": "En mørk, dyster ektomykorrhizadannende rørsopp med vid utbredelse i Europa, nordlige Nord-Amerika og Øst-Asia, men uvanlig eller lokal i store deler av utbredelsesområdet. Den fruktifiserer på bakken i bar-, blandings- og løvskog og foretrekker montan og sur jord under bartrær så vel som løvskogsbestand.",
+        "cap": "Hatten er 5–15 cm bred (av og til 4–16 cm) og halvkuleformet som ung før den brer seg ut til hvelvet, puteformet eller nesten flat, med alderen av og til uregelmessig bølget eller lappet, med en innadbøyd eller nedadbøyd kant som ofte er litt lysere. Den tørre, matte, fint fløyelsaktige til semskede overflaten begynner blekt gråbrun og mørkner raskt til dypt gråbrun, olivenbrun, purpurbrun eller svartbrun; den ikke-avtrekkbare hatthuden kan sprekke opp med alderen.",
+        "hymenium": "Rørene er 1–2 cm dype, tilvokste til utrandede eller nedsenkede rundt stilken og lette å løsne fra hattkjøttet; de begynner hvitaktige til blekt grålige eller grågule før de mørkner til gråbrune eller mørkebrune. Porene har samme farge, er små hos unge fruktlegemer og blir videre og kantete ved modenhet; ved gjennomskjæring eller trykk farges både rør og porer blågrønne, rødlige eller mørkebrune til svartaktige. Basidiene er klubbeformede (32–50,5 × 12,2–15,3 µm), og cystidene er spoleformede til klubbeformede (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Den kompakte stilken er 5–16 cm høy (av og til 4–18 cm) og 1–4 cm tykk, klubbeformet eller buket oppsvulmet som ung og sylindrisk med alderen. Nesten i samme farge som hatten eller litt lysere er den tobakksbrun, gråbrun eller svartbrun med en hvitaktig, fint filtet basis og hvitt basalmycel. Den tørre overflaten er først fint fløyelsaktig til dugget, blir glattere eller lengderynket med alderen uten et egentlig årenett, og mørkner ved berøring.",
+        "flesh": "Tykt og fast som ungt, men mykere i modne hatter og seigt og trevlete i stilken; kjøttet er hvitt til skittent gråhvitt eller blekt semsketfarget med et svakt vinrødt skjær. Ved gjennomskjæring eller lufttilgang anløper det langsomt blågrønt — særlig over rørene — og slår over i rosa, vinrødt eller gråbrunt før det mørkner; saften farger hvitt papir grønt. Lukten er svak, jordaktig eller lett syrlig og ubehagelig, og smaken er mild til syrlig, bitter eller svakt brennende.",
+        "sporePrint": "Sporeavtrykket er mørkt rødbrunt til purpurbrunt. Basidiesporene er glatte, tykkveggede, ellipsoide til nesten spoleformede og måler 12–18 × 5,5–7,5 µm (av og til opptil 20 × 8 µm).",
+        "habitat": "Ektomykorrhizadannende med både bar- og løvtrær, oftest knyttet til gran (Picea), edelgran (Abies) og furu (Pinus) samt bøk (Fagus), eik (Quercus) og lind (Tilia). Den vokser enkeltvis eller i små grupper på næringsfattig, sur, sandholdig eller humusrik skogsjord — og av og til på rikere kalkholdig jord i nordlige løvskoger — hovedsakelig i høyereliggende og montan skog, men også i lavlandet. Fruktlegemene dukker opp fra juni til oktober.",
+        "uses": "Ikke giftig, men regnes generelt som ikke matsopp og av liten kulinarisk verdi på grunn av det trevlete kjøttet, den ubehagelige syrlige eller bitre smaken og den frastøtende lukten, samt at den er sjelden i mange områder. Enkelte sentraleuropeiske tradisjoner nevner at unge fruktlegemer av og til brukes i blandede soppretter.",
+        "confusion": "Den jevnt mørke, fløyelsaktige hatten, de gråbrune porene og det purpurbrune sporeavtrykket gjør den stort sett umiskjennelig. Svartbrun rørsopp (Imleria badia) har som moden en blankere kastanjebrun hatt og klart gule porer som blåner kraftig ved trykk. Sandsopp (Suillus variegatus) er lysere okergul med småskjellet hatt og mindre olivenbrune porer. I Nord-Amerika kan nærstående mørke arter som Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus og Tylopilus indecisus ligne av utseende, og skilles på subtile forskjeller i fargeendringer ved trykk, årenett på stilken og sporemål.",
+        "notes": "Denne arten er den eneste europeiske representanten for sin soppslekt. I store deler av Nord- og Sentral-Europa er den sjelden eller i tilbakegang, og den er vurdert som Nær truet (Near Threatened) på regionale rødlister i Norge, Sverige og Storbritannia. En karakteristisk felttest er at saft fra det gjennomskårne kjøttet farger hvitt papir grønt. I Nord-Amerika kan populasjoner som tradisjonelt føres til denne arten omfatte kryptiske regionale taksa, og europeiske bar- og løvskogsformer ble historisk behandlet som egne arter før de ble slått sammen."
+      },
+      "pl": {
+        "description": "Ciemno zabarwiony, ektomikoryzowy grzyb rurkowy, szeroko rozpowszechniony w Europie, północnej części Ameryki Północnej i Azji Wschodniej, choć na znacznej części swego zasięgu jest rzadki lub występuje lokalnie. Owocniki pojawiają się na ziemi w lasach iglastych, mieszanych i liściastych, preferując gleby górskie i kwaśne pod drzewami iglastymi, ale rosnąc również w drzewostanach liściastych.",
+        "cap": "Kapelusz ma średnicę 5–15 cm (wyjątkowo 4–16 cm), za młodu jest półkulisty, później wypukły, poduszkowaty do niemal płaskiego, z wiekiem bywa nieregularnie pofalowany lub płatowaty, z podwiniętym lub zagiętym w dół brzegiem, który często jest nieco jaśniejszy. Jego sucha, matowa, drobno aksamitna do zamszowej powierzchnia jest początkowo blado szarobrązowa i szybko ciemnieje do głębokiego szarobrązu, oliwkowobrązu, purpurowobrązu lub czarnobrązu; skórka nie daje się ściągnąć i z wiekiem może pękać.",
+        "hymenium": "Rurki mają 1–2 cm długości, przy trzonie są przyrośnięte do wyciętych lub wklęsłych i łatwo oddzielają się od miąższu kapelusza; początkowo białawe do bladoszarych lub szarożółtych, z czasem ciemnieją do szarobrązowych lub ciemnobrązowych. Pory są tej samej barwy, za młodu drobne, w dojrzałości szersze i kanciaste; po przekrojeniu lub uciśnięciu zarówno rurki, jak i pory przebarwiają się niebieskozielono, czerwonawo lub ciemnobrązowo do czarniawego. Podstawki są maczugowate (32–50,5 × 12,2–15,3 µm), a cystydy wrzecionowate do maczugowatych (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Pełny trzon ma 5–16 cm wysokości (wyjątkowo 4–18 cm) i 1–4 cm grubości, za młodu jest maczugowaty lub brzuchato zgrubiały, z wiekiem staje się walcowaty. Jest niemal tej samej barwy co kapelusz lub nieco jaśniejszy, tytoniowobrązowy, szarobrązowy albo czarnobrązowy, z białawą, drobno filcowatą podstawą i białą grzybnią u podstawy. Jego sucha powierzchnia jest początkowo drobno aksamitna do oprószonej, z wiekiem gładsza lub podłużnie pomarszczona, pozbawiona prawdziwej siateczki, i ciemnieje w miejscach uciśnięcia.",
+        "flesh": "Miąższ jest za młodu gruby i jędrny, w dojrzałych kapeluszach staje się bardziej miękki, natomiast w trzonie jest twardy i włóknisty; ma barwę białą do brudnoszarobiałej lub blado płowej z delikatnym winnym odcieniem. Po przekrojeniu lub na powietrzu powoli przebarwia się niebieskozielono — zwłaszcza nad rurkami — i nabiera różowawego, winnoczerwonego lub szarobrązowego odcienia, zanim ściemnieje; sok barwi biały papier na zielono. Zapach jest słaby, ziemisty lub lekko kwaśny i nieprzyjemny, a smak łagodny do kwaśnego, gorzkawego lub słabo piekącego.",
+        "sporePrint": "Wysyp zarodników jest ciemnoczerwonobrązowy do purpurowobrązowego. Zarodniki podstawkowe są gładkie, grubościenne, elipsoidalne do prawie wrzecionowatych, o wymiarach 12–18 × 5,5–7,5 µm (wyjątkowo do 20 × 8 µm).",
+        "habitat": "Gatunek ektomikoryzowy związany zarówno z drzewami iglastymi, jak i liściastymi, najczęściej ze świerkiem (Picea), jodłą (Abies) i sosną (Pinus), a także z bukiem (Fagus), dębem (Quercus) i lipą (Tilia). Rośnie pojedynczo lub w małych grupach na ubogich w składniki odżywcze, kwaśnych, piaszczystych lub próchnicznych glebach leśnych — a sporadycznie na żyźniejszych glebach wapiennych w północnych lasach liściastych — głównie na wyżynach i w górach, ale także na niżu. Owocniki pojawiają się od czerwca do października.",
+        "uses": "Jest nietrujący, lecz ze względu na włóknisty miąższ, nieprzyjemny kwaśny lub gorzki smak, odpychający zapach, a w wielu regionach także rzadkość występowania uchodzi powszechnie za niejadalny i pozbawiony wartości kulinarnej. Nieliczne tradycje środkowoeuropejskie wspominają o sporadycznym dodawaniu młodych owocników do mieszanek grzybowych.",
+        "confusion": "Jednolicie ciemny, aksamitny kapelusz, szarobrązowe pory i purpurowobrązowy wysyp zarodników sprawiają, że jest w dużym stopniu nie do pomylenia. Podgrzyb brunatny (Imleria badia) ma w dojrzałości bardziej błyszczący, kasztanowobrązowy kapelusz oraz jasnożółte pory, które po uciśnięciu intensywnie sinieją. Maślak pstry (Suillus variegatus) jest jaśniejszy, ochrowożółty, ma drobno nakrapiany kapelusz i mniejsze oliwkowobrązowe pory. W Ameryce Północnej blisko spokrewnione ciemne gatunki, takie jak Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus i Tylopilus indecisus, mogą przypominać go wyglądem, lecz różnią się subtelnymi cechami reakcji przebarwiania, siateczkowania trzonu oraz wymiarów zarodników.",
+        "notes": "Gatunek ten jest jedynym europejskim przedstawicielem swojego rodzaju. Na znacznej części północnej i środkowej Europy jest rzadki lub ustępujący, a na regionalnych czerwonych listach w Europie Północnej, między innymi w Szwecji i Norwegii, klasyfikowany jest jako gatunek bliski zagrożenia (Near Threatened). Charakterystyczną próbą terenową jest barwienie białego papieru na zielono przez sok z przekrojonego miąższu. W Ameryce Północnej populacje tradycyjnie zaliczane do tego gatunku mogą obejmować kryptyczne taksony regionalne, natomiast europejskie formy związane z drzewami iglastymi i liściastymi były dawniej traktowane jako odrębne gatunki, zanim je połączono."
+      },
+      "pt": {
+        "description": "Um boleto ectomicorrízico de tons escuros e sombrios, amplamente distribuído pela Europa, norte da América do Norte e Ásia Oriental, embora pouco comum ou localizado em grande parte da sua área de distribuição. Frutifica no solo em florestas de coníferas, mistas e de folhosas, preferindo solos ácidos e de montanha sob coníferas, bem como povoamentos de árvores de folha larga.",
+        "cap": "Com 5–15 cm de diâmetro (ocasionalmente 4–16 cm), o chapéu é hemisférico quando jovem, expandindo-se depois para convexo, almofadado ou quase plano, tornando-se por vezes irregularmente ondulado ou lobado com a idade, com a margem encurvada ou voltada para baixo e frequentemente um pouco mais clara. A sua superfície seca, mate e finamente aveludada a acamurçada começa cinzento-acastanhada pálida e escurece rapidamente para castanho-acinzentado escuro, castanho-oliváceo, castanho-purpúreo ou castanho-enegrecido; a cutícula não destacável pode gretar com a idade.",
+        "hymenium": "Os tubos têm 1–2 cm de profundidade, são adnatos a chanfrados ou deprimidos em torno do estipe e separam-se facilmente da carne do chapéu; começam esbranquiçados a acinzentados pálidos ou amarelo-acinzentados antes de escurecerem para castanho-acinzentado ou castanho-escuro. Os poros são da mesma cor, pequenos quando jovens, tornando-se mais largos e angulosos na maturidade; ao corte ou ao toque, tanto os tubos como os poros mancham-se de azul-esverdeado, avermelhado ou castanho-escuro a enegrecido. Os basídios são claviformes (32–50,5 × 12,2–15,3 µm) e os cistídios são fusiformes a claviformes (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "O estipe maciço mede 5–16 cm de altura (ocasionalmente 4–18 cm) e 1–4 cm de espessura, sendo claviforme ou bojudo quando jovem e tornando-se cilíndrico com a idade. Quase da mesma cor do chapéu ou ligeiramente mais claro, apresenta tons castanho-tabaco, castanho-acinzentado ou castanho-enegrecido, com a base esbranquiçada, finamente aveludada e micélio basal branco. A sua superfície seca é finamente aveludada a pruinosa de início, tornando-se mais lisa ou longitudinalmente enrugada com a idade, sem uma verdadeira rede, e escurece onde é manuseada.",
+        "flesh": "Espessa e firme quando jovem, tornando-se mais mole nos chapéus maduros e rija e fibrosa no estipe, a carne é branca a branco-acinzentada suja ou bege pálida com um ligeiro matiz vinoso. Quando cortada ou exposta ao ar, mancha-se lentamente de azul-esverdeado — sobretudo acima dos tubos — e adquire tons rosados, vermelho-vinosos ou castanho-acinzentados antes de escurecer; o suco mancha de verde o papel branco. O odor é fraco, terroso ou ligeiramente ácido e desagradável, e o sabor varia de suave a ácido, amargo ou ligeiramente picante.",
+        "sporePrint": "A esporada é castanho-avermelhada escura a castanho-purpúrea. Os basidiósporos são lisos, de parede espessa, elipsoides a subfusiformes, medindo 12–18 × 5,5–7,5 µm (ocasionalmente até 20 × 8 µm).",
+        "habitat": "Ectomicorrízico tanto com coníferas como com folhosas, associa-se mais frequentemente a pícea (Picea), abeto (Abies) e pinheiro (Pinus), bem como a faia (Fagus), carvalho (Quercus) e tília (Tilia). Cresce isolado ou em pequenos grupos em solos florestais pobres em nutrientes, ácidos, arenosos ou ricos em húmus — e ocasionalmente em solos calcários mais ricos em bosques de folhosas setentrionais — sobretudo em florestas de altitude e montanha, mas também em terras baixas. Os corpos frutíferos surgem de junho a outubro.",
+        "uses": "Não é tóxico, mas é geralmente considerado não comestível e de escasso valor culinário devido à carne fibrosa, ao sabor ácido ou amargo desagradável e ao odor pouco apelativo, bem como à sua raridade em muitas regiões. Algumas tradições da Europa Central referem que exemplares jovens são ocasionalmente usados em pratos mistos de cogumelos.",
+        "confusion": "O chapéu uniformemente escuro e aveludado, os poros castanho-acinzentados e a esporada castanho-purpúrea tornam-no em grande medida inconfundível. Imleria badia tem um chapéu castanho mais brilhante na maturidade e poros amarelo-vivos que azulejam intensamente ao toque. Suillus variegatus é mais pálido, amarelo-ocre, com chapéu salpicado e poros castanho-oliváceos mais pequenos. Na América do Norte, espécies escuras estreitamente aparentadas como Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus e Tylopilus indecisus podem sobrepor-se na aparência, distinguindo-se por diferenças subtis nas reações de coloração ao toque, na reticulação do estipe e nas dimensões dos esporos.",
+        "notes": "Esta espécie é a única representante europeia do seu género. Em grande parte do norte e centro da Europa é rara ou encontra-se em declínio, sendo avaliada como Quase Ameaçada (Near Threatened) em listas vermelhas regionais da Grã-Bretanha, Suécia e Noruega. Um teste de campo característico é que o suco da carne cortada mancha de verde o papel branco. Na América do Norte, as populações tradicionalmente atribuídas a esta espécie podem incluir táxones regionais crípticos, e as formas europeias associadas a coníferas e a folhosas foram historicamente tratadas como espécies distintas antes de serem unificadas."
+      },
+      "ro": {
+        "description": "O ciupercă ectomicorizică cu tuburi, de culoare închisă și sobră, larg răspândită în Europa, nordul Americii de Nord și Asia de Est, deși rară sau localizată în mare parte din arealul său. Fructifică pe sol în păduri de conifere, de amestec și de foioase, preferând solurile montane și acide de sub conifere, precum și arboretele de foioase.",
+        "cap": "Cu un diametru de 5–15 cm (ocazional 4–16 cm), pălăria este emisferică în tinerețe, apoi se întinde devenind convexă, perniță sau aproape plană, uneori neregulat ondulată sau lobată la bătrânețe, cu marginea răsfrântă spre interior sau lăsată în jos și adesea ușor mai deschisă la culoare. Suprafața sa uscată, mată, fin catifelată până la aspect de piele întoarsă începe cenușiu-brun pal și se închide curând la brun-cenușiu intens, brun-măsliniu, brun-purpuriu sau brun-negricios; cuticula nedetașabilă se poate crăpa odată cu vârsta.",
+        "hymenium": "Tuburile au o adâncime de 1–2 cm, sunt adnate până la scobite sau adâncite în jurul piciorului și se desprind ușor de carnea pălăriei; la început sunt albicioase până la cenușiu pal sau galben-cenușiu, apoi se închid la brun-cenușiu sau brun închis. Porii au aceeași culoare, sunt mici la exemplarele tinere și devin mai largi și unghiuloși la maturitate; la tăiere sau apăsare, atât tuburile, cât și porii se pătează albastru-verzui, roșiatic sau brun închis până la negricios. Bazidiile sunt clavate (32–50,5 × 12,2–15,3 µm), iar cistidele sunt fusiforme până la clavate (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Piciorul plin măsoară 5–16 cm înălțime (ocazional 4–18 cm) și 1–4 cm grosime, fiind măciucat sau bombat-ventricos în tinerețe și devenind cilindric odată cu vârsta. Aproape de aceeași culoare cu pălăria sau ușor mai deschis, este brun-tutun, brun-cenușiu sau brun-negricios, cu baza albicioasă, fin pâsloasă și miceliu bazal alb. Suprafața sa uscată este la început fin catifelată până la brumată, devenind mai netedă sau ridată longitudinal la maturitate, lipsită de o rețea adevărată, și se închide la culoare acolo unde este atinsă.",
+        "flesh": "Groasă și fermă în tinerețe, devenind mai moale în pălăriile mature și tare, fibroasă în picior, carnea este albă până la alb-cenușiu murdar sau gălbui-bej pal cu o ușoară nuanță vinie. La tăiere sau la contactul cu aerul, se pătează lent albastru-verzui — mai ales deasupra tuburilor — și capătă nuanțe rozalii, roșu-vinii sau brun-cenușii înainte de a se închide la culoare; sucul pătează hârtia albă în verde. Mirosul este slab, pământiu sau ușor acru și neplăcut, iar gustul este blând până la acru, amar sau ușor arzător.",
+        "sporePrint": "Amprenta sporală este brun-roșcat închis până la brun-purpuriu. Bazidiosporii sunt netezi, cu perete gros, elipsoidali până la subfusiformi, măsurând 12–18 × 5,5–7,5 µm (ocazional până la 20 × 8 µm).",
+        "habitat": "Ectomicorizică atât cu arbori de conifere, cât și cu foioase, se asociază cel mai frecvent cu molidul (Picea), bradul (Abies) și pinul (Pinus), precum și cu fagul (Fagus), stejarul (Quercus) și teiul (Tilia). Crește solitar sau în grupuri mici pe soluri forestiere sărace în nutrienți, acide, nisipoase sau bogate în humus — și ocazional pe soluri calcaroase mai bogate din pădurile nordice de foioase — în principal în pădurile de deal și de munte, dar și la câmpie. Corpurile de fructificație apar din iunie până în octombrie.",
+        "uses": "Netoxică, dar considerată în general necomestibilă și de valoare culinară redusă din cauza cărnii fibroase, a gustului neplăcut acru sau amar și a mirosului respingător, precum și a rarității sale în multe regiuni. Câteva tradiții din Europa Centrală menționează că exemplarele tinere sunt folosite ocazional în mâncăruri mixte de ciuperci.",
+        "confusion": "Pălăria sa uniform închisă și catifelată, porii brun-cenușii și amprenta sporală brun-purpurie o fac în mare măsură inconfundabilă. Hribul murg (Imleria badia) are la maturitate o pălărie castanie mai lucioasă și pori galbeni vii care se albăstresc intens la apăsare. Suillus variegatus este mai palid, galben-ocru, cu pălărie pătată și pori brun-măslinii mai mici. În America de Nord, specii închise la culoare strâns înrudite precum Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus și Tylopilus indecisus pot avea un aspect asemănător și se separă prin diferențe subtile ale reacțiilor de colorare la atingere, ale rețelei de pe picior și ale dimensiunilor sporilor.",
+        "notes": "Această specie este singurul reprezentant european al genului său. În mare parte din nordul și centrul Europei este rară sau în declin și este evaluată ca Aproape amenințată (Near Threatened) pe listele roșii regionale din Marea Britanie, Suedia și Norvegia. Un test de teren distinctiv constă în faptul că sucul din carnea tăiată pătează hârtia albă în verde. În America de Nord, populațiile atribuite tradițional acestei specii pot include taxoni regionali criptici, iar formele europene asociate cu conifere și cu foioase au fost tratate istoric ca specii separate înainte de a fi reunite."
+      },
+      "ru": {
+        "description": "Мрачный, тёмноокрашенный эктомикоризный трубчатый гриб, широко распространённый в Европе, на севере Северной Америки и в Восточной Азии, хотя на большей части ареала он редок или встречается локально. Плодоносит на почве в хвойных, смешанных и лиственных лесах, предпочитая горные и кислые почвы под хвойными деревьями, а также широколиственные лесные массивы.",
+        "cap": "Шляпка диаметром 5–15 см (иногда 4–16 см), у молодых грибов полушаровидная, затем раскрывается до выпуклой, подушковидной или почти плоской, с возрастом иногда становится неровно-волнистой или лопастной, с подвёрнутым или опущенным краем, который часто бывает немного светлее. Её сухая, матовая, тонкобархатистая или замшевая поверхность вначале бледно-серо-коричневая, но вскоре темнеет до насыщенно-серо-коричневой, оливково-коричневой, пурпурно-коричневой или чёрно-коричневой; кожица не снимается и с возрастом может растрескиваться.",
+        "hymenium": "Трубочки глубиной 1–2 см, приросшие, выемчатые или вдавленные около ножки, легко отделяются от мякоти шляпки; сначала они беловатые до бледно-сероватых или серовато-жёлтых, затем темнеют до серовато-коричневых или тёмно-коричневых. Поры одного цвета с трубочками, мелкие у молодых плодовых тел, а при созревании становятся более широкими и угловатыми; при разрезании или надавливании и трубочки, и поры окрашиваются в сине-зелёный, красноватый или тёмно-коричневый до черноватого цвет. Базидии булавовидные (32–50,5 × 12,2–15,3 мкм), цистиды веретеновидные до булавовидных (42,8–62,4 × 10,7–18,5 мкм).",
+        "stipe": "Плотная сплошная ножка высотой 5–16 см (иногда 4–18 см) и толщиной 1–4 см, у молодых грибов булавовидная или вздуто-брюшковидная, с возрастом становится цилиндрической. Почти одного цвета со шляпкой или немного светлее, она табачно-коричневая, серо-коричневая или чёрно-коричневая с беловатым, тонковойлочным основанием и белым базальным мицелием. Её сухая поверхность вначале тонкобархатистая до мучнисто-налётной, с возрастом становится более гладкой или продольно-морщинистой, без настоящей сеточки, и темнеет в местах прикосновения.",
+        "flesh": "Толстая и плотная в молодости, становящаяся мягче в зрелых шляпках и жёсткой, волокнистой в ножке, мякоть белая до грязно-серовато-белой или бледно-палевой со слабым винным оттенком. На срезе или на воздухе она медленно сине-зеленеет — особенно над трубочками — и приобретает розоватый, винно-красный или серовато-коричневый оттенок, прежде чем потемнеть; сок окрашивает белую бумагу в зелёный цвет. Запах слабый, землистый или слегка кисловатый и неприятный, вкус мягкий до кисловатого, горького или слабо жгучего.",
+        "sporePrint": "Споровый порошок тёмно-красновато-коричневый до пурпурно-коричневого. Базидиоспоры гладкие, толстостенные, эллипсоидные до почти веретеновидных, размером 12–18 × 5,5–7,5 мкм (иногда до 20 × 8 мкм).",
+        "habitat": "Эктомикоризный вид, образующий симбиоз как с хвойными, так и с лиственными деревьями, чаще всего с елью (Picea), пихтой (Abies) и сосной (Pinus), а также с буком (Fagus), дубом (Quercus) и липой (Tilia). Растёт одиночно или небольшими группами на бедных питательными веществами, кислых, песчаных или богатых гумусом лесных почвах — а иногда и на более богатых известковых почвах в северных лиственных лесах — преимущественно в возвышенных и горных лесах, но встречается и на равнинах. Плодовые тела появляются с июня по октябрь.",
+        "uses": "Неядовит, однако в целом считается несъедобным и малоценным в кулинарном отношении из-за волокнистой мякоти, неприятного кисловатого или горького вкуса и отталкивающего запаха, а также редкости во многих регионах. В отдельных центральноевропейских традициях отмечается, что молодые плодовые тела изредка используют в смешанных грибных блюдах.",
+        "confusion": "Однородно тёмная бархатистая шляпка, серовато-коричневые поры и пурпурно-коричневый споровый порошок делают этот гриб в целом безошибочно узнаваемым. Польский гриб (Imleria badia) в зрелости имеет более блестящую каштаново-коричневую шляпку и ярко-жёлтые поры, которые интенсивно синеют при надавливании. Suillus variegatus светлее, охристо-жёлтый, с крапчатой шляпкой и более мелкими оливково-коричневыми порами. В Северной Америке близкородственные тёмноокрашенные виды, такие как Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus и Tylopilus indecisus, могут быть сходны внешне и различаются по тонким особенностям изменения окраски при повреждении, наличию сеточки на ножке и размерам спор.",
+        "notes": "Этот вид является единственным европейским представителем своего рода. На значительной части Северной и Центральной Европы он редок или сокращает численность и оценивается как близкий к уязвимому положению (Near Threatened) в региональных красных списках Великобритании, Швеции и Норвегии. Характерная полевая проба заключается в том, что сок срезанной мякоти окрашивает белую бумагу в зелёный цвет. В Северной Америке популяции, традиционно относимые к этому виду, могут включать криптические региональные таксоны, а европейские формы, связанные с хвойными и широколиственными породами, исторически рассматривались как самостоятельные виды, прежде чем были объединены."
+      },
+      "sl": {
+        "description": "Temno obarvan ektomikorizni goban, ki je široko razširjen po Evropi, severnem delu Severne Amerike in Vzhodni Aziji, čeprav je v večjem delu svojega območja razširjenosti redek ali omejen na posamezna rastišča. Raste na tleh v iglastih, mešanih in listnatih gozdovih, pri čemer ima najraje gorska in kisla tla pod iglavci ter v listnatih sestojih.",
+        "cap": "Klobuk meri 5–15 cm v premeru (občasno 4–16 cm); mlad je polkroglast, nato se razpre v izbočenega, blazinastega ali skoraj ravnega, s starostjo pa včasih postane nepravilno valovit ali krpast, z zavihanim ali navzdol obrnjenim robom, ki je pogosto nekoliko svetlejši. Njegova suha, motna, drobno žametasta do semišasta površina je sprva bledo sivorjava in kmalu potemni v temno sivorjavo, olivnorjavo, škrlatnorjavo ali črnorjavo; kožica se ne lušči in s starostjo lahko razpoka.",
+        "hymenium": "Cevke so globoke 1–2 cm, prirasle do izrezane ali vdrte ob betu ter se zlahka ločijo od mesa klobuka; sprva so belkaste do bledo sivkaste ali sivkasto rumene, nato potemnijo v sivorjave ali temno rjave. Luknjice so enake barve kot cevke, pri mladih gobah drobne, pri zrelih pa postanejo širše in oglate; na prerezu ali ob pritisku se cevke in luknjice obarvajo modrozeleno, rdečkasto ali temno rjavo do črnkasto. Bazidiji so kijasti (32–50,5 × 12,2–15,3 µm), cistide pa vretenaste do kijaste (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Poln bet je visok 5–16 cm (občasno 4–18 cm) in debel 1–4 cm, mlad je kijast ali trebušasto odebeljen, s starostjo pa postane valjast. Je skoraj enake barve kot klobuk ali nekoliko svetlejši — tobačnorjav, sivorjav ali črnorjav — z belkastim, drobno polstnatim dniščem in belim bazalnim micelijem. Njegova suha površina je sprva drobno žametasta do poprhnjena, s starostjo postane bolj gladka ali vzdolžno nagubana, brez prave mrežice, na mestih dotika pa potemni.",
+        "flesh": "Meso je pri mladih trosnjakih debelo in čvrsto, v zrelih klobukih postane mehkejše, v betu pa žilavo in vlaknato; je belo do umazano sivobelo ali bledo okrasto s šibkim vinskim pridihom. Na prerezu ali zraku se počasi obarva modrozeleno — zlasti nad cevkami — in zardi rožnato, vinsko rdeče ali sivorjavo, preden potemni; sok obarva bel papir zeleno. Vonj je šibak, prsten ali rahlo kiselkast in neprijeten, okus pa blag do kiselkast, grenak ali rahlo pekoč.",
+        "sporePrint": "Trosni prah je temno rdečerjav do škrlatnorjav. Bazidiospore so gladke, debelostenske, elipsoidne do skoraj vretenaste, velike 12–18 × 5,5–7,5 µm (občasno do 20 × 8 µm).",
+        "habitat": "Ektomikorizni partner tako iglavcev kot listavcev, najpogosteje se povezuje s smreko (Picea), jelko (Abies) in borom (Pinus) ter z bukvijo (Fagus), hrastom (Quercus) in lipo (Tilia). Raste posamično ali v manjših skupinah na s hranili revnih, kislih, peščenih ali s humusom bogatih gozdnih tleh — občasno tudi na bogatejših apnenčastih tleh v severnih listnatih gozdovih — predvsem v hribovskih in gorskih gozdovih, pa tudi v nižinah. Trosnjaki se pojavljajo od junija do oktobra.",
+        "uses": "Ni strupena, vendar velja za neužitno in kulinarično malo vredno vrsto zaradi vlaknatega mesa, neprijetnega kislega ali grenkega okusa in odbijajočega vonja ter zaradi redkosti v številnih pokrajinah. Nekatere srednjeevropske tradicije omenjajo, da mlade trosnjake občasno uporabljajo v mešanih gobovih jedeh.",
+        "confusion": "Enakomerno temen, žametast klobuk, sivorjave luknjice in škrlatnorjav trosni prah jo delajo večinoma nezamenljivo. Kostanjasti goban (Imleria badia) ima v zrelosti bolj svetleč kostanjevorjav klobuk in živo rumene luknjice, ki na pritisk močno pomodrijo. Peščena lupljivka (Suillus variegatus) je svetlejša, okrasto rumena, s pikčastim klobukom in manjšimi olivnorjavimi luknjicami. V Severni Ameriki se lahko po videzu prekrivajo sorodne temne vrste, kot so Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus in Tylopilus indecisus, ki jih ločijo drobne razlike v barvnih reakcijah na pritisk, mrežici na betu in velikosti trosov.",
+        "notes": "Ta vrsta je edini evropski predstavnik svojega rodu. V večjem delu severne in srednje Evrope je redka ali v upadanju, na regionalnih rdečih seznamih Velike Britanije, Švedske in Norveške pa je ocenjena kot potencialno ogrožena (Near Threatened). Značilen terenski preizkus je, da sok prerezanega mesa obarva bel papir zeleno. V Severni Ameriki populacije, ki so bile tradicionalno uvrščene v to vrsto, morda vključujejo kriptične regionalne taksone, evropske oblike iz iglastih in listnatih gozdov pa so v preteklosti obravnavali kot ločeni vrsti, preden so ju združili."
+      },
+      "sr": {
+        "description": "Тамна, затворено обојена ектомикоризна вргањевка широко распрострањена широм Европе, северног дела Северне Америке и источне Азије, иако је у већем делу свог ареала ретка или локализована. Плодоноси на тлу у четинарским, мешовитим и листопадним шумама, преферирајући планинска и кисела земљишта под четинарима, као и у састојинама лишћара.",
+        "cap": "Шешир је пречника 5–15 cm (повремено 4–16 cm), у младости полулоптаст, затим се шири у испупчен, јастучаст или готово раван, а у старости понекад постаје неправилно таласаст или режњевит, са подвијеним или надоле савијеним рубом који је често нешто светлији. Његова сува, мат, фино сомотаста до антилопаста површина у почетку је бледо сивосмеђа, а убрзо потамни до дубоко сивосмеђе, маслинастосмеђе, пурпурносмеђе или црносмеђе; кожица се не љушти и у старости може да испуца.",
+        "hymenium": "Цевчице су дубоке 1–2 cm, прирасле до урезане или удубљене око дршке и лако одвојиве од меса шешира; испрва су беличасте до бледосивкасте или сивкастожуте, а потом тамне у сивосмеђе или тамносмеђе. Поре су исте боје као цевчице, у младости ситне, а у зрелости постају шире и угласте; на пресеку или притисак и цевчице и поре попримају плавозелену, црвенкасту или тамносмеђу до црнкасту боју. Базидије су батинасте (32–50,5 × 12,2–15,3 µm), а цистиде вретенасте до батинасте (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Пуна дршка висока је 5–16 cm (повремено 4–18 cm) и дебела 1–4 cm, у младости батинаста или трбушасто задебљана, а са старошћу постаје ваљкаста. Готово је исте боје као шешир или нешто светлија — дуванскосмеђа, сивосмеђа или црносмеђа — са беличастом, фино пустенастом основом и белим базалним мицелијумом. Њена сува површина у почетку је фино сомотаста до брашнаста, у старости постаје глађа или уздужно наборана, без праве мрежице, и тамни на местима додира.",
+        "flesh": "Месо је у младости дебело и чврсто, у зрелим шеширима постаје мекше, а у дршци жилаво и влакнасто; бело је до прљаво сивобело или бледо жућкастосмеђе са слабим винским призвуком. На пресеку или у додиру са ваздухом споро поприма плавозелену боју — нарочито изнад цевчица — и прелази у ружичасту, винско црвену или сивосмеђу пре него што потамни; сок боји бели папир у зелено. Мирис је слаб, земљаст или благо киселкаст и непријатан, а укус благ до киселкаст, горак или благо пецкав.",
+        "sporePrint": "Отисак спора је тамно црвенкастосмеђ до пурпурносмеђ. Базидиоспоре су глатке, дебелих зидова, елипсоидне до готово вретенасте, димензија 12–18 × 5,5–7,5 µm (повремено до 20 × 8 µm).",
+        "habitat": "Ектомикоризна врста повезана и са четинарима и са лишћарима, најчешће са смрчом (Picea), јелом (Abies) и бором (Pinus), као и са буквом (Fagus), храстом (Quercus) и липом (Tilia). Расте појединачно или у мањим групама на храњивима сиромашним, киселим, песковитим или хумусом богатим шумским земљиштима — а повремено и на богатијим кречњачким земљиштима у северним листопадним шумама — пре свега у брдским и планинским шумама, али и у низијама. Плодна тела појављују се од јуна до октобра.",
+        "uses": "Није отровна, али се углавном сматра нејестивом и мале кулинарске вредности због влакнастог меса, непријатног киселкастог или горког укуса и одбојног мириса, као и због реткости у многим областима. Неколико средњоевропских традиција бележи да се млада плодна тела повремено користе у мешаним јелима од гљива.",
+        "confusion": "Равномерно таман, сомотаст шешир, сивосмеђе поре и пурпурносмеђи отисак спора чине је углавном непогрешиво препознатљивом. Кестењасти вргањ (Imleria badia) у зрелости има сјајнији кестењастосмеђи шешир и јаркожуте поре које на притисак снажно поплаве. Suillus variegatus је светлији, окержут, са пегавим шеширом и ситнијим маслинастосмеђим порама. У Северној Америци изгледом се могу преклапати блиско сродне тамне врсте попут Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus и Tylopilus indecisus, које се разликују по суптилним разликама у реакцијама промене боје на притисак, мрежици на дршци и димензијама спора.",
+        "notes": "Ова врста је једини европски представник свог рода. У већем делу северне и средње Европе ретка је или у опадању, а на регионалним црвеним листама Велике Британије, Шведске и Норвешке процењена је као готово угрожена (Near Threatened). Препознатљив теренски тест јесте то да сок из пресеченог меса боји бели папир у зелено. У Северној Америци популације које се традиционално приписују овој врсти могу обухватати криптичне регионалне таксоне, док су се европски облици везани за четинаре и лишћаре историјски сматрали засебним врстама пре него што су обједињени."
+      },
+      "sv": {
+        "description": "En mörk, dyster ektomykorrhizabildande rörsvamp med vid utbredning i Europa, norra Nordamerika och Östasien, men ovanlig eller lokal i stora delar av sitt utbredningsområde. Den fruktificerar på marken i barr-, bland- och lövskogar och föredrar montana och sura marker under barrträd liksom lövskogsbestånd.",
+        "cap": "Hatten är 5–15 cm bred (ibland 4–16 cm) och halvklotformig som ung innan den breder ut sig till välvd, kuddformig eller nästan platt, med åldern ibland oregelbundet vågig eller flikig, med en inrullad eller nedåtböjd kant som ofta är något ljusare. Den torra, matta, fint sammetslena till mockaliknande ytan börjar ljust gråbrun och mörknar snart till djupt gråbrun, olivbrun, purpurbrun eller svartbrun; den icke-avdragbara hatthuden kan spricka med åldern.",
+        "hymenium": "Rören är 1–2 cm djupa, vidväxta till urnupna eller nedsänkta kring foten och lätta att skilja från hattköttet; de börjar vitaktiga till ljust gråaktiga eller grågula innan de mörknar till gråbruna eller mörkbruna. Porerna har samma färg, är små som unga och blir vidare och kantiga med mognaden; vid snitt eller tryck färgas både rör och porer blågröna, rödaktiga eller mörkbruna till svartaktiga. Basidierna är klubblika (32–50,5 × 12,2–15,3 µm) och cystiderna spolformiga till klubblika (42,8–62,4 × 10,7–18,5 µm).",
+        "stipe": "Den kompakta foten är 5–16 cm hög (ibland 4–18 cm) och 1–4 cm tjock, klubblik eller bukigt uppsvälld som ung och cylindrisk med åldern. Nästan i samma färg som hatten eller något ljusare är den tobaksbrun, gråbrun eller svartbrun med en vitaktig, fint filtluden bas och vitt basalmycel. Den torra ytan är först fint sammetslen till pudrad, blir slätare eller längdrynkig med åldern, saknar ett äkta ådernät och mörknar vid beröring.",
+        "flesh": "Tjockt och fast som ungt, men mjukare i mogna hattar och segt och trådigt i foten; köttet är vitt till smutsigt gråvitt eller ljust sämskfärgat med en svag vinröd anstrykning. Vid snitt eller kontakt med luft blånar det långsamt i blågrönt — särskilt ovanför rören — och rodnar svagt i rosa, vinrött eller gråbrunt innan det mörknar; saften färgar vitt papper grönt. Lukten är svag, jordig eller lätt syrlig och obehaglig, och smaken är mild till syrlig, bitter eller svagt brännande.",
+        "sporePrint": "Sporavtrycket är mörkt rödbrunt till purpurbrunt. Basidiesporerna är släta, tjockväggiga, ellipsoida till nästan spolformiga och mäter 12–18 × 5,5–7,5 µm (ibland upp till 20 × 8 µm).",
+        "habitat": "Ektomykorrhizabildande med både barr- och lövträd, oftast knuten till gran (Picea), ädelgran (Abies) och tall (Pinus) samt bok (Fagus), ek (Quercus) och lind (Tilia). Den växer enstaka eller i små grupper på näringsfattiga, sura, sandiga eller humusrika skogsmarker — och ibland på rikare kalkhaltiga jordar i nordliga lövskogar — främst i höglänta och montana skogar men även i låglandet. Fruktkropparna uppträder från juni till oktober.",
+        "uses": "Ogiftig, men betraktas i allmänhet som oätlig och av ringa kulinariskt värde på grund av det trådiga köttet, den obehagliga syrliga eller bittra smaken och den frånstötande lukten samt sin sällsynthet i många områden. Några centraleuropeiska traditioner uppger att unga fruktkroppar ibland används i blandade svamprätter.",
+        "confusion": "Den jämnt mörka, sammetslena hatten, de gråbruna porerna och det purpurbruna sporavtrycket gör den i stort sett omisskännlig. Brunsopp (Imleria badia) har som mogen en blankare kastanjebrun hatt och klart gula porer som blånar kraftigt vid tryck. Sandsopp (Suillus variegatus) är ljusare ockragul med småfjällig hatt och mindre olivbruna porer. I Nordamerika kan närstående mörka arter som Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus och Tylopilus indecisus likna den till utseendet och skiljs åt genom subtila skillnader i blånads- och färgförändringsreaktioner, fotens ådernät och spormått.",
+        "notes": "Denna art är den enda europeiska representanten för sitt släkte. I stora delar av norra och mellersta Europa är den sällsynt eller på tillbakagång, och den bedöms som Nära hotad (Near Threatened) på regionala rödlistor i Sverige, Norge och Storbritannien. Ett kännetecknande fälttest är att saft från det snittade köttet färgar vitt papper grönt. I Nordamerika kan populationer som traditionellt förts till denna art rymma kryptiska regionala taxa, och europeiska barr- respektive lövskogsformer behandlades historiskt som skilda arter innan de slogs samman."
+      },
+      "tr": {
+        "description": "Avrupa, Kuzey Amerika'nın kuzeyi ve Doğu Asya boyunca geniş bir alana yayılmış, ancak yayılış alanının büyük bölümünde nadir veya yerel olarak bulunan, koyu renkli ve kasvetli görünümlü bir ektomikorizal mantardır. İğne yapraklı, karışık ve yaprak döken ormanlarda toprak üzerinde meyve verir; hem iğne yapraklıların altındaki dağlık ve asidik toprakları hem de geniş yapraklı orman meşcerelerini tercih eder.",
+        "cap": "5–15 cm (nadiren 4–16 cm) çapındaki şapka gençken yarım küre biçimindedir, zamanla dışbükey, yastık biçimli veya neredeyse düz bir şekle açılır; yaşlandıkça bazen düzensiz biçimde dalgalı veya loblu bir hâl alır ve genellikle biraz daha soluk renkli olan kenarı içe veya aşağı doğru kıvrıktır. Kuru, mat, ince kadifemsi ila süet benzeri yüzeyi başlangıçta soluk gri-kahverengidir ve kısa sürede koyu gri-kahverengi, zeytin kahverengisi, morumsu kahverengi veya siyahımsı kahverengiye koyulaşır; soyulmayan üst derisi yaşla birlikte çatlayabilir.",
+        "hymenium": "Borucuklar 1–2 cm derinliğindedir, sapa bitişik, çentikli veya çökük bağlanır ve şapka etinden kolayca ayrılır; başlangıçta beyazımsıdan soluk grimsi veya grimsi sarıya dönük olup zamanla grimsi kahverengi veya koyu kahverengiye koyulaşır. Gözenekler borucuklarla aynı renktedir, gençken küçük olup olgunlaştıkça genişler ve köşeli bir hâl alır; kesildiğinde veya berelendiğinde hem borucuklar hem de gözenekler mavimsi yeşil, kırmızımsı veya koyu kahverengiden siyahımsıya boyanır. Bazidiyumlar lobut biçiminde (32–50,5 × 12,2–15,3 µm), sistidler ise iğ biçiminden lobut biçimine (42,8–62,4 × 10,7–18,5 µm) kadardır.",
+        "stipe": "İçi dolu sap 5–16 cm (nadiren 4–18 cm) boyunda ve 1–4 cm kalınlığındadır; gençken lobut biçiminde veya şişkin karınlı olup yaşlandıkça silindirik bir şekil alır. Şapkayla neredeyse aynı renkte veya biraz daha soluktur; tütün kahverengisi, gri-kahverengi veya siyahımsı kahverengi olup tabanı beyazımsı, ince keçemsi ve taban miselyumu beyazdır. Kuru yüzeyi başlangıçta ince kadifemsi ila pudralı görünümdedir, yaşla birlikte daha pürüzsüz veya boyuna kırışık hâle gelir, gerçek bir ağ deseni taşımaz ve dokunulan yerlerde koyulaşır.",
+        "flesh": "Gençken kalın ve sert olan, olgun şapkalarda yumuşayan, sapta ise sert ve lifli bir yapı kazanan etli kısım beyazdan kirli grimsi beyaza veya hafif şarabi tonlu soluk devetüyü rengindedir. Kesildiğinde veya havayla temas ettiğinde —özellikle borucukların üzerinde— yavaşça mavimsi yeşile boyanır ve koyulaşmadan önce pembemsi, şarabi kırmızı veya grimsi kahverengi bir renk alır; özsuyu beyaz kâğıdı yeşile boyar. Kokusu zayıf, topraksı veya hafif ekşi ve hoşa gitmeyicidir; tadı ise hafiften ekşiye, acıya veya hafif yakıcıya kadar değişir.",
+        "sporePrint": "Spor izi koyu kırmızımsı kahverengiden morumsu kahverengiye kadardır. Bazidiyosporlar düz, kalın çeperli, elipsoid ila yarı iğ biçiminde olup 12–18 × 5,5–7,5 µm (nadiren 20 × 8 µm'ye kadar) boyutlarındadır.",
+        "habitat": "Hem iğne yapraklı hem de yaprak döken ağaçlarla ektomikorizal ilişki kurar; en sık ladin (Picea), göknar (Abies) ve çam (Pinus) türlerinin yanı sıra kayın (Fagus), meşe (Quercus) ve ıhlamur (Tilia) ile birlikte bulunur. Besin maddesince fakir, asidik, kumlu veya humusça zengin orman topraklarında —ve kuzeydeki yaprak döken ormanlarda zaman zaman daha zengin kireçli topraklarda— tek başına ya da küçük gruplar hâlinde, ağırlıklı olarak yüksek rakımlı ve dağlık ormanlarda, bununla birlikte ovalarda da yetişir. Meyve gövdeleri haziran ayından ekim ayına kadar görülür.",
+        "uses": "Zehirli değildir, ancak lifli etli kısmı, hoşa gitmeyen ekşi veya acı tadı ve itici kokusunun yanı sıra birçok bölgede nadir bulunması nedeniyle genel olarak yenmez kabul edilir ve mutfak değeri düşüktür. Bazı Orta Avrupa geleneklerinde genç meyve gövdelerinin zaman zaman karışık mantar yemeklerinde kullanıldığı belirtilmektedir.",
+        "confusion": "Tekdüze koyu kadifemsi şapkası, grimsi kahverengi gözenekleri ve morumsu kahverengi spor izi nedeniyle büyük ölçüde başka türlerle karıştırılmaz. Meyboleti (Imleria badia) olgunlaştığında daha parlak kestane kahverengisi bir şapkaya ve berelendiğinde canlı maviye dönen parlak sarı gözeneklere sahiptir. Suillus variegatus daha soluk aşı sarısı rengindedir, benekli bir şapkası ve daha küçük zeytin kahverengisi gözenekleri vardır. Kuzey Amerika'da Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus ve Tylopilus indecisus gibi yakın akraba koyu renkli türler görünüm açısından örtüşebilir ve berelenme tepkileri, saptaki ağ deseni ve spor boyutlarındaki ince farklarla ayrılır.",
+        "notes": "Bu tür, cinsinin Avrupa'daki tek temsilcisidir. Kuzey ve Orta Avrupa'nın büyük bir bölümünde nadir veya azalmakta olup Büyük Britanya, İsveç ve Norveç'in bölgesel kırmızı listelerinde Tehdide Yakın (Near Threatened) olarak değerlendirilmektedir. Kesilen etli kısımdan çıkan özsuyun beyaz kâğıdı yeşile boyaması ayırt edici bir arazi testidir. Kuzey Amerika'da geleneksel olarak bu türe atanan popülasyonlar gizli bölgesel taksonlar içerebilir; Avrupa'daki iğne yapraklı ve geniş yapraklı ağaçlarla ilişkili formlar ise birleştirilmeden önce tarihsel olarak ayrı türler biçiminde ele alınmıştır."
+      },
+      "uk": {
+        "description": "Похмурий, темнозабарвлений ектомікоризний трубчастий гриб, широко поширений у Європі, на півночі Північної Америки та у Східній Азії, хоча на значній частині ареалу він рідкісний або трапляється локально. Плодоносить на ґрунті у хвойних, мішаних і листяних лісах, віддаючи перевагу гірським і кислим ґрунтам під хвойними деревами, а також широколистяним лісостанам.",
+        "cap": "Шапинка діаметром 5–15 см (інколи 4–16 см), у молодих грибів напівкуляста, згодом розкривається до опуклої, подушкоподібної або майже плоскої, з віком часом стає нерівно-хвилястою або лопатевою, із підгорнутим чи опущеним краєм, який часто трохи світліший. Її суха, матова, дрібнооксамитова до замшевої поверхня спочатку блідо-сіро-коричнева, але невдовзі темніє до насичено-сіро-коричневої, оливково-коричневої, пурпурово-коричневої або чорно-коричневої; шкірка не знімається і з віком може розтріскуватися.",
+        "hymenium": "Трубочки завглибшки 1–2 см, прирослі, виїмчасті або втиснуті біля ніжки, легко відокремлюються від м'якуша шапинки; спершу білуваті до блідо-сіруватих або сірувато-жовтих, згодом темніють до сірувато-коричневих або темно-коричневих. Пори одного кольору з трубочками, дрібні в молодості, а в зрілості стають ширшими й кутастими; при розрізанні або натисканні й трубочки, й пори забарвлюються в синьо-зелений, червонуватий або темно-коричневий до чорнуватого колір. Базидії булавоподібні (32–50,5 × 12,2–15,3 мкм), цистиди веретеноподібні до булавоподібних (42,8–62,4 × 10,7–18,5 мкм).",
+        "stipe": "Щільна суцільна ніжка заввишки 5–16 см (інколи 4–18 см) і завтовшки 1–4 см, у молодому віці булавоподібна або здуто-черевцеподібна, з віком стає циліндричною. Майже одного кольору з шапинкою або трохи світліша, вона тютюново-коричнева, сіро-коричнева або чорно-коричнева з білуватою, дрібноповстистою основою та білим базальним міцелієм. Її суха поверхня спершу дрібнооксамитова до припорошеної, з віком стає гладкішою або поздовжньо зморшкуватою, без справжньої сіточки, і темніє в місцях дотику.",
+        "flesh": "Товстий і щільний у молодості, м'якший у зрілих шапинках і жорсткий, волокнистий у ніжці, м'якуш білий до брудно-сірувато-білого або блідо-вохристого зі слабким винним відтінком. На зрізі або на повітрі він повільно набуває синьо-зеленого забарвлення — особливо над трубочками — і рожевіє або стає винно-червоним чи сірувато-коричневим, перш ніж потемніти; сік забарвлює білий папір у зелений колір. Запах слабкий, землистий або злегка кислуватий і неприємний, смак м'який до кислуватого, гіркого або слабко пекучого.",
+        "sporePrint": "Споровий порошок темно-червонувато-коричневий до пурпурово-коричневого. Базидіоспори гладенькі, товстостінні, еліпсоїдні до майже веретеноподібних, розміром 12–18 × 5,5–7,5 мкм (інколи до 20 × 8 мкм).",
+        "habitat": "Ектомікоризний вид, що утворює симбіоз як із хвойними, так і з листяними деревами, найчастіше з ялиною (Picea), ялицею (Abies) та сосною (Pinus), а також із буком (Fagus), дубом (Quercus) і липою (Tilia). Росте поодинці або невеликими групами на бідних на поживні речовини, кислих, піщаних або багатих на гумус лісових ґрунтах — а інколи й на багатших вапнякових ґрунтах у північних листяних лісах — переважно у височинних і гірських лісах, проте трапляється і на рівнинах. Плодові тіла з'являються з червня по жовтень.",
+        "uses": "Неотруйний, але загалом вважається неїстівним і малоцінним у кулінарії через волокнистий м'якуш, неприємний кислуватий або гіркий смак і відштовхувальний запах, а також рідкісність у багатьох регіонах. У деяких центральноєвропейських традиціях зазначається, що молоді плодові тіла зрідка додають до змішаних грибних страв.",
+        "confusion": "Однорідно темна оксамитова шапинка, сірувато-коричневі пори та пурпурово-коричневий споровий порошок роблять його здебільшого безпомилково впізнаваним. Польський гриб (Imleria badia) у зрілості має більш блискучу каштаново-коричневу шапинку та яскраво-жовті пори, які інтенсивно синіють при натисканні. Suillus variegatus світліший, вохристо-жовтий, із крапчастою шапинкою та дрібнішими оливково-коричневими порами. У Північній Америці близькоспоріднені темнозабарвлені види, такі як Porphyrellus atrofuscus, Porphyrellus olivaceobrunneus, Tylopilus griseocarneus і Tylopilus indecisus, можуть бути схожими зовні й розрізняються за тонкими відмінностями в реакціях при ушкодженні, сітчастості ніжки та розмірах спор.",
+        "notes": "Цей вид є єдиним європейським представником свого роду. На значній частині Північної та Центральної Європи він рідкісний або скорочує чисельність і оцінюється як близький до загрозливого стану (Near Threatened) у регіональних червоних списках Великої Британії, Швеції та Норвегії. Характерна польова ознака полягає в тому, що сік зі зрізаного м'якуша забарвлює білий папір у зелений колір. У Північній Америці популяції, які традиційно відносять до цього виду, можуть включати криптичні регіональні таксони, а європейські форми, пов'язані з хвойними та широколистяними породами, історично розглядалися як окремі види, перш ніж їх об'єднали."
+      },
+      "zh": {
+        "description": "一種色澤陰沉暗淡的外生菌根牛肝菌類，廣泛分布於歐洲、北美洲北部及東亞，但在其分布範圍的大部分地區並不常見或呈局部發生。子實體生長於針葉林、混交林及闊葉林地面，偏好針葉樹下以及闊葉林內的山地與酸性土壤。",
+        "cap": "菌蓋直徑5–15 cm（偶爾4–16 cm），幼時呈半球形，隨後展開為凸形、墊狀或近扁平，老熟時有時呈不規則波狀或裂片狀，邊緣內捲或下彎，常略顯淡色。表面乾燥、無光澤、呈細絨毛狀至麂皮質感，初為淡灰褐色，很快轉暗為深灰褐色、橄欖褐色、紫褐色或黑褐色；表皮不易剝離，老熟時可能龜裂。",
+        "hymenium": "菌管深1–2 cm，直生至灣生或圍繞菌柄下陷，易與菌蓋菌肉分離；初為類白色至淡灰色或灰黃色，後漸轉暗為灰褐色或深褐色。管孔與菌管同色，幼時細小，成熟後擴大並呈多角形；切傷或擦傷時，菌管與管孔均會轉呈藍綠色、微紅色或深褐色至黑色。擔子呈棍棒狀（32–50.5 × 12.2–15.3 µm），囊狀體呈紡錘形至棍棒狀（42.8–62.4 × 10.7–18.5 µm）。",
+        "stipe": "實心菌柄高5–16 cm（偶爾4–18 cm）、粗1–4 cm，幼時呈棍棒狀或中部膨大，老熟後轉為圓柱形。與菌蓋近同色或略淺，呈菸草褐色、灰褐色或黑褐色，基部類白色並具細氈毛及白色基部菌絲體。表面乾燥，初呈細絨毛狀至微粉狀，老熟後趨於平滑或具縱向皺紋，缺乏真正的網紋，觸碰處會變暗。",
+        "flesh": "菌肉幼時厚實堅硬，成熟菌蓋中較為鬆軟，菌柄中則堅韌且富纖維質；呈白色至污灰白色或略帶微弱葡萄酒色調的淡淺黃褐色。切開或暴露於空氣中時，會緩慢轉呈藍綠色（尤其在菌管上方），並在變暗前泛出粉紅色、葡萄酒紅色或灰褐色；其汁液可將白紙染成綠色。氣味微弱，帶泥土氣或微酸且令人不悅，味道溫和至酸、苦或微帶灼熱感。",
+        "sporePrint": "孢子印呈深紅褐色至紫褐色。擔孢子平滑、厚壁，呈橢圓形至近紡錘形，大小為12–18 × 5.5–7.5 µm（偶爾可達20 × 8 µm）。",
+        "habitat": "與針葉樹及闊葉樹皆可形成外生菌根，最常與雲杉屬（Picea）、冷杉屬（Abies）及松屬（Pinus），以及山毛櫸屬（Fagus）、櫟屬（Quercus）及椴樹屬（Tilia）共生。單生或小群生於貧瘠、酸性、砂質或富含腐殖質的林地土壤——在北部闊葉林中偶爾也見於較肥沃的鈣質土壤——主要分布於高地與山地森林，但低地亦有出現。子實體於6月至10月發生。",
+        "uses": "無毒，但因其菌肉富纖維質、具令人不悅的酸味或苦味、氣味不佳，加上在許多地區較為稀少，一般被視為不可食且幾乎無烹飪價值。少數中歐傳統記載，幼嫩子實體偶爾會用於混合菇類料理中。",
+        "confusion": "其均勻深暗的絨毛狀菌蓋、灰褐色管孔及紫褐色孢子印，使其大致上不易與其他種類混淆。褐絨蓋牛肝菌（Imleria badia）成熟時具有較具光澤的栗褐色菌蓋，以及受傷後會鮮明變藍的亮黃色管孔。Suillus variegatus色澤較淺，呈赭黃色，菌蓋具斑點且管孔較小而呈橄欖褐色。在北美洲，近緣的深色種類如Porphyrellus atrofuscus、Porphyrellus olivaceobrunneus、Tylopilus griseocarneus及Tylopilus indecisus在外觀上可能有所重疊，可藉由受傷變色反應、菌柄網紋及孢子尺寸的細微差異加以區分。",
+        "notes": "本種為其所屬之屬在歐洲的唯一代表種。在北歐與中歐大部分地區較為稀少或呈下降趨勢，於大不列顛、瑞典及挪威的區域紅色名錄中被評估為近危（Near Threatened）。一項具辨識度的野外測試特徵是切開菌肉滲出的汁液能將白紙染綠。在北美洲，傳統上歸入本種的族群可能包含隱蔽的區域分類群；而歐洲與針葉樹及闊葉樹共生的兩類形態，在合併為同一物種之前，歷史上曾被視為不同物種。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Boletus porphyrosporus",
+        "author": "Fr.",
+        "year": 1835,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Krombholzia porphyrospora",
+        "author": "(Fr.) P. Karst.",
+        "year": 1882,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Gyroporus porphyrosporus",
+        "author": "(Fr.) Quél.",
+        "year": 1886,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Suillus porphyrosporus",
+        "author": "(Fr.) Kuntze",
+        "year": 1898,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Phaeoporus porphyrosporus",
+        "author": "(Fr.) Bataille",
+        "year": 1908,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Tubiporus porphyrosporus",
+        "author": "(Fr.) Ricken",
+        "year": 1918,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Tylopilus porphyrosporus",
+        "author": "(Fr.) A.H. Sm. & Thiers",
+        "year": 1971,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Boletus pseudoscaber",
+        "author": "Secr.",
+        "year": 1833,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Porphyrellus pseudoscaber",
+        "author": "(Secr.) Singer",
+        "year": 1945,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Tylopilus cyaneocinctus",
+        "author": "(Singer) Grund & K.A. Harrison",
+        "year": 1976,
+        "rank": "species",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
   }
 ];
