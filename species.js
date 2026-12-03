@@ -291122,5 +291122,1926 @@ export const CATALOG = [
       }
     ],
     "reserved": false
+  },
+  {
+    "id": 291,
+    "name": "Candolleomyces candolleanus",
+    "author": "(Fr.) D. Wächt. & A. Melzer",
+    "citation": "Mycological Progress 19(11): 1233 (2020)",
+    "family": "Psathyrellaceae",
+    "genus": "Candolleomyces",
+    "order": "Agaricales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Agaricomycetidae",
+      "Agaricales",
+      "Psathyrellaceae",
+      "Candolleomyces"
+    ],
+    "summary": [
+      "Agaricales",
+      "Psathyrellaceae",
+      "Candolleomyces"
+    ],
+    "edibility": "edible",
+    "hymenium": "gills",
+    "where": [
+      "wood",
+      "ground",
+      "grass"
+    ],
+    "color": [
+      "white",
+      "yellow",
+      "brown"
+    ],
+    "capFrom": 2,
+    "capTo": 8,
+    "stipeHeightFrom": 3,
+    "stipeHeightTo": 10,
+    "stipeThickFrom": 0.3,
+    "stipeThickTo": 0.8,
+    "fruitingFrom": 5,
+    "fruitingTo": 11,
+    "added": "2026-12-02",
+    "label": {
+      "en": "pale brittlestem",
+      "cs": "křehutka Candolleova",
+      "da": "Candolles mørkhat",
+      "de": "Behangener Faserling",
+      "et": "valge psatürell",
+      "fi": "kalvashaprakas",
+      "fr": "psathyrelle de De Candolle",
+      "he": "שברירית צעיפית",
+      "hr": "Candolleova slabunjavka",
+      "hu": "fehér porhanyósgomba",
+      "ja": "イタチタケ",
+      "ko": "족제비눈물버섯",
+      "lt": "paprastoji trapiabudė",
+      "lv": "Kandola spīgulīte",
+      "nl": "bleke franjehoed",
+      "no": "hvit sprøsopp",
+      "pl": "kruchaweczka zaroślowa",
+      "ru": "псатирелла Кандолля",
+      "sk": "drobuľka Candolleova",
+      "sl": "zbledela kandolovka",
+      "sr": "бела слабуњавка",
+      "sv": "vitspröding",
+      "tr": "çöp mantarı",
+      "uk": "псатирела Декандоля",
+      "zh": "黃蓋小脆柄菇"
+    },
+    "names": {
+      "en": [
+        "common brittlestem",
+        "common crumblecap"
+      ],
+      "ar": [],
+      "bg": [],
+      "cs": [],
+      "da": [],
+      "de": [
+        "Behangener Mürbling",
+        "Lilablättriger Saumpilz",
+        "Zarter Saumpilz"
+      ],
+      "es": [],
+      "et": [],
+      "fa": [],
+      "fi": [],
+      "fr": [
+        "hypholome de De Candolle",
+        "psathyrelle de Candolle"
+      ],
+      "he": [],
+      "hi": [],
+      "hr": [],
+      "hu": [],
+      "id": [],
+      "it": [],
+      "ja": [],
+      "ko": [],
+      "lt": [
+        "Dekandolio trapiabudė"
+      ],
+      "lv": [],
+      "nl": [],
+      "no": [
+        "kvit sprøsopp"
+      ],
+      "pl": [],
+      "pt": [],
+      "ro": [],
+      "ru": [],
+      "sk": [],
+      "sl": [
+        "zbledela črnivka"
+      ],
+      "sr": [],
+      "sv": [
+        "vit slöjskivling",
+        "vit sprödskivling"
+      ],
+      "tr": [],
+      "uk": [],
+      "zh": []
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=832265",
+          "detail": "832265"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/field/Mycobank%20%23/832265"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q110745624"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Candolleomyces_candolleanus"
+        },
+        {
+          "group": "text",
+          "name": "MushroomExpert",
+          "href": "https://www.mushroomexpert.com/psathyrella_candolleana.html"
+        },
+        {
+          "group": "text",
+          "name": "First Nature",
+          "href": "https://www.first-nature.com/fungi/psathyrella-candolleana.php"
+        },
+        {
+          "group": "text",
+          "name": "MykoWeb",
+          "href": "https://www.mykoweb.com/CAF/species/Candolleomyces_candolleanus.html"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Psathyrella-candolleana/"
+        },
+        {
+          "group": "text",
+          "name": "MycoDB",
+          "href": "https://www.mycodb.fr/fiche.php?genre=Psathyrella&espece=candolleana"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Behangener_M%C3%BCrbling",
+          "detail": "German"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Candolleomyces_candolleanus",
+          "detail": "French"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://nl.wikipedia.org/wiki/Bleke_franjehoed",
+          "detail": "Dutch"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Kruchaweczka_zaro%C5%9Blowa",
+          "detail": "Polish"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sl.wikipedia.org/wiki/Zbledela_kandolovka",
+          "detail": "Slovenian"
+        }
+      ],
+      "cs": [
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Psathyrella-candolleana/"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "da": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "de": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Behangener_M%C3%BCrbling",
+          "detail": "German"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "et": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://et.wikipedia.org/wiki/Valge_psat%C3%BCrell",
+          "detail": "Estonian"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "fi": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fi.wikipedia.org/wiki/Kalvashaprakas",
+          "detail": "Finnish"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "fr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Candolleomyces_candolleanus",
+          "detail": "French"
+        },
+        {
+          "group": "text",
+          "name": "MycoDB",
+          "href": "https://www.mycodb.fr/fiche.php?genre=Psathyrella&espece=candolleana"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "he": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q110745624"
+        }
+      ],
+      "hr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hr.wikipedia.org/wiki/Candolleova_slabunjavka",
+          "detail": "Croatian"
+        }
+      ],
+      "hu": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/Feh%C3%A9r_porhany%C3%B3sgomba",
+          "detail": "Hungarian"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "ja": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%83%81%E3%82%BF%E3%82%B1",
+          "detail": "Japanese"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "ko": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "lt": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://lt.wikipedia.org/wiki/Dekandolio_trapiabud%C4%97",
+          "detail": "Lithuanian"
+        }
+      ],
+      "lv": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "nl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://nl.wikipedia.org/wiki/Bleke_franjehoed",
+          "detail": "Dutch"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "no": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "pl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Kruchaweczka_zaro%C5%9Blowa",
+          "detail": "Polish"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "ru": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9F%D1%81%D0%B0%D1%82%D0%B8%D1%80%D0%B5%D0%BB%D0%BB%D0%B0_%D0%9A%D0%B0%D0%BD%D0%B4%D0%BE%D0%BB%D0%BB%D1%8F",
+          "detail": "Russian"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "sk": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "sl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sl.wikipedia.org/wiki/Zbledela_kandolovka",
+          "detail": "Slovenian"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "sr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sr.wikipedia.org/wiki/%D0%91%D0%B5%D0%BB%D0%B0_%D1%81%D0%BB%D0%B0%D0%B1%D1%83%D1%9A%D0%B0%D0%B2%D0%BA%D0%B0",
+          "detail": "Serbian"
+        }
+      ],
+      "sv": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Vitspr%C3%B6ding",
+          "detail": "Swedish"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "tr": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "uk": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ],
+      "zh": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/12008655",
+          "detail": "12008655"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus@400.webp",
+    "plateCredit": {
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_1.webp",
+        "author": "Alan Rockefeller",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/69331315",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_2.webp",
+        "author": "Dmitriy Bochkov",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/195256527",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_3.webp",
+        "author": "Mark Richman",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/81610042",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_4.webp",
+        "author": "Alan Rockefeller",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/69331315",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_5.webp",
+        "author": "Aaron W.",
+        "license": "CC0 1.0",
+        "source": "https://www.inaturalist.org/observations/379486060",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "figures": [
+      {
+        "role": "illustration",
+        "path": "photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus@1600.webp",
+        "author": "Adrian Benko (Gemini)",
+        "license": "All rights reserved",
+        "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus@1600.webp"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_1.webp",
+        "author": "Alan Rockefeller",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/69331315"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_2.webp",
+        "author": "Dmitriy Bochkov",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/195256527"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_3.webp",
+        "author": "Mark Richman",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/81610042"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_4.webp",
+        "author": "Alan Rockefeller",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/69331315"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Psathyrellaceae/Candolleomyces_candolleanus/Candolleomyces_candolleanus_5.webp",
+        "author": "Aaron W.",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/379486060"
+      }
+    ],
+    "text": {
+      "en": {
+        "description": "A fragile, saprotrophic gilled mushroom that fruits in clusters, scattered groups, or occasionally solitarily on decaying broadleaf wood, buried roots, and woody debris in deciduous forests, parks, gardens, and lawns. Widely distributed and common across Europe and North America, it is also recorded from other temperate regions worldwide.",
+        "cap": "2–8 cm wide (occasionally to 11 cm), hemispherical to rounded-conical when young, expanding to campanulate, broadly convex, or nearly flat at maturity, sometimes with a broad, obtuse umbo and a wavy, irregular, radially splitting margin. Strongly hygrophanous, honey-yellow, ochre, or light tan-brown when moist and fading markedly to pale buff or nearly white as it dries, often retaining a warmer pale ochre centre. The dry, matt surface is smooth or shallowly radially wrinkled, and young caps bear conspicuous white, cottony-membranous partial veil remnants hanging from the margin. Potassium hydroxide (KOH) on the cap cuticle gives a pinkish to lilac-grey or brownish-grey reaction.",
+        "hymenium": "Gills are adnexed to adnate or seceding, narrow, and close to crowded, without deliquescing at maturity. They are whitish at first, turning pale greyish-lilac or pinkish-grey and finally dark chocolate-brown to purplish-brown with a pale edge. Basidia are four-spored. Cheilocystidia are abundant, thin-walled, hyaline, and variable in shape (subcylindric, subutriform, clavate, or saccate), measuring up to about 50 × 15 µm; pleurocystidia are absent.",
+        "stipe": "3–10 cm long (occasionally to 13 cm) and 0.3–0.8 cm thick (occasionally to 1 cm), cylindrical, equal, hollow, and very fragile, snapping easily. The surface is white, smooth and satiny, finely striate or pruinose near the apex and faintly fibrillose-felted toward the base. It typically lacks a persistent ring, though fleeting flocculose remnants of the partial veil may cling loosely in a ring-like zone.",
+        "flesh": "Very thin and fragile, whitish to pale dingy-brown in the cap, unchanging when cut. The odour and taste are mild, faint, and indistinctly mushroomy.",
+        "sporePrint": "Dark purplish-brown to dark chocolate-brown. Basidiospores are smooth, ellipsoid to slightly ovoid with a truncated apex and germ pore, dark brown in KOH, measuring 6.5–9.5 × 3.5–5 µm.",
+        "habitat": "Saprotrophic on decaying broadleaf wood, stumps, buried roots, and woody debris in deciduous woodlands, woodland clearings, parks, gardens, lawns, pastures, and along trails, frequently in urban areas. Fruits in clusters, gregarious groups, or occasionally solitarily from May to November across temperate Europe and North America, and from late autumn into mid-winter or year-round in mild climates.",
+        "uses": "Edible, though of minor culinary value because the fruit bodies are very thin-fleshed, bland, and so fragile that they crumble easily during transport; it is generally regarded as not worthwhile for the table.",
+        "confusion": "Psathyrella piluliformis has a darker chestnut-brown cap, generally smaller fruit bodies, grows in denser clusters directly on broadleaf stumps, and possesses pleurocystidia. Psathyrella leucotephra forms dense tufts on broadleaf wood and develops a distinct, evanescent membranous ring on the stipe. Psathyrella spadiceogrisea is typically more slender and darker brown when moist, fruits earlier in looser groups, and has abundant pleurocystidia. Psathyrella incerta has a paler yellow young cap and smaller spores (6–7.5 × 3.5–4 µm), while Psathyrella hymenocephala has a cinnamon-coloured young cap. Agrocybe praecox has firmer, more resilient flesh, a membranous ring, thick-walled spores, and a tobacco-brown spore print.",
+        "notes": "Long placed in Psathyrella under the synonym Psathyrella candolleana, molecular phylogenetic studies reassigned it to the segregate genus Candolleomyces. Marked variation in robustness and cap coloration across its wide geographic range indicates that the name has historically encompassed a complex of closely related taxa."
+      },
+      "ar": {
+        "description": "فطر رمّي هش ذو صفائح يثمر في عناقيد أو مجموعات متفرقة أو أحيانًا منفردًا على خشب الأشجار عريضة الأوراق المتحلل والجذور المدفونة والمخلفات الخشبية في الغابات النفضية والحدائق العامة والخاصة والمروج. وهو واسع الانتشار وشائع في أوروبا وأمريكا الشمالية، كما سُجل في مناطق معتدلة أخرى حول العالم.",
+        "cap": "القبعة بعرض ٢–٨ سم (وأحيانًا حتى ١١ سم)، نصف كروية إلى مخروطية مستديرة في الصغر، ثم تنبسط لتصبح جرسية أو محدبة عريضة أو شبه مسطحة عند النضج، وأحيانًا ذات نتوء عريض غير حاد وحافة متموجة غير منتظمة تتشقق شعاعيًا. وهي شديدة التغير بالرطوبة، إذ يكون لونها أصفر عسليًا أو مغريًا أو بنيًا فاتحًا مائلًا للصفرة عندما تكون رطبة، وتبهت بوضوح إلى بيج شاحب أو شبه أبيض عند الجفاف، وغالبًا ما تحتفظ بمركز مغري شاحب أدفأ. سطحها الجاف غير اللامع أملس أو مجعد شعاعيًا بشكل ضحل، وتحمل القبعات الفتية بقايا بيضاء واضحة قطنية غشائية من الحجاب الجزئي متدلية من الحافة. يعطي هيدروكسيد البوتاسيوم (KOH) على قشرة القبعة تفاعلًا ورديًا إلى رمادي أرجواني أو رمادي مائل للبني.",
+        "hymenium": "الصفائح متصلة اتصالًا ضيقًا إلى كامل بالساق أو منفصلة عنه، ضيقة، ومتقاربة إلى مكتظة، دون أن تتميع عند النضج. تكون مائلة للأبيض في البداية، ثم تتحول إلى رمادي أرجواني شاحب أو رمادي وردي، وأخيرًا إلى بني شوكولاتي داكن إلى بني أرجواني بحافة شاحبة. الدعاميات رباعية الأبواغ. الكيسيدات الحافية وفيرة ورقيقة الجدار وشفافة ومتغيرة الشكل (شبه أسطوانية أو شبه قارورية أو صولجانية أو كيسية)، وتصل قياساتها إلى نحو ٥٠ × ١٥ ميكرومتر؛ بينما تغيب الكيسيدات الجانبية.",
+        "stipe": "الساق بطول ٣–١٠ سم (وأحيانًا حتى ١٣ سم) وسمك ٠٫٣–٠٫٨ سم (وأحيانًا حتى ١ سم)، أسطوانية ومتساوية السمك ومجوفة وهشة جدًا تنكسر بسهولة. سطحها أبيض أملس حريري، مخطط بدقة أو مغطى بغبار دقيق قرب القمة، وليفي لبادي خفيف نحو القاعدة. وتفتقر عادةً إلى حلقة دائمة، وإن كانت بقايا ندفية سريعة الزوال من الحجاب الجزئي قد تلتصق برخاوة في نطاق يشبه الحلقة.",
+        "flesh": "اللحم رقيق جدًا وهش، مائل للأبيض إلى بني باهت شاحب في القبعة، لا يتغير لونه عند القطع. الرائحة والطعم لطيفان وضعيفان وبطابع فطري غير مميز.",
+        "sporePrint": "طبعة الأبواغ بنية أرجوانية داكنة إلى بنية شوكولاتية داكنة. الأبواغ الدعامية ملساء وإهليلجية إلى بيضوية قليلًا ذات قمة مقطوعة ومسام إنبات، بنية داكنة في KOH، وتقيس ٦٫٥–٩٫٥ × ٣٫٥–٥ ميكرومتر.",
+        "habitat": "فطر رمّي على خشب الأشجار عريضة الأوراق المتحلل وجذوعها المقطوعة والجذور المدفونة والمخلفات الخشبية في الغابات النفضية وفسحات الغابات والحدائق العامة والخاصة والمروج والمراعي وعلى طول الممرات، وكثيرًا ما يوجد في المناطق الحضرية. يثمر في عناقيد أو مجموعات متجاورة أو أحيانًا منفردًا من مايو إلى نوفمبر في أنحاء أوروبا وأمريكا الشمالية المعتدلتين، ومن أواخر الخريف حتى منتصف الشتاء أو على مدار العام في المناخات المعتدلة الدافئة.",
+        "uses": "صالح للأكل، لكنه ذو قيمة غذائية محدودة لأن الأجسام الثمرية رقيقة اللحم جدًا وقليلة النكهة وهشة إلى درجة أنها تتفتت بسهولة أثناء النقل؛ ويُعد عمومًا غير جدير بالجمع للمائدة.",
+        "confusion": "يتميز Psathyrella piluliformis بقبعة بنية كستنائية أغمق وأجسام ثمرية أصغر عمومًا، وينمو في عناقيد أكثر كثافة مباشرة على جذوع الأشجار عريضة الأوراق، كما يمتلك كيسيدات جانبية. ويكوّن Psathyrella leucotephra خصلًا كثيفة على خشب الأشجار عريضة الأوراق ويطوّر حلقة غشائية واضحة سريعة الزوال على الساق. أما Psathyrella spadiceogrisea فيكون عادةً أنحف وأغمق لونًا في البني عندما يكون رطبًا، ويثمر أبكر في مجموعات أكثر تخلخلًا، ويمتلك كيسيدات جانبية وفيرة. ولـ Psathyrella incerta قبعة فتية صفراء أفتح وأبواغ أصغر (٦–٧٫٥ × ٣٫٥–٤ ميكرومتر)، في حين يمتلك Psathyrella hymenocephala قبعة فتية بلون القرفة. أما Agrocybe praecox فله لحم أكثر تماسكًا ومرونة وحلقة غشائية وأبواغ سميكة الجدار وطبعة أبواغ بنية بلون التبغ.",
+        "notes": "بعد أن صُنّف طويلًا ضمن جنس Psathyrella تحت المرادف Psathyrella candolleana، أعادت الدراسات التطورية الجزيئية نقله إلى الجنس المنفصل Candolleomyces. ويشير التباين الملحوظ في متانة الأجسام الثمرية ولون القبعة عبر نطاقه الجغرافي الواسع إلى أن هذا الاسم كان يضم تاريخيًا مركبًا من أصنوفات وثيقة الصلة."
+      },
+      "bg": {
+        "description": "Крехка сапротрофна ламелна гъба, която плододава на снопчета, на разпръснати групи или по-рядко единично върху гниеща широколистна дървесина, заровени корени и дървесни остатъци в широколистни гори, паркове, градини и тревни площи. Широко разпространена и обичайна в Европа и Северна Америка, тя се среща и в други умерени райони по света.",
+        "cap": "Гуглата е 2–8 см широка (понякога до 11 см), полусферична до закръглено конична в младост, по-късно се разтваря до звънчевидна, широко изпъкнала или почти плоска при зрялост, понякога с широка, тъпа гърбица и вълнообразен, неправилен, радиално нацепващ се ръб. Силно хигрофанна е — меденожълта, охрена или светло жълтеникавокафява при влажно време, като при изсъхване избледнява рязко до бледокремава или почти бяла, често запазвайки по-топъл бледоохрен център. Сухата, матова повърхност е гладка или плитко радиално набръчкана, а младите гугли носят ясно забележими бели, памуковидни до ципести остатъци от частичното покривало, висящи по ръба. Калиевата основа (KOH) върху кожицата на гуглата дава розова до лилавосива или кафеникавосива реакция.",
+        "hymenium": "Ламелите са тясно прираснали до прираснали или отделящи се, тесни и гъсти до много гъсти, без да се втечняват при узряване. Отначало са белезникави, след това стават бледо сивкаволилави или розовосиви и накрая тъмно шоколадовокафяви до пурпурнокафяви със светъл ръб. Базидиите са четириспорови. Хейлоцистидиите са изобилни, тънкостенни, безцветни и променливи по форма (почти цилиндрични, почти мехуровидни, бухалковидни или торбовидни), с размери до около 50 × 15 µm; плевроцистидии липсват.",
+        "stipe": "Пънчето е високо 3–10 см (понякога до 13 см) и дебело 0,3–0,8 см (понякога до 1 см), цилиндрично, равно, кухо и много крехко, чупещо се лесно. Повърхността е бяла, гладка и копринено лъскава, фино набраздена или напрашена близо до върха и слабо влакнесто-мъхеста към основата. Обикновено липсва траен пръстен, макар че нетрайни парцалести остатъци от частичното покривало могат да полепват хлабаво в пръстеновидна зона.",
+        "flesh": "Месото е много тънко и крехко, белезникаво до бледо мръснокафяво в гуглата, без да променя цвета си при разрез. Миризмата и вкусът са меки, слаби и неясно гъбени.",
+        "sporePrint": "Споровият прашец е тъмно пурпурнокафяв до тъмно шоколадовокафяв. Базидиоспорите са гладки, елипсовидни до леко яйцевидни с отсечен връх и кълнителна пора, тъмнокафяви в KOH, с размери 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Сапротрофен вид върху гниеща широколистна дървесина, пънове, заровени корени и дървесни остатъци в широколистни гори, горски поляни, паркове, градини, тревни площи, пасища и покрай пътеки, често и в градски райони. Плододава на снопчета, на групи или понякога единично от май до ноември в умерените части на Европа и Северна Америка, а в райони с мек климат — от късна есен до средата на зимата или целогодишно.",
+        "uses": "Ядлива, макар и с незначителна кулинарна стойност, тъй като плодните тела са с много тънко месо, безвкусни и толкова крехки, че лесно се разпадат при пренасяне; като цяло не се смята за заслужаваща събиране.",
+        "confusion": "Psathyrella piluliformis има по-тъмна кестенявокафява гугла, като цяло по-дребни плодни тела, расте на по-гъсти снопчета директно върху широколистни пънове и притежава плевроцистидии. Psathyrella leucotephra образува гъсти туфи върху широколистна дървесина и развива ясен, бързо изчезващ ципест пръстен на пънчето. Psathyrella spadiceogrisea обикновено е по-стройна и по-тъмнокафява при влажно време, плододава по-рано на по-рехави групи и има изобилни плевроцистидии. Psathyrella incerta има по-бледожълта млада гугла и по-дребни спори (6–7,5 × 3,5–4 µm), докато Psathyrella hymenocephala има канеленооцветена млада гугла. Agrocybe praecox има по-плътно и по-еластично месо, ципест пръстен, дебелостенни спори и тютюневокафяв споров прашец.",
+        "notes": "Дълго време причислявана към род Psathyrella под синонима Psathyrella candolleana, молекулярно-филогенетичните изследвания я прехвърлиха в самостоятелния род Candolleomyces. Забележимото разнообразие в едрината и оцветяването на гуглата в рамките на широкия ѝ ареал показва, че това име исторически е обхващало комплекс от близкородствени таксони."
+      },
+      "cs": {
+        "description": "Křehká saprotrofní lupenatá houba, která plodí v trsech, roztroušených skupinách nebo ojediněle jednotlivě na tlejícím dřevě listnáčů, zanořených kořenech a dřevních zbytcích v listnatých lesích, parcích, zahradách a na trávnících. Je široce rozšířená a hojná v celé Evropě a Severní Americe a je doložena i z dalších oblastí mírného pásma po celém světě.",
+        "cap": "Široký 2–8 cm (ojediněle až 11 cm), v mládí polokulovitý až zaobleně kuželovitý, v dospělosti zvoncovitý, široce sklenutý až téměř plochý, někdy se širokým tupým hrbolem a zvlněným, nepravidelným, paprsčitě se roztrhávajícím okrajem. Výrazně hygrofánní, za vlhka medově žlutý, okrový nebo světle žlutohnědý, za sucha zřetelně bledne do světle krémově okrové až téměř bílé barvy, přičemž si často uchovává teplejší bledě okrový střed. Suchý matný povrch je hladký nebo mělce paprsčitě vrásčitý a mladé klobouky nesou nápadné bílé vatovitě blanité zbytky částečného závoje (vela) visící z okraje. Hydroxid draselný (KOH) na pokožce klobouku dává narůžovělou až lila šedou nebo hnědošedou reakci.",
+        "hymenium": "Lupeny jsou úzce připojené až přirostlé nebo oddělující se, úzké, husté až velmi husté a v dospělosti se nerozplývají. Zpočátku jsou bělavé, později bledě šedolila nebo růžovošedé a nakonec tmavě čokoládově hnědé až purpurově hnědé se světlým ostřím. Bazidie jsou čtyřvýtrusé. Cheilocystidy jsou hojné, tenkostěnné, hyalinní a tvarově proměnlivé (téměř válcovité, téměř lahvicovité, kyjovité nebo vakovité), velké přibližně do 50 × 15 µm; pleurocystidy chybějí.",
+        "stipe": "Dlouhý 3–10 cm (ojediněle až 13 cm) a tlustý 0,3–0,8 cm (ojediněle až 1 cm), válcovitý, stejně tlustý, dutý a velmi křehký, snadno se láme. Povrch je bílý, hladký a hedvábně lesklý, u vrcholu jemně rýhovaný nebo ojíněný a směrem k bázi slabě vláknitě plstnatý. Obvykle nemá trvalý prsten, i když pomíjivé vločkovité zbytky částečného závoje mohou volně ulpívat v prstencovité zóně.",
+        "flesh": "Velmi tenká a křehká, bělavá až bledě špinavě hnědavá v klobouku, na řezu neměnná. Vůně a chuť jsou mírné, slabé a nevýrazně houbové.",
+        "sporePrint": "Tmavě purpurově hnědý až tmavě čokoládově hnědý. Bazidiospory jsou hladké, elipsoidní až mírně vejčité s uťatým vrcholem a klíčním pórem, v KOH tmavě hnědé, o rozměrech 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrofní na tlejícím dřevě listnáčů, pařezech, zanořených kořenech a dřevních zbytcích v listnatých lesích, na lesních světlinách, v parcích, zahradách, na trávnících, pastvinách a podél cest, často i v městském prostředí. Plodí v trsech, početných skupinách nebo ojediněle jednotlivě od května do listopadu v mírném pásmu Evropy a Severní Ameriky a od pozdního podzimu do poloviny zimy nebo celoročně v mírném klimatu.",
+        "uses": "Jedlá, avšak kulinářsky málo hodnotná, protože plodnice jsou velmi tenkomasé, chuťově nevýrazné a natolik křehké, že se při přepravě snadno drolí; pro kuchyňské využití se obecně nepovažuje za přínosnou.",
+        "confusion": "Psathyrella piluliformis má tmavší kaštanově hnědý klobouk, zpravidla menší plodnice, roste v hustších trsech přímo na pařezech listnáčů a má pleurocystidy. Psathyrella leucotephra tvoří husté trsy na dřevě listnáčů a na třeni vytváří zřetelný, pomíjivý blanitý prsten. Psathyrella spadiceogrisea je obvykle štíhlejší a za vlhka tmavěji hnědá, plodí dříve ve volnějších skupinách a má hojné pleurocystidy. Psathyrella incerta má v mládí bleději žlutý klobouk a menší výtrusy (6–7,5 × 3,5–4 µm), zatímco Psathyrella hymenocephala má v mládí skořicově zbarvený klobouk. Agrocybe praecox má pevnější, pružnější dužninu, blanitý prsten, tlustostěnné výtrusy a tabákově hnědý výtrusný prach.",
+        "notes": "Dlouho byla řazena do rodu Psathyrella pod synonymem Psathyrella candolleana, než ji molekulárně-fylogenetické studie přeřadily do samostatného rodu Candolleomyces. Výrazná proměnlivost v robustnosti a zbarvení klobouku napříč jejím širokým geografickým areálem naznačuje, že toto jméno historicky zahrnovalo komplex blízce příbuzných taxonů."
+      },
+      "da": {
+        "description": "En skør, saprotrof bladsvamp, der danner frugtlegemer i knipper, spredte grupper eller lejlighedsvis enkeltvis på rådnende løvtræ, nedgravede rødder og trærester i løvskove, parker, haver og græsplæner. Den er vidt udbredt og almindelig i hele Europa og Nordamerika og er også registreret i andre tempererede egne verden over.",
+        "cap": "2–8 cm bred (lejlighedsvis op til 11 cm), som ung halvkugleformet til afrundet kegleformet, senere udbredende sig til klokkeformet, bredt hvælvet eller næsten flad, undertiden med en bred, stump pukkel og en bølget, uregelmæssig, radiært opsprækkende rand. Stærkt hygrofan, i fugtig tilstand honninggul, okkerfarvet eller lys gulbrun og ved udtørring tydeligt afblegende til bleg sæmsklæderfarvet eller næsten hvid, ofte med en varmere bleg okkerfarvet midte. Den tørre, matte overflade er glat eller svagt radiært rynket, og unge hatte bærer iøjnefaldende hvide, vattede til hindede rester af det partielle svøb hængende fra randen. Kaliumhydroxid (KOH) på hathuden giver en rosaagtig til lilagrå eller brungrå reaktion.",
+        "hymenium": "Lamellerne er smalt tilheftede til tilvoksede eller løsnende, smalle og tætte til meget tætte, uden at flyde hen ved modenhed. De er først hvidlige, bliver blegt grålilla eller rosagrå og til sidst mørkt chokoladebrune til purpurbrune med bleg æg. Basidierne er firesporede. Cheilocystiderne er talrige, tyndvæggede, hyaline og variable i form (næsten cylindriske, næsten sækformet indsnørede, kølleformede eller sækformede) og måler op til ca. 50 × 15 µm; pleurocystider mangler.",
+        "stipe": "3–10 cm lang (lejlighedsvis op til 13 cm) og 0,3–0,8 cm tyk (lejlighedsvis op til 1 cm), cylindrisk, jævntyk, hul og meget skør, så den let knækker. Overfladen er hvid, glat og silkeglinsende, fint stribet eller dugget nær toppen og svagt trevlet-filtet mod basis. Den mangler typisk en blivende ring, selvom flygtige fnuggede rester af det partielle svøb kan sidde løst i en ringagtig zone.",
+        "flesh": "Meget tyndt og skørt, hvidligt til blegt smudsigt brunt i hatten, uden farveændring ved gennemskæring. Lugt og smag er milde, svage og ubestemmeligt svampeagtige.",
+        "sporePrint": "Mørkt purpurbrunt til mørkt chokoladebrunt. Basidiesporerne er glatte, ellipsoidiske til svagt ægformede med afskåret spids og spirepore, mørkebrune i KOH, 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrof på rådnende løvtræ, stubbe, nedgravede rødder og trærester i løvskove, skovlysninger, parker, haver, græsplæner, græsmarker og langs stier, ofte i byområder. Danner frugtlegemer i knipper, selskabelige grupper eller lejlighedsvis enkeltvis fra maj til november i tempererede dele af Europa og Nordamerika samt fra senefterår til midvinter eller året rundt i milde klimaer.",
+        "uses": "Spiselig, men af ringe kulinarisk værdi, fordi frugtlegemerne er meget tyndkødede, smagssvage og så skøre, at de let smuldrer under transport; den anses generelt ikke for at være værd at samle til madlavning.",
+        "confusion": "Psathyrella piluliformis har en mørkere kastanjebrun hat, generelt mindre frugtlegemer, vokser i tættere knipper direkte på løvtræsstubbe og har pleurocystider. Psathyrella leucotephra danner tætte tuer på løvtræ og udvikler en tydelig, men flygtig hindet ring på stokken. Psathyrella spadiceogrisea er typisk slankere og mørkere brun i fugtig tilstand, fremkommer tidligere i løsere grupper og har talrige pleurocystider. Psathyrella incerta har en lysere gul ung hat og mindre sporer (6–7,5 × 3,5–4 µm), mens Psathyrella hymenocephala har en kanelfarvet ung hat. Agrocybe praecox har fastere, mere sejt kød, en hindet ring, tykvæggede sporer og et tobaksbrunt sporeaftryk.",
+        "notes": "Efter længe at have været placeret i Psathyrella under synonymet Psathyrella candolleana har molekylære fylogenetiske studier overført den til den udskilte slægt Candolleomyces. Tydelig variation i størrelse og hatfarve på tværs af det store udbredelsesområde tyder på, at navnet historisk har omfattet et kompleks af nært beslægtede taxa."
+      },
+      "de": {
+        "description": "Ein zerbrechlicher, saprotropher Lamellenpilz, der büschelig, in lockeren Gruppen oder gelegentlich einzeln auf verrottendem Laubholz, vergrabenen Wurzeln und Holzresten in Laubwäldern, Parks, Gärten und auf Rasenflächen fruktifiziert. Er ist in ganz Europa und Nordamerika weit verbreitet und häufig und wird auch aus anderen gemäßigten Regionen weltweit nachgewiesen.",
+        "cap": "2–8 cm breit (gelegentlich bis 11 cm), jung halbkugelig bis abgerundet kegelig, im Alter glockig, breit gewölbt bis nahezu flach ausgebreitet, zuweilen mit breitem, stumpfem Buckel und welligem, unregelmäßigem, radial einreißendem Rand. Stark hygrophan, feucht honiggelb, ockerfarben oder hell gelbbraun und beim Abtrocknen deutlich zu blass lederfarben oder fast weiß ausblassend, wobei die Mitte oft wärmer blassocker bleibt. Die trockene, matte Oberfläche ist glatt oder seicht radial runzelig, und junge Hüte tragen auffällige weiße, watteartig-häutige Reste des Teilvelums, die vom Rand herabhängen. Kaliumhydroxid (KOH) ergibt auf der Huthaut eine rosafarbene bis lilagraue oder bräunlichgraue Reaktion.",
+        "hymenium": "Die Lamellen sind schmal angeheftet bis angewachsen oder sich vom Stiel lösend, schmal und gedrängt bis sehr gedrängt, ohne bei Reife zu zerfließen. Anfangs sind sie weißlich, verfärben sich dann blass graulila oder rosagrau und schließlich dunkel schokoladenbraun bis purpurbraun mit heller Schneide. Die Basidien sind viersporig. Cheilozystiden sind zahlreich, dünnwandig, hyalin und vielgestaltig (fast zylindrisch, fast schlauchförmig, keulig oder sackförmig) und messen bis etwa 50 × 15 µm; Pleurozystiden fehlen.",
+        "stipe": "3–10 cm lang (gelegentlich bis 13 cm) und 0,3–0,8 cm dick (gelegentlich bis 1 cm), zylindrisch, gleichdick, hohl und sehr zerbrechlich, sodass er leicht bricht. Die Oberfläche ist weiß, glatt und seidig glänzend, an der Spitze fein gerieft oder bereift und zur Basis hin schwach faserig-filzig. Ein bleibender Ring fehlt in der Regel, doch können vergängliche, flockige Reste des Teilvelums lose in einer ringartigen Zone haften.",
+        "flesh": "Sehr dünn und zerbrechlich, weißlich bis blass schmutzigbraun im Hut, im Schnitt unveränderlich. Geruch und Geschmack sind mild, schwach und unauffällig pilzig.",
+        "sporePrint": "Dunkel purpurbraun bis dunkel schokoladenbraun. Die Basidiosporen sind glatt, ellipsoid bis leicht eiförmig mit abgestutztem Scheitel und Keimporus, in KOH dunkelbraun, und messen 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotroph auf verrottendem Laubholz, Stümpfen, vergrabenen Wurzeln und Holzresten in Laubwäldern, auf Waldlichtungen, in Parks, Gärten, auf Rasenflächen, Weiden und entlang von Wegen, häufig auch im urbanen Raum. Fruktifiziert büschelig, gesellig oder gelegentlich einzeln von Mai bis November im gemäßigten Europa und Nordamerika sowie vom Spätherbst bis in den Mittwinter oder ganzjährig in milden Klimazonen.",
+        "uses": "Essbar, jedoch von geringem kulinarischem Wert, da die Fruchtkörper sehr dünnfleischig, fad und so zerbrechlich sind, dass sie beim Transport leicht zerbröseln; für die Küche gilt die Art allgemein als nicht lohnend.",
+        "confusion": "Psathyrella piluliformis hat einen dunkler kastanienbraunen Hut, meist kleinere Fruchtkörper, wächst in dichteren Büscheln direkt an Laubholzstümpfen und besitzt Pleurozystiden. Psathyrella leucotephra bildet dichte Büschel auf Laubholz und entwickelt einen deutlichen, vergänglichen häutigen Ring am Stiel. Psathyrella spadiceogrisea ist meist schlanker und feucht dunkler braun, fruktifiziert früher in lockereren Gruppen und besitzt zahlreiche Pleurozystiden. Psathyrella incerta hat jung einen blasser gelben Hut und kleinere Sporen (6–7,5 × 3,5–4 µm), während Psathyrella hymenocephala jung einen zimtfarbenen Hut aufweist. Agrocybe praecox hat festeres, elastischeres Fleisch, einen häutigen Ring, dickwandige Sporen und ein tabakbraunes Sporenpulver.",
+        "notes": "Lange Zeit unter dem Synonym Psathyrella candolleana in die Gattung Psathyrella gestellt, wurde die Art durch molekularphylogenetische Untersuchungen der abgetrennten Gattung Candolleomyces zugeordnet. Die deutliche Variabilität in Wuchsform und Hutfarbe über ihr weites geografisches Verbreitungsgebiet hinweg deutet darauf hin, dass der Name historisch einen Komplex eng verwandter Taxa umfasste."
+      },
+      "es": {
+        "description": "Seta laminar frágil y saprótrofa que fructifica en racimos, grupos dispersos o en ocasiones de forma solitaria sobre madera de frondosas en descomposición, raíces enterradas y restos leñosos en bosques caducifolios, parques, jardines y céspedes. Ampliamente distribuida y común en toda Europa y Norteamérica, también se cita en otras regiones templadas del mundo.",
+        "cap": "De 2–8 cm de diámetro (ocasionalmente hasta 11 cm), hemisférico a cónico-redondeado de joven, abriéndose a campanulado, ampliamente convexo o casi plano en la madurez, a veces con un mamelón ancho y obtuso y un margen ondulado, irregular y que se fisura radialmente. Fuertemente higrófano, amarillo miel, ocre o pardo leonado claro en tiempo húmedo, palideciendo notablemente al secarse hasta ante pálido o casi blanco, conservando a menudo un centro ocre pálido más cálido. La superficie seca y mate es lisa o someramente arrugada de forma radial, y los sombreros jóvenes presentan conspicuos restos blancos, algodonoso-membranosos, del velo parcial colgando del margen. El hidróxido potásico (KOH) sobre la cutícula del sombrero produce una reacción de rosada a gris liláceo o gris parduzco.",
+        "hymenium": "Láminas estrechamente adnatas a adnatas o separándose del pie, estrechas y apretadas a muy apretadas, sin delicuescencia en la madurez. Inicialmente blanquecinas, viran a gris liláceo pálido o gris rosado y finalmente a pardo chocolate oscuro o pardo purpúreo con la arista pálida. Basidios tetraspóricos. Queilocistidios abundantes, de pared fina, hialinos y de forma variable (subcilíndricos, subutriformes, claviformes o saciformes), de hasta unos 50 × 15 µm; pleurocistidios ausentes.",
+        "stipe": "De 3–10 cm de longitud (ocasionalmente hasta 13 cm) y 0,3–0,8 cm de grosor (ocasionalmente hasta 1 cm), cilíndrico, igual, hueco y muy frágil, quebradizo con facilidad. La superficie es blanca, lisa y satinada, finamente estriada o pruinosa cerca del ápice y débilmente fibrilloso-afieltrada hacia la base. Carece normalmente de anillo persistente, aunque restos floconosos fugaces del velo parcial pueden adherirse laxamente formando una zona anular.",
+        "flesh": "Muy delgada y frágil, blanquecina a pardo sucio pálido en el sombrero, inmutable al corte. El olor y el sabor son suaves, débiles e indistintamente fúngicos.",
+        "sporePrint": "Pardo purpúreo oscuro a pardo chocolate oscuro. Basidiosporas lisas, elipsoidales a ligeramente ovoides con ápice truncado y poro germinativo, pardo oscuras en KOH, de 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprótrofa sobre madera de frondosas en descomposición, tocones, raíces enterradas y restos leñosos en bosques caducifolios, claros de bosque, parques, jardines, céspedes, pastizales y bordes de caminos, con frecuencia en zonas urbanas. Fructifica en racimos, grupos gregarios u ocasionalmente solitaria de mayo a noviembre en la Europa y Norteamérica templadas, y desde finales de otoño hasta mediados de invierno o durante todo el año en climas suaves.",
+        "uses": "Comestible, aunque de escaso valor culinario porque los carpóforos son muy delgados de carne, insípidos y tan frágiles que se desmenuzan fácilmente durante el transporte; por lo general se considera poco aprovechable para la mesa.",
+        "confusion": "Psathyrella piluliformis presenta un sombrero pardo castaño más oscuro, carpóforos por lo general más pequeños, crece en racimos más densos directamente sobre tocones de frondosas y posee pleurocistidios. Psathyrella leucotephra forma densos fascículos sobre madera de frondosas y desarrolla un anillo membranoso bien definido pero fugaz en el pie. Psathyrella spadiceogrisea suele ser más esbelta y de un pardo más oscuro en húmedo, fructifica antes en grupos más laxos y cuenta con abundantes pleurocistidios. Psathyrella incerta tiene el sombrero joven de un amarillo más pálido y esporas más pequeñas (6–7,5 × 3,5–4 µm), mientras que Psathyrella hymenocephala presenta un sombrero joven de color canela. Agrocybe praecox tiene la carne más firme y elástica, un anillo membranoso, esporas de pared gruesa y esporada pardo tabaco.",
+        "notes": "Incluida durante largo tiempo en Psathyrella bajo el sinónimo Psathyrella candolleana, los estudios de filogenia molecular la reasignaron al género segregado Candolleomyces. La marcada variación en robustez y coloración del sombrero a lo largo de su amplia distribución geográfica indica que el nombre ha abarcado históricamente un complejo de taxones estrechamente emparentados."
+      },
+      "et": {
+        "description": "Habras saprotroofne lehikseen, mis moodustab viljakehi kimpudena, hajusate rühmadena või vahel üksikult kõduneval lehtpuupuidul, mullas peituvatel juurtel ja puidujäänustel lehtmetsades, parkides, aedades ja muruplatsidel. See on laialt levinud ja tavaline kogu Euroopas ja Põhja-Ameerikas ning seda on leitud ka teistest parasvöötme piirkondadest üle maailma.",
+        "cap": "2–8 cm lai (harva kuni 11 cm), noorelt poolkerajas kuni ümaralt koonusjas, valmides laienedes kellukjaks, laialt kumeraks või peaaegu lamedaks, vahel laia tömbi kühmuga ning lainelise, ebakorrapärase, radiaalselt lõheneva servaga. Tugevalt hügrofaanne: niiskena meekollane, ookerjas või helepruun, kuivades tugevalt kahvatuv kahvatubeežiks või peaaegu valgeks, kusjuures keskosa säilitab sageli soojema kahvatuookerja tooni. Kuiv matt pind on sile või madalalt radiaalselt kurruline ning noortel kübaratel ripuvad serva küljes silmatorkavad valged, vatjalt kilejad osalise loori jäänused. Kaaliumhüdroksiid (KOH) annab kübaranahal roosaka kuni lillakashalli või pruunikashalli reaktsiooni.",
+        "hymenium": "Eoslehed on kitsalt külge kasvanud kuni külge kasvanud või eralduvad, kitsad ja tihedad kuni väga tihedad ega veeldu valmides. Esialgu on need valkjad, muutuvad kahvatuks hallikaslillaks või roosakashalliks ning lõpuks tumedaks šokolaadipruuniks kuni purpurpruuniks, heleda servaga. Basiidiumid on neljaeosega. Heilotsüstiidid on rohkearvulised, õhukeseseinalised, värvitud ja vahelduva kujuga (peaaegu silinderjad, peaaegu kotjalt ahenenud, nuiakujulised või kotjad), mõõtmetega kuni umbes 50 × 15 µm; pleurotsüstiidid puuduvad.",
+        "stipe": "3–10 cm pikk (harva kuni 13 cm) ja 0,3–0,8 cm jäme (harva kuni 1 cm), silinderjas, ühtlase jämedusega, õõnes ja väga habras, murdudes kergesti. Pind on valge, sile ja siidja läikega, tipuosas peenelt triibuline või härmatisega ning aluse suunas nõrgalt kiulis-viltjas. Püsiv rõngas tavaliselt puudub, kuigi osalise loori kaduvad helbelised jäänused võivad rõngataolises vööndis lõdvalt külge jääda.",
+        "flesh": "Väga õhuke ja habras, kübaras valkjas kuni kahvatu määrdunudpruun, lõikamisel värvust ei muuda. Lõhn ja maitse on mahedad, nõrgad ja ebamääraselt seenelised.",
+        "sporePrint": "Tumepurpurpruun kuni tumešokolaadipruun. Basidioeosed on siledad, ellipsoidjad kuni nõrgalt munajad, tömbi tipu ja idupooriga, KOH-lahuses tumepruunid, mõõtmetega 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotroofne kõduneval lehtpuupuidul, kändudel, mullas peituvatel juurtel ja puidujäänustel lehtmetsades, lagendikel, parkides, aedades, muruplatsidel, karjamaadel ja radade ääres, sageli ka linnaaladel. Viljub kimpudena, tihedate rühmadena või vahel üksikult maist novembrini parasvöötme Euroopas ja Põhja-Ameerikas ning pehme kliimaga aladel hilissügisest kesktalveni või aastaringselt.",
+        "uses": "Söödav, kuid vähese kulinaarse väärtusega, sest viljakehad on väga õhukese seenelihaga, maheda maitsega ja nii haprad, et murenevad transportimisel kergesti; üldiselt ei peeta seda korjamist väärivaks.",
+        "confusion": "Psathyrella piluliformis on tumedama kastanpruuni kübaraga, üldiselt väiksemate viljakehadega, kasvab tihedamate kimpudena otse lehtpuukändudel ja sellel on pleurotsüstiidid. Psathyrella leucotephra moodustab lehtpuupuidul tihedaid puhmikuid ja arendab jalale selge, kaduva kileja rõnga. Psathyrella spadiceogrisea on tavaliselt saledam ja niiskena tumepruunim, ilmub varem hõredamate rühmadena ning sellel on rohkelt pleurotsüstiide. Psathyrella incerta eristub kahvatukollasema noore kübara ja väiksemate eoste (6–7,5 × 3,5–4 µm) poolest, samas kui Psathyrella hymenocephala noor kübar on kaneelipruun. Agrocybe praecox on tugevama ja sitkema seenelihaga, kileja rõngaga, paksuseinaliste eoste ja tubakapruuni eosetolmuga.",
+        "notes": "Pikka aega paigutati liik sünonüümi Psathyrella candolleana all perekonda Psathyrella, kuid molekulaarfülogeneetilised uuringud viisid selle eraldatud perekonda Candolleomyces. Märgatav varieeruvus viljakehade kogukuses ja kübara värvuses laial levialal viitab sellele, et see nimi on ajalooliselt hõlmanud lähedalt suguluses olevate taksonite kompleksi."
+      },
+      "fa": {
+        "description": "قارچی تیغه‌دار، شکننده و ساپروتروف است که به صورت دسته‌ای، در گروه‌های پراکنده یا گاهی منفرد بر روی چوب‌های پوسیدهٔ درختان پهن‌برگ، ریشه‌های مدفون و بقایای چوبی در جنگل‌های برگ‌ریز، پارک‌ها، باغ‌ها و چمنزارها میوه می‌دهد. در سراسر اروپا و آمریکای شمالی گسترده و رایج است و از دیگر مناطق معتدل جهان نیز گزارش شده است.",
+        "cap": "کلاهک ۲–۸ سانتی‌متر پهنا دارد (گاهی تا ۱۱ سانتی‌متر)؛ در جوانی نیم‌کروی تا مخروطیِ گرد است و با بلوغ به شکل زنگی، پهنِ محدب یا تقریباً مسطح باز می‌شود و گاهی برجستگی میانیِ پهن و کند و لبه‌ای موج‌دار، نامنظم و دارای شکاف‌های شعاعی دارد. به شدت رطوبت‌پذیر (هیگروفان) است؛ در حالت مرطوب زرد عسلی، اُخرایی یا قهوه‌ایِ نخودی روشن است و با خشک شدن به طور محسوسی به نخودی کم‌رنگ یا تقریباً سفید رنگ می‌بازد، در حالی که اغلب مرکز اُخراییِ کم‌رنگ و گرم‌تری را حفظ می‌کند. سطح خشک و مات آن صاف یا به صورت کم‌عمق به شکل شعاعی چروکیده است و کلاهک‌های جوان بقایای سفید و پنبه‌ای-غشاییِ آشکاری از پردهٔ جزئی دارند که از لبه آویزان است. هیدروکسید پتاسیم (KOH) روی پوستک کلاهک واکنش صورتی تا خاکستریِ یاسی یا خاکستریِ مایل به قهوه‌ای می‌دهد.",
+        "hymenium": "تیغه‌ها چسبیدهٔ باریک تا چسبیده یا جداشونده، باریک و نزدیک به هم تا متراکم هستند و در زمان بلوغ آبکی و ذوب نمی‌شوند. در ابتدا سفیدرنگ‌اند، سپس به خاکستریِ یاسیِ کم‌رنگ یا خاکستریِ صورتی و در نهایت به قهوه‌ای شکلاتی تیره تا قهوه‌ای ارغوانی با لبهٔ کم‌رنگ تغییر رنگ می‌دهند. بازیدی‌ها چهارهاگی هستند. کیلوسستیدها فراوان، نازک‌دیواره، بی‌رنگ و از نظر شکل متغیرند (نیمه‌استوانه‌ای، نیمه‌مَشکی، چماقی یا کیسه‌ای) و اندازه‌ای تا حدود ۵۰ × ۱۵ میکرومتر دارند؛ پلوروسستیدها وجود ندارند.",
+        "stipe": "ساقه ۳–۱۰ سانتی‌متر طول (گاهی تا ۱۳ سانتی‌متر) و ۰٫۳–۰٫۸ سانتی‌متر ضخامت (گاهی تا ۱ سانتی‌متر) دارد؛ استوانه‌ای، یکنواخت، توخالی و بسیار شکننده است و به آسانی می‌شکند. سطح آن سفید، صاف و ساتنی، در نزدیکی رأس به ظرافت شیاردار یا آردآلود و به سمت قاعده اندکی رشته‌ای-نمدی است. معمولاً فاقد حلقهٔ پایدار است، هرچند بقایای کرک‌مانند و ناپایدار پردهٔ جزئی ممکن است به صورت سست در ناحیه‌ای حلقه‌مانند بچسبند.",
+        "flesh": "گوشت بسیار نازک و شکننده، سفیدرنگ تا قهوه‌ایِ کدر و کم‌رنگ در کلاهک است و هنگام برش تغییر رنگ نمی‌دهد. بو و طعم آن ملایم، ضعیف و با حالتی قارچی و نامشخص است.",
+        "sporePrint": "نقش هاگ قهوه‌ای ارغوانی تیره تا قهوه‌ای شکلاتی تیره است. بازیدیوهاگ‌ها صاف، بیضوی تا اندکی تخم‌مرغی با رأس بریده و روزنهٔ جوانه‌زنی هستند، در KOH قهوه‌ای تیره می‌شوند و ۶٫۵–۹٫۵ × ۳٫۵–۵ میکرومتر اندازه دارند.",
+        "habitat": "ساپروتروف بر روی چوب‌های پوسیدهٔ درختان پهن‌برگ، کنده‌ها، ریشه‌های مدفون و بقایای چوبی در جنگل‌های برگ‌ریز، فضاهای باز جنگلی، پارک‌ها، باغ‌ها، چمنزارها، چراگاه‌ها و در امتداد مسیرها و اغلب در مناطق شهری رشد می‌کند. در سراسر مناطق معتدل اروپا و آمریکای شمالی از مه تا نوامبر و در اقلیم‌های معتدل و ملایم از اواخر پاییز تا میانهٔ زمستان یا در طول سال به صورت دسته‌ای، در گروه‌های انبوه یا گاهی منفرد میوه می‌دهد.",
+        "uses": "خوراکی است، اما ارزش آشپزی ناچیزی دارد زیرا اندام‌های بارده بسیار کم‌گوشت، بی‌مزه و آن‌قدر شکننده‌اند که هنگام جابه‌جایی به آسانی خرد می‌شوند؛ به طور کلی ارزش جمع‌آوری برای مصرف خوراکی ندارد.",
+        "confusion": "گونهٔ Psathyrella piluliformis کلاهکی به رنگ قهوه‌ایِ بلوطی تیره‌تر و عموماً اندام‌های باردهٔ کوچک‌تری دارد، در دسته‌های متراکم‌تر مستقیماً روی کنده‌های پهن‌برگ می‌روید و دارای پلوروسستید است. گونهٔ Psathyrella leucotephra دسته‌های متراکمی روی چوب پهن‌برگ تشکیل می‌دهد و حلقه‌ای غشایی، مشخص و زودگذر روی ساقه ایجاد می‌کند. گونهٔ Psathyrella spadiceogrisea معمولاً باریک‌تر است و در حالت مرطوب قهوه‌ای تیره‌تری دارد، زودتر و در گروه‌های پراکنده‌تر میوه می‌دهد و پلوروسستیدهای فراوانی دارد. گونهٔ Psathyrella incerta کلاهک جوان زرد کم‌رنگ‌تر و هاگ‌های کوچک‌تری (۶–۷٫۵ × ۳٫۵–۴ میکرومتر) دارد، در حالی که Psathyrella hymenocephala کلاهک جوانی به رنگ دارچینی دارد. گونهٔ Agrocybe praecox گوشتی سفت‌تر و مقاوم‌تر، حلقه‌ای غشایی، هاگ‌های ضخیم‌دیواره و نقش هاگ قهوه‌ایِ تنباکویی دارد.",
+        "notes": "این گونه برای مدت طولانی تحت مترادف Psathyrella candolleana در جنس Psathyrella قرار داشت، اما مطالعات تبارزایی مولکولی آن را به جنس مجزای Candolleomyces منتقل کردند. تنوع چشمگیر در استحکام اندام بارده و رنگ کلاهک در سراسر گسترهٔ جغرافیایی وسیع آن نشان می‌دهد که این نام در طول تاریخ مجموعه‌ای از آرایه‌های بسیار خویشاوند را در بر می‌گرفته است."
+      },
+      "fi": {
+        "description": "Hauras, lahottajana elävä helttasieni, joka muodostaa itiöemiä tuppaina, hajaryhminä tai toisinaan yksittäin lahoavalla lehtipuulla, maahan hautautuneilla juurilla ja puujätteellä lehtimetsissä, puistoissa, puutarhoissa ja nurmikoilla. Se on laajalle levinnyt ja yleinen Euroopassa ja Pohjois-Amerikassa, ja sitä on havaittu myös muilla maapallon lauhkeilla vyöhykkeillä.",
+        "cap": "2–8 cm leveä (toisinaan jopa 11 cm), nuorena puolipallomainen tai pyöreän kartiomainen, vanhetessaan kellomaiseksi, leveän kuperaksi tai lähes laakeaksi laajeneva; joskus leveä, tylppä nipukka ja aaltoileva, epäsäännöllinen, säteittäisesti halkeileva reuna. Voimakkaasti kosteusmuuntuva: kosteana hunajankeltainen, okranvärinen tai vaalean kellanruskea ja kuivuessaan selvästi haalistuva vaalean säämiskänväriseksi tai lähes valkoiseksi, keskusta jää usein lämpimämmän vaaleanokran sävyiseksi. Kuiva, mattapintainen lakki on sileä tai matalasti säteittäisryppyinen, ja nuorten lakkien reunasta riippuu selviä valkoisia, pumpulimaisen kalvomaisia osittaissuojuksen jäänteitä. Kaliumhydroksidi (KOH) antaa lakin pintakelmuun vaaleanpunertavan, liilanharmaan tai ruskehtavanharmaan reaktion.",
+        "hymenium": "Heltat ovat kapealti kolotyviset, tasatyviset tai irtoavat, kapeat ja tiheät tai hyvin tiheät, eivätkä ne sula kypsyessään. Aluksi ne ovat valkeahkoja, muuttuvat vaalean harmaanliiloiksi tai punertavanharmaiksi ja lopulta tumman suklaanruskeiksi tai purppuranruskeiksi; heltan terä on vaalea. Basidit ovat neljäitiöisiä. Keilokystidejä on runsaasti; ne ovat ohutseinäisiä, värittömiä ja muodoltaan vaihtelevia (lähes lieriömäisiä, lähes pullomaisia, nuijamaisia tai pussimaisia), kooltaan enintään noin 50 × 15 µm; pleurokystidit puuttuvat.",
+        "stipe": "3–10 cm pitkä (toisinaan jopa 13 cm) ja 0,3–0,8 cm paksu (toisinaan jopa 1 cm), tasapaksu, ontto ja hyvin hauras, helposti katkeava. Pinta on valkoinen, sileä ja silkkinkiiltoinen, latvasta hienouurteinen tai härmäinen ja tyveä kohti heikosti säikeisen huopainen. Pysyvä rengas puuttuu tavallisesti, vaikka hauraita höytyväisiä osittaissuojuksen jäänteitä saattaa jäädä löyhästi rengasmaiseksi vyöhykkeeksi.",
+        "flesh": "Hyvin ohut ja hauras, valkeahko tai lakissa vaalean likaisenruskea, leikkauspinnasta muuttumaton. Haju ja maku ovat mietoja, heikkoja ja epämääräisen sienimäisiä.",
+        "sporePrint": "Tumman purppuranruskea tai tumman suklaanruskea. Basidioitiöt ovat sileitä, ellipsoideja tai hieman munanmuotoisia, kärjestä tylppiä ja ituhuokosellisia, KOH:ssa tummanruskeita, kooltaan 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Lahottaja lahoavalla lehtipuulla, kannoilla, maahan hautautuneilla juurilla ja puujätteellä lehtimetsissä, metsäaukioilla, puistoissa, puutarhoissa, nurmikoilla, laitumilla ja polkujen varsilla, usein myös kaupunkiympäristöissä. Tuottaa itiöemiä tuppaina, suurina ryhminä tai joskus yksittäin toukokuusta marraskuuhun lauhkeassa Euroopassa ja Pohjois-Amerikassa, ja leudoissa ilmastoissa loppusyksystä keskitalveen tai ympäri vuoden.",
+        "uses": "Syötävä, mutta ruokasienenä vähäarvoinen, koska itiöemät ovat hyvin ohutmaltoisia, mietoja ja niin hauraita, että ne murenevat helposti kuljetuksessa; sitä ei yleensä pidetä keräämisen arvoisena.",
+        "confusion": "Psathyrella piluliformis on lakiltaan tummemman kastanjanruskea, itiöemiltään yleensä pienempi, kasvaa tiheämpinä tuppaina suoraan lehtipuunkannoilla ja sillä on pleurokystidejä. Psathyrella leucotephra muodostaa tiheitä tuppaita lehtipuulla ja kehittää jalkaan selvän, katoavan kalvomaisen renkaan. Psathyrella spadiceogrisea on tyypillisesti hennompi ja kosteana tummemmanruskea, ilmestyy varhemmin väljempinä ryhminä ja sillä on runsaasti pleurokystidejä. Psathyrella incerta eroaa vaaleammankeltaisen nuoren lakin ja pienempien itiöiden (6–7,5 × 3,5–4 µm) perusteella, kun taas Psathyrella hymenocephala on nuorena lakiltaan kanelinruskea. Agrocybe praecox on malloltaan kiinteämpi ja sitkeämpi, sillä on kalvomainen rengas, paksuseinäiset itiöt ja tupakanruskea itiöpöly.",
+        "notes": "Laji luokiteltiin pitkään sukuun Psathyrella synonyymilla Psathyrella candolleana, mutta molekyylifylogeneettiset tutkimukset siirsivät sen erotettuun Candolleomyces-sukuun. Huomattava vaihtelu itiöemien vankkuudessa ja lakin värityksessä laajan levinneisyysalueen eri osissa viittaa siihen, että nimi on historiallisesti kattanut lähisukuisten taksonien ryhmän."
+      },
+      "fr": {
+        "description": "Champignon à lames fragile et saprotrophe, fructifiant en touffes, en groupes épars ou occasionnellement isolément sur du bois de feuillus en décomposition, des racines enfouies et des débris ligneux dans les forêts de feuillus, les parcs, les jardins et les pelouses. Largement répandu et commun à travers l'Europe et l'Amérique du Nord, il est également signalé dans d'autres régions tempérées du monde.",
+        "cap": "Large de 2–8 cm (occasionnellement jusqu'à 11 cm), hémisphérique à conique arrondi dans la jeunesse, s'étalant en cloche, largement convexe ou presque plan à maturité, parfois muni d'un large mamelon obtus et d'une marge ondulée, irrégulière et se fendant radialement. Fortement hygrophane, jaune miel, ocre ou brun fauve clair à l'état humide, pâlissant nettement vers le chamois pâle ou presque blanc en séchant, tout en conservant souvent un centre ocre pâle plus chaud. La surface sèche et mate est lisse ou faiblement ridée radialement, et les jeunes chapeaux portent d'évidents restes blancs, cotonneux-membraneux du voile partiel suspendus à la marge. L'hydroxyde de potassium (KOH) sur la cuticule du chapeau provoque une réaction rosâtre à gris lilas ou gris brunâtre.",
+        "hymenium": "Les lames sont étroitement adnées à adnées ou se détachant du pied, étroites et serrées à très serrées, sans déliquescence à maturité. D'abord blanchâtres, elles deviennent gris lilas pâle ou gris rosâtre, puis finalement brun chocolat foncé à brun pourpré à arête pâle. Les basides sont tétrasporiques. Les cheilocystides sont abondantes, à paroi mince, hyalines et de forme variable (subcylindriques, subutriformes, clavées ou sacciformes), mesurant jusqu'à environ 50 × 15 µm ; les pleurocystides sont absentes.",
+        "stipe": "Long de 3–10 cm (occasionnellement jusqu'à 13 cm) et épais de 0,3–0,8 cm (occasionnellement jusqu'à 1 cm), cylindrique, égal, creux et très fragile, cassant facilement. La surface est blanche, lisse et satinée, finement striée ou pruineuse près du sommet et faiblement fibrillo-feutrée vers la base. Il est typiquement dépourvu d'anneau persistant, bien que des restes floconneux fugaces du voile partiel puissent adhérer lâchement en une zone annuliforme.",
+        "flesh": "Très mince et fragile, blanchâtre à brun terne pâle dans le chapeau, immuable à la coupe. L'odeur et la saveur sont douces, faibles et indistinctement fongiques.",
+        "sporePrint": "Brun pourpré foncé à brun chocolat foncé. Les basidiospores sont lisses, ellipsoïdes à légèrement ovoïdes avec un sommet tronqué et un pore germinatif, brun foncé dans le KOH, mesurant 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrophe sur bois de feuillus en décomposition, souches, racines enfouies et débris ligneux dans les bois de feuillus, clairières, parcs, jardins, pelouses, pâturages et le long des sentiers, fréquemment en milieu urbain. Fructifie en touffes, en groupes grégaires ou occasionnellement isolément de mai à novembre en Europe et en Amérique du Nord tempérées, et de la fin de l'automne au milieu de l'hiver ou toute l'année sous les climats doux.",
+        "uses": "Comestible, bien que d'intérêt culinaire mineur car les sporophores sont très peu charnus, fades et si fragiles qu'ils s'effritent facilement durant le transport ; il est généralement considéré comme sans grand intérêt pour la table.",
+        "confusion": "Psathyrella piluliformis possède un chapeau brun châtain plus foncé, des sporophores généralement plus petits, pousse en touffes plus denses directement sur les souches de feuillus et présente des pleurocystides. Psathyrella leucotephra forme des touffes denses sur bois de feuillus et développe sur le pied un anneau membraneux net mais fugace. Psathyrella spadiceogrisea est typiquement plus élancée et d'un brun plus sombre à l'état humide, fructifie plus tôt en groupes plus lâches et possède d'abondantes pleurocystides. Psathyrella incerta a un jeune chapeau d'un jaune plus pâle et des spores plus petites (6–7,5 × 3,5–4 µm), tandis que Psathyrella hymenocephala a un jeune chapeau de couleur cannelle. Agrocybe praecox présente une chair plus ferme et plus élastique, un anneau membraneux, des spores à paroi épaisse et une sporée brun tabac.",
+        "notes": "Longtemps placée dans le genre Psathyrella sous le synonyme Psathyrella candolleana, cette espèce a été réassignée par des études de phylogénie moléculaire au genre distinct Candolleomyces. La forte variabilité de robustesse et de coloration du chapeau à travers sa vaste aire de répartition géographique indique que ce nom a historiquement recouvert un complexe de taxons étroitement apparentés."
+      },
+      "he": {
+        "description": "פטריית דפים שבירה וסאפרוטרופית, הגדלה בצברים, בקבוצות פזורות ולעיתים ביחידות על עץ רחב-עלים נרקב, על שורשים קבורים ועל פסולת עצית ביערות נשירים, בפארקים, בגינות ובמדשאות. היא נפוצה ורווחת ברחבי אירופה ואמריקה הצפונית, ותועדה גם באזורים ממוזגים אחרים בעולם.",
+        "cap": "קוטר הכובע 2–8 cm (לעיתים עד 11 cm); בצעירותו הוא חצי-כדורי עד חרוטי-מעוגל, ועם ההתבגרות נפרש לפעמוני, קמור רחב או כמעט שטוח, לעיתים עם פיטם רחב וקהה ושוליים גליים, בלתי סדירים ונסדקים רדיאלית. הכובע היגרופאני מאוד: בצבע צהוב-דבש, אוכרה או חום-בז' בהיר כשהוא לח, ודוהה במידה ניכרת לבז' חיוור או כמעט לבן בהתייבשו, תוך שהוא שומר לעיתים קרובות על מרכז חמים בגוון אוכרה בהיר. פני השטח יבשים ועמומים, חלקים או מקומטים רדיאלית באופן רדוד, ועל שולי כובעים צעירים תלויים שרידים בולטים, לבנים וצמריריים-קרומיים של הצעיף החלקי. תמיסת אשלגן הידרוקסידי (KOH) על קליפת הכובע יוצרת תגובה ורדרדה עד אפור-לילך או אפור-חום.",
+        "hymenium": "הדפים צמודים במעט עד צמודים לרגל או מתנתקים ממנה, צרים, צפופים עד דחוסים, ואינם נמסים לנוזל בהבשלה. בתחילה הם לבנבנים, הופכים לאפור-לילך חיוור או אפור-ורדרד ולבסוף לחום-שוקולד כהה עד חום-סגלגל עם שפה בהירה. הבסידיות בעלות ארבעה נבגים. הכילוציסטידיות שופעות, דקות-דופן, שקופות ובעלות צורה מגוונת (כמעט גליליות, כמעט נאדיות, אלתיות או דמויות שק), ומגיעות לגודל של עד כ-50 × 15 µm; פלאורוציסטידיות נעדרות.",
+        "stipe": "אורך הרגל 3–10 cm (לעיתים עד 13 cm) ועובייה 0.3–0.8 cm (לעיתים עד 1 cm); היא גלילית, שוות-עובי, חלולה ושבירה מאוד, ונשברת בקלות. פני השטח לבנים, חלקים ובעלי ברק משי, מפוספסים בעדינות או קמחיים בקרבת הקודקוד וסיביים-לבדיים קלות כלפי הבסיס. בדרך כלל אין טבעת קבועה, אם כי שרידים פתיתיים חולפים של הצעיף החלקי עשויים להיצמד באופן רופף באזור דמוי טבעת.",
+        "flesh": "הבשר דק מאוד ושביר, לבנבן עד חום-עכור חיוור בכובע, ואינו משנה את צבעו בחיתוך. הריח והטעם עדינים, קלושים ופטרייתיים באופן בלתי מובחן.",
+        "sporePrint": "חום-סגלגל כהה עד חום-שוקולד כהה. הבסידיוספורות חלקות, אליפסואידיות עד מעט דמויות ביצה עם קצה קטום ונקב נביטה, חומות כהות ב-KOH, וממדיהן 6.5–9.5 × 3.5–5 µm.",
+        "habitat": "סאפרוטרופית על עץ רחב-עלים נרקב, גדמים, שורשים קבורים ופסולת עצית בחורשות וביערות נשירים, בקרחות יער, בפארקים, בגינות, במדשאות, בשטחי מרעה ולאורך שבילים, לעיתים קרובות באזורים עירוניים. מניבה גופי פרי בצברים, בקבוצות צפופות ולעיתים ביחידות ממאי עד נובמבר באזורים הממוזגים של אירופה ואמריקה הצפונית, ומסוף הסתיו עד אמצע החורף או לאורך כל השנה באקלים מתון.",
+        "uses": "אכיל, אך ערכו הקולינרי נמוך משום שגופי הפרי דקי-בשר מאוד, תפלים ושבירים עד כדי כך שהם מתפוררים בקלות במהלך ההובלה; לרוב נחשב למין שאינו כדאי למאכל.",
+        "confusion": "ל-Psathyrella piluliformis כובע חום-ערמוני כהה יותר, גופי פרי קטנים יותר בדרך כלל, היא גדלה בצברים צפופים יותר ישירות על גדמי עצים רחבי-עלים ויש לה פלאורוציסטידיות. Psathyrella leucotephra יוצרת צברים צפופים על עץ רחב-עלים ומפתחת טבעת קרומית ברורה אך חולפת על הרגל. Psathyrella spadiceogrisea דקה יותר וחומה כהה יותר כשהיא לחה, מניבה מוקדם יותר בקבוצות רופפות יותר, ויש לה פלאורוציסטידיות שופעות. ל-Psathyrella incerta כובע צעיר צהוב חיוור יותר ונבגים קטנים יותר (6–7.5 × 3.5–4 µm), ואילו ל-Psathyrella hymenocephala כובע צעיר בגוון קינמון. ל-Agrocybe praecox בשר מוצק וגמיש יותר, טבעת קרומית, נבגים עבי-דופן והדפס נבגים בצבע חום-טבק.",
+        "notes": "המין שויך במשך שנים רבות לסוג Psathyrella תחת השם הנרדף Psathyrella candolleana, אך מחקרים פילוגנטיים מולקולריים העבירו אותו לסוג הנפרד Candolleomyces. השונות הבולטת בממדי גוף הפרי ובצבע הכובע לאורך תפוצתו הגאוגרפית הרחבה מצביעה על כך שהשם כלל לאורך ההיסטוריה קומפלקס של טקסונים קרובים."
+      },
+      "hi": {
+        "description": "यह एक नाजुक, मृतोपजीवी और गिल्स वाला मशरूम है जो पर्णपाती वनों, पार्कों, बगीचों और घास के मैदानों में सड़ती हुई चौड़ी पत्ती वाली लकड़ी, दबी हुई जड़ों और काष्ठीय अवशेषों पर गुच्छों में, बिखरे हुए समूहों में या कभी-कभी अकेले उगता है। यह यूरोप और उत्तरी अमेरिका में व्यापक रूप से वितरित और सामान्य है, तथा दुनिया के अन्य समशीतोष्ण क्षेत्रों से भी दर्ज किया गया है।",
+        "cap": "टोपी 2–8 cm चौड़ी (कभी-कभी 11 cm तक), युवा अवस्था में अर्धगोलाकार से गोलाकार-शंक्वाकार होती है, जो परिपक्व होने पर घंटी के आकार की, चौड़ी उत्तल या लगभग सपाट हो जाती है; कभी-कभी इसके केंद्र में एक चौड़ा, कुंद उभार (अंबो) और लहरदार, अनियमित, त्रिज्यीय रूप से फटने वाला किनारा होता है। यह अत्यधिक आर्द्रताग्राही (हाइग्रोफैनस) है—नम होने पर शहद-पीली, गेरुआ या हल्की बादामी-भूरी होती है और सूखने पर स्पष्ट रूप से फीकी पड़कर हल्की बफ़ या लगभग सफेद हो जाती है, जबकि केंद्र में अक्सर हल्का गेरुआ रंग बना रहता है। सूखी, मटमैली सतह चिकनी या हल्की त्रिज्यीय झुर्रियों वाली होती है, और युवा टोपियों के किनारे से आंशिक आवरण (पार्शियल वेल) के सफेद, रुई जैसे झिल्लीदार अवशेष स्पष्ट रूप से लटके रहते हैं। टोपी की ऊपरी त्वचा पर पोटैशियम हाइड्रॉक्साइड (KOH) लगाने से गुलाबी से लेकर बकाइन-धूसर या भूरा-धूसर रंग की प्रतिक्रिया होती है।",
+        "hymenium": "गिल्स डंठल से हल्के जुड़े (एडनेक्स्ड) से लेकर जुड़े हुए (एडनेट) या अलग होने वाले, संकरे और पास-पास से लेकर घने होते हैं, तथा परिपक्व होने पर पिघलकर द्रव में नहीं बदलते। शुरुआत में ये सफेद-से होते हैं, फिर हल्के धूसर-बकाइन या गुलाबी-धूसर और अंत में हल्के किनारे के साथ गहरे चॉकलेट-भूरे से बैंगनी-भूरे हो जाते हैं। बेसिडियम चार-बीजाणु वाले होते हैं। काइलोसिस्टिडिया प्रचुर मात्रा में, पतली भित्ति वाले, पारदर्शी और विविध आकार के (अर्ध-बेलनाकार, अर्ध-थैलीनुमा, मुगदराकार या कोशाकार) होते हैं, जिनका आकार लगभग 50 × 15 µm तक होता है; प्ल्यूरोसिस्टिडिया अनुपस्थित होते हैं।",
+        "stipe": "डंठल 3–10 cm लंबा (कभी-कभी 13 cm तक) और 0.3–0.8 cm मोटा (कभी-कभी 1 cm तक), बेलनाकार, एकसमान मोटाई वाला, खोखला और अत्यंत नाजुक होता है जो आसानी से टूट जाता है। इसकी सतह सफेद, चिकनी और साटन जैसी चमकदार होती है, शीर्ष के पास बारीक धारियों वाली या चूर्णिल और आधार की ओर हल्की रेशेदार-नमदा जैसी होती है। इसमें सामान्यतः स्थायी वलय (रिंग) नहीं होता, हालांकि आंशिक आवरण के क्षणिक, रोएँदार अवशेष वलय जैसे क्षेत्र में ढीले रूप से चिपके रह सकते हैं।",
+        "flesh": "गूदा बहुत पतला और नाजुक होता है, टोपी में सफेद-सा से हल्का मटमैला-भूरा रहता है और काटने पर रंग नहीं बदलता। इसकी गंध और स्वाद हल्के, क्षीण और अस्पष्ट रूप से मशरूम जैसे होते हैं।",
+        "sporePrint": "गहरा बैंगनी-भूरा से गहरा चॉकलेट-भूरा। बेसिडियोबीजाणु चिकने, दीर्घवृत्ताकार से हल्के अंडाकार, कटे हुए शीर्ष और अंकुरण छिद्र युक्त, KOH में गहरे भूरे होते हैं और इनका माप 6.5–9.5 × 3.5–5 µm होता है।",
+        "habitat": "यह पर्णपाती वनों, वन के खुले स्थानों, पार्कों, बगीचों, घास के मैदानों, चरागाहों और पगडंडियों के किनारे, विशेष रूप से शहरी क्षेत्रों में अक्सर, सड़ती हुई चौड़ी पत्ती वाली लकड़ी, ठूंठों, दबी हुई जड़ों और काष्ठीय मलबे पर मृतोपजीवी के रूप में उगता है। समशीतोष्ण यूरोप और उत्तरी अमेरिका में यह मई से नवंबर तक गुच्छों में, झुंडों में या कभी-कभी अकेले फलन करता है, और सौम्य जलवायु में देर पतझड़ से मध्य शीतकाल तक या वर्ष भर उगता है।",
+        "uses": "खाद्य है, हालांकि इसका पाक मूल्य बहुत कम है क्योंकि इसके फलनकाय अत्यंत पतले गूदे वाले, फीके और इतने नाजुक होते हैं कि ले जाते समय आसानी से चूर-चूर हो जाते हैं; सामान्यतः इसे भोजन के लिए उपयोगी नहीं माना जाता।",
+        "confusion": "Psathyrella piluliformis की टोपी अधिक गहरी चेस्टनट-भूरी होती है, फलनकाय सामान्यतः छोटे होते हैं, यह चौड़ी पत्ती वाले वृक्षों के ठूंठों पर सीधे अधिक घने गुच्छों में उगता है और इसमें प्ल्यूरोसिस्टिडिया पाए जाते हैं। Psathyrella leucotephra चौड़ी पत्ती वाली लकड़ी पर घने गुच्छे बनाता है और इसके डंठल पर एक स्पष्ट, क्षणिक झिल्लीदार वलय विकसित होता है। Psathyrella spadiceogrisea सामान्यतः अधिक पतला और नम होने पर अधिक गहरा भूरा होता है, पहले फलन करता है, ढीले समूहों में उगता है और इसमें प्रचुर प्ल्यूरोसिस्टिडिया होते हैं। Psathyrella incerta की युवा टोपी अधिक हल्की पीली होती है और बीजाणु छोटे (6–7.5 × 3.5–4 µm) होते हैं, जबकि Psathyrella hymenocephala की युवा टोपी दालचीनी रंग की होती है। Agrocybe praecox का गूदा अधिक ठोस और लचीला होता है, इसमें झिल्लीदार वलय, मोटी भित्ति वाले बीजाणु और तंबाकू-भूरी बीजाणु छाप होती है।",
+        "notes": "लंबे समय तक इसे Psathyrella candolleana पर्यायवाची नाम के तहत Psathyrella वंश में रखा गया था, लेकिन आणविक जातिवृत्तीय अध्ययनों ने इसे पृथक वंश Candolleomyces में पुनः वर्गीकृत किया है। इसके व्यापक भौगोलिक क्षेत्र में सुदृढ़ता और टोपी के रंग में देखी जाने वाली स्पष्ट विविधता दर्शाती है कि इस नाम के अंतर्गत ऐतिहासिक रूप से निकट संबंधी वर्गकों का एक समूह शामिल रहा है।"
+      },
+      "hr": {
+        "description": "Krhka, saprotrofna gljiva s listićima koja raste u busenovima, raštrkanim skupinama ili povremeno pojedinačno na trulom drvu listača, zakopanom korijenju i drvnim ostacima u listopadnim šumama, parkovima, vrtovima i na travnjacima. Široko rasprostranjena i česta diljem Europe i Sjeverne Amerike, zabilježena je i u drugim umjerenim područjima svijeta.",
+        "cap": "2–8 cm širok (povremeno do 11 cm), u mladosti polukuglast do zaobljeno stožast, u zrelosti se širi u zvonolik, široko ispupčen ili gotovo ravan, katkad sa širokim, tupim ispupčenjem te valovitim, nepravilnim i radijalno raspucanim rubom. Izrazito higrofan: za vlažnog vremena medenožut, oker ili svijetlo žućkastosmeđ, a sušenjem znatno blijedi do blijedožuto-oker ili gotovo bijele boje, često zadržavajući topliju blijedooker sredinu. Suha, mat površina je glatka ili plitko radijalno naborana, a mladi klobuci na rubu nose uočljive bijele, pamučasto-opnaste ostatke djelomičnog vela. Kalijev hidroksid (KOH) na kožici klobuka daje ružičastu do lila-sivu ili smećkastosivu reakciju.",
+        "hymenium": "Listići su usko do široko prirasli ili se odvajaju od stručka, uski, gusti do zbijeni i u zrelosti se ne otapaju. U početku su bjelkasti, zatim postaju blijedo sivolila ili ružičastosivi te naposljetku tamno čokoladnosmeđi do purpurnosmeđi sa svijetlom oštricom. Bazidiji su četverosporni. Heilocistide su brojne, tankih stijenki, bezbojne i promjenjiva oblika (gotovo cilindrične, gotovo utriformne, batićaste ili vrećaste), veličine do oko 50 × 15 µm; pleurocistide nedostaju.",
+        "stipe": "3–10 cm dug (povremeno do 13 cm) i 0,3–0,8 cm debeo (povremeno do 1 cm), cilindričan, ujednačene debljine, šupalj i vrlo krhak, lako se lomi. Površina je bijela, glatka i svilenkasta, pri vrhu fino uzdužno prugasta ili poprašena, a prema bazi slabo vlaknasto-pustenasta. Obično nema trajan prsten, iako se prolazni pahuljasti ostaci djelomičnog vela mogu rahlo zadržati u prstenastoj zoni.",
+        "flesh": "Vrlo tanko i krhko, u klobuku bjelkasto do blijedo prljavosmeđe, na prerezu ne mijenja boju. Miris i okus su blagi, slabi i neodređeno gljivarski.",
+        "sporePrint": "Tamno purpurnosmeđ do tamno čokoladnosmeđ. Bazidiospore su glatke, elipsoidne do blago jajolike sa zaravnjenim vrhom i klijnom porom, tamnosmeđe u KOH-u, veličine 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrofna na trulom drvu listača, panjevima, zakopanom korijenju i drvnim ostacima u listopadnim šumama, na šumskim čistinama, u parkovima, vrtovima, na travnjacima, pašnjacima i uz staze, često i u urbanim područjima. Plodonosi u busenovima, većim skupinama ili povremeno pojedinačno od svibnja do studenoga u umjerenoj Europi i Sjevernoj Americi, a u blagim podnebljima od kasne jeseni do sredine zime ili tijekom cijele godine.",
+        "uses": "Jestiva, no male kulinarske vrijednosti jer su plodišta vrlo tankog mesa, bljutava i toliko krhka da se tijekom prijenosa lako mrve; općenito se smatra neisplativom za branje.",
+        "confusion": "Psathyrella piluliformis ima tamniji kestenjastosmeđi klobuk, općenito manja plodišta, raste u gušćim busenovima izravno na panjevima listača i posjeduje pleurocistide. Psathyrella leucotephra tvori guste busenove na drvu listača i razvija jasan, prolazan opnasti prsten na stručku. Psathyrella spadiceogrisea obično je vitkija i tamnija smeđa kad je vlažna, plodonosi ranije u rahlijim skupinama i ima obilne pleurocistide. Psathyrella incerta ima bljeđe žut mladi klobuk i manje spore (6–7,5 × 3,5–4 µm), dok Psathyrella hymenocephala ima cimetasto obojen mladi klobuk. Agrocybe praecox ima čvršće, elastičnije meso, opnasti prsten, spore debelih stijenki i duhanskosmeđ otisak spora.",
+        "notes": "Dugo svrstavana u rod Psathyrella pod sinonimom Psathyrella candolleana, molekularno-filogenetskim istraživanjima premještena je u izdvojeni rod Candolleomyces. Izražena varijabilnost u krupnoći i obojenosti klobuka diljem njezina širokog areala upućuje na to da je taj naziv povijesno obuhvaćao kompleks blisko srodnih svojti."
+      },
+      "hu": {
+        "description": "Törékeny, szaprotróf lemezes gomba, amely csoportosan, szétszórt csapatokban vagy alkalmanként magányosan terem korhadó lombos faanyagon, föld alatti gyökereken és faanyag-maradványokon lombhullató erdőkben, parkokban, kertekben és gyepeken. Európában és Észak-Amerikában széles körben elterjedt és gyakori, valamint a világ más mérsékelt égövi területeiről is ismert.",
+        "cap": "2–8 cm széles (alkalmanként 11 cm-ig), fiatalon félgömb vagy lekerekítetten kúpos alakú, idővel harang alakúra, szélesen domborúra vagy közel laposra kiterül, olykor széles, tompa púppal és hullámos, szabálytalan, sugarasan berepedező széllel. Erősen higrofán: nedvesen mézsárga, okker vagy világos sárgásbarna, száradva feltűnően halvány okkersárgára vagy közel fehérre fakul, közepén gyakran melegebb, halvány okker árnyalatot megtartva. A száraz, matt felület sima vagy sekélyen sugarasan ráncolt; a fiatal kalapok szélén feltűnő, fehér, vattás-hártyás részleges burokmaradványok csüngenek. A kálium-hidroxid (KOH) a kalapbőrön rózsás–lilásszürke vagy barnásszürke reakciót ad.",
+        "hymenium": "A lemezek felkanyarodva vagy szélesen tönkhöz nőttek, idővel elválhatnak, keskenyek, sűrűn vagy nagyon sűrűn állók, éréskor nem folyósodnak el. Kezdetben fehéresek, majd halvány szürkéslila vagy rózsásszürke árnyalatúak, végül sötét csokoládébarnák vagy bíborbarnák, világosabb éllel. A bazídiumok négyspórásak. A keilocisztídiumok bőségesek, vékony falúak, színtelenek és változatos alakúak (közel hengeresek, közel tömlőszerűek, bunkósak vagy zsákszerűek), méretük legfeljebb mintegy 50 × 15 µm; pleurocisztídiumok hiányoznak.",
+        "stipe": "3–10 cm hosszú (alkalmanként 13 cm-ig) és 0,3–0,8 cm vastag (alkalmanként 1 cm-ig), hengeres, egyenletes vastagságú, üreges és nagyon törékeny, könnyen pattanva törik. Felülete fehér, sima és selymes, a csúcsa közelében finoman bordázott vagy deres, a bázisa felé enyhén szálas-nemezes. Tartós gallérja jellemzően nincs, bár a részleges burok múlékony, pelyhes maradványai lazán gallérszerű övben megtapadhatnak.",
+        "flesh": "Nagyon vékony és törékeny, a kalapban fehéres vagy halvány piszkosbarna, vágásra nem színeződik el. Szaga és íze enyhe, gyenge, jellegtelenül gombaszerű.",
+        "sporePrint": "Sötét bíborbarna vagy sötét csokoládébarna. A bazídiospórák simák, ellipszoid vagy enyhén tojásdad alakúak, lecsapott csúccsal és csírapórussal, KOH-ban sötétbarnák, 6,5–9,5 × 3,5–5 µm méretűek.",
+        "habitat": "Szaprotróf faj korhadó lombos faanyagon, tuskókon, föld alatti gyökereken és faanyag-maradványokon lombhullató erdőkben, erdei tisztásokon, parkokban, kertekben, gyepeken, legelőkön és utak mentén, gyakran városi környezetben is. Csoportosan, seregesen vagy alkalmanként magányosan terem májustól novemberig a mérsékelt égövi Európában és Észak-Amerikában, enyhébb éghajlaton pedig késő ősztől tél közepéig vagy egész évben.",
+        "uses": "Ehető, de csekély gasztronómiai értékű, mivel a termőtestek nagyon vékony húsúak, jellegtelen ízűek és annyira törékenyek, hogy szállítás közben könnyen szétmorzsolódnak; általában étkezésre nem tartják érdemesnek.",
+        "confusion": "A Psathyrella piluliformis kalapja sötétebb gesztenyebarna, termőtestei általában kisebbek, sűrűbb csoportokban közvetlenül lombos tuskókon nő, és pleurocisztídiumokkal rendelkezik. A Psathyrella leucotephra sűrű csomókban nő lombos faanyagon, és a tönkjén jól látható, múlékony hártyás gallér alakul ki. A Psathyrella spadiceogrisea rendszerint karcsúbb és nedvesen sötétebb barna, korábban és lazább csoportokban terem, valamint bőséges pleurocisztídiumai vannak. A Psathyrella incerta fiatal kalapja halványabb sárga, spórái kisebbek (6–7,5 × 3,5–4 µm), míg a Psathyrella hymenocephala fiatal kalapja fahéjszínű. Az Agrocybe praecox húsa szilárdabb, rugalmasabb, gallérja hártyás, spórái vastag falúak, spórapora pedig dohánybarna.",
+        "notes": "Hosszú ideig a Psathyrella nemzetségbe sorolták Psathyrella candolleana szinonim néven, de a molekuláris filogenetikai vizsgálatok az elkülönített Candolleomyces nemzetségbe helyezték át. A termőtestek robusztusságában és a kalap színezetében a széles elterjedési területen megfigyelhető jelentős változatosság arra utal, hogy ez a név történetileg több, egymáshoz közel álló taxon komplexét foglalta magában."
+      },
+      "id": {
+        "description": "Jamur berlamela yang rapuh dan bersifat saprotrof, tumbuh berumpun, berkelompok tersebar, atau sesekali soliter pada kayu pohon berdaun lebar yang melapuk, akar yang terkubur, serta serasah kayu di hutan gugur, taman, kebun, dan halaman rumput. Spesies ini tersebar luas dan umum di Eropa dan Amerika Utara, serta tercatat pula di wilayah beriklim sedang lainnya di seluruh dunia.",
+        "cap": "Lebar tudung 2–8 cm (sesekali hingga 11 cm), berbentuk setengah bola hingga kerucut membulat saat muda, lalu melebar menjadi berbentuk lonceng, cembung lebar, atau hampir datar saat dewasa, terkadang dengan umbo yang lebar dan tumpul serta tepi yang bergelombang, tidak beraturan, dan terbelah secara radial. Sangat higrofan: berwarna kuning madu, oker, atau cokelat kekuningan pucat saat lembap, lalu memudar drastis menjadi krem pucat atau hampir putih saat mengering, sering kali masih menyisakan bagian tengah berwarna oker pucat yang lebih hangat. Permukaannya kering dan kusam, halus atau berkerut radial dangkal, sedangkan tudung muda memiliki sisa selubung parsial berwarna putih seperti kapas bermembran yang mencolok menggantung di tepinya. Penetesan kalium hidroksida (KOH) pada kutikula tudung menghasilkan reaksi merah muda hingga abu-abu lila atau abu-abu kecokelatan.",
+        "hymenium": "Lamela melekat sempit (adneks) hingga melekat penuh (adnat) atau melepaskan diri dari tangkai, sempit, rapat hingga sangat rapat, dan tidak mencair saat dewasa. Warnanya keputihan pada awalnya, berubah menjadi abu-abu lila pucat atau abu-abu kemerahmudaan, dan akhirnya cokelat tua seperti cokelat pekat hingga cokelat keunguan dengan tepi pucat. Basidium berspora empat. Keilosistidia melimpah, berdinding tipis, hialin, dan bentuknya beragam (agak silindris, agak berbentuk kantong/subutriform, berbentuk gada, atau seperti kantong), berukuran hingga sekitar 50 × 15 µm; pleurosistidia tidak ada.",
+        "stipe": "Tangkai sepanjang 3–10 cm (sesekali hingga 13 cm) dan berdiameter 0,3–0,8 cm (sesekali hingga 1 cm), silindris, berdiameter seragam, berongga, dan sangat rapuh sehingga mudah patah. Permukaannya putih, halus dan berkilau seperti satin, bergaris halus atau bertepung halus di dekat puncak, serta agak berserat seperti bulu kempa ke arah pangkal. Umumnya tidak memiliki cincin yang permanen, meskipun sisa selubung parsial yang halus dan mudah hilang dapat menempel longgar membentuk zona mirip cincin.",
+        "flesh": "Daging sangat tipis dan rapuh, berwarna keputihan hingga cokelat kusam pucat pada tudung, dan tidak berubah warna saat dipotong. Bau dan rasanya ringan, samar, dan khas jamur secara tidak mencolok.",
+        "sporePrint": "Cokelat keunguan tua hingga cokelat gelap seperti cokelat pekat. Basidiospora halus, berbentuk elipsoid hingga sedikit bulat telur dengan ujung terpancung dan pori kecambah, berwarna cokelat tua dalam KOH, berukuran 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrof pada kayu pohon berdaun lebar yang melapuk, tunggul, akar terkubur, dan serpihan kayu di hutan gugur, lahan terbuka hutan, taman, kebun, halaman rumput, padang rumput, serta tepi jalan setapak, dan sering dijumpai di kawasan perkotaan. Tubuh buah muncul berumpun, berkelompok rapat, atau sesekali soliter dari Mei hingga November di wilayah beriklim sedang Eropa dan Amerika Utara, serta dari akhir musim gugur hingga pertengahan musim dingin atau sepanjang tahun di daerah beriklim sejuk.",
+        "uses": "Dapat dimakan, tetapi nilai kulinernya rendah karena tubuh buahnya berdaging sangat tipis, hambar, dan sangat rapuh sehingga mudah hancur selama pengangkutan; secara umum dianggap tidak layak untuk diolah sebagai makanan.",
+        "confusion": "Psathyrella piluliformis memiliki tudung berwarna cokelat kastanye yang lebih gelap, tubuh buah umumnya lebih kecil, tumbuh dalam rumpun lebih padat langsung pada tunggul pohon berdaun lebar, serta memiliki pleurosistidia. Psathyrella leucotephra membentuk rumpun padat pada kayu berdaun lebar dan memiliki cincin bermembran yang jelas namun mudah hilang pada tangkainya. Psathyrella spadiceogrisea biasanya lebih ramping dan berwarna cokelat lebih gelap saat lembap, muncul lebih awal dalam kelompok lebih longgar, serta memiliki pleurosistidia yang melimpah. Psathyrella incerta memiliki tudung muda berwarna kuning lebih pucat dan spora lebih kecil (6–7,5 × 3,5–4 µm), sedangkan Psathyrella hymenocephala memiliki tudung muda berwarna kayu manis. Agrocybe praecox memiliki daging lebih padat dan kenyal, cincin bermembran, spora berdinding tebal, serta jejak spora berwarna cokelat tembakau.",
+        "notes": "Spesies ini lama ditempatkan dalam genus Psathyrella dengan sinonim Psathyrella candolleana, sebelum kajian filogenetik molekuler memindahkannya ke genus terpisah Candolleomyces. Variasi yang mencolok pada ukuran tubuh buah dan pewarnaan tudung di seluruh sebaran geografisnya yang luas menunjukkan bahwa nama ini secara historis mencakup suatu kompleks taksa yang berkerabat dekat."
+      },
+      "it": {
+        "description": "Fungo a lamelle fragile e saprotrofo che fruttifica in cespi, gruppi sparsi o occasionalmente isolato su legno di latifoglie in decomposizione, radici interrate e detriti legnosi in boschi decidui, parchi, giardini e prati. Ampiamente diffuso e comune in tutta Europa e in Nord America, è segnalato anche in altre regioni temperate del mondo.",
+        "cap": "Largo 2–8 cm (occasionalmente fino a 11 cm), emisferico o conico-arrotondato da giovane, poi campanulato, ampiamente convesso o quasi piano a maturità, talvolta con un largo umbone ottuso e margine ondulato, irregolare e che si fessura radialmente. Fortemente igrofano, giallo miele, ocra o bruno-fulvo chiaro a tempo umido, schiarendo nettamente verso il camoscio pallido o quasi bianco durante l'essiccazione, spesso mantenendo un centro ocra pallido più caldo. La superficie asciutta e opaca è liscia o leggermente rugosa in senso radiale, e i cappelli giovani portano evidenti residui bianchi, cotonoso-membranacei del velo parziale pendenti dal margine. L'idrossido di potassio (KOH) sulla cuticola del cappello produce una reazione da rosata a grigio-lilla o grigio-brunastra.",
+        "hymenium": "Lamelle strettamente annesse o adnate, talora separantisi dal gambo, strette e fitte o molto fitte, non deliquescenti a maturità. Inizialmente biancastre, diventano grigio-lilla pallido o grigio-rosate e infine bruno cioccolato scuro o bruno-porporine con filo pallido. Basidi tetrasporici. Cheilocistidi abbondanti, a parete sottile, ialini e di forma variabile (subcilindrici, subutriformi, clavati o sacciformi), lunghi fino a circa 50 × 15 µm; pleurocistidi assenti.",
+        "stipe": "Lungo 3–10 cm (occasionalmente fino a 13 cm) e spesso 0,3–0,8 cm (occasionalmente fino a 1 cm), cilindrico, uguale, cavo e molto fragile, facile a spezzarsi. La superficie è bianca, liscia e satinata, finemente striata o pruinosa vicino all'apice e debolmente fibrilloso-feltrata verso la base. Di norma privo di un anello persistente, sebbene residui fioccosi fugaci del velo parziale possano aderire lassamente in una zona anulare.",
+        "flesh": "Molto sottile e fragile, biancastra o bruno sporco pallido nel cappello, immutabile al taglio. Odore e sapore sono miti, deboli e indistintamente fungini.",
+        "sporePrint": "Bruno-porporina scura fino a bruno cioccolato scuro. Basidiospore lisce, ellissoidi o leggermente ovoidi con apice tronco e poro germinativo, bruno scuro in KOH, di dimensioni 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrofo su legno di latifoglie in decomposizione, ceppaie, radici interrate e detriti legnosi in boschi decidui, radure, parchi, giardini, prati, pascoli e lungo i sentieri, frequentemente in aree urbane. Fruttifica in cespi, gruppi gregari o occasionalmente isolato da maggio a novembre nell'Europa e nel Nord America temperati, e dal tardo autunno a metà inverno o tutto l'anno nei climi miti.",
+        "uses": "Commestibile, sebbene di scarso valore culinario poiché i carpofori sono molto esigui di carne, insipidi e così fragili da sbriciolarsi facilmente durante il trasporto; è generalmente ritenuto di scarso interesse per la tavola.",
+        "confusion": "Psathyrella piluliformis presenta un cappello bruno castano più scuro, carpofori generalmente più piccoli, cresce in cespi più fitti direttamente su ceppaie di latifoglie e possiede pleurocistidi. Psathyrella leucotephra forma cespi fitti su legno di latifoglie e sviluppa un anello membranaceo ben distinto ma fugace sul gambo. Psathyrella spadiceogrisea è tipicamente più slanciata e di un bruno più scuro a umido, fruttifica prima in gruppi più radi e dispone di abbondanti pleurocistidi. Psathyrella incerta ha un cappello giovane giallo più pallido e spore più piccole (6–7,5 × 3,5–4 µm), mentre Psathyrella hymenocephala mostra un cappello giovane color cannella. Agrocybe praecox ha carne più soda ed elastica, un anello membranaceo, spore a parete spessa e impronta sporale bruno tabacco.",
+        "notes": "A lungo collocato nel genere Psathyrella sotto il sinonimo Psathyrella candolleana, studi di filogenesi molecolare lo hanno riassegnato al genere segregato Candolleomyces. La marcata variabilità nella robustezza e nella colorazione del cappello lungo il suo ampio areale geografico indica che il nome ha storicamente compreso un complesso di taxa strettamente affini."
+      },
+      "ja": {
+        "description": "落葉広葉樹林、公園、庭園、芝生などの腐朽した広葉樹の木材、埋もれた根、木質片の上に束生、群生、あるいはまれに単生する、壊れやすい腐生性のひだのあるキノコです。ヨーロッパと北アメリカに広く普通に分布し、世界各地のその他の温帯地域からも記録されています。",
+        "cap": "傘の径は2–8 cm（まれに11 cmに達します）で、幼時は半球形から丸みのある円錐形、成熟すると鐘形から広饅頭形、あるいはほぼ平らに開き、ときに広く鈍い中央突起と波打って不規則に放射状に裂ける縁部を伴います。強い吸水性があり、湿時は蜂蜜色、黄土色、または淡い黄褐色を呈しますが、乾くと著しく退色して淡いバフ色からほぼ白色となり、しばしば中央部に温かみのある淡い黄土色が残ります。表面は乾いてつやがなく、平滑または浅い放射状のしわがあり、幼菌の傘の縁には白色で綿毛状から膜質の内被膜の破片が目立って垂れ下がります。傘の表皮に水酸化カリウム（KOH）を滴下すると、桃色からライラック灰色または褐灰色に反応します。",
+        "hymenium": "ひだは柄に上生から直生、または離生し、幅狭く、密から極めて密で、成熟しても液化しません。初め白色で、のちに淡い灰ライラック色または桃灰色となり、最終的には縁が淡色の暗チョコレート褐色から紫褐色になります。担子器は4胞子性です。縁シスチジアは豊富で薄壁、無色透明であり、形状は変異に富み（亜円柱形、亜瓢箪形、こん棒形、または嚢状）、大きさは約50 × 15 µmに達します。側シスチジアは欠きます。",
+        "stipe": "柄は長さ3–10 cm（まれに13 cm）、太さ0.3–0.8 cm（まれに1 cm）で、円柱形、上下ほぼ同径、中空であり、非常に脆く容易に折れます。表面は白色で平滑かつ絹糸状の光沢があり、上部は微細な条線または粉状を帯び、基部に向かってかすかに繊維状から綿毛状となります。通常は永続的なつばを欠きますが、内被膜に由来する消失しやすい綿くず状の破片が、つば状の帯としてゆるく付着することがあります。",
+        "flesh": "肉は非常に薄く脆く、傘では白色から淡い濁褐色で、傷つけても変色しません。においと味は温和で弱く、特徴のないキノコ臭があります。",
+        "sporePrint": "暗紫褐色から暗チョコレート褐色です。担子胞子は平滑で、楕円形からやや卵形、先端は裁断状で発芽孔を備え、KOH中で暗褐色を呈し、大きさは6.5–9.5 × 3.5–5 µmです。",
+        "habitat": "落葉広葉樹林、林内の空き地、公園、庭園、芝生、牧草地、歩道沿いなどで、市街地にもよく見られ、腐朽した広葉樹材、切り株、埋もれた根、木質片に発生する腐生菌です。温帯のヨーロッパおよび北アメリカでは5月から11月にかけて束生、群生、あるいはまれに単生し、温暖な気候の地域では晩秋から真冬、あるいは通年発生します。",
+        "uses": "食用になりますが、肉が極めて薄く淡白であるうえ、運搬中に容易に崩れるほど脆いため食用価値は低く、一般に食用として採取する価値は乏しいとされています。",
+        "confusion": "Psathyrella piluliformisは傘がより濃い栗褐色で子実体が全般に小さく、広葉樹の切り株に直接より密な束生をつくり、側シスチジアを備えています。Psathyrella leucotephraは広葉樹材上に密な束生をつくり、柄に明瞭で消失しやすい膜質のつばを生じます。Psathyrella spadiceogriseaは一般にやや細身で湿時はより暗い褐色を呈し、より早い時期に疎らな群生をつくり、豊富な側シスチジアをもちます。Psathyrella incertaは幼時の傘がより淡い黄色で胞子が小さく（6–7.5 × 3.5–4 µm）、Psathyrella hymenocephalaは幼時の傘が肉桂色を呈します。Agrocybe praecoxは肉がより締まって弾力があり、膜質のつば、厚壁の胞子、およびタバコ褐色の胞子紋をもちます。",
+        "notes": "長らく異名Psathyrella candolleanaとしてPsathyrella属に置かれてきましたが、分子系統解析により独立したCandolleomyces属へ移されました。広範な地理的分布域にわたって子実体の頑丈さや傘の色調に著しい変異が見られることから、この学名には歴史的に複数の近縁分類群からなる種複合体が含まれていたと考えられています。"
+      },
+      "ko": {
+        "description": "활엽수림, 공원, 정원, 잔디밭의 썩어가는 활엽수 목재, 땅속에 묻힌 뿌리, 목질 잔해 위에서 다발로, 흩어진 무리로 또는 드물게 홀로 자라는 연약한 부생성 주름버섯입니다. 유럽과 북아메리카 전역에 널리 흔하게 분포하며, 전 세계의 다른 온대 지역에서도 기록되어 있습니다.",
+        "cap": "갓은 지름 2–8 cm(드물게 11 cm까지)이며, 어릴 때는 반구형에서 둥근 원뿔형이지만 성숙하면서 종형, 넓은 볼록형 또는 거의 편평하게 펼쳐지고, 때때로 넓고 둔한 중앙 돌기와 물결 모양으로 불규칙하게 방사상으로 갈라지는 가장자리를 가집니다. 흡습성이 매우 강하여 젖었을 때는 꿀황색, 황토색 또는 옅은 황갈색을 띠다가 마르면서 옅은 담황색이나 거의 흰색으로 뚜렷하게 퇴색하며, 중앙에는 따뜻한 옅은 황토색이 남아 있는 경우가 많습니다. 건조하고 광택이 없는 표면은 매끄럽거나 얕은 방사상 주름이 있으며, 어린 갓의 가장자리에는 희고 솜털 같은 막질의 부분피막 잔해가 뚜렷하게 매달려 있습니다. 갓 표피에 수산화칼륨(KOH)을 떨어뜨리면 분홍빛에서 연보라회색 또는 갈회색 반응을 보입니다.",
+        "hymenium": "주름살은 대에 올린붙은형에서 완전붙은형 또는 떨어져 나가는 형태이며, 폭이 좁고 빽빽하거나 매우 빽빽하며 성숙해도 액화되지 않습니다. 처음에는 흰빛을 띠다가 옅은 회보라색 또는 분홍회색을 거쳐 최종적으로 가장자리가 옅은 어두운 초콜릿갈색에서 자갈색으로 변합니다. 담자기는 4포자성입니다. 연낭상체는 풍부하고 벽이 얇으며 무색투명하고 형태가 다양하며(아원통형, 아표주박형, 곤봉형 또는 주머니형), 크기는 최대 약 50 × 15 µm입니다. 측낭상체는 없습니다.",
+        "stipe": "대는 길이 3–10 cm(드물게 13 cm까지), 굵기 0.3–0.8 cm(드물게 1 cm까지)로 원통형이며 위아래 굵기가 일정하고 속이 비어 있으며 매우 약해 쉽게 부러집니다. 표면은 희고 매끄러우며 비단 같은 광택이 있고, 꼭대기 부근에는 미세한 줄무늬나 가루가 덮여 있으며 기부 쪽으로는 희미하게 섬유상-솜털상입니다. 일반적으로 지속적인 턱받이는 없으나, 부분피막의 덧없는 솜털 잔해가 고리 모양의 띠를 이루며 느슨하게 붙어 있을 수 있습니다.",
+        "flesh": "살은 매우 얇고 연약하며 갓에서는 흰빛에서 옅은 탁한 갈색을 띠고, 자르더라도 변색하지 않습니다. 냄새와 맛은 순하고 미미하며 뚜렷한 특징이 없는 버섯 향을 냅니다.",
+        "sporePrint": "어두운 자갈색에서 어두운 초콜릿갈색입니다. 담자포자는 매끄럽고 타원형에서 약간 달걀형이며 끝이 잘린 모양에 발아공이 있고, KOH에서 어두운 갈색을 띠며 크기는 6.5–9.5 × 3.5–5 µm입니다.",
+        "habitat": "활엽수림, 숲속 공터, 공원, 정원, 잔디밭, 목초지, 산책로 가장자리 등에서, 특히 도심 지역에서도 흔히 썩어가는 활엽수 목재, 그루터기, 묻힌 뿌리, 목질 잔해 위에 자라는 부생성 버섯입니다. 온대 유럽과 북아메리카에서는 5월부터 11월까지 다발로, 무리 지어 또는 드물게 홀로 발생하며, 온화한 기후에서는 늦가을부터 한겨울까지 또는 연중 발생합니다.",
+        "uses": "식용할 수 있으나, 자실체의 살이 매우 얇고 맛이 밋밋하며 운반하는 동안 쉽게 부서질 정도로 연약하여 식용 가치는 낮습니다. 일반적으로 식탁용으로 채취할 가치는 떨어지는 것으로 여겨집니다.",
+        "confusion": "Psathyrella piluliformis는 갓이 더 어두운 밤갈색이고 자실체가 전반적으로 더 작으며, 활엽수 그루터기 위에 직접 더 빽빽한 다발로 자라고 측낭상체를 가집니다. Psathyrella leucotephra는 활엽수 목재 위에 빽빽한 다발을 이루며 대에 뚜렷하지만 쉽게 사라지는 막질의 턱받이가 생깁니다. Psathyrella spadiceogrisea는 대개 더 가늘고 젖었을 때 더 어두운 갈색을 띠며, 더 이른 시기에 성긴 무리로 발생하고 풍부한 측낭상체를 가집니다. Psathyrella incerta는 어린 갓이 더 옅은 노란색이고 포자가 더 작으며(6–7.5 × 3.5–4 µm), Psathyrella hymenocephala는 어린 갓이 계피색을 띱니다. Agrocybe praecox는 살이 더 단단하고 탄력이 있으며 막질의 턱받이, 두꺼운 벽의 포자, 담배갈색 포자문을 가집니다.",
+        "notes": "오랫동안 이명 Psathyrella candolleana로 Psathyrella속에 배치되어 있었으나, 분자계통학적 연구를 통해 분리된 Candolleomyces속으로 재분류되었습니다. 넓은 지리적 분포 범위에 걸쳐 자실체의 견고함과 갓 색채에 뚜렷한 변이가 나타나는 것은, 이 학명이 역사적으로 근연 분류군들의 복합군을 포괄해 왔음을 시사합니다."
+      },
+      "lt": {
+        "description": "Trapus, saprotrofinis lakštelinis grybas, augantis kupstais, išsibarsčiusiomis grupėmis arba kartais pavieniui ant pūvančios lapuočių medienos, žemėje esančių šaknų ir medienos liekanų lapuočių miškuose, parkuose, soduose bei vejose. Plačiai paplitęs ir dažnas visoje Europoje bei Šiaurės Amerikoje, taip pat aptinkamas kituose pasaulio vidutinio klimato regionuose.",
+        "cap": "2–8 cm skersmens (kartais iki 11 cm), jauna pusrutuliška ar apvaliai kūgiška, bręstant išsiskleidžianti į varpelio formos, plačiai išgaubtą arba beveik plokščią, kartais su plačiu, buku gūbreliu ir banguotu, netaisyklingu, spinduliškai skilinėjančiu kraštu. Stipriai higrofaninė: drėgna būna medaus geltonumo, ochrinė arba šviesiai gelsvai ruda, o džiūdama smarkiai išblunka iki balsvai smėlinės ar beveik baltos, dažnai išlaikydama šiltesnį blyškiai ochrinį vidurį. Sausas, matinis paviršius yra lygus arba negiliai spinduliškai raukšlėtas, o jaunų kepurėlių pakraštyje kabo ryškios baltos, vatiškai plėvelinės dalinio šydo liekanos. Kalio hidroksidas (KOH) ant kepurėlės odelės sukelia rausvą, alyviniai pilką arba rusvai pilką reakciją.",
+        "hymenium": "Lakšteliai priaugę siaurai, priaugę arba atšokantys, siauri, tankūs ar labai tankūs, bręstant nesuskystėja. Iš pradžių balsvi, vėliau tampa blyškiai pilkšvai alyviniai arba rausvai pilki, o galiausiai tamsiai šokoladiškai rudi ar purpuriškai rudi su šviesiu pakraščiu. Bazidijos ketursporės. Cheilocistidės gausios, plonasienės, bespalvės ir įvairios formos (beveik cilindriškos, beveik maišiškai susiaurėjusios, buožiškos arba maišiškos), iki maždaug 50 × 15 µm dydžio; pleurocistidžių nėra.",
+        "stipe": "3–10 cm ilgio (kartais iki 13 cm) ir 0,3–0,8 cm storio (kartais iki 1 cm), cilindriškas, vienodo storio, tuščiaviduris ir labai trapus, lengvai lūžtantis. Paviršius baltas, lygus ir šilkiškai blizgus, viršūnėje smulkiai dryžuotas arba apšarmojęs, o link pagrindo neryškiai plaušuotai veltiniškas. Patvaraus rinkio paprastai neturi, nors nykstančios dribsniškos dalinio šydo liekanos gali laisvai laikytis rinkį primenančioje zonoje.",
+        "flesh": "Labai plona ir trapi, kepurėlėje balsva ar blyškiai nešvariai ruda, perpjovus spalvos nekeičia. Kvapas ir skonis švelnūs, silpni, neaiškiai grybiški.",
+        "sporePrint": "Tamsiai purpuriškai rudas ar tamsiai šokoladiškai rudas. Bazidiosporos lygios, elipsiškos ar kiek kiaušiniškos, su nukirsta viršūne ir dygimo pora, KOH tirpale tamsiai rudos, 6,5–9,5 × 3,5–5 µm dydžio.",
+        "habitat": "Saprotrofinis ant pūvančios lapuočių medienos, kelmų, žemėje esančių šaknų ir medienos liekanų lapuočių miškuose, miško aikštelėse, parkuose, soduose, vejose, ganyklose ir pakelėse, dažnai ir miestų teritorijose. Vaisiakūnius augina kupstais, gausiomis grupėmis arba kartais pavieniui nuo gegužės iki lapkričio vidutinio klimato Europoje ir Šiaurės Amerikoje, o švelnaus klimato kraštuose – nuo vėlyvo rudens iki viduržiemio arba ištisus metus.",
+        "uses": "Valgomas, tačiau menkos kulinarinės vertės, nes vaisiakūniai labai plonos tramos, blankaus skonio ir tokie trapūs, kad gabenant lengvai sutrupa; paprastai laikomas nevertingu rinkti maistui.",
+        "confusion": "Psathyrella piluliformis turi tamsesnę kaštoniškai rudą kepurėlę, paprastai smulkesnius vaisiakūnius, auga tankesniais kupstais tiesiogiai ant lapuočių kelmų ir turi pleurocistidžių. Psathyrella leucotephra sudaro tankius kupstus ant lapuočių medienos ir ant koto išaugina ryškų, greitai nykstantį plėvelinį rinkį. Psathyrella spadiceogrisea paprastai yra lieknesnė ir drėgna būna tamsiau ruda, pasirodo anksčiau retesnėmis grupėmis bei turi gausių pleurocistidžių. Psathyrella incerta išsiskiria šviesesne geltona jauna kepurėle ir smulkesnėmis sporomis (6–7,5 × 3,5–4 µm), o Psathyrella hymenocephala jauna kepurėlė yra cinamono spalvos. Agrocybe praecox pasižymi tvirtesne, stangresne trama, plėveliniu rinkiu, storasienėmis sporomis ir tabako rudos spalvos sporų atspaudu.",
+        "notes": "Ilgą laiką priskirtas Psathyrella genčiai sinonimu Psathyrella candolleana, šis grybas po molekulinių filogenetinių tyrimų buvo perkeltas į atskirtą Candolleomyces gentį. Ryškūs vaisiakūnių stambumo ir kepurėlės spalvos skirtumai plačiame areale rodo, kad šis pavadinimas istoriškai apėmė artimai giminingų taksonų kompleksą."
+      },
+      "lv": {
+        "description": "Trausla, saprotrofa lapiņu sēne, kas aug ceros, izkliedētās grupās vai reizēm pa vienai uz trūdošas lapu koku koksnes, ieraktām saknēm un koksnes atliekām lapu koku mežos, parkos, dārzos un zālājos. Plaši izplatīta un bieža Eiropā un Ziemeļamerikā, sastopama arī citos mērenās joslas reģionos visā pasaulē.",
+        "cap": "2–8 cm plata (reizēm līdz 11 cm), jaunībā puslodes veida līdz noapaļoti koniska, nobriestot izplešas līdz zvanveida, plaši izliektai vai gandrīz plakanai, dažkārt ar platu, strupu pauguru un viļņainu, nelīdzenu, radiāli ieplīstošu malu. Spēcīgi higrofāna — mitrā laikā medusdzeltena, okera vai gaiši dzeltenbrūna, bet žūstot izteikti izbalo līdz gaiši smilškrāsai vai gandrīz baltai, bieži saglabājot siltāku gaiši okera centru. Sausā, matētā virsma ir gluda vai sekli radiāli grumbaina, un jaunu cepurīšu malā karājas labi pamanāmas baltas, vataini plēvainas daļējā plīvura atliekas. Kālija hidroksīds (KOH) uz cepurītes virsmiziņas dod sārti līdz ceriņpelēku vai brūnganpelēku reakciju.",
+        "hymenium": "Lapiņas šauri līdz pilnīgi pieaugušas vai ar laiku atdalās no kātiņa, šauras, ciešas līdz blīvas, nogatavojoties neizplūst. Sākumā baltganas, vēlāk kļūst gaiši pelēkceriņkrāsas vai sārtpelēkas un beidzot tumši šokolādesbrūnas līdz purpurbrūnas ar gaišu šķautni. Bazīdijas ir četrsporu. Heilocistīdas ir bagātīgas, plānsienainas, bezkrāsainas un mainīgas formas (gandrīz cilindriskas, gandrīz pudelesveida, vālesveida vai maisveida), sasniedzot aptuveni 50 × 15 µm; pleirocistīdu nav.",
+        "stipe": "3–10 cm garš (reizēm līdz 13 cm) un 0,3–0,8 cm resns (reizēm līdz 1 cm), cilindrisks, vienāda resnuma, dobs un ļoti trausls, viegli lūstošs. Virsma ir balta, gluda un zīdaina, pie galotnes smalki svītraina vai apsarmota, bet pie pamatnes vāji šķiedraini tūbaina. Pastāvīga gredzena parasti nav, lai gan īslaicīgas pārslainas daļējā plīvura atliekas var vaļīgi pieķerties gredzenveida joslā.",
+        "flesh": "Ļoti plāns un trausls, cepurītē baltgans līdz gaiši netīri brūngans, griezumā krāsu nemaina. Smarža un garša ir maiga, vāja un neizteikti sēņaina.",
+        "sporePrint": "Tumši purpurbrūns līdz tumši šokolādesbrūns. Bazīdijsporas ir gludas, elipsoīdas līdz nedaudz olveida ar nošķeltu galu un dīgšanas poru, KOH šķīdumā tumši brūnas, 6,5–9,5 × 3,5–5 µm lielas.",
+        "habitat": "Saprotrofa uz trūdošas lapu koku koksnes, celmiem, ieraktām saknēm un koksnes atliekām lapu koku mežos, meža laucēs, parkos, dārzos, zālājos, ganībās un gar takām, bieži arī pilsētvidē. Aug ceros, kuplās grupās vai reizēm pa vienai no maija līdz novembrim mērenās joslas Eiropā un Ziemeļamerikā, bet maigā klimatā — no vēlā rudens līdz ziemas vidum vai visu gadu.",
+        "uses": "Ēdama, taču ar mazu kulināro vērtību, jo augļķermeņi ir ļoti plānmīkstaini, neizteiksmīgas garšas un tik trausli, ka pārvadājot viegli sadrupst; parasti tiek uzskatīta par nevērtīgu uzturam.",
+        "confusion": "Psathyrella piluliformis ir ar tumšāku kastaņbrūnu cepurīti, kopumā mazākiem augļķermeņiem, aug blīvākos ceros tieši uz lapu koku celmiem un tai ir pleirocistīdas. Psathyrella leucotephra veido blīvus cerus uz lapu koku koksnes un attīsta izteiktu, ātri zūdošu plēvainu gredzenu uz kātiņa. Psathyrella spadiceogrisea parasti ir slaidāka un mitrā laikā tumšāk brūna, aug agrāk vaļīgākās grupās un tai ir bagātīgas pleirocistīdas. Psathyrella incerta ir ar gaišāku dzeltenu jauno cepurīti un mazākām sporām (6–7,5 × 3,5–4 µm), savukārt Psathyrella hymenocephala jaunā cepurīte ir kanēļkrāsas. Agrocybe praecox ir ar stingrāku, elastīgāku mīkstumu, plēvainu gredzenu, biezsienainām sporām un tabakasbrūnu sporu nospiedumu.",
+        "notes": "Ilgi tika iekļauta Psathyrella ģintī ar sinonīmu Psathyrella candolleana, taču molekulārās filoģenētikas pētījumi to pārcēla uz nodalīto ģinti Candolleomyces. Izteiktā mainība augļķermeņu masīvitātē un cepurītes krāsojumā visā plašajā izplatības areālā liecina, ka šis nosaukums vēsturiski apvienojis cieši radniecīgu taksonu kompleksu."
+      },
+      "nl": {
+        "description": "Een breekbare, saprotrofe plaatjeszwam die in bundels, verspreide groepen of soms alleenstaand groeit op rottend loofhout, ondergrondse wortels en houtresten in loofbossen, parken, tuinen en gazons. De soort is wijdverspreid en algemeen in Europa en Noord-Amerika, en wordt ook waargenomen in andere gematigde streken wereldwijd.",
+        "cap": "2–8 cm breed (soms tot 11 cm), jong halfbolvormig tot afgerond kegelvormig, bij rijpheid uitspreidend tot klokvormig, breed gewelfd of bijna vlak, soms met een brede, stompe umbo en een golvende, onregelmatige, radiaal inscheurende rand. Sterk hygrofaan, vochtig honinggeel, okerkleurig of licht taankleurig bruin en bij het opdrogen opvallend verblekend tot bleek zeemkleurig of bijna wit, waarbij het centrum vaak een warmere bleekoker tint behoudt. Het droge, matte oppervlak is glad of oppervlakkig radiaal gerimpeld, en jonge hoeden dragen opvallende witte, wollig-vliezige resten van het gedeeltelijk velum langs de rand. Kaliumhydroxide (KOH) op de hoedhuid geeft een rozeachtige tot lilagrijze of bruingrijze reactie.",
+        "hymenium": "De plaatjes zijn smal aangehecht tot aangehecht of loslatend, smal en dicht opeen tot zeer dicht opeenstaand, zonder bij rijpheid te vervloeien. Ze zijn aanvankelijk witachtig, verkleuren naar bleek grijslila of rozegrijs en worden uiteindelijk donker chocoladebruin tot purperbruin met een bleke snede. De basidiën zijn viersporig. Cheilocystiden zijn talrijk, dunwandig, hyalien en variabel van vorm (bijna cilindrisch, bijna zakvormig-ingesnoerd, knotsvormig of zakvormig), tot ongeveer 50 × 15 µm groot; pleurocystiden ontbreken.",
+        "stipe": "3–10 cm lang (soms tot 13 cm) en 0,3–0,8 cm dik (soms tot 1 cm), cilindrisch, gelijkmatig dik, hol en zeer breekbaar, zodat hij gemakkelijk afknapt. Het oppervlak is wit, glad en zijdeachtig glanzend, aan de top fijn gestreept of berijpt en naar de basis toe zwak vezelig-viltig. Een blijvende ring ontbreekt doorgaans, al kunnen vluchtige vlokkige resten van het gedeeltelijk velum losjes in een ringvormige zone achterblijven.",
+        "flesh": "Zeer dun en breekbaar, witachtig tot bleek vuilbruin in de hoed, niet verkleurend bij doorsnijden. De geur en smaak zijn mild, zwak en onopvallend paddenstoelachtig.",
+        "sporePrint": "Donker purperbruin tot donker chocoladebruin. De basidiosporen zijn glad, ellipsoïde tot licht eivormig met een afgeknotte top en kiempore, donkerbruin in KOH, 6,5–9,5 × 3,5–5 µm groot.",
+        "habitat": "Saprotroof op rottend loofhout, stronken, ondergrondse wortels en houtresten in loofbossen, open plekken in bossen, parken, tuinen, gazons, weilanden en langs paden, vaak ook in stedelijk gebied. Vormt vruchtlichamen in bundels, dichte groepen of soms alleenstaand van mei tot november in gematigd Europa en Noord-Amerika, en van de late herfst tot midden in de winter of het hele jaar door in milde klimaten.",
+        "uses": "Eetbaar, maar van geringe culinaire waarde omdat de vruchtlichamen zeer dunvlezig, flauw van smaak en zo breekbaar zijn dat ze tijdens het vervoer gemakkelijk verkruimelen; de soort wordt over het algemeen niet als de moeite waard voor de keuken beschouwd.",
+        "confusion": "Psathyrella piluliformis heeft een donkerdere kastanjebruine hoed, over het algemeen kleinere vruchtlichamen, groeit in dichtere bundels direct op loofhoutstronken en bezit pleurocystiden. Psathyrella leucotephra vormt dichte bundels op loofhout en ontwikkelt een duidelijke, vergankelijke vliezige ring op de steel. Psathyrella spadiceogrisea is doorgaans slanker en vochtig donkerder bruin, verschijnt vroeger in lossere groepen en heeft talrijke pleurocystiden. Psathyrella incerta heeft een bleker gele jonge hoed en kleinere sporen (6–7,5 × 3,5–4 µm), terwijl Psathyrella hymenocephala een kaneelkleurige jonge hoed heeft. Agrocybe praecox heeft steviger, taaier vlees, een vliezige ring, dikwandige sporen en een tabaksbruine sporenprint.",
+        "notes": "De soort werd lange tijd onder het synoniem Psathyrella candolleana in het geslacht Psathyrella geplaatst, maar moleculair-fylogenetisch onderzoek wees haar toe aan het afgesplitste geslacht Candolleomyces. Duidelijke variatie in forsigheid en hoedkleur binnen het grote verspreidingsgebied wijst erop dat deze naam historisch gezien een complex van nauw verwante taxa heeft omvat."
+      },
+      "no": {
+        "description": "En skjør, saprotrof skivesopp som danner fruktlegemer i knipper, spredte grupper eller av og til enkeltvis på råtnende løvved, nedgravde røtter og trerester i løvskog, parker, hager og plener. Den er vidt utbredt og vanlig i Europa og Nord-Amerika, og er også registrert i andre tempererte områder verden over.",
+        "cap": "2–8 cm bred (av og til opptil 11 cm), som ung halvkuleformet til avrundet kjegleformet, senere utbredt til klokkeformet, bredt hvelvet eller nesten flat, av og til med en bred, butt pukkel og en bølget, uregelmessig, radiært oppsprukket kant. Sterkt hygrofan, honninggul, okerfarget eller lys gulbrun som fuktig og tydelig avblekende til blekt semsket skinnfarget eller nesten hvit ved tørking, ofte med et varmere blekt okerfarget midtparti. Den tørre, matte overflaten er glatt eller grunt radiært rynket, og unge hatter har iøynefallende hvite, bomullsaktig-hinneaktige rester av delhyllet hengende fra kanten. Kaliumhydroksid (KOH) på hatthuden gir en rosaaktig til lillagrå eller brungrå reaksjon.",
+        "hymenium": "Skivene er smalt tilvokste til tilvokste eller løsnende, smale og tette til svært tette, uten å flyte hen ved modenhet. De er først hvitaktige, blir blekt grålilla eller rosagrå og til slutt mørkt sjokoladebrune til purpurbrune med blek egg. Basidiene er firesporede. Cheilocystidene er tallrike, tynnveggede, hyaline og variable i form (nesten sylindriske, nesten sekkformet innsnørte, kølleformede eller sekkformede) og måler opptil ca. 50 × 15 µm; pleurocystider mangler.",
+        "stipe": "3–10 cm lang (av og til opptil 13 cm) og 0,3–0,8 cm tykk (av og til opptil 1 cm), sylindrisk, jevntykk, hul og svært skjør, slik at den lett brekker. Overflaten er hvit, glatt og silkeglinsende, fint stripet eller pudret nær toppen og svakt trådet-filtet mot basis. Den mangler vanligvis en varig ring, selv om flyktige fnokkete rester av delhyllet kan henge løst i en ringlignende sone.",
+        "flesh": "Svært tynt og skjørt, hvitaktig til blekt skittenbrunt i hatten, uforanderlig ved overskjæring. Lukt og smak er milde, svake og ubestemmelig soppaktige.",
+        "sporePrint": "Mørkt purpurbrunt til mørkt sjokoladebrunt. Basidiesporene er glatte, ellipsoide til svakt eggformede med avkuttet spiss og spirepore, mørkebrune i KOH, 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrof på råtnende løvved, stubber, nedgravde røtter og trerester i løvskog, skogslysninger, parker, hager, plener, beitemark og langs stier, ofte i urbane strøk. Danner fruktlegemer i knipper, tette grupper eller av og til enkeltvis fra mai til november i tempererte deler av Europa og Nord-Amerika, og fra senhøsten til midt på vinteren eller året rundt i milde klimaer.",
+        "uses": "Spiselig, men av liten kulinarisk verdi fordi fruktlegemene er svært tynnkjøttede, smaksfattige og så skjøre at de lett smuldrer under transport; den regnes vanligvis ikke som verdt å samle til mat.",
+        "confusion": "Psathyrella piluliformis har mørkere kastanjebrun hatt, generelt mindre fruktlegemer, vokser i tettere knipper direkte på løvtrestubber og har pleurocystider. Psathyrella leucotephra danner tette tuer på løvved og utvikler en tydelig, flyktig hinneaktig ring på stilken. Psathyrella spadiceogrisea er vanligvis slankere og mørkere brun som fuktig, dukker opp tidligere i løsere grupper og har tallrike pleurocystider. Psathyrella incerta har lysere gul ung hatt og mindre sporer (6–7,5 × 3,5–4 µm), mens Psathyrella hymenocephala har kanelfarget ung hatt. Agrocybe praecox har fastere, mer motstandsdyktig kjøtt, hinneaktig ring, tykkveggede sporer og tobakksbrunt sporeavtrykk.",
+        "notes": "Etter lenge å ha vært plassert i Psathyrella under synonymet Psathyrella candolleana har molekylære fylogenetiske studier overført arten til den utskilte slekten Candolleomyces. Tydelig variasjon i kraftighet og hattfarge på tvers av det vide utbredelsesområdet tyder på at navnet historisk har omfattet et kompleks av nært beslektede taxa."
+      },
+      "pl": {
+        "description": "Kruchy, saprotroficzny grzyb blaszkowy, owocnikujący kępkowo, w rozproszonych grupach lub sporadycznie pojedynczo na rozkładającym się drewnie drzew liściastych, zagrzebanych korzeniach i szczątkach drzewnych w lasach liściastych, parkach, ogrodach i na trawnikach. Szeroko rozpowszechniony i pospolity w całej Europie oraz Ameryce Północnej, notowany również w innych regionach strefy umiarkowanej na świecie.",
+        "cap": "Średnicy 2–8 cm (wyjątkowo do 11 cm), za młodu półkulisty do zaokrąglenie stożkowatego, z wiekiem dzwonkowaty, szeroko wypukły aż po niemal płaski, niekiedy z szerokim, tępym garbkiem oraz falistym, nieregularnym, promieniście pękającym brzegiem. Silnie higrofaniczny, w stanie wilgotnym miodowożółty, ochrowy lub jasnobrązowawy, podczas wysychania wyraźnie blednący do bladoochrowego lub niemal białego, często z zachowaniem cieplejszego, bladoochrowego środka. Sucha, matowa powierzchnia jest gładka lub płytko promieniście pomarszczona, a młode kapelusze mają wyraźne, białe, watowato-błoniaste resztki osłony częściowej zwisające z brzegu. Wodorotlenek potasu (KOH) na skórce kapelusza daje reakcję różowawą do liliowoszarej lub brązowawoszarej.",
+        "hymenium": "Blaszki wąsko przyrośnięte do przyrośniętych lub oddzielające się, wąskie, gęste do bardzo gęstych, w dojrzałości nierozpływające się. Początkowo białawe, przechodzące w blado szaroliliowe lub różowawoszare, a ostatecznie ciemnoczekoladowobrązowe do purpurowobrązowych z jasnym ostrzem. Podstawki czterozarodnikowe. Cheilocystydy liczne, cienkościenne, bezbarwne i zmienne w kształcie (prawie cylindryczne, prawie workowate, maczugowate lub pęcherzykowate), o wymiarach do około 50 × 15 µm; pleurocystyd brak.",
+        "stipe": "Długości 3–10 cm (wyjątkowo do 13 cm) i grubości 0,3–0,8 cm (wyjątkowo do 1 cm), cylindryczny, równogruby, pusty i bardzo kruchy, łatwo łamiący się. Powierzchnia biała, gładka i jedwabiście połyskująca, przy szczycie delikatnie prążkowana lub oprószona, a ku podstawie słabo włókienkowato-filcowata. Zazwyczaj pozbawiony trwałego pierścienia, choć nietrwałe, kłaczkowate resztki osłony częściowej mogą luźno przylegać w pierścieniowatej strefie.",
+        "flesh": "Bardzo cienki i kruchy, białawy do blado brudnobrązowawego w kapeluszu, niezmieniający barwy po przekrojeniu. Zapach i smak łagodne, słabe i niewyraźnie grzybowe.",
+        "sporePrint": "Ciemnopurpurowobrązowy do ciemnoczekoladowobrązowego. Zarodniki podstawkowe gładkie, elipsoidalne do lekko jajowatych ze ściętym wierzchołkiem i porą rostkową, ciemnobrązowe w KOH, o wymiarach 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotroficzny na rozkładającym się drewnie drzew liściastych, pniakach, zagrzebanych korzeniach i szczątkach drzewnych w lasach liściastych, na leśnych polanach, w parkach, ogrodach, na trawnikach, pastwiskach i wzdłuż ścieżek, często na obszarach miejskich. Owocnikuje kępkowo, w gromadnych grupach lub sporadycznie pojedynczo od maja do listopada w umiarkowanej strefie Europy i Ameryki Północnej, a od późnej jesieni do połowy zimy lub przez cały rok w łagodnym klimacie.",
+        "uses": "Jadalny, lecz o niewielkiej wartości kulinarnej, ponieważ owocniki są bardzo cienkomięsiste, mdłe w smaku i tak kruche, że łatwo kruszą się podczas transportu; powszechnie uważa się go za niewartego zbioru do celów spożywczych.",
+        "confusion": "Psathyrella piluliformis ma ciemniejszy, kasztanowobrązowy kapelusz, na ogół mniejsze owocniki, rośnie w gęstszych kępach bezpośrednio na pniakach drzew liściastych i posiada pleurocystydy. Psathyrella leucotephra tworzy gęste kępy na drewnie drzew liściastych i wykształca na trzonie wyraźny, zanikający błoniasty pierścień. Psathyrella spadiceogrisea jest zazwyczaj smuklejsza i ciemniej brązowa w stanie wilgotnym, owocnikuje wcześniej w luźniejszych grupach i ma liczne pleurocystydy. Psathyrella incerta ma za młodu bledszy, żółtawy kapelusz i mniejsze zarodniki (6–7,5 × 3,5–4 µm), natomiast Psathyrella hymenocephala ma za młodu kapelusz barwy cynamonowej. Agrocybe praecox ma jędrniejszy, bardziej elastyczny miąższ, błoniasty pierścień, grubościenne zarodniki i tytoniowobrązowy wysyp zarodników.",
+        "notes": "Przez długi czas zaliczany do rodzaju Psathyrella pod synonimem Psathyrella candolleana, został przeniesiony na podstawie badań filogenetycznych do wydzielonego rodzaju Candolleomyces. Wyraźna zmienność budowy i zabarwienia kapelusza w obrębie jego szerokiego zasięgu geograficznego wskazuje, że nazwa ta historycznie obejmowała kompleks blisko spokrewnionych taksonów."
+      },
+      "pt": {
+        "description": "Um cogumelo frágil, saprotrófico e com lâminas, que frutifica em tufos, grupos dispersos ou ocasionalmente de forma solitária sobre madeira de folhosas em decomposição, raízes enterradas e detritos lenhosos em bosques caducifólios, parques, jardins e relvados. Amplamente distribuído e comum na Europa e na América do Norte, encontra-se também registado noutras regiões temperadas de todo o mundo.",
+        "cap": "Com 2–8 cm de largura (ocasionalmente até 11 cm), hemisférico a cónico-arredondado quando jovem, expandindo-se para campanulado, amplamente convexo ou quase plano na maturidade, por vezes com um umbo largo e obtuso e margem ondulada, irregular e radialmente fendida. Fortemente higrófano, amarelo-mel, ocre ou castanho-amarelado claro quando húmido, descolorindo-se acentuadamente para bege-pálido ou quase branco ao secar, mantendo frequentemente o centro num ocre-pálido mais quente. A superfície seca e mate é lisa ou ligeiramente enrugada radialmente, e os chapéus jovens apresentam restos brancos, algodonosos-membranosos e bem visíveis do véu parcial pendentes da margem. O hidróxido de potássio (KOH) na cutícula do chapéu produz uma reação rosada a cinzento-lilás ou cinzento-acastanhada.",
+        "hymenium": "As lâminas são adnexas a adnatas ou separam-se do estipe, estreitas e próximas a apertadas, sem deliquescer na maturidade. São esbranquiçadas de início, passando a cinzento-lilás pálido ou cinzento-rosado e finalmente a castanho-chocolate escuro a castanho-purpúreo, com aresta clara. Os basídios são tetraspóricos. Os queilocistídios são abundantes, de parede fina, hialinos e de forma variável (subcilíndricos, subutriformes, claviformes ou saciformes), medindo até cerca de 50 × 15 µm; os pleurocistídios estão ausentes.",
+        "stipe": "Com 3–10 cm de comprimento (ocasionalmente até 13 cm) e 0,3–0,8 cm de espessura (ocasionalmente até 1 cm), cilíndrico, uniforme, oco e muito frágil, partindo-se com facilidade. A superfície é branca, lisa e acetinada, finamente estriada ou pruinosa junto ao ápice e ligeiramente fibrilosa-feltrosa em direção à base. Normalmente não possui anel persistente, embora restos fugazes e flocosos do véu parcial possam aderir frouxamente numa zona anelar.",
+        "flesh": "Muito fina e frágil, esbranquiçada a castanho-sujo pálido no chapéu, imutável ao corte. O odor e o sabor são suaves, ténues e indistintamente fúngicos.",
+        "sporePrint": "Castanho-purpúreo escuro a castanho-chocolate escuro. Os basidiósporos são lisos, elipsoides a ligeiramente ovoides, com ápice truncado e poro germinativo, castanho-escuros em KOH, medindo 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrófico sobre madeira de folhosas em decomposição, cepos, raízes enterradas e detritos lenhosos em bosques caducifólios, clareiras, parques, jardins, relvados, pastagens e ao longo de trilhos, frequentemente em áreas urbanas. Frutifica em tufos, grupos gregários ou ocasionalmente solitário de maio a novembro na Europa temperada e na América do Norte, e do final do outono até meados do inverno ou durante todo o ano em climas amenos.",
+        "uses": "Comestível, mas de escasso valor culinário devido aos corpos frutíferos terem carne muito fina, sabor insípido e serem tão frágeis que se desfazem facilmente durante o transporte; geralmente é considerado sem interesse gastronómico.",
+        "confusion": "Psathyrella piluliformis tem o chapéu castanho-avermelhado mais escuro, corpos frutíferos geralmente menores, cresce em tufos mais densos diretamente sobre cepos de folhosas e possui pleurocistídios. Psathyrella leucotephra forma tufos densos sobre madeira de folhosas e desenvolve um anel membranoso nítido e fugaz no estipe. Psathyrella spadiceogrisea é tipicamente mais esguia e castanho mais escuro quando húmida, frutifica mais cedo em grupos mais soltos e apresenta pleurocistídios abundantes. Psathyrella incerta tem o chapéu jovem amarelo mais pálido e esporos menores (6–7,5 × 3,5–4 µm), enquanto Psathyrella hymenocephala apresenta o chapéu jovem cor de canela. Agrocybe praecox tem carne mais firme e resistente, um anel membranoso, esporos de parede espessa e esporada castanho-tabaco.",
+        "notes": "Durante muito tempo incluída em Psathyrella sob o sinónimo Psathyrella candolleana, estudos de filogenia molecular transferiram-na para o género segregado Candolleomyces. A variação acentuada na robustez e na coloração do chapéu ao longo da sua ampla distribuição geográfica indica que o nome abrangeu historicamente um complexo de táxones estreitamente aparentados."
+      },
+      "ro": {
+        "description": "O ciupercă fragilă, saprotrofă, cu lamele, care fructifică în buchete, grupuri răsfirate sau ocazional solitar pe lemn de foioase în descompunere, rădăcini îngropate și resturi lemnoase din păduri de foioase, parcuri, grădini și pajiști. Larg răspândită și comună în Europa și America de Nord, este semnalată și în alte regiuni temperate din lume.",
+        "cap": "Lată de 2–8 cm (ocazional până la 11 cm), emisferică până la conic-rotunjită la tinerețe, desfăcându-se apoi în formă campanulată, larg convexă sau aproape plană la maturitate, uneori cu un mamelon larg, obtuz și margine ondulată, neregulată, care se crapă radial. Puternic higrofană, galben-mierie, ocru sau brun-gălbuie deschis pe vreme umedă, decolorându-se accentuat spre crem-pal sau aproape alb pe măsură ce se usucă, păstrând adesea un centru ocru pal mai cald. Suprafața uscată și mată este netedă sau slab ridată radial, iar pălăriile tinere poartă pe margine resturi albe, vizibile, bumbăcoase-membranoase ale vălului parțial. Hidroxidul de potasiu (KOH) pe cuticula pălăriei produce o reacție rozalie până la cenușiu-liliachie sau cenușiu-brunie.",
+        "hymenium": "Lamelele sunt adnexe până la adnate sau se desprind de picior, înguste, dese până la foarte dese, fără a se lichefia la maturitate. Sunt albicioase la început, devenind cenușiu-liliachii pal sau roz-cenușii și în final brun-ciocolatii închis până la brun-purpurii, cu muchia mai deschisă. Bazidiile sunt tetrasporice. Cheilocistidele sunt abundente, cu pereți subțiri, hialine și de formă variabilă (subcilindrice, subutriforme, clavate sau saciforme), măsurând până la circa 50 × 15 µm; pleurocistidele lipsesc.",
+        "stipe": "Lung de 3–10 cm (ocazional până la 13 cm) și gros de 0,3–0,8 cm (ocazional până la 1 cm), cilindric, egal, gol pe dinăuntru și foarte fragil, rupându-se ușor. Suprafața este albă, netedă și satinată, fin striată sau pruinoasă spre vârf și ușor fibrilos-pâsloasă spre bază. În mod obișnuit nu are un inel persistent, deși resturi trecătoare, flocoase ale vălului parțial pot adera slab într-o zonă inelară.",
+        "flesh": "Foarte subțire și fragilă, albicioasă până la brun-murdărie pal în pălărie, neschimbătoare la tăiere. Mirosul și gustul sunt blânde, slabe și vag fungice.",
+        "sporePrint": "Brun-purpurie închis până la brun-ciocolatie închis. Bazidiosporii sunt netezi, elipsoidali până la ușor ovoidali, cu vârful trunchiat și por germinativ, brun-închiși în KOH, măsurând 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrofă pe lemn de foioase în descompunere, cioate, rădăcini îngropate și resturi lemnoase în păduri de foioase, poieni, parcuri, grădini, peluze, pășuni și de-a lungul potecilor, frecvent în zone urbane. Fructifică în buchete, grupuri numeroase sau ocazional solitar din mai până în noiembrie în Europa temperată și America de Nord, iar în climatele blânde de la sfârșitul toamnei până la mijlocul iernii sau pe tot parcursul anului.",
+        "uses": "Comestibilă, însă de valoare culinară minoră, deoarece corpurile de fructificare au carnea foarte subțire, gust fad și sunt atât de fragile încât se sfărâmă ușor la transport; în general nu este considerată demnă de consum.",
+        "confusion": "Psathyrella piluliformis are pălăria brun-castanie mai închisă, corpuri de fructificare în general mai mici, crește în buchete mai dense direct pe cioate de foioase și prezintă pleurocistide. Psathyrella leucotephra formează tufe dense pe lemn de foioase și dezvoltă un inel membranos distinct, trecător pe picior. Psathyrella spadiceogrisea este de obicei mai zveltă și brun mai închis pe vreme umedă, fructifică mai devreme în grupuri mai rare și are pleurocistide abundente. Psathyrella incerta are pălăria tânără galben mai pal și spori mai mici (6–7,5 × 3,5–4 µm), în timp ce Psathyrella hymenocephala are pălăria tânără de culoarea scorțișoarei. Agrocybe praecox are carnea mai fermă și mai rezistentă, un inel membranos, spori cu pereți groși și amprentă sporală brun-tutun.",
+        "notes": "Încadrată mult timp în genul Psathyrella sub sinonimul Psathyrella candolleana, studiile de filogenie moleculară au reatribuit-o genului separat Candolleomyces. Variația pronunțată a robusteții și a coloritului pălăriei de-a lungul arealului său geografic extins indică faptul că acest nume a cuprins istoric un complex de taxoni strâns înrudiți."
+      },
+      "ru": {
+        "description": "Хрупкий сапротрофный пластинчатый гриб, плодоносящий сростками, рассеянными группами или изредка одиночно на гниющей лиственной древесине, погребенных корнях и древесных остатках в лиственных лесах, парках, садах и на газонах. Широко распространен и обычен в Европе и Северной Америке, также отмечается в других умеренных регионах мира.",
+        "cap": "Шляпка диаметром 2–8 см (изредка до 11 см), в молодости полушаровидная до округло-конической, при созревании раскрывается до колокольчатой, широковыпуклой или почти плоской, иногда с широким тупым бугорком и волнистым, неровным, радиально растрескивающимся краем. Сильно гигрофанная: во влажном состоянии медово-желтая, охристая или светло-желтовато-коричневая, при подсыхании заметно выцветает до бледно-палевой или почти белой, часто сохраняя более теплый бледно-охристый центр. Сухая матовая поверхность гладкая или неглубоко радиально морщинистая, а на молодых шляпках по краю свисают заметные белые хлопьевидно-пленчатые остатки частного покрывала. Гидроксид калия (KOH) на кожице шляпки дает розоватую до сиренево-серой или коричневато-серой реакцию.",
+        "hymenium": "Пластинки узкоприросшие до приросших или отделяющиеся от ножки, узкие, частые до очень частых, при созревании не расплываются. Сначала беловатые, затем становятся бледно-серовато-сиреневыми или розовато-серыми и наконец темно-шоколадно-коричневыми до пурпурно-коричневых со светлым краем. Базидии четырехспоровые. Хейлоцистиды многочисленные, тонкостенные, гиалиновые и изменчивые по форме (почти цилиндрические, почти мешковидно-бутылковидные, булавовидные или мешковидные), размером примерно до 50 × 15 мкм; плевроцистиды отсутствуют.",
+        "stipe": "Ножка длиной 3–10 см (изредка до 13 см) и толщиной 0,3–0,8 см (изредка до 1 см), цилиндрическая, ровная, полая и очень хрупкая, легко ломается. Поверхность белая, гладкая и шелковистая, тонкоштриховатая или мучнисто-припудренная близ вершины и слабо волокнисто-войлочная к основанию. Постоянного кольца обычно нет, хотя недолговечные хлопьевидные остатки частного покрывала могут рыхло держаться в виде кольцевой зоны.",
+        "flesh": "Мякоть очень тонкая и хрупкая, беловатая до бледно-грязно-коричневатой в шляпке, на срезе не меняет цвет. Запах и вкус мягкие, слабые, невыразительно грибные.",
+        "sporePrint": "Споровый порошок темно-пурпурно-коричневый до темно-шоколадно-коричневого. Базидиоспоры гладкие, эллипсоидные до слегка яйцевидных, с усеченной вершиной и порой прорастания, темно-коричневые в KOH, размером 6,5–9,5 × 3,5–5 мкм.",
+        "habitat": "Сапротроф на гниющей лиственной древесине, пнях, погребенных корнях и древесных остатках в лиственных лесах, на лесных полянах, в парках, садах, на газонах, пастбищах и вдоль троп, нередко в городской черте. Плодоносит сростками, большими группами или изредка одиночно с мая по ноябрь в умеренных районах Европы и Северной Америки, а в мягком климате — с поздней осени до середины зимы или круглогодично.",
+        "uses": "Съедобный, однако имеет незначительную кулинарную ценность, поскольку плодовые тела очень тонкомясистые, пресные и настолько хрупкие, что легко крошатся при транспортировке; как правило, собирать его не считается целесообразным.",
+        "confusion": "Psathyrella piluliformis имеет более темную каштаново-коричневую шляпку, в целом более мелкие плодовые тела, растет более плотными сростками непосредственно на лиственных пнях и обладает плевроцистидами. Psathyrella leucotephra образует плотные пучки на лиственной древесине и формирует отчетливое, быстро исчезающее пленчатое кольцо на ножке. Psathyrella spadiceogrisea обычно стройнее и темнее коричневого цвета во влажном состоянии, плодоносит раньше более рыхлыми группами и имеет многочисленные плевроцистиды. Psathyrella incerta отличается более бледно-желтой молодой шляпкой и более мелкими спорами (6–7,5 × 3,5–4 мкм), тогда как у Psathyrella hymenocephala молодая шляпка коричной окраски. Agrocybe praecox обладает более плотной, упругой мякотью, пленчатым кольцом, толстостенными спорами и табачно-коричневым споровым порошком.",
+        "notes": "Долгое время вид относили к роду Psathyrella под синонимом Psathyrella candolleana, но молекулярно-филогенетические исследования перенесли его в выделенный род Candolleomyces. Заметная изменчивость размеров, массивности и окраски шляпки на протяжении широкого ареала указывает на то, что это название исторически охватывало комплекс близкородственных таксонов."
+      },
+      "sk": {
+        "description": "Krehká saprotrofná lupeňovitá huba, ktorá plodí v trsoch, roztrúsených skupinách alebo ojedinele jednotlivo na tlejúcom dreve listnáčov, zakopaných koreňoch a drevných zvyškoch v listnatých lesoch, parkoch, záhradách a na trávnikoch. Je široko rozšírená a hojná v celej Európe a Severnej Amerike a zaznamenaná je aj v ďalších oblastiach mierneho pásma po celom svete.",
+        "cap": "Široký 2–8 cm (ojedinele až 11 cm), za mladi polguľovitý až zaoblene kužeľovitý, v dospelosti zvoncovitý, široko klenutý až takmer plochý, niekedy so širokým tupým hrboľom a zvlneným, nepravidelným, radiálne sa roztrhávajúcim okrajom. Výrazne hygrofánny, za vlhka medovožltý, okrový alebo svetlo žltohnedý, za sucha zreteľne bledne do bledožltkastej až takmer bielej farby, pričom si často zachováva teplejší bledo okrový stred. Suchý matný povrch je hladký alebo plytko radiálne vráskavý a mladé klobúky nesú nápadné biele vatovito blanité zvyšky čiastočného závoja (véla) visiace z okraja. Hydroxid draselný (KOH) na pokožke klobúka vyvoláva ružovkastú až lila-sivú alebo hnedastosivú reakciu.",
+        "hymenium": "Lupene sú úzko pripojené až prirastené alebo oddeľujúce sa, úzke, husté až veľmi husté a v dospelosti sa nerozplývajú. Spočiatku sú belavé, neskôr bledosivolilavé alebo ružovkastosivé a nakoniec tmavo čokoládovohnedé až purpurovohnedé so svetlým ostrím. Bazídiá sú štvorvýtrusné. Cheilocystidy sú početné, tenkostenné, hyalínne a tvarovo premenlivé (takmer valcovité, takmer fľaškovité, kyjakovité alebo vakovité), veľké približne do 50 × 15 µm; pleurocystidy chýbajú.",
+        "stipe": "Dlhý 3–10 cm (ojedinele až 13 cm) a hrubý 0,3–0,8 cm (ojedinele až 1 cm), valcovitý, rovnako hrubý, dutý a veľmi krehký, ľahko sa láme. Povrch je biely, hladký a hodvábne lesklý, pri vrchole jemne ryhovaný alebo oinovatený a smerom k báze slabo vláknito plstnatý. Zvyčajne nemá trvalý prsteň, hoci pominuteľné vločkovité zvyšky čiastočného závoja (véla) môžu voľne priľnúť v prstencovitej zóne.",
+        "flesh": "Veľmi tenká a krehká, belavá až bledo špinavohnedastá v klobúku, na reze nemenná. Vôňa a chuť sú mierne, slabé a nevýrazne hubové.",
+        "sporePrint": "Tmavo purpurovohnedý až tmavo čokoládovohnedý. Bazídiospóry sú hladké, elipsoidné až mierne vajcovité so zrezaným vrcholom a klíčnym pórom, v KOH tmavohnedé, s rozmermi 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrofná na tlejúcom dreve listnáčov, pňoch, zakopaných koreňoch a drevných zvyškoch v listnatých lesoch, na lesných čistinách, v parkoch, záhradách, na trávnikoch, pasienkoch a popri chodníkoch, často aj v mestskom prostredí. Plodí v trsoch, zhlukoch alebo ojedinele jednotlivo od mája do novembra v miernom pásme Európy a Severnej Ameriky a od neskorej jesene do polovice zimy alebo celoročne v miernych klimatických oblastiach.",
+        "uses": "Jedlá, ale kuchynsky málo hodnotná, pretože plodnice sú veľmi tenkomäsité, chuťovo nevýrazné a natoľko krehké, že sa pri preprave ľahko rozpadávajú; na kuchynské využitie sa vo všeobecnosti nepovažuje za prínosnú.",
+        "confusion": "Psathyrella piluliformis má tmavší gaštanovohnedý klobúk, spravidla menšie plodnice, rastie v hustejších trsoch priamo na pňoch listnáčov a má pleurocystidy. Psathyrella leucotephra tvorí husté trsy na dreve listnáčov a na hlúbiku vytvára zreteľný, pominuteľný blanitý prsteň. Psathyrella spadiceogrisea je zvyčajne štíhlejšia a za vlhka tmavšie hnedá, plodí skôr vo voľnejších skupinách a má početné pleurocystidy. Psathyrella incerta má za mladi bledšie žltý klobúk a menšie výtrusy (6–7,5 × 3,5–4 µm), zatiaľ čo Psathyrella hymenocephala má za mladi škoricovo sfarbený klobúk. Agrocybe praecox má pevnejšiu, pružnejšiu dužinu, blanitý prsteň, hrubostenné výtrusy a tabakovohnedý výtrusný prach.",
+        "notes": "Dlho bola zaraďovaná do rodu Psathyrella pod synonymom Psathyrella candolleana, kým ju molekulárno-fylogenetické štúdie nepreradili do samostatného rodu Candolleomyces. Výrazná premenlivosť v robustnosti a sfarbení klobúka naprieč jej širokým geografickým areálom naznačuje, že toto meno historicky zahŕňalo komplex blízko príbuzných taxónov."
+      },
+      "sl": {
+        "description": "Krhka, saprotrofna goba z lističi, ki raste v šopih, razpršenih skupinah ali občasno posamič na trohnečem lesu listavcev, zakopanih koreninah in lesnih ostankih v listnatih gozdovih, parkih, vrtovih in na travnikih. Široko razširjena in pogosta po Evropi in Severni Ameriki, zabeležena pa je tudi v drugih zmernih območjih po svetu.",
+        "cap": "2–8 cm širok (občasno do 11 cm), sprva polkroglast do zaobljeno stožčast, v zrelosti se razpre v zvonastega, široko izbočenega ali skoraj ploskega, včasih s široko, topo grbo ter valovitim, nepravilnim in žarkasto razcepljenim robom. Močno higrofan: v vlažnem vremenu medeno rumen, okrast ali svetlo rumenkasto rjav, med sušenjem pa močno obledi v bledo okrasto do skoraj belo barvo, pri čemer pogosto ohrani toplejšo bledo okrasto sredino. Suha, nesijoča površina je gladka ali plitvo žarkasto nagubana, na robu mladih klobukov pa visijo dobro vidni beli, vatasto kožnati ostanki delne koprene. Kalijev hidroksid (KOH) na kožici klobuka povzroči rožnato do lila sivo ali rjavkasto sivo reakcijo.",
+        "hymenium": "Lističi so ozko do široko priraščeni ali se pozneje ločijo od beta, ozki, gosti do zelo gosti in se ob zrelosti ne utekočinijo. Sprva so belkasti, nato postanejo bledo sivo lila ali rožnato sivi in nazadnje temno čokoladno rjavi do škrlatno rjavi s svetlejšim ostrinkom. Bazidiji so štiritrosni. Heilocistide so številne, tankostenske, brezbarvne in spremenljive oblike (skoraj valjaste, skoraj mešičkaste, kijaste ali vrečaste), velike do približno 50 × 15 µm; plevrocistid ni.",
+        "stipe": "3–10 cm dolg (občasno do 13 cm) in 0,3–0,8 cm debel (občasno do 1 cm), valjast, enakomerno debel, votel in zelo krhek, saj se zlahka prelomi. Površina je bela, gladka in svilnata, proti vrhu drobno nažlebljena ali poprhnjena, proti dnišču pa rahlo vlaknasto polstena. Trajnega obročka običajno nima, čeprav se lahko minljivi, kosmičasti ostanki delne koprene rahlo oprijemajo v obročastem pasu.",
+        "flesh": "Zelo tanko in krhko, v klobuku belkasto do bledo umazano rjavo, na prerezu ne spreminja barve. Vonj in okus sta mila, šibka in neizrazito gobasta.",
+        "sporePrint": "Temno škrlatno rjav do temno čokoladno rjav. Bazidiospore so gladke, elipsoidne do rahlo jajčaste s prirezanim vrhom in kalilno poro, v KOH temno rjave, merijo 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrofna na trohnečem lesu listavcev, štorih, zakopanih koreninah in lesnih ostankih v listnatih gozdovih, gozdnih jasah, parkih, vrtovih, na zelenicah, pašnikih in ob poteh, pogosto tudi v urbanih območjih. Raste v šopih, večjih skupinah ali občasno posamič od maja do novembra po zmerni Evropi in Severni Ameriki, v milih podnebjih pa od pozne jeseni do sredine zime ali vse leto.",
+        "uses": "Užitna, vendar majhne kulinarične vrednosti, ker so trosnjaki zelo tankomesnati, pustega okusa in tako krhki, da se med prenašanjem zlahka zdrobijo; na splošno velja za neprimerno za kuhinjsko uporabo.",
+        "confusion": "Psathyrella piluliformis ima temnejši kostanjevo rjav klobuk, na splošno manjše trosnjake, raste v gostejših šopih neposredno na listnatih štorih in ima plevrocistide. Psathyrella leucotephra tvori goste šope na listnatem lesu in na betu razvije izrazit, minljiv kožnat obroček. Psathyrella spadiceogrisea je običajno vitkejša in vlažna temnejše rjava, raste prej v redkejših skupinah in ima številne plevrocistide. Psathyrella incerta ima v mladosti bledejši rumen klobuk in manjše trose (6–7,5 × 3,5–4 µm), medtem ko ima Psathyrella hymenocephala v mladosti cimetasto obarvan klobuk. Agrocybe praecox ima čvrstejše, prožnejše meso, kožnat obroček, debelostenske trose in tobačno rjav trosni prah.",
+        "notes": "Dolgo je bila uvrščena v rod Psathyrella pod sinonimom Psathyrella candolleana, molekularno-filogenetske raziskave pa so jo premestile v ločeni rod Candolleomyces. Izrazita spremenljivost v čokatosti in obarvanosti klobuka na celotnem širokem območju razširjenosti nakazuje, da je to ime zgodovinsko zajemalo kompleks tesno sorodnih taksonov."
+      },
+      "sr": {
+        "description": "Крхка, сапротрофна гљива са листићима која плодоноси у бусеновима, раштрканим групама или повремено појединачно на трулом дрвету лишћара, закопаном корењу и дрвним остацима у листопадним шумама, парковима, вртовима и на травњацима. Широко распрострањена и честа широм Европе и Северне Америке, забележена је и у другим умереним областима света.",
+        "cap": "Широк 2–8 cm (повремено до 11 cm), у младости полулоптаст до заобљено купаст, у зрелости се шири у звонаст, широко испупчен или готово раван, понекад са широким, тупим испупчењем и таласастом, неправилном и радијално испуцалом ивицом. Изразито хигрофан: по влажном времену меденожут, окер или светло жућкастосмеђ, а сушењем знатно бледи до бледожућкасте или готово беле боје, често задржавајући топлију бледоокер средину. Сува, мат површина је глатка или плитко радијално наборана, а млади шешири на ивици носе упадљиве беле, памучасто-опнасте остатке делимичног вела. Калијум-хидроксид (KOH) на кожици шешира даје ружичасту до лила-сиву или смеђкастосиву реакцију.",
+        "hymenium": "Листићи су уско до широко прирасли или се одвајају од дршке, уски, густи до збијени и не растапају се у зрелости. У почетку су беличасти, затим постају бледо сиволила или ружичастосиви и на крају тамно чоколадносмеђи до пурпурносмеђи са светлом оштрицом. Базидије су четвороспорне. Хеилоцистиде су бројне, танких зидова, безбојне и променљивог облика (готово цилиндричне, готово утриформне, батинасте или врећасте), величине до око 50 × 15 µm; плеуроцистиде недостају.",
+        "stipe": "Дуга 3–10 cm (повремено до 13 cm) и дебела 0,3–0,8 cm (повремено до 1 cm), цилиндрична, уједначене дебљине, шупља и веома крхка, лако се ломи. Површина је бела, глатка и свиленкаста, при врху фино уздужно пругаста или брашнасто посута, а према основи благо влакнасто-филцаста. Обично нема трајан прстен, мада се пролазни пахуљасти остаци делимичног вела могу растресито задржати у прстенастој зони.",
+        "flesh": "Веома танко и крхко, у шеширу беличасто до бледо прљавосмеђе, на пресеку не мења боју. Мирис и укус су благи, слаби и неодређено гљиварски.",
+        "sporePrint": "Тамно пурпурносмеђ до тамно чоколадносмеђ. Базидиоспоре су глатке, елипсоидне до благо јајолике са заравњеним врхом и клијавом пором, тамносмеђе у KOH-у, величине 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Сапротрофна на трулом дрвету лишћара, пањевима, закопаном корењу и дрвним остацима у листопадним шумама, на шумским чистинама, у парковима, вртовима, на травњацима, пашњацима и дуж стаза, често и у урбаним срединама. Плодоноси у бусеновима, већим групама или повремено појединачно од маја до новембра у умереној Европи и Северној Америци, а у благим климама од касне јесени до средине зиме или током целе године.",
+        "uses": "Јестива, али мале кулинарске вредности јер су плодна тела веома танког меса, бљутава и толико крхка да се приликом преношења лако мрве; генерално се сматра неисплативом за јело.",
+        "confusion": "Psathyrella piluliformis има тамнији кестењастосмеђ шешир, углавном мања плодна тела, расте у гушћим бусеновима директно на пањевима лишћара и поседује плеуроцистиде. Psathyrella leucotephra образује густе бусенове на дрвету лишћара и развија јасан, пролазан опнасти прстен на дршци. Psathyrella spadiceogrisea је обично виткија и тамније смеђа када је влажна, плодоноси раније у ређим групама и има обилне плеуроцистиде. Psathyrella incerta има блеђе жут млади шешир и мање споре (6–7,5 × 3,5–4 µm), док Psathyrella hymenocephala има циметасто обојен млади шешир. Agrocybe praecox има чвршће, еластичније месо, опнасти прстен, споре дебелих зидова и дуванскосмеђ отисак спора.",
+        "notes": "Дуго сврставана у род Psathyrella под синонимом Psathyrella candolleana, молекуларно-филогенетским истраживањима премештена је у издвојени род Candolleomyces. Изражена варијабилност у крупноћи и обојености шешира широм њеног широког ареала указује на то да је овај назив историјски обухватао комплекс блиско сродних таксона."
+      },
+      "sv": {
+        "description": "En skör, saprotrof skivling som bildar fruktkroppar i tuvor, spridda grupper eller ibland enstaka på murknande lövved, nedgrävda rötter och vedrester i lövskogar, parker, trädgårdar och gräsmattor. Den är vitt utbredd och vanlig i hela Europa och Nordamerika och har även påträffats i andra tempererade områden världen över.",
+        "cap": "2–8 cm bred (ibland upp till 11 cm), som ung halvklotformad till rundat kägelformad, senare utbredd till klocklik, brett välvd eller nästan plan, ibland med en bred, trubbig puckel och vågig, oregelbunden, radiellt uppsprickande kant. Starkt hygrofan, i fuktigt tillstånd honungsgul, ockrafärgad eller ljust gulbrun och vid uttorkning kraftigt bleknande till ljust sämskskinnsfärgad eller nästan vit, ofta med en varmare blekt ockrafärgad mitt. Den torra, matta ytan är slät eller grunt radiellt rynkad, och unga hattar bär tydliga vita, bomullsartat hinnartade rester av det partiella hyllet hängande från kanten. Kaliumhydroxid (KOH) på hatthuden ger en rosaaktig till lilagrå eller brungrå reaktion.",
+        "hymenium": "Skivorna är smalt vidväxta till vidväxta eller lossnande, smala och täta till mycket täta, utan att flyta sönder vid mognad. De är först vitaktiga, övergår i blekt grålila eller rosagrått och blir slutligen mörkt chokladbruna till purpurbruna med blek egg. Basidierna är fyrsporiga. Cheilocystiderna är talrika, tunnväggiga, hyalina och varierande i form (nästan cylindriska, nästan säcklikt insnörda, klubblika eller säcklika) och mäter upp till omkring 50 × 15 µm; pleurocystider saknas.",
+        "stipe": "3–10 cm lång (ibland upp till 13 cm) och 0,3–0,8 cm tjock (ibland upp till 1 cm), cylindrisk, jämntjock, ihålig och mycket skör så att den lätt bryts av. Ytan är vit, slät och sidenglänsande, fint strimmig eller pudrad nära toppen och svagt trådigt filtad mot basen. Den saknar vanligen en beständig ring, även om flyktiga flockiga rester av det partiella hyllet kan sitta löst i en ringliknande zon.",
+        "flesh": "Mycket tunt och skört, vitaktigt till blekt smutsbrunt i hatten, oföränderligt vid snitt. Lukt och smak är milda, svaga och obestämt svampartade.",
+        "sporePrint": "Mörkt purpurbrunt till mörkt chokladbrunt. Basidiesporerna är släta, ellipsoida till svagt äggformade med avhuggen spets och groddpor, mörkbruna i KOH, 6,5–9,5 × 3,5–5 µm.",
+        "habitat": "Saprotrof på murknande lövved, stubbar, nedgrävda rötter och vedrester i lövskogar, skogsgläntor, parker, trädgårdar, gräsmattor, betesmarker och längs stigar, ofta i tätorter. Bildar fruktkroppar i tuvor, gyttrade grupper eller ibland enstaka från maj till november i tempererade delar av Europa och Nordamerika, samt från senhösten in i midvintern eller året runt i milda klimat.",
+        "uses": "Ätlig, men av ringa kulinariskt värde eftersom fruktkropparna är mycket tunnköttiga, smaklösa och så sköra att de lätt smulas sönder under transport; den anses i allmänhet inte värd att ta tillvara för matlagning.",
+        "confusion": "Psathyrella piluliformis har en mörkare kastanjebrun hatt, i regel mindre fruktkroppar, växer i tätare tuvor direkt på lövträdsstubbar och har pleurocystider. Psathyrella leucotephra bildar täta tuvor på lövved och utvecklar en tydlig, förgänglig hinnartad ring på foten. Psathyrella spadiceogrisea är vanligen slankare och mörkare brun som fuktig, kommer tidigare i glesare grupper och har talrika pleurocystider. Psathyrella incerta har en blekare gul ung hatt och mindre sporer (6–7,5 × 3,5–4 µm), medan Psathyrella hymenocephala har en kanelfärgad ung hatt. Agrocybe praecox har fastare, segare kött, en hinnartad ring, tjockväggiga sporer och ett tobaksbrunt sporavtryck.",
+        "notes": "Efter att länge ha förts till Psathyrella under synonymen Psathyrella candolleana har molekylära fylogenetiska studier överfört arten till det utbrutna släktet Candolleomyces. Tydlig variation i kraftighet och hattfärg över det stora utbredningsområdet tyder på att namnet historiskt har innefattat ett komplex av närbesläktade taxa."
+      },
+      "tr": {
+        "description": "Yaprak döken ormanlarda, parklarda, bahçelerde ve çimenliklerde çürüyen geniş yapraklı odunlar, toprağa gömülü kökler ve odunsu artıklar üzerinde kümeler, dağınık gruplar veya zaman zaman tek tek meyve veren kırılgan, saprotrof ve lamelli bir mantardır. Avrupa ve Kuzey Amerika'da yaygın ve sık görülür; dünyanın diğer ılıman bölgelerinden de kaydedilmiştir.",
+        "cap": "Şapka 2–8 cm genişliğindedir (bazen 11 cm'ye kadar); gençken yarım küre biçiminden yuvarlak-koniğe değişir, olgunlaştıkça çan biçimli, geniş dışbükey veya neredeyse düz bir biçime açılır, bazen geniş, küt bir orta çıkıntıya ve dalgalı, düzensiz, ışınsal olarak yarılan bir kenara sahiptir. Güçlü biçimde higrofandır; nemliyken bal sarısı, aşı boyası veya açık taba kahverengisi olup kurudukça belirgin biçimde soluk devetüyüne veya neredeyse beyaza döner, çoğu zaman merkezde daha sıcak soluk aşı boyası tonunu korur. Kuru, mat yüzeyi düz ya da sığ biçimde ışınsal kırışıklıdır ve genç şapkaların kenarından sarkan belirgin beyaz, pamuksu-zarsı kısmi örtü kalıntıları bulunur. Şapka kütikülüne uygulanan potasyum hidroksit (KOH) pembemsi ila leylak grisi veya kahverengimsi gri bir tepkime verir.",
+        "hymenium": "Lameller sapa dar bağlanmış ila geniş bağlanmış ya da sonradan ayrılan, dar ve sık ila çok sıktır; olgunlukta sıvılaşmaz. Başlangıçta beyazımsı iken soluk grimsi leylak veya pembemsi griye ve son olarak soluk kenarlı koyu çikolata kahverengisi ila morumsu kahverengiye döner. Bazidiyumlar dört sporludur. Keilosistitler bol, ince çeperli, saydam ve değişken biçimli (yarı silindirik, yarı tulumsu, çomak veya kese biçimli) olup yaklaşık 50 × 15 µm'ye kadar ulaşır; plörosistitler yoktur.",
+        "stipe": "Sap 3–10 cm uzunluğunda (bazen 13 cm'ye kadar) ve 0,3–0,8 cm kalınlığındadır (bazen 1 cm'ye kadar); silindirik, düzgün kalınlıkta, içi boş ve kolayca kırılacak kadar çok kırılgandır. Yüzeyi beyaz, düz ve satenimsi parlaklıkta, tepeye yakın ince çizgili veya unsu-pudralı, tabana doğru hafifçe lifli-keçemsidir. Genellikle kalıcı bir yüzük bulunmaz, ancak kısmi örtünün geçici pulsu-pamuksu kalıntıları yüzük benzeri bir kuşak halinde gevşekçe tutunabilir.",
+        "flesh": "Etli kısım çok ince ve kırılgan, şapkada beyazımsı ila soluk kirli kahverengidir; kesildiğinde renk değiştirmez. Kokusu ve tadı hafif, zayıf ve belirsiz biçimde mantarımsıdır.",
+        "sporePrint": "Spor izi koyu morumsu kahverengi ila koyu çikolata kahverengisidir. Bazidiyosporlar düz, elipsoit ila hafifçe yumurtamsı, kesik uçlu ve çimlenme gözeneklidir; KOH içinde koyu kahverengi olup 6,5–9,5 × 3,5–5 µm ölçülerindedir.",
+        "habitat": "Geniş yapraklı ormanlarda, orman açıklıklarında, parklarda, bahçelerde, çimenliklerde, otlaklarda ve patika kenarlarında, sıkça da kentsel alanlarda çürüyen geniş yapraklı odunlar, kütükler, gömülü kökler ve odunsu artıklar üzerinde saprotrof olarak gelişir. Ilıman Avrupa ve Kuzey Amerika'da mayıstan kasıma kadar, ılıman kışlı iklimlerde ise geç sonbahardan kış ortasına kadar veya yıl boyunca kümeler, kalabalık gruplar ya da zaman zaman tek tek meyve verir.",
+        "uses": "Yenilebilir, ancak meyve gövdeleri çok ince etli, yavan ve taşıma sırasında kolayca ufalanacak kadar kırılgan olduğundan mutfak değeri düşüktür; genel olarak sofralık değer taşımadığı kabul edilir.",
+        "confusion": "Psathyrella piluliformis daha koyu kestane kahverengisi bir şapkaya ve genellikle daha küçük meyve gövdelerine sahiptir, doğrudan geniş yapraklı kütükler üzerinde daha sıkı kümeler halinde yetişir ve plörosistitler taşır. Psathyrella leucotephra geniş yapraklı odunlar üzerinde sıkı demetler oluşturur ve sapında belirgin, geçici bir zarsı yüzük geliştirir. Psathyrella spadiceogrisea genellikle daha ince yapılıdır ve nemliyken daha koyu kahverengidir, daha erken dönemde daha gevşek gruplar halinde meyve verir ve bol plörosistit içerir. Psathyrella incerta daha soluk sarı genç şapkaya ve daha küçük sporlara (6–7,5 × 3,5–4 µm) sahipken, Psathyrella hymenocephala tarçın renkli bir genç şapkaya sahiptir. Agrocybe praecox ise daha sert ve dayanıklı etli kısma, zarsı bir yüzüğe, kalın çeperli sporlara ve tütün kahverengisi spor izine sahiptir.",
+        "notes": "Uzun süre Psathyrella candolleana eşanlamlısı altında Psathyrella cinsine yerleştirilmişse de moleküler filogenetik çalışmalar onu ayrı tutulan Candolleomyces cinsine aktarmıştır. Geniş coğrafi dağılımı boyunca dayanıklılık ve şapka renginde görülen belirgin çeşitlilik, bu adın tarihsel olarak birbiriyle yakından ilişkili taksonlardan oluşan bir kompleksi kapsadığını göstermektedir."
+      },
+      "uk": {
+        "description": "Крихкий сапротрофний пластинчастий гриб, що плодоносить пучками, розсіяними групами або зрідка поодиноко на гнилій листяній деревині, похованих коренях і деревних рештках у листяних лісах, парках, садах і на газонах. Широко розповсюджений і звичайний у Європі та Північній Америці, а також відомий з інших помірних регіонів світу.",
+        "cap": "Шапинка 2–8 см завширшки (зрідка до 11 см), у молодості напівсферична до округло-конічної, під час дозрівання розкривається до дзвоникоподібної, широкоопуклої або майже плоскої, іноді з широким тупим горбиком і хвилястим, нерівним краєм, що радіально розтріскується. Сильно гігрофанна: у вологому стані медово-жовта, охриста або світло-жовтувато-коричнева, при підсиханні помітно вицвітає до блідо-палевої чи майже білої, часто зберігаючи тепліший блідо-охристий центр. Суха матова поверхня гладенька або неглибоко радіально зморшкувата, а на молодих шапинках по краю звисають помітні білі ватоподібно-плівчасті рештки часткового покривала. Гідроксид калію (KOH) на шкірці шапинки дає рожевувату до бузково-сірої або коричнювато-сірої реакцію.",
+        "hymenium": "Пластинки вузькоприрослі до прирослих або такі, що відділяються від ніжки, вузькі, часті до густих, при дозріванні не розпливаються. Спочатку білуваті, згодом стають блідо-сірувато-бузковими або рожевувато-сірими і зрештою темно-шоколадно-коричневими до пурпурово-коричневих зі світлим краєм. Базидії чотириспорові. Хейлоцистиди численні, тонкостінні, гіалінові й мінливі за формою (майже циліндричні, майже пляшкоподібно-мішкоподібні, булавоподібні або мішкоподібні), розміром приблизно до 50 × 15 мкм; плевроцистиди відсутні.",
+        "stipe": "Ніжка 3–10 см завдовжки (зрідка до 13 см) і 0,3–0,8 см завтовшки (зрідка до 1 см), циліндрична, рівна, порожниста і дуже крихка, легко ламається. Поверхня біла, гладенька й шовковиста, тонкоштрихувата або борошнисто-присипана поблизу верхівки та слабко волокнисто-повстяна до основи. Постійного кільця зазвичай немає, хоча нетривалі пластівчасті рештки часткового покривала можуть пухко триматися у вигляді кільцеподібної зони.",
+        "flesh": "М'якуш дуже тонкий і крихкий, білуватий до блідо-брудно-коричневого в шапинці, на зрізі кольору не змінює. Запах і смак м'які, слабкі, невиразно грибні.",
+        "sporePrint": "Споровий порошок темно-пурпурово-коричневий до темно-шоколадно-коричневого. Базидіоспори гладкі, еліпсоїдні до злегка яйцеподібних, з усіченою верхівкою та порою проростання, темно-коричневі в KOH, розміром 6,5–9,5 × 3,5–5 мкм.",
+        "habitat": "Сапротроф на гнилій листяній деревині, пеньках, похованих коренях і деревних рештках у листяних лісах, на лісових галявинах, у парках, садах, на газонах, пасовищах і вздовж стежок, нерідко в міських районах. Плодоносить пучками, великими групами або іноді поодиноко з травня по листопад у помірних регіонах Європи та Північної Америки, а в м'якому кліматі — з пізньої осені до середини зими або цілорічно.",
+        "uses": "Їстівний, хоча має незначну кулінарну цінність, оскільки плодові тіла дуже тонком'ясисті, прісні й настільки крихкі, що легко кришаться під час транспортування; зазвичай збирати його для столу вважається недоцільним.",
+        "confusion": "Psathyrella piluliformis має темнішу каштаново-коричневу шапинку, загалом дрібніші плодові тіла, росте щільнішими пучками безпосередньо на листяних пеньках і має плевроцистиди. Psathyrella leucotephra утворює щільні жмутки на листяній деревині й формує виразне, швидко зникаюче плівчасте кільце на ніжці. Psathyrella spadiceogrisea зазвичай стрункіша й темніша коричнева у вологому стані, плодоносить раніше пухкішими групами та має численні плевроцистиди. Psathyrella incerta вирізняється блідішою жовтою молодою шапинкою й дрібнішими спорами (6–7,5 × 3,5–4 мкм), тоді як у Psathyrella hymenocephala молода шапинка коричного забарвлення. Agrocybe praecox має щільніший, пружніший м'якуш, плівчасте кільце, товстостінні спори та тютюново-коричневий споровий порошок.",
+        "notes": "Тривалий час вид відносили до роду Psathyrella під синонімом Psathyrella candolleana, однак молекулярно-філогенетичні дослідження перенесли його до виокремленого роду Candolleomyces. Помітна мінливість міцності плодових тіл і забарвлення шапинки в межах широкого ареалу свідчить про те, що ця назва історично охоплювала комплекс близькоспоріднених таксонів."
+      },
+      "zh": {
+        "description": "一種脆弱的腐生菌褶菇類，叢生、散群生，偶爾單生於落葉林、公園、花園與草坪中腐朽的闊葉樹木材、地下埋根及木質殘屑上。廣泛分布且常見於歐洲與北美洲，在全球其他溫帶地區亦有記錄。",
+        "cap": "菌蓋寬2–8 cm（偶可達11 cm），幼時呈半球形至圓錐狀卵形，成熟後平展呈鐘形、寬凸形或近扁平，有時中央具寬而鈍的臍突，邊緣呈波浪狀、不規則且具放射狀開裂。具強吸濕性，濕潤時呈蜂蜜黃色、赭色或淺棕褐色，乾燥時顯著褪色為淡淺黃褐色或近白色，中央常保留較暖的淡赭色。表面乾燥無光澤，平滑或具淺放射狀皺紋，幼嫩菌蓋邊緣懸垂顯著的白色棉絮膜質內菌幕殘片。菌蓋表皮滴加氫氧化鉀（KOH）後呈粉紅至淡紫灰色或棕灰色反應。",
+        "hymenium": "菌褶彎生至直生或離生，狹窄，密至極密，成熟時不自溶。初為淡白色，後轉為淡灰紫色或粉灰色，最終呈深巧克力棕色至紫棕色，褶緣較淡。擔子具四孢子。緣囊狀體豐富，薄壁、透明，形態多變（近圓柱形、近囊瓶形、棒狀或囊狀），大小可達約50 × 15 µm；無側囊狀體。",
+        "stipe": "菌柄長3–10 cm（偶可達13 cm），粗0.3–0.8 cm（偶可達1 cm），圓柱形、上下等粗、中空，極為脆弱而易折斷。表面白色，平滑具絲光澤，頂端附近具細條紋或微粉霜，基部略具纖維狀毛氈。通常無宿存菌環，但內菌幕易脫落的絮狀殘片可能鬆散附著形成環狀帶。",
+        "flesh": "菌肉極薄而脆弱，菌蓋處呈淡白色至淡污褐色，切開後不變色。氣味與味道溫和微弱，略帶不明顯的菇味。",
+        "sporePrint": "深紫棕色至深巧克力棕色。擔孢子平滑，橢圓形至略卵形，頂端截形並具芽孔，在KOH中呈深棕色，大小為6.5–9.5 × 3.5–5 µm。",
+        "habitat": "腐生於落葉林、林間空地、公園、花園、草坪、牧場及步道旁（常見於都市區域）的腐朽闊葉樹木材、樹樁、埋根及木質殘屑上。在溫帶歐洲與北美洲於5月至11月叢生、群生或偶爾單生，在氣候溫和地區則於晚秋至仲冬或全年出菇。",
+        "uses": "可食，但食用價值甚低，因其子實體菌肉極薄、滋味清淡，且脆弱至搬運途中即易碎裂；一般認為不具採食價值。",
+        "confusion": "Psathyrella piluliformis的菌蓋呈更深的栗棕色，子實體通常較小，直接於闊葉樹樁上形成更密集的叢生，且具側囊狀體。Psathyrella leucotephra在闊葉木上形成密集叢生，菌柄上具明顯但易消失的膜質菌環。Psathyrella spadiceogrisea通常較纖細且濕潤時呈更深的棕色，出菇較早、群聚較鬆散，並具豐富的側囊狀體。Psathyrella incerta幼時菌蓋呈較淡的黃色，孢子較小（6–7.5 × 3.5–4 µm）；Psathyrella hymenocephala幼時菌蓋則呈肉桂色。Agrocybe praecox的菌肉較緊實有韌性，具膜質菌環、厚壁孢子與菸草棕色孢子印。",
+        "notes": "本種長期以異名Psathyrella candolleana歸於Psathyrella屬，分子系統發育研究已將其重新劃入獨立的Candolleomyces屬。在其廣泛的地理分布範圍內，子實體粗壯程度與菌蓋色澤均呈現顯著變異，顯示此學名在歷史上實涵蓋了一組親緣關係密切的物種複合群。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Agaricus candolleanus",
+        "author": "Fr.",
+        "year": 1818,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Hypholoma candolleanum",
+        "author": "(Fr.) Quél.",
+        "year": 1872,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Drosophila candolleana",
+        "author": "(Fr.) Quél.",
+        "year": 1886,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Psathyra candolleana",
+        "author": "(Fr.) G. Bertrand",
+        "year": 1901,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Psathyrella candolleana",
+        "author": "(Fr.) Maire",
+        "year": 1937,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Agaricus violaceolamellatus",
+        "author": "DC.",
+        "year": 1805,
+        "rank": "species",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
+  },
+  {
+    "id": 292,
+    "name": "Suillus tridentinus",
+    "author": "(Bres.) Singer",
+    "citation": "Farlowia 2(2): 260 (1945)",
+    "family": "Suillaceae",
+    "genus": "Suillus",
+    "order": "Boletales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Agaricomycetidae",
+      "Boletales",
+      "Suillaceae",
+      "Suillus"
+    ],
+    "summary": [
+      "Boletales",
+      "Suillaceae",
+      "Suillus"
+    ],
+    "edibility": "edible",
+    "hymenium": "tubes",
+    "where": [
+      "ground"
+    ],
+    "color": [
+      "yellow",
+      "red",
+      "brown"
+    ],
+    "capFrom": 4,
+    "capTo": 12,
+    "stipeHeightFrom": 4,
+    "stipeHeightTo": 11,
+    "stipeThickFrom": 1,
+    "stipeThickTo": 2.5,
+    "fruitingFrom": 6,
+    "fruitingTo": 11,
+    "added": "2026-12-02",
+    "label": {
+      "en": "orange larch bolete",
+      "cs": "klouzek tridentský",
+      "da": "orangeporet slimrørhat",
+      "de": "Rostroter Lärchen-Röhrling",
+      "fr": "bolet du Trentin",
+      "hu": "rozsdavörös fenyőtinóru",
+      "nl": "roestrode ringboleet",
+      "pl": "maślak trydencki",
+      "ru": "маслёнок тридентский",
+      "sk": "masliak tridentský",
+      "sl": "tridentinska lupljivka",
+      "sv": "orangeporig lärksopp",
+      "uk": "маслюк рудо-червоний"
+    },
+    "names": {
+      "en": [],
+      "ar": [],
+      "bg": [],
+      "cs": [],
+      "da": [],
+      "de": [
+        "Rostroter Lärchenröhrling"
+      ],
+      "es": [],
+      "et": [],
+      "fa": [],
+      "fi": [],
+      "fr": [
+        "bolet orangé du mélèze"
+      ],
+      "he": [],
+      "hi": [],
+      "hr": [],
+      "hu": [
+        "rozsdavörös gyűrűstinóru"
+      ],
+      "id": [],
+      "it": [],
+      "ja": [],
+      "ko": [],
+      "lt": [],
+      "lv": [],
+      "nl": [],
+      "no": [],
+      "pl": [],
+      "pt": [],
+      "ro": [],
+      "ru": [
+        "маслёнок рыже-красный",
+        "маслёнок трентийный"
+      ],
+      "sk": [],
+      "sl": [],
+      "sr": [],
+      "sv": [],
+      "tr": [],
+      "uk": [],
+      "zh": []
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=291290",
+          "detail": "291290"
+        },
+        {
+          "group": "name",
+          "name": "Species Fungorum",
+          "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=291290",
+          "detail": "291290"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/291290"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/5239909",
+          "detail": "5239909"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q1659886"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Suillus_tridentinus"
+        },
+        {
+          "group": "text",
+          "name": "Boletales.com",
+          "href": "https://boletales.com/genera/suillus/s-tridentinus/"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Suillus-tridentinus/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Rostroter_L%C3%A4rchen-R%C3%B6hrling",
+          "detail": "German"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Suillus_tridentinus",
+          "detail": "French"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Ma%C5%9Blak_trydencki",
+          "detail": "Polish"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://it.wikipedia.org/wiki/Suillus_tridentinus",
+          "detail": "Italian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Suillus_tridentinus",
+          "detail": "Romanian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%91%D0%BD%D0%BE%D0%BA_%D1%82%D1%80%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9",
+          "detail": "Russian"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%8E%D0%BA_%D1%80%D1%83%D0%B4%D0%BE-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9",
+          "detail": "Ukrainian"
+        }
+      ],
+      "cs": [
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Suillus-tridentinus/"
+        }
+      ],
+      "da": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/5239909",
+          "detail": "5239909"
+        }
+      ],
+      "de": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Rostroter_L%C3%A4rchen-R%C3%B6hrling",
+          "detail": "German"
+        }
+      ],
+      "fr": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://fr.wikipedia.org/wiki/Suillus_tridentinus",
+          "detail": "French"
+        }
+      ],
+      "hu": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/5239909",
+          "detail": "5239909"
+        }
+      ],
+      "it": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://it.wikipedia.org/wiki/Suillus_tridentinus",
+          "detail": "Italian"
+        }
+      ],
+      "nl": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/5239909",
+          "detail": "5239909"
+        }
+      ],
+      "pl": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Ma%C5%9Blak_trydencki",
+          "detail": "Polish"
+        }
+      ],
+      "ro": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Suillus_tridentinus",
+          "detail": "Romanian"
+        }
+      ],
+      "ru": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%91%D0%BD%D0%BE%D0%BA_%D1%82%D1%80%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B8%D0%B9",
+          "detail": "Russian"
+        }
+      ],
+      "sk": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/5239909",
+          "detail": "5239909"
+        }
+      ],
+      "sl": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/5239909",
+          "detail": "5239909"
+        }
+      ],
+      "sv": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/5239909",
+          "detail": "5239909"
+        }
+      ],
+      "uk": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://uk.wikipedia.org/wiki/%D0%9C%D0%B0%D1%81%D0%BB%D1%8E%D0%BA_%D1%80%D1%83%D0%B4%D0%BE-%D1%87%D0%B5%D1%80%D0%B2%D0%BE%D0%BD%D0%B8%D0%B9",
+          "detail": "Ukrainian"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus@400.webp",
+    "plateCredit": {
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_1.webp",
+        "author": "Enrico Tomschke",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/38682935",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_2.webp",
+        "author": "Michal Honskus",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/404430925",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_3.webp",
+        "author": "Michal Honskus",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/404430925",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_4.webp",
+        "author": "Henry Van T. Cotter",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/364540236",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_5.webp",
+        "author": "Lucian Clanet",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/322950243",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    ],
+    "figures": [
+      {
+        "role": "illustration",
+        "path": "photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus@1600.webp",
+        "author": "Adrian Benko (Gemini)",
+        "license": "All rights reserved",
+        "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus@1600.webp"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_1.webp",
+        "author": "Enrico Tomschke",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/38682935"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_2.webp",
+        "author": "Michal Honskus",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/404430925"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_3.webp",
+        "author": "Michal Honskus",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/404430925"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_4.webp",
+        "author": "Henry Van T. Cotter",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/364540236"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Boletales/Suillaceae/Suillus_tridentinus/Suillus_tridentinus_5.webp",
+        "author": "Lucian Clanet",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/322950243"
+      }
+    ],
+    "text": {
+      "en": {
+        "description": "An uncommon ectomycorrhizal bolete found mainly in montane and subalpine coniferous forests of Europe, especially across the Alps, Carpathians, and other calcareous uplands, as well as in introduced larch plantations from northern and western Europe into Eurasia.",
+        "cap": "Measuring 4–12 cm across (occasionally reaching 15 cm), the cap starts hemispherical with an inrolled margin bearing whitish partial-veil remnants before expanding to broadly convex, sometimes with a low central umbo. Its surface is yellow-orange to bright orange, rusty red, or cinnamon-brown, paler toward the margin, and covered with darker reddish-brown appressed fibrillose scales. In wet weather the cuticle becomes viscid to slimy and the scales blur, while in dry conditions it is shiny and fibrillose; the skin peels mainly near the edge.",
+        "hymenium": "The tubes are 5–10 mm (up to 12 mm) deep, adnate to shortly decurrent, yellow-orange to orange-red, and turn rusty brown with age. The pores are medium-sized to fairly wide, irregularly angular and often elongated near the stipe, matching the tubes in colour and darkening to rusty brown with age or bruising; in young fruit bodies they are covered by a whitish to yellowish partial veil. Basidia are 4-spored and subclavate, measuring 20–25 × 4–6 µm, and the smooth-walled, cylindrical to subclavate cystidia occur in clusters.",
+        "stipe": "The solid, firm stipe is 4–11 cm tall and 1–2.5 cm thick (occasionally to 3 cm), cylindrical or slightly club-shaped and often curved. A thin, whitish to yellowish, fleeting ring from the partial veil encircles the upper stipe. Above the ring the surface is yellow to yellow-orange with a fine network pattern; below it is orange-brown to rusty-brown and fibrillose-scaly, with whitish mycelial threads at the base.",
+        "flesh": "Firm when young and softening in the cap with age, the flesh is lemon-yellow to pale yellow in the cap and deeper yellowish-orange to brick-brown in the stipe, slowly turning pale orange-reddish to rusty brown when cut. The odour is faint or indistinct (occasionally described as mildly fruity), and the taste is mild to slightly acidic.",
+        "sporePrint": "The spore print is olive-brown to cinnamon-brown. Basidiospores are smooth, yellowish, elongated ellipsoid to boletoid-fusiform, measuring 9–14 × 4–6 µm (occasionally up to 16 µm long).",
+        "habitat": "Strictly ectomycorrhizal with larches (Larix), especially on calcareous soils in coniferous woods, woodland margins, and larch plantations, often among moss. Fruit bodies appear singly or in small groups, occasionally in clusters of two or three, from June to November, most often between July and October.",
+        "uses": "Edible, though of modest culinary value. Only young fruit bodies are recommended, with the slimy cap cuticle peeled and the fibrous stipe discarded before cooking; like other Suillus species, it can have a mild laxative effect in sensitive individuals. Because it is rare across much of its range, leaving it unpicked is advisable.",
+        "confusion": "Suillus grevillei also fruits under larch with a ring, but has a smoother, brighter golden-yellow cap without darker fibrillose scales and yellow rather than orange-red tubes and pores. Suillus cavipes grows with larch as well, but has a dry, scaly-felted cap, a hollow stipe, and greenish-yellow, radially elongated pores. Suillus viscidus shares the larch habitat and ring, but has a duller greyish-brown cap and greyish pores. Suillus lakei has a similarly scaly reddish-brown cap, but associates exclusively with Douglas-fir (Pseudotsuga) rather than larch.",
+        "notes": "Rare across much of Europe and listed as endangered on several national red lists, including in the Czech Republic and Poland. Its fruit bodies contain distinctive meroterpenoid pigments, including tridentoquinone, deoxytridentoquinone, and tridentorubin. Laboratory screening has also found selective thrombin-inhibitory activity in extracts of this species."
+      },
+      "ar": {
+        "description": "فطر أنبوبي جذري فطري خارجي غير شائع، يوجد أساساً في الغابات الصنوبرية الجبلية وتحت الألبية في أوروبا، ولا سيما عبر جبال الألب وجبال الكاربات وغيرها من المرتفعات الكلسية، وكذلك في مزارع أشجار اللاركس المُدخلة من شمال وغرب أوروبا وصولاً إلى أوراسيا.",
+        "cap": "بعرض ٤–١٢ سم (وقد تصل أحياناً إلى ١٥ سم)، تبدأ القبعة نصف كروية بحافة ملتفة إلى الداخل تحمل بقايا بيضاء مائلة إلى البياض من الحجاب الجزئي، قبل أن تتسع لتصبح محدبة عريضة وأحياناً ذات سنام مركزي منخفض. سطحها أصفر برتقالي إلى برتقالي زاهٍ أو أحمر صدئ أو بني قرفي، يكون أفتح لوناً نحو الحافة، ومغطى بحراشف ليفية ملتصقة أغمق لوناً بلون بني محمر. في الطقس الرطب تصبح البشرة لزجة إلى مخاطية وتتلاشى معالم الحراشف، بينما تكون في الظروف الجافة لامعة وليفية؛ وتتقشر البشرة أساساً قرب الحافة.",
+        "hymenium": "الأنابيب بعمق ٥–١٠ مم (وحتى ١٢ مم)، ملتصقة بالساق إلى قصيرة الامتداد عليها، صفراء برتقالية إلى برتقالية محمرة، وتتحول إلى البني الصدئ مع التقدم في العمر. المسام متوسطة الحجم إلى واسعة نسبياً، غير منتظمة الزوايا وغالباً ما تكون مستطيلة قرب الساق، وتماثل الأنابيب في اللون وتغمق إلى البني الصدئ مع العمر أو عند الكدم؛ وفي الأجسام الثمرية الفتية تكون مغطاة بحجاب جزئي مائل إلى البياض أو الاصفرار. الدعامات رباعية الأبواغ وشبه هراوية، بأبعاد ٢٠–٢٥ × ٤–٦ ميكرومتر، وتوجد الخلايا الكيسية (السيستيديا) الملساء الجدران، الأسطوانية إلى شبه الهراوية، في تجمعات.",
+        "stipe": "الساق مصمتة وصلبة، بارتفاع ٤–١١ سم وسمك ١–٢٫٥ سم (وأحياناً حتى ٣ سم)، أسطوانية أو هراوية قليلاً وغالباً ما تكون منحنية. تحيط بأعلى الساق حلقة رقيقة سريعة الزوال، بيضاء إلى مصفرة، ناشئة عن الحجاب الجزئي. فوق الحلقة يكون السطح أصفر إلى أصفر برتقالي مع نمط شبكي دقيق؛ وتحتها يكون بنياً برتقالياً إلى بني صدئ ومغطى بحراشف ليفية، مع خيوط غزل فطري بيضاء عند القاعدة.",
+        "flesh": "اللحم صلب في الصغر ويلين في القبعة مع التقدم في العمر، لونه أصفر ليموني إلى أصفر باهت في القبعة، وأعمق لوناً من البرتقالي المصفر إلى البني الآجري في الساق، ويتحول ببطء إلى برتقالي محمر باهت فبني صدئ عند القطع. الرائحة خفيفة أو غير مميزة (وتُوصف أحياناً بأنها فاكهية خفيفة)، والطعم لطيف إلى حامضي قليلاً.",
+        "sporePrint": "طبعة الأبواغ بنية زيتونية إلى بنية قرفية. الأبواغ الدعامية ملساء ومصفرة، إهليلجية مستطيلة إلى مغزلية أنبوبية الشكل، بأبعاد ٩–١٤ × ٤–٦ ميكرومتر (وأحياناً حتى ١٦ ميكرومتر طولاً).",
+        "habitat": "جذري فطري خارجي (إكتوميكوريزي) حصراً مع أشجار اللاركس (Larix)، ولا سيما على الترب الكلسية في الغابات الصنوبرية وحواف الغابات ومزارع اللاركس، وغالباً بين الحزازيات. تظهر الأجسام الثمرية منفردة أو في مجموعات صغيرة، وأحياناً في عناقيد من اثنين أو ثلاثة، من يونيو إلى نوفمبر، وغالباً بين يوليو وأكتوبر.",
+        "uses": "صالح للأكل، وإن كانت قيمته الطهوية متواضعة. لا يُنصح إلا بالأجسام الثمرية الفتية، مع تقشير بشرة القبعة المخاطية والتخلص من الساق الليفية قبل الطهي؛ وكغيره من أنواع جنس Suillus، قد يكون له تأثير ملين خفيف لدى الأشخاص الحساسين. ونظراً لندرته في معظم نطاق انتشاره، يُستحسن تركه دون قطف.",
+        "confusion": "يثمر Suillus grevillei أيضاً تحت اللاركس ويحمل حلقة، لكن قبعته أكثر ملاسة وأكثر سطوعاً بلون أصفر ذهبي دون حراشف ليفية داكنة، وأنابيبه ومسامه صفراء وليست برتقالية محمرة. وينمو Suillus cavipes كذلك مع اللاركس، لكن له قبعة جافة حرشفية لبادية وساقاً جوفاء ومسام صفراء مخضرة مستطيلة شعاعياً. ويشترك Suillus viscidus معه في موطن اللاركس والحلقة، إلا أن قبعته بنية رمادية باهتة ومسامه رمادية. أما Suillus lakei فله قبعة حرشفية بنية محمرة مشابهة، لكنه يرتبط حصراً بالتنوب الدوغلاسي (Pseudotsuga) وليس باللاركس.",
+        "notes": "نادر في معظم أنحاء أوروبا ومدرج ضمن الأنواع المهددة بالانقراض (Endangered) في عدة قوائم حمراء وطنية، بما في ذلك جمهورية التشيك وبولندا. تحتوي أجسامه الثمرية على أصباغ ميروتيربينويدية مميزة، منها التريدينتوكينون والديوكسي تريدينتوكينون والتريدينتوروبين. كما كشف الفحص المخبري عن نشاط انتقائي مثبط للثرومبين في مستخلصات هذا النوع."
+      },
+      "bg": {
+        "description": "Рядка ектомикоризна тръбеста гъба, срещаща се предимно в планински и субалпийски иглолистни гори на Европа, особено в Алпите, Карпатите и други варовикови планински области, както и в изкуствени насаждения от лиственица от Северна и Западна Европа до Евразия.",
+        "cap": "С диаметър 4–12 см (понякога достигаща 15 см), гуглата отначало е полусферична с подвит навътре ръб, носещ белезникави остатъци от частичното покривало, а по-късно се разперва до широко изпъкнала, понякога с ниска централна гърбица. Повърхността е жълто-оранжева до яркооранжева, ръждивочервена или канеленокафява, по-светла към ръба и покрита с по-тъмни червеникавокафяви прилегнали влакнести люспици. Във влажно време кожицата става лепкава до слузеста и люспиците се размиват, докато при сухо време е лъскава и влакнеста; кожицата се бели главно близо до ръба.",
+        "hymenium": "Тръбичките са дълбоки 5–10 мм (до 12 мм), прираснали до късо низбягващи, жълто-оранжеви до оранжево-червени, а с възрастта стават ръждивокафяви. Порите са средни до доста широки, неправилно ъгловати и често удължени близо до пънчето, със същия цвят като тръбичките, и потъмняват до ръждивокафяво с възрастта или при нараняване; при младите плодни тела са покрити от белезникаво до жълтеникаво частично покривало. Базидиите са 4-спорови и почти бухалковидни, с размери 20–25 × 4–6 мкм, а гладкостенните, цилиндрични до почти бухалковидни цистидии са разположени на групи.",
+        "stipe": "Плътното, твърдо пънче е високо 4–11 см и дебело 1–2,5 см (понякога до 3 см), цилиндрично или слабо бухалковидно и често извито. Тънко, белезникаво до жълтеникаво, нетрайно пръстенче от частичното покривало обхваща горната част на пънчето. Над пръстенчето повърхността е жълта до жълто-оранжева с фина мрежеста шарка, а под него е оранжево-кафява до ръждивокафява и влакнесто-люспеста, с белезникави мицелни нишки в основата.",
+        "flesh": "Твърдо при младите гъби и омекващо в гуглата с възрастта, месото е лимоненожълто до бледожълто в гуглата и по-наситено жълтеникаво-оранжево до тухленокафяво в пънчето, като при срязване бавно порозовява до бледо оранжево-червеникаво и ръждивокафяво. Мирисът е слаб или неопределен (понякога описван като леко плодов), а вкусът е мек до слабо кисел.",
+        "sporePrint": "Споровият прашец е маслиненокафяв до канеленокафяв. Базидиоспорите са гладки, жълтеникави, удължено елипсовидни до болетоидно-вретеновидни, с размери 9–14 × 4–6 мкм (понякога до 16 мкм на дължина).",
+        "habitat": "Строго ектомикоризна с лиственици (Larix), особено на варовити почви в иглолистни гори, горски покрайнини и лиственични насаждения, често сред мъх. Плодните тела се появяват поединично или на малки групи, понякога на туфи по две или три, от юни до ноември, най-често между юли и октомври.",
+        "uses": "Ядлива, макар и със скромни кулинарни качества. Препоръчват се само млади плодни тела, като слузестата кожица на гуглата се обелва, а жилавото пънче се отстранява преди готвене; подобно на други видове от род Suillus, може да има лек слабителен ефект при чувствителни хора. Тъй като е рядка в по-голямата част от ареала си, е препоръчително да не се събира.",
+        "confusion": "Suillus grevillei също плододава под лиственица и има пръстенче, но има по-гладка, по-ярко златистожълта гугла без по-тъмни влакнести люспици и жълти, а не оранжево-червени тръбички и пори. Suillus cavipes също расте с лиственица, но има суха, люспесто-плъстена гугла, кухо пънче и зеленикавожълти, радиално удължени пори. Suillus viscidus споделя местообитанието под лиственица и пръстенчето, но има по-убита сивкавокафява гугла и сивкави пори. Suillus lakei има сходно люспеста червеникавокафява гугла, но образува микориза изключително с дугласка ела (Pseudotsuga), а не с лиственица.",
+        "notes": "Рядка в по-голямата част от Европа и включена като застрашена в няколко национални червени списъка, включително в Чехия и Полша. Плодните тела съдържат характерни меротерпеноидни пигменти, сред които тридентохинон, дезокситридентохинон и триденторубин. Лабораторни изследвания са установили и селективна тромбин-инхибираща активност в екстракти от този вид."
+      },
+      "cs": {
+        "description": "Vzácnější ektomykorhizní hřibovitá houba vyskytující se především v horských a subalpínských jehličnatých lesích Evropy, zejména v Alpách, Karpatech a dalších vápencových pohořích, a také v nepůvodních modřínových výsadbách od severní a západní Evropy až po Eurasii.",
+        "cap": "Klobouk má v průměru 4–12 cm (ojediněle až 15 cm), v mládí je polokulovitý s podvinutým okrajem nesoucím bělavé zbytky částečného závoje, později se rozkládá do široce sklenutého tvaru, někdy s nízkým středovým hrbolkem. Povrch je žlutooranžový až jasně oranžový, rezavě červený nebo skořicově hnědý, směrem k okraji světlejší a pokrytý tmavšími červenohnědými přitisklými vláknitými šupinkami. Za vlhkého počasí je pokožka lepkavá až slizká a šupinky se rozplývají, zatímco za sucha je lesklá a vláknitá; pokožka je slupitelná hlavně při okraji.",
+        "hymenium": "Rourky jsou 5–10 mm (až 12 mm) vysoké, přirostlé až krátce sbíhavé, žlutooranžové až oranžově červené a stářím se zbarvují rezavě hnědě. Póry jsou středně velké až dosti široké, nepravidelně hranaté a u třeně často protažené, stejné barvy jako rourky a stářím nebo otlakem tmavnou do rezavě hněda; u mladých plodnic je kryje bělavý až nažloutlý částečný závoj. Bazidie jsou čtyřvýtrusné, téměř kyjovité, měří 20–25 × 4–6 µm, a hladkostěnné, válcovité až téměř kyjovité cystidy vyrůstají ve svazcích.",
+        "stipe": "Plný, pevný třeň je 4–11 cm vysoký a 1–2,5 cm tlustý (ojediněle až 3 cm), válcovitý nebo mírně kyjovitý a často prohnutý. V horní části jej obepíná tenký, bělavý až nažloutlý, pomíjivý prsten z částečného závoje. Nad prstenem je povrch žlutý až žlutooranžový s jemnou síťkou; pod prstenem je oranžovohnědý až rezavě hnědý a vláknitě šupinkatý, s bělavými myceliovými vlákny na bázi.",
+        "flesh": "Dužnina je v mládí pevná a v klobouku stářím měkne, v klobouku je citronově žlutá až světle žlutá a ve třeni sytěji žlutooranžová až cihlově hnědá, na řezu pomalu přechází do světle oranžovočervené až rezavě hnědé barvy. Vůně je slabá nebo nevýrazná (někdy popisovaná jako mírně ovocná) a chuť je mírná až lehce nakyslá.",
+        "sporePrint": "Výtrusný prach je olivově hnědý až skořicově hnědý. Bazidiospory jsou hladké, nažloutlé, protáhle elipsoidní až hřibovitě vřetenovité a měří 9–14 × 4–6 µm (ojediněle až 16 µm na délku).",
+        "habitat": "Přísně ektomykorhizní druh vázaný na modříny (Larix), zejména na vápencových půdách v jehličnatých lesích, na lesních okrajích a v modřínových výsadbách, často v mechu. Plodnice rostou jednotlivě nebo v malých skupinách, občas v trsech po dvou či třech, od června do listopadu, nejčastěji mezi červencem a říjnem.",
+        "uses": "Jedlá, avšak jen skromné kulinářské hodnoty. Ke spotřebě se doporučují pouze mladé plodnice, u nichž je před kuchyňskou úpravou vhodné sloupnout slizkou pokožku klobouku a odstranit vláknitý třeň; podobně jako jiné druhy rodu Suillus může u citlivých osob působit mírně projímavě. Vzhledem ke své vzácnosti na velké části areálu je vhodné tuto houbu nesbírat.",
+        "confusion": "Suillus grevillei rovněž roste pod modříny a má prsten, ale má hladší, jasněji zlatožlutý klobouk bez tmavších vláknitých šupinek a žluté, nikoli oranžovočervené rourky a póry. Suillus cavipes je také vázán na modřín, má však suchý, šupinatě plstnatý klobouk, dutý třeň a zelenožluté, paprsčitě protažené póry. Suillus viscidus sdílí modřínové stanoviště i prsten, ale má matnější šedohnědý klobouk a šedavé póry. Suillus lakei má podobně šupinatý červenohnědý klobouk, roste však výhradně pod douglaskou (Pseudotsuga), nikoli pod modřínem.",
+        "notes": "Na velké části Evropy je vzácná a v několika národních červených seznamech, včetně České republiky a Polska, je vedena jako ohrožená. Plodnice obsahují charakteristická meroterpenoidní barviva včetně tridentochinonu, deoxytridentochinonu a tridentorubinu. Laboratorní testy v extraktech tohoto druhu rovněž prokázaly selektivní aktivitu inhibující trombin."
+      },
+      "da": {
+        "description": "En sjældnere ektomykorrhizadannende rørhat, som hovedsageligt findes i montane og subalpine nåleskove i Europa, især i Alperne, Karpaterne og andre kalkrige højlandsområder, samt i indførte lærkeplantager fra Nord- og Vesteuropa videre ind i Eurasien.",
+        "cap": "Hatten er 4–12 cm i diameter (undtagelsesvis op til 15 cm), først halvkugleformet med indrullet rand og hvidlige rester af delsvøbet, senere bredt hvælvet, undertiden med en lav midtpukkel. Overfladen er gulorange til klar orange, rustrød eller kanelbrun, lysere mod randen og dækket af mørkere rødbrune, tiltrykte skæl af fibre. I fugtigt vejr bliver hathuden klæbrig til slimet og skællene udviskes, mens den i tørt vejr er skinnende og fibret; hathuden lader sig hovedsageligt trække af nær randen.",
+        "hymenium": "Rørene er 5–10 mm (op til 12 mm) lange, tilvoksede til kort nedløbende, gulorange til orangerøde og bliver rustbrune med alderen. Porerne er mellemstore til ret vide, uregelmæssigt kantede og ofte forlængede nær stokken, i samme farve som rørene og mørknende til rustbrune med alderen eller ved tryk; hos unge frugtlegemer er de dækket af et hvidligt til gulligt delsvøb. Basidierne er 4-sporede og svagt kølleformede, 20–25 × 4–6 µm, og de glatvæggede, cylindriske til svagt kølleformede cystider sidder i knipper.",
+        "stipe": "Den kompakte, faste stok er 4–11 cm høj og 1–2,5 cm tyk (undtagelsesvis op til 3 cm), cylindrisk eller svagt kølleformet og ofte krum. En tynd, hvidlig til gullig, forgængelig ring fra delsvøbet sidder øverst på stokken. Over ringen er overfladen gul til gulorange med et fint netmønster; under ringen er den orangebrun til rustbrun og fibret-skællet med hvidlige mycelietråde ved basis.",
+        "flesh": "Kødet er fast hos unge eksemplarer og bliver blødere i hatten med alderen; det er citrongult til blegt gult i hatten og dybere gulorange til teglbrunt i stokken, og anløber langsomt blegt orangerødligt til rustbrunt ved gennemskæring. Lugten er svag eller utydelig (undertiden beskrevet som let frugtig), og smagen er mild til let syrlig.",
+        "sporePrint": "Sporeaftrykket er olivenbrunt til kanelbrunt. Basidiesporerne er glatte, gullige, aflangt ellipsoide til rørhatte-tenformede og måler 9–14 × 4–6 µm (undtagelsesvis op til 16 µm lange).",
+        "habitat": "Strengt ektomykorrhizadannende med lærk (Larix), især på kalkrig bund i nåleskove, skovbryn og lærkeplantager, ofte mellem mos. Frugtlegemerne vokser enkeltvis eller i små grupper, undertiden i knipper på to eller tre, fra juni til november, hyppigst mellem juli og oktober.",
+        "uses": "Spiselig, men af beskeden kulinarisk værdi. Kun unge frugtlegemer anbefales, efter at den slimede hathud er trukket af og den trævlede stok er kasseret før tilberedning; ligesom andre Suillus-arter kan den virke let afførende hos følsomme personer. Da den er sjælden i store dele af sit udbredelsesområde, anbefales det at lade den stå.",
+        "confusion": "Suillus grevillei vokser ligeledes under lærk og har ring, men har en glattere, klarere gyldengul hat uden mørkere fiberskæl samt gule frem for orangerøde rør og porer. Suillus cavipes vokser også med lærk, men har tør, skællet-filtet hat, hul stok og grøngule, radialt forlængede porer. Suillus viscidus deler levestedet med lærk og ringen, men har en mere mat gråbrun hat og grålige porer. Suillus lakei har en tilsvarende skællet rødbrun hat, men er udelukkende knyttet til douglasgran (Pseudotsuga) i stedet for lærk.",
+        "notes": "Sjælden i store dele af Europa og opført som truet på flere nationale rødlister, blandt andet i Tjekkiet og Polen. Frugtlegemerne indeholder karakteristiske meroterpenoide pigmenter, herunder tridentokinon, deoxytridentokinon og tridentorubin. Laboratorieundersøgelser har desuden påvist selektiv trombinhæmmende aktivitet i ekstrakter fra arten."
+      },
+      "de": {
+        "description": "Ein wenig häufiger, ektomykorrhizabildender Röhrling, der vor allem in montanen und subalpinen Nadelwäldern Europas vorkommt, insbesondere in den Alpen, den Karpaten und anderen Kalkgebirgen, sowie in angepflanzten Lärchenbeständen von Nord- und Westeuropa bis nach Eurasien.",
+        "cap": "Der 4–12 cm (gelegentlich bis 15 cm) breite Hut ist anfangs halbkugelig mit eingerolltem, weißliche Teilvelumreste tragendem Rand und breitet sich später breit gewölbt aus, bisweilen mit einem flachen Buckel in der Mitte. Seine Oberfläche ist gelborange bis leuchtend orange, rostroten oder zimtbraunen Tönen nahekommend, zum Rand hin heller und mit dunkleren, rotbraunen, angedrückten faserschuppigen Schüppchen bedeckt. Bei feuchter Witterung wird die Huthaut schmierig bis schleimig und die Schüppchen verschwimmen, während sie bei Trockenheit glänzend und faserig erscheint; sie lässt sich hauptsächlich am Rand abziehen.",
+        "hymenium": "Die 5–10 mm (bis 12 mm) langen Röhren sind angewachsen bis kurz herablaufend, gelborange bis orangerot und verfärben sich im Alter rostbraun. Die Poren sind mittelgroß bis ziemlich weit, unregelmäßig eckig und am Stiel oft langgezogen, von gleicher Farbe wie die Röhren und im Alter oder auf Druck rostbraun nachdunkelnd; bei jungen Fruchtkörpern sind sie von einem weißlichen bis gelblichen Teilvelum bedeckt. Die viersporigen, leicht keuligen Basidien messen 20–25 × 4–6 µm, und die glattwandigen, zylindrischen bis leicht keuligen Zystiden stehen gebüschelt.",
+        "stipe": "Der volle, feste Stiel ist 4–11 cm hoch und 1–2,5 cm (gelegentlich bis 3 cm) dick, zylindrisch oder leicht keulig und oft gebogen. Ein dünner, weißlicher bis gelblicher, vergänglicher Ring aus dem Teilvelum umgibt den oberen Stielbereich. Über dem Ring ist die Oberfläche gelb bis gelborange mit feinem Netzmuster; darunter ist sie orangebraun bis rostbraun und faserschuppig, mit weißlichen Myzelsträngen an der Basis.",
+        "flesh": "Das in der Jugend feste und im Hut mit dem Alter weicher werdende Fleisch ist im Hut zitronengelb bis blassgelb und im Stiel kräftiger gelborange bis ziegelbraun; im Schnitt verfärbt es sich langsam blass orangerötlich bis rostbraun. Der Geruch ist schwach oder unauffällig (gelegentlich als mild fruchtig beschrieben), der Geschmack mild bis leicht säuerlich.",
+        "sporePrint": "Das Sporenpulver ist olivbraun bis zimtbraun. Die Basidiosporen sind glatt, gelblich, verlängert ellipsoid bis boletoid-spindelig und messen 9–14 × 4–6 µm (gelegentlich bis 16 µm lang).",
+        "habitat": "Streng ektomykorrhizabildend mit Lärchen (Larix), besonders auf Kalkböden in Nadelwäldern, an Waldrändern und in Lärchenanpflanzungen, oft im Moos. Die Fruchtkörper erscheinen einzeln oder in kleinen Gruppen, gelegentlich zu zweit oder dritt büschelig, von Juni bis November, am häufigsten zwischen Juli und Oktober.",
+        "uses": "Essbar, jedoch von bescheidenem Speisewert. Empfohlen werden nur junge Fruchtkörper, bei denen vor der Zubereitung die schleimige Huthaut abgezogen und der faserige Stiel entfernt wird; wie andere Suillus-Arten kann er bei empfindlichen Personen leicht abführend wirken. Da er in großen Teilen seines Verbreitungsgebiets selten ist, empfiehlt es sich, auf das Sammeln zu verzichten.",
+        "confusion": "Suillus grevillei fruktifiziert ebenfalls unter Lärchen und besitzt einen Ring, hat aber einen glatteren, leuchtender goldgelben Hut ohne dunklere Faserschüppchen sowie gelbe statt orangerote Röhren und Poren. Suillus cavipes wächst ebenfalls bei Lärchen, besitzt jedoch einen trockenen, schuppig-filzigen Hut, einen hohlen Stiel und grünlichgelbe, radial gestreckte Poren. Suillus viscidus teilt den Lärchenstandort und den Ring, hat aber einen stumpferen graubraunen Hut und gräuliche Poren. Suillus lakei weist einen ähnlich schuppigen rotbraunen Hut auf, lebt jedoch ausschließlich in Symbiose mit der Douglasie (Pseudotsuga) statt mit der Lärche.",
+        "notes": "In weiten Teilen Europas selten und auf mehreren nationalen Roten Listen, darunter in Tschechien und Polen, als gefährdet eingestuft. Die Fruchtkörper enthalten charakteristische Meroterpenoid-Pigmente, darunter Tridentochinon, Desoxytridentochinon und Tridentorubin. Laboruntersuchungen zeigten zudem eine selektive thrombinhemmende Wirkung in Extrakten dieser Art."
+      },
+      "es": {
+        "description": "Boleto ectomicorrícico poco común que se encuentra principalmente en bosques de coníferas montanos y subalpinos de Europa, especialmente en los Alpes, los Cárpatos y otras zonas calcáreas de montaña, así como en plantaciones de alerces introducidos desde el norte y oeste de Europa hasta Eurasia.",
+        "cap": "Con un diámetro de 4–12 cm (ocasionalmente hasta 15 cm), el sombrero comienza siendo hemisférico, con el margen enrollado y restos blanquecinos de velo parcial, antes de abrirse a ampliamente convexo, a veces con un mamelón central bajo. Su superficie es de color amarillo anaranjado a naranja vivo, rojo herrumbre o pardo canela, más pálida hacia el margen, y está cubierta de escamas fibrilosas adpresas de color pardo rojizo más oscuro. En tiempo húmedo la cutícula se vuelve viscosa o mucilaginosa y las escamas se difuminan, mientras que en condiciones secas es brillante y fibrilosa; la cutícula se desprende principalmente cerca del borde.",
+        "hymenium": "Los tubos miden 5–10 mm (hasta 12 mm) de longitud, son adnatos a cortamente decurrentes, de color amarillo anaranjado a rojo anaranjado, y se tornan pardo herrumbre con la edad. Los poros son de tamaño mediano a bastante ancho, irregularmente angulosos y a menudo alargados cerca del pie, del mismo color que los tubos y oscureciéndose a pardo herrumbre con la edad o al roce; en los ejemplares jóvenes están cubiertos por un velo parcial blanquecino a amarillento. Los basidios son tetraspóricos y subclaviformes, de 20–25 × 4–6 µm, y los cistidios de pared lisa, cilíndricos a subclaviformes, se agrupan en haces.",
+        "stipe": "El pie, macizo y firme, mide 4–11 cm de altura y 1–2,5 cm de grosor (ocasionalmente hasta 3 cm), es cilíndrico o ligeramente claviforme y con frecuencia curvado. Un anillo delgado, blanquecino a amarillento y fugaz, procedente del velo parcial, rodea la parte superior del pie. Por encima del anillo la superficie es amarilla a amarillo anaranjada con un fino retículo; por debajo es pardo anaranjada a pardo herrumbre y fibriloso-escamosa, con cordones miceliares blanquecinos en la base.",
+        "flesh": "Firme de joven y reblandeciéndose en el sombrero con la edad, la carne es amarillo limón a amarillo pálido en el sombrero y amarillo anaranjado más intenso a pardo ladrillo en el pie, virando lentamente a naranja rojizo pálido o pardo herrumbre al corte. El olor es débil o poco definido (a veces descrito como suavemente afrutado) y el sabor es dulce a ligeramente ácido.",
+        "sporePrint": "La esporada es pardo olivácea a pardo canela. Las basidiosporas son lisas, amarillentas, elipsoidales alargadas a fusiformes boletoides, de 9–14 × 4–6 µm (ocasionalmente hasta 16 µm de longitud).",
+        "habitat": "Estrictamente ectomicorrícico con alerces (Larix), especialmente sobre suelos calcáreos en bosques de coníferas, márgenes forestales y plantaciones de alerce, a menudo entre musgo. Los cuerpos fructíferos aparecen aislados o en pequeños grupos, ocasionalmente en grupitos de dos o tres, de junio a noviembre, con mayor frecuencia entre julio y octubre.",
+        "uses": "Comestible, aunque de modesto valor culinario. Solo se recomiendan los ejemplares jóvenes, pelando la cutícula mucilaginosa del sombrero y desechando el pie fibroso antes de cocinarlos; al igual que otras especies de Suillus, puede provocar un ligero efecto laxante en personas sensibles. Dado que es escaso en gran parte de su área de distribución, es aconsejable no recolectarlo.",
+        "confusion": "Suillus grevillei también fructifica bajo alerces y posee anillo, pero tiene un sombrero más liso y de un amarillo dorado más vivo sin escamas fibrilosas más oscuras, y tubos y poros amarillos en lugar de rojo anaranjado. Suillus cavipes crece igualmente con alerces, pero presenta un sombrero seco y escamoso-fieltroso, pie hueco y poros amarillo verdosos alargados radialmente. Suillus viscidus comparte el hábitat de alerce y el anillo, pero tiene un sombrero pardo grisáceo más apagado y poros grisáceos. Suillus lakei posee un sombrero pardo rojizo igualmente escamoso, pero se asocia exclusivamente con el abeto de Douglas (Pseudotsuga) y no con el alerce.",
+        "notes": "Escaso en gran parte de Europa y catalogado como amenazado en varias listas rojas nacionales, incluidas las de la República Checa y Polonia. Sus cuerpos fructíferos contienen pigmentos meroterpenoides característicos, entre ellos tridentoquinona, desoxitridentoquinona y tridentorrubina. Los ensayos de laboratorio también han detectado una actividad selectiva inhibidora de la trombina en extractos de esta especie."
+      },
+      "et": {
+        "description": "Haruldane ektomükoriisat moodustav puravikuline, keda leidub peamiselt Euroopa mägi- ja subalpiinsetes okasmetsades, eriti Alpides, Karpaatides ja teistel lubjarikastel kõrgustikel, samuti sissetoodud lehiseistandustes Põhja- ja Lääne-Euroopast kuni Euraasiani.",
+        "cap": "Kübar on 4–12 cm lai (harva kuni 15 cm), noorelt poolkerajas ja sisserullunud servaga, millel on valkjaid osalise loori jäänuseid, hiljem laieneb laialt kumeraks, vahel madala keskmise kühmuga. Pind on kollakasoranžist erk-oranži, roostepunase või kaneelpruunini, serva poole heledam, ning kaetud tumedamate punakaspruunide lidus kiuliste soomustega. Niiske ilmaga muutub kübaranahk kleepuvaks kuni limaseks ja soomused hägustuvad, kuiva ilmaga on see aga läikiv ja kiuline; nahk koorub peamiselt serva lähedalt.",
+        "hymenium": "Torukesed on 5–10 mm (kuni 12 mm) pikad, külgekasvanud kuni lühidalt jalale laskuvad, kollakasoranžid kuni oranžikaspunased ning muutuvad vananedes roostepruuniks. Poorid on keskmise suurusega kuni üsna laiad, ebakorrapäraselt nurgelised ja jala lähedal sageli piklikud, torukestega sama värvi ning tumenevad vananedes või muljumisel roostepruuniks; noortel viljakehadel katab neid valkjas kuni kollakas osaline loor. Basiidid on 4-eoselised ja peaaegu nuikujulised, mõõtmetega 20–25 × 4–6 µm, ning siledaseinalised, silindrilised kuni peaaegu nuikujulised tsüstiidid esinevad kimpudena.",
+        "stipe": "Täis ja tugev jalg on 4–11 cm pikk ning 1–2,5 cm jäme (vahel kuni 3 cm), silindriline või kergelt nuikujuline ja sageli kõver. Jala ülaosa ümbritseb õhuke, valkjas kuni kollakas, kiiresti kaduv osalisest loorist tekkinud rõngas. Rõngast ülalpool on pind kollane kuni kollakasoranž peene võrkmustriga; allpool on see oranžikaspruun kuni roostepruun ja kiulis-soomuseline, alusel valkjate seeneniidistiku niitidega.",
+        "flesh": "Seeneliha on noorelt tugev ja pehmeneb vananedes kübaras; kübaras on see sidrunkollane kuni kahvatukollane ning jalas sügavamalt kollakasoranž kuni telliskivipruun, muutudes lõikekohal aeglaselt kahvatuks oranžikaspunaseks kuni roostepruuniks. Lõhn on nõrk või ebamäärane (mõnikord kirjeldatud kergelt puuviljasena) ja maitse mahe kuni kergelt hapukas.",
+        "sporePrint": "Eosetolm on oliivpruun kuni kaneelpruun. Basidioeosed on siledad, kollakad, piklik-ellipsoidsed kuni puravikulistele omase käävja kujuga, mõõtmetega 9–14 × 4–6 µm (harva kuni 16 µm pikad).",
+        "habitat": "Rangelt ektomükoriisat moodustav lehistega (Larix), eriti lubjarikastel muldadel okasmetsades, metsaservadel ja lehiseistandustes, sageli sambla sees. Viljakehad ilmuvad üksikult või väikeste rühmadena, vahel kahe- või kolmekaupa kimpudes, juunist novembrini, kõige sagedamini juuli ja oktoobri vahel.",
+        "uses": "Söödav, kuid tagasihoidliku kulinaarse väärtusega. Soovitatav on kasutada ainult noori viljakehi, koorides enne kuumtöötlemist limase kübaranaha ja eemaldades kiulise jala; sarnaselt teistele perekonna Suillus liikidele võib see tundlikel inimestel avaldada kerget lahtistavat toimet. Kuna liik on suures osas oma levilast haruldane, on soovitatav see korjamata jätta.",
+        "confusion": "Suillus grevillei viljub samuti lehise all ja tal on rõngas, kuid tema kübar on siledam ja erksamalt kuldkollane ilma tumedamate kiuliste soomusteta ning torukesed ja poorid on kollased, mitte oranžikaspunased. Suillus cavipes kasvab samuti koos lehisega, kuid tal on kuiv, soomuselis-viltjas kübar, õõnes jalg ning rohekaskollased, radiaalselt pikenenud poorid. Suillus viscidus jagab lehise kasvukohta ja rõngast, kuid tal on tuhmim hallikaspruun kübar ja hallikad poorid. Suillus lakei on sarnaselt soomuselise punakaspruuni kübaraga, kuid seostub eranditult ebatsuugaga (Pseudotsuga), mitte lehisega.",
+        "notes": "Haruldane suures osas Euroopast ja kantud ohustatud liikide hulka mitmes riiklikus punases nimestikus, sealhulgas Tšehhis ja Poolas. Tema viljakehad sisaldavad iseloomulikke meroterpenoidseid pigmente, sealhulgas tridentokinooni, desoksütridentokinooni ja tridentorubiini. Laboratoorsetes sõeluuringutes on selle liigi ekstraktidel leitud ka selektiivset trombiini pärssivat toimet."
+      },
+      "fa": {
+        "description": "قارچ بولتی اکتومیکوریز و نسبتاً کمیابی است که عمدتاً در جنگل‌های سوزنی‌برگ کوهستانی و زیرآلپی اروپا، به‌ویژه در رشته‌کوه‌های آلپ، کارپات و دیگر ارتفاعات آهکی، و همچنین در جنگل‌کاری‌های معرفی‌شدهٔ سیاه‌کاج از شمال و غرب اروپا تا اوراسیا یافت می‌شود.",
+        "cap": "کلاهک به قطر ۴–۱۲ سانتی‌متر (گاهی تا ۱۵ سانتی‌متر)، در آغاز نیم‌کروی با لبه‌ای برگشته به داخل و دارای بقایای سفیدرنگ پردهٔ جزئی است و سپس به شکل محدب پهن باز می‌شود و گاهی در مرکز برجستگی کوتاهی دارد. سطح آن زرد نارنجی تا نارنجی روشن، قرمز زنگاری یا قهوه‌ای دارچینی است که به‌سوی لبه کم‌رنگ‌تر می‌شود و با فلس‌های الیافی خوابیده و تیره‌تر به رنگ قهوه‌ای مایل به قرمز پوشیده شده است. در هوای مرطوب، پوستک چسبناک تا لزج می‌شود و مرز فلس‌ها محو می‌گردد، در حالی که در شرایط خشک براق و الیافی است؛ پوستک عمدتاً در نزدیکی لبه جدا می‌شود.",
+        "hymenium": "لوله‌ها به عمق ۵–۱۰ میلی‌متر (تا ۱۲ میلی‌متر)، چسبیده تا اندکی امتدادیافته روی ساقه، زرد نارنجی تا نارنجی قرمز هستند و با افزایش سن به قهوه‌ای زنگاری تغییر رنگ می‌دهند. روزنه‌ها متوسط تا نسبتاً پهن، به‌طور نامنظم زاویه‌دار و اغلب در نزدیکی ساقه کشیده‌اند، هم‌رنگ لوله‌ها هستند و با پیری یا کوفتگی به قهوه‌ای زنگاری تیره می‌شوند؛ در اندام‌های باردهی جوان، پرده‌ای جزئی به رنگ سفید تا زرد کم‌رنگ آن‌ها را می‌پوشاند. بازیدی‌ها چهارهاگی و نیمه‌گرزی به اندازهٔ ۲۰–۲۵ × ۴–۶ میکرومتر هستند و سیستیدی‌های صاف‌دیواره و استوانه‌ای تا نیمه‌گرزی به‌صورت دسته‌ای قرار می‌گیرند.",
+        "stipe": "ساقه توپر و سفت، به ارتفاع ۴–۱۱ سانتی‌متر و ضخامت ۱–۲٫۵ سانتی‌متر (گاهی تا ۳ سانتی‌متر)، استوانه‌ای یا اندکی گرزی‌شکل و اغلب خمیده است. حلقه‌ای نازک، سفید تا زردرنگ و زودگذر حاصل از پردهٔ جزئی بخش بالایی ساقه را احاطه می‌کند. سطح بالای حلقه زرد تا زرد نارنجی با نقشی شبکه‌ای و ظریف است و بخش پایینی آن نارنجی قهوه‌ای تا قهوه‌ای زنگاری و پوشیده از فلس‌های الیافی است که در قاعده رشته‌های میسلیومی سفیدرنگ دارد.",
+        "flesh": "گوشت در جوانی سفت است و با افزایش سن در کلاهک نرم می‌شود؛ رنگ آن در کلاهک زرد لیمویی تا زرد کم‌رنگ و در ساقه زرد نارنجی تیره‌تر تا قهوه‌ای آجری است و هنگام برش به‌آرامی به نارنجی مایل به قرمز کم‌رنگ تا قهوه‌ای زنگاری تغییر رنگ می‌دهد. بو ضعیف یا نامشخص است (گاهی به‌صورت میوه‌ای ملایم توصیف شده) و طعم آن ملایم تا اندکی اسیدی است.",
+        "sporePrint": "نقش هاگ قهوه‌ای زیتونی تا قهوه‌ای دارچینی است. هاگ‌های بازیدی صاف، زردرنگ، بیضوی کشیده تا دوکی‌شکلِ بولتی و به اندازهٔ ۹–۱۴ × ۴–۶ میکرومتر (گاهی تا ۱۶ میکرومتر طول) هستند.",
+        "habitat": "به‌طور انحصاری با درختان سیاه‌کاج (Larix) رابطهٔ اکتومیکوریز دارد، به‌ویژه در خاک‌های آهکیِ جنگل‌های سوزنی‌برگ، حاشیهٔ جنگل‌ها و جنگل‌کاری‌های سیاه‌کاج، و اغلب در میان خزه‌ها می‌روید. اندام‌های باردهی به‌صورت تکی یا در گروه‌های کوچک و گاهی در دسته‌های دو یا سه‌تایی از ژوئن تا نوامبر و بیشتر میان ژوئیه و اکتبر ظاهر می‌شوند.",
+        "uses": "خوراکی است، هرچند ارزش آشپزی متوسطی دارد. تنها استفاده از اندام‌های باردهی جوان، پس از کندن پوستک لزج کلاهک و دور انداختن ساقهٔ الیافی پیش از پخت، توصیه می‌شود؛ مانند دیگر گونه‌های جنس Suillus، ممکن است در افراد حساس اثر ملین خفیفی داشته باشد. از آنجا که در بخش بزرگی از گسترهٔ خود کمیاب است، توصیه می‌شود چیده نشود.",
+        "confusion": "گونهٔ Suillus grevillei نیز زیر سیاه‌کاج می‌روید و حلقه دارد، اما کلاهکی صاف‌تر و به رنگ زرد طلایی روشن‌تر بدون فلس‌های الیافی تیره دارد و لوله‌ها و روزنه‌هایش به‌جای نارنجی قرمز، زرد هستند. Suillus cavipes نیز با سیاه‌کاج همزیستی دارد، اما کلاهکی خشک و فلس‌دار نمدی، ساقه‌ای توخالی و روزنه‌های زرد مایل به سبز و کشیده در جهت شعاعی دارد. Suillus viscidus در زیستگاه سیاه‌کاج و داشتن حلقه با آن مشترک است، اما کلاهکی کدرتر به رنگ قهوه‌ای خاکستری و روزنه‌های خاکستری‌رنگ دارد. Suillus lakei کلاهک فلس‌دار قهوه‌ای مایل به قرمز مشابهی دارد، اما به‌جای سیاه‌کاج منحصراً با صنوبر داگلاس (Pseudotsuga) همزیستی می‌کند.",
+        "notes": "در بخش بزرگی از اروپا کمیاب است و در فهرست‌های سرخ ملی چند کشور، از جمله جمهوری چک و لهستان، در ردهٔ در معرض خطر (Endangered) قرار گرفته است. اندام‌های باردهی آن حاوی رنگدانه‌های مروترپنوئیدی شاخصی از جمله تریدنتوکینون، دئوکسی‌تریدنتوکینون و تریدنتوروبین هستند. غربالگری آزمایشگاهی همچنین فعالیت مهاری انتخابی در برابر ترومبین را در عصاره‌های این گونه نشان داده است."
+      },
+      "fi": {
+        "description": "Harvinainen ektomykorritsainen tatti, jota tavataan pääasiassa Euroopan vuoristo- ja subalpiinisissa havumetsissä, erityisesti Alpeilla, Karpaateilla ja muilla kalkkipitoisilla ylänköalueilla, sekä istutetuissa lehtikuusimetsiköissä Pohjois- ja Länsi-Euroopasta Euraasiaan.",
+        "cap": "Lakki on läpimitaltaan 4–12 cm (joskus jopa 15 cm). Nuorena se on puolipallomainen ja sen sisäänkiertyneessä reunassa on valkeahkoja osittaissuojuksen jäänteitä; vanhemmiten se laajenee leveän kuperaksi, joskus matalasti keskuskohoumaiseksi. Lakin pinta on keltaoranssi, kirkkaanoranssi, ruosteenpunainen tai kanelinruskea, reunaa kohti vaaleampi, ja sen pinnalla on tummempia punaruskeita, painautuneita säikeisiä suomuja. Kostealla säällä pintakelmu muuttuu tahmeaksi tai limaiseksi ja suomut erottuvat heikommin, kun taas kuivalla säällä pinta on kiiltävä ja säikeinen; pintakelmu irtoaa pääasiassa lakin reunoilta.",
+        "hymenium": "Pillistön pillit ovat 5–10 mm (enintään 12 mm) pitkiä, tasatyvisiä tai lyhyesti johteisia, keltaoransseja tai oranssinpunaisia ja vanhemmiten ruosteenruskeita. Pillien suut ovat keskikokoisia tai melko väljiä, epäsäännöllisen kulmikkaita ja jalan lähellä usein pidentyneitä; ne ovat samanvärisiä kuin pillit ja tummuvat ruosteenruskeiksi iän myötä tai kosketuksesta. Nuorissa itiöemissä pillistöä peittää valkeahko tai kellertävä osittaissuojus. Basidiot ovat neljäitiöisiä ja lähes nuijamaisia, kooltaan 20–25 × 4–6 µm, ja sileäseinäiset, lieriömäiset tai lähes nuijamaiset kystidit esiintyvät ryhminä.",
+        "stipe": "Täyteinen ja kiinteä jalka on 4–11 cm pitkä ja 1–2,5 cm paksu (joskus jopa 3 cm), lieriömäinen tai hieman nuijamainen ja usein käyrä. Jalan yläosaa kiertää ohut, valkeahko tai kellertävä, helposti katoava osittaissuojuksesta jäävä rengas. Renkaan yläpuolella jalka on keltainen tai keltaoranssi ja hienoverkkokuvioinen; renkaan alapuolella se on oranssinruskea tai ruosteenruskea ja säikeissuomuinen, ja tyvessä on valkeahkoja rihmaston säikeitä.",
+        "flesh": "Malto on nuorena kiinteää ja pehmenee lakissa vanhemmiten; lakissa se on sitruunankeltaista tai vaaleankeltaista ja jalassa tummemman keltaoranssia tai tiilenruskeaa, muuttuen leikkauspinnasta hitaasti vaalean oranssinpunaiseksi tai ruosteenruskeaksi. Haju on heikko tai epäselvä (joskus miedon hedelmäiseksi kuvattu) ja maku mieto tai lievästi hapan.",
+        "sporePrint": "Itiöpöly on oliivinruskeaa tai kanelinruskeaa. Itiöt ovat sileitä, kellertäviä, pitkänomaisen soikeita tai tattimaisen sukkulamaisia, kooltaan 9–14 × 4–6 µm (joskus jopa 16 µm pitkiä).",
+        "habitat": "Laji on tiukasti ektomykorritsainen lehtikuusten (Larix) kanssa, erityisesti kalkkipitoisilla mailla havumetsissä, metsänreunoilla ja lehtikuusi-istutuksissa, usein sammalikossa. Itiöemiä kasvaa yksittäin tai pieninä ryhminä, joskus kahden tai kolmen kappaleen kimppuina, kesäkuusta marraskuuhun, yleisimmin heinäkuun ja lokakuun välillä.",
+        "uses": "Syötävä, mutta ruokasienenä vaatimaton. Vain nuoria itiöemiä suositellaan käytettäväksi, ja limainen pintakelmu tulee kuoria sekä sitkeä jalka poistaa ennen kypsennystä; muiden Suillus-lajien tapaan sillä voi olla herkillä ihmisillä lievä laksatiivinen vaikutus. Koska laji on suuressa osassa levinneisyysaluettaan harvinainen, sen jättäminen poimimatta on suositeltavaa.",
+        "confusion": "Suillus grevillei kasvaa myös lehtikuusen alla ja sillä on rengas, mutta sen lakki on sileämpi ja kirkkaamman kullankeltainen ilman tummempia säikeisiä suomuja, ja sen pillit ja pillien suut ovat keltaisia eivätkä oranssinpunaisia. Myös Suillus cavipes kasvaa lehtikuusen seurassa, mutta sillä on kuiva, suomuisen huopamainen lakki, ontto jalka sekä vihertävänkeltaiset, säteittäisesti pidentyneet pillien suut. Suillus viscidus kasvaa samoilla lehtikuusipaikoilla ja sillä on rengas, mutta sen lakki on himmeämmän harmaanruskea ja pillien suut harmahtavia. Suillus lakei muistuttaa sitä suomuisen punaruskean lakkinsa puolesta, mutta se elää symbioosissa yksinomaan douglaskuusen (Pseudotsuga) eikä lehtikuusen kanssa.",
+        "notes": "Laji on harvinainen suuressa osassa Eurooppaa, ja se on luokiteltu uhanalaiseksi useissa kansallisissa punaisissa kirjoissa, muun muassa Tšekissä ja Puolassa. Sen itiöemät sisältävät omaleimaisia meroterpenoidipigmenttejä, kuten tridentokinonia, deoksitridentokinonia ja tridentorubiinia. Laboratoriotutkimuksissa lajin uutteilla on havaittu myös valikoivaa trombiinia estävää vaikutusta."
+      },
+      "fr": {
+        "description": "Bolet ectomycorhizien peu commun, présent surtout dans les forêts de conifères montagnardes et subalpines d'Europe, en particulier dans les Alpes, les Carpates et d'autres massifs calcaires, ainsi que dans les plantations de mélèzes introduits du nord et de l'ouest de l'Europe jusqu'en Eurasie.",
+        "cap": "Mesurant 4–12 cm de diamètre (atteignant parfois 15 cm), le chapeau est d'abord hémisphérique avec une marge enroulée portant des restes blanchâtres de voile partiel, avant de s'étaler en forme largement convexe, parfois avec un mamelon central bas. Sa surface est jaune-orangé à orange vif, rouge rouille ou brun cannelle, plus pâle vers la marge, et recouverte de mèches fibrilleuses apprimées brun rougeâtre plus foncé. Par temps humide, la cuticule devient visqueuse à gluante et les écailles s'estompent, tandis que par temps sec elle est brillante et fibrilleuse ; la cuticule se pèle surtout près du bord.",
+        "hymenium": "Les tubes mesurent 5–10 mm (jusqu'à 12 mm) de profondeur, sont adnés à brièvement décurrents, jaune-orangé à rouge-orangé, et virent au brun rouille avec l'âge. Les pores sont moyens à assez larges, irrégulièrement anguleux et souvent allongés près du pied, de la même couleur que les tubes et fonçant en brun rouille avec l'âge ou au toucher ; chez les jeunes sporophores, ils sont recouverts d'un voile partiel blanchâtre à jaunâtre. Les basides sont tétrasporiques et subclavées, mesurant 20–25 × 4–6 µm, et les cystides à paroi lisse, cylindriques à subclavées, sont groupées en faisceaux.",
+        "stipe": "Le pied plein et ferme mesure 4–11 cm de hauteur pour 1–2,5 cm d'épaisseur (parfois jusqu'à 3 cm), cylindrique ou légèrement clavé et souvent courbé. Un anneau mince, blanchâtre à jaunâtre et fugace, issu du voile partiel, entoure le haut du pied. Au-dessus de l'anneau, la surface est jaune à jaune-orangé avec un fin réseau ; au-dessous, elle est brun-orangé à brun rouille et fibrillo-écailleuse, avec des filaments mycéliens blanchâtres à la base.",
+        "flesh": "Ferme dans la jeunesse et se ramollissant dans le chapeau avec l'âge, la chair est jaune citron à jaune pâle dans le chapeau et d'un jaune-orangé plus soutenu à brun brique dans le pied, virant lentement à l'orangé-rougeâtre pâle puis au brun rouille à la coupe. L'odeur est faible ou indistincte (parfois décrite comme légèrement fruitée), et la saveur est douce à légèrement acidulée.",
+        "sporePrint": "La sporée est brun olive à brun cannelle. Les basidiospores sont lisses, jaunâtres, allongées-ellipsoïdes à bolétoïdes-fusiformes, mesurant 9–14 × 4–6 µm (parfois jusqu'à 16 µm de longueur).",
+        "habitat": "Strictement ectomycorhizien avec les mélèzes (Larix), surtout sur sols calcaires dans les bois de conifères, les lisières forestières et les plantations de mélèzes, souvent dans la mousse. Les sporophores apparaissent isolément ou en petits groupes, parfois en touffes de deux ou trois, de juin à novembre, le plus souvent entre juillet et octobre.",
+        "uses": "Comestible, mais d'une valeur culinaire modeste. Seuls les jeunes exemplaires sont recommandés, en pelant la cuticule gluante du chapeau et en écartant le pied fibreux avant la cuisson ; comme d'autres espèces du genre Suillus, il peut avoir un léger effet laxatif chez les personnes sensibles. Comme il est rare dans une grande partie de son aire de répartition, il est conseillé de ne pas le cueillir.",
+        "confusion": "Suillus grevillei fructifie également sous mélèze avec un anneau, mais présente un chapeau plus lisse, jaune d'or plus vif et dépourvu d'écailles fibrilleuses plus foncées, ainsi que des tubes et des pores jaunes plutôt qu'orangé-rouge. Suillus cavipes pousse lui aussi avec le mélèze, mais possède un chapeau sec et écailleux-feutré, un pied creux et des pores jaune verdâtre allongés radialement. Suillus viscidus partage l'habitat sous mélèze et l'anneau, mais a un chapeau gris-brun plus terne et des pores grisâtres. Suillus lakei montre un chapeau brun rougeâtre pareillement écailleux, mais s'associe exclusivement au douglas (Pseudotsuga) et non au mélèze.",
+        "notes": "Rare dans une grande partie de l'Europe et inscrit comme menacé sur plusieurs listes rouges nationales, notamment en République tchèque et en Pologne. Ses sporophores contiennent des pigments méroterpénoïdes caractéristiques, dont la tridentoquinone, la désoxytridentoquinone et la tridentorubine. Des cribles en laboratoire ont également mis en évidence une activité sélective inhibitrice de la thrombine dans des extraits de cette espèce."
+      },
+      "he": {
+        "description": "פטריית גושית אקטומיקוריזית נדירה יחסית, הגדלה בעיקר ביערות מחטניים הרריים ותת-אלפיניים באירופה, ובמיוחד בהרי האלפים, בהרי הקרפטים וברמות גירניות נוספות, וכן במטעי ארזית שניטעו מצפון אירופה ומערבה ועד אירואסיה.",
+        "cap": "קוטר הכובע 4–12 ס\"מ (ולעיתים מגיע ל-15 ס\"מ); בתחילה הוא חצי-כדורי עם שוליים מקופלים פנימה הנושאים שרידים לבנבנים של הצעיף החלקי, ולאחר מכן נפתח לקמור רחב, לעיתים עם בליטה מרכזית נמוכה. פני השטח צהובים-כתומים עד כתומים עזים, אדומים-חלודיים או חומים-קינמוניים, בהירים יותר לקראת השוליים, ומכוסים בקשקשים סיביים צמודים וכהים יותר בגוון חום-אדמדם. במזג אוויר רטוב העורית נעשית דביקה עד רירית והקשקשים מיטשטשים, ואילו בתנאים יבשים היא מבריקה וסיבית; העורית מתקלפת בעיקר בקרבת השוליים.",
+        "hymenium": "עומק הצינורות 5–10 מ\"מ (עד 12 מ\"מ), הם מאוחים לרגל עד יורדים עליה קצרות, צבעם צהוב-כתום עד כתום-אדום והם הופכים לחום-חלודי עם הגיל. הנקבוביות בינוניות עד רחבות למדי, זוויתיות באופן בלתי סדיר ולעיתים קרובות מוארכות סמוך לרגל, תואמות את צבע הצינורות ומתכהות לחום-חלודי עם הגיל או בחבלה; בגופי פרי צעירים הן מכוסות בצעיף חלקי לבנבן עד צהבהב. הבסידיות בעלות 4 נבגים ותת-אלתיות, בגודל 20–25 × 4–6 מיקרומטר, והציסטידיות בעלות דופן חלקה, גליליות עד תת-אלתיות ומופיעות במקבצים.",
+        "stipe": "הרגל מלאה ומוצקה, גובהה 4–11 ס\"מ ועובייה 1–2.5 ס\"מ (לעיתים עד 3 ס\"מ), גלילית או מעט דמוית אלה ולעיתים קרובות כפופה. טבעת דקה, לבנבנה עד צהבהבה וחולפת, שנותרה מן הצעיף החלקי, מקיפה את חלקה העליון של הרגל. מעל הטבעת פני השטח צהובים עד צהובים-כתומים בעלי דגם רשת עדין; מתחתיה הם חומים-כתומים עד חומים-חלודיים ובעלי קשקשים סיביים, עם קורי תפטיר לבנבנים בבסיס.",
+        "flesh": "הבשר מוצק בצעירותו ומתרכך בכובע עם הגיל; צבעו צהוב-לימוני עד צהוב חיוור בכובע וצהוב-כתום עמוק יותר עד חום-לבנה ברגל, ובחיתוך הוא מקבל לאט גוון כתום-אדמדם חיוור עד חום-חלודי. הריח חלש או בלתי מובחן (מתואר לעיתים כפירותי עדין), והטעם עדין עד מעט חמצמץ.",
+        "sporePrint": "הדפס הנבגים חום-זיתי עד חום-קינמוני. הבסידיוספורות חלקות, צהבהבות, אליפסואידיות מוארכות עד כישוריות-גושיתיות, בגודל 9–14 × 4–6 מיקרומטר (ולעיתים עד אורך של 16 מיקרומטר).",
+        "habitat": "אקטומיקוריזית באופן בלעדי עם ארזיות (Larix), במיוחד על קרקעות גירניות ביערות מחטניים, בשולי יערות ובמטעי ארזית, לעיתים קרובות בין טחבים. גופי הפרי מופיעים בודדים או בקבוצות קטנות, ולעיתים בצברים של שניים או שלושה, מיוני עד נובמבר, ולרוב בין יולי לאוקטובר.",
+        "uses": "אכיל, אם כי ערכו הקולינרי צנוע. מומלץ לאסוף רק גופי פרי צעירים, לקלף את עורית הכובע הרירית ולהשליך את הרגל הסיבית לפני הבישול; בדומה למיני Suillus אחרים, היא עלולה לגרום להשפעה משלשלת קלה אצל אנשים רגישים. מאחר שהיא נדירה בחלק ניכר מתפוצתה, רצוי להימנע מקטיפתה.",
+        "confusion": "גם Suillus grevillei מניב גופי פרי תחת ארזית ונושא טבעת, אך כובעו חלק יותר וצהוב-זהוב בהיר יותר ללא קשקשים סיביים כהים, והצינורות והנקבוביות שלו צהובים ולא כתומים-אדומים. גם Suillus cavipes גדל עם ארזית, אך יש לו כובע יבש וקשקשי-לבוד, רגל חלולה ונקבוביות צהובות-ירקרקות המוארכות בכיוון רדיאלי. Suillus viscidus חולק את בית הגידול של הארזית ואת הטבעת, אך כובעו חום-אפרפר עמום יותר ונקבוביותיו אפרפרות. ל-Suillus lakei כובע קשקשי חום-אדמדם דומה, אך הוא מתקשר באופן בלעדי עם אשוח דאגלס (Pseudotsuga) ולא עם ארזית.",
+        "notes": "נדירה בחלק ניכר מאירופה ורשומה כמין בסכנת הכחדה (Endangered) בכמה רשימות אדומות לאומיות, כולל בצ'כיה ובפולין. גופי הפרי שלה מכילים פיגמנטים מרוטרפנואידיים ייחודיים, ובהם טרידנטוקינון, דאוקסיטרידנטוקינון וטרידנטורובין. סריקות מעבדה מצאו גם פעילות מעכבת תרומבין בררנית בתמציות של מין זה."
+      },
+      "hi": {
+        "description": "एक असामान्य बाह्य-कवकमूलीय (एक्टोमाइकोराइज़ल) बोलेट कवक जो मुख्य रूप से यूरोप के पर्वतीय और उप-अल्पाइन शंकुधारी वनों में पाया जाता है, विशेष रूप से आल्प्स, कार्पेथियन और अन्य चूना-प्रधान उच्चभूमियों में, साथ ही उत्तरी और पश्चिमी यूरोप से यूरेशिया तक लगाए गए लार्च बागानों में भी मिलता है।",
+        "cap": "टोपी 4–12 सेमी चौड़ी (कभी-कभी 15 सेमी तक) होती है; यह आरंभ में अर्धगोलाकार होती है जिसका किनारा अंदर की ओर मुड़ा होता है और जिस पर सफेद आंशिक आवरण के अवशेष रहते हैं, बाद में यह चौड़ी उत्तल होकर फैल जाती है और कभी-कभी इसके मध्य में एक हल्का उभार होता है। इसकी सतह पीले-नारंगी से चमकीले नारंगी, जंग-लाल या दालचीनी-भूरे रंग की होती है, किनारे की ओर हल्की पड़ती जाती है और गहरे लाल-भूरे चिपके हुए रेशेदार शल्कों से ढकी रहती है। गीले मौसम में ऊपरी परत चिपचिपी से लसलसी हो जाती है और शल्क धुंधले पड़ जाते हैं, जबकि सूखी स्थिति में यह चमकदार और रेशेदार दिखती है; इसकी त्वचा मुख्य रूप से किनारे के पास से छिलती है।",
+        "hymenium": "नलिकाएं 5–10 मिमी (12 मिमी तक) गहरी, डंठल से जुड़ी हुई से थोड़ी नीचे की ओर उतरी हुई, पीली-नारंगी से नारंगी-लाल रंग की होती हैं और उम्र के साथ जंग-भूरे रंग की हो जाती हैं। छिद्र मध्यम आकार के से काफी चौड़े, अनियमित रूप से कोणीय और डंठल के पास अक्सर लंबे होते हैं; इनका रंग नलिकाओं जैसा ही होता है और उम्र बढ़ने या चोट लगने पर ये गहरे जंग-भूरे हो जाते हैं। युवा फलनकायों में ये सफेद से हल्के पीले आंशिक आवरण से ढके रहते हैं। बेसिडिया 4-बीजाणु वाले और उप-गदाकार होते हैं, जिनका माप 20–25 × 4–6 µm होता है, तथा चिकनी भित्ति वाले बेलनाकार से उप-गदाकार सिस्टीडिया गुच्छों में पाए जाते हैं।",
+        "stipe": "ठोस और मजबूत डंठल 4–11 सेमी लंबा और 1–2.5 सेमी मोटा (कभी-कभी 3 सेमी तक) होता है, जो बेलनाकार या हल्का गदाकार और अक्सर मुड़ा हुआ रहता है। आंशिक आवरण से बना एक पतला, सफेद से हल्का पीला और शीघ्र लुप्त होने वाला वलय डंठल के ऊपरी भाग को घेरे रहता है। वलय के ऊपर सतह पीली से पीली-नारंगी होती है जिस पर महीन जालीदार रचना दिखती है; वलय के नीचे यह नारंगी-भूरे से जंग-भूरे रंग की और रेशेदार-शल्कीय होती है, तथा आधार पर सफेद कवकजाल के धागे होते हैं।",
+        "flesh": "गूदा युवावस्था में कड़ा होता है और उम्र के साथ टोपी में नरम पड़ जाता है; यह टोपी में नींबू-पीले से हल्के पीले रंग का और डंठल में अधिक गहरे पीले-नारंगी से ईंट-भूरे रंग का होता है, तथा काटने पर धीरे-धीरे हल्के नारंगी-लाल से जंग-भूरे रंग में बदल जाता है। गंध हल्की या अस्पष्ट होती है (कभी-कभी हल्की फल जैसी बताई जाती है), और स्वाद सौम्य से हल्का अम्लीय होता है।",
+        "sporePrint": "बीजाणु छाप जैतूनी-भूरे से दालचीनी-भूरे रंग की होती है। बेसिडियोबीजाणु चिकने, हल्के पीले, लंबे दीर्घवृत्ताभ से बोलेटॉइड-तर्कुरूपी होते हैं और इनका माप 9–14 × 4–6 µm (कभी-कभी 16 µm तक लंबा) होता है।",
+        "habitat": "यह लार्च (Larix) के साथ कठोर रूप से बाह्य-कवकमूलीय (एक्टोमाइकोराइज़ल) संबंध बनाता है, विशेष रूप से शंकुधारी वनों, वन किनारों और लार्च बागानों की चूनायुक्त मिट्टी पर, अक्सर काई के बीच। फलनकाय जून से नवंबर तक, सबसे अधिक जुलाई और अक्टूबर के बीच, अकेले या छोटे समूहों में और कभी-कभी दो या तीन के गुच्छों में उगते हैं।",
+        "uses": "खाद्य है, यद्यपि इसका पाक-महत्व साधारण है। केवल युवा फलनकायों की ही अनुशंसा की जाती है, और पकाने से पहले टोपी की लसलसी ऊपरी परत को छीलकर तथा रेशेदार डंठल को हटाकर उपयोग किया जाता है; अन्य Suillus प्रजातियों की तरह यह संवेदनशील व्यक्तियों में हल्का रेचक प्रभाव डाल सकता है। अपने अधिकांश वितरण क्षेत्र में दुर्लभ होने के कारण इसे न तोड़ना ही उचित है।",
+        "confusion": "Suillus grevillei भी वलय के साथ लार्च के नीचे फलता है, लेकिन इसकी टोपी बिना गहरे रेशेदार शल्कों के अधिक चिकनी और चमकीली सुनहरी-पीली होती है तथा इसकी नलिकाएं और छिद्र नारंगी-लाल के बजाय पीले होते हैं। Suillus cavipes भी लार्च के साथ उगता है, लेकिन इसकी टोपी सूखी और शल्कीय-रोएँदार होती है, डंठल खोखला होता है, और छिद्र हरे-पीले तथा त्रिज्यीय रूप से लंबे होते हैं। Suillus viscidus भी लार्च के प्राकृतिक वास और वलय को साझा करता है, लेकिन इसकी टोपी अधिक फीकी धूसर-भूरी और छिद्र धूसर रंग के होते हैं। Suillus lakei की टोपी भी समान रूप से शल्कीय लाल-भूरी होती है, लेकिन यह लार्च के बजाय विशेष रूप से डगलस-फ़र (Pseudotsuga) के साथ संबंध बनाता है।",
+        "notes": "यूरोप के अधिकांश भागों में दुर्लभ है और चेक गणराज्य तथा पोलैंड सहित कई राष्ट्रीय लाल सूचियों में संकटग्रस्त (Endangered) के रूप में सूचीबद्ध है। इसके फलनकायों में ट्राइडेंटोक्विनोन, डीऑक्सीट्राइडेंटोक्विनोन और ट्राइडेंटोरूबिन सहित विशिष्ट मेरोटर्पीनॉइड वर्णक पाए जाते हैं। प्रयोगशाला परीक्षणों में इस प्रजाति के अर्क में चयनात्मक थ्रॉम्बिन-अवरोधक सक्रियता भी पाई गई है।"
+      },
+      "hr": {
+        "description": "Rijetka ektomikorizna gljiva s cjevčicama koja se ponajviše nalazi u planinskim i subalpskim crnogoričnim šumama Europe, osobito u Alpama, Karpatima i drugim vapnenačkim gorjima, kao i u zasađenim nasadima ariša od sjeverne i zapadne Europe do Euroazije.",
+        "cap": "Klobuk je promjera 4–12 cm (povremeno doseže i 15 cm), u početku poluloptast s podvijenim rubom na kojem se nalaze bjelkasti ostaci djelomičnog vela, a zatim se širi u široko ispupčen, ponekad s niskim središnjim ispupčenjem. Površina mu je žutonarančasta do jarko narančasta, hrđavocrvena ili cimetnosmeđa, svjetlija prema rubu, te prekrivena tamnijim crvenkastosmeđim priljubljenim vlaknastim ljuskama. Za vlažna vremena kožica postaje ljepljiva do sluzava i ljuske se razmazuju, dok je za suha vremena sjajna i vlaknasta; kožica se guli uglavnom uz rub.",
+        "hymenium": "Cjevčice su duboke 5–10 mm (do 12 mm), prirasle do kratko silazne, žutonarančaste do narančastocrvene, a sa starošću postaju hrđavosmeđe. Pore su srednje velike do prilično široke, nepravilno uglate i uz stručak često izdužene, iste boje kao cjevčice te tamne u hrđavosmeđu sa starošću ili na pritisak; kod mladih plodišta prekriva ih bjelkasti do žućkasti djelomični veo. Bazidiji su četverosporni i gotovo batinasti, veličine 20–25 × 4–6 µm, a glatkostjene, valjkaste do gotovo batinaste cistide javljaju se u nakupinama.",
+        "stipe": "Pun i čvrst stručak visok je 4–11 cm i debeo 1–2,5 cm (povremeno do 3 cm), valjkast ili blago batinast te često zakrivljen. Tanak, bjelkast do žućkast i prolazan prsten od djelomičnog vela obavija gornji dio stručka. Iznad prstena površina je žuta do žutonarančasta sa sitnim mrežastim uzorkom, a ispod njega narančastosmeđa do hrđavosmeđa i vlaknasto ljuskava, s bjelkastim micelijskim nitima pri dnu.",
+        "flesh": "Meso je u mladosti čvrsto, a u klobuku sa starošću omekšava; u klobuku je limunžuto do blijedožuto, a u stručku zagasitije žutonarančasto do ciglastosmeđe, te na prerezu polako postaje blijedo narančastocrvenkasto do hrđavosmeđe. Miris je slab ili neizrazit (povremeno se opisuje kao blago voćni), a okus blag do blago kiselkast.",
+        "sporePrint": "Otisak spora je maslinastosmeđ do cimetnosmeđ. Bazidiospore su glatke, žućkaste, izduženo elipsoidne do vretenaste, veličine 9–14 × 4–6 µm (povremeno duge i do 16 µm).",
+        "habitat": "Strogo ektomikorizna vrsta uz ariše (Larix), osobito na vapnenačkim tlima u crnogoričnim šumama, na rubovima šuma i u nasadima ariša, često među mahovinom. Plodišta se pojavljuju pojedinačno ili u manjim skupinama, povremeno u nakupinama po dva ili tri, od lipnja do studenoga, najčešće između srpnja i listopada.",
+        "uses": "Jestiva, iako skromne kulinarske vrijednosti. Preporučuju se samo mlada plodišta, pri čemu prije kuhanja treba oguliti sluzavu kožicu klobuka i odbaciti vlaknasti stručak; kao i druge vrste roda Suillus, kod osjetljivih osoba može imati blago laksativno djelovanje. Budući da je rijetka u većem dijelu svog areala, preporučljivo ju je ne brati.",
+        "confusion": "Suillus grevillei također raste pod arišom i ima prsten, ali ima glađi, svjetliji zlatnožuti klobuk bez tamnijih vlaknastih ljuski te žute umjesto narančastocrvenih cjevčica i pora. Suillus cavipes također raste s arišom, ali ima suh, ljuskavo pustenast klobuk, šupalj stručak i zelenkastožute, radijalno izdužene pore. Suillus viscidus dijeli isto stanište pod arišom i prsten, ali ima zagasitiji sivkastosmeđi klobuk i sivkaste pore. Suillus lakei ima slično ljuskav crvenkastosmeđi klobuk, ali se veže isključivo uz duglaziju (Pseudotsuga), a ne uz ariš.",
+        "notes": "Rijetka je u većem dijelu Europe i uvrštena među ugrožene vrste na nekoliko nacionalnih crvenih popisa, uključujući one u Češkoj i Poljskoj. Njezina plodišta sadrže karakteristične meroterpenoidne pigmente, među kojima su tridentokinon, deoksitridentokinon i tridentorubin. Laboratorijska ispitivanja također su utvrdila selektivno djelovanje ekstrakata ove vrste na inhibiciju trombina."
+      },
+      "hu": {
+        "description": "Ritkábban előforduló ektomikorrhizás tinóru, amely főként Európa hegyvidéki és szubalpin fenyveseiben él, különösen az Alpokban, a Kárpátokban és más mészköves magaslatokon, valamint betelepített vörösfenyő-ültetvényekben Észak- és Nyugat-Európától Eurázsiáig.",
+        "cap": "A 4–12 cm (ritkán 15 cm) átmérőjű kalap kezdetben félgömb alakú, begöngyölt szélén fehéres részleges burokmaradványokkal, majd szélesen domborúvá terül ki, olykor alacsony központi púppal. Felülete sárgásnarancstól élénk narancssárgáig, rozsdavörösig vagy fahéjbarnáig terjed, a széle felé világosabb, és sötétebb vörösesbarna, rányomott szálas pikkelyek borítják. Nedves időben a kalapbőr nyálkás-ragadóssá válik és a pikkelyek elmosódnak, száraz időben viszont fényes és szálas; a bőr főként a perem közelében húzható le.",
+        "hymenium": "A csövek 5–10 mm (legfeljebb 12 mm) hosszúak, tönkhöz nőttek vagy kissé lefutók, sárgásnarancstól narancsvörösig színezettek, idővel rozsdabarnára sötétednek. A pórusok közepes méretűek vagy meglehetősen tágak, szabálytalanul szögletesek és a tönk közelében gyakran megnyúltak, színük megegyezik a csövekével, idővel vagy nyomásra rozsdabarnára sötétednek; fiatal termőtesteken fehéres-sárgás részleges burok fedi őket. A bazídiumok négyspórásak és kissé bunkó alakúak, 20–25 × 4–6 µm méretűek, a sima falú, hengeres vagy kissé bunkó alakú cisztídiumok csomókban állnak.",
+        "stipe": "A tömör, kemény tönk 4–11 cm magas és 1–2,5 cm vastag (olykor 3 cm-ig), hengeres vagy kissé bunkó alakú, gyakran görbült. A tönk felső részét a részleges burokból visszamaradó, vékony, fehéres-sárgás, múlékony gallér övezi. A gallér felett a felszín sárga vagy sárgásnarancs, finom hálózatos mintázattal; alatta narancsbarna vagy rozsdabarna, szálas-pikkelyes, a tövénél fehéres micéliumszálakkal.",
+        "flesh": "Fiatalon kemény, a kalapban idővel megpuhuló húsa a kalapban citromsárgától halványsárgáig, a tönkben mélyebb sárgásnarancstól téglabarnáig színezett, vágásra lassan halvány narancsvörösesre, majd rozsdabarnára színeződik. Szaga gyenge vagy jellegtelen (olykor enyhén gyümölcsösnek írják le), íze enyhe vagy kissé savanykás.",
+        "sporePrint": "Spórapora olívabarnától fahéjbarnáig terjed. A bazídiospórák simák, sárgásak, megnyúlt ellipszoidtól tinóruszerű orsó alakúig változnak, méretük 9–14 × 4–6 µm (ritkán 16 µm hosszúak is lehetnek).",
+        "habitat": "Kizárólag vörösfenyővel (Larix) alkot ektomikorrhizát, különösen meszes talajú fenyvesekben, erdőszéleken és vörösfenyő-ültetvényekben, gyakran moha között. A termőtestek magánosan vagy kisebb csoportokban, olykor kettesével-hármasával összenőve jelennek meg júniustól novemberig, leggyakrabban július és október között.",
+        "uses": "Ehető, de szerény kulináris értékű. Csak a fiatal termőtestek fogyasztása ajánlott, főzés előtt a nyálkás kalapbőr lehúzásával és a szálas tönk eltávolításával; más Suillus-fajokhoz hasonlóan érzékeny egyéneknél enyhe hashajtó hatása lehet. Mivel elterjedési területének nagy részén ritka, célszerű kímélni és nem leszedni.",
+        "confusion": "A Suillus grevillei szintén vörösfenyő alatt nő és galléros, de kalapja simább, élénkebb aranysárga, sötétebb szálas pikkelyek nélkül, csövei és pórusai pedig sárgák, nem narancsvörösek. A Suillus cavipes ugyancsak vörösfenyőhöz kötődik, de kalapja száraz és pikkelyes-nemezes, tönkje üreges, pórusai pedig zöldessárgák és sugárirányban megnyúltak. A Suillus viscidus szintén vörösfenyő alatt él és galléros, azonban fakóbb szürkésbarna kalapja és szürkés pórusai vannak. A Suillus lakei hasonlóan pikkelyes vörösesbarna kalapú, de kizárólag duglászfenyőhöz (Pseudotsuga) kötődik, nem vörösfenyőhöz.",
+        "notes": "Európa nagy részén ritka, és több nemzeti vörös listán veszélyeztetettként szerepel, többek között Csehországban és Lengyelországban. Termőtestei jellegzetes meroterpenoid pigmenteket tartalmaznak, köztük tridentokinont, dezoxitridentokinont és tridentorubint. Laboratóriumi szűrővizsgálatok során a faj kivonataiban szelektív trombingátló aktivitást is kimutattak."
+      },
+      "id": {
+        "description": "Jamur bolet ektomikoriza yang jarang ditemukan, terutama tumbuh di hutan konifer pegunungan dan subalpin di Eropa, khususnya di Pegunungan Alpen, Karpatia, serta dataran tinggi berkapur lainnya, dan juga di perkebunan larch introduksi dari Eropa utara dan barat hingga Eurasia.",
+        "cap": "Berdiameter 4–12 cm (sesekali mencapai 15 cm), tudung awalnya berbentuk setengah bola dengan tepi menggulung ke dalam yang membawa sisa selubung parsial keputihan, sebelum melebar menjadi cembung lebar, kadang dengan tonjolan tengah yang rendah. Permukaannya berwarna kuning-jingga hingga jingga cerah, merah karat, atau cokelat kayu manis, lebih pucat ke arah tepi, serta ditutupi sisik berserat menempel berwarna cokelat kemerahan yang lebih gelap. Saat cuaca basah, kutikula menjadi lengket hingga berlendir dan sisiknya tampak kabur, sedangkan dalam kondisi kering tampak mengilap dan berserat; kulit tudung terutama dapat dikupas di dekat tepinya.",
+        "hymenium": "Tabungnya sedalam 5–10 mm (hingga 12 mm), melekat hingga sedikit menurun pada tangkai, berwarna kuning-jingga hingga jingga-merah, dan berubah menjadi cokelat karat seiring bertambahnya usia. Porinya berukuran sedang hingga cukup lebar, bersudut tidak beraturan dan sering memanjang di dekat tangkai, sewarna dengan tabung dan menggelap menjadi cokelat karat seiring usia atau memar; pada tubuh buah muda, pori tertutup selubung parsial keputihan hingga kekuningan. Basidium berspora 4 dan agak berbentuk gada, berukuran 20–25 × 4–6 µm, sedangkan sistidia berdinding halus berbentuk silindris hingga agak gada tumbuh berkelompok.",
+        "stipe": "Tangkainya padat dan kokoh, setinggi 4–11 cm dan setebal 1–2,5 cm (sesekali hingga 3 cm), silindris atau agak berbentuk gada dan sering melengkung. Cincin tipis berwarna keputihan hingga kekuningan yang mudah hilang dari selubung parsial melingkari bagian atas tangkai. Di atas cincin, permukaannya berwarna kuning hingga kuning-jingga dengan pola jala halus; di bawahnya berwarna jingga-cokelat hingga cokelat karat dan bersisik-berserat, dengan benang miselium keputihan di pangkalnya.",
+        "flesh": "Padat saat muda dan melunak pada tudung seiring bertambahnya usia, dagingnya berwarna kuning lemon hingga kuning pucat di tudung dan kuning-jingga lebih tua hingga cokelat bata di tangkai, perlahan berubah menjadi jingga-kemerahan pucat hingga cokelat karat saat dipotong. Baunya samar atau tidak khas (sesekali digambarkan sedikit seperti buah), dan rasanya lembut hingga sedikit asam.",
+        "sporePrint": "Jejak sporanya berwarna cokelat zaitun hingga cokelat kayu manis. Basidiosporanya halus, kekuningan, berbentuk elipsoid memanjang hingga boletoid-gelendong, berukuran 9–14 × 4–6 µm (sesekali hingga 16 µm panjangnya).",
+        "habitat": "Sepenuhnya ektomikoriza dengan pohon larch (Larix), terutama pada tanah berkapur di hutan konifer, tepi hutan, dan perkebunan larch, sering di antara lumut. Tubuh buah muncul tunggal atau dalam kelompok kecil, sesekali dalam rumpun dua atau tiga, dari Juni hingga November, paling sering antara Juli dan Oktober.",
+        "uses": "Dapat dimakan, meskipun nilai kulinernya sederhana. Hanya tubuh buah muda yang dianjurkan, dengan kutikula tudung yang berlendir dikupas dan tangkai berserat dibuang sebelum dimasak; seperti spesies Suillus lainnya, jamur ini dapat menimbulkan efek pencahar ringan pada orang yang sensitif. Karena langka di sebagian besar wilayah sebarannya, sebaiknya dibiarkan tidak dipetik.",
+        "confusion": "Suillus grevillei juga berbuah di bawah pohon larch dan bercincin, tetapi memiliki tudung kuning keemasan lebih cerah dan lebih halus tanpa sisik berserat lebih gelap, serta tabung dan pori berwarna kuning alih-alih jingga-merah. Suillus cavipes juga tumbuh bersama larch, tetapi bertudung kering bersisik seperti flanel, bertangkai berongga, dan berpori kuning kehijauan yang memanjang secara radial. Suillus viscidus berbagi habitat larch dan cincin, tetapi memiliki tudung cokelat keabu-abuan lebih kusam dan pori keabu-abuan. Suillus lakei memiliki tudung cokelat kemerahan bersisik yang serupa, tetapi berasosiasi secara eksklusif dengan cemara Douglas (Pseudotsuga) alih-alih larch.",
+        "notes": "Langka di sebagian besar Eropa dan tercantum sebagai terancam punah dalam beberapa daftar merah nasional, termasuk di Ceko dan Polandia. Tubuh buahnya mengandung pigmen meroterpenoid khas, termasuk tridentokuinon, deoksitridentokuinon, dan tridentorubin. Penapisan laboratorium juga menemukan aktivitas penghambatan trombin yang selektif pada ekstrak spesies ini."
+      },
+      "it": {
+        "description": "Boleto ectomicorrizico poco comune, presente soprattutto nei boschi montani e subalpini di conifere in Europa, in particolare sulle Alpi, sui Carpazi e su altri rilievi calcarei, nonché nelle piantagioni di larici introdotti dall'Europa settentrionale e occidentale fino all'Eurasia.",
+        "cap": "Di diametro compreso tra 4–12 cm (occasionalmente fino a 15 cm), il cappello è inizialmente emisferico con margine involuto ornato da residui biancastri di velo parziale, per poi distendersi diventando largamente convesso, talvolta con un basso umbone centrale. La superficie va dal giallo-arancio all'arancio vivo, al rosso ruggine o al bruno cannella, più chiara verso il margine, ed è ricoperta da squamule fibrillose appressate bruno-rossastre più scure. Con tempo umido la cuticola diventa vischiosa fino a glutinosa e le squame si attenuano, mentre con tempo asciutto è lucida e fibrillosa; la cuticola si asporta soprattutto presso il margine.",
+        "hymenium": "I tubuli sono lunghi 5–10 mm (fino a 12 mm), adnati o brevemente decorrenti, giallo-arancio fino a rosso-arancio, e virano al bruno ruggine con l'età. I pori sono di dimensioni medie fino a piuttosto ampie, irregolarmente angolosi e spesso allungati presso il gambo, concolori ai tubuli e imbrunenti verso il bruno ruggine con l'età o allo sfregamento; nei carpofori giovani sono coperti da un velo parziale da biancastro a giallastro. I basidi sono tetrasporici e subclaviformi, di 20–25 × 4–6 µm, e i cistidi a parete liscia, cilindrici o subclaviformi, sono riuniti in fasci.",
+        "stipe": "Il gambo, pieno e sodo, è alto 4–11 cm e spesso 1–2,5 cm (occasionalmente fino a 3 cm), cilindrico o leggermente clavato e spesso ricurvo. Un anello sottile, biancastro o giallastro e fugace, derivato dal velo parziale, cinge la parte superiore del gambo. Sopra l'anello la superficie è gialla o giallo-arancio con un fine reticolo; sotto è bruno-arancio fino a bruno ruggine e fibrilloso-squamosa, con cordoni miceliari biancastri alla base.",
+        "flesh": "Soda da giovane e tendente a rammollirsi nel cappello con la maturazione, la carne è giallo limone o giallo pallido nel cappello e di un giallo-arancio più carico fino al bruno mattone nel gambo, virando lentamente al rosso-arancio pallido o al bruno ruggine al taglio. L'odore è debole o indistinto (talvolta descritto come leggermente fruttato) e il sapore è mite o leggermente acidulo.",
+        "sporePrint": "L'impronta sporale è da bruno-olivastra a bruno cannella. Le basidiospore sono lisce, giallastre, ellissoidali allungate fino a boletoidi-fusiformi, di 9–14 × 4–6 µm (occasionalmente fino a 16 µm di lunghezza).",
+        "habitat": "Strettamente ectomicorrizico con i larici (Larix), soprattutto su suoli calcarei nei boschi di conifere, ai margini boschivi e nelle piantagioni di larice, spesso tra il muschio. I carpofori compaiono isolati o in piccoli gruppi, occasionalmente a mazzetti di due o tre, da giugno a novembre, più spesso tra luglio e ottobre.",
+        "uses": "Commestibile, sebbene di modesto valore gastronomico. Si consigliano solo gli esemplari giovani, eliminando la cuticola glutinosa del cappello e scartando il gambo fibroso prima della cottura; come altre specie di Suillus, può avere un lieve effetto lassativo nei soggetti sensibili. Poiché è raro in gran parte del suo areale, è consigliabile evitarne la raccolta.",
+        "confusion": "Suillus grevillei fruttifica anch'esso sotto larice ed è provvisto di anello, ma ha un cappello più liscio e di un giallo dorato più brillante, privo di squamule fibrillose più scure, e tubuli e pori gialli anziché rosso-arancio. Anche Suillus cavipes cresce con il larice, ma presenta un cappello asciutto e squamoso-feltrato, gambo cavo e pori giallo-verdastri allungati radialmente. Suillus viscidus condivide l'habitat del larice e l'anello, ma ha un cappello bruno-grigiastro più spento e pori grigiastri. Suillus lakei mostra un cappello bruno-rossastro analogamente squamoso, ma si associa esclusivamente all'abete di Douglas (Pseudotsuga) anziché al larice.",
+        "notes": "Raro in gran parte d'Europa e inserito come minacciato in diverse liste rosse nazionali, comprese quelle della Repubblica Ceca e della Polonia. I carpofori contengono caratteristici pigmenti meroterpenoidi, tra cui tridentochinone, deossitridentochinone e tridentorubina. Test di laboratorio hanno inoltre rilevato un'attività selettiva di inibizione della trombina negli estratti di questa specie."
+      },
+      "ja": {
+        "description": "ヨーロッパの山地帯から亜高山帯の針葉樹林、特にアルプス山脈やカルパティア山脈などの石灰岩質高地を中心に分布する珍しい外生菌根性のイグチ類です。北部・西部ヨーロッパからユーラシアにかけて移入されたカラマツ植林地でも見られます。",
+        "cap": "傘は直径4–12 cm（まれに15 cmに達します）で、幼菌時は半球形、縁は内側に巻き、白色の内被膜の名残を伴います。成長すると広くまんじゅう形に開き、中央に低い突起を生じることがあります。表面は黄橙色から鮮やかな橙色、錆赤色、あるいはシナモン褐色で、縁に向かって淡色になり、より濃い赤褐色の圧着した繊維状の鱗片に覆われます。湿潤時には表皮が粘性からぬめりを帯びて鱗片が不鮮明になりますが、乾燥時には光沢があり繊維状になります。表皮は主に縁の近くで剥がれます。",
+        "hymenium": "管孔の深さは5–10 mm（最大12 mm）で、柄に直生からやや垂生し、黄橙色から橙赤色で、老成すると錆褐色に変わります。孔口は中程度からやや大きく、不規則な角張った形で柄の付近では細長くなることが多く、管孔と同色で老成時や傷つけると錆褐色に暗変します。幼菌時は白色から帯黄色の内被膜に覆われています。担子器は4胞子性で亜棍棒形、大きさは20–25 × 4–6 µmであり、平滑な壁をもつ円筒形から亜棍棒形のシスチジアが束生します。",
+        "stipe": "柄は中実で硬く、高さ4–11 cm、太さ1–2.5 cm（まれに3 cmまで）、円筒形またはやや棍棒形でしばしば湾曲します。上部には内被膜に由来する薄く白色から帯黄色で消失しやすいツバが付きます。ツバより上部は黄色から黄橙色で細かい網目模様があり、ツバより下部は橙褐色から錆褐色で繊維状の鱗片に覆われ、基部には白色の菌糸束が見られます。",
+        "flesh": "肉は幼菌時は硬く、老成すると傘の部分が柔らかくなります。傘ではレモン色から淡黄色、柄ではより濃い黄橙色から煉瓦褐色で、切断するとゆっくりと淡い橙赤色から錆褐色に変色します。においは弱く不明瞭（まれにわずかに果実臭があるとされます）で、味は温和からわずかに酸味があります。",
+        "sporePrint": "胞子紋はオリーブ褐色からシナモン褐色です。担子胞子は平滑で帯黄色、長楕円形からイグチ型紡錘形で、大きさは9–14 × 4–6 µm（まれに長さ16 µmまで）です。",
+        "habitat": "カラマツ属（Larix）と厳密に外生菌根を形成し、特に石灰質土壌の針葉樹林、林縁、カラマツ植林地のコケの間などに発生します。子実体は単生または小群生し、まれに2–3本が束生します。6月から11月にかけて発生し、7月から10月に最も多く見られます。",
+        "uses": "食用になりますが、食味としての評価は控えめです。調理前にぬめりのある傘の表皮を剥き、繊維質の柄を取り除いた幼菌のみの利用が推奨されます。他のSuillus属の種と同様に、敏感な人では軽度の下剤作用を引き起こすことがあります。分布域の大部分で希少であるため、採取せずに残すことが望ましいです。",
+        "confusion": "Suillus grevilleiもカラマツの下に発生しツバをもちますが、傘はより平滑で鮮やかな黄金色をしており濃い繊維状の鱗片がなく、管孔と孔口は橙赤色ではなく黄色です。Suillus cavipesもカラマツと共生しますが、傘は乾性で鱗片状のフェルトに覆われ、柄は中空で、孔口は帯緑黄色で放射状に細長くなります。Suillus viscidusはカラマツ林の生息地とツバを共有しますが、傘はよりくすんだ灰褐色で孔口は帯灰色です。Suillus lakeiは同様に鱗片のある赤褐色の傘をもちますが、カラマツではなくトガサワラ属（Pseudotsuga）のみと共生します。",
+        "notes": "ヨーロッパの大部分で希少であり、チェコ共和国やポーランドをはじめとする複数の国のレッドリストで絶滅危惧種（Endangered）に指定されています。子実体にはトリデントキノン、デオキシトリデントキノン、トリデントルビンなどの特徴的なメロテルペノイド色素が含まれています。また、実験室でのスクリーニングにより、本種の抽出物に選択的なトロンビン阻害活性が認められています。"
+      },
+      "ko": {
+        "description": "유럽의 산지 및 아고산대 침엽수림, 특히 알프스 산맥과 카르파티아 산맥을 비롯한 석회암질 고지대에 주로 분포하는 희귀한 외생균근성 그물버섯류입니다. 북부·서부 유럽에서 유라시아에 걸쳐 식재된 잎갈나무 조림지에서도 발견됩니다.",
+        "cap": "갓의 지름은 4–12 cm(드물게 15 cm까지)이며, 어릴 때는 반구형이고 가장자리가 안쪽으로 말려 있으며 흰색 부분피막의 잔유물이 붙어 있습니다. 자라면서 넓은 볼록형으로 펴지며, 가운데에 낮은 돌기가 생기기도 합니다. 표면은 황주황색에서 밝은 주황색, 녹슨 붉은색 또는 계피갈색을 띠며 가장자리로 갈수록 옅어지고, 더 짙은 적갈색의 눌린 섬유상 인편으로 덮여 있습니다. 습한 날씨에는 표피가 점성에서 끈적하게 변하며 인편이 흐려지지만, 건조할 때는 광택이 나고 섬유상입니다. 표피는 주로 가장자리 부근에서 벗겨집니다.",
+        "hymenium": "관공의 깊이는 5–10 mm(최대 12 mm)이고 대에 완전붙은형에서 짧은 내린형이며, 황주황색에서 주황붉은색을 띠다가 노숙하면 녹슨 갈색으로 변합니다. 구멍은 중간 크기에서 다소 넓은 편이며 불규칙한 각진 모양이고 대 부근에서는 종종 길쭉합니다. 관과 같은 색을 띠며 노숙하거나 상처를 입으면 녹슨 갈색으로 어두워집니다. 어린 자실체에서는 흰색에서 담황색의 부분피막으로 덮여 있습니다. 담자기는 4포자성이고 아곤봉형이며 크기는 20–25 × 4–6 µm이고, 매끄러운 벽을 가진 원통형에서 아곤봉형의 낭상체가 무리를 이루어 나타납니다.",
+        "stipe": "대는 속이 차고 단단하며 높이 4–11 cm, 굵기 1–2.5 cm(드물게 3 cm까지)이고, 원통형이거나 약간 곤봉형이며 종종 휘어집니다. 대의 위쪽에는 부분피막에서 유래한 얇고 흰색에서 담황색을 띠는 쉽게 사라지는 턱받이가 둘러싸고 있습니다. 턱받이 위쪽 표면은 노란색에서 황주황색이며 미세한 그물무늬가 있고, 아래쪽은 주황갈색에서 녹슨 갈색이며 섬유상 인편으로 덮여 있고 밑동에는 흰색 균사 가닥이 있습니다.",
+        "flesh": "살은 어릴 때 단단하고 노숙하면 갓 부위가 부드러워집니다. 갓에서는 레몬색에서 연한 노란색, 대에서는 더 짙은 황주황색에서 벽돌갈색을 띠며, 자르면 서서히 연한 주황붉은색에서 녹슨 갈색으로 변합니다. 냄새는 약하거나 뚜렷하지 않으며(드물게 은은한 과일 향이 난다고도 합니다), 맛은 순하거나 약간 신맛이 납니다.",
+        "sporePrint": "포자문은 올리브갈색에서 계피갈색입니다. 담자포자는 매끄럽고 담황색이며 긴 타원형에서 그물버섯형 방추형이고, 크기는 9–14 × 4–6 µm(드물게 길이 16 µm까지)입니다.",
+        "habitat": "잎갈나무속(Larix)과 엄격하게 외생균근을 형성하며, 특히 석회질 토양의 침엽수림, 숲 가장자리 및 잎갈나무 조림지의 이끼 사이에서 흔히 자랍니다. 자실체는 6월부터 11월 사이에, 가장 흔하게는 7월부터 10월 사이에 홀로 또는 작은 무리를 이루어 발생하며, 드물게 2–3개씩 다발로 나기도 합니다.",
+        "uses": "식용이지만 요리로서의 가치는 소박한 편입니다. 조리 전에 끈적한 갓 표피를 벗기고 섬유질이 많은 대를 제거한 어린 자실체만 섭취하는 것이 권장됩니다. 다른 Suillus속 종들과 마찬가지로 민감한 사람에게는 가벼운 설사 유발 작용을 일으킬 수 있습니다. 분포 지역 대부분에서 희귀하므로 채취하지 않고 두는 것이 바람직합니다.",
+        "confusion": "Suillus grevillei 역시 잎갈나무 아래에서 자라며 턱받이가 있지만, 짙은 섬유상 인편이 없는 더 매끄럽고 밝은 황금색 갓을 가지며 관공이 주황붉은색이 아니라 노란색입니다. Suillus cavipes도 잎갈나무와 공생하지만, 건조하고 인편상 펠트질의 갓, 속이 빈 대, 그리고 방사상으로 길쭉한 녹황색 구멍을 가집니다. Suillus viscidus는 잎갈나무 서식지와 턱받이를 공유하지만, 더 탁한 회갈색 갓과 회색빛 구멍을 가집니다. Suillus lakei는 비슷하게 인편이 있는 적갈색 갓을 가지지만, 잎갈나무가 아니라 미송속(Pseudotsuga)과만 공생합니다.",
+        "notes": "유럽 대부분 지역에서 희귀하며 체코와 폴란드를 포함한 여러 국가의 적색목록에서 멸종위기(Endangered)로 등재되어 있습니다. 자실체에는 트리덴토퀴논, 데옥시트리덴토퀴논, 트리덴토루빈 등의 독특한 메로테르페노이드 색소가 함유되어 있습니다. 또한 실험실 선별 검사에서 이 종의 추출물이 선택적 트롬빈 억제 활성을 보이는 것으로 확인되었습니다."
+      },
+      "lt": {
+        "description": "Retas ektomikorizinis baravykinis grybas, daugiausia aptinkamas Europos kalnų ir subalpiniuose spygliuočių miškuose, ypač Alpėse, Karpatuose ir kitose kalkingose aukštumose, taip pat įveistuose maumedžių želdiniuose nuo Šiaurės ir Vakarų Europos iki Eurazijos.",
+        "cap": "Kepurėlė 4–12 cm skersmens (retkarčiais siekia 15 cm), iš pradžių pusrutuliška, užsilenkusiu kraštu su balsvomis dalinio šydo liekanomis, vėliau išsiplečia iki plačiai išgaubtos, kartais su žemu gūbreliu centre. Jos paviršius geltonai oranžinis, ryškiai oranžinis, rūdžių raudonumo arba cinamono rudumo, pakraščio link šviesesnis, apaugęs tamsesniais rausvai rudais prigludusiais plaušingais žvyneliais. Drėgnu oru luobelė tampa lipni arba gleivėta, o žvyneliai susilieja, tuo tarpu sausu oru paviršius blizgus ir plaušingas; luobelė lupasi daugiausia ties kraštu.",
+        "hymenium": "Vamzdeliai 5–10 mm (iki 12 mm) ilgio, priaugę arba trumpai nuaugtiniai, geltonai oranžiniai ar oranžiškai raudoni, senstant tampa rūdžių rudumo. Poros vidutinio dydžio arba gana plačios, netaisyklingai kampuotos, prie koto dažnai pailgos, tokios pat spalvos kaip vamzdeliai, o senstant arba paspaudus patamsėja iki rūdžių rudumo; jaunuose vaisiakūniuose jas dengia balsvas arba gelsvas dalinis šydas. Bazidijos ketursporės, beveik buožiškos, 20–25 × 4–6 µm dydžio, o lygiomis sienelėmis, cilindriškos ar beveik buožiškos cistidės telkiasi kuokštais.",
+        "stipe": "Tvirtas, pilnaviduris kotas 4–11 cm aukščio ir 1–2,5 cm storio (retkarčiais iki 3 cm), cilindriškas arba kiek buožiškas, dažnai lenktas. Viršutinę koto dalį juosia plonas, balsvas arba gelsvas, greitai nykstantis dalinio šydo žiedas. Virš žiedo paviršius geltonas arba geltonai oranžinis su smulkiu tinklelio raštu; žemiau žiedo jis oranžiškai rudas arba rūdžių rudumo, plaušingai žvynuotas, o prie pagrindo matyti balsvos grybienos gijos.",
+        "flesh": "Trama jaunuose vaisiakūniuose tvirta, o senstant kepurėlėje suminkštėja; kepurėlėje ji citrinos geltonumo arba blyškiai geltona, kote sodresnė – geltonai oranžinė ar plytų rudumo, perpjovus lėtai tampa blyškiai oranžiškai rausva arba rūdžių rudumo. Kvapas silpnas arba neryškus (kartais apibūdinamas kaip švelniai vaisinis), skonis švelnus arba šiek tiek rūgštokas.",
+        "sporePrint": "Sporų atspaudas alyvuogiškai rudas arba cinamono rudumo. Bazidiosporos lygios, gelsvos, pailgai elipsiškos arba verpstiškos, 9–14 × 4–6 µm dydžio (kartais iki 16 µm ilgio).",
+        "habitat": "Griežtai ektomikorizinis su maumedžiais (Larix), ypač kalkinguose dirvožemiuose spygliuočių miškuose, pamiškėse ir maumedžių želdiniuose, dažnai tarp samanų. Vaisiakūniai išauga pavieniui arba nedidelėmis grupėmis, kartais po du ar tris kartu, nuo birželio iki lapkričio, dažniausiai tarp liepos ir spalio.",
+        "uses": "Valgomas, tačiau menkos kulinarinės vertės. Rekomenduojama rinkti tik jaunus vaisiakūnius, prieš gaminant nulupant gleivėtą kepurėlės luobelę ir pašalinant plaušingą kotą; kaip ir kitos Suillus rūšys, jautriems žmonėms jis gali sukelti lengvą vidurius laisvinantį poveikį. Kadangi didžiojoje arealo dalyje ši rūšis reta, patartina jos nerinkti.",
+        "confusion": "Suillus grevillei taip pat auga po maumedžiais ir turi žiedą, tačiau pasižymi lygesne, ryškesne aukso geltonumo kepurėle be tamsesnių plaušingų žvynelių bei geltonais, o ne oranžiškai raudonais vamzdeliais ir poromis. Suillus cavipes taip pat auga su maumedžiais, bet turi sausą, žvynuotai veltinišką kepurėlę, tuščiavidurį kotą ir žalsvai geltonas, radialiai pailgas poras. Suillus viscidus auga tose pačiose maumedžių augavietėse ir turi žiedą, tačiau jo kepurėlė blankesnė, pilkšvai ruda, o poros pilkšvos. Suillus lakei turi panašiai žvynuotą rausvai rudą kepurėlę, bet sudaro mikorizę išimtinai su pocūgėmis (Pseudotsuga), o ne su maumedžiais.",
+        "notes": "Didžiojoje Europos dalyje reta rūšis, įtraukta į nykstančių sąrašus keliose nacionalinėse raudonosiose knygose, įskaitant Čekiją ir Lenkiją. Jos vaisiakūniuose yra savitų meroterpenoidinių pigmentų, tarp jų tridentochinono, deoksitridentochinono ir tridentorubino. Laboratoriniais tyrimais šios rūšies ekstraktuose taip pat nustatytas selektyvus trombiną slopinantis poveikis."
+      },
+      "lv": {
+        "description": "Reta ektomikorizas stobriņsēne, kas sastopama galvenokārt Eiropas kalnu un subalpīnajos skujkoku mežos, īpaši Alpos, Karpatos un citās kaļķainās augstienēs, kā arī ieaudzētos lapegļu stādījumos no Ziemeļeiropas un Rietumeiropas līdz Eirāzijai.",
+        "cap": "Cepurīte ir 4–12 cm plata (retāk līdz 15 cm), sākumā puslodes formas ar ieritinātu malu, pie kuras redzamas bālganas daļējā plīvura atliekas, vēlāk izplešas līdz plaši izliektai, reizēm ar zemu pauguru centrā. Virsma ir dzeltenoranža līdz koši oranža, rūsgani sarkana vai kanēļbrūna, malas virzienā gaišāka, un klāta ar tumšākām sarkanbrūnām piegulošām šķiedrainām zvīņām. Mitrā laikā virsmiziņa kļūst lipīga līdz gļotaina un zvīņas saplūst, savukārt sausā laikā tā ir spīdīga un šķiedraina; miziņa lobās galvenokārt pie malas.",
+        "hymenium": "Stobriņi ir 5–10 mm (līdz 12 mm) gari, pieauguši līdz īsi nolaideni, dzeltenoranži līdz oranžsarkani, vecumā kļūst rūsganbrūni. Poras ir vidēji lielas līdz diezgan platas, neregulāri stūrainas un pie kātiņa bieži izstieptas, tādā pašā krāsā kā stobriņi, vecumā vai iespieduma vietās satumst līdz rūsganbrūnām; jauniem augļķermeņiem tās sedz bālgans līdz dzeltenīgs daļējais plīvurs. Bazīdijas ir četrsporu un gandrīz vālesveida, 20–25 × 4–6 µm lielas, bet gludsienu, cilindriskas līdz gandrīz vālesveida cistīdas sakopotas kūlīšos.",
+        "stipe": "Blīvais, stingrais kātiņš ir 4–11 cm garš un 1–2,5 cm resns (retāk līdz 3 cm), cilindrisks vai nedaudz vālesveida un bieži izliekts. Kātiņa augšdaļu apņem plāns, bālgans līdz dzeltenīgs, ātri zūdošs daļējā plīvura gredzens. Virs gredzena virsma ir dzeltena līdz dzeltenoranža ar smalku tīklveida rakstu; zem tā — oranžbrūna līdz rūsganbrūna un šķiedraini zvīņaina, ar bālganiem micēlija pavedieniem pie pamatnes.",
+        "flesh": "Mīkstums jaunībā ir stingrs, bet vecumā cepurītē kļūst mīkstāks; cepurītē tas ir citrondzeltens līdz bāli dzeltens, bet kātiņā tumšāk dzeltenoranžs līdz ķieģeļbrūns, griezumā lēni iekrāsojas bāli oranžsārts līdz rūsganbrūns. Smarža ir vāja vai neizteikta (reizēm raksturota kā viegli augļaina), bet garša — maiga līdz viegli skābena.",
+        "sporePrint": "Sporu nospiedums ir olīvbrūns līdz kanēļbrūns. Bazīdijsporas ir gludas, dzeltenīgas, iegareni elipsoīdas līdz vārpstveida, 9–14 × 4–6 µm lielas (retāk līdz 16 µm garas).",
+        "habitat": "Stingri veido ektomikorizu ar lapeglēm (Larix), īpaši kaļķainās augsnēs skujkoku mežos, mežmalās un lapegļu stādījumos, bieži starp sūnām. Augļķermeņi parādās pa vienam vai nelielās grupās, reizēm pa diviem vai trim kopā, no jūnija līdz novembrim, visbiežāk no jūlija līdz oktobrim.",
+        "uses": "Ēdama, taču ar pieticīgu kulināro vērtību. Ieteicams izmantot tikai jaunus augļķermeņus, pirms gatavošanas nolobot gļotaino cepurītes virsmiziņu un atmetot šķiedraino kātiņu; tāpat kā citām Suillus sugām, jutīgiem cilvēkiem tā var izraisīt vieglu caureju veicinošu iedarbību. Tā kā lielākajā daļā izplatības areāla suga ir reta, ieteicams to nelasīt.",
+        "confusion": "Suillus grevillei arī aug zem lapeglēm un tai ir gredzens, taču tai ir gludāka, spilgtāk zeltaini dzeltena cepurīte bez tumšākām šķiedrainām zvīņām un dzelteni, nevis oranžsarkani stobriņi un poras. Suillus cavipes arī aug kopā ar lapeglēm, bet tai ir sausa, zvīņaini tūbaina cepurīte, dobs kātiņš un zaļgandzeltenas, radiāli izstieptas poras. Suillus viscidus sastopama tajos pašos lapegļu biotopos un tai ir gredzens, taču tai ir blāvāka pelēkbrūna cepurīte un pelēcīgas poras. Suillus lakei ir līdzīgi zvīņaina sarkanbrūna cepurīte, taču tā veido mikorizu tikai ar duglāzijām (Pseudotsuga), nevis lapeglēm.",
+        "notes": "Reta lielākajā daļā Eiropas un iekļauta apdraudēto sugu kategorijā vairākos nacionālajos sarkanajos sarakstos, tostarp Čehijā un Polijā. Tās augļķermeņi satur savdabīgus meroterpenoīdu pigmentus, tostarp tridentohinonu, dezoksitridentohinonu un tridentorubīnu. Laboratoriskajā skrīningā šīs sugas ekstraktos konstatēta arī selektīva trombīnu inhibējoša aktivitāte."
+      },
+      "nl": {
+        "description": "Een weinig algemene ectomycorrhizavormende boleet die vooral voorkomt in montane en subalpiene naaldbossen van Europa, met name in de Alpen, de Karpaten en andere kalkrijke gebergten, evenals in aangeplante lariksbossen van Noord- en West-Europa tot in Eurazië.",
+        "cap": "De hoed heeft een doorsnede van 4–12 cm (soms tot 15 cm) en is aanvankelijk halfbolvormig met een ingerolde rand waaraan witachtige resten van het velum partiale hangen, om later uit te spreiden tot breed gewelfd, soms met een lage centrale bult. Het oppervlak is geeloranje tot helderoranje, roestrood of kaneelbruin, bleker naar de rand toe, en bedekt met donkerdere roodbruine, aangedrukte vezelschubben. Bij nat weer wordt de hoedhuid kleverig tot slijmerig en vervagen de schubben, terwijl deze bij droogte glanzend en vezelig is; de huid laat vooral nabij de rand los.",
+        "hymenium": "De buizen zijn 5–10 mm (tot 12 mm) lang, aangehecht tot kort aflopend, geeloranje tot oranjerood en verkleuren bij ouderdom roestbruin. De poriën zijn middelgroot tot vrij wijd, onregelmatig hoekig en nabij de steel vaak langgerekt, van dezelfde kleur als de buizen en bij ouderdom of kneuzing donkerder roestbruin wordend; bij jonge vruchtlichamen zijn ze bedekt door een witachtig tot geelachtig velum partiale. De basidiën zijn viersporig en zwak knotsvormig, 20–25 × 4–6 µm groot, en de gladwandige, cilindrische tot zwak knotsvormige cystiden staan in bundels bijeen.",
+        "stipe": "De stevige, volle steel is 4–11 cm lang en 1–2,5 cm dik (soms tot 3 cm), cilindrisch of zwak knotsvormig en vaak gebogen. Boven aan de steel bevindt zich een dunne, witachtige tot geelachtige, vergankelijke ring van het velum partiale. Boven de ring is het oppervlak geel tot geeloranje met een fijn netwerkpatroon; eronder is het oranjebruin tot roestbruin en vezelig-schubbig, met witachtige myceliumdraden aan de voet.",
+        "flesh": "Het vlees is jong stevig en wordt in de hoed met de leeftijd zachter; het is citroengeel tot bleekgeel in de hoed en dieper geeloranje tot steenbruin in de steel, en verkleurt bij doorsnijden langzaam bleek oranjeroodachtig tot roestbruin. De geur is zwak of onopvallend (soms omschreven als licht fruitig) en de smaak is mild tot licht zuur.",
+        "sporePrint": "De sporenprint is olijfbruin tot kaneelbruin. De basidiosporen zijn glad, geelachtig, langwerpig ellipsoïde tot boletoid-spoelvormig en meten 9–14 × 4–6 µm (soms tot 16 µm lang).",
+        "habitat": "Strikt ectomycorrhizavormend met lariks (Larix), vooral op kalkrijke bodems in naaldbossen, bosranden en lariksaanplanten, vaak tussen mos. De vruchtlichamen verschijnen alleenstaand of in kleine groepen, soms in bundels van twee of drie, van juni tot november, het vaakst tussen juli en oktober.",
+        "uses": "Eetbaar, maar van bescheiden culinaire waarde. Alleen jonge vruchtlichamen worden aanbevolen, waarbij de slijmerige hoedhuid vóór het bereiden wordt afgetrokken en de vezelige steel wordt verwijderd; net als andere Suillus-soorten kan de paddenstoel bij gevoelige personen licht laxerend werken. Omdat de soort in een groot deel van zijn verspreidingsgebied zeldzaam is, verdient het aanbeveling hem te laten staan.",
+        "confusion": "Suillus grevillei groeit eveneens onder lariks en heeft een ring, maar bezit een gladdere, helderder goudgele hoed zonder donkere vezelschubben en gele in plaats van oranjerode buizen en poriën. Suillus cavipes komt ook bij lariks voor, maar heeft een droge, schubbig-viltige hoed, een holle steel en groengele, radiaal uitgerekte poriën. Suillus viscidus deelt de standplaats bij lariks en de ring, maar heeft een doffere grijsbruine hoed en grijzige poriën. Suillus lakei heeft een vergelijkbare schubbige roodbruine hoed, maar is uitsluitend gebonden aan douglasspar (Pseudotsuga) in plaats van lariks.",
+        "notes": "Zeldzaam in een groot deel van Europa en opgenomen als bedreigd op verschillende nationale rode lijsten, onder meer in Tsjechië en Polen. De vruchtlichamen bevatten kenmerkende meroterpenoïde pigmenten, waaronder tridentochinon, deoxytridentochinon en tridentorubine. Bij laboratoriumonderzoek is bovendien selectieve trombineremmende activiteit aangetoond in extracten van deze soort."
+      },
+      "no": {
+        "description": "En uvanlig ektomykorrhizadannende rørsopp som hovedsakelig finnes i montane og subalpine barskoger i Europa, særlig i Alpene, Karpatene og andre kalkrike høylandsområder, samt i innførte lerkeplantasjer fra Nord- og Vest-Europa videre inn i Eurasia.",
+        "cap": "Hatten er 4–12 cm bred (unntaksvis opptil 15 cm), først halvkuleformet med innrullet kant og hvitaktige rester av delhyllet, før den brer seg ut til bredt hvelvet, av og til med en lav pukkel i midten. Overflaten er guloransje til klar oransje, rustrød eller kanelbrun, lysere mot kanten og dekket av mørkere rødbrune, tiltrykte fiberskjell. I fuktig vær blir hatthuden klebrig til slimete og skjellene viskes ut, mens den i tørt vær er blank og fibret; hatthuden lar seg hovedsakelig trekke av nær kanten.",
+        "hymenium": "Rørene er 5–10 mm (opptil 12 mm) lange, tilvokste til kort nedløpende, guloransje til oransjerøde og blir rustbrune med alderen. Porene er middels store til ganske vide, uregelmessig kantete og ofte forlengede nær stilken, i samme farge som rørene og mørknende til rustbrune med alderen eller ved trykk; hos unge fruktlegemer dekkes de av et hvitaktig til gulaktig delhylle. Basidiene er 4-sporede og svakt kølleformede, 20–25 × 4–6 µm, og de glattveggede, sylindriske til svakt kølleformede cystidene står i knipper.",
+        "stipe": "Den kompakte, faste stilken er 4–11 cm høy og 1–2,5 cm tykk (unntaksvis opptil 3 cm), sylindrisk eller svakt kølleformet og ofte krum. En tynn, hvitaktig til gulaktig, forgjengelig ring fra delhyllet omgir den øvre delen av stilken. Over ringen er overflaten gul til guloransje med et fint nettmønster; under ringen er den oransjebrun til rustbrun og fibret-skjellet, med hvitaktige myceltråder ved basis.",
+        "flesh": "Kjøttet er fast hos unge eksemplarer og blir mykere i hatten med alderen; det er sitrongult til blekgult i hatten og dypere guloransje til teglbrunt i stilken, og anløper langsomt blekt oransjerødlig til rustbrunt ved snitt. Lukten er svak eller utydelig (av og til beskrevet som mildt fruktig), og smaken er mild til svakt syrlig.",
+        "sporePrint": "Sporeavtrykket er olivenbrunt til kanelbrunt. Basidiesporene er glatte, gulaktige, avlangt ellipsoide til rørsopp-spoleformede og måler 9–14 × 4–6 µm (unntaksvis opptil 16 µm lange).",
+        "habitat": "Strengt ektomykorrhizadannende med lerk (Larix), særlig på kalkrik jord i barskog, skogkanter og lerkeplantasjer, ofte blant mose. Fruktlegemene vokser enkeltvis eller i små grupper, av og til i knipper på to eller tre, fra juni til november, oftest mellom juli og oktober.",
+        "uses": "Spiselig, men av beskjeden kulinarisk verdi. Bare unge fruktlegemer anbefales, med den slimete hatthuden flådd av og den trevlete stilken fjernet før tilberedning; i likhet med andre Suillus-arter kan den ha en mildt lakserende virkning hos følsomme personer. Fordi den er sjelden i store deler av utbredelsesområdet, anbefales det å la den stå.",
+        "confusion": "Suillus grevillei vokser også under lerk og har ring, men har en glattere, klarere gullgul hatt uten mørkere fiberskjell samt gule fremfor oransjerøde rør og porer. Suillus cavipes vokser likeledes med lerk, men har tørr, skjellet-filtet hatt, hul stilk og grønngule, radialt forlengede porer. Suillus viscidus deler voksestedet under lerk og ringen, men har en mattere gråbrun hatt og gråaktige porer. Suillus lakei har en lignende skjellet rødbrun hatt, men er utelukkende knyttet til douglasgran (Pseudotsuga) i stedet for lerk.",
+        "notes": "Sjelden i store deler av Europa og oppført som truet på flere nasjonale rødlister, blant annet i Tsjekkia og Polen. Fruktlegemene inneholder karakteristiske meroterpenoide pigmenter, deriblant tridentokinon, deoksytridentokinon og tridentorubin. Laboratorieundersøkelser har også påvist selektiv trombinhemmende aktivitet i ekstrakter fra arten."
+      },
+      "pl": {
+        "description": "Rzadki grzyb ektomikoryzowy z rurkami, występujący głównie w górskich i subalpejskich lasach iglastych Europy, zwłaszcza w Alpach, Karpatach i innych pasmach wapiennych, a także w introdukowanych uprawach modrzewiowych od północnej i zachodniej Europy po Eurazję.",
+        "cap": "Kapelusz o średnicy 4–12 cm (wyjątkowo do 15 cm) jest początkowo półkulisty z podwiniętym brzegiem, na którym utrzymują się białawe resztki osłony częściowej, później rozpościera się do szeroko wypukłego, czasem z niskim garbem pośrodku. Powierzchnia ma barwę żółtopomarańczową do jaskrawopomarańczowej, rdzawoczerwonej lub cynamonowobrązowej, jaśniejszą ku brzegowi, i jest pokryta ciemniejszymi, czerwonobrązowymi, przylegającymi włóknistymi łuseczkami. W wilgotną pogodę skórka staje się lepka do śluzowatej, a łuseczki się rozmywają, natomiast w warunkach suchych jest błyszcząca i włóknista; skórka daje się zdejmować głównie przy brzegu.",
+        "hymenium": "Rurki mają 5–10 mm (do 12 mm) długości, są przyrośnięte do krótko zbiegających, żółtopomarańczowe do pomarańczowoczerwonych, z wiekiem rdzawobrązowiejące. Pory są średniej wielkości do dość szerokich, nieregularnie kanciaste i często wydłużone przy trzonie, tej samej barwy co rurki, ciemniejące na rdzawobrązowo z wiekiem lub po uciśnięciu; u młodych owocników przykrywa je biaława do żółtawej osłona częściowa. Podstawki są czterozarodnikowe i niemal maczugowate, o wymiarach 20–25 × 4–6 µm, a gładkościenne, cylindryczne do niemal maczugowatych cystydy występują w pęczkach.",
+        "stipe": "Pełny, jędrny trzon ma 4–11 cm wysokości i 1–2,5 cm grubości (wyjątkowo do 3 cm), jest cylindryczny lub lekko maczugowaty i często wygięty. W górnej części otacza go cienki, białawy do żółtawego, nietrwały pierścień z osłony częściowej. Powyżej pierścienia powierzchnia jest żółta do żółtopomarańczowej z delikatną siateczką; poniżej ma barwę pomarańczowobrązową do rdzawobrązowej i jest włóknisto-łuseczkowata, z białawymi sznurami grzybniowymi u podstawy.",
+        "flesh": "Miąższ u młodych owocników jest jędrny, a w kapeluszu z wiekiem mięknie; w kapeluszu jest cytrynowożółty do bladożółtego, natomiast w trzonie intensywniej żółtopomarańczowy do ceglastobrązowego, po przekrojeniu powoli przebarwiając się na blado pomarańczowoczerwonawo do rdzawobrązowo. Zapach jest słaby lub niewyraźny (niekiedy opisywany jako lekko owocowy), a smak łagodny do lekko kwaskowatego.",
+        "sporePrint": "Wysyp zarodników jest oliwkowobrązowy do cynamonowobrązowego. Bazydiospory są gładkie, żółtawe, wydłużono-elipsoidalne do borowikowato-wrzecionowatych, o wymiarach 9–14 × 4–6 µm (wyjątkowo do 16 µm długości).",
+        "habitat": "Gatunek ściśle ektomikoryzowy z modrzewiami (Larix), zwłaszcza na glebach wapiennych w lasach iglastych, na skrajach lasów i w uprawach modrzewia, często wśród mchów. Owocniki pojawiają się pojedynczo lub w niewielkich grupach, czasem w kępkach po dwa lub trzy, od czerwca do listopada, najczęściej między lipcem a październikiem.",
+        "uses": "Jadalny, choć o skromnych walorach kulinarnych. Do spożycia zaleca się wyłącznie młode owocniki, po wcześniejszym zdjęciu śluzowatej skórki z kapelusza i odrzuceniu włóknistego trzonu przed obróbką termiczną; podobnie jak inne gatunki z rodzaju Suillus, u osób wrażliwych może wykazywać łagodne działanie przeczyszczające. Ze względu na rzadkość występowania na znacznej części zasięgu wskazane jest pozostawienie go w lesie.",
+        "confusion": "Suillus grevillei również owocnikuje pod modrzewiami i ma pierścień, ale ma gładszy, jaśniejszy, złocistożółty kapelusz bez ciemniejszych włóknistych łuseczek oraz żółte, a nie pomarańczowoczerwone rurki i pory. Suillus cavipes także rośnie z modrzewiem, lecz ma suchy, łuskowato-filcowaty kapelusz, pusty trzon oraz zielonkawożółte, promieniście wydłużone pory. Suillus viscidus dzieli siedlisko modrzewiowe i obecność pierścienia, ale ma bardziej matowy, szarobrązowy kapelusz i szarawe pory. Suillus lakei ma podobnie łuseczkowaty czerwonobrązowy kapelusz, jednak współżyje wyłącznie z daglezją (Pseudotsuga), a nie z modrzewiem.",
+        "notes": "Rzadki na znacznej części obszaru Europy i ujęty jako zagrożony na kilku krajowych czerwonych listach, w tym w Czechach i w Polsce. Owocniki zawierają charakterystyczne barwniki meroterpenoidowe, w tym tridentochinon, deoksytridentochinon i tridentorubinę. Badania przesiewowe w warunkach laboratoryjnych wykazały również w ekstraktach z tego gatunku selektywne działanie hamujące trombinę."
+      },
+      "pt": {
+        "description": "Um boleto ectomicorrízico pouco comum, encontrado sobretudo em florestas de coníferas montanas e subalpinas da Europa, especialmente nos Alpes, nos Cárpatos e noutras zonas montanhosas calcárias, bem como em plantações introduzidas de larício desde o norte e o oeste da Europa até à Eurásia.",
+        "cap": "Com 4–12 cm de diâmetro (atingindo ocasionalmente os 15 cm), o chapéu começa por ser hemisférico, com a margem enrolada para dentro e provida de restos esbranquiçados do véu parcial, expandindo-se depois para largamente convexo, por vezes com um umbo central baixo. A superfície é amarelo-alaranjada a laranja vivo, vermelho-ferrugem ou castanho-canela, mais clara junto à margem, e coberta por escamas fibrilosas adpressas de tom castanho-avermelhado mais escuro. Em tempo húmido a cutícula torna-se viscosa a mucilaginosa e as escamas esbatem-se, enquanto em condições secas é brilhante e fibrilosa; a pele destaca-se sobretudo junto ao bordo.",
+        "hymenium": "Os tubos têm 5–10 mm (até 12 mm) de comprimento, são adnatos a curtamente decorrentes, amarelo-alaranjados a vermelho-alaranjados, tornando-se castanho-ferrugem com a idade. Os poros são médios a bastante largos, irregularmente angulosos e frequentemente alongados junto ao estipe, com a mesma cor dos tubos e escurecendo para castanho-ferrugem com a idade ou ao toque; nos corpos frutíferos jovens estão cobertos por um véu parcial esbranquiçado a amarelado. Os basídios são tetraspóricos e subclaviformes, medindo 20–25 × 4–6 µm, e os cistídios de parede lisa, cilíndricos a subclaviformes, ocorrem em fascículos.",
+        "stipe": "O estipe, maciço e firme, mede 4–11 cm de altura e 1–2,5 cm de espessura (ocasionalmente até 3 cm), é cilíndrico ou ligeiramente claviforme e frequentemente curvo. Um anel fino, esbranquiçado a amarelado e fugaz, proveniente do véu parcial, rodeia a parte superior do estipe. Acima do anel a superfície é amarela a amarelo-alaranjada com um fino padrão reticulado; abaixo é castanho-alaranjada a castanho-ferrugem e fibriloso-escamosa, com cordões miceliais esbranquiçados na base.",
+        "flesh": "Firme quando jovem e amolecendo no chapéu com a idade, a carne é amarelo-limão a amarelo-pálido no chapéu e amarelo-alaranjada mais carregada a castanho-tijolo no estipe, virando lentamente para laranja-avermelhado pálido a castanho-ferrugem ao corte. O odor é ténue ou indistinto (ocasionalmente descrito como ligeiramente frutado) e o sabor é suave a ligeiramente ácido.",
+        "sporePrint": "A esporada é castanho-olivácea a castanho-canela. Os basidiósporos são lisos, amarelados, elipsoides alongados a boletoid-fusiformes, medindo 9–14 × 4–6 µm (ocasionalmente até 16 µm de comprimento).",
+        "habitat": "Estritamente ectomicorrízico com larícios (Larix), sobretudo em solos calcários de bosques de coníferas, orlas florestais e plantações de larício, frequentemente entre musgo. Os corpos frutíferos surgem isolados ou em pequenos grupos, ocasionalmente em tufos de dois ou três, de junho a novembro, com maior frequência entre julho e outubro.",
+        "uses": "Comestível, embora de valor culinário modesto. Recomendam-se apenas exemplares jovens, removendo a cutícula viscosa do chapéu e rejeitando o estipe fibroso antes de cozinhar; tal como outras espécies de Suillus, pode ter um ligeiro efeito laxante em pessoas sensíveis. Por ser raro em grande parte da sua área de distribuição, é aconselhável não o colher.",
+        "confusion": "Suillus grevillei também frutifica sob larício e possui anel, mas apresenta um chapéu mais liso e amarelo-dourado vivo sem escamas fibrilosas escuras, bem como tubos e poros amarelos em vez de vermelho-alaranjados. Suillus cavipes cresce igualmente com larício, mas tem o chapéu seco e escamoso-feltrado, estipe oco e poros amarelo-esverdeados radialmente alongados. Suillus viscidus partilha o habitat de larício e o anel, mas possui chapéu castanho-acinzentado mais baço e poros acinzentados. Suillus lakei tem um chapéu castanho-avermelhado escamoso semelhante, mas associa-se exclusivamente a abeto-de-douglas (Pseudotsuga) em vez de larício.",
+        "notes": "Raro em grande parte da Europa e incluído como em perigo em várias listas vermelhas nacionais, incluindo na República Checa e na Polónia. Os corpos frutíferos contêm pigmentos meroterpenoides característicos, entre os quais tridentoquinona, desoxitridentoquinona e tridentorrubina. Ensaios laboratoriais detetaram também atividade seletiva inibidora da trombina em extratos desta espécie."
+      },
+      "ro": {
+        "description": "Un bolet ectomicorizic puțin comun, întâlnit mai ales în pădurile montane și subalpine de conifere din Europa, în special în Alpi, Carpați și alte zone înalte calcaroase, precum și în plantații introduse de larice din nordul și vestul Europei până în Eurasia.",
+        "cap": "Cu un diametru de 4–12 cm (ajungând ocazional la 15 cm), pălăria este inițial emisferică, cu marginea răsfrântă spre interior și purtând resturi albicioase ale vălului parțial, apoi se întinde devenind larg convexă, uneori cu un mamelon central jos. Suprafața este galben-portocalie până la portocaliu viu, roșu-ruginiu sau brun-scorțișor, mai deschisă spre margine și acoperită cu solzi fibriloși lipiți, brun-roșcați mai închiși. Pe vreme umedă cuticula devine vâscoasă până la mucilaginoasă și solzii se estompează, în timp ce pe vreme uscată este lucioasă și fibriloasă; pielița se desprinde mai ales spre margine.",
+        "hymenium": "Tuburile au 5–10 mm (până la 12 mm) lungime, sunt adnate până la scurt decurente, galben-portocalii până la portocaliu-roșiatice și devin brun-ruginii cu vârsta. Porii sunt mijlocii până la destul de largi, neregulat unghiulari și adesea alungiți lângă picior, de aceeași culoare cu tuburile și închizându-se la brun-ruginiu cu vârsta sau la atingere; la corpurile de fructificație tinere sunt acoperiți de un văl parțial albicios până la gălbui. Bazidiile sunt tetrasporice și subclavate, măsurând 20–25 × 4–6 µm, iar cistidele cu perete neted, cilindrice până la subclavate, apar grupate în fascicule.",
+        "stipe": "Piciorul plin și ferm are 4–11 cm înălțime și 1–2,5 cm grosime (ocazional până la 3 cm), este cilindric sau ușor claviform și adesea curbat. Un inel subțire, albicios până la gălbui și trecător, provenit din vălul parțial, înconjoară partea superioară a piciorului. Deasupra inelului suprafața este galbenă până la galben-portocalie cu un desen reticulat fin; dedesubt este portocaliu-brună până la brun-ruginie și fibrilos-solzoasă, cu filamente miceliene albicioase la bază.",
+        "flesh": "Fermă în tinerețe și înmuindu-se în pălărie cu vârsta, carnea este galben-lămâie până la galben-pal în pălărie și galben-portocaliu mai intens până la brun-cărămiziu în picior, virând lent spre portocaliu-roșcat pal până la brun-ruginiu la tăiere. Mirosul este slab sau indistinct (descris ocazional ca ușor fructat), iar gustul este blând până la ușor acidulat.",
+        "sporePrint": "Amprenta sporală este brun-olivacee până la brun-scorțișorie. Bazidiosporii sunt netezi, gălbui, alungit elipsoidali până la boletoid-fuziformi, măsurând 9–14 × 4–6 µm (ocazional până la 16 µm lungime).",
+        "habitat": "Strict ectomicorizic cu laricele (Larix), mai ales pe soluri calcaroase în păduri de conifere, la margini de pădure și în plantații de larice, adesea printre mușchi. Corpurile de fructificație apar izolat sau în grupuri mici, ocazional în buchete de câte două sau trei, din iunie până în noiembrie, cel mai frecvent între iulie și octombrie.",
+        "uses": "Comestibil, dar de valoare culinară modestă. Se recomandă doar exemplarele tinere, cu cuticula mucilaginoasă a pălăriei curățată și piciorul fibros înlăturat înainte de preparare; la fel ca alte specii de Suillus, poate avea un ușor efect laxativ la persoanele sensibile. Fiind rar în mare parte din arealul său, este recomandabil să nu fie cules.",
+        "confusion": "Suillus grevillei fructifică de asemenea sub larice și are inel, dar prezintă o pălărie mai netedă, galben-aurie mai vie, fără solzi fibriloși închiși la culoare, precum și tuburi și pori galbeni, nu portocaliu-roșcați. Suillus cavipes crește tot cu larice, dar are pălărie uscată, solzos-pâsloasă, picior gol și pori galben-verzui alungiți radial. Suillus viscidus împarte habitatul de larice și inelul, dar are pălărie brun-cenușie mai ternă și pori cenușii. Suillus lakei are o pălărie brun-roșcată solzoasă asemănătoare, însă se asociază exclusiv cu duglasul (Pseudotsuga), nu cu laricele.",
+        "notes": "Rar în mare parte din Europa și inclus ca periclitat pe mai multe liste roșii naționale, inclusiv în Cehia și Polonia. Corpurile sale de fructificație conțin pigmenți meroterpenoizi distinctivi, printre care tridentochinonă, dezoxitridentochinonă și tridentorubină. Testele de laborator au evidențiat, de asemenea, o activitate selectivă de inhibare a trombinei în extractele acestei specii."
+      },
+      "ru": {
+        "description": "Редкий эктомикоризный трубчатый гриб, встречающийся главным образом в горных и субальпийских хвойных лесах Европы, особенно в Альпах, Карпатах и других известняковых возвышенностях, а также в искусственных посадках лиственницы от Северной и Западной Европы до Евразии.",
+        "cap": "Диаметром 4–12 см (изредка до 15 см), шляпка вначале полушаровидная с подвернутым краем, несущим беловатые остатки частного покрывала, затем раскрывается до широковыпуклой, иногда с низким центральным бугорком. Поверхность желто-оранжевая до ярко-оранжевой, ржаво-красной или корично-бурой, более светлая к краю, покрыта более темными красновато-коричневыми прижатыми волокнистыми чешуйками. В сырую погоду кожица становится клейкой до слизистой, и чешуйки расплываются, а в сухую — блестящей и волокнистой; снимается кожица преимущественно у края.",
+        "hymenium": "Трубочки глубиной 5–10 мм (до 12 мм), приросшие или слегка низбегающие, желто-оранжевые до оранжево-красных, с возрастом становятся ржаво-коричневыми. Поры средние или довольно широкие, неправильно угловатые и часто вытянутые у ножки, одного цвета с трубочками, с возрастом или при надавливании темнеют до ржаво-коричневых; у молодых плодовых тел закрыты беловатым или желтоватым частным покрывалом. Базидии 4-споровые, почти булавовидные, размером 20–25 × 4–6 мкм, а гладкостенные, цилиндрические или почти булавовидные цистиды собраны в пучки.",
+        "stipe": "Плотная, крепкая ножка высотой 4–11 см и толщиной 1–2,5 см (изредка до 3 см), цилиндрическая или слегка булавовидная, часто изогнутая. Тонкое, беловатое или желтоватое, быстро исчезающее кольцо от частного покрывала охватывает верхнюю часть ножки. Над кольцом поверхность желтая до желто-оранжевой с тонким сетчатым рисунком, а ниже — оранжево-коричневая до ржаво-коричневой и волокнисто-чешуйчатая, с беловатыми мицелиальными тяжами у основания.",
+        "flesh": "Плотная в молодости и размягчающаяся в шляпке с возрастом, мякоть лимонно-желтая до бледно-желтой в шляпке и более насыщенная желтовато-оранжевая до кирпично-коричневой в ножке, на срезе медленно приобретает бледный оранжево-красноватый до ржаво-коричневого оттенок. Запах слабый или невыраженный (иногда описывается как слегка фруктовый), вкус мягкий до слегка кисловатого.",
+        "sporePrint": "Споровый порошок оливково-коричневый до корично-бурого. Базидиоспоры гладкие, желтоватые, удлиненно-эллипсоидные до болетоидно-веретеновидных, размером 9–14 × 4–6 мкм (изредка до 16 мкм в длину).",
+        "habitat": "Строго эктомикоризный вид, связанный с лиственницами (Larix), особенно на известковых почвах в хвойных лесах, на опушках и в посадках лиственницы, часто среди мха. Плодовые тела появляются поодиночке или небольшими группами, иногда сростками по два или три, с июня по ноябрь, чаще всего с июля по октябрь.",
+        "uses": "Съедобный, но невысокого кулинарного качества. Рекомендуются только молодые плодовые тела, при этом перед приготовлением слизистую кожицу со шляпки снимают, а волокнистую ножку удаляют; как и другие виды рода Suillus, у чувствительных людей гриб может вызывать легкий слабительный эффект. Поскольку вид редок на большей части своего ареала, его желательно не собирать.",
+        "confusion": "Suillus grevillei также плодоносит под лиственницей и имеет кольцо, но отличается более гладкой, ярко-золотисто-желтой шляпкой без более темных волокнистых чешуек и желтыми, а не оранжево-красными трубочками и порами. Suillus cavipes тоже растет с лиственницей, но имеет сухую чешуйчато-войлочную шляпку, полую ножку и зеленовато-желтые, радиально вытянутые поры. Suillus viscidus разделяет местообитание под лиственницей и наличие кольца, но отличается более тусклой серовато-коричневой шляпкой и сероватыми порами. Suillus lakei имеет сходную чешуйчатую красновато-коричневую шляпку, однако образует микоризу исключительно с псевдотсугой (Pseudotsuga), а не с лиственницей.",
+        "notes": "Редок на большей части территории Европы и внесен как находящийся под угрозой исчезновения в ряд национальных красных списков, включая Чехию и Польшу. Плодовые тела содержат характерные меротерпеноидные пигменты, в том числе тридентохинон, дезокситридентохинон и триденторубин. В лабораторных исследованиях также выявлена селективная тромбин-ингибирующая активность экстрактов этого вида."
+      },
+      "sk": {
+        "description": "Zriedkavý ektomykorízny hríbovitý druh, ktorý sa vyskytuje najmä v horských a subalpínskych ihličnatých lesoch Európy, predovšetkým v Alpách, Karpatoch a ďalších vápencových pohoriach, ako aj vo vysadených smrekovcových porastoch od severnej a západnej Európy až do Eurázie.",
+        "cap": "Klobúk má priemer 4–12 cm (ojedinele až 15 cm), za mladi je polguľovitý s podvinutým okrajom nesúcim belavé zvyšky čiastočného závoja, neskôr sa rozprestiera do široko klenutého tvaru, niekedy s nízkym stredovým hrboľom. Povrch je žltooranžový až jasnooranžový, hrdzavočervený alebo škoricovohnedý, smerom k okraju bledší a pokrytý tmavšími červenohnedými pritlačenými vláknitými šupinkami. Za vlhkého počasia je pokožka lepkavá až slizká a šupinky sa rozpíjajú, zatiaľ čo za sucha je lesklá a vláknitá; pokožka sa dá zlúpnuť najmä pri okraji.",
+        "hymenium": "Rúrky sú vysoké 5–10 mm (až 12 mm), prirastené až krátko zbiehavé, žltooranžové až oranžovočervené a vekom sa sfarbujú do hrdzavohneda. Póry sú stredne veľké až dosť široké, nepravidelne hranaté a pri hlúbiku často pretiahnuté, rovnakej farby ako rúrky a vekom alebo po otlačení tmavnú do hrdzavohneda; u mladých plodníc ich prekrýva belavý až žltkastý čiastočný závoj. Bazídiá sú štvorvýtrusné, takmer kyjakovité, merajú 20–25 × 4–6 µm, a hladkostenné, valcovité až takmer kyjakovité cystidy rastú vo zväzkoch.",
+        "stipe": "Plný, pevný hlúbik je vysoký 4–11 cm a hrubý 1–2,5 cm (ojedinele až 3 cm), valcovitý alebo mierne kyjakovitý a často ohnutý. V hornej časti ho obopína tenký, belavý až žltkastý, pominuteľný prsteň z čiastočného závoja. Nad prsteňom je povrch žltý až žltooranžový s jemnou sieťkou; pod prsteňom je oranžovohnedý až hrdzavohnedý a vláknito šupinkatý, s belavými mycéliovými vláknami na báze.",
+        "flesh": "Dužina je za mladi pevná a v klobúku vekom mäkne, v klobúku je citrónovožltá až bledožltá a v hlúbiku sýtejšie žltooranžová až tehlovohnedá, na reze pomaly prechádza do bledooranžovočervenej až hrdzavohnedej farby. Vôňa je slabá alebo nevýrazná (niekedy opisovaná ako jemne ovocná) a chuť je mierna až slabo kyslastá.",
+        "sporePrint": "Výtrusný prach je olivovohnedý až škoricovohnedý. Bazídiospóry sú hladké, žltkasté, predĺžene elipsoidné až hríbovito vretenovité a merajú 9–14 × 4–6 µm (ojedinele až 16 µm na dĺžku).",
+        "habitat": "Prísne ektomykorízny druh viazaný na smrekovce (Larix), najmä na vápencových pôdach v ihličnatých lesoch, na okrajoch lesov a v smrekovcových výsadbách, často v machu. Plodnice vyrastajú jednotlivo alebo v malých skupinách, občas v trsoch po dvoch či troch, od júna do novembra, najčastejšie medzi júlom a októbrom.",
+        "uses": "Jedlý druh, no len skromnej kuchynskej hodnoty. Na konzumáciu sa odporúčajú iba mladé plodnice, z ktorých treba pred tepelnou úpravou zlúpnuť slizkú pokožku klobúka a odstrániť vláknitý hlúbik; podobne ako iné druhy rodu Suillus môže u citlivých osôb pôsobiť mierne preháňavo. Keďže je na veľkej časti svojho areálu zriedkavý, je vhodné ponechať ho nepozbieraný.",
+        "confusion": "Suillus grevillei takisto plodí pod smrekovcami a má prsteň, ale má hladší, jasnejšie zlatožltý klobúk bez tmavších vláknitých šupiniek a žlté, nie oranžovočervené rúrky a póry. Suillus cavipes tiež rastie so smrekovcami, má však suchý, šupinato plstnatý klobúk, dutý hlúbik a zelenožlté, lúčovito pretiahnuté póry. Suillus viscidus zdieľa rovnaké smrekovcové stanovište aj prsteň, ale má matnejší sivohnedý klobúk a sivasté póry. Suillus lakei má podobne šupinatý červenohnedý klobúk, no viaže sa výlučne na duglasku (Pseudotsuga), nie na smrekovec.",
+        "notes": "Na veľkej časti Európy je zriedkavý a na viacerých národných červených zoznamoch, vrátane Česka a Poľska, je vedený ako ohrozený. Plodnice obsahujú charakteristické meroterpenoidné pigmenty vrátane tridentochinónu, deoxytridentochinónu a tridentorubínu. Laboratórne skríningy v extraktoch tohto druhu zistili aj selektívnu aktivitu inhibujúcu trombín."
+      },
+      "sl": {
+        "description": "Redka ektomikorizna cevarka, ki raste predvsem v gorskih in subalpskih iglastih gozdovih Evrope, zlasti v Alpah, Karpatih in drugih apnenčastih višavjih, pa tudi v nasadih macesna od severne in zahodne Evrope do Evrazije.",
+        "cap": "Klobuk ima premer 4–12 cm (občasno do 15 cm). Sprva je polkroglast s podvihanim robom, na katerem so belkasti ostanki delne ovojnice, nato se razširi v široko izbočenega, včasih z nizko grbo na sredini. Površina je rumeno-oranžna do živo oranžna, rjasto rdeča ali cimetovo rjava, proti robu svetlejša ter prekrita s temnejšimi rdečerjavimi pritisnjenimi vlaknastimi luskami. V vlažnem vremenu postane kožica lepljiva do sluzasta in luske se zabrišejo, v suhem vremenu pa je sijoča in vlaknasta; kožica se lušči predvsem ob robu.",
+        "hymenium": "Cevke so globoke 5–10 mm (do 12 mm), prirasle do kratko spuščajoče se po betu, rumeno-oranžne do oranžno-rdeče, s starostjo pa postanejo rjasto rjave. Luknjice so srednje velike do precej široke, nepravilno oglate in ob betu pogosto podolgovate, enake barve kot cevke, s starostjo ali na pritisk pa potemnijo v rjasto rjavo; pri mladih trosnjakih jih prekriva belkasta do rumenkasta delna ovojnica. Bazidiji so 4-trosni in skoraj kijasti, veliki 20–25 × 4–6 µm, gladkostenske, valjaste do skoraj kijaste cistide pa se pojavljajo v šopih.",
+        "stipe": "Poln in čvrst bet je visok 4–11 cm ter debel 1–2,5 cm (občasno do 3 cm), valjast ali rahlo kijast in pogosto ukrivljen. Zgornji del beta obdaja tanek, belkast do rumenkast, hitro minljiv obroček iz delne ovojnice. Nad obročkom je površina rumena do rumeno-oranžna z drobnim mrežastim vzorcem, pod njim pa oranžno-rjava do rjasto rjava in vlaknasto luskasta, z belkastimi micelijskimi nitmi v dnišču.",
+        "flesh": "Meso je pri mladih trosnjakih čvrsto, v klobuku pa s starostjo postane mehkejše; v klobuku je limonasto rumeno do bledo rumeno, v betu pa močneje rumeno-oranžno do opečnato rjavo, na prerezu pa počasi postane bledo oranžno-rdečkasto do rjasto rjavo. Vonj je šibak ali neizrazit (včasih opisan kot blago saden), okus pa blag do rahlo kiselkast.",
+        "sporePrint": "Trosni prah je olivno rjav do cimetovo rjav. Bazidiospore so gladke, rumenkaste, podolgovato elipsoidne do vretenaste, velike 9–14 × 4–6 µm (občasno do 16 µm dolge).",
+        "habitat": "Strogo ektomikorizna vrsta z macesni (Larix), zlasti na apnenčastih tleh v iglastih gozdovih, na gozdnih robovih in v nasadih macesna, pogosto med mahom. Trosnjaki rastejo posamič ali v manjših skupinah, včasih po dva ali trije skupaj, od junija do novembra, najpogosteje med julijem in oktobrom.",
+        "uses": "Užitna, vendar skromne kulinarične vrednosti. Priporočljivi so le mladi trosnjaki, pri čemer je treba pred kuhanjem olupiti sluzasto kožico klobuka in zavreči vlaknast bet; tako kot druge vrste rodu Suillus ima lahko pri občutljivih posameznikih blag odvajalni učinek. Ker je na večjem delu svojega območja razširjenosti redka, jo je priporočljivo pustiti nedotaknjeno.",
+        "confusion": "Suillus grevillei prav tako raste pod macesni in ima obroček, vendar ima bolj gladek, svetlejši zlato rumen klobuk brez temnejših vlaknastih lusk ter rumene namesto oranžno-rdečih cevk in luknjic. Tudi Suillus cavipes raste z macesnom, vendar ima suh, luskasto polsten klobuk, votel bet in zelenkasto rumene, radialno podolgovate luknjice. Suillus viscidus raste na enakih macesnovih rastiščih in ima obroček, vendar ima bolj medel sivorjav klobuk in sivkaste luknjice. Suillus lakei ima podobno luskast rdečerjav klobuk, vendar raste izključno pod duglazijo (Pseudotsuga) in ne pod macesnom.",
+        "notes": "Na večjem delu Evrope je redka in je uvrščena med ogrožene vrste na več nacionalnih rdečih seznamih, med drugim na Češkem in Poljskem. Njeni trosnjaki vsebujejo značilne meroterpenoidne pigmente, vključno s tridentokinonom, deoksitridentokinonom in tridentorubinom. Laboratorijsko testiranje je v izvlečkih te vrste odkrilo tudi selektivno delovanje, ki zavira trombin."
+      },
+      "sr": {
+        "description": "Ретка ектомикоризна гљива са цевчицама која се углавном јавља у планинским и субалпским четинарским шумама Европе, нарочито широм Алпа, Карпата и других кречњачких побрђа, као и у засађеним плантажама ариша од северне и западне Европе до Евроазије.",
+        "cap": "Шешир је пречника 4–12 cm (повремено достиже 15 cm), у почетку полулоптаст са подвијеном ивицом на којој се налазе беличасти остаци делимичног вела, пре него што се прошири у широко испупчен, понекад са ниским средишњим испупчењем. Површина му је жутонаранџаста до јарко наранџаста, рђастоцрвена или циметносмеђа, светлија ка ивици, и прекривена тамнијим црвенкастосмеђим приљубљеним влакнастим љускама. По влажном времену кожица постаје лепљива до слузава и љуске постају нејасне, док је по сувом времену сјајна и влакнаста; кожица се гули углавном уз ивицу.",
+        "hymenium": "Цевчице су дубоке 5–10 mm (до 12 mm), прирасле до кратко силазне, жутонаранџасте до наранџастоцрвене, а са старошћу постају рђастосмеђе. Поре су средње величине до прилично широке, неправилно угласте и уз дршку често издужене, исте боје као цевчице и тамне у рђастосмеђу са старошћу или на притисак; код младих плодних тела прекривене су беличастим до жућкастим делимичним велом. Базидије су четвороспорне и готово батинасте, димензија 20–25 × 4–6 µm, а глаткозидне, ваљкасте до готово батинасте цистиде јављају се у скупинама.",
+        "stipe": "Пуна и чврста дршка је висока 4–11 cm и дебела 1–2,5 cm (повремено до 3 cm), ваљкаста или благо батинаста и често савијена. Танак, беличаст до жућкаст и пролазан прстен од делимичног вела обавија горњи део дршке. Изнад прстена површина је жута до жутонаранџаста са фином мрежастом шаром; испод њега је наранџастосмеђа до рђастосмеђа и влакнасто-љускава, са беличастим мицелијским нитима при основи.",
+        "flesh": "Месо је чврсто у младости, а у шеширу са старошћу омекшава; у шеширу је лимунжуто до бледожуто, а у дршци изразитије жућкастонаранџасто до цигластосмеђе, полако прелазећи у бледо наранџастоцрвенкасту до рђастосмеђу боју на пресеку. Мирис је слаб или неизразит (повремено описан као благо воћни), а укус благ до благо киселкаст.",
+        "sporePrint": "Отисак спора је маслинастосмеђ до циметносмеђ. Базидиоспоре су глатке, жућкасте, издужено елиптичне до вретенасте, димензија 9–14 × 4–6 µm (повремено дуге до 16 µm).",
+        "habitat": "Строго ектомикоризна врста са аришима (Larix), нарочито на кречњачким земљиштима у четинарским шумама, на рубовима шума и у плантажама ариша, често међу маховином. Плодна тела се појављују појединачно или у мањим групама, повремено у сноповима по два или три, од јуна до новембра, најчешће између јула и октобра.",
+        "uses": "Јестива, мада скромне кулинарске вредности. Препоручују се само млада плодна тела, при чему пре кувања треба огулити слузаву кожицу шешира и одбацити влакнасту дршку; као и друге врсте рода Suillus, код осетљивих особа може имати благо лаксативно дејство. Пошто је ретка широм већег дела свог ареала, препоручљиво је да се не бере.",
+        "confusion": "Suillus grevillei такође плодоноси под аришом и има прстен, али има глађи, светлији златножут шешир без тамнијих влакнастих љуски и жуте уместо наранџастоцрвених цевчица и пора. Suillus cavipes такође расте са аришом, али има сув, љускаво-филцаст шешир, шупљу дршку и зеленкастожуте, радијално издужене поре. Suillus viscidus дели исто станиште под аришом и прстен, али има загаситији сивкастосмеђ шешир и сивкасте поре. Suillus lakei има слично љускав црвенкастосмеђ шешир, али се везује искључиво за дуглазију (Pseudotsuga), а не за ариш.",
+        "notes": "Ретка је широм већег дела Европе и налази се на списку угрожених врста на неколико националних црвених листа, укључујући Чешку и Пољску. Њена плодна тела садрже карактеристичне меротерпеноидне пигменте, укључујући тридентохинон, деокситридентохинон и триденторубин. Лабораторијским скринингом у екстрактима ове врсте утврђена је и селективна инхибиторна активност према тромбину."
+      },
+      "sv": {
+        "description": "En mindre vanlig ektomykorrhizabildande rörsvamp som främst förekommer i montana och subalpina barrskogar i Europa, särskilt i Alperna, Karpaterna och andra kalkrika högländer, samt i införda lärkplanteringar från norra och västra Europa in i Eurasien.",
+        "cap": "Hatten är 4–12 cm bred (undantagsvis upp till 15 cm), först halvklotformig med inrullad kant och vitaktiga rester av hyllet, innan den breder ut sig till brett välvd, ibland med en låg puckel i mitten. Ovansidan är gulorange till klart orange, roströd eller kanelbrun, blekare mot kanten och täckt av mörkare rödbruna, tilltryckta trådfjäll. I fuktigt väder blir hatthuden klibbig till slemmig och fjällen suddas ut, medan den i torrt väder är glänsande och trådig; hatthuden går främst att dra av nära kanten.",
+        "hymenium": "Rören är 5–10 mm (upp till 12 mm) långa, vidväxta till kort nedlöpande, gulorange till orangeröda och mörknar till rostbrunt med åldern. Porerna är medelstora till ganska vida, oregelbundet kantiga och ofta utdragna nära foten, med samma färg som rören och mörknande till rostbrunt med åldern eller vid beröring; hos unga fruktkroppar täcks de av ett vitaktigt till gulaktigt hylle. Basidierna är 4-sporiga och svagt klubbformade, 20–25 × 4–6 µm, och de släta, cylindriska till svagt klubbformade cystiderna sitter i knippen.",
+        "stipe": "Den kompakta, fasta foten är 4–11 cm hög och 1–2,5 cm tjock (ibland upp till 3 cm), cylindrisk eller svagt klubbformad och ofta krökt. En tunn, vitaktig till gulaktig, förgänglig ring från hyllet omger fotens övre del. Ovanför ringen är ytan gul till gulorange med ett fint nätmönster; nedanför är den orangebrun till rostbrun och trådigt fjällig, med vitaktiga myceltrådar vid basen.",
+        "flesh": "Köttet är fast hos unga fruktkroppar och mjuknar i hatten med åldern; det är citrongult till blekgult i hatten och djupare gulorange till tegelbrunt i foten, och skiftar långsamt till blekt orangerödaktigt eller rostbrunt i snittytan. Doften är svag eller otydlig (ibland beskriven som milt fruktig) och smaken är mild till lätt syrlig.",
+        "sporePrint": "Sporavtrycket är olivbrunt till kanelbrunt. Basidiesporerna är släta, gulaktiga, avlångt ellipsoida till spolformiga och mäter 9–14 × 4–6 µm (undantagsvis upp till 16 µm långa).",
+        "habitat": "Strikt ektomykorrhizabildande med lärk (Larix), särskilt på kalkrik mark i barrskogar, skogsbryn och lärkplanteringar, ofta bland mossa. Fruktkropparna växer enstaka eller i små grupper, ibland i knippen om två eller tre, från juni till november, oftast mellan juli och oktober.",
+        "uses": "Ätlig, men av blygsamt kulinariskt värde. Endast unga fruktkroppar rekommenderas, med den slemmiga hatthuden avdragen och den trådiga foten bortskuren före tillagning; liksom andra Suillus-arter kan den ha en milt laxerande verkan hos känsliga personer. Eftersom den är sällsynt i stora delar av sitt utbredningsområde bör den lämnas oplockad.",
+        "confusion": "Suillus grevillei växer också under lärk och har ring, men har en slätare, klarare guldgul hatt utan mörkare trådfjäll samt gula i stället för orangeröda rör och porer. Suillus cavipes växer likaledes med lärk, men har torr, fjälligt filtluden hatt, ihålig fot och gröngula, radiärt utdragna porer. Suillus viscidus delar växtplatsen under lärk och ringen, men har en mattare gråbrun hatt och gråaktiga porer. Suillus lakei har en liknande fjällig rödbrun hatt, men är uteslutande knuten till douglasgran (Pseudotsuga) i stället för lärk.",
+        "notes": "Sällsynt i stora delar av Europa och upptagen som hotad på flera nationella rödlistor, bland annat i Tjeckien och Polen. Fruktkropparna innehåller karakteristiska meroterpenoida pigment, däribland tridentokinon, deoxitridentokinon och tridentorubin. Laboratorieundersökningar har också påvisat selektiv trombinhämmande aktivitet i extrakt från arten."
+      },
+      "tr": {
+        "description": "Başlıca Avrupa'nın dağlık ve subalpin iğne yapraklı ormanlarında, özellikle Alpler, Karpatlar ve diğer kireçtaşlı yüksek alanlarda, ayrıca Kuzey ve Batı Avrupa'dan Avrasya'ya uzanan yapay melez dikim alanlarında görülen nadir bir ektomikorizal bolet türüdür.",
+        "cap": "4–12 cm çapında (nadiren 15 cm'ye ulaşan) şapka, başlangıçta yarım küre biçimindedir ve içe kıvrık kenarında beyazımsı kısmi örtü kalıntıları taşır; zamanla genişçe dışbükeyleşir ve bazen ortada alçak bir tümsek bulunur. Yüzeyi sarı-turuncudan parlak turuncuya, pas kırmızısına veya tarçın kahverengisine kadar değişir, kenara doğru daha açıktır ve daha koyu kırmızımsı kahverengi yatık lifsi pullarla kaplıdır. Nemli havalarda üst deri yapışkan ile sümüksü bir hâl alır ve pullar bulanıklaşır; kuru koşullarda ise parlak ve lifsidir; üst deri başlıca kenara yakın yerlerden soyulur.",
+        "hymenium": "Borucuklar 5–10 mm (en fazla 12 mm) derinliğinde, sapa bitişik ile kısa inen, sarı-turuncudan turuncu-kırmızıya dönük renktedir ve yaşlandıkça pas kahverengisine döner. Gözenekler orta büyüklükte ila oldukça geniş, düzensiz köşeli ve sapın yakınında çoğu zaman uzamıştır; borucuklarla aynı renktedir ve yaşlanınca ya da zedelenince pas kahverengisine koyulaşır; genç mantarlarda beyazımsı ila sarımsı bir kısmi örtüyle kaplıdır. Bazidiyumlar 4 sporlu ve hafif çomak biçimli olup 20–25 × 4–6 µm boyutlarındadır; düz çeperli, silindirik ila hafif çomak biçimli sistidyumlar kümeler hâlinde bulunur.",
+        "stipe": "Dolgun ve sert sap 4–11 cm boyunda, 1–2,5 cm kalınlığındadır (nadiren 3 cm'ye kadar); silindirik veya hafif çomak biçimli ve çoğu zaman eğridir. Kısmi örtüden kalan ince, beyazımsı ila sarımsı ve geçici bir yüzük sapın üst kısmını çevreler. Yüzüğün üstünde yüzey sarıdan sarı-turuncuya dönük ve ince ağsı desenlidir; altında ise turuncu-kahverengiden pas kahverengisine dönük, lifsi-pullu olup tabanında beyazımsı misel iplikçikleri taşır.",
+        "flesh": "Gençken sert olan ve yaşlandıkça şapkada yumuşayan etli kısım, şapkada limon sarısından soluk sarıya, sapta ise daha koyu sarımsı turuncudan tuğla kahverengisine dönüktür; kesildiğinde yavaşça soluk turuncu-kırmızımsıdan pas kahverengisine döner. Kokusu hafif veya belirsizdir (bazen hafif meyvemsi olarak tanımlanır), tadı ise yumuşak ila hafif ekşimsidir.",
+        "sporePrint": "Spor izi zeytin kahverengisinden tarçın kahverengisine dönüktür. Bazidiyosporlar düz, sarımsı, uzamış elipsoit ila boletoid-iğ biçimli olup 9–14 × 4–6 µm (nadiren 16 µm uzunluğa kadar) boyutlarındadır.",
+        "habitat": "Özellikle iğne yapraklı ormanlarda, orman kenarlarında ve melez dikim alanlarında, çoğu zaman yosunlar arasında, kireçli topraklarda kesinlikle melez ağaçlarıyla (Larix) ektomikorizal ilişki kurar. Meyve gövdeleri hazirandan kasıma, en sık temmuz ile ekim ayları arasında tek tek veya küçük gruplar hâlinde, bazen de iki ya da üçlü kümeler biçiminde ortaya çıkar.",
+        "uses": "Yenilebilir, ancak mutfak değeri mütevazıdır. Yalnızca genç meyve gövdeleri önerilir; pişirmeden önce şapkanın sümüksü üst derisinin soyulması ve lifli sapın atılması gerekir; diğer Suillus türleri gibi hassas kişilerde hafif müshil etkisi yapabilir. Yayılış alanının büyük bölümünde nadir olduğu için toplanmadan bırakılması tavsiye edilir.",
+        "confusion": "Suillus grevillei de melez altında ve yüzüklü olarak meyve verir, ancak daha koyu lifsi pulları olmayan daha pürüzsüz, daha parlak altın sarısı bir şapkaya ve turuncu-kırmızı yerine sarı borucuklar ile gözeneklere sahiptir. Suillus cavipes de melezle birlikte yetişir, ancak kuru, pullu-keçeli bir şapkası, içi boş bir sapı ve yeşilimsi sarı, ışınsal olarak uzamış gözenekleri vardır. Suillus viscidus melez yaşam alanını ve yüzüğü paylaşır, ancak daha mat grimsi kahverengi bir şapkaya ve grimsi gözeneklere sahiptir. Suillus lakei benzer biçimde pullu kırmızımsı kahverengi bir şapkaya sahiptir, ancak melez yerine yalnızca Duglas göknarı (Pseudotsuga) ile ilişkilidir.",
+        "notes": "Avrupa'nın büyük bölümünde nadirdir ve Çekya ile Polonya dâhil birçok ulusal kırmızı listede tehlike altında olarak yer alır. Meyve gövdeleri tridentokinon, deoksitridentokinon ve tridentorubin dâhil olmak üzere ayırt edici meroterpenoid pigmentler içerir. Laboratuvar taramaları, bu türün özütlerinde seçici trombin inhibe edici aktivite de saptamıştır."
+      },
+      "uk": {
+        "description": "Рідкісний ектомікоризний трубчастий гриб, що трапляється переважно в гірських і субальпійських хвойних лісах Європи, особливо в Альпах, Карпатах та інших вапнякових височинах, а також у штучних насадженнях модрини від Північної й Західної Європи до Євразії.",
+        "cap": "Діаметром 4–12 см (зрідка до 15 см), шапинка спершу напівкуляста із загорнутим краєм, на якому помітні білуваті залишки часткового покривала, згодом розпростирається до широкоопуклої, інколи з низьким центральним горбиком. Поверхня жовто-оранжева до яскраво-оранжевої, іржаво-червоної або корично-бурої, світліша до краю й укрита темнішими червонувато-коричневими притиснутими волокнистими лусочками. У вологу погоду шкірочка стає клейкою до слизуватої, і лусочки розпливаються, тоді як у суху вона блискуча й волокниста; знімається шкірочка переважно біля краю.",
+        "hymenium": "Трубочки завглибшки 5–10 мм (до 12 мм), прирослі або коротко збіжні, жовто-оранжеві до оранжево-червоних, з віком стають іржаво-коричневими. Пори середні або досить широкі, неправильно кутасті й часто витягнуті біля ніжки, того самого кольору, що й трубочки, а з віком або при пошкодженні темнішають до іржаво-коричневих; у молодих плодових тіл вони вкриті білуватим або жовтуватим частковим покривалом. Базидії 4-спорові, майже булавоподібні, розміром 20–25 × 4–6 мкм, а гладкостінні, циліндричні до майже булавоподібних цистиди зібрані пучками.",
+        "stipe": "Щільна, міцна ніжка заввишки 4–11 см і завтовшки 1–2,5 см (зрідка до 3 см), циліндрична або злегка булавоподібна, часто вигнута. Тонке, білувате до жовтуватого, швидко зникаюче кільце від часткового покривала охоплює верхню частину ніжки. Над кільцем поверхня жовта до жовто-оранжевої з тонким сітчастим рисунком, а нижче — оранжево-коричнева до іржаво-коричневої та волокнисто-луската, з білуватими міцеліальними тяжами при основі.",
+        "flesh": "Щільний у молодості й пом'якшуваний у шапинці з віком, м'якуш лимонно-жовтий до блідо-жовтого в шапинці та насиченіший жовтувато-оранжевий до цегляно-коричневого в ніжці, на зрізі повільно набуває блідого оранжево-червонуватого до іржаво-коричневого відтінку. Запах слабкий або невиразний (інколи описується як злегка фруктовий), смак м'який до злегка кислуватого.",
+        "sporePrint": "Споровий порошок оливково-коричневий до корично-бурого. Базидіоспори гладкі, жовтуваті, видовжено-еліпсоїдні до болетоїдно-веретеноподібних, розміром 9–14 × 4–6 мкм (зрідка до 16 мкм завдовжки).",
+        "habitat": "Суворо ектомікоризний вид, пов'язаний із модринами (Larix), особливо на вапнякових ґрунтах у хвойних лісах, на узліссях і в насадженнях модрини, часто серед моху. Плодові тіла з'являються поодиноко або невеликими групами, інколи зростками по два чи три, з червня по листопад, найчастіше між липнем і жовтнем.",
+        "uses": "Їстівний, хоча й скромної кулінарної цінності. Рекомендують лише молоді плодові тіла, причому перед приготуванням слизувату шкірочку з шапинки знімають, а волокнисту ніжку відкидають; як і інші види роду Suillus, у чутливих людей гриб може спричиняти легкий проносний ефект. Оскільки вид рідкісний на більшій частині свого ареалу, бажано залишати його незібраним.",
+        "confusion": "Suillus grevillei також плодоносить під модриною і має кільце, але відрізняється гладшою, яскравішою золотисто-жовтою шапинкою без темніших волокнистих лусочок та жовтими, а не оранжево-червоними трубочками й порами. Suillus cavipes також росте з модриною, але має суху лускато-повстисту шапинку, порожнисту ніжку та зеленувато-жовті, радіально витягнуті пори. Suillus viscidus поділяє місцезростання під модриною і наявність кільця, але має тьмянішу сірувато-коричневу шапинку та сіруваті пори. Suillus lakei має схожу лускату червонувато-коричневу шапинку, однак утворює мікоризу виключно з псевдотсугою (Pseudotsuga), а не з модриною.",
+        "notes": "Рідкісний на більшій частині Європи й занесений як вид під загрозою зникнення до низки національних червоних списків, зокрема в Чехії та Польщі. Плодові тіла містять характерні меротерпеноїдні пігменти, зокрема тридентохінон, дезокситридентохінон і триденторубін. Лабораторні дослідження також виявили селективну тромбін-інгібувальну активність в екстрактах цього виду."
+      },
+      "zh": {
+        "description": "一種不常見的外生菌根牛肝菌，主要分布於歐洲山地與亞高山針葉林，特別是阿爾卑斯山脈、喀爾巴阡山脈及其他鈣質高地，也見於從北歐與西歐延伸至歐亞大陸的引進落葉松人工林中。",
+        "cap": "菌蓋直徑4–12 cm（偶可達15 cm），初期呈半球形，邊緣內捲並附有微白色內菌幕殘餘，之後平展為寬凸形，有時中央具低矮突起。表面呈黃橙色至鮮橙色、鏽紅色或肉桂褐色，向邊緣漸淺，並覆有較深的紅褐色平伏纖維狀鱗片。潮濕天氣時表皮呈黏至膠黏狀且鱗片模糊，乾燥時則具光澤並呈纖維狀；菌蓋表皮主要於邊緣附近可剝離。",
+        "hymenium": "菌管深5–10 mm（可達12 mm），直生至短延生，黃橙色至橙紅色，隨成熟轉為鏽褐色。菌孔中等大小至頗寬，呈不規則多角形，近菌柄處常拉長，顏色與菌管相同，老化或受傷時暗化為鏽褐色；幼嫩子實體的菌孔被微白色至微黃色的內菌幕覆蓋。擔子具4孢子，近棒狀，大小為20–25 × 4–6 µm；囊狀體壁平滑，圓柱形至近棒狀，成叢生長。",
+        "stipe": "菌柄實心而結實，高4–11 cm、粗1–2.5 cm（偶可達3 cm），圓柱形或略呈棒狀，常彎曲。上部具一層由內菌幕形成、微白色至微黃色的薄而易消失的菌環。菌環上方表面呈黃色至黃橙色並具細網紋；下方呈橙褐色至鏽褐色且具纖維狀鱗片，基部有微白色菌絲索。",
+        "flesh": "菌肉幼時結實，隨成熟於菌蓋處變軟；菌蓋內呈檸檬黃色至淡黃色，菌柄內呈較深的黃橙色至磚褐色，切開後緩慢轉為淡橙紅色至鏽褐色。氣味微弱或不明顯（偶被形容為微帶果香），味道溫和至微酸。",
+        "sporePrint": "孢子印呈橄欖褐色至肉桂褐色。擔孢子平滑，微黃色，長橢圓形至牛肝菌型紡錘形，大小為9–14 × 4–6 µm（偶長達16 µm）。",
+        "habitat": "嚴格與落葉松（Larix）形成外生菌根，特別生長於針葉林、林緣及落葉松人工林的鈣質土壤上，常見於苔蘚間。子實體單生或小群生長，偶以兩、三株叢生，發生期為6月至11月，以7月至10月最為常見。",
+        "uses": "可食，但食用價值平平。僅建議採食幼嫩子實體，烹調前應剝除黏滑的菌蓋表皮並棄去纖維質的菌柄；與其他Suillus屬物種一樣，對敏感族群可能具輕微通便作用。由於在分布區大部分地區皆屬稀有，建議保留不採。",
+        "confusion": "Suillus grevillei同樣在落葉松下結實並具菌環，但其菌蓋更平滑、呈較明亮的金黃色且無較深纖維狀鱗片，菌管與菌孔為黃色而非橙紅色。Suillus cavipes亦與落葉松共生，但具乾燥的鱗片絨毛狀菌蓋、中空菌柄，以及呈放射狀拉長的黃綠色菌孔。Suillus viscidus同樣生長於落葉松林並具菌環，但菌蓋呈較暗淡的灰褐色，菌孔呈灰色調。Suillus lakei具相似的紅褐色鱗片狀菌蓋，但僅與黃杉（Pseudotsuga）共生而非落葉松。",
+        "notes": "在歐洲大部分地區皆屬稀有，並被列入包括捷克與波蘭在內的多國國家紅色名錄瀕危類別。其子實體含有獨特的雜萜類色素，包括tridentoquinone、deoxytridentoquinone與tridentorubin。實驗室篩檢亦發現本種萃取物具選擇性凝血酶抑制活性。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Boletus tridentinus",
+        "author": "Bres.",
+        "year": 1881,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Viscipellis tridentina",
+        "author": "(Bres.) Quél.",
+        "year": 1886,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Ixocomus flavus var. tridentinus",
+        "author": "(Bres.) Quél.",
+        "year": 1890,
+        "rank": "variety",
+        "type": "homotypic"
+      },
+      {
+        "name": "Solenia tridentina",
+        "author": "(Bres.) Kuntze",
+        "year": 1898,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Boletopsis tridentina",
+        "author": "(Bres.) Henn.",
+        "year": 1898,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Ixocomus tridentinus",
+        "author": "(Bres.) Bataille",
+        "year": 1910,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Boletinus tridentinus",
+        "author": "(Bres.) Bigeard & H. Guill.",
+        "year": 1913,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Boletus aurantiporus",
+        "author": "J. Howse",
+        "year": 1883,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Suillus aurantiporus",
+        "author": "(J. Howse) Kuntze",
+        "year": 1898,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Boletopsis fulvescens",
+        "author": "Smotl.",
+        "year": 1912,
+        "rank": "species",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
   }
 ];

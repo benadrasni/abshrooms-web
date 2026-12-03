@@ -844,6 +844,9 @@ export const TAXA = {
   Psathyrella: {
     rank: "genus"
   },
+  Candolleomyces: {
+    rank: "genus"
+  },
   Hymenopellis: {
     rank: "genus",
     sk: "sliznačka"
