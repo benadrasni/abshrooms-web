@@ -1366,5 +1366,11 @@ export const TAXA = {
   },
   Lentinus: {
     rank: "genus"
+  },
+  Cyanosporus: {
+    rank: "genus"
+  },
+  Phlebia: {
+    rank: "genus"
   }
 };

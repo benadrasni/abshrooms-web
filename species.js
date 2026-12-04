@@ -300151,5 +300151,3742 @@ export const CATALOG = [
   "reserved": false,
   "id": 299,
   "citation": "International Journal of Medicinal Mushrooms (Redding) 12(1): 88 (2010)"
+},
+{
+  "name": "Lentinus tigrinus",
+  "author": "(Bull.) Fr.",
+  "family": "Polyporaceae",
+  "genus": "Lentinus",
+  "order": "Polyporales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Polyporales",
+    "Polyporaceae",
+    "Lentinus"
+  ],
+  "summary": [
+    "Polyporales",
+    "Polyporaceae",
+    "Lentinus"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "white",
+    "dark"
+  ],
+  "capFrom": 1.0,
+  "capTo": 8.0,
+  "stipeHeightFrom": 2.0,
+  "stipeHeightTo": 4.0,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.5,
+  "fruitingFrom": 5,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "houževnatec tygrovaný",
+    "de": "Getigerter Sägeblättling",
+    "en": "Tiger Sawgill",
+    "et": "tiiger-hammaslehik",
+    "fr": "Lentin tigré",
+    "hu": "Nyár-fagomba",
+    "nl": "Tijgertaaiplaat",
+    "pl": "Twardziak tygrysi",
+    "ru": "Пилолистник тигровый",
+    "sk": "húževnatec tigrovaný",
+    "sl": "tigrasta strnjenka",
+    "sv": "Tigermussling",
+    "zh": "虎皮韧伞"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Getigerter Knäueling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "虎皮香菇",
+      "虎纹香菇"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/lentinus-tigrinus.php",
+      "https://www.mushroomexpert.com/lentinus_tigrinus.html",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=164542",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=164542",
+      "https://api.gbif.org/v1/species/9154166",
+      "https://api.checklistbank.org/dataset/3LR/taxon/3T5XB",
+      "https://www.wikidata.org/wiki/Q1513219",
+      "https://www.inaturalist.org/taxa/351365",
+      "https://www.nahuby.sk/atlas-hub/Lentinus-tigrinus/huzevnatec-tigrovany/houzevnatec-tygrovany/ID1590",
+      "https://fotonet.sk/atlas/fungi_huby/lentinus-tigrinus",
+      "https://www.nahuby.sk/atlas-hub-zoznam-rod?pismeno=L&rod=Lentinus&typ=latin",
+      "https://www.gobe.si/Gobe/LentinusTigrinus",
+      "https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=126138"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Lentinus-tigrinus/huzevnatec-tigrovany/houzevnatec-tygrovany/ID1590",
+      "https://fotonet.sk/atlas/fungi_huby/lentinus-tigrinus",
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "da": [],
+    "de": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "es": [],
+    "et": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [
+      "https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=126138"
+    ],
+    "no": [],
+    "pl": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Lentinus-tigrinus/huzevnatec-tigrovany/houzevnatec-tygrovany/ID1590",
+      "https://fotonet.sk/atlas/fungi_huby/lentinus-tigrinus"
+    ],
+    "sl": [
+      "https://www.gobe.si/Gobe/LentinusTigrinus"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q1513219"
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Grok Imagine)",
+    "license": "not stated",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_1.webp",
+      "author": "Caroline Quinn",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/385285185/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_2.webp",
+      "author": "Jamie O'Neill",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/231847918/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_3.webp",
+      "author": "Jamie O'Neill",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/231847923/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_4.webp",
+      "author": "Virn Stothers",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/527746862/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_5.webp",
+      "author": "Dimitǎr Boevski",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/255122317/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus@1600.webp",
+      "author": "Adrian Benko (Grok Imagine)",
+      "license": "not stated",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Supplied Grok Imagine plate, typified source /workspace/jobs/Lentinus_tigrinus/plate_source/Lentinus_tigrinus_grok_imagine.jpg, 864×1152 RGB JPEG, 317628 bytes, SHA-256 48197ee95d9af8760d3815d7c41c5f3a2ebe5258621fd12be72c6cd4c29343f6, Exif Orientation none, already on a paper background, signed “Grok Imagine”. The art interior was not regenerated or repainted. typified rightmost signature ink on that source is about 49 px from the right edge; a visual typify of a 3× zoom with a line at the official 48 px right trim shows that the final “e” of Imagine would be clipped by a centred 48 px left-and-right trim. A paper-only margin of 32 px on the right and 48 px on the bottom was added, using typified source-edge-median paper RGB (238, 221, 192), giving 896×1200 (SHA-256 98c9c79c96952c6dcbcc5794327f41117d5fbafbb2b7d7ed42ac58c0a8c94297) so that a centred 48 px trim (896−96=800 × 1200, exact 2:3) leaves the signature unclipped. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c), trimPxPerSide 48, artScale 2.0 (2× upscale softness disclosed). Anatomy accepted after the official 1600 multiply: a detached gill-underside view of a funnel-shaped fruit body in the upper left; a vertical section in the upper right; and, in the lower centre, three scaly-capped fruit bodies on a bare branch. Generous empty margins; no title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten “Grok Imagine” signature is clearly inset in the bottom-right corner and is not clipped by the 48 px trim. Official plate@1600 SHA-256 b9e3483581d075ae3a86e32586fee1fdcdb7b0c15d63b9723b8b121e0f9094f2; plate@400 SHA-256 68ad713d56dd2554d33c562f330edd23c31becd11b5a7e6dff6318a77b30a984. plateCredit author “Adrian Benko (Grok Imagine)”; license “not stated”, matching the typified live Leucocoprinus birnbaumii and Lentinus brumalis plate credit license, because no official Grok Imagine license string is sourced."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_1.webp",
+      "author": "Caroline Quinn",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/385285185/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_2.webp",
+      "author": "Jamie O'Neill",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/231847918/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_3.webp",
+      "author": "Jamie O'Neill",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/231847923/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_4.webp",
+      "author": "Virn Stothers",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/527746862/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Polyporales/Polyporaceae/Lentinus_tigrinus/Lentinus_tigrinus_5.webp",
+      "author": "Dimitǎr Boevski",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/255122317/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "Lentinus tigrinus فطر صغير قاسٍ ذو صفائح، تزين قبعته البيضاء المائلة إلى الكريم قشور بنية داكنة شعاعية تذكّر بجلد النمر. ينمو في مجموعات على خشب الأشجار العريضة الأوراق المشبع بالماء، ولا سيما الصفصاف والحور في غابات السهول الفيضية والضفاف.",
+      "cap": "القبعة قطرها 1–8 سم، محدبة أولاً ومسرّة في الوسط، ثم قمعية عميقة؛ بيضاء مائلة أو كريمية أو مغرة شاحبة، مغطاة بكثافة بقشور دقيقة مطفية بنية إلى شبه سوداء شعاعية، أكثفها في الوسط وأقلها نحو الحافة المنطوية غالباً.",
+      "hymenium": "الصفائح متراصة، بيضاء إلى مصفرة ونازلة على الساق؛ الحافة مسننة أو منشاريّة بوضوح.",
+      "stipe": "الساق طولها 2–4 سم وسُمكها 2–5 مم، مركزية أو مائلة قليلاً، كثيراً ما تضيق نحو القاعدة وأحياناً منحنية؛ بيضاء مائلة، على الأقل في الشباب بقشور بنية كالتي على القبعة، ومع نطاق حلقي رقيق قصير العمر يزول سريعاً.",
+      "flesh": "اللحم أبيض أو مصفر، متماسك وقاسٍ جداً أو جلدي؛ الرائحة ضعيفة فاكهية أو غير مميزة، والطعم خفيف.",
+      "sporePrint": "مسحوق الأبواغ أبيض.",
+      "habitat": "رمّي على خشب عريض الأوراق مشبع ومتعفن، ولا سيما الصفصاف والحور في غابات السهول الفيضية وضفاف الأنهار والمناطق المعرّضة للفيضان؛ عادة في مجموعات. في أوروبا تظهر الأجسام الثمرية أساساً من مايو إلى نوفمبر. تختلف المصادر في الموسم الدقيق: First Nature يذكر الصيف والخريف في بريطانيا، وMushroomExpert الربيع إلى الخريف، وnahuby.sk فبراير إلى نوفمبر مع ذروة في مايو، وgobe.si مايو إلى نوفمبر مع ذروة ربيعية وخريفية.",
+      "uses": "غير صالح للأكل. اللحم قاسٍ وجلدي. تذكر بعض المصادر أن الأجسام الثمرية الفتية جداً تؤكل في بعض النواحي، لكن الأدبيات الأوروبية العامة تعدّ النوع غير صالح للأكل.",
+      "confusion": "Neolentinus lepideus عادة أكبر، بقشور أخشن وحلقة أدوم، وينمو عادة على خشب الصنوبريات أو الخشب المعالَج، لا في جماعات الصفصاف والحور الرطبة. يفتقر Pleurotus ostreatus وPleurotus dryinus إلى القشور النمرية الداكنة الشعاعية وحواف الصفائح المنشارية المميزة لـ L. tigrinus؛ وP. dryinus أكبر فضلاً عن ذلك وله بقايا غشاء لبادية. قد يكوّن Cerioporus squamosus على خشب عريض الأوراق قبعات شاحبة قشرية، أحياناً قمعية، لكنه يملك مساماً بدل الصفائح وقاعدة ساق سوداء وهو أكبر بكثير. Lentinus brumalis نوع شتوي-ربيعي ذو مسام، وقبعة بنية دقيقة التطاقع بلا قشور نمرية.",
+      "notes": "رغم أن له صفائح، فإنه ينتمي إلى فصيلة Polyporaceae. تذكر الأدبيات شكلاً إجهاضياً شمال أمريكي بصفائح مشوّهة؛ أما الفطر الأوروبي فصفائحه طبيعية.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Lentinus tigrinus е малка, жилава, пластична гъба, чиято белезникава до кремава шапка е украсена с тъмнокафяви радиални люспи, наподобяващи тигрова кожа. Расте на туфи върху напоена широколистна дървесина, особено върби и тополи в заливни и крайречни гори.",
+      "cap": "Шапката е 1–8 cm в диаметър, отначало изпъкнала и пъпковидна в средата, по-късно дълбоко фуниевидна; белезникава, кремава или бледоохрова, гъсто покрита с дребни матови кафяви до почти черни радиални люспи, най-гъсти в средата и по-редки към често подвития ръб.",
+      "hymenium": "Пластинките са гъсти, бели до жълтеникави и низходящи по пънчето; ръбът е ясно назъбен или назъбено-триончест.",
+      "stipe": "Пънчето е 2–4 cm дълго и 2–5 mm дебело, централно или леко ексцентрично, често стеснено към основата и понякога извито; белезникаво, поне в младост с кафяви люспи като на шапката, и с тънка краткотрайна пръстенна зона, която скоро изчезва.",
+      "flesh": "Месото е бяло или жълтеникаво, твърдо и много жилаво или кожесто; мирисът слабо плодов или неизразен, вкусът мек.",
+      "sporePrint": "Споровият прах е бял.",
+      "habitat": "Сапротроф върху напоена, гниеща широколистна дървесина, особено върби и тополи в заливни гори, по речни брегове и в заливаеми участъци; обикновено на туфи. В Европа плододава главно от май до ноември. Източниците се разминават за точния сезон: First Nature посочва лято и есен във Великобритания, MushroomExpert пролет до есен, nahuby.sk февруари до ноември с връх през май, а gobe.si май до ноември с пролетен и есенен връх.",
+      "uses": "Неядлива. Месото е жилаво и кожесто. Някои източници отбелязват, че много млади плодни тела на места се ядат, но общата европейска литература посочва вида като неядлив.",
+      "confusion": "Neolentinus lepideus обикновено е по-едър, има по-груби люспи, по-траен пръстен и типично расте върху иглолистна или импрегнирана дървесина, а не във влажни върбово-тополови насаждения. Pleurotus ostreatus и Pleurotus dryinus нямат тъмните радиални тигрови люспи и триончестия ръб на пластинките, характерни за L. tigrinus; P. dryinus освен това е по-едър и има плъстени остатъци от було. Cerioporus squamosus върху широколистна дървесина може да образува бледи люспести, понякога фуниевидни шапки, но има тръбички вместо пластинки, черна основа на пънчето и е много по-едър. Lentinus brumalis е зимно-пролетен вид с тръбички, тънко зонирана кафява шапка и без тигрови люспи.",
+      "notes": "Макар да има пластинки, принадлежи към семейство Polyporaceae. В литературата се споменава северноамериканска абортивна форма с обезобразени пластинки; европейската гъба има нормални пластинки.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Lentinus tigrinus je malá, tuhá, lupenatá houba, jejíž bělavý až krémový klobouk zdobí tmavě hnědé paprsčité šupiny, které připomínají tygří srst. Roste ve shlucích na podmáčeném dřevě listnáčů, zejména vrb a topolů v lužních a pobřežních lesích.",
+      "cap": "Klobouk má 1–8 cm v průměru, zprvu vypouklý a uprostřed pupkovitý, později hluboce nálevkovitý; bělavý, krémový nebo bledě okrový, hustě pokrytý drobnými matnými hnědými až téměř černými paprsčitými šupinami, které jsou nejhustší uprostřed a směrem k často podvinutému okraji řídnou.",
+      "hymenium": "Lupeny jsou husté, bílé až nažloutlé, sbíhají na třeň; ostří je zřetelně zoubkaté nebo pilovité.",
+      "stipe": "Třeň je 2–4 cm dlouhý a 2–5 mm tlustý, centrální nebo mírně výstředný, často k bázi zúžený a někdy zahnutý; bělavý, alespoň za mlada s hnědými šupinami jako na klobouku, a s tenkou, krátkodobou prstenovou zónou, která brzy mizí.",
+      "flesh": "Dužnina je bílá nebo nažloutlá, pevná a velmi tuhá nebo kožovitá; vůně slabě ovocná nebo nevýrazná, chuť mírná.",
+      "sporePrint": "Výtrusný prach je bílý.",
+      "habitat": "Saprotrofní na podmáčeném tlejícím dřevě listnáčů, zejména vrb a topolů v lužních lesích, na březích řek a v zaplavovaných oblastech; obvykle ve shlucích. V Evropě plodí především od května do listopadu. Zdroje se v přesném období rozcházejí: First Nature uvádí léto a podzim v Británii, MushroomExpert jaro až podzim, nahuby.sk únor až listopad s vrcholem v květnu a gobe.si květen až listopad s jarním a podzimním vrcholem.",
+      "uses": "Nejedlá. Dužnina je tuhá a kožovitá. Některé zdroje uvádějí, že velmi mladé plodnice se v některých krajích jedí, ale obecná evropská literatura druh uvádí jako nejedlý.",
+      "confusion": "Neolentinus lepideus bývá větší, má hrubší šupiny, trvalejší prsten a typicky roste na dřevě jehličnanů nebo na impregnovaném dřevu, nikoli ve vlhkých vrbových a topolových porostech. Pleurotus ostreatus a Pleurotus dryinus postrádají tmavé paprsčité tygří šupiny i pilovité ostří lupenů typické pro L. tigrinus; P. dryinus je navíc větší a má plstnaté zbytky vela. Cerioporus squamosus může na dřevě listnáčů tvořit bledé šupinatě, někdy nálevkovité klobouky, ale má rourky místo lupenů, černou bázi třeně a je mnohem větší. Lentinus brumalis je zimní až jarní druh s rourkami, tence pásovaným hnědým kloboukem a bez tygřích šupin.",
+      "notes": "Ačkoli má lupeny, patří do čeledi chorošovitých (Polyporaceae). V literatuře je uváděna severoamerická abortivní forma se znetvořenými lupeny; evropská houba má lupeny normální.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Lentinus-tigrinus/huzevnatec-tigrovany/houzevnatec-tygrovany/ID1590",
+        "https://fotonet.sk/atlas/fungi_huby/lentinus-tigrinus",
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "houževnatec tygrovaný"
+    },
+    "da": {
+      "description": "Lentinus tigrinus er en lille, sej, lamelbærende svamp, hvis hvidlige til cremefarvede hat er prydet af mørkebrune, radiale skæl, der minder om en tigerpels. Den vokser i knipper på gennemvædet løvtræ, især pile og poppel i flodskove og langs bredder.",
+      "cap": "Hatten er 1–8 cm i diameter, først hvælvet og navlet i midten, senere dybt tragtformet; hvidlig, cremefarvet eller blegokra, tæt dækket af fine, matte, brune til næsten sorte, radiale skæl, der er tættest i midten og bliver spredttere hen imod den ofte indrullede rand.",
+      "hymenium": "Lamellerne er tætte, hvide til gullige og løber ned ad stokken; æggen er tydeligt tandet eller savtakket.",
+      "stipe": "Stokken er 2–4 cm lang og 2–5 mm tyk, central eller lidt excentrisk, ofte indsnævret mod basis og undertiden bøjet; hvidlig, i hvert fald ung med brune skæl som på hatten, og med en tynd, kortlivet ringzone, der snart forsvinder.",
+      "flesh": "Kødet er hvidt eller gulligt, fast og meget sejt eller læderagtigt; lugten svagt frugtagtig eller ubetydelig, smagen mild.",
+      "sporePrint": "Sporeaftrykket er hvidt.",
+      "habitat": "Saprotrof på gennemvædet, rådnent løvtræ, især pile og poppel i flodskove, langs flodbredder og i oversvømmelsesområder; sædvanligvis i knipper. I Europa frugter den især fra maj til november. Kilderne er uenige om den nøjagtige sæson: First Nature angiver sommer og efterår i Storbritannien, MushroomExpert forår til efterår, nahuby.sk februar til november med maksimum i maj, og gobe.si maj til november med et forårs- og efterårsmaksimum.",
+      "uses": "Uspiselig. Kødet er sejt og læderagtigt. Nogle kilder nævner, at meget unge frugtlegemer spises i visse egne, men den almindelige europæiske litteratur angiver arten som uspiselig.",
+      "confusion": "Neolentinus lepideus er sædvanligvis større, har grovere skæl, en mere vedvarende ring og vokser typisk på nåletræ eller imprægneret træ, ikke i fugtige pile- og poppelbevoksninger. Pleurotus ostreatus og Pleurotus dryinus mangler de mørke, radiale tigerskæl og de savtakkede lamelæg, der kendetegner L. tigrinus; P. dryinus er desuden større og har filtet velumrester. Cerioporus squamosus kan på løvtræ danne blege, skællede, undertiden tragtformede hatte, men har rør i stedet for lameller, en sort stokfod og er meget større. Lentinus brumalis er en vinter- til forårsart med rør, en fint zoneret brun hat og uden tigerskæl.",
+      "notes": "Selvom den har lameller, hører den til familien Polyporaceae. I litteraturen omtales en nordamerikansk abortiv form med misdannede lameller; den europæiske svamp har normale lameller.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "de": {
+      "description": "Lentinus tigrinus ist ein kleiner, zäher, lamellentragender Pilz, dessen weißlicher bis cremefarbener Hut mit dunkelbraunen, strahlenförmigen Schuppen besetzt ist, die an ein Tigerfell erinnern. Er wächst büschelig auf durchnässtem Laubholz, vor allem an Weiden und Pappeln in Auen- und Uferwäldern.",
+      "cap": "Der Hut misst 1–8 cm im Durchmesser, ist zuerst gewölbt und in der Mitte genabelt, später tief trichterförmig; weißlich, cremefarben oder blassocker, dicht besetzt mit feinen, matten, braunen bis fast schwarzen, strahlenförmigen Schuppen, die in der Mitte am dichtesten stehen und zum oft eingerollten Rand hin spärlicher werden.",
+      "hymenium": "Die Lamellen stehen dicht, sind weiß bis gelblich und laufen am Stiel herab; die Schneide ist deutlich gezähnelt oder gesägt.",
+      "stipe": "Der Stiel ist 2–4 cm lang und 2–5 mm dick, zentral oder leicht exzentrisch, oft zur Basis hin verjüngt und gelegentlich gebogen; weißlich, zumindest jung mit braunen Schuppen wie auf dem Hut, und mit einer dünnen, kurzlebigen Ringzone, die bald verschwindet.",
+      "flesh": "Das Fleisch ist weiß oder gelblich, fest und sehr zäh oder lederartig; der Geruch schwach fruchtig oder unauffällig, der Geschmack mild.",
+      "sporePrint": "Das Sporenpulver ist weiß.",
+      "habitat": "Saprotroph auf durchnässtem, verrottendem Laubholz, vor allem an Weiden und Pappeln in Auenwäldern, an Flussufern und in Überschwemmungsgebieten; gewöhnlich in Büscheln. In Europa erscheinen die Fruchtkörper vor allem von Mai bis November. Die Quellen weichen in der genauen Saison voneinander ab: First Nature nennt Sommer und Herbst in Großbritannien, MushroomExpert Frühling bis Herbst, nahuby.sk Februar bis November mit einem Höhepunkt im Mai und gobe.si Mai bis November mit einem Frühjahrs- und Herbstgipfel.",
+      "uses": "Ungenießbar. Das Fleisch ist zäh und lederartig. Einige Quellen erwähnen, dass sehr junge Fruchtkörper in manchen Gegenden gegessen werden, die allgemeine europäische Literatur führt die Art jedoch als ungenießbar.",
+      "confusion": "Neolentinus lepideus ist gewöhnlich größer, hat gröbere Schuppen, einen beständigeren Ring und wächst typischerweise auf Nadelholz oder imprägniertem Holz, nicht in feuchten Weiden- und Pappelbeständen. Pleurotus ostreatus und Pleurotus dryinus fehlen die dunklen, strahlenförmigen Tigerschuppen und die gesägten Lamellenschneiden, die L. tigrinus kennzeichnen; P. dryinus ist außerdem größer und hat filzige Velumreste. Cerioporus squamosus kann auf Laubholz blasse, schuppige, bisweilen trichterförmige Hüte bilden, hat aber Röhren statt Lamellen, eine schwarze Stielbasis und ist deutlich größer. Lentinus brumalis ist eine winter- bis frühjahrsfruchtende Art mit Röhren, einem fein gezonten braunen Hut und ohne Tigerschuppen.",
+      "notes": "Obwohl er Lamellen besitzt, gehört er zur Familie der Stielporlingsverwandten (Polyporaceae). In der Literatur wird eine nordamerikanische abortive Form mit missgebildeten Lamellen genannt; der europäische Pilz hat normale Lamellen.",
+      "names": [
+        "Getigerter Knäueling"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "Getigerter Sägeblättling"
+    },
+    "en": {
+      "description": "Lentinus tigrinus is a small, tough, gilled polypore whose whitish to buff cap is marked with dark brown radial scales, like a tiger's coat. It grows in clusters on waterlogged hardwood, especially willow and poplar in riverine and floodplain woodland.",
+      "cap": "1–8 cm across, at first convex and navel-like, becoming deeply funnel-shaped; whitish, buff or pale tan, densely covered with small matt brown to almost black radial scales that are thickest at the centre and thinner toward the often inrolled margin.",
+      "hymenium": "Gills crowded, white to yellowish, running down the stem; the edges are distinctly toothed or serrate, like a saw.",
+      "stipe": "2–4 cm long and 2–5 mm thick, central or slightly off-centre, often tapered toward the base and sometimes curved; whitish, with brown scales like those on the cap, at least when young, and with a thin, short-lived ring zone that soon disappears.",
+      "flesh": "White or yellowish, firm and very tough or leathery; odour faint and fruity or not distinctive, taste mild.",
+      "sporePrint": "White.",
+      "habitat": "Saprobic on waterlogged rotting wood of deciduous trees, especially willows and poplars in carr, riverbanks and floodplains; usually in clusters. In Europe it fruits mainly from May to November. Sources disagree on the exact season: First Nature gives summer and autumn in Britain, MushroomExpert gives spring through fall, nahuby.sk gives February to November with a peak in May, and gobe.si gives May to November with spring and autumn peaks.",
+      "uses": "Inedible. The flesh is tough and leathery. Some sources note that very young fruit bodies are eaten in some regions, but general European treatments list the species as inedible.",
+      "confusion": "Neolentinus lepideus is usually larger, has coarser scales, a more persistent ring, and typically grows on conifer wood or treated timber rather than in wet willow or poplar woodland. Pleurotus ostreatus and Pleurotus dryinus lack the dark radial tiger scales and the saw-toothed gill edges of L. tigrinus; P. dryinus is also larger, with felty velar remnants. Cerioporus squamosus can form pale scaly, sometimes funnel-shaped caps on hardwood, but it has pores rather than gills and a black stem base, and it is much larger. Lentinus brumalis is a winter to spring pore-bearing species with a thinly zoned brown cap and no tiger scales.",
+      "notes": "Although it has gills, it belongs in the polypore family Polyporaceae. A North American abortive form with malformed gills is reported in the literature; the European fungus has normal gills.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/lentinus-tigrinus.php",
+        "https://www.mushroomexpert.com/lentinus_tigrinus.html",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=164542",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=164542",
+        "https://api.gbif.org/v1/species/9154166",
+        "https://api.checklistbank.org/dataset/3LR/taxon/3T5XB",
+        "https://www.wikidata.org/wiki/Q1513219",
+        "https://www.inaturalist.org/taxa/351365",
+        "https://www.nahuby.sk/atlas-hub/Lentinus-tigrinus/huzevnatec-tigrovany/houzevnatec-tygrovany/ID1590",
+        "https://fotonet.sk/atlas/fungi_huby/lentinus-tigrinus",
+        "https://www.nahuby.sk/atlas-hub-zoznam-rod?pismeno=L&rod=Lentinus&typ=latin",
+        "https://www.gobe.si/Gobe/LentinusTigrinus",
+        "https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=126138"
+      ],
+      "label": "Tiger Sawgill"
+    },
+    "es": {
+      "description": "Lentinus tigrinus es un hongo pequeño, correoso y laminado, cuyo sombrero blanquecino o crema está ornamentado con escamas pardo oscuras, radiales, que recuerdan a una piel de tigre. Crece en racimos sobre madera de frondosas empapada, especialmente sauces y álamos en bosques de ribera y llanuras de inundación.",
+      "cap": "El sombrero mide 1–8 cm de diámetro, primero convexo y umbilicado en el centro, después profundamente infundibuliforme; blanquecino, crema u ocre pálido, densamente cubierto de pequeñas escamas mates, pardas a casi negras, radiales, más densas en el centro y más dispersas hacia el margen a menudo enrollado.",
+      "hymenium": "Las láminas son apretadas, blancas a amarillentas y decurrentes sobre el pie; el filo está claramente denticulado o aserrado.",
+      "stipe": "El pie mide 2–4 cm de largo y 2–5 mm de grosor, central o ligeramente excéntrico, a menudo atenuado hacia la base y a veces curvado; blanquecino, al menos de joven con escamas pardas como las del sombrero, y con una delgada zona anular efímera que pronto desaparece.",
+      "flesh": "La carne es blanca o amarillenta, firme y muy correosa o correosa-coriácea; el olor es débilmente afrutado o poco marcado, el sabor suave.",
+      "sporePrint": "La esporada es blanca.",
+      "habitat": "Saprotrófo sobre madera de frondosas empapada y en descomposición, especialmente sauces y álamos en bosques de ribera, orillas de ríos y zonas inundables; habitualmente en racimos. En Europa fructifica sobre todo de mayo a noviembre. Las fuentes discrepan sobre la estación exacta: First Nature indica verano y otoño en Gran Bretaña, MushroomExpert primavera a otoño, nahuby.sk febrero a noviembre con un máximo en mayo, y gobe.si mayo a noviembre con un máximo primaveral y otoñal.",
+      "uses": "No comestible. La carne es correosa y coriácea. Algunas fuentes indican que los cuerpos fructíferos muy jóvenes se comen en algunas regiones, pero la literatura europea general considera la especie no comestible.",
+      "confusion": "Neolentinus lepideus suele ser mayor, tiene escamas más gruesas, un anillo más persistente y crece típicamente en madera de coníferas o en madera tratada, no en sotos húmedos de sauces y álamos. Pleurotus ostreatus y Pleurotus dryinus carecen de las escamas tigradas oscuras, radiales, y de los filos aserrados de las láminas propios de L. tigrinus; P. dryinus es además mayor y tiene restos feltrados de velo. Cerioporus squamosus puede formar en madera de frondosas sombreros pálidos, escamosos, a veces infundibuliformes, pero tiene poros en lugar de láminas, una base del pie negra y es mucho mayor. Lentinus brumalis es una especie de invierno a primavera con poros, sombrero pardo finamente zonado y sin escamas tigradas.",
+      "notes": "Aunque tiene láminas, pertenece a la familia Polyporaceae. En la literatura se menciona una forma abortiva norteamericana con láminas deformadas; el hongo europeo tiene láminas normales.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Lentinus tigrinus on väike, sitke, eosleheline seen, mille valkjat kuni kreemikat kübarat kaunistavad tumepruunid radiaalsed soomused, mis meenutavad tiigrinaha. Ta kasvab kimpudena läbimärjal lehtpuul, eriti pajudel ja pappelitel lammimetsades ja kaldavööndis.",
+      "cap": "Kübar on 1–8 cm läbimõõdus, algul kumer ja keskel nabajas, hiljem sügavalt lehterjas; valkjas, kreemikas või kahvatuookerne, tihedalt kaetud peente, matimate, pruunide kuni peaaegu mustade radiaalsete soomustega, mis on kõige tihedamad keskel ja hõrenevad sageli sissepööratud serva suunas.",
+      "hymenium": "Eoslehekesed on tihedad, valged kuni kollakad ja laskuvad mööda jalgamoodust; tera on selgelt hambuline või saagjas.",
+      "stipe": "Jalg on 2–4 cm pikk ja 2–5 mm jäme, keskne või veidi ekstsentriline, sageli aluse suunas ahenev ja vahel kõverdunud; valkjas, vähemalt noorena pruunide soomustega nagu kübaral, ning õhukese, lühiealise rõngastsooniga, mis peagi kaob.",
+      "flesh": "Liha on valge või kollakas, kindel ja väga sitke või nahkjas; lõhn nõrgalt viljaline või väheiseloomuline, maitse mahe.",
+      "sporePrint": "Eospulber on valge.",
+      "habitat": "Saprotroof läbimärjal, kõduneval lehtpuul, eriti pajudel ja pappelitel lammimetsades, jõeäärtes ja üleujutusaladel; tavaliselt kimpudena. Euroopas viljakehad ilmuvad peamiselt maist novembrini. Allikad erinevad täpse hooaja osas: First Nature nimetab suve ja sügist Suurbritannias, MushroomExpert kevadest sügiseni, nahuby.sk veebruarist novembrini tipuga mais ning gobe.si maist novembrini kevad- ja sügistipuga.",
+      "uses": "Mittesöödav. Liha on sitke ja nahkjas. Mõned allikad mainivad, et väga noori viljakehi süüakse mõnel maal, kuid üldine Euroopa kirjandus märgib liiki mittesöödavaks.",
+      "confusion": "Neolentinus lepideus on tavaliselt suurem, tal on jämedamad soomused, püsivam rõngas ning ta kasvab tüüpiliselt okaspuul või immutatud puidul, mitte niisketes paju- ja pappelkooslustes. Pleurotus ostreatus ja Pleurotus dryinus ei oma L. tigrinusele omaseid tumedaid radiaalseid tiigrisoome ega saagjaid eoslehiste teri; P. dryinus on peale selle suurem ja tal on viltjad kattejäänused. Cerioporus squamosus võib lehtpuul moodustada kahvatuid, soomuselisi, vahel lehterjaid kübaraid, kuid tal on torukesed eoslehiste asemel, must jalalaba ja ta on tunduvalt suurem. Lentinus brumalis on talve-kevadine liik torukestega, peenelt vöödilise pruuni kübaraga ja ilma tiigrisoomusteta.",
+      "notes": "Kuigi tal on eoslehekesed, kuulub ta sugukonda Polyporaceae. Kirjanduses on mainitud Põhja-Ameerika abortiivset vormi moonutatud eoslehekestega; Euroopa seenel on tavalised eoslehekesed.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "tiiger-hammaslehik"
+    },
+    "fa": {
+      "description": "Lentinus tigrinus قارچی کوچک، سفت و تیغه‌دار است که کلاهک سفید مایل به کرم آن با فلس‌های قهوه‌ای تیره شعاعی، یادآور پوست ببر، آراسته شده است. به‌صورت دسته‌ای روی چوب پهن‌برگ خیس، به‌ویژه بید و صنوبر در جنگل‌های سیلابی و کرانه‌ای می‌روید.",
+      "cap": "کلاهک ۱–۸ سانتی‌متر قطر دارد، نخست محدب و در مرکز ناف‌مانند، سپس عمیقاً قیفی؛ سفید مایل، کرم یا اُکر کم‌رنگ، پوشیده از فلس‌های ریز مات قهوه‌ای تا تقریباً سیاه شعاعی که در مرکز متراکم‌ترند و به‌سوی حاشیهٔ غالباً پیچ‌خورده تنک‌تر می‌شوند.",
+      "hymenium": "تیغه‌ها متراکم، سفید تا زردفام و پایین‌رونده روی پایه؛ لبه به‌روشنی دندانه‌دار یا ارّه‌ای است.",
+      "stipe": "پایه ۲–۴ سانتی‌متر طول و ۲–۵ میلی‌متر قطر دارد، مرکزی یا کمی خارج از مرکز، غالباً به‌سوی قاعده باریک و گاه خمیده؛ سفید مایل، دست‌کم در جوانی با فلس‌های قهوه‌ای مانند کلاهک، و با نوار حلقوی نازک و کوتاه‌عمر که زود ناپدید می‌شود.",
+      "flesh": "گوشت سفید یا زردفام، سفت و بسیار سخت یا چرمی است؛ بو ضعیف میوه‌ای یا نامشخص، طعم ملایم.",
+      "sporePrint": "گردهٔ هاگ سفید است.",
+      "habitat": "ساپروتروف روی چوب پهن‌برگ خیس و پوسیده، به‌ویژه بید و صنوبر در جنگل‌های سیلابی، کرانهٔ رودها و پهنه‌های سیل‌گیر؛ معمولاً دسته‌ای. در اروپا اندام‌های بارده عمدتاً از مه تا نوامبر ظاهر می‌شوند. منابع در فصل دقیق اختلاف دارند: First Nature تابستان و پاییز را در بریتانیا، MushroomExpert بهار تا پاییز، nahuby.sk فوریه تا نوامبر با اوج در مه، و gobe.si مه تا نوامبر با اوج بهاری و پاییزی ذکر می‌کنند.",
+      "uses": "غیرخوراکی. گوشت سفت و چرمی است. برخی منابع می‌گویند اندام‌های بارده بسیار جوان در برخی جاها خورده می‌شوند، اما ادبیات عمومی اروپایی گونه را غیرخوراکی می‌داند.",
+      "confusion": "Neolentinus lepideus معمولاً بزرگ‌تر است، فلس‌های درشت‌تر و حلقه پایدارتری دارد و معمولاً روی چوب سوزنی‌برگ یا چوب اشباع‌شده می‌روید، نه در توده‌های مرطوب بید و صنوبر. Pleurotus ostreatus و Pleurotus dryinus فاقد فلس‌های ببری تیرهٔ شعاعی و لبه‌های ارّه‌ای تیغه ویژهٔ L. tigrinus هستند؛ P. dryinus افزون بر این بزرگ‌تر است و بقایای نمدی پرده دارد. Cerioporus squamosus ممکن است روی چوب پهن‌برگ کلاهک‌های رنگ‌پریده، فلس‌دار و گاه قیفی بسازد، اما به‌جای تیغه منفذ دارد، قاعدهٔ پایه سیاه است و بسیار بزرگ‌تر است. Lentinus brumalis گونهٔ زمستان تا بهار با منفذ، کلاهک قهوه‌ای باریک‌نوار و بدون فلس ببری است.",
+      "notes": "اگرچه تیغه دارد، به تیرهٔ Polyporaceae تعلق دارد. در ادبیات شکل سقطی آمریکای شمالی با تیغه‌های بدشکل ذکر شده؛ قارچ اروپایی تیغه‌های عادی دارد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Lentinus tigrinus on pieni, sitkeä, helttainen sieni, jonka valkeahkoa tai kermanväristä lakkia koristavat tummanruskeat, säteittäiset suomut, jotka muistuttavat tiikerin turkkia. Se kasvaa kimppuina märällä lehtipuulla, etenkin pajuilla ja poppeleilla tulvametsissä ja rannoilla.",
+      "cap": "Lakki on 1–8 cm leveä, aluksi kupera ja keskeltä napanmuotoinen, myöhemmin syvänsuppiloinen; valkeahko, kermanvärinen tai vaaleanokrainen, tiheästi pienten, himmeiden, ruskeiden tai lähes mustien säteittäisten suomujen peitossa; suomut ovat tiheimmät keskellä ja harvenevat usein sisäänkiertyvää reunaa kohti.",
+      "hymenium": "Heltat ovat tiheät, valkoiset tai kellertävät ja jatkuvat jalkaan; terä on selvästi sahalaitainen tai hampainen.",
+      "stipe": "Jalka on 2–4 cm pitkä ja 2–5 mm paksu, keskeinen tai hieman epäkeskinen, usein tyveä kohti kapeneva ja toisinaan taipunut; valkeahko, ainakin nuorena ruskeiden suomujen peitossa kuten lakissa, ja siinä on ohut, lyhytikäinen rengasvyöhyke, joka pian katoaa.",
+      "flesh": "Malto on valkoinen tai kellertävä, kiinteä ja hyvin sitkeä tai nahkamainen; tuoksu heikosti hedelmäinen tai merkityksetön, maku mieto.",
+      "sporePrint": "Itiöpöly on valkoista.",
+      "habitat": "Lahottaja märällä, lahoavalla lehtipuulla, etenkin pajuilla ja poppeleilla tulvametsissä, jokivarsilla ja tulva-alueilla; tavallisesti kimppuina. Euroopassa itiöemät ilmestyvät pääasiassa toukokuusta marraskuuhun. Lähteet eroavat tarkasta kaudesta: First Nature ilmoittaa kesän ja syksyn Britanniassa, MushroomExpert kevään syksyyn, nahuby.sk helmikuun marraskuuhun huippuna toukokuu, ja gobe.si toukokuun marraskuuhun kevät- ja syksyhuipuin.",
+      "uses": "Syötäväksi kelpaamaton. Malto on sitkeää ja nahkamaista. Joidenkin lähteiden mukaan hyvin nuoria itiöemiä syödään joillakin seuduilla, mutta yleinen eurooppalainen kirjallisuus pitää lajia syötäväksi kelpaamattomana.",
+      "confusion": "Neolentinus lepideus on tavallisesti suurempi, sillä on karkeammat suomut, kestävämpi rengas, ja se kasvaa tyypillisesti havupuulla tai kyllästetyllä puulla, ei kosteissa paju- ja poppelikasvustoissa. Pleurotus ostreatus ja Pleurotus dryinus: näiltä puuttuvat L. tigrinukselle tyypilliset tummat säteittäiset tiikerisuomut ja sahalaitaiset helttojen terät; P. dryinus on lisäksi suurempi ja sillä on huopaisia suojusjäänteitä. Cerioporus squamosus voi lehtipuulla muodostaa vaaleita, suomuisia, toisinaan suppilomaisia lakkeja, mutta sillä on pillit helttojen sijaan, musta jalan tyvi ja se on huomattavasti suurempi. Lentinus brumalis on talvi–kevätlaji, jolla on pillit, hienosti vyöhykkeinen ruskea lakki eikä tiikerisuomuja.",
+      "notes": "Vaikka sillä on helttoja, se kuuluu heimoon Polyporaceae. Kirjallisuudessa mainitaan pohjoisamerikkalainen abortiivinen muoto, jonka heltat ovat epämuodostuneet; eurooppalaisella sienellä heltat ovat normaalit.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fr": {
+      "description": "Lentinus tigrinus est un petit champignon coriace à lames, dont le chapeau blanchâtre à crème est orné d’écailles brunes foncées, rayonnantes, qui évoquent une robe de tigre. Il pousse en touffes sur le bois feuillu gorgé d’eau, surtout les saules et les peupliers des forêts alluviales et riveraines.",
+      "cap": "Le chapeau mesure 1–8 cm de diamètre, d’abord convexe et ombiliqué au centre, puis profondément en entonnoir ; blanchâtre, crème ou ocre pâle, densément couvert de petites écailles mates, brunes à presque noires, rayonnantes, plus serrées au centre et plus clairsemées vers la marge souvent enroulée.",
+      "hymenium": "Les lames sont serrées, blanches à jaunâtres et décurrentes sur le pied ; l’arête est nettement denticulée ou sciée.",
+      "stipe": "Le pied mesure 2–4 cm de long et 2–5 mm d’épaisseur, central ou un peu excentré, souvent atténué vers la base et parfois courbé ; blanchâtre, au moins jeune avec des écailles brunes comme sur le chapeau, et pourvu d’une mince zone annulaire éphémère qui disparaît bientôt.",
+      "flesh": "La chair est blanche ou jaunâtre, ferme et très coriace ou coriace-cuir ; l’odeur est faiblement fruitée ou peu nette, la saveur douce.",
+      "sporePrint": "La sporée est blanche.",
+      "habitat": "Saprotrophe sur le bois feuillu gorgé d’eau et en décomposition, surtout saules et peupliers dans les forêts alluviales, le long des rives et dans les zones inondables ; habituellement en touffes. En Europe, les sporophores apparaissent surtout de mai à novembre. Les sources divergent sur la saison exacte : First Nature indique l’été et l’automne en Grande-Bretagne, MushroomExpert le printemps à l’automne, nahuby.sk février à novembre avec un pic en mai, et gobe.si mai à novembre avec un pic printanier et automnal.",
+      "uses": "Non comestible. La chair est coriace et cuirassée. Certaines sources indiquent que de très jeunes sporophores sont parfois consommés dans quelques régions, mais la littérature européenne générale considère l’espèce comme non comestible.",
+      "confusion": "Neolentinus lepideus est généralement plus grand, a des écailles plus grossières, un anneau plus persistant et pousse typiquement sur le bois de conifères ou le bois traité, non dans les peuplements humides de saules et de peupliers. Pleurotus ostreatus et Pleurotus dryinus n’ont ni les écailles tigrées foncées, rayonnantes, ni les arêtes de lames sciées typiques de L. tigrinus ; P. dryinus est en outre plus grand et porte des restes velus de voile. Cerioporus squamosus peut former sur le bois feuillu des chapeaux pâles, écailleux, parfois en entonnoir, mais il a des pores au lieu de lames, une base de pied noire, et il est beaucoup plus grand. Lentinus brumalis est une espèce d’hiver à printemps à pores, à chapeau brun finement zoné et sans écailles tigrées.",
+      "notes": "Bien qu’il possède des lames, il appartient à la famille des Polyporaceae. La littérature mentionne une forme abortive nord-américaine aux lames déformées ; le champignon européen a des lames normales.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "Lentin tigré"
+    },
+    "he": {
+      "description": "Lentinus tigrinus הוא פטרייה קטנה, קשיחה ובעלת דפים, שכובעה הלבנבן עד הקרם מעוטר בקשקשים חומים-כהים, קַרְנִיִּים, המזכירים פרוות טיגריס. היא גדלה בצברים על עץ רחב-עלים ספוג מים, בעיקר ערבות ועצי צפצפה ביערות גדות ומישורי הצפה.",
+      "cap": "הכובע בקוטר 1–8 ס\"מ, תחילה קמור וטבורי במרכז, ואחר כך דמוי משפך עמוק; לבנבן, קרם או אוכרה חיוור, מכוסה בצפיפות בקשקשים עדינים, מַטִּים, חומים עד כמעט שחורים, קַרְנִיִּים, הצפופים ביותר במרכז והדלילים יותר כלפי השוליים שלעתים קרובות מגולגלים פנימה.",
+      "hymenium": "הדפים צפופים, לבנים עד צהבהבים ויורדים על הרגל; השפה משוננת או מנוסרת בבירור.",
+      "stipe": "הרגל באורך 2–4 ס\"מ ובעובי 2–5 מ\"מ, מרכזית או מעט אקסצנטרית, לעתים קרובות מתחדדת לבסיס ולעתים כפופה; לבנבנה, לפחות בצעירותה עם קשקשים חומים כמו על הכובע, ועם אזור טבעתי דק וקצר-חיים שנעלם במהרה.",
+      "flesh": "הבשר לבן או צהבהב, מוצק וקשיח מאוד או דמוי עור; הריח מעט פירותי או לא מובחן, הטעם עדין.",
+      "sporePrint": "אבק הנבגים לבן.",
+      "habitat": "ספרוטרופית על עץ רחב-עלים ספוג ומרקיב, בעיקר ערבות ועצי צפצפה ביערות גדות, לאורך גדות נהרות ובאזורי הצפה; בדרך כלל בצברים. באירופה גופי הפרי מופיעים בעיקר ממאי עד נובמבר. המקורות חלוקים באשר לעונה המדויקת: First Nature מציין קיץ וסתיו בבריטניה, MushroomExpert אביב עד סתיו, nahuby.sk פברואר עד נובמבר עם שיא במאי, ו-gobe.si מאי עד נובמבר עם שיא אביבי וסתווי.",
+      "uses": "אינה אכילה. הבשר קשיח ודמוי עור. מקורות אחדים מציינים שגופי פרי צעירים מאוד נאכלים באזורים מסוימים, אך הספרות האירופית הכללית רואה את המין כבלתי אכיל.",
+      "confusion": "Neolentinus lepideus בדרך כלל גדול יותר, בעל קשקשים גסים יותר, טבעת מתמשכת יותר, וגדל בדרך כלל על עץ מחטניים או על עץ רווי, לא בחורשות לחות של ערבה וצפצפה. ל-Pleurotus ostreatus ול-Pleurotus dryinus אין את הקשקשים הטיגריסיים הכהים, הקַרְנִיִּים, ואת שפות הדפים המנוסרות האופייניות ל-L. tigrinus; P. dryinus גם גדול יותר ויש לו שיירי יריעה לבדּיים. Cerioporus squamosus יכול ליצור על עץ רחב-עלים כובעים חיוורים, קשקשיים, לעתים דמויי משפך, אך יש לו נקבים במקום דפים, בסיס רגל שחור, והוא גדול בהרבה. Lentinus brumalis הוא מין חורף-אביב בעל נקבים, כובע חום מזוהה דק וללא קשקשים טיגריסיים.",
+      "notes": "אף שיש לו דפים, הוא שייך למשפחת Polyporaceae. בספרות מוזכרת צורה אבורטיבית צפון-אמריקאית עם דפים מעוותים; לפטרייה האירופית יש דפים תקינים.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "Lentinus tigrinus एक छोटा, कठोर, गिल-युक्त कवक है, जिसकी सफ़ेद से क्रीम टोपी पर गहरे भूरे, अरीय शल्क होते हैं जो बाघ की खाल की याद दिलाते हैं. यह भीगे चौड़ी-पत्ती काठ पर गुच्छों में उगता है, खासकर बाढ़ के मैदान और तटवर्ती वनों में विलो और पॉपुलर पर.",
+      "cap": "टोपी 1–8 सेमी व्यास की होती है, पहले उभरी और बीच में नाभि-सी, बाद में गहरी कीप-आकार; सफ़ेद, क्रीम या फीकी गेहुँई, बारीक मैट भूरे से लगभग काले अरीय शल्कों से घनी ढकी हुई, जो बीच में सबसे सघन हैं और अक्सर अंदर मुड़ी किनारी की ओर विरल हो जाती हैं.",
+      "hymenium": "गिल सघन, सफ़ेद से पीलाभ और डंठल पर उतरती हैं; किनारा स्पष्ट रूप से दाँतेदार या आरे जैसा होता है.",
+      "stipe": "डंठल 2–4 सेमी लंबा और 2–5 मिमी मोटा होता है, केंद्रीय या थोड़ा विकेंद्रित, अक्सर आधार की ओर संकरा और कभी-कभी मुड़ा हुआ; सफ़ेद, कम से कम युवा अवस्था में टोपी जैसे भूरे शल्कों वाला, और एक पतली, अल्पकालिक वलय-पट्टी वाला जो जल्दी गायब हो जाती है.",
+      "flesh": "मांस सफ़ेद या पीलाभ, ठोस और बहुत कठोर या चमड़े जैसा होता है; गंध हल्की फलों जैसी या अस्पष्ट, स्वाद मृदु.",
+      "sporePrint": "बीजाणु चूर्ण सफ़ेद होता है.",
+      "habitat": "भीगे, सड़ते चौड़ी-पत्ती काठ पर सैप्रोट्रॉफ, खासकर बाढ़ के वनों, नदी तटों और बाढ़ क्षेत्रों में विलो और पॉपुलर पर; आमतौर पर गुच्छों में. यूरोप में फलकाय मुख्यतः मई से नवंबर तक दिखते हैं. स्रोतों में ठीक मौसम को लेकर मतभेद है: First Nature ब्रिटेन में ग्रीष्म और शरद बताता है, MushroomExpert वसंत से शरद, nahuby.sk फरवरी से नवंबर मई की चोटी के साथ, और gobe.si मई से नवंबर वसंत और शरद की चोटी के साथ.",
+      "uses": "अखाद्य. मांस कठोर और चमड़े जैसा होता है. कुछ स्रोत बताते हैं कि बहुत युवा फलकाय कुछ क्षेत्रों में खाए जाते हैं, पर सामान्य यूरोपीय साहित्य इसे अखाद्य मानता है.",
+      "confusion": "Neolentinus lepideus आमतौर पर बड़ा होता है, उसके शल्क मोटे, वलय अधिक स्थायी होता है, और वह आमतौर पर शंकुधारी या उपचारित काठ पर उगता है, नम विलो-पॉपुलर झुरमुटों में नहीं. Pleurotus ostreatus और Pleurotus dryinus में L. tigrinus की विशिष्ट गहरी अरीय बाघ-शल्क और आरे जैसी गिल किनारे नहीं होते; P. dryinus इसके अलावा बड़ा होता है और उसमें महसूसी वेल अवशेष होते हैं. Cerioporus squamosus चौड़ी-पत्ती काठ पर फीकी, शल्कीय, कभी-कभी कीप-आकार टोपियाँ बना सकता है, पर गिल के स्थान पर छिद्र होते हैं, डंठल का आधार काला होता है, और वह काफ़ी बड़ा होता है. Lentinus brumalis छिद्रों वाला, पतली पेटियों वाली भूरी टोपी और बिना बाघ-शल्कों वाला शीत-वसंत प्रजाति है.",
+      "notes": "यद्यपि इसमें गिल हैं, यह Polyporaceae कुल का है. साहित्य में विकृत गिल वाली एक उत्तरी अमेरिकी गर्भपात-रूप का उल्लेख है; यूरोपीय कवक की गिल सामान्य होती हैं.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Lentinus tigrinus je mala, žilava, listićava gljiva čiji bjelkasti do krem klobuk krase tamnosmeđe zrakaste ljuske, nalik tigrovu krznu. Raste u skupinama na natopljenom drvu listača, osobito vrba i topola u poplavnim i priobalnim šumama.",
+      "cap": "Klobuk je 1–8 cm širok, najprije ispupčen i na sredini pupčasto udubljen, kasnije duboko lijevkast; bjelkast, krem ili blijedookerast, gusto prekriven sitnim mat smeđim do gotovo crnim zrakastim ljuskama koje su najgušće na sredini, a prema često podvinutom rubu rjeđe.",
+      "hymenium": "Listići su gusto poredani, bijeli do žućkasti i silaze niz stručak; oštrica je jasno nazubljena ili pila.",
+      "stipe": "Stručak je 2–4 cm visok i 2–5 mm debeo, središnji ili malo ekscentričan, često sužen prema dnu i katkad savijen; bjelkast, barem u mladosti sa smeđim ljuskama kao na klobuku, i s tankom, kratkotrajnom prstenastom zonom koja brzo nestaje.",
+      "flesh": "Meso je bijelo ili žućkasto, čvrsto i vrlo žilavo ili kožasto; miris slabo voćni ili neizražen, okus blag.",
+      "sporePrint": "Otisak spora je bijel.",
+      "habitat": "Saprotrofna na natopljenom, trulom drvu listača, osobito vrba i topola u močvarnim, riječnim i poplavnim sastojinama; obično u skupinama. U Europi plodi uglavnom od svibnja do studenoga. Izvori se ne slažu o točnoj sezoni: First Nature navodi ljeto i jesen u Britaniji, MushroomExpert proljeće do jeseni, nahuby.sk veljaču do studenoga s vrhom u svibnju, a gobe.si svibanj do studenoga s proljetnim i jesenskim vrhom.",
+      "uses": "Nejestiva. Meso je žilavo i kožasto. Neki izvori navode da se vrlo mlada plodišta ponegdje jedu, ali opća europska literatura vrstu navodi kao nejestivu.",
+      "confusion": "Neolentinus lepideus obično je veći, ima grublje ljuske, trajniji prsten i tipično raste na drvu četinjača ili na impregniranom drvu, a ne u vlažnim vrbovim i topolovim sastojinama. Pleurotus ostreatus i Pleurotus dryinus nemaju tamne zrakaste tigraste ljuske ni pilaste oštrice listića svojstvene L. tigrinus; P. dryinus je uz to veći i ima filcaste ostatke vela. Cerioporus squamosus na drvu listača može tvoriti blijede, ljuskave, ponekad lijevkaste klobuke, ali ima cjevčice umjesto listića, crnu bazu stručka i znatno je veći. Lentinus brumalis je zimsko-proljetna vrsta s cjevčicama, tanko zoniranim smeđim klobukom i bez tigrastih ljusaka.",
+      "notes": "Iako ima listiće, pripada porodici Polyporaceae. U literaturi se spominje sjevernoamerički abortivni oblik s izobličenim listićima; europska gljiva ima normalne listiće.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "A Lentinus tigrinus kis, szívós, lemezes gomba, amelynek fehéres vagy krémszínű kalapját sötétbarna, sugarasan álló pikkelyek díszítik, tigrisbundára emlékeztetve. Csoportosan nő átázott lombosfa-fán, különösen fűzön és nyáron ártéri és parti erdőkben.",
+      "cap": "A kalap 1–8 cm átmérőjű, eleinte domború és középen köldökös, később mélyen tölcséres; fehéres, krémszínű vagy halványokker, sűrűn fedett apró, matt, barna vagy csaknem fekete, sugaras pikkelyekkel, amelyek a közepén a legsűrűbbek, a gyakran begöngyölt szél felé ritkulnak.",
+      "hymenium": "A lemezek sűrűek, fehérek vagy sárgásak, és a tönkre lefutók; élük jól láthatóan fogazott vagy fűrészes.",
+      "stipe": "A tönk 2–4 cm hosszú és 2–5 mm vastag, középső vagy kissé excentrikus, gyakran a töve felé keskenyedő és néha hajlott; fehéres, legalább fiatalon barna pikkelyekkel, mint a kalapon, és vékony, rövid életű gallérzónával, amely hamar eltűnik.",
+      "flesh": "A hús fehér vagy sárgás, tömör és nagyon szívós vagy bőrszerű; illata gyengén gyümölcsös vagy jellegtelen, íze enyhe.",
+      "sporePrint": "A spórapor fehér.",
+      "habitat": "Szaprotróf átázott, korhadó lombosfa-fán, különösen fűzön és nyáron ártéri erdőkben, folyópartokon és ártereken; általában csoportosan. Európában a termőtestek főként májustól novemberig jelennek meg. A források a pontos évszakban eltérnek: a First Nature nyarat és őszt jelez Nagy-Britanniában, a MushroomExpert tavasztól őszig, a nahuby.sk februártól novemberig májusi csúccsal, a gobe.si májustól novemberig tavaszi és őszi csúccsal.",
+      "uses": "Ehetetlen. A hús szívós és bőrszerű. Egyes források említik, hogy nagyon fiatal termőtesteket egyes vidékeken esznek, de az általános európai irodalom a fajt ehetetlennek tartja.",
+      "confusion": "A Neolentinus lepideus általában nagyobb, durvább pikkelyű, tartósabb gallérú, és tipikusan tűlevelű vagy telített fán nő, nem nedves fűz-nyár állományokban. A Pleurotus ostreatus és a Pleurotus dryinus nélkülözi a L. tigrinusra jellemző sötét, sugaras tigrispikkelyeket és a fűrészes lemezélt; a P. dryinus ráadásul nagyobb, és nemezes burokmaradványai vannak. A Cerioporus squamosus lomblevelű fán halvány, pikkelyes, néha tölcséres kalapokat alkothat, de lemezek helyett csöves termőrétege, fekete tönktöve van, és jóval nagyobb. A Lentinus brumalis téli–tavaszi, csöves faj, finoman zónázott barna kalappal, tigrispikkelyek nélkül.",
+      "notes": "Noha lemezei vannak, a Polyporaceae családba tartozik. Az irodalom említ egy észak-amerikai abortív alakot eltorzult lemezekkel; az európai gombának rendes lemezei vannak.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "Nyár-fagomba"
+    },
+    "id": {
+      "description": "Lentinus tigrinus adalah jamur kecil, kenyal, berbilah, yang tudungnya keputihan hingga krem dihiasi sisik cokelat tua radial yang menyerupai kulit harimau. Ia tumbuh berumpun pada kayu daun basah, terutama willow dan poplar di hutan riparian dan dataran banjir.",
+      "cap": "Tudung berdiameter 1–8 cm, mula-mula cembung dan berpusar di tengah, kemudian berbentuk corong dalam; keputihan, krem, atau oker pucat, rapat tertutup sisik halus, buram, cokelat hingga hampir hitam, radial, paling rapat di tengah dan lebih jarang menuju tepi yang sering tergulung ke dalam.",
+      "hymenium": "Bilah rapat, putih hingga kekuningan dan turun ke batang; tepinya jelas bergerigi atau bergigi gergaji.",
+      "stipe": "Batang panjang 2–4 cm dan tebal 2–5 mm, sentral atau sedikit eksentrik, sering meruncing ke pangkal dan kadang bengkok; keputihan, setidaknya ketika muda dengan sisik cokelat seperti pada tudung, dan dengan zona cincin tipis yang berumur pendek dan segera hilang.",
+      "flesh": "Daging putih atau kekuningan, padat dan sangat kenyal atau seperti kulit; bau lemah berbuah atau tidak nyata, rasa lembut.",
+      "sporePrint": "Cetakan spora berwarna putih.",
+      "habitat": "Saprotrof pada kayu daun basah dan membusuk, terutama willow dan poplar di hutan riparian, tepi sungai, dan daerah banjir; biasanya berumpun. Di Eropa tubuh buah muncul terutama dari Mei hingga November. Sumber berbeda tentang musim pastinya: First Nature menyebut musim panas dan musim gugur di Britania Raya, MushroomExpert musim semi hingga musim gugur, nahuby.sk Februari hingga November dengan puncak pada Mei, dan gobe.si Mei hingga November dengan puncak musim semi dan musim gugur.",
+      "uses": "Tidak dapat dimakan. Dagingnya kenyal dan seperti kulit. Beberapa sumber menyebutkan bahwa tubuh buah yang sangat muda kadang dimakan di daerah tertentu, tetapi literatur Eropa umum menganggap spesies ini tidak dapat dimakan.",
+      "confusion": "Neolentinus lepideus biasanya lebih besar, memiliki sisik lebih kasar, cincin yang lebih tahan lama, dan biasanya tumbuh pada kayu konifer atau kayu yang diimpregnasi, bukan di tegakan willow dan poplar yang lembap. Pleurotus ostreatus dan Pleurotus dryinus tidak memiliki sisik harimau gelap yang radial maupun tepi bilah bergigi gergaji yang khas bagi L. tigrinus; P. dryinus juga lebih besar dan memiliki sisa velum yang seperti felt. Cerioporus squamosus dapat membentuk pada kayu daun tudung pucat, bersisik, kadang berbentuk corong, tetapi memiliki pori, bukan bilah, pangkal batang hitam, dan jauh lebih besar. Lentinus brumalis adalah spesies musim dingin hingga musim semi dengan pori, tudung cokelat berzona halus, dan tanpa sisik harimau.",
+      "notes": "Meskipun memiliki bilah, ia termasuk famili Polyporaceae. Literatur menyebut suatu bentuk abortif Amerika Utara dengan bilah yang terdistorsi; jamur Eropa memiliki bilah normal.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Lentinus tigrinus è un piccolo fungo coriaceo a lamelle, il cui cappello biancastro o crema è ornato da squame bruno scure, radiali, che ricordano una pelliccia di tigre. Cresce a cespi sul legno di latifoglie inzuppato, soprattutto salici e pioppi in boschi ripariali e planiziali.",
+      "cap": "Il cappello misura 1–8 cm di diametro, dapprima convesso e ombelicato al centro, poi profondamente imbutiforme; biancastro, crema o ocra pallido, densamente coperto di piccole squame opache, brune fino a quasi nere, radiali, più fitte al centro e più sparse verso il margine spesso involuto.",
+      "hymenium": "Le lamelle sono fitte, bianche o giallastre e decorrenti sul gambo; il filo è nettamente denticolato o seghettato.",
+      "stipe": "Il gambo è lungo 2–4 cm e spesso 2–5 mm, centrale o leggermente eccentrico, spesso attenuato verso la base e talvolta curvato; biancastro, almeno da giovane con squame brune come sul cappello, e con una sottile zona anulare effimera che scompare presto.",
+      "flesh": "La carne è bianca o giallastra, soda e molto coriacea o cuoiosa; l’odore è debolmente fruttato o poco distinto, il sapore mite.",
+      "sporePrint": "La sporata è bianca.",
+      "habitat": "Saprotrofo sul legno di latifoglie inzuppato e in decomposizione, soprattutto salici e pioppi in boschi ripariali, lungo le rive e in aree allagabili; di solito a cespi. In Europa i corpi fruttiferi compaiono soprattutto da maggio a novembre. Le fonti divergono sulla stagione esatta: First Nature indica estate e autunno in Gran Bretagna, MushroomExpert primavera-autunno, nahuby.sk febbraio-novembre con un picco a maggio, e gobe.si maggio-novembre con un picco primaverile e autunnale.",
+      "uses": "Non commestibile. La carne è coriacea e cuoiosa. Alcune fonti indicano che i corpi fruttiferi molto giovani vengono talvolta mangiati in certe regioni, ma la letteratura europea generale considera la specie non commestibile.",
+      "confusion": "Neolentinus lepideus è di solito più grande, ha squame più grossolane, un anello più persistente e cresce tipicamente su legno di conifere o su legno trattato, non in popolamenti umidi di salici e pioppi. Pleurotus ostreatus e Pleurotus dryinus sono privi delle squame tigrate scure, radiali, e dei fili seghettati delle lamelle propri di L. tigrinus; P. dryinus è inoltre più grande e ha resti feltrati di velo. Cerioporus squamosus può formare su legno di latifoglie cappelli chiari, squamosi, talvolta imbutiformi, ma ha pori al posto delle lamelle, una base del gambo nera ed è molto più grande. Lentinus brumalis è una specie invernale-primaverile con pori, cappello bruno finemente zonato e senza squame tigrate.",
+      "notes": "Sebbene abbia lamelle, appartiene alla famiglia Polyporaceae. In letteratura è citata una forma abortiva nordamericana con lamelle deformate; il fungo europeo ha lamelle normali.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "Lentinus tigrinus は小型で堅いひだのあるきのこで、白っぽい〜クリーム色の傘に、トラの毛皮を思わせる暗い褐色の放射状の鱗片がつく。氾濫原や河畔林のヤナギやポプラなど、水を多く含んだ広葉樹材に束生する。",
+      "cap": "傘は直径1–8 cm、初めは中高で中央がへそ状、のちに深く漏斗形。白っぽい、クリーム色、または淡い黄土色で、細かい鈍い褐色〜ほぼ黒い放射状の鱗片に密に覆われ、鱗片は中央でもっとも密で、しばしば内巻きの縁に向かって疎らになる。",
+      "hymenium": "ひだは密、白色〜帯黄色で柄に垂生する。縁は明らかに歯状または鋸歯状。",
+      "stipe": "柄は長さ2–4 cm、太さ2–5 mm、中心生またはやや偏心生で、しばしば基部に向かって細まり、ときに曲がる。白っぽく、少なくとも若いときは傘と同様の褐色の鱗片があり、まもなく消える薄い短い環帯をもつ。",
+      "flesh": "肉は白または帯黄色で、堅く非常に強靭または革質。においはやや果実様または目立たず、味は温和。",
+      "sporePrint": "胞子紋は白色。",
+      "habitat": "水を多く含んだ腐朽広葉樹材、とくに氾濫原林、川岸、浸水地のヤナギやポプラ上の腐生菌。ふつう束生。ヨーロッパでは子実体は主に5月から11月に現れる。正確な発生期は資料により異なる。First Nature はイギリスで夏〜秋、MushroomExpert は春〜秋、nahuby.sk は2–11月でピークは5月、gobe.si は5–11月で春と秋にピークとする。",
+      "uses": "食用不適。肉は強靭で革質。ごく若い子実体が一部の地方で食べられるとする資料もあるが、一般的なヨーロッパの文献では本種を食用不適とする。",
+      "confusion": "Neolentinus lepideus は通常より大きく、鱗片が粗く、つばがより長く残り、湿ったヤナギ・ポプラ林ではなく針葉樹材や防腐処理木材に典型的に生じる。Pleurotus ostreatus と Pleurotus dryinus には L. tigrinus に特有の暗い放射状のトラ模様の鱗片や鋸歯状のひだの縁がなく、P. dryinus はさらに大きくビロード状の被膜残片がある。Cerioporus squamosus は広葉樹材に淡色で鱗片のある、ときに漏斗形の傘をつくることがあるが、ひだではなく管孔があり、柄の基部が黒く、はるかに大きい。Lentinus brumalis は管孔があり、細く帯のある褐色の傘でトラ模様の鱗片を欠く冬〜春の種である。",
+      "notes": "ひだをもつが、タマチョレイタケ科（Polyporaceae）に属する。文献にはひだが奇形の北米の中絶形が記されるが、ヨーロッパのきのこは通常のひだをもつ。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "Lentinus tigrinus는 작고 질기며 주름이 있는 버섯으로, 회백색에서 크림색의 갓에 호랑이 가죽을 닮은 어두운 갈색의 방사상 비늘이 있다. 범람원과 하천변 숲의 버들과 포플러 등 물에 젖은 활엽수 목재에 다발로 난다.",
+      "cap": "갓은 지름 1–8 cm로, 처음에는 볼록하고 가운데가 배꼽 모양이며 나중에는 깊게 깔때기형이다. 회백색, 크림색 또는 연한 황토색이며, 미세하고 무딘 갈색에서 거의 검은 방사상 비늘로 촘촘히 덮여 있고, 비늘은 가운데에서 가장 빽빽하며 흔히 안쪽으로 말린 가장자리로 갈수록 성기다.",
+      "hymenium": "주름은 빽빽하고 흰색에서 노르스름하며 대로 내려붙는다. 가장자리는 분명히 톱니 모양이거나 톱날 모양이다.",
+      "stipe": "대는 길이 2–4 cm, 두께 2–5 mm로, 가운데나 약간 치우쳐 나고, 흔히 밑으로 가늘어지며 때로 굽는다. 회백색이며, 적어도 어릴 때는 갓과 같은 갈색 비늘이 있고, 곧 사라지는 얇고 짧은 고리대가 있다.",
+      "flesh": "살은 흰색 또는 노르스름하고, 단단하며 매우 질기거나 가죽질이다. 냄새는 약하게 과일향이거나 뚜렷하지 않고, 맛은 온화하다.",
+      "sporePrint": "포자무늬는 흰색이다.",
+      "habitat": "물에 젖어 썩는 활엽수 목재, 특히 범람원 숲, 강기슭, 침수 지대의 버들과 포플러에서 부생한다. 보통 다발로 난다. 유럽에서는 자실체가 주로 5월부터 11월까지 나타난다. 정확한 발생 시기는 자료마다 다르다. First Nature는 영국에서 여름과 가을, MushroomExpert는 봄부터 가을, nahuby.sk는 2–11월에 정점은 5월, gobe.si는 5–11월에 봄과 가을 정점을 든다.",
+      "uses": "식용 부적합. 살은 질기고 가죽질이다. 일부 자료는 아주 어린 자실체를 어떤 지방에서 먹는다고 하지만, 일반적인 유럽 문헌은 이 종을 식용 부적합으로 본다.",
+      "confusion": "Neolentinus lepideus는 보통 더 크고 비늘이 거칠며 고리가 더 오래 남고, 습한 버들·포플러 군락이 아니라 침엽수 목재나 방부 처리된 나무에서 전형적으로 난다. Pleurotus ostreatus와 Pleurotus dryinus에는 L. tigrinus에 특유한 어두운 방사상 호랑이 비늘과 톱날형 주름 가장자리가 없고, P. dryinus는 더 크며 펠트 같은 피막 잔존물이 있다. Cerioporus squamosus는 활엽수 목재에 옅고 비늘이 있으며 때로 깔때기형인 갓을 만들 수 있으나 주름 대신 구멍이 있고 대 밑이 검으며 훨씬 크다. Lentinus brumalis는 구멍이 있고 가늘게 띠가 있는 갈색 갓에 호랑이 비늘이 없는 겨울–봄 종이다.",
+      "notes": "주름이 있으나 Polyporaceae과에 속한다. 문헌에는 주름이 기형인 북아메리카의 위축형이 언급되며, 유럽 버섯은 정상적인 주름을 갖는다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Lentinus tigrinus yra mažas, kietas, lakštelinis grybas, kurio balkšvą ar kreminę kepurėlę puošia tamsiai rudos, spinduliškai išsidėsčiusios žvynelės, primenančios tigro kailį. Jis auga kuokštais ant įmirkusios lapuočių medienos, ypač ant gluosnių ir tuopų salpose ir pakrančių miškuose.",
+      "cap": "Kepurėlė 1–8 cm skersmens, iš pradžių išgaubta ir per vidurį bambliška, vėliau giliai piltuviška; balkšva, kreminė ar blankiai ochrinė, tankiai apaugusi smulkiomis, matinėmis, rudomis iki beveik juodų, spindulinėmis žvynelėmis, tankiausiomis per vidurį ir retesnėmis link dažnai užsirietusio krašto.",
+      "hymenium": "Lakšteliai tankūs, balti ar gelsvi ir nubėgantys kotu; ašmenys aiškiai dantyti arba pjūkliški.",
+      "stipe": "Kotas 2–4 cm ilgio ir 2–5 mm storio, vidurinis ar kiek ekscentrinis, dažnai smailėjantis link pagrindo ir kartais sulinkęs; balkšvas, bent jaunas rudomis žvynelėmis kaip ant kepurėlės, ir su plona, trumpalaike žiedine zona, kuri greitai išnyksta.",
+      "flesh": "Mėsa balta ar gelsva, kieta ir labai tvirta ar odiška; kvapas silpnai vaisinis ar neryškus, skonis švelnus.",
+      "sporePrint": "Sporų milteliai balti.",
+      "habitat": "Saprotrofas ant įmirkusios, pūvančios lapuočių medienos, ypač gluosnių ir tuopų salpose, upių pakrantėse ir potvynių zonose; paprastai kuokštais. Europoje vaisiakūniai dažniausiai pasirodo nuo gegužės iki lapkričio. Šaltiniai nesutaria dėl tikslios sezono: First Nature nurodo vasarą ir rudenį Didžiojoje Britanijoje, MushroomExpert pavasarį iki rudens, nahuby.sk vasarį iki lapkričio su viršūne gegužę, o gobe.si gegužę iki lapkričio su pavasario ir rudens viršūne.",
+      "uses": "Nevalgomas. Mėsa kieta ir odiška. Kai kurie šaltiniai mini, kad labai jauni vaisiakūniai kai kuriose vietose valgomi, bet bendroji Europos literatūra rūšį nurodo kaip nevalgomą.",
+      "confusion": "Neolentinus lepideus paprastai didesnis, turi stambesnes žvyneles, patvaresnį žiedą ir tipiškai auga ant spygliuočių ar impregnuotos medienos, ne drėgnuose gluosnių ir tuopų medynuose. Pleurotus ostreatus ir Pleurotus dryinus neturi tamsių, spindulinių tigrinių žvynelių ir pjūkliškų lakštelių ašmenų, būdingų L. tigrinus; P. dryinus be to didesnis ir turi veltiniškų apvalkalo liekanų. Cerioporus squamosus ant lapuočių medienos gali sudaryti šviesias, žvynuotas, kartais piltuviškas kepurėles, bet turi vamzdelius, o ne lakštelius, juodą koto pagrindą ir yra gerokai didesnis. Lentinus brumalis yra žieminis–pavasarinis grybas su vamzdeliais, plonai juostuota ruda kepurėle ir be tigrinių žvynelių.",
+      "notes": "Nors turi lakštelius, priklauso Polyporaceae šeimai. Literatūroje minima Šiaurės Amerikos abortinė forma su iškreiptais lakšteliais; europinis grybas turi normalius lakštelius.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Lentinus tigrinus ir neliela, cieta, lapiņu sēne, kuras bālganu līdz krēmkrāsas cepurīti rotā tumši brūnas, starainas zvīņas, kas atgādina tīģera kažoku. Tā aug ceriņos uz izmircušas lapkoku koksnes, it īpaši vītoliem un apsēm palieņu un krasta mežos.",
+      "cap": "Cepurīte ir 1–8 cm diametrā, sākumā izliekta un vidū naba veida, vēlāk dziļi piltuvveida; bālgans, krēmkrāsas vai bāli okrains, blīvi klāta ar sīkām, matētām, brūnām līdz gandrīz melnām, starainām zvīņām, visblīvākām vidū un retākām pret bieži ieritināto malu.",
+      "hymenium": "Lapiņas ir blīvas, baltas līdz iedzeltenām un nolaidenas pa kātiņu; mala ir skaidri zobaina vai zāģveida.",
+      "stipe": "Kātiņš ir 2–4 cm garš un 2–5 mm resns, centrāls vai nedaudz ekscentrisks, bieži sašaurināts pret pamatni un dažreiz locīts; bālgans, vismaz jaunībā ar brūnām zvīņām kā uz cepurītes, un ar plānu, īslaicīgu gredzenveida zonu, kas drīz izzūd.",
+      "flesh": "Mīkstums ir balts vai iedzeltens, stingrs un ļoti ciets vai ādains; smarža vāji augļaina vai neizteikta, garša maiga.",
+      "sporePrint": "Sporu pulveris ir balts.",
+      "habitat": "Saprotrofs uz izmircušas, trūdošas lapkoku koksnes, it īpaši vītoliem un apsēm palieņu mežos, upju krastos un palieņu zonās; parasti ceriņos. Eiropā augļķermeņi parādās galvenokārt no maija līdz novembrim. Avoti atšķiras par precīzo sezonu: First Nature norāda vasaru un rudeni Lielbritānijā, MushroomExpert pavasari līdz rudenim, nahuby.sk februāri līdz novembrim ar maksimumu maijā, un gobe.si maiju līdz novembrim ar pavasara un rudens maksimumu.",
+      "uses": "Neēdama. Mīkstums ir ciets un ādains. Daži avoti min, ka ļoti jaunus augļķermeņus dažos apvidos ēd, bet vispārējā Eiropas literatūra sugu norāda kā neēdamu.",
+      "confusion": "Neolentinus lepideus parasti ir lielāks, ar rupjākām zvīņām, ilgstošāku gredzenu un tipiski aug uz skujukoku vai impregnētas koksnes, nevis mitrās vītolu un apšu audzēs. Pleurotus ostreatus un Pleurotus dryinus nav tumšo, staraino tīģerzvīņu un zāģveida lapiņu malu, kas raksturīgas L. tigrinus; P. dryinus turklāt ir lielāks un ar filcveida plīvura paliekām. Cerioporus squamosus uz lapkoku koksnes var veidot bālus, zvīņainus, dažreiz piltuvveida cepurītes, bet tam ir stobriņi, nevis lapiņas, melna kātiņa pamatne, un tas ir daudz lielāks. Lentinus brumalis ir ziemas–pavasara suga ar stobriņiem, plāni joslotu brūnu cepurīti un bez tīģerzvīņām.",
+      "notes": "Lai gan tai ir lapiņas, tā pieder dzimtai Polyporaceae. Literatūrā ir minēta Ziemeļamerikas abortīvā forma ar deformētām lapiņām; Eiropas sēnei ir parastas lapiņas.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Lentinus tigrinus is een kleine, taaie, plaatjesdragende paddenstoel waarvan de witachtige tot roomkleurige hoed donkerbruine, radiaal gerichte schubben draagt die aan een tijgervacht doen denken. Hij groeit in bundels op doorweekt loofhout, vooral op wilgen en populieren in ooibossen en oeverbossen.",
+      "cap": "De hoed is 1–8 cm breed, eerst gewelfd en in het midden navelvormig, later diep trechtervormig; witachtig, roomkleurig of bleekoker, dicht bezet met fijne, matte, bruine tot bijna zwarte, radiale schubben die in het midden het dichtst staan en naar de vaak ingerolde rand toe spaarzamer worden.",
+      "hymenium": "De plaatjes staan dicht, zijn wit tot geelachtig en lopen af op de steel; de snede is duidelijk getand of gezaagd.",
+      "stipe": "De steel is 2–4 cm lang en 2–5 mm dik, centraal of iets excentrisch, vaak naar de basis versmald en soms gebogen; witachtig, althans jong met bruine schubben zoals op de hoed, en met een dunne, kortstondige ringzone die spoedig verdwijnt.",
+      "flesh": "Het vlees is wit of geelachtig, stevig en zeer taai of leerachtig; de geur zwak fruitig of onopvallend, de smaak mild.",
+      "sporePrint": "De sporenafdruk is wit.",
+      "habitat": "Saprotroof op doorweekt, verrottend loofhout, vooral op wilgen en populieren in ooibossen, langs rivieroevers en in overstromingsgebieden; gewoonlijk in bundels. In Europa verschijnen de vruchtlichamen vooral van mei tot november. De bronnen lopen uiteen over het precieze seizoen: First Nature noemt zomer en herfst in Groot-Brittannië, MushroomExpert lente tot herfst, nahuby.sk februari tot november met een piek in mei en gobe.si mei tot november met een voorjaars- en herfstpiek.",
+      "uses": "Oneetbaar. Het vlees is taai en leerachtig. Sommige bronnen vermelden dat zeer jonge vruchtlichamen in sommige streken worden gegeten, maar de algemene Europese literatuur beschouwt de soort als oneetbaar.",
+      "confusion": "Neolentinus lepideus is gewoonlijk groter, heeft grovere schubben, een duurzamere ring en groeit typisch op naaldhout of geïmpregneerd hout, niet in vochtige wilgen- en populierenbestanden. Pleurotus ostreatus en Pleurotus dryinus missen de donkere, radiale tijgerschubben en de gezaagde plaatranden die kenmerkend zijn voor L. tigrinus; P. dryinus is bovendien groter en heeft viltige velumresten. Cerioporus squamosus kan op loofhout bleke, schubbige, soms trechtervormige hoeden vormen, maar heeft poriën in plaats van plaatjes, een zwarte steelvoet en is veel groter. Lentinus brumalis is een winter- tot voorjaarssoort met poriën, een fijn gezoneerde bruine hoed en zonder tijgerschubben.",
+      "notes": "Hoewel hij plaatjes heeft, behoort hij tot de familie Polyporaceae. In de literatuur wordt een Noord-Amerikaanse abortieve vorm met misvormde plaatjes genoemd; de Europese paddenstoel heeft normale plaatjes.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nederlandsesoorten.nl/linnaeus_ng/app/views/species/nsr_taxon.php?id=126138"
+      ],
+      "label": "Tijgertaaiplaat"
+    },
+    "no": {
+      "description": "Lentinus tigrinus er en liten, seig, skivebærende sopp hvis hvitaktige til kremfargede hatt er prydet av mørkebrune, radiale skjell som minner om en tigerpels. Den vokser i knipper på gjennomvåt løvved, særlig vier og poppel i flomskog og langs elvestrender.",
+      "cap": "Hatten er 1–8 cm i diameter, først hvelvet og navlet i midten, senere dypt traktformet; hvitaktig, kremfarget eller blekt okergul, tett dekket av fine, matte, brune til nesten svarte, radiale skjell som er tettest i midten og blir tynnere mot den ofte innrullede kanten.",
+      "hymenium": "Skivene er tette, hvite til gulaktige og løper nedover stilken; eggen er tydelig tannet eller sagtannet.",
+      "stipe": "Stilken er 2–4 cm lang og 2–5 mm tykk, sentral eller noe eksentrisk, ofte avsmalnende mot basis og av og til bøyd; hvitaktig, i hvert fall ung med brune skjell som på hatten, og med en tynn, kortvarig ringsone som snart forsvinner.",
+      "flesh": "Kjøttet er hvitt eller gulaktig, fast og svært seigt eller læraktig; lukten svakt fruktig eller ubetydelig, smaken mild.",
+      "sporePrint": "Sporeavtrykket er hvitt.",
+      "habitat": "Saprotrof på gjennomvåt, råtnende løvved, særlig vier og poppel i flomskog, langs elvebredder og i oversvømmelsesområder; vanligvis i knipper. I Europa fruktifiserer den hovedsakelig fra mai til november. Kildene er uenige om den nøyaktige sesongen: First Nature oppgir sommer og høst i Storbritannia, MushroomExpert vår til høst, nahuby.sk februar til november med topp i mai, og gobe.si mai til november med en vår- og høsttopp.",
+      "uses": "Uspiselig. Kjøttet er seigt og læraktig. Noen kilder nevner at svært unge fruktlegemer spises i visse trakter, men den alminnelige europeiske litteraturen oppgir arten som uspiselig.",
+      "confusion": "Neolentinus lepideus er vanligvis større, har grovere skjell, en mer varig ring og vokser typisk på barved eller impregnert trevirke, ikke i fuktige vier- og poppelbestander. Pleurotus ostreatus og Pleurotus dryinus mangler de mørke, radiale tigerskjellene og de sagtannede skiveeggene som kjennetegner L. tigrinus; P. dryinus er dessuten større og har filte velumrester. Cerioporus squamosus kan på løvved danne bleke, skjellete, av og til traktformede hatter, men har rør i stedet for skiver, en svart stilkbasis og er mye større. Lentinus brumalis er en vinter- til vårart med rør, en fint sonert brun hatt og uten tigerskjell.",
+      "notes": "Selv om den har skiver, hører den til familien Polyporaceae. I litteraturen omtales en nordamerikansk abortiv form med misdannede skiver; den europeiske soppen har normale skiver.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "pl": {
+      "description": "Lentinus tigrinus to mały, twardy, blaszkowy grzyb, którego białawy do kremowego kapelusz zdobią ciemnobrązowe, promieniście ułożone łuski, przypominające tygrysią sierść. Rośnie kępami na podmokłym drewnie drzew liściastych, zwłaszcza wierzb i topól w łęgach i lasach nadrzecznych.",
+      "cap": "Kapelusz ma 1–8 cm średnicy, początkowo wypukły i pępkowaty na środku, później głęboko lejkowaty; białawy, kremowy lub bladoochrowy, gęsto pokryty drobnymi, matowymi, brązowymi do niemal czarnych, promienistymi łuskami, najgęstszymi na środku i rzadszych ku często podwiniętemu brzegowi.",
+      "hymenium": "Blaszki gęste, białe do żółtawych, zbiegające na trzon; ostrza wyraźnie ząbkowane lub piłkowane.",
+      "stipe": "Trzon ma 2–4 cm długości i 2–5 mm grubości, centralny lub nieco ekscentryczny, często zwężony ku podstawie i czasem wygięty; białawy, przynajmniej za młodu z brązowymi łuskami jak na kapeluszu, i z cienką, krótkotrwałą strefą pierścieniową, która szybko zanika.",
+      "flesh": "Miąższ biały lub żółtawy, zwarty i bardzo twardy albo skórzasty; zapach słabo owocowy lub niewyraźny, smak łagodny.",
+      "sporePrint": "Wysyp zarodników jest biały.",
+      "habitat": "Saprotroficzny na podmokłym, gnijącym drewnie drzew liściastych, zwłaszcza wierzb i topól w łęgach, na brzegach rzek i na terenach zalewowych; zwykle kępami. W Europie owocniki pojawiają się głównie od maja do listopada. Źródła nie są zgodne co do dokładnego sezonu: First Nature podaje lato i jesień w Wielkiej Brytanii, MushroomExpert wiosnę do jesieni, nahuby.sk luty do listopada z maksimum w maju, a gobe.si maj do listopada z wiosennym i jesiennym szczytem.",
+      "uses": "Niejadalny. Miąższ jest twardy i skórzasty. Niektóre źródła podają, że bardzo młode owocniki bywają spożywane w niektórych okolicach, ale ogólne opracowania europejskie uznają gatunek za niejadalny.",
+      "confusion": "Neolentinus lepideus bywa większy, ma grubsze łuski, trwalszy pierścień i typowo rośnie na drewnie iglastym lub impregnowanym, a nie w wilgotnych zaroślach wierzbowo-topolowych. Pleurotus ostreatus i Pleurotus dryinus nie mają ciemnych, promienistych tygrysich łusek ani piłkowanych ostrzy blaszek typowych dla L. tigrinus; P. dryinus jest ponadto większy i ma filcowate resztki osłony. Cerioporus squamosus może na drewnie liściastym tworzyć blade, łuskowate, czasem lejkowate kapelusze, ale ma pory zamiast blaszek, czarną nasadę trzonu i jest znacznie większy. Lentinus brumalis to zimowo-wiosenny gatunek o porach, cienko strefowanym brązowym kapeluszu i bez tygrysich łusek.",
+      "notes": "Mimo że ma blaszki, należy do rodziny żagwiowatych (Polyporaceae). W literaturze podawana jest północnoamerykańska forma abortywna o zniekształconych blaszkach; europejski grzyb ma blaszki prawidłowe.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "Twardziak tygrysi"
+    },
+    "pt": {
+      "description": "Lentinus tigrinus é um cogumelo pequeno, coriáceo e laminado, cujo chapéu esbranquiçado a creme é ornamentado com escamas castanho-escuras, radiadas, que lembram uma pele de tigre. Cresce em tufos sobre madeira de folhosas encharcada, sobretudo salgueiros e choupos em florestas ripícolas e de planície de inundação.",
+      "cap": "O chapéu mede 1–8 cm de diâmetro, primeiro convexo e umbilicado no centro, depois profundamente em funil; esbranquiçado, creme ou ocre pálido, densamente coberto de pequenas escamas mates, castanhas a quase negras, radiadas, mais densas no centro e mais esparsas para a margem frequentemente enrolada.",
+      "hymenium": "As lâminas são densas, brancas a amareladas e decurrentes sobre o pé; o gume está claramente denticulado ou serrado.",
+      "stipe": "O pé mede 2–4 cm de comprimento e 2–5 mm de espessura, central ou ligeiramente excêntrico, frequentemente atenuado para a base e por vezes curvado; esbranquiçado, pelo menos quando jovem com escamas castanhas como as do chapéu, e com uma fina zona anelar efémera que desaparece depressa.",
+      "flesh": "A carne é branca ou amarelada, firme e muito coriácea ou coriácea-couro; o cheiro é fracamente frutado ou pouco marcado, o sabor suave.",
+      "sporePrint": "A esporada é branca.",
+      "habitat": "Saprotrófico sobre madeira de folhosas encharcada e em decomposição, sobretudo salgueiros e choupos em florestas ripícolas, margens de rios e zonas inundáveis; habitualmente em tufos. Na Europa frutifica sobretudo de maio a novembro. As fontes divergem quanto à estação exacta: First Nature indica verão e outono na Grã-Bretanha, MushroomExpert primavera a outono, nahuby.sk fevereiro a novembro com um pico em maio, e gobe.si maio a novembro com um pico primaveril e outonal.",
+      "uses": "Não comestível. A carne é coriácea e de couro. Algumas fontes indicam que os corpos frutíferos muito jovens são por vezes comidos em certas regiões, mas a literatura europeia geral considera a espécie não comestível.",
+      "confusion": "Neolentinus lepideus é geralmente maior, tem escamas mais grosseiras, um anel mais persistente e cresce tipicamente em madeira de coníferas ou em madeira tratada, não em povoamentos húmidos de salgueiros e choupos. Pleurotus ostreatus e Pleurotus dryinus não têm as escamas tigradas escuras, radiadas, nem os gumes serrados das lâminas típicos de L. tigrinus; P. dryinus é além disso maior e tem restos feltrados de véu. Cerioporus squamosus pode formar em madeira de folhosas chapéus pálidos, escamosos, por vezes em funil, mas tem poros em vez de lâminas, uma base do pé negra e é muito maior. Lentinus brumalis é uma espécie de inverno a primavera com poros, chapéu castanho finamente zonado e sem escamas tigradas.",
+      "notes": "Embora tenha lâminas, pertence à família Polyporaceae. Na literatura menciona-se uma forma abortiva norte-americana com lâminas deformadas; o cogumelo europeu tem lâminas normais.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Lentinus tigrinus este o ciupercă mică, tare, cu lamele, a cărei pălărie albicioasă până la crem este împodobită cu solzi brun-închis, radiari, care amintesc de o blană de tigru. Crește în smocuri pe lemn de foioase îmbibat, mai ales pe sălcii și plopi în păduri de luncă și de mal.",
+      "cap": "Pălăria are 1–8 cm în diametru, la început convexă și ombilicată în centru, apoi adânc infundibuliformă; albicioasă, crem sau ocru pal, dens acoperită cu solzi fini, mat, bruni până aproape negri, radiari, cei mai deși în centru și mai rari spre marginea adesea răsfrântă în jos.",
+      "hymenium": "Lamelele sunt dese, albe până la gălbui și decurente pe picior; muchia este evident dințată sau ferăstruită.",
+      "stipe": "Piciorul are 2–4 cm lungime și 2–5 mm grosime, central sau ușor excentric, adesea îngustat spre bază și uneori curbat; albicios, cel puțin la tinerețe cu solzi bruni ca pe pălărie, și cu o zonă inelară subțire, de scurtă durată, care dispare curând.",
+      "flesh": "Carnea este albă sau gălbuie, fermă și foarte tare sau pieleasă; mirosul slab fructat sau neexprimat, gustul blând.",
+      "sporePrint": "Pulberea sporiferă este albă.",
+      "habitat": "Saprotof pe lemn de foioase îmbibat și în descompunere, mai ales pe sălcii și plopi în păduri de luncă, pe malurile râurilor și în zone inundabile; de obicei în smocuri. În Europa fructifică mai ales din mai până în noiembrie. Sursele diferă asupra sezonului exact: First Nature indică vara și toamna în Marea Britanie, MushroomExpert primăvara până toamna, nahuby.sk februarie până în noiembrie cu un maximum în mai, iar gobe.si mai până în noiembrie cu un maximum de primăvară și de toamnă.",
+      "uses": "Necomestibilă. Carnea este tare și pieleasă. Unele surse menționează că corpurile de fructificare foarte tinere sunt uneori consumate în anumite ținuturi, dar literatura europeană generală consideră specia necomestibilă.",
+      "confusion": "Neolentinus lepideus este de obicei mai mare, are solzi mai grosieri, un inel mai persistent și crește tipic pe lemn de conifere sau pe lemn impregnat, nu în arborete umede de salcie și plop. Pleurotus ostreatus și Pleurotus dryinus nu au solzii tigrați întunecați, radiari, nici muchiile ferăstruite ale lamelelor tipice pentru L. tigrinus; P. dryinus este în plus mai mare și are resturi pâsloase de văl. Cerioporus squamosus poate forma pe lemn de foioase pălării palide, solzoase, uneori infundibuliforme, dar are pori în loc de lamele, o bază a piciorului neagră și este mult mai mare. Lentinus brumalis este o specie de iarnă până primăvară, cu pori, pălărie brună fin zonată și fără solzi tigrați.",
+      "notes": "Deși are lamele, aparține familiei Polyporaceae. În literatură este menționată o formă abortivă nord-americană cu lamele deformate; ciuperca europeană are lamele normale.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Lentinus tigrinus — небольшой жёсткий пластинчатый гриб, чью беловатую или кремовую шляпку украшают тёмно-коричневые радиальные чешуйки, напоминающие тигровую шкуру. Растёт пучками на переувлажнённой древесине лиственных пород, особенно ив и тополей в пойменных и прибрежных лесах.",
+      "cap": "Шляпка 1–8 см в диаметре, сначала выпуклая и пупковидная в центре, позже глубоко воронковидная; беловатая, кремовая или бледно-охристая, густо покрытая мелкими матовыми коричневыми до почти чёрных радиальными чешуйками, наиболее густыми в центре и более редкими к часто подвёрнутому краю.",
+      "hymenium": "Пластинки частые, белые до желтоватых, нисходящие на ножку; край отчётливо зубчатый или пильчатый.",
+      "stipe": "Ножка 2–4 см длиной и 2–5 мм толщиной, центральная или слегка эксцентрическая, часто суженная к основанию и иногда изогнутая; беловатая, по крайней мере в молодости с коричневыми чешуйками, как на шляпке, и с тонкой недолговечной кольцевой зоной, которая скоро исчезает.",
+      "flesh": "Мякоть белая или желтоватая, плотная и очень жёсткая или кожистая; запах слабо фруктовый или невыраженный, вкус мягкий.",
+      "sporePrint": "Споровый порошок белый.",
+      "habitat": "Сапротроф на переувлажнённой гниющей древесине лиственных пород, особенно ив и тополей в пойменных лесах, по берегам рек и на затопляемых участках; обычно пучками. В Европе плодоносит главным образом с мая по ноябрь. Источники расходятся в точных сроках: First Nature указывает лето и осень в Великобритании, MushroomExpert весну–осень, nahuby.sk февраль–ноябрь с пиком в мае, а gobe.si май–ноябрь с весенним и осенним пиком.",
+      "uses": "Несъедобен. Мякоть жёсткая и кожистая. Некоторые источники отмечают, что очень молодые плодовые тела в отдельных местах употребляют в пищу, но общая европейская литература считает вид несъедобным.",
+      "confusion": "Neolentinus lepideus обычно крупнее, имеет более грубые чешуйки, более стойкое кольцо и типично растёт на хвойной или пропитанной древесине, а не во влажных ивово-тополевых насаждениях. У Pleurotus ostreatus и Pleurotus dryinus нет тёмных радиальных тигровых чешуек и пильчатого края пластинок, характерных для L. tigrinus; P. dryinus к тому же крупнее и имеет войлочные остатки покрывала. Cerioporus squamosus на древесине лиственных может образовывать бледные чешуйчатые, иногда воронковидные шляпки, но имеет трубочки вместо пластинок, чёрное основание ножки и значительно крупнее. Lentinus brumalis — зимне-весенний вид с трубочками, тонко зональной коричневой шляпкой и без тигровых чешуек.",
+      "notes": "Хотя у него пластинки, он относится к семейству Polyporaceae. В литературе упоминается североамериканская абортивная форма с уродливыми пластинками; европейский гриб имеет нормальные пластинки.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "Пилолистник тигровый"
+    },
+    "sk": {
+      "description": "Lentinus tigrinus je malá, tuhá lupenatá huba, ktorej belavý až krémový klobúk zdobia tmavohnedé lúčovité šupiny, pripomínajúce tigriu srsť. Rastie v trsoch na podmáčanom dreve listnáčov, najmä vŕb a topolí v lužných a pobrežných lesoch.",
+      "cap": "Klobúk má 1–8 cm v priemere, spočiatku vypuklý a v strede pupkovitý, neskôr hlboko lievikovitý; belavý, krémový alebo bledookrový, husto pokrytý drobnými matnými hnedými až takmer čiernymi lúčovitými šupinami, ktoré sú najhustejšie v strede a k často podvinutému okraju rednú.",
+      "hymenium": "Lupene sú husté, biele až žltkasté, zbiehajú na hlúbik; ostrie je zreteľne zúbkaté alebo pílovité.",
+      "stipe": "Hlúbik je 2–4 cm dlhý a 2–5 mm hrubý, stredový alebo mierne výstredný, často k báze zúžený a niekedy zahnutý; belavý, aspoň za mladi s hnedými šupinami ako na klobúku, a s tenkou, krátkotrvajúcou prstencovou zónou, ktorá čoskoro mizne.",
+      "flesh": "Dužina je biela alebo žltkastá, pevná a veľmi tuhá alebo kožovitá; vôňa slabo ovocná alebo nevýrazná, chuť mierna.",
+      "sporePrint": "Výtrusný prach je biely.",
+      "habitat": "Saprotrofný na podmáčanom tlejúcom dreve listnáčov, najmä vŕb a topolí v lužných lesoch, na brehoch riek a v zaplavovaných územiach; zvyčajne v trsoch. V Európe plodí predovšetkým od mája do novembra. Zdroje sa v presnom období rozchádzajú: First Nature uvádza leto a jeseň v Británii, MushroomExpert jar až jeseň, nahuby.sk február až november s vrcholom v máji a gobe.si máj až november s jarným a jesenným vrcholom.",
+      "uses": "Nejedlá. Dužina je tuhá a kožovitá. Niektoré zdroje uvádzajú, že veľmi mladé plodnice sa v niektorých krajoch jedia, ale obvyklá európska literatúra druh uvádza ako nejedlý.",
+      "confusion": "Neolentinus lepideus býva väčší, má hrubšie šupiny, trvanlivejší prsteň a typicky rastie na dreve ihličnanov alebo na impregnovanom dreve, nie vo vlhkých vŕbových a topoľových porastoch. Pleurotus ostreatus a Pleurotus dryinus nemajú tmavé lúčovité tigrie šupiny ani pílovité ostrie lupení typické pre L. tigrinus; P. dryinus je navyše väčší a má plstnaté zvyšky vela. Cerioporus squamosus môže na dreve listnáčov tvoriť bledé šupinaté, niekedy lievikovité klobúky, ale má rúrky namiesto lupení, čiernu bázu hlúbika a je oveľa väčší. Lentinus brumalis je zimný až jarný druh s rúrkami, tenko pásikavým hnedým klobúkom a bez tigrích šupín.",
+      "notes": "Hoci má lupene, patrí do čeľade chorošovitých (Polyporaceae). V literatúre sa uvádza severoamerická abortívna forma so znetvorenými lupenami; európska huba má lupene normálne.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Lentinus-tigrinus/huzevnatec-tigrovany/houzevnatec-tygrovany/ID1590",
+        "https://fotonet.sk/atlas/fungi_huby/lentinus-tigrinus"
+      ],
+      "label": "húževnatec tigrovaný"
+    },
+    "sl": {
+      "description": "Lentinus tigrinus je majhna, žilava, lističasta goba, katere belkast do kremast klobuk krasijo temno rjave radialne luske, ki spominjajo na tigrov kožuh. Raste v šopih na premočenem lesu listavcev, zlasti vrb in topolov v obrečnih in poplavnih gozdovih.",
+      "cap": "Klobuk meri 1–8 cm, sprva izbočen in na sredini popekast, pozneje globoko lijast; belkast, kremast ali bledo okrast, gosto pokrit z drobnimi matastimi rjavimi do skoraj črnimi radialnimi luskami, ki so najgostejše na sredini in proti pogosto podvihanemu robu redkejše.",
+      "hymenium": "Lističi so gosti, beli do rumenkasti in se spuščajo po betu; ostrina je očitno nazobčana ali žagasta.",
+      "stipe": "Bet je 2–4 cm visok in 2–5 mm debel, osrednji ali rahlo ekscentričen, pogosto zožen proti dnu in včasih ukrivljen; belkast, vsaj v mladosti z rjavimi luskami kot na klobuku, in s tanko, kratkotrajno obročkasto cono, ki kmalu izgine.",
+      "flesh": "Meso je belo ali rumenkasto, čvrsto in zelo žilavo ali usnjato; vonj šibko sadežen ali neznačilen, okus blag.",
+      "sporePrint": "Trosni prah je bel.",
+      "habitat": "Saprotrofna na premočenem, trohnečem lesu listavcev, zlasti vrb in topolov v močvirnih, obrečnih in poplavnih sestojih; običajno v šopih. V Evropi plodovi večinoma od maja do novembra. Viri se o natančni sezoni razhajajo: First Nature navaja poletje in jesen v Britaniji, MushroomExpert pomlad do jeseni, nahuby.sk februar do novembra z vrhom v maju, gobe.si pa maj do novembra s pomladnim in jesenskim vrhom.",
+      "uses": "Neužitna. Meso je žilavo in usnjato. Nekateri viri navajajo, da zelo mlade gobe ponekod jedo, a splošna evropska literatura vrsto navaja kot neužitno.",
+      "confusion": "Neolentinus lepideus je običajno večji, ima grobejše luske, obstojnejši obroček in raste predvsem na lesu iglavcev ali na impregniranem lesu, ne pa v mokrih vrbovih in topolovih sestojih. Pleurotus ostreatus in Pleurotus dryinus nimata temnih radialnih tigrovskih lusk niti žagastih oštrin lističev, značilnih za L. tigrinus; P. dryinus je tudi večji in ima plstenaste ostanke ovojnice. Cerioporus squamosus lahko na lesu listavcev tvori blede, luskaste, včasih lijaste klobuke, vendar ima trosovnico iz cevk namesto lističev, črno bazo beta in je precej večji. Lentinus brumalis je zimsko-pomladanska vrsta s cevkami, tanko pasastim rjavim klobukom in brez tigrovskih lusk.",
+      "notes": "Čeprav ima lističe, spada v družino Polyporaceae. V literaturi je omenjena severnoameriška abortivna oblika s spremenjenimi lističi; evropska goba ima normalne lističe.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gobe.si/Gobe/LentinusTigrinus"
+      ],
+      "label": "tigrasta strnjenka"
+    },
+    "sr": {
+      "description": "Lentinus tigrinus је мала, жилава, листићава гљива чији беличаст до крем шешир красе тамносмеђе зракасте љуске, налик тигровом крзну. Расте у групама на натопљеном дрвету лишћара, нарочито врба и топола у плавним и приобалним шумама.",
+      "cap": "Шешир је 1–8 cm широк, најпре испупчен и на средини пупчасто удубљен, касније дубоко левкаст; беличаст, крем или бледоокераст, густо покривен ситним мат смеђим до готово црним зракастим љускама које су најгушће на средини, а према често подвијеном ободу ређе.",
+      "hymenium": "Листићи су густо поређани, бели до жућкасти и силазе низ дршку; оштрица је јасно назубљена или тестераста.",
+      "stipe": "Дршка је 2–4 cm висока и 2–5 mm дебела, средишња или мало ексцентрична, често сужена према дну и понекад савијена; беличаста, бар у младости са смеђим љускама као на шеширу, и са танком, краткотрајном прстенастом зоном која брзо нестаје.",
+      "flesh": "Месо је бело или жућкасто, чврсто и врло жилаво или кожасто; мирис слабо воћни или неизражен, укус благ.",
+      "sporePrint": "Отисак спора је бео.",
+      "habitat": "Сапротрофна на натопљеном, трулом дрвету лишћара, нарочито врба и топола у мочварним, речним и плавним састојинама; обично у групама. У Европи плодоноси углавном од маја до новембра. Извори се не слажу о тачној сезони: First Nature наводи лето и јесен у Британији, MushroomExpert пролеће до јесени, nahuby.sk фебруар до новембра са врхом у мају, а gobe.si мај до новембра са пролећним и јесењим врхом.",
+      "uses": "Нејестива. Месо је жилаво и кожасто. Неки извори наводе да се врло млада плодоносна тела понегде једу, али општа европска литература врсту наводи као нејестиву.",
+      "confusion": "Neolentinus lepideus обично је већи, има грубље љуске, трајнији прстен и типично расте на дрвету четинара или на импрегнираном дрвету, а не у влажним врбовим и тополовим састојинама. Pleurotus ostreatus и Pleurotus dryinus немају тамне зракасте тиграсте љуске ни тестерасте оштрице листића својствене L. tigrinus; P. dryinus је уз то већи и има филцасте остатке вела. Cerioporus squamosus на дрвету лишћара може образовати бледе, љускаве, понекад левкасте шешире, али има цевчице уместо листића, црну базу дршке и знатно је већи. Lentinus brumalis је зимско-пролећна врста са цевчицама, танко зонираним смеђим шеширом и без тиграстих љуски.",
+      "notes": "Иако има листиће, припада породици Polyporaceae. У литератури се помиње северноамерички абортивни облик са изобличеним листићима; европска гљива има нормалне листиће.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "Lentinus tigrinus är en liten, seg, skivlingartad svamp vars vitaktiga till krämfärgade hatt pryds av mörkbruna, radiära fjäll som påminner om en tigerpäls. Den växer i klasar på vattendränkt lövved, särskilt vide och poppel i svämskogar och längs stränder.",
+      "cap": "Hatten är 1–8 cm i diameter, först välvd och navlad i mitten, senare djupt trattformad; vitaktig, krämfärgad eller blekt ockrafärgad, tätt täckt av fina, matta, bruna till nästan svarta, radiära fjäll som är tätast i mitten och glesare mot den ofta inrullade kanten.",
+      "hymenium": "Skivorna är täta, vita till gulaktiga och löper ned på foten; eggen är tydligt tandad eller sågtandad.",
+      "stipe": "Foten är 2–4 cm lång och 2–5 mm tjock, central eller något excentrisk, ofta avsmalnande mot basen och ibland böjd; vitaktig, åtminstone ung med bruna fjäll som på hatten, och med en tunn, kortlivad ringzon som snart försvinner.",
+      "flesh": "Köttet är vitt eller gulaktigt, fast och mycket segt eller läderartat; lukten svagt fruktig eller obetydlig, smaken mild.",
+      "sporePrint": "Sporavtrycket är vitt.",
+      "habitat": "Saprotrof på vattendränkt, ruttnande lövved, särskilt vide och poppel i svämskogar, längs flodstränder och i översvämningsområden; vanligen i klasar. I Europa fruktifierar den främst från maj till november. Källorna är oense om den exakta säsongen: First Nature anger sommar och höst i Storbritannien, MushroomExpert vår till höst, nahuby.sk februari till november med topp i maj, och gobe.si maj till november med en vår- och hösttopp.",
+      "uses": "Oätlig. Köttet är segt och läderartat. Vissa källor nämner att mycket unga fruktkroppar äts i vissa trakter, men den allmänna europeiska litteraturen anger arten som oätlig.",
+      "confusion": "Neolentinus lepideus är vanligen större, har grövre fjäll, en mer beständig ring och växer typiskt på barrved eller impregnerat virke, inte i fuktiga vide- och poppelbestånd. Pleurotus ostreatus och Pleurotus dryinus saknar de mörka, radiära tigerfjällen och de sågtandade skiveggarna som utmärker L. tigrinus; P. dryinus är dessutom större och har filtiga velumrester. Cerioporus squamosus kan på lövved bilda bleka, fjälliga, ibland trattformade hattar, men har rör i stället för skivor, en svart fotbas och är mycket större. Lentinus brumalis är en vinter- till vårart med rör, en fint zonerad brun hatt och utan tigerfjäll.",
+      "notes": "Även om den har skivor tillhör den familjen Polyporaceae. I litteraturen nämns en nordamerikansk abortiv form med missbildade skivor; den europeiska svampen har normala skivor.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "Tigermussling"
+    },
+    "tr": {
+      "description": "Lentinus tigrinus, beyazımsı veya krem renkli şapkası kaplan postunu andıran koyu kahverengi, ışınsal pulcuklarla süslü, küçük, sert, lamelli bir mantardır. Özellikle taşkın ve kıyı ormanlarındaki söğüt ve kavaklar olmak üzere ıslak yapraklı ağaç odununda kümeler halinde büyür.",
+      "cap": "Şapka 1–8 cm çapında, önce kubbeli ve ortası göbekli, sonra derin huni biçiminde; beyazımsı, krem veya soluk okr, ortada en sık, çoğu zaman içeri kıvrık kenara doğru seyrekleşen ince, mat, kahverengiden neredeyse siyaha kadar ışınsal pulcuklarla sık örtülüdür.",
+      "hymenium": "Lameller sık, beyaz veya sarımsı ve sapa inen; kenar belirgin biçimde dişli veya testerelidir.",
+      "stipe": "Sap 2–4 cm uzunluğunda ve 2–5 mm kalınlığında, merkezî veya hafif eksantrik, çoğu zaman tabana doğru incelen ve bazen eğri; beyazımsı, en azından gençken şapkadakiler gibi kahverengi pulcuklu ve kısa süre sonra kaybolan ince, kısa ömürlü bir halka kuşağına sahiptir.",
+      "flesh": "Et beyaz veya sarımsı, sert ve çok tok veya derimsi; koku zayıf meyvemsi veya belirgin değil, tat yumuşak.",
+      "sporePrint": "Spor izi beyazdır.",
+      "habitat": "Özellikle söğüt ve kavak olmak üzere ıslak, çürüyen yapraklı ağaç odununda saprotrof, taşkın ormanlarında, ırmak kıyılarında ve taşkın alanlarında; genellikle kümeler halinde. Avrupa’da meyve gövdeleri başlıca mayıstan kasıma kadar görünür. Kaynaklar kesin mevsim konusunda ayrılır: First Nature Britanya’da yaz ve sonbaharı, MushroomExpert ilkbahardan sonbahara, nahuby.sk şubattan kasıma mayıs zirvesiyle, gobe.si mayıstan kasıma ilkbahar ve sonbahar zirvesiyle verir.",
+      "uses": "Yenmez. Eti tok ve derimsidir. Bazı kaynaklar çok genç meyve gövdelerinin bazı yerlerde yenildiğini belirtir, ancak genel Avrupa yazını türü yenmez sayar.",
+      "confusion": "Neolentinus lepideus genellikle daha büyük, daha kaba pulcuklu, daha kalıcı halkalıdır ve tipik olarak iğne yapraklı veya emprenyeli odunda, ıslak söğüt-kavak topluluklarında değil büyür. Pleurotus ostreatus ve Pleurotus dryinus, L. tigrinus’a özgü koyu, ışınsal kaplan pulcuklarından ve testereli lamel kenarlarından yoksundur; P. dryinus ayrıca daha büyük ve keçemsi örtü kalıntılıdır. Cerioporus squamosus yapraklı odunda soluk, pulcuklu, kimi zaman huni biçimli şapkalar oluşturabilir, ancak lamel yerine gözenekleri, siyah sap tabanı vardır ve çok daha büyüktür. Lentinus brumalis gözenekli, ince kuşaklı kahverengi şapkalı ve kaplan pulcuksuz kış-ilkbahar türüdür.",
+      "notes": "Lamelleri olsa da Polyporaceae familyasına aittir. Yazında bozulmuş lamelli Kuzey Amerika abortif bir formu anılır; Avrupa mantarının lamelleri normaldir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Lentinus tigrinus — невеликий жорсткий пластинчастий гриб, чию білувату або кремову шапинку прикрашають темно-коричневі радіальні лусочки, що нагадують тигрову шкуру. Росте пучками на перезволоженій деревині листяних порід, особливо верб і тополь у заплавних і прибережних лісах.",
+      "cap": "Шапинка 1–8 см у діаметрі, спочатку опукла й пупкоподібна в центрі, пізніше глибоко лійкоподібна; білувата, кремова або блідо-охриста, густо вкрита дрібними матовими коричневими до майже чорних радіальними лусочками, найгустішими в центрі й рідшими до часто підгорнутого краю.",
+      "hymenium": "Пластинки густі, білі до жовтуватих, низхідні на ніжку; край виразно зубчастий або пилчастий.",
+      "stipe": "Ніжка 2–4 см завдовжки і 2–5 мм завтовшки, центральна або трохи ексцентрична, часто звужена до основи і іноді зігнута; білувата, принаймні замолоду з коричневими лусочками, як на шапинці, і з тонкою нетривалою кільцевою зоною, яка скоро зникає.",
+      "flesh": "М’якоть біла або жовтувата, щільна і дуже жорстка або шкіряста; запах слабко фруктовий або невиразний, смак м’який.",
+      "sporePrint": "Споровий порошок білий.",
+      "habitat": "Сапротроф на перезволоженій гнилій деревині листяних порід, особливо верб і тополь у заплавних лісах, на берегах річок і на затоплюваних ділянках; зазвичай пучками. У Європі плодоносить здебільшого з травня по листопад. Джерела розходяться в точних термінах: First Nature вказує літо й осінь у Великій Британії, MushroomExpert весну–осінь, nahuby.sk лютий–листопад з піком у травні, а gobe.si травень–листопад із весняним і осіннім піком.",
+      "uses": "Неїстівний. М’якоть жорстка й шкіряста. Деякі джерела зазначають, що дуже молоді плодові тіла в окремих місцях вживають у їжу, але загальна європейська література вважає вид неїстівним.",
+      "confusion": "Neolentinus lepideus зазвичай більший, має грубіші лусочки, стійкіше кільце і типово росте на хвойній або просоченій деревині, а не у вологих вербово-тополевих насадженнях. У Pleurotus ostreatus і Pleurotus dryinus немає темних радіальних тигрових лусочок і пилчастого краю пластинок, властивих L. tigrinus; P. dryinus до того ж більший і має повстисті залишки покривала. Cerioporus squamosus на деревині листяних може утворювати бліді лускаті, іноді лійкоподібні шапинки, але має трубочки замість пластинок, чорну основу ніжки і значно більший. Lentinus brumalis — зимово-весняний вид із трубочками, тонко зональною коричневою шапинкою і без тигрових лусочок.",
+      "notes": "Хоча в нього пластинки, він належить до родини Polyporaceae. У літературі згадується північноамериканська абортивна форма зі спотвореними пластинками; європейський гриб має нормальні пластинки.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "Lentinus tigrinus 是一种小型、坚韧、具菌褶的真菌，其近白色至乳黄色菌盖上饰有深褐色放射状鳞片，状如虎皮。常成簇生于浸水的阔叶树木上，尤其是河漫滩和河岸林中的柳树与杨树。",
+      "cap": "菌盖直径 1–8 厘米，起初凸起、中央脐状，后呈深漏斗形；近白色、乳黄色或浅赭色，密被细小、无光泽、褐色至近黑色的放射状鳞片，中央最密，向常内卷的边缘渐疏。",
+      "hymenium": "菌褶密，白色至带黄色，沿菌柄延生；褶缘明显齿状或锯齿状。",
+      "stipe": "菌柄长 2–4 厘米、粗 2–5 毫米，中生或稍偏生，常向基部渐细，有时弯曲；近白色，至少幼时具与菌盖相似的褐色鳞片，并有很快消失的薄而短暂的环带。",
+      "flesh": "菌肉白色或带黄色，结实且非常坚韧或革质；气味微带果香或不显著，味道温和。",
+      "sporePrint": "孢子印白色。",
+      "habitat": "腐生于浸水、腐烂的阔叶树木，尤其是河漫滩林、河岸和洪泛区的柳树与杨树；通常成簇。在欧洲，子实体主要出现于 5 月至 11 月。各来源对确切季节并不一致：First Nature 记英国为夏秋，MushroomExpert 记春至秋，nahuby.sk 记 2–11 月并以 5 月为高峰，gobe.si 记 5–11 月并有春季和秋季高峰。",
+      "uses": "不可食用。菌肉坚韧革质。有些来源提到极幼的子实体在某些地方会被食用，但一般欧洲文献将本种视为不可食用。",
+      "confusion": "Neolentinus lepideus 通常较大，鳞片更粗，菌环更持久，典型生于针叶树木或防腐木材上，而非潮湿的柳杨林中。Pleurotus ostreatus 和 Pleurotus dryinus 没有 L. tigrinus 特有的深色放射状虎纹鳞片和锯齿状褶缘；P. dryinus 还更大，并有毡状菌幕残片。Cerioporus squamosus 可在阔叶树木上形成浅色、具鳞、有时呈漏斗形的菌盖，但具管孔而非菌褶，柄基部黑色，且大得多。Lentinus brumalis 是冬至春季的管孔种类，菌盖褐色并有细环带，无虎纹鳞片。",
+      "notes": "虽有菌褶，但属于多孔菌科（Polyporaceae）。文献记载北美有一种菌褶畸形的败育型；欧洲的个体具正常菌褶。",
+      "names": [
+        "虎皮香菇",
+        "虎纹香菇"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1513219"
+      ],
+      "label": "虎皮韧伞"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus tigrinus",
+      "author": "Bull.",
+      "year": 1782,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Panus tigrinus",
+      "author": "(Bull.) Singer",
+      "year": 1951,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Pleurotus tigrinus",
+      "author": "(Bull.) Kühner",
+      "year": 1980,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Omphalia tigrina",
+      "author": "(Bull.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Clitocybe tigrina",
+      "author": "(Bull.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Pocillaria tigrina",
+      "author": "(Bull.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lentodium tigrinum",
+      "author": "(Bull.) Pat.",
+      "year": 1900,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polyporus gerdai",
+      "author": "D. Krüger",
+      "year": 2004,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Agaricus dunalii",
+      "author": "DC.",
+      "year": 1815,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lentinus dunalii",
+      "author": "(DC.) Fr.",
+      "year": 1825,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Pocillaria dunalii",
+      "author": "(DC.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lentinus fimbriatus",
+      "author": "Curr.",
+      "year": 1863,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Pocillaria fimbriata",
+      "author": "(Curr.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 300,
+  "citation": "Syst. orb. veg. (Lundae): 78 (1825)"
+},
+{
+  "name": "Cyanosporus caesius",
+  "author": "(Schrad.) McGinty",
+  "family": "Postiaceae",
+  "genus": "Cyanosporus",
+  "order": "Polyporales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Polyporales",
+    "Postiaceae",
+    "Cyanosporus"
+  ],
+  "summary": [
+    "Polyporales",
+    "Postiaceae",
+    "Cyanosporus"
+  ],
+  "edibility": "inedible",
+  "hymenium": "tubes",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "white",
+    "dark"
+  ],
+  "capFrom": 1.0,
+  "capTo": 5.0,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "bělochoroš modravý",
+    "de": "Blauender Saftporling",
+    "en": "Conifer Blueing Bracket",
+    "fi": "sinikääpä",
+    "hu": "kékesedő likacsosgomba",
+    "nl": "Blauwe kaaszwam",
+    "pl": "Białak modry",
+    "ru": "постия синевато-серая",
+    "sk": "šťavnatec modrastý",
+    "sl": "modri sinjetrosnik",
+    "sv": "blåticka",
+    "zh": "灰藍寡孔菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Blauer Saftporling"
+    ],
+    "en": [
+      "Blue Cheese Polypore"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "elkékülő likacsosgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "Drobnoporek modry"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/postia-caesia.php",
+      "https://www.myko.cz/myko-atlas/Postia-caesia/",
+      "https://botany.cz/cs/postia-caesia/",
+      "https://www.nahuby.sk/atlas-hub/Cyanosporus-caesius/stavnatec-modrasty/belochoros-modravy/ID1661",
+      "https://fotonet.sk/atlas/fungi_huby/postia-caesia",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=144401",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=438906",
+      "https://api.gbif.org/v1/species/2542912",
+      "https://api.checklistbank.org/dataset/3LR/nameusage/32NXS",
+      "https://www.wikidata.org/wiki/Q104899492",
+      "https://www.inaturalist.org/taxa/959237-Cyanosporus-caesius"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Cyanosporus-caesius/stavnatec-modrasty/belochoros-modravy/ID1661",
+      "https://fotonet.sk/atlas/fungi_huby/postia-caesia",
+      "https://botany.cz/cs/postia-caesia/",
+      "https://www.myko.cz/myko-atlas/Postia-caesia/",
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "da": [],
+    "de": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "no": [],
+    "pl": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Cyanosporus-caesius/stavnatec-modrasty/belochoros-modravy/ID1661",
+      "https://fotonet.sk/atlas/fungi_huby/postia-caesia"
+    ],
+    "sl": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q104899492"
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Grok Imagine)",
+    "license": "not stated",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_1.webp",
+      "author": "Daniel Ghyselinck",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/769909193/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_2.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/243006466/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_3.webp",
+      "author": "dschigel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/10197544/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_4.webp",
+      "author": "Jens Ullenius",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/438922613/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_5.webp",
+      "author": "sharoncooper",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/327619910/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius@1600.webp",
+      "author": "Adrian Benko (Grok Imagine)",
+      "license": "not stated",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius@1600.webp",
+      "basedOn": [],
+      "existingMark": "Supplied Grok Imagine plate, typified source /workspace/jobs/Cyanosporus_caesius/plate_source/Cyanosporus_caesius_grok_imagine.jpg, 864×1152 RGB JPEG, 397802 bytes, SHA-256 dacd342bcdfaa5ce2c55ab6781d3fba73f8447197624271aaa43372fa8fc8e5d, Exif Orientation none, already on a paper background, signed “Grok Imagine”. The art interior was not regenerated or repainted. A visual typify of a 3× zoom with a line at the official 48 px right trim, and a numeric typify of dark signature ink (luminance < 140) in the source, places the rightmost stroke of the final “e” of Imagine about 74 px from the right edge and well above the bottom edge, so a centred 48 px left-and-right trim does not clip the signature. No paper-only margin was added. After the official 48 px trim the source is 768×1152, an exact 2:3 rectangle. Official colour-weighted multiply on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c), trimPxPerSide 48, artScale 2.0833333333333335 (2× upscale softness disclosed). Anatomy accepted after the official 1600 multiply: a detached pore-underside view of a thin, pale bracket in the upper left; a thin vertical section of the same thin cap, showing the short tube layer, in the upper right; and, in the lower centre, three thin blue-grey hairy brackets on a mossy bark-covered branch, some showing the white pore surface. Generous empty margins; no title, Latin name, caption, labels, figure letters or printed figure numbers. A small handwritten “Grok Imagine” signature is clearly inset in the bottom-right corner and is not clipped by the 48 px trim. Official plate@1600 SHA-256 1e1fd0d7c8f2d000048f6d628d509736a1e52e5817b471c422b1cb191401384d; plate@400 SHA-256 3e70a55a0803c73c2011348e44f120eba44a5dd3f69699962b25d3014302a917. plateCredit author “Adrian Benko (Grok Imagine)”; license “not stated”, matching the typified live Leucocoprinus birnbaumii and Lentinus plate credit license, because no official Grok Imagine license string is sourced."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_1.webp",
+      "author": "Daniel Ghyselinck",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/769909193/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_2.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/243006466/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_3.webp",
+      "author": "dschigel",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/10197544/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_4.webp",
+      "author": "Jens Ullenius",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/438922613/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Polyporales/Postiaceae/Cyanosporus_caesius/Cyanosporus_caesius_5.webp",
+      "author": "sharoncooper",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/327619910/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "Cyanosporus caesius فطر رفّ سنوي صغير ناعم، أبيض في البداية، ثم يكتسب سريعًا لونًا رماديًا مائلًا إلى الأزرق مميزًا، ولا سيما بعد اللمس. ينمو على خشب المخروطيات الشديد التعفن، وغالبًا على تنوب متحلل في غابة رطبة ظليلة.",
+      "cap": "الأجسام الثمرية عادة بعرض 1–5 سم وسُمك يصل إلى 1 سم، وكثيرًا ما تكون ملتصقة من الجانب كرفّ نصف دائري أو مروحي، وأحيانًا في صفوف قصيرة أو طبقات. السطح العلوي دقيق الشعيرات، بتجاعيد شعاعية ضحلة وحافة متموجة قليلًا، غالبًا أفتح لونًا؛ أبيض أولًا ثم رمادي مزرق، ويزرق بسرعة نسبيًا عند اللمس.",
+      "hymenium": "أنابيب تنتهي بمسام بيضاء دقيقة، 4–6 في الملليمتر. قد يكتسب سطح المسام أيضًا مسحة زرقاوية.",
+      "stipe": "غالبًا ما تكون غائبة؛ يلتصق الجسم الثمري بالخشب من الجانب. لا يُوصف ساق واضح.",
+      "flesh": "طري ومائي وهو طازج، أبيض، يزرق عند الضغط. الرائحة خفيفة؛ والطعم خفيف أو شبه معدوم.",
+      "sporePrint": "أزرق شاحب جدًا، أو أبيض؛ والمصادر لا تتفق. يذكر First Nature طبعة أبواغ زرقاء شاحبة جدًا، وmyko.cz بيضاء.",
+      "habitat": "رمّي على خشب المخروطيات الميت الشديد التعفن، ولا سيما التنوب، في غابة رطبة ظليلة؛ ولا يُسجَّل على الأشجار العريضة الأوراق إلا أحيانًا. تظهر الأجسام الثمرية الطازجة أساسًا من يونيو إلى نوفمبر، وقد تبقى الرفوف القديمة طوال السنة. يلاحظ First Nature أن الأجسام الثمرية تُرى معظم السنة وأن الأبواغ تتحرر في أواخر الخريف؛ ويذكر botany.cz يوليو إلى نوفمبر.",
+      "uses": "غير صالح للأكل. ثلاثة مصادر من وسط أوروبا تذكر النوع غير صالح للأكل. ويكتب First Nature، على نحو غير معتاد، أنه يُعدّ عمومًا صالحًا للأكل؛ ويُذكر هذا الخلاف ولا يُتبع هنا.",
+      "confusion": "Fuscopostia fragilis رفّ سنوي ناعم شاحب أيضًا على خشب المخروطيات، لكنه يسمر إلى أحمر بني بدل أن يزرق ولا يكوّن قبعة رمادية مزرقة. وقد يشبهه Trametes hirsuta في هيئته الشاحبة المشعرة، لكنه أشد صلابة ومخطط المناطق ولا يزرق وينمو عادة على العريضات الأوراق. وليس في هذا الفهرس فطريات مسامية أخرى تزرق من المركّب نفسه ذات قوام جبني؛ ولا تفرق الصور الميدانية بينها دائمًا، لذا ينبغي تناول تعيين الجموع غير النموذجية أو المجموعة من العريضات الأوراق بحذر.",
+      "notes": "البقعة الزرقاء التي تظهر عند اللمس هي أوضح علامة ميدانية. وقد تنتمي الجموع من العريضات الأوراق، أو تلك التي تكاد لا تزرق، إلى نوع قريب من المركّب نفسه ولا يمكن تسميتها دائمًا من الصور.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Cyanosporus caesius е малка, мека, едногодишна конзолна тръбеста гъба, отначало бяла, която скоро придобива характерен сивосин оттенък, особено след допир. Расте върху добре изгнила иглолистна дървесина, най-често върху разлагащ се смърч във влажна, сенчеста гора.",
+      "cap": "Плодните тела са типично широки 1–5 cm и дебели до 1 cm, обикновено странично прикрепени като полукръгла или ветрилообразна конзола, понякога в къси редици или етажи. Горната повърхност е финно окосмена, с плитки радиални бръчки и леко вълнист, често по-светъл ръб; отначало бяла, после сивосина, и доста бързо посинява при допир.",
+      "hymenium": "Тръбички, завършващи с мънички бели пори, 4–6 на милиметър. Повърхността на порите също може да придобие синкав оттенък.",
+      "stipe": "Обикновено липсва; плодното тяло е прикрепено странично към дървесината. Ясна пънче не се описва.",
+      "flesh": "Прясна мека и водниста, бяла, посиняваща при натиск. Миризма слаба; вкус слаб или почти никакъв.",
+      "sporePrint": "Много бледосин или бял; източниците не съвпадат. First Nature посочва много бледосин споров прах, myko.cz — бял.",
+      "habitat": "Сапротроф върху добре изгнила мъртва иглолистна дървесина, особено смърч, във влажна, сенчеста гора; само от време на време е посочен и върху широколистни. Пресните плодни тела се появяват главно от юни до ноември, а старите конзоли могат да останат през цялата година. First Nature отбелязва, че плодните тела се виждат през голяма част от годината, а спорите се освобождават късна есен; botany.cz посочва юли–ноември.",
+      "uses": "Неядлива. Три централноевропейски източника дават вида като неядлив. First Nature необичайно пише, че обикновено се смята за ядлив; това несъгласие е посочено и тук не се следва.",
+      "confusion": "Fuscopostia fragilis също е мека, бледа едногодишна конзола върху иглолистна дървесина, но при натиск покафенява червеникавокафяво, а не посинява, и не развива сивосина шапка. Trametes hirsuta в блед, окосмен вид може да прилича, но е по-жилава, зонирана, не посинява и обикновено расте върху широколистни. Други посиняващи сиренеподобни тръбести гъби от същия комплекс няма в този каталог; теренните снимки не винаги ги разделят, затова определенията на нетипични или от широколистни сборове трябва да се приемат внимателно.",
+      "notes": "Синьото оцветяване при допир е най-полезният теренен белег. Сборове от широколистни, или такива, които едва посиняват, могат да принадлежат на близък вид от същия комплекс и не винаги могат да се определят по снимки.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Cyanosporus caesius je malá, měkká, jednoletá chorošovitá plodnice, která je zprvu bílá a brzy nabývá výrazného šedomodrého tónu, zvláště po otlačení. Roste na dobře zetlelém dřevě jehličnanů, nejčastěji na trouchnivějícím smrku ve vlhkém, stinném lese.",
+      "cap": "Plodnice jsou typicky 1–5 cm široké a až 1 cm tlusté, obvykle bokem přirostlé jako polokruhovitá nebo vějířovitá konzola, někdy v krátkých řadách nebo stupních. Povrch je jemně plstnatý, s mělkými radiálními vráskami a mírně zvlněným, často světlejším okrajem; zprvu bílý, později šedomodrý, a po dotyku poměrně rychle modrá.",
+      "hymenium": "Rourky končí drobnými bílými póry, 4–6 na milimetr. Povrch pórů může rovněž nabýt namodralého odstínu.",
+      "stipe": "Obvykle chybí; plodnice je k dřevu přirostlá bokem. Zřetelný třeň není popisován.",
+      "flesh": "Za čerstva měkká a vodnatá, bílá, na otlačení modrá. Vůně mírná; chuť mírná nebo téměř žádná.",
+      "sporePrint": "Velmi bledě modrý, nebo bílý; zdroje se neshodují. First Nature uvádí velmi bledě modrý výtrusný prach, myko.cz bílý.",
+      "habitat": "Saprotrofní na dobře zetlelém odumřelém dřevě jehličnanů, především smrku, ve vlhkém, stinném lese; jen občas je uváděn i na listnáčích. Čerstvé plodnice se objevují hlavně od června do listopadu a staré konzoly mohou přetrvávat po celý rok. First Nature poznamenává, že plodnice lze vidět po většinu roku a výtrusy se uvolňují koncem podzimu; botany.cz uvádí červenec až listopad.",
+      "uses": "Nejedlý. Tři středoevropské zdroje uvádějí druh jako nejedlý. First Nature, neobvykle, píše, že je obecně považován za jedlý; tento rozpor je uveden a zde se jím neřídíme.",
+      "confusion": "Fuscopostia fragilis je rovněž měkká, bledá jednoletá konzola na dřevě jehličnanů, ale otlačením hnědne až červenohnědne, nikoli modrá, a nevytváří šedomodrý klobouk. Trametes hirsuta může v bledé a chlupaté podobě vypadat podobně, je však tužší, pásovaná, nemodrá a obvykle roste na listnáčích. Další modrající „sýrové“ choroše z téhož komplexu v tomto katalogu nejsou; terénní fotografie je ne vždy odliší, proto je třeba identifikace atypických nebo listnáčových sběrů brát s rezervou.",
+      "notes": "Modré zbarvení po otlačení je nejužitečnějším terénním znakem. Sběry na listnáčích, nebo takové, které téměř nemodrají, mohou patřit blízce příbuznému druhu téhož komplexu a z fotografií je nelze vždy určit.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Cyanosporus-caesius/stavnatec-modrasty/belochoros-modravy/ID1661",
+        "https://fotonet.sk/atlas/fungi_huby/postia-caesia",
+        "https://botany.cz/cs/postia-caesia/",
+        "https://www.myko.cz/myko-atlas/Postia-caesia/",
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "bělochoroš modravý"
+    },
+    "da": {
+      "description": "Cyanosporus caesius er en lille, blød, etårig konsolsvamp, der først er hvid og snart får en tydelig blågrå tone, især efter berøring. Den vokser på velrådnet nåletræ, oftest på forrådnende gran i fugtig, skygget skov.",
+      "cap": "Frugtlegemerne er typisk 1–5 cm brede og op til 1 cm tykke, sædvanligvis fæstnet i siden som en halvcirkelformet eller vifteformet konsol, undertiden i korte rækker eller etager. Oversiden er fint håret, med lave radiale rynker og en let bølget, ofte lysere rand; først hvid, derefter blågrå, og den blåner ret hurtigt ved berøring.",
+      "hymenium": "Rør, der ender i bittesmå hvide porer, 4–6 pr. millimeter. Porefladen kan også antage et blåligt skær.",
+      "stipe": "Sædvanligvis mangler den; frugtlegemet er fæstnet til veddet i siden. En tydelig stok er ikke beskrevet.",
+      "flesh": "I frisk tilstand blød og vandig, hvid, blånende ved tryk. Lugt mild; smag mild eller næsten ingen.",
+      "sporePrint": "Meget blegblåt eller hvidt; kilderne er uenige. First Nature angiver et meget blegblåt sporestøv, myko.cz et hvidt.",
+      "habitat": "Saprotrof på velrådnet dødt nåletræ, især gran, i fugtig, skygget skov; kun lejlighedsvis også angivet på løvtræ. Friske frugtlegemer viser sig især fra juni til november, og gamle konsoller kan blive stående hele året. First Nature bemærker, at frugtlegemer kan ses det meste af året, og at sporerne frigives sent på efteråret; botany.cz angiver juli til november.",
+      "uses": "Uspiselig. Tre centraleuropæiske kilder anfører arten som uspiselig. First Nature skriver usædvanligt, at den almindeligvis anses for spiselig; denne uenighed er anført og følges ikke her.",
+      "confusion": "Fuscopostia fragilis er ligeledes en blød, bleg etårig konsol på nåletræ, men den bruner rødbrunt i stedet for at blåne og udvikler ikke en blågrå hat. Trametes hirsuta kan i bleg, håret form ligne, men den er sejere, zoneret, blåner ikke og vokser sædvanligvis på løvtræ. Andre blånende ostagtige poresvampe fra samme kompleks findes ikke i dette katalog; feltfotografier skiller dem ikke altid, så bestemmelse af atypiske eller på løvtræ indsamlede fund skal behandles med forsigtighed.",
+      "notes": "Den blå farvereaktion ved berøring er det mest nyttige feltkendetegn. Fund på løvtræ, eller sådanne der næsten ikke blåner, kan tilhøre en nærtbeslægtet art i samme kompleks og kan ikke altid navngives ud fra fotografier.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "de": {
+      "description": "Cyanosporus caesius ist ein kleiner, weicher, einjähriger Konsolenpilz, der zunächst weiß ist und bald einen deutlich blaugrauen Ton annimmt, besonders nach Berührung. Er wächst an gut verrottetem Nadelholz, meist an zerfallender Fichte in feuchtem, schattigem Wald.",
+      "cap": "Die Fruchtkörper sind typischerweise 1–5 cm breit und bis 1 cm dick, gewöhnlich seitlich angewachsen als halbkreisförmige oder fächerförmige Konsole, manchmal in kurzen Reihen oder Etagen. Die Oberseite ist fein behaart, mit seichten radialen Runzeln und einem leicht welligen, oft helleren Rand; zuerst weiß, dann blaugrau, und sie blaut recht schnell nach Berührung.",
+      "hymenium": "Röhren, die in winzigen weißen Poren enden, 4–6 je Millimeter. Die Porenfläche kann ebenfalls einen bläulichen Ton annehmen.",
+      "stipe": "Gewöhnlich fehlt er; der Fruchtkörper ist seitlich am Holz angewachsen. Ein deutlicher Stiel wird nicht beschrieben.",
+      "flesh": "Frisch weich und wässrig, weiß, auf Druck blauend. Geruch mild; Geschmack mild oder fast fehlend.",
+      "sporePrint": "Sehr blassblau oder weiß; die Quellen stimmen nicht überein. First Nature gibt einen sehr blassblauen Sporenabdruck an, myko.cz einen weißen.",
+      "habitat": "Saprotroph an gut verrottetem totem Nadelholz, besonders Fichte, in feuchtem, schattigem Wald; nur gelegentlich auch an Laubholz angegeben. Frische Fruchtkörper erscheinen vor allem von Juni bis November, und alte Konsolen können das ganze Jahr über stehen bleiben. First Nature merkt an, dass Fruchtkörper den größten Teil des Jahres zu sehen sind und die Sporen im späten Herbst freigesetzt werden; botany.cz gibt Juli bis November an.",
+      "uses": "Ungenießbar. Drei mitteleuropäische Quellen führen die Art als ungenießbar. First Nature schreibt ungewöhnlicherweise, sie gelte allgemein als essbar; dieser Widerspruch wird angegeben und hier nicht übernommen.",
+      "confusion": "Fuscopostia fragilis ist ebenfalls eine weiche, blasse einjährige Konsole an Nadelholz, bräunt aber rötlichbraun statt blau und entwickelt keine blaugraue Hutoberseite. Trametes hirsuta kann in blasser, haariger Form ähnlich aussehen, ist aber zäher, gezont, blaut nicht und wächst gewöhnlich an Laubholz. Weitere blauende käseartige Porlinge desselben Komplexes fehlen in diesem Katalog; Geländefotos trennen sie nicht immer, daher sind Bestimmungen untypischer oder an Laubholz gesammelter Funde mit Vorsicht zu behandeln.",
+      "notes": "Die Blaufärbung nach Berührung ist das nützlichste Geländemerkmal. Funde an Laubholz, oder solche, die kaum blauen, können zu einer nahe verwandten Art desselben Komplexes gehören und lassen sich nach Fotos nicht immer benennen.",
+      "names": [
+        "Blauer Saftporling"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "Blauender Saftporling"
+    },
+    "en": {
+      "description": "Cyanosporus caesius is a small, soft, annual bracket that starts white and soon turns a distinctive blue-grey, especially after handling. It grows on well-rotted conifer wood, most often on decaying spruce in damp, shaded woodland.",
+      "cap": "Fruit bodies typically 1–5 cm across and up to 1 cm thick, usually attached at the side as a semicircular or fan-shaped bracket, sometimes in short rows or tiers. The upper surface is finely hairy, with shallow radial wrinkles and a slightly wavy, often paler margin; white at first, then blue-grey, and bruising blue quite quickly when touched.",
+      "hymenium": "Tubes ending in tiny white pores, 4–6 per millimetre. The pore surface may also take on a bluish tint.",
+      "stipe": "Usually none; the bracket is attached laterally to the wood. A distinct stem is not described.",
+      "flesh": "Soft and watery when fresh, white, bruising blue. Odour mild; taste mild or almost none.",
+      "sporePrint": "Very pale blue, or white; sources disagree. First Nature gives a very pale blue print, myko.cz a white one.",
+      "habitat": "Saprobic on well-rotted dead wood of conifers, especially spruce, in damp, shaded woodland; only occasionally also recorded on hardwoods. Fresh fruit bodies appear mainly from June to November, and old brackets may persist through the year. First Nature notes that brackets can be seen for most of the year, with spores released in late autumn; botany.cz gives July to November.",
+      "uses": "Inedible. Three Central European sources list the species as inedible. First Nature, unusually, says it is generally considered edible; that disagreement is disclosed and is not followed here.",
+      "confusion": "Fuscopostia fragilis is another soft, pale annual bracket on conifer wood, but it bruises reddish brown rather than blue and does not develop a blue-grey cap. Trametes hirsuta can look similar when pale and hairy, but it is a tougher, zoned bracket that does not bruise blue and usually grows on hardwood. Other blueing cheese polypores in the same complex are not in this catalog; field photographs cannot always separate them, so identifications of atypical or hardwood collections should be treated with caution.",
+      "notes": "The blue stain that appears on handling is the most useful field character. Collections on hardwood, or ones that barely blue, may belong to a closely related species in the same complex and cannot always be named from photographs alone.",
+      "names": [
+        "Blue Cheese Polypore"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/postia-caesia.php",
+        "https://www.myko.cz/myko-atlas/Postia-caesia/",
+        "https://botany.cz/cs/postia-caesia/",
+        "https://www.nahuby.sk/atlas-hub/Cyanosporus-caesius/stavnatec-modrasty/belochoros-modravy/ID1661",
+        "https://fotonet.sk/atlas/fungi_huby/postia-caesia",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=144401",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=438906",
+        "https://api.gbif.org/v1/species/2542912",
+        "https://api.checklistbank.org/dataset/3LR/nameusage/32NXS",
+        "https://www.wikidata.org/wiki/Q104899492",
+        "https://www.inaturalist.org/taxa/959237-Cyanosporus-caesius"
+      ],
+      "label": "Conifer Blueing Bracket"
+    },
+    "es": {
+      "description": "Cyanosporus caesius es un pequeño políporo anual, blando, al principio blanco, que pronto adquiere un tono gris azulado característico, sobre todo tras el manejo. Crece sobre madera de conífera bien podrida, casi siempre sobre abeto en descomposición en bosques húmedos y umbríos.",
+      "cap": "Los cuerpos fructíferos miden típicamente 1–5 cm de ancho y hasta 1 cm de grosor, por lo general unidos de lado como una consola semicircular o en abanico, a veces en filas cortas o en pisos. La superficie superior es finamente pelosa, con arrugas radiales poco profundas y un margen algo ondulado, a menudo más pálido; al principio blanca, luego gris azulada, y azulea con bastante rapidez al tocarla.",
+      "hymenium": "Tubos que terminan en diminutos poros blancos, 4–6 por milímetro. La superficie de los poros también puede tomar un tinte azulado.",
+      "stipe": "Por lo general falta; el cuerpo fructífero está unido lateralmente a la madera. No se describe un pie distinto.",
+      "flesh": "Blanda y acuosa en fresco, blanca, que azulea al presionarla. Olor suave; sabor suave o casi nulo.",
+      "sporePrint": "Azul muy pálida, o blanca; las fuentes no coinciden. First Nature da una esporada azul muy pálida, myko.cz una blanca.",
+      "habitat": "Saprótrofo sobre madera muerta de coníferas bien podrida, especialmente abeto, en bosques húmedos y umbríos; solo de vez en cuando se cita también en frondosas. Los cuerpos frescos aparecen sobre todo de junio a noviembre, y las consolas viejas pueden persistir todo el año. First Nature señala que los cuerpos se ven gran parte del año y que las esporas se liberan a finales de otoño; botany.cz indica julio a noviembre.",
+      "uses": "No comestible. Tres fuentes de Europa central dan la especie como no comestible. First Nature, de forma poco habitual, dice que se considera generalmente comestible; ese desacuerdo se menciona y aquí no se sigue.",
+      "confusion": "Fuscopostia fragilis es también una consola anual, blanda y pálida, sobre madera de conífera, pero se mancha de pardo rojizo en lugar de azulear y no desarrolla un sombrero gris azulado. Trametes hirsuta, pálida y pelosa, puede parecerse, pero es más coriácea, zonada, no azulea y suele crecer en frondosas. Otros políporos azulantes del mismo complejo, de textura quesosa, no están en este catálogo; las fotos de campo no siempre los separan, así que las identificaciones de recolecciones atípicas o en frondosas deben tomarse con cautela.",
+      "notes": "La mancha azul que aparece al manejarlo es el carácter de campo más útil. Las recolecciones en frondosas, o las que apenas azulean, pueden pertenecer a una especie cercana del mismo complejo y no siempre pueden nombrarse a partir de fotografías.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Cyanosporus caesius on väike, pehme, üheaastane konsooljas torik, mis on algul valge ja omandab peagi selge sinakashalli tooni, eriti puudutamise järel. Ta kasvab hästi kõdunenud okaspuul, enamasti laguneval kuusel niiskes, varjulises metsas.",
+      "cap": "Viljakehad on tüüpiliselt 1–5 cm laiad ja kuni 1 cm paksud, tavaliselt küljelt kinnitunud poolringja või lehvikja konsoolina, vahel lühikeste ridadena või astmetena. Ülapind on peenelt karvane, madalate radiaalsete kortsude ja kergelt lainja, sageli heledama servaga; algul valge, hiljem sinakashall, ning muutub puudutamisel üsna kiiresti siniseks.",
+      "hymenium": "Torukesed lõpevad tillukeste valgete pooridega, 4–6 millimeetri kohta. Pooride pind võib samuti omandada sinaka tooni.",
+      "stipe": "Tavaliselt puudub; viljakeha on puidu külge kinnitunud küljelt. Selget jalga ei kirjeldata.",
+      "flesh": "Värskelt pehme ja vesine, valge, survel sinistuv. Lõhn leebe; maitse leebe või peaaegu olematu.",
+      "sporePrint": "Väga kahvatusinine või valge; allikad ei ole ühel meelel. First Nature annab väga kahvatusinise eospulbri, myko.cz valge.",
+      "habitat": "Saprotroofne hästi kõdunenud surnud okaspuul, eriti kuusel, niiskes, varjulises metsas; vaid juhuti on märgitud ka lehtpuul. Värsked viljakehad ilmuvad peamiselt juunist novembrini ning vanad konsoolid võivad püsida aastaringselt. First Nature märgib, et viljakehi võib näha suurema osa aastast ja eosed vabanevad hilissügisel; botany.cz annab juulist novembrini.",
+      "uses": "Mittesöödav. Kolm Kesk-Euroopa allikat märgivad liigi mittesöödavaks. First Nature kirjutab ebatavaliselt, et teda peetakse üldiselt söödavaks; see vastuolu on esitatud ja siin seda ei järgita.",
+      "confusion": "Fuscopostia fragilis on samuti pehme, kahvatu üheaastane konsool okaspuul, kuid muutub survel punakaspruuniks, mitte siniseks, ega arenda sinakashalli kübarat. Trametes hirsuta võib kahvatus, karvases vormis sarnaneda, kuid on sitkem, vöödiline, ei sinistu ja kasvab tavaliselt lehtpuul. Teisi sama kompleksi sinistuvaid juustjaid torikuid selles kataloogis ei ole; välifotod ei erista neid alati, seega atüüpiliste või lehtpuult kogutud leidude määramist tuleb käsitleda ettevaatlikult.",
+      "notes": "Puudutamisel tekkiv sinine värvus on kõige kasulikum välitunnus. Lehtpuult kogutud või peaaegu mittesinistuvad leiud võivad kuuluda sama kompleksi lähedasele liigile ja neid ei saa alati fotode järgi määrata.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "Cyanosporus caesius پلی‌پور یک‌سالهٔ کوچک و نرم است که ابتدا سفید است و به‌زودی، به‌ویژه پس از لمس، رنگ خاکستری مایل به آبی مشخصی می‌گیرد. روی چوب سوزنی‌برگ به‌خوبی پوسیده می‌روید، بیشتر روی نوئل در حال تجزیه در جنگل‌های مرطوب و سایه‌دار.",
+      "cap": "اندام‌های میوه‌ای معمولاً ۱–۵ سانتی‌متر پهنا و تا ۱ سانتی‌متر ضخامت دارند و اغلب از پهلو به‌صورت کنسولی نیم‌دایره یا بادبزنی چسبیده‌اند، گاهی در ردیف‌ها یا طبقات کوتاه. سطح بالایی نازک‌مودار است، با چین‌های شعاعی کم‌عمق و حاشیهٔ کمی موج‌دار که اغلب روشن‌تر است؛ ابتدا سفید، سپس خاکستری مایل به آبی، و با لمس نسبتاً سریع کبود می‌شود.",
+      "hymenium": "لوله‌هایی که به منافذ سفید بسیار ریز ختم می‌شوند، ۴–۶ در هر میلی‌متر. سطح منافذ نیز ممکن است ته رنگ آبی بگیرد.",
+      "stipe": "معمولاً وجود ندارد؛ اندام میوه‌ای از پهلو به چوب چسبیده است. پایهٔ مشخصی توصیف نشده است.",
+      "flesh": "در حالت تازه نرم و آبکی، سفید، و با فشار کبود می‌شود. بو ملایم؛ مزه ملایم یا تقریباً هیچ.",
+      "sporePrint": "آبی بسیار کم‌رنگ، یا سفید؛ منابع هم‌خوان نیستند. First Nature اثر هاگ بسیار کم‌رنگ آبی می‌دهد و myko.cz سفید.",
+      "habitat": "ساپروتروف روی چوب مردهٔ سوزنی‌برگ به‌خوبی پوسیده، به‌ویژه نوئل، در جنگل مرطوب و سایه‌دار؛ فقط گاه‌گاهی روی پهن‌برگان نیز گزارش شده است. اندام‌های تازه بیشتر از ژوئن تا نوامبر ظاهر می‌شوند و کنسول‌های کهنه ممکن است تمام سال بمانند. First Nature یادآور می‌شود که اندام‌ها بیشتر سال دیده می‌شوند و هاگ‌ها در اواخر پاییز آزاد می‌شوند؛ botany.cz ژوئیه تا نوامبر را می‌دهد.",
+      "uses": "خوراکی نیست. سه منبع اروپای مرکزی گونه را غیرخوراکی می‌دانند. First Nature به‌طور نامعمول می‌نویسد که عموماً خوراکی دانسته می‌شود؛ این اختلاف ذکر می‌شود و در اینجا پیروی نمی‌شود.",
+      "confusion": "Fuscopostia fragilis نیز کنسول یک‌سالهٔ نرم و رنگ‌پریده روی چوب سوزنی‌برگ است، اما با فشار به‌جای کبود شدن قهوه‌ای مایل به سرخ می‌شود و کلاهک خاکستری مایل به آبی نمی‌سازد. Trametes hirsuta در شکل رنگ‌پریده و مودار ممکن است شبیه باشد، اما سفت‌تر و نواربندی‌شده است، کبود نمی‌شود و معمولاً روی پهن‌برگان می‌روید. دیگر پلی‌پورهای کبودشوندهٔ همان مجموعه با بافت پنیری در این فهرست نیستند؛ عکس‌های میدانی همیشه آنها را جدا نمی‌کنند، پس شناسایی نمونه‌های نامعمول یا گردآوری‌شده از پهن‌برگان را باید با احتیاط در نظر گرفت.",
+      "notes": "لکهٔ آبی که با لمس پدید می‌آید مفیدترین نشانهٔ میدانی است. نمونه‌های روی پهن‌برگان، یا آنهایی که تقریباً کبود نمی‌شوند، ممکن است به گونهٔ نزدیکی از همان مجموعه تعلق داشته باشند و همیشه نمی‌توان آنها را از روی عکس نام‌گذاری کرد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Cyanosporus caesius on pieni, pehmeä, yksivuotinen konsolimainen kääpä, joka on aluksi valkoinen ja saa pian selvästi sinertävänharmaa sävyn, etenkin kosketuksen jälkeen. Se kasvaa hyvin lahonneella havupuulla, useimmiten lahoavalla kuusella kosteassa, varjoisassa metsässä.",
+      "cap": "Itiöemät ovat tyypillisesti 1–5 cm leveitä ja enintään 1 cm paksuja, tavallisesti sivulta kiinnittyneitä puoliympyrän tai viuhkan muotoisina konsolina, joskus lyhyinä riveinä tai kerroksina. Yläpinta on hienokarvainen, mataline säteittäisine ryppyineen ja hieman aaltoilevine, usein vaaleampine reunoineen; aluksi valkoinen, sitten sinertävänharmaa, ja se sinistyy kosketuksesta melko nopeasti.",
+      "hymenium": "Piiput päättyvät pienenpieniin valkoisiin huokosiin, 4–6 millimetrillä. Huokospintakin voi saada sinertävän sävyn.",
+      "stipe": "Tavallisesti jalkaa ei ole; itiöemä on kiinnittynyt puuhun sivulta. Selvää jalkaa ei kuvata.",
+      "flesh": "Tuoreena pehmeä ja vetinen, valkoinen, sinistyvä painettaessa. Tuoksu mieto; maku mieto tai lähes olematon.",
+      "sporePrint": "Hyvin vaaleansininen tai valkoinen; lähteet ovat eri mieltä. First Nature antaa hyvin vaaleansinisen itiöpölyn, myko.cz valkoisen.",
+      "habitat": "Lahottaja hyvin lahonneella kuolleella havupuulla, etenkin kuusella, kosteassa, varjoisassa metsässä; vain satunnaisesti myös lehtipuulla. Tuoreet itiöemät ilmestyvät pääasiassa kesäkuusta marraskuuhun, ja vanhat konsolit voivat säilyä ympäri vuoden. First Nature huomauttaa, että itiöemiä voi nähdä suurimman osan vuotta ja itiöt vapautuvat myöhään syksyllä; botany.cz antaa heinäkuun–marraskuun.",
+      "uses": "Syötäväksi kelpaamaton. Kolme keskieurooppalaista lähdettä ilmoittaa lajin syötäväksi kelpaamattomaksi. First Nature kirjoittaa poikkeuksellisesti, että sitä pidetään yleisesti syötävänä; tämä ristiriita ilmoitetaan eikä sitä noudateta tässä.",
+      "confusion": "Fuscopostia fragilis on samoin pehmeä, vaalea yksivuotinen konsoli havupuulla, mutta se ruskettuu punertavanruskeaksi eikä sinisty eikä kehitä sinertävänharmaata lakkia. Trametes hirsuta voi vaaleana ja karvaisena muistuttaa sitä, mutta se on sitkeämpi, vyöhykkeinen, ei sinisty ja kasvaa tavallisesti lehtipuulla. Muita saman kompleksin sinistyviä juustomaisia kääpiä ei ole tässä luettelossa; maastokuvat eivät aina erota niitä, joten epätyypillisten tai lehtipuulta kerättyjen löytöjen määritys on tehtävä varoen.",
+      "notes": "Kosketuksesta ilmenevä sinistyminen on hyödyllisin maastotuntomerkki. Lehtipuulta kerätyt, tai lähes sinistymättömät, löydöt voivat kuulua samaan kompleksiin kuuluvalle läheiselle lajille, eikä niitä voi aina nimetä valokuvista.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "sinikääpä"
+    },
+    "fr": {
+      "description": "Cyanosporus caesius est un petit polypore annuel, mou, d’abord blanc, qui prend bientôt une teinte gris-bleu caractéristique, surtout après manipulation. Il pousse sur le bois de conifère bien pourri, le plus souvent sur l’épicéa en décomposition dans les bois humides et ombragés.",
+      "cap": "Les sporophores mesurent typiquement 1–5 cm de large et jusqu’à 1 cm d’épaisseur, habituellement attachés par le côté en console semi-circulaire ou en éventail, parfois en courtes files ou en étages. La face supérieure est finement velue, avec de légères rides radiales et une marge un peu ondulée, souvent plus pâle ; d’abord blanche, puis gris-bleu, et elle bleuit assez vite au toucher.",
+      "hymenium": "Tubes se terminant par de minuscules pores blancs, 4–6 par millimètre. La surface des pores peut aussi prendre une teinte bleuâtre.",
+      "stipe": "Habituellement absent ; le sporophore est attaché latéralement au bois. Un pied distinct n’est pas décrit.",
+      "flesh": "Tendre et aqueuse à l’état frais, blanche, bleuissant à la pression. Odeur faible ; saveur faible ou presque nulle.",
+      "sporePrint": "Bleu très pâle, ou blanche ; les sources ne s’accordent pas. First Nature indique une sporée bleu très pâle, myko.cz une sporée blanche.",
+      "habitat": "Saprotrophe sur le bois mort de conifères bien pourri, surtout l’épicéa, dans les bois humides et ombragés ; seulement occasionnellement aussi signalé sur des feuillus. Les sporophores frais apparaissent surtout de juin à novembre, et les vieilles consoles peuvent persister toute l’année. First Nature note que les sporophores sont visibles une grande partie de l’année, les spores étant libérées à la fin de l’automne ; botany.cz indique juillet à novembre.",
+      "uses": "Non comestible. Trois sources d’Europe centrale donnent l’espèce comme non comestible. First Nature, de façon inhabituelle, dit qu’elle est généralement considérée comme comestible ; ce désaccord est mentionné et n’est pas suivi ici.",
+      "confusion": "Fuscopostia fragilis est également une console annuelle, molle et pâle, sur bois de conifère, mais elle bruinit en roux plutôt que de bleuir et ne développe pas de chapeau gris-bleu. Trametes hirsuta, pâle et velue, peut lui ressembler, mais elle est plus coriace, zonée, ne bleuit pas et pousse habituellement sur feuillu. Les autres polypores bleuissants du même complexe, à texture fromagère, ne figurent pas dans ce catalogue ; les photos de terrain ne les séparent pas toujours, aussi les identifications de récoltes atypiques ou sur feuillu doivent-elles être prises avec prudence.",
+      "notes": "La tache bleue qui apparaît à la manipulation est le meilleur caractère de terrain. Les récoltes sur feuillu, ou celles qui bleuisent à peine, peuvent appartenir à une espèce proche du même complexe et ne peuvent pas toujours être nommées d’après des photographies.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "he": {
+      "description": "Cyanosporus caesius הוא פטריית מדף שנתית קטנה ורכה, תחילה לבנה, המקבלת במהרה גוון אפור-כחלחל אופייני, במיוחד לאחר מגע. היא גדלה על עץ מחטניים רקוב היטב, לרוב על אשוחית מתפוררת ביער לח ומוצל.",
+      "cap": "גופי הפרי בדרך כלל ברוחב 1–5 ס\"מ ובעובי עד 1 ס\"מ, לרוב מחוברים מן הצד כמדף חצי-עגול או דמוי מניפה, לעיתים בשורות קצרות או בקומות. המשטח העליון שעיר דק, עם קמטים חישוריים רדודים ושוליים מעט גליים, לעיתים קרובות בהירים יותר; תחילה לבן, אחר כך אפור-כחלחל, ומכחיל במהירות יחסית במגע.",
+      "hymenium": "צינורות המסתיימים בנקבים לבנים זעירים, 4–6 למילימטר. גם משטח הנקבים עשוי לקבל גוון כחלחל.",
+      "stipe": "בדרך כלל חסר; גוף הפרי מחובר לצד העץ. רגל ברורה אינה מתוארת.",
+      "flesh": "רכה ומימית בטרי, לבנה, מכחילה בלחיצה. הריח עדין; הטעם עדין או כמעט חסר.",
+      "sporePrint": "כחול חיוור מאוד, או לבן; המקורות אינם מסכימים. First Nature מציין טביעת נבגים כחולה חיוורת מאוד, myko.cz לבנה.",
+      "habitat": "ספרוטרופית על עץ מחטניים מת מתפורר היטב, במיוחד אשוחית, ביער לח ומוצל; רק לעיתים רחוקות נרשמת גם על עצים רחבי-עלים. גופי פרי טריים מופיעים בעיקר מיוני עד נובמבר, ומדפים ישנים עשויים להישאר כל השנה. First Nature מציין שגופי הפרי נראים ברוב חודשי השנה, והנבגים משתחררים בסוף הסתיו; botany.cz מציין יולי עד נובמבר.",
+      "uses": "אינה ראויה למאכל. שלושה מקורות ממרכז אירופה מציינים את המין כבלתי ראוי למאכל. First Nature, באופן חריג, כותב שהיא נחשבת בדרך כלל ראויה למאכל; אי-ההסכמה מצוינת ואינה ננקטת כאן.",
+      "confusion": "Fuscopostia fragilis אף היא מדף שנתי רך וחיוור על עץ מחטניים, אך היא משחימה לאדמדם-חום במקום להכחיל ואינה מפתחת כובע אפור-כחלחל. Trametes hirsuta בצורתה החיוורת והשעירה עשויה להיראות דומה, אך היא קשיחה יותר, מפוספסת, אינה מכחילה וגדלה בדרך כלל על רחבי-עלים. פוליפורים מכחילים אחרים מאותו מכלול, בעלי מרקם גבינתי, אינם בקטלוג זה; תצלומי שדה לא תמיד מבחינים ביניהם, ולכן זיהוי של אוספים לא-טיפוסיים או מעצים רחבי-עלים יש לקחת בזהירות.",
+      "notes": "הכתם הכחול שמופיע במגע הוא הסימן השדה השימושי ביותר. אוספים מעצים רחבי-עלים, או כאלה שכמעט אינם מכחילים, עשויים להשתייך למין קרוב באותו מכלול ולא תמיד ניתן לנקוב בשמם לפי תצלומים.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "Cyanosporus caesius एक छोटा, नरम, एकवर्षीय ब्रैकेट कवक है, जो पहले सफेद होता है और जल्दी ही, विशेषकर छूने के बाद, एक स्पष्ट नीला-धूसर रंग ले लेता है। यह अच्छी तरह सड़ी शंकुधारी लकड़ी पर उगता है, अधिकतर नम, छायादार वन में सड़ते स्प्रूस पर।",
+      "cap": "फलन-काय आमतौर पर 1–5 सेमी चौड़े और 1 सेमी तक मोटे होते हैं, प्रायः अर्धवृत्ताकार या पंखेनुमा कंसोल के रूप में बाजू से जुड़े रहते हैं, कभी-कभी छोटी पंक्तियों या तहों में। ऊपरी सतह महीन रोमिल होती है, हल्की अरीय सिलवटों और थोड़े लहरदार, अक्सर अधिक हल्के किनारे के साथ; पहले सफेद, फिर नीला-धूसर, और छूने पर काफी जल्दी नीली पड़ जाती है।",
+      "hymenium": "नलिकाएँ बहुत छोटे सफेद छिद्रों में समाप्त होती हैं, प्रति मिलीमीटर 4–6। छिद्र-सतह भी नीलापन ले सकती है।",
+      "stipe": "आमतौर पर नहीं होता; फलन-काय लकड़ी से बाजू से जुड़ा रहता है। स्पष्ट डंठल वर्णित नहीं है।",
+      "flesh": "ताजा अवस्था में नरम और पानीदार, सफेद, दबाने पर नीली पड़ती है। गंध हल्की; स्वाद हल्का या लगभग नहीं।",
+      "sporePrint": "बहुत फीका नीला, या सफेद; स्रोत सहमत नहीं हैं। First Nature बहुत फीका नीला बीजाणु-छाप देता है, myko.cz सफेद।",
+      "habitat": "अच्छी तरह सड़ी मृत शंकुधारी लकड़ी, विशेषकर स्प्रूस, पर नम, छायादार वन में मृतोपजीवी; केवल कभी-कभी चौड़ी पत्ती वाले वृक्षों पर भी दर्ज। ताजे फलन-काय मुख्यतः जून से नवंबर तक दिखाई देते हैं, और पुराने कंसोल वर्ष भर रह सकते हैं। First Nature नोट करता है कि फलन-काय वर्ष के अधिक समय दिखते हैं और बीजाणु देर पतझड़ में मुक्त होते हैं; botany.cz जुलाई से नवंबर देता है।",
+      "uses": "अखाद्य। तीन मध्य-यूरोपीय स्रोत जाति को अखाद्य बताते हैं। First Nature असामान्य रूप से लिखता है कि इसे सामान्यतः खाद्य माना जाता है; यह मतभेद बताया गया है और यहाँ नहीं अपनाया जाता।",
+      "confusion": "Fuscopostia fragilis भी शंकुधारी लकड़ी पर एक नरम, पीला एकवर्षीय कंसोल है, पर दबाने पर नीला होने के बजाय लाल-भूरा हो जाता है और नीला-धूसर टोपी नहीं बनाता। Trametes hirsuta पीले, रोमिल रूप में समान दिख सकता है, पर अधिक सख्त और क्षेत्रित है, नीला नहीं होता और आमतौर पर चौड़ी पत्ती वाले वृक्षों पर उगता है। उसी समूह के अन्य नीले पड़ने वाले, पनीर जैसे छिद्रकवक इस सूची में नहीं हैं; मैदानी तस्वीरें उन्हें हमेशा अलग नहीं करतीं, इसलिए असामान्य या चौड़ी पत्ती से एकत्र संग्रहों की पहचान सावधानी से करनी चाहिए।",
+      "notes": "छूने पर दिखाई देने वाला नीला धब्बा सबसे उपयोगी मैदानी लक्षण है। चौड़ी पत्ती वाले वृक्षों के संग्रह, या जो लगभग नीले नहीं होते, उसी समूह की निकटवर्ती जाति के हो सकते हैं और तस्वीरों से हमेशा नाम नहीं दिए जा सकते।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Cyanosporus caesius je mala, meka, jednogodišnja konzolasta plodišta koja je najprije bijela i uskoro poprimi izrazit sivomodri ton, osobito nakon dodira. Raste na dobro istrulom drvu četinjača, najčešće na raspadajućoj smreki u vlažnoj, sjenovitoj šumi.",
+      "cap": "Plodišta su tipično široka 1–5 cm i debela do 1 cm, obično bočno prirasla kao polukružna ili lepezasta konzola, ponekad u kratkim nizovima ili stupnjevima. Gornja površina je fino dlakava, s plitkim radijalnim borema i blago valovitim, često svjetlijim rubom; najprije bijela, zatim sivomodra, i prilično brzo pomodri nakon dodira.",
+      "hymenium": "Cjevčice završavaju sitnim bijelim porama, 4–6 po milimetru. Površina pora također može poprimiti plavičasti ton.",
+      "stipe": "Obično ga nema; plodište je bočno priraslo na drvo. Izrazit stručak nije opisan.",
+      "flesh": "Svježe je meso mekano i vodenasto, bijelo, na pritisak pomodri. Miris blag; okus blag ili gotovo nikakav.",
+      "sporePrint": "Vrlo blijedo plav ili bijel; izvori se ne slažu. First Nature navodi vrlo blijedo plavi otisak spora, myko.cz bijeli.",
+      "habitat": "Saprotrofna vrsta na dobro istrulom mrtvom drvu četinjača, osobito smreke, u vlažnoj, sjenovitoj šumi; samo povremeno je zabilježena i na listačama. Svježa plodišta pojavljuju se uglavnom od lipnja do studenoga, a stara mogu ostati tijekom cijele godine. First Nature napominje da se plodišta mogu vidjeti veći dio godine, a spore se oslobađaju kasne jeseni; botany.cz navodi srpanj do studeni.",
+      "uses": "Nejestiva. Tri srednjoeuropska izvora vrstu navode kao nejestivu. First Nature, neuobičajeno, kaže da se općenito smatra jestivom; to neslaganje je navedeno i ovdje mu se ne slijedi.",
+      "confusion": "Fuscopostia fragilis također je meka, blijeda jednogodišnja konzola na drvu četinjača, ali na pritisak smeđi ili crvenosmeđe, a ne plavi, i ne razvija sivomodri klobuk. Trametes hirsuta u blijedom, dlakavom obliku može izgledati slično, no tvrđa je, zonirana, ne plavi i obično raste na listačama. Drugih plavećih sirastih rupičavki iz istog kompleksa nema u ovom katalogu; terenske fotografije ih ne razlikuju uvijek, pa identifikacije atipičnih ili listačastih nalaza treba uzeti s oprezom.",
+      "notes": "Plavo obojenje nakon dodira najkorisniji je terenski znak. Nalazi na listačama, ili oni koji jedva pomodre, mogu pripadati blisko srodnoj vrsti istog kompleksa i ne mogu se uvijek odrediti sa fotografija.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "A Cyanosporus caesius kis, puha, egyéves konzolos tapló, eleinte fehér, amely hamar jellegzetes kékes-szürke tónust ölt, különösen érintés után. Jól korhadt fenyőfán nő, leggyakrabban bomló lucfenyőn nedves, árnyékos erdőben.",
+      "cap": "A termőtestek tipikusan 1–5 cm szélesek és legfeljebb 1 cm vastagok, általában oldalról tapadnak félkörös vagy legyező alakú konzolként, néha rövid sorokban vagy emeletekben. A felső felszín finoman szőrös, sekély sugaras ráncokkal és enyhén hullámos, gyakran világosabb széllel; eleinte fehér, később kékes-szürke, és érintésre elég gyorsan kékül.",
+      "hymenium": "Csövek, amelyek apró fehér pórusokban végződnek, milliméterenként 4–6. A pórusfelület is kaphat kékes árnyalatot.",
+      "stipe": "Rendszerint hiányzik; a termőtest oldalról tapad a fához. Elkülönült tönköt nem írnak le.",
+      "flesh": "Frissen puha és vizes, fehér, nyomásra kékül. Illata enyhe; íze enyhe vagy szinte semmilyen.",
+      "sporePrint": "Nagyon halványkék vagy fehér; a források nem egyeznek. A First Nature nagyon halványkék spóraport ad meg, a myko.cz fehéret.",
+      "habitat": "Szaprotróf jól korhadt, elhalt fenyőfán, különösen lucfenyőn, nedves, árnyékos erdőben; csak alkalmanként említik lombos fán is. A friss termőtestek főként júniustól novemberig jelennek meg, a régi konzolok pedig egész évben megmaradhatnak. A First Nature megjegyzi, hogy a termőtestek az év nagy részében láthatók, a spórák pedig késő ősszel szabadulnak fel; a botany.cz júliustól novemberig adja.",
+      "uses": "Ehetetlen. Három közép-európai forrás ehetetlennek adja a fajt. A First Nature szokatlanul azt írja, hogy általában ehetőnek tartják; ezt az ellentmondást feltüntetjük, és itt nem követjük.",
+      "confusion": "A Fuscopostia fragilis szintén puha, sápadt egyéves konzol fenyőfán, de nyomásra vörösesbarnán színeződik, nem kékül, és nem fejleszt kékes-szürke kalapot. A Trametes hirsuta sápadt, szőrös alakban hasonlíthat rá, de szívósabb, zónázott, nem kékül, és általában lombos fán nő. Az ugyanazon komplexum más, kékülő, sajtszerű likacsosgombái nincsenek ebben a katalógusban; a terepi fényképek nem mindig választják el őket, ezért a atipikus vagy lombos fáról származó gyűjtések meghatározását óvatosan kell kezelni.",
+      "notes": "Az érintésre megjelenő kék elszíneződés a leghasznosabb terepi bélyeg. A lombos fáról származó, vagy alig kékülő gyűjtések az ugyanazon komplexum közeli fajához tartozhatnak, és fényképekről nem mindig nevezhetők meg.",
+      "names": [
+        "elkékülő likacsosgomba"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "kékesedő likacsosgomba"
+    },
+    "id": {
+      "description": "Cyanosporus caesius adalah jamur kurung tahunan yang kecil dan lunak, mula-mula putih, yang segera mendapat warna abu-abu kebiruan yang khas, terutama setelah disentuh. Ia tumbuh pada kayu konifer yang sudah membusuk baik, paling sering pada cemara yang sedang lapuk di hutan lembap dan teduh.",
+      "cap": "Tubuh buah biasanya 1–5 cm lebar dan hingga 1 cm tebal, umumnya melekat dari samping sebagai konsol setengah lingkaran atau berbentuk kipas, kadang dalam baris pendek atau tingkatan. Permukaan atas berambut halus, dengan kerutan radial dangkal dan tepi sedikit bergelombang, sering lebih pucat; mula-mula putih, kemudian abu-abu kebiruan, dan cukup cepat membiru ketika disentuh.",
+      "hymenium": "Tabung yang berakhir pada pori-pori putih sangat kecil, 4–6 per milimeter. Permukaan pori juga dapat mengambil rona kebiruan.",
+      "stipe": "Biasanya tidak ada; tubuh buah melekat ke kayu dari samping. Tangkai yang jelas tidak digambarkan.",
+      "flesh": "Lunak dan berair ketika segar, putih, membiru jika ditekan. Bau ringan; rasa ringan atau hampir tidak ada.",
+      "sporePrint": "Biru sangat pucat, atau putih; sumber tidak sepakat. First Nature memberikan jejak spora biru sangat pucat, myko.cz yang putih.",
+      "habitat": "Saprotrof pada kayu konifer mati yang sudah membusuk baik, terutama cemara, di hutan lembap dan teduh; hanya kadang-kadang juga dicatat pada pohon berdaun lebar. Tubuh buah segar muncul terutama dari Juni hingga November, dan konsol tua dapat bertahan sepanjang tahun. First Nature mencatat bahwa tubuh buah dapat dilihat hampir sepanjang tahun, dan spora dilepaskan pada akhir musim gugur; botany.cz memberikan Juli hingga November.",
+      "uses": "Tidak dapat dimakan. Tiga sumber Eropa Tengah mencantumkan spesies ini sebagai tidak dapat dimakan. First Nature, secara tidak biasa, mengatakan bahwa ia umumnya dianggap dapat dimakan; ketidaksesuaian ini disebutkan dan tidak diikuti di sini.",
+      "confusion": "Fuscopostia fragilis juga merupakan konsol tahunan yang lunak dan pucat pada kayu konifer, tetapi menguning kecokelatan kemerahan alih-alih membiru dan tidak membentuk tudung abu-abu kebiruan. Trametes hirsuta dalam wujud pucat dan berambut dapat tampak serupa, tetapi lebih liat, berzona, tidak membiru, dan biasanya tumbuh pada pohon berdaun lebar. Polipor lain yang membiru dari kompleks yang sama, bertekstur seperti keju, tidak ada dalam katalog ini; foto lapangan tidak selalu memisahkannya, jadi identifikasi koleksi yang atipikal atau dari pohon berdaun lebar harus diperlakukan hati-hati.",
+      "notes": "Noda biru yang muncul ketika disentuh adalah ciri lapangan yang paling berguna. Koleksi pada pohon berdaun lebar, atau yang hampir tidak membiru, mungkin termasuk spesies dekat dalam kompleks yang sama dan tidak selalu dapat dinamai dari foto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Cyanosporus caesius è un piccolo poliporo annuale, morbido, dapprima bianco, che assume presto una distinta tonalità grigio-azzurra, soprattutto dopo la manipolazione. Cresce su legno di conifera ben marcio, il più delle volte su abete rosso in decomposizione nei boschi umidi e ombrosi.",
+      "cap": "I corpi fruttiferi sono tipicamente larghi 1–5 cm e spessi fino a 1 cm, di solito attaccati di lato come una mensola semicircolare o a ventaglio, talvolta in brevi file o a piani. La superficie superiore è finemente pelosa, con lievi rughe radiali e un margine un po’ ondulato, spesso più chiaro; dapprima bianca, poi grigio-azzurra, e azzurrisce abbastanza in fretta al tocco.",
+      "hymenium": "Tubuli che terminano in minuscoli pori bianchi, 4–6 per millimetro. Anche la superficie dei pori può assumere una tinta bluastra.",
+      "stipe": "Di solito assente; il corpo fruttifero è attaccato lateralmente al legno. Un gambo distinto non è descritto.",
+      "flesh": "Morbida e acquosa da fresca, bianca, azzurrente alla pressione. Odore lieve; sapore lieve o quasi nullo.",
+      "sporePrint": "Azzurro molto pallido, oppure bianco; le fonti non concordano. First Nature indica una sporata azzurro molto pallido, myko.cz una bianca.",
+      "habitat": "Saprotrofo su legno morto di conifere ben marcio, soprattutto abete rosso, nei boschi umidi e ombrosi; solo occasionalmente segnalato anche su latifoglie. I corpi freschi compaiono soprattutto da giugno a novembre, e le vecchie mensole possono persistere tutto l’anno. First Nature nota che i corpi si vedono per gran parte dell’anno e che le spore si liberano in tardo autunno; botany.cz indica luglio–novembre.",
+      "uses": "Non commestibile. Tre fonti dell’Europa centrale danno la specie come non commestibile. First Nature, in modo insolito, dice che è generalmente considerata commestibile; questo disaccordo è indicato e qui non è seguito.",
+      "confusion": "Fuscopostia fragilis è anch’essa una mensola annuale, morbida e pallida, su legno di conifera, ma imbrunisce in rossastro anziché azzurrire e non sviluppa un cappello grigio-azzurro. Trametes hirsuta, pallida e pelosa, può somigliarle, ma è più coriacea, zonata, non azzurrisce e cresce di solito su latifoglie. Altri polipori azzurrenti dello stesso complesso, di consistenza caseosa, non sono in questo catalogo; le foto di campo non sempre li distinguono, quindi le identificazioni di raccolte atipiche o su latifoglie vanno prese con cautela.",
+      "notes": "La macchia azzurra che compare alla manipolazione è il carattere di campo più utile. Le raccolte su latifoglie, o quelle che azzurriscono appena, possono appartenere a una specie affine dello stesso complesso e non sempre possono essere nominate dalle fotografie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "Cyanosporus caesiusは小さく柔らかい一年生の棚状のきのこで、初めは白く、やがて、とくに触れたあと、はっきりした青灰色を帯びる。よく腐った針葉樹の材、たいていは湿った日陰の林で腐朽しつつあるトウヒの上に生じる。",
+      "cap": "子実体はふつう幅1–5 cm、厚さ最大1 cmで、半円形または扇形の棚として側面で着き、短い列や段になることもある。上面は細かい毛に覆われ、浅い放射状のしわと、やや波打ちしばしば色の薄い縁がある。初めは白く、のちに青灰色となり、触れるとかなり速やかに青変する。",
+      "hymenium": "管孔はごく小さな白い孔に終わり、1 mmあたり4–6個。孔面も青みを帯びることがある。",
+      "stipe": "通常はなく、子実体は材に側面で着く。はっきりした柄は記述されない。",
+      "flesh": "新鮮なときは柔らかく水気が多く、白色で、押すと青変する。においはやや弱く、味はやや弱いかほとんどない。",
+      "sporePrint": "ごく淡い青色、または白色。文献は一致しない。First Natureはごく淡い青色の胞子紋、myko.czは白色とする。",
+      "habitat": "よく腐った針葉樹の枯死材、とくにトウヒの上の腐生菌で、湿った日陰の林に生じる。広葉樹でもまれに記録される。新鮮な子実体は主に6月から11月に現れ、古い棚は一年中残ることがある。First Natureは、子実体は一年の大半見られ、胞子は晩秋に放出されるとし、botany.czは7月から11月とする。",
+      "uses": "食用に適さない。中欧の三つの資料はこの種を食用に適さないとする。First Natureは異例にも、一般に食用と見なされるとしている。この不一致は記し、ここでは従わない。",
+      "confusion": "Fuscopostia fragilisも針葉樹材上の柔らかく淡色の一年生の棚だが、押すと青変せず赤褐色に変色し、青灰色の傘はつくらない。Trametes hirsutaは淡く毛深い姿では似ることがあるが、より強靱で帯があり、青変せず、ふつう広葉樹に生じる。同じ複合体のほかの青変するチーズ状の多孔菌はこの図鑑にはない。野外写真では常に見分けられるとは限らず、非典型的な採集や広葉樹上の採集の同定は慎重に扱うべきである。",
+      "notes": "触れたときに現れる青変が最も役立つ野外の特徴である。広葉樹上の採集や、ほとんど青変しないものは、同じ複合体の近縁種である可能性があり、写真だけでは常に同定できるとは限らない。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "Cyanosporus caesius는 작고 부드러운 한해살이 선반형 버섯으로, 처음에는 하얗다가 곧, 특히 만진 뒤에, 뚜렷한 청회색을 띤다. 잘 썩은 침엽수 나무, 대개는 습하고 그늘진 숲의 썩어 가는 가문비나무 위에서 자란다.",
+      "cap": "자실체는 전형적으로 너비 1–5 cm, 두께 최대 1 cm이며, 보통 반원형 또는 부채꼴 선반으로 옆에서 붙고, 짧은 줄이나 층을 이루기도 한다. 윗면은 잔털이 있고, 얕은 방사상 주름과 약간 물결치며 종종 더 옅은 가장자리가 있다. 처음에는 하얗고 나중에 청회색이 되며, 만지면 꽤 빨리 푸르게 변한다.",
+      "hymenium": "관은 아주 작은 흰 구멍으로 끝나며, 밀리미터당 4–6개이다. 구멍 면도 푸른빛을 띨 수 있다.",
+      "stipe": "보통 없으며, 자실체는 나무에 옆으로 붙는다. 뚜렷한 대는 기술되지 않는다.",
+      "flesh": "신선할 때는 부드럽고 물기가 많으며 하얗고, 누르면 푸르게 변한다. 냄새는 약하고, 맛은 약하거나 거의 없다.",
+      "sporePrint": "매우 옅은 파란색, 또는 흰색이며, 자료가 일치하지 않는다. First Nature는 매우 옅은 파란색 포자무늬를, myko.cz는 흰색을 든다.",
+      "habitat": "잘 썩은 죽은 침엽수 나무, 특히 가문비나무 위의 부생균으로, 습하고 그늘진 숲에서 자란다. 활엽수에서도 가끔 기록된다. 신선한 자실체는 주로 6월부터 11월까지 나타나고, 오래된 선반은 한 해 내내 남을 수 있다. First Nature는 자실체가 한 해의 대부분 보이며 포자는 늦은 가을에 방출된다고 하고, botany.cz는 7월부터 11월까지로 한다.",
+      "uses": "식용할 수 없다. 중부 유럽의 세 자료는 이 종을 식용 불가로 든다. First Nature는 드물게도 일반적으로 식용으로 여겨진다고 한다. 이 불일치는 적어두며 여기서는 따르지 않는다.",
+      "confusion": "Fuscopostia fragilis 역시 침엽수 나무 위의 부드럽고 옅은 한해살이 선반이지만, 누르면 푸르게 변하지 않고 적갈색으로 변하며 청회색 갓을 만들지 않는다. Trametes hirsuta는 옅고 털이 많은 모습에서 비슷해 보일 수 있으나 더 질기고 띠가 있으며 푸르게 변하지 않고 보통 활엽수에서 자란다. 같은 복합군의 다른 청변성, 치즈 질감의 구멍버섯은 이 목록에 없다. 야외 사진이 항상 구별해 주지는 않으므로, 비전형적이거나 활엽수에서 채집한 표본의 동정은 신중히 다루어야 한다.",
+      "notes": "만졌을 때 나타나는 푸른 변색이 가장 유용한 야외 특징이다. 활엽수에서 채집했거나 거의 푸르게 변하지 않는 표본은 같은 복합군의 가까운 종일 수 있으며, 사진만으로 항상 이름을 붙일 수는 없다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Cyanosporus caesius yra mažas, minkštas, vienmetis konsolinis pintaininis grybas, iš pradžių baltas, kuris greitai įgyja ryškų melsvai pilką atspalvį, ypač po lietimo. Jis auga ant gerai sutrūnijusios spygliuočių medienos, dažniausiai ant pūvančios eglės drėgnuose, pavėsinguose miškuose.",
+      "cap": "Vaisiakūniai paprastai būna 1–5 cm pločio ir iki 1 cm storio, dažniausiai šonu prisitvirtinę kaip pusapvalė ar vėduokliška konsolė, kartais trumpomis eilėmis ar aukštais. Viršutinis paviršius smulkiai plaukuotas, su sekliais spinduliniais raukšlelėmis ir šiek tiek banguotu, dažnai šviesesniu kraštu; iš pradžių baltas, vėliau melsvai pilkas, ir gana greitai pamėlynuoja palietus.",
+      "hymenium": "Vamzdeliai baigiasi smulkutėmis baltomis poromis, 4–6 milimetre. Porų paviršius taip pat gali įgyti melsvą atspalvį.",
+      "stipe": "Paprastai jokio kotelio nėra; vaisiakūnis prie medienos prisitvirtinęs šonu. Ryškus kotelis nėra aprašomas.",
+      "flesh": "Šviežia minkšta ir vandeninga, balta, paspaudus mėlynuoja. Kvapas silpnas; skonis silpnas arba beveik jokio.",
+      "sporePrint": "Labai blyškiai mėlynas arba baltas; šaltiniai nesutaria. First Nature nurodo labai blyškiai mėlyną sporų miltelius, myko.cz – baltus.",
+      "habitat": "Saprotrofas ant gerai sutrūnijusios negyvos spygliuočių medienos, ypač eglės, drėgnuose, pavėsinguose miškuose; tik retkarčiais nurodomas ir ant lapuočių. Švieži vaisiakūniai pasirodo daugiausia nuo birželio iki lapkričio, o senos konsolės gali išlikti visus metus. First Nature pažymi, kad vaisiakūnius galima matyti didžiąją metų dalį, o sporos išsiskiria vėlai rudenį; botany.cz nurodo liepą–lapkritį.",
+      "uses": "Nevalgomas. Trys Vidurio Europos šaltiniai rūšį nurodo kaip nevalgomą. First Nature, neįprastai, rašo, kad ji paprastai laikoma valgoma; šis nesutaria nurodomas ir čia juo nesivadovaujama.",
+      "confusion": "Fuscopostia fragilis taip pat yra minkšta, blyški vienmetė konsolė ant spygliuočių medienos, bet paspaudus paruduoja rausvai rudai, o ne pamėlynuoja, ir neišaugina melsvai pilko kepurėlės. Trametes hirsuta blyški, plaukuota forma gali būti panaši, bet yra kietesnė, juostuota, nemėlynuoja ir paprastai auga ant lapuočių. Kitų to paties komplekso mėlynuojančių, sūrio tekstūros pintainių šiame kataloge nėra; lauko nuotraukos jų ne visada atskiria, todėl netipinių ar nuo lapuočių rinktų radinių nustatymą reikia vertinti atsargiai.",
+      "notes": "Mėlynas nusidažymas palietus yra naudingiausias lauko požymis. Radiniai ant lapuočių, arba tokie, kurie vos mėlynuoja, gali priklausyti artimai to paties komplekso rūšiai ir ne visada gali būti nustatyti pagal nuotraukas.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lv": {
+      "description": "Cyanosporus caesius ir neliela, mīksta, viengadīga konsoles sēne, sākumā balta, kas drīz iegūst izteiktu zilganpelēku toni, īpaši pēc aizskaršanas. Tā aug uz labi satrūdējušas skuju koku koksnes, visbiežāk uz trūdošas egles mitrā, ēnainā mežā.",
+      "cap": "Augļķermeņi parasti ir 1–5 cm plati un līdz 1 cm biezi, parasti sāniski piestiprināti kā pusapaļa vai vēdekļveida konsole, reizēm īsās rindās vai stāvos. Augšējā virsma ir sīki mataina, ar seklām radiālām krokām un nedaudz viļņotu, bieži gaišāku malu; sākumā balta, vēlāk zilganpelēka, un pēc pieskāriena diezgan ātri zilē.",
+      "hymenium": "Stobriņi, kas beidzas ar sīkiem baltiem porām, 4–6 uz milimetru. Poru virsma arī var iegūt zilganu toni.",
+      "stipe": "Parasti tās nav; augļķermenis koksnei ir piestiprināts no sāniem. Izteikts kātiņš nav aprakstīts.",
+      "flesh": "Svaiga mīksta un ūdeņaina, balta, spiežot zilē. Smarža maiga; garša maiga vai gandrīz nekāda.",
+      "sporePrint": "Ļoti bāli zils vai balts; avoti nesakrīt. First Nature norāda ļoti bāli zilu sporu nosēdumu, myko.cz – baltu.",
+      "habitat": "Saprotrofs uz labi satrūdējušas atmirušas skuju koku koksnes, īpaši egles, mitrā, ēnainā mežā; tikai gadījuma pēc minēts arī uz lapu kokiem. Svaigi augļķermeņi parādās galvenokārt no jūnija līdz novembrim, un vecās konsoles var saglabāties visu gadu. First Nature atzīmē, ka augļķermeņus var redzēt lielāko gada daļu un sporas izdalās vēlā rudenī; botany.cz norāda jūliju līdz novembri.",
+      "uses": "Neēdama. Trīs Centrāleiropas avoti sugu norāda kā neēdamu. First Nature neparasti raksta, ka tā parasti tiek uzskatīta par ēdamu; šī pretruna ir norādīta un šeit netiek ievērota.",
+      "confusion": "Fuscopostia fragilis arī ir mīksta, bāla viengadīga konsole uz skuju koku koksnes, bet, spiežot, tā brūnē sarkanbrūni, nevis zilē, un neattīsta zilganpelēku cepurīti. Trametes hirsuta bālā, matainā veidolā var būt līdzīga, bet ir stingrāka, joslaina, nezilē un parasti aug uz lapu kokiem. Citu tā paša kompleksa zilējošu, sieram līdzīgu poru sēņu šajā katalogā nav; lauka fotogrāfijas tās ne vienmēr atšķir, tāpēc netipisku vai uz lapu kokiem ievāktu atradņu noteikšana jāizturas piesardzīgi.",
+      "notes": "Zilais iekrāsojums pēc aizskaršanas ir noderīgākā lauka pazīme. Atradnes uz lapu kokiem vai tādas, kas tikko zilē, var piederēt tuvi radniecīgai tā paša kompleksa sugai, un pēc fotogrāfijām tās ne vienmēr var noteikt.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Cyanosporus caesius is een klein, zacht, eenjarig consolezwammetje dat eerst wit is en al snel een duidelijke blauwgrijze tint krijgt, vooral na aanraking. Hij groeit op goed verrot naaldhout, meestal op verterende spar in vochtig, schaduwrijk bos.",
+      "cap": "De vruchtlichamen zijn typisch 1–5 cm breed en tot 1 cm dik, gewoonlijk zijdelings aangehecht als een halfcirkelvormige of waaiervormige console, soms in korte rijen of etages. Het bovenvlak is fijn behaard, met ondiepe radiale rimpels en een licht golvende, vaak lichtere rand; eerst wit, later blauwgrijs, en het blauwt vrij snel na aanraking.",
+      "hymenium": "Buisjes die eindigen in minuscule witte poriën, 4–6 per millimeter. Het poriënvlak kan eveneens een blauwachtige tint aannemen.",
+      "stipe": "Gewoonlijk ontbreekt die; het vruchtlichaam is zijdelings aan het hout gehecht. Een duidelijke steel wordt niet beschreven.",
+      "flesh": "Vers zacht en waterig, wit, blauwend bij indrukken. Geur mild; smaak mild of bijna afwezig.",
+      "sporePrint": "Zeer bleekblauw of wit; de bronnen zijn het oneens. First Nature geeft een zeer bleekblauwe sporenafdruk, myko.cz een witte.",
+      "habitat": "Saprotroof op goed verrot dood naaldhout, vooral spar, in vochtig, schaduwrijk bos; slechts incidenteel ook op loofhout vermeld. Verse vruchtlichamen verschijnen vooral van juni tot november, en oude consoles kunnen het hele jaar blijven staan. First Nature merkt op dat vruchtlichamen het grootste deel van het jaar te zien zijn en dat de sporen in de late herfst vrijkomen; botany.cz geeft juli tot november.",
+      "uses": "Oneetbaar. Drie Midden-Europese bronnen geven de soort als oneetbaar. First Nature schrijft ongebruikelijk dat hij algemeen als eetbaar wordt beschouwd; die tegenstrijdigheid wordt vermeld en hier niet gevolgd.",
+      "confusion": "Fuscopostia fragilis is eveneens een zachte, bleke eenjarige console op naaldhout, maar verkleurt roodbruin in plaats van blauw en krijgt geen blauwgrijze hoed. Trametes hirsuta kan in bleke, harige vorm erop lijken, maar is taaier, gezoned, blauwt niet en groeit gewoonlijk op loofhout. Andere blauwende kaasachtige gaatjeszwammen uit hetzelfde complex staan niet in deze catalogus; veldfoto’s scheiden ze niet altijd, dus determinaties van atypische of op loofhout verzamelde vondsten moeten met voorzichtigheid worden behandeld.",
+      "notes": "De blauwe verkleuring na aanraking is het nuttigste veldkenmerk. Vondsten op loofhout, of exemplaren die nauwelijks blauwen, kunnen tot een nauw verwante soort uit hetzelfde complex behoren en zijn niet altijd van foto’s te benoemen.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "Blauwe kaaszwam"
+    },
+    "no": {
+      "description": "Cyanosporus caesius er en liten, myk, ettårig konsollsopp som først er hvit og snart får en tydelig blågrå tone, særlig etter berøring. Den vokser på vel nedbrutt bartreved, oftest på forråtnende gran i fuktig, skyggefull skog.",
+      "cap": "Fruktlegemene er typisk 1–5 cm brede og opptil 1 cm tykke, vanligvis festet i siden som en halvsirkelformet eller vifteformet konsoll, av og til i korte rekker eller etasjer. Oversiden er fint håret, med grunne radiale rynker og en svakt bølget, ofte lysere rand; først hvit, deretter blågrå, og den blåner ganske raskt ved berøring.",
+      "hymenium": "Rør som ender i bittesmå hvite porer, 4–6 per millimeter. Poreflaten kan også få et blålig skjær.",
+      "stipe": "Vanligvis mangler den; fruktlegemet er festet sidelengs til veden. En tydelig stilk er ikke beskrevet.",
+      "flesh": "Ferskt mykt og vannaktig, hvitt, blånende ved trykk. Lukt mild; smak mild eller nesten ingen.",
+      "sporePrint": "Meget blekblått eller hvitt; kildene er uenige. First Nature oppgir et meget blekblått sporeavtrykk, myko.cz et hvitt.",
+      "habitat": "Saprotrof på vel nedbrutt død bartreved, særlig gran, i fuktig, skyggefull skog; bare av og til også oppgitt på lauvtre. Ferske fruktlegemer viser seg hovedsakelig fra juni til november, og gamle konsoller kan stå gjennom hele året. First Nature merker at fruktlegemer kan ses det meste av året, og at sporene frigjøres sent om høsten; botany.cz oppgir juli til november.",
+      "uses": "Uspiselig. Tre sentraleuropeiske kilder oppgir arten som uspiselig. First Nature skriver uvanlig nok at den vanligvis anses som spiselig; denne uenigheten er oppgitt og følges ikke her.",
+      "confusion": "Fuscopostia fragilis er likeledes en myk, blek ettårig konsoll på bartreved, men den brunfarger rødbrunt i stedet for å blåne og utvikler ikke en blågrå hatt. Trametes hirsuta kan i blek, håret form ligne, men er seigere, sonet, blåner ikke og vokser vanligvis på lauvtre. Andre blånende osteliknende poresopper fra samme kompleks finnes ikke i denne katalogen; feltfotografier skiller dem ikke alltid, så bestemmelser av atypiske eller på lauvtre innsamlede funn bør behandles med forsiktighet.",
+      "notes": "Den blåfargen som oppstår ved berøring er det mest nyttige feltkjennetegnet. Funn på lauvtre, eller slike som knapt blåner, kan tilhøre en nærbeslektet art i samme kompleks og kan ikke alltid navngis ut fra fotografier.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "pl": {
+      "description": "Cyanosporus caesius to mały, miękki, jednoroczny owocnik konsolowy, początkowo biały, który wkrótce przybiera wyraźny niebieskoszary odcień, zwłaszcza po potarciu. Rośnie na dobrze spróchniałym drewnie drzew iglastych, najczęściej na rozkładającym się świerku w wilgotnym, cienistym lesie.",
+      "cap": "Owocniki mają typowo 1–5 cm szerokości i do 1 cm grubości, zwykle przyrośnięte bokiem jako półkolista lub wachlarzowata konsola, niekiedy w krótkich rzędach albo piętrach. Górna powierzchnia jest delikatnie owłosiona, z płytkimi promienistymi zmarszczkami i lekko falistym, często jaśniejszym brzegiem; najpierw biała, potem niebieskoszara, i dość szybko sinieje po dotknięciu.",
+      "hymenium": "Rurki zakończone drobnymi białymi porami, 4–6 na milimetr. Powierzchnia porów również może nabierać niebieskawego odcienia.",
+      "stipe": "Zwykle go brak; owocnik jest przyrośnięty do drewna bokiem. Wyraźny trzon nie jest opisywany.",
+      "flesh": "W stanie świeżym miękka i wodnista, biała, siniejąca po potarciu. Zapach łagodny; smak łagodny albo prawie żaden.",
+      "sporePrint": "Bardzo bladoniebieski albo biały; źródła się nie zgadzają. First Nature podaje bardzo bladoniebieski wysyp zarodników, myko.cz biały.",
+      "habitat": "Saprotroficzny na dobrze spróchniałym martwym drewnie drzew iglastych, zwłaszcza świerka, w wilgotnym, cienistym lesie; tylko okazjonalnie notowany także na drzewach liściastych. Świeże owocniki pojawiają się głównie od czerwca do listopada, a stare konsole mogą utrzymywać się przez cały rok. First Nature zauważa, że owocniki widać przez większą część roku, a zarodniki są uwalniane późną jesienią; botany.cz podaje lipiec–listopad.",
+      "uses": "Jadalność: niejadalny. Trzy środkowoeuropejskie źródła podają gatunek jako niejadalny. First Nature, wyjątkowo, pisze, że jest ogólnie uważany za jadalny; ta rozbieżność jest odnotowana i tutaj nie jest przyjmowana.",
+      "confusion": "Fuscopostia fragilis to również miękka, blada jednoroczna konsola na drewnie iglastym, ale po potarciu brązowieje lub czerwienieje, a nie sinieje, i nie wykształca niebieskoszarego kapelusza. Trametes hirsuta w bladej, owłosionej postaci może wyglądać podobnie, jest jednak twardsza, strefowana, nie sinieje i zwykle rośnie na drzewach liściastych. Innych sinejących serowatych żagwi z tego samego kompleksu nie ma w tym katalogu; zdjęcia terenowe nie zawsze pozwalają je oddzielić, więc oznaczenia nietypowych zbiorów albo zbiorów z liściastych należy traktować ostrożnie.",
+      "notes": "Niebieskie zabarwienie po potarciu jest najbardziej przydatną cechą terenową. Zbiory z drzew liściastych, albo takie, które prawie nie sinieją, mogą należeć do blisko spokrewnionego gatunku z tego samego kompleksu i nie zawsze da się je oznaczyć na podstawie zdjęć.",
+      "names": [
+        "Drobnoporek modry"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "Białak modry"
+    },
+    "pt": {
+      "description": "Cyanosporus caesius é um pequeno políporo anual, mole, a princípio branco, que depressa adquire um tom cinzento-azulado característico, sobretudo após o manuseamento. Cresce em madeira de conífera bem podre, quase sempre em abeto em decomposição em bosques húmidos e sombrios.",
+      "cap": "Os corpos frutíferos medem tipicamente 1–5 cm de largura e até 1 cm de espessura, habitualmente ligados de lado como uma consola semicircular ou em leque, por vezes em filas curtas ou em andares. A superfície superior é finamente pilosa, com rugas radiais pouco profundas e uma margem um pouco ondulada, muitas vezes mais pálida; a princípio branca, depois cinzento-azulada, e azuliza com bastante rapidez ao toque.",
+      "hymenium": "Tubos que terminam em minúsculos poros brancos, 4–6 por milímetro. A superfície dos poros também pode tomar um tom azulado.",
+      "stipe": "Habitualmente ausente; o corpo frutífero está ligado lateralmente à madeira. Não se descreve um pé distinto.",
+      "flesh": "Mole e aquosa a fresco, branca, azulizando à pressão. Cheiro suave; sabor suave ou quase nulo.",
+      "sporePrint": "Azul muito pálida, ou branca; as fontes não coincidem. First Nature indica uma esporada azul muito pálida, myko.cz uma branca.",
+      "habitat": "Saprótrofo em madeira morta de coníferas bem podre, especialmente abeto, em bosques húmidos e sombrios; só ocasionalmente também referido em folhosas. Os corpos frescos aparecem sobretudo de junho a novembro, e as consolas velhas podem persistir o ano inteiro. First Nature nota que os corpos se veem grande parte do ano e que os esporos são libertados no fim do outono; botany.cz indica julho a novembro.",
+      "uses": "Impróprio para consumo. Três fontes da Europa Central dão a espécie como imprópria para consumo. First Nature, de forma invulgar, diz que é geralmente considerada comestível; esse desacordo é mencionado e aqui não é seguido.",
+      "confusion": "Fuscopostia fragilis é também uma consola anual, mole e pálida, em madeira de conífera, mas mancha-se de pardo-avermelhado em vez de azulizar e não desenvolve um chapéu cinzento-azulado. Trametes hirsuta, pálida e pilosa, pode assemelhar-se, mas é mais coriácea, zonada, não azuliza e costuma crescer em folhosas. Outros políporos que azulizam do mesmo complexo, de textura queijosa, não estão neste catálogo; as fotografias de campo nem sempre os separam, pelo que as identificações de colheitas atípicas ou em folhosas devem ser tomadas com cautela.",
+      "notes": "A mancha azul que aparece ao manuseá-lo é o caráter de campo mais útil. As colheitas em folhosas, ou as que quase não azulizam, podem pertencer a uma espécie próxima do mesmo complexo e nem sempre podem ser nomeadas a partir de fotografias.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Cyanosporus caesius este un polipor anual mic, moale, la început alb, care capătă curând o nuanță cenușiu-albastră distinctă, mai ales după atingere. Crește pe lemn de rășinoase bine putrezit, cel mai adesea pe molid în descompunere, în păduri umede și umbroase.",
+      "cap": "Carpofoarele au în general 1–5 cm lățime și până la 1 cm grosime, de obicei prinse lateral ca o consolă semicirculară sau în evantai, uneori în șiruri scurte sau în etaje. Fața superioară este fin păroasă, cu cute radiale slabe și un margine ușor ondulat, adesea mai palid; la început albă, apoi cenușiu-albastră, și se învinețește destul de repede la atingere.",
+      "hymenium": "Tuburi care se termină în pori albi minusculi, 4–6 pe milimetru. Suprafața porilor poate căpăta și ea o nuanță albăstruie.",
+      "stipe": "De obicei lipsește; carpoforul este prins lateral de lemn. Un picior distinct nu este descris.",
+      "flesh": "Moale și apoasă în stare proaspătă, albă, învinețindu-se la apăsare. Miros slab; gust slab sau aproape inexistent.",
+      "sporePrint": "Albastru foarte pal, sau alb; sursele nu sunt de acord. First Nature indică o sporată albastru foarte pal, myko.cz una albă.",
+      "habitat": "Saprotof pe lemn mort de rășinoase bine putrezit, mai ales molid, în păduri umede și umbroase; doar ocazional este citat și pe foioase. Carpofoarele proaspete apar mai ales din iunie până în noiembrie, iar consolele vechi pot persista tot anul. First Nature notează că sporofoarele se văd o mare parte a anului, sporii fiind eliberați toamna târziu; botany.cz indică iulie–noiembrie.",
+      "uses": "Necomestibil. Trei surse din Europa Centrală dau specia ca necomestibilă. First Nature, neobișnuit, spune că este în general considerată comestibilă; acest dezacord este menționat și aici nu este urmat.",
+      "confusion": "Fuscopostia fragilis este de asemenea o consolă anuală, moale și palidă, pe lemn de rășinoase, dar se brunifică roșiatic în loc să se învinețească și nu dezvoltă o pălărie cenușiu-albastră. Trametes hirsuta, palidă și păroasă, poate semăna, dar este mai tare, zonată, nu se învinețește și crește de obicei pe foioase. Alte polipore care se învinețesc din același complex, cu textură de brânză, nu sunt în acest catalog; fotografiile de teren nu le despart întotdeauna, deci identificările recoltelor atipice sau de pe foioase trebuie tratate cu prudență.",
+      "notes": "Pata albastră care apare la manipulare este cel mai util caracter de teren. Recoltele de pe foioase, sau cele care abia se învinețesc, pot aparține unei specii înrudite din același complex și nu pot fi întotdeauna denumite după fotografii.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Cyanosporus caesius — небольшой мягкий однолетний консольный трутовик, сначала белый, который вскоре приобретает характерный сизовато-серый оттенок, особенно после прикосновения. Растёт на хорошо перегнившей древесине хвойных, чаще всего на разлагающейся ели во влажном тенистом лесу.",
+      "cap": "Плодовые тела обычно 1–5 см в ширину и до 1 см толщиной, как правило боком прикреплённые в виде полукруглой или вееровидной консоли, иногда короткими рядами или ярусами. Верхняя поверхность тонко волосистая, с неглубокими радиальными морщинками и слегка волнистым, часто более светлым краем; сначала белая, затем сизовато-серая, и довольно быстро синеет от прикосновения.",
+      "hymenium": "Трубочки, заканчивающиеся крошечными белыми порами, 4–6 на миллиметр. Поверхность пор также может приобретать голубоватый оттенок.",
+      "stipe": "Обычно отсутствует; плодовое тело прикреплено к древесине сбоку. Отчётливая ножка не описывается.",
+      "flesh": "В свежем виде мягкая и водянистая, белая, синеющая при надавливании. Запах слабый; вкус слабый или почти отсутствует.",
+      "sporePrint": "Очень бледно-голубой или белый; источники расходятся. First Nature указывает очень бледно-голубой споровый порошок, myko.cz — белый.",
+      "habitat": "Сапротроф на хорошо перегнившей мёртвой древесине хвойных, особенно ели, во влажном тенистом лесу; лишь изредка отмечается также на лиственных. Свежие плодовые тела появляются главным образом с июня по ноябрь, а старые консоли могут сохраняться весь год. First Nature отмечает, что плодовые тела видны большую часть года, а споры высвобождаются поздней осенью; botany.cz указывает июль–ноябрь.",
+      "uses": "Несъедобен. Три среднеевропейских источника приводят вид как несъедобный. First Nature необычно пишет, что его обычно считают съедобным; это разногласие указано и здесь не принимается.",
+      "confusion": "Fuscopostia fragilis — тоже мягкая бледная однолетняя консоль на хвойной древесине, но при надавливании буреет красновато-коричневым, а не синеет, и не развивает сизовато-серую шляпку. Trametes hirsuta в бледном волосистом виде может быть похожа, но она более жёсткая, зональная, не синеет и обычно растёт на лиственных. Других синеющих сыровидных трутовиков того же комплекса в этом каталоге нет; полевые фотографии не всегда их различают, поэтому определения нетипичных сборов или сборов с лиственных следует принимать с осторожностью.",
+      "notes": "Синее окрашивание при прикосновении — самый полезный полевой признак. Сборы с лиственных, или почти не синеющие, могут принадлежать близкому виду того же комплекса и не всегда могут быть определены по фотографиям.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "постия синевато-серая"
+    },
+    "sk": {
+      "description": "Cyanosporus caesius je malá, mäkká, jednoročná konzolovitá plodnica, ktorá je najprv biela a čoskoro nadobúda výrazný sivomodrý odtieň, najmä po otlačení. Rastú na dobre zetletom dreve ihličnanov, najčastejšie na trouchnivejúcom smreku vo vlhkom, tienistom lese.",
+      "cap": "Plodnice sú typicky 1–5 cm široké a až 1 cm hrubé, zvyčajne bokom prirastené ako polkruhovitá alebo vejárovitá konzola, niekedy v krátkych radoch alebo stupňoch. Povrch je jemne plstnatý, s plytkými radiálnymi vráskami a mierne zvlneným, často svetlejším okrajom; najprv biely, neskôr sivomodrý, a po dotyku pomerne rýchlo modrie.",
+      "hymenium": "Rúrky končia drobnými bielymi pórmi, 4–6 na milimeter. Povrch pórov môže tiež nabrať namodralý odtieň.",
+      "stipe": "Zvyčajne chýba; plodnica je k drevu prirastená bokom. Zreteľný hlúbik nie je opisovaný.",
+      "flesh": "V čerstvom stave mäkká a vodnatá, biela, po otlačení modrie. Vôňa mierna; chuť mierna alebo takmer žiadna.",
+      "sporePrint": "Veľmi bledomodrý, alebo biely; zdroje sa nezhodujú. First Nature uvádza veľmi bledomodrý výtrusný prach, myko.cz biely.",
+      "habitat": "Saprotrofná na dobre zetletom odumretom dreve ihličnanov, predovšetkým smreka, vo vlhkom, tienistom lese; len občas je uvádzaná aj na listnáčoch. Čerstvé plodnice sa objavujú predovšetkým od júna do novembra a staré konzoly môžu pretrvávať po celý rok. First Nature poznamenáva, že plodnice možno vidieť po väčšinu roka a výtrusy sa uvoľňujú koncom jesene; botany.cz uvádza júl až november.",
+      "uses": "Nejedlá. Tri stredoeurópske zdroje uvádzajú druh ako nejedlý. First Nature, nezvyčajne, píše, že sa všeobecne považuje za jedlú; tento rozpor je uvedený a tu sa ním neriadime.",
+      "confusion": "Fuscopostia fragilis je tiež mäkká, bledá jednoročná konzola na dreve ihličnanov, ale po otlačení hnedne až červenohnedne, nie modrie, a nevytvára sivomodrý klobúk. Trametes hirsuta môže v bledom a chlpatom podobe vyzerať podobne, je však tuhšia, pásikavá, nemodrie a zvyčajne rastie na listnáčoch. Ďalšie modrejúce syrovité choroše z toho istého komplexu v tomto katalógu nie sú; terénne fotografie ich nie vždy odlíšia, preto treba určenie atypických alebo listnáčových zberov brať s rezervou.",
+      "notes": "Modré sfarbenie po otlačení je najužitočnejším terénnym znakom. Zbery na listnáčoch, alebo také, ktoré takmer nemodrejú, môžu patriť blízko príbuznému druhu toho istého komplexu a z fotografií ich nemožno vždy určiť.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Cyanosporus-caesius/stavnatec-modrasty/belochoros-modravy/ID1661",
+        "https://fotonet.sk/atlas/fungi_huby/postia-caesia"
+      ],
+      "label": "šťavnatec modrastý"
+    },
+    "sl": {
+      "description": "Cyanosporus caesius je majhna, mehka, enoletna konzolasta trosnjak, ki je sprva bel in kmalu dobi značilen sivomodri odtenek, zlasti po otipavanju. Raste na dobro preperelom lesu iglavcev, najpogosteje na razpadajoči smreki v vlažnem, senčnem gozdu.",
+      "cap": "Trosnjaki so tipično 1–5 cm široki in do 1 cm debeli, običajno bočno pritrjeni kot polkrožna ali pahljačasta konzola, včasih v kratkih vrstah ali stopnjah. Zgornja površina je fino dlakava, s plitvimi radialnimi gubami in rahlo valovitim, pogosto svetlejšim robom; sprva bela, nato sivomodra, in ob dotiku precej hitro pomodri.",
+      "hymenium": "Cevke se končajo z drobnimi belimi porami, 4–6 na milimeter. Površina por lahko prav tako dobi modrikast odtenek.",
+      "stipe": "Običajno ga ni; trosnjak je na les pritrjen bočno. Izrazitega beta viri ne opisujejo.",
+      "flesh": "Sveže meso je mehko in vodeno, belo, ob pritisku pomodri. Vonj blag; okus blag ali skoraj noben.",
+      "sporePrint": "Zelo bledo moder ali bel; viri se ne ujemajo. First Nature navaja zelo bledo moder trosni prah, myko.cz belega.",
+      "habitat": "Saprotrofna vrsta na dobro preperelom odmrlem lesu iglavcev, zlasti smreke, v vlažnem, senčnem gozdu; le občasno je zabeležena tudi na listavcih. Sveži trosnjaki se pojavljajo predvsem od junija do novembra, stari pa lahko vztrajajo skozi vse leto. First Nature ugotavlja, da so trosnjaki vidni večji del leta, trosi pa se sproščajo pozno jeseni; botany.cz navaja julij do november.",
+      "uses": "Neužitna. Tri srednjeevropski viri vrsto navajajo kot neužitno. First Nature nenavadno pravi, da velja na splošno za užitno; to neskladje je navedeno in tu mu ne sledimo.",
+      "confusion": "Fuscopostia fragilis je prav tako mehka, bleda enoletna konzola na lesu iglavcev, vendar se ob pritisku obarva rdečerjavo in ne modro ter ne razvije sivomodrega klobuka. Trametes hirsuta je v bledi, dlakavi obliki lahko podobna, vendar je trdnejša, pasasta, ne pomodri in običajno raste na listavcih. Drugih modečih sirastih luknjičarjev iz istega kompleksa v tem katalogu ni; terenske fotografije jih ne ločijo vedno, zato je določitev atipičnih ali listavčevih najdb treba jemati previdno.",
+      "notes": "Modra obarvanost ob otipavanju je najuporabnejši terenski znak. Najdbe na listavcih ali take, ki komaj pomodrijo, lahko spadajo k tesno sorodni vrsti istega kompleksa in jih s fotografij ni vedno mogoče določiti.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "modri sinjetrosnik"
+    },
+    "sr": {
+      "description": "Cyanosporus caesius је мала, мека, једногодишња конзоласта плодоносна тела која је најпре бела и ускоро добија изразит сивоплави тон, посебно после додира. Расте на добро иструлелом дрвету четинара, најчешће на распадајућој смрчи у влажној, сеновитој шуми.",
+      "cap": "Плодоносна тела су типично широка 1–5 cm и дебела до 1 cm, обично бочно прирасла као полукружна или лепезаста конзола, понекад у кратким низовима или спратовима. Горња површина је фино длакава, са плитким радијалним борама и благо таласастом, често светлијом ивицом; најпре бела, затим сивоплава, и прилично брзо поплави после додира.",
+      "hymenium": "Цевчице се завршавају ситним белим порама, 4–6 по милиметру. Површина пора такође може добити плавичасту нијансу.",
+      "stipe": "Обично га нема; плодоносно тело је бочно прирасло за дрво. Изразита дршка није описана.",
+      "flesh": "Свеже је месо меко и воденасто, бело, на притисак поплави. Мирис благ; укус благ или готово никакав.",
+      "sporePrint": "Врло бледо плав или бео; извори се не слажу. First Nature наводи врло бледо плави отисак спора, myko.cz бели.",
+      "habitat": "Сапротрофна врста на добро иструлелом мртвом дрвету четинара, посебно смрче, у влажној, сеновитој шуми; само повремено је забележена и на лишћарима. Свежа плодоносна тела јављају се углавном од јуна до новембра, а стара могу остати током целе године. First Nature напомиње да се плодоносна тела могу видети већи део године, а споре се ослобађају касне јесени; botany.cz наводи јул до новембар.",
+      "uses": "Нејестива. Три средњоевропска извора врсту наводе као нејестиву. First Nature, неуобичајено, каже да се уопште сматра јестивом; то неслагање је наведено и овде му се не следи.",
+      "confusion": "Fuscopostia fragilis такође је мека, бледа једногодишња конзола на дрвету четинара, али на притисак посмеђи или црвенкастосмеђе, а не плави, и не развија сивоплави клобук. Trametes hirsuta у бледом, длакавом облику може изгледати слично, али је тврђа, зонирана, не плави и обично расте на лишћарима. Других плавећих сирастих рупичавки из истог комплекса нема у овом каталогу; теренске фотографије их не разликују увек, па одређивање атипичних или лишћарских налаза треба узети са опрезом.",
+      "notes": "Плаво обојење после додира најкориснији је теренски знак. Налази на лишћарима, или они који једва поплаве, могу припадати блиско сродној врсти истог комплекса и не могу се увек одредити са фотографија.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "Cyanosporus caesius är en liten, mjuk, ettårig konsolsvamp som först är vit och snart får en tydlig blågrå ton, särskilt efter beröring. Den växer på väl rötad barrved, oftast på förmultnande gran i fuktig, skuggig skog.",
+      "cap": "Fruktkropparna är typiskt 1–5 cm breda och upp till 1 cm tjocka, vanligen fästade i sidan som en halvcirkelformad eller solfjäderformad konsol, ibland i korta rader eller våningar. Ovansidan är fint hårig, med grunda radiära rynkor och en lätt vågig, ofta ljusare kant; först vit, sedan blågrå, och den blånar ganska snabbt vid beröring.",
+      "hymenium": "Rör som slutar i mycket små vita porer, 4–6 per millimeter. Porytan kan också anta en blåaktig ton.",
+      "stipe": "Vanligen saknas den; fruktkroppen är fäst sidledes vid veden. En tydlig fot beskrivs inte.",
+      "flesh": "Färskt mjuk och vattnig, vit, blånande vid tryck. Lukt mild; smak mild eller nästan ingen.",
+      "sporePrint": "Mycket blekblått eller vitt; källorna är inte överens. First Nature anger ett mycket blekblått sporavtryck, myko.cz ett vitt.",
+      "habitat": "Saprotrof på väl rötad död barrved, särskilt gran, i fuktig, skuggig skog; endast tillfälligt även uppgiven på lövved. Färska fruktkroppar uppträder främst från juni till november, och gamla konsoler kan stå kvar året om. First Nature påpekar att fruktkroppar kan ses under merparten av året och att sporerna släpps sent på hösten; botany.cz anger juli till november.",
+      "uses": "Oätlig. Tre centraleuropeiska källor uppger arten som oätlig. First Nature skriver ovanligt nog att den allmänt anses ätlig; denna motstridighet anges och följs inte här.",
+      "confusion": "Fuscopostia fragilis är likaså en mjuk, blek ettårig konsol på barrved, men den brunfärgas rödbrunt i stället för att blåna och utvecklar ingen blågrå hatt. Trametes hirsuta kan i blek, hårig form likna den, men är segare, zonerad, blånar inte och växer vanligen på lövved. Andra blånande ostliknande poresvampar från samma komplex finns inte i denna katalog; fältfoton skiljer dem inte alltid, så bestämningar av atypiska eller på lövved gjorda fynd bör behandlas försiktigt.",
+      "notes": "Den blåfärgning som uppstår vid beröring är det mest användbara fältkännetecknet. Fynd på lövved, eller sådana som knappt blånar, kan tillhöra en närbesläktad art i samma komplex och kan inte alltid namnges från fotografier.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "blåticka"
+    },
+    "tr": {
+      "description": "Cyanosporus caesius küçük, yumuşak, tek yıllık bir konsol mantarıdır; önce beyazdır ve özellikle dokunulduktan sonra kısa sürede belirgin mavi-gri bir renk alır. İyi çürümüş iğne yapraklı odunda, çoğu zaman nemli, gölgeli ormanlarda çürüyen ladin üzerinde büyür.",
+      "cap": "Meyve gövdeleri tipik olarak 1–5 cm genişliğinde ve 1 cm’ye kadar kalınlıktadır, genellikle yarım daire ya da yelpaze biçimli bir konsol olarak yandan tutunur, bazen kısa sıralar ya da katlar hâlinde. Üst yüzey ince tüylüdür, sığ ışınsal buruşuklukları ve hafif dalgalı, çoğu zaman daha açık bir kenarı vardır; önce beyaz, sonra mavi-gridir ve dokunulunca oldukça çabuk maviye döner.",
+      "hymenium": "Milimetrede 4–6 adet küçük beyaz gözenekte sonlanan tüpler. Gözenek yüzeyi de mavimsi bir ton alabilir.",
+      "stipe": "Genellikle yoktur; meyve gövdesi oduna yandan tutunmuştur. Belirgin bir sap tanımlanmaz.",
+      "flesh": "Taze iken yumuşak ve sulu, beyaz, basınca maviye döner. Koku hafif; tat hafif ya da neredeyse yok.",
+      "sporePrint": "Çok soluk mavi ya da beyaz; kaynaklar uyuşmaz. First Nature çok soluk mavi bir spor izi verir, myko.cz beyaz bir iz.",
+      "habitat": "İyi çürümüş ölü iğne yapraklı odunda, özellikle ladinde, nemli, gölgeli ormanlarda saprotroftur; yalnızca ara sıra yapraklı ağaçlarda da kaydedilir. Taze meyve gövdeleri başlıca hazirandan kasıma kadar görünür, eski konsollar yıl boyunca kalabilir. First Nature, meyve gövdelerinin yılın büyük bölümünde görülebildiğini ve sporların sonbaharın sonunda salındığını not eder; botany.cz temmuz–kasım verir.",
+      "uses": "Yenmez. Üç Orta Avrupa kaynağı türü yenmez olarak verir. First Nature alışılmadık biçimde, genellikle yenilebilir sayıldığını yazar; bu uyuşmazlık belirtilir ve burada izlenmez.",
+      "confusion": "Fuscopostia fragilis de iğne yapraklı odunda yumuşak, soluk, tek yıllık bir konsoldur, ancak basınca mavi yerine kırmızımsı kahverengiye döner ve mavi-gri bir şapka geliştirmez. Trametes hirsuta soluk ve tüylü hâlde benzer görünebilir, ama daha sert, kuşaklıdır, maviye dönmez ve genellikle yapraklı ağaçlarda büyür. Aynı kompleksteki diğer maviye dönen, peynirimsi gözenekli mantarlar bu katalogda yoktur; arazi fotoğrafları onları her zaman ayırmaz, bu yüzden atipik ya da yapraklılardan toplanmış örneklerin teşhisi ihtiyatla ele alınmalıdır.",
+      "notes": "Dokunulunca oluşan mavi leke en yararlı arazi karakteridir. Yapraklılardan toplanan, ya da neredeyse maviye dönmeyen örnekler aynı kompleksteki yakın bir türe ait olabilir ve fotoğraflardan her zaman adlandırılamaz.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Cyanosporus caesius — невеликий м’який однорічний консольний трутовик, спочатку білий, який незабаром набуває характерного сизувато-сірого відтінку, особливо після дотику. Росте на добре перегнилій деревині хвойних, найчастіше на розкладеній ялині у вологому затіненому лісі.",
+      "cap": "Плодові тіла зазвичай 1–5 см завширшки і до 1 см завтовшки, як правило бічно прирослі у вигляді півкруглої або віялоподібної консолі, іноді короткими рядами чи ярусами. Верхня поверхня тонко волосиста, з неглибокими радіальними зморшками і трохи хвилястим, часто світлішим краєм; спочатку біла, потім сизувато-сіра, і досить швидко синіє від дотику.",
+      "hymenium": "Трубочки, що закінчуються крихітними білими порами, 4–6 на міліметр. Поверхня пор також може набувати блакитнуватого відтінку.",
+      "stipe": "Зазвичай відсутня; плодове тіло приросле до деревини збоку. Виражена ніжка не описується.",
+      "flesh": "У свіжому стані м’яка й водяниста, біла, синіє при натисканні. Запах слабкий; смак слабкий або майже відсутній.",
+      "sporePrint": "Дуже блідо-блакитний або білий; джерела не узгоджуються. First Nature вказує дуже блідо-блакитний споровий порошок, myko.cz — білий.",
+      "habitat": "Сапротроф на добре перегнилій мертвій деревині хвойних, особливо ялини, у вологому затіненому лісі; лише зрідка зазначений також на листяних. Свіжі плодові тіла з’являються головним чином з червня по листопад, а старі консолі можуть зберігатися протягом року. First Nature зазначає, що плодові тіла видно більшу частину року, а спори вивільняються пізньої осені; botany.cz вказує липень–листопад.",
+      "uses": "Неїстівний. Три середньоєвропейські джерела подають вид як неїстівний. First Nature незвично пише, що його загалом вважають їстівним; цю розбіжність зазначено і тут її не беруть до уваги.",
+      "confusion": "Fuscopostia fragilis — також м’яка бліда однорічна консоль на хвойній деревині, але при натисканні буріє червонувато-коричневим, а не синіє, і не розвиває сизувато-сірої шапинки. Trametes hirsuta в блідому волосистому вигляді може бути схожа, але вона жорсткіша, зональна, не синіє і звичайно росте на листяних. Інших синіючих сироподібних трутовиків того ж комплексу в цьому каталозі немає; польові фотографії не завжди їх розрізняють, тому визначення нетипових зборів або зборів з листяних слід приймати обережно.",
+      "notes": "Синє забарвлення при дотику — найкорисніша польова ознака. Збори з листяних, або майже не синіючі, можуть належати близькому виду того ж комплексу і не завжди можуть бути визначені за фотографіями.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "Cyanosporus caesius是一种小型、柔软的一年生架菌，起初白色，很快、尤其在触摸之后，会呈现明显的蓝灰色。它生长在充分腐朽的针叶树木上，多见于潮湿荫蔽林中正在分解的云杉。",
+      "cap": "子实体通常宽1–5厘米，厚达1厘米，多从侧面着生，呈半圆形或扇形架状，有时排成短列或层层叠生。上表面有细毛，具浅的放射状皱纹和略呈波状、常较淡的边缘；起初白色，后呈蓝灰色，触摸后相当快地变蓝。",
+      "hymenium": "菌管末端为细小的白色管孔，每毫米4–6个。孔面也可能带浅蓝色彩。",
+      "stipe": "通常没有；子实体从侧面附着在木材上。未见明显菌柄的记述。",
+      "flesh": "新鲜时柔软多水，白色，按压后变蓝。气味淡；味道淡或几乎没有。",
+      "sporePrint": "极浅蓝，或白色；各来源并不一致。First Nature给出极浅蓝的孢子印，myko.cz给出白色。",
+      "habitat": "腐生于充分腐朽的针叶树枯木，尤其是云杉，见于潮湿荫蔽的林中；仅偶尔也记录于阔叶树上。新鲜子实体主要在六月至十一月出现，陈旧的菌架可终年残留。First Nature指出子实体在一年中大部分时间可见，孢子于晚秋释放；botany.cz则给出七月至十一月。",
+      "uses": "不可食用。三个中欧来源将本种列为不可食用。First Nature较为少见地写道，它一般被认为可食用；这一分歧已予说明，此处不予采用。",
+      "confusion": "Fuscopostia fragilis同样是针叶树木上柔软、苍白的一年生菌架，但按压后变成红褐色而非蓝色，也不形成蓝灰色菌盖。Trametes hirsuta在苍白、多毛的形态下可能相似，但更坚韧、有环带，不变蓝，且通常生长在阔叶树上。同一复合群中其他会变蓝、质地如奶酪的多孔菌不在本图鉴中；野外照片并不总能将它们分开，因此对非典型或采自阔叶树的标本鉴定应谨慎对待。",
+      "notes": "触摸后出现的蓝色是最有用的野外特征。采自阔叶树、或几乎不变蓝的标本，可能属于同一复合群中的近缘种，并不能总是根据照片定名。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q104899492"
+      ],
+      "label": "灰藍寡孔菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Boletus caesius",
+      "author": "Schrad.",
+      "year": 1794,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Polyporus caesius",
+      "author": "(Schrad.) Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Postia caesia",
+      "author": "(Schrad.) P. Karst.",
+      "year": 1881,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Bjerkandera caesia",
+      "author": "(Schrad.) P. Karst.",
+      "year": 1881,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Leptoporus caesius",
+      "author": "(Schrad.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Tyromyces caesius",
+      "author": "(Schrad.) Murrill",
+      "year": 1907,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Polystictus caesius",
+      "author": "(Schrad.) Bigeard & H. Guill.",
+      "year": 1913,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Spongiporus caesius",
+      "author": "(Schrad.) A. David",
+      "year": 1980,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Oligoporus caesius",
+      "author": "(Schrad.) Gilb. & Ryvarden",
+      "year": 1985,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 301,
+  "citation": "Mycol. Notes (Cincinnati) 33: 436 (1909)"
+},
+{
+  "name": "Phlebia tremellosa",
+  "author": "(Schrad.) Nakasone & Burds.",
+  "family": "Meruliaceae",
+  "genus": "Phlebia",
+  "order": "Polyporales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Polyporales",
+    "Meruliaceae",
+    "Phlebia"
+  ],
+  "summary": [
+    "Polyporales",
+    "Meruliaceae",
+    "Phlebia"
+  ],
+  "edibility": "inedible",
+  "hymenium": "pits",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "white",
+    "yellow"
+  ],
+  "capFrom": 3.0,
+  "capTo": 10.0,
+  "fruitingFrom": 9,
+  "fruitingTo": 12,
+  "label": {
+    "cs": "dřevokaz rosolovitý",
+    "da": "Bævrende åresvamp",
+    "de": "Gallertfleischiger Fältling",
+    "en": "Jelly Rot",
+    "et": "kännuvammik",
+    "fi": "hytyrypykkä",
+    "fr": "Mérule tremblante",
+    "hu": "kocsonyás redősgomba",
+    "ja": "シワタケ",
+    "ko": "아교버섯",
+    "lt": "Geltonasis raukšliagrybis",
+    "lv": "Želejas flēbija",
+    "nl": "Spekzwoerdzwam",
+    "no": "gelénettsopp",
+    "pl": "Żylak trzęsakowaty",
+    "ru": "Мерулиус дрожащий",
+    "sk": "drevomorka rôsolovitá",
+    "sl": "drhtava žilnica",
+    "sv": "dallergröppa",
+    "uk": "меруліус драглистий",
+    "zh": "胶质干朽菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "dřevomorka rosolovitá",
+      "žilnatka rosolovitá"
+    ],
+    "da": [],
+    "de": [],
+    "en": [
+      "Trembling Crust",
+      "Trembling Phlebia"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "Geltonasis lapielaižis"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "Strocznik trzęsakowaty"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [
+      "drhtavi zgubanec"
+    ],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "膠質乾朽菌",
+      "胶质射脉革菌"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.first-nature.com/fungi/phlebia-tremellosa.php",
+      "https://www.myko.cz/myko-atlas/Phlebia-tremellosa/",
+      "https://botany.cz/cs/merulius-tremellosus/",
+      "https://www.nahuby.sk/atlas-hub/Phlebia-tremellosa/drevomorka-rosolovita/drevokaz-rosolovity/ID64",
+      "https://fotonet.sk/atlas/fungi_huby/phlebia-tremellosa",
+      "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=106356",
+      "https://api.gbif.org/v1/species/2544300",
+      "https://api.checklistbank.org/dataset/3LR/nameusage/6VB27",
+      "https://www.wikidata.org/wiki/Q2115466",
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://www.mushroomexpert.com/phlebia_tremellosa.html",
+      "https://api.gbif.org/v1/species/2544300/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Phlebia-tremellosa/",
+      "https://botany.cz/cs/merulius-tremellosus/",
+      "https://www.nahuby.sk/atlas-hub/Phlebia-tremellosa/drevomorka-rosolovita/drevokaz-rosolovity/ID64",
+      "https://www.wikidata.org/wiki/Q2115466",
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "da": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "de": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://api.gbif.org/v1/species/2544300/vernacularNames",
+      "https://www.wikidata.org/wiki/Q2115466"
+    ],
+    "es": [],
+    "et": [
+      "https://www.wikidata.org/wiki/Q2115466"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.wikidata.org/wiki/Q2115466",
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://api.gbif.org/v1/species/2544300/vernacularNames"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://api.gbif.org/v1/species/2544300/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://api.gbif.org/v1/species/2544300/vernacularNames"
+    ],
+    "ko": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "lt": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "lv": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/2544300/vernacularNames",
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "pl": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://www.wikidata.org/wiki/Q2115466"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Phlebia-tremellosa/drevomorka-rosolovita/drevokaz-rosolovity/ID64",
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "sl": [
+      "https://www.wikidata.org/wiki/Q2115466",
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://www.wikidata.org/wiki/Q2115466"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q2115466",
+      "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+      "https://api.gbif.org/v1/species/2544300/vernacularNames"
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Grok Imagine)",
+    "license": "not stated",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_1.webp",
+      "author": "Alison Westwood",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/453006471/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_2.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/754110902/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_3.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/767066731/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_4.webp",
+      "author": "Fabian Battiege",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/455893361/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_5.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/582902112/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa@1600.webp",
+      "author": "Adrian Benko (Grok Imagine)",
+      "license": "not stated",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa@1600.webp",
+      "basedOn": [],
+      "existingMark": "Supplied Grok Imagine plate, typified source /workspace/jobs/Phlebia_tremellosa/plate_source/Phlebia_tremellosa_grok_imagine.jpg, 864×1152 RGB JPEG, 456856 bytes, SHA-256 b155c85cd809c2bd6d1a5f7b0ea3f48c4648029d7e6859c82ba9c36cb482016f, Exif Orientation none, already on a paper background, signed “Grok Imagine”. The art interior was not regenerated or repainted. A visual typify of a 3× zoom with a line at the official 48 px right trim, and a numeric typify of dark signature ink (luminance < 140) in the signature band, places the rightmost stroke of the final “e” of Imagine about 58 px from the right edge and well above the bottom edge, so a centred 48 px left-and-right trim does not clip the signature. No paper-only margin was added. After the official 48 px trim the source is 768×1152 (exact 2:3). Visual typify of the plate: merulioid orange-pink underside at upper left, thin vertical section of the hairy white upper surface, gelatinous flesh and orange hymenium at upper right, and white hairy fruit bodies on mossy wood in the lower centre, matching Adrian's preferred layout."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_1.webp",
+      "author": "Alison Westwood",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/453006471/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_2.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/754110902/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_3.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/767066731/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_4.webp",
+      "author": "Fabian Battiege",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/455893361/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Polyporales/Meruliaceae/Phlebia_tremellosa/Phlebia_tremellosa_5.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/582902112/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "Phlebia tremellosa فطر قشري حولي، طري وهلامي، كثيراً ما يرتفع عند الحواف في فصوص حرة شبه رفّية. السطح العلوي الشاحب ذو الزغب الناعم يتقابل مع الوجه السفلي البرتقالي الوردي المتجعد، الذي يبدو شبه مثقَّب لكنه بلا أنابيب حقيقية. ينمو على خشب الأشجار العريضة الأوراق الميت، أحياناً في صفوف متراكبة، في غابة رطبة.",
+      "cap": "تكون الأجسام الثمرية في البداية دائرية تقريباً ومسطحة تماماً على الركيزة، ثم ترتدّ إلى رفوف متموجة أو أذنية أو نصف دائرية. يذكر First Nature عرضاً يصل إلى 10 سم وسمكاً 2–5 مم؛ ويعطي nahuby قبعات 3–5 سم، وmyko.cz وbotany.cz 4–15 سم. السطح العلوي للأجزاء المرتدة أشحب، أبيض إلى كريمي أو وردي خفيف، كثيف الزغب الناعم، وغالباً بحافة أفتح لوناً ومتموجة قليلاً.",
+      "hymenium": "السطح الخصب مروليوي: أصفر ترابي أو برتقالي أو وردي، ثم صدئي محمر، مغطى بتجاعيد عميقة وطيات شبكية أو متاهية قد تشبه مسامّاً غير منتظمة، لكنها ليست أنابيب حقيقية.",
+      "stipe": "غائب؛ الجسم الثمري ملتصق بالخشب، منبسط أو مرتدّ جانبياً. لا يوصَف ساق متميز.",
+      "flesh": "طازجاً يكون اللحم طرياً ومائياً وهلامياً أو شفّافاً، مبيضّاً؛ وعند الجفاف يصبح أصلب أو غضروفياً. الرائحة والطعم غير مميزين.",
+      "sporePrint": "أبيض؛ ويشير nahuby إلى أنه قد يكون كريمياً أيضاً.",
+      "habitat": "رمّي على جذوع ميتة وجذمورات وأغصان ساقطة لأشجار عريضة الأوراق، خاصة الزان والبتولا والبلوط، ونادراً فقط على المخروطيات، في غابة رطبة ومظللة. تُرى الأجسام الثمرية الطازجة خاصة من سبتمبر إلى ديسمبر؛ يذكر First Nature الخريف والشتاء، وbotany.cz من سبتمبر إلى مارس.",
+      "uses": "غير صالح للأكل. يعتبره nahuby وfotonet وbotany.cz وmyko.cz وFirst Nature غير صالح للأكل.",
+      "confusion": "Serpula lacrymans أيضاً محلل خشب مروليوي، لكنه عادة بني صدئي، وغالباً بخيوط جذرية واضحة، وهو فطر العفن الجاف في المباني لا رفّاً شاحباً زغبياً هلامياً على خشب عريض الأوراق في الغابة. Stereum hirsutum له أيضاً على الخشب سطح شاحب زغبي، لكن الطبقة الخصبة ملساء واللحم صلب لا هلامي. Stereum rugosum قشرة أصلب، بالكاد مرتدة، ذات طبقة خصبة ملساء أو غير مستوية قليلاً فقط، بلا طيات عميقة برتقالية وردية. قد يبدو Trametes hirsuta شاحباً وزغبياً بالمثل، لكنه رفّ أصلب بأنابيب حقيقية. Phlebiopsis gigantea قشرة شاحبة موجودة أصلاً في هذا الكتالوج، لكنها تنمو عادة على المخروطيات وطبقتها الخصبة ملساء.",
+      "notes": "أنفع صفة ميدانية هي اجتماع سطح علوي شاحب ذي زغب ناعم، ولحم هلامي، ووجه سفلي برتقالي وردي متجعد. قد تكون الرقع الفتية المنبسطة تماماً أشحب وأسهل أن تفوت المعاين.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Phlebia tremellosa е мека, желеобразна едногодишна коричковидна гъба, която по краищата често се повдига в свободни, конзолни дялове. Бледата, фино кадифена горна повърхност контрастира с оранжево-розовата набръчкана долна страна, която изглежда почти пореста, но няма истински тръбички. Расте върху мъртва широколистна дървесина, понякога в застъпващи се редове, във влажна гора.",
+      "cap": "Плодните тела отначало са повече или по-малко кръгли и напълно прилепнали, по-късно се отгъват във вълнисти, уховидни или полукръгли конзоли. First Nature ги дава до 10 cm широки и 2–5 mm дебели; nahuby посочва шапки 3–5 cm, а myko.cz и botany.cz — 4–15 cm. Горната повърхност на отгънатите части е по-бледа, бяла до кремава или слабо розова, гъсто фино кадифена, обикновено с по-светъл, леко вълнист ръб.",
+      "hymenium": "Плодоносната повърхност е мерулиоидна: охра, оранжева или розова, по-късно червеникаво-ръждива, покрита с дълбоки бръчки и мрежести или лабиринтни гънки, които могат да наподобяват неправилни пори, но не са истински тръбички.",
+      "stipe": "Липсва; плодното тяло е прикрепено към дървесината, разстлано или странично отгънато. Ясно пънче не е описано.",
+      "flesh": "Прясна мека, водниста и желеобразна или прозирна, белезникава; при изсъхване по-плътна или хрущялна. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Бял; nahuby отбелязва, че може да бъде и кремав.",
+      "habitat": "Сапротрофна върху мъртви стволове, пънове и паднали клони на широколистни дървета, особено бук, бреза и дъб, само рядко върху иглолистни, във влажна сенчеста гора. Пресни плодни тела се виждат предимно от септември до декември; First Nature посочва есен и зима, botany.cz — септември до март.",
+      "uses": "Неядлива. nahuby, fotonet, botany.cz, myko.cz и First Nature смятат вида за неядлив.",
+      "confusion": "Serpula lacrymans също е мерулиоиден дървесен разрушител, но обикновено е ръждивокафяв, често със силни ризоморфи, и е гъбата на сухото гниене в сгради, а не бледа, кадифена, желеобразна конзола върху горска широколистна дървесина. Stereum hirsutum върху дървесината също има кадифена бледа повърхност, но химениумът е гладък, а месото твърдо, не желеобразно. Stereum rugosum е по-твърда, едва отгъната коричка с гладък или само леко неравен химениум, без дълбоки оранжево-розови гънки. Trametes hirsuta може да изглежда подобно бледа и кадифена, но е по-твърда конзола с истински тръбички. Phlebiopsis gigantea е бледа коричка, вече включена в този каталог, но обикновено расте върху иглолистни и има гладък химениум.",
+      "notes": "Най-полезният теренен белег е съчетанието от фино кадифена бледа горна повърхност, желеобразно месо и оранжево-розова набръчкана долна страна. Напълно прилепналите млади налепи могат да бъдат по-бледи и по-лесно да се пропуснат.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Phlebia tremellosa je měkká, rosolovitá, jednoletá kornatá houba, která na okrajích často odstává v podobě volných, konzolovitých laloků. Světlý, jemně plstnatý svrchní povrch kontrastuje s oranžově růžovou, zvrásněnou spodní stranou, která působí téměř pórovitě, ale nemá pravé rourky. Roste na odumřelém dřevě listnáčů, někdy v překrývajících se řadách, ve vlhkém lese.",
+      "cap": "Plodnice jsou zprvu více méně kruhovité a zcela rozlité, později odstávají v podobě zvlněných, ouškovitých nebo polokruhovitých konzol. First Nature udává šířku až 10 cm a tloušťku 2–5 mm; nahuby uvádí klobouky 3–5 cm a myko.cz a botany.cz 4–15 cm. Svrchní povrch odstávajících částí je světlejší, bílý až krémový nebo slabě narůžovělý, hustě jemně plstnatý, s obvykle světlejším, mírně zvlněným okrajem.",
+      "hymenium": "Úrodný povrch je merulioidní: okrový, oranžový nebo růžový, později červenorezavý, pokrytý hlubokými vráskami a síťovitými nebo labyrintovými záhyby, které mohou připomínat nepravidelné póry, ale nejsou pravými rourkami.",
+      "stipe": "Chybí; plodnice je k dřevu přirostlá, rozlitá nebo bokem odstávající. Zřetelný třeň není popsán.",
+      "flesh": "Za čerstva měkká, vodnatá a rosolovitá nebo průsvitná, bělavá, za sucha tužší nebo chrupavčitá. Vůně a chuť nejsou výrazné.",
+      "sporePrint": "Bílý; nahuby uvádí, že může být i krémový.",
+      "habitat": "Saprotrofní na odumřelých kmenech, pařezech a padlých větvích listnatých stromů, zejména buku, břízy a dubu, jen příležitostně na jehličnanech, ve vlhkém, stinném lese. Čerstvé plodnice se objevují především od září do prosince; First Nature uvádí podzim a zimu a botany.cz září až březen.",
+      "uses": "Nejedlá. nahuby, fotonet, botany.cz, myko.cz i First Nature považují druh za nejedlý.",
+      "confusion": "Serpula lacrymans je rovněž merulioidní dřevokaz, ale bývá typicky rezavě hnědá, často s nápadnými rhizomorfami, a je to dřevokaz budov spíše než bledá, plstnatá, rosolovitá konzola na lesním listnatém dřevě. Stereum hirsutum má na dřevě rovněž plstnatý, bledý povrch, ale rouško je hladké a dužnina tuhá, nikoli rosolovitá. Stereum rugosum je tužší, jen málo odstávající kornatá houba s hladkým nebo jen mírně nerovným rouškem, bez hlubokých oranžově růžových záhybů. Trametes hirsuta může být podobně bledá a plstnatá, ale je to tužší choroš s pravými rourkami. Phlebiopsis gigantea je bledá kornatá houba již v tomto katalogu, ale obvykle roste na jehličnanech a má hladké rouško.",
+      "notes": "Nejužitečnějším terénním znakem je spojení jemně plstnatého světlého svrchního povrchu, rosolovité dužniny a oranžově růžové zvrásněné spodní strany. Zcela rozlité mladé povlaky mohou být bledší a snáze přehlédnutelné.",
+      "names": [
+        "dřevomorka rosolovitá",
+        "žilnatka rosolovitá"
+      ],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Phlebia-tremellosa/",
+        "https://botany.cz/cs/merulius-tremellosus/",
+        "https://www.nahuby.sk/atlas-hub/Phlebia-tremellosa/drevomorka-rosolovita/drevokaz-rosolovity/ID64",
+        "https://www.wikidata.org/wiki/Q2115466",
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "dřevokaz rosolovitý"
+    },
+    "da": {
+      "description": "Phlebia tremellosa er en blød, geléagtig, etårig skorpesvamp, der ved kanterne ofte løfter sig i løse, konsolagtige lapper. Den blege, fint filtede overside står i kontrast til en orange-lyserød, rynket underside, der næsten ser porøs ud, men ikke har ægte rør. Den vokser på dødt løvtræ, undertiden i overlappende rækker, i fugtig skov.",
+      "cap": "Frugtlegemerne er først mere eller mindre cirkelrunde og helt nedliggende, senere tilbagebøjede til bølgende, øreformede eller halvcirkelformede konsoller. First Nature angiver dem som op til 10 cm brede og 2–5 mm tykke; nahuby angiver hatte på 3–5 cm, myko.cz og botany.cz 4–15 cm. Oversiden af de afstående dele er blegere, hvid til cremefarvet eller svagt rosa, tæt fint filtet, som regel med en lysere, let bølget rand.",
+      "hymenium": "Den fertile flade er merulioid: okker, orange eller rosa, senere rødbrun, dækket af dybe rynker og netagtige eller labyrintiske folder, der kan ligne uregelmæssige porer, men ikke er ægte rør.",
+      "stipe": "Mangler; frugtlegemet er fæstnet til veddet, nedliggende eller lateralt tilbagebøjet. En tydelig stok er ikke beskrevet.",
+      "flesh": "Frisk blødt, vandigt og geléagtigt eller gennemskinneligt, hvidligt, ved tørring fastere eller bruskagtigt. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Hvidt; nahuby bemærker, at det også kan være cremefarvet.",
+      "habitat": "Saprotrof på døde stammer, stubbe og nedfaldne grene af løvtræer, især bøg, birk og eg, kun lejlighedsvis på nåletræ, i fugtig, skygget skov. Friske frugtlegemer ses især fra september til december; First Nature angiver efterår og vinter, botany.cz september til marts.",
+      "uses": "Uspiselige. nahuby, fotonet, botany.cz, myko.cz og First Nature betragter arten som uspiselig.",
+      "confusion": "Serpula lacrymans er ligeledes en merulioid vednedbryder, men typisk rustbrun, ofte med kraftige rhizomorfer, og er tørrådssvampen i bygninger, ikke en bleg, filtet, geléagtig konsol på løvtræ i skoven. Stereum hirsutum har på ved også en filtet, bleg overflade, men hymeniet er glat, og kødet er fast, ikke geléagtigt. Stereum rugosum er en hårdere, næsten ikke afstående skorpesvamp med et glat eller kun svagt ujævnt hymenium, uden dybe orange-lyserøde folder. Trametes hirsuta kan se tilsvarende bleg og filtet ud, men er en fastere konsolsvamp med ægte rør. Phlebiopsis gigantea er en bleg skorpesvamp, der allerede findes i dette katalog, men den vokser typisk på nåletræ og har et glat hymenium.",
+      "notes": "Det mest nyttige feltkendetegn er kombinationen af en fint filtet bleg overside, geléagtigt kød og en orange-lyserød rynket underside. Fuldt nedliggende unge belægninger kan være blegere og lettere at overse.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "Bævrende åresvamp"
+    },
+    "de": {
+      "description": "Phlebia tremellosa ist ein weicher, gallertartiger, einjähriger Krustenpilz, der an den Rändern oft in lockeren, konsolenartigen Lappen absteht. Die blasse, fein filzige Oberseite kontrastiert mit einer orange-rosafarbenen, runzeligen Unterseite, die fast porig wirkt, aber keine echten Röhren hat. Er wächst an totem Laubholz, manchmal in überlappenden Reihen, im feuchten Wald.",
+      "cap": "Die Fruchtkörper sind zuerst mehr oder weniger kreisrund und völlig resupinat, später zurückgebogen zu welligen, ohrförmigen oder halbkreisförmigen Konsolen. First Nature gibt sie mit bis zu 10 cm Breite und 2–5 mm Dicke an; nahuby nennt Hüte von 3–5 cm, myko.cz und botany.cz 4–15 cm. Die Oberseite der abstehenden Teile ist blasser, weiß bis cremefarben oder schwach rosa, dicht fein filzig, meist mit einem helleren, leicht welligen Rand.",
+      "hymenium": "Die fruchtbare Fläche ist merulioid: ocker, orange oder rosa, später rotbraun, mit tiefen Runzeln und netzartigen oder labyrinthartigen Falten bedeckt, die unregelmäßigen Poren ähneln können, aber keine echten Röhren sind.",
+      "stipe": "Fehlt; der Fruchtkörper ist dem Holz angewachsen, resupinat oder seitlich zurückgebogen. Ein deutlicher Stiel wird nicht beschrieben.",
+      "flesh": "Frisch weich, wässrig und gallertartig oder durchscheinend, weißlich, beim Trocknen fester oder knorpelig. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Weiß; nahuby merkt an, dass er auch cremefarben sein kann.",
+      "habitat": "Saprotroph an toten Stämmen, Stümpfen und herabgefallenen Ästen von Laubbäumen, vor allem Buche, Birke und Eiche, nur gelegentlich an Nadelholz, in feuchtem, schattigem Wald. Frische Fruchtkörper erscheinen vor allem von September bis Dezember; First Nature nennt Herbst und Winter, botany.cz September bis März.",
+      "uses": "Ungenießbar. nahuby, fotonet, botany.cz, myko.cz und First Nature führen die Art als ungenießbar.",
+      "confusion": "Serpula lacrymans ist ebenfalls ein merulioider Holzzerstörer, typischerweise jedoch rostbraun, oft mit kräftigen Rhizomorphen, und ist der Hausschwamm der Gebäude, nicht eine blasse, filzige, gallertartige Konsole an Laubholz im Wald. Stereum hirsutum hat am Holz ebenfalls eine filzige, blasse Oberfläche, aber das Hymenium ist glatt und das Fleisch fest, nicht gallertartig. Stereum rugosum ist ein härterer, kaum abstehender Krustenpilz mit glattem oder nur leicht unebenem Hymenium, ohne tiefe orange-rosafarbene Falten. Trametes hirsuta kann ähnlich blass und filzig wirken, ist aber eine festere Konsole mit echten Röhren. Phlebiopsis gigantea ist ein blasser Krustenpilz, der bereits in diesem Katalog steht, wächst aber meist an Nadelholz und hat ein glattes Hymenium.",
+      "notes": "Das nützlichste Feldmerkmal ist die Verbindung aus fein filziger blasser Oberseite, gallertartigem Fleisch und orange-rosafarbener runzeliger Unterseite. Vollständig resupinate junge Überzüge können blasser sein und leichter übersehen werden.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://api.gbif.org/v1/species/2544300/vernacularNames",
+        "https://www.wikidata.org/wiki/Q2115466"
+      ],
+      "label": "Gallertfleischiger Fältling"
+    },
+    "en": {
+      "description": "Phlebia tremellosa is a soft, gelatinous annual crust that often becomes loosely bracket-like at the edges. The pale, finely hairy upper surface contrasts with an orange-pink, wrinkled underside that looks almost poroid but has no true pores. It grows on dead hardwood, sometimes in overlapping rows, in damp woodland.",
+      "cap": "Fruit bodies are at first more or less circular and fully resupinate, later reflexed into wavy, ear-like or semicircular brackets. First Nature gives them as up to 10 cm across and 2–5 mm thick; nahuby gives caps of 3–5 cm, and myko.cz and botany.cz give 4–15 cm. The upper surface of reflexed parts is paler, white to cream or faintly pink, and densely finely hairy, with a usually paler, slightly wavy margin.",
+      "hymenium": "The fertile surface is merulioid: ochre, orange or pink, later reddish rust, covered in deep wrinkles and net-like or labyrinthine folds that can look like irregular pores but are not true tubes.",
+      "stipe": "None; the fruit body is attached to the wood, resupinate or laterally reflexed. A distinct stem is not described.",
+      "flesh": "Soft, watery and gelatinous or translucent when fresh, whitish, becoming tougher or cartilaginous as it dries. Odour and taste not distinctive.",
+      "sporePrint": "White; nahuby also notes that it may be cream.",
+      "habitat": "Saprobic on dead trunks, stumps and fallen branches of broadleaved trees, especially beech, birch and oak, and only occasionally on conifers, in damp, shaded woodland. Fresh fruit bodies are seen mainly from September to December; First Nature says autumn and winter, and botany.cz gives September to March.",
+      "uses": "Inedible. nahuby, fotonet, botany.cz, myko.cz and First Nature all treat the species as inedible.",
+      "confusion": "Serpula lacrymans is another merulioid wood-rotter, but it is typically rusty brown, often has strong rhizomorphs, and is the dry-rot fungus of buildings rather than a pale, hairy gelatinous bracket on forest hardwood. Stereum hirsutum also has a hairy pale cap on wood, but its hymenium is smooth and the flesh is tough, not gelatinous. Stereum rugosum is a harder, barely reflexed crust with a smooth or only slightly uneven hymenium, not deep orange-pink folds. Trametes hirsuta can look similarly pale and hairy, but it is a tougher bracket with true pores. Phlebiopsis gigantea is a pale crust already in this catalog, but it usually grows on conifers and has a smooth hymenium.",
+      "notes": "The combination of a finely hairy pale upper surface, gelatinous flesh, and an orange-pink wrinkled underside is the most useful field character. Fully resupinate young patches can be paler and easier to overlook.",
+      "names": [
+        "Trembling Crust",
+        "Trembling Phlebia"
+      ],
+      "sourceUrls": [
+        "https://www.first-nature.com/fungi/phlebia-tremellosa.php",
+        "https://www.myko.cz/myko-atlas/Phlebia-tremellosa/",
+        "https://botany.cz/cs/merulius-tremellosus/",
+        "https://www.nahuby.sk/atlas-hub/Phlebia-tremellosa/drevomorka-rosolovita/drevokaz-rosolovity/ID64",
+        "https://fotonet.sk/atlas/fungi_huby/phlebia-tremellosa",
+        "https://www.indexfungorum.org/names/NamesRecord.asp?RecordID=106356",
+        "https://api.gbif.org/v1/species/2544300",
+        "https://api.checklistbank.org/dataset/3LR/nameusage/6VB27",
+        "https://www.wikidata.org/wiki/Q2115466",
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://www.mushroomexpert.com/phlebia_tremellosa.html",
+        "https://api.gbif.org/v1/species/2544300/vernacularNames"
+      ],
+      "label": "Jelly Rot"
+    },
+    "es": {
+      "description": "Phlebia tremellosa es un hongo crustáceo anual, blando y gelatinoso, que en los bordes suele levantarse en lóbulos sueltos, en forma de consola. La superficie superior pálida, finamente aterciopelada, contrasta con el envés anaranjado rosado, arrugado, que parece casi poroso pero no tiene tubos verdaderos. Crece sobre madera muerta de frondosas, a veces en hileras superpuestas, en bosque húmedo.",
+      "cap": "Los basidiomas son al principio más o menos circulares y completamente resupinados; más tarde se reflexan en consolas onduladas, auriculiformes o semicirculares. First Nature las da de hasta 10 cm de ancho y 2–5 mm de grosor; nahuby indica sombreros de 3–5 cm, myko.cz y botany.cz 4–15 cm. La superficie superior de las partes reflexas es más pálida, blanca a crema o débilmente rosada, densamente y finamente aterciopelada, por lo general con un margen más claro, ligeramente ondulado.",
+      "hymenium": "La superficie fértil es merulioide: ocre, anaranjada o rosada, más tarde pardo rojiza, cubierta de arrugas profundas y pliegues reticulados o laberínticos que pueden parecer poros irregulares, pero no son tubos verdaderos.",
+      "stipe": "Ausente; el basidioma está adherido a la madera, resupinado o reflexo lateralmente. No se describe un pie distinto.",
+      "flesh": "En fresco, blanda, acuosa y gelatinosa o translúcida, blanquecina; al secarse, más dura o cartilaginosa. Olor y sabor poco característicos.",
+      "sporePrint": "Blanca; nahuby indica que también puede ser crema.",
+      "habitat": "Saprotrófica sobre troncos muertos, tocones y ramas caídas de frondosas, especialmente haya, abedul y roble, solo ocasionalmente en coníferas, en bosque húmedo y umbrío. Los basidiomas frescos se ven sobre todo de septiembre a diciembre; First Nature indica otoño e invierno, botany.cz septiembre a marzo.",
+      "uses": "No comestible. nahuby, fotonet, botany.cz, myko.cz y First Nature consideran la especie no comestible.",
+      "confusion": "Serpula lacrymans es también un lignícola merulioide, pero típicamente pardo rojizo, a menudo con rizomorfos evidentes, y es el hongo de la podredumbre seca de los edificios, no una consola pálida, aterciopelada y gelatinosa sobre madera de frondosa en el bosque. Stereum hirsutum tiene también, sobre la madera, una superficie pálida y aterciopelada, pero el himenio es liso y la carne firme, no gelatinosa. Stereum rugosum es una costra más dura, apenas reflexa, con himenio liso o solo ligeramente desigual, sin pliegues profundos anaranjado rosados. Trametes hirsuta puede parecer igualmente pálida y aterciopelada, pero es una consola más firme con tubos verdaderos. Phlebiopsis gigantea es una costra pálida ya incluida en este catálogo, pero suele crecer sobre coníferas y tiene el himenio liso.",
+      "notes": "El carácter de campo más útil es la combinación de una superficie superior pálida finamente aterciopelada, carne gelatinosa y un envés anaranjado rosado arrugado. Las costras jóvenes completamente resupinadas pueden ser más pálidas y más fáciles de pasar por alto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Phlebia tremellosa on pehme, tarretisjas, üheaastane koorikseeneseen, mis servadel sageli kerkib lõdvade, riiulitaoliste hõlmadena. Kahvatu, peenelt viltjas ülapind kontrastub oranžikasroosa, kortsulise alapinnaga, mis paistab peaaegu poorne, kuid millel ei ole päris torukesi. Ta kasvab surnud lehtpuul, vahel kattuvates ridades, niiskes metsas.",
+      "cap": "Viljakehad on algul enam-vähem ümarad ja täielikult alusele kinnitunud, hiljem painduvad lainjateks, kõrvakujulisteks või poolringjateks riiuliteks. First Nature annab laiuseks kuni 10 cm ja paksuseks 2–5 mm; nahuby nimetab kübarad 3–5 cm, myko.cz ja botany.cz 4–15 cm. Eenduvate osade ülapind on kahvatum, valge kuni kreemikas või nõrgalt roosa, tihedalt peenelt viltjas, tavaliselt heledama, kergelt lainja servaga.",
+      "hymenium": "Viljakas pind on merulioidne: ookerjas, oranž või roosa, hiljem punakaspruun, kaetud sügavate kortsude ning võrkjate või labürintjate voltidega, mis võivad meenutada ebaühtlasi poore, kuid ei ole päris torukesed.",
+      "stipe": "Puudub; viljakeha on puidule kinnitunud, laiali levinud või küljelt eenduv. Selget jalg ei ole kirjeldatud.",
+      "flesh": "Värskelt pehme, vesine ja tarretisjas või läbipaistev, valkjas, kuivades tihedam või kõhrekas. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Valge; nahuby märgib, et see võib olla ka kreemikas.",
+      "habitat": "Saprotroofne surnud tüvedel, kändudel ja langenud okstel lehtpuudel, eriti pöögil, kasel ja tammel, vaid juhuslikult okaspuudel, niiskes, varjulises metsas. Värskeid viljakehi nähakse peamiselt septembrist detsembrini; First Nature nimetab sügist ja talve, botany.cz septembrist märtsini.",
+      "uses": "Mittesöödav. nahuby, fotonet, botany.cz, myko.cz ja First Nature peavad liiki mittesöödavaks.",
+      "confusion": "Serpula lacrymans on samuti merulioidne puidulagundaja, kuid tüüpiliselt roostepunakaspruun, sageli tugevate risomorfidega, ja on hoonete kuivmädaniku seen, mitte kahvatu, viltjas, tarretisjas riiul metsasel lehtpuul. Stereum hirsutum on puidul samuti viltjas, kahvatu pind, kuid hümeenium on sile ja liha tihe, mitte tarretisjas. Stereum rugosum on kõvem, vaevalt eenduv koorikseen sileda või vaid kergelt ebaühtlase hümeeniumiga, ilma sügavate oranžikasroosade voltideta. Trametes hirsuta võib paista sarnaselt kahvatu ja viltjana, kuid on tihedam riiulseen päris torukestega. Phlebiopsis gigantea on kahvatu koorikseen, mis on juba selles kataloogis, kuid kasvab tavaliselt okaspuudel ja tal on sile hümeenium.",
+      "notes": "Kõige kasulikum välimärk on peenelt viltja kahvatu ülapinna, tarretisja liha ja oranžikasroosa kortsulise alapinna ühendus. Täielikult alusele kinnitunud noored katted võivad olla kahvatumad ja kergemini märkamata jääda.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q2115466"
+      ],
+      "label": "kännuvammik"
+    },
+    "fa": {
+      "description": "Phlebia tremellosa قارچی پوسته‌ای، یک‌ساله، نرم و ژله‌ای است که در لبه‌ها اغلب به صورت لَپ‌های آزاد و رف‌مانند برمی‌خیزد. سطح بالایی رنگ‌پریده و ریزنمدی با سطح زیرین نارنجی-صورتی و چروکیده در تضاد است؛ این سطح زیرین تقریباً متخلخل به نظر می‌رسد اما لولهٔ واقعی ندارد. روی چوب مردهٔ درختان پهن‌برگ، گاهی در ردیف‌های همپوشان، در جنگل مرطوب می‌روید.",
+      "cap": "اندام‌های بارده نخست کم‌وبیش دایره‌ای و کاملاً گسترده بر بسترند، سپس به رف‌های موج‌دار، گوش‌مانند یا نیم‌دایره‌ای برمی‌گردند. First Nature پهنا را تا ۱۰ سانتی‌متر و ضخامت را ۲–۵ میلی‌متر می‌دهد؛ nahuby کلاه‌هایی ۳–۵ سانتی‌متری و myko.cz و botany.cz ۴–۱۵ سانتی‌متر ذکر می‌کنند. سطح بالایی بخش‌های برگشته رنگ‌پریده‌تر، سفید تا کرم یا اندکی صورتی، متراکم و ریزنمدی است، معمولاً با حاشیهٔ روشن‌تر و کمی موج‌دار.",
+      "hymenium": "سطح بارور مرولیویید است: نخودی، نارنجی یا صورتی، سپس زنگارسرخ؛ پوشیده از چین‌های ژرف و تاخوردگی‌های شبکه‌ای یا مازمانند که ممکن است به منافذ نامنظم شبیه باشند اما لولهٔ واقعی نیستند.",
+      "stipe": "وجود ندارد؛ اندام بارده به چوب چسبیده، گسترده یا از پهلو برگشته است. پایهٔ مشخص توصیف نشده است.",
+      "flesh": "تازه نرم، آبکی و ژله‌ای یا نیمه‌شفاف، مایل به سفید است؛ با خشک شدن سفت‌تر یا غضروفی می‌شود. بو و طعم مشخص نیست.",
+      "sporePrint": "سفید؛ nahuby یادآور می‌شود که ممکن است کرم‌رنگ نیز باشد.",
+      "habitat": "ساپروتروف روی تنه‌ها، کنده و شاخه‌های افتادهٔ درختان پهن‌برگ مرده، به‌ویژه راش، توس و بلوط، و تنها گاه‌گاه روی مخروطیان، در جنگل مرطوب و سایه‌دار. اندام‌های بارده تازه عمدتاً از سپتامبر تا دسامبر دیده می‌شوند؛ First Nature پاییز و زمستان و botany.cz سپتامبر تا مارس را می‌دهد.",
+      "uses": "خوراکی نیست. nahuby، fotonet، botany.cz، myko.cz و First Nature این گونه را غیرخوراکی می‌دانند.",
+      "confusion": "Serpula lacrymans نیز تجزیه‌گر چوب مرولیویید است، اما معمولاً قهوه‌ای زنگاری است، اغلب با ریزومورف‌های آشکار، و قارچ پوسیدگی خشک ساختمان‌هاست نه رفّی رنگ‌پریده، نمدی و ژله‌ای روی چوب پهن‌برگ جنگلی. Stereum hirsutum نیز روی چوب سطحی رنگ‌پریده و نمدی دارد، اما هیمنیوم صاف و گوشت سفت است، نه ژله‌ای. Stereum rugosum پوسته‌ای سخت‌تر و تقریباً بدون برگشتگی است، با هیمنیوم صاف یا فقط کمی ناهموار، بدون چین‌های ژرف نارنجی-صورتی. Trametes hirsuta ممکن است به همان اندازه رنگ‌پریده و نمدی به‌نظر برسد، اما رفّی سفت‌تر با لوله‌های واقعی است. Phlebiopsis gigantea پوسته‌ای رنگ‌پریده است که پیشتر در این فهرست آمده، اما معمولاً روی مخروطیان می‌روید و هیمنیوم صاف دارد.",
+      "notes": "سودمندترین نشانهٔ صحرایی ترکیب سطح بالایی رنگ‌پریدهٔ ریزنمدی، گوشت ژله‌ای و سطح زیرین نارنجی-صورتی چروکیده است. پوشش‌های جوان کاملاً گسترده ممکن است رنگ‌پریده‌تر باشند و آسان‌تر از چشم بیفتند.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Phlebia tremellosa on pehmeä, hyytelömäinen, yksivuotinen orvakka, joka reunoiltaan usein nousee löyhiksi, hyllymäisiksi liuskoiksi. Vaalea, hienon huopainen yläpinta erottuu oranssinpunertavasta, ryppyisestä alapinnasta, joka näyttää miltei huokoiselta mutta jolla ei ole aidot pillit. Se kasvaa kuolleella lehtipuulla, joskus päällekkäisissä riveissä, kosteassa metsässä.",
+      "cap": "Itiöemät ovat aluksi enemmän tai vähemmän pyöreitä ja täysin alustaan kiinnittyneitä, myöhemmin taipuvat aaltoileviksi, korvamaisiksi tai puoliympyränmuotoisiksi hyllyiksi. First Nature antaa leveydeksi enintään 10 cm ja paksuudeksi 2–5 mm; nahuby ilmoittaa lakit 3–5 cm, myko.cz ja botany.cz 4–15 cm. Irti nousevien osien yläpinta on vaaleampi, valkoinen tai kermanvärinen tai heikosti vaaleanpunainen, tiheästi hienon huopainen, yleensä vaaleammalla, hieman aaltoilevalla reunalla.",
+      "hymenium": "Itiölava on merulioidinen: okran-, oranssin- tai vaaleanpunainen, myöhemmin punaruskea, peittynyt syviin ryppyihin ja verkkomaisiin tai sokkeloisiin poimuihin, jotka voivat muistuttaa epäsäännöllisiä huokosia mutta eivät ole aidot pillit.",
+      "stipe": "Puuttuu; itiöemä on kiinnittynyt puuhun, alustaan kiinnittynyt tai sivulta kohonnut. Selvää jalkaa ei ole kuvattu.",
+      "flesh": "Tuoreena pehmeää, vetistä ja hyytelömäistä tai läpikuultavaa, vaaleaa, kuivuessaan kiinteämpää tai rustomaista. Haju ja maku eivät ole erottuvia.",
+      "sporePrint": "Valkoinen; nahuby huomauttaa, että se voi olla myös kermanvärinen.",
+      "habitat": "Lahottaja kuolleilla rungoilla, kannoilla ja pudonneilla oksilla lehtipuissa, etenkin pyökillä, koivulla ja tammella, vain satunnaisesti havupuilla, kosteassa, varjoisassa metsässä. Tuoreita itiöemiä nähdään lähinnä syyskuusta joulukuuhun; First Nature ilmoittaa syksyn ja talven, botany.cz syyskuusta maaliskuuhun.",
+      "uses": "Syötäväksi kelpaamaton. nahuby, fotonet, botany.cz, myko.cz ja First Nature pitävät lajia syötäväksi kelpaamattomana.",
+      "confusion": "Serpula lacrymans on myös merulioidinen puunlahottaja, mutta tyypillisesti ruosteenruskea, usein voimakkain juuririhmoin, ja se on rakennusten kuivalahottaja, ei vaalea, huopainen, hyytelömäinen hylly metsäisellä lehtipuulla. Stereum hirsutum on puulla samoin huopainen, vaalea pinta, mutta itiölava on sileä ja malto kiinteä, ei hyytelömäinen. Stereum rugosum on kovempi, tuskin kohonnut orvakka, jonka itiölava on sileä tai vain lievästi epätasainen, ilman syviä oranssinpunertavia poimuja. Trametes hirsuta voi näyttää yhtä vaalealta ja huopaiselta, mutta se on kiinteämpi hyllykääpä, jolla on aidot pillit. Phlebiopsis gigantea on vaalea orvakka, joka on jo tässä luettelossa, mutta se kasvaa yleensä havupuilla ja sillä on sileä itiölava.",
+      "notes": "Hyödyllisin maastotuntomerkki on hienon huopaisen vaalean yläpinnan, hyytelömäisen mallon ja oranssinpunertavan ryppyisen alapinnan yhdistelmä. Täysin alustaan kiinnittyneet nuoret peitteet voivat olla vaaleampia ja helpommin jäädä huomaamatta.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q2115466",
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://api.gbif.org/v1/species/2544300/vernacularNames"
+      ],
+      "label": "hytyrypykkä"
+    },
+    "fr": {
+      "description": "Phlebia tremellosa est un champignon crustacé annuel, mou et gélatineux, qui se relève souvent en lobes libres, en forme de console, sur les bords. La face supérieure pâle, finement veloutée, contraste avec une face inférieure orange-rosé, ridée, qui paraît presque porée mais n’a pas de véritables tubes. Il pousse sur le bois mort de feuillus, parfois en rangées imbriquées, en forêt humide.",
+      "cap": "Les sporophores sont d’abord plus ou moins circulaires et entièrement résupinés, puis se relèvent en consoles ondulées, en forme d’oreille ou semi-circulaires. First Nature les donne jusqu’à 10 cm de large et 2–5 mm d’épaisseur ; nahuby indique des chapeaux de 3–5 cm, myko.cz et botany.cz 4–15 cm. La face supérieure des parties relevées est plus pâle, blanche à crème ou faiblement rosée, densément et finement veloutée, avec généralement une marge plus claire, légèrement ondulée.",
+      "hymenium": "La surface fertile est mérulioïde : ocre, orange ou rose, plus tard rouille-rouge, couverte de rides profondes et de plis réticulés ou labyrinthiques qui peuvent évoquer des pores irréguliers, mais ne sont pas de véritables tubes.",
+      "stipe": "Absent ; le sporophore est fixé au bois, résupiné ou relevé latéralement. Un pied distinct n’est pas décrit.",
+      "flesh": "Fraîche, molle, aqueuse et gélatineuse ou translucide, blanchâtre, plus ferme ou cartilagineuse en séchant. Odeur et saveur peu caractéristiques.",
+      "sporePrint": "Blanche ; nahuby indique qu’elle peut aussi être crème.",
+      "habitat": "Saprotrophe sur troncs morts, souches et branches tombées de feuillus, surtout le hêtre, le bouleau et le chêne, seulement occasionnellement sur des conifères, en forêt humide et ombragée. Les sporophores frais se voient surtout de septembre à décembre ; First Nature indique l’automne et l’hiver, botany.cz septembre à mars.",
+      "uses": "Non comestible. nahuby, fotonet, botany.cz, myko.cz et First Nature considèrent l’espèce comme non comestible.",
+      "confusion": "Serpula lacrymans est également un lignivore mérulioïde, mais typiquement brun-rouille, souvent pourvu de rhizomorphes bien marqués, et c’est le champignon de la pourriture sèche des bâtiments plutôt qu’une console pâle, veloutée et gélatineuse sur bois de feuillu en forêt. Stereum hirsutum a aussi, sur le bois, une surface pâle et veloutée, mais l’hyménium est lisse et la chair ferme, non gélatineuse. Stereum rugosum est une croûte plus dure, à peine relevée, à hyménium lisse ou seulement un peu inégal, sans plis profonds orange-rosés. Trametes hirsuta peut paraître aussi pâle et veloutée, mais c’est une console plus ferme à véritables tubes. Phlebiopsis gigantea est une croûte pâle déjà présente dans ce catalogue, mais elle pousse généralement sur des conifères et a un hyménium lisse.",
+      "notes": "Le caractère de terrain le plus utile est l’association d’une face supérieure pâle finement veloutée, d’une chair gélatineuse et d’une face inférieure orange-rosé ridée. Les jeunes plaques entièrement résupinées peuvent être plus pâles et plus faciles à manquer.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://api.gbif.org/v1/species/2544300/vernacularNames"
+      ],
+      "label": "Mérule tremblante"
+    },
+    "he": {
+      "description": "Phlebia tremellosa הוא פטריית קרום שנתית, רכה וג’לטינית, ששוליה מתרוממים לעיתים קרובות לאונות חופשיות דמויות מדף. המשטח העליון החיוור, שעיר-לבד דק, מנוגד לצד התחתון הכתום-ורוד והמקומט, שנראה כמעט נקבובי אך אין בו צינורות אמיתיים. היא גדלה על עץ מת של עצים רחבי-עלים, לעיתים בשורות חופפות, ביער לח.",
+      "cap": "גופי הרבייה תחילה עגולים פחות או יותר וצמודים לגמרי למצע, ואחר כך מתקפלים למדפים גליים, דמויי אוזן או חצי-עיגול. First Nature נותן רוחב של עד 10 ס\"מ ועובי 2–5 מ\"מ; nahuby נותן כובעים של 3–5 ס\"מ, ו-myko.cz ו-botany.cz נותנים 4–15 ס\"מ. המשטח העליון של החלקים המורמים חיוור יותר, לבן עד קרם או ורוד קלות, שעיר-לבד בצפיפות ובדקות, בדרך כלל עם שוליים בהירים יותר ומעט גליים.",
+      "hymenium": "המשטח הפורח הוא מֶרוּליוֹאִידי: אוכרי, כתום או ורוד, ואחר כך חלוד-אדום, מכוסה בקמטים עמוקים ובקפלים רשתיים או מבוכיים שעשויים להיראות כנקבים בלתי סדירים, אך אינם צינורות אמיתיים.",
+      "stipe": "אין; גוף הרבייה צמוד לעץ, שטוח או מורם מן הצד. גבעול ברור אינו מתואר.",
+      "flesh": "במצב טרי הבשר רך, מימי וג’לטיני או שקוף למחצה, לבנבן; בייבוש הוא מתקשה או נעשה סחוסי. הריח והטעם אינם אופייניים.",
+      "sporePrint": "לבן; nahuby מציין שעשוי להיות גם קרם.",
+      "habitat": "ספרוטרופית על גזעים מתים, גדמים וענפים שנשרו של עצים רחבי-עלים, בעיקר אשור, ליבנה ואלון, ורק לעיתים רחוקות על מחטניים, ביער לח ומוצל. גופי רבייה טריים נראים בעיקר מספטמבר עד דצמבר; First Nature מציין סתיו וחורף, ו-botany.cz מספטמבר עד מרץ.",
+      "uses": "לא למאכל. nahuby, fotonet, botany.cz, myko.cz ו-First Nature רואים את המין כלא אכיל.",
+      "confusion": "Serpula lacrymans היא גם מפרקת עץ מֶרוּליוֹאִידית, אך בדרך כלל חלודה-חומה, לעיתים קרובות עם ריזומורפים בולטים, והיא פטריית הריקבון היבש של מבנים ולא מדף חיוור, שעיר וג’לטיני על עץ רחב-עלים ביער. גם ל-Stereum hirsutum יש על העץ משטח חיוור ושעיר, אך ההימניום חלק והבשר קשה, לא ג’לטיני. Stereum rugosum היא קרום קשה יותר, כמעט לא מורם, עם הימניום חלק או מעט בלתי אחיד, בלי קפלים עמוקים כתומים-ורודים. Trametes hirsuta עשויה להיראות חיוורת ושעירה באופן דומה, אך היא מדף קשה יותר עם צינורות אמיתיים. Phlebiopsis gigantea היא קרום חיוור שכבר מופיע בקטלוג זה, אך בדרך כלל גדלה על מחטניים ויש לה הימניום חלק.",
+      "notes": "הסימן השימושי ביותר בשדה הוא הצירוף של משטח עליון חיוור שעיר-לבד דק, בשר ג’לטיני וצד תחתון כתום-ורוד מקומט. כיסויים צעירים הצמודים לגמרי למצע עשויים להיות חיוורים יותר וקל יותר לפספס אותם.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "Phlebia tremellosa एक मुलायम, जेली जैसी, एकवर्षीय परतदार कवक है, जो किनारे पर अक्सर ढीले, कंसोल जैसे खंडों में उठती है। ऊपर का फीका, बारीक रोएँदार तल नीचे के नारंगी-गुलाबी, झुर्रीदार तल से विपरीत है, जो लगभग छिद्रित लगता है पर उसमें असली नलियाँ नहीं होतीं। यह मृत चौड़ी-पत्ती वाले लकड़ी पर, कभी-कभी अतिव्यापी पंक्तियों में, नम वन में उगती है।",
+      "cap": "फलनकाय पहले लगभग गोल और पूरी तरह चिपके होते हैं, बाद में लहरदार, कान जैसे या अर्धवृत्ताकार कंसोल में मुड़ जाते हैं। First Nature इन्हें 10 सेमी तक चौड़े और 2–5 मिमी मोटे बताता है; nahuby 3–5 सेमी टोपियाँ देता है, और myko.cz तथा botany.cz 4–15 सेमी। मुड़े भागों का ऊपरी तल अधिक फीका, सफेद से क्रीम या हल्का गुलाबी, घना बारीक रोएँदार होता है, आमतौर पर हल्के, थोड़े लहरदार किनारे के साथ।",
+      "hymenium": "उर्वर तल मेरुलिऑइड है: गेरुआ, नारंगी या गुलाबी, बाद में लाल-जंग जैसा, गहरी झुर्रियों और जालीदार या भूलभुलैया जैसी तहों से ढका, जो अनियमित छिद्रों जैसे लग सकते हैं, पर असली नलियाँ नहीं हैं।",
+      "stipe": "नहीं है; फलनकाय लकड़ी से जुड़ा रहता है, चिपका या बगल से मुड़ा हुआ। स्पष्ट डंठल वर्णित नहीं है।",
+      "flesh": "ताज़ा होने पर मुलायम, पानीदार और जेली जैसी या पारभासी, सफेदी लिए; सूखने पर अधिक कड़ी या उपास्थिवत्। गंध और स्वाद विशेष नहीं।",
+      "sporePrint": "सफेद; nahuby नोट करता है कि यह क्रीम रंग की भी हो सकती है।",
+      "habitat": "मृत तनों, ठूँठों और गिरी शाखाओं पर सैप्रोट्रॉफ, विशेषकर बीच, भोजपत्र और ओक जैसे चौड़ी-पत्ती वाले वृक्षों पर, केवल कभी-कभी शंकुधारियों पर, नम, छायादार वन में। ताज़े फलनकाय मुख्यतः सितंबर से दिसंबर तक दिखाई देते हैं; First Nature शरद और शीत बताता है, botany.cz सितंबर से मार्च।",
+      "uses": "अखाद्य। nahuby, fotonet, botany.cz, myko.cz और First Nature इस जाति को अखाद्य मानते हैं।",
+      "confusion": "Serpula lacrymans भी मेरुलिऑइड काष्ठ-क्षयकारी है, पर आमतौर पर जंग-भूरी होती है, अक्सर स्पष्ट राइजोमॉर्फ के साथ, और यह इमारतों की शुष्क सड़न की कवक है, वन की चौड़ी-पत्ती वाली लकड़ी पर फीका, रोएँदार, जेली जैसा कंसोल नहीं। Stereum hirsutum की लकड़ी पर भी रोएँदार, फीकी सतह होती है, पर हाइमेनियम चिकना और गूदा कड़ा होता है, जेली जैसा नहीं। Stereum rugosum अधिक कठोर, लगभग बिना मुड़ी परत है, चिकने या केवल थोड़े असमान हाइमेनियम के साथ, बिना गहरी नारंगी-गुलाबी तहों के। Trametes hirsuta उतनी ही फीकी और रोएँदार दिख सकती है, पर यह असली नलियों वाला अधिक कड़ा कंसोल है। Phlebiopsis gigantea इस सूची में पहले से मौजूद फीकी परत है, पर आमतौर पर शंकुधारियों पर उगती है और उसका हाइमेनियम चिकना होता है।",
+      "notes": "सबसे उपयोगी क्षेत्र लक्षण है बारीक रोएँदार फीका ऊपरी तल, जेली जैसा गूदा, और नारंगी-गुलाबी झुर्रीदार निचला तल का संयोजन। पूरी तरह चिपके युवा आवरण अधिक फीके हो सकते हैं और आसानी से छूट सकते हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Phlebia tremellosa je mekana, želatinozna, jednogodišnja korasta gljiva koja se na rubovima često odvaja u labave, konzolaste režnjeve. Svijetla, fino filcasta gornja površina kontrastira s narančasto-ružičastom, naboranom donjom stranom, koja izgleda gotovo porozno, ali nema prave cjevčice. Raste na mrtvom drvu listača, ponekad u preklapajućim redovima, u vlažnoj šumi.",
+      "cap": "Plodišta su isprva manje-više kružna i potpuno prirasla, kasnije se odvajaju u valovite, uškaste ili polukružne konzole. First Nature navodi širinu do 10 cm i debljinu 2–5 mm; nahuby navodi klobuke 3–5 cm, a myko.cz i botany.cz 4–15 cm. Gornja površina odvojenih dijelova svjetlija je, bijela do krem ili slabo ružičasta, gusto fino filcasta, obično sa svjetlijim, blago valovitim rubom.",
+      "hymenium": "Plodna površina je merulioidna: oker, narančasta ili ružičasta, kasnije crvenosmeđa, prekrivena dubokim naborima i mrežastim ili labirintnim naborima koji mogu izgledati kao nepravilne pore, ali nisu prave cjevčice.",
+      "stipe": "Nema je; plodište je priraslo uz drvo, razliveno ili bočno odvojeno. Izrazita stručka nije opisana.",
+      "flesh": "Dok je svježe, meso je mekano, vodenasto i želatinozno ili prozirno, bjelkasto, a sušenjem postaje tvrđe ili hrskavičavo. Miris i okus nisu karakteristični.",
+      "sporePrint": "Bijeli; nahuby navodi da može biti i krem.",
+      "habitat": "Saprotrofna na mrtvim deblima, panjevima i otpalim granama listača, osobito bukve, breze i hrasta, samo povremeno na četinjačama, u vlažnoj, sjenovitoj šumi. Svježa plodišta pojavljuju se uglavnom od rujna do prosinca; First Nature navodi jesen i zimu, a botany.cz rujan do ožujka.",
+      "uses": "Nejestiva. nahuby, fotonet, botany.cz, myko.cz i First Nature vrstu smatraju nejestivom.",
+      "confusion": "Serpula lacrymans također je merulioidna gljiva koja razgrađuje drvo, ali je tipično hrđastosmeđa, često s izraženim rizomorfama, i to je gljiva suhe truleži zgrada, a ne blijeda, filcasta, želatinozna konzola na šumskom lišćarskom drvu. Stereum hirsutum na drvu također ima filcastu, blijedu površinu, ali je himenij gladak, a meso čvrsto, ne želatinozno. Stereum rugosum je tvrđa, jedva odvojena korasta gljiva s glatkim ili samo slabo neravnim himenijem, bez dubokih narančasto-ružičastih nabora. Trametes hirsuta može biti slično blijeda i filcasta, ali je tvrđi konzolasti troudnjak s pravim cjevčicama. Phlebiopsis gigantea je blijeda korasta gljiva već u ovom katalogu, ali obično raste na četinjačama i ima gladak himenij.",
+      "notes": "Najkorisnije terensko obilježje jest spoj fino filcaste svijetle gornje površine, želatinoznog mesa i narančasto-ružičaste naborane donje strane. Potpuno prirasle mlade prevlake mogu biti bljeđe i lakše ih je previdjeti.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "A Phlebia tremellosa puha, kocsonyás, egynyári kérges gomba, amely a szélein gyakran lazán, konzolszerű lebenyekben emelkedik el. A halvány, finoman nemezes felső felszín kontrasztban áll a narancsos-rózsaszín, ráncos alsó oldallal, amely szinte lyukacsosnak tűnik, de nincs valódi csövecskéje. Korhadó lombos fán nő, néha egymást fedő sorokban, nedves erdőben.",
+      "cap": "A termőtestek eleinte többé-kevésbé kerekek és teljesen leterültek, később hullámos, fül alakú vagy félkörös konzolokká hajlanak vissza. A First Nature szerint akár 10 cm szélesek és 2–5 mm vastagok; a nahuby 3–5 cm-es kalapokat ad meg, a myko.cz és a botany.cz 4–15 cm-t. A felhajló részek felső felszíne halványabb, fehér, krémszínű vagy gyengén rózsás, sűrűn finoman nemezes, általában világosabb, kissé hullámos széllel.",
+      "hymenium": "A termőréteg merulioid: okker, narancs vagy rózsaszín, később vöröses rozsda színű, mély ráncokkal és hálós vagy labirintusszerű redőkkel borított, amelyek szabálytalan pórusokra emlékeztethetnek, de nem valódi csövecskék.",
+      "stipe": "Nincs; a termőtest a fához nőtt, leterült vagy oldalról felhajló. Elkülönült tönk nem ismert.",
+      "flesh": "Frissen puha, vizes és kocsonyás vagy áttetsző, fehéres; száradva keményebb vagy porcos. Szaga és íze nem jellemző.",
+      "sporePrint": "Fehér; a nahuby megjegyzi, hogy krémszínű is lehet.",
+      "habitat": "Szaprotróf elhalt lomblevelű törzseken, tuskókon és lehullott ágakon, különösen bükkön, nyíren és tölgyön, csak alkalmanként fenyőféléken, nedves, árnyékos erdőben. Friss termőtestek főként szeptembertől decemberig láthatók; a First Nature őszt és telet ad meg, a botany.cz szeptembertől márciusig.",
+      "uses": "Nem ehető. A nahuby, a fotonet, a botany.cz, a myko.cz és a First Nature ehetetlennek tartja a fajt.",
+      "confusion": "A Serpula lacrymans szintén merulioid farontó, de tipikusan rozsdabarna, gyakran feltűnő rizomorfákkal, és épületek szárazkorhadását okozó gomba, nem pedig halvány, nemezes, kocsonyás konzol erdei lombos fán. A Stereum hirsutumnak a fán szintén nemezes, halvány felszíne van, de a termőrétege sima, a húsa pedig kemény, nem kocsonyás. A Stereum rugosum keményebb, alig felhajló kérges gomba sima vagy csak enyhén egyenetlen termőréteggel, mély narancsos-rózsaszín redők nélkül. A Trametes hirsuta hasonlóan halványnak és nemezesnek tűnhet, de keményebb konzol valódi csövecskékkel. A Phlebiopsis gigantea halvány kérges gomba, amely már szerepel ebben a katalógusban, de általában fenyőféléken nő, és sima a termőrétege.",
+      "notes": "A leghasznosabb terepi bélyeg a finoman nemezes halvány felső felszín, a kocsonyás hús és a narancsos-rózsaszín ráncos alsó oldal együttese. A teljesen leterült fiatal bevonatok halványabbak lehetnek, és könnyebb elnézni őket.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "kocsonyás redősgomba"
+    },
+    "id": {
+      "description": "Phlebia tremellosa adalah jamur kerak tahunan yang lunak dan seperti gelatin, yang di tepi sering terangkat menjadi cuping longgar berbentuk konsol. Permukaan atas yang pucat dan berbulu halus kontras dengan sisi bawah oranye-merah muda yang berkerut, yang tampak hampir berpori tetapi tidak memiliki tabung sejati. Ia tumbuh pada kayu daun mati, kadang dalam baris yang tumpang-tindih, di hutan lembap.",
+      "cap": "Tubuh buah mula-mula kurang lebih bundar dan sepenuhnya merata pada substrat, kemudian tertekuk menjadi konsol bergelombang, berbentuk telinga, atau setengah lingkaran. First Nature menyebut lebar hingga 10 cm dan ketebalan 2–5 mm; nahuby memberikan tudung 3–5 cm, dan myko.cz serta botany.cz 4–15 cm. Permukaan atas bagian yang tertekuk lebih pucat, putih hingga krem atau sedikit merah muda, berbulu halus rapat, biasanya dengan tepi yang lebih terang dan sedikit bergelombang.",
+      "hymenium": "Permukaan fertil bersifat merulioid: oker, oranye, atau merah muda, kemudian coklat kemerahan, tertutup kerutan dalam dan lipatan seperti jaring atau labirin yang dapat menyerupai pori tak teratur, tetapi bukan tabung sejati.",
+      "stipe": "Tidak ada; tubuh buah melekat pada kayu, merata atau tertekuk ke samping. Tangkai yang jelas tidak dideskripsikan.",
+      "flesh": "Ketika segar, daging lunak, berair, dan seperti gelatin atau tembus cahaya, keputihan; ketika mengering menjadi lebih kencang atau seperti tulang rawan. Bau dan rasa tidak khas.",
+      "sporePrint": "Putih; nahuby mencatat bahwa warnanya juga dapat krem.",
+      "habitat": "Saprotofik pada batang mati, tunggul, dan ranting jatuh pohon berdaun lebar, terutama beech, birch, dan oak, hanya kadang-kadang pada konifer, di hutan lembap dan teduh. Tubuh buah segar terutama terlihat dari September hingga Desember; First Nature menyebut musim gugur dan musim dingin, botany.cz September hingga Maret.",
+      "uses": "Tidak dapat dimakan. nahuby, fotonet, botany.cz, myko.cz, dan First Nature menganggap spesies ini tidak dapat dimakan.",
+      "confusion": "Serpula lacrymans juga perombak kayu merulioid, tetapi biasanya coklat karat, sering dengan rizomorf yang jelas, dan merupakan jamur pelapuk kering bangunan, bukan konsol pucat, berbulu, dan seperti gelatin pada kayu daun di hutan. Stereum hirsutum pada kayu juga memiliki permukaan pucat berbulu, tetapi himeniumnya licin dan dagingnya keras, bukan seperti gelatin. Stereum rugosum adalah kerak yang lebih keras, hampir tidak tertekuk, dengan himenium licin atau hanya sedikit tidak rata, tanpa lipatan dalam oranye-merah muda. Trametes hirsuta dapat tampak sama pucat dan berbulu, tetapi merupakan konsol yang lebih kaku dengan tabung sejati. Phlebiopsis gigantea adalah kerak pucat yang sudah ada dalam katalog ini, tetapi biasanya tumbuh pada konifer dan memiliki himenium licin.",
+      "notes": "Ciri lapangan yang paling berguna adalah gabungan permukaan atas pucat berbulu halus, daging seperti gelatin, dan sisi bawah oranye-merah muda yang berkerut. Lapisan muda yang sepenuhnya merata dapat lebih pucat dan lebih mudah terlewatkan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Phlebia tremellosa è un fungo crostoso annuale, morbido e gelatinoso, che ai margini si solleva spesso in lobi liberi, a forma di mensola. La superficie superiore pallida, finemente tomentosa, contrasta con la faccia inferiore arancio-rosata, rugosa, che sembra quasi porosa ma non ha veri tubuli. Cresce su legno morto di latifoglie, a volte in file sovrapposte, nel bosco umido.",
+      "cap": "I basidiomi sono dapprima più o meno circolari e del tutto resupinati, poi riflessi in mensole ondulate, auricolari o semicircolari. First Nature li indica fino a 10 cm di larghezza e 2–5 mm di spessore; nahuby indica cappelli di 3–5 cm, myko.cz e botany.cz 4–15 cm. La superficie superiore delle parti riflesse è più pallida, bianca o crema o debolmente rosata, densamente e finemente tomentosa, di solito con un margine più chiaro, leggermente ondulato.",
+      "hymenium": "La superficie fertile è merulioide: ocra, arancio o rosa, più tardi bruno-rossastra, coperta di rughe profonde e pieghe reticolate o labirintiche che possono sembrare pori irregolari, ma non sono veri tubuli.",
+      "stipe": "Assente; il basidioma è aderente al legno, resupinato o riflesso lateralmente. Non è descritto un gambo distinto.",
+      "flesh": "Da fresco, morbida, acquosa e gelatinosa o traslucida, biancastra; all’essiccazione più soda o cartilaginea. Odore e sapore poco caratteristici.",
+      "sporePrint": "Bianca; nahuby indica che può essere anche crema.",
+      "habitat": "Saprotrofica su tronchi morti, ceppaie e rami caduti di latifoglie, soprattutto faggio, betulla e quercia, solo occasionalmente su conifere, in bosco umido e ombroso. I basidiomi freschi si vedono soprattutto da settembre a dicembre; First Nature indica autunno e inverno, botany.cz settembre a marzo.",
+      "uses": "Non commestibile. nahuby, fotonet, botany.cz, myko.cz e First Nature considerano la specie non commestibile.",
+      "confusion": "Serpula lacrymans è anch’esso un lignicolo merulioide, ma tipicamente bruno-ruggine, spesso con rizomorfi evidenti, ed è il fungo del marciume secco degli edifici, non una mensola pallida, tomentosa e gelatinosa su legno di latifoglia nel bosco. Stereum hirsutum ha anch’esso, sul legno, una superficie pallida e tomentosa, ma l’imenio è liscio e la carne soda, non gelatinosa. Stereum rugosum è una crosta più dura, appena riflessa, con imenio liscio o solo lievemente irregolare, senza pieghe profonde arancio-rosate. Trametes hirsuta può apparire altrettanto pallida e tomentosa, ma è una mensola più soda con veri tubuli. Phlebiopsis gigantea è una crosta pallida già presente in questo catalogo, ma cresce di solito su conifere e ha l’imenio liscio.",
+      "notes": "Il carattere di campo più utile è l’associazione di una superficie superiore pallida finemente tomentosa, carne gelatinosa e una faccia inferiore arancio-rosata rugosa. Le giovani placche interamente resupinate possono essere più pallide e più facili da trascurare.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "Phlebia tremellosaは柔らかくゼラチン質の一年生の背着性きのこで、縁はしばしば棚状のゆるい裂片として立ち上がる。淡色で細かく毛に覆われた上面は、ほぼ孔状に見えるが真の管孔をもたない橙桃色のしわ状の下面と対照をなす。湿った林内の、枯れた広葉樹材上に、ときには重なり合う列になって生じる。",
+      "cap": "子実体は初めほぼ円形で完全に背着し、のちに波打ち、耳形または半円形の棚状に反転する。First Natureは幅最大10 cm、厚さ2–5 mmとし、nahubyは傘3–5 cm、myko.czとbotany.czは4–15 cmとする。反転部の上面はより淡く、白からクリームまたはわずかに桃色、密に細毛があり、ふつうより淡い、わずかに波打つ縁をもつ。",
+      "hymenium": "子実層面はメルーリオイド型で、黄土色・橙色または桃色、のちに赤さび色となり、深いしわと網目状または迷路状のひだに覆われる。不規則な孔に見えることがあるが、真の管孔ではない。",
+      "stipe": "なし。子実体は材に付着し、背着するか側方から反転する。明瞭な柄は記載されない。",
+      "flesh": "新鮮なときは柔らかく水気があり、ゼラチン質または半透明で、白色を帯びる。乾くとより硬く、軟骨質になる。臭いや味は特にない。",
+      "sporePrint": "白色。nahubyはクリーム色になることもあると記す。",
+      "habitat": "枯れた広葉樹の幹・切り株・落下枝上の腐生菌で、とくにブナ・カバノキ・ナラに多く、針葉樹にはまれにしかつかない。湿った日陰の林内。新鮮な子実体は主に9月から12月に見られ、First Natureは秋から冬、botany.czは9月から3月とする。",
+      "uses": "食用にならない。nahuby、fotonet、botany.cz、myko.czおよびFirst Natureは本種を食用不可とする。",
+      "confusion": "Serpula lacrymansもメルーリオイド型の木材腐朽菌だが、ふつうさび褐色で、しばしば顕著な菌糸束をもち、森林の広葉樹材上の淡色・毛状・ゼラチン質の棚ではなく、建物の乾腐病菌である。Stereum hirsutumも材上に淡色で毛状の表面をもつが、子実層は平滑で、肉は硬くゼラチン質ではない。Stereum rugosumはより硬く、ほとんど反転しない背着性のきのこで、子実層は平滑またはわずかに凹凸があるだけで、深い橙桃色のひだはない。Trametes hirsutaも同様に淡色で毛状に見えることがあるが、真の管孔をもつ、より硬い棚である。Phlebiopsis giganteaは本図鑑に既にある淡色の背着性きのこだが、ふつう針葉樹上に生じ、子実層は平滑である。",
+      "notes": "もっとも有用な野外の特徴は、細毛のある淡色の上面、ゼラチン質の肉、橙桃色のしわ状の下面の組み合わせである。完全に背着した若い被膜はより淡く、見落としやすい。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://api.gbif.org/v1/species/2544300/vernacularNames"
+      ],
+      "label": "シワタケ"
+    },
+    "ko": {
+      "description": "Phlebia tremellosa는 부드럽고 젤라틴질인 일년생 껍질버섯으로, 가장자리가 종종 선반처럼 느슨한 열편으로 들린다. 옅고 잔털이 난 윗면은 거의 구멍처럼 보이지만 진짜 관공이 없는 주황분홍의 주름진 아랫면과 대비된다. 습한 숲의 죽은 활엽수 목재 위에, 때로는 겹치는 줄로 자란다.",
+      "cap": "자실체는 처음에는 거의 원형이고 완전히 기질에 붙었다가, 나중에 물결치는 귀 모양 또는 반원형의 선반으로 젖혀진다. First Nature는 너비 최대 10 cm, 두께 2–5 mm로 적고, nahuby는 갓 3–5 cm, myko.cz와 botany.cz는 4–15 cm로 적는다. 젖혀진 부분의 윗면은 더 옅고, 흰색에서 크림색 또는 약한 분홍이며, 촘촘히 잔털이 나고, 보통 더 옅고 약간 물결치는 가장자리를 갖는다.",
+      "hymenium": "자실층면은 메룰리오이형으로, 황토색·주황 또는 분홍이며 나중에는 적갈색이 되고, 깊은 주름과 그물 또는 미로 모양의 겹으로 덮인다. 불규칙한 구멍처럼 보일 수 있으나 진짜 관공은 아니다.",
+      "stipe": "없다. 자실체는 목재에 붙어 펴져 있거나 옆으로 젖혀진다. 뚜렷한 대는 기술되지 않는다.",
+      "flesh": "신선할 때는 부드럽고 물기가 있으며 젤라틴질이거나 반투명하고 흰색을 띤다. 마르면 더 단단하거나 연골질이 된다. 냄새와 맛은 뚜렷하지 않다.",
+      "sporePrint": "흰색. nahuby는 크림색이 될 수도 있다고 적는다.",
+      "habitat": "죽은 활엽수의 줄기, 그루터기, 떨어진 가지에서 부생하며, 특히 너도밤나무, 자작나무, 참나무에 많고 침엽수에는 드물다. 습하고 그늘진 숲. 신선한 자실체는 주로 9월부터 12월까지 보이며, First Nature는 가을과 겨울, botany.cz는 9월부터 3월로 적는다.",
+      "uses": "식용 불가. nahuby, fotonet, botany.cz, myko.cz 및 First Nature는 이 종을 식용할 수 없다고 본다.",
+      "confusion": "Serpula lacrymans 역시 메룰리오이형의 목재 부후균이지만, 보통 녹갈색이며 종종 뚜렷한 균사속이 있고, 숲의 활엽수 목재 위의 옅고 털이 나며 젤라틴질인 선반이 아니라 건물의 건부 버섯이다. Stereum hirsutum도 목재에 옅고 털이 난 표면이 있으나 자실층은 매끈하고 살은 단단하며 젤라틴질이 아니다. Stereum rugosum은 더 단단하고 거의 젖혀지지 않는 껍질버섯으로, 자실층이 매끈하거나 조금만 울퉁불퉁하며 깊은 주황분홍 겹이 없다. Trametes hirsuta도 비슷하게 옅고 털이 나 보일 수 있으나, 진짜 관공이 있는 더 단단한 선반이다. Phlebiopsis gigantea는 이 도감에 이미 있는 옅은 껍질버섯이지만, 보통 침엽수에서 자라고 자실층이 매끈하다.",
+      "notes": "가장 유용한 야외 특징은 잔털이 난 옅은 윗면, 젤라틴질 살, 주황분홍의 주름진 아랫면의 조합이다. 완전히 붙어 있는 어린 막은 더 옅어 놓치기 쉽다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "아교버섯"
+    },
+    "lt": {
+      "description": "Phlebia tremellosa – minkštas, drebutinis, vienametis plutelinis grybas, kuris kraštuose dažnai pakyla laisvais, konsolės pavidalo skiautėmis. Blyškus, smulkiai veltinis viršutinis paviršius kontrastuoja su oranžiškai rausva, raukšlėta apatine puse, kuri atrodo beveik akyta, bet neturi tikrų vamzdelių. Auga ant negyvos lapuočių medienos, kartais persidengiančiomis eilėmis, drėgname miške.",
+      "cap": "Vaisiakūniai pirma daugiau ar mažiau apskriti ir visiškai prigludę, vėliau atsilenkia banguotomis, ausies pavidalo ar pusapskritėmis konsolėmis. First Nature nurodo iki 10 cm pločio ir 2–5 mm storio; nahuby nurodo kepurėles 3–5 cm, myko.cz ir botany.cz 4–15 cm. Atskilusių dalių viršutinis paviršius blyškesnis, baltas iki kreminio arba silpnai rausvas, tankiai smulkiai veltinis, paprastai su šviesesniu, šiek tiek banguotu kraštu.",
+      "hymenium": "Derlingasis paviršius merulioidinis: ochrinis, oranžinis ar rausvas, vėliau rausvai rudas, padengtas giliomis raukšlėmis ir tinkliškomis ar labirintinėmis klostėmis, kurios gali priminti nelygias pores, bet nėra tikri vamzdeliai.",
+      "stipe": "Nėra; vaisiakūnis prisitvirtinęs prie medienos, prigludęs arba šonu atsilenkęs. Ryškus kotelis neaprašytas.",
+      "flesh": "Šviežia minkšta, vandeninga ir drebutinė arba peršviečiama, balkšva, džiūdama kietesnė ar kremzlinė. Kvapas ir skonis nėra būdingi.",
+      "sporePrint": "Balta; nahuby pažymi, kad ji gali būti ir kreminė.",
+      "habitat": "Saprotofas ant negyvų lapuočių kamienų, kelmų ir nubyrėjusių šakų, ypač buko, beržo ir ąžuolo, tik retkarčiais ant spygliuočių, drėgname, pavėsingame miške. Švieži vaisiakūniai matomi daugiausia nuo rugsėjo iki gruodžio; First Nature nurodo rudenį ir žiemą, botany.cz rugsėjį–kovą.",
+      "uses": "Nevalgoma. nahuby, fotonet, botany.cz, myko.cz ir First Nature rūšį laiko nevalgoma.",
+      "confusion": "Serpula lacrymans taip pat yra merulioidinis medienos ardytojas, bet paprastai rūdžių rudos spalvos, dažnai su ryškiomis rizomorfomis, ir tai pastatų sausojo puvinio grybas, o ne blyški, veltinė, drebutinė konsolė ant lapuočių medienos miške. Stereum hirsutum ant medienos taip pat turi veltinį, blyškų paviršių, bet himenis lygus, o mėsa kieta, ne drebutinė. Stereum rugosum yra kietesnė, vos atsilenkusi plutelė su lygiu ar tik silpnai nelygiu himeniu, be gilių oranžiškai rausvų klosčių. Trametes hirsuta gali atrodyti panašiai blyški ir veltinė, bet tai kietesnė konsolė su tikrais vamzdeliais. Phlebiopsis gigantea yra blyški plutelė, jau esanti šiame kataloge, bet paprastai auga ant spygliuočių ir turi lygų himenį.",
+      "notes": "Naudingiausias lauko požymis – smulkiai veltinio blyškaus viršutinio paviršiaus, drebutinės mėsos ir oranžiškai rausvos raukšlėtos apatinės pusės derinys. Visiškai prigludusios jaunos apnašos gali būti blyškesnės ir lengviau nepastebimos.",
+      "names": [
+        "Geltonasis lapielaižis"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "Geltonasis raukšliagrybis"
+    },
+    "lv": {
+      "description": "Phlebia tremellosa ir mīksta, želejveida, viengadīga garoza sēne, kas malās bieži paceļas vaļīgās, konsoles veida daivās. Blāvais, smalki filcainais augšējā virsma kontrastē ar oranži rozā, saburzīto apakšējo pusi, kas izskatās gandrīz poraina, bet tai nav īstu stobriņu. Tā aug uz atmirušas lapu koku koksnes, dažreiz pārklājošās rindās, mitrā mežā.",
+      "cap": "Augļķermeņi vispirms ir vairāk vai mazāk apaļi un pilnīgi pieplakuši, vēlāk atlocās viļņainās, ausveida vai pusapaļās konsolēs. First Nature norāda platumu līdz 10 cm un biezumu 2–5 mm; nahuby norāda cepurītes 3–5 cm, myko.cz un botany.cz 4–15 cm. Atlocīto daļu augšējā virsma ir blāvāka, balta līdz krēmkrāsai vai vāji rozā, blīvi smalki filcaina, parasti ar gaišāku, viegli viļņotu malu.",
+      "hymenium": "Auglīgā virsma ir merulioīda: okera, oranža vai rozā, vēlāk sarkanbrūna, klāta ar dziļām krokām un tīklveida vai labirintveida locījumiem, kas var atgādināt neregulāras poras, bet nav īsti stobriņi.",
+      "stipe": "Nav; augļķermenis ir pieaudzis pie koksnes, pieplacis vai sānis atlocīts. Izteikts kātiņš nav aprakstīts.",
+      "flesh": "Svaiga mīksta, ūdeņaina un želejveida vai caurspīdīga, bālgana; žūstot stingrāka vai skrimšļveida. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Balta; nahuby norāda, ka tā var būt arī krēmkrāsā.",
+      "habitat": "Saprotrofa uz atmirušiem lapu koku stumbriem, celmiem un nokritušiem zariem, īpaši dižskābarža, bērza un ozola, tikai gadījuma pēc uz skujkokiem, mitrā, ēnainā mežā. Svaigus augļķermeņus redz galvenokārt no septembra līdz decembrim; First Nature norāda rudeni un ziemu, botany.cz septembri līdz martam.",
+      "uses": "Neēdama. nahuby, fotonet, botany.cz, myko.cz un First Nature sugu uzskata par neēdamu.",
+      "confusion": "Serpula lacrymans arī ir merulioīda koksnes noārdītāja, bet parasti rūsas brūnā krāsā, bieži ar izteiktiem rizomorfiem, un tā ir ēku sausās puves sēne, nevis blāva, filcaina, želejveida konsolē uz lapu koku koksnes mežā. Stereum hirsutum uz koksnes arī ir filcaina, blāva virsma, bet himēnijs ir gluds un mīkstums ciets, ne želejveida. Stereum rugosum ir cietāka, tikko atlocīta garoza ar gludu vai tikai viegli nelīdzenu himēniju, bez dziļām oranži rozā krokām. Trametes hirsuta var izskatīties līdzīgi blāva un filcaina, bet tā ir stingrāka konsoles sēne ar īstiem stobriņiem. Phlebiopsis gigantea ir blāva garoza, kas jau ir šajā katalogā, bet parasti aug uz skujkokiem un tai ir gluds himēnijs.",
+      "notes": "Noderīgākā lauka pazīme ir smalki filcainās blāvās augšējās virsmas, želejveida mīkstuma un oranži rozā saburzītās apakšējās puses savienojums. Pilnīgi pieplakuši jauni pārklājumi var būt blāvāki un vieglāk nepamanāmi.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "Želejas flēbija"
+    },
+    "nl": {
+      "description": "Phlebia tremellosa is een zachte, gelatineuze, eenjarige korstzwam die aan de randen vaak losse, consoleachtige lobben vormt. Het bleke, fijn viltige bovenvlak steekt af tegen een oranje-roze, gerimpelde onderzijde die bijna porig oogt, maar geen echte buisjes heeft. Ze groeit op dood loofhout, soms in elkaar overlappende rijen, in vochtig bos.",
+      "cap": "De vruchtlichamen zijn eerst min of meer cirkelrond en volledig aangehecht, later omgebogen tot golvende, oorschelpachtige of halfronde consoles. First Nature geeft ze tot 10 cm breed en 2–5 mm dik; nahuby noemt hoeden van 3–5 cm, myko.cz en botany.cz 4–15 cm. Het bovenvlak van de afstaande delen is bleker, wit tot roomkleurig of zwak roze, dicht fijn viltig, meestal met een lichtere, licht golvende rand.",
+      "hymenium": "Het fertiele vlak is merulioïd: oker, oranje of roze, later roestrood, bedekt met diepe rimpels en netvormige of labyrintachtige plooien die op onregelmatige poriën kunnen lijken, maar geen echte buisjes zijn.",
+      "stipe": "Ontbreekt; het vruchtlichaam is aan het hout gehecht, aangehecht of zijdelings omgebogen. Een duidelijke steel wordt niet beschreven.",
+      "flesh": "Vers zacht, waterig en gelatineus of doorschijnend, witachtig, bij drogen steviger of kraakbeenachtig. Geur en smaak zijn niet kenmerkend.",
+      "sporePrint": "Wit; nahuby vermeldt dat hij ook roomkleurig kan zijn.",
+      "habitat": "Saprotroof op dode stammen, stronken en afgevallen takken van loofbomen, vooral beuk, berk en eik, slechts af en toe op naaldhout, in vochtig, schaduwrijk bos. Verse vruchtlichamen worden vooral van september tot december gezien; First Nature noemt herfst en winter, botany.cz september tot maart.",
+      "uses": "Oneetbaar. nahuby, fotonet, botany.cz, myko.cz en First Nature beschouwen de soort als oneetbaar.",
+      "confusion": "Serpula lacrymans is eveneens een merulioïde houtrotter, maar typisch roestbruin, vaak met sterke rizomorfen, en is de huiszwam van gebouwen, geen bleke, viltige, gelatineuze console op loofhout in het bos. Stereum hirsutum heeft op hout eveneens een viltig, bleek oppervlak, maar het hymenium is glad en het vlees stevig, niet gelatineus. Stereum rugosum is een hardere, nauwelijks afstaande korstzwam met een glad of slechts licht oneffen hymenium, zonder diepe oranje-roze plooien. Trametes hirsuta kan even bleek en viltig lijken, maar is een steviger consolezwam met echte buisjes. Phlebiopsis gigantea is een bleke korstzwam die al in deze catalogus staat, maar groeit meestal op naaldhout en heeft een glad hymenium.",
+      "notes": "Het nuttigste veldkenmerk is de combinatie van een fijn viltig bleek bovenvlak, gelatineus vlees en een oranje-roze gerimpelde onderzijde. Volledig aangehechte jonge korsten kunnen bleker zijn en makkelijker over het hoofd worden gezien.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2544300/vernacularNames",
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "Spekzwoerdzwam"
+    },
+    "no": {
+      "description": "Phlebia tremellosa er en myk, geléaktig, ettårig skorpesopp som ved kantene ofte løfter seg i løse, konsollignende lapper. Den bleke, fint filtlignende oversiden kontrasterer med en oransje-rosa, rynket underside som ser nesten porøs ut, men som ikke har ekte rør. Den vokser på død lauvved, noen ganger i overlappende rekker, i fuktig skog.",
+      "cap": "Fruktlegemene er først mer eller mindre sirkelrunde og helt nedliggende, senere tilbakeløyet til bølgete, øreformede eller halvsirkelformede konsoller. First Nature oppgir dem som opptil 10 cm brede og 2–5 mm tykke; nahuby oppgir hatter på 3–5 cm, myko.cz og botany.cz 4–15 cm. Oversiden av de utstående delene er blekere, hvit til kremfarget eller svakt rosa, tett fint filtlignende, vanligvis med en lysere, lett bølget kant.",
+      "hymenium": "Den fertile flaten er merulioid: oker, oransje eller rosa, senere rødbrun, dekket av dype rynker og nettaktige eller labyrintiske folder som kan ligne uregelmessige porer, men som ikke er ekte rør.",
+      "stipe": "Mangler; fruktlegemet er festet til veden, nedliggende eller sidestilt tilbakeløyet. En tydelig stilk er ikke beskrevet.",
+      "flesh": "Ferskt mykt, vannaktig og geléaktig eller gjennomskinnelig, hvitaktig, ved tørking fastere eller bruskaktig. Lukt og smak er ikke særpregete.",
+      "sporePrint": "Hvitt; nahuby merker at det også kan være kremfarget.",
+      "habitat": "Saprotrof på døde stammer, stubber og nedfalne greiner av lauvtrær, særlig bøk, bjørk og eik, bare av og til på bartrær, i fuktig, skyggefull skog. Ferske fruktlegemer sees først og fremst fra september til desember; First Nature oppgir høst og vinter, botany.cz september til mars.",
+      "uses": "Uspiselig. nahuby, fotonet, botany.cz, myko.cz og First Nature behandler arten som uspiselig.",
+      "confusion": "Serpula lacrymans er likeledes en merulioid vednedbryter, men typisk rustbrun, ofte med tydelige rhizomorfer, og er tørråtesoppen i bygninger, ikke en blek, filtlignende, geléaktig konsoll på lauvved i skogen. Stereum hirsutum har på ved også en filtlignende, blek overflate, men hymeniet er glatt og kjøttet fast, ikke geléaktig. Stereum rugosum er en hardere, knapt utstående skorpesopp med glatt eller bare svakt ujevnt hymenium, uten dype oransje-rosa folder. Trametes hirsuta kan se tilsvarende blek og filtlignende ut, men er en fastere konsollsopp med ekte rør. Phlebiopsis gigantea er en blek skorpesopp som allerede står i denne katalogen, men den vokser vanligvis på bartrær og har et glatt hymenium.",
+      "notes": "Det mest nyttige feltkjennetegnet er kombinasjonen av en fint filtlignende blek overside, geléaktig kjøtt og en oransje-rosa rynket underside. Helt nedliggende unge belegg kan være blekere og lettere å overse.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "gelénettsopp"
+    },
+    "pl": {
+      "description": "Phlebia tremellosa to miękka, galaretowata, jednoroczna grzybnia rozpostarta, która na brzegach często odstaje w postaci luźnych, konsolowatych płatów. Jasna, drobno filcowata górna powierzchnia kontrastuje z pomarańczoworóżową, pomarszczoną stroną dolną, która wygląda niemal porowato, ale nie ma prawdziwych rurek. Rośnie na martwym drewnie drzew liściastych, czasem w zachodzących na siebie rzędach, w wilgotnym lesie.",
+      "cap": "Owocniki są początkowo mniej więcej okrągłe i całkowicie rozpostarte, później odginają się w faliste, uszkowate lub półkoliste konsole. First Nature podaje szerokość do 10 cm i grubość 2–5 mm; nahuby podaje kapelusze 3–5 cm, a myko.cz i botany.cz 4–15 cm. Górna powierzchnia odgiętych części jest jaśniejsza, biała do kremowej lub słabo różowawa, gęsto drobno filcowata, zwykle z jaśniejszym, lekko falistym brzegiem.",
+      "hymenium": "Powierzchnia zarodnikonośna jest merulioidalna: ochrowa, pomarańczowa lub różowa, później rdzawoczerwona, pokryta głębokimi zmarszczkami i siatkowatymi albo labiryntowymi fałdami, które mogą przypominać nieregularne pory, ale nie są prawdziwymi rurkami.",
+      "stipe": "Brak; owocnik jest przyrośnięty do drewna, rozpostarty albo odgięty bokiem. Wyraźnego trzonu nie opisano.",
+      "flesh": "Za świeża miękka, wodnista i galaretowata albo prześwitująca, biaława, po wyschnięciu twardsza lub chrząstkowata. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Biały; nahuby podaje, że może być także kremowy.",
+      "habitat": "Saprotroficzna na martwych pniach, kłodach i opadłych gałęziach drzew liściastych, zwłaszcza buka, brzozy i dębu, tylko sporadycznie na iglastych, w wilgotnym, cienistym lesie. Świeże owocniki pojawiają się głównie od września do grudnia; First Nature podaje jesień i zimę, a botany.cz wrzesień do marca.",
+      "uses": "Niejadalna. nahuby, fotonet, botany.cz, myko.cz i First Nature uznają gatunek za niejadalny.",
+      "confusion": "Serpula lacrymans to również merulioidalny grzyb niszczący drewno, ale jest typowo rdzawobrązowa, często z wyraźnymi ryzomorfami, i jest to grzyb suchej zgnilizny budynków raczej niż blada, filcowata, galaretowata konsola na leśnym drewnie liściastym. Stereum hirsutum ma na drewnie również filcowatą, bladą powierzchnię, ale hymenofor jest gładki, a miąższ twardy, nie galaretowaty. Stereum rugosum to twardsza, ledwie odgięta skórzasta grzybnia z gładkim lub tylko lekko nierównym hymenoforem, bez głębokich pomarańczoworóżowych fałd. Trametes hirsuta może być podobnie blada i filcowata, ale jest to twardszy żagiew z prawdziwymi rurkami. Phlebiopsis gigantea to blada skórzasta grzybnia już obecna w tym katalogu, ale zwykle rośnie na iglastych i ma gładki hymenofor.",
+      "notes": "Najbardziej użyteczną cechą terenową jest połączenie drobno filcowatej jasnej górnej powierzchni, galaretowatego miąższu i pomarańczoworóżowej pomarszczonej strony dolnej. Całkowicie rozpostarte młode naloty mogą być bledsze i łatwiejsze do przeoczenia.",
+      "names": [
+        "Strocznik trzęsakowaty"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://www.wikidata.org/wiki/Q2115466"
+      ],
+      "label": "Żylak trzęsakowaty"
+    },
+    "pt": {
+      "description": "Phlebia tremellosa é um fungo crustáceo anual, macio e gelatinoso, que nas margens se levanta muitas vezes em lóbulos soltos, em forma de consola. A superfície superior pálida, finamente aveludada, contrasta com a face inferior alaranjada rosada, enrugada, que parece quase porosa mas não tem tubos verdadeiros. Cresce em madeira morta de folhosas, por vezes em filas sobrepostas, em bosque húmido.",
+      "cap": "Os basidiomas são a princípio mais ou menos circulares e completamente resupinados; mais tarde reflexos em consolas onduladas, auriculiformes ou semicirculares. First Nature indica-os com até 10 cm de largura e 2–5 mm de espessura; nahuby indica chapéus de 3–5 cm, myko.cz e botany.cz 4–15 cm. A superfície superior das partes reflexas é mais pálida, branca a creme ou fracamente rosada, densamente e finamente aveludada, em geral com uma margem mais clara, ligeiramente ondulada.",
+      "hymenium": "A superfície fértil é merulioide: ocre, alaranjada ou rosada, mais tarde pardo-avermelhada, coberta de rugas profundas e pregas reticuladas ou labirínticas que podem parecer poros irregulares, mas não são tubos verdadeiros.",
+      "stipe": "Ausente; o basidioma está aderente à madeira, resupinado ou reflexo lateralmente. Não se descreve um pé distinto.",
+      "flesh": "Em fresco, macia, aquosa e gelatinosa ou translúcida, esbranquiçada; ao secar, mais firme ou cartilaginosa. Cheiro e sabor pouco característicos.",
+      "sporePrint": "Branca; nahuby indica que também pode ser creme.",
+      "habitat": "Saprófita em troncos mortos, cepos e ramos caídos de folhosas, especialmente faia, bétula e carvalho, só ocasionalmente em coníferas, em bosque húmido e sombrio. Os basidiomas frescos vêem-se sobretudo de setembro a dezembro; First Nature indica outono e inverno, botany.cz setembro a março.",
+      "uses": "Não comestível. nahuby, fotonet, botany.cz, myko.cz e First Nature consideram a espécie não comestível.",
+      "confusion": "Serpula lacrymans é também um lenhícola merulioide, mas tipicamente pardo-ferrugíneo, muitas vezes com rizomorfos evidentes, e é o fungo da podridão seca dos edifícios, não uma consola pálida, aveludada e gelatinosa em madeira de folhosa na floresta. Stereum hirsutum tem também, na madeira, uma superfície pálida e aveludada, mas o himénio é liso e a carne firme, não gelatinosa. Stereum rugosum é uma crusta mais dura, quase sem reflexo, com himénio liso ou apenas ligeiramente irregular, sem pregas profundas alaranjado-rosadas. Trametes hirsuta pode parecer igualmente pálida e aveludada, mas é uma consola mais firme com tubos verdadeiros. Phlebiopsis gigantea é uma crusta pálida já presente neste catálogo, mas cresce habitualmente em coníferas e tem o himénio liso.",
+      "notes": "O carácter de campo mais útil é a combinação de uma superfície superior pálida finamente aveludada, carne gelatinosa e uma face inferior alaranjada rosada enrugada. As crustas jovens completamente resupinadas podem ser mais pálidas e mais fáceis de passar despercebidas.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Phlebia tremellosa este o ciupercă crustacee anuală, moale și gelatinosă, care pe margini se ridică adesea în lobi liberi, în formă de consolă. Fața superioară palidă, fin pâsloasă, contrastează cu fața inferioară portocaliu-roz, zbârcită, care pare aproape poroasă, dar nu are tuburi adevărate. Crește pe lemn mort de foioase, uneori în rânduri suprapuse, în pădure umedă.",
+      "cap": "Carpofoarele sunt la început mai mult sau mai puțin circulare și complet resupinate, apoi se răsfrâng în console ondulate, auriculiforme sau semicirculare. First Nature le dă până la 10 cm lățime și 2–5 mm grosime; nahuby indică pălării de 3–5 cm, myko.cz și botany.cz 4–15 cm. Fața superioară a părților răsfrânte este mai palidă, albă până la crem sau slab rozalie, dens și fin pâsloasă, de obicei cu o margine mai deschisă, ușor ondulată.",
+      "hymenium": "Suprafața fertilă este merulioidă: ocru, portocalie sau roz, mai târziu brun-roșiatică, acoperită de zbârcituri adânci și de pliuri reticulate sau labirintice care pot semăna cu pori neregulați, dar nu sunt tuburi adevărate.",
+      "stipe": "Lipsește; carpoforul este prins de lemn, resupinat sau răsfrânt lateral. Un picior distinct nu este descris.",
+      "flesh": "Proaspătă, moale, apoasă și gelatinosă sau translucidă, albicioasă; la uscare, mai fermă sau cartilaginoasă. Mirosul și gustul nu sunt caracteristice.",
+      "sporePrint": "Albă; nahuby notează că poate fi și crem.",
+      "habitat": "Saprotrofă pe trunchiuri moarte, cioate și ramuri căzute de foioase, mai ales fag, mesteacăn și stejar, doar ocazional pe conifere, în pădure umedă și umbroasă. Carpofoarele proaspete se văd mai ales din septembrie până în decembrie; First Nature indică toamna și iarna, botany.cz septembrie până în martie.",
+      "uses": "Necomestibilă. nahuby, fotonet, botany.cz, myko.cz și First Nature consideră specia necomestibilă.",
+      "confusion": "Serpula lacrymans este de asemenea un lignicol merulioid, dar de obicei brun-ruginie, adesea cu rizomorfe evidente, și este ciuperca putregaiului uscat al clădirilor, nu o consolă palidă, pâsloasă și gelatinosă pe lemn de foioase în pădure. Stereum hirsutum are și el, pe lemn, o suprafață palidă și pâsloasă, dar himeniul este neted, iar carnea fermă, nu gelatinosă. Stereum rugosum este o crustă mai dură, abia răsfrântă, cu himeniu neted sau doar ușor inegal, fără pliuri adânci portocaliu-roz. Trametes hirsuta poate părea la fel de palidă și pâsloasă, dar este o consolă mai fermă, cu tuburi adevărate. Phlebiopsis gigantea este o crustă palidă deja prezentă în acest catalog, dar crește de obicei pe conifere și are himeniul neted.",
+      "notes": "Cel mai util caracter de teren este combinația dintre o față superioară palidă fin pâsloasă, carne gelatinosă și o față inferioară portocaliu-roz zbârcită. Petele tinere complet resupinate pot fi mai palide și mai ușor de trecut cu vederea.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Phlebia tremellosa — мягкий, студенистый однолетний корковый гриб, который по краям часто отгибается свободными, консолевидными лопастями. Бледноопушённая верхняя поверхность контрастирует с оранжево-розовой, морщинистой нижней стороной, которая выглядит почти пористой, но не имеет настоящих трубочек. Растёт на мёртвой древесине лиственных деревьев, иногда в налагающихся рядах, во влажном лесу.",
+      "cap": "Плодовые тела сначала более или менее округлые и полностью распростёртые, позднее отгибаются волнистыми, уховидными или полукруглыми консолями. First Nature указывает ширину до 10 см и толщину 2–5 мм; nahuby даёт шляпки 3–5 см, а myko.cz и botany.cz — 4–15 см. Верхняя поверхность отогнутых частей бледнее, белая до кремовой или слабо розоватая, густо тонкоопушённая, обычно с более светлым, слегка волнистым краем.",
+      "hymenium": "Спороносная поверхность мерулиоидная: охристая, оранжевая или розовая, позднее красновато-ржавая, покрытая глубокими морщинами и сетчатыми или лабиринтовидными складками, которые могут напоминать неправильные поры, но не являются настоящими трубочками.",
+      "stipe": "Отсутствует; плодовое тело прикреплено к древесине, распростёртое или отогнутое сбоку. Отчётливая ножка не описана.",
+      "flesh": "В свежем состоянии мягкая, водянистая и студенистая или просвечивающая, беловатая; при высыхании более плотная или хрящеватая. Запах и вкус невыразительные.",
+      "sporePrint": "Белый; nahuby отмечает, что он может быть и кремовым.",
+      "habitat": "Сапротроф на мёртвых стволах, пнях и опавших ветвях лиственных деревьев, особенно бука, берёзы и дуба, лишь изредка на хвойных, во влажном тенистом лесу. Свежие плодовые тела появляются в основном с сентября по декабрь; First Nature указывает осень и зиму, botany.cz — сентябрь–март.",
+      "uses": "Несъедобен. nahuby, fotonet, botany.cz, myko.cz и First Nature считают вид несъедобным.",
+      "confusion": "Serpula lacrymans тоже мерулиоидный дереворазрушитель, но обычно ржаво-коричневый, часто с хорошо заметными ризоморфами, и это гриб сухой гнили зданий, а не бледная, опушённая, студенистая консоль на лесной лиственной древесине. Stereum hirsutum на древесине также имеет опушённую бледную поверхность, но гимений гладкий, а мякоть жёсткая, не студенистая. Stereum rugosum — более твёрдая, едва отогнутая корка с гладким или лишь слегка неровным гимением, без глубоких оранжево-розовых складок. Trametes hirsuta может выглядеть столь же бледной и опушённой, но это более жёсткая консоль с настоящими трубочками. Phlebiopsis gigantea — бледная корка, уже есть в этом каталоге, но обычно растёт на хвойных и имеет гладкий гимений.",
+      "notes": "Самый полезный полевой признак — сочетание тонкоопушённой бледной верхней поверхности, студенистой мякоти и оранжево-розовой морщинистой нижней стороны. Полностью распростёртые молодые налёты могут быть бледнее и их легче просмотреть.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "Мерулиус дрожащий"
+    },
+    "sk": {
+      "description": "Phlebia tremellosa je mäkká, rôsolovitá, jednoročná kôrovitá huba, ktorá na okrajoch často odstáva v podobe voľných, konzolovitých lalokov. Svetlý, jemne plstnatý horný povrch kontrastuje s oranžovoružovou, zvlnenou spodnou stranou, ktorá pôsobí takmer pórovito, ale nemá pravé rúrky. Rastie na odumretom dreve listnáčov, niekedy v prekrývajúcich sa radoch, vo vlhkom lese.",
+      "cap": "Plodnice sú spočiatku viac-menej kruhovité a celkom rozliate, neskôr odstávajú v podobe zvlnených, uškovitých alebo polkruhovitých konzol. First Nature uvádza šírku až 10 cm a hrúbku 2–5 mm; nahuby uvádza klobúky 3–5 cm a myko.cz a botany.cz 4–15 cm. Horný povrch odstávajúcich častí je svetlejší, biely až krémový alebo slabo ružovkastý, husto jemne plstnatý, so zvyčajne svetlejším, mierne zvlneným okrajom.",
+      "hymenium": "Úrodný povrch je merulioidný: okrový, oranžový alebo ružový, neskôr červenohnedastý, pokrytý hlbokými vráskami a sieťovitými alebo labyrintovými záhybmi, ktoré môžu pripomínať nepravidelné póry, ale nie sú pravými rúrkami.",
+      "stipe": "Chýba; plodnica je k drevu prirastená, rozliata alebo bokom odstávajúca. Zreteľný hlúbik nie je opísaný.",
+      "flesh": "Za čerstva mäkká, vodnatá a rôsolovitá alebo priesvitná, belavá, za sucha tužšia alebo chrupkovitá. Vôňa a chuť nie sú výrazné.",
+      "sporePrint": "Biely; nahuby uvádza, že môže byť aj krémový.",
+      "habitat": "Saprotrofná na odumretých kmeňoch, pňoch a padnutých konároch listnatých stromov, najmä buka, brezy a duba, len príležitostne na ihličnanoch, vo vlhkom, tienistom lese. Čerstvé plodnice sa objavujú predovšetkým od septembra do decembra; First Nature uvádza jeseň a zimu a botany.cz september až marec.",
+      "uses": "Nejedlá. nahuby, fotonet, botany.cz, myko.cz aj First Nature považujú druh za nejedlý.",
+      "confusion": "Serpula lacrymans je tiež merulioidná drevokazná huba, ale býva typicky hrdzavohnedá, často s nápadnými rhizomorfami, a je to drevokaz budov skôr než bledá, plstnatá, rôsolovitá konzola na lesnom listnatom dreve. Stereum hirsutum má na dreve tiež plstnatý, bledý povrch, ale hyménium je hladké a dužina tuhá, nie rôsolovitá. Stereum rugosum je tužšia, len málo odstávajúca kôrovitá huba s hladkým alebo len slabo nerovným hyméniumm, bez hlbokých oranžovoružových záhybov. Trametes hirsuta môže byť podobne bledá a plstnatá, ale je to tužší trúdnikovec s pravými rúrkami. Phlebiopsis gigantea je bledá kôrovitá huba už v tomto katalógu, ale zvyčajne rastie na ihličnanoch a má hladké hyménium.",
+      "notes": "Najužitočnejším terénnym znakom je spojenie jemne plstnatého svetlého horného povrchu, rôsolovitej dužiny a oranžovoružovej zvrásnenej spodnej strany. Celkom rozliate mladé povlaky môžu byť bledšie a ľahšie prehliadnuteľné.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Phlebia-tremellosa/drevomorka-rosolovita/drevokaz-rosolovity/ID64",
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "drevomorka rôsolovitá"
+    },
+    "sl": {
+      "description": "Phlebia tremellosa je mehka, želatinasta, enoletna skorjasta goba, ki se na robovih pogosto dvigne v ohlapne, konzolaste režnje. Svetla, fino plstnata zgornja površina je v nasprotju z oranžno-rožnato, nagubano spodnjo stranjo, ki deluje skoraj porasta, a nima pravih cevk. Raste na odmrlem lesu listavcev, včasih v prekrivajočih se vrstah, v vlažnem gozdu.",
+      "cap": "Trosišča so sprva bolj ali manj okrogla in povsem prirasla, pozneje se dvignejo v valovite, ušesaste ali polkrožne konsole. First Nature navaja širino do 10 cm in debelino 2–5 mm; nahuby navaja klobuke 3–5 cm, myko.cz in botany.cz pa 4–15 cm. Zgornja površina odstoječih delov je svetlejša, bela do kremasta ali rahlo rožnata, gosto fino plstnata, običajno s svetlejšim, rahlo valovitim robom.",
+      "hymenium": "Trosovnica je merulioidna: okrasta, oranžna ali rožnata, pozneje rdečerjavo rjavkasta, prekrita z globokimi gubami in mrežastimi ali labirintnimi pregibami, ki lahko spominjajo na nepravilne pore, vendar niso prave cevke.",
+      "stipe": "Manjka; trosišče je priraslo k lesu, razprostrto ali bočno odstoječe. Izrazitega beta ni opisanega.",
+      "flesh": "Sveže je meso mehko, vodeno in želatinasto ali prosojno, belkasto, posušeno pa trše ali hrustljavkasto. Vonj in okus nista značilna.",
+      "sporePrint": "Bel; nahuby navaja, da je lahko tudi kremast.",
+      "habitat": "Saprotrofna na odmrlih deblih, štorih in odpadlih vejah listavcev, zlasti bukve, breze in hrasta, le občasno na iglavcih, v vlažnem, senčnem gozdu. Sveža trosišča se pojavljajo predvsem od septembra do decembra; First Nature navaja jesen in zimo, botany.cz pa september do marec.",
+      "uses": "Neužitna. nahuby, fotonet, botany.cz, myko.cz in First Nature vrsto obravnavajo kot neužitno.",
+      "confusion": "Serpula lacrymans je prav tako merulioidna lesna goba, vendar je običajno rjasto rjava, pogosto z izrazitimi rizomorfi, in je goba suhe trohnobe stavb, ne pa bleda, plstnata, želatinasta konzola na gozdnem listnatem lesu. Stereum hirsutum ima na lesu prav tako plstnato, bledo površino, vendar je trosovnica gladka, meso pa čvrsto, ne želatinasto. Stereum rugosum je trša, komaj odstoječa skorjasta goba z gladko ali le rahlo neravno trosovnico, brez globokih oranžno-rožnatih gub. Trametes hirsuta je lahko podobno bleda in plstnata, vendar je trša konzolasta goba s pravimi cevkami. Phlebiopsis gigantea je bleda skorjasta goba, ki je že v tem katalogu, vendar običajno raste na iglavcih in ima gladko trosovnico.",
+      "notes": "Najuporabnejši terenski znak je kombinacija fino plstnate svetle zgornje površine, želatinastega mesa in oranžno-rožnate nagubane spodnje strani. Povsem prirasli mladi premazi so lahko bledjši in jih je laže spregledati.",
+      "names": [
+        "drhtavi zgubanec"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q2115466",
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "drhtava žilnica"
+    },
+    "sr": {
+      "description": "Phlebia tremellosa је мека, желатинозна, једногодишња коричаста гљива која се на ивицама често одваја у облику слободних, конзоластих режњева. Светла, фино филцаста горња површина је у контрасту са наранџасто-ружичастом, набораном доњом страном, која делује готово шупљикаво, али нема праве цевчице. Расте на мртвом дрвету лишћара, понекад у преклапајућим редовима, у влажној шуми.",
+      "cap": "Плодна тела су испрва мање-више округла и потпуно прирасла, касније се одвајају у таласасте, ушкасте или полукружне конзоле. First Nature наводи ширину до 10 cm и дебљину 2–5 mm; nahuby наводи клобуке 3–5 cm, а myko.cz и botany.cz 4–15 cm. Горња површина одвојених делова је светлија, бела до крем или слабо ружичаста, густо фино филцаста, обично са светлијим, благо таласастим рубом.",
+      "hymenium": "Плодна површина је мерулиоидна: окераста, наранџаста или ружичаста, касније црвено-смеђа, прекривена дубоким наборима и мрежастим или лавиринтским наборима који могу личити на неправилне поре, али нису праве цевчице.",
+      "stipe": "Нема га; плодно тело је прирасло уз дрво, разливено или бочно одвојено. Изражена дршка није описана.",
+      "flesh": "Док је свеже, месо је меко, воденасто и желатинозно или прозирно, беличасто, а сушењем постаје тврђе или хрскавичаво. Мирис и укус нису карактеристични.",
+      "sporePrint": "Бео; nahuby наводи да може бити и крем.",
+      "habitat": "Сапротрофна на мртвим стаблима, пањевима и опалим гранама лишћара, нарочито букве, брезе и храста, само повремено на четинарима, у влажној, сеновитој шуми. Свежа плодна тела јављају се углавном од септембра до децембра; First Nature наводи јесен и зиму, а botany.cz септембар до марта.",
+      "uses": "Нејестива. nahuby, fotonet, botany.cz, myko.cz и First Nature врсту сматрају нејестивом.",
+      "confusion": "Serpula lacrymans такође је мерулиоидна гљива која разграђује дрво, али је типично рђастосмеђа, често са израженим ризоморфама, и то је гљива суве трулежи зграда, а не бледа, филцаста, желатинозна конзола на шумском лишћарском дрвету. Stereum hirsutum на дрвету такође има филцасту, бледу површину, али је хименијум гладак, а месо чврсто, не желатинозно. Stereum rugosum је тврђа, једва одвојена коричаста гљива са глатким или само слабо неравним хименијумом, без дубоких наранџасто-ружичастих набора. Trametes hirsuta може бити слично бледа и филцаста, али је тврђи конзоласти трутови с правим цевчицама. Phlebiopsis gigantea је бледа коричаста гљива већ у овом каталогу, али обично расте на четинарима и има гладак хименијум.",
+      "notes": "Најкорисније теренско обележје је спој фино филцасте светле горње површине, желатинозног меса и наранџасто-ружичасте наборане доње стране. Потпуно прирасли млади превлаци могу бити блеђи и лакше их је превидети.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "Phlebia tremellosa är en mjuk, geléartad, ettårig skinnsvamp som vid kanterna ofta reser sig i lösa, konsollika flikar. Den bleka, fint filtade ovansidan kontrasterar mot en orange-rosa, rynkad undersida som ser nästan porig ut men saknar äkta rör. Den växer på död lövved, ibland i överlappande rader, i fuktig skog.",
+      "cap": "Fruktkropparna är först mer eller mindre cirkelrunda och helt nedliggande, senare tillbakaböjda till vågiga, örlika eller halvcirkelformade konsoler. First Nature anger dem som upp till 10 cm breda och 2–5 mm tjocka; nahuby anger hattar på 3–5 cm, myko.cz och botany.cz 4–15 cm. Ovansidan av de utstående delarna är blekare, vit till gräddfärgad eller svagt rosa, tätt fint filtad, oftast med en ljusare, något vågig kant.",
+      "hymenium": "Den fertila ytan är merulioid: ockra, orange eller rosa, senare rödbrun, täckt av djupa rynkor och nätliknande eller labyrintiska veck som kan likna oregelbundna porer men inte är äkta rör.",
+      "stipe": "Saknas; fruktkroppen är fäst vid veden, nedliggande eller sidledes tillbakaböjd. Ett tydligt skaft beskrivs inte.",
+      "flesh": "Färskt mjukt, vattnigt och geléartat eller genomskinligt, vitaktigt, vid torkning fastare eller broskartat. Lukt och smak är inte särpräglade.",
+      "sporePrint": "Vit; nahuby anger att den även kan vara gräddfärgad.",
+      "habitat": "Saprotrof på döda stammar, stubbar och nedfallna grenar av lövträd, särskilt bok, björk och ek, endast tillfälligt på barrträd, i fuktig, skuggig skog. Färska fruktkroppar ses främst från september till december; First Nature anger höst och vinter, botany.cz september till mars.",
+      "uses": "Oätlig. nahuby, fotonet, botany.cz, myko.cz och First Nature behandlar arten som oätlig.",
+      "confusion": "Serpula lacrymans är likaså en merulioid vedsvamp, men typiskt rostbrun, ofta med tydliga rhizomorfer, och är husets rötsvamp snarare än en blek, filtad, geléartad konsol på lövved i skogen. Stereum hirsutum har på ved också en filtad, blek yta, men hymeniet är slätt och köttet fast, inte geléartat. Stereum rugosum är en hårdare, knappt utstående skinnsvamp med slätt eller bara svagt ojämnt hymenium, utan djupa orange-rosa veck. Trametes hirsuta kan se lika blek och filtad ut, men är en fastare konsolsvamp med äkta rör. Phlebiopsis gigantea är en blek skinnsvamp som redan finns i den här katalogen, men den växer oftast på barrträd och har ett slätt hymenium.",
+      "notes": "Det mest användbara fältkännetecknet är kombinationen av en fint filtad blek ovansida, geléartat kött och en orange-rosa rynkad undersida. Helt nedliggande unga beläggningar kan vara blekare och lättare att förbise.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://www.wikidata.org/wiki/Q2115466"
+      ],
+      "label": "dallergröppa"
+    },
+    "tr": {
+      "description": "Phlebia tremellosa yumuşak, jölemsi, tek yıllık kabuksu bir mantardır; kenarlarda çoğu zaman gevşek, konsol biçimli loplar halinde kalkar. Soluk, ince keçemsi üst yüzeyi, neredeyse gözenekli görünen ama gerçek tüpleri olmayan turuncu-pembe, buruşuk alt yüzeyiyle tezat oluşturur. Nemli ormanda, bazen örtüşen sıralar halinde, ölü yapraklı ağaç odunu üzerinde yetişir.",
+      "cap": "Meyve gövdeleri önce aşağı yukarı dairesel ve tamamen yatıkken, sonra dalgalı, kulak biçimli veya yarım daire konsollara doğru kıvrılır. First Nature bunları 10 cm’ye kadar geniş ve 2–5 mm kalınlıkta verir; nahuby 3–5 cm şapkalar, myko.cz ve botany.cz 4–15 cm bildirir. Kıvrılan kısımların üst yüzeyi daha soluk, beyazdan kremsiye veya hafifçe pembemsi, sık ve ince keçemsi, genellikle daha açık, hafif dalgalı bir kenarla.",
+      "hymenium": "Verimli yüzey merulioiddir: okr, turuncu veya pembe, sonra kırmızımsı pas rengi; derin buruşukluklar ve ağsı ya da labirentimsi kıvrımlarla kaplıdır; bunlar düzensiz gözeneklere benzeyebilir ama gerçek tüp değildir.",
+      "stipe": "Yoktur; meyve gövdesi oduna yapışıktır, yatık veya yandan kıvrılmıştır. Belirgin bir sap tanımlanmamıştır.",
+      "flesh": "Taze iken yumuşak, sulu ve jölemsi veya yarı saydam, beyazımsı; kuruyunca daha sıkı veya kıkırdaklıdır. Koku ve tat belirgin değildir.",
+      "sporePrint": "Beyaz; nahuby kremsi de olabileceğini not eder.",
+      "habitat": "Ölü gövdeler, kütükler ve düşmüş dallar üzerinde, özellikle kayın, huş ve meşe gibi yapraklı ağaçlarda saprotroftur; yalnızca ara sıra iğne yapraklılarda, nemli, gölgeli ormanda görülür. Taze meyve gövdeleri başlıca Eylül’den Aralık’a kadar görünür; First Nature sonbahar ve kış, botany.cz Eylül’den Mart’a kadar verir.",
+      "uses": "Yenmez. nahuby, fotonet, botany.cz, myko.cz ve First Nature türü yenmez kabul eder.",
+      "confusion": "Serpula lacrymans da merulioid bir odun çürütenidir, ancak tipik olarak pas kahverengidir, çoğu zaman belirgin rizomorfları vardır ve ormandaki yapraklı odun üzerinde soluk, keçemsi, jölemsi bir konsol değil, binaların kuru çürüklük mantarıdır. Stereum hirsutum odun üzerinde yine keçemsi, soluk bir yüzeye sahiptir ama himenyum düz, et ise serttir, jölemsi değildir. Stereum rugosum daha sert, pek kıvrılmayan bir kabuktur; himenyumu düz veya yalnızca hafifçe engebelidir ve derin turuncu-pembe kıvrımları yoktur. Trametes hirsuta benzer biçimde soluk ve keçemsi görünebilir, ama gerçek tüpleri olan daha sert bir konsoldur. Phlebiopsis gigantea bu katalogda zaten bulunan soluk bir kabuktur, ancak genellikle iğne yapraklılarda yetişir ve düz himenyumu vardır.",
+      "notes": "En yararlı arazi karakteri, ince keçemsi soluk üst yüzey, jölemsi et ve turuncu-pembe buruşuk alt yüzeyin birleşimidir. Tamamen yatık genç örtüler daha soluk olabilir ve gözden kaçması daha kolaydır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Phlebia tremellosa — м’який, драглистий однорічний кірковий гриб, який по краях часто відгинається вільними, консолеподібними лопатями. Бліда, дрібно повстиста верхня поверхня контрастує з помаранчево-рожевим зморшкуватим низом, що виглядає майже пористим, але не має справжніх трубочок. Росте на мертвій деревині листяних дерев, іноді в накладаних рядах, у вологому лісі.",
+      "cap": "Плодові тіла спочатку більш-менш округлі й цілком розпростерті, пізніше відгинаються хвилястими, вухоподібними або півкруглими консолями. First Nature вказує ширину до 10 см і товщину 2–5 мм; nahuby дає шапинки 3–5 см, а myko.cz і botany.cz — 4–15 см. Верхня поверхня відігнутих частин блідіша, біла до кремової або слабко рожевувата, густо дрібно повстиста, зазвичай зі світлішим, злегка хвилястим краєм.",
+      "hymenium": "Спороносна поверхня меруліоїдна: вохриста, помаранчева або рожева, пізніше червонувато-іржава, вкрита глибокими зморшками та сітчастими чи лабіринтовими складками, що можуть нагадувати неправильні пори, але не є справжніми трубочками.",
+      "stipe": "Відсутня; плодове тіло приросле до деревини, розпростерте або відігнуте збоку. Виражена ніжка не описана.",
+      "flesh": "Свіжа м’яка, водяниста й драглиста або просвічувальна, білувата; під час висихання щільніша або хрящувата. Запах і смак невиразні.",
+      "sporePrint": "Білий; nahuby зазначає, що він може бути й кремовим.",
+      "habitat": "Сапротроф на мертвих стовбурах, пнях і опалих гілках листяних дерев, особливо бука, берези та дуба, лише зрідка на хвойних, у вологому затіненому лісі. Свіжі плодові тіла з’являються переважно з вересня до грудня; First Nature вказує осінь і зиму, botany.cz — вересень–березень.",
+      "uses": "Неїстівний. nahuby, fotonet, botany.cz, myko.cz і First Nature вважають вид неїстівним.",
+      "confusion": "Serpula lacrymans також меруліоїдний дереворуйнівник, але зазвичай іржаво-коричневий, часто з помітними ризоморфами, і це гриб сухої гнилі будівель, а не бліда, повстиста, драглиста консоль на лісовій листяній деревині. Stereum hirsutum на деревині також має повстисту бліду поверхню, але гіменій гладкий, а м’якоть тверда, не драглиста. Stereum rugosum — твердіша, ледве відігнута кірка з гладким або лише злегка нерівним гіменієм, без глибоких помаранчево-рожевих складок. Trametes hirsuta може виглядати так само блідою й повстистою, але це твердіша консоль зі справжніми трубочками. Phlebiopsis gigantea — бліда кірка, що вже є в цьому каталозі, але зазвичай росте на хвойних і має гладкий гіменій.",
+      "notes": "Найкорисніша польова ознака — поєднання дрібно повстистої блідої верхньої поверхні, драглистої м’якоті та помаранчево-рожевого зморшкуватого низу. Цілком розпростерті молоді нальоти можуть бути блідішими, і їх легше проґавити.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus"
+      ],
+      "label": "меруліус драглистий"
+    },
+    "zh": {
+      "description": "Phlebia tremellosa是一种柔软、胶质的一年生皮层菌，边缘常翘起成松散的架状裂片。浅色、密被细绒毛的上表面与橙粉色、皱褶的下表面形成对比；下表面看似近多孔，但没有真正的管孔。它生于潮湿林地中已死的阔叶树木上，有时呈叠生行列。",
+      "cap": "子实体起初近圆形并完全平伏，随后反卷成波状、耳状或半圆形的架。First Nature记为宽可达10厘米、厚2–5毫米；nahuby记菌盖3–5厘米，myko.cz和botany.cz记4–15厘米。反卷部分的上表面更浅，白色至奶油色或略带粉色，密被细绒毛，通常具较浅、稍呈波状的边缘。",
+      "hymenium": "产孢面为齿脉状（merulioid）：赭色、橙色或粉色，后变红锈色，密布深皱与网状或迷宫状褶襞，可看似不规则孔隙，但并非真正管孔。",
+      "stipe": "无；子实体着生于木材上，平伏或侧向反卷。未见明显菌柄。",
+      "flesh": "新鲜时柔软、多水、胶质或半透明，近白色；干燥后较硬或呈软骨质。气味与味道不明显。",
+      "sporePrint": "白色；nahuby指出也可能为奶油色。",
+      "habitat": "腐生于阔叶树的枯干、树桩和落枝上，尤以山毛榉、桦树和栎树为多，仅偶尔见于针叶树，生于潮湿荫蔽林地。新鲜子实体主要见于9月至12月；First Nature记秋冬，botany.cz记9月至3月。",
+      "uses": "不可食用。nahuby、fotonet、botany.cz、myko.cz和First Nature均视本种为不可食用。",
+      "confusion": "Serpula lacrymans同为齿脉状木材腐朽菌，但通常呈锈褐色，常有明显菌索，是建筑物干腐菌，而不是林中阔叶木材上浅色、绒毛质、胶质的架状菌。Stereum hirsutum在木材上同样有浅色绒毛表面，但子实层平滑，菌肉坚韧而非胶质。Stereum rugosum更硬，几乎不反卷，子实层平滑或仅略不平整，没有深的橙粉色褶襞。Trametes hirsuta也可显得同样浅而多毛，但是具真正管孔、质地更硬的架菌。Phlebiopsis gigantea是本图鉴中已有的浅色皮层菌，但通常生于针叶树上，子实层平滑。",
+      "notes": "最有用的野外特征是浅色细绒毛上表面、胶质菌肉与橙粉色皱褶下表面的组合。完全平伏的幼年菌膜可能更浅，也更容易被忽略。",
+      "names": [
+        "膠質乾朽菌",
+        "胶质射脉革菌"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q2115466",
+        "https://www.inaturalist.org/taxa/179113-Merulius-tremellosus",
+        "https://api.gbif.org/v1/species/2544300/vernacularNames"
+      ],
+      "label": "胶质干朽菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Merulius tremellosus",
+      "author": "Schrad.",
+      "year": 1794,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Xylomyzon tremellosum",
+      "author": "(Schrad.) Pers.",
+      "year": 1825,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Sesia tremellosa",
+      "author": "(Schrad.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Merulius spongiosus",
+      "author": "(Fr.) Mussat",
+      "year": 1901,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Merulius imbricatus",
+      "author": "Balf.-Browne",
+      "year": 1955,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 302,
+  "citation": "Mycotaxon 21: 245 (1984)"
+},
+{
+  "name": "Verpa conica",
+  "author": "(O.F. Müll.) Sw.",
+  "family": "Morchellaceae",
+  "genus": "Verpa",
+  "order": "Pezizales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Ascomycota",
+    "Pezizomycotina",
+    "Pezizomycetes",
+    "Pezizomycetidae",
+    "Pezizales",
+    "Morchellaceae",
+    "Verpa"
+  ],
+  "summary": [
+    "Pezizales",
+    "Morchellaceae",
+    "Verpa"
+  ],
+  "edibility": "edible_with_caution",
+  "hymenium": "smooth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 1.5,
+  "capTo": 3.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 12.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 2.0,
+  "fruitingFrom": 3,
+  "fruitingTo": 5,
+  "label": {
+    "ar": "فيربا مخروطي",
+    "bg": "Обикновен напръстник",
+    "cs": "kačenka náprstkovitá",
+    "da": "Glat klokkemorkel",
+    "de": "Fingerhut-Verpel",
+    "en": "conic morel",
+    "et": "harilik sõrmkübarseen",
+    "fi": "silokellomörsky",
+    "fr": "Verpe conique",
+    "hu": "simasüvegű kucsmagomba",
+    "ja": "ズキンカブリ",
+    "lt": "Pirštuotasis aukšliavarpis",
+    "nl": "Vingerhoedje",
+    "no": "klokkemorkel",
+    "pl": "Naparstniczka stożkowata",
+    "ru": "Шапочка коническая",
+    "sk": "smrčkovec náprstkovitý",
+    "sl": "koničasti smrčkovec",
+    "sv": "klockmurkla",
+    "tr": "Yüksük Kuzugöbeği",
+    "uk": "Верпа конічна",
+    "zh": "圆锥钟菌"
+  },
+  "names": {
+    "ar": [
+      "الموريلات الناقوسية"
+    ],
+    "bg": [
+      "Конусовидна верпа",
+      "Напръстник"
+    ],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Fingerhutverpel",
+      "Glockenverpel"
+    ],
+    "en": [
+      "Thimble Morel",
+      "Early Morel",
+      "bell morel",
+      "common thimble morel",
+      "Conic Morel"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "Simasüvegű kucsmagomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [
+      "vingerhoedje"
+    ],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Сморчковая шапочка коническая"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "Klockmurkla"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.mushroomexpert.com/verpa_conica.html",
+      "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=241570",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=241570",
+      "https://api.gbif.org/v1/species/5499531",
+      "https://api.checklistbank.org/dataset/3LR/nameusage/5B7MD",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.nahuby.sk/atlas-hub/Verpa-conica/smrckovec-naprstkovity/kacenka-naprstkovita/ID625",
+      "https://botany.cz/cs/verpa-conica/",
+      "https://www.first-nature.com/fungi/verpa-conica.php",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "ar": [
+      "https://www.wikidata.org/wiki/Q1417061"
+    ],
+    "bg": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1417061"
+    ],
+    "cs": [
+      "https://www.nahuby.sk/atlas-hub/Verpa-conica/smrckovec-naprstkovity/kacenka-naprstkovita/ID625",
+      "https://www.inaturalist.org/taxa/118002",
+      "https://botany.cz/cs/verpa-conica/",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "da": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "de": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1417061"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "lv": [],
+    "nl": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "pl": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Verpa-conica/smrckovec-naprstkovity/kacenka-naprstkovita/ID625",
+      "https://www.inaturalist.org/taxa/118002",
+      "https://botany.cz/cs/verpa-conica/",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://api.gbif.org/v1/species/5499531/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1417061"
+    ],
+    "tr": [
+      "https://www.inaturalist.org/taxa/118002"
+    ],
+    "uk": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061"
+    ],
+    "zh": [
+      "https://www.inaturalist.org/taxa/118002",
+      "https://www.wikidata.org/wiki/Q1417061"
+    ]
+  },
+  "added": "2026-12-03",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Grok Imagine)",
+    "license": "not stated",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/270443756/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_2.webp",
+      "author": "Cara Ennis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/631429456/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_3.webp",
+      "author": "Stuart",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/270858581/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_4.webp",
+      "author": "Tim Eberling",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/362716419/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_5.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/25896642/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica@1600.webp",
+      "author": "Adrian Benko (Grok Imagine)",
+      "license": "not stated",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica@1600.webp",
+      "basedOn": [],
+      "existingMark": "Supplied Grok Imagine plate v5 (t255s2536 redraw of the upper-left underside only; v4 kept as Verpa_conica_grok_imagine_v4_staged.jpg), typified source /workspace/jobs/Verpa_conica/plate_source/Verpa_conica_grok_imagine.jpg, 864×1152 RGB JPEG, 315921 bytes, SHA-256 8687b9c11989d8f6760675e59c457c9c22f8a28c6adeb50c513d577da53dc1eb, Exif Orientation none, already on a paper background, signed “Grok Imagine”. Credit Adrian Benko (Grok Imagine), license not stated. The previous v4 interior was not otherwise regenerated or repainted; only the upper-left underside view changed, and is now a hollow bell with a smooth interior, the stem joined only at the tip, and the cap edge hanging free. A numeric typify of dark signature ink (luminance < 100) in the lower-right signature band places the rightmost stroke of the final “e” of Imagine 57 px from the right edge and 29 px above the bottom edge, so a centred 48 px left-and-right trim does not clip the signature. No paper-only margin was added. After the official 48 px trim the source is 768×1152 (exact 2:3). Official colour-weighted multiply onto official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) with script SHA-256 5e6204c8d86cc084b67bd060f91306198707522602e86479f66d43995440eaa3, mode weighted, trimPxPerSide 48, artScale 2.0833333333333335 (2× upscale softness to disclose). @1600 SHA-256 8292bd68ad34221dfdea07dc7107b362bb4bf550412d41838dfdc40f427950aa; @400 SHA-256 9f74dd727e5cce65a39de00c359cb5a88e664bb2a812f34f37f66afae8bfd15b. Visual typify of the finished plate: hollow-bell underside with a smooth interior and apical attachment at upper left, thin vertical section showing apical attachment, free hanging margin and pith-stuffed hollow stem at upper right, and two fruit bodies on leaf litter in the lower centre, matching Adrian's preferred layout."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270443756/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_2.webp",
+      "author": "Cara Ennis",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/631429456/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_3.webp",
+      "author": "Stuart",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/270858581/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_4.webp",
+      "author": "Tim Eberling",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/362716419/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Pezizales/Morchellaceae/Verpa_conica/Verpa_conica_5.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/25896642/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "Verpa conica فطر زقي ربيعي ذو قبعة صغيرة بشكل كشتبان أو جرس، لونها أسمر مائل إلى الأصفر حتى البني، تتدلى حرة تمامًا عن الساق ولا تتصل بها إلا عند القمة، ككشتبان على قلم. تبلغ القبعة 1.5–3 cm عرضًا و2–4 cm ارتفاعًا، وهي ملساء أو مجعدة قليلًا فقط، غير مضلعة بعمق. الساق نحيلة، كريمية البياض إلى مصفرة، وكثيرًا ما تحمل حزمًا باهتة من ألياف بنية شاحبة، مجوفة لكنها محشوة بلب قطني مبيض. يثمر على التربة في الغابات في الربيع.",
+      "cap": "1.5–3 cm عرضًا و2–4 cm ارتفاعًا. محدبة إلى غير منتظمة بشكل كشتبان أو جرس، وقد تكون شبه مخروطية، وكثيرًا ما يكون هامشها منحنيًا قليلًا إلى الخارج عند النضج. أسمر مائل إلى الأصفر حتى بني أو بني داكن؛ ملساء أو مجعدة قليلًا أو مضلعة ضعفًا، لا مضلعة بعمق طوليًا. الوجه السفلي بلون القبعة نفسه، وغالبًا ما يغشاه زغب مبيض وهو طازج. الهامش السفلي يتدلى حرًا عن الساق.",
+      "hymenium": "السطح الخصب هو الوجه الخارجي للقبعة. تغطي الأكياس الزقية سطح القبعة كله، بثمانية في كل كيس. السطح أملس أو مجعد قليلًا فقط، غير مطوي في أضلاع طولية عميقة.",
+      "stipe": "3–12 cm طولًا و0.5–2 cm سماكة. متساوية السمك تقريبًا، كريمية البياض إلى مصفرة، وأحيانًا ذات حزم متحدة المركز إلى حد ما من ألياف بنية شاحبة. مجوفة، لكنها محشوة بلب قطني مبيض. قد يسمر السطح عند الجفاف.",
+      "flesh": "رقيقة وهشة. في المقطع الطولي تتصل القبعة بالساق عند القمة فقط، وتكون الساق تجويفًا واحدًا مملوءًا على تراخٍ بألياف قطنية مبيضة. الرائحة والطعم غير مميزين.",
+      "sporePrint": "أوكري شاحب إلى مصفر شاحب. أبواغ المجموعات الأوروبية نحو 20–24 × 10–15 µm، إهليلجية وملساء، بثمانية في كل كيس. وقد ذكرت مجموعات غرب أمريكا الشمالية الموضوعة تحت هذا الاسم بأبواغ أكبر، نحو 28–35 × 18–23 µm.",
+      "habitat": "على التربة في الربيع، عادة من مارس إلى مايو، في غابات رطبة نفضية أو مختلطة، وكثيرًا تحت الأشجار النفضية. تعده بعض المصادر على الأرجح فطرًا ميكوريزيًا. تظهر الأجسام الثمرية فرادى أو في مجموعات صغيرة.",
+      "uses": "تصف بعض الأدلة بأنه صالح للأكل لكنه نادر، وتطلب من الجامعين تركه لأنه قليل. وتحذر أخرى من أنه قد يسبب اضطرابًا هضميًا وفقدانًا مؤقتًا للتناسق، ولا سيما بعد حصص كبيرة أو وجبات في أيام متتالية، وتنصح بعدم أكله. عاملوه صالحًا للأكل بحذر فقط: لا تأكلوه نيئًا أبدًا، واطبخوا جيدًا، وجربوا أولًا مقدارًا صغيرًا فقط، ولا تأكلوه بكمية كبيرة أو في أيام متتالية. وحيث يندر، يحسن تركه.",
+      "confusion": "لـ Verpa bohemica القبعة الحرة نفسها بشكل الكشتبان، المتصلة عند القمة فقط، لكن قبعتها مجعدة ومضلعة بعمق على طولها، والجسم الثمري أكبر عادة، بساق أطول وأغلظ.",
+      "notes": "الأبعاد هنا وفق MushroomExpert، لأن صفحة First Nature لهذا النوع لم تكن متاحة. وتختلف أدلة أوروبية أخرى قليلًا في مدى القبعة والساق. وقد لا تكون الفطريات المذكورة من غرب أمريكا الشمالية باسم Verpa conica مطابقة للنوع الأوروبي. أوثق علامة ميدانية أن القبعة تتدلى حرة ولا تتصل إلا من الأعلى، وأن سطحها أملس أو مجعد قليلًا فقط، لا مضلع بعمق.",
+      "names": [
+        "الموريلات الناقوسية"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q1417061"
+      ],
+      "label": "فيربا مخروطي"
+    },
+    "bg": {
+      "description": "Verpa conica е пролетен аскомицет с малка, напръстниковидна до камбановидна, жълтокафява до кафява шапка, която виси напълно свободно от пънчето и е свързана с него само на върха, като капачка на молив. Шапката е 1.5–3 cm широка и 2–4 cm висока, гладка или само слабо набръчкана, не дълбоко ребреста. Пънчето е стройно, кремавобяло до жълтеникаво, често с неясни пояси от бледокафяви влакна, кухо, но изпълнено с белезникава, ватовидна сърцевина. Плододава на почвата в гори през пролетта.",
+      "cap": "1.5–3 cm широка и 2–4 cm висока. Изпъкнала до неправилно напръстниковидна или камбановидна, понякога почти конусовидна, при узрелите често със слабо извит навън ръб. Жълтокафява до кафява или тъмнокафява; гладка или само слабо набръчкана или слабо ребреста, не дълбоко надлъжно ребреста. Долната страна е същият цвят и в прясно състояние често с белезникав налеп. Долният ръб виси свободно от пънчето.",
+      "hymenium": "Плодоносната повърхност е външната страна на шапката. Аскусите покриват цялата повърхност на шапката, по осем в аскус. Повърхността е гладка или само слабо набръчкана, не нагъната в дълбоки надлъжни ребра.",
+      "stipe": "3–12 cm дълго и 0.5–2 cm дебело. Повече или по-малко равно дебело, кремавобяло до жълтеникаво, понякога с повече или по-малко концентрични пояси от бледокафяви влакна. Кухо, но изпълнено с белезникава, ватовидна сърцевина. Повърхността може да покафенява при изсъхване.",
+      "flesh": "Тънка и крехка. На надлъжен разрез шапката е свързана с пънчето само на върха, а пънчето образува една кухина, рехаво изпълнена с белезникави ватовидни влакна. Мирисът и вкусът не са отличителни.",
+      "sporePrint": "Бледоохров до бледожълтеникав. Спорите на европейските сборове са около 20–24 × 10–15 µm, елипсоидни и гладки, по осем в аскус. Западносеверноамерикански сборове под това име са посочвани с по-големи спори, около 28–35 × 18–23 µm.",
+      "habitat": "На почвата през пролетта, обикновено от март до май, във влажни широколистни или смесени гори, често под широколистни дървета. В някои източници видът се смята за вероятно микоризен. Плодните тела се появяват поединично или на малки групи.",
+      "uses": "Някои определители го наричат ядлив, но рядък, и молят берачите да го оставят, защото е рядък. Други предупреждават, че може да причини стомашни неразположения и временна загуба на координация, особено след големи порции или ядене няколко дни подред, и съветват да не се яде. Смятайте го за ядлив само с предпазливост: никога не го яжте суров, сварете го добре, най-напред опитайте само малко количество и не го яжте в голямо количество, нито няколко дни подред. Там, където е рядък, е по-добре да не се бере.",
+      "confusion": "Verpa bohemica има същата свободна, напръстниковидна шапка, прикрепена само на върха, но нейната шапка е дълбоко надлъжно набръчкана и ребреста, а плодното тяло обикновено е по-голямо, с по-високо и по-дебело пънче.",
+      "notes": "Размерите тук следват MushroomExpert, защото страница First Nature за този вид не беше налична. Други европейски определители се различават леко в обхвата на шапката и пънчето. Западносеверноамерикански гъби, посочени като Verpa conica, може да не са същите като европейския вид. Най-сигурният полеви белег е, че шапката виси свободно и е прикрепена само отгоре, а повърхността ѝ е гладка или само слабо набръчкана, не дълбоко ребреста.",
+      "names": [
+        "Конусовидна верпа",
+        "Напръстник"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1417061"
+      ],
+      "label": "Обикновен напръстник"
+    },
+    "cs": {
+      "description": "Verpa conica je jarní vřeckatá houba s malým náprstkovitým až zvoncovitým, žlutohnědým až hnědým kloboukem, který visí zcela volně na třeni a je s ním spojen jen na vrcholu, jako náprstek na tužce. Klobouk měří 1.5–3 cm v průměru a 2–4 cm na výšku, je hladký nebo jen slabě svraskalý, nikoli hluboce žebernatý. Třeň je štíhlý, smetanově bílý až nažloutlý, často s nezřetelnými pásy bledě hnědých vláken, dutý, ale vyplněný bělavou vatičkovitou dření. Roste na zemi v lesích na jaře.",
+      "cap": "Má 1.5–3 cm v průměru a 2–4 cm na výšku. Je vypouklý až nepravidelně náprstkovitý nebo zvoncovitý, někdy téměř kuželovitý, v dospělosti často se slabě ven vyhnutým okrajem. Je žlutohnědý až hnědý nebo tmavohnědý; hladký nebo jen slabě svraskalý či slabě žebernatý, nikoli hluboce podélně žebernatý. Spodní strana má tutéž barvu, v čerstvém stavu často s bělavým povlakem. Spodní okraj visí volně od třeně.",
+      "hymenium": "Výtrusorodá vrstva je na vnějším povrchu klobouku. Vřecka pokrývají celý povrch klobouku, po osmi ve vřecku. Povrch je hladký nebo jen slabě svraskalý, nikoli složený do hlubokých podélných žeber.",
+      "stipe": "Je 3–12 cm dlouhý a 0.5–2 cm tlustý. Je přibližně stejně tlustý, smetanově bílý až nažloutlý, někdy s více méně soustřednými pásy bledě hnědých vláken. Je dutý, ale vyplněný bělavou vatičkovitou dření. Povrch může při zasychání hnědnout.",
+      "flesh": "Je tenká a křehká. Na podélném řezu je klobouk spojen s třeněm jen na vrcholu a třeň tvoří jedinou dutinu, volně vyplněnou bělavými vatičkovitými vlákny. Vůně ani chuť nejsou výrazné.",
+      "sporePrint": "Bledě okrový až slabě nažloutlý. Výtrusy evropských sběrů měří přibližně 20–24 × 10–15 µm, jsou elipsoidní a hladké, po osmi ve vřecku. Západoamerické sběry řazené pod toto jméno se uvádějí s většími výtrusy, přibližně 28–35 × 18–23 µm.",
+      "habitat": "Na zemi na jaře, typicky od března do května, ve vlhkých listnatých nebo smíšených lesích, často pod listnáči. V některých pramenech je považována za pravděpodobně mykorhizní. Plodnice rostou jednotlivě nebo v malých skupinách.",
+      "uses": "Některé příručky ji označují za jedlou, ale vzácnou, a vyzývají sběratele, aby ji nechali, protože je řídká. Jiné varují, že může vyvolat zažívací potíže a dočasnou poruchu koordinace, zejména po velkých porcích nebo při jedení několik dní po sobě, a od jedení odrazují. Považujte ji za jedlou jen s opatrností: nikdy ji nejezte syrovou, důkladně ji uvařte, nejprve zkuste jen malé množství a nejezte ji ve velkém ani v po sobě jdoucích dnech. Tam, kde je vzácná, je lepší ji nesbírat.",
+      "confusion": "Verpa bohemica má stejný volný, náprstkovitý klobouk přirostlý jen na vrcholu, ale její klobouk je hluboce podélně svraskalý a žebernatý a plodnice je typicky větší, s vyšším a tlustším třeněm.",
+      "notes": "Rozměry zde vycházejí z MushroomExpert, protože stránka First Nature pro tento druh nebyla k dispozici. Jiné evropské příručky se v rozpětí klobouku a třeně mírně liší. Severoamerické houby ze západu uváděné jako Verpa conica nemusí být totožné s evropským druhem. Nejspolehlivější terénní znak je, že klobouk visí volně a je přirostlý jen na vrcholu a že jeho povrch je hladký nebo jen slabě svraskalý, nikoli hluboce žebernatý.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Verpa-conica/smrckovec-naprstkovity/kacenka-naprstkovita/ID625",
+        "https://www.inaturalist.org/taxa/118002",
+        "https://botany.cz/cs/verpa-conica/",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "kačenka náprstkovitá"
+    },
+    "da": {
+      "description": "Verpa conica er en forårsascomycet med en lille, fingerbøl- til klokkeformet, gulbrun til brun hat, der hænger helt frit fra stokken og kun er fæstnet ved spidsen, som et fingerbøl på en blyant. Hatten er 1.5–3 cm bred og 2–4 cm høj, glat eller kun svagt rynket, ikke dybt ribbet. Stokken er slank, cremehvid til gullig, ofte med utydelige bånd af blegbrune fibre, hul men udfyldt med hvidligt, vatagtigt margsvæv. Den frugter på jorden i skove om foråret.",
+      "cap": "1.5–3 cm bred og 2–4 cm høj. Hvælvet til uregelmæssigt fingerbøl- eller klokkeformet, undertiden næsten kegleformet, hos modne eksemplarer ofte med en svagt udadbøjet rand. Gulbrun til brun eller mørkebrun; glat eller kun svagt rynket eller svagt ribbet, ikke dybt længderibbet. Undersiden har samme farve og bærer frisk ofte et hvidligt duggagtigt belæg. Den nedre rand hænger frit fra stokken.",
+      "hymenium": "Den fertile overflade er hattens yderside. Asci dækker hele hatoverfladen, otte pr. ascus. Overfladen er glat eller kun svagt rynket, ikke foldet i dybe længderibber.",
+      "stipe": "3–12 cm lang og 0.5–2 cm tyk. Mere eller mindre ens tyk, cremehvid til gullig, undertiden med mere eller mindre koncentriske bånd af blegbrune fibre. Hul, men udfyldt med hvidligt, vatagtigt margsvæv. Overfladen kan brune under tørring.",
+      "flesh": "Tyndt og skørt. I længdesnit er hatten kun fæstnet til stokken ved spidsen, og stokken danner et enkelt hulrum, løst udfyldt med hvidlige, vatagtige fibre. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Blegt okkerfarvet til blegt gulligt. Sporer fra europæiske indsamlinger måler omkring 20–24 × 10–15 µm, er ellipsoide og glatte, otte pr. ascus. Vestnordamerikanske indsamlinger under dette navn er angivet med større sporer, omkring 28–35 × 18–23 µm.",
+      "habitat": "På jorden om foråret, typisk fra marts til maj, i fugtige løv- eller blandingsskove, ofte under løvtræer. I nogle fremstillinger betragtes arten som sandsynligvis mykorrhizadannende. Frugtlegemerne optræder enkeltvis eller i små grupper.",
+      "uses": "Nogle førere kalder den spiselig, men sjælden, og beder samlere om at lade den stå, fordi den er sjælden. Andre advarer om, at den kan give fordøjelsesbesvær og midlertidigt tab af koordination, især efter store portioner eller måltider flere dage i træk, og fraråder spisning. Behandl den kun med forsigtighed som spiselig: spis den aldrig rå, kog den grundigt, prøv først kun en lille mængde, og spis den ikke i store mængder eller flere dage i træk. Hvor den er sjælden, er det bedre at lade den stå.",
+      "confusion": "Verpa bohemica har den samme frie, fingerbølformede hat, der kun er fæstnet ved spidsen, men hatten er dybt længderynket og -ribbet, og frugtlegemet er typisk større, med en højere, kraftigere stok.",
+      "notes": "Målene følger her MushroomExpert, fordi en First Nature-side for denne art ikke var tilgængelig. Andre europæiske førere afviger lidt i hat- og stokinterval. Vestnordamerikanske svampe angivet som Verpa conica behøver ikke at være identiske med den europæiske art. Det sikreste feltkendetegn er, at hatten hænger frit og kun er fæstnet øverst, og at overfladen er glat eller kun svagt rynket, ikke dybt ribbet.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "Glat klokkemorkel"
+    },
+    "de": {
+      "description": "Verpa conica ist ein frühjahrsfrüchtender Schlauchpilz mit einem kleinen, fingerhut- bis glockenförmigen, gelbbraunen bis braunen Hut, der völlig frei am Stiel hängt und nur am Scheitel mit ihm verbunden ist, wie ein Fingerhut auf einem Bleistift. Der Hut ist 1.5–3 cm breit und 2–4 cm hoch, glatt oder nur schwach runzelig, nicht tief gerippt. Der Stiel ist schlank, cremeweiß bis gelblich, oft mit undeutlichen Bändern blassbrauner Fasern, hohl, aber mit weißlichem, watteartigem Mark ausgefüllt. Er fruktifiziert im Frühjahr auf dem Boden in Wäldern.",
+      "cap": "1.5–3 cm breit und 2–4 cm hoch. Gewölbt bis unregelmäßig fingerhut- oder glockenförmig, manchmal nahezu kegelig, im Alter oft mit schwach nach außen gebogenem Rand. Gelbbraun bis braun oder dunkelbraun; glatt oder nur schwach runzelig bzw. schwach gerippt, nicht tief der Länge nach gerippt. Die Unterseite hat dieselbe Farbe und trägt frisch oft einen weißlichen Reif. Der untere Rand hängt frei vom Stiel.",
+      "hymenium": "Die fruchtbare Schicht liegt auf der äußeren Hutoberfläche. Die Schläuche bedecken die ganze Hutoberfläche, acht je Schlauch. Die Oberfläche ist glatt oder nur schwach runzelig, nicht in tiefe Längsrippen gefaltet.",
+      "stipe": "3–12 cm lang und 0.5–2 cm dick. Mehr oder weniger gleich dick, cremeweiß bis gelblich, manchmal mit mehr oder weniger konzentrischen Bändern blassbrauner Fasern. Hohl, aber mit weißlichem, watteartigem Mark ausgefüllt. Die Oberfläche kann beim Trocknen bräunen.",
+      "flesh": "Dünn und zerbrechlich. Im Längsschnitt ist der Hut nur am Scheitel mit dem Stiel verbunden, und der Stiel bildet einen einzelnen Hohlraum, der locker mit weißlichen, watteartigen Fasern gefüllt ist. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Blass ockerfarben bis blass gelblich. Die Sporen europäischer Kollektionen messen etwa 20–24 × 10–15 µm, sind ellipsoid und glatt, acht je Schlauch. Westnordamerikanische Kollektionen unter diesem Namen wurden mit größeren Sporen angegeben, etwa 28–35 × 18–23 µm.",
+      "habitat": "Am Boden im Frühjahr, typisch von März bis Mai, in feuchten Laub- oder Mischwäldern, oft unter Laubbäumen. In manchen Darstellungen gilt die Art als wahrscheinlich mykorrhizisch. Die Fruchtkörper erscheinen einzeln oder in kleinen Gruppen.",
+      "uses": "Einige Führer nennen sie essbar, aber selten, und bitten Sammler, sie stehen zu lassen, weil sie selten ist. Andere warnen, dass sie Verdauungsbeschwerden und vorübergehende Koordinationsstörungen verursachen kann, besonders nach großen Portionen oder Mahlzeiten an aufeinanderfolgenden Tagen, und raten vom Verzehr ab. Behandeln Sie sie nur mit Vorsicht als essbar: essen Sie sie niemals roh, kochen Sie sie gründlich, versuchen Sie zuerst nur eine kleine Menge, und essen Sie sie nicht in großer Menge oder an aufeinanderfolgenden Tagen. Wo sie selten ist, lässt man sie besser stehen.",
+      "confusion": "Verpa bohemica hat denselben freien, fingerhutförmigen Hut, der nur am Scheitel angewachsen ist, aber ihr Hut ist tief der Länge nach runzelig und gerippt, und der Fruchtkörper ist typischerweise größer, mit einem höheren, kräftigeren Stiel.",
+      "notes": "Die Maße folgen hier MushroomExpert, weil eine First-Nature-Seite für diese Art nicht verfügbar war. Andere europäische Führer weichen bei Hut- und Stielspanne leicht ab. Westnordamerikanische Pilze, die als Verpa conica gemeldet werden, müssen nicht mit der europäischen Art identisch sein. Das sicherste Feldmerkmal ist, dass der Hut frei hängt und nur oben angewachsen ist und dass seine Oberfläche glatt oder nur schwach runzelig ist, nicht tief gerippt.",
+      "names": [
+        "Fingerhutverpel",
+        "Glockenverpel"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "Fingerhut-Verpel"
+    },
+    "en": {
+      "description": "Verpa conica is a spring ascomycete with a small thimble- to bell-shaped, tan to brown cap that hangs completely free of the stem and is attached only at the apex, like a thimble on a pencil. The cap is 1.5–3 cm across and 2–4 cm high, smooth or only slightly wrinkled, not deeply ribbed. The stem is slender, creamy white to yellowish, often with faint bands of pale brown fibrils, and hollow but stuffed with whitish cottony pith. It fruits on the ground in woodland in spring.",
+      "cap": "1.5–3 cm across and 2–4 cm high. Convex to irregularly thimble- or bell-shaped, sometimes nearly conical, often with a slightly outcurved margin when mature. Tan to brown or dark brown, sometimes yellow-brown; smooth or only slightly wrinkled or weakly ribbed, not deeply ribbed along its length. The undersurface is the same colour, often with a whitish bloom when fresh. The lower margin hangs free of the stem.",
+      "hymenium": "The fertile surface is the outer cap. Asci cover the whole cap surface, eight per ascus. The surface is smooth or only slightly wrinkled, not thrown into deep longitudinal ribs.",
+      "stipe": "3–12 cm long and 0.5–2 cm thick. More or less equal, creamy white to yellowish, sometimes with more or less concentric bands of pale brownish fibrils. Hollow, but stuffed with whitish cottony pith. The surface may brown as it dries.",
+      "flesh": "Thin and brittle. In section the cap is joined to the stem only at the apex, and the stem is a single cavity loosely filled with whitish cottony fibres. Odour and taste are not distinctive.",
+      "sporePrint": "Pale ochre to pale yellowish. Spores of European collections are about 20–24 × 10–15 µm, ellipsoid and smooth, eight per ascus. Western North American collections placed under this name have been reported with larger spores, about 28–35 × 18–23 µm.",
+      "habitat": "On the ground in spring, typically March to May, in damp deciduous or mixed woodland, often under hardwoods. It is treated in some accounts as probably mycorrhizal. Fruit bodies may appear singly or in small groups.",
+      "uses": "Some guides call it edible but scarce, and ask collectors to leave it because it is rare. Other accounts warn that it can cause digestive upset and a temporary loss of coordination, especially after large servings or meals on successive days, and advise against eating it. Treat it as edible only with caution: never eat it raw, cook it thoroughly, try only a small amount first, and do not eat it in quantity or on consecutive days. In regions where it is scarce, it is better left unpicked.",
+      "confusion": "Verpa bohemica has the same free, thimble-like cap attached only at the apex, but its cap is deeply wrinkled and ribbed lengthways, and the fruit body is typically larger, with a taller, stouter stem.",
+      "notes": "Sizes here follow MushroomExpert, because a First Nature page for this species was not available. Other European guides differ slightly on cap and stem range. Western North American fungi recorded as Verpa conica may not be the same as the European species. The surest field check is that the cap hangs free and is attached only at the top, and that its surface is smooth or only faintly wrinkled rather than deeply ribbed.",
+      "names": [
+        "Thimble Morel",
+        "Early Morel",
+        "bell morel",
+        "common thimble morel",
+        "Conic Morel"
+      ],
+      "sourceUrls": [
+        "https://www.mushroomexpert.com/verpa_conica.html",
+        "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=241570",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=241570",
+        "https://api.gbif.org/v1/species/5499531",
+        "https://api.checklistbank.org/dataset/3LR/nameusage/5B7MD",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.nahuby.sk/atlas-hub/Verpa-conica/smrckovec-naprstkovity/kacenka-naprstkovita/ID625",
+        "https://botany.cz/cs/verpa-conica/",
+        "https://www.first-nature.com/fungi/verpa-conica.php",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "conic morel"
+    },
+    "es": {
+      "description": "Verpa conica es un ascomiceto primaveral con un sombrero pequeño, en dedal o acampanado, pardo amarillento a pardo, que cuelga completamente libre del pie y solo está unido a él en el ápice, como un dedal en un lápiz. El sombrero mide 1.5–3 cm de ancho y 2–4 cm de alto; es liso o solo ligeramente arrugado, no profundamente costillado. El pie es delgado, blanco cremoso a amarillento, a menudo con bandas tenues de fibrillas pardo pálido, hueco pero relleno de una médula algodonosa blanquecina. Fructifica en el suelo en bosques en primavera.",
+      "cap": "1.5–3 cm de ancho y 2–4 cm de alto. Convexo a irregularmente en dedal o acampanado, a veces casi cónico, a menudo con el margen un poco arqueado hacia fuera en la madurez. Pardo amarillento a pardo o pardo oscuro; liso o solo ligeramente arrugado o débilmente costillado, no profundamente costillado a lo largo. La cara inferior es del mismo color y, en fresco, suele llevar una pruina blanquecina. El margen inferior cuelga libre del pie.",
+      "hymenium": "La superficie fértil es la cara externa del sombrero. Los ascos cubren toda la superficie del sombrero, ocho por asco. La superficie es lisa o solo ligeramente arrugada, no plegada en costillas longitudinales profundas.",
+      "stipe": "3–12 cm de largo y 0.5–2 cm de grosor. Más o menos igual, blanco cremoso a amarillento, a veces con bandas más o menos concéntricas de fibrillas pardo pálido. Hueco, pero relleno de una médula algodonosa blanquecina. La superficie puede volverse parda al secarse.",
+      "flesh": "Fina y quebradiza. En sección longitudinal, el sombrero solo se une al pie en el ápice, y el pie forma una sola cavidad, rellena de forma laxa con fibras algodonosas blanquecinas. El olor y el sabor no son distintivos.",
+      "sporePrint": "Ocre pálido a amarillento pálido. Las esporas de las recolecciones europeas miden unos 20–24 × 10–15 µm, son elipsoides y lisas, ocho por asco. Recolecciones del oeste de Norteamérica situadas bajo este nombre se han citado con esporas mayores, de unos 28–35 × 18–23 µm.",
+      "habitat": "En el suelo en primavera, típicamente de marzo a mayo, en bosques húmedos caducifolios o mixtos, a menudo bajo frondosas. En algunas obras se considera probablemente micorrícica. Los cuerpos fructíferos aparecen aislados o en pequeños grupos.",
+      "uses": "Algunas guías la dan por comestible pero escasa, y piden a los recolectores que la dejen porque es rara. Otras advierten que puede causar molestias digestivas y una pérdida temporal de coordinación, sobre todo tras raciones grandes o comidas en días sucesivos, y desaconsejan comerla. Trátese como comestible solo con precaución: no se coma nunca cruda, cocínese a fondo, pruébese primero solo una pequeña cantidad y no se coma en gran cantidad ni en días consecutivos. Donde escasea, es mejor dejarla.",
+      "confusion": "Verpa bohemica tiene el mismo sombrero libre, en dedal, unido solo en el ápice, pero su sombrero está profundamente arrugado y costillado a lo largo, y el cuerpo fructífero es típicamente mayor, con un pie más alto y más robusto.",
+      "notes": "Las medidas siguen aquí a MushroomExpert, porque no estaba disponible una página de First Nature para esta especie. Otras guías europeas difieren ligeramente en el intervalo del sombrero y del pie. Los hongos del oeste de Norteamérica citados como Verpa conica pueden no ser los mismos que la especie europea. El carácter de campo más seguro es que el sombrero cuelga libre y solo está unido arriba, y que su superficie es lisa o solo débilmente arrugada, no profundamente costillada.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Verpa conica on kevadine kottseen väikese, sõrmkübara- kuni kellukakujulise, kollakaspruuni kuni pruuni kübaraga, mis ripub täielikult vabalt tüvest ja on sellega ühendatud ainult tipus, nagu sõrmkübar pliiatsi otsas. Kübar on 1.5–3 cm lai ja 2–4 cm kõrge, sile või ainult nõrgalt kortsuline, mitte sügavalt roideline. Jalg on sale, kreemjasvalge kuni kollakas, sageli kahvatupruunide kiudude häguste vöönditega, õõnes, kuid täidetud valkja, vatitaolise säsiaga. Ta viljub kevadel maapinnal metsades.",
+      "cap": "1.5–3 cm lai ja 2–4 cm kõrge. Kumer kuni ebaühtlaselt sõrmkübara- või kellukakujuline, vahel peaaegu koonusjas, küpselt sageli nõrgalt väljapoole kaardunud servaga. Kollakaspruun kuni pruun või tumepruun; sile või ainult nõrgalt kortsuline või nõrgalt roideline, mitte sügavalt pikiroideline. Alakülg on sama värvi ja kannab värskelt sageli valkjat kattet. Alumine serv ripub vabalt tüvest.",
+      "hymenium": "Viljakas pind on kübara välispind. Eoslehekesed katavad kogu kübara pinna, kaheksa eoskotti kohta. Pind on sile või ainult nõrgalt kortsuline, mitte volditud sügavateks pikiroieteks.",
+      "stipe": "3–12 cm pikk ja 0.5–2 cm paks. Enam-vähem ühtlaselt paks, kreemjasvalge kuni kollakas, vahel enam-vähem kontsentriliste kahvatupruunide kiudude vöönditega. Õõnes, kuid täidetud valkja, vatitaolise säsiaga. Pind võib kuivades pruunistuda.",
+      "flesh": "Õhuke ja rabe. Pikilõikes on kübar tüvega ühendatud ainult tipus ning jalg moodustab ühe õõnsuse, mis on hõredalt täidetud valkjate, vatitaoliste kiududega. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Kahvatookerjas kuni kahvatukollakas. Euroopa kogude eosed on umbes 20–24 × 10–15 µm, ellipsoidsed ja siledad, kaheksa eoskotti kohta. Selle nime all esitatud lääne-põhjaameerika kogudel on märgitud suuremad eosed, umbes 28–35 × 18–23 µm.",
+      "habitat": "Maapinnal kevadel, tüüpiliselt märtsist maini, niisketes leht- või segametsades, sageli lehtpuude all. Mõnes käsitluses peetakse liiki tõenäoliselt mükoriisseks. Viljakehad ilmuvad üksikult või väikeste rühmadena.",
+      "uses": "Mõned juhendid nimetavad teda söödavaks, kuid napiks, ja paluvad korjajatel ta jätta, sest ta on haruldane. Teised hoiatavad, et ta võib tekitada seedehäireid ja ajutist koordinatsioonihäiret, eriti pärast suuri portsjoneid või toite järjestikustel päevadel, ning soovitavad mitte süüa. Käsitlege teda söödavana ainult ettevaatlikult: ärge kunagi sööge teda toorelt, keetke ta põhjalikult, proovige esmalt ainult väikest kogust ning ärge sööge teda suures koguses ega järjestikustel päevadel. Seal, kus ta on napp, on parem ta korjamata jätta.",
+      "confusion": "Verpa bohemica-l on sama vaba, sõrmkübarakujuline, ainult tipus kinnitunud kübar, kuid tema kübar on sügavalt pikuti kortsuline ja roideline ning viljakeha on tüüpiliselt suurem, kõrgema ja jämedama jalaga.",
+      "notes": "Mõõtmed järgivad siin allikat MushroomExpert, sest First Nature'i lehekülge selle liigi kohta ei olnud saadaval. Teised Euroopa juhendid erinevad veidi kübara ja jala vahemikus. Lääne-põhjaameerika seened, mis on esitatud nime all Verpa conica, ei pruugi olla samad kui Euroopa liik. Kindlaim välimustunnus on, et kübar ripub vabalt ja on kinnitunud ainult ülalt ning et pind on sile või ainult nõrgalt kortsuline, mitte sügavalt roideline.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "harilik sõrmkübarseen"
+    },
+    "fa": {
+      "description": "Verpa conica آسکومیست بهاری با کلاهی کوچک، انگشت‌دانه‌مانند تا زنگی، زردقهوه‌ای تا قهوه‌ای است که کاملاً آزاد از ساقه آویزان است و تنها در رأس به آن متصل می‌شود، مانند انگشت‌دانه‌ای بر مداد. کلاه 1.5–3 cm پهنا و 2–4 cm بلندی دارد، صاف یا فقط اندکی چروکیده است، نه عمیقاً آجدار. ساقه باریک، سفید خامه‌ای تا مایل به زرد است، اغلب با نوارهای مبهمی از رشته‌های قهوه‌ای کم‌رنگ، توخالی اما پر از مغز پنبه‌ای مایل به سفید. در بهار روی خاک جنگل میوه‌دهی می‌کند.",
+      "cap": "1.5–3 cm پهنا و 2–4 cm بلندی. محدب تا به‌طور نامنظم انگشت‌دانه‌مانند یا زنگی، گاهی تقریباً مخروطی، در بلوغ اغلب با حاشیهٔ اندکی به بیرون خمیده. زردقهوه‌ای تا قهوه‌ای یا قهوه‌ای تیره؛ صاف یا فقط اندکی چروکیده یا به‌طور ضعیف آجدار، نه عمیقاً در درازا آجدار. سطح زیرین همان رنگ است و تازه اغلب پوششی مایل به سفید دارد. حاشیهٔ زیرین آزاد از ساقه آویزان است.",
+      "hymenium": "سطح بارور، رویهٔ بیرونی کلاه است. آسک‌ها تمام سطح کلاه را می‌پوشانند، هشت عدد در هر آسک. سطح صاف یا فقط اندکی چروکیده است، نه تاخورده به صورت دنده‌های طولی عمیق.",
+      "stipe": "3–12 cm درازا و 0.5–2 cm ضخامت. کم‌وبیش یکسان، سفید خامه‌ای تا مایل به زرد، گاهی با نوارهای کم‌وبیش هم‌مرکز از رشته‌های قهوه‌ای کم‌رنگ. توخالی است، اما با مغز پنبه‌ای مایل به سفید پر شده. سطح ممکن است هنگام خشک شدن قهوه‌ای شود.",
+      "flesh": "نازک و شکننده. در برش طولی کلاه تنها در رأس به ساقه پیوسته است و ساقه یک حفرهٔ واحد می‌سازد که به‌طور سست با رشته‌های پنبه‌ای مایل به سفید پر شده. بو و طعم مشخص نیستند.",
+      "sporePrint": "اُکر کم‌رنگ تا مایل به زرد کم‌رنگ. هاگ‌های مجموعه‌های اروپایی حدود 20–24 × 10–15 µm، بیضوی و صاف‌اند، هشت عدد در هر آسک. مجموعه‌های غرب آمریکای شمالی که زیر این نام آمده‌اند با هاگ‌های بزرگ‌تر، حدود 28–35 × 18–23 µm، گزارش شده‌اند.",
+      "habitat": "روی خاک در بهار، معمولاً از مارس تا مه، در جنگل‌های مرطوب پهن‌برگ یا آمیخته، اغلب زیر درختان پهن‌برگ. در برخی منابع گونه احتمالاً میکوریزی دانسته می‌شود. اندام‌های بارده تک‌به‌تک یا در گروه‌های کوچک ظاهر می‌شوند.",
+      "uses": "برخی راهنماها آن را خوراکی اما کمیاب می‌خوانند و از گردآورندگان می‌خواهند به‌سبب نادر بودن رهایش کنند. برخی دیگر هشدار می‌دهند که ممکن است ناراحتی گوارشی و ازدست‌رفتن موقت هماهنگی ایجاد کند، به‌ویژه پس از سهم‌های بزرگ یا وعده‌ها در روزهای پیاپی، و از خوردن برحذر می‌دارند. تنها با احتیاط آن را خوراکی بدانید: هرگز خام نخورید، کاملاً بپزید، نخست فقط مقدار کمی بچشید، و به مقدار زیاد یا در روزهای پیاپی نخورید. آنجا که کمیاب است، بهتر است چیده نشود.",
+      "confusion": "Verpa bohemica همان کلاه آزاد انگشت‌دانه‌مانند را دارد که فقط در رأس متصل است، اما کلاه آن در درازا عمیقاً چروکیده و آجدار است و اندام بارده معمولاً بزرگ‌تر است، با ساقه‌ای بلندتر و ستبرتر.",
+      "notes": "اندازه‌ها در اینجا از MushroomExpert پیروی می‌کنند، زیرا صفحهٔ First Nature برای این گونه در دسترس نبود. راهنماهای اروپایی دیگر در دامنهٔ کلاه و ساقه اندکی تفاوت دارند. قارچ‌های غرب آمریکای شمالی که با نام Verpa conica ثبت شده‌اند شاید همان گونهٔ اروپایی نباشند. مطمئن‌ترین نشانهٔ صحرایی این است که کلاه آزاد آویزان است و فقط از بالا متصل است و سطح آن صاف یا فقط اندکی چروکیده است، نه عمیقاً آجدار.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Verpa conica on keväinen kotelosieni, jolla on pieni, sormustin- tai kellomainen, kellanruskea tai ruskea lakki, joka roikkuu kokonaan vapaana jalasta ja on kiinnittynyt siihen vain kärjestä, kuin sormustin kynän päässä. Lakki on 1.5–3 cm leveä ja 2–4 cm korkea, sileä tai vain heikosti ryppyinen, ei syvästi uurteinen. Jalka on hoikka, kermanvalkoinen tai kellertävä, usein himmein vaaleanruskein säikeisvyöhykkein, ontto mutta täyttynyt valkeahkolla, vanumaisella sydämellä. Se hedelmöityy maassa metsissä keväällä.",
+      "cap": "1.5–3 cm leveä ja 2–4 cm korkea. Kupera tai epäsäännöllisen sormustin- tai kellomainen, joskus lähes kartiomainen, täysikasvuisena usein hieman ulospäin kääntynein laitaisin. Kellanruskea tai ruskea taikka tummanruskea; sileä tai vain heikosti ryppyinen tai heikosti uurteinen, ei syvästi pitkittäisuurteinen. Alapinta on samanvärinen ja tuoreena usein valkeahkon kasteen peittämä. Alaosa roikkuu vapaana jalasta.",
+      "hymenium": "Itiöemän hedelmällinen pinta on lakin ulkopinta. Askukset peittävät koko lakin pinnan, kahdeksan kutakin askusta. Pinta on sileä tai vain heikosti ryppyinen, ei taittunut syviksi pitkittäisuurteiksi.",
+      "stipe": "3–12 cm pitkä ja 0.5–2 cm paksu. Enimmäkseen tasapaksu, kermanvalkoinen tai kellertävä, joskus enemmän tai vähemmän samankeskisin vaaleanruskein säikeisvyöhykkein. Ontto, mutta täyttynyt valkeahkolla, vanumaisella sydämellä. Pinta voi ruskettua kuivuessaan.",
+      "flesh": "Ohut ja hauras. Pitkittäisleikkauksessa lakki on liittynyt jalkaan vain kärjestä, ja jalka muodostaa yhden ontelon, joka on harvasti täyttynyt valkeahkoin, vanumaisin säikein. Tuoksu ja maku eivät ole erikoisia.",
+      "sporePrint": "Vaaleanokra tai vaaleankellertävä. Eurooppalaisten keräysten itiöt ovat noin 20–24 × 10–15 µm, ellipsoidisia ja sileitä, kahdeksan kutakin askusta. Tämän nimen alle sijoitetuilla läntisen Pohjois-Amerikan keräyksillä on ilmoitettu suurempia itiöitä, noin 28–35 × 18–23 µm.",
+      "habitat": "Maassa keväällä, tyypillisesti maaliskuusta toukokuuhun, kosteissa lehti- tai sekametsissä, usein lehtipuiden alla. Joissakin esityksissä lajia pidetään todennäköisesti mykorritsaisena. Itiöemät esiintyvät yksittäin tai pieninä ryhminä.",
+      "uses": "Jotkin oppaat pitävät sitä syötävänä mutta harvinaisena ja pyytävät poimijoita jättämään sen, koska se on harvinainen. Toiset varoittavat, että se voi aiheuttaa ruoansulatusvaivoja ja tilapäistä koordinaation häiriötä, etenkin suurten annosten tai peräkkäisten päivien aterioiden jälkeen, ja kehottavat olemaan syömättä sitä. Käsittele sitä syötävänä vain varoen: älä syö sitä koskaan raakana, kypsennä se huolellisesti, kokeile ensin vain pientä määrää, äläkä syö sitä suurina määrinä tai peräkkäisinä päivinä. Siellä missä se on harvinainen, se on parempi jättää poimimatta.",
+      "confusion": "Verpa bohemica -lajilla on sama vapaa, sormustinmainen, vain kärjestä kiinnittynyt lakki, mutta sen lakki on syvästi pitkittäin ryppyinen ja uurteinen, ja itiöemä on tyypillisesti kookkaampi, korkeammalla ja tanakammalla jalalla.",
+      "notes": "Mitat noudattavat tässä teosta MushroomExpert, koska First Nature -sivua tästä lajista ei ollut saatavilla. Muut eurooppalaiset oppaat poikkeavat hieman lakin ja jalan vaihteluvälistä. Läntisen Pohjois-Amerikan sienet, jotka on merkitty nimellä Verpa conica, eivät välttämättä ole sama kuin eurooppalainen laji. Varmin maastotuntomerkki on, että lakki roikkuu vapaana ja on kiinnittynyt vain ylhäältä ja että pinta on sileä tai vain heikosti ryppyinen, ei syvästi uurteinen.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "silokellomörsky"
+    },
+    "fr": {
+      "description": "Verpa conica est un ascomycète printanier au petit chapeau en dé à coudre ou en cloche, fauve à brun, qui pend entièrement libre du pied et n’y est fixé qu’au sommet, comme un dé à coudre sur un crayon. Le chapeau mesure 1.5–3 cm de large et 2–4 cm de haut; il est lisse ou seulement légèrement ridé, non profondément côtelé. Le pied est grêle, blanc crème à jaunâtre, souvent orné de bandes indistinctes de fibrilles brun pâle, creux mais rempli d’une moelle cotonneuse blanchâtre. Il fructifie au sol dans les bois au printemps.",
+      "cap": "1.5–3 cm de large et 2–4 cm de haut. Convexe à irrégulièrement en dé à coudre ou en cloche, parfois presque conique, souvent à marge un peu recourbée vers l’extérieur à maturité. Fauve à brun ou brun foncé; lisse ou seulement légèrement ridé ou faiblement côtelé, non profondément côtelé dans le sens de la longueur. La face inférieure est de la même couleur, souvent pruineuse de blanc à l’état frais. La marge inférieure pend librement du pied.",
+      "hymenium": "La surface fertile est la face externe du chapeau. Les asques recouvrent toute la surface du chapeau, huit par asque. La surface est lisse ou seulement légèrement ridée, non plissée en côtes longitudinales profondes.",
+      "stipe": "3–12 cm de long et 0.5–2 cm d’épaisseur. Plus ou moins égal, blanc crème à jaunâtre, parfois pourvu de bandes à peu près concentriques de fibrilles brun pâle. Creux, mais rempli d’une moelle cotonneuse blanchâtre. La surface peut brunir en séchant.",
+      "flesh": "Mince et cassante. En coupe longitudinale, le chapeau n’est joint au pied qu’au sommet, et le pied forme une cavité unique, lâchement remplie de fibres cotonneuses blanchâtres. L’odeur et la saveur ne sont pas distinctives.",
+      "sporePrint": "Ocre pâle à jaunâtre pâle. Les spores des récoltes européennes mesurent environ 20–24 × 10–15 µm, ellipsoïdes et lisses, huit par asque. Des récoltes ouest-nord-américaines placées sous ce nom ont été indiquées avec des spores plus grandes, environ 28–35 × 18–23 µm.",
+      "habitat": "Au sol au printemps, typiquement de mars à mai, dans les bois feuillus ou mixtes humides, souvent sous des feuillus. Dans certains ouvrages, l’espèce est considérée comme probablement mycorhizienne. Les sporophores apparaissent isolés ou en petits groupes.",
+      "uses": "Certains guides la disent comestible mais rare, et demandent aux cueilleurs de la laisser parce qu’elle est peu fréquente. D’autres avertissent qu’elle peut provoquer des troubles digestifs et une perte temporaire de coordination, surtout après de grandes portions ou des repas plusieurs jours de suite, et déconseillent de la manger. Ne la tenez pour comestible qu’avec prudence: ne la mangez jamais crue, cuisez-la à fond, n’en goûtez d’abord qu’une petite quantité, et n’en mangez pas en grande quantité ni plusieurs jours de suite. Là où elle est rare, mieux vaut la laisser en place.",
+      "confusion": "Verpa bohemica a le même chapeau libre, en dé à coudre, fixé seulement au sommet, mais son chapeau est profondément ridé et côtelé dans le sens de la longueur, et le sporophore est typiquement plus grand, avec un pied plus haut et plus robuste.",
+      "notes": "Les dimensions suivent ici MushroomExpert, car une page First Nature pour cette espèce n’était pas disponible. D’autres guides européens diffèrent légèrement pour l’intervalle du chapeau et du pied. Les champignons ouest-nord-américains indiqués comme Verpa conica peuvent ne pas être identiques à l’espèce européenne. Le meilleur caractère de terrain est que le chapeau pend librement et n’est fixé qu’en haut, et que sa surface est lisse ou seulement faiblement ridée, non profondément côtelée.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "Verpe conique"
+    },
+    "he": {
+      "description": "Verpa conica הוא אסקומיצט אביבי בעל כיפה קטנה, בצורת אצבעון או פעמון, חומה-צהבהבה עד חומה, התלויה לגמרי חופשית מהרגל ומחוברת אליו רק בקצה, כמו אצבעון על עיפרון. הכיפה 1.5–3 cm ברוחב ו-2–4 cm בגובה, חלקה או מקומטת רק מעט, לא מצולעת עמוק. הרגל דקה, לבנה-שמנת עד צהבהבה, לעיתים עם רצועות עמומות של סיבים חומים בהירים, חלולה אך ממולאת לשד צמרירי לבנבן. הוא מפרה על הקרקע ביערות באביב.",
+      "cap": "1.5–3 cm ברוחב ו-2–4 cm בגובה. קמורה עד בלתי סדירה בצורת אצבעון או פעמון, לעיתים כמעט חרוטית, בבגרות לעיתים עם שוליים כפופים מעט החוצה. חומה-צהבהבה עד חומה או חומה כהה; חלקה או מקומטת רק מעט או מצולעת חלש, לא מצולעת עמוק לאורך. הצד התחתון באותו צבע, ובמצב טרי לעיתים עם ציפוי לבנבן. השוליים התחתונים תלויים חופשיים מהרגל.",
+      "hymenium": "השטח הפורֶה הוא הצד החיצוני של הכיפה. האסקוסים מכסים את כל שטח הכיפה, שמונה בכל אסקוס. השטח חלק או מקומט רק מעט, לא מקופל לצלעות אורכיות עמוקות.",
+      "stipe": "3–12 cm אורך ו-0.5–2 cm עובי. פחות או יותר שווה, לבנה-שמנת עד צהבהבה, לעיתים עם רצועות כמעט קונצנטריות של סיבים חומים בהירים. חלולה, אך ממולאת לשד צמרירי לבנבן. השטח עלול להשחים בייבוש.",
+      "flesh": "דק ושביר. בחתך אורכי הכיפה מחוברת לרגל רק בקצה, והרגל יוצרת חלל אחד הממולא באופן רופף בסיבים צמריריים לבנבנים. הריח והטעם אינם ייחודיים.",
+      "sporePrint": "אוכרה חיוור עד צהבהב חיוור. הנבגים של אוספים אירופיים הם כ-20–24 × 10–15 µm, אליפסואידיים וחלקים, שמונה בכל אסקוס. אוספים מצפון-אמריקה המערבית ששויכו לשם זה דווחו עם נבגים גדולים יותר, כ-28–35 × 18–23 µm.",
+      "habitat": "על הקרקע באביב, בדרך כלל ממרץ עד מאי, ביערות לחים של עצים רחבי עלים או מעורבים, לעיתים תחת עצים רחבי עלים. בחלק מהמקורות המין נחשב כנראה מיקוריזי. גופי הפרי מופיעים בודדים או בקבוצות קטנות.",
+      "uses": "מדריכים אחדים מכנים אותו אכיל אך נדיר, ומבקשים מהמלקטים להשאירו משום שהוא נדיר. אחרים מזהירים שהוא עלול לגרום להפרעות עיכול ולאובדן זמני של קואורדינציה, במיוחד אחרי מנות גדולות או ארוחות בימים רצופים, ומייעצים שלא לאכול. התייחסו אליו כאכיל רק בזהירות: אל תאכלו אותו חי לעולם, בשלו אותו היטב, טעמו תחילה רק כמות קטנה, ואל תאכלו אותו בכמות גדולה או בימים רצופים. במקומות שבהם הוא נדיר, עדיף להשאירו.",
+      "confusion": "ל-Verpa bohemica אותה כיפה חופשית, דמוית אצבעון, המחוברת רק בקצה, אך כיפתו מקומטת ומצולעת עמוק לאורך, וגוף הפרי גדול בדרך כלל יותר, עם רגל גבוהה ועבה יותר.",
+      "notes": "המידות כאן לפי MushroomExpert, כי דף First Nature למין זה לא היה זמין. מדריכים אירופיים אחרים נבדלים מעט בטווח הכיפה והרגל. פטריות מצפון-אמריקה המערבית הרשומות כ-Verpa conica עשויות שלא להיות זהות למין האירופי. סימן השדה הבטוח ביותר הוא שהכיפה תלויה חופשית ומחוברת רק למעלה, ושהשטח שלה חלק או מקומט רק מעט, לא מצולע עמוק.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "Verpa conica एक वसंत ऋतु का ऐस्कोमाइसीट है, जिसकी छोटी अंगूठानी या घंटाकार, पीली-भूरी से भूरी टोपी तने से पूरी तरह मुक्त लटकती है और केवल शिखर पर जुड़ी होती है, जैसे पेंसिल पर अंगूठानी। टोपी 1.5–3 cm चौड़ी और 2–4 cm ऊँची होती है, चिकनी या केवल हल्की झुर्रीदार, गहरी धारीदार नहीं। तना पतला है, क्रीम-सफेद से पीलापन लिए, अक्सर हल्के भूरे रेशों की धुंधली पट्टियों के साथ, खोखला पर सफेद रुई जैसे गूदे से भरा। यह वसंत में जंगलों में भूमि पर फलता है।",
+      "cap": "1.5–3 cm चौड़ी और 2–4 cm ऊँची। उत्तल से अनियमित अंगूठानी या घंटाकार, कभी-कभी लगभग शंक्वाकार, परिपक्व अवस्था में अक्सर थोड़ा बाहर की ओर मुड़े किनारे के साथ। पीली-भूरी से भूरी या गहरी भूरी; चिकनी या केवल हल्की झुर्रीदार अथवा दुर्बल धारीदार, लंबाई में गहरी धारीदार नहीं। निचला तल उसी रंग का है और ताजे में अक्सर सफेद-सा लेप होता है। निचला किनारा तने से मुक्त लटकता है।",
+      "hymenium": "उपजाऊ सतह टोपी का बाहरी तल है। ऐस्काई पूरी टोपी की सतह को ढकते हैं, प्रत्येक ऐस्कस में आठ। सतह चिकनी या केवल हल्की झुर्रीदार है, गहरी अनुदैर्ध्य पसलियों में मुड़ी नहीं।",
+      "stipe": "3–12 cm लंबा और 0.5–2 cm मोटा। लगभग समान मोटाई का, क्रीम-सफेद से पीलापन लिए, कभी-कभी हल्के भूरे रेशों की लगभग संकेंद्रित पट्टियों के साथ। खोखला है, पर सफेद रुई जैसे गूदे से भरा। सूखने पर सतह भूरी हो सकती है।",
+      "flesh": "पतला और भुरभुरा। अनुदैर्ध्य काट में टोपी तने से केवल शिखर पर जुड़ी होती है, और तना एक ही गुहा बनाता है जो ढीले सफेद रुई जैसे रेशों से भरी होती है। गंध और स्वाद विशेष नहीं हैं।",
+      "sporePrint": "हल्का गेरुआ से हल्का पीलापन लिए। यूरोपीय संग्रहों के बीजाणु लगभग 20–24 × 10–15 µm, दीर्घवृत्ताकार और चिकने होते हैं, प्रत्येक ऐस्कस में आठ। इस नाम के अंतर्गत रखे गए पश्चिमी उत्तर अमेरिकी संग्रह बड़े बीजाणुओं के साथ बताए गए हैं, लगभग 28–35 × 18–23 µm।",
+      "habitat": "वसंत में भूमि पर, आमतौर पर मार्च से मई तक, नम पर्णपाती या मिश्रित वनों में, अक्सर चौड़ी पत्ती वाले वृक्षों के नीचे। कुछ स्रोतों में इस जाति को संभवतः माइकोराइज़ल माना जाता है। फलन-काय अकेले या छोटे समूहों में दिखाई देते हैं।",
+      "uses": "कुछ मार्गदर्शिकाएँ इसे खाद्य पर दुर्लभ कहती हैं, और संग्रहकर्ताओं से अनुरोध करती हैं कि दुर्लभ होने के कारण इसे छोड़ दें। अन्य चेतावनी देती हैं कि यह पाचन संबंधी तकलीफ़ और समन्वय का अस्थायी क्षय कर सकता है, विशेषकर बड़े अंशों या लगातार दिनों के भोजन के बाद, और खाने से मना करती हैं। इसे केवल सावधानी से खाद्य मानें: कभी कच्चा न खाएँ, अच्छी तरह पकाएँ, पहले केवल थोड़ी मात्रा चखें, और बड़ी मात्रा में या लगातार दिनों में न खाएँ। जहाँ यह दुर्लभ हो, वहाँ इसे छोड़ देना बेहतर है।",
+      "confusion": "Verpa bohemica की वही मुक्त, अंगूठानी जैसी टोपी है जो केवल शिखर पर जुड़ी होती है, पर उसकी टोपी लंबाई में गहरी झुर्रीदार और धारीदार होती है, और फलन-काय आमतौर पर बड़ा होता है, लंबे और मोटे तने के साथ।",
+      "notes": "यहाँ माप MushroomExpert का अनुसरण करते हैं, क्योंकि इस जाति का First Nature पृष्ठ उपलब्ध नहीं था। अन्य यूरोपीय मार्गदर्शिकाएँ टोपी और तने की सीमा में थोड़ा भिन्न हैं। Verpa conica के रूप में दर्ज पश्चिमी उत्तर अमेरिकी कवक यूरोपीय जाति के समान नहीं हो सकते। सबसे विश्वसनीय क्षेत्र चिह्न यह है कि टोपी मुक्त लटकती है और केवल ऊपर जुड़ी होती है, और उसकी सतह चिकनी या केवल हल्की झुर्रीदार होती है, गहरी धारीदार नहीं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Verpa conica je proljetna ascomicetna gljiva s malim, naprstastim do zvonastim, žutosmeđim do smeđim klobukom koji visi potpuno slobodno sa stručka i spojen je s njim samo na vrhu, poput naprstka na olovci. Klobuk ima 1.5–3 cm u promjeru i 2–4 cm visine, gladak je ili samo slabo naboran, ne duboko rebrast. Stručak je vitak, kremasto bijel do žućkast, često s neizrazitim pojasevima blijedosmeđih niti, šupalj, ali ispunjen bjelkastom, vatom sličnom srži. Raste na tlu u šumama u proljeće.",
+      "cap": "Ima 1.5–3 cm u promjeru i 2–4 cm visine. Ispupčen je do nepravilno naprstast ili zvonast, ponekad gotovo stožast, u zrelosti često sa slabo prema van zavinutim rubom. Žutosmeđ je do smeđ ili tamnosmeđ; gladak ili samo slabo naboran odnosno slabo rebrast, ne duboko uzdužno rebrast. Donja strana je iste boje, u svježem stanju često s bjelkastim premazom. Donji rub slobodno visi sa stručka.",
+      "hymenium": "Plodna presvlaka je na vanjskoj površini klobuka. Askusi pokrivaju cijelu površinu klobuka, po osam u askusu. Površina je glatka ili samo slabo naborana, nije složena u duboka uzdužna rebra.",
+      "stipe": "Dug je 3–12 cm i debeo 0.5–2 cm. Otprilike je jednako debeo, kremasto bijel do žućkast, ponekad s manje-više koncentričnim pojasevima blijedosmeđih niti. Šupalj je, ali ispunjen bjelkastom, vatom sličnom srži. Površina može smeđeti dok se suši.",
+      "flesh": "Tanka je i krhka. Na uzdužnom presjeku klobuk je spojen sa stručkom samo na vrhu, a stručak čini jednu šupljinu, rijetko ispunjenu bjelkastim nitima nalik vati. Miris i okus nisu osobiti.",
+      "sporePrint": "Blijedookerast do blijedožućkast. Spore europskih nalaza mjere oko 20–24 × 10–15 µm, elipsoidne su i glatke, po osam u askusu. Zapadnoamerički nalazi navedeni pod ovim imenom donose se s većim sporama, oko 28–35 × 18–23 µm.",
+      "habitat": "Na tlu u proljeće, tipično od ožujka do svibnja, u vlažnim lisnatim ili mješovitim šumama, često pod lisnjačama. U nekim izvorima se smatra vjerojatno mikoriznom. Plodna tijela rastu pojedinačno ili u malim skupinama.",
+      "uses": "Neki vodiči je nazivaju jestivom, ali rijetkom, i mole berce da je ostave jer je rijetka. Drugi upozoravaju da može izazvati probavne smetnje i privremeni poremećaj koordinacije, osobito nakon velikih porcija ili jela više dana zaredom, i odvraćaju od jela. Smatrajte je jestivom samo s oprezom: nikad je ne jedite sirovu, temeljito je skuhajte, najprije probate samo malu količinu i ne jedite je u velikim količinama niti više dana zaredom. Tamo gdje je rijetka, bolje ju je ne brati.",
+      "confusion": "Verpa bohemica ima isti slobodan, naprstast klobuk prirasao samo na vrhu, ali njezin je klobuk duboko uzdužno naboran i rebrast, a plodno tijelo je tipično veće, s višim i debljim stručkom.",
+      "notes": "Mjere ovdje slijede MushroomExpert, jer stranica First Nature za ovu vrstu nije bila dostupna. Drugi europski vodiči se donekle razlikuju u rasponu klobuka i stručka. Zapadnoameričke gljive navedene kao Verpa conica možda nisu iste kao europska vrsta. Najpouzdanije terensko obilježje jest da klobuk slobodno visi i prirastao je samo na vrhu te da mu je površina glatka ili samo slabo naborana, a ne duboko rebrasta.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "A Verpa conica tavaszi tömlősgomba, kis, gyűszű vagy harang alakú, sárgásbarna vagy barna kalappal, amely teljesen szabadon csüng a tönkről, és csak a csúcsán kapcsolódik hozzá, mint gyűszű a ceruzán. A kalap 1.5–3 cm széles és 2–4 cm magas, sima vagy csak enyhén ráncos, nem mélyen bordás. A tönk karcsú, krémszínű fehértől sárgásig, gyakran halványbarna rostok elmosódott öveivel, üreges, de fehéres, vattaszerű béllel kitöltött. Tavasszal a talajon, erdőben terem.",
+      "cap": "1.5–3 cm széles és 2–4 cm magas. Domborútól szabálytalanul gyűszű vagy harang alakúig, néha csaknem kúpos, éretten gyakran enyhén kifelé hajló széllel. Sárgásbarna vagy barna, néha sötétbarna; sima vagy csak enyhén ráncos illetve gyengén bordás, nem mélyen hosszirányban bordás. Az alsó oldal ugyanolyan színű, frissen gyakran fehéres deressel. Az alsó szél szabadon csüng a tönkről.",
+      "hymenium": "A termőréteg a kalap külső felszíne. Az aszkuszok a kalap egész felszínét beborítják, aszkuszonként nyolc. A felszín sima vagy csak enyhén ráncos, nem mély hosszanti bordákba redőzött.",
+      "stipe": "3–12 cm hosszú és 0.5–2 cm vastag. Többé-kevésbé egyenletes vastagságú, krémszínű fehértől sárgásig, néha többé-kevésbé koncentrikus, halványbarna rostos övekkel. Üreges, de fehéres, vattaszerű béllel kitöltött. A felszín száradáskor megbarnulhat.",
+      "flesh": "Vékony és törékeny. Hosszmetszetben a kalap csak a csúcsán kapcsolódik a tönkhöz, a tönk pedig egyetlen üreget alkot, laza fehéres, vattaszerű rostokkal kitöltve. Szaga és íze nem jellemző.",
+      "sporePrint": "Halvány okkerszínűtől halvány sárgásig. Az európai gyűjtések spórái körülbelül 20–24 × 10–15 µm, ellipszoidok és simák, aszkuszonként nyolc. Az e név alá sorolt nyugat-észak-amerikai gyűjtéseket nagyobb spórákkal jelezték, körülbelül 28–35 × 18–23 µm.",
+      "habitat": "Tavasszal a talajon, jellemzően márciustól májusig, nedves lombos vagy elegyes erdőkben, gyakran lombos fák alatt. Egyes források valószínűleg mikorrhizásnak tartják. A termőtestek magánosan vagy kis csoportokban jelennek meg.",
+      "uses": "Egyes útmutatók ehetőnek, de ritkának nevezik, és arra kérik a gyűjtőket, hogy hagyják, mert ritka. Mások figyelmeztetnek, hogy emésztési panaszokat és átmeneti koordinációs zavart okozhat, különösen nagy adagok vagy egymást követő napokon fogyasztott étkezések után, és óvnak a fogyasztásától. Csak óvatosan tekintsék ehetőnek: soha ne egyék nyersen, alaposan főzzék meg, először csak kis mennyiséget kóstoljanak, és ne egyék nagy mennyiségben vagy egymást követő napokon. Ahol ritka, jobb békén hagyni.",
+      "confusion": "A Verpa bohemica ugyanolyan szabad, gyűszű alakú, csak a csúcsán rögzült kalappal rendelkezik, de kalapja mélyen hosszirányban ráncos és bordás, a termőtest pedig rendszerint nagyobb, magasabb és vastagabb tönkkel.",
+      "notes": "A méretek itt a MushroomExpertet követik, mert ennek a fajnak First Nature oldala nem volt elérhető. Más európai útmutatók kissé eltérnek a kalap és a tönk tartományában. A Verpa conica néven közölt nyugat-észak-amerikai gombák nem feltétlenül azonosak az európai fajjal. A legbiztosabb terepi bélyeg, hogy a kalap szabadon csüng és csak felül rögzül, felszíne pedig sima vagy csak gyengén ráncos, nem mélyen bordás.",
+      "names": [
+        "Simasüvegű kucsmagomba"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1417061"
+      ],
+      "label": "simasüvegű kucsmagomba"
+    },
+    "id": {
+      "description": "Verpa conica adalah ascomycota musim semi dengan tudung kecil berbentuk bidal atau lonceng, cokelat kekuningan hingga cokelat, yang menggantung sepenuhnya bebas dari batang dan hanya terhubung padanya di puncak, seperti bidal pada pensil. Tudung berukuran 1.5–3 cm lebar dan 2–4 cm tinggi, licin atau hanya sedikit berkerut, tidak berusuk dalam. Batangnya ramping, putih krem hingga kekuningan, sering dengan pita samar serat cokelat pucat, berongga tetapi terisi empulur kapas keputihan. Ia berbuah di tanah di hutan pada musim semi.",
+      "cap": "1.5–3 cm lebar dan 2–4 cm tinggi. Cembung hingga tidak beraturan berbentuk bidal atau lonceng, kadang hampir kerucut, pada kematangan sering dengan tepi yang sedikit melengkung ke luar. Cokelat kekuningan hingga cokelat atau cokelat tua; licin atau hanya sedikit berkerut atau lemah berusuk, tidak berusuk dalam sepanjang panjangnya. Permukaan bawah berwarna sama, dan ketika segar sering berlapis keputihan. Tepi bawah menggantung bebas dari batang.",
+      "hymenium": "Permukaan fertil adalah sisi luar tudung. Askus menutupi seluruh permukaan tudung, delapan per askus. Permukaannya licin atau hanya sedikit berkerut, tidak terlipat menjadi rusuk memanjang yang dalam.",
+      "stipe": "3–12 cm panjang dan 0.5–2 cm tebal. Lebih atau kurang sama tebal, putih krem hingga kekuningan, kadang dengan pita serat cokelat pucat yang kurang lebih konsentris. Berongga, tetapi terisi empulur kapas keputihan. Permukaan dapat menjadi cokelat saat mengering.",
+      "flesh": "Tipis dan rapuh. Pada irisan memanjang tudung hanya tersambung ke batang di puncak, dan batang membentuk satu rongga yang terisi longgar oleh serat kapas keputihan. Bau dan rasa tidak khas.",
+      "sporePrint": "Oker pucat hingga kekuningan pucat. Spora koleksi Eropa berukuran sekitar 20–24 × 10–15 µm, elipsoid dan licin, delapan per askus. Koleksi Amerika Utara bagian barat yang ditempatkan di bawah nama ini telah dilaporkan dengan spora yang lebih besar, sekitar 28–35 × 18–23 µm.",
+      "habitat": "Di tanah pada musim semi, biasanya dari Maret hingga Mei, di hutan lembap berdaun lebar atau campuran, sering di bawah pohon berdaun lebar. Dalam beberapa sumber spesies ini dianggap mungkin mikoriza. Tubuh buah muncul sendiri-sendiri atau dalam kelompok kecil.",
+      "uses": "Beberapa panduan menyebutnya dapat dimakan tetapi langka, dan meminta pengumpul untuk membiarkannya karena jarang. Yang lain memperingatkan bahwa ia dapat menyebabkan gangguan pencernaan dan kehilangan koordinasi sementara, terutama setelah porsi besar atau hidangan pada hari-hari berturut-turut, dan menasihatkan agar tidak memakannya. Perlakukan sebagai dapat dimakan hanya dengan hati-hati: jangan pernah memakannya mentah, masaklah hingga matang, cicipi dulu hanya sedikit, dan jangan memakannya dalam jumlah besar atau pada hari-hari berturut-turut. Di tempat yang langka, lebih baik dibiarkan.",
+      "confusion": "Verpa bohemica memiliki tudung bebas berbentuk bidal yang sama, terhubung hanya di puncak, tetapi tudungnya berkerut dan berusuk dalam sepanjang panjangnya, dan tubuh buah biasanya lebih besar, dengan batang yang lebih tinggi dan lebih gemuk.",
+      "notes": "Ukuran di sini mengikuti MushroomExpert, karena halaman First Nature untuk spesies ini tidak tersedia. Panduan Eropa lain sedikit berbeda pada kisaran tudung dan batang. Jamur Amerika Utara bagian barat yang dicatat sebagai Verpa conica mungkin tidak sama dengan spesies Eropa. Ciri lapangan yang paling andal adalah bahwa tudung menggantung bebas dan hanya terhubung di atas, dan permukaannya licin atau hanya sedikit berkerut, bukan berusuk dalam.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Verpa conica è un ascomicete primaverile con un piccolo cappello a ditale o campanulato, giallo-bruno o bruno, che pende completamente libero dal gambo ed è unito a esso solo all’apice, come un ditale su una matita. Il cappello misura 1.5–3 cm di larghezza e 2–4 cm di altezza; è liscio o solo lievemente rugoso, non profondamente costolato. Il gambo è slanciato, bianco crema o giallastro, spesso con bande indistinte di fibrille bruno pallido, cavo ma riempito di midollo cotonoso biancastro. Fruttifica al suolo nei boschi in primavera.",
+      "cap": "1.5–3 cm di larghezza e 2–4 cm di altezza. Convesso o irregolarmente a ditale o campanulato, talvolta quasi conico, spesso con il margine un po’ rivolto all’esterno a maturità. Giallo-bruno o bruno o bruno scuro; liscio o solo lievemente rugoso o debolmente costolato, non profondamente costolato in lunghezza. La faccia inferiore è dello stesso colore e, da fresco, porta spesso una pruina biancastra. Il margine inferiore pende libero dal gambo.",
+      "hymenium": "La superficie fertile è la faccia esterna del cappello. Gli aschi coprono tutta la superficie del cappello, otto per asco. La superficie è liscia o solo lievemente rugosa, non piegata in profonde costole longitudinali.",
+      "stipe": "3–12 cm di lunghezza e 0.5–2 cm di spessore. Più o meno uguale, bianco crema o giallastro, talvolta con bande più o meno concentriche di fibrille bruno pallido. Cavo, ma riempito di midollo cotonoso biancastro. La superficie può imbrunire essiccando.",
+      "flesh": "Sottile e fragile. In sezione longitudinale il cappello è unito al gambo solo all’apice, e il gambo forma una sola cavità, riempita in modo lasso di fibre cotonose biancastre. Odore e sapore non sono distintivi.",
+      "sporePrint": "Ocra pallido o giallastro pallido. Le spore delle raccolte europee misurano circa 20–24 × 10–15 µm, sono ellissoidi e lisce, otto per asco. Raccolte nordamericane occidentali poste sotto questo nome sono state indicate con spore più grandi, circa 28–35 × 18–23 µm.",
+      "habitat": "Al suolo in primavera, tipicamente da marzo a maggio, in boschi umidi di latifoglie o misti, spesso sotto latifoglie. In alcuni testi la specie è considerata probabilmente micorrizica. I corpi fruttiferi compaiono isolati o in piccoli gruppi.",
+      "uses": "Alcune guide la dicono commestibile ma scarsa, e chiedono ai raccoglitori di lasciarla perché è rara. Altre avvertono che può causare disturbi digestivi e una perdita temporanea di coordinazione, soprattutto dopo porzioni abbondanti o pasti in giorni successivi, e sconsigliano di mangiarla. Trattatela come commestibile solo con cautela: non mangiatela mai cruda, cuocetela a fondo, assaggiate prima solo una piccola quantità e non mangiatela in grande quantità né in giorni consecutivi. Dove è scarsa, è meglio lasciarla.",
+      "confusion": "Verpa bohemica ha lo stesso cappello libero, a ditale, unito solo all’apice, ma il suo cappello è profondamente rugoso e costolato in lunghezza, e il corpo fruttifero è tipicamente più grande, con un gambo più alto e più robusto.",
+      "notes": "Le misure seguono qui MushroomExpert, perché una pagina First Nature per questa specie non era disponibile. Altre guide europee differiscono leggermente nell’intervallo di cappello e gambo. I funghi nordamericani occidentali indicati come Verpa conica potrebbero non essere identici alla specie europea. Il carattere di campo più sicuro è che il cappello pende libero ed è unito solo in alto, e che la sua superficie è liscia o solo debolmente rugosa, non profondamente costolata.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "Verpa conicaは春の子嚢菌で、小さな指ぬき形ないし鐘形、黄褐色から褐色のカサが柄から完全に自由に垂れ、頂端だけでつながっており、鉛筆の先の指ぬきのようです。カサは幅 1.5–3 cm、高さ 2–4 cm で、滑らかかごくわずかにしわがあるだけで、深く肋はありません。柄は細く、クリーム白色から黄みを帯び、しばしば淡褐色の繊維の不明瞭な帯があり、中空ですが白っぽい綿状の髄で満たされています。春に林内の地上に発生します。",
+      "cap": "幅 1.5–3 cm、高さ 2–4 cm。凸形から不規則な指ぬき形または鐘形、ときにほぼ円錐形で、成熟すると縁がわずかに外に反ることが多い。黄褐色から褐色、ときに暗褐色。滑らかかごくわずかにしわがあるか弱い肋があるだけで、縦に深く肋はありません。下面は同色で、新鮮なときはしばしば白っぽい粉を帯びます。下縁は柄から自由に垂れます。",
+      "hymenium": "生殖面はカサの外面です。子嚢はカサの全面を覆い、1子嚢あたり8個です。表面は滑らかかごくわずかにしわがあるだけで、深い縦肋に折れ込んではいません。",
+      "stipe": "長さ 3–12 cm、太さ 0.5–2 cm。ほぼ上下同大、クリーム白色から黄みを帯び、ときにほぼ同心円状の淡褐色繊維の帯があります。中空ですが、白っぽい綿状の髄で満たされています。乾燥すると表面が褐変することがあります。",
+      "flesh": "薄くてもろい。縦断面ではカサは頂端だけで柄とつながり、柄は一本の空洞で、白っぽい綿状の繊維が疎らに詰まっています。においと味は特徴的ではありません。",
+      "sporePrint": "淡い黄土色から淡い黄み。ヨーロッパ産の胞子はおよそ 20–24 × 10–15 µm、楕円形で滑らか、1子嚢あたり8個です。この名のもとに置かれた北米西部の採集品では、より大きい胞子、およそ 28–35 × 18–23 µm が報告されています。",
+      "habitat": "春の地上、ふつう3月から5月、湿った落葉樹林または混交林、しばしば広葉樹の下。一部の記述ではおそらく菌根性とされます。子実体は単生または小さな群れになります。",
+      "uses": "食用だが稀少とし、珍しいので残すよう求める案内もあります。一方で、大量や連日の食事のあとで消化器の不調や一時的な協調運動の乱れを起こしうるとして、食べることを勧めていません。食用とするなら慎重に：生では決して食べず、十分に加熱し、まず少量だけ試し、大量や連日では食べないでください。稀少な地域では採らない方がよいです。",
+      "confusion": "Verpa bohemica も同じように自由な指ぬき形のカサが頂端だけでつきますが、カサは縦に深くしわと肋があり、子実体はふつうより大きく、柄はより高く太くなります。",
+      "notes": "寸法はここでは MushroomExpert に従います。この種の First Nature のページが得られなかったためです。ほかのヨーロッパの案内ではカサと柄の範囲がやや異なります。Verpa conica として記録された北米西部の菌は、ヨーロッパの種と同一でないことがあります。最も確実な野外の特徴は、カサが自由に垂れて上端だけでつき、表面が滑らかかごくわずかにしわがあるだけで、深く肋がないことです。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "ズキンカブリ"
+    },
+    "ko": {
+      "description": "Verpa conica는 봄철 자낭균으로, 작은 골무형 또는 종형이며 황갈색에서 갈색인 갓이 대에서 완전히 자유롭게 늘어지고 꼭대기에서만 이어져, 연필 끝의 골무와 같습니다. 갓은 너비 1.5–3 cm, 높이 2–4 cm이며, 매끄럽거나 아주 약하게만 주름지고 깊게 능선지지 않습니다. 대는 가늘고, 크림색 흰색에서 누런빛을 띠며, 종종 옅은 갈색 섬유의 흐릿한 띠가 있고, 속이 비었지만 흰 솜 같은 속으로 채워져 있습니다. 봄에 숲 땅 위에 발생합니다.",
+      "cap": "너비 1.5–3 cm, 높이 2–4 cm. 볼록하거나 불규칙한 골무형 또는 종형, 때로는 거의 원추형이며, 성숙하면 가장자리가 약간 바깥으로 젖혀지는 경우가 많습니다. 황갈색에서 갈색 또는 암갈색. 매끄럽거나 아주 약하게만 주름지거나 약하게 능선지며, 길이 방향으로 깊게 능선지지 않습니다. 아랫면은 같은 색이고, 신선할 때 종종 흰 가루를 띱니다. 아래 가장자리는 대에서 자유롭게 늘어집니다.",
+      "hymenium": "생식면은 갓의 바깥면입니다. 자낭은 갓 전체를 덮으며, 자낭당 여덟 개입니다. 표면은 매끄럽거나 아주 약하게만 주름지고, 깊은 세로 능선으로 접히지 않습니다.",
+      "stipe": "길이 3–12 cm, 두께 0.5–2 cm. 거의 위아래가 같고, 크림색 흰색에서 누런빛을 띠며, 때로 거의 동심원의 옅은 갈색 섬유 띠가 있습니다. 속이 비었지만 흰 솜 같은 속으로 채워져 있습니다. 마르면 표면이 갈색으로 변할 수 있습니다.",
+      "flesh": "얇고 부서지기 쉽습니다. 세로 단면에서는 갓이 꼭대기에서만 대와 이어지고, 대는 하나의 빈 공간을 이루며 흰 솜 같은 섬유가 성기게 채워져 있습니다. 냄새와 맛은 뚜렷하지 않습니다.",
+      "sporePrint": "옅은 황토색에서 옅은 누런색. 유럽 표본의 포자는 약 20–24 × 10–15 µm이며, 타원형이고 매끄러우며, 자낭당 여덟 개입니다. 이 이름 아래 놓인 북아메리카 서부의 채집은 더 큰 포자, 약 28–35 × 18–23 µm로 보고되었습니다.",
+      "habitat": "봄철 땅 위, 대개 3월부터 5월까지, 습한 활엽수 또는 혼효림, 종종 활엽수 아래. 일부 서술에서는 아마도 균근성으로 봅니다. 자실체는 단생하거나 작은 무리로 나타납니다.",
+      "uses": "어떤 안내는 먹을 수 있으나 드물다고 하고, 드물므로 남겨 두라고 요청합니다. 다른 안내는 큰 분량이나 연속된 날의 식사 뒤에 소화 장애와 일시적인 협응 상실을 일으킬 수 있다고 경고하고 먹지 말라고 합니다. 먹을 수 있다고 보더라도 조심하십시오. 절대 생으로 먹지 말고, 충분히 익히고, 먼저 소량만 맛보고, 많은 양이나 연속된 날에는 먹지 마십시오. 드문 곳에서는 채집하지 않는 편이 낫습니다.",
+      "confusion": "Verpa bohemica 역시 같은 자유로운 골무형 갓이 꼭대기에서만 붙어 있지만, 갓은 길이 방향으로 깊게 주름지고 능선지며, 자실체는 보통 더 크고 대가 더 높고 굵습니다.",
+      "notes": "크기는 여기서 MushroomExpert를 따릅니다. 이 종의 First Nature 페이지를 구할 수 없었기 때문입니다. 다른 유럽 안내는 갓과 대의 범위에서 조금 다릅니다. Verpa conica로 기록된 북아메리카 서부의 균은 유럽 종과 같지 않을 수 있습니다. 가장 확실한 야외 특징은 갓이 자유롭게 늘어지고 위에서만 붙으며, 표면이 매끄럽거나 아주 약하게만 주름지고 깊게 능선지지 않는다는 것입니다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Verpa conica yra pavasarinis askomicetas su maža, pirštinės ar varpelio pavidalo, gelsvai ruda ar ruda kepurėle, kuri visiškai laisvai kabo nuo koto ir su juo suaugusi tik viršūnėje, tarsi pirštinė ant pieštuko. Kepurėlė yra 1.5–3 cm pločio ir 2–4 cm aukščio, lygi arba tik silpnai raukšlėta, ne giliai raukšlėta briaunomis. Kotas plonas, gelsvai baltas ar gelsvas, dažnai su neryškiomis blyškiai rudų skaidulų juostomis, tuščiaviduris, bet užpildytas balkšvais, vatos pavidalo šerdies plaušais. Vaisiakūniai auga ant žemės miškuose pavasarį.",
+      "cap": "1.5–3 cm pločio ir 2–4 cm aukščio. Iškili iki netaisyklingai pirštinės ar varpelio pavidalo, kartais beveik kūgiška, subrendusi dažnai šiek tiek į išorę užsirietusiu kraštu. Gelsvai ruda ar ruda, kartais tamsiai ruda; lygi arba tik silpnai raukšlėta ar silpnai briaunota, ne giliai išilgai briaunota. Apatinė pusė tos pačios spalvos, šviežia dažnai su balkšvu apnašu. Apatinis kraštas laisvai kabo nuo koto.",
+      "hymenium": "Derlingasis paviršius yra išorinis kepurėlės paviršius. Askos dengia visą kepurėlės paviršių, po aštuonias kiekvienoje askoje. Paviršius lygus arba tik silpnai raukšlėtas, nesudėliotas į gilias išilgines briaunas.",
+      "stipe": "3–12 cm ilgio ir 0.5–2 cm storio. Daugiau ar mažiau vienodo storio, gelsvai baltas ar gelsvas, kartais su daugiau ar mažiau koncentrinėmis blyškiai rudų skaidulų juostomis. Tuščiaviduris, bet užpildytas balkšvais, vatos pavidalo šerdies plaušais. Paviršius džiūdamas gali paruduoti.",
+      "flesh": "Plona ir trapi. Išilginiame pjūvyje kepurėlė su kotu suaugusi tik viršūnėje, o kotas sudaro vieną ertmę, retai užpildytą balkšvais, vatos pavidalo plaušais. Kvapas ir skonis nėra išskirtiniai.",
+      "sporePrint": "Blyškiai ochriškas iki blyškiai gelsvas. Europos rinkinių sporos yra apie 20–24 × 10–15 µm, elipsoidinės ir lygios, po aštuonias kiekvienoje askoje. Vakarų Šiaurės Amerikos rinkiniai, priskiriami šiam vardui, nurodomi su didesnėmis sporomis, apie 28–35 × 18–23 µm.",
+      "habitat": "Ant žemės pavasarį, paprastai nuo kovo iki gegužės, drėgnuose lapuočių ar mišriuose miškuose, dažnai po lapuočiais. Kai kuriuose šaltiniuose rūšis laikoma tikėtinai mikorizine. Vaisiakūniai auga pavieniui arba mažomis grupelėmis.",
+      "uses": "Kai kurie vadovai ją vadina valgia, bet reta, ir prašo rinkėjų ją palikti, nes ji reta. Kiti įspėja, kad ji gali sukelti virškinimo sutrikimų ir laikiną koordinacijos sutrikimą, ypač po didelių porcijų ar valgymo kelias dienas iš eilės, ir atkalbinėja valgyti. Laikykite ją valgia tik atsargiai: niekada nevalgykite jos žalios, kruopščiai išvirkite, pirmiausia paragaukite tik nedidelį kiekį ir nevalgykite jos dideliais kiekiais ar keliomis dienomis iš eilės. Ten, kur ji reta, geriau jos neskinti.",
+      "confusion": "Verpa bohemica turi tą pačią laisvą, pirštinės pavidalo, tik viršūnėje suaugusią kepurėlę, bet jos kepurėlė yra giliai išilgai raukšlėta ir briaunota, o vaisiakūnis paprastai didesnis, su aukštesniu ir storesniu kotu.",
+      "notes": "Matmenys čia pateikti pagal MushroomExpert, nes First Nature puslapio apie šią rūšį nebuvo. Kiti Europos vadovai šiek tiek skiriasi kepurėlės ir koto intervalais. Vakarų Šiaurės Amerikos grybai, nurodyti kaip Verpa conica, gali būti ne ta pati rūšis kaip europinė. Patikimiausias lauko požymis yra tas, kad kepurėlė kabo laisvai ir suaugusi tik viršuje, o jos paviršius lygus arba tik silpnai raukšlėtas, ne giliai briaunotas.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "Pirštuotasis aukšliavarpis"
+    },
+    "lv": {
+      "description": "Verpa conica ir pavasara asku sēne ar mazu, pirkstgala vai zvana veida, dzeltenbrūnu līdz brūnu cepurīti, kas pilnīgi brīvi karājas no kātiņa un ir ar to saistīta tikai galotnē, kā pirkstgalis uz zīmuļa. Cepurīte ir 1.5–3 cm plata un 2–4 cm augsta, gluda vai tikai viegli krunkaina, ne dziļi rievota. Kātiņš ir tievs, krēmbalts līdz dzeltenīgs, bieži ar neizteiktām bāli brūnu šķiedru joslām, dobs, bet pildīts ar bālganu, vatei līdzīgu serdi. Tā aug uz zemes mežos pavasarī.",
+      "cap": "1.5–3 cm plata un 2–4 cm augsta. Izliekta līdz neregulāri pirkstgala vai zvana veida, dažkārt gandrīz koniska, nobriedusi bieži ar viegli uz āru atlokušu malu. Dzeltenbrūna līdz brūna vai tumši brūna; gluda vai tikai viegli krunkaina vai vāji rievota, ne dziļi gareniski rievota. Apakšpuse ir tās pašas krāsas un svaigā stāvoklī bieži ar bālganu apsarmi. Apakšējā mala brīvi karājas no kātiņa.",
+      "hymenium": "Auglīgā virsma ir cepurītes ārējā virsma. Aski sedz visu cepurītes virsmu, pa astoņiem katrā askā. Virsma ir gluda vai tikai viegli krunkaina, nav salocīta dziļās gareniskās rievās.",
+      "stipe": "3–12 cm garš un 0.5–2 cm resns. Vairāk vai mazāk vienādi resns, krēmbalts līdz dzeltenīgs, dažkārt ar vairāk vai mazāk koncentriskām bāli brūnu šķiedru joslām. Dobs, bet pildīts ar bālganu, vatei līdzīgu serdi. Virsma, žūstot, var kļūt brūna.",
+      "flesh": "Plāna un trausla. Gareniskā griezumā cepurīte ar kātiņu ir saistīta tikai galotnē, un kātiņš veido vienu dobumu, vaļīgi pildītu ar bālganām, vatei līdzīgām šķiedrām. Smarža un garša nav raksturīgas.",
+      "sporePrint": "Bāli okrains līdz bāli dzeltenīgs. Eiropas ievākumu sporas ir apmēram 20–24 × 10–15 µm, elipsoidiskas un gludas, pa astoņām katrā askā. Rietumu Ziemeļamerikas ievākumi, kas norādīti ar šo nosaukumu, ir minēti ar lielākām sporām, apmēram 28–35 × 18–23 µm.",
+      "habitat": "Uz zemes pavasarī, parasti no marta līdz maijam, mitros lapkoku vai jauktos mežos, bieži zem lapkokiem. Dažos avotos suga uzskatīta par, iespējams, mikorizu veidojošu. Augļķermeņi parādās pa vienam vai nelielās grupās.",
+      "uses": "Daži ceļveži to dēvē par ēdamu, bet retu, un lūdz lasītājiem to atstāt, jo tā ir reta. Citi brīdina, ka tā var izraisīt gremošanas traucējumus un īslaicīgus koordinācijas traucējumus, īpaši pēc lielām porcijām vai ēdienreizēm vairākas dienas pēc kārtas, un no ēšanas attur. Uzskatiet to par ēdamu tikai piesardzīgi: nekad neēdiet to jēlu, rūpīgi izvāriet, vispirms nogaršojiet tikai nelielu daudzumu un neēdiet to lielā daudzumā vai vairākas dienas pēc kārtas. Tur, kur tā ir reta, labāk to atstāt.",
+      "confusion": "Verpa bohemica ir tāda pati brīva, pirkstgala veida cepurīte, kas pieaugusi tikai galotnē, bet tās cepurīte ir dziļi gareniski krunkaina un rievota, un augļķermenis parasti ir lielāks, ar augstāku un resnāku kātiņu.",
+      "notes": "Izmēri šeit sekoti avotam MushroomExpert, jo First Nature lapa par šo sugu nebija pieejama. Citi Eiropas ceļveži nedaudz atšķiras cepurītes un kātiņa diapazonā. Rietumu Ziemeļamerikas sēnes, kas norādītas kā Verpa conica, var nebūt tās pašas kā Eiropas suga. Drošākā lauka pazīme ir tā, ka cepurīte brīvi karājas un ir pieaugusi tikai augšā un ka tās virsma ir gluda vai tikai vāji krunkaina, ne dziļi rievota.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Verpa conica is een voorjaars-ascomyceet met een kleine, vingerhoed- tot klokvormige, geelbruine tot bruine hoed die volledig vrij van de steel hangt en alleen aan de top daarmee verbonden is, als een vingerhoed op een potlood. De hoed is 1.5–3 cm breed en 2–4 cm hoog, glad of slechts licht gerimpeld, niet diep geribd. De steel is slank, romig wit tot geelachtig, vaak met vage banden van bleekbruine vezels, hol maar opgevuld met witachtig, katoenachtig merg. Hij vrucht in het voorjaar op de grond in bossen.",
+      "cap": "1.5–3 cm breed en 2–4 cm hoog. Gewelfd tot onregelmatig vingerhoed- of klokvormig, soms bijna kegelvormig, bij rijpheid vaak met een licht naar buiten gebogen rand. Geelbruin tot bruin of donkerbruin; glad of slechts licht gerimpeld of zwak geribd, niet diep in de lengte geribd. De onderzijde heeft dezelfde kleur en draagt vers vaak een witachtige berijping. De onderrand hangt vrij van de steel.",
+      "hymenium": "Het fertiele oppervlak is de buitenkant van de hoed. De asci bedekken het hele hoedoppervlak, acht per ascus. Het oppervlak is glad of slechts licht gerimpeld, niet in diepe lengteribben gevouwen.",
+      "stipe": "3–12 cm lang en 0.5–2 cm dik. Min of meer gelijk dik, romig wit tot geelachtig, soms met min of meer concentrische banden van bleekbruine vezels. Hol, maar opgevuld met witachtig, katoenachtig merg. Het oppervlak kan bij het drogen bruinen.",
+      "flesh": "Dun en bros. In lengtedoorsnede is de hoed alleen aan de top met de steel verbonden, en de steel vormt één holte die los is opgevuld met witachtige, katoenachtige vezels. Geur en smaak zijn niet opvallend.",
+      "sporePrint": "Bleek okerkleurig tot bleek geelachtig. Sporen van Europese collecties meten ongeveer 20–24 × 10–15 µm, zijn ellipsoïd en glad, acht per ascus. West-Noord-Amerikaanse collecties onder deze naam zijn opgegeven met grotere sporen, ongeveer 28–35 × 18–23 µm.",
+      "habitat": "Op de grond in het voorjaar, typisch van maart tot mei, in vochtige loof- of gemengde bossen, vaak onder loofbomen. In sommige bronnen wordt de soort als waarschijnlijk mycorrhizavormend beschouwd. De vruchtlichamen verschijnen afzonderlijk of in kleine groepjes.",
+      "uses": "Sommige gidsen noemen hem eetbaar maar schaars, en vragen verzamelaars hem te laten staan omdat hij zeldzaam is. Andere waarschuwen dat hij spijsverteringsklachten en tijdelijk verlies van coördinatie kan veroorzaken, vooral na grote porties of maaltijden op opeenvolgende dagen, en raden af hem te eten. Behandel hem alleen met voorzichtigheid als eetbaar: eet hem nooit rauw, kook hem grondig, proef eerst slechts een kleine hoeveelheid, en eet hem niet in grote hoeveelheid of op opeenvolgende dagen. Waar hij schaars is, laat men hem beter staan.",
+      "confusion": "Verpa bohemica heeft dezelfde vrije, vingerhoedvormige hoed die alleen aan de top is vastgegroeid, maar de hoed is diep in de lengte gerimpeld en geribd, en het vruchtlichaam is typisch groter, met een hogere, steviger steel.",
+      "notes": "De maten volgen hier MushroomExpert, omdat een First Nature-pagina voor deze soort niet beschikbaar was. Andere Europese gidsen wijken licht af in hoed- en steelbereik. West-Noord-Amerikaanse paddenstoelen die als Verpa conica worden opgegeven, hoeven niet dezelfde te zijn als de Europese soort. Het zekerste veldkenmerk is dat de hoed vrij hangt en alleen bovenaan is vastgegroeid, en dat het oppervlak glad of slechts zwak gerimpeld is, niet diep geribd.",
+      "names": [
+        "vingerhoedje"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "Vingerhoedje"
+    },
+    "no": {
+      "description": "Verpa conica er en vårfruktende sekksporesopp med en liten, fingerbøl- til klokkeformet, gulbrun til brun hatt som henger helt fritt fra stilken og bare er festet i spissen, som et fingerbøl på en blyant. Hatten er 1.5–3 cm bred og 2–4 cm høy, glatt eller bare svakt rynket, ikke dypt ribbet. Stilken er slank, kremhvit til gulaktig, ofte med utydelige bånd av blekbrune fibrer, hul men fylt med hvitaktig, vattaktig marg. Den frukter på bakken i skog om våren.",
+      "cap": "1.5–3 cm bred og 2–4 cm høy. Hvelvet til uregelmessig fingerbøl- eller klokkeformet, av og til nesten kjegleformet, hos modne eksemplarer ofte med en svakt utoverbøyd rand. Gulbrun til brun eller mørkebrun; glatt eller bare svakt rynket eller svakt ribbet, ikke dypt langsgående ribbet. Undersiden har samme farge og bærer fersk ofte et hvitaktig belegg. Den nedre randen henger fritt fra stilken.",
+      "hymenium": "Den fertile overflaten er hattens ytterside. Asci dekker hele hattoverflaten, åtte per ascus. Overflaten er glatt eller bare svakt rynket, ikke foldet i dype langsgående ribber.",
+      "stipe": "3–12 cm lang og 0.5–2 cm tykk. Mer eller mindre jevntykk, kremhvit til gulaktig, av og til med mer eller mindre konsentriske bånd av blekbrune fibrer. Hul, men fylt med hvitaktig, vattaktig marg. Overflaten kan bli brun når den tørker.",
+      "flesh": "Tynt og sprøtt. I lengdesnitt er hatten bare festet til stilken i spissen, og stilken danner ett hulrom som er løst fylt med hvitaktige, vattaktige fibrer. Lukt og smak er ikke særegne.",
+      "sporePrint": "Svakt okerfarget til svakt gulaktig. Sporer fra europeiske innsamlinger måler om lag 20–24 × 10–15 µm, er ellipsoide og glatte, åtte per ascus. Vestnordamerikanske innsamlinger under dette navnet er oppgitt med større sporer, om lag 28–35 × 18–23 µm.",
+      "habitat": "På bakken om våren, typisk fra mars til mai, i fuktige løv- eller blandingsskoger, ofte under løvtrær. I noen framstillinger betraktes arten som sannsynligvis mykorrhizadannende. Fruktlegemene opptrer enkeltvis eller i små grupper.",
+      "uses": "Noen førere kaller den spiselig, men sjelden, og ber sankere om å la den stå fordi den er sjelden. Andre advarer om at den kan gi fordøyelsesplager og midlertidig tap av koordinasjon, særlig etter store porsjoner eller måltider flere dager på rad, og frarår spising. Behandle den som spiselig bare med forsiktighet: spis den aldri rå, kok den grundig, prøv først bare en liten mengde, og spis den ikke i stor mengde eller flere dager på rad. Der den er sjelden, er det bedre å la den stå.",
+      "confusion": "Verpa bohemica har den samme frie, fingerbølformede hatten som bare er festet i spissen, men hatten er dypt langsgående rynket og ribbet, og fruktlegemet er typisk større, med en høyere, kraftigere stilk.",
+      "notes": "Målene følger her MushroomExpert, fordi en First Nature-side for denne arten ikke var tilgjengelig. Andre europeiske førere avviker noe i hatt- og stilkintervall. Vestnordamerikanske sopper oppgitt som Verpa conica trenger ikke å være identiske med den europeiske arten. Det sikreste feltkjennetegnet er at hatten henger fritt og bare er festet øverst, og at overflaten er glatt eller bare svakt rynket, ikke dypt ribbet.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "klokkemorkel"
+    },
+    "pl": {
+      "description": "Verpa conica to wiosenny workowiec z małym, naparstkowatym do dzwonkowatego, żółtobrązowym do brązowego kapeluszem, który zwisa całkowicie wolno od trzonu i jest z nim złączony tylko na wierzchołku, niczym naparstek na ołówku. Kapelusz ma 1.5–3 cm średnicy i 2–4 cm wysokości, jest gładki lub tylko słabo pomarszczony, nie głęboko żebrowany. Trzon jest smukły, kremowobiały do żółtawego, często z niewyraźnymi pasmami blado brązowych włókienek, pusty, lecz wypełniony białawym, watowatym rdzeniem. Owocniki wyrastają na ziemi w lasach wiosną.",
+      "cap": "Ma 1.5–3 cm średnicy i 2–4 cm wysokości. Jest wypukły do nieregularnie naparstkowatego lub dzwonkowatego, czasem niemal stożkowaty, u dojrzałych okazów często ze słabo odwiniętym brzegiem. Żółtobrązowy do brązowego lub ciemnobrązowego; gładki albo tylko słabo pomarszczony lub słabo żebrowany, nie głęboko podłużnie żebrowany. Spód ma tę samą barwę, w stanie świeżym często z białawym nalotem. Dolny brzeg zwisa wolno od trzonu.",
+      "hymenium": "Warstwa zarodnikonośna znajduje się na zewnętrznej powierzchni kapelusza. Worki pokrywają całą powierzchnię kapelusza, po osiem w worku. Powierzchnia jest gładka lub tylko słabo pomarszczona, nie ułożona w głębokie podłużne żebra.",
+      "stipe": "Ma 3–12 cm długości i 0.5–2 cm grubości. Jest mniej więcej równogruby, kremowobiały do żółtawego, czasem z mniej więcej koncentrycznymi pasmami blado brązowych włókienek. Jest pusty, lecz wypełniony białawym, watowatym rdzeniem. Powierzchnia może brunatnieć podczas wysychania.",
+      "flesh": "Cienka i krucha. Na przekroju podłużnym kapelusz jest złączony z trzonem tylko na wierzchołku, a trzon tworzy pojedynczą jamę luźno wypełnioną białawymi, watowatymi włóknami. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Bladoochrowy do bladożółtawego. Zarodniki zbiorów europejskich mają około 20–24 × 10–15 µm, są elipsoidalne i gładkie, po osiem w worku. Zachodnioamerykańskie zbiory umieszczane pod tą nazwą podawano z większymi zarodnikami, około 28–35 × 18–23 µm.",
+      "habitat": "Na ziemi wiosną, typowo od marca do maja, w wilgotnych lasach liściastych lub mieszanych, często pod drzewami liściastymi. W niektórych ujęciach gatunek uważa się za prawdopodobnie mikoryzowy. Owocniki pojawiają się pojedynczo lub w małych grupach.",
+      "uses": "Niektóre przewodniki określają go jako jadalny, lecz rzadki, i proszą zbieraczy, by go zostawiali z powodu rzadkości. Inne ostrzegają, że może wywołać dolegliwości trawienne i przejściowe zaburzenia koordynacji, zwłaszcza po dużych porcjach lub posiłkach przez kolejne dni, i odradzają spożycie. Traktujcie go jako jadalny tylko z ostrożnością: nigdy nie jedzcie go surowego, dokładnie go ugotujcie, najpierw spróbujcie tylko niewielką ilość i nie jedzcie go w dużej ilości ani przez kolejne dni. Tam, gdzie jest rzadki, lepiej go nie zbierać.",
+      "confusion": "Verpa bohemica ma ten sam wolny, naparstkowaty kapelusz przyrośnięty tylko na wierzchołku, ale jej kapelusz jest głęboko podłużnie pomarszczony i żebrowany, a owocnik jest typowo większy, z wyższym i grubszym trzonem.",
+      "notes": "Wymiary podano za MushroomExpert, ponieważ strona First Nature dla tego gatunku nie była dostępna. Inne europejskie przewodniki nieco różnią się zakresem kapelusza i trzonu. Zachodnioamerykańskie grzyby podawane jako Verpa conica mogą nie być tożsame z gatunkiem europejskim. Najpewniejszą cechą terenową jest to, że kapelusz zwisa wolno i jest przyrośnięty tylko na wierzchołku, a jego powierzchnia jest gładka lub tylko słabo pomarszczona, a nie głęboko żebrowana.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "Naparstniczka stożkowata"
+    },
+    "pt": {
+      "description": "Verpa conica é um ascomiceta primaveril com um chapéu pequeno, em forma de dedal ou campanulado, amarelo-acastanhado a castanho, que pende completamente livre do pé e só está ligado a ele no ápice, como um dedal num lápis. O chapéu tem 1.5–3 cm de largura e 2–4 cm de altura; é liso ou apenas ligeiramente enrugado, não profundamente costelado. O pé é delgado, branco-creme a amarelado, muitas vezes com faixas ténues de fibrilas castanho-pálidas, oco mas preenchido por uma medula algodoada esbranquiçada. Frutifica no solo em bosques na primavera.",
+      "cap": "1.5–3 cm de largura e 2–4 cm de altura. Convexo a irregularmente em dedal ou campanulado, por vezes quase cónico, frequentemente com a margem um pouco recurvada para fora na maturidade. Amarelo-acastanhado a castanho ou castanho-escuro; liso ou apenas ligeiramente enrugado ou fracamente costelado, não profundamente costelado no sentido do comprimento. A face inferior tem a mesma cor e, em fresco, leva muitas vezes uma pruína esbranquiçada. A margem inferior pende livre do pé.",
+      "hymenium": "A superfície fértil é a face externa do chapéu. Os ascos cobrem toda a superfície do chapéu, oito por asco. A superfície é lisa ou apenas ligeiramente enrugada, não dobrada em costelas longitudinais profundas.",
+      "stipe": "3–12 cm de comprimento e 0.5–2 cm de espessura. Mais ou menos igual, branco-creme a amarelado, por vezes com faixas mais ou menos concêntricas de fibrilas castanho-pálidas. Oco, mas preenchido por uma medula algodoada esbranquiçada. A superfície pode escurecer para castanho ao secar.",
+      "flesh": "Fina e quebradiça. Em corte longitudinal, o chapéu só se une ao pé no ápice, e o pé forma uma única cavidade, preenchida de forma frouxa com fibras algodoadas esbranquiçadas. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "Ocre pálido a amarelado pálido. Os esporos das colheitas europeias medem cerca de 20–24 × 10–15 µm, são elipsoides e lisos, oito por asco. Colheitas do oeste da América do Norte colocadas sob este nome foram indicadas com esporos maiores, cerca de 28–35 × 18–23 µm.",
+      "habitat": "No solo na primavera, tipicamente de março a maio, em bosques húmidos de folhosas ou mistos, muitas vezes sob folhosas. Em algumas obras a espécie é considerada provavelmente micorrízica. Os corpos frutíferos aparecem isolados ou em pequenos grupos.",
+      "uses": "Alguns guias chamam-na comestível mas escassa, e pedem aos apanhadores que a deixem porque é rara. Outros avisam que pode causar mal-estar digestivo e uma perda temporária de coordenação, especialmente após porções grandes ou refeições em dias sucessivos, e desaconselham comê-la. Trate-a como comestível apenas com cautela: nunca a coma crua, cozinhe-a bem, prove primeiro apenas uma pequena quantidade e não a coma em grande quantidade nem em dias consecutivos. Onde é escassa, é melhor deixá-la.",
+      "confusion": "Verpa bohemica tem o mesmo chapéu livre, em forma de dedal, ligado apenas no ápice, mas o seu chapéu está profundamente enrugado e costelado no sentido do comprimento, e o corpo frutífero é tipicamente maior, com um pé mais alto e mais robusto.",
+      "notes": "As medidas seguem aqui o MushroomExpert, porque não estava disponível uma página First Nature para esta espécie. Outros guias europeus diferem ligeiramente no intervalo do chapéu e do pé. Os fungos do oeste da América do Norte indicados como Verpa conica podem não ser os mesmos que a espécie europeia. O carácter de campo mais seguro é que o chapéu pende livre e só está ligado no topo, e que a sua superfície é lisa ou apenas fracamente enrugada, não profundamente costelada.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Verpa conica este un ascomicet de primăvară, cu o pălărie mică, în formă de degetar sau campanulată, galben-brună până la brună, care atârnă complet liberă de picior și este prinsă de el doar la vârf, ca un degetar pe un creion. Pălăria are 1.5–3 cm lățime și 2–4 cm înălțime; este netedă sau doar ușor zbârcită, nu adânc costată. Piciorul este subțire, alb-crem până la gălbui, adesea cu benzi slabe de fibrile brun-deschise, gol dar umplut cu o măduvă bumbăcoasă albicioasă. Fructifică pe sol, în păduri, primăvara.",
+      "cap": "1.5–3 cm lățime și 2–4 cm înălțime. Convexă până la neregulat degetariformă sau campanulată, uneori aproape conică, adesea cu marginea puțin răsfrântă în afară la maturitate. Galben-brună până la brună sau brun-închisă; netedă sau doar ușor zbârcită ori slab costată, nu adânc costată în lungime. Fața inferioară are aceeași culoare și, proaspătă, poartă adesea o pruină albicioasă. Marginea inferioară atârnă liberă de picior.",
+      "hymenium": "Suprafața fertilă este fața exterioară a pălăriei. Ascele acoperă toată suprafața pălăriei, câte opt pe ască. Suprafața este netedă sau doar ușor zbârcită, nu pliată în coaste longitudinale adânci.",
+      "stipe": "3–12 cm lungime și 0.5–2 cm grosime. Mai mult sau mai puțin egal, alb-crem până la gălbui, uneori cu benzi mai mult sau mai puțin concentrice de fibrile brun-deschise. Gol, dar umplut cu o măduvă bumbăcoasă albicioasă. Suprafața poate căpăta o culoare brună la uscare.",
+      "flesh": "Subțire și casantă. În secțiune longitudinală, pălăria este unită de picior doar la vârf, iar piciorul formează o singură cavitate, umplută lejer cu fibre bumbăcoase albicioase. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Ocru pal până la gălbui pal. Sporii recoltelor europene măsoară circa 20–24 × 10–15 µm, sunt elipsoidali și netezi, câte opt pe ască. Recolte din vestul Americii de Nord plasate sub acest nume au fost indicate cu spori mai mari, circa 28–35 × 18–23 µm.",
+      "habitat": "Pe sol primăvara, de regulă din martie până în mai, în păduri umede de foioase sau amestec, adesea sub foioase. În unele lucrări specia este considerată probabil micorizică. Corpurile de fructificație apar izolat sau în grupuri mici.",
+      "uses": "Unele ghiduri o dau drept comestibilă, dar rară, și cer culegătorilor să o lase deoarece este rară. Altele avertizează că poate provoca tulburări digestive și o pierdere temporară a coordonării, mai ales după porții mari sau mese în zile succesive, și descurajează consumul. Tratați-o ca pe o ciupercă comestibilă doar cu prudență: nu o mâncați niciodată crudă, gătiți-o temeinic, gustați mai întâi doar o cantitate mică și nu o mâncați în cantitate mare ori în zile consecutive. Acolo unde este rară, este mai bine să o lăsați.",
+      "confusion": "Verpa bohemica are aceeași pălărie liberă, în formă de degetar, prinsă doar la vârf, dar pălăria ei este adânc zbârcită și costată în lungime, iar corpul de fructificație este de regulă mai mare, cu un picior mai înalt și mai robust.",
+      "notes": "Dimensiunile urmează aici lucrarea MushroomExpert, deoarece o pagină First Nature pentru această specie nu a fost disponibilă. Alte ghiduri europene diferă ușor la intervalul pălăriei și al piciorului. Ciupercile din vestul Americii de Nord indicate ca Verpa conica s-ar putea să nu fie identice cu specia europeană. Cel mai sigur caracter de teren este că pălăria atârnă liberă și este prinsă doar sus, iar suprafața ei este netedă sau doar slab zbârcită, nu adânc costată.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Verpa conica — весенний сумчатый гриб с небольшой напёрстковидной или колокольчатой, желтовато-бурой или бурой шляпкой, которая полностью свободно свисает с ножки и соединена с ней только у вершины, словно напёрсток на карандаше. Шляпка 1.5–3 cm в поперечнике и 2–4 cm высотой, гладкая или лишь слегка морщинистая, не глубоко ребристая. Ножка стройная, кремово-белая или желтоватая, часто с неясными поясками бледно-бурых волокон, полая, но заполненная беловатой ватообразной сердцевиной. Плодоносит на почве в лесах весной.",
+      "cap": "1.5–3 cm в поперечнике и 2–4 cm высотой. Выпуклая до неправильно напёрстковидной или колокольчатой, иногда почти коническая, у зрелых экземпляров часто со слегка отогнутым наружу краем. Желтовато-бурая или бурая, иногда тёмно-бурая; гладкая или лишь слегка морщинистая или слабо ребристая, не глубоко продольно ребристая. Нижняя сторона того же цвета, в свежем состоянии часто с беловатым налётом. Нижний край свободно свисает с ножки.",
+      "hymenium": "Плодоносящая поверхность — наружная сторона шляпки. Сумки покрывают всю поверхность шляпки, по восьми в сумке. Поверхность гладкая или лишь слегка морщинистая, не сложена в глубокие продольные рёбра.",
+      "stipe": "3–12 cm длиной и 0.5–2 cm толщиной. Более или менее ровная, кремово-белая или желтоватая, иногда с более или менее концентрическими поясками бледно-бурых волокон. Полая, но заполненная беловатой ватообразной сердцевиной. Поверхность при высыхании может буреть.",
+      "flesh": "Тонкая и ломкая. На продольном разрезе шляпка соединена с ножкой только у вершины, а ножка образует одну полость, рыхло заполненную беловатыми ватообразными волокнами. Запах и вкус невыразительны.",
+      "sporePrint": "Бледно-охристый до бледно-желтоватого. Споры европейских сборов около 20–24 × 10–15 µm, эллипсоидные и гладкие, по восьми в сумке. Западносевероамериканские сборы под этим названием указывались с более крупными спорами, около 28–35 × 18–23 µm.",
+      "habitat": "На почве весной, обычно с марта по май, во влажных лиственных или смешанных лесах, часто под лиственными деревьями. В некоторых источниках вид считают, вероятно, микоризным. Плодовые тела появляются поодиночке или небольшими группами.",
+      "uses": "Некоторые справочники называют его съедобным, но редким, и просят сборщиков оставлять его из-за редкости. Другие предупреждают, что он может вызывать расстройство пищеварения и временное нарушение координации, особенно после больших порций или еды несколько дней подряд, и не рекомендуют употреблять его в пищу. Считайте его съедобным только с осторожностью: никогда не ешьте сырым, тщательно проваривайте, сначала пробуйте лишь небольшое количество и не ешьте в большом количестве и не несколько дней подряд. Там, где он редок, лучше его не собирать.",
+      "confusion": "У Verpa bohemica такая же свободная, напёрстковидная шляпка, прикреплённая только у вершины, но её шляпка глубоко продольно морщинистая и ребристая, а плодовое тело обычно крупнее, с более высокой и толстой ножкой.",
+      "notes": "Размеры здесь приведены по MushroomExpert, поскольку страница First Nature для этого вида была недоступна. Другие европейские справочники несколько расходятся в диапазоне шляпки и ножки. Западносевероамериканские грибы, указываемые как Verpa conica, могут не совпадать с европейским видом. Самый надёжный полевой признак — шляпка свободно свисает и прикреплена только сверху, а её поверхность гладкая или лишь слабо морщинистая, не глубоко ребристая.",
+      "names": [
+        "Сморчковая шапочка коническая"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "Шапочка коническая"
+    },
+    "sk": {
+      "description": "Verpa conica je jarná vreckatá huba s malým náprstkovitým až zvoncovitým, žltohnedým až hnedým klobúkom, ktorý visí úplne voľne od hlúbika a je s ním spojený len na vrchole, ako náprstok na ceruzke. Klobúk meria 1.5–3 cm v priemere a 2–4 cm na výšku, je hladký alebo len slabo vráskavý, nie hlboko rebrovaný. Hlúbik je štíhly, smotanovo biely až žltkastý, často s nevýraznými pásmi bledohnedých vláken, dutý, ale vyplnený belavou vatovitou dreňou. Rastie na zemi v lesoch na jar.",
+      "cap": "Má 1.5–3 cm v priemere a 2–4 cm na výšku. Je vypuklý až nepravidelne náprstkovitý alebo zvoncovitý, niekedy takmer kužeľovitý, v dospelosti často so slabo von vyhnutým okrajom. Je žltohnedý až hnedý alebo tmavohnedý; hladký alebo len slabo vráskavý či slabo rebrovaný, nie hlboko pozdĺžne rebrovaný. Spodná strana má tú istú farbu, v čerstvom stave často s belavým povlakom. Spodný okraj visí voľne od hlúbika.",
+      "hymenium": "Plodná vrstva je na vonkajšom povrchu klobúka. Vrecká pokrývajú celý povrch klobúka, po ôsmich vo vrecku. Povrch je hladký alebo len slabo vráskavý, nie zložený do hlbokých pozdĺžnych rebier.",
+      "stipe": "Je 3–12 cm dlhý a 0.5–2 cm hrubý. Je približne rovnako hrubý, smotanovo biely až žltkastý, niekedy s viac-menej sústrednými pásmi bledohnedých vláken. Je dutý, ale vyplnený belavou vatovitou dreňou. Povrch môže pri zasychaní hnednúť.",
+      "flesh": "Je tenká a krehká. Na pozdĺžnom reze je klobúk spojený s hlúbikom len na vrchole a hlúbik tvorí jednu dutinu, riedko vyplnenú belavými vatovitými vláknami. Vôňa ani chuť nie sú výrazné.",
+      "sporePrint": "Bledookrový až slabo žltkastý. Výtrusy európskych zberov merajú približne 20–24 × 10–15 µm, sú elipsoidné a hladké, po ôsmich vo vrecku. Severoamerické zbery zo západu zaradené pod toto meno sa uvádzajú s väčšími výtrusmi, približne 28–35 × 18–23 µm.",
+      "habitat": "Na zemi na jar, typicky od marca do mája, vo vlhkých listnatých alebo zmiešaných lesoch, často pod listnáčmi. V niektorých prameňoch sa považuje za pravdepodobne mykoríznu. Plodnice rastú jednotlivo alebo v malých skupinách.",
+      "uses": "Niektoré príručky ju označujú za jedlú, ale vzácnu, a vyzývajú zberateľov, aby ju nechali, lebo je zriedkavá. Iné upozorňujú, že môže vyvolať zažívacie ťažkosti a dočasnú poruchu koordinácie, najmä po veľkých porciách alebo pri jedení niekoľko dní po sebe, a od jedenia odrádzajú. Pokladajte ju za jedlú len s opatrnosťou: nikdy ju nejedzte surovú, dôkladne ju uvarte, najprv vyskúšajte len malé množstvo a nejedzte ju vo veľkom ani v po sebe idúcich dňoch. Tam, kde je vzácna, je lepšie ju nezbierať.",
+      "confusion": "Verpa bohemica má rovnaký voľný, náprstkovitý klobúk prirastený len na vrchole, ale jej klobúk je hlboko pozdĺžne vráskavý a rebrovaný a plodnica je typicky väčšia, s vyšším a hrubším hlúbikom.",
+      "notes": "Rozmery tu vychádzajú z MushroomExpert, lebo stránka First Nature pre tento druh nebola k dispozícii. Iné európske príručky sa v rozpätí klobúka a hlúbika mierne líšia. Severoamerické huby zo západu uvádzané ako Verpa conica nemusia byť totožné s európskym druhom. Najspoľahlivejší terénny znak je, že klobúk visí voľne a je prirastený len na vrchole a že jeho povrch je hladký alebo len slabo vráskavý, nie hlboko rebrovaný.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Verpa-conica/smrckovec-naprstkovity/kacenka-naprstkovita/ID625",
+        "https://www.inaturalist.org/taxa/118002",
+        "https://botany.cz/cs/verpa-conica/",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "smrčkovec náprstkovitý"
+    },
+    "sl": {
+      "description": "Verpa conica je pomladanska zaprtotrosnica z majhnim, naprstnikastim do zvonastim, rumenorjavim do rjavim klobukom, ki prosto visi s beta in je z njim zrasel le na vrhu, kakor naprstnik na svinčniku. Klobuk meri 1.5–3 cm v premeru in 2–4 cm v višino, je gladek ali le rahlo naguban, ne globoko rebrast. Bet je vitek, smetanasto bel do rumenkast, pogosto z neizrazitimi pasovi bledo rjavih vlaken, votel, a napolnjen z belkastim, vatastim strženom. Raste na tleh v gozdovih spomladi.",
+      "cap": "Meri 1.5–3 cm v premeru in 2–4 cm v višino. Je izbočen do nepravilno naprstnikast ali zvonast, včasih skoraj stožčast, v zrelosti pogosto z rahlo navzven zavihanim robom. Je rumenorjav do rjav ali temnorjav; gladek ali le rahlo naguban oziroma šibko rebrast, ne globoko vzdolžno rebrast. Spodnja stran je enake barve, v svežem stanju pogosto z belkastim poprhom. Spodnji rob prosto visi z beta.",
+      "hymenium": "Trosorodna plast je na zunanji površini klobuka. Askusi pokrivajo vso površino klobuka, po osem v askusu. Površina je gladka ali le rahlo nagubana, ne zložena v globoka vzdolžna rebra.",
+      "stipe": "Je 3–12 cm dolg in 0.5–2 cm debel. Je bolj ali manj enakomerno debel, smetanasto bel do rumenkast, včasih z bolj ali manj koncentričnimi pasovi bledo rjavih vlaken. Je votel, a napolnjen z belkastim, vatastim strženom. Površina lahko pri sušenju porjavi.",
+      "flesh": "Je tanko in krhko. Na vzdolžnem prerezu je klobuk z betom zrasel le na vrhu, bet pa tvori eno votlino, redko napolnjeno z belkastimi, vatastimi vlakni. Vonj in okus nista značilna.",
+      "sporePrint": "Bledo okrast do bledo rumenkast. Trosi evropskih najdb merijo približno 20–24 × 10–15 µm, so elipsoidni in gladki, po osem v askusu. Zahodnoameriške najdbe, uvrščene pod to ime, navajajo z večjimi trosi, približno 28–35 × 18–23 µm.",
+      "habitat": "Na tleh spomladi, tipično od marca do maja, v vlažnih listnatih ali mešanih gozdovih, pogosto pod listavci. V nekaterih virih jo imajo za verjetno mikorizno. Plodova telesa rastejo posamič ali v majhnih skupinah.",
+      "uses": "Nekateri vodniki jo označujejo za užitno, a redko, in nabiralce prosijo, naj jo pustijo, ker je redka. Drugi opozarjajo, da lahko povzroči prebavne težave in začasno motnjo koordinacije, zlasti po velikih obrokih ali jedi več dni zapored, in odsvetujejo uživanje. Obravnavajte jo kot užitno le previdno: nikoli je ne jejte surove, temeljito jo skuhajte, najprej poskusite le majhno količino in je ne jejte v velikih količinah ali več dni zapored. Tam, kjer je redka, jo je bolje ne nabirati.",
+      "confusion": "Verpa bohemica ima isti prost, naprstnikast klobuk, prirasel le na vrhu, vendar je njen klobuk globoko vzdolžno naguban in rebrast, trosišče pa je tipično večje, z višjim in debelejšim betom.",
+      "notes": "Mere tu sledijo viru MushroomExpert, ker stran First Nature za to vrsto ni bila na voljo. Drugi evropski vodniki se pri razponu klobuka in beta nekoliko razlikujejo. Zahodnoameriške gobe, navedene kot Verpa conica, morda niso iste kot evropska vrsta. Najzanesljivejše terensko znamenje je, da klobuk prosto visi in je prirasel le na vrhu in da je njegova površina gladka ali le rahlo nagubana, ne pa globoko rebrasta.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames"
+      ],
+      "label": "koničasti smrčkovec"
+    },
+    "sr": {
+      "description": "Verpa conica је пролећна аскомицетна гљива са малим, напрстастим до звонастим, жутосмеђим до смеђим клобуком који виси потпуно слободно са стручка и спојен је с њим само на врху, попут напрстка на оловци. Клобук има 1.5–3 cm у пречнику и 2–4 cm висине, гладак је или само слабо набран, не дубоко ребраст. Стручак је витак, кремасто бео до жућкаст, често с нејасним појасевима бледосмеђих нити, шупаљ, али испуњен беличастом, вати сличном сржи. Расте на тлу у шумама у пролеће.",
+      "cap": "Има 1.5–3 cm у пречнику и 2–4 cm висине. Испупчен је до неправилно напрстаст или звонаст, понекад готово стожаст, у зрелости често са слабо ка споља завијеним рубом. Жутосмеђ је до смеђ или тамносмеђ; гладак или само слабо набран односно слабо ребраст, не дубоко уздужно ребраст. Доња страна је исте боје, у свежем стању често с беличастим премазом. Доњи руб слободно виси са стручка.",
+      "hymenium": "Плодна превлака је на спољашњој површини клобука. Аскуси покривају целу површину клобука, по осам у аскусу. Површина је глатка или само слабо набрана, није сложена у дубока уздужна ребра.",
+      "stipe": "Дуг је 3–12 cm и дебео 0.5–2 cm. Отприлике је једнако дебео, кремасто бео до жућкаст, понекад с мање-више концентричним појасевима бледосмеђих нити. Шупаљ је, али испуњен беличастом, вати сличном сржи. Површина може смеђети док се суши.",
+      "flesh": "Танка је и крхка. На уздужном пресеку клобук је спојен са стручком само на врху, а стручак чини једну шупљину, ретко испуњену беличастим нитима налик вати. Мирис и укус нису особити.",
+      "sporePrint": "Бледоокераст до бледожућкаст. Споре европских налаза мере око 20–24 × 10–15 µm, елипсоидне су и глатке, по осам у аскусу. Западноамерички налази наведени под овим именом доносе се с већим спорама, око 28–35 × 18–23 µm.",
+      "habitat": "На тлу у пролеће, типично од марта до маја, у влажним лиснатим или мешовитим шумама, често под лишћарима. У неким изворима се сматра вероватно микоризном. Плодна тела расту појединачно или у малим групама.",
+      "uses": "Неки водичи је називају јестивом, али ретком, и моле бераче да је оставе јер је ретка. Други упозоравају да може изазвати пробавне сметње и привремени поремећај координације, нарочито после великих порција или јела више дана заредом, и одвраћају од јела. Сматрајте је јестивом само с опрезом: никад је не једите сирову, темељно је скувајте, најпре пробајте само малу количину и не једите је у великим количинама нити више дана заредом. Тамо где је ретка, боље је не брати.",
+      "confusion": "Verpa bohemica има исти слободан, напрстаст клобук прирастао само на врху, али њен је клобук дубоко уздужно набран и ребраст, а плодно тело је типично веће, с вишим и дебљим стручком.",
+      "notes": "Мере овде следе MushroomExpert, јер страница First Nature за ову врсту није била доступна. Други европски водичи се донекле разликују у распону клобука и стручка. Западноамеричке гљиве наведене као Verpa conica можда нису исте као европска врста. Најпоузданије теренско обележје јесте да клобук слободно виси и прирастао је само на врху и да му је површина глатка или само слабо набрана, а не дубоко ребраста.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "Verpa conica är en vårfruktande sporsäckssvamp med en liten, fingerborgs- till klockformad, gulbrun till brun hatt som hänger helt fritt från foten och bara är fäst vid spetsen, likt en fingerborg på en blyertspenna. Hatten är 1.5–3 cm bred och 2–4 cm hög, slät eller bara svagt skrynklig, inte djupt ribbad. Foten är slank, gräddvit till gulaktig, ofta med otydliga band av blekbruna fibrer, ihålig men fylld med vitaktig, vaddlik märg. Den fruktar på marken i skog på våren.",
+      "cap": "1.5–3 cm bred och 2–4 cm hög. Välvd till oregelbundet fingerborgs- eller klockformad, ibland nästan konisk, hos mogna exemplar ofta med en svagt utåtböjd kant. Gulbrun till brun eller mörkbrun; slät eller bara svagt skrynklig eller svagt ribbad, inte djupt längsribbad. Undersidan har samma färg och bär färsk ofta en vitaktig dagg. Den nedre kanten hänger fritt från foten.",
+      "hymenium": "Den fertila ytan är hattens utsida. Asci täcker hela hattytan, åtta per ascus. Ytan är slät eller bara svagt skrynklig, inte veckad i djupa längsgående ribbor.",
+      "stipe": "3–12 cm lång och 0.5–2 cm tjock. Mer eller mindre jämntjock, gräddvit till gulaktig, ibland med mer eller mindre koncentriska band av blekbruna fibrer. Ihålig, men fylld med vitaktig, vaddlik märg. Ytan kan bli brun när den torkar.",
+      "flesh": "Tunn och skör. I längdsnitt är hatten bara fäst vid foten i spetsen, och foten bildar ett enda hålrum som löst är fyllt med vitaktiga, vaddlika fibrer. Lukt och smak är inte särpräglade.",
+      "sporePrint": "Ljust ockrafärgad till ljust gulaktig. Sporer från europeiska samlingar mäter ungefär 20–24 × 10–15 µm, är ellipsoida och släta, åtta per ascus. Västnordamerikanska samlingar under detta namn har angetts med större sporer, ungefär 28–35 × 18–23 µm.",
+      "habitat": "På marken på våren, typiskt från mars till maj, i fuktiga löv- eller blandskogar, ofta under lövträd. I vissa framställningar betraktas arten som sannolikt mykorrhizabildande. Fruktkropparna uppträder ensamma eller i små grupper.",
+      "uses": "Vissa guider kallar den ätlig men sällsynt och ber plockare att lämna den eftersom den är sällsynt. Andra varnar för att den kan ge magbesvär och tillfällig koordinationsstörning, särskilt efter stora portioner eller måltider flera dagar i följd, och avråder från förtäring. Behandla den som ätlig endast med försiktighet: ät den aldrig rå, koka den grundligt, prova först bara en liten mängd, och ät den inte i stor mängd eller flera dagar i följd. Där den är sällsynt är det bättre att lämna den.",
+      "confusion": "Verpa bohemica har samma fria, fingerborgsformade hatt som bara är fäst vid spetsen, men hatten är djupt längsskrynklig och ribbad, och fruktkroppen är typiskt större, med en högre, kraftigare fot.",
+      "notes": "Måtten följer här MushroomExpert, eftersom en First Nature-sida för denna art inte fanns tillgänglig. Andra europeiska guider skiljer sig något i hatt- och fotintervall. Västnordamerikanska svampar som uppges som Verpa conica behöver inte vara identiska med den europeiska arten. Det säkraste fältkännetecknet är att hatten hänger fritt och bara är fäst upptill, och att ytan är slät eller bara svagt skrynklig, inte djupt ribbad.",
+      "names": [
+        "Klockmurkla"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://api.gbif.org/v1/species/5499531/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1417061"
+      ],
+      "label": "klockmurkla"
+    },
+    "tr": {
+      "description": "Verpa conica, gövdeden tamamen serbest sarkan ve yalnızca tepeden ona bağlı, bir kalemin üzerindeki yüksük gibi duran küçük, yüksük veya çan biçimli, sarımsı kahverengi ile kahverengi şapkalı bir ilkbahar askomisetidir. Şapka 1.5–3 cm genişliğinde ve 2–4 cm yüksekliğinde, pürüzsüz veya yalnızca hafif buruşuk, derin kaburgalı değildir. Gövde incedir, krem beyazı ile sarımsı arasındadır, çoğu zaman soluk kahverengi liflerin belirsiz bantlarını taşır, içi boştur ama beyazımsı, pamuksu bir özle doludur. İlkbaharda ormanlarda yerde meyve verir.",
+      "cap": "1.5–3 cm genişliğinde ve 2–4 cm yüksekliğinde. Dışbükeyden düzensiz yüksük veya çan biçimine kadar, bazen neredeyse konik, olgunlukta çoğu zaman hafifçe dışa kıvrık kenarlı. Sarımsı kahverengi ile kahverengi veya koyu kahverengi; pürüzsüz veya yalnızca hafif buruşuk ya da zayıf kaburgalı, uzunlamasına derin kaburgalı değil. Alt yüzü aynı renktedir ve taze iken çoğu zaman beyazımsı bir pudralanma taşır. Alt kenar gövdeden serbest sarkar.",
+      "hymenium": "Verimli yüzey şapkanın dış yüzüdür. Askuslar şapkanın bütün yüzeyini kaplar, her askusta sekiz tane. Yüzey pürüzsüz veya yalnızca hafif buruşuktur, derin boyuna kaburgalara katlanmamıştır.",
+      "stipe": "3–12 cm uzunluğunda ve 0.5–2 cm kalınlığında. Az çok eşit kalınlıkta, krem beyazı ile sarımsı, bazen az çok eşmerkezli soluk kahverengi lif bantlı. İçi boştur, ama beyazımsı, pamuksu bir özle doludur. Yüzey kururken kahverengileşebilir.",
+      "flesh": "İnce ve gevrektir. Boyuna kesitte şapka gövdeye yalnızca tepeden bağlıdır ve gövde, gevşekçe beyazımsı pamuksu liflerle dolu tek bir boşluk oluşturur. Koku ve tat ayırt edici değildir.",
+      "sporePrint": "Soluk okradan soluk sarımsıya. Avrupa koleksiyonlarının sporları yaklaşık 20–24 × 10–15 µm, elipsoit ve pürüzsüzdür, her askusta sekiz tane. Bu ad altında yer alan batı Kuzey Amerika koleksiyonları daha büyük sporlarla, yaklaşık 28–35 × 18–23 µm, bildirilmiştir.",
+      "habitat": "İlkbaharda yerde, tipik olarak marttan mayısa, nemli yapraklı veya karışık ormanlarda, çoğu zaman yapraklı ağaçların altında. Bazı kaynaklarda tür muhtemelen mikorizal kabul edilir. Meyve gövdeleri tek tek veya küçük kümeler halinde çıkar.",
+      "uses": "Bazı rehberler onu yenilebilir ama kıt diye adlandırır ve toplayıcılardan, seyrek olduğu için bırakmalarını ister. Başkaları, özellikle büyük porsiyonlardan veya art arda günlerdeki yemeklerden sonra sindirim rahatsızlığı ve geçici koordinasyon kaybına yol açabileceğini uyarır ve yenmesini önermez. Yalnızca dikkatle yenilebilir sayın: asla çiğ yemeyin, iyice pişirin, önce yalnızca küçük bir miktar deneyin ve bol miktarda veya art arda günlerde yemeyin. Seyrek olduğu yerlerde bırakmak daha iyidir.",
+      "confusion": "Verpa bohemica aynı serbest, yüksük biçimli, yalnızca tepeden bağlı şapkaya sahiptir, ancak şapkası uzunlamasına derin buruşuk ve kaburgalıdır ve meyve gövdesi tipik olarak daha büyüktür, daha uzun ve daha kalın bir gövdeyle.",
+      "notes": "Ölçüler burada MushroomExpert’i izler, çünkü bu tür için bir First Nature sayfası yoktu. Diğer Avrupa rehberleri şapka ve gövde aralığında biraz ayrılır. Verpa conica olarak kaydedilen batı Kuzey Amerika mantarları Avrupa türüyle aynı olmayabilir. En güvenilir arazi özelliği, şapkanın serbest sarkması ve yalnızca üstten bağlı olması ve yüzeyinin pürüzsüz veya yalnızca hafif buruşuk, derin kaburgalı olmamasıdır.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002"
+      ],
+      "label": "Yüksük Kuzugöbeği"
+    },
+    "uk": {
+      "description": "Verpa conica — весняний сумчастий гриб із невеликою наперсткоподібною або дзвоникуватою, жовтувато-бурою чи бурою шапинкою, що повністю вільно звисає з ніжки і з’єднана з нею лише на верхівці, наче наперсток на олівці. Шапинка 1.5–3 cm у поперечнику і 2–4 cm заввишки, гладка або лише злегка зморшкувата, не глибоко ребриста. Ніжка струнка, кремово-біла чи жовтувата, часто з невиразними поясками блідо-бурих волокон, порожниста, але заповнена білуватою ватоподібною серцевиною. Плодоносить на ґрунті в лісах навесні.",
+      "cap": "1.5–3 cm у поперечнику і 2–4 cm заввишки. Опукла до неправильно наперсткоподібної або дзвоникуватої, інколи майже конічна, у зрілих екземплярів часто зі слабо відігнутим назовні краєм. Жовтувато-бура чи бура, іноді темно-бура; гладка або лише злегка зморшкувата чи слабо ребриста, не глибоко поздовжньо ребриста. Нижній бік того ж кольору, у свіжому стані часто з білуватим нальотом. Нижній край вільно звисає з ніжки.",
+      "hymenium": "Плодоносна поверхня — зовнішній бік шапинки. Сумки вкривають усю поверхню шапинки, по вісім у сумці. Поверхня гладка або лише злегка зморшкувата, не складена в глибокі поздовжні ребра.",
+      "stipe": "3–12 cm завдовжки і 0.5–2 cm завтовшки. Більш-менш рівна, кремово-біла чи жовтувата, іноді з більш-менш концентричними поясками блідо-бурих волокон. Порожниста, але заповнена білуватою ватоподібною серцевиною. Поверхня під час висихання може буріти.",
+      "flesh": "Тонка і ламка. На поздовжньому розрізі шапинка з’єднана з ніжкою лише на верхівці, а ніжка утворює одну порожнину, пухко заповнену білуватими ватоподібними волокнами. Запах і смак невиразні.",
+      "sporePrint": "Блідо-вохристий до блідо-жовтуватого. Спори європейських зборів близько 20–24 × 10–15 µm, еліпсоїдні й гладкі, по вісім у сумці. Західнопівнічноамериканські збори під цією назвою вказували з більшими спорами, близько 28–35 × 18–23 µm.",
+      "habitat": "На ґрунті навесні, зазвичай з березня до травня, у вологих листяних або мішаних лісах, часто під листяними деревами. У деяких джерелах вид вважають імовірно мікоризним. Плодові тіла з’являються поодинці або невеликими групами.",
+      "uses": "Деякі довідники називають його їстівним, але рідкісним, і просять збирачів лишати його через рідкісність. Інші попереджають, що він може спричиняти розлад травлення і тимчасове порушення координації, особливо після великих порцій або їжі кілька днів поспіль, і не радять їсти. Вважайте його їстівним лише з обережністю: ніколи не їжте сирим, ретельно проварюйте, спочатку спробуйте лише невелику кількість і не їжте у великій кількості та не кілька днів поспіль. Там, де він рідкісний, краще його не збирати.",
+      "confusion": "У Verpa bohemica така сама вільна, наперсткоподібна шапинка, прикріплена лише на верхівці, але її шапинка глибоко поздовжньо зморшкувата й ребриста, а плодове тіло зазвичай більше, з вищою і товстішою ніжкою.",
+      "notes": "Розміри тут наведено за MushroomExpert, оскільки сторінки First Nature для цього виду не було. Інші європейські довідники дещо розходяться в діапазоні шапинки й ніжки. Західнопівнічноамериканські гриби, зазначені як Verpa conica, можуть не збігатися з європейським видом. Найнадійніша польова ознака — шапинка вільно звисає і прикріплена лише зверху, а її поверхня гладка або лише слабо зморшкувата, не глибоко ребриста.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061"
+      ],
+      "label": "Верпа конічна"
+    },
+    "zh": {
+      "description": "Verpa conica 是一种春季子囊菌，菌盖小，呈顶针形至钟形，黄褐色至褐色，完全游离于菌柄之外，仅在顶端相连，如同套在铅笔上的顶针。菌盖宽 1.5–3 cm、高 2–4 cm，平滑或仅略有皱纹，并无深肋。菌柄细长，奶油白色至带黄色，常有淡褐色纤丝的模糊环带，中空但充填浅白色棉絮状髓。春季在林地地面出菇。",
+      "cap": "宽 1.5–3 cm、高 2–4 cm。凸出至不规则的顶针形或钟形，有时近圆锥形，成熟时边缘常略向外翻。黄褐色至褐色或深褐色；平滑或仅略皱或弱肋，并非沿纵向深肋。腹面同色，新鲜时常覆浅白色粉霜。下缘游离于菌柄之外。",
+      "hymenium": "孕性表面为菌盖外面。子囊覆盖整个菌盖表面，每囊八孢。表面平滑或仅略皱，并不折叠成深的纵肋。",
+      "stipe": "长 3–12 cm、粗 0.5–2 cm。大体上下等粗，奶油白色至带黄色，有时具大致同心的淡褐色纤丝环带。中空，但充填浅白色棉絮状髓。干燥时表面可能转褐。",
+      "flesh": "薄而脆。纵切时菌盖仅在顶端与菌柄相连，菌柄形成一个空腔，疏松充填浅白色棉絮状纤维。气味和味道并不显著。",
+      "sporePrint": "浅赭色至浅黄色。欧洲标本的孢子约 20–24 × 10–15 µm，椭圆形、平滑，每囊八孢。归入此名的北美西部采集有报道具较大孢子，约 28–35 × 18–23 µm。",
+      "habitat": "春季生于地面，通常自三月至五月，在潮湿的阔叶林或混交林中，常在阔叶树下。有些记述将其视为可能外生菌根。子实体单生或成小群。",
+      "uses": "有些指南称其可食但稀少，并请采集者因其稀少而留下。另一些则警告它可能引起消化道不适和短暂的协调障碍，尤其是在大量或连续数日食用之后，并劝阻食用。仅可谨慎视为可食：切勿生食，须充分煮熟，先只试少量，且不可大量或连续数日食用。在其稀少之处，最好不要采摘。",
+      "confusion": "Verpa bohemica 同样有游离的顶针形菌盖，仅在顶端相连，但其菌盖沿纵向深皱并具肋，子实体通常更大，菌柄更高更粗。",
+      "notes": "此处尺寸依从 MushroomExpert，因为未能获得该种的 First Nature 页面。其他欧洲指南在菌盖和菌柄范围上略有不同。以 Verpa conica 记录的北美西部真菌未必与欧洲种相同。最可靠的野外特征是菌盖游离下垂、仅在顶端相连，且表面平滑或仅略皱，并非深肋。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118002",
+        "https://www.wikidata.org/wiki/Q1417061"
+      ],
+      "label": "圆锥钟菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Phallus conicus",
+      "author": "O.F. Müll.",
+      "year": 1775,
+      "rank": "species",
+      "type": "basionym"
+    },
+    {
+      "name": "Leotia conica",
+      "author": "(O.F. Müll.) Pers.",
+      "year": 1801,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Monka conica",
+      "author": "(O.F. Müll.) Kuntze",
+      "year": 1898,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Helvella relhanii",
+      "author": "Sowerby",
+      "year": 1796,
+      "rank": "species",
+      "type": "heterotypic",
+      "as": "relhani"
+    },
+    {
+      "name": "Verpa relhanii",
+      "author": "(Sowerby) Massee",
+      "year": 1895,
+      "rank": "species",
+      "type": "heterotypic",
+      "as": "relhani"
+    },
+    {
+      "name": "Relhanum conicum",
+      "author": "Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 303,
+  "citation": "K. svenska Vetensk-Akad. Handl., ser. 3 36: 129 (1815)"
 }
 ];
