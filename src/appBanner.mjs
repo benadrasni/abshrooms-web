@@ -1,6 +1,5 @@
 import { IOS_APP_ID } from './appLink.mjs';
 
-export { IOS_APP_ID };
 export const DISMISS_KEY = 'wtm-app-banner';
 export const PLAY_PACKAGE = 'sk.ab.shrooms';
 
