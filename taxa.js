@@ -1300,7 +1300,8 @@ export const TAXA = {
     rank: "genus"
   },
   Verpa: {
-    rank: "genus"
+    rank: "genus",
+    sk: "smrčkovec"
   },
   Sarcosphaera: {
     rank: "genus",
