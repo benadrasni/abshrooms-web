@@ -1018,7 +1018,7 @@ function searchHits(query, lang) {
       if (score < mushroomScore) mushroomScore = score;
     });
     if (mushroomScore < 99) {
-      hits.push({ kind: "mushroom", name: species.name, label: species.label[lang], family: species.family, score: mushroomScore + 3 });
+      hits.push({ kind: "mushroom", name: species.name, label: speciesVernacular(species, lang), family: species.family, score: mushroomScore + 3 });
     }
   });
   hits.sort(function (a, b) { return a.score - b.score; });
@@ -1033,8 +1033,7 @@ function resultsHtml(query, lang) {
   return hits.map(function (hit) {
     if (hit.kind === "mushroom") {
       var familySpoken = taxonLabel(hit.family, lang);
-      var raw = hit.label ? String(hit.label).trim() : "";
-      var spoken = raw ? displayName(raw, "", lang) : "";
+      var spoken = hit.label;
       return (
         '<a class="result" href="' + href("/mushroom/" + encodeURIComponent(hit.name), lang) + '">' +
           "<span>" +
@@ -2291,5 +2290,6 @@ export {
   listSpecies,
   countLabel,
   recordsLabel,
+  resultsHtml,
   start
 };

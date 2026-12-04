@@ -770,6 +770,9 @@ export const LISTS = [
         "name": "Boletus reticulatus"
       },
       {
+        "name": "Butyriboletus appendiculatus"
+      },
+      {
         "name": "Calocybe gambosa"
       },
       {
@@ -830,6 +833,9 @@ export const LISTS = [
         "name": "Morchella esculenta"
       },
       {
+        "name": "Pleurotus eryngii"
+      },
+      {
         "name": "Pleurotus ostreatus"
       },
       {
@@ -837,6 +843,9 @@ export const LISTS = [
       },
       {
         "name": "Russula cyanoxantha"
+      },
+      {
+        "name": "Russula vesca"
       },
       {
         "name": "Russula virescens"

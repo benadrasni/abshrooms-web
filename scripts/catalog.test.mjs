@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { COPY, LANGS, CATALOG as siteCatalog, countLabel, parse, recordsLabel, viewModel } from '../catalog.js';
+import { COPY, LANGS, CATALOG as siteCatalog, countLabel, parse, recordsLabel, resultsHtml, viewModel } from '../catalog.js';
 import { EN_GB, prefersBritishEnglish } from '../copy.js';
 import { CATALOG } from '../species.js';
 
@@ -589,4 +589,33 @@ test('a bad percent-encoding is the missing page, including lists', () => {
   assert.equal(parse('/list/deadly-poisonous/').key, 'deadly-poisonous');
   assert.equal(parse('/mushroom/Boletus%20edulis/').key, 'Boletus edulis');
   assert.equal(parse('/mushroom/Boletus_edulis/').key, 'Boletus edulis');
+});
+
+test('every species edibility has a localized label, including unknown', () => {
+  for (const species of CATALOG) {
+    for (const { code } of LANGS) {
+      assert.equal(typeof COPY[code][species.edibility], 'string', `${species.name} ${code}.${species.edibility}`);
+      assert.ok(COPY[code][species.edibility].trim(), `${species.name} ${code}.${species.edibility}`);
+    }
+  }
+  for (const name of ['Melanoleuca friesii', 'Amanita flavoconia', 'Leratiomyces percevalii']) {
+    const en = viewModel({ lang: 'en', view: 'mushroom', key: name, search: '' });
+    assert.match(en.html, /<div class="fact"><div class="k">Edibility<\/div><div class="v">Unknown<\/div><\/div>/, name);
+    const sk = viewModel({ lang: 'sk', view: 'mushroom', key: name, search: '' });
+    assert.match(sk.html, /<div class="fact"><div class="k">Jedlosť<\/div><div class="v">Neznáma<\/div><\/div>/, name);
+  }
+});
+
+test('search shows only the Latin name when the stored label repeats it', () => {
+  const italian = resultsHtml('Galerina marginata', 'it');
+  assert.match(italian, /<b class="latin">Galerina marginata<\/b>/);
+  assert.doesNotMatch(italian, /galerina marginata/);
+  assert.doesNotMatch(italian, /<b>Galerina marginata<\/b>/);
+
+  const slovak = resultsHtml('Hericium americanum', 'sk');
+  assert.match(slovak, /<b class="latin">Hericium americanum<\/b>/);
+  assert.doesNotMatch(slovak, /hericium americanum/);
+
+  const english = resultsHtml('Amanita phalloides', 'en');
+  assert.match(english, /<b>death cap<\/b> <span class="latin">Amanita phalloides<\/span>/);
 });
