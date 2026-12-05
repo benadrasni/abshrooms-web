@@ -309643,5 +309643,1043 @@ export const CATALOG = [
   "reserved": false,
   "id": 309,
   "citation": "Syst. mycol. (Lundae) 3(1): 16 (1829)"
+},
+{
+  "name": "Lycoperdon excipuliforme",
+  "author": "(Scop.) Pers.",
+  "family": "Lycoperdaceae",
+  "genus": "Lycoperdon",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Lycoperdaceae",
+    "Lycoperdon"
+  ],
+  "summary": [
+    "Agaricales",
+    "Lycoperdaceae",
+    "Lycoperdon"
+  ],
+  "edibility": "edible",
+  "hymenium": "gleba",
+  "where": [
+    "ground",
+    "grass"
+  ],
+  "color": [
+    "white",
+    "brown"
+  ],
+  "capFrom": 3.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 15.0,
+  "stipeThickFrom": 2.0,
+  "stipeThickTo": 5.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "pýchavka palicovitá",
+    "da": "højstokket støvbold",
+    "de": "Beutel-Stäubling",
+    "en": "pestle puffball",
+    "et": "sihvakas murumuna",
+    "fi": "nuijakuukunen",
+    "hu": "változékony pöfeteg",
+    "ja": "セイタカノウタケ",
+    "lt": "ilgasis kukurdvelkis",
+    "lv": "kātainais pūpēdis",
+    "nl": "plooivoetstuifzwam",
+    "no": "stilkrøyksopp",
+    "pl": "purchawka workowata",
+    "ro": "ghioaga iepurilor",
+    "ru": "головач продолговатый",
+    "sk": "rozpadavec stopkatý",
+    "sl": "visoka prašnica",
+    "sr": "врећаста пухара",
+    "sv": "långfotad röksvamp",
+    "uk": "головач довгастий",
+    "zh": "長柄馬勃"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Beutelstäubling",
+      "Sackbovist",
+      "Beutelbovist"
+    ],
+    "en": [
+      "long-stemmed puffball"
+    ],
+    "es": [],
+    "et": [
+      "sihvakas murukarikas"
+    ],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "ilgasis pumpotaukšlis"
+    ],
+    "lv": [
+      "kātainais zaķpūpēdis"
+    ],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "purchawka fiolowata",
+      "czasznica workowata"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "дождевик удлинённый"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "長柄禿馬勃"
+    ]
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=223280",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=223280",
+      "https://api.gbif.org/v1/species/5243279",
+      "https://www.wikidata.org/wiki/Q851354",
+      "https://www.inaturalist.org/taxa/154675",
+      "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=931915",
+      "https://en.wikipedia.org/wiki/Lycoperdon_excipuliforme",
+      "https://de.wikipedia.org/wiki/Beutel-St%C3%A4ubling",
+      "https://botany.cz/cs/lycoperdon-excipuliforme/",
+      "https://www.myko.cz/myko-atlas/Lycoperdon-excipuliforme/",
+      "https://www.first-nature.com/fungi/lycoperdon-excipuliforme.php",
+      "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+      "https://mycoscouter.coolblog.jp/daikinrin/Pages/Utraria_excipuliformis_197011.html",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://botany.cz/cs/lycoperdon-excipuliforme/",
+      "https://www.myko.cz/myko-atlas/Lycoperdon-excipuliforme/",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "da": [
+      "https://www.gbif.org/species/5243279"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Beutel-St%C3%A4ubling",
+      "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Sihvakas_murumuna",
+      "https://www.wikidata.org/wiki/Q851354"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Nuijakuukunen",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/V%C3%A1ltoz%C3%A9kony_p%C3%B6feteg",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://mycoscouter.coolblog.jp/daikinrin/Pages/Utraria_excipuliformis_197011.html",
+      "https://i-zukan.jp/category/ka?category_id=479&order=0&page=6&per=50"
+    ],
+    "ko": [],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Ilgasis_kukurdvelkis",
+      "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+      "https://www.wikidata.org/wiki/Q851354"
+    ],
+    "lv": [
+      "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Plooivoetstuifzwam",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "no": [
+      "https://www.wikidata.org/wiki/Q851354",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Purchawka_workowata",
+      "https://www.wikidata.org/wiki/Q851354"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Lycoperdon_excipuliforme",
+      "https://www.wikidata.org/wiki/Q851354"
+    ],
+    "ru": [
+      "https://www.gbif.org/species/5243279",
+      "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=931915",
+      "https://www.gbif.org/species/5243279",
+      "https://botany.cz/cs/lycoperdon-excipuliforme/"
+    ],
+    "sl": [
+      "https://www.gbif.org/species/5243279"
+    ],
+    "sr": [
+      "https://sr.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D1%9B%D0%B0%D1%81%D1%82%D0%B0_%D0%BF%D1%83%D1%85%D0%B0%D1%80%D0%B0",
+      "https://www.wikidata.org/wiki/Q851354"
+    ],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/L%C3%A5ngfotad_r%C3%B6ksvamp",
+      "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0%D1%87_%D0%B4%D0%BE%D0%B2%D0%B3%D0%B0%D1%81%D1%82%D0%B8%D0%B9",
+      "https://www.gbif.org/species/5243279"
+    ],
+    "zh": [
+      "https://www.wikidata.org/wiki/Q851354",
+      "https://www.gbif.org/species/5243279"
+    ]
+  },
+  "added": "2026-12-05",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/53890098/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/332940024/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_3.webp",
+      "author": "Bartosz Czołczyński",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/328125810/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_4.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/333346484/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_5.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/352161176/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Lycoperdon_excipuliforme_adrian_supplied.jpeg (from ~/Downloads/Lycoperdon excipuliforme.jpeg, modified 09:11 CT 2026-12-05), 896×1200 RGB JPEG, SHA-256 695903a3c7b108571385551ff6cdc3cf0792ae3c3f21a88b7dc7b6be3be54be3, not regenerated or edited. A numeric ink read puts all artwork at source x 57–840 and the 'Gemini' signature near x 725–780, y about 1100–1120, inside the kept area x 48–848, so the standard centred 48 px side trim clips neither art nor signature (9 px clear left, 8 px right; a two-pixel paper speck at x 893–894 is outside the art and trimmed). The source is trimmed 48 px left and right (800×1200, exactly 2:3), enlarged uniformly 2× (Lanczos) to 1600×2400 and 400×600, and laid on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (SHA-256 5e6204c8d86cc084b67bd060f91306198707522602e86479f66d43995440eaa3)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_1.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53890098/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/332940024/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_3.webp",
+      "author": "Bartosz Czołczyński",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/328125810/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_4.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/333346484/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Lycoperdaceae/Lycoperdon_excipuliforme/Lycoperdon_excipuliforme_5.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/352161176/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر نفّاخ كبير من الغابات والفُسَح، على شكل يد الهاون: رأس مستدير فوق قاعدة عقيمة طويلة وسميكة تشبه الساق. الأجسام الثمرية الفتية بيضاء ومغطاة بأشواك ناعمة دقيقة وحبيبات. ومع التقدم في العمر تصبح مغرة إلى بنية، ويتمزق الرأس ويتفتت ليطلق أبواغًا بنية زيتونية، وتبقى القاعدة الفارغة قائمة لأشهر. ينمو على الأرض في الغابات الصنوبرية وعريضة الأوراق وعلى أطراف الغابات وفي المروج، وهو منتشر في أوروبا وفي كامل المنطقة المعتدلة الشمالية.",
+      "cap": "لا توجد قبعة حقيقية. الرأس الخصب مستدير إلى مسطح قليلًا، عرضه ٣–١٠ سم، ويقع في أعلى القاعدة العقيمة؛ ويبلغ ارتفاع الجسم الثمري كله ٨–٢٠ سم، ونادرًا حتى ٢٥ سم. يكون في صغره أبيض إلى كريمي ومغطى بأشواك ناعمة مدببة وحبيبات أصغر، تُمسح بسهولة وتترك سطحًا أملس غير لامع بلا شبكة من الندوب. ثم يصبح مغريًا أو بنيًا مصفرًا أو بنيًا فاتحًا. وعند النضج يتمزق أعلى الرأس بشكل غير منتظم وينفصل الجدار العلوي الرقيق قطعًا.",
+      "hymenium": "النسيج الخصب هو غليبة تملأ الرأس. تكون بيضاء متماسكة في الصغر، ثم تصفرّ وتصبح زيتونية، وتلين وتتحول إلى كتلة أبواغ مسحوقية بنية زيتونية إلى بنية داكنة ممزوجة بخيوط. لا توجد صفائح ولا أنابيب.",
+      "stipe": "القاعدة العقيمة قاعدة سميكة تشبه الساق وليست ساقًا حقيقية، طولها ٥–١٥ سم وسمكها ٢–٥ سم، أي نحو نصف عرض الرأس. وهي أسطوانية أو تضيق قليلًا نحو الأرض، وكثيرًا ما تكون مجعدة أو مطوية في أعلاها وأسفلها. تكون بيضاء بأشواك صغيرة في البداية، ثم مغرة إلى بنية، ملساء وجلدية. وداخلها إسفنجي مقسم إلى حجيرات دقيقة. وبعد تفتت الرأس تبقى قائمة كساق فارغة ممزقة على شكل كأس طوال الشتاء وحتى الصيف التالي. وتثبتها في التربة حبال تشبه الجذور.",
+      "flesh": "الغليبة الفتية بيضاء ناصعة ومتماسكة؛ والقاعدة العقيمة بيضاء إسفنجية ثم تصبح بنية لاحقًا. الرائحة والطعم معتدلان وغير مميزين.",
+      "sporePrint": "كتلة الأبواغ بنية زيتونية إلى بنية. الأبواغ كروية، ٣٫٥–٥٫٥ ميكرومتر، وثؤلولية بوضوح.",
+      "habitat": "رمّي التغذية. ينمو منفردًا أو في مجموعات صغيرة على التربة في الغابات الصنوبرية وعريضة الأوراق والمختلطة، خاصة على الأطراف وفي الفسح وعلى جوانب الممرات، وكذلك في الحدائق والمراعي والأراضي الرملية والمروج قصيرة العشب. يثمر من يوليو إلى نوفمبر، ومعظم السجلات في سبتمبر وأكتوبر؛ ويمكن العثور على القواعد العقيمة القديمة طوال العام.",
+      "uses": "صالح للأكل في صغره فقط، عندما يكون داخله أبيض ناصعًا ومتماسكًا بالكامل؛ وعندما تصفرّ الغليبة أو تصبح زيتونية لا يؤكل. وعادة تُزال القشرة الخارجية. اقطع كل جسم ثمري طوليًا قبل الاستعمال: فالأمانيت القاتل الفتي الذي ما زال في بيضته يُظهر في داخله حدود قبعة وصفائح وساق، وفطر Scleroderma يكون داكنًا ومرخّمًا من الداخل.",
+      "confusion": "نوع Lycoperdon perlatum أصغر، عرضه ١٫٥–٧ سم، وقاعدته أقصر، وأشواكه المخروطية تترك عند مسحها شبكة من الندوب المستديرة. ونوع Calvatia gigantea أكبر بكثير، مستدير وأملس، بلا قاعدة تشبه الساق. أما Scleroderma citrinum فله قشرة سميكة صلبة حرشفية مصفرة وداخل متماسك أسود أرجواني، وهو سام. وقد يبدو Amanita phalloides الفتي في طور البيضة كفطر نفّاخ أبيض صغير، لكن المقطع الطولي يُظهر قبعة وصفائح وساقًا.",
+      "notes": "حجم القبعة المخزّن هو عرض الرأس الخصب، ٣–١٠ سم، وحجم الساق يخص القاعدة العقيمة. تتراوح الارتفاعات المنشورة بين نحو ٥ و٢٥ سم. تقع معظم السجلات الأوروبية بين أغسطس ونوفمبر، مع ذروة في أكتوبر. صالح للأكل في صغره فقط وعندما يكون أبيض من الداخل.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Голяма пърхутка на горите и поляните с форма на чукало: закръглена глава върху висока, дебела, подобна на пънче стерилна основа. Младите плодни тела са бели и покрити с фини меки шипчета и зрънца. С възрастта стават охрени до кафяви, главата се разкъсва и разпада и освобождава маслиненокафяви спори, а празната основа остава с месеци. Расте по земята в иглолистни и широколистни гори, по горски окрайнини и в ливади и е разпространена в Европа и в цялата северна умерена зона.",
+      "cap": "Истинска шапка няма. Плодната глава е закръглена до леко сплескана, широка 3–10 cm, и стои на върха на стерилната основа; цялото плодно тяло е високо 8–20 cm, рядко до 25 cm. Млада, тя е бяла до кремава и покрита с меки остри шипчета и по-дребни зрънца, които лесно се изтриват и оставят гладка матова повърхност без мрежа от белези. След това става охрена, жълтеникавокафява или светлокафява. При узряване върхът на главата се разкъсва неправилно, а тънката горна стена се откъсва на парчета.",
+      "hymenium": "Плодната тъкан е глеба, която изпълва главата. Млада, тя е бяла и плътна, после пожълтява и става маслинена, омеква и се превръща в маслиненокафява до тъмнокафява прахообразна спорова маса, примесена с нишки. Ламели и тръбички няма.",
+      "stipe": "Стерилната основа е дебела, подобна на пънче поставка, а не истинско пънче, дълга 5–15 cm и дебела 2–5 cm, около два пъти по-тясна от главата. Тя е цилиндрична или леко стеснена към земята и често набръчкана или нагъната горе и долу. Отначало е бяла с дребни шипчета, по-късно охрена до кафява, гладка и кожеста. Отвътре е гъбеста и ситно камерна. След като главата се разпадне, остава изправена като празно, разкъсано, чашовидно пънче през цялата зима до следващото лято. Към почвата я прикрепват подобни на корени шнурове.",
+      "flesh": "Младата глеба е чисто бяла и плътна; стерилната основа е бяла и гъбеста и по-късно покафенява. Мирисът и вкусът са меки и неизразени.",
+      "sporePrint": "Споровата маса е маслиненокафява до кафява. Спорите са кълбовидни, 3,5–5,5 µm, ясно брадавичести.",
+      "habitat": "Сапротроф. Расте единично или на малки групи върху почвата в иглолистни, широколистни и смесени гори, особено по окрайнини, поляни и край пътеки, както и в паркове, пасища, песъчливи пустеещи земи и ниски тревни площи. Плодни тела се появяват от юли до ноември, като повечето находки са през септември и октомври; стари стерилни основи могат да се намерят през цялата година.",
+      "uses": "Ядлива само млада, докато отвътре е изцяло чисто бяла и плътна; когато глебата пожълтее или стане маслинена, вече не се яде. Външната кожица обикновено се отстранява. Преди употреба разрязвайте всяко плодно тяло по дължина: млада смъртоносна мухоморка, още в яйцето, показва отвътре очертанията на шапка, ламели и пънче, а лъжливият трюфел е тъмен и мраморен отвътре.",
+      "confusion": "Зърнестата пърхутка (Lycoperdon perlatum) е по-малка, широка 1,5–7 cm, с по-къса основа, а конусовидните ѝ шипчета при изтриване оставят мрежа от кръгли белези. Гигантската пърхутка (Calvatia gigantea) е много по-голяма, кръгла и гладка, без подобна на пънче основа. Лъжливият трюфел (Scleroderma citrinum) има дебела, твърда, люспеста жълтеникава обвивка и плътна пурпурночерна вътрешност и е отровен. Млада зелена мухоморка (Amanita phalloides) в стадий на яйце може да прилича на малка бяла пърхутка, но надлъжният разрез показва шапка, ламели и пънче.",
+      "notes": "Записаният размер на шапката е ширината на плодната глава, 3–10 cm, а размерът на пънчето се отнася до стерилната основа. Публикуваните височини са от около 5 до 25 cm. Повечето европейски находки са между август и ноември, с връх през октомври. Ядлива само млада и бяла отвътре.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Velká pýchavka lesů a pasek ve tvaru tloučku: kulovitá hlava na vysoké, silné, třeňovité sterilní bázi. Mladé plodnice jsou bílé a pokryté jemnými měkkými ostny a zrníčky. Stárnutím okrovatějí až hnědnou, hlava se roztrhne a rozpadne a uvolní olivově hnědé výtrusy a prázdná báze vydrží celé měsíce. Roste na zemi v jehličnatých i listnatých lesích, na okrajích lesů a v travinách a je rozšířená v Evropě a v celém mírném pásu severní polokoule.",
+      "cap": "Pravý klobouk chybí. Plodná hlava je kulovitá až mírně zploštělá, 3–10 cm široká a sedí na vrcholu sterilní báze; celá plodnice je 8–20 cm vysoká, vzácně až 25 cm. Zamlada je bílá až krémová a pokrytá měkkými špičatými ostny a drobnějšími zrníčky, které snadno opadávají a zanechávají hladký matný povrch bez síťky jizviček. Potom okrovatí, žlutohnědne nebo světle hnědne. V dospělosti se vrchol hlavy nepravidelně roztrhne a tenká horní stěna se odlupuje po kusech.",
+      "hymenium": "Plodné pletivo je gleba, která vyplňuje hlavu. Zamlada je bílá a pevná, potom žloutne a olivovatí, měkne a mění se v olivově hnědou až tmavě hnědou práškovitou výtrusnou hmotu promísenou vlákny. Lupeny ani rourky nemá.",
+      "stipe": "Sterilní báze je silný třeňovitý podstavec, ne pravý třeň, 5–15 cm dlouhý a 2–5 cm tlustý, asi o polovinu užší než hlava. Je válcovitá nebo k zemi mírně zúžená, nahoře a dole často vrásčitá nebo zprohýbaná. Zprvu je bílá s drobnými ostny, později okrová až hnědá, hladká a kožovitá. Uvnitř je houbovitá a jemně komůrkatá. Po rozpadu hlavy zůstává jako prázdná, otrhaná, pohárkovitá noha přes zimu až do dalšího léta. K půdě ji poutají kořínkovité provazce.",
+      "flesh": "Mladá gleba je čistě bílá a pevná; sterilní báze je bílá a houbovitá, později hnědne. Vůně a chuť jsou mírné a nevýrazné.",
+      "sporePrint": "Výtrusná hmota je olivově hnědá až hnědá. Výtrusy jsou kulovité, 3,5–5,5 µm velké a zřetelně bradavčité.",
+      "habitat": "Saprotrof. Roste jednotlivě nebo v malých skupinách na půdě v jehličnatých, listnatých i smíšených lesích, hlavně na okrajích, pasekách a podél cest, a také v parcích, na pastvinách, písčitých vřesovištích a v nízkých travinách. Plodnice tvoří od července do listopadu, nejvíce nálezů je v září a říjnu; staré sterilní báze lze najít po celý rok.",
+      "uses": "Jedlá pouze zamlada, dokud je uvnitř celá čistě bílá a pevná; jakmile gleba zežloutne nebo zolivovatí, už se nejí. Vnější slupka se obvykle odstraňuje. Každou plodnici před použitím podélně rozřízněte: mladá smrtelně jedovatá muchomůrka ještě ve vajíčku ukazuje uvnitř obrys klobouku, lupenů a třeně a pestřec je uvnitř tmavý a mramorovaný.",
+      "confusion": "Pýchavka obecná (Lycoperdon perlatum) je menší, 1,5–7 cm široká, s kratší bází a její kuželovité ostny po setření zanechávají síťku kulatých jizviček. Pýchavka obrovská (Calvatia gigantea) je mnohem větší, kulatá a hladká, bez třeňovité báze. Pestřec obecný (Scleroderma citrinum) má tlustou, tvrdou, šupinatou nažloutlou slupku a pevné nachově černé nitro a je jedovatý. Mladá muchomůrka zelená (Amanita phalloides) ve stadiu vajíčka může vypadat jako malá bílá pýchavka, ale podélný řez ukáže klobouk, lupeny a třeň.",
+      "notes": "Uložená velikost klobouku je šířka plodné hlavy, 3–10 cm, a velikost třeně odpovídá sterilní bázi. Publikované výšky se pohybují zhruba od 5 do 25 cm. Většina evropských nálezů spadá do období od srpna do listopadu s vrcholem v říjnu. Jedlá jen zamlada a uvnitř bílá.",
+      "names": [],
+      "sourceUrls": [
+        "https://botany.cz/cs/lycoperdon-excipuliforme/",
+        "https://www.myko.cz/myko-atlas/Lycoperdon-excipuliforme/",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "pýchavka palicovitá"
+    },
+    "da": {
+      "description": "En stor støvbold fra skove og lysninger, formet som en morterstøder: et rundt hoved på en høj, kraftig, stokagtig steril fod. Unge frugtlegemer er hvide og dækket af fine bløde pigge og korn. Med alderen bliver de okker til brune, hovedet revner og smuldrer bort og frigiver olivenbrune sporer, og den tomme fod står tilbage i månedsvis. Den vokser på jorden i nåle- og løvskove, i skovbryn og på græsarealer og er udbredt i Europa og i hele den nordlige tempererede zone.",
+      "cap": "Der er ingen egentlig hat. Det frugtbare hoved er rundt til let fladtrykt, 3–10 cm bredt, og sidder øverst på den sterile fod; hele frugtlegemet er 8–20 cm højt, sjældent op til 25 cm. Ung er det hvidt til cremefarvet og dækket af bløde spidse pigge og mindre korn, som let gnides af og efterlader en glat, mat overflade uden et net af ar. Derefter bliver det okker, lysegulbrunt eller lysebrunt. Ved modenhed revner toppen af hovedet uregelmæssigt, og den tynde øvre væg brækker af i stykker.",
+      "hymenium": "Det frugtbare væv er en gleba, som fylder hovedet. Den er hvid og fast som ung, bliver derefter gullig og oliven, bløder op og bliver til en olivenbrun til mørkebrun, pulveragtig sporemasse blandet med tråde. Der er hverken lameller eller rør.",
+      "stipe": "Den sterile fod er en kraftig, stokagtig sokkel, ikke en egentlig stok, 5–15 cm lang og 2–5 cm tyk, omtrent halvt så bred som hovedet. Den er cylindrisk eller let tilspidset mod jorden og ofte rynket eller foldet foroven og forneden. Først er den hvid med små pigge, senere okker til brun, glat og læderagtig. Indvendig er den svampet og fint kamret. Når hovedet er smuldret bort, står den tilbage som en tom, laset, bægerformet stok vinteren igennem og ind i næste sommer. Rodagtige strenge fæster den til jorden.",
+      "flesh": "Den unge gleba er rent hvid og fast; den sterile fod er hvid og svampet og bliver senere brun. Lugt og smag er milde og ikke markante.",
+      "sporePrint": "Sporemassen er olivenbrun til brun. Sporerne er kuglerunde, 3,5–5,5 µm og tydeligt vortede.",
+      "habitat": "Saprotrof. Den vokser enkeltvis eller i små grupper på jorden i nåle-, løv- og blandskove, især i bryn, lysninger og langs stier, og også i parker, på overdrev, sandede heder og kortgræssede arealer. Frugtlegemerne kommer fra juli til november, med flest fund i september og oktober; gamle sterile fødder kan findes hele året.",
+      "uses": "Kun spiselig som ung, mens det indre er rent hvidt og fast hele vejen igennem; når glebaen bliver gul eller oliven, spises den ikke længere. Yderhuden fjernes som regel. Skær hvert frugtlegeme over på langs før brug: en ung dødeligt giftig fluesvamp stadig i ægget viser indeni omridset af hat, lameller og stok, og en bruskbold er mørk og marmoreret indeni.",
+      "confusion": "Krystal-støvbold (Lycoperdon perlatum) er mindre, 1,5–7 cm bred, med kortere fod, og dens kegleformede pigge efterlader et net af runde ar, når de gnides af. Kæmpestøvbold (Calvatia gigantea) er meget større, rund og glat, uden stokagtig fod. Almindelig bruskbold (Scleroderma citrinum) har en tyk, hård, skællet gullig skal og et fast purpursort indre og er giftig. En ung grøn fluesvamp (Amanita phalloides) i ægstadiet kan ligne en lille hvid støvbold, men et snit på langs viser hat, lameller og stok.",
+      "notes": "Den gemte hatstørrelse er bredden af det frugtbare hoved, 3–10 cm, og stokstørrelsen gælder den sterile fod. Offentliggjorte højder går fra omkring 5 til 25 cm. De fleste europæiske fund ligger mellem august og november med et højdepunkt i oktober. Kun spiselig som ung og hvid indeni.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "højstokket støvbold"
+    },
+    "de": {
+      "description": "Ein großer Stäubling von Wäldern und Lichtungen in Form eines Stößels: ein rundlicher Kopf auf einer hohen, kräftigen, stielartigen sterilen Basis. Junge Fruchtkörper sind weiß und mit feinen weichen Stacheln und Körnchen bedeckt. Mit dem Alter werden sie ocker bis braun, der Kopf reißt auf und zerfällt und gibt olivbraune Sporen frei, und die leere Basis bleibt monatelang stehen. Er wächst am Boden in Nadel- und Laubwäldern, an Waldrändern und im Grasland und ist in Europa und in der ganzen nördlichen gemäßigten Zone verbreitet.",
+      "cap": "Ein echter Hut fehlt. Der fertile Kopf ist rundlich bis leicht abgeflacht, 3–10 cm breit und sitzt auf der sterilen Basis; der ganze Fruchtkörper ist 8–20 cm hoch, selten bis 25 cm. Jung ist er weiß bis cremefarben und mit weichen spitzen Stacheln und kleineren Körnchen bedeckt, die sich leicht abreiben lassen und eine glatte, matte Oberfläche ohne Narbennetz hinterlassen. Danach wird er ocker, lederfarben oder hellbraun. Bei der Reife reißt der Scheitel des Kopfes unregelmäßig auf, und die dünne obere Wand bricht stückweise ab.",
+      "hymenium": "Das fertile Gewebe ist eine Gleba, die den Kopf ausfüllt. Sie ist jung weiß und fest, wird dann gelblich und oliv, erweicht und wird zu einer olivbraunen bis dunkelbraunen, pulverigen, mit Fasern durchsetzten Sporenmasse. Lamellen und Röhren fehlen.",
+      "stipe": "Die sterile Basis ist ein kräftiger, stielartiger Sockel, kein echter Stiel, 5–15 cm lang und 2–5 cm dick, etwa halb so breit wie der Kopf. Sie ist zylindrisch oder zum Boden hin leicht verjüngt und oben und unten oft runzelig oder gefaltet. Anfangs ist sie weiß mit kleinen Stacheln, später ocker bis braun, glatt und lederig. Innen ist sie schwammig und fein gekammert. Nach dem Zerfall des Kopfes bleibt sie als leerer, zerrissener, becherförmiger Stiel über den Winter bis in den nächsten Sommer stehen. Wurzelartige Stränge verankern sie im Boden.",
+      "flesh": "Die junge Gleba ist rein weiß und fest; die sterile Basis ist weiß und schwammig und wird später braun. Geruch und Geschmack sind mild und unauffällig.",
+      "sporePrint": "Die Sporenmasse ist olivbraun bis braun. Die Sporen sind kugelig, 3,5–5,5 µm groß und deutlich warzig.",
+      "habitat": "Saprobiont. Er wächst einzeln oder in kleinen Gruppen auf dem Boden in Nadel-, Laub- und Mischwäldern, besonders an Rändern, auf Lichtungen und an Wegen, sowie in Parks, auf Weiden, sandigen Heiden und in kurzrasigem Grasland. Fruchtkörper erscheinen von Juli bis November, die meisten Funde liegen im September und Oktober; alte sterile Basen findet man das ganze Jahr.",
+      "uses": "Nur jung essbar, solange das Innere durchgehend rein weiß und fest ist; sobald die Gleba gelb oder oliv wird, wird er nicht mehr gegessen. Die Außenhaut wird meist entfernt. Jeden Fruchtkörper vor der Verwendung längs durchschneiden: Ein junger tödlich giftiger Knollenblätterpilz im Ei zeigt innen die Umrisse von Hut, Lamellen und Stiel, und ein Kartoffelbovist ist innen dunkel und marmoriert.",
+      "confusion": "Der Flaschen-Stäubling (Lycoperdon perlatum) ist kleiner, 1,5–7 cm breit, mit kürzerer Basis, und seine kegelförmigen Stacheln hinterlassen beim Abreiben ein Netz runder Narben. Der Riesenbovist (Calvatia gigantea) ist viel größer, rund und glatt, ohne stielartige Basis. Der Dickschalige Kartoffelbovist (Scleroderma citrinum) hat eine dicke, harte, schuppige gelbliche Hülle und ein festes purpurschwarzes Inneres und ist giftig. Ein junger Grüner Knollenblätterpilz (Amanita phalloides) im Eistadium kann wie ein kleiner weißer Stäubling aussehen, doch ein Längsschnitt zeigt Hut, Lamellen und Stiel.",
+      "notes": "Die gespeicherte Hutgröße ist die Breite des fertilen Kopfes, 3–10 cm, und die Stielgröße bezieht sich auf die sterile Basis. Veröffentlichte Höhen reichen von etwa 5 bis 25 cm. Die meisten europäischen Funde liegen zwischen August und November mit einem Höhepunkt im Oktober. Nur jung und innen weiß essbar.",
+      "names": [
+        "Beutelstäubling",
+        "Sackbovist",
+        "Beutelbovist"
+      ],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Beutel-St%C3%A4ubling",
+        "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "Beutel-Stäubling"
+    },
+    "en": {
+      "description": "A large puffball of woods and clearings, shaped like a pestle: a rounded head on a tall, stout, stem-like sterile base. Young fruit bodies are white and covered in fine soft spines and granules. With age they turn ochre to brown, the head tears open and crumbles away to release olive-brown spores, and the empty base persists for months. It grows on the ground in coniferous and broadleaf woods, at woodland edges and in grassland, and is widespread in Europe and across the northern temperate zone.",
+      "cap": "There is no true cap. The fertile head is rounded to slightly flattened, 3–10 cm across, and sits on top of the sterile base; the whole fruit body is 8–20 cm tall, rarely up to 25 cm. When young it is white to cream and covered in soft pointed spines and smaller granules, which rub off easily and leave a smooth, matt surface without a net of scars. It then turns ochre, buff or pale brown. At maturity the top of the head tears open irregularly and the thin upper wall breaks away in pieces.",
+      "hymenium": "The fertile tissue is a gleba that fills the head. It is white and firm when young, then turns yellowish and olive, softens and becomes an olive-brown to dark brown powdery spore mass mixed with threads. There are no gills and no pores.",
+      "stipe": "The sterile base is a stout, stem-like pedestal, not a true stipe, 5–15 cm long and 2–5 cm thick, about half as wide as the head. It is parallel-sided or slightly narrowed toward the ground and often wrinkled or folded near the top and the bottom. It is white with small spines at first, later ochre to brown, smooth and leathery. Inside it is spongy and finely chambered. After the head has crumbled away it stands as an empty, ragged, cup-like stalk through the winter and into the next summer. Root-like cords attach it to the soil.",
+      "flesh": "The young gleba is pure white and firm; the sterile base is white and spongy and later turns brown. The smell and taste are mild and not distinctive.",
+      "sporePrint": "The spore mass is olive-brown to brown. The spores are globose, 3.5–5.5 µm across and distinctly warted.",
+      "habitat": "Saprotrophic. It grows singly or in small groups on soil in coniferous, broadleaf and mixed woods, especially at edges, in clearings and along paths, and also in parks, pastures, sandy heaths and short grassland. It fruits from July to November, with most records in September and October; old sterile bases can be found all year.",
+      "uses": "Edible only while young, when the inside is pure white and firm throughout; once the gleba turns yellow or olive it is no longer eaten. The outer skin is usually removed. Cut every fruit body lengthwise before use: a young deadly Amanita still in its egg shows the outline of a cap, gills and stem inside, and an earthball is dark and marbled inside.",
+      "confusion": "Lycoperdon perlatum is smaller, 1.5–7 cm across, with a shorter base, and its cone-shaped spines leave a net of round scars when rubbed off. Calvatia gigantea is much larger, round and smooth, with no stem-like base. Scleroderma citrinum has a thick, hard, scaly yellowish rind and a firm purplish-black inside, and it is poisonous. Young Amanita phalloides in the egg stage can look like a small white puffball, but a lengthwise cut shows a cap, gills and stem.",
+      "notes": "The stored cap size is the width of the fertile head, 3–10 cm, and the stipe size is the sterile base. Published heights range from about 5 to 25 cm. Most European records fall between August and November, with a peak in October. Edible only when young and white inside.",
+      "names": [
+        "long-stemmed puffball"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=223280",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=223280",
+        "https://api.gbif.org/v1/species/5243279",
+        "https://www.wikidata.org/wiki/Q851354",
+        "https://www.inaturalist.org/taxa/154675",
+        "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=931915",
+        "https://en.wikipedia.org/wiki/Lycoperdon_excipuliforme",
+        "https://de.wikipedia.org/wiki/Beutel-St%C3%A4ubling",
+        "https://botany.cz/cs/lycoperdon-excipuliforme/",
+        "https://www.myko.cz/myko-atlas/Lycoperdon-excipuliforme/",
+        "https://www.first-nature.com/fungi/lycoperdon-excipuliforme.php",
+        "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+        "https://mycoscouter.coolblog.jp/daikinrin/Pages/Utraria_excipuliformis_197011.html",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "pestle puffball"
+    },
+    "es": {
+      "description": "Un gran pedo de lobo de bosques y claros con forma de mano de mortero: una cabeza redondeada sobre una base estéril alta, gruesa y parecida a un pie. Los ejemplares jóvenes son blancos y están cubiertos de finas espinas blandas y gránulos. Con la edad se vuelven ocres o pardos, la cabeza se rasga y se desmorona para liberar esporas pardo oliváceas, y la base vacía persiste durante meses. Crece en el suelo de bosques de coníferas y de frondosas, en bordes de bosque y en prados, y está extendido por Europa y por toda la zona templada del norte.",
+      "cap": "No tiene un sombrero verdadero. La cabeza fértil es redondeada o algo aplanada, de 3–10 cm de ancho, y se asienta sobre la base estéril; el carpóforo entero mide 8–20 cm de alto, rara vez hasta 25 cm. De joven es blanco o crema y está cubierto de espinas blandas y puntiagudas y de gránulos más pequeños, que se desprenden con facilidad y dejan una superficie lisa y mate sin red de cicatrices. Después se vuelve ocre, ante o pardo claro. En la madurez, la parte superior de la cabeza se rasga de forma irregular y la delgada pared superior se desprende a trozos.",
+      "hymenium": "El tejido fértil es una gleba que llena la cabeza. De joven es blanca y firme; luego se vuelve amarillenta y olivácea, se ablanda y se convierte en una masa de esporas pulverulenta, de pardo oliváceo a pardo oscuro, mezclada con filamentos. No tiene láminas ni tubos.",
+      "stipe": "La base estéril es un pedestal grueso parecido a un pie, no un pie verdadero, de 5–15 cm de largo y 2–5 cm de grosor, aproximadamente la mitad de ancho que la cabeza. Es cilíndrica o algo estrechada hacia el suelo y a menudo arrugada o plegada arriba y abajo. Al principio es blanca con pequeñas espinas y después ocre o parda, lisa y correosa. Por dentro es esponjosa y finamente tabicada. Cuando la cabeza se ha desmoronado, queda en pie como un pie vacío, desgarrado y en forma de copa durante todo el invierno y hasta el verano siguiente. Unos cordones parecidos a raíces la fijan al suelo.",
+      "flesh": "La gleba joven es de un blanco puro y firme; la base estéril es blanca y esponjosa y más tarde se vuelve parda. El olor y el sabor son suaves y poco destacables.",
+      "sporePrint": "La masa de esporas es de pardo oliváceo a parda. Las esporas son globosas, de 3,5–5,5 µm, y claramente verrugosas.",
+      "habitat": "Saprótrofo. Crece solo o en pequeños grupos sobre el suelo en bosques de coníferas, de frondosas y mixtos, sobre todo en bordes, claros y junto a caminos, y también en parques, pastos, brezales arenosos y prados de hierba corta. Fructifica de julio a noviembre, con la mayoría de los registros en septiembre y octubre; las bases estériles viejas se encuentran todo el año.",
+      "uses": "Comestible solo de joven, cuando el interior es de un blanco puro y firme en su totalidad; cuando la gleba amarillea o se vuelve olivácea ya no se consume. La piel exterior suele retirarse. Corte cada ejemplar a lo largo antes de usarlo: una amanita mortal joven todavía en su huevo muestra por dentro el contorno de un sombrero, láminas y pie, y un escleroderma es oscuro y jaspeado por dentro.",
+      "confusion": "El cuesco de lobo (Lycoperdon perlatum) es más pequeño, de 1,5–7 cm de ancho, con una base más corta, y sus espinas cónicas dejan una red de cicatrices redondas al frotarlas. El bejín gigante (Calvatia gigantea) es mucho mayor, redondo y liso, sin base parecida a un pie. La escleroderma amarilla (Scleroderma citrinum) tiene una corteza gruesa, dura, escamosa y amarillenta y un interior firme negro purpúreo, y es tóxica. Una cicuta verde (Amanita phalloides) joven en fase de huevo puede parecer un pequeño pedo de lobo blanco, pero un corte longitudinal muestra sombrero, láminas y pie.",
+      "notes": "El tamaño de sombrero guardado es la anchura de la cabeza fértil, 3–10 cm, y el tamaño del pie corresponde a la base estéril. Las alturas publicadas van de unos 5 a 25 cm. La mayoría de los registros europeos se sitúan entre agosto y noviembre, con un máximo en octubre. Comestible solo de joven y blanco por dentro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Metsade ja raiesmike suur murumuna, mis on uhmrinuia kujuline: ümar pea kõrge, jämeda, jalataolise steriilse alusosa otsas. Noored viljakehad on valged ja kaetud peente pehmete ogade ja teradega. Vananedes muutuvad nad ookerjaks kuni pruuniks, pea rebeneb ja pudeneb ning vabastab oliivpruunid eosed, tühi alusosa püsib aga kuid. Kasvab maas okas- ja lehtmetsades, metsaservadel ja rohumaadel ning on levinud Euroopas ja kogu põhjapoolkera parasvöötmes.",
+      "cap": "Päris kübarat ei ole. Viljakas pea on ümar kuni veidi lame, 3–10 cm lai, ja asub steriilse alusosa tipus; kogu viljakeha on 8–20 cm kõrge, harva kuni 25 cm. Noorelt on see valge kuni kreemjas ja kaetud pehmete teravate ogade ja väiksemate teradega, mis hõõruvad kergesti maha ja jätavad sileda, mati pinna ilma armivõrguta. Seejärel muutub see ookerjaks, kahvatukollakaspruuniks või helepruuniks. Küpsena rebeneb pea tipp ebakorrapäraselt ja õhuke ülemine sein murdub tükkidena ära.",
+      "hymenium": "Viljakas kude on pead täitev gleba. Noorelt on see valge ja tihke, siis kollakas ja oliivjas, pehmeneb ja muutub oliivpruuniks kuni tumepruuniks, niitidega segatud pulbriks eosmassiks. Eoslehti ega torukesi ei ole.",
+      "stipe": "Steriilne alusosa on jäme jalataoline alus, mitte päris jalg, 5–15 cm pikk ja 2–5 cm jäme, umbes poole kitsam kui pea. See on silindriline või maa poole veidi ahenev ning üla- ja alaosas sageli kortsus või voltis. Alguses on see valge väikeste ogadega, hiljem ookerjas kuni pruun, sile ja nahkjas. Seest on see käsnjas ja peenelt kambriline. Pärast pea pudenemist jääb see tühja, narmendava, karikataolise jalana püsima talve üle järgmise suveni. Juurtaolised nöörid kinnitavad selle mulda.",
+      "flesh": "Noor gleba on puhasvalge ja tihke; steriilne alusosa on valge ja käsnjas ning muutub hiljem pruuniks. Lõhn ja maitse on mahedad ega ole iseloomulikud.",
+      "sporePrint": "Eosmass on oliivpruun kuni pruun. Eosed on kerajad, 3,5–5,5 µm ja selgelt tüükalised.",
+      "habitat": "Saprotroof. Kasvab üksikult või väikeste rühmadena mullal okas-, leht- ja segametsades, eriti servadel, raiesmikel ja radade ääres, samuti parkides, karjamaadel, liivastel nõmmedel ja madalal rohumaal. Viljakehad ilmuvad juulist novembrini, enamik leide on septembris ja oktoobris; vanu steriilseid alusosi võib leida aasta läbi.",
+      "uses": "Söödav ainult noorelt, kui sisu on läbinisti puhasvalge ja tihke; kui gleba muutub kollaseks või oliivjaks, seda enam ei sööda. Väliskest eemaldatakse tavaliselt. Lõika iga viljakeha enne kasutamist pikuti pooleks: noore surmavalt mürgise kärbseseene munas on näha kübara, eoslehtede ja jala piirjooni ning murukera on seest tume ja marmorjas.",
+      "confusion": "Harilik murumuna (Lycoperdon perlatum) on väiksem, 1,5–7 cm lai, lühema alusosaga, ning tema koonusjad ogad jätavad maha hõõrudes ümarate armide võrgu. Hiidmuna (Calvatia gigantea) on palju suurem, ümar ja sile, ilma jalataolise alusosata. Harilik murukera (Scleroderma citrinum) on paksu, kõva, soomuselise kollaka koore ja tiheda lillakasmusta sisuga ning on mürgine. Noor roheline kärbseseen (Amanita phalloides) munastaadiumis võib meenutada väikest valget murumuna, kuid pikilõige näitab kübarat, eoslehti ja jalga.",
+      "notes": "Salvestatud kübara suurus on viljaka pea laius, 3–10 cm, ja jala suurus käib steriilse alusosa kohta. Avaldatud kõrgused on umbes 5–25 cm. Enamik Euroopa leide jääb augustist novembrini, tipuga oktoobris. Söödav ainult noorelt ja seest valgena.",
+      "names": [
+        "sihvakas murukarikas"
+      ],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Sihvakas_murumuna",
+        "https://www.wikidata.org/wiki/Q851354"
+      ],
+      "label": "sihvakas murumuna"
+    },
+    "fa": {
+      "description": "قارچ پفکی بزرگ جنگل‌ها و فضاهای باز، به شکل دسته‌ی هاون: سری گرد روی پایه‌ای سترون، بلند، ضخیم و ساقه‌مانند. اندام‌های باردهی جوان سفیدند و با خارهای نرم و ریز و دانه‌هایی پوشیده شده‌اند. با افزایش سن به رنگ اُخرایی تا قهوه‌ای درمی‌آیند، سر پاره می‌شود و فرو می‌ریزد و هاگ‌های قهوه‌ای زیتونی را آزاد می‌کند و پایه‌ی خالی ماه‌ها باقی می‌ماند. روی زمین در جنگل‌های سوزنی‌برگ و پهن‌برگ، در حاشیه‌ی جنگل‌ها و در چمنزارها می‌روید و در اروپا و سراسر منطقه‌ی معتدل شمالی گسترده است.",
+      "cap": "کلاهک واقعی ندارد. سرِ بارور گرد تا کمی پهن است، ۳–۱۰ سانتی‌متر پهنا دارد و بالای پایه‌ی سترون قرار می‌گیرد؛ کل اندام باردهی ۸–۲۰ سانتی‌متر و به‌ندرت تا ۲۵ سانتی‌متر بلندی دارد. در جوانی سفید تا کرم است و با خارهای نرم نوک‌تیز و دانه‌های ریزتر پوشیده است که به‌آسانی پاک می‌شوند و سطحی صاف و مات بدون شبکه‌ای از جای زخم باقی می‌گذارند. سپس اُخرایی، قهوه‌ای مایل به زرد یا قهوه‌ای روشن می‌شود. در زمان رسیدگی نوک سر به‌طور نامنظم پاره می‌شود و دیواره‌ی نازک بالایی تکه‌تکه جدا می‌شود.",
+      "hymenium": "بافت بارور گلبایی است که سر را پر می‌کند. در جوانی سفید و سفت است، سپس زردفام و زیتونی می‌شود، نرم می‌شود و به توده‌ی هاگ پودری قهوه‌ای زیتونی تا قهوه‌ای تیره آمیخته با رشته‌ها تبدیل می‌شود. تیغه و لوله ندارد.",
+      "stipe": "پایه‌ی سترون سکویی ضخیم و ساقه‌مانند است، نه ساقه‌ی واقعی، به درازای ۵–۱۵ سانتی‌متر و ضخامت ۲–۵ سانتی‌متر، تقریباً نصف پهنای سر. استوانه‌ای است یا به سوی زمین کمی باریک می‌شود و اغلب در بالا و پایین چروکیده یا چین‌دار است. نخست سفید با خارهای کوچک است و بعد اُخرایی تا قهوه‌ای، صاف و چرمی می‌شود. درون آن اسفنجی و ریزحجره‌ای است. پس از فروریختن سر، به‌صورت ساقه‌ای خالی، پاره و جام‌مانند در سراسر زمستان تا تابستان بعد برپا می‌ماند. رشته‌های ریشه‌مانند آن را به خاک متصل می‌کنند.",
+      "flesh": "گلبای جوان سفید خالص و سفت است؛ پایه‌ی سترون سفید و اسفنجی است و بعدها قهوه‌ای می‌شود. بو و مزه ملایم و بی‌ویژگی است.",
+      "sporePrint": "توده‌ی هاگ قهوه‌ای زیتونی تا قهوه‌ای است. هاگ‌ها کروی، ۳٫۵–۵٫۵ میکرومتر و آشکارا زگیل‌دارند.",
+      "habitat": "گندروی. به‌صورت تکی یا در گروه‌های کوچک روی خاک در جنگل‌های سوزنی‌برگ، پهن‌برگ و آمیخته، به‌ویژه در حاشیه‌ها، فضاهای باز و کنار راه‌ها، و نیز در پارک‌ها، چراگاه‌ها، خلنگ‌زارهای شنی و چمنزارهای کوتاه می‌روید. از ژوئیه تا نوامبر میوه می‌دهد و بیشتر ثبت‌ها در سپتامبر و اکتبر است؛ پایه‌های سترون کهنه را در تمام سال می‌توان یافت.",
+      "uses": "فقط در جوانی خوراکی است، زمانی که درون آن سراسر سفید خالص و سفت باشد؛ وقتی گلبا زرد یا زیتونی شود دیگر خورده نمی‌شود. پوسته‌ی بیرونی معمولاً جدا می‌شود. پیش از مصرف هر اندام باردهی را از درازا ببرید: یک آمانیتای کشنده‌ی جوان که هنوز در تخم است، در درون خود طرح کلاهک، تیغه‌ها و ساقه را نشان می‌دهد و قارچ Scleroderma از درون تیره و مرمرین است.",
+      "confusion": "گونه‌ی Lycoperdon perlatum کوچک‌تر است، ۱٫۵–۷ سانتی‌متر پهنا دارد و پایه‌اش کوتاه‌تر است و خارهای مخروطی‌اش پس از پاک شدن شبکه‌ای از جای زخم‌های گرد باقی می‌گذارند. گونه‌ی Calvatia gigantea بسیار بزرگ‌تر، گرد و صاف است و پایه‌ی ساقه‌مانند ندارد. گونه‌ی Scleroderma citrinum پوسته‌ای ضخیم، سخت، فلس‌دار و زردفام و درونی سفت و سیاه ارغوانی دارد و سمی است. گونه‌ی Amanita phalloides جوان در مرحله‌ی تخم ممکن است شبیه قارچ پفکی سفید کوچکی باشد، اما برش طولی کلاهک، تیغه‌ها و ساقه را نشان می‌دهد.",
+      "notes": "اندازه‌ی کلاهک ذخیره‌شده پهنای سر بارور، ۳–۱۰ سانتی‌متر، است و اندازه‌ی ساقه مربوط به پایه‌ی سترون است. بلندی‌های منتشرشده از حدود ۵ تا ۲۵ سانتی‌متر است. بیشتر ثبت‌های اروپایی میان اوت و نوامبر است و اوج آن در اکتبر است. فقط در جوانی و هنگامی که درونش سفید است خوراکی است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Metsien ja aukeiden suuri tuhkelo, joka on huhmaren nuijan muotoinen: pyöreä pää korkean, paksun, jalkamaisen steriilin tyviosan päällä. Nuoret itiöemät ovat valkoisia ja hienojen pehmeiden piikkien ja jyvästen peittämiä. Vanhetessaan ne muuttuvat okranvärisiksi tai ruskeiksi, pää repeää ja murenee vapauttaen oliivinruskeat itiöt, ja tyhjä tyviosa säilyy kuukausia. Se kasvaa maassa havu- ja lehtimetsissä, metsänreunoilla ja niityillä, ja se on levinnyt Eurooppaan ja koko pohjoiselle lauhkealle vyöhykkeelle.",
+      "cap": "Varsinaista lakkia ei ole. Hedelmällinen pää on pyöreä tai hieman litistynyt, 3–10 cm leveä, ja istuu steriilin tyviosan päällä; koko itiöemä on 8–20 cm korkea, harvoin jopa 25 cm. Nuorena se on valkoinen tai kermanvärinen ja pehmeiden terävien piikkien ja pienempien jyvästen peittämä; ne hankautuvat helposti pois ja jättävät sileän, himmeän pinnan ilman arpiverkkoa. Sitten se muuttuu okranväriseksi, kellanruskeaksi tai vaaleanruskeaksi. Kypsänä pään kärki repeää epäsäännöllisesti ja ohut yläseinä lohkeilee paloina.",
+      "hymenium": "Hedelmällinen kudos on päätä täyttävä gleba. Nuorena se on valkoinen ja kiinteä, sitten kellertävä ja oliivinvärinen, pehmenee ja muuttuu oliivinruskeaksi tai tummanruskeaksi jauhemaiseksi itiömassaksi, jossa on rihmoja. Heltoja ja pillejä ei ole.",
+      "stipe": "Steriili tyviosa on paksu, jalkamainen jalusta eikä varsinainen jalka, 5–15 cm pitkä ja 2–5 cm paksu, noin puolet pään leveydestä. Se on tasapaksu tai maata kohti hieman kapeneva ja ylä- ja alaosastaan usein ryppyinen tai poimuinen. Aluksi se on valkoinen ja pienten piikkien peittämä, myöhemmin okranvärinen tai ruskea, sileä ja nahkea. Sisältä se on sienimäinen ja hienosti kammioinen. Kun pää on murentunut pois, se jää seisomaan tyhjänä, repaleisena, maljamaisena jalkana talven yli seuraavaan kesään. Juurimaiset rihmastonauhat kiinnittävät sen maahan.",
+      "flesh": "Nuori gleba on puhtaanvalkoinen ja kiinteä; steriili tyviosa on valkoinen ja sienimäinen ja ruskettuu myöhemmin. Haju ja maku ovat miedot eivätkä erityiset.",
+      "sporePrint": "Itiömassa on oliivinruskea tai ruskea. Itiöt ovat pallomaisia, 3,5–5,5 µm, ja selvästi nystyisiä.",
+      "habitat": "Lahottaja. Se kasvaa yksittäin tai pieninä ryhminä maassa havu-, lehti- ja sekametsissä, erityisesti reunoilla, aukeilla ja polkujen varsilla, sekä puistoissa, laitumilla, hiekkaisilla nummilla ja matalakasvuisilla niityillä. Itiöemiä syntyy heinäkuusta marraskuuhun, ja suurin osa havainnoista on syys- ja lokakuulta; vanhoja steriilejä tyviosia voi löytää ympäri vuoden.",
+      "uses": "Syötävä vain nuorena, kun sisus on läpikotaisin puhtaanvalkoinen ja kiinteä; kun gleba muuttuu keltaiseksi tai oliivinväriseksi, sitä ei enää syödä. Ulkokuori poistetaan yleensä. Halkaise jokainen itiöemä pitkittäin ennen käyttöä: nuoressa, vielä munavaiheessa olevassa tappavan myrkyllisessä kärpässienessä näkyy sisällä lakin, heltojen ja jalan ääriviivat, ja mukulakuukunen on sisältä tumma ja marmoroitu.",
+      "confusion": "Känsätuhkelo (Lycoperdon perlatum) on pienempi, 1,5–7 cm leveä, ja sen tyviosa on lyhyempi; sen kartiomaiset piikit jättävät pois hangattaessa pyöreiden arpien verkon. Jättikuukunen (Calvatia gigantea) on paljon suurempi, pyöreä ja sileä, eikä sillä ole jalkamaista tyviosaa. Nystymukulakuukunen (Scleroderma citrinum) on paksu-, kova- ja suomukuorinen, kellertävä, ja sen sisus on kiinteä ja purppuranmusta; se on myrkyllinen. Nuori munavaiheen kavalakärpässieni (Amanita phalloides) voi muistuttaa pientä valkoista tuhkeloa, mutta pitkittäisleikkauksessa näkyvät lakki, heltat ja jalka.",
+      "notes": "Tallennettu lakin koko on hedelmällisen pään leveys, 3–10 cm, ja jalan koko koskee steriiliä tyviosaa. Julkaistut korkeudet vaihtelevat noin 5:stä 25 cm:iin. Useimmat eurooppalaiset havainnot ajoittuvat elokuusta marraskuuhun, huippu lokakuussa. Syötävä vain nuorena ja sisältä valkoisena.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Nuijakuukunen",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "nuijakuukunen"
+    },
+    "fr": {
+      "description": "Une grande vesse-de-loup des bois et des clairières, en forme de pilon, avec une tête arrondie posée sur une base stérile haute, épaisse et semblable à un pied. Les jeunes carpophores sont blancs et couverts de fines aiguilles molles et de granules. En vieillissant, ils deviennent ocre à bruns, la tête se déchire et s’effrite pour libérer des spores brun olive, et la base vide persiste pendant des mois. Elle pousse au sol dans les bois de conifères et de feuillus, en lisière et dans les prairies, et elle est répandue en Europe et dans toute la zone tempérée nord.",
+      "cap": "Il n’y a pas de vrai chapeau. La tête fertile est arrondie à légèrement aplatie, large de 3–10 cm, et surmonte la base stérile. Le carpophore entier mesure 8–20 cm de haut, rarement jusqu’à 25 cm. Jeune, il est blanc à crème et couvert d’aiguilles molles et pointues et de granules plus petits, qui s’enlèvent facilement et laissent une surface lisse et mate sans réseau de cicatrices. Il devient ensuite ocre, chamois ou brun clair. À maturité, le sommet de la tête se déchire irrégulièrement et la mince paroi supérieure se détache par morceaux.",
+      "hymenium": "Le tissu fertile est une glèbe qui remplit la tête. Elle est blanche et ferme quand elle est jeune, puis jaunâtre et olive, se ramollit et devient une masse sporale pulvérulente brun olive à brun foncé, mêlée de filaments. Il n’y a ni lames ni tubes.",
+      "stipe": "La base stérile est un socle épais semblable à un pied, et non un vrai pied, long de 5–15 cm et épais de 2–5 cm, environ deux fois plus étroit que la tête. Elle est cylindrique ou un peu amincie vers le sol, souvent ridée ou plissée en haut et en bas. D’abord blanche avec de petites aiguilles, elle devient ocre à brune, lisse et coriace. À l’intérieur, elle est spongieuse et finement cloisonnée. Après l’effritement de la tête, elle reste dressée comme un pied vide, déchiqueté, en forme de coupe, pendant tout l’hiver et jusqu’à l’été suivant. Des cordons semblables à des racines la fixent au sol.",
+      "flesh": "La glèbe jeune est d’un blanc pur et ferme. La base stérile est blanche et spongieuse et brunit ensuite. L’odeur et la saveur sont douces et peu marquées.",
+      "sporePrint": "La masse sporale est brun olive à brune. Les spores sont globuleuses, de 3,5–5,5 µm, et nettement verruqueuses.",
+      "habitat": "Saprotrophe. Elle pousse isolément ou en petits groupes sur le sol dans les bois de conifères, de feuillus et mixtes, surtout en lisière, dans les clairières et le long des chemins, ainsi que dans les parcs, les pâturages, les landes sableuses et les pelouses rases. Les carpophores apparaissent de juillet à novembre, avec la plupart des observations en septembre et octobre. Les vieilles bases stériles se trouvent toute l’année.",
+      "uses": "Comestible seulement jeune, quand l’intérieur est entièrement d’un blanc pur et ferme. Dès que la glèbe jaunit ou devient olive, on ne la consomme plus. La peau extérieure est en général retirée. Coupez chaque carpophore dans la longueur avant usage, car une jeune amanite mortelle encore dans son œuf montre à l’intérieur le contour d’un chapeau, de lames et d’un pied, et un scléroderme est sombre et marbré à l’intérieur.",
+      "confusion": "La vesse-de-loup perlée (Lycoperdon perlatum) est plus petite, large de 1,5–7 cm, avec une base plus courte, et ses aiguilles coniques laissent un réseau de cicatrices rondes quand on les frotte. La vesse-de-loup géante (Calvatia gigantea) est bien plus grande, ronde et lisse, sans base semblable à un pied. Le scléroderme vulgaire (Scleroderma citrinum) a une écorce épaisse, dure, écailleuse et jaunâtre et un intérieur ferme noir pourpré, et il est toxique. Une jeune amanite phalloïde (Amanita phalloides) au stade d’œuf peut ressembler à une petite vesse-de-loup blanche, mais une coupe longitudinale montre un chapeau, des lames et un pied.",
+      "notes": "La taille de chapeau enregistrée est la largeur de la tête fertile, 3–10 cm, et la taille du pied concerne la base stérile. Les hauteurs publiées vont d’environ 5 à 25 cm. La plupart des observations européennes se situent entre août et novembre, avec un pic en octobre. Comestible seulement jeune et blanche à l’intérieur.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "he": {
+      "description": "פטריית אבקן גדולה של יערות וקרחות, בצורת עלי של מכתש: ראש מעוגל על בסיס עקר גבוה, עבה ודמוי רגל. גופי פרי צעירים לבנים ומכוסים קוצים רכים ודקים וגרגירים. עם הזמן הם הופכים לצבע אוכרה עד חום, הראש נקרע ומתפורר ומשחרר נבגים בצבע חום־זית, והבסיס הריק נשאר במשך חודשים. גדלה על הקרקע ביערות מחטניים ונשירים, בשולי יערות ובכרי דשא, ונפוצה באירופה ובכל האזור הממוזג הצפוני.",
+      "cap": "אין לה כובע אמיתי. הראש הפורה מעוגל עד מעט שטוח, ברוחב 3–10 ס\"מ, ויושב בראש הבסיס העקר; גוף הפרי כולו בגובה 8–20 ס\"מ, לעיתים רחוקות עד 25 ס\"מ. בצעירותו הוא לבן עד שמנת ומכוסה קוצים רכים מחודדים וגרגירים קטנים יותר, הנמחקים בקלות ומשאירים משטח חלק ועמום ללא רשת צלקות. לאחר מכן הוא הופך לאוכרה, לחום־צהבהב או לחום בהיר. בבשלות קצה הראש נקרע באופן לא סדיר והדופן העליונה הדקה מתפרקת לחתיכות.",
+      "hymenium": "הרקמה הפורה היא גלבה הממלאת את הראש. בצעירותה היא לבנה ומוצקה, אחר כך מצהיבה ומקבלת גוון זית, מתרככת והופכת למסת נבגים אבקתית בצבע חום־זית עד חום כהה, מעורבת בחוטים. אין למים ואין צינוריות.",
+      "stipe": "הבסיס העקר הוא כן עבה דמוי רגל, ולא רגל אמיתית, באורך 5–15 ס\"מ ובעובי 2–5 ס\"מ, בערך מחצית מרוחב הראש. הוא גלילי או מעט מצטמצם כלפי הקרקע, ולעיתים קרובות מקומט או מקופל למעלה ולמטה. בתחילה הוא לבן עם קוצים קטנים, ומאוחר יותר אוכרה עד חום, חלק ועורי. בפנים הוא ספוגי ומחולק לתאים דקים. לאחר שהראש התפורר, הוא נשאר עומד כרגל ריקה, קרועה ודמוית גביע לאורך כל החורף ועד הקיץ הבא. מיתרים דמויי שורשים מעגנים אותו בקרקע.",
+      "flesh": "הגלבה הצעירה לבנה טהורה ומוצקה; הבסיס העקר לבן וספוגי ומשחים מאוחר יותר. הריח והטעם עדינים ואינם מיוחדים.",
+      "sporePrint": "מסת הנבגים חומה־זיתית עד חומה. הנבגים כדוריים, 3.5–5.5 מיקרומטר, ויבלוליים בבירור.",
+      "habitat": "ספרוטרופית. גדלה ביחידות או בקבוצות קטנות על הקרקע ביערות מחטניים, נשירים ומעורבים, בעיקר בשוליים, בקרחות ולאורך שבילים, וגם בפארקים, במרעה, בשטחי שיחים חוליים ובכרי דשא נמוכים. גופי הפרי מופיעים מיולי עד נובמבר, ורוב התצפיות בספטמבר ובאוקטובר; בסיסים עקרים ישנים אפשר למצוא כל השנה.",
+      "uses": "ראויה למאכל רק בצעירותה, כשהפנים כולו לבן טהור ומוצק; כשהגלבה מצהיבה או מקבלת גוון זית, כבר אין אוכלים אותה. בדרך כלל מסירים את הקליפה החיצונית. לפני שימוש חתכו כל גוף פרי לאורכו: אמניטה צעירה וקטלנית שעדיין בתוך הביצה מראה בפנים קווי מתאר של כובע, למים ורגל, ופטריית Scleroderma כהה ומשויישת מבפנים.",
+      "confusion": "Lycoperdon perlatum קטנה יותר, ברוחב 1.5–7 ס\"מ, עם בסיס קצר יותר, וקוציה החרוטיים משאירים רשת של צלקות עגולות כשהם נמחקים. Calvatia gigantea גדולה בהרבה, עגולה וחלקה, ללא בסיס דמוי רגל. ל־Scleroderma citrinum קליפה עבה, קשה, קשקשית וצהבהבה ופנים מוצק שחור־סגלגל, והיא רעילה. אמנית מוות (Amanita phalloides) צעירה בשלב הביצה עשויה להיראות כמו אבקן לבן קטן, אך חתך לאורך מראה כובע, למים ורגל.",
+      "notes": "גודל הכובע השמור הוא רוחב הראש הפורה, 3–10 ס\"מ, וגודל הרגל מתייחס לבסיס העקר. הגבהים שפורסמו נעים בין כ־5 ל־25 ס\"מ. רוב התצפיות באירופה הן בין אוגוסט לנובמבר, עם שיא באוקטובר. ראויה למאכל רק בצעירותה וכשהיא לבנה מבפנים.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "जंगलों और खुले स्थानों का एक बड़ा पफबॉल कवक, जो मूसल के आकार का होता है: एक लंबे, मोटे, डंठल जैसे बंध्य आधार पर गोल सिर। युवा फलकाय सफ़ेद होते हैं और महीन मुलायम काँटों व दानों से ढके रहते हैं। उम्र के साथ वे गेरुए से भूरे हो जाते हैं, सिर फटकर बिखर जाता है और जैतूनी-भूरे बीजाणु छोड़ता है, और खाली आधार महीनों तक बना रहता है। यह शंकुधारी और चौड़ी पत्ती वाले जंगलों में, जंगल के किनारों पर और घास के मैदानों में ज़मीन पर उगता है और यूरोप तथा पूरे उत्तरी शीतोष्ण क्षेत्र में व्यापक है।",
+      "cap": "इसकी कोई असली टोपी नहीं होती। उर्वर सिर गोल से थोड़ा चपटा, 3–10 cm चौड़ा होता है और बंध्य आधार के ऊपर टिका रहता है; पूरा फलकाय 8–20 cm ऊँचा, कभी-कभार 25 cm तक होता है। युवा अवस्था में यह सफ़ेद से क्रीम रंग का होता है और मुलायम नुकीले काँटों और छोटे दानों से ढका रहता है, जो आसानी से रगड़कर हट जाते हैं और निशानों के जाल के बिना चिकनी, मैट सतह छोड़ते हैं। फिर यह गेरुआ, हल्का पीला-भूरा या हल्का भूरा हो जाता है। परिपक्व होने पर सिर का शीर्ष अनियमित रूप से फट जाता है और पतली ऊपरी दीवार टुकड़ों में अलग हो जाती है।",
+      "hymenium": "उर्वर ऊतक एक ग्लीबा है जो सिर को भरता है। युवा अवस्था में यह सफ़ेद और ठोस होता है, फिर पीलापन और जैतूनी रंग लेता है, नरम पड़ता है और धागों से मिले जैतूनी-भूरे से गहरे भूरे चूर्णी बीजाणु-पुंज में बदल जाता है। इसमें न गलफड़े होते हैं न नलिकाएँ।",
+      "stipe": "बंध्य आधार एक मोटा, डंठल जैसा चबूतरा है, असली डंठल नहीं; यह 5–15 cm लंबा और 2–5 cm मोटा होता है, लगभग सिर की आधी चौड़ाई का। यह बेलनाकार होता है या ज़मीन की ओर थोड़ा पतला होता है और ऊपर व नीचे अक्सर झुर्रीदार या सिलवटदार होता है। शुरू में यह छोटे काँटों वाला सफ़ेद होता है, बाद में गेरुआ से भूरा, चिकना और चमड़े जैसा। भीतर से यह स्पंजी और बारीक कोष्ठों वाला होता है। सिर के बिखर जाने के बाद यह खाली, फटे, प्याले जैसे डंठल के रूप में पूरी सर्दी और अगली गर्मी तक खड़ा रहता है। जड़ जैसी डोरियाँ इसे मिट्टी से जोड़ती हैं।",
+      "flesh": "युवा ग्लीबा शुद्ध सफ़ेद और ठोस होता है; बंध्य आधार सफ़ेद और स्पंजी होता है और बाद में भूरा हो जाता है। गंध और स्वाद हल्के और साधारण होते हैं।",
+      "sporePrint": "बीजाणु-पुंज जैतूनी-भूरा से भूरा होता है। बीजाणु गोलाकार, 3.5–5.5 µm और स्पष्ट रूप से मस्सेदार होते हैं।",
+      "habitat": "मृतजीवी। यह शंकुधारी, चौड़ी पत्ती वाले और मिश्रित जंगलों में, विशेषकर किनारों, खुले स्थानों और पगडंडियों के पास, और पार्कों, चरागाहों, रेतीली झाड़ीभूमि और छोटी घास वाले मैदानों में मिट्टी पर अकेले या छोटे समूहों में उगता है। फलकाय जुलाई से नवंबर तक आते हैं, अधिकांश अभिलेख सितंबर और अक्टूबर के हैं; पुराने बंध्य आधार पूरे वर्ष मिल सकते हैं।",
+      "uses": "केवल युवा अवस्था में खाने योग्य, जब भीतर का पूरा भाग शुद्ध सफ़ेद और ठोस हो; ग्लीबा के पीले या जैतूनी होते ही इसे नहीं खाया जाता। बाहरी छिलका आमतौर पर हटा दिया जाता है। उपयोग से पहले हर फलकाय को लंबाई में काटें: अंडे में अभी बंद युवा घातक Amanita भीतर टोपी, गलफड़ों और डंठल की रूपरेखा दिखाता है, और Scleroderma भीतर से गहरा और संगमरमरी होता है।",
+      "confusion": "Lycoperdon perlatum छोटा होता है, 1.5–7 cm चौड़ा, छोटे आधार वाला, और इसके शंक्वाकार काँटे रगड़ने पर गोल निशानों का जाल छोड़ते हैं। Calvatia gigantea बहुत बड़ा, गोल और चिकना होता है, बिना डंठल जैसे आधार के। Scleroderma citrinum का छिलका मोटा, कठोर, शल्कदार और पीलापन लिए होता है और भीतरी भाग ठोस बैंगनी-काला होता है, और यह विषैला है। अंडा अवस्था में युवा Amanita phalloides छोटे सफ़ेद पफबॉल जैसा दिख सकता है, पर लंबाई में काटने पर टोपी, गलफड़े और डंठल दिखते हैं।",
+      "notes": "संग्रहीत टोपी का आकार उर्वर सिर की चौड़ाई है, 3–10 cm, और डंठल का आकार बंध्य आधार का है। प्रकाशित ऊँचाइयाँ लगभग 5 से 25 cm तक हैं। अधिकांश यूरोपीय अभिलेख अगस्त से नवंबर के बीच के हैं, अक्टूबर में चरम के साथ। केवल युवा और भीतर से सफ़ेद होने पर खाने योग्य।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika puhara šuma i čistina u obliku tučka: okrugla glava na visokom, debelom, stručku sličnom sterilnom podnožju. Mlada plodišta su bijela i prekrivena sitnim mekim bodljama i zrncima. Starenjem postaju okeraste do smeđe boje, glava se razdere i raspadne te oslobodi maslinastosmeđe spore, a prazno podnožje ostaje mjesecima. Raste na tlu u crnogoričnim i bjelogoričnim šumama, na rubovima šuma i na travnjacima, a rasprostranjena je u Europi i u cijelom sjevernom umjerenom pojasu.",
+      "cap": "Pravog šešira nema. Plodna glava je okrugla do blago spljoštena, široka 3–10 cm, i sjedi na vrhu sterilnog podnožja; cijelo plodište visoko je 8–20 cm, rijetko do 25 cm. Mlada je bijela do krem boje i prekrivena mekim šiljastim bodljama i sitnijim zrncima, koja se lako otru i ostavljaju glatku, mat površinu bez mrežice ožiljaka. Zatim postaje okerasta, žućkastosmeđa ili svijetlosmeđa. U zrelosti se vrh glave nepravilno razdere, a tanka gornja stijenka otpada u komadima.",
+      "hymenium": "Plodno tkivo je gleba koja ispunjava glavu. Mlada je bijela i čvrsta, zatim požuti i postane maslinasta, omekša i pretvori se u maslinastosmeđu do tamnosmeđu praškastu masu spora pomiješanu s nitima. Listića ni cjevčica nema.",
+      "stipe": "Sterilno podnožje je debelo postolje slično stručku, a ne pravi stručak, dugo 5–15 cm i debelo 2–5 cm, otprilike upola uže od glave. Valjkasto je ili prema tlu blago suženo, pri vrhu i pri dnu često naborano ili izbrazdano. Isprva je bijelo sa sitnim bodljama, kasnije okerasto do smeđe, glatko i kožasto. Iznutra je spužvasto i sitno komoričasto. Nakon raspada glave ostaje kao prazna, rastrgana, čašasta noga preko zime sve do sljedećeg ljeta. Za tlo ga pričvršćuju korijenu slične vrpce.",
+      "flesh": "Mlada gleba je čisto bijela i čvrsta; sterilno podnožje je bijelo i spužvasto, kasnije posmeđi. Miris i okus su blagi i neupadljivi.",
+      "sporePrint": "Masa spora je maslinastosmeđa do smeđa. Spore su kuglaste, 3,5–5,5 µm, izrazito bradavičaste.",
+      "habitat": "Saprotrof. Raste pojedinačno ili u malim skupinama na tlu u crnogoričnim, bjelogoričnim i mješovitim šumama, osobito na rubovima, čistinama i uz putove, te u parkovima, na pašnjacima, pjeskovitim vrištinama i niskim travnjacima. Plodišta se pojavljuju od srpnja do studenoga, a najviše nalaza je u rujnu i listopadu; stara sterilna podnožja mogu se naći cijele godine.",
+      "uses": "Jestiva samo mlada, dok je iznutra potpuno čisto bijela i čvrsta; kad gleba požuti ili postane maslinasta, više se ne jede. Vanjska kožica obično se uklanja. Svako plodište prije upotrebe prerežite po dužini: mlada smrtonosna muhara još u jajetu iznutra pokazuje obris šešira, listića i stručka, a krumpirača je iznutra tamna i mramorirana.",
+      "confusion": "Tikvasta puhara (Lycoperdon perlatum) je manja, široka 1,5–7 cm, s kraćim podnožjem, a njezine stožaste bodlje nakon otiranja ostavljaju mrežicu okruglih ožiljaka. Golema puhara (Calvatia gigantea) mnogo je veća, okrugla i glatka, bez podnožja nalik stručku. Ispucana krumpirača (Scleroderma citrinum) ima debelu, tvrdu, ljuskavu žućkastu ovojnicu i čvrstu ljubičastocrnu unutrašnjost te je otrovna. Mlada zelena pupavka (Amanita phalloides) u stadiju jajeta može nalikovati maloj bijeloj puhari, ali uzdužni presjek otkriva šešir, listiće i stručak.",
+      "notes": "Pohranjena veličina šešira je širina plodne glave, 3–10 cm, a veličina stručka odnosi se na sterilno podnožje. Objavljene visine kreću se otprilike od 5 do 25 cm. Većina europskih nalaza pada između kolovoza i studenoga, s vrhuncem u listopadu. Jestiva samo mlada i iznutra bijela.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Erdők és tisztások nagy, mozsártörő alakú pöfetege: kerek fej egy magas, vaskos, tönkszerű meddő alapon. A fiatal termőtestek fehérek, finom, puha tüskék és szemcsék borítják őket. Idővel okkeressé vagy barnává válnak, a fej felreped és szétmorzsolódik, olajbarna spórákat szabadítva fel, az üres alap pedig hónapokig megmarad. Talajon nő tűlevelű és lombos erdőkben, erdőszéleken és gyepekben; Európában és az egész északi mérsékelt övben elterjedt.",
+      "cap": "Valódi kalapja nincs. A termő fej kerek vagy kissé lapított, 3–10 cm széles, és a meddő alap tetején ül; az egész termőtest 8–20 cm magas, ritkán 25 cm-ig. Fiatalon fehér vagy krémszínű, puha, hegyes tüskék és apróbb szemcsék borítják, amelyek könnyen ledörzsölődnek, és sima, matt felületet hagynak hegek hálózata nélkül. Ezután okkeres, sárgásbarna vagy világosbarna lesz. Éretten a fej csúcsa szabálytalanul felreped, a vékony felső fal pedig darabokban leválik.",
+      "hymenium": "A termő szövet a fejet kitöltő gleba. Fiatalon fehér és tömör, később sárgás és olajzöldes lesz, megpuhul, és olajbarna vagy sötétbarna, fonalakkal kevert porszerű spóratömeggé alakul. Lemezei és csövei nincsenek.",
+      "stipe": "A meddő alap vaskos, tönkszerű talapzat, nem valódi tönk, 5–15 cm hosszú és 2–5 cm vastag, nagyjából feleakkora, mint a fej szélessége. Hengeres vagy a talaj felé kissé keskenyedő, felül és alul gyakran ráncos vagy redős. Kezdetben fehér, apró tüskékkel, később okkeres vagy barna, sima és bőrszerű. Belül szivacsos és finoman kamrázott. Miután a fej szétmorzsolódott, üres, rongyos, kehely alakú tönkként egész télen át a következő nyárig megmarad. Gyökérszerű zsinórok rögzítik a talajhoz.",
+      "flesh": "A fiatal gleba tiszta fehér és tömör; a meddő alap fehér és szivacsos, később megbarnul. Szaga és íze enyhe, nem jellegzetes.",
+      "sporePrint": "A spóratömeg olajbarna vagy barna. A spórák gömbölyűek, 3,5–5,5 µm-esek, jól láthatóan szemölcsösek.",
+      "habitat": "Szaprotróf. Egyesével vagy kis csoportokban nő a talajon tűlevelű, lombos és elegyes erdőkben, főleg szegélyeken, tisztásokon és utak mentén, továbbá parkokban, legelőkön, homokos pusztákon és alacsony füvű gyepekben. Júliustól novemberig terem, a legtöbb adat szeptemberből és októberből származik; a régi meddő alapok egész évben megtalálhatók.",
+      "uses": "Csak fiatalon ehető, amíg a belseje végig tiszta fehér és tömör; ha a gleba megsárgul vagy olajzöldes lesz, már nem fogyasztják. A külső héját általában eltávolítják. Felhasználás előtt minden termőtestet vágjon ketté hosszában: a még tojásban lévő fiatal, halálosan mérgező galóca belsejében a kalap, a lemezek és a tönk körvonala látszik, az áltrifla pedig belül sötét és márványozott.",
+      "confusion": "A bimbós pöfeteg (Lycoperdon perlatum) kisebb, 1,5–7 cm széles, rövidebb alappal, és kúpos tüskéi ledörzsölve kerek hegek hálózatát hagyják. Az óriás pöfeteg (Calvatia gigantea) sokkal nagyobb, kerek és sima, tönkszerű alap nélkül. A rőt áltrifla (Scleroderma citrinum) burka vastag, kemény, pikkelyes és sárgás, belseje tömör, bíborfekete, és mérgező. A fiatal, tojás állapotú gyilkos galóca (Amanita phalloides) hasonlíthat egy kis fehér pöfetegre, de a hosszanti metszetben kalap, lemezek és tönk látszik.",
+      "notes": "A tárolt kalapméret a termő fej szélessége, 3–10 cm, a tönkméret pedig a meddő alapra vonatkozik. A közölt magasságok nagyjából 5 és 25 cm között vannak. Az európai adatok többsége augusztus és november közé esik, októberi csúccsal. Csak fiatalon és belül fehéren ehető.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/V%C3%A1ltoz%C3%A9kony_p%C3%B6feteg",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "változékony pöfeteg"
+    },
+    "id": {
+      "description": "Jamur puffball besar dari hutan dan lahan terbuka, berbentuk alu: kepala bulat di atas pangkal steril yang tinggi, tebal, dan menyerupai batang. Tubuh buah muda berwarna putih dan tertutup duri lunak halus serta butiran. Seiring bertambahnya umur, warnanya menjadi oker hingga cokelat, kepalanya robek dan hancur untuk melepaskan spora cokelat zaitun, dan pangkal kosongnya bertahan berbulan-bulan. Jamur ini tumbuh di tanah di hutan konifer dan hutan berdaun lebar, di tepi hutan, dan di padang rumput, serta tersebar luas di Eropa dan di seluruh zona beriklim sedang utara.",
+      "cap": "Tidak ada tudung sejati. Kepala fertil bulat hingga agak pipih, lebar 3–10 cm, dan duduk di puncak pangkal steril; seluruh tubuh buah tingginya 8–20 cm, jarang hingga 25 cm. Saat muda berwarna putih hingga krem dan tertutup duri lunak runcing serta butiran yang lebih kecil, yang mudah terhapus dan meninggalkan permukaan halus dan kusam tanpa jaring bekas luka. Kemudian warnanya menjadi oker, cokelat kekuningan pucat, atau cokelat muda. Saat matang, puncak kepala robek tidak beraturan dan dinding atas yang tipis terlepas sepotong demi sepotong.",
+      "hymenium": "Jaringan fertilnya adalah gleba yang mengisi kepala. Saat muda gleba putih dan padat, lalu menjadi kekuningan dan berwarna zaitun, melunak, dan berubah menjadi massa spora berbubuk cokelat zaitun hingga cokelat tua yang bercampur benang. Tidak ada bilah maupun pori.",
+      "stipe": "Pangkal steril adalah alas tebal yang menyerupai batang, bukan batang sejati, panjangnya 5–15 cm dan tebalnya 2–5 cm, kira-kira setengah lebar kepala. Bentuknya silindris atau agak menyempit ke arah tanah dan sering berkerut atau berlipat di bagian atas dan bawah. Mula-mula putih dengan duri kecil, kemudian oker hingga cokelat, halus, dan seperti kulit. Bagian dalamnya seperti spons dan berbilik halus. Setelah kepala hancur, pangkal ini tetap berdiri sebagai batang kosong, compang-camping, berbentuk cawan sepanjang musim dingin hingga musim panas berikutnya. Tali menyerupai akar menambatkannya ke tanah.",
+      "flesh": "Gleba muda putih bersih dan padat; pangkal steril putih dan seperti spons, kemudian menjadi cokelat. Bau dan rasanya lembut dan tidak khas.",
+      "sporePrint": "Massa spora berwarna cokelat zaitun hingga cokelat. Spora bulat, 3,5–5,5 µm, dan jelas berkutil.",
+      "habitat": "Saprotrof. Tumbuh soliter atau dalam kelompok kecil di tanah di hutan konifer, hutan berdaun lebar, dan hutan campuran, terutama di tepi hutan, lahan terbuka, dan di sepanjang jalan setapak, serta di taman, padang penggembalaan, padang semak berpasir, dan padang rumput pendek. Tubuh buah muncul dari Juli hingga November, dengan sebagian besar catatan pada September dan Oktober; pangkal steril yang tua dapat ditemukan sepanjang tahun.",
+      "uses": "Hanya dapat dimakan saat muda, ketika bagian dalamnya seluruhnya putih bersih dan padat; begitu gleba menguning atau berwarna zaitun, jamur ini tidak lagi dimakan. Kulit luarnya biasanya dikupas. Belah setiap tubuh buah memanjang sebelum digunakan: Amanita muda yang mematikan dan masih di dalam telurnya memperlihatkan garis tudung, bilah, dan batang di dalamnya, sedangkan Scleroderma berwarna gelap dan berpola marmer di bagian dalam.",
+      "confusion": "Lycoperdon perlatum lebih kecil, lebar 1,5–7 cm, dengan pangkal lebih pendek, dan durinya yang berbentuk kerucut meninggalkan jaring bekas luka bulat saat terhapus. Calvatia gigantea jauh lebih besar, bulat dan halus, tanpa pangkal yang menyerupai batang. Scleroderma citrinum memiliki kulit tebal, keras, bersisik, kekuningan dan bagian dalam padat berwarna hitam keunguan, serta beracun. Amanita phalloides muda pada tahap telur dapat tampak seperti puffball putih kecil, tetapi potongan memanjang memperlihatkan tudung, bilah, dan batang.",
+      "notes": "Ukuran tudung yang disimpan adalah lebar kepala fertil, 3–10 cm, dan ukuran batang mengacu pada pangkal steril. Tinggi yang dipublikasikan berkisar sekitar 5 hingga 25 cm. Sebagian besar catatan Eropa jatuh antara Agustus dan November, dengan puncak pada Oktober. Hanya dapat dimakan saat muda dan putih di bagian dalam.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Una grande vescia di boschi e radure a forma di pestello: una testa arrotondata su una base sterile alta, robusta e simile a un gambo. Gli esemplari giovani sono bianchi e coperti di fini aculei morbidi e granuli. Con l’età diventano ocra o bruni, la testa si lacera e si sbriciola liberando spore bruno oliva, e la base vuota resta in piedi per mesi. Cresce a terra in boschi di conifere e di latifoglie, ai margini dei boschi e nei prati, ed è diffusa in Europa e in tutta la zona temperata settentrionale.",
+      "cap": "Non c’è un vero cappello. La testa fertile è arrotondata o un po’ appiattita, larga 3–10 cm, e sta in cima alla base sterile; l’intero corpo fruttifero è alto 8–20 cm, raramente fino a 25 cm. Da giovane è bianca o crema e coperta di aculei morbidi e appuntiti e di granuli più piccoli, che si staccano facilmente lasciando una superficie liscia e opaca senza rete di cicatrici. Poi diventa ocra, camoscio o bruno chiaro. A maturità la sommità della testa si lacera in modo irregolare e la sottile parete superiore si stacca a pezzi.",
+      "hymenium": "Il tessuto fertile è una gleba che riempie la testa. Da giovane è bianca e soda, poi diventa giallastra e olivastra, si ammorbidisce e si trasforma in una massa sporale polverulenta da bruno oliva a bruno scuro, mista a filamenti. Non ci sono lamelle né tubuli.",
+      "stipe": "La base sterile è un piedistallo robusto simile a un gambo, non un vero gambo, lungo 5–15 cm e spesso 2–5 cm, larga circa la metà della testa. È cilindrica o un po’ ristretta verso terra e spesso rugosa o pieghettata in alto e in basso. Dapprima è bianca con piccoli aculei, poi ocra o bruna, liscia e coriacea. All’interno è spugnosa e finemente concamerata. Dopo che la testa si è sbriciolata resta in piedi come un gambo vuoto, sfrangiato e a forma di coppa per tutto l’inverno e fino all’estate successiva. Cordoni simili a radici la ancorano al suolo.",
+      "flesh": "La gleba giovane è bianco puro e soda; la base sterile è bianca e spugnosa e in seguito imbrunisce. Odore e sapore sono miti e poco caratteristici.",
+      "sporePrint": "La massa sporale è da bruno oliva a bruna. Le spore sono globose, di 3,5–5,5 µm, nettamente verrucose.",
+      "habitat": "Saprotrofa. Cresce isolata o in piccoli gruppi sul terreno in boschi di conifere, di latifoglie e misti, soprattutto ai margini, nelle radure e lungo i sentieri, e anche in parchi, pascoli, brughiere sabbiose e prati a erba bassa. Fruttifica da luglio a novembre, con la maggior parte delle segnalazioni in settembre e ottobre; le vecchie basi sterili si trovano tutto l’anno.",
+      "uses": "Commestibile solo da giovane, quando l’interno è tutto bianco puro e sodo; quando la gleba ingiallisce o diventa olivastra non si consuma più. La pelle esterna di solito si toglie. Tagliate ogni esemplare per il lungo prima dell’uso: una giovane amanita mortale ancora nell’uovo mostra all’interno il profilo di cappello, lamelle e gambo, e uno scleroderma è scuro e marmorizzato all’interno.",
+      "confusion": "La vescia comune (Lycoperdon perlatum) è più piccola, larga 1,5–7 cm, con una base più corta, e i suoi aculei conici lasciano una rete di cicatrici rotonde quando vengono strofinati via. La vescia gigante (Calvatia gigantea) è molto più grande, rotonda e liscia, senza base simile a un gambo. Scleroderma citrinum ha una scorza spessa, dura, squamosa e giallastra e un interno sodo nero porpora, ed è tossico. Una giovane tignosa verdognola (Amanita phalloides) allo stadio di uovo può sembrare una piccola vescia bianca, ma un taglio longitudinale mostra cappello, lamelle e gambo.",
+      "notes": "La misura del cappello registrata è la larghezza della testa fertile, 3–10 cm, e la misura del gambo riguarda la base sterile. Le altezze pubblicate vanno da circa 5 a 25 cm. La maggior parte delle segnalazioni europee cade tra agosto e novembre, con un picco in ottobre. Commestibile solo da giovane e bianca all’interno.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "森や林間の空き地に生える大型のホコリタケの仲間で、すりこぎのような形をしています。高く太い柄のような不稔基部の上に丸い頭部がのっています。若い子実体は白く、細かく柔らかい刺と粒に覆われています。古くなると黄土色から褐色になり、頭部が裂けて崩れてオリーブ褐色の胞子を放出し、空になった基部は何か月も残ります。針葉樹林や広葉樹林、林縁や草地の地上に生え、ヨーロッパと北半球の温帯全域に広く分布しています。",
+      "cap": "本当のかさはありません。稔性の頭部は丸いかやや扁平で、幅3–10 cmあり、不稔基部の上にのっています。子実体全体の高さは8–20 cmで、まれに25 cmに達します。若いうちは白色からクリーム色で、柔らかく尖った刺と小さな粒に覆われていますが、これらは簡単にこすれ落ち、傷跡の網目を残さずに滑らかでつやのない表面になります。その後、黄土色、淡黄褐色、または淡褐色になります。成熟すると頭部の頂部が不規則に裂け、薄い上部の壁が少しずつはがれ落ちます。",
+      "hymenium": "稔性組織は頭部を満たすグレバです。若いうちは白く締まっていますが、やがて黄色みとオリーブ色を帯び、柔らかくなって、糸状の組織が混じったオリーブ褐色から暗褐色の粉状の胞子塊になります。ひだも管孔もありません。",
+      "stipe": "不稔基部は柄のような太い台座で、本当の柄ではありません。長さ5–15 cm、太さ2–5 cmで、頭部の幅のおよそ半分です。円柱形か地面に向かってやや細くなり、上部と下部にしわやひだがあることがよくあります。初めは小さな刺のある白色で、のちに黄土色から褐色になり、滑らかで革質になります。内部はスポンジ状で細かい小室に分かれています。頭部が崩れ去った後も、空のぼろぼろな杯状の柄として冬を越し、翌年の夏まで立ち続けます。根のような菌糸束が土に固定しています。",
+      "flesh": "若いグレバは純白で締まっています。不稔基部は白くスポンジ状で、のちに褐色になります。におい、味ともに穏やかで特徴はありません。",
+      "sporePrint": "胞子塊はオリーブ褐色から褐色です。胞子は球形で3.5–5.5 µm、はっきりといぼがあります。",
+      "habitat": "腐生性です。針葉樹林、広葉樹林、混交林の地上に単生または小さな群れで生え、特に林縁、空き地、小道沿いに多く、公園、放牧地、砂地のヒース、丈の低い草地にも生えます。子実体は7月から11月に発生し、記録の大半は9月と10月です。古い不稔基部は一年中見られます。",
+      "uses": "内部全体が純白で締まっている若いうちだけ食用になります。グレバが黄色やオリーブ色になったものはもう食べません。外皮はふつう取り除きます。使う前に必ず子実体を縦に切ってください。卵の段階の猛毒テングタケ類の幼菌は内部にかさ、ひだ、柄の輪郭が見え、ニセショウロ類は内部が暗色で大理石模様です。",
+      "confusion": "ホコリタケ（Lycoperdon perlatum）はより小さく、幅1.5–7 cmで基部が短く、円錐形の刺がこすれ落ちると丸い傷跡の網目が残ります。セイヨウオニフスベ（Calvatia gigantea）ははるかに大きく、丸くて滑らかで、柄のような基部がありません。Scleroderma citrinumは厚く硬い鱗片状の黄色っぽい外皮と、締まった紫黒色の内部をもち、有毒です。卵の段階のタマゴテングタケ（Amanita phalloides）の幼菌は小さな白いホコリタケに似ることがありますが、縦に切るとかさ、ひだ、柄が見えます。",
+      "notes": "登録しているかさの大きさは稔性の頭部の幅（3–10 cm）で、柄の大きさは不稔基部のものです。報告されている高さはおよそ5–25 cmです。ヨーロッパの記録の大半は8月から11月で、10月が最多です。若くて内部が白いときだけ食用になります。",
+      "names": [],
+      "sourceUrls": [
+        "https://mycoscouter.coolblog.jp/daikinrin/Pages/Utraria_excipuliformis_197011.html",
+        "https://i-zukan.jp/category/ka?category_id=479&order=0&page=6&per=50"
+      ],
+      "label": "セイタカノウタケ"
+    },
+    "ko": {
+      "description": "숲과 빈터에 나는 큰 말불버섯류로, 절굿공이 모양입니다. 높고 굵은 자루 같은 불임성 기부 위에 둥근 머리가 얹혀 있습니다. 어린 자실체는 흰색이며 가늘고 부드러운 가시와 알갱이로 덮여 있습니다. 나이가 들면 황토색에서 갈색이 되고, 머리가 찢어지고 부스러져 올리브갈색 포자를 내보내며, 빈 기부는 몇 달 동안 남아 있습니다. 침엽수림과 활엽수림, 숲 가장자리와 풀밭의 땅 위에 나며, 유럽과 북반구 온대 전역에 널리 분포합니다.",
+      "cap": "진짜 갓은 없습니다. 임성 머리는 둥글거나 약간 납작하며 너비 3–10 cm이고, 불임성 기부 꼭대기에 놓여 있습니다. 자실체 전체 높이는 8–20 cm이며 드물게 25 cm에 이릅니다. 어릴 때는 흰색에서 크림색이고 부드럽고 뾰족한 가시와 더 작은 알갱이로 덮여 있는데, 이들은 쉽게 문질러 떨어지며 흉터 그물 없이 매끄럽고 광택 없는 표면을 남깁니다. 그 뒤 황토색, 연한 황갈색 또는 연한 갈색이 됩니다. 성숙하면 머리 꼭대기가 불규칙하게 찢어지고 얇은 윗벽이 조각조각 떨어져 나갑니다.",
+      "hymenium": "임성 조직은 머리를 채우는 기본체(글레바)입니다. 어릴 때는 희고 단단하지만, 이후 누르스름하고 올리브색을 띠며 물러져 실 같은 조직이 섞인 올리브갈색에서 암갈색의 가루 같은 포자 덩어리가 됩니다. 주름살도 관공도 없습니다.",
+      "stipe": "불임성 기부는 자루처럼 생긴 굵은 받침으로, 진짜 자루가 아닙니다. 길이 5–15 cm, 굵기 2–5 cm로 머리 너비의 약 절반입니다. 원통형이거나 땅 쪽으로 약간 가늘어지며, 위아래가 흔히 주름지거나 접혀 있습니다. 처음에는 작은 가시가 있는 흰색이고, 나중에는 황토색에서 갈색이 되며 매끄럽고 가죽질입니다. 속은 해면질이며 잘게 칸이 나뉘어 있습니다. 머리가 부스러져 없어진 뒤에도 비어 있고 너덜너덜한 잔 모양의 자루로 겨울을 지나 이듬해 여름까지 서 있습니다. 뿌리 같은 균사속이 흙에 고정시킵니다.",
+      "flesh": "어린 기본체는 순백색이고 단단합니다. 불임성 기부는 희고 해면질이며 나중에 갈색이 됩니다. 냄새와 맛은 순하고 특징이 없습니다.",
+      "sporePrint": "포자 덩어리는 올리브갈색에서 갈색입니다. 포자는 구형이고 3.5–5.5 µm이며 뚜렷한 사마귀 돌기가 있습니다.",
+      "habitat": "부생성입니다. 침엽수림, 활엽수림, 혼합림의 땅 위에 홀로 또는 작은 무리로 나며, 특히 숲 가장자리, 빈터, 오솔길 가에 많고 공원, 목초지, 모래땅 황야, 키 작은 풀밭에도 납니다. 자실체는 7월부터 11월까지 발생하며 기록의 대부분은 9월과 10월입니다. 오래된 불임성 기부는 일 년 내내 볼 수 있습니다.",
+      "uses": "속 전체가 순백색이고 단단한 어린 시기에만 먹을 수 있습니다. 기본체가 노랗거나 올리브색으로 변하면 더 이상 먹지 않습니다. 겉껍질은 보통 벗겨 냅니다. 사용하기 전에 반드시 자실체를 세로로 잘라 보세요. 알 단계의 맹독성 광대버섯 유균은 속에 갓, 주름살, 자루의 윤곽이 보이고, 어리알버섯류는 속이 어둡고 대리석 무늬입니다.",
+      "confusion": "말불버섯(Lycoperdon perlatum)은 더 작아 너비 1.5–7 cm이고 기부가 짧으며, 원뿔 모양 가시가 떨어지면 둥근 흉터의 그물이 남습니다. 댕구알버섯(Calvatia gigantea)은 훨씬 크고 둥글며 매끄럽고, 자루 같은 기부가 없습니다. Scleroderma citrinum은 두껍고 단단하며 비늘 같은 누르스름한 겉껍질과 단단한 자흑색 속을 가지며 독버섯입니다. 알 단계의 어린 알광대버섯(Amanita phalloides)은 작고 흰 말불버섯처럼 보일 수 있지만, 세로로 자르면 갓, 주름살, 자루가 보입니다.",
+      "notes": "저장된 갓 크기는 임성 머리의 너비(3–10 cm)이고, 자루 크기는 불임성 기부를 뜻합니다. 보고된 높이는 약 5–25 cm입니다. 유럽 기록의 대부분은 8월부터 11월 사이이며 10월에 가장 많습니다. 어리고 속이 흰 때에만 먹을 수 있습니다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Didelis miškų ir aikštelių pumpotaukšlinis grybas, panašus į grūstuvą: apvali galva ant aukšto, storo, kotą primenančio sterilaus pagrindo. Jauni vaisiakūniai balti, padengti smulkiais minkštais dygliukais ir grūdeliais. Senstant jie tampa ochriniai iki rudų, galva suplyšta ir subyra, išbarstydama alyvinai rudas sporas, o tuščias pagrindas išlieka kelis mėnesius. Auga ant žemės spygliuočių ir lapuočių miškuose, miško pakraščiuose ir pievose; paplitęs Europoje ir visoje šiaurinėje vidutinio klimato juostoje.",
+      "cap": "Tikros kepurėlės nėra. Vaisinga galva apvali iki šiek tiek suplotos, 3–10 cm skersmens, ir sėdi ant sterilaus pagrindo viršaus; visas vaisiakūnis 8–20 cm aukščio, retai iki 25 cm. Jaunas baltas iki kreminio, padengtas minkštais smailiais dygliukais ir smulkesniais grūdeliais, kurie lengvai nusitrina ir palieka lygų, matinį paviršių be randelių tinklo. Vėliau tampa ochrinis, gelsvai rusvas arba šviesiai rudas. Subrendus galvos viršūnė netaisyklingai suplyšta, o plona viršutinė sienelė atkrinta gabalais.",
+      "hymenium": "Vaisingasis audinys yra gleba, užpildanti galvą. Jauna ji balta ir standi, vėliau pagelsta ir tampa alyvinė, suminkštėja ir virsta alyvinai ruda iki tamsiai rudos dulkančia sporų mase su siūlais. Lakštelių ir vamzdelių nėra.",
+      "stipe": "Sterilus pagrindas yra storas, kotą primenantis padas, o ne tikras kotas, 5–15 cm ilgio ir 2–5 cm storio, maždaug perpus siauresnis už galvą. Jis cilindriškas arba į apačią šiek tiek siaurėjantis, viršuje ir apačioje dažnai raukšlėtas ar klostuotas. Iš pradžių baltas su smulkiais dygliukais, vėliau ochrinis iki rudo, lygus ir odiškas. Viduje kempiniškas ir smulkiai kamerinis. Galvai subyrėjus, jis lieka stovėti kaip tuščias, draskytas, taurės formos kotas per visą žiemą iki kitos vasaros. Prie dirvos jį tvirtina šaknis primenančios virvelės.",
+      "flesh": "Jauna gleba grynai balta ir standi; sterilus pagrindas baltas ir kempiniškas, vėliau paruduoja. Kvapas ir skonis švelnūs, neišsiskiriantys.",
+      "sporePrint": "Sporų masė alyvinai ruda iki rudos. Sporos rutuliškos, 3,5–5,5 µm, aiškiai karpuotos.",
+      "habitat": "Saprotrofas. Auga pavieniui arba nedidelėmis grupėmis ant dirvos spygliuočių, lapuočių ir mišriuose miškuose, ypač pakraščiuose, aikštelėse ir prie takų, taip pat parkuose, ganyklose, smėlėtuose viržynuose ir žemažolėse pievose. Vaisiakūniai auga nuo liepos iki lapkričio, daugiausia radinių rugsėjį ir spalį; senų sterilių pagrindų galima rasti ištisus metus.",
+      "uses": "Valgomas tik jaunas, kol vidus visas grynai baltas ir standus; kai gleba pagelsta ar tampa alyvinė, jo nebevalgoma. Išorinė odelė paprastai nulupama. Prieš naudodami kiekvieną vaisiakūnį perpjaukite išilgai: jaunos mirtinai nuodingos musmirės, dar esančios kiaušinyje, viduje matyti kepurėlės, lakštelių ir koto kontūras, o ankštenė viduje tamsi ir marmuriška.",
+      "confusion": "Karpotasis pumpotaukšlis (Lycoperdon perlatum) mažesnis, 1,5–7 cm skersmens, trumpesniu pagrindu, o jo kūgiški dygliukai nutrynus palieka apvalių randelių tinklą. Didysis kukurdvelkis (Calvatia gigantea) daug didesnis, apvalus ir lygus, be kotą primenančio pagrindo. Gelsvoji ankštenė (Scleroderma citrinum) turi storą, kietą, žvynuotą gelsvą luobelę ir standų purpuriškai juodą vidų ir yra nuodinga. Jauna žalsvoji musmirė (Amanita phalloides) kiaušinio stadijoje gali priminti nedidelį baltą pumpotaukšlį, tačiau išilginis pjūvis atskleidžia kepurėlę, lakštelius ir kotą.",
+      "notes": "Įrašytas kepurėlės dydis yra vaisingos galvos plotis, 3–10 cm, o koto dydis nurodo sterilų pagrindą. Skelbiami aukščiai siekia nuo maždaug 5 iki 25 cm. Dauguma Europos radinių patenka tarp rugpjūčio ir lapkričio, daugiausia spalį. Valgomas tik jaunas ir viduje baltas.",
+      "names": [
+        "ilgasis pumpotaukšlis"
+      ],
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/Ilgasis_kukurdvelkis",
+        "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+        "https://www.wikidata.org/wiki/Q851354"
+      ],
+      "label": "ilgasis kukurdvelkis"
+    },
+    "lv": {
+      "description": "Liels mežu un izcirtumu pūpēdis piestas vāles formā: apaļa galva uz augstas, resnas, kātam līdzīgas sterilas pamatnes. Jauni augļķermeņi ir balti un klāti ar smalkiem mīkstiem dzeloņiem un graudiņiem. Novecojot tie kļūst okera līdz brūni, galva pārplīst un sabirst, atbrīvojot olīvbrūnas sporas, bet tukšā pamatne saglabājas mēnešiem ilgi. Aug uz zemes skujkoku un lapkoku mežos, mežmalās un pļavās; izplatīts Eiropā un visā ziemeļu mērenajā joslā.",
+      "cap": "Īstas cepurītes nav. Auglīgā galva ir apaļa līdz nedaudz saplacināta, 3–10 cm plata, un atrodas sterilās pamatnes galā; viss augļķermenis ir 8–20 cm augsts, reti līdz 25 cm. Jauna tā ir balta līdz krēmkrāsas un klāta ar mīkstiem smailiem dzeloņiem un sīkākiem graudiņiem, kas viegli noberžas un atstāj gludu, matētu virsmu bez rētiņu tīkla. Pēc tam tā kļūst okera, gaiši dzeltenbrūna vai gaiši brūna. Nobriedusi galvas virsotne neregulāri pārplīst, un plānā augšējā siena atdalās gabaliem.",
+      "hymenium": "Auglīgie audi ir gleba, kas piepilda galvu. Jauna tā ir balta un stingra, pēc tam kļūst dzeltenīga un olīvkrāsas, mīkstina un pārvēršas olīvbrūnā līdz tumši brūnā, putekļainā sporu masā ar pavedieniem. Lapiņu un stobriņu nav.",
+      "stipe": "Sterilā pamatne ir resns, kātam līdzīgs paliktnis, nevis īsts kāts, 5–15 cm garš un 2–5 cm resns, apmēram uz pusi šaurāks par galvu. Tas ir cilindrisks vai uz leju nedaudz sašaurināts, augšdaļā un apakšdaļā bieži grumbains vai krokots. Sākumā balts ar sīkiem dzeloņiem, vēlāk okera līdz brūns, gluds un ādains. Iekšpusē tas ir sūkļains un smalki kamerains. Kad galva sabirusi, tas paliek stāvam kā tukšs, saplīsis, kausveida kāts visu ziemu līdz nākamajai vasarai. Pie augsnes to piestiprina saknēm līdzīgas auklas.",
+      "flesh": "Jaunā gleba ir tīri balta un stingra; sterilā pamatne ir balta un sūkļaina, vēlāk kļūst brūna. Smarža un garša ir maigas un neizteiktas.",
+      "sporePrint": "Sporu masa ir olīvbrūna līdz brūna. Sporas ir lodveida, 3,5–5,5 µm, skaidri kārpainas.",
+      "habitat": "Saprotrofs. Aug pa vienam vai nelielās grupās uz augsnes skujkoku, lapkoku un jauktos mežos, īpaši mežmalās, izcirtumos un gar takām, kā arī parkos, ganībās, smilšainos virsājos un īszālainās pļavās. Augļķermeņi veidojas no jūlija līdz novembrim, visvairāk atradumu septembrī un oktobrī; vecas sterilās pamatnes var atrast visu gadu.",
+      "uses": "Ēdams tikai jauns, kamēr iekšpuse visa ir tīri balta un stingra; kad gleba kļūst dzeltena vai olīvkrāsas, to vairs neēd. Ārējo mizu parasti noņem. Pirms lietošanas katru augļķermeni pārgrieziet garenvirzienā: jaunai nāvējoši indīgai mušmirei, kas vēl ir olā, iekšpusē redzamas cepurītes, lapiņu un kāta aprises, bet cietpūpēdis iekšpusē ir tumšs un marmorēts.",
+      "confusion": "Kārpainais pūpēdis (Lycoperdon perlatum) ir mazāks, 1,5–7 cm plats, ar īsāku pamatni, un tā konusveida dzeloņi pēc noberšanas atstāj apaļu rētiņu tīklu. Milzu apaļpūpēdis (Calvatia gigantea) ir daudz lielāks, apaļš un gluds, bez kātam līdzīgas pamatnes. Parastajam cietpūpēdim (Scleroderma citrinum) ir bieza, cieta, zvīņaina dzeltenīga miza un stingra purpursmelna iekšpuse, un tas ir indīgs. Jauna zaļā mušmire (Amanita phalloides) olas stadijā var atgādināt nelielu baltu pūpēdi, taču garengriezumā redzama cepurīte, lapiņas un kāts.",
+      "notes": "Saglabātais cepurītes izmērs ir auglīgās galvas platums, 3–10 cm, bet kāta izmērs attiecas uz sterilo pamatni. Publicētie augstumi ir no aptuveni 5 līdz 25 cm. Lielākā daļa Eiropas atradumu ir no augusta līdz novembrim, ar maksimumu oktobrī. Ēdams tikai jauns un iekšpusē balts.",
+      "names": [
+        "kātainais zaķpūpēdis"
+      ],
+      "sourceUrls": [
+        "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/"
+      ],
+      "label": "kātainais pūpēdis"
+    },
+    "nl": {
+      "description": "Een grote stuifzwam van bossen en open plekken, gevormd als een stamper: een ronde kop op een hoge, stevige, steelachtige steriele voet. Jonge vruchtlichamen zijn wit en bedekt met fijne zachte stekeltjes en korreltjes. Met de leeftijd worden ze oker tot bruin, de kop scheurt open en brokkelt af om olijfbruine sporen vrij te laten, en de lege voet blijft maandenlang staan. Hij groeit op de grond in naald- en loofbossen, aan bosranden en in grasland en is wijdverspreid in Europa en in de hele noordelijke gematigde zone.",
+      "cap": "Een echte hoed ontbreekt. De vruchtbare kop is rond tot iets afgeplat, 3–10 cm breed, en zit boven op de steriele voet; het hele vruchtlichaam is 8–20 cm hoog, zelden tot 25 cm. Jong is hij wit tot crème en bedekt met zachte spitse stekeltjes en kleinere korreltjes, die gemakkelijk afwrijven en een glad, mat oppervlak zonder netwerk van littekens achterlaten. Daarna wordt hij oker, lichtgeelbruin of lichtbruin. Bij rijpheid scheurt de top van de kop onregelmatig open en breekt de dunne bovenwand in stukken af.",
+      "hymenium": "Het vruchtbare weefsel is een gleba die de kop vult. Die is jong wit en stevig, wordt dan geelachtig en olijfkleurig, wordt zacht en verandert in een olijfbruine tot donkerbruine, poederige sporenmassa vermengd met draden. Plaatjes en buisjes ontbreken.",
+      "stipe": "De steriele voet is een stevige, steelachtige sokkel, geen echte steel, 5–15 cm lang en 2–5 cm dik, ongeveer half zo breed als de kop. Hij is cilindrisch of naar de grond iets versmald en boven en onderaan vaak gerimpeld of geplooid. Eerst is hij wit met kleine stekeltjes, later oker tot bruin, glad en leerachtig. Van binnen is hij sponsachtig en fijn gekamerd. Nadat de kop is afgebrokkeld, blijft hij als lege, rafelige, bekervormige steel staan, de winter door tot in de volgende zomer. Wortelachtige strengen hechten hem aan de bodem.",
+      "flesh": "De jonge gleba is zuiver wit en stevig; de steriele voet is wit en sponsachtig en wordt later bruin. Geur en smaak zijn mild en niet opvallend.",
+      "sporePrint": "De sporenmassa is olijfbruin tot bruin. De sporen zijn bolvormig, 3,5–5,5 µm groot en duidelijk wrattig.",
+      "habitat": "Saprotroof. Hij groeit alleen of in kleine groepjes op de bodem in naald-, loof- en gemengde bossen, vooral aan randen, op open plekken en langs paden, en ook in parken, weilanden, zandige heiden en kort grasland. Vruchtlichamen verschijnen van juli tot november, met de meeste waarnemingen in september en oktober; oude steriele voeten zijn het hele jaar te vinden.",
+      "uses": "Alleen jong eetbaar, zolang het binnenste helemaal zuiver wit en stevig is; zodra de gleba geel of olijfkleurig wordt, wordt hij niet meer gegeten. De buitenhuid wordt meestal verwijderd. Snijd elk vruchtlichaam vóór gebruik in de lengte door: een jonge dodelijk giftige amaniet nog in het ei toont van binnen de omtrek van hoed, plaatjes en steel, en een aardappelbovist is van binnen donker en gemarmerd.",
+      "confusion": "De parelstuifzwam (Lycoperdon perlatum) is kleiner, 1,5–7 cm breed, met een kortere voet, en zijn kegelvormige stekels laten bij afwrijven een netwerk van ronde littekens achter. De reuzenbovist (Calvatia gigantea) is veel groter, rond en glad, zonder steelachtige voet. De gele aardappelbovist (Scleroderma citrinum) heeft een dikke, harde, geschubde gelige korst en een stevig paarszwart binnenste en is giftig. Een jonge groene knolamaniet (Amanita phalloides) in het eistadium kan op een kleine witte stuifzwam lijken, maar een lengtedoorsnede toont hoed, plaatjes en steel.",
+      "notes": "De opgeslagen hoedmaat is de breedte van de vruchtbare kop, 3–10 cm, en de steelmaat betreft de steriele voet. Gepubliceerde hoogtes lopen van ongeveer 5 tot 25 cm. De meeste Europese waarnemingen vallen tussen augustus en november, met een piek in oktober. Alleen jong en van binnen wit eetbaar.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Plooivoetstuifzwam",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "plooivoetstuifzwam"
+    },
+    "no": {
+      "description": "En stor røyksopp i skog og lysninger, formet som en morterstøter: et rundt hode på en høy, kraftig, stilkaktig steril fot. Unge fruktlegemer er hvite og dekket av fine myke pigger og korn. Med alderen blir de oker til brune, hodet sprekker opp og smuldrer bort og slipper ut olivenbrune sporer, og den tomme foten står igjen i månedsvis. Den vokser på bakken i bar- og løvskog, i skogkanter og på gressmark og er utbredt i Europa og i hele den nordlige tempererte sonen.",
+      "cap": "Noen egentlig hatt finnes ikke. Det fertile hodet er rundt til litt flattrykt, 3–10 cm bredt, og sitter øverst på den sterile foten; hele fruktlegemet er 8–20 cm høyt, sjelden opptil 25 cm. Ungt er det hvitt til kremfarget og dekket av myke spisse pigger og mindre korn, som lett gnis av og etterlater en glatt, matt overflate uten et nett av arr. Deretter blir det oker, lyst gulbrunt eller lysebrunt. Ved modning sprekker toppen av hodet uregelmessig opp, og den tynne øvre veggen brekker av i biter.",
+      "hymenium": "Det fertile vevet er en gleba som fyller hodet. Den er hvit og fast som ung, blir så gulaktig og olivenfarget, mykner og blir en olivenbrun til mørkebrun, pulveraktig sporemasse blandet med tråder. Skiver og rør mangler.",
+      "stipe": "Den sterile foten er en kraftig, stilkaktig sokkel, ikke en egentlig stilk, 5–15 cm lang og 2–5 cm tykk, omtrent halvparten så bred som hodet. Den er sylindrisk eller litt avsmalnende mot bakken og ofte rynket eller foldet øverst og nederst. Først er den hvit med små pigger, senere oker til brun, glatt og læraktig. Innvendig er den svampete og fint kamret. Når hodet har smuldret bort, står den igjen som en tom, fillete, begerformet stilk gjennom vinteren og inn i neste sommer. Rotaktige strenger fester den til jorda.",
+      "flesh": "Den unge glebaen er rent hvit og fast; den sterile foten er hvit og svampete og blir senere brun. Lukt og smak er milde og lite framtredende.",
+      "sporePrint": "Sporemassen er olivenbrun til brun. Sporene er kulerunde, 3,5–5,5 µm og tydelig vortete.",
+      "habitat": "Saprotrof. Den vokser enkeltvis eller i små grupper på bakken i bar-, løv- og blandingsskog, særlig i kanter, lysninger og langs stier, og også i parker, på beitemark, sandige heier og kortvokst gressmark. Fruktlegemene kommer fra juli til november, med flest funn i september og oktober; gamle sterile føtter kan finnes hele året.",
+      "uses": "Spiselig bare som ung, når innsiden er rent hvit og fast tvers gjennom; når glebaen blir gul eller olivenfarget, spises den ikke lenger. Ytterhuden fjernes vanligvis. Skjær hvert fruktlegeme på langs før bruk: en ung dødelig giftig fluesopp ennå i egget viser innvendig omrisset av hatt, skiver og stilk, og en potetrøyksopp er mørk og marmorert innvendig.",
+      "confusion": "Vorterøyksopp (Lycoperdon perlatum) er mindre, 1,5–7 cm bred, med kortere fot, og de kjegleformede piggene etterlater et nett av runde arr når de gnis av. Kjemperøyksopp (Calvatia gigantea) er mye større, rund og glatt, uten stilkaktig fot. Gul potetrøyksopp (Scleroderma citrinum) har et tykt, hardt, skjellete gulaktig skall og et fast purpursvart indre og er giftig. En ung grønn fluesopp (Amanita phalloides) i eggstadiet kan ligne en liten hvit røyksopp, men et lengdesnitt viser hatt, skiver og stilk.",
+      "notes": "Den lagrede hattstørrelsen er bredden på det fertile hodet, 3–10 cm, og stilkstørrelsen gjelder den sterile foten. Publiserte høyder går fra omkring 5 til 25 cm. De fleste europeiske funn ligger mellom august og november, med en topp i oktober. Spiselig bare som ung og hvit innvendig.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q851354",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "stilkrøyksopp"
+    },
+    "pl": {
+      "description": "Duża purchawka lasów i polan w kształcie tłuczka: kulista główka na wysokiej, grubej, przypominającej trzon płonnej podstawie. Młode owocniki są białe i pokryte delikatnymi miękkimi kolcami i ziarenkami. Z wiekiem stają się ochrowe do brązowych, główka pęka i rozpada się, uwalniając oliwkowobrązowe zarodniki, a pusta podstawa utrzymuje się przez wiele miesięcy. Rośnie na ziemi w lasach iglastych i liściastych, na skrajach lasów i w murawach; jest szeroko rozpowszechniona w Europie i w całej północnej strefie umiarkowanej.",
+      "cap": "Prawdziwego kapelusza brak. Płodna główka jest kulista do lekko spłaszczonej, ma 3–10 cm średnicy i siedzi na szczycie płonnej podstawy; cały owocnik ma 8–20 cm wysokości, rzadko do 25 cm. Za młodu jest biała do kremowej i pokryta miękkimi ostrymi kolcami oraz drobniejszymi ziarenkami, które łatwo się ścierają i pozostawiają gładką, matową powierzchnię bez siateczki blizn. Potem staje się ochrowa, płowa lub jasnobrązowa. W dojrzałości szczyt główki nieregularnie pęka, a cienka górna ściana odpada kawałkami.",
+      "hymenium": "Tkanką płodną jest gleba wypełniająca główkę. Za młodu jest biała i jędrna, potem żółknie i oliwkowieje, mięknie i zamienia się w oliwkowobrązową do ciemnobrązowej pylącą masę zarodników zmieszaną z włóknami. Blaszek ani rurek brak.",
+      "stipe": "Płonna podstawa to gruby, trzonopodobny cokół, a nie prawdziwy trzon, długi na 5–15 cm i gruby na 2–5 cm, mniej więcej o połowę węższy od główki. Jest walcowata lub ku dołowi lekko zwężona, przy szczycie i u dołu często pomarszczona lub pofałdowana. Początkowo biała z drobnymi kolcami, później ochrowa do brązowej, gładka i skórzasta. Wewnątrz gąbczasta i drobnokomorowa. Po rozpadzie główki stoi jako pusta, poszarpana, kubkowata nóżka przez zimę aż do następnego lata. Do gleby przytwierdzają ją korzeniowate sznury.",
+      "flesh": "Młoda gleba jest czysto biała i jędrna; płonna podstawa jest biała i gąbczasta, później brązowieje. Zapach i smak łagodne, niewyraźne.",
+      "sporePrint": "Masa zarodników oliwkowobrązowa do brązowej. Zarodniki kuliste, 3,5–5,5 µm średnicy, wyraźnie brodawkowane.",
+      "habitat": "Saprotrof. Rośnie pojedynczo lub w małych grupach na glebie w lasach iglastych, liściastych i mieszanych, zwłaszcza na skrajach, polanach i przy drogach, a także w parkach, na pastwiskach, piaszczystych wrzosowiskach i w niskich murawach. Owocniki pojawiają się od lipca do listopada, najwięcej notowań przypada na wrzesień i październik; stare płonne podstawy można znaleźć przez cały rok.",
+      "uses": "Jadalna tylko za młodu, gdy wnętrze jest w całości czysto białe i jędrne; gdy gleba zżółknie lub zoliwkowieje, już się jej nie je. Zewnętrzną skórkę zwykle się usuwa. Każdy owocnik przed użyciem przekrój wzdłuż: młody śmiertelnie trujący muchomor jeszcze w jaju ma w środku zarys kapelusza, blaszek i trzonu, a tęgoskór jest w środku ciemny i marmurkowy.",
+      "confusion": "Purchawka chropowata (Lycoperdon perlatum) jest mniejsza, ma 1,5–7 cm średnicy i krótszą podstawę, a jej stożkowate kolce po starciu zostawiają siateczkę okrągłych blizn. Czasznica olbrzymia (Calvatia gigantea) jest znacznie większa, kulista i gładka, bez trzonopodobnej podstawy. Tęgoskór cytrynowy (Scleroderma citrinum) ma grubą, twardą, łuseczkowatą żółtawą okrywę i zwarte purpurowoczarne wnętrze i jest trujący. Młody muchomor zielonawy (Amanita phalloides) w stadium jaja może przypominać małą białą purchawkę, ale przekrój podłużny ujawnia kapelusz, blaszki i trzon.",
+      "notes": "Zapisany rozmiar kapelusza to szerokość płodnej główki, 3–10 cm, a rozmiar trzonu dotyczy płonnej podstawy. Publikowane wysokości wynoszą od około 5 do 25 cm. Większość europejskich notowań przypada na okres od sierpnia do listopada, ze szczytem w październiku. Jadalna tylko za młodu i gdy wnętrze jest białe.",
+      "names": [
+        "purchawka fiolowata",
+        "czasznica workowata"
+      ],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Purchawka_workowata",
+        "https://www.wikidata.org/wiki/Q851354"
+      ],
+      "label": "purchawka workowata"
+    },
+    "pt": {
+      "description": "Uma grande bufa-de-lobo de bosques e clareiras, em forma de pilão: uma cabeça arredondada sobre uma base estéril alta, grossa e semelhante a um pé. Os exemplares jovens são brancos e cobertos de finos espinhos moles e grânulos. Com a idade tornam-se ocre a castanhos, a cabeça rasga-se e desfaz-se para libertar esporos castanho-azeitona, e a base vazia persiste durante meses. Cresce no solo em bosques de coníferas e de folhosas, em orlas de bosque e em prados, e está espalhada pela Europa e por toda a zona temperada norte.",
+      "cap": "Não há um verdadeiro chapéu. A cabeça fértil é arredondada a ligeiramente achatada, com 3–10 cm de largura, e assenta no topo da base estéril; o corpo frutífero inteiro mede 8–20 cm de altura, raramente até 25 cm. Em jovem é branco a creme e coberto de espinhos moles e pontiagudos e de grânulos mais pequenos, que saem facilmente e deixam uma superfície lisa e baça sem rede de cicatrizes. Depois torna-se ocre, camurça ou castanho-claro. Na maturidade, o topo da cabeça rasga-se irregularmente e a fina parede superior solta-se aos bocados.",
+      "hymenium": "O tecido fértil é uma gleba que enche a cabeça. Em jovem é branca e firme; depois torna-se amarelada e cor de azeitona, amolece e transforma-se numa massa de esporos pulverulenta, castanho-azeitona a castanho-escura, misturada com filamentos. Não há lamelas nem tubos.",
+      "stipe": "A base estéril é um pedestal grosso semelhante a um pé, não um pé verdadeiro, com 5–15 cm de comprimento e 2–5 cm de espessura, cerca de metade da largura da cabeça. É cilíndrica ou ligeiramente estreitada para o solo e muitas vezes enrugada ou pregueada em cima e em baixo. Primeiro é branca com pequenos espinhos, depois ocre a castanha, lisa e coriácea. Por dentro é esponjosa e finamente compartimentada. Depois de a cabeça se desfazer, fica de pé como um pé vazio, esfarrapado e em forma de taça durante todo o inverno e até ao verão seguinte. Cordões semelhantes a raízes prendem-na ao solo.",
+      "flesh": "A gleba jovem é branca pura e firme; a base estéril é branca e esponjosa e mais tarde acastanha. O cheiro e o sabor são suaves e pouco marcados.",
+      "sporePrint": "A massa de esporos é castanho-azeitona a castanha. Os esporos são globosos, com 3,5–5,5 µm, e nitidamente verrugosos.",
+      "habitat": "Saprotrófica. Cresce isolada ou em pequenos grupos no solo de bosques de coníferas, de folhosas e mistos, sobretudo em orlas, clareiras e junto a caminhos, e também em parques, pastagens, charnecas arenosas e relvados baixos. Frutifica de julho a novembro, com a maioria dos registos em setembro e outubro; as bases estéreis velhas encontram-se todo o ano.",
+      "uses": "Comestível apenas em jovem, quando o interior é todo branco puro e firme; quando a gleba amarelece ou fica cor de azeitona deixa de ser consumida. A pele exterior costuma ser retirada. Corte cada exemplar ao comprido antes de usar: uma jovem amanita mortal ainda no ovo mostra no interior o contorno de um chapéu, lamelas e pé, e um esclerodermo é escuro e marmoreado por dentro.",
+      "confusion": "A bexiga-de-lobo (Lycoperdon perlatum) é mais pequena, com 1,5–7 cm de largura e base mais curta, e os seus espinhos cónicos deixam uma rede de cicatrizes redondas quando esfregados. A bufa-de-lobo-gigante (Calvatia gigantea) é muito maior, redonda e lisa, sem base semelhante a um pé. Scleroderma citrinum tem uma casca grossa, dura, escamosa e amarelada e um interior firme negro-arroxeado, e é tóxico. Um jovem chapéu-da-morte (Amanita phalloides) na fase de ovo pode parecer uma pequena bufa-de-lobo branca, mas um corte longitudinal mostra chapéu, lamelas e pé.",
+      "notes": "O tamanho de chapéu guardado é a largura da cabeça fértil, 3–10 cm, e o tamanho do pé refere-se à base estéril. As alturas publicadas vão de cerca de 5 a 25 cm. A maioria dos registos europeus situa-se entre agosto e novembro, com um pico em outubro. Comestível apenas em jovem e branca por dentro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mare de tip pufai, din păduri și luminișuri, în formă de pisălog: un cap rotunjit pe o bază sterilă înaltă, groasă, asemănătoare unui picior. Exemplarele tinere sunt albe și acoperite cu țepi fini și moi și cu granule. Odată cu vârsta devin ocru până la brune, capul se rupe și se fărâmițează eliberând spori brun-măslinii, iar baza goală rămâne luni de zile. Crește pe sol în păduri de conifere și de foioase, la marginea pădurilor și în pajiști și este răspândită în Europa și în întreaga zonă temperată nordică.",
+      "cap": "Nu are o pălărie adevărată. Capul fertil este rotunjit până la ușor turtit, lat de 3–10 cm, și stă în vârful bazei sterile; întregul corp fructifer are 8–20 cm înălțime, rar până la 25 cm. Tânăr, este alb până la crem și acoperit cu țepi moi și ascuțiți și cu granule mai mici, care se șterg ușor și lasă o suprafață netedă și mată, fără o rețea de cicatrice. Apoi devine ocru, gălbui-brun sau brun-deschis. La maturitate, vârful capului se rupe neregulat, iar peretele superior subțire se desprinde bucată cu bucată.",
+      "hymenium": "Țesutul fertil este o glebă care umple capul. Tânără, este albă și fermă, apoi devine gălbuie și măslinie, se înmoaie și se transformă într-o masă sporală pulverulentă, brun-măslinie până la brun-închis, amestecată cu filamente. Nu are lamele și nici tuburi.",
+      "stipe": "Baza sterilă este un soclu gros asemănător unui picior, nu un picior adevărat, lung de 5–15 cm și gros de 2–5 cm, cam pe jumătate cât lățimea capului. Este cilindrică sau ușor îngustată spre sol și adesea zbârcită sau pliată sus și jos. La început este albă, cu țepi mici, apoi ocru până la brună, netedă și pieloasă. În interior este buretoasă și fin compartimentată. După ce capul s-a fărâmițat, rămâne în picioare ca un picior gol, zdrențuit, în formă de cupă toată iarna și până în vara următoare. Cordoane asemănătoare rădăcinilor o fixează în sol.",
+      "flesh": "Gleba tânără este alb-pur și fermă; baza sterilă este albă și buretoasă și mai târziu se brunifică. Mirosul și gustul sunt blânde și nespecifice.",
+      "sporePrint": "Masa sporală este brun-măslinie până la brună. Sporii sunt globuloși, de 3,5–5,5 µm, clar verucoși.",
+      "habitat": "Saprotrofă. Crește solitar sau în grupuri mici pe sol în păduri de conifere, de foioase și mixte, mai ales la margini, în luminișuri și de-a lungul potecilor, și de asemenea în parcuri, pășuni, bărăgane nisipoase și pajiști cu iarbă scurtă. Fructifică din iulie până în noiembrie, cele mai multe înregistrări fiind în septembrie și octombrie; bazele sterile vechi se găsesc tot anul.",
+      "uses": "Comestibilă doar când este tânără, când interiorul este în întregime alb-pur și ferm; când gleba se îngălbenește sau devine măslinie nu se mai consumă. Pielița exterioară se îndepărtează de obicei. Tăiați fiecare exemplar pe lungime înainte de folosire: o amanită mortală tânără, încă în ou, arată în interior conturul pălăriei, al lamelelor și al piciorului, iar un sclerodermă este închis la culoare și marmorat în interior.",
+      "confusion": "Cașul ciorii (Lycoperdon perlatum) este mai mic, lat de 1,5–7 cm, cu o bază mai scurtă, iar țepii săi conici lasă, când sunt șterși, o rețea de cicatrice rotunde. Bășica porcului (Calvatia gigantea) este mult mai mare, rotundă și netedă, fără bază asemănătoare unui picior. Scleroderma citrinum are o coajă groasă, tare, solzoasă, gălbuie și un interior ferm negru-purpuriu și este toxică. Un buretele viperei (Amanita phalloides) tânăr, în stadiul de ou, poate semăna cu un mic pufai alb, dar o secțiune longitudinală arată pălăria, lamelele și piciorul.",
+      "notes": "Mărimea pălăriei stocată este lățimea capului fertil, 3–10 cm, iar mărimea piciorului se referă la baza sterilă. Înălțimile publicate variază de la circa 5 la 25 cm. Cele mai multe înregistrări europene cad între august și noiembrie, cu un maxim în octombrie. Comestibilă doar tânără și albă în interior.",
+      "names": [],
+      "sourceUrls": [
+        "https://ro.wikipedia.org/wiki/Lycoperdon_excipuliforme",
+        "https://www.wikidata.org/wiki/Q851354"
+      ],
+      "label": "ghioaga iepurilor"
+    },
+    "ru": {
+      "description": "Крупный дождевик лесов и полян в форме пестика: округлая головка на высоком, толстом, похожем на ножку стерильном основании. Молодые плодовые тела белые и покрыты тонкими мягкими шипиками и зёрнышками. С возрастом они становятся охристыми до бурых, головка разрывается и рассыпается, высвобождая оливково-бурые споры, а пустое основание сохраняется месяцами. Растёт на земле в хвойных и лиственных лесах, на опушках и лугах; распространён в Европе и по всей северной умеренной зоне.",
+      "cap": "Настоящей шляпки нет. Плодущая головка округлая или слегка приплюснутая, 3–10 см в поперечнике, и сидит на верхушке стерильного основания; всё плодовое тело высотой 8–20 см, редко до 25 см. В молодости она белая или кремовая, покрыта мягкими острыми шипиками и более мелкими зёрнышками, которые легко стираются и оставляют гладкую матовую поверхность без сетки рубчиков. Затем она становится охристой, буровато-жёлтой или светло-бурой. При созревании верхушка головки неровно разрывается, и тонкая верхняя стенка отламывается кусками.",
+      "hymenium": "Плодущая ткань — глеба, заполняющая головку. В молодости она белая и плотная, затем желтеет и оливковеет, размягчается и превращается в оливково-бурую до тёмно-бурой порошистую массу спор с нитями. Пластинок и трубочек нет.",
+      "stipe": "Стерильное основание — толстая подставка, похожая на ножку, а не настоящая ножка, длиной 5–15 см и толщиной 2–5 см, примерно вдвое уже головки. Оно цилиндрическое или слегка сужено книзу, вверху и внизу часто морщинистое или складчатое. Сначала белое с мелкими шипиками, позже охристое до бурого, гладкое и кожистое. Внутри губчатое, мелкоячеистое. После того как головка рассыплется, оно остаётся стоять пустой, рваной, бокаловидной ножкой всю зиму и до следующего лета. К почве его прикрепляют корнеподобные тяжи.",
+      "flesh": "Молодая глеба чисто-белая и плотная; стерильное основание белое и губчатое, позже буреет. Запах и вкус мягкие, невыразительные.",
+      "sporePrint": "Масса спор оливково-бурая до бурой. Споры шаровидные, 3,5–5,5 мкм, отчётливо бородавчатые.",
+      "habitat": "Сапротроф. Растёт поодиночке или небольшими группами на почве в хвойных, лиственных и смешанных лесах, особенно на опушках, полянах и у дорожек, а также в парках, на пастбищах, песчаных пустошах и низкотравных лугах. Плодовые тела появляются с июля по ноябрь, больше всего находок в сентябре и октябре; старые стерильные основания можно найти круглый год.",
+      "uses": "Съедобен только в молодости, пока внутри он целиком чисто-белый и плотный; когда глеба желтеет или оливковеет, его уже не едят. Наружную кожицу обычно снимают. Перед использованием разрезайте каждое плодовое тело вдоль: у молодого смертельно ядовитого мухомора, ещё находящегося в яйце, внутри виден контур шляпки, пластинок и ножки, а ложнодождевик внутри тёмный и мраморный.",
+      "confusion": "Дождевик шиповатый (Lycoperdon perlatum) мельче, 1,5–7 см в поперечнике, с более коротким основанием, а его конические шипики при стирании оставляют сетку круглых рубчиков. Головач гигантский (Calvatia gigantea) намного крупнее, округлый и гладкий, без похожего на ножку основания. Ложнодождевик обыкновенный (Scleroderma citrinum) имеет толстую, твёрдую, чешуйчатую желтоватую оболочку и плотную пурпурно-чёрную мякоть и ядовит. Молодая бледная поганка (Amanita phalloides) в стадии яйца может походить на маленький белый дождевик, но продольный разрез показывает шляпку, пластинки и ножку.",
+      "notes": "Сохранённый размер шляпки — ширина плодущей головки, 3–10 см, а размер ножки относится к стерильному основанию. Опубликованные значения высоты — примерно от 5 до 25 см. Большинство европейских находок приходится на период с августа по ноябрь, с пиком в октябре. Съедобен только молодым и белым внутри.",
+      "names": [
+        "дождевик удлинённый"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5243279",
+        "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/"
+      ],
+      "label": "головач продолговатый"
+    },
+    "sk": {
+      "description": "Veľká prášnica lesov a rúbanísk v tvare tĺčika: guľovitá hlava na vysokej, hrubej, hlúbikovitej sterilnej báze. Mladé plodnice sú biele a pokryté jemnými mäkkými ostňami a zrnkami. Starnutím okrovejú až hnednú, hlava sa roztrhne a rozpadne a uvoľní olivovohnedé výtrusy a prázdna báza vydrží celé mesiace. Rastie na zemi v ihličnatých aj listnatých lesoch, na okrajoch lesov a v trávnatých porastoch a je rozšírená v Európe a v celom miernom pásme severnej pologule.",
+      "cap": "Pravý klobúk chýba. Plodná hlava je guľovitá až mierne sploštená, 3–10 cm široká a sedí na vrchole sterilnej bázy; celá plodnica je 8–20 cm vysoká, zriedka až 25 cm. Za mladi je biela až krémová a pokrytá mäkkými špicatými ostňami a drobnejšími zrnkami, ktoré ľahko odpadávajú a zanechávajú hladký matný povrch bez sieťky jazvičiek. Potom okrovie, žltohnedne alebo svetlo hnedne. V dospelosti sa vrchol hlavy nepravidelne roztrhne a tenká horná stena sa odlupuje po kúskoch.",
+      "hymenium": "Plodné pletivo je gleba, ktorá vypĺňa hlavu. Za mladi je biela a pevná, potom žltne a olivovie, mäkne a mení sa na olivovohnedú až tmavohnedú práškovitú výtrusnú hmotu premiešanú s vláknami. Lupene ani rúrky nemá.",
+      "stipe": "Sterilná báza je hrubý hlúbikovitý podstavec, nie pravý hlúbik, 5–15 cm dlhý a 2–5 cm hrubý, asi o polovicu užší ako hlava. Je valcovitá alebo k zemi mierne zúžená, hore a dole často vráskavá alebo zvlnená. Spočiatku je biela s drobnými ostňami, neskôr okrová až hnedá, hladká a kožovitá. Vnútri je hubovitá a jemne komôrkovitá. Po rozpade hlavy zostáva ako prázdna, roztrhaná, pohárikovitá noha cez zimu až do ďalšieho leta. K pôde ju pripevňujú korienkovité povrázky.",
+      "flesh": "Mladá gleba je čisto biela a pevná; sterilná báza je biela a hubovitá, neskôr hnedne. Vôňa a chuť sú mierne a nevýrazné.",
+      "sporePrint": "Výtrusná hmota je olivovohnedá až hnedá. Výtrusy sú guľovité, 3,5–5,5 µm veľké a zreteľne bradavičnaté.",
+      "habitat": "Saprotrof. Rastie jednotlivo alebo v malých skupinách na pôde v ihličnatých, listnatých aj zmiešaných lesoch, najmä na okrajoch, rúbaniskách a pozdĺž ciest, a tiež v parkoch, na pasienkoch, piesočnatých vresoviskách a v nízkych trávnatých porastoch. Plodnice tvorí od júla do novembra, najviac nálezov je v septembri a októbri; staré sterilné bázy možno nájsť celý rok.",
+      "uses": "Jedlá iba za mladi, kým je vnútri celá čisto biela a pevná; keď gleba zožltne alebo zolivovie, už sa neje. Vonkajšia šupka sa zvyčajne odstraňuje. Každú plodnicu pred použitím pozdĺžne prerežte: mladá smrteľne jedovatá muchotrávka ešte vo vajíčku ukazuje vnútri obrys klobúka, lupeňov a hlúbika a pestrec je vnútri tmavý a mramorovaný.",
+      "confusion": "Prášnica bradavičnatá (Lycoperdon perlatum) je menšia, 1,5–7 cm široká, s kratšou bázou a jej kužeľovité ostne po zotretí zanechávajú sieťku okrúhlych jazvičiek. Vatovec obrovský (Calvatia gigantea) je oveľa väčší, guľatý a hladký, bez hlúbikovitej bázy. Pestrec obyčajný (Scleroderma citrinum) má hrubú, tvrdú, šupinatú žltkastú šupku a pevné purpurovočierne vnútro a je jedovatý. Mladá muchotrávka zelená (Amanita phalloides) v štádiu vajíčka môže vyzerať ako malá biela prášnica, ale pozdĺžny rez ukáže klobúk, lupene a hlúbik.",
+      "notes": "Uložená veľkosť klobúka je šírka plodnej hlavy, 3–10 cm, a veľkosť hlúbika zodpovedá sterilnej báze. Publikované výšky sa pohybujú zhruba od 5 do 25 cm. Väčšina európskych nálezov pripadá na obdobie od augusta do novembra s vrcholom v októbri. Jedlá iba za mladi a vnútri biela.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=931915",
+        "https://www.gbif.org/species/5243279",
+        "https://botany.cz/cs/lycoperdon-excipuliforme/"
+      ],
+      "label": "rozpadavec stopkatý"
+    },
+    "sl": {
+      "description": "Velika prašnica gozdov in jas v obliki pestiča: okrogla glava na visokem, debelem, betu podobnem sterilnem podnožju. Mladi trosnjaki so beli in pokriti z drobnimi mehkimi bodicami in zrnci. S starostjo postanejo okrasti do rjavi, glava se raztrga in razpade ter sprosti olivno rjave trose, prazno podnožje pa vztraja več mesecev. Raste na tleh v iglastih in listnatih gozdovih, na gozdnih robovih in na travnikih ter je razširjena po Evropi in po vsem severnem zmernem pasu.",
+      "cap": "Pravega klobuka ni. Plodna glava je okrogla do rahlo sploščena, široka 3–10 cm, in sedi na vrhu sterilnega podnožja; ves trosnjak je visok 8–20 cm, redko do 25 cm. Mlada je bela do kremasta in pokrita z mehkimi koničastimi bodicami in drobnejšimi zrnci, ki se zlahka odrgnejo in pustijo gladko, motno površino brez mrežice brazgotin. Nato postane okrasta, bledo rumenorjava ali svetlo rjava. Ob zrelosti se vrh glave nepravilno raztrga, tanka zgornja stena pa odpada v kosih.",
+      "hymenium": "Plodno tkivo je gleba, ki zapolnjuje glavo. Mlada je bela in čvrsta, nato porumeni in postane olivna, se zmehča in spremeni v olivno rjavo do temno rjavo prašnato trosovno maso, pomešano z nitmi. Lističev in cevk ni.",
+      "stipe": "Sterilno podnožje je debel, betu podoben podstavek, ne pravi bet, dolg 5–15 cm in debel 2–5 cm, približno pol tako širok kot glava. Je valjast ali proti tlom rahlo zožen, zgoraj in spodaj pogosto naguban ali zgrbančen. Sprva je bel z drobnimi bodicami, pozneje okrast do rjav, gladek in usnjat. V notranjosti je gobast in drobno prekatast. Ko glava razpade, ostane kot prazen, razcefran, čašast pecelj čez zimo do naslednjega poletja. Na tla ga pritrjujejo koreninam podobne vrvice.",
+      "flesh": "Mlada gleba je čisto bela in čvrsta; sterilno podnožje je belo in gobasto ter pozneje porjavi. Vonj in okus sta blaga in neizrazita.",
+      "sporePrint": "Trosovna masa je olivno rjava do rjava. Trosi so kroglasti, 3,5–5,5 µm veliki in izrazito bradavičasti.",
+      "habitat": "Saprotrof. Raste posamič ali v manjših skupinah na tleh v iglastih, listnatih in mešanih gozdovih, zlasti na robovih, jasah in ob poteh, pa tudi v parkih, na pašnikih, peščenih resavah in nizkih travnikih. Trosnjaki se pojavljajo od julija do novembra, največ najdb je septembra in oktobra; stara sterilna podnožja je mogoče najti vse leto.",
+      "uses": "Užitna le mlada, ko je notranjost v celoti čisto bela in čvrsta; ko gleba porumeni ali postane olivna, se ne uživa več. Zunanjo kožico običajno odstranimo. Vsak trosnjak pred uporabo prerežite po dolgem: mlada smrtno strupena mušnica še v jajcu kaže v notranjosti obris klobuka, lističev in beta, trdokožnica pa je v notranjosti temna in marmorirana.",
+      "confusion": "Betičasta prašnica (Lycoperdon perlatum) je manjša, široka 1,5–7 cm, s krajšim podnožjem, njene stožčaste bodice pa po odrgnjenju pustijo mrežico okroglih brazgotin. Orjaška plešivka (Calvatia gigantea) je mnogo večja, okrogla in gladka, brez betu podobnega podnožja. Navadna trdokožnica (Scleroderma citrinum) ima debelo, trdo, luskasto rumenkasto ovojnico in čvrsto vijoličasto črno notranjost ter je strupena. Mlada zelena mušnica (Amanita phalloides) v stadiju jajca je lahko podobna majhni beli prašnici, vendar vzdolžni prerez pokaže klobuk, lističe in bet.",
+      "notes": "Shranjena velikost klobuka je širina plodne glave, 3–10 cm, velikost beta pa se nanaša na sterilno podnožje. Objavljene višine segajo od približno 5 do 25 cm. Večina evropskih najdb je med avgustom in novembrom, z vrhom oktobra. Užitna le mlada in v notranjosti bela.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "visoka prašnica"
+    },
+    "sr": {
+      "description": "Велика пухара шума и пропланака у облику тучка: округла глава на високом, дебелом, дршци сличном стерилном подножју. Млада плодна тела су бела и прекривена ситним меким бодљама и зрнцима. Старењем постају окераста до смеђа, глава се поцепа и распадне и ослободи маслинастосмеђе споре, а празно подножје остаје месецима. Расте на земљи у четинарским и листопадним шумама, на ивицама шума и на травњацима, а распрострањена је у Европи и у целом северном умереном појасу.",
+      "cap": "Правог шешира нема. Плодна глава је округла до благо спљоштена, широка 3–10 cm, и седи на врху стерилног подножја; цело плодно тело високо је 8–20 cm, ретко до 25 cm. Млада је бела до крем боје и прекривена меким шиљатим бодљама и ситнијим зрнцима, која се лако отру и остављају глатку, мат површину без мрежице ожиљака. Затим постаје окераста, жућкастосмеђа или светлосмеђа. У зрелости се врх главе неправилно поцепа, а танки горњи зид отпада у комадима.",
+      "hymenium": "Плодно ткиво је глеба која испуњава главу. Млада је бела и чврста, затим пожути и постане маслинаста, омекша и претвори се у маслинастосмеђу до тамносмеђу прашкасту масу спора помешану с нитима. Листића ни цевчица нема.",
+      "stipe": "Стерилно подножје је дебело постоље слично дршци, а не права дршка, дугачко 5–15 cm и дебело 2–5 cm, отприлике упола уже од главе. Ваљкасто је или ка земљи благо сужено, при врху и при дну често наборано. У почетку је бело са ситним бодљама, касније окерасто до смеђе, глатко и кожасто. Изнутра је сунђерасто и ситно коморасто. Након распада главе остаје као празна, поцепана, пехараста нога преко зиме све до следећег лета. За земљу га причвршћују корену сличне врпце.",
+      "flesh": "Млада глеба је чисто бела и чврста; стерилно подножје је бело и сунђерасто, касније посмеђи. Мирис и укус су благи и неупадљиви.",
+      "sporePrint": "Маса спора је маслинастосмеђа до смеђа. Споре су лоптасте, 3,5–5,5 µm, изразито брадавичасте.",
+      "habitat": "Сапротроф. Расте појединачно или у малим групама на земљи у четинарским, листопадним и мешовитим шумама, нарочито на ивицама, пропланцима и поред путева, као и у парковима, на пашњацима, песковитим вриштинама и ниским травњацима. Плодна тела се јављају од јула до новембра, а највише налаза је у септембру и октобру; стара стерилна подножја могу се наћи током целе године.",
+      "uses": "Јестива само млада, док је изнутра потпуно чисто бела и чврста; када глеба пожути или постане маслинаста, више се не једе. Спољна кожица се обично уклања. Свако плодно тело пре употребе пресеците по дужини: млада смртоносна пупавка још у јајету изнутра показује обрис шешира, листића и дршке, а отровна пухара је изнутра тамна и мраморирана.",
+      "confusion": "Тикваста пухара (Lycoperdon perlatum) је мања, широка 1,5–7 cm, с краћим подножјем, а њене купасте бодље после отирања остављају мрежицу округлих ожиљака. Велика пухара (Calvatia gigantea) много је већа, округла и глатка, без подножја налик дршци. Отровна пухара (Scleroderma citrinum) има дебео, тврд, љуспаст жућкаст омотач и чврсту љубичастоцрну унутрашњост и отровна је. Млада зелена пупавка (Amanita phalloides) у стадијуму јајета може личити на малу белу пухару, али уздужни пресек открива шешир, листиће и дршку.",
+      "notes": "Сачувана величина шешира је ширина плодне главе, 3–10 cm, а величина дршке односи се на стерилно подножје. Објављене висине крећу се отприлике од 5 до 25 cm. Већина европских налаза пада између августа и новембра, са врхунцем у октобру. Јестива само млада и изнутра бела.",
+      "names": [],
+      "sourceUrls": [
+        "https://sr.wikipedia.org/wiki/%D0%92%D1%80%D0%B5%D1%9B%D0%B0%D1%81%D1%82%D0%B0_%D0%BF%D1%83%D1%85%D0%B0%D1%80%D0%B0",
+        "https://www.wikidata.org/wiki/Q851354"
+      ],
+      "label": "врећаста пухара"
+    },
+    "sv": {
+      "description": "En stor röksvamp i skogar och gläntor, formad som en mortelstöt: ett runt huvud på en hög, kraftig, foterlik steril bas. Unga fruktkroppar är vita och täckta av fina mjuka taggar och korn. Med åldern blir de ockra till bruna, huvudet spricker upp och smulas sönder och släpper ut olivbruna sporer, och den tomma basen står kvar i månader. Den växer på marken i barr- och lövskog, i skogsbryn och på gräsmarker och är spridd i Europa och i hela den norra tempererade zonen.",
+      "cap": "Någon egentlig hatt finns inte. Det fertila huvudet är runt till något tillplattat, 3–10 cm brett, och sitter överst på den sterila basen; hela fruktkroppen är 8–20 cm hög, sällan upp till 25 cm. Ung är den vit till krämfärgad och täckt av mjuka spetsiga taggar och mindre korn, som lätt gnids av och lämnar en slät, matt yta utan ett nät av ärr. Sedan blir den ockra, ljust gulbrun eller ljusbrun. Vid mognad spricker huvudets topp upp oregelbundet och den tunna övre väggen bryts bort bitvis.",
+      "hymenium": "Den fertila vävnaden är en gleba som fyller huvudet. Den är vit och fast som ung, blir sedan gulaktig och olivfärgad, mjuknar och blir en olivbrun till mörkbrun, pulvrig spormassa blandad med trådar. Skivor och rör saknas.",
+      "stipe": "Den sterila basen är en kraftig, foterlik sockel, inte en egentlig fot, 5–15 cm lång och 2–5 cm tjock, ungefär hälften så bred som huvudet. Den är cylindrisk eller något avsmalnande mot marken och ofta rynkig eller veckad upptill och nedtill. Först är den vit med små taggar, senare ockra till brun, slät och läderartad. Invändigt är den svampig och fint kammarindelad. När huvudet har smulats bort står den kvar som en tom, trasig, bägarformad fot vintern igenom och in i nästa sommar. Rotlika strängar fäster den i marken.",
+      "flesh": "Den unga glebans kött är rent vitt och fast; den sterila basen är vit och svampig och blir senare brun. Lukt och smak är milda och inte framträdande.",
+      "sporePrint": "Spormassan är olivbrun till brun. Sporerna är klotrunda, 3,5–5,5 µm och tydligt vårtiga.",
+      "habitat": "Saprotrof. Den växer ensam eller i små grupper på marken i barr-, löv- och blandskog, särskilt i bryn, gläntor och längs stigar, och även i parker, på betesmarker, sandiga hedar och kortvuxna gräsmarker. Fruktkropparna kommer från juli till november, med flest fynd i september och oktober; gamla sterila baser kan hittas året runt.",
+      "uses": "Ätlig endast som ung, när insidan är rent vit och fast rakt igenom; när glebans färg blir gul eller oliv äts den inte längre. Ytterhuden tas oftast bort. Skär varje fruktkropp på längden före användning: en ung dödligt giftig flugsvamp ännu i ägget visar inuti konturerna av hatt, skivor och fot, och en rottryffel är mörk och marmorerad inuti.",
+      "confusion": "Vårtig röksvamp (Lycoperdon perlatum) är mindre, 1,5–7 cm bred, med kortare bas, och dess kägelformade taggar lämnar ett nät av runda ärr när de gnids av. Jätteröksvamp (Calvatia gigantea) är mycket större, rund och slät, utan foterlik bas. Gul rottryffel (Scleroderma citrinum) har ett tjockt, hårt, fjälligt gulaktigt skal och ett fast purpursvart inre och är giftig. En ung lömsk flugsvamp (Amanita phalloides) i äggstadiet kan likna en liten vit röksvamp, men ett längdsnitt visar hatt, skivor och fot.",
+      "notes": "Den sparade hattstorleken är bredden på det fertila huvudet, 3–10 cm, och fotstorleken gäller den sterila basen. Publicerade höjder sträcker sig från omkring 5 till 25 cm. De flesta europeiska fynd faller mellan augusti och november, med en topp i oktober. Ätlig endast som ung och vit inuti.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/L%C3%A5ngfotad_r%C3%B6ksvamp",
+        "https://www.latvijasdaba.lv/senes/calvatia-excipuliformis-perspers-perdeck/",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "långfotad röksvamp"
+    },
+    "tr": {
+      "description": "Ormanların ve açıklıkların havan eli biçimli büyük bir puf mantarı: uzun, kalın, sapa benzeyen kısır bir tabanın üzerinde yuvarlak bir baş. Genç meyve gövdeleri beyazdır ve ince, yumuşak dikenler ile taneciklerle kaplıdır. Yaşlandıkça okra ile kahverengi arası bir renk alırlar, baş yırtılıp ufalanarak zeytin kahverengi sporları serbest bırakır ve boş taban aylarca kalır. İğne yapraklı ve yaprak döken ormanlarda, orman kenarlarında ve çayırlarda toprakta yetişir; Avrupa'da ve tüm kuzey ılıman kuşakta yaygındır.",
+      "cap": "Gerçek bir şapkası yoktur. Verimli baş yuvarlak ile hafif basık arasıdır, 3–10 cm genişliğindedir ve kısır tabanın tepesinde durur; meyve gövdesinin tamamı 8–20 cm, nadiren 25 cm'ye kadar yüksektir. Gençken beyaz ile krem arasıdır ve yumuşak sivri dikenler ile daha küçük taneciklerle kaplıdır; bunlar kolayca silinir ve iz ağı bırakmadan pürüzsüz, mat bir yüzey bırakır. Sonra okra, açık sarımsı kahverengi veya açık kahverengi olur. Olgunlukta başın tepesi düzensizce yırtılır ve ince üst duvar parça parça kopar.",
+      "hymenium": "Verimli doku başı dolduran bir glebadır. Gençken beyaz ve sıkıdır, sonra sarımsı ve zeytin rengi olur, yumuşar ve ipliklerle karışık, zeytin kahverengi ile koyu kahverengi arası tozlu bir spor kütlesine dönüşür. Lamel ve tüp yoktur.",
+      "stipe": "Kısır taban gerçek bir sap değil, sapa benzeyen kalın bir kaidedir; 5–15 cm uzunluğunda ve 2–5 cm kalınlığındadır, başın yaklaşık yarısı genişliğindedir. Silindirik ya da toprağa doğru hafifçe daralır ve üstte ve altta sıklıkla buruşuk veya kıvrımlıdır. Önce küçük dikenli beyazdır, sonra okra ile kahverengi arası, pürüzsüz ve deri gibidir. İçi süngerimsi ve ince odacıklıdır. Baş ufalanıp gittikten sonra boş, yırtık, kadeh biçimli bir sap olarak kış boyunca ve ertesi yaza kadar ayakta kalır. Köke benzeyen kordonlar onu toprağa bağlar.",
+      "flesh": "Genç gleba saf beyaz ve sıkıdır; kısır taban beyaz ve süngerimsidir, sonradan kahverengileşir. Kokusu ve tadı hafiftir, belirgin değildir.",
+      "sporePrint": "Spor kütlesi zeytin kahverengi ile kahverengi arasıdır. Sporlar küreseldir, 3,5–5,5 µm boyundadır ve belirgin şekilde siğillidir.",
+      "habitat": "Saprotroftur. İğne yapraklı, yaprak döken ve karışık ormanlarda, özellikle kenarlarda, açıklıklarda ve patika boylarında, ayrıca parklarda, meralarda, kumlu fundalıklarda ve kısa otlu çayırlarda toprakta tek tek veya küçük gruplar halinde yetişir. Temmuzdan kasıma kadar meyve verir, kayıtların çoğu eylül ve ekimdedir; eski kısır tabanlar yıl boyunca bulunabilir.",
+      "uses": "Yalnızca gençken, içi baştan sona saf beyaz ve sıkıyken yenir; gleba sararınca veya zeytin rengine dönünce artık yenmez. Dış kabuk genellikle soyulur. Kullanmadan önce her meyve gövdesini boylamasına kesin: henüz yumurta içindeki genç, ölümcül zehirli bir Amanita içinde şapka, lamel ve sap hatlarını gösterir; Scleroderma ise içten koyu ve mermer desenlidir.",
+      "confusion": "Puf mantarı (Lycoperdon perlatum) daha küçüktür, 1,5–7 cm genişliğindedir, tabanı daha kısadır ve koni biçimli dikenleri silindiğinde yuvarlak izlerden oluşan bir ağ bırakır. Dev ponpon mantarı (Calvatia gigantea) çok daha büyük, yuvarlak ve pürüzsüzdür, sapa benzeyen bir tabanı yoktur. Scleroderma citrinum kalın, sert, pullu, sarımsı bir kabuğa ve sıkı, morumsu siyah bir iç kısma sahiptir ve zehirlidir. Yumurta evresindeki genç köygöçüren mantarı (Amanita phalloides) küçük beyaz bir puf mantarına benzeyebilir, ancak boylamasına kesit şapka, lamel ve sapı gösterir.",
+      "notes": "Kaydedilen şapka ölçüsü verimli başın genişliğidir, 3–10 cm; sap ölçüsü kısır tabanı ifade eder. Yayımlanmış yükseklikler yaklaşık 5 ile 25 cm arasındadır. Avrupa kayıtlarının çoğu ağustos ile kasım arasındadır ve ekimde zirve yapar. Yalnızca gençken ve içi beyazken yenir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Великий дощовик лісів і галявин у формі товкачика: округла голівка на високій, товстій, схожій на ніжку стерильній основі. Молоді плодові тіла білі й укриті тонкими м’якими шипиками та зернятками. З віком вони стають вохристими до бурих, голівка розривається й розсипається, вивільняючи оливково-бурі спори, а порожня основа зберігається місяцями. Росте на землі в хвойних і листяних лісах, на узліссях і луках; поширений у Європі та по всій північній помірній зоні.",
+      "cap": "Справжнього капелюшка немає. Плідна голівка округла або злегка сплющена, 3–10 см завширшки, і сидить на верхівці стерильної основи; усе плодове тіло заввишки 8–20 см, рідко до 25 см. Замолоду вона біла або кремова, укрита м’якими гострими шипиками та дрібнішими зернятками, які легко стираються й залишають гладеньку матову поверхню без сітки рубчиків. Потім вона стає вохристою, буро-жовтою або світло-бурою. Під час дозрівання верхівка голівки нерівно розривається, а тонка верхня стінка відламується шматками.",
+      "hymenium": "Плідна тканина — глеба, що заповнює голівку. Замолоду вона біла й щільна, потім жовтіє та оливковіє, м’якне й перетворюється на оливково-буру до темно-бурої порошисту масу спор із нитками. Пластинок і трубочок немає.",
+      "stipe": "Стерильна основа — товста підставка, схожа на ніжку, а не справжня ніжка, завдовжки 5–15 см і завтовшки 2–5 см, приблизно вдвічі вужча за голівку. Вона циліндрична або злегка звужена донизу, угорі й унизу часто зморшкувата чи складчаста. Спочатку біла з дрібними шипиками, пізніше вохриста до бурої, гладенька й шкіряста. Усередині губчаста, дрібнокоміркова. Після того як голівка розсиплеться, вона лишається стояти порожньою, пошарпаною, келихоподібною ніжкою всю зиму й до наступного літа. До ґрунту її прикріплюють кореноподібні тяжі.",
+      "flesh": "Молода глеба чисто-біла й щільна; стерильна основа біла й губчаста, згодом буріє. Запах і смак м’які, невиразні.",
+      "sporePrint": "Маса спор оливково-бура до бурої. Спори кулясті, 3,5–5,5 мкм, чітко бородавчасті.",
+      "habitat": "Сапротроф. Росте поодинці або невеликими групами на ґрунті в хвойних, листяних і мішаних лісах, особливо на узліссях, галявинах і біля стежок, а також у парках, на пасовищах, піщаних пустищах і низькотравних луках. Плодові тіла з’являються з липня по листопад, найбільше знахідок у вересні й жовтні; старі стерильні основи можна знайти цілий рік.",
+      "uses": "Їстівний лише замолоду, поки всередині він цілком чисто-білий і щільний; коли глеба жовтіє чи оливковіє, його вже не їдять. Зовнішню шкірку зазвичай знімають. Перед використанням розрізайте кожне плодове тіло вздовж: у молодого смертельно отруйного мухомора, ще в яйці, усередині видно обриси капелюшка, пластинок і ніжки, а склеродерма всередині темна й мармурова.",
+      "confusion": "Дощовик справжній (Lycoperdon perlatum) менший, 1,5–7 см завширшки, з коротшою основою, а його конічні шипики після стирання залишають сітку круглих рубчиків. Кальвація велетенська (Calvatia gigantea) значно більша, округла й гладенька, без схожої на ніжку основи. Склеродерма золотиста (Scleroderma citrinum) має товсту, тверду, лускату жовтувату оболонку й щільну пурпурово-чорну м’якоть і є отруйною. Молода бліда поганка (Amanita phalloides) у стадії яйця може нагадувати маленький білий дощовик, але поздовжній розріз показує капелюшок, пластинки й ніжку.",
+      "notes": "Збережений розмір капелюшка — ширина плідної голівки, 3–10 см, а розмір ніжки стосується стерильної основи. Опубліковані значення висоти — приблизно від 5 до 25 см. Більшість європейських знахідок припадає на період із серпня по листопад, з піком у жовтні. Їстівний лише молодим і білим усередині.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D0%BB%D0%BE%D0%B2%D0%B0%D1%87_%D0%B4%D0%BE%D0%B2%D0%B3%D0%B0%D1%81%D1%82%D0%B8%D0%B9",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "головач довгастий"
+    },
+    "zh": {
+      "description": "一種生於森林與林間空地的大型馬勃，形如杵：圓形的頭部位於高大、粗壯、似柄的不育基部之上。幼嫩子實體白色，覆有細軟的小刺與顆粒。隨著老化轉為赭色至褐色，頭部破裂並崩解，釋出橄欖褐色孢子，而空的基部可留存數月。生於針葉林與闊葉林地上、林緣及草地，廣布於歐洲及整個北溫帶。",
+      "cap": "沒有真正的菌蓋。可育的頭部圓形至稍扁，寬3–10 cm，位於不育基部頂端；整個子實體高8–20 cm，罕達25 cm。幼時白色至奶油色，覆有柔軟尖刺及較小顆粒，易擦落，留下光滑無光澤的表面，不留網狀疤痕。之後轉為赭色、淺黃褐色或淺褐色。成熟時頭部頂端不規則破裂，薄的上壁成片剝落。",
+      "hymenium": "可育組織為充滿頭部的產孢組織（gleba）。幼時白色而緊實，之後轉黃並帶橄欖色，變軟，成為混有絲狀物的橄欖褐色至暗褐色粉狀孢子團。無菌褶亦無菌管。",
+      "stipe": "不育基部是似柄的粗壯底座，並非真正的菌柄，長5–15 cm、粗2–5 cm，約為頭部寬度的一半。呈圓柱形或向地面稍變細，上下端常有皺紋或褶痕。初為白色並具小刺，後轉為赭色至褐色，光滑而革質。內部海綿狀，具細小腔室。頭部崩解後，它仍以空的、破碎的杯狀柄挺立過冬，直到翌年夏季。根狀菌索將其固定於土中。",
+      "flesh": "幼嫩的產孢組織純白而緊實；不育基部白色、海綿狀，之後變褐。氣味與味道溫和，無明顯特徵。",
+      "sporePrint": "孢子團橄欖褐色至褐色。孢子球形，3.5–5.5 µm，具明顯疣突。",
+      "habitat": "腐生。單生或小群生於針葉林、闊葉林及混交林的土壤上，尤其在林緣、林間空地及小徑旁，也見於公園、牧場、沙質石楠荒原及矮草地。子實體於7月至11月發生，大多數紀錄在9月與10月；老的不育基部全年可見。",
+      "uses": "僅在幼嫩、內部完全純白而緊實時可食；產孢組織一旦轉黃或呈橄欖色便不再食用。外皮通常去除。使用前務必將每個子實體縱切：仍在蛋中的劇毒鵝膏幼菇內部可見菌蓋、菌褶與菌柄的輪廓，而硬皮馬勃類內部則暗色並具大理石紋。",
+      "confusion": "網狀馬勃（Lycoperdon perlatum）較小，寬1.5–7 cm，基部較短，其錐形刺擦落後留下圓形疤痕組成的網紋。大馬勃（Calvatia gigantea）大得多，圓而光滑，沒有似柄的基部。Scleroderma citrinum具厚而硬、有鱗片的黃色外皮，內部緊實呈紫黑色，有毒。處於蛋期的幼嫩綠蓋鵝膏（Amanita phalloides）可能像一顆小白馬勃，但縱切可見菌蓋、菌褶與菌柄。",
+      "notes": "儲存的菌蓋尺寸為可育頭部的寬度，3–10 cm，菌柄尺寸則指不育基部。已發表的高度約為5至25 cm。歐洲紀錄大多落在8月至11月，以10月為高峰。僅在幼嫩且內部白色時可食。",
+      "names": [
+        "長柄禿馬勃"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q851354",
+        "https://www.gbif.org/species/5243279"
+      ],
+      "label": "長柄馬勃"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Utraria excipuliformis",
+      "author": "(Scop.) Quél.",
+      "year": 1873,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Calvatia excipuliformis",
+      "author": "(Scop.) Perdeck",
+      "year": 1950,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Handkea excipuliformis",
+      "author": "(Scop.) Kreisel",
+      "year": 1989,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lycoperdon boletiforme",
+      "author": "Batsch",
+      "year": 1783,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lycoperdon saccatum",
+      "author": "Vahl",
+      "year": 1794,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Calvatia saccata",
+      "author": "(Vahl) Morgan",
+      "year": 1890,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Utraria saccata",
+      "author": "(Vahl) Quél.",
+      "year": 1894,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Langermannia flavescens",
+      "author": "Rostk.",
+      "year": 1839,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lycoperdon flavescens",
+      "author": "(Rostk.) Bonord.",
+      "year": 1857,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Langermannia aculeata",
+      "author": "Rostk.",
+      "year": 1839,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lycoperdon aculeatum",
+      "author": "(Rostk.) Bonord.",
+      "year": 1857,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lycoperdon pistilliforme",
+      "author": "Bonord.",
+      "year": 1857,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lycoperdon elatum",
+      "author": "Massee",
+      "year": 1887,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Calvatia elata",
+      "author": "(Massee) Morgan",
+      "year": 1890,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lycoperdon alpinum",
+      "author": "(T.C.E. Fr.) R.J. Ferreira, Baseia & M.P. Martín",
+      "year": 2025,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 310,
+  "citation": "Syn. meth. fung. (Göttingen) 1: 143 (1801)"
 }
 ];
