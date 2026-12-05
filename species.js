@@ -307762,5 +307762,962 @@ export const CATALOG = [
   "reserved": false,
   "id": 307,
   "citation": "Neues Mag. Bot. 1: 116 (1794)"
+},
+{
+  "name": "Calocera cornea",
+  "author": "(Batsch) Fr.",
+  "family": "Dacrymycetaceae",
+  "genus": "Calocera",
+  "order": "Dacrymycetales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Dacrymycetes",
+    "Dacrymycetales",
+    "Dacrymycetaceae",
+    "Calocera"
+  ],
+  "summary": [
+    "Dacrymycetales",
+    "Dacrymycetaceae",
+    "Calocera"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "yellow"
+  ],
+  "capFrom": 0.1,
+  "capTo": 0.2,
+  "stipeHeightFrom": 0.5,
+  "stipeHeightTo": 1.5,
+  "stipeThickFrom": 0.1,
+  "stipeThickTo": 0.2,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "krásnorůžek rohovitý",
+    "da": "liden guldgaffel",
+    "de": "Pfriemförmiger Hörnling",
+    "en": "small stagshorn",
+    "et": "väike sarvik",
+    "fi": "pikkusarvikka",
+    "fr": "calocère petite-corne",
+    "hu": "árszerű enyveskorallgomba",
+    "ja": "ツノフノリタケ",
+    "lt": "mažasis tampriagrybis",
+    "lv": "ragveidīgā kalocera",
+    "nl": "geel hoorntje",
+    "no": "dverggaffel",
+    "pl": "pięknoróg szydłowaty",
+    "sk": "parôžkovec malý",
+    "sl": "rogasti rožiček",
+    "sv": "gullpigg",
+    "zh": "膠角耳"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Laubholzhörnling"
+    ],
+    "en": [
+      "club-like tuning fork"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [
+      "ヒメツノフノリタケ"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=237408",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=237408",
+      "https://api.gbif.org/v1/species/2512969",
+      "https://www.wikidata.org/wiki/Q175548",
+      "https://www.inaturalist.org/taxa/118027",
+      "https://species.wikimedia.org/wiki/Calocera_cornea",
+      "https://www.nahuby.sk/atlas-hub/Calocera-cornea/parozkovec-maly/krasnoruzek-rohovity/ID1011",
+      "https://www.myko.cz/myko-atlas/Calocera-cornea/",
+      "https://www.first-nature.com/fungi/calocera-cornea.php",
+      "https://www.aranzadi.eus/index.php/buscador-micologico/ficha/1-3-009.03.06.00.10.00",
+      "https://en.wikipedia.org/wiki/Calocera_cornea",
+      "https://de.wikipedia.org/wiki/Laubholzh%C3%B6rnling",
+      "https://pl.wikipedia.org/wiki/Pi%C4%99kn%C3%B3r%C3%B3g_szyd%C5%82owaty",
+      "https://hu.wikipedia.org/wiki/%C3%81rszer%C5%B1_enyveskorallgomba",
+      "https://fr.wikipedia.org/wiki/Calocère_cornue",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Calocera-cornea/",
+      "https://www.gbif.org/species/2512969",
+      "https://www.wikidata.org/wiki/Q175548"
+    ],
+    "da": [
+      "https://svampe.databasen.org/api/taxa/11230",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "de": [
+      "https://www.gbif.org/species/2512969",
+      "https://de.wikipedia.org/wiki/Laubholzh%C3%B6rnling"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/V%C3%A4ike_sarvik",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "fa": [],
+    "fi": [
+      "https://commons.wikimedia.org/wiki/Calocera_cornea",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "fr": [
+      "https://www.gbif.org/species/2512969"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/%C3%81rszer%C5%B1_enyveskorallgomba",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.mycology-jp.org/html/checklist_wlist.html",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://lt.wikipedia.org/wiki/Ma%C5%BEasis_tampriagrybis"
+    ],
+    "lv": [
+      "https://www.latvijasdaba.lv/senes/calocera-cornea-frfr/"
+    ],
+    "nl": [
+      "https://www.verspreidingsatlas.nl/0273010",
+      "https://nl.wikipedia.org/wiki/Geel_hoorntje"
+    ],
+    "no": [
+      "https://artsdatabanken.no/arter/takson/40982",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Pi%C4%99kn%C3%B3r%C3%B3g_szyd%C5%82owaty",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Calocera-cornea/parozkovec-maly/krasnoruzek-rohovity/ID1011",
+      "https://www.gbif.org/species/2512969",
+      "https://www.inaturalist.org/taxa/118027"
+    ],
+    "sl": [
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Gullpigg",
+      "https://www.gbif.org/species/2512969"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://api.taicol.tw/v2/taxon?scientific_name=Calocera%20cornea",
+      "https://taicol.tw/"
+    ]
+  },
+  "added": "2026-12-05",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_1.webp",
+      "author": "Óscar Sampedro",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/591233515/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/330769251/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/48536094/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_4.webp",
+      "author": "dschigel",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/51290533/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_5.webp",
+      "author": "Anita Engler",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/613617212/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Calocera_cornea_adrian_supplied.jpeg (from ~/Downloads/Calocera cornea.jpeg), 896×1200 RGB JPEG, SHA-256 494959d74801d22434f0bce2dfcc08f3b695415b32a341ae1ce558f0b1f34703, EXIF Orientation 1, no alpha, signed “Gemini”; not regenerated or edited. A numeric ink read puts all artwork at source x 81–817 (y 91–1096) and the signature well inside the kept area x 48–848, so the standard centred 48 px side trim clips neither art nor signature. The source is trimmed 48 px left and right (800×1200, exactly 2:3), enlarged uniformly 2× (Lanczos) to 1600×2400 and 400×600, and laid on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (SHA-256 5e6204c8d86cc084b67bd060f91306198707522602e86479f66d43995440eaa3)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_1.webp",
+      "author": "Óscar Sampedro",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/591233515/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330769251/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/48536094/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_4.webp",
+      "author": "dschigel",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/51290533/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Dacrymycetales/Dacrymycetaceae/Calocera_cornea/Calocera_cornea_5.webp",
+      "author": "Anita Engler",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613617212/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر هلامي دقيق يكوّن على الخشب الميت المقشور للأشجار عريضة الأوراق قرونًا صغيرة منتصبة، غير متفرعة في الغالب، صفراء إلى صفراء برتقالية. لا يتجاوز ارتفاع القرون ٠٫٥–١٫٥ سم وسمكها ١–٢ مم، وهي متينة هلامية ولزجة قليلًا في الطقس الرطب. تنمو في جماعات، غالبًا في صفوف على امتداد شقوق الخشب. وهو شائع وواسع الانتشار في أوروبا، ويوجد في جميع القارات ما عدا القارة القطبية الجنوبية.",
+      "cap": "لا توجد قبعة. الجسم الثمري كله قرن صغير بسيط منتصب سمكه ٠٫١–٠٫٢ سم، أسطواني إلى مخرزي الشكل، يستدق نحو طرف كليل أو مدبب. بعض القرون منحنية، وقليل منها فقط متشعب عند الطرف. لونه أصفر إلى أصفر برتقالي ويصبح أكثر برتقالية عند الجفاف. السطح أملس، لامع قليلًا ولزج في الطقس الرطب. تلتحم أحيانًا عدة قرون عند القاعدة.",
+      "hymenium": "سطح أملس. تغطي الطبقة الحاملة للأبواغ سطح القرن كله. لا توجد صفائح ولا مسام ولا أسنان. الدعامات متشعبة مثل الشوكة الرنانة، ويحمل كل منها بوغين.",
+      "stipe": "لا توجد ساق منفصلة. ينبت القرن مباشرة من الخشب، ويبلغ ارتفاعه ٠٫٥–١٫٥ سم وسمكه ٠٫١–٠٫٢ سم، وله اللون والقوام نفساهما من القاعدة إلى الطرف.",
+      "flesh": "مصفر، متين، مرن وهلامي. يصبح قرنيًا عند الجفاف ثم يعود مرنًا عند ترطيبه. الرائحة والطعم غير مميزين.",
+      "sporePrint": "أبيض إلى مصفر باهت. الأبواغ إهليلجية إلى نقانقية الشكل، ملساء وعديمة اللون، بحجم نحو ٧–١١ × ٣–٤٫٥ ميكرومتر، وغالبًا ما يتكوّن فيها حاجز عرضي واحد عند النضج.",
+      "habitat": "رمّي (مترمم)، يسبب العفن البني. ينمو في جماعات على الجذوع والأرومات والأغصان المتحللة، المقشورة عادةً، للأشجار عريضة الأوراق مثل البلوط والزان، ونادرًا فقط على المخروطيات، في الغابات والحدائق العامة والحدائق المنزلية. يمكن العثور عليه في معظم الأشهر، لكنه يثمر أساسًا من يونيو إلى نوفمبر، وتقع معظم السجلات في أوروبا بين سبتمبر ونوفمبر.",
+      "uses": "غير صالح للأكل. لا يُعرف بأنه سام، لكنه دقيق ومتين وهلامي وعديم الطعم، فلا قيمة له في الطهي.",
+      "confusion": "Calocera viscosa أكبر بكثير، أجسامها الثمرية متفرعة تشبه قرون الأيائل وتنبت من قاعدة متجذرة، وتنمو على خشب المخروطيات. يكوّن Dacrymyces stillatus وسائد أو قطرات برتقالية صغيرة ملتصقة بالخشب، لا قرونًا منتصبة. يكوّن Clavaria argillacea هراوات جافة هشة مصفرة تنبت من التربة في الأراضي البور ذات الخلنج وفي المستنقعات، لا من الخشب.",
+      "notes": "الحجم المحفوظ يصف القرن كله: ارتفاع ٠٫٥–١٫٥ سم وسمك ٠٫١–٠٫٢ سم. تذكر بعض البيانات قرونًا يصل ارتفاعها إلى ٢ سم وسمكها إلى ٣ مم. تبلغ السجلات في أوروبا ذروتها من سبتمبر إلى نوفمبر، لكن يمكن العثور على الأجسام الثمرية طوال العام تقريبًا. لا يُعرف بأنه سام؛ ينبغي اعتباره غير صالح للأكل.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Мъничка желатинеста гъба, която върху мъртва, обелена дървесина на широколистни дървета образува изправени, предимно неразклонени жълти до оранжевожълти рогчета. Рогчетата са високи само 0,5–1,5 см и дебели 1–2 мм, жилави и желатинести, а при влажно време леко лепкави. Растат на групи, често в редици по протежение на пукнатините в дървесината. В Европа видът е обикновен и широко разпространен и се среща на всички континенти без Антарктида.",
+      "cap": "Гугла липсва. Цялото плодно тяло е просто изправено рогче с дебелина 0,1–0,2 см, цилиндрично до шиловидно, стесняващо се към тъп или заострен връх. Някои рогчета са извити и само малко от тях са раздвоени на върха. Плодното тяло е жълто до оранжевожълто и при изсъхване става по-оранжево. Повърхността е гладка, леко лъскава и при влажно време лепкава. Понякога няколко рогчета са сраснали в основата.",
+      "hymenium": "Гладка. Спороносният слой покрива цялата повърхност на рогчето. Пластинки, тръбички или шипове няма. Базидиите са раздвоени като камертон и всяка носи по две спори.",
+      "stipe": "Отделно пънче няма. Рогчето израства направо от дървесината, високо е 0,5–1,5 см и дебело 0,1–0,2 см и от основата до върха има един и същ цвят и консистенция.",
+      "flesh": "Жълтеникаво, жилаво, еластично и желатинесто. При изсъхване става рогообразно, а при навлажняване отново е еластично. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Бял до бледо жълтеникав. Спорите са елипсовидни до наденицовидни, гладки и безцветни, около 7–11 × 3–4,5 µm, и при узряване често образуват една напречна преграда.",
+      "habitat": "Сапротрофна гъба, предизвиква кафяво гниене. Расте на групи върху гниещи, обикновено обелени стволове, пънове и клони на широколистни дървета като дъб и бук и само понякога върху иглолистни, в гори, паркове и градини. Може да се намери през повечето месеци, но плододава главно от юни до ноември, а повечето находки в Европа са от септември до ноември.",
+      "uses": "Неядлива. Не е известна като отровна, но е мъничка, жилава, желатинеста и безвкусна и затова няма кулинарна стойност.",
+      "confusion": "Лепкавата коралка (Calocera viscosa) е много по-голяма, с разклонени, подобни на еленови рога плодни тела, израстващи от вкоренена основа, и расте върху иглолистна дървесина. Dacrymyces stillatus образува малки оранжеви възглавнички или капчици, прилепнали към дървесината, а не изправени рогчета. Clavaria argillacea образува сухи, чупливи, жълтеникави боздуганчета, които растат от почвата в пустеещи земи с пирен и в торфища, а не от дървесина.",
+      "notes": "Записаният размер описва цялото рогче: височина 0,5–1,5 см и дебелина 0,1–0,2 см. Според някои данни рогчетата достигат 2 см височина и 3 мм дебелина. Находките в Европа са най-много от септември до ноември, но плодни тела могат да се намерят почти през цялата година. Не е известна като отровна; смятайте я за неядлива.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Drobná rosolovitá houba, která na mrtvém, odkorněném dřevě listnáčů tvoří vzpřímené, většinou nevětvené žluté až oranžovožluté růžky. Růžky jsou vysoké jen 0,5–1,5 cm a tlusté 1–2 mm, tuhé a rosolovité a za vlhka mírně lepkavé. Rostou v hojných skupinách, často v řadách podél trhlin ve dřevě. V Evropě je hojná a široce rozšířená a vyskytuje se na všech kontinentech kromě Antarktidy.",
+      "cap": "Klobouk chybí. Celá plodnice je jednoduchý vzpřímený růžek tlustý 0,1–0,2 cm, válcovitý až šídlovitý, zužující se v tupou nebo špičatou špičku. Některé růžky jsou zahnuté a jen několik je na špičce vidličnatě rozdělených. Je žlutá až oranžovožlutá a při vysychání více oranžoví. Povrch je hladký, mírně lesklý a za vlhka lepkavý. Několik růžků někdy srůstá na bázi.",
+      "hymenium": "Hladký povrch. Výtrusorodá vrstva pokrývá celý povrch růžku. Lupeny, rourky ani ostny chybějí. Bazidie jsou vidličnatě rozvětvené jako ladička a každá nese dva výtrusy.",
+      "stipe": "Samostatný třeň chybí. Růžek vyrůstá přímo ze dřeva, je vysoký 0,5–1,5 cm a tlustý 0,1–0,2 cm a od báze po špičku má stejnou barvu i konzistenci.",
+      "flesh": "Dužnina je nažloutlá, tuhá, pružná a rosolovitá. Po vyschnutí rohovatí a po zvlhčení je opět pružná. Vůně ani chuť nejsou výrazné.",
+      "sporePrint": "Bílý až světle nažloutlý. Výtrusy jsou elipsoidní až párkovité, hladké a bezbarvé, asi 7–11 × 3–4,5 µm, a v dospělosti často vytvoří jednu příčnou přepážku.",
+      "habitat": "Saprotrofní houba, která způsobuje hnědou hnilobu. Roste v hojných skupinách na tlejících, obvykle odkorněných kmenech, pařezech a větvích listnáčů, například dubů a buků, a jen výjimečně na jehličnanech, v lesích, parcích i zahradách. Lze ji najít ve většině měsíců, ale plodí hlavně od června do listopadu a nejvíce nálezů v Evropě pochází ze září až listopadu.",
+      "uses": "Nejedlá. Není známo, že by byla jedovatá, ale je drobná, tuhá a rosolovitá a nemá žádnou chuť, takže nemá kuchyňské využití.",
+      "confusion": "Krásnorůžek lepkavý (Calocera viscosa) je mnohem větší, má větvené, parožím připomínající plodnice vyrůstající z kořenující báze a roste na dřevě jehličnanů. Kropilka rosolovitá (Dacrymyces stillatus) tvoří malé oranžové polštářky nebo kapky přitisknuté ke dřevu, nikoli vzpřímené růžky. Kyjanka hlínová (Clavaria argillacea) tvoří suché, křehké, nažloutlé kyjky, které rostou ze země na vřesovištích a rašeliništích, nikoli ze dřeva.",
+      "notes": "Uložená velikost popisuje celý růžek: výška 0,5–1,5 cm a tloušťka 0,1–0,2 cm. Některé údaje uvádějí růžky vysoké až 2 cm a tlusté až 3 mm. Nálezy v Evropě vrcholí od září do listopadu, ale plodnice lze najít téměř po celý rok. Není známo, že by byla jedovatá; považujte ji za nejedlou.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Calocera-cornea/",
+        "https://www.gbif.org/species/2512969",
+        "https://www.wikidata.org/wiki/Q175548"
+      ],
+      "label": "krásnorůžek rohovitý"
+    },
+    "da": {
+      "description": "En lille bævresvamp, der på død, barkløs løvtræ danner oprette, for det meste ugrenede, gule til orangegule horn. Hornene er kun 0,5–1,5 cm høje og 1–2 mm tykke, seje og geléagtige og let klæbrige i fugtigt vejr. De vokser i flokke, ofte i rækker langs revner i veddet. I Europa er arten almindelig og vidt udbredt, og den findes på alle kontinenter undtagen Antarktis.",
+      "cap": "Der er ingen hat. Hele frugtlegemet er et enkelt, opret horn, 0,1–0,2 cm tykt, cylindrisk til sylformet og tilspidset mod en butt eller spids top. Nogle horn er krumme, og kun få er gaflede i toppen. Det er gult til orangegult og bliver mere orange, når det tørrer. Overfladen er glat, let skinnende og klæbrig i fugtigt vejr. Flere horn er undertiden sammenvoksede ved basis.",
+      "hymenium": "Glat overflade. Det sporebærende lag dækker hele hornets overflade. Der er ingen lameller, porer eller pigge. Basidierne er gaflede som en stemmegaffel og bærer hver to sporer.",
+      "stipe": "Der er ingen særskilt stok. Hornet vokser direkte ud af veddet, er 0,5–1,5 cm højt og 0,1–0,2 cm tykt og har samme farve og konsistens fra basis til top.",
+      "flesh": "Gulligt, sejt, elastisk og geléagtigt. Når det tørrer, bliver det hornagtigt, og når det fugtes igen, bliver det elastisk. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Hvidt til bleggulligt. Sporerne er elliptiske til pølseformede, glatte og farveløse, ca. 7–11 × 3–4,5 µm, og danner ofte én tværvæg, når de er modne.",
+      "habitat": "Saprotrof og forårsager brunmuld. Den vokser i flokke på rådne, som regel barkløse stammer, stubbe og grene af løvtræer som eg og bøg og kun lejlighedsvis på nåletræ, i skove, parker og haver. Den kan findes i de fleste måneder, men frugtificerer især fra juni til november, og de fleste fund i Europa er fra september til november.",
+      "uses": "Uspiselig. Den er ikke kendt som giftig, men den er lille, sej og geléagtig og uden smag, så den har ingen kulinarisk værdi.",
+      "confusion": "Almindelig guldgaffel (Calocera viscosa) er meget større, med grenede, gevirlignende frugtlegemer, der vokser fra en rodagtig basis, og den vokser på nåletræ. Almindelig tåresvamp (Dacrymyces stillatus) danner små orange puder eller dråber, der sidder tæt på veddet, ikke oprette horn. Clavaria argillacea danner tørre, skøre, gullige køller, der vokser fra jorden på heder og moser, ikke fra ved.",
+      "notes": "Den angivne størrelse beskriver hele hornet: 0,5–1,5 cm højt og 0,1–0,2 cm tykt. Nogle angivelser nævner horn op til 2 cm høje og 3 mm tykke. Fundene i Europa topper fra september til november, men frugtlegemer kan findes næsten hele året. Den er ikke kendt som giftig; betragt den som uspiselig.",
+      "names": [],
+      "sourceUrls": [
+        "https://svampe.databasen.org/api/taxa/11230",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "liden guldgaffel"
+    },
+    "de": {
+      "description": "Ein winziger Gallertpilz, der auf totem, entrindetem Laubholz aufrechte, meist unverzweigte, gelbe bis orangegelbe Hörnchen bildet. Die Hörnchen sind nur 0,5–1,5 cm hoch und 1–2 mm dick, zäh und gallertig und bei Feuchtigkeit leicht klebrig. Sie wachsen in Scharen, oft in Reihen entlang von Rissen im Holz. In Europa ist der Pilz häufig und weit verbreitet, und er kommt auf allen Kontinenten außer der Antarktis vor.",
+      "cap": "Ein Hut fehlt. Der ganze Fruchtkörper ist ein einfaches, aufrechtes Hörnchen von 0,1–0,2 cm Dicke, zylindrisch bis pfriemförmig und zu einer stumpfen oder spitzen Spitze verjüngt. Manche Hörnchen sind gebogen, und nur wenige sind an der Spitze gegabelt. Der Fruchtkörper ist gelb bis orangegelb und wird beim Eintrocknen stärker orange. Die Oberfläche ist glatt, leicht glänzend und bei Feuchtigkeit klebrig. Mehrere Hörnchen sind manchmal an der Basis verwachsen.",
+      "hymenium": "Glatte Oberfläche. Die sporenbildende Schicht bedeckt die gesamte Oberfläche des Hörnchens. Lamellen, Poren oder Stacheln fehlen. Die Basidien sind wie eine Stimmgabel gegabelt und tragen jeweils zwei Sporen.",
+      "stipe": "Ein eigener Stiel fehlt. Das Hörnchen wächst direkt aus dem Holz, ist 0,5–1,5 cm hoch und 0,1–0,2 cm dick und hat von der Basis bis zur Spitze dieselbe Farbe und Beschaffenheit.",
+      "flesh": "Gelblich, zäh, elastisch und gallertig. Beim Trocknen wird es hornartig und nach dem Befeuchten wieder elastisch. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Weiß bis blass gelblich. Die Sporen sind elliptisch bis wurstförmig, glatt und farblos, etwa 7–11 × 3–4,5 µm, und bilden bei Reife oft eine Querwand aus.",
+      "habitat": "Saprotroph, verursacht eine Braunfäule. Er wächst in Scharen auf morschen, meist entrindeten Stämmen, Stümpfen und Ästen von Laubbäumen wie Eiche und Buche und nur gelegentlich auf Nadelholz, in Wäldern, Parks und Gärten. Er ist in den meisten Monaten zu finden, fruktifiziert aber vor allem von Juni bis November, und die meisten Funde in Europa stammen aus September bis November.",
+      "uses": "Ungenießbar. Er ist nicht als giftig bekannt, aber winzig, zäh und gallertig und ohne Geschmack, sodass er keinen Speisewert hat.",
+      "confusion": "Der Klebrige Hörnling (Calocera viscosa) ist viel größer, hat verzweigte, geweihartige Fruchtkörper, die aus einer wurzelnden Basis wachsen, und wächst auf Nadelholz. Die Zerfließende Gallertträne (Dacrymyces stillatus) bildet kleine orange Polster oder Tröpfchen, die dem Holz anliegen, keine aufrechten Hörnchen. Die Heide-Keule (Clavaria argillacea) bildet trockene, brüchige, gelbliche Keulen, die auf Heiden und Mooren aus dem Boden wachsen, nicht aus Holz.",
+      "notes": "Die gespeicherte Größe beschreibt das ganze Hörnchen: 0,5–1,5 cm hoch und 0,1–0,2 cm dick. Manche Angaben nennen Hörnchen bis 2 cm Höhe und 3 mm Dicke. Die Funde in Europa erreichen von September bis November ihren Höhepunkt, doch Fruchtkörper sind fast das ganze Jahr zu finden. Er ist nicht als giftig bekannt; er sollte als ungenießbar gelten.",
+      "names": [
+        "Laubholzhörnling"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2512969",
+        "https://de.wikipedia.org/wiki/Laubholzh%C3%B6rnling"
+      ],
+      "label": "Pfriemförmiger Hörnling"
+    },
+    "en": {
+      "description": "A tiny jelly fungus that forms upright, mostly unbranched yellow to orange-yellow spikes on dead, barkless broadleaf wood. The spikes are only 0.5–1.5 cm tall and 1–2 mm thick, tough and gelatinous, and slightly sticky when wet. They grow in troops, often in rows along cracks in the wood. It is common and widespread in Europe and is found on every continent except Antarctica.",
+      "cap": "There is no cap. The whole fruit body is a simple upright spike, 0.1–0.2 cm thick, cylindrical to awl-shaped and tapering to a blunt or pointed tip. Some spikes are curved, and only a few are forked at the tip. It is yellow to orange-yellow and turns more orange as it dries. The surface is smooth, slightly glossy and sticky when wet. Several spikes are sometimes joined at the base.",
+      "hymenium": "Smooth. The spore-bearing layer covers the whole surface of the spike. There are no gills, pores or teeth. The basidia are forked like a tuning fork and each bears two spores.",
+      "stipe": "There is no separate stipe. The spike rises straight from the wood and is 0.5–1.5 cm tall and 0.1–0.2 cm thick, with the same colour and texture from base to tip.",
+      "flesh": "Yellowish, tough, elastic and gelatinous. It turns horny when dry and becomes elastic again when moistened. The odour and taste are not distinctive.",
+      "sporePrint": "White to pale yellowish. The spores are elliptical to sausage-shaped, smooth and colourless, about 7–11 × 3–4.5 µm, and often develop one cross wall when mature.",
+      "habitat": "Saprotrophic, causing a brown rot. It grows in troops on rotting, usually barkless trunks, stumps and branches of broadleaf trees such as oak and beech, and only occasionally on conifers, in forests, parks and gardens. It can be found in most months, but it fruits mainly from June to November, and most records in Europe fall between September and November.",
+      "uses": "Inedible. It is not known to be poisonous, but it is tiny, tough and gelatinous and has no flavour, so it has no culinary value.",
+      "confusion": "Calocera viscosa is much larger, with branched, antler-like fruit bodies that rise from a rooting base, and it grows on conifer wood. Dacrymyces stillatus forms small orange cushions or droplets pressed against the wood, not upright spikes. Clavaria argillacea forms dry, brittle, yellowish clubs that grow from the ground on heaths and moors, not from wood.",
+      "notes": "The stored size describes the whole spike: 0.5–1.5 cm tall and 0.1–0.2 cm thick. Some sources give spikes up to 2 cm tall and 3 mm thick. Records in Europe peak between September and November, but fruit bodies can be found almost all year. It is not known to be poisonous; treat it as inedible.",
+      "names": [
+        "club-like tuning fork"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=237408",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=237408",
+        "https://api.gbif.org/v1/species/2512969",
+        "https://www.wikidata.org/wiki/Q175548",
+        "https://www.inaturalist.org/taxa/118027",
+        "https://species.wikimedia.org/wiki/Calocera_cornea",
+        "https://www.nahuby.sk/atlas-hub/Calocera-cornea/parozkovec-maly/krasnoruzek-rohovity/ID1011",
+        "https://www.myko.cz/myko-atlas/Calocera-cornea/",
+        "https://www.first-nature.com/fungi/calocera-cornea.php",
+        "https://www.aranzadi.eus/index.php/buscador-micologico/ficha/1-3-009.03.06.00.10.00",
+        "https://en.wikipedia.org/wiki/Calocera_cornea",
+        "https://de.wikipedia.org/wiki/Laubholzh%C3%B6rnling",
+        "https://pl.wikipedia.org/wiki/Pi%C4%99kn%C3%B3r%C3%B3g_szyd%C5%82owaty",
+        "https://hu.wikipedia.org/wiki/%C3%81rszer%C5%B1_enyveskorallgomba",
+        "https://fr.wikipedia.org/wiki/Calocère_cornue",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "small stagshorn"
+    },
+    "es": {
+      "description": "Un diminuto hongo gelatinoso que forma, sobre madera muerta y descortezada de frondosas, cuernecillos erguidos, casi siempre simples, de color amarillo a amarillo anaranjado. Los cuernecillos miden solo 0,5–1,5 cm de alto y 1–2 mm de grosor, son tenaces y gelatinosos y algo pegajosos con humedad. Crecen en grupos numerosos, a menudo en hileras a lo largo de las grietas de la madera. En Europa es común y está muy extendido, y se encuentra en todos los continentes salvo la Antártida.",
+      "cap": "No tiene sombrero. Todo el cuerpo fructífero es un cuernecillo simple y erguido de 0,1–0,2 cm de grosor, cilíndrico a subulado, que se estrecha hacia un ápice romo o puntiagudo. Algunos cuernecillos están curvados y solo unos pocos se bifurcan en el ápice. Es amarillo a amarillo anaranjado y se vuelve más anaranjado al secarse. La superficie es lisa, algo brillante y pegajosa con humedad. A veces varios cuernecillos están soldados por la base.",
+      "hymenium": "Superficie lisa. La capa fértil cubre toda la superficie del cuernecillo. No hay láminas, poros ni púas. Los basidios están bifurcados como un diapasón y cada uno lleva dos esporas.",
+      "stipe": "No tiene pie diferenciado. El cuernecillo nace directamente de la madera, mide 0,5–1,5 cm de alto y 0,1–0,2 cm de grosor y tiene el mismo color y la misma consistencia de la base al ápice.",
+      "flesh": "Amarillenta, tenaz, elástica y gelatinosa. Al secarse se vuelve córnea y, al humedecerse, recupera la elasticidad. El olor y el sabor no son destacables.",
+      "sporePrint": "Blanca a amarillenta pálida. Las esporas son elípticas a alantoides, lisas e incoloras, de unos 7–11 × 3–4,5 µm, y a menudo desarrollan un tabique transversal al madurar.",
+      "habitat": "Saprótrofo, causante de una podredumbre parda. Crece en grupos sobre troncos, tocones y ramas en descomposición, normalmente descortezados, de frondosas como el roble y el haya, y solo ocasionalmente sobre coníferas, en bosques, parques y jardines. Puede encontrarse casi todos los meses, pero fructifica sobre todo de junio a noviembre, y la mayoría de los registros en Europa se concentran entre septiembre y noviembre.",
+      "uses": "No comestible. No se conoce como tóxico, pero es diminuto, tenaz, gelatinoso e insípido, por lo que carece de valor culinario.",
+      "confusion": "Calocera viscosa es mucho mayor, con cuerpos fructíferos ramificados en forma de cornamenta que nacen de una base radicante, y crece sobre madera de coníferas. Dacrymyces stillatus forma pequeños cojinetes o gotitas anaranjadas pegadas a la madera, no cuernecillos erguidos. Clavaria argillacea forma mazas secas, quebradizas y amarillentas que salen del suelo en brezales y turberas, no de la madera.",
+      "notes": "El tamaño registrado describe el cuernecillo entero: 0,5–1,5 cm de alto y 0,1–0,2 cm de grosor. Algunos datos citan cuernecillos de hasta 2 cm de alto y 3 mm de grosor. Los registros en Europa alcanzan su máximo de septiembre a noviembre, pero los cuerpos fructíferos pueden encontrarse casi todo el año. No se conoce como tóxico; debe considerarse no comestible.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Pisike želeeseen, mis moodustab surnud, kooreta lehtpuupuidul püstiseid, enamasti harunemata kollaseid kuni oranžikaskollaseid sarvekesi. Sarvekesed on vaid 0,5–1,5 cm kõrged ja 1–2 mm jämedad, sitked ja želatiinsed ning niiske ilmaga veidi kleepuvad. Need kasvavad hulgakesi, sageli ridadena piki puidu pragusid. Euroopas on liik tavaline ja laialt levinud ning seda leidub kõigil mandritel peale Antarktika.",
+      "cap": "Kübarat ei ole. Kogu viljakeha on lihtne püstine sarveke, 0,1–0,2 cm jäme, silindriline kuni naaskeljas ning ahenev nüri või terava tipu suunas. Mõned sarvekesed on kõverad ja vaid üksikud on tipust hargnenud. See on kollane kuni oranžikaskollane ja muutub kuivades oranžimaks. Pind on sile, kergelt läikiv ja niiskena kleepuv. Mitu sarvekest on mõnikord aluselt kokku kasvanud.",
+      "hymenium": "Sile pind. Eoseid kandev kiht katab sarvekese kogu pinna. Eoslehti, poore ega ogasid ei ole. Basiidiumid on hargnenud nagu helihark ja igaüks kannab kahte eost.",
+      "stipe": "Eraldi jalga ei ole. Sarveke kasvab otse puidust, on 0,5–1,5 cm kõrge ja 0,1–0,2 cm jäme ning sama värvi ja tekstuuriga alusest tipuni.",
+      "flesh": "Kollakas, sitke, elastne ja želatiinne. Kuivades muutub see sarvjaks ja niisutamisel taas elastseks. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Valge kuni kahvatukollakas. Eosed on elliptilised kuni vorstikujulised, siledad ja värvitud, umbes 7–11 × 3–4,5 µm, ning valmimisel tekib neisse sageli üks ristvahesein.",
+      "habitat": "Saprotroofne, põhjustab pruunmädanikku. Kasvab hulgakesi pehkinud, tavaliselt kooreta lehtpuude, näiteks tamme ja pöögi, tüvedel, kändudel ja okstel ning vaid harva okaspuidul, metsades, parkides ja aedades. Seda võib leida enamikul kuudel, kuid viljakehi moodustab peamiselt juunist novembrini ja enamik leide Euroopas jääb septembrist novembrini.",
+      "uses": "Mittesöödav. Seda ei teata mürgisena, kuid see on pisike, sitke ja želatiinne ning maitsetu, mistõttu sel pole toiduväärtust.",
+      "confusion": "Suur sarvik (Calocera viscosa) on palju suurem, hargnenud, sarvekujuliste viljakehadega, mis kasvavad juurduvast alusest, ning kasvab okaspuidul. Dacrymyces stillatus moodustab väikesi oranže padjandeid või tilku, mis on puidule liibunud, mitte püstiseid sarvekesi. Nõmmtõlvik (Clavaria argillacea) moodustab kuivi, rabedaid, kollakaid nuie, mis kasvavad nõmmedel ja rabades mullast, mitte puidust.",
+      "notes": "Salvestatud suurus kirjeldab kogu sarvekest: kõrgus 0,5–1,5 cm ja jämedus 0,1–0,2 cm. Mõned andmed nimetavad kuni 2 cm kõrgeid ja 3 mm jämedaid sarvekesi. Leiud Euroopas on kõige arvukamad septembrist novembrini, kuid viljakehi võib leida peaaegu aasta läbi. Seda ei teata mürgisena; pea seda mittesöödavaks.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/V%C3%A4ike_sarvik",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "väike sarvik"
+    },
+    "fa": {
+      "description": "قارچ ژله‌ای بسیار کوچکی که روی چوب مرده و بی‌پوست درختان پهن‌برگ شاخک‌های راست، اغلب بدون انشعاب و زرد تا زرد نارنجی تشکیل می‌دهد. بلندی شاخک‌ها تنها ۰٫۵–۱٫۵ سانتی‌متر و ضخامتشان ۱–۲ میلی‌متر است، سفت و ژله‌ای‌اند و در هوای مرطوب اندکی چسبناک می‌شوند. به‌صورت گروهی و اغلب در ردیف‌هایی در امتداد شکاف‌های چوب می‌رویند. این گونه در اروپا رایج و گسترده است و در همهٔ قاره‌ها به‌جز جنوبگان یافت می‌شود.",
+      "cap": "کلاهک ندارد. تمام اندام میوه‌دهنده شاخکی ساده و راست به ضخامت ۰٫۱–۰٫۲ سانتی‌متر است، استوانه‌ای تا درفشی‌شکل، که به نوکی کند یا تیز باریک می‌شود. برخی شاخک‌ها خمیده‌اند و تنها شمار کمی در نوک دوشاخه‌اند. رنگ آن زرد تا زرد نارنجی است و با خشک شدن نارنجی‌تر می‌شود. سطح صاف، اندکی براق و در هوای مرطوب چسبناک است. گاهی چند شاخک در پایه به هم پیوسته‌اند.",
+      "hymenium": "سطح صاف. لایهٔ هاگ‌زا تمام سطح شاخک را می‌پوشاند. تیغه، منفذ یا دندانه ندارد. بازیدی‌ها مانند دیاپازون دوشاخه‌اند و هر کدام دو هاگ دارند.",
+      "stipe": "ساقهٔ جداگانه ندارد. شاخک مستقیماً از چوب برمی‌آید، بلندی آن ۰٫۵–۱٫۵ سانتی‌متر و ضخامتش ۰٫۱–۰٫۲ سانتی‌متر است و از پایه تا نوک رنگ و بافت یکسانی دارد.",
+      "flesh": "زردفام، سفت، کشسان و ژله‌ای. با خشک شدن شاخی‌شکل می‌شود و با مرطوب شدن دوباره کشسان می‌گردد. بو و مزه مشخصی ندارد.",
+      "sporePrint": "سفید تا زردفام کم‌رنگ. هاگ‌ها بیضوی تا سوسیسی‌شکل، صاف و بی‌رنگ‌اند و حدود ۷–۱۱ × ۳–۴٫۵ میکرومتر اندازه دارند و در هنگام بلوغ اغلب یک دیوارهٔ عرضی پیدا می‌کنند.",
+      "habitat": "ساپروتروف است و پوسیدگی قهوه‌ای ایجاد می‌کند. به‌صورت گروهی روی تنه‌ها، کنده‌ها و شاخه‌های در حال پوسیدن و معمولاً بی‌پوست درختان پهن‌برگ مانند بلوط و راش، و تنها گاهی روی سوزنی‌برگان، در جنگل‌ها، پارک‌ها و باغ‌ها می‌روید. در بیشتر ماه‌ها یافت می‌شود، اما عمدتاً از ژوئن تا نوامبر میوه می‌دهد و بیشتر گزارش‌های اروپایی بین سپتامبر و نوامبر است.",
+      "uses": "خوراکی نیست. سمی شناخته نمی‌شود، اما بسیار کوچک، سفت، ژله‌ای و بی‌مزه است و از این رو ارزش خوراکی ندارد.",
+      "confusion": "Calocera viscosa بسیار بزرگ‌تر است، اندام‌های میوه‌دهندهٔ منشعب و شاخ‌گوزنی دارد که از پایه‌ای ریشه‌دار برمی‌آیند و روی چوب سوزنی‌برگان می‌روید. Dacrymyces stillatus بالشتک‌ها یا قطره‌های کوچک نارنجی چسبیده به چوب تشکیل می‌دهد، نه شاخک‌های راست. Clavaria argillacea گرزهای خشک، شکننده و زردفامی تشکیل می‌دهد که در خلنگزارها و مرداب‌ها از خاک می‌رویند، نه از چوب.",
+      "notes": "اندازهٔ ثبت‌شده کل شاخک را توصیف می‌کند: بلندی ۰٫۵–۱٫۵ سانتی‌متر و ضخامت ۰٫۱–۰٫۲ سانتی‌متر. برخی داده‌ها شاخک‌هایی تا ۲ سانتی‌متر بلندی و ۳ میلی‌متر ضخامت را ذکر می‌کنند. گزارش‌های اروپایی بین سپتامبر و نوامبر به اوج می‌رسند، اما اندام‌های میوه‌دهنده را تقریباً در تمام سال می‌توان یافت. سمی شناخته نمی‌شود؛ آن را غیرخوراکی بدانید.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni hyytelösieni, joka muodostaa kuolleelle, kuorettomalle lehtipuulle pystyjä, useimmiten haarattomia, keltaisia tai oranssinkeltaisia sarvia. Sarvet ovat vain 0,5–1,5 cm korkeita ja 1–2 mm paksuja, sitkeitä ja hyytelömäisiä ja kostealla säällä hieman tahmeita. Ne kasvavat parvina, usein riveissä puun halkeamien suuntaisesti. Euroopassa laji on yleinen ja laajalle levinnyt, ja sitä tavataan kaikilla mantereilla Etelämannerta lukuun ottamatta.",
+      "cap": "Lakkia ei ole. Koko itiöemä on yksinkertainen pysty sarvi, 0,1–0,2 cm paksu, lieriömäinen tai naskalimainen ja kapeneva tylppään tai teräväkärkiseen päähän. Osa sarvista on kaarevia, ja vain harvat ovat kärjestä haarautuneita. Se on keltainen tai oranssinkeltainen ja muuttuu kuivuessaan oranssimmaksi. Pinta on sileä, hieman kiiltävä ja kosteana tahmea. Useita sarvia on joskus tyvestä yhteenkasvaneina.",
+      "hymenium": "Sileä pinta. Itiöitä tuottava kerros peittää sarven koko pinnan. Heltat, pillit ja piikit puuttuvat. Kantit ovat haarautuneita kuin äänirauta, ja kukin kantaa kaksi itiötä.",
+      "stipe": "Erillistä jalkaa ei ole. Sarvi kasvaa suoraan puusta, on 0,5–1,5 cm korkea ja 0,1–0,2 cm paksu ja on tyvestä kärkeen samanväriä ja -rakenteista.",
+      "flesh": "Kellertävä, sitkeä, kimmoisa ja hyytelömäinen. Kuivuessaan se muuttuu sarvimaiseksi ja kostuessaan jälleen kimmoisaksi. Haju ja maku eivät ole erityiset.",
+      "sporePrint": "Valkoinen tai vaalean kellertävä. Itiöt ovat elliptisiä tai makkaramaisia, sileitä ja värittömiä, noin 7–11 × 3–4,5 µm, ja kypsinä niihin muodostuu usein yksi poikittainen väliseinä.",
+      "habitat": "Lahottaja, joka aiheuttaa ruskolahoa. Se kasvaa parvina lahoilla, tavallisesti kuorettomilla lehtipuiden, kuten tammen ja pyökin, rungoilla, kannoilla ja oksilla ja vain satunnaisesti havupuulla, metsissä, puistoissa ja puutarhoissa. Sitä voi löytää useimpina kuukausina, mutta itiöemiä muodostuu lähinnä kesäkuusta marraskuuhun, ja useimmat havainnot Euroopassa ajoittuvat syyskuusta marraskuuhun.",
+      "uses": "Syötäväksi kelpaamaton. Sen ei tiedetä olevan myrkyllinen, mutta se on pieni, sitkeä ja hyytelömäinen eikä sillä ole makua, joten sillä ei ole ruoka-arvoa.",
+      "confusion": "Keltasarvikka (Calocera viscosa) on paljon kookkaampi, sen itiöemät ovat haarautuneita ja sarvimaisia ja kasvavat juurtuvasta tyvestä, ja se kasvaa havupuulla. Lahotipakka (Dacrymyces stillatus) muodostaa pieniä oransseja tyynyjä tai pisaroita, jotka ovat painautuneet puuta vasten, eikä pystyjä sarvia. Kalvasnuijakas (Clavaria argillacea) muodostaa kuivia, hauraita, kellertäviä nuijia, jotka kasvavat maasta nummilla ja soilla eivätkä puusta.",
+      "notes": "Tallennettu koko kuvaa koko sarvea: korkeus 0,5–1,5 cm ja paksuus 0,1–0,2 cm. Joidenkin tietojen mukaan sarvet ovat jopa 2 cm korkeita ja 3 mm paksuja. Havainnot Euroopassa painottuvat syyskuusta marraskuuhun, mutta itiöemiä voi löytää lähes ympäri vuoden. Sen ei tiedetä olevan myrkyllinen; pidä sitä syötäväksi kelpaamattomana.",
+      "names": [],
+      "sourceUrls": [
+        "https://commons.wikimedia.org/wiki/Calocera_cornea",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "pikkusarvikka"
+    },
+    "fr": {
+      "description": "Un minuscule champignon gélatineux qui forme, sur le bois mort et décortiqué de feuillus, de petites cornes dressées, le plus souvent simples, jaunes à jaune orangé. Les cornes ne mesurent que 0,5–1,5 cm de haut et 1–2 mm d'épaisseur, sont coriaces et gélatineuses, et légèrement collantes par temps humide. Elles poussent en troupes, souvent alignées le long des fentes du bois. En Europe, l'espèce est commune et largement répandue, et elle est présente sur tous les continents sauf l'Antarctique.",
+      "cap": "Il n'y a pas de chapeau. Le carpophore entier est une simple corne dressée de 0,1–0,2 cm d'épaisseur, cylindrique à subulée, qui s'amincit en une pointe obtuse ou aiguë. Certaines cornes sont arquées et quelques-unes seulement sont fourchues au sommet. Il est jaune à jaune orangé et devient plus orangé en séchant. La surface est lisse, un peu luisante et collante par temps humide. Plusieurs cornes sont parfois soudées à la base.",
+      "hymenium": "Surface lisse. La couche fertile couvre toute la surface de la corne. Il n'y a ni lames, ni tubes, ni aiguillons. Les basides sont fourchues comme un diapason et portent chacune deux spores.",
+      "stipe": "Il n'y a pas de pied distinct. La corne naît directement du bois, mesure 0,5–1,5 cm de haut et 0,1–0,2 cm d'épaisseur et garde la même couleur et la même consistance de la base au sommet.",
+      "flesh": "Jaunâtre, coriace, élastique et gélatineuse. Elle devient cornée en séchant et redevient élastique une fois humidifiée. L'odeur et la saveur ne sont pas distinctives.",
+      "sporePrint": "Blanche à jaunâtre pâle. Les spores sont elliptiques à allantoïdes, lisses et incolores, d'environ 7–11 × 3–4,5 µm, et développent souvent une cloison transversale à maturité.",
+      "habitat": "Saprotrophe, responsable d'une pourriture brune. Elle pousse en troupes sur les troncs, souches et branches pourrissants, généralement décortiqués, de feuillus comme le chêne et le hêtre, et seulement de façon occasionnelle sur des conifères, en forêt, dans les parcs et les jardins. On peut la trouver la plupart des mois, mais elle fructifie surtout de juin à novembre, et la plupart des observations en Europe se situent entre septembre et novembre.",
+      "uses": "Non comestible. Elle n'est pas connue comme toxique, mais elle est minuscule, coriace, gélatineuse et sans saveur, et n'a donc aucun intérêt culinaire.",
+      "confusion": "La calocère visqueuse (Calocera viscosa) est bien plus grande, avec des carpophores ramifiés en bois de cerf qui naissent d'une base radicante, et pousse sur le bois de conifères. Le dacrymycète déliquescent (Dacrymyces stillatus) forme de petits coussinets ou gouttelettes orange appliqués contre le bois, et non des cornes dressées. La clavaire argilacée (Clavaria argillacea) forme des massues sèches, cassantes et jaunâtres qui sortent du sol dans les landes et les tourbières, et non du bois.",
+      "notes": "La taille enregistrée décrit la corne entière, soit 0,5–1,5 cm de haut et 0,1–0,2 cm d'épaisseur. Certaines données indiquent des cornes atteignant 2 cm de haut et 3 mm d'épaisseur. Les observations en Europe culminent de septembre à novembre, mais on peut trouver des carpophores presque toute l'année. Elle n'est pas connue comme toxique et doit être considérée comme non comestible.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "calocère petite-corne"
+    },
+    "he": {
+      "description": "פטרייה ג'לטינית זעירה היוצרת על עץ מת וקלוף של עצים נשירים קרניים זקופות, לרוב לא מסועפות, בצבע צהוב עד צהוב-כתום. הקרניים בגובה 0.5–1.5 ס\"מ בלבד ובעובי 1–2 מ\"מ, קשיחות וג'לטיניות ודביקות מעט במזג אוויר לח. הן גדלות בקבוצות, לעיתים קרובות בשורות לאורך סדקים בעץ. באירופה המין נפוץ ותפוצתו רחבה, והוא נמצא בכל היבשות פרט לאנטארקטיקה.",
+      "cap": "אין כובע. גוף הפרי כולו הוא קרן זקופה פשוטה בעובי 0.1–0.2 ס\"מ, גלילית עד מרצעית, המתחדדת לקצה קהה או מחודד. חלק מהקרניים מעוקלות, ורק מעטות מפוצלות בקצה. גוף הפרי צהוב עד צהוב-כתום ונעשה כתום יותר בהתייבשותו. פני השטח חלקים, מבריקים מעט ודביקים במזג אוויר לח. לעיתים כמה קרניים מאוחות בבסיסן.",
+      "hymenium": "משטח חלק. השכבה נושאת הנבגים מכסה את כל פני הקרן. אין דפים, נקבוביות או שיניים. הבסידיות מפוצלות כמו מזלג קול, וכל אחת נושאת שני נבגים.",
+      "stipe": "אין רגל נפרדת. הקרן צומחת ישירות מן העץ, גובהה 0.5–1.5 ס\"מ ועוביה 0.1–0.2 ס\"מ, וצבעה ומרקמה זהים מהבסיס ועד הקצה.",
+      "flesh": "צהבהב, קשיח, גמיש וג'לטיני. בהתייבשותו הוא נעשה קשה כקרן, וכשהוא מורטב שב להיות גמיש. הריח והטעם אינם מובחנים.",
+      "sporePrint": "לבן עד צהבהב חיוור. הנבגים אליפטיים עד דמויי נקניק, חלקים וחסרי צבע, בגודל של כ-7–11 × 3–4.5 מיקרומטר, ולעיתים קרובות מתפתחת בהם מחיצה רוחבית אחת בבגרותם.",
+      "habitat": "סאפרוטרופי, גורם לריקבון חום. גדל בקבוצות על גזעים, גדמים וענפים נרקבים, בדרך כלל קלופים, של עצים נשירים כמו אלון ואשור, ורק לעיתים על מחטניים, ביערות, בפארקים ובגנים. אפשר למצוא אותו ברוב חודשי השנה, אך הוא מניב בעיקר מיוני עד נובמבר, ורוב התצפיות באירופה הן מספטמבר עד נובמבר.",
+      "uses": "אינו ראוי למאכל. הוא אינו ידוע כרעיל, אך הוא זעיר, קשיח, ג'לטיני וחסר טעם, ולכן אין לו ערך קולינרי.",
+      "confusion": "Calocera viscosa גדולה בהרבה, עם גופי פרי מסועפים דמויי קרני צבי הצומחים מבסיס משתרש, והיא גדלה על עץ של מחטניים. Dacrymyces stillatus יוצרת כריות או טיפות כתומות קטנות הצמודות לעץ, ולא קרניים זקופות. Clavaria argillacea יוצרת אלות יבשות, שבירות וצהבהבות הצומחות מן הקרקע בשטחי אברש ובביצות, ולא מעץ.",
+      "notes": "הגודל השמור מתאר את הקרן כולה: גובה 0.5–1.5 ס\"מ ועובי 0.1–0.2 ס\"מ. לפי חלק מהנתונים הקרניים מגיעות לגובה 2 ס\"מ ולעובי 3 מ\"מ. התצפיות באירופה מגיעות לשיאן מספטמבר עד נובמבר, אך אפשר למצוא גופי פרי כמעט לאורך כל השנה. הוא אינו ידוע כרעיל; יש להתייחס אליו כאל בלתי ראוי למאכל.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक बहुत छोटा जिलेटिनी कवक, जो चौड़ी पत्ती वाले पेड़ों की मृत, छाल रहित लकड़ी पर सीधी, प्रायः अशाखित, पीली से नारंगी-पीली सींगनुमा संरचनाएँ बनाता है। ये सींग केवल 0.5–1.5 सेमी ऊँचे और 1–2 मिमी मोटे होते हैं, कड़े और जिलेटिनी होते हैं, और नमी में थोड़े चिपचिपे हो जाते हैं। ये समूहों में उगते हैं, अक्सर लकड़ी की दरारों के साथ कतारों में। यूरोप में यह आम और व्यापक रूप से फैला है, और अंटार्कटिका को छोड़कर सभी महाद्वीपों पर पाया जाता है।",
+      "cap": "टोपी नहीं होती। पूरा फलनकाय एक साधारण सीधा सींग है, 0.1–0.2 सेमी मोटा, बेलनाकार से सुए जैसा, जो कुंद या नुकीले सिरे की ओर पतला होता जाता है। कुछ सींग मुड़े होते हैं, और केवल कुछ ही सिरे पर दो भागों में बँटे होते हैं। इसका रंग पीला से नारंगी-पीला होता है और सूखने पर अधिक नारंगी हो जाता है। सतह चिकनी, थोड़ी चमकदार और नमी में चिपचिपी होती है। कभी-कभी कई सींग आधार पर जुड़े होते हैं।",
+      "hymenium": "चिकना। बीजाणु धारण करने वाली परत सींग की पूरी सतह को ढकती है। गलफड़े, छिद्र या दाँत नहीं होते। बेसिडियम स्वरित्र की तरह दो भागों में बँटे होते हैं और हर एक पर दो बीजाणु होते हैं।",
+      "stipe": "अलग डंठल नहीं होता। सींग सीधे लकड़ी से निकलता है, 0.5–1.5 सेमी ऊँचा और 0.1–0.2 सेमी मोटा होता है, और आधार से सिरे तक उसका रंग और बनावट एक जैसी रहती है।",
+      "flesh": "पीलापन लिए, कड़ा, लचीला और जिलेटिनी। सूखने पर यह सींग जैसा कठोर हो जाता है और भीगने पर फिर लचीला हो जाता है। गंध और स्वाद विशिष्ट नहीं होते।",
+      "sporePrint": "सफेद से हल्का पीलापन लिए। बीजाणु दीर्घवृत्ताकार से सॉसेज के आकार के, चिकने और रंगहीन होते हैं, लगभग 7–11 × 3–4.5 माइक्रोमीटर, और परिपक्व होने पर अक्सर उनमें एक अनुप्रस्थ भित्ति बन जाती है।",
+      "habitat": "मृतोपजीवी, जो भूरी सड़न पैदा करता है। यह जंगलों, उद्यानों और बगीचों में बलूत और बीच जैसे चौड़ी पत्ती वाले पेड़ों के सड़ते, प्रायः छाल रहित तनों, ठूँठों और शाखाओं पर समूहों में उगता है, और शंकुधारी पेड़ों पर केवल कभी-कभी। यह अधिकांश महीनों में मिल सकता है, पर मुख्य रूप से जून से नवंबर तक फलता है, और यूरोप के अधिकांश अभिलेख सितंबर से नवंबर के बीच के हैं।",
+      "uses": "अखाद्य। यह विषैला नहीं माना जाता, पर यह बहुत छोटा, कड़ा, जिलेटिनी और स्वादहीन है, इसलिए इसका कोई पाक मूल्य नहीं है।",
+      "confusion": "Calocera viscosa कहीं बड़ा होता है, इसके फलनकाय शाखित, हिरण के सींगों जैसे होते हैं जो जड़ जैसे आधार से निकलते हैं, और यह शंकुधारी लकड़ी पर उगता है। Dacrymyces stillatus लकड़ी से सटे छोटे नारंगी गद्दे या बूँदें बनाता है, सीधे सींग नहीं। Clavaria argillacea सूखी, भुरभुरी, पीलापन लिए गदाएँ बनाता है जो हीथ और दलदली भूमि में लकड़ी से नहीं, बल्कि मिट्टी से उगती हैं।",
+      "notes": "संग्रहीत आकार पूरे सींग का वर्णन करता है: 0.5–1.5 सेमी ऊँचाई और 0.1–0.2 सेमी मोटाई। कुछ आँकड़ों में सींग 2 सेमी तक ऊँचे और 3 मिमी तक मोटे बताए गए हैं। यूरोप में अभिलेख सितंबर से नवंबर के बीच सबसे अधिक होते हैं, पर फलनकाय लगभग पूरे वर्ष मिल सकते हैं। यह विषैला नहीं माना जाता; इसे अखाद्य मानें।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Sitna želatinozna gljiva koja na mrtvom drvu listača bez kore oblikuje uspravne, uglavnom nerazgranate žute do narančastožute rogove. Rogovi su visoki samo 0,5–1,5 cm i debeli 1–2 mm, žilavi i želatinozni te po vlažnom vremenu blago ljepljivi. Rastu u skupinama, često u redovima uzduž pukotina u drvu. U Europi je česta i široko rasprostranjena, a nalazi se na svim kontinentima osim Antarktike.",
+      "cap": "Klobuk ne postoji. Cijelo plodno tijelo je jednostavan uspravan rog debljine 0,1–0,2 cm, valjkast do šiljast, koji se sužava u tupi ili šiljasti vrh. Neki su rogovi zakrivljeni, a tek je poneki na vrhu rašljast. Plodno tijelo je žuto do narančastožuto i sušenjem postaje narančastije. Površina je glatka, blago sjajna i po vlažnom vremenu ljepljiva. Više rogova katkad je sraslo pri dnu.",
+      "hymenium": "Glatko. Sloj koji nosi spore prekriva cijelu površinu roga. Listića, pora ili bodlji nema. Bazidiji su rašljasti poput glazbene vilice i svaki nosi dvije spore.",
+      "stipe": "Zasebnog stručka nema. Rog izrasta izravno iz drva, visok je 0,5–1,5 cm i debeo 0,1–0,2 cm te od dna do vrha ima istu boju i teksturu.",
+      "flesh": "Meso je žućkasto, žilavo, elastično i želatinozno. Kad se osuši, postaje rožnato, a kad se navlaži, ponovno je elastično. Miris i okus nisu izraziti.",
+      "sporePrint": "Bijel do blijedožućkast. Spore su elipsoidne do kobasičaste, glatke i bezbojne, oko 7–11 × 3–4,5 µm, a u zrelosti često razviju jednu poprečnu pregradu.",
+      "habitat": "Saprotrofna gljiva koja uzrokuje smeđu trulež. Raste u skupinama na trulim, obično oguljenim deblima, panjevima i granama listača poput hrasta i bukve, a tek iznimno na četinjačama, u šumama, parkovima i vrtovima. Može se naći u većini mjeseci, ali plodi uglavnom od lipnja do studenoga, a najviše nalaza u Europi bilježi se od rujna do studenoga.",
+      "uses": "Nejestiva. Nije poznato da je otrovna, ali je sitna, žilava i želatinozna te bez okusa, pa nema kulinarsku vrijednost.",
+      "confusion": "Calocera viscosa mnogo je veća, s razgranatim plodnim tijelima nalik rogovlju koja izrastaju iz korjenaste osnove, i raste na drvu četinjača. Dacrymyces stillatus oblikuje male narančaste jastučiće ili kapljice pritisnute uz drvo, a ne uspravne rogove. Clavaria argillacea oblikuje suhe, krhke, žućkaste batiće koji rastu iz tla na vrištinama i tresetištima, a ne iz drva.",
+      "notes": "Pohranjena veličina opisuje cijeli rog: visina 0,5–1,5 cm i debljina 0,1–0,2 cm. Neki podaci navode rogove visoke do 2 cm i debele do 3 mm. Nalazi u Europi dosežu vrhunac od rujna do studenoga, ali plodna tijela mogu se naći gotovo tijekom cijele godine. Nije poznato da je otrovna; smatrajte je nejestivom.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Apró kocsonyás gomba, amely elhalt, kéreg nélküli lombos fán felálló, többnyire elágazás nélküli, sárga vagy narancssárga szarvacskákat hoz. A szarvacskák mindössze 0,5–1,5 cm magasak és 1–2 mm vastagok, szívósak és kocsonyásak, nedves időben kissé tapadósak. Csapatosan nőnek, gyakran sorokban a fa repedései mentén. Európában gyakori és elterjedt, és az Antarktisz kivételével minden kontinensen előfordul.",
+      "cap": "Kalapja nincs. Az egész termőtest egyszerű, felálló szarvacska, 0,1–0,2 cm vastag, hengeres vagy árszerű, tompa vagy hegyes csúcsba keskenyedik. Egyes szarvacskák íveltek, és csak kevés villásan elágazó a csúcsán. Sárga vagy narancssárga, száradva narancsosabbá válik. Felszíne sima, kissé fényes, nedvesen tapadós. Néha több szarvacska a tövénél összenőtt.",
+      "hymenium": "Sima felület. A spóratermő réteg a szarvacska teljes felületét borítja. Lemezek, csövek és tüskék nincsenek. A bazídiumok hangvillaszerűen elágazók, és mindegyik két spórát hordoz.",
+      "stipe": "Külön tönkje nincs. A szarvacska közvetlenül a fából nő ki, 0,5–1,5 cm magas és 0,1–0,2 cm vastag, a tövétől a csúcsáig azonos színű és állagú.",
+      "flesh": "Húsa sárgás, szívós, rugalmas és kocsonyás. Kiszáradva szaruszerűvé válik, megnedvesítve ismét rugalmas. Szaga és íze nem jellegzetes.",
+      "sporePrint": "Fehér vagy halványsárgás. A spórák elliptikusak vagy kolbász alakúak, simák és színtelenek, kb. 7–11 × 3–4,5 µm méretűek, és éretten gyakran egy harántfal alakul ki bennük.",
+      "habitat": "Szaprotróf, barna korhadást okoz. Csapatosan nő korhadó, többnyire kéreg nélküli lombos fák, például tölgy és bükk törzsén, tuskóján és ágain, tűlevelűeken csak ritkán, erdőkben, parkokban és kertekben. A legtöbb hónapban megtalálható, de főként júniustól novemberig terem, és az európai adatok többsége szeptembertől novemberig származik.",
+      "uses": "Nem ehető. Mérgezőnek nem ismert, de apró, szívós, kocsonyás és íztelen, ezért nincs konyhai értéke.",
+      "confusion": "A narancsszínű enyveskorallgomba (Calocera viscosa) jóval nagyobb, elágazó, agancsszerű termőtestei gyökerező tőből nőnek, és tűlevelűek fáján él. A sárga gümőgomba (Dacrymyces stillatus) kis narancssárga párnácskákat vagy cseppeket képez, amelyek a fára simulnak, nem felálló szarvacskákat. A krémszínű bunkógomba (Clavaria argillacea) száraz, törékeny, sárgás bunkókat hoz, amelyek a talajból nőnek fenyéreken és lápokon, nem fából.",
+      "notes": "A tárolt méret az egész szarvacskára vonatkozik: 0,5–1,5 cm magas és 0,1–0,2 cm vastag. Egyes adatok szerint a szarvacskák 2 cm magasak és 3 mm vastagok is lehetnek. Az európai adatok szeptembertől novemberig a legszámosabbak, de termőtestei szinte egész évben megtalálhatók. Mérgezőnek nem ismert; nem ehetőnek tekintendő.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/%C3%81rszer%C5%B1_enyveskorallgomba",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "árszerű enyveskorallgomba"
+    },
+    "id": {
+      "description": "Jamur jeli yang sangat kecil yang membentuk tanduk tegak, umumnya tidak bercabang, berwarna kuning hingga kuning jingga pada kayu mati tanpa kulit dari pohon berdaun lebar. Tanduknya hanya setinggi 0,5–1,5 cm dan setebal 1–2 mm, liat dan bergelatin, serta sedikit lengket saat basah. Jamur ini tumbuh berkelompok, sering berderet di sepanjang retakan kayu. Jamur ini umum dan tersebar luas di Eropa, dan ditemukan di semua benua kecuali Antarktika.",
+      "cap": "Tidak bertudung. Seluruh tubuh buah berupa tanduk tegak sederhana setebal 0,1–0,2 cm, silindris hingga berbentuk penusuk, meruncing ke ujung yang tumpul atau lancip. Sebagian tanduk melengkung, dan hanya sedikit yang bercabang dua di ujungnya. Warnanya kuning hingga kuning jingga dan menjadi lebih jingga saat mengering. Permukaannya halus, agak mengilap, dan lengket saat basah. Beberapa tanduk kadang menyatu di pangkalnya.",
+      "hymenium": "Halus. Lapisan penghasil spora menutupi seluruh permukaan tanduk. Tidak ada bilah, pori, atau gigi. Basidiumnya bercabang dua seperti garpu tala dan masing-masing membawa dua spora.",
+      "stipe": "Tidak ada tangkai terpisah. Tanduk tumbuh langsung dari kayu, tingginya 0,5–1,5 cm dan tebalnya 0,1–0,2 cm, dengan warna dan tekstur yang sama dari pangkal hingga ujung.",
+      "flesh": "Kekuningan, liat, elastis, dan bergelatin. Saat kering menjadi keras seperti tanduk, dan kembali elastis bila dibasahi. Bau dan rasanya tidak khas.",
+      "sporePrint": "Putih hingga kekuningan pucat. Sporanya elips hingga berbentuk sosis, halus dan tak berwarna, sekitar 7–11 × 3–4,5 µm, dan saat matang sering membentuk satu sekat melintang.",
+      "habitat": "Saprotrof, menyebabkan busuk cokelat. Tumbuh berkelompok pada batang, tunggul, dan cabang pohon berdaun lebar yang membusuk dan biasanya tanpa kulit, seperti ek dan beech, dan hanya sesekali pada pohon jarum, di hutan, taman, dan kebun. Jamur ini dapat ditemukan hampir sepanjang bulan, tetapi berbuah terutama dari Juni hingga November, dan sebagian besar catatan di Eropa jatuh antara September dan November.",
+      "uses": "Tidak dapat dimakan. Jamur ini tidak diketahui beracun, tetapi sangat kecil, liat, bergelatin, dan tidak berasa, sehingga tidak bernilai kuliner.",
+      "confusion": "Calocera viscosa jauh lebih besar, dengan tubuh buah bercabang seperti tanduk rusa yang tumbuh dari pangkal berakar, dan tumbuh pada kayu pohon jarum. Dacrymyces stillatus membentuk bantalan atau tetesan kecil berwarna jingga yang menempel pada kayu, bukan tanduk tegak. Clavaria argillacea membentuk gada kering, rapuh, dan kekuningan yang tumbuh dari tanah di padang semak heath dan rawa, bukan dari kayu.",
+      "notes": "Ukuran yang tersimpan menggambarkan seluruh tanduk: tinggi 0,5–1,5 cm dan tebal 0,1–0,2 cm. Beberapa data menyebut tanduk setinggi hingga 2 cm dan setebal 3 mm. Catatan di Eropa memuncak antara September dan November, tetapi tubuh buah dapat ditemukan hampir sepanjang tahun. Jamur ini tidak diketahui beracun; anggaplah tidak dapat dimakan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un minuscolo fungo gelatinoso che forma, sul legno morto e scortecciato di latifoglie, cornetti eretti, per lo più semplici, gialli o giallo-arancio. I cornetti sono alti appena 0,5–1,5 cm e spessi 1–2 mm, tenaci e gelatinosi e un po' appiccicosi con l'umidità. Crescono in gruppi numerosi, spesso in file lungo le fessure del legno. In Europa è comune e ampiamente diffuso, ed è presente in tutti i continenti tranne l'Antartide.",
+      "cap": "Il cappello manca. L'intero corpo fruttifero è un semplice cornetto eretto spesso 0,1–0,2 cm, da cilindrico a lesiniforme, che si assottiglia in un apice ottuso o appuntito. Alcuni cornetti sono ricurvi e solo pochi sono biforcati all'apice. È giallo o giallo-arancio e diventa più aranciato seccando. La superficie è liscia, leggermente lucida e appiccicosa con l'umidità. Talvolta più cornetti sono saldati alla base.",
+      "hymenium": "Liscio. Lo strato fertile ricopre tutta la superficie del cornetto. Non ci sono lamelle, tubuli e pori né aculei. I basidi sono biforcati come un diapason e portano ciascuno due spore.",
+      "stipe": "Non c'è un gambo distinto. Il cornetto nasce direttamente dal legno, è alto 0,5–1,5 cm e spesso 0,1–0,2 cm e ha lo stesso colore e la stessa consistenza dalla base all'apice.",
+      "flesh": "Giallastra, tenace, elastica e gelatinosa. Seccando diventa cornea e, inumidita, torna elastica. Odore e sapore non distintivi.",
+      "sporePrint": "Bianca o giallastra pallida. Le spore sono ellittiche o allantoidi, lisce e incolori, di circa 7–11 × 3–4,5 µm, e a maturità sviluppano spesso un setto trasversale.",
+      "habitat": "Saprotrofo, provoca una carie bruna. Cresce in gruppi su tronchi, ceppaie e rami marcescenti, di solito scortecciati, di latifoglie come quercia e faggio, e solo occasionalmente su conifere, in boschi, parchi e giardini. Si può trovare nella maggior parte dei mesi, ma fruttifica soprattutto da giugno a novembre, e la maggior parte delle segnalazioni in Europa cade tra settembre e novembre.",
+      "uses": "Non commestibile. Non è noto come velenoso, ma è minuscolo, tenace, gelatinoso e insapore, quindi non ha valore alimentare.",
+      "confusion": "Calocera viscosa è molto più grande, con corpi fruttiferi ramificati a palco di cervo che nascono da una base radicante, e cresce su legno di conifere. Dacrymyces stillatus forma piccoli cuscinetti o goccioline arancioni aderenti al legno, non cornetti eretti. Clavaria argillacea forma clavette secche, fragili e giallastre che spuntano dal terreno in brughiere e torbiere, non dal legno.",
+      "notes": "La misura registrata descrive l'intero cornetto: alto 0,5–1,5 cm e spesso 0,1–0,2 cm. Alcuni dati riportano cornetti alti fino a 2 cm e spessi fino a 3 mm. Le segnalazioni in Europa raggiungono il massimo da settembre a novembre, ma i corpi fruttiferi si trovano quasi tutto l'anno. Non è noto come velenoso; va considerato non commestibile.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "広葉樹の樹皮の剥がれた枯れ木の上に、黄色から橙黄色の、直立してほとんど分枝しない角状の子実体をつくる小さなゼラチン質のきのこです。角は高さわずか0.5–1.5 cm、太さ1–2 mmで、強靭なゼラチン質であり、湿ると少し粘ります。群生し、しばしば材の割れ目に沿って列をなして生えます。ヨーロッパでは普通に見られて広く分布し、南極大陸を除くすべての大陸で見つかっています。",
+      "cap": "傘はありません。子実体全体が太さ0.1–0.2 cmの単純な直立した角で、円柱形から針状で、先は鈍いかとがります。曲がる角もあり、先端が二叉に分かれるものはごくわずかです。色は黄色から橙黄色で、乾くとより橙色を帯びます。表面は平滑でわずかに光沢があり、湿ると粘ります。数本の角が基部で癒着していることもあります。",
+      "hymenium": "平滑。胞子をつくる層が角の表面全体を覆います。ひだ、管孔、針はありません。担子器は音叉のように二叉に分かれ、それぞれが2個の胞子をつけます。",
+      "stipe": "独立した柄はありません。角は材から直接立ち上がり、高さ0.5–1.5 cm、太さ0.1–0.2 cmで、基部から先端まで同じ色と質感です。",
+      "flesh": "黄色っぽく、強靭で弾力のあるゼラチン質です。乾くと角質になり、湿らせると再び弾力を取り戻します。においと味は特徴的ではありません。",
+      "sporePrint": "白色から淡黄色。胞子は楕円形からソーセージ形で、平滑、無色、約7–11 × 3–4.5 µmで、成熟するとしばしば隔壁が1つできます。",
+      "habitat": "腐生性で、褐色腐朽を起こします。森林、公園、庭で、ナラ類やブナなどの広葉樹の、腐朽して多くは樹皮の剥がれた幹、切り株、枝に群生し、針葉樹に生えることはまれです。ほとんどの月に見られますが、主に6月から11月に発生し、ヨーロッパの記録の多くは9月から11月です。",
+      "uses": "不食。有毒とは知られていませんが、小さく、強靭なゼラチン質で味もないため、料理上の価値はありません。",
+      "confusion": "ニカワホウキタケ（Calocera viscosa）はずっと大きく、根状の基部から立ち上がる枝分かれした鹿の角状の子実体をもち、針葉樹材に生えます。ヒメアカキクラゲ（Dacrymyces stillatus）は直立した角ではなく、材に張りつく小さな橙色のクッション状または水滴状の子実体をつくります。Clavaria argillaceaは乾いてもろい黄色っぽい棍棒状の子実体をつくり、ヒースの荒れ地や湿原で、材ではなく地上から生えます。",
+      "notes": "保存されている大きさは角全体のもので、高さ0.5–1.5 cm、太さ0.1–0.2 cmです。高さ2 cm、太さ3 mmに達する角を挙げる資料もあります。ヨーロッパでの記録は9月から11月に最も多くなりますが、子実体はほぼ一年中見られます。有毒とは知られていませんが、不食として扱ってください。",
+      "names": [
+        "ヒメツノフノリタケ"
+      ],
+      "sourceUrls": [
+        "https://www.mycology-jp.org/html/checklist_wlist.html",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "ツノフノリタケ"
+    },
+    "ko": {
+      "description": "활엽수의 껍질이 벗겨진 죽은 나무 위에 노란색에서 주황빛 노란색의, 곧게 서고 대부분 가지를 치지 않는 뿔 모양 자실체를 만드는 아주 작은 젤라틴질 버섯입니다. 뿔은 높이 0.5–1.5 cm, 굵기 1–2 mm에 불과하며, 질기고 젤라틴질이고 젖으면 약간 끈적입니다. 무리 지어 나며, 흔히 나무의 갈라진 틈을 따라 줄지어 납니다. 유럽에서는 흔하고 널리 분포하며, 남극 대륙을 제외한 모든 대륙에서 발견됩니다.",
+      "cap": "갓이 없습니다. 자실체 전체가 굵기 0.1–0.2 cm의 단순한 곧은 뿔이며, 원통형에서 송곳 모양이고 끝은 뭉툭하거나 뾰족하게 가늘어집니다. 일부 뿔은 휘어 있고, 끝이 두 갈래로 갈라지는 것은 극히 적습니다. 색은 노란색에서 주황빛 노란색이며 마르면 더 주황색을 띱니다. 표면은 매끄럽고 약간 광택이 있으며 젖으면 끈적입니다. 때로는 여러 개의 뿔이 밑동에서 붙어 있습니다.",
+      "hymenium": "매끄러움. 포자를 만드는 층이 뿔의 표면 전체를 덮습니다. 주름살, 관공, 침은 없습니다. 담자기는 소리굽쇠처럼 두 갈래로 갈라지며 각각 포자 2개를 만듭니다.",
+      "stipe": "따로 구분되는 대는 없습니다. 뿔은 나무에서 곧바로 솟아 나며 높이 0.5–1.5 cm, 굵기 0.1–0.2 cm이고, 밑동에서 끝까지 색과 질감이 같습니다.",
+      "flesh": "노르스름하고 질기며 탄력 있는 젤라틴질입니다. 마르면 뿔처럼 단단해지고 적시면 다시 탄력을 되찾습니다. 냄새와 맛은 특징이 없습니다.",
+      "sporePrint": "흰색에서 연한 노르스름한 색. 포자는 타원형에서 소시지 모양이고 매끈하며 무색이고 약 7–11 × 3–4.5 µm이며, 성숙하면 흔히 격막이 1개 생깁니다.",
+      "habitat": "부생성이며 갈색부후를 일으킵니다. 숲, 공원, 정원에서 참나무와 너도밤나무 같은 활엽수의 썩어 가는, 대개 껍질이 벗겨진 줄기, 그루터기, 가지에 무리 지어 나며, 침엽수에는 드물게만 납니다. 대부분의 달에 볼 수 있지만 주로 6월부터 11월까지 발생하며, 유럽의 기록은 대부분 9월에서 11월 사이입니다.",
+      "uses": "식용 불가. 독이 있다고 알려져 있지는 않지만, 아주 작고 질기며 젤라틴질이고 맛이 없어 요리 가치가 없습니다.",
+      "confusion": "아교뿔버섯(Calocera viscosa)은 훨씬 크고, 뿌리 같은 밑동에서 솟아나는 가지 친 사슴뿔 모양의 자실체를 가지며 침엽수 목재에 납니다. Dacrymyces stillatus는 곧은 뿔이 아니라 나무에 달라붙은 작은 주황색 방석 모양이나 물방울 모양의 자실체를 만듭니다. Clavaria argillacea는 마르고 잘 부서지는 노르스름한 곤봉 모양의 자실체를 만들며, 히스 황무지와 습지에서 나무가 아닌 땅에서 납니다.",
+      "notes": "저장된 크기는 뿔 전체를 나타냅니다. 높이 0.5–1.5 cm, 굵기 0.1–0.2 cm입니다. 일부 자료는 높이 2 cm, 굵기 3 mm에 이르는 뿔을 언급합니다. 유럽의 기록은 9월에서 11월 사이에 가장 많지만, 자실체는 거의 일 년 내내 볼 수 있습니다. 독이 있다고 알려져 있지는 않으나 식용 불가로 취급하십시오.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažytis drebutinis grybas, ant negyvos, žievės netekusios lapuočių medienos sudarantis stačius, dažniausiai nešakotus, geltonus ar oranžiškai geltonus ragelius. Rageliai tik 0,5–1,5 cm aukščio ir 1–2 mm storio, tamprūs ir drebutiniai, drėgnu oru šiek tiek lipnūs. Jie auga būriais, dažnai eilėmis išilgai medienos plyšių. Europoje rūšis dažna ir plačiai paplitusi, aptinkama visuose žemynuose, išskyrus Antarktidą.",
+      "cap": "Kepurėlės nėra. Visas vaisiakūnis yra paprastas status ragelis, 0,1–0,2 cm storio, cilindriškas ar ylos formos, siaurėjantis į buką ar smailą viršūnę. Kai kurie rageliai lenkti, ir tik nedaugelis viršūnėje šakoti. Vaisiakūnis geltonas ar oranžiškai geltonas, džiūdamas tampa oranžiškesnis. Paviršius lygus, šiek tiek blizgus, drėgnas lipnus. Keli rageliai kartais suaugę pamatu.",
+      "hymenium": "Lygus paviršius. Sporas nešantis sluoksnis dengia visą ragelio paviršių. Lakštelių, porų ar dyglių nėra. Bazidijos šakotos kaip kamertonas, ir kiekviena neša dvi sporas.",
+      "stipe": "Atskiro koto nėra. Ragelis išauga tiesiai iš medienos, yra 0,5–1,5 cm aukščio ir 0,1–0,2 cm storio, nuo pamato iki viršūnės tos pačios spalvos ir konsistencijos.",
+      "flesh": "Gelsva, tampri, elastinga ir drebutinė. Išdžiūvusi tampa raginė, o sudrėkinta vėl elastinga. Kvapas ir skonis neišsiskiria.",
+      "sporePrint": "Baltas ar blyškiai gelsvas. Sporos elipsiškos ar dešrelės formos, lygios ir bespalvės, apie 7–11 × 3–4,5 µm, subrendusios dažnai su viena skersine pertvara.",
+      "habitat": "Saprotrofinis, sukelia rudąjį puvinį. Auga būriais ant pūvančių, dažniausiai be žievės, lapuočių, pavyzdžiui, ąžuolų ir bukų, kamienų, kelmų ir šakų, tik retkarčiais ant spygliuočių, miškuose, parkuose ir soduose. Jį galima rasti daugumą mėnesių, tačiau vaisiakūniai daugiausia auga nuo birželio iki lapkričio, o dauguma radinių Europoje yra nuo rugsėjo iki lapkričio.",
+      "uses": "Nevalgomas. Nežinoma, kad būtų nuodingas, tačiau jis mažytis, tamprus, drebutinis ir beskonis, todėl neturi kulinarinės vertės.",
+      "confusion": "Lipnusis tampriagrybis (Calocera viscosa) daug didesnis, jo vaisiakūniai šakoti, panašūs į ragus, išauga iš šakniško pamato, ir auga ant spygliuočių medienos. Lašelinis dakrimicis (Dacrymyces stillatus) sudaro mažas oranžines pagalvėles ar lašelius, prigludusius prie medienos, o ne stačius ragelius. Clavaria argillacea sudaro sausus, trapius, gelsvus kuokelius, kurie auga iš dirvos viržynuose ir pelkėse, o ne iš medienos.",
+      "notes": "Nurodytas dydis apibūdina visą ragelį: 0,5–1,5 cm aukščio ir 0,1–0,2 cm storio. Kai kuriuose duomenyse nurodomi rageliai iki 2 cm aukščio ir 3 mm storio. Radinių Europoje daugiausia nuo rugsėjo iki lapkričio, tačiau vaisiakūnių galima rasti beveik ištisus metus. Nežinoma, kad būtų nuodingas; laikykite jį nevalgomu.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://lt.wikipedia.org/wiki/Ma%C5%BEasis_tampriagrybis"
+      ],
+      "label": "mažasis tampriagrybis"
+    },
+    "lv": {
+      "description": "Sīka recekļaina sēne, kas uz atmiruša, mizu zaudējuša lapu koku koka veido stāvus, pārsvarā nezarotus, dzeltenus līdz oranždzeltenus radziņus. Radziņi ir tikai 0,5–1,5 cm augsti un 1–2 mm resni, stingri un recekļaini, mitrā laikā nedaudz lipīgi. Tie aug pulciņos, bieži rindās gar koksnes plaisām. Eiropā suga ir bieža un plaši izplatīta, un tā sastopama visos kontinentos, izņemot Antarktīdu.",
+      "cap": "Cepurītes nav. Viss augļķermenis ir vienkāršs stāvs radziņš, 0,1–0,2 cm resns, cilindrisks līdz īlenveidīgs, kas sašaurinās strupā vai smailā galā. Daži radziņi ir izliekti, un tikai nedaudzi galā ir dakšveidīgi sazaroti. Augļķermenis ir dzeltens līdz oranždzeltens un, žūstot, kļūst oranžāks. Virsma ir gluda, nedaudz spīdīga un mitrumā lipīga. Vairāki radziņi dažkārt pie pamatnes ir saauguši.",
+      "hymenium": "Gluda virsma. Sporas nesošais slānis klāj visu radziņa virsmu. Lapiņu, poru vai dzeloņu nav. Bazīdijas ir sazarotas kā kamertonis, un katra nes divas sporas.",
+      "stipe": "Atsevišķa kātiņa nav. Radziņš aug tieši no koksnes, ir 0,5–1,5 cm augsts un 0,1–0,2 cm resns, un no pamatnes līdz galam tam ir vienāda krāsa un konsistence.",
+      "flesh": "Iedzeltens, stingrs, elastīgs un recekļains. Izžūstot tas kļūst ragveidīgi ciets, bet samitrināts atkal ir elastīgs. Smarža un garša nav raksturīga.",
+      "sporePrint": "Balts līdz gaiši iedzeltens. Sporas ir eliptiskas līdz desiņveida, gludas un bezkrāsainas, apmēram 7–11 × 3–4,5 µm, un nobriedušas bieži veido vienu šķērssienu.",
+      "habitat": "Saprotrofs, izraisa brūno trupi. Aug pulciņos uz trūdošiem, parasti bezmizas lapu koku, piemēram, ozolu un dižskābaržu, stumbriem, celmiem un zariem, tikai retumis uz skuju kokiem, mežos, parkos un dārzos. To var atrast lielākajā daļā mēnešu, taču augļķermeņus tā veido galvenokārt no jūnija līdz novembrim, un lielākā daļa atradumu Eiropā ir no septembra līdz novembrim.",
+      "uses": "Neēdama. Nav zināms, ka tā būtu indīga, taču tā ir sīka, stingra, recekļaina un bez garšas, tāpēc tai nav kulinārās vērtības.",
+      "confusion": "Lipīgā kalocera (Calocera viscosa) ir daudz lielāka, ar zarotiem, briežu ragiem līdzīgiem augļķermeņiem, kas aug no sakņveida pamatnes, un tā aug uz skuju koku koksnes. Oranžā galertene (Dacrymyces stillatus) veido mazus oranžus spilventiņus vai pilienus, kas piekļauti koksnei, nevis stāvus radziņus. Clavaria argillacea veido sausas, trauslas, iedzeltenas vālītes, kas aug no augsnes virsājos un purvos, nevis no koksnes.",
+      "notes": "Saglabātais izmērs apraksta visu radziņu: 0,5–1,5 cm augstumā un 0,1–0,2 cm resnumā. Daži dati min radziņus līdz 2 cm augstus un 3 mm resnus. Atradumu Eiropā visvairāk ir no septembra līdz novembrim, taču augļķermeņus var atrast gandrīz visu gadu. Nav zināms, ka tā būtu indīga; uzskatiet to par neēdamu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.latvijasdaba.lv/senes/calocera-cornea-frfr/"
+      ],
+      "label": "ragveidīgā kalocera"
+    },
+    "nl": {
+      "description": "Een piepklein trilzwammetje dat op dood, ontschorst loofhout rechtopstaande, meestal onvertakte, gele tot oranjegele hoorntjes vormt. De hoorntjes zijn slechts 0,5–1,5 cm hoog en 1–2 mm dik, taai en gelatineus en bij vochtig weer licht kleverig. Ze groeien in groepen, vaak in rijen langs scheuren in het hout. In Europa is de soort algemeen en wijdverbreid, en hij komt voor op alle continenten behalve Antarctica.",
+      "cap": "Er is geen hoed. Het hele vruchtlichaam is een eenvoudig rechtopstaand hoorntje van 0,1–0,2 cm dik, cilindrisch tot priemvormig en versmald tot een stompe of spitse top. Sommige hoorntjes zijn gekromd en slechts enkele zijn aan de top gevorkt. Het is geel tot oranjegeel en wordt bij uitdrogen oranjer. Het oppervlak is glad, licht glanzend en bij vochtig weer kleverig. Soms zijn meerdere hoorntjes aan de voet vergroeid.",
+      "hymenium": "Glad oppervlak. De sporenvormende laag bedekt het hele oppervlak van het hoorntje. Er zijn geen plaatjes, poriën of stekels. De basidiën zijn gevorkt als een stemvork en dragen elk twee sporen.",
+      "stipe": "Er is geen afzonderlijke steel. Het hoorntje groeit rechtstreeks uit het hout, is 0,5–1,5 cm hoog en 0,1–0,2 cm dik en heeft van voet tot top dezelfde kleur en textuur.",
+      "flesh": "Geelachtig, taai, elastisch en gelatineus. Bij uitdrogen wordt het hoornachtig en na bevochtigen weer elastisch. Geur en smaak zijn niet opvallend.",
+      "sporePrint": "Wit tot bleek geelachtig. De sporen zijn elliptisch tot worstvormig, glad en kleurloos, ongeveer 7–11 × 3–4,5 µm, en vormen bij rijpheid vaak één dwarswand.",
+      "habitat": "Saprotroof, veroorzaakt bruinrot. Groeit in groepen op vermolmde, meestal ontschorste stammen, stronken en takken van loofbomen zoals eik en beuk en slechts af en toe op naaldhout, in bossen, parken en tuinen. Hij is in de meeste maanden te vinden, maar vormt vooral van juni tot november vruchtlichamen, en de meeste waarnemingen in Europa vallen tussen september en november.",
+      "uses": "Niet eetbaar. Hij is niet als giftig bekend, maar is piepklein, taai en gelatineus en heeft geen smaak, zodat hij geen culinaire waarde heeft.",
+      "confusion": "Het kleverig koraalzwammetje (Calocera viscosa) is veel groter, met vertakte, geweivormige vruchtlichamen die uit een wortelende voet groeien, en groeit op naaldhout. De oranje druppelzwam (Dacrymyces stillatus) vormt kleine oranje kussentjes of druppeltjes die tegen het hout liggen, geen rechtopstaande hoorntjes. De heideknotszwam (Clavaria argillacea) vormt droge, brosse, geelachtige knotsjes die op heide en venen uit de grond groeien, niet uit hout.",
+      "notes": "De opgeslagen maat beschrijft het hele hoorntje: 0,5–1,5 cm hoog en 0,1–0,2 cm dik. Sommige opgaven noemen hoorntjes tot 2 cm hoog en 3 mm dik. Waarnemingen in Europa pieken van september tot november, maar vruchtlichamen zijn bijna het hele jaar te vinden. Hij is niet als giftig bekend; beschouw hem als niet eetbaar.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.verspreidingsatlas.nl/0273010",
+        "https://nl.wikipedia.org/wiki/Geel_hoorntje"
+      ],
+      "label": "geel hoorntje"
+    },
+    "no": {
+      "description": "En liten geléaktig sopp som på død, barkløs løvved danner opprette, for det meste ugreinede, gule til oransjegule horn. Hornene er bare 0,5–1,5 cm høye og 1–2 mm tykke, seige og geléaktige og litt klebrige i fuktig vær. De vokser i flokker, ofte i rader langs sprekker i veden. I Europa er arten vanlig og vidt utbredt, og den finnes på alle kontinenter unntatt Antarktis.",
+      "cap": "Hatt mangler. Hele fruktlegemet er et enkelt, oppreist horn, 0,1–0,2 cm tykt, sylindrisk til sylformet og avsmalnende mot en butt eller spiss topp. Noen horn er bøyde, og bare noen få er gaffeldelte i toppen. Det er gult til oransjegult og blir mer oransje når det tørker. Overflaten er glatt, litt blank og klebrig i fuktig vær. Flere horn er av og til sammenvokst ved basis.",
+      "hymenium": "Glatt overflate. Det sporebærende laget dekker hele hornets overflate. Skiver, porer og pigger mangler. Basidiene er gaffeldelte som en stemmegaffel og bærer hver to sporer.",
+      "stipe": "Egen stilk mangler. Hornet vokser rett ut av veden, er 0,5–1,5 cm høyt og 0,1–0,2 cm tykt og har samme farge og konsistens fra basis til topp.",
+      "flesh": "Gulaktig, seigt, elastisk og geléaktig. Når det tørker, blir det hornaktig, og når det fuktes, blir det elastisk igjen. Lukt og smak er ikke karakteristiske.",
+      "sporePrint": "Hvitt til blekt gulaktig. Sporene er elliptiske til pølseformede, glatte og fargeløse, omtrent 7–11 × 3–4,5 µm, og danner ofte én tverrvegg når de er modne.",
+      "habitat": "Saprotrof og gir brunråte. Den vokser i flokker på morkne, som regel barkløse stammer, stubber og greiner av løvtrær som eik og bøk og bare av og til på bartreved, i skog, parker og hager. Den kan finnes i de fleste måneder, men danner fruktlegemer særlig fra juni til november, og de fleste funnene i Europa er fra september til november.",
+      "uses": "Ikke matsopp. Den er ikke kjent som giftig, men den er liten, seig og geléaktig og uten smak, så den har ingen verdi som mat.",
+      "confusion": "Gullgaffel (Calocera viscosa) er mye større, med greinede, gevirlignende fruktlegemer som vokser fra en rotlignende basis, og den vokser på bartreved. Vanlig tåresopp (Dacrymyces stillatus) danner små oransje puter eller dråper som ligger tett inntil veden, ikke opprette horn. Torvkøllesopp (Clavaria argillacea) danner tørre, sprø, gulaktige køller som vokser fra bakken på heier og myrer, ikke fra ved.",
+      "notes": "Den lagrede størrelsen beskriver hele hornet: 0,5–1,5 cm høyt og 0,1–0,2 cm tykt. Noen opplysninger nevner horn opptil 2 cm høye og 3 mm tykke. Funnene i Europa topper fra september til november, men fruktlegemer kan finnes nesten hele året. Den er ikke kjent som giftig; regn den som ikke matsopp.",
+      "names": [],
+      "sourceUrls": [
+        "https://artsdatabanken.no/arter/takson/40982",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "dverggaffel"
+    },
+    "pl": {
+      "description": "Drobny grzyb galaretowaty, który na martwym, pozbawionym kory drewnie drzew liściastych tworzy wzniesione, przeważnie nierozgałęzione, żółte do pomarańczowożółtych szpikulce. Szpikulce mają zaledwie 0,5–1,5 cm wysokości i 1–2 mm grubości, są twarde i galaretowate, a w wilgotną pogodę lekko lepkie. Rosną gromadnie, często rzędami wzdłuż pęknięć w drewnie. W Europie jest pospolity i szeroko rozprzestrzeniony, a występuje na wszystkich kontynentach z wyjątkiem Antarktydy.",
+      "cap": "Kapelusza brak. Cały owocnik to prosty, wzniesiony szpikulec o grubości 0,1–0,2 cm, walcowaty do szydłowatego, zwężający się w tępy lub ostry wierzchołek. Niektóre szpikulce są wygięte, a tylko nieliczne rozwidlone na szczycie. Owocnik jest żółty do pomarańczowożółtego, a podczas wysychania staje się bardziej pomarańczowy. Powierzchnia jest gładka, lekko błyszcząca i w wilgotną pogodę lepka. Kilka szpikulców bywa zrośniętych u podstawy.",
+      "hymenium": "Gładka powierzchnia. Warstwa zarodnikonośna pokrywa całą powierzchnię szpikulca. Nie ma blaszek, rurek ani kolców. Podstawki są rozwidlone jak kamerton i każda wytwarza dwa zarodniki.",
+      "stipe": "Odrębnego trzonu brak. Szpikulec wyrasta wprost z drewna, ma 0,5–1,5 cm wysokości i 0,1–0,2 cm grubości oraz tę samą barwę i konsystencję od podstawy po wierzchołek.",
+      "flesh": "Miąższ żółtawy, twardy, elastyczny i galaretowaty. Po wyschnięciu staje się rogowaty, a po zwilżeniu znów elastyczny. Zapach i smak niewyróżniające się.",
+      "sporePrint": "Biały do bladożółtawego. Zarodniki są elipsoidalne do kiełbaskowatych, gładkie i bezbarwne, o wymiarach około 7–11 × 3–4,5 µm, a w dojrzałości często wytwarzają jedną przegrodę poprzeczną.",
+      "habitat": "Saprotroficzny, powoduje brunatną zgniliznę. Rośnie gromadnie na butwiejących, zwykle pozbawionych kory pniach, pniakach i gałęziach drzew liściastych, takich jak dęby i buki, a tylko wyjątkowo na drzewach iglastych, w lasach, parkach i ogrodach. Można go znaleźć w większości miesięcy, ale owocniki tworzy głównie od czerwca do listopada, a najwięcej notowań w Europie przypada na okres od września do listopada.",
+      "uses": "Niejadalny. Nie jest znany jako trujący, ale jest drobny, twardy i galaretowaty oraz pozbawiony smaku, więc nie ma wartości kulinarnej.",
+      "confusion": "Pięknoróg największy (Calocera viscosa) jest znacznie większy, ma rozgałęzione, przypominające poroże owocniki wyrastające z korzeniącej się podstawy i rośnie na drewnie drzew iglastych. Łzawnik rozciekliwy (Dacrymyces stillatus) tworzy małe pomarańczowe poduszeczki lub kropelki przylegające do drewna, a nie wzniesione szpikulce. Goździeniec gliniasty (Clavaria argillacea) tworzy suche, kruche, żółtawe maczugi, które wyrastają z ziemi na wrzosowiskach i torfowiskach, a nie z drewna.",
+      "notes": "Podany rozmiar dotyczy całego szpikulca: 0,5–1,5 cm wysokości i 0,1–0,2 cm grubości. Niektóre źródła podają szpikulce wysokie do 2 cm i grube do 3 mm. Notowania w Europie osiągają szczyt od września do listopada, ale owocniki można znaleźć niemal przez cały rok. Nie jest znany jako trujący; należy go traktować jako niejadalny.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Pi%C4%99kn%C3%B3r%C3%B3g_szyd%C5%82owaty",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "pięknoróg szydłowaty"
+    },
+    "pt": {
+      "description": "Um minúsculo fungo gelatinoso que forma, sobre madeira morta e descascada de folhosas, pequenos cornos erguidos, quase sempre simples, amarelos a amarelo-alaranjados. Os cornos medem apenas 0,5–1,5 cm de altura e 1–2 mm de espessura, são tenazes e gelatinosos e ligeiramente pegajosos com humidade. Crescem em grupos numerosos, muitas vezes em filas ao longo das fendas da madeira. Na Europa é comum e amplamente distribuído, e ocorre em todos os continentes exceto a Antártida.",
+      "cap": "Não tem chapéu. Todo o corpo frutífero é um corno simples e erguido com 0,1–0,2 cm de espessura, cilíndrico a subulado, que se estreita num ápice rombo ou pontiagudo. Alguns cornos são curvos e só alguns se bifurcam no ápice. É amarelo a amarelo-alaranjado e torna-se mais alaranjado ao secar. A superfície é lisa, um pouco brilhante e pegajosa com humidade. Por vezes vários cornos estão soldados na base.",
+      "hymenium": "Superfície lisa. A camada fértil cobre toda a superfície do corno. Não há lâminas, poros nem acúleos. Os basídios são bifurcados como um diapasão e cada um produz dois esporos.",
+      "stipe": "Não tem estipe diferenciado. O corno nasce diretamente da madeira, mede 0,5–1,5 cm de altura e 0,1–0,2 cm de espessura e tem a mesma cor e a mesma consistência da base ao ápice.",
+      "flesh": "Amarelada, tenaz, elástica e gelatinosa. Ao secar fica córnea e, ao ser humedecida, volta a ser elástica. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "Branca a amarelada pálida. Os esporos são elípticos a alantoides, lisos e incolores, com cerca de 7–11 × 3–4,5 µm, e desenvolvem muitas vezes um septo transversal quando maduros.",
+      "habitat": "Saprotrófico, causa uma podridão castanha. Cresce em grupos sobre troncos, cepos e ramos em decomposição, normalmente sem casca, de folhosas como o carvalho e a faia, e só ocasionalmente sobre coníferas, em bosques, parques e jardins. Pode encontrar-se na maioria dos meses, mas frutifica sobretudo de junho a novembro, e a maioria dos registos na Europa situa-se entre setembro e novembro.",
+      "uses": "Não comestível. Não é conhecido como venenoso, mas é minúsculo, tenaz, gelatinoso e sem sabor, pelo que não tem valor culinário.",
+      "confusion": "Calocera viscosa é muito maior, com corpos frutíferos ramificados em forma de hastes de veado que nascem de uma base radicante, e cresce sobre madeira de coníferas. Dacrymyces stillatus forma pequenas almofadas ou gotículas cor de laranja encostadas à madeira, e não cornos erguidos. Clavaria argillacea forma clavas secas, quebradiças e amareladas que saem do solo em charnecas e turfeiras, e não da madeira.",
+      "notes": "O tamanho registado descreve o corno inteiro: 0,5–1,5 cm de altura e 0,1–0,2 cm de espessura. Alguns dados referem cornos até 2 cm de altura e 3 mm de espessura. Os registos na Europa atingem o máximo de setembro a novembro, mas os corpos frutíferos podem ser encontrados quase todo o ano. Não é conhecido como venenoso; deve ser considerado não comestível.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă gelatinoasă minusculă care formează, pe lemn mort și decojit de foioase, cornițe erecte, de obicei neramificate, galbene până la galben-portocalii. Cornițele au doar 0,5–1,5 cm înălțime și 1–2 mm grosime, sunt tenace și gelatinoase și ușor lipicioase pe vreme umedă. Cresc în grupuri numeroase, adesea în șiruri de-a lungul crăpăturilor din lemn. În Europa este comună și larg răspândită și se întâlnește pe toate continentele, cu excepția Antarcticii.",
+      "cap": "Nu are pălărie. Întregul corp fructifer este o simplă corniță erectă, groasă de 0,1–0,2 cm, cilindrică până la subulată, care se îngustează spre un vârf obtuz sau ascuțit. Unele cornițe sunt curbate și doar câteva sunt bifurcate la vârf. Corpul fructifer este galben până la galben-portocaliu și devine mai portocaliu la uscare. Suprafața este netedă, ușor lucioasă și lipicioasă pe vreme umedă. Uneori mai multe cornițe sunt concrescute la bază.",
+      "hymenium": "Neted. Stratul fertil acoperă întreaga suprafață a cornițelor. Nu are lamele, pori sau țepi. Bazidiile sunt bifurcate ca un diapazon și fiecare poartă doi spori.",
+      "stipe": "Nu are picior distinct. Cornița pornește direct din lemn, are 0,5–1,5 cm înălțime și 0,1–0,2 cm grosime și aceeași culoare și consistență de la bază până la vârf.",
+      "flesh": "Gălbuie, tenace, elastică și gelatinoasă. La uscare devine cornoasă, iar când este umezită redevine elastică. Mirosul și gustul nu sunt caracteristice.",
+      "sporePrint": "Albă până la gălbuie pal. Sporii sunt eliptici până la alantoizi, netezi și incolori, de circa 7–11 × 3–4,5 µm, și la maturitate dezvoltă adesea un sept transversal.",
+      "habitat": "Saprotrofă, produce putregai brun. Crește în grupuri pe trunchiuri, cioturi și ramuri în putrezire, de obicei decojite, de foioase precum stejarul și fagul, și doar ocazional pe conifere, în păduri, parcuri și grădini. Poate fi găsită în majoritatea lunilor, dar fructifică mai ales din iunie până în noiembrie, iar cele mai multe semnalări din Europa sunt din septembrie până în noiembrie.",
+      "uses": "Necomestibilă. Nu este cunoscută ca otrăvitoare, dar este minusculă, tenace, gelatinoasă și fără gust, deci nu are valoare culinară.",
+      "confusion": "Calocera viscosa este mult mai mare, cu corpuri fructifere ramificate, asemănătoare coarnelor de cerb, care pornesc dintr-o bază radicantă, și crește pe lemn de conifere. Dacrymyces stillatus formează mici pernițe sau picături portocalii lipite de lemn, nu cornițe erecte. Clavaria argillacea formează măciuci uscate, fragile, gălbui, care cresc din sol pe terenurile cu iarbă neagră și în turbării, nu din lemn.",
+      "notes": "Dimensiunea înregistrată descrie întreaga corniță: 0,5–1,5 cm înălțime și 0,1–0,2 cm grosime. Unele date indică cornițe de până la 2 cm înălțime și 3 mm grosime. Semnalările din Europa ating maximul din septembrie până în noiembrie, dar corpurile fructifere pot fi găsite aproape tot anul. Nu este cunoscută ca otrăvitoare; considerați-o necomestibilă.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Крошечный студенистый гриб, который на мёртвой, лишённой коры древесине лиственных пород образует прямостоячие, чаще неветвящиеся рожки от жёлтого до оранжево-жёлтого цвета. Рожки высотой всего 0,5–1,5 см и толщиной 1–2 мм, упругие и студенистые, во влажную погоду слегка липкие. Они растут группами, часто рядами вдоль трещин в древесине. В Европе вид обычен и широко распространён, а встречается на всех континентах, кроме Антарктиды.",
+      "cap": "Шляпки нет. Всё плодовое тело представляет собой простой прямостоячий рожок толщиной 0,1–0,2 см, цилиндрический или шиловидный, суженный к тупой или заострённой верхушке. Некоторые рожки изогнуты, и лишь немногие раздвоены на верхушке. Плодовое тело жёлтое или оранжево-жёлтое, при подсыхании становится более оранжевым. Поверхность гладкая, слегка блестящая, во влажную погоду липкая. Несколько рожков иногда срастаются основаниями.",
+      "hymenium": "Гладкая поверхность. Спороносный слой покрывает всю поверхность рожка. Пластинок, трубочек и шипиков нет. Базидии раздвоены, как камертон, и каждая несёт две споры.",
+      "stipe": "Отдельной ножки нет. Рожок вырастает прямо из древесины, имеет высоту 0,5–1,5 см и толщину 0,1–0,2 см и от основания до верхушки одного цвета и одной консистенции.",
+      "flesh": "Желтоватая, упругая, эластичная и студенистая. При высыхании становится роговидной, а при увлажнении снова эластичной. Запах и вкус невыразительные.",
+      "sporePrint": "Белый или бледно-желтоватый. Споры эллиптические или колбасовидные, гладкие и бесцветные, около 7–11 × 3–4,5 мкм, в зрелости часто с одной поперечной перегородкой.",
+      "habitat": "Сапротроф, вызывает бурую гниль. Растёт группами на гниющих, обычно лишённых коры стволах, пнях и ветвях лиственных деревьев, таких как дуб и бук, и лишь изредка на хвойных, в лесах, парках и садах. Его можно найти в большинстве месяцев, но плодоносит он главным образом с июня по ноябрь, а большинство находок в Европе приходится на период с сентября по ноябрь.",
+      "uses": "Несъедобный. Ядовитым он не считается, но он крошечный, упругий, студенистый и безвкусный, поэтому кулинарной ценности не имеет.",
+      "confusion": "Калоцера клейкая (Calocera viscosa) гораздо крупнее, с ветвистыми, похожими на оленьи рога плодовыми телами, вырастающими из укореняющегося основания, и растёт на древесине хвойных. Дакримицес исчезающий (Dacrymyces stillatus) образует маленькие оранжевые подушечки или капли, прижатые к древесине, а не прямостоячие рожки. Clavaria argillacea образует сухие, ломкие, желтоватые булавы, растущие из почвы на вересковых пустошах и болотах, а не из древесины.",
+      "notes": "Указанный размер относится ко всему рожку: высота 0,5–1,5 см и толщина 0,1–0,2 см. По некоторым данным, рожки достигают 2 см в высоту и 3 мм в толщину. Число находок в Европе достигает максимума с сентября по ноябрь, но плодовые тела можно найти почти круглый год. Ядовитым не считается; его следует считать несъедобным.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sk": {
+      "description": "Drobná rôsolovitá huba, ktorá na odumretom dreve listnáčov bez kôry vytvára vzpriamené, väčšinou nerozvetvené žlté až oranžovožlté parôžky. Parôžky sú vysoké len 0,5–1,5 cm a hrubé 1–2 mm, tuhé a rôsolovité a za vlhka mierne lepkavé. Rastú v početných skupinách, často v radoch pozdĺž trhlín v dreve. V Európe je hojná a široko rozšírená a vyskytuje sa na všetkých kontinentoch okrem Antarktídy.",
+      "cap": "Klobúk chýba. Celá plodnica je jednoduchý vzpriamený parôžok hrubý 0,1–0,2 cm, valcovitý až šidlovitý, zužujúci sa do tupej alebo zahrotenej špičky. Niektoré parôžky sú zahnuté a len niekoľko je na špičke vidlicovito rozdelených. Plodnica je žltá až oranžovožltá a pri vysychaní viac oranžovie. Povrch je hladký, mierne lesklý a za vlhka lepkavý. Niekoľko parôžkov niekedy zrastá pri báze.",
+      "hymenium": "Hladký povrch. Výtrusorodá vrstva pokrýva celý povrch parôžka. Lupene, rúrky ani ostne nemá. Bazídie sú vidlicovito rozvetvené ako ladička a každá nesie dva výtrusy.",
+      "stipe": "Samostatný hlúbik chýba. Parôžok vyrastá priamo z dreva, je vysoký 0,5–1,5 cm a hrubý 0,1–0,2 cm a od bázy po špičku má rovnakú farbu aj konzistenciu.",
+      "flesh": "Dužina je žltkastá, tuhá, pružná a rôsolovitá. Po vyschnutí rohovatie a po navlhčení je opäť pružná. Vôňa ani chuť nie sú výrazné.",
+      "sporePrint": "Biely až svetlo žltkastý. Výtrusy sú elipsoidné až klobáskovité, hladké a bezfarebné, asi 7–11 × 3–4,5 µm, a v dospelosti často vytvoria jednu priečnu priehradku.",
+      "habitat": "Saprotrofná huba, ktorá spôsobuje hnedú hnilobu. Rastie v početných skupinách na trúchnivejúcich, zvyčajne bezkôrových kmeňoch, pňoch a konároch listnáčov, napríklad dubov a bukov, a len výnimočne na ihličnanoch, v lesoch, parkoch aj záhradách. Možno ju nájsť vo väčšine mesiacov, ale plodnice tvorí hlavne od júna do novembra a najviac nálezov v Európe pochádza zo septembra až novembra.",
+      "uses": "Nejedlá. Nie je známe, že by bola jedovatá, ale je drobná, tuhá a rôsolovitá a nemá žiadnu chuť, takže nemá kulinárske využitie.",
+      "confusion": "Parôžkovec lepkavý (Calocera viscosa) je oveľa väčší, má rozvetvené plodnice pripomínajúce parožie, ktoré vyrastajú z koreňujúcej bázy, a rastie na dreve ihličnanov. Slzovec rôsolovitý (Dacrymyces stillatus) tvorí malé oranžové vankúšiky alebo kvapky pritlačené k drevu, nie vzpriamené parôžky. Clavaria argillacea tvorí suché, krehké, žltkasté kyjaky, ktoré rastú zo zeme na vresoviskách a rašeliniskách, nie z dreva.",
+      "notes": "Uložená veľkosť opisuje celý parôžok: výška 0,5–1,5 cm a hrúbka 0,1–0,2 cm. Niektoré údaje uvádzajú parôžky vysoké až 2 cm a hrubé až 3 mm. Nálezy v Európe vrcholia od septembra do novembra, ale plodnice možno nájsť takmer po celý rok. Nie je známe, že by bola jedovatá; považujte ju za nejedlú.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Calocera-cornea/parozkovec-maly/krasnoruzek-rohovity/ID1011",
+        "https://www.gbif.org/species/2512969",
+        "https://www.inaturalist.org/taxa/118027"
+      ],
+      "label": "parôžkovec malý"
+    },
+    "sl": {
+      "description": "Drobna želatinasta goba, ki na odmrlem, olupljenem lesu listavcev tvori pokončne, večinoma nerazvejene rumene do oranžnorumene rožičke. Rožički so visoki le 0,5–1,5 cm in debeli 1–2 mm, žilavi in želatinasti ter v vlažnem vremenu rahlo lepljivi. Rastejo v skupinah, pogosto v vrstah vzdolž razpok v lesu. V Evropi je pogosta in razširjena, najdemo pa jo na vseh celinah razen na Antarktiki.",
+      "cap": "Klobuka ni. Celoten trosnjak je preprost pokončen rožiček, debel 0,1–0,2 cm, valjast do šilast, ki se zoži v topo ali koničasto konico. Nekateri rožički so ukrivljeni, le redki pa so na konici razcepljeni. Trosnjak je rumen do oranžnorumen in se med sušenjem obarva bolj oranžno. Površina je gladka, rahlo svetleča in v vlažnem vremenu lepljiva. Več rožičkov je včasih zraslih ob dnu.",
+      "hymenium": "Gladko. Trosovna plast pokriva celotno površino rožička. Lističev, cevk ali iglic ni. Bazidiji so razcepljeni kot glasbene vilice in vsak nosi dva trosa.",
+      "stipe": "Ločenega beta ni. Rožiček raste neposredno iz lesa, je visok 0,5–1,5 cm in debel 0,1–0,2 cm ter ima od dna do konice enako barvo in teksturo.",
+      "flesh": "Meso je rumenkasto, žilavo, prožno in želatinasto. Ko se posuši, postane trdo kot rog, ko se navlaži, pa spet prožno. Vonj in okus nista izrazita.",
+      "sporePrint": "Bel do bledo rumenkast. Trosi so elipsasti do klobasasti, gladki in brezbarvni, približno 7–11 × 3–4,5 µm, in v zrelosti pogosto razvijejo eno prečno pregrado.",
+      "habitat": "Saprotrofna goba, ki povzroča rjavo trohnobo. Raste v skupinah na trhlih, običajno olupljenih deblih, štorih in vejah listavcev, kot sta hrast in bukev, le redko na iglavcih, v gozdovih, parkih in vrtovih. Najdemo jo lahko v večini mesecev, vendar trosnjake razvija predvsem od junija do novembra, največ najdb v Evropi pa je med septembrom in novembrom.",
+      "uses": "Neuživna. Ni znano, da bi bila strupena, vendar je drobna, žilava in želatinasta ter brez okusa, zato nima kulinarične vrednosti.",
+      "confusion": "Lepljivi rožiček (Calocera viscosa) je precej večji, z razvejenimi, rogovju podobnimi trosnjaki, ki izraščajo iz koreninaste osnove, in raste na lesu iglavcev. Kapljasta solzovka (Dacrymyces stillatus) tvori majhne oranžne blazinice ali kapljice, pritisnjene na les, ne pa pokončnih rožičkov. Clavaria argillacea tvori suhe, krhke, rumenkaste kijce, ki rastejo iz tal na resavah in barjih, ne iz lesa.",
+      "notes": "Shranjena velikost opisuje celoten rožiček: višina 0,5–1,5 cm in debelina 0,1–0,2 cm. Nekateri podatki navajajo rožičke, visoke do 2 cm in debele do 3 mm. Najdbe v Evropi dosežejo vrh med septembrom in novembrom, vendar je trosnjake mogoče najti skoraj vse leto. Ni znano, da bi bila strupena; obravnavajte jo kot neuživno.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "rogasti rožiček"
+    },
+    "sr": {
+      "description": "Ситна желатинозна гљива која на мртвом дрвету лишћара без коре образује усправне, углавном неразгранате жуте до наранџастожуте рогове. Рогови су високи само 0,5–1,5 cm и дебели 1–2 mm, жилави и желатинозни, а по влажном времену благо лепљиви. Расту у групама, често у редовима дуж пукотина у дрвету. У Европи је честа и широко распрострањена, а налази се на свим континентима осим Антарктика.",
+      "cap": "Шешир не постоји. Цело плодно тело је једноставан усправан рог дебљине 0,1–0,2 cm, ваљкаст до шиљаст, који се сужава у туп или шиљат врх. Неки рогови су закривљени, а тек понеки је на врху рачваст. Плодно тело је жуто до наранџастожуто и сушењем постаје наранџастије. Површина је глатка, благо сјајна и по влажном времену лепљива. Више рогова понекад је срасло при дну.",
+      "hymenium": "Глатко. Слој који носи споре прекрива целу површину рога. Листића, цевчица и бодљи нема. Базидије су рачвасте попут звучне виљушке и свака носи две споре.",
+      "stipe": "Посебне дршке нема. Рог израста директно из дрвета, висок је 0,5–1,5 cm и дебео 0,1–0,2 cm и од дна до врха има исту боју и текстуру.",
+      "flesh": "Месо је жућкасто, жилаво, еластично и желатинозно. Када се осуши, постаје рожнато, а када се навлажи, поново је еластично. Мирис и укус нису изражени.",
+      "sporePrint": "Бео до бледожућкаст. Споре су елипсоидне до кобасичасте, глатке и безбојне, око 7–11 × 3–4,5 µm, а у зрелости често развију једну попречну преграду.",
+      "habitat": "Сапротрофна гљива која изазива мрку трулеж. Расте у групама на трулим, обично ољуштеним стаблима, пањевима и гранама лишћара као што су храст и буква, а само изузетно на четинарима, у шумама, парковима и баштама. Може се наћи у већини месеци, али плоди углавном од јуна до новембра, а највише налаза у Европи бележи се од септембра до новембра.",
+      "uses": "Нејестива. Није познато да је отровна, али је ситна, жилава и желатинозна и без укуса, па нема кулинарску вредност.",
+      "confusion": "Calocera viscosa је много већа, са разгранатим плодним телима налик роговљу која израстају из корењасте основе, и расте на дрвету четинара. Dacrymyces stillatus образује мале наранџасте јастучиће или капљице притиснуте уз дрво, а не усправне рогове. Clavaria argillacea образује суве, крте, жућкасте батиће који расту из тла на вриштинама и тресетиштима, а не из дрвета.",
+      "notes": "Сачувана величина описује цео рог: висина 0,5–1,5 cm и дебљина 0,1–0,2 cm. Неки подаци наводе рогове високе до 2 cm и дебеле до 3 mm. Налази у Европи достижу врхунац од септембра до новембра, али плодна тела могу се наћи готово током целе године. Није познато да је отровна; сматрајте је нејестивом.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten gelésvamp som på död, barklös lövved bildar upprätta, oftast ogrenade, gula till orangegula horn. Hornen är bara 0,5–1,5 cm höga och 1–2 mm tjocka, sega och geléartade och lätt klibbiga i fuktigt väder. De växer i skaror, ofta i rader längs sprickor i veden. I Europa är arten vanlig och vitt spridd, och den förekommer på alla kontinenter utom Antarktis.",
+      "cap": "Hatt saknas. Hela fruktkroppen är ett enkelt, upprätt horn, 0,1–0,2 cm tjockt, cylindriskt till sylformat och avsmalnande mot en trubbig eller spetsig topp. Vissa horn är böjda, och bara ett fåtal är gaffelgrenade i toppen. Den är gul till orangegul och blir mer orange när den torkar. Ytan är slät, lätt glänsande och klibbig i fuktigt väder. Flera horn är ibland sammanvuxna vid basen.",
+      "hymenium": "Slät yta. Det sporbildande lagret täcker hela hornets yta. Skivor, porer och taggar saknas. Basidierna är kluvna som en stämgaffel och bär vardera två sporer.",
+      "stipe": "Någon separat fot finns inte. Hornet växer direkt ur veden, är 0,5–1,5 cm högt och 0,1–0,2 cm tjockt och har samma färg och konsistens från bas till topp.",
+      "flesh": "Gulaktigt, segt, elastiskt och geléartat. När det torkar blir det hornartat, och när det fuktas blir det elastiskt igen. Lukt och smak är inte utmärkande.",
+      "sporePrint": "Vitt till blekt gulaktigt. Sporerna är elliptiska till korvformade, släta och färglösa, ungefär 7–11 × 3–4,5 µm, och bildar ofta en tvärvägg när de är mogna.",
+      "habitat": "Saprotrof och orsakar brunröta. Den växer i skaror på murkna, oftast barklösa stammar, stubbar och grenar av lövträd som ek och bok och bara tillfälligt på barrved, i skogar, parker och trädgårdar. Den kan hittas under de flesta månader, men bildar fruktkroppar främst från juni till november, och de flesta fynden i Europa görs från september till november.",
+      "uses": "Oätlig. Den är inte känd som giftig, men den är liten, seg och geléartad och saknar smak, så den har inget kulinariskt värde.",
+      "confusion": "Gullhorn (Calocera viscosa) är mycket större, med grenade, hornlika fruktkroppar som växer från en rotande bas, och den växer på barrved. Vedplätt (Dacrymyces stillatus) bildar små orange kuddar eller droppar som ligger tätt mot veden, inte upprätta horn. Hedfingersvamp (Clavaria argillacea) bildar torra, spröda, gulaktiga klubbor som växer från marken på hedar och myrar, inte från ved.",
+      "notes": "Den lagrade storleken beskriver hela hornet: 0,5–1,5 cm högt och 0,1–0,2 cm tjockt. Vissa uppgifter anger horn upp till 2 cm höga och 3 mm tjocka. Fynden i Europa når sin topp från september till november, men fruktkroppar kan hittas nästan året runt. Den är inte känd som giftig; betrakta den som oätlig.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Gullpigg",
+        "https://www.gbif.org/species/2512969"
+      ],
+      "label": "gullpigg"
+    },
+    "tr": {
+      "description": "Yaprak döken ağaçların ölü, kabuğu soyulmuş odunu üzerinde dik, çoğunlukla dallanmamış, sarı ile turuncu-sarı boynuzcuklar oluşturan küçücük bir jelatinli mantar. Boynuzcuklar yalnızca 0,5–1,5 cm boyunda ve 1–2 mm kalınlığındadır, sert ve jelatinlidir, nemli havada hafifçe yapışkandır. Gruplar halinde, çoğu zaman odundaki çatlaklar boyunca sıralar halinde büyürler. Avrupa'da yaygın ve geniş yayılışlıdır ve Antarktika dışındaki tüm kıtalarda bulunur.",
+      "cap": "Şapka yoktur. Meyve gövdesinin tamamı 0,1–0,2 cm kalınlığında, silindirik ile biz biçimli arası, küt ya da sivri bir uca doğru incelen basit, dik bir boynuzcuktur. Bazı boynuzcuklar kıvrıktır ve yalnızca birkaçının ucu çatallıdır. Sarı ile turuncu-sarı renktedir ve kurudukça daha turuncu olur. Yüzeyi düz, hafif parlak ve nemli havada yapışkandır. Birkaç boynuzcuk bazen tabanda kaynaşmıştır.",
+      "hymenium": "Düz. Spor taşıyan katman boynuzcuğun tüm yüzeyini kaplar. Lamel, gözenek ya da diken yoktur. Bazidiyumlar diyapazon gibi çatallıdır ve her biri iki spor taşır.",
+      "stipe": "Ayrı bir sap yoktur. Boynuzcuk doğrudan odundan çıkar, 0,5–1,5 cm boyunda ve 0,1–0,2 cm kalınlığındadır ve tabandan uca aynı renk ve dokudadır.",
+      "flesh": "Sarımsı, sert, esnek ve jelatinlidir. Kuruyunca boynuz gibi sertleşir, nemlenince yeniden esnekleşir. Koku ve tadı belirgin değildir.",
+      "sporePrint": "Beyaz ile soluk sarımsı arası. Sporlar eliptik ile sosis biçimli arası, düz ve renksizdir, yaklaşık 7–11 × 3–4,5 µm boyutundadır ve olgunlaşınca çoğu zaman tek bir enine bölme geliştirir.",
+      "habitat": "Saprotrof olup kahverengi çürüklüğe yol açar. Meşe ve kayın gibi yaprak döken ağaçların çürümekte olan, genellikle kabuksuz gövde, kütük ve dalları üzerinde gruplar halinde, iğne yapraklılar üzerinde ise yalnızca ara sıra, ormanlarda, parklarda ve bahçelerde büyür. Çoğu ayda bulunabilir, ancak meyve gövdelerini başlıca haziran ile kasım arasında verir ve Avrupa'daki kayıtların çoğu eylül ile kasım arasındadır.",
+      "uses": "Yenmez. Zehirli olduğu bilinmemektedir, ancak küçücük, sert, jelatinli ve tatsızdır; bu nedenle mutfakta bir değeri yoktur.",
+      "confusion": "Calocera viscosa çok daha büyüktür, köklenen bir tabandan çıkan dallı, geyik boynuzunu andıran meyve gövdeleri vardır ve iğne yapraklıların odunu üzerinde büyür. Dacrymyces stillatus oduna yapışık küçük turuncu yastıkçıklar ya da damlacıklar oluşturur, dik boynuzcuklar değil. Clavaria argillacea fundalıklarda ve turbalıklarda odundan değil topraktan çıkan kuru, kırılgan, sarımsı topuzlar oluşturur.",
+      "notes": "Kaydedilen boyut boynuzcuğun tamamını tanımlar: 0,5–1,5 cm boy ve 0,1–0,2 cm kalınlık. Bazı veriler 2 cm boya ve 3 mm kalınlığa ulaşan boynuzcuklar bildirir. Avrupa'daki kayıtlar eylül ile kasım arasında en yüksek düzeye ulaşır, ancak meyve gövdeleri neredeyse yıl boyunca bulunabilir. Zehirli olduğu bilinmemektedir; yenmez kabul edilmelidir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Крихітний драглистий гриб, який на мертвій, позбавленій кори деревині листяних порід утворює прямовисні, здебільшого нерозгалужені ріжки від жовтого до оранжево-жовтого кольору. Ріжки заввишки лише 0,5–1,5 см і завтовшки 1–2 мм, пружні й драглисті, у вологу погоду злегка липкі. Вони ростуть групами, часто рядами вздовж тріщин у деревині. У Європі вид звичайний і широко поширений, а трапляється на всіх континентах, крім Антарктиди.",
+      "cap": "Шапинки немає. Усе плодове тіло — це простий прямовисний ріжок завтовшки 0,1–0,2 см, циліндричний або шилоподібний, звужений до тупої чи загостреної верхівки. Деякі ріжки вигнуті, і лише небагато роздвоєні на верхівці. Плодове тіло жовте або оранжево-жовте, під час підсихання стає оранжевішим. Поверхня гладенька, злегка блискуча, у вологу погоду липка. Кілька ріжків іноді зростаються основами.",
+      "hymenium": "Гладенька поверхня. Спороносний шар вкриває всю поверхню ріжка. Пластинок, трубочок і шипів немає. Базидії роздвоєні, як камертон, і кожна несе дві спори.",
+      "stipe": "Окремої ніжки немає. Ріжок виростає просто з деревини, має висоту 0,5–1,5 см і товщину 0,1–0,2 см і від основи до верхівки однакового кольору та консистенції.",
+      "flesh": "Жовтуватий, пружний, еластичний і драглистий. Висихаючи, стає рогоподібним, а після зволоження знову еластичний. Запах і смак невиразні.",
+      "sporePrint": "Білий або блідо-жовтуватий. Спори еліптичні або ковбасоподібні, гладенькі й безбарвні, близько 7–11 × 3–4,5 мкм, у зрілості часто з однією поперечною перегородкою.",
+      "habitat": "Сапротроф, спричиняє буру гниль. Росте групами на гниючих, зазвичай позбавлених кори стовбурах, пнях і гілках листяних дерев, як-от дуба й бука, і лише зрідка на хвойних, у лісах, парках і садах. Його можна знайти в більшості місяців, але плодоносить він переважно з червня по листопад, а більшість знахідок у Європі припадає на період з вересня по листопад.",
+      "uses": "Неїстівний. Отруйним він не вважається, але він крихітний, пружний, драглистий і без смаку, тому не має кулінарної цінності.",
+      "confusion": "Калоцера клейка (Calocera viscosa) значно більша, з розгалуженими, схожими на оленячі роги плодовими тілами, що виростають з укорінної основи, і росте на деревині хвойних. Дакриміцес краплистий (Dacrymyces stillatus) утворює маленькі оранжеві подушечки або краплі, притиснуті до деревини, а не прямовисні ріжки. Clavaria argillacea утворює сухі, ламкі, жовтуваті булави, що ростуть із ґрунту на вересовищах і болотах, а не з деревини.",
+      "notes": "Зазначений розмір стосується всього ріжка: висота 0,5–1,5 см і товщина 0,1–0,2 см. За деякими даними, ріжки сягають 2 см заввишки і 3 мм завтовшки. Кількість знахідок у Європі найбільша з вересня по листопад, але плодові тіла можна знайти майже цілий рік. Отруйним не вважається; його слід вважати неїстівним.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種微小的膠質菌，在闊葉樹已脫皮的枯木上長出直立、多不分枝、黃色至橙黃色的角狀子實體。角狀體高僅0.5–1.5 cm，粗1–2 mm，質地堅韌呈膠質，潮濕時略黏。成群生長，常沿木材的裂縫排成列。本種在歐洲常見且分布廣泛，除南極洲外各大洲皆有記錄。",
+      "cap": "無菌蓋。整個子實體為一簡單直立的角狀體，粗0.1–0.2 cm，圓柱形至錐形，向鈍或尖的頂端漸細。部分角狀體彎曲，僅少數頂端分叉。黃色至橙黃色，乾燥時變得更橙。表面平滑，略有光澤，潮濕時黏。數個角狀體有時在基部相連。",
+      "hymenium": "平滑。產孢層覆蓋角狀體的整個表面。無菌褶、菌孔或菌齒。擔子如音叉般分叉，每個著生兩個孢子。",
+      "stipe": "無獨立的菌柄。角狀體直接自木材長出，高0.5–1.5 cm，粗0.1–0.2 cm，從基部到頂端顏色與質地一致。",
+      "flesh": "帶黃色，堅韌，有彈性，呈膠質。乾燥時變成角質，濕潤後恢復彈性。氣味與味道不明顯。",
+      "sporePrint": "白色至淡黃色。孢子橢圓形至香腸形，平滑，無色，約7–11 × 3–4.5 µm，成熟時常形成一個橫隔。",
+      "habitat": "腐生，造成褐色腐朽。在森林、公園與庭園中，成群生於櫟樹、山毛櫸等闊葉樹腐朽且通常已脫皮的樹幹、樹樁與枝條上，僅偶爾生於針葉樹上。大多數月份都可見到，但主要在6月至11月產生子實體，歐洲的紀錄多在9月至11月。",
+      "uses": "不可食。未知有毒，但體型微小、質地堅韌呈膠質且無味，因此沒有烹飪價值。",
+      "confusion": "Calocera viscosa大得多，子實體分枝如鹿角，從根狀的基部長出，生於針葉樹木材上。Dacrymyces stillatus形成貼附於木材的橙色小墊狀或水滴狀子實體，而非直立的角狀體。Clavaria argillacea形成乾燥、易碎、帶黃色的棒狀子實體，生於石楠荒原與沼澤的地面上，而非木材上。",
+      "notes": "儲存的大小描述整個角狀體：高0.5–1.5 cm，粗0.1–0.2 cm。部分資料記載角狀體高可達2 cm、粗可達3 mm。歐洲的紀錄在9月至11月最多，但子實體幾乎全年可見。未知有毒，應視為不可食。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.taicol.tw/v2/taxon?scientific_name=Calocera%20cornea",
+        "https://taicol.tw/"
+      ],
+      "label": "膠角耳"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Clavaria cornea",
+      "author": "Batsch",
+      "year": 1783,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Corynoides cornea",
+      "author": "(Batsch) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria major",
+      "author": "O.F. Müll.",
+      "year": 1777,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria medullaris",
+      "author": "Holmsk.",
+      "year": 1790,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria aculeiformis",
+      "author": "Bull.",
+      "year": 1791,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Tremella aculeiformis",
+      "author": "(Bull.) Pers.",
+      "year": 1822,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Calocera aculeiformis",
+      "author": "(Bull.) Chevall.",
+      "year": 1826,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria striata",
+      "author": "Hoffm.",
+      "year": 1796,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Calocera striata",
+      "author": "(Hoffm.) Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Tremella palmata",
+      "author": "Schumach.",
+      "year": 1803,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Calocera palmata",
+      "author": "(Schumach.) Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 308,
+  "citation": "Stirp. agri femsion. (Lundae) 5: 67 (1827) [1825-27]; basionym Clavaria cornea Batsch, Elench. fung. (Halle): 1783"
 }
 ];

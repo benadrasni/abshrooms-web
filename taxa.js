@@ -1103,7 +1103,8 @@ export const TAXA = {
     sk: "slzovec"
   },
   Calocera: {
-    rank: "genus"
+    rank: "genus",
+    sk: "parôžkovec"
   },
   Leucopaxillus: {
     rank: "genus"
