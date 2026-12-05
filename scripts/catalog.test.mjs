@@ -38,7 +38,7 @@ test('Not clear skips the underside filter', () => {
 });
 
 test('British English is a spelling overlay, not another language', () => {
-  assert.equal(LANGS.length, 34);
+  assert.equal(LANGS.length, 35);
   assert.equal(LANGS.some((language) => language.code === 'en_GB'), false);
   assert.equal(COPY.en.colorQuestion, 'What color is the cap?');
   assert.equal(EN_GB.colorQuestion, 'What colour is the cap?');
@@ -79,7 +79,7 @@ test('the season panel is a details element', () => {
 });
 
 test('every menu language has interface strings', () => {
-  assert.equal(LANGS.length, 34);
+  assert.equal(LANGS.length, 35);
   for (const { code, name } of LANGS) {
     assert.equal(typeof name, 'string');
     assert.equal(name.length > 0, true, code);
@@ -87,6 +87,32 @@ test('every menu language has interface strings', () => {
     assert.equal(typeof COPY[code].one, 'string', code);
     assert.equal(typeof COPY[code].many, 'string', code);
   }
+});
+
+test('Simplified Chinese is an interface language and the catalog stays English', () => {
+  const simplifiedAt = LANGS.findIndex((language) => language.code === 'zh_CN');
+  const traditionalAt = LANGS.findIndex((language) => language.code === 'zh');
+  const simplified = LANGS[simplifiedAt];
+  const traditional = LANGS[traditionalAt];
+  assert.equal(simplifiedAt, traditionalAt - 1);
+  assert.equal(simplified.name, '简体中文');
+  assert.equal(simplified.locale, 'zh-CN');
+  assert.equal(traditional.name, '繁體中文');
+  assert.equal(traditional.locale, 'zh-TW');
+  assert.match(COPY.zh_CN.search, /搜索/);
+  assert.match(COPY.zh.search, /搜尋/);
+  assert.equal(COPY.zh_CN.app, '那朵蘑菇是什么？');
+  assert.equal(COPY.zh.app, '那朵蘑菇是什麼？');
+  const bolete = CATALOG.find((species) => species.name === 'Boletus edulis');
+  assert.equal(bolete.text.zh_CN, undefined);
+  assert.equal(parse('/zh_CN/mushroom/Boletus_edulis/').lang, 'zh_CN');
+  assert.equal(parse('/zh/mushroom/Boletus_edulis/').lang, 'zh');
+  const page = viewModel({ lang: 'zh_CN', view: 'mushroom', key: 'Boletus edulis' });
+  assert.match(page.html, /A large ectomycorrhizal mushroom/);
+  assert.match(page.title, /那朵蘑菇是什么？/);
+  const traditionalPage = viewModel({ lang: 'zh', view: 'mushroom', key: 'Boletus edulis' });
+  assert.equal(traditionalPage.html.includes('A large ectomycorrhizal mushroom'), false);
+  assert.match(traditionalPage.html, /一種大型外生菌根真菌/);
 });
 
 const ABOUT_KEYS = [

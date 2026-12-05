@@ -118,10 +118,11 @@ var APP_STORE_URL = "https://apps.apple.com/us/app/whats-that-mushroom/id6826707
 var APP_PRIVACY = "https://storage.googleapis.com/abshrooms-resources/misc/PrivacyPolicyofWhatsthatmushroom.htm";
 
 function flowerUrl(lang) {
-  var code = String(lang || "").toLowerCase();
+  var wanted = String(lang || "").toLowerCase();
   var i;
   for (i = 0; i < LANGS.length; i++) {
-    if (LANGS[i].code !== code) continue;
+    var code = LANGS[i].code;
+    if (code.toLowerCase() !== wanted) continue;
     if (code === "en") return FLOWER_ORIGIN + "/";
     return FLOWER_ORIGIN + "/" + code + "/";
   }
