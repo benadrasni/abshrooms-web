@@ -760,8 +760,6 @@ a.lang-chip:hover, a.lang-chip.on { border-color: var(--ink); }
 .guide-pair .lede { max-width: 34em; min-height: 2lh; }
 .identify-stores { padding: 16px 16px 20px; }
 .identify-stores .stores { margin-top: 0; justify-content: center; }
-.about-sister { margin-top: 8px; font-size: 14px; color: var(--ink-2); }
-.about-sister a { color: var(--madder); }
 
 .privacy-copy { max-width: 68ch; }
 .privacy-copy h2 {
