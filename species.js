@@ -308719,5 +308719,929 @@ export const CATALOG = [
   "reserved": false,
   "id": 308,
   "citation": "Stirp. agri femsion. (Lundae) 5: 67 (1827) [1825-27]; basionym Clavaria cornea Batsch, Elench. fung. (Halle): 1783"
+},
+{
+  "name": "Geastrum fimbriatum",
+  "author": "Fr.",
+  "family": "Geastraceae",
+  "genus": "Geastrum",
+  "order": "Geastrales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Phallomycetidae",
+    "Geastrales",
+    "Geastraceae",
+    "Geastrum"
+  ],
+  "summary": [
+    "Geastrales",
+    "Geastraceae",
+    "Geastrum"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gleba",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown"
+  ],
+  "capFrom": 2.5,
+  "capTo": 5.0,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "ar": "نيجمة مهدبة",
+    "cs": "hvězdovka brvitá",
+    "da": "frynset stjernebold",
+    "de": "Gewimperter Erdstern",
+    "en": "sessile earthstar",
+    "et": "ripsmeline maatäht",
+    "fa": "قارچ فندقی گرد",
+    "fi": "ripsimaatähti",
+    "fr": "géastre sessile",
+    "hu": "közönséges csillaggomba",
+    "ja": "シロツチガキ",
+    "ko": "테두리방귀버섯",
+    "lt": "tuščiaviduris žvaigždinas",
+    "lv": "skropstainā zemeszvaigzne",
+    "nl": "gewimperde aardster",
+    "no": "brun jordstjerne",
+    "pl": "gwiazdosz frędzelkowany",
+    "ru": "звездовик бахромчатый",
+    "sk": "hviezdovka strapkatá",
+    "sl": "resasta zvezdica",
+    "sv": "fransig jordstjärna",
+    "zh": "毛嘴地星"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Fransen-Erdstern"
+    ],
+    "en": [
+      "fringed earthstar"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "géastre fimbrié"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "tuščiaviduris žvaigždulis"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [
+      "resičasta zvezdica"
+    ],
+    "sr": [],
+    "sv": [
+      "fransad jordstjärna"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=120463",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=120463",
+      "https://api.gbif.org/v1/species/2554355",
+      "https://www.wikidata.org/wiki/Q2484512",
+      "https://www.inaturalist.org/taxa/179167",
+      "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=925193",
+      "https://en.wikipedia.org/wiki/Geastrum_fimbriatum",
+      "https://de.wikipedia.org/wiki/Fransen-Erdstern",
+      "https://cs.wikipedia.org/wiki/Hv%C4%9Bzdovka_brvit%C3%A1",
+      "https://www.latvijasdaba.lv/senes/geastrum-sessile-sow-pouz/",
+      "https://taicol.tw/taxon/t0035803",
+      "https://www.gbif.org/species/2554355"
+    ],
+    "ar": [
+      "https://ar.wikipedia.org/wiki/Geastrum_fimbriatum"
+    ],
+    "bg": [],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Hvězdovka_brvitá",
+      "https://www.catalogueoflife.org/data/taxon/3FG8N",
+      "https://www.wikidata.org/wiki/Q2484512"
+    ],
+    "da": [
+      "https://www.gbif.org/species/2554355"
+    ],
+    "de": [
+      "https://www.gbif.org/species/2554355",
+      "https://de.wikipedia.org/wiki/Fransen-Erdstern"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Ripsmeline_maatäht",
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "fa": [
+      "https://fa.wikipedia.org/wiki/Geastrum_fimbriatum"
+    ],
+    "fi": [
+      "https://www.gbif.org/species/2554355",
+      "https://fi.wikipedia.org/wiki/Ripsimaatähti"
+    ],
+    "fr": [
+      "https://www.catalogueoflife.org/data/taxon/3FG8N",
+      "https://fr.wikipedia.org/wiki/Geastrum_fimbriatum"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Közönséges_csillaggomba",
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "ko": [
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "lt": [
+      "https://www.catalogueoflife.org/data/taxon/3FG8N",
+      "https://lt.wikipedia.org/wiki/Tuščiaviduris_žvaigždulis"
+    ],
+    "lv": [
+      "https://www.latvijasdaba.lv/senes/geastrum-sessile-sow-pouz/",
+      "https://lv.wikipedia.org/wiki/Skropstainā_zemeszvaigzne"
+    ],
+    "nl": [
+      "https://www.nederlandsesoorten.nl",
+      "https://www.gbif.org/species/2554355",
+      "https://nl.wikipedia.org/wiki/Gewimperde_aardster"
+    ],
+    "no": [
+      "https://www.gbif.org/species/2554355"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Gwiazdosz_frędzelkowany",
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/Звездовик_бахромчатый",
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=925193",
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Resičasta_zvezdica",
+      "https://www.catalogueoflife.org/data/taxon/3FG8N"
+    ],
+    "sr": [],
+    "sv": [
+      "https://artfakta.se",
+      "https://sv.wikipedia.org/wiki/Fransig_jordstjärna"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://taicol.tw/taxon/t0035803"
+    ]
+  },
+  "added": "2026-12-05",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_1.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/415298503/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_2.webp",
+      "author": "MichellePrice_CJBG",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/237949189/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/53068264/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_4.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/758328742/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_5.webp",
+      "author": "T. Pedro Hafermann",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/152403782/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Geastrum_fimbriatum_adrian_supplied.jpeg (from ~/Downloads/Geastrum fimbriatum.jpeg), 896×1200 RGB JPEG, SHA-256 e5aabefc558195d64b7fb1f076fb1aebfbf1517c0cd2fa76fec476dac3af45af, not regenerated or edited. A numeric ink read puts all artwork at source x 62–845 and the signature at x 700–794, y 1080–1106, inside the kept area x 48–848, so the standard centred 48 px side trim clips neither art nor signature (right margin only 3 px; a single paper speck at x 18 is outside the art and trimmed). The source is trimmed 48 px left and right (800×1200, exactly 2:3), enlarged uniformly 2× (Lanczos) to 1600×2400 and 400×600, and laid on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (SHA-256 5e6204c8d86cc084b67bd060f91306198707522602e86479f66d43995440eaa3)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_1.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/415298503/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_2.webp",
+      "author": "MichellePrice_CJBG",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237949189/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53068264/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_4.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/758328742/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Geastrales/Geastraceae/Geastrum_fimbriatum/Geastrum_fimbriatum_5.webp",
+      "author": "T. Pedro Hafermann",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/152403782/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "نجمة أرض صغيرة تنمو في فرشة الأوراق المتساقطة في الغابات. ينشق الغلاف الخارجي إلى ٥–٨ فصوص فاتحة تنثني إلى الأسفل وترفع كيسًا بوغيًا صغيرًا لاطئًا بلا ساق، بنيًا رماديًا، ذا فتحة مهدبة. ينمو في مجموعات أو حلقات على الأرض في الغابات النفضية والمختلطة وكذلك تحت الصنوبريات، وغالبًا قرب الجذوع القديمة المقطوعة. وهو منتشر في أوروبا ويوجد أيضًا في آسيا والأمريكتين.",
+      "cap": "لا توجد قبعة. الجسم الثمري الفتي درنة كروية تقريبًا تتكون تحت الأرض، سطحها قطني تلتصق به التربة. وعند النضج ينشق الغلاف الخارجي من القمة إلى ٥–٨ فصوص مدببة تنحني إلى الأسفل وترفع الكيس البوغي فوق الفرشة؛ ويبلغ الجسم الثمري المنبسط ٢٫٥–٥ سم بين أطراف الفصوص. الفصوص بلون القشدة إلى البني الرمادي الباهت، ملساء من الداخل، وكثيرًا ما تكسوها التربة والبقايا من الأسفل. ولا تنفتح أو تنغلق تبعًا للطقس ولا تكوّن طوقًا.",
+      "hymenium": "النسيج الخصب جليبا داخل الكيس البوغي. الكيس لاطئ، مستدير إلى مفلطح قليلًا، عرضه نحو ١–٢ سم، ورقي، لونه قشدي مغرّي في صغره ثم بني رمادي، لبادي ناعم إلى أملس. ينفتح بفتحة مخروطية صغيرة تحيط بها ألياف دقيقة، غير منفصلة بوضوح عن بقية الكيس وبلا أخاديد. لا توجد صفائح ولا مسام.",
+      "stipe": "لا توجد ساق. يجلس الكيس البوغي مباشرة على الفصوص.",
+      "flesh": "الجليبا بيضاء متماسكة في الصغر، ثم تتحول إلى كتلة أبواغ بنية مسحوقية. الفصوص رقيقة وجلدية بعض الشيء. الرائحة والطعم غير مميزين.",
+      "sporePrint": "كتلة الأبواغ بنية. الأبواغ كروية، ٢٫٤–٤ µm، مغطاة بثآليل صغيرة.",
+      "habitat": "رمّي (مترمم). ينمو على الأرض بين الأوراق والإبر المتساقطة في الغابات النفضية والمختلطة وتحت الصنوبريات، وغالبًا في التربة الكلسية وقرب جذوع الأشجار عريضة الأوراق، وعادة في مجموعات أو حلقات. يثمر من أغسطس إلى نوفمبر، ومعظم السجلات الأوروبية في سبتمبر وأكتوبر؛ وقد تبقى الأجسام الثمرية القديمة حتى الشتاء.",
+      "uses": "غير صالح للأكل. لا يُعرف بأنه سام، لكنه صغير وقاسٍ ولا قيمة طهوية له.",
+      "confusion": "نيجمة ثلاثية (Geastrum triplex) أكبر حجمًا، ٥–١٠ سم عند الانبساط، ذات فصوص سميكة لحمية تتشقق كثيرًا بحيث يجلس الكيس البوغي في طوق أو صحن، وعادة ما توجد منطقة أفتح حول الفتحة. وقد تُخلط الأجسام الثمرية غير المتفتحة المغطاة بالتربة بفطريات النفّاخة الصغيرة مثل Apioperdon pyriforme، لكن هذا النوع كمثري الشكل ذو قاعدة مستدقة، وينمو في عناقيد على الخشب المتعفن، ولا ينشق أبدًا إلى فصوص.",
+      "notes": "الحجم المخزن هو العرض بين أطراف الفصوص المنبسطة، ٢٫٥–٥ سم؛ تذكر بعض المصادر أجسامًا ثمرية حتى ٣ سم وأخرى حتى ٨ سم. معظم السجلات الأوروبية بين أغسطس ونوفمبر، مع ذروة في سبتمبر وأكتوبر. لا يُعرف بأنه سام؛ اعتبره غير صالح للأكل.",
+      "names": [],
+      "sourceUrls": [
+        "https://ar.wikipedia.org/wiki/Geastrum_fimbriatum"
+      ],
+      "label": "نيجمة مهدبة"
+    },
+    "bg": {
+      "description": "Малка земна звезда в листната постилка на горите. Външната обвивка се разпуква на 5–8 светли дяла, които се отгъват надолу и повдигат малка, приседнала, сивокафява спорова торбичка с ресничесто устие. Расте на групи или в кръгове на земята в широколистни и смесени гори, както и под иглолистни дървета, често близо до стари пънове. Разпространена е в Европа и се среща също в Азия и Америка.",
+      "cap": "Няма гугла. Младото плодно тяло е приблизително кълбовидна грудка, която се образува под земята и има памуковидна повърхност с полепнала почва. При узряване външната обвивка се разпуква от върха на 5–8 заострени дяла, които се извиват надолу и издигат споровата торбичка над постилката; разтвореното плодно тяло е 2,5–5 cm между върховете на дяловете. Дяловете са кремави до бледо сивокафяви, гладки от вътрешната страна и отдолу често покрити с почва и остатъци от постилката. Те не се отварят и затварят според времето и не образуват яка.",
+      "hymenium": "Плодната тъкан е глеба в споровата торбичка. Торбичката е приседнала, кръгла до леко сплесната, около 1–2 cm широка, хартиена, като млада охрено-кремава, по-късно сивокафява, фино филцеста до гладка. Отваря се с малко конично устие, обрамчено с тънки влакънца, което не е рязко отграничено от останалата част на торбичката и няма бразди. Няма ламели и пори.",
+      "stipe": "Няма пънче. Споровата торбичка седи направо върху дяловете.",
+      "flesh": "Глебата като млада е бяла и плътна, а по-късно се превръща в кафява прахообразна спорова маса. Дяловете са тънки и малко кожести. Мирисът и вкусът не са характерни.",
+      "sporePrint": "Споровата маса е кафява. Спорите са кълбовидни, 2,4–4 µm, покрити с дребни брадавици.",
+      "habitat": "Сапротрофен вид. Расте на земята сред листна и иглолистна постилка в широколистни и смесени гори и под иглолистни дървета, често на варовити почви и близо до пънове на широколистни дървета, обикновено на групи или в кръгове. Плододава от август до ноември, като повечето находки в Европа са от септември и октомври; старите плодни тела могат да се запазят до зимата.",
+      "uses": "Неядлива. Не е известна като отровна, но е малка и жилава и няма кулинарна стойност.",
+      "confusion": "Geastrum triplex е по-голяма, в разтворено състояние 5–10 cm, с дебели месести дялове, които често се напукват така, че споровата торбичка седи в яка или чинийка, и обикновено има по-светла зона около устието. Неразтворените, покрити с почва плодни тела могат да се сбъркат с малки пърхутки като крушовидната пърхутка (Apioperdon pyriforme), но тя е крушовидна със стеснена основа, расте на туфи върху гниеща дървесина и никога не се разпуква на дялове.",
+      "notes": "Записаният размер е ширината между върховете на разтворените дялове, 2,5–5 cm; някои източници дават плодни тела до 3 cm, а други до 8 cm. Повечето находки в Европа са от август до ноември, с връх през септември и октомври. Не е известна като отровна; смятайте я за неядлива.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Drobná hvězdovka listového opadu v lesích. Vnější obal se rozpukne v 5–8 světlých cípů, které se ohnou dolů a nadzvednou malou přisedlou šedohnědou okrovku s třásnitým ústím. Roste ve skupinách nebo v kruzích na zemi v listnatých a smíšených lesích i pod jehličnany, často u starých pařezů. Je rozšířená v Evropě a vyskytuje se také v Asii a v Americe.",
+      "cap": "Klobouk chybí. Mladá plodnice je zhruba kulovitá hlízka, která vzniká pod zemí a má bavlnitý povrch s přilepenou půdou. Při dozrávání se její vnější obal od vrcholu rozpukne v 5–8 špičatých cípů, které se ohnou dolů a vyzdvihnou okrovku nad opad; rozložená plodnice měří přes konce cípů 2,5–5 cm. Cípy jsou krémové až světle šedohnědé, na vnitřní straně hladké a zespodu často obalené půdou a zbytky opadu. Za sucha ani za vlhka se nezavírají a netvoří límec.",
+      "hymenium": "Plodné pletivo je gleba uvnitř okrovky. Okrovka je přisedlá, kulovitá až mírně zploštělá, asi 1–2 cm široká, papírovitá, za mládí okrově krémová, později šedohnědá, jemně plstnatá až hladká. Otvírá se malým kuželovitým ústím lemovaným jemnými vlákny, které není ostře ohraničené od zbytku okrovky a nemá rýhy. Lupeny ani rourky nemá.",
+      "stipe": "Třeň chybí. Okrovka sedí přímo na cípech.",
+      "flesh": "Gleba je za mládí bílá a pevná, později se mění v hnědou práškovitou výtrusnou hmotu. Cípy jsou tenké a poněkud kožovité. Vůně ani chuť nejsou výrazné.",
+      "sporePrint": "Výtrusná hmota je hnědá. Výtrusy jsou kulovité, 2,4–4 µm v průměru, pokryté drobnými bradavkami.",
+      "habitat": "Saprotrofní houba. Roste na zemi v listovém a jehličnatém opadu v listnatých a smíšených lesích i pod jehličnany, často na vápenitých půdách a u pařezů listnáčů, obvykle ve skupinách nebo v kruzích. Plodnice tvoří od srpna do listopadu, většina evropských nálezů připadá na září a říjen; staré plodnice mohou vydržet až do zimy.",
+      "uses": "Nejedlá. Není známo, že by byla jedovatá, ale je malá a tuhá a nemá kulinářskou hodnotu.",
+      "confusion": "Hvězdovka trojitá (Geastrum triplex) je větší, v rozloženém stavu 5–10 cm, má tlusté masité cípy, které často popraskají, takže okrovka sedí v límci nebo misce, a kolem ústí mívá světlejší dvorec. Neotevřené plodnice pokryté půdou lze zaměnit s malými pýchavkami, jako je pýchavka hruškovitá (Apioperdon pyriforme), ta je však hruškovitá se zúženou bází, roste v trsech na tlejícím dřevě a nikdy se nerozpukne v cípy.",
+      "notes": "Uložená velikost je šířka přes rozložené cípy, 2,5–5 cm; některé údaje uvádějí plodnice do 3 cm, jiné až do 8 cm. Většina evropských nálezů připadá na srpen až listopad s vrcholem v září a říjnu. Není známo, že by byla jedovatá; považujte ji za nejedlou.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Hvězdovka_brvitá",
+        "https://www.catalogueoflife.org/data/taxon/3FG8N",
+        "https://www.wikidata.org/wiki/Q2484512"
+      ],
+      "label": "hvězdovka brvitá"
+    },
+    "da": {
+      "description": "En lille stjernebold i skovbundens løvførne. Den ydre væg flækker i 5–8 lyse flige, der bøjer nedad og løfter en lille, ustilket, gråbrun sporesæk med en frynset munding. Den vokser i grupper eller ringe på jorden i løv- og blandskov og også under nåletræer, ofte nær gamle stubbe. Den er udbredt i Europa og findes også i Asien og Amerika.",
+      "cap": "Der er ingen hat. Den unge frugtkrop er en omtrent kugleformet knold, der dannes under jorden og har en vatagtig overflade med vedhæftet jord. Når den modnes, flækker den ydre væg fra toppen i 5–8 spidse flige, der krummer nedad og løfter sporesækken op over førnen; udbredt måler frugtkroppen 2,5–5 cm over fligspidserne. Fligene er cremefarvede til bleg gråbrune, glatte på indersiden og på undersiden ofte dækket af jord og førnerester. De åbner og lukker sig ikke efter vejret og danner ingen krave.",
+      "hymenium": "Det frugtbare væv er en gleba inde i sporesækken. Sækken er siddende, rund til lidt fladtrykt, ca. 1–2 cm bred, papiragtig, som ung okkercreme og senere gråbrun, fint filtet til glat. Den åbner sig ved en lille, kegleformet munding, der er kantet af fine fibre, ikke skarpt afgrænset fra resten af sækken og uden furer. Der er hverken lameller eller porer.",
+      "stipe": "Der er ingen stok. Sporesækken sidder direkte på fligene.",
+      "flesh": "Glebaen er som ung hvid og fast og bliver senere til en brun, pulveragtig sporemasse. Fligene er tynde og noget læderagtige. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Sporemassen er brun. Sporerne er kugleformede, 2,4–4 µm, og dækket af små vorter.",
+      "habitat": "Saprotrof. Den vokser på jorden mellem løv- og nåleførne i løv- og blandskov og under nåletræer, ofte på kalkholdig jord og nær stubbe af løvtræer, som regel i grupper eller ringe. Den sætter frugtlegemer fra august til november, og de fleste europæiske fund er fra september og oktober; gamle frugtkroppe kan holde sig ind i vinteren.",
+      "uses": "Uspiselig. Den er ikke kendt som giftig, men den er lille og sej og har ingen kulinarisk værdi.",
+      "confusion": "Kødet stjernebold (Geastrum triplex) er større, 5–10 cm udbredt, med tykke, kødfulde flige, der ofte revner, så sporesækken sidder i en krave eller skål, og den har som regel en lysere zone om mundingen. Uåbnede, jorddækkede frugtkroppe kan forveksles med små støvbolde som pære-støvbold (Apioperdon pyriforme), men den er pæreformet med indsnævret basis, vokser i knipper på rådnende ved og flækker aldrig i flige.",
+      "notes": "Den gemte størrelse er bredden over de udbredte flige, 2,5–5 cm; nogle kilder angiver frugtkroppe op til 3 cm, andre op til 8 cm. De fleste europæiske fund ligger mellem august og november, med et højdepunkt i september og oktober. Den er ikke kendt som giftig; betragt den som uspiselig.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2554355"
+      ],
+      "label": "frynset stjernebold"
+    },
+    "de": {
+      "description": "Ein kleiner Erdstern der Laubstreu in Wäldern. Die äußere Hülle reißt in 5–8 helle Lappen auf, die sich nach unten biegen und einen kleinen, ungestielten, graubraunen Sporensack mit gefranster Mündung anheben. Er wächst in Gruppen oder Ringen auf dem Boden in Laub- und Mischwäldern und auch unter Nadelbäumen, oft in der Nähe alter Stümpfe. Er ist in Europa weit verbreitet und kommt auch in Asien und Amerika vor.",
+      "cap": "Ein Hut fehlt. Der junge Fruchtkörper ist eine etwa kugelige Knolle, die sich unter der Erde bildet und eine watteartige Oberfläche mit anhaftender Erde hat. Bei der Reife reißt die äußere Hülle vom Scheitel her in 5–8 spitze Lappen auf, die sich nach unten krümmen und den Sporensack über die Streu heben; ausgebreitet misst der Fruchtkörper 2,5–5 cm über die Lappenspitzen. Die Lappen sind cremefarben bis blass graubraun, innen glatt und unterseits oft mit Erde und Streuresten verkrustet. Sie öffnen und schließen sich nicht je nach Witterung und bilden keine Halskrause.",
+      "hymenium": "Das fruchtbare Gewebe ist die Gleba im Inneren des Sporensacks. Der Sack ist sitzend, rundlich bis leicht abgeflacht, etwa 1–2 cm breit, papierartig, jung ockercreme, später graubraun, fein filzig bis glatt. Er öffnet sich durch eine kleine, kegelförmige, von feinen Fasern gesäumte Mündung, die nicht scharf vom übrigen Sack abgegrenzt und nicht gefurcht ist. Lamellen oder Poren fehlen.",
+      "stipe": "Ein Stiel fehlt. Der Sporensack sitzt direkt auf den Lappen.",
+      "flesh": "Die Gleba ist jung weiß und fest und wird später zu einer braunen, pulvrigen Sporenmasse. Die Lappen sind dünn und etwas lederartig. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Die Sporenmasse ist braun. Die Sporen sind kugelig, 2,4–4 µm groß und mit kleinen Warzen besetzt.",
+      "habitat": "Saprotroph. Er wächst auf dem Boden in Laub- und Nadelstreu in Laub- und Mischwäldern sowie unter Nadelbäumen, oft auf kalkhaltigem Boden und nahe den Stümpfen von Laubbäumen, meist in Gruppen oder Ringen. Die Fruchtkörper erscheinen von August bis November; die meisten europäischen Funde stammen aus September und Oktober, und alte Fruchtkörper können bis in den Winter überdauern.",
+      "uses": "Ungenießbar. Er gilt nicht als giftig, ist aber klein und zäh und hat keinen Speisewert.",
+      "confusion": "Der Halskrausen-Erdstern (Geastrum triplex) ist größer, ausgebreitet 5–10 cm, hat dicke, fleischige Lappen, die oft so aufreißen, dass der Sporensack in einem Kragen oder einer Schale sitzt, und meist einen helleren Hof um die Mündung. Ungeöffnete, erdbedeckte Fruchtkörper können mit kleinen Stäublingen wie dem Birnen-Stäubling (Apioperdon pyriforme) verwechselt werden; dieser ist jedoch birnenförmig mit verschmälerter Basis, wächst büschelig auf morschem Holz und reißt nie in Lappen auf.",
+      "notes": "Die gespeicherte Größe ist die Breite über die ausgebreiteten Lappen, 2,5–5 cm; manche Angaben nennen Fruchtkörper bis 3 cm, andere bis 8 cm. Die meisten europäischen Funde liegen zwischen August und November, mit einem Höhepunkt im September und Oktober. Er gilt nicht als giftig; behandeln Sie ihn als ungenießbar.",
+      "names": [
+        "Fransen-Erdstern"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2554355",
+        "https://de.wikipedia.org/wiki/Fransen-Erdstern"
+      ],
+      "label": "Gewimperter Erdstern"
+    },
+    "en": {
+      "description": "A small earthstar of woodland leaf litter. The outer wall splits into 5–8 pale rays that bend down and raise a small, stalkless, greyish-brown spore sac with a fringed mouth. It grows in groups or rings on the ground in deciduous and mixed woods, and also under conifers, often near old stumps. It is widespread in Europe and is also found in Asia and the Americas.",
+      "cap": "There is no cap. The young fruit body is a roughly spherical bulb that forms under the ground and has a cottony surface with adhering soil. As it matures, its outer wall splits from the top into 5–8 pointed rays that curve downward and lift the spore sac above the litter; the expanded fruit body is 2.5–5 cm across the ray tips. The rays are cream to pale greyish-brown, smooth on the inner face and often encrusted with soil and debris underneath. They do not open and close with the weather and form no collar.",
+      "hymenium": "The fertile tissue is a gleba inside the spore sac. The sac is sessile, round to slightly flattened, about 1–2 cm across, papery, ochre-cream when young and later greyish-brown, finely downy to smooth. It opens by a small conical mouth lined with fine fibres that is not sharply set off from the rest of the sac and has no grooves. There are no gills and no pores.",
+      "stipe": "There is no stem. The spore sac sits directly on the rays.",
+      "flesh": "The gleba is white and firm when young and later turns into a brown powdery spore mass. The rays are thin and somewhat leathery. The smell and taste are not distinctive.",
+      "sporePrint": "The spore mass is brown. The spores are spherical, 2.4–4 µm across, and covered with small warts.",
+      "habitat": "Saprotrophic. It grows on the ground among leaf and needle litter in deciduous and mixed woods and under conifers, often on calcareous soil and near the stumps of broadleaf trees, usually in groups or rings. It fruits from August to November, and most records in Europe fall in September and October; old fruit bodies can persist into winter.",
+      "uses": "Inedible. It is not known to be poisonous, but it is small and tough and has no culinary value.",
+      "confusion": "Geastrum triplex is larger, 5–10 cm across when expanded, with thick fleshy rays that often crack so that the spore sac sits in a collar or saucer, and it usually has a paler zone around the mouth. Unopened, soil-covered fruit bodies can be mistaken for small puffballs such as Apioperdon pyriforme, but that species is pear-shaped with a narrowed base, grows in clusters on rotting wood and never splits into rays.",
+      "notes": "The stored size is the width across the expanded rays, 2.5–5 cm; some sources give fruit bodies up to 3 cm across, and others up to 8 cm. Most European records fall between August and November, with a peak in September and October. It is not known to be poisonous; treat it as inedible.",
+      "names": [
+        "fringed earthstar"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=120463",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=120463",
+        "https://api.gbif.org/v1/species/2554355",
+        "https://www.wikidata.org/wiki/Q2484512",
+        "https://www.inaturalist.org/taxa/179167",
+        "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=925193",
+        "https://en.wikipedia.org/wiki/Geastrum_fimbriatum",
+        "https://de.wikipedia.org/wiki/Fransen-Erdstern",
+        "https://cs.wikipedia.org/wiki/Hv%C4%9Bzdovka_brvit%C3%A1",
+        "https://www.latvijasdaba.lv/senes/geastrum-sessile-sow-pouz/",
+        "https://taicol.tw/taxon/t0035803",
+        "https://www.gbif.org/species/2554355"
+      ],
+      "label": "sessile earthstar"
+    },
+    "es": {
+      "description": "Una pequeña estrella de tierra de la hojarasca de los bosques. La envoltura externa se abre en 5–8 lacinias claras que se doblan hacia abajo y elevan un pequeño saco esporífero sésil, pardo grisáceo, con una boca fimbriada. Crece en grupos o en corros sobre el suelo de bosques caducifolios y mixtos, y también bajo coníferas, a menudo cerca de tocones viejos. Está muy extendida en Europa y se encuentra también en Asia y América.",
+      "cap": "No hay sombrero. El cuerpo fructífero joven es un bulbo más o menos esférico que se forma bajo tierra y tiene una superficie algodonosa con tierra adherida. Al madurar, la envoltura externa se abre desde el ápice en 5–8 lacinias puntiagudas que se curvan hacia abajo y elevan el saco esporífero por encima de la hojarasca; extendido, el cuerpo fructífero mide 2,5–5 cm de punta a punta. Las lacinias son de color crema a pardo grisáceo pálido, lisas por la cara interna y a menudo cubiertas de tierra y restos por debajo. No se abren ni se cierran según el tiempo y no forman collar.",
+      "hymenium": "El tejido fértil es una gleba dentro del saco esporífero. El saco es sésil, redondeado a algo aplanado, de unos 1–2 cm de ancho, papiráceo, crema ocráceo de joven y luego pardo grisáceo, finamente afelpado a liso. Se abre por una pequeña boca cónica bordeada de finas fibrillas, que no está netamente delimitada del resto del saco y no tiene surcos. No tiene láminas ni poros.",
+      "stipe": "No hay pie. El saco esporífero se asienta directamente sobre las lacinias.",
+      "flesh": "La gleba es blanca y firme de joven y después se convierte en una masa de esporas parda y pulverulenta. Las lacinias son finas y algo coriáceas. El olor y el sabor no son destacables.",
+      "sporePrint": "La masa de esporas es parda. Las esporas son esféricas, de 2,4–4 µm, y están cubiertas de pequeñas verrugas.",
+      "habitat": "Saprótrofa. Crece sobre el suelo entre la hojarasca y la pinocha de bosques caducifolios y mixtos y bajo coníferas, a menudo en suelos calizos y cerca de tocones de frondosas, por lo general en grupos o corros. Fructifica de agosto a noviembre, y la mayoría de los registros europeos son de septiembre y octubre; los ejemplares viejos pueden persistir hasta el invierno.",
+      "uses": "No comestible. No se conoce como tóxica, pero es pequeña y correosa y no tiene valor culinario.",
+      "confusion": "Geastrum triplex es mayor, de 5–10 cm una vez extendido, con lacinias gruesas y carnosas que a menudo se agrietan de modo que el saco esporífero queda en un collar o platillo, y suele tener una zona más clara alrededor de la boca. Los cuerpos fructíferos aún cerrados y cubiertos de tierra pueden confundirse con pequeños pedos de lobo como el hongo pera (Apioperdon pyriforme), pero este es piriforme con la base estrechada, crece en grupos apretados sobre madera podrida y nunca se abre en lacinias.",
+      "notes": "El tamaño registrado es la anchura de punta a punta de las lacinias extendidas, 2,5–5 cm; algunas fuentes dan cuerpos fructíferos de hasta 3 cm y otras de hasta 8 cm. La mayoría de los registros europeos se sitúan entre agosto y noviembre, con un máximo en septiembre y octubre. No se conoce como tóxica; considérela no comestible.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike maatäht metsade lehekõdus. Välimine kest rebeneb 5–8 heledaks hõlmaks, mis painduvad allapoole ja tõstavad üles väikese, jalata, hallikaspruuni eoskoti narmastunud suudmega. Ta kasvab rühmiti või ringidena maapinnal leht- ja segametsades ning ka okaspuude all, sageli vanade kändude lähedal. Ta on Euroopas laialt levinud ning esineb ka Aasias ja Ameerikas.",
+      "cap": "Kübarat ei ole. Noor viljakeha on umbes kerajas mugul, mis areneb maa all ning mille pind on vatitaoline ja selle külge on kleepunud mulda. Valmides rebeneb välimine kest tipust 5–8 teravaks hõlmaks, mis kõverduvad allapoole ja tõstavad eoskoti kõdu kohale; avanenult on viljakeha hõlmade tippudest mõõdetuna 2,5–5 cm lai. Hõlmad on kreemjad kuni kahvatult hallikaspruunid, siseküljelt siledad ja alt sageli mulla ja kõduosakestega kaetud. Need ei avane ega sulgu vastavalt ilmale ega moodusta kraed.",
+      "hymenium": "Viljakas kude on eoskoti sees asuv gleeba. Kott on jalata, ümar kuni veidi lame, umbes 1–2 cm lai, paberjas, noorelt ookerjas-kreemjas ja hiljem hallikaspruun, peenelt viltjas kuni sile. See avaneb väikese koonilise suudme kaudu, mida ääristavad peened kiud ning mis ei ole ülejäänud kotist teravalt eraldunud ega vaoline. Eoslehti ega poore ei ole.",
+      "stipe": "Jalga ei ole. Eoskott istub otse hõlmadel.",
+      "flesh": "Gleeba on noorelt valge ja tihke ning muutub hiljem pruuniks tolmjaks eosmassiks. Hõlmad on õhukesed ja veidi nahkjad. Lõhn ja maitse ei ole iseloomulikud.",
+      "sporePrint": "Eosmass on pruun. Eosed on kerajad, 2,4–4 µm, ja kaetud väikeste tüügastega.",
+      "habitat": "Saprotroofne. Kasvab maapinnal lehe- ja okkakõdus leht- ja segametsades ning okaspuude all, sageli lubjarikkal mullal ja lehtpuude kändude lähedal, tavaliselt rühmiti või ringidena. Viljakehi leidub augustist novembrini ning enamik Euroopa leide on septembrist ja oktoobrist; vanad viljakehad võivad püsida talveni.",
+      "uses": "Mittesöödav. Teda ei peeta mürgiseks, kuid ta on väike ja sitke ega oma toiduväärtust.",
+      "confusion": "Geastrum triplex on suurem, avanenult 5–10 cm, paksude lihakate hõlmadega, mis sageli lõhenevad nii, et eoskott istub kraes või alustassis, ning suudme ümber on tal tavaliselt heledam vöönd. Avanemata, mullaga kaetud viljakehi võib segi ajada väikeste murumunadega, näiteks pirn-murumunaga (Apioperdon pyriforme), kuid see on pirnikujuline ja kitseneva alusega, kasvab kobaras kõdunenud puidul ega rebene kunagi hõlmadeks.",
+      "notes": "Salvestatud suurus on laius üle avanenud hõlmade, 2,5–5 cm; mõned allikad annavad viljakehade suuruseks kuni 3 cm, teised kuni 8 cm. Enamik Euroopa leide on augustist novembrini, tipuga septembris ja oktoobris. Teda ei peeta mürgiseks; pea teda mittesöödavaks.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Ripsmeline_maatäht",
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "ripsmeline maatäht"
+    },
+    "fa": {
+      "description": "ستاره‌خاکی کوچکی که در لاشبرگ جنگل‌ها می‌روید. پوستهٔ بیرونی به ۵–۸ لوب روشن شکافته می‌شود که به پایین خم می‌شوند و کیسهٔ هاگ کوچک، بی‌ساقه و قهوه‌ای خاکستری با دهانه‌ای ریشه‌دار را بالا می‌برند. به‌صورت گروهی یا حلقه‌ای روی خاک در جنگل‌های پهن‌برگ و آمیخته و نیز زیر سوزنی‌برگان، اغلب نزدیک کُنده‌های کهنه، می‌روید. در اروپا گسترده است و در آسیا و قارهٔ آمریکا نیز یافت می‌شود.",
+      "cap": "کلاهک ندارد. اندام میوه‌دهندهٔ جوان غده‌ای تقریباً کروی است که زیر خاک شکل می‌گیرد و سطحی پنبه‌ای با خاک چسبیده دارد. با رسیدن، پوستهٔ بیرونی از نوک به ۵–۸ لوب نوک‌تیز شکافته می‌شود که به پایین خم می‌شوند و کیسهٔ هاگ را بالای لاشبرگ نگه می‌دارند؛ اندام میوه‌دهندهٔ باز میان نوک لوب‌ها ۲٫۵–۵ سانتی‌متر است. لوب‌ها کرم تا قهوه‌ای خاکستری کم‌رنگ‌اند، سطح درونی‌شان صاف است و زیرشان اغلب با خاک و خرده‌های لاشبرگ پوشیده است. با تغییر هوا باز و بسته نمی‌شوند و یقه نمی‌سازند.",
+      "hymenium": "بافت بارور گلب درون کیسهٔ هاگ است. کیسه بی‌ساقه، گرد تا اندکی پهن، به پهنای حدود ۱–۲ سانتی‌متر، کاغذی، در جوانی کرم اُخرایی و بعدها قهوه‌ای خاکستری، با سطحی نمدی ریز تا صاف است. از دهانه‌ای کوچک و مخروطی باز می‌شود که با تارهای ظریف حاشیه‌دار است، از بقیهٔ کیسه به‌روشنی جدا نیست و شیار ندارد. تیغه و روزنه ندارد.",
+      "stipe": "ساقه ندارد. کیسهٔ هاگ مستقیماً روی لوب‌ها می‌نشیند.",
+      "flesh": "گلب در جوانی سفید و سفت است و بعدها به تودهٔ هاگ قهوه‌ای و گردمانند تبدیل می‌شود. لوب‌ها نازک و کمی چرمی‌اند. بو و مزه ویژگی خاصی ندارند.",
+      "sporePrint": "تودهٔ هاگ قهوه‌ای است. هاگ‌ها کروی، ۲٫۴–۴ میکرومتر و پوشیده از زگیل‌های ریز هستند.",
+      "habitat": "ساپروتروف است. روی خاک میان لاشبرگ برگ و سوزن در جنگل‌های پهن‌برگ و آمیخته و زیر سوزنی‌برگان می‌روید، اغلب در خاک آهکی و نزدیک کُندهٔ درختان پهن‌برگ، معمولاً به‌صورت گروهی یا حلقه‌ای. از اوت تا نوامبر میوه می‌دهد و بیشتر ثبت‌های اروپایی در سپتامبر و اکتبر است؛ اندام‌های میوه‌دهندهٔ کهنه ممکن است تا زمستان باقی بمانند.",
+      "uses": "غیرخوراکی. سمی بودن آن شناخته نشده است، اما کوچک و سفت است و ارزش آشپزی ندارد.",
+      "confusion": "قارچ فندقی سه‌گانه (Geastrum triplex) بزرگ‌تر است و در حالت باز ۵–۱۰ سانتی‌متر می‌رسد، لوب‌هایی ضخیم و گوشتی دارد که اغلب چنان ترک می‌خورند که کیسهٔ هاگ در یقه یا نعلبکی‌ای می‌نشیند، و معمولاً گرد دهانه‌اش ناحیه‌ای روشن‌تر دارد. اندام‌های میوه‌دهندهٔ هنوز بسته و پوشیده از خاک ممکن است با پف‌قارچ‌های کوچکی مانند Apioperdon pyriforme اشتباه شوند، اما این گونه گلابی‌شکل با پایهٔ باریک‌شده است، به‌صورت دسته‌ای روی چوب پوسیده می‌روید و هرگز به لوب شکافته نمی‌شود.",
+      "notes": "اندازهٔ ثبت‌شده پهنای میان نوک لوب‌های باز است، ۲٫۵–۵ سانتی‌متر؛ برخی منابع اندام‌های میوه‌دهنده را تا ۳ سانتی‌متر و برخی تا ۸ سانتی‌متر ذکر می‌کنند. بیشتر ثبت‌های اروپایی میان اوت و نوامبر است و اوج آن در سپتامبر و اکتبر است. سمی بودن آن شناخته نشده است؛ آن را غیرخوراکی بدانید.",
+      "names": [],
+      "sourceUrls": [
+        "https://fa.wikipedia.org/wiki/Geastrum_fimbriatum"
+      ],
+      "label": "قارچ فندقی گرد"
+    },
+    "fi": {
+      "description": "Pieni maatähti metsien lehtikarikkeessa. Ulkokuori halkeaa 5–8 vaaleaksi liuskaksi, jotka taipuvat alaspäin ja nostavat pientä, jalatonta, harmaanruskeaa itiöpussia, jonka suuaukko on ripsireunainen. Se kasvaa ryhminä tai renkaina maassa lehti- ja sekametsissä sekä havupuiden alla, usein vanhojen kantojen lähellä. Se on yleinen Euroopassa ja tavataan myös Aasiassa ja Amerikassa.",
+      "cap": "Lakkia ei ole. Nuori itiöemä on suunnilleen pallomainen mukula, joka muodostuu maan alla ja jonka pinta on pumpulimainen ja siihen on tarttunut maata. Kypsyessään ulkokuori halkeaa kärjestä 5–8 suippoon liuskaan, jotka kaartuvat alaspäin ja nostavat itiöpussin karikkeen yläpuolelle; levittäytyneenä itiöemä on liuskojen kärjistä mitattuna 2,5–5 cm leveä. Liuskat ovat kermanvalkoisia tai vaalean harmaanruskeita, sisäpinnaltaan sileitä ja alapuolelta usein maan ja karikkeen peittämiä. Ne eivät avaudu ja sulkeudu sään mukaan eivätkä muodosta kaulusta.",
+      "hymenium": "Itiöitä tuottava kudos on itiöpussin sisällä oleva gleba. Pussi on jalaton, pyöreä tai hieman litistynyt, noin 1–2 cm leveä, paperimainen, nuorena okrankermanvärinen ja myöhemmin harmaanruskea, hienosti nukkainen tai sileä. Se avautuu pienestä kartiomaisesta suuaukosta, jota reunustavat hienot säikeet ja joka ei ole terävästi rajautunut muusta pussista eikä ole uurteinen. Heltat ja pillit puuttuvat.",
+      "stipe": "Jalkaa ei ole. Itiöpussi on suoraan liuskojen päällä.",
+      "flesh": "Gleba on nuorena valkoinen ja kiinteä ja muuttuu myöhemmin ruskeaksi, pölymäiseksi itiömassaksi. Liuskat ovat ohuita ja hieman nahkeita. Haju ja maku eivät ole erityisiä.",
+      "sporePrint": "Itiömassa on ruskea. Itiöt ovat pallomaisia, 2,4–4 µm, ja pienten nystyjen peittämiä.",
+      "habitat": "Lahottaja (saprotrofi). Se kasvaa maassa lehti- ja neulaskarikkeessa lehti- ja sekametsissä ja havupuiden alla, usein kalkkipitoisella maalla ja lehtipuiden kantojen lähellä, tavallisesti ryhminä tai renkaina. Itiöemiä on elokuusta marraskuuhun, ja useimmat eurooppalaiset havainnot ovat syys- ja lokakuulta; vanhat itiöemät voivat säilyä talveen asti.",
+      "uses": "Syötäväksi kelpaamaton. Sitä ei tiedetä myrkylliseksi, mutta se on pieni ja sitkeä eikä sillä ole ruoka-arvoa.",
+      "confusion": "Kaulusmaatähti (Geastrum triplex) on suurempi, levittäytyneenä 5–10 cm, ja sen liuskat ovat paksuja ja mehevöityneitä ja halkeilevat usein niin, että itiöpussi istuu kauluksessa tai lautasessa; suuaukon ympärillä on yleensä vaaleampi vyöhyke. Avautumattomat, maan peittämät itiöemät voi sekoittaa pieniin tuhkeloihin, kuten ryhmätuhkeloon (Apioperdon pyriforme), mutta se on päärynänmuotoinen ja tyveltään kapeneva, kasvaa kimpuittain lahoavalla puulla eikä koskaan halkea liuskoiksi.",
+      "notes": "Tallennettu koko on leveys levittäytyneiden liuskojen yli, 2,5–5 cm; joidenkin lähteiden mukaan itiöemät ovat enintään 3 cm, toisten mukaan jopa 8 cm. Useimmat eurooppalaiset havainnot ovat elo–marraskuulta, ja huippu on syys- ja lokakuussa. Sitä ei tiedetä myrkylliseksi; pidä sitä syötäväksi kelpaamattomana.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2554355",
+        "https://fi.wikipedia.org/wiki/Ripsimaatähti"
+      ],
+      "label": "ripsimaatähti"
+    },
+    "fr": {
+      "description": "Un petit géastre de la litière des bois. L’enveloppe externe se fend en 5–8 lanières claires qui se rabattent vers le bas et soulèvent un petit sac sporifère sessile, brun grisâtre, à ostiole frangé. Il pousse en groupes ou en cercles sur le sol des bois de feuillus et des bois mixtes, ainsi que sous les conifères, souvent près de vieilles souches. Il est répandu en Europe et se rencontre aussi en Asie et en Amérique.",
+      "cap": "Il n’y a pas de chapeau. Le jeune carpophore est un bulbe à peu près sphérique qui se forme sous terre et dont la surface cotonneuse retient de la terre. À maturité, l’enveloppe externe se fend depuis le sommet en 5–8 lanières pointues qui se recourbent vers le bas et soulèvent le sac sporifère au-dessus de la litière ; étalé, le carpophore mesure 2,5–5 cm d’une pointe à l’autre. Les lanières sont crème à brun grisâtre pâle, lisses sur la face interne et souvent incrustées de terre et de débris en dessous. Elles ne s’ouvrent ni ne se ferment selon le temps et ne forment pas de collerette.",
+      "hymenium": "Le tissu fertile est une gleba enfermée dans le sac sporifère. Le sac est sessile, globuleux à un peu aplati, large d’environ 1–2 cm, papyracé, crème ocré dans la jeunesse puis brun grisâtre, finement duveteux à lisse. Il s’ouvre par un petit ostiole conique bordé de fines fibrilles, qui n’est pas nettement délimité du reste du sac et ne porte pas de sillons. Il n’y a ni lames ni pores.",
+      "stipe": "Il n’y a pas de pied. Le sac sporifère repose directement sur les lanières.",
+      "flesh": "La gleba est blanche et ferme dans la jeunesse, puis devient une masse sporale brune et pulvérulente. Les lanières sont minces et un peu coriaces. L’odeur et la saveur ne sont pas particulières.",
+      "sporePrint": "La masse sporale est brune. Les spores sont sphériques, de 2,4–4 µm, et couvertes de petites verrues.",
+      "habitat": "Saprotrophe. Il pousse sur le sol parmi la litière de feuilles et d’aiguilles dans les bois de feuillus et les bois mixtes et sous les conifères, souvent sur sol calcaire et près des souches de feuillus, généralement en groupes ou en cercles. Il fructifie d’août à novembre, et la plupart des observations européennes datent de septembre et d’octobre ; les vieux carpophores peuvent persister jusqu’en hiver.",
+      "uses": "Non comestible. Il n’est pas connu comme toxique, mais il est petit et coriace et n’a aucun intérêt culinaire.",
+      "confusion": "Le géastre à trois enveloppes (Geastrum triplex) est plus grand, 5–10 cm une fois étalé, avec des lanières épaisses et charnues qui se fendillent souvent de sorte que le sac sporifère repose dans une collerette ou une soucoupe, et il présente en général une zone plus claire autour de l’ostiole. Les carpophores encore fermés et couverts de terre peuvent être pris pour de petites vesses-de-loup comme la vesse-de-loup en forme de poire (Apioperdon pyriforme), mais celle-ci est piriforme avec une base rétrécie, pousse en touffes sur le bois pourri et ne se fend jamais en lanières.",
+      "notes": "La taille enregistrée est la largeur d’une pointe à l’autre des lanières étalées, 2,5–5 cm ; certaines sources indiquent des carpophores jusqu’à 3 cm, d’autres jusqu’à 8 cm. La plupart des observations européennes se situent entre août et novembre, avec un pic en septembre et en octobre. Il n’est pas connu comme toxique ; considérez-le comme non comestible.",
+      "names": [
+        "géastre fimbrié"
+      ],
+      "sourceUrls": [
+        "https://www.catalogueoflife.org/data/taxon/3FG8N",
+        "https://fr.wikipedia.org/wiki/Geastrum_fimbriatum"
+      ],
+      "label": "géastre sessile"
+    },
+    "he": {
+      "description": "כוכב אדמה קטן הגדל בשכבת העלים הנשורים ביער. המעטפת החיצונית נבקעת ל־5–8 אונות בהירות המתכופפות כלפי מטה ומרימות שק נבגים קטן, חסר רגל, בצבע חום־אפרפר, שפתחו מצויץ. הוא גדל בקבוצות או במעגלים על הקרקע ביערות נשירים ומעורבים, וגם מתחת למחטניים, לעיתים קרובות ליד גדמים ישנים. הוא נפוץ באירופה ונמצא גם באסיה וביבשת אמריקה.",
+      "cap": "אין כובע. גוף הפרי הצעיר הוא פקעת כדורית בקירוב, הנוצרת מתחת לאדמה ופניה דמויי צמר גפן ואדמה דבוקה אליהם. בהבשלה המעטפת החיצונית נבקעת מן הקודקוד ל־5–8 אונות מחודדות המתעקלות כלפי מטה ומרימות את שק הנבגים מעל שכבת הנשר; גוף הפרי הפתוח מגיע ל־2.5–5 ס\"מ בין קצות האונות. האונות בצבע שמנת עד חום־אפרפר חיוור, חלקות בצדן הפנימי ולעיתים קרובות מצופות אדמה ופסולת בצדן התחתון. הן אינן נפתחות ונסגרות לפי מזג האוויר ואינן יוצרות צווארון.",
+      "hymenium": "הרקמה הפורייה היא גלבה בתוך שק הנבגים. השק חסר רגל, עגול עד פחוס מעט, ברוחב של כ־1–2 ס\"מ, דמוי נייר, בצבע שמנת־אוקר בצעירותו ומאוחר יותר חום־אפרפר, לבדי דק עד חלק. הוא נפתח בפה חרוטי קטן המוקף סיבים דקים, שאינו מופרד בחדות משאר השק ואין בו חריצים. אין דפים ואין נקבוביות.",
+      "stipe": "אין רגל. שק הנבגים יושב ישירות על האונות.",
+      "flesh": "הגלבה לבנה ומוצקה בצעירותה, ומאוחר יותר הופכת למסת נבגים חומה ואבקתית. האונות דקות ומעט עוריות. הריח והטעם אינם מיוחדים.",
+      "sporePrint": "מסת הנבגים חומה. הנבגים כדוריים, 2.4–4 µm, ומכוסים יבלות קטנות.",
+      "habitat": "סאפרוטרופי. גדל על הקרקע בין נשר עלים ומחטים ביערות נשירים ומעורבים ומתחת למחטניים, לעיתים קרובות בקרקע גירית וליד גדמים של עצים רחבי עלים, בדרך כלל בקבוצות או במעגלים. הוא מניב גופי פרי מאוגוסט עד נובמבר, ורוב התצפיות באירופה הן מספטמבר ומאוקטובר; גופי פרי ישנים יכולים להחזיק מעמד עד החורף.",
+      "uses": "לא למאכל. אינו ידוע כרעיל, אך הוא קטן וקשה ואין לו ערך קולינרי.",
+      "confusion": "Geastrum triplex גדול יותר, 5–10 ס\"מ כשהוא פתוח, ואונותיו עבות ובשרניות ונסדקות לעיתים קרובות כך ששק הנבגים יושב בתוך צווארון או צלוחית, ובדרך כלל יש לו אזור בהיר יותר סביב הפה. גופי פרי סגורים ומכוסי אדמה עלולים להתבלבל עם פטריות אבקן קטנות כמו Apioperdon pyriforme, אך זו בצורת אגס עם בסיס מוצר, גדלה באשכולות על עץ רקוב ולעולם אינה נבקעת לאונות.",
+      "notes": "הגודל השמור הוא הרוחב בין קצות האונות הפתוחות, 2.5–5 ס\"מ; יש מקורות המציינים גופי פרי עד 3 ס\"מ ואחרים עד 8 ס\"מ. רוב התצפיות באירופה הן בין אוגוסט לנובמבר, עם שיא בספטמבר ובאוקטובר. אינו ידוע כרעיל; יש להתייחס אליו כלא למאכל.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "जंगल की पत्ती-परत में उगने वाला एक छोटा अर्थस्टार कवक। इसकी बाहरी परत 5–8 हल्के रंग की पंखुड़ियों में फटती है, जो नीचे की ओर मुड़कर एक छोटी, बिना डंठल वाली, धूसर-भूरी बीजाणु-थैली को ऊपर उठाती हैं, जिसका मुख झालरदार होता है। यह पर्णपाती और मिश्रित वनों में तथा शंकुधारी वृक्षों के नीचे भी ज़मीन पर समूहों या घेरों में उगता है, अक्सर पुराने ठूँठों के पास। यह यूरोप में व्यापक रूप से फैला है और एशिया तथा अमेरिका में भी मिलता है।",
+      "cap": "टोपी नहीं होती। युवा फलनकाय लगभग गोलाकार कंद होता है जो ज़मीन के नीचे बनता है और जिसकी सतह रुई जैसी होती है, जिस पर मिट्टी चिपकी रहती है। पकने पर बाहरी परत शीर्ष से 5–8 नुकीली पंखुड़ियों में फटती है, जो नीचे की ओर मुड़कर बीजाणु-थैली को पत्ती-परत के ऊपर उठा देती हैं; खुला फलनकाय पंखुड़ियों के सिरों के बीच 2.5–5 सेमी का होता है। पंखुड़ियाँ क्रीम से हल्की धूसर-भूरी, भीतरी ओर चिकनी और नीचे की ओर अक्सर मिट्टी व मलबे से ढकी होती हैं। ये मौसम के अनुसार खुलती-बंद नहीं होतीं और कोई कॉलर नहीं बनातीं।",
+      "hymenium": "उर्वर ऊतक बीजाणु-थैली के भीतर ग्लेबा है। थैली बिना डंठल की, गोल से थोड़ी चपटी, लगभग 1–2 सेमी चौड़ी, कागज़ जैसी, युवावस्था में गेरुआ-क्रीम और बाद में धूसर-भूरी, बारीक रोएँदार से चिकनी होती है। यह एक छोटे शंक्वाकार मुख से खुलती है जो महीन रेशों से घिरा होता है, बाकी थैली से स्पष्ट रूप से अलग नहीं होता और उसमें खाँचे नहीं होते। गिल्स या छिद्र नहीं होते।",
+      "stipe": "डंठल नहीं होता। बीजाणु-थैली सीधे पंखुड़ियों पर टिकी रहती है।",
+      "flesh": "ग्लेबा युवावस्था में सफ़ेद और ठोस होता है, बाद में भूरे, चूर्ण जैसे बीजाणु-पुंज में बदल जाता है। पंखुड़ियाँ पतली और कुछ चमड़े जैसी होती हैं। गंध और स्वाद विशिष्ट नहीं होते।",
+      "sporePrint": "बीजाणु-पुंज भूरा होता है। बीजाणु गोलाकार, 2.4–4 µm, और छोटे मस्सों से ढके होते हैं।",
+      "habitat": "मृतोपजीवी। यह पर्णपाती और मिश्रित वनों में तथा शंकुधारी वृक्षों के नीचे पत्तियों और सुइयों की परत के बीच ज़मीन पर उगता है, अक्सर चूनायुक्त मिट्टी में और चौड़ी पत्ती वाले पेड़ों के ठूँठों के पास, आमतौर पर समूहों या घेरों में। यह अगस्त से नवंबर तक फल देता है, और यूरोप के अधिकांश अभिलेख सितंबर और अक्टूबर के हैं; पुराने फलनकाय सर्दियों तक बने रह सकते हैं।",
+      "uses": "अखाद्य। इसके विषाक्त होने की जानकारी नहीं है, पर यह छोटा और सख़्त होता है और इसका कोई पाक मूल्य नहीं है।",
+      "confusion": "Geastrum triplex बड़ा होता है, खुलने पर 5–10 सेमी, इसकी पंखुड़ियाँ मोटी और गूदेदार होती हैं जो अक्सर ऐसे फटती हैं कि बीजाणु-थैली एक कॉलर या तश्तरी में बैठी रहती है, और इसके मुख के चारों ओर आमतौर पर हल्का क्षेत्र होता है। बंद, मिट्टी से ढके फलनकायों को Apioperdon pyriforme जैसे छोटे पफ़बॉल समझा जा सकता है, पर वह नाशपाती के आकार का होता है, उसका आधार संकरा होता है, वह सड़ती लकड़ी पर गुच्छों में उगता है और कभी पंखुड़ियों में नहीं फटता।",
+      "notes": "दर्ज आकार खुली पंखुड़ियों के सिरों के बीच की चौड़ाई है, 2.5–5 सेमी; कुछ स्रोत फलनकाय को 3 सेमी तक और कुछ 8 सेमी तक बताते हैं। यूरोप के अधिकांश अभिलेख अगस्त से नवंबर के बीच हैं, सितंबर और अक्टूबर में चरम के साथ। इसके विषाक्त होने की जानकारी नहीं है; इसे अखाद्य मानें।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala zvjezdača šumske listinca. Vanjski omotač puca u 5–8 svijetlih krakova koji se savijaju prema dolje i podižu malu, sjedeću, sivosmeđu vrećicu sa sporama s resastim otvorom. Raste u skupinama ili krugovima na tlu u listopadnim i mješovitim šumama te pod četinjačama, često uz stare panjeve. Raširena je u Europi, a nalazi se i u Aziji i Americi.",
+      "cap": "Klobuka nema. Mlado plodno tijelo je približno okrugli gomoljić koji nastaje pod zemljom i ima pamučastu površinu s prilijepljenom zemljom. Kako sazrijeva, vanjski omotač od vrha puca u 5–8 šiljastih krakova koji se savijaju prema dolje i podižu vrećicu sa sporama iznad listinca; rašireno plodno tijelo mjeri preko vrhova krakova 2,5–5 cm. Krakovi su krem do svijetlo sivosmeđi, s unutarnje strane glatki, a odozdo često obloženi zemljom i ostacima listinca. Ne zatvaraju se i ne otvaraju ovisno o vremenu i ne tvore ovratnik.",
+      "hymenium": "Plodno tkivo je gleba unutar vrećice sa sporama. Vrećica je sjedeća, okrugla do blago spljoštena, široka oko 1–2 cm, papirnata, u mladosti okerasto krem, kasnije sivosmeđa, fino pustenasta do glatka. Otvara se malim stožastim otvorom obrubljenim tankim vlakancima, koji nije oštro odvojen od ostatka vrećice i nema brazde. Nema listića ni pora.",
+      "stipe": "Stručka nema. Vrećica sa sporama sjedi izravno na krakovima.",
+      "flesh": "Gleba je u mladosti bijela i čvrsta, a kasnije prelazi u smeđu praškastu masu spora. Krakovi su tanki i pomalo kožasti. Miris i okus nisu izraziti.",
+      "sporePrint": "Masa spora je smeđa. Spore su okrugle, promjera 2,4–4 µm, prekrivene sitnim bradavicama.",
+      "habitat": "Saprotrofna gljiva. Raste na tlu među lišćem i iglicama u listopadnim i mješovitim šumama te pod četinjačama, često na vapnenačkom tlu i uz panjeve listača, obično u skupinama ili krugovima. Plodna tijela javljaju se od kolovoza do studenoga, a većina europskih nalaza je iz rujna i listopada; stara plodna tijela mogu se zadržati do zime.",
+      "uses": "Nejestiva. Nije poznato da je otrovna, ali je mala i žilava te nema kulinarsku vrijednost.",
+      "confusion": "Geastrum triplex je veći, raširena mjeri 5–10 cm, ima debele mesnate krakove koji često ispucaju pa vrećica sa sporama sjedi u ovratniku ili zdjelici, a oko otvora obično ima svjetliju zonu. Neotvorena plodna tijela prekrivena zemljom mogu se zamijeniti s malim puharama kao što je Apioperdon pyriforme, no ta je vrsta kruškolika sa suženom osnovom, raste u busenima na trulom drvu i nikada ne puca u krakove.",
+      "notes": "Pohranjena veličina je širina preko raširenih krakova, 2,5–5 cm; neki izvori navode plodna tijela do 3 cm, a drugi do 8 cm. Većina europskih nalaza je od kolovoza do studenoga, s vrhuncem u rujnu i listopadu. Nije poznato da je otrovna; smatrajte je nejestivom.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis termetű csillaggomba az erdei avarban. Külső burka 5–8 világos karéjra hasad, amelyek lefelé hajlanak, és megemelnek egy kicsi, ülő, szürkésbarna spóratartót, amelynek szája rojtos. Csoportosan vagy körökben nő a talajon lomb- és elegyes erdőkben, valamint fenyők alatt, gyakran öreg tuskók közelében. Európában elterjedt, és Ázsiában, valamint Amerikában is előfordul.",
+      "cap": "Kalapja nincs. A fiatal termőtest nagyjából gömb alakú gumó, amely a föld alatt alakul ki, felszíne vattaszerű, rátapadt talajjal. Éréskor a külső burok a csúcstól 5–8 hegyes karéjra hasad, amelyek lefelé görbülnek, és az avar fölé emelik a spóratartót; a kiterült termőtest a karéjcsúcsok között 2,5–5 cm. A karéjok krémszínűek vagy halvány szürkésbarnák, belső oldalukon simák, alul gyakran talaj- és avardarabkák tapadnak rájuk. Az időjárástól függően nem nyílnak és nem záródnak, és nem képeznek gallért.",
+      "hymenium": "A termő szövet a spóratartó belsejében levő gleba. A spóratartó ülő, kerekded vagy kissé lapított, kb. 1–2 cm széles, papírszerű, fiatalon okkeres krémszínű, később szürkésbarna, finoman nemezes vagy sima. Kis kúpos szájadékkal nyílik, amelyet finom rostok szegélyeznek; a szájadék nem különül el élesen a spóratartó többi részétől, és nem barázdált. Lemezei és pórusai nincsenek.",
+      "stipe": "Tönkje nincs. A spóratartó közvetlenül a karéjokon ül.",
+      "flesh": "A gleba fiatalon fehér és tömör, később barna, porló spóratömeggé alakul. A karéjok vékonyak és kissé bőrszerűek. Szaga és íze nem jellegzetes.",
+      "sporePrint": "A spóratömeg barna. A spórák gömbölyűek, 2,4–4 µm-esek, apró szemölcsökkel borítottak.",
+      "habitat": "Szaprotróf. A talajon nő lomb- és tűavarban, lomb- és elegyes erdőkben, valamint fenyők alatt, gyakran meszes talajon és lombos fák tuskói közelében, többnyire csoportosan vagy körökben. Augusztustól novemberig terem, az európai adatok többsége szeptemberből és októberből származik; az idős termőtestek télig is megmaradhatnak.",
+      "uses": "Nem ehető. Nem ismert, hogy mérgező volna, de kicsi és szívós, és nincs étkezési értéke.",
+      "confusion": "A hármas csillaggomba (Geastrum triplex) nagyobb, kiterülve 5–10 cm, karéjai vastagok és húsosak, gyakran úgy repednek meg, hogy a spóratartó gallérban vagy tányérkában ül, és szája körül rendszerint világosabb udvar van. A még zárt, földdel borított termőtestek összetéveszthetők kis pöfetegekkel, például a körtepöfeteggel (Apioperdon pyriforme), ez azonban körte alakú, keskenyedő aljú, korhadó fán csokrosan nő, és sosem hasad karéjokra.",
+      "notes": "A tárolt méret a kiterült karéjok csúcsai közötti szélesség, 2,5–5 cm; egyes források legfeljebb 3 cm-es, mások akár 8 cm-es termőtestet adnak meg. Az európai adatok többsége augusztus és november közé esik, csúcsuk szeptemberben és októberben van. Nem ismert, hogy mérgező volna; tekintse nem ehetőnek.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Közönséges_csillaggomba",
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "közönséges csillaggomba"
+    },
+    "id": {
+      "description": "Jamur bintang tanah kecil yang tumbuh di serasah daun hutan. Lapisan luarnya merekah menjadi 5–8 lengan berwarna pucat yang melengkung ke bawah dan mengangkat kantong spora kecil tanpa tangkai berwarna cokelat keabu-abuan dengan mulut berjumbai. Jamur ini tumbuh berkelompok atau melingkar di tanah hutan gugur daun dan hutan campuran, juga di bawah pohon konifer, sering di dekat tunggul tua. Jamur ini tersebar luas di Eropa dan juga ditemukan di Asia dan Amerika.",
+      "cap": "Tidak bertudung. Tubuh buah muda berupa umbi kurang lebih bulat yang terbentuk di bawah tanah dan permukaannya seperti kapas dengan tanah yang menempel. Saat matang, lapisan luar merekah dari puncak menjadi 5–8 lengan runcing yang melengkung ke bawah dan mengangkat kantong spora di atas serasah; tubuh buah yang terbuka berukuran 2,5–5 cm di antara ujung-ujung lengan. Lengan berwarna krem hingga cokelat keabu-abuan pucat, halus di sisi dalam, dan bagian bawahnya sering berlapis tanah dan serpihan serasah. Lengan tidak membuka dan menutup mengikuti cuaca dan tidak membentuk kerah.",
+      "hymenium": "Jaringan fertil berupa gleba di dalam kantong spora. Kantong itu tanpa tangkai, bulat hingga agak pipih, lebarnya sekitar 1–2 cm, seperti kertas, krem kekuningan oker saat muda lalu cokelat keabu-abuan, berbulu halus hingga licin. Kantong membuka melalui mulut kecil berbentuk kerucut yang dikelilingi serat halus, tidak berbatas tegas dari bagian kantong lainnya dan tidak beralur. Tidak ada lamela maupun pori.",
+      "stipe": "Tidak bertangkai. Kantong spora duduk langsung di atas lengan.",
+      "flesh": "Gleba putih dan padat saat muda, lalu berubah menjadi massa spora cokelat seperti serbuk. Lengannya tipis dan agak liat seperti kulit. Bau dan rasanya tidak khas.",
+      "sporePrint": "Massa spora berwarna cokelat. Spora bulat, 2,4–4 µm, dan tertutup kutil-kutil kecil.",
+      "habitat": "Saprotrof. Tumbuh di tanah di antara serasah daun dan daun jarum di hutan gugur daun dan hutan campuran serta di bawah pohon konifer, sering di tanah berkapur dan di dekat tunggul pohon berdaun lebar, biasanya berkelompok atau melingkar. Tubuh buah muncul dari Agustus hingga November, dan sebagian besar catatan di Eropa berasal dari September dan Oktober; tubuh buah tua dapat bertahan hingga musim dingin.",
+      "uses": "Tidak dapat dimakan. Jamur ini tidak diketahui beracun, tetapi kecil dan alot sehingga tidak bernilai kuliner.",
+      "confusion": "Geastrum triplex lebih besar, 5–10 cm saat terbuka, dengan lengan tebal dan berdaging yang sering retak sehingga kantong spora duduk di dalam kerah atau piringan, dan biasanya ada zona lebih pucat di sekitar mulutnya. Tubuh buah yang belum terbuka dan tertutup tanah dapat tertukar dengan jamur bola kecil seperti Apioperdon pyriforme, tetapi jamur itu berbentuk buah pir dengan pangkal menyempit, tumbuh bergerombol di kayu lapuk, dan tidak pernah merekah menjadi lengan.",
+      "notes": "Ukuran yang disimpan adalah lebar di antara ujung-ujung lengan yang terbuka, 2,5–5 cm; sebagian sumber menyebut tubuh buah hingga 3 cm dan sebagian lagi hingga 8 cm. Sebagian besar catatan di Eropa berasal dari Agustus hingga November, dengan puncak pada September dan Oktober. Jamur ini tidak diketahui beracun; anggaplah tidak dapat dimakan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo geastro della lettiera dei boschi. L’involucro esterno si apre in 5–8 lacinie chiare che si piegano verso il basso e sollevano un piccolo sacco sporifero sessile, bruno-grigiastro, con un peristoma frangiato. Cresce in gruppi o in cerchi sul terreno dei boschi di latifoglie e misti e anche sotto conifere, spesso vicino a vecchie ceppaie. È diffuso in Europa e si trova anche in Asia e nelle Americhe.",
+      "cap": "Non c’è cappello. Il giovane corpo fruttifero è un bulbo più o meno sferico che si forma sotto terra e ha una superficie cotonosa con terriccio aderente. A maturità l’involucro esterno si apre dall’apice in 5–8 lacinie appuntite che si incurvano verso il basso e sollevano il sacco sporifero sopra la lettiera; aperto, il corpo fruttifero misura 2,5–5 cm da una punta all’altra. Le lacinie sono crema o bruno-grigiastro pallido, lisce sulla faccia interna e spesso incrostate di terra e detriti sotto. Non si aprono né si chiudono secondo il tempo e non formano un colletto.",
+      "hymenium": "Il tessuto fertile è una gleba racchiusa nel sacco sporifero. Il sacco è sessile, rotondeggiante o un po’ appiattito, largo circa 1–2 cm, papiraceo, crema-ocraceo da giovane e poi bruno-grigiastro, finemente feltrato o liscio. Si apre con un piccolo peristoma conico orlato di sottili fibrille, non nettamente delimitato dal resto del sacco e privo di solchi. Non ci sono lamelle né pori.",
+      "stipe": "Non c’è gambo. Il sacco sporifero poggia direttamente sulle lacinie.",
+      "flesh": "La gleba è bianca e soda da giovane e poi diventa una massa sporale bruna e polverosa. Le lacinie sono sottili e un po’ coriacee. Odore e sapore non sono distintivi.",
+      "sporePrint": "La massa sporale è bruna. Le spore sono sferiche, di 2,4–4 µm, e coperte di piccole verruche.",
+      "habitat": "Saprotrofo. Cresce sul terreno tra la lettiera di foglie e aghi nei boschi di latifoglie e misti e sotto conifere, spesso su suolo calcareo e vicino a ceppaie di latifoglie, di solito in gruppi o cerchi. Fruttifica da agosto a novembre, e la maggior parte delle segnalazioni europee è di settembre e ottobre; i vecchi corpi fruttiferi possono persistere fino all’inverno.",
+      "uses": "Non commestibile. Non è noto come velenoso, ma è piccolo e coriaceo e non ha valore culinario.",
+      "confusion": "Geastrum triplex è più grande, 5–10 cm da aperto, con lacinie spesse e carnose che spesso si fessurano in modo che il sacco sporifero resti in un colletto o piattino, e di solito ha una zona più chiara intorno al peristoma. I corpi fruttiferi ancora chiusi e coperti di terra possono essere scambiati per piccole vesce come Apioperdon pyriforme, che però è piriforme con la base ristretta, cresce a cespi su legno marcescente e non si apre mai in lacinie.",
+      "notes": "La misura registrata è la larghezza da una punta all’altra delle lacinie aperte, 2,5–5 cm; alcune fonti indicano corpi fruttiferi fino a 3 cm, altre fino a 8 cm. La maggior parte delle segnalazioni europee cade tra agosto e novembre, con un picco a settembre e ottobre. Non è noto come velenoso; consideratelo non commestibile.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "森の落葉層に生える小型のツチグリ類です。外皮は5–8本の淡色の裂片に割れ、裂片が下へ反り返って、縁が細かい繊維で房状になった口をもつ、柄のない小さな灰褐色の胞子嚢を持ち上げます。落葉広葉樹林や混交林、また針葉樹の下の地上に、群生または輪状に発生し、古い切り株の近くによく見られます。ヨーロッパに広く分布し、アジアや南北アメリカにも見られます。",
+      "cap": "傘はありません。若い子実体は地中でつくられるほぼ球形の塊で、表面は綿毛状で土が付着しています。成熟すると外皮が頂部から5–8本のとがった裂片に割れ、裂片が下へ曲がって胞子嚢を落葉層の上に持ち上げます。開いた子実体は裂片の先端間で2.5–5 cmです。裂片はクリーム色から淡い灰褐色で、内面は平滑、下面にはしばしば土やごみが付着しています。天候によって開閉することはなく、襟は形成しません。",
+      "hymenium": "胞子をつくる組織は胞子嚢内部のグレバです。胞子嚢は無柄で、球形からやや扁平、幅約1–2 cm、紙質で、若いときは黄土色を帯びたクリーム色、のちに灰褐色となり、細かいフェルト状から平滑です。細い繊維に縁どられた小さな円錐形の口で開き、口は胞子嚢のほかの部分とはっきり区切られず、溝もありません。ひだや管孔はありません。",
+      "stipe": "柄はありません。胞子嚢は裂片の上に直接のっています。",
+      "flesh": "グレバは若いときは白く締まっており、のちに褐色の粉状の胞子塊になります。裂片は薄く、やや革質です。においや味に特徴はありません。",
+      "sporePrint": "胞子塊は褐色です。胞子は球形で2.4–4 µm、小さないぼに覆われています。",
+      "habitat": "腐生性です。落葉広葉樹林や混交林、針葉樹の下の地上で、落葉や落ちた針葉の間に発生し、石灰質の土壌や広葉樹の切り株の近くに多く、ふつう群生または輪状に生えます。8月から11月に発生し、ヨーロッパの記録の多くは9月と10月です。古い子実体は冬まで残ることがあります。",
+      "uses": "不食です。毒性は知られていませんが、小さくて硬く、食用としての価値はありません。",
+      "confusion": "エリマキツチグリ（Geastrum triplex）はより大きく、開くと5–10 cmになり、厚く肉質の裂片がしばしば割れて胞子嚢が襟状または皿状の部分にのり、口のまわりにはふつう淡色の部分があります。まだ開いていない土に覆われた子実体は、タヌキノチャブクロ（Apioperdon pyriforme）のような小型のホコリタケ類と間違えられることがありますが、こちらは西洋ナシ形で基部が細く、腐朽した材上に束生し、裂片に割れることはありません。",
+      "notes": "記録したサイズは開いた裂片の先端間の幅で、2.5–5 cmです。子実体を3 cmまでとする資料もあれば、8 cmまでとする資料もあります。ヨーロッパの記録の多くは8月から11月で、9月と10月にピークがあります。毒性は知られていませんが、不食として扱ってください。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "シロツチガキ"
+    },
+    "ko": {
+      "description": "숲의 낙엽층에서 자라는 작은 먼지버섯류입니다. 바깥 껍질이 5–8개의 연한 색 열편으로 갈라지고, 열편이 아래로 젖혀지며 대가 없는 작은 회갈색 포자낭을 들어 올리는데, 포자낭의 입구는 술 모양으로 섬세하게 가장자리가 갈라져 있습니다. 낙엽수림과 혼효림, 그리고 침엽수 아래의 땅 위에 무리 지어 또는 고리 모양으로 나며, 오래된 그루터기 근처에서 흔히 보입니다. 유럽에 널리 분포하며 아시아와 아메리카에서도 발견됩니다.",
+      "cap": "갓이 없습니다. 어린 자실체는 땅속에서 만들어지는 거의 둥근 덩이로, 표면은 솜털 모양이고 흙이 붙어 있습니다. 성숙하면 바깥 껍질이 꼭대기에서부터 5–8개의 뾰족한 열편으로 갈라지고, 열편이 아래로 휘어 포자낭을 낙엽층 위로 들어 올립니다. 펼쳐진 자실체는 열편 끝 사이가 2.5–5 cm입니다. 열편은 크림색에서 연한 회갈색이고, 안쪽 면은 매끄러우며 아랫면에는 흔히 흙과 부스러기가 붙어 있습니다. 날씨에 따라 열리거나 닫히지 않으며 깃을 만들지 않습니다.",
+      "hymenium": "포자를 만드는 조직은 포자낭 안의 기본체입니다. 포자낭은 대가 없고, 둥근형에서 약간 납작하며, 폭은 약 1–2 cm이고 종이질입니다. 어릴 때는 황토빛 크림색이고 나중에 회갈색이 되며, 미세한 펠트 모양에서 매끄러운 표면을 가집니다. 가는 섬유로 둘러싸인 작은 원뿔형 입구로 열리는데, 입구는 포자낭의 나머지 부분과 뚜렷하게 구분되지 않고 홈이 없습니다. 주름살이나 관공은 없습니다.",
+      "stipe": "대가 없습니다. 포자낭은 열편 위에 바로 놓여 있습니다.",
+      "flesh": "기본체는 어릴 때 희고 단단하며, 나중에 갈색의 가루 같은 포자 덩어리로 변합니다. 열편은 얇고 약간 가죽질입니다. 냄새와 맛은 특별하지 않습니다.",
+      "sporePrint": "포자 덩어리는 갈색입니다. 포자는 구형이고 2.4–4 µm이며, 작은 사마귀 모양 돌기로 덮여 있습니다.",
+      "habitat": "부생성입니다. 낙엽수림과 혼효림, 침엽수 아래의 땅 위에서 낙엽과 침엽 사이에 나며, 석회질 토양과 활엽수 그루터기 근처에 많고, 보통 무리 지어 또는 고리 모양으로 납니다. 8월부터 11월까지 발생하며 유럽 기록의 대부분은 9월과 10월입니다. 오래된 자실체는 겨울까지 남아 있기도 합니다.",
+      "uses": "식용 부적합입니다. 독성은 알려져 있지 않지만, 작고 질겨서 식용 가치가 없습니다.",
+      "confusion": "Geastrum triplex는 더 크며 펼치면 5–10 cm이고, 두껍고 살이 많은 열편이 자주 갈라져 포자낭이 깃이나 접시 모양 부분 위에 놓이며, 입구 주위에 보통 더 연한 부분이 있습니다. 아직 열리지 않고 흙에 덮인 자실체는 좀말불버섯(Apioperdon pyriforme) 같은 작은 말불버섯류와 혼동될 수 있지만, 이 종은 서양배 모양에 밑동이 좁고, 썩은 나무 위에 다발로 나며, 열편으로 갈라지는 일이 없습니다.",
+      "notes": "기록된 크기는 펼쳐진 열편 끝 사이의 폭으로 2.5–5 cm입니다. 자실체를 3 cm까지로 보는 자료도 있고 8 cm까지로 보는 자료도 있습니다. 유럽 기록의 대부분은 8월부터 11월 사이이며 9월과 10월에 가장 많습니다. 독성은 알려져 있지 않으며, 식용 부적합으로 다루십시오.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "테두리방귀버섯"
+    },
+    "lt": {
+      "description": "Nedidelis žvaigždinis grybas, augantis miško lapų paklotėje. Išorinis apvalkalas suskyla į 5–8 šviesias skiautes, kurios atsilenkia žemyn ir iškelia mažą, bekotį, pilkšvai rudą sporų maišelį su kutuota anga. Auga grupėmis arba ratais ant žemės lapuočių ir mišriuose miškuose, taip pat po spygliuočiais, dažnai prie senų kelmų. Plačiai paplitęs Europoje, aptinkamas ir Azijoje bei Amerikoje.",
+      "cap": "Kepurėlės nėra. Jaunas vaisiakūnis yra maždaug rutuliškas gumbas, kuris susiformuoja po žeme ir turi vatišką paviršių su prilipusiu dirvožemiu. Bręsdamas išorinis apvalkalas nuo viršūnės suskyla į 5–8 smailias skiautes, kurios išlinksta žemyn ir iškelia sporų maišelį virš paklotės; išsiskleidęs vaisiakūnis tarp skiaučių galų yra 2,5–5 cm skersmens. Skiautės kreminės ar blyškiai pilkšvai rudos, vidinėje pusėje lygios, o apačioje dažnai aplipusios žemėmis ir paklotės nuolaužomis. Jos neatsiveria ir neužsiveria priklausomai nuo oro ir nesudaro apykaklės.",
+      "hymenium": "Vaisingasis audinys yra gleba sporų maišelio viduje. Maišelis bekotis, apvalus ar šiek tiek suplotas, apie 1–2 cm skersmens, popieriškas, jaunas ochriškai kreminis, vėliau pilkšvai rudas, smulkiai veltiniškas ar lygus. Atsiveria maža kūgiška anga, apvesta plonomis gijelėmis, kuri nėra ryškiai atskirta nuo likusio maišelio ir neturi vagelių. Lakštelių ir porų nėra.",
+      "stipe": "Koto nėra. Sporų maišelis sėdi tiesiai ant skiaučių.",
+      "flesh": "Gleba jauna balta ir tvirta, vėliau virsta ruda, dulkančia sporų mase. Skiautės plonos ir kiek odiškos. Kvapas ir skonis neišsiskiria.",
+      "sporePrint": "Sporų masė ruda. Sporos rutuliškos, 2,4–4 µm skersmens, padengtos smulkiomis karpelėmis.",
+      "habitat": "Saprotrofinis grybas. Auga ant žemės lapų ir spyglių paklotėje lapuočių ir mišriuose miškuose bei po spygliuočiais, dažnai kalkingame dirvožemyje ir prie lapuočių kelmų, paprastai grupėmis arba ratais. Vaisiakūniai auga nuo rugpjūčio iki lapkričio, dauguma Europos radinių – rugsėjo ir spalio mėnesiais; seni vaisiakūniai gali išlikti iki žiemos.",
+      "uses": "Nevalgomas. Nežinoma, kad būtų nuodingas, tačiau jis mažas ir kietas, todėl neturi kulinarinės vertės.",
+      "confusion": "Didysis žvaigždulis (Geastrum triplex) didesnis, išsiskleidęs 5–10 cm, jo skiautės storos ir mėsingos, dažnai sutrūkinėja taip, kad sporų maišelis sėdi apykaklėje ar lėkštelėje, o aplink angą paprastai būna šviesesnė zona. Neatsivėrusius, žemėmis padengtus vaisiakūnius galima supainioti su mažais pumpotaukšliais, pavyzdžiui, kriaušiniu pumpotaukšliu (Apioperdon pyriforme), tačiau jis kriaušės formos su susiaurėjusiu pagrindu, auga kuokštais ant pūvančios medienos ir niekada nesuskyla į skiautes.",
+      "notes": "Įrašytas dydis yra plotis tarp išsiskleidusių skiaučių galų, 2,5–5 cm; kai kurie šaltiniai nurodo vaisiakūnius iki 3 cm, kiti – iki 8 cm. Dauguma Europos radinių yra nuo rugpjūčio iki lapkričio, daugiausia rugsėjį ir spalį. Nežinoma, kad būtų nuodingas; laikykite jį nevalgomu.",
+      "names": [
+        "tuščiaviduris žvaigždulis"
+      ],
+      "sourceUrls": [
+        "https://www.catalogueoflife.org/data/taxon/3FG8N",
+        "https://lt.wikipedia.org/wiki/Tuščiaviduris_žvaigždulis"
+      ],
+      "label": "tuščiaviduris žvaigždinas"
+    },
+    "lv": {
+      "description": "Neliela zemeszvaigzne meža lapu nobirās. Ārējais apvalks pārplīst 5–8 gaišās daivās, kas noliecas uz leju un paceļ nelielu, bezkātiņa, pelēkbrūnu sporu maisiņu ar bārkstainu atveri. Aug grupās vai lokos uz zemes lapu koku un jauktos mežos, arī zem skujkokiem, bieži pie veciem celmiem. Plaši izplatīta Eiropā, sastopama arī Āzijā un Amerikā.",
+      "cap": "Cepurītes nav. Jaunais augļķermenis ir apmēram lodveida bumbulis, kas veidojas zem zemes, un tā virsma ir vatei līdzīga ar pielipušu augsni. Nobriestot ārējais apvalks no virsotnes pārplīst 5–8 smailās daivās, kas izliecas uz leju un paceļ sporu maisiņu virs nobirām; atvērts augļķermenis starp daivu galiem ir 2,5–5 cm plats. Daivas ir krēmkrāsas līdz bāli pelēkbrūnas, iekšpusē gludas, bet apakšpusē bieži klātas ar augsni un nobiru daļiņām. Tās neatveras un neaizveras atkarībā no laika apstākļiem un neveido apkakli.",
+      "hymenium": "Auglīgie audi ir gleba sporu maisiņa iekšpusē. Maisiņš ir bezkātiņa, apaļš līdz nedaudz saplacināts, apmēram 1–2 cm plats, papīrveida, jauns okerkrēmkrāsas, vēlāk pelēkbrūns, smalki filcains līdz gluds. Tas atveras ar nelielu koniskas formas atveri, ko ietver smalkas šķiedras; atvere nav asi norobežota no pārējā maisiņa un tai nav rievu. Lapiņu un poru nav.",
+      "stipe": "Kātiņa nav. Sporu maisiņš sēž tieši uz daivām.",
+      "flesh": "Gleba jaunībā ir balta un stingra, vēlāk pārvēršas brūnā, putekļainā sporu masā. Daivas ir plānas un nedaudz ādainas. Smarža un garša nav izteiktas.",
+      "sporePrint": "Sporu masa ir brūna. Sporas ir lodveida, 2,4–4 µm, klātas ar sīkām kārpiņām.",
+      "habitat": "Saprotrofs. Aug uz zemes lapu un skuju nobirās lapu koku un jauktos mežos un zem skujkokiem, bieži kaļķainā augsnē un pie lapu koku celmiem, parasti grupās vai lokos. Augļķermeņi veidojas no augusta līdz novembrim, un lielākā daļa atradņu Eiropā ir septembrī un oktobrī; veci augļķermeņi var saglabāties līdz ziemai.",
+      "uses": "Neēdama. Nav zināms, ka tā būtu indīga, taču tā ir maza un cieta, un tai nav kulinārās vērtības.",
+      "confusion": "Biezstaru zemeszvaigzne (Geastrum triplex) ir lielāka, atvērta 5–10 cm, ar biezām, gaļīgām daivām, kas bieži saplaisā tā, ka sporu maisiņš sēž apkaklē vai apakštasītē, un ap atveri tai parasti ir gaišāka zona. Neatvērušos, ar augsni klātos augļķermeņus var sajaukt ar maziem pūpēžiem, piemēram, bumbieru pūpēdi (Apioperdon pyriforme), taču tas ir bumbierveida ar sašaurinātu pamatni, aug ceros uz trūdošas koksnes un nekad nepārplīst daivās.",
+      "notes": "Saglabātais izmērs ir platums starp atvērto daivu galiem, 2,5–5 cm; daži avoti min augļķermeņus līdz 3 cm, citi līdz 8 cm. Lielākā daļa atradņu Eiropā ir no augusta līdz novembrim, ar maksimumu septembrī un oktobrī. Nav zināms, ka tā būtu indīga; uzskatiet to par neēdamu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.latvijasdaba.lv/senes/geastrum-sessile-sow-pouz/",
+        "https://lv.wikipedia.org/wiki/Skropstainā_zemeszvaigzne"
+      ],
+      "label": "skropstainā zemeszvaigzne"
+    },
+    "nl": {
+      "description": "Een kleine aardster van bladstrooisel in bossen. De buitenste wand scheurt open in 5–8 lichte slippen die naar beneden buigen en een klein, ongesteeld, grijsbruin sporenzakje met een gewimperde mond optillen. Hij groeit in groepjes of kringen op de grond in loof- en gemengde bossen en ook onder naaldbomen, vaak bij oude stronken. Hij is wijdverbreid in Europa en komt ook voor in Azië en Amerika.",
+      "cap": "Er is geen hoed. Het jonge vruchtlichaam is een ongeveer bolvormige knol die zich onder de grond vormt en een watachtig oppervlak met aanklevende aarde heeft. Bij het rijpen scheurt de buitenste wand vanaf de top open in 5–8 puntige slippen die naar beneden krommen en het sporenzakje boven het strooisel uittillen; uitgespreid meet het vruchtlichaam 2,5–5 cm over de slippunten. De slippen zijn crème tot bleek grijsbruin, aan de binnenzijde glad en aan de onderzijde vaak bedekt met aarde en strooiselresten. Ze gaan niet open en dicht met het weer en vormen geen kraag.",
+      "hymenium": "Het vruchtbare weefsel is een gleba in het sporenzakje. Het zakje is ongesteeld, rond tot iets afgeplat, ongeveer 1–2 cm breed, papierachtig, jong okercrème en later grijsbruin, fijn viltig tot glad. Het opent met een kleine, kegelvormige mond die door fijne vezels wordt omzoomd, niet scherp van de rest van het zakje is afgegrensd en geen groeven heeft. Er zijn geen plaatjes en geen poriën.",
+      "stipe": "Er is geen steel. Het sporenzakje zit direct op de slippen.",
+      "flesh": "De gleba is jong wit en stevig en wordt later een bruine, poederige sporenmassa. De slippen zijn dun en wat leerachtig. Geur en smaak zijn niet opvallend.",
+      "sporePrint": "De sporenmassa is bruin. De sporen zijn bolvormig, 2,4–4 µm, en bezet met kleine wratjes.",
+      "habitat": "Saprotroof. Hij groeit op de grond tussen blad- en naaldstrooisel in loof- en gemengde bossen en onder naaldbomen, vaak op kalkrijke bodem en bij stronken van loofbomen, meestal in groepjes of kringen. Hij vormt vruchtlichamen van augustus tot november; de meeste Europese waarnemingen vallen in september en oktober, en oude vruchtlichamen kunnen tot in de winter blijven staan.",
+      "uses": "Niet eetbaar. Hij staat niet bekend als giftig, maar is klein en taai en heeft geen culinaire waarde.",
+      "confusion": "De gekraagde aardster (Geastrum triplex) is groter, uitgespreid 5–10 cm, en heeft dikke, vlezige slippen die vaak zo scheuren dat het sporenzakje in een kraag of schoteltje zit, en meestal een lichtere zone rond de mond. Ongeopende, met aarde bedekte vruchtlichamen kunnen worden verward met kleine stuifzwammen zoals de peervormige stuifzwam (Apioperdon pyriforme), maar die is peervormig met een versmalde voet, groeit in bundels op rottend hout en scheurt nooit in slippen open.",
+      "notes": "De opgeslagen maat is de breedte over de uitgespreide slippen, 2,5–5 cm; sommige bronnen noemen vruchtlichamen tot 3 cm, andere tot 8 cm. De meeste Europese waarnemingen vallen tussen augustus en november, met een piek in september en oktober. Hij staat niet bekend als giftig; beschouw hem als niet eetbaar.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nederlandsesoorten.nl",
+        "https://www.gbif.org/species/2554355",
+        "https://nl.wikipedia.org/wiki/Gewimperde_aardster"
+      ],
+      "label": "gewimperde aardster"
+    },
+    "no": {
+      "description": "En liten jordstjerne i skogens løvstrø. Ytterveggen sprekker opp i 5–8 lyse fliker som bøyer seg nedover og løfter en liten, ustilket, gråbrun sporesekk med frynset munning. Den vokser i grupper eller ringer på bakken i løv- og blandingsskog og også under bartrær, ofte nær gamle stubber. Den er utbredt i Europa og finnes også i Asia og Amerika.",
+      "cap": "Det er ingen hatt. Den unge fruktkroppen er en omtrent kuleformet knoll som dannes under jorda og har en bomullsaktig overflate med vedheftende jord. Når den modnes, sprekker ytterveggen fra toppen opp i 5–8 spisse fliker som krummer seg nedover og løfter sporesekken over strøet; utbredt måler fruktkroppen 2,5–5 cm over flikspissene. Flikene er kremfargede til blekt gråbrune, glatte på innsiden og på undersiden ofte dekket av jord og strørester. De åpner og lukker seg ikke etter været og danner ingen krage.",
+      "hymenium": "Det fertile vevet er en gleba inne i sporesekken. Sekken er sittende, rund til litt flattrykt, omtrent 1–2 cm bred, papiraktig, som ung okerkremfarget og senere gråbrun, fint filtet til glatt. Den åpner seg gjennom en liten, kjegleformet munning kantet av fine fibrer, som ikke er skarpt avgrenset fra resten av sekken og mangler furer. Det er verken skiver eller porer.",
+      "stipe": "Det er ingen stilk. Sporesekken sitter direkte på flikene.",
+      "flesh": "Glebaen er som ung hvit og fast og blir senere en brun, pulveraktig sporemasse. Flikene er tynne og noe læraktige. Lukt og smak er ikke særpreget.",
+      "sporePrint": "Sporemassen er brun. Sporene er kuleformede, 2,4–4 µm, og dekket av små vorter.",
+      "habitat": "Saprotrof. Den vokser på bakken blant løv- og barstrø i løv- og blandingsskog og under bartrær, ofte på kalkrik jord og nær stubber av løvtrær, vanligvis i grupper eller ringer. Den danner fruktkropper fra august til november, og de fleste europeiske funnene er fra september og oktober; gamle fruktkropper kan stå til langt ut på vinteren.",
+      "uses": "Ikke matsopp. Den er ikke kjent som giftig, men den er liten og seig og har ingen kulinarisk verdi.",
+      "confusion": "Prestejordstjerne (Geastrum triplex) er større, 5–10 cm utbredt, med tykke, kjøttfulle fliker som ofte sprekker slik at sporesekken sitter i en krage eller skål, og den har oftest en lysere sone rundt munningen. Uåpnede, jorddekte fruktkropper kan forveksles med små røyksopper som pærerøyksopp (Apioperdon pyriforme), men den er pæreformet med innsnevret basis, vokser i knipper på råtnende ved og sprekker aldri opp i fliker.",
+      "notes": "Den lagrede størrelsen er bredden over de utbredte flikene, 2,5–5 cm; noen kilder oppgir fruktkropper opptil 3 cm, andre opptil 8 cm. De fleste europeiske funnene ligger mellom august og november, med en topp i september og oktober. Den er ikke kjent som giftig; regn den som ikke matsopp.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2554355"
+      ],
+      "label": "brun jordstjerne"
+    },
+    "pl": {
+      "description": "Niewielki gwiazdosz leśnej ściółki. Zewnętrzna okrywa pęka na 5–8 jasnych ramion, które wyginają się w dół i unoszą mały, siedzący, szarobrązowy worek zarodnikowy z frędzlowatym ujściem. Rośnie w grupach lub kręgach na ziemi w lasach liściastych i mieszanych, także pod drzewami iglastymi, często w pobliżu starych pniaków. Jest szeroko rozprzestrzeniony w Europie, występuje też w Azji i w obu Amerykach.",
+      "cap": "Kapelusza brak. Młody owocnik jest mniej więcej kulistą bulwką, która powstaje pod ziemią i ma watowatą powierzchnię z przylegającą glebą. W miarę dojrzewania zewnętrzna okrywa pęka od szczytu na 5–8 zaostrzonych ramion, które wyginają się w dół i unoszą worek zarodnikowy ponad ściółkę; rozpostarty owocnik ma 2,5–5 cm średnicy mierzonej przez końce ramion. Ramiona są kremowe do jasnoszarobrązowych, gładkie od wewnątrz, a od spodu często oblepione ziemią i resztkami ściółki. Nie zamykają się i nie otwierają zależnie od pogody i nie tworzą kołnierza.",
+      "hymenium": "Tkanką płodną jest gleba wewnątrz worka zarodnikowego. Worek jest siedzący, kulisty do lekko spłaszczonego, ma około 1–2 cm średnicy, jest papierowaty, za młodu ochrowokremowy, później szarobrązowy, delikatnie omszony do gładkiego. Otwiera się małym, stożkowatym ujściem otoczonym cienkimi włókienkami, które nie jest ostro odgraniczone od reszty worka i nie ma bruzd. Nie ma blaszek ani rurek.",
+      "stipe": "Trzonu brak. Worek zarodnikowy osadzony jest bezpośrednio na ramionach.",
+      "flesh": "Gleba jest za młodu biała i zwarta, później zmienia się w brązową, pylistą masę zarodników. Ramiona są cienkie i nieco skórzaste. Zapach i smak niewyraźne.",
+      "sporePrint": "Masa zarodników jest brązowa. Zarodniki są kuliste, o średnicy 2,4–4 µm, pokryte drobnymi brodawkami.",
+      "habitat": "Grzyb saprotroficzny. Rośnie na ziemi wśród ściółki liściastej i iglastej w lasach liściastych i mieszanych oraz pod drzewami iglastymi, często na glebach wapiennych i w pobliżu pniaków drzew liściastych, zwykle w grupach lub kręgach. Owocniki pojawiają się od sierpnia do listopada, a większość europejskich notowań przypada na wrzesień i październik; stare owocniki mogą przetrwać do zimy.",
+      "uses": "Niejadalny. Nie jest znany jako trujący, ale jest mały i twardy i nie ma wartości kulinarnej.",
+      "confusion": "Gwiazdosz potrójny (Geastrum triplex) jest większy, po rozpostarciu ma 5–10 cm, ma grube, mięsiste ramiona, które często pękają tak, że worek zarodnikowy spoczywa w kołnierzu lub miseczce, a wokół ujścia zwykle ma jaśniejszą strefę. Nierozwinięte, pokryte ziemią owocniki można pomylić z małymi purchawkami, takimi jak lignopurchawka gruszkowata (Apioperdon pyriforme), która jest jednak gruszkowata ze zwężoną podstawą, rośnie w kępkach na butwiejącym drewnie i nigdy nie pęka na ramiona.",
+      "notes": "Zapisany rozmiar to średnica mierzona przez rozpostarte ramiona, 2,5–5 cm; niektóre źródła podają owocniki do 3 cm, inne do 8 cm. Większość europejskich notowań przypada na okres od sierpnia do listopada, ze szczytem we wrześniu i październiku. Nie jest znany jako trujący; należy go traktować jako niejadalny.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Gwiazdosz_frędzelkowany",
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "gwiazdosz frędzelkowany"
+    },
+    "pt": {
+      "description": "Uma pequena estrela-da-terra da folhada dos bosques. O invólucro externo abre-se em 5–8 lacínias claras que se dobram para baixo e erguem um pequeno saco esporífero séssil, castanho-acinzentado, com uma abertura franjada. Cresce em grupos ou em círculos no solo de bosques caducifólios e mistos e também sob coníferas, muitas vezes junto a cepos velhos. Está amplamente distribuída na Europa e ocorre também na Ásia e nas Américas.",
+      "cap": "Não há chapéu. O corpo frutífero jovem é um bolbo mais ou menos esférico que se forma debaixo da terra e tem uma superfície algodonosa com terra aderente. Ao amadurecer, o invólucro externo abre-se a partir do topo em 5–8 lacínias pontiagudas que se curvam para baixo e elevam o saco esporífero acima da folhada; aberto, o corpo frutífero mede 2,5–5 cm de ponta a ponta. As lacínias são creme a castanho-acinzentado-pálidas, lisas na face interna e muitas vezes cobertas de terra e detritos por baixo. Não abrem nem fecham conforme o tempo e não formam colar.",
+      "hymenium": "O tecido fértil é uma gleba dentro do saco esporífero. O saco é séssil, arredondado a ligeiramente achatado, com cerca de 1–2 cm de largura, papiráceo, creme-ocráceo quando jovem e depois castanho-acinzentado, finamente aveludado a liso. Abre-se por uma pequena abertura cónica orlada de fibrilhas finas, que não está nitidamente delimitada do resto do saco e não tem sulcos. Não tem lâminas nem poros.",
+      "stipe": "Não há estipe. O saco esporífero assenta diretamente sobre as lacínias.",
+      "flesh": "A gleba é branca e firme quando jovem e depois transforma-se numa massa de esporos castanha e pulverulenta. As lacínias são finas e algo coriáceas. O cheiro e o sabor não são distintivos.",
+      "sporePrint": "A massa de esporos é castanha. Os esporos são esféricos, com 2,4–4 µm, e cobertos de pequenas verrugas.",
+      "habitat": "Saprotrófica. Cresce no solo entre a folhada e a caruma de bosques caducifólios e mistos e sob coníferas, muitas vezes em solos calcários e junto a cepos de folhosas, geralmente em grupos ou círculos. Frutifica de agosto a novembro, e a maioria dos registos europeus é de setembro e outubro; os corpos frutíferos velhos podem persistir até ao inverno.",
+      "uses": "Não comestível. Não é conhecida como venenosa, mas é pequena e rija e não tem valor culinário.",
+      "confusion": "Geastrum triplex é maior, com 5–10 cm quando aberto, e tem lacínias grossas e carnudas que muitas vezes estalam, de modo que o saco esporífero fica assente num colar ou pires, e costuma ter uma zona mais clara em volta da abertura. Os corpos frutíferos ainda fechados e cobertos de terra podem ser confundidos com pequenas bufas-de-lobo como Apioperdon pyriforme, mas esta tem forma de pera com a base estreitada, cresce em tufos sobre madeira apodrecida e nunca se abre em lacínias.",
+      "notes": "O tamanho registado é a largura de ponta a ponta das lacínias abertas, 2,5–5 cm; algumas fontes indicam corpos frutíferos até 3 cm e outras até 8 cm. A maioria dos registos europeus situa-se entre agosto e novembro, com um pico em setembro e outubro. Não é conhecida como venenosa; considere-a não comestível.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O mică stea a pământului din litiera pădurilor. Învelișul exterior se desface în 5–8 lobi deschiși la culoare, care se îndoaie în jos și ridică un mic sac sporifer sesil, brun-cenușiu, cu o deschidere franjurată. Crește în grupuri sau în cercuri pe solul pădurilor de foioase și mixte, precum și sub conifere, adesea lângă cioate vechi. Este răspândită în Europa și se găsește și în Asia și în America.",
+      "cap": "Nu are pălărie. Corpul fructifer tânăr este un bulb aproximativ sferic, care se formează sub pământ și are o suprafață vătuită cu pământ aderent. La maturitate, învelișul exterior se desface de la vârf în 5–8 lobi ascuțiți, care se curbează în jos și ridică sacul sporifer deasupra litierei; desfăcut, corpul fructifer măsoară 2,5–5 cm de la un vârf la altul. Lobii sunt crem până la brun-cenușiu pal, netezi pe fața interioară și adesea încrustați cu pământ și resturi pe dedesubt. Nu se deschid și nu se închid în funcție de vreme și nu formează guler.",
+      "hymenium": "Țesutul fertil este o glebă închisă în sacul sporifer. Sacul este sesil, rotunjit până la ușor turtit, lat de circa 1–2 cm, papiraceu, crem-ocru când este tânăr și apoi brun-cenușiu, fin pâslos până la neted. Se deschide printr-o mică deschidere conică mărginită de fibrile fine, care nu este net delimitată de restul sacului și nu are șanțuri. Nu are lamele și nici pori.",
+      "stipe": "Nu are picior. Sacul sporifer stă direct pe lobi.",
+      "flesh": "Gleba este albă și fermă când este tânără, apoi devine o masă sporală brună și pulverulentă. Lobii sunt subțiri și oarecum pieloși. Mirosul și gustul nu sunt caracteristice.",
+      "sporePrint": "Masa sporală este brună. Sporii sunt sferici, de 2,4–4 µm, acoperiți cu negi mărunți.",
+      "habitat": "Saprotrofă. Crește pe sol, printre frunze și ace căzute, în pădurile de foioase și mixte și sub conifere, adesea pe soluri calcaroase și lângă cioatele foioaselor, de obicei în grupuri sau cercuri. Fructifică din august până în noiembrie, iar cele mai multe semnalări europene sunt din septembrie și octombrie; corpurile fructifere vechi pot rezista până iarna.",
+      "uses": "Necomestibilă. Nu este cunoscută ca otrăvitoare, dar este mică și tare și nu are valoare culinară.",
+      "confusion": "Geastrum triplex este mai mare, 5–10 cm când este desfăcut, cu lobi groși și cărnoși care adesea crapă astfel încât sacul sporifer stă într-un guler sau o farfurioară, și are de obicei o zonă mai deschisă în jurul deschiderii. Corpurile fructifere încă închise și acoperite cu pământ pot fi confundate cu mici pufaie precum Apioperdon pyriforme, care însă are formă de pară cu baza îngustată, crește în tufe pe lemn putrezit și nu se desface niciodată în lobi.",
+      "notes": "Mărimea înregistrată este lățimea de la un vârf la altul al lobilor desfăcuți, 2,5–5 cm; unele surse dau corpuri fructifere de până la 3 cm, altele de până la 8 cm. Cele mai multe semnalări europene sunt între august și noiembrie, cu un vârf în septembrie și octombrie. Nu este cunoscută ca otrăvitoare; considerați-o necomestibilă.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой звездовик лесной листовой подстилки. Наружная оболочка разрывается на 5–8 светлых лопастей, которые отгибаются вниз и приподнимают маленький сидячий серовато-коричневый споровый мешочек с бахромчатым устьем. Растёт группами или кольцами на земле в лиственных и смешанных лесах, а также под хвойными деревьями, часто возле старых пней. Широко распространён в Европе, встречается также в Азии и Америке.",
+      "cap": "Шляпки нет. Молодое плодовое тело — примерно шаровидный клубенёк, который образуется под землёй и имеет ватообразную поверхность с приставшей почвой. При созревании наружная оболочка разрывается от верхушки на 5–8 заострённых лопастей, которые загибаются вниз и поднимают споровый мешочек над подстилкой; раскрытое плодовое тело имеет 2,5–5 см в поперечнике между концами лопастей. Лопасти кремовые до бледно-серовато-коричневых, с внутренней стороны гладкие, снизу часто покрыты почвой и растительным мусором. Они не раскрываются и не закрываются в зависимости от погоды и не образуют воротничка.",
+      "hymenium": "Плодущая ткань — глеба внутри спорового мешочка. Мешочек сидячий, округлый или слегка приплюснутый, около 1–2 см в поперечнике, бумагообразный, в молодости охристо-кремовый, позже серовато-коричневый, тонковойлочный или гладкий. Он открывается небольшим коническим устьем, окаймлённым тонкими волоконцами, которое не отграничено резко от остальной части мешочка и не имеет бороздок. Пластинок и пор нет.",
+      "stipe": "Ножки нет. Споровый мешочек сидит прямо на лопастях.",
+      "flesh": "Глеба в молодости белая и плотная, позже превращается в коричневую порошащую споровую массу. Лопасти тонкие и несколько кожистые. Запах и вкус невыразительные.",
+      "sporePrint": "Споровая масса коричневая. Споры шаровидные, 2,4–4 мкм, покрыты мелкими бородавками.",
+      "habitat": "Сапротроф. Растёт на земле среди листового и хвойного опада в лиственных и смешанных лесах и под хвойными деревьями, часто на известковых почвах и возле пней лиственных деревьев, обычно группами или кольцами. Плодоносит с августа по ноябрь, большинство находок в Европе приходится на сентябрь и октябрь; старые плодовые тела могут сохраняться до зимы.",
+      "uses": "Несъедобный. Ядовитым не считается, но он мелкий и жёсткий и не имеет пищевой ценности.",
+      "confusion": "Звездовик тройной (Geastrum triplex) крупнее, в раскрытом виде 5–10 см, с толстыми мясистыми лопастями, которые часто растрескиваются так, что споровый мешочек сидит в воротничке или блюдце, и обычно со светлой зоной вокруг устья. Нераскрытые, покрытые почвой плодовые тела можно спутать с мелкими дождевиками, например с дождевиком грушевидным (Apioperdon pyriforme), но он грушевидный с суженным основанием, растёт пучками на гниющей древесине и никогда не разрывается на лопасти.",
+      "notes": "Указанный размер — ширина между концами раскрытых лопастей, 2,5–5 см; по одним данным плодовые тела бывают до 3 см, по другим — до 8 см. Большинство находок в Европе приходится на период с августа по ноябрь, с пиком в сентябре и октябре. Ядовитым не считается; относитесь к нему как к несъедобному.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/Звездовик_бахромчатый",
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "звездовик бахромчатый"
+    },
+    "sk": {
+      "description": "Drobná hviezdovka lesnej opadanky. Vonkajší obal sa roztrhne na 5–8 svetlých cípov, ktoré sa ohnú nadol a nadvihnú malý prisadnutý sivohnedý výtrusný vak so strapkatým ústím. Rastie v skupinách alebo v kruhoch na zemi v listnatých a zmiešaných lesoch aj pod ihličnanmi, často pri starých pňoch. Je rozšírená v Európe a vyskytuje sa aj v Ázii a v Amerike.",
+      "cap": "Klobúk chýba. Mladá plodnica je približne guľovitá hľuzka, ktorá vzniká pod zemou a má vatovitý povrch s prilepenou pôdou. Pri dozrievaní sa jej vonkajší obal od vrcholu roztrhne na 5–8 špicatých cípov, ktoré sa ohnú nadol a vyzdvihnú výtrusný vak nad opadanku; rozložená plodnica meria cez konce cípov 2,5–5 cm. Cípy sú krémové až svetlo sivohnedé, na vnútornej strane hladké a zospodu často obalené pôdou a zvyškami opadanky. Za sucha ani za vlhka sa nezatvárajú a netvoria golier.",
+      "hymenium": "Plodné pletivo je gleba vo vnútri výtrusného vaku. Vak je prisadnutý, guľovitý až mierne sploštený, asi 1–2 cm široký, papierovitý, za mladi okrovokrémový, neskôr sivohnedý, jemne plstnatý až hladký. Otvára sa malým kužeľovitým ústím lemovaným jemnými vláknami, ktoré nie je ostro ohraničené od zvyšku vaku a nemá ryhy. Lupene ani rúrky nemá.",
+      "stipe": "Hlúbik chýba. Výtrusný vak sedí priamo na cípoch.",
+      "flesh": "Gleba je za mladi biela a pevná, neskôr sa mení na hnedú práškovitú výtrusnú hmotu. Cípy sú tenké a trochu kožovité. Vôňa ani chuť nie sú výrazné.",
+      "sporePrint": "Výtrusná hmota je hnedá. Výtrusy sú guľovité, 2,4–4 µm v priemere, pokryté drobnými bradavkami.",
+      "habitat": "Saprotrofná huba. Rastie na zemi v listovej a ihličnatej opadanke v listnatých a zmiešaných lesoch aj pod ihličnanmi, často na vápenatých pôdach a pri pňoch listnáčov, zvyčajne v skupinách alebo v kruhoch. Plodnice tvorí od augusta do novembra, väčšina európskych nálezov pripadá na september a október; staré plodnice môžu vydržať až do zimy.",
+      "uses": "Nejedlá. Nie je známe, že by bola jedovatá, ale je malá a tuhá a nemá kulinársku hodnotu.",
+      "confusion": "Hviezdovka trojitá (Geastrum triplex) je väčšia, v rozloženom stave 5–10 cm, má hrubé mäsité cípy, ktoré často popraskajú, takže výtrusný vak sedí v golieri alebo miske, a okolo ústia máva svetlejší dvorec. Neotvorené plodnice pokryté pôdou možno zameniť s malými prášnicami, ako je prášnica hruškovitá (Apioperdon pyriforme), tá je však hruškovitá so zúženou bázou, rastie v trsoch na tlejúcom dreve a nikdy sa neroztrhne na cípy.",
+      "notes": "Uložená veľkosť je šírka cez rozložené cípy, 2,5–5 cm; niektoré údaje uvádzajú plodnice do 3 cm, iné až do 8 cm. Väčšina európskych nálezov pripadá na august až november s vrcholom v septembri a októbri. Nie je známe, že by bola jedovatá; považujte ju za nejedlú.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=925193",
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "hviezdovka strapkatá"
+    },
+    "sl": {
+      "description": "Majhna zvezdica listnega opada v gozdovih. Zunanja ovojnica se razpoči v 5–8 svetlih krakov, ki se upognejo navzdol in dvignejo majhen, sedeč, sivorjav trosni mešiček z resastim ustjem. Raste v skupinah ali kolobarjih na tleh v listnatih in mešanih gozdovih ter pod iglavci, pogosto ob starih štorih. Razširjena je po Evropi, najdemo pa jo tudi v Aziji in Ameriki.",
+      "cap": "Klobuka ni. Mlad trosnjak je približno kroglast gomolj, ki nastane pod zemljo in ima bombažasto površino s prilepljeno prstjo. Ko dozoreva, se zunanja ovojnica od vrha razpoči v 5–8 koničastih krakov, ki se upognejo navzdol in dvignejo trosni mešiček nad opad; razprt trosnjak meri čez konice krakov 2,5–5 cm. Kraki so smetanasti do svetlo sivorjavi, na notranji strani gladki, spodaj pa pogosto obloženi s prstjo in ostanki opada. Glede na vreme se ne zapirajo in ne odpirajo ter ne tvorijo ovratnika.",
+      "hymenium": "Plodno tkivo je gleba v trosnem mešičku. Mešiček je sedeč, kroglast do rahlo sploščen, širok približno 1–2 cm, papirnat, v mladosti okrasto smetanast, pozneje sivorjav, drobno puhast do gladek. Odpre se z majhnim stožčastim ustjem, obrobljenim s tankimi vlakni, ki ni ostro ločeno od preostalega mešička in nima brazd. Lističev in cevk nima.",
+      "stipe": "Beta ni. Trosni mešiček sedi neposredno na krakih.",
+      "flesh": "Gleba je v mladosti bela in čvrsta, pozneje se spremeni v rjavo prašnato trosno maso. Kraki so tanki in nekoliko usnjati. Vonj in okus nista izrazita.",
+      "sporePrint": "Trosna masa je rjava. Trosi so kroglasti, premera 2,4–4 µm, pokriti z drobnimi bradavicami.",
+      "habitat": "Saprotrofna gliva. Raste na tleh med listnim in iglastim opadom v listnatih in mešanih gozdovih ter pod iglavci, pogosto na apnenčastih tleh in ob štorih listavcev, navadno v skupinah ali kolobarjih. Trosnjaki se pojavljajo od avgusta do novembra, večina evropskih najdb pa je iz septembra in oktobra; stari trosnjaki lahko zdržijo do zime.",
+      "uses": "Neužitna. Ni znano, da bi bila strupena, vendar je majhna in žilava ter nima kulinarične vrednosti.",
+      "confusion": "Ovratniška zvezdica (Geastrum triplex) je večja, razprta meri 5–10 cm, ima debele mesnate krake, ki pogosto razpokajo, tako da trosni mešiček sedi v ovratniku ali skledici, okoli ustja pa ima navadno svetlejši kolobar. Neodprte, s prstjo pokrite trosnjake lahko zamenjamo z majhnimi prašnicami, kot je hruškasta prašničarka (Apioperdon pyriforme), ki pa je hruškaste oblike z zoženim dnom, raste v šopih na trhlem lesu in se nikoli ne razpoči v krake.",
+      "notes": "Shranjena velikost je širina čez razprte krake, 2,5–5 cm; nekateri viri navajajo trosnjake do 3 cm, drugi do 8 cm. Večina evropskih najdb je od avgusta do novembra, z vrhom septembra in oktobra. Ni znano, da bi bila strupena; obravnavajte jo kot neužitno.",
+      "names": [
+        "resičasta zvezdica"
+      ],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Resičasta_zvezdica",
+        "https://www.catalogueoflife.org/data/taxon/3FG8N"
+      ],
+      "label": "resasta zvezdica"
+    },
+    "sr": {
+      "description": "Мала земљана звезда шумске стеље. Спољашњи омотач пуца у 5–8 светлих кракова који се савијају надоле и подижу малу, седећу, сивомрку врећицу са спорама с ресастим отвором. Расте у групама или круговима на тлу у листопадним и мешовитим шумама и под четинарима, често поред старих пањева. Распрострањена је у Европи, а налази се и у Азији и Америци.",
+      "cap": "Шешира нема. Младо плодно тело је приближно округла кртолица која настаје под земљом и има памучасту површину са прилепљеном земљом. Како сазрева, спољашњи омотач од врха пуца у 5–8 шиљатих кракова који се савијају надоле и подижу врећицу са спорама изнад стеље; раширено плодно тело мери преко врхова кракова 2,5–5 cm. Краци су крем до светло сивомрки, са унутрашње стране глатки, а одоздо често обложени земљом и остацима стеље. Не затварају се и не отварају у зависности од времена и не граде оковратник.",
+      "hymenium": "Плодно ткиво је глеба унутар врећице са спорама. Врећица је седећа, округла до благо спљоштена, широка око 1–2 cm, папираста, у младости окер-крем, касније сивомрка, фино паперјаста до глатка. Отвара се малим купастим отвором обрубљеним танким влакнима, који није оштро одвојен од остатка врећице и нема бразде. Нема листиће ни поре.",
+      "stipe": "Дршке нема. Врећица са спорама седи директно на крацима.",
+      "flesh": "Глеба је у младости бела и чврста, а касније прелази у мрку прашкасту масу спора. Краци су танки и помало кожасти. Мирис и укус нису изражени.",
+      "sporePrint": "Маса спора је мрка. Споре су округле, пречника 2,4–4 µm, прекривене ситним брадавицама.",
+      "habitat": "Сапротрофна гљива. Расте на тлу међу лишћем и иглицама у листопадним и мешовитим шумама и под четинарима, често на кречњачком тлу и поред пањева лишћара, обично у групама или круговима. Плодна тела јављају се од августа до новембра, а већина европских налаза је из септембра и октобра; стара плодна тела могу да се задрже до зиме.",
+      "uses": "Нејестива. Није познато да је отровна, али је мала и жилава и нема кулинарску вредност.",
+      "confusion": "Geastrum triplex је већа, раширена мери 5–10 cm, има дебеле меснате краке који често испуцају, па врећица са спорама седи у оковратнику или зделици, а око отвора обично има светлију зону. Неотворена плодна тела прекривена земљом могу се заменити с малим пухарама као што је крушкаста пухара (Apioperdon pyriforme), али она је крушколика са суженом основом, расте у бусеновима на трулом дрвету и никада не пуца у краке.",
+      "notes": "Сачувана величина је ширина преко раширених кракова, 2,5–5 cm; неки извори наводе плодна тела до 3 cm, а други до 8 cm. Већина европских налаза је од августа до новембра, с врхунцем у септембру и октобру. Није познато да је отровна; сматрајте је нејестивом.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten jordstjärna i skogens lövförna. Ytterväggen spricker upp i 5–8 ljusa flikar som böjer sig nedåt och lyfter en liten, oskaftad, gråbrun sporsäck med fransig mynning. Den växer i grupper eller ringar på marken i löv- och blandskog och även under barrträd, ofta nära gamla stubbar. Den är spridd i Europa och finns också i Asien och Amerika.",
+      "cap": "Hatt saknas. Den unga fruktkroppen är en ungefär klotrund knöl som bildas under marken och har en bomullsartad yta med vidhäftande jord. När den mognar spricker ytterväggen från toppen upp i 5–8 spetsiga flikar som kröker sig nedåt och lyfter sporsäcken över förnan; utbredd mäter fruktkroppen 2,5–5 cm över flikspetsarna. Flikarna är gräddvita till blekt gråbruna, släta på insidan och på undersidan ofta täckta av jord och förnarester. De öppnar och sluter sig inte efter vädret och bildar ingen krage.",
+      "hymenium": "Den fertila vävnaden är en gleba inuti sporsäcken. Säcken är oskaftad, rund till något tillplattad, omkring 1–2 cm bred, papperstunn, som ung ockragräddfärgad och senare gråbrun, fint filtad till slät. Den öppnar sig genom en liten, konisk mynning kantad av fina fibrer, som inte är skarpt avgränsad från resten av säcken och saknar fåror. Skivor och porer saknas.",
+      "stipe": "Fot saknas. Sporsäcken sitter direkt på flikarna.",
+      "flesh": "Gleban är som ung vit och fast och blir senare en brun, pulvrig spormassa. Flikarna är tunna och något läderartade. Lukt och smak är inte utmärkande.",
+      "sporePrint": "Spormassan är brun. Sporerna är klotrunda, 2,4–4 µm, och täckta av små vårtor.",
+      "habitat": "Saprotrof. Den växer på marken bland löv- och barrförna i löv- och blandskog och under barrträd, ofta på kalkrik mark och nära stubbar av lövträd, vanligen i grupper eller ringar. Fruktkropparna kommer från augusti till november, och de flesta europeiska fynden görs i september och oktober; gamla fruktkroppar kan stå kvar in i vintern.",
+      "uses": "Oätlig. Den är inte känd som giftig, men den är liten och seg och saknar kulinariskt värde.",
+      "confusion": "Kragjordstjärna (Geastrum triplex) är större, 5–10 cm utbredd, med tjocka, köttiga flikar som ofta spricker så att sporsäcken sitter i en krage eller skål, och den har oftast en ljusare zon runt mynningen. Oöppnade, jordtäckta fruktkroppar kan förväxlas med små röksvampar som gyttrad röksvamp (Apioperdon pyriforme), men den är päronformad med avsmalnande bas, växer i tuvor på murken ved och spricker aldrig upp i flikar.",
+      "notes": "Den sparade storleken är bredden över de utbredda flikarna, 2,5–5 cm; vissa källor anger fruktkroppar upp till 3 cm, andra upp till 8 cm. De flesta europeiska fynden görs mellan augusti och november, med en topp i september och oktober. Den är inte känd som giftig; betrakta den som oätlig.",
+      "names": [
+        "fransad jordstjärna"
+      ],
+      "sourceUrls": [
+        "https://artfakta.se",
+        "https://sv.wikipedia.org/wiki/Fransig_jordstjärna"
+      ],
+      "label": "fransig jordstjärna"
+    },
+    "tr": {
+      "description": "Orman yaprak döküntüsünde yetişen küçük bir toprak yıldızı. Dış zarı 5–8 açık renkli dilime ayrılır; bu dilimler aşağı doğru kıvrılarak sapsız, grimsi kahverengi, saçaklı ağızlı küçük bir spor kesesini yukarı kaldırır. Yaprak döken ve karışık ormanlarda, ayrıca kozalaklı ağaçların altında, toprak üzerinde gruplar veya halkalar hâlinde, çoğu zaman eski kütüklerin yakınında yetişir. Avrupa'da yaygındır, Asya ve Amerika'da da bulunur.",
+      "cap": "Şapka yoktur. Genç meyve gövdesi toprağın altında oluşan, kabaca küresel, pamuksu yüzeyli ve üzerine toprak yapışmış bir yumrudur. Olgunlaşırken dış zar tepeden başlayarak 5–8 sivri dilime ayrılır; dilimler aşağı kıvrılarak spor kesesini döküntünün üzerine kaldırır; açılmış meyve gövdesi dilim uçları arasında 2,5–5 cm'dir. Dilimler krem ila soluk grimsi kahverengidir, iç yüzleri düzdür, alt yüzleri ise çoğu zaman toprak ve döküntü parçalarıyla kaplıdır. Havaya göre açılıp kapanmazlar ve yaka oluşturmazlar.",
+      "hymenium": "Verimli doku, spor kesesinin içindeki glebadır. Kese sapsız, yuvarlak ila hafifçe basık, yaklaşık 1–2 cm genişliğinde, kâğıt gibi, gençken okr-krem, sonra grimsi kahverengi, ince keçemsi ila düzdür. İnce liflerle çevrili, kesenin geri kalanından keskin biçimde ayrılmayan ve oluk taşımayan küçük konik bir ağızla açılır. Lamel ve gözenek yoktur.",
+      "stipe": "Sap yoktur. Spor kesesi doğrudan dilimlerin üzerinde oturur.",
+      "flesh": "Gleba gençken beyaz ve sıkıdır, sonra kahverengi, toz hâlinde bir spor kütlesine dönüşür. Dilimler ince ve biraz derimsidir. Kokusu ve tadı belirgin değildir.",
+      "sporePrint": "Spor kütlesi kahverengidir. Sporlar küresel, 2,4–4 µm boyunda ve küçük siğillerle kaplıdır.",
+      "habitat": "Saprotrof. Yaprak döken ve karışık ormanlarda ve kozalaklı ağaçların altında, yaprak ve iğne yaprak döküntüsü arasında toprakta, çoğu zaman kireçli topraklarda ve geniş yapraklı ağaç kütüklerinin yakınında, genellikle gruplar veya halkalar hâlinde yetişir. Ağustostan kasıma kadar meyve verir; Avrupa kayıtlarının çoğu eylül ve ekim aylarındandır; yaşlı meyve gövdeleri kışa kadar kalabilir.",
+      "uses": "Yenmez. Zehirli olduğu bilinmez, ancak küçük ve serttir ve mutfakta değeri yoktur.",
+      "confusion": "Geastrum triplex daha büyüktür, açıldığında 5–10 cm'dir; kalın, etli dilimleri çoğu zaman çatlar ve spor kesesi bir yaka ya da tabakçık içinde oturur; ağzının çevresinde genellikle daha açık renkli bir bölge bulunur. Henüz açılmamış, toprakla kaplı meyve gövdeleri Apioperdon pyriforme gibi küçük toz mantarlarıyla karıştırılabilir; ancak bu tür armut biçimli ve tabanı daralmış olup çürümüş odun üzerinde demetler hâlinde yetişir ve hiçbir zaman dilimlere ayrılmaz.",
+      "notes": "Kaydedilen boyut, açılmış dilimlerin uçları arasındaki genişliktir, 2,5–5 cm; bazı kaynaklar meyve gövdelerini en fazla 3 cm, bazıları ise 8 cm'ye kadar verir. Avrupa kayıtlarının çoğu ağustos ile kasım arasındadır ve eylül ile ekimde zirve yapar. Zehirli olduğu bilinmez; yenmez kabul edin.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий зірковик лісової листової підстилки. Зовнішня оболонка розривається на 5–8 світлих лопатей, які відгинаються донизу й піднімають маленький сидячий сірувато-коричневий споровий мішечок із торочкуватим вічком. Росте групами або кільцями на землі в листяних і мішаних лісах, а також під хвойними деревами, часто біля старих пнів. Широко поширений у Європі, трапляється також в Азії та Америці.",
+      "cap": "Шапинки немає. Молоде плодове тіло — приблизно кулясте бульбоподібне утворення, що формується під землею і має ватоподібну поверхню з прилиплим ґрунтом. Під час дозрівання зовнішня оболонка розривається від верхівки на 5–8 загострених лопатей, які загинаються донизу й піднімають споровий мішечок над підстилкою; розкрите плодове тіло має 2,5–5 см у поперечнику між кінцями лопатей. Лопаті кремові до блідо-сірувато-коричневих, із внутрішнього боку гладенькі, а знизу часто вкриті ґрунтом і рослинними рештками. Вони не розкриваються й не закриваються залежно від погоди і не утворюють комірця.",
+      "hymenium": "Спороносна тканина — глеба всередині спорового мішечка. Мішечок сидячий, округлий або трохи сплюснутий, близько 1–2 см у поперечнику, паперовидний, змолоду охристо-кремовий, пізніше сірувато-коричневий, тонкоповстистий або гладенький. Він відкривається невеликим конічним вічком, облямованим тонкими волоконцями, яке не відмежоване різко від решти мішечка і не має борозенок. Пластинок і пор немає.",
+      "stipe": "Ніжки немає. Споровий мішечок сидить безпосередньо на лопатях.",
+      "flesh": "Глеба змолоду біла й щільна, пізніше перетворюється на коричневу порошисту спорову масу. Лопаті тонкі й дещо шкірясті. Запах і смак невиразні.",
+      "sporePrint": "Спорова маса коричнева. Спори кулясті, 2,4–4 мкм, укриті дрібними бородавками.",
+      "habitat": "Сапротроф. Росте на землі серед листового та хвойного опаду в листяних і мішаних лісах та під хвойними деревами, часто на вапнякових ґрунтах і біля пнів листяних дерев, зазвичай групами або кільцями. Плодоносить із серпня по листопад, більшість знахідок у Європі припадає на вересень і жовтень; старі плодові тіла можуть зберігатися до зими.",
+      "uses": "Неїстівний. Отруйним не вважається, але він дрібний і жорсткий і не має харчової цінності.",
+      "confusion": "Зірковик потрійний (Geastrum triplex) більший, у розкритому стані 5–10 см, із товстими м'ясистими лопатями, які часто розтріскуються так, що споровий мішечок сидить у комірці чи блюдці, і зазвичай зі світлішою зоною навколо вічка. Нерозкриті, вкриті ґрунтом плодові тіла можна сплутати з дрібними дощовиками, наприклад із дощовиком грушоподібним (Apioperdon pyriforme), але він грушоподібний зі звуженою основою, росте пучками на гнилій деревині й ніколи не розривається на лопаті.",
+      "notes": "Зазначений розмір — ширина між кінцями розкритих лопатей, 2,5–5 см; за одними даними плодові тіла бувають до 3 см, за іншими — до 8 см. Більшість знахідок у Європі припадає на період із серпня по листопад, із піком у вересні та жовтні. Отруйним не вважається; вважайте його неїстівним.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種生於森林落葉層的小型地星。外包被裂成5–8片淡色裂片，裂片向下反捲，托起一個無柄、灰褐色的小孢囊，孢囊口緣呈細纖毛狀。成群或呈環狀生於闊葉林、混交林及針葉樹下的地上，常靠近老樹樁。在歐洲分布廣泛，亞洲和美洲也有發現。",
+      "cap": "無菌蓋。幼嫩子實體是在地下形成、近球形的塊狀體，表面棉毛狀並附著泥土。成熟時外包被自頂部裂成5–8片尖裂片，裂片向下彎曲，將孢囊抬至落葉層之上；展開後的子實體在裂片尖端之間寬2.5–5 cm。裂片乳白色至淡灰褐色，內面平滑，下面常黏附泥土和碎屑。裂片不隨天氣開合，也不形成領圈。",
+      "hymenium": "可育組織是孢囊內的產孢體。孢囊無柄，圓形至稍扁，寬約1–2 cm，紙質，幼時赭乳白色，後變灰褐色，表面細絨狀至平滑。孢囊以一個小圓錐形的口開裂，口緣有細纖毛，與孢囊其餘部分界線不明顯，也沒有溝紋。沒有菌褶或菌管孔。",
+      "stipe": "無菌柄。孢囊直接坐落在裂片上。",
+      "flesh": "產孢體幼時白色而緊實，後來變成褐色粉狀的孢子團。裂片薄，略呈革質。氣味和味道不明顯。",
+      "sporePrint": "孢子團褐色。孢子球形，2.4–4 µm，表面有小疣。",
+      "habitat": "腐生性。生於闊葉林、混交林及針葉樹下地上的落葉和針葉之間，常見於石灰質土壤和闊葉樹樹樁附近，通常成群或呈環狀生長。8月至11月發生，歐洲的紀錄大多在9月和10月；老的子實體可殘留至冬季。",
+      "uses": "不可食。未知有毒，但體小而堅韌，沒有食用價值。",
+      "confusion": "Geastrum triplex較大，展開後5–10 cm，裂片厚而肉質，常開裂使孢囊坐落在領圈或淺盤中，孢囊口周圍通常有較淡的區域。尚未開裂、覆蓋泥土的子實體可能被誤認為小型馬勃，例如Apioperdon pyriforme，但後者呈梨形、基部收窄，在腐木上叢生，從不裂成裂片。",
+      "notes": "記錄的大小是展開裂片尖端之間的寬度，2.5–5 cm；有些資料記載子實體最大3 cm，也有記載可達8 cm。歐洲的紀錄大多在8月至11月之間，以9月和10月最多。未知有毒；請視為不可食。",
+      "names": [],
+      "sourceUrls": [
+        "https://taicol.tw/taxon/t0035803"
+      ],
+      "label": "毛嘴地星"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Lycoperdon sessile",
+      "author": "Sowerby",
+      "year": 1809,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Geastrum sessile",
+      "author": "Pouzar",
+      "year": 1971,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Geastrum tunicatum",
+      "author": "Vittad.",
+      "year": 1842,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 309,
+  "citation": "Syst. mycol. (Lundae) 3(1): 16 (1829)"
 }
 ];

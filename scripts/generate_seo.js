@@ -23,6 +23,10 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BUILD = path.join(ROOT, 'build');
 const INDEXED = LANGS.map((item) => item.code);
 
+export function langTag(code) {
+  return String(code || 'en').replace(/_/g, '-');
+}
+
 function languageOf(code) {
   return LANGS.find((item) => item.code === code) || LANGS.find((item) => item.code === 'en');
 }
@@ -70,14 +74,14 @@ function langsFor(parts) {
   return INDEXED;
 }
 
-function hreflangTags(parts, langs) {
+export function hreflangTags(parts, langs) {
   const codes = langs && langs.length ? langs : INDEXED;
   const fallback = codes.indexOf('en') >= 0 ? 'en' : codes[0];
   return codes
     .map(
       (lang) =>
         '<link rel="alternate" hreflang="' +
-        lang +
+        langTag(lang) +
         '" href="' +
         escapeHtml(pageUrl(lang, parts)) +
         '">'
@@ -99,7 +103,7 @@ function stripSeo(html) {
     .replace(/<div id="app"><\/div><noscript>[\s\S]*?<\/noscript>/g, '<div id="app"></div>');
 }
 
-function inject(template, opts) {
+export function inject(template, opts) {
   const title = escapeHtml(opts.title);
   const description = escapeHtml(String(opts.description || '').slice(0, 240));
   const url = escapeHtml(opts.url);
@@ -107,7 +111,7 @@ function inject(template, opts) {
   const language = languageOf(lang);
   let html = template.replace(
     /<html lang="[^"]*"(?: dir="[^"]*")?>/,
-    '<html lang="' + lang + '" dir="' + language.dir + '">'
+    '<html lang="' + langTag(lang) + '" dir="' + language.dir + '">'
   );
   const parts = opts.parts || [];
   if (parts[0] === 'mushroom' && parts.length > 1) {
@@ -234,7 +238,7 @@ function main() {
             alternateName: route.jsonLd.alternateName || undefined,
             description,
             taxonRank: route.jsonLd.rank,
-            inLanguage: lang,
+            inLanguage: langTag(lang),
             url,
             image: image || undefined,
             parentTaxon: route.jsonLd.parent

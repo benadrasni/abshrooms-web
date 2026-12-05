@@ -443,6 +443,26 @@ test('lookalikes link a species that is in the book', () => {
   const slovak = viewModel({ lang: 'sk', view: 'mushroom', key: 'Boletus reticulatus', search: '' });
   const skPara = lookalikesParagraph(slovak.html, COPY.sk.lookalikes);
   assert.match(skPara, /href="\/sk\/mushroom\/Boletus%20edulis\/"/);
+
+  // Infraspecific synonyms (var., f., subsp., *) must not claim their parent binomial.
+  const luteus = viewModel({ lang: 'en', view: 'mushroom', key: 'Suillus luteus', search: '' });
+  const slippery = lookalikesParagraph(luteus.html, 'Lookalikes');
+  assert.match(slippery, /Gomphidius glutinosus/);
+  assert.equal(slippery.includes('Gomphidius glutinosus</bdi>'), false);
+
+  const polygramma = viewModel({ lang: 'en', view: 'mushroom', key: 'Mycena polygramma', search: '' });
+  const grooved = lookalikesParagraph(polygramma.html, 'Lookalikes');
+  assert.match(grooved, /Mycena galericulata/);
+  assert.equal(grooved.includes('Mycena galericulata</bdi>'), false);
+
+  const cokeri = viewModel({ lang: 'en', view: 'mushroom', key: 'Amanita cokeri', search: '' });
+  const coker = lookalikesParagraph(cokeri.html, 'Lookalikes');
+  assert.match(coker, /Amanita solitaria/);
+  assert.equal(coker.includes('Amanita solitaria</bdi>'), false);
+
+  const lepideus = viewModel({ lang: 'en', view: 'mushroom', key: 'Neolentinus lepideus', search: '' });
+  const train = lookalikesParagraph(lepideus.html, 'Lookalikes');
+  assert.match(train, /href="\/mushroom\/Cerioporus%20squamosus\/"><bdi dir="ltr">Polyporus squamosus<\/bdi>/);
 });
 
 test('a species page has Seen in the wild and store badges', () => {
@@ -493,7 +513,9 @@ test('store badges sit where the flower site puts them', () => {
     }
     const flowerPlay = 'https://play.google.com/store/apps/details?id=sk.ab.herbs';
     const flowerApple = 'https://apps.apple.com/us/app/whats-that-flower/id1449982118';
-    const flowerIdentify = `https://whatsthatflower.com${language.code === 'en' ? '' : '/' + language.code}/identify/`;
+    const flowerPrefix = language.code === 'en' ? '' : '/' + (language.code === 'zh_CN' ? 'zh-hans' : language.code);
+    const flowerHome = `https://whatsthatflower.com${flowerPrefix}/`;
+    const flowerIdentify = `${flowerHome}identify/`;
     for (const page of [home, about]) {
       const band = page.html.slice(page.html.indexOf('class="band identify-band"'));
       assert.ok(band.indexOf(esc(copy.appInApp)) < band.indexOf(esc(copy.plantInApp)), `${language.code} order`);
@@ -502,6 +524,7 @@ test('store badges sit where the flower site puts them', () => {
       assert.ok(band.indexOf(play) < band.indexOf(flowerPlay), `${language.code} stores`);
       assert.ok(band.includes(flowerApple), `${language.code} apple`);
       assert.ok(band.includes(flowerIdentify), `${language.code} flower web`);
+      assert.ok(page.html.includes(`href="${flowerHome}"`), `${language.code} flower home`);
       assert.ok(band.includes('data-sister="1"'), `${language.code} sister stores`);
     }
     assert.equal(identify.html.includes('sk.ab.herbs'), false, `${language.code} identify`);

@@ -117,6 +117,8 @@ var PLAY_URL = "https://play.google.com/store/apps/details?id=sk.ab.shrooms";
 var APP_STORE_URL = "https://apps.apple.com/us/app/whats-that-mushroom/id6826707489";
 var APP_PRIVACY = "https://storage.googleapis.com/abshrooms-resources/misc/PrivacyPolicyofWhatsthatmushroom.htm";
 
+var FLOWER_LANG = { zh_CN: "zh-hans" };
+
 function flowerUrl(lang) {
   var wanted = String(lang || "").toLowerCase();
   var i;
@@ -124,7 +126,7 @@ function flowerUrl(lang) {
     var code = LANGS[i].code;
     if (code.toLowerCase() !== wanted) continue;
     if (code === "en") return FLOWER_ORIGIN + "/";
-    return FLOWER_ORIGIN + "/" + code + "/";
+    return FLOWER_ORIGIN + "/" + (FLOWER_LANG[code] || code) + "/";
   }
   return FLOWER_ORIGIN + "/";
 }
@@ -1176,6 +1178,19 @@ function section(label, text) {
 
 var lookalikeAccepted = null;
 var lookalikeSynonyms = null;
+var INFRASPECIFIC_AFTER = /^\s+(?:var\.|subsp\.|ssp\.|f\.|forma|subvar\.|subf\.|nothovar\.|nothosubsp\.|stat\.|race|proles|[*α-ω])(?:\s|$)/;
+
+function synonymBinomial(synonym) {
+  if (synonym && typeof synonym === "object") {
+    var objMatch = String(synonym.name || "").trim().match(/^([A-Z][A-Za-z-]{2,}) ([a-z][a-z-]{2,})$/);
+    return objMatch ? (objMatch[1] + " " + objMatch[2]).toLowerCase() : null;
+  }
+  var line = String(synonym == null ? "" : synonym).trim();
+  var match = line.match(/^([A-Z][A-Za-z-]{2,}) ([a-z][a-z-]{2,})\b/);
+  if (!match) return null;
+  if (INFRASPECIFIC_AFTER.test(line.slice(match[0].length))) return null;
+  return (match[1] + " " + match[2]).toLowerCase();
+}
 
 function ensureLookalikes() {
   if (lookalikeAccepted) return;
@@ -1183,11 +1198,11 @@ function ensureLookalikes() {
   lookalikeSynonyms = {};
   CATALOG.forEach(function (species) {
     lookalikeAccepted[species.name.toLowerCase()] = species;
+  });
+  CATALOG.forEach(function (species) {
     (species.synonyms || []).forEach(function (citation) {
-      var match = synonymLine(citation).match(/^([A-Z][A-Za-z-]{2,}) ([a-z][a-z-]{2,})\b/);
-      if (!match) return;
-      var key = (match[1] + " " + match[2]).toLowerCase();
-      if (lookalikeAccepted[key]) return;
+      var key = synonymBinomial(citation);
+      if (!key || lookalikeAccepted[key]) return;
       var owners = lookalikeSynonyms[key];
       if (!owners) {
         lookalikeSynonyms[key] = [species];
@@ -1885,7 +1900,7 @@ function pageImage(model) {
 
 function setMeta(model, lang, pathname) {
   document.title = model.title;
-  document.documentElement.lang = lang;
+  document.documentElement.lang = String(lang || "en").replace(/_/g, "-");
   document.documentElement.dir = languageOf(lang).dir;
   var desc = String(model.description || "").slice(0, 240);
   var tag = document.querySelector('meta[name="description"]');

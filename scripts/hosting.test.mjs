@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import test from 'node:test';
-import { jsonLdScript, renderNotFound, sitemapXml } from './generate_seo.js';
+import { hreflangTags, inject, jsonLdScript, langTag, renderNotFound, sitemapXml } from './generate_seo.js';
 import { COPY, viewModel } from '../catalog.js';
 
 const TEMPLATE = `<!DOCTYPE html>
@@ -117,4 +117,61 @@ test('the content security policy allows json-ld, list styles, and self-hosted f
   assert.equal(fs.existsSync(new URL('../public/fonts/source-sans-3-v20-roman-cyrillic.woff2', import.meta.url)), true);
   assert.equal(fs.existsSync(new URL('../public/fonts/fraunces-v38-roman-latin.woff2', import.meta.url)), true);
   assert.doesNotMatch(css, /fonts\.googleapis\.com|fonts\.gstatic\.com/);
+});
+
+test('Simplified Chinese uses BCP 47 zh-CN in html lang, hreflang, and json-ld', () => {
+  assert.equal(langTag('zh_CN'), 'zh-CN');
+  assert.equal(langTag('en'), 'en');
+  assert.equal(langTag('zh'), 'zh');
+  const tags = hreflangTags(['mushroom', 'Boletus edulis'], ['en', 'zh_CN', 'zh']);
+  assert.ok(
+    tags.includes(
+      '<link rel="alternate" hreflang="zh-CN" href="https://whatsthatmushroom.app/zh_CN/mushroom/Boletus%20edulis/">'
+    )
+  );
+  assert.equal(tags.some((tag) => tag.includes('hreflang="zh_CN"')), false);
+
+  const shell = inject(TEMPLATE, {
+    lang: 'zh_CN',
+    parts: ['mushroom', 'Boletus edulis'],
+    langs: ['en', 'zh_CN'],
+    url: 'https://whatsthatmushroom.app/zh_CN/mushroom/Boletus%20edulis/',
+    title: 'Boletus edulis — 那朵蘑菇是什么？',
+    description: 'A large ectomycorrhizal mushroom.',
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'Taxon',
+      name: 'Boletus edulis',
+      inLanguage: langTag('zh_CN'),
+    },
+  });
+  assert.match(shell, /<html lang="zh-CN" dir="ltr">/);
+  assert.match(shell, /hreflang="zh-CN" href="https:\/\/whatsthatmushroom\.app\/zh_CN\/mushroom\/Boletus%20edulis\/"/);
+  assert.match(shell, /"inLanguage":"zh-CN"/);
+  assert.match(shell, /property="og:locale" content="zh_CN"/);
+  assert.equal(shell.includes('lang="zh_CN"'), false);
+  assert.equal(shell.includes('hreflang="zh_CN"'), false);
+  assert.equal(shell.includes('"inLanguage":"zh_CN"'), false);
+});
+
+test('web manifest is linked and declares related apps for install detection', () => {
+  const html = fs.readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  assert.match(html, /<link rel="manifest" href="\/manifest\.webmanifest">/);
+  const manifest = JSON.parse(
+    fs.readFileSync(new URL('../public/manifest.webmanifest', import.meta.url), 'utf8')
+  );
+  assert.equal(Array.isArray(manifest.related_applications), true);
+  assert.ok(
+    manifest.related_applications.some((app) => app.platform === 'play' && app.id === 'sk.ab.shrooms')
+  );
+  assert.ok(
+    manifest.related_applications.some((app) => app.platform === 'itunes' && app.id === '6826707489')
+  );
+  const hosting = JSON.parse(fs.readFileSync(new URL('../firebase.json', import.meta.url), 'utf8')).hosting;
+  const manifestHeader = hosting.headers.find((group) => group.source === '/manifest.webmanifest');
+  assert.ok(manifestHeader);
+  assert.equal(
+    manifestHeader.headers.find((header) => header.key === 'Content-Type')?.value,
+    'application/manifest+json'
+  );
 });
