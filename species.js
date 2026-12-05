@@ -304903,5 +304903,2864 @@ export const CATALOG = [
     "replaces": "Grok Imagine plate published 2026-12-04 as ID 304 (contentHash 04c2c4ee); @1600 SHA-256 16e3a569f56180da032ec10bbb46c47635d02e3a4b2b99f219ef9ea10b958832, @400 SHA-256 aae52b11df03ea0815b5b961a82b2e0c0ce090ed1ed92c94931b1327ccd10611, live generations 1600=1796389989648710 and 400=1796389990070481. Previous source kept as /workspace/jobs/Morchella_semilibera/plate_source/Morchella_semilibera_grok_imagine.jpg (sha256 3bdc604e95cceae9d495cae65ff4f066b450e87cdecd20a6d03537b2c18c1bd6).",
     "requestedBy": "Adrian, t262u (replace plate for Morchella semilibera with ~/Downloads/Morchella semilibera.jpeg)"
   }
+},
+{
+  "name": "Peziza vesiculosa",
+  "author": "Bull.",
+  "family": "Pezizaceae",
+  "genus": "Peziza",
+  "order": "Pezizales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Ascomycota",
+    "Pezizomycotina",
+    "Pezizomycetes",
+    "Pezizomycetidae",
+    "Pezizales",
+    "Pezizaceae",
+    "Peziza"
+  ],
+  "summary": [
+    "Pezizales",
+    "Pezizaceae",
+    "Peziza"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "yellow",
+    "white"
+  ],
+  "capFrom": 2.0,
+  "capTo": 10.0,
+  "fruitingFrom": 4,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "řasnatka vosková",
+    "da": "blære-bægersvamp",
+    "de": "Blasiger Becherling",
+    "en": "blistered cup",
+    "et": "mõhkliudik",
+    "fi": "kompostimaljakas",
+    "fr": "Pézize vésiculeuse",
+    "he": "שקערורית גבשושית",
+    "hu": "melegágyi csészegomba",
+    "ja": "オオチャワンタケ",
+    "ko": "요강주발버섯",
+    "lt": "pūslingasis ausūnis",
+    "lv": "pūšļu kaussēne",
+    "nl": "vroege bekerzwam",
+    "no": "kompostbegersopp",
+    "pl": "kustrzebka pęcherzykowata",
+    "ru": "Пецица пузырчатая",
+    "sk": "čiaška vosková",
+    "sl": "mehurjasta skledica",
+    "sv": "kompostskål",
+    "tr": "Fışkı Fincanı",
+    "uk": "Пецица пухирчаста",
+    "zh": "泡质盘菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Blasenbecherling"
+    ],
+    "en": [
+      "bladder cup"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [
+      "ספלולית גבנונית"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "gelsvasis ausūnis",
+      "pūslingoji auselė"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "Пезиза пузырчатая"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=194560",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=194560",
+      "https://api.gbif.org/v1/species/5259242",
+      "https://api.checklistbank.org/dataset/3LR/taxon/4FHRJ",
+      "https://www.wikidata.org/wiki/Q881801",
+      "https://www.inaturalist.org/taxa/118007",
+      "https://www.nahuby.sk/atlas-hub/Peziza-vesiculosa/ciaska-voskova/rasnatka-voskova/ID30",
+      "https://www.myko.cz/myko-atlas/Peziza-vesiculosa/",
+      "https://www.mykoweb.cz/houba/peziza-vesiculosa",
+      "https://www.houbareni.cz/houba/rasnatka_voskova",
+      "https://www.englishfungi.org/Species/Peziza%20vesiculosa",
+      "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=99911",
+      "https://fungiversum.de/peziza-vesiculosa/",
+      "https://123pilzsuche.de/daten/details/BlasigerBecherling.htm",
+      "https://mykolog.de/arten/peziza-vesiculosa/",
+      "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Peziza+vesiculosa",
+      "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm",
+      "https://www.gbif.org/species/5259242"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Peziza-vesiculosa/",
+      "https://www.mykoweb.cz/houba/peziza-vesiculosa",
+      "https://www.inaturalist.org/taxa/118007",
+      "https://www.wikidata.org/wiki/Q881801"
+    ],
+    "da": [
+      "https://www.naturbasen.dk/art/3610/blaere-baegersvamp",
+      "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Blasiger_Becherling",
+      "https://123pilzsuche.de/daten/details/BlasigerBecherling.htm",
+      "https://fungiversum.de/peziza-vesiculosa/",
+      "https://www.wikidata.org/wiki/Q881801"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Mõhkliudik",
+      "https://www.wikidata.org/wiki/Q881801"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.inaturalist.org/taxa/118007",
+      "https://www.wikidata.org/wiki/Q881801"
+    ],
+    "fr": [
+      "https://www.inaturalist.org/taxa/118007",
+      "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+    ],
+    "he": [
+      "https://www.inaturalist.org/taxa/118007"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.inaturalist.org/taxa/118007",
+      "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.inaturalist.org/taxa/118007",
+      "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+    ],
+    "ko": [
+      "https://www.inaturalist.org/taxa/118007"
+    ],
+    "lt": [
+      "https://www.inaturalist.org/taxa/118007",
+      "https://www.latvijasdaba.lv/senes/peziza-vesiculosa-bull/"
+    ],
+    "lv": [
+      "https://www.latvijasdaba.lv/senes/peziza-vesiculosa-bull/",
+      "https://www.senes.lv/species/peziza_vesiculosa.htm"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Vroege_bekerzwam",
+      "https://www.inaturalist.org/taxa/118007",
+      "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=99911"
+    ],
+    "no": [
+      "https://www.inaturalist.org/taxa/118007"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Kustrzebka_pęcherzykowata",
+      "https://www.inaturalist.org/taxa/118007"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/Пецица_пузырчатая",
+      "https://www.wikidata.org/wiki/Q881801"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Peziza-vesiculosa/ciaska-voskova/rasnatka-voskova/ID30",
+      "https://www.inaturalist.org/taxa/118007",
+      "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+    ],
+    "sl": [
+      "https://www.inaturalist.org/taxa/118007",
+      "https://www.gobe.si/Gobe/PezizaVesiculosa"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Kompostskål",
+      "https://www.inaturalist.org/taxa/118007",
+      "https://www.latvijasdaba.lv/senes/peziza-vesiculosa-bull/"
+    ],
+    "tr": [
+      "https://www.inaturalist.org/taxa/118007"
+    ],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/Пецица_пухирчаста"
+    ],
+    "zh": [
+      "https://www.inaturalist.org/taxa/118007",
+      "https://www.wikidata.org/wiki/Q881801",
+      "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+    ]
+  },
+  "added": "2026-12-04",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_1.webp",
+      "author": "Francesco Cecere",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/5582942/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_2.webp",
+      "author": "Cara Ennis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/622603602/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_3.webp",
+      "author": "J Castillo",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/260327058/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_4.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/590076144/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_5.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/590238516/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Peziza_vesiculosa_adrian_supplied.jpeg (from ~/Downloads), 896×1200 RGB JPEG, SHA-256 2e12f630be42f4e9df2a467f5bee26c207f618310d6fbdbb42dc759152d2dc75, EXIF Orientation 1, no alpha, signed “Gemini”; not regenerated or edited. A numeric read of the signature ink puts it at about x 749–795, y 1038–1076 of the source, which is about 52 px (104 px after 2×) inside the right edge of the centred 48 px side trim, so the trim does not clip it; no artwork ink lies in the trimmed side strips and no paper-only margin was added. The source was trimmed 48 px left and right (800×1200, exactly 2:3), enlarged uniformly 2× (Lanczos) to 1600×2400 and 400×600, and laid on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (SHA-256 5e6204c8d86cc084b67bd060f91306198707522602e86479f66d43995440eaa3, trim=48, weighted; tool not modified; no cutout, spatial mask, fill, repaint or restoration). @1600 SHA-256 e1744b71357e0cd7ff72c3eee41421a46098af94bb8afce58a06bc73c0d56cac; @400 SHA-256 43fc937f801c5b4e2c9d78d9a48a4eb50ed3637f855ce6ccdb5b4fa4a8e41137. Credit Adrian Benko (Gemini)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_1.webp",
+      "author": "Francesco Cecere",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5582942/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_2.webp",
+      "author": "Cara Ennis",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/622603602/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_3.webp",
+      "author": "J Castillo",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/260327058/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_4.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590076144/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Pezizales/Pezizaceae/Peziza_vesiculosa/Peziza_vesiculosa_5.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/590238516/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر زقي رمّي ذو جسم ثمري كأسي الشكل، ينمو على الروث والقش المتعفن والسماد العضوي وغيرها من التربة الغنية أو المسمّدة أو المغطاة بالمهاد. يبدأ على هيئة كرة صغيرة شبه مغلقة بفتحة ضيقة في أعلاها، ثم يتطور إلى كأس عميقة على شكل جرة تظل حافتها ملتفة إلى الداخل حتى عند النضج. تنمو الكؤوس غالبًا متزاحمة وتنضغط في أشكال غير منتظمة. السطح الداخلي أملس، بني مصفر فاتح إلى بني مغري، والسطح الخارجي مبيض إلى بيج فاتح وناعم النخالة. لا توجد ساق. الفطر شائع وواسع الانتشار في أوروبا وفي المناطق الأبرد من نصف الكرة الشمالي.",
+      "cap": "عرضها 2–10 cm وعمقها حتى نحو 5 cm. الأجسام الثمرية الفتية كرات صغيرة بفتحة دقيقة في أعلاها. تنفتح إلى كؤوس عميقة، من شكل الجرة إلى شكل الوعاء، نادرًا ما تتسطح، وحافتها تبقى منحنية إلى الداخل وقد تكون مسنّنة أو متموجة أو ممزقة بشكل غير منتظم. في المجموعات الكثيفة تنضغط الكؤوس في أشكال غير منتظمة. السطح الداخلي أملس، بني مصفر فاتح إلى بني مغري، وغالبًا مجعد أو منتفخ بالفقاعات نحو المركز. السطح الخارجي مبيض إلى بيج فاتح أو مغري متسخ، نخالي حبيبي، ويصبح أملس مع التقدم في العمر.",
+      "hymenium": "السطح الخصب هو البطانة الداخلية الملساء للكأس. وهو غير مطوي ولا محفّر ولا شائك، لكنه قد يكون مجعدًا أو مغطى نحو المركز بنتوءات صغيرة تشبه الفقاعات.",
+      "stipe": "لا توجد ساق. تجلس الكأس مباشرة على الركيزة، على الأكثر بقاعدة قصيرة ممتلئة غائصة فيها.",
+      "flesh": "سمكه نحو 2–3 mm، من المغري الفاتح إلى البني الفاتح، شديد الهشاشة وشمعي، شبه شفاف عند البلل. الرائحة والطعم معتدلان وغير مميزين.",
+      "sporePrint": "أبيض. الأبواغ إهليلجية، ملساء، عديمة اللون وخالية من قطرات الزيت، نحو 19–24 × 10–14 µm. الأكياس ثمانية الأبواغ، نحو 320–380 × 18–25 µm، وقمتها تتلون بالأزرق في اليود. الخيوط العقيمة رفيعة ذات حواجز ومنتفخة قليلًا عند الطرف.",
+      "habitat": "رمّي على مواد عضوية غنية متحللة: روث الخيل والماشية، والقش والتبن المتعفنين، وأكوام السماد العضوي، وأحواض الحدائق، والبيوت المحمية، والمهاد ورقائق الخشب والنشارة، وأحيانًا الأرض المحروقة. ينمو عادة في مجموعات كثيفة وهو شائع. في أوروبا الوسطى يثمر من نيسان إلى تشرين الثاني، وفي إنجلترا يمكن العثور عليه طوال العام.",
+      "uses": "غير صالح للأكل. تذكره بعض أدلة أوروبا الوسطى على أنه صالح للأكل، لكنه لا يُجمع أبدًا: فلحمه الرقيق هش وغير شهي، وأماكن نموه غير نظيفة. وتعدّه مصادر أخرى سامًا إن لم يُطبخ جيدًا، وقد يسبب إذا أُكل نيئًا أو غير مطهو كفاية اضطرابًا في المعدة. لا يستحق الأكل.",
+      "confusion": "Peziza ammophila كأس بنية اللون تنمو نصف مدفونة في رمل كثبان الساحل العارية، وسطحها الخارجي مغطى بالرمل وحافتها تنشق إلى فصوص مثل التوليب أو النجمة، وليست في مجموعات متراصة على الروث. Helvella acetabulum كأس بنية من تربة الغابات على ساق قوية ذات أضلاع بارزة تمتد على الكأس، أما هذا الفطر فلا ساق له. Otidea onotica كأس طويلة، من أصفر برتقالي إلى وردي، مشقوقة من جانب واحد مثل الأذن، وتنمو على تربة الغابات. Sarcosphaera coronaria تبدأ على هيئة كرة مجوفة مدفونة وتنشق إلى أشعة مدببة، وبطانتها من أرجواني فاتح إلى بنفسجي؛ وهي سامة وتنمو في تربة الغابات. وتشبهها أنواع بنية كثيرة أخرى من الجنس Peziza ولا يمكن تمييزها دون مجهر.",
+      "notes": "العرض المسجّل 2–10 cm يغطي الأجسام الثمرية الأوروبية النموذجية، وتذكر بعض الأدلة مجموعات تصل إلى نحو 12 cm. أكثر الصفات الميدانية فائدة هي الشكل العميق الشبيه بالجرة ذو الحافة الملتفة، والنمو المتراص على الروث أو القش أو السماد العضوي، وغياب الساق. يتطلب التعريف الموثوق ضمن الجنس مجهرًا؛ والصفات المفتاحية هي الأبواغ الكبيرة الملساء الخالية من القطرات وقمم الأكياس التي تتلون بالأزرق. لم يُسجَّل حجم الساق لأنه لا توجد ساق.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Сапротрофна торбеста гъба с чашковидно плодно тяло, която расте върху тор, гниеща слама, компост и други богати, наторени или мулчирани почви. Започва като малко, почти затворено кълбо с тесен отвор отгоре и се развива в дълбока, вазообразна чаша, чийто ръб остава завит навътре и при зрялост. Чашите често растат плътно една до друга и се притискат в неправилни форми. Вътрешната повърхност е гладка, светла жълтеникавокафява до охрено кафява, а външната е белезникава до светлобежова и ситно люспеста. Дръжка няма. Видът е обикновен и широко разпространен в Европа и в по-хладните части на северното полукълбо.",
+      "cap": "Широка 2–10 см, дълбока до около 5 см. Младите плодни тела са малки кълба с мъничък отвор отгоре. Те се отварят в дълбоки чаши, от вазообразни до купообразни, които рядко се разгръщат плоско, с ръб, който остава извит навътре и може да е назъбен, вълнообразен или неправилно разкъсан. В гъсти групи чашите са притиснати в неправилни форми. Вътрешната повърхност е гладка, светла жълтеникавокафява до охрено кафява, често набръчкана или мехурчеста към центъра. Външната повърхност е белезникава до светлобежова или мръснохренова, люспесто-зърнеста, а с възрастта става по-гладка.",
+      "hymenium": "Плодоносната повърхност е гладката вътрешна обвивка на чашата. Тя не е нагъната, ямкова или бодлива, но може да е набръчкана или покрита към центъра с дребни мехуровидни издутини.",
+      "stipe": "Дръжка няма. Чашата седи направо върху субстрата, най-много с къса, набита основа, потопена в него.",
+      "flesh": "Дебела около 2–3 мм, от светлоохрена до светлокафява, много крехка и восъчна, когато е влажна, е почти прозрачна. Мирисът и вкусът са меки и неизразителни.",
+      "sporePrint": "Бял. Спорите са елипсоидни, гладки, безцветни и без маслени капки, около 19–24 × 10–14 мкм. Торбичките са осемспорови, около 320–380 × 18–25 мкм, с връх, който синее в йод. Парафизите са тънки, с прегради и в края леко разширени.",
+      "habitat": "Сапротрофно върху богати разлагащи се органични останки: върху конски и говежди тор, гниеща слама и сено, купчини компост, градински лехи, в оранжерии, върху мулч, дървесни стърготини и талаш, а понякога и върху изгорена почва. Обикновено расте в гъсти групи и е често срещана. В Централна Европа плододава от април до ноември, а в Англия може да се намери през цялата година.",
+      "uses": "Неядлива. Някои среднoевропейски определители я посочват като ядлива, но никога не се събира: тънката плът е крехка и неапетитна, а местата, където расте, са нечисти. Други източници я смятат за отровна, ако не е добре сготвена, а сурова или недоварена може да причини стомашни неразположения. Не си струва да се яде.",
+      "confusion": "Peziza ammophila е кафеникава чаша, която расте наполовина заровена в голия пясък на крайбрежните дюни, с покрита с пясък външна страна и ръб, който се разцепва на дялове като лале или звезда, а не в плътни групи върху тор. Чашковидната бучка (Helvella acetabulum) е кафяв бокал на горската почва върху яка дръжка със силни ребра, които се издигат върху бокала, докато тази гъба няма дръжка. Магарешкото ушенце (Otidea onotica) е висока жълтооранжева до розова чаша, разцепена от едната страна като ухо, и расте върху горска почва. Виолетовата звезданка (Sarcosphaera coronaria) започва като заровено, кухо кълбо и се разцепва на остри лъчи, с люлякова до виолетова вътрешност; тя е отровна и расте върху горска почва. Много други кафяви видове от род Peziza изглеждат подобно и не могат да бъдат различени без микроскоп.",
+      "notes": "Записаната ширина 2–10 см обхваща типичните европейски плодни тела, а някои определители споменават групи до около 12 см. Най-полезните полеви белези са дълбоката вазообразна форма със завит ръб, плътният растеж върху тор, слама или компост и липсата на дръжка. Надеждното определяне в рамките на рода изисква микроскоп; ключови белези са едрите, гладки спори без капки и синеещите върхове на торбичките. Размер на дръжката не е записан, тъй като дръжка няма.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Saprotrofní číškovitá vřeckovýtrusná houba rostoucí na hnoji, tlející slámě, kompostu a jiné bohaté, hnojené nebo mulčované půdě. Začíná jako malá, téměř uzavřená kulička s úzkým otvorem na vrcholu a vyroste v hlubokou, baňkovitou až číškovitou misku, jejíž okraj zůstává zahnutý dovnitř i v dospělosti. Misky často rostou natěsnané u sebe a jsou stlačené do nepravidelných tvarů. Vnitřní plocha je hladká, světle žlutohnědá až okrově hnědá, vnější strana je bělavá až světle béžová a jemně otrubnatá. Třeň chybí. Je to hojný a rozšířený druh v Evropě i v chladnějších oblastech severní polokoule.",
+      "cap": "Šířka 2–10 cm, hloubka až asi 5 cm. Mladé plodnice jsou malé kuličky s drobným otvorem na vrcholu. Otevírají se do hlubokých, baňkovitých až miskovitých číšek, které se jen zřídka rozevřou do plochy, s okrajem stále zahnutým dovnitř, který bývá vroubkovaný, vlnitý nebo nepravidelně potrhaný. V hustých skupinách jsou číšky stlačené do nepravidelných tvarů. Vnitřní plocha je hladká, světle žlutohnědá až okrově hnědá, často svraštělá nebo s puchýřky směrem ke středu. Vnější strana je bělavá až světle béžová nebo špinavě okrová, otrubnatě zrnitá a stářím se zahlazuje.",
+      "hymenium": "Plodnou plochou je hladké vnitřní vystlání číšky. Není zvrásněné, jamkaté ani ostnité, ale může být svraštělé nebo ke středu pokryté drobnými puchýřkovitými hrbolky.",
+      "stipe": "Třeň chybí. Číška sedí přímo na substrátu, nanejvýš s krátkou, zavalitou bází zapuštěnou do podkladu.",
+      "flesh": "Asi 2–3 mm tlustá, světle okrová až světle hnědá, velmi křehká a voskovitá, za vlhka téměř průsvitná. Vůně a chuť jsou mírné a nevýrazné.",
+      "sporePrint": "Bílý. Výtrusy jsou elipsoidní, hladké, bezbarvé a bez olejových kapek, asi 19–24 × 10–14 µm. Vřecka jsou osmivýtrusá, asi 320–380 × 18–25 µm, s vrcholy, které se v jódu barví modře. Parafýzy jsou štíhlé, přepážkované a na konci mírně rozšířené.",
+      "habitat": "Saprotrofně na bohatých tlejících organických zbytcích: na koňském a skotím hnoji, tlející slámě a seně, kompostech, zahradních záhonech, ve sklenících, na mulči, štěpce a pilinách a občas na spáleništích. Obvykle roste v hustých skupinách a je hojná. Ve střední Evropě plodí od dubna do listopadu, v Anglii ji lze najít po celý rok.",
+      "uses": "Nejedlá. Některé středoevropské příručky ji uvádějí jako jedlou, nikdy se však nesbírá: tenká dužnina je křehká a nechutná a stanoviště, na nichž roste, jsou nečistá. Jiné prameny ji označují za jedovatou, pokud není dobře uvařena, a syrová nebo nedovařená může způsobit žaludeční potíže. Konzumace nestojí za to.",
+      "confusion": "Řasnatka písečná (Peziza ammophila) je hnědavá miska rostoucí napůl zahrabaná v holém písku pobřežních dun, s vnější stranou zakrytou pískem a okrajem rozpraskaným do laloků jako tulipán nebo hvězda, nikoli ve shlucích na hnoji. Chřapáč obecný (Helvella acetabulum) je hnědá číška lesní půdy na statném třeni s výraznými žebry, která vybíhají na číšku, kdežto tato houba třeň nemá. Ouško kornoutovité (Otidea onotica) je vysoká, žlutooranžová až narůžovělá miska rozříznutá z jedné strany jako ucho a roste na lesní půdě. Baňka velkokališná (Sarcosphaera coronaria) začíná jako zahrabaná, dutá koule a rozpukává na špičaté paprsky, s lila až fialovým vnitřkem; je jedovatá a roste v lesní půdě. Mnoho dalších hnědých druhů rodu Peziza vypadá podobně a bez mikroskopu je nelze rozlišit.",
+      "notes": "Uložená šířka 2–10 cm pokrývá typické evropské plodnice a některé příručky uvádějí shluky až asi 12 cm. Nejužitečnějšími znaky v terénu jsou hluboký baňkovitý tvar s dovnitř zahnutým okrajem, natěsnaný růst na hnoji, slámě či kompostu a absence třeně. Spolehlivé určení v rámci rodu vyžaduje mikroskop; klíčovými znaky jsou velké, hladké výtrusy bez kapek a vrcholy vřecek barvící se modře. Velikost třeně se neukládá, protože třeň chybí.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Peziza-vesiculosa/",
+        "https://www.mykoweb.cz/houba/peziza-vesiculosa",
+        "https://www.inaturalist.org/taxa/118007",
+        "https://www.wikidata.org/wiki/Q881801"
+      ],
+      "label": "řasnatka vosková"
+    },
+    "da": {
+      "description": "En saprotrof sæksvamp med bægerformet frugtlegeme på gødning, rådnende halm, kompost og anden næringsrig, gødet eller barkdækket jord. Den begynder som en lille, næsten lukket kugle med en smal åbning øverst og vokser til et dybt, vaseformet bæger, hvis rand forbliver rullet indad, også når svampen er moden. Bægrene vokser ofte tæt sammen og presses ind i uregelmæssige former. Indersiden er glat, lys gulbrun til okkerbrun, og ydersiden er hvidlig til lys beige og fint skælklædt. Der er ingen stok. Den er almindelig og udbredt i Europa og i de køligere dele af den nordlige halvkugle.",
+      "cap": "2–10 cm bred, op til omkring 5 cm dyb. Unge frugtlegemer er små kugler med en lille åbning øverst. De åbner sig til dybe, vaseformede til skålformede bægre, som sjældent flader ud, med en rand, der forbliver krummet indad og kan være takket, bølget eller uregelmæssigt revnet. I tætte grupper er bægrene presset ind i uregelmæssige former. Indersiden er glat, lys gulbrun til okkerbrun, ofte rynket eller blæret mod midten. Ydersiden er hvidlig til lys beige eller snavset okker, skælklædt og kornet og bliver glattere med alderen.",
+      "hymenium": "Den frugtbare flade er bægerets glatte inderside. Den er ikke foldet, grubet eller pigget, men kan være rynket eller dækket af små blærelignende knopper mod midten.",
+      "stipe": "Der er ingen stok. Bægeret sidder direkte på underlaget, højst med en kort, tyk basis, der er sunket ned i det.",
+      "flesh": "Omkring 2–3 mm tykt, lyst okker til lysebrunt, meget sprødt og voksagtigt, når det er vådt næsten gennemskinnelig. Lugt og smag er milde og upåfaldende.",
+      "sporePrint": "Hvidt. Sporerne er ellipsoide, glatte, farveløse og uden oliedråber, omkring 19–24 × 10–14 µm. Sækkene er otte-sporede, omkring 320–380 × 18–25 µm, med spidser, der farves blå i jod. Parafyserne er slanke, med tværvægge og let opsvulmede i spidsen.",
+      "habitat": "Saprotrof på næringsrigt, nedbrydende organisk materiale: på hestegødning og kvæggødning, rådnende halm og hø, kompostbunker, havebede, i drivhuse, på barkflis, træflis og savsmuld og lejlighedsvis på brandpletter. Den vokser som regel i tætte grupper og er almindelig. I Mellemeuropa har den frugtlegemer fra april til november, og i England kan den findes hele året.",
+      "uses": "Uspiselig. Nogle mellemeuropæiske svampebøger opfører den som spiselig, men den indsamles aldrig: Det tynde kød er sprødt og uappetitligt, og voksestederne er urene. Andre kilder kalder den giftig, hvis den ikke er gennemkogt, og rå eller utilstrækkeligt tilberedt kan den give mavebesvær. Den er ikke værd at spise.",
+      "confusion": "Klit-bægersvamp (Peziza ammophila) er et brunligt bæger, der vokser halvt nedgravet i bar klitsand ved kysten, med en sandskorpet yderside og en rand, der flækker i lapper som en tulipan eller en stjerne, ikke i tætte grupper på gødning. Pokal-foldhat (Helvella acetabulum) er et brunt bæger på skovbund på en kraftig stok med stærke ribber, der løber op på bægeret, mens denne svamp ikke har nogen stok. Æsel-ørebæger (Otidea onotica) er et højt, gulorange til lyserødt bæger, der er slidset på den ene side som et øre og vokser på skovbund. Stjernebæger (Sarcosphaera coronaria) begynder som en nedgravet, hul kugle og flækker i spidse stråler med en lilla til violet inderside; den er giftig og vokser på skovbund. Mange andre brune arter af slægten Peziza ligner den og kan ikke skelnes uden mikroskop.",
+      "notes": "Den gemte bredde på 2–10 cm dækker typiske europæiske frugtlegemer, og nogle bøger nævner grupper på op til omkring 12 cm. De mest nyttige kendetegn i felten er den dybe vaseform med indrullet rand, den tætte vækst på gødning, halm eller kompost og manglen på stok. Sikker bestemmelse inden for slægten kræver mikroskop; de store, glatte sporer uden dråber og de blåfarvende sæktopper er nøglekendetegnene. Der er ikke gemt nogen størrelse for stokken, da der ikke er nogen stok.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.naturbasen.dk/art/3610/blaere-baegersvamp",
+        "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+      ],
+      "label": "blære-bægersvamp"
+    },
+    "de": {
+      "description": "Ein saprotropher Schlauchpilz mit becherförmigem Fruchtkörper auf Mist, faulendem Stroh, Kompost und anderem nährstoffreichem, gedüngtem oder gemulchtem Boden. Er beginnt als kleine, fast geschlossene Kugel mit einer schmalen Öffnung an der Spitze und wächst zu einem tiefen, krugförmigen Becher heran, dessen Rand auch im Alter nach innen eingerollt bleibt. Die Becher wachsen oft dicht gedrängt und werden dabei in unregelmäßige Formen gepresst. Die Innenseite ist glatt, hell gelbbraun bis ockerbraun, die Außenseite weißlich bis hellbeige und fein kleiig. Ein Stiel fehlt. Der Pilz ist häufig und in Europa sowie in den kühleren Teilen der Nordhalbkugel weit verbreitet.",
+      "cap": "2–10 cm breit, bis etwa 5 cm tief. Junge Fruchtkörper sind kleine Kugeln mit einer winzigen Öffnung an der Spitze. Sie öffnen sich zu tiefen, krug- bis schalenförmigen Bechern, die sich selten flach ausbreiten, mit einem Rand, der nach innen gebogen bleibt und gekerbt, wellig oder unregelmäßig eingerissen sein kann. In dichten Gruppen sind die Becher in unregelmäßige Formen gedrückt. Die Innenseite ist glatt, hell gelbbraun bis ockerbraun, zur Mitte hin oft runzelig oder blasig. Die Außenseite ist weißlich bis hellbeige oder schmutzig ocker, kleiig-körnig und wird mit dem Alter glatter.",
+      "hymenium": "Die fruchtbare Fläche ist die glatte Innenauskleidung des Bechers. Sie ist weder gefaltet, grubig noch stachelig, kann aber zur Mitte hin runzelig oder mit kleinen blasenartigen Höckern bedeckt sein.",
+      "stipe": "Ein Stiel fehlt. Der Becher sitzt unmittelbar auf dem Substrat, allenfalls mit einer kurzen, gedrungenen, im Substrat steckenden Basis.",
+      "flesh": "Etwa 2–3 mm dick, hell ockerfarben bis hellbraun, sehr brüchig und wachsartig, nass fast durchscheinend. Geruch und Geschmack sind mild und unauffällig.",
+      "sporePrint": "Weiß. Die Sporen sind ellipsoid, glatt, farblos und ohne Öltropfen, etwa 19–24 × 10–14 µm. Die Schläuche sind achtsporig, etwa 320–380 × 18–25 µm, mit Spitzen, die sich in Jod blau färben. Die Paraphysen sind schlank, septiert und an der Spitze leicht verdickt.",
+      "habitat": "Saprotroph auf nährstoffreichen, sich zersetzenden organischen Resten: auf Pferde- und Rindermist, faulendem Stroh und Heu, Komposthaufen, Gartenbeeten, in Gewächshäusern, auf Mulch, Holzhäckseln und Sägemehl sowie gelegentlich auf Brandstellen. Er wächst meist in dichten Gruppen und ist häufig. In Mitteleuropa fruchtet er von April bis November, in England ist er das ganze Jahr über zu finden.",
+      "uses": "Ungenießbar. Einige mitteleuropäische Pilzbücher führen ihn als essbar auf, er wird aber nie gesammelt: Das dünne Fleisch ist brüchig und unappetitlich, und seine Standorte sind unsauber. Andere Quellen nennen ihn giftig, wenn er nicht gut durchgegart ist, und roh oder nicht durchgegart kann er Magenbeschwerden verursachen. Das Essen lohnt sich nicht.",
+      "confusion": "Der Dünen-Becherling (Peziza ammophila) ist ein bräunlicher Becher, der halb eingegraben im nackten Sand der Küstendünen wächst, mit sandverkrusteter Außenseite und einem Rand, der in Lappen wie bei einer Tulpe oder einem Stern aufreißt, nicht in dichten Gruppen auf Mist. Der Hochgerippte Becherling (Helvella acetabulum) ist ein brauner Becher des Waldbodens auf einem kräftigen Stiel mit starken Rippen, die bis auf den Becher hinaufziehen, während dieser Pilz keinen Stiel hat. Das Eselsohr (Otidea onotica) ist ein hoher, gelblich orangefarbener bis rosa Becher, der auf einer Seite wie ein Ohr geschlitzt ist und auf Waldboden wächst. Der Kronenbecherling (Sarcosphaera coronaria) beginnt als vergrabene, hohle Kugel und reißt in spitze Strahlen auf, mit einer fliederfarbenen bis violetten Innenseite; er ist giftig und wächst auf Waldboden. Viele andere braune Becherlinge der Gattung Peziza sehen ähnlich aus und lassen sich ohne Mikroskop nicht unterscheiden.",
+      "notes": "Die gespeicherte Breite von 2–10 cm deckt typische europäische Fruchtkörper ab, und einige Bücher erwähnen Gruppen bis etwa 12 cm. Die nützlichsten Feldmerkmale sind die tiefe Krugform mit eingerolltem Rand, das gedrängte Wachstum auf Mist, Stroh oder Kompost und das Fehlen eines Stiels. Eine sichere Bestimmung innerhalb der Gattung erfordert ein Mikroskop; die großen, glatten, tropfenlosen Sporen und die sich blau färbenden Schlauchspitzen sind die Schlüsselmerkmale. Eine Stielgröße ist nicht gespeichert, da kein Stiel vorhanden ist.",
+      "names": [
+        "Blasenbecherling"
+      ],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Blasiger_Becherling",
+        "https://123pilzsuche.de/daten/details/BlasigerBecherling.htm",
+        "https://fungiversum.de/peziza-vesiculosa/",
+        "https://www.wikidata.org/wiki/Q881801"
+      ],
+      "label": "Blasiger Becherling"
+    },
+    "en": {
+      "description": "A saprotrophic cup fungus (an ascomycete) of manure, rotting straw, compost and other rich, manured or mulched ground. It begins as a small, almost closed ball with a narrow opening at the top and grows into a deep, urn-shaped cup whose margin stays rolled inward even when mature. The cups often grow crowded together and are pressed into odd shapes. The inner surface is smooth, pale yellow-brown to ochre-brown, and the outer surface is whitish to pale buff and finely scurfy. There is no stem. It is common and widespread in Europe and across the cooler parts of the Northern Hemisphere.",
+      "cap": "2–10 cm across, up to about 5 cm deep. Young fruit bodies are small globes with a tiny opening at the top. They open into deep, urn-shaped to bowl-shaped cups that rarely flatten out, with a margin that stays curved inward and becomes notched, wavy or irregularly torn. In dense groups the cups are squeezed into irregular shapes. The inner surface is smooth, pale yellow-brown to ochre-brown, and often wrinkled or blistered toward the centre. The outer surface is whitish to pale buff or dingy ochre, scurfy and granular, and it wears smoother with age.",
+      "hymenium": "The fertile surface is the smooth inner lining of the cup. It is neither folded, pitted nor toothed, though it may be wrinkled or covered with small blister-like bumps toward the centre.",
+      "stipe": "There is no stem. The cup sits directly on the substrate, at most with a short, stubby base sunk into it.",
+      "flesh": "About 2–3 mm thick, pale ochre to pale brown, very brittle and waxy, and almost translucent when wet. Odour and taste are mild and not distinctive.",
+      "sporePrint": "White. Spores are ellipsoid, smooth, colourless and without oil drops, about 19–24 × 10–14 µm. Asci are eight-spored, about 320–380 × 18–25 µm, with tips that stain blue in iodine. Paraphyses are slender, septate and slightly swollen at the tip.",
+      "habitat": "Saprotrophic on rich, decaying organic matter: horse and cattle manure, rotting straw and hay, compost heaps, garden beds, greenhouses, mulch, wood chips and sawdust, and occasionally burnt ground. It usually grows in dense groups and is common. In Central Europe it fruits from April to November, while in England it can be found all year round.",
+      "uses": "Inedible. Some Central European guides list it as edible, but it is never collected: the thin flesh is brittle and unappetising and the places where it grows are unclean. Other accounts call it poisonous unless well cooked, and eaten raw or undercooked it may cause stomach upset. It is not worth eating.",
+      "confusion": "Peziza ammophila is a brownish cup that grows half-buried in bare coastal dune sand, with a sand-crusted outside and a margin that splits into lobes like a tulip or star, not in crowded clusters on manure. Helvella acetabulum is a brown goblet of woodland soil, standing on a stout stem with strong ribs that run up onto the cup, whereas this fungus has no stem. Otidea onotica is a tall, yellow-orange to pinkish cup split down one side like an ear, and it grows on forest soil. Sarcosphaera coronaria starts as a buried, hollow ball and splits into pointed rays, with a lilac to violet lining; it is poisonous and grows in woodland soil. Many other brown Peziza species look alike and cannot be told apart without a microscope.",
+      "notes": "The stored width of 2–10 cm covers typical European fruit bodies, and some guides mention clusters of up to about 12 cm. The most useful field characters are the deep urn shape with an inrolled margin, the crowded growth on manure, straw or compost, and the lack of any stem. Reliable identification within the genus needs a microscope, and the large, smooth, drop-free spores with blue-staining ascus tips are the key features. No stipe size is stored because there is no stem.",
+      "names": [
+        "bladder cup"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=194560",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=194560",
+        "https://api.gbif.org/v1/species/5259242",
+        "https://api.checklistbank.org/dataset/3LR/taxon/4FHRJ",
+        "https://www.wikidata.org/wiki/Q881801",
+        "https://www.inaturalist.org/taxa/118007",
+        "https://www.nahuby.sk/atlas-hub/Peziza-vesiculosa/ciaska-voskova/rasnatka-voskova/ID30",
+        "https://www.myko.cz/myko-atlas/Peziza-vesiculosa/",
+        "https://www.mykoweb.cz/houba/peziza-vesiculosa",
+        "https://www.houbareni.cz/houba/rasnatka_voskova",
+        "https://www.englishfungi.org/Species/Peziza%20vesiculosa",
+        "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=99911",
+        "https://fungiversum.de/peziza-vesiculosa/",
+        "https://123pilzsuche.de/daten/details/BlasigerBecherling.htm",
+        "https://mykolog.de/arten/peziza-vesiculosa/",
+        "https://linnet.geog.ubc.ca/Atlas/Atlas.aspx?sciname=Peziza+vesiculosa",
+        "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm",
+        "https://www.gbif.org/species/5259242"
+      ],
+      "label": "blistered cup"
+    },
+    "es": {
+      "description": "Hongo ascomiceto saprótrofo de fructificación en forma de copa que crece sobre estiércol, paja en descomposición, compost y otros suelos ricos, abonados o cubiertos con mantillo. Empieza como una pequeña bola casi cerrada con una abertura estrecha en la parte superior y se desarrolla hasta formar una copa profunda en forma de urna, cuyo borde permanece enrollado hacia dentro incluso en la madurez. Las copas suelen crecer muy juntas y se deforman en formas irregulares. La superficie interna es lisa, de color pardo amarillento claro a pardo ocre, y la externa es blanquecina a beige claro y finamente furfurácea. No tiene pie. Es común y está muy extendido en Europa y en las zonas más frías del hemisferio norte.",
+      "cap": "De 2–10 cm de ancho y hasta unos 5 cm de profundidad. Los carpóforos jóvenes son pequeñas bolas con una diminuta abertura en la parte superior. Se abren en copas profundas, de forma de urna a de cuenco, que rara vez se aplanan, con un borde que permanece curvado hacia dentro y puede ser festoneado, ondulado o desgarrado de forma irregular. En grupos densos las copas se aprietan en formas irregulares. La superficie interna es lisa, de pardo amarillento claro a pardo ocre, con frecuencia arrugada o ampollosa hacia el centro. La superficie externa es blanquecina a beige claro u ocre sucio, furfurácea y granulosa, y se vuelve más lisa con la edad.",
+      "hymenium": "La superficie fértil es el revestimiento interno liso de la copa. No es plegada, alveolada ni aguijonada, pero puede estar arrugada o cubierta de pequeños abultamientos en forma de ampollas hacia el centro.",
+      "stipe": "No tiene pie. La copa se asienta directamente sobre el sustrato, a lo sumo con una base corta y robusta hundida en él.",
+      "flesh": "De unos 2–3 mm de grosor, ocre claro a pardo claro, muy quebradiza y cérea, casi translúcida cuando está húmeda. El olor y el sabor son suaves y poco distintivos.",
+      "sporePrint": "Blanca. Las esporas son elipsoidales, lisas, incoloras y sin gotas de aceite, de unos 19–24 × 10–14 µm. Las ascas tienen ocho esporas, miden unos 320–380 × 18–25 µm y tienen el ápice que se tiñe de azul con yodo. Las paráfisis son delgadas, septadas y ligeramente ensanchadas en el extremo.",
+      "habitat": "Saprótrofo sobre materia orgánica rica en descomposición: estiércol de caballo y de vacuno, paja y heno en descomposición, montones de compost, parterres de jardín, invernaderos, mantillo, virutas de madera y serrín, y ocasionalmente suelo quemado. Suele crecer en grupos densos y es común. En Europa central fructifica de abril a noviembre, y en Inglaterra puede encontrarse todo el año.",
+      "uses": "No comestible. Algunas guías de Europa central lo citan como comestible, pero nunca se recolecta: la carne delgada es quebradiza y poco apetecible, y los lugares donde crece son insalubres. Otras fuentes lo consideran tóxico si no está bien cocinado, y crudo o poco cocinado puede causar molestias de estómago. No merece la pena comerlo.",
+      "confusion": "Peziza ammophila es una copa parduzca que crece medio enterrada en la arena desnuda de las dunas costeras, con el exterior incrustado de arena y el borde hendido en lóbulos como un tulipán o una estrella, no en grupos apretados sobre estiércol. Helvella acetabulum es un cáliz pardo del suelo del bosque sobre un pie robusto con fuertes costillas que suben por el cáliz, mientras que este hongo no tiene pie. Otidea onotica es una copa alta, de amarillo anaranjado a rosada, hendida por un lado como una oreja, que crece en el suelo del bosque. Sarcosphaera coronaria empieza como una bola hueca enterrada y se abre en rayos puntiagudos, con el interior de lila a violeta; es tóxica y crece en el suelo del bosque. Muchas otras especies pardas del género Peziza son parecidas y no pueden distinguirse sin microscopio.",
+      "notes": "La anchura registrada de 2–10 cm abarca los carpóforos europeos típicos, y algunas guías mencionan grupos de hasta unos 12 cm. Los caracteres de campo más útiles son la forma profunda de urna con el borde enrollado, el crecimiento apretado sobre estiércol, paja o compost y la ausencia de pie. Una identificación fiable dentro del género requiere microscopio; las esporas grandes, lisas y sin gotas, y los ápices de las ascas que se tiñen de azul son los caracteres clave. No se registra el tamaño del pie, ya que no tiene pie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Saproobne kottseen, mille viljakeha on karikakujuline ja mis kasvab sõnnikul, mädanevatel õlgedel, kompostis ja muul rikkal, väetatud või multšitud pinnasel. Alguses on see väike, peaaegu suletud kera, mille tipus on kitsas ava, ning see areneb sügavaks, urnikujuliseks karikaks, mille serv jääb küpsenagi sissepoole keerdu. Karikad kasvavad sageli tihedalt koos ja suruvad end ebakorrapärasteks kujudeks. Sisepind on sile, heleda kollakaspruunist ookerpruunini, välispind valkjast heleda beežini ja peenelt kliiliselt soomuseline. Jalga ei ole. Seen on tavaline ja laialt levinud Euroopas ning põhjapoolkera jahedamates piirkondades.",
+      "cap": "2–10 cm lai, kuni umbes 5 cm sügav. Noored viljakehad on väikesed kerad, mille tipus on pisike ava. Need avanevad sügavateks, urni- kuni kausikujulisteks karikateks, mis lamenevad harva, ja nende serv jääb sissepoole kaardu ning võib olla narmendav, lainjas või ebakorrapäraselt rebenenud. Tihedates rühmades on karikad surutud ebakorrapärasteks kujudeks. Sisepind on sile, heleda kollakaspruunist ookerpruunini, sageli kortsuline või keskosa poole mullitaoline. Välispind on valkjast heleda beežini või määrdunud ookerjas, kliiliselt teraline ja muutub vanusega siledamaks.",
+      "hymenium": "Viljakiht on karika sile sisepind. See ei ole voltiline, süvendiline ega okkaline, kuid võib olla kortsuline või keskosa poole kaetud väikeste mullitaoliste muhkudega.",
+      "stipe": "Jalga ei ole. Karikas istub otse substraadil, kõige rohkem lühikese, tüseda ja substraati vajunud alusega.",
+      "flesh": "Umbes 2–3 mm paks, heleookerjast heleda pruunini, väga rabe ja vahajas, märjana peaaegu läbikumav. Lõhn ja maitse on leebed ja märkamatud.",
+      "sporePrint": "Valge. Eosed on ellipsoidsed, siledad, värvitud ja õlitilkadeta, umbes 19–24 × 10–14 µm. Kotid on kaheksaeoselised, umbes 320–380 × 18–25 µm, tipp värvub joodis siniseks. Paraafüüsid on peenikesed, vaheseintega ja tipus veidi paistetanud.",
+      "habitat": "Saproobselt rikkal, lagunevatel orgaanilistel jäänustel: hobuse- ja veisesõnnikul, mädanevatel õlgedel ja heinal, komposthunnikutes, aiapeenardel, kasvuhoonetes, multšil, hakkepuidul ja saepurul ning aeg-ajalt põlenud pinnasel. Kasvab tavaliselt tihedates rühmades ja on tavaline. Kesk-Euroopas viljub ta aprillist novembrini, Inglismaal võib teda leida aastaringselt.",
+      "uses": "Mittesöödav. Mõned Kesk-Euroopa seenteraamatud märgivad seda söödavaks, kuid seda ei koguta kunagi: õhuke viljaliha on rabe ja isuäratamatu ning kasvukohad on määrdunud. Teiste allikate järgi on see mürgine, kui seda ei küpsetata korralikult, ning toorelt või puudulikult küpsetatuna võib see põhjustada maoärritust. Seda ei tasu süüa.",
+      "confusion": "Luiteliudik (Peziza ammophila) on pruunikas karikas, mis kasvab pooleldi maetuna rannaluidete paljas liivas, välispind liivast koorikus ja serv lõheneb sagarateks nagu tulp või täht, mitte tihedates rühmades sõnnikul. Karikhelvell (Helvella acetabulum) on pruun pokaal metsamullal tugeval jalal, millel on tugevad ribid, mis ulatuvad pokaalile, samas kui sellel seenel jalga ei ole. Roosa kõrvliudik (Otidea onotica) on kõrge, kollakasoranž kuni roosakas karikas, mis on ühelt küljelt kõrvana lõhestunud ja kasvab metsamullal. Kroonliudik (Sarcosphaera coronaria) algab maetud, õõnsa kerana ja rebeneb teravateks kiirteks, sisepind on lilla kuni violetne; see on mürgine ja kasvab metsamullal. Paljud teised pruunid perekonna Peziza liigid näevad sarnased välja ja neid ei ole ilma mikroskoobita võimalik eristada.",
+      "notes": "Salvestatud laius 2–10 cm hõlmab tüüpilisi Euroopa viljakehi ning mõned raamatud mainivad kuni umbes 12 cm suuruseid kogumeid. Kõige kasulikumad välitunnused on sügav urnikuju sissekeerdunud servaga, tihe kasv sõnnikul, õlgedel või kompostis ning jala puudumine. Usaldusväärne määramine perekonna sees nõuab mikroskoopi; võtmetunnused on suured, siledad, tilkadeta eosed ja siniseks värvuvad kottide tipud. Jala suurust ei ole salvestatud, kuna jalga ei ole.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Mõhkliudik",
+        "https://www.wikidata.org/wiki/Q881801"
+      ],
+      "label": "mõhkliudik"
+    },
+    "fa": {
+      "description": "قارچ آسکی ساپروتروف با جسم میوه‌ای جام‌شکل که روی کود دامی، کاه پوسیده، کمپوست و دیگر خاک‌های غنی، کودداده‌شده یا مالچ‌پاشی‌شده می‌روید. به‌صورت گویی کوچک و تقریباً بسته با سوراخی باریک در بالا آغاز می‌شود و به جامی ژرف و کوزه‌شکل تبدیل می‌شود که لبه‌اش حتی در بلوغ نیز به درون پیچیده می‌ماند. جام‌ها اغلب فشرده کنار هم می‌رویند و به شکل‌های نامنظم فشرده می‌شوند. سطح درونی صاف و زرد قهوه‌ای روشن تا قهوه‌ای اخرایی است و سطح بیرونی سفیدرنگ تا بژ روشن و ریز پوسته‌پوسته است. ساقه ندارد. این قارچ در اروپا و در بخش‌های خنک‌تر نیمکره شمالی رایج و گسترده است.",
+      "cap": "2–10 cm پهنا و تا حدود 5 cm ژرفا. جسم‌های میوه‌ای جوان گوی‌های کوچک با سوراخی ریز در بالا هستند. آن‌ها به جام‌های ژرف، از کوزه‌شکل تا کاسه‌شکل، باز می‌شوند که به‌ندرت پهن می‌شوند؛ لبه‌شان به درون خمیده می‌ماند و ممکن است دندانه‌دار، موجی یا به‌طور نامنظم پاره باشد. در گروه‌های فشرده، جام‌ها در شکل‌های نامنظم فشرده می‌شوند. سطح درونی صاف، زرد قهوه‌ای روشن تا قهوه‌ای اخرایی و اغلب به‌سوی مرکز چروکیده یا تاول‌دار است. سطح بیرونی سفیدرنگ تا بژ روشن یا اخرایی کثیف، سبوس‌مانند و دانه‌دار است و با افزایش سن صاف‌تر می‌شود.",
+      "hymenium": "سطح بارور، آستر درونی صاف جام است. چین‌خورده، گودال‌دار یا خاردار نیست، اما ممکن است چروکیده باشد یا به‌سوی مرکز با برجستگی‌های کوچک تاول‌مانند پوشیده شود.",
+      "stipe": "ساقه ندارد. جام مستقیماً روی بستر می‌نشیند، حداکثر با پایه‌ای کوتاه و کلفت که در آن فرو رفته است.",
+      "flesh": "حدود 2–3 mm ضخامت، اخرایی روشن تا قهوه‌ای روشن، بسیار شکننده و مومی، در حالت مرطوب تقریباً نیمه‌شفاف. بو و طعم ملایم و بی‌ویژگی است.",
+      "sporePrint": "سفید. هاگ‌ها بیضوی، صاف، بی‌رنگ و بدون قطره روغن‌اند، حدود 19–24 × 10–14 µm. آسک‌ها هشت‌هاگی‌اند، حدود 320–380 × 18–25 µm، و نوک آن‌ها در ید آبی می‌شود. پارافیزها باریک، دارای دیواره‌ی عرضی و در نوک اندکی متورم‌اند.",
+      "habitat": "ساپروتروف روی مواد آلی غنی در حال تجزیه: کود اسب و گاو، کاه و علف خشک پوسیده، تل‌های کمپوست، بسترهای باغچه، گلخانه‌ها، مالچ، تراشه‌ی چوب و خاک‌اره و گاهی خاک سوخته. معمولاً در گروه‌های فشرده می‌روید و رایج است. در اروپای مرکزی از آوریل تا نوامبر میوه می‌دهد و در انگلستان در تمام سال یافت می‌شود.",
+      "uses": "غیرخوراکی. برخی راهنماهای اروپای مرکزی آن را خوراکی می‌دانند، اما هرگز جمع‌آوری نمی‌شود: گوشت نازک آن شکننده و ناخوشایند است و زیستگاه‌هایش ناپاک‌اند. منابع دیگر آن را در صورت پخته‌نشدن کامل سمی می‌دانند و خام یا نیم‌پز ممکن است ناراحتی معده ایجاد کند. ارزش خوردن ندارد.",
+      "confusion": "Peziza ammophila جامی قهوه‌ای‌رنگ است که نیمه‌مدفون در شن عریان تپه‌های ماسه‌ای ساحلی می‌روید، سطح بیرونی‌اش با شن پوشیده و لبه‌اش مانند لاله یا ستاره به لُپ‌هایی شکافته می‌شود، و در گروه‌های فشرده روی کود دامی نمی‌روید. Helvella acetabulum جامی قهوه‌ای از خاک جنگل روی ساقه‌ای محکم با دنده‌های نیرومند است که تا روی جام امتداد می‌یابند، در حالی که این قارچ ساقه ندارد. Otidea onotica جامی بلند، زرد نارنجی تا صورتی است که از یک سو مانند گوش شکافته شده و در خاک جنگل می‌روید. Sarcosphaera coronaria به‌صورت گویی توخالی و مدفون آغاز می‌شود و به پرتوهای نوک‌تیز شکافته می‌شود، با آستر درونی یاسی تا بنفش؛ سمی است و در خاک جنگل می‌روید. بسیاری از گونه‌های قهوه‌ای دیگر جنس Peziza شبیه آن هستند و بدون میکروسکوپ قابل تشخیص نیستند.",
+      "notes": "پهنای ثبت‌شده 2–10 cm جسم‌های میوه‌ای معمول اروپایی را در بر می‌گیرد و برخی راهنماها از گروه‌هایی تا حدود 12 cm یاد می‌کنند. سودمندترین ویژگی‌های صحرایی، شکل ژرف کوزه‌مانند با لبه‌ی پیچیده، رویش فشرده روی کود دامی، کاه یا کمپوست و نبود ساقه است. شناسایی مطمئن در درون جنس به میکروسکوپ نیاز دارد؛ هاگ‌های درشت، صاف و بدون قطره و نوک‌های آبی‌شونده‌ی آسک‌ها ویژگی‌های کلیدی‌اند. اندازه‌ی ساقه ثبت نشده است، زیرا ساقه وجود ندارد.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Saprotrofinen kotelosieni, jonka kuppimainen itiöemä kasvaa lannalla, mätänevällä oljella, kompostissa ja muulla runsasravinteisella, lannoitetulla tai katetulla maalla. Se alkaa pienenä, lähes suljettuna pallona, jonka yläosassa on kapea aukko, ja kasvaa syväksi, uurnamaiseksi maljaksi, jonka reuna pysyy kääntyneenä sisäänpäin myös kypsänä. Maljat kasvavat usein tiiviisti vierekkäin ja painuvat epäsäännöllisiin muotoihin. Sisäpinta on sileä, vaalean keltaruskea tai okranruskea, ja ulkopinta on valkoinen tai vaalean beige ja hienon suomuinen. Jalka puuttuu. Laji on yleinen ja laajalle levinnyt Euroopassa sekä pohjoisen pallonpuoliskon viileämmillä alueilla.",
+      "cap": "Leveys 2–10 cm, syvyys enintään noin 5 cm. Nuoret itiöemät ovat pieniä palloja, joiden yläosassa on pieni aukko. Ne avautuvat syviksi, uurnamaisiksi tai kulhomaisiksi maljoiksi, jotka harvoin litistyvät, ja niiden reuna pysyy kaartuneena sisäänpäin ja voi olla lovettu, aaltoileva tai epäsäännöllisesti repeytynyt. Tiheissä ryhmissä maljat painuvat epäsäännöllisiin muotoihin. Sisäpinta on sileä, vaalean keltaruskea tai okranruskea, usein ryppyinen tai keskeltä rakkulainen. Ulkopinta on valkoinen tai vaalean beige tai likaisen okra, suomuinen ja jyväinen, ja se muuttuu iän myötä sileämmäksi.",
+      "hymenium": "Itiöpinta on maljan sileä sisäpuoli. Se ei ole poimuinen, kuoppainen eikä piikkinen, mutta se voi olla ryppyinen tai keskeltä peitetty pienillä rakkulamaisilla kyhmyillä.",
+      "stipe": "Jalka puuttuu. Malja istuu suoraan alustalla, enintään lyhyen, tanakan tyven kanssa, joka on painunut alustaan.",
+      "flesh": "Noin 2–3 mm paksu, vaalean okra tai vaaleanruskea, hyvin hauras ja vahamainen, märkänä lähes läpikuultava. Haju ja maku ovat miedot ja vaatimattomat.",
+      "sporePrint": "Valkoinen. Itiöt ovat ellipsinmuotoisia, sileitä, värittömiä ja ilman öljypisaroita, noin 19–24 × 10–14 µm. Kotelot ovat kahdeksanitiöisiä, noin 320–380 × 18–25 µm, ja niiden kärjet värjäytyvät jodissa siniseksi. Jäsenrihmat ovat ohuita, väliseinällisiä ja kärjestä hieman paksuuntuneita.",
+      "habitat": "Saprotrofina runsasravinteisella, hajoavalla orgaanisella aineksella: hevos- ja nautalannalla, mätänevällä oljella ja heinällä, kompostikasoissa, puutarhapenkeissä, kasvihuoneissa, katteella, hakkeella ja sahanpurulla sekä toisinaan palaneella maalla. Se kasvaa yleensä tiheinä ryhminä ja on yleinen. Keski-Euroopassa se kasvaa huhtikuusta marraskuuhun, ja Englannissa sen voi löytää ympäri vuoden.",
+      "uses": "Syötäväksi kelpaamaton. Jotkin keskieurooppalaiset sienioppaat pitävät sitä syötävänä, mutta sitä ei koskaan kerätä: ohut lihamassa on hauras ja epämiellyttävä, ja kasvupaikat ovat likaisia. Toisten lähteiden mukaan se on myrkyllinen, ellei sitä keitetä kunnolla, ja raakana tai vajaasti kypsennettynä se voi aiheuttaa vatsavaivoja. Sitä ei kannata syödä.",
+      "confusion": "Peziza ammophila on ruskehtava malja, joka kasvaa puoliksi hautautuneena rannikkodyynien paljaaseen hiekkaan, ulkopinta hiekan peittämä ja reuna repeää liuskoiksi tulppaanin tai tähden tavoin, ei tiiviinä ryhminä lannalla. Lehtopokaalimörsky (Helvella acetabulum) on ruskea pikari metsämaassa tukevalla jalalla, jossa on voimakkaat uurteet, jotka jatkuvat pikarin pinnalle, kun taas tällä sienellä ei ole jalkaa. Aasinkorva (Otidea onotica) on korkea, keltaoranssi tai vaaleanpunertava malja, joka on toiselta puolelta halkaistu kuin korva ja kasvaa metsämaassa. Kruunumaljakas (Sarcosphaera coronaria) alkaa hautautuneena, onttona pallona ja repeää teräviksi sakaroiksi, sisäpinta on liila tai violetti; se on myrkyllinen ja kasvaa metsämaassa. Monet muut ruskeat Peziza-suvun lajit näyttävät samanlaisilta, eikä niitä voi erottaa ilman mikroskooppia.",
+      "notes": "Tallennettu leveys 2–10 cm kattaa tyypilliset eurooppalaiset itiöemät, ja joissakin oppaissa mainitaan jopa noin 12 cm:n ryhmiä. Hyödyllisimmät tuntomerkit maastossa ovat syvä uurnamainen muoto ja sisäänpäin kääntynyt reuna, tiivis kasvu lannalla, oljella tai kompostissa sekä jalan puuttuminen. Luotettava määritys suvun sisällä vaatii mikroskoopin; keskeisiä tuntomerkkejä ovat suuret, sileät, pisarattomat itiöt ja siniseksi värjäytyvät kotelon kärjet. Jalan kokoa ei ole tallennettu, koska jalkaa ei ole.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007",
+        "https://www.wikidata.org/wiki/Q881801"
+      ],
+      "label": "kompostimaljakas"
+    },
+    "fr": {
+      "description": "Champignon ascomycète saprotrophe à fructification en coupe, poussant sur le fumier, la paille pourrissante, le compost et d'autres sols riches, fumés ou paillés. Il débute comme une petite boule presque fermée, percée d'une ouverture étroite au sommet, puis devient une coupe profonde en forme d'urne dont le bord reste enroulé vers l'intérieur même à maturité. Les coupes poussent souvent serrées les unes contre les autres et sont comprimées en formes irrégulières. La face interne est lisse, brun jaunâtre clair à brun ocre, la face externe blanchâtre à beige clair et finement furfuracée. Il n'y a pas de pied. L'espèce est commune et répandue en Europe et dans les régions plus fraîches de l'hémisphère nord.",
+      "cap": "De 2–10 cm de large, jusqu'à environ 5 cm de profondeur. Les jeunes fructifications sont de petites boules percées d'une minuscule ouverture au sommet. Elles s'ouvrent en coupes profondes, en forme d'urne ou de bol, qui s'aplatissent rarement, au bord qui reste recourbé vers l'intérieur et peut être crénelé, ondulé ou irrégulièrement déchiré. Dans les groupes denses, les coupes sont comprimées en formes irrégulières. La face interne est lisse, brun jaunâtre clair à brun ocre, souvent ridée ou boursouflée vers le centre. La face externe est blanchâtre à beige clair ou ocre sale, furfuracée et granuleuse, et devient plus lisse avec l'âge.",
+      "hymenium": "La surface fertile est la face interne lisse de la coupe. Elle n'est ni plissée, ni alvéolée, ni aiguillonnée, mais elle peut être ridée ou couverte de petites bosses en forme de cloques vers le centre.",
+      "stipe": "Il n'y a pas de pied. La coupe repose directement sur le substrat, tout au plus avec une base courte et trapue enfoncée dans celui-ci.",
+      "flesh": "Épaisse d'environ 2–3 mm, ocre clair à brun clair, très cassante et cireuse, presque translucide à l'état humide. L'odeur et la saveur sont douces et sans caractère.",
+      "sporePrint": "Blanche. Les spores sont ellipsoïdes, lisses, incolores et sans gouttelettes d'huile, d'environ 19–24 × 10–14 µm. Les asques contiennent huit spores, mesurent environ 320–380 × 18–25 µm et ont un sommet qui bleuit dans l'iode. Les paraphyses sont grêles, cloisonnées et légèrement renflées au sommet.",
+      "habitat": "Saprotrophe sur des matières organiques riches en décomposition : fumier de cheval et de bovin, paille et foin pourrissants, tas de compost, plates-bandes de jardin, serres, paillis, copeaux de bois et sciure, et parfois sol brûlé. Il pousse généralement en groupes denses et il est commun. En Europe centrale, il fructifie d'avril à novembre ; en Angleterre, on peut le trouver toute l'année.",
+      "uses": "Non comestible. Certains guides d'Europe centrale l'indiquent comme comestible, mais il n'est jamais récolté : la chair mince est cassante et peu appétissante, et ses habitats sont insalubres. D'autres sources le disent toxique s'il n'est pas bien cuit, et cru ou insuffisamment cuit, il peut provoquer des troubles gastriques. Il ne vaut pas la peine d'être mangé.",
+      "confusion": "Peziza ammophila est une coupe brunâtre qui pousse à demi enfouie dans le sable nu des dunes littorales, à l'extérieur incrusté de sable et au bord qui se fend en lobes comme une tulipe ou une étoile, et non en groupes serrés sur le fumier. L'helvelle en calice (Helvella acetabulum) est un calice brun du sol forestier, porté par un pied robuste à fortes côtes qui remontent sur le calice, alors que ce champignon n'a pas de pied. L'oreille de lièvre (Otidea onotica) est une coupe haute, jaune orangé à rosée, fendue d'un côté comme une oreille, qui pousse sur le sol forestier. La pézize couronnée (Sarcosphaera coronaria) débute comme une boule creuse enfouie et se fend en rayons pointus, avec une face interne lilas à violette ; elle est toxique et pousse dans le sol forestier. De nombreuses autres espèces brunes du genre Peziza se ressemblent et ne se distinguent pas sans microscope.",
+      "notes": "La largeur enregistrée de 2–10 cm couvre les fructifications européennes typiques, et certains guides mentionnent des touffes atteignant environ 12 cm. Les caractères de terrain les plus utiles sont la profonde forme d'urne au bord enroulé, la croissance serrée sur le fumier, la paille ou le compost, et l'absence de pied. Une détermination fiable au sein du genre exige un microscope ; les grandes spores lisses sans gouttelettes et les sommets d'asques bleuissants sont les caractères clés. Aucune taille de pied n'est enregistrée, puisqu'il n'y a pas de pied.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007",
+        "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+      ],
+      "label": "Pézize vésiculeuse"
+    },
+    "he": {
+      "description": "פטרייה סאפרוטרופית מסוג אסקומיציט, בעלת גוף פרי בצורת גביע, הגדלה על זבל, קש רקוב, קומפוסט וקרקעות עשירות אחרות, מזובלות או מכוסות בחיפוי. היא מתחילה ככדור קטן כמעט סגור עם פתח צר בחלקו העליון, והופכת לגביע עמוק בצורת כד שקצהו נשאר מגולגל פנימה גם בבגרות. הגביעים גדלים לעיתים קרובות צפופים זה ליד זה ונלחצים לצורות לא סדירות. המשטח הפנימי חלק, בצבע חום־צהבהב בהיר עד חום־אוקרה, והמשטח החיצוני לבנבן עד בז' בהיר ומוך־סובין דק. אין גבעול. היא נפוצה ושכיחה באירופה ובאזורים הקרירים יותר של חצי הכדור הצפוני.",
+      "cap": "ברוחב 2–10 cm ובעומק של עד כ-5 cm. גופי פרי צעירים הם כדורים קטנים עם פתח זעיר בחלקם העליון. הם נפתחים לגביעים עמוקים, מצורת כד ועד צורת קערה, שרק לעיתים נדירות הופכים שטוחים, וקצהם נשאר מכופף פנימה ויכול להיות משונן, גלי או קרוע באופן לא סדיר. בקבוצות צפופות הגביעים נלחצים לצורות לא סדירות. המשטח הפנימי חלק, חום־צהבהב בהיר עד חום־אוקרה, ולעיתים קרובות מקומט או מבועבע לכיוון המרכז. המשטח החיצוני לבנבן עד בז' בהיר או אוקרה מלוכלך, מוך־סובין וגרגרי, ונעשה חלק יותר עם הגיל.",
+      "hymenium": "המשטח הפורה הוא הבטנה הפנימית החלקה של הגביע. הוא אינו מקופל, מגומם או דוקרני, אך עשוי להיות מקומט או מכוסה לכיוון המרכז בבליטות קטנות הדומות לבועות.",
+      "stipe": "אין גבעול. הגביע יושב ישירות על המצע, לכל היותר עם בסיס קצר ורחב השקוע בו.",
+      "flesh": "עובי של כ-2–3 mm, אוקרה בהיר עד חום בהיר, שביר מאוד ושעוותי, כמעט שקוף כשהוא רטוב. הריח והטעם עדינים וחסרי ייחוד.",
+      "sporePrint": "לבן. הנבגים אליפטיים, חלקים, חסרי צבע וללא טיפות שמן, בגודל של כ-19–24 × 10–14 µm. האסקים בעלי שמונה נבגים, בגודל של כ-320–380 × 18–25 µm, וקצותיהם הופכים כחולים ביוד. הפרפיזות דקות, מחיצתיות ומעט מנופחות בקצה.",
+      "habitat": "סאפרוטרופי על חומר אורגני עשיר ומתפרק: זבל סוסים ובקר, קש וחציר רקובים, ערמות קומפוסט, ערוגות גן, חממות, חיפוי, שבבי עץ ונסורת, ולעיתים על קרקע שרופה. הוא גדל בדרך כלל בקבוצות צפופות ושכיח. במרכז אירופה הוא נושא פרי מאפריל עד נובמבר, ובאנגליה אפשר למצוא אותו כל השנה.",
+      "uses": "לא למאכל. מדריכים מסוימים ממרכז אירופה מציינים אותו כאכיל, אך הוא אינו נאסף לעולם: הבשר הדק שביר ולא מעורר תיאבון, ובתי הגידול שלו אינם נקיים. מקורות אחרים מגדירים אותו כרעיל אם אינו מבושל היטב, ואכילתו חי או לא מבושל דיו עלולה לגרום להפרעות קיבה. לא כדאי לאכול אותו.",
+      "confusion": "שקערורית חולית (Peziza ammophila) היא גביע חום־בהיר הגדל קבור למחצה בחול החשוף של דיונות החוף, כשמשטחו החיצוני מכוסה חול וקצהו נבקע לאונות כמו צבעוני או כוכב, ולא בקבוצות צפופות על זבל. גביעית מעורקת (Helvella acetabulum) היא גביע חום בקרקע יער על גבעול חזק עם צלעות בולטות העולות על הגביע, ואילו לפטרייה זו אין גבעול. Otidea onotica היא גביע גבוה, צהוב־כתום עד ורדרד, מבוקע בצד אחד כמו אוזן, הגדל בקרקע יער. קערית נאה (Sarcosphaera coronaria) מתחילה ככדור חלול קבור ונבקעת לקרניים מחודדות, עם בטנה פנימית לילכית עד סגולה; היא רעילה וגדלה בקרקע יער. מינים חומים רבים אחרים בסוג Peziza דומים ואי אפשר להבדיל ביניהם בלי מיקרוסקופ.",
+      "notes": "הרוחב הרשום 2–10 cm מכסה גופי פרי אירופיים טיפוסיים, ומדריכים מסוימים מזכירים קבוצות של עד כ-12 cm. סימני השטח השימושיים ביותר הם הצורה העמוקה דמוית הכד עם הקצה המגולגל, הגידול הצפוף על זבל, קש או קומפוסט, והיעדר גבעול. זיהוי אמין בתוך הסוג דורש מיקרוסקופ; הנבגים הגדולים, החלקים וחסרי הטיפות וקצות האסקים הנצבעים בכחול הם הסימנים המכריעים. גודל הגבעול אינו רשום, כי אין גבעול.",
+      "names": [
+        "ספלולית גבנונית"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007"
+      ],
+      "label": "שקערורית גבשושית"
+    },
+    "hi": {
+      "description": "यह एक मृतोपजीवी एस्कोमाइसीट कवक है जिसका फलनकाय कटोरीनुमा होता है और जो गोबर, सड़ती हुई पुआल, खाद (कम्पोस्ट) तथा अन्य समृद्ध, खाद-युक्त या मल्च वाली मिट्टी पर उगता है। यह ऊपर संकरे छिद्र वाली छोटी, लगभग बंद गेंद के रूप में शुरू होता है और एक गहरी, कलश-आकार की कटोरी में बदल जाता है, जिसका किनारा परिपक्व होने पर भी भीतर की ओर मुड़ा रहता है। कटोरियाँ अक्सर पास-पास उगती हैं और दबकर अनियमित आकार ले लेती हैं। भीतरी सतह चिकनी, हल्के पीले-भूरे से गेरुए-भूरे रंग की होती है, और बाहरी सतह सफ़ेदी लिए हुए हल्के भूरे-पीले (बेज) रंग की तथा बारीक भूसीदार होती है। डंठल नहीं होता। यह यूरोप में और उत्तरी गोलार्ध के ठंडे क्षेत्रों में आम और व्यापक रूप से पाया जाता है।",
+      "cap": "चौड़ाई 2–10 cm, गहराई लगभग 5 cm तक। युवा फलनकाय ऊपर बारीक छिद्र वाली छोटी गेंदें होते हैं। वे गहरी कटोरियों में खुलते हैं, जो कलश-आकार से लेकर कटोरे-आकार तक होती हैं और शायद ही कभी चपटी होती हैं; उनका किनारा भीतर की ओर मुड़ा रहता है तथा दंतुर, लहरदार या अनियमित रूप से फटा हो सकता है। घने समूहों में कटोरियाँ दबकर अनियमित आकारों में ढल जाती हैं। भीतरी सतह चिकनी, हल्के पीले-भूरे से गेरुए-भूरे रंग की, और केंद्र की ओर प्रायः झुर्रीदार या फफोलेदार होती है। बाहरी सतह सफ़ेदी लिए हुए हल्के बेज या मटमैले गेरुए रंग की, भूसीदार और दानेदार होती है तथा उम्र के साथ चिकनी हो जाती है।",
+      "hymenium": "बीजाणु-धारक सतह कटोरी की चिकनी भीतरी परत है। यह न तो मुड़ी हुई, न गड्ढेदार और न काँटेदार होती है, परंतु केंद्र की ओर झुर्रीदार या छोटे फफोले जैसे उभारों से ढकी हो सकती है।",
+      "stipe": "डंठल नहीं होता। कटोरी सीधे आधार-सतह पर बैठती है, अधिक से अधिक एक छोटे, मोटे आधार के साथ जो उसमें धँसा रहता है।",
+      "flesh": "लगभग 2–3 mm मोटा, हल्के गेरुए से हल्के भूरे रंग का, बहुत भंगुर और मोमी, गीला होने पर लगभग पारभासी। गंध और स्वाद हल्के तथा अविशिष्ट होते हैं।",
+      "sporePrint": "सफ़ेद। बीजाणु दीर्घवृत्ताकार, चिकने, रंगहीन और तेल की बूँदों से रहित होते हैं, लगभग 19–24 × 10–14 µm। एस्कस आठ-बीजाणुओं वाले होते हैं, लगभग 320–380 × 18–25 µm, और उनके सिरे आयोडीन में नीले हो जाते हैं। पैराफ़ाइसिस पतले, पटयुक्त और सिरे पर थोड़े फूले हुए होते हैं।",
+      "habitat": "समृद्ध, सड़ते हुए कार्बनिक पदार्थ पर मृतोपजीवी रूप में: घोड़े और मवेशियों के गोबर, सड़ती पुआल और घास, खाद के ढेर, बगीचे की क्यारियाँ, ग्रीनहाउस, मल्च, लकड़ी के चिप्स और बुरादे पर, और कभी-कभी जली हुई ज़मीन पर। यह आमतौर पर घने समूहों में उगता है और आम है। मध्य यूरोप में यह अप्रैल से नवंबर तक फल देता है, और इंग्लैंड में इसे पूरे वर्ष पाया जा सकता है।",
+      "uses": "अखाद्य। मध्य यूरोप की कुछ मार्गदर्शिकाएँ इसे खाद्य बताती हैं, परंतु इसे कभी इकट्ठा नहीं किया जाता: इसका पतला गूदा भंगुर और अरुचिकर है, और जहाँ यह उगता है वे स्थान गंदे होते हैं। अन्य स्रोत इसे अच्छी तरह न पकाए जाने पर विषैला बताते हैं, और कच्चा या अधपका खाने पर यह पेट की गड़बड़ी पैदा कर सकता है। इसे खाना उचित नहीं है।",
+      "confusion": "Peziza ammophila तटीय रेत-टीलों की खुली रेत में आधी दबी उगने वाली भूरी कटोरी है, जिसकी बाहरी सतह रेत से ढकी होती है और किनारा ट्यूलिप या तारे की तरह पालियों में फटता है; यह गोबर पर घने समूहों में नहीं उगती। Helvella acetabulum जंगल की मिट्टी पर उगने वाला भूरा प्याला है, जो मज़बूत डंठल पर टिका होता है और जिसकी उभरी धारियाँ प्याले तक चढ़ती हैं, जबकि इस कवक में डंठल नहीं होता। Otidea onotica एक लंबी, पीली-नारंगी से गुलाबी कटोरी है, जो कान की तरह एक ओर से चिरी होती है और जंगल की मिट्टी पर उगती है। Sarcosphaera coronaria दबे हुए खोखले गोले के रूप में शुरू होती है और नुकीली किरणों में फट जाती है, जिसकी भीतरी परत लाइलैक से बैंगनी रंग की होती है; यह विषैली है और जंगल की मिट्टी पर उगती है। Peziza वंश की कई अन्य भूरी प्रजातियाँ भी ऐसी ही दिखती हैं और सूक्ष्मदर्शी के बिना उन्हें अलग नहीं पहचाना जा सकता।",
+      "notes": "दर्ज की गई 2–10 cm चौड़ाई सामान्य यूरोपीय फलनकायों को समेटती है, और कुछ मार्गदर्शिकाएँ लगभग 12 cm तक के गुच्छों का उल्लेख करती हैं। क्षेत्र में सबसे उपयोगी लक्षण भीतर मुड़े किनारे वाला गहरा कलश-आकार, गोबर, पुआल या खाद पर घना उगना और डंठल का अभाव हैं। वंश के भीतर विश्वसनीय पहचान के लिए सूक्ष्मदर्शी आवश्यक है; बड़े, चिकने, बिना बूँदों वाले बीजाणु और नीले होने वाले एस्कस-सिरे मुख्य लक्षण हैं। डंठल का आकार दर्ज नहीं है, क्योंकि डंठल नहीं होता।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Saprotrofna zdjeličasta gljiva vrećarica koja raste na gnoju, trulećoj slami, kompostu i drugom bogatom, gnojenom ili malčiranom tlu. Počinje kao mala, gotovo zatvorena kuglica s uskim otvorom na vrhu i izraste u duboku, vazastu zdjelicu čiji rub ostaje uvijen prema unutra i u zrelosti. Zdjelice često rastu stisnute jedna uz drugu i utisnute su u nepravilne oblike. Unutarnja površina je glatka, svijetla žutosmeđa do oker smeđa, a vanjska površina bjelkasta do svijetlobež i sitno ljuskasta. Stručka nema. Česta je i rasprostranjena u Europi i u hladnijim dijelovima sjeverne polutke.",
+      "cap": "Širina 2–10 cm, dubina do oko 5 cm. Mlada plodišta su male kuglice s sitnim otvorom na vrhu. Otvaraju se u duboke, vazaste do zdjelaste zdjelice koje se rijetko rašire u plohu, s rubom koji ostaje uvijen prema unutra i zasječen je, valovit ili nepravilno razderan. U gustim skupinama zdjelice su stisnute u nepravilne oblike. Unutarnja površina je glatka, svijetla žutosmeđa do oker smeđa, često naborana ili s mjehurićima prema sredini. Vanjska površina je bjelkasta do svijetlobež ili prljavo oker, ljuskasto zrnasta, a starenjem postaje glađa.",
+      "hymenium": "Plodna površina je glatka unutarnja obloga zdjelice. Nije naborana, jamičasta ni bodljikava, ali može biti smežurana ili prekrivena sitnim mjehurićastim izbočinama prema sredini.",
+      "stipe": "Stručka nema. Zdjelica sjedi izravno na podlozi, najviše s kratkom, zdepastom osnovom uronjenom u nju.",
+      "flesh": "Debelo oko 2–3 mm, svijetlo oker do svijetlosmeđe, vrlo krhko i voštano, vlažno gotovo prozirno. Miris i okus su blagi i neizraženi.",
+      "sporePrint": "Bijeli. Spore su elipsoidne, glatke, bezbojne i bez kapljica ulja, veličine oko 19–24 × 10–14 µm. Vrećice su osmerospore, veličine oko 320–380 × 18–25 µm, s vrhovima koji se u jodu boje plavo. Parafize su vitke, pregrađene i na vrhu blago proširene.",
+      "habitat": "Saprotrofno na bogatim raspadajućim organskim ostacima: na konjskom i goveđem gnoju, trulećoj slami i sijenu, gomilama komposta, vrtnim gredicama, u stakleniku, na malču, drvnoj sječki i piljevini te povremeno na izgorjelim mjestima. Obično raste u gustim skupinama i česta je. U srednjoj Europi plodi od travnja do studenoga, a u Engleskoj se može naći tijekom cijele godine.",
+      "uses": "Nejestiva. Neki srednjoeuropski priručnici navode je kao jestivu, ali se nikada ne bere: tanko meso je krhko i neukusno, a mjesta na kojima raste su nečista. Drugi izvori smatraju je otrovnom ako nije dobro kuhana, a sirova ili nedovoljno kuhana može izazvati želučane tegobe. Nije je vrijedno jesti.",
+      "confusion": "Peziza ammophila je smećkasta zdjelica koja raste napola ukopana u golom pijesku primorskih dina, s vanjskom stranom prekrivenom pijeskom i rubom koji se cijepa u režnjeve poput tulipana ili zvijezde, a ne u zbijenim skupinama na gnoju. Helvella acetabulum je smeđa čaša šumskog tla na zdepastom stručku s jakim rebrima koja se protežu na čašu, dok ova gljiva nema stručka. Otidea onotica je visoka, žutonarančasta do ružičasta zdjelica rasječena s jedne strane poput uha, a raste na šumskom tlu. Sarcosphaera coronaria počinje kao ukopana, šuplja kugla i puca na šiljaste krake, s ljubičastom do lila oblogom; otrovna je i raste u šumskom tlu. Mnoge druge smeđe vrste roda Peziza izgledaju slično i bez mikroskopa ih nije moguće razlikovati.",
+      "notes": "Navedena širina 2–10 cm obuhvaća tipična europska plodišta, a neki priručnici spominju skupine do oko 12 cm. Najkorisnija obilježja na terenu su duboki vazasti oblik s uvijenim rubom, zbijen rast na gnoju, slami ili kompostu te nepostojanje stručka. Pouzdano određivanje unutar roda zahtijeva mikroskop; ključna obilježja su velike, glatke spore bez kapljica i vrhovi vrećica koji se boje plavo. Veličina stručka se ne pohranjuje jer stručka nema.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Szaprotróf tömlősgomba csésze alakú termőtesttel, amely trágyán, rothadó szalmán, komposzton és más gazdag, trágyázott vagy mulcsozott talajon nő. Kis, majdnem zárt gömbként indul, tetején szűk nyílással, majd mély, urna alakú csészévé fejlődik, amelynek pereme éretten is befelé gördült marad. A csészék gyakran szorosan egymás mellett nőnek, és szabálytalan alakúra préselődnek. A belső felszín sima, világos sárgásbarnától okkerbarnáig terjed, a külső felszín fehéres vagy világos drappos és finoman korpás. Tönk nincs. Gyakori és elterjedt Európában és az északi félteke hűvösebb részein.",
+      "cap": "2–10 cm széles, legfeljebb körülbelül 5 cm mély. A fiatal termőtestek kis gömbök, tetejükön apró nyílással. Mély, urna alakútól tál alakúig terjedő csészékké nyílnak, amelyek ritkán laposodnak ki, pereme befelé hajlott marad, és lehet fogazott, hullámos vagy szabálytalanul szakadozott. Sűrű csoportokban a csészék szabálytalan alakúra préselődnek. A belső felszín sima, világos sárgásbarnától okkerbarnáig terjed, gyakran ráncos vagy a közepe felé hólyagos. A külső felszín fehéres vagy világos drappos, vagy piszkos okkeres, korpás-szemcsés, és az életkorral simábbá válik.",
+      "hymenium": "A termőréteg a csésze sima belső bélése. Nem redős, nem gödrös és nem tüskés, de lehet ráncos, vagy a közepe felé apró hólyagszerű dudorok borítják.",
+      "stipe": "Tönk nincs. A csésze közvetlenül az aljzaton ül, legfeljebb rövid, zömök, az aljzatba süppedő tövével.",
+      "flesh": "Körülbelül 2–3 mm vastag, világos okkertől világosbarnáig terjedő, nagyon törékeny és viaszos, nedvesen szinte átlátszó. Szaga és íze enyhe, jellegtelen.",
+      "sporePrint": "Fehér. A spórák elliptikusak, simák, színtelenek és olajcseppek nélküliek, körülbelül 19–24 × 10–14 µm méretűek. A tömlők nyolcspórásak, körülbelül 320–380 × 18–25 µm méretűek, csúcsuk jódban kékre színeződik. A paraszálak vékonyak, sövényesek és a csúcson kissé megvastagodottak.",
+      "habitat": "Szaprotróf módon gazdag, bomló szerves anyagon: lótrágyán és szarvasmarhatrágyán, rothadó szalmán és szénán, komposzthalmokon, kerti ágyásokon, üvegházakban, mulcson, faforgácson és fűrészporon, esetenként égett talajon. Általában sűrű csoportokban nő, és gyakori. Közép-Európában áprilistól novemberig terem, Angliában egész évben megtalálható.",
+      "uses": "Nem ehető. Egyes közép-európai kalauzok ehetőként tüntetik fel, de soha nem gyűjtik: vékony húsa törékeny és étvágytalan, élőhelyei pedig szennyezettek. Más források szerint mérgező, ha nincs jól átsütve, és nyersen vagy félig főzve gyomorpanaszokat okozhat. Nem érdemes megenni.",
+      "confusion": "A homoki csészegomba (Peziza ammophila) barnás csésze, amely félig elásva nő a tengerparti dűnék csupasz homokjában, külseje homokkal bevont, pereme tulipánszerűen vagy csillagszerűen karéjokra hasad, és nem szoros csoportokban nő trágyán. A bordás serleggomba (Helvella acetabulum) barna serleg az erdőtalajon, erőteljes tönkön, határozott bordákkal, amelyek felfutnak a serlegre, míg ennek a gombának nincs tönkje. A nyúlfülegomba (Otidea onotica) magas, sárgásnarancs vagy rózsaszínes csésze, amely egyik oldalán fülként felhasadt, és erdőtalajon nő. A tulipán-csészegomba (Sarcosphaera coronaria) elásott, üreges gömbként indul, és hegyes sugarakra reped, belseje halványlilától ibolyáig terjed; mérgező, és erdőtalajon nő. A Peziza nemzetség számos más barna faja hasonlónak látszik, és mikroszkóp nélkül nem választható el.",
+      "notes": "A rögzített 2–10 cm-es szélesség a jellemző európai termőtesteket fedi le, és egyes kalauzok akár körülbelül 12 cm-es csoportokat is említenek. A legkönnyebben használható terepi bélyegek a mély urna alakú forma begördült peremmel, a szoros növés trágyán, szalmán vagy komposzton, valamint a tönk hiánya. A nemzetségen belüli megbízható határozáshoz mikroszkóp kell; a nagy, sima, cseppmentes spórák és a kékre színeződő tömlőcsúcsok a kulcsbélyegek. Tönkméret nincs rögzítve, mert tönk nincs.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007",
+        "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+      ],
+      "label": "melegágyi csészegomba"
+    },
+    "id": {
+      "description": "Jamur askomiset saprotrof dengan tubuh buah berbentuk cawan yang tumbuh di atas pupuk kandang, jerami busuk, kompos, dan tanah kaya lainnya yang dipupuk atau dimulsa. Jamur ini bermula sebagai bola kecil yang hampir tertutup dengan lubang sempit di bagian atas, lalu berkembang menjadi cawan dalam berbentuk guci yang tepinya tetap menggulung ke dalam bahkan saat dewasa. Cawan sering tumbuh berdesakan dan terhimpit menjadi bentuk yang tidak beraturan. Permukaan dalamnya licin, berwarna cokelat kekuningan pucat hingga cokelat oker, sedangkan permukaan luarnya keputihan hingga krem pucat dan bersisik halus seperti dedak. Tidak memiliki tangkai. Jamur ini umum dan tersebar luas di Eropa serta di wilayah belahan bumi utara yang lebih sejuk.",
+      "cap": "Lebar 2–10 cm, dalam hingga sekitar 5 cm. Tubuh buah muda berupa bola kecil dengan lubang mungil di bagian atas. Bola itu terbuka menjadi cawan dalam, dari bentuk guci hingga bentuk mangkuk, yang jarang melebar datar; tepinya tetap melengkung ke dalam dan bisa bergerigi, bergelombang, atau robek tidak beraturan. Pada kelompok yang padat, cawan terhimpit menjadi bentuk yang tidak beraturan. Permukaan dalam licin, cokelat kekuningan pucat hingga cokelat oker, sering berkerut atau melepuh ke arah tengah. Permukaan luar keputihan hingga krem pucat atau oker kotor, bersisik seperti dedak dan berbutir, serta menjadi lebih licin seiring bertambahnya usia.",
+      "hymenium": "Permukaan subur adalah lapisan dalam cawan yang licin. Permukaan ini tidak berlipat, tidak berlubang-lubang, dan tidak berduri, tetapi dapat berkerut atau tertutup tonjolan kecil seperti lepuhan ke arah tengah.",
+      "stipe": "Tidak memiliki tangkai. Cawan duduk langsung di atas substrat, paling banyak dengan pangkal pendek dan gemuk yang terbenam di dalamnya.",
+      "flesh": "Tebalnya sekitar 2–3 mm, berwarna oker pucat hingga cokelat pucat, sangat rapuh dan berlilin, hampir tembus cahaya saat basah. Bau dan rasanya lembut dan tidak khas.",
+      "sporePrint": "Putih. Spora berbentuk elips, licin, tak berwarna, dan tanpa tetesan minyak, berukuran sekitar 19–24 × 10–14 µm. Askus berspora delapan, berukuran sekitar 320–380 × 18–25 µm, dengan ujung yang menjadi biru dalam iodium. Parafisis ramping, bersekat, dan sedikit menggembung di ujungnya.",
+      "habitat": "Saprotrof pada bahan organik kaya yang sedang membusuk: pupuk kandang kuda dan sapi, jerami dan rumput kering yang membusuk, tumpukan kompos, bedengan kebun, rumah kaca, mulsa, serpihan kayu, dan serbuk gergaji, kadang-kadang juga pada tanah bekas terbakar. Umumnya tumbuh berkelompok padat dan sering dijumpai. Di Eropa Tengah jamur ini berbuah dari April hingga November, sedangkan di Inggris dapat ditemukan sepanjang tahun.",
+      "uses": "Tidak dapat dimakan. Beberapa buku panduan Eropa Tengah mencantumkannya sebagai dapat dimakan, tetapi jamur ini tidak pernah dikumpulkan: dagingnya yang tipis rapuh dan tidak menggugah selera, dan tempat tumbuhnya tidak bersih. Sumber lain menyebutnya beracun jika tidak dimasak dengan matang, dan bila dimakan mentah atau kurang matang dapat menyebabkan gangguan lambung. Tidak layak dimakan.",
+      "confusion": "Peziza ammophila adalah cawan kecokelatan yang tumbuh setengah terkubur di pasir gundul bukit pasir pantai, dengan sisi luar berlapis pasir dan tepi yang pecah menjadi cuping seperti tulip atau bintang, bukan berkelompok padat di atas pupuk kandang. Helvella acetabulum adalah piala cokelat di tanah hutan pada tangkai kokoh dengan rusuk kuat yang naik ke piala, sedangkan jamur ini tidak bertangkai. Otidea onotica adalah cawan tinggi berwarna kuning jingga hingga merah muda, terbelah di satu sisi seperti telinga, dan tumbuh di tanah hutan. Sarcosphaera coronaria bermula sebagai bola berongga yang terkubur dan terbelah menjadi sinar runcing, dengan lapisan dalam ungu muda hingga ungu; jamur ini beracun dan tumbuh di tanah hutan. Banyak spesies cokelat lain dari marga Peziza tampak serupa dan tidak dapat dibedakan tanpa mikroskop.",
+      "notes": "Lebar tersimpan 2–10 cm mencakup tubuh buah Eropa yang khas, dan beberapa buku panduan menyebut kelompok hingga sekitar 12 cm. Ciri lapangan yang paling berguna adalah bentuk guci yang dalam dengan tepi menggulung, pertumbuhan berdesakan di pupuk kandang, jerami, atau kompos, serta ketiadaan tangkai. Identifikasi yang andal dalam marga ini memerlukan mikroskop; spora besar yang licin tanpa tetesan dan ujung askus yang menjadi biru adalah ciri kuncinya. Ukuran tangkai tidak disimpan karena tidak ada tangkai.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Fungo ascomicete saprotrofo con corpo fruttifero a coppa, che cresce su letame, paglia in decomposizione, compost e altri terreni ricchi, concimati o pacciamati. Inizia come una piccola sfera quasi chiusa con un'apertura stretta alla sommità e si sviluppa in una coppa profonda a forma di urna, il cui margine rimane ripiegato verso l'interno anche a maturità. Le coppe crescono spesso molto vicine e vengono compresse in forme irregolari. La superficie interna è liscia, da bruno-giallastro chiaro a bruno ocra, quella esterna è biancastra o beige chiaro e finemente furfuracea. Il gambo manca. È comune e diffuso in Europa e nelle zone più fredde dell'emisfero boreale.",
+      "cap": "Largo 2–10 cm, profondo fino a circa 5 cm. I corpi fruttiferi giovani sono piccole sfere con una minuscola apertura alla sommità. Si aprono in coppe profonde, da forma di urna a forma di scodella, che raramente si appiattiscono, con il margine che resta curvato verso l'interno e può essere crenato, ondulato o lacerato in modo irregolare. Nei gruppi fitti le coppe sono compresse in forme irregolari. La superficie interna è liscia, da bruno-giallastro chiaro a bruno ocra, spesso rugosa o bollosa verso il centro. La superficie esterna è biancastra o beige chiaro o ocra sporco, furfuracea e granulosa, e diventa più liscia con l'età.",
+      "hymenium": "La superficie fertile è il rivestimento interno liscio della coppa. Non è plicata, alveolata né aculeata, ma può essere rugosa o ricoperta di piccoli rilievi a forma di bolla verso il centro.",
+      "stipe": "Il gambo manca. La coppa poggia direttamente sul substrato, al massimo con una base corta e tozza affondata in esso.",
+      "flesh": "Spessa circa 2–3 mm, da ocra chiaro a bruno chiaro, molto fragile e cerosa, quasi traslucida da bagnata. Odore e sapore sono delicati e poco caratteristici.",
+      "sporePrint": "Bianca. Le spore sono ellissoidali, lisce, incolori e prive di gocce oleose, di circa 19–24 × 10–14 µm. Gli aschi sono ottosporici, di circa 320–380 × 18–25 µm, con l'apice che diventa blu in iodio. Le parafisi sono sottili, settate e leggermente rigonfie all'apice.",
+      "habitat": "Saprotrofo su materiale organico ricco in decomposizione: letame di cavallo e di bovino, paglia e fieno in decomposizione, cumuli di compost, aiuole, serre, pacciamatura, trucioli di legno e segatura, e talvolta terreno bruciato. Cresce di solito in gruppi fitti ed è comune. Nell'Europa centrale fruttifica da aprile a novembre, mentre in Inghilterra si può trovare tutto l'anno.",
+      "uses": "Non commestibile. Alcune guide dell'Europa centrale lo indicano come commestibile, ma non viene mai raccolto: la carne sottile è fragile e poco appetitosa, e i luoghi in cui cresce sono insalubri. Altre fonti lo definiscono velenoso se non ben cotto, e crudo o poco cotto può causare disturbi gastrici. Non vale la pena mangiarlo.",
+      "confusion": "Peziza ammophila è una coppa brunastra che cresce semisepolta nella sabbia nuda delle dune costiere, con l'esterno incrostato di sabbia e il margine che si fende in lobi come un tulipano o una stella, non in gruppi fitti sul letame. Helvella acetabulum è un calice bruno del suolo boschivo su un gambo robusto con coste forti che salgono sul calice, mentre questo fungo non ha gambo. Otidea onotica è una coppa alta, da giallo-arancio a rosata, fessa su un lato come un orecchio, che cresce sul suolo del bosco. Sarcosphaera coronaria inizia come una sfera cava sepolta e si apre in raggi appuntiti, con l'interno da lilla a violetto; è velenosa e cresce nel suolo boschivo. Molte altre specie brune del genere Peziza sono simili e non si distinguono senza microscopio.",
+      "notes": "La larghezza registrata di 2–10 cm copre i corpi fruttiferi europei tipici, e alcune guide menzionano gruppi fino a circa 12 cm. I caratteri di campo più utili sono la profonda forma a urna con margine ripiegato, la crescita fitta su letame, paglia o compost e l'assenza di gambo. Una determinazione affidabile all'interno del genere richiede il microscopio; le spore grandi, lisce e senza gocce e gli apici degli aschi che diventano blu sono i caratteri chiave. Non è registrata la dimensione del gambo, perché il gambo manca.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "糞や腐った藁、堆肥、そのほか養分に富み、肥料を施した、またはマルチングをした土に生える、腐生性の子嚢菌です。子実体は杯状で、はじめは上部に細い開口のあるほぼ閉じた小さな球形で、やがて縁が成熟しても内側に巻いたままの深い壺形の杯に成長します。杯はしばしば密集して生え、押し合って不規則な形になります。内面は滑らかで淡い黄褐色から黄土褐色、外面は白っぽい色から淡いベージュ色で、細かい粉状のふけ状です。柄はありません。ヨーロッパと北半球のより涼しい地域に広く分布し、普通に見られます。",
+      "cap": "幅2–10 cm、深さは約5 cmまで。若い子実体は、上部に小さな開口のある小さな球形です。開くと壺形から椀形までの深い杯になり、平らに広がることはまれで、縁は内側に曲がったままで、鋸歯状、波状、または不規則に裂けることがあります。密集した群生では、杯が押し合って不規則な形になります。内面は滑らかで淡い黄褐色から黄土褐色、中央に向かってしばしばしわが寄るか水ぶくれ状になります。外面は白っぽい色から淡いベージュ色、または汚れた黄土色で、粉状で粒状、年とともに滑らかになります。",
+      "hymenium": "子実層は杯の滑らかな内側の面です。ひだ状でも、くぼみ状でも、針状でもありませんが、しわが寄ったり、中央に向かって小さな水ぶくれ状の隆起に覆われたりすることがあります。",
+      "stipe": "柄はありません。杯は基質の上に直接つき、せいぜい基質に埋もれた短くずんぐりした基部がある程度です。",
+      "flesh": "厚さは約2–3 mm、淡い黄土色から淡い褐色で、非常にもろくろう質、湿っているとほぼ半透明です。におい・味はおだやかで特徴がありません。",
+      "sporePrint": "白色です。胞子は楕円形で、滑らかで無色、油滴はなく、約19–24 × 10–14 µmです。子嚢は8胞子性で、約320–380 × 18–25 µm、先端はヨウ素液で青く染まります。側糸は細く、隔壁があり、先端がやや膨らんでいます。",
+      "habitat": "養分に富む分解中の有機物に腐生して生えます。馬や牛の糞、腐った藁や干し草、堆肥の山、庭の花壇、温室、マルチ、木のチップやおがくず、ときに焼け跡にも見られます。ふつう密集して生え、よく見られます。中央ヨーロッパでは4月から11月に発生し、イングランドでは一年を通して見つかります。",
+      "uses": "食用不適です。中央ヨーロッパの一部の図鑑では食用とされていますが、採取されることはありません。薄い肉はもろく、おいしそうではなく、生える場所も清潔ではないためです。ほかの資料では、よく加熱しないと有毒とされ、生や加熱不足で食べると胃腸の不調を起こすことがあります。食べる価値はありません。",
+      "confusion": "Peziza ammophilaは、海岸の砂丘の裸地の砂に半ば埋もれて生える褐色がかった杯で、外面は砂で覆われ、縁はチューリップや星のように裂片状に裂け、糞の上に密集して生えることはありません。ウラスジチャワンタケ（Helvella acetabulum）は、林の土に生える褐色の盃形で、杯の上まで伸びる強い隆起のあるがっしりした柄の上につきますが、このキノコには柄がありません。ウスベニミミタケ（Otidea onotica）は、背が高く黄橙色からピンク色の杯で、片側が耳のように裂け、林の土に生えます。Sarcosphaera coronariaは、埋もれた中空の球としてはじまり、とがった放射状に裂け、内面はライラック色から紫色で、有毒で、林の土に生えます。Peziza属の褐色の種は他にも多く、似ていて、顕微鏡なしでは区別できません。",
+      "notes": "記録した幅2–10 cmは典型的なヨーロッパの子実体を網羅しており、一部の図鑑では約12 cmに達する群生にも触れています。野外でもっとも役立つ特徴は、縁が内側に巻いた深い壺形、糞や藁や堆肥の上での密集した発生、そして柄がないことです。属内で確実に同定するには顕微鏡が必要で、大きく滑らかで油滴のない胞子と青く染まる子嚢の先端が決め手になります。柄がないため、柄の大きさは記録していません。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007",
+        "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+      ],
+      "label": "オオチャワンタケ"
+    },
+    "ko": {
+      "description": "거름, 썩어가는 짚, 퇴비 및 기타 양분이 풍부하거나 비료를 주었거나 멀칭한 땅에서 자라는 부생성 자낭균입니다. 자실체는 잔 모양이며, 처음에는 위쪽에 좁은 구멍이 있는 거의 닫힌 작은 공 모양으로 시작해 가장자리가 성숙해서도 안쪽으로 말려 있는 깊은 항아리 모양의 잔으로 자랍니다. 잔은 흔히 빽빽하게 모여 나며 서로 눌려 불규칙한 모양이 됩니다. 안쪽 면은 매끈하고 연한 황갈색에서 황토갈색이며, 바깥쪽 면은 흰빛에서 연한 베이지색이고 고운 겨 모양의 비늘이 있습니다. 자루는 없습니다. 유럽과 북반구의 더 서늘한 지역에서 흔하고 널리 분포합니다.",
+      "cap": "너비 2–10 cm, 깊이는 약 5 cm까지입니다. 어린 자실체는 위쪽에 아주 작은 구멍이 있는 작은 공 모양입니다. 항아리 모양에서 사발 모양까지의 깊은 잔으로 열리며 좀처럼 납작해지지 않고, 가장자리는 안쪽으로 굽은 채 남아 톱니 모양이거나 물결 모양이거나 불규칙하게 찢어질 수 있습니다. 빽빽한 무리에서는 잔이 눌려 불규칙한 모양이 됩니다. 안쪽 면은 매끈하고 연한 황갈색에서 황토갈색이며, 중앙 쪽으로 자주 주름지거나 물집 모양입니다. 바깥쪽 면은 흰빛에서 연한 베이지색 또는 칙칙한 황토색이고 겨 모양으로 알갱이가 있으며, 나이가 들수록 매끈해집니다.",
+      "hymenium": "자실층은 잔의 매끈한 안쪽 면입니다. 주름지거나 구덩이가 있거나 가시가 있지 않지만, 중앙 쪽으로 쭈글쭈글하거나 작은 물집 모양의 돌기로 덮여 있을 수 있습니다.",
+      "stipe": "자루는 없습니다. 잔은 기질 위에 곧바로 붙어 있으며, 많아야 기질에 묻힌 짧고 뭉툭한 밑동이 있는 정도입니다.",
+      "flesh": "두께는 약 2–3 mm이고 연한 황토색에서 연한 갈색이며, 매우 부서지기 쉽고 밀랍질이며 젖으면 거의 반투명합니다. 냄새와 맛은 순하고 특징이 없습니다.",
+      "sporePrint": "흰색입니다. 포자는 타원형이고 매끈하며 무색이고 기름방울이 없으며, 약 19–24 × 10–14 µm입니다. 자낭은 8포자성이고 약 320–380 × 18–25 µm이며, 끝은 요오드에서 청색으로 물듭니다. 측사는 가늘고 격벽이 있으며 끝이 약간 부풀어 있습니다.",
+      "habitat": "양분이 풍부한 썩어가는 유기물 위에서 부생생활을 합니다. 말똥과 소똥, 썩은 짚과 건초, 퇴비 더미, 정원 화단, 온실, 멀칭재, 나무 조각과 톱밥, 때로는 불탄 땅에서 자랍니다. 보통 빽빽한 무리를 지어 나며 흔합니다. 중부 유럽에서는 4월부터 11월까지 발생하고, 영국에서는 일 년 내내 볼 수 있습니다.",
+      "uses": "식용 부적합입니다. 중부 유럽의 일부 도감에서는 식용으로 올리지만 결코 채취하지 않습니다. 얇은 살이 부서지기 쉽고 먹음직스럽지 않으며, 자라는 곳도 깨끗하지 않기 때문입니다. 다른 자료는 충분히 익히지 않으면 독이 있다고 하며, 날것이나 덜 익힌 상태로 먹으면 위장 장애를 일으킬 수 있습니다. 먹을 가치가 없습니다.",
+      "confusion": "Peziza ammophila는 해안 사구의 맨모래에 반쯤 묻혀 자라는 갈색빛 잔으로, 바깥쪽 면이 모래로 덮여 있고 가장자리가 튤립이나 별처럼 갈래로 갈라지며, 거름 위에 빽빽하게 모여 나지 않습니다. Helvella acetabulum은 잔 위까지 올라오는 강한 능선이 있는 튼튼한 자루 위에 놓인 숲 흙의 갈색 잔인 반면, 이 균은 자루가 없습니다. Otidea onotica는 키가 크고 황주황색에서 분홍색인 잔으로, 한쪽이 귀처럼 갈라져 있으며 숲 흙에서 자랍니다. Sarcosphaera coronaria는 묻혀 있는 속이 빈 공으로 시작해 뾰족한 갈래로 갈라지고, 안쪽 면은 연보라색에서 보라색이며, 독이 있고 숲 흙에서 자랍니다. Peziza속의 다른 많은 갈색 종이 비슷해 보이며 현미경 없이는 구별할 수 없습니다.",
+      "notes": "기록된 너비 2–10 cm는 전형적인 유럽의 자실체를 포괄하며, 일부 도감에서는 약 12 cm에 이르는 무리도 언급합니다. 야외에서 가장 유용한 특징은 가장자리가 말린 깊은 항아리 모양, 거름이나 짚, 퇴비 위에서 빽빽하게 자라는 모습, 그리고 자루가 없다는 점입니다. 속 안에서 믿을 만하게 동정하려면 현미경이 필요하며, 크고 매끈하며 기름방울이 없는 포자와 청색으로 물드는 자낭 끝이 핵심 특징입니다. 자루가 없으므로 자루의 크기는 기록되지 않았습니다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007"
+      ],
+      "label": "요강주발버섯"
+    },
+    "lt": {
+      "description": "Saprotrofinis sakelinis grybas taurelės formos vaisiakūniu, augantis ant mėšlo, pūvančių šiaudų, komposto ir kitokios turtingos, tręštos ar mulčiuotos dirvos. Iš pradžių jis yra mažas, beveik uždaras rutuliukas su siauru plyšiu viršuje ir išauga į gilią, urnos formos taurelę, kurios kraštas lieka įlenktas į vidų ir subrendęs. Taurelės dažnai auga tankiai kartu ir yra suspaudžiamos į netaisyklingas formas. Vidinis paviršius lygus, šviesiai gelsvai rudas iki ochros rudo, išorinis – balkšvas iki šviesiai smėlio spalvos ir smulkiai sijotas. Kojos nėra. Rūšis paplitusi ir dažna Europoje bei vėsesnėse šiaurinio pusrutulio vietose.",
+      "cap": "2–10 cm pločio, iki maždaug 5 cm gylio. Jauni vaisiakūniai yra maži rutuliukai su mažyčiu plyšiu viršuje. Jie atsiveria į gilias, nuo urnos iki dubenėlio formos taureles, kurios retai išsilygina, su kraštu, kuris lieka sulenktas į vidų ir gali būti dantytas, banguotas ar netaisyklingai įplėštas. Tankiose grupėse taurelės suspaudžiamos į netaisyklingas formas. Vidinis paviršius lygus, šviesiai gelsvai rudas iki ochros rudo, dažnai raukšlėtas ar pūslėtas link centro. Išorinis paviršius balkšvas iki šviesiai smėlio spalvos ar nešvariai ochros spalvos, sijotas ir grūdėtas, su amžiumi tampa lygesnis.",
+      "hymenium": "Vaisinis paviršius yra lygus vidinis taurelės pamušalas. Jis nėra klostuotas, duobėtas ar spygliuotas, bet gali būti raukšlėtas arba link centro padengtas mažais pūslelių pavidalo gumbeliais.",
+      "stipe": "Kojos nėra. Taurelė sėdi tiesiai ant pagrindo, daugiausia su trumpu, kresnu pagrindu, panirusiu į substratą.",
+      "flesh": "Maždaug 2–3 mm storio, nuo šviesiai ochros iki šviesiai rudo, labai trapus ir vaškiškas, drėgnas beveik permatomas. Kvapas ir skonis švelnūs, nebūdingi.",
+      "sporePrint": "Baltas. Sporos elipsoidinės, lygios, bespalvės ir be aliejaus lašelių, maždaug 19–24 × 10–14 µm. Sakeliai aštuonsporiai, maždaug 320–380 × 18–25 µm, su viršūnėmis, kurios jode pasidaro mėlynos. Parafizės plonos, pertvaromis suskirstytos ir viršūnėje šiek tiek sustorėjusios.",
+      "habitat": "Saprotrofas turtingose, skylančiose organinėse liekanose: ant arklių ir galvijų mėšlo, pūvančių šiaudų ir šieno, kompostų krūvų, daržo lysvių, šiltnamiuose, ant mulčio, medžio skiedrų ir pjuvenų bei kartais ant nudegusios žemės. Paprastai auga tankiomis grupėmis ir yra dažnas. Vidurio Europoje vaisiakūniai auga nuo balandžio iki lapkričio, o Anglijoje jį galima rasti ištisus metus.",
+      "uses": "Nevalgomas. Kai kuriuose Vidurio Europos vadovuose jis nurodomas kaip valgomas, tačiau niekada nerenkamas: plona mėsa trapi ir neskani, o augimo vietos nešvarios. Kiti šaltiniai jį laiko nuodingu, jei nėra gerai išvirtas, o žalias ar nepakankamai apdorotas gali sukelti skrandžio sutrikimų. Jo valgyti neverta.",
+      "confusion": "Smiltyninis ausūnis (Peziza ammophila) yra rusvas taurelės pavidalo grybas, augantis iki pusės užkastas plikame pajūrio kopų smėlyje, išorė padengta smėlio pluta, o kraštas plyšta skiltimis kaip tulpė ar žvaigždė, o ne tankiose grupėse ant mėšlo. Paprastoji alvytė (Helvella acetabulum) yra rudas taurelės formos grybas miško dirvoje ant tvirtos kojos su stipriomis briaunomis, kurios kyla ant taurelės, o šis grybas kojos neturi. Geltonasis kiškiaausis (Otidea onotica) yra aukšta, geltonai oranžinė iki rausvos taurelė, iš vienos pusės perskelta kaip ausis, auganti miško dirvoje. Sarcosphaera coronaria iš pradžių yra užkastas, tuščiaviduris rutulys ir plyšta smailiais spinduliais, vidus alyvinis iki violetinio; jis nuodingas ir auga miško dirvoje. Daugelis kitų rudų genties Peziza rūšių atrodo panašiai ir be mikroskopo jų atskirti neįmanoma.",
+      "notes": "Įrašytas 2–10 cm plotis apima tipiškus Europos vaisiakūnius, o kai kuriuose vadovuose minimos iki maždaug 12 cm skersmens grupės. Naudingiausi požymiai gamtoje yra gili urnos forma su įlenktu kraštu, tankus augimas ant mėšlo, šiaudų ar komposto ir kojos nebuvimas. Patikimas nustatymas genties viduje reikalauja mikroskopo; pagrindiniai požymiai yra stambios, lygios sporos be lašelių ir mėlynuojančios sakelių viršūnės. Kojos dydis neįrašytas, nes kojos nėra.",
+      "names": [
+        "gelsvasis ausūnis",
+        "pūslingoji auselė"
+      ],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007",
+        "https://www.latvijasdaba.lv/senes/peziza-vesiculosa-bull/"
+      ],
+      "label": "pūslingasis ausūnis"
+    },
+    "lv": {
+      "description": "Saprotrofa somaugu sēne ar kausveida augļķermeni, kas aug uz mēsliem, satrūdējušiem salmiem, komposta un citas barības vielām bagātas, mēslotas vai mulčētas augsnes. Sākumā tā ir maza, gandrīz noslēgta bumbiņa ar šauru atveri augšpusē, un tā attīstās par dziļu, urnveida kausu, kura mala paliek ievilkta uz iekšu arī nobriedušam augļķermenim. Kausi bieži aug cieši kopā un tiek saspiesti neregulāros veidos. Iekšējā virsma ir gluda, gaiši dzeltenbrūna līdz okerbrūna, ārējā virsma ir balta līdz gaiši bēša un smalki pārslaina. Kājas nav. Sēne ir bieža un plaši izplatīta Eiropā un ziemeļu puslodes vēsākajos apgabalos.",
+      "cap": "2–10 cm plata, līdz aptuveni 5 cm dziļa. Jauni augļķermeņi ir mazas bumbiņas ar sīku atveri augšpusē. Tie atveras dziļos, urnveida līdz bļodveida kausos, kas reti kļūst plakani, ar malu, kas paliek ielocīta uz iekšu un var būt robaina, viļņota vai neregulāri saplēsta. Blīvās grupās kausi ir saspiesti neregulārās formās. Iekšējā virsma ir gluda, gaiši dzeltenbrūna līdz okerbrūna, bieži grumbaina vai pūslīta uz centru. Ārējā virsma ir balta līdz gaiši bēša vai netīri okera, pārslaini graudaina un ar vecumu kļūst gludāka.",
+      "hymenium": "Auglīgā virsma ir kausa gludā iekšējā odere. Tā nav ielocīta, bedraina vai dzeloņaina, taču var būt grumbaina vai uz centru klāta ar sīkiem pūslīšveida izciļņiem.",
+      "stipe": "Kājas nav. Kauss sēž tieši uz pamatnes, augstākais ar īsu, drukņu pamatni, kas ir ieslīgusi tajā.",
+      "flesh": "Aptuveni 2–3 mm bieza, gaiši okera līdz gaiši brūna, ļoti trausla un vaskaina, mitra gandrīz caurspīdīga. Smarža un garša ir maiga un neizteiksmīga.",
+      "sporePrint": "Balts. Sporas ir elipsoīdas, gludas, bezkrāsainas un bez eļļas pilieniem, aptuveni 19–24 × 10–14 µm. Somiņas ir astoņsporu, aptuveni 320–380 × 18–25 µm, ar galotni, kas jodā kļūst zila. Parafīzes ir tievas, ar starpsienām un galā nedaudz pietūkušas.",
+      "habitat": "Saprotrofs uz barības vielām bagātām, trūdošām organiskām atliekām: uz zirgu un govju mēsliem, satrūdējušiem salmiem un siena, komposta kaudzēm, dārza dobēm, siltumnīcās, uz mulčas, kokskaidām un zāģu skaidām un reizēm uz nodegušas augsnes. Parasti aug blīvās grupās un ir bieža. Centrāleiropā augļķermeņi veidojas no aprīļa līdz novembrim, bet Anglijā to var atrast visu gadu.",
+      "uses": "Neēdama. Dažas Centrāleiropas sēņu grāmatas to min kā ēdamu, taču tā nekad netiek vākta: plānā mīkstība ir trausla un neapetītlīga, un augšanas vietas ir netīras. Citi avoti to uzskata par indīgu, ja tā nav labi izvārīta, un neapstrādāta vai nepietiekami termiski apstrādāta tā var radīt kuņģa darbības traucējumus. To nav vērts ēst.",
+      "confusion": "Smiltāju kaussēne (Peziza ammophila) ir brūngans kauss, kas aug līdz pusei ierakts piekrastes kāpu kailajās smiltīs, ar smiltīm klātu ārpusi un malu, kas plīst daivās kā tulpe vai zvaigzne, nevis blīvās grupās uz mēsliem. Kausa rumpucis (Helvella acetabulum) ir brūns biķeris meža augsnē uz spēcīgas kājas ar stiprām ribām, kas stiepjas augšup pa biķeri, savukārt šai sēnei kājas nav. Ēzeļu ausene (Otidea onotica) ir augsts, dzeltenoranžs līdz rozīgs kauss, kas vienā pusē ir šķelts kā auss un aug meža augsnē. Sarcosphaera coronaria sākumā ir ierakta, dobja bumba un plīst ass stariem, ar ceriņkrāsas līdz violetu iekšpusi; tā ir indīga un aug meža augsnē. Daudzas citas brūnas ģints Peziza sugas izskatās līdzīgi, un bez mikroskopa tās nevar atšķirt.",
+      "notes": "Saglabātais platums 2–10 cm aptver tipiskus Eiropas augļķermeņus, un dažas grāmatas min kopas līdz aptuveni 12 cm. Noderīgākās pazīmes dabā ir dziļā urnveida forma ar ielocītu malu, blīva augšana uz mēsliem, salmiem vai komposta un kājas trūkums. Drošai noteikšanai ģints ietvaros nepieciešams mikroskops; galvenās pazīmes ir lielas, gludas sporas bez pilieniem un zilā krāsā mainošas somiņu galotnes. Kājas izmērs nav saglabāts, jo kājas nav.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.latvijasdaba.lv/senes/peziza-vesiculosa-bull/",
+        "https://www.senes.lv/species/peziza_vesiculosa.htm"
+      ],
+      "label": "pūšļu kaussēne"
+    },
+    "nl": {
+      "description": "Een saprotrofe zakjeszwam met bekervormig vruchtlichaam op mest, rottend stro, compost en andere voedselrijke, bemeste of gemulchte grond. De zwam begint als een klein, bijna gesloten bolletje met een nauwe opening bovenaan en groeit uit tot een diepe, vaasvormige beker waarvan de rand ook bij volwassen exemplaren naar binnen omgerold blijft. De bekers groeien vaak dicht opeen en worden in onregelmatige vormen geperst. Het binnenoppervlak is glad, lichtgeelbruin tot okerbruin, het buitenoppervlak is witachtig tot lichtbeige en fijn schilferig. Een steel ontbreekt. De soort is algemeen en wijdverbreid in Europa en in de koelere delen van het noordelijk halfrond.",
+      "cap": "2–10 cm breed, tot ongeveer 5 cm diep. Jonge vruchtlichamen zijn kleine bolletjes met een piepkleine opening bovenaan. Ze openen zich tot diepe, vaas- tot komvormige bekers die zelden vlak uitgroeien, met een rand die naar binnen gebogen blijft en gekarteld, golvend of onregelmatig ingescheurd kan zijn. In dichte groepen worden de bekers in onregelmatige vormen gedrukt. Het binnenoppervlak is glad, lichtgeelbruin tot okerbruin, naar het midden vaak gerimpeld of blazig. Het buitenoppervlak is witachtig tot lichtbeige of vuil okerkleurig, schilferig-korrelig en wordt met de leeftijd gladder.",
+      "hymenium": "Het vruchtbare oppervlak is de gladde binnenbekleding van de beker. Het is niet geplooid, gegroefd of stekelig, maar kan naar het midden gerimpeld zijn of bedekt met kleine blaasachtige bultjes.",
+      "stipe": "Een steel ontbreekt. De beker zit direct op het substraat, hooguit met een korte, gedrongen basis die erin is verzonken.",
+      "flesh": "Ongeveer 2–3 mm dik, lichtokerkleurig tot lichtbruin, zeer broos en wasachtig, nat bijna doorschijnend. Geur en smaak zijn mild en onopvallend.",
+      "sporePrint": "Wit. De sporen zijn ellipsvormig, glad, kleurloos en zonder oliedruppels, ongeveer 19–24 × 10–14 µm. De zakjes zijn achtsporig, ongeveer 320–380 × 18–25 µm, met toppen die in jodium blauw kleuren. De parafysen zijn slank, gescheiden door tussenwanden en aan de top licht verdikt.",
+      "habitat": "Saprotroof op voedselrijk, verterend organisch materiaal: op paarden- en koeienmest, rottend stro en hooi, composthopen, tuinbedden, in kassen, op mulch, houtsnippers en zaagsel en soms op brandplekken. De soort groeit meestal in dichte groepen en is algemeen. In Midden-Europa verschijnen de vruchtlichamen van april tot november, in Engeland zijn ze het hele jaar te vinden.",
+      "uses": "Niet eetbaar. Enkele Midden-Europese gidsen noemen de soort eetbaar, maar ze wordt nooit verzameld: het dunne vlees is broos en onsmakelijk en de groeiplaatsen zijn onrein. Andere bronnen noemen haar giftig als ze niet goed gaar is, en rauw of onvoldoende gegaard kan ze maagklachten veroorzaken. Eten is de moeite niet waard.",
+      "confusion": "Zandtulpje (Peziza ammophila) is een bruinachtige beker die half ingegraven in kaal strandduinzand groeit, met een door zand bekorste buitenkant en een rand die in lobben openscheurt als een tulp of ster, niet in dicht opeen staande groepen op mest. Bokaalkluifzwam (Helvella acetabulum) is een bruine kelk van bosgrond op een stevige steel met sterke ribben die tot op de kelk doorlopen, terwijl deze zwam geen steel heeft. Gewoon varkensoor (Otidea onotica) is een hoge, geeloranje tot roze beker die aan één kant als een oor is gespleten en op bosgrond groeit. Kroonbekerzwam (Sarcosphaera coronaria) begint als een ingegraven, holle bol en scheurt open in puntige stralen, met een lila tot violette binnenkant; ze is giftig en groeit op bosgrond. Veel andere bruine soorten van het geslacht Peziza lijken erop en zijn zonder microscoop niet te onderscheiden.",
+      "notes": "De opgeslagen breedte van 2–10 cm dekt typische Europese vruchtlichamen, en enkele gidsen noemen groepen tot ongeveer 12 cm. De nuttigste veldkenmerken zijn de diepe vaasvorm met omgerolde rand, de dicht opeen staande groei op mest, stro of compost en het ontbreken van een steel. Betrouwbare determinatie binnen het geslacht vereist een microscoop; de grote, gladde sporen zonder druppels en de blauw kleurende zaktoppen zijn de sleutelkenmerken. Er is geen steelmaat opgeslagen, omdat er geen steel is.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Vroege_bekerzwam",
+        "https://www.inaturalist.org/taxa/118007",
+        "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=99911"
+      ],
+      "label": "vroege bekerzwam"
+    },
+    "no": {
+      "description": "En saprotrof sekksporesopp med begerformet fruktlegeme på gjødsel, råtnende halm, kompost og annen næringsrik, gjødslet eller mulchet jord. Den begynner som en liten, nesten lukket kule med en smal åpning øverst og vokser til et dypt, vaseformet beger hvis kant forblir rullet innover, også når soppen er moden. Begrene vokser ofte tett sammen og presses inn i uregelmessige former. Innsiden er glatt, lys gulbrun til okerbrun, og utsiden er hvitaktig til lys beige og finkornet skjellet. Stilk mangler. Den er vanlig og utbredt i Europa og i de kjøligere delene av den nordlige halvkule.",
+      "cap": "2–10 cm bred, opptil omtrent 5 cm dyp. Unge fruktlegemer er små kuler med en liten åpning øverst. De åpner seg til dype, vaseformede til skålformede begre som sjelden flater ut, med en kant som forblir bøyd innover og kan være tagget, bølget eller uregelmessig revet. I tette grupper er begrene presset inn i uregelmessige former. Innsiden er glatt, lys gulbrun til okerbrun, ofte rynket eller blæret mot midten. Utsiden er hvitaktig til lys beige eller skittenoker, skjellet og kornet og blir glattere med alderen.",
+      "hymenium": "Den fertile flaten er begerets glatte innside. Den er verken foldet, gropet eller piggete, men kan være rynket eller dekket av små blæreaktige knoller mot midten.",
+      "stipe": "Stilk mangler. Begeret sitter direkte på underlaget, i høyden med en kort, tykk basis som er senket ned i det.",
+      "flesh": "Omtrent 2–3 mm tykt, lyst oker til lysebrunt, svært sprøtt og voksaktig, når det er vått nesten gjennomskinnelig. Lukt og smak er milde og uanselige.",
+      "sporePrint": "Hvitt. Sporene er ellipsoide, glatte, fargeløse og uten oljedråper, omtrent 19–24 × 10–14 µm. Sekkene er åttesporede, omtrent 320–380 × 18–25 µm, med topper som farges blå i jod. Parafysene er slanke, septerte og litt oppsvulmede i spissen.",
+      "habitat": "Saprotrof på næringsrikt, nedbrytende organisk materiale: på hest- og kugjødsel, råtnende halm og høy, komposthauger, hagebed, i drivhus, på mulch, flis og sagflis og av og til på brannflekker. Den vokser vanligvis i tette grupper og er vanlig. I Sentral-Europa har den fruktlegemer fra april til november, og i England kan den finnes hele året.",
+      "uses": "Ikke matsopp. Noen sentraleuropeiske soppbøker oppfører den som spiselig, men den blir aldri sanket: det tynne kjøttet er sprøtt og lite fristende, og voksestedene er urene. Andre kilder kaller den giftig hvis den ikke er godt gjennomstekt, og rå eller utilstrekkelig tilberedt kan den gi magebesvær. Den er ikke verdt å spise.",
+      "confusion": "Peziza ammophila er et brunaktig beger som vokser halvt nedgravd i bar sand i kystdyner, med sandskorpet ytterside og en kant som revner i fliker som en tulipan eller en stjerne, ikke i tette grupper på gjødsel. Pokalmorkel (Helvella acetabulum) er et brunt beger på skogbunn på en kraftig stilk med sterke ribber som går opp på begeret, mens denne soppen mangler stilk. Eseløre (Otidea onotica) er et høyt, gulorange til rosa beger som er slisset på den ene siden som et øre og vokser på skogbunn. Kronebeger (Sarcosphaera coronaria) begynner som en nedgravd, hul kule og revner i spisse stråler, med en lilla til fiolett innside; den er giftig og vokser på skogbunn. Mange andre brune arter i slekten Peziza ser like ut og kan ikke skilles uten mikroskop.",
+      "notes": "Den lagrede bredden på 2–10 cm dekker typiske europeiske fruktlegemer, og noen bøker nevner grupper på opptil omtrent 12 cm. De mest nyttige feltkjennetegnene er den dype vaseformen med innrullet kant, den tette veksten på gjødsel, halm eller kompost og fraværet av stilk. Sikker bestemmelse innenfor slekten krever mikroskop; de store, glatte sporene uten dråper og de blåfargede sekktoppene er nøkkelkjennetegnene. Ingen stilkstørrelse er lagret, siden det ikke finnes stilk.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007"
+      ],
+      "label": "kompostbegersopp"
+    },
+    "pl": {
+      "description": "Saprotroficzny grzyb workowy o owocniku kubkowatym, rosnący na oborniku, gnijącej słomie, kompoście i innym zasobnym, nawożonym lub ściółkowanym podłożu. Zaczyna jako mała, prawie zamknięta kulka z wąskim otworem na szczycie i wyrasta w głęboki, dzbankowaty kubek, którego brzeg pozostaje podwinięty do środka także w dojrzałości. Kubki często rosną ściśnięte obok siebie i są wciśnięte w nieregularne kształty. Wewnętrzna powierzchnia jest gładka, jasna żółtobrązowa do ochrowobrązowej, a zewnętrzna biaława do jasnobeżowej i drobno otrębiasta. Trzonu brak. Jest pospolita i szeroko rozpowszechniona w Europie oraz w chłodniejszych częściach półkuli północnej.",
+      "cap": "Szerokość 2–10 cm, głębokość do około 5 cm. Młode owocniki to małe kulki z drobnym otworem na szczycie. Otwierają się w głębokie, dzbankowate do miseczkowatych kubki, które rzadko się spłaszczają, z brzegiem nadal podwiniętym do środka, który bywa karbowany, falisty lub nieregularnie postrzępiony. W gęstych skupiskach kubki są ściśnięte w nieregularne kształty. Wewnętrzna powierzchnia jest gładka, jasna żółtobrązowa do ochrowobrązowej, często pomarszczona lub pokryta pęcherzykami ku środkowi. Zewnętrzna powierzchnia jest biaława do jasnobeżowej lub brudnoochrowej, otrębiasto ziarnista, z wiekiem staje się gładsza.",
+      "hymenium": "Powierzchnią płodną jest gładka wewnętrzna wyściółka kubka. Nie jest pofałdowana, dołkowana ani kolczasta, choć może być pomarszczona lub pokryta drobnymi pęcherzykowatymi guzkami ku środkowi.",
+      "stipe": "Trzonu brak. Kubek siedzi bezpośrednio na podłożu, co najwyżej z krótką, krępą podstawą zagłębioną w podłożu.",
+      "flesh": "Gruby na około 2–3 mm, jasnoochrowy do jasnobrązowego, bardzo kruchy i woskowaty, po zmoczeniu prawie przezroczysty. Zapach i smak są łagodne i niecharakterystyczne.",
+      "sporePrint": "Biały. Zarodniki są elipsoidalne, gładkie, bezbarwne i bez kropli oleju, około 19–24 × 10–14 µm. Worki są ośmiozarodnikowe, około 320–380 × 18–25 µm, z wierzchołkami, które w jodzie barwią się na niebiesko. Parafizy są smukłe, przegrodzone i lekko rozszerzone na końcu.",
+      "habitat": "Saprotroficznie na zasobnych, rozkładających się szczątkach organicznych: na oborniku końskim i bydlęcym, gnijącej słomie i sianie, kompostownikach, rabatach ogrodowych, w szklarniach, na korze do ściółkowania, zrębkach i trocinach oraz czasem na pogorzeliskach. Zwykle rośnie w gęstych skupiskach i jest pospolita. W Europie Środkowej owocnikuje od kwietnia do listopada, a w Anglii można ją znaleźć przez cały rok.",
+      "uses": "Niejadalna. Niektóre środkowoeuropejskie przewodniki podają ją jako jadalną, ale nigdy się jej nie zbiera: cienki miąższ jest kruchy i niesmaczny, a miejsca, w których rośnie, są zanieczyszczone. Inne opisy uznają ją za trującą, jeśli nie jest dobrze ugotowana, a surowa lub niedogotowana może powodować dolegliwości żołądkowe. Nie warto jej jeść.",
+      "confusion": "Kustrzebka piaskowa (Peziza ammophila) to brązowawy kubek rosnący do połowy zagrzebany w gołym piasku nadmorskich wydm, z zewnętrzną stroną oblepioną piaskiem i brzegiem rozpadającym się na płaty jak tulipan lub gwiazda, a nie w ściśniętych skupiskach na oborniku. Piestrzyca pucharowata (Helvella acetabulum) to brązowy puchar leśnej gleby na krępym trzonie z silnymi żebrami wbiegającymi na puchar, podczas gdy ten grzyb nie ma trzonu. Uchówka ośla (Otidea onotica) to wysoki, żółtopomarańczowy do różowawego kubek rozcięty z jednej strony jak ucho, rosnący na glebie leśnej. Koronica ozdobna (Sarcosphaera coronaria) zaczyna jako zagrzebana, pusta kula i pęka na spiczaste promienie, z liliowofioletową wyściółką; jest trująca i rośnie w glebie leśnej. Wiele innych brązowych gatunków z rodzaju Peziza wygląda podobnie i bez mikroskopu nie da się ich odróżnić.",
+      "notes": "Podana szerokość 2–10 cm obejmuje typowe europejskie owocniki, a niektóre przewodniki wspominają o skupiskach do około 12 cm. Najbardziej przydatnymi cechami w terenie są głęboki dzbankowaty kształt z podwiniętym brzegiem, ściśnięty wzrost na oborniku, słomie lub kompoście oraz brak trzonu. Pewne oznaczenie w obrębie rodzaju wymaga mikroskopu; cechami kluczowymi są duże, gładkie zarodniki bez kropli i wierzchołki worków barwiące się na niebiesko. Wielkość trzonu nie jest zapisana, ponieważ trzonu brak.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Kustrzebka_pęcherzykowata",
+        "https://www.inaturalist.org/taxa/118007"
+      ],
+      "label": "kustrzebka pęcherzykowata"
+    },
+    "pt": {
+      "description": "Fungo ascomiceta saprófito de frutificação em forma de taça, que cresce em estrume, palha em decomposição, composto e outros solos ricos, adubados ou cobertos com cobertura morta. Começa como uma pequena bola quase fechada com uma abertura estreita no topo e desenvolve-se numa taça funda em forma de urna, cujo bordo se mantém enrolado para dentro mesmo na maturidade. As taças crescem muitas vezes muito juntas e ficam comprimidas em formas irregulares. A superfície interna é lisa, de castanho-amarelado claro a castanho-ocre, e a externa é esbranquiçada a bege claro e finamente furfurácea. Não tem pé. É comum e está muito difundido na Europa e nas zonas mais frias do hemisfério norte.",
+      "cap": "Com 2–10 cm de largura e até cerca de 5 cm de profundidade. Os corpos frutíferos jovens são pequenas bolas com uma minúscula abertura no topo. Abrem-se em taças fundas, de forma de urna a forma de tigela, que raramente se achatam, com um bordo que se mantém curvado para dentro e pode ser crenado, ondulado ou irregularmente rasgado. Em grupos densos, as taças ficam comprimidas em formas irregulares. A superfície interna é lisa, de castanho-amarelado claro a castanho-ocre, muitas vezes enrugada ou empolada para o centro. A superfície externa é esbranquiçada a bege claro ou ocre sujo, furfurácea e granulosa, e torna-se mais lisa com a idade.",
+      "hymenium": "A superfície fértil é o revestimento interno liso da taça. Não é pregueada, alveolada nem aculeada, mas pode ser enrugada ou coberta de pequenas protuberâncias em forma de bolha para o centro.",
+      "stipe": "Não tem pé. A taça assenta diretamente no substrato, quando muito com uma base curta e atarracada enterrada nele.",
+      "flesh": "Com cerca de 2–3 mm de espessura, de ocre claro a castanho claro, muito quebradiça e cerosa, quase translúcida quando húmida. O cheiro e o sabor são suaves e pouco distintivos.",
+      "sporePrint": "Branca. Os esporos são elipsoides, lisos, incolores e sem gotas de óleo, com cerca de 19–24 × 10–14 µm. Os ascos têm oito esporos, medem cerca de 320–380 × 18–25 µm e têm o ápice que fica azul em iodo. As paráfises são delgadas, septadas e ligeiramente dilatadas na ponta.",
+      "habitat": "Saprófito em matéria orgânica rica em decomposição: estrume de cavalo e de bovino, palha e feno em decomposição, montes de composto, canteiros de jardim, estufas, cobertura morta, aparas de madeira e serradura, e ocasionalmente terreno queimado. Costuma crescer em grupos densos e é comum. Na Europa central frutifica de abril a novembro e, em Inglaterra, pode encontrar-se durante todo o ano.",
+      "uses": "Não comestível. Alguns guias da Europa central indicam-no como comestível, mas nunca é colhido: a carne fina é quebradiça e pouco apetitosa, e os locais onde cresce são insalubres. Outras fontes consideram-no venenoso se não estiver bem cozinhado, e cru ou mal cozinhado pode causar mal-estar gástrico. Não vale a pena comê-lo.",
+      "confusion": "Peziza ammophila é uma taça acastanhada que cresce meio enterrada na areia nua das dunas costeiras, com o exterior incrustado de areia e o bordo fendido em lóbulos como uma tulipa ou uma estrela, e não em grupos apertados em estrume. Helvella acetabulum é um cálice castanho do solo florestal sobre um pé robusto com fortes costelas que sobem pelo cálice, ao passo que este fungo não tem pé. Otidea onotica é uma taça alta, de amarelo-alaranjado a rosada, fendida de um lado como uma orelha, que cresce no solo da floresta. Sarcosphaera coronaria começa como uma bola oca enterrada e abre-se em raios pontiagudos, com o interior de lilás a violeta; é venenosa e cresce no solo florestal. Muitas outras espécies castanhas do género Peziza são parecidas e não se distinguem sem microscópio.",
+      "notes": "A largura registada de 2–10 cm abrange os corpos frutíferos europeus típicos, e alguns guias mencionam grupos de até cerca de 12 cm. Os caracteres de campo mais úteis são a forma funda de urna com o bordo enrolado, o crescimento apertado em estrume, palha ou composto e a ausência de pé. Uma identificação fiável dentro do género exige microscópio; os esporos grandes, lisos e sem gotas e os ápices dos ascos que ficam azuis são os caracteres-chave. Não está registado o tamanho do pé, visto que não tem pé.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Ciupercă ascomicetă saprotrofă, cu corp fructifer în formă de cupă, care crește pe gunoi de grajd, paie în putrefacție, compost și alte soluri bogate, fertilizate sau acoperite cu mulci. Începe ca o mică bilă aproape închisă, cu o deschidere îngustă în vârf, și se dezvoltă într-o cupă adâncă, în formă de urnă, al cărei margine rămâne răsfrântă spre interior chiar și la maturitate. Cupele cresc adesea foarte aproape una de alta și sunt strivite în forme neregulate. Suprafața interioară este netedă, de la brun-gălbui deschis la brun-ocru, iar cea exterioară este albicioasă până la bej deschis și fin furfuracee. Piciorul lipsește. Este frecventă și răspândită în Europa și în zonele mai răcoroase ale emisferei nordice.",
+      "cap": "Lată de 2–10 cm, adâncă de până la circa 5 cm. Corpurile fructifere tinere sunt mici bile cu o deschidere minusculă în vârf. Se deschid în cupe adânci, de la formă de urnă la formă de castron, care se aplatizează rar, cu marginea care rămâne curbată spre interior și poate fi crenelată, ondulată sau ruptă neregulat. În grupurile dese, cupele sunt strivite în forme neregulate. Suprafața interioară este netedă, de la brun-gălbui deschis la brun-ocru, adesea încrețită sau băloasă spre centru. Suprafața exterioară este albicioasă până la bej deschis sau ocru murdar, furfuracee și granuloasă, și devine mai netedă odată cu vârsta.",
+      "hymenium": "Suprafața fertilă este căptușeala interioară netedă a cupei. Nu este pliată, alveolată sau cu ghimpi, dar poate fi încrețită sau acoperită spre centru cu mici umflături în formă de bășici.",
+      "stipe": "Piciorul lipsește. Cupa stă direct pe substrat, cel mult cu o bază scurtă și îndesată, afundată în acesta.",
+      "flesh": "Groasă de circa 2–3 mm, de la ocru deschis la brun deschis, foarte fragilă și cerată, aproape translucidă când este umedă. Mirosul și gustul sunt blânde și neremarcabile.",
+      "sporePrint": "Albă. Sporii sunt elipsoidali, netezi, incolori și fără picături de ulei, de circa 19–24 × 10–14 µm. Ascele au opt spori, măsoară circa 320–380 × 18–25 µm și au vârful care se albăstrește în iod. Parafizele sunt subțiri, septate și ușor umflate la capăt.",
+      "habitat": "Saprotrofă pe materie organică bogată, în descompunere: gunoi de cal și de bovine, paie și fân în putrefacție, grămezi de compost, straturi de grădină, sere, mulci, așchii de lemn și rumeguș, și ocazional pe locuri arse. Crește de obicei în grupuri dese și este frecventă. În Europa Centrală fructifică din aprilie până în noiembrie, iar în Anglia poate fi găsită tot anul.",
+      "uses": "Necomestibilă. Unele ghiduri din Europa Centrală o dau drept comestibilă, dar nu este culeasă niciodată: carnea subțire este fragilă și neapetisantă, iar locurile unde crește sunt insalubre. Alte surse o consideră otrăvitoare dacă nu este bine fiartă, iar crudă sau insuficient preparată poate provoca tulburări gastrice. Nu merită mâncată.",
+      "confusion": "Peziza ammophila este o cupă brună care crește pe jumătate îngropată în nisipul gol al dunelor de coastă, cu exteriorul acoperit de nisip și cu marginea care se despică în lobi ca o lalea sau o stea, nu în grupuri dese pe gunoi de grajd. Helvella acetabulum este un pocal brun al solului de pădure, pe un picior robust cu coaste puternice care urcă pe pocal, în timp ce această ciupercă nu are picior. Urechea măgarului (Otidea onotica) este o cupă înaltă, galben-portocalie până la roz, despicată pe o parte ca o ureche, care crește pe solul pădurii. Sarcosphaera coronaria începe ca o bilă goală îngropată și se crapă în raze ascuțite, cu interiorul de la liliachiu la violet; este otrăvitoare și crește pe solul pădurii. Multe alte specii brune din genul Peziza arată asemănător și nu pot fi deosebite fără microscop.",
+      "notes": "Lățimea înregistrată de 2–10 cm acoperă corpurile fructifere europene tipice, iar unele ghiduri menționează grupuri de până la circa 12 cm. Cele mai utile caractere de teren sunt forma adâncă de urnă cu marginea răsfrântă, creșterea deasă pe gunoi de grajd, paie sau compost și lipsa piciorului. O determinare sigură în cadrul genului necesită microscop; sporii mari, netezi și fără picături și vârfurile ascelor care se albăstresc sunt caracterele-cheie. Dimensiunea piciorului nu este înregistrată, deoarece piciorul lipsește.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Сапротрофный сумчатый гриб с чашевидным плодовым телом, растущий на навозе, гниющей соломе, компосте и других богатых, удобренных или замульчированных почвах. Сначала он выглядит как маленький почти замкнутый шарик с узким отверстием наверху, затем превращается в глубокую кувшинообразную чашу, край которой остаётся завёрнутым внутрь и у зрелого гриба. Чаши часто растут тесно, прижатые друг к другу, и принимают неправильную форму. Внутренняя поверхность гладкая, светлая жёлто-коричневая до охристо-коричневой, наружная беловатая до светло-бежевой и мелкочешуйчатая. Ножки нет. Вид обычен и широко распространён в Европе и в более прохладных районах Северного полушария.",
+      "cap": "Шириной 2–10 см, глубиной до 5 см. Молодые плодовые тела — маленькие шарики с крошечным отверстием наверху. Они раскрываются в глубокие чаши, от кувшинообразных до чашевидных, которые редко распластываются, с краем, остающимся загнутым внутрь и бывающим зубчатым, волнистым или неровно надорванным. В плотных группах чаши сдавлены в неправильные формы. Внутренняя поверхность гладкая, светлая жёлто-коричневая до охристо-коричневой, часто морщинистая или пузырчатая к центру. Наружная поверхность беловатая до светло-бежевой или грязно-охристая, мелкочешуйчато-зернистая, с возрастом становится глаже.",
+      "hymenium": "Плодоносящая поверхность — гладкая внутренняя выстилка чаши. Она не складчатая, не ямчатая и не игольчатая, но может быть морщинистой или покрытой к центру мелкими пузыревидными бугорками.",
+      "stipe": "Ножки нет. Чаша сидит прямо на субстрате, самое большее с короткой, приземистой, погружённой в него основой.",
+      "flesh": "Толщиной около 2–3 мм, светло-охристая до светло-коричневой, очень хрупкая и восковидная, во влажном состоянии почти просвечивающая. Запах и вкус мягкие, невыразительные.",
+      "sporePrint": "Белый. Споры эллипсоидные, гладкие, бесцветные и без масляных капель, около 19–24 × 10–14 мкм. Сумки восьмиспоровые, около 320–380 × 18–25 мкм, с вершиной, синеющей в йоде. Парафизы тонкие, септированные, на конце слегка вздутые.",
+      "habitat": "Сапротроф на богатых разлагающихся органических остатках: на конском и коровьем навозе, гниющих соломе и сене, компостных кучах, садовых грядках, в теплицах, на мульче, древесной щепе и опилках, изредка на гарях. Обычно растёт плотными группами и встречается часто. В Центральной Европе плодоносит с апреля по ноябрь, а в Англии его можно найти круглый год.",
+      "uses": "Несъедобный. Некоторые центральноевропейские определители указывают его как съедобный, но его никогда не собирают: тонкая мякоть хрупкая и невкусная, а места произрастания загрязнены. Другие источники называют его ядовитым, если он плохо проварен, а сырой или недоваренный он может вызвать желудочное расстройство. Есть его не стоит.",
+      "confusion": "Peziza ammophila — буроватая чаша, растущая наполовину зарытой в голом песке прибрежных дюн, с покрытой песком наружной стороной и краем, раскрывающимся лопастями, как тюльпан или звезда, а не плотными группами на навозе. Лопастник бокальчатый (Helvella acetabulum) — коричневый бокал лесной почвы на крепкой ножке с сильными рёбрами, поднимающимися на бокал, тогда как у этого гриба ножки нет. Отидея ослиная (Otidea onotica) — высокая жёлто-оранжевая до розоватой чаша, разрезанная с одной стороны, как ухо, растущая на лесной почве. Саркосфера венечная (Sarcosphaera coronaria) начинает как зарытый полый шар и раскрывается заострёнными лучами, с сиреневой до фиолетовой внутренней поверхностью; она ядовита и растёт на лесной почве. Многие другие бурые виды рода Peziza выглядят похоже и неотличимы без микроскопа.",
+      "notes": "Указанная ширина 2–10 см охватывает типичные европейские плодовые тела, а некоторые определители упоминают скопления до примерно 12 см. Наиболее полезные полевые признаки — глубокая кувшинообразная форма с завёрнутым краем, тесный рост на навозе, соломе или компосте и отсутствие ножки. Надёжное определение внутри рода требует микроскопа; ключевые признаки — крупные гладкие споры без капель и синеющие вершины сумок. Размер ножки не указан, поскольку ножки нет.",
+      "names": [
+        "Пезиза пузырчатая"
+      ],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/Пецица_пузырчатая",
+        "https://www.wikidata.org/wiki/Q881801"
+      ],
+      "label": "Пецица пузырчатая"
+    },
+    "sk": {
+      "description": "Saprotrofná čiaškovitá vreckatá huba rastúca na hnoji, hnijúcej slame, komposte a inej bohatej, hnojenej alebo mulčovanej pôde. Začína ako malá, takmer uzavretá guľôčka s úzkym otvorom na vrchole a vyrastie do hlbokej, pohárovitej čiašky, ktorej okraj zostáva stočený dovnútra aj v zrelosti. Čiašky často rastú natesno vedľa seba a sú stlačené do nepravidelných tvarov. Vnútorná plocha je hladká, bledožltohnedá až okrovohnedá, vonkajšia plocha je belavá až bledobéžová a jemne otrubnatá. Hlúbik chýba. Je to bežný a rozšírený druh v Európe aj v chladnejších oblastiach severnej pologule.",
+      "cap": "Šírka 2–10 cm, hĺbka až asi 5 cm. Mladé plodnice sú malé guľôčky s drobným otvorom na vrchole. Otvárajú sa do hlbokých, pohárovitých až miskovitých čiašok, ktoré sa len zriedka rozovrú do plochy, s okrajom stále stočeným dovnútra, ktorý býva vrúbkovaný, vlnitý alebo nepravidelne roztrhaný. V hustých skupinách sú čiašky stlačené do nepravidelných tvarov. Vnútorná plocha je hladká, bledožltohnedá až okrovohnedá, často pokrčená alebo s pľuzgierikmi smerom k stredu. Vonkajšia plocha je belavá až bledobéžová alebo špinavookrová, otrubnato zrnitá a vekom sa zahladzuje.",
+      "hymenium": "Výtrusorodou plochou je hladká vnútorná výstelka čiašky. Nie je skladaná, jamkovaná ani ostnatá, môže však byť pokrčená alebo v strede pokrytá drobnými pľuzgierikovitými hrbolčekmi.",
+      "stipe": "Hlúbik chýba. Čiaška sedí priamo na substráte, najviac s krátkou, zavalitou bázou zapustenou do podkladu.",
+      "flesh": "Asi 2–3 mm hrubá, bledookrová až bledohnedá, veľmi krehká a voskovitá, za vlhka takmer priesvitná. Vôňa a chuť sú mierne a nevýrazné.",
+      "sporePrint": "Biely. Výtrusy sú elipsoidné, hladké, bezfarebné a bez olejových kvapiek, asi 19–24 × 10–14 µm. Vrecká sú osemvýtrusné, asi 320–380 × 18–25 µm, s vrcholmi, ktoré sa v jóde farbia na modro. Parafýzy sú štíhle, priehradkované a na konci mierne rozšírené.",
+      "habitat": "Saprotrofne na bohatých rozkladajúcich sa organických zvyškoch: na konskom a hovädzom hnoji, hnijúcej slame a sene, kompostoch, záhonoch, v skleníkoch, na mulči, štiepke a pilinách a príležitostne na spáleniskách. Zvyčajne rastie v hustých skupinách a je bežná. V strednej Európe plodí od apríla do novembra, v Anglicku ju možno nájsť celý rok.",
+      "uses": "Nejedlá. Niektoré stredoeurópske príručky ju uvádzajú ako jedlú, nikdy sa však nezbiera: tenká dužina je krehká a nechutná a miesta, na ktorých rastie, sú špinavé. Iné zdroje ju označujú za jedovatú, ak nie je dobre uvarená, a surová alebo nedovarená môže spôsobiť žalúdočné ťažkosti. Nestojí za jedenie.",
+      "confusion": "Čiaška pieskomilná (Peziza ammophila) je hnedastá čiaška, ktorá rastie napoly zaborená v holom piesku pobrežných dún, s vonkajšou stranou zakrytou pieskom a okrajom rozpraskaným na laloky ako tulipán alebo hviezda, nie v natesno rastúcich zhlukoch na hnoji. Chriapač kalíškovitý (Helvella acetabulum) je hnedý pohár lesnej pôdy na statnom hlúbiku so silnými rebrami, ktoré vybiehajú na pohár, kým táto huba hlúbik nemá. Uško oslie (Otidea onotica) je vysoká, žltooranžová až ružovkastá čiaška rozstrihnutá po jednej strane ako ucho a rastie na lesnej pôde. Tulipánovka fialová (Sarcosphaera coronaria) začína ako zaborená, dutá guľa a rozštiepi sa na špicaté cípy, s fialovolilavou výstelkou; je jedovatá a rastie v lesnej pôde. Mnohé iné hnedé druhy rodu Peziza vyzerajú podobne a bez mikroskopu sa nedajú odlíšiť.",
+      "notes": "Uložená šírka 2–10 cm pokrýva typické európske plodnice a niektoré príručky uvádzajú zhluky až asi 12 cm. Najužitočnejšími znakmi v teréne sú hlboký pohárovitý tvar s dovnútra stočeným okrajom, natesno rastúce zhluky na hnoji, slame či komposte a chýbajúci hlúbik. Spoľahlivé určenie v rámci rodu vyžaduje mikroskop; kľúčovými znakmi sú veľké, hladké výtrusy bez kvapiek a vrcholy vreciek farbiace sa na modro. Veľkosť hlúbika sa neukladá, pretože hlúbik chýba.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Peziza-vesiculosa/ciaska-voskova/rasnatka-voskova/ID30",
+        "https://www.inaturalist.org/taxa/118007",
+        "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+      ],
+      "label": "čiaška vosková"
+    },
+    "sl": {
+      "description": "Saprotrofna skledasta zaprtotrosnica, ki raste na gnoju, gnijoči slami, kompostu in drugih bogatih, pognojenih ali zastrtih tleh. Začne kot majhna, skoraj zaprta kroglica z ozko odprtino na vrhu in zraste v globoko, vrčasto skledico, katere rob ostane tudi v zrelosti zavit navznoter. Skledice pogosto rastejo stisnjene skupaj in so potisnjene v nepravilne oblike. Notranja ploskev je gladka, svetlo rumenorjava do okrasto rjava, zunanja ploskev pa je belkasta do svetlo bež in drobno luskasta. Beta ni. Je pogosta in razširjena v Evropi ter v hladnejših delih severne poloble.",
+      "cap": "Širina 2–10 cm, globina do približno 5 cm. Mladi plodovi so majhne kroglice z drobno odprtino na vrhu. Odprejo se v globoke, vrčaste do skledaste skledice, ki se redko razprejo v ploščo, z robom, ki ostane zavit navznoter in je nazobčan, valovit ali nepravilno raztrgan. V gostih skupinah so skledice stisnjene v nepravilne oblike. Notranja ploskev je gladka, svetlo rumenorjava do okrasto rjava, proti sredini pogosto nagubana ali z mehurčki. Zunanja ploskev je belkasta do svetlo bež ali umazano okrasta, luskasto zrnata, s starostjo pa postane gladkejša.",
+      "hymenium": "Plodna površina je gladka notranja obloga skledice. Ni nagubana, jamičasta ali iglasta, lahko pa je proti sredini nagubana ali prekrita z drobnimi mehurčastimi izboklinami.",
+      "stipe": "Beta ni. Skledica leži neposredno na podlagi, kvečjemu s kratko, čokato osnovo, vtisnjeno vanjo.",
+      "flesh": "Debelo približno 2–3 mm, svetlo okrasto do svetlo rjavo, zelo krhko in voskasto, ko je mokro, skoraj prosojno. Vonj in okus sta blaga in neizrazita.",
+      "sporePrint": "Bel. Trosi so elipsoidni, gladki, brezbarvni in brez oljnih kapljic, veliki približno 19–24 × 10–14 µm. Mešički so osemtrosni, veliki približno 320–380 × 18–25 µm, z vrhovi, ki se v jodu obarvajo modro. Parafize so vitke, pregrajene in na koncu rahlo razširjene.",
+      "habitat": "Saprotrofno na bogatih razkrajajočih se organskih ostankih: na konjskem in govejem gnoju, gnijoči slami in senu, kompostnih kupih, vrtnih gredah, v rastlinjakih, na mulču, sekancih in žagovini ter občasno na požariščih. Običajno raste v gostih skupinah in je pogosta. V srednji Evropi plodi od aprila do novembra, v Angliji pa jo lahko najdemo vse leto.",
+      "uses": "Neuživna. Nekateri srednjeevropski priročniki jo navajajo kot užitno, vendar je nikoli ne nabirajo: tanko meso je krhko in neokusno, mesta, kjer raste, pa so nečista. Drugi viri jo označujejo za strupeno, če ni dobro prekuhana, surova ali premalo kuhana pa lahko povzroči želodčne težave. Ni je vredno jesti.",
+      "confusion": "Peziza ammophila je rjavkasta skledica, ki raste napol zakopana v golem pesku obmorskih sipin, z zunanjostjo, prekrito s peskom, in robom, ki se razcepi v krpe kot tulipan ali zvezda, ne v stisnjenih šopih na gnoju. Pomladni loputar (Helvella acetabulum) je rjav kelih gozdnih tal na čokatem betu z močnimi rebri, ki segajo na kelih, ta goba pa beta nima. Oslovsko uho (Otidea onotica) je visoka, rumenooranžna do rožnata skledica, na eni strani razpočena kot uho, in raste na gozdnih tleh. Venčasta čaša (Sarcosphaera coronaria) se začne kot zakopana, votla krogla in se razpoči na koničaste žarke, z lila do vijoličasto oblogo; je strupena in raste v gozdnih tleh. Mnogo drugih rjavih vrst rodu Peziza je videti podobno in jih brez mikroskopa ni mogoče razlikovati.",
+      "notes": "Navedena širina 2–10 cm zajema značilne evropske plodove, nekateri priročniki pa omenjajo šope do približno 12 cm. Najuporabnejše lastnosti na terenu so globoka vrčasta oblika z navznoter zavitim robom, stisnjena rast na gnoju, slami ali kompostu in pomanjkanje beta. Zanesljiva določitev znotraj rodu zahteva mikroskop; ključne lastnosti so veliki, gladki trosi brez kapljic in vrhovi mešičkov, ki se obarvajo modro. Velikost beta ni shranjena, ker beta ni.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007",
+        "https://www.gobe.si/Gobe/PezizaVesiculosa"
+      ],
+      "label": "mehurjasta skledica"
+    },
+    "sr": {
+      "description": "Сапротрофна здјеласта гљива врећарица која расте на ђубриву, трулој слами, компосту и другом богатом, ђубреном или малчираном тлу. Почиње као мала, готово затворена куглица са уским отвором на врху и израсте у дубоку, вазну чашицу чија ивица остаје увијена ка унутра и у зрелости. Чашице често расту збијене једна уз другу и утиснуте су у неправилне облике. Унутрашња површина је глатка, светла жутосмеђа до окер смеђа, а спољашња површина беличаста до светлобеж и ситно љускава. Дршке нема. Честа је и распрострањена у Европи и у хладнијим деловима северне хемисфере.",
+      "cap": "Ширина 2–10 цм, дубина до око 5 цм. Млада плодна тела су мале куглице са ситним отвором на врху. Отварају се у дубоке, вазне до здјеласте чашице које се ретко рашире у плочу, са ивицом која остаје увијена ка унутра и назубљена је, таласаста или неправилно раздерана. У густим групама чашице су стиснуте у неправилне облике. Унутрашња површина је глатка, светла жутосмеђа до окер смеђа, често наборана или са мехурићима према средини. Спољашња површина је беличаста до светлобеж или прљаво окер, љускаво зрнаста, а старењем постаје глаћа.",
+      "hymenium": "Плодна површина је глатка унутрашња облога чашице. Није наборана, јамичаста ни бодљикава, али може бити смежурана или прекривена ситним мехурићастим избочинама према средини.",
+      "stipe": "Дршке нема. Чашица седи директно на подлози, највише са кратком, здепастом основом уроњеном у њу.",
+      "flesh": "Дебело око 2–3 мм, светло окер до светлосмеђе, врло кртко и воштано, влажно готово провидно. Мирис и укус су благи и неизражени.",
+      "sporePrint": "Бео. Споре су елипсоидне, глатке, безбојне и без капљица уља, величине око 19–24 × 10–14 µm. Врећице су осмоспорне, величине око 320–380 × 18–25 µm, са врховима који се у јоду боје плаво. Парафизе су витке, преграђене и на врху благо проширене.",
+      "habitat": "Сапротрофно на богатим распадајућим органским остацима: на коњском и говеђем ђубриву, трулој слами и сену, гомилама компоста, баштенским лејама, у стакленицима, на малчу, дрвној сечки и пиљевини и повремено на спаљеним местима. Обично расте у густим групама и честа је. У централној Европи плоди од априла до новембра, а у Енглеској се може наћи током целе године.",
+      "uses": "Нејестива. Неки средњоевропски приручници наводе је као јестиву, али се никада не бере: танко месо је кртко и неукусно, а места на којима расте су нечиста. Други извори сматрају је отровном ако није добро кувана, а сирова или недовољно кувана може изазвати стомачне тегобе. Није је вредно јести.",
+      "confusion": "Peziza ammophila је смеђкаста чашица која расте напола укопана у голом песку приморских дина, са спољашњом страном прекривеном песком и ивицом која се цепа у режњеве попут лале или звезде, а не у збијеним групама на ђубриву. Helvella acetabulum је смеђа чаша шумског тла на здепастој дршци са јаким ребрима која се протежу на чашу, док ова гљива нема дршке. Otidea onotica је висока, жутонарански до ружичаста чашица расечена са једне стране попут уха, а расте на шумском тлу. Sarcosphaera coronaria почиње као укопана, шупља кугла и пуца на шиљате краке, са љубичастом до лила облогом; отровна је и расте у шумском тлу. Многе друге смеђе врсте рода Peziza изгледају слично и без микроскопа их није могуће разликовати.",
+      "notes": "Наведена ширина 2–10 цм обухвата типична европска плодна тела, а неки приручници помињу групе до око 12 цм. Најкориснија обележја на терену су дубок вазни облик са увијеном ивицом, збијен раст на ђубриву, слами или компосту и непостојање дршке. Поуздано одређивање унутар рода захтева микроскоп; кључна обележја су велике, глатке споре без капљица и врхови врећица који се боје плаво. Величина дршке се не похрањује јер дршке нема.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En saprotrof sporsäcksvamp med skålformig fruktkropp på gödsel, ruttnande halm, kompost och annan näringsrik, gödslad eller mulchad mark. Den börjar som en liten, nästan sluten kula med en smal öppning överst och växer till en djup, urnformad skål vars kant förblir inrullad även i mogen ålder. Skålarna växer ofta tätt tillsammans och trycks in i oregelbundna former. Insidan är slät, ljust gulbrun till ockrabrun, och utsidan är vitaktig till ljust beige och fint kornig-fjällig. Fot saknas. Den är vanlig och utbredd i Europa och i de kyligare delarna av norra halvklotet.",
+      "cap": "2–10 cm bred, upp till cirka 5 cm djup. Unga fruktkroppar är små kulor med en liten öppning överst. De öppnar sig till djupa, urnformade till skålformade skålar som sällan plattas ut, med en kant som förblir böjd inåt och som kan vara naggad, vågig eller oregelbundet rivd. I täta grupper är skålarna hoptryckta i oregelbundna former. Insidan är slät, ljust gulbrun till ockrabrun, ofta skrynklig eller blåsig mot mitten. Utsidan är vitaktig till ljust beige eller smutsigt ockra, kornig-fjällig och blir slätare med åldern.",
+      "hymenium": "Den fertila ytan är skålens släta insida. Den är inte veckad, gropig eller taggig, men kan vara skrynklig eller täckt av små blåsliknande knölar mot mitten.",
+      "stipe": "Fot saknas. Skålen sitter direkt på underlaget, högst med en kort, tjock bas som sjunkit ner i det.",
+      "flesh": "Cirka 2–3 mm tjockt, ljust ockra till ljusbrunt, mycket sprött och vaxartat, när det är vått nästan genomskinligt. Lukt och smak är milda och intetsägande.",
+      "sporePrint": "Vitt. Sporerna är ellipsoida, släta, färglösa och utan oljedroppar, cirka 19–24 × 10–14 µm. Sporsäckarna är åttasporiga, cirka 320–380 × 18–25 µm, med toppar som färgas blå i jod. Parafyserna är smala, septerade och något svullna i spetsen.",
+      "habitat": "Saprotrof på näringsrikt, förmultnande organiskt material: på häst- och kogödsel, ruttnande halm och hö, komposthögar, trädgårdsland, i växthus, på mulch, flis och sågspån och ibland på brandfläckar. Den växer oftast i täta grupper och är vanlig. I Mellaneuropa fruktificerar den från april till november, och i England kan den hittas hela året.",
+      "uses": "Oätlig. Vissa mellaneuropeiska svampböcker anger den som ätlig, men den plockas aldrig: det tunna köttet är sprött och oaptitligt och växtplatserna är orena. Andra källor kallar den giftig om den inte är ordentligt genomkokt, och rå eller otillräckligt tillagad kan den ge magbesvär. Den är inte värd att äta.",
+      "confusion": "Dynskål (Peziza ammophila) är en brunaktig skål som växer halvt nedgrävd i bar kustdynsand, med en sandskorpig utsida och en kant som spricker upp i flikar som en tulpan eller en stjärna, inte i täta grupper på gödsel. Pokalmurkla (Helvella acetabulum) är en brun bägare på skogsmark på en kraftig fot med starka revben som löper upp på bägaren, medan denna svamp saknar fot. Stort haröra (Otidea onotica) är en hög, gulorange till rosa skål som är kluven på ena sidan som ett öra och växer på skogsmark. Kronskål (Sarcosphaera coronaria) börjar som en nedgrävd, ihålig kula och spricker upp i spetsiga strålar, med en lila till violett insida; den är giftig och växer på skogsmark. Många andra bruna arter i släktet Peziza ser likadana ut och går inte att skilja åt utan mikroskop.",
+      "notes": "Den lagrade bredden 2–10 cm täcker typiska europeiska fruktkroppar, och vissa böcker nämner grupper på upp till cirka 12 cm. De mest användbara fältkaraktärerna är den djupa urnformen med inrullad kant, den täta växten på gödsel, halm eller kompost och avsaknaden av fot. Säker bestämning inom släktet kräver mikroskop; de stora, släta sporerna utan droppar och de blåfärgade sporsäckstopparna är nyckelkaraktärerna. Ingen fotstorlek är lagrad eftersom fot saknas.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Kompostskål",
+        "https://www.inaturalist.org/taxa/118007",
+        "https://www.latvijasdaba.lv/senes/peziza-vesiculosa-bull/"
+      ],
+      "label": "kompostskål"
+    },
+    "tr": {
+      "description": "Gübre, çürüyen saman, kompost ve diğer zengin, gübrelenmiş ya da malçlanmış topraklarda yetişen, fincan biçimli meyve cisimli saprofit (saprotrof) bir askomiset mantardır. Üst kısmında dar bir açıklık bulunan, neredeyse kapalı küçük bir top olarak başlar ve kenarı olgunlukta bile içe doğru kıvrık kalan, derin, urna biçimli bir kadehe dönüşür. Kadehler çoğu zaman birbirine sıkışık büyür ve düzensiz biçimlere ezilir. İç yüzeyi pürüzsüz, açık sarımsı kahverengiden okr kahverengisine kadardır; dış yüzeyi beyazımsıdan açık bej renge kadar olup ince kepeklidir. Sapı yoktur. Avrupa'da ve kuzey yarımkürenin daha serin bölgelerinde yaygın ve sık görülen bir türdür.",
+      "cap": "2–10 cm genişliğinde, yaklaşık 5 cm derinliğe kadar. Genç meyve cisimleri üstünde küçük bir açıklık bulunan küçük toplardır. Derin, urna biçiminden kase biçimine kadar değişen kadehler halinde açılırlar; bunlar nadiren düzleşir, kenarları içe kıvrık kalır ve tırtıklı, dalgalı ya da düzensiz yırtık olabilir. Sık gruplarda kadehler düzensiz biçimlere sıkışır. İç yüzey pürüzsüz, açık sarımsı kahverengiden okr kahverengisine kadardır; merkeze doğru sıklıkla buruşuk ya da kabarcıklıdır. Dış yüzey beyazımsıdan açık bej ya da kirli okr rengine kadardır, kepekli-granüllüdür ve yaşla birlikte daha pürüzsüz hale gelir.",
+      "hymenium": "Verimli yüzey kadehin pürüzsüz iç astarıdır. Kıvrımlı, çukurlu ya da dikenli değildir, ancak merkeze doğru buruşuk olabilir veya küçük kabarcık benzeri çıkıntılarla kaplı olabilir.",
+      "stipe": "Sap yoktur. Kadeh doğrudan substratın üzerinde oturur; olsa olsa içine gömülmüş kısa, bodur bir tabanı bulunur.",
+      "flesh": "Yaklaşık 2–3 mm kalınlığında, açık okrdan açık kahverengiye kadar, çok kırılgan ve mumsu, ıslakken neredeyse yarı saydamdır. Koku ve tat hafif ve belirsizdir.",
+      "sporePrint": "Beyaz. Sporlar elipsoit, pürüzsüz, renksiz ve yağ damlacıklarından yoksundur; yaklaşık 19–24 × 10–14 µm boyutundadır. Askuslar sekiz sporludur, yaklaşık 320–380 × 18–25 µm boyutundadır ve uçları iyotta maviye boyanır. Parafizler ince, bölmeli ve uçta hafifçe şişkindir.",
+      "habitat": "Zengin, ayrışan organik madde üzerinde saprofit olarak: at ve sığır gübresi, çürüyen saman ve ot, kompost yığınları, bahçe tarhları, seralar, malç, odun yongası ve talaş üzerinde ve ara sıra yanmış topraklarda yaşar. Genellikle sık gruplar halinde büyür ve yaygındır. Orta Avrupa'da nisandan kasıma kadar meyve verir; İngiltere'de yıl boyunca bulunabilir.",
+      "uses": "Yenmez. Bazı Orta Avrupa rehberleri onu yenilebilir olarak gösterir, ancak asla toplanmaz: ince eti kırılgan ve iştah açıcı değildir, yetiştiği yerler de temiz değildir. Diğer kaynaklar iyi pişirilmediğinde zehirli olduğunu belirtir; çiğ ya da yeterince pişmemiş olarak yenirse mide rahatsızlığına yol açabilir. Yemeye değmez.",
+      "confusion": "Peziza ammophila, kıyı kumullarının çıplak kumuna yarı gömülü büyüyen, dışı kumla kaplı ve kenarı lale ya da yıldız gibi loblara ayrılan kahverengimsi bir fincandır; gübre üzerinde sık gruplar halinde büyümez. Helvella acetabulum, orman toprağında, kadehe kadar uzanan güçlü kaburgalara sahip sağlam bir sap üzerinde duran kahverengi bir kadehtir; bu mantarın ise sapı yoktur. Otidea onotica, tek yanından kulak gibi yarılmış, uzun, sarımsı turuncudan pembemsiye kadar değişen bir fincandır ve orman toprağında büyür. Sarcosphaera coronaria gömülü, içi boş bir top olarak başlar ve sivri ışınlara yarılır, iç yüzü leylaktan mora kadardır; zehirlidir ve orman toprağında büyür. Peziza cinsinin birçok diğer kahverengi türü benzer görünür ve mikroskop olmadan ayırt edilemez.",
+      "notes": "Kaydedilen 2–10 cm genişlik tipik Avrupa meyve cisimlerini kapsar; bazı rehberler yaklaşık 12 cm'ye varan kümelerden söz eder. En yararlı arazi özellikleri, içe kıvrık kenarlı derin urna biçimi, gübre, saman ya da kompost üzerinde sıkışık büyüme ve sapın bulunmamasıdır. Cins içinde güvenilir teşhis mikroskop gerektirir; iri, pürüzsüz, damlacıksız sporlar ve maviye boyanan askus uçları anahtar özelliklerdir. Sap bulunmadığı için sap boyutu kaydedilmemiştir.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007"
+      ],
+      "label": "Fışkı Fincanı"
+    },
+    "uk": {
+      "description": "Сапротрофний сумчастий гриб із чашоподібним плодовим тілом, що росте на гною, гнилій соломі, компості та інших багатих, удобрених або замульчованих ґрунтах. Спочатку він має вигляд маленької майже замкненої кульки з вузьким отвором угорі, потім перетворюється на глибоку глекоподібну чашу, край якої залишається загорнутим досередини й у зрілого гриба. Чаші часто ростуть тісно, притиснуті одна до одної, і набувають неправильної форми. Внутрішня поверхня гладка, світла жовто-коричнева до охристо-коричневої, зовнішня білувата до світло-бежевої та дрібнолускова. Ніжки немає. Вид звичайний і поширений у Європі та в прохолодніших районах Північної півкулі.",
+      "cap": "Завширшки 2–10 см, завглибшки до 5 см. Молоді плодові тіла — маленькі кульки з крихітним отвором угорі. Вони розкриваються в глибокі чаші, від глекоподібних до мисковидних, які рідко розпластуються, з краєм, що залишається загорнутим досередини та буває зубчастим, хвилястим або нерівно надірваним. У щільних групах чаші стиснуті в неправильні форми. Внутрішня поверхня гладка, світла жовто-коричнева до охристо-коричневої, часто зморшкувата або пухирчаста до центру. Зовнішня поверхня білувата до світло-бежевої або брудно-охристої, дрібнолускато-зерниста, з віком стає гладкішою.",
+      "hymenium": "Плодоносна поверхня — гладка внутрішня вистилка чаші. Вона не складчаста, не ямкувата й не голчаста, але може бути зморшкуватою або вкритою до центру дрібними пухирчастими горбками.",
+      "stipe": "Ніжки немає. Чаша сидить безпосередньо на субстраті, щонайбільше з короткою, присадкуватою основою, зануреною в нього.",
+      "flesh": "Завтовшки близько 2–3 мм, світло-охриста до світло-коричневої, дуже крихка й воскоподібна, у вологому стані майже прозора. Запах і смак м'які, невиразні.",
+      "sporePrint": "Білий. Спори еліпсоїдні, гладкі, безбарвні й без олійних крапель, близько 19–24 × 10–14 мкм. Сумки восьмиспорові, близько 320–380 × 18–25 мкм, з верхівкою, що синіє в йоді. Парафізи тонкі, септовані, на кінці злегка здуті.",
+      "habitat": "Сапротроф на багатих органічних рештках, що розкладаються: на кінському та коров'ячому гної, гнилій соломі та сіні, компостних купах, садових грядках, у теплицях, на мульчі, деревній щепі й тирсі, зрідка на згарищах. Зазвичай росте щільними групами й трапляється часто. У Центральній Європі плодоносить з квітня по листопад, а в Англії його можна знайти цілий рік.",
+      "uses": "Неїстівний. Деякі центральноєвропейські довідники вказують його як їстівний, але його ніколи не збирають: тонка м'якоть крихка й несмачна, а місця зростання забруднені. Інші джерела називають його отруйним, якщо він погано проварений, а сирий або недоварений він може спричинити шлункові розлади. Їсти його не варто.",
+      "confusion": "Peziza ammophila — буроваста чаша, що росте наполовину закопаною в голому піску прибережних дюн, із вкритою піском зовнішньою стороною та краєм, що розкривається лопатями, як тюльпан або зірка, а не щільними групами на гною. Helvella acetabulum — коричневий келих лісового ґрунту на міцній ніжці із сильними ребрами, що піднімаються на келих, тоді як у цього гриба ніжки немає. Отидея осляча (Otidea onotica) — висока жовто-оранжева до рожевуватої чаша, розрізана з одного боку, як вухо, що росте на лісовому ґрунті. Sarcosphaera coronaria починається як закопана порожниста куля й розкривається гострими променями, із бузковою до фіолетової внутрішньою поверхнею; вона отруйна й росте на лісовому ґрунті. Багато інших бурих видів роду Peziza виглядають подібно, і їх неможливо розрізнити без мікроскопа.",
+      "notes": "Зазначена ширина 2–10 см охоплює типові європейські плодові тіла, а деякі довідники згадують скупчення до приблизно 12 см. Найкорисніші польові ознаки — глибока глекоподібна форма із загорнутим краєм, щільний ріст на гною, соломі чи компості та відсутність ніжки. Надійне визначення в межах роду потребує мікроскопа; ключові ознаки — великі гладкі спори без крапель і верхівки сумок, що синіють. Розмір ніжки не збережено, бо ніжки немає.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/Пецица_пухирчаста"
+      ],
+      "label": "Пецица пухирчаста"
+    },
+    "zh": {
+      "description": "一種腐生的子囊菌，子實體呈杯狀，生長於糞肥、腐爛的稻草、堆肥以及其他肥沃、施過肥或覆有覆蓋物的土壤上。起初是頂端有狹窄開口、幾乎封閉的小球，之後發育成深而呈壺形的杯，邊緣即使成熟後仍向內捲曲。杯常密集生長，彼此擠壓成不規則的形狀。內表面平滑，淡黃褐色至赭褐色，外表面白色至淡米色，具細小的糠狀鱗屑。無菌柄。在歐洲及北半球較涼爽的地區常見，分布廣泛。",
+      "cap": "寬 2–10 cm，深可達約 5 cm。幼小的子實體為頂端有微小開口的小球。它們張開成深杯，形狀從壺形到碗形，很少完全攤平，邊緣始終向內彎曲，可呈鋸齒狀、波狀或不規則撕裂。在密集的群體中，杯被擠壓成不規則的形狀。內表面平滑，淡黃褐色至赭褐色，向中央常有皺紋或起泡。外表面白色至淡米色或髒赭色，糠狀粒狀，隨年齡增長而變得較平滑。",
+      "hymenium": "產孢面是杯內側平滑的襯層。它不呈褶狀、凹坑狀或刺狀，但向中央可能有皺紋，或覆有細小的泡狀突起。",
+      "stipe": "無菌柄。杯直接著生於基質上，至多有一個短而粗壯、陷入基質中的基部。",
+      "flesh": "厚約 2–3 mm，淡赭色至淡褐色，非常脆且呈蠟質，濕時近乎半透明。氣味和味道溫和，無特殊之處。",
+      "sporePrint": "白色。孢子橢圓形，平滑，無色，不含油滴，約 19–24 × 10–14 µm。子囊含八個孢子，約 320–380 × 18–25 µm，頂端遇碘變藍。側絲纖細，有隔，頂端略膨大。",
+      "habitat": "腐生於富含養分、正在分解的有機物上：馬糞和牛糞、腐爛的稻草和乾草、堆肥堆、花園苗床、溫室、覆蓋物、木屑和鋸末，偶爾也見於燒過的土地。通常成密集群體生長，十分常見。在中歐，於四月至十一月結實；在英格蘭，全年皆可發現。",
+      "uses": "不可食。一些中歐的圖鑑將其列為可食，但從不採集：薄薄的菌肉脆弱而不可口，而且生長的地方不潔淨。其他資料則稱其若未煮熟即有毒，生食或未充分煮熟可能引起腸胃不適。不值得食用。",
+      "confusion": "Peziza ammophila 是半埋於海岸沙丘裸沙中生長的褐色杯狀菌，外表附著沙粒，邊緣像鬱金香或星星一樣裂成裂片，不會密集叢生於糞肥上。Helvella acetabulum 是長在林地土壤上的褐色高腳杯，生於粗壯的柄上，柄上有明顯的稜脊一直延伸到杯上，而本種沒有柄。Otidea onotica 是高大的黃橙色至粉紅色杯狀菌，一側像耳朵一樣裂開，生於林地土壤上。Sarcosphaera coronaria 起初是埋在土中的空心球，之後裂成尖尖的放射狀裂片，內表面為淡紫色至紫色；有毒，生於林地土壤上。Peziza 屬的許多其他褐色種類外觀相似，沒有顯微鏡無法區分。",
+      "notes": "記錄的寬度 2–10 cm 涵蓋典型的歐洲子實體，一些圖鑑提到可達約 12 cm 的群體。野外最有用的特徵是邊緣內捲的深壺形、密集生長於糞肥、稻草或堆肥上，以及沒有菌柄。要在屬內可靠鑑定需要顯微鏡；大型、平滑、無油滴的孢子和遇碘變藍的子囊頂端是關鍵特徵。由於沒有菌柄，因此未記錄菌柄大小。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.inaturalist.org/taxa/118007",
+        "https://www.wikidata.org/wiki/Q881801",
+        "https://champyves.pages-perso.free.fr/champignons/fichier_htm/autres/Peziza_vesiculosa.htm"
+      ],
+      "label": "泡质盘菌"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Helvella vesiculosa",
+      "author": "(Bull.) Bolton",
+      "year": 1791,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Scodellina vesiculosa",
+      "author": "(Bull.) Gray",
+      "year": 1821,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Pustularia vesiculosa",
+      "author": "(Bull.) Fuckel",
+      "year": 1870,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Aleuria vesiculosa",
+      "author": "(Bull.) Gillet",
+      "year": 1879,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Plicaria vesiculosa",
+      "author": "(Bull.) D.S. Hone",
+      "year": 1909,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Galactinia vesiculosa",
+      "author": "(Bull.) Le Gal",
+      "year": 1953,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Peziza isochroa",
+      "author": "(Pers.) Quél.",
+      "year": 1878,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Aleuria isochroa",
+      "author": "(Pers.) Gillet",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Patellea coriariae",
+      "author": "(Pers.) Sacc.",
+      "year": 1889,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Rhopalomyces pallidus",
+      "author": "Berk. & Broome",
+      "year": 1851,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Oedocephalum pallidum",
+      "author": "(Berk. & Broome) Costantin ex Thaxt.",
+      "year": 1891,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Urnula minor",
+      "author": "Fr.",
+      "year": 1851,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Peziza stevensoniana",
+      "author": "Ellis",
+      "year": 1882,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Pustularia stevensoniana",
+      "author": "Ellis ex Rehm",
+      "year": 1894,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 305,
+  "citation": "Hist. Champ. Fr. (Paris) 1(2): 270, tab. 457, fig. 1 (1791)"
+},
+{
+  "name": "Cudonia circinans",
+  "author": "(Pers.) Fr.",
+  "family": "Cudoniaceae",
+  "genus": "Cudonia",
+  "order": "Rhytismatales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Ascomycota",
+    "Pezizomycotina",
+    "Leotiomycetes",
+    "Leotiomycetidae",
+    "Rhytismatales",
+    "Cudoniaceae",
+    "Cudonia"
+  ],
+  "summary": [
+    "Rhytismatales",
+    "Cudoniaceae",
+    "Cudonia"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "smooth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 1.0,
+  "capTo": 2.0,
+  "stipeHeightFrom": 1.5,
+  "stipeHeightTo": 3.0,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "kulatěnka horská",
+    "da": "hekserings-hjelmmorkel",
+    "de": "Helm-Kreisling",
+    "en": "redleg jellybaby",
+    "fi": "tummajalkanupikka",
+    "fr": "cudonie circulaire",
+    "hu": "bordás pajzsgomba",
+    "ja": "ホテイタケ",
+    "lt": "apskritasis šalmagrybis",
+    "pl": "hełmik okrągławy",
+    "sk": "kudónia horská",
+    "sl": "kolobarna ščitoglavka",
+    "sv": "mössmurkling"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Helmkreisling"
+    ],
+    "en": [
+      "redleg jellybelly"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "cudonie en cercles"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "huvudmurkla"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=226574",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=226574",
+      "https://api.gbif.org/v1/species/8907562",
+      "https://api.checklistbank.org/dataset/3LR/taxon/6BP5K",
+      "https://www.wikidata.org/wiki/Q10593706",
+      "https://www.inaturalist.org/taxa/183199",
+      "https://www.nahuby.sk/atlas-hub/Cudonia-circinans/kudonia-horska/-/ID227",
+      "https://www.myko.cz/myko-atlas/Cudonia-circinans/",
+      "https://hu.wikipedia.org/wiki/Bord%C3%A1s_pajzsgomba",
+      "https://pl.wikipedia.org/wiki/Hełmik_okrągławy",
+      "https://et.wikipedia.org/wiki/Cudonia_circinans",
+      "https://www.123pilzsuche.de/daten/details/Helmkreisling.htm",
+      "https://www.dgfm-ev.de/de/pilze-sammeln/giftpilze-vergiftungen",
+      "https://www.mykoweb.com/CAF/species/Cudonia_circinans.html",
+      "https://www.mushroomexpert.com/cudonia_circinans.html",
+      "https://www.gbif.org/species/8907562",
+      "https://www.catalogueoflife.org/data/taxon/6BP5K",
+      "https://fungiatlas.com/cudonia-circinans/"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Cudonia-circinans/",
+      "https://www.biolib.cz/en/taxon/id99764/",
+      "https://www.inaturalist.org/taxa/183199",
+      "https://www.wikidata.org/wiki/Q10593706"
+    ],
+    "da": [
+      "https://www.gbif.org/species/8907562",
+      "https://www.catalogueoflife.org/data/taxon/6BP5K"
+    ],
+    "de": [
+      "https://www.dgfm-ev.de/de/pilze-sammeln/giftpilze-vergiftungen",
+      "https://www.123pilzsuche.de/daten/details/Helmkreisling.htm",
+      "https://www.gbif.org/species/8907562"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "https://www.gbif.org/species/8907562",
+      "https://www.inaturalist.org/taxa/183199",
+      "https://www.wikidata.org/wiki/Q10593706"
+    ],
+    "fr": [
+      "https://inpn.mnhn.fr/espece/cd_nom/",
+      "https://www.gbif.org/species/8907562",
+      "https://www.inaturalist.org/taxa/183199"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Bord%C3%A1s_pajzsgomba",
+      "https://gombanet.hu/latin-magyar-online-nevjegyzek-2017",
+      "https://www.gbif.org/species/8907562"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.mycology-jp.org/html/checklist_wlist.html",
+      "https://www.gbif.org/species/8907562"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://www.gbif.org/species/8907562"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Hełmik_okrągławy",
+      "https://www.gbif.org/species/8907562"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Cudonia-circinans/kudonia-horska/-/ID227",
+      "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=306296",
+      "https://api.inaturalist.org/v1/taxa/183199?locale=sk",
+      "https://www.gbif.org/species/8907562"
+    ],
+    "sl": [
+      "https://www.gobe.si/Gobe/GobeIndexSI",
+      "https://www.gbif.org/species/8907562",
+      "https://www.inaturalist.org/taxa/183199"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.dyntaxa.se/",
+      "https://sv.wikipedia.org/wiki/M%C3%B6ssmurkling",
+      "https://www.gbif.org/species/8907562"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "added": "2026-12-04",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_1.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/103622981/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_2.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/586630533/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/355949084/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_4.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/723615723/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_5.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/153875316/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Cudonia_circinans_adrian_supplied.jpeg (from ~/Downloads), 896×1200 RGB JPEG, SHA-256 1a10c7b001380270c7532f6e10278e76e18d2558f76c9da846497ff4b9f08bf3, EXIF Orientation 1, no alpha, signed “Gemini”; not regenerated or edited. A numeric read of the signature ink puts it at about x 736–806, y 1007–1037 of the source, which is about 42 px (84 px after 2×) inside the right edge of the centred 48 px side trim, so the trim does not clip it. The trim does cut about 13 source px of the curled right lip of the right-hand section drawing (artwork ink at x 848–861, y 560–607); no paper-only margin was added. The source was trimmed 48 px left and right (800×1200, exactly 2:3), enlarged uniformly 2× (Lanczos) to 1600×2400 and 400×600, and laid on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (SHA-256 5e6204c8d86cc084b67bd060f91306198707522602e86479f66d43995440eaa3, trim=48, weighted; tool not modified; no cutout, spatial mask, fill, repaint or restoration). @1600 SHA-256 f32c3327e6113a7544e92befa1834dd53e4732b31ddb6aa635f325df19f9fa69; @400 SHA-256 357663cfb163c0d34dac3a8c006da01b928dc028b732e763dc8cfe67166c1b97. Credit Adrian Benko (Gemini)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_1.webp",
+      "author": "Jason Grant",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/103622981/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_2.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/586630533/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/355949084/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_4.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/723615723/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Rhytismatales/Cudoniaceae/Cudonia_circinans/Cudonia_circinans_5.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/153875316/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر كيسي صغير له رأس درني الشكل يشبه الوسادة على ساق نحيلة، ينمو غالبًا في فرشة الإبر والطحالب في الغابات الصنوبرية في المناطق التلالية والجبلية. لون الرأس كريمي إلى بني مائل إلى الوردي، ويجلس على ساق أغمق بوضوح بنية أرجوانية. تنمو الأجسام الثمرية متفرقة أو في مجموعات، وأحيانًا في حلقات. وهو نادر في أجزاء واسعة من أوروبا، ويوجد أيضًا في آسيا وأمريكا الشمالية.",
+      "cap": "عرضها ١–٢ سم، وأحيانًا حتى ٣ سم. القبعة (الرأس) وسادية الشكل غير منتظمة إلى محدبة، درنية ومتموجة، وحافتها ملتفة إلى الأسفل والداخل. السطح العلوي جاف وأملس ومطفأ، وأحيانًا مجعد قليلًا، بلونه كريمي إلى بني مصفر وردي شاحب أو بيج مغرّي شاحب. السطح السفلي مشابه في اللون، أملس إلى مجعد قليلًا، وقد تمتد أضلاع الساق عليه مسافة قصيرة.",
+      "hymenium": "سطح أملس. تغطي الطبقة الحاملة للأبواغ السطح الأملس للرأس. لا توجد صفائح ولا أنابيب ولا أشواك.",
+      "stipe": "ارتفاعها ١٫٥–٣ سم، وأحيانًا حتى ٥ سم، وسمكها ٢–٥ مم. الساق جافة وملساء أو زغبية جدًا بدقة عند القاعدة، وغالبًا ما تكون مفلطحة قليلًا أو منحنية وأعرض قليلًا في الأعلى. وعادةً ما تحمل أخاديد أو أضلاعًا طولية، وهي بنية وردية إلى بنية أرجوانية، أغمق بوضوح من الرأس وأغمق ما تكون عند القاعدة حيث تتصل بغزل فطري أصفر كبريتي في التربة.",
+      "flesh": "اللحم رقيق، مبيض إلى أصفر شاحب، مطاطي إلى غضروفي قليلًا وليس هلاميًا. الرائحة والطعم معتدلان وغير مميزين.",
+      "sporePrint": "أبيض. الأبواغ طويلة إبرية الشكل، ملساء، عديمة اللون وغالبًا منحنية قليلًا، بحجم نحو ٣٥–٤٠ × ١٫٥–٢٫٥ ميكرومتر. تبلغ أبعاد الأكياس الزقية نحو ٧٥–١٢٥ × ٨–١١ ميكرومتر، والخيوط العقيمة (البارافيزات) الخيطية، نحو ٧٥–١٥٠ × ٢–٣ ميكرومتر، منحنية أو معقوفة عند الطرف.",
+      "habitat": "متفرق إلى عناقيد، وغالبًا في مجموعات كثيفة أو حلقات، في الطحالب وفرشة الإبر السميكة والخشب المتحلل جيدًا في الغابات الصنوبرية، خصوصًا تحت أشجار التنوب في المناطق التلالية والجبلية. يثمر في أوروبا من يوليو إلى أكتوبر، وخاصة في أغسطس وسبتمبر، ومن المرجح أنه مترمّم. وهو نادر في أجزاء واسعة من أوروبا.",
+      "uses": "سام. لا يؤكل. يُذكر أنه يحتوي على الجيروميترين، السم المعروف أيضًا في الفطر Gyromitra esculenta، وهو سم قد يضر بالكبد والجهاز العصبي. لا تأكله نيئًا ولا مطبوخًا: فالغلي أو التجفيف لا يجعلان الجيروميترين وسموم الهيدرازين المرتبطة به آمنة بصورة موثوقة، كما أن الأبخرة المتصاعدة سامة أيضًا.",
+      "confusion": "يتميز Leotia lubrica برأس هلامي لزج أصفر إلى أخضر زيتوني وعادةً أكبر، على ساق بلون مشابه، بينما لهذا الفطر رأس جاف مطفأ كريمي إلى بني مصفر وردي على ساق أغمق. أما Helvella crispa فله قبعة سرجية الشكل مفصصة بيضاء إلى مغرية شاحبة على ساق بيضاء سميكة ذات أضلاع عميقة، وهو أكبر بكثير. وتشبهه أيضًا بعض الفطور الصغيرة القريبة، ولا يمكن تمييز بعضها إلا بحجم الأبواغ تحت المجهر.",
+      "notes": "الحجم المحفوظ هو ١–٢ سم للرأس و١٫٥–٣ × ٠٫٢–٠٫٥ سم للساق. تذكر بعض المصادر الألمانية رؤوسًا حتى ٣ سم وسيقانًا حتى ٥ سم. تتركز السجلات في أوروبا بين يوليو وأكتوبر، مع ذروة في أغسطس وسبتمبر. وهو نادر ومدرج في قوائم حمراء وطنية، مثلًا بوصفه معرضًا للخطر (Vulnerable) في بولندا ومهددًا بالانقراض (Endangered) في ألمانيا. تصف المصادر السمّية بشكل مختلف: بعضها يسميه غير صالح للأكل فقط، وبعضها يذكر الجيروميترين أو سموم هيدرازين مرتبطة. ينبغي اعتباره سامًا.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка торбеста гъба с бучкава, възглавничеста главичка върху тънко пънче, която расте главно в иглолистната постилка и мъха на иглолистни гори в хълмисти и планински райони. Главичката е кремава до розовникаво жълтокафява и стои върху забележимо по-тъмно, пурпурнокафяво пънче. Плодните тела растат разпръснато или на групи, понякога в кръгове. В голяма част от Европа е рядка, среща се и в Азия и Северна Америка.",
+      "cap": "На ширина 1–2 cm, понякога до 3 cm. Гуглата (главичката) е неправилно възглавничеста до изпъкнала, бучкава и вълнообразна, с ръб, извит надолу и навътре. Горната повърхност е суха, гола и матова, понякога леко набръчкана, кремава до бледа розовникаво жълтокафява или бледа охреобежова. Долната повърхност е с подобен цвят, гладка до леко набръчкана, а ребрата на пънчето могат да навлизат малко по нея.",
+      "hymenium": "Гладка. Спороносният слой покрива гладката повърхност на главичката. Липсват ламели, тръбички и бодли.",
+      "stipe": "На височина 1,5–3 cm, понякога до 5 cm, и на дебелина 2–5 mm. Пънчето е сухо, голо или при основата много фино пухкаво, често леко сплескано или извито и горе малко по-широко. Обикновено има надлъжни браздички или ребра, розовникавокафяво до пурпурнокафяво, забележимо по-тъмно от главичката и най-тъмно при основата, където се свързва със сярножълт мицел в почвата.",
+      "flesh": "Месото е тънко, белезникаво до бледожълтеникаво, гумено до леко хрущялно и не е желатиново. Мирисът и вкусът са меки и неопределени.",
+      "sporePrint": "Бял. Спорите са дълги, иглести, гладки, безцветни и често леко извити, около 35–40 × 1,5–2,5 µm. Аските са с размери около 75–125 × 8–11 µm, а нишковидните парафизи, около 75–150 × 2–3 µm, са извити или куковидни на върха.",
+      "habitat": "Разпръснато до на туфи, често на гъсти групи или кръгове, в мъх, дебела иглолистна постилка и добре изгнила дървесина в иглолистни гори, особено под смърчове в хълмисти и планински райони. В Европа плододава от юли до октомври, главно през август и септември, и вероятно е сапротроф. В голяма част от Европа е рядка.",
+      "uses": "Отровна. Не се яде. Съобщава се, че съдържа гиромитрин, отровата, позната и от Gyromitra esculenta, която може да увреди черния дроб и нервната система. Не я яжте нито сурова, нито готвена: варенето или сушенето не правят гиромитрина и сродните хидразинови отрови надеждно безопасни, а отделящите се пари също са отровни.",
+      "confusion": "Leotia lubrica има желатинова, лигава главичка, жълта до маслиненозелена и обикновено по-голяма, върху пънче с подобен цвят, докато тази гъба има суха, матова, кремава до розовникаво жълтокафява главичка върху по-тъмно пънче. Helvella crispa има седловидна, лопатеста бяла до бледоохрена гугла върху дебело, дълбоко ребрено бяло пънче и е много по-голяма. Подобни са и някои сродни дребни гъби, а част от тях се различават само по размера на спорите под микроскоп.",
+      "notes": "Записаният размер е 1–2 cm за главичката и 1,5–3 × 0,2–0,5 cm за пънчето. Някои немски източници посочват главички до 3 cm и пънчета до 5 cm. Находките в Европа се струпват между юли и октомври, с пик през август и септември. Рядка е и е включена в национални червени списъци, например като уязвима (Vulnerable) в Полша и застрашена (Endangered) в Германия. Източниците описват токсичността по различен начин: някои я наричат само негодна за ядене, други съобщават за гиромитрин или сродни хидразинови отрови. Трябва да се счита за отровна.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá vřeckovýtrusná houba s hrbolatou, polštářkovitou hlavičkou na štíhlém třeni, která roste hlavně v jehličí a mechu jehličnatých lesů v pahorkatinách a horách. Hlavička je krémová až narůžověle okrová a sedí na zřetelně tmavším, nachově hnědém třeni. Plodnice rostou roztroušeně nebo ve skupinách, někdy v kruzích. Ve velké části Evropy je vzácná, vyskytuje se i v Asii a Severní Americe.",
+      "cap": "Šířka 1–2 cm, zřídka až 3 cm. Hlavička je nepravidelně polštářovitá až vypouklá, hrbolatá a vlnitá, s okrajem zahnutým dolů a dovnitř. Svrchní strana je suchá, lysá a matná, někdy mírně svraštělá, krémová až světle narůžověle okrová nebo světle okrově béžová. Spodní strana má podobnou barvu, je hladká až slabě svraštělá a žebra třeně na ni mohou krátce zasahovat.",
+      "hymenium": "Hladký povrch. Výtrusorodá vrstva pokrývá hladký povrch hlavičky. Lupeny, rourky ani ostny chybějí.",
+      "stipe": "Výška 1,5–3 cm, zřídka až 5 cm, tloušťka 2–5 mm. Třeň je suchý, lysý nebo u báze velmi jemně pýřitý, často mírně smáčklý či prohnutý a nahoře trochu širší. Obvykle má podélné rýhy nebo žebra, je narůžověle hnědý až nachově hnědý, zřetelně tmavší než hlavička a nejtmavší u báze, kde přechází do sírově žlutého mycelia v půdě.",
+      "flesh": "Dužnina je tenká, bělavá až světle nažloutlá, pružná až mírně chrupavčitá a ne rosolovitá. Vůně i chuť jsou mírné a nevýrazné.",
+      "sporePrint": "Bílý. Výtrusy jsou dlouhé jehlicovité, hladké, bezbarvé a často mírně prohnuté, asi 35–40 × 1,5–2,5 µm. Vřecka měří asi 75–125 × 8–11 µm a vláknité parafýzy, asi 75–150 × 2–3 µm, jsou na vrcholu zahnuté nebo háčkovité.",
+      "habitat": "Roztroušeně až ve shlucích, často v hustých skupinách nebo kruzích, v mechu, silné vrstvě jehličí a dobře setlelém dřevě v jehličnatých lesích, zejména pod smrky v pahorkatinách a horách. V Evropě plodí od července do října, hlavně v srpnu a září, a je pravděpodobně saprotrofní. Ve velké části Evropy je vzácná.",
+      "uses": "Jedovatá. Nejíst. Uvádí se, že obsahuje gyromitrin, jed ucháče obecného (Gyromitra esculenta), který může poškodit játra a nervový systém. Nejíst ji syrovou ani tepelně upravenou: vaření ani sušení spolehlivě nezajistí bezpečnost gyromitrinu a příbuzných hydrazinových jedů a uvolňované páry jsou rovněž jedovaté.",
+      "confusion": "Leotia lubrica má rosolovitou, slizkou hlavičku žlutou až olivově zelenou, obvykle větší, na třeni podobné barvy, zatímco tato houba má suchou, matnou, krémovou až narůžověle okrovou hlavičku na tmavším třeni. Helvella crispa má sedlovitý, laločnatý bílý až světle okrový klobouk na tlustém, hluboce žebernatém bílém třeni a je mnohem větší. Podobných je i několik příbuzných drobných hub a některé lze rozlišit jen podle velikosti výtrusů pod mikroskopem.",
+      "notes": "Uložená velikost je 1–2 cm pro hlavičku a 1,5–3 × 0,2–0,5 cm pro třeň. Některé německé zdroje uvádějí hlavičky do 3 cm a třeně do 5 cm. Záznamy v Evropě se shlukují mezi červencem a říjnem s vrcholem v srpnu a září. Je vzácná a je uvedena na národních červených seznamech, například jako zranitelná (Vulnerable) v Polsku a ohrožená (Endangered) v Německu. Zdroje se liší v popisu toxicity, některé ji uvádějí jen jako nejedlou, jiné gyromitrin nebo příbuzné hydrazinové jedy. Považujte ji za jedovatou.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Cudonia-circinans/",
+        "https://www.biolib.cz/en/taxon/id99764/",
+        "https://www.inaturalist.org/taxa/183199",
+        "https://www.wikidata.org/wiki/Q10593706"
+      ],
+      "label": "kulatěnka horská"
+    },
+    "da": {
+      "description": "En lille sæksporesvamp med et knudret, pudeformet hoved på en slank stok, der vokser mest i nåleaffald og mos i nåleskove i bakke- og bjergegne. Hovedet er cremefarvet til lyserødt lysbrunt og sidder på en tydeligt mørkere, purpurbrun stok. Frugtlegemerne vokser spredt eller i grupper, nogle gange i ringe. Den er sjælden i store dele af Europa og findes også i Asien og Nordamerika.",
+      "cap": "1–2 cm bred, undtagelsesvis op til 3 cm. Hatten (hovedet) er uregelmæssigt pudeformet til hvælvet, knudret og bølget, med kanten bøjet nedad og indad. Overfladen er tør, nøgen og mat, nogle gange lidt rynket, cremefarvet til lyserødt lysbrun eller lys okkerbeige. Undersiden har samme farve, er glat til let rynket, og stokkens ribber kan løbe et kort stykke ud på den.",
+      "hymenium": "Glat overflade. Det sporebærende lag dækker hovedets glatte overflade. Der er hverken lameller, rør eller pigge.",
+      "stipe": "1,5–3 cm høj, undtagelsesvis op til 5 cm, og 2–5 mm tyk. Stokken er tør, nøgen eller helt fint dunet ved basis, ofte let fladtrykt eller krum og lidt bredere foroven. Den har som regel længdefurer eller ribber, er lyserødbrun til purpurbrun, tydeligt mørkere end hovedet og mørkest ved basis, hvor den går over i svovlgult mycel i jorden.",
+      "flesh": "Kødet er tyndt, hvidligt til lysegulligt, gummiagtigt til let bruskagtigt og ikke geléagtigt. Lugt og smag er milde og upåfaldende.",
+      "sporePrint": "Hvidt. Sporerne er lange og nåleformede, glatte, farveløse og ofte let krumme, omkring 35–40 × 1,5–2,5 µm. Sporesækkene (asci) måler omkring 75–125 × 8–11 µm, og de trådformede parafyser, omkring 75–150 × 2–3 µm, er bøjede eller krogede i spidsen.",
+      "habitat": "Spredt til i klynger, ofte i tætte grupper eller ringe, i mos, tykt nåleaffald og vel nedbrudt træ i nåleskove, især under graner i bakke- og bjergegne. I Europa danner den frugtlegemer fra juli til oktober, mest i august og september, og er sandsynligvis saprotrof. Den er sjælden i store dele af Europa.",
+      "uses": "Giftig. Må ikke spises. Den menes at indeholde gyromitrin, giften i stenmorklen (Gyromitra esculenta), som kan skade lever og nervesystem. Spis den ikke rå eller tilberedt: kogning eller tørring gør ikke gyromitrin og beslægtede hydrazingifte pålideligt sikre, og de dampe, der frigives, er også giftige.",
+      "confusion": "Leotia lubrica har et geléagtigt, slimet hoved, der er gult til olivengrønt og som regel større, på en stok med lignende farve, mens denne svamp har et tørt, mat, cremefarvet til lyserødt lysbrunt hoved på en mørkere stok. Helvella crispa har en sadelformet, lappet hvid til lys okker hat på en tyk, dybt ribbet hvid stok og er meget større. Nogle beslægtede små svampe ligner den også, og nogle kan kun skelnes på sporernes størrelse under mikroskop.",
+      "notes": "Den gemte størrelse er 1–2 cm for hovedet og 1,5–3 × 0,2–0,5 cm for stokken. Nogle tyske kilder angiver hoveder op til 3 cm og stokke op til 5 cm. Fund i Europa samler sig mellem juli og oktober med en top i august og september. Den er sjælden og står på nationale rødlister, for eksempel som sårbar (Vulnerable) i Polen og moderat truet (Endangered) i Tyskland. Kilderne beskriver giftigheden forskelligt: nogle kalder den kun uspiselig, andre nævner gyromitrin eller beslægtede hydrazingifte. Betragt den som giftig.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8907562",
+        "https://www.catalogueoflife.org/data/taxon/6BP5K"
+      ],
+      "label": "hekserings-hjelmmorkel"
+    },
+    "de": {
+      "description": "Ein kleiner Schlauchpilz mit höckerigem, polsterförmigem Köpfchen auf schlankem Stiel, der vor allem in der Nadelstreu und im Moos von Nadelwäldern im Hügel- und Bergland wächst. Das Köpfchen ist cremefarben bis rosa-lederbraun und sitzt auf einem deutlich dunkleren, purpurbraunen Stiel. Die Fruchtkörper wachsen einzeln verstreut oder in Gruppen, manchmal in Ringen. In weiten Teilen Europas ist er selten; er kommt auch in Asien und Nordamerika vor.",
+      "cap": "1–2 cm breit, gelegentlich bis 3 cm. Der Hut (das Köpfchen) ist unregelmäßig polsterförmig bis gewölbt, höckerig und wellig, mit nach unten und innen eingerolltem Rand. Die Oberseite ist trocken, kahl und matt, manchmal leicht runzelig, cremefarben bis blass rosa-lederbraun oder blass ockerbeige. Die Unterseite ist ähnlich gefärbt, glatt bis leicht runzelig, und die Rippen des Stiels können ein kurzes Stück auf sie übergehen.",
+      "hymenium": "Glatte Oberfläche. Die sporentragende Schicht überzieht die glatte Oberfläche des Köpfchens. Lamellen, Röhren und Stacheln fehlen.",
+      "stipe": "1,5–3 cm hoch, gelegentlich bis 5 cm, und 2–5 mm dick. Der Stiel ist trocken, kahl oder an der Basis sehr fein flaumig, oft leicht abgeflacht oder gebogen und oben etwas breiter. Meist ist er längs gefurcht oder gerippt, rosabraun bis purpurbraun, deutlich dunkler als der Hut und an der Basis am dunkelsten, wo er mit schwefelgelbem Myzel im Boden verbunden ist.",
+      "flesh": "Das Fleisch ist dünn, weißlich bis blass gelblich, gummiartig bis leicht knorpelig und nicht gallertig. Geruch und Geschmack sind mild und unauffällig.",
+      "sporePrint": "Weiß. Die Sporen sind lang nadelförmig, glatt, farblos und oft leicht gekrümmt, etwa 35–40 × 1,5–2,5 µm. Die Schläuche (Asci) messen etwa 75–125 × 8–11 µm, und die fädigen Paraphysen, etwa 75–150 × 2–3 µm, sind an der Spitze gebogen oder hakig.",
+      "habitat": "Verstreut bis büschelig, oft in dichten Gruppen oder Ringen, in Moos, dicker Nadelstreu und gut vermodertem Holz in Nadelwäldern, besonders unter Fichten im Hügel- und Bergland. In Europa erscheint er von Juli bis Oktober, hauptsächlich im August und September, und lebt wahrscheinlich saprotroph. In weiten Teilen Europas ist er selten.",
+      "uses": "Giftig. Nicht essen. Er soll Gyromitrin enthalten, das Gift der Frühjahrslorchel (Gyromitra esculenta), das Leber und Nervensystem schädigen kann. Weder roh noch gegart essen: Kochen oder Trocknen macht Gyromitrin und verwandte Hydrazin-Gifte nicht zuverlässig unbedenklich, und auch die freigesetzten Dämpfe sind giftig.",
+      "confusion": "Leotia lubrica hat ein gallertiges, schleimiges Köpfchen, das gelb bis olivgrün und meist größer ist, auf einem Stiel ähnlicher Farbe, während dieser Pilz ein trockenes, mattes, cremefarbenes bis rosa-lederbraunes Köpfchen auf einem dunkleren Stiel hat. Helvella crispa hat einen sattelförmigen, gelappten weißen bis blass ockerfarbenen Hut auf einem dicken, tief gerippten weißen Stiel und ist viel größer. Ähnlich sehen auch einige verwandte kleine Pilze aus, von denen sich manche nur an der Sporengröße unter dem Mikroskop unterscheiden lassen.",
+      "notes": "Die gespeicherte Größe beträgt 1–2 cm für das Köpfchen und 1,5–3 × 0,2–0,5 cm für den Stiel. Einige deutsche Quellen nennen Köpfchen bis 3 cm und Stiele bis 5 cm. Nachweise in Europa häufen sich zwischen Juli und Oktober, mit einem Höhepunkt im August und September. Er ist selten und steht auf nationalen Roten Listen, zum Beispiel als gefährdet (Vulnerable) in Polen und stark gefährdet (Endangered) in Deutschland. Die Quellen beschreiben die Giftigkeit unterschiedlich: Manche nennen ihn nur ungenießbar, andere berichten von Gyromitrin oder verwandten Hydrazin-Giften. Er ist als giftig zu behandeln.",
+      "names": [
+        "Helmkreisling"
+      ],
+      "sourceUrls": [
+        "https://www.dgfm-ev.de/de/pilze-sammeln/giftpilze-vergiftungen",
+        "https://www.123pilzsuche.de/daten/details/Helmkreisling.htm",
+        "https://www.gbif.org/species/8907562"
+      ],
+      "label": "Helm-Kreisling"
+    },
+    "en": {
+      "description": "A small ascomycete with a lumpy, cushion-like head on a slender stem, found mainly in the needle litter and moss of conifer forests in hills and mountains. The head is cream to pinkish tan and sits on a clearly darker, purplish-brown stem. The fruit bodies grow scattered or in groups, sometimes in rings. It is rare in much of Europe and is also found in Asia and North America.",
+      "cap": "1–2 cm across, occasionally up to 3 cm. The head is irregularly cushion-shaped to convex, lumpy and wavy, with the margin curled down and under. The upper surface is dry, bald and matte, sometimes a little wrinkled, and cream to pale pinkish tan or pale ochre-buff. The underside is similar in colour, smooth to slightly wrinkled, and the ridges of the stem may run a short way onto it.",
+      "hymenium": "Smooth. The spore-bearing layer covers the smooth surface of the head. There are no gills, pores or teeth.",
+      "stipe": "1.5–3 cm tall, occasionally up to 5 cm, and 2–5 mm thick. The stipe is dry, bald or very finely downy near the base, often slightly flattened or curved and a little wider at the top. It is usually marked with lengthwise grooves or ridges, pinkish brown to purplish brown, clearly darker than the head and darkest at the base, where it joins sulphur-yellow mycelium in the soil.",
+      "flesh": "Thin, pale whitish to pale yellowish, rubbery to slightly cartilaginous and not gelatinous. The odour and taste are mild and not distinctive.",
+      "sporePrint": "White. The spores are long and needle-like, smooth, colourless and often slightly curved, about 35–40 × 1.5–2.5 µm. The asci measure about 75–125 × 8–11 µm, and the thread-like paraphyses, about 75–150 × 2–3 µm, are curved or hooked at the tip.",
+      "habitat": "Scattered to clustered, often in dense groups or rings, in moss, thick needle litter and well-rotted wood in conifer forests, especially under spruce in hills and mountains. It fruits in Europe from July to October, mainly in August and September, and is probably saprotrophic. It is rare in much of Europe.",
+      "uses": "Poisonous. Do not eat it. It is reported to contain gyromitrin, the toxin of the false morel Gyromitra esculenta, which can damage the liver and the nervous system. Do not eat it raw or cooked: cooking or drying does not reliably make gyromitrin and related hydrazine toxins safe, and the vapours given off are also toxic.",
+      "confusion": "Leotia lubrica has a gelatinous, slimy head that is yellow to olive-green, usually larger, on a stem of similar colour, while this fungus has a dry, matte, cream to pinkish-tan head on a darker stem. Helvella crispa has a saddle-shaped, lobed white to pale ochre cap on a thick, deeply ribbed white stem and is much larger. Several related small earth-tongue fungi look alike, and some can be told apart only by spore size under a microscope.",
+      "notes": "The stored size is 1–2 cm for the head and 1.5–3 × 0.2–0.5 cm for the stem. Some German sources give heads up to 3 cm and stems up to 5 cm. Records in Europe cluster between July and October, with a peak in August and September. It is rare and is on national red lists, for example as vulnerable in Poland and endangered in Germany. Sources differ in how they describe the toxicity, some calling it only inedible and others reporting gyromitrin or related hydrazine toxins. Treat it as poisonous.",
+      "names": [
+        "redleg jellybelly"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=226574",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=226574",
+        "https://api.gbif.org/v1/species/8907562",
+        "https://api.checklistbank.org/dataset/3LR/taxon/6BP5K",
+        "https://www.wikidata.org/wiki/Q10593706",
+        "https://www.inaturalist.org/taxa/183199",
+        "https://www.nahuby.sk/atlas-hub/Cudonia-circinans/kudonia-horska/-/ID227",
+        "https://www.myko.cz/myko-atlas/Cudonia-circinans/",
+        "https://hu.wikipedia.org/wiki/Bord%C3%A1s_pajzsgomba",
+        "https://pl.wikipedia.org/wiki/Hełmik_okrągławy",
+        "https://et.wikipedia.org/wiki/Cudonia_circinans",
+        "https://www.123pilzsuche.de/daten/details/Helmkreisling.htm",
+        "https://www.dgfm-ev.de/de/pilze-sammeln/giftpilze-vergiftungen",
+        "https://www.mykoweb.com/CAF/species/Cudonia_circinans.html",
+        "https://www.mushroomexpert.com/cudonia_circinans.html",
+        "https://www.gbif.org/species/8907562",
+        "https://www.catalogueoflife.org/data/taxon/6BP5K",
+        "https://fungiatlas.com/cudonia-circinans/"
+      ],
+      "label": "redleg jellybaby"
+    },
+    "es": {
+      "description": "Un pequeño ascomiceto con una cabeza abultada en forma de cojín sobre un pie delgado, que crece sobre todo en la hojarasca de acículas y el musgo de bosques de coníferas de colinas y montañas. La cabeza es de color crema a beige rosado y se asienta sobre un pie claramente más oscuro, marrón purpúreo. Los cuerpos fructíferos crecen dispersos o en grupos, a veces en círculos. Es raro en gran parte de Europa y también se encuentra en Asia y América del Norte.",
+      "cap": "1–2 cm de ancho, ocasionalmente hasta 3 cm. El sombrero (la cabeza) es irregularmente en forma de cojín a convexo, abultado y ondulado, con el margen enrollado hacia abajo y hacia dentro. La cara superior es seca, glabra y mate, a veces algo arrugada, de color crema a beige rosado pálido o beige ocre pálido. La cara inferior tiene un color parecido, lisa a ligeramente arrugada, y las costillas del pie pueden extenderse un corto tramo sobre ella.",
+      "hymenium": "Superficie lisa. La capa que lleva las esporas cubre la superficie lisa de la cabeza. No hay láminas, tubos ni aguijones.",
+      "stipe": "1,5–3 cm de alto, ocasionalmente hasta 5 cm, y 2–5 mm de grosor. El pie es seco, glabro o muy finamente aterciopelado en la base, a menudo algo aplanado o curvado y un poco más ancho arriba. Suele tener surcos o costillas longitudinales, es marrón rosado a marrón purpúreo, claramente más oscuro que la cabeza y más oscuro en la base, donde se une a un micelio amarillo azufre en el suelo.",
+      "flesh": "La carne es delgada, blanquecina a amarillenta pálida, gomosa a ligeramente cartilaginosa y no gelatinosa. El olor y el sabor son suaves y poco marcados.",
+      "sporePrint": "Blanca. Las esporas son largas y aciculares, lisas, incoloras y a menudo ligeramente curvadas, de unos 35–40 × 1,5–2,5 µm. Las ascas miden unos 75–125 × 8–11 µm, y los parafisos filiformes, de unos 75–150 × 2–3 µm, están curvadas o ganchudas en el ápice.",
+      "habitat": "Disperso a en grupos, a menudo en grupos densos o en círculos, en musgo, gruesa hojarasca de acículas y madera bien podrida en bosques de coníferas, sobre todo bajo píceas en colinas y montañas. En Europa fructifica de julio a octubre, principalmente en agosto y septiembre, y es probablemente saprótrofo. Es raro en gran parte de Europa.",
+      "uses": "Venenoso. No comer. Se señala que contiene giromitrina, el tóxico de la falsa colmenilla (Gyromitra esculenta), que puede dañar el hígado y el sistema nervioso. No lo coma crudo ni cocinado: cocer o secar no vuelve la giromitrina y los tóxicos hidrazínicos afines seguros de forma fiable, y los vapores que se liberan también son tóxicos.",
+      "confusion": "Leotia lubrica tiene una cabeza gelatinosa y viscosa, amarilla a verde oliva y por lo general mayor, sobre un pie de color parecido, mientras que este hongo tiene una cabeza seca, mate, de color crema a beige rosado sobre un pie más oscuro. Helvella crispa tiene un sombrero en forma de silla de montar, lobulado, blanco a ocre pálido, sobre un pie blanco grueso y profundamente acostillado, y es mucho mayor. Algunos pequeños hongos emparentados también se le parecen, y algunos solo se distinguen por el tamaño de las esporas al microscopio.",
+      "notes": "El tamaño guardado es de 1–2 cm para la cabeza y de 1,5–3 × 0,2–0,5 cm para el pie. Algunas fuentes alemanas indican cabezas de hasta 3 cm y pies de hasta 5 cm. Los registros en Europa se concentran entre julio y octubre, con un máximo en agosto y septiembre. Es raro y figura en listas rojas nacionales, por ejemplo como vulnerable (Vulnerable) en Polonia y en peligro (Endangered) en Alemania. Las fuentes describen la toxicidad de forma distinta: algunas lo llaman solo no comestible y otras señalan giromitrina o tóxicos hidrazínicos afines. Debe tratarse como venenoso.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike kottseen, millel on kühmuline, padjakujuline pea peenikesel jalal ja mis kasvab peamiselt okasmetsade okkavarisel ja samblas künklikes ja mägistes piirkondades. Pea on kreemjas kuni roosakaspruun ning istub selgelt tumedamal, purpurpruunil jalal. Viljakehad kasvavad hajusalt või rühmades, mõnikord ringidena. Euroopa suurel osal on liik haruldane; teda leidub ka Aasias ja Põhja-Ameerikas.",
+      "cap": "Laius 1–2 cm, harva kuni 3 cm. Kübar (pea) on ebakorrapäraselt padjakujuline kuni kumer, kühmuline ja lainjas, serv on alla ja sissepoole keerdunud. Pealispind on kuiv, paljas ja tuhm, mõnikord veidi kortsuline, kreemjas kuni kahvaturoosakaspruun või kahvatu ookerbeež. Alapind on sama värvi, sile kuni veidi kortsuline ning jala roided võivad sellele lühikese maa ulatuda.",
+      "hymenium": "Sile pind. Eoseid kandev kiht katab pea sileda pinna. Lehekesi, torukesi ega okkaid ei ole.",
+      "stipe": "Kõrgus 1,5–3 cm, harva kuni 5 cm, paksus 2–5 mm. Jalg on kuiv, paljas või tüvest väga peenelt karvane, sageli veidi lamenenud või kõverdunud ja ülal pisut laiem. Tavaliselt on sellel pikisooned või roided, see on roosakaspruun kuni purpurpruun, selgelt tumedam kui pea ja tüvest kõige tumedam, kus see ühineb mullas väävelkollase seeneniidistikuga.",
+      "flesh": "Seeneliha on õhuke, valkjas kuni kahvatukollakas, kummjas kuni veidi kõhrjas ega ole tarretisjas. Lõhn ja maitse on leebed ning märkamatud.",
+      "sporePrint": "Valge. Eosed on pikad ja nõelakujulised, siledad, värvitud ja sageli veidi kõverad, umbes 35–40 × 1,5–2,5 µm. Kotid (askid) on umbes 75–125 × 8–11 µm ning niitjad parafüüsid, umbes 75–150 × 2–3 µm, on tipus kõverad või konksjad.",
+      "habitat": "Hajusalt kuni kobaratena, sageli tihedates rühmades või ringides, samblas, paksul okkavarisel ja hästi lagunenud puidul okasmetsades, eriti kuuskede all künklikes ja mägistes piirkondades. Euroopas kannab ta vilja juulist oktoobrini, peamiselt augustis ja septembris, ning on tõenäoliselt saprotroof. Euroopa suurel osal on ta haruldane.",
+      "uses": "Mürgine. Mitte süüa. Teatatakse, et ta sisaldab gyromitriini, kuklase (Gyromitra esculenta) mürki, mis võib kahjustada maksa ja närvisüsteemi. Ära söö teda toorelt ega kuumtöödeldult: keetmine või kuivatamine ei muuda gyromitriini ja sellega seotud hüdrasiinmürke usaldusväärselt ohutuks ning eralduvad aurud on samuti mürgised.",
+      "confusion": "Leotia lubrica pea on tarretisjas, limane, kollane kuni oliivroheline ja tavaliselt suurem, jalg on sama värvi, samas kui sellel seenel on kuiv, tuhm, kreemjas kuni roosakaspruun pea tumedamal jalal. Helvella crispa kübar on sadulakujuline, sagaraline, valge kuni kahvatu ookerjas, jalg on paks, sügavalt roidunud ja valge, ning ta on palju suurem. Sarnased on ka mõned lähedased väikesed seened ning osa neist on eristatavad ainult eoste suuruse järgi mikroskoobis.",
+      "notes": "Salvestatud suurus on 1–2 cm pea ja 1,5–3 × 0,2–0,5 cm jala jaoks. Mõned Saksa allikad annavad peadeks kuni 3 cm ja jalgadeks kuni 5 cm. Leiud Euroopas koonduvad juuli ja oktoobri vahele, tipuga augustis ja septembris. Liik on haruldane ja kuulub riiklikesse punastesse nimekirjadesse, näiteks Poolas kui ohualdis (Vulnerable) ja Saksamaal kui ohustatud (Endangered). Allikad kirjeldavad mürgisust erinevalt: mõned nimetavad teda ainult mittesöödavaks, teised teatavad gyromitriinist või sellega seotud hüdrasiinmürkidest. Pea teda mürgiseks.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "قارچ آسکومیست کوچکی با سر برجسته و بالشتک‌مانند بر ساقه‌ای باریک که بیشتر در بستر سوزن‌برگ‌ها و خزه‌های جنگل‌های مخروطی مناطق تپه‌ای و کوهستانی می‌روید. سر آن کرم تا قهوه‌ای مایل به صورتی است و بر ساقه‌ای آشکارا تیره‌تر و قهوه‌ای ارغوانی قرار دارد. اندام‌های میوه‌دهنده پراکنده یا گروهی و گاهی حلقه‌وار می‌رویند. این قارچ در بخش بزرگی از اروپا کمیاب است و در آسیا و آمریکای شمالی نیز یافت می‌شود.",
+      "cap": "عرض ۱–۲ سانتی‌متر و گاهی تا ۳ سانتی‌متر. کلاهک (سر) نامنظم، بالشتک‌مانند تا محدب، برجسته و موج‌دار است و لبه‌اش به پایین و درون خمیده است. سطح بالایی خشک، بدون کرک و مات و گاهی اندکی چروکیده است و رنگ آن کرم تا قهوه‌ای مایل به صورتی کم‌رنگ یا بژ مایل به اخرایی کم‌رنگ است. سطح زیرین رنگی مشابه دارد، صاف تا اندکی چروکیده است و آج‌های ساقه ممکن است مسافت کوتاهی روی آن ادامه یابند.",
+      "hymenium": "سطح صاف. لایهٔ حامل هاگ سطح صاف سر را می‌پوشاند. تیغه، لوله و خار وجود ندارد.",
+      "stipe": "بلندی ۱٫۵–۳ سانتی‌متر و گاهی تا ۵ سانتی‌متر، با ضخامت ۲–۵ میلی‌متر. ساقه خشک، بدون کرک یا در قاعده بسیار ظریف کرکی است، اغلب اندکی پهن یا خمیده و در بالا کمی پهن‌تر است. معمولاً شیارها یا آج‌های طولی دارد، قهوه‌ای مایل به صورتی تا قهوه‌ای ارغوانی است، آشکارا تیره‌تر از سر است و در قاعده، جایی که به ریسه‌های زرد گوگردی در خاک می‌پیوندد، از همه جا تیره‌تر است.",
+      "flesh": "گوشت نازک، سفیدفام تا زرد کم‌رنگ، لاستیکی تا اندکی غضروفی و غیرژلاتینی است. بو و طعم ملایم و نامشخص است.",
+      "sporePrint": "سفید. هاگ‌ها بلند و سوزنی‌شکل، صاف، بی‌رنگ و اغلب اندکی خمیده‌اند و حدود ۳۵–۴۰ × ۱٫۵–۲٫۵ میکرومتر اندازه دارند. آسک‌ها حدود ۷۵–۱۲۵ × ۸–۱۱ میکرومتر هستند و پارافیزهای نخی‌شکل، حدود ۷۵–۱۵۰ × ۲–۳ میکرومتر، در نوک خمیده یا قلاب‌مانندند.",
+      "habitat": "پراکنده تا خوشه‌ای، اغلب در گروه‌های انبوه یا حلقه‌ها، در خزه، بستر ضخیم سوزن‌برگ و چوب خوب پوسیده در جنگل‌های مخروطی، به‌ویژه زیر نوئل‌ها در مناطق تپه‌ای و کوهستانی. در اروپا از ژوئیه تا اکتبر، بیشتر در اوت و سپتامبر، میوه می‌دهد و احتمالاً ساپروتروف است. در بخش بزرگی از اروپا کمیاب است.",
+      "uses": "سمی. خورده نشود. گزارش شده است که حاوی گیرومیترین است، سمی که در قارچ Gyromitra esculenta نیز یافت می‌شود و می‌تواند به کبد و دستگاه عصبی آسیب بزند. آن را نه خام بخورید و نه پخته: جوشاندن یا خشک کردن گیرومیترین و سموم هیدرازینی مرتبط را به‌طور قابل اعتماد بی‌خطر نمی‌کند و بخارهای آزادشده نیز سمی‌اند.",
+      "confusion": "Leotia lubrica سری ژلاتینی و لزج دارد که زرد تا سبز زیتونی و معمولاً بزرگ‌تر است و بر ساقه‌ای با رنگی مشابه قرار دارد، در حالی که این قارچ سری خشک، مات و کرم تا قهوه‌ای مایل به صورتی بر ساقه‌ای تیره‌تر دارد. Helvella crispa کلاهکی زین‌مانند و لوب‌دار، سفید تا اخرایی کم‌رنگ، بر ساقه‌ای سفید، ضخیم و عمیقاً آجدار دارد و بسیار بزرگ‌تر است. چند قارچ کوچک خویشاوند نیز شبیه آن‌اند و برخی را فقط از روی اندازهٔ هاگ زیر میکروسکوپ می‌توان تشخیص داد.",
+      "notes": "اندازهٔ ثبت‌شده ۱–۲ سانتی‌متر برای سر و ۱٫۵–۳ × ۰٫۲–۰٫۵ سانتی‌متر برای ساقه است. برخی منابع آلمانی سرهای تا ۳ سانتی‌متر و ساقه‌های تا ۵ سانتی‌متر را ذکر می‌کنند. گزارش‌های اروپایی بین ژوئیه و اکتبر متمرکز است و اوج آن در اوت و سپتامبر است. این گونه کمیاب است و در فهرست‌های سرخ ملی آمده است، برای نمونه به‌عنوان آسیب‌پذیر (Vulnerable) در لهستان و در معرض خطر (Endangered) در آلمان. منابع سمیت را متفاوت توصیف می‌کنند: برخی آن را فقط غیرخوراکی می‌نامند و برخی گیرومیترین یا سموم هیدرازینی مرتبط را گزارش می‌کنند. باید آن را سمی دانست.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni kotelosieni, jolla on kyhmyinen, tyynymäinen lakki ohuen jalan päässä ja joka kasvaa pääasiassa havumetsien neulaskarikkeessa ja sammalessa kumpuilevassa maastossa ja vuoristoissa. Lakki on kermanvalkoinen tai vaaleanpunertavan kellanruskea ja istuu selvästi tummemman, purppuranruskean jalan päällä. Itiöemät kasvavat hajallaan tai ryhmissä, joskus renkaina. Laji on harvinainen suuressa osassa Eurooppaa ja esiintyy myös Aasiassa ja Pohjois-Amerikassa.",
+      "cap": "Leveys 1–2 cm, joskus jopa 3 cm. Lakki on epäsäännöllisen tyynymäinen tai kupera, kyhmyinen ja aaltoileva, ja sen reuna on käpristynyt alas ja sisäänpäin. Yläpinta on kuiva, paljas ja himmeä, joskus hieman ryppyinen, kermanvalkoinen tai vaalean vaaleanpunertavan kellanruskea tai vaalean okranbeige. Alapinta on samanvärinen, sileä tai hieman ryppyinen, ja jalan harjanteet voivat jatkua lyhyen matkaa sen päälle.",
+      "hymenium": "Sileä pinta. Itiöitä kantava kerros peittää lakin sileän pinnan. Heltat, putket ja piikit puuttuvat.",
+      "stipe": "Korkeus 1,5–3 cm, joskus jopa 5 cm, paksuus 2–5 mm. Jalka on kuiva, paljas tai tyvestä hyvin hienosti nukkainen, usein hieman litistynyt tai kaareva ja ylhäältä hieman leveämpi. Siinä on yleensä pitkittäisiä uria tai harjanteita, se on vaaleanpunaisenruskea tai purppuranruskea, selvästi lakkia tummempi ja tummin tyvestä, jossa se liittyy rikinkeltaiseen sienirihmastoon maassa.",
+      "flesh": "Malto on ohutta, valkoista tai vaalean kellertävää, kumimaista tai hieman rustomaista eikä hyytelömäistä. Tuoksu ja maku ovat miedot ja vaatimattomat.",
+      "sporePrint": "Valkoinen. Itiöt ovat pitkiä ja neulamaisia, sileitä, väritömiä ja usein hieman kaarevia, noin 35–40 × 1,5–2,5 µm. Kotelot (askit) ovat noin 75–125 × 8–11 µm, ja rihmamaiset parafyysit, noin 75–150 × 2–3 µm, ovat kärjestä kaarevia tai koukkumaisia.",
+      "habitat": "Hajallaan tai ryhminä, usein tiheinä ryhminä tai renkaina, sammalessa, paksussa neulaskarikkeessa ja hyvin lahonneessa puussa havumetsissä, erityisesti kuusien alla kumpuilevassa maastossa ja vuoristoissa. Euroopassa se kasvaa heinäkuusta lokakuuhun, pääosin elo- ja syyskuussa, ja on todennäköisesti lahottaja. Laji on harvinainen suuressa osassa Eurooppaa.",
+      "uses": "Myrkyllinen. Älä syö. Sen kerrotaan sisältävän gyromitriinia, korvasienen (Gyromitra esculenta) myrkkyä, joka voi vahingoittaa maksaa ja hermostoa. Älä syö sitä raakana äläkä kypsennettynä: keittäminen tai kuivaaminen ei tee gyromitriinista ja sen sukulaisista hydratsiinimyrkyistä luotettavasti vaarattomia, ja vapautuvat höyryt ovat myös myrkyllisiä.",
+      "confusion": "Lajilla Leotia lubrica on hyytelömäinen, limainen lakki, joka on keltainen tai oliivinvihreä ja yleensä suurempi, ja jalka on samanvärinen, kun taas tällä sienellä on kuiva, himmeä, kermanvalkoinen tai vaaleanpunertavan kellanruskea lakki tummemman jalan päällä. Lajilla Helvella crispa on satulamainen, liuskainen valkoinen tai vaalean okranvärinen lakki paksun, syvään uurteisen valkoisen jalan päällä, ja se on paljon suurempi. Myös muutamat sukulaiset pienet sienet muistuttavat sitä, ja osan voi erottaa vain itiöiden koosta mikroskoopilla.",
+      "notes": "Tallennettu koko on 1–2 cm lakille ja 1,5–3 × 0,2–0,5 cm jalalle. Jotkin saksalaiset lähteet mainitsevat lakin jopa 3 cm ja jalan jopa 5 cm. Havainnot Euroopassa keskittyvät heinäkuun ja lokakuun välille, huippuna elo- ja syyskuu. Laji on harvinainen ja kuuluu kansallisille punaisille listoille, esimerkiksi vaarantuneena (Vulnerable) Puolassa ja erittäin uhanalaisena (Endangered) Saksassa. Lähteet kuvaavat myrkyllisyyttä eri tavoin: osa kutsuu sitä vain syömäkelvottomaksi, toiset mainitsevat gyromitriinin tai sen sukuisia hydratsiinimyrkkyjä. Pidä sitä myrkyllisenä.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8907562",
+        "https://www.inaturalist.org/taxa/183199",
+        "https://www.wikidata.org/wiki/Q10593706"
+      ],
+      "label": "tummajalkanupikka"
+    },
+    "fr": {
+      "description": "Petit champignon ascomycète à tête bosselée en forme de coussinet sur un pied grêle, qui pousse surtout dans la litière d'aiguilles et la mousse des forêts de conifères des collines et des montagnes. La tête est crème à beige rosé et repose sur un pied nettement plus foncé, brun pourpre. Les carpophores poussent épars ou en groupes, parfois en cercles. Il est rare dans une grande partie de l'Europe et se rencontre aussi en Asie et en Amérique du Nord.",
+      "cap": "1–2 cm de large, parfois jusqu'à 3 cm. Le chapeau (la tête) est irrégulièrement en coussinet à convexe, bosselé et ondulé, avec la marge enroulée vers le bas et vers l'intérieur. La face supérieure est sèche, glabre et mate, parfois un peu ridée, crème à beige rosé pâle ou beige ocre pâle. La face inférieure a une couleur semblable, lisse à légèrement ridée, et les côtes du pied peuvent la gagner sur une courte distance.",
+      "hymenium": "Surface lisse. La couche porteuse de spores recouvre la surface lisse de la tête. Il n'y a ni lames, ni tubes, ni aiguillons.",
+      "stipe": "1,5–3 cm de haut, parfois jusqu'à 5 cm, et 2–5 mm d'épaisseur. Le pied est sec, glabre ou très finement duveteux à la base, souvent un peu aplati ou courbé et légèrement plus large en haut. Il est le plus souvent marqué de sillons ou de côtes longitudinaux, brun rosé à brun pourpre, nettement plus foncé que la tête et le plus sombre à la base, où il se relie à un mycélium jaune soufre dans le sol.",
+      "flesh": "La chair est mince, blanchâtre à jaunâtre pâle, caoutchouteuse à légèrement cartilagineuse et non gélatineuse. L'odeur et la saveur sont douces et peu marquées.",
+      "sporePrint": "Blanche. Les spores sont longues et aciculaires, lisses, incolores et souvent légèrement courbées, d'environ 35–40 × 1,5–2,5 µm. Les asques mesurent environ 75–125 × 8–11 µm, et les paraphyses filiformes, d'environ 75–150 × 2–3 µm, sont courbées ou crochues au sommet.",
+      "habitat": "Épars à en touffes, souvent en groupes denses ou en cercles, dans la mousse, une épaisse litière d'aiguilles et le bois bien pourri des forêts de conifères, surtout sous les épicéas des collines et des montagnes. En Europe, il fructifie de juillet à octobre, surtout en août et septembre, et il est probablement saprotrophe. Il est rare dans une grande partie de l'Europe.",
+      "uses": "Vénéneux. Ne pas consommer. Il contiendrait de la gyromitrine, le toxique de la gyromitre (Gyromitra esculenta), qui peut léser le foie et le système nerveux. Ne le mangez ni cru ni cuit : la cuisson ou le séchage ne rendent pas la gyromitrine et les toxiques hydraziniques apparentés sûrement inoffensifs, et les vapeurs libérées sont elles aussi toxiques.",
+      "confusion": "Leotia lubrica a une tête gélatineuse et visqueuse, jaune à vert olive et généralement plus grande, sur un pied de couleur semblable, alors que ce champignon a une tête sèche, mate, crème à beige rosé sur un pied plus foncé. Helvella crispa a un chapeau en forme de selle, lobé, blanc à ocre pâle, sur un pied blanc épais et profondément côtelé, et elle est bien plus grande. Quelques petits champignons apparentés lui ressemblent aussi, et certains ne se distinguent que par la taille des spores au microscope.",
+      "notes": "La taille enregistrée est de 1–2 cm pour la tête et de 1,5–3 × 0,2–0,5 cm pour le pied. Certaines sources allemandes donnent des têtes jusqu'à 3 cm et des pieds jusqu'à 5 cm. Les observations en Europe se concentrent entre juillet et octobre, avec un pic en août et septembre. L'espèce est rare et figure sur des listes rouges nationales, par exemple comme vulnérable (Vulnerable) en Pologne et en danger (Endangered) en Allemagne. Les sources décrivent la toxicité de façon différente : certaines la disent seulement non comestible, d'autres signalent la gyromitrine ou des toxiques hydraziniques apparentés. Il faut la considérer comme vénéneuse.",
+      "names": [
+        "cudonie en cercles"
+      ],
+      "sourceUrls": [
+        "https://inpn.mnhn.fr/espece/cd_nom/",
+        "https://www.gbif.org/species/8907562",
+        "https://www.inaturalist.org/taxa/183199"
+      ],
+      "label": "cudonie circulaire"
+    },
+    "he": {
+      "description": "פטרייה קטנה היוצרת נבגים באסקוסים, עם ראש גבשושי דמוי כרית על רגל דקה, הגדלה בעיקר בשכבת מחטים ובאזוב ביערות מחטניים באזורי גבעות והרים. הראש בצבע קרם עד חום-צהבהב ורדרד ויושב על רגל כהה יותר באופן ברור, חומה-סגולה. גופי הפרי גדלים בפיזור או בקבוצות, לעיתים בטבעות. היא נדירה בחלק גדול מאירופה ומופיעה גם באסיה ובצפון אמריקה.",
+      "cap": "רוחב 1–2 ס\"מ, לעיתים עד 3 ס\"מ. הכובע (הראש) דמוי כרית לא סדירה עד קמור, גבשושי וגלי, וקצהו מסולסל כלפי מטה ופנימה. המשטח העליון יבש, חשוף ועמום, לעיתים מקומט מעט, בצבע קרם עד חום-צהבהב ורדרד חיוור או בז' אוקר חיוור. המשטח התחתון בצבע דומה, חלק עד מעט מקומט, ומצלעות הרגל עשויות להימשך עליו למרחק קצר.",
+      "hymenium": "משטח חלק. שכבת הנבגים מכסה את המשטח החלק של הראש. אין למינות, צינוריות או קוצים.",
+      "stipe": "גובה 1.5–3 ס\"מ, לעיתים עד 5 ס\"מ, ועובי 2–5 מ\"מ. הרגל יבשה, חשופה או פלומתית מאוד בעדינות בבסיס, לעיתים קרובות מעט שטוחה או מעוקלת ורחבה מעט יותר למעלה. בדרך כלל יש בה חריצים או צלעות לאורכה, והיא חומה-ורדרדה עד חומה-סגולה, כהה באופן ברור מהראש והכהה ביותר בבסיס, שם היא מתחברת לקורי פטרייה בצבע צהוב גופרית באדמה.",
+      "flesh": "הבשר דק, לבנבן עד צהבהב חיוור, גומי עד סחוסי מעט ואינו ג'לטיני. הריח והטעם עדינים וחסרי ייחוד.",
+      "sporePrint": "לבן. הנבגים ארוכים דמויי מחט, חלקים, חסרי צבע ולעיתים קרובות מעוקלים מעט, בגודל של כ-35–40 × 1.5–2.5 מיקרומטר. האסקוסים מגיעות לכ-75–125 × 8–11 מיקרומטר, והפרפיזות החוטיות, כ-75–150 × 2–3 מיקרומטר, מעוקלות או מכופפות כמו וו בקצה.",
+      "habitat": "בפיזור עד באשכולות, לעיתים קרובות בקבוצות צפופות או בטבעות, באזוב, בשכבה עבה של מחטים ובעץ רקוב היטב ביערות מחטניים, במיוחד תחת אשוחים באזורי גבעות והרים. באירופה היא נושאת פרי מיולי עד אוקטובר, בעיקר באוגוסט ובספטמבר, וכנראה סאפרוטרופית. היא נדירה בחלק גדול מאירופה.",
+      "uses": "רעילה. אין לאכול. מדווח שהיא מכילה גירומיטרין, הרעלן המוכר גם בפטרייה Gyromitra esculenta, העלול לפגוע בכבד ובמערכת העצבים. אין לאכול אותה לא חיה ולא מבושלת: בישול או ייבוש אינם הופכים את הגירומיטרין ורעלני ההידרזין הקרובים לבטוחים באופן מהימן, וגם האדים המשתחררים רעילים.",
+      "confusion": "ל-Leotia lubrica ראש ג'לטיני וריקי, צהוב עד ירוק-זית ובדרך כלל גדול יותר, על רגל בצבע דומה, ואילו לפטרייה זו ראש יבש, עמום, בצבע קרם עד חום-צהבהב ורדרד על רגל כהה יותר. ל-Helvella crispa כובע דמוי אוכף, מנוצה, לבן עד אוקר חיוור, על רגל לבנה עבה בעלת צלעות עמוקות, והיא גדולה בהרבה. גם כמה פטריות קטנות קרובות דומות לה, וחלקן ניתנות להבחנה רק לפי גודל הנבגים במיקרוסקופ.",
+      "notes": "הגודל השמור הוא 1–2 ס\"מ לראש ו-1.5–3 × 0.2–0.5 ס\"מ לרגל. מקורות גרמניים אחדים מציינים ראשים עד 3 ס\"מ ורגליים עד 5 ס\"מ. תצפיות באירופה מתרכזות בין יולי לאוקטובר, עם שיא באוגוסט ובספטמבר. היא נדירה ונמצאת ברשימות אדומות לאומיות, למשל כפגיעה (Vulnerable) בפולין וכבסכנת הכחדה (Endangered) בגרמניה. המקורות מתארים את הרעילות באופן שונה: חלקם מכנים אותה רק בלתי אכילה, ואחרים מדווחים על גירומיטרין או על רעלני הידרזין קרובים. יש להתייחס אליה כרעילה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एस्कस बनाने वाला एक छोटा कवक, जिसकी गांठदार, तकिए जैसी टोपी पतले डंठल पर होती है और जो मुख्यतः पहाड़ी और पर्वतीय क्षेत्रों के शंकुधारी जंगलों की सुइयों की परत और काई में उगता है। इसका सिर क्रीम से गुलाबी-पीले भूरे रंग का होता है और स्पष्ट रूप से अधिक गहरे, बैंगनी-भूरे डंठल पर टिका होता है। फलनकाय बिखरे हुए या समूहों में, कभी-कभी घेरों में उगते हैं। यूरोप के बड़े हिस्से में यह दुर्लभ है और एशिया तथा उत्तरी अमेरिका में भी मिलता है।",
+      "cap": "चौड़ाई 1–2 सेमी, कभी-कभी 3 सेमी तक। टोपी (सिर) अनियमित रूप से तकिए जैसी से उत्तल, गांठदार और लहरदार होती है, जिसका किनारा नीचे और भीतर की ओर मुड़ा होता है। ऊपरी सतह सूखी, चिकनी और फीकी होती है, कभी-कभी थोड़ी झुर्रीदार, और क्रीम से हल्के गुलाबी-पीले भूरे या हल्के गेरुए-बेज रंग की होती है। निचली सतह का रंग मिलता-जुलता है, चिकनी से हल्की झुर्रीदार होती है, और डंठल की उभरी धारियां उस पर थोड़ी दूर तक जा सकती हैं।",
+      "hymenium": "चिकना। बीजाणु धारण करने वाली परत सिर की चिकनी सतह को ढकती है। इसमें गिल, नलिकाएं या कांटे नहीं होते।",
+      "stipe": "ऊंचाई 1.5–3 सेमी, कभी-कभी 5 सेमी तक, और मोटाई 2–5 मिमी। डंठल सूखा, चिकना या आधार पर बहुत महीन रोएंदार होता है, अक्सर थोड़ा चपटा या मुड़ा हुआ और ऊपर थोड़ा चौड़ा। इसमें आमतौर पर लंबाई में खांचे या उभार होते हैं, यह गुलाबी-भूरे से बैंगनी-भूरे रंग का, सिर से स्पष्ट रूप से गहरा और आधार पर सबसे गहरा होता है, जहां यह मिट्टी में गंधक-पीले कवकजाल से जुड़ता है।",
+      "flesh": "गूदा पतला, सफेदी लिए से हल्के पीले रंग का, रबड़ जैसा से थोड़ा उपास्थि जैसा होता है और जिलेटिन जैसा नहीं होता। गंध और स्वाद हल्के और अविशिष्ट हैं।",
+      "sporePrint": "सफेद। बीजाणु लंबे, सुई जैसे, चिकने, रंगहीन और अक्सर थोड़े मुड़े हुए होते हैं, लगभग 35–40 × 1.5–2.5 माइक्रोमीटर। एस्कस लगभग 75–125 × 8–11 माइक्रोमीटर की होती हैं, और धागे जैसे पैराफाइसिस, लगभग 75–150 × 2–3 माइक्रोमीटर, सिरे पर मुड़े हुए या हुक जैसे होते हैं।",
+      "habitat": "बिखरे हुए से गुच्छों में, अक्सर घने समूहों या घेरों में, शंकुधारी जंगलों में काई, मोटी सुइयों की परत और अच्छी तरह सड़ी लकड़ी पर, विशेषकर पहाड़ी और पर्वतीय क्षेत्रों में स्प्रूस के नीचे। यूरोप में यह जुलाई से अक्टूबर तक, मुख्यतः अगस्त और सितंबर में फलता है, और संभवतः मृतोपजीवी है। यूरोप के बड़े हिस्से में यह दुर्लभ है।",
+      "uses": "विषैला। खाएं नहीं। बताया गया है कि इसमें जायरोमिट्रिन होता है, वह विष जो कवक Gyromitra esculenta में भी मिलता है और यकृत तथा तंत्रिका तंत्र को हानि पहुंचा सकता है। इसे न कच्चा खाएं और न पकाकर: उबालने या सुखाने से जायरोमिट्रिन और संबंधित हाइड्रेजीन विष भरोसेमंद ढंग से सुरक्षित नहीं बनते, और निकलने वाली वाष्प भी विषैली होती है।",
+      "confusion": "Leotia lubrica का सिर जिलेटिन जैसा, चिपचिपा, पीले से जैतूनी हरे रंग का और आमतौर पर बड़ा होता है, तथा उसका डंठल मिलते-जुलते रंग का होता है, जबकि इस कवक का सिर सूखा, फीका, क्रीम से गुलाबी-पीले भूरे रंग का और अधिक गहरे डंठल पर होता है। Helvella crispa की टोपी जीन के आकार की, पालियों वाली, सफेद से हल्के गेरुए रंग की होती है और मोटे, गहरी उभरी धारियों वाले सफेद डंठल पर टिकी होती है, तथा यह कहीं बड़ी होती है। कुछ संबंधित छोटे कवक भी इससे मिलते-जुलते हैं, और कुछ को केवल सूक्ष्मदर्शी में बीजाणुओं के आकार से पहचाना जा सकता है।",
+      "notes": "संग्रहीत आकार सिर के लिए 1–2 सेमी और डंठल के लिए 1.5–3 × 0.2–0.5 सेमी है। कुछ जर्मन स्रोत 3 सेमी तक के सिर और 5 सेमी तक के डंठल बताते हैं। यूरोप में अभिलेख जुलाई और अक्टूबर के बीच केंद्रित हैं, जिनका शिखर अगस्त और सितंबर में है। यह दुर्लभ है और राष्ट्रीय लाल सूचियों में दर्ज है, उदाहरण के लिए पोलैंड में सुभेद्य (Vulnerable) और जर्मनी में संकटग्रस्त (Endangered) के रूप में। स्रोत विषाक्तता का वर्णन अलग-अलग ढंग से करते हैं: कुछ इसे केवल अखाद्य कहते हैं, जबकि अन्य जायरोमिट्रिन या संबंधित हाइड्रेजीन विषों की सूचना देते हैं। इसे विषैला मानें।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala askomiceta s kvrgavom, jastučastom glavicom na vitkom stručku, koja raste uglavnom u iglicama i mahovini crnogoričnih šuma u brežuljkastim i planinskim predjelima. Glavica je krem do ružičasto smeđkasta i sjedi na izrazito tamnijem, purpurnosmeđem stručku. Plodišta rastu raspršeno ili u skupinama, ponekad u krugovima. Na velikom dijelu Europe je rijetka, nalazi se i u Aziji i Sjevernoj Americi.",
+      "cap": "Širina 1–2 cm, rijetko do 3 cm. Glavica je nepravilno jastučasta do ispupčena, kvrgava i valovita, s rubom povijenim prema dolje i unutra. Gornja strana je suha, gola i mutna, katkad blago naborana, krem do blijedo ružičasto smeđkasta ili blijedo oker-bež. Donja strana je slične boje, glatka do blago naborana, a rebra stručka mogu se kratko protezati na nju.",
+      "hymenium": "Glatko. Sloj koji nosi spore prekriva glatku površinu glavice. Nema listića, cjevčica ni bodlji.",
+      "stipe": "Visina 1,5–3 cm, rijetko do 5 cm, debljina 2–5 mm. Stručak je suh, gol ili pri dnu vrlo fino paperjast, često blago spljošten ili svinut i pri vrhu malo širi. Obično ima uzdužne brazde ili rebra, ružičasto smeđ do purpurnosmeđ, izrazito tamniji od glavice i najtamniji pri dnu, gdje se spaja sa sumporno žutim micelijem u tlu.",
+      "flesh": "Meso je tanko, bjelkasto do blijedo žućkasto, gumasto do blago hrskavičavo i nije želatinozno. Miris i okus su blagi i neupadljivi.",
+      "sporePrint": "Bijel. Spore su duge, iglaste, glatke, bezbojne i često blago svinute, približno 35–40 × 1,5–2,5 µm. Askusi (vrećice) mjere približno 75–125 × 8–11 µm, a končaste parafize, približno 75–150 × 2–3 µm, na vrhu su svinute ili kukaste.",
+      "habitat": "Raspršeno do u skupinama, često u gustim skupinama ili krugovima, u mahovini, debelom sloju iglica i dobro trulom drvu u crnogoričnim šumama, osobito pod smrekama u brežuljkastim i planinskim predjelima. U Europi plodi od srpnja do listopada, uglavnom u kolovozu i rujnu, i vjerojatno je saprotrofna. Na velikom dijelu Europe je rijetka.",
+      "uses": "Otrovna. Ne jesti. Navodi se da sadrži giromitrin, otrov nepravog smrčka (Gyromitra esculenta), koji može oštetiti jetru i živčani sustav. Ne jesti je ni sirovu ni termički obrađenu: kuhanje ili sušenje ne čini giromitrin i srodne hidrazinske otrove pouzdano sigurnima, a pare koje se oslobađaju također su otrovne.",
+      "confusion": "Leotia lubrica ima želatinoznu, sluzavu glavicu žutu do maslinastozelenu, obično veću, na stručku slične boje, dok ova gljiva ima suhu, mutnu, krem do ružičasto smeđkastu glavicu na tamnijem stručku. Helvella crispa ima sedlast, režnjast bijel do blijedo okeran klobuk na debelom, duboko rebrastom bijelom stručku i znatno je veća. Sličnih je i nekoliko srodnih sitnih gljiva, a neke se mogu razlikovati samo po veličini spora pod mikroskopom.",
+      "notes": "Pohranjena veličina je 1–2 cm za glavicu i 1,5–3 × 0,2–0,5 cm za stručak. Neki njemački izvori navode glavice do 3 cm i stručke do 5 cm. Nalazi u Europi grupiraju se između srpnja i listopada, s vrhuncem u kolovozu i rujnu. Rijetka je i nalazi se na nacionalnim crvenim popisima, na primjer kao osjetljiva (Vulnerable) u Poljskoj i ugrožena (Endangered) u Njemačkoj. Izvori se razlikuju u opisu otrovnosti: neki je navode samo kao nejestivu, drugi navode giromitrin ili srodne hidrazinske otrove. Smatrajte je otrovnom.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis tömlősgomba, göcsörtös, párnaszerű fejjel egy karcsú tönkön, amely főleg a fenyvesek tűavarában és mohájában nő dombvidéken és hegyekben. A feje krémszínű és rózsás sárgásbarna között változik, és határozottan sötétebb, bíborbarna tönkön ül. A termőtestek szórtan vagy csoportokban nőnek, néha gyűrűben. Európa nagy részén ritka, Ázsiában és Észak-Amerikában is előfordul.",
+      "cap": "1–2 cm széles, alkalmanként akár 3 cm. A kalap (a fej) szabálytalanul párnaszerű vagy domború, göcsörtös és hullámos, széle lefelé és befelé begörbült. A felszíne száraz, csupasz és matt, néha kissé ráncos, krémszínű, halvány rózsás sárgásbarna vagy halvány okkerbézs. Az alsó oldala hasonló színű, sima vagy enyhén ráncos, és a tönk bordái rövid szakaszon ráfuthatnak.",
+      "hymenium": "Sima felület. A spóraképző réteg a fej sima felületét borítja. Lemezek, csövek és tüskék nincsenek.",
+      "stipe": "1,5–3 cm magas, alkalmanként akár 5 cm, és 2–5 mm vastag. A tönk száraz, csupasz vagy töve felé nagyon finoman pelyhes, gyakran kissé lapított vagy görbült, felül kissé szélesebb. Általában hosszanti barázdák vagy bordák vannak rajta, rózsásbarna vagy bíborbarna, határozottan sötétebb a fejnél, töve a legsötétebb, ahol a talajban kénsárga micéliumhoz kapcsolódik.",
+      "flesh": "A húsa vékony, fehéres vagy halvány sárgás, gumiszerű vagy kissé porcos, nem kocsonyás. Az illata és íze enyhe, jellegtelen.",
+      "sporePrint": "Fehér. A spórák hosszúak, tűszerűek, simák, színtelenek és gyakran kissé görbültek, körülbelül 35–40 × 1,5–2,5 µm. A tömlők körülbelül 75–125 × 8–11 µm méretűek, a fonalas parafízisek, körülbelül 75–150 × 2–3 µm, a csúcson görbültek vagy horgasak.",
+      "habitat": "Szórtan vagy csomókban, gyakran sűrű csoportokban vagy gyűrűben, mohában, vastag tűavarban és jól elkorhadt fában, fenyvesekben, különösen lucfenyők alatt dombvidéken és hegyekben. Európában júliustól októberig terem, főleg augusztusban és szeptemberben, és valószínűleg szaprotróf. Európa nagy részén ritka.",
+      "uses": "Mérgező. Nem szabad fogyasztani. Jelentések szerint gyromitrint tartalmaz, azt a mérget, amely a Gyromitra esculenta gombában is megtalálható, és károsíthatja a májat és az idegrendszert. Sem nyersen, sem főzve ne fogyasszuk: a főzés vagy szárítás a gyromitrint és a rokon hidrazinmérgeket nem teszi megbízhatóan veszélytelenné, és a felszabaduló gőzök szintén mérgezőek.",
+      "confusion": "A Leotia lubrica feje kocsonyás, nyálkás, sárga és olívzöld közötti, általában nagyobb, tönkje hasonló színű, míg ennek a gombának a feje száraz, matt, krémszínű és rózsás sárgásbarna közötti, sötétebb tönkön. A Helvella crispa kalapja nyeregszerű, karéjos, fehér és halvány okkerszínű között, vastag, mélyen bordázott fehér tönkön ül, és jóval nagyobb. Néhány rokon kis gomba is hasonlít rá, és némelyiket csak a spórák mérete alapján lehet megkülönböztetni mikroszkóp alatt.",
+      "notes": "A tárolt méret 1–2 cm a fejnél és 1,5–3 × 0,2–0,5 cm a tönknél. Egyes német források 3 cm-ig terjedő fejet és 5 cm-ig terjedő tönköt említenek. Az európai előfordulási adatok július és október között halmozódnak, augusztusi és szeptemberi csúccsal. Ritka, és nemzeti vörös listákon szerepel, például Lengyelországban sebezhetőként (Vulnerable), Németországban veszélyeztetettként (Endangered). A források eltérően írják le a mérgezőségét: egyesek csak ehetetlennek nevezik, mások gyromitrint vagy rokon hidrazinmérgeket említenek. Mérgezőnek kell tekinteni.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Bord%C3%A1s_pajzsgomba",
+        "https://gombanet.hu/latin-magyar-online-nevjegyzek-2017",
+        "https://www.gbif.org/species/8907562"
+      ],
+      "label": "bordás pajzsgomba"
+    },
+    "id": {
+      "description": "Jamur askomiset kecil dengan kepala berbenjol seperti bantal di atas tangkai ramping, yang tumbuh terutama di serasah jarum dan lumut hutan konifer di daerah perbukitan dan pegunungan. Kepalanya berwarna krem hingga cokelat kemerahan pucat dan duduk di atas tangkai yang jelas lebih gelap, cokelat keunguan. Tubuh buahnya tumbuh tersebar atau berkelompok, kadang membentuk cincin. Jamur ini jarang di sebagian besar Eropa dan juga ditemukan di Asia dan Amerika Utara.",
+      "cap": "Lebar 1–2 cm, kadang hingga 3 cm. Tudung (kepala) berbentuk bantal tidak beraturan hingga cembung, berbenjol dan bergelombang, dengan tepi melengkung ke bawah dan ke dalam. Permukaan atasnya kering, gundul dan kusam, kadang sedikit berkerut, berwarna krem hingga cokelat kemerahan pucat atau krem kecokelatan pucat. Sisi bawahnya berwarna serupa, halus hingga sedikit berkerut, dan rusuk tangkai dapat memanjang sedikit ke atasnya.",
+      "hymenium": "Halus. Lapisan pembawa spora menutupi permukaan kepala yang halus. Tidak ada bilah, pori, atau duri.",
+      "stipe": "Tinggi 1,5–3 cm, kadang hingga 5 cm, dan tebal 2–5 mm. Tangkai kering, gundul atau berbulu sangat halus di dekat pangkal, sering agak pipih atau melengkung dan sedikit lebih lebar di bagian atas. Biasanya bergaris alur atau berusuk memanjang, berwarna cokelat kemerahan hingga cokelat keunguan, jelas lebih gelap daripada kepala dan paling gelap di pangkal, tempat tangkai menyambung dengan miselium kuning belerang di dalam tanah.",
+      "flesh": "Dagingnya tipis, keputihan hingga kuning pucat, kenyal seperti karet hingga agak seperti tulang rawan, dan tidak seperti agar-agar. Bau dan rasanya lunak dan tidak khas.",
+      "sporePrint": "Putih. Sporanya panjang seperti jarum, halus, tak berwarna, dan sering sedikit melengkung, sekitar 35–40 × 1,5–2,5 µm. Askus berukuran sekitar 75–125 × 8–11 µm, dan parafisis berbentuk benang, sekitar 75–150 × 2–3 µm, melengkung atau membengkok seperti kait di ujungnya.",
+      "habitat": "Tersebar hingga bergerombol, sering dalam kelompok padat atau cincin, di lumut, serasah jarum yang tebal, dan kayu yang sudah lapuk baik di hutan konifer, terutama di bawah pohon spruce di daerah perbukitan dan pegunungan. Di Eropa jamur ini berbuah dari Juli hingga Oktober, terutama pada Agustus dan September, dan kemungkinan besar saprotrof. Jamur ini jarang di sebagian besar Eropa.",
+      "uses": "Beracun. Jangan dimakan. Dilaporkan mengandung giromitrin, racun yang juga ditemukan pada jamur Gyromitra esculenta, yang dapat merusak hati dan sistem saraf. Jangan dimakan mentah maupun dimasak: perebusan atau pengeringan tidak membuat giromitrin dan racun hidrazin terkait aman secara andal, dan uap yang dilepaskan juga beracun.",
+      "confusion": "Leotia lubrica berkepala seperti agar-agar, berlendir, berwarna kuning hingga hijau zaitun dan biasanya lebih besar, dengan tangkai berwarna serupa, sedangkan jamur ini berkepala kering, kusam, berwarna krem hingga cokelat kemerahan pucat dengan tangkai yang lebih gelap. Helvella crispa bertudung berbentuk pelana, berlekuk, putih hingga krem kecokelatan pucat, dengan tangkai putih tebal yang berusuk dalam, dan jauh lebih besar. Beberapa jamur kecil kerabatnya juga mirip, dan sebagian hanya dapat dibedakan dari ukuran sporanya di bawah mikroskop.",
+      "notes": "Ukuran yang tersimpan adalah 1–2 cm untuk kepala dan 1,5–3 × 0,2–0,5 cm untuk tangkai. Beberapa sumber Jerman menyebut kepala hingga 3 cm dan tangkai hingga 5 cm. Catatan di Eropa terkonsentrasi antara Juli dan Oktober, dengan puncak pada Agustus dan September. Jamur ini jarang dan tercantum dalam daftar merah nasional, misalnya sebagai rentan (Vulnerable) di Polandia dan genting (Endangered) di Jerman. Sumber menggambarkan toksisitasnya secara berbeda: sebagian hanya menyebutnya tidak dapat dimakan, sebagian lain melaporkan giromitrin atau racun hidrazin terkait. Perlakukan sebagai beracun.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo ascomicete con una testa bitorzoluta a forma di cuscinetto su un gambo sottile, che cresce soprattutto nella lettiera di aghi e nel muschio di boschi di conifere in collina e in montagna. La testa è color crema o beige rosato e poggia su un gambo nettamente più scuro, bruno porporino. I carpofori crescono sparsi o in gruppi, a volte in cerchi. È raro in gran parte dell'Europa e si trova anche in Asia e in Nord America.",
+      "cap": "1–2 cm di larghezza, talvolta fino a 3 cm. Il cappello (la testa) è irregolarmente a forma di cuscino o convesso, bitorzoluto e ondulato, con il margine ripiegato verso il basso e verso l'interno. La superficie superiore è asciutta, glabra e opaca, a volte un po' rugosa, color crema o beige rosato pallido o beige ocra pallido. La superficie inferiore ha un colore simile, liscia o lievemente rugosa, e le coste del gambo possono estendersi per un breve tratto su di essa.",
+      "hymenium": "Liscio. Lo strato portatore delle spore ricopre la superficie liscia della testa. Mancano lamelle, tubuli e aculei.",
+      "stipe": "1,5–3 cm di altezza, talvolta fino a 5 cm, e 2–5 mm di spessore. Il gambo è asciutto, glabro o molto finemente vellutato alla base, spesso un po' appiattito o curvo e leggermente più largo in alto. Di solito ha solchi o coste longitudinali, è bruno rosato o bruno porporino, nettamente più scuro della testa e più scuro alla base, dove si collega a un micelio giallo zolfo nel terreno.",
+      "flesh": "La carne è sottile, biancastra o giallastra pallida, gommosa o leggermente cartilaginea e non gelatinosa. L'odore e il sapore sono dolci e poco marcati.",
+      "sporePrint": "Bianca. Le spore sono lunghe e aghiformi, lisce, incolori e spesso lievemente curve, di circa 35–40 × 1,5–2,5 µm. Gli aschi misurano circa 75–125 × 8–11 µm, e le parafisi filiformi, di circa 75–150 × 2–3 µm, sono curve o uncinate all'apice.",
+      "habitat": "Sparso o in ciuffi, spesso in gruppi fitti o in cerchi, nel muschio, nello spesso strato di aghi e nel legno ben marcio dei boschi di conifere, soprattutto sotto gli abeti rossi in collina e in montagna. In Europa fruttifica da luglio a ottobre, soprattutto in agosto e settembre, ed è probabilmente saprotrofo. È raro in gran parte dell'Europa.",
+      "uses": "Velenoso. Non mangiare. Si riferisce che contenga giromitrina, la tossina della falsa spugnola (Gyromitra esculenta), che può danneggiare fegato e sistema nervoso. Non va mangiato né crudo né cotto: la cottura o l'essiccazione non rendono la giromitrina e le tossine idraziniche affini sicuramente innocue, e anche i vapori che si liberano sono tossici.",
+      "confusion": "Leotia lubrica ha una testa gelatinosa e viscida, gialla o verde oliva e di solito più grande, su un gambo di colore simile, mentre questo fungo ha una testa asciutta, opaca, color crema o beige rosato su un gambo più scuro. Helvella crispa ha un cappello a forma di sella, lobato, bianco o ocra pallido, su un gambo bianco spesso e profondamente costoluto, ed è molto più grande. Anche alcuni piccoli funghi imparentati gli somigliano, e alcuni si distinguono solo dalla dimensione delle spore al microscopio.",
+      "notes": "La dimensione registrata è di 1–2 cm per la testa e di 1,5–3 × 0,2–0,5 cm per il gambo. Alcune fonti tedesche indicano teste fino a 3 cm e gambi fino a 5 cm. Le segnalazioni in Europa si concentrano tra luglio e ottobre, con un picco in agosto e settembre. È raro e figura nelle liste rosse nazionali, per esempio come vulnerabile (Vulnerable) in Polonia e in pericolo (Endangered) in Germania. Le fonti descrivono la tossicità in modo diverso: alcune lo dicono solo non commestibile, altre segnalano giromitrina o tossine idraziniche affini. Va trattato come velenoso.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "細い柄の上にこぶ状でクッションのような頭部をもつ小型の子嚢菌で、主に丘陵地や山地の針葉樹林の落ち葉やコケの中に生えます。頭部はクリーム色からピンクがかった黄褐色で、はっきり濃い紫褐色の柄に載っています。子実体は散在するか群生し、ときに輪をつくります。ヨーロッパの多くの地域では稀で、アジアや北アメリカにも分布します。",
+      "cap": "幅1–2 cm、ときに3 cmに達します。傘（頭部）は不規則なクッション形から丸山形で、こぶ状に波打ち、縁は下向きかつ内側に巻きます。上面は乾いて無毛でつやがなく、ときにやや皺があり、クリーム色から淡いピンクがかった黄褐色、または淡い黄土ベージュ色です。下面は似た色で、平滑からやや皺があり、柄の隆起線が短い距離だけ下面に伸びることがあります。",
+      "hymenium": "平滑。胞子をつくる層は頭部の平滑な表面を覆います。ひだ、管孔、針はありません。",
+      "stipe": "高さ1.5–3 cm、ときに5 cmに達し、太さは2–5 mmです。柄は乾いて無毛、または基部がごく細かい毛で覆われ、しばしばやや扁平か曲がり、上部がやや太くなります。たいてい縦の溝や隆起線があり、ピンクがかった褐色から紫褐色で、頭部よりはっきり濃く、基部が最も濃く、そこで土中の硫黄色の菌糸体につながります。",
+      "flesh": "肉は薄く、白っぽい色から淡黄色で、ゴムのようなものからやや軟骨質で、ゼラチン質ではありません。においと味は穏やかで目立ちません。",
+      "sporePrint": "白色。胞子は長い針状で、平滑、無色、しばしばわずかに湾曲し、約35–40 × 1.5–2.5 µmです。子嚢は約75–125 × 8–11 µmで、糸状の側糸は約75–150 × 2–3 µmで、先端が曲がるか鉤状になります。",
+      "habitat": "散在から束生で、しばしば密な群れや輪をなし、針葉樹林のコケ、厚い落葉層、よく腐った木の上に生え、特に丘陵地や山地のトウヒの下に多く見られます。ヨーロッパでは7月から10月に発生し、主に8月と9月で、おそらく腐生性です。ヨーロッパの多くの地域では稀です。",
+      "uses": "有毒。食べてはいけません。ジロミトリンを含むと報告されており、これはシャグマアミガサタケ（Gyromitra esculenta）の毒でもあり、肝臓と神経系に害を及ぼすことがあります。生でも加熱しても食べないでください。煮る、乾燥させるといった処理ではジロミトリンや関連するヒドラジン系の毒を確実に安全にすることはできず、発生する蒸気も有毒です。",
+      "confusion": "Leotia lubricaは頭部がゼラチン質で粘り気があり、黄色からオリーブ緑色で、通常は大きく、柄も似た色ですが、このきのこは乾いてつやのないクリーム色からピンクがかった黄褐色の頭部と、より濃い色の柄をもちます。Helvella crispaは鞍形で裂片のある白色から淡い黄土色の傘が、太くて深い隆起線のある白い柄の上に載り、はるかに大型です。近縁の小型のきのこにも似たものがあり、顕微鏡で胞子の大きさを見ないと区別できないものもあります。",
+      "notes": "保存されている大きさは、頭部が1–2 cm、柄が1.5–3 × 0.2–0.5 cmです。ドイツの資料の一部は、頭部は3 cmまで、柄は5 cmまでとしています。ヨーロッパでの記録は7月から10月に集中し、8月と9月にピークがあります。稀であり、国の絶滅危惧種リストに載っており、たとえばポーランドでは危急種（Vulnerable）、ドイツでは絶滅危惧種（Endangered）とされています。毒性の記述は資料によって異なり、単に食べられないとするものもあれば、ジロミトリンや関連するヒドラジン系の毒を報告するものもあります。有毒として扱ってください。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.mycology-jp.org/html/checklist_wlist.html",
+        "https://www.gbif.org/species/8907562"
+      ],
+      "label": "ホテイタケ"
+    },
+    "ko": {
+      "description": "가는 대 위에 울퉁불퉁한 쿠션 모양의 머리가 달린 작은 자낭균으로, 주로 구릉과 산지 침엽수림의 솔잎층과 이끼 속에서 자랍니다. 머리는 크림색에서 분홍빛 황갈색이며, 뚜렷이 더 어두운 자갈색 대 위에 놓입니다. 자실체는 흩어져 나거나 무리 지어 나며 때로는 고리 모양을 이룹니다. 유럽의 넓은 지역에서 드물며 아시아와 북아메리카에서도 발견됩니다.",
+      "cap": "너비 1–2 cm이고 간혹 3 cm에 이릅니다. 갓(머리)은 불규칙한 쿠션 모양에서 볼록한 모양이며 울퉁불퉁하고 물결 모양이고, 가장자리는 아래와 안쪽으로 말립니다. 윗면은 건조하고 매끈하며 윤기가 없고 때로 약간 주름지며, 크림색에서 연한 분홍빛 황갈색 또는 연한 황토 베이지색입니다. 아랫면도 비슷한 색이며 매끈하거나 약간 주름지고, 대의 융기선이 짧은 거리만큼 아랫면으로 이어질 수 있습니다.",
+      "hymenium": "매끄러움. 포자를 만드는 층이 머리의 매끄러운 표면을 덮습니다. 주름살, 관공, 가시는 없습니다.",
+      "stipe": "높이 1.5–3 cm이고 간혹 5 cm에 이르며, 굵기는 2–5 mm입니다. 대는 건조하고 매끈하거나 밑부분이 매우 가는 솜털로 덮여 있고, 종종 약간 납작하거나 굽으며 위쪽이 조금 더 넓습니다. 보통 세로 홈이나 융기선이 있고 분홍빛 갈색에서 자갈색이며, 머리보다 뚜렷이 어둡고 밑부분이 가장 어두운데, 그곳에서 땅속의 유황색 균사체와 이어집니다.",
+      "flesh": "살은 얇고 희끄무레한 색에서 연한 황색이며, 고무질에서 약간 연골질이고 젤라틴질이 아닙니다. 냄새와 맛은 순하고 뚜렷하지 않습니다.",
+      "sporePrint": "흰색. 포자는 길고 바늘 모양이며 매끈하고 무색이고 종종 약간 굽었으며 약 35–40 × 1.5–2.5 µm입니다. 자낭은 약 75–125 × 8–11 µm이고, 실 모양의 측사는 약 75–150 × 2–3 µm이며 끝이 굽거나 갈고리 모양입니다.",
+      "habitat": "흩어져 나거나 다발로 나며 종종 빽빽한 무리나 고리를 이루고, 침엽수림의 이끼, 두꺼운 솔잎층, 잘 썩은 나무 위에서 자라며 특히 구릉과 산지의 가문비나무 아래에서 자랍니다. 유럽에서는 7월부터 10월까지 발생하고 주로 8월과 9월에 나며, 아마도 부생성입니다. 유럽의 넓은 지역에서 드뭅니다.",
+      "uses": "독성이 있습니다. 먹지 마십시오. 간과 신경계를 해칠 수 있는, Gyromitra esculenta 버섯에서도 발견되는 독인 자이로미트린을 함유한다고 보고됩니다. 날것으로도 익혀서도 먹지 마십시오. 삶거나 말려도 자이로미트린과 관련 하이드라진계 독이 확실히 안전해지지 않으며, 방출되는 증기도 독성이 있습니다.",
+      "confusion": "Leotia lubrica는 머리가 젤라틴질이고 끈적하며 노란색에서 올리브 녹색이고 대체로 더 크며 대도 비슷한 색인 반면, 이 버섯은 건조하고 윤기 없는 크림색에서 분홍빛 황갈색 머리가 더 어두운 대 위에 있습니다. Helvella crispa는 안장 모양이고 갈래진 흰색에서 연한 황토색 갓이 굵고 깊은 융기선이 있는 흰 대 위에 놓이며 훨씬 더 큽니다. 근연의 작은 버섯 몇 종도 비슷하며, 일부는 현미경으로 포자 크기를 봐야만 구별됩니다.",
+      "notes": "저장된 크기는 머리가 1–2 cm, 대가 1.5–3 × 0.2–0.5 cm입니다. 일부 독일 자료는 머리가 3 cm까지, 대가 5 cm까지 이른다고 합니다. 유럽의 기록은 7월에서 10월 사이에 집중되며 8월과 9월에 정점을 이룹니다. 드물며 국가 적색 목록에 올라 있는데, 예를 들어 폴란드에서는 취약종(Vulnerable), 독일에서는 위기종(Endangered)입니다. 자료마다 독성을 다르게 설명하여, 단지 먹을 수 없다고 하는 곳도 있고 자이로미트린이나 관련 하이드라진계 독을 보고하는 곳도 있습니다. 독버섯으로 취급하십시오.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas askomicetas su gumbuota, pagalvės formos galvute ant plono kotelio, augantis daugiausia spygliuočių miškų paklotėje ir samanose kalvotose ir kalnuotose vietovėse. Galvutė yra kreminė iki rausvai gelsvai ruda ir sėdi ant ryškiai tamsesnio, purpuriškai rudo kotelio. Vaisiakūniai auga pavieniui išsibarstę arba grupėmis, kartais ratais. Didelėje Europos dalyje jis yra retas, aptinkamas ir Azijoje bei Šiaurės Amerikoje.",
+      "cap": "1–2 cm pločio, kartais iki 3 cm. Kepurėlė (galvutė) yra netaisyklingai pagalvės formos iki iškilios, gumbuota ir banguota, kraštas užlenktas žemyn ir į vidų. Viršutinė pusė sausa, plika ir blanki, kartais šiek tiek raukšlėta, kreminė iki blyškiai rausvai gelsvai rudos arba blyškiai ochrinės smėlio spalvos. Apatinė pusė panašios spalvos, lygi iki šiek tiek raukšlėtos, o kotelio briaunos gali trumpai tęstis ja.",
+      "hymenium": "Lygus paviršius. Sporas nešantis sluoksnis dengia lygų galvutės paviršių. Plokštelių, vamzdelių ir dyglių nėra.",
+      "stipe": "1,5–3 cm aukščio, kartais iki 5 cm, ir 2–5 mm storio. Kotas sausas, plikas arba prie pagrindo labai smulkiai pūkuotas, dažnai šiek tiek suplotas ar išlenktas ir viršuje kiek platesnis. Paprastai jis turi išilgines vagas ar briaunas, yra rausvai rudas iki purpuriškai rudo, ryškiai tamsesnis už galvutę ir tamsiausias prie pagrindo, kur jungiasi su siera geltonu micelio tinklu dirvoje.",
+      "flesh": "Trama plona, balkšva iki blyškiai gelsvos, guminė iki šiek tiek kremzlinės ir nėra drebučių pavidalo. Kvapas ir skonis yra švelnūs ir neišskirtiniai.",
+      "sporePrint": "Balta. Sporos ilgos, adatos formos, lygios, bespalvės ir dažnai šiek tiek išlinkusios, apie 35–40 × 1,5–2,5 µm. Askai (sakeliai) yra apie 75–125 × 8–11 µm dydžio, o siūliškos parafizės, apie 75–150 × 2–3 µm, viršūnėje išlinkusios arba kabliškos.",
+      "habitat": "Išsibarstęs iki kuokštais, dažnai tankiomis grupėmis ar ratais, samanose, storoje spyglių paklotėje ir gerai supuvusioje medienoje spygliuočių miškuose, ypač po eglėmis kalvotose ir kalnuotose vietovėse. Europoje vaisiakūnius veda nuo liepos iki spalio, daugiausia rugpjūtį ir rugsėjį, ir tikriausiai yra saprotrofas. Didelėje Europos dalyje jis yra retas.",
+      "uses": "Nuodingas. Nevalgyti. Teigiama, kad jame yra giromitrino, nuodų, randamų ir grybe Gyromitra esculenta, kurie gali pažeisti kepenis ir nervų sistemą. Nevalgykite jo nei žalio, nei termiškai apdoroto: virimas ar džiovinimas nepadaro giromitrino ir giminingų hidrazino nuodų patikimai saugių, o išsiskiriantys garai taip pat nuodingi.",
+      "confusion": "Leotia lubrica turi drebutinę, gličią galvutę, geltoną iki alyvuogių žalios ir paprastai didesnę, ant panašios spalvos kotelio, o šis grybas turi sausą, blankią, kreminę iki rausvai gelsvai rudą galvutę ant tamsesnio kotelio. Helvella crispa turi balno formos, skiautėtą baltą iki blyškiai ochrinę kepurėlę ant storo, giliai briaunuoto balto kotelio ir yra daug didesnė. Panašūs yra ir keli giminingi smulkūs grybai, o kai kuriuos galima atskirti tik pagal sporų dydį mikroskopu.",
+      "notes": "Išsaugotas dydis yra 1–2 cm galvutei ir 1,5–3 × 0,2–0,5 cm koteliui. Kai kurie vokiški šaltiniai nurodo galvutes iki 3 cm ir kotelius iki 5 cm. Radimvietės Europoje telkiasi tarp liepos ir spalio, o piką pasiekia rugpjūtį ir rugsėjį. Jis retas ir įrašytas į nacionalinius raudonuosius sąrašus, pavyzdžiui, kaip pažeidžiamas (Vulnerable) Lenkijoje ir nykstantis (Endangered) Vokietijoje. Šaltiniai nuodingumą apibūdina skirtingai: vieni jį vadina tik nevalgomu, kiti nurodo giromitriną ar giminingus hidrazino nuodus. Laikykite jį nuodingu.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://www.gbif.org/species/8907562"
+      ],
+      "label": "apskritasis šalmagrybis"
+    },
+    "lv": {
+      "description": "Maza askomicēte ar bumbuļainu, spilvenveida galviņu uz tievas kātiņa, kas aug galvenokārt skujkoku mežu skujās un sūnās paugurainos un kalnainos apvidos. Galviņa ir krēmkrāsas līdz rozā iedzeltena un sēž uz skaidri tumšāka, purpurbrūna kātiņa. Augļķermeņi aug izklaidus vai grupās, dažkārt lokos. Lielā Eiropas daļā tā ir reta, sastopama arī Āzijā un Ziemeļamerikā.",
+      "cap": "1–2 cm plata, reizēm līdz 3 cm. Cepurīte (galviņa) ir neregulāri spilvenveida līdz izliekta, bumbuļaina un viļņota, mala saliekta uz leju un uz iekšu. Virspuse ir sausa, kaila un matēta, dažkārt nedaudz grumbaina, krēmkrāsas līdz bāli rozā iedzeltena vai bāli okrbēša. Apakšpuse ir līdzīgas krāsas, gluda līdz nedaudz grumbaina, un kātiņa ribas var nedaudz iestiepties tajā.",
+      "hymenium": "Gluda virsma. Sporas nesošais slānis klāj galviņas gludo virsmu. Plātņu, cauruļu un dzeloņu nav.",
+      "stipe": "1,5–3 cm augsts, reizēm līdz 5 cm, un 2–5 mm biezs. Kātiņš ir sauss, kails vai pie pamata ļoti smalki pūkains, bieži nedaudz saplacināts vai izliekts un augšpusē mazliet platāks. Parasti tam ir gareniskas rievas vai ribas, tas ir rozā brūns līdz purpurbrūns, skaidri tumšāks par galviņu un tumšākais pie pamata, kur savienojas ar sēra dzeltenu micēliju augsnē.",
+      "flesh": "Mīkstums ir plāns, balts līdz bāli dzeltenīgs, gumijains līdz nedaudz skrimšļains un nav želejveida. Smarža un garša ir maiga un neizteikta.",
+      "sporePrint": "Balts. Sporas ir garas, adatveida, gludas, bezkrāsainas un bieži nedaudz izliektas, apmēram 35–40 × 1,5–2,5 µm. Somiņas (aski) mēra apmēram 75–125 × 8–11 µm, un pavedienveida parafīzes, apmēram 75–150 × 2–3 µm, galā ir izliektas vai āķveidīgas.",
+      "habitat": "Izklaidus līdz ķekaros, bieži blīvās grupās vai lokos, sūnās, biezās skujās un labi satrūdējušā koksnē skujkoku mežos, īpaši zem eglēm paugurainos un kalnainos apvidos. Eiropā augļķermeņus veido no jūlija līdz oktobrim, galvenokārt augustā un septembrī, un, iespējams, ir saprotrofs. Lielā Eiropas daļā tā ir reta.",
+      "uses": "Indīga. Neēst. Tiek ziņots, ka tā satur giromitrīnu, indi, kas sastopama arī sēnē Gyromitra esculenta un var bojāt aknas un nervu sistēmu. Neēdiet to ne jēlu, ne termiski apstrādātu: vārīšana vai žāvēšana giromitrīnu un radniecīgās hidrazīna indes nepadara droši nekaitīgas, un izdalītie tvaiki arī ir indīgi.",
+      "confusion": "Leotia lubrica ir želejveida, gļotaina galviņa, dzeltena līdz olīvzaļa un parasti lielāka, uz līdzīgas krāsas kātiņa, savukārt šai sēnei ir sausa, matēta, krēmkrāsas līdz rozā iedzeltena galviņa uz tumšāka kātiņa. Helvella crispa ir seglveida, daivaina balta līdz bāli okrkrāsas cepurīte uz biezas, dziļi ribota balta kātiņa, un tā ir daudz lielāka. Līdzīgas ir arī dažas radniecīgas sīkas sēnes, un dažas var atšķirt tikai pēc sporu izmēra mikroskopā.",
+      "notes": "Saglabātais izmērs ir 1–2 cm galviņai un 1,5–3 × 0,2–0,5 cm kātiņam. Daži vācu avoti min galviņas līdz 3 cm un kātiņus līdz 5 cm. Atradumi Eiropā koncentrējas starp jūliju un oktobri ar maksimumu augustā un septembrī. Tā ir reta un iekļauta nacionālajos sarkanajos sarakstos, piemēram, kā neaizsargāta (Vulnerable) Polijā un apdraudēta (Endangered) Vācijā. Avoti indīgumu raksta atšķirīgi: daži to dēvē tikai par neēdamu, citi min giromitrīnu vai radniecīgas hidrazīna indes. Uzskatiet to par indīgu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Een kleine zakjeszwam met een knobbelig, kussenvormig kopje op een slanke steel, die vooral groeit in naaldstrooisel en mos van naaldbossen in heuvel- en berggebieden. Het kopje is crème tot roze-lichtbruin en zit op een duidelijk donkerdere, purperbruine steel. De vruchtlichamen groeien verspreid of in groepen, soms in ringen. In een groot deel van Europa is hij zeldzaam; hij komt ook voor in Azië en Noord-Amerika.",
+      "cap": "1–2 cm breed, af en toe tot 3 cm. De hoed (het kopje) is onregelmatig kussenvormig tot bol, knobbelig en golvend, met een naar beneden en naar binnen omgekrulde rand. De bovenkant is droog, kaal en dof, soms licht gerimpeld, crème tot lichtroze-bruin of lichtokerbeige. De onderkant heeft een gelijkaardige kleur, is glad tot licht gerimpeld, en de ribben van de steel kunnen er een stukje op doorlopen.",
+      "hymenium": "Glad oppervlak. De sporendragende laag bedekt het gladde oppervlak van het kopje. Lamellen, buisjes en stekels ontbreken.",
+      "stipe": "1,5–3 cm hoog, af en toe tot 5 cm, en 2–5 mm dik. De steel is droog, kaal of aan de basis zeer fijn donzig, vaak licht afgeplat of gebogen en bovenaan iets breder. Meestal heeft hij overlangse groeven of ribben; hij is roze-bruin tot purperbruin, duidelijk donkerder dan de hoed en aan de basis het donkerst, waar hij aansluit op zwavelgeel mycelium in de grond.",
+      "flesh": "Het vlees is dun, witachtig tot lichtgeelachtig, rubberachtig tot licht kraakbeenachtig en niet geleiachtig. Geur en smaak zijn mild en onopvallend.",
+      "sporePrint": "Wit. De sporen zijn lang en naaldvormig, glad, kleurloos en vaak licht gebogen, ongeveer 35–40 × 1,5–2,5 µm. De zakjes (asci) meten ongeveer 75–125 × 8–11 µm, en de draadvormige parafysen, ongeveer 75–150 × 2–3 µm, zijn aan de top gebogen of haakvormig.",
+      "habitat": "Verspreid tot in bundels, vaak in dichte groepen of ringen, in mos, een dikke laag naalden en goed verrot hout in naaldbossen, vooral onder sparren in heuvel- en berggebieden. In Europa draagt hij vruchten van juli tot oktober, vooral in augustus en september, en is waarschijnlijk saprotroof. In een groot deel van Europa is hij zeldzaam.",
+      "uses": "Giftig. Niet eten. Er wordt gemeld dat hij gyromitrine bevat, het gif van de valse morielje Gyromitra esculenta, dat lever en zenuwstelsel kan beschadigen. Eet hem niet rauw en niet gekookt: koken of drogen maakt gyromitrine en verwante hydrazinegiffen niet betrouwbaar veilig, en de vrijkomende dampen zijn eveneens giftig.",
+      "confusion": "Leotia lubrica heeft een geleiachtig, slijmerig kopje dat geel tot olijfgroen en meestal groter is, op een steel van vergelijkbare kleur, terwijl deze zwam een droog, dof, crème tot roze-lichtbruin kopje op een donkerdere steel heeft. Helvella crispa heeft een zadelvormige, gelobde witte tot lichtokerkleurige hoed op een dikke, diep geribbelde witte steel en is veel groter. Ook enkele verwante kleine zwammen lijken erop, en sommige zijn alleen te onderscheiden aan de sporengrootte onder de microscoop.",
+      "notes": "De opgeslagen grootte is 1–2 cm voor het kopje en 1,5–3 × 0,2–0,5 cm voor de steel. Enkele Duitse bronnen geven kopjes tot 3 cm en stelen tot 5 cm. Waarnemingen in Europa concentreren zich tussen juli en oktober, met een piek in augustus en september. De soort is zeldzaam en staat op nationale rode lijsten, bijvoorbeeld als kwetsbaar (Vulnerable) in Polen en bedreigd (Endangered) in Duitsland. Bronnen verschillen in hoe zij de giftigheid beschrijven: sommige noemen hem alleen oneetbaar, andere melden gyromitrine of verwante hydrazinegiffen. Beschouw hem als giftig.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "no": {
+      "description": "En liten sekksporesopp med et knudrete, putelignende hode på en slank stilk, som vokser mest i bartrestrø og mose i barskog i kupert terreng og fjellområder. Hodet er kremfarget til rosa lysebrunt og sitter på en tydelig mørkere, purpurbrun stilk. Fruktlegemene vokser spredt eller i grupper, noen ganger i ringer. Den er sjelden i store deler av Europa og finnes også i Asia og Nord-Amerika.",
+      "cap": "1–2 cm bred, av og til opptil 3 cm. Hatten (hodet) er uregelmessig putelignende til hvelvet, knudret og bølget, med kanten bøyd nedover og innover. Oversiden er tørr, naken og matt, noen ganger litt rynket, kremfarget til rosa lysebrun eller lys okerbeige. Undersiden har lignende farge, er glatt til svakt rynket, og ribbene på stilken kan gå et kort stykke ut på den.",
+      "hymenium": "Glatt overflate. Det sporebærende laget dekker hodets glatte overflate. Det finnes ingen skiver, rør eller pigger.",
+      "stipe": "1,5–3 cm høy, av og til opptil 5 cm, og 2–5 mm tykk. Stilken er tørr, naken eller svært fint dunet ved basis, ofte litt flattrykt eller bøyd og litt bredere øverst. Den har vanligvis lengdefurer eller ribber, er rosabrun til purpurbrun, tydelig mørkere enn hodet og mørkest ved basis, der den går over i svovelgult mycel i jorda.",
+      "flesh": "Kjøttet er tynt, hvitaktig til blekt gulaktig, gummiaktig til svakt bruskaktig og ikke geléaktig. Lukt og smak er milde og lite karakteristiske.",
+      "sporePrint": "Hvitt. Sporene er lange og nålformede, glatte, fargeløse og ofte svakt bøyde, omtrent 35–40 × 1,5–2,5 µm. Sporesekkene (asci) måler omtrent 75–125 × 8–11 µm, og de trådformede parafysene, omtrent 75–150 × 2–3 µm, er bøyde eller krokete i spissen.",
+      "habitat": "Spredt til i klynger, ofte i tette grupper eller ringer, i mose, tykt bartrestrø og godt nedbrutt ved i barskog, særlig under gran i kupert terreng og fjellområder. I Europa danner den fruktlegemer fra juli til oktober, mest i august og september, og er sannsynligvis saprotrof. Den er sjelden i store deler av Europa.",
+      "uses": "Giftig. Skal ikke spises. Den oppgis å inneholde gyromitrin, giften i falsk morkel (Gyromitra esculenta), som kan skade lever og nervesystem. Spis den verken rå eller tilberedt: koking eller tørking gjør ikke gyromitrin og beslektede hydrazingifter pålitelig trygge, og dampene som frigjøres er også giftige.",
+      "confusion": "Leotia lubrica har et geléaktig, slimete hode som er gult til olivengrønt og vanligvis større, på en stilk med lignende farge, mens denne soppen har et tørt, matt, kremfarget til rosa lysebrunt hode på en mørkere stilk. Helvella crispa har en sadelformet, flikete hvit til blek okerfarget hatt på en tykk, dypt ribbet hvit stilk og er mye større. Noen beslektede små sopper ligner også, og noen kan bare skilles på sporestørrelsen under mikroskop.",
+      "notes": "Den lagrede størrelsen er 1–2 cm for hodet og 1,5–3 × 0,2–0,5 cm for stilken. Noen tyske kilder oppgir hoder opptil 3 cm og stilker opptil 5 cm. Funn i Europa samler seg mellom juli og oktober, med en topp i august og september. Den er sjelden og står på nasjonale rødlister, for eksempel som sårbar (Vulnerable) i Polen og sterkt truet (Endangered) i Tyskland. Kildene beskriver giftigheten ulikt: noen kaller den bare uspiselig, andre oppgir gyromitrin eller beslektede hydrazingifter. Betrakt den som giftig.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "pl": {
+      "description": "Mały workowiec z guzowatą, poduszkowatą główką na smukłym trzonie, rosnący głównie w igliwiu i mchu lasów iglastych na pogórzach i w górach. Główka jest kremowa do różowawo płowej i osadzona na wyraźnie ciemniejszym, purpurowobrązowym trzonie. Owocniki rosną pojedynczo rozproszone lub w grupach, czasem w kręgach. W dużej części Europy jest rzadki, występuje też w Azji i Ameryce Północnej.",
+      "cap": "Szerokość 1–2 cm, rzadko do 3 cm. Kapelusz (główka) jest nieregularnie poduszkowaty do wypukłego, guzowaty i falisty, z brzegiem podwiniętym w dół i do środka. Wierzch jest suchy, nagi i matowy, czasem lekko pomarszczony, kremowy do jasnego różowawo płowego lub jasnego ochrowo-beżowego. Spód ma podobną barwę, jest gładki do lekko pomarszczonego, a żeberka trzonu mogą sięgać na niego na krótkim odcinku.",
+      "hymenium": "Gładka powierzchnia. Warstwa zarodnikonośna pokrywa gładką powierzchnię główki. Brak blaszek, rurek i kolców.",
+      "stipe": "Wysokość 1,5–3 cm, rzadko do 5 cm, grubość 2–5 mm. Trzon jest suchy, nagi lub u nasady bardzo delikatnie omszony, często lekko spłaszczony lub wygięty i u góry nieco szerszy. Zwykle ma podłużne rowki lub żeberka, jest różowawobrązowy do purpurowobrązowego, wyraźnie ciemniejszy niż główka i najciemniejszy u nasady, gdzie łączy się z siarkowożółtą grzybnią w glebie.",
+      "flesh": "Miąższ jest cienki, białawy do jasnożółtawego, sprężysty do lekko chrząstkowatego i niegalaretowaty. Zapach i smak są łagodne i niecharakterystyczne.",
+      "sporePrint": "Biały. Zarodniki są długie, igłowate, gładkie, bezbarwne i często lekko wygięte, około 35–40 × 1,5–2,5 µm. Worki (aski) mają około 75–125 × 8–11 µm, a nitkowate parafizy, około 75–150 × 2–3 µm, są na szczycie wygięte lub haczykowate.",
+      "habitat": "Rozproszony do skupionego, często w gęstych grupach lub kręgach, w mchu, grubej warstwie igliwia i dobrze zbutwiałym drewnie w lasach iglastych, zwłaszcza pod świerkami na pogórzach i w górach. W Europie owocnikuje od lipca do października, głównie w sierpniu i wrześniu, i prawdopodobnie jest saprotrofem. W dużej części Europy jest rzadki.",
+      "uses": "Trujący. Nie jeść. Podaje się, że zawiera gyromitrynę, truciznę piestrzenicy kasztanowatej (Gyromitra esculenta), która może uszkadzać wątrobę i układ nerwowy. Nie jeść go ani surowego, ani po obróbce: gotowanie i suszenie nie czynią gyromitryny i pokrewnych trucizn hydrazynowych niezawodnie bezpiecznymi, a wydzielane opary są również toksyczne.",
+      "confusion": "Leotia lubrica ma galaretowatą, śluzowatą główkę żółtą do oliwkowozielonej, zwykle większą, na trzonie o podobnej barwie, podczas gdy ten grzyb ma suchą, matową, kremową do różowawo płowej główkę na ciemniejszym trzonie. Helvella crispa ma siodłowaty, klapowany biały do jasnoochrowego kapelusz na grubym, głęboko żeberkowanym białym trzonie i jest znacznie większa. Podobnych jest też kilka spokrewnionych drobnych grzybów i część z nich można odróżnić tylko po wielkości zarodników pod mikroskopem.",
+      "notes": "Zapisana wielkość to 1–2 cm dla główki i 1,5–3 × 0,2–0,5 cm dla trzonu. Niektóre niemieckie źródła podają główki do 3 cm i trzony do 5 cm. Stwierdzenia w Europie skupiają się między lipcem a październikiem, ze szczytem w sierpniu i wrześniu. Gatunek jest rzadki i znajduje się na krajowych czerwonych listach, na przykład jako narażony (Vulnerable) w Polsce i zagrożony (Endangered) w Niemczech. Źródła różnią się w opisie toksyczności: jedne nazywają go tylko niejadalnym, inne podają gyromitrynę lub pokrewne trucizny hydrazynowe. Należy go uważać za trujący.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Hełmik_okrągławy",
+        "https://www.gbif.org/species/8907562"
+      ],
+      "label": "hełmik okrągławy"
+    },
+    "pt": {
+      "description": "Um pequeno ascomiceto com uma cabeça abaulada em forma de almofada sobre um pé delgado, que cresce sobretudo na serapilheira de agulhas e no musgo de florestas de coníferas em colinas e montanhas. A cabeça é de cor creme a castanho-rosado e assenta num pé nitidamente mais escuro, castanho-purpúreo. Os corpos de frutificação crescem dispersos ou em grupos, por vezes em círculos. É raro em grande parte da Europa e ocorre também na Ásia e na América do Norte.",
+      "cap": "1–2 cm de largura, ocasionalmente até 3 cm. O chapéu (a cabeça) tem forma irregular de almofada a convexa, abaulada e ondulada, com a margem enrolada para baixo e para dentro. A face superior é seca, glabra e baça, por vezes ligeiramente enrugada, de cor creme a castanho-rosado pálido ou bege-ocre pálido. A face inferior tem cor semelhante, lisa a ligeiramente enrugada, e as nervuras do pé podem prolongar-se um curto trecho sobre ela.",
+      "hymenium": "Superfície lisa. A camada portadora de esporos cobre a superfície lisa da cabeça. Não há lâminas, tubos nem espinhos.",
+      "stipe": "1,5–3 cm de altura, ocasionalmente até 5 cm, e 2–5 mm de espessura. O estipe é seco, glabro ou muito finamente piloso na base, muitas vezes ligeiramente achatado ou curvo e um pouco mais largo no topo. Costuma ter sulcos ou nervuras longitudinais, é castanho-rosado a castanho-purpúreo, nitidamente mais escuro do que a cabeça e mais escuro na base, onde se liga a um micélio amarelo-enxofre no solo.",
+      "flesh": "A carne é fina, esbranquiçada a amarelada pálida, borrachosa a ligeiramente cartilaginosa e não gelatinosa. O cheiro e o sabor são suaves e pouco marcados.",
+      "sporePrint": "Branca. Os esporos são longos e aciculares, lisos, incolores e muitas vezes ligeiramente curvos, com cerca de 35–40 × 1,5–2,5 µm. Os ascos medem cerca de 75–125 × 8–11 µm, e as parafises filiformes, com cerca de 75–150 × 2–3 µm, são curvas ou em gancho no ápice.",
+      "habitat": "Disperso a em tufos, muitas vezes em grupos densos ou em círculos, em musgo, espessa serapilheira de agulhas e madeira bem apodrecida em florestas de coníferas, sobretudo debaixo de abetos-vermelhos em colinas e montanhas. Na Europa frutifica de julho a outubro, principalmente em agosto e setembro, e é provavelmente sapróbio. É raro em grande parte da Europa.",
+      "uses": "Venenoso. Não comer. Refere-se que contém giromitrina, a toxina presente também em Gyromitra esculenta, que pode danificar o fígado e o sistema nervoso. Não o coma cru nem cozinhado: cozer ou secar não torna a giromitrina e as toxinas hidrazínicas afins seguramente inofensivas, e os vapores libertados também são tóxicos.",
+      "confusion": "Leotia lubrica tem uma cabeça gelatinosa e viscosa, amarela a verde-oliva e em geral maior, sobre um pé de cor semelhante, ao passo que este fungo tem uma cabeça seca, baça, de cor creme a castanho-rosado sobre um pé mais escuro. Helvella crispa tem um chapéu em forma de sela, lobado, branco a ocre pálido, sobre um pé branco espesso e profundamente nervurado, e é muito maior. Alguns pequenos fungos aparentados também se lhe assemelham, e alguns só se distinguem pelo tamanho dos esporos ao microscópio.",
+      "notes": "O tamanho guardado é de 1–2 cm para a cabeça e de 1,5–3 × 0,2–0,5 cm para o pé. Algumas fontes alemãs indicam cabeças até 3 cm e pés até 5 cm. Os registos na Europa concentram-se entre julho e outubro, com um pico em agosto e setembro. É raro e consta de listas vermelhas nacionais, por exemplo como vulnerável (Vulnerable) na Polónia e em perigo (Endangered) na Alemanha. As fontes descrevem a toxicidade de forma diferente: algumas chamam-lhe apenas não comestível e outras referem giromitrina ou toxinas hidrazínicas afins. Deve ser tratado como venenoso.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă ascomicetă mică, cu un cap noduros, în formă de pernuță, pe un picior subțire, care crește mai ales în litiera de ace și în mușchiul pădurilor de conifere din dealuri și munți. Capul este crem până la bej-roz și stă pe un picior vizibil mai închis la culoare, brun-purpuriu. Corpurile fructifere cresc răzlețe sau în grupuri, uneori în cercuri. Este rară în mare parte din Europa și apare și în Asia și America de Nord.",
+      "cap": "Lățime de 1–2 cm, uneori până la 3 cm. Pălăria (capul) este neregulat în formă de pernuță până la convexă, noduroasă și ondulată, cu marginea răsucită în jos și spre interior. Fața superioară este uscată, golașă și mată, uneori ușor încrețită, crem până la bej-roz pal sau bej-ocru pal. Fața inferioară are o culoare asemănătoare, netedă până la ușor încrețită, iar nervurile piciorului pot urca puțin pe ea.",
+      "hymenium": "Neted. Stratul purtător de spori acoperă suprafața netedă a capului. Nu există lamele, tuburi sau ghimpi.",
+      "stipe": "Înălțime de 1,5–3 cm, uneori până la 5 cm, și grosime de 2–5 mm. Piciorul este uscat, golaș sau foarte fin pufos la bază, adesea ușor turtit sau curbat și puțin mai lat în partea de sus. De obicei are șanțuri sau nervuri longitudinale, este brun-roz până la brun-purpuriu, vizibil mai închis decât capul și cel mai închis la bază, unde se leagă de un miceliu galben-sulf din sol.",
+      "flesh": "Carnea este subțire, albicioasă până la gălbuie pal, cauciucată până la ușor cartilaginoasă și nu este gelatinoasă. Mirosul și gustul sunt blânde și puțin caracteristice.",
+      "sporePrint": "Albă. Sporii sunt lungi și aciculari, netezi, incolori și adesea ușor curbați, de aproximativ 35–40 × 1,5–2,5 µm. Ascele măsoară aproximativ 75–125 × 8–11 µm, iar parafizele filiforme, de aproximativ 75–150 × 2–3 µm, sunt curbate sau în cârlig la vârf.",
+      "habitat": "Răzleață până la în smocuri, adesea în grupuri dese sau în cercuri, în mușchi, în litieră groasă de ace și în lemn bine putrezit din pădurile de conifere, mai ales sub molizi din dealuri și munți. În Europa fructifică din iulie până în octombrie, mai ales în august și septembrie, și este probabil saprofită. Este rară în mare parte din Europa.",
+      "uses": "Otrăvitoare. Nu se consumă. Se menționează că ar conține giromitrină, toxina întâlnită și la Gyromitra esculenta, care poate afecta ficatul și sistemul nervos. Nu o consumați nici crudă, nici gătită: fierberea sau uscarea nu fac giromitrina și toxinele hidrazinice înrudite sigur inofensive, iar vaporii eliberați sunt și ei toxici.",
+      "confusion": "Leotia lubrica are un cap gelatinos și lipicios, galben până la verde-măsliniu și de obicei mai mare, pe un picior de culoare asemănătoare, în timp ce această ciupercă are un cap uscat, mat, crem până la bej-roz pe un picior mai închis. Helvella crispa are o pălărie în formă de șa, lobată, albă până la ocru pal, pe un picior alb gros și adânc nervurat, și este mult mai mare. Și unele ciuperci mici înrudite îi seamănă, iar unele pot fi deosebite doar după mărimea sporilor la microscop.",
+      "notes": "Mărimea înregistrată este de 1–2 cm pentru cap și de 1,5–3 × 0,2–0,5 cm pentru picior. Unele surse germane indică capete de până la 3 cm și picioare de până la 5 cm. Observațiile din Europa se grupează între iulie și octombrie, cu un maxim în august și septembrie. Este rară și figurează pe liste roșii naționale, de exemplu ca vulnerabilă (Vulnerable) în Polonia și periclitată (Endangered) în Germania. Sursele descriu diferit toxicitatea: unele o numesc doar necomestibilă, altele menționează giromitrina sau toxine hidrazinice înrudite. Trebuie considerată otrăvitoare.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой сумчатый гриб с бугристой подушковидной головкой на тонкой ножке, который растёт главным образом в хвойной подстилке и во мху хвойных лесов в холмистой и горной местности. Головка кремовая до розовато-буроватой и сидит на заметно более тёмной, пурпурно-коричневой ножке. Плодовые тела растут рассеянно или группами, иногда кольцами. Во многих частях Европы гриб редок, встречается также в Азии и Северной Америке.",
+      "cap": "Шириной 1–2 см, иногда до 3 см. Шляпка (головка) неправильно подушковидная до выпуклой, бугристая и волнистая, с краем, завёрнутым вниз и внутрь. Верхняя поверхность сухая, голая и матовая, иногда слегка морщинистая, кремовая до бледной розовато-буроватой или бледно-охристо-бежевой. Нижняя поверхность окрашена похоже, гладкая или слегка морщинистая, и рёбра ножки могут немного заходить на неё.",
+      "hymenium": "Гладкая поверхность. Споровый слой покрывает гладкую поверхность головки. Пластинок, трубочек и шипиков нет.",
+      "stipe": "Высотой 1,5–3 см, иногда до 5 см, толщиной 2–5 мм. Ножка сухая, голая или у основания очень тонко опушённая, часто слегка сплюснутая или изогнутая и вверху немного шире. Обычно она с продольными бороздками или рёбрами, розовато-коричневая до пурпурно-коричневой, заметно темнее головки и темнее всего у основания, где соединяется с серно-жёлтым мицелием в почве.",
+      "flesh": "Мякоть тонкая, беловатая до бледно-желтоватой, резинистая до слегка хрящеватой, не студенистая. Запах и вкус мягкие и невыразительные.",
+      "sporePrint": "Белый. Споры длинные игловидные, гладкие, бесцветные и часто слегка изогнутые, около 35–40 × 1,5–2,5 мкм. Сумки около 75–125 × 8–11 мкм, а нитевидные парафизы, около 75–150 × 2–3 мкм, на верхушке изогнуты или крючковаты.",
+      "habitat": "Рассеянно до пучками, часто плотными группами или кольцами, во мху, толстой хвойной подстилке и хорошо разложившейся древесине в хвойных лесах, особенно под елями в холмистой и горной местности. В Европе плодоносит с июля по октябрь, главным образом в августе и сентябре, и, вероятно, является сапротрофом. Во многих частях Европы редок.",
+      "uses": "Ядовит. Не употреблять в пищу. Сообщается, что он содержит гиромитрин, яд строчка обыкновенного (Gyromitra esculenta), который может повреждать печень и нервную систему. Не ешьте его ни сырым, ни приготовленным: варка или сушка не делают гиромитрин и родственные гидразиновые яды надёжно безопасными, а выделяющиеся пары тоже ядовиты.",
+      "confusion": "У Leotia lubrica студенистая, слизистая головка, жёлтая до оливково-зелёной и обычно крупнее, на ножке сходного цвета, тогда как у этого гриба сухая, матовая, кремовая до розовато-буроватой головка на более тёмной ножке. У Helvella crispa седловидная, лопастная белая до бледно-охристой шляпка на толстой, глубоко ребристой белой ножке, и она гораздо крупнее. Похожи и некоторые родственные мелкие грибы, а часть из них различается только по размеру спор под микроскопом.",
+      "notes": "Сохранённый размер составляет 1–2 см для головки и 1,5–3 × 0,2–0,5 см для ножки. Некоторые немецкие источники указывают головки до 3 см и ножки до 5 см. Находки в Европе сосредоточены между июлем и октябрём, с пиком в августе и сентябре. Вид редок и внесён в национальные красные списки, например как уязвимый (Vulnerable) в Польше и находящийся под угрозой исчезновения (Endangered) в Германии. Источники по-разному описывают токсичность: одни называют его лишь несъедобным, другие сообщают о гиромитрине или родственных гидразиновых ядах. Следует считать его ядовитым.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sk": {
+      "description": "Malá vreckatá huba s hrbolatou, vankúšikovitou hlavičkou na štíhlom hlúbiku, ktorá rastie najmä v ihličí a machu ihličnatých lesov v pahorkatinách a horách. Hlavička je krémová až ružovkastá okrová a sedí na zreteľne tmavšom, purpurovohnedom hlúbiku. Plodnice rastú roztrúsene alebo v skupinách, niekedy v kruhoch. Vo veľkej časti Európy je vzácna, vyskytuje sa aj v Ázii a Severnej Amerike.",
+      "cap": "Šírka 1–2 cm, zriedka až 3 cm. Hlavička je nepravidelne vankúšikovitá až vypuklá, hrbolatá a vlnitá, s okrajom zahnutým nadol a dovnútra. Vrchná strana je suchá, lysá a matná, niekedy mierne zvráskavená, krémová až svetlá ružovkastá okrová alebo svetlá okrovobéžová. Spodná strana má podobnú farbu, je hladká až slabo zvráskavená a rebrá hlúbika na ňu môžu krátko zasahovať.",
+      "hymenium": "Hladký povrch. Výtrusorodá vrstva pokrýva hladký povrch hlavičky. Lupene, rúrky ani ostne chýbajú.",
+      "stipe": "Výška 1,5–3 cm, zriedka až 5 cm, hrúbka 2–5 mm. Hlúbik je suchý, lysý alebo pri base veľmi jemne chlpatý, často mierne sploštený či prehnutý a hore trochu širší. Zvyčajne má pozdĺžne ryhy alebo rebrá, je ružovkastohnedý až purpurovohnedý, zreteľne tmavší než hlavička a najtmavší pri base, kde prechádza do sírovožltého mycélia v pôde.",
+      "flesh": "Dužina je tenká, belavá až svetlá žltkastá, pružná až mierne chrupkovitá a nie rôsolovitá. Vôňa aj chuť sú mierne a nevýrazné.",
+      "sporePrint": "Biely. Výtrusy sú dlhé ihlicovité, hladké, bezfarebné a často mierne prehnuté, asi 35–40 × 1,5–2,5 µm. Vrecká merajú asi 75–125 × 8–11 µm a vláknité parafýzy, asi 75–150 × 2–3 µm, sú na vrchole zahnuté alebo háčikovité.",
+      "habitat": "Roztrúsene až v zhlukoch, často v hustých skupinách alebo kruhoch, v machu, hrubej vrstve ihličia a dobre zhnitom dreve v ihličnatých lesoch, najmä pod smrekmi v pahorkatinách a horách. V Európe plodí od júla do októbra, hlavne v auguste a septembri, a je pravdepodobne saprotrofná. Vo veľkej časti Európy je vzácna.",
+      "uses": "Jedovatá. Nejesť. Uvádza sa, že obsahuje gyromitrín, jed ušiaka obyčajného (Gyromitra esculenta), ktorý môže poškodiť pečeň a nervový systém. Nejesť ju surovú ani tepelne upravenú: varenie ani sušenie spoľahlivo nezabezpečí bezpečnosť gyromitrínu a príbuzných hydrazínových jedov a uvoľňované pary sú tiež jedovaté.",
+      "confusion": "Leotia lubrica má rôsolovitú, slizkú hlavičku žltú až olivovozelenú, zvyčajne väčšiu, na hlúbiku podobnej farby, zatiaľ čo táto huba má suchú, matnú, krémovú až ružovkastú okrovú hlavičku na tmavšom hlúbiku. Helvella crispa má sedlovitý, lalokatý biely až svetlý okrový klobúk na hrubom, hlboko rebrovanom bielom hlúbiku a je oveľa väčšia. Podobných je aj niekoľko príbuzných drobných húb a niektoré možno rozlíšiť len podľa veľkosti výtrusov pod mikroskopom.",
+      "notes": "Uložená veľkosť je 1–2 cm pre hlavičku a 1,5–3 × 0,2–0,5 cm pre hlúbik. Niektoré nemecké zdroje uvádzajú hlavičky do 3 cm a hlúbiky do 5 cm. Záznamy v Európe sa sústreďujú medzi júlom a októbrom s vrcholom v auguste a septembri. Je vzácna a je uvedená na národných červených zoznamoch, napríklad ako zraniteľný druh (Vulnerable) v Poľsku a ohrozený druh (Endangered) v Nemecku. Zdroje sa líšia v opise toxicity, niektoré ju uvádzajú len ako nejedlú, iné gyromitrín alebo príbuzné hydrazínové jedy. Považujte ju za jedovatú.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Cudonia-circinans/kudonia-horska/-/ID227",
+        "https://www.nahuby.sk/obrazok_detail.php?obrazok_id=306296",
+        "https://api.inaturalist.org/v1/taxa/183199?locale=sk",
+        "https://www.gbif.org/species/8907562"
+      ],
+      "label": "kudónia horská"
+    },
+    "sl": {
+      "description": "Majhna zaprtotrosnica z grbasto blazinasto glavico na vitkem betu, ki raste predvsem v iglicah in mahu iglastih gozdov v gričevju in gorah. Glavica je kremasta do rožnato rjavkasta in sedi na izrazito temnejšem, škrlatno rjavem betu. Trosnjaki rastejo posamič razpršeno ali v skupinah, včasih v krogih. Na velikem delu Evrope je redka, najdemo jo tudi v Aziji in Severni Ameriki.",
+      "cap": "Širina 1–2 cm, redko do 3 cm. Glavica je nepravilno blazinasta do izbočena, grbasta in valovita, z robom zavihanim navzdol in navznoter. Zgornja stran je suha, gola in medla, včasih rahlo nagubana, kremasta do bledo rožnato rjavkasta ali bledo okrasto bež. Spodnja stran ima podobno barvo, je gladka do rahlo nagubana, rebra beta pa lahko segajo nekoliko nanjo.",
+      "hymenium": "Gladko. Trosonosna plast prekriva gladko površino glavice. Lističev, cevčic in bodic ni.",
+      "stipe": "Višina 1,5–3 cm, redko do 5 cm, debelina 2–5 mm. Bet je suh, gol ali pri dnu zelo drobno puhast, pogosto rahlo sploščen ali ukrivljen in zgoraj nekoliko širši. Običajno ima vzdolžne žlebove ali rebra, je rožnato rjav do škrlatno rjav, izrazito temnejši od glavice in najtemnejši pri dnu, kjer se stika z žveplenorumenim micelijem v tleh.",
+      "flesh": "Meso je tanko, belkasto do bledo rumenkasto, gumijasto do rahlo hrustančasto in ne želatinasto. Vonj in okus sta blaga in nevpadljiva.",
+      "sporePrint": "Bel. Trosi so dolgi, igličasti, gladki, brezbarvni in pogosto rahlo ukrivljeni, približno 35–40 × 1,5–2,5 µm. Askusi (mešički) merijo približno 75–125 × 8–11 µm, nitaste parafize, velike približno 75–150 × 2–3 µm, pa so na vrhu ukrivljene ali kljukaste.",
+      "habitat": "Razpršeno do šopasto, pogosto v gostih skupinah ali krogih, v mahu, debeli plasti iglic in dobro trohnečem lesu v iglastih gozdovih, zlasti pod smrekami v gričevju in gorah. V Evropi plodi od julija do oktobra, predvsem avgusta in septembra, in je verjetno saprotrofna. Na velikem delu Evrope je redka.",
+      "uses": "Strupena. Ne jejte je. Poročajo, da vsebuje giromitrin, strup lažnega smrčka (Gyromitra esculenta), ki lahko poškoduje jetra in živčevje. Ne jejte je surove ne kuhane: kuhanje ali sušenje giromitrina in sorodnih hidrazinskih strupov ne naredi zanesljivo varnih, hlapi, ki se sproščajo, pa so prav tako strupeni.",
+      "confusion": "Leotia lubrica ima želatinasto, sluzasto glavico, rumeno do olivno zeleno, običajno večjo, na betu podobne barve, medtem ko ima ta goba suho, medlo, kremasto do rožnato rjavkasto glavico na temnejšem betu. Helvella crispa ima sedlast, krpast bel do bledo okrast klobuk na debelem, globoko rebrastem belem betu in je precej večja. Podobnih je tudi nekaj sorodnih drobnih gob, nekatere pa je mogoče ločiti le po velikosti trosov pod mikroskopom.",
+      "notes": "Shranjena velikost je 1–2 cm za glavico in 1,5–3 × 0,2–0,5 cm za bet. Nekateri nemški viri navajajo glavice do 3 cm in bete do 5 cm. Najdbe v Evropi so zgoščene med julijem in oktobrom z vrhom avgusta in septembra. Je redka in uvrščena na nacionalne rdeče sezname, na primer kot ranljiva (Vulnerable) na Poljskem in ogrožena (Endangered) v Nemčiji. Viri se razlikujejo v opisu strupenosti: nekateri jo navajajo le kot užitno neprimerno, drugi poročajo o giromitrinu ali sorodnih hidrazinskih strupih. Obravnavajte jo kot strupeno.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gobe.si/Gobe/GobeIndexSI",
+        "https://www.gbif.org/species/8907562",
+        "https://www.inaturalist.org/taxa/183199"
+      ],
+      "label": "kolobarna ščitoglavka"
+    },
+    "sr": {
+      "description": "Мала аскомицета са квргавом, јастучастом главицом на витој дршци, која расте углавном у иглицама и маховини четинарских шума у брежуљкастим и планинским пределима. Главица је крем до ружичасто смеђкаста и седи на изразито тамнијој, пурпурносмеђој дршци. Плодоносна тела расту расуто или у групама, понекад у круговима. На великом делу Европе је ретка, налази се и у Азији и Северној Америци.",
+      "cap": "Ширина 1–2 cm, ретко до 3 cm. Главица је неправилно јастучаста до испупчена, квргава и таласаста, са ободом повијеним надоле и ка унутра. Горња страна је сува, гола и мутна, понекад благо наборана, крем до бледо ружичасто смеђкаста или бледо окер-беж. Доња страна је сличне боје, глатка до благо наборана, а ребра дршке могу се кратко простирати на њу.",
+      "hymenium": "Глатко. Слој који носи споре прекрива глатку површину главице. Нема листића, цевчица ни бодљи.",
+      "stipe": "Висина 1,5–3 cm, ретко до 5 cm, дебљина 2–5 mm. Дршка је сува, гола или при дну врло фино паперјаста, често благо спљоштена или савијена и при врху мало шира. Обично има уздужне бразде или ребра, ружичасто смеђа до пурпурносмеђа, изразито тамнија од главице и најтамнија при дну, где се спаја са сумпорно жутим мицелијумом у земљишту.",
+      "flesh": "Месо је танко, беличасто до бледо жућкасто, гумасто до благо хрскавичаво и није желатинозно. Мирис и укус су благи и неупадљиви.",
+      "sporePrint": "Бео. Споре су дуге, игличасте, глатке, безбојне и често благо савијене, приближно 35–40 × 1,5–2,5 µm. Аскуси (врећице) мере приближно 75–125 × 8–11 µm, а нитасте парафизе, приближно 75–150 × 2–3 µm, при врху су савијене или кукасте.",
+      "habitat": "Расуто до у скупинама, често у густим групама или круговима, у маховини, дебелом слоју иглица и добро трулом дрвету у четинарским шумама, нарочито испод смрча у брежуљкастим и планинским пределима. У Европи плоди од јула до октобра, углавном у августу и септембру, и вероватно је сапротрофна. На великом делу Европе је ретка.",
+      "uses": "Отровна. Не јести. Наводи се да садржи гиромитрин, отров лажног смрчка (Gyromitra esculenta), који може оштетити јетру и нервни систем. Не јести је ни сирову ни термички обрађену: кување или сушење не чини гиромитрин и сродне хидразинске отрове поуздано безбедним, а паре које се ослобађају такође су отровне.",
+      "confusion": "Leotia lubrica има желатинозну, слузаву главицу жуту до маслинастозелену, обично већу, на дршци сличне боје, док ова гљива има суву, мутну, крем до ружичасто смеђкасту главицу на тамнијој дршци. Helvella crispa има седласт, режњаст бео до бледо окер клобук на дебелој, дубоко ребрастој белој дршци и знатно је већа. Сличних је и неколико сродних ситних гљива, а неке се могу разликовати само по величини спора под микроскопом.",
+      "notes": "Сачувана величина је 1–2 cm за главицу и 1,5–3 × 0,2–0,5 cm за дршку. Неки немачки извори наводе главице до 3 cm и дршке до 5 cm. Налази у Европи групишу се између јула и октобра, са врхунцем у августу и септембру. Ретка је и налази се на националним црвеним листама, на пример као рањива (Vulnerable) у Пољској и угрожена (Endangered) у Немачкој. Извори се разликују у опису отровности: неки је наводе само као нејестиву, други наводе гиромитрин или сродне хидразинске отрове. Сматрајте је отровном.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten säcksvamp med ett knöligt, kuddformat huvud på en smal fot, som växer främst i barrförna och mossa i barrskog i kuperad terräng och bergstrakter. Huvudet är gräddvitt till rosa ljusbrunt och sitter på en tydligt mörkare, purpurbrun fot. Fruktkropparna växer spridda eller i grupper, ibland i ringar. Den är sällsynt i stora delar av Europa och förekommer även i Asien och Nordamerika.",
+      "cap": "1–2 cm bred, ibland upp till 3 cm. Hatten (huvudet) är oregelbundet kuddformad till välvd, knölig och vågig, med kanten böjd nedåt och inåt. Ovansidan är torr, kal och matt, ibland något skrynklig, gräddvit till rosa ljusbrun eller ljust ockrabeige. Undersidan har liknande färg, är slät till något skrynklig, och fotens revor kan sträcka sig en kort bit upp på den.",
+      "hymenium": "Slät yta. Det sporbärande lagret täcker huvudets släta yta. Det finns inga skivor, rör eller taggar.",
+      "stipe": "1,5–3 cm hög, ibland upp till 5 cm, och 2–5 mm tjock. Foten är torr, kal eller mycket fint luden vid basen, ofta något tillplattad eller böjd och lite bredare upptill. Den har oftast längsgående fåror eller revor, är rosabrun till purpurbrun, tydligt mörkare än huvudet och mörkast vid basen, där den går över i svavelgult mycel i marken.",
+      "flesh": "Köttet är tunt, vitaktigt till blekt gulaktigt, gummiaktigt till något broskartat och inte geléartat. Lukt och smak är milda och oanmärkta.",
+      "sporePrint": "Vitt. Sporerna är långa och nålformade, släta, färglösa och ofta något böjda, cirka 35–40 × 1,5–2,5 µm. Sporsäckarna (askerna) mäter cirka 75–125 × 8–11 µm, och de trådformade parafyserna, cirka 75–150 × 2–3 µm, är böjda eller krokiga i spetsen.",
+      "habitat": "Spridd till i klungor, ofta i täta grupper eller ringar, i mossa, tjock barrförna och väl nedbrutet trä i barrskog, särskilt under gran i kuperad terräng och bergstrakter. I Europa bildar den fruktkroppar från juli till oktober, mest i augusti och september, och är sannolikt saprotrof. Den är sällsynt i stora delar av Europa.",
+      "uses": "Giftig. Ät den inte. Den uppges innehålla gyromitrin, giftet i stenmurklan (Gyromitra esculenta), som kan skada lever och nervsystem. Ät den varken rå eller tillagad: kokning eller torkning gör inte gyromitrin och besläktade hydrazingifter pålitligt ofarliga, och ångorna som frigörs är också giftiga.",
+      "confusion": "Leotia lubrica har ett geléartat, slemmigt huvud som är gult till olivgrönt och oftast större, på en fot med liknande färg, medan denna svamp har ett torrt, matt, gräddvitt till rosa ljusbrunt huvud på en mörkare fot. Helvella crispa har en sadelformad, flikig vit till blekt ockra hatt på en tjock, djupt räfflad vit fot och är mycket större. Några besläktade små svampar liknar den också, och en del går bara att skilja åt på sporstorleken under mikroskop.",
+      "notes": "Den lagrade storleken är 1–2 cm för huvudet och 1,5–3 × 0,2–0,5 cm för foten. Vissa tyska källor anger huvuden upp till 3 cm och fötter upp till 5 cm. Fynd i Europa samlas mellan juli och oktober med en topp i augusti och september. Den är sällsynt och finns på nationella rödlistor, till exempel som sårbar (Vulnerable) i Polen och starkt hotad (Endangered) i Tyskland. Källorna beskriver giftigheten olika: vissa kallar den bara oätlig, andra uppger gyromitrin eller besläktade hydrazingifter. Betrakta den som giftig.",
+      "names": [
+        "huvudmurkla"
+      ],
+      "sourceUrls": [
+        "https://www.dyntaxa.se/",
+        "https://sv.wikipedia.org/wiki/M%C3%B6ssmurkling",
+        "https://www.gbif.org/species/8907562"
+      ],
+      "label": "mössmurkling"
+    },
+    "tr": {
+      "description": "İnce bir sap üzerinde yumru yumru, yastık biçimli bir başı olan küçük bir askomiset mantarı; çoğunlukla tepelik ve dağlık alanlardaki iğne yapraklı ormanların iğne yaprak döküntüsünde ve yosunlarında yetişir. Baş krem renginden pembemsi sarımsı kahverengiye kadar değişir ve belirgin biçimde daha koyu, mor kahverengi bir sap üzerinde durur. Meyve gövdeleri dağınık veya gruplar halinde, bazen halkalar oluşturarak büyür. Avrupa'nın büyük bölümünde nadirdir; Asya'da ve Kuzey Amerika'da da bulunur.",
+      "cap": "1–2 cm genişliğinde, ara sıra 3 cm'ye kadar. Şapka (baş) düzensiz yastık biçiminden dışbükeye kadar değişir, yumrulu ve dalgalıdır; kenarı aşağı ve içe doğru kıvrıktır. Üst yüzü kuru, çıplak ve mattır, bazen hafifçe buruşuktur; krem renginden soluk pembemsi sarımsı kahverengiye veya soluk koyu sarı-bej renge kadar değişir. Alt yüzü benzer renktedir, düzden hafif buruşuğa kadar değişir ve sapın damarları üzerine kısa bir mesafe uzanabilir.",
+      "hymenium": "Düz. Spor taşıyan tabaka başın düz yüzeyini kaplar. Lamel, boru veya diken yoktur.",
+      "stipe": "1,5–3 cm boyunda, ara sıra 5 cm'ye kadar, 2–5 mm kalınlığında. Sap kuru, çıplak veya tabanda çok ince tüylüdür; çoğunlukla hafifçe yassılaşmış veya eğridir ve üstte biraz daha geniştir. Genellikle boyuna olukları veya damarları vardır; pembemsi kahverengiden mor kahverengiye kadar değişir, başa göre belirgin biçimde daha koyudur ve toprakta kükürt sarısı miselyuma bağlandığı tabanda en koyudur.",
+      "flesh": "Eti incedir, beyazımsıdan soluk sarımsıya kadar değişir, lastiksi ila hafif kıkırdaksıdır ve jelatinli değildir. Koku ve tat hafif ve belirgin değildir.",
+      "sporePrint": "Beyaz. Sporlar uzun, iğne biçimli, düz, renksiz ve çoğunlukla hafif eğridir; yaklaşık 35–40 × 1,5–2,5 µm boyutundadır. Askuslar yaklaşık 75–125 × 8–11 µm ölçüsündedir; yaklaşık 75–150 × 2–3 µm'lik iplik biçimli parafizler uçta eğri veya kancalıdır.",
+      "habitat": "Dağınık ila demetler halinde, çoğunlukla sık gruplar veya halkalar oluşturarak, iğne yapraklı ormanlarda yosun, kalın iğne yaprak döküntüsü ve iyi çürümüş odun üzerinde, özellikle tepelik ve dağlık alanlarda ladinlerin altında. Avrupa'da Temmuz'dan Ekim'e kadar, çoğunlukla Ağustos ve Eylül'de meyve verir ve büyük olasılıkla saprofittir. Avrupa'nın büyük bölümünde nadirdir.",
+      "uses": "Zehirli. Yenmez. Karaciğere ve sinir sistemine zarar verebilen, Gyromitra esculenta mantarında da bulunan zehir olan gyromitrin içerdiği bildirilmektedir. Ne çiğ ne de pişmiş olarak yenmemelidir: Kaynatma veya kurutma gyromitrini ve ilgili hidrazin zehirlerini güvenilir biçimde zararsız kılmaz, açığa çıkan buharlar da zehirlidir.",
+      "confusion": "Leotia lubrica'nın başı jelatinli, kaygan, sarıdan zeytin yeşiline kadar değişen renkte ve çoğunlukla daha büyüktür; sapı benzer renktedir. Bu mantarın ise daha koyu bir sap üzerinde kuru, mat, krem renginden pembemsi sarımsı kahverengiye kadar değişen bir başı vardır. Helvella crispa'nın şapkası eyer biçimli, loblu, beyazdan soluk koyu sarıya kadar değişen renktedir; kalın, derin damarlı beyaz bir sap üzerinde durur ve çok daha büyüktür. İlgili birkaç küçük mantar da buna benzer ve bazıları ancak mikroskop altında spor boyutuyla ayırt edilebilir.",
+      "notes": "Kaydedilen boyut baş için 1–2 cm, sap için 1,5–3 × 0,2–0,5 cm'dir. Bazı Alman kaynakları 3 cm'ye kadar baş ve 5 cm'ye kadar sap bildirir. Avrupa'daki kayıtlar Temmuz ile Ekim arasında yoğunlaşır; en yüksek düzey Ağustos ve Eylül'dedir. Nadirdir ve ulusal kırmızı listelerde yer alır; örneğin Polonya'da hassas (Vulnerable), Almanya'da tehlikede (Endangered) olarak. Kaynaklar zehirliliği farklı biçimde anlatır: bazıları yalnızca yenmez der, diğerleri gyromitrin veya ilgili hidrazin zehirlerini bildirir. Zehirli olarak değerlendirilmelidir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий сумчастий гриб із горбистою подушкоподібною голівкою на тонкій ніжці, який росте головно в хвойній підстилці та моху хвойних лісів на пагорбах і в горах. Голівка кремова до рожевувато-буруватої й сидить на помітно темнішій, пурпурно-коричневій ніжці. Плодові тіла ростуть розсіяно або групами, іноді кільцями. У значній частині Європи гриб рідкісний, трапляється також в Азії та Північній Америці.",
+      "cap": "Завширшки 1–2 см, іноді до 3 см. Шапинка (голівка) неправильно подушкоподібна до опуклої, горбиста й хвиляста, з краєм, загорнутим донизу й досередини. Верхня поверхня суха, гола й матова, іноді трохи зморшкувата, кремова до блідої рожевувато-буруватої або блідо-охристо-бежевої. Нижня поверхня має схожий колір, гладенька або трохи зморшкувата, і ребра ніжки можуть недалеко заходити на неї.",
+      "hymenium": "Гладенька поверхня. Споровий шар вкриває гладеньку поверхню голівки. Пластинок, трубочок і шипиків немає.",
+      "stipe": "Заввишки 1,5–3 см, іноді до 5 см, завтовшки 2–5 мм. Ніжка суха, гола або при основі дуже тонко запушена, часто трохи сплющена чи зігнута й угорі трохи ширша. Зазвичай вона з поздовжніми борозенками або ребрами, рожевувато-коричнева до пурпурно-коричневої, помітно темніша за голівку й найтемніша при основі, де сполучається із сірчано-жовтим міцелієм у ґрунті.",
+      "flesh": "М'якуш тонкий, білуватий до блідо-жовтуватого, гумоподібний до трохи хрящуватого, не драглистий. Запах і смак м'які й невиразні.",
+      "sporePrint": "Білий. Спори довгі голкоподібні, гладенькі, безбарвні й часто трохи зігнуті, близько 35–40 × 1,5–2,5 мкм. Сумки (аски) мають розмір близько 75–125 × 8–11 мкм, а ниткоподібні парафізи, близько 75–150 × 2–3 мкм, на верхівці зігнуті або гачкуваті.",
+      "habitat": "Розсіяно до пучками, часто щільними групами або кільцями, у моху, товстій хвойній підстилці та добре розкладеній деревині в хвойних лісах, особливо під ялинами на пагорбах і в горах. У Європі плодоносить з липня по жовтень, головно в серпні та вересні, і, ймовірно, є сапротрофом. У значній частині Європи рідкісний.",
+      "uses": "Отруйний. Не вживати в їжу. Повідомляється, що він містить гіромітрин, отруту, відому і в Gyromitra esculenta, яка може пошкоджувати печінку та нервову систему. Не їжте його ні сирим, ні приготованим: варіння чи сушіння не роблять гіромітрин і споріднені гідразинові отрути надійно безпечними, а пари, що виділяються, також отруйні.",
+      "confusion": "У Leotia lubrica драглиста, слизька голівка, жовта до оливково-зеленої й зазвичай більша, на ніжці схожого кольору, тоді як у цього гриба суха, матова, кремова до рожевувато-буруватої голівка на темнішій ніжці. У Helvella crispa сідлоподібна, лопатева біла до блідо-охристої шапинка на товстій, глибоко ребристій білій ніжці, і вона значно більша. Схожі й деякі споріднені дрібні гриби, а частину з них можна розрізнити лише за розміром спор під мікроскопом.",
+      "notes": "Збережений розмір становить 1–2 см для голівки та 1,5–3 × 0,2–0,5 см для ніжки. Деякі німецькі джерела вказують голівки до 3 см і ніжки до 5 см. Знахідки в Європі зосереджені між липнем і жовтнем, із піком у серпні та вересні. Вид рідкісний і внесений до національних червоних списків, наприклад як уразливий (Vulnerable) у Польщі та зникаючий (Endangered) у Німеччині. Джерела по-різному описують токсичність: одні називають його лише неїстівним, інші повідомляють про гіромітрин або споріднені гідразинові отрути. Слід вважати його отруйним.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種小型子囊菌，頭部呈瘤狀的墊狀，生在纖細的菌柄上，主要生長於丘陵與山區針葉林的針葉層與苔蘚中。頭部為乳白色至粉褐黃色，著生於明顯更深的紫褐色菌柄上。子實體散生或群生，有時排成環狀。在歐洲大部分地區罕見，亞洲與北美洲也有分布。",
+      "cap": "寬1–2 cm，偶爾可達3 cm。菌蓋（頭部）呈不規則墊狀至凸形，具瘤狀突起且呈波浪狀，邊緣向下並向內捲曲。上表面乾燥、光滑無毛而暗淡，有時略有皺紋，呈乳白色至淡粉褐黃色或淡黃土米色。下表面顏色相近，平滑至略有皺紋，菌柄的稜脊可向其上延伸一小段距離。",
+      "hymenium": "平滑。產孢層覆蓋頭部的平滑表面。沒有菌褶、菌管或菌刺。",
+      "stipe": "高1.5–3 cm，偶爾可達5 cm，粗2–5 mm。菌柄乾燥，光滑無毛，或基部有極細的短絨毛，常略扁或彎曲，上部稍寬。通常具縱向的溝或稜脊，呈粉褐色至紫褐色，明顯比頭部深，基部最深，並在該處與土中硫黃色的菌絲體相連。",
+      "flesh": "菌肉薄，呈白色至淡黃色，橡膠質至略帶軟骨質，不呈膠質。氣味與味道溫和而不特殊。",
+      "sporePrint": "白色。孢子長而呈針狀，平滑，無色，常略彎曲，約35–40 × 1.5–2.5 µm。子囊約75–125 × 8–11 µm，絲狀的側絲約75–150 × 2–3 µm，頂端彎曲或呈鉤狀。",
+      "habitat": "散生至叢生，常成密集的群或環，生於針葉林的苔蘚、厚針葉層與腐朽良好的木材上，尤其在丘陵與山區的雲杉下。在歐洲於7月至10月結實，主要在8月與9月，可能為腐生。在歐洲大部分地區罕見。",
+      "uses": "有毒。不可食用。據報告含有鹿花菌素，此毒素也見於鹿花菌（Gyromitra esculenta），可損害肝臟與神經系統。無論生食或煮熟都不可食用：煮沸或乾燥無法確保鹿花菌素及相關肼類毒素變得安全，釋出的蒸氣同樣有毒。",
+      "confusion": "Leotia lubrica 的頭部呈膠質且黏滑，黃色至橄欖綠色，通常較大，菌柄顏色相近；而本種的頭部乾燥而暗淡，呈乳白色至粉褐黃色，著生於較深的菌柄上。Helvella crispa 的菌蓋呈馬鞍形並有裂片，白色至淡黃土色，著生於粗大且有深稜脊的白色菌柄上，體型大得多。數種近緣的小型真菌也與其相似，其中有些只能在顯微鏡下依孢子大小區分。",
+      "notes": "儲存的大小為頭部1–2 cm，菌柄1.5–3 × 0.2–0.5 cm。部分德國資料記載頭部可達3 cm，菌柄可達5 cm。歐洲的紀錄集中在7月至10月，8月與9月達到高峰。本種罕見，列於各國紅色名錄，例如在波蘭為易危（Vulnerable），在德國為瀕危（Endangered）。各資料對毒性的描述不同：有些只稱其不可食用，另一些則報告含鹿花菌素或相關的肼類毒素。應視為有毒。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Leotia circinans",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Helvella circinans",
+      "author": "(Pers.) Mart.",
+      "year": 1817,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Vibrissea circinans",
+      "author": "(Pers.) Hazsl.",
+      "year": 1881,
+      "rank": "species",
+      "type": "homotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 306,
+  "citation": "Summa veg. Scand., Sectio Post. (Stockholm): 348 (1849)"
+},
+{
+  "name": "Spathularia flavida",
+  "author": "Pers.",
+  "family": "Cudoniaceae",
+  "genus": "Spathularia",
+  "order": "Rhytismatales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Ascomycota",
+    "Pezizomycotina",
+    "Leotiomycetes",
+    "Leotiomycetidae",
+    "Rhytismatales",
+    "Cudoniaceae",
+    "Spathularia"
+  ],
+  "summary": [
+    "Rhytismatales",
+    "Cudoniaceae",
+    "Spathularia"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "yellow",
+    "white"
+  ],
+  "capFrom": 1.0,
+  "capTo": 2.5,
+  "stipeHeightFrom": 2.5,
+  "stipeHeightTo": 4.0,
+  "stipeThickFrom": 0.4,
+  "stipeThickTo": 0.8,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "lopatička kyjovitá",
+    "da": "gul spatelsvamp",
+    "de": "Dottergelber Spateling",
+    "en": "yellow fan",
+    "fi": "keltalapakka",
+    "fr": "spathulaire jaune",
+    "hu": "sárga lapátgomba",
+    "ja": "ヘラタケ",
+    "lt": "geltonoji skiauterytė",
+    "lv": "vāles lāpstenīte",
+    "nl": "spatelzwam",
+    "no": "gul spademorkel",
+    "pl": "łopatnica żółtawa",
+    "sk": "lopatička žltkastá",
+    "sl": "žolta lopatica",
+    "sv": "spadmurkling"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [
+      "yellow earth tongue",
+      "fairy fan"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=194814",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=194814",
+      "https://api.gbif.org/v1/species/5255490",
+      "https://api.checklistbank.org/dataset/3LR/taxon/4YGPM",
+      "https://www.wikidata.org/wiki/Q3914274",
+      "https://www.inaturalist.org/taxa/231270",
+      "https://www.nahuby.sk/atlas-hub/Spathularia-flavida/lopaticka-zltkasta/lopaticka-kyjovita/ID2425",
+      "https://www.myko.cz/myko-atlas/Spathularia-flavida/",
+      "https://www.123pilzsuche.de/daten/details/DottergelberSpateling.htm",
+      "https://www.mushroomexpert.com/spathularia_flavida.html",
+      "https://en.wikipedia.org/wiki/Spathularia_flavida",
+      "https://pl.wikipedia.org/wiki/%C5%81opatnica_%C5%BC%C3%B3%C5%82tawa",
+      "https://hu.wikipedia.org/wiki/S%C3%A1rga_lap%C3%A1tgomba",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.myko.cz/myko-atlas/Spathularia-flavida/",
+      "https://www.gbif.org/species/5255490",
+      "https://www.wikidata.org/wiki/Q3914274"
+    ],
+    "da": [
+      "https://svampe.databasen.org/api/taxa/20470",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "de": [
+      "https://www.123pilzsuche.de/daten/details/DottergelberSpateling.htm",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [
+      "https://laji.fi/taxon/MX.238088",
+      "https://www.gbif.org/species/5255490",
+      "https://fi.wikipedia.org/wiki/Keltalapakka"
+    ],
+    "fr": [
+      "https://www.gbif.org/species/5255490"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://gombaszaki.hu/wp-content/uploads/2020/02/Gombanevjegyzek_2017.04.26_lm_ml_gsz_nyb.pdf",
+      "https://hu.wikipedia.org/wiki/S%C3%A1rga_lap%C3%A1tgomba",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.mycology-jp.org/html/checklist_wlist.html",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "lv": [
+      "https://tezaurs.lv/l%C4%81psten%C4%ABte",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "nl": [
+      "https://www.gbif.org/species/5255490"
+    ],
+    "no": [
+      "https://artsdatabanken.no/arter/takson/43223",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/%C5%81opatnica_%C5%BC%C3%B3%C5%82tawa",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Spathularia-flavida/lopaticka-zltkasta/lopaticka-kyjovita/ID2425",
+      "https://www.gbif.org/species/5255490",
+      "https://www.inaturalist.org/taxa/231270"
+    ],
+    "sl": [
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+      "https://www.gbif.org/species/5255490"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.gbif.org/species/5255490",
+      "https://sv.wikipedia.org/wiki/Spadmurkling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": []
+  },
+  "added": "2026-12-04",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_1.webp",
+      "author": "Bartosz Czołczyński",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/316344824/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_2.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/751833658/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_3.webp",
+      "author": "Aaron Iemma",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/53803215/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_4.webp",
+      "author": "Patrick Bayan",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/322404258/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_5.webp",
+      "author": "Екатерина Войнова",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/296290082/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Spathularia_flavida_adrian_supplied.jpeg (from ~/Downloads/Spathularia flavida.jpeg), 896×1200 RGB JPEG, SHA-256 65a636c83377d4f9c1030ebf05285793407a273f12113117f3f90befe6d633a9, EXIF Orientation 1, no alpha, signed “Gemini”; not regenerated or edited. A numeric ink read puts all artwork at source x 173–833 and the signature at x 779–824, y 1045–1068, so the centred 48 px side trim (kept x 48–848) clips neither the art nor the signature (24 source px clear on the right). The source was trimmed 48 px left and right (800×1200, exactly 2:3), enlarged uniformly 2× (Lanczos) to 1600×2400 and 400×600, and laid on official background.webp (SHA-256 d32f4fc04c907d25e2a18840a96ffde977a0b519b21882c9cb305e5dc3e99f7c) by the colour-weighted multiply tools/plate_blend/multiply_on_background.py (SHA-256 5e6204c8d86cc084b67bd060f91306198707522602e86479f66d43995440eaa3, trim=48, weighted; tool not modified; no cutout, spatial mask, fill, repaint or restoration). @1600 SHA-256 ba3dd2297fb73924396f806a8a1adcbc585586d5c749189114cb860248fb6b34; @400 SHA-256 fafa5b96a8422a96da2e466ca25134caff5b93cc72e12c1084838c0dc36ce469. Credit Adrian Benko (Gemini)."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_1.webp",
+      "author": "Bartosz Czołczyński",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/316344824/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_2.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/751833658/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_3.webp",
+      "author": "Aaron Iemma",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53803215/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_4.webp",
+      "author": "Patrick Bayan",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/322404258/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Rhytismatales/Cudoniaceae/Spathularia_flavida/Spathularia_flavida_5.webp",
+      "author": "Екатерина Войнова",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/296290082/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر كيسي صغير له رأس أصفر مفلطح يشبه المجداف ينزل على جانبي ساق نحيلة بيضاء مائلة، وينمو في الطحالب وفرشة الإبر في الغابات الصنوبرية. لون الرأس أصفر شاحب إلى أصفر ذهبي، وغالبًا ما يكون متموجًا أو مجعدًا، ومنفصلًا بوضوح عن الساق. تنمو الأجسام الثمرية منفردة أو في مجموعات أو في حلقات. وهو نادر ومنتشر في أوروبا وآسيا وأمريكا الشمالية.",
+      "cap": "عرضه ١–٢٫٥ سم وارتفاعه ٢–٣ سم. الرأس مفلطح، مروحي الشكل إلى مجدافي، غالبًا متموج أو مجعد بشكل غير منتظم أو مشقوق عند القمة، وأحيانًا مقسوم إلى فصين. لونه أصفر شاحب إلى أصفر ذهبي، يزداد عمقًا مع العمر، أملس ورطب عندما يكون طازجًا. وعلى الجانبين ينزل على الساق بمقدار ثلث إلى نصف طولها، ويتميز عنها بوضوح.",
+      "hymenium": "سطح أملس. تغطي الطبقة الحاملة للأبواغ الجانبين المفلطحين للرأس وحافتيه النازلتين. لا توجد صفائح ولا أنابيب ولا أشواك.",
+      "stipe": "ارتفاعها ٢٫٥–٤ سم، وأحيانًا أكثر، وسمكها ٠٫٤–٠٫٨ سم. الساق متساوية السمك تقريبًا، ملساء، بيضاء مائلة إلى كريمية شاحبة، وتصبح مجوفة مع العمر. وهي أفتح بوضوح من الرأس وتنبثق من غزل فطري أبيض مائل في الطحالب وفرشة الإبر.",
+      "flesh": "اللحم رقيق، أصفر شاحب ومطاطي قليلًا. الرائحة والطعم معتدلان وغير مميزين.",
+      "sporePrint": "كريمي شاحب (بيج). الأبواغ طويلة إبرية الشكل، ملساء، عديمة اللون وغالبًا منحنية قليلًا، بحجم نحو ٣٠–٧٥ × ١–٣ ميكرومتر. تبلغ أبعاد الأكياس الزقية نحو ٦٠–١١٠ × ٨–١٠ ميكرومتر، والخيوط العقيمة (البارافيزات) الخيطية، نحو ٦٠–١٣٠ × ١–٤ ميكرومتر، غالبًا منحنية أو معقوفة أو ملتفة متجاوزةً الأكياس.",
+      "habitat": "متفرق إلى عناقيد، أحيانًا في مجموعات كبيرة أو حلقات، على الأرض في الطحالب وفرشة الإبر والدبال في الغابات الصنوبرية، خصوصًا تحت أشجار التنوب والصنوبر. يثمر في أوروبا من يونيو إلى أكتوبر، وخاصة في أغسطس وسبتمبر، ومن المرجح أنه مترمّم. وهو نادر في أجزاء واسعة من أوروبا.",
+      "uses": "غير صالح للأكل. وهو صغير ولا قيمة له في الطهي، وأفضل ما يُفعل أن يُترك في مكانه. تصفه بعض المصادر بأنه صالح للأكل لكنه قاسٍ. غير أن تحليلًا واحدًا يذكر وجود نحو ٤ ملغ/كغ من أحادي ميثيل الهيدرازين، وهو مركب متطاير يتصاعد في الهواء ويسبب السرطان بكميات أكبر؛ وهذا يفوق الحد المذكور له وهو ٢ ملغ/كغ.",
+      "confusion": "يتميز Cudonia circinans (سام) برأس مستدير درني يشبه الوسادة لا ينزل على الساق، على ساق أغمق بنية وردية إلى بنية أرجوانية، بينما لهذا الفطر رأس أصفر مفلطح على ساق بيضاء مائلة. أما Leotia lubrica فله رأس مستدير هلامي لزج أصفر إلى أخضر زيتوني، على ساق بلون مشابه. وأما Mitrula paludosa فله رأس أملس صولجاني الشكل برتقالي مصفر زاهٍ، وينمو في الأماكن الرطبة والمستنقعات والمياه الضحلة على فرشة غارقة. وليس لأي من هذين النوعين رأس مفلطح ينزل على جانبي الساق.",
+      "notes": "الحجم المحفوظ هو ١–٢٫٥ سم للرأس و٢٫٥–٤ × ٠٫٤–٠٫٨ سم للساق. تذكر بعض المصادر أجسامًا ثمرية يصل ارتفاعها إلى ٨ سم. تتركز السجلات في أوروبا بين يوليو وأكتوبر، مع ذروة في أغسطس وسبتمبر. وهو نادر ومدرج في قوائم حمراء وطنية، مثلًا بوصفه معرضًا للخطر (Vulnerable) في ألمانيا. تختلف المصادر في شأن صلاحيته للأكل: بعضها يصفه بأنه صالح للأكل لكنه قاسٍ، وبعضها غير صالح للأكل، ويذكر تحليل واحد أحادي ميثيل الهيدرازين. ينبغي اعتباره غير صالح للأكل.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка торбеста гъба с плоска, лопатовидна жълта главичка, която слиза по двете страни на тънко беловато пънче и расте в мъха и иглолистната постеля на иглолистни гори. Главичката е бледо до златистожълта, често вълниста или набръчкана и рязко отделена от пънчето. Плодните тела растат единично, на групи или в кръгове. Гъбата е рядка и разпространена в Европа, Азия и Северна Америка.",
+      "cap": "Ширина 1–2,5 см, височина 2–3 см. Главичката е плоска, ветрилообразна до лопатовидна, често вълниста, неправилно набръчкана или нарязана на върха, понякога разделена на два дяла. Бледо до златистожълта е, с възрастта по-наситена, гола и в прясно състояние влажна. От двете страни слиза по пънчето на една трета до половината от дължината му и е рязко отделена от него.",
+      "hymenium": "Гладка. Спороносният слой покрива плоските страни на главичката и нейните слизащи краища. Ламели, тръбички и шипчета няма.",
+      "stipe": "Височина 2,5–4 см, понякога повече, дебелина 0,4–0,8 см. Пънчето е повече или по-малко равномерно, голо, беловато до светлокремаво и с възрастта става кухо. То е ясно по-светло от главичката и израства от беловат мицел в мъха и иглолистната постеля.",
+      "flesh": "Тънко, бледожълтеникаво и малко гумено. Миризмата и вкусът са меки и неизразителни.",
+      "sporePrint": "Светлокремав (бежов). Спорите са дълги, иглести, гладки, безцветни и често леко извити, около 30–75 × 1–3 µm. Аскусите (торбичките) са с размери около 60–110 × 8–10 µm, а нишковидните парафизи, около 60–130 × 1–4 µm, често са извити, закачени или завити покрай аскусите.",
+      "habitat": "Пръснато до на снопчета, понякога на големи групи или кръгове, по земята в мъх, иглолистна постеля и хумус в иглолистни гори, главно под смърчове и борове. В Европа дава плодни тела от юни до октомври, главно през август и септември, и вероятно е сапротрофна. В голяма част от Европа е рядка.",
+      "uses": "Неядлива. Тя е малка, без кулинарна стойност и е най-добре да се остави на мира. Някои източници я определят като ядлива, но жилава. Въпреки това един анализ съобщава около 4 mg/kg монометилхидразин — летливо съединение, което се отделя във въздуха и в по-големи количества е канцерогенно; това надвишава посочения за него предел от 2 mg/kg.",
+      "confusion": "Cudonia circinans (отровна) има закръглена, бучкава, възглавничеста главичка, която не слиза по пънчето, върху по-тъмно розовокафяво до лилавокафяво пънче, докато тази гъба има плоска жълта главичка върху беловато пънче. Leotia lubrica има закръглена, желатинозна, слузеста главичка, жълта до маслиненозелена, върху пънче със сходен цвят. Mitrula paludosa има гладка, боздуганообразна, ярка оранжевожълта главичка и расте на влажни места, в блата и плитка вода върху потопена постеля. Нито една от двете няма плоска главичка, слизаща по двете страни на пънчето.",
+      "notes": "Запазеният размер е 1–2,5 см за главичката и 2,5–4 × 0,4–0,8 см за пънчето. Някои източници посочват плодни тела с височина до 8 см. Находките в Европа се струпват между юли и октомври с пик през август и септември. Рядка е и е включена в национални червени списъци, например като уязвима (Vulnerable) в Германия. Източниците се различават относно годността за ядене: някои я определят като ядлива, но жилава, други като неядлива, а един анализ съобщава монометилхидразин. Да се счита за неядлива.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá vřeckovýtrusná houba s plochou, lopatkovitou žlutou hlavičkou, která sbíhá po obou stranách štíhlého bělavého třeně a roste v mechu a jehličí jehličnatých lesů. Hlavička je světle až zlatavě žlutá, často vlnitá nebo svraštělá a ostře se odděluje od třeně. Plodnice rostou jednotlivě, ve skupinách nebo v kruzích. Je vzácná a rozšířená v Evropě, Asii i Severní Americe.",
+      "cap": "Šířka 1–2,5 cm, výška 2–3 cm. Hlavička je plochá, vějířovitá až lopatkovitá, často vlnitá, nepravidelně svraštělá nebo vykrojená na vrcholu a někdy rozdělená na dva laloky. Je světle až zlatavě žlutá, s věkem sytější, lysá a za čerstva vlhká. Po obou stranách sbíhá po třeni na třetinu až polovinu jeho délky a ostře se od něj odděluje.",
+      "hymenium": "Hladký povrch. Výtrusorodá vrstva pokrývá ploché strany hlavičky a její sbíhavé okraje. Lupeny, rourky ani ostny chybějí.",
+      "stipe": "Výška 2,5–4 cm, zřídka více, tloušťka 0,4–0,8 cm. Třeň je víceméně stejnoměrně tlustý, lysý, bělavý až světle krémový a s věkem dutý. Je zřetelně světlejší než hlavička a vyrůstá z bělavého mycelia v mechu a jehličí.",
+      "flesh": "Dužnina je tenká, světle nažloutlá a poněkud pružná. Vůně i chuť jsou mírné a nevýrazné.",
+      "sporePrint": "Světle krémový (okrově béžový). Výtrusy jsou dlouhé jehlicovité, hladké, bezbarvé a často mírně prohnuté, asi 30–75 × 1–3 µm. Vřecka měří asi 60–110 × 8–10 µm a vláknité parafýzy, asi 60–130 × 1–4 µm, se často zakřivují, háčkují nebo stáčejí přes vřecka.",
+      "habitat": "Roztroušeně až ve shlucích, někdy ve velkých skupinách nebo kruzích, na zemi v mechu, jehličí a humusu v jehličnatých lesích, hlavně pod smrky a borovicemi. V Evropě plodí od června do října, hlavně v srpnu a září, a je pravděpodobně saprotrofní. Ve velké části Evropy je vzácná.",
+      "uses": "Nejedlá. Je malá, bez kulinářské hodnoty a nejlépe ji nechat být. Některé zdroje ji označují za jedlou, ale tuhou. Jedna analýza však uvádí asi 4 mg/kg monomethylhydrazinu, těkavé látky, která se uvolňuje do vzduchu a ve větším množství je karcinogenní, což je nad uváděným limitem 2 mg/kg.",
+      "confusion": "Cudonia circinans (jedovatá) má kulatou, hrbolatou, polštářovitou hlavičku, která nesbíhá po třeni, na tmavším narůžověle až nachově hnědém třeni, zatímco tato houba má plochou žlutou hlavičku na bělavém třeni. Leotia lubrica má kulatou, rosolovitou, slizkou hlavičku žlutou až olivově zelenou na třeni podobné barvy. Mitrula paludosa má hladkou, kyjovitou, jasně oranžově žlutou hlavičku a roste na vlhkých místech, v rašeliništích a mělké vodě na ponořeném opadu. Žádná z těchto dvou nemá plochou hlavičku sbíhající po obou stranách třeně.",
+      "notes": "Uložená velikost je 1–2,5 cm pro hlavičku a 2,5–4 × 0,4–0,8 cm pro třeň. Některé zdroje uvádějí plodnice vysoké až 8 cm. Záznamy v Evropě se shlukují mezi červencem a říjnem s vrcholem v srpnu a září. Je vzácná a je uvedena na národních červených seznamech, například jako zranitelná (Vulnerable) v Německu. Zdroje se v jedlosti liší, některé ji uvádějí jako jedlou, ale tuhou, jiné jako nejedlou, a jedna analýza uvádí monomethylhydrazin. Považujte ji za nejedlou.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.myko.cz/myko-atlas/Spathularia-flavida/",
+        "https://www.gbif.org/species/5255490",
+        "https://www.wikidata.org/wiki/Q3914274"
+      ],
+      "label": "lopatička kyjovitá"
+    },
+    "da": {
+      "description": "En lille sæksporesvamp med et fladt, spatelformet gult hoved, der løber ned langs begge sider af den slanke, hvidlige stok, og som vokser i mos og nålestrøelse i nåleskove. Hovedet er lyst til gyldengult, ofte bølget eller rynket og skarpt adskilt fra stokken. Frugtlegemerne vokser enkeltvis, i grupper eller i ringe. Arten er sjælden og udbredt i Europa, Asien og Nordamerika.",
+      "cap": "1–2,5 cm bredt og 2–3 cm højt. Hovedet er fladt, vifte- til spatelformet, ofte bølget, uregelmæssigt rynket eller indskåret i toppen og somme tider delt i to lapper. Det er lyst til gyldengult, dybere med alderen, nøgent og fugtigt, når det er friskt. På begge sider løber det ned ad stokken over en tredjedel til halvdelen af dens længde og er skarpt adskilt fra den.",
+      "hymenium": "Glat overflade. Det sporebærende lag dækker hovedets flade sider og dets nedløbende kanter. Der er hverken lameller, porer eller pigge.",
+      "stipe": "2,5–4 cm høj, af og til længere, og 0,4–0,8 cm tyk. Stokken er mere eller mindre lige tyk, nøgen, hvidlig til lyst cremefarvet og bliver hul med alderen. Den er tydeligt lysere end hovedet og vokser op fra hvidligt mycelium i mos og nålestrøelse.",
+      "flesh": "Tyndt, lysegulligt og noget gummiagtigt. Lugt og smag er milde og uanselige.",
+      "sporePrint": "Lys cremefarvet (buff). Sporerne er lange og nåleformede, glatte, farveløse og ofte let krumme, omkring 30–75 × 1–3 µm. Sporesækkene (asci) måler omkring 60–110 × 8–10 µm, og de trådformede parafyser, omkring 60–130 × 1–4 µm, er ofte krumme, krogede eller krøllede forbi sporesækkene.",
+      "habitat": "Spredt til tuftevis, somme tider i store grupper eller ringe, på jorden i mos, nålestrøelse og humus i nåleskove, især under gran og fyr. I Europa danner den frugtlegemer fra juni til oktober, mest i august og september, og er sandsynligvis saprotrof. I store dele af Europa er den sjælden.",
+      "uses": "Uspiselig. Den er lille, uden kulinarisk værdi og bør helst blive stående. Nogle kilder kalder den spiselig, men sej. En analyse angiver dog omkring 4 mg/kg monomethylhydrazin, en flygtig forbindelse, der afgives til luften og i større mængder er kræftfremkaldende; det ligger over den grænse på 2 mg/kg, der nævnes for den.",
+      "confusion": "Cudonia circinans (giftig) har et rundt, knudret, pudeformet hoved, der ikke løber ned ad stokken, på en mørkere rosa- til purpurbrun stok, mens denne svamp har et fladt gult hoved på en hvidlig stok. Leotia lubrica har et rundt, geléagtigt, slimet hoved, gult til olivengrønt, på en stok af lignende farve. Mitrula paludosa har et glat, kølleformet, klart orangegult hoved og vokser på fugtige steder, i moser og lavt vand på nedsunket strøelse. Ingen af de to har et fladt hoved, der løber ned langs begge sider af stokken.",
+      "notes": "Den gemte størrelse er 1–2,5 cm for hovedet og 2,5–4 × 0,4–0,8 cm for stokken. Nogle kilder angiver frugtlegemer op til 8 cm høje. Fund i Europa samler sig mellem juli og oktober med en top i august og september. Den er sjælden og står på nationale rødlister, for eksempel som sårbar (Vulnerable) i Tyskland. Kilderne er uenige om spiseligheden: nogle kalder den spiselig, men sej, andre uspiselig, og en analyse angiver monomethylhydrazin. Betragt den som uspiselig.",
+      "names": [],
+      "sourceUrls": [
+        "https://svampe.databasen.org/api/taxa/20470",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "gul spatelsvamp"
+    },
+    "de": {
+      "description": "Ein kleiner Schlauchpilz mit flachem, spatelförmigem gelbem Köpfchen, das an beiden Seiten des schlanken, weißlichen Stiels herabläuft; er wächst in Moos und Nadelstreu von Nadelwäldern. Das Köpfchen ist hell- bis goldgelb, oft wellig oder runzelig und scharf vom Stiel abgesetzt. Die Fruchtkörper wachsen einzeln, in Gruppen oder in Ringen. Er ist selten und in Europa, Asien und Nordamerika verbreitet.",
+      "cap": "1–2,5 cm breit und 2–3 cm hoch. Das Köpfchen ist flach, fächer- bis spatelförmig, oft wellig, unregelmäßig runzelig oder an der Spitze eingekerbt und manchmal in zwei Lappen geteilt. Es ist hell- bis goldgelb, im Alter kräftiger, kahl und frisch feucht. An beiden Seiten läuft es ein Drittel bis die Hälfte der Stiellänge am Stiel herab und ist scharf von ihm abgesetzt.",
+      "hymenium": "Glatte Oberfläche. Die sporentragende Schicht überzieht die flachen Seiten des Köpfchens und seine herablaufenden Ränder. Lamellen, Poren und Stacheln fehlen.",
+      "stipe": "2,5–4 cm hoch, gelegentlich länger, und 0,4–0,8 cm dick. Der Stiel ist mehr oder weniger gleichdick, kahl, weißlich bis hell cremefarben und im Alter hohl. Er ist deutlich heller als das Köpfchen und entspringt weißlichem Myzel in Moos und Nadelstreu.",
+      "flesh": "Dünn, hell gelblich und etwas gummiartig. Geruch und Geschmack sind mild und unauffällig.",
+      "sporePrint": "Hell cremefarben (beige). Die Sporen sind lang nadelförmig, glatt, farblos und oft leicht gekrümmt, etwa 30–75 × 1–3 µm. Die Schläuche (Asci) messen etwa 60–110 × 8–10 µm, und die fädigen Paraphysen, etwa 60–130 × 1–4 µm, sind oft gekrümmt, hakig oder über die Schläuche gerollt.",
+      "habitat": "Einzeln bis büschelig, manchmal in großen Gruppen oder Ringen, am Boden in Moos, Nadelstreu und Humus in Nadelwäldern, vor allem unter Fichten und Kiefern. Er fruchtet in Europa von Juni bis Oktober, hauptsächlich im August und September, und ist wahrscheinlich saprotroph. In weiten Teilen Europas ist er selten.",
+      "uses": "Ungenießbar. Er ist klein, ohne kulinarischen Wert und lässt sich am besten stehen. Manche Quellen nennen ihn essbar, aber zäh. Eine Analyse berichtet jedoch von etwa 4 mg/kg Monomethylhydrazin, einer flüchtigen Verbindung, die in die Luft abgegeben wird und in größeren Mengen krebserregend ist; das liegt über dem dafür genannten Grenzwert von 2 mg/kg.",
+      "confusion": "Cudonia circinans (giftig) hat ein rundes, höckeriges, polsterförmiges Köpfchen, das nicht am Stiel herabläuft, auf einem dunkleren rosa- bis purpurbraunen Stiel, während dieser Pilz ein flaches gelbes Köpfchen auf weißlichem Stiel hat. Leotia lubrica hat ein rundes, gallertiges, schleimiges Köpfchen, gelb bis olivgrün, auf einem Stiel ähnlicher Farbe. Mitrula paludosa hat ein glattes, keulenförmiges, leuchtend orangegelbes Köpfchen und wächst an nassen Stellen, in Mooren und flachem Wasser auf untergetauchter Streu. Keiner der beiden hat ein flaches Köpfchen, das an beiden Seiten des Stiels herabläuft.",
+      "notes": "Die gespeicherte Größe beträgt 1–2,5 cm für das Köpfchen und 2,5–4 × 0,4–0,8 cm für den Stiel. Manche Quellen nennen Fruchtkörper bis 8 cm Höhe. Die Funde in Europa häufen sich zwischen Juli und Oktober mit einem Höhepunkt im August und September. Er ist selten und steht auf nationalen Roten Listen, zum Beispiel als gefährdet (Vulnerable) in Deutschland. Die Quellen beurteilen die Essbarkeit unterschiedlich: Manche nennen ihn essbar, aber zäh, andere ungenießbar, und eine Analyse berichtet von Monomethylhydrazin. Er ist als ungenießbar zu behandeln.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.123pilzsuche.de/daten/details/DottergelberSpateling.htm",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "Dottergelber Spateling"
+    },
+    "en": {
+      "description": "A small ascomycete with a flattened, spoon-shaped yellow head that runs down both sides of a slender whitish stem, found in the moss and needle litter of conifer forests. The head is pale to golden yellow and often wavy or wrinkled, and it is sharply set off from the stem. The fruit bodies grow singly, in groups or in rings. It is rare and widespread in Europe, Asia and North America.",
+      "cap": "1–2.5 cm across and 2–3 cm high. The head is flattened, fan- or spoon-shaped, often wavy, irregularly wrinkled or notched at the top, and sometimes split into two lobes. It is pale to golden yellow, deepening with age, bald and moist when fresh. On both sides it runs down the stem, covering a third to a half of the stem length, and it is sharply set off from the stem.",
+      "hymenium": "Smooth. The spore-bearing layer covers the flattened sides of the head and its decurrent edges. There are no gills, pores or teeth.",
+      "stipe": "2.5–4 cm tall, occasionally longer, and 0.4–0.8 cm thick. The stipe is more or less equal, bald and whitish to pale cream, becoming hollow with age. It is clearly paler than the head and rises from whitish mycelium in the moss and needle litter.",
+      "flesh": "Thin, pale yellowish and somewhat rubbery. The odour and taste are mild and not distinctive.",
+      "sporePrint": "Pale cream (buff). The spores are long and needle-like, smooth, colourless and often slightly curved, about 30–75 × 1–3 µm. The asci measure about 60–110 × 8–10 µm, and the thread-like paraphyses, about 60–130 × 1–4 µm, often curve, hook or curl past the asci.",
+      "habitat": "Scattered to clustered, sometimes in large groups or rings, on the ground in moss, needle litter and humus in conifer forests, mainly under spruce and pine. It fruits in Europe from June to October, mainly in August and September, and is probably saprotrophic. It is rare in much of Europe.",
+      "uses": "Inedible. It is small and of no culinary value, and it is best left alone. Some sources call it edible but tough. However, one analysis reports about 4 mg/kg of monomethylhydrazine in it, a volatile compound that is given off into the air and is carcinogenic in larger amounts, which is above the limit of 2 mg/kg quoted for it.",
+      "confusion": "Cudonia circinans (poisonous) has a rounded, lumpy, cushion-like head that does not run down the stem, on a darker pinkish- to purplish-brown stem, while this fungus has a flattened yellow head on a whitish stem. Leotia lubrica has a rounded, gelatinous, slimy head that is yellow to olive-green, on a stem of similar colour. Mitrula paludosa has a smooth, club-shaped, bright orange-yellow head and grows in wet places, in bogs and shallow water on submerged litter. Neither of these two has a flattened head running down both sides of the stem.",
+      "notes": "The stored size is 1–2.5 cm for the head and 2.5–4 × 0.4–0.8 cm for the stem. Some sources give fruit bodies up to 8 cm tall. Records in Europe cluster between July and October, with a peak in August and September. It is rare and is on national red lists, for example as vulnerable in Germany. Sources differ on its edibility, some calling it edible but tough and others inedible, and one analysis reports monomethylhydrazine. Treat it as inedible.",
+      "names": [
+        "yellow earth tongue",
+        "fairy fan"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=194814",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=194814",
+        "https://api.gbif.org/v1/species/5255490",
+        "https://api.checklistbank.org/dataset/3LR/taxon/4YGPM",
+        "https://www.wikidata.org/wiki/Q3914274",
+        "https://www.inaturalist.org/taxa/231270",
+        "https://www.nahuby.sk/atlas-hub/Spathularia-flavida/lopaticka-zltkasta/lopaticka-kyjovita/ID2425",
+        "https://www.myko.cz/myko-atlas/Spathularia-flavida/",
+        "https://www.123pilzsuche.de/daten/details/DottergelberSpateling.htm",
+        "https://www.mushroomexpert.com/spathularia_flavida.html",
+        "https://en.wikipedia.org/wiki/Spathularia_flavida",
+        "https://pl.wikipedia.org/wiki/%C5%81opatnica_%C5%BC%C3%B3%C5%82tawa",
+        "https://hu.wikipedia.org/wiki/S%C3%A1rga_lap%C3%A1tgomba",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "yellow fan"
+    },
+    "es": {
+      "description": "Un pequeño ascomiceto con una cabeza amarilla aplanada, en forma de espátula, que desciende por ambos lados de un pie delgado y blanquecino, y que crece en el musgo y la hojarasca de agujas de los bosques de coníferas. La cabeza es de un amarillo pálido a dorado, a menudo ondulada o arrugada, y está claramente separada del pie. Los cuerpos fructíferos crecen solitarios, en grupos o en corros. Es raro y está extendido por Europa, Asia y Norteamérica.",
+      "cap": "De 1–2,5 cm de ancho y 2–3 cm de alto. La cabeza es aplanada, en forma de abanico o de espátula, a menudo ondulada, irregularmente arrugada o escotada en el ápice, y a veces dividida en dos lóbulos. Es de un amarillo pálido a dorado, más intenso con la edad, glabra y húmeda cuando está fresca. Por ambos lados desciende por el pie entre un tercio y la mitad de su longitud y se distingue claramente de él.",
+      "hymenium": "Superficie lisa. La capa que lleva las esporas cubre las caras aplanadas de la cabeza y sus bordes decurrentes. No hay láminas, poros ni aguijones.",
+      "stipe": "De 2,5–4 cm de alto, a veces más, y 0,4–0,8 cm de grosor. El pie es más o menos igual, glabro, blanquecino a crema pálido, y se vuelve hueco con la edad. Es claramente más claro que la cabeza y brota de un micelio blanquecino en el musgo y la hojarasca de agujas.",
+      "flesh": "Delgada, amarillenta pálida y algo gomosa. El olor y el sabor son suaves y poco marcados.",
+      "sporePrint": "Crema pálido (ocre claro). Las esporas son largas y aciculares, lisas, incoloras y a menudo ligeramente curvadas, de unos 30–75 × 1–3 µm. Las ascas miden unos 60–110 × 8–10 µm, y los parafisos filiformes, de unos 60–130 × 1–4 µm, suelen estar curvados, en gancho o enrollados más allá de las ascas.",
+      "habitat": "Disperso a en grupos, a veces en grandes colonias o corros, en el suelo entre musgo, hojarasca de agujas y humus en bosques de coníferas, sobre todo bajo abetos rojos y pinos. En Europa fructifica de junio a octubre, sobre todo en agosto y septiembre, y probablemente es saprótrofo. Es raro en gran parte de Europa.",
+      "uses": "No comestible. Es pequeño, sin valor culinario y es mejor dejarlo en su sitio. Algunas fuentes lo consideran comestible pero correoso. Sin embargo, un análisis indica unos 4 mg/kg de monometilhidracina, un compuesto volátil que se desprende al aire y que en mayores cantidades es cancerígeno, lo que supera el límite de 2 mg/kg citado para ella.",
+      "confusion": "Cudonia circinans (tóxica) tiene una cabeza redondeada, abultada, en forma de cojín, que no desciende por el pie, sobre un pie más oscuro, pardo rosado a pardo purpúreo, mientras que este hongo tiene una cabeza amarilla aplanada sobre un pie blanquecino. Leotia lubrica tiene una cabeza redondeada, gelatinosa y viscosa, de amarilla a verde oliva, sobre un pie de color parecido. Mitrula paludosa tiene una cabeza lisa, en forma de maza, de un amarillo anaranjado vivo, y crece en lugares húmedos, turberas y aguas poco profundas sobre hojarasca sumergida. Ninguna de las dos tiene una cabeza aplanada que descienda por ambos lados del pie.",
+      "notes": "El tamaño almacenado es de 1–2,5 cm para la cabeza y de 2,5–4 × 0,4–0,8 cm para el pie. Algunas fuentes indican cuerpos fructíferos de hasta 8 cm de alto. Los registros en Europa se concentran entre julio y octubre, con un máximo en agosto y septiembre. Es raro y figura en listas rojas nacionales, por ejemplo como vulnerable (Vulnerable) en Alemania. Las fuentes difieren sobre su comestibilidad: algunas lo consideran comestible pero correoso, otras no comestible, y un análisis señala monometilhidracina. Debe tratarse como no comestible.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike kottseen, millel on lame, labidakujuline kollane pea, mis ulatub mööda mõlemat külge alla peenikesel valkjal jalal, ja mis kasvab okasmetsade samblas ja okaspadajas. Pea on hele kuni kuldkollane, sageli lainjas või kortsuline ja jalast järsult eristuv. Viljakehad kasvavad üksikult, rühmadena või ringides. Liik on haruldane ja levinud Euroopas, Aasias ja Põhja-Ameerikas.",
+      "cap": "Laius 1–2,5 cm ja kõrgus 2–3 cm. Pea on lame, lehvik- kuni labidakujuline, sageli lainjas, ebakorrapäraselt kortsuline või tipust sisselõikega ja mõnikord kaheks sagaraks jagunenud. See on hele kuni kuldkollane, vanusega sügavam, paljas ja värskena niiske. Mõlemal küljel ulatub see mööda jalga alla kolmandiku kuni pooleni jala pikkusest ning on jalast järsult eristuv.",
+      "hymenium": "Sile pind. Eoseid kandev kiht katab pea lamedad küljed ja allapoole ulatuvad servad. Lehekesi, torukesi ega okkaid ei ole.",
+      "stipe": "Kõrgus 2,5–4 cm, mõnikord rohkem, paksus 0,4–0,8 cm. Jalg on enam-vähem ühtlase jämedusega, paljas, valkjas kuni helekreemjas ja muutub vanusega õõnsaks. See on selgelt heledam kui pea ja kasvab välja valkjast seeneniidistikust samblas ja okaspadajas.",
+      "flesh": "Õhuke, helekollakas ja veidi kummine. Lõhn ja maitse on leebed ja märkamatud.",
+      "sporePrint": "Helekreemjas (beež). Eosed on pikad ja nõelakujulised, siledad, värvitud ja sageli veidi kõverad, umbes 30–75 × 1–3 µm. Kotid (askid) on umbes 60–110 × 8–10 µm ning niitjad parafüüsid, umbes 60–130 × 1–4 µm, on sageli kõverad, konksjad või kotid mööda keerdunud.",
+      "habitat": "Hajusalt kuni rühmiti, mõnikord suurte rühmade või ringidena, maas samblas, okaspadajas ja huumuses okasmetsades, eriti kuuskede ja mändide all. Euroopas kannab see vilja juunist oktoobrini, enamasti augustis ja septembris, ning on tõenäoliselt saprotroofne. Suures osas Euroopast on see haruldane.",
+      "uses": "Mittesöödav. See on väike, kulinaarse väärtuseta ja seda on kõige parem rahule jätta. Mõned allikad nimetavad seda söödavaks, kuid kõvaks. Üks analüüs teatab siiski ligikaudu 4 mg/kg monometüülhüdrasiini, lenduvat ühendit, mis eraldub õhku ja suuremas koguses on kantserogeenne; see ületab sellele nimetatud piiri 2 mg/kg.",
+      "confusion": "Cudonia circinans (mürgine) on ümar, kühmuline, padjakujuline pea, mis ei ulatu mööda jalga alla, tumedamal roosakas- kuni purpurpruunil jalal, samas kui sellel seenel on lame kollane pea valkjal jalal. Leotia lubrica on ümar, tarretisjas, limane pea, kollane kuni oliivroheline, sarnase värvusega jalal. Mitrula paludosa on sile, nuiakujuline, erksalt oranžikaskollane pea ja kasvab niisketes kohtades, soodes ja madalas vees uppunud allapanul. Kummalgi neist ei ole lamedat pead, mis ulatuks mööda jalga alla mõlemal küljel.",
+      "notes": "Salvestatud suurus on 1–2,5 cm pea ja 2,5–4 × 0,4–0,8 cm jala kohta. Mõned allikad nimetavad kuni 8 cm kõrgusi viljakehi. Leiud Euroopas koonduvad juuli ja oktoobri vahele, tipuga augustis ja septembris. Liik on haruldane ja kuulub riiklikesse punastesse nimekirjadesse, näiteks Saksamaal kui ohualdis (Vulnerable). Allikad on söödavuse osas eri meelt: mõned nimetavad seda söödavaks, kuid kõvaks, teised mittesöödavaks, ja üks analüüs teatab monometüülhüdrasiinist. Pea seda mittesöödavaks.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "قارچ آسکومیست کوچکی با سر زرد، مسطح و کفچه‌ای‌شکل که از دو سوی ساقه‌ای باریک و سفیدرنگ پایین می‌آید و در خزه و بستر سوزن‌برگ‌های جنگل‌های مخروطی می‌روید. سر آن زرد کم‌رنگ تا زرد طلایی است، اغلب موجدار یا چروکیده، و به‌روشنی از ساقه جدا است. اندام‌های میوه‌دهنده تکی، گروهی یا حلقه‌وار می‌رویند. این قارچ کمیاب است و در اروپا، آسیا و آمریکای شمالی پراکنده است.",
+      "cap": "پهنای ۱–۲٫۵ سانتی‌متر و بلندی ۲–۳ سانتی‌متر. سر مسطح، بادبزنی تا کفچه‌ای‌شکل، اغلب موجدار، به‌طور نامنظم چروکیده یا در بالا بریده‌دار است و گاهی به دو لوب تقسیم می‌شود. زرد کم‌رنگ تا زرد طلایی است، با افزایش سن پررنگ‌تر می‌شود، بدون کرک است و در حالت تازه مرطوب است. در دو سو به اندازهٔ یک‌سوم تا نیمی از طول ساقه از آن پایین می‌آید و به‌روشنی از آن جدا است.",
+      "hymenium": "سطح صاف. لایهٔ حامل هاگ دو سوی مسطح سر و لبه‌های پایین‌رونده آن را می‌پوشاند. تیغه، لوله و خار وجود ندارد.",
+      "stipe": "بلندی ۲٫۵–۴ سانتی‌متر، گاهی بیشتر، و ضخامت ۰٫۴–۰٫۸ سانتی‌متر. ساقه کم‌وبیش هم‌ضخامت، بدون کرک، سفیدرنگ تا کرم کم‌رنگ است و با افزایش سن توخالی می‌شود. آشکارا روشن‌تر از سر است و از ریسه‌های سفیدرنگ در خزه و بستر سوزن‌برگ‌ها بر می‌آید.",
+      "flesh": "نازک، زرد کم‌رنگ و اندکی لاستیکی. بو و طعم ملایم و بی‌ویژگی است.",
+      "sporePrint": "کرم کم‌رنگ (بژ). هاگ‌ها بلند و سوزنی‌شکل، صاف، بی‌رنگ و اغلب اندکی خمیده‌اند و حدود ۳۰–۷۵ × ۱–۳ میکرومتر اندازه دارند. آسک‌ها حدود ۶۰–۱۱۰ × ۸–۱۰ میکرومتر هستند و پارافیزهای نخی‌شکل، حدود ۶۰–۱۳۰ × ۱–۴ میکرومتر، اغلب خمیده، قلاب‌مانند یا پیچ‌خورده در کنار آسک‌ها هستند.",
+      "habitat": "پراکنده تا گروهی، گاهی در گروه‌های بزرگ یا حلقه‌ها، روی زمین در خزه، بستر سوزن‌برگ‌ها و هوموس جنگل‌های مخروطی، به‌ویژه زیر نوئل و کاج. در اروپا از ژوئن تا اکتبر، بیشتر در اوت و سپتامبر، میوه می‌دهد و احتمالاً ساپروتروف است. در بخش بزرگی از اروپا کمیاب است.",
+      "uses": "غیرخوراکی. کوچک است، ارزش آشپزی ندارد و بهتر است همان‌جا رها شود. برخی منابع آن را خوراکی اما سفت می‌دانند. با این حال، یک تحلیل حدود ۴ میلی‌گرم بر کیلوگرم مونومتیل‌هیدرازین در آن گزارش می‌کند؛ ترکیبی فرار که به هوا آزاد می‌شود و در مقدار بیشتر سرطان‌زا است و این بیش از حد ۲ میلی‌گرم بر کیلوگرم است که برای آن ذکر شده است.",
+      "confusion": "Cudonia circinans (سمی) سری گرد، برجسته و بالشتک‌مانند دارد که از ساقه پایین نمی‌آید، بر ساقه‌ای تیره‌تر و قهوه‌ای صورتی تا قهوه‌ای ارغوانی، در حالی که این قارچ سری زرد و مسطح بر ساقه‌ای سفیدرنگ دارد. Leotia lubrica سری گرد، ژلاتینی و لزج دارد، زرد تا سبز زیتونی، بر ساقه‌ای با رنگ مشابه. Mitrula paludosa سری صاف و گرزی‌شکل با رنگ نارنجی‌زرد روشن دارد و در جاهای مرطوب، باتلاق‌ها و آب کم‌عمق روی بستر غرق‌شده می‌روید. هیچ‌یک از این دو سری مسطح ندارند که از دو سوی ساقه پایین بیاید.",
+      "notes": "اندازهٔ ثبت‌شده ۱–۲٫۵ سانتی‌متر برای سر و ۲٫۵–۴ × ۰٫۴–۰٫۸ سانتی‌متر برای ساقه است. برخی منابع اندام‌های میوه‌دهنده تا ۸ سانتی‌متر بلندی را ذکر می‌کنند. گزارش‌های اروپایی بین ژوئیه و اکتبر متمرکز است و اوج آن در اوت و سپتامبر است. این گونه کمیاب است و در فهرست‌های سرخ ملی آمده است، برای نمونه به‌عنوان آسیب‌پذیر (Vulnerable) در آلمان. منابع دربارهٔ خوراکی بودن آن اختلاف دارند: برخی آن را خوراکی اما سفت و برخی غیرخوراکی می‌دانند و یک تحلیل مونومتیل‌هیدرازین را گزارش می‌کند. باید آن را غیرخوراکی دانست.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni kotelosieni, jolla on litteä, lapionmuotoinen keltainen lakki, joka jatkuu alas hoikan, valkoisenkellertävän jalan molemmille puolille ja joka kasvaa havumetsien sammalessa ja neulaskarikkeessa. Lakki on vaalean- tai kullankeltainen, usein aaltoileva tai ryppyinen ja jyrkästi jalasta erottuva. Itiöemät kasvavat yksittäin, ryhminä tai renkaina. Laji on harvinainen ja esiintyy Euroopassa, Aasiassa ja Pohjois-Amerikassa.",
+      "cap": "Leveys 1–2,5 cm ja korkeus 2–3 cm. Lakki on litteä, viuhka- tai lapionmuotoinen, usein aaltoileva, epäsäännöllisesti ryppyinen tai yläreunastaan lovettu ja joskus kahteen liuskaan jakautunut. Se on vaalean- tai kullankeltainen, iän myötä syvempi, paljas ja tuoreena kostea. Molemmilla puolilla se jatkuu alas jalkaa pitkin kolmanneksen tai puolet jalan pituudesta ja erottuu jyrkästi jalasta.",
+      "hymenium": "Sileä pinta. Itiöitä kantava kerros peittää lakin litteät sivut ja alas jatkuvat reunat. Heltat, putket ja piikit puuttuvat.",
+      "stipe": "Korkeus 2,5–4 cm, joskus enemmän, paksuus 0,4–0,8 cm. Jalka on suunnilleen tasapaksu, paljas, valkoisenkellertävä tai vaalean kermanvärinen ja onttoutuu iän myötä. Se on selvästi lakkia vaaleampi ja nousee valkoisesta rihmastosta sammalessa ja neulaskarikkeessa.",
+      "flesh": "Ohut, vaalean kellertävä ja hieman kumimainen. Haju ja maku ovat miedot ja vaatimattomat.",
+      "sporePrint": "Vaalea kermanvärinen (kellertävänharmaa). Itiöt ovat pitkiä ja neulamaisia, sileitä, väritömiä ja usein hieman kaarevia, noin 30–75 × 1–3 µm. Kotelot (askit) ovat noin 60–110 × 8–10 µm, ja rihmamaiset parafyysit, noin 60–130 × 1–4 µm, ovat usein kaarevia, koukkuisia tai kiertyneet koteloiden ohi.",
+      "habitat": "Hajallaan tai ryhmittäin, joskus suurina ryhminä tai renkaina, maassa sammalessa, neulaskarikkeessa ja humuksessa havumetsissä, etenkin kuusten ja mäntyjen alla. Euroopassa se tuottaa itiöemiä kesäkuusta lokakuuhun, eniten elo- ja syyskuussa, ja on todennäköisesti lahottaja. Suuressa osassa Eurooppaa se on harvinainen.",
+      "uses": "Syömäkelvoton. Se on pieni, kulinaarisesti arvoton ja parasta jättää rauhaan. Jotkin lähteet pitävät sitä syötävänä mutta sitkeänä. Yksi analyysi kuitenkin ilmoittaa siinä olevan noin 4 mg/kg monometyylihydratsiinia, haihtuvaa yhdistettä, joka vapautuu ilmaan ja suurempina määrinä on syöpää aiheuttava; tämä ylittää sille mainitun 2 mg/kg:n rajan.",
+      "confusion": "Cudonia circinans (myrkyllinen) on pyöreä, kyhmyinen, tyynymäinen lakki, joka ei jatku alas jalkaa pitkin, tummemmalla vaaleanpunaisenruskealla tai purppuranruskealla jalalla, kun taas tällä sienellä on litteä keltainen lakki valkoisenkellertävällä jalalla. Leotia lubrica on pyöreä, hyytelömäinen, limainen lakki, keltainen tai oliivinvihreä, samanvärisellä jalalla. Mitrula paludosa on sileä, nuijamainen, kirkkaan oranssinkeltainen lakki, ja se kasvaa kosteilla paikoilla, soilla ja matalassa vedessä veteen vajonneella karikkeella. Kummallakaan ei ole litteää lakkia, joka jatkuisi alas jalan molemmille puolille.",
+      "notes": "Tallennettu koko on 1–2,5 cm lakille ja 2,5–4 × 0,4–0,8 cm jalalle. Jotkin lähteet ilmoittavat itiöemien olevan jopa 8 cm korkeita. Havainnot Euroopassa keskittyvät heinäkuun ja lokakuun välille, huippuna elo- ja syyskuu. Laji on harvinainen ja kuuluu kansallisille punaisille listoille, esimerkiksi vaarantuneena (Vulnerable) Saksassa. Lähteet ovat eri mieltä syötävyydestä: jotkin pitävät sitä syötävänä mutta sitkeänä, toiset syömäkelvottomana, ja yksi analyysi ilmoittaa monometyylihydratsiinia. Pidä sitä syömäkelvottomana.",
+      "names": [],
+      "sourceUrls": [
+        "https://laji.fi/taxon/MX.238088",
+        "https://www.gbif.org/species/5255490",
+        "https://fi.wikipedia.org/wiki/Keltalapakka"
+      ],
+      "label": "keltalapakka"
+    },
+    "fr": {
+      "description": "Petit champignon ascomycète à tête jaune aplatie, en forme de spatule, qui descend des deux côtés d'un pied grêle blanchâtre ; il pousse dans la mousse et la litière d'aiguilles des forêts de conifères. La tête est jaune pâle à jaune doré, souvent ondulée ou ridée, et nettement séparée du pied. Les carpophores poussent isolés, en groupes ou en cercles. Il est rare et répandu en Europe, en Asie et en Amérique du Nord.",
+      "cap": "1–2,5 cm de large et 2–3 cm de haut. La tête est aplatie, en éventail ou en spatule, souvent ondulée, irrégulièrement ridée ou échancrée au sommet, et parfois divisée en deux lobes. Elle est jaune pâle à jaune doré, plus intense avec l'âge, glabre et humide à l'état frais. Des deux côtés, elle descend sur le pied sur un tiers à la moitié de sa longueur et se distingue nettement de lui.",
+      "hymenium": "Surface lisse. La couche porteuse de spores recouvre les faces aplaties de la tête et ses bords décurrents. Il n'y a ni lames, ni pores, ni aiguillons.",
+      "stipe": "2,5–4 cm de haut, parfois davantage, et 0,4–0,8 cm d'épaisseur. Le pied est plus ou moins égal, glabre, blanchâtre à crème pâle, et devient creux avec l'âge. Il est nettement plus pâle que la tête et sort d'un mycélium blanchâtre dans la mousse et la litière d'aiguilles.",
+      "flesh": "Mince, jaunâtre pâle et un peu caoutchouteuse. L'odeur et la saveur sont douces et peu marquées.",
+      "sporePrint": "Crème pâle (chamois). Les spores sont longues et aciculaires, lisses, incolores et souvent légèrement courbées, d'environ 30–75 × 1–3 µm. Les asques mesurent environ 60–110 × 8–10 µm, et les paraphyses filiformes, d'environ 60–130 × 1–4 µm, sont souvent courbées, en crochet ou enroulées au-delà des asques.",
+      "habitat": "Épars à en touffes, parfois en grands groupes ou en cercles, sur le sol dans la mousse, la litière d'aiguilles et l'humus des forêts de conifères, surtout sous les épicéas et les pins. En Europe, il fructifie de juin à octobre, surtout en août et en septembre, et il est probablement saprotrophe. Il est rare dans une grande partie de l'Europe.",
+      "uses": "Non comestible. Il est petit, sans valeur culinaire, et il vaut mieux le laisser en place. Certaines sources le disent comestible mais coriace. Cependant, une analyse signale environ 4 mg/kg de monométhylhydrazine, un composé volatil qui se dégage dans l'air et qui est cancérogène à plus forte dose, ce qui dépasse la limite de 2 mg/kg citée pour lui.",
+      "confusion": "Cudonia circinans (toxique) a une tête ronde, bosselée, en forme de coussinet, qui ne descend pas sur le pied, sur un pied plus foncé, brun rosé à brun pourpre, alors que ce champignon a une tête jaune aplatie sur un pied blanchâtre. Leotia lubrica a une tête ronde, gélatineuse et visqueuse, jaune à vert olive, sur un pied de couleur voisine. Mitrula paludosa a une tête lisse, en massue, d'un jaune orangé vif, et pousse dans les lieux humides, les tourbières et l'eau peu profonde sur la litière immergée. Aucune des deux n'a une tête aplatie qui descend des deux côtés du pied.",
+      "notes": "La taille enregistrée est de 1–2,5 cm pour la tête et de 2,5–4 × 0,4–0,8 cm pour le pied. Certaines sources donnent des carpophores jusqu'à 8 cm de haut. Les observations en Europe se concentrent entre juillet et octobre, avec un pic en août et en septembre. Il est rare et figure sur des listes rouges nationales, par exemple comme vulnérable (Vulnerable) en Allemagne. Les sources divergent sur la comestibilité : certaines le disent comestible mais coriace, d'autres non comestible, et une analyse signale la monométhylhydrazine. Il faut le considérer comme non comestible.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "spathulaire jaune"
+    },
+    "he": {
+      "description": "פטרייה קטנה היוצרת נבגים באסקוסים, עם ראש צהוב שטוח דמוי כף שיורד משני צדי רגל דקה ולבנבנה, הגדלה באזוב ובשכבת מחטים של יערות מחטניים. הראש צהוב חיוור עד צהוב-זהוב, לעיתים קרובות גלי או מקומט, ומובדל בחדות מהרגל. גופי הפרי גדלים בודדים, בקבוצות או בטבעות. היא נדירה ומצויה באירופה, באסיה ובצפון אמריקה.",
+      "cap": "רוחב 1–2.5 ס\"מ וגובה 2–3 ס\"מ. הראש שטוח, דמוי מניפה או כף, לעיתים קרובות גלי, מקומט באופן לא סדיר או חרוץ בקצהו, ולעיתים מחולק לשתי אונות. הוא צהוב חיוור עד צהוב-זהוב, מעמיק עם הגיל, חשוף ולח כשהוא טרי. בשני הצדדים הוא יורד לאורך הרגל לשליש עד חצי מאורכה ומובדל ממנה בחדות.",
+      "hymenium": "משטח חלק. שכבת הנבגים מכסה את הצדדים השטוחים של הראש ואת שוליו היורדים. אין למינות, צינוריות או קוצים.",
+      "stipe": "גובה 2.5–4 ס\"מ, לעיתים יותר, ועובי 0.4–0.8 ס\"מ. הרגל שווה פחות או יותר בעוביה, חשופה, לבנבנה עד קרם חיוור, והופכת חלולה עם הגיל. היא בהירה בבירור מהראש ועולה מקורי פטרייה לבנבנים באזוב ובשכבת המחטים.",
+      "flesh": "הבשר דק, צהבהב חיוור וגומי מעט. הריח והטעם עדינים וחסרי ייחוד.",
+      "sporePrint": "קרם חיוור (בז'). הנבגים ארוכים דמויי מחט, חלקים, חסרי צבע ולעיתים קרובות מעוקלים מעט, בגודל של כ-30–75 × 1–3 מיקרומטר. האסקוסים מגיעים לכ-60–110 × 8–10 מיקרומטר, והפרפיזות החוטיות, כ-60–130 × 1–4 מיקרומטר, מעוקלות לעיתים קרובות, מכופפות כמו וו או מסולסלות מעבר לאסקוסים.",
+      "habitat": "בפיזור עד באשכולות, לעיתים בקבוצות גדולות או בטבעות, על האדמה באזוב, בשכבת מחטים ובחומוס ביערות מחטניים, בעיקר תחת אשוחים ואורנים. באירופה היא נושאת פרי מיוני עד אוקטובר, בעיקר באוגוסט ובספטמבר, וכנראה סאפרוטרופית. היא נדירה בחלק גדול מאירופה.",
+      "uses": "לא למאכל. היא קטנה, חסרת ערך קולינרי, והכי טוב להשאיר אותה במקומה. יש מקורות הקוראים לה אכילה אך קשה. עם זאת, ניתוח אחד מדווח על כ-4 מ\"ג/ק\"ג מונומתילהידרזין, תרכובת נדיפה המשתחררת לאוויר ובכמויות גדולות יותר מסרטנת; זה מעל הגבול של 2 מ\"ג/ק\"ג שצוין לה.",
+      "confusion": "ל-Cudonia circinans (רעילה) ראש עגול, גבשושי ודמוי כרית שאינו יורד לאורך הרגל, על רגל כהה יותר, חומה-ורדרדה עד חומה-סגולה, ואילו לפטרייה זו ראש צהוב שטוח על רגל לבנבנה. ל-Leotia lubrica ראש עגול, ג'לטיני וריר, צהוב עד ירוק-זית, על רגל בצבע דומה. ל-Mitrula paludosa ראש חלק, דמוי אלה, כתום-צהוב בוהק, והיא גדלה במקומות לחים, בביצות ובמים רדודים על שכבת חומר טבול. לאף אחת משתיהן אין ראש שטוח היורד משני צדי הרגל.",
+      "notes": "הגודל השמור הוא 1–2.5 ס\"מ לראש ו-2.5–4 × 0.4–0.8 ס\"מ לרגל. מקורות מסוימים מציינים גופי פרי בגובה של עד 8 ס\"מ. הממצאים באירופה מתרכזים בין יולי לאוקטובר, עם שיא באוגוסט ובספטמבר. היא נדירה ורשומה ברשימות אדומות לאומיות, למשל כפגיעה (Vulnerable) בגרמניה. המקורות חלוקים בשאלת האכילות: יש הקוראים לה אכילה אך קשה, אחרים לא למאכל, וניתוח אחד מדווח על מונומתילהידרזין. יש להתייחס אליה כאל לא למאכל.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एस्कस बनाने वाला एक छोटा कवक, जिसका चपटा, चम्मच जैसा पीला सिर पतले, सफेदी लिए डंठल के दोनों ओर नीचे उतरता है और जो शंकुधारी जंगलों की काई और सुइयों की परत में उगता है। सिर हल्के से सुनहरे पीले रंग का होता है, अक्सर लहरदार या झुर्रीदार, और डंठल से स्पष्ट रूप से अलग दिखता है। फलनकाय अकेले, समूहों में या घेरों में उगते हैं। यह दुर्लभ है और यूरोप, एशिया तथा उत्तरी अमेरिका में पाया जाता है।",
+      "cap": "चौड़ाई 1–2.5 सेमी और ऊँचाई 2–3 सेमी। सिर चपटा, पंखे या चम्मच जैसा, अक्सर लहरदार, अनियमित रूप से झुर्रीदार या ऊपर से कटा हुआ होता है और कभी-कभी दो पालियों में बंटा होता है। यह हल्के से सुनहरे पीले रंग का होता है, उम्र के साथ गहरा होता जाता है, चिकना और ताज़ा होने पर नम होता है। दोनों ओर यह डंठल की लंबाई के एक-तिहाई से आधे हिस्से तक नीचे उतरता है और उससे स्पष्ट रूप से अलग होता है।",
+      "hymenium": "चिकना। बीजाणु धारण करने वाली परत सिर के चपटे पक्षों और उसके नीचे उतरते किनारों को ढकती है। इसमें गिल, नलिकाएं या कांटे नहीं होते।",
+      "stipe": "ऊँचाई 2.5–4 सेमी, कभी-कभी अधिक, और मोटाई 0.4–0.8 सेमी। डंठल लगभग समान मोटाई का, चिकना, सफेदी लिए से हल्के क्रीम रंग का होता है और उम्र के साथ खोखला हो जाता है। यह सिर से स्पष्ट रूप से हल्का होता है और काई तथा सुइयों की परत में सफेदी लिए कवकजाल से उगता है।",
+      "flesh": "पतला, हल्का पीला और कुछ रबर जैसा। गंध और स्वाद सौम्य और विशिष्टताहीन हैं।",
+      "sporePrint": "हल्का क्रीम (बफ)। बीजाणु लंबे, सुई जैसे, चिकने, रंगहीन और अक्सर थोड़े मुड़े हुए होते हैं, लगभग 30–75 × 1–3 माइक्रोमीटर। एस्कस लगभग 60–110 × 8–10 माइक्रोमीटर की होती हैं, और धागे जैसे पैराफाइसिस, लगभग 60–130 × 1–4 माइक्रोमीटर, अक्सर मुड़े हुए, हुक जैसे या एस्कस के पार कुंडलित होते हैं।",
+      "habitat": "बिखरा हुआ से गुच्छों में, कभी-कभी बड़े समूहों या घेरों में, शंकुधारी जंगलों में ज़मीन पर काई, सुइयों की परत और ह्यूमस में, खासकर स्प्रूस और चीड़ के नीचे। यूरोप में यह जून से अक्टूबर तक फल देता है, मुख्यतः अगस्त और सितंबर में, और संभवतः मृतोपजीवी है। यूरोप के बड़े हिस्से में यह दुर्लभ है।",
+      "uses": "अखाद्य। यह छोटा है, इसका कोई पाक-मूल्य नहीं है और इसे वहीं छोड़ देना ही सबसे अच्छा है। कुछ स्रोत इसे खाद्य किंतु कठोर बताते हैं। फिर भी, एक विश्लेषण में इसमें लगभग 4 मिलीग्राम/किलोग्राम मोनोमेथिलहाइड्रेजीन बताई गई है, जो एक वाष्पशील यौगिक है, हवा में निकलता है और अधिक मात्रा में कैंसरकारी है; यह उसके लिए बताई गई 2 मिलीग्राम/किलोग्राम की सीमा से अधिक है।",
+      "confusion": "Cudonia circinans (विषैला) का सिर गोल, गांठदार और तकिए जैसा होता है जो डंठल पर नीचे नहीं उतरता, अधिक गहरे गुलाबी-भूरे से बैंगनी-भूरे डंठल पर, जबकि इस कवक का चपटा पीला सिर सफेदी लिए डंठल पर होता है। Leotia lubrica का सिर गोल, जिलेटिन जैसा और चिपचिपा होता है, पीले से जैतूनी-हरे रंग का, समान रंग के डंठल पर। Mitrula paludosa का सिर चिकना, गदा जैसा और चटक नारंगी-पीला होता है, और यह नम स्थानों, दलदलों और उथले पानी में डूबी परत पर उगता है। इन दोनों में से किसी का भी चपटा सिर डंठल के दोनों ओर नीचे नहीं उतरता।",
+      "notes": "संग्रहीत आकार सिर के लिए 1–2.5 सेमी और डंठल के लिए 2.5–4 × 0.4–0.8 सेमी है। कुछ स्रोत 8 सेमी तक ऊँचे फलनकाय बताते हैं। यूरोप में अभिलेख जुलाई और अक्टूबर के बीच केंद्रित हैं, जिनका शिखर अगस्त और सितंबर में है। यह दुर्लभ है और राष्ट्रीय लाल सूचियों में दर्ज है, उदाहरण के लिए जर्मनी में सुभेद्य (Vulnerable) के रूप में। खाद्यता के बारे में स्रोतों में मतभेद है: कुछ इसे खाद्य किंतु कठोर और कुछ अखाद्य बताते हैं, और एक विश्लेषण मोनोमेथिलहाइड्रेजीन बताता है। इसे अखाद्य मानें।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala vrećarica sa spljoštenom, lopatastom žutom glavom koja se spušta uz obje strane vitkog bjelkastog stručka i raste u mahovini i iglicama crnogoričnih šuma. Glava je svijetlo do zlatnožuta, često valovita ili naborana i oštro odvojena od stručka. Plodišta rastu pojedinačno, u skupinama ili u krugovima. Rijetka je i rasprostranjena u Europi, Aziji i Sjevernoj Americi.",
+      "cap": "Širina 1–2,5 cm, visina 2–3 cm. Glava je spljoštena, lepezasta do lopatasta, često valovita, nepravilno naborana ili urezana na vrhu i katkad podijeljena na dva režnja. Svijetlo je do zlatnožuta, s godinama tamnija, gola i vlažna kad je svježa. Na obje strane spušta se uz stručak za trećinu do polovicu njegove duljine i oštro je odvojena od njega.",
+      "hymenium": "Glatko. Plodni sloj prekriva ravne strane glave i njezine spuštene rubove. Nema listića, pora ni bodlji.",
+      "stipe": "Visina 2,5–4 cm, rijetko više, debljina 0,4–0,8 cm. Stručak je više-manje jednake debljine, gol, bjelkast do svijetlokremast i s godinama šupalj. Jasno je svjetliji od glave i izrasta iz bjelkastog micelija u mahovini i iglicama.",
+      "flesh": "Meso je tanko, svijetložućkasto i pomalo elastično. Miris i okus su blagi i neizraženi.",
+      "sporePrint": "Svijetlokremast (žućkastobež). Spore su duge, iglaste, glatke, bezbojne i često blago zakrivljene, otprilike 30–75 × 1–3 µm. Vrećice mjere otprilike 60–110 × 8–10 µm, a nitaste parafize, otprilike 60–130 × 1–4 µm, često se svijaju, kuka ili uvijaju preko vrećica.",
+      "habitat": "Pojedinačno do u šopovima, katkad u velikim skupinama ili krugovima, na tlu u mahovini, iglicama i humusu u crnogoričnim šumama, ponajviše pod smrekama i borovima. U Europi plodi od lipnja do listopada, najviše u kolovozu i rujnu, i vjerojatno je saprotrofna. U velikom dijelu Europe je rijetka.",
+      "uses": "Nejestiva. Mala je, bez kulinarske vrijednosti i najbolje ju je ostaviti na miru. Neki izvori navode da je jestiva, ali žilava. Međutim, jedna analiza navodi oko 4 mg/kg monometilhidrazina, hlapljivog spoja koji se oslobađa u zrak i u većim količinama je kancerogen, što je iznad navedene granice od 2 mg/kg.",
+      "confusion": "Cudonia circinans (otrovna) ima okruglu, kvrgavu, jastučastu glavu koja se ne spušta uz stručak, na tamnijem ružičastosmeđem do ljubičastosmeđem stručku, dok ova gljiva ima spljoštenu žutu glavu na bjelkastom stručku. Leotia lubrica ima okruglu, želatinoznu, sluzavu glavu, žutu do maslinastozelenu, na stručku slične boje. Mitrula paludosa ima glatku, batićastu, jarko narančastožutu glavu i raste na vlažnim mjestima, u močvarama i plitkoj vodi na potopljenom listincu. Nijedna od te dvije nema spljoštenu glavu koja se spušta uz obje strane stručka.",
+      "notes": "Pohranjena veličina je 1–2,5 cm za glavu i 2,5–4 × 0,4–0,8 cm za stručak. Neki izvori navode plodišta visoka do 8 cm. Nalazi u Europi grupiraju se između srpnja i listopada, s vrhuncem u kolovozu i rujnu. Rijetka je i nalazi se na nacionalnim crvenim popisima, na primjer kao osjetljiva (Vulnerable) u Njemačkoj. Izvori se razlikuju u procjeni jestivosti, neki je navode kao jestivu, ali žilavu, drugi kao nejestivu, a jedna analiza navodi monometilhidrazin. Smatrajte je nejestivom.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis tömlősgomba lapos, lapátszerű sárga fejjel, amely a karcsú, fehéres tönk két oldalán lefut, és a tűlevelű erdők mohájában és tűavarjában nő. A fej halvány- vagy aranysárga, gyakran hullámos vagy ráncos, és élesen elkülönül a tönktől. A termőtestek egyesével, csoportosan vagy gyűrűkben nőnek. Ritka, és Európában, Ázsiában és Észak-Amerikában elterjedt.",
+      "cap": "Szélessége 1–2,5 cm, magassága 2–3 cm. A fej lapos, legyező- vagy lapátszerű, gyakran hullámos, szabálytalanul ráncos vagy a tetején bemetszett, olykor két karéjra osztott. Halvány- vagy aranysárga, korral sötétedő, csupasz, frissen nedves. Mindkét oldalon a tönk hosszának egyharmadáig vagy feléig lefut rajta, és élesen elkülönül tőle.",
+      "hymenium": "Sima felület. A spóraképző réteg a fej lapos oldalait és lefutó széleit borítja. Lemezek, csövek és tüskék nincsenek.",
+      "stipe": "Magassága 2,5–4 cm, esetenként több, vastagsága 0,4–0,8 cm. A tönk többé-kevésbé egyenletes vastagságú, csupasz, fehéres vagy halvány krémszínű, korral üregessé válik. Jól láthatóan világosabb a fejnél, és fehéres micéliumból nő ki a mohában és a tűavarban.",
+      "flesh": "Vékony, halványsárgás és kissé gumiszerű. Szaga és íze enyhe, jellegtelen.",
+      "sporePrint": "Halvány krémszínű (drapp). A spórák hosszúak, tűszerűek, simák, színtelenek és gyakran kissé görbültek, körülbelül 30–75 × 1–3 µm. A tömlők körülbelül 60–110 × 8–10 µm méretűek, a fonalas parafízisek, körülbelül 60–130 × 1–4 µm, gyakran görbültek, horgasak vagy a tömlők mellett elkunkorodnak.",
+      "habitat": "Szórtan vagy csoportosan, olykor nagy csoportokban vagy gyűrűkben, a talajon mohában, tűavarban és humuszban, tűlevelű erdőkben, főként lucfenyők és erdeifenyők alatt. Európában júniustól októberig terem, főleg augusztusban és szeptemberben, és valószínűleg szaprotróf. Európa nagy részén ritka.",
+      "uses": "Nem ehető. Kicsi, kulináris értéke nincs, és a legjobb békén hagyni. Egyes források ehetőnek, de keménynek mondják. Egy elemzés azonban körülbelül 4 mg/kg monometil-hidrazint jelez benne, amely illékony vegyület, a levegőbe távozik, és nagyobb mennyiségben rákkeltő; ez meghaladja a rá megadott 2 mg/kg-os határértéket.",
+      "confusion": "A Cudonia circinans (mérgező) feje kerek, göbös, párnaszerű, nem fut le a tönkön, a tönkje sötétebb, rózsás- vagy bíborbarna, ezzel szemben ennek a gombának lapos sárga feje van fehéres tönkön. A Leotia lubrica feje kerek, kocsonyás, nyálkás, sárga vagy olívzöld, hasonló színű tönkön. A Mitrula paludosa feje sima, bunkószerű, élénk narancssárga, és nedves helyeken, lápokban és sekély vízben, elmerült avaron nő. A két faj egyikének sincs lapos feje, amely a tönk két oldalán lefutna.",
+      "notes": "A tárolt méret 1–2,5 cm a fejre és 2,5–4 × 0,4–0,8 cm a tönkre. Egyes források legfeljebb 8 cm magas termőtesteket említenek. Az európai előfordulások júliustól októberig sűrűsödnek, augusztusi és szeptemberi csúcsponttal. Ritka, és nemzeti vörös listákon szerepel, például sebezhetőként (Vulnerable) Németországban. A források eltérően ítélik meg az ehetőségét: egyesek ehetőnek, de keménynek, mások nem ehetőnek mondják, egy elemzés pedig monometil-hidrazint jelez. Nem ehetőként kell kezelni.",
+      "names": [],
+      "sourceUrls": [
+        "https://gombaszaki.hu/wp-content/uploads/2020/02/Gombanevjegyzek_2017.04.26_lm_ml_gsz_nyb.pdf",
+        "https://hu.wikipedia.org/wiki/S%C3%A1rga_lap%C3%A1tgomba",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "sárga lapátgomba"
+    },
+    "id": {
+      "description": "Jamur askomiset kecil dengan kepala kuning pipih berbentuk sendok yang turun di kedua sisi tangkai ramping keputihan, dan tumbuh di lumut dan serasah jarum hutan konifer. Kepalanya berwarna kuning pucat hingga kuning keemasan, sering bergelombang atau berkerut, dan terpisah tajam dari tangkai. Tubuh buahnya tumbuh sendiri-sendiri, berkelompok, atau membentuk cincin. Jamur ini jarang dan tersebar di Eropa, Asia, dan Amerika Utara.",
+      "cap": "Lebar 1–2,5 cm dan tinggi 2–3 cm. Kepalanya pipih, berbentuk kipas hingga sendok, sering bergelombang, berkerut tidak beraturan atau bertakik di bagian atas, dan kadang terbagi menjadi dua cuping. Warnanya kuning pucat hingga kuning keemasan, makin pekat seiring umur, gundul, dan lembap saat segar. Di kedua sisi, kepala turun di sepanjang sepertiga hingga setengah panjang tangkai dan terpisah tajam dari tangkai.",
+      "hymenium": "Halus. Lapisan pembawa spora menutupi sisi-sisi pipih kepala dan tepinya yang menurun. Tidak ada lamela, pori, atau duri.",
+      "stipe": "Tinggi 2,5–4 cm, kadang lebih, dan tebal 0,4–0,8 cm. Tangkai kurang lebih sama tebal, gundul, keputihan hingga krem pucat, dan menjadi berongga seiring umur. Warnanya jelas lebih terang daripada kepala, dan tumbuh dari miselium keputihan di lumut dan serasah jarum.",
+      "flesh": "Tipis, kuning pucat, dan agak seperti karet. Bau dan rasanya lembut dan tidak khas.",
+      "sporePrint": "Krem pucat (buff). Sporanya panjang seperti jarum, halus, tak berwarna, dan sering sedikit melengkung, sekitar 30–75 × 1–3 µm. Askus berukuran sekitar 60–110 × 8–10 µm, dan parafisis berbentuk benang, sekitar 60–130 × 1–4 µm, sering melengkung, membengkok seperti kait, atau menggulung melewati askus.",
+      "habitat": "Tersebar hingga berkelompok, kadang dalam kelompok besar atau cincin, di tanah pada lumut, serasah jarum, dan humus di hutan konifer, terutama di bawah spruce dan pinus. Di Eropa jamur ini berbuah dari Juni hingga Oktober, terutama pada Agustus dan September, dan kemungkinan saprotrof. Jamur ini jarang di sebagian besar Eropa.",
+      "uses": "Tidak dapat dimakan. Jamur ini kecil, tidak bernilai kuliner, dan sebaiknya dibiarkan saja. Beberapa sumber menyebutnya dapat dimakan tetapi alot. Namun, satu analisis melaporkan sekitar 4 mg/kg monometilhidrazina, senyawa mudah menguap yang dilepaskan ke udara dan bersifat karsinogenik dalam jumlah lebih besar; angka ini melampaui batas 2 mg/kg yang disebutkan untuknya.",
+      "confusion": "Cudonia circinans (beracun) memiliki kepala bulat, berbenjol seperti bantal yang tidak turun di sepanjang tangkai, di atas tangkai yang lebih gelap, cokelat kemerahan muda hingga cokelat keunguan, sedangkan jamur ini memiliki kepala kuning pipih di atas tangkai keputihan. Leotia lubrica memiliki kepala bulat, seperti gelatin, dan berlendir, kuning hingga hijau zaitun, di atas tangkai berwarna serupa. Mitrula paludosa memiliki kepala halus berbentuk gada, kuning jingga cerah, dan tumbuh di tempat lembap, rawa, dan air dangkal pada serasah yang terendam. Tidak satu pun dari keduanya memiliki kepala pipih yang turun di kedua sisi tangkai.",
+      "notes": "Ukuran yang tersimpan adalah 1–2,5 cm untuk kepala dan 2,5–4 × 0,4–0,8 cm untuk tangkai. Beberapa sumber menyebut tubuh buah setinggi hingga 8 cm. Catatan di Eropa terkonsentrasi antara Juli dan Oktober, dengan puncak pada Agustus dan September. Jamur ini jarang dan tercantum dalam daftar merah nasional, misalnya sebagai rentan (Vulnerable) di Jerman. Sumber berbeda pendapat tentang apakah jamur ini dapat dimakan: sebagian menyebutnya dapat dimakan tetapi alot, sebagian lain tidak dapat dimakan, dan satu analisis melaporkan monometilhidrazina. Perlakukan sebagai tidak dapat dimakan.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un piccolo ascomicete con una testa gialla appiattita, a forma di spatola, che scende su entrambi i lati di un gambo sottile e biancastro, e che cresce nel muschio e nella lettiera di aghi dei boschi di conifere. La testa è giallo pallido o dorato, spesso ondulata o rugosa, e nettamente distinta dal gambo. I corpi fruttiferi crescono isolati, in gruppi o in cerchi. È raro e diffuso in Europa, Asia e Nord America.",
+      "cap": "Largo 1–2,5 cm e alto 2–3 cm. La testa è appiattita, a ventaglio o a spatola, spesso ondulata, irregolarmente rugosa o incisa all'apice, e talvolta divisa in due lobi. È giallo pallido o dorata, più intensa con l'età, glabra e umida quando è fresca. Su entrambi i lati scende lungo il gambo per un terzo fino a metà della sua lunghezza ed è nettamente distinta da esso.",
+      "hymenium": "Liscio. Lo strato portatore delle spore ricopre le facce appiattite della testa e i suoi margini decorrenti. Mancano lamelle, pori e aculei.",
+      "stipe": "Alto 2,5–4 cm, talvolta di più, e spesso 0,4–0,8 cm. Il gambo è più o meno uguale, glabro, biancastro o crema pallido, e con l'età diventa cavo. È nettamente più chiaro della testa e nasce da un micelio biancastro nel muschio e nella lettiera di aghi.",
+      "flesh": "Sottile, giallastra pallida e un po' gommosa. L'odore e il sapore sono lievi e poco caratteristici.",
+      "sporePrint": "Crema pallido (camoscio). Le spore sono lunghe e aghiformi, lisce, incolori e spesso lievemente curve, di circa 30–75 × 1–3 µm. Gli aschi misurano circa 60–110 × 8–10 µm, e le parafisi filiformi, di circa 60–130 × 1–4 µm, sono spesso curve, uncinate o arrotolate oltre gli aschi.",
+      "habitat": "Sparso o cespitoso, talvolta in grandi gruppi o in cerchi, sul terreno nel muschio, nella lettiera di aghi e nell'humus dei boschi di conifere, soprattutto sotto abeti rossi e pini. In Europa fruttifica da giugno a ottobre, soprattutto in agosto e settembre, ed è probabilmente saprotrofo. È raro in gran parte dell'Europa.",
+      "uses": "Non commestibile. È piccolo, privo di valore culinario ed è meglio lasciarlo dov'è. Alcune fonti lo indicano come commestibile ma coriaceo. Tuttavia, un'analisi segnala circa 4 mg/kg di monometilidrazina, un composto volatile che si libera nell'aria e che in quantità maggiori è cancerogeno, il che supera il limite di 2 mg/kg citato per essa.",
+      "confusion": "Cudonia circinans (velenosa) ha una testa rotonda, bitorzoluta, a forma di cuscinetto, che non scende lungo il gambo, su un gambo più scuro, bruno rosato o bruno purpureo, mentre questo fungo ha una testa gialla appiattita su un gambo biancastro. Leotia lubrica ha una testa rotonda, gelatinosa e viscida, da gialla a verde oliva, su un gambo di colore simile. Mitrula paludosa ha una testa liscia, a forma di clava, di un giallo arancio vivo, e cresce in luoghi umidi, torbiere e acque poco profonde su lettiera sommersa. Nessuna delle due ha una testa appiattita che scende su entrambi i lati del gambo.",
+      "notes": "La dimensione registrata è di 1–2,5 cm per la testa e di 2,5–4 × 0,4–0,8 cm per il gambo. Alcune fonti indicano corpi fruttiferi alti fino a 8 cm. I ritrovamenti in Europa si concentrano tra luglio e ottobre, con un picco in agosto e settembre. È raro e figura nelle liste rosse nazionali, per esempio come vulnerabile (Vulnerable) in Germania. Le fonti divergono sulla commestibilità: alcune lo indicano come commestibile ma coriaceo, altre come non commestibile, e un'analisi segnala la monometilidrazina. Va trattato come non commestibile.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "平らでへら状の黄色い頭部が、細い白っぽい柄の両側に沿って下まで延びる小型の子嚢菌で、針葉樹林のコケや落ち葉の中に生えます。頭部は淡黄色から金黄色で、しばしば波打つかしわがあり、柄とはっきり区別できます。子実体は単生するか群生し、ときに輪をつくります。稀で、ヨーロッパ、アジア、北アメリカに分布します。",
+      "cap": "幅1–2.5 cm、高さ2–3 cmです。頭部は平らで、扇形からへら形で、しばしば波打ち、不規則にしわが寄るか先端に切れ込みがあり、ときに2つの裂片に分かれます。淡黄色から金黄色で、老成すると色が濃くなり、無毛で、新鮮なときは湿っています。両側で柄の長さの3分の1から半分ほどまで柄に沿って下り、柄とはっきり区別されます。",
+      "hymenium": "平滑。胞子をつくる層は頭部の平らな両面と下に延びる縁を覆います。ひだ、管孔、針はありません。",
+      "stipe": "高さ2.5–4 cm、ときにそれ以上で、太さ0.4–0.8 cmです。柄はほぼ同じ太さで、無毛、白っぽい色から淡いクリーム色で、老成すると中空になります。頭部よりはっきり淡い色で、コケや落ち葉の中の白っぽい菌糸から生じます。",
+      "flesh": "薄く、淡い黄色で、やや弾力があります。においと味は穏やかで、特徴はありません。",
+      "sporePrint": "淡いクリーム色（淡黄褐色）。胞子は長い針状で、平滑、無色、しばしばわずかに湾曲し、約30–75 × 1–3 µmです。子嚢は約60–110 × 8–10 µmで、糸状の側糸は約60–130 × 1–4 µmで、しばしば曲がるか鉤状になるか、子嚢を越えて巻きます。",
+      "habitat": "散在するか群生し、ときに大きな群れや輪をつくり、針葉樹林の地上のコケ、落ち葉、腐植の中に生え、特にトウヒやマツの下に見られます。ヨーロッパでは6月から10月に発生し、主に8月と9月で、おそらく腐生性です。ヨーロッパの多くの地域では稀です。",
+      "uses": "不食。小型で料理上の価値はなく、そのままにしておくのが最善です。食用だが硬いとする資料もあります。しかし、ある分析では約4 mg/kgのモノメチルヒドラジンが報告されており、これは空気中に放出される揮発性の化合物で、多量では発がん性があり、その値はこれについて示される2 mg/kgの上限を超えています。",
+      "confusion": "Cudonia circinans（有毒）は、柄に沿って下りない丸くこぶ状でクッションのような頭部をもち、より濃いピンクがかった褐色から紫褐色の柄に載りますが、本種は白っぽい柄の上に平らな黄色い頭部をもちます。Leotia lubrica は、丸くゼラチン質でぬめりのある黄色からオリーブ緑色の頭部をもち、似た色の柄に載ります。Mitrula paludosa は、平滑で棍棒状の鮮やかな橙黄色の頭部をもち、湿った場所、湿地、浅い水中の沈んだ落ち葉の上に生えます。この2種はどちらも、柄の両側に沿って下る平らな頭部をもちません。",
+      "notes": "保存されている大きさは、頭部が1–2.5 cm、柄が2.5–4 × 0.4–0.8 cmです。資料の一部は、高さ8 cmまでの子実体を挙げています。ヨーロッパでの記録は7月から10月に集中し、8月と9月にピークがあります。稀であり、国の絶滅危惧種リストに載っており、たとえばドイツでは危急種（Vulnerable）とされています。食用になるかどうかは資料によって異なり、食用だが硬いとするものもあれば、不食とするものもあり、ある分析ではモノメチルヒドラジンが報告されています。不食として扱ってください。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.mycology-jp.org/html/checklist_wlist.html",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "ヘラタケ"
+    },
+    "ko": {
+      "description": "가늘고 희끄무레한 대의 양옆으로 내려가는 납작한 주걱 모양의 노란 머리를 가진 작은 자낭균으로, 침엽수림의 이끼와 솔잎층에서 자랍니다. 머리는 연한 노란색에서 금황색이며 흔히 물결 모양이거나 주름져 있고 대와 뚜렷이 구분됩니다. 자실체는 하나씩, 무리 지어 또는 고리 모양으로 납니다. 드물며 유럽, 아시아, 북아메리카에 분포합니다.",
+      "cap": "너비 1–2.5 cm, 높이 2–3 cm입니다. 머리는 납작하고 부채꼴에서 주걱 모양이며, 흔히 물결 모양이고 불규칙하게 주름지거나 꼭대기가 갈라져 있고 때로는 두 갈래로 나뉩니다. 연한 노란색에서 금황색이며 나이가 들수록 짙어지고, 털이 없으며 신선할 때는 촉촉합니다. 양쪽에서 대 길이의 3분의 1에서 절반까지 대를 따라 내려가며 대와 뚜렷이 구분됩니다.",
+      "hymenium": "매끄러움. 포자를 만드는 층이 머리의 납작한 양면과 아래로 내려가는 가장자리를 덮습니다. 주름살, 관공, 가시는 없습니다.",
+      "stipe": "높이 2.5–4 cm이고 때로는 더 길며, 굵기는 0.4–0.8 cm입니다. 대는 굵기가 거의 일정하고 털이 없으며 희끄무레한 색에서 연한 크림색이고 나이가 들면 속이 빕니다. 머리보다 뚜렷이 밝으며 이끼와 솔잎층 속의 희끄무레한 균사에서 올라옵니다.",
+      "flesh": "얇고 연한 노란색이며 다소 고무 같습니다. 냄새와 맛은 순하고 특징이 없습니다.",
+      "sporePrint": "연한 크림색(황갈색 기운). 포자는 길고 바늘 모양이며 매끈하고 무색이고 종종 약간 굽었으며 약 30–75 × 1–3 µm입니다. 자낭은 약 60–110 × 8–10 µm이고, 실 모양의 측사는 약 60–130 × 1–4 µm이며 흔히 굽거나 갈고리 모양이거나 자낭 너머로 말립니다.",
+      "habitat": "흩어져 나거나 무리 지어 나며, 때로는 큰 무리나 고리를 이루고, 침엽수림의 땅 위 이끼, 솔잎층, 부식토 속에서 자라며 특히 가문비나무와 소나무 아래에서 자랍니다. 유럽에서는 6월부터 10월까지 발생하며 주로 8월과 9월이고, 아마도 부생성입니다. 유럽의 넓은 지역에서 드뭅니다.",
+      "uses": "식용 부적합. 작고 요리 가치가 없으며 그대로 두는 것이 가장 좋습니다. 식용이지만 질기다고 하는 자료도 있습니다. 그러나 한 분석에서는 약 4 mg/kg의 모노메틸하이드라진이 보고되었는데, 이는 공기 중으로 방출되는 휘발성 화합물이며 많은 양에서는 발암성이고, 이 값은 그에 대해 제시된 2 mg/kg 한도를 넘습니다.",
+      "confusion": "Cudonia circinans(독성)는 대를 따라 내려가지 않는 둥글고 울퉁불퉁한 쿠션 모양의 머리를 가지며 더 어두운 분홍빛 갈색에서 자갈색 대 위에 놓이지만, 이 버섯은 희끄무레한 대 위에 납작한 노란 머리를 가집니다. Leotia lubrica는 둥글고 젤라틴질이며 끈적한 노란색에서 올리브녹색의 머리를 가지고 비슷한 색의 대 위에 놓입니다. Mitrula paludosa는 매끄럽고 곤봉 모양인 선명한 주황빛 노란색 머리를 가지며 습한 곳, 습지, 얕은 물속의 가라앉은 낙엽층에서 자랍니다. 이 두 종 모두 대의 양옆으로 내려가는 납작한 머리를 가지지 않습니다.",
+      "notes": "저장된 크기는 머리가 1–2.5 cm, 대가 2.5–4 × 0.4–0.8 cm입니다. 일부 자료는 높이 8 cm까지의 자실체를 언급합니다. 유럽의 기록은 7월에서 10월 사이에 집중되며 8월과 9월에 정점을 이룹니다. 드물며 국가 적색 목록에 올라 있는데, 예를 들어 독일에서는 취약종(Vulnerable)입니다. 식용 여부는 자료마다 다르며, 식용이지만 질기다고 하는 곳도 있고 식용 부적합이라고 하는 곳도 있으며, 한 분석은 모노메틸하이드라진을 보고합니다. 식용 부적합으로 취급하십시오.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas askomicetas su plokščia, mentelės formos geltona galvute, kuri leidžiasi abiejose plono balsvo kotelio pusėse ir auga spygliuočių miškų samanose ir spyglių paklotėje. Galvutė šviesiai ar auksiškai geltona, dažnai banguota arba raukšlėta ir aštriai atsiribojusi nuo kotelio. Vaisiakūniai auga pavieniui, grupėmis arba ratais. Rūšis reta ir paplitusi Europoje, Azijoje ir Šiaurės Amerikoje.",
+      "cap": "Plotis 1–2,5 cm, aukštis 2–3 cm. Galvutė plokščia, vėduoklės ar mentelės formos, dažnai banguota, netaisyklingai raukšlėta ar viršūnėje įpjauta, kartais padalyta į dvi skilteles. Ji šviesiai ar auksiškai geltona, su amžiumi sodresnė, plika ir šviežia drėgna. Abiejose pusėse ji leidžiasi kotu trečdalį iki pusės jo ilgio ir aštriai atsiriboja nuo kotelio.",
+      "hymenium": "Lygus paviršius. Sporas nešantis sluoksnis dengia plokščias galvutės puses ir jos nusileidžiančius kraštus. Lakštelių, vamzdelių ar dygliukų nėra.",
+      "stipe": "Aukštis 2,5–4 cm, kartais daugiau, storis 0,4–0,8 cm. Kotas daugmaž vienodo storio, plikas, balsvas iki šviesiai kreminio ir su amžiumi tuštėja. Jis aiškiai šviesesnis už galvutę ir kyla iš balsvos grybienos samanose ir spyglių paklotėje.",
+      "flesh": "Plona, šviesiai gelsva ir šiek tiek guminė. Kvapas ir skonis švelnūs, nebūdingi.",
+      "sporePrint": "Šviesiai kreminis (gelsvai pilkšvas). Sporos ilgos, adatos formos, lygios, bespalvės ir dažnai šiek tiek išlinkusios, apie 30–75 × 1–3 µm. Askai (sakeliai) yra apie 60–110 × 8–10 µm dydžio, o siūliškos parafizės, apie 60–130 × 1–4 µm, dažnai išlinkusios, kabliukais užlinkusios arba apsisukusios aplink askus.",
+      "habitat": "Pavieniui ar kekėmis, kartais didelėmis grupėmis ar ratais, ant žemės samanose, spyglių paklotėje ir humuse spygliuočių miškuose, ypač po eglėmis ir pušimis. Europoje vaisius veda nuo birželio iki spalio, daugiausia rugpjūtį ir rugsėjį, ir tikriausiai yra saprotrofinis. Didelėje Europos dalyje jis retas.",
+      "uses": "Nevalgomas. Jis mažas, be kulinarinės vertės ir geriausia jį palikti ramybėje. Kai kurie šaltiniai jį vadina valgomu, bet kietu. Tačiau viena analizė nurodo apie 4 mg/kg monometilhidrazino, lakaus junginio, kuris išsiskiria į orą ir didesniais kiekiais yra kancerogeninis, o tai viršija jam nurodytą 2 mg/kg ribą.",
+      "confusion": "Cudonia circinans (nuodinga) turi apvalią, gumbuotą, pagalvės formos galvutę, kuri nesileidžia kotu, ant tamsesnio rausvai iki purpuriškai rudo kotelio, o šis grybas turi plokščią geltoną galvutę ant balsvo kotelio. Leotia lubrica turi apvalią, drebučių konsistencijos, gleivėtą galvutę, geltoną iki alyvuogių žalios, ant panašios spalvos kotelio. Mitrula paludosa turi lygią, kuokos formos, ryškiai oranžiškai geltoną galvutę ir auga drėgnose vietose, pelkėse ir seklesniame vandenyje ant panirusios paklotės. Nė viena iš šių dviejų neturi plokščios galvutės, kuri leistųsi abiejose kotelio pusėse.",
+      "notes": "Išsaugotas dydis yra 1–2,5 cm galvutės ir 2,5–4 × 0,4–0,8 cm kotelio. Kai kurie šaltiniai nurodo iki 8 cm aukščio vaisiakūnius. Radimvietės Europoje telkiasi tarp liepos ir spalio, daugiausia rugpjūtį ir rugsėjį. Jis retas ir įrašytas į nacionalinius raudonuosius sąrašus, pavyzdžiui, kaip pažeidžiamas (Vulnerable) Vokietijoje. Šaltiniai skirtingai vertina valgomumą: vieni jį vadina valgomu, bet kietu, kiti nevalgomu, o viena analizė nurodo monometilhidraziną. Laikykite jį nevalgomu.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "geltonoji skiauterytė"
+    },
+    "lv": {
+      "description": "Maza askomicēte ar plakanu, lāpstveida dzeltenu galviņu, kas stiepjas lejup abās tievā, bālganā kātiņa pusēs un aug skujkoku mežu sūnās un skuju kritalās. Galviņa ir gaiši līdz zeltaini dzeltena, bieži viļņaina vai krokota un asi atdalīta no kātiņa. Augļķermeņi aug atsevišķi, grupās vai lokos. Tā ir reta un izplatīta Eiropā, Āzijā un Ziemeļamerikā.",
+      "cap": "Platums 1–2,5 cm, augstums 2–3 cm. Galviņa ir plakana, vēdekļa vai lāpstas formas, bieži viļņaina, nevienmērīgi krokota vai augšgalā iegriezta un dažkārt sadalīta divās daivās. Tā ir gaiši līdz zeltaini dzeltena, ar vecumu intensīvāka, kaila un svaigā stāvoklī mitra. Abās pusēs tā stiepjas lejup pa kātiņu par trešdaļu līdz pusei no tā garuma un ir asi atdalīta no kātiņa.",
+      "hymenium": "Gluda virsma. Sporas nesošais slānis klāj galviņas plakanās malas un tās lejup stiepjošās ārmalas. Plātņu, cauruļu un dzeloņu nav.",
+      "stipe": "Augstums 2,5–4 cm, dažkārt vairāk, biezums 0,4–0,8 cm. Kātiņš ir aptuveni vienāda biezuma, kails, bālgans līdz gaiši krēmkrāsas un ar vecumu kļūst dobs. Tas ir skaidri gaišāks par galviņu un aug no bālgana micēlija sūnās un skuju kritalās.",
+      "flesh": "Plāns, gaiši dzeltenīgs un nedaudz gumijots. Smarža un garša ir maiga un neizteiksmīga.",
+      "sporePrint": "Gaiši krēmkrāsas (bēšs). Sporas ir garas, adatveida, gludas, bezkrāsainas un bieži nedaudz izliektas, apmēram 30–75 × 1–3 µm. Somiņas (aski) mēra apmēram 60–110 × 8–10 µm, un pavedienveida parafīzes, apmēram 60–130 × 1–4 µm, bieži ir izliektas, āķveidīgas vai aptinušās ap somiņām.",
+      "habitat": "Izklaidus līdz pušķos, dažkārt lielās grupās vai lokos, uz zemes sūnās, skuju kritalās un trūdvielās skujkoku mežos, īpaši zem eglēm un priedēm. Eiropā augļķermeņus veido no jūnija līdz oktobrim, galvenokārt augustā un septembrī, un tā, iespējams, ir saprotrofa. Lielā Eiropas daļā tā ir reta.",
+      "uses": "Neēdama. Tā ir maza, bez kulinārās vērtības, un vislabāk to atstāt mierā. Daži avoti to min kā ēdamu, bet cietu. Tomēr vienā analīzē norādīts apmēram 4 mg/kg monometilhidrazīna, gaistoša savienojuma, kas izdalās gaisā un lielākos daudzumos ir kancerogēns, un tas pārsniedz tam minēto 2 mg/kg robežu.",
+      "confusion": "Cudonia circinans (indīga) ir apaļa, bumbuļaina, spilvenveida galviņa, kas nestiepjas lejup pa kātiņu, uz tumšāka rožaini līdz purpurbrūna kātiņa, bet šai sēnei ir plakana dzeltena galviņa uz bālgana kātiņa. Leotia lubrica ir apaļa, želejveida, gļotaina galviņa, dzeltena līdz olīvzaļa, uz līdzīgas krāsas kātiņa. Mitrula paludosa ir gluda, runga formas, spilgti oranždzeltena galviņa, un tā aug mitrās vietās, purvos un seklā ūdenī uz nogrimušām kritalām. Nevienai no šīm divām nav plakanas galviņas, kas stieptos lejup abās kātiņa pusēs.",
+      "notes": "Saglabātais izmērs ir 1–2,5 cm galviņai un 2,5–4 × 0,4–0,8 cm kātiņam. Daži avoti min augļķermeņus līdz 8 cm augstumā. Atradumi Eiropā koncentrējas starp jūliju un oktobri ar kulmināciju augustā un septembrī. Tā ir reta un iekļauta nacionālajos sarkanajos sarakstos, piemēram, kā neaizsargāta (Vulnerable) Vācijā. Avoti atšķiras par ēdamību: daži to dēvē par ēdamu, bet cietu, citi par neēdamu, un viena analīze min monometilhidrazīnu. Uzskatiet to par neēdamu.",
+      "names": [],
+      "sourceUrls": [
+        "https://tezaurs.lv/l%C4%81psten%C4%ABte",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "vāles lāpstenīte"
+    },
+    "nl": {
+      "description": "Een kleine zakjeszwam met een vlak, spatelvormig geel kopje dat aan beide zijden langs de slanke, witachtige steel omlaag loopt en groeit in mos en naaldstrooisel van naaldbossen. Het kopje is lichtgeel tot goudgeel, vaak golvend of gerimpeld en scherp van de steel afgezet. De vruchtlichamen groeien solitair, in groepen of in kringen. De soort is zeldzaam en komt voor in Europa, Azië en Noord-Amerika.",
+      "cap": "1–2,5 cm breed en 2–3 cm hoog. Het kopje is vlak, waaier- tot spatelvormig, vaak golvend, onregelmatig gerimpeld of aan de top ingekerfd en soms in twee lobben gedeeld. Het is lichtgeel tot goudgeel, met de leeftijd dieper van kleur, kaal en vers vochtig. Aan beide zijden loopt het over een derde tot de helft van de steellengte langs de steel omlaag en het is scherp van de steel afgezet.",
+      "hymenium": "Glad oppervlak. De sporendragende laag bedekt de vlakke zijden van het kopje en de aflopende randen. Er zijn geen plaatjes, poriën of stekels.",
+      "stipe": "2,5–4 cm hoog, soms langer, en 0,4–0,8 cm dik. De steel is min of meer even dik, kaal, witachtig tot lichtcrème en wordt met de leeftijd hol. Hij is duidelijk lichter dan het kopje en komt voort uit witachtig mycelium in mos en naaldstrooisel.",
+      "flesh": "Dun, lichtgeelachtig en enigszins rubberachtig. Geur en smaak zijn mild en niet opvallend.",
+      "sporePrint": "Lichtcrème (buff). De sporen zijn lang en naaldvormig, glad, kleurloos en vaak licht gebogen, ongeveer 30–75 × 1–3 µm. De zakjes (asci) meten ongeveer 60–110 × 8–10 µm, en de draadvormige parafysen, ongeveer 60–130 × 1–4 µm, zijn vaak gebogen, haakvormig of om de zakjes heen gekruld.",
+      "habitat": "Verspreid tot bundelsgewijs, soms in grote groepen of kringen, op de grond in mos, naaldstrooisel en humus in naaldbossen, vooral onder sparren en dennen. In Europa draagt de soort vruchten van juni tot oktober, vooral in augustus en september, en is waarschijnlijk saprotroof. In een groot deel van Europa is ze zeldzaam.",
+      "uses": "Niet eetbaar. De soort is klein, zonder culinaire waarde en laat men het best met rust. Sommige bronnen noemen haar eetbaar, maar taai. Een analyse meldt echter ongeveer 4 mg/kg monomethylhydrazine, een vluchtige stof die in de lucht vrijkomt en in grotere hoeveelheden kankerverwekkend is; dat ligt boven de daarvoor genoemde limiet van 2 mg/kg.",
+      "confusion": "Cudonia circinans (giftig) heeft een rond, knobbelig, kussenvormig kopje dat niet langs de steel omlaag loopt, op een donkerdere roze- tot purperbruine steel, terwijl deze soort een vlak geel kopje op een witachtige steel heeft. Leotia lubrica heeft een rond, geleiachtig, slijmerig kopje, geel tot olijfgroen, op een steel van vergelijkbare kleur. Mitrula paludosa heeft een glad, knotsvormig, helder oranjegeel kopje en groeit op natte plaatsen, in veengebieden en ondiep water op ondergedoken strooisel. Geen van beide heeft een vlak kopje dat aan beide zijden langs de steel omlaag loopt.",
+      "notes": "De opgeslagen grootte is 1–2,5 cm voor het kopje en 2,5–4 × 0,4–0,8 cm voor de steel. Sommige bronnen noemen vruchtlichamen tot 8 cm hoog. Waarnemingen in Europa concentreren zich tussen juli en oktober, met een piek in augustus en september. De soort is zeldzaam en staat op nationale rode lijsten, bijvoorbeeld als kwetsbaar (Vulnerable) in Duitsland. Bronnen verschillen over de eetbaarheid: sommige noemen haar eetbaar, maar taai, andere niet eetbaar, en een analyse meldt monomethylhydrazine. Beschouw haar als niet eetbaar.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "spatelzwam"
+    },
+    "no": {
+      "description": "En liten sekksporesopp med et flatt, spatelformet gult hode som løper ned langs begge sider av den slanke, hvitaktige stilken, og som vokser i mose og barnåler i barskog. Hodet er lyst til gyllengult, ofte bølget eller rynket og skarpt avgrenset fra stilken. Fruktlegemene vokser enkeltvis, i grupper eller i ringer. Arten er sjelden og utbredt i Europa, Asia og Nord-Amerika.",
+      "cap": "1–2,5 cm bredt og 2–3 cm høyt. Hodet er flatt, vifte- til spatelformet, ofte bølget, uregelmessig rynket eller innskåret i toppen og noen ganger delt i to fliker. Det er lyst til gyllengult, dypere med alderen, nakent og fuktig når det er ferskt. På begge sider løper det ned langs stilken over en tredjedel til halvparten av dens lengde og er skarpt avgrenset fra den.",
+      "hymenium": "Glatt overflate. Det sporebærende laget dekker hodets flate sider og dets nedløpende kanter. Det finnes verken skiver, porer eller pigger.",
+      "stipe": "2,5–4 cm høy, av og til lengre, og 0,4–0,8 cm tykk. Stilken er mer eller mindre jevntykk, naken, hvitaktig til lys kremfarget og blir hul med alderen. Den er tydelig lysere enn hodet og vokser opp fra hvitaktig mycel i mose og barnåler.",
+      "flesh": "Tynt, lyst gulaktig og noe gummiaktig. Lukt og smak er milde og lite karakteristiske.",
+      "sporePrint": "Lys kremfarget (buff). Sporene er lange og nålformede, glatte, fargeløse og ofte svakt bøyde, omtrent 30–75 × 1–3 µm. Sporesekkene (asci) måler omtrent 60–110 × 8–10 µm, og de trådformede parafysene, omtrent 60–130 × 1–4 µm, er ofte bøyde, krokete eller krøllet forbi sporesekkene.",
+      "habitat": "Spredt til tuftevis, noen ganger i store grupper eller ringer, på bakken i mose, barnåler og humus i barskog, særlig under gran og furu. I Europa danner den fruktlegemer fra juni til oktober, mest i august og september, og er sannsynligvis saprotrof. I store deler av Europa er den sjelden.",
+      "uses": "Ikke matsopp. Den er liten, uten kulinarisk verdi og bør helst få stå. Noen kilder kaller den spiselig, men seig. En analyse oppgir imidlertid omtrent 4 mg/kg monometylhydrazin, et flyktig stoff som avgis til luften og i større mengder er kreftfremkallende; det ligger over grensen på 2 mg/kg som er oppgitt for det.",
+      "confusion": "Cudonia circinans (giftig) har et rundt, knudrete, putelignende hode som ikke løper ned langs stilken, på en mørkere rosa- til purpurbrun stilk, mens denne soppen har et flatt gult hode på en hvitaktig stilk. Leotia lubrica har et rundt, geléaktig, slimete hode, gult til olivengrønt, på en stilk med lignende farge. Mitrula paludosa har et glatt, kølleformet, klart oransjegult hode og vokser på fuktige steder, i myrer og grunt vann på nedsunket strø. Ingen av de to har et flatt hode som løper ned langs begge sider av stilken.",
+      "notes": "Den lagrede størrelsen er 1–2,5 cm for hodet og 2,5–4 × 0,4–0,8 cm for stilken. Noen kilder oppgir fruktlegemer opptil 8 cm høye. Funn i Europa samler seg mellom juli og oktober, med en topp i august og september. Den er sjelden og står på nasjonale rødlister, for eksempel som sårbar (Vulnerable) i Tyskland. Kildene er uenige om spiseligheten: noen kaller den spiselig, men seig, andre uspiselig, og en analyse oppgir monometylhydrazin. Betrakt den som uspiselig.",
+      "names": [],
+      "sourceUrls": [
+        "https://artsdatabanken.no/arter/takson/43223",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "gul spademorkel"
+    },
+    "pl": {
+      "description": "Mały workowiec ze spłaszczoną, łopatkowatą żółtą główką, która zbiega po obu stronach smukłego białawego trzonu i rośnie w mchu i igliwiu lasów iglastych. Główka jest jasno- do złocistożółta, często falista lub pomarszczona i wyraźnie odgraniczona od trzonu. Owocniki rosną pojedynczo, w grupach lub w kręgach. Gatunek jest rzadki i rozpowszechniony w Europie, Azji i Ameryce Północnej.",
+      "cap": "Szerokość 1–2,5 cm, wysokość 2–3 cm. Kapelusz (główka) jest spłaszczony, wachlarzowaty do łopatkowatego, często falisty, nieregularnie pomarszczony lub wcięty na szczycie, czasem podzielony na dwa płaty. Jest jasno- do złocistożółty, z wiekiem ciemniejący, nagi i wilgotny w stanie świeżym. Po obu stronach zbiega po trzonie na jedną trzecią do połowy jego długości i jest wyraźnie od niego odgraniczony.",
+      "hymenium": "Gładka powierzchnia. Warstwa zarodnikonośna pokrywa płaskie boki główki i jej zbiegające brzegi. Brak blaszek, rurek i kolców.",
+      "stipe": "Wysokość 2,5–4 cm, rzadko więcej, grubość 0,4–0,8 cm. Trzon jest mniej więcej równogruby, nagi, białawy do jasnokremowego i z wiekiem pusty. Jest wyraźnie jaśniejszy niż główka i wyrasta z białawej grzybni w mchu i igliwiu.",
+      "flesh": "Miąższ cienki, jasnożółtawy i nieco sprężysty. Zapach i smak łagodne, niecharakterystyczne.",
+      "sporePrint": "Jasnokremowy (płowy). Zarodniki są długie, szpilkowate, gładkie, bezbarwne i często lekko wygięte, około 30–75 × 1–3 µm. Worki mają około 60–110 × 8–10 µm, a nitkowate parafizy, około 60–130 × 1–4 µm, często zakrzywiają się, zahaczają lub zwijają ponad workami.",
+      "habitat": "Rozproszony do skupionego, czasem w dużych grupach lub kręgach, na ziemi w mchu, igliwiu i próchnicy w lasach iglastych, głównie pod świerkami i sosnami. W Europie owocnikuje od czerwca do października, głównie w sierpniu i wrześniu, i jest prawdopodobnie saprotroficzny. W dużej części Europy jest rzadki.",
+      "uses": "Niejadalna. Jest mała, bez wartości kulinarnej i najlepiej zostawić ją w spokoju. Niektóre źródła uznają ją za jadalną, ale twardą. Jedna analiza podaje jednak około 4 mg/kg monometylohydrazyny, lotnego związku, który uwalnia się do powietrza i w większych ilościach jest rakotwórczy, co przekracza podawany limit 2 mg/kg.",
+      "confusion": "Cudonia circinans (trująca) ma okrągłą, guzowatą, poduszkowatą główkę, która nie zbiega po trzonie, na ciemniejszym różowawo- do purpurowobrązowego trzonie, podczas gdy ten grzyb ma spłaszczoną żółtą główkę na białawym trzonie. Leotia lubrica ma okrągłą, galaretowatą, śliską główkę żółtą do oliwkowozielonej na trzonie o podobnej barwie. Mitrula paludosa ma gładką, maczugowatą, jaskrawopomarańczowożółtą główkę i rośnie w miejscach wilgotnych, na torfowiskach i w płytkiej wodzie na zanurzonej ściółce. Żaden z tych dwóch gatunków nie ma spłaszczonej główki zbiegającej po obu stronach trzonu.",
+      "notes": "Zapisana wielkość to 1–2,5 cm dla główki i 2,5–4 × 0,4–0,8 cm dla trzonu. Niektóre źródła podają owocniki do 8 cm wysokości. Stwierdzenia w Europie skupiają się między lipcem a październikiem, ze szczytem w sierpniu i wrześniu. Gatunek jest rzadki i figuruje na krajowych czerwonych listach, na przykład jako narażony (Vulnerable) w Niemczech. Źródła różnią się w ocenie jadalności, jedne uznają go za jadalny, ale twardy, inne za niejadalny, a jedna analiza podaje monometylohydrazynę. Należy go traktować jako niejadalny.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/%C5%81opatnica_%C5%BC%C3%B3%C5%82tawa",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "łopatnica żółtawa"
+    },
+    "pt": {
+      "description": "Um pequeno ascomiceto com uma cabeça amarela achatada, em forma de espátula, que desce pelos dois lados de um pé delgado e esbranquiçado, e que cresce no musgo e na folhada de agulhas das florestas de coníferas. A cabeça é amarelo-pálido a dourado, muitas vezes ondulada ou enrugada, e está nitidamente separada do pé. Os corpos frutíferos crescem isolados, em grupos ou em círculos. É raro e está distribuído pela Europa, Ásia e América do Norte.",
+      "cap": "Com 1–2,5 cm de largura e 2–3 cm de altura. A cabeça é achatada, em forma de leque ou de espátula, muitas vezes ondulada, irregularmente enrugada ou recortada no ápice, e por vezes dividida em dois lóbulos. É amarelo-pálido a dourado, mais intensa com a idade, glabra e húmida quando fresca. Em ambos os lados desce pelo pé entre um terço e metade do seu comprimento e distingue-se nitidamente dele.",
+      "hymenium": "Superfície lisa. A camada portadora de esporos cobre as faces achatadas da cabeça e os seus bordos decurrentes. Não há lâminas, poros nem espinhos.",
+      "stipe": "Com 2,5–4 cm de altura, por vezes mais, e 0,4–0,8 cm de espessura. O estipe é mais ou menos igual, glabro, esbranquiçado a creme-pálido, e torna-se oco com a idade. É nitidamente mais claro do que a cabeça e nasce de um micélio esbranquiçado no musgo e na folhada de agulhas.",
+      "flesh": "Fina, amarelada-pálida e algo gomosa. O cheiro e o sabor são suaves e pouco marcados.",
+      "sporePrint": "Creme-pálido (bege). Os esporos são longos e aciculares, lisos, incolores e muitas vezes ligeiramente curvos, com cerca de 30–75 × 1–3 µm. Os ascos medem cerca de 60–110 × 8–10 µm, e as parafises filiformes, com cerca de 60–130 × 1–4 µm, estão muitas vezes curvas, em gancho ou enroladas para lá dos ascos.",
+      "habitat": "Disperso a em tufos, por vezes em grandes grupos ou círculos, no solo, entre musgo, folhada de agulhas e húmus em florestas de coníferas, sobretudo debaixo de abetos e pinheiros. Na Europa frutifica de junho a outubro, sobretudo em agosto e setembro, e é provavelmente saprotrófico. É raro em grande parte da Europa.",
+      "uses": "Não comestível. É pequeno, sem valor culinário e o melhor é deixá-lo no sítio. Algumas fontes consideram-no comestível mas rijo. No entanto, uma análise refere cerca de 4 mg/kg de monometil-hidrazina, um composto volátil que se liberta para o ar e que, em maiores quantidades, é cancerígeno, o que excede o limite de 2 mg/kg citado para ele.",
+      "confusion": "Cudonia circinans (venenosa) tem uma cabeça redonda, abaulada, em forma de almofada, que não desce pelo pé, sobre um pé mais escuro, castanho-rosado a castanho-purpúreo, ao passo que este fungo tem uma cabeça amarela achatada sobre um pé esbranquiçado. Leotia lubrica tem uma cabeça redonda, gelatinosa e viscosa, de amarela a verde-oliva, sobre um pé de cor semelhante. Mitrula paludosa tem uma cabeça lisa, em forma de clava, de um amarelo-alaranjado vivo, e cresce em locais húmidos, turfeiras e águas pouco profundas sobre folhada submersa. Nenhuma das duas tem uma cabeça achatada que desça pelos dois lados do pé.",
+      "notes": "O tamanho guardado é de 1–2,5 cm para a cabeça e de 2,5–4 × 0,4–0,8 cm para o pé. Algumas fontes referem corpos frutíferos até 8 cm de altura. Os registos na Europa concentram-se entre julho e outubro, com um pico em agosto e setembro. É raro e consta de listas vermelhas nacionais, por exemplo como vulnerável (Vulnerable) na Alemanha. As fontes divergem quanto à comestibilidade: algumas consideram-no comestível mas rijo, outras não comestível, e uma análise refere monometil-hidrazina. Deve ser tratado como não comestível.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă ascomicetă mică, cu un cap galben aplatizat, în formă de spatulă, care coboară pe ambele laturi ale unui picior subțire, albicios, și care crește în mușchi și în litiera de ace din pădurile de conifere. Capul este galben pal până la galben-auriu, adesea ondulat sau încrețit, și bine delimitat de picior. Corpurile fructifere cresc izolat, în grupuri sau în cercuri. Este rară și răspândită în Europa, Asia și America de Nord.",
+      "cap": "Lățime 1–2,5 cm și înălțime 2–3 cm. Capul este aplatizat, în formă de evantai sau de spatulă, adesea ondulat, încrețit neregulat sau crestat la vârf, și uneori împărțit în două lobi. Este galben pal până la galben-auriu, mai intens cu vârsta, glabru și umed când este proaspăt. Pe ambele laturi coboară pe picior pe o treime până la jumătate din lungimea lui și este net delimitat de acesta.",
+      "hymenium": "Neted. Stratul purtător de spori acoperă fețele aplatizate ale capului și marginile lui decurente. Nu există lamele, tuburi sau aculei.",
+      "stipe": "Înălțime 2,5–4 cm, uneori mai mult, grosime 0,4–0,8 cm. Piciorul este mai mult sau mai puțin egal, glabru, albicios până la crem pal, și devine gol pe dinăuntru cu vârsta. Este net mai deschis decât capul și răsare dintr-un miceliu albicios în mușchi și în litiera de ace.",
+      "flesh": "Subțire, gălbuie pală și oarecum cauciucată. Mirosul și gustul sunt blânde și nespecifice.",
+      "sporePrint": "Crem pal (bej). Sporii sunt lungi și aciculari, netezi, incolori și adesea ușor curbați, de aproximativ 30–75 × 1–3 µm. Ascele măsoară aproximativ 60–110 × 8–10 µm, iar parafizele filiforme, de aproximativ 60–130 × 1–4 µm, sunt adesea curbate, în cârlig sau răsucite peste asce.",
+      "habitat": "Răspândită sau în ciorchini, uneori în grupuri mari sau în cercuri, pe sol, în mușchi, litieră de ace și humus în pădurile de conifere, mai ales sub molizi și pini. În Europa fructifică din iunie până în octombrie, mai ales în august și septembrie, și este probabil saprotrofă. În mare parte din Europa este rară.",
+      "uses": "Necomestibilă. Este mică, fără valoare culinară și cel mai bine este lăsată pe loc. Unele surse o numesc comestibilă, dar tare. Totuși, o analiză raportează circa 4 mg/kg de monometilhidrazină, un compus volatil care se degajă în aer și care, în cantități mai mari, este cancerigen, ceea ce depășește limita de 2 mg/kg citată pentru ea.",
+      "confusion": "Cudonia circinans (otrăvitoare) are un cap rotund, noduros, în formă de pernuță, care nu coboară pe picior, pe un picior mai închis, brun-roz până la brun-purpuriu, în timp ce această ciupercă are un cap galben aplatizat pe un picior albicios. Leotia lubrica are un cap rotund, gelatinos și vâscos, galben până la verde-măsliniu, pe un picior de culoare asemănătoare. Mitrula paludosa are un cap neted, în formă de măciucă, galben-portocaliu viu, și crește în locuri umede, în turbării și în apă puțin adâncă, pe litieră scufundată. Niciuna dintre ele nu are un cap aplatizat care să coboare pe ambele laturi ale piciorului.",
+      "notes": "Dimensiunea stocată este de 1–2,5 cm pentru cap și de 2,5–4 × 0,4–0,8 cm pentru picior. Unele surse indică corpuri fructifere de până la 8 cm înălțime. Înregistrările din Europa se concentrează între iulie și octombrie, cu un maxim în august și septembrie. Este rară și figurează pe liste roșii naționale, de exemplu ca vulnerabilă (Vulnerable) în Germania. Sursele diferă în privința comestibilității: unele o numesc comestibilă, dar tare, altele necomestibilă, iar o analiză raportează monometilhidrazină. Trebuie considerată necomestibilă.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшой сумчатый гриб с плоской лопатковидной жёлтой головкой, которая спускается по обеим сторонам тонкой беловатой ножки; растёт во мху и хвойной подстилке хвойных лесов. Головка бледно- или золотисто-жёлтая, часто волнистая или морщинистая и резко отделена от ножки. Плодовые тела растут по одному, группами или кольцами. Гриб редок и распространён в Европе, Азии и Северной Америке.",
+      "cap": "Ширина 1–2,5 см, высота 2–3 см. Головка плоская, веерообразная или лопатковидная, часто волнистая, неправильно морщинистая или надрезанная на верхушке, иногда разделённая на две лопасти. Она бледно- или золотисто-жёлтая, с возрастом насыщеннее, голая и в свежем виде влажная. С обеих сторон она спускается по ножке на треть–половину её длины и резко отделена от неё.",
+      "hymenium": "Гладкая поверхность. Спороносный слой покрывает плоские стороны головки и её низбегающие края. Пластинок, трубочек и шипиков нет.",
+      "stipe": "Высота 2,5–4 см, иногда больше, толщина 0,4–0,8 см. Ножка более или менее равномерная по толщине, голая, беловатая до светло-кремовой, с возрастом становится полой. Она заметно светлее головки и вырастает из беловатого мицелия во мху и хвойной подстилке.",
+      "flesh": "Тонкая, бледно-желтоватая и слегка резиноподобная. Запах и вкус мягкие, невыразительные.",
+      "sporePrint": "Светло-кремовый (бежевый). Споры длинные, игловидные, гладкие, бесцветные и часто слегка изогнутые, около 30–75 × 1–3 мкм. Сумки (аски) имеют размеры около 60–110 × 8–10 мкм, а нитевидные парафизы, около 60–130 × 1–4 мкм, часто изогнуты, крючковидны или завиты поверх сумок.",
+      "habitat": "Рассеянно или группами, иногда большими скоплениями или кольцами, на земле во мху, хвойной подстилке и гумусе в хвойных лесах, главным образом под елями и соснами. В Европе плодоносит с июня по октябрь, преимущественно в августе и сентябре, и, вероятно, сапротрофный. На большей части Европы редок.",
+      "uses": "Несъедобен. Он мал, не имеет кулинарной ценности, и лучше его не трогать. Некоторые источники называют его съедобным, но жёстким. Однако в одном анализе указано около 4 мг/кг монометилгидразина — летучего соединения, которое выделяется в воздух и в больших количествах канцерогенно; это превышает указанный для него предел 2 мг/кг.",
+      "confusion": "Cudonia circinans (ядовитая) имеет округлую, бугристую, подушковидную головку, которая не спускается по ножке, на более тёмной розовато- или пурпурно-коричневой ножке, тогда как у этого гриба плоская жёлтая головка на беловатой ножке. У Leotia lubrica округлая, студенистая, слизистая головка, жёлтая до оливково-зелёной, на ножке сходного цвета. У Mitrula paludosa гладкая, булавовидная, ярко оранжево-жёлтая головка, и она растёт на влажных местах, на болотах и на мелководье на затонувшем опаде. Ни у одного из этих двух нет плоской головки, спускающейся по обеим сторонам ножки.",
+      "notes": "Сохранённый размер: 1–2,5 см для головки и 2,5–4 × 0,4–0,8 см для ножки. Некоторые источники указывают плодовые тела высотой до 8 см. Находки в Европе сосредоточены между июлем и октябрём с пиком в августе и сентябре. Вид редок и внесён в национальные красные списки, например как уязвимый (Vulnerable) в Германии. Источники расходятся в оценке съедобности: одни называют гриб съедобным, но жёстким, другие несъедобным, а один анализ указывает монометилгидразин. Следует считать его несъедобным.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sk": {
+      "description": "Malá vreckatá huba s plochou, lopatkovitou žltou hlavičkou, ktorá zbieha po oboch stranách štíhleho belavého hlúbika a rastie v machu a ihličí ihličnatých lesov. Hlavička je svetlo až zlatisto žltá, často vlnitá alebo zvráskavená a ostro sa oddeľuje od hlúbika. Plodnice rastú jednotlivo, v skupinách alebo v kruhoch. Je vzácna a rozšírená v Európe, Ázii aj Severnej Amerike.",
+      "cap": "Šírka 1–2,5 cm, výška 2–3 cm. Hlavička je plochá, vejárovitá až lopatkovitá, často vlnitá, nepravidelne zvráskavená alebo vykrojená na vrchole a niekedy rozdelená na dva laloky. Je svetlo až zlatisto žltá, s vekom sýtejšia, lysá a v čerstvom stave vlhká. Po oboch stranách zbieha po hlúbiku na tretinu až polovicu jeho dĺžky a ostro sa od neho oddeľuje.",
+      "hymenium": "Hladký povrch. Výtrusorodá vrstva pokrýva ploché strany hlavičky a jej zbiehavé okraje. Lupene, rúrky ani ostne chýbajú.",
+      "stipe": "Výška 2,5–4 cm, zriedka viac, hrúbka 0,4–0,8 cm. Hlúbik je viac-menej rovnako hrubý, lysý, belavý až svetlokrémový a s vekom dutý. Je zreteľne svetlejší než hlavička a vyrastá z belavého mycélia v machu a ihličí.",
+      "flesh": "Dužina je tenká, svetlá žltkastá a trochu pružná. Vôňa aj chuť sú mierne a nevýrazné.",
+      "sporePrint": "Svetlokrémový (okrovobéžový). Výtrusy sú dlhé ihlicovité, hladké, bezfarebné a často mierne prehnuté, asi 30–75 × 1–3 µm. Vrecká merajú asi 60–110 × 8–10 µm a vláknité parafýzy, asi 60–130 × 1–4 µm, sa často zakrivujú, háčikujú alebo stáčajú cez vrecká.",
+      "habitat": "Roztrúsene až v zhlukoch, niekedy vo veľkých skupinách alebo kruhoch, na zemi v machu, ihličí a humuse v ihličnatých lesoch, najmä pod smrekmi a borovicami. V Európe plodí od júna do októbra, hlavne v auguste a septembri, a je pravdepodobne saprotrofná. Vo veľkej časti Európy je vzácna.",
+      "uses": "Nejedlá. Je malá, bez kulinárskej hodnoty a najlepšie je nechať ju rásť. Niektoré zdroje ju označujú za jedlú, ale húževnatú. Jedna analýza však uvádza asi 4 mg/kg monometylhydrazínu, prchavej látky, ktorá sa uvoľňuje do vzduchu a vo väčšom množstve je karcinogénna, čo je nad uvádzaným limitom 2 mg/kg.",
+      "confusion": "Cudonia circinans (jedovatá) má guľatú, hrbolatú, vankúšikovitú hlavičku, ktorá nezbieha po hlúbiku, na tmavšom ružovkastom až purpurovohnedom hlúbiku, zatiaľ čo táto huba má plochú žltú hlavičku na belavom hlúbiku. Leotia lubrica má guľatú, rôsolovitú, slizkú hlavičku žltú až olivovozelenú na hlúbiku podobnej farby. Mitrula paludosa má hladkú, kyjovitú, jasne oranžovožltú hlavičku a rastie na vlhkých miestach, v rašeliniskách a plytkej vode na ponorenom opade. Žiadna z týchto dvoch nemá plochú hlavičku zbiehajúcu po oboch stranách hlúbika.",
+      "notes": "Uložená veľkosť je 1–2,5 cm pre hlavičku a 2,5–4 × 0,4–0,8 cm pre hlúbik. Niektoré zdroje uvádzajú plodnice vysoké až 8 cm. Záznamy v Európe sa sústreďujú medzi júlom a októbrom s vrcholom v auguste a septembri. Je vzácna a je uvedená na národných červených zoznamoch, napríklad ako zraniteľný druh (Vulnerable) v Nemecku. Zdroje sa v jedlosti líšia, niektoré ju uvádzajú ako jedlú, ale húževnatú, iné ako nejedlú, a jedna analýza uvádza monometylhydrazín. Považujte ju za nejedlú.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Spathularia-flavida/lopaticka-zltkasta/lopaticka-kyjovita/ID2425",
+        "https://www.gbif.org/species/5255490",
+        "https://www.inaturalist.org/taxa/231270"
+      ],
+      "label": "lopatička žltkastá"
+    },
+    "sl": {
+      "description": "Majhna zaprtotrosnica s ploščato, lopatasto rumeno glavo, ki se spušča ob obeh straneh vitkega belkastega beta in raste v mahu in iglicah iglastih gozdov. Glava je svetlo do zlatorumena, pogosto valovita ali nagubana in je ostro ločena od beta. Plodišča rastejo posamič, v skupinah ali v krogih. Je redka in razširjena v Evropi, Aziji in Severni Ameriki.",
+      "cap": "Širina 1–2,5 cm, višina 2–3 cm. Glava je ploščata, pahljačasta do lopatasta, pogosto valovita, nepravilno nagubana ali na vrhu zarezana in včasih razdeljena na dva režnja. Je svetlo do zlatorumena, s starostjo temnejša, gola in v svežem stanju vlažna. Na obeh straneh se spušča po betu čez tretjino do polovico njegove dolžine in je od njega ostro ločena.",
+      "hymenium": "Gladko. Trosovnica prekriva ploščate strani glave in njene spuščajoče se robove. Lističev, cevk in igel ni.",
+      "stipe": "Višina 2,5–4 cm, redko več, debelina 0,4–0,8 cm. Bet je bolj ali manj enako debel, gol, belkast do svetlo kremast in s starostjo votel. Je jasno svetlejši od glave in raste iz belkastega podgobja v mahu in iglicah.",
+      "flesh": "Meso je tanko, svetlo rumenkasto in nekoliko elastično. Vonj in okus sta blaga in neizrazita.",
+      "sporePrint": "Svetlo kremast (rumenkasto bež). Trosi so dolgi, igličasti, gladki, brezbarvni in pogosto rahlo ukrivljeni, približno 30–75 × 1–3 µm. Mešički merijo približno 60–110 × 8–10 µm, nitaste parafize, približno 60–130 × 1–4 µm, pa se pogosto zvijajo, kljukasto upogibajo ali ovijajo mimo mešičkov.",
+      "habitat": "Posamič do šopasto, včasih v velikih skupinah ali krogih, na tleh v mahu, iglicah in humusu v iglastih gozdovih, predvsem pod smrekami in borovci. V Evropi rodi od junija do oktobra, predvsem avgusta in septembra, in je verjetno saprotrofna. V velikem delu Evrope je redka.",
+      "uses": "Neuživna. Je majhna, brez kulinarične vrednosti in jo je najbolje pustiti pri miru. Nekateri viri jo navajajo kot užitno, a žilavo. Ena analiza pa poroča o približno 4 mg/kg monometilhidrazina, hlapne snovi, ki se sprošča v zrak in je v večjih količinah rakotvorna, kar presega navedeno mejo 2 mg/kg.",
+      "confusion": "Cudonia circinans (strupena) ima okroglo, grbasto, blazinasto glavo, ki se ne spušča po betu, na temnejšem rožnato do vijoličnorjavem betu, ta goba pa ima ploščato rumeno glavo na belkastem betu. Leotia lubrica ima okroglo, želatinasto, sluzasto glavo, rumeno do olivnozeleno, na betu podobne barve. Mitrula paludosa ima gladko, kijasto, svetlo oranžnorumeno glavo in raste na vlažnih mestih, v barjih in plitvi vodi na potopljenem opadu. Nobena od teh dveh nima ploščate glave, ki bi se spuščala ob obeh straneh beta.",
+      "notes": "Shranjena velikost je 1–2,5 cm za glavo in 2,5–4 × 0,4–0,8 cm za bet. Nekateri viri navajajo plodišča do 8 cm visoka. Zapisi v Evropi se zgoščajo med julijem in oktobrom z vrhom avgusta in septembra. Je redka in je na nacionalnih rdečih seznamih, na primer kot ranljiva (Vulnerable) v Nemčiji. Viri se glede užitnosti razlikujejo, nekateri jo imajo za užitno, a žilavo, drugi za neuživno, ena analiza pa poroča o monometilhidrazinu. Obravnavajte jo kot neuživno.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+        "https://www.gbif.org/species/5255490"
+      ],
+      "label": "žolta lopatica"
+    },
+    "sr": {
+      "description": "Мала врећарица са спљоштеном, лопатастом жутом главом која се спушта уз обе стране витке беличасте дршке и расте у маховини и иглицама четинарских шума. Глава је светло до златножута, често таласаста или наборана и оштро одвојена од дршке. Плодишта расту појединачно, у скупинама или у круговима. Ретка је и распрострањена у Европи, Азији и Северној Америци.",
+      "cap": "Ширина 1–2,5 cm, висина 2–3 cm. Глава је спљоштена, лепезаста до лопатаста, често таласаста, неправилно наборана или усечена на врху и понекад подељена на два режња. Светло је до златножута, с годинама тамнија, гола и влажна кад је свежа. На обе стране спушта се уз дршку за трећину до половину њене дужине и оштро је одвојена од ње.",
+      "hymenium": "Глатко. Плодни слој прекрива равне стране главе и њене спуштене ивице. Нема листића, пора ни бодљи.",
+      "stipe": "Висина 2,5–4 cm, ретко више, дебљина 0,4–0,8 cm. Дршка је више-мање једнаке дебљине, гола, беличаста до светлокремаста и с годинама шупља. Јасно је светлија од главе и израста из беличастог мицелијума у маховини и иглицама.",
+      "flesh": "Месо је танко, светложућкасто и помало еластично. Мирис и укус су благи и неизражени.",
+      "sporePrint": "Светлокремаст (жућкастобеж). Споре су дуге, игласте, глатке, безбојне и често благо закривљене, око 30–75 × 1–3 µm. Врећице мере око 60–110 × 8–10 µm, а нитасте парафизе, око 60–130 × 1–4 µm, често се савијају, куку или увијају преко врећица.",
+      "habitat": "Расуто до у скупинама, понекад у великим групама или круговима, на тлу у маховини, иглицама и хумусу у четинарским шумама, нарочито испод смрча и борова. У Европи плоди од јуна до октобра, углавном у августу и септембру, и вероватно је сапротрофна. На великом делу Европе је ретка.",
+      "uses": "Нејестива. Мала је, без кулинарске вредности и најбоље ју је оставити на миру. Неки извори наводе да је јестива, али жилава. Међутим, једна анализа наводи око 4 mg/kg монометилхидразина, испарљивог једињења које се ослобађа у ваздух и у већим количинама је канцерогено, што је изнад наведене границе од 2 mg/kg.",
+      "confusion": "Cudonia circinans (отровна) има округлу, квргаву, јастучасту главу која се не спушта уз дршку, на тамнијој ружичастосмеђој до љубичастосмеђој дршки, док ова гљива има спљоштену жуту главу на беличастој дршки. Leotia lubrica има округлу, желатинозну, слузаву главу, жуту до маслинастозелену, на дршки сличне боје. Mitrula paludosa има глатку, батићасту, јарко наранџастожуту главу и расте на влажним местима, у мочварама и плиткој води на потопљеном лишћу. Ниједна од те две нема спљоштену главу која се спушта уз обе стране дршке.",
+      "notes": "Сачувана величина је 1–2,5 cm за главу и 2,5–4 × 0,4–0,8 cm за дршку. Неки извори наводе плодишта висока до 8 cm. Налази у Европи групишу се између јула и октобра, са врхунцем у августу и септембру. Ретка је и налази се на националним црвеним листама, на пример као рањива (Vulnerable) у Немачкој. Извори се разликују у процени јестивости, неки је наводе као јестиву, али жилаву, други као нејестиву, а једна анализа наводи монометилхидразин. Сматрајте је нејестивом.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten säcksvamp med ett plant, spatelformat gult huvud som löper ned längs båda sidor av den smala, vitaktiga foten och som växer i mossa och barrförna i barrskog. Huvudet är ljust till gyllengult, ofta vågigt eller skrynkligt och skarpt avgränsat från foten. Fruktkropparna växer enstaka, i grupper eller i ringar. Arten är sällsynt och förekommer i Europa, Asien och Nordamerika.",
+      "cap": "1–2,5 cm brett och 2–3 cm högt. Huvudet är plant, solfjäderformat till spatelformat, ofta vågigt, oregelbundet skrynkligt eller intaget i toppen och ibland delat i två flikar. Det är ljust till gyllengult, djupare med åldern, kalt och fuktigt när det är färskt. På båda sidor löper det ned längs foten över en tredjedel till hälften av dess längd och är skarpt avgränsat från den.",
+      "hymenium": "Slät yta. Det sporbärande lagret täcker huvudets platta sidor och dess nedlöpande kanter. Det finns inga skivor, porer eller taggar.",
+      "stipe": "2,5–4 cm hög, ibland längre, och 0,4–0,8 cm tjock. Foten är mer eller mindre jämntjock, kal, vitaktig till ljust gräddfärgad och blir ihålig med åldern. Den är tydligt ljusare än huvudet och växer upp ur vitaktigt mycel i mossa och barrförna.",
+      "flesh": "Tunt, ljust gulaktigt och något gummiaktigt. Lukt och smak är milda och ospecifika.",
+      "sporePrint": "Ljust gräddfärgat (beige). Sporerna är långa och nålformade, släta, färglösa och ofta något böjda, cirka 30–75 × 1–3 µm. Sporsäckarna (askerna) mäter cirka 60–110 × 8–10 µm, och de trådformade parafyserna, cirka 60–130 × 1–4 µm, är ofta böjda, krökta eller krulliga förbi sporsäckarna.",
+      "habitat": "Strödd till tuvad, ibland i stora grupper eller ringar, på marken i mossa, barrförna och humus i barrskog, framför allt under gran och tall. I Europa bildar den fruktkroppar från juni till oktober, mest i augusti och september, och är sannolikt saprotrof. I stora delar av Europa är den sällsynt.",
+      "uses": "Oätlig. Den är liten, saknar kulinariskt värde och bör helst lämnas i fred. Vissa källor kallar den ätlig, men seg. En analys anger dock cirka 4 mg/kg monometylhydrazin, ett flyktigt ämne som avges i luften och i större mängder är cancerframkallande; det ligger över den gräns på 2 mg/kg som anges för det.",
+      "confusion": "Cudonia circinans (giftig) har ett runt, knöligt, kuddformat huvud som inte löper ned längs foten, på en mörkare rosa- till purpurbrun fot, medan denna svamp har ett plant gult huvud på en vitaktig fot. Leotia lubrica har ett runt, geléaktigt, slemmigt huvud, gult till olivgrönt, på en fot med liknande färg. Mitrula paludosa har ett slätt, klubbformat, klart orangegult huvud och växer på fuktiga platser, i myrar och grunt vatten på nedsänkt förna. Ingen av de två har ett plant huvud som löper ned längs båda sidor av foten.",
+      "notes": "Den lagrade storleken är 1–2,5 cm för huvudet och 2,5–4 × 0,4–0,8 cm för foten. Vissa källor anger fruktkroppar upp till 8 cm höga. Fynd i Europa samlas mellan juli och oktober med en topp i augusti och september. Den är sällsynt och finns på nationella rödlistor, till exempel som sårbar (Vulnerable) i Tyskland. Källorna skiljer sig om ätligheten: vissa kallar den ätlig, men seg, andra oätlig, och en analys anger monometylhydrazin. Betrakta den som oätlig.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5255490",
+        "https://sv.wikipedia.org/wiki/Spadmurkling"
+      ],
+      "label": "spadmurkling"
+    },
+    "tr": {
+      "description": "Düz, kürek biçimli sarı bir başa sahip, bu başın ince, beyazımsı sapın iki yanından aşağı indiği küçük bir askomiset mantar; iğne yapraklı ormanların yosununda ve iğne yaprak örtüsünde yetişir. Baş açık ile altın sarısı arasındadır, çoğunlukla dalgalı veya kırışıktır ve saptan keskin biçimde ayrılır. Meyve gövdeleri tek tek, gruplar halinde veya halkalar oluşturarak büyür. Nadirdir ve Avrupa'da, Asya'da ve Kuzey Amerika'da yayılış gösterir.",
+      "cap": "Genişliği 1–2,5 cm, yüksekliği 2–3 cm. Baş düz, yelpaze veya kürek biçimli, çoğunlukla dalgalı, düzensiz kırışık veya tepesinde çentikli, bazen iki loba ayrılmıştır. Açık sarıdan altın sarısına kadar değişir, yaşla koyulaşır, tüysüzdür ve taze iken nemlidir. Her iki yanda sap boyunun üçte birinden yarısına kadar aşağı iner ve saptan keskin biçimde ayrılır.",
+      "hymenium": "Düz. Spor taşıyan tabaka başın düz yanlarını ve aşağı inen kenarlarını kaplar. Lamel, boru veya diken yoktur.",
+      "stipe": "Boyu 2,5–4 cm, bazen daha uzun, kalınlığı 0,4–0,8 cm. Sap az çok eşit kalınlıkta, tüysüz, beyazımsıdan açık krem rengine kadar değişir ve yaşla içi boşalır. Baştan belirgin biçimde daha açıktır ve yosun ile iğne yaprak örtüsü içindeki beyazımsı miselyumdan çıkar.",
+      "flesh": "İnce, açık sarımsı ve biraz kauçuksudur. Koku ve tat hafiftir, belirgin değildir.",
+      "sporePrint": "Açık krem (devetüyü). Sporlar uzun, iğne biçimli, düz, renksiz ve çoğunlukla hafif eğridir; yaklaşık 30–75 × 1–3 µm boyutundadır. Askuslar yaklaşık 60–110 × 8–10 µm ölçüsündedir; yaklaşık 60–130 × 1–4 µm'lik iplik biçimli parafizler çoğunlukla eğri, kancalı veya askusların yanından kıvrılmıştır.",
+      "habitat": "Dağınık veya kümeler halinde, bazen büyük gruplar veya halkalar oluşturarak, iğne yapraklı ormanlarda toprak üzerinde yosun, iğne yaprak örtüsü ve humus içinde, özellikle ladin ve çam altında yetişir. Avrupa'da haziran ile ekim arasında, çoğunlukla ağustos ve eylülde meyve verir ve büyük olasılıkla saprofittir. Avrupa'nın büyük bölümünde nadirdir.",
+      "uses": "Yenmez. Küçüktür, mutfak değeri yoktur ve en iyisi yerinde bırakmaktır. Bazı kaynaklar onu yenilebilir ama sert olarak niteler. Ancak bir analiz, içinde yaklaşık 4 mg/kg monometilhidrazin bulunduğunu bildirir; bu, havaya salınan uçucu bir bileşiktir ve daha yüksek miktarlarda kanserojendir; bu değer, bunun için belirtilen 2 mg/kg sınırının üzerindedir.",
+      "confusion": "Cudonia circinans (zehirli) yuvarlak, yumrulu, yastık biçimli ve sap boyunca aşağı inmeyen bir başa, daha koyu pembemsi ile mor kahverengi arasında bir sapa sahiptir; bu mantarın ise beyazımsı sap üzerinde düz sarı bir başı vardır. Leotia lubrica yuvarlak, jelatinimsi, sümüksü, sarıdan zeytin yeşiline değişen bir başa ve benzer renkli bir sapa sahiptir. Mitrula paludosa düz, gürz biçimli, parlak turuncu-sarı bir başa sahiptir ve nemli yerlerde, turbalıklarda ve sığ suda batmış döküntü üzerinde yetişir. Bu ikisinden hiçbirinin sapın iki yanından aşağı inen düz bir başı yoktur.",
+      "notes": "Kaydedilen boyut baş için 1–2,5 cm, sap için 2,5–4 × 0,4–0,8 cm'dir. Bazı kaynaklar 8 cm yüksekliğe kadar meyve gövdeleri bildirir. Avrupa'daki kayıtlar temmuz ile ekim arasında yoğunlaşır, ağustos ve eylülde zirve yapar. Nadirdir ve ulusal kırmızı listelerde yer alır, örneğin Almanya'da hassas (Vulnerable) olarak. Kaynaklar yenilebilirlik konusunda ayrışır: bazıları yenilebilir ama sert, bazıları yenmez der, bir analiz ise monometilhidrazin bildirir. Yenmez kabul edilmelidir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невеликий сумчастий гриб із плоскою лопатоподібною жовтою голівкою, що спускається по обох боках тонкої білуватої ніжки; росте в моху та хвойній підстилці хвойних лісів. Голівка блідо- або золотисто-жовта, часто хвиляста чи зморшкувата й різко відокремлена від ніжки. Плодові тіла ростуть поодинці, групами або кільцями. Гриб рідкісний і поширений у Європі, Азії та Північній Америці.",
+      "cap": "Ширина 1–2,5 см, висота 2–3 см. Голівка плоска, віялоподібна або лопатоподібна, часто хвиляста, неправильно зморшкувата чи надрізана на верхівці, іноді розділена на дві лопаті. Вона блідо- або золотисто-жовта, з віком насиченіша, гола і у свіжому стані волога. З обох боків вона спускається по ніжці на третину–половину її довжини й різко відокремлена від неї.",
+      "hymenium": "Гладенька поверхня. Спороносний шар вкриває плоскі боки голівки та її збігаючі краї. Пластинок, трубочок і шипів немає.",
+      "stipe": "Висота 2,5–4 см, інколи більше, товщина 0,4–0,8 см. Ніжка більш-менш однакової товщини, гола, білувата до світло-кремової, з віком стає порожнистою. Вона помітно світліша за голівку й виростає з білуватого міцелію в моху та хвойній підстилці.",
+      "flesh": "Тонкий, блідо-жовтуватий і трохи гумоподібний. Запах і смак м'які, невиразні.",
+      "sporePrint": "Світло-кремовий (бежевий). Спори довгі, голкоподібні, гладенькі, безбарвні й часто трохи зігнуті, близько 30–75 × 1–3 мкм. Сумки (аски) мають розміри близько 60–110 × 8–10 мкм, а ниткоподібні парафізи, близько 60–130 × 1–4 мкм, часто зігнуті, гачкуваті або закручені повз сумки.",
+      "habitat": "Розсіяно або групами, іноді великими скупченнями чи кільцями, на землі в моху, хвойній підстилці та гумусі в хвойних лісах, переважно під ялинами та соснами. У Європі плодоносить з червня по жовтень, переважно в серпні та вересні, і, ймовірно, сапротрофний. На більшій частині Європи рідкісний.",
+      "uses": "Неїстівний. Він малий, не має кулінарної цінності, і краще його не чіпати. Деякі джерела називають його їстівним, але жорстким. Проте в одному аналізі зазначено близько 4 мг/кг монометилгідразину — леткої сполуки, яка виділяється в повітря і у більших кількостях є канцерогенною; це перевищує вказану для неї межу 2 мг/кг.",
+      "confusion": "Cudonia circinans (отруйна) має округлу, горбкувату, подушкоподібну голівку, яка не спускається по ніжці, на темнішій рожево- або пурпурово-коричневій ніжці, тоді як у цього гриба плоска жовта голівка на білуватій ніжці. У Leotia lubrica округла, драглиста, слизька голівка, жовта до оливково-зеленої, на ніжці схожого кольору. У Mitrula paludosa гладенька, булавоподібна, яскраво оранжево-жовта голівка, і вона росте на вологих місцях, у болотах і на мілководді на затонулому опаді. Жоден із цих двох не має плоскої голівки, що спускається по обох боках ніжки.",
+      "notes": "Збережений розмір: 1–2,5 см для голівки та 2,5–4 × 0,4–0,8 см для ніжки. Деякі джерела вказують плодові тіла заввишки до 8 см. Знахідки в Європі зосереджені між липнем і жовтнем з піком у серпні та вересні. Вид рідкісний і внесений до національних червоних списків, наприклад як уразливий (Vulnerable) у Німеччині. Джерела розходяться в оцінці їстівності: одні називають гриб їстівним, але жорстким, інші неїстівним, а один аналіз вказує монометилгідразин. Слід вважати його неїстівним.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種小型子囊菌，頭部扁平呈匙狀，黃色，沿著纖細偏白的菌柄兩側向下延伸，生長於針葉林的苔蘚與針葉層中。頭部為淡黃色至金黃色，常呈波浪狀或有皺褶，與菌柄界線分明。子實體單生、群生或排成環狀。本種罕見，分布於歐洲、亞洲與北美洲。",
+      "cap": "寬1–2.5 cm，高2–3 cm。頭部扁平，呈扇形至匙形，常呈波浪狀，不規則皺縮或頂端有缺刻，有時分成兩裂片。淡黃色至金黃色，隨年齡變深，無毛，新鮮時濕潤。兩側沿菌柄向下延伸，約占菌柄長度的三分之一至一半，與菌柄界線分明。",
+      "hymenium": "平滑。產孢層覆蓋頭部的扁平兩面及其下延的邊緣。沒有菌褶、菌管或菌刺。",
+      "stipe": "高2.5–4 cm，有時更長，粗0.4–0.8 cm。菌柄粗細大致均勻，無毛，偏白至淡乳油色，隨年齡變中空。明顯比頭部淡，由苔蘚與針葉層中偏白的菌絲長出。",
+      "flesh": "薄，淡黃色，略帶橡膠質。氣味與味道溫和，無特殊之處。",
+      "sporePrint": "淡乳油色（米黃色）。孢子長而呈針狀，平滑，無色，常略彎曲，約30–75 × 1–3 µm。子囊約60–110 × 8–10 µm，絲狀的側絲約60–130 × 1–4 µm，常彎曲、呈鉤狀或越過子囊捲曲。",
+      "habitat": "散生至叢生，有時成大群或排成環狀，生於針葉林的地面苔蘚、針葉層與腐植質中，尤其在雲杉與松樹下。在歐洲於6月至10月結實，主要在8月與9月，可能為腐生。在歐洲大部分地區罕見。",
+      "uses": "不可食用。體型小，沒有烹飪價值，最好不要去動它。有些資料稱其可食但質地堅韌。然而，一項分析報告其含有約4 mg/kg的單甲基肼，這是一種會釋放到空氣中的揮發性化合物，大量時具致癌性，此數值超過為其所提及的2 mg/kg限值。",
+      "confusion": "Cudonia circinans（有毒）的頭部圓形、瘤狀、呈墊狀，不沿菌柄下延，著生於更深的粉褐色至紫褐色菌柄上，而本種為偏白菌柄上的扁平黃色頭部。Leotia lubrica 的頭部圓形、膠質而黏滑，黃色至橄欖綠色，著生於顏色相近的菌柄上。Mitrula paludosa 的頭部平滑、呈棒狀，為鮮亮的橙黃色，生長於潮濕處、沼澤及淺水中沉水的落葉上。這兩種都沒有沿菌柄兩側下延的扁平頭部。",
+      "notes": "儲存的大小為頭部1–2.5 cm，菌柄2.5–4 × 0.4–0.8 cm。部分資料記載子實體高可達8 cm。歐洲的紀錄集中在7月至10月，8月與9月達到高峰。本種罕見，列於各國紅色名錄，例如在德國為易危（Vulnerable）。各資料對可食性的看法不同：有些稱其可食但質地堅韌，另一些稱其不可食用，一項分析則報告含單甲基肼。應視為不可食用。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Helvella clavata",
+      "author": "Schaeff.",
+      "year": 1774,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Spathularia clavata",
+      "author": "(Schaeff.) Sacc.",
+      "year": 1889,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria spatulata",
+      "author": "Dicks.",
+      "year": 1785,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Helvella spatulata",
+      "author": "(Dicks.) Purton",
+      "year": 1821,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Spathularia rufa",
+      "author": "Schmidel",
+      "year": 1793,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Spathularia flava",
+      "author": "Pers.",
+      "year": 1797,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria spathulata",
+      "author": "Schmidel",
+      "year": 1797,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Mitrula crispata",
+      "author": "Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Spathulea crispata",
+      "author": "(Fr.) Fr.",
+      "year": 1849,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Spathularia crispata",
+      "author": "(Fr.) Fuckel",
+      "year": 1873,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 307,
+  "citation": "Neues Mag. Bot. 1: 116 (1794)"
 }
 ];

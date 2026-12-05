@@ -1373,5 +1373,19 @@ export const TAXA = {
   },
   Phlebia: {
     rank: "genus"
+  },
+  Rhytismatales: {
+    rank: "order"
+  },
+  Cudoniaceae: {
+    rank: "family"
+  },
+  Cudonia: {
+    rank: "genus",
+    sk: "kudónia"
+  },
+  Spathularia: {
+    rank: "genus",
+    sk: "lopatička"
   }
 };
