@@ -322028,5 +322028,1691 @@ export const CATALOG = [
       }
     ],
     "reserved": false
+  },
+  {
+    "id": 319,
+    "name": "Ampulloclitocybe clavipes",
+    "author": "(Pers.) Redhead, Lutzoni, Moncalvo & Vilgalys",
+    "citation": "Mycotaxon 83: 36 (2002)",
+    "family": "Hygrophoraceae",
+    "genus": "Ampulloclitocybe",
+    "order": "Agaricales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Agaricomycetidae",
+      "Agaricales",
+      "Hygrophoraceae",
+      "Ampulloclitocybe"
+    ],
+    "summary": [
+      "Agaricales",
+      "Hygrophoraceae",
+      "Ampulloclitocybe"
+    ],
+    "edibility": "poisonous",
+    "hymenium": "gills",
+    "where": [
+      "ground",
+      "grass"
+    ],
+    "color": [
+      "brown",
+      "dark"
+    ],
+    "capFrom": 3,
+    "capTo": 8,
+    "stipeHeightFrom": 3,
+    "stipeHeightTo": 8,
+    "stipeThickFrom": 0.5,
+    "stipeThickTo": 2,
+    "fruitingFrom": 7,
+    "fruitingTo": 11,
+    "added": "2026-12-06",
+    "label": {
+      "bg": "дебелопънчеста орешарка",
+      "cs": "strmělka kyjonohá",
+      "da": "køllefod",
+      "de": "Keulenfuß-Trichterling",
+      "en": "club foot",
+      "es": "clitocibe de pie en forma de clava",
+      "et": "nuijalg-lehtrik",
+      "fi": "nuijamalikka",
+      "fr": "clitocybe à pied en massue",
+      "he": "משפכנית אלתית",
+      "hu": "duzzadttönkű tölcsérgomba",
+      "ja": "ホテイシメジ",
+      "ko": "배불뚝이깔때기버섯",
+      "lt": "drūtgalė tauriabudė",
+      "lv": "biezkāta piltuvene",
+      "nl": "knotsvoettrechterzwam",
+      "no": "klubbetraktsopp",
+      "pl": "białolejkówka buławotrzonowa",
+      "ro": "pironul zânelor",
+      "ru": "говорушка булавоногая",
+      "sk": "strmuľka kyjakovitá",
+      "sl": "betičasta livkarica",
+      "sv": "klubbtrattskivling",
+      "zh": "棒柄瓶杯傘",
+      "zh-hans": "棒柄瓶杯伞"
+    },
+    "names": {
+      "de": [
+        "Keulenfüßiger Trichterling"
+      ],
+      "en": [
+        "club-foot",
+        "club-footed clitocybe",
+        "club-footed funnel cap",
+        "clavate-stalked clitocybe"
+      ],
+      "fr": [
+        "clitocybe à pied renflé"
+      ],
+      "lt": [
+        "drūtgalė taurulė"
+      ],
+      "pl": [
+        "lejkówka buławotrzonowa"
+      ],
+      "ru": [
+        "говорушка булавовидноногая"
+      ]
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=374059",
+          "detail": "374059"
+        },
+        {
+          "group": "name",
+          "name": "Species Fungorum",
+          "href": "http://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=374059",
+          "detail": "374059"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/374059"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2538864",
+          "detail": "2538864"
+        },
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Ampulloclitocybe_clavipes"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q54356860"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Ampulloclitocybe_clavipes"
+        },
+        {
+          "group": "text",
+          "name": "First Nature",
+          "href": "https://www.first-nature.com/fungi/ampulloclitocybe-clavipes.php"
+        },
+        {
+          "group": "text",
+          "name": "MushroomExpert",
+          "href": "https://www.mushroomexpert.com/ampulloclitocybe_clavipes.html"
+        },
+        {
+          "group": "text",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Ampulloclitocybe-clavipes/"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Keulenfu%C3%9F-Trichterling",
+          "detail": "de"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://nl.wikipedia.org/wiki/Knotsvoettrechterzwam",
+          "detail": "nl"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Bia%C5%82olejk%C3%B3wka_bu%C5%82awotrzonowa",
+          "detail": "pl"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/Duzzadtt%C3%B6nk%C5%B1_t%C3%B6lcs%C3%A9rgomba",
+          "detail": "hu"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B2%D0%BE%D1%80%D1%83%D1%88%D0%BA%D0%B0_%D0%B1%D1%83%D0%BB%D0%B0%D0%B2%D0%BE%D0%BD%D0%BE%D0%B3%D0%B0%D1%8F",
+          "detail": "ru"
+        }
+      ],
+      "bg": [
+        {
+          "group": "name",
+          "name": "Manatarka.org",
+          "href": "https://manatarka.org/ampulloclitocybe-clavipes/"
+        }
+      ],
+      "cs": [
+        {
+          "group": "name",
+          "name": "Myko.cz",
+          "href": "https://www.myko.cz/myko-atlas/Ampulloclitocybe-clavipes/"
+        },
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://cs.wikipedia.org/wiki/Strm%C4%9Blka_kyjonoh%C3%A1",
+          "detail": "cs"
+        }
+      ],
+      "da": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2538864",
+          "detail": "2538864"
+        },
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "de": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://de.wikipedia.org/wiki/Keulenfu%C3%9F-Trichterling",
+          "detail": "de"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Ampulloclitocybe_clavipes"
+        }
+      ],
+      "es": [
+        {
+          "group": "name",
+          "name": "Fungipedia",
+          "href": "https://www.fungipedia.org/hongos/ampulloclitocybe-clavipes.html"
+        }
+      ],
+      "et": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://et.wikipedia.org/wiki/Nuijalg-lehtrik"
+        },
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "fi": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://fi.wikipedia.org/wiki/Nuijamalikka"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Ampulloclitocybe_clavipes"
+        }
+      ],
+      "fr": [
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/2538864",
+          "detail": "2538864"
+        },
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "he": [
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "hu": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://hu.wikipedia.org/wiki/Duzzadtt%C3%B6nk%C5%B1_t%C3%B6lcs%C3%A9rgomba"
+        }
+      ],
+      "ja": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%86%E3%82%A4%E3%82%B7%E3%83%A1%E3%82%B8"
+        }
+      ],
+      "ko": [
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "lt": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://lt.wikipedia.org/wiki/Dr%C5%ABtgal%C4%97_tauriabud%C4%97"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Ampulloclitocybe_clavipes"
+        }
+      ],
+      "lv": [
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "nl": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://nl.wikipedia.org/wiki/Knotsvoettrechterzwam",
+          "detail": "nl"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Ampulloclitocybe_clavipes"
+        }
+      ],
+      "no": [
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "pl": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://pl.wikipedia.org/wiki/Bia%C5%82olejk%C3%B3wka_bu%C5%82awotrzonowa",
+          "detail": "pl"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Ampulloclitocybe_clavipes"
+        }
+      ],
+      "ro": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://ro.wikipedia.org/wiki/Clitocybe_clavipes"
+        }
+      ],
+      "ru": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D0%B2%D0%BE%D1%80%D1%83%D1%88%D0%BA%D0%B0_%D0%B1%D1%83%D0%BB%D0%B0%D0%B2%D0%BE%D0%BD%D0%BE%D0%B3%D0%B0%D1%8F",
+          "detail": "ru"
+        }
+      ],
+      "sk": [
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "sl": [
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "sv": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://sv.wikipedia.org/wiki/Klubbtrattskivling",
+          "detail": "sv"
+        },
+        {
+          "group": "name",
+          "name": "Wikispecies",
+          "href": "https://species.wikimedia.org/wiki/Ampulloclitocybe_clavipes"
+        }
+      ],
+      "zh": [
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/D885"
+        }
+      ],
+      "zh-hans": [
+        {
+          "group": "name",
+          "name": "Wikipedia",
+          "href": "https://zh.wikipedia.org/wiki/%E6%A3%92%E6%9F%84%E6%9D%AF%E4%BC%9E%E5%B1%9E"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes@400.webp",
+    "plateCredit": {
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes@1600.webp"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_1.webp",
+        "author": "Herbert Baker",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2010-10-08_Ampulloclitocybe_clavipes_cropped.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_2.webp",
+        "author": "Dave W",
+        "license": "CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:2012-09-07_Ampulloclitocybe_clavipes_(Pers.)_Redhead,_Lutzoni,_Moncalvo_%26_Vilgalys_260647.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_3.webp",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ampulloclitocybe_clavipes_a1_(1).JPG",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_4.webp",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ampulloclitocybe_clavipes_a1_(7).JPG",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_5.webp",
+        "author": "mycowalt",
+        "license": "CC BY-SA 4.0",
+        "source": "https://www.inaturalist.org/observations/9595099",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "figures": [
+      {
+        "role": "illustration",
+        "path": "photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes@1600.webp",
+        "author": "Gemini",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes@1600.webp",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_1.webp",
+        "author": "Herbert Baker",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2010-10-08_Ampulloclitocybe_clavipes_cropped.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_2.webp",
+        "author": "Dave W",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2012-09-07_Ampulloclitocybe_clavipes_(Pers.)_Redhead,_Lutzoni,_Moncalvo_%26_Vilgalys_260647.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_3.webp",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ampulloclitocybe_clavipes_a1_(1).JPG",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_4.webp",
+        "author": "Jerzy Opioła",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ampulloclitocybe_clavipes_a1_(7).JPG",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Agaricales/Hygrophoraceae/Ampulloclitocybe_clavipes/Ampulloclitocybe_clavipes_5.webp",
+        "author": "mycowalt",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://www.inaturalist.org/observations/9595099",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    ],
+    "text": {
+      "ar": {
+        "description": "فطر غابات شائع من الفطريات ذات الصفائح، ينمو منفردًا أو متناثرًا أو في مجموعات صغيرة على التربة بين إبر الصنوبريات وفرشة الأوراق في الغابات الصنوبرية والمختلطة والنفضية، وكذلك في الأراضي البور. ينتشر على نطاق واسع في أوروبا من إسبانيا إلى آيسلندا وإسكندنافيا، ويوجد أيضًا في أمريكا الشمالية وآسيا وأستراليا.",
+        "cap": "يبلغ قطر القبعة ٣–٨ سم (وأحيانًا ٢–١٠ سم)، وتبدأ نصف كروية إلى محدبة عريضة ذات حافة منحنية للداخل، ثم تنبسط وتصبح مقعرة المركز أو قمعية ضحلة مع احتفاظها بحدبة مركزية منخفضة غير حادة وإسفنجية. سطحها أملس إلى ليفي دقيق أو لبادي ناعم جدًا، وجاف أو دهني قليلًا عند البلل؛ لونها بني رمادي إلى بني زيتوني، أغمق في المركز ويبهت تدريجيًا نحو حافة أفتح بوضوح تكاد تكون مبيضة، وأحيانًا تظهر بقع مائية أغمق قرب الحافة؛ ولا يعطي محلول هيدروكسيد البوتاسيوم (KOH) أي تفاعل على سطح القبعة.",
+        "hymenium": "الصفائح متدلية بعمق على الساق، متوسطة التباعد إلى متقاربة، عريضة نسبيًا وطرية، وتتخللها صفائح قصيرة عديدة، وقد تتفرع أحيانًا قرب الساق. تكون مبيضة في البداية، ثم تتحول عند النضج إلى كريمية أو صفراء شمعية باهتة وتصبح بنية في الشيخوخة، ولها حواف ملساء تصبح متموجة مع النضج. الدعامات (البازيديات) هراوية إلى شبه هراوية، معظمها رباعية الأبواغ (وأحيانًا ثنائية الأبواغ)، بقياس ٢٥–٣٦ × ٥–١٠ ميكرومتر ومزودة بوصلات مشبكية؛ وتغيب السيستيدات الحقيقية، وإن كانت توجد في بعض العينات خلايا هامشية متناثرة هراوية إلى كروية معنقة بقياس ٢٢–٢٦ × ١٠–١٥ ميكرومتر.",
+        "stipe": "يبلغ ارتفاع الساق ٣–٨ سم (وأحيانًا ٢٫٥–١٠ سم) وسمكها في الأعلى ٠٫٥–٢ سم، وعادة ما تنتفخ بوضوح نحو الأسفل مكونة قاعدة هراوية أو بصلية يصل عرضها إلى ٣–٤ سم، وإن كانت العينات المسنة قد تبدو شبه أسطوانية. لونها بني رمادي باهت أو برتقالي مصفر شاحب أو بني مبيض وعادة ما تكون أفتح قليلًا من القبعة، وهي ليفية طوليًا وتفتقر إلى الحلقة والغمد، وتغطي قاعدتها غزول فطرية بيضاء كثيفة شبيهة باللباد. داخلها مصمت وإسفنجي، ثم يصبح مقسمًا إلى حجيرات أو أجوف مع التقدم في العمر.",
+        "flesh": "اللحم طري وإسفنجي وأبيض، وقد يميل أحيانًا قليلًا إلى الرمادي المصفر أو الأصفر الباهت عند قاعدة الساق، ولا يتغير لونه عند القطع ويتشبع بالماء بسهولة في الطقس الرطب. طعمه معتدل غير مميز، ورائحته ضعيفة إلى عطرية حلوة لطيفة أو فاكهية أو متبلة أو تذكّر بشكل خفيف باللوز المر.",
+        "sporePrint": "أبيض إلى كريمي باهت. تبلغ أبعاد الأبواغ الدعامية ٦–١٠ × ٣٫٥–٥ ميكرومتر (كما سُجّلت قياسات أصغر تبلغ ٤٫٥–٧ × ٣–٤ ميكرومتر)، وهي إهليلجية أو بيضوية أو كمثرية ضيقة شبيهة بالدمعة، ملساء تحت المجهر الضوئي، شفافة عديمة اللون، وغير نشوية.",
+        "habitat": "رمّي — مع أن بعض الباحثين يعدونه ذا جذر فطري خارجي (إكتوميكوريزي) — على التربة الرملية أو الطميية الحمضية في الغابات الصنوبرية والمختلطة والنفضية (خاصة تحت الصنوبر والتنوب والزان)، وكذلك في أحراش العرعر والأراضي البور، وأحيانًا في المروج غير المحسّنة. تظهر الأجسام الثمرية منفردة أو متناثرة أو في مجموعات صغيرة بين الإبر وفرشة الأوراق والأعشاب أساسًا من يوليو إلى نوفمبر، وقد تظهر أحيانًا في وقت مبكر منذ مايو أو تستمر حتى يناير في المناخات المحيطية المعتدلة.",
+        "uses": "غير موصى به للأكل، وسام عند تناوله مع الكحول. رغم أن بعض المصادر القديمة كانت تدرجه أحيانًا كفطر صالح للأكل ذي جودة رديئة وقوام إسفنجي، فإن تناوله مع الكحول أو قبل شربه بساعات يمكن أن يسبب تفاعلًا شبيهًا بالديسلفرام يشمل احمرار الوجه وصداعًا نابضًا وتورم اليدين، وقد تتكرر الأعراض عند شرب الكحول في اليوم التالي؛ كما يمكن أن يسبب اضطرابًا معديًا معويًا لدى الأشخاص الحساسين.",
+        "confusion": "يتميز Clitocybe nebularis بحجمه الأكبر ولونه الرمادي الأفتح، ولحمه الأكثر تماسكًا، ورائحته الحلوة الحامضية الأقوى، وصفائحه المتزاحمة التي تنفصل بسهولة عن القبعة، وساقه الأقل انتفاخًا عند القاعدة. أما Infundibulicybe geotropa فينمو أكبر حجمًا بألوان بنية مصفرة دافئة، وقاعدة ساق ذات لحم متماسك، ورائحة اللوز المر. ويحمل Clitocybe costata ألوانًا أكثر ميلًا إلى البني المحمر وحافة قبعة مضلعة تظل ملتفة للداخل ويفتقر عادة إلى الحدبة المركزية. وفي غرب أمريكا الشمالية، يكون Ampulloclitocybe avellaneialba أكبر حجمًا بقبعة أغمق وصفائح بيضاء نقية بدلًا من الصفراء الكريمية.",
+        "notes": "عُزلت من الأجسام الثمرية خمسة مشتقات للأحماض الدهنية قادرة على تثبيط إنزيم ديهيدروجيناز الألدهيد في المختبر، غير أن المركب الدقيق المسؤول عن عدم تحمل الكحول لدى البشر لم يُؤكد بعد. وتُصاب الأجسام الثمرية المسنة أحيانًا بالفطر ذي الصفائح المتطفل على الفطريات Volvariella surrecta، كما سُجّل تغذي الحشرات البالغة من خنفساء Tritoma humeralis عليها."
+      },
+      "bg": {
+        "description": "Често срещана горска пластинчата гъба, която расте поединично, разпръснато или на малки групи върху почва сред иглички и листна постилка в иглолистни, смесени и широколистни гори, както и в пущинаци с пирен. Широко разпространена в цяла Европа от Испания до Исландия и Скандинавия, тя се среща също в Северна Америка, Азия и Австралия.",
+        "cap": "Гуглата е с диаметър 3–8 см (понякога 2–10 см), отначало полусферична до широко изпъкнала с подвит ръб, след което се разперва и в центъра става вдлъбната или плитко фуниевидна, като запазва ниска, тъпа, гъбеста централна гърбичка. Повърхността е гладка до фино влакнеста или дребно кадифена, суха или леко мазна при влажно време, сиво-кафява до маслиненокафява, най-тъмна в центъра и избледняваща към отчетливо по-светлия, почти белезникав ръб, понякога с по-тъмни воднисти петна край ръба; разтвор на KOH не дава реакция върху повърхността на гуглата.",
+        "hymenium": "Ламелите са дълбоко низбягващи, умерено редки до гъсти, сравнително широки, меки и с чести по-къси ламелули, понякога разклонени близо до пънчето. Отначало белезникави, с узряването стават кремави или бледо восъчножълти, а в старост покафеняват, с гладки ръбове, които с възрастта стават вълнообразни. Базидиите са бухалковидни до почти бухалковидни, предимно четириспорови (понякога двуспорови), с размери 25–36 × 5–10 мкм и с катарами; истински цистиди липсват, макар че в някои находки се срещат разпръснати бухалковидни до сферопедункулатни крайни клетки с размери 22–26 × 10–15 мкм.",
+        "stipe": "Пънчето е високо 3–8 см (понякога 2,5–10 см) и дебело 0,5–2 см в горната част, като обикновено се разширява силно надолу в бухалковидна или луковицовидна основа с ширина до 3–4 см, макар при по-стари екземпляри да може да е почти цилиндрично. Бледо сиво-кафяво, охрено или белезникавокафяво и обикновено малко по-светло от гуглата, то е надлъжно влакнесто, без пръстен и волва, и има гъст бял филцов мицел по основата. Вътрешността е плътна и гъбеста, като с възрастта става камерна или куха.",
+        "flesh": "Месото е меко, гъбесто и бяло – в основата на пънчето понякога слабо жълтеникавосиво или бледожълто –, не променя цвета си при разрез и лесно се напоява с вода във влажно време. Вкусът е мек и неопределен, а миризмата е слаба до приятно сладко-ароматна, плодова, пикантна или леко напомняща горчиви бадеми.",
+        "sporePrint": "Споровият прашец е бял до бледокремав. Базидиоспорите са с размери 6–10 × 3,5–5 мкм (регистрирани са и по-малки стойности от 4,5–7 × 3–4 мкм), елипсовидни, яйцевидни или тясно сълзовидни, гладки под светлинен микроскоп, хиалинни и неамилоидни.",
+        "habitat": "Сапротрофна – макар някои автори да я разглеждат като ектомикоризна – върху кисели песъчливи или глинести почви в иглолистни, смесени и широколистни гори (особено под бор, смърч и бук), както и в хвойнови храсталаци, пиренови пущинаци и понякога по неторени тревисти терени. Плодните тела се появяват поединично, разпръснато или на малки групи сред иглички, листна постилка и трева главно от юли до ноември, като понякога поникват още през май или се задържат до януари при мек океански климат.",
+        "uses": "Не се препоръчва за консумация и е отровна при прием с алкохол. Въпреки че по-стари източници понякога я посочват като ядлива с ниско, гъбесто качество, консумацията ѝ заедно с алкохол или часове преди пиене на алкохол може да предизвика дисулфирамоподобна реакция със зачервяване на лицето, пулсиращо главоболие и подуване на ръцете, която може да се повтори при употреба на алкохол на следващия ден; при чувствителни хора може да причини и стомашно-чревно неразположение.",
+        "confusion": "Сивата орешарка (Clitocybe nebularis) е по-едра и по-светлосива, с по-плътно месо, по-силна сладко-кисела миризма, гъсти ламели, които лесно се отделят от гуглата, и по-слабо удебелено пънче. Infundibulicybe geotropa достига по-големи размери с топли жълто-кафяви оттенъци, плътно месо в основата на пънчето и миризма на горчиви бадеми. Clitocybe costata има по-червеникавокафяво оцветяване, трайно подвит, оребрен ръб на гуглата и обикновено няма централна гърбичка. В западната част на Северна Америка Ampulloclitocybe avellaneialba е по-едра, с по-тъмна гугла и чисто бели, а не кремавожълти ламели.",
+        "notes": "От плодните тела са изолирани пет производни на мастни киселини, способни да инхибират алдехиддехидрогеназата in vitro, въпреки че точното съединение, отговорно за алкохолната непоносимост при човека, остава непотвърдено. Старите плодни тела понякога се колонизират от микопаразитната пластинчата гъба Volvariella surrecta, а е регистрирано и храненето върху тях на възрастни индивиди на бръмбара Tritoma humeralis."
+      },
+      "cs": {
+        "description": "Běžná lesní lupenatá houba, která roste jednotlivě, roztroušeně nebo v malých skupinách na půdě mezi jehličím a listovým opadem v jehličnatých, smíšených i listnatých lesích a na vřesovištích. Je hojně rozšířena po celé Evropě od Španělska po Island a Skandinávii, vyskytuje se také v Severní Americe, Asii a Austrálii.",
+        "cap": "Klobouk měří 3–8 cm v průměru (ojediněle 2–10 cm), zpočátku je polokulovitý až široce vyklenutý s podvinutým okrajem, později se rozprostírá a uprostřed bývá vmáčklý nebo mělce nálevkovitý, přičemž si uchovává nízký, tupý, houbovitý středový hrbol. Povrch je hladký až jemně vláknitý nebo drobně plstnatý, suchý či za vlhka lehce mastný, šedohnědý až olivově hnědý, nejtmavší ve středu a směrem k výrazně světlejšímu, téměř bělavému okraji blednoucí, někdy s tmavšími vodnatými skvrnami u okraje; roztok KOH na povrchu klobouku nevyvolává žádnou reakci.",
+        "hymenium": "Lupeny jsou hluboce sbíhavé, středně řídké až hustší, poměrně široké, měkké a prostoupené četnými kratšími lupénky, u třeně občas vidličnatě větvené. Zpočátku jsou bělavé, v dospělosti krémové nebo bledě voskově žluté a ve stáří hnědnou, s hladkým ostřím, které se stářím vlní. Bazidie jsou kyjovité až téměř kyjovité, převážně čtyřvýtrusé (občas dvouvýtrusé), měří 25–36 × 5–10 µm a mají přezky; pravé cystidy chybějí, ačkoli v některých sběrech se vyskytují roztroušené kyjovité až kulovitě stopkaté okrajové buňky o rozměrech 22–26 × 10–15 µm.",
+        "stipe": "Třeň je vysoký 3–8 cm (ojediněle 2,5–10 cm) a v horní části silný 0,5–2 cm, směrem dolů se typicky výrazně rozšiřuje v kyjovitou nebo hlízovitou bázi širokou až 3–4 cm, i když starší plodnice mohou mít třeň téměř válcovitý. Je bledě šedohnědý, okrově nažloutlý nebo bělavě hnědý a obvykle o něco světlejší než klobouk, podélně vláknitý, bez prstenu a pochvy, s hustým bílým plstnatým myceliem na bázi. Uvnitř je plný a houbovitý, stářím se stává komůrkatým až dutým.",
+        "flesh": "Dužnina je měkká, houbovitá a bílá – na bázi třeně někdy slabě žlutošedá nebo bledě žlutá –, na řezu nemění barvu a za vlhkého počasí snadno nasákne vodou. Chuť je mírná a nevýrazná, vůně slabá až příjemně nasládle aromatická, ovocná, kořenitá nebo lehce připomínající hořké mandle.",
+        "sporePrint": "Výtrusný prach je bílý až bledě krémový. Bazidiospory měří 6–10 × 3,5–5 µm (zaznamenány jsou i menší hodnoty 4,5–7 × 3–4 µm), jsou elipsoidní, vejčité nebo úzce slzovité, pod světelným mikroskopem hladké, hyalinní a neamyloidní.",
+        "habitat": "Saprotrofní – některými autory však řazená k ektomykorhizním druhům – na kyselých písčitých nebo hlinitých půdách v jehličnatých, smíšených a listnatých lesích (zejména pod borovicemi, smrky a buky), dále v jalovcových křovinách, na vřesovištích a občas na nehnojených travnatých plochách. Plodnice vyrůstají jednotlivě, roztroušeně nebo v malých skupinách mezi jehličím, spadaným listím a v trávě hlavně od července do listopadu, ojediněle se objevují už v květnu nebo vytrvávají až do ledna v mírném oceánském podnebí.",
+        "uses": "Ke konzumaci se nedoporučuje a při požití s alkoholem je jedovatá. Přestože ji starší prameny občas uvádějí jako jedlou houbu podřadné, houbovité jakosti, její konzumace společně s alkoholem nebo několik hodin před jeho požitím může vyvolat reakci podobnou účinku disulfiramu se zarudnutím obličeje, pulzující bolestí hlavy a otokem rukou, která se může opakovat i při požití alkoholu následující den; u citlivých osob může rovněž vyvolat zažívací potíže.",
+        "confusion": "Strmělka mlženka (Clitocybe nebularis) je větší a světleji šedá, má pevnější dužninu, výraznější nasládle nakyslou vůni, husté lupeny snadno oddělitelné od klobouku a méně nápadně ztlustlý třeň. Strmělka veliká (Infundibulicybe geotropa) dorůstá větších rozměrů, má teplé žlutohnědé odstíny, pevnou dužninu v bázi třeně a vůni po hořkých mandlích. Strmělka žebrovaná (Clitocybe costata) má více červenohnědé zbarvení, trvale podvinutý, žebrovaný okraj klobouku a obvykle postrádá středový hrbol. V západní části Severní Ameriky roste větší Ampulloclitocybe avellaneialba s tmavším kloboukem a čistě bílými, nikoli krémově žlutými lupeny.",
+        "notes": "Z plodnic bylo izolováno pět derivátů mastných kyselin schopných inhibovat aldehyddehydrogenázu in vitro, přesná sloučenina odpovědná za nesnášenlivost alkoholu u člověka však zůstává nepotvrzena. Staré plodnice občas kolonizuje mykoparazitická lupenatá houba Volvariella surrecta a bylo zaznamenáno, že se jimi živí dospělci brouka Tritoma humeralis."
+      },
+      "da": {
+        "description": "En almindelig skovsvamp, der vokser enkeltvis, spredt eller i små grupper på jorden blandt nåle- og løvstrøelse i nåle-, blandings- og løvskove samt på heder. Den er vidt udbredt i hele Europa fra Spanien til Island og Skandinavien og forekommer også i Nordamerika, Asien og Australien.",
+        "cap": "Hatten måler 3–8 cm i diameter (undtagelsesvis 2–10 cm) og er først halvkugleformet til bredt hvælvet med indrullet rand, hvorefter den flader ud og bliver nedtrykt i midten eller fladt tragtformet, mens den bevarer en lav, stump, svampet pukkel i midten. Overfladen er glat til fint fibret eller meget fint filtet, tør eller let fedtet i fugtigt vejr, gråbrun til olivenbrun, mørkest i midten og blegnende mod en tydeligt lysere, næsten hvidlig rand, undertiden med mørkere vandige pletter nær randen; KOH giver ingen reaktion på hatoverfladen.",
+        "hymenium": "Lamellerne er dybt nedløbende, moderat fjerne til tætte, ret brede, bløde og iblandet talrige kortere lameller, undertiden gaffeldelte nær stokken. Først hvidlige, modner de til cremefarvede eller blegt voksgule og bliver brunlige med alderen, med glatte ægge, der bliver bølgede ved modenhed. Basidierne er kølleformede til næsten kølleformede, mest firesporede (undertiden tosporede), måler 25–36 × 5–10 µm og har øskner; ægte cystider mangler, selvom spredte kølleformede til stilket-kugleformede randceller på 22–26 × 10–15 µm forekommer i nogle fund.",
+        "stipe": "Stokken er 3–8 cm høj (undtagelsesvis 2,5–10 cm) og 0,5–2 cm tyk foroven, og svulmer typisk tydeligt op nedefter til en kølleformet eller knoldet basis op til 3–4 cm bred, selvom ældre frugtlegemer kan være næsten cylindriske. Den er blegt gråbrun, læderfarvet eller hvidligbrun, oftest lidt lysere end hatten, længdefibret, uden ring eller skede og beklædt med tæt hvidt, filtet mycelium ved basis. Indvendigt er den kompakt og svampet, senere kamret eller hul.",
+        "flesh": "Blødt, svampet og hvidt – undertiden svagt gulgråt eller bleggult ved stokbasis – uforanderligt ved gennemskæring og let vandtrukket i vådt vejr. Smagen er mild og ukarakteristisk, og lugten er svag til behageligt sødligt aromatisk, frugtig, krydret eller svagt mindende om bitre mandler.",
+        "sporePrint": "Hvidt til blegt cremefarvet. Basidiosporerne måler 6–10 × 3,5–5 µm (mindre mål på 4,5–7 × 3–4 µm er også registreret), er ellipsoide, ægformede eller smalt dråbeformede, glatte i lysmikroskop, hyaline og inamyloide.",
+        "habitat": "Saprotrof – selvom nogle forfattere regner den som ektomykorrhizadannende – på sur sand- eller lerjord i nåle-, blandings- og løvskove (især under fyr, gran og bøg) samt i enebærkrat, på heder og undtagelsesvis på ugødsket græsland. Frugtlegemerne fremkommer enkeltvis, spredt eller i små grupper blandt nåle, løvstrøelse og græs hovedsageligt fra juli til november, i milde oceaniske klimaer lejlighedsvis allerede fra maj eller helt ind i januar.",
+        "uses": "Frarådes til spisning og er giftig i kombination med alkohol. Selvom ældre kilder lejlighedsvis omtaler den som spiselig af ringe, svampet kvalitet, kan indtagelse sammen med eller timer før alkohol fremkalde en disulfiram-lignende reaktion med ansigtsrødme, dunkende hovedpine og hævede hænder, som kan vende tilbage ved alkoholindtag næste dag; den kan også give mave-tarm-gener hos følsomme personer.",
+        "confusion": "Tåge-tragthat (Clitocybe nebularis) er større og lysere grå med fastere kød, kraftigere sødligt-syrlig lugt, tætte lameller der let løsner sig fra hatten, og en mindre markant knoldet stok. Munkehat (Infundibulicybe geotropa) bliver større med varme læderbrune nuancer, fastkødet stokbasis og lugt af bitre mandler. Clitocybe costata har mere rødbrune farver, en vedvarende indrullet, ribbet hatrand og mangler typisk en central pukkel. I det vestlige Nordamerika er Ampulloclitocybe avellaneialba større med en mørkere hat og rent hvide snarere end creme-gule lameller.",
+        "notes": "Fem fedtsyrederivater, der kan hæmme aldehyddehydrogenase in vitro, er isoleret fra frugtlegemerne, men det præcise stof, der forårsager alkoholintolerans hos mennesker, er endnu ikke bekræftet. Gamle frugtlegemer koloniseres lejlighedsvis af den mykoparasitiske hatsvamp Volvariella surrecta, og voksne individer af billen Tritoma humeralis er observeret ædende på dem."
+      },
+      "de": {
+        "description": "Ein häufiger Waldpilz, der einzeln, verstreut oder in kleinen Gruppen auf dem Boden zwischen Nadel- und Laubstreu in Nadel-, Misch- und Laubwäldern sowie in Heiden wächst. Er ist in ganz Europa von Spanien bis Island und Skandinavien weit verbreitet und kommt auch in Nordamerika, Asien und Australien vor.",
+        "cap": "Der 3–8 cm (gelegentlich 2–10 cm) breite Hut ist zunächst halbkugelig bis breit gewölbt mit eingerolltem Rand, flacht dann ab und wird in der Mitte niedergedrückt oder flach trichterförmig, behält jedoch einen niedrigen, stumpfen, schwammigen zentralen Buckel. Die glatte bis fein faserige oder sehr fein filzige Oberfläche ist trocken oder bei Feuchtigkeit leicht schmierig, graubraun bis olivbraun, in der Mitte am dunkelsten und zum deutlich helleren, fast weißlichen Rand hin verblassend, mitunter mit dunkleren, wässrigen Flecken nahe dem Rand; KOH ruft auf der Hutoberfläche keine Reaktion hervor.",
+        "hymenium": "Die Lamellen laufen tief am Stiel herab, stehen mäßig entfernt bis gedrängt, sind recht breit, weich und mit zahlreichen kürzeren Lamelletten untermischt, nahe dem Stiel gelegentlich gegabelt. Anfangs weißlich, färben sie sich bei Reife cremefarben bis blass wachsgelb und im Alter bräunlich, mit glatten, im Alter welligen Schneiden. Die Basidien sind keulig bis fast keulig, meist viersporig (gelegentlich zweisporig), messen 25–36 × 5–10 µm und tragen Schnallen; echte Zystiden fehlen, allerdings kommen in manchen Aufsammlungen vereinzelte keulige bis gestielt-kugelige Randzellen von 22–26 × 10–15 µm vor.",
+        "stipe": "Der 3–8 cm (gelegentlich 2,5–10 cm) lange und oben 0,5–2 cm dicke Stiel schwillt zur Basis hin typischerweise deutlich zu einer keuligen oder knolligen, bis 3–4 cm breiten Basis an, obwohl ältere Fruchtkörper nahezu zylindrisch sein können. Er ist blass graubraun, lederfarben oder weißlich-braun, meist etwas heller als der Hut, längsfaserig, ohne Ring oder Volva, und an der Basis von dichtem, weißem, filzigem Myzel überzogen. Innen ist er voll und schwammig, im Alter gekammert oder hohl.",
+        "flesh": "Weich, schwammig und weiß, in der Stielbasis mitunter schwach gelblich-grau oder blassgelb, im Schnitt unveränderlich und bei feuchtem Wetter rasch wasserdurchtränkt. Der Geschmack ist mild und unauffällig, der Geruch schwach bis angenehm süßlich-aromatisch, fruchtig, würzig oder leicht an Bittermandeln erinnernd.",
+        "sporePrint": "Weiß bis blass cremefarben. Die Basidiosporen messen 6–10 × 3,5–5 µm (kleinere Bereiche von 4,5–7 × 3–4 µm sind ebenfalls belegt), sind ellipsoid, eiförmig oder schmal tränenförmig, unter dem Lichtmikroskop glatt, hyalin und inamyloid.",
+        "habitat": "Saprotroph – von manchen Autoren jedoch als ektomykorrhizabildend angesehen – auf sauren Sand- oder Lehmböden in Nadel-, Misch- und Laubwäldern (besonders unter Kiefer, Fichte und Buche) sowie in Wacholdergebüschen, Heiden und gelegentlich auf ungedüngtem Grünland. Die Fruchtkörper erscheinen einzeln, verstreut oder in kleinen Gruppen zwischen Nadeln, Laubstreu und Gras vor allem von Juli bis November, in milden ozeanischen Klimaten gelegentlich schon ab Mai oder noch bis in den Januar hinein.",
+        "uses": "Nicht als Speisepilz empfohlen und in Verbindung mit Alkohol giftig. Obwohl ältere Quellen ihn gelegentlich als minderwertigen, schwammigen Speisepilz anführen, kann der Verzehr zusammen mit oder Stunden vor Alkoholkonsum eine Disulfiram-ähnliche Reaktion mit Gesichtsrötung, pochenden Kopfschmerzen und geschwollenen Händen auslösen, die bei erneutem Alkoholkonsum am nächsten Tag wiederkehren kann; bei empfindlichen Personen kann er zudem Magen-Darm-Beschwerden hervorrufen.",
+        "confusion": "Die Nebelkappe (Clitocybe nebularis) ist größer und heller grau, mit festerem Fleisch, stärkerem süßlich-säuerlichem Geruch, gedrängten, leicht vom Hut ablösbaren Lamellen und weniger deutlich knolligem Stiel. Der Mönchskopf (Infundibulicybe geotropa) wird größer, zeigt warme ockerbräunliche Töne, eine festfleischige Stielbasis und einen Bittermandelgeruch. Der Kerbrandige Trichterling (Clitocybe costata) ist rötlicher braun, hat einen dauerhaft eingerollten, gerippten Hutrand und meist keinen zentralen Buckel. Im westlichen Nordamerika ist Ampulloclitocybe avellaneialba größer, hat einen dunkleren Hut und rein weiße statt creme-gelbliche Lamellen.",
+        "notes": "Aus den Fruchtkörpern wurden fünf Fettsäurederivate isoliert, die in vitro die Aldehyddehydrogenase hemmen, wobei die genaue für die menschliche Alkoholunverträglichkeit verantwortliche Verbindung noch nicht abschließend bestätigt ist. Alte Fruchtkörper werden gelegentlich vom mykoparasitischen Pilz Volvariella surrecta besiedelt, und ausgewachsene Käfer der Art Tritoma humeralis wurden beim Fressen an ihnen beobachtet."
+      },
+      "en": {
+        "description": "A common woodland agaric that grows singly, scattered, or in small groups on soil among conifer needles and leaf litter in coniferous, mixed, and deciduous forests, as well as heathland. Widespread across Europe from Spain to Iceland and Scandinavia, it also occurs across North America, Asia, and Australia.",
+        "cap": "Measuring 3–8 cm across (occasionally 2–10 cm), the cap starts hemispherical to broadly convex with an incurved margin, then flattens and becomes centrally depressed or shallowly funnel-shaped while keeping a low, blunt, spongy central umbo. Smooth to finely fibrillose or minutely felted, dry or slightly greasy when wet, it is grey-brown to olive-brown, darkest at the centre and fading toward a distinctly paler, almost whitish margin, sometimes with darker watery spots near the edge; KOH gives no reaction on the cap surface.",
+        "hymenium": "The gills are deeply decurrent, moderately spaced to close, fairly broad, soft, and interspersed with frequent shorter lamellulae, occasionally forking near the stipe. Whitish at first, they mature to cream or pale waxy yellow and turn brownish in old age, with smooth edges that become wavy with maturity. Basidia are clavate to subclavate, mostly four-spored (occasionally two-spored), and measure 25–36 × 5–10 µm with clamp connections; true cystidia are absent, though scattered clavate to sphaeropedunculate marginal cells measuring 22–26 × 10–15 µm occur in some collections.",
+        "stipe": "Measuring 3–8 cm tall (occasionally 2.5–10 cm) and 0.5–2 cm thick above, the stipe typically swells markedly toward the bottom into a club-shaped or bulbous base up to 3–4 cm wide, though older specimens can be nearly cylindrical. Pale greyish-brown, buff, or whitish-brown and usually slightly paler than the cap, it is longitudinally fibrillose, lacks a ring or volva, and bears dense white felt-like mycelium over the base. The interior is solid and spongy, becoming chambered or hollow with age.",
+        "flesh": "Soft, spongy, and white—sometimes faintly yellowish-grey or pale yellow at the stipe base—unchanging when cut and readily becoming waterlogged in wet weather. The taste is mild and indistinct, and the odour is weak to pleasantly sweet-aromatic, fruity, spicy, or faintly reminiscent of bitter almonds.",
+        "sporePrint": "White to pale cream. Basidiospores measure 6–10 × 3.5–5 µm (smaller ranges of 4.5–7 × 3–4 µm are also recorded), are ellipsoid, ovoid, or narrowly tear-shaped, smooth under light microscopy, hyaline, and inamyloid.",
+        "habitat": "Saprotrophic—though treated as ectomycorrhizal by some authors—on acidic sandy or loamy soils in coniferous, mixed, and deciduous woodlands (especially under pine, spruce, and beech), as well as juniper scrub, heathland, and occasionally unimproved grassland. Fruit bodies appear singly, scattered, or in small groups among needles, leaf litter, and grass mainly from July to November, occasionally emerging as early as May or lingering into January in mild oceanic climates.",
+        "uses": "Not recommended for the table and poisonous when consumed with alcohol. Although older accounts occasionally list it as edible of poor, spongy quality, eating it alongside or hours before drinking alcohol can provoke a disulfiram-like reaction with facial flushing, throbbing headache, and swollen hands, which may recur if alcohol is consumed the next day; it can also cause gastrointestinal upset in sensitive people.",
+        "confusion": "Clitocybe nebularis is larger and paler grey, with firmer flesh, a stronger sweetish-sour odour, crowded gills that separate readily from the cap, and a less markedly bulbous stipe. Infundibulicybe geotropa grows larger with warm tan-buff tones, a firm-fleshed stipe base, and a bitter-almond odour. Clitocybe costata has more reddish-brown colours, a persistently inrolled, ribbed cap margin, and typically lacks a central umbo. In western North America, Ampulloclitocybe avellaneialba is larger with a darker cap and pure white rather than cream-yellow gills.",
+        "notes": "Five fatty acid derivatives capable of inhibiting aldehyde dehydrogenase in vitro have been isolated from the fruit bodies, though the exact compound responsible for human alcohol intolerance remains unconfirmed. Old fruit bodies are occasionally colonized by the mycoparasitic agaric Volvariella surrecta, and adults of the beetle Tritoma humeralis have been recorded feeding on them."
+      },
+      "es": {
+        "description": "Seta de bosque común con láminas que crece de forma solitaria, dispersa o en pequeños grupos sobre el suelo, entre acículas de coníferas y hojarasca, en bosques de coníferas, mixtos y de frondosas, así como en brezales. Ampliamente distribuida por Europa, desde España hasta Islandia y Escandinavia, también aparece en Norteamérica, Asia y Australia.",
+        "cap": "De 3–8 cm de diámetro (ocasionalmente 2–10 cm), el sombrero es inicialmente hemisférico a anchamente convexo con el margen incurvado, luego se aplana y se deprime en el centro o adopta una forma ligeramente infundibuliforme, conservando un mamelón central bajo, obtuso y esponjoso. Liso a finamente fibrilloso o diminutamente afieltrado, seco o algo grasiento en tiempo húmedo, es de color pardo grisáceo a pardo oliváceo, más oscuro en el centro y más claro hacia un margen netamente pálido, casi blanquecino, a veces con manchas acuosas más oscuras cerca del borde; el KOH no produce reacción en la superficie del sombrero.",
+        "hymenium": "Las láminas son profundamente decurrentes, de moderadamente espaciadas a apretadas, bastante anchas, blandas e intercaladas con numerosas lamélulas más cortas, ocasionalmente bifurcadas cerca del pie. Blanquecinas al principio, maduran a color crema o amarillo céreo pálido y se vuelven parduzcas con la edad, con aristas lisas que se tornan onduladas al madurar. Los basidios son claviformes a subclaviformes, en su mayoría tetraspóricos (ocasionalmente bispóricos), y miden 25–36 × 5–10 µm con fíbulas; carece de cistidios verdaderos, aunque en algunas recolecciones aparecen células marginales dispersas, claviformes a esferopedunculadas, de 22–26 × 10–15 µm.",
+        "stipe": "De 3–8 cm de altura (ocasionalmente 2,5–10 cm) y 0,5–2 cm de grosor en la parte superior, el pie suele ensancharse notablemente hacia abajo formando una base claviforme o bulbosa de hasta 3–4 cm de ancho, aunque los ejemplares viejos pueden ser casi cilíndricos. De color pardo grisáceo pálido, ocre claro o pardo blanquecino y por lo general algo más pálido que el sombrero, es longitudinalmente fibrilloso, carece de anillo y de volva, y presenta un denso micelio blanco de aspecto afieltrado en la base. El interior es macizo y esponjoso, volviéndose cavernoso o hueco con la edad.",
+        "flesh": "Blanda, esponjosa y blanca —a veces ligeramente gris amarillenta o amarillo pálido en la base del pie—, inmutable al corte y fácilmente empapada de agua en tiempo húmedo. El sabor es suave e indistinto, y el olor varía de débil a agradablemente dulce y aromático, afrutado, especiado o con un ligero recuerdo a almendras amargas.",
+        "sporePrint": "Blanca a crema pálido. Las basidiosporas miden 6–10 × 3,5–5 µm (también se registran rangos menores de 4,5–7 × 3–4 µm), son elipsoides, ovoides o estrechamente lacrimoides, lisas al microscopio óptico, hialinas e inamiloides.",
+        "habitat": "Saprótrofo —aunque considerado ectomicorrícico por algunos autores— en suelos ácidos arenosos o francos de bosques de coníferas, mixtos y de frondosas (especialmente bajo pino, pícea y haya), así como en enebrales, brezales y ocasionalmente pastizales no mejorados. Los cuerpos fructíferos aparecen solitarios, dispersos o en pequeños grupos entre acículas, hojarasca y hierba principalmente de julio a noviembre, pudiendo brotar ya en mayo o persistir hasta enero en climas oceánicos suaves.",
+        "uses": "No recomendada para la mesa y tóxica cuando se consume con alcohol. Aunque relatos antiguos la citan ocasionalmente como comestible de calidad pobre y esponjosa, ingerirla junto con alcohol o unas horas antes de beberlo puede provocar una reacción de tipo disulfiram con enrojecimiento facial, cefalea pulsátil e hinchazón de las manos, que puede reaparecer si se vuelve a consumir alcohol al día siguiente; también puede causar trastornos gastrointestinales en personas sensibles.",
+        "confusion": "Clitocybe nebularis es más grande y de color gris más pálido, con carne más firme, un olor dulzón-ácido más intenso, láminas apretadas que se separan con facilidad del sombrero y un pie menos marcadamente bulboso. Infundibulicybe geotropa alcanza mayor tamaño, con tonos tostados cálidos, base del pie de carne firme y olor a almendras amargas. Clitocybe costata presenta colores más pardo rojizos, un margen del sombrero persistentemente enrollado y acanalado, y suele carecer de mamelón central. En el oeste de Norteamérica, Ampulloclitocybe avellaneialba es más grande, con el sombrero más oscuro y láminas blanco puro en lugar de amarillo crema.",
+        "notes": "De los cuerpos fructíferos se han aislado cinco derivados de ácidos grasos capaces de inhibir la aldehído deshidrogenasa in vitro, aunque el compuesto exacto responsable de la intolerancia al alcohol en humanos sigue sin confirmarse. Los ejemplares viejos son colonizados ocasionalmente por la seta micoparásita Volvariella surrecta, y se ha registrado que los adultos del escarabajo Tritoma humeralis se alimentan de ellos."
+      },
+      "et": {
+        "description": "Tavaline metsades kasvav lehikseen, mis kasvab üksikult, hajusalt või väikeste rühmadena maapinnal okaste ja lehekõdu seas okas-, sega- ja lehtmetsades ning nõmmedel. Laialt levinud kogu Euroopas Hispaaniast Islandi ja Skandinaaviani ning esineb ka Põhja-Ameerikas, Aasias ja Austraalias.",
+        "cap": "Kübar on 3–8 cm lai (harva 2–10 cm), algul poolkerajas kuni laialt kumer sisserullunud servaga, hiljem lameneb ning muutub keskelt nõgusaks või madalalt lehterjaks, säilitades madala, tömbi ja käsnja keskmise kühmukese. Pind on sile kuni peenekiuline või peenviltjas, kuiv või märjana kergelt rasvane; värvuselt hallikaspruun kuni oliivpruun, keskelt kõige tumedam ning heledamaks muutuv selgelt kahvatuma, peaaegu valkja serva suunas, mõnikord serva lähedal tumedamate vesiste laikudega. KOH ei anna kübara pinnal reaktsiooni.",
+        "hymenium": "Eoslehed on sügavalt jalale laskuvad, keskmise tihedusega kuni tihedad, üsna laiad, pehmed, vaheldudes rohkete lühemate vahelehekestega ja harunedes mõnikord jala lähedal. Algul valkjad eoslehed muutuvad küpsedes kreemikaks või kahvatu vahakollaseks ning vananedes pruunikaks; servad on siledad ja muutuvad vanemana laineliseks. Basiidiumid on nuijad kuni peaaegu nuijad, enamasti nelja eosega (mõnikord kahe eosega), mõõtmetega 25–36 × 5–10 µm ja pannaldega; tõelised tsüstiidid puuduvad, kuigi mõnes leius esineb hajusaid nuijaid kuni kerajas-varrelisi servarakke mõõtmetega 22–26 × 10–15 µm.",
+        "stipe": "Jalg on 3–8 cm pikk (harva 2,5–10 cm) ja ülaosas 0,5–2 cm jäme ning jämeneb allapoole tüüpiliselt tugevalt nuijaks või muguljaks, kuni 3–4 cm laiuseks aluseks, kuigi vanemad viljakehad võivad olla peaaegu silindrilised. Kahvatu hallikaspruun, ookerpruun või valkjaspruun ja tavaliselt kübarast veidi heledam jalg on pikikiuline, rõnga ja tupeta ning selle alust katab tihe valge viltjas mütseel. Seest on jalg täis ja käsnjas, vananedes muutub kambriliseks või õõnsaks.",
+        "flesh": "Seeneliha on pehme, käsnjas ja valge — jala alusel mõnikord nõrgalt kollakashall või kahvatukollane —, lõikel värvust ei muuda ning vettib niiske ilmaga kergesti. Maitse on mahe ja mittemidagiütlev, lõhn nõrk kuni meeldivalt magus-aromaatne, puuviljane, vürtsikas või meenutab õrnalt mõrumandlit.",
+        "sporePrint": "Valge kuni kahvatukreem. Basidiospoorid on mõõtmetega 6–10 × 3,5–5 µm (teada on ka väiksemaid vahemikke 4,5–7 × 3–4 µm), ellipsikujulised, munajad või kitsalt pisarakujulised, valgusmikroskoobis siledad, värvitud ja mitteamüloidsed.",
+        "habitat": "Saprotroofne — kuigi mõned autorid peavad seda ektomükoriisat moodustavaks — happelistel liiva- või savimuldadel okas-, sega- ja lehtmetsades (eriti männi, kuuse ja pöögi all), samuti kadastikes, nõmmedel ja aeg-ajalt väetamata rohumaadel. Viljakehad ilmuvad üksikult, hajusalt või väikeste rühmadena okaste, lehekõdu ja rohu seas peamiselt juulist novembrini, pehme merelise kliimaga aladel mõnikord juba mais või püsides jaanuarini.",
+        "uses": "Toiduks ei soovitata ning koos alkoholiga tarbides mürgine. Kuigi vanemates allikates mainitakse seda vahel kehva, käsnja kvaliteediga söögiseenena, võib selle söömine koos alkoholiga või tunde enne alkoholi joomist esile kutsuda disulfiraamitaolise reaktsiooni näo punetuse, pulseeriva peavalu ja käte tursega, mis võib korduda ka järgmisel päeval alkoholi tarvitades; tundlikel inimestel võib see põhjustada ka seedehäireid.",
+        "confusion": "Clitocybe nebularis on suurem ja heledam hall, tihkema seenelihaga, tugevama magushapu lõhnaga, tihedate ja kübarast kergesti eralduvate eoslehtedega ning vähem selgelt mugulja jalaga. Infundibulicybe geotropa kasvab suuremaks, on soojade kollakaspruunide toonidega, tihke seenelihaga jala alusega ja mõrumandlilõhnaga. Clitocybe costata on punakaspruunima värvusega, püsivalt sisserullunud ja ribilise kübaraservaga ning sel puudub tavaliselt keskmine kühm. Põhja-Ameerika lääneosas kasvav Ampulloclitocybe avellaneialba on suurem, tumedama kübaraga ning selle eoslehed on kreemikaskollaste asemel puhasvalged.",
+        "notes": "Viljakehadest on eraldatud viis rasvhappederivaati, mis pärsivad in vitro aldehüüddehüdrogenaasi, kuid täpne ühend, mis põhjustab inimestel alkoholitalumatust, on seni kinnitamata. Vanu viljakehi asustab aeg-ajalt mükoparasiitne lehikseen Volvariella surrecta ning on täheldatud, et neist toituvad mardika Tritoma humeralis valmikud."
+      },
+      "fa": {
+        "description": "قارچی تیغه‌دار و رایج در جنگل‌هاست که به‌صورت تکی، پراکنده یا در دسته‌های کوچک روی خاک میان سوزن‌برگ‌ها و لاشبرگ در جنگل‌های سوزنی‌برگ، آمیخته و پهن‌برگ و همچنین خلنگزارها می‌روید. این گونه در سراسر اروپا از اسپانیا تا ایسلند و اسکاندیناوی پراکنش گسترده‌ای دارد و در آمریکای شمالی، آسیا و استرالیا نیز یافت می‌شود.",
+        "cap": "قطر کلاهک ۳–۸ سانتی‌متر (گاه ۲–۱۰ سانتی‌متر) است و در آغاز نیم‌کروی تا پهن‌محدب با لبه‌ای برگشته به درون است؛ سپس پهن می‌شود و در مرکز فرورفته یا کم‌عمق قیفی‌شکل می‌گردد، در حالی که برآمدگی مرکزی کوتاه، کند و اسفنجی خود را حفظ می‌کند. سطح آن صاف تا ریزالیافی یا بسیار ظریف نمدی، خشک یا در هوای مرطوب اندکی چرب است؛ رنگ آن خاکستری‌قهوه‌ای تا زیتونی‌قهوه‌ای است که در مرکز تیره‌تر بوده و به سوی لبه‌ای به‌وضوح روشن‌تر و تقریباً سفیدرنگ کم‌رنگ می‌شود و گاهی لکه‌های آب‌گرفتهٔ تیره‌تری نزدیک لبه دارد؛ محلول KOH بر سطح کلاهک هیچ واکنشی نشان نمی‌دهد.",
+        "hymenium": "تیغه‌ها به‌طور عمیق روی ساقه امتداد می‌یابند، فاصلهٔ متوسط تا نسبتاً نزدیک دارند، تقریباً پهن و نرم هستند، با تیغه‌های کوتاه‌تر متعدد درآمیخته‌اند و گاهی نزدیک ساقه دوشاخه می‌شوند. در ابتدا سفیدرنگ‌اند و با رسیدن به کرم یا زرد مومی کم‌رنگ درمی‌آیند و در پیری قهوه‌ای می‌شوند؛ لبهٔ آن‌ها صاف است و با بلوغ موج‌دار می‌گردد. بازیدی‌ها چماقی تا نیمه‌چماقی، اغلب چهارهاگی (گاه دوهاگی)، به اندازهٔ ۲۵–۳۶ × ۵–۱۰ میکرومتر و دارای اتصال سگکی هستند؛ سیستیدیوم‌های حقیقی وجود ندارند، هرچند در برخی نمونه‌ها یاخته‌های حاشیه‌ای پراکندهٔ چماقی تا کروی‌پایه‌دار به اندازهٔ ۲۲–۲۶ × ۱۰–۱۵ میکرومتر دیده می‌شوند.",
+        "stipe": "ساقه ۳–۸ سانتی‌متر ارتفاع (گاه ۲٫۵–۱۰ سانتی‌متر) و در بخش بالایی ۰٫۵–۲ سانتی‌متر ضخامت دارد و معمولاً به سمت پایین به‌طور چشمگیری متورم شده و پایه‌ای چماقی‌شکل یا پیازی تا عرض ۳–۴ سانتی‌متر می‌سازد، هرچند نمونه‌های مسن‌تر می‌توانند تقریباً استوانه‌ای باشند. رنگ آن خاکستری‌قهوه‌ای کم‌رنگ، نخودی یا قهوه‌ای مایل به سفید و معمولاً اندکی روشن‌تر از کلاهک است؛ به‌صورت طولی الیافی بوده، فاقد حلقه و غلاف است و روی پایهٔ آن میسلیوم سفید، متراکم و نمدمانند دیده می‌شود. درون آن توپر و اسفنجی است و با گذشت زمان حفره‌دار یا توخالی می‌شود.",
+        "flesh": "گوشت نرم، اسفنجی و سفید است — گاهی در پایهٔ ساقه اندکی خاکستری مایل به زرد یا زرد کم‌رنگ می‌شود — هنگام برش تغییر رنگ نمی‌دهد و در هوای مرطوب به‌راحتی آب‌گرفته می‌گردد. طعم آن ملایم و نامشخص است و بویی ضعیف تا خوشایند و شیرین‌معطر، میوه‌ای، ادویه‌ای یا اندکی یادآور بادام تلخ دارد.",
+        "sporePrint": "سفید تا کرم کم‌رنگ است. هاگ‌های بازیدی ۶–۱۰ × ۳٫۵–۵ میکرومتر اندازه دارند (محدودهٔ کوچک‌تر ۴٫۵–۷ × ۳–۴ میکرومتر نیز ثبت شده است)، بیضی، تخم‌مرغی یا اشکی‌شکل باریک هستند و زیر میکروسکوپ نوری صاف، بی‌رنگ و شفاف و غیرنشاسته‌ای‌اند.",
+        "habitat": "ساپروتروف است — هرچند برخی نویسندگان آن را اکتومیکوریز می‌دانند — و روی خاک‌های شنی یا لومی اسیدی در جنگل‌های سوزنی‌برگ، آمیخته و پهن‌برگ (به‌ویژه زیر کاج، نوئل و راش) و نیز در بوته‌زارهای ارس، خلنگزارها و گاهی علفزارهای دست‌نخورده می‌روید. اندام‌های بارده به‌صورت تکی، پراکنده یا در دسته‌های کوچک میان سوزن‌برگ‌ها، لاشبرگ و علف‌ها عمدتاً از ژوئیه تا نوامبر ظاهر می‌شوند و در اقلیم‌های معتدل اقیانوسی گاهی از مه می‌رویند یا تا ژانویه باقی می‌مانند.",
+        "uses": "برای مصرف خوراکی توصیه نمی‌شود و در صورت مصرف همراه با الکل سمی است. اگرچه گزارش‌های قدیمی‌تر گاهی آن را خوراکی با کیفیت ضعیف و بافت اسفنجی برشمرده‌اند، خوردن آن همراه با نوشیدنی‌های الکلی یا چند ساعت پیش از مصرف الکل می‌تواند واکنشی شبه‌دی‌سولفیرام همراه با برافروختگی صورت، سردرد ضربان‌دار و تورم دست‌ها ایجاد کند که ممکن است با مصرف الکل در روز بعد نیز عود نماید؛ همچنین در افراد حساس می‌تواند باعث ناراحتی گوارشی شود.",
+        "confusion": "گونهٔ Clitocybe nebularis بزرگ‌تر و به رنگ خاکستری روشن‌تر است، گوشت سفت‌تر و بوی شیرین‌ترش قوی‌تری دارد، تیغه‌های متراکم آن به‌آسانی از کلاهک جدا می‌شوند و پایهٔ ساقه‌اش تورم پیازی کمتری دارد. گونهٔ Infundibulicybe geotropa بزرگ‌تر می‌روید، ته‌رنگ‌های گرم برنزه تا نخودی، پایهٔ ساقه با گوشت سفت و بوی بادام تلخ دارد. گونهٔ Clitocybe costata رنگ‌های قهوه‌ای مایل به قرمزتری دارد، لبهٔ کلاهکش همواره به درون پیچیده و شیاردار است و معمولاً فاقد برآمدگی مرکزی است. در غرب آمریکای شمالی، گونهٔ Ampulloclitocybe avellaneialba بزرگ‌تر است و کلاهکی تیره‌تر و تیغه‌هایی کاملاً سفید به‌جای کرم‌زرد دارد.",
+        "notes": "پنج مشتق اسید چرب با توانایی مهار آنزیم آلدهید دهیدروژناز در شرایط آزمایشگاهی از اندام‌های بارده جدا شده است، اما ترکیب دقیق مسئول عدم تحمل الکل در انسان هنوز تأیید نشده است. اندام‌های باردهٔ مسن گاهی توسط قارچ تیغه‌دار قارچ‌انگل Volvariella surrecta کلونیزه می‌شوند و تغذیهٔ حشرات بالغ سوسک Tritoma humeralis از آن‌ها نیز گزارش شده است."
+      },
+      "fi": {
+        "description": "Yleinen metsissä kasvava helttasieni, joka esiintyy yksittäin, hajallaan tai pieninä ryhminä maassa havunneulasten ja lehtikarikkeen seassa havu-, seka- ja lehtimetsissä sekä nummilla. Se on laajalle levinnyt koko Euroopassa Espanjasta Islantiin ja Skandinaviaan, ja sitä tavataan myös Pohjois-Amerikassa, Aasiassa ja Australiassa.",
+        "cap": "Lakki on leveydeltään 3–8 cm (joskus 2–10 cm), aluksi puolipallomainen tai leveän kupera sisäänkiertynein reunoin, myöhemmin laakeneva ja keskeltä kuopalle painuva tai matalan suppilomainen, mutta säilyttää keskellä matalan, tylpän ja sienimäisen kohouman. Pinta on sileä, hienosäikeinen tai hienon huopamainen, kuiva tai kosteana hieman rasvainen; väriltään harmaanruskea tai oliivinruskea, keskeltä tummin ja vaalenee selvästi vaaleampaa, lähes valkeahkoa reunaa kohti, toisinaan reunan lähellä tummempia vesiläikkiä. KOH ei aiheuta reaktiota lakin pinnalla.",
+        "hymenium": "Heltat ovat syvään johteiset, melko harvat tai tiheähköt, melko leveät, pehmeät, ja niiden välissä on runsaasti lyhyempiä välihelttoja; jalan lähellä ne haarautuvat toisinaan. Aluksi valkeahkot heltat muuttuvat vanhemmiten kermanvärisiksi tai vaalean vahankeltaisiksi ja ikääntyessään ruskehtaviksi; terät ovat sileät ja tulevat vanhemmiten aaltoileviksi. Basidit ovat nuijamaisia tai lähes nuijamaisia, enimmäkseen neljäitiöisiä (joskus kaksi-itiöisiä), kooltaan 25–36 × 5–10 µm ja sinkilällisiä; varsinaiset kystidit puuttuvat, vaikka joissakin näytteissä esiintyy yksittäisiä nuijamaisia tai pallopäisen varrellisia reunasoluja, joiden koko on 22–26 × 10–15 µm.",
+        "stipe": "Jalka on 3–8 cm korkea (joskus 2,5–10 cm) ja yläosastaan 0,5–2 cm paksu, ja se paksunee tyveä kohti tyypillisesti selvästi nuijamaiseksi tai mukulamaiseksi, jopa 3–4 cm leveäksi tyveksi, joskin vanhemmat itiöemät voivat olla lähes tasapaksuja. Väriltään vaalean harmaanruskea, okranruskea tai valkeahkonruskea ja yleensä hieman lakkia vaaleampi jalka on pitkittäissäteisesti säikeinen, renkaaton ja tupeton, ja sen tyveä peittää tiheä valkoinen huopamainen rihmasto. Sisältä jalka on täyteinen ja sienimäinen, vanhemmiten lokeroinen tai ontto.",
+        "flesh": "Malto on pehmeää, sienimäistä ja valkoista — jalan tyvessä joskus heikosti kellertävänharmaata tai vaaleankeltaista —, leikkauspinnasta muuttumatonta, ja se vettyy helposti sateisella säällä. Maku on mieto ja huomaamaton, ja tuoksu on heikko tai miellyttävän makean aromaattinen, hedelmäinen, mausteinen tai heikosti karvasmantelia muistuttava.",
+        "sporePrint": "Valkoinen tai vaalean kermanvärinen. Basidiosporit ovat kooltaan 6–10 × 3,5–5 µm (myös pienempiä arvoja 4,5–7 × 3–4 µm on ilmoitettu), soikeita, munanmuotoisia tai kapean pisaramaisia, valomikroskoopissa sileitä, värittömiä ja inamyloideja.",
+        "habitat": "Lahottaja — joskin osa tutkijoista pitää sitä ektomykorritsaisena — happamilla hiekka- tai savimailla havu-, seka- ja lehtimetsissä (erityisesti männyn, kuusen ja pyökin alla) sekä katajikoissa, nummilla ja toisinaan luonnonniityillä. Itiöemät ilmestyvät yksittäin, hajallaan tai pieninä ryhminä neulasten, lehtikarikkeen ja ruohon sekaan pääasiassa heinäkuusta marraskuuhun, leudoissa meri-ilmastoissa toisinaan jo toukokuussa tai säilyen tammikuulle saakka.",
+        "uses": "Ei suositella ruokasieneksi, ja alkoholin kanssa nautittuna myrkyllinen. Vaikka vanhemmat lähteet mainitsevat sen ajoittain heikkolaatuisena, sienimäisenä ruokasienenä, sen syöminen alkoholin kanssa tai tunteja ennen alkoholin nauttimista voi aiheuttaa antabusreaktion kaltaisen myrkytyksen, johon liittyy kasvojen punoitusta, jyskyttävää päänsärkyä ja käsien turvotusta, ja oireet voivat uusiutua seuraavana päivänä alkoholia juotaessa; herkillä henkilöillä se voi aiheuttaa myös ruoansulatuskanavan oireita.",
+        "confusion": "Clitocybe nebularis on suurempi ja vaaleamman harmaa, sen malto on kiinteämpää, tuoksu voimakkaamman makeanhapan, tiheät heltat irtoavat helposti lakista ja jalka on vähemmän selvästi mukulamainen. Infundibulicybe geotropa kasvaa suuremmaksi, on lämpimän kellanruskea, sen jalan tyvi on kiinteämaltoinen ja tuoksu muistuttaa karvasmantelia. Clitocybe costata on punaruskeampi, sen lakin reuna pysyy sisäänkiertyneenä ja uurteisena, ja keskuskohouma yleensä puuttuu. Pohjois-Amerikan länsiosissa Ampulloclitocybe avellaneialba on suurempi, tummempilakkinen ja sillä on kermankeltaisten sijaan puhtaan valkoiset heltat.",
+        "notes": "Itiöemistä on eristetty viisi rasvahappojohdannaista, jotka estävät aldehydidehydrogenaasia in vitro, mutta tarkkaa yhdistettä, joka aiheuttaa alkoholi-intoleranssin ihmisellä, ei ole vielä vahvistettu. Vanhojen itiöemien loisena kasvaa toisinaan mykoparasiittinen helttasieni Volvariella surrecta, ja kovakuoriaisen Tritoma humeralis aikuisten on havaittu syövän niitä."
+      },
+      "fr": {
+        "description": "Champignon forestier commun qui pousse isolément, dispersé ou en petits groupes sur le sol parmi les aiguilles de conifères et la litière de feuilles dans les forêts de conifères, mixtes et de feuillus, ainsi que dans les landes. Largement répandu dans toute l'Europe de l'Espagne à l'Islande et à la Scandinavie, il se rencontre également en Amérique du Nord, en Asie et en Australie.",
+        "cap": "Mesurant 3–8 cm de diamètre (parfois 2–10 cm), le chapeau est d'abord hémisphérique à largement convexe avec une marge enroulée, puis s'étale et se déprime au centre ou devient peu profondément infundibuliforme tout en conservant un mamelon central bas, obtus et spongieux. Lisse à finement fibrilleux ou très finement feutré, sec ou légèrement gras par temps humide, il est gris-brun à brun olive, plus foncé au centre et pâlissant vers une marge nettement plus claire, presque blanchâtre, parfois marquée de taches aqueuses plus sombres près du bord ; la potasse (KOH) ne provoque aucune réaction sur la cuticule.",
+        "hymenium": "Les lames sont profondément décurrentes, moyennement espacées à serrées, assez larges, molles et entremêlées de nombreuses lamellules plus courtes, parfois fourchues près du pied. D'abord blanchâtres, elles deviennent crème ou jaune cireux pâle à maturité, puis brunâtres avec l'âge, avec une arête lisse qui devient ondulée en vieillissant. Les basides sont clavées à subclavées, majoritairement tétrasporiques (parfois bisporiques), mesurent 25–36 × 5–10 µm et portent des boucles ; les vraies cystides sont absentes, bien que des cellules marginales éparses, clavées à sphéropédonculées, mesurant 22–26 × 10–15 µm, soient observées dans certaines récoltes.",
+        "stipe": "Mesurant 3–8 cm de hauteur (parfois 2,5–10 cm) et 0,5–2 cm d'épaisseur au sommet, le pied s'élargit typiquement de façon marquée vers le bas en une base clavée ou bulbeuse atteignant 3–4 cm de large, bien que les exemplaires âgés puissent être presque cylindriques. Gris-brun pâle, chamois ou brun blanchâtre et généralement un peu plus pâle que le chapeau, il est fibrilleux longitudinalement, dépourvu d'anneau et de volve, et revêtu à la base d'un mycélium blanc feutré dense. L'intérieur est plein et spongieux, devenant caverneux ou creux avec l'âge.",
+        "flesh": "Molle, spongieuse et blanche — parfois faiblement gris jaunâtre ou jaune pâle à la base du pied — immuable à la coupe et s'imbibant facilement d'eau par temps humide. La saveur est douce et peu marquée, et l'odeur est faible à agréablement douce-aromatique, fruitée, épicée ou rappelant faiblement l'amande amère.",
+        "sporePrint": "Blanche à crème pâle. Les basidiospores mesurent 6–10 × 3,5–5 µm (des valeurs plus faibles de 4,5–7 × 3–4 µm sont également rapportées), sont ellipsoïdes, ovoïdes ou étroitement larmiformes, lisses en microscopie optique, hyalines et inamyloïdes.",
+        "habitat": "Saprotrophe — bien que considéré comme ectomycorhizien par certains auteurs — sur sols acides sableux ou limoneux dans les forêts de conifères, mixtes et de feuillus (surtout sous pins, épicéas et hêtres), ainsi que dans les landes à genévriers, les landes et parfois les prairies non amendées. Les fructifications apparaissent isolées, dispersées ou en petits groupes parmi les aiguilles, la litière de feuilles et l'herbe principalement de juillet à novembre, apparaissant parfois dès mai ou persistant jusqu'en janvier dans les climats océaniques doux.",
+        "uses": "Déconseillé pour la table et toxique lorsqu'il est consommé avec de l'alcool. Bien que d'anciens ouvrages le mentionnent parfois comme comestible de médiocre qualité spongieuse, sa consommation accompagnée d'alcool ou plusieurs heures avant d'en boire peut déclencher une réaction de type disulfirame avec rougeur du visage, céphalée pulsatile et gonflement des mains, susceptible de récidiver en cas de prise d'alcool le lendemain ; il peut également provoquer des troubles gastro-intestinaux chez les personnes sensibles.",
+        "confusion": "Le clitocybe nébuleux (Clitocybe nebularis) est plus grand et d'un gris plus pâle, avec une chair plus ferme, une odeur douceâtre-acidulée plus prononcée, des lames serrées facilement séparables du chapeau et un pied moins nettement bulbeux. Le clitocybe géotrope (Infundibulicybe geotropa) est plus grand, de teinte chamois fauve chaude, avec une base du pied à chair ferme et une odeur d'amande amère. Clitocybe costata présente des teintes plus brun rougeâtre, une marge piléique durablement enroulée et côtelée, et est généralement dépourvu de mamelon central. Dans l'ouest de l'Amérique du Nord, Ampulloclitocybe avellaneialba est plus grand, avec un chapeau plus sombre et des lames blanc pur plutôt que jaune crème.",
+        "notes": "Cinq dérivés d'acides gras capables d'inhiber l'aldéhyde déshydrogénase in vitro ont été isolés des fructifications, mais le composé exact responsable de l'intolérance à l'alcool chez l'humain reste à confirmer. Les vieilles fructifications sont occasionnellement colonisées par le champignon mycoparasite Volvariella surrecta, et des adultes du coléoptère Tritoma humeralis ont été observés en train de s'en nourrir."
+      },
+      "he": {
+        "description": "פטריית יער נפוצה בעלת דפים הגדלה ביחידות, בפזור או בקבוצות קטנות על הקרקע בין מחטי מחטניים ונשורת עלים ביערות מחטניים, מעורבים ונשירים, וכן בבתות אברש. היא נפוצה ברחבי אירופה מספרד ועד איסלנד וסקנדינביה, ומופיעה גם בצפון אמריקה, אסיה ואוסטרליה.",
+        "cap": "רוחב הכובע 3–8 ס\"מ (לעתים 2–10 ס\"מ); בתחילה הוא חצי-כדורי עד קמור רחב עם שוליים כפופים פנימה, ולאחר מכן משתטח ונעשה שקוע במרכזו או דמוי משפך רדוד תוך שמירה על פיטם מרכזי נמוך, קהה וספוגי. פני השטח חלקים עד סיביים בעדינות או לבודים קלות, יבשים או מעט שמנוניים ברטיבות; הצבע חום-אפרפר עד חום-זית, הכהה ביותר במרכז ומתבהר בהדרגה לעבר שוליים בהירים בבירור, כמעט לבנבנים, לעתים עם כתמים מימיים כהים יותר סמוך לשפה; תמיסת KOH אינה גורמת לתגובה על פני הכובע.",
+        "hymenium": "הדפים גולשים עמוק על הרגל, במרווח בינוני עד צפופים, רחבים למדי, רכים ומשובצים תדיר בדפי ביניים קצרים יותר, ולעתים מתפצלים סמוך לרגל. בתחילה הם לבנבנים, עם ההבשלה הופכים לשמנת או צהוב שעוותי חיוור ומשחימים בזקנה, ושפתם החלקה נעשית גלית בבגרות. הבסידיות דמויות אלה עד תת-אלתיות, לרוב בעלות ארבעה נבגים (לעתים שניים), במידות 25–36 × 5–10 µm עם אבזמי חיבור; ציסטידיות אמיתיות חסרות, אך באוספים אחדים מופיעים תאי שפה פזורים דמויי אלה או כדוריים-נישאים על גבעולית במידות 22–26 × 10–15 µm.",
+        "stipe": "גובה הרגל 3–8 ס\"מ (לעתים 2.5–10 ס\"מ) ועובייה בחלקה העליון 0.5–2 ס\"מ; לרוב היא מתנפחת באופן ניכר כלפי מטה לבסיס דמוי אלה או בולבוסי ברוחב של עד 3–4 ס\"מ, אף שפרטים מבוגרים עשויים להיות כמעט גליליים. צבעה חום-אפרפר חיוור, בז' או חום-לבנבן ובדרך כלל מעט בהיר יותר מהכובע; היא סיבית לאורכה, חסרת טבעת ונרתיק, ונושאת על בסיסה תפטיר לבן צפוף ולבוד. תוכה מלא וספוגי, והופך למחורר או חלול עם הגיל.",
+        "flesh": "הבשר רך, ספוגי ולבן — לעתים אפרפר-צהבהב קלות או צהוב חיוור בבסיס הרגל — אינו משנה את צבעו בחיתוך ונספג בקלות במים במזג אוויר רטוב. הטעם עדין ולא מובחן, והריח חלש עד מתקתק-ארומטי נעים, פירותי, מתובל או מזכיר קלות שקדים מרים.",
+        "sporePrint": "לבן עד שמנת חיוור. הבסידיוספורים במידות 6–10 × 3.5–5 µm (נרשמו גם טווחים קטנים יותר של 4.5–7 × 3–4 µm), אליפסואידיים, ביציים או צרים דמויי דמעה, חלקים במיקרוסקופ אור, שקופים ובלתי עמילואידיים.",
+        "habitat": "סאפרוטרופית — אם כי חלק מהחוקרים רואים בה אקטומיקוריזית — על קרקעות חומציות חוליות או חמריות ביערות מחטניים, מעורבים ונשירים (במיוחד תחת אורן, אשוחית ואשור), וכן בחורשי ערער, בתות אברש ולעתים באחואים טבעיים. גופי הפרי מופיעים ביחידות, בפזור או בקבוצות קטנות בין מחטים, נשורת עלים ועשב בעיקר מיולי עד נובמבר, ולעתים מבצבצים כבר במאי או נמשכים עד ינואר באקלים אוקייני מתון.",
+        "uses": "אינה מומלצת למאכל ורעילה בצריכה עם אלכוהול. אף שתיאורים ישנים יותר מציינים אותה לעתים כאכילה באיכות ירודה וספוגית, אכילתה יחד עם אלכוהול או שעות אחדות לפני שתייתו עלולה לעורר תגובה דמוית דיסולפיראם עם הסמקה בפנים, כאב ראש פועם ונפיחות בידיים, העלולה לחזור אם שותים אלכוהול למחרת; היא עלולה גם לגרום להפרעות במערכת העיכול אצל אנשים רגישים.",
+        "confusion": "Clitocybe nebularis גדולה יותר ואפורה בהירה יותר, בעלת בשר מוצק יותר, ריח מתקתק-חמצמץ חזק יותר, דפים צפופים הנפרדים בקלות מהכובע ורגל בולבוסית פחות בבירור. Infundibulicybe geotropa גדולה יותר, בעלת גוני חום-בז' חמים, בסיס רגל בעל בשר מוצק וריח שקדים מרים. Clitocybe costata בעלת צבעים חומים-אדמדמים יותר, שולי כובע מגולגלים פנימה ומצולעים באופן קבוע, ובדרך כלל חסרת פיטם מרכזי. במערב צפון אמריקה, Ampulloclitocybe avellaneialba גדולה יותר, בעלת כובע כהה יותר ודפים לבנים טהורים במקום צהוב-שמנת.",
+        "notes": "מגופי הפרי בודדו חמישה נגזרי חומצות שומן המסוגלים לעכב אלדהיד דהידרוגנאז במבחנה, אם כי התרכובת המדויקת האחראית לאי-סבילות לאלכוהול בבני אדם טרם אומתה. גופי פרי זקנים מיושבים לעתים בידי הפטרייה הטפילית Volvariella surrecta, ותועדו בוגרים של החיפושית Tritoma humeralis הניזונים מהם."
+      },
+      "hi": {
+        "description": "यह जंगल में पाया जाने वाला एक सामान्य गिल्स वाला मशरूम है, जो शंकुधारी, मिश्रित और पर्णपाती वनों के साथ-साथ हीथलैंड में भी चीड़ की सुइयों और गिरी हुई पत्तियों के बीच मिट्टी पर अकेले, छितरे हुए या छोटे समूहों में उगता है। यूरोप में स्पेन से आइसलैंड और स्कैंडिनेविया तक व्यापक रूप से फैला यह कवक उत्तरी अमेरिका, एशिया और ऑस्ट्रेलिया में भी पाया जाता है।",
+        "cap": "3–8 cm चौड़ी (कभी-कभी 2–10 cm) टोपी शुरुआत में अंदर की ओर मुड़े हुए किनारे के साथ अर्धगोलाकार से चौड़ी उत्तल होती है, फिर चपटी होकर बीच में धंसी हुई या उथले कीप के आकार की हो जाती है, जबकि बीच में एक निचला, कुंद और स्पंजी उभार बना रहता है। चिकनी से लेकर बारीक रेशेदार या हल्की नमदा जैसी सतह वाली यह टोपी सूखी या गीली होने पर हल्की चिकनाई लिए होती है; इसका रंग धूसर-भूरे से जैतूनी-भूरा होता है, जो केंद्र में सबसे गहरा और स्पष्ट रूप से अधिक हल्के, लगभग सफेदी लिए हुए किनारे की ओर फीका पड़ता जाता है, तथा कभी-कभी किनारे के पास गहरे जलीय धब्बे होते हैं; टोपी की सतह पर KOH से कोई प्रतिक्रिया नहीं होती।",
+        "hymenium": "गिल्स डंठल पर गहराई तक नीचे उतरते हैं, मध्यम दूरी से सटे हुए, काफी चौड़े और नरम होते हैं, तथा इनके बीच बार-बार छोटे उप-गिल्स होते हैं जो कभी-कभी डंठल के पास द्विशाखित हो जाते हैं। शुरुआत में सफेदी लिए हुए ये गिल्स परिपक्व होने पर क्रीम या हल्के मोमी पीले हो जाते हैं और पुरानी अवस्था में भूरे पड़ जाते हैं; इनके चिकने किनारे परिपक्व होने पर लहरदार हो जाते हैं। बेसिडियम गदाकार से उप-गदाकार, अधिकतर चार-बीजाणु वाले (कभी-कभी दो-बीजाणु वाले) होते हैं और क्लैंप कनेक्शन सहित 25–36 × 5–10 µm माप के होते हैं; वास्तविक सिस्टिडिया अनुपस्थित होते हैं, हालांकि कुछ संग्रहों में 22–26 × 10–15 µm माप की छितरी हुई गदाकार से गोलाकार-वृंत वाली सीमांत कोशिकाएं मिलती हैं।",
+        "stipe": "3–8 cm लंबा (कभी-कभी 2.5–10 cm) और ऊपर से 0.5–2 cm मोटा डंठल आमतौर पर नीचे की ओर स्पष्ट रूप से फूलकर 3–4 cm चौड़ा गदाकार या कंदिल आधार बनाता है, हालांकि पुराने नमूने लगभग बेलनाकार हो सकते हैं। हल्का धूसर-भूरा, मटमैला पीला-भूरा या सफेदी लिए भूरा और आमतौर पर टोपी से कुछ अधिक हल्का यह डंठल लंबाई में रेशेदार होता है, इसमें वलय या वोलवा नहीं होता, और आधार पर घना सफेद नमदा जैसा कवकजाल होता है। इसका भीतरी भाग ठोस और स्पंजी होता है, जो उम्र के साथ कोष्ठकयुक्त या खोखला हो जाता है।",
+        "flesh": "नरम, स्पंजी और सफेद — कभी-कभी डंठल के आधार पर हल्का पीला-धूसर या हल्का पीला — काटने पर रंग नहीं बदलता और गीले मौसम में आसानी से पानी सोख लेता है। स्वाद हल्का और अस्पष्ट होता है, तथा गंध हल्की से लेकर सुखद मीठी-सुगंधित, फल जैसी, मसालेदार या हल्के कड़वे बादाम जैसी होती है।",
+        "sporePrint": "सफेद से हल्का क्रीम। बेसिडियोबीजाणु 6–10 × 3.5–5 µm माप के होते हैं (4.5–7 × 3–4 µm के छोटे परास भी दर्ज हैं), दीर्घवृत्ताकार, अंडाकार या संकीर्ण अश्रु-आकार के, प्रकाश सूक्ष्मदर्शी में चिकने, पारदर्शी और गैर-अमाइलॉइड होते हैं।",
+        "habitat": "मृतोपजीवी — हालांकि कुछ लेखकों द्वारा बाह्य-कवकमूलीय (ectomycorrhizal) माना जाता है — जो शंकुधारी, मिश्रित और पर्णपाती वनों (विशेष रूप से पाइन, स्प्रूस और बीच के नीचे) की अम्लीय रेतीली या दोमट मिट्टी के साथ-साथ जूनिपर झाड़ियों, हीथलैंड और कभी-कभी अपरिवर्तित घास के मैदानों में उगता है। फलनकाय मुख्यतः जुलाई से नवंबर तक सुइयों, गिरी हुई पत्तियों और घास के बीच अकेले, छितरे हुए या छोटे समूहों में दिखाई देते हैं, तथा हल्की समुद्री जलवायु में कभी-कभी मई में ही निकल आते हैं या जनवरी तक बने रहते हैं।",
+        "uses": "खाने के लिए अनुशंसित नहीं है और शराब के साथ सेवन करने पर विषाक्त होता है। हालांकि पुराने विवरण कभी-कभी इसे खराब और स्पंजी गुणवत्ता वाले खाद्य के रूप में सूचीबद्ध करते हैं, लेकिन शराब के साथ या शराब पीने से कुछ घंटे पहले इसे खाने से डिसल्फिराम जैसी प्रतिक्रिया हो सकती है, जिसमें चेहरे पर लालिमा, धड़कता हुआ सिरदर्द और हाथों में सूजन शामिल है, और अगले दिन शराब पीने पर यह फिर से हो सकती है; यह संवेदनशील लोगों में जठरांत्र संबंधी परेशानी भी पैदा कर सकता है।",
+        "confusion": "Clitocybe nebularis बड़ा और हल्के धूसर रंग का होता है, इसका गूदा अधिक सख्त, मीठी-खट्टी गंध अधिक तेज, घने गिल्स टोपी से आसानी से अलग होने वाले और डंठल कम स्पष्ट रूप से कंदिल होता है। Infundibulicybe geotropa अधिक बड़ा उगता है, इसमें गर्म भूरे-बादामी रंग, सख्त गूदे वाला डंठल का आधार और कड़वे बादाम जैसी गंध होती है। Clitocybe costata का रंग अधिक लाल-भूरा होता है, टोपी का किनारा लगातार अंदर मुड़ा हुआ और धारीदार रहता है, तथा इसमें आमतौर पर केंद्रीय उभार नहीं होता। पश्चिमी उत्तरी अमेरिका में Ampulloclitocybe avellaneialba बड़ा होता है, जिसकी टोपी अधिक गहरी और गिल्स क्रीम-पीले के बजाय शुद्ध सफेद होते हैं।",
+        "notes": "फलनकायों से पाँच वसा अम्ल व्युत्पन्न अलग किए गए हैं जो इन विट्रो में एल्डिहाइड डिहाइड्रोजनेज को अवरुद्ध करने में सक्षम हैं, हालांकि मनुष्यों में शराब असहिष्णुता के लिए जिम्मेदार सटीक यौगिक की पुष्टि अभी बाकी है। पुराने फलनकायों पर कभी-कभी कवक-परजीवी मशरूम Volvariella surrecta उग आता है, और भृंग Tritoma humeralis के वयस्कों को इन पर भोजन करते दर्ज किया गया है।"
+      },
+      "hr": {
+        "description": "Česta šumska lističarka koja raste pojedinačno, raspršeno ili u manjim skupinama na tlu među iglicama četinjača i otpalim lišćem u crnogoričnim, mješovitim i listopadnim šumama te na vrištinama. Široko je rasprostranjena diljem Europe od Španjolske do Islanda i Skandinavije, a javlja se i u Sjevernoj Americi, Aziji i Australiji.",
+        "cap": "Promjera 3–8 cm (povremeno 2–10 cm), klobuk je u početku polukuglast do široko izbočen s podvrnutim rubom, zatim se izravnava i u sredini ulegne ili postane plitko ljevkast, zadržavajući nisku, tupu, spužvastu središnju izbočinu. Gladak do fino vlaknast ili sitno pustenast, suh ili blago mastan za vlažnog vremena, sivosmeđe do maslinastosmeđe boje, najtamniji u sredini, a prema izrazito svjetlijem, gotovo bjelkastom rubu posvjetljuje, ponekad s tamnijim vodenastim pjegama uz rub; KOH ne daje reakciju na površini klobuka.",
+        "hymenium": "Listići su duboko silazni, umjereno razmaknuti do gusti, prilično široki, mekani, s brojnim kraćim listićima između njih te se povremeno račvaju uz stručak. U početku su bjelkasti, zrenjem postaju krem ili blijedo voštanožuti, a u starosti posmeđe, glatkih oštrica koje s dobi postaju valovite. Bazidiji su batinasti do gotovo batinasti, pretežno četverosporni (povremeno dvosporni), veličine 25–36 × 5–10 µm, s kopčama; prave cistide nedostaju, iako se u nekim nalazima javljaju raspršene batinaste do kuglasto-peteljkaste rubne stanice veličine 22–26 × 10–15 µm.",
+        "stipe": "Visok 3–8 cm (povremeno 2,5–10 cm) i debeo 0,5–2 cm u gornjem dijelu, stručak se prema dnu obično izrazito zadebljava u batinastu ili gomoljastu osnovu široku do 3–4 cm, iako stariji primjerci mogu biti gotovo valjkasti. Blijedo sivosmeđe, oker-smeđe ili bjelkastosmeđe boje i obično nešto svjetliji od klobuka, uzdužno je vlaknast, bez prstena i volve, a pri dnu prekriven gustim bijelim pustenastim micelijem. Unutrašnjost je puna i spužvasta, a u starosti postaje komorasta ili šuplja.",
+        "flesh": "Mekano, spužvasto i bijelo — ponekad blago žućkastosivo ili blijedožuto pri dnu stručka — ne mijenja boju na prerezu i za vlažnog se vremena lako natapa vodom. Okus je blag i neizrazit, a miris slab do ugodno slatkasto-aromatičan, voćni, začinski ili blago podsjeća na gorke bademe.",
+        "sporePrint": "Bijel do blijedokrem. Bazidiospore su veličine 6–10 × 3,5–5 µm (zabilježene su i manje mjere od 4,5–7 × 3–4 µm), elipsoidne, jajolike ili usko suzaste, glatke pod svjetlosnim mikroskopom, hijaline i neamiloidne.",
+        "habitat": "Saprotrofna vrsta — premda je pojedini autori smatraju ektomikoriznom — na kiselim pjeskovitim ili ilovastim tlima u crnogoričnim, mješovitim i listopadnim šumama (osobito pod borom, smrekom i bukvom), kao i u šikarama borovice, na vrištinama te povremeno na negnojenim travnjacima. Plodna tijela pojavljuju se pojedinačno, raspršeno ili u manjim skupinama među iglicama, otpalim lišćem i travom uglavnom od srpnja do studenoga, a u blagim oceanskim klimama povremeno niču već u svibnju ili se zadržavaju do siječnja.",
+        "uses": "Ne preporučuje se za jelo i otrovna je ako se konzumira s alkoholom. Iako je stariji izvori povremeno navode kao jestivu gljivu skromne, spužvaste kakvoće, konzumacija uz alkohol ili nekoliko sati prije pijenja alkohola može izazvati reakciju sličnu disulfiramskoj s crvenilom lica, pulsirajućom glavoboljom i oticanjem šaka, koja se može ponoviti ako se alkohol pije i sljedećeg dana; u osjetljivih osoba može uzrokovati i probavne smetnje.",
+        "confusion": "Clitocybe nebularis je veća i bljeđe siva, s čvršćim mesom, snažnijim slatkasto-kiselkastim mirisom, gustim listićima koji se lako odvajaju od klobuka te manje izrazito zadebljanim stručkom. Infundibulicybe geotropa raste veća, toplih je žućkastosmeđih tonova, ima čvrst stručak pri osnovi i miriše na gorke bademe. Clitocybe costata ima crvenkastosmeđe nijanse, trajno podvrnut, rebrast rub klobuka i u pravilu nema središnju izbočinu. U zapadnoj Sjevernoj Americi Ampulloclitocybe avellaneialba je veća, tamnijeg klobuka i čisto bijelih umjesto kremžutih listića.",
+        "notes": "Iz plodnih tijela izolirano je pet derivata masnih kiselina koji in vitro inhibiraju aldehid-dehidrogenazu, no točan spoj odgovoran za netoleranciju na alkohol u ljudi još nije potvrđen. Stara plodna tijela povremeno kolonizira mikoparazitska lističarka Volvariella surrecta, a zabilježeno je i da se njima hrane odrasli kornjaši vrste Tritoma humeralis."
+      },
+      "hu": {
+        "description": "Gyakori erdei lemezes gomba, amely magányosan, szórtan vagy kisebb csoportokban nő a talajon, tűlevelek és avar között fenyő-, vegyes és lombos erdőkben, valamint fenyéreken. Európa-szerte elterjedt Spanyolországtól Izlandig és Skandináviáig, továbbá előfordul Észak-Amerikában, Ázsiában és Ausztráliában is.",
+        "cap": "Átmérője 3–8 cm (ritkán 2–10 cm), fiatalon félgömb alakú vagy szélesen domború, begöngyölt széllel, majd kiterül, közepe bemélyed vagy sekélyen tölcséressé válik, miközben megőrzi alacsony, tompa, szivacsos középső púpját. Felülete sima, finoman szálas vagy apró pelyhes-nemezes, szárazon matt, nedvesen kissé zsíros tapintású; színe szürkésbarna vagy olívbarna, középen a legsötétebb, a kifejezetten világosabb, csaknem fehéres szél felé fokozatosan halványodik, néha a szél közelében sötétebb, vizenyős foltokkal. A kalapbőrön a KOH nem ad színreakciót.",
+        "hymenium": "A lemezek mélyen lefutók, középsűrűk vagy sűrűk, meglehetősen szélesek, puhák, sok köztes lemezkével, a tönk közelében időnként elágazók. Kezdetben fehéresek, éréskor krémszínűvé vagy halvány viaszsárgává válnak, idős korban megbarnulnak; élük sima, idősebben hullámos. A bazídiumok bunkó vagy csaknem bunkó alakúak, többnyire négyspórásak (ritkán kétspórásak), 25–36 × 5–10 µm méretűek, csattal; valódi cisztídiumok nincsenek, bár egyes gyűjtésekben elszórtan 22–26 × 10–15 µm méretű, bunkó vagy nyeles-gömbös peremsejtek fordulnak elő.",
+        "stipe": "3–8 cm magas (ritkán 2,5–10 cm) és felül 0,5–2 cm vastag, lefelé jellemzően erősen megvastagszik, akár 3–4 cm széles bunkós vagy gumós bázist alkotva, bár az idősebb példányok csaknem hengeresek is lehetnek. Halvány szürkésbarna, okkerbarna vagy fehéresbarna, általában kissé világosabb a kalapnál; hosszában szálas, gallérja és bocskora nincs, tövét pedig sűrű, fehér, nemezes micélium borítja. Belseje tömör és szivacsos, idősebben üregessé vagy csövessé válik.",
+        "flesh": "Puha, szivacsos és fehér — a tönk tövében néha halvány sárgásszürke vagy halványsárga —, vágásra nem színeződik el, nedves időben könnyen megszívja magát vízzel. Íze enyhe és jellegtelen, szaga gyenge vagy kellemesen édeskés-aromás, gyümölcsös, fűszeres, illetve enyhén keserűmandulára emlékeztető.",
+        "sporePrint": "Fehér vagy halvány krémszínű. A bazídiospórák 6–10 × 3,5–5 µm méretűek (kisebb, 4,5–7 × 3–4 µm-es tartományokat is leírtak), ellipszoid, tojásdad vagy keskeny könnycsepp alakúak, fénymikroszkóp alatt simák, hialinok és inamiloidok.",
+        "habitat": "Szaprotróf — bár egyes szerzők ektomikorrhizásnak tekintik — savanyú homok- vagy vályogtalajokon, fenyő-, vegyes és lombos erdőkben (különösen erdeifenyő, lucfenyő és bükk alatt), valamint borókásokban, fenyéreken és alkalmanként műveletlen gyepeken. A termőtestek magányosan, szórtan vagy kisebb csoportokban jelennek meg tűlevelek, avar és fű között főként júliustól novemberig, enyhe óceáni éghajlaton azonban alkalmanként már májusban megjelenhetnek vagy januárig is megmaradhatnak.",
+        "uses": "Étkezésre nem ajánlott, alkohollal együtt fogyasztva pedig mérgező. Bár régebbi források időnként gyenge, szivacsos minőségű ehető gombaként említik, alkohollal együtt vagy alkoholfogyasztás előtt órákkal történő elfogyasztása diszulfirámszerű reakciót válthat ki arcpírral, lüktető fejfájással és kézduzzanattal, amely másnapi alkoholfogyasztáskor is kiújulhat; érzékeny személyeknél gyomor-bélrendszeri panaszokat is okozhat.",
+        "confusion": "A Clitocybe nebularis nagyobb és világosabb szürke, húsa tömörebb, szaga erősebb, édeskés-savanykás, sűrű lemezei könnyen leválnak a kalapról, tönkje pedig kevésbé kifejezetten gumós. Az Infundibulicybe geotropa nagyobb termetű, meleg sárgásbarna-okker árnyalatú, tönkje tövénél tömör húsú, szaga pedig keserűmandulás. A Clitocybe costata vörösesbarnább színű, kalapszéle tartósan begöngyölt és bordázott, és általában hiányzik róla a középső púp. Észak-Amerika nyugati részén az Ampulloclitocybe avellaneialba nagyobb, sötétebb kalapú, lemezei pedig krémsárga helyett tiszta fehérek.",
+        "notes": "A termőtestekből öt olyan zsírsavszármazékot izoláltak, amelyek in vitro gátolják az aldehid-dehidrogenáz enzimet, bár az emberi alkoholintoleranciáért felelős pontos vegyület még nem igazolt. Az idős termőtesteket alkalmanként a Volvariella surrecta mikoparazita lemezes gomba kolonizálja, és megfigyelték, hogy a Tritoma humeralis bogár imágói is táplálkoznak velük."
+      },
+      "id": {
+        "description": "Jamur berlamela hutan yang umum dan tumbuh soliter, tersebar, atau dalam kelompok kecil di tanah di antara jarum konifer dan serasah daun di hutan konifer, hutan campuran, dan hutan berdaun lebar, serta di padang semak. Tersebar luas di seluruh Eropa mulai dari Spanyol hingga Islandia dan Skandinavia, jamur ini juga ditemukan di Amerika Utara, Asia, dan Australia.",
+        "cap": "Berukuran lebar 3–8 cm (terkadang 2–10 cm), tudung awalnya berbentuk setengah bola hingga cembung lebar dengan tepi melengkung ke dalam, lalu mendatar dan mencekung di bagian tengah atau agak berbentuk corong sambil mempertahankan tonjolan tengah yang rendah, tumpul, dan seperti spons. Permukaannya halus hingga berserat halus atau berbulu tipis seperti kain flanel, kering atau sedikit berminyak saat basah, berwarna cokelat keabu-abuan hingga cokelat zaitun, paling gelap di bagian tengah dan memudar ke arah tepi yang jelas lebih pucat dan hampir keputihan, terkadang dengan bercak berair lebih gelap di dekat tepinya; KOH tidak menimbulkan reaksi pada permukaan tudung.",
+        "hymenium": "Lamela sangat menempel menurun pada tangkai, berjarak sedang hingga rapat, cukup lebar, lunak, dan diselingi banyak lamelula yang lebih pendek, terkadang bercabang di dekat tangkai. Awalnya keputihan, lamela matang menjadi krem atau kuning lilin pucat dan berubah kecokelatan saat menua, dengan tepi halus yang menjadi bergelombang saat dewasa. Basidium berbentuk gada hingga agak menyerupai gada, sebagian besar berspora empat (terkadang berspora dua), berukuran 25–36 × 5–10 µm dengan sambungan klem; sistidia sejati tidak ada, meskipun sel tepi berbentuk gada hingga sferopedunkulat berukuran 22–26 × 10–15 µm ditemukan tersebar pada beberapa koleksi.",
+        "stipe": "Berukuran tinggi 3–8 cm (terkadang 2,5–10 cm) dan tebal 0,5–2 cm di bagian atas, tangkai biasanya membengkak nyata ke arah bawah membentuk pangkal berbentuk gada atau membulat hingga selebar 3–4 cm, meskipun spesimen tua dapat hampir silindris. Berwarna cokelat keabu-abuan pucat, cokelat muda kekuningan, atau cokelat keputihan dan biasanya sedikit lebih pucat daripada tudung, permukaannya berserat memanjang, tidak memiliki cincin maupun volva, serta dilapisi miselium putih tebal seperti kain flanel di bagian pangkalnya. Bagian dalamnya padat dan seperti spons, menjadi berongga-rongga atau berlubang seiring bertambahnya usia.",
+        "flesh": "Lunak, seperti spons, dan berwarna putih — terkadang agak abu-abu kekuningan atau kuning pucat di pangkal tangkai — tidak berubah warna saat dipotong dan mudah jenuh air pada cuaca basah. Rasanya ringan dan tidak khas, sedangkan baunya lemah hingga harum manis yang menyenangkan, beraroma buah, rempah, atau samar-samar mengingatkan pada almon pahit.",
+        "sporePrint": "Putih hingga krem pucat. Basidiospora berukuran 6–10 × 3,5–5 µm (kisaran lebih kecil 4,5–7 × 3–4 µm juga tercatat), berbentuk elipsoid, bulat telur, atau sempit menyerupai tetesan air mata, halus di bawah mikroskop cahaya, hialin, dan inamiloid.",
+        "habitat": "Saprotrof — meskipun dianggap ektomikoriza oleh sebagian penulis — pada tanah asam berpasir atau berlempung di hutan konifer, campuran, dan berdaun lebar (terutama di bawah pinus, separ, dan beech), serta semak juniper, padang semak, dan terkadang padang rumput alami. Tubuh buah muncul soliter, tersebar, atau dalam kelompok kecil di antara jarum, serasah daun, dan rumput terutama dari Juli hingga November, terkadang muncul sejak Mei atau bertahan hingga Januari di iklim samudra yang sejuk.",
+        "uses": "Tidak dianjurkan untuk dikonsumsi dan beracun apabila dimakan bersama alkohol. Meskipun catatan lama terkadang mencantumkannya sebagai jamur yang dapat dimakan dengan kualitas buruk dan seperti spons, memakannya bersamaan dengan atau beberapa jam sebelum minum alkohol dapat memicu reaksi menyerupai disulfiram berupa wajah memerah, sakit kepala berdenyut, dan tangan bengkak, yang dapat kambuh jika alkohol diminum pada hari berikutnya; jamur ini juga dapat menyebabkan gangguan pencernaan pada orang yang sensitif.",
+        "confusion": "Clitocybe nebularis berukuran lebih besar dan berwarna abu-abu lebih pucat, dengan daging yang lebih padat, bau manis-asam yang lebih kuat, lamela rapat yang mudah lepas dari tudung, serta tangkai yang tidak terlalu membulat. Infundibulicybe geotropa tumbuh lebih besar dengan warna cokelat muda hangat, pangkal tangkai berdaging padat, dan bau almon pahit. Clitocybe costata memiliki warna lebih cokelat kemerahan, tepi tudung yang tetap menggulung ke dalam dan beralur, serta biasanya tidak memiliki tonjolan tengah. Di Amerika Utara bagian barat, Ampulloclitocybe avellaneialba berukuran lebih besar dengan tudung lebih gelap dan lamela putih murni alih-alih kuning krem.",
+        "notes": "Lima turunan asam lemak yang mampu menghambat aldehida dehidrogenase secara in vitro telah diisolasi dari tubuh buahnya, meskipun senyawa pasti yang menyebabkan intoleransi alkohol pada manusia masih belum terkonfirmasi. Tubuh buah tua terkadang dikolonisasi oleh jamur mikoparasit Volvariella surrecta, dan kumbang dewasa Tritoma humeralis tercatat memakannya."
+      },
+      "it": {
+        "description": "Un fungo boschivo comune che cresce isolato, sparso o in piccoli gruppi sul terreno tra aghi di conifere e lettiera di foglie in boschi di conifere, misti e di latifoglie, nonché nelle brughiere. Ampiamente diffuso in tutta Europa dalla Spagna all'Islanda e alla Scandinavia, è presente anche in Nord America, Asia e Australia.",
+        "cap": "Con un diametro di 3–8 cm (occasionalmente 2–10 cm), il cappello è inizialmente emisferico fino a largamente convesso con margine involuto, poi si appiana e diventa depresso al centro o leggermente imbutiforme mantenendo un umbone centrale basso, ottuso e spugnoso. Liscio fino a finemente fibrilloso o minutamente feltrato, asciutto o leggermente untuoso con tempo umido, è bruno-grigiastro fino a bruno-olivastro, più scuro al centro e schiarente verso un margine nettamente più pallido, quasi biancastro, talvolta con macchie acquose più scure vicino all'orlo; il KOH non produce alcuna reazione sulla superficie pileica.",
+        "hymenium": "Le lamelle sono profondamente decorrenti, da moderatamente spaziate a fitte, piuttosto larghe, molli e intercalate da frequenti lamellule più corte, occasionalmente forcate vicino al gambo. Inizialmente biancastre, maturano verso il crema o il giallo cera pallido e imbruniscono in vecchiaia, con filo liscio che diventa ondulato a maturità. I basidi sono clavati fino a subclavati, per lo più tetrasporici (occasionalmente bisporici), misurano 25–36 × 5–10 µm e presentano giunti a fibbia; i veri cistidi sono assenti, sebbene in alcune raccolte si osservino cellule marginali sparse, da clavate a sferopeduncolate, di 22–26 × 10–15 µm.",
+        "stipe": "Alto 3–8 cm (occasionalmente 2,5–10 cm) e spesso 0,5–2 cm nella parte superiore, il gambo si ingrossa tipicamente in modo marcato verso il basso in una base clavata o bulbosa larga fino a 3–4 cm, sebbene gli esemplari più vecchi possano risultare quasi cilindrici. Di colore bruno-grigiastro pallido, camoscio o bruno-biancastro e solitamente un po' più chiaro del cappello, è fibrilloso longitudinalmente, privo di anello e di volva, e rivestito alla base da un fitto micelio bianco feltrato. All'interno è pieno e spugnoso, diventando cavernoso o cavo con l'età.",
+        "flesh": "Molle, spugnosa e bianca — talvolta debolmente grigio-giallastra o giallo pallido alla base del gambo — immutabile al taglio e facilmente imbibita d'acqua con tempo piovoso. Il sapore è mite e poco definito, e l'odore varia da debole a gradevolmente dolce-aromatico, fruttato, speziato o leggermente simile alle mandorle amare.",
+        "sporePrint": "Bianca fino a crema pallido. Le basidiospore misurano 6–10 × 3,5–5 µm (sono riportati anche intervalli minori di 4,5–7 × 3–4 µm), sono ellissoidi, ovoidali o strettamente lacrimiformi, lisce al microscopio ottico, ialine e inamiloidi.",
+        "habitat": "Saprotrofo — sebbene considerato ectomicorrizico da alcuni autori — su suoli acidi sabbiosi o limosi in boschi di conifere, misti e di latifoglie (soprattutto sotto pino, abete rosso e faggio), nonché in ginepreti, brughiere e occasionalmente praterie non concimate. I corpi fruttiferi compaiono isolati, sparsi o in piccoli gruppi tra aghi, lettiera di foglie ed erba principalmente da luglio a novembre, comparendo occasionalmente già a maggio o persistendo fino a gennaio nei climi oceanici miti.",
+        "uses": "Sconsigliato per il consumo e velenoso se assunto con alcol. Sebbene fonti più datate lo indichino talvolta come commestibile di scarsa qualità spugnosa, consumarlo insieme all'alcol o ore prima di berlo può provocare una reazione simile a quella da disulfiram, con arrossamento del viso, cefalea pulsante e gonfiore alle mani, che può ripresentarsi se si assume alcol il giorno seguente; può inoltre causare disturbi gastrointestinali nelle persone sensibili.",
+        "confusion": "Clitocybe nebularis è più grande e di un grigio più pallido, con carne più soda, odore dolciastro-acidulo più intenso, lamelle fitte facilmente separabili dal cappello e gambo meno marcatamente bulboso. Infundibulicybe geotropa cresce più grande con calde tonalità camoscio-ocra, base del gambo a carne soda e odore di mandorle amare. Clitocybe costata presenta colori più bruno-rossastri, margine del cappello persistentemente involuto e costoluto, ed è tipicamente priva di umbone centrale. Nel Nord America occidentale, Ampulloclitocybe avellaneialba è più grande, con cappello più scuro e lamelle bianco puro anziché giallo-crema.",
+        "notes": "Dai corpi fruttiferi sono stati isolati cinque derivati di acidi grassi capaci di inibire l'aldeide deidrogenasi in vitro, ma il composto esatto responsabile dell'intolleranza all'alcol nell'uomo resta da confermare. I vecchi corpi fruttiferi sono occasionalmente colonizzati dal fungo micoparassita Volvariella surrecta, e adulti del coleottero Tritoma humeralis sono stati osservati mentre se ne nutrono."
+      },
+      "ja": {
+        "description": "針葉樹林、混交林、広葉樹林およびヒース地の針葉や落葉が積もった土壌上に、単生、散生または小さな群れをつくって発生する一般的な林地のハラタケ類です。スペインからアイスランド、スカンジナビアに至るヨーロッパ全域に広く分布し、北アメリカ、アジア、オーストラリアにも見られます。",
+        "cap": "傘の直径は3–8 cm（まれに2–10 cm）で、初めは半球形から広いまんじゅう形で縁が内側に巻いていますが、のちに平らに開き、中央がくぼむか浅い漏斗状になります。その際も中央には低く鈍い海綿状の突起が残ります。表面は平滑から微細な繊維状または微細なフェルト状で、乾いているか湿時にはややぬめり気があります。色は灰褐色からオリーブ褐色で中央が最も濃く、縁に向かって明らかに淡いほぼ白色へと移り変わり、縁付近に暗い水浸状の斑点が現れることがあります。傘表面はKOHに対して変色反応を示しません。",
+        "hymenium": "ひだは深く垂生し、やや疎から密で、比較的幅広く柔らかです。短い小ひだを多数交え、柄の近くでまれに分岐します。初めは白色ですが、成熟するとクリーム色または淡いロウ状の黄色になり、老成すると褐色を帯びます。縁は平滑で、成熟に伴って波打ちます。担子器はこん棒形から亜こん棒形で、ほとんどが4胞子性（まれに2胞子性）、大きさは25–36 × 5–10 µmでクランプ結合をもちます。真のシスチジアはありませんが、一部の標本では22–26 × 10–15 µmのこん棒形から球柄状の縁細胞が散在します。",
+        "stipe": "柄は高さ3–8 cm（まれに2.5–10 cm）、上部の太さ0.5–2 cmで、通常は下方に向かって顕著に膨らみ、幅3–4 cmに達するこん棒状または球根状の基部となりますが、老成した個体ではほぼ円柱形になることもあります。淡灰褐色、バフ色または白褐色で、ふつう傘よりやや淡色です。表面に縦の繊維紋があり、つばやつぼを欠き、基部は緻密な白色フェルト状の菌糸体に覆われます。内部は中実で海綿状ですが、老成すると空洞状または中空になります。",
+        "flesh": "肉は柔らかく海綿状で白色ですが、柄の基部ではかすかに黄灰色または淡黄色を帯びることがあります。切断しても変色せず、雨天時には容易に水を含みます。味は温和で特徴がなく、においは弱いものの心地よい甘い芳香、果実様、香辛料様、またはかすかに苦扁桃を思わせる香りがあります。",
+        "sporePrint": "白色から淡クリーム色です。担子胞子は6–10 × 3.5–5 µm（4.5–7 × 3–4 µmというより小さい範囲も記録されています）で、楕円形、卵形または細い涙滴形を呈し、光学顕微鏡下では平滑、無色透明で非アミロイドです。",
+        "habitat": "腐生性（一部の研究者により外生菌根性として扱われることもあります）で、針葉樹林、混交林、広葉樹林（特にマツ、トウヒ、ブナの下）の酸性砂質土やローム質土のほか、ビャクシン低木林、ヒース地、まれに未改良の草地に発生します。子実体は針葉や落葉、草の間に単生、散生または小群で主に7月から11月に現れますが、温暖な海洋性気候では5月に早くも発生したり、1月まで残ったりすることがあります。",
+        "uses": "食用には推奨されず、アルコールと一緒に摂取すると有毒です。古い文献では海綿状で質の劣る食用菌として挙げられていることもありますが、飲酒と同時または飲酒の数時間前に食べると、顔面紅潮、拍動性の頭痛、手の腫れを伴うジスルフィラム様反応を引き起こすことがあり、翌日に飲酒した場合にも再発するおそれがあります。また、敏感な人では胃腸障害を起こすこともあります。",
+        "confusion": "Clitocybe nebularisはより大型で淡い灰色をしており、肉がより締まり、より強い甘酸っぱいにおいがあり、密なひだが傘から容易に剥がれ、柄の基部の膨らみもそれほど顕著ではありません。Infundibulicybe geotropaはより大型で温かみのある黄褐色からバフ色を帯び、柄の基部の肉が締まっており、苦扁桃のにおいがあります。Clitocybe costataは赤褐色がより強く、傘の縁が持続的に内側に巻いて肋条があり、通常は中央の突起を欠きます。北アメリカ西部では、Ampulloclitocybe avellaneialbaがより大型で傘の色が濃く、ひだがクリーム黄色ではなく純白色である点で異なります。",
+        "notes": "子実体からは、試験管内でアルデヒド脱水素酵素を阻害する5種類の脂肪酸誘導体が単離されていますが、ヒトにおけるアルコール不耐症の直接的な原因物質は未確認のままです。老成した子実体はまれに菌寄生性のハラタケ類であるVolvariella surrectaに寄生され、また甲虫のTritoma humeralisの成虫がこれを摂食する記録があります。"
+      },
+      "ko": {
+        "description": "침엽수림, 혼효림, 활엽수림 및 황무지의 침엽과 낙엽층 사이 토양에서 홀로, 흩어져 또는 작은 무리를 이루어 자라는 흔한 산림 주름버섯입니다. 스페인에서 아이슬란드와 스칸디나비아에 이르는 유럽 전역에 널리 분포하며, 북아메리카, 아시아 및 오스트레일리아에서도 발견됩니다.",
+        "cap": "갓은 지름 3–8 cm(드물게 2–10 cm)이며, 어릴 때는 반구형에서 넓은 볼록형이고 가장자리가 안으로 말려 있으나, 차차 편평해지면서 가운데가 오목하거나 얕은 깔때기 모양이 되고 중앙에는 낮고 뭉툭하며 해면질인 돌기가 남습니다. 표면은 매끄럽거나 미세한 섬유상 또는 얇은 펠트상이며, 건조하거나 습할 때 약간 미끈거립니다. 색은 회갈색에서 올리브갈색으로 중앙이 가장 짙고 가장자리로 갈수록 뚜렷하게 옅어져 거의 백색에 가까워지며, 가장자리 부근에 어두운 수침상 반점이 나타나기도 합니다. 갓 표면은 KOH에 반응을 보이지 않습니다.",
+        "hymenium": "주름살은 깊이 내린주름살이며 성김에서 빽빽함 사이로, 비교적 넓고 부드러우며 짧은 작은주름살이 자주 섞이고 대 부근에서 드물게 갈라집니다. 처음에는 백색이지만 성숙하면서 크림색이나 옅은 밀랍 노란색을 띠고 노숙하면 갈색으로 변하며, 주름살 끝은 매끄럽다가 성숙하면서 물결 모양이 됩니다. 담자기는 곤봉형에서 아곤봉형으로 대부분 4포자성(드물게 2포자성)이며, 크기는 25–36 × 5–10 µm이고 꺾쇠연결이 있습니다. 진정한 낭상체는 없으나 일부 표본에서는 22–26 × 10–15 µm 크기의 곤봉형에서 구병상 가장자리세포가 드문드문 나타납니다.",
+        "stipe": "대는 높이 3–8 cm(드물게 2.5–10 cm), 위쪽 굵기 0.5–2 cm이며, 보통 아래로 갈수록 뚜렷하게 부풀어 너비 3–4 cm에 이르는 곤봉 모양이나 구근 모양의 밑동을 이루지만, 노숙한 개체는 거의 원통형일 수도 있습니다. 옅은 회갈색, 담황갈색 또는 백갈색으로 보통 갓보다 약간 옅으며, 세로로 섬유질이 있고 턱받이나 대주머니가 없으며 밑동에는 빽빽한 백색 펠트상 균사체가 덮여 있습니다. 내부는 속이 차 있고 해면질이지만 노숙하면서 방이 생기거나 속이 빕니다.",
+        "flesh": "살은 부드럽고 해면질이며 백색이고, 대 밑동에서는 때때로 옅은 황회색이나 옅은 노란색을 띱니다. 자를 때 변색하지 않으며 습한 날씨에는 쉽게 물기를 머금습니다. 맛은 순하고 뚜렷한 특징이 없으며, 냄새는 약하거나 기분 좋은 달콤한 방향, 과일 향, 향신료 향 또는 은은한 쓴 아몬드 향이 납니다.",
+        "sporePrint": "백색에서 옅은 크림색입니다. 담자포자는 6–10 × 3.5–5 µm(4.5–7 × 3–4 µm의 더 작은 범위도 기록되어 있습니다)이며, 타원형, 난형 또는 좁은 눈물방울형이고 광학현미경 아래에서 매끄럽고 무색 투명하며 비아밀로이드성입니다.",
+        "habitat": "부생성(일부 저자는 외생균근성으로 다루기도 합니다)으로 침엽수림, 혼효림, 활엽수림(특히 소나무, 가문비나무, 너도밤나무 아래)의 산성 사질토나 양토에서 자라며, 향나무 관목지, 황무지 및 드물게 비개량 초지에서도 나타납니다. 자실체는 침엽, 낙엽층 및 풀 사이에서 주로 7월부터 11월까지 홀로, 흩어져 또는 작은 무리를 이루어 발생하며, 온화한 해양성 기후에서는 이르면 5월에 나오거나 1월까지 남아 있기도 합니다.",
+        "uses": "식용으로 권장되지 않으며 술과 함께 섭취하면 독성을 나타냅니다. 오래된 기록에는 해면질의 저급 식용버섯으로 올라 있는 경우도 있으나, 음주와 함께 또는 음주 몇 시간 전에 먹으면 안면 홍조, 욱신거리는 두통, 손 부종을 동반하는 디설피람 유사 반응을 일으킬 수 있으며, 다음 날 술을 마실 때에도 증상이 재발할 수 있습니다. 또한 민감한 사람에게는 위장 장애를 유발할 수 있습니다.",
+        "confusion": "Clitocybe nebularis는 더 크고 옅은 회색을 띠며, 살이 더 단단하고 달콤하면서 시큼한 냄새가 더 강하며, 빽빽한 주름살이 갓에서 쉽게 떨어지고 대 밑동이 덜 부풀어 있습니다. Infundibulicybe geotropa는 더 크고 따뜻한 황갈색에서 담황갈색을 띠며 대 밑동의 살이 단단하고 쓴 아몬드 냄새가 납니다. Clitocybe costata는 붉은갈색 빛이 더 강하고 갓 가장자리가 계속 안으로 말려 있으며 갈비뼈 모양의 주름이 있고 보통 중앙 돌기가 없습니다. 북아메리카 서부에서는 Ampulloclitocybe avellaneialba가 더 크고 갓 색이 더 어두우며 주름살이 크림황색이 아니라 순백색인 점에서 구별됩니다.",
+        "notes": "자실체에서 시험관 내 알데하이드 탈수소효소를 억제하는 다섯 가지 지방산 유도체가 분리되었으나, 사람의 알코올 불내증을 일으키는 정확한 성분은 아직 확인되지 않았습니다. 노숙한 자실체는 드물게 균기생성 주름버섯인 Volvariella surrecta에 기생당하며, 딱정벌레인 Tritoma humeralis 성충이 이를 섭식하는 기록이 있습니다."
+      },
+      "lt": {
+        "description": "Dažnas miškų lakštabudinis grybas, augantis pavieniui, pasklidai arba nedidelėmis grupėmis ant dirvožemio tarp spyglių ir lapų paklotės spygliuočių, mišriuosiuose bei lapuočių miškuose ir viržynuose. Plačiai paplitęs visoje Europoje nuo Ispanijos iki Islandijos ir Skandinavijos, taip pat aptinkamas Šiaurės Amerikoje, Azijoje ir Australijoje.",
+        "cap": "Kepurėlė 3–8 cm skersmens (retkarčiais 2–10 cm), iš pradžių pusrutuliška ar plačiai išgaubta su užlinkusiu kraštu, vėliau išsitiesia ir centre įdumba arba tampa negiliai piltuviška, išlaikydama žemą, buką, kempininį centrinį gūbrelį. Paviršius lygus, smulkiai plaušuotas arba smulkiai veltiniškas, sausas arba drėgnu oru šiek tiek riebus; pilkai ruda ar alyviškai ruda, tamsiausia centre ir palaipsniui šviesėjanti link aiškiai šviesesnio, beveik balsvo krašto, kartais su tamsesnėmis vandeningomis dėmėmis prie krašto. KOH reakcijos kepurėlės paviršiuje nesukelia.",
+        "hymenium": "Lakšteliai giliai nuaugtiniai, vidutinio tankumo ar tankūs, gana platūs, minkšti, su gausiais trumpesniais lakšteliukais, prie koto kartais šakojasi. Iš pradžių balsvi, bręsdami tampa kreminiai arba blyškiai vaško geltonumo, o sendami paruduoja; pakraščiai lygūs, senstant tampa banguoti. Bazidijos buožiškos ar beveik buožiškos, dažniausiai ketursporės (retkarčiais dvisporės), 25–36 × 5–10 µm dydžio, su sagtelėmis; tikrųjų cistidžių nėra, nors kai kuriuose rinkiniuose pasitaiko pavienių buožiškų ar rutuliškai kotuotų pakraščio ląstelių, kurių dydis 22–26 × 10–15 µm.",
+        "stipe": "Kotas 3–8 cm aukščio (retkarčiais 2,5–10 cm) ir 0,5–2 cm storio viršuje, žemyn paprastai ryškiai storėja į buožišką arba gumbišką iki 3–4 cm pločio pagrindą, nors senesni egzemplioriai gali būti beveik cilindriški. Blyškiai pilkai rudas, gelsvai rudas arba balsvai rudas ir dažniausiai kiek šviesesnis už kepurėlę, išilgai plaušuotas, be rinkio ir išnaros, pagrinde apaugęs tankia balta veltiniška grybiena. Vidus pilnaviduris ir kempininis, senstant tampa kamerinis arba tuščiaviduris.",
+        "flesh": "Trama minkšta, kempininė ir balta — koto pagrinde kartais silpnai gelsvai pilka ar blyškiai geltona —, pjūvyje spalvos nekeičia, o drėgnu oru lengvai prisigeria vandens. Skonis švelnus ir neryškus, kvapas silpnas arba maloniai saldžiai aromatingas, vaisiškas, prieskoninis arba vos primenantis karčiuosius migdolus.",
+        "sporePrint": "Baltas arba blyškiai kreminis. Bazidiosporos 6–10 × 3,5–5 µm dydžio (užfiksuotos ir mažesnės — 4,5–7 × 3–4 µm), elipsiškos, kiaušiniškos arba siaurai lašo formos, šviesiniu mikroskopu lygios, bespalvės ir neamiloidinės.",
+        "habitat": "Saprotrofinė rūšis — nors dalis autorių ją laiko ektomikorizine — rūgščiuose smėlio ar priemolio dirvožemiuose spygliuočių, mišriuosiuose ir lapuočių miškuose (ypač po pušimis, eglėmis ir bukais), taip pat kadagynuose, viržynuose ir retkarčiais netręštose pievose. Vaisiakūniai išauga pavieniui, pasklidai arba nedidelėmis grupėmis tarp spyglių, lapų paklotės ir žolės daugiausia nuo liepos iki lapkričio, o švelnaus jūrinio klimato srityse kartais pasirodo jau gegužę arba išsilaiko iki sausio.",
+        "uses": "Maistui nerekomenduojamas, o vartojamas kartu su alkoholiu yra nuodingas. Nors senesniuose šaltiniuose kartais minimas kaip prastos, kempininės kokybės valgomas grybas, valgant jį kartu su alkoholiu arba likus kelioms valandoms iki alkoholio vartojimo gali kilti disulfiramo tipo reakcija su veido paraudimu, pulsuojančiu galvos skausmu ir rankų tinimu, kuri gali pasikartoti išgėrus alkoholio kitą dieną; jautresniems žmonėms taip pat gali sukelti virškinimo sutrikimų.",
+        "confusion": "Clitocybe nebularis yra didesnė ir šviesesnė pilka, stangresnės tramos, stipresnio saldžiarūgščio kvapo, tankiais, lengvai nuo kepurėlės atsiskiriančiais lakšteliais ir mažiau ryškiai gumbišku kotu. Infundibulicybe geotropa užauga didesnė, šiltesnių gelsvai rudų atspalvių, stangrios tramos koto pagrindu ir karčiųjų migdolų kvapo. Clitocybe costata yra rausviau rudos spalvos, ilgai išliekančiu užlinkusiu briaunotu kepurėlės kraštu ir paprastai neturi centrinio gūbrelio. Šiaurės Amerikos vakaruose Ampulloclitocybe avellaneialba yra didesnė, tamsesne kepurėle ir grynai baltais, o ne kreminiai geltonais lakšteliais.",
+        "notes": "Iš vaisiakūnių išskirti penki riebalų rūgščių dariniai, kurie in vitro slopina aldehiddehidrogenazę, tačiau tikslus junginys, sukeliantis alkoholio netoleravimą žmonėms, dar nepatvirtintas. Senus vaisiakūnius kartais kolonizuoja mikoparazitinis lakštabudinis grybas Volvariella surrecta, taip pat užfiksuota, kad jais minta suaugę vabalai Tritoma humeralis."
+      },
+      "lv": {
+        "description": "Bieži sastopama meža lapiņu sēne, kas aug pa vienai, izklaidus vai nelielās grupās uz augsnes starp skujām un lapu nobirām skujkoku, jauktos un lapkoku mežos, kā arī virsājos. Plaši izplatīta visā Eiropā no Spānijas līdz Islandei un Skandināvijai, sastopama arī Ziemeļamerikā, Āzijā un Austrālijā.",
+        "cap": "Cepurīte 3–8 cm plata (retāk 2–10 cm), sākumā puslodveida līdz plaši izliekta ar ieritinātu malu, vēlāk izplešas un centrā ieliecas vai kļūst sekli piltuvveida, saglabājot zemu, strupu, sūkļainu vidus pauguru. Virsma gluda līdz smalki šķiedraina vai sīki tūbaina, sausa vai mitrā laikā nedaudz taukaina; krāsa pelēkbrūna līdz olīvbrūna, centrā vistumšākā un izteikti gaišākas, gandrīz bālganas malas virzienā pakāpeniski izbalē, reizēm pie malas ar tumšākiem ūdeņainiem plankumiem. KOH uz cepurītes virsmas reakciju nedod.",
+        "hymenium": "Lapiņas dziļi nolaidenas gar kātiņu, vidēji retas līdz ciešas, samērā platas, mīkstas, ar daudzām īsākām starplapiņām, pie kātiņa reizēm zarojas. Sākumā bālganas, nobriestot kļūst krēmkrāsas vai gaiši vaskaini dzeltenas, bet vecumā brūnē; šķautnes gludas, vecumā kļūst viļņainas. Bazīdijas vālesveida līdz gandrīz vālesveida, pārsvarā ar četrām sporām (retāk ar divām), 25–36 × 5–10 µm lielas, ar skavām; īsto cistīdu nav, lai gan atsevišķos ievākumos sastopamas izkliedētas vālesveida līdz lodveida-kātainas malas šūnas, 22–26 × 10–15 µm lielas.",
+        "stipe": "Kātiņš 3–8 cm augsts (retāk 2,5–10 cm) un augšdaļā 0,5–2 cm resns, uz leju parasti izteikti paplašinās vālesveida vai bumbuļveida pamatnē līdz 3–4 cm platumā, lai gan vecāki eksemplāri var būt gandrīz cilindriski. Gaiši pelēkbrūns, okerbrūns vai bālganbrūns un parasti nedaudz gaišāks par cepurīti, gareniski šķiedrains, bez gredzena un maksts, pamatnē klāts ar blīvu baltu tūbainu micēliju. Iekšpusē blīvs un sūkļains, vecumā kļūst kamerains vai dobs.",
+        "flesh": "Mīkstums mīksts, sūkļains un balts — kātiņa pamatnē reizēm viegli dzeltenpelēks vai bāli dzeltens —, griezumā krāsu nemaina un mitrā laikā viegli piesūcas ar ūdeni. Garša maiga un neizteikta, smarža vāja līdz patīkami saldi aromātiska, augļaina, garšvielaina vai viegli atgādina rūgtās mandeles.",
+        "sporePrint": "Balts līdz gaiši krēmkrāsas. Bazīdijsporas 6–10 × 3,5–5 µm lielas (reģistrēti arī mazāki izmēri 4,5–7 × 3–4 µm), elipsoīdas, olveida vai šauri pilienveida, gaismas mikroskopā gludas, bezkrāsainas un neamiloīdas.",
+        "habitat": "Saprotrofs — lai gan daži autori to uzskata par ektomikorizas veidotāju — skābās smilts vai smilšmāla augsnēs skujkoku, jauktos un lapkoku mežos (īpaši zem priedēm, eglēm un dižskābaržiem), kā arī kadiķu audzēs, virsājos un reizēm neielabotās pļavās. Augļķermeņi parādās pa vienam, izklaidus vai nelielās grupās starp skujām, lapu nobirām un zāli galvenokārt no jūlija līdz novembrim, maigā okeāniskā klimatā reizēm jau maijā vai saglabājas līdz janvārim.",
+        "uses": "Nav ieteicama uzturā un ir indīga, ja tiek lietota kopā ar alkoholu. Lai gan vecākos avotos tā reizēm minēta kā zemas, sūkļainas kvalitātes ēdamā sēne, tās lietošana uzturā kopā ar alkoholu vai vairākas stundas pirms alkohola dzeršanas var izraisīt disulfirāmam līdzīgu reakciju ar sejas piesarkumu, pulsējošām galvassāpēm un plaukstu pietūkumu, kas var atkārtoties, ja alkoholu lieto nākamajā dienā; jutīgiem cilvēkiem tā var izraisīt arī gremošanas trakta traucējumus.",
+        "confusion": "Clitocybe nebularis ir lielāka un gaišāk pelēka, ar stingrāku mīkstumu, stiprāku saldskābu smaržu, ciešām lapiņām, kas viegli atdalās no cepurītes, un mazāk izteikti bumbuļveida kātiņu. Infundibulicybe geotropa izaug lielāka, siltākos dzeltenbrūnos toņos, ar stingru kātiņa pamatnes mīkstumu un rūgto mandeļu smaržu. Clitocybe costata ir sarkanbrūnākā krāsā, ar ilgstoši ieritinātu, rievotu cepurītes malu un parasti bez vidus paugura. Ziemeļamerikas rietumos Ampulloclitocybe avellaneialba ir lielāka, ar tumšāku cepurīti un tīri baltām, nevis krēmdzeltenām lapiņām.",
+        "notes": "No augļķermeņiem izolēti pieci taukskābju atvasinājumi, kas in vitro inhibē aldehīddehidrogenāzi, taču precīza viela, kas izraisa alkohola nepanesību cilvēkiem, vēl nav apstiprināta. Vecus augļķermeņus reizēm apdzīvo mikoparazītiskā lapiņu sēne Volvariella surrecta, un novērots, ka ar tiem barojas pieaugušās vaboles Tritoma humeralis."
+      },
+      "nl": {
+        "description": "Een algemene bospaddenstoel die alleenstaand, verspreid of in kleine groepjes op de bodem tussen dennennaalden en bladstrooisel groeit in naald-, gemengde en loofbossen, evenals op heidevelden. De soort is wijdverbreid in heel Europa van Spanje tot IJsland en Scandinavië, en komt ook voor in Noord-Amerika, Azië en Australië.",
+        "cap": "Met een doorsnede van 3–8 cm (soms 2–10 cm) is de hoed aanvankelijk halfbolvormig tot breed gewelfd met een ingerolde rand, waarna hij vlakker wordt en in het midden verdiept of ondiep trechtervormig wordt, met behoud van een lage, stompe, sponsachtige centrale umbo. Het oppervlak is glad tot fijnvezelig of zeer fijnviltig, droog of bij vocht licht vettig, grijsbruin tot olijfbruin, in het midden het donkerst en verblekend naar een duidelijk lichtere, bijna witachtige rand, soms met donkere waterige vlekken nabij de rand; KOH geeft geen reactie op het hoedoppervlak.",
+        "hymenium": "De plaatjes lopen diep langs de steel af, staan matig uiteen tot vrij dicht opeen, zijn vrij breed, zacht en afgewisseld met talrijke kortere lamelletjes, en nabij de steel soms gevorkt. Aanvankelijk witachtig, verkleuren ze bij rijping naar crème of bleek wasgeel en op latere leeftijd naar bruinachtig, met gladde sneden die bij rijping golvend worden. De basidiën zijn knotsvormig tot bijna knotsvormig, meestal viersporig (soms tweesporig), meten 25–36 × 5–10 µm en hebben gespen; echte cystiden ontbreken, hoewel in sommige collecties verspreide knotsvormige tot gesteeld-bolvormige randcellen van 22–26 × 10–15 µm voorkomen.",
+        "stipe": "De steel is 3–8 cm hoog (soms 2,5–10 cm) en bovenaan 0,5–2 cm dik, en zwelt naar beneden toe meestal sterk aan tot een knotsvormige of knolvormige basis tot 3–4 cm breed, al kunnen oudere exemplaren vrijwel cilindrisch zijn. Hij is bleek grijsbruin, zeemkleurig of witachtig bruin, meestal iets lichter dan de hoed, overlangs vezelig, zonder ring of beurs, en aan de basis bekleed met dicht, wit, viltig mycelium. Van binnen is hij vol en sponsachtig, en op latere leeftijd gekamerd of hol.",
+        "flesh": "Zacht, sponsachtig en wit, aan de steelbasis soms zwak geelgrijs of bleekgeel, onveranderlijk bij doorsnijden en bij nat weer snel doordrenkt met water. De smaak is mild en weinig uitgesproken, en de geur is zwak tot aangenaam zoet-aromatisch, fruitig, kruidig of licht herinnerend aan bittere amandelen.",
+        "sporePrint": "Wit tot bleek crèmekleurig. De basidiosporen meten 6–10 × 3,5–5 µm (kleinere maten van 4,5–7 × 3–4 µm zijn ook gemeld), zijn ellipsoïde, eivormig of smal traanvormig, onder de lichtmicroscoop glad, hyalien en inamyloïde.",
+        "habitat": "Saprotroof – al beschouwen sommige auteurs de soort als ectomycorrhizavormend – op zure zand- of leembodems in naald-, gemengde en loofbossen (vooral onder den, spar en beuk), evenals in jeneverbesstruwelen, op heidevelden en soms in onbemest grasland. De vruchtlichamen verschijnen alleenstaand, verspreid of in kleine groepjes tussen naalden, bladstrooisel en gras voornamelijk van juli tot november, en in milde oceanische klimaten soms al vanaf mei of nog tot in januari.",
+        "uses": "Niet aanbevolen voor consumptie en giftig in combinatie met alcohol. Hoewel oudere bronnen de paddenstoel soms als eetbaar van matige, sponsachtige kwaliteit vermelden, kan het eten ervan samen met of uren vóór alcoholgebruik een disulfiramachtige reactie veroorzaken met blozen in het gezicht, kloppende hoofdpijn en gezwollen handen, die kan terugkeren als de volgende dag opnieuw alcohol wordt gedronken; bij gevoelige personen kan hij ook maag-darmklachten veroorzaken.",
+        "confusion": "De nevelzwam (Clitocybe nebularis) is groter en lichter grijs, met steviger vlees, een sterkere zoetig-zurige geur, dicht opeenstaande plaatjes die gemakkelijk van de hoed loslaten en een minder sterk knolvormige steel. De grote trechterzwam (Infundibulicybe geotropa) wordt groter met warme okerbruine tinten, een stevigvlezige steelbasis en een geur van bittere amandelen. Clitocybe costata heeft meer roodbruine kleuren, een blijvend ingerolde, geribde hoedrand en mist doorgaans een centrale umbo. In westelijk Noord-Amerika is Ampulloclitocybe avellaneialba groter met een donkerdere hoed en zuiver witte in plaats van crème-gele plaatjes.",
+        "notes": "Uit de vruchtlichamen zijn vijf vetzuurderivaten geïsoleerd die in vitro aldehydedehydrogenase kunnen remmen, maar de exacte verbinding die verantwoordelijk is voor de alcoholintolerantie bij de mens is nog niet bevestigd. Oude vruchtlichamen worden soms gekoloniseerd door de mycoparasitaire plaatjeszwam Volvariella surrecta, en volwassen exemplaren van de kever Tritoma humeralis zijn waargenomen terwijl ze zich ermee voedden."
+      },
+      "no": {
+        "description": "En vanlig skogsopp som vokser enkeltvis, spredt eller i små grupper på bakken blant barnåler og løvstrø i bar-, blandings- og løvskog samt på lynghei. Den er utbredt over hele Europa fra Spania til Island og Skandinavia, og forekommer også i Nord-Amerika, Asia og Australia.",
+        "cap": "Hatten måler 3–8 cm i diameter (av og til 2–10 cm) og er først halvkuleformet til bredt hvelvet med innrullet kant, før den flater ut og blir nedsenket i midten eller grunt traktformet mens den beholder en lav, butt, svampaktig pukkel i midten. Overflaten er glatt til fint fibret eller svært fint filtet, tørr eller lett fet i fuktig vær, gråbrun til olivenbrun, mørkest i midten og bleknende mot en tydelig lysere, nesten hvitaktig kant, av og til med mørkere vannaktige flekker nær kanten; KOH gir ingen reaksjon på hatteoverflaten.",
+        "hymenium": "Skivene er dypt nedløpende, middels tette til tette, ganske brede, myke og ispedd tallrike kortere småskiver, av og til gaffeldelte nær stilken. Først hvitaktige, modner de til kremfargede eller blekt voksgule og blir brunlige med alderen, med glatte egger som blir bølgete ved modenhet. Basidiene er klubbeformede til nesten klubbeformede, oftest firesporede (av og til tosporede), måler 25–36 × 5–10 µm og har bøyler; ekte cystider mangler, men spredte klubbeformede til stilket-kuleformede kantceller på 22–26 × 10–15 µm forekommer i enkelte funn.",
+        "stipe": "Stilken er 3–8 cm høy (av og til 2,5–10 cm) og 0,5–2 cm tykk øverst, og svulmer typisk markant opp nedover til en klubbeformet eller knollformet basis opptil 3–4 cm bred, selv om eldre fruktlegemer kan være nesten sylindriske. Den er blekt gråbrun, lærbrun eller hvitbrun og vanligvis noe lysere enn hatten, lengdefibret, uten ring eller slire og dekket av tett hvitt, filtet mycel ved basis. Innvendig er den kompakt og svampaktig, men blir kamret eller hul med alderen.",
+        "flesh": "Mykt, svampaktig og hvitt – av og til svakt gulgrått eller blekgult ved stilkbasis – uforanderlig ved gjennomskjæring og lett vanntrukket i vått vær. Smaken er mild og lite markant, og lukten er svak til behagelig søtlig aromatisk, fruktig, krydret eller svakt minnende om bitre mandler.",
+        "sporePrint": "Hvitt til blekt kremfarget. Basidiosporene måler 6–10 × 3,5–5 µm (mindre mål på 4,5–7 × 3–4 µm er også rapportert), er ellipsoide, eggformede eller smalt dråpeformede, glatte i lysmikroskop, hyaline og inamyloide.",
+        "habitat": "Saprotrof – selv om enkelte forfattere regner den som ektomykorrhizadannende – på sur sand- eller leirjord i bar-, blandings- og løvskog (særlig under furu, gran og bøk), samt i einerkratt, på lynghei og av og til på ugjødslet grasmark. Fruktlegemene kommer enkeltvis, spredt eller i små grupper blant nåler, løvstrø og gras hovedsakelig fra juli til november, i milde oseaniske klimaer av og til allerede i mai eller helt ut i januar.",
+        "uses": "Frarådes som matsopp og er giftig i kombinasjon med alkohol. Selv om eldre kilder av og til nevner den som spiselig av dårlig, svampaktig kvalitet, kan inntak sammen med eller timer før alkohol utløse en disulfiram-lignende reaksjon med ansiktsrødme, dunkende hodepine og hovne hender, som kan komme tilbake dersom man drikker alkohol dagen etter; den kan også gi mage-tarm-plager hos følsomme personer.",
+        "confusion": "Puddertraktsopp (Clitocybe nebularis) er større og lysere grå, med fastere kjøtt, sterkere søtlig-syrlig lukt, tette skiver som lett løsner fra hatten, og en mindre tydelig knollformet stilk. Infundibulicybe geotropa blir større med varme lærbrune toner, fastkjøttet stilkbasis og lukt av bitre mandler. Clitocybe costata har mer rødbrune farger, en vedvarende innrullet, ribbet hattekant og mangler typisk en sentral pukkel. I det vestlige Nord-Amerika er Ampulloclitocybe avellaneialba større med mørkere hatt og rent hvite fremfor kremgule skiver.",
+        "notes": "Fem fettsyrederivater som kan hemme aldehyddehydrogenase in vitro er isolert fra fruktlegemene, men den nøyaktige forbindelsen som forårsaker alkoholintoleranse hos mennesker er ennå ikke bekreftet. Gamle fruktlegemer koloniseres av og til av den mykoparasittiske skivesoppen Volvariella surrecta, og voksne individer av billen Tritoma humeralis er observert mens de spiser av dem."
+      },
+      "pl": {
+        "description": "Pospolity leśny grzyb blaszkowy, rosnący pojedynczo, w rozproszeniu lub w niewielkich grupach na ziemi wśród igliwia i opadłych liści w lasach iglastych, mieszanych i liściastych, a także na wrzosowiskach. Szeroko rozpowszechniony w całej Europie od Hiszpanii po Islandię i Skandynawię, występuje również w Ameryce Północnej, Azji i Australii.",
+        "cap": "Kapelusz o średnicy 3–8 cm (sporadycznie 2–10 cm), początkowo półkulisty do szeroko wypukłego z podwiniętym brzegiem, później rozpościerający się i lekko wklęsły lub płytko lejkowaty w środku, z zachowanym niskim, tępym, gąbczastym garbkiem. Powierzchnia gładka do drobnowłóknistej lub delikatnie filcowatej, sucha lub lekko tłustawa w stanie wilgotnym, szarobrązowa do oliwkowobrązowej, najciemniejsza w centrum i jaśniejąca ku wyraźnie bledszemu, niemal białawemu brzegowi, czasem z ciemniejszymi wodnistymi plamami przy krawędzi; roztwór KOH nie wywołuje żadnej reakcji na powierzchni kapelusza.",
+        "hymenium": "Blaszki głęboko zbiegające, średnio rzadkie do gęstych, dość szerokie, miękkie, z licznymi krótszymi międzyblaszkami, niekiedy rozwidlające się przy trzonie. Początkowo białawe, z czasem kremowe lub blado woskowożółte, na starość brązowiejące, o gładkich ostrzach stających się z wiekiem falistymi. Podstawki maczugowate do niemal maczugowatych, przeważnie czterozarodnikowe (rzadziej dwuzarodnikowe), o wymiarach 25–36 × 5–10 µm, ze sprzążkami; właściwych cystyd brak, choć w niektórych zbiorach występują rozproszone maczugowate do kulistotrzonkowych komórki brzeżne o wymiarach 22–26 × 10–15 µm.",
+        "stipe": "Trzon wysokości 3–8 cm (sporadycznie 2,5–10 cm) i grubości 0,5–2 cm w górnej części, zwykle wyraźnie rozszerzający się ku dołowi w maczugowatą lub bulwiastą podstawę szerokości do 3–4 cm, choć u starszych owocników bywa niemal walcowaty. Bladoszarobrązowy, płowy lub białawobrązowy i zazwyczaj nieco jaśniejszy od kapelusza, podłużnie włóknisty, bez pierścienia i pochwy, u podstawy pokryty gęstą, białą, filcowatą grzybnią. Wewnątrz pełny i gąbczasty, z wiekiem komorowaty lub pusty.",
+        "flesh": "Miąższ miękki, gąbczasty i biały – u podstawy trzonu czasem słabo żółtawoszary lub bladożółty – niezmieniający barwy po przekrojeniu i łatwo nasiąkający wodą podczas wilgotnej pogody. Smak łagodny i niewyraźny, zapach słaby do przyjemnie słodkawo-aromatycznego, owocowego, korzennego lub lekko przypominającego gorzkie migdały.",
+        "sporePrint": "Wysyp zarodników biały do bladokremowego. Bazydiospory o wymiarach 6–10 × 3,5–5 µm (notuje się też mniejsze wartości 4,5–7 × 3–4 µm), elipsoidalne, jajowate lub wąsko łezkowate, pod mikroskopem świetlnym gładkie, hialinowe i nieamyloidalne.",
+        "habitat": "Saprotroficzny – choć przez niektórych autorów uznawany za ektomikoryzowy – na kwaśnych glebach piaszczystych lub gliniastych w lasach iglastych, mieszanych i liściastych (zwłaszcza pod sosnami, świerkami i bukami), a także w zaroślach jałowcowych, na wrzosowiskach i sporadycznie na nienawożonych murawach. Owocniki pojawiają się pojedynczo, w rozproszeniu lub w małych grupach wśród igliwia, ściółki liściastej i traw głównie od lipca do listopada, sporadycznie wyrastając już w maju lub utrzymując się do stycznia w łagodnym klimacie oceanicznym.",
+        "uses": "Niezalecany do spożycia i trujący w połączeniu z alkoholem. Choć starsze opracowania sporadycznie wymieniają go jako grzyb jadalny niskiej, gąbczastej jakości, spożycie go razem z alkoholem lub na kilka godzin przed jego wypiciem może wywołać reakcję disulfiramopodobną z zaczerwienieniem twarzy, pulsującym bólem głowy i obrzękiem dłoni, która może nawrócić po wypiciu alkoholu następnego dnia; u osób wrażliwych może również powodować dolegliwości żołądkowo-jelitowe.",
+        "confusion": "Lejkówka szarawa (Clitocybe nebularis) jest większa i jaśniej szara, ma bardziej zwarty miąższ, silniejszy słodkawo-kwaśny zapach, gęste blaszki łatwo oddzielające się od kapelusza oraz mniej wyraźnie bulwiasty trzon. Lejkówka żółtobrązowa (Infundibulicybe geotropa) osiąga większe rozmiary, ma ciepłe płowo-brązowe barwy, jędrny miąższ u podstawy trzonu i zapach gorzkich migdałów. Lejkówka karbowana (Clitocybe costata) odznacza się bardziej czerwonobrązowym ubarwieniem, trwale podwiniętym, żeberkowanym brzegiem kapelusza i zazwyczaj nie ma garbka na środku. W zachodniej części Ameryki Północnej występuje większa Ampulloclitocybe avellaneialba o ciemniejszym kapeluszu i czysto białych, a nie kremowożółtych blaszkach.",
+        "notes": "Z owocników wyizolowano pięć pochodnych kwasów tłuszczowych zdolnych do hamowania dehydrogenazy aldehydowej in vitro, jednak dokładny związek odpowiedzialny za nietolerancję alkoholu u ludzi pozostaje niepotwierdzony. Stare owocniki bywają kolonizowane przez pasożytniczego grzyba blaszkowego Volvariella surrecta, a także odnotowano żerowanie na nich dorosłych osobników chrząszcza Tritoma humeralis."
+      },
+      "pt": {
+        "description": "Cogumelo florestal comum de lâminas que cresce isolado, disperso ou em pequenos grupos no solo, entre agulhas de coníferas e folhada, em florestas de coníferas, mistas e de folhosas, bem como em urzais. Amplamente distribuído pela Europa, de Espanha à Islândia e à Escandinávia, ocorre também na América do Norte, na Ásia e na Austrália.",
+        "cap": "Com 3–8 cm de diâmetro (ocasionalmente 2–10 cm), o chapéu começa por ser hemisférico a largamente convexo, com a margem encurvada, achatando-se depois e tornando-se deprimido no centro ou ligeiramente em forma de funil, mantendo um mamilo central baixo, obtuso e esponjoso. Liso a finamente fibriloso ou minutamente afeltrado, seco ou ligeiramente gorduroso quando húmido, é castanho-acinzentado a castanho-oliváceo, mais escuro no centro e desvanecendo para uma margem nitidamente mais pálida, quase esbranquiçada, por vezes com manchas aquosas mais escuras junto ao bordo; o KOH não provoca reação na superfície do chapéu.",
+        "hymenium": "As lâminas são profundamente decorrentes, moderadamente espaçadas a próximas, bastante largas, macias e intercaladas com frequentes lamélulas mais curtas, bifurcando-se ocasionalmente junto ao estipe. Esbranquiçadas de início, amadurecem para creme ou amarelo-cera pálido e tornam-se acastanhadas na velhice, com arestas lisas que se tornam onduladas com a maturação. Os basídios são claviformes a subclaviformes, na maioria tetraspóricos (ocasionalmente bispóricos), medindo 25–36 × 5–10 µm e dotados de ansas de anastomose; os cistídios verdadeiros estão ausentes, embora nalgumas colheitas ocorram células marginais dispersas, claviformes a esferopedunculadas, com 22–26 × 10–15 µm.",
+        "stipe": "Com 3–8 cm de altura (ocasionalmente 2,5–10 cm) e 0,5–2 cm de espessura no topo, o estipe alarga-se tipicamente de forma acentuada para a base, formando uma base claviforme ou bulbosa até 3–4 cm de largura, embora os exemplares mais velhos possam ser quase cilíndricos. De cor castanho-acinzentada pálida, ocre-clara ou castanho-esbranquiçada e geralmente um pouco mais pálida do que o chapéu, é longitudinalmente fibriloso, não possui anel nem volva e apresenta um micélio branco denso de aspeto afeltrado sobre a base. O interior é maciço e esponjoso, tornando-se cavernoso ou oco com a idade.",
+        "flesh": "Macia, esponjosa e branca — por vezes ligeiramente amarelo-acinzentada ou amarelo-pálida na base do estipe —, imutável ao corte e ficando facilmente encharcada em tempo húmido. O sabor é suave e indistinto, e o odor varia de fraco a agradavelmente doce-aromático, frutado, especiado ou vagamente semelhante a amêndoas amargas.",
+        "sporePrint": "Branca a creme-pálida. Os basidiósporos medem 6–10 × 3,5–5 µm (estando também registados intervalos menores de 4,5–7 × 3–4 µm), são elipsoides, ovoides ou estreitamente lacrimiformes, lisos ao microscópio ótico, hialinos e inamiloides.",
+        "habitat": "Saprotrófico — embora considerado ectomicorrízico por alguns autores — em solos ácidos arenosos ou francos de bosques de coníferas, mistos e de folhosas (especialmente sob pinheiro, espruce e faia), bem como em zimbrais, urzais e ocasionalmente prados não melhorados. Os corpos frutíferos surgem isolados, dispersos ou em pequenos grupos entre agulhas, folhada e erva sobretudo de julho a novembro, podendo emergir já em maio ou persistir até janeiro em climas oceânicos amenos.",
+        "uses": "Não recomendado para consumo e venenoso quando ingerido com álcool. Embora registos antigos o mencionem ocasionalmente como comestível de qualidade fraca e esponjosa, comê-lo juntamente com álcool ou horas antes de o beber pode desencadear uma reação do tipo dissulfiram com rubor facial, dor de cabeça latejante e inchaço das mãos, que pode reincidir se for consumido álcool no dia seguinte; pode também causar perturbações gastrointestinais em pessoas sensíveis.",
+        "confusion": "Clitocybe nebularis é maior e de tom cinzento mais pálido, com carne mais firme, odor agridoce mais intenso, lâminas apertadas que se destacam facilmente do chapéu e estipe menos marcadamente bulboso. Infundibulicybe geotropa cresce mais, com tons bege-acastanhados quentes, base do estipe de carne firme e odor a amêndoas amargas. Clitocybe costata apresenta cores mais castanho-avermelhadas, margem do chapéu persistentemente enrolada e estriada, e geralmente não tem mamilo central. No oeste da América do Norte, Ampulloclitocybe avellaneialba é maior, com chapéu mais escuro e lâminas branco-puras em vez de amarelo-creme.",
+        "notes": "Foram isolados dos corpos frutíferos cinco derivados de ácidos gordos capazes de inibir a aldeído desidrogenase in vitro, embora o composto exato responsável pela intolerância ao álcool nos humanos permaneça por confirmar. Os corpos frutíferos velhos são ocasionalmente colonizados pelo cogumelo micoparasita Volvariella surrecta, tendo-se também registado adultos do escaravelho Tritoma humeralis a alimentarem-se deles."
+      },
+      "ro": {
+        "description": "O ciupercă comună de pădure cu lamele, care crește solitar, dispersat sau în grupuri mici pe sol, printre ace de conifere și litieră de frunze, în păduri de conifere, mixte și de foioase, precum și în lande cu ericacee. Răspândită pe scară largă în Europa, din Spania până în Islanda și Scandinavia, apare și în America de Nord, Asia și Australia.",
+        "cap": "Măsurând 3–8 cm în diametru (ocazional 2–10 cm), pălăria este inițial emisferică până la larg convexă, cu marginea răsfrântă spre interior, apoi se aplatizează și devine adâncită în centru sau ușor în formă de pâlnie, păstrând un gurgui central jos, bont și spongios. Netedă până la fin fibriloasă sau mărunt pâsloasă, uscată sau ușor unsuroasă pe vreme umedă, are culoare brun-cenușie până la brun-oliv, mai închisă în centru și estompându-se spre o margine net mai palidă, aproape albicioasă, uneori cu pete apoase mai închise lângă bordură; KOH nu produce nicio reacție pe suprafața pălăriei.",
+        "hymenium": "Lamelele sunt adânc decurente, moderat distanțate până la apropiate, destul de late, moi și intercalate cu numeroase lamele intermediare mai scurte, bifurcate ocazional lângă picior. Albicioase la început, devin la maturitate crem sau galben-ceros palid și capătă nuanțe brunii la bătrânețe, având muchii netede care devin ondulate pe măsură ce se maturizează. Bazidiile sunt claviforme până la subclaviforme, în mare parte tetrasporice (ocazional bisporice), măsurând 25–36 × 5–10 µm și prezentând catarame; cistidele adevărate lipsesc, deși în unele colecții apar celule marginale dispersate, claviforme până la sferopedunculate, de 22–26 × 10–15 µm.",
+        "stipe": "Măsurând 3–8 cm înălțime (ocazional 2,5–10 cm) și 0,5–2 cm grosime în partea superioară, piciorul se îngroașă de obicei pronunțat spre bază într-o bază claviformă sau bulboasă de până la 3–4 cm lățime, deși exemplarele bătrâne pot fi aproape cilindrice. Brun-cenușiu palid, ocru-deschis sau brun-albicios și de regulă puțin mai deschis decât pălăria, este fibrilos longitudinal, nu are inel nici volvă și prezintă un miceliu alb, dens, pâslos la bază. Interiorul este plin și spongios, devenind compartimentat sau gol cu vârsta.",
+        "flesh": "Moale, spongioasă și albă — uneori ușor galben-cenușie sau galben-palidă la baza piciorului —, neschimbătoare la tăiere și îmbibându-se ușor cu apă pe vreme umedă. Gustul este blând și indistinct, iar mirosul este slab până la plăcut dulce-aromatic, fructat, condimentat sau vag amintind de migdale amare.",
+        "sporePrint": "Albă până la crem palid. Bazidiosporii măsoară 6–10 × 3,5–5 µm (sunt consemnate și intervale mai mici, de 4,5–7 × 3–4 µm), sunt elipsoidali, ovoizi sau îngust lacrimiformi, netezi la microscopul optic, hialini și inamiloizi.",
+        "habitat": "Saprotrof — deși considerat ectomicorizic de unii autori — pe soluri acide nisipoase sau lutoase din păduri de conifere, mixte și de foioase (în special sub pin, molid și fag), precum și în tufărișuri de ienupăr, lande cu ericacee și ocazional pajiști neameliorate. Corpurile fructifere apar solitar, dispersat sau în grupuri mici printre ace, litieră și iarbă mai ales din iulie până în noiembrie, putând răsări încă din mai sau persista până în ianuarie în climatele oceanice blânde.",
+        "uses": "Nerecomandată pentru consum și otrăvitoare atunci când este consumată cu alcool. Deși relatări mai vechi o menționează ocazional ca fiind comestibilă, de calitate slabă și spongioasă, consumul său împreună cu alcool sau cu câteva ore înainte de a bea alcool poate declanșa o reacție de tip disulfiram cu înroșirea feței, durere de cap pulsatilă și umflarea mâinilor, care poate reapărea dacă se consumă alcool a doua zi; poate provoca, de asemenea, tulburări gastrointestinale la persoanele sensibile.",
+        "confusion": "Clitocybe nebularis este mai mare și de un cenușiu mai palid, cu carne mai fermă, miros dulceag-acrișor mai puternic, lamele dese care se desprind ușor de pălărie și un picior mai puțin pronunțat bulbos. Infundibulicybe geotropa crește mai mare, cu nuanțe calde bej-ocru, baza piciorului cu carne fermă și miros de migdale amare. Clitocybe costata are culori mai brun-roșcate, marginea pălăriei persistent răsfrântă și costată, și de obicei nu are gurgui central. În vestul Americii de Nord, Ampulloclitocybe avellaneialba este mai mare, cu pălărie mai închisă la culoare și lamele alb-pure în loc de galben-crem.",
+        "notes": "Din corpurile fructifere au fost izolați cinci derivați de acizi grași capabili să inhibe aldehid-dehidrogenaza in vitro, deși compusul exact responsabil de intoleranța la alcool la om rămâne neconfirmat. Exemplarele bătrâne sunt colonizate ocazional de ciuperca micoparazită Volvariella surrecta, iar adulții gândacului Tritoma humeralis au fost observați hrănindu-se cu ele."
+      },
+      "ru": {
+        "description": "Обычный лесной пластинчатый гриб, растущий одиночно, рассеянно или небольшими группами на почве среди хвои и листового опада в хвойных, смешанных и лиственных лесах, а также на вересковых пустошах. Широко распространён по всей Европе от Испании до Исландии и Скандинавии, встречается также в Северной Америке, Азии и Австралии.",
+        "cap": "Шляпка диаметром 3–8 см (изредка 2–10 см), сначала полушаровидная до широковыпуклой с подвёрнутым краем, затем распростёртая и вдавленная в центре или неглубоко воронковидная, сохраняя низкий тупой губчатый бугорок в центре. Поверхность гладкая до тонковолокнистой или мелковойлочной, сухая или слегка маслянистая во влажную погоду, серо-коричневая до оливково-коричневой, наиболее тёмная в центре и светлеющая к заметно более бледному, почти беловатому краю, иногда с более тёмными водянистыми пятнами у края; раствор KOH на поверхности шляпки реакции не даёт.",
+        "hymenium": "Пластинки глубоко нисходящие, от умеренно редких до частых, довольно широкие, мягкие, с многочисленными более короткими пластиночками, иногда разветвляющиеся у ножки. Вначале беловатые, с возрастом становятся кремовыми или бледно-восково-жёлтыми, а в старости буреют; край гладкий, со временем волнистый. Базидии булавовидные или почти булавовидные, преимущественно четырёхспоровые (изредка двуспоровые), размером 25–36 × 5–10 мкм, с пряжками; истинные цистиды отсутствуют, хотя в некоторых сборах встречаются рассеянные булавовидные или сферопедункулятные краевые клетки размером 22–26 × 10–15 мкм.",
+        "stipe": "Ножка высотой 3–8 см (изредка 2,5–10 см) и толщиной 0,5–2 см в верхней части, обычно заметно утолщается книзу в булавовидное или клубневидное основание шириной до 3–4 см, хотя у старых экземпляров может быть почти цилиндрической. Бледно-серо-коричневая, охристо-буроватая или беловато-коричневая и обычно немного светлее шляпки, продольно-волокнистая, без кольца и вольвы, с плотным белым войлочным мицелием в основании. Внутри сплошная и губчатая, с возрастом становится камерной или полой.",
+        "flesh": "Мякоть мягкая, губчатая, белая — в основании ножки иногда слегка желтовато-серая или бледно-жёлтая — на срезе цвет не меняет и в сырую погоду легко напитывается водой. Вкус мягкий и невыразительный, запах от слабого до приятно сладковато-ароматного, фруктового, пряного или слегка напоминающего горький миндаль.",
+        "sporePrint": "Споровый порошок белый до бледно-кремового. Базидиоспоры размером 6–10 × 3,5–5 мкм (отмечаются также меньшие значения 4,5–7 × 3–4 мкм), эллипсоидные, яйцевидные или узкослезовидные, гладкие в световом микроскопе, гиалиновые и неамилоидные.",
+        "habitat": "Сапротрофный вид — хотя некоторые авторы относят его к эктомикоризным — на кислых песчаных или суглинистых почвах в хвойных, смешанных и лиственных лесах (особенно под сосной, елью и буком), а также в зарослях можжевельника, на вересковых пустошах и изредка на неудобряемых лугах. Плодовые тела появляются одиночно, рассеянно или небольшими группами среди хвои, листового опада и в траве преимущественно с июля по ноябрь, иногда уже в мае или сохраняясь до января в мягком океаническом климате.",
+        "uses": "В пищу не рекомендуется и ядовит при употреблении с алкоголем. Хотя в старых источниках его иногда указывают как съедобный гриб невысокого, губчатого качества, употребление его вместе с алкоголем или за несколько часов до приёма спиртного способно вызвать дисульфирамоподобную реакцию с покраснением лица, пульсирующей головной болью и отёчностью кистей рук, которая может повториться при употреблении алкоголя на следующий день; у чувствительных людей гриб также может вызывать расстройство пищеварения.",
+        "confusion": "Говорушка дымчатая (Clitocybe nebularis) крупнее и светлее серого оттенка, имеет более плотную мякоть, более сильный сладковато-кислый запах, частые пластинки, легко отделяющиеся от шляпки, и менее выраженно утолщённую ножку. Говорушка подогнутая (Infundibulicybe geotropa) вырастает крупнее, окрашена в тёплые охристо-буроватые тона, обладает плотной мякотью в основании ножки и запахом горького миндаля. Clitocybe costata отличается более красновато-коричневой окраской, стойко подвёрнутым ребристым краем шляпки и обычно не имеет центрального бугорка. На западе Северной Америки встречается более крупная Ampulloclitocybe avellaneialba с более тёмной шляпкой и чисто-белыми, а не кремово-жёлтыми пластинками.",
+        "notes": "Из плодовых тел выделено пять производных жирных кислот, способных ингибировать альдегиддегидрогеназу in vitro, однако точное соединение, ответственное за непереносимость алкоголя у человека, остаётся неподтверждённым. Старые плодовые тела иногда заселяет микопаразитический пластинчатый гриб Volvariella surrecta, а также отмечено питание на них взрослых особей жука Tritoma humeralis."
+      },
+      "sk": {
+        "description": "Bežná lesná lupeňovitá huba, ktorá rastie jednotlivo, roztrúsene alebo v malých skupinách na pôde medzi ihličím a opadaným lístím v ihličnatých, zmiešaných a listnatých lesoch, ako aj na vresoviskách. Je rozšírená po celej Európe od Španielska po Island a Škandináviu, vyskytuje sa tiež v Severnej Amerike, Ázii a Austrálii.",
+        "cap": "Klobúk má priemer 3–8 cm (občas 2–10 cm), za mladi je polguľovitý až široko klenutý s podvinutým okrajom, neskôr sa rozprestiera a v strede býva vtlačený alebo plytko lievikovitý, pričom si zachováva nízky, tupý, hubovitý stredový hrboľ. Povrch je hladký až jemne vláknitý alebo drobno plstnatý, suchý alebo za vlhka slabo mastný, sivohnedý až olivovohnedý, najtmavší v strede a zosvetľujúci sa smerom k výrazne bledšiemu, takmer belavému okraju, niekedy s tmavšími vodnatými škvrnami pri okraji; roztok KOH nevyvoláva na povrchu klobúka žiadnu reakciu.",
+        "hymenium": "Lupene sú hlboko zbiehavé, stredne riedke až hustejšie, pomerne široké, mäkké a prestúpené častými kratšími lupienkami, pri hlúbiku občas vidlicovito rozkonárené. Spočiatku sú belavé, v dospelosti krémové alebo bledo voskovožlté a v starobe hnednú, s hladkým ostrím, ktoré sa vekom vlní. Bazídiá sú kyjakovité až takmer kyjakovité, prevažne štvorvýtrusné (občas dvojvýtrusné), merajú 25–36 × 5–10 µm a majú pracky; pravé cystidy chýbajú, hoci v niektorých zberoch sa vyskytujú roztrúsené kyjakovité až guľovito stopkaté okrajové bunky veľké 22–26 × 10–15 µm.",
+        "stipe": "Hlúbik je vysoký 3–8 cm (občas 2,5–10 cm) a v hornej časti hrubý 0,5–2 cm, pričom sa smerom nadol zvyčajne výrazne rozširuje do kyjakovitej alebo hľuzovitej bázy širokej až 3–4 cm, hoci staršie plodnice môžu mať hlúbik takmer valcovitý. Je bledo sivohnedý, okrovožltavý alebo belavohnedý a obyčajne o niečo bledší než klobúk, pozdĺžne vláknitý, bez prsteňa a pošvy, s hustým bielym plstnatým mycéliom na báze. Vnútro je plné a hubovité, vekom sa stáva komôrkatým alebo dutým.",
+        "flesh": "Dužina je mäkká, hubovitá a biela – na báze hlúbika niekedy slabo žltošedá alebo bledožltá –, na reze nemení farbu a za vlhkého počasia ľahko nasiakne vodou. Chuť je mierna a nevýrazná, vôňa je slabá až príjemne sladkasto aromatická, ovocná, korenistá alebo slabo pripomínajúca horké mandle.",
+        "sporePrint": "Výtrusný prach je biely až bledokrémový. Bazídiospóry merajú 6–10 × 3,5–5 µm (zaznamenané sú aj menšie rozmery 4,5–7 × 3–4 µm), sú elipsoidné, vajcovité alebo úzko slzovité, pod svetelným mikroskopom hladké, hyalínne a neamyloidné.",
+        "habitat": "Saprotrofná – hoci niektorí autori ju uvádzajú ako ektomykoríznu – na kyslých piesočnatých alebo hlinitých pôdach v ihličnatých, zmiešaných a listnatých lesoch (najmä pod borovicami, smrekmi a bukmi), ako aj v borievkových kroviskách, na vresoviskách a občas na nehnojených lúkach a pasienkoch. Plodnice vyrastajú jednotlivo, roztrúsene alebo v malých skupinách medzi ihličím, opadaným lístím a v tráve najmä od júla do novembra, občas sa objavujú už v máji alebo pretrvávajú až do januára v miernom oceánskom podnebí.",
+        "uses": "Na konzumáciu sa neodporúča a v kombinácii s alkoholom je jedovatá. Hoci staršia literatúra ju občas uvádza ako jedlú hubu podradnej, hubovitej kvality, jej požitie spolu s alkoholom alebo niekoľko hodín pred jeho vypitím môže vyvolať reakciu podobnú účinku disulfiramu so sčervenaním tváre, pulzujúcou bolesťou hlavy a opuchom rúk, ktorá sa môže vrátiť aj pri konzumácii alkoholu nasledujúci deň; u citlivých osôb môže navyše spôsobiť tráviace ťažkosti.",
+        "confusion": "Strmuľka inovaťová (Clitocybe nebularis) je väčšia a bledšie sivá, má pevnejšiu dužinu, silnejšiu sladkastokyslú vôňu, husté lupene, ktoré sa ľahko oddeľujú od klobúka, a menej výrazne hľuzovitý hlúbik. Strmuľka obrovská (Infundibulicybe geotropa) dorastá do väčších rozmerov, má teplé žltohnedé odtiene, pevnú dužinu na báze hlúbika a vôňu po horkých mandliach. Clitocybe costata má viac červenohnedé sfarbenie, trvalo podvinutý rebrovaný okraj klobúka a zvyčajne nemá stredový hrboľ. V západnej časti Severnej Ameriky rastie väčšia Ampulloclitocybe avellaneialba s tmavším klobúkom a čisto bielymi, nie krémovožltými lupeňmi.",
+        "notes": "Z plodníc bolo izolovaných päť derivátov mastných kyselín schopných inhibovať aldehyddehydrogenázu in vitro, presná zlúčenina zodpovedná za neznášanlivosť alkoholu u človeka však zatiaľ nie je potvrdená. Staré plodnice občas kolonizuje mykoparazitická lupeňovitá huba Volvariella surrecta a zaznamenalo sa aj to, že sa nimi živia dospelé jedince chrobáka Tritoma humeralis."
+      },
+      "sl": {
+        "description": "Pogosta gozdna lističarka, ki raste posamično, raztreseno ali v manjših skupinah na tleh med iglicami in listnim opadom v iglastih, mešanih in listnatih gozdovih ter na resavah. Široko je razširjena po vsej Evropi od Španije do Islandije in Skandinavije, pojavlja pa se tudi v Severni Ameriki, Aziji in Avstraliji.",
+        "cap": "Klobuk meri 3–8 cm v premeru (občasno 2–10 cm), sprva je polkroglast do široko izbočen s podvihanim robom, nato se zravna in postane v sredini udrt ali plitvo lijakast, pri čemer ohrani nizko, topo, gobasto osrednjo grbico. Površina je gladka do drobno vlaknasta ali rahlo polstena, suha ali v vlagi rahlo mastna, sivorjava do olivnorjava, najtemnejša v sredini in vse svetlejša proti izrazito bledejšemu, skoraj belkastemu robu, včasih s temnejšimi vodenimi pegami pri robu; raztopina KOH na površini klobuka ne povzroči reakcije.",
+        "hymenium": "Lističi so globoko poraščeni po betu, zmerno razmaknjeni do gosti, precej široki, mehki in prepleteni s številnimi krajšimi vmesnimi lističi, ob betu občasno viličasto razcepljeni. Sprva so belkasti, z zorenjem postanejo kremasti ali bledo voskasto rumeni, v starosti pa porjavijo, z gladkimi ostrinkami, ki postanejo s starostjo valovite. Bazidiji so kijasti do skoraj kijasti, večinoma štiritrosni (občasno dvotrosni), merijo 25–36 × 5–10 µm in imajo zaponke; pravih cistid ni, čeprav se v nekaterih nabirkah pojavljajo raztresene kijaste do okroglasto pecljate robne celice velikosti 22–26 × 10–15 µm.",
+        "stipe": "Bet je visok 3–8 cm (občasno 2,5–10 cm) in zgoraj debel 0,5–2 cm, proti dnu pa se značilno močno razširi v kijasto ali gomoljasto dnišče, široko do 3–4 cm, čeprav so starejši primerki lahko skoraj valjasti. Je bledo sivorjav, okrast ali belkasto rjav in običajno nekoliko svetlejši od klobuka, vzdolžno vlaknast, brez obročka in lupine, z gostim belim polstenim micelijem na dnišču. Notranjost je polna in gobasta, s starostjo pa postane prekatasta ali votla.",
+        "flesh": "Meso je mehko, gobasto in belo – v dnišču beta včasih rahlo rumenkasto sivo ali bledo rumeno –, na prerezu ne spremeni barve in se v mokrem vremenu hitro napije vode. Okus je mil in neizrazit, vonj pa šibek do prijetno sladkasto aromatičen, saden, začimben ali rahlo spominja na grenke mandlje.",
+        "sporePrint": "Trosni prah je bel do bledo kremast. Bazidiospore merijo 6–10 × 3,5–5 µm (zabeležene so tudi manjše vrednosti 4,5–7 × 3–4 µm), so elipsoidne, jajčaste ali ozko solzaste, pod svetlobnim mikroskopom gladke, hialine in neamiloidne.",
+        "habitat": "Saprotrofna – čeprav jo nekateri avtorji obravnavajo kot ektomikorizno – na kislih peščenih ali ilovnatih tleh v iglastih, mešanih in listnatih gozdovih (zlasti pod bori, smrekami in bukvami), pa tudi v brinovih grmiščih, na resavah in občasno na negnojenih travnikih. Trosnjaki se pojavljajo posamično, raztreseno ali v manjših skupinah med iglicami, listnim opadom in travo predvsem od julija do novembra, občasno pa poženejo že maja ali vztrajajo do januarja v milem oceanskem podnebju.",
+        "uses": "Za uživanje ni priporočljiva, v kombinaciji z alkoholom pa je strupena. Čeprav jo starejši viri občasno navajajo kot užitno gobo slabe, gobaste kakovosti, lahko njeno uživanje skupaj z alkoholom ali nekaj ur pred pitjem alkohola sproži disulfiramu podobno reakcijo z rdečico obraza, utripajočim glavobolom in otekanjem rok, ki se lahko ponovi ob zaužitju alkohola naslednji dan; pri občutljivih ljudeh lahko povzroči tudi prebavne težave.",
+        "confusion": "Meglenka (Clitocybe nebularis) je večja in svetlejše siva, ima čvrstejše meso, močnejši sladkasto-kisel vonj, goste lističe, ki se zlahka ločijo od klobuka, ter manj izrazito gomoljast bet. Velika livka (Infundibulicybe geotropa) zraste večja, ima tople rjavkasto okraste odtenke, čvrsto meso v dnišču beta in vonj po grenkih mandljih. Clitocybe costata ima bolj rdečkasto rjave barve, trajno podvihan, rebrast rob klobuka in običajno nima osrednje grbice. V zahodnem delu Severne Amerike je Ampulloclitocybe avellaneialba večja, s temnejšim klobukom in čisto belimi namesto kremasto rumenimi lističi.",
+        "notes": "Iz trosnjakov so izolirali pet derivatov maščobnih kislin, ki lahko zavirajo aldehid dehidrogenazo in vitro, vendar točna spojina, odgovorna za preobčutljivost za alkohol pri človeku, še ni potrjena. Stare trosnjake občasno naseli mikoparazitska lističarka Volvariella surrecta, zabeleženo pa je tudi, da se z njimi hranijo odrasli osebki hrošča Tritoma humeralis."
+      },
+      "sr": {
+        "description": "Честа шумска листичарка која расте појединачно, распршено или у мањим групама на земљишту међу четинама и опалим лишћем у четинарским, мешовитим и листопадним шумама, као и на вресиштима. Широко је распрострањена широм Европе од Шпаније до Исланда и Скандинавије, а јавља се и у Северној Америци, Азији и Аустралији.",
+        "cap": "Пречника 3–8 cm (повремено 2–10 cm), шешир је у почетку полулоптаст до широко испупчен са повијеном ивицом, затим се исправља и у средини удубљује или постаје плитко левкаст, задржавајући ниско, тупо, сунђерасто средишње испупчење. Гладак до фино влакнаст или ситно пустенаст, сув или благо мастан по влажном времену, сивосмеђе до маслинастосмеђе боје, најтамнији у средини, а ка изразито светлијој, готово беличастој ивици посветљује, понекад са тамнијим воденастим пегама уз ивицу; KOH не даје реакцију на површини шешира.",
+        "hymenium": "Листићи су дубоко силазни, умерено размакнути до густи, прилично широки, мекани, са честим краћим листићима између њих, и повремено се рачвају уз дршку. У почетку беличасти, сазревањем постају крем или бледо воштаножути, а у старости посмеђе, са глатким оштрицама које са старошћу постају таласасте. Базидије су батинасте до готово батинасте, претежно четвороспорне (повремено двоспорне), величине 25–36 × 5–10 µm, са копчама; праве цистиде недостају, иако се у неким налазима јављају распршене батинасте до лоптасто-петељкасте ивичне ћелије величине 22–26 × 10–15 µm.",
+        "stipe": "Висока 3–8 cm (повремено 2,5–10 cm) и дебела 0,5–2 cm у горњем делу, дршка се ка дну обично изразито задебљава у батинасту или гомољасту основу широку до 3–4 cm, иако старији примерци могу бити готово ваљкасти. Бледо сивосмеђе, окер-смеђе или беличастосмеђе боје и обично нешто светлија од шешира, уздужно је влакнаста, без прстена и волве, а у основи прекривена густим белим пустенастим мицелијумом. Унутрашњост је пуна и сунђераста, а у старости постаје комораста или шупља.",
+        "flesh": "Мекано, сунђерасто и бело — понекад благо жућкастосиво или бледожуто у основи дршке — не мења боју на пресеку и по влажном времену лако се натапа водом. Укус је благ и неизразит, а мирис слаб до пријатно слаткасто-ароматичан, воћни, зачински или благо подсећа на горке бадеме.",
+        "sporePrint": "Бео до бледокрем. Базидиоспоре су величине 6–10 × 3,5–5 µm (забележене су и мање димензије од 4,5–7 × 3–4 µm), елипсоидне, јајолике или уско сузасте, глатке под светлосним микроскопом, хијалине и неамилоидне.",
+        "habitat": "Сапротрофна врста — иако је поједини аутори сматрају ектомикоризном — на киселим песковитим или иловастим земљиштима у четинарским, мешовитим и листопадним шумама (нарочито под бором, смрчом и буквом), као и у шикарама клеке, на вресиштима и повремено на неђубреним травњацима. Плодна тела се појављују појединачно, распршено или у мањим групама међу четинама, опалим лишћем и травом углавном од јула до новембра, а у благим океанским климама повремено ничу већ у мају или остају до јануара.",
+        "uses": "Не препоручује се за исхрану и отровна је када се конзумира уз алкохол. Иако је старији извори повремено наводе као јестиву гљиву слабог, сунђерастог квалитета, конзумација уз алкохол или сатима пре пијења алкохола може изазвати реакцију сличну дисулфирамској са црвенилом лица, пулсирајућом главобољом и отицањем шака, која се може поновити ако се алкохол конзумира и наредног дана; код осетљивих особа може изазвати и гастроинтестиналне тегобе.",
+        "confusion": "Clitocybe nebularis је већа и блеђе сива, са чвршћим месом, јачим слаткасто-киселкастим мирисом, густим листићима који се лако одвајају од шешира и мање изразито гомољастом дршком. Infundibulicybe geotropa расте већа, топлих је жућкастосмеђих тонова, има чврсту основу дршке и мирис горких бадема. Clitocybe costata има црвенкастосмеђе нијансе, трајно повијену, ребрасту ивицу шешира и обично нема средишње испупчење. У западној Северној Америци Ampulloclitocybe avellaneialba је већа, са тамнијим шеширом и чисто белим уместо кремжутим листићима.",
+        "notes": "Из плодних тела изоловано је пет деривата масних киселина који in vitro инхибирају алдехид-дехидрогеназу, мада тачно једињење одговорно за нетолеранцију на алкохол код људи још није потврђено. Стара плодна тела повремено колонизује микопаразитска листичарка Volvariella surrecta, а забележено је и да се њима хране одрасле бубе врсте Tritoma humeralis."
+      },
+      "sv": {
+        "description": "En vanlig skogssvamp som växer ensam, spridd eller i små grupper på marken bland barr och lövförna i barr-, bland- och lövskog samt på hedmark. Den är utbredd över hela Europa från Spanien till Island och Skandinavien och förekommer även i Nordamerika, Asien och Australien.",
+        "cap": "Hatten är 3–8 cm bred (ibland 2–10 cm) och börjar halvklotformig till brett välvd med inrullad kant, för att sedan plana ut och bli nedsänkt i mitten eller grunt trattformig med en låg, trubbig, svampig puckel i mitten. Ytan är slät till fint trådig eller mycket fint filtad, torr eller lätt klibbig i väta, gråbrun till olivbrun, mörkast i mitten och bleknande mot en tydligt ljusare, nästan vitaktig kant, ibland med mörkare vattniga fläckar nära kanten; KOH ger ingen reaktion på hatthuden.",
+        "hymenium": "Skivorna är djupt nedlöpande, måttligt glesa till täta, ganska breda, mjuka och uppblandade med rikligt med kortare småskivor, ibland gaffelgrenade nära foten. Till en början vitaktiga mognar de till gräddvita eller blekt vaxgula och blir brunaktiga med åldern, med släta eggar som blir vågiga hos äldre exemplar. Basidierna är klubblika till nästan klubblika, mestadels fyrsporiga (ibland tvåsporiga), mäter 25–36 × 5–10 µm och har söljor; äkta cystider saknas, men spridda klubblika till skaftat klotformiga kantceller på 22–26 × 10–15 µm förekommer i vissa kollekter.",
+        "stipe": "Foten är 3–8 cm hög (ibland 2,5–10 cm) och 0,5–2 cm tjock upptill, och sväller vanligen kraftigt nedåt till en klubblik eller knölformig bas upp till 3–4 cm bred, även om äldre fruktkroppar kan vara nästan cylindriska. Den är blekt gråbrun, sämskfärgad eller vitbrun, oftast något ljusare än hatten, längstrådig, saknar ring och strumpa samt har tätt vitt, filtlikt mycel vid basen. Inuti är den kompakt och svampig, men blir kamrad eller ihålig med åldern.",
+        "flesh": "Mjukt, svampigt och vitt – ibland svagt gulgrått eller blekgult vid fotbasen – oföränderligt vid snitt och lätt vattendränkt i blött väder. Smaken är mild och föga utpräglad, och doften är svag till behagligt sötaktigt aromatisk, fruktig, kryddig eller svagt påminnande om bittermandel.",
+        "sporePrint": "Vitt till blekt gräddvitt. Basidiosporerna mäter 6–10 × 3,5–5 µm (mindre mått på 4,5–7 × 3–4 µm förekommer också i litteraturen), är ellipsoida, äggformiga eller smalt droppformade, släta i ljusmikroskop, hyalina och inamyloida.",
+        "habitat": "Saprotrof – även om vissa författare betraktar den som ektomykorrhizabildande – på sur sand- eller lerjord i barr-, bland- och lövskog (särskilt under tall, gran och bok) samt i enbuskmarker, på hedmark och ibland på ogödslad gräsmark. Fruktkropparna uppträder ensamma, spridda eller i små grupper bland barr, lövförna och gräs främst från juli till november, i milda oceaniska klimat ibland redan i maj eller ända in i januari.",
+        "uses": "Rekommenderas inte som matsvamp och är giftig i kombination med alkohol. Även om äldre källor ibland anger den som ätlig av dålig, svampig kvalitet kan förtäring tillsammans med eller timmar före alkohol utlösa en disulfiramliknande reaktion med ansiktsrodnad, dunkande huvudvärk och svullna händer, som kan återkomma om alkohol intas nästa dag; den kan även orsaka mag-tarmbesvär hos känsliga personer.",
+        "confusion": "Pudrad trattskivling (Clitocybe nebularis) är större och ljusare grå, med fastare kött, starkare sötaktigt syrlig doft, täta skivor som lätt lossnar från hatten och mindre markant knölformig fot. Infundibulicybe geotropa blir större med varma sämskfärgade toner, fastköttig fotbas och doft av bittermandel. Clitocybe costata har mer rödbruna färger, en bestående inrullad, ribbad hattkant och saknar vanligen mittpuckel. I västra Nordamerika är Ampulloclitocybe avellaneialba större med mörkare hatt och rent vita snarare än gräddgula skivor.",
+        "notes": "Fem fettsyraderivat som kan hämma aldehyddehydrogenas in vitro har isolerats från fruktkropparna, men den exakta förening som orsakar alkoholintolerans hos människa är ännu inte bekräftad. Gamla fruktkroppar koloniseras ibland av den mykoparasitiska skivlingen Volvariella surrecta, och vuxna individer av skalbaggen Tritoma humeralis har observerats äta på dem."
+      },
+      "tr": {
+        "description": "İğne yapraklı, karışık ve geniş yapraklı ormanlarda ve fundalıklarda, ibreler ve yaprak döküntüsü arasındaki toprakta tek başına, dağınık veya küçük gruplar hâlinde yetişen yaygın bir orman mantarıdır. Avrupa genelinde İspanya'dan İzlanda'ya ve İskandinavya'ya kadar geniş bir yayılış gösterir; Kuzey Amerika, Asya ve Avustralya'da da bulunur.",
+        "cap": "3–8 cm çapında (bazen 2–10 cm) olan şapka başlangıçta kenarı içe kıvrık yarı küresel ile genişçe dışbükey arasındadır; zamanla düzleşir ve ortası çukurlaşarak ya da sığ huni biçimini alarak alçak, küt ve süngerimsi bir orta çıkıntıyı korur. Düzden ince lifliye veya çok ince keçemsiye kadar değişen yüzeyi kuru, ıslakken hafifçe yağlıdır; gri-kahverengiden zeytin-kahverengiye dönen rengi merkezde en koyu olup belirgin biçimde daha soluk, neredeyse beyazımsı kenara doğru açılır ve bazen kenar yakınında daha koyu sulu lekeler taşır; şapka yüzeyinde KOH ile tepkime vermez.",
+        "hymenium": "Lameller derin biçimde sapa doğru uzanır, orta sıklıkta ile sık arasında, oldukça geniş ve yumuşaktır; aralarında sıkça daha kısa ara lameller bulunur ve bazen sap yakınında çatallanırlar. Başlangıçta beyazımsı olan lameller olgunlaştıkça krem veya soluk mum sarısı rengini alır, yaşlandıkça kahverengimsiye döner; düz olan kenarları olgunlukla dalgalı hâle gelir. Bazidiyumlar lobut biçimli ile yarı lobut biçimli arasında, çoğunlukla dört sporlu (bazen iki sporlu), 25–36 × 5–10 µm boyutlarında ve kenet bağlantılıdır; gerçek sistidiyum bulunmaz, ancak bazı örneklerde 22–26 × 10–15 µm ölçülerinde dağınık lobut biçimli veya küresel-saplı kenar hücreleri görülür.",
+        "stipe": "3–8 cm boyunda (bazen 2,5–10 cm) ve üst kısımda 0,5–2 cm kalınlığında olan sap, yaşlı örneklerde neredeyse silindirik olabilse de tipik olarak tabana doğru belirgin biçimde şişerek 3–4 cm genişliğe ulaşan lobut biçimli veya soğanımsı bir taban oluşturur. Soluk grimsi kahverengi, deve tüyü veya beyazımsı kahverengi ve genellikle şapkadan biraz daha soluktur; boyuna liflidir, yüzük veya volva taşımaz ve tabanında yoğun beyaz keçemsi miselyum bulunur. İçi dolgun ve süngerimsidir, yaşlandıkça bölmeli veya boş hâle gelir.",
+        "flesh": "Yumuşak, süngerimsi ve beyazdır — sap tabanında bazen hafif sarımsı gri veya soluk sarı olabilir — kesildiğinde renk değiştirmez ve yağışlı havalarda kolayca su çeker. Tadı hafif ve belirsizdir; kokusu zayıftan hoş tatlımsı-aromatik, meyveli, baharatlı veya hafifçe acı bademi andıran bir kokuya kadar değişir.",
+        "sporePrint": "Beyaz ile soluk krem arasındadır. Bazidiyosporlar 6–10 × 3,5–5 µm ölçülerindedir (4,5–7 × 3–4 µm gibi daha küçük aralıklar da kaydedilmiştir), elipsoit, yumurtamsı veya dar gözyaşı biçimli, ışık mikroskobunda pürüzsüz, şeffaf ve inamiloittir.",
+        "habitat": "Bazı yazarlarca ektomikorizal olarak değerlendirilse de saprofit olarak çam, ladin ve kayın altları başta olmak üzere iğne yapraklı, karışık ve geniş yapraklı ormanların asidik kumlu veya tınlı topraklarında, ayrıca ardıç çalılıklarında, fundalıklarda ve nadiren doğal çayırlarda yetişir. Meyve gövdeleri ibreler, yaprak döküntüsü ve otlar arasında tek tek, dağınık veya küçük gruplar hâlinde başlıca temmuzdan kasıma kadar görülür; ılıman okyanus iklimlerinde bazen mayıs gibi erken bir tarihte çıkabilir ya da ocağa kadar kalabilir.",
+        "uses": "Tüketilmesi önerilmez ve alkolle birlikte alındığında zehirlidir. Eski kaynaklar zaman zaman düşük ve süngerimsi kalitede yenilebilir olarak listelese de alkolle birlikte veya alkol almadan saatler önce yenmesi yüzde kızarma, zonklayıcı baş ağrısı ve ellerde şişmeyle seyreden disülfiram benzeri bir tepkimeye yol açabilir; bu tepkime ertesi gün alkol alındığında da tekrarlayabilir; ayrıca hassas kişilerde mide-bağırsak rahatsızlığına neden olabilir.",
+        "confusion": "Clitocybe nebularis daha iri ve daha soluk gridir; etli kısmı daha sert, tatlımsı-ekşi kokusu daha güçlü, sık lamelleri şapkadan kolayca ayrılır ve sapı daha az belirgin biçimde soğanımsıdır. Infundibulicybe geotropa daha iri büyür, sıcak açık kahverengi tonlara, sert etli bir sap tabanına ve acı badem kokusuna sahiptir. Clitocybe costata daha kızılımsı kahverengi renkler taşır, şapka kenarı kalıcı olarak içe kıvrık ve olukludur ve genellikle orta çıkıntıdan yoksundur. Kuzey Amerika'nın batısında bulunan Ampulloclitocybe avellaneialba daha iridir; şapkası daha koyu, lamelleri ise krem sarısı yerine saf beyazdır.",
+        "notes": "Meyve gövdelerinden in vitro ortamda aldehit dehidrogenazı inhibe edebilen beş yağ asidi türevi izole edilmiştir; ancak insanlarda alkol intoleransından sorumlu kesin bileşik hâlâ doğrulanmamıştır. Yaşlı meyve gövdeleri zaman zaman mikoparazit bir mantar olan Volvariella surrecta tarafından kolonize edilir ve Tritoma humeralis böceğinin erginlerinin bunlarla beslendiği kaydedilmiştir."
+      },
+      "uk": {
+        "description": "Звичайний лісовий пластинчастий гриб, який росте поодиноко, розсіяно або невеликими групами на ґрунті серед хвої та листового опаду в хвойних, мішаних і листяних лісах, а також на вересовищах. Широко поширений по всій Європі від Іспанії до Ісландії та Скандинавії, трапляється також у Північній Америці, Азії та Австралії.",
+        "cap": "Шапинка діаметром 3–8 см (зрідка 2–10 см), спершу напівкуляста до широкоопуклої із загорнутим краєм, згодом розпростерта й увігнута в центрі або неглибоко лійкоподібна, зберігаючи низький тупий губчастий горбик посередині. Поверхня гладенька до тонковолокнистої або дрібноповстистої, суха або злегка масляниста у вологу погоду, сіро-коричнева до оливково-коричневої, найтемніша в центрі та світліша до помітно блідішого, майже білуватого краю, інколи з темнішими водянистими плямами біля краю; розчин KOH на поверхні шапинки реакції не дає.",
+        "hymenium": "Пластинки глибоко східні, від помірно рідких до густих, доволі широкі, м'які, з численними коротшими пластиночками, інколи розгалужені біля ніжки. Спочатку білуваті, у зрілості кремові або блідо-восково-жовті, а в старості буріють; край гладенький, з віком стає хвилястим. Базидії булавоподібні або майже булавоподібні, переважно чотириспорові (зрідка двоспорові), розміром 25–36 × 5–10 мкм, із пряжками; справжні цистиди відсутні, хоча в деяких зборах трапляються розсіяні булавоподібні або сферопедункулятні крайові клітини розміром 22–26 × 10–15 мкм.",
+        "stipe": "Ніжка заввишки 3–8 см (зрідка 2,5–10 см) і завтовшки 0,5–2 см у верхній частині, зазвичай помітно розширюється донизу в булавоподібну або бульбоподібну основу завширшки до 3–4 см, хоча в старих екземплярів може бути майже циліндричною. Блідо-сіро-коричнева, вохристо-бурувата або білувато-коричнева і зазвичай трохи світліша за шапинку, поздовжньо-волокниста, без кільця та піхви, із щільним білим повстистим міцелієм біля основи. Усередині суцільна та губчаста, з віком стає камерною або порожнистою.",
+        "flesh": "М'якуш м'який, губчастий і білий — в основі ніжки інколи слабко жовтувато-сірий або блідо-жовтий — на зрізі кольору не змінює та у вологу погоду легко насичується водою. Смак м'який і невиразний, запах від слабкого до приємно солодкувато-ароматного, фруктового, пряного або такого, що злегка нагадує гіркий мигдаль.",
+        "sporePrint": "Споровий порошок білий до блідо-кремового. Базидіоспори розміром 6–10 × 3,5–5 мкм (фіксують також менші показники 4,5–7 × 3–4 мкм), еліпсоїдні, яйцеподібні або вузькосльозоподібні, гладенькі у світловому мікроскопі, гіалінові та неамілоїдні.",
+        "habitat": "Сапротрофний вид — хоча деякі автори вважають його ектомікоризним — на кислих піщаних або суглинкових ґрунтах у хвойних, мішаних і листяних лісах (особливо під сосною, ялиною та буком), а також у заростях ялівцю, на вересовищах і зрідка на неудобрюваних луках. Плодові тіла з'являються поодиноко, розсіяно або невеликими групами серед хвої, листового опаду та в траві переважно з липня по листопад, інколи вже у травні або зберігаючись до січня в м'якому океанічному кліматі.",
+        "uses": "До споживання не рекомендується і є отруйним у поєднанні з алкоголем. Хоча старіші джерела інколи згадують його як їстівний гриб невисокої, губчастої якості, вживання разом з алкоголем або за кілька годин до його вживання може спричинити дисульфірамоподібну реакцію з почервонінням обличчя, пульсуючим головним болем і набряком кистей рук, яка здатна повторитися при вживанні алкоголю наступного дня; у чутливих людей також можливі шлунково-кишкові розлади.",
+        "confusion": "Clitocybe nebularis більша та світліше сіра, має щільніший м'якуш, сильніший солодкувато-кислий запах, густі пластинки, що легко відокремлюються від шапинки, і менш помітно бульбоподібну ніжку. Infundibulicybe geotropa виростає більшою, має теплі жовто-бурі відтінки, щільний м'якуш в основі ніжки та запах гіркого мигдалю. Clitocybe costata вирізняється більш червонувато-коричневим забарвленням, стійко загорнутим ребристим краєм шапинки та зазвичай не має центрального горбика. На заході Північної Америки трапляється більша Ampulloclitocybe avellaneialba з темнішою шапинкою та чисто-білими, а не кремово-жовтими пластинками.",
+        "notes": "Із плодових тіл виділено п'ять похідних жирних кислот, здатних інгібувати альдегіддегідрогеназу in vitro, однак точна сполука, відповідальна за непереносимість алкоголю в людини, залишається непідтвердженою. Старі плодові тіла інколи заселяє мікопаразитичний пластинчастий гриб Volvariella surrecta, а також зафіксовано живлення на них дорослих особин жука Tritoma humeralis."
+      },
+      "zh": {
+        "description": "一種常見的林地傘菌，單生、散生或成小群生長於針葉林、混交林、闊葉林以及石楠荒地的土壤上，見於針葉與落葉層間。廣泛分布於歐洲，自西班牙延伸至冰島及斯堪地那維亞半島，亦見於北美洲、亞洲及澳洲。",
+        "cap": "菌蓋直徑3–8 cm（偶爾2–10 cm），幼時呈半球形至寬凸形，邊緣內捲，隨後平展並於中央下凹或呈淺漏斗狀，但中央仍保留一個低矮、鈍圓且海綿狀的臍突。表面平滑至具細纖維紋或微絨毛，乾燥或在潮濕時略帶油膩感；呈灰褐色至橄欖褐色，中央色深，向邊緣漸變為明顯較淺、近乎白色的色調，邊緣附近有時帶較深的水漬狀斑點；氫氧化鉀（KOH）滴於菌蓋表面無變色反應。",
+        "hymenium": "菌褶深延生，疏密適中至較密，相當寬，質地柔軟，其間夾雜許多較短的小菌褶，近菌柄處偶爾分叉。初期呈白色，成熟後轉為乳白色或淡蠟黃色，老熟時變褐色，褶緣平滑，隨成熟而呈波浪狀。擔子呈棒狀至近棒狀，多數具四孢子（偶爾雙孢子），大小為25–36 × 5–10 µm，具鎖狀聯合；無真正的囊狀體，但部分採集標本在褶緣可見散生的棒狀至具柄球狀緣細胞，大小為22–26 × 10–15 µm。",
+        "stipe": "菌柄高3–8 cm（偶爾2.5–10 cm），上部粗0.5–2 cm，向下通常顯著膨大成棒狀或球根狀基部，寬可達3–4 cm，但老熟個體有時近圓柱形。呈淡灰褐色、淺黃褐色或白褐色，通常略淺於菌蓋，表面具縱向纖維紋，無菌環及菌托，基部覆蓋緻密的白色氈狀菌絲體。內部實心且呈海綿狀，隨老化逐漸呈腔室狀或中空。",
+        "flesh": "菌肉柔軟、呈海綿狀且為白色，菌柄基部有時略帶淡黃灰色或淡黃色；切開後不變色，在潮濕天氣中極易吸水變軟。味道溫和且無明顯特徵，氣味微弱至怡人的甜香味、果香味、辛香味，或略帶苦杏仁味。",
+        "sporePrint": "白色至淡乳白色。擔孢子大小為6–10 × 3.5–5 µm（亦有4.5–7 × 3–4 µm較小範圍的紀錄），呈橢圓形、卵形或窄淚滴形，光學顯微鏡下平滑，無色透明，非澱粉質。",
+        "habitat": "腐生（惟部分學者視為外生菌根菌），生長於針葉林、混交林及闊葉林（尤以松樹、雲杉及山毛櫸林下常見）的酸性砂質土或壤土上，亦見於刺柏灌叢、石楠荒地，偶爾出現於未改良草地。子實體單生、散生或成小群出現於針葉、落葉層與草叢間，主要發生期為7月至11月，在溫和的海洋性氣候下偶爾早於5月出現，或延續至翌年1月。",
+        "uses": "不建議食用，且與酒精同食具有毒性。儘管早期資料偶爾將其列為質地差、海綿狀的可食菇類，但在飲酒同時或飲酒前數小時食用，可能引發類雙硫崙反應，出現臉部潮紅、搏動性頭痛及手部腫脹等症狀，若隔日再飲酒仍可能復發；對敏感體質者亦可能引起腸胃不適。",
+        "confusion": "Clitocybe nebularis體型較大且呈較淺的灰色，菌肉較緊實，具較濃烈的甜酸氣味，菌褶密集且容易與菌蓋分離，菌柄基部的球根狀膨大亦不如本種明顯。Infundibulicybe geotropa體型較大，呈溫暖的黃褐至淺土黃色，菌柄基部菌肉緊實，具苦杏仁氣味。Clitocybe costata色調偏紅褐色，菌蓋邊緣持續內捲且具肋紋，通常缺乏中央臍突。在北美洲西部，Ampulloclitocybe avellaneialba體型較大，菌蓋顏色較深，且菌褶為純白色而非乳黃色。",
+        "notes": "已從子實體中分離出五種可在體外抑制乙醛去氫酶的脂肪酸衍生物，但導致人類對酒精產生不耐反應的確切化合物尚未確定。老熟子實體偶爾會被菌寄生性傘菌Volvariella surrecta寄生，亦有紀錄顯示甲蟲Tritoma humeralis的成蟲會以其為食。"
+      },
+      "zh-hans": {
+        "description": "一种常见的林地伞菌，单生、散生或成小群生长于针叶林、混交林、阔叶林以及石楠荒地的土壤上，见于针叶与落叶层间。广泛分布于欧洲，自西班牙延伸至冰岛及斯堪的纳维亚半岛，亦见于北美洲、亚洲及大洋洲的澳大利亚。",
+        "cap": "菌盖直径3–8 cm（偶尔2–10 cm），幼时呈半球形至宽凸形，边缘内卷，随后平展并于中央下凹或呈浅漏斗状，但中央仍保留一个低矮、钝圆且海绵状的脐突。表面平滑至具细纤维纹或微绒毛，干燥或在潮湿时略带油腻感；呈灰褐色至橄榄褐色，中央色深，向边缘渐变为明显较浅、近乎白色的色调，边缘附近有时带较深的水渍状斑点；氢氧化钾（KOH）滴于菌盖表面无变色反应。",
+        "hymenium": "菌褶深延生，疏密适中至较密，相当宽，质地柔软，其间夹杂许多较短的小菌褶，近菌柄处偶尔分叉。初期呈白色，成熟后转为乳白色或淡蜡黄色，老熟时变褐色，褶缘平滑，随成熟而呈波浪状。担子呈棒状至近棒状，多数具四孢子（偶尔双孢子），大小为25–36 × 5–10 µm，具锁状联合；无真正的囊状体，但部分采集标本在褶缘可见散生的棒状至具柄球状缘细胞，大小为22–26 × 10–15 µm。",
+        "stipe": "菌柄高3–8 cm（偶尔2.5–10 cm），上部粗0.5–2 cm，向下通常显著膨大成棒状或球根状基部，宽可达3–4 cm，但老熟个体有时近圆柱形。呈淡灰褐色、浅黄褐色或白褐色，通常略浅于菌盖，表面具纵向纤维纹，无菌环及菌托，基部覆盖致密的白色毡状菌丝体。内部实心且呈海绵状，随老化逐渐呈腔室状或中空。",
+        "flesh": "菌肉柔软、呈海绵状且为白色，菌柄基部有时略带淡黄灰色或淡黄色；切开后不变色，在潮湿天气中极易吸水变软。味道温和且无明显特征，气味微弱至宜人的甜香味、果香味、辛香味，或略带苦杏仁味。",
+        "sporePrint": "白色至淡乳白色。担孢子大小为6–10 × 3.5–5 µm（亦有4.5–7 × 3–4 µm较小范围的记录），呈椭圆形、卵形或窄泪滴形，光学显微镜下平滑，无色透明，非淀粉质。",
+        "habitat": "腐生（惟部分学者视为外生菌根菌），生长于针叶林、混交林及阔叶林（尤以松树、云杉及水青冈林下常见）的酸性砂质土或壤土上，亦见于刺柏灌丛、石楠荒地，偶尔出现于未改良草地。子实体单生、散生或成小群出现于针叶、落叶层与草丛间，主要发生期为7月至11月，在温和的海洋性气候下偶尔早于5月出现，或延续至次年1月。",
+        "uses": "不建议食用，且与酒精同食具有毒性。尽管早期资料偶尔将其列为质地差、海绵状的可食菌类，但在饮酒同时或饮酒前数小时食用，可能引发类双硫仑反应，出现脸部潮红、搏动性头痛及手部肿胀等症状，若次日再饮酒仍可能复发；对敏感体质者亦可能引起肠胃不适。",
+        "confusion": "Clitocybe nebularis体型较大且呈较浅的灰色，菌肉较紧实，具较浓烈的甜酸气味，菌褶密集且容易与菌盖分离，菌柄基部的球根状膨大亦不如本种明显。Infundibulicybe geotropa体型较大，呈温暖的黄褐至浅土黄色，菌柄基部菌肉紧实，具苦杏仁气味。Clitocybe costata色调偏红褐色，菌盖边缘持续内卷且具肋纹，通常缺乏中央脐突。在北美洲西部，Ampulloclitocybe avellaneialba体型较大，菌盖颜色较深，且菌褶为纯白色而非乳黄色。",
+        "notes": "已从子实体中分离出五种可在体外抑制乙醛脱氢酶的脂肪酸衍生物，但导致人类对酒精产生不耐反应的确切化合物尚未确定。老熟子实体偶尔会被菌寄生性伞菌Volvariella surrecta寄生，亦有记录显示甲虫Tritoma humeralis的成虫会以其为食。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Agaricus clavipes",
+        "author": "Pers.",
+        "year": 1801,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Gymnopus clavipes",
+        "author": "(Pers.) Zaw.",
+        "year": 1835,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Clitocybe clavipes",
+        "author": "(Pers.) P. Kumm.",
+        "year": 1871,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Omphalia clavipes",
+        "author": "(Pers.) Quél.",
+        "year": 1886,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Clavicybe clavipes",
+        "author": "(Pers.) Harmaja",
+        "year": 2002,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Agaricus comitialis",
+        "author": "Pers.",
+        "year": 1801,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Clitocybe comitialis",
+        "author": "(Pers.) P. Kumm.",
+        "year": 1871,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Clitocybe squamulosoides",
+        "author": "P.D. Orton",
+        "year": 1960,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Clavicybe squamulosoides",
+        "author": "(P.D. Orton) Harmaja",
+        "year": 2002,
+        "rank": "species",
+        "type": "heterotypic"
+      },
+      {
+        "name": "Ampulloclitocybe squamulosoides",
+        "author": "(P.D. Orton) Harmaja",
+        "year": 2003,
+        "rank": "species",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
+  },
+  {
+    "id": 320,
+    "name": "Phallus ravenelii",
+    "author": "Berk. & M.A. Curtis",
+    "citation": "Grevillea 2(no. 15): [33] (1873)",
+    "family": "Phallaceae",
+    "genus": "Phallus",
+    "order": "Phallales",
+    "path": [
+      "Fungi",
+      "Dikarya",
+      "Basidiomycota",
+      "Agaricomycotina",
+      "Agaricomycetes",
+      "Phallomycetidae",
+      "Phallales",
+      "Phallaceae",
+      "Phallus"
+    ],
+    "summary": [
+      "Phallales",
+      "Phallaceae",
+      "Phallus"
+    ],
+    "edibility": "edible",
+    "hymenium": "gleba",
+    "where": [
+      "wood",
+      "ground",
+      "grass"
+    ],
+    "color": [
+      "green",
+      "brown",
+      "white"
+    ],
+    "capFrom": 1.5,
+    "capTo": 4,
+    "stipeHeightFrom": 10,
+    "stipeHeightTo": 17,
+    "stipeThickFrom": 1.5,
+    "stipeThickTo": 3.5,
+    "fruitingFrom": 8,
+    "fruitingTo": 11,
+    "added": "2026-12-06",
+    "label": {
+      "en": "Ravenel's stinkhorn",
+      "es": "cuerno hediondo de Ravenel",
+      "fr": "satyre de Ravenel"
+    },
+    "names": {
+      "en": [
+        "eastern stinkhorn"
+      ],
+      "fr": [
+        "satyre puant de Ravenel"
+      ]
+    },
+    "sources": {
+      "en": [
+        {
+          "group": "name",
+          "name": "Index Fungorum",
+          "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=248500",
+          "detail": "248500"
+        },
+        {
+          "group": "name",
+          "name": "Species Fungorum",
+          "href": "http://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=248500",
+          "detail": "248500"
+        },
+        {
+          "group": "name",
+          "name": "MycoBank",
+          "href": "https://www.mycobank.org/page/Name%20details%20page/248500"
+        },
+        {
+          "group": "name",
+          "name": "GBIF",
+          "href": "https://www.gbif.org/species/6014309",
+          "detail": "6014309"
+        },
+        {
+          "group": "name",
+          "name": "Catalogue of Life",
+          "href": "https://www.catalogueoflife.org/data/taxon/4FS3L"
+        },
+        {
+          "group": "name",
+          "name": "Wikidata",
+          "href": "https://www.wikidata.org/wiki/Q7180345"
+        },
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://en.wikipedia.org/wiki/Phallus_ravenelii"
+        },
+        {
+          "group": "text",
+          "name": "MushroomExpert",
+          "href": "https://www.mushroomexpert.com/phallus_ravenelii.html"
+        },
+        {
+          "group": "text",
+          "name": "iNaturalist",
+          "href": "https://www.inaturalist.org/taxa/125743-Phallus-ravenelii"
+        },
+        {
+          "group": "text",
+          "name": "Mycoquébec",
+          "href": "https://www.mycoquebec.org/bas.php?trie=P&l=l&nom=Phallus%20ravenelii%20/%20Satyre%20de%20Ravenel&tag=Phallus%20ravenelii&gro=58"
+        }
+      ],
+      "fr": [
+        {
+          "group": "text",
+          "name": "Mycoquébec",
+          "href": "https://www.mycoquebec.org/bas.php?trie=P&l=l&nom=Phallus%20ravenelii%20/%20Satyre%20de%20Ravenel&tag=Phallus%20ravenelii&gro=58"
+        },
+        {
+          "group": "text",
+          "name": "iNaturalist",
+          "href": "https://www.inaturalist.org/taxa/125743-Phallus-ravenelii"
+        }
+      ],
+      "es": [
+        {
+          "group": "text",
+          "name": "Wikipedia",
+          "href": "https://es.wikipedia.org/wiki/Phallus_ravenelii",
+          "detail": "es"
+        }
+      ]
+    },
+    "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii@1600.webp",
+    "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii@400.webp",
+    "plateCredit": {
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "source": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii@1600.webp",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    "photos": [
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_1.webp",
+        "author": "Shirley Zundell",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/99307634",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_2.webp",
+        "author": "geosesarma",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/252737330",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_3.webp",
+        "author": "Ross",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/321973603",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_4.webp",
+        "author": "Shirley Zundell",
+        "license": "CC BY 4.0",
+        "source": "https://www.inaturalist.org/observations/99307634",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      {
+        "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_5.webp",
+        "author": "Adam Kranz",
+        "license": "CC0 1.0",
+        "source": "https://www.inaturalist.org/observations/24627993",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    ],
+    "figures": [
+      {
+        "role": "illustration",
+        "path": "photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii@1600.webp",
+        "author": "Gemini",
+        "license": "CC0 1.0",
+        "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii@1600.webp",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_1.webp",
+        "author": "Shirley Zundell",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/99307634"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_2.webp",
+        "author": "geosesarma",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/252737330"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_3.webp",
+        "author": "Ross",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/321973603"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_4.webp",
+        "author": "Shirley Zundell",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/99307634"
+      },
+      {
+        "role": "photo",
+        "path": "photos/Phallales/Phallaceae/Phallus_ravenelii/Phallus_ravenelii_5.webp",
+        "author": "Adam Kranz",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceUrl": "https://www.inaturalist.org/observations/24627993"
+      }
+    ],
+    "text": {
+      "en": {
+        "description": "A saprotrophic stinkhorn widespread across eastern North America, from eastern Canada south to Florida and west to Iowa and Ohio, extending south to Mexico and Costa Rica. It fruits singly or in large groups on decaying wood debris, mulched gardens, lawns, sawdust piles, and woodland humus, spreading its spores through insects attracted by its foul odour.",
+        "cap": "Begins as an ovoid to subglobose whitish, pinkish, lilac, or purplish egg, 3–6 cm tall and 2–4 cm wide, that ruptures as the fruit body expands. At maturity, the broadly conical to thimble-shaped cap is 1.5–4 cm wide and 3–5 cm tall, with a free lower margin and an open circular apical pore bordered by a pale whitish sterile lip. Unlike coarsely pitted relatives, the surface beneath the gleba is smooth to finely granular or slightly wrinkled, creamy to dull greyish-brown, and occasionally retains patches of purplish-pink veil. A thin, delicate whitish membranous veil sometimes hangs like a short collar beneath the cap margin.",
+        "hymenium": "The outer surface of the cap is coated with a slimy, dark olive-green to dark brown spore-bearing gleba that emits a pungent carrion-like odour. Flies and other insects feed on the slime and disperse the spores, gradually exposing the smooth pale cap underneath.",
+        "stipe": "Cylindrical, hollow, dry, and slightly tapered toward the apex, 10–17 cm tall (entire fruit bodies occasionally reaching 20 cm) and 1.5–3.5 cm thick. The creamy-white to pale yellowish surface is finely spongy and pocketed with 1–2 small cavities per millimetre. Its base is enclosed in a persistent, sac-like whitish, pinkish, or purplish volva 2–5 cm high, anchored to the substrate by whitish to pinkish cord-like rhizomorphs.",
+        "flesh": "Within the immature egg, the developing white fruit body and dark gleba are encased in a thick, brownish translucent gelatinous layer. Mature tissue is fragile, hollow, and cellular-spongy; freshly exposed rhizomorphs and mycelia quickly turn bluish-purple in air before fading to whitish. The mature fruit body has a strong foul odour, whereas the young egg has a mild taste and faint smell.",
+        "sporePrint": "Olive-green to dark brown in the slimy gleba. Spores are 2.5–4.5 × 1–2 µm, ellipsoid to subcylindrical, smooth, thin-walled, hyaline to yellowish in KOH, and coated with a thin transparent sticky layer.",
+        "habitat": "Saprotrophic on decaying woody material, fruiting singly or gregariously in woodchips, sawdust piles, mulched flowerbeds, parks, lawns, meadows, cultivated areas, and woodlands near rotting wood or directly on well-rotted logs and stumps. It typically appears from August to November, and may also fruit during warm winter spells in milder climates.",
+        "uses": "Edible only in the immature egg stage, when the flesh is mild-tasting; mature fruit bodies are unpalatable because of their strong carrion odour.",
+        "confusion": "Phallus impudicus and Phallus hadriani are similar in size and form, but both have a coarsely reticulate, deeply pitted honeycomb cap beneath the gleba rather than a smooth to finely granular cap; Phallus impudicus also predominates west of the Mississippi, whereas Phallus hadriani is less common in eastern North America. Itajahya galericulata differs in having a roughly spherical cap composed of overlapping spongy tissue layers with gleba sandwiched between them. Satyrus rugulosus is taller and thinner with a pale orange tapering stipe, a blackish-olive smooth cap, and a white oval volva. Mutinus caninus and Mutinus ravenelii are much smaller and lack a free bell-shaped cap, bearing their gleba directly on an orange to reddish pitted stipe apex. Phallus granulosodenticulatus is a rare Brazilian species that is smaller (up to 9 cm tall), has a toothed cap margin, and produces larger spores measuring 3.8–5 × 2–3 µm.",
+        "notes": "The fungus forms irregular, convoluted, lobed watery-fleshy sclerotia 1–10 mm thick and up to 30 mm long that dry hard and horny and turn dark reddish-brown after prolonged exposure to air. Unlike the wide, flaring net-like indusium of species such as Phallus indusiatus, any veil present beneath the cap is a thin, delicate membrane visible in dissected eggs before expansion."
+      },
+      "ar": {
+        "description": "فطر رمّي من الفطريات كريهة الرائحة ينتشر على نطاق واسع في شرق أمريكا الشمالية، من شرق كندا جنوبًا إلى فلوريدا وغربًا إلى أيوا وأوهايو، ويمتد جنوبًا إلى المكسيك وكوستاريكا. يثمر منفردًا أو في مجموعات كبيرة على بقايا الأخشاب المتحللة والحدائق المغطاة بالمهاد والمروج وأكوام نشارة الخشب ودبال الغابات، وينشر أبواغه بواسطة الحشرات التي تجتذبها رائحته الكريهة.",
+        "cap": "يبدأ على هيئة بيضة بيضوية إلى شبه كروية بيضاء أو وردية أو أرجوانية فاتحة أو بنفسجية، بارتفاع ٣–٦ سم وعرض ٢–٤ سم، تتمزق مع تمدد الجسم الثمري. وعند النضج تكون القبعة مخروطية عريضة إلى شبيهة بالكشتبان، بعرض ١٫٥–٤ سم وارتفاع ٣–٥ سم، ذات حافة سفلية حرة وثقب قمي دائري مفتوح تحيط به شفة عقيمة بيضاء باهتة. وعلى خلاف الأنواع القريبة ذات الحفر الخشنة، يكون السطح تحت الجليبا أملس إلى محبب بدقة أو مجعدًا قليلًا، بلون كريمي إلى بني رمادي باهت، ويحتفظ أحيانًا ببقع من غشاء وردي أرجواني. وقد يتدلى أحيانًا غشاء رقيق هش أبيض اللون كطوق قصير أسفل حافة القبعة.",
+        "hymenium": "يغطي السطح الخارجي للقبعة طبقة لزجة من الجليبا الحاملة للأبواغ، بلون أخضر زيتوني داكن إلى بني داكن، تنبعث منها رائحة نفاذة تشبه رائحة الجيف. وتتغذى الذبابات وحشرات أخرى على هذه الطبقة اللزجة وتنشر الأبواغ، فتكشف تدريجيًا عن القبعة الملساء الباهتة تحتها.",
+        "stipe": "أسطوانية، مجوفة، جافة، وتستدق قليلًا نحو القمة، بارتفاع ١٠–١٧ سم (وقد يصل ارتفاع الجسم الثمري كاملًا أحيانًا إلى ٢٠ سم) وسماكة ١٫٥–٣٫٥ سم. سطحها أبيض كريمي إلى مصفر باهت، إسفنجي دقيق ومنقّر بفجوة إلى فجوتين صغيرتين في كل مليمتر. تحيط بقاعدتها كيسة غمدية باقية شبيهة بالكيس، بيضاء أو وردية أو أرجوانية، بارتفاع ٢–٥ سم، تثبتها في الركيزة خيوط جذرية فطرية شبيهة بالحبال بيضاء إلى وردية اللون.",
+        "flesh": "داخل البيضة غير الناضجة، يُحاط الجسم الثمري الأبيض النامي والجليبا الداكنة بطبقة هلامية سميكة بنية شبه شفافة. أما النسيج الناضج فهش ومجوف وإسفنجي خلوي؛ وتتحول الخيوط الجذرية الفطرية والغزل الفطري المكشوفة حديثًا سريعًا إلى لون أرجواني مزرق في الهواء قبل أن تبهت إلى الأبيض. وللجسم الثمري الناضج رائحة كريهة قوية، في حين أن للبيضة الفتية طعمًا خفيفًا ورائحة باهتة.",
+        "sporePrint": "أخضر زيتوني إلى بني داكن داخل الجليبا اللزجة. الأبواغ بأبعاد ٢٫٥–٤٫٥ × ١–٢ ميكرومتر، إهليلجية إلى شبه أسطوانية، ملساء، رقيقة الجدران، شفافة إلى مصفرة في محلول KOH، ومغطاة بطبقة لزجة شفافة رقيقة.",
+        "habitat": "رمّي على المواد الخشبية المتحللة، يثمر منفردًا أو في جماعات بين رقائق الخشب وأكوام نشارة الخشب وأحواض الزهور المغطاة بالمهاد والحدائق العامة والمروج والمراعي والأراضي المزروعة والغابات بالقرب من الأخشاب المتعفنة أو مباشرة على الجذوع والأرومات شديدة التحلل. يظهر عادة من أغسطس إلى نوفمبر، وقد يثمر أيضًا خلال الفترات الشتوية الدافئة في المناخات المعتدلة.",
+        "uses": "صالح للأكل في مرحلة البيضة غير الناضجة فقط، حين يكون اللحم ذا طعم خفيف؛ أما الأجسام الثمرية الناضجة فغير مستساغة بسبب رائحتها القوية الشبيهة برائحة الجيف.",
+        "confusion": "يتشابه كل من Phallus impudicus وPhallus hadriani معه في الحجم والشكل، لكن كليهما يمتلك تحت الجليبا قبعة شبكية خشنة عميقة الحفر شبيهة بقرص العسل بدلًا من القبعة الملساء إلى المحببة بدقة؛ كما يسود Phallus impudicus غرب نهر المسيسيبي، في حين أن Phallus hadriani أقل شيوعًا في شرق أمريكا الشمالية. ويختلف Itajahya galericulata بقبعته شبه الكروية المؤلفة من طبقات متراكبة من نسيج إسفنجي تنحصر بينها الجليبا. أما Satyrus rugulosus فأطول وأرفع، ذو ساق برتقالية باهتة مستدقة وقبعة ملساء بلون زيتوني مسود وكيسة غمدية بيضاء بيضوية. ويكون كل من Mutinus caninus وMutinus ravenelii أصغر بكثير ويفتقران إلى قبعة حرة ناقوسية الشكل، إذ يحملان الجليبا مباشرة على قمة ساق منقّرة برتقالية إلى محمرة. أما Phallus granulosodenticulatus فهو نوع برازيلي نادر أصغر حجمًا (يصل ارتفاعه إلى ٩ سم)، ذو حافة قبعة مسننة، وينتج أبواغًا أكبر بقياس ٣٫٨–٥ × ٢–٣ ميكرومتر.",
+        "notes": "يكوّن الفطر أجسامًا حجرية مائية لحمية غير منتظمة ومتعرجة ومفصصة بسماكة ١–١٠ ملم وطول يصل إلى ٣٠ ملم، تجف لتصبح صلبة وقرنية وتتحول إلى بني محمر داكن بعد تعرضها للهواء لفترة طويلة. وعلى خلاف الغشاء الشبكي الواسع المنفرج في أنواع مثل Phallus indusiatus، فإن أي غشاء يوجد أسفل القبعة يكون رقيقًا وهشًا ويمكن رؤيته عند تشريح البيضة قبل التمدد."
+      },
+      "bg": {
+        "description": "Сапротрофна гастероидна гъба, широко разпространена в източната част на Северна Америка — от източна Канада на юг до Флорида и на запад до Айова и Охайо, достигаща на юг до Мексико и Коста Рика. Плододава поединично или на големи групи върху гниещи дървесни остатъци, мулчирани градини, тревни площи, купчини стърготини и горски хумус, като разпространява спорите си чрез насекоми, привлечени от силната ѝ зловонна миризма.",
+        "cap": "Започва развитието си като яйцевидно до почти кълбовидно белезникаво, розовато, лилаво или пурпурно яйце с височина 3–6 см и ширина 2–4 см, което се разкъсва при разрастването на плодното тяло. При зрялост ширококоничната до напръстниковидна гугла е широка 1,5–4 см и висока 3–5 см, със свободен долен ръб и отворена кръгла връхна пора, обградена от блед белезникав стерилен ръб. За разлика от едрокилийчестите си роднини, повърхността под глебата е гладка до ситнозърнеста или леко набръчкана, кремава до матово сиво-кафява, и понякога запазва остатъци от пурпурно-розово покривало. Под ръба на гуглата понякога виси тънко, нежно белезникаво ципесто покривало като къса яка.",
+        "hymenium": "Външната повърхност на гуглата е покрита със слузеста, тъмно маслиненозелена до тъмнокафява спороносна глеба, която излъчва остра миризма на мърша. Мухи и други насекоми се хранят със слузта и разнасят спорите, като постепенно оголват гладката бледа гугла под нея.",
+        "stipe": "Пънчето е цилиндрично, кухо, сухо и леко стеснено към върха, високо 10–17 см (целите плодни тела понякога достигат 20 см) и дебело 1,5–3,5 см. Кремавобялата до бледожълтеникава повърхност е фино гъбеста и осеяна с по 1–2 малки килийки на милиметър. Основата му е обхваната от трайна, торбовидна белезникава, розовата или пурпурна волва с височина 2–5 см, закрепена за субстрата чрез белезникави до розовати шнуровидни ризоморфи.",
+        "flesh": "Вътре в незрялото яйце развиващото се бяло плодно тяло и тъмната глеба са обвити в дебел кафеникав полупрозрачен желатинообразен слой. Зрялата тъкан е крехка, куха и килийчесто-гъбеста; прясно оголените ризоморфи и мицел на въздух бързо посиняват до синкаво-пурпурно, преди да избледнеят до белезникаво. Зрялото плодно тяло има силна зловонна миризма, докато младото яйце е с мек вкус и слаба миризма.",
+        "sporePrint": "Маслиненозелен до тъмнокафяв в слузестата глеба. Спорите са с размери 2,5–4,5 × 1–2 мкм, елипсовидни до почти цилиндрични, гладки, тънкостенни, хиалинови до жълтеникави в KOH и покрити с тънък прозрачен лепкав слой.",
+        "habitat": "Сапротроф върху разлагаща се дървесина; плододава поединично или на групи върху дървесен чипс, купчини стърготини, мулчирани цветни лехи, паркове, тревни площи, ливади, обработваеми площи и гори край гниеща дървесина или директно върху силно изгнили дънери и пънове. Обикновено се появява от август до ноември, а в по-мек климат може да плододава и при топли зимни периоди.",
+        "uses": "Ядлива е само в стадия на незряло яйце, когато месото е с мек вкус; зрелите плодни тела са негодни за консумация заради силната си миризма на мърша.",
+        "confusion": "Phallus impudicus и Phallus hadriani си приличат по размери и форма, но и двата вида имат едрорешетъчна, дълбоко килийчеста гугла под глебата вместо гладка до ситнозърнеста; освен това Phallus impudicus преобладава на запад от Мисисипи, докато Phallus hadriani е по-рядък в източна Северна Америка. Itajahya galericulata се отличава с приблизително кълбовидна гугла, съставена от припокриващи се слоеве гъбеста тъкан с глеба между тях. Satyrus rugulosus е по-висок и по-тънък, с бледооранжево стесняващо се пънче, черно-маслинена гладка гугла и бяла овална волва. Mutinus caninus и Mutinus ravenelii са значително по-дребни и нямат свободна звънчевидна гугла, като глебата им е разположена директно върху оранжевия до червеникав килийчест връх на пънчето. Phallus granulosodenticulatus е рядък бразилски вид с по-малки размери (висок до 9 см), назъбен ръб на гуглата и по-едри спори с размери 3,8–5 × 2–3 мкм.",
+        "notes": "Гъбата образува неправилни, нагънати, нарязани на дялове воднисто-месести склероции с дебелина 1–10 мм и дължина до 30 мм, които при изсъхване стават твърди и роговидни и потъмняват до тъмно червено-кафяво след продължително излагане на въздух. За разлика от широкия разперен мрежест индузий при видове като Phallus indusiatus, евентуалното покривало под гуглата представлява тънка, нежна ципа, видима при разрез на яйцата преди разрастването."
+      },
+      "cs": {
+        "description": "Saprotrofní hadovka široce rozšířená ve východní části Severní Ameriky, od východní Kanady na jih po Floridu a na západ po Iowu a Ohio, s přesahem na jih až do Mexika a Kostariky. Plodnice rostou jednotlivě nebo ve velkých skupinách na tlejících dřevních zbytcích, v mulčovaných zahradách, na trávnících, hromadách pilin a v lesním humusu; výtrusy šíří prostřednictvím hmyzu přilákaného jejím pronikavým zápachem.",
+        "cap": "Vyvíjí se z vejčitého až téměř kulovitého bělavého, narůžovělého, lila nebo purpurového vajíčka vysokého 3–6 cm a širokého 2–4 cm, které při rozvíjení plodnice praská. V dospělosti je klobouk široce kuželovitý až náprstkovitý, široký 1,5–4 cm a vysoký 3–5 cm, s volným spodním okrajem a otevřeným kruhovým vrcholovým otvorem lemovaným bledým bělavým sterilním okrajem. Na rozdíl od hrubě jamkovitých příbuzných druhů je povrch pod glebou hladký až jemně zrnitý nebo mírně vrásčitý, krémový až matně šedohnědý, a občas si zachovává zbytky purpurově růžového vela. Pod okrajem klobouku někdy visí jako krátký límeček tenká, jemná bělavá blanitá plachetka.",
+        "hymenium": "Vnější povrch klobouku pokrývá slizká, tmavě olivově zelená až tmavě hnědá výtrusorodá gleba, která vydává pronikavý mršinný zápach. Mouchy a další hmyz se tímto slizem živí a roznášejí výtrusy, čímž postupně odhalují hladký bledý klobouk pod ní.",
+        "stipe": "Válcovitý, dutý, suchý a směrem k vrcholu mírně zúžený, vysoký 10–17 cm (celé plodnice občas dosahují 20 cm) a silný 1,5–3,5 cm. Krémově bílý až bledě nažloutlý povrch je jemně houbovitý a posetý 1–2 drobnými komůrkami na milimetr. Bázi obklopuje vytrvalá vakovitá bělavá, narůžovělá nebo purpurová pochva vysoká 2–5 cm, ukotvená k substrátu bělavými až narůžovělými provazcovitými rhizomorfami.",
+        "flesh": "Uvnitř nezralého vajíčka jsou vyvíjející se bílá plodnice a tmavá gleba obaleny silnou, nahnědlou průsvitnou rosolovitou vrstvou. Dospělé pletivo je křehké, duté a buněčně houbovité; čerstvě obnažené rhizomorfy a podhoubí na vzduchu rychle modropurpurovějí a poté blednou do bělavého odstínu. Dospělá plodnice má silný odporný zápach, zatímco mladé vajíčko má mírnou chuť a slabou vůni.",
+        "sporePrint": "Olivově zelený až tmavě hnědý ve slizké glebě. Výtrusy měří 2,5–4,5 × 1–2 µm, jsou elipsoidní až téměř válcovité, hladké, tenkostěnné, v KOH hyalinní až nažloutlé a pokryté tenkou průhlednou lepkavou vrstvou.",
+        "habitat": "Saprotrofní houba na tlejícím dřevním materiálu; plodnice rostou jednotlivě nebo ve skupinách na dřevní štěpce, hromadách pilin, mulčovaných záhonech, v parcích, na trávnících, loukách, obdělávaných plochách a v lesích v blízkosti tlejícího dřeva nebo přímo na silně rozložených kmenech a pařezech. Obvykle se objevuje od srpna do listopadu, v mírnějším podnebí může plodit i během teplých zimních období.",
+        "uses": "Jedlá pouze v nezralém stadiu vajíčka, kdy má dužnina mírnou chuť; dospělé plodnice jsou nepoživatelné kvůli silnému mršinnému zápachu.",
+        "confusion": "Hadovka smrdutá (Phallus impudicus) a hadovka Hadriánova (Phallus hadriani) jsou podobné velikostí i tvarem, obě však mají pod glebou hrubě síťovaný, hluboce jamkovitý klobouk připomínající včelí plástev místo hladkého až jemně zrnitého klobouku; Phallus impudicus navíc převládá západně od řeky Mississippi, zatímco Phallus hadriani je ve východní části Severní Ameriky méně hojná. Itajahya galericulata se liší přibližně kulovitým kloboukem složeným z překrývajících se houbovitých vrstev pletiva s glebou vloženou mezi nimi. Satyrus rugulosus je vyšší a štíhlejší, má bledě oranžový zužující se třeň, černoolivový hladký klobouk a bílou oválnou pochvu. Psivka obecná (Mutinus caninus) a Mutinus ravenelii jsou mnohem menší a nemají volný zvoncovitý klobouk, přičemž gleba leží přímo na oranžovém až načervenalém jamkovitém vrcholu třeně. Phallus granulosodenticulatus je vzácný brazilský druh, který je menší (vysoký do 9 cm), má zubatý okraj klobouku a tvoří větší výtrusy o rozměrech 3,8–5 × 2–3 µm.",
+        "notes": "Houba vytváří nepravidelná, pokroucená, laločnatá vodnatě masitá sklerocia silná 1–10 mm a dlouhá až 30 mm, která po vyschnutí ztvrdnou do rohovité konzistence a po delším vystavení vzduchu tmavnou do tmavě červenohněda. Na rozdíl od širokého, rozprostřeného síťovitého indusia druhů jako Phallus indusiatus bývá případné velum pod kloboukem jen tenkou, jemnou blánou viditelnou v rozříznutých vajíčkách před rozvinutím plodnice."
+      },
+      "da": {
+        "description": "En saprotrof stinksvamp, der er vidt udbredt i det østlige Nordamerika fra det østlige Canada sydpå til Florida og vestpå til Iowa og Ohio samt videre sydpå til Mexico og Costa Rica. Den danner frugtlegemer enkeltvis eller i store grupper på rådnende træaffald, i flisdækkede bede, på græsplæner, savsmuldsdynger og i skovbundens humus, og den spreder sine sporer ved hjælp af insekter, som tiltrækkes af den ildelugtende lugt.",
+        "cap": "Begynder som et ægformet til næsten kuglerundt hvidligt, rosa, lilla eller purpurfarvet hekseæg, 3–6 cm højt og 2–4 cm bredt, der brister, efterhånden som frugtlegemet strækker sig. Som moden er den bredt kegleformede til fingerbølformede hat 1,5–4 cm bred og 3–5 cm høj med en fri nedre rand og en åben, cirkelrund pore i toppen omgivet af en bleg hvidlig steril krave. I modsætning til groft grubede slægtninge er overfladen under glebaen glat til fint kornet eller svagt rynket, cremefarvet til mat gråbrun, og den bevarer undertiden rester af et purpurrosa svøb. Et tyndt, skrøbeligt hvidligt hindesvøb hænger sommetider som en kort krave under hatranden.",
+        "hymenium": "Hattens yderside er dækket af en slimet, mørkt olivengrøn til mørkebrun sporedannende gleba, som udsender en gennemtrængende ådselagtig lugt. Fluer og andre insekter æder slimen og spreder sporerne, hvorved den glatte blege hat nedenunder gradvist blottes.",
+        "stipe": "Cylindrisk, hul, tør og svagt tilspidset mod toppen, 10–17 cm høj (hele frugtlegemer når lejlighedsvis 20 cm) og 1,5–3,5 cm tyk. Den cremehvide til blegt gullige overflade er fint svampet og forsynet med 1–2 små hulrum pr. millimeter. Basis er omsluttet af en blivende, sækformet hvidlig, rosa eller purpurfarvet skede på 2–5 cm i højden, som er forankret i substratet ved hjælp af hvidlige til rosa strengformede rhizomorfer.",
+        "flesh": "Inde i det umodne hekseæg er det voksende hvide frugtlegeme og den mørke gleba omgivet af et tykt, brunligt, gennemskinneligt geléagtigt lag. Det modne væv er skørt, hult og celleagtigt svampet; frisk blottede rhizomorfer og mycelier anløber hurtigt blålilla i luften, inden de blegner til hvidligt. Det modne frugtlegeme har en kraftig, ubehagelig lugt, mens det unge æg har en mild smag og en svag lugt.",
+        "sporePrint": "Olivengrønt til mørkebrunt i den slimede gleba. Sporerne er 2,5–4,5 × 1–2 µm, ellipsoidiske til næsten cylindriske, glatte, tyndvæggede, hyaline til gullige i KOH og dækket af et tyndt, gennemsigtigt klæbrigt lag.",
+        "habitat": "Saprotrof på rådnende træmateriale, hvor den vokser enkeltvis eller selskabeligt i træflis, savsmuldsdynger, flisdækkede blomsterbede, parker, græsplæner, enge, dyrkede områder og skove nær rådnende træ eller direkte på stærkt nedbrudte stammer og stubbe. Den viser sig typisk fra august til november og kan i mildere klimaer også danne frugtlegemer under lune vinterperioder.",
+        "uses": "Kun spiselig i det umodne ægstadium, hvor kødet har en mild smag; modne frugtlegemer er uspiselige på grund af deres kraftige ådsellugt.",
+        "confusion": "Phallus impudicus og Phallus hadriani ligner i størrelse og form, men begge har en groft netåret, dybt grubet bikageagtig hat under glebaen i stedet for en glat til fint kornet hat; Phallus impudicus dominerer desuden vest for Mississippi, mens Phallus hadriani er mindre almindelig i det østlige Nordamerika. Itajahya galericulata adskiller sig ved en omtrent kuglerund hat opbygget af overlappende lag af svampet væv med gleba indlejret imellem. Satyrus rugulosus er højere og slankere med en blegt orange tilspidset stok, en sortagtigt olivengrøn glat hat og en hvid oval skede. Mutinus caninus og Mutinus ravenelii er meget mindre og mangler en fri klokkeformet hat, idet de bærer deres gleba direkte på en orange til rødlig, grubet stokspids. Phallus granulosodenticulatus er en sjælden brasiliansk art, som er mindre (op til 9 cm høj), har en tandet hatrand og danner større sporer på 3,8–5 × 2–3 µm.",
+        "notes": "Svampen danner uregelmæssige, bugtede, lappede vandigt-kødede sklerotier på 1–10 mm i tykkelsen og op til 30 mm i længden, som tørrer ind til en hård, hornagtig konsistens og bliver mørkt rødbrune efter længere tids eksponering for luft. I modsætning til det brede, udbredte netagtige slør hos arter som Phallus indusiatus er et eventuelt svøb under hatten en tynd, skrøbelig hinde, der kan ses i gennemskårne æg før udvidelsen."
+      },
+      "de": {
+        "description": "Eine saprotrophe Stinkmorchel mit weiter Verbreitung im östlichen Nordamerika, vom östlichen Kanada südwärts bis Florida und westwärts bis Iowa und Ohio, und weiter nach Süden bis Mexiko und Costa Rica. Sie fruktifiziert einzeln oder in großen Gruppen auf verrottendem Holzmaterial, gemulchten Beeten, Rasenflächen, Sägespänehaufen und Waldhumus und verbreitet ihre Sporen durch Insekten, die von ihrem üblen Geruch angelockt werden.",
+        "cap": "Entwickelt sich aus einem eiförmigen bis fast kugeligen, weißlichen, rosafarbenen, lila oder purpurfarbenen Hexenei von 3–6 cm Höhe und 2–4 cm Breite, das beim Strecken des Fruchtkörpers aufreißt. Im reifen Zustand ist der breit kegelförmige bis fingerhutförmige Hut 1,5–4 cm breit und 3–5 cm hoch, mit freiem unterem Rand und einer offenen, kreisrunden Scheitelöffnung, die von einer blassen, weißlichen sterilen Lippe umgeben ist. Anders als bei grob grubig-wabenartigen Verwandten ist die Oberfläche unter der Gleba glatt bis feinkörnig oder leicht runzelig, cremefarben bis matt graubraun, und trägt gelegentlich Reste eines purpurrosa Velums. Unter dem Hutrand hängt manchmal ein dünnes, zartes, weißliches häutiges Velum wie ein kurzer Kragen herab.",
+        "hymenium": "Die Außenseite des Hutes ist von einer schleimigen, dunkel olivgrünen bis dunkelbraunen sporentragenden Gleba überzogen, die einen stechenden Aasgeruch verströmt. Fliegen und andere Insekten fressen den Schleim und verbreiten die Sporen, wodurch nach und nach der glatte, blasse Hut darunter freigelegt wird.",
+        "stipe": "Zylindrisch, hohl, trocken und zur Spitze hin leicht verjüngt, 10–17 cm hoch (gesamte Fruchtkörper erreichen gelegentlich 20 cm) und 1,5–3,5 cm dick. Die cremeweiße bis blass gelbliche Oberfläche ist fein schwammig und mit 1–2 kleinen Kammern pro Millimeter besetzt. Die Basis steckt in einer bleibenden, sackartigen, weißlichen, rosafarbenen oder purpurfarbenen Volva von 2–5 cm Höhe, die durch weißliche bis rosafarbene, strangartige Rhizomorphen im Substrat verankert ist.",
+        "flesh": "Im unreifen Ei sind der sich entwickelnde weiße Fruchtkörper und die dunkle Gleba von einer dicken, bräunlichen, durchscheinenden Gallertschicht umgeben. Das reife Gewebe ist brüchig, hohl und zellig-schwammig; frisch freigelegte Rhizomorphen und Myzelien verfärben sich an der Luft rasch blauviolett, bevor sie zu Weißlich verblassen. Der reife Fruchtkörper riecht stark und widerlich, während das junge Ei mild schmeckt und nur schwach riecht.",
+        "sporePrint": "Olivgrün bis dunkelbraun in der schleimigen Gleba. Die Sporen messen 2,5–4,5 × 1–2 µm, sind ellipsoid bis fast zylindrisch, glatt, dünnwandig, in KOH hyalin bis gelblich und von einer dünnen, durchsichtigen klebrigen Schicht umgeben.",
+        "habitat": "Saprotroph auf verrottendem Holzmaterial, einzeln oder gesellig wachsend auf Holzhackschnitzeln, Sägespänehaufen, gemulchten Blumenbeeten, in Parks, auf Rasenflächen, Wiesen, Kulturflächen und in Wäldern nahe faulem Holz oder direkt auf stark vermorschtem Totholz und Stümpfen. Sie erscheint typischerweise von August bis November und kann in milderen Klimazonen auch während warmer Winterphasen fruktifizieren.",
+        "uses": "Nur im unreifen Eistadium essbar, solange das Fleisch mild schmeckt; reife Fruchtkörper sind wegen ihres starken Aasgeruchs ungenießbar.",
+        "confusion": "Die Gemeine Stinkmorchel (Phallus impudicus) und die Dünen-Stinkmorchel (Phallus hadriani) sind in Größe und Gestalt ähnlich, besitzen unter der Gleba jedoch beide einen grob netzig-wabenartig und tief grubigen Hut statt eines glatten bis feinkörnigen; zudem überwiegt Phallus impudicus westlich des Mississippi, während Phallus hadriani im östlichen Nordamerika seltener ist. Itajahya galericulata unterscheidet sich durch einen etwa kugeligen Hut aus überlappenden schwammigen Gewebeschichten mit dazwischenliegender Gleba. Satyrus rugulosus ist höher und schlanker und hat einen blass orangefarbenen, sich verjüngenden Stiel, einen schwarzoliven glatten Hut und eine weiße ovale Volva. Die Gemeine Hundsrute (Mutinus caninus) und Mutinus ravenelii sind deutlich kleiner, haben keinen freien glockenförmigen Hut und tragen die Gleba direkt an der orangefarbenen bis rötlichen, grubigen Stielspitze. Phallus granulosodenticulatus ist eine seltene brasilianische Art, die kleiner bleibt (bis 9 cm hoch), einen gezähnten Hutrand besitzt und größere Sporen von 3,8–5 × 2–3 µm bildet.",
+        "notes": "Der Pilz bildet unregelmäßige, gewundene, gelappte, wässrig-fleischige Sklerotien von 1–10 mm Dicke und bis zu 30 mm Länge, die beim Trocknen hart und hornartig werden und nach längerem Luftkontakt dunkel rotbraun nachdunkeln. Im Gegensatz zum weiten, abstehenden netzartigen Indusium von Arten wie Phallus indusiatus ist ein eventuell unter dem Hut vorhandenes Velum nur eine dünne, zarte Membran, die in aufgeschnittenen Eiern vor dem Strecken sichtbar ist."
+      },
+      "es": {
+        "description": "Un hongo saprótrofo ampliamente distribuido por el este de Norteamérica, desde el este de Canadá hacia el sur hasta Florida y hacia el oeste hasta Iowa y Ohio, extendiéndose hacia el sur hasta México y Costa Rica. Fructifica de forma aislada o en grandes grupos sobre restos leñosos en descomposición, jardines con mantillo, céspedes, montones de serrín y humus forestal, dispersando sus esporas mediante insectos atraídos por su olor fétido.",
+        "cap": "Comienza como un huevo ovoide a subgloboso de color blanquecino, rosado, lila o purpúreo, de 3–6 cm de altura y 2–4 cm de anchura, que se rasga al expandirse el cuerpo fructífero. En la madurez, el sombrero, de anchamente cónico a con forma de dedal, mide 1,5–4 cm de ancho y 3–5 cm de alto, con el margen inferior libre y un poro apical circular abierto bordeado por un labio estéril blanquecino pálido. A diferencia de especies emparentadas con alveolos gruesos, la superficie bajo la gleba es lisa a finamente granulosa o ligeramente arrugada, de color crema a pardo grisáceo apagado, y en ocasiones conserva restos de velo rosa purpúreo. Un velo membranoso blanquecino, fino y delicado, cuelga a veces como un corto collar bajo el margen del sombrero.",
+        "hymenium": "La superficie externa del sombrero está recubierta por una gleba esporífera viscosa, de color verde oliva oscuro a pardo oscuro, que desprende un olor penetrante a carroña. Las moscas y otros insectos se alimentan de este mucílago y dispersan las esporas, dejando al descubierto poco a poco el sombrero liso y pálido que hay debajo.",
+        "stipe": "Cilíndrico, hueco, seco y ligeramente atenuado hacia el ápice, de 10–17 cm de altura (los cuerpos fructíferos completos alcanzan ocasionalmente los 20 cm) y 1,5–3,5 cm de grosor. La superficie, de blanco crema a amarillento pálido, es finamente esponjosa y está perforada por 1–2 pequeñas cavidades por milímetro. Su base está envuelta por una volva persistente en forma de saco, blanquecina, rosada o purpúrea, de 2–5 cm de altura, fijada al sustrato mediante rizomorfos acordonados de blanquecinos a rosados.",
+        "flesh": "Dentro del huevo inmaduro, el cuerpo fructífero blanco en desarrollo y la gleba oscura están envueltos en una gruesa capa gelatinosa pardusca translúcida. El tejido maduro es frágil, hueco y celular-esponjoso; los rizomorfos y el micelio recién expuestos al aire viran rápidamente a púrpura azulado antes de palidecer hacia el blanquecino. El cuerpo fructífero maduro tiene un olor fétido intenso, mientras que el huevo joven presenta un sabor suave y un olor débil.",
+        "sporePrint": "Verde oliva a pardo oscuro en la gleba viscosa. Las esporas miden 2,5–4,5 × 1–2 µm, son elipsoidales a subcilíndricas, lisas, de pared fina, hialinas a amarillentas en KOH y están cubiertas por una fina capa transparente pegajosa.",
+        "habitat": "Saprótrofo sobre material leñoso en descomposición; fructifica aislado o de forma gregaria en astillas de madera, montones de serrín, parterres con mantillo, parques, céspedes, prados, zonas cultivadas y bosques cerca de madera podrida o directamente sobre troncos y tocones muy descompuestos. Suele aparecer de agosto a noviembre, y en climas más templados también puede fructificar durante periodos invernales cálidos.",
+        "uses": "Comestible únicamente en el estadio de huevo inmaduro, cuando la carne tiene sabor suave; los cuerpos fructíferos maduros no son comestibles debido a su fuerte olor a carroña.",
+        "confusion": "Phallus impudicus y Phallus hadriani son similares en tamaño y forma, pero ambos presentan bajo la gleba un sombrero gruesamente reticulado y profundamente alveolado en panal en lugar de liso a finamente granuloso; además, Phallus impudicus predomina al oeste del Misisipi, mientras que Phallus hadriani es menos común en el este de Norteamérica. Itajahya galericulata se diferencia por un sombrero aproximadamente esférico formado por capas superpuestas de tejido esponjoso con la gleba intercalada entre ellas. Satyrus rugulosus es más alto y delgado, con un pie atenuado de color naranja pálido, un sombrero liso oliva negruzco y una volva ovalada blanca. Mutinus caninus y Mutinus ravenelii son mucho más pequeños y carecen de un sombrero acampanado libre, llevando la gleba directamente sobre un ápice del pie alveolado de color naranja a rojizo. Phallus granulosodenticulatus es una especie brasileña rara, más pequeña (hasta 9 cm de altura), con el margen del sombrero dentado y esporas más grandes de 3,8–5 × 2–3 µm.",
+        "notes": "El hongo forma esclerocios irregulares, contorneados, lobulados y acuoso-carnosos de 1–10 mm de grosor y hasta 30 mm de longitud, que al secarse se vuelven duros y córneos y adquieren un tono pardo rojizo oscuro tras una exposición prolongada al aire. A diferencia del amplio indusio reticulado y acampanado de especies como Phallus indusiatus, cualquier velo presente bajo el sombrero es una membrana fina y delicada visible en los huevos seccionados antes de su expansión."
+      },
+      "et": {
+        "description": "Saprotroofne seen, mis on laialt levinud Põhja-Ameerika idaosas alates Ida-Kanadast lõuna suunas Floridani ning lääne suunas Iowa ja Ohioni, ulatudes lõunas Mehhikosse ja Costa Ricasse. Ta viljub üksikult või suurte rühmadena kõdunevatel puidujäätmetel, multšitud peenardel, muruplatsidel, saepuruhunnikutel ja metsakõdus, levitades eoseid halva lõhna peale kogunevate putukate abil.",
+        "cap": "Alustab arengut munaja kuni peaaegu keraja valkja, roosaka, lillaka või purpurse munana, mis on 3–6 cm kõrge ja 2–4 cm lai ning rebeneb viljakeha väljasirutumisel. Küpsena on laia koonuse või sõrmkübara kujuline kübar 1,5–4 cm lai ja 3–5 cm kõrge, vaba alumise servaga ning tipus avatud ümmarguse pooriga, mida ümbritseb kahvatu valkjas steriilne ääris. Erinevalt jämedalt kärjelistest sugulasliikidest on gleeba alune pind sile kuni peeneteraline või kergelt kortsuline, kreemjas kuni tuhmilt hallikaspruun ning sellel võivad kohati säilida purpurroosa loori jäänused. Õhuke, habras valkjas kilejas loor ripub mõnikord lühikese kraena kübaraserva all.",
+        "hymenium": "Kübara välispinda katab limane, tumedast oliivrohelisest tumepruunini ulatuva värvusega eoseid kandev gleeba, mis eritab teravat raipelõhna. Kärbsed ja teised putukad toituvad limast ja levitavad eoseid, paljastades järk-järgult selle all oleva sileda kahvatu kübara.",
+        "stipe": "Silindriline, õõnes, kuiv ja tipu suunas kergelt ahenev, 10–17 cm kõrge (kogu viljakeha võib kohati ulatuda 20 cm-ni) ja 1,5–3,5 cm jäme. Kreemvalge kuni kahvatukollakas pind on peenelt käsnjas ja kaetud 1–2 väikese õõnsusega millimeetri kohta. Alust ümbritseb püsiv kotjas valkjas, roosakas või purpurne tupp kõrgusega 2–5 cm, mis kinnitub substraadile valkjate kuni roosakate nöörjate risomorfidega.",
+        "flesh": "Noore muna sees ümbritseb arenevat valget viljakeha ja tumedat gleebat paks pruunikas läbikumav sültjas kiht. Küps seeneliha on habras, õõnes ja rakulis-käsnjas; värskelt paljastunud risomorfid ja mütseel värvuvad õhu käes kiiresti sinakaspurpurseks ning tuhmuvad seejärel valkjaks. Küpsel viljakehal on tugev ebameeldiv lõhn, noorel munal aga mahe maitse ja nõrk lõhn.",
+        "sporePrint": "Limases gleebas oliivrohelisest tumepruunini. Eosed on 2,5–4,5 × 1–2 µm, ellipsoidsetest kuni peaaegu silindrilisteni, siledad, õhukeseseinalised, KOH-lahuses hüaliinsed kuni kollakad ning kaetud õhukese läbipaistva kleepuva kihiga.",
+        "habitat": "Saprotroofne kõduneval puidumaterjalil, viljudes üksikult või rühmadena hakkpuidus, saepuruhunnikutel, multšitud lillepeenardel, parkides, muruplatsidel, niitudel, haritud aladel ja metsades kõduneva puidu lähedal või otse tugevalt kõdunenud tüvedel ja kändudel. Ilmub tavaliselt augustist novembrini ning võib pehmema kliimaga piirkondades viljuda ka soojadel talveperioodidel.",
+        "uses": "Söödav ainult noores munastaadiumis, kui seeneliha on maheda maitsega; küpsed viljakehad on tugeva raipelõhna tõttu mittesöödavad.",
+        "confusion": "Phallus impudicus ja Phallus hadriani on suuruselt ja kujult sarnased, kuid mõlemal on gleeba all jämedalt võrkjas, sügavate kärgedega kübar, mitte sile kuni peeneteraline kübar; lisaks valdab Phallus impudicus Mississippist lääne pool, samas kui Phallus hadriani on Põhja-Ameerika idaosas haruldasem. Itajahya galericulata erineb ligikaudu keraja kübara poolest, mis koosneb üksteisega kattuvatest käsnja koe kihtidest, mille vahel paikneb gleeba. Satyrus rugulosus on kõrgem ja sihvakam, kahvatuoranži aheneva jala, mustjasoliivja sileda kübara ja valge ovaalse tupega. Mutinus caninus ja Mutinus ravenelii on palju väiksemad ja neil puudub vaba kellukjas kübar, kuna gleeba paikneb otse oranžil kuni punakal kärjelisel jalatipul. Phallus granulosodenticulatus on haruldane Brasiilia liik, mis on väiksem (kuni 9 cm kõrge), hambulise kübaraservaga ja suuremate eostega (3,8–5 × 2–3 µm).",
+        "notes": "Seen moodustab ebakorrapäraseid, käärulisi ja hõlmiseid vesise-lihakaid sklerootsiume, mis on 1–10 mm paksud ja kuni 30 mm pikad ning muutuvad kuivades kõvaks ja sarvjaks ning pikaajalisel õhu käes viibimisel tumedaks punakaspruuniks. Erinevalt selliste liikide nagu Phallus indusiatus laiast laienevast võrkjast induusiumist on kübara all esineda võiv loor õhuke, habras kile, mis on nähtav lahtilõigatud munades enne viljakeha sirutumist."
+      },
+      "fa": {
+        "description": "قارچی ساپروتروف و بدبو با پراکنش گسترده در شرق آمریکای شمالی، از شرق کانادا به سمت جنوب تا فلوریدا و به سمت غرب تا آیووا و اوهایو، که پراکنش آن در جنوب تا مکزیک و کاستاریکا نیز ادامه می‌یابد. این قارچ به‌صورت منفرد یا در دسته‌های بزرگ روی بقایای چوب پوسیده، باغچه‌های مالچ‌پاشی‌شده، چمنزارها، توده‌های خاک‌اره و هوموس جنگلی می‌روید و هاگ‌های خود را از طریق حشراتی که به بوی تعفن آن جذب می‌شوند پراکنده می‌کند.",
+        "cap": "در آغاز به شکل تخمی تخم‌مرغی تا تقریباً کروی به رنگ سفیدمایل، صورتی، یاسی یا ارغوانی با ارتفاع ۳–۶ سانتی‌متر و پهنای ۲–۴ سانتی‌متر است که با رشد و باز شدن اندام بارده پاره می‌شود. در مرحلهٔ بلوغ، کلاهک مخروطی پهن تا انگشتانه‌ای به پهنای ۱٫۵–۴ سانتی‌متر و ارتفاع ۳–۵ سانتی‌متر دارد که لبهٔ پایینی آن آزاد است و در رأس خود روزنه‌ای دایره‌ای و باز با حاشیهٔ عقیم سفید کم‌رنگ دارد. برخلاف خویشاوندان دارای حفره‌های درشت، سطح زیر گلب صاف تا ریزدانه یا اندکی چروکیده، به رنگ کرم تا قهوه‌ای‌خاکستری کدر است و گاهی تکه‌هایی از پردهٔ صورتی‌ارغوانی روی آن باقی می‌ماند. گاهی پرده‌ای غشایی، نازک، ظریف و سفیدرنگ مانند یقه‌ای کوتاه زیر لبهٔ کلاهک آویزان می‌شود.",
+        "hymenium": "سطح بیرونی کلاهک با گلبی لزج و هاگ‌دار به رنگ سبز زیتونی تیره تا قهوه‌ای تیره پوشیده شده است که بوی تند و مردارمانندی متصاعد می‌کند. مگس‌ها و حشرات دیگر از این لایهٔ لزج تغذیه کرده و هاگ‌ها را پراکنده می‌کنند و به‌تدریج کلاهک صاف و کم‌رنگ زیر آن را آشکار می‌سازند.",
+        "stipe": "استوانه‌ای، توخالی، خشک و اندکی باریک‌شونده به سمت رأس، با ارتفاع ۱۰–۱۷ سانتی‌متر (اندام‌های باردهٔ کامل گاهی به ۲۰ سانتی‌متر می‌رسند) و ضخامت ۱٫۵–۳٫۵ سانتی‌متر است. سطح سفید کرم‌رنگ تا زرد کم‌رنگ آن ریزاسفنجی بوده و در هر میلی‌متر ۱–۲ حفرهٔ کوچک دارد. قاعدهٔ آن در ولوای پایدار و کیسه‌مانند به رنگ سفید، صورتی یا ارغوانی با ارتفاع ۲–۵ سانتی‌متر قرار گرفته که با ریزومورف‌های ریسمان‌مانند سفید تا صورتی به بستر متصل می‌شود.",
+        "flesh": "درون تخم نابالغ، اندام باردهٔ سفید در حال رشد و گلب تیره درون لایه‌ای ژلاتینی، ضخیم، قهوه‌ای و نیمه‌شفاف محصور شده‌اند. بافت بالغ شکننده، توخالی و سلولی‌اسفنجی است؛ ریزومورف‌ها و میسلیوم‌های تازه‌آشکارشده در تماس با هوا به‌سرعت به ارغوانی مایل به آبی تغییر رنگ می‌دهند و سپس به سفید کمرنگ برمی‌گردند. اندام باردهٔ بالغ بوی تعفن شدیدی دارد، در حالی که تخم جوان طعمی ملایم و بویی خفیف دارد.",
+        "sporePrint": "سبز زیتونی تا قهوه‌ای تیره در گلب لزج. هاگ‌ها ۲٫۵–۴٫۵ × ۱–۲ میکرومتر، بیضوی تا نیمه‌استوانه‌ای، صاف، نازک‌دیواره، در محلول KOH بی‌رنگ تا متمایل به زرد و پوشیده از لایه‌ای نازک، شفاف و چسبناک هستند.",
+        "habitat": "ساپروتروف روی مواد چوبی در حال پوسیدن است و به‌صورت منفرد یا دسته‌جمعی در خرده‌چوب‌ها، توده‌های خاک‌اره، باغچه‌های گل مالچ‌پاشی‌شده، پارک‌ها، چمنزارها، علفزارها، زمین‌های کشت‌شده و جنگل‌ها در نزدیکی چوب‌های پوسیده یا مستقیماً روی تنه‌ها و کنده‌های کاملاً پوسیده می‌روید. معمولاً از اوت تا نوامبر ظاهر می‌شود و در اقلیم‌های معتدل‌تر ممکن است در دوره‌های گرم زمستان نیز میوه دهد.",
+        "uses": "تنها در مرحلهٔ تخم نابالغ خوراکی است، زمانی که گوشت آن طعمی ملایم دارد؛ اندام‌های باردهٔ بالغ به دلیل بوی شدید مردارمانند ناخوشایند و غیرقابل مصرف‌اند.",
+        "confusion": "گونه‌های Phallus impudicus و Phallus hadriani از نظر اندازه و شکل مشابه‌اند، اما هر دو در زیر گلب کلاهکی با شبکهٔ درشت و حفره‌های عمیق شانه‌عسلی دارند، نه کلاهکی صاف تا ریزدانه؛ افزون بر این، Phallus impudicus بیشتر در غرب رود میسی‌سی‌پی غالب است، در حالی که Phallus hadriani در شرق آمریکای شمالی کمتر رایج است. گونهٔ Itajahya galericulata با کلاهک تقریباً کروی متشکل از لایه‌های هم‌پوشان بافت اسفنجی که گلب میان آن‌ها قرار می‌گیرد متمایز می‌شود. گونهٔ Satyrus rugulosus بلندتر و باریک‌تر است و ساقه‌ای نارنجی کم‌رنگ و باریک‌شونده، کلاهک صاف زیتونی مایل به سیاه و ولوای بیضوی سفید دارد. گونه‌های Mutinus caninus و Mutinus ravenelii بسیار کوچک‌ترند و فاقد کلاهک آزاد زنگوله‌ای‌شکل هستند و گلب خود را مستقیماً روی رأس حفره‌دار نارنجی تا قرمز ساقه حمل می‌کنند. گونهٔ Phallus granulosodenticulatus گونه‌ای نادر از برزیل است که کوچک‌تر است (تا ۹ سانتی‌متر ارتفاع)، لبهٔ کلاهکی دندانه‌دار دارد و هاگ‌های بزرگ‌تری به اندازهٔ ۳٫۸–۵ × ۲–۳ میکرومتر تولید می‌کند.",
+        "notes": "این قارچ اسکلروت‌های نامنظم، پرچین‌وشکن، لوب‌دار و آبدار‌گوشتی به ضخامت ۱–۱۰ میلی‌متر و طول تا ۳۰ میلی‌متر تشکیل می‌دهد که پس از خشک شدن سخت و شاخی می‌شوند و در پی قرار گرفتن طولانی‌مدت در معرض هوا به قهوه‌ای مایل به قرمز تیره درمی‌آیند. برخلاف پردهٔ توری پهن و بازشونده در گونه‌هایی مانند Phallus indusiatus، هرگونه پرده‌ای که زیر کلاهک دیده می‌شود غشایی نازک و ظریف است که پیش از باز شدن، در برش تخم مشاهده می‌شود."
+      },
+      "fi": {
+        "description": "Itäisessä Pohjois-Amerikassa laajalle levinnyt lahottajasieni, jonka esiintymisalue ulottuu itäisestä Kanadasta etelään Floridaan ja länteen Iowaan ja Ohioon sekä edelleen etelään Meksikoon ja Costa Ricaan. Se kasvaa yksittäin tai suurina ryhminä lahoavalla puujätteellä, katetuissa puutarhapenkeissä, nurmikoilla, sahanpurukasoissa ja metsämaan humuksessa, ja levittää itiönsä pahan hajun houkuttelemien hyönteisten avulla.",
+        "cap": "Kehittyy aluksi munanmuotoisena tai lähes pallomaisena valkeahkona, vaaleanpunaisena, lilanvärisenä tai purppuraisena munana, joka on 3–6 cm korkea ja 2–4 cm leveä ja repeää itiöemän kasvaessa ulos. Kypsänä leveän kartiomainen tai sormustimenmuotoinen lakki on 1,5–4 cm leveä ja 3–5 cm korkea; sen alareuna on irrallinen ja kärjessä on avoin pyöreä aukko, jota reunustaa vaalea valkeahko steriili huuli. Toisin kuin karkeasti kuoppaisilla sukulaisilla, gleban alainen pinta on sileä, hienorakeinen tai lievästi ryppyinen, kermanvärinen tai himmeän harmaanruskea, ja siinä on toisinaan jäljellä purppuranpunertavan suojuksen laikkuja. Ohut, hauras valkeahko kalvomainen suojus riippuu joskus lyhyenä kauluksena lakin reunan alla.",
+        "hymenium": "Lakin ulkopintaa peittää limainen, tumman oliivinvihreä tai tummanruskea itiöitä tuottava gleba, joka erittää pistävää raadonhajuista hajua. Kärpäset ja muut hyönteiset syövät limaa ja levittävät itiöitä paljastaen vähitellen alta sileän vaalean lakin.",
+        "stipe": "Lieriömäinen, ontto, kuiva ja kärkeä kohti lievästi kapeneva, 10–17 cm korkea (koko itiöemät voivat toisinaan yltää 20 cm:iin) ja 1,5–3,5 cm paksu. Kermanvalkoinen tai vaaleankellertävä pinta on hienosti sienimäinen, ja siinä on 1–2 pientä lokeroa millimetriä kohti. Tyveä ympäröi pysyvä, pussimainen valkeahko, vaaleanpunainen tai purppurainen tuppi, joka on 2–5 cm korkea ja kiinnittyy alustaan valkeahkoilla tai vaaleanpunaisilla nyörimäisillä ritsomorfeilla.",
+        "flesh": "Kehittymättömän munan sisällä kasvavaa valkoista itiöemää ja tummaa glebaa ympäröi paksu, ruskehtava läpikuultava hyytelömäinen kerros. Kypsä malto on haurasta, onttoa ja lokeroisen sienimäistä; vasta paljastuneet ritsomorfit ja rihmastot muuttuvat ilmassa nopeasti sinipurppuraisiksi ennen kuin haalistuvat valkeahkoiksi. Kypsällä itiöemällä on voimakas paha haju, kun taas nuori muna on miedonmakuinen ja heikkotuoksuinen.",
+        "sporePrint": "Oliivinvihreästä tummanruskeaan limaisessa glebassa. Itiöt ovat 2,5–4,5 × 1–2 µm, soikeita tai lähes lieriömäisiä, sileitä, ohutseinäisiä, KOH-liuoksessa värittömiä tai kellertäviä ja ohuen läpinäkyvän tahmean kerroksen peittämiä.",
+        "habitat": "Lahoavalla puuaineksella kasvava lahottaja, joka tuottaa itiöemiä yksittäin tai ryhmissä puuhakkeessa, sahanpurukasoissa, katetuissa kukkapenkeissä, puistoissa, nurmikoilla, niityillä, viljelyalueilla ja metsissä lahoavan puun lähellä tai suoraan pitkälle lahonneilla rungoilla ja kannoilla. Se esiintyy tyypillisesti elokuusta marraskuuhun ja voi leudommissa ilmastoissa kasvaa myös lauhoina talvijaksoina.",
+        "uses": "Syötävä vain kehittymättömässä munavaiheessa, jolloin malto on miedonmakuista; kypsät itiöemät ovat syötäväksi kelpaamattomia voimakkaan raadonhajun vuoksi.",
+        "confusion": "Phallus impudicus ja Phallus hadriani ovat samankokoisia ja -muotoisia, mutta kummallakin on gleban alla karkeasti verkkoharjuinen, syväkuoppainen kennomainen lakki sileän tai hienorakeisen lakin sijaan; Phallus impudicus on lisäksi vallitseva Mississippin länsipuolella, kun taas Phallus hadriani on harvinaisempi itäisessä Pohjois-Amerikassa. Itajahya galericulata eroaa lähes pallomaisella lakillaan, joka koostuu päällekkäisistä sienimäisistä kudoskerroksista, joiden välissä gleba sijaitsee. Satyrus rugulosus on korkeampi ja hoikempi, ja sillä on vaaleanoranssi kapeneva jalka, mustanoliivi sileä lakki sekä valkoinen soikea tuppi. Mutinus caninus ja Mutinus ravenelii ovat huomattavasti pienempiä eivätkä muodosta irrallista kellomaista lakkia, vaan niiden gleba sijaitsee suoraan oranssilla tai punertavalla kuoppaisella jalan kärjellä. Phallus granulosodenticulatus on harvinainen brasilialainen laji, joka on pienempi (enintään 9 cm korkea), sillä on hammaslaitainen lakin reuna ja suuremmat itiöt, 3,8–5 × 2–3 µm.",
+        "notes": "Sieni muodostaa epäsäännöllisiä, poimuisia ja liuskaisia, vetisen meheviä sklerootioita, jotka ovat 1–10 mm paksuja ja enintään 30 mm pitkiä; ne kuivuvat koviksi ja sarveismäisiksi ja muuttuvat pitkään ilmassa oltuaan tumman punaruskeiksi. Toisin kuin esimerkiksi Phallus indusiatus -lajin leveä, levittäytyvä verkkomainen indusium, lakin alla mahdollisesti esiintyvä suojus on ohut, hauras kalvo, joka näkyy halkaistuissa munissa ennen venymistä."
+      },
+      "fr": {
+        "description": "Un satyre saprotrophe largement répandu dans l'est de l'Amérique du Nord, de l'est du Canada jusqu'en Floride au sud et jusqu'à l'Iowa et l'Ohio à l'ouest, s'étendant vers le sud jusqu'au Mexique et au Costa Rica. Il fructifie isolément ou en grands groupes sur des débris ligneux en décomposition, dans les jardins paillés, les pelouses, les tas de sciure et l'humus forestier, et disperse ses spores grâce aux insectes attirés par son odeur fétide.",
+        "cap": "Débute sous la forme d'un œuf ovoïde à subglobuleux, blanchâtre, rosâtre, lilas ou violacé, haut de 3–6 cm et large de 2–4 cm, qui se déchire lors de l'expansion du carpophore. À maturité, le chapeau largement conique à en forme de dé à coudre mesure 1,5–4 cm de large et 3–5 cm de haut, avec une marge inférieure libre et un pore apical circulaire ouvert bordé d'une lèvre stérile blanchâtre pâle. Contrairement aux espèces voisines grossièrement alvéolées, la surface sous la gleba est lisse à finement granuleuse ou légèrement ridée, crème à gris-brun terne, et conserve parfois des lambeaux de voile rose violacé. Un voile membraneux blanchâtre, fin et délicat, pend parfois tel un court collet sous la marge du chapeau.",
+        "hymenium": "La surface externe du chapeau est recouverte d'une gleba sporifère visqueuse, vert olive foncé à brun foncé, qui dégage une odeur âcre de charogne. Les mouches et autres insectes se nourrissent de ce mucilage et dispersent les spores, mettant peu à peu à nu le chapeau lisse et pâle en dessous.",
+        "stipe": "Cylindrique, creux, sec et légèrement atténué vers le sommet, haut de 10–17 cm (les carpophores entiers atteignant parfois 20 cm) et épais de 1,5–3,5 cm. La surface blanc crème à jaune pâle est finement spongieuse et creusée de 1–2 petites cavités par millimètre. Sa base est entourée d'une volve persistante en forme de sac, blanchâtre, rosâtre ou violacée, haute de 2–5 cm, ancrée au substrat par des rhizomorphes cordoniformes blanchâtres à rosâtres.",
+        "flesh": "Dans l'œuf immature, le carpophore blanc en développement et la gleba sombre sont enveloppés dans une épaisse couche gélatineuse brunâtre translucide. Le tissu mature est fragile, creux et cellulaire-spongieux ; les rhizomorphes et le mycélium fraîchement exposés à l'air virent rapidement au bleu-violet avant de pâlir vers le blanchâtre. Le carpophore mature dégage une forte odeur fétide, tandis que le jeune œuf a une saveur douce et une odeur faible.",
+        "sporePrint": "Vert olive à brun foncé dans la gleba visqueuse. Les spores mesurent 2,5–4,5 × 1–2 µm, sont ellipsoïdes à subcylindriques, lisses, à paroi mince, hyalines à jaunâtres dans le KOH et enrobées d'une fine couche transparente collante.",
+        "habitat": "Saprotrophe sur matière ligneuse en décomposition, fructifiant isolément ou en troupes sur les copeaux de bois, tas de sciure, massifs paillés, parcs, pelouses, prairies, zones cultivées et bois à proximité de bois pourrissant ou directement sur des troncs et souches très décomposés. Il apparaît généralement d'août à novembre et peut également fructifier lors de périodes hivernales douces sous les climats plus tempérés.",
+        "uses": "Comestible uniquement au stade d'œuf immature, lorsque la chair a une saveur douce ; les carpophores matures sont immangeables en raison de leur forte odeur de charogne.",
+        "confusion": "Le satyre puant (Phallus impudicus) et le satyre des dunes (Phallus hadriani) sont semblables par la taille et la forme, mais tous deux présentent sous la gleba un chapeau grossièrement réticulé et profondément alvéolé en nid d'abeille plutôt que lisse à finement granuleux ; de plus, Phallus impudicus prédomine à l'ouest du Mississippi, tandis que Phallus hadriani est moins commun dans l'est de l'Amérique du Nord. Itajahya galericulata se distingue par un chapeau à peu près sphérique composé de couches superposées de tissu spongieux entre lesquelles la gleba est intercalée. Satyrus rugulosus est plus grand et plus mince, avec un pied orange pâle atténué, un chapeau lisse noir olivâtre et une volve ovale blanche. Le satyre des chiens (Mutinus caninus) et Mutinus ravenelii sont beaucoup plus petits et dépourvus de chapeau libre en cloche, portant leur gleba directement sur un sommet de pied alvéolé orange à rougeâtre. Phallus granulosodenticulatus est une espèce brésilienne rare, plus petite (jusqu'à 9 cm de haut), à marge piléique denticulée et à spores plus grandes mesurant 3,8–5 × 2–3 µm.",
+        "notes": "Le champignon forme des sclérotes irréguliers, convolutés, lobés et aqueux-charnus, épais de 1–10 mm et longs jusqu'à 30 mm, qui deviennent durs et cornés en séchant et virent au brun rougeâtre foncé après une exposition prolongée à l'air. Contrairement au large indusium réticulé et évasé d'espèces telles que Phallus indusiatus, le voile éventuellement présent sous le chapeau est une fine membrane délicate visible dans les œufs disséqués avant l'expansion."
+      },
+      "he": {
+        "description": "פטרייה סאפרוטרופית בעלת ריח רע הנפוצה ברחבי מזרח אמריקה הצפונית, ממזרח קנדה דרומה עד פלורידה ומערבה עד איווה ואוהיו, ומגיעה דרומה גם למקסיקו ולקוסטה ריקה. היא מניבה גופי פרי ביחידות או בקבוצות גדולות על שרידי עץ מרקיבים, גינות מחופות שבבי עץ, מדשאות, ערימות נסורת ורקבובית יער, ומפיצה את נבגיה באמצעות חרקים הנמשכים לריחה המבאיש.",
+        "cap": "מתחילה כביצה סגלגלה עד כדורית למחצה בצבע לבנבן, ורדרד, לילך או סגלגל, בגובה 3–6 cm וברוחב 2–4 cm, הנקרעת עם התארכות גוף הפרי. בבגרותו הכובע חרוטי רחב עד דמוי אצבעון, ברוחב 1.5–4 cm ובגובה 3–5 cm, בעל שוליים תחתונים חופשיים ונקב קודקודי עגול ופתוח התחום בשפה עקרה לבנבנה חיוורת. שלא כמינים קרובים בעלי גומות גסות, פני השטח שמתחת לגלבה חלקים עד מגורענים בעדינות או מקומטים קלות, בצבע שמנת עד חום-אפרפר עמום, ולעיתים נותרים עליהם כתמים של צעיף ורוד-סגלגל. צעיף קרומי לבנבן, דק ועדין תלוי לעיתים כצווארון קצר מתחת לשולי הכובע.",
+        "hymenium": "פני השטח החיצוניים של הכובע מצופים בגלבה רירית נושאת נבגים בצבע ירוק-זית כהה עד חום כהה, המפיצה ריח חריף דמוי פגר. זבובים וחרקים אחרים ניזונים מהריר ומפיצים את הנבגים, ותוך כדי כך חושפים בהדרגה את הכובע החלק והבהיר שמתחת.",
+        "stipe": "גלילית, חלולה, יבשה ומצטמצמת מעט כלפי הקודקוד, בגובה 10–17 cm (גופי פרי שלמים מגיעים לעיתים ל-20 cm) ובעובי 1.5–3.5 cm. פני השטח בצבע לבן-שמנת עד צהבהב חיוור, ספוגיים בעדינות ומנוקבים בחלל אחד עד שניים קטנים לכל מילימטר. בסיסה עטוף בנרתיק קבוע דמוי שק בצבע לבנבן, ורדרד או סגלגל בגובה 2–5 cm, המעוגן למצע באמצעות ריזומורפים דמויי פתילים בצבע לבנבן עד ורדרד.",
+        "flesh": "בתוך הביצה הצעירה, גוף הפרי הלבן המתפתח והגלבה הכהה עטופים בשכבה ג'לטינית עבה, חומה ושקופה למחצה. הרקמה הבוגרת שבירה, חלולה וספוגית-תאית; ריזומורפים ותפטיר שנחשפו לאחרונה מאדימים-מכחילים במהירות לסגול-כחלחל במגע עם האוויר לפני שהם דוהים ללבנבן. לגוף הפרי הבוגר ריח רע חזק, ואילו לביצה הצעירה טעם עדין וריח קלוש.",
+        "sporePrint": "ירוק-זית עד חום כהה בתוך הגלבה הרירית. הנבגים בגודל 2.5–4.5 × 1–2 µm, אליפסואידיים עד תת-גליליים, חלקים, דקי-דופן, שקופים עד צהבהבים בתמיסת KOH ומצופים בשכבה דביקה דקה ושקופה.",
+        "habitat": "סאפרוטרופית על חומר עצי מרקיב, הגדלה ביחידות או בקבוצות בשבבי עץ, בערימות נסורת, בערוגות פרחים מחופות, בפארקים, במדשאות, באחו, בשטחים מעובדים וביערות ליד עץ רקוב או ישירות על גזעים וגדמים רקובים היטב. היא מופיעה לרוב מאוגוסט עד נובמבר, ועשויה להניב גם בגלי חום חורפיים באקלים מתון יותר.",
+        "uses": "אכילה רק בשלב הביצה הצעירה, כאשר הבשר בעל טעם עדין; גופי פרי בוגרים אינם ראויים לאכילה בשל ריח הפגר החזק שלהם.",
+        "confusion": "המינים Phallus impudicus ו-Phallus hadriani דומים בגודלם ובצורתם, אך לשניהם יש מתחת לגלבה כובע מרושת בגסות ובעל גומות עמוקות דמויות חלת דבש, ולא כובע חלק עד מגורען בעדינות; נוסף על כך, Phallus impudicus שולט ממערב לנהר המיסיסיפי, ואילו Phallus hadriani נפוץ פחות במזרח אמריקה הצפונית. המין Itajahya galericulata נבדל בכובע כדורי פחות או יותר המורכב משכבות חופפות של רקמה ספוגית שביניהן נתונה הגלבה. המין Satyrus rugulosus גבוה ודק יותר, עם רגל כתומה חיוורת המצטמצמת כלפי מעלה, כובע חלק בצבע זית-שחרחר ונרתיק לבן סגלגל. המינים Mutinus caninus ו-Mutinus ravenelii קטנים בהרבה וחסרי כובע פעמוני חופשי, ונושאים את הגלבה ישירות על קודקוד רגל מנוקב בצבע כתום עד אדמדם. המין Phallus granulosodenticulatus הוא מין ברזילאי נדיר הקטן יותר (עד גובה 9 cm), בעל שולי כובע משוננים ונבגים גדולים יותר בגודל 3.8–5 × 2–3 µm.",
+        "notes": "הפטרייה יוצרת סקלרוציות לא סדירות, מפותלות, אונתיות ומימיות-בשרניות בעובי 1–10 mm ובאורך עד 30 mm, המתייבשות והופכות קשות וקרניות ומקבלות גוון חום-אדמדם כהה לאחר חשיפה ממושכת לאוויר. שלא כמו האינדוזיום הרשתי הרחב והפרוש של מינים כגון Phallus indusiatus, כל צעיף המצוי מתחת לכובע הוא קרום דק ועדין הנראה בביצים שנחתכו לפני ההתארכות."
+      },
+      "hi": {
+        "description": "यह एक मृतोपजीवी दुर्गंधयुक्त कवक है जो पूर्वी उत्तरी अमेरिका में व्यापक रूप से फैला है—पूर्वी कनाडा से दक्षिण में फ्लोरिडा और पश्चिम में आयोवा व ओहायो तक, तथा दक्षिण में मेक्सिको और कोस्टा रिका तक पाया जाता है। यह सड़ी हुई लकड़ी के अवशेषों, मल्च किए गए बगीचों, लॉन, बुरादे के ढेरों और वन ह्यूमस पर अकेले या बड़े समूहों में फलता है और अपनी तीव्र दुर्गंध से आकर्षित कीटों के माध्यम से अपने बीजाणु फैलाता है।",
+        "cap": "यह 3–6 cm ऊँचे और 2–4 cm चौड़े अंडाकार से उप-गोलाकार सफेदी लिए, गुलाबी, हल्के बैंगनी या बैंगनी अंडे के रूप में आरंभ होता है, जो फलनकाय के फैलने पर फट जाता है। परिपक्व अवस्था में चौड़ी शंक्वाकार से अंगुस्ताने के आकार की टोपी 1.5–4 cm चौड़ी और 3–5 cm ऊँची होती है, जिसका निचला किनारा मुक्त होता है और शीर्ष पर एक खुला वृत्ताकार छिद्र होता है जो हल्के सफेद बंध्य किनारे से घिरा रहता है। मोटे गड्ढों वाले संबंधी कवकों के विपरीत, ग्लेबा के नीचे की सतह चिकनी से बारीक दानेदार या हल्की झुर्रीदार, क्रीमी से फीके भूरे-धूसर रंग की होती है और कभी-कभी उस पर बैंगनी-गुलाबी झिल्ली के धब्बे बने रहते हैं। एक पतली, नाजुक सफेद झिल्लीदार परत कभी-कभी टोपी के किनारे के नीचे छोटे कॉलर की तरह लटकती रहती है।",
+        "hymenium": "टोपी की बाहरी सतह गहरे जैतूनी-हरे से गहरे भूरे रंग के चिपचिपे, बीजाणु-धारक ग्लेबा से ढकी होती है, जिससे सड़े मांस जैसी तीखी गंध आती है। मक्खियाँ और अन्य कीट इस चिपचिपे पदार्थ को खाते हैं और बीजाणुओं का प्रसार करते हैं, जिससे नीचे की चिकनी हल्की टोपी धीरे-धीरे उजागर होती जाती है।",
+        "stipe": "बेलनाकार, खोखला, सूखा और शीर्ष की ओर हल्का पतला होता हुआ, 10–17 cm ऊँचा (संपूर्ण फलनकाय कभी-कभी 20 cm तक पहुँच जाते हैं) और 1.5–3.5 cm मोटा होता है। क्रीमी-सफेद से हल्के पीले रंग की सतह बारीक स्पंजी होती है और प्रति मिलीमीटर 1–2 छोटे कोटरों से युक्त होती है। इसका आधार 2–5 cm ऊँचे स्थायी, थैलीनुमा सफेदी लिए, गुलाबी या बैंगनी वोलवा में बंद रहता है, जो सफेदी लिए से गुलाबी रस्सीनुमा राइजोमॉर्फ्स द्वारा अधःस्तर से जुड़ा रहता है।",
+        "flesh": "अपरिपक्व अंडे के भीतर, विकसित होता सफेद फलनकाय और गहरा ग्लेबा एक मोटी, भूरे रंग की अर्ध-पारदर्शी जिलेटिनी परत में लिपटे रहते हैं। परिपक्व ऊतक भंगुर, खोखला और कोशिकीय-स्पंजी होता है; ताजा उजागर हुए राइजोमॉर्फ्स और कवकजाल हवा के संपर्क में आते ही तेजी से नीले-बैंगनी रंग के हो जाते हैं और फिर फीके पड़कर सफेदी लिए हो जाते हैं। परिपक्व फलनकाय से तेज दुर्गंध आती है, जबकि युवा अंडे का स्वाद हल्का और गंध मंद होती है।",
+        "sporePrint": "चिपचिपे ग्लेबा में जैतूनी-हरा से गहरा भूरा। बीजाणु 2.5–4.5 × 1–2 µm आकार के, दीर्घवृत्ताभ से उप-बेलनाकार, चिकने, पतली भित्ति वाले, KOH में पारदर्शी से पीलापन लिए और एक पतली पारदर्शी चिपचिपी परत से ढके होते हैं।",
+        "habitat": "सड़ती हुई काष्ठीय सामग्री पर मृतोपजीवी, जो लकड़ी की छीलन, बुरादे के ढेर, मल्च की गई फूलों की क्यारियों, पार्कों, लॉन, घास के मैदानों, कृषि क्षेत्रों और जंगलों में सड़ी लकड़ी के पास या सीधे अच्छी तरह सड़े हुए लट्ठों व ठूँठों पर अकेले या समूह में उगता है। यह सामान्यतः अगस्त से नवंबर तक दिखाई देता है और अपेक्षाकृत सौम्य जलवायु में सर्दियों के गर्म दिनों में भी फल सकता है।",
+        "uses": "केवल अपरिपक्व अंडा अवस्था में ही खाद्य है, जब गूदा हल्के स्वाद वाला होता है; परिपक्व फलनकाय अपनी तीव्र सड़े मांस जैसी गंध के कारण खाने योग्य नहीं होते।",
+        "confusion": "Phallus impudicus और Phallus hadriani आकार और रूप में समान होते हैं, किंतु दोनों में ग्लेबा के नीचे चिकनी से बारीक दानेदार टोपी के बजाय मोटी जालीदार, गहरे गड्ढों वाली मधुमक्खी के छत्ते जैसी टोपी होती है; इसके अलावा Phallus impudicus मिसिसिपी के पश्चिम में अधिक पाया जाता है, जबकि Phallus hadriani पूर्वी उत्तरी अमेरिका में कम सामान्य है। Itajahya galericulata की टोपी लगभग गोलाकार होती है, जो स्पंजी ऊतक की परस्पर ढकी परतों से बनी होती है और उनके बीच ग्लेबा स्थित होता है। Satyrus rugulosus अधिक लंबा और पतला होता है, जिसका डंठल हल्का नारंगी व ऊपर की ओर पतला, टोपी चिकनी कालापन लिए जैतूनी और वोलवा सफेद अंडाकार होता है। Mutinus caninus और Mutinus ravenelii कहीं छोटे होते हैं और उनमें मुक्त घंटीनुमा टोपी नहीं होती; उनका ग्लेबा सीधे नारंगी से लालिमा लिए गड्ढेदार डंठल के शीर्ष पर स्थित होता है। Phallus granulosodenticulatus एक दुर्लभ ब्राजीलियाई प्रजाति है जो छोटी होती है (9 cm तक ऊँची), जिसकी टोपी का किनारा दाँतेदार होता है और जिसके बीजाणु बड़े (3.8–5 × 2–3 µm) होते हैं।",
+        "notes": "यह कवक 1–10 mm मोटे और 30 mm तक लंबे अनियमित, मुड़े हुए, पालियुक्त जलीय-गूदेदार स्क्लेरोशिया बनाता है, जो सूखने पर कठोर और सींग जैसे हो जाते हैं तथा लंबे समय तक हवा के संपर्क में रहने पर गहरे लाल-भूरे रंग के हो जाते हैं। Phallus indusiatus जैसी प्रजातियों के चौड़े, फैले हुए जालीदार इंड्यूसियम के विपरीत, टोपी के नीचे मौजूद कोई भी झिल्ली एक पतली, नाजुक परत होती है जो विस्तार से पहले अंडे को काटने पर दिखाई देती है।"
+      },
+      "hr": {
+        "description": "Saprotrofna gasteroidna gljiva široko rasprostranjena diljem istočne Sjeverne Amerike, od istočne Kanade na jug do Floride i na zapad do Iowe i Ohija, a seže i na jug do Meksika i Kostarike. Plodonosi pojedinačno ili u velikim skupinama na trulim drvnim ostacima, malčiranim vrtovima, travnjacima, hrpama piljevine i šumskom humusu, šireći spore pomoću kukaca koje privlači njezin neugodan miris.",
+        "cap": "Razvoj započinje kao jajoliko do gotovo kuglasto bjelkasto, ružičasto, ljubičasto ili purpurno jaje visoko 3–6 cm i široko 2–4 cm, koje puca kako se plodno tijelo širi. U zrelosti je široko stožasti do naprstkasti klobuk širok 1,5–4 cm i visok 3–5 cm, sa slobodnim donjim rubom i otvorenim okruglim vršnim otvorom obrubljenim blijedim bjelkastim sterilnim rubom. Za razliku od srodnika s grubim jamicama, površina ispod glebe je glatka do fino zrnasta ili blago naborana, krem do mutno sivosmeđa, te povremeno zadržava krpice purpurnoružičastog ovoja. Ispod ruba klobuka ponekad poput kratkog ovratnika visi tanak, nježan bjelkasti opnast ovoj.",
+        "hymenium": "Vanjska površina klobuka prekrivena je sluzavom, tamno maslinastozelenom do tamnosmeđom sporonosnom glebom koja širi oštar miris po strvini. Muhe i drugi kukci hrane se sluzi i raznose spore, postupno ogoljujući glatki blijedi klobuk ispod nje.",
+        "stipe": "Stručak je valjkast, šupalj, suh i blago sužen prema vrhu, visok 10–17 cm (cijela plodna tijela povremeno dosežu 20 cm) i debeo 1,5–3,5 cm. Krembijela do blijedožućkasta površina fino je spužvasta i ispresijecana s 1–2 sitne jamice po milimetru. Baza mu je obavijena trajnom, vrećastom bjelkastom, ružičastom ili purpurnom volvom visokom 2–5 cm, pričvršćenom za podlogu bjelkastim do ružičastim vrpčastim rizomorfima.",
+        "flesh": "Unutar nezrelog jajeta bijelo plodno tijelo u razvoju i tamna gleba obavijeni su debelim, smećkastim prozirnim želatinoznim slojem. Zrelo meso je krhko, šuplje i stanično-spužvasto; svježe ogoljeni rizomorfi i micelij na zraku brzo poprimaju plavkastopurpurnu boju prije nego što izblijede u bjelkastu. Zrelo plodno tijelo ima jak neugodan miris, dok mlado jaje ima blag okus i slab miris.",
+        "sporePrint": "Maslinastozelen do tamnosmeđ u sluzavoj glebi. Spore su veličine 2,5–4,5 × 1–2 µm, elipsoidne do gotovo valjkaste, glatke, tankih stijenki, hijaline do žućkaste u KOH te prekrivene tankim prozirnim ljepljivim slojem.",
+        "habitat": "Saprotrof na trulom drvnom materijalu, plodonosi pojedinačno ili u skupinama na drvnoj sječki, hrpama piljevine, malčiranim cvjetnim gredicama, u parkovima, na travnjacima, livadama, obrađivanim površinama i u šumama blizu trulog drva ili izravno na dobro istrulim trupcima i panjevima. Obično se pojavljuje od kolovoza do studenoga, a u blažoj klimi može plodonositi i tijekom toplih zimskih razdoblja.",
+        "uses": "Jestiva je samo u stadiju nezrelog jajeta, kada je meso blagog okusa; zrela plodna tijela nisu prikladna za jelo zbog snažnog mirisa po strvini.",
+        "confusion": "Phallus impudicus i Phallus hadriani slični su veličinom i oblikom, ali obje vrste ispod glebe imaju grubo mrežast klobuk s dubokim saćastim jamicama umjesto glatkog do fino zrnastog klobuka; Phallus impudicus pritom prevladava zapadno od Mississippija, dok je Phallus hadriani rjeđi u istočnoj Sjevernoj Americi. Itajahya galericulata razlikuje se po otprilike kuglastom klobuku građenom od preklapajućih slojeva spužvastog tkiva s glebom uklopljenom između njih. Satyrus rugulosus je viši i tanji, s blijedonarančastim stručkom koji se sužava, crnkastomaslinastim glatkim klobukom i bijelom ovalnom volvom. Mutinus caninus i Mutinus ravenelii mnogo su sitniji i nemaju slobodan zvonoliki klobuk, nego glebu nose izravno na narančastom do crvenkastom jamičastom vrhu stručka. Phallus granulosodenticulatus rijetka je brazilska vrsta koja je manja (visoka do 9 cm), ima nazubljen rub klobuka i stvara veće spore veličine 3,8–5 × 2–3 µm.",
+        "notes": "Gljiva stvara nepravilne, vijugave, režnjaste vodenasto-mesnate sklerocije debljine 1–10 mm i duljine do 30 mm koji sušenjem postaju tvrdi i rožnati te nakon duljeg izlaganja zraku poprimaju tamnu crvenkastosmeđu boju. Za razliku od širokog, raširenog mrežastog induzija kod vrsta poput Phallus indusiatus, eventualni ovoj ispod klobuka predstavlja tanku, nježnu opnu vidljivu u prerezanim jajima prije izrastanja."
+      },
+      "hu": {
+        "description": "Észak-Amerika keleti részén széles körben elterjedt szaprotróf szömörcsögfaj, amely Kelet-Kanadától délre Floridáig, nyugatra Iowáig és Ohióig fordul elő, sőt délen Mexikóig és Costa Ricáig is lehúzódik. Egyesével vagy nagy csoportokban terem korhadó faanyagon, mulcsozott kertekben, pázsitokon, fűrészporhalmokon és erdei humuszban, spóráit pedig kellemetlen szagával odavonzott rovarok útján terjeszti.",
+        "cap": "Kezdetben tojásdad vagy közel gömbölyded, fehéres, rózsaszínes, lilás vagy bíborszínű, 3–6 cm magas és 2–4 cm széles boszorkánytojásként fejlődik, amely a termőtest megnyúlásakor felreped. Kifejletten a szélesen kúpos vagy gyűszű alakú kalap 1,5–4 cm széles és 3–5 cm magas, alsó pereme szabadon áll, csúcsán pedig halvány fehéres steril peremmel szegélyezett, nyitott kerek nyílás található. A durván gödrös rokon fajokkal ellentétben a gleba alatti felület sima, finoman szemcsés vagy enyhén ráncos, krémszínű vagy fakó szürkésbarna, és esetenként bíborrózsaszín burokmaradványok tapadnak rajta. A kalap pereme alatt néha vékony, finom, fehéres hártyás fátyol csüng rövid gallérként.",
+        "hymenium": "A kalap külső felületét nyálkás, sötét olajzöldtől sötétbarnáig terjedő színű, spóratartó gleba borítja, amely átható dögszagot áraszt. A legyek és más rovarok elfogyasztják a nyálkát és széthurcolják a spórákat, fokozatosan feltárva alatta a sima, halvány kalapot.",
+        "stipe": "Hengeres, üreges, száraz, a csúcs felé enyhén elvékonyodó, 10–17 cm magas (a teljes termőtest esetenként a 20 cm-t is elérheti) és 1,5–3,5 cm vastag. Krémfehér vagy halványsárgás felülete finoman szivacsos, milliméterenként 1–2 apró üregecskével. Alapját tartós, zsákszerű, fehéres, rózsaszínes vagy lilás, 2–5 cm magas bocskor öleli körül, amely fehéres vagy rózsaszínes zsinórszerű rizomorfákkal rögzül az aljzathoz.",
+        "flesh": "Az éretlen tojás belsejében a fejlődő fehér termőtestet és a sötét glebát vastag, barnás, áttetsző kocsonyás réteg burkolja. A kifejlett hús törékeny, üreges és sejtesen szivacsos; a frissen napvilágra került rizomorfák és a micélium levegőn gyorsan kékeslilára színeződnek, majd fehéresre fakulnak. A kifejlett termőtest erős, kellemetlen szagú, míg a fiatal tojás íze enyhe, szaga pedig gyenge.",
+        "sporePrint": "Olajzöldtől sötétbarnáig a nyálkás glebában. A spórák 2,5–4,5 × 1–2 µm-esek, ellipszoidtól közel hengeresig, simák, vékony falúak, KOH-ban színtelenek vagy sárgásak, és vékony, átlátszó, ragadós réteg borítja őket.",
+        "habitat": "Korhadó faanyagon élő szaprotróf, amely egyesével vagy seregesen terem faaprítékon, fűrészporhalmokon, mulcsozott virágágyásokban, parkokban, pázsitokon, réteken, művelt területeken és erdőkben korhadó fa közelében vagy közvetlenül erősen elkorhadt törzseken és tuskókon. Rendszerint augusztustól novemberig jelenik meg, enyhébb éghajlaton pedig melegebb téli időszakokban is teremhet.",
+        "uses": "Csak az éretlen tojásállapotban ehető, amikor a húsa enyhe ízű; a kifejlett termőtestek az erős dögszag miatt fogyasztásra alkalmatlanok.",
+        "confusion": "A Phallus impudicus és a Phallus hadriani méretben és alakban hasonló, de mindkettőnek durván hálózatos, mélyen gödrös, méhsejtszerű kalapja van a gleba alatt, nem pedig sima vagy finoman szemcsés; emellett a Phallus impudicus inkább a Mississippitől nyugatra jellemző, míg a Phallus hadriani ritkább Észak-Amerika keleti részén. Az Itajahya galericulata abban tér el, hogy megközelítőleg gömbölyű kalapja egymást átfedő szivacsos szövetrétegekből áll, amelyek közé ékelődik a gleba. A Satyrus rugulosus magasabb és karcsúbb, halványnarancs, elvékonyodó tönkkel, feketésolajzöld sima kalappal és fehér, ovális bocskorral. A Mutinus caninus és a Mutinus ravenelii jóval kisebb, és nincs szabadon álló harang alakú kalapjuk, mivel glebájuk közvetlenül a narancssárga vagy vöröses, gödrös tönkcsúcson helyezkedik el. A Phallus granulosodenticulatus ritka brazíliai faj, amely kisebb (legfeljebb 9 cm magas), fogazott kalapperemű, és nagyobb, 3,8–5 × 2–3 µm-es spórákat képez.",
+        "notes": "A gomba szabálytalan, tekervényes, karéjos, vizenyősen húsos, 1–10 mm vastag és legfeljebb 30 mm hosszú szkleróciumokat képez, amelyek kiszáradva keménnyé és szaruszerűvé válnak, tartós levegőhatásra pedig sötét vörösesbarnára színeződnek. Az olyan fajok, mint a Phallus indusiatus széles, szétterülő hálós fátylával ellentétben a kalap alatt esetlegesen megjelenő fátyol vékony, finom hártya, amely a kinyílás előtti, felvágott tojásokban figyelhető meg."
+      },
+      "id": {
+        "description": "Jamur saprotrof gasteroid yang tersebar luas di seluruh Amerika Utara bagian timur, dari Kanada bagian timur ke selatan hingga Florida dan ke barat hingga Iowa dan Ohio, serta meluas ke selatan hingga Meksiko dan Kosta Rika. Jamur ini berbuah sendiri-sendiri atau dalam kelompok besar pada serpihan kayu yang membusuk, kebun bermulsa, halaman rumput, tumpukan serbuk gergaji, dan humus hutan, menyebarkan sporanya melalui serangga yang tertarik oleh bau busuknya.",
+        "cap": "Bermula sebagai telur berbentuk bulat telur hingga hampir bulat berwarna keputihan, merah muda, ungu muda, atau keunguan setinggi 3–6 cm dan selebar 2–4 cm, yang robek saat tubuh buah memanjang. Saat dewasa, tudung berbentuk kerucut lebar hingga seperti bidal berukuran lebar 1,5–4 cm dan tinggi 3–5 cm, dengan tepi bawah yang bebas serta pori apikal melingkar terbuka yang dikelilingi bibir steril berwarna putih pucat. Berbeda dengan kerabatnya yang berlubang-lubang kasar, permukaan di bawah gleba halus hingga berbutir halus atau sedikit berkerut, berwarna krem hingga cokelat keabu-abuan kusam, dan terkadang menyisakan bercak selubung merah muda keunguan. Selubung berselaput tipis dan halus berwarna keputihan terkadang menggantung seperti kerah pendek di bawah tepi tudung.",
+        "hymenium": "Permukaan luar tudung dilapisi gleba pembawa spora yang berlendir berwarna hijau zaitun tua hingga cokelat tua, mengeluarkan bau bangkai yang menyengat. Lalat dan serangga lain memakan lendir tersebut dan menyebarkan sporanya, secara bertahap menyingkap tudung pucat yang halus di bawahnya.",
+        "stipe": "Tangkai berbentuk silinder, berongga, kering, dan sedikit meruncing ke arah puncak, setinggi 10–17 cm (seluruh tubuh buah terkadang mencapai 20 cm) dan setebal 1,5–3,5 cm. Permukaannya berwarna putih krem hingga kekuningan pucat, berspons halus dan berongga kecil sebanyak 1–2 lubang per milimeter. Pangkalnya terbungkus dalam volva berbentuk kantong yang persisten berwarna keputihan, merah muda, atau keunguan setinggi 2–5 cm, tertambat pada substrat oleh rizomorf menyerupai tali berwarna keputihan hingga merah muda.",
+        "flesh": "Di dalam telur yang belum matang, tubuh buah putih yang sedang berkembang dan gleba gelap terbungkus oleh lapisan gelatin kecokelatan yang tebal dan tembus cahaya. Daging dewasa rapuh, berongga, dan bersel-spons; rizomorf dan miselium yang baru terpapar udara dengan cepat berubah menjadi ungu kebiruan sebelum memudar menjadi keputihan. Tubuh buah dewasa memiliki bau busuk yang kuat, sedangkan telur muda memiliki rasa ringan dan bau samar.",
+        "sporePrint": "Hijau zaitun hingga cokelat tua di dalam gleba yang berlendir. Spora berukuran 2,5–4,5 × 1–2 µm, berbentuk elipsoid hingga hampir silindris, halus, berdinding tipis, hialin hingga kekuningan dalam KOH, dan dilapisi lapisan lengket transparan yang tipis.",
+        "habitat": "Saprotrof pada bahan kayu yang membusuk, berbuah sendiri-sendiri atau berkelompok pada serpihan kayu, tumpukan serbuk gergaji, petak bunga bermulsa, taman, halaman rumput, padang rumput, lahan budi daya, dan hutan di dekat kayu lapuk atau langsung pada batang dan tunggul yang telah lapuk sempurna. Biasanya muncul dari Agustus hingga November, dan di iklim yang lebih sejuk dapat pula berbuah selama periode musim dingin yang hangat.",
+        "uses": "Hanya dapat dimakan pada tahap telur yang belum matang, ketika dagingnya berasa ringan; tubuh buah dewasa tidak layak dimakan karena bau bangkainya yang kuat.",
+        "confusion": "Phallus impudicus dan Phallus hadriani serupa dalam ukuran dan bentuk, tetapi keduanya memiliki tudung berjaring kasar dan berlubang dalam menyerupai sarang lebah di bawah gleba, alih-alih tudung yang halus hingga berbutir halus; Phallus impudicus juga mendominasi di sebelah barat Mississippi, sedangkan Phallus hadriani lebih jarang ditemukan di Amerika Utara bagian timur. Itajahya galericulata berbeda karena memiliki tudung yang hampir bulat dan tersusun atas lapisan jaringan spons yang saling bertumpuk dengan gleba di antaranya. Satyrus rugulosus lebih tinggi dan ramping dengan tangkai meruncing berwarna jingga pucat, tudung halus berwarna zaitun kehitaman, dan volva lonjong berwarna putih. Mutinus caninus dan Mutinus ravenelii jauh lebih kecil dan tidak memiliki tudung bebas berbentuk lonceng, melainkan membawa glebanya langsung pada puncak tangkai berlubang yang berwarna jingga hingga kemerahan. Phallus granulosodenticulatus adalah spesies langka asal Brasil yang lebih kecil (tinggi hingga 9 cm), memiliki tepi tudung bergerigi, dan menghasilkan spora lebih besar berukuran 3,8–5 × 2–3 µm.",
+        "notes": "Jamur ini membentuk sklerotia berair-berdaging yang tidak beraturan, berlekuk-lekuk, dan berlobus setebal 1–10 mm serta panjang hingga 30 mm, yang mengering menjadi keras seperti tanduk dan berubah menjadi cokelat kemerahan gelap setelah terpapar udara dalam waktu lama. Berbeda dengan indusium berbentuk jaring lebar dan mengembang pada spesies seperti Phallus indusiatus, setiap selubung yang terdapat di bawah tudung hanyalah selaput tipis dan halus yang terlihat pada telur yang dibelah sebelum memanjang."
+      },
+      "it": {
+        "description": "Un fungo saprotrofo ampiamente diffuso nella parte orientale del Nord America, dal Canada orientale verso sud fino alla Florida e verso ovest fino all'Iowa e all'Ohio, estendendosi a sud fino al Messico e alla Costa Rica. Fruttifica isolato o in grandi gruppi su detriti legnosi in decomposizione, giardini pacciamati, prati, cumuli di segatura e humus boschivo, disperdendo le spore tramite insetti attratti dal suo odore fetido.",
+        "cap": "Inizia come un uovo da ovoide a subgloboso, biancastro, rosato, lilla o porporino, alto 3–6 cm e largo 2–4 cm, che si lacera con l'espansione del corpo fruttifero. A maturità il cappello, da largamente conico a forma di ditale, misura 1,5–4 cm di larghezza e 3–5 cm di altezza, con margine inferiore libero e un poro apicale circolare aperto bordato da un labbro sterile biancastro pallido. A differenza delle specie affini grossolanamente alveolate, la superficie sotto la gleba è da liscia a finemente granulosa o leggermente rugosa, da crema a bruno-grigiastro spento, e talvolta trattiene residui di velo rosa porporino. Un velo membranoso biancastro, sottile e delicato, pende talvolta come un corto collare sotto il margine del cappello.",
+        "hymenium": "La superficie esterna del cappello è rivestita da una gleba sporifera vischiosa, da verde oliva scuro a bruno scuro, che emana un odore pungente di carogna. Mosche e altri insetti si nutrono di questa massa mucosa e disperdono le spore, mettendo gradualmente a nudo il cappello liscio e pallido sottostante.",
+        "stipe": "Cilindrico, cavo, asciutto e leggermente attenuato verso l'apice, alto 10–17 cm (i corpi fruttiferi interi raggiungono talvolta i 20 cm) e spesso 1,5–3,5 cm. La superficie da bianco crema a giallastro pallido è finemente spugnosa e costellata di 1–2 piccole cavità per millimetro. La base è avvolta da una volva persistente a forma di sacco, biancastra, rosata o porporina, alta 2–5 cm, ancorata al substrato da rizomorfe cordiformi da biancastre a rosate.",
+        "flesh": "All'interno dell'uovo immaturo, il corpo fruttifero bianco in sviluppo e la gleba scura sono racchiusi in uno spesso strato gelatinoso brunastro traslucido. Il tessuto maturo è fragile, cavo e cellulare-spugnoso; le rizomorfe e il micelio appena esposti all'aria virano rapidamente al blu-porpora prima di impallidire verso il biancastro. Il corpo fruttifero maturo ha un forte odore fetido, mentre l'uovo giovane presenta sapore delicato e odore lieve.",
+        "sporePrint": "Verde oliva fino a bruno scuro nella gleba vischiosa. Le spore misurano 2,5–4,5 × 1–2 µm, sono da ellissoidi a subcilindriche, lisce, a parete sottile, da ialine a giallastre in KOH e rivestite da un sottile strato trasparente appiccicoso.",
+        "habitat": "Saprotrofo su materiale legnoso in decomposizione; fruttifica isolato o gregario su cippato, cumuli di segatura, aiuole pacciamate, parchi, prati, pascoli, aree coltivate e boschi in prossimità di legno marcescente o direttamente su tronchi e ceppaie molto decomposti. Compare di solito da agosto a novembre e nei climi più miti può fruttificare anche durante periodi invernali caldi.",
+        "uses": "Commestibile soltanto allo stadio di uovo immaturo, quando la carne ha sapore delicato; i corpi fruttiferi maturi sono immangiabili a causa del loro forte odore di carogna.",
+        "confusion": "Phallus impudicus e Phallus hadriani sono simili per dimensioni e forma, ma entrambi presentano sotto la gleba un cappello grossolanamente reticolato e profondamente alveolato a nido d'ape anziché liscio o finemente granuloso; inoltre Phallus impudicus prevale a ovest del Mississippi, mentre Phallus hadriani è meno comune nel Nord America orientale. Itajahya galericulata si distingue per il cappello pressoché sferico formato da strati sovrapposti di tessuto spugnoso con la gleba interposta tra essi. Satyrus rugulosus è più alto e snello, con gambo attenuato arancio pallido, cappello liscio oliva nerastro e volva bianca ovale. Mutinus caninus e Mutinus ravenelii sono molto più piccoli e privi di un cappello campanulato libero, portando la gleba direttamente su un apice del gambo alveolato da arancio a rossastro. Phallus granulosodenticulatus è una rara specie brasiliana, più piccola (fino a 9 cm di altezza), con margine del cappello dentellato e spore più grandi di 3,8–5 × 2–3 µm.",
+        "notes": "Il fungo forma sclerozi irregolari, convoluti, lobati e acquoso-carnosi, spessi 1–10 mm e lunghi fino a 30 mm, che essiccando diventano duri e cornei e virano al bruno-rossastro scuro dopo una prolungata esposizione all'aria. A differenza dell'ampio indusio reticolato e svasato di specie come Phallus indusiatus, l'eventuale velo presente sotto il cappello è una membrana sottile e delicata visibile nelle uova sezionate prima dell'espansione."
+      },
+      "ja": {
+        "description": "北アメリカ東部に広く分布する腐生性のスッポンタケ類で、カナダ東部から南はフロリダ州、西はアイオワ州およびオハイオ州まで見られ、さらに南はメキシコやコスタリカにまで広がっています。腐朽した木質片、マルチングされた庭、芝生、おがくずの山、林内の腐植上などに単生または群生し、悪臭に引き寄せられる昆虫によって胞子を散布します。",
+        "cap": "初めは高さ3〜6 cm、幅2〜4 cmの卵形〜亜球形の幼菌（卵）で、白色、淡紅色、ライラック色、または紫色を帯び、子実体の伸長に伴って破れます。成熟した傘は幅1.5〜4 cm、高さ3〜5 cmの広円錐形〜指ぬき形で、下縁は離生し、頂部には淡白色の不稔の縁取りを伴う円形の開口部があります。粗い網目状のくぼみをもつ近縁種とは異なり、グレバの下の傘表面は平滑〜微細顆粒状、またはわずかにしわがあり、クリーム色〜くすんだ灰褐色で、ときに紫紅色のつぼの破片を付着させています。薄く繊細な白色膜質の被膜が、傘縁の下に短い襟のように垂れ下がることがあります。",
+        "hymenium": "傘の外面は粘液質で暗オリーブ緑色〜暗褐色の胞子を含むグレバに覆われており、腐肉のような強い悪臭を放ちます。ハエなどの昆虫がこの粘液を舐めて胞子を運び、次第に下の平滑で淡色の傘が露出します。",
+        "stipe": "円筒形で中空、乾性で頂部に向かってわずかに細まり、高さ10〜17 cm（子実体全体ではときに20 cmに達します）、太さ1.5〜3.5 cmです。表面はクリーム白色〜淡黄色で細かい海綿状を呈し、1 mmあたり1〜2個の小さな空隙があります。基部は高さ2〜5 cmの永続的な袋状のつぼ（白色、淡紅色、または紫色）に包まれ、白色〜淡紅色のひも状の菌糸束によって基質に固着しています。",
+        "flesh": "未熟な卵の内部では、発達中の白色の子実体と暗色のグレバが、厚く褐色を帯びた半透明のゼラチン層に包まれています。成熟した組織はもろく中空で、細胞状の海綿質です。空気に触れたばかりの菌糸束や菌糸は速やかに青紫色に変色し、その後白色へ褪色します。成熟した子実体は強い悪臭を放ちますが、若い卵は穏やかな味とかすかな匂いをもちます。",
+        "sporePrint": "粘液質のグレバ内でオリーブ緑色〜暗褐色です。胞子は2.5〜4.5 × 1〜2 µmの楕円形〜亜円筒形で、平滑、薄壁、KOH溶液中で無色〜淡黄色を呈し、薄い透明な粘着層に覆われています。",
+        "habitat": "腐朽した木質上に発生する腐生菌で、ウッドチップ、おがくずの山、マルチングされた花壇、公園、芝生、草地、耕作地、および林内の腐朽木付近やよく腐った倒木・切り株上に単生または群生します。通常は8月から11月に発生し、温暖な地域では冬の暖かい時期に発生することもあります。",
+        "uses": "肉が穏やかな味をもつ未熟な卵の段階でのみ食用になります。成熟した子実体は強い腐肉臭のため食用に適しません。",
+        "confusion": "Phallus impudicusやPhallus hadrianiは大きさや形が似ていますが、いずれもグレバの下の傘が平滑〜微細顆粒状ではなく、粗い網目状で深い蜂の巣状のくぼみをもちます。また、Phallus impudicusはミシシッピ川以西に多く、Phallus hadrianiは北アメリカ東部では比較的まれです。Itajahya galericulataは、重なり合う海綿状組織の層とその間に挟まれたグレバからなるほぼ球形の傘をもつ点で異なります。Satyrus rugulosusはより細長く、淡橙色で先端に向かって細まる柄、黒味を帯びたオリーブ色の平滑な傘、白色卵形のつぼをもちます。Mutinus caninusやMutinus raveneliiはずっと小型で離生した釣鐘形の傘を欠き、橙色〜赤みを帯びた小孔のある柄の先端に直接グレバをつけます。Phallus granulosodenticulatusはブラジル産の希少種で、より小型（高さ9 cmまで）であり、傘縁が鋸歯状で、胞子も3.8〜5 × 2〜3 µmとより大型です。",
+        "notes": "本菌は厚さ1〜10 mm、長さ30 mmに達する不規則でうねりのある裂片状・水っぽい肉質の菌核を形成し、乾燥すると硬い角質となって長時間空気にさらされると暗赤褐色に変色します。Phallus indusiatusなどの種に見られる大きく広がる網目状の菌網（レース状の幕）とは異なり、傘の下に見られる被膜は薄く繊細な膜で、伸長前の卵を切開すると確認できます。"
+      },
+      "ko": {
+        "description": "북아메리카 동부 전역에 널리 분포하는 부생성 말뚝버섯류로, 캐나다 동부에서 남쪽으로 플로리다, 서쪽으로 아이오와와 오하이오까지 분포하며 남쪽으로는 멕시코와 코스타리카까지 이어집니다. 썩어가는 목재 부스러기, 멀칭된 정원, 잔디밭, 톱밥 더미, 숲속 부식토 위에서 홀로 또는 큰 무리를 이루어 발생하며, 악취에 이끌린 곤충을 통해 포자를 퍼뜨립니다.",
+        "cap": "처음에는 높이 3–6 cm, 너비 2–4 cm의 달걀형에서 아구형인 흰색, 분홍빛, 연보라색 또는 보라색 알 형태로 시작하며, 자실체가 팽창하면서 껍질이 터집니다. 성숙하면 너비 1.5–4 cm, 높이 3–5 cm의 넓은 원뿔형에서 골무 모양의 갓이 나타나며, 아래쪽 가장자리가 떨어져 있고 꼭대기에는 옅은 흰색의 불임성 테두리로 둘러싸인 둥근 구멍이 열려 있습니다. 굵은 벌집 모양 구멍이 있는 근연종들과 달리 기본체 아래의 갓 표면은 매끄럽거나 미세한 과립상 또는 약간 주름져 있으며, 크림색에서 칙칙한 회갈색을 띠고 때때로 보라빛 분홍색 막 조각이 남아 있습니다. 얇고 섬세한 흰색 막질 피막이 때로 갓 가장자리 아래에 짧은 깃처럼 매달리기도 합니다.",
+        "hymenium": "갓의 바깥 표면은 끈적거리는 어두운 올리브녹색에서 암갈색의 포자 형성 기본체로 덮여 있으며, 썩은 고기 같은 강한 악취를 풍깁니다. 파리와 다른 곤충들이 이 점액을 먹고 포자를 퍼뜨리면서 아래쪽의 매끄럽고 연한 색의 갓이 점차 드러납니다.",
+        "stipe": "원통형이고 속이 비어 있으며 건조하고 꼭대기 쪽으로 갈수록 약간 가늘어지며, 높이는 10–17 cm(전체 자실체는 때때로 20 cm에 달합니다), 굵기는 1.5–3.5 cm입니다. 크림빛 흰색에서 연한 노란색을 띠는 표면은 미세한 해면질이며 1 mm당 1–2개의 작은 구멍이 나 있습니다. 밑동은 높이 2–5 cm의 지속성 주머니 모양 대주머니(흰색, 분홍빛 또는 보라색)에 싸여 있으며, 흰색에서 분홍빛을 띠는 끈 모양의 균사속으로 기질에 고정됩니다.",
+        "flesh": "미성숙한 알 내부에서는 자라나는 흰색 자실체와 어두운 기본체가 두꺼운 갈색빛 반투명 젤라틴층에 싸여 있습니다. 성숙한 조직은 부서지기 쉽고 속이 비어 있으며 세포상 해면질입니다. 갓 노출된 균사속과 균사체는 공기 중에서 빠르게 청자색으로 변한 뒤 흰색으로 바랩니다. 성숙한 자실체는 강한 악취가 나지만, 어린 알은 맛이 순하고 냄새가 희미합니다.",
+        "sporePrint": "끈적한 기본체 내에서 올리브녹색에서 암갈색을 띱니다. 포자는 2.5–4.5 × 1–2 µm이며 타원형에서 아원통형이고, 매끄럽고 벽이 얇으며, KOH 용액에서 무색에서 연한 노란색을 띠고 얇고 투명한 점착층으로 덮여 있습니다.",
+        "habitat": "썩어가는 목질 재료 위에서 자라는 부생성 버섯으로, 나무조각, 톱밥 더미, 멀칭된 화단, 공원, 잔디밭, 초지, 경작지, 그리고 숲속 썩은 나무 근처나 잘 썩은 통나무와 그루터기 위에서 홀로 또는 무리지어 발생합니다. 보통 8월부터 11월 사이에 나타나며, 온화한 기후에서는 겨울철 따뜻한 시기에도 발생할 수 있습니다.",
+        "uses": "살의 맛이 순한 미성숙 알 단계에서만 식용할 수 있습니다. 성숙한 자실체는 강한 썩은 고기 냄새 때문에 먹을 수 없습니다.",
+        "confusion": "Phallus impudicus와 Phallus hadriani는 크기와 형태가 비슷하지만, 둘 다 기본체 아래의 갓이 매끄럽거나 미세 과립상이 아니라 거친 그물눈과 깊은 벌집 모양 구멍을 가지고 있습니다. 또한 Phallus impudicus는 미시시피강 서쪽에서 주로 우세하며, Phallus hadriani는 북아메리카 동부에서 덜 흔합니다. Itajahya galericulata는 겹겹이 포개진 해면질 조직층 사이에 기본체가 끼어 있는 대략 구형의 갓을 가진 점에서 다릅니다. Satyrus rugulosus는 키가 더 크고 가늘며, 위로 갈수록 가늘어지는 연한 주황색 대, 검은빛 올리브색의 매끄러운 갓, 흰색 타원형 대주머니를 지닙니다. Mutinus caninus와 Mutinus ravenelii는 훨씬 작고 떨어진 종 모양의 갓이 없으며, 주황색에서 붉은빛을 띠는 구멍 난 대 꼭대기에 기본체가 직접 붙어 있습니다. Phallus granulosodenticulatus는 브라질의 희귀종으로 크기가 더 작고(높이 최대 9 cm), 갓 가장자리에 톱니가 있으며, 3.8–5 × 2–3 µm의 더 큰 포자를 생성합니다.",
+        "notes": "이 버섯은 두께 1–10 mm, 길이 최대 30 mm의 불규칙하고 꼬불꼬불하며 갈래가 진 물기 많은 육질 균핵을 형성하는데, 마르면 단단한 각질이 되고 공기에 오래 노출되면 어두운 적갈색으로 변합니다. Phallus indusiatus 같은 종의 넓게 펼쳐진 그물 모양 균망과 달리, 갓 아래에 나타나는 피막은 팽창 전 알을 해부할 때 보이는 얇고 섬세한 막에 불과합니다."
+      },
+      "lt": {
+        "description": "Saprotrofinis grybas, plačiai paplitęs rytinėje Šiaurės Amerikoje – nuo rytų Kanados į pietus iki Floridos ir į vakarus iki Ajovos bei Ohajo, toliau pietuose siekiantis Meksiką ir Kosta Riką. Vaisiakūnius augina pavieniui arba gausiomis grupėmis ant pūvančių medienos atliekų, mulčiuotuose gėlynuose, vejose, pjuvenų krūvose ir miško paklotės humuse, o sporas platina nemalonaus kvapo priviliojami vabzdžiai.",
+        "cap": "Pradeda augti kaip kiaušiniškas arba beveik rutuliškas balkšvas, rausvas, alyvinis ar purpurinis kiaušinis, 3–6 cm aukščio ir 2–4 cm pločio, kuris plyšta vaisiakūniui augant į viršų. Subrendusi plačiai kūgiška ar antpirščio pavidalo kepurėlė yra 1,5–4 cm pločio ir 3–5 cm aukščio, laisvu apatiniu kraštu ir atvira apskrita viršūnine anga, apjuosta blyškia balkšva sterilia briauna. Skirtingai nei stambiai korėti giminaičiai, paviršius po gleba yra lygus, smulkiai grūdėtas arba silpnai raukšlėtas, kreminis ar blankiai pilkšvai rudas, kartais su išlikusiais purpuriškai rausvo šydo lopais. Po kepurėlės kraštu kartais lyg trumpa apykaklė kabo plonas, trapus balkšvas plėvelinis šydas.",
+        "hymenium": "Išorinį kepurėlės paviršių dengia gleivėta, tamsiai alyviškai žalia ar tamsiai ruda sporas nešanti gleba, skleidžianti aitrų dvėselienos kvapą. Musės ir kiti vabzdžiai minta šiomis gleivėmis ir išplatina sporas, palaipsniui atidengdami po jomis esančią lygią blyškią kepurėlę.",
+        "stipe": "Cilindriškas, tuščiaviduris, sausas, link viršūnės šiek tiek siaurėjantis, 10–17 cm aukščio (visas vaisiakūnis kartais pasiekia 20 cm) ir 1,5–3,5 cm storio. Kreminės baltos ar blyškiai gelsvos spalvos paviršius yra smulkiai korėtas, su 1–2 smulkiomis ertmelėmis milimetre. Pamatą gaubia išliekanti maišiška balkšva, rausva arba purpurinė 2–5 cm aukščio išnara, prie substrato prisitvirtinusi balkšvomis ar rausvomis virveliškomis rizomorfomis.",
+        "flesh": "Nesubrendusio kiaušinio viduje besivystantį baltą vaisiakūnį ir tamsią glebą gaubia storas rusvas permatomas drebučių sluoksnis. Subrendusi trama yra trapi, tuščiavidurė, korėtai kempinėta; ką tik atidengtos rizomorfos ir grybiena ore greitai tampa melsvai purpuriniai, vėliau nublunka iki balkšvos spalvos. Subrendęs vaisiakūnis pasižymi stipriu nemaloniu kvapu, o jaunas kiaušinis yra švelnaus skonio ir silpno kvapo.",
+        "sporePrint": "Gleivėtoje gleboje alyviškai žalias iki tamsiai rudo. Sporos yra 2,5–4,5 × 1–2 µm dydžio, elipsiškos ar beveik cilindriškos, lygios, plonasienės, KOH tirpale bespalvės arba gelsvos, padengtos plonu permatomu lipniu sluoksniu.",
+        "habitat": "Saprotrofinis ant pūvančios medienos, auga pavieniui arba grupėmis medžio skiedrose, pjuvenų krūvose, mulčiuotuose gėlynuose, parkuose, vejose, pievose, dirbamuose plotuose ir miškuose šalia pūvančios medienos arba tiesiogiai ant stipriai supuvusių rąstų ir kelmų. Paprastai pasirodo nuo rugpjūčio iki lapkričio, o švelnesnio klimato vietovėse gali augti ir šiltais žiemos laikotarpiais.",
+        "uses": "Valgomas tik nesubrendusio kiaušinio stadijoje, kai trama yra švelnaus skonio; subrendę vaisiakūniai dėl stipraus dvėselienos kvapo yra nevalgomi.",
+        "confusion": "Phallus impudicus ir Phallus hadriani yra panašaus dydžio ir formos, tačiau abiejų rūšių kepurėlė po gleba yra stambiai tinkliška, giliai korėta, o ne lygi ar smulkiai grūdėta; be to, Phallus impudicus vyrauja į vakarus nuo Misisipės, o Phallus hadriani rytinėje Šiaurės Amerikoje yra retesnė. Itajahya galericulata skiriasi maždaug rutuliška kepurėle, sudaryta iš persidengiančių kempinėto audinio sluoksnių, tarp kurių įsiterpusi gleba. Satyrus rugulosus yra aukštesnė ir lieknesnė, turi blyškiai oranžinį siaurėjantį kotą, juosvai alyvinę lygią kepurėlę ir baltą ovalią išnarą. Mutinus caninus ir Mutinus ravenelii yra gerokai mažesnės ir neturi laisvos varpiškos kepurėlės – jų gleba išsidėsčiusi tiesiogiai ant oranžinės ar rausvos korėtos koto viršūnės. Phallus granulosodenticulatus yra reta Brazilijos rūšis, kuri yra mažesnė (iki 9 cm aukščio), dantytu kepurėlės kraštu ir didesnėmis 3,8–5 × 2–3 µm sporomis.",
+        "notes": "Grybas formuoja netaisyklingus, raukšlėtus, skiautėtus vandeningai mėsingus skleročius, 1–10 mm storio ir iki 30 mm ilgio, kurie išdžiūvę tampa kieti ir ragiški, o ilgiau pabuvę ore patamsėja iki tamsiai rausvai rudos spalvos. Skirtingai nei platus, išsiskleidžiantis tinklinis induzijus tokių rūšių kaip Phallus indusiatus, po kepurėle kartais pasitaikantis šydas yra plona, trapi plėvelė, matoma perpjautuose kiaušiniuose prieš vaisiakūniui išsiskleidžiant."
+      },
+      "lv": {
+        "description": "Saprotrofa sēne, kas plaši izplatīta Ziemeļamerikas austrumdaļā no Kanādas austrumiem uz dienvidiem līdz Floridai un uz rietumiem līdz Aiovai un Ohaio, tālāk dienvidos sasniedzot Meksiku un Kostariku. Aug pa vienai vai lielās grupās uz trūdošām koksnes atliekām, mulčētās dobēs, zālienos, zāģskaidu kaudzēs un meža trūdā, izplatot sporas ar kukaiņu palīdzību, kurus piesaista tās nepatīkamā smaka.",
+        "cap": "Attīstību sāk kā olveida līdz gandrīz lodveida bālgana, sārta, ceriņkrāsas vai purpurkrāsas ola, 3–6 cm augsta un 2–4 cm plata, kas augļķermenim izstiepjoties pārplīst. Gatavībā plati koniskā līdz uzpirksteņveida cepurīte ir 1,5–4 cm plata un 3–5 cm augsta, ar brīvu apakšējo malu un atvērtu apaļu virsotnes atveri, ko apjož bāla bālgana sterila apmale. Atšķirībā no rupji šūnainajām radniecīgajām sugām virsma zem glebas ir gluda līdz smalki graudaina vai viegli krokota, krēmkrāsas līdz blāvi pelēkbrūna, un uz tās reizēm saglabājas purpursārta plīvura plankumi. Zem cepurītes malas dažkārt kā īsa apkaklīte karājas plāns, trausls bālgans plēvjains plīvurs.",
+        "hymenium": "Cepurītes ārpusi klāj gļotaina, tumši olīvzaļa līdz tumši brūna sporu saturoša gleba, kas izdala asu maitas smaku. Mušas un citi kukaiņi barojas ar gļotām un izplata sporas, pakāpeniski atsedzot gludo bālo cepurīti zem tām.",
+        "stipe": "Cilindrisks, dobs, sauss un virsotnes virzienā nedaudz sašaurināts, 10–17 cm augsts (viss augļķermenis reizēm sasniedz 20 cm) un 1,5–3,5 cm resns. Krēmbaltā līdz bāli dzeltenīgā virsma ir smalki sūkļaina un klāta ar 1–2 sīkiem dobumiņiem uz milimetru. Pamatni apņem paliekoša, maisveida bālgana, sārta vai purpurkrāsas maksts 2–5 cm augstumā, kas pie substrāta piestiprināta ar bālganām līdz sārtām auklasveida rizomorfām.",
+        "flesh": "Nenobriedušās olas iekšpusē augošo balto augļķermeni un tumšo glebu apņem biezs, brūngans caurspīdīgs želejveida slānis. Gatavais mīkstums ir trausls, dobs un šūnaini sūkļains; svaigi atsegtas rizomorfas un micēlijs gaisā strauji kļūst zilganpurpuraini, bet vēlāk izbalē līdz bālganam. Gatavajam augļķermenim piemīt spēcīga nepatīkama smaka, savukārt jaunajai olai ir maiga garša un vāja smarža.",
+        "sporePrint": "Olīvzaļš līdz tumši brūns gļotainajā glebā. Sporas ir 2,5–4,5 × 1–2 µm, elipsoidālas līdz gandrīz cilindriskas, gludas, plānsienainas, KOH šķīdumā bezkrāsainas līdz dzeltenīgas un klātas ar plānu caurspīdīgu lipīgu slāni.",
+        "habitat": "Saprotrofa uz trūdošas koksnes, augot pa vienai vai grupās šķeldā, zāģskaidu kaudzēs, mulčētās puķu dobēs, parkos, zālienos, pļavās, iekoptās platībās un mežos pie trūdošas koksnes vai tieši uz stipri satrupējušiem stumbriem un celmiem. Parasti parādās no augusta līdz novembrim, bet siltākā klimatā var augt arī siltos ziemas periodos.",
+        "uses": "Ēdama tikai nenobriedušā olas stadijā, kad mīkstumam ir maiga garša; gatavi augļķermeņi stiprās maitas smakas dēļ ir neēdami.",
+        "confusion": "Phallus impudicus un Phallus hadriani ir līdzīgas izmēra un formas ziņā, taču abām zem glebas ir rupji tīklota, dziļi šūnaina medus kārei līdzīga cepurīte, nevis gluda līdz smalki graudaina cepurīte; turklāt Phallus impudicus pārsvarā sastopama uz rietumiem no Misisipi, savukārt Phallus hadriani Ziemeļamerikas austrumdaļā ir retāka. Itajahya galericulata atšķiras ar aptuveni lodveida cepurīti, ko veido pārklājoši sūkļainu audu slāņi ar starp tiem ieslēgtu glebu. Satyrus rugulosus ir augstāka un slaidāka, ar bāli oranžu sašaurinātu kātiņu, melnaini olīvzaļu gludu cepurīti un baltu ovālu maksti. Mutinus caninus un Mutinus ravenelii ir daudz mazākas un tām nav brīvas zvanveida cepurītes — gleba atrodas tieši uz oranžas līdz sarkanīgas šūnainas kātiņa virsotnes. Phallus granulosodenticulatus ir reta Brazīlijas suga, kas ir mazāka (līdz 9 cm augsta), ar zobainu cepurītes malu un lielākām sporām, kuru izmērs ir 3,8–5 × 2–3 µm.",
+        "notes": "Sēne veido neregulārus, krokotus, daivainus ūdeņaini gaļīgus sklerocijus, kas ir 1–10 mm biezi un līdz 30 mm gari; žūstot tie kļūst cieti un ragveida, bet ilgstoši atrodoties gaisā iekrāsojas tumši sarkanbrūni. Atšķirībā no platā, izplestā tīklveida indūzija tādām sugām kā Phallus indusiatus, jebkurš zem cepurītes esošais plīvurs ir plāna, trausla plēve, kas redzama pārgrieztās olās pirms izstiepšanās."
+      },
+      "nl": {
+        "description": "Een saprotrofe stinkzwam die wijdverspreid voorkomt in het oosten van Noord-Amerika, van Oost-Canada zuidwaarts tot Florida en westwaarts tot Iowa en Ohio, en verder naar het zuiden tot Mexico en Costa Rica. Hij vormt vruchtlichamen alleenstaand of in grote groepen op rottend houtafval, gemulchte tuinen, gazons, zaagselhopen en boshumus, en verspreidt zijn sporen via insecten die door de onaangename geur worden aangetrokken.",
+        "cap": "Begint als een eivormig tot bijna bolvormig, witachtig, rozig, lila of purperkleurig heksenei van 3–6 cm hoog en 2–4 cm breed, dat openbarst wanneer het vruchtlichaam zich strekt. Bij rijpheid is de breed kegelvormige tot vingerhoedvormige hoed 1,5–4 cm breed en 3–5 cm hoog, met een vrije onderrand en een open, cirkelvormige topporie omgeven door een bleke, witachtige steriele rand. In tegenstelling tot grof gegroefde verwanten is het oppervlak onder de gleba glad tot fijn korrelig of licht gerimpeld, roomkleurig tot dof grijsbruin, en draagt het soms resten van een purperroze velum. Onder de hoedrand hangt soms een dun, teer, witachtig vliezig velum als een korte kraag.",
+        "hymenium": "De buitenzijde van de hoed is bedekt met een slijmerige, donker olijfgroene tot donkerbruine sporendragende gleba die een doordringende aasgeur verspreidt. Vliegen en andere insecten eten van het slijm en verspreiden de sporen, waardoor de gladde, bleke hoed eronder geleidelijk bloot komt te liggen.",
+        "stipe": "Cilindrisch, hol, droog en naar de top toe licht versmald, 10–17 cm hoog (hele vruchtlichamen bereiken soms 20 cm) en 1,5–3,5 cm dik. Het roomwitte tot bleek gelige oppervlak is fijn sponsachtig en bezet met 1–2 kleine holtes per millimeter. De basis wordt omsloten door een blijvende, zakvormige witachtige, rozige of purperkleurige volva van 2–5 cm hoog, die met witachtige tot rozige strengvormige rhizomorfen in het substraat is verankerd.",
+        "flesh": "In het onrijpe ei worden het zich ontwikkelende witte vruchtlichaam en de donkere gleba omgeven door een dikke, bruinachtige doorschijnende geleiachtige laag. Het rijpe weefsel is bros, hol en celachtig-sponsachtig; pas blootgelegde rhizomorfen en mycelium verkleuren aan de lucht snel blauwpurper voordat ze verbleken tot witachtig. Het rijpe vruchtlichaam heeft een sterke onaangename geur, terwijl het jonge ei een milde smaak en een zwakke geur heeft.",
+        "sporePrint": "Olijfgroen tot donkerbruin in de slijmerige gleba. De sporen meten 2,5–4,5 × 1–2 µm, zijn ellipsoïde tot bijna cilindrisch, glad, dunwandig, hyalien tot gelig in KOH en bedekt met een dunne, doorzichtige kleverige laag.",
+        "habitat": "Saprotroof op rottend houtig materiaal, alleenstaand of in groepen groeiend op houtsnippers, zaagselhopen, gemulchte bloemperken, in parken, op gazons, weiden, cultuurgronden en in bossen nabij vermolmd hout of rechtstreeks op sterk verrotte stammen en stronken. Hij verschijnt doorgaans van augustus tot november en kan in mildere klimaten ook tijdens warme winterperioden vruchtlichamen vormen.",
+        "uses": "Alleen eetbaar in het onrijpe eistadium, wanneer het vlees mild van smaak is; rijpe vruchtlichamen zijn oneetbaar vanwege hun sterke aasgeur.",
+        "confusion": "De Grote stinkzwam (Phallus impudicus) en de Duinstinkzwam (Phallus hadriani) lijken qua grootte en vorm op deze soort, maar hebben beide onder de gleba een grof netvormig, diep honingraatachtig gegroefde hoed in plaats van een gladde tot fijn korrelige hoed; bovendien overheerst Phallus impudicus ten westen van de Mississippi, terwijl Phallus hadriani minder algemeen is in het oosten van Noord-Amerika. Itajahya galericulata verschilt door een ongeveer bolvormige hoed bestaande uit overlappende sponsachtige weefsellagen met gleba ertussen. Satyrus rugulosus is hoger en slanker met een bleek oranje, versmallende steel, een zwartolijfkleurige gladde hoed en een witte ovale volva. De Kleine stinkzwam (Mutinus caninus) en Mutinus ravenelii zijn veel kleiner en missen een vrije klokvormige hoed, waarbij de gleba rechtstreeks op een oranje tot roodachtige, gegroefde steeltop zit. Phallus granulosodenticulatus is een zeldzame Braziliaanse soort die kleiner blijft (tot 9 cm hoog), een getande hoedrand heeft en grotere sporen van 3,8–5 × 2–3 µm vormt.",
+        "notes": "De paddenstoel vormt onregelmatige, gekronkelde, gelobde, waterig-vlezige sclerotiën van 1–10 mm dik en tot 30 mm lang, die bij opdrogen hard en hoornachtig worden en na langdurige blootstelling aan de lucht donker roodbruin verkleuren. In tegenstelling tot het brede, uitstaande netvormige indusium van soorten zoals Phallus indusiatus is een eventueel velum onder de hoed een dun, teer vlies dat zichtbaar is in doorgesneden eieren vóór de strekking."
+      },
+      "no": {
+        "description": "En saprotrof stanksopp som er vidt utbredt i det østlige Nord-Amerika, fra det østlige Canada sørover til Florida og vestover til Iowa og Ohio, og videre sørover til Mexico og Costa Rica. Den danner fruktlegemer enkeltvis eller i store grupper på råtnende treavfall, i flisdekte hagebed, på plener, sagflishauger og i skogbunnens humus, og sprer sporene sine ved hjelp av insekter som tiltrekkes av den vonde lukten.",
+        "cap": "Begynner som et eggformet til nesten kulerundt hvitaktig, rosa, lilla eller purpurfarget hekseegg, 3–6 cm høyt og 2–4 cm bredt, som sprekker opp når fruktlegemet strekker seg. Som moden er den bredt kjegleformede til fingerbølformede hatten 1,5–4 cm bred og 3–5 cm høy, med en fri nedre kant og en åpen, sirkelrund pore i toppen omgitt av en blek hvitaktig steril kant. I motsetning til grovt gropede slektninger er overflaten under glebaen glatt til fint kornet eller svakt rynket, kremfarget til matt gråbrun, og beholder av og til rester av et purpurrosa hylle. Et tynt, skjørt hvitaktig hinneaktig slør henger noen ganger som en kort krage under hattekanten.",
+        "hymenium": "Hattens ytterside er dekket av en slimet, mørkt olivengrønn til mørkebrun sporedannende gleba som avgir en skarp, åtselaktig lukt. Fluer og andre insekter spiser slimet og sprer sporene, slik at den glatte, bleke hatten under gradvis blottlegges.",
+        "stipe": "Sylindrisk, hul, tørr og svakt avsmalnende mot toppen, 10–17 cm høy (hele fruktlegemer når av og til 20 cm) og 1,5–3,5 cm tykk. Den kremhvite til blekt gulaktige overflaten er fint svampaktig og besatt med 1–2 små hulrom per millimeter. Basis er omsluttet av en varig, sekkformet hvitaktig, rosa eller purpurfarget slire på 2–5 cm i høyden, forankret i substratet med hvitaktige til rosa strengformede rhizomorfer.",
+        "flesh": "Inne i det umodne egget er det voksende hvite fruktlegemet og den mørke glebaen omgitt av et tykt, brunaktig, gjennomskinnelig geléaktig lag. Det modne vevet er skjørt, hult og celleaktig svampet; nylig blottlagte rhizomorfer og mycelier farges raskt blålilla i luft før de blekner til hvitaktig. Det modne fruktlegemet har en sterk, ubehagelig lukt, mens det unge egget har en mild smak og svak lukt.",
+        "sporePrint": "Olivengrønt til mørkebrunt i den slimete glebaen. Sporene er 2,5–4,5 × 1–2 µm, ellipsoidiske til nesten sylindriske, glatte, tynnveggede, hyaline til gulaktige i KOH og omgitt av et tynt, gjennomsiktig klebrig lag.",
+        "habitat": "Saprotrof på råtnende trevirke, der den vokser enkeltvis eller i grupper i treflis, sagflishauger, flisdekte blomsterbed, parker, plener, enger, dyrkede områder og skog nær råtnende ved eller direkte på sterkt nedbrutte stokker og stubber. Den opptrer vanligvis fra august til november, og kan i mildere klima også danne fruktlegemer i lune vinterperioder.",
+        "uses": "Kun spiselig i det umodne eggstadiet, når kjøttet har en mild smak; modne fruktlegemer er uspiselige på grunn av den sterke åtsellukten.",
+        "confusion": "Phallus impudicus og Phallus hadriani ligner i størrelse og form, men begge har en grovt nettåret, dypt gropet bikakeaktig hatt under glebaen i stedet for en glatt til fint kornet hatt; Phallus impudicus dominerer dessuten vest for Mississippi, mens Phallus hadriani er mindre vanlig i det østlige Nord-Amerika. Itajahya galericulata skiller seg ut ved en omtrent kulerund hatt bygget opp av overlappende lag med svampaktig vev med gleba klemt imellom. Satyrus rugulosus er høyere og slankere med en blekt oransje avsmalnende stilk, en svartaktig olivengrønn glatt hatt og en hvit oval slire. Mutinus caninus og Mutinus ravenelii er mye mindre og mangler en fri klokkeformet hatt, ettersom de bærer glebaen direkte på en oransje til rødlig, gropet stilkspiss. Phallus granulosodenticulatus er en sjelden brasiliansk art som er mindre (opptil 9 cm høy), har en tannet hattekant og danner større sporer på 3,8–5 × 2–3 µm.",
+        "notes": "Soppen danner uregelmessige, buktede, flikete, vannaktig kjøttfulle sklerotier som er 1–10 mm tykke og opptil 30 mm lange; de tørker inn til en hard, hornaktig masse og blir mørkt rødbrune etter langvarig eksponering for luft. I motsetning til det brede, utbrettede nettformede sløret hos arter som Phallus indusiatus er et eventuelt hylle under hatten en tynn, skjør hinne som er synlig i gjennomskårne egg før strekningen."
+      },
+      "pl": {
+        "description": "Saprotroficzny sromotnik szeroko rozpowszechniony we wschodniej części Ameryki Północnej, od wschodniej Kanady na południe po Florydę i na zachód po Iowę i Ohio, sięgający na południe aż po Meksyk i Kostarykę. Owocnikuje pojedynczo lub w dużych grupach na rozkładających się szczątkach drewna, w ściółkowanych ogrodach, na trawnikach, pryzmach trocin i w próchnicy leśnej, rozprzestrzeniając zarodniki za pośrednictwem owadów zwabionych jego odrażającą wonią.",
+        "cap": "Zaczyna rozwój jako jajowate do niemal kulistego, białawe, różowawe, liliowe lub purpurowe jajo wysokości 3–6 cm i szerokości 2–4 cm, które pęka podczas wzrostu owocnika. W stanie dojrzałym szeroko stożkowaty do naparstkowatego kapelusz ma 1,5–4 cm szerokości i 3–5 cm wysokości, wolny dolny brzeg oraz otwarty kolisty otworek szczytowy otoczony bladym, białawym płonnym rąbkiem. W odróżnieniu od grubo jamkowatych gatunków pokrewnych powierzchnia pod glebą jest gładka do drobnoziarnistej lub lekko pomarszczonej, kremowa do matowo szarobrązowej, i niekiedy zachowuje strzępki purpuroworóżowej osłony. Pod brzegiem kapelusza zwisa czasem niczym krótki kołnierzyk cienka, delikatna biaława błoniasta osłona.",
+        "hymenium": "Zewnętrzną powierzchnię kapelusza pokrywa śluzowata, ciemno oliwkowozielona do ciemnobrązowej zarodnikonośna gleba wydzielająca ostrą woń padliny. Muchy i inne owady żywią się tym śluzem i roznoszą zarodniki, stopniowo odsłaniając gładki, blady kapelusz pod spodem.",
+        "stipe": "Walcowaty, pusty w środku, suchy i lekko zwężający się ku szczytowi, wysokości 10–17 cm (całe owocniki osiągają niekiedy 20 cm) i grubości 1,5–3,5 cm. Kremowobiała do bladożółtawej powierzchnia jest drobno gąbczasta i pokryta 1–2 drobnymi jamkami na milimetr. Nasadę otacza trwała, workowata, biaława, różowawa lub purpurowa pochwa wysokości 2–5 cm, przytwierdzona do podłoża białawymi do różowawych sznurowatymi ryzomorfami.",
+        "flesh": "Wewnątrz niedojrzałego jaja rozwijający się biały owocnik i ciemna gleba są otoczone grubą, brązowawą, półprzezroczystą galaretowatą warstwą. Dojrzała tkanka jest krucha, pusta i komórkowo-gąbczasta; świeżo odsłonięte ryzomorfy i grzybnia na powietrzu szybko przybierają niebieskopurpurową barwę, po czym bledną do białawej. Dojrzały owocnik ma silny, odrażający zapach, natomiast młode jajo cechuje się łagodnym smakiem i słabą wonią.",
+        "sporePrint": "Oliwkowozielony do ciemnobrązowego w śluzowatej glebie. Zarodniki mają wymiary 2,5–4,5 × 1–2 µm, są elipsoidalne do niemal walcowatych, gładkie, cienkościenne, w KOH hialinowe do żółtawych i pokryte cienką, przezroczystą, lepką warstwą.",
+        "habitat": "Saprotroficzny na rozkładającym się materiale drzewnym; owocnikuje pojedynczo lub gromadnie na zrębkach, pryzmach trocin, ściółkowanych rabatach, w parkach, na trawnikach, łąkach, terenach uprawnych i w lasach w pobliżu murszejącego drewna lub bezpośrednio na silnie rozłożonych kłodach i pniakach. Zwykle pojawia się od sierpnia do listopada, a w łagodniejszym klimacie może owocnikować również podczas ciepłych okresów zimowych.",
+        "uses": "Jadalny wyłącznie w stadium niedojrzałego jaja, gdy miąższ ma łagodny smak; dojrzałe owocniki są niejadalne ze względu na silną woń padliny.",
+        "confusion": "Sromotnik smrodliwy (Phallus impudicus) i sromotnik fiołkowy (Phallus hadriani) są podobne pod względem wielkości i kształtu, lecz oba mają pod glebą grubo siatkowany, głęboko jamkowaty kapelusz przypominający plaster miodu zamiast gładkiego do drobnoziarnistego; ponadto Phallus impudicus przeważa na zachód od rzeki Missisipi, podczas gdy Phallus hadriani jest rzadszy we wschodniej Ameryce Północnej. Itajahya galericulata różni się w przybliżeniu kulistym kapeluszem zbudowanym z zachodzących na siebie gąbczastych warstw tkanki, pomiędzy którymi znajduje się gleba. Satyrus rugulosus jest wyższy i smuklejszy, ma bladopomarańczowy zwężający się trzon, czarnooliwkowy gładki kapelusz i białą owalną pochwę. Mądziak psi (Mutinus caninus) oraz Mutinus ravenelii są znacznie mniejsze i nie mają wolnego dzwonkowatego kapelusza, wytwarzając glebę bezpośrednio na pomarańczowym do czerwonawym, jamkowatym szczycie trzonu. Phallus granulosodenticulatus to rzadki gatunek brazylijski, mniejszy (do 9 cm wysokości), o ząbkowanym brzegu kapelusza i większych zarodnikach mierzących 3,8–5 × 2–3 µm.",
+        "notes": "Grzyb tworzy nieregularne, poskręcane, klapowane, wodnisto-mięsiste sklerocja grubości 1–10 mm i długości do 30 mm, które po wyschnięciu twardnieją na rogowate i ciemnieją do ciemnoczerwonobrązowych po dłuższym kontakcie z powietrzem. W przeciwieństwie do szerokiego, rozpostartego siateczkowatego indusium gatunków takich jak Phallus indusiatus, ewentualna osłona pod kapeluszem jest jedynie cienką, delikatną błoną widoczną w przekrojonych jajach przed rozwinięciem owocnika."
+      },
+      "pt": {
+        "description": "Um fungo saprotrófico amplamente distribuído pelo leste da América do Norte, desde o leste do Canadá para sul até à Florida e para oeste até ao Iowa e ao Ohio, estendendo-se para sul até ao México e à Costa Rica. Frutifica isoladamente ou em grandes grupos sobre detritos lenhosos em decomposição, jardins com cobertura vegetal, relvados, montes de serradura e húmus florestal, dispersando os esporos através de insetos atraídos pelo seu odor fétido.",
+        "cap": "Começa como um ovo ovoide a subgloboso, esbranquiçado, rosado, lilás ou purpúreo, com 3–6 cm de altura e 2–4 cm de largura, que se rompe à medida que o corpo frutífero se expande. Na maturidade, o chapéu, largamente cónico a em forma de dedal, mede 1,5–4 cm de largura e 3–5 cm de altura, com margem inferior livre e um poro apical circular aberto rodeado por um lábio estéril esbranquiçado pálido. Ao contrário de espécies próximas grosseiramente alveoladas, a superfície sob a gleba é lisa a finamente granulosa ou ligeiramente enrugada, de cor creme a castanho-acinzentado baço, retendo ocasionalmente restos de véu rosa-purpúreo. Um véu membranoso esbranquiçado, fino e delicado, pende por vezes como um colarinho curto sob a margem do chapéu.",
+        "hymenium": "A superfície externa do chapéu é revestida por uma gleba esporífera viscosa, verde-azeitona escura a castanho-escura, que liberta um odor penetrante a carne podre. Moscas e outros insetos alimentam-se deste muco e dispersam os esporos, expondo gradualmente o chapéu liso e pálido por baixo.",
+        "stipe": "Cilíndrico, oco, seco e ligeiramente afilado em direção ao ápice, com 10–17 cm de altura (os corpos frutíferos inteiros atingem ocasionalmente 20 cm) e 1,5–3,5 cm de espessura. A superfície branco-creme a amarelada pálida é finamente esponjosa e crivada de 1–2 pequenas cavidades por milímetro. A base está envolvida por uma volva persistente em forma de saco, esbranquiçada, rosada ou purpúrea, com 2–5 cm de altura, ancorada ao substrato por rizomorfas em forma de cordão, esbranquiçadas a rosadas.",
+        "flesh": "No interior do ovo imaturo, o corpo frutífero branco em desenvolvimento e a gleba escura estão envolvidos por uma espessa camada gelatinosa acastanhada translúcida. O tecido maduro é frágil, oco e celular-esponjoso; as rizomorfas e o micélio recém-expostos ao ar tornam-se rapidamente azul-purpúreos antes de desbotarem para esbranquiçado. O corpo frutífero maduro tem um odor fétido intenso, ao passo que o ovo jovem apresenta sabor suave e cheiro ténue.",
+        "sporePrint": "Verde-azeitona a castanho-escuro na gleba viscosa. Os esporos medem 2,5–4,5 × 1–2 µm, são elipsoides a subcilíndricos, lisos, de parede fina, hialinos a amarelados em KOH e revestidos por uma fina camada transparente pegajosa.",
+        "habitat": "Saprotrófico sobre material lenhoso em decomposição, frutificando isoladamente ou de forma gregária em estilha de madeira, montes de serradura, canteiros com cobertura vegetal, parques, relvados, prados, áreas cultivadas e bosques próximo de madeira podre ou diretamente sobre troncos e cepos muito decompostos. Surge tipicamente de agosto a novembro, podendo também frutificar durante períodos invernais amenos em climas mais suaves.",
+        "uses": "Comestível apenas no estádio de ovo imaturo, quando a carne tem sabor suave; os corpos frutíferos maduros são incomestíveis devido ao seu forte odor a carne podre.",
+        "confusion": "Phallus impudicus e Phallus hadriani são semelhantes em tamanho e forma, mas ambos apresentam sob a gleba um chapéu grosseiramente reticulado e profundamente alveolado em favo de mel em vez de liso a finamente granuloso; além disso, Phallus impudicus predomina a oeste do Mississípi, enquanto Phallus hadriani é menos comum no leste da América do Norte. Itajahya galericulata difere por ter um chapéu aproximadamente esférico composto por camadas sobrepostas de tecido esponjoso com a gleba intercalada entre elas. Satyrus rugulosus é mais alto e esguio, com estipe afilado alaranjado-pálido, chapéu liso verde-azeitona enegrecido e volva branca oval. Mutinus caninus e Mutinus ravenelii são muito mais pequenos e não possuem um chapéu campanulado livre, apresentando a gleba diretamente no ápice alveolado do estipe, de cor alaranjada a avermelhada. Phallus granulosodenticulatus é uma espécie brasileira rara, mais pequena (até 9 cm de altura), com margem do chapéu dentada e esporos maiores de 3,8–5 × 2–3 µm.",
+        "notes": "O fungo forma esclerócios irregulares, convolutos, lobados e aquoso-carnudos, com 1–10 mm de espessura e até 30 mm de comprimento, que ao secar ficam duros e córneos e escurecem para castanho-avermelhado escuro após exposição prolongada ao ar. Ao contrário do indúsio reticulado largo e aberto de espécies como Phallus indusiatus, qualquer véu presente sob o chapéu é uma membrana fina e delicada visível em ovos seccionados antes da expansão."
+      },
+      "ro": {
+        "description": "O ciupercă saprotrofă larg răspândită în estul Americii de Nord, din estul Canadei spre sud până în Florida și spre vest până în Iowa și Ohio, extinzându-se spre sud până în Mexic și Costa Rica. Fructifică solitar sau în grupuri mari pe resturi lemnoase în descompunere, în grădini mulcite, pe peluze, pe grămezi de rumeguș și în humusul de pădure, dispersându-și sporii prin intermediul insectelor atrase de mirosul său neplăcut.",
+        "cap": "Începe ca un ou ovoid până la subglobulos, albicios, rozaliu, liliachiu sau purpuriu, înalt de 3–6 cm și lat de 2–4 cm, care se rupe pe măsură ce corpul de fructificație se alungește. La maturitate, pălăria larg conică până la în formă de degetar are 1,5–4 cm lățime și 3–5 cm înălțime, cu marginea inferioară liberă și un por apical circular deschis, mărginit de o buză sterilă palid albicioasă. Spre deosebire de speciile înrudite cu alveole grosiere, suprafața de sub glebă este netedă până la fin granulară sau ușor încrețită, crem până la brun-cenușiu mat, păstrând uneori resturi de văl roz-purpuriu. Un văl membranos albicios, subțire și delicat, atârnă uneori ca un guler scurt sub marginea pălăriei.",
+        "hymenium": "Suprafața exterioară a pălăriei este acoperită cu o glebă mucilaginoasă, verde-măsliniu închis până la brun închis, purtătoare de spori, care emană un miros pătrunzător de cadavru. Muștele și alte insecte se hrănesc cu acest mucilagiu și dispersează sporii, expunând treptat pălăria netedă și palidă de dedesubt.",
+        "stipe": "Cilindric, gol pe dinăuntru, uscat și ușor subțiat spre vârf, înalt de 10–17 cm (întregul corp de fructificație ajungând ocazional la 20 cm) și gros de 1,5–3,5 cm. Suprafața alb-crem până la gălbui-palid este fin spongioasă și prevăzută cu 1–2 cavități mici pe milimetru. Baza este învelită într-o volvă persistentă, saciformă, albicioasă, rozalie sau purpurie, înaltă de 2–5 cm, ancorată în substrat prin rizomorfe cordoniforme albicioase până la rozalii.",
+        "flesh": "În interiorul oului imatur, corpul de fructificație alb în curs de dezvoltare și gleba închisă la culoare sunt învelite într-un strat gelatinos gros, bruniu și translucid. Carnea matură este fragilă, goală și celular-spongioasă; rizomorfele și miceliile proaspăt expuse devin rapid albastru-purpurii la aer înainte de a se decolora spre albicios. Corpul de fructificație matur are un miros puternic și neplăcut, în timp ce oul tânăr are gust blând și miros slab.",
+        "sporePrint": "Verde-măsliniu până la brun închis în gleba mucilaginoasă. Sporii măsoară 2,5–4,5 × 1–2 µm, sunt elipsoidali până la subcilindrici, netezi, cu perete subțire, hialini până la gălbui în KOH și acoperiți de un strat subțire, transparent și lipicios.",
+        "habitat": "Saprotrofă pe material lemnos în descompunere, fructificând solitar sau gregar pe așchii de lemn, grămezi de rumeguș, straturi de flori mulcite, parcuri, peluze, pajiști, terenuri cultivate și păduri în apropierea lemnului putred sau direct pe trunchiuri și cioate bine putrezite. Apare de obicei din august până în noiembrie, iar în climatele mai blânde poate fructifica și în perioadele calde de iarnă.",
+        "uses": "Comestibilă numai în stadiul imatur de ou, când carnea are gust blând; corpurile de fructificație mature sunt necomestibile din cauza mirosului puternic de cadavru.",
+        "confusion": "Phallus impudicus și Phallus hadriani sunt asemănătoare ca mărime și formă, dar ambele au sub glebă o pălărie grosier reticulată, adânc alveolată, ca un fagure, și nu o pălărie netedă până la fin granulară; în plus, Phallus impudicus predomină la vest de Mississippi, în timp ce Phallus hadriani este mai puțin comună în estul Americii de Nord. Itajahya galericulata diferă prin pălăria aproximativ sferică, alcătuită din straturi suprapuse de țesut spongios cu gleba intercalată între ele. Satyrus rugulosus este mai înaltă și mai subțire, cu picior portocaliu-palid care se subțiază, pălărie netedă măsliniu-negricioasă și volvă albă ovală. Mutinus caninus și Mutinus ravenelii sunt mult mai mici și nu au pălărie liberă în formă de clopot, purtând gleba direct pe vârful alveolar portocaliu până la roșiatic al piciorului. Phallus granulosodenticulatus este o specie rară din Brazilia, mai mică (până la 9 cm înălțime), cu marginea pălăriei dințată și spori mai mari, de 3,8–5 × 2–3 µm.",
+        "notes": "Ciuperca formează scleroți neregulați, încrețiți, lobați, apos-cărnoși, groși de 1–10 mm și lungi de până la 30 mm, care la uscare devin tari și cornoși, iar după o expunere prelungită la aer capătă o nuanță brun-roșcat închis. Spre deosebire de induziul larg, evazat și reticulat al unor specii precum Phallus indusiatus, orice văl prezent sub pălărie este o membrană subțire și delicată, vizibilă în ouăle secționate înainte de alungire."
+      },
+      "ru": {
+        "description": "Сапротрофный гастероидный гриб, широко распространённый на востоке Северной Америки — от восточной Канады на юг до Флориды и на запад до Айовы и Огайо, а далее на юг до Мексики и Коста-Рики. Плодоносит одиночно или большими группами на гниющих древесных остатках, замульчированных грядках, газонах, кучах опилок и лесном гумусе, распространяя споры с помощью насекомых, привлекаемых его резким зловонным запахом.",
+        "cap": "Развитие начинается с яйцевидного или почти шаровидного беловатого, розоватого, лилового или пурпурного яйца высотой 3–6 см и шириной 2–4 см, которое разрывается по мере роста плодового тела. У зрелых экземпляров ширококоническая или напёрстковидная шляпка имеет ширину 1,5–4 см и высоту 3–5 см, свободный нижний край и открытую округлую вершинную пору, окаймлённую бледным беловатым стерильным валиком. В отличие от грубоячеистых родственных видов, поверхность под глебой гладкая до мелкозернистой или слегка морщинистой, кремовая до тускло-серо-коричневой, и иногда сохраняет обрывки пурпурно-розового покрывала. Под краем шляпки иногда свисает тонкое нежное беловатое плёнчатое покрывало в виде короткого воротничка.",
+        "hymenium": "Наружная поверхность шляпки покрыта слизистой, тёмно-оливково-зелёной до тёмно-коричневой спороносной глебой, издающей резкий падальный запах. Мухи и другие насекомые поедают эту слизь и разносят споры, постепенно обнажая гладкую бледную шляпку под ней.",
+        "stipe": "Ножка цилиндрическая, полая, сухая, слегка сужающаяся к вершине, высотой 10–17 см (всё плодовое тело иногда достигает 20 см) и толщиной 1,5–3,5 см. Кремово-белая до бледно-желтоватой поверхность мелкогубчатая, с 1–2 мелкими ячейками на миллиметр. Основание заключено в сохраняющуюся мешковидную беловатую, розоватую или пурпурную вольву высотой 2–5 см, прикреплённую к субстрату беловатыми или розоватыми шнуровидными ризоморфами.",
+        "flesh": "Внутри незрелого яйца развивающееся белое плодовое тело и тёмная глеба окружены толстым буроватым полупрозрачным студенистым слоем. Мякоть зрелого гриба хрупкая, полая и ячеисто-губчатая; свежеобнажённые ризоморфы и мицелий на воздухе быстро окрашиваются в синевато-пурпурный цвет, а затем выцветают до беловатого. Зрелое плодовое тело обладает сильным зловонным запахом, тогда как молодое яйцо имеет мягкий вкус и слабый запах.",
+        "sporePrint": "В слизистой глебе оливково-зелёный до тёмно-коричневого. Споры размером 2,5–4,5 × 1–2 мкм, эллипсоидные до почти цилиндрических, гладкие, тонкостенные, гиалиновые до желтоватых в KOH и покрыты тонким прозрачным клейким слоем.",
+        "habitat": "Сапротроф на разлагающемся древесном субстрате; плодоносит одиночно или группами на древесной щепе, кучах опилок, замульчированных клумбах, в парках, на газонах, лугах, возделываемых участках и в лесах возле гниющей древесины или непосредственно на сильно сгнивших брёвнах и пнях. Обычно появляется с августа по ноябрь, а в более мягком климате может плодоносить и во время тёплых зимних оттепелей.",
+        "uses": "Съедобен только на стадии незрелого яйца, когда мякоть обладает мягким вкусом; зрелые плодовые тела несъедобны из-за сильного падального запаха.",
+        "confusion": "Phallus impudicus и Phallus hadriani сходны по размерам и форме, однако оба вида имеют под глебой грубосетчатую, глубокоячеистую шляпку, а не гладкую до мелкозернистой; кроме того, Phallus impudicus преобладает к западу от Миссисипи, а Phallus hadriani реже встречается на востоке Северной Америки. Itajahya galericulata отличается примерно шаровидной шляпкой, состоящей из перекрывающихся слоёв губчатой ткани с прослойками глебы между ними. Satyrus rugulosus выше и тоньше, с бледно-оранжевой сужающейся ножкой, чёрно-оливковой гладкой шляпкой и белой овальной вольвой. Mutinus caninus и Mutinus ravenelii значительно мельче и лишены свободной колокольчатой шляпки, неся глебу непосредственно на оранжевой до красноватой ячеистой вершине ножки. Phallus granulosodenticulatus — редкий бразильский вид меньших размеров (высотой до 9 см), отличающийся зубчатым краем шляпки и более крупными спорами размером 3,8–5 × 2–3 мкм.",
+        "notes": "Гриб образует неправильные, извилистые, лопастные водянисто-мясистые склероции толщиной 1–10 мм и длиной до 30 мм, которые при высыхании становятся твёрдыми и роговидными, а после длительного пребывания на воздухе темнеют до тёмно-красно-коричневых. В отличие от широкого расклешённого сетчатого индузия у таких видов, как Phallus indusiatus, любое покрывало под шляпкой представляет собой тонкую нежную плёнку, заметную на разрезе яйца ещё до раскрытия плодового тела."
+      },
+      "sk": {
+        "description": "Saprotrofná hadovka široko rozšírená vo východnej časti Severnej Ameriky, od východnej Kanady na juh po Floridu a na západ po Iowu a Ohio, s presahom na juh až do Mexika a Kostariky. Plodnice rastú jednotlivo alebo vo veľkých skupinách na tlejúcich drevených zvyškoch, v mulčovaných záhradách, na trávnikoch, hromadách pilín a v lesnom humuse; výtrusy šíri prostredníctvom hmyzu prilákaného jej prenikavým zápachom.",
+        "cap": "Vyvíja sa z vajcovitého až takmer guľovitého belavého, ružovkastého, fialkastého alebo purpurového vajíčka vysokého 3–6 cm a širokého 2–4 cm, ktoré sa pri rozvíjaní plodnice roztrhne. V dospelosti je klobúk široko kužeľovitý až náprstkovitý, široký 1,5–4 cm a vysoký 3–5 cm, s voľným spodným okrajom a otvoreným kruhovým vrcholovým otvorom lemovaným bledým belavým sterilným okrajom. Na rozdiel od hrubo jamkovitých príbuzných druhov je povrch pod glébou hladký až jemne zrnitý alebo mierne vráskavý, krémový až matne sivohnedý, a občas si zachováva zvyšky purpurovoružového véla. Pod okrajom klobúka niekedy visí ako krátky golierik tenká, jemná belavá blanitá plachtička.",
+        "hymenium": "Vonkajší povrch klobúka pokrýva slizká, tmavo olivovozelená až tmavohnedá výtrusorodá gléba, ktorá šíri prenikavý zdochlinový zápach. Muchy a ďalší hmyz sa živia týmto slizom a roznášajú výtrusy, čím postupne odhaľujú hladký bledý klobúk pod ním.",
+        "stipe": "Valcovitý, dutý, suchý a smerom k vrcholu mierne zúžený, vysoký 10–17 cm (celé plodnice občas dosahujú 20 cm) a hrubý 1,5–3,5 cm. Krémovobiely až bledožltkastý povrch je jemne špongiovitý a posiaty 1–2 drobnými komôrkami na milimeter. Bázu obklopuje trváca vakovitá belavá, ružovkastá alebo purpurová pošva vysoká 2–5 cm, prichytená k substrátu belavými až ružovkastými povrazcovitými rizomorfami.",
+        "flesh": "V nezrelom vajíčku sú vyvíjajúca sa biela plodnica a tmavá gléba obalené hrubou, hnedastou priesvitnou rôsolovitou vrstvou. Dospelé pletivo je krehké, duté a bunkovito-špongiovité; čerstvo obnažené rizomorfy a podhubie na vzduchu rýchlo modropurpurovejú a neskôr blednú do belava. Dospelá plodnica má silný odporný zápach, kým mladé vajíčko má miernu chuť a slabú vôňu.",
+        "sporePrint": "Olivovozelený až tmavohnedý v slizkej glébe. Výtrusy majú rozmery 2,5–4,5 × 1–2 µm, sú elipsoidné až takmer valcovité, hladké, tenkostenné, v KOH hyalínne až žltkasté a pokryté tenkou priehľadnou lepkavou vrstvou.",
+        "habitat": "Saprotrofná huba na tlejúcom drevenom materiáli; plodnice rastú jednotlivo alebo v skupinách na drevnej štiepke, hromadách pilín, mulčovaných záhonoch, v parkoch, na trávnikoch, lúkach, obrábaných plochách a v lesoch v blízkosti hnijúceho dreva alebo priamo na silne rozložených kmeňoch a pňoch. Zvyčajne sa objavuje od augusta do novembra, v miernejšom podnebí môže rásť aj počas teplých zimných období.",
+        "uses": "Jedlá iba v nezrelom štádiu vajíčka, keď má dužina miernu chuť; dospelé plodnice sú nepožívateľné pre svoj silný zdochlinový zápach.",
+        "confusion": "Hadovka smradľavá (Phallus impudicus) a Phallus hadriani sú podobné veľkosťou aj tvarom, no obe majú pod glébou hrubo sieťovaný, hlboko jamkovitý klobúk pripomínajúci včelí plást namiesto hladkého až jemne zrnitého klobúka; Phallus impudicus navyše prevláda západne od rieky Mississippi, kým Phallus hadriani je vo východnej časti Severnej Ameriky menej bežná. Itajahya galericulata sa líši približne guľovitým klobúkom zloženým z prekrývajúcich sa špongiovitých vrstiev pletiva s glébou vloženou medzi nimi. Satyrus rugulosus je vyšší a štíhlejší, má bledooranžový zužujúci sa hlúbik, čiernoolivový hladký klobúk a bielu oválnu pošvu. Psovka obyčajná (Mutinus caninus) a Mutinus ravenelii sú podstatne menšie a nemajú voľný zvoncovitý klobúk, pričom gléba pokrýva priamo oranžový až červenkastý jamkovitý vrchol hlúbika. Phallus granulosodenticulatus je zriedkavý brazílsky druh, ktorý je menší (vysoký do 9 cm), má zúbkatý okraj klobúka a tvorí väčšie výtrusy s rozmermi 3,8–5 × 2–3 µm.",
+        "notes": "Huba vytvára nepravidelné, pokrútené, laločnaté vodnato-mäsité skleróciá hrubé 1–10 mm a dlhé do 30 mm, ktoré po vysušení stvrdnú na rohovinovú konzistenciu a po dlhšom vystavení vzduchu stmavnú do tmavo červenohneda. Na rozdiel od širokého, rozprestretého sieťovitého indúzia druhov ako Phallus indusiatus býva prípadné vélum pod klobúkom len tenkou, jemnou blanou viditeľnou v rozrezaných vajíčkach pred rozvinutím plodnice."
+      },
+      "sl": {
+        "description": "Saprotrofna gasteroidna gliva, široko razširjena po vzhodni Severni Ameriki, od vzhodne Kanade proti jugu do Floride in proti zahodu do Iowe in Ohia, sega pa tudi proti jugu do Mehike in Kostarike. Raste posamično ali v velikih skupinah na trohnečih lesnih ostankih, zastiranih vrtovih, tratah, kupih žagovine in gozdnem humusu ter širi trose s pomočjo žuželk, ki jih privablja njen neprijeten vonj.",
+        "cap": "Razvoj se začne kot jajčasto do skoraj kroglasto belkasto, rožnato, lila ali škrlatno jajce, visoko 3–6 cm in široko 2–4 cm, ki poči, ko se trosnjak razširi. V zrelosti je široko stožčasti do naprstnikasti klobuk širok 1,5–4 cm in visok 3–5 cm, s prostim spodnjim robom in odprto okroglo temensko poro, obrobljeno z bledim belkastim sterilnim robom. Za razliko od grobo jamičastih sorodnikov je površina pod glebo gladka do drobno zrnata ali rahlo nagubana, kremasta do motno sivorjava, in občasno ohrani krpice škrlatnorožnate ovojnice. Pod robom klobuka včasih kot kratek ovratnik visi tanka, nežna belkasta opnasta ovojnica.",
+        "hymenium": "Zunanja površina klobuka je prekrita s sluzasto, temno olivnozeleno do temnorjavo trosno glebo, ki oddaja oster vonj po mrhovini. Muhe in druge žuželke se hranijo s sluzjo in raznašajo trose ter postopoma razgaljajo gladek bled klobuk pod njo.",
+        "stipe": "Bet je valjast, votel, suh in rahlo zožen proti vrhu, visok 10–17 cm (celi trosnjaki občasno dosežejo 20 cm) ter debel 1,5–3,5 cm. Kremnobela do bledorumena površina je drobno gobasta in posejana z 1–2 drobnima jamicama na milimeter. Njegovo dnišče je obdano s trajno, vrečasto belkasto, rožnato ali škrlatno volvo, visoko 2–5 cm, ki je na podlago pritrjena z belkastimi do rožnatimi vrvčastimi rizomorfami.",
+        "flesh": "Znotraj nezrelega jajca sta razvijajoči se beli trosnjak in temna gleba obdana z debelo, rjavkasto prosojno želatinasto plastjo. Zrelo meso je krhko, votlo in celično-gobasto; sveže razgaljene rizomorfe in micelij na zraku hitro pomodrijo v modrikastoškrlatno barvo, nato pa zbledijo v belkasto. Zrel trosnjak ima močan neprijeten vonj, medtem ko ima mlado jajce blag okus in šibak vonj.",
+        "sporePrint": "Olivnozelen do temnorjav v sluzasti glebi. Trosi merijo 2,5–4,5 × 1–2 µm, so elipsoidni do skoraj valjasti, gladki, tankostenski, hialini do rumenkasti v KOH ter prevlečeni s tanko prozorno lepljivo plastjo.",
+        "habitat": "Saprotrof na trohnečem lesnem materialu; raste posamično ali v skupinah na lesnih sekancih, kupih žagovine, zastiranih cvetličnih gredah, v parkih, na tratah, travnikih, obdelanih površinah in v gozdovih blizu trohnečega lesa ali neposredno na močno strohnelih deblih in štorih. Običajno se pojavlja od avgusta do novembra, v milejšem podnebju pa lahko obrodi tudi med toplimi zimskimi obdobji.",
+        "uses": "Užitna je le v stadiju nezrelega jajca, ko je meso blagega okusa; zreli trosnjaki zaradi močnega vonja po mrhovini niso užitni.",
+        "confusion": "Phallus impudicus in Phallus hadriani sta podobna po velikosti in obliki, vendar imata oba pod glebo grobo mrežast, globoko jamičast satast klobuk namesto gladkega do drobno zrnatega; Phallus impudicus poleg tega prevladuje zahodno od Misisipija, medtem ko je Phallus hadriani redkejši v vzhodni Severni Ameriki. Itajahya galericulata se razlikuje po približno kroglastem klobuku, sestavljenem iz prekrivajočih se plasti gobastega tkiva z glebo vmes. Satyrus rugulosus je višji in tanjši, z bledo oranžnim zožujočim se betom, črnkastoolivnim gladkim klobukom in belo ovalno volvo. Mutinus caninus in Mutinus ravenelii sta veliko manjša in nimata prostega zvončastega klobuka, saj nosita glebo neposredno na oranžnem do rdečkastem jamičastem vrhu beta. Phallus granulosodenticulatus je redka brazilska vrsta, ki je manjša (visoka do 9 cm), ima nazobčan rob klobuka in tvori večje trose, velike 3,8–5 × 2–3 µm.",
+        "notes": "Gliva tvori nepravilne, zavite, krpaste vodenasto-mesnate sklerocije, debele 1–10 mm in dolge do 30 mm, ki se pri sušenju strdijo v roževinasto snov in po daljši izpostavljenosti zraku potemnijo v temno rdečerjavo barvo. Za razliko od širokega, razprtega mrežastega indusija pri vrstah, kot je Phallus indusiatus, je morebitna ovojnica pod klobukom tanka, nežna opna, vidna v prerezanih jajcih pred razširitvijo."
+      },
+      "sr": {
+        "description": "Сапротрофна гастероидна гљива широко распрострањена широм источне Северне Америке, од источне Канаде на југ до Флориде и на запад до Ајове и Охаја, а допире и на југ до Мексика и Костарике. Плодоноси појединачно или у великим групама на трулим дрвним остацима, малчираним вртовима, травњацима, гомилама пиљевине и шумском хумусу, ширећи споре помоћу инсеката које привлачи њен непријатан мирис.",
+        "cap": "Развој почиње као јајолико до готово лоптасто беличасто, ружичасто, љубичасто или пурпурно јаје високо 3–6 cm и широко 2–4 cm, које пуца како се плодно тело шири. У зрелости је широко купасти до напрсткасти шешир широк 1,5–4 cm и висок 3–5 cm, са слободном доњом ивицом и отвореном округлом вршном пором оивиченом бледим беличастим стерилним рубом. За разлику од сродника са грубим јамицама, површина испод глебе је глатка до фино зрнаста или благо наборана, крем до мутно сивосмеђа, и повремено задржава крпице пурпурноружичастог овоја. Испод ивице шешира понекад попут кратке крагне виси танак, нежан беличасти опнасти овој.",
+        "hymenium": "Спољашња површина шешира прекривена је слузавом, тамно маслинастозеленом до тамносмеђом спороносном глебом која шири оштар мирис на стрвину. Муве и други инсекти хране се слузи и разносе споре, постепено огољујући гладак бледи шешир испод ње.",
+        "stipe": "Дршка је ваљкаста, шупља, сува и благо сужена према врху, висока 10–17 cm (цела плодна тела повремено достижу 20 cm) и дебела 1,5–3,5 cm. Крембела до бледожућкаста површина је фино сунђераста и испресецана са 1–2 ситне јамице по милиметру. Основа јој је обавијена трајном, врећастом беличастом, ружичастом или пурпурном волвом високом 2–5 cm, причвршћеном за подлогу беличастим до ружичастим врпчастим ризоморфама.",
+        "flesh": "Унутар незрелог јајета бело плодно тело у развоју и тамна глеба обавијени су дебелим, смећкастим провидним желатинозним слојем. Зрело месо је крто, шупље и ћелијско-сунђерасто; свеже огољене ризоморфе и мицелијум на ваздуху брзо попримају плавичастопурпурну боју пре него што избледе у беличасту. Зрело плодно тело има јак непријатан мирис, док младо јаје има благ укус и слаб мирис.",
+        "sporePrint": "Маслинастозелен до тамносмеђ у слузавој глеби. Споре су величине 2,5–4,5 × 1–2 µm, елипсоидне до готово ваљкасте, глатке, танких зидова, хијалине до жућкасте у KOH и прекривене танким провидним лепљивим слојем.",
+        "habitat": "Сапротроф на трулом дрвном материјалу; плодоноси појединачно или у групама на дрвној сечки, гомилама пиљевине, малчираним цветним лејама, у парковима, на травњацима, ливадама, обрађиваним површинама и у шумама близу трулог дрвета или директно на добро иструлелим стаблима и пањевима. Обично се појављује од августа до новембра, а у блажим климама може плодоносити и током топлих зимских периода.",
+        "uses": "Јестива је само у стадијуму незрелог јајета, када месо има благ укус; зрела плодна тела нису погодна за исхрану због јаког мириса на стрвину.",
+        "confusion": "Phallus impudicus и Phallus hadriani слични су по величини и облику, али обе врсте испод глебе имају грубо мрежаст шешир са дубоким саћастим јамицама уместо глатког до фино зрнастог шешира; Phallus impudicus уз то преовлађује западно од Мисисипија, док је Phallus hadriani ређи у источној Северној Америци. Itajahya galericulata разликује се по приближно лоптастом шеширу састављеном од преклапајућих слојева сунђерастог ткива са глебом између њих. Satyrus rugulosus је виши и тањи, са бледонаранџастом дршком која се сужава, црнкастомаслинастим глатким шеширом и белом овалном волвом. Mutinus caninus и Mutinus ravenelii знатно су ситнији и немају слободан звонолики шешир, већ глебу носе директно на наранџастом до црвенкастом јамичастом врху дршке. Phallus granulosodenticulatus је ретка бразилска врста мањих димензија (висока до 9 cm), са назубљеном ивицом шешира и крупнијим спорама величине 3,8–5 × 2–3 µm.",
+        "notes": "Гљива образује неправилне, вијугаве, режњевите воденасто-меснате склероције дебљине 1–10 mm и дужине до 30 mm које при сушењу постају тврде и рожнате, а након дужег излагања ваздуху тамне до тамно црвенкастосмеђе боје. За разлику од широког, раширеног мрежастог индузијума код врста попут Phallus indusiatus, евентуални овој испод шешира представља танку, нежну опну видљиву у пререзаним јајима пре ширења плодног тела."
+      },
+      "sv": {
+        "description": "En saprotrof stinksvamp som är vitt spridd i östra Nordamerika, från östra Kanada söderut till Florida och västerut till Iowa och Ohio, samt vidare söderut till Mexiko och Costa Rica. Den bildar fruktkroppar enstaka eller i stora grupper på murknande vedrester, i täckbarkade rabatter, på gräsmattor, i sågspånshögar och i skogsmarkens humus, och sprider sina sporer med hjälp av insekter som lockas av den obehagliga lukten.",
+        "cap": "Börjar som ett äggformat till nästan klotrunt vitaktigt, rosa, lila eller purpurfärgat häxägg, 3–6 cm högt och 2–4 cm brett, som spricker upp när fruktkroppen sträcker sig. Som mogen är den brett kägelformade till fingerborgsformade hatten 1,5–4 cm bred och 3–5 cm hög, med fri nedre kant och en öppen, cirkelrund mynning i toppen omgiven av en blekt vitaktig steril läpp. Till skillnad från grovt gropiga släktingar är ytan under gleban slät till fint kornig eller svagt rynkig, gräddfärgad till matt gråbrun, och har ibland kvar fläckar av purpurrosa hylle. Ett tunt, skört vitaktigt hinnartat hylle hänger ibland som en kort krage under hattkanten.",
+        "hymenium": "Hattens utsida täcks av en slemmig, mörkt olivgrön till mörkbrun sporbärande gleba som avger en skarp, asliknande lukt. Flugor och andra insekter äter av slemmet och sprider sporerna, varvid den släta, bleka hatten under gradvis blottläggs.",
+        "stipe": "Cylindrisk, ihålig, torr och svagt avsmalnande mot toppen, 10–17 cm hög (hela fruktkroppar når ibland 20 cm) och 1,5–3,5 cm tjock. Den gräddvita till blekt gulaktiga ytan är fint svampig och försedd med 1–2 små håligheter per millimeter. Basen omsluts av en kvarsittande, säckformad vitaktig, rosa eller purpurfärgad strumpa, 2–5 cm hög, som är förankrad i substratet med vitaktiga till rosa strängformade rhizomorfer.",
+        "flesh": "Inne i det omogna ägget omges den växande vita fruktkroppen och den mörka gleban av ett tjockt, brunaktigt genomskinligt geléartat skikt. Den mogna vävnaden är skör, ihålig och celligt svampig; nyligen blottlagda rhizomorfer och mycelier skiftar snabbt i blålila i luft innan de bleknar till vitaktigt. Den mogna fruktkroppen har en stark, obehaglig lukt, medan det unga ägget har mild smak och svag lukt.",
+        "sporePrint": "Olivgrönt till mörkbrunt i den slemmiga gleban. Sporerna är 2,5–4,5 × 1–2 µm, ellipsoida till nästan cylindriska, släta, tunnväggiga, hyalina till gulaktiga i KOH och omgivna av ett tunt, genomskinligt klibbigt skikt.",
+        "habitat": "Saprotrof på murknande vedmaterial och bildar fruktkroppar enstaka eller i grupper i träflis, sågspånshögar, täckbarkade rabatter, parker, gräsmattor, ängar, odlade marker och skogar nära ruttnande ved eller direkt på kraftigt murknade lågor och stubbar. Den uppträder vanligen från augusti till november och kan i mildare klimat även bilda fruktkroppar under milda vinterperioder.",
+        "uses": "Ätlig endast i det omogna äggstadiet, då köttet har en mild smak; mogna fruktkroppar är oätliga på grund av den starka aslukten.",
+        "confusion": "Phallus impudicus och Phallus hadriani liknar till storlek och form, men båda har en grovt nätådrig, djupt gropig vaxkakeliknande hatt under gleban i stället för en slät till fint kornig hatt; Phallus impudicus dominerar dessutom väster om Mississippi, medan Phallus hadriani är mindre vanlig i östra Nordamerika. Itajahya galericulata skiljer sig genom en ungefär klotrund hatt uppbyggd av överlappande skikt av svampig vävnad med gleba inkilad emellan. Satyrus rugulosus är högre och smalare med en blekt orange avsmalnande fot, en svartaktigt olivgrön slät hatt och en vit oval strumpa. Mutinus caninus och Mutinus ravenelii är mycket mindre och saknar fri klockformad hatt, eftersom de bär gleban direkt på en orange till rödaktig, gropig fotspets. Phallus granulosodenticulatus är en sällsynt brasiliansk art som är mindre (upp till 9 cm hög), har en tandad hattkant och bildar större sporer på 3,8–5 × 2–3 µm.",
+        "notes": "Svampen bildar oregelbundna, vindlande, flikiga vattnigt köttiga sklerotier, 1–10 mm tjocka och upp till 30 mm långa, som torkar till en hård, hornartad konsistens och blir mörkt rödbruna efter långvarig exponering för luft. Till skillnad från den vida, utbredda nätformade slöjan hos arter som Phallus indusiatus är ett eventuellt hylle under hatten en tunn, skör hinna som syns i genomskurna ägg före sträckningen."
+      },
+      "tr": {
+        "description": "Doğu Kuzey Amerika boyunca, doğu Kanada'dan güneyde Florida'ya ve batıda Iowa ile Ohio'ya, güneyde ise Meksika ve Kosta Rika'ya kadar yaygın olarak bulunan saprotrof bir gasteroid mantardır. Çürüyen odun kalıntıları, malçlanmış bahçeler, çimenlikler, talaş yığınları ve orman humusu üzerinde tek tek veya büyük gruplar hâlinde meyve verir; keskin ve pis kokusuyla çektiği böcekler aracılığıyla sporlarını yayar.",
+        "cap": "Gelişimine 3–6 cm yüksekliğinde ve 2–4 cm genişliğinde, yumurtamsı ila neredeyse küresel, beyazımsı, pembemsi, leylak veya morumsu bir yumurta olarak başlar ve meyve gövdesi büyüdükçe bu yumurta yırtılır. Olgunlukta geniş konik ila yüksüksü şapka 1,5–4 cm genişliğinde ve 3–5 cm yüksekliğindedir; alt kenarı serbesttir ve tepesinde soluk beyazımsı kısır bir dudakla çevrili açık, dairesel bir tepe deliği bulunur. Kaba çukurlu akrabalarının aksine, glebanın altındaki yüzey düz ila ince tanecikli veya hafif kırışıktır, krem ila mat grimsi kahverengidir ve bazen morumsu pembe örtü kalıntıları taşır. Şapka kenarının altında bazen kısa bir yaka gibi sarkan ince, narin, beyazımsı zarsı bir örtü bulunur.",
+        "hymenium": "Şapkanın dış yüzeyi, keskin bir leş kokusu yayan sümüksü, koyu zeytin yeşili ila koyu kahverengi spor taşıyıcı gleba ile kaplıdır. Sinekler ve diğer böcekler bu sümüksü tabakayla beslenerek sporları dağıtır ve alttaki düz, soluk şapkayı giderek açığa çıkarır.",
+        "stipe": "Sap silindirik, içi boş, kuru ve tepeye doğru hafifçe incelen yapıdadır; 10–17 cm yüksekliğinde (tüm meyve gövdeleri bazen 20 cm'ye ulaşır) ve 1,5–3,5 cm kalınlığındadır. Krem beyazı ila soluk sarımsı yüzeyi ince süngerimsidir ve milimetre başına 1–2 küçük çukurcuk içerir. Tabanı, beyazımsı ila pembemsi kordon benzeri rizomorflarla substrata tutunan, 2–5 cm yüksekliğinde kalıcı, kese biçimli beyazımsı, pembemsi veya morumsu bir volva ile sarılıdır.",
+        "flesh": "Olgunlaşmamış yumurtanın içinde gelişen beyaz meyve gövdesi ve koyu gleba, kalın, kahverengimsi yarı saydam jelatinimsi bir tabakayla çevrilidir. Olgun etli kısım kırılgan, içi boş ve hücresel-süngerimsidir; yeni açığa çıkan rizomorflar ve miselyum havayla temas ettiğinde hızla mavimsi mora döner, ardından beyazımsıya solar. Olgun meyve gövdesi güçlü ve pis bir kokuya sahipken genç yumurta hafif bir tada ve zayıf bir kokuya sahiptir.",
+        "sporePrint": "Sümüksü glebada zeytin yeşili ila koyu kahverengidir. Sporlar 2,5–4,5 × 1–2 µm boyutlarında, elipsoidal ila neredeyse silindirik, düz, ince duvarlı, KOH içinde saydam (hiyalin) ila sarımsı olup ince, şeffaf ve yapışkan bir tabakayla kaplıdır.",
+        "habitat": "Çürüyen odunsu materyal üzerinde saprotroftur; odun yongaları, talaş yığınları, malçlanmış çiçek tarhları, parklar, çimenlikler, çayırlar, ekili alanlar ve ormanlarda çürüyen odunların yakınında ya da doğrudan iyice çürümüş kütük ve tomruklar üzerinde tek tek veya toplu hâlde meyve verir. Genellikle Ağustos'tan Kasım'a kadar görülür; daha ılıman iklimlerde ılık kış dönemlerinde de meyve verebilir.",
+        "uses": "Yalnızca etli kısmının hafif tatlı olduğu olgunlaşmamış yumurta evresinde yenilebilir; olgun meyve gövdeleri güçlü leş kokuları nedeniyle yenmeye uygun değildir.",
+        "confusion": "Phallus impudicus ve Phallus hadriani boyut ve biçim bakımından benzerdir, ancak her ikisi de glebanın altında düz ila ince tanecikli bir şapka yerine kaba ağsı, derin petek çukurlu bir şapkaya sahiptir; ayrıca Phallus impudicus Mississippi'nin batısında baskındır, Phallus hadriani ise doğu Kuzey Amerika'da daha nadirdir. Itajahya galericulata, aralarına gleba sıkışmış üst üste binen süngerimsi doku katmanlarından oluşan kabaca küresel şapkasıyla ayrılır. Satyrus rugulosus daha uzun ve ince olup soluk turuncu incelen bir sapa, siyahımsı zeytin rengi düz bir şapkaya ve beyaz oval bir volvaya sahiptir. Mutinus caninus ve Mutinus ravenelii çok daha küçüktür ve serbest çansı bir şapkadan yoksundur; glebalarını doğrudan turuncu ila kırmızımsı çukurlu sap tepesinde taşırlar. Phallus granulosodenticulatus daha küçük (9 cm'ye kadar), dişli şapka kenarlı ve 3,8–5 × 2–3 µm ölçülerinde daha büyük sporlar üreten nadir bir Brezilya türüdür.",
+        "notes": "Mantar, 1–10 mm kalınlığında ve 30 mm'ye kadar uzunlukta, düzensiz, kıvrımlı, loplu, sulu-etli sklerotlar oluşturur; bunlar kuruduğunda sert ve boynuzsu bir hâl alır ve uzun süre havaya maruz kaldığında koyu kırmızımsı kahverengiye döner. Phallus indusiatus gibi türlerin geniş, dışa açılan ağsı indusiumunun aksine, şapkanın altında bulunabilen herhangi bir örtü, açılmadan önce kesilmiş yumurtalarda görülebilen ince, narin bir zardan ibarettir."
+      },
+      "uk": {
+        "description": "Сапротрофний гастероїдний гриб, широко поширений на сході Північної Америки — від східної Канади на південь до Флориди і на захід до Айови та Огайо, а далі на південь до Мексики й Коста-Рики. Плодоносить поодинці або великими групами на гниючих деревних рештках, замульчованих грядках, газонах, купах тирси та лісовому гумусі, поширюючи спори за допомогою комах, яких приваблює його різкий смердючий запах.",
+        "cap": "Розвиток починається з яйцеподібного або майже кулястого білуватого, рожевуватого, лілового чи пурпурного яйця заввишки 3–6 см і завширшки 2–4 см, яке розривається в міру розростання плодового тіла. У зрілих екземплярів ширококонічна або наперсткоподібна шапинка має ширину 1,5–4 см і висоту 3–5 см, вільний нижній край і відкриту округлу верхівкову пору, облямовану блідим білуватим стерильним валиком. На відміну від грубокомірчастих споріднених видів, поверхня під глебою гладенька до дрібнозернистої або злегка зморшкуватої, кремова до тьмяно-сіро-коричневої, і подекуди зберігає клапті пурпурно-рожевого покривала. Під краєм шапинки іноді звисає тонке ніжне білувате плівчасте покривало у вигляді короткого комірця.",
+        "hymenium": "Зовнішня поверхня шапинки вкрита слизовою, темно-оливково-зеленою до темно-коричневої спороносною глебою, що видає різкий падальний запах. Мухи та інші комахи живляться цим слизом і розносять спори, поступово оголюючи гладеньку бліду шапинку під ним.",
+        "stipe": "Ніжка циліндрична, порожниста, суха, злегка звужена до верхівки, заввишки 10–17 см (усе плодове тіло подекуди сягає 20 см) і завтовшки 1,5–3,5 см. Кремово-біла до блідо-жовтуватої поверхня дрібногубчаста, з 1–2 дрібними комірками на міліметр. Основа міститься в стійкій мішкоподібній білуватій, рожевуватій або пурпурній вольві заввишки 2–5 см, прикріпленій до субстрату білуватими або рожевуватими шнуроподібними ризоморфами.",
+        "flesh": "Усередині незрілого яйця молоде біле плодове тіло й темна глеба оточені товстим буруватим напівпрозорим драглистим шаром. М'якуш зрілого гриба крихкий, порожнистий і комірчасто-губчастий; свіжооголені ризоморфи та міцелій на повітрі швидко набувають синювато-пурпурного забарвлення, після чого вицвітають до білуватого. Зріле плодове тіло має сильний смердючий запах, тоді як молоде яйце вирізняється м'яким смаком і слабким запахом.",
+        "sporePrint": "У слизовій глебі оливково-зелений до темно-коричневого. Спори розміром 2,5–4,5 × 1–2 мкм, еліпсоїдні до майже циліндричних, гладенькі, тонкостінні, гіалінові до жовтуватих у KOH, вкриті тонким прозорим клейким шаром.",
+        "habitat": "Сапротроф на деревині, що розкладається; плодоносить поодинці або групами на деревній трісці, купах тирси, замульчованих квітниках, у парках, на газонах, луках, оброблюваних ділянках і в лісах поблизу гнилої деревини або безпосередньо на сильно згнилих колодах і пнях. Зазвичай з'являється із серпня по листопад, а в м'якшому кліматі може плодоносити також під час теплих зимових відлиг.",
+        "uses": "Їстівний лише на стадії незрілого яйця, коли м'якуш має м'який смак; зрілі плодові тіла неїстівні через сильний падальний запах.",
+        "confusion": "Phallus impudicus і Phallus hadriani подібні за розмірами та формою, але обидва види мають під глебою грубосітчасту, глибококомірчасту шапинку, а не гладеньку до дрібнозернистої; крім того, Phallus impudicus переважає на захід від Міссісіпі, тоді як Phallus hadriani рідше трапляється на сході Північної Америки. Itajahya galericulata відрізняється приблизно кулястою шапинкою, складеною з перекритих шарів губчастої тканини з прошарками глеби між ними. Satyrus rugulosus вищий і тонший, із блідо-помаранчевою звуженою ніжкою, чорно-оливковою гладенькою шапинкою та білою овальною вольвою. Mutinus caninus і Mutinus ravenelii значно дрібніші й позбавлені вільної дзвоникоподібної шапинки, несучи глебу безпосередньо на помаранчевій до червонуватої комірчастій верхівці ніжки. Phallus granulosodenticulatus — рідкісний бразильський вид менших розмірів (заввишки до 9 см), що має зубчастий край шапинки й утворює більші спори розміром 3,8–5 × 2–3 мкм.",
+        "notes": "Гриб утворює неправильні, звивисті, лопатеві водянисто-м'ясисті склероції завтовшки 1–10 мм і завдовжки до 30 мм, які під час висихання стають твердими й рогоподібними, а після тривалого перебування на повітрі темніють до темно-червоно-коричневих. На відміну від широкого розкльошеного сітчастого індузію в таких видів, як Phallus indusiatus, будь-яке покривало під шапинкою є тонкою ніжною плівкою, помітною в розрізаних яйцях ще до розкриття плодового тіла."
+      },
+      "zh": {
+        "description": "一種廣泛分布於北美洲東部的腐生鬼筆類真菌，自加拿大東部向南延伸至佛羅里達州，向西達愛荷華州與俄亥俄州，並向南分布至墨西哥與哥斯大黎加。單生或成大群生長於腐朽木屑、鋪有覆蓋物的花園、草坪、木屑堆及林地腐殖質上，藉由惡臭吸引昆蟲來傳播孢子。",
+        "cap": "初期為卵形至近球形的菌蕾（菌蛋），呈微白、粉紅、淡紫或紫色，高3–6 cm、寬2–4 cm，隨子實體伸長而破裂。成熟時菌蓋呈寬圓錐形至頂針狀，寬1.5–4 cm、高3–5 cm，下緣離生，頂端具圓形開口，孔緣有一圈淡白色不育唇緣。與表面具粗大凹坑的近緣種不同，產孢體下方的菌蓋表面平滑至細微顆粒狀或略具皺紋，呈奶油色至暗灰褐色，偶爾殘留紫粉紅色菌幕斑塊。菌蓋邊緣下方有時垂掛一層薄而細緻的白色膜質菌幕，形似短領。",
+        "hymenium": "菌蓋外表面覆蓋一層黏滑、暗橄欖綠色至暗褐色的產孢體，散發刺鼻的腐肉般惡臭。蒼蠅與其他昆蟲取食黏液並藉此散布孢子，逐漸露出下方平滑淡色的菌蓋。",
+        "stipe": "圓柱形、中空、乾燥，向頂端略微漸細，高10–17 cm（完整子實體偶爾可達20 cm），粗1.5–3.5 cm。表面呈奶油白色至淡黃色，具細緻海綿狀質地，每毫米密布1–2個小腔孔。基部包覆於宿存的袋狀菌托內，菌托高2–5 cm，呈微白、粉紅或紫色，並藉由微白至粉紅色的繩索狀菌絲索固著於基質上。",
+        "flesh": "未成熟菌蛋內部，發育中的白色子實體與暗色產孢體被一層厚而帶褐色、半透明的膠質層包裹。成熟組織脆弱、中空且呈蜂窩海綿狀；新暴露於空氣中的菌絲索與菌絲體會迅速轉為藍紫色，隨後褪為微白色。成熟子實體具強烈惡臭，而幼嫩菌蛋則味道溫和、氣味微弱。",
+        "sporePrint": "黏滑產孢體中呈橄欖綠色至暗褐色。孢子2.5–4.5 × 1–2 µm，橢圓形至近圓柱形，平滑，薄壁，在KOH中無色至微黃色，表面覆有一層薄而透明的黏性層。",
+        "habitat": "腐生於腐朽木質材料上，單生或群生於木片、木屑堆、鋪有覆蓋物的花壇、公園、草坪、草地、耕作區以及林地腐木旁，或直接生於高度腐朽的倒木與樹樁上。通常於8月至11月間出現，在較溫和的氣候區亦可能於冬季回暖期間結實。",
+        "uses": "僅在菌肉味道溫和的未成熟菌蛋階段可食；成熟子實體因具強烈腐肉惡臭而不適於食用。",
+        "confusion": "Phallus impudicus與Phallus hadriani在體型與外形上相近，但兩者產孢體下方的菌蓋均呈粗網狀並具深蜂巢狀凹坑，而非平滑至細微顆粒狀；此外，Phallus impudicus主要分布於密西西比河以西，而Phallus hadriani在北美洲東部較少見。Itajahya galericulata的差異在於其近球形菌蓋由層層交疊的海綿狀組織構成，產孢體夾雜其間。Satyrus rugulosus更為高細，具淡橙色漸細菌柄、黑橄欖色平滑菌蓋與白色卵形菌托。Mutinus caninus與Mutinus ravenelii體型小得多且缺乏離生鐘形菌蓋，產孢體直接著生於橙色至微紅色的多孔菌柄頂端。Phallus granulosodenticulatus為稀有的巴西物種，體型較小（高可達9 cm），菌蓋邊緣具齒狀缺刻，且孢子較大，為3.8–5 × 2–3 µm。",
+        "notes": "本菌會形成不規則、盤曲、具裂片的水樣肉質菌核，厚1–10 mm、長可達30 mm，乾燥後堅硬如角質，長時間暴露於空氣中會轉為暗紅褐色。不同於Phallus indusiatus等物種寬大張開的網狀菌裙，本種菌蓋下方若存在菌幕，僅為一層薄而脆弱的膜，在展開前解剖菌蛋即可見。"
+      },
+      "zh-hans": {
+        "description": "一种广泛分布于北美洲东部的腐生鬼笔类真菌，从加拿大东部向南延伸至佛罗里达州，向西可达艾奥瓦州和俄亥俄州，并向南分布至墨西哥与哥斯达黎加。单生或成大群生长在腐朽木屑、铺有覆盖物的花园、草坪、锯末堆及林地腐殖质上，依靠恶臭吸引昆虫来传播孢子。",
+        "cap": "初期为卵形至近球形的菌蕾（菌蛋），呈微白、粉红、淡紫或紫色，高3–6 cm、宽2–4 cm，随子实体伸长而破裂。成熟时菌盖呈宽圆锥形至顶针状，宽1.5–4 cm、高3–5 cm，下缘离生，顶端具圆形开口，孔口周围有一圈淡白色不育唇缘。与表面具粗大凹坑的近缘种不同，产孢体下方的菌盖表面平滑至细微颗粒状或略具皱纹，呈奶油色至暗灰褐色，偶尔残留紫粉红色菌幕斑块。菌盖边缘下方有时垂挂一层薄而细腻的白色膜质菌幕，形似短领。",
+        "hymenium": "菌盖外表面覆盖一层黏滑、暗橄榄绿色至暗褐色的产孢体，散发刺鼻的腐肉般恶臭。苍蝇和其他昆虫取食黏液并借此散布孢子，逐渐露出下方平滑淡色的菌盖。",
+        "stipe": "圆柱形、中空、干燥，向顶端略微渐细，高10–17 cm（完整子实体偶尔可达20 cm），粗1.5–3.5 cm。表面呈奶油白色至淡黄色，具细腻海绵状质地，每毫米密布1–2个小腔孔。基部包覆于宿存的袋状菌托内，菌托高2–5 cm，呈微白、粉红或紫色，并借由微白至粉红色的绳索状菌丝索固着于基质上。",
+        "flesh": "未成熟菌蛋内部，发育中的白色子实体和暗色产孢体被一层厚而带褐色、半透明的胶质层包裹。成熟组织脆弱、中空且呈蜂窝海绵状；新暴露于空气中的菌丝索与菌丝体会迅速转为蓝紫色，随后褪为微白色。成熟子实体具强烈恶臭，而幼嫩菌蛋则味道温和、气味微弱。",
+        "sporePrint": "黏滑产孢体中呈橄榄绿色至暗褐色。孢子2.5–4.5 × 1–2 µm，椭圆形至近圆柱形，平滑，薄壁，在KOH中无色至微黄色，表面覆有一层薄而透明的黏性层。",
+        "habitat": "腐生于腐朽木质材料上，单生或群生于木片、锯末堆、铺有覆盖物的花坛、公园、草坪、草地、耕作区及林地腐木旁，或直接生于高度腐朽的倒木与树桩上。通常在8月至11月间出现，在较温和的气候区也可能于冬季回暖期间结实。",
+        "uses": "仅在菌肉味道温和的未成熟菌蛋阶段可食；成熟子实体因具强烈腐肉恶臭而不适于食用。",
+        "confusion": "Phallus impudicus和Phallus hadriani在体型和外形上相近，但两者产孢体下方的菌盖均呈粗网状并具深蜂巢状凹坑，而非平滑至细微颗粒状；此外，Phallus impudicus主要分布于密西西比河以西，而Phallus hadriani在北美洲东部较少见。Itajahya galericulata的区别在于其近球形菌盖由层层交叠的海绵状组织构成，产孢体夹杂其间。Satyrus rugulosus更为高细，具淡橙色渐细菌柄、黑橄榄色平滑菌盖和白色卵形菌托。Mutinus caninus与Mutinus ravenelii体型小得多且缺乏离生钟形菌盖，产孢体直接着生于橙色至微红色的多孔菌柄顶端。Phallus granulosodenticulatus为稀有的巴西物种，体型较小（高可达9 cm），菌盖边缘具齿状缺刻，且孢子较大，为3.8–5 × 2–3 µm。",
+        "notes": "本菌会形成不规则、盘曲、具裂片的水样肉质菌核，厚1–10 mm、长可达30 mm，干燥后坚硬如角质，长时间暴露于空气中会转为暗红褐色。不同于Phallus indusiatus等物种宽大张开的网状菌裙，本种菌盖下方若存在菌幕，仅是一层薄而脆弱的膜，在展开前解剖菌蛋即可见。"
+      }
+    },
+    "synonyms": [
+      {
+        "name": "Aedycia ravenelii",
+        "author": "(Berk. & M.A. Curtis) Kuntze",
+        "year": 1898,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Ithyphallus ravenelii",
+        "author": "(Berk. & M.A. Curtis) E. Fisch.",
+        "year": 1888,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Dictyophora ravenelii",
+        "author": "(Berk. & M.A. Curtis) Burt",
+        "year": 1896,
+        "rank": "species",
+        "type": "homotypic"
+      },
+      {
+        "name": "Phallus ravenelii var. minor",
+        "author": "Peck",
+        "year": 1894,
+        "rank": "variety",
+        "type": "heterotypic"
+      }
+    ],
+    "reserved": false
   }
 ];

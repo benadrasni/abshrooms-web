@@ -1410,5 +1410,8 @@ export const TAXA = {
   },
   Collybiopsis: {
     rank: "genus"
+  },
+  Ampulloclitocybe: {
+    rank: "genus"
   }
 };
