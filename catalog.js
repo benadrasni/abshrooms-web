@@ -2204,7 +2204,7 @@ document.addEventListener("click", function (event) {
   }
   if (url.hostname === "whatsthatflower.com") {
     var sisterPlace = link.getAttribute("data-sister-place");
-    trackSister(sisterPlace || "footer");
+    trackSister(sisterPlace || (link.closest(".about-sister") ? "about" : "footer"));
   }
   if (url.origin !== location.origin) return;
   if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
