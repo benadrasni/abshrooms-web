@@ -867,6 +867,10 @@ export const TAXA = {
     rank: "genus",
     sk: "kyjačik"
   },
+  Clavulinopsis: {
+    rank: "genus",
+    sk: "pakonárovka"
+  },
   Phyllotopsis: {
     rank: "genus"
   },
@@ -1394,7 +1398,8 @@ export const TAXA = {
     cs: "plesňákovité",
     de: "Warzenpilzverwandte",
     hu: "szemölcsösgombafélék",
-    pl: "chropiatkowate"
+    pl: "chropiatkowate",
+    sk: "plesňovkovité"
   },
   Thelephora: {
     rank: "genus"

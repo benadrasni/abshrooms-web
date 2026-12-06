@@ -318292,5 +318292,1785 @@ export const CATALOG = [
   "reserved": false,
   "id": 314,
   "citation": "in Peck, Bull. N.Y. St. Mus. 157: 28 (1912) [1911]"
+},
+{
+  "name": "Hericium cirrhatum",
+  "author": "(Pers.) Nikol.",
+  "family": "Hericiaceae",
+  "genus": "Hericium",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Russulales",
+    "Hericiaceae",
+    "Hericium"
+  ],
+  "summary": [
+    "Russulales",
+    "Hericiaceae",
+    "Hericium"
+  ],
+  "edibility": "edible",
+  "hymenium": "teeth",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "white",
+    "yellow",
+    "brown"
+  ],
+  "capFrom": 3,
+  "capTo": 15,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "added": "2026-12-06",
+  "label": {
+    "ar": "هيريسيوم سيراتوم",
+    "cs": "ježatec různozubý",
+    "da": "børstepigsvamp",
+    "de": "Dorniger Stachelbart",
+    "en": "tiered tooth fungus",
+    "et": "karvane korallnarmik",
+    "fi": "tupasorakas",
+    "fr": "créolophe ondulé",
+    "hu": "tüskés sörénygomba",
+    "lt": "pakopinis trapiadyglis",
+    "lv": "gaišā dižzobe",
+    "nl": "Gelobde pruikzwam",
+    "no": "børstepiggsopp",
+    "pl": "soplówka strzępiasta",
+    "ru": "гериций кудрявый",
+    "sk": "koralovec trúdnikovitý",
+    "sl": "rumeneči bradovec",
+    "sv": "gyttrad taggsvamp",
+    "uk": "герицій вусиковий"
+  },
+  "names": {
+    "en": [
+      "tiered tooth",
+      "spine face"
+    ],
+    "ru": [
+      "ежовик усиковый"
+    ],
+    "sv": [
+      "gyttertagging"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=298405",
+        "detail": "298405"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "http://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=298405",
+        "detail": "298405"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/298405"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/3KYXP"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q81182623"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Hericium_cirrhatum"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/hericium-cirrhatum.php"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Dorniger_Stachelbart",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Je%C5%BEatec_r%C5%AFznozub%C3%BD",
+        "detail": "Czech"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Sopl%C3%B3wka_strz%C4%99piasta",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B8%D1%86%D0%B8%D0%B9_%D0%BA%D1%83%D0%B4%D1%80%D1%8F%D0%B2%D1%8B%D0%B9",
+        "detail": "Russian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/T%C3%BCsk%C3%A9s_s%C3%B6r%C3%A9nygomba",
+        "detail": "Hungarian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gelobde_pruikzwam",
+        "detail": "Dutch"
+      }
+    ],
+    "ar": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%B1%D9%8A%D8%B3%D9%8A%D9%88%D9%85_%D8%B3%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%85"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Je%C5%BEatec_r%C5%AFznozub%C3%BD"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Dorniger_Stachelbart"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Karvane_korallnarmik"
+      }
+    ],
+    "fi": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "fr": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/T%C3%BCsk%C3%A9s_s%C3%B6r%C3%A9nygomba"
+      }
+    ],
+    "lt": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "lv": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gelobde_pruikzwam"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Sopl%C3%B3wka_strz%C4%99piasta"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%93%D0%B5%D1%80%D0%B8%D1%86%D0%B8%D0%B9_%D0%BA%D1%83%D0%B4%D1%80%D1%8F%D0%B2%D1%8B%D0%B9"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "sl": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Gyttrad_taggsvamp"
+      }
+    ],
+    "uk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/5248548",
+        "detail": "5248548"
+      }
+    ]
+  },
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_1.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hericium_cirrhatum._The_Tiered_Tooth._Kilmaurs,_East_Ayrshire.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_2.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:A_Hericium_cirrhatum_specimen_on_a_beech_stump,_Kilmaurs,_East_Ayrshire.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_3.webp",
+      "author": "Tero Linjama",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/62308209"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_4.webp",
+      "author": "Teemu Kurppa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/181709029"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_5.webp",
+      "author": "Daniel Ellehammer Larsen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/59113069"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_1.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hericium_cirrhatum._The_Tiered_Tooth._Kilmaurs,_East_Ayrshire.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_2.webp",
+      "author": "Rosser1954",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_Hericium_cirrhatum_specimen_on_a_beech_stump,_Kilmaurs,_East_Ayrshire.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_3.webp",
+      "author": "Tero Linjama",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/62308209"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_4.webp",
+      "author": "Teemu Kurppa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/181709029"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Russulales/Hericiaceae/Hericium_cirrhatum/Hericium_cirrhatum_5.webp",
+      "author": "Daniel Ellehammer Larsen",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/59113069"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر نادر محلل للخشب ذو أشواك يثمر في طبقات متراكبة تشبه الأرفف على الأشجار النفضية الميتة أو المحتضرة، وخاصة الزان، في الغابات عريضة الأوراق الناضجة. ينتشر بشكل متفرق في أوراسيا المعتدلة — من جنوب بريطانيا عبر وسط وشمال وشرق أوروبا إلى غرب سيبيريا — وسُجِّل بصورة نادرة في أمريكا الشمالية، ولا يُعد شائعاً في أي مكان.",
+      "cap": "يبلغ عرض القبعات الفردية ٣–١٥ سم وسُمكها ٢–٣ سم، وتلتحم عند القاعدة لتشكّل عناقيد غير منتظمة ومتراكبة تشبه الأرفف يمتد عرضها بين ٥–٢٥ سم (وأحياناً حتى ٣٠ سم). تتخذ القبعات شكلاً صدفياً إلى مروحي، وتكون محدبة في البداية قبل أن تتسطح أو تتقعر قليلاً، ولها حواف حادة ومتموجة ومفصصة بشكل غير منتظم، وغالباً ما تكون ملتفة أو مهدبة. يكون لونها أبيض إلى كريمي وهي طازجة — وأحياناً بمسحة وردية باهتة أو سلمونية — ثم تتحول مع التقدم في العمر إلى أصفر شاحب أو مغري دافئ أو بني مصفر. أما السطح العلوي فغير مستوٍ ومحدب النتوءات ومغطى بصورة مميزة بأشواك عقيمة قصيرة وثلمة وغير منتظمة الاتجاه وبروزات ثؤلولية.",
+      "hymenium": "يحمل السطح السفلي أشواكاً مخروطية متدلية ونحيلة ومدببة بحدة ومكتظة بكثافة يبلغ طولها ٥–١٥ مم (وغالباً ٧–١٥ مم)، تتدلى عمودياً كقناديل جليد صغيرة. تكون الأشواك مائلة إلى البياض أو كريمية أو سلمونية باهتة في الصغر، ثم تصفر إلى لون مغري أو بني باهت مع العمر والجفاف. الدعامات مستطيلة وهراوية الشكل وتحمل بوغين إلى أربعة أبواغ، وتبلغ أبعادها ١٥–٢٢ × ٥–٦٫٥ ميكرومتر، وترافقها خلايا عقيمة دهنية مستطيلة دودية الشكل ذات محتويات حبيبية، مع غياب الخلايا العقيمة الغشائية الحقيقية.",
+      "stipe": "غائبة؛ إذ تكون القبعات المروحية المتراكبة لاطئة، تتصل مباشرة وجانبياً بالخشب أو تلتحم في كتلة قاعدية عريضة وسميكة بلا ساق.",
+      "flesh": "سميك وصلب وأبيض إلى كريمي (يميل أحياناً إلى الوردي الباهت)، ويصفر عند الكدم أو الجفاف. يكون طرياً وعصارياً وهشاً بعض الشيء في الصغر، لكنه سرعان ما يصبح قاسياً وليفياً وفلينياً-جلدياً مع التقدم في العمر. الطعم معتدل والرائحة حلوة فاكهية لطيفة أو عطرية خفيفة في الأجسام الثمرية الفتية الطازجة، غير أن العينات المسنة والمتحللة تُصدر رائحة قوية غير مستحبة أو مثيرة للغثيان.",
+      "sporePrint": "بيضاء. تبلغ أبعاد الأبواغ الدعامية ٣–٤٫٥ × ٢٫٥–٤ ميكرومتر، وهي شبه كروية إلى إهليلجية عريضة، ملساء، بلا ثقب إنبات، ونشوية.",
+      "habitat": "فطر رمّي وأحياناً متطفل نَخَري على الجروح، يسبب تعفناً أبيض على الجذوع الميتة القائمة والجذوع الساقطة والأغصان السميكة وأرومات الأشجار عريضة الأوراق المسنّة — وخاصة الزان (Fagus sylvatica)، وبصورة أقل شيوعاً البتولا والبلوط والشرد والمران والقيقب والدردار والحور — في الغابات النفضية القديمة غير المضطربة والحدائق والممرات المشجرة على الترب الخصبة. نادراً ما يثمر في الموقع نفسه لأكثر من سنة أو سنتين، ويظهر من يونيو أو يوليو إلى نوفمبر في معظم أنحاء أوروبا (ويبلغ ذروته من يوليو إلى سبتمبر في المناطق الشرقية ومن أغسطس إلى نوفمبر في وسط أوروبا).",
+      "uses": "صالح للأكل وهو فتي وطازج، إذ يقدم نكهة معتدلة وقواماً طرياً يُشبَّه بالسمك أو اللحم الطري، غير أن العينات الناضجة سرعان ما تصبح قاسية وكريهة الرائحة. ونظراً لندرته في معظم نطاق انتشاره، يُنصَح على نطاق واسع بعدم جمعه.",
+      "confusion": "يشكّل Hericium erinaceus وسادة مستديرة غير متفرعة بلا قبعات متدرجة واضحة ويحمل أشواكاً أطول بكثير (١–٥ سم). أما Hericium coralloides وHericium alpestre فيكوّنان أجساماً ثمرية متفرعة بدقة تشبه المرجان، وينمو الأخير على خشب الصنوبريات. وينتج Climacodon septentrionalis أرففاً أكثر كثافة وتسطحاً وانتظاماً في شكلها المروحي، ويكون سطحها العلوي خشناً أو مشعراً بدلاً من أن يكون شائكاً. وينمو Spongipellis pachyodon بشكل أكثر انبطاحاً وبقبعات أصغر وسطح علوي لبادي-ليفي بدلاً من الشائك ولحم مرن قاسٍ. بينما يحمل Hydnum repandum وHydnum rufescens أشواكاً تحت قبعة ملساء على ساق مركزية ويثمران على الأرض لا على الخشب.",
+      "notes": "يرتبط هذا النوع ارتباطاً وثيقاً بالغابات النفضية القديمة الغنية بالأخشاب الميتة كبيرة القطر، وهو حساس للتحريج المكثف وإزالة الأخشاب الميتة، ويُدرج ضمن الأنواع المهددة أو في القوائم الحمراء في عدة دول أوروبية، منها ألمانيا وهولندا والتشيك والمجر. وقد دُرست مستخلصاته لما لها من خصائص محتملة واقية للأعصاب ومضادة للأكسدة ومضادة للميكروبات ومضادة للالتهابات."
+    },
+    "bg": {
+      "description": "Рядка дърворазрушаваща гъба с шипчета, която образува припокриващи се, етажирани като полички плодни тела върху мъртви или умиращи широколистни дървета, особено букове, в зрели широколистни гори. Разпръснато се среща в умерената зона на Евразия — от Южна Британия през Централна, Северна и Източна Европа до Западен Сибир — и рядко се установява в Северна Америка, но никъде не е обичайна.",
+      "cap": "Отделните гугли са широки 3–15 см и дебели 2–3 см, като в основата си се срастват в неправилни, керемидообразно припокриващи се групи с ширина 5–25 см (понякога до 30 см). Мидести до ветрилообразни, отначало изпъкнали, а по-късно плоски или слабо вдлъбнати, гуглите имат остър, вълнообразен, неправилно нарязан и често подвит или ресничест ръб. В свежо състояние са бели до кремави, понякога със слаб розов или сьомгов оттенък, а с възрастта пожълтяват до бледожълто, топло охрено или жълтеникавокафяво. Горната повърхност е неравна, грапава и характерно покрита с къси, тъпи, безразборно насочени стерилни шипчета и брадавичести израстъци.",
+      "hymenium": "Долната повърхност е гъсто покрита с висящи, тънки, остро заострени конусовидни шипчета с дължина 5–15 мм (най-често 7–15 мм), спускащи се отвесно като миниатюрни ледени висулки. В младост шипчетата са белезникави до кремави или бледосьомгови, а с възрастта и при изсъхване пожълтяват до охрени или матово кафеникави. Базидиите са удължени, бухалковидни, с две до четири спори и размери 15–22 × 5–6,5 мкм, придружени от удължени червеобразни глеоцистиди със зърнесто съдържимо, без истински химениални цистиди.",
+      "stipe": "Пънче липсва; припокриващите се ветрилообразни гугли са приседнали, прикрепени директно и странично към дървесината или сраснали в широка, дебела основа без пънче.",
+      "flesh": "Месото е дебело, плътно и бяло до кремаво (понякога с бледорозов оттенък), като пожълтява при нараняване или изсъхване. В младост е меко, сочно и донякъде крехко, но с възрастта бързо става жилаво, влакнесто и корково-кожесто. Вкусът е мек, а мирисът при свежите млади плодни тела е приятно сладникаво-плодов или слабо ароматен, докато стареещите и разлагащи се екземпляри развиват силен, неприятен или отблъскващ мирис.",
+      "sporePrint": "Бял. Базидиоспорите са с размери 3–4,5 × 2,5–4 мкм, почти кълбовидни до широко елипсовидни, гладки, без кълнителна пора и амилоидни.",
+      "habitat": "Сапротрофен и понякога некротрофен раневи паразит, причиняващ бяло гниене по мъртви стоящи стволове, паднали дънери, дебели клони и пънове на стари широколистни дървета — най-вече обикновен бук (Fagus sylvatica), по-рядко бреза, дъб, габър, ясен, явор, бряст или топола — в ненарушени вековни широколистни гори, паркове и крайпътни алеи върху плодородни почви. Рядко плодоноси на едно и също място повече от една или две години, като се появява от юни или юли до ноември в по-голямата част от Европа (с пик от юли до септември в източните райони и от август до ноември в Централна Европа).",
+      "uses": "Ядлива, когато е млада и свежа, с мек вкус и крехка текстура, сравнявана с риба или крехко месо, макар че зрелите екземпляри бързо стават жилави и с неприятен мирис. Поради рядкостта ѝ в по-голямата част от ареала събирането ѝ не се препоръчва.",
+      "confusion": "Hericium erinaceus образува неразклонена, заоблена възглавничка без обособени етажирани гугли и има много по-дълги шипчета (1–5 см). Hericium coralloides и Hericium alpestre развиват силно разклонени, кораловидни плодни тела, като вторият вид расте върху иглолистна дървесина. Climacodon septentrionalis образува по-плътни, по-плоски и по-правилно ветрилообразни гугли, чиято горна повърхност е грапава или влакнеста, а не покрита с шипчета. Spongipellis pachyodon расте по-разстлано с по-малки гугли, плъстено-влакнеста вместо шипеста горна повърхност и гъвкаво-жилаво месо. Hydnum repandum и Hydnum rufescens имат шипчета под гладка гугла върху централно пънче и плодоносят на почвата, а не върху дървесина.",
+      "notes": "Тясно свързана със старите широколистни гори с изобилие от едроразмерна мъртва дървесина, тази гъба е чувствителна към интензивното горско стопанство и изнасянето на мъртвата дървесина и е включена като застрашена или в червените списъци на няколко европейски държави, включително Германия, Нидерландия, Чехия и Унгария. Екстракти от нея са изследвани за невропротективни, антиоксидантни, антимикробни и противовъзпалителни свойства."
+    },
+    "cs": {
+      "description": "Vzácná dřevokazná houba s ostnitým hymenoforem, která vytváří střechovitě se překrývající konzolovité trsy na odumřelých nebo odumírajících listnatých stromech, zejména na bucích, ve starých listnatých lesích. Je roztroušeně rozšířena v mírném pásmu Eurasie – od jižní Británie přes střední, severní a východní Evropu až po západní Sibiř – a ojediněle je zaznamenána i v Severní Americe, avšak nikde není hojná.",
+      "cap": "Jednotlivé klobouky jsou 3–15 cm široké a 2–3 cm tlusté; při bázi srůstají v nepravidelné, střechovitě se překrývající konzolovité trsy široké 5–25 cm (ojediněle až 30 cm). Mají lasturovitý až vějířovitý tvar, zpočátku jsou vyklenuté, později se zplošťují nebo mírně prohýbají a mají ostrý, zvlněný, nepravidelně laločnatý, často podvinutý nebo roztřepený okraj. Za čerstva jsou bílé až krémové, někdy se slabým narůžovělým či lososovým nádechem, stářím žloutnou do světle žluta, teplé okrové až žlutohnědé barvy. Svrchní povrch je nerovný, hrbolatý a charakteristicky pokrytý krátkými, tupými, nepravidelně orientovanými sterilními ostny a bradavčitými výrůstky.",
+      "hymenium": "Spodní strana nese hustě nahloučené, převislé, štíhlé, ostře zašpičatělé kuželovité ostny dlouhé 5–15 mm (nejčastěji 7–15 mm), které visí svisle jako drobné rampouchy. V mládí jsou bělavé až krémové nebo světle lososové, stářím a zasycháním žloutnou do okrova až matně nahnědla. Bazidie jsou protažené, kyjovité, dvou- až čtyřvýtrusné, velké 15–22 × 5–6,5 µm, provázené protaženými červovitými gleocystidami se zrnitým obsahem; pravé hymeniální cystidy chybějí.",
+      "stipe": "Chybí; překrývající se vějířovité klobouky jsou přisedlé, přirůstají přímo bokem ke dřevu nebo srůstají v širokou, tlustou beztřeňovou bazální hmotu.",
+      "flesh": "Tlustá, pevná, bílá až krémová (ojediněle se světle růžovým nádechem), při poranění nebo zasychání žloutnoucí. V mládí je měkká, šťavnatá a poněkud křehká, stářím však brzy tuhne a stává se houževnatou, vláknitou až korkovitě kožovitou. Chuť je mírná a vůně čerstvých mladých plodnic je příjemně nasládle ovocná nebo jemně aromatická, zatímco stárnoucí a rozkládající se plodnice získávají silný, nepříjemný až odporný zápach.",
+      "sporePrint": "Bílý. Bazidiospory měří 3–4,5 × 2,5–4 µm, jsou téměř kulovité až široce elipsoidní, hladké, bez klíčního póru a amyloidní.",
+      "habitat": "Saprotrofní a příležitostně nekrotrofní ranový parazit vyvolávající bílou hnilobu na odumřelých stojících kmenech, padlých kmenech, silných větvích a pařezech starých listnatých stromů – především buku lesního (Fagus sylvatica), méně často břízy, dubu, habru, jasanu, javoru, jilmu či topolu – v nenarušených pralesovitých listnatých lesích, parcích a stromořadích na úrodných půdách. Na stejném stanovišti zřídka plodí déle než jeden či dva roky; v převážné části Evropy se objevuje od června nebo července do listopadu (s vrcholem od července do září ve východních oblastech a od srpna do listopadu ve střední Evropě).",
+      "uses": "V mládí a za čerstva je jedlá, s jemnou chutí a křehkou konzistencí přirovnávanou k rybímu či jemnému masu, starší plodnice však rychle tuhnou a nepříjemně páchnou. Vzhledem ke své vzácnosti ve většině areálu se ke sběru nedoporučuje.",
+      "confusion": "Korálovec ježatý (Hericium erinaceus) vytváří nevětvený zaoblený polštář bez zřetelných patrovitých klobouků a má mnohem delší ostny (1–5 cm). Korálovec bukový (Hericium coralloides) a korálovec jedlový (Hericium alpestre) tvoří bohatě větvené korálovité plodnice, přičemž druhý jmenovaný roste na dřevě jehličnanů. Climacodon septentrionalis vytváří hustší, plošší a pravidelněji vějířovité klobouky, jejichž svrchní povrch je drsný nebo chlupatý, nikoli ostnitý. Spongipellis pachyodon roste spíše rozlitě s menšími klobouky, plstnatě vláknitým svrchním povrchem bez ostnů a pružně houževnatou dužninou. Lišák zprohýbaný (Hydnum repandum) a lišák ryšavý (Hydnum rufescens) nesou ostny pod hladkým kloboukem na středovém třeni a plodí na zemi, nikoli na dřevě.",
+      "notes": "Tento druh je úzce vázán na staré pralesovité listnaté lesy s dostatkem silného mrtvého dřeva, je citlivý na intenzivní lesní hospodaření a odstraňování odumřelého dřeva a v řadě evropských zemí, včetně Německa, Nizozemska, České republiky a Maďarska, je veden jako ohrožený nebo zařazený do červených seznamů. Extrakty jsou zkoumány pro své neuroprotektivní, antioxidační, antimikrobiální a protizánětlivé účinky."
+    },
+    "da": {
+      "description": "En sjælden trænedbrydende pigsvamp, der danner frugtlegemer i overlappende, hyldeformede etager på døde eller døende løvtræer, især bøg, i gamle løvskove. Den forekommer spredt i det tempererede Eurasien – fra det sydlige Storbritannien gennem Central-, Nord- og Østeuropa til det vestlige Sibirien – samt sparsomt i Nordamerika, men er intetsteds almindelig.",
+      "cap": "De enkelte hatte måler 3–15 cm i bredden og 2–3 cm i tykkelsen og vokser ved basis sammen til uregelmæssige, overlappende, konsolformede klynger på 5–25 cm (lejlighedsvis op til 30 cm) i bredden. Hattene er muslingeskal- til vifteformede, først hvælvede og senere flade eller svagt fordybede, med skarp, bølget, uregelmæssigt lappet og ofte kruset eller frynset rand. Farven er hvid til cremefarvet i frisk tilstand – undertiden med svage rosa eller laksefarvede toner – og bliver med alderen bleggul, varmt okkergul eller gulbrun. Oversiden er ujævn, knudret og karakteristisk dækket af korte, butte, uregelmæssigt rettede sterile pigge og vortede udvækster.",
+      "hymenium": "Undersiden bærer tætstillede, nedadhængende, slanke, skarpt tilspidsede kegleformede pigge på 5–15 mm (oftest 7–15 mm) i længden, som hænger lodret som små istapper. Piggene er hvidlige til cremefarvede eller blegt laksefarvede som unge og gulner til okkergule eller mat brunlige ved ældning og indtørring. Basidierne er aflange, kølleformede, to- til firesporede og måler 15–22 × 5–6,5 µm; de ledsages af aflange, ormeformede gloeocystider med kornet indhold, mens egentlige hymeniale cystider mangler.",
+      "stipe": "Mangler; de overlappende, vifteformede hatte er siddende og fæster direkte og sidestillet til veddet eller smelter sammen i en bred, tyk, stokløs basal masse.",
+      "flesh": "Tykt, fast og hvidt til cremefarvet (lejlighedsvis svagt rosafarvet), gulnende ved tryk eller indtørring. Hos unge frugtlegemer er kødet blødt, saftigt og noget skørt, men det bliver hurtigt sejt, trævlet og kork- til læderagtigt med alderen. Smagen er mild, og lugten er behageligt sødligt frugtig eller svagt aromatisk hos friske, unge frugtlegemer, mens ældre og henfaldende eksemplarer udvikler en stærk, ubehagelig eller kvalmende lugt.",
+      "sporePrint": "Hvidt. Basidiesporerne måler 3–4,5 × 2,5–4 µm, er næsten kuglerunde til bredt ellipsoide, glatte, uden spirepore og amyloide.",
+      "habitat": "Saprotrof og lejlighedsvis nekrotrof sårparasit, som forårsager hvidmuld i døde stående stammer, væltede stammer, tykke grene og stubbe af gamle løvtræer – især bøg (Fagus sylvatica) og sjældnere birk, eg, avnbøg, ask, ær, elm eller poppel – i urørte, gamle løvskove, parker og alléer på næringsrig bund. Den sætter sjældent frugtlegemer på samme voksested i mere end et eller to år og fremkommer fra juni eller juli til november i det meste af Europa (med tyngdepunkt fra juli til september i østlige egne og fra august til november i Centraleuropa).",
+      "uses": "Spiselig som ung og frisk med en mild smag og mør konsistens, der sammenlignes med fisk eller mørt kød, men ældre frugtlegemer bliver hurtigt seje og ildelugtende. På grund af artens sjældenhed i store dele af udbredelsesområdet frarådes indsamling bredt.",
+      "confusion": "Hericium erinaceus danner en ugrenet, afrundet pude uden tydelige etagedelte hatte og har betydeligt længere pigge (1–5 cm). Hericium coralloides og Hericium alpestre udvikler rigt grenede, korallignende frugtlegemer, hvoraf sidstnævnte vokser på nåletræsved. Climacodon septentrionalis danner tættere, fladere og mere regelmæssigt vifteformede konsoller med en ru eller håret overside i stedet for pigget. Spongipellis pachyodon vokser mere resupinat med mindre hatte, en filtet-trævlet overside i stedet for pigget og elastisk-sejt kød. Hydnum repandum og Hydnum rufescens har pigge under en glat hat på en central stok og vokser på jorden frem for på ved.",
+      "notes": "Arten er tæt knyttet til gamle løvskove med rigeligt groft dødt ved, er følsom over for intensivt skovbrug og fjernelse af dødt ved og er opført som truet eller rødlistet i flere europæiske lande, herunder Tyskland, Nederlandene, Tjekkiet og Ungarn. Ekstrakter er blevet undersøgt for neurobeskyttende, antioxidante, antimikrobielle og antiinflammatoriske egenskaber."
+    },
+    "de": {
+      "description": "Ein seltener holzzersetzender Stachelpilz, der in dachziegelartig übereinanderliegenden, konsolenförmigen Etagen an abgestorbenen oder absterbenden Laubbäumen, insbesondere an Buchen, in reifen Laubwäldern fruchtet. Er ist in den gemäßigten Breiten Eurasiens – von Südengland über Mittel-, Nord- und Osteuropa bis nach Westsibirien – zerstreut verbreitet und in Nordamerika nur spärlich nachgewiesen, jedoch nirgends häufig.",
+      "cap": "Die einzelnen Hüte sind 3–15 cm breit und 2–3 cm dick und verwachsen an der Basis zu unregelmäßigen, dachziegelartig überlappenden, konsolenförmigen Büscheln von 5–25 cm (gelegentlich bis 30 cm) Breite. Sie sind muschel- bis fächerförmig, anfangs gewölbt, später abgeflacht oder leicht vertieft, mit scharfem, welligem, unregelmäßig gelapptem und oft eingerolltem oder gefranstem Rand. Frisch sind sie weiß bis cremefarben, bisweilen mit zart rosa oder lachsfarbenem Schimmer, und verfärben sich im Alter blassgelb, warm ockerfarben oder gelblichbraun. Die Oberseite ist uneben, höckerig und charakteristisch mit kurzen, stumpfen, unregelmäßig ausgerichteten sterilen Stacheln und warzigen Auswüchsen besetzt.",
+      "hymenium": "Die Unterseite trägt dicht gedrängte, herabhängende, schlanke, scharf zugespitzte kegelförmige Stacheln von 5–15 mm (meist 7–15 mm) Länge, die senkrecht wie kleine Eiszapfen herabhängen. Jung sind sie weißlich bis cremefarben oder blass lachsfarben, im Alter und beim Trocknen vergilben sie zu ockerfarben bis matt bräunlich. Die Basidien sind länglich-keulig, zwei- bis viersporig und messen 15–22 × 5–6,5 µm; sie werden von länglichen, wurmförmigen Gloeozystiden mit körnigem Inhalt begleitet, während echte Hymenialzystiden fehlen.",
+      "stipe": "Fehlt; die übereinanderliegenden, fächerförmigen Hüte sind sitzend und seitlich direkt am Holz angewachsen oder zu einer breiten, dicken, stiellosen Basalmasse verschmolzen.",
+      "flesh": "Dick, fest und weiß bis cremefarben (gelegentlich zart rosa getönt), bei Verletzung oder beim Trocknen gilbend. Jung ist es weich, saftig und etwas brüchig, wird jedoch im Alter rasch zäh, faserig und korkig-lederig. Der Geschmack ist mild und der Geruch frischer junger Fruchtkörper angenehm süßlich-fruchtig oder leicht aromatisch, während alternde und zerfallende Exemplare einen starken, unangenehmen bis widerlichen Geruch entwickeln.",
+      "sporePrint": "Weiß. Die Basidiosporen messen 3–4,5 × 2,5–4 µm, sind fast kugelig bis breit ellipsoid, glatt, ohne Keimporus und amyloid.",
+      "habitat": "Saprotroph und gelegentlich als nekrotropher Wundparasit auftretend, verursacht er Weißfäule an abgestorbenen stehenden Stämmen, liegenden Stämmen, dicken Ästen und Stümpfen alter Laubbäume – vor allem Rotbuche (Fagus sylvatica), seltener Birke, Eiche, Hainbuche, Esche, Ahorn, Ulme oder Pappel – in ungestörten, alten Laubwäldern, Parks und Alleen auf fruchtbaren Böden. Am selben Standort fruchtet er selten länger als ein bis zwei Jahre und erscheint in weiten Teilen Europas von Juni oder Juli bis November (mit Höhepunkt von Juli bis September in östlichen Regionen und von August bis November in Mitteleuropa).",
+      "uses": "Jung und frisch essbar, mit mildem Geschmack und zarter Konsistenz, die mit Fisch oder zartem Fleisch verglichen wird; ältere Fruchtkörper werden jedoch rasch zäh und übelriechend. Wegen seiner Seltenheit in weiten Teilen des Verbreitungsgebiets wird vom Sammeln allgemein abgeraten.",
+      "confusion": "Der Igel-Stachelbart (Hericium erinaceus) bildet ein unverzweigtes, rundliches Polster ohne abgesetzte etagenförmige Hüte und trägt deutlich längere Stacheln (1–5 cm). Der Ästige Stachelbart (Hericium coralloides) und der Tannen-Stachelbart (Hericium alpestre) entwickeln stark verzweigte, korallenartige Fruchtkörper, wobei letzterer an Nadelholz wächst. Der Nördliche Stachelseitling (Climacodon septentrionalis) bildet dichtere, flachere und regelmäßiger fächerförmige Konsolen, deren Oberseite rau oder behaart statt stachelig ist. Spongipellis pachyodon wächst stärker resupinat mit kleineren Hüten, filzig-faseriger statt stacheliger Oberseite und biegsam-zähem Fleisch. Der Semmel-Stoppelpilz (Hydnum repandum) und der Rotgelbe Stoppelpilz (Hydnum rufescens) tragen Stacheln unter einem glatten Hut an einem zentralen Stiel und fruchten auf dem Boden statt an Holz.",
+      "notes": "Die Art ist eng an alte naturnahe Laubwälder mit reichlich starkem Totholz gebunden, reagiert empfindlich auf intensive Forstwirtschaft und Totholzentnahme und steht in mehreren europäischen Ländern, darunter Deutschland, die Niederlande, Tschechien und Ungarn, auf der Roten Liste oder gilt als gefährdet. Extrakte wurden auf neuroprotektive, antioxidative, antimikrobielle und entzündungshemmende Eigenschaften untersucht."
+    },
+    "en": {
+      "description": "A rare wood-decaying tooth fungus that fruits in overlapping, shelf-like tiers on dead or dying deciduous trees, especially beech, in mature broadleaved woodlands. Scattered across temperate Eurasia—from southern Britain through central, northern, and eastern Europe to western Siberia—and sparsely recorded in North America, it is nowhere common.",
+      "cap": "Individual caps measure 3–15 cm wide and 2–3 cm thick, fusing at the base into irregular, overlapping, bracket-like clusters spanning 5–25 cm (occasionally up to 30 cm) across. Shell- to fan-shaped and initially convex before flattening or becoming slightly depressed, the caps have sharp, wavy, irregularly lobed, and often curled or fringed margins. Coloured white to cream when fresh—sometimes with faint pinkish or salmon tints—they age to pale yellow, warm ochre, or yellowish-brown. The upper surface is uneven, bumpy, and characteristically covered with short, blunt, irregularly oriented sterile spines and warty projections.",
+      "hymenium": "The underside bears densely crowded, pendulous, slender, sharply pointed conical spines measuring 5–15 mm (mostly 7–15 mm) long, hanging vertically like miniature icicles. Whitish to cream or pale salmon when young, the spines yellow to ochre or dull brownish with age and drying. Basidia are elongated, club-shaped, two- to four-spored, and measure 15–22 × 5–6.5 µm, accompanied by elongated, worm-like gloeocystidia with granular contents and lacking true hymenial cystidia.",
+      "stipe": "Absent; the overlapping, fan-shaped caps are sessile, attaching directly and laterally to the wood or fusing into a broad, thick, stemless basal mass.",
+      "flesh": "Thick, solid, and white to cream (occasionally tinted pale pink), yellowing on bruising or drying. Soft, juicy, and somewhat brittle when young, it soon becomes tough, fibrous, and corky-leathery with age. The taste is mild and the odour pleasantly sweetish-fruity or mildly aromatic in fresh young fruit bodies, but aging and decaying specimens develop a strong, unpleasant, or nauseating smell.",
+      "sporePrint": "White. Basidiospores are 3–4.5 × 2.5–4 µm, subglobose to broadly ellipsoid, smooth, without a germ pore, and amyloid.",
+      "habitat": "Saprotrophic and occasionally a necrotrophic wound parasite, causing white rot on dead standing trunks, fallen logs, thick branches, and stumps of old broadleaved trees—chiefly beech (Fagus sylvatica), and less often birch, oak, hornbeam, ash, sycamore, elm, or poplar—in undisturbed, old-growth deciduous woodlands, parks, and tree-lined avenues on fertile soils. It rarely fruits at the same site for more than one or two years, appearing from June or July to November across much of Europe (peaking July to September in eastern regions and August to November in central Europe).",
+      "uses": "Edible when young and fresh, offering a mild flavour and tender texture compared to fish or tender meat, though mature specimens quickly turn tough and foul-smelling. Because of its rarity across much of its range, harvesting is widely discouraged.",
+      "confusion": "Hericium erinaceus forms an unbranched, rounded cushion without distinct tiered caps and carries much longer spines (1–5 cm). Hericium coralloides and Hericium alpestre develop intricately branched, coral-like fruit bodies, with the latter growing on conifer wood. Climacodon septentrionalis produces denser, flatter, more regularly fan-shaped shelves whose upper surface is rough or hairy rather than spiny. Spongipellis pachyodon grows more resupinately with smaller caps, a felty-fibrous rather than spiny upper surface, and flexible-tough flesh. Hydnum repandum and Hydnum rufescens bear spines beneath a smooth cap on a central stipe and fruit on the ground rather than on wood.",
+      "notes": "Closely tied to old-growth deciduous forests with abundant large-diameter deadwood, this species is sensitive to intensive forestry and deadwood removal and is listed as threatened or red-listed across several European countries, including Germany, the Netherlands, the Czech Republic, and Hungary. Extracts have been studied for neuroprotective, antioxidant, antimicrobial, and anti-inflammatory properties."
+    },
+    "es": {
+      "description": "Raro hongo lignícola provisto de aguijones que fructifica en pisos superpuestos en forma de repisa sobre árboles frondosos muertos o moribundos, especialmente hayas, en bosques maduros de frondosas. Disperso por la Eurasia templada —desde el sur de Gran Bretaña, a través de Europa central, septentrional y oriental, hasta Siberia occidental— y citado de forma escasa en Norteamérica, no es común en ninguna parte.",
+      "cap": "Los sombreros individuales miden 3–15 cm de anchura y 2–3 cm de grosor, soldándose en la base en grupos irregulares y superpuestos en forma de repisa de 5–25 cm (ocasionalmente hasta 30 cm) de envergadura. Con forma de concha a abanico, inicialmente convexos antes de aplanarse o deprimirse ligeramente, presentan márgenes afilados, ondulados, irregularmente lobulados y a menudo enrollados o fimbriados. De color blanco a crema cuando son frescos —a veces con tenues tintes rosados o asalmonados—, envejecen hacia el amarillo pálido, el ocre cálido o el pardo amarillento. La superficie superior es desigual, abultada y está cubierta de forma característica por aguijones estériles cortos, romos e irregularmente orientados, así como por protuberancias verrugosas.",
+      "hymenium": "La cara inferior presenta aguijones cónicos, esbeltos, muy agudos, colgantes y densamente apretados, de 5–15 mm (generalmente 7–15 mm) de longitud, que cuelgan verticalmente como diminutos carámbanos. De color blanquecino a crema o salmón pálido en ejemplares jóvenes, los aguijones viran al amarillo, ocre o parduzco apagado con la edad y al secarse. Los basidios son alargados, claviformes, bi- a tetraspóricos, y miden 15–22 × 5–6,5 µm, acompañados de gleocistidios alargados y vermiformes de contenido granular, careciendo de verdaderos cistidios himeniales.",
+      "stipe": "Ausente; los sombreros superpuestos en forma de abanico son sésiles, fijándose directa y lateralmente a la madera o fusionándose en una masa basal ancha, gruesa y sin pie.",
+      "flesh": "Gruesa, compacta y de color blanco a crema (ocasionalmente con un tinte rosa pálido), que amarillea al rozarla o al secarse. Blanda, jugosa y algo quebradiza cuando es joven, pronto se vuelve tenaz, fibrosa y suberoso-coriácea con la edad. El sabor es suave y el olor agradablemente dulzón-afrutado o suavemente aromático en cuerpos fructíferos jóvenes y frescos, pero los ejemplares viejos y en descomposición desarrollan un olor fuerte, desagradable o nauseabundo.",
+      "sporePrint": "Blanca. Las basidiosporas miden 3–4,5 × 2,5–4 µm, son subglobosas a anchamente elipsoidales, lisas, sin poro germinativo y amiloides.",
+      "habitat": "Saprótrofo y ocasionalmente parásito necrótrofo de heridas, causante de podredumbre blanca en troncos muertos en pie, troncos caídos, ramas gruesas y tocones de viejos árboles frondosos —principalmente haya (Fagus sylvatica) y, con menor frecuencia, abedul, roble, carpe, fresno, arce blanco, olmo o álamo— en bosques maduros de frondosas poco alterados, parques y avenidas arboladas sobre suelos fértiles. Rara vez fructifica en el mismo lugar durante más de uno o dos años, apareciendo desde junio o julio hasta noviembre en gran parte de Europa (con máximo entre julio y septiembre en las regiones orientales y entre agosto y noviembre en Europa central).",
+      "uses": "Comestible cuando es joven y fresco, con un sabor suave y una textura tierna comparada con el pescado o la carne tierna, aunque los ejemplares maduros se vuelven rápidamente correosos y malolientes. Debido a su rareza en gran parte de su área de distribución, se desaconseja ampliamente su recolección.",
+      "confusion": "Hericium erinaceus forma una almohadilla redondeada sin ramificar, carente de sombreros escalonados diferenciados, y posee aguijones mucho más largos (1–5 cm). Hericium coralloides y Hericium alpestre desarrollan cuerpos fructíferos finamente ramificados de aspecto coralino, creciendo este último sobre madera de coníferas. Climacodon septentrionalis produce repisas más densas, planas y regularmente en abanico cuya superficie superior es áspera o pelosa en lugar de espinosa. Spongipellis pachyodon crece de manera más resupinada, con sombreros más pequeños, superficie superior fieltrado-fibrosa en lugar de espinosa y carne flexible pero tenaz. Hydnum repandum y Hydnum rufescens presentan aguijones bajo un sombrero liso sostenido por un pie central y fructifican en el suelo en lugar de sobre madera.",
+      "notes": "Estrechamente ligada a bosques maduros de frondosas con abundante madera muerta de gran diámetro, esta especie es sensible a la silvicultura intensiva y a la retirada de madera muerta, y figura como amenazada o en listas rojas en varios países europeos, incluidos Alemania, los Países Bajos, la República Checa y Hungría. Sus extractos han sido estudiados por sus propiedades neuroprotectoras, antioxidantes, antimicrobianas y antiinflamatorias."
+    },
+    "et": {
+      "description": "Haruldane puitu lagundav narmikseen, mille viljakehad kasvavad üksteist katvate riiuljate korrustena surnud või surevatel lehtpuudel, eriti pöögil, vanades lehtmetsades. Liik esineb hajusalt parasvöötme Euraasias – Lõuna-Suurbritanniast läbi Kesk-, Põhja- ja Ida-Euroopa kuni Lääne-Siberini – ning harva ka Põhja-Ameerikas, kuid ei ole kusagil sage.",
+      "cap": "Üksikud kübarad on 3–15 cm laiad ja 2–3 cm paksud, kasvades alusel kokku ebakorrapärasteks, üksteist katvateks konsooljateks kogumikeks läbimõõduga 5–25 cm (vahel kuni 30 cm). Karbi- kuni lehvikukujulised kübarad on algul kumerad, hiljem lamenevad või muutuvad kergelt nõgusaks; serv on terav, laineline, ebakorrapäraselt hõlmine ning sageli krussis või narmastunud. Värskelt on kübarad valged kuni kreemikad – vahel õrnalt roosaka või lõheroosa varjundiga – ning muutuvad vananedes kahvatukollaseks, soojaks ookerkollaseks või kollakaspruuniks. Ülapind on ebatasane, muhklik ning iseloomulikult kaetud lühikeste, tömpide, ebakorrapäraselt suunatud steriilsete narmaste ja näsaliste moodustistega.",
+      "hymenium": "Alapinnal paiknevad tihedalt rippuvad, saledad, teravatipulised koonilised narmad pikkusega 5–15 mm (enamasti 7–15 mm), mis ripuvad vertikaalselt nagu tillukesed jääpurikad. Noorelt valkjad kuni kreemikad või kahvatulõheroosad narmad muutuvad vananedes ja kuivades kollakaks, ookerjaks või tuhmpruunikaks. Basiidiumid on piklikud, nuikujulised, kahe- kuni neljaeosed ja mõõtmetega 15–22 × 5–6,5 µm; neid saadavad piklikud, ussikujulised teralise sisuga glöotsüstiidid, tõelised hümeenitsüstiidid aga puuduvad.",
+      "stipe": "Puudub; üksteist katvad lehvikukujulised kübarad on jalatud, kinnitudes külgmiselt otse puidule või sulandudes laiaks, paksuks jalatuks alusmassiks.",
+      "flesh": "Paks, tihe ja valge kuni kreemikas (vahel kahvaturoosa varjundiga), vigastamisel või kuivamisel kolletuv. Noorena on seeneliha pehme, mahlane ja kergelt habras, kuid muutub vananedes peagi sitkeks, kiuliseks ja korkjalt nahkjaks. Maitse on mahe ning lõhn värsketel noortel viljakehadel meeldivalt magusalt puuviljane või õrnalt aromaatne, kuid vananevatel ja lagunevatel viljakehadel tekib tugev, ebameeldiv või iiveldama ajav lõhn.",
+      "sporePrint": "Valge. Basidiospoorid on mõõtmetega 3–4,5 × 2,5–4 µm, peaaegu kerajad kuni laielt ellipsoidsed, siledad, idupoorita ja amüloidsed.",
+      "habitat": "Saprotroofne ja kohati nekrotroofne haavaparasiit, mis tekitab valgemädanikku vanade lehtpuude seisvatel surnud tüvedel, lamatüvedel, jämedatel okstel ja kändudel – peamiselt pöögil (Fagus sylvatica), harvem kasel, tammel, valgepöögil, saarel, mägivahtral, jalakal või paplil – puutumatutes vanades lehtmetsades, parkides ja puiesteedel viljakatel muldadel. Samal kasvukohal annab see viljakehi harva üle ühe või kahe aasta ning esineb suures osas Euroopast juunist või juulist novembrini (tippaeg idapoolsetes piirkondades juulist septembrini ja Kesk-Euroopas augustist novembrini).",
+      "uses": "Noorelt ja värskelt söödav, maheda maitse ja õrna tekstuuriga, mida on võrreldud kala või õrna lihaga, kuigi vanemad viljakehad muutuvad kiiresti sitkeks ja ebameeldiva lõhnaga. Harulduse tõttu suures osas levilast ei soovitata seda korjata.",
+      "confusion": "Hericium erinaceus moodustab harunemata, ümara padjandi ilma selgete korruseliste kübarateta ning selle narmad on palju pikemad (1–5 cm). Hericium coralloides ja Hericium alpestre moodustavad rikkalikult harunevaid koralljaid viljakehi, kusjuures viimane kasvab okaspuupuidul. Climacodon septentrionalis moodustab tihedamaid, lamedamaid ja korrapärasemalt lehvikukujulisi kübaraid, mille ülapind on krobeline või karvane, mitte narmaline. Spongipellis pachyodon kasvab rohkem liibunult, väiksemate kübaratega, viltjalt kiulise (mitte narmalise) ülapinna ja elastselt sitke seenelihaga. Hydnum repandum ja Hydnum rufescens kannavad narmaid sileda kübara all kesksel jalal ning kasvavad maapinnal, mitte puidul.",
+      "notes": "Tihedalt seotud vanade lehtmetsadega, kus leidub rohkelt jämedat surnud puitu; liik on tundlik intensiivse metsamajanduse ja surnud puidu eemaldamise suhtes ning on kantud ohustatud liikide või punasesse nimestikku mitmes Euroopa riigis, sealhulgas Saksamaal, Madalmaades, Tšehhis ja Ungaris. Ekstrakte on uuritud neuroprotektiivsete, antioksüdantsete, antimikroobsete ja põletikuvastaste omaduste osas."
+    },
+    "fa": {
+      "description": "قارچی نادر، چوب‌پوسان و خاردار است که به‌صورت طبقه‌های هم‌پوشان و طاقچه‌مانند روی درختان پهن‌برگ مرده یا در حال مرگ، به‌ویژه راش، در جنگل‌های پهن‌برگ کهنسال میوه می‌دهد. این گونه به‌طور پراکنده در سراسر اوراسیای معتدل — از جنوب بریتانیا و اروپای مرکزی، شمالی و شرقی تا سیبری غربی — یافت می‌شود و گزارش‌های اندکی از آن در آمریکای شمالی ثبت شده است، اما در هیچ‌جا فراوان نیست.",
+      "cap": "کلاهک‌های منفرد ۳–۱۵ سانتی‌متر عرض و ۲–۳ سانتی‌متر ضخامت دارند و در پایه به هم می‌پیوندند تا خوشه‌هایی نامنظم، هم‌پوشان و طاقچه‌مانند با پهنای ۵–۲۵ سانتی‌متر (گاه تا ۳۰ سانتی‌متر) بسازند. کلاهک‌ها صدفی تا بادبزنی‌شکل‌اند و در ابتدا محدب بوده و سپس مسطح یا اندکی فرورفته می‌شوند؛ لبه‌های آن‌ها تیز، موج‌دار، با لب‌های نامنظم و اغلب پیچیده یا ریش‌ریش است. رنگ آن‌ها در حالت تازه سفید تا کرم — گاه با ته‌رنگ صورتی کمرنگ یا سالمونی — است و با افزایش سن به زرد کمرنگ، اخرایی گرم یا قهوه‌ای مایل به زرد تغییر می‌کند. سطح بالایی ناهموار و برآمده است و به‌طور شاخص با خارهای عقیم کوتاه، کند و نامنظم و زگیل‌مانند پوشیده شده است.",
+      "hymenium": "سطح زیرین دارای خارهای مخروطی متراکم، آویزان، باریک و نوک‌تیز به طول ۵–۱۵ میلی‌متر (بیشتر ۷–۱۵ میلی‌متر) است که به‌طور عمودی مانند قندیل‌های کوچک آویزان‌اند. این خارها در جوانی مایل به سفید تا کرم یا سالمونی کمرنگ‌اند و با افزایش سن و خشک شدن به زرد، اخرایی یا قهوه‌ای کدر می‌گرایند. بازیدی‌ها کشیده، چماقی‌شکل و دو تا چهارهاگی هستند و اندازه آن‌ها ۱۵–۲۲ × ۵–۶٫۵ میکرومتر است؛ همراه با گلوئوسیستیدهای کشیده و کرم‌مانند با محتویات دانه‌دار، و فاقد سیستیدهای هیمنیالی حقیقی.",
+      "stipe": "ندارد؛ کلاهک‌های بادبزنی و هم‌پوشان بدون ساقه بوده و به‌طور مستقیم و جانبی به چوب می‌چسبند یا در توده‌ای پهن، ضخیم و بی‌ساقه در پایه به هم جوش می‌خورند.",
+      "flesh": "ضخیم، متراکم و سفید تا کرم (گاه با ته‌رنگ صورتی کمرنگ) است و در اثر ضربه یا خشک شدن زرد می‌شود. در جوانی نرم، آبدار و اندکی شکننده است، اما با افزایش سن به‌سرعت سفت، الیافی و چوب‌پنبه‌ای-چرمی می‌شود. طعم آن ملایم و بویش در اندام‌های میوه‌دهنده جوان و تازه شیرین-میوه‌ای دلپذیر یا اندکی معطر است، اما نمونه‌های پیر و در حال پوسیدن بویی تند، ناخوشایند یا تهوع‌آور پیدا می‌کنند.",
+      "sporePrint": "سفید. بازیدیوسپورها ۳–۴٫۵ × ۲٫۵–۴ میکرومتر، تقریباً کروی تا پهن‌بیضوی، صاف، بدون منفذ جوانه‌زنی و آمیلوئید هستند.",
+      "habitat": "ساپروتروف و گاه انگل نکروتروف زخم‌ها است که موجب پوسیدگی سفید در تنه‌های مرده ایستاده، تنه‌های افتاده، شاخه‌های ضخیم و کنده‌های درختان پهن‌برگ کهنسال — عمدتاً راش (Fagus sylvatica) و کمتر توس، بلوط، ممرز، زبان‌گنجشک، افرا، نارون یا صنوبر — در جنگل‌های پهن‌برگ کهنسال دست‌نخورده، پارک‌ها و خیابان‌های درخت‌کاری‌شده روی خاک‌های حاصلخیز می‌شود. به‌ندرت بیش از یک یا دو سال در یک محل میوه می‌دهد و در بخش بزرگی از اروپا از ژوئن یا ژوئیه تا نوامبر ظاهر می‌شود (با اوج رویش از ژوئیه تا سپتامبر در مناطق شرقی و از اوت تا نوامبر در اروپای مرکزی).",
+      "uses": "در جوانی و تازگی خوراکی است و طعمی ملایم و بافتی لطیف شبیه ماهی یا گوشت نرم دارد، اما نمونه‌های بالغ به‌سرعت سفت و بدبو می‌شوند. به‌دلیل کمیابی در بخش عمده گستره پراکنش آن، چیدن آن به‌طور گسترده توصیه نمی‌شود.",
+      "confusion": "Hericium erinaceus بالشتکی گرد و بدون انشعاب و فاقد کلاهک‌های طبقه‌ای مشخص می‌سازد و خارهای بسیار بلندتری (۱–۵ سانتی‌متر) دارد. Hericium coralloides و Hericium alpestre اندام‌های میوه‌دهنده مرجانی‌شکل و به‌شدت منشعب تولید می‌کنند که گونه دوم روی چوب سوزنی‌برگان می‌روید. Climacodon septentrionalis طاقچه‌هایی متراکم‌تر، تخت‌تر و بادبزنی‌تر و منظم‌تر می‌سازد که سطح بالایی آن‌ها به‌جای خاردار، زبر یا کرک‌دار است. Spongipellis pachyodon بیشتر به‌صورت چسبیده به بستر با کلاهک‌های کوچک‌تر، سطح بالایی نمدی-الیافی به‌جای خاردار و گوشتی انعطاف‌پذیر-سفت رشد می‌کند. Hydnum repandum و Hydnum rufescens دارای خارهایی در زیر کلاهکی صاف روی ساقه‌ای مرکزی هستند و به‌جای چوب، روی زمین می‌رویند.",
+      "notes": "این گونه که پیوند نزدیکی با جنگل‌های پهن‌برگ کهنسال دارای چوب‌های مرده قطور و فراوان دارد، نسبت به جنگل‌داری فشرده و جمع‌آوری چوب‌های مرده حساس است و در چند کشور اروپایی از جمله آلمان، هلند، جمهوری چک و مجارستان در فهرست گونه‌های در معرض تهدید یا فهرست سرخ قرار دارد. عصاره‌های آن از نظر ویژگی‌های محافظت‌کننده عصبی، آنتی‌اکسیدانی، ضدمیکروبی و ضدالتهابی مطالعه شده‌اند."
+    },
+    "fi": {
+      "description": "Harvinainen puuta lahottava orakassieni, joka muodostaa limittäisiä, hyllymäisiä kerroksia kuolleille tai kuoleville lehtipuille, erityisesti pyökille, varttuneissa lehtimetsissä. Se esiintyy hajanaisesti lauhkeassa Euraasiassa – Etelä-Britanniasta Keski-, Pohjois- ja Itä-Euroopan kautta Länsi-Siperiaan – sekä niukasti Pohjois-Amerikassa, mutta ei ole missään yleinen.",
+      "cap": "Yksittäiset lakit ovat 3–15 cm leveitä ja 2–3 cm paksuja, ja ne kasvavat tyvestään yhteen epäsäännöllisiksi, limittäisiksi, kääpämäisiksi ryhmiksi, joiden leveys on 5–25 cm (joskus jopa 30 cm). Simpukka- tai viuhkamaiset lakit ovat aluksi kuperia ja myöhemmin tasoittuvia tai hieman kuopalle painuvia, ja niiden reuna on terävä, aaltoileva, epäsäännöllisesti liuskoittunut sekä usein käpertynyt tai ripsureunainen. Tuoreena ne ovat valkoisia tai kermanvalkoisia – toisinaan heikosti vaaleanpunertavia tai lohenpunaisia – ja muuttuvat vanhemmiten vaaleankeltaisiksi, lämpimän okrankeltaisiksi tai kellanruskeiksi. Yläpinta on epätasainen, muhkurainen ja lajille tyypillisesti lyhyiden, tylppien, eri suuntiin osoittavien steriilien piikkien ja syylämäisten ulokkeiden peittämä.",
+      "hymenium": "Alapinnalla on tiheässä riippuvia, hoikkia ja teräväkärkisiä kartiomaisia piikkejä, jotka ovat 5–15 mm (useimmiten 7–15 mm) pitkiä ja roikkuvat pystysuoraan pienten jääpuikkojen tavoin. Nuorena valkeahkot, kermanvalkoiset tai vaalean lohenpunaiset piikit kellastuvat vanhemmiten ja kuivuessaan okrankeltaisiksi tai himmeän ruskehtaviksi. Basidit ovat pitkänomaisia, nuijamaisia, kaksi- tai neli-itiöisiä ja kooltaan 15–22 × 5–6,5 µm; niiden joukossa on pitkänomaisia, matomaisia ja jyvässisältöisiä gleokystidejä, kun taas varsinaiset hymenokystidit puuttuvat.",
+      "stipe": "Puuttuu; limittäiset, viuhkamaiset lakit ovat jalattomia ja kiinnittyvät suoraan sivultaan puuhun tai sulautuvat leveäksi, paksuksi, jalattomaksi tyvimassaksi.",
+      "flesh": "Paksua, kiinteää ja valkoista tai kermanvalkoista (toisinaan hennosti vaaleanpunaista), vahingoittuessa tai kuivuessa kellastuvaa. Nuorena malto on pehmeää, mehukasta ja hieman haurasta, mutta muuttuu iän myötä nopeasti sitkeäksi, säikeiseksi ja korkkimaisen nahkeaksi. Maku on mieto ja tuoksu tuoreissa nuorissa itiöemissä miellyttävän makeahkon hedelmäinen tai miedosti aromaattinen, mutta vanhenevat ja hajoavat itiöemät kehittävät voimakkaan, epämiellyttävän tai kuvottavan hajun.",
+      "sporePrint": "Valkoinen. Basidioitiöt ovat kooltaan 3–4,5 × 2,5–4 µm, lähes pallomaisia tai leveän soikeita, sileitä, ilman ituhuokosta ja amyloideja.",
+      "habitat": "Lahottaja (saprotrofi) ja toisinaan nekrotrofinen haavaloinen, joka aiheuttaa valkolahoa vanhojen lehtipuiden kuolleilla pystyrungoilla, maapuilla, paksuilla oksilla ja kannoilla – pääasiassa pyökillä (Fagus sylvatica) ja harvemmin koivulla, tammella, valkopyökillä, saarnella, vuorivaahteralla, jalavalla tai poppelilla – koskemattomissa vanhoissa lehtimetsissä, puistoissa ja puukujanteissa ravinteikkailla mailla. Se tuottaa itiöemiä harvoin samalla kasvupaikalla yhtä tai kahta vuotta pidempään ja esiintyy suuressa osassa Eurooppaa kesä- tai heinäkuusta marraskuuhun (huippu itäisillä alueilla heinäkuusta syyskuuhun ja Keski-Euroopassa elokuusta marraskuuhun).",
+      "uses": "Nuorena ja tuoreena syötävä; sen mieto maku ja murea rakenne muistuttavat kalaa tai mureaa lihaa, mutta vanhemmat itiöemät muuttuvat nopeasti sitkeiksi ja pahanhajuisiksi. Lajin harvinaisuuden vuoksi sen keräämistä ei suositella suurimmassa osassa levinneisyysaluetta.",
+      "confusion": "Hericium erinaceus muodostaa haarattoman, pyöreähkön tyynyn ilman selkeitä kerroksittaisia lakkeja, ja sen piikit ovat paljon pidemmät (1–5 cm). Hericium coralloides ja Hericium alpestre kehittävät runsaasti haarautuvia, korallimaisia itiöemiä, ja jälkimmäinen kasvaa havupuulla. Climacodon septentrionalis muodostaa tiiviimpiä, litteämpiä ja säännöllisemmin viuhkamaisia hyllyjä, joiden yläpinta on karkea tai karvainen eikä piikkinen. Spongipellis pachyodon kasvaa enemmän alustanmyötäisesti, sen lakit ovat pienemmät, yläpinta huopamaisen kuituinen piikkien sijaan ja malto joustavan sitkeää. Hydnum repandum ja Hydnum rufescens kantavat piikkejä sileän lakin alapinnalla keskisen jalan varassa ja kasvavat maassa puun sijaan.",
+      "notes": "Laji on tiiviisti sidoksissa vanhoihin lehtimetsiin, joissa on runsaasti järeää lahopuuta; se on herkkä tehokkaalle metsätaloudelle ja lahopuun poistamiselle, ja se on luokiteltu uhanalaiseksi tai merkitty punaiselle listalle useissa Euroopan maissa, kuten Saksassa, Alankomaissa, Tšekissä ja Unkarissa. Lajin uutteita on tutkittu hermostoa suojaavien, antioksidanttisten, antimikrobisten ja tulehdusta hillitsevien ominaisuuksien vuoksi."
+    },
+    "fr": {
+      "description": "Rare champignon lignicole à aiguillons qui fructifie en consoles superposées et imbriquées sur les arbres feuillus morts ou dépérissants, en particulier le hêtre, dans les forêts de feuillus matures. Disséminé dans toute l'Eurasie tempérée — du sud de la Grande-Bretagne jusqu'à la Sibérie occidentale en passant par l'Europe centrale, septentrionale et orientale — et rarement signalé en Amérique du Nord, il n'est commun nulle part.",
+      "cap": "Les chapeaux individuels mesurent 3–15 cm de large et 2–3 cm d'épaisseur, se soudant à la base en amas irréguliers, imbriqués et en consoles de 5–25 cm (parfois jusqu'à 30 cm) d'envergure. En forme de coquille à d'éventail, d'abord convexes puis s'aplatissant ou se déprimant légèrement, ils présentent une marge mince, ondulée, irrégulièrement lobée et souvent enroulée ou frangée. Blancs à crème à l'état frais — parfois nuancés de rose pâle ou de saumon — ils jaunissent avec l'âge pour devenir jaune pâle, ocre chaud ou brun jaunâtre. La face supérieure est inégale, bosselée et typiquement couverte d'aiguillons stériles courts, obtus, orientés irrégulièrement et de protubérances verruqueuses.",
+      "hymenium": "La face inférieure porte des aiguillons coniques, fins, pointus, pendants et très serrés, mesurant 5–15 mm (le plus souvent 7–15 mm) de long, suspendus verticalement tels de minuscules glaçons. Blanchâtres à crème ou saumon pâle chez les jeunes spécimens, les aiguillons virent au jaune, à l'ocre ou au brunâtre terne avec l'âge et en séchant. Les basides sont allongées, clavées, bi- à tétrasporiques, et mesurent 15–22 × 5–6,5 µm, accompagnées de gléocystides allongées et vermiformes à contenu granuleux, sans véritables cystides hyméniales.",
+      "stipe": "Absent ; les chapeaux imbriqués en éventail sont sessiles, fixés directement et latéralement au bois ou soudés en une masse basale large, épaisse et dépourvue de pied.",
+      "flesh": "Épaisse, compacte et blanche à crème (parfois teintée de rose pâle), jaunissant au froissement ou en séchant. Tendre, juteuse et un peu cassante dans la jeunesse, elle devient rapidement tenace, fibreuse et subéreuse à coriace avec l'âge. La saveur est douce et l'odeur agréablement douceâtre-fruitée ou légèrement aromatique chez les jeunes carpophores frais, mais les spécimens âgés et en décomposition dégagent une odeur forte, désagréable ou nauséabonde.",
+      "sporePrint": "Blanche. Les basidiospores mesurent 3–4,5 × 2,5–4 µm, sont subglobuleuses à largement ellipsoïdes, lisses, dépourvues de pore germinatif et amyloïdes.",
+      "habitat": "Saprotrophe et occasionnellement parasite nécrotrophe de blessure, provoquant une pourriture blanche sur les troncs morts sur pied, les billes tombées, les grosses branches et les souches de vieux arbres feuillus — principalement le hêtre (Fagus sylvatica), plus rarement le bouleau, le chêne, le charme, le frêne, l'érable sycomore, l'orme ou le peuplier — dans les forêts de feuillus anciennes non perturbées, les parcs et les allées arborées sur sols fertiles. Il fructifie rarement au même endroit plus d'un ou deux ans, apparaissant de juin ou juillet à novembre dans une grande partie de l'Europe (avec un pic de juillet à septembre dans les régions orientales et d'août à novembre en Europe centrale).",
+      "uses": "Comestible jeune et frais, offrant une saveur douce et une texture tendre comparée à celle du poisson ou d'une viande tendre, bien que les exemplaires matures deviennent vite coriaces et malodorants. En raison de sa rareté dans une grande partie de son aire de répartition, sa cueillette est largement déconseillée.",
+      "confusion": "Hericium erinaceus forme un coussinet arrondi non ramifié, dépourvu de chapeaux étagés distincts, et porte des aiguillons beaucoup plus longs (1–5 cm). Hericium coralloides et Hericium alpestre forment des carpophores finement ramifiés d'aspect coralloïde, le second poussant sur bois de conifères. Climacodon septentrionalis produit des consoles plus denses, plus plates et plus régulièrement en éventail, dont la face supérieure est rugueuse ou poilue plutôt que couverte d'aiguillons. Spongipellis pachyodon croît de manière plus résupinée, avec des chapeaux plus petits, une face supérieure feutrée-fibreuse plutôt qu'aiguillonnée et une chair souple mais tenace. Hydnum repandum et Hydnum rufescens portent des aiguillons sous un chapeau lisse muni d'un pied central et fructifient au sol plutôt que sur le bois.",
+      "notes": "Étroitement liée aux forêts de feuillus anciennes riches en bois mort de gros diamètre, cette espèce est sensible à la sylviculture intensive ainsi qu'au retrait du bois mort et figure comme menacée ou sur les listes rouges de plusieurs pays européens, notamment l'Allemagne, les Pays-Bas, la République tchèque et la Hongrie. Ses extraits ont été étudiés pour leurs propriétés neuroprotectrices, antioxydantes, antimicrobiennes et anti-inflammatoires."
+    },
+    "he": {
+      "description": "פטרייה נדירה מפרקת עץ בעלת שיניים, המניבה גופי פרי בקומות חופפות דמויות מדפים על עצים נשירים מתים או גוססים, במיוחד אשור, ביערות רחבי עלים בוגרים. היא פזורה ברחבי אירואסיה הממוזגת — מדרום בריטניה דרך מרכז, צפון ומזרח אירופה ועד מערב סיביר — ותועדה בדלילות בצפון אמריקה, ואינה נפוצה בשום מקום.",
+      "cap": "רוחב הכובעים הבודדים 3–15 ס\"מ ועוביים 2–3 ס\"מ, והם מתאחים בבסיסם לצבירים לא סדירים, חופפים ודמויי מדפים ברוחב כולל של 5–25 ס\"מ (ולעיתים עד 30 ס\"מ). צורתם כצדפה עד מניפה; בתחילה הם קמורים ולאחר מכן משתטחים או נעשים שקועים קלות, עם שוליים חדים, גליים, מאונים באופן לא סדיר ולעיתים קרובות מסולסלים או מצויצים. צבעם לבן עד קרם כשהם טריים — לעיתים בגוון ורדרד קלוש או סלמון — ועם ההזדקנות הם מצהיבים לצהוב חיוור, אוכרה חמים או חום-צהבהב. פני השטח העליונים אינם אחידים, גבשושיים ומכוסים באופן אופייני בשיניים עקרות קצרות וקהות הפונות לכיוונים שונים ובבליטות יבלתיות.",
+      "hymenium": "צדו התחתון נושא שיניים חרוטיות צפופות, תלויות, דקות ומחודדות באורך 5–15 מ\"מ (בעיקר 7–15 מ\"מ), התלויות אנכית כנטיפי קרח זעירים. בצעירותן צבע השיניים לבנבן עד קרם או סלמון חיוור, ועם ההזדקנות וההתייבשות הן מצהיבות לאוכרה או לחום עמום. הבסידיות מוארכות, דמויות אלה, בעלות שניים עד ארבעה נבגים, וממדיהן 15–22 × 5–6.5 מיקרומטר, והן מלוות בגלאוציסטידות מוארכות דמויות תולעת בעלות תוכן גרגירי, ללא ציסטידות הימניאליות אמיתיות.",
+      "stipe": "חסרה; הכובעים החופפים דמויי המניפה יושבים ישירות וצדדית על העץ או מתאחים למסה בסיסית רחבה, עבה וחסרת רגל.",
+      "flesh": "עבה, מוצק ולבן עד קרם (לעיתים בגוון ורוד חיוור), ומצהיב בעת פגיעה או התייבשות. בצעירותו הוא רך, עסיסי ושביר מעט, אך במהרה נעשה קשיח, סיבי ודמוי שעם או עור עם ההזדקנות. הטעם עדין והריח מתקתק-פירותי נעים או ארומטי קל בגופי פרי צעירים וטריים, אך פרטים מזדקנים ומתפרקים מפתחים ריח חזק, לא נעים או מעורר בחילה.",
+      "sporePrint": "לבן. הבסידיוספורים בגודל 3–4.5 × 2.5–4 מיקרומטר, כמעט כדוריים עד אליפסואידיים רחבים, חלקים, ללא נקב נביטה ועמילניים (אמילואידיים).",
+      "habitat": "סאפרוטרופית ולעיתים טפילת פצעים נקרוטרופית, הגורמת לריקבון לבן על גזעים מתים עומדים, גזעים שנפלו, ענפים עבים וגדמים של עצים רחבי עלים עתיקים — בעיקר אשור (Fagus sylvatica), ולעיתים רחוקות יותר שדר, אלון, קרפינוס, מילה, אדר, אולמוס או צפצפה — ביערות נשירים עתיקים ובלתי מופרעים, בפארקים ובשדרות עצים על קרקעות פוריות. לעיתים נדירות היא מניבה באותו אתר יותר משנה או שנתיים, ומופיעה מיוני או יולי ועד נובמבר ברחבי רוב אירופה (עם שיא מיולי עד ספטמבר באזורים המזרחיים ומאוגוסט עד נובמבר במרכז אירופה).",
+      "uses": "אכילה כשהיא צעירה וטרייה, בעלת טעם עדין ומרקם רך המושווה לדג או לבשר רך, אך פרטים בוגרים נעשים במהרה קשיחים ובעלי ריח רע. בשל נדירותה ברחבי רוב תחום תפוצתה, ליקוטה אינו מומלץ כלל.",
+      "confusion": "Hericium erinaceus יוצרת כרית עגולה ובלתי מסועפת ללא כובעים מדורגים מובחנים ונושאת שיניים ארוכות בהרבה (1–5 ס\"מ). Hericium coralloides ו-Hericium alpestre מפתחות גופי פרי מסועפים ומורכבים דמויי אלמוג, כאשר המין השני גדל על עץ מחטניים. Climacodon septentrionalis יוצרת מדפים צפופים יותר, שטוחים יותר ובעלי צורת מניפה סדירה יותר, שפניהם העליונים מחוספסים או שעירים ולא קוצניים. Spongipellis pachyodon גדלה באופן צמוד יותר למצע עם כובעים קטנים יותר, פנים עליונים לבדיים-סיביים במקום קוצניים ובשר גמיש-קשיח. Hydnum repandum ו-Hydnum rufescens נושאות שיניים מתחת לכובע חלק על רגל מרכזית ומניבות על הקרקע ולא על עץ.",
+      "notes": "מין זה קשור קשר הדוק ליערות נשירים עתיקים עשירים בעץ מת עבה, רגיש לייעור אינטנסיבי ולפינוי עץ מת, ורשום כמין מאוים או ברשימות אדומות בכמה מדינות באירופה, ובהן גרמניה, הולנד, צ'כיה והונגריה. תמציות ממנו נחקרו בשל תכונות נוירופרוטקטיביות, נוגדות חמצון, אנטי-מיקרוביאליות ואנטי-דלקתיות."
+    },
+    "hi": {
+      "description": "यह लकड़ी सड़ाने वाला एक दुर्लभ दांतेदार कवक है जो परिपक्व चौड़ी पत्ती वाले वनों में मृत या मरणासन्न पर्णपाती पेड़ों, विशेषकर बीच पर, एक-दूसरे पर चढ़ी हुई ताक-जैसी परतों में फलता है। समशीतोष्ण यूरेशिया में — दक्षिणी ब्रिटेन से लेकर मध्य, उत्तरी और पूर्वी यूरोप होते हुए पश्चिमी साइबेरिया तक — बिखरे रूप में पाया जाने वाला और उत्तरी अमेरिका में विरले दर्ज किया गया यह कवक कहीं भी सामान्य नहीं है।",
+      "cap": "अलग-अलग टोपियाँ 3–15 सेमी चौड़ी और 2–3 सेमी मोटी होती हैं, जो आधार पर जुड़कर अनियमित, एक-दूसरे पर चढ़े हुए ताक-जैसे गुच्छे बनाती हैं जिनका फैलाव 5–25 सेमी (कभी-कभी 30 सेमी तक) होता है। सीप से पंखे के आकार की और शुरू में उत्तल होने के बाद चपटी या हल्की धंसी हुई हो जाने वाली इन टोपियों के किनारे तीखे, लहरदार, अनियमित रूप से पालियुक्त और अक्सर मुड़े हुए या झालरदार होते हैं। ताज़ा होने पर ये सफेद से क्रीम रंग की होती हैं — कभी-कभी हल्की गुलाबी या सैल्मन आभा के साथ — और उम्र बढ़ने पर हल्के पीले, गहरे गेरुए या पीले-भूरे रंग की हो जाती हैं। ऊपरी सतह असमान, ऊबड़-खाबड़ होती है और विशिष्ट रूप से छोटे, कुंद, अनियमित दिशा वाले बंध्य कांटों तथा मस्सेदार उभारों से ढकी रहती है।",
+      "hymenium": "निचली सतह पर घने, लटकते हुए, पतले और तीखे नुकीले शंक्वाकार दांते होते हैं जिनकी लंबाई 5–15 मिमी (अधिकांशतः 7–15 मिमी) होती है और जो छोटे हिमस्तंभों की तरह लंबवत लटकते हैं। युवावस्था में ये दांते सफेदी लिए हुए से क्रीम या हल्के सैल्मन रंग के होते हैं, तथा उम्र बढ़ने और सूखने पर पीले से गेरुए या फीके भूरे हो जाते हैं। बेसिडिया लंबे, गदाकार, दो से चार बीजाणु वाले और 15–22 × 5–6.5 µm आकार के होते हैं, जिनके साथ दानेदार सामग्री वाले लंबे, कृमि-जैसे ग्लियोसिस्टिडिया पाए जाते हैं, जबकि वास्तविक हाइमीनियल सिस्टिडिया अनुपस्थित होते हैं।",
+      "stipe": "अनुपस्थित; एक-दूसरे पर चढ़ी हुई पंखे के आकार की टोपियाँ अवृंत होती हैं और सीधे पार्श्व रूप से लकड़ी से जुड़ी होती हैं या एक चौड़े, मोटे, डंठल-रहित आधारीय पिंड में जुड़ जाती हैं।",
+      "flesh": "मोटा, ठोस और सफेद से क्रीम रंग का (कभी-कभी हल्की गुलाबी आभा लिए हुए) होता है, जो चोट लगने या सूखने पर पीला पड़ जाता है। युवावस्था में यह नरम, रसदार और थोड़ा भंगुर होता है, लेकिन उम्र बढ़ने के साथ जल्दी ही कठोर, रेशेदार और कॉर्क-चर्मिल हो जाता है। ताज़ा युवा फलनकायों में स्वाद सौम्य और गंध सुखद मीठी-फलदार या हल्की सुगंधित होती है, किंतु पुराने और सड़ते हुए नमूनों में तेज़, अप्रिय या मिचली पैदा करने वाली गंध विकसित हो जाती है।",
+      "sporePrint": "सफेद। बेसिडियोबीजाणु 3–4.5 × 2.5–4 µm, लगभग गोलाकार से चौड़े दीर्घवृत्ताकार, चिकने, अंकुरण छिद्र रहित और ऐमिलॉइड होते हैं।",
+      "habitat": "यह एक मृतोपजीवी और कभी-कभी घावों का ऊतकक्षयी परजीवी कवक है, जो उपजाऊ मिट्टी पर स्थित प्राचीन अविक्षुब्ध पर्णपाती वनों, पार्कों और वृक्षारोपित मार्गों में पुराने चौड़ी पत्ती वाले पेड़ों — मुख्यतः बीच (Fagus sylvatica) और कम बार बर्च, ओक, हॉर्नबीम, ऐश, सिकमोर, एल्म या पॉपलर — के मृत खड़े तनों, गिरे हुए लट्ठों, मोटी शाखाओं और ठूंठों पर सफेद सड़न पैदा करता है। यह शायद ही कभी एक ही स्थान पर एक या दो वर्ष से अधिक समय तक फलता है और यूरोप के अधिकांश भागों में जून या जुलाई से नवंबर तक दिखाई देता है (पूर्वी क्षेत्रों में जुलाई से सितंबर और मध्य यूरोप में अगस्त से नवंबर तक चरम पर)।",
+      "uses": "युवा और ताज़ा होने पर खाद्य है; इसका स्वाद सौम्य और बनावट कोमल होती है जिसकी तुलना मछली या नरम मांस से की जाती है, हालांकि परिपक्व नमूने जल्दी ही सख्त और दुर्गंधयुक्त हो जाते हैं। अपने अधिकांश वितरण क्षेत्र में दुर्लभ होने के कारण इसका संग्रहण व्यापक रूप से हतोत्साहित किया जाता है।",
+      "confusion": "Hericium erinaceus स्पष्ट परतदार टोपियों के बिना एक अशाखित, गोल गद्दी-जैसा रूप बनाता है और इसमें कहीं अधिक लंबे कांटे (1–5 सेमी) होते हैं। Hericium coralloides और Hericium alpestre जटिल रूप से शाखित, प्रवाल-जैसे फलनकाय विकसित करते हैं, जिनमें बाद वाला शंकुधारी लकड़ी पर उगता है। Climacodon septentrionalis अधिक घनी, चपटी और नियमित पंखे के आकार की ताकें बनाता है जिनकी ऊपरी सतह कांटेदार होने के बजाय खुरदरी या रोएँदार होती है। Spongipellis pachyodon छोटी टोपियों के साथ अधिक चिपके हुए रूप में उगता है, जिसकी ऊपरी सतह कांटेदार के बजाय नमदेदार-रेशेदार और गूदा लचीला-कठोर होता है। Hydnum repandum और Hydnum rufescens केंद्रीय डंठल पर चिकनी टोपी के नीचे कांटे धारण करते हैं और लकड़ी के बजाय ज़मीन पर फलते हैं।",
+      "notes": "प्रचुर मात्रा में बड़े व्यास वाली मृत लकड़ी वाले प्राचीन पर्णपाती वनों से घनिष्ठ रूप से जुड़ी यह प्रजाति सघन वानिकी और मृत लकड़ी हटाए जाने के प्रति संवेदनशील है, तथा जर्मनी, नीदरलैंड, चेक गणराज्य और हंगरी सहित कई यूरोपीय देशों में संकटग्रस्त या रेड-लिस्ट में सूचीबद्ध है। इसके अर्कों का तंत्रिका-सुरक्षात्मक, एंटीऑक्सीडेंट, रोगाणुरोधी और सूजन-रोधी गुणों के लिए अध्ययन किया गया है।"
+    },
+    "hr": {
+      "description": "Rijetka lignikolna gljiva s bodljama koja plodonosi u preklapajućim, stepenastim nizovima nalik policama na mrtvom ili odumirućem listopadnom drveću, osobito bukvi, u zrelim listopadnim šumama. Raspršeno se pojavljuje diljem umjerene Euroazije — od južne Britanije preko srednje, sjeverne i istočne Europe do zapadnog Sibira — te se rijetko bilježi u Sjevernoj Americi, ali nigdje nije česta.",
+      "cap": "Pojedinačni klobuci mjere 3–15 cm u širinu i 2–3 cm u debljinu, srastajući pri bazi u nepravilne, crijepasto preklapajuće skupine široke 5–25 cm (ponekad do 30 cm). Školjkastog do lepezastog oblika, isprva ispupčeni, a zatim spljošteni ili blago udubljeni, klobuci imaju oštar, valovit, nepravilno režnjevit te često uvijen ili resast rub. Svježi su bijeli do kremasti, ponekad s blagim ružičastim ili lososovim nijansama, a sa starošću žute do blijedožute, toplo oker ili žućkastosmeđe boje. Gornja površina je neravna, kvrgava i karakteristično prekrivena kratkim, tupim, nepravilno usmjerenim sterilnim bodljama i bradavičastim izraslinama.",
+      "hymenium": "Donja strana nosi gusto poredane, viseće, tanke, oštro zašiljene stožaste bodlje duge 5–15 mm (najčešće 7–15 mm), koje okomito vise poput minijaturnih siga. Bjelkaste do kremaste ili blijedolososove u mladosti, bodlje sa starošću i sušenjem požute do oker ili mutno smećkaste boje. Bazidiji su izduženi, batinasti, s dvije do četiri spore i veličine 15–22 × 5–6,5 µm, praćeni izduženim crvolikim gleocistidama sa zrnastim sadržajem, bez pravih himenijskih cistida.",
+      "stipe": "Stručak nedostaje; preklapajući lepezasti klobuci su sjedeći, prirasli izravno i bočno uz drvo ili srasli u široku, debelu bazu bez stručka.",
+      "flesh": "Meso je debelo, čvrsto i bijelo do kremasto (ponekad s blijedoružičastim tonom), a na pritisak ili pri sušenju žuti. Meko, sočno i donekle krhko u mladosti, sa starošću ubrzo postaje žilavo, vlaknasto i plutasto-kožasto. Okus je blag, a miris kod svježih mladih plodišta ugodno slatkasto-voćni ili blago aromatičan, dok stariji i truleći primjerci razvijaju jak, neugodan ili mučan miris.",
+      "sporePrint": "Bijel. Bazidiospore su veličine 3–4,5 × 2,5–4 µm, gotovo kuglaste do široko elipsoidne, glatke, bez klijne pore i amiloidne.",
+      "habitat": "Saprotrofni i povremeno nekrotrofni parazit rana koji uzrokuje bijelu trulež na mrtvim stojećim deblima, oborenim balvanima, debelim granama i panjevima starog listopadnog drveća — ponajviše obične bukve (Fagus sylvatica), a rjeđe breze, hrasta, graba, jasena, gorskog javora, brijesta ili topole — u očuvanim starim listopadnim šumama, parkovima i drvoredima na plodnim tlima. Rijetko plodonosi na istom mjestu dulje od jedne do dvije godine, pojavljujući se od lipnja ili srpnja do studenoga u većem dijelu Europe (s vrhuncem od srpnja do rujna u istočnim krajevima i od kolovoza do studenoga u srednjoj Europi).",
+      "uses": "Jestiva dok je mlada i svježa, blagog okusa i nježne teksture koja se uspoređuje s ribom ili nježnim mesom, iako zreli primjerci brzo postaju žilavi i neugodnog mirisa. Zbog rijetkosti u većem dijelu areala, njezino se branje općenito ne preporučuje.",
+      "confusion": "Hericium erinaceus oblikuje nerazgranat, zaobljen jastučić bez zasebnih stepenastih klobuka i nosi znatno dulje bodlje (1–5 cm). Hericium coralloides i Hericium alpestre razvijaju bogato razgranata, koraljasta plodišta, pri čemu potonja vrsta raste na drvu četinjača. Climacodon septentrionalis stvara gušće, plosnatije i pravilnije lepezaste klobuke čija je gornja površina hrapava ili dlakava umjesto bodljikave. Spongipellis pachyodon raste razlivenije s manjim klobucima, pustenasto-vlaknastom umjesto bodljikavom gornjom površinom i savitljivo-žilavim mesom. Hydnum repandum i Hydnum rufescens nose bodlje ispod glatkog klobuka na središnjem stručku i plodonose na tlu, a ne na drvu.",
+      "notes": "Usko vezana uz stare listopadne šume s obiljem krupnog mrtvog drva, ova je vrsta osjetljiva na intenzivno šumarstvo i uklanjanje mrtvog drva te je uvrštena među ugrožene vrste ili na crvene popise nekoliko europskih zemalja, uključujući Njemačku, Nizozemsku, Češku i Mađarsku. Njezini ekstrakti istraživani su zbog neuroprotektivnih, antioksidativnih, antimikrobnih i protuupalnih svojstava."
+    },
+    "hu": {
+      "description": "Ritka, fabontó, tüskés termőrétegű gomba, amely egymást cserépszerűen fedő, konzolos emeletekben terem idős lomberdők elhalt vagy pusztuló lombos fáin, különösen bükkön. Eurázsia mérsékelt övében szórványosan elterjedt – Dél-Angliától Közép-, Észak- és Kelet-Európán át Nyugat-Szibériáig –, Észak-Amerikából pedig csak ritkán jelezték, és sehol sem gyakori.",
+      "cap": "Az egyes kalapok 3–15 cm szélesek és 2–3 cm vastagok, tövüknél szabálytalan, egymást cserépszerűen fedő, konzolos csoportokba nőnek össze, amelyek átmérője 5–25 cm (ritkán akár 30 cm). Kagyló vagy legyező alakúak, kezdetben domborúak, később ellaposodnak vagy kissé bemélyednek; szélük éles, hullámos, szabálytalanul karéjos, gyakran begöngyölt vagy rojtos. Frissen fehérek vagy krémszínűek, olykor halvány rózsás vagy lazacos árnyalattal, idővel halványsárgára, meleg okkerre vagy sárgásbarnára színeződnek. Felső felszínük egyenetlen, gumós, és jellegzetesen rövid, tompa, szabálytalan irányú meddő tüskékkel, valamint szemölcsös kinövésekkel borított.",
+      "hymenium": "Alsó oldalát sűrűn álló, lecsüngő, karcsú, hegyes végű, kúp alakú tüskék borítják, amelyek 5–15 mm (többnyire 7–15 mm) hosszúak, és függőlegesen lógnak, mint apró jégcsapok. Fiatalon fehéresek, krémszínűek vagy halvány lazacosak, idővel és száradáskor okkersárgára vagy tompa barnásra színeződnek. A bazídiumok megnyúltak, bunkó alakúak, két- vagy négyspórásak, 15–22 × 5–6,5 µm méretűek; szemcsés tartalmú, megnyúlt, féregszerű gloeocisztídák kísérik őket, valódi himeniális cisztídák azonban hiányoznak.",
+      "stipe": "Nincs; az egymást fedő, legyező alakú kalapok ülők, oldalukkal közvetlenül a fához kapcsolódnak, vagy széles, vastag, tönk nélküli alapi tömeggé olvadnak össze.",
+      "flesh": "Vastag, tömör, fehér vagy krémszínű (olykor halvány rózsaszínes árnyalatú), sérülésre vagy száradáskor sárguló. Fiatalon puha, lédús és kissé törékeny, idővel azonban hamar szívóssá, rostossá és parafaszerűen bőrszerűvé válik. Íze enyhe, a friss, fiatal termőtestek illata kellemesen édeskés-gyümölcsös vagy enyhén aromás, de az idősödő és bomló példányok erős, kellemetlen vagy émelyítő szagot árasztanak.",
+      "sporePrint": "Fehér. A bazídiospórák 3–4,5 × 2,5–4 µm méretűek, csaknem gömbölydedek vagy szélesen ellipszoidok, simák, csírapórus nélküliek és amiloidok.",
+      "habitat": "Szaprotróf, alkalmanként nekrotróf sebparazita, amely fehérkorhadást okoz idős lombos fák – főként bükk (Fagus sylvatica), ritkábban nyír, tölgy, gyertyán, kőris, juhar, szil vagy nyár – elhalt álló törzsein, kidőlt rönkjein, vastag ágain és tuskóin, bolygatatlan, idős lomberdőkben, parkokban és fasorokban, termékeny talajokon. Ugyanazon a termőhelyen ritkán hoz termőtestet egy-két évnél tovább; Európa nagy részén júniustól vagy júliustól novemberig jelenik meg (keleti területeken július–szeptemberben, Közép-Európában augusztus–novemberben tetőzve).",
+      "uses": "Fiatalon és frissen ehető, enyhe ízű, zsenge állagát a halhoz vagy a porhanyós húshoz hasonlítják, de az idős példányok hamar szívóssá és rossz szagúvá válnak. Elterjedési területének nagy részén való ritkasága miatt gyűjtése általánosan nem ajánlott.",
+      "confusion": "A süngomba (Hericium erinaceus) elágazás nélküli, kerekded párnát alkot elkülönülő emeletes kalapok nélkül, és sokkal hosszabbak a tüskéi (1–5 cm). A közönséges petrezselyemgomba (Hericium coralloides) és a Hericium alpestre gazdagon elágazó, korallszerű termőtesteket fejleszt, utóbbi pedig fenyőfán nő. A Climacodon septentrionalis sűrűbb, laposabb, szabályosabb legyező alakú konzolokat képez, amelyek felső felszíne tüskék helyett érdes vagy szőrös. A Spongipellis pachyodon inkább szétterülően nő, kisebb kalapokkal, tüskék helyett nemezes-rostos felső felszínnel és rugalmasan szívós hússal. A sárga gereben (Hydnum repandum) és a sárgásvörös gereben (Hydnum rufescens) sima kalapja alatt, központi tönkön visel tüskéket, és nem fán, hanem talajon terem.",
+      "notes": "Ez a faj szorosan kötődik a nagy átmérőjű holtfában gazdag idős lomberdőkhöz, érzékeny az intenzív erdőgazdálkodásra és a holtfa eltávolítására, és több európai országban – köztük Németországban, Hollandiában, Csehországban és Magyarországon – veszélyeztetettként vagy vörös listás fajként tartják számon. Kivonatait neuroprotektív, antioxidáns, antimikrobiális és gyulladáscsökkentő tulajdonságaik miatt vizsgálták."
+    },
+    "id": {
+      "description": "Jamur berduri pelapuk kayu yang langka dan membentuk tubuh buah bertingkat seperti rak yang saling bertumpuk pada pohon berdaun lebar yang mati atau sekarat, terutama pohon beech, di hutan berdaun lebar tua. Tersebar terpencar di seluruh Eurasia beriklim sedang—dari Inggris selatan melalui Eropa tengah, utara, dan timur hingga Siberia barat—serta tercatat jarang di Amerika Utara, jamur ini tidak pernah ditemukan melimpah di mana pun.",
+      "cap": "Tudung tunggal berukuran lebar 3–15 cm dan tebal 2–3 cm, menyatu di pangkalnya membentuk rumpun bertumpuk tidak beraturan menyerupai konsol dengan rentang 5–25 cm (kadang hingga 30 cm). Berbentuk kerang hingga kipas dan mula-mula cembung sebelum mendatar atau sedikit cekung, tudungnya memiliki tepi tajam, bergelombang, berlekuk tidak beraturan, dan sering kali menggulung atau berjumbai. Berwarna putih hingga krem saat segar—terkadang dengan semburat merah muda samar atau salmon—warnanya menua menjadi kuning pucat, oker hangat, atau cokelat kekuningan. Permukaan atasnya tidak rata, berbenjol-benjol, dan secara khas ditutupi duri steril yang pendek, tumpul, dan mengarah tidak beraturan serta tonjolan menyerupai kutil.",
+      "hymenium": "Sisi bawahnya ditumbuhi duri berbentuk kerucut yang sangat rapat, menggantung, ramping, dan berujung runcing tajam sepanjang 5–15 mm (umumnya 7–15 mm), menjuntai vertikal seperti es lilis mini. Berwarna keputihan hingga krem atau salmon pucat saat muda, duri tersebut menguning menjadi oker atau kecokelatan kusam seiring usia dan pengeringan. Basidiumnya memanjang, berbentuk gada, berspora dua hingga empat, berukuran 15–22 × 5–6,5 µm, disertai gloeosistidium memanjang menyerupai cacing dengan isi berbutir, serta tanpa sistidium himenium sejati.",
+      "stipe": "Tidak ada; tudung berbentuk kipas yang saling bertumpuk bersifat sesil, melekat langsung secara lateral pada kayu atau menyatu membentuk massa pangkal yang lebar, tebal, dan tanpa tangkai.",
+      "flesh": "Tebal, padat, dan berwarna putih hingga krem (kadang bersemburat merah muda pucat), menguning saat memar atau mengering. Lunak, berair, dan agak rapuh saat muda, dagingnya segera menjadi liat, berserat, dan menyerupai gabus hingga kulit seiring bertambahnya usia. Rasanya lembut dan baunya manis seperti buah atau harum ringan pada tubuh buah muda yang segar, tetapi spesimen yang menua dan membusuk menimbulkan bau kuat, tidak sedap, atau memualkan.",
+      "sporePrint": "Putih. Basidiospora berukuran 3–4,5 × 2,5–4 µm, agak bulat hingga elipsoid lebar, halus, tanpa pori kecambah, dan amiloid.",
+      "habitat": "Saprotrof dan kadang menjadi parasit luka nekrotrof yang menyebabkan busuk putih pada batang mati yang masih berdiri, batang tumbang, dahan tebal, dan tunggul pohon berdaun lebar tua—terutama beech (Fagus sylvatica), dan lebih jarang betula, ek, hornbeam, ash, mapel sycamore, elm, atau poplar—di hutan gugur primer yang tidak terganggu, taman, serta jalan berpohon di atas tanah subur. Jamur ini jarang berbuah di lokasi yang sama lebih dari satu atau dua tahun, muncul dari Juni atau Juli hingga November di sebagian besar Eropa (memuncak pada Juli hingga September di wilayah timur dan Agustus hingga November di Eropa tengah).",
+      "uses": "Dapat dimakan saat muda dan segar, dengan rasa lembut serta tekstur empuk yang dibandingkan dengan ikan atau daging empuk, meskipun spesimen dewasa cepat menjadi liat dan berbau busuk. Karena kelangkaannya di sebagian besar wilayah sebarannya, pemanenan secara luas tidak dianjurkan.",
+      "confusion": "Hericium erinaceus membentuk bantalan membulat tidak bercabang tanpa tudung bertingkat yang jelas serta memiliki duri jauh lebih panjang (1–5 cm). Hericium coralloides dan Hericium alpestre membentuk tubuh buah bercabang rumit menyerupai karang, dengan spesies terakhir tumbuh pada kayu konifer. Climacodon septentrionalis menghasilkan rak yang lebih padat, lebih datar, dan lebih teratur berbentuk kipas dengan permukaan atas kasar atau berbulu, bukan berduri. Spongipellis pachyodon tumbuh lebih resupinat dengan tudung lebih kecil, permukaan atas berbulu halus berserat bukan berduri, dan daging lentur-liat. Hydnum repandum dan Hydnum rufescens memiliki duri di bawah tudung halus pada tangkai sentral serta berbuah di tanah, bukan pada kayu.",
+      "notes": "Sangat bergantung pada hutan gugur tua dengan kelimpahan kayu mati berdiameter besar, spesies ini rentan terhadap kehutanan intensif dan pembersihan kayu mati serta masuk daftar terancam atau daftar merah di beberapa negara Eropa, termasuk Jerman, Belanda, Republik Ceko, dan Hungaria. Ekstraknya telah diteliti karena sifat neuroprotektif, antioksidan, antimikroba, dan antiinflamasinya."
+    },
+    "it": {
+      "description": "Raro fungo lignicolo ad aculei che fruttifica in mensole sovrapposte a ripiani su alberi di latifoglie morti o deperienti, in particolare il faggio, nei boschi maturi di latifoglie. Distribuito in modo sparso nell'Eurasia temperata — dal sud della Gran Bretagna, attraverso l'Europa centrale, settentrionale e orientale, fino alla Siberia occidentale — e segnalato raramente in Nord America, non è comune in alcuna zona.",
+      "cap": "I singoli cappelli misurano 3–15 cm di larghezza e 2–3 cm di spessore, saldandosi alla base in gruppi irregolari e sovrapposti a mensola larghi 5–25 cm (occasionalmente fino a 30 cm). A forma di conchiglia o ventaglio, dapprima convessi per poi appianarsi o deprimersi leggermente, presentano margini sottili, ondulati, irregolarmente lobati e spesso arricciati o frangiati. Di colore bianco o crema allo stato fresco — talvolta con tenui sfumature rosate o salmone — invecchiano virando al giallo pallido, all'ocra caldo o al bruno-giallastro. La superficie superiore è irregolare, gibbosa e tipicamente ricoperta da aculei sterili corti, ottusi e orientati irregolarmente, oltre che da sporgenze verrucose.",
+      "hymenium": "La faccia inferiore porta aculei conici, sottili, molto appuntiti, penduli e fittamente addensati, lunghi 5–15 mm (per lo più 7–15 mm), che pendono verticalmente come minuscoli ghiaccioli. Biancastri, crema o salmone pallido nei giovani esemplari, gli aculei ingialliscono virando all'ocra o al brunastro spento con l'età e l'essiccazione. I basidi sono allungati, clavati, da bi- a tetrasporici, e misurano 15–22 × 5–6,5 µm, accompagnati da gleocistidi allungati e vermiformi a contenuto granuloso, in assenza di veri cistidi imeniali.",
+      "stipe": "Assente; i cappelli sovrapposti a ventaglio sono sessili, inseriti direttamente e lateralmente sul legno oppure fusi in una massa basale ampia, spessa e priva di gambo.",
+      "flesh": "Spessa, compatta e da bianca a crema (talvolta sfumata di rosa pallido), ingiallente allo sfregamento o all'essiccazione. Tenera, succosa e un po' fragile in gioventù, diventa presto tenace, fibrosa e suberoso-coriacea con l'età. Il sapore è mite e l'odore gradevolmente dolciastro-fruttato o leggermente aromatico nei carpofori giovani e freschi, mentre gli esemplari vecchi e in decomposizione sviluppano un odore forte, sgradevole o nauseante.",
+      "sporePrint": "Bianca. Le basidiospore misurano 3–4,5 × 2,5–4 µm, sono subglobose o largamente ellissoidali, lisce, prive di poro germinativo e amiloidi.",
+      "habitat": "Saprotrofo e occasionalmente parassita necrotrofo da ferita, agente di carie bianca su tronchi morti in piedi, tronchi caduti, grossi rami e ceppaie di vecchie latifoglie — principalmente faggio (Fagus sylvatica) e, più raramente, betulla, quercia, carpino, frassino, acero di monte, olmo o pioppo — in boschi vetusti e indisturbati di latifoglie, parchi e viali alberati su suoli fertili. Fruttifica raramente nello stesso sito per più di uno o due anni, comparendo da giugno o luglio fino a novembre in gran parte d'Europa (con picco tra luglio e settembre nelle regioni orientali e tra agosto e novembre in Europa centrale).",
+      "uses": "Commestibile da giovane e fresco, con sapore delicato e consistenza tenera paragonata al pesce o alla carne tenera, sebbene gli esemplari maturi diventino rapidamente coriacei e maleodoranti. Data la sua rarità in gran parte dell'areale, la raccolta è ampiamente sconsigliata.",
+      "confusion": "Hericium erinaceus forma un cuscino arrotondato non ramificato, privo di cappelli distinti a ripiani, e porta aculei molto più lunghi (1–5 cm). Hericium coralloides e Hericium alpestre sviluppano carpofori finemente ramificati d'aspetto coralloide, con il secondo che cresce su legno di conifere. Climacodon septentrionalis forma mensole più dense, piatte e più regolarmente a ventaglio, con superficie superiore ruvida o pelosa anziché spinosa. Spongipellis pachyodon cresce in modo più resupinato, con cappelli più piccoli, superficie superiore feltrato-fibrosa anziché spinosa e carne flessibile ma tenace. Hydnum repandum e Hydnum rufescens portano aculei sotto un cappello liscio sostenuto da un gambo centrale e fruttificano sul terreno anziché sul legno.",
+      "notes": "Strettamente legata ai boschi vetusti di latifoglie ricchi di legno morto di grosso diametro, questa specie è sensibile alla selvicoltura intensiva e alla rimozione del legno morto ed è elencata come minacciata o inserita nelle liste rosse di diversi paesi europei, tra cui Germania, Paesi Bassi, Repubblica Ceca e Ungheria. I suoi estratti sono stati studiati per le proprietà neuroprotettive, antiossidanti, antimicrobiche e antinfiammatorie."
+    },
+    "ja": {
+      "description": "成熟した広葉樹林において、枯死または衰弱した落葉広葉樹、特にブナ類に重なり合う棚状の層をつくって発生する、希少な木材腐朽性の針状突起をもつキノコです。温帯ユーラシア（イギリス南部から中欧・北欧・東欧を経て西シベリアまで）に点在し、北アメリカでもわずかに記録がありますが、いずれの地域でもまれです。",
+      "cap": "個々の傘は幅3–15 cm、厚さ2–3 cmで、基部で癒合して不規則に重なり合う棚状の群体を形成し、全体の幅は5–25 cm（まれに30 cmまで）に達します。貝殻形から扇形で、初めはまんじゅう形ですが、のちに平らになるかややくぼみます。縁は鋭く波打ち、不規則に切れ込み、しばしば内側に巻くか房状になります。新鮮なときは白色からクリーム色で、ときに淡い桃色やサーモン色を帯び、老成すると淡黄色、温かみのある黄土色、または黄褐色に変わります。上面は凹凸があってでこぼこしており、短く鈍頭で不規則な方向を向いた不稔の針状突起やいぼ状突起で覆われるのが特徴です。",
+      "hymenium": "下面には、長さ5–15 mm（多くは7–15 mm）の細長く先端が鋭くとがった円錐形の針状突起が密生し、小さなつららのように垂直に垂れ下がります。幼時は類白色からクリーム色または淡いサーモン色ですが、老成や乾燥に伴い黄色から黄土色、くすんだ褐色に変わります。担子器は細長いこん棒形で2–4胞子性、大きさは15–22 × 5–6.5 µmであり、顆粒状の内容物をもつ細長い虫状のグレオシスチジアを伴いますが、真の子実層シスチジアを欠きます。",
+      "stipe": "ありません。重なり合う扇形の傘は無柄で、側面で直接木材に付着するか、幅広で厚みのある無柄の基部塊に癒合します。",
+      "flesh": "厚くて緻密な白色からクリーム色（ときに淡桃色を帯びる）で、傷ついたり乾燥したりすると黄変します。幼時は柔らかく多汁でややもろいですが、老成するとすぐに強靭で繊維質となり、コルク質から革質に変わります。新鮮な幼菌では味は温和で、甘みのある果実様または穏やかな芳香がありますが、老成・腐敗した個体では強く不快な悪臭や吐き気を催す臭いを放ちます。",
+      "sporePrint": "白色です。担子胞子は3–4.5 × 2.5–4 µm、亜球形から広楕円形で平滑、発芽孔を欠き、アミロイド性を示します。",
+      "habitat": "腐生性で、ときに壊死性の傷口寄生菌としても働き、肥沃な土壌の撹乱されていない老齢広葉樹林、公園、並木道にある古い落葉広葉樹の立ち枯れ木、倒木、太い枝、切り株に白色腐朽を引き起こします。宿主は主にヨーロッパブナ（Fagus sylvatica）で、まれにカバノキ類、コナラ・ナラ類、シデ類、トネリコ類、セイヨウカジカエデ、ニレ類、ポプラ類にも発生します。同じ場所で1–2年を超えて発生することはまれで、ヨーロッパの大部分では6月または7月から11月にかけて見られます（東部地域では7月から9月、中央ヨーロッパでは8月から11月が最盛期です）。",
+      "uses": "若く新鮮なものは食用になり、温和な風味と魚や柔らかい肉に例えられる柔らかな食感がありますが、成熟した個体はすぐに硬くなり悪臭を放つようになります。分布域の大部分で希少であるため、採取は広く控えられています。",
+      "confusion": "ヤマブシタケ（Hericium erinaceus）は明確な棚状の傘をつくらず、分枝しない丸い塊状で、針状突起がはるかに長い（1–5 cm）点で異なります。サンゴハリタケ（Hericium coralloides）とHericium alpestreは複雑に分枝したサンゴ状の子実体を形成し、後者は針葉樹の材に発生します。エゾハリタケ（Climacodon septentrionalis）はより緻密で平らな規則正しい扇形の棚をつくり、上面は針状ではなく粗面または毛状です。Spongipellis pachyodonはより背着生に生育し、傘が小さく、上面は針状ではなくフェルト状から繊維質で、肉はしなやかで強靭です。カノシタ（Hydnum repandum）とHydnum rufescensは中心生の柄と平滑な傘の下面に針状突起をもち、木材ではなく地上に発生します。",
+      "notes": "大径の枯死木が豊富な老齢広葉樹林に強く依存しているため、集約的な林業や枯死木の除去に脆弱であり、ドイツ、オランダ、チェコ、ハンガリーを含むヨーロッパ数か国で絶滅危惧種またはレッドリスト掲載種となっています。抽出物には神経保護作用、抗酸化作用、抗菌作用、抗炎症作用があることが研究されています。"
+    },
+    "ko": {
+      "description": "성숙한 활엽수림에서 죽었거나 죽어가는 낙엽 활엽수, 특히 너도밤나무류에 선반 모양의 층이 겹쳐진 형태로 발생하는 희귀한 목재부후성 침형 버섯입니다. 영국 남부에서 중부·북부·동부 유럽을 거쳐 서시베리아에 이르는 온대 유라시아 전역에 드문드문 분포하며 북아메리카에서도 드물게 기록되지만, 어느 지역에서도 흔하지 않습니다.",
+      "cap": "개별 갓은 너비 3–15 cm, 두께 2–3 cm이며, 밑동에서 합쳐져 불규칙하게 겹쳐진 선반 모양의 무리를 이루어 전체 너비가 5–25 cm(드물게 최대 30 cm)에 달합니다. 조개 모양에서 부채 모양으로 처음에는 볼록하다가 점차 편평해지거나 약간 오목해지며, 가장자리는 날카롭고 물결 모양으로 불규칙하게 갈라지고 흔히 말리거나 술 장식처럼 보입니다. 신선할 때는 흰색에서 크림색이며 때로 연한 분홍빛이나 연어색 기운이 돌고, 오래되면 연한 노란색, 따뜻한 황토색 또는 황갈색으로 변합니다. 윗면은 울퉁불퉁하고 고르지 않으며, 짧고 뭉툭하며 불규칙한 방향으로 난 불임성 침과 사마귀 모양 돌기로 덮여 있는 것이 특징입니다.",
+      "hymenium": "아랫면에는 길이 5–15 mm(대개 7–15 mm)의 가늘고 끝이 날카롭게 뾰족한 원뿔형 침이 빽빽하게 나 있어 작은 고드름처럼 수직으로 늘어집니다. 어릴 때는 흰빛에서 크림색 또는 연한 연어색이며, 성숙하거나 건조해지면 노란색에서 황토색 또는 칙칙한 갈색으로 변합니다. 담자기는 길쭉한 곤봉형으로 2–4개의 포자를 형성하고 크기는 15–22 × 5–6.5 µm이며, 과립상 내용물을 지닌 길쭉한 벌레 모양의 점액낭상체(gloeocystidia)를 동반하지만 진정한 자실층 낭상체는 없습니다.",
+      "stipe": "없습니다. 겹쳐진 부채 모양의 갓은 대가 없이 측면으로 나무에 직접 붙거나, 넓고 두꺼운 무병성의 기저 덩어리로 합쳐집니다.",
+      "flesh": "두껍고 단단하며 흰색에서 크림색(때로 연한 분홍빛을 띰)이고, 상처가 나거나 마르면 노랗게 변합니다. 어릴 때는 부드럽고 즙이 많으며 다소 부서지기 쉽지만, 오래되면 금세 질기고 섬유질이 되며 코르크질에서 가죽질로 변합니다. 신선한 어린 자실체는 맛이 순하고 달콤한 과일 향이나 은은한 방향이 나지만, 노화되고 부패하는 개체는 강하고 불쾌하거나 메스꺼운 냄새가 납니다.",
+      "sporePrint": "흰색입니다. 담자포자는 3–4.5 × 2.5–4 µm이며 아구형에서 넓은 타원형이고 매끄러우며 발아공이 없고 아밀로이드성을 보입니다.",
+      "habitat": "부생성이며 때때로 괴사성 상처 기생균으로 작용하여, 비옥한 토양의 교란되지 않은 노령 낙엽 활엽수림, 공원, 가로수길에 있는 오래된 활엽수의 서 있는 고사목, 쓰러진 통나무, 굵은 가지 및 그루터기에 백색부후를 일으킵니다. 주로 유럽너도밤나무(Fagus sylvatica)에서 자라며, 드물게 자작나무류, 참나무류, 서어나무류, 물푸레나무류, 시카모어단풍나무, 느릅나무류, 사시나무류에서도 발생합니다. 같은 장소에서 1–2년 이상 계속 자실체를 형성하는 일은 드물며, 유럽 대부분 지역에서 6월 또는 7월부터 11월까지 나타납니다(동부 지역에서는 7–9월, 중부 유럽에서는 8–11월에 절정을 이룹니다).",
+      "uses": "어리고 신선할 때는 식용할 수 있으며, 순한 맛과 생선이나 부드러운 고기에 비유되는 연한 식감을 지니지만, 성숙한 개체는 금방 질겨지고 악취가 납니다. 분포 지역 대부분에서 희귀하므로 채취는 널리 권장되지 않습니다.",
+      "confusion": "노루궁뎅이버섯(Hericium erinaceus)은 뚜렷한 층상 갓 없이 가지가 갈라지지 않는 둥근 쿠션 형태를 이루며 침이 훨씬 깁니다(1–5 cm). 산호침버섯(Hericium coralloides)과 Hericium alpestre는 복잡하게 분지된 산호 모양의 자실체를 형성하며, 후자는 침엽수 목재에서 자랍니다. Climacodon septentrionalis는 더 촘촘하고 납작하며 규칙적인 부채 모양의 선반을 이루고, 윗면이 침형이 아니라 거칠거나 털이 덮여 있습니다. Spongipellis pachyodon은 더 배착성으로 자라며 갓이 작고 윗면이 침형이 아닌 펠트상 섬유질이며 살이 유연하면서도 질깁니다. 턱수염버섯(Hydnum repandum)과 붉은턱수염버섯(Hydnum rufescens)은 중심생 대 위의 매끄러운 갓 아랫면에 침이 달려 있으며 나무가 아니라 땅에서 발생합니다.",
+      "notes": "굵은 고사목이 풍부한 노령 낙엽 활엽수림에 밀접하게 의존하기 때문에 집약적 임업과 고사목 제거에 취약하며, 독일, 네덜란드, 체코, 헝가리를 포함한 여러 유럽 국가에서 위협종 또는 적색목록 등재종으로 지정되어 있습니다. 추출물은 신경보호, 항산화, 항균 및 항염증 특성에 대해 연구되었습니다."
+    },
+    "lt": {
+      "description": "Retas medieną ardantis grybas su dygliukais, augantis vienas virš kito išsidėsčiusiais, lentynėles primenančiais sluoksniais ant negyvų arba nykstančių lapuočių medžių, ypač bukų, brandžiuose plačialapių miškuose. Išsibarstęs vidutinio klimato Eurazijoje – nuo pietų Britanijos per Vidurio, Šiaurės ir Rytų Europą iki Vakarų Sibiro – ir retai aptinkamas Šiaurės Amerikoje, tačiau niekur nėra dažnas.",
+      "cap": "Pavienės kepurėlės būna 3–15 cm pločio ir 2–3 cm storio, ties pagrindu suaugusios į netaisyklingus, čerpiškai vienas ant kito užlipančius 5–25 cm (kartais iki 30 cm) skersmens kerus. Kriauklės ar vėduoklės formos, iš pradžių išgaubtos, vėliau paplokščios arba kiek įdubusios kepurėlės turi aštrius, banguotus, netaisyklingai skiautėtus ir dažnai užsirietusius ar skiauterėtus kraštus. Šviežios jos yra baltos arba kreminės spalvos, kartais su silpnu rausvu ar lašišiniu atspalviu, o sendamos pagelsta, tampa šiltai ochrinės arba gelsvai rudos. Viršutinis paviršius nelygus, gumbuotas ir būdingai padengtas trumpais, bukais, įvairiomis kryptimis nukreiptais steriliais dygliukais bei karpotomis išaugomis.",
+      "hymenium": "Apatinėje pusėje tankiai išsidėstę nusvirę, laibi, smailėjantys kūgiški 5–15 mm (dažniausiai 7–15 mm) ilgio dygliukai, kabantys vertikaliai tarsi maži varvekliai. Jaunų vaisiakūnių dygliukai balkšvi, kreminiai arba šviesiai lašišiniai, o sendami ir džiūdami pagelsta, tampa ochriniai arba blankiai rusvi. Bazidijos pailgos, buožiškos, dviejų–keturių sporų, 15–22 × 5–6,5 µm dydžio; šalia jų yra pailgos, kirmėliškos gleocistidės su grūdėtu turiniu, o tikrųjų himenio cistidžių nėra.",
+      "stipe": "Koto nėra; čerpiškai išsidėsčiusios vėduokliškos kepurėlės yra bekočiai dariniai, šonu tiesiogiai prisitvirtinę prie medienos arba suaugę į platų, storą bekotį pagrindą.",
+      "flesh": "Trama stora, tvirta, balta arba kreminė (kartais su šviesiai rausvu atspalviu), paspausta ar džiūdama pagelsta. Jaunų vaisiakūnių trama minkšta, sultinga ir kiek trapi, tačiau sendama greitai tampa kieta, plaušinga ir kamštiškai odiška. Šviežių jaunų vaisiakūnių skonis švelnus, o kvapas maloniai salstelėjusiai vaisiškas ar švelniai aromatingas, tačiau senstantys ir yrantys vaisiakūniai įgauna stiprų, nemalonų, šleikštų kvapą.",
+      "sporePrint": "Baltas. Bazidiosporos 3–4,5 × 2,5–4 µm dydžio, beveik rutuliškos arba plačiai elipsiškos, lygios, be daigumo poros, amiloidinės.",
+      "habitat": "Saprotrofinis, kartais nekrotrofinis žaizdų parazitas, sukeliantis baltąjį puvinį ant negyvų stovinčių kamienų, nuvirtusių rąstų, storų šakų ir kelmų senuose lapuočiuose medžiuose – dažniausiai paprastajame buke (Fagus sylvatica), rečiau berže, ąžuole, skroble, uosyje, platanalapiame kleve, guoboje ar tuopoje – nepaliestuose senuose plačialapių miškuose, parkuose ir medžių alėjose derlinguose dirvožemiuose. Toje pačioje vietoje retai dera ilgiau nei vienus ar dvejus metus; didžiojoje Europos dalyje vaisiakūniai pasirodo nuo birželio arba liepos iki lapkričio (rytiniuose regionuose pikas būna nuo liepos iki rugsėjo, o Vidurio Europoje – nuo rugpjūčio iki lapkričio).",
+      "uses": "Jaunas ir šviežias grybas yra valgomas, švelnaus skonio ir minkštos tekstūros, lyginamos su žuvimi ar minkšta mėsa, tačiau brandūs vaisiakūniai greitai sukietėja ir įgauna nemalonų kvapą. Dėl didelio retumo didžiojoje arealo dalyje rinkti jį plačiai nerekomenduojama.",
+      "confusion": "Hericium erinaceus sudaro nešakotą, apvalainą pagalvėlę be atskirų pakopinių kepurėlių ir turi daug ilgesnius dygliukus (1–5 cm). Hericium coralloides ir Hericium alpestre išaugina smulkiai išsišakojusius, koralus primenančius vaisiakūnius, o pastaroji rūšis auga ant spygliuočių medienos. Climacodon septentrionalis sudaro tankesnes, plokštesnes, taisyklingesnės vėduoklės formos kepurėles, kurių viršutinis paviršius yra šiurkštus arba plaukuotas, o ne dygliuotas. Spongipellis pachyodon auga labiau išsiplėtusiai, turi mažesnes kepurėles, veltiniškai plaušingą, o ne dygliuotą viršutinį paviršių ir lanksčiai kietą tramą. Hydnum repandum ir Hydnum rufescens turi dygliukus po lygia kepurėle ant centrinio koto ir auga ant žemės, o ne ant medienos.",
+      "notes": "Glaudžiai susijusi su senais plačialapių miškais, kuriuose gausu stambios negyvos medienos, ši rūšis yra jautri intensyviai miškininkystei ir negyvos medienos šalinimui, todėl keliose Europos šalyse, įskaitant Vokietiją, Nyderlandus, Čekiją ir Vengriją, yra įrašyta į nykstančių rūšių ar raudonuosius sąrašus. Jos ekstraktai buvo tiriami dėl neuroprotekcinių, antioksidacinių, antimikrobinių ir priešuždegiminių savybių."
+    },
+    "lv": {
+      "description": "Reta koksni noārdoša dzelonīšu sēne, kas veido augļķermeņus dakstiņveidīgi pārsedzošos, plauktveida stāvos uz atmirušiem vai atmirstošiem lapu kokiem, īpaši dižskābaržiem, vecos lapu koku mežos. Sastopama izklaidus mērenajā Eirāzijā – no Lielbritānijas dienvidiem caur Centrāleiropu, Ziemeļeiropu un Austrumeiropu līdz Rietumsibīrijai – un reti reģistrēta Ziemeļamerikā, taču nekur nav bieža.",
+      "cap": "Atsevišķas cepurītes ir 3–15 cm platas un 2–3 cm biezas, pie pamata saaugušas neregulāros, pārsedzošos, konsolveida čemuros 5–25 cm (reizēm līdz 30 cm) platumā. Gliemežvāka līdz vēdekļveida cepurītes sākotnēji ir izliektas, vēlāk kļūst plakanas vai viegli ieliektas, ar asu, viļņainu, neregulāri daivainu un bieži krokotu vai bārkstainu malu. Svaigas tās ir baltas līdz krēmkrāsas – reizēm ar vieglu sārtu vai laškrāsas nokrāsu –, bet ar vecumu kļūst gaiši dzeltenas, silti okera vai dzeltenbrūnas. Virspuse ir nelīdzena, kunkulaina un raksturīgi klāta ar īsiem, strupiem, neregulāri vērstiem steriliem dzelonīšiem un kārpainiem izaugumiem.",
+      "hymenium": "Apakšpusē blīvi izvietoti nokareni, tievi, asi nosmailināti konusveida dzelonīši 5–15 mm (visbiežāk 7–15 mm) garumā, kas karājas vertikāli kā mazas lāstekas. Jaunībā bālgani līdz krēmkrāsas vai gaiši laškrāsas, tie ar vecumu un žūstot dzeltē līdz okera vai blāvi brūnganai nokrāsai. Bazīdijas ir iegarenas, vālīšveida, ar divām līdz četrām sporām un 15–22 × 5–6,5 µm lielas; tās pavada iegarenas, tārpiņveida gleocistīdas ar graudainu saturu, bet īstas himēnija cistīdas trūkst.",
+      "stipe": "Nav; pārsedzošās, vēdekļveida cepurītes ir sēdošas, pieaugot ar sānu tieši pie koksnes vai saplūstot platā, biezā pamatnes masā bez kātiņa.",
+      "flesh": "Biezs, blīvs un balts līdz krēmkrāsas (reizēm ar viegli sārtu nokrāsu), iespiedumos vai žūstot dzeltējošs. Jaunībā mīkstums ir mīksts, sulīgs un nedaudz trausls, taču ar vecumu drīz kļūst sīksts, šķiedrains un korķaini ādains. Garša ir maiga, un svaigiem jauniem augļķermeņiem smarža ir patīkami saldeni augļaina vai viegli aromātiska, bet novecojošiem un pūstošiem eksemplāriem attīstās spēcīga, nepatīkama vai nelabumu izraisoša smaka.",
+      "sporePrint": "Balts. Bazīdijsporas ir 3–4,5 × 2,5–4 µm lielas, gandrīz lodveida līdz plati elipsoīdas, gludas, bez dīgšanas poras un amiloīdas.",
+      "habitat": "Saprotrofs un reizēm nekrotrofs brūču parazīts, kas izraisa balto trupi uz vecu lapu koku atmirušiem stāvošiem stumbriem, kritalām, resniem zariem un celmiem – galvenokārt uz dižskābarža (Fagus sylvatica), retāk uz bērza, ozola, skābarža, oša, kalnu kļavas, gobas vai papeles – neskartos, vecos lapu koku mežos, parkos un alejās auglīgās augsnēs. Vienā biotopā augļķermeņus reti veido ilgāk par vienu vai diviem gadiem; lielākajā daļā Eiropas sastopama no jūnija vai jūlija līdz novembrim (austrumu reģionos maksimums ir no jūlija līdz septembrim, bet Centrāleiropā – no augusta līdz novembrim).",
+      "uses": "Jaunībā un svaigā veidā ēdama, ar maigu garšu un maigu konsistenci, ko salīdzina ar zivi vai maigu gaļu, taču nobrieduši eksemplāri ātri kļūst sīksti un nepatīkami smakojoši. Tā kā lielākajā daļā izplatības areāla suga ir reta, tās vākšana plaši netiek ieteikta.",
+      "confusion": "Hericium erinaceus veido nezarotu, noapaļotu spilvenveida augļķermeni bez izteiktām stāvveida cepurītēm un ar daudz garākiem dzelonīšiem (1–5 cm). Hericium coralloides un Hericium alpestre veido bagātīgi zarotus, koraļļveida augļķermeņus, turklāt pēdējā aug uz skujkoku koksnes. Climacodon septentrionalis veido blīvākus, plakanākus, regulārāk vēdekļveida plauktus, kuru virspuse ir raupja vai mataina, nevis dzelonīšaina. Spongipellis pachyodon aug vairāk klājeniski ar mazākām cepurītēm, tūbaini šķiedrainu (nevis dzelonīšainu) virspusi un lokani sīkstu mīkstumu. Hydnum repandum un Hydnum rufescens ir dzelonīši zem gludas cepurītes uz centrāla kātiņa, un tās aug uz augsnes, nevis uz koksnes.",
+      "notes": "Cieši saistīta ar veciem lapu koku mežiem, kuros ir daudz resnas atmirušās koksnes; suga ir jutīga pret intensīvu mežsaimniecību un atmirušās koksnes izvākšanu un ir iekļauta apdraudēto sugu sarakstos vai sarkanajās grāmatās vairākās Eiropas valstīs, tostarp Vācijā, Nīderlandē, Čehijā un Ungārijā. Ekstrakti ir pētīti saistībā ar neiroprotektīvām, antioksidatīvām, pretmikrobu un pretiekaisuma īpašībām."
+    },
+    "nl": {
+      "description": "Een zeldzame houtafbrekende stekelzwam die in dakpansgewijs overlappende, consolevormige lagen groeit op dode of stervende loofbomen, vooral beuk, in oude loofbossen. De soort komt verspreid voor in gematigd Eurazië – van Zuid-Engeland via Midden-, Noord- en Oost-Europa tot West-Siberië – en is schaars gemeld uit Noord-Amerika, maar is nergens algemeen.",
+      "cap": "De afzonderlijke hoeden zijn 3–15 cm breed en 2–3 cm dik en vergroeien aan de basis tot onregelmatige, dakpansgewijs overlappende, consolevormige clusters van 5–25 cm (soms tot 30 cm) breed. Ze zijn schelp- tot waaiervormig, aanvankelijk gewelfd en later afgeplat of licht ingedeukt, met een scherpe, golvende, onregelmatig gelobde en vaak gekrulde of gefranjerde rand. Vers zijn ze wit tot crèmekleurig, soms met een zwakke roze of zalmkleurige tint, en bij veroudering verkleuren ze naar bleekgeel, warm oker of geelbruin. De bovenzijde is oneffen, bobbelig en kenmerkend bezet met korte, stompe, onregelmatig gerichte steriele stekels en wratachtige uitsteeksels.",
+      "hymenium": "De onderzijde draagt dicht opeenstaande, hangende, slanke, scherp toegespitste kegelvormige stekels van 5–15 mm (meestal 7–15 mm) lang, die verticaal naar beneden hangen als kleine ijspegels. Jong zijn ze witachtig tot crème of bleek zalmkleurig, maar bij veroudering en uitdroging vergelen ze naar oker of dof bruinachtig. De basidiën zijn langwerpig knotsvormig, twee- tot viersporig en meten 15–22 × 5–6,5 µm; ze worden vergezeld door langwerpige, wormvormige gloeocystiden met korrelige inhoud, terwijl echte hymeniale cystiden ontbreken.",
+      "stipe": "Ontbreekt; de overlappende, waaiervormige hoeden zijn zittend, zijdelings rechtstreeks aan het hout bevestigd of vergroeid tot een brede, dikke, steelloze basale massa.",
+      "flesh": "Dik, stevig en wit tot crème (soms bleekroze getint), vergelend bij kneuzing of uitdroging. Jong is het zacht, sappig en enigszins bros, maar met de leeftijd wordt het al snel taai, vezelig en kurkachtig-leerachtig. De smaak is mild en de geur van verse jonge vruchtlichamen is aangenaam zoetig-fruitig of licht aromatisch, maar verouderende en rottende exemplaren ontwikkelen een sterke, onaangename of misselijkmakende geur.",
+      "sporePrint": "Wit. De basidiosporen meten 3–4,5 × 2,5–4 µm, zijn bijna bolvormig tot breed ellipsoïde, glad, zonder kiempore en amyloïd.",
+      "habitat": "Saprotroof en soms een necrotrofe wondparasiet die witrot veroorzaakt op dode staande stammen, omgevallen stammen, dikke takken en stronken van oude loofbomen – voornamelijk beuk (Fagus sylvatica), en minder vaak berk, eik, haagbeuk, es, esdoorn, iep of populier – in ongestoorde, oude loofbossen, parken en lanen op vruchtbare bodems. De zwam vormt zelden langer dan een of twee jaar vruchtlichamen op dezelfde plek en verschijnt in grote delen van Europa van juni of juli tot november (met een piek van juli tot september in oostelijke gebieden en van augustus tot november in Midden-Europa).",
+      "uses": "Jong en vers eetbaar, met een milde smaak en zachte textuur die wordt vergeleken met vis of mals vlees, hoewel oudere exemplaren snel taai worden en vies gaan ruiken. Vanwege de zeldzaamheid in een groot deel van het verspreidingsgebied wordt plukken algemeen ontraden.",
+      "confusion": "De pruikzwam (Hericium erinaceus) vormt een onvertakt, afgerond kussen zonder duidelijke etagevormige hoeden en heeft veel langere stekels (1–5 cm). De kammetjesstekelzwam (Hericium coralloides) en Hericium alpestre ontwikkelen sterk vertakte, koraalachtige vruchtlichamen, waarbij de laatste op naaldhout groeit. Climacodon septentrionalis vormt dichtere, vlakkere en regelmatiger waaiervormige consoles waarvan de bovenzijde ruw of behaard is in plaats van stekelig. Spongipellis pachyodon groeit sterker resupinaat met kleinere hoeden, een viltig-vezelige in plaats van stekelige bovenzijde en buigzaam-taai vlees. De gele stekelzwam (Hydnum repandum) en de rossige stekelzwam (Hydnum rufescens) dragen stekels onder een gladde hoed op een centrale steel en groeien op de grond in plaats van op hout.",
+      "notes": "De soort is nauw gebonden aan oude loofbossen met veel dik dood hout, is gevoelig voor intensief bosbeheer en het verwijderen van dood hout, en staat als bedreigd of op de Rode Lijst in verschillende Europese landen, waaronder Duitsland, Nederland, Tsjechië en Hongarije. Extracten zijn onderzocht op neuroprotectieve, antioxidatieve, antimicrobiële en ontstekingsremmende eigenschappen."
+    },
+    "no": {
+      "description": "En sjelden vednedbrytende piggsopp som danner fruktlegemer i overlappende, hylleformede etasjer på døde eller døende løvtrær, særlig bøk, i gamle løvskoger. Den forekommer spredt i temperert Eurasia – fra det sørlige Storbritannia gjennom Sentral-, Nord- og Øst-Europa til Vest-Sibir – og er sparsomt registrert i Nord-Amerika, men er ingen steder vanlig.",
+      "cap": "Enkelthattene måler 3–15 cm i bredde og 2–3 cm i tykkelse, og vokser sammen ved basis til uregelmessige, overlappende, konsollformede klynger på 5–25 cm (av og til opptil 30 cm) i bredde. Hattene er skjell- til vifteformede, først hvelvede før de flater ut eller blir svakt nedsenkede, med skarp, bølget, uregelmessig lappet og ofte kruset eller frynset kant. Fargen er hvit til kremfarget som fersk – av og til med svake rosa eller laksefargede toner – og går med alderen over til blekgul, varm oker eller gulbrun. Oversiden er ujevn, knudrete og karakteristisk dekket av korte, butte, uregelmessig rettede sterile pigger og vorteaktige utvekster.",
+      "hymenium": "Undersiden har tettstilte, nedhengende, slanke, skarpt spisse kjegleformede pigger på 5–15 mm (vanligvis 7–15 mm) i lengde, som henger loddrett som små istapper. Piggene er hvitaktige til kremfargede eller blekt laksefargede som unge, og gulner til oker eller matt brunlige ved aldring og inntørking. Basidiene er avlange, kølleformede, to- til firesporede og måler 15–22 × 5–6,5 µm, ledsaget av avlange, ormeformede gloeocystider med kornet innhold, mens ekte hymeniale cystider mangler.",
+      "stipe": "Mangler; de overlappende, vifteformede hattene er sittende og fester direkte og sidestilt til veden, eller smelter sammen i en bred, tykk, stilkløs basal masse.",
+      "flesh": "Tykt, fast og hvitt til kremfarget (av og til med svakt rosaskjær), gulner ved skade eller inntørking. Hos unge fruktlegemer er kjøttet mykt, saftig og noe sprøtt, men det blir raskt seigt, trevlet og kork- til læraktig med alderen. Smaken er mild og lukten behagelig søtlig fruktig eller svakt aromatisk hos ferske, unge fruktlegemer, mens eldre og råtnende eksemplarer utvikler en sterk, ubehagelig eller kvalmende lukt.",
+      "sporePrint": "Hvitt. Basidiesporene måler 3–4,5 × 2,5–4 µm, er nesten kulerunde til bredt ellipsoide, glatte, uten spirepore og amyloide.",
+      "habitat": "Saprotrof og av og til nekrotrof sårparasitt som forårsaker hvitråte på døde stående stammer, falne læger, tykke grener og stubber av gamle løvtrær – hovedsakelig bøk (Fagus sylvatica) og sjeldnere bjørk, eik, agnbøk, ask, platanlønn, alm eller poppel – i urørte, gamle løvskoger, parker og alléer på næringsrik jord. Den danner sjelden fruktlegemer på samme voksested i mer enn ett eller to år, og opptrer fra juni eller juli til november i store deler av Europa (med topp fra juli til september i østlige områder og fra august til november i Sentral-Europa).",
+      "uses": "Spiselig som ung og fersk, med mild smak og mør konsistens som sammenlignes med fisk eller mørt kjøtt, men eldre eksemplarer blir raskt seige og illeluktende. På grunn av sjeldenheten i store deler av utbredelsesområdet frarådes plukking på det sterkeste.",
+      "confusion": "Hericium erinaceus danner en ugrenet, avrundet pute uten tydelige etasjedelte hatter og har mye lengre pigger (1–5 cm). Hericium coralloides og Hericium alpestre utvikler rikt grenede, korallignende fruktlegemer, der sistnevnte vokser på bartreved. Climacodon septentrionalis danner tettere, flatere og mer regelmessig vifteformede konsoller med ru eller håret overside i stedet for pigget. Spongipellis pachyodon vokser mer resupinat med mindre hatter, filtet-trevlet overside i stedet for pigget og elastisk-seigt kjøtt. Hydnum repandum og Hydnum rufescens har pigger under en glatt hatt på en sentral stilk og vokser på bakken fremfor på ved.",
+      "notes": "Arten er tett knyttet til gamle løvskoger med rikelig grov død ved, er følsom for intensivt skogbruk og fjerning av død ved, og er oppført som truet eller rødlistet i flere europeiske land, blant annet Tyskland, Nederland, Tsjekkia og Ungarn. Ekstrakter er blitt undersøkt for nevrobeskyttende, antioksidative, antimikrobielle og betennelsesdempende egenskaper."
+    },
+    "pl": {
+      "description": "Rzadki grzyb rozkładający drewno o kolczastym hymenoforze, tworzący dachówkowato ułożone, konsolowate piętra na martwych lub zamierających drzewach liściastych, zwłaszcza na bukach, w dojrzałych lasach liściastych. Występuje w rozproszeniu w strefie umiarkowanej Eurazji – od południowej Wielkiej Brytanii przez Europę Środkową, Północną i Wschodnią po zachodnią Syberię – oraz bardzo nielicznie w Ameryce Północnej, lecz nigdzie nie jest pospolity.",
+      "cap": "Pojedyncze kapelusze mają 3–15 cm szerokości i 2–3 cm grubości, zrastając się u nasady w nieregularne, dachówkowato zachodzące na siebie skupienia o szerokości 5–25 cm (wyjątkowo do 30 cm). Są muszelkowate do wachlarzowatych, początkowo wypukłe, z czasem spłaszczające się lub lekko wgłębione, o ostrym, falistym, nieregularnie klapowanym i często podwiniętym lub postrzępionym brzegu. Za świeża białe do kremowych, niekiedy z delikatnym różowawym lub łososiowym odcieniem, z wiekiem żółkną do jasnożółtego, ciepłoochrowego lub żółtobrązowego. Górna powierzchnia jest nierówna, guzkowata i charakterystycznie pokryta krótkimi, tępymi, nieregularnie skierowanymi płonnymi kolcami oraz brodawkowatymi wyrostkami.",
+      "hymenium": "Dolna strona pokryta jest gęsto skupionymi, zwisającymi, smukłymi, ostro zakończonymi stożkowatymi kolcami długości 5–15 mm (najczęściej 7–15 mm), zwisającymi pionowo niczym drobne sople. Za młodu białawe do kremowych lub bladołososiowych, z wiekiem i podczas wysychania żółkną do ochrowych lub matowobrązowawych. Podstawki są wydłużone, maczugowate, dwu- do czterozarodnikowych, o wymiarach 15–22 × 5–6,5 µm; towarzyszą im wydłużone, robakowate gleocystydy o ziarnistej zawartości, natomiast właściwe cystydy hymenialne nie występują.",
+      "stipe": "Brak; zachodzące na siebie wachlarzowate kapelusze są siedzące, przyrastają bokiem bezpośrednio do drewna lub zrastają się w szeroką, grubą, beztrzonową masę u nasady.",
+      "flesh": "Gruby, zwarty, biały do kremowego (niekiedy z bladoróżowym odcieniem), żółknący po uszkodzeniu lub przy wysychaniu. Za młodu miękki, soczysty i dość kruchy, z wiekiem szybko staje się łykowaty, włóknisty i korkowato-skórzasty. Smak łagodny, a zapach świeżych młodych owocników przyjemnie słodkawo-owocowy lub lekko aromatyczny; starsze i rozkładające się okazy wydzielają silną, nieprzyjemną lub odrażającą woń.",
+      "sporePrint": "Biały. Bazydiospory o wymiarach 3–4,5 × 2,5–4 µm, prawie kuliste do szerokoelipsoidalnych, gładkie, bez pory rostkowej, amyloidalne.",
+      "habitat": "Saprotroficzny, a niekiedy nekrotroficzny pasożyt ranowy powodujący białą zgniliznę drewna na martwych stojących pniach, powalonych kłodach, grubych konarach i pniakach starych drzew liściastych – głównie buka zwyczajnego (Fagus sylvatica), rzadziej brzozy, dębu, grabu, jesionu, klonu, wiązu czy topoli – w nienaruszonych, starych lasach liściastych, parkach i alejach na żyznych glebach. Rzadko owocnikuje w tym samym miejscu dłużej niż przez rok lub dwa lata; w większości Europy pojawia się od czerwca lub lipca do listopada (ze szczytem od lipca do września w regionach wschodnich i od sierpnia do listopada w Europie Środkowej).",
+      "uses": "Jadalny za młodu i w stanie świeżym, o łagodnym smaku i delikatnej konsystencji porównywanej do ryby lub kruchego mięsa, jednak dojrzałe owocniki szybko stają się łykowate i cuchnące. Ze względu na rzadkość występowania w znacznej części zasięgu jego zbieranie jest powszechnie odradzane.",
+      "confusion": "Soplówka jeżowata (Hericium erinaceus) tworzy nierozgałęzioną, zaokrągloną poduszkę bez wyraźnych piętrowych kapeluszy i ma znacznie dłuższe kolce (1–5 cm). Soplówka bukowa (Hericium coralloides) i soplówka jodłowa (Hericium alpestre) wytwarzają silnie rozgałęzione, koralowate owocniki, przy czym ta druga rośnie na drewnie drzew iglastych. Ząbkowiec północny (Climacodon septentrionalis) tworzy gęstsze, bardziej płaskie i regularniej wachlarzowate kapelusze o szorstkiej lub owłosionej, a nie kolczastej górnej powierzchni. Spongipellis pachyodon rośnie bardziej rozpostarcie, ma mniejsze kapelusze, filcowato-włóknistą zamiast kolczastej górną powierzchnię i elastycznie łykowaty miąższ. Kolczak obłączasty (Hydnum repandum) i kolczak rudawy (Hydnum rufescens) mają kolce pod gładkim kapeluszem osadzonym na centralnym trzonie i owocnikują na ziemi, a nie na drewnie.",
+      "notes": "Gatunek ściśle związany ze starymi lasami liściastymi obfitującymi w grubowymiarowe martwe drewno, wrażliwy na intensywną gospodarkę leśną i usuwanie martwego drewna; w kilku krajach europejskich, w tym w Niemczech, Holandii, Czechach i na Węgrzech, znajduje się na czerwonych listach lub ma status gatunku zagrożonego. Jego ekstrakty badano pod kątem właściwości neuroprotekcyjnych, przeciwutleniających, przeciwdrobnoustrojowych i przeciwzapalnych."
+    },
+    "pt": {
+      "description": "Raro fungo lignícola com espinhos que frutifica em prateleiras sobrepostas em andares sobre árvores folhosas mortas ou moribundas, especialmente faias, em bosques maduros de folhosas. Disperso pela Eurásia temperada — desde o sul da Grã-Bretanha, passando pela Europa central, setentrional e oriental, até à Sibéria ocidental — e raramente registado na América do Norte, não é comum em parte alguma.",
+      "cap": "Os chapéus individuais medem 3–15 cm de largura e 2–3 cm de espessura, fundindo-se na base em conjuntos irregulares e sobrepostos em consola que atingem 5–25 cm (ocasionalmente até 30 cm) de diâmetro. Em forma de concha a leque, inicialmente convexos antes de aplanarem ou ficarem ligeiramente deprimidos, apresentam margens finas, onduladas, irregularmente lobadas e frequentemente enroladas ou franjadas. De cor branca a creme quando frescos — por vezes com ligeiros tons rosados ou salmão — tornam-se amarelo-pálidos, ocre-quentes ou castanho-amarelados com a idade. A superfície superior é irregular, bosselada e caracteristicamente coberta por espinhos estéreis curtos, rombos e irregularmente orientados, bem como por saliências verrugosas.",
+      "hymenium": "A face inferior apresenta espinhos cónicos, finos, muito aguçados, pendentes e densamente agrupados, com 5–15 mm (sobretudo 7–15 mm) de comprimento, que pendem verticalmente como minúsculos pingentes de gelo. Esbranquiçados a creme ou salmão-pálido nos exemplares jovens, os espinhos amarelecem para ocre ou acastanhado baço com a idade e a secagem. Os basídios são alongados, claviformes, bi- a tetraspóricos, e medem 15–22 × 5–6,5 µm, acompanhados por gleocistídios alongados e vermiformes com conteúdo granular, sem verdadeiros cistídios himeniais.",
+      "stipe": "Ausente; os chapéus sobrepostos em leque são sésseis, fixando-se direta e lateralmente à madeira ou fundindo-se numa massa basal larga, espessa e desprovida de estipe.",
+      "flesh": "Espessa, compacta e branca a creme (ocasionalmente com tom rosa-pálido), amarelecendo ao toque ou ao secar. Macia, sumarenta e algo quebradiça quando jovem, depressa se torna tenaz, fibrosa e suberoso-coriácea com a idade. O sabor é suave e o odor agradavelmente adocicado-frutado ou ligeiramente aromático em carpóforos jovens e frescos, mas os exemplares envelhecidos e em decomposição desenvolvem um cheiro forte, desagradável ou nauseabundo.",
+      "sporePrint": "Branca. Os basidiósporos medem 3–4,5 × 2,5–4 µm, são subglobosos a largamente elipsoides, lisos, sem poro germinativo e amiloides.",
+      "habitat": "Saprotrófico e ocasionalmente parasita necrotrófico de feridas, causando podridão branca em troncos mortos de pé, troncos caídos, ramos grossos e cepos de folhosas velhas — sobretudo faia (Fagus sylvatica) e, menos frequentemente, bétula, carvalho, carpa, freixo, ácer-branco, ulmeiro ou choupo — em bosques antigos e não perturbados de folhosas, parques e alamedas arborizadas sobre solos férteis. Raramente frutifica no mesmo local durante mais de um ou dois anos, surgindo de junho ou julho a novembro em grande parte da Europa (com pico de julho a setembro nas regiões orientais e de agosto a novembro na Europa central).",
+      "uses": "Comestível quando jovem e fresco, com sabor suave e textura tenra comparada à de peixe ou carne tenra, embora os exemplares maduros se tornem rapidamente rijos e malcheirosos. Devido à sua raridade em grande parte da sua área de distribuição, a colheita é amplamente desaconselhada.",
+      "confusion": "Hericium erinaceus forma uma almofada arredondada não ramificada, sem chapéus distintos em andares, e apresenta espinhos muito mais longos (1–5 cm). Hericium coralloides e Hericium alpestre desenvolvem carpóforos finamente ramificados de aspeto coraloide, crescendo o segundo sobre madeira de coníferas. Climacodon septentrionalis produz consolas mais densas, planas e mais regularmente em leque, cuja superfície superior é áspera ou pilosa em vez de espinhosa. Spongipellis pachyodon cresce de modo mais ressupinado, com chapéus mais pequenos, superfície superior feltrada-fibrosa em vez de espinhosa e carne flexível mas tenaz. Hydnum repandum e Hydnum rufescens possuem espinhos sob um chapéu liso sustentado por um estipe central e frutificam no solo em vez de sobre madeira.",
+      "notes": "Estreitamente associada a florestas antigas de folhosas com abundante madeira morta de grande diâmetro, esta espécie é sensível à silvicultura intensiva e à remoção de madeira morta, figurando como ameaçada ou em listas vermelhas em vários países europeus, incluindo a Alemanha, os Países Baixos, a República Checa e a Hungria. Os seus extratos têm sido estudados pelas propriedades neuroprotetoras, antioxidantes, antimicrobianas e anti-inflamatórias."
+    },
+    "ro": {
+      "description": "Ciupercă lignicolă rară, cu aculi, care fructifică în etaje suprapuse, în formă de console, pe arbori foioși morți sau muribunzi, în special pe fag, în păduri mature de foioase. Răspândită insular în Eurasia temperată — din sudul Marii Britanii, prin Europa centrală, de nord și de est, până în Siberia de vest — și semnalată rar în America de Nord, nu este comună nicăieri.",
+      "cap": "Pălăriile individuale măsoară 3–15 cm lățime și 2–3 cm grosime, contopindu-se la bază în grupuri neregulate, suprapuse, în formă de console, cu o deschidere de 5–25 cm (ocazional până la 30 cm). În formă de scoică până la evantai, inițial convexe, apoi aplatizate sau ușor adâncite, pălăriile au margini ascuțite, ondulate, neregulat lobate și adesea răsucite sau franjurate. Albe până la crem în stare proaspătă — uneori cu nuanțe slabe rozalii sau somon — devin cu vârsta galben-pal, ocru cald sau brun-gălbui. Suprafața superioară este neregulată, boselată și acoperită caracteristic cu aculi sterili scurți, boți, orientați neregulat și proeminențe verucoase.",
+      "hymenium": "Fața inferioară poartă aculi conici, subțiri, foarte ascuțiți, pendulanți și dens înghesuiți, lungi de 5–15 mm (de obicei 7–15 mm), care atârnă vertical ca niște țurțuri minusculi. Albicioși până la crem sau somon-pal în tinerețe, aculii îngălbenesc spre ocru sau brun-mat odată cu vârsta și uscarea. Bazidiile sunt alungite, clavate, bi- până la tetrasporice și măsoară 15–22 × 5–6,5 µm, fiind însoțite de gleocistidii alungite, vermiforme, cu conținut granular, fără cistidii himeniale propriu-zise.",
+      "stipe": "Absent; pălăriile suprapuse, în formă de evantai, sunt sesile, fixându-se direct și lateral de lemn sau contopindu-se într-o masă bazală lată, groasă și lipsită de picior.",
+      "flesh": "Groasă, compactă și albă până la crem (ocazional cu nuanță roz-pal), îngălbenindu-se la lovire sau uscare. Moale, suculentă și ușor casantă în tinerețe, devine curând tenace, fibroasă și suberos-pieloasă odată cu vârsta. Gustul este blând, iar mirosul plăcut dulceag-fructat sau ușor aromatic la corpurile fructifere tinere și proaspete, însă exemplarele bătrâne și în descompunere capătă un miros puternic, neplăcut sau grețos.",
+      "sporePrint": "Albă. Bazidiosporii măsoară 3–4,5 × 2,5–4 µm, sunt subglobuloși până la lat-elipsoidali, netezi, fără por germinativ și amiloizi.",
+      "habitat": "Saprotrof și ocazional parazit necrotrof de rană, provocând putregai alb pe trunchiuri moarte în picioare, bușteni căzuți, ramuri groase și cioate de foioase bătrâne — în principal fag (Fagus sylvatica) și, mai rar, mesteacăn, stejar, carpen, frasin, paltin de munte, ulm sau plop — în păduri seculare de foioase neperturbate, parcuri și alei cu arbori pe soluri fertile. Fructifică rar în același loc mai mult de unul sau doi ani, apărând din iunie sau iulie până în noiembrie în cea mai mare parte a Europei (cu apogeul între iulie și septembrie în regiunile estice și între august și noiembrie în Europa centrală).",
+      "uses": "Comestibilă când este tânără și proaspătă, oferind un gust blând și o textură fragedă comparată cu peștele sau carnea fragedă, deși exemplarele mature devin rapid tari și urât mirositoare. Din cauza rarității sale în cea mai mare parte a arealului, recoltarea este pe scară largă descurajată.",
+      "confusion": "Hericium erinaceus formează o pernă rotunjită neramificată, fără pălării etajate distincte, și poartă aculi mult mai lungi (1–5 cm). Hericium coralloides și Hericium alpestre dezvoltă corpuri fructifere fin ramificate, cu aspect coraliform, ultimul crescând pe lemn de conifere. Climacodon septentrionalis produce console mai dense, mai plate și mai regulat în formă de evantai, a căror suprafață superioară este aspră sau păroasă, nu acoperită cu aculi. Spongipellis pachyodon crește mai resupinat, cu pălării mai mici, suprafață superioară pâslos-fibroasă în loc de spinoasă și carne flexibilă, dar tenace. Hydnum repandum și Hydnum rufescens poartă aculi sub o pălărie netedă susținută de un picior central și fructifică pe sol, nu pe lemn.",
+      "notes": "Strâns legată de pădurile seculare de foioase cu abundent lemn mort de diametru mare, această specie este sensibilă la silvicultura intensivă și la îndepărtarea lemnului mort și figurează ca amenințată sau pe listele roșii din mai multe țări europene, printre care Germania, Țările de Jos, Cehia și Ungaria. Extractele sale au fost studiate pentru proprietățile neuroprotectoare, antioxidante, antimicrobiene și antiinflamatoare."
+    },
+    "ru": {
+      "description": "Редкий дереворазрушающий гриб с шипиками, образующий черепитчато расположенные ярусы плодовых тел на мертвых или отмирающих лиственных деревьях, особенно буках, в зрелых широколиственных лесах. Рассеянно встречается по всей умеренной зоне Евразии — от южной Британии через Центральную, Северную и Восточную Европу до Западной Сибири — и изредка отмечается в Северной Америке, но повсюду редок.",
+      "cap": "Отдельные шляпки достигают 3–15 см в ширину и 2–3 см в толщину, срастаясь у основания в неправильные черепитчатые сростки шириной 5–25 см (изредка до 30 см). Раковинообразные или вееровидные, сначала выпуклые, затем уплощенные или слегка вдавленные, они имеют острый, волнистый, неправильно лопастной и часто завернутый или бахромчатый край. В свежем состоянии шляпки белые или кремовые, иногда со слабым розоватым или лососевым оттенком, а с возрастом желтеют, становясь светло-желтыми, тепло-охристыми или желтовато-коричневыми. Верхняя поверхность неровная, бугристая и характерно покрыта короткими, тупыми, беспорядочно направленными стерильными шипиками и бородавчатыми выростами.",
+      "hymenium": "Нижняя поверхность густо покрыта свисающими, тонкими, заостренными коническими шипиками длиной 5–15 мм (обычно 7–15 мм), которые висят вертикально наподобие миниатюрных сосулек. У молодых плодовых тел шипики беловатые, кремовые или бледно-лососевые, а с возрастом и при высыхании становятся желтыми, охристыми или тускло-буроватыми. Базидии удлиненные, булавовидные, двух- или четырехспоровые, размером 15–22 × 5–6,5 мкм; сопровождаются вытянутыми червеобразными глеоцистидами с зернистым содержимым, тогда как истинные гимениальные цистиды отсутствуют.",
+      "stipe": "Ножка отсутствует; черепитчатые вееровидные шляпки сидячие, прикрепляются непосредственно боком к древесине либо срастаются в широкое, толстое безножковое основание.",
+      "flesh": "Мякоть толстая, плотная, белая или кремовая (иногда с бледно-розовым оттенком), желтеющая при повреждении или высыхании. У молодых плодовых тел она мягкая, сочная и несколько хрупкая, но с возрастом быстро становится жесткой, волокнистой и пробково-кожистой. Вкус мягкий, а запах у свежих молодых экземпляров приятно сладковато-фруктовый или слабоароматный, однако стареющие и разлагающиеся плодовые тела приобретают сильный, неприятный или тошнотворный запах.",
+      "sporePrint": "Белый. Базидиоспоры размером 3–4,5 × 2,5–4 мкм, почти шаровидные или широкоэллипсоидные, гладкие, без поры прорастания, амилоидные.",
+      "habitat": "Сапротрофный и изредка некротрофный раневой паразит, вызывающий белую гниль на мертвых стоящих стволах, валежнике, толстых ветвях и пнях старых лиственных деревьев — главным образом бука лесного (Fagus sylvatica), реже березы, дуба, граба, ясеня, явора, вяза или тополя — в ненарушенных старовозрастных широколиственных лесах, парках и аллеях на плодородных почвах. На одном и том же субстрате редко плодоносит более одного-двух лет, появляясь с июня или июля по ноябрь на большей части Европы (с пиком в июле–сентябре в восточных регионах и в августе–ноябре в Центральной Европе).",
+      "uses": "Съедобный в молодом и свежем виде, с мягким вкусом и нежной консистенцией, сравнимой с рыбой или нежным мясом, однако зрелые плодовые тела быстро становятся жесткими и дурно пахнущими. Из-за редкости на большей части ареала сбор этого вида повсеместно не рекомендуется.",
+      "confusion": "Hericium erinaceus образует неразветвленную округлую подушку без обособленных ярусных шляпок и несет гораздо более длинные шипики (1–5 см). Hericium coralloides и Hericium alpestre формируют сильно разветвленные коралловидные плодовые тела, причем последний вид растет на древесине хвойных пород. Climacodon septentrionalis образует более плотные, плоские и правильные вееровидные шляпки, верхняя поверхность которых шероховатая или волосистая, а не шиповатая. Spongipellis pachyodon растет более распростерто, имеет более мелкие шляпки, войлочно-волокнистую, а не шиповатую верхнюю поверхность и гибко-жесткую мякоть. Hydnum repandum и Hydnum rufescens несут шипики под гладкой шляпкой на центральной ножке и растут на почве, а не на древесине.",
+      "notes": "Тесно связанный со старовозрастными широколиственными лесами с обилием крупномерного валежника, этот вид чувствителен к интенсивному лесному хозяйству и удалению мертвой древесины и включен в списки угрожаемых видов или Красные книги ряда европейских стран, включая Германию, Нидерланды, Чехию и Венгрию. Его экстракты изучались на предмет нейропротекторных, антиоксидантных, антимикробных и противовоспалительных свойств."
+    },
+    "sk": {
+      "description": "Vzácna drevokazná huba s ostnitým hymenoforom, ktorá tvorí škridlicovito sa prekrývajúce, konzolovité poschodia na odumretých alebo odumierajúcich listnatých stromoch, najmä na bukoch, v starých listnatých lesoch. Je roztrúsene rozšírená v miernom pásme Eurázie – od južnej Británie cez strednú, severnú a východnú Európu až po západnú Sibír – a ojedinele sa uvádza aj zo Severnej Ameriky, no nikde nie je hojná.",
+      "cap": "Jednotlivé klobúky sú 3–15 cm široké a 2–3 cm hrubé; pri báze zrastajú do nepravidelných, škridlicovito sa prekrývajúcich trsov širokých 5–25 cm (výnimočne až do 30 cm). Majú lastúrovitý až vejárovitý tvar, za mladi sú klenuté, neskôr sa splošťujú alebo mierne prehlbujú a majú ostrý, zvlnený, nepravidelne laločnatý, často podvinutý alebo rozstrapkaný okraj. Za čerstva sú biele až krémové, občas so slabým ružovkastým alebo lososovým nádychom, vekom žltnú do bledožlta, teplo okrova až žltohneda. Vrchný povrch je nerovný, hrboľatý a príznačne pokrytý krátkymi, tupými, nepravidelne nasmerovanými sterilnými ostňami a bradavčitými výrastkami.",
+      "hymenium": "Spodná strana je husto pokrytá previsnutými, tenkými, ostro zašpicatenými kužeľovitými ostňami dlhými 5–15 mm (najčastejšie 7–15 mm), ktoré visia zvislo ako drobné cencúle. Za mladi sú belavé až krémové alebo bledo lososové, vekom a schnutím žltnú do okrova až matne hneda. Bazídiá sú pretiahnuté, kyjakovité, dvoj- až štvorvýtrusné, veľké 15–22 × 5–6,5 µm, sprevádzané pretiahnutými, červovitými gleocystídami so zrnitým obsahom; pravé hymeniálne cystídy chýbajú.",
+      "stipe": "Chýba; prekrývajúce sa vejárovité klobúky sú sediace, prirastajú priamo bokom k drevu alebo zrastajú do širokej, hrubej bezhlúbikovej bazálnej hmoty.",
+      "flesh": "Hrubá, pevná, biela až krémová (občas s bledoružovým nádychom), pri poranení alebo schnutí žltnúca. Za mladi je mäkká, šťavnatá a trochu krehká, vekom však rýchlo húžvnatie, stáva sa vláknitou až korkovito kožovitou. Chuť je mierna a vôňa čerstvých mladých plodníc je príjemne sladkasto ovocná alebo jemne aromatická, zatiaľ čo starnúce a rozkladajúce sa plodnice nadobúdajú silný, nepríjemný až odporný zápach.",
+      "sporePrint": "Biely. Bazídiospóry merajú 3–4,5 × 2,5–4 µm, sú takmer guľovité až široko elipsoidné, hladké, bez klíčneho póru a amyloidné.",
+      "habitat": "Saprotrofná a občas nekrotrofná ranová parazitická huba vyvolávajúca bielu hnilobu na odumretých stojacich kmeňoch, padnutých kmeňoch, hrubých konároch a pňoch starých listnatých stromov – predovšetkým buka lesného (Fagus sylvatica), menej často brezy, duba, hraba, jaseňa, javora, bresta či topoľa – v nenarušených pralesovitých listnatých lesoch, parkoch a stromoradiach na úrodných pôdach. Na tom istom mieste len zriedka plodí dlhšie ako jeden či dva roky; v prevažnej časti Európy sa objavuje od júna alebo júla do novembra (s vrcholom od júla do septembra vo východných oblastiach a od augusta do novembra v strednej Európe).",
+      "uses": "Za mladi a čerstva je jedlá, s jemnou chuťou a krehkou konzistenciou prirovnávanou k rybe alebo jemnému mäsu, dospelé plodnice však rýchlo stuhnú a nepríjemne zapáchajú. Pre jej vzácnosť vo väčšine areálu sa zber neodporúča.",
+      "confusion": "Koralovec ježovitý (Hericium erinaceus) vytvára nerozkonárený zaoblený vankúš bez zreteľných poschodovitých klobúkov a má podstatne dlhšie ostne (1–5 cm). Koralovec bukový (Hericium coralloides) a koralovec jedľový (Hericium alpestre) tvoria bohato rozkonárené koralovité plodnice, pričom druhý z nich rastie na dreve ihličnanov. Climacodon septentrionalis vytvára hustejšie, plochejšie a pravidelnejšie vejárovité klobúky s drsným alebo chlpatým, nie ostnitým vrchným povrchom. Spongipellis pachyodon rastie skôr rozliato s menšími klobúkmi, plstnatovláknitým vrchným povrchom bez ostňov a pružne húževnatou dužinou. Jelenka poprehýbaná (Hydnum repandum) a jelenka ryšavá (Hydnum rufescens) majú ostne pod hladkým klobúkom na stredovom hlúbiku a rastú na pôde, nie na dreve.",
+      "notes": "Tento druh je úzko viazaný na staré pralesovité listnaté lesy s dostatkom hrubého odumretého dreva, citlivo reaguje na intenzívne lesné hospodárenie a odstraňovanie mŕtveho dreva a vo viacerých európskych krajinách, vrátane Nemecka, Holandska, Českej republiky a Maďarska, je zaradený medzi ohrozené druhy alebo do červených zoznamov. Jeho extrakty sú predmetom výskumu pre neuroprotektívne, antioxidačné, antimikrobiálne a protizápalové účinky."
+    },
+    "sl": {
+      "description": "Redek lesni razkrojevalec z iglicami, ki tvori strešasto prekrivajoče se, poličaste trosnjake v nadstropjih na odmrlih ali odmirajočih listavcih, zlasti na bukvah, v zrelih listnatih gozdovih. Razpršeno se pojavlja po zmernem pasu Evrazije – od južne Britanije prek srednje, severne in vzhodne Evrope do zahodne Sibirije – ter redko v Severni Ameriki, vendar nikjer ni pogost.",
+      "cap": "Posamezni klobuki merijo 3–15 cm v širino in 2–3 cm v debelino ter se v dnišču zraščajo v nepravilne, strešasto prekrivajoče se konzolaste skupke premera 5–25 cm (občasno do 30 cm). Školjkasti do pahljačasti klobuki so sprva izbočeni, nato sploščeni ali rahlo udrti, z ostrim, valovitim, nepravilno krpastim ter pogosto zavihanim ali resastim robom. Sveži so beli do smetanasti, včasih z rahlim rožnatim ali lososovim pridihom, s starostjo pa porumenijo v bledo rumeno, toplo okrasto ali rumenkasto rjavo barvo. Zgornja površina je neravna, grbinasta in značilno porasla s kratkimi, topimi, nepravilno usmerjenimi sterilnimi iglicami in bradavičastimi izrastki.",
+      "hymenium": "Spodnja stran nosi gosto nameščene, viseče, tanke in ostro koničaste stožčaste iglice, dolge 5–15 mm (večinoma 7–15 mm), ki visijo navpično kot drobne ledene sveče. Pri mladih trosnjakih so belkaste do smetanaste ali bledo lososove, s starostjo in sušenjem pa porumenijo v okraste ali motno rjavkaste odtenke. Bazidiji so podolgovati, kijasti, z dvema do štirimi trosi in merijo 15–22 × 5–6,5 µm; spremljajo jih podolgovate, črvaste gleocistide z zrnato vsebino, pravih himenijskih cistid pa nima.",
+      "stipe": "Bet manjka; strešasto prekrivajoči se pahljačasti klobuki so sedeči, priraščeni neposredno bočno na les ali zraščeni v široko, debelo dnišče brez beta.",
+      "flesh": "Meso je debelo, čvrsto in belo do smetanasto (občasno z bledo rožnatim pridihom), na poškodovanih mestih ali pri sušenju pa porumeni. Pri mladih trosnjakih je mehko, sočno in nekoliko krhko, s starostjo pa hitro postane žilavo, vlaknato in plutasto-usnjato. Okus je blag, vonj pa pri svežih mladih trosnjakih prijetno sladkasto saden ali rahlo aromatičen, medtem ko starejši in propadajoči primerki razvijejo močan, neprijeten ali slabosten vonj.",
+      "sporePrint": "Bel. Bazidiospore merijo 3–4,5 × 2,5–4 µm, so skoraj kroglaste do široko elipsoidne, gladke, brez kalitvene pore in amiloidne.",
+      "habitat": "Saprotrofna in občasno nekrotrofna ranilna zajedavka, ki povzroča belo trohnobo na odmrlih stoječih deblih, podrtih hlodih, debelih vejah in štorih starih listavcev – predvsem navadne bukve (Fagus sylvatica), redkeje breze, hrasta, gabra, jesena, gorskega javorja, bresta ali topola – v ohranjenih starih listnatih gozdovih, parkih in drevoredih na rodovitnih tleh. Na istem rastišču redko obrodi več kot eno ali dve leti; v večjem delu Evrope se pojavlja od junija ali julija do novembra (z vrhuncem od julija do septembra v vzhodnih predelih in od avgusta do novembra v srednji Evropi).",
+      "uses": "Užitna, kadar je mlada in sveža, z blagim okusom in nežno teksturo, ki jo primerjajo z ribo ali nežnim mesom, vendar zreli trosnjaki hitro postanejo žilavi in neprijetnega vonja. Zaradi redkosti v večjem delu območja razširjenosti se nabiranje na splošno odsvetuje.",
+      "confusion": "Hericium erinaceus tvori nerazvejano, zaobljeno blazinico brez ločenih nadstropnih klobukov in ima veliko daljše iglice (1–5 cm). Hericium coralloides in Hericium alpestre oblikujeta bogato razvejane, koralaste trosnjake, pri čemer slednja raste na lesu iglavcev. Climacodon septentrionalis tvori gostejše, bolj ploščate in pravilnejše pahljačaste klobuke, katerih zgornja površina je hrapava ali dlakava namesto igličaste. Spongipellis pachyodon raste bolj razprostrto z manjšimi klobuki, polsteno-vlaknato namesto igličasto zgornjo površino ter prožno-žilavim mesom. Hydnum repandum in Hydnum rufescens nosita iglice pod gladkim klobukom na osrednjem betu in rasteta na tleh, ne na lesu.",
+      "notes": "Zaradi tesne navezanosti na stare listnate gozdove z obilico debelejšega odmrlega lesa je ta vrsta občutljiva na intenzivno gospodarjenje z gozdovi in odstranjevanje odmrlega lesa ter je uvrščena med ogrožene vrste ali na rdeče sezname več evropskih držav, vključno z Nemčijo, Nizozemsko, Češko in Madžarsko. Njeni izvlečki so bili predmet raziskav glede nevroprotektivnih, antioksidativnih, protimikrobnih in protivnetnih lastnosti."
+    },
+    "sr": {
+      "description": "Ретка лигниколна гљива са бодљама која плодоноси у преклапајућим, поличастим спратовима на мртвим или одумирућим листопадним стаблима, нарочито на букви, у зрелим листопадним шумама. Расута је широм умерене Евроазије — од јужне Британије, преко средње, северне и источне Европе до западног Сибира — и ретко бележена у Северној Америци, али нигде није честа.",
+      "cap": "Појединачни шешири су широки 3–15 cm и дебели 2–3 cm, а при основи срастају у неправилне, преклапајуће, поличасте гроздове ширине 5–25 cm (повремено и до 30 cm). Шкољкастог су до лепезастог облика, у почетку испупчени, затим се исправљају или благо удубљују, са оштрим, таласастим, неправилно режњевитим и често увијеним или ресастим ивицама. У свежем стању су бели до крем боје — понекад са благим ружичастим или лосос нијансама — а старењем попримају бледожуту, топлу окер или жућкастосмеђу боју. Горња површина је неравна, квргава и карактеристично прекривена кратким, тупим, неправилно усмереним стерилним бодљама и брадавичастим израслинама.",
+      "hymenium": "Доња страна носи густо збијене, висеће, танке, оштро зашиљене купасте бодље дуге 5–15 mm (најчешће 7–15 mm), које вертикално висе попут ситних леденица. Младе бодље су беличасте до крем или бледолосос боје, а старењем и сушењем жуте до окер или мутносмеђе. Базидије су издужене, батинасте, са две до четири споре, димензија 15–22 × 5–6,5 µm, праћене издуженим, црволиким глеоцистидама са зрнастим садржајем, без правих хименијалних цистида.",
+      "stipe": "Одсутна; преклапајући, лепезасти шешири су седећи, причвршћени директно и бочно за дрво или срасли у широку, дебелу, бездршну основу.",
+      "flesh": "Дебело, чврсто и бело до крем боје (повремено са бледоружичастом нијансом), на нагњечењу или при сушењу жути. У младости је меко, сочно и помало крто, али старењем убрзо постаје жилаво, влакнасто и плутасто-кожасто. Укус је благ, а мирис у свежим младим плодним телима пријатно слаткасто-воћни или благо ароматичан, док старији примерци и они у распадању развијају јак, непријатан или мучан мирис.",
+      "sporePrint": "Бео. Базидиоспоре су димензија 3–4,5 × 2,5–4 µm, скоро лоптасте до широко елипсоидне, глатке, без клијаве поре и амилоидне.",
+      "habitat": "Сапротрофна врста, а повремено и некротрофни паразит рана, који изазива белу трулеж на мртвим стојећим стаблима, обореним деблима, дебелим гранама и пањевима старих листопадних стабала — првенствено букве (Fagus sylvatica), а ређе брезе, храста, граба, јасена, горског јавора, бреста или тополе — у ненарушеним старим листопадним шумама, парковима и дрворедима на плодном земљишту. Ретко плодоноси на истом месту дуже од једне или две године, појављујући се од јуна или јула до новембра широм већег дела Европе (са врхунцем од јула до септембра у источним крајевима и од августа до новембра у средњој Европи).",
+      "uses": "Јестива док је млада и свежа, благог укуса и нежне текстуре која се пореди са рибом или меким месом, али зрели примерци брзо постају жилави и непријатног мириса. Због реткости на већем делу ареала, брање се нашироко не препоручује.",
+      "confusion": "Hericium erinaceus образује неразгранато, заобљено јастучасто плодно тело без изражених спратастих шешира и има знатно дуже бодље (1–5 cm). Hericium coralloides и Hericium alpestre развијају сложено разграната, кораласта плодна тела, при чему последња врста расте на дрвету четинара. Climacodon septentrionalis гради гушће, равније, правилније лепезасте полице чија је горња површина храпава или длакава, а не бодљикава. Spongipellis pachyodon расте више ресупинатно, са мањим шеширима, филцано-влакнастом уместо бодљикавом горњом површином и еластично-жилавим месом. Hydnum repandum и Hydnum rufescens носе бодље испод глатког шешира на централној дршци и плодоносе на тлу, а не на дрвету.",
+      "notes": "Тесно везана за старе листопадне шуме са обиљем крупног мртвог дрвета, ова врста је осетљива на интензивно шумарство и уклањање мртве дрвне масе, па се води као угрожена или налази на црвеним листама у више европских земаља, укључујући Немачку, Холандију, Чешку и Мађарску. Екстракти су проучавани због неуропротективних, антиоксидативних, антимикробних и антиинфламаторних својстава."
+    },
+    "sv": {
+      "description": "En sällsynt vedlevande taggsvamp som bildar fruktkroppar i överlappande, hyllika våningar på döda eller döende lövträd, särskilt bok, i äldre lövskogar. Den förekommer spridd i tempererade delar av Eurasien – från södra Storbritannien genom Central-, Nord- och Östeuropa till västra Sibirien – samt sparsamt i Nordamerika, men är ingenstans vanlig.",
+      "cap": "De enskilda hattarna mäter 3–15 cm i bredd och 2–3 cm i tjocklek och växer vid basen samman till oregelbundna, överlappande, konsollika gyttringar på 5–25 cm (ibland upp till 30 cm) i bredd. Hattarna är mussel- till solfjädersformade, först välvda innan de plattas ut eller blir svagt nedtryckta, med skarp, vågig, oregelbundet flikig och ofta krusig eller fransad kant. Färgen är vit till gräddvit som färsk – ibland med svagt rosa eller laxfärgade toner – och övergår med åldern i blekgul, varm ockra eller gulbrun. Ovansidan är ojämn, knölig och karakteristiskt täckt av korta, trubbiga, oregelbundet riktade sterila taggar och vårtiga utskott.",
+      "hymenium": "Undersidan bär tätt sittande, nedhängande, smala, skarpt spetsiga koniska taggar som är 5–15 mm (oftast 7–15 mm) långa och hänger lodrätt likt små istappar. Taggarna är vitaktiga till gräddvita eller blekt laxfärgade som unga och gulnar till ockra eller matt brunaktiga vid åldrande och torkning. Basidierna är avlånga, klubbformade, två- till fyrsporiga och mäter 15–22 × 5–6,5 µm; de åtföljs av avlånga, masklika gloeocystider med kornigt innehåll, medan äkta hymeniala cystider saknas.",
+      "stipe": "Saknas; de överlappande, solfjädersformade hattarna är skaftlösa och fäster direkt i sidled mot veden eller smälter samman i en bred, tjock, fotlös basal massa.",
+      "flesh": "Tjockt, fast och vitt till gräddvitt (ibland svagt rosafärgat), som gulnar vid beröring eller torkning. Hos unga fruktkroppar är köttet mjukt, saftigt och något sprött, men det blir snart segt, trådigt och kork- till läderartat med åldern. Smaken är mild och lukten behagligt sötaktigt fruktig eller svagt aromatisk hos färska, unga fruktkroppar, medan åldrande och ruttnande exemplar utvecklar en stark, obehaglig eller kväljande lukt.",
+      "sporePrint": "Vitt. Basidiesporerna mäter 3–4,5 × 2,5–4 µm, är nästan klotrunda till brett ellipsoida, släta, utan groddpor och amyloida.",
+      "habitat": "Saprotrof och ibland nekrotrof sårparasit som orsakar vitröta på döda stående stammar, lågor, grova grenar och stubbar av gamla lövträd – främst bok (Fagus sylvatica), mer sällan björk, ek, avenbok, ask, tysklönn, alm eller poppel – i orörda, äldre lövskogar, parker och alléer på näringsrik mark. Den bildar sällan fruktkroppar på samma växtplats under mer än ett eller två år och uppträder från juni eller juli till november i stora delar av Europa (med topp från juli till september i östra regioner och från augusti till november i Centraleuropa).",
+      "uses": "Ätlig som ung och färsk med mild smak och mör konsistens som har jämförts med fisk eller mört kött, men äldre exemplar blir snabbt sega och illaluktande. På grund av dess sällsynthet i stora delar av utbredningsområdet avråds allmänt från plockning.",
+      "confusion": "Hericium erinaceus bildar en ogrenad, rundad kudde utan tydliga våningställda hattar och har mycket längre taggar (1–5 cm). Hericium coralloides och Hericium alpestre utvecklar rikt förgrenade, korallika fruktkroppar, där den senare växer på barrved. Climacodon septentrionalis bildar tätare, plattare och mer regelbundet solfjädersformade hyllor med sträv eller hårig ovansida i stället för taggig. Spongipellis pachyodon växer mer resupinat med mindre hattar, filtluden-trådig ovansida i stället för taggig och elastiskt-segt kött. Hydnum repandum och Hydnum rufescens har taggar under en slät hatt på en central fot och växer på marken snarare än på ved.",
+      "notes": "Arten är starkt knuten till äldre lövskogar med riklig tillgång på grov död ved, är känslig för intensivt skogsbruk och borttagning av död ved samt är listad som hotad eller rödlistad i flera europeiska länder, däribland Tyskland, Nederländerna, Tjeckien och Ungern. Extrakt har studerats för nervskyddande, antioxidativa, antimikrobiella och antiinflammatoriska egenskaper."
+    },
+    "tr": {
+      "description": "Olgun geniş yapraklı ormanlarda ölü veya ölmekte olan yaprak döken ağaçların, özellikle kayının üzerinde üst üste binen raf benzeri katmanlar hâlinde meyve veren nadir bir odun çürüten dikenli mantardır. Ilıman Avrasya boyunca — güney Britanya'dan orta, kuzey ve doğu Avrupa üzerinden batı Sibirya'ya kadar — dağınık biçimde bulunur ve Kuzey Amerika'da seyrek olarak kaydedilmiştir; hiçbir yerde yaygın değildir.",
+      "cap": "Tekil şapkalar 3–15 cm genişliğinde ve 2–3 cm kalınlığında olup, tabanda birleşerek 5–25 cm (bazen 30 cm'ye kadar) genişliğe ulaşan düzensiz, üst üste binmiş raf benzeri kümeler oluşturur. Kabuk ila yelpaze biçiminde ve başlangıçta dışbükey olan şapkalar zamanla düzleşir ya da hafifçe çökükleşir; kenarları keskin, dalgalı, düzensiz loplu ve sıklıkla kıvrık veya saçaklıdır. Tazeyken beyaz ila krem renkli — bazen hafif pembe veya somon tonlu — olan şapkalar yaşlandıkça soluk sarıya, sıcak okraya veya sarımsı kahverengiye döner. Üst yüzey engebeli, tümsekli ve karakteristik olarak kısa, küt, düzensiz yönelmiş kısır dikenler ile siğilimsi çıkıntılarla kaplıdır.",
+      "hymenium": "Alt yüzey, minyatür buz sarkıtları gibi dikey olarak sarkan, sık dizilmiş, ince, keskin uçlu konik biçimli ve 5–15 mm (çoğunlukla 7–15 mm) uzunluğunda dikenler taşır. Gençken beyazımsı ila krem veya soluk somon renginde olan dikenler yaşlandıkça ve kurudukça sarıya, okraya veya mat kahverengimsi tonlara döner. Bazidiyumlar uzun, çomak biçimli, iki ila dört sporlu olup 15–22 × 5–6,5 µm boyutlarındadır; bunlara tanecikli içerikli, uzun, solucan biçimli gleosistidyumlar eşlik eder ve gerçek himenyal sistidyumlar bulunmaz.",
+      "stipe": "Yoktur; üst üste binmiş yelpaze biçimli şapkalar sapsız olup doğrudan ve yandan oduna tutunur ya da geniş, kalın, sapsız bir taban kütlesi hâlinde birleşir.",
+      "flesh": "Kalın, sıkı ve beyaz ila krem renkli (bazen soluk pembe tonlu) olup zedelendiğinde veya kuruduğunda sararır. Gençken yumuşak, sulu ve biraz kırılgan olan etli kısım yaşlandıkça hızla sert, lifli ve mantarsı-derimsi bir yapıya bürünür. Tadı hafiftir; taze ve genç meyve gövdelerinde hoş, tatlımsı-meyvemsi veya hafif aromatik bir koku bulunur, ancak yaşlanan ve çürüyen örnekler güçlü, hoş olmayan veya mide bulandırıcı bir koku geliştirir.",
+      "sporePrint": "Beyazdır. Bazidiyosporlar 3–4,5 × 2,5–4 µm boyutlarında, küremsiye yakın ila geniş elipsoit, pürüzsüz, çimlenme gözeneği olmayan ve amiloit yapıdadır.",
+      "habitat": "Saprofit ve zaman zaman nekrotrofik yara paraziti olup, verimli topraklardaki bozulmamış yaşlı yaprak döken ormanlarda, parklarda ve ağaçlı bulvarlarda yaşlı geniş yapraklı ağaçların — başta kayın (Fagus sylvatica), daha seyrek olarak huş, meşe, gürgen, dişbudak, akçaağaç, karaağaç veya kavak — ayaktaki ölü gövdeleri, devrilmiş kütükleri, kalın dalları ve dip kütükleri üzerinde beyaz çürüklüğe yol açar. Aynı yerde nadiren bir ya da iki yıldan uzun süre meyve verir; Avrupa'nın büyük bölümünde haziran veya temmuzdan kasıma kadar görülür (doğu bölgelerde temmuz–eylül, orta Avrupa'da ağustos–kasım arasında yoğunlaşır).",
+      "uses": "Genç ve tazeyken yenilebilir; balığa veya yumuşak ete benzetilen hafif bir tat ve yumuşak bir doku sunar, ancak olgun örnekler kısa sürede sertleşir ve kötü kokar. Yayılış alanının büyük bölümünde nadir olması nedeniyle toplanması yaygın olarak önerilmez.",
+      "confusion": "Hericium erinaceus belirgin katmanlı şapkalar oluşturmayan, dallanmamış, yuvarlak bir yastık biçimindedir ve çok daha uzun dikenler (1–5 cm) taşır. Hericium coralloides ve Hericium alpestre ince dallanmış, mercan benzeri meyve gövdeleri geliştirir ve ikincisi iğne yapraklı odun üzerinde yetişir. Climacodon septentrionalis daha sıkı, daha düz ve daha düzenli yelpaze biçimli raflar oluşturur; üst yüzeyi dikenli değil, pürüzlü veya tüylüdür. Spongipellis pachyodon daha resüpinat biçimde, daha küçük şapkalarla büyür; üst yüzeyi dikenli yerine keçemsi-liflidir ve etli kısmı esnek-serttir. Hydnum repandum ve Hydnum rufescens ise merkezi bir sap üzerindeki pürüzsüz bir şapkanın altında dikenler taşır ve odun yerine toprakta meyve verir.",
+      "notes": "Büyük çaplı ölü odunun bol bulunduğu yaşlı yaprak döken ormanlara sıkı biçimde bağlı olan bu tür, yoğun ormancılığa ve ölü odunların uzaklaştırılmasına karşı duyarlıdır; Almanya, Hollanda, Çekya ve Macaristan dâhil birçok Avrupa ülkesinde tehdit altında veya kırmızı listelerde yer almaktadır. Özütleri nöroprotektif, antioksidan, antimikrobiyal ve antienflamatuvar özellikleri açısından araştırılmıştır."
+    },
+    "uk": {
+      "description": "Рідкісний дереворуйнівний гриб із шипами, що формує черепичасто розташовані яруси плодових тіл на мертвих або відмираючих листяних деревах, особливо буках, у зрілих широколистяних лісах. Розсіяно трапляється в помірній зоні Євразії — від південної Британії через Центральну, Північну та Східну Європу до Західного Сибіру — та зрідка фіксується в Північній Америці, але ніде не є звичайним.",
+      "cap": "Окремі шапинки мають 3–15 см завширшки і 2–3 см завтовшки, зростаючись біля основи в неправильні черепичасті зростки завширшки 5–25 см (зрідка до 30 см). Мушлеподібні або віялоподібні, спершу опуклі, згодом плескаті або злегка увігнуті, вони мають гострий, хвилястий, неправильно лопатевий і часто загнутий чи бахромчастий край. У свіжому стані шапинки білі або кремові, іноді зі слабким рожевуватим чи лососевим відтінком, а з віком жовтіють до блідо-жовтого, тепло-вохристого або жовтувато-коричневого кольору. Верхня поверхня нерівна, горбиста й характерно вкрита короткими, тупими, хаотично спрямованими стерильними шипами та бородавчастими виростами.",
+      "hymenium": "Нижня поверхня густо вкрита звислими, тонкими, загостреними конічними шипами завдовжки 5–15 мм (переважно 7–15 мм), що висять вертикально, немов мініатюрні бурульки. У молодих плодових тіл шипи білуваті, кремові або блідо-лососеві, а з віком і при підсиханні жовтіють, стаючи вохристими або тьмяно-буруватими. Базидії видовжені, булавоподібні, дво- або чотириспорові, розміром 15–22 × 5–6,5 мкм; супроводжуються видовженими червоподібними глеоцистидами із зернистим вмістом, тоді як справжні гіменіальні цистиди відсутні.",
+      "stipe": "Ніжка відсутня; черепичасті віялоподібні шапинки сидячі, прикріплюються безпосередньо боком до деревини або зростаються в широку, товсту безніжкову основу.",
+      "flesh": "М'якуш товстий, щільний, білий або кремовий (іноді з блідо-рожевим відтінком), що жовтіє при пошкодженні або висиханні. У молодих грибів він м'який, соковитий і дещо ламкий, але з віком швидко стає жорстким, волокнистим і корково-шкірястим. Смак лагідний, а запах у свіжих молодих плодових тіл приємно солодкувато-фруктовий або слабкоароматний, проте старіючі та загниваючі екземпляри набувають сильного, неприємного чи нудотного запаху.",
+      "sporePrint": "Білий. Базидіоспори розміром 3–4,5 × 2,5–4 мкм, майже кулясті або широко-еліпсоїдні, гладенькі, без пори проростання, амілоїдні.",
+      "habitat": "Сапротрофний та зрідка некротрофний рановий паразит, що спричиняє білу гниль на мертвих стоячих стовбурах, повалених колодах, товстих гілках і пнях старих листяних дерев — переважно бука лісового (Fagus sylvatica), рідше берези, дуба, граба, ясена, явора, в'яза або тополі — у непорушених старовікових широколистяних лісах, парках та алеях на родючих ґрунтах. На одному й тому самому місці рідко плодоносить довше одного-двох років, з'являючись із червня або липня по листопад на більшій частині Європи (з піком у липні–вересні в східних регіонах і в серпні–листопаді в Центральній Європі).",
+      "uses": "Їстівний у молодому та свіжому стані, вирізняється лагідним смаком і ніжною текстурою, яку порівнюють із рибою або ніжним м'ясом, однак зрілі плодові тіла швидко стають жорсткими й набувають неприємного запаху. Через рідкісність на більшій частині ареалу збирання цього виду широко не рекомендується.",
+      "confusion": "Hericium erinaceus утворює нерозгалужену округлу подушку без окремих ярусних шапинок і має значно довші шипи (1–5 см). Hericium coralloides і Hericium alpestre формують складно розгалужені коралоподібні плодові тіла, причому останній вид росте на деревині хвойних порід. Climacodon septentrionalis утворює щільніші, плоскіші, правильніші віялоподібні шапинки, верхня поверхня яких шорстка або волосиста, а не шипувата. Spongipellis pachyodon росте більш розпростерто, має дрібніші шапинки, повстисто-волокнисту, а не шипувату верхню поверхню та гнучко-жорсткий м'якуш. Hydnum repandum і Hydnum rufescens несуть шипи під гладенькою шапинкою на центральній ніжці та ростуть на ґрунті, а не на деревині.",
+      "notes": "Тісно пов'язаний зі старовіковими широколистяними лісами з великою кількістю грубомірної мертвої деревини, цей вид чутливий до інтенсивного лісового господарства та вилучення сухостою й занесений до переліків загрожених видів або Червоних списків низки європейських країн, зокрема Німеччини, Нідерландів, Чехії та Угорщини. Його екстракти досліджували щодо нейропротекторних, антиоксидантних, антимікробних та протизапальних властивостей."
+    },
+    "zh": {
+      "description": "一種罕見的木腐齒狀突起真菌，生長於成熟闊葉林中枯死或瀕死的落葉喬木（尤其是山毛櫸）上，子實體呈覆瓦狀重疊的層架形。零星分布於溫帶歐亞大陸——自英國南部經中歐、北歐及東歐延伸至西伯利亞西部——在北美洲亦有少數紀錄，但在各地皆不常見。",
+      "cap": "單個菌蓋寬3–15 cm、厚2–3 cm，基部癒合形成不規則重疊的托架狀叢群，整體寬度達5–25 cm（偶爾可達30 cm）。菌蓋呈貝殼形至扇形，初期隆起，後漸平展或微凹；邊緣銳利、波狀、不規則裂片狀，常捲曲或呈流蘇狀。新鮮時呈白色至乳白色，有時帶有淡粉紅或鮭魚紅色調，隨成熟轉為淡黃色、暖赭色或黃褐色。上表面凹凸不平、具瘤狀突起，並顯著覆有短而鈍、方向不規則的不孕刺狀突起與疣狀物。",
+      "hymenium": "菌蓋下表面密布細長、尖銳的圓錐形垂生齒狀突起，長5–15 mm（多數為7–15 mm），如微型冰柱般垂直懸掛。幼時呈類白色至乳白色或淡鮭魚色，隨老化與乾燥轉為黃色、赭色或暗褐色。擔子細長呈棒狀，具2至4個孢子，大小為15–22 × 5–6.5 µm，伴生含顆粒狀內含物的細長蠕蟲狀油囊體，缺乏真正的子實層囊狀體。",
+      "stipe": "無菌柄；重疊的扇形菌蓋無柄，直接以側面附著於木材上，或癒合為寬大、厚實的無柄基部塊體。",
+      "flesh": "厚實緻密，白色至乳白色（偶帶淡粉紅色調），傷後或乾燥時變黃。幼時柔軟多汁且略脆，老化後很快變得堅韌、纖維質且呈軟木質至革質。新鮮幼嫩子實體味淡，帶有宜人的微甜果香或溫和芳香，但老化及腐敗標本會散發強烈、刺鼻或令人作嘔的惡臭。",
+      "sporePrint": "白色。擔孢子大小為3–4.5 × 2.5–4 µm，近球形至寬橢圓形，平滑，無發芽孔，具類澱粉質反應。",
+      "habitat": "腐生，偶爾為壞死性傷口寄生菌，於肥沃土壤上未受干擾的老齡落葉闊葉林、公園及林蔭大道的老齡闊葉樹枯立木、倒木、粗枝與樹樁上引起白色腐朽，主要寄主為歐洲山毛櫸（Fagus sylvatica），較少見於樺木、櫟樹、鵝耳櫪、梣樹、歐洲大楓樹、榆樹或楊樹。很少在同一地點連續出菇超過一至兩年，在歐洲大部分地區於6月或7月至11月出現（東部地區以7月至9月為盛期，中歐則為8月至11月）。",
+      "uses": "幼嫩新鮮時可食，風味溫和，口感細嫩，常被比作魚肉或嫩肉，但成熟標本會迅速變韌並產生惡臭。由於在其多數分布區內極為罕見，普遍不建議採摘。",
+      "confusion": "猴頭菇（Hericium erinaceus）形成不分枝的圓墊狀子實體，無明顯層狀菌蓋，且菌刺長得多（1–5 cm）。珊瑚狀猴頭菌（Hericium coralloides）與Hericium alpestre形成複雜分枝的珊瑚狀子實體，其中後者生長於針葉樹木材上。北方冷齒菌（Climacodon septentrionalis）形成更密實、平坦且形狀更規則的扇形層架，其上表面粗糙或具毛而非具刺。Spongipellis pachyodon生長較呈平伏狀，菌蓋較小，上表面為氈狀纖維質而非具刺，菌肉柔韌。捲緣齒菌（Hydnum repandum）與赤黃齒菌（Hydnum rufescens）具中生菌柄與平滑菌蓋，菌刺生於菌蓋下方，且生於地面而非木材上。",
+      "notes": "本種高度依賴富含大徑級枯死木的老齡落葉林，對集約林業及枯死木清除十分敏感，在德國、荷蘭、捷克及匈牙利等多個歐洲國家被列為受威脅或紅皮書物種。其萃取物已被研究具有神經保護、抗氧化、抗菌及抗發炎等特性。"
+    },
+    "zh-hans": {
+      "description": "一种罕见的木腐齿状突起真菌，生长于成熟阔叶林中枯死或濒死的落叶乔木（尤其是山毛榉）上，子实体呈覆瓦状重叠的层架形。零星分布于温带欧亚大陆——自英国南部经中欧、北欧及东欧延伸至西伯利亚西部——在北美洲亦有少数记录，但在各地均不常见。",
+      "cap": "单个菌盖宽3–15 cm、厚2–3 cm，基部愈合形成不规则重叠的托架状丛群，整体宽度达5–25 cm（偶尔可达30 cm）。菌盖呈贝壳形至扇形，初期隆起，后渐平展或微凹；边缘锐利、波状、不规则裂片状，常卷曲或呈流苏状。新鲜时呈白色至乳白色，有时带有淡粉红或鲑鱼红色调，随成熟转为淡黄色、暖赭色或黄褐色。上表面凹凸不平、具瘤状突起，并显著覆有短而钝、方向不规则的不孕刺状突起与疣状物。",
+      "hymenium": "菌盖下表面密布细长、尖锐的圆锥形垂生齿状突起，长5–15 mm（多数为7–15 mm），如微型冰柱般垂直悬挂。幼时呈类白色至乳白色或淡鲑鱼色，随老化与干燥转为黄色、赭色或暗褐色。担子细长呈棒状，具2至4个孢子，大小为15–22 × 5–6.5 µm，伴生含颗粒状内含物的细长蠕虫状油囊体，缺乏真正的子实层囊状体。",
+      "stipe": "无菌柄；重叠的扇形菌盖无柄，直接以侧面附着于木材上，或愈合为宽大、厚实的无柄基部块体。",
+      "flesh": "厚实致密，白色至乳白色（偶带淡粉红色调），伤后或干燥时变黄。幼时柔软多汁且略脆，老化后很快变得坚韧、纤维质且呈软木质至革质。新鲜幼嫩子实体味淡，带有宜人的微甜果香或温和芳香，但老化及腐败标本会散发强烈、刺鼻或令人作呕的恶臭。",
+      "sporePrint": "白色。担孢子大小为3–4.5 × 2.5–4 µm，近球形至宽椭圆形，平滑，无发芽孔，具淀粉质反应。",
+      "habitat": "腐生，偶尔为坏死性伤口寄生菌，于肥沃土壤上未受干扰的老龄落叶阔叶林、公园及林荫大道的老龄阔叶树枯立木、倒木、粗枝与树桩上引起白色腐朽，主要寄主为欧洲山毛榉（Fagus sylvatica），较少见于桦木、栎树、鹅耳枥、梣树、欧洲大枫树、榆树或杨树。很少在同一地点连续出菇超过一至两年，在欧洲大部分地区于6月或7月至11月出现（东部地区以7月至9月为盛期，中欧则为8月至11月）。",
+      "uses": "幼嫩新鲜时可食，风味温和，口感细嫩，常被比作鱼肉或嫩肉，但成熟标本会迅速变韧并产生恶臭。由于在其多数分布区内极为罕见，普遍不建议采摘。",
+      "confusion": "猴头菇（Hericium erinaceus）形成不分枝的圆垫状子实体，无明显层状菌盖，且菌刺长得多（1–5 cm）。珊瑚状猴头菌（Hericium coralloides）与Hericium alpestre形成复杂分枝的珊瑚状子实体，其中后者生长于针叶树木材上。北方冷齿菌（Climacodon septentrionalis）形成更密实、平坦且形状更规则的扇形层架，其上表面粗糙或具毛而非具刺。Spongipellis pachyodon生长较呈平伏状，菌盖较小，上表面为毡状纤维质而非具刺，菌肉柔韧。卷缘齿菌（Hydnum repandum）与赤黄齿菌（Hydnum rufescens）具中生菌柄与平滑菌盖，菌刺生于菌盖下方，且生于地面而非木材上。",
+      "notes": "本种高度依赖富含大径级枯死木的老龄落叶林，对集约林业及枯死木清除十分敏感，在德国、荷兰、捷克及匈牙利等多个欧洲国家被列为受威胁或红皮书物种。其提取物已被研究具有神经保护、抗氧化、抗菌及抗炎等特性。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Hydnum cirrhatum",
+      "author": "Pers.",
+      "year": 1794,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Creolophus cirrhatus",
+      "author": "(Pers.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Dryodon cirrhatus",
+      "author": "(Pers.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Pleurodon cirrhatus",
+      "author": "(Pers.) Ricken",
+      "year": 1918,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Steccherinum cirrhatum",
+      "author": "(Pers.) Teng",
+      "year": 1963,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hydnum paradoxum",
+      "author": "Schultz",
+      "year": 1806,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum corrugatum",
+      "author": "Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Creolophus corrugatus",
+      "author": "(Fr.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Dryodon corrugatus",
+      "author": "(Fr.) Cejp",
+      "year": 1928,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum diversidens",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Creolophus diversidens",
+      "author": "(Fr.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Dryodon diversidens",
+      "author": "(Fr.) Quél.",
+      "year": 1887,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hericium diversidens",
+      "author": "(Fr.) Nikol.",
+      "year": 1950,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 315,
+  "citation": "Acta Inst. Bot. Acad. Sci. USSR Plant. Crypt., Ser. II 6: 343 (1950)"
+},
+{
+  "id": 316,
+  "name": "Clavulinopsis helvola",
+  "author": "(Pers.) Corner",
+  "citation": "Monograph of Clavaria and allied Genera, (Annals of Botany Memoirs No. 1): 372 (1950)",
+  "family": "Clavariaceae",
+  "genus": "Clavulinopsis",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Clavariaceae",
+    "Clavulinopsis"
+  ],
+  "summary": [
+    "Agaricales",
+    "Clavariaceae",
+    "Clavulinopsis"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "grass",
+    "ground"
+  ],
+  "color": [
+    "yellow"
+  ],
+  "capFrom": 0.2,
+  "capTo": 0.7,
+  "stipeHeightFrom": 3,
+  "stipeHeightTo": 7,
+  "stipeThickFrom": 0.2,
+  "stipeThickTo": 0.7,
+  "fruitingFrom": 9,
+  "fruitingTo": 11,
+  "added": "2026-12-06",
+  "label": {
+    "cs": "kyjovečka ostnovýtrusá",
+    "da": "orangegul køllesvamp",
+    "de": "Goldgelbe Wiesenkeule",
+    "en": "yellow club",
+    "et": "kollane klavulinopsis",
+    "fi": "oranssinuijakas",
+    "fr": "clavaire lumineuse",
+    "hu": "sáfrányszínű bunkógomba",
+    "ja": "キソウメンタケ",
+    "lt": "gelsvasis žagarenis",
+    "lv": "dzeltenīgā vārpstenīte",
+    "nl": "Gele knotszwam",
+    "no": "gul småkøllesopp",
+    "pl": "goździeniowiec miodowy",
+    "sk": "pakonárovka žltooranžová",
+    "sl": "rumena grivuša",
+    "sv": "hagfingersvamp"
+  },
+  "names": {
+    "cs": [
+      "kyjovečka hnědavá"
+    ],
+    "fr": [
+      "clavaire jaunâtre"
+    ],
+    "sv": [
+      "vridfingersvamp"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=295060",
+        "detail": "295060"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=295060",
+        "detail": "295060"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/295060"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/9117445",
+        "detail": "9117445"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q138029"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Clavulinopsis_helvola"
+      },
+      {
+        "group": "text",
+        "name": "NatureSpot",
+        "href": "https://www.naturespot.org/species/yellow-club"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Clavulinopsis&espece=helvola"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gele_knotszwam",
+        "detail": "Dutch"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/S%C3%A1fr%C3%A1nysz%C3%ADn%C5%B1_bunk%C3%B3gomba",
+        "detail": "Hungarian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Go%C5%BAdzieniowiec_miodowy",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Clavulinopsis_helvola",
+        "detail": "French"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Hagfingersvamp",
+        "detail": "Swedish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Kollane_klavulinopsis",
+        "detail": "Estonian"
+      }
+    ],
+    "cs": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "de": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/9117445",
+        "detail": "9117445"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Kollane_klavulinopsis"
+      }
+    ],
+    "fi": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Clavulinopsis&espece=helvola"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Clavulinopsis_helvola"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/S%C3%A1fr%C3%A1nysz%C3%ADn%C5%B1_bunk%C3%B3gomba"
+      }
+    ],
+    "ja": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "lt": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "lv": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gele_knotszwam"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Go%C5%BAdzieniowiec_miodowy"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "sl": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Hagfingersvamp"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/VWBD"
+      }
+    ]
+  },
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_1.webp",
+      "author": "Richard Jacob",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/101758018"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/187136478"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_3.webp",
+      "author": "Sam Gartrell",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/256975372"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_4.webp",
+      "author": "Billy Fullwood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/248266594"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_5.webp",
+      "author": "empressmoth",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/249183069"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_1.webp",
+      "author": "Richard Jacob",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/101758018"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/187136478"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_3.webp",
+      "author": "Sam Gartrell",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/256975372"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_4.webp",
+      "author": "Billy Fullwood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/248266594"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Clavariaceae/Clavulinopsis_helvola/Clavulinopsis_helvola_5.webp",
+      "author": "empressmoth",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/249183069"
+    }
+  ],
+  "text": {
+    "en": {
+      "description": "A small, slender, unbranched yellow club fungus growing singly or in small groups on the ground in unimproved grasslands and open woodlands. Widely distributed across Europe, it has also been recorded in Asia, including India, Japan, and China, as well as the United States and Brazil.",
+      "cap": "There is no cap. The fruit body is an upright, slender, cylindrical to narrowly club-shaped spike, 3–7 cm tall and 0.2–0.7 cm wide, occasionally slightly curved, twisted, or flattened, and rarely forked at the tip. The apex is rounded, blunt, or slightly pointed, sometimes darkening to brownish with age. The surface is smooth, matte, and occasionally faintly grooved lengthwise, coloured canary-yellow or lemon-yellow to deep golden-yellow or warm orange-yellow.",
+      "hymenium": "Smooth, covering almost the entire outer surface of the fruit body except for the short sterile basal zone; there are no gills, pores, or teeth. The hymenium turns dark olive-brown with iron(III) chloride (FeCl₃), while the surface shows no reaction with potassium hydroxide (KOH). The elongated, club-shaped basidia measure 39–47 × 6–7.5 µm, bear clamp connections at the base, and are usually four-spored, though two-spored basidia also occur regularly.",
+      "stipe": "There is no clearly differentiated stipe. The club rises directly from the soil, 3–7 cm tall and 0.2–0.7 cm thick, often narrowing slightly toward a short, indistinct, sterile basal zone that is typically paler or whitish at the very base.",
+      "flesh": "Whitish to pale yellow, usually paler than the outer surface, with a compact, waxy to slightly fibrous texture that can become somewhat watery with age. It has no distinct odour and is mild or slightly bitter in taste.",
+      "sporePrint": "White to very pale yellowish. The basidiospores are colourless, subglobose to broadly ellipsoid, 5–7.5 × 4.2–6 µm (averaging about 5.9 × 5.0 µm, with two-spored fruit bodies producing spores roughly 1 µm longer on average), often containing a prominent oil drop and bearing a conspicuous apiculus 1.5–2.5 µm long. They are characteristically ornamented with coarse, sparse, blunt spines 0.75–1.5 µm long.",
+      "habitat": "Saprotrophic on the ground, fruiting singly or in small loose groups from late summer to autumn, primarily from September to November. In Europe it favours nutrient-poor, unfertilised short-sward grasslands, mossy pastures, old meadows, lawns, road verges, coastal dune valleys, and open woodland margins, mostly on sandy or loamy soils and avoiding heavily fertilised or heavy clay ground; in North America and Asia it is more often found in woodland leaf litter.",
+      "uses": "Inedible and of no culinary value because of its small size.",
+      "confusion": "Several yellow club fungi share similar grassland habitats and require microscopy for certain identification. Clavulinopsis laeticolor closely overlaps in size and colour but has smooth, broadly ellipsoid spores lacking spines. Clavulinopsis luteoalba is typically more apricot-orange to salmon-orange, often with a paler tip, has smooth spores, and turns green with KOH. Clavulinopsis fusiformis forms larger, spindle-shaped clubs in dense, tightly bunched clusters and has smooth spores. Clavulinopsis corniculata is clearly branched in a coral-like habit and also produces smooth spores.",
+      "notes": "Sensitive to eutrophication, nitrogen deposition, and soil acidification, it serves as an indicator of declining nutrient-poor waxcap grasslands and is listed as vulnerable on the 2008 Dutch Red List despite remaining widespread across much of Europe. A previously unknown amino acid, D,L-2-amino-3(cis),5-hexadienoic acid, has been isolated from its fruit bodies. Electron microscopy shows that its coarse spore spines arise from a different wall layer than the warts of superficially similar Ramariopsis species."
+    },
+    "ar": {
+      "description": "فطر هراوي أصفر صغير ونحيل غير متفرع، ينمو منفرداً أو في مجموعات صغيرة على الأرض في المروج الطبيعية غير المحسّنة والأحراج المفتوحة. ينتشر على نطاق واسع في أوروبا، كما سُجّل في آسيا، بما في ذلك الهند واليابان والصين، وكذلك في الولايات المتحدة والبرازيل.",
+      "cap": "لا توجد قبعة. الجسم الثمري عبارة عن نصل قائم نحيل، أسطواني إلى ضيق الهراوية، يبلغ ارتفاعه ٣–٧ سم وعرضه ٠٫٢–٠٫٧ سم، ويكون أحياناً منحنياً قليلاً أو ملتوياً أو مفلطحاً، ونادراً ما يتشعب عند القمة. القمة مستديرة أو كليلة أو مدببة قليلاً، وقد تغمق أحياناً إلى لون بني مع التقدم في العمر. السطح أملس وغير لامع، وأحياناً ذو أخاديد طولية خفيفة، ولونه يتدرج من الأصفر الكناري أو الأصفر الليموني إلى الأصفر الذهبي العميق أو الأصفر البرتقالي الدافئ.",
+      "hymenium": "سطح أملس يغطي تقريباً كامل السطح الخارجي للجسم الثمري باستثناء المنطقة القاعدية العقيمة القصيرة؛ ولا توجد صفائح أو مسام أو أشواك. يتحول لون الغشاء البوغي إلى البني الزيتوني الداكن مع كلوريد الحديد الثلاثي (FeCl₃)، بينما لا يُظهر السطح أي تفاعل مع هيدروكسيد البوتاسيوم (KOH). الدعامات مستطيلة وهراوية الشكل، قياسها ٣٩–٤٧ × ٦–٧٫٥ ميكرومتر، وتحمل وصلات مشبكية عند القاعدة، وغالباً ما تكون رباعية الأبواغ، وإن كانت الدعامات ثنائية الأبواغ تظهر بانتظام أيضاً.",
+      "stipe": "لا توجد ساق متمايزة بوضوح. ترتفع الهراوة مباشرة من التربة، بارتفاع ٣–٧ سم وسماكة ٠٫٢–٠٫٧ سم، وغالباً ما تضيق قليلاً نحو منطقة قاعدية عقيمة قصيرة وغير واضحة المعالم، تكون عادةً أفتح لوناً أو مائلة إلى البياض عند القاعدة تماماً.",
+      "flesh": "أبيض مائل إلى الأصفر الباهت، وعادةً ما يكون أفتح لوناً من السطح الخارجي، ذو قوام متماسك شمعي إلى ليفي قليلاً قد يصبح مائياً بعض الشيء مع التقدم في العمر. ليس له رائحة مميزة، وطعمه معتدل أو مرّ قليلاً.",
+      "sporePrint": "أبيض إلى أصفر باهت جداً. الأبواغ الدعامية عديمة اللون، شبه كروية إلى بيضوية عريضة، قياسها ٥–٧٫٥ × ٤٫٢–٦ ميكرومتر (بمتوسط نحو ٥٫٩ × ٥٫٠ ميكرومتر، إذ تنتج الأجسام الثمرية ثنائية الأبواغ أبواغاً أطول بنحو ١ ميكرومتر في المتوسط)، وغالباً ما تحتوي على قطرة زيتية بارزة وتحمل زائدة قاعدية واضحة بطول ١٫٥–٢٫٥ ميكرومتر. وتتميز بزخرفة من أشواك خشنة ومتباعدة وكليلة بطول ٠٫٧٥–١٫٥ ميكرومتر.",
+      "habitat": "رمّي على الأرض، يُثمر منفرداً أو في مجموعات صغيرة متفرقة من أواخر الصيف إلى الخريف، وخاصةً من سبتمبر إلى نوفمبر. يفضل في أوروبا المروج الفقيرة بالمغذيات وغير المسمدة ذات العشب القصير، والمراعي الطحلبية، والمروج القديمة، والمسطحات العشبية، وحواف الطرق، ووديان الكثبان الساحلية، وأطراف الأحراج المفتوحة، وغالباً على التربة الرملية أو الطميية متجنباً التربة شديدة التسميد أو الطينية الثقيلة؛ بينما يوجد في أمريكا الشمالية وآسيا غالباً في فرش أوراق الأحراج.",
+      "uses": "غير صالح للأكل ولا قيمة غذائية أو طهوية له لصغر حجمه.",
+      "confusion": "تتشارك عدة فطريات هراوية صفراء في مواطن المروج المماثلة وتتطلب الفحص المجهري للتعرف عليها بيقين. يتداخل فطر Clavulinopsis laeticolor بشكل وثيق في الحجم واللون، لكن أبواغه ملساء وبيضوية عريضة وخالية من الأشواك. أما فطر Clavulinopsis luteoalba فيكون عادةً أقرب إلى البرتقالي المشمشي أو البرتقالي السلموني، وغالباً بقمة أفتح لوناً، وأبواغه ملساء، ويتحول لونه إلى الأخضر مع هيدروكسيد البوتاسيوم (KOH). ويكوّن فطر Clavulinopsis fusiformis هراوات أكبر ومغزلية الشكل في تجمعات كثيفة ومتراصة، وله أبواغ ملساء. أما فطر Clavulinopsis corniculata فيتفرع بوضوح بشكل مرجاني وينتج أيضاً أبواغاً ملساء.",
+      "notes": "نظراً لحساسيته للإثراء الغذائي وترسب النيتروجين وتحمض التربة، يُعد مؤشراً على تراجع المروج الفقيرة بالمغذيات، على الرغم من بقائه واسع الانتشار في معظم أنحاء أوروبا. وقد عُزل من أجسامه الثمرية حمض أميني لم يكن معروفاً سابقاً هو D,L-2-amino-3(cis),5-hexadienoic acid. كما يُظهر المجهر الإلكتروني أن أشواك أبواغه الخشنة تنشأ من طبقة جدارية مختلفة عن الثآليل الموجودة في الأنواع الشبيهة ظاهرياً من جنس Ramariopsis."
+    },
+    "bg": {
+      "description": "Малка, стройна, неразклонена жълта бухалковидна гъба, растяща поединично или на малки групи върху почвата по неторени ливади и светли гори. Широко разпространена е в Европа, а е установена и в Азия, включително Индия, Япония и Китай, както и в Съединените щати и Бразилия.",
+      "cap": "Няма гугла. Плодното тяло е изправена, стройна, цилиндрична до тясно бухалковидна пръчица, висока 3–7 cm и широка 0,2–0,7 cm, понякога леко извита, усукана или сплескана и рядко раздвоена на върха. Върхът е заоблен, тъп или леко заострен и с възрастта понякога потъмнява до кафеникав. Повърхността е гладка, матова и понякога слабо надлъжно набраздена, канарченожълта или лимоненожълта до наситено златистожълта или топло оранжевожълта.",
+      "hymenium": "Гладка, покриваща почти цялата външна повърхност на плодното тяло с изключение на късата стерилна основна зона; няма ламели, пори или шипчета. Хименият става тъмно маслиненокафяв с железен(III) хлорид (FeCl₃), докато повърхността не реагира с калиев хидроксид (KOH). Удължените, бухалковидни базидии са с размери 39–47 × 6–7,5 µm, имат катарами в основата и обикновено са четириспорови, въпреки че редовно се срещат и двуспорови базидии.",
+      "stipe": "Няма ясно обособено пънче. Плодното тяло израства директно от почвата, високо е 3–7 cm и дебело 0,2–0,7 cm, като често се стеснява леко към къса, неясна стерилна основна зона, която в самата основа обикновено е по-бледа или белезникава.",
+      "flesh": "Белезникаво до бледожълто, обикновено по-бледо от външната повърхност, с плътна, восъчна до леко влакнеста консистенция, която с възрастта може да стане донякъде водниста. Няма изразена миризма, а вкусът е мек или леко горчив.",
+      "sporePrint": "Бял до много бледожълтеникав. Базидиоспорите са безцветни, почти кълбовидни до широко елипсовидни, 5–7,5 × 4,2–6 µm (средно около 5,9 × 5,0 µm, като двуспоровите плодни тела образуват спори средно с около 1 µm по-дълги), често съдържащи ясна маслена капка и забележим апикулус с дължина 1,5–2,5 µm. Характерно са орнаментирани с груби, редки, тъпи шипчета с дължина 0,75–1,5 µm.",
+      "habitat": "Сапротрофна върху почвата, плододаваща поединично или на малки редки групи от края на лятото до есента, предимно от септември до ноември. В Европа предпочита бедни на хранителни вещества, неторени нискотревни ливади, мъхести пасища, стари ливади, тревни площи, крайпътни ивици, крайбрежни дюнни долини и светли горски покрайнини, най-вече върху песъчливи или глинесто-песъчливи почви, като избягва силно торени или тежки глинести почви; в Северна Америка и Азия се среща по-често в горската листна постилка.",
+      "uses": "Неядлива и без кулинарна стойност поради малките си размери.",
+      "confusion": "Няколко жълти бухалковидни гъби споделят сходни ливадни местообитания и изискват микроскопия за сигурно определяне. Clavulinopsis laeticolor силно се припокрива по размери и цвят, но има гладки, широко елипсовидни спори без шипчета. Clavulinopsis luteoalba обикновено е по-кайсиевооранжева до сьомговооранжева, често с по-блед връх, има гладки спори и позеленява с KOH. Clavulinopsis fusiformis образува по-едри, вретеновидни плодни тела в гъсти, плътно сбити туфи и има гладки спори. Clavulinopsis corniculata е ясно кораловидно разклонена и също образува гладки спори.",
+      "notes": "Чувствителна към еутрофикация, азотно отлагане и вкисляване на почвата, тя служи като индикатор за намаляващите, бедни на хранителни вещества ливади с восъчни гъби. От плодните ѝ тела е изолирана неизвестна по-рано аминокиселина — D,L-2-амино-3(cis),5-хексадиенова киселина. Електронната микроскопия показва, че грубите ѝ спорови шипчета произлизат от различен слой на стената в сравнение с брадавиците на външно сходните видове от род Ramariopsis."
+    },
+    "cs": {
+      "description": "Drobná, štíhlá, nevětvená žlutá kyjovitá houba rostoucí jednotlivě nebo v malých skupinkách na půdě na nehnojených travnatých plochách a v prosvětlených lesích. Je široce rozšířená v Evropě a byla zaznamenána také v Asii včetně Indie, Japonska a Číny, jakož i ve Spojených státech a Brazílii.",
+      "cap": "Klobouk chybí. Plodnice je vzpřímená, štíhlá, válcovitá až úzce kyjovitá, 3–7 cm vysoká a 0,2–0,7 cm široká, občas mírně prohnutá, stočená nebo zploštělá a zřídka na vrcholu vidličnatě rozeklaná. Vrchol je zaoblený, tupý nebo mírně zašpičatělý a stářím někdy hnědne. Povrch je hladký, matný a místy jemně podélně rýhovaný, zbarvený kanárkově žlutě nebo citronově žlutě až sytě zlatožlutě či teple oranžovožlutě.",
+      "hymenium": "Hladké, pokrývá téměř celý vnější povrch plodnice kromě krátké sterilní bazální zóny; lupeny, póry ani ostny se nevytvářejí. S chloridem železitým (FeCl₃) se hymenium barví tmavě olivově hnědě, zatímco s hydroxidem draselným (KOH) povrch nereaguje. Protáhlé kyjovité bazidie měří 39–47 × 6–7,5 µm, na bázi mají přezky a jsou obvykle čtyřvýtrusé, ačkoli pravidelně se vyskytují i dvouvýtrusé bazidie.",
+      "stipe": "Zřetelně oddělený třeň chybí. Kyjovitá plodnice vyrůstá přímo z půdy, dosahuje výšky 3–7 cm a tloušťky 0,2–0,7 cm a směrem dolů se často mírně zužuje do krátké, nevýrazné sterilní bazální zóny, která bývá na samé bázi světlejší nebo bělavá.",
+      "flesh": "Bělavá až bledě žlutá, obvykle světlejší než vnější povrch, s pevnou, voskovitou až mírně vláknitou konzistencí, která může stářím poněkud vodnatět. Nemá výraznou vůni a chutná mírně nebo slabě nahořkle.",
+      "sporePrint": "Bílý až velmi slabě nažloutlý. Bazidiospory jsou bezbarvé, téměř kulovité až široce elipsoidní, 5–7,5 × 4,2–6 µm velké (v průměru kolem 5,9 × 5,0 µm, přičemž dvouvýtrusé plodnice tvoří výtrusy v průměru zhruba o 1 µm delší), často obsahují výraznou olejovou kapku a nesou nápadný apikulus dlouhý 1,5–2,5 µm. Charakteristicky jsou zdobeny hrubými, řídkými, tupými ostny dlouhými 0,75–1,5 µm.",
+      "habitat": "Saprotrofní houba rostoucí na půdě, plodící jednotlivě nebo v malých volných skupinkách od pozdního léta do podzimu, především od září do listopadu. V Evropě dává přednost živinami chudým, nehnojeným nízkostébelným trávníkům, mechovým pastvinám, starým loukám, okrajům cest, pobřežním dunovým údolím a světlým lesním okrajům, převážně na písčitých nebo hlinitých půdách, přičemž se vyhýbá silně hnojeným a těžkým jílovitým půdám; v Severní Americe a Asii se častěji vyskytuje v lesním opadu.",
+      "uses": "Nejedlá a pro své malé rozměry bez kulinářského významu.",
+      "confusion": "Několik dalších žlutých kyjovitých hub sdílí podobná travnatá stanoviště a ke spolehlivému určení vyžaduje mikroskopické vyšetření. Clavulinopsis laeticolor se výrazně překrývá velikostí i zbarvením, má však hladké, široce elipsoidní výtrusy bez ostnů. Clavulinopsis luteoalba bývá obvykle meruňkově až lososově oranžová, často se světlejším vrcholem, má hladké výtrusy a s KOH se barví zeleně. Clavulinopsis fusiformis tvoří větší vřetenovité plodnice v hustých, těsně natlačených trsech a má hladké výtrusy. Clavulinopsis corniculata je zřetelně korálovitě větvená a rovněž tvoří hladké výtrusy.",
+      "notes": "Je citlivá na eutrofizaci, depozici dusíku a okyselování půdy, a slouží proto jako indikátor ubývajících živinami chudých lučních biotopů, ačkoli v převážné části Evropy zůstává široce rozšířená. Z jejích plodnic byla izolována dosud neznámá aminokyselina, kyselina D,L-2-amino-3(cis),5-hexadienová. Elektronová mikroskopie ukazuje, že její hrubé výtrusné ostny vyrůstají z jiné vrstvy buněčné stěny než bradavky povrchově podobných druhů rodu Ramariopsis."
+    },
+    "da": {
+      "description": "En lille, slank, ugrenet gul køllesvamp, der vokser enkeltvis eller i små grupper på jorden på ugødede græsarealer og i lyse skove. Den er vidt udbredt i Europa og er også fundet i Asien, herunder Indien, Japan og Kina, samt i USA og Brasilien.",
+      "cap": "Der findes ingen hat. Frugtlegemet er en opret, slank, cylindrisk til smalt kølleformet kølle på 3–7 cm i højden og 0,2–0,7 cm i bredden, undertiden let krummet, snoet eller affladet og sjældent gaffeldelt i spidsen. Spidsen er afrundet, but eller svagt tilspidset og mørkner undertiden brunligt med alderen. Overfladen er glat, mat og af og til svagt længdefuret, farvet kanariegul eller citrongul til dyb gyldengul eller varm orangegul.",
+      "hymenium": "Glat og dækker næsten hele frugtlegemets ydre overflade med undtagelse af den korte sterile basiszone; der findes ingen lameller, porer eller pigge. Hymeniet farves mørkt olivenbrunt med jern(III)klorid (FeCl₃), mens overfladen ikke reagerer med kaliumhydroxid (KOH). De aflange, kølleformede basidier måler 39–47 × 6–7,5 µm, har øskner ved basis og er som regel firesporede, selv om tosporede basidier også forekommer regelmæssigt.",
+      "stipe": "Der findes ingen tydeligt afgrænset stok. Køllen rejser sig direkte fra jorden, er 3–7 cm høj og 0,2–0,7 cm tyk og smalner ofte let ind mod en kort, utydelig steril basiszone, som typisk er blegere eller hvidlig helt ved grunden.",
+      "flesh": "Hvidligt til bleggult, som regel lysere end ydersiden, med en fast, voksagtig til let fibret konsistens, der kan blive noget vandig med alderen. Det har ingen udpræget lugt og smager mildt eller let bittert.",
+      "sporePrint": "Hvidt til meget svagt gulligt. Basidiosporerne er farveløse, næsten kuglerunde til bredt ellipsoide, 5–7,5 × 4,2–6 µm store (i gennemsnit omkring 5,9 × 5,0 µm, idet tosporede frugtlegemer danner sporer, der i gennemsnit er ca. 1 µm længere), indeholder ofte en tydelig oliedråbe og bærer en iøjnefaldende apiculus på 1,5–2,5 µm. De er karakteristisk ornamenteret med grove, spredte, butte pigge på 0,75–1,5 µm i længden.",
+      "habitat": "Saprotrof på jorden med frugtlegemer enkeltvis eller i små løse grupper fra sensommer til efterår, primært fra september til november. I Europa foretrækker den næringsfattige, ugødede, kortgræssede overdrev og græsland, mosrige græsgange, gamle enge, plæner, vejkanter, kystnære klitlavninger og lyse skovbryn, oftest på sandet eller lerblandet jord, mens den undgår stærkt gødede arealer og tung lerjord; i Nordamerika og Asien findes den oftere i skovbundens løvlag.",
+      "uses": "Uspiselig og uden kulinarisk værdi på grund af sin beskedne størrelse.",
+      "confusion": "Flere gule kølleformede svampe deler lignende græslandshabitater og kræver mikroskopi for sikker bestemmelse. Clavulinopsis laeticolor overlapper stærkt i størrelse og farve, men har glatte, bredt ellipsoide sporer uden pigge. Clavulinopsis luteoalba er typisk mere abrikos- til lakseorange, ofte med blegere spids, har glatte sporer og farves grøn med KOH. Clavulinopsis fusiformis danner større, tenformede køller i tætte, sammentrængte knipper og har glatte sporer. Clavulinopsis corniculata er tydeligt koralagtigt grenet og danner ligeledes glatte sporer.",
+      "notes": "Arten er følsom over for eutrofiering, kvælstofdeposition og jordforsuring og fungerer derfor som indikator for næringsfattige vokshattegræsland i tilbagegang, selv om den fortsat er vidt udbredt i store dele af Europa. En tidligere ukendt aminosyre, D,L-2-amino-3(cis),5-hexadiensyre, er blevet isoleret fra frugtlegemerne. Elektronmikroskopi viser, at de grove sporepigge opstår fra et andet væglag end vorterne hos overfladisk lignende Ramariopsis-arter."
+    },
+    "de": {
+      "description": "Ein kleiner, schlanker, unverzweigter gelber Keulenpilz, der einzeln oder in kleinen Gruppen am Boden ungedüngter Wiesen und lichter Wälder wächst. Er ist in Europa weit verbreitet und wurde auch in Asien, darunter Indien, Japan und China, sowie in den Vereinigten Staaten und Brasilien nachgewiesen.",
+      "cap": "Ein Hut fehlt. Der Fruchtkörper bildet eine aufrechte, schlanke, zylindrische bis schmal keulenförmige Keule von 3–7 cm Höhe und 0,2–0,7 cm Breite, die gelegentlich leicht gekrümmt, gedreht oder abgeflacht und nur selten an der Spitze gegabelt ist. Die Spitze ist abgerundet, stumpf oder leicht zugespitzt und dunkelt im Alter manchmal bräunlich nach. Die Oberfläche ist glatt, matt und mitunter schwach längsgefurcht, kanariengelb oder zitronengelb bis tief goldgelb oder warm orangegelb gefärbt.",
+      "hymenium": "Glatt und überzieht nahezu die gesamte Außenfläche des Fruchtkörpers mit Ausnahme einer kurzen sterilen Basiszone; Lamellen, Poren oder Stacheln fehlen. Mit Eisen(III)-chlorid (FeCl₃) färbt sich das Hymenium dunkel olivbraun, während die Oberfläche mit Kaliumhydroxid (KOH) nicht reagiert. Die langgestreckten, keuligen Basidien messen 39–47 × 6–7,5 µm, tragen an der Basis Schnallen und sind meist viersporig, doch treten regelmäßig auch zweisporige Basidien auf.",
+      "stipe": "Ein deutlich abgesetzter Stiel fehlt. Der keulenförmige Fruchtkörper entspringt direkt dem Boden, wird 3–7 cm hoch und 0,2–0,7 cm dick und verjüngt sich nach unten oft leicht zu einer kurzen, undeutlich begrenzten sterilen Basiszone, die ganz am Grund meist blasser oder weißlich ist.",
+      "flesh": "Weißlich bis blassgelb, meist heller als die Außenfläche, von kompakter, wachsartiger bis leicht faseriger Konsistenz, die im Alter etwas wässrig werden kann. Es besitzt keinen ausgeprägten Geruch und schmeckt mild oder leicht bitter.",
+      "sporePrint": "Weiß bis sehr blass gelblich. Die Basidiosporen sind farblos, fast kugelig bis breit ellipsoid, 5–7,5 × 4,2–6 µm groß (im Mittel etwa 5,9 × 5,0 µm, wobei zweisporige Fruchtkörper im Durchschnitt rund 1 µm längere Sporen bilden), enthalten häufig einen auffälligen Öltropfen und tragen einen deutlichen, 1,5–2,5 µm langen Apikulus. Kennzeichnend sind grobe, locker stehende, stumpfe Stacheln von 0,75–1,5 µm Länge.",
+      "habitat": "Saprotroph am Boden, einzeln oder in kleinen lockeren Gruppen vom Spätsommer bis in den Herbst fruktifizierend, vorwiegend von September bis November. In Europa bevorzugt die Art nährstoffarme, ungedüngte kurzrasige Magerrasen, vermooste Weiden, alte Wiesen, Rasenflächen, Wegränder, Küstendünentäler und lichte Waldränder, meist auf sandigen oder lehmigen Böden unter Meidung stark gedüngter Standorte und schwerer Tonböden; in Nordamerika und Asien tritt sie häufiger in Waldlaubstreu auf.",
+      "uses": "Ungenießbar und aufgrund der geringen Größe ohne kulinarischen Wert.",
+      "confusion": "Mehrere gelbe Keulenpilze besiedeln ähnliche Grünlandhabitate und erfordern zur sicheren Bestimmung eine mikroskopische Untersuchung. Clavulinopsis laeticolor überschneidet sich stark in Größe und Farbe, besitzt jedoch glatte, breit ellipsoide Sporen ohne Stacheln. Clavulinopsis luteoalba ist meist eher aprikosen- bis lachsorange mit oft blasserer Spitze, hat glatte Sporen und verfärbt sich mit KOH grün. Clavulinopsis fusiformis bildet größere, spindelförmige Keulen in dichten, eng gedrängten Büscheln und besitzt glatte Sporen. Clavulinopsis corniculata ist deutlich korallenartig verzweigt und bildet ebenfalls glatte Sporen.",
+      "notes": "Aufgrund ihrer Empfindlichkeit gegenüber Eutrophierung, Stickstoffeintrag und Bodenversauerung dient die Art als Zeiger für zurückgehende nährstoffarme Saftlingswiesen, auch wenn sie in weiten Teilen Europas weiterhin verbreitet ist. Aus ihren Fruchtkörpern wurde eine zuvor unbekannte Aminosäure, D,L-2-Amino-3(cis),5-hexadiensäure, isoliert. Elektronenmikroskopische Untersuchungen zeigen, dass die groben Sporenstacheln aus einer anderen Wandschicht hervorgehen als die Warzen oberflächlich ähnlicher Ramariopsis-Arten."
+    },
+    "es": {
+      "description": "Un pequeño hongo clavarioide amarillo, esbelto y sin ramificar, que crece aislado o en pequeños grupos sobre el suelo en pastizales seminaturales y bosques abiertos. Ampliamente distribuido por Europa, también se ha registrado en Asia —incluidos la India, Japón y China—, así como en Estados Unidos y Brasil.",
+      "cap": "Carece de sombrero. El cuerpo fructífero es un eje erecto y esbelto, de cilíndrico a estrechamente claviforme, de 3–7 cm de altura y 0,2–0,7 cm de anchura, en ocasiones ligeramente curvado, retorcido o aplanado, y rara vez bifurcado en el ápice. El extremo superior es redondeado, romo o ligeramente agudo, y a veces se oscurece a tonos parduscos con la edad. La superficie es lisa, mate y en ocasiones finamente surcada en sentido longitudinal, de color amarillo canario o amarillo limón a amarillo dorado intenso o amarillo anaranjado cálido.",
+      "hymenium": "Liso, recubriendo casi toda la superficie externa del cuerpo fructífero salvo la corta zona basal estéril; carece de láminas, poros o aguijones. El himenio se tiñe de pardo oliváceo oscuro con cloruro de hierro(III) (FeCl₃), mientras que la superficie no presenta reacción con hidróxido de potasio (KOH). Los basidios, alargados y claviformes, miden 39–47 × 6–7,5 µm, poseen fíbulas en la base y suelen ser tetraspóricos, aunque también aparecen con regularidad basidios bispóricos.",
+      "stipe": "No presenta un pie claramente diferenciado. El cuerpo fructífero surge directamente del suelo, con 3–7 cm de altura y 0,2–0,7 cm de grosor, estrechándose a menudo ligeramente hacia una corta zona basal estéril e indistinta, normalmente más pálida o blanquecina en la misma base.",
+      "flesh": "De blanquecina a amarillo pálido, por lo general más clara que la superficie externa, con una textura compacta, de cérea a ligeramente fibrosa, que puede volverse algo acuosa con la edad. No tiene olor distintivo y su sabor es suave o ligeramente amargo.",
+      "sporePrint": "Blanca a amarillo muy pálido. Las basidiosporas son incoloras, de subglobosas a ampliamente elipsoidales, de 5–7,5 × 4,2–6 µm (con una media aproximada de 5,9 × 5,0 µm; los cuerpos fructíferos bispóricos producen esporas alrededor de 1 µm más largas de media), a menudo con una gota lipídica prominente y un apículo bien visible de 1,5–2,5 µm de longitud. Se ornamentan característicamente con espinas gruesas, dispersas y romas de 0,75–1,5 µm de longitud.",
+      "habitat": "Saprótrofo sobre el suelo, fructificando de forma aislada o en pequeños grupos laxos desde finales del verano hasta el otoño, principalmente de septiembre a noviembre. En Europa prefiere pastizales de hierba corta pobres en nutrientes y sin abonar, pastos musgosos, prados antiguos, céspedes, cunetas, depresiones dunares costeras y claros o márgenes de bosques abiertos, sobre todo en suelos arenosos o francos, evitando terrenos muy abonados o arcillosos pesados; en Norteamérica y Asia aparece con mayor frecuencia en la hojarasca forestal.",
+      "uses": "No comestible y sin valor culinario debido a su pequeño tamaño.",
+      "confusion": "Varios hongos clavarioides amarillos comparten hábitats de pastizal similares y requieren examen microscópico para una identificación segura. Clavulinopsis laeticolor coincide estrechamente en tamaño y color, pero tiene esporas lisas y ampliamente elipsoidales, sin espinas. Clavulinopsis luteoalba suele presentar tonos más albaricoque-anaranjados a salmón-anaranjados, a menudo con el ápice más pálido, posee esporas lisas y vira al verde con KOH. Clavulinopsis fusiformis forma clavas mayores, fusiformes, en haces densos y apretados, y tiene esporas lisas. Clavulinopsis corniculata está claramente ramificada con porte coralino y produce también esporas lisas.",
+      "notes": "Sensible a la eutrofización, la deposición de nitrógeno y la acidificación del suelo, actúa como especie indicadora de pastizales pobres en nutrientes en regresión ricos en higróforos de pradera. De sus cuerpos fructíferos se ha aislado un aminoácido antes desconocido, el ácido D,L-2-amino-3(cis),5-hexadienoico. La microscopía electrónica muestra que las gruesas espinas de sus esporas se originan en una capa parietal distinta de la que forma las verrugas de las especies superficialmente parecidas del género Ramariopsis."
+    },
+    "et": {
+      "description": "Väike, sale, harunemata kollane tõlvikseen, mis kasvab üksikult või väikeste rühmadena maapinnal väetamata rohumaadel ja hõredates metsades. Euroopas laialdaselt levinud liik, mida on leitud ka Aasiast, sealhulgas Indiast, Jaapanist ja Hiinast, samuti Ameerika Ühendriikidest ja Brasiiliast.",
+      "cap": "Kübar puudub. Viljakeha on püstine, sale, silinderjas kuni kitsalt nuijas tõlvik, 3–7 cm kõrge ja 0,2–0,7 cm lai, mõnikord kergelt kõverdunud, keerdunud või lamenenud ning harva tipust harunenud. Tipp on ümar, tömp või kergelt teravnenud ning muutub vananedes vahel pruunikaks. Pind on sile, matt ja mõnikord nõrgalt pikivaoline, värvuselt kanaarikollane või sidrunkollane kuni sügav-kuldkollane või soe oranžikaskollane.",
+      "hymenium": "Sile, kattes peaaegu kogu viljakeha välispinna, välja arvatud lühike steriilne alusosa; eoslehed, poorid ja narmad puuduvad. Hümeenium värvub raud(III)kloriidiga (FeCl₃) tumedaks oliivpruuniks, pind aga kaaliumhüdroksiidiga (KOH) ei reageeri. Piklikud, nuijad basiidid on mõõtmetega 39–47 × 6–7,5 µm, alusel pandlaga ja tavaliselt neljaeoselised, kuigi regulaarselt esineb ka kaheeoselisi basiide.",
+      "stipe": "Selgelt eristuv jalg puudub. Tõlvik kasvab otse mullast, on 3–7 cm kõrge ja 0,2–0,7 cm jäme ning aheneb sageli kergelt lühikese, ebaselge steriilse alusosa suunas, mis on päris alusel tavaliselt heledam või valkjas.",
+      "flesh": "Valkjas kuni kahvatukollane, tavaliselt välispinnast heledam, tiheda, vahaja kuni kergelt kiulise konsistentsiga, mis võib vananedes muutuda mõnevõrra vesiseks. Iseloomulik lõhn puudub, maitse on mahe või kergelt mõru.",
+      "sporePrint": "Valge kuni väga kahvatukollakas. Eosed on värvitud, peaaegu kerajad kuni laielt ellipsoidjad, 5–7,5 × 4,2–6 µm (keskmiselt umbes 5,9 × 5,0 µm; kaheeoseliste viljakehade eosed on keskmiselt ligikaudu 1 µm pikemad), sageli silmatorkava õlitilga ja selge 1,5–2,5 µm pikkuse apikulusega. Neid iseloomustavad jämedad, hõredad ja tömbid 0,75–1,5 µm pikkused ogad.",
+      "habitat": "Saprotroofne maapinnal, viljudes üksikult või väikeste hõredate rühmadena hilissuvest sügiseni, peamiselt septembrist novembrini. Euroopas eelistab ta toitainevaeseid väetamata madalamurulisi rohumaid, sammaldunud karjamaid, vanu niite, muruplatse, teeservu, rannikuluite nõgusid ja hõredaid metsaservu, enamasti liivastel või liivsavimuldadel, vältides tugevalt väetatud või raskeid savimuldi; Põhja-Ameerikas ja Aasias leitakse teda sagedamini metsade lehekõdust.",
+      "uses": "Mittesöödav ja väiksuse tõttu ilma kulinaarse väärtuseta.",
+      "confusion": "Mitu kollast tõlvikseent kasvavad samasugustel rohumaadel ja vajavad kindlaks määramiseks mikroskoopiat. Clavulinopsis laeticolor kattub suuruselt ja värvuselt suurel määral, kuid tema laielt ellipsoidjad eosed on siledad ja ogadeta. Clavulinopsis luteoalba on tavaliselt aprikoosioranžim kuni lõheoranž, sageli heledama tipuga, siledate eostega ja värvub KOH toimel roheliseks. Clavulinopsis fusiformis moodustab suuremaid, käävjaid tõlvikuid tihedates kimpudes ja tal on siledad eosed. Clavulinopsis corniculata on selgelt koralljalt harunenud ja samuti siledate eostega.",
+      "notes": "Eutrofeerumise, lämmastikusaaste ja mulla hapestumise suhtes tundliku liigina on ta taanduvate toitainevaeste niiduseenekoosluste indikaator. Tema viljakehadest on eraldatud varem tundmatu aminohape, D,L-2-amino-3(cis),5-heksadieenhape. Elektronmikroskoopia näitab, et selle liigi jämedad eoseogad tekivad teisest kestakihist kui väliselt sarnaste Ramariopsis-liikide näsad."
+    },
+    "fa": {
+      "description": "قارچی چماقی، کوچک، باریک، بدون شاخه و زردرنگ است که به‌صورت تکی یا در دسته‌های کوچک روی زمین در علفزارهای طبیعی و جنگل‌های باز می‌روید. این گونه در سراسر اروپا پراکنش گسترده‌ای دارد و در آسیا، از جمله هند، ژاپن و چین، و همچنین در ایالات متحده و برزیل نیز گزارش شده است.",
+      "cap": "کلاهک ندارد. اندام بارده به‌صورت میله‌ای ایستاده، باریک، استوانه‌ای تا باریک‌چماقی به ارتفاع ۳–۷ سانتی‌متر و عرض ۰٫۲–۰٫۷ سانتی‌متر است که گاهی اندکی خمیده، پیچ‌خورده یا پهن می‌شود و به‌ندرت در نوک دوشاخه است. نوک آن گرد، کند یا کمی نوک‌تیز است و گاهی با افزایش سن به سمت قهوه‌ای تیره می‌شود. سطح آن صاف و مات و گاهی دارای شیارهای طولی کم‌عمق است و رنگ آن از زرد قناری یا زرد لیمویی تا زرد طلایی پررنگ یا زرد نارنجی گرم متغیر است.",
+      "hymenium": "سطح صاف دارد که تقریباً تمام سطح بیرونی اندام بارده را به‌جز بخش کوتاه و عقیم پایه‌ای می‌پوشاند؛ تیغه‌ها، روزنه‌ها یا خارها وجود ندارند. هیمنیوم با کلرید آهن(III) (FeCl₃) به رنگ قهوه‌ای زیتونی تیره درمی‌آید، در حالی که سطح آن با هیدروکسید پتاسیم (KOH) واکنشی نشان نمی‌دهد. بازیدی‌های کشیده و چماقی‌شکل ۳۹–۴۷ × ۶–۷٫۵ میکرومتر اندازه دارند، در پایه دارای اتصال قلاب‌دار هستند و معمولاً چهارهاگی‌اند، هرچند بازیدی‌های دوهاگی نیز به‌طور منظم دیده می‌شوند.",
+      "stipe": "ساقهٔ متمایز و مشخصی ندارد. چماق مستقیماً از خاک بیرون می‌آید، ۳–۷ سانتی‌متر ارتفاع و ۰٫۲–۰٫۷ سانتی‌متر ضخامت دارد و اغلب به سمت یک بخش پایه‌ای کوتاه، نامشخص و عقیم اندکی باریک می‌شود که معمولاً در منتهاالیه پایه کم‌رنگ‌تر یا مایل به سفید است.",
+      "flesh": "گوشت آن مایل به سفید تا زرد کم‌رنگ است و معمولاً از سطح بیرونی کم‌رنگ‌تر به نظر می‌رسد؛ بافتی فشرده و مومی تا اندکی رشته‌ای دارد که با افزایش سن ممکن است کمی آبکی شود. بوی مشخصی ندارد و طعم آن ملایم یا کمی تلخ است.",
+      "sporePrint": "نقش هاگ سفید تا زرد بسیار کم‌رنگ است. بازیدیوسپورها بی‌رنگ، نیمه‌کروی تا بیضوی پهن و به اندازهٔ ۵–۷٫۵ × ۴٫۲–۶ میکرومتر هستند (به‌طور میانگین حدود ۵٫۹ × ۵٫۰ میکرومتر؛ اندام‌های باردهٔ دوهاگی به‌طور میانگین هاگ‌هایی حدود ۱ میکرومتر بلندتر تولید می‌کنند)، اغلب دارای یک قطرهٔ روغنی برجسته هستند و زایدهٔ پایه‌ای مشخصی به طول ۱٫۵–۲٫۵ میکرومتر دارند. این هاگ‌ها به‌طور مشخص با خارهای درشت، پراکنده و کند به طول ۰٫۷۵–۱٫۵ میکرومتر تزئین شده‌اند.",
+      "habitat": "ساپروتروف بر روی خاک است و به‌صورت تکی یا در گروه‌های کوچک و پراکنده از اواخر تابستان تا پاییز، عمدتاً از سپتامبر تا نوامبر، باردهی می‌کند. در اروپا علفزارهای کم‌مواد و کوددهی‌نشده با پوشش گیاهی کوتاه، چراگاه‌های خزه‌دار، مرغزارهای قدیمی، چمن‌زارها، حاشیهٔ جاده‌ها، دره‌های تپه‌های شنی ساحلی و حاشیهٔ جنگل‌های باز را ترجیح می‌دهد و بیشتر روی خاک‌های شنی یا لومی می‌روید و از زمین‌های به‌شدت کوددهی‌شده یا خاک‌های رسی سنگین پرهیز می‌کند؛ در آمریکای شمالی و آسیا بیشتر در لاشبرگ‌های جنگلی یافت می‌شود.",
+      "uses": "غیرخوراکی است و به دلیل اندازهٔ کوچک هیچ ارزش آشپزی ندارد.",
+      "confusion": "چندین قارچ چماقی زردرنگ زیستگاه‌های علفزاری مشابهی دارند و شناسایی قطعی آن‌ها نیازمند بررسی میکروسکوپی است. گونهٔ Clavulinopsis laeticolor از نظر اندازه و رنگ هم‌پوشانی نزدیکی دارد، اما هاگ‌های صاف، بیضوی پهن و بدون خار تولید می‌کند. گونهٔ Clavulinopsis luteoalba معمولاً بیشتر به نارنجی زردآلویی تا نارنجی سالمونی متمایل است، اغلب نوکی کم‌رنگ‌تر دارد، هاگ‌هایش صاف است و با KOH سبز می‌شود. گونهٔ Clavulinopsis fusiformis چماق‌های بزرگ‌تر و دوکی‌شکل را در دسته‌های متراکم و فشرده تشکیل می‌دهد و هاگ‌های صاف دارد. گونهٔ Clavulinopsis corniculata به‌وضوح به‌شکل مرجانی منشعب است و آن نیز هاگ‌های صاف تولید می‌کند.",
+      "notes": "این گونه نسبت به هوپروردگی، رسوب نیتروژن و اسیدی‌شدن خاک حساس است و با وجود پراکنش گسترده در بخش عمدهٔ اروپا، شاخصی از کاهش علفزارهای کم‌مواد به شمار می‌رود. یک اسید آمینهٔ پیش‌تر ناشناخته به نام D,L-2-amino-3(cis),5-hexadienoic acid از اندام‌های باردهٔ آن جداسازی شده است. میکروسکوپ الکترونی نشان می‌دهد که خارهای درشت هاگ‌های آن از لایهٔ دیواره‌ای متفاوتی نسبت به زگیل‌های گونه‌های ظاهراً مشابه جنس Ramariopsis منشأ می‌گیرند."
+    },
+    "fi": {
+      "description": "Pieni, hoikka, haaraton keltainen nuijakas, joka kasvaa yksittäin tai pieninä ryhminä maassa lannoittamattomilla niityillä ja avoimissa metsissä. Se on laajalle levinnyt Euroopassa, ja sitä on löydetty myös Aasiasta, muun muassa Intiasta, Japanista ja Kiinasta, sekä Yhdysvalloista ja Brasiliasta.",
+      "cap": "Lakkia ei ole. Itiöemä on pysty, hoikka, lieriömäinen tai kapean nuijamainen puikko, 3–7 cm korkea ja 0,2–0,7 cm leveä, toisinaan hieman kaareva, kiertynyt tai litistynyt ja harvoin kärjestään haarautunut. Kärki on pyöristynyt, tylppä tai hieman suippo ja tummuu joskus iän myötä ruskehtavaksi. Pinta on sileä, himmeä ja toisinaan heikosti pitkittäisuurteinen, väriltään kanariankeltaisesta tai sitruunankeltaisesta syvän kullankeltaiseen tai lämpimän oranssinkeltaiseen.",
+      "hymenium": "Sileä, peittää lähes koko itiöemän ulkopinnan lyhyttä steriiliä tyviosaa lukuun ottamatta; helttoja, pillejä tai piikkejä ei ole. Itiölava värjäytyy rauta(III)kloridilla (FeCl₃) tumman oliivinruskeaksi, kun taas pinta ei reagoi kaliumhydroksidin (KOH) kanssa. Pitkänomaiset, nuijamaiset itiökannat ovat 39–47 × 6–7,5 µm, tyveltään sinkilällisiä ja tavallisesti neljäitiöisiä, mutta myös kaksiitiöisiä esiintyy säännöllisesti.",
+      "stipe": "Selvästi erottuvaa jalkaa ei ole. Nuija nousee suoraan maasta, on 3–7 cm korkea ja 0,2–0,7 cm paksu ja kapenee usein hieman kohti lyhyttä, epäselvää, steriiliä tyviosaa, joka on tyypillisesti aivan tyvestään vaaleampi tai valkeahko.",
+      "flesh": "Valkeahkoa tai vaaleankeltaista, tavallisesti ulkopintaa vaaleampaa, rakenteeltaan tiivistä, vahamaista tai hieman säikeistä, ja voi muuttua vanhemmiten hieman vetiseksi. Haju on huomaamaton ja maku mieto tai lievästi karvas.",
+      "sporePrint": "Valkoista tai hyvin vaalean kellertävää. Itiöt ovat värittömiä, lähes pallomaisia tai leveän ellipsoideja, 5–7,5 × 4,2–6 µm (keskimäärin noin 5,9 × 5,0 µm; kaksiitiöisten itiöemien itiöt ovat keskimäärin noin 1 µm pidempiä), ja niissä on usein selvä öljypisara sekä kookas, 1,5–2,5 µm pitkä apikulus. Niille ovat luonteenomaisia karkeat, harvat ja tylpät, 0,75–1,5 µm pitkät piikit.",
+      "habitat": "Lahottaja maassa; kasvaa yksittäin tai pieninä hajanaisina ryhminä loppukesästä syksyyn, pääasiassa syyskuusta marraskuuhun. Euroopassa se suosii niukkaravinteisia, lannoittamattomia lyhytkortisia ketoja, sammalisia laitumia, vanhoja niittyjä, nurmikoita, tienpientareita, rannikon dyynipainanteita ja avoimia metsänreunoja, enimmäkseen hiekka- tai hietamailla, ja karttaa voimakkaasti lannoitettuja tai raskaita savimaita; Pohjois-Amerikassa ja Aasiassa sitä löydetään useammin metsien lehtikarikkeesta.",
+      "uses": "Syötäväksi kelpaamaton, ja pienen kokonsa vuoksi sillä ei ole ruokasieniarvoa.",
+      "confusion": "Useat keltaiset nuijakkaat kasvavat samankaltaisilla niittykasvupaikoilla, ja varma määritys vaatii mikroskopointia. Clavulinopsis laeticolor on kooltaan ja väriltään hyvin samankaltainen, mutta sen leveän ellipsoidit itiöt ovat sileät ja piikittömät. Clavulinopsis luteoalba on tyypillisesti aprikoosinoranssimpi tai lohenoranssimpi, usein kärjestään vaaleampi, sillä on sileät itiöt ja se värjäytyy KOH:lla vihreäksi. Clavulinopsis fusiformis muodostaa suurempia, sukkulamaisia nuijia tiiviissä, tiukasti pakkautuneissa kimpuissa ja sillä on sileät itiöt. Clavulinopsis corniculata on selvästi korallimaisesti haarautunut ja silläkin on sileät itiöt.",
+      "notes": "Rehevöitymiselle, typpilaskeumalle ja maaperän happamoitumiselle herkkänä lajina se toimii taantuvien, niukkaravinteisten vahakasniittyjen indikaattorilajina. Sen itiöemistä on eristetty aiemmin tuntematon aminohappo, D,L-2-amino-3(cis),5-heksadieenihappo. Elektronimikroskopia osoittaa, että sen karkeat itiöpiikit kasvavat eri seinämäkerroksesta kuin pinnaltaan samankaltaisten Ramariopsis-lajien nystyt."
+    },
+    "fr": {
+      "description": "Petit champignon clavarioïde jaune, grêle et non ramifié, poussant isolément ou en petits groupes sur le sol dans les prairies maigres et les bois clairs. Largement répandu en Europe, il a également été signalé en Asie, notamment en Inde, au Japon et en Chine, ainsi qu'aux États-Unis et au Brésil.",
+      "cap": "Il n'y a pas de chapeau. Le sporophore est une massue dressée, grêle, cylindrique à étroitement clavée, haute de 3–7 cm et large de 0,2–0,7 cm, parfois légèrement courbée, tordue ou aplatie, et rarement fourchue au sommet. L'apex est arrondi, obtus ou légèrement pointu, brunissant parfois avec l'âge. La surface est lisse, mate et parfois faiblement sillonnée longitudinalement, de couleur jaune canari ou jaune citron à jaune d'or soutenu ou jaune orangé chaud.",
+      "hymenium": "Lisse, recouvrant presque toute la surface externe du sporophore à l'exception d'une courte zone basale stérile ; il n'y a ni lames, ni pores, ni aiguillons. L'hyménium vire au brun olive foncé au contact du chlorure de fer(III) (FeCl₃), tandis que la surface ne présente aucune réaction à l'hydroxyde de potassium (KOH). Les basides allongées et clavées mesurent 39–47 × 6–7,5 µm, portent des boucles à la base et sont généralement tétrasporiques, bien que des basides bisporiques s'observent aussi régulièrement.",
+      "stipe": "Il n'y a pas de pied nettement différencié. La massue s'élève directement du sol, mesurant 3–7 cm de haut pour 0,2–0,7 cm d'épaisseur, et s'amincit souvent légèrement vers une courte zone basale stérile peu marquée, généralement plus pâle ou blanchâtre tout à la base.",
+      "flesh": "Blanchâtre à jaune pâle, généralement plus claire que la surface externe, de consistance compacte, cireuse à légèrement fibreuse, pouvant devenir un peu aqueuse avec l'âge. Elle ne dégage aucune odeur particulière et sa saveur est douce ou légèrement amère.",
+      "sporePrint": "Blanche à très pâle jaunâtre. Les basidiospores sont incolores, subglobuleuses à largement ellipsoïdes, mesurant 5–7,5 × 4,2–6 µm (en moyenne environ 5,9 × 5,0 µm, les sporophores bisporiques produisant des spores plus longues d'environ 1 µm en moyenne), renferment souvent une gouttelette lipidique proéminente et portent un apicule bien marqué long de 1,5–2,5 µm. Elles sont typiquement ornées d'épines grossières, espacées et obtuses de 0,75–1,5 µm de long.",
+      "habitat": "Saprotrophe terrestre, fructifiant isolément ou en petits groupes lâches de la fin de l'été à l'automne, principalement de septembre à novembre. En Europe, il affectionne les prairies maigres non fertilisées à herbe rase, les pâturages moussus, les vieux prés, les pelouses, les bords de chemins, les pannes dunaires littorales et les lisières forestières claires, le plus souvent sur sols sableux ou limoneux en évitant les terrains fortement amendés ou argileux lourds ; en Amérique du Nord et en Asie, on le rencontre plus souvent dans la litière forestière.",
+      "uses": "Non comestible et sans intérêt culinaire en raison de sa petite taille.",
+      "confusion": "Plusieurs champignons clavarioïdes jaunes fréquentent des milieux prairiaux semblables et nécessitent un examen microscopique pour une détermination sûre. Clavulinopsis laeticolor présente une taille et une coloration très proches, mais possède des spores lisses, largement ellipsoïdes et dépourvues d'épines. Clavulinopsis luteoalba est généralement plus abricot à saumon orangé, souvent à sommet plus pâle, possède des spores lisses et verdit au KOH. Clavulinopsis fusiformis forme des massues plus grandes, fusiformes, en touffes denses et serrées, et produit des spores lisses. Clavulinopsis corniculata est nettement ramifié en corail et produit également des spores lisses.",
+      "notes": "Sensible à l'eutrophisation, aux dépôts azotés et à l'acidification des sols, l'espèce sert d'indicateur des prairies maigres à hygrocybes en déclin, bien qu'elle demeure largement répandue dans une grande partie de l'Europe. Un acide aminé auparavant inconnu, l'acide D,L-2-amino-3(cis),5-hexadiénoïque, a été isolé de ses sporophores. La microscopie électronique montre que ses grosses épines sporales naissent d'une couche pariétale différente de celle formant les verrues des espèces superficiellement semblables du genre Ramariopsis."
+    },
+    "he": {
+      "description": "פטריית אלה צהובה קטנה, דקה ובלתי מסועפת הגדלה ביחידות או בקבוצות קטנות על הקרקע בשטחי עשב טבעיים וביערות פתוחים. היא נפוצה ברחבי אירופה, ותועדה גם באסיה, לרבות הודו, יפן וסין, וכן בארצות הברית ובברזיל.",
+      "cap": "אין כובע. גוף הפרי הוא עמוד זקוף ודק, גלילי עד דמוי אלה צרה, בגובה 3–7 ס\"מ וברוחב 0.2–0.7 ס\"מ, לעיתים מעט כפוף, מפותל או פחוס, ורק לעיתים נדירות מתפצל בקצהו. הקודקוד מעוגל, קהה או מחודד מעט, ולעיתים מתכהה לחום עם הגיל. המשטח חלק, מאט ולעיתים מחורץ קלות לאורכו, וצבעו נע בין צהוב קנרי או צהוב לימון לצהוב זהוב עמוק או צהוב-כתום חם.",
+      "hymenium": "משטח חלק המכסה כמעט את כל פני השטח החיצוניים של גוף הפרי למעט אזור הבסיס הקצר והעקר; אין דפים, נקבוביות או שיניים. ההימניום הופך לחום-זית כהה במגע עם ברזל(III) כלורי (FeCl₃), ואילו המשטח אינו מגיב לאשלגן הידרוקסידי (KOH). הבסידיות מוארכות ודמויות אלה, במידות 39–47 × 6–7.5 מיקרומטר, נושאות אבזמי חיבור בבסיסן ולרוב הן בעלות ארבעה נבגים, אם כי גם בסידיות בעלות שני נבגים מופיעות בקביעות.",
+      "stipe": "אין רגל מובחנת בבירור. האלה עולה ישירות מן הקרקע, בגובה 3–7 ס\"מ ובעובי 0.2–0.7 ס\"מ, ולעיתים קרובות הולכת ונעשית צרה מעט לעבר אזור בסיס קצר, מטושטש ועקר שצבעו לרוב בהיר יותר או לבנבן ממש בבסיס.",
+      "flesh": "לבנבן עד צהוב חיוור, לרוב בהיר יותר מהמשטח החיצוני, בעל מרקם דחוס ושעוותי עד מעט סיבי העלול להפוך למימי במקצת עם הגיל. אין לו ריח מובחן וטעמו עדין או מעט מריר.",
+      "sporePrint": "לבן עד צהבהב חיוור מאוד. הבסידיוספורות חסרות צבע, כדוריות למחצה עד אליפסואידיות רחבות, במידות 5–7.5 × 4.2–6 מיקרומטר (בממוצע כ-5.9 × 5.0 מיקרומטר, כאשר גופי פרי בעלי בסידיות דו-נבגיות מייצרים נבגים ארוכים בכ-1 מיקרומטר בממוצע), מכילות לרוב טיפת שמן בולטת ונושאות אפיקולוס בולט באורך 1.5–2.5 מיקרומטר. הן מעוטרות באופן אופייני בקוצים גסים, דלילים וקהים באורך 0.75–1.5 מיקרומטר.",
+      "habitat": "סאפרוטרופי על הקרקע, מניב גופי פרי ביחידות או בקבוצות קטנות ורופפות מסוף הקיץ ועד הסתיו, בעיקר מספטמבר עד נובמבר. באירופה הוא מעדיף שטחי עשב נמוך דלים בנוטריינטים ובלתי מדושנים, מרעים טחביים, אחו ותיק, מדשאות, שולי דרכים, עמקי דיונות חוף ושולי יערות פתוחים, בעיקר על קרקעות חוליות או חמרה תוך הימנעות מקרקעות מדושנות בכבדות או חרסיתיות כבדות; בצפון אמריקה ובאסיה הוא נמצא לרוב בנשר עלי יער.",
+      "uses": "לא למאכל וחסר ערך קולינרי בשל גודלו הקטן.",
+      "confusion": "מספר פטריות אלה צהובות חולקות בתי גידול דומים של שטחי עשב ודורשות בדיקה מיקרוסקופית לזיהוי ודאי. Clavulinopsis laeticolor חופפת מאוד בגודל ובצבע, אך נבגיה חלקים, אליפסואידיים רחבים וחסרי קוצים. Clavulinopsis luteoalba נוטה בדרך כלל יותר לכתום משמש עד כתום סלמון, לרוב עם קצה בהיר יותר, נבגיה חלקים והיא הופכת לירוקה במגע עם KOH. Clavulinopsis fusiformis יוצרת אלות גדולות יותר ודמויות כישור בצרורות צפופים ומהודקים ויש לה נבגים חלקים. Clavulinopsis corniculata מסועפת בבירור בצורה אלמוגית ומייצרת אף היא נבגים חלקים.",
+      "notes": "בשל רגישותה לאאוטרופיקציה, לשקיעת חנקן ולהחמצת קרקע, היא משמשת אינדיקטור לשטחי עשב דלים בנוטריינטים הנמצאים בדעיכה, אף שהיא עדיין נפוצה בחלקים נרחבים של אירופה. חומצת אמינו שלא הייתה מוכרת קודם לכן, D,L-2-amino-3(cis),5-hexadienoic acid, בודדה מגופי הפרי שלה. מיקרוסקופיית אלקטרונים מראה כי קוצי הנבגים הגסים שלה צומחים משכבת דופן שונה מזו של היבלות במיני Ramariopsis הדומים לה שטחית."
+    },
+    "hi": {
+      "description": "यह एक छोटा, पतला, अशाखित पीला गदाकार कवक है जो असुधारे गए घास के मैदानों और खुले वनों में भूमि पर अकेले या छोटे समूहों में उगता है। यूरोप में व्यापक रूप से वितरित होने के साथ-साथ यह एशिया में भी दर्ज किया गया है, जिसमें भारत, जापान और चीन शामिल हैं, तथा संयुक्त राज्य अमेरिका और ब्राज़ील में भी पाया गया है।",
+      "cap": "इसमें टोपी नहीं होती। फलन काय सीधा, पतला, बेलनाकार से संकीर्ण गदाकार शूल जैसा होता है, जिसकी ऊँचाई 3–7 cm और चौड़ाई 0.2–0.7 cm होती है; यह कभी-कभी हल्का मुड़ा हुआ, ऐंठा हुआ या चपटा होता है, और सिरे पर विरले ही द्विशाखित होता है। इसका शीर्ष गोल, कुंद या हल्का नुकीला होता है और उम्र बढ़ने पर कभी-कभी भूरा पड़ जाता है। सतह चिकनी, निष्प्रभ और कभी-कभी लंबाई में हल्की खाँचेदार होती है, जिसका रंग कैनरी-पीले या नींबू-पीले से गहरे सुनहरे-पीले या हल्के नारंगी-पीले तक होता है।",
+      "hymenium": "चिकना होता है और छोटे बंध्य आधारीय क्षेत्र को छोड़कर फलन काय की लगभग पूरी बाहरी सतह को ढकता है; इसमें कोई गिल्स, छिद्र या दांते नहीं होते। आयरन(III) क्लोराइड (FeCl₃) के साथ हाइमीनियम गहरे जैतूनी-भूरे रंग का हो जाता है, जबकि पोटैशियम हाइड्रॉक्साइड (KOH) के साथ सतह पर कोई प्रतिक्रिया नहीं होती। लंबे, गदाकार बेसिडिया 39–47 × 6–7.5 µm आकार के होते हैं, आधार पर क्लैंप कनेक्शन धारण करते हैं, और सामान्यतः चार-बीजाणु वाले होते हैं, यद्यपि दो-बीजाणु वाले बेसिडिया भी नियमित रूप से मिलते हैं।",
+      "stipe": "इसमें स्पष्ट रूप से विभेदित डंठल नहीं होता। गदाकार फलन काय सीधे मिट्टी से निकलता है, 3–7 cm ऊँचा और 0.2–0.7 cm मोटा होता है, तथा प्रायः एक छोटे, अस्पष्ट, बंध्य आधारीय क्षेत्र की ओर हल्का संकरा होता जाता है, जो एकदम आधार पर सामान्यतः हल्के रंग का या सफ़ेद-सा होता है।",
+      "flesh": "गूदा सफ़ेद से हल्के पीले रंग का होता है, सामान्यतः बाहरी सतह की तुलना में हल्का, और इसकी बनावट सघन, मोमी से हल्की रेशेदार होती है जो उम्र बढ़ने पर कुछ जलीय हो सकती है। इसमें कोई विशिष्ट गंध नहीं होती और स्वाद हल्का या थोड़ा कड़वा होता है।",
+      "sporePrint": "सफ़ेद से बहुत हल्का पीलापन लिए हुए। बेसिडियोबीजाणु रंगहीन, उपगोलाकार से चौड़े दीर्घवृत्ताकार और 5–7.5 × 4.2–6 µm आकार के होते हैं (औसतन लगभग 5.9 × 5.0 µm, जबकि दो-बीजाणु वाले फलन काय औसतन लगभग 1 µm लंबे बीजाणु बनाते हैं), जिनमें प्रायः एक प्रमुख तेल बिंदु होता है और 1.5–2.5 µm लंबा स्पष्ट एपिकुलस पाया जाता है। इनकी विशिष्ट पहचान 0.75–1.5 µm लंबे मोटे, विरल और कुंद काँटों से होती है।",
+      "habitat": "यह भूमि पर मृतोपजीवी होता है और देर ग्रीष्म से शरद ऋतु तक, मुख्यतः सितंबर से नवंबर के बीच, अकेले या छोटे ढीले समूहों में फलन करता है। यूरोप में यह पोषक-तत्वहीन, गैर-उर्वरित छोटे घास के मैदानों, काईदार चरागाहों, पुराने घास के खेतों, लॉन, सड़क के किनारों, तटीय रेत के टीलों की घाटियों और खुले वन किनारों को पसंद करता है, विशेषकर रेतीली या दोमट मिट्टी पर, और भारी उर्वरित या भारी चिकनी मिट्टी से बचता है; उत्तरी अमेरिका और एशिया में यह अधिकतर वन की गिरी हुई पत्तियों के कूड़े में पाया जाता है।",
+      "uses": "अखाद्य है और अपने छोटे आकार के कारण इसका कोई पाक महत्व नहीं है।",
+      "confusion": "कई पीले गदाकार कवक समान घास के मैदानों में उगते हैं और इनकी निश्चित पहचान के लिए सूक्ष्मदर्शी जांच आवश्यक होती है। Clavulinopsis laeticolor आकार और रंग में काफ़ी मिलता-जुलता है, लेकिन इसके बीजाणु चिकने, चौड़े दीर्घवृत्ताकार और काँटों से रहित होते हैं। Clavulinopsis luteoalba सामान्यतः अधिक खुबानी-नारंगी से सैल्मन-नारंगी रंग का होता है, प्रायः इसका सिरा हल्का होता है, इसके बीजाणु चिकने होते हैं और यह KOH के साथ हरा हो जाता है। Clavulinopsis fusiformis घने, सटे हुए गुच्छों में बड़े, तर्कु-आकार के गदे बनाता है और इसके बीजाणु चिकने होते हैं। Clavulinopsis corniculata स्पष्ट रूप से प्रवाल की तरह शाखित होता है और इसके बीजाणु भी चिकने होते हैं।",
+      "notes": "सुपोषण, नाइट्रोजन निक्षेपण और मृदा अम्लीकरण के प्रति संवेदनशील होने के कारण यह घटते हुए पोषक-तत्वहीन घास के मैदानों का संकेतक है, यद्यपि यह यूरोप के अधिकांश भागों में अब भी व्यापक रूप से पाया जाता है। इसके फलन कायों से पहले से अज्ञात एक अमीनो अम्ल, D,L-2-amino-3(cis),5-hexadienoic acid, पृथक किया गया है। इलेक्ट्रॉन सूक्ष्मदर्शी से पता चलता है कि इसके मोटे बीजाणु काँटे ऊपरी तौर पर समान दिखने वाली Ramariopsis प्रजातियों के मस्सों की तुलना में एक भिन्न भित्ति परत से उत्पन्न होते हैं।"
+    },
+    "hr": {
+      "description": "Mala, vitka, nerazgranata žuta batičasta gljiva koja raste pojedinačno ili u malim skupinama na tlu na negnojenim travnjacima i u svijetlim šumama. Široko je rasprostranjena diljem Europe, a zabilježena je i u Aziji, uključujući Indiju, Japan i Kinu, te u Sjedinjenim Američkim Državama i Brazilu.",
+      "cap": "Klobuka nema. Plodište je uspravna, vitka, valjkasta do usko batičasta palica, visoka 3–7 cm i široka 0,2–0,7 cm, ponekad blago savijena, uvijena ili spljoštena, a rijetko na vrhu račvasta. Vrh je zaobljen, tup ili blago zašiljen te u starosti ponekad smećkasto potamni. Površina je glatka, mat i ponekad slabo uzdužno izbrazdana, kanarinac-žute ili limunastožute do duboke zlatnožute ili tople narančastožute boje.",
+      "hymenium": "Glatko, prekriva gotovo cijelu vanjsku površinu plodišta osim kratke sterilne bazalne zone; nema listića, pora ni bodlja. Himenij s željezovim(III) kloridom (FeCl₃) postaje tamno maslinastosmeđ, dok površina ne reagira s kalijevim hidroksidom (KOH). Izduženi, batičasti bazidiji mjere 39–47 × 6–7,5 µm, imaju kopče pri dnu i obično su četverosporni, iako se redovito javljaju i dvosporni bazidiji.",
+      "stipe": "Jasno odvojenog stručka nema. Plodište izrasta izravno iz tla, visoko je 3–7 cm i debelo 0,2–0,7 cm, često se blago sužava prema kratkoj, nejasnoj sterilnoj bazalnoj zoni koja je pri samom dnu obično bljeđa ili bjelkasta.",
+      "flesh": "Bjelkasto do blijedožuto, obično svjetlije od vanjske površine, zbijene, voštane do blago vlaknaste teksture koja u starosti može postati pomalo vodenasta. Nema izražen miris, a okus je blag ili blago gorak.",
+      "sporePrint": "Bijel do vrlo blijedožućkast. Bazidiospore su bezbojne, gotovo kuglaste do široko elipsoidne, 5–7,5 × 4,2–6 µm (u prosjeku oko 5,9 × 5,0 µm, pri čemu dvosporna plodišta tvore spore u prosjeku oko 1 µm dulje), često s istaknutom uljnom kapljicom i uočljivim apikulusom duljine 1,5–2,5 µm. Karakteristično su ukrašene grubim, rijetkim, tupim bodljama duljine 0,75–1,5 µm.",
+      "habitat": "Saprotrofna na tlu, plodi pojedinačno ili u malim rahlim skupinama od kasnog ljeta do jeseni, ponajprije od rujna do studenoga. U Europi preferira hranjivima siromašne, negnojene kratkotravne travnjake, mahovinaste pašnjake, stare livade, travnjake, rubove putova, obalne doline dina i otvorene rubove šuma, uglavnom na pjeskovitim ili ilovastim tlima, izbjegavajući jako gnojena ili teška glinena tla; u Sjevernoj Americi i Aziji češće se nalazi u šumskoj stelji.",
+      "uses": "Nejestiva i bez kulinarske vrijednosti zbog svoje male veličine.",
+      "confusion": "Nekoliko žutih batičastih gljiva dijeli slična travnjačka staništa i zahtijeva mikroskopiranje za sigurnu determinaciju. Clavulinopsis laeticolor uvelike se preklapa veličinom i bojom, ali ima glatke, široko elipsoidne spore bez bodlja. Clavulinopsis luteoalba obično je više marelično narančasta do lososasto narančasta, često sa svjetlijim vrhom, ima glatke spore i s KOH pozeleni. Clavulinopsis fusiformis tvori veća, vretenasta plodišta u gustim, zbijenim busenima i ima glatke spore. Clavulinopsis corniculata jasno je koraljasto razgranata i također stvara glatke spore.",
+      "notes": "Osjetljiva na eutrofikaciju, taloženje dušika i zakiseljavanje tla, služi kao pokazatelj ugroženih, hranjivima siromašnih travnjaka s vlažnicama. Iz njezinih plodišta izolirana je prethodno nepoznata aminokiselina, D,L-2-amino-3(cis),5-heksadienska kiselina. Elektronska mikroskopija pokazuje da njezine grube bodlje na sporama potječu iz drugog sloja stijenke nego bradavice naizgled sličnih vrsta roda Ramariopsis."
+    },
+    "hu": {
+      "description": "Kis termetű, karcsú, el nem ágazó sárga bunkógomba, amely egyesével vagy kisebb csoportokban nő a talajon műtrágyázatlan gyepekben és világos erdőkben. Európában széles körben elterjedt, emellett Ázsiából — többek között Indiából, Japánból és Kínából —, valamint az Egyesült Államokból és Brazíliából is kimutatták.",
+      "cap": "Kalapja nincs. Termőteste felálló, karcsú, hengeres vagy keskeny bunkó alakú, 3–7 cm magas és 0,2–0,7 cm széles, olykor kissé hajlott, csavarodott vagy lapított, csúcsán csak ritkán villásan elágazó. Csúcsa lekerekített, tompa vagy enyhén hegyesedő, idővel néha barnás árnyalatúra sötétedik. Felülete sima, matt, időnként halványan hosszanti barázdált, színe a kanárisárgától vagy citromsárgától a mély aranysárgáig, illetve a meleg narancssárgáig terjed.",
+      "hymenium": "Sima felületű, a rövid steril bázisrész kivételével szinte a termőtest teljes külső felületét borítja; lemezek, pórusok vagy tüskék nincsenek. A termőréteg vas(III)-klorid (FeCl₃) hatására sötét olívbarnára színeződik, míg kálium-hidroxiddal (KOH) a felület nem ad reakciót. A megnyúlt, bunkó alakú bazídiumok 39–47 × 6–7,5 µm méretűek, alapjukon csatosak, és többnyire négyspórásak, bár kétspórás bazídiumok is rendszeresen előfordulnak.",
+      "stipe": "Határozottan elkülönülő tönkje nincs. A bunkó alakú termőtest közvetlenül a talajból emelkedik ki, 3–7 cm magas és 0,2–0,7 cm vastag, alja felé gyakran kissé elvékonyodik egy rövid, elmosódott határú steril bázisrészbe, amely a tövénél rendszerint halványabb vagy fehéres.",
+      "flesh": "Fehéres vagy halványsárga, többnyire világosabb a külső felületnél, tömör, viaszos vagy kissé szálas állagú, idősebb korban kissé vizenyőssé válhat. Jellegzetes szaga nincs, íze enyhe vagy enyhén kesernyés.",
+      "sporePrint": "Fehér vagy egészen halvány sárgás. A bazídiospórák színtelenek, közel gömbölydedek vagy szélesen ellipszoid alakúak, 5–7,5 × 4,2–6 µm méretűek (átlagosan körülbelül 5,9 × 5,0 µm, míg a kétspórás termőtestek átlagosan nagyjából 1 µm-rel hosszabb spórákat termelnek), gyakran feltűnő olajcseppet tartalmaznak, és 1,5–2,5 µm hosszú, jól látható apikuluszt viselnek. Jellegzetesen durva, ritkás, tompa, 0,75–1,5 µm hosszú tüskékkel díszítettek.",
+      "habitat": "Talajlakó szaprotróf faj, amely késő nyártól őszig, főként szeptembertől novemberig hoz termőtestet, egyesével vagy kis, laza csoportokban. Európában a tápanyagszegény, műtrágyázatlan, rövid füvű gyepeket, mohás legelőket, öreg réteket, pázsitokat, útpadkákat, tengerparti dűnevölgyeket és világos erdőszegélyeket kedveli, többnyire homokos vagy vályogos talajon, kerülve az erősen trágyázott és a kötött agyagos területeket; Észak-Amerikában és Ázsiában gyakrabban fordul elő erdei avarban.",
+      "uses": "Nem ehető, kis mérete miatt étkezési értéke nincs.",
+      "confusion": "Több sárga bunkógomba hasonló gyepes élőhelyeken fordul elő, és a biztos meghatározásukhoz mikroszkópos vizsgálat szükséges. A Clavulinopsis laeticolor méretében és színében is nagymértékben átfed vele, de spórái simák, szélesen ellipszoidok, tüskék nélküliek. A Clavulinopsis luteoalba rendszerint sárgabarack- vagy lazacnarancs színű, csúcsa gyakran halványabb, spórái simák, és KOH hatására zöldre színeződik. A Clavulinopsis fusiformis nagyobb, orsó alakú termőtesteket képez sűrű, szorosan álló csoportokban, spórái pedig simák. A Clavulinopsis corniculata kifejezetten korallszerűen elágazó, és szintén sima spórákat termel.",
+      "notes": "Érzékeny az eutrofizációra, a nitrogén-ülepedésre és a talaj elsavanyodására, ezért a visszaszorulóban lévő tápanyagszegény nedűgombás gyepek indikátorfaja, noha Európa nagy részén továbbra is széles körben elterjedt. Termőtesteiből egy korábban ismeretlen aminosavat, a D,L-2-amino-3(cis),5-hexadiénsavat izolálták. Az elektronmikroszkópos vizsgálatok szerint durva spóratüskéi más sejtfalrétegből erednek, mint a felületesen hasonló Ramariopsis fajok szemölcsei."
+    },
+    "id": {
+      "description": "Jamur gada kuning berukuran kecil, ramping, dan tidak bercabang yang tumbuh tunggal atau dalam kelompok kecil di tanah pada padang rumput alami dan hutan terbuka. Tersebar luas di seluruh Eropa, jamur ini juga tercatat di Asia — termasuk India, Jepang, dan Tiongkok — serta di Amerika Serikat dan Brasil.",
+      "cap": "Tidak memiliki tudung. Tubuh buahnya berupa tonjolan tegak yang ramping, berbentuk silindris hingga gada sempit, setinggi 3–7 cm dan selebar 0,2–0,7 cm, terkadang sedikit melengkung, terpilin, atau pipih, serta jarang bercabang dua di ujungnya. Ujungnya membulat, tumpul, atau agak runcing, dan terkadang menggelap menjadi kecokelatan seiring bertambahnya usia. Permukaannya halus, kusam, dan kadang beralur memanjang secara samar, berwarna kuning kenari atau kuning lemon hingga kuning keemasan pekat atau kuning jingga hangat.",
+      "hymenium": "Halus, menutupi hampir seluruh permukaan luar tubuh buah kecuali zona basal steril yang pendek; tidak terdapat lamela, pori, maupun duri. Himenium berubah menjadi cokelat zaitun gelap dengan besi(III) klorida (FeCl₃), sedangkan permukaannya tidak bereaksi dengan kalium hidroksida (KOH). Basidium yang memanjang dan berbentuk gada berukuran 39–47 × 6–7,5 µm, memiliki sambungan kait di pangkalnya, dan biasanya berspora empat, meskipun basidium berspora dua juga kerap dijumpai.",
+      "stipe": "Tidak memiliki tangkai yang terbedakan secara jelas. Tubuh buah muncul langsung dari tanah, setinggi 3–7 cm dan setebal 0,2–0,7 cm, sering kali sedikit menyempit ke arah zona basal steril yang pendek dan tidak tegas batasnya, biasanya lebih pucat atau keputihan tepat di bagian pangkal.",
+      "flesh": "Keputihan hingga kuning pucat, biasanya lebih terang daripada permukaan luarnya, bertekstur padat, seperti lilin hingga sedikit berserat, dan dapat menjadi agak berair saat menua. Tidak memiliki bau yang khas serta berasa hambar atau sedikit pahit.",
+      "sporePrint": "Putih hingga kekuningan sangat pucat. Basidiospora tidak berwarna, agak bulat hingga elipsoid lebar, berukuran 5–7,5 × 4,2–6 µm (rata-rata sekitar 5,9 × 5,0 µm, dengan tubuh buah berspora dua menghasilkan spora rata-rata sekitar 1 µm lebih panjang), sering mengandung satu tetes minyak yang mencolok serta apikulus yang jelas sepanjang 1,5–2,5 µm. Sporanya memiliki ornamen khas berupa duri kasar, jarang, dan tumpul sepanjang 0,75–1,5 µm.",
+      "habitat": "Saprotrof di tanah, berbuah secara tunggal atau dalam kelompok kecil yang renggang dari akhir musim panas hingga musim gugur, terutama dari September hingga November. Di Eropa, jamur ini menyukai padang rumput berumput pendek yang miskin unsur hara dan tidak dipupuk, padang penggembalaan berlumut, padang rumput tua, halaman rumput, tepi jalan, lembah bukit pasir pesisir, dan tepi hutan terbuka, sebagian besar pada tanah berpasir atau lempung, serta menghindari lahan yang dipupuk berat atau tanah liat padat; di Amerika Utara dan Asia lebih sering ditemukan pada serasah daun di hutan.",
+      "uses": "Tidak dapat dimakan dan tidak memiliki nilai kuliner karena ukurannya yang kecil.",
+      "confusion": "Beberapa jamur gada kuning menempati habitat padang rumput serupa dan memerlukan pemeriksaan mikroskop untuk identifikasi yang pasti. Clavulinopsis laeticolor sangat mirip dalam ukuran dan warna, tetapi memiliki spora halus berbentuk elipsoid lebar tanpa duri. Clavulinopsis luteoalba umumnya lebih condong ke jingga aprikot hingga jingga salmon, sering dengan ujung yang lebih pucat, berspora halus, dan berubah hijau dengan KOH. Clavulinopsis fusiformis membentuk gada lebih besar berbentuk gelendong dalam rumpun rapat yang padat dan berspora halus. Clavulinopsis corniculata bercabang jelas menyerupai karang dan juga menghasilkan spora halus.",
+      "notes": "Peka terhadap eutrofikasi, deposisi nitrogen, dan pengasaman tanah, spesies ini menjadi indikator padang rumput miskin hara yang kian menyusut. Asam amino yang sebelumnya tidak dikenal, yaitu asam D,L-2-amino-3(cis),5-heksadienoat, telah diisolasi dari tubuh buahnya. Mikroskopi elektron menunjukkan bahwa duri spora yang kasar berasal dari lapisan dinding yang berbeda dibandingkan kutil pada spesies Ramariopsis yang tampak serupa secara sekilas."
+    },
+    "it": {
+      "description": "Piccolo fungo claviforme giallo, slanciato e non ramificato, che cresce isolato o in piccoli gruppi sul terreno in praterie seminaturali e boschi aperti. Ampiamente diffuso in Europa, è stato segnalato anche in Asia, tra cui India, Giappone e Cina, oltre che negli Stati Uniti e in Brasile.",
+      "cap": "Privo di cappello. Il corpo fruttifero è un'escrescenza eretta e sottile, da cilindrica a strettamente claviforme, alta 3–7 cm e larga 0,2–0,7 cm, talvolta leggermente ricurva, ritorta o appiattita e raramente forcuta all'apice. La sommità è arrotondata, ottusa o leggermente appuntita e talora imbrunisce con l'età. La superficie è liscia, opaca e occasionalmente percorsa da lievi solchi longitudinali, di colore giallo canarino o giallo limone fino a giallo oro carico o giallo-arancio caldo.",
+      "hymenium": "Liscio, distribuito su quasi tutta la superficie esterna del corpo fruttifero ad eccezione della breve zona basale sterile; mancano lamelle, pori e aculei. L'imenio vira al bruno-oliva scuro con cloruro ferrico (FeCl₃), mentre la superficie non mostra alcuna reazione con idrossido di potassio (KOH). I basidi, allungati e claviformi, misurano 39–47 × 6–7,5 µm, presentano giunti a fibbia alla base e sono generalmente tetrasporici, sebbene ricorrano regolarmente anche basidi bisporici.",
+      "stipe": "Manca un gambo chiaramente differenziato. La clava emerge direttamente dal terreno, alta 3–7 cm e spessa 0,2–0,7 cm, restringendosi spesso leggermente verso una breve zona basale sterile e indistinta, di norma più chiara o biancastra proprio alla base.",
+      "flesh": "Da biancastra a giallo pallido, solitamente più chiara della superficie esterna, di consistenza compatta, da ceracea a leggermente fibrosa, che può diventare un po' acquosa con l'età. È priva di odore distintivo e ha sapore mite o leggermente amarognolo.",
+      "sporePrint": "Bianca o giallastra molto pallida. Le basidiospore sono incolori, da subglobose a largamente ellissoidali, 5–7,5 × 4,2–6 µm (in media circa 5,9 × 5,0 µm, con i corpi fruttiferi bisporici che producono spore in media più lunghe di circa 1 µm), spesso con una grossa goccia oleosa e un apicolo ben evidente lungo 1,5–2,5 µm. Sono caratteristicamente ornamentate da spine grossolane, rade e ottuse lunghe 0,75–1,5 µm.",
+      "habitat": "Saprotrofo terricolo, fruttifica isolato o in piccoli gruppi lassi dalla tarda estate all'autunno, soprattutto da settembre a novembre. In Europa predilige praterie a erba bassa povere di nutrienti e non concimate, pascoli muschiosi, prati antichi, tappeti erbosi, bordi stradali, depressioni dunali costiere e margini boschivi aperti, prevalentemente su suoli sabbiosi o limosi, evitando terreni fortemente concimati o argillosi pesanti; in Nord America e in Asia si rinviene più spesso nella lettiera di foglie dei boschi.",
+      "uses": "Non commestibile e privo di interesse gastronomico per via delle ridotte dimensioni.",
+      "confusion": "Diversi funghi claviformi gialli condividono ambienti prativi analoghi e richiedono l'esame microscopico per una determinazione certa. Clavulinopsis laeticolor si sovrappone strettamente per dimensioni e colore, ma possiede spore lisce e largamente ellissoidali, prive di spine. Clavulinopsis luteoalba tende più all'arancio albicocca o all'arancio salmone, spesso con apice più chiaro, ha spore lisce e vira al verde con KOH. Clavulinopsis fusiformis forma clave più grandi e fusiformi in cespi densi e serrati, con spore lisce. Clavulinopsis corniculata è nettamente ramificata con portamento coralloide e produce anch'essa spore lisce.",
+      "notes": "Sensibile all'eutrofizzazione, alla deposizione di azoto e all'acidificazione del suolo, funge da indicatore delle praterie povere di nutrienti in declino ricche di igrofori di prato. Dai suoi corpi fruttiferi è stato isolato un amminoacido precedentemente sconosciuto, l'acido D,L-2-ammino-3(cis),5-esadienoico. La microscopia elettronica dimostra che le sue spine sporali grossolane originano da uno strato parietale diverso rispetto alle verruche delle specie superficialmente simili del genere Ramariopsis."
+    },
+    "ja": {
+      "description": "未改良の草地や明るい林内の地上に単生または小群生する、小型で細長い分枝しない黄色のこん棒状キノコです。ヨーロッパ全域に広く分布するほか、インド、日本、中国を含むアジアや、アメリカ合衆国、ブラジルでも記録されています。",
+      "cap": "傘はありません。子実体は直立した細長い円筒形から狭いこん棒状の突起状で、高さ3–7 cm、幅0.2–0.7 cmとなり、ときにわずかに曲がったり、ねじれたり、扁平になったりし、まれに先端が分岐します。先端は丸みがあるか鈍頭、あるいはわずかに尖り、老成すると褐色を帯びて暗くなることがあります。表面は平滑でつやがなく、ときに縦方向の浅い溝があり、色はカナリアイエローやレモンイエローから濃い黄金色、温かみのある橙黄色まで変化します。",
+      "hymenium": "平滑で、基部の短い不稔帯を除く子実体のほぼ全表面を覆います。ひだ、管孔、針状突起はありません。子実層は塩化鉄(III)（FeCl₃）で暗オリーブ褐色に変化しますが、表面は水酸化カリウム（KOH）には反応しません。細長いこん棒状の担子器は39–47 × 6–7.5 µmで、基部にクランプ結合を持ち、通常は4胞子性ですが、2胞子性の担子器も普通にみられます。",
+      "stipe": "明確に分化した柄はありません。こん棒状の子実体は土壌から直接立ち上がり、高さ3–7 cm、太さ0.2–0.7 cmで、基部の短く不明瞭な不稔帯に向かってわずかに細くなることが多く、最基部はふつう淡色または白色を帯びます。",
+      "flesh": "肉は類白色から淡黄色で、通常は表面より淡色です。質は緻密でろう質からやや繊維質ですが、老成するとやや水っぽくなることがあります。特有のにおいはなく、味は温和またはわずかに苦みがあります。",
+      "sporePrint": "白色からごく淡い帯黄色です。担子胞子は無色で、亜球形から広楕円形、大きさは5–7.5 × 4.2–6 µm（平均約5.9 × 5.0 µmで、2胞子性の子実体では平均して約1 µm長い胞子をつくります）となり、しばしば顕著な油滴を含み、長さ1.5–2.5 µmの明瞭な嘴状突起を持ちます。長さ0.75–1.5 µmの粗く疎らな鈍い棘で覆われるのが特徴です。",
+      "habitat": "地上に生える腐生性のキノコで、晩夏から秋、主に9月から11月にかけて単生またはまばらな小群生で発生します。ヨーロッパでは、施肥されていない貧栄養の短草地、コケの多い牧草地、古い草地、芝生、路傍、海岸の砂丘谷、明るい林縁を好み、多くは砂質土や壌土に生え、強く施肥された土地や重い粘土質土壌は避けます。北アメリカやアジアでは林内の落葉層に見られることが多くなります。",
+      "uses": "小型で食用としての価値がないため、不食とされます。",
+      "confusion": "似た草地環境に発生する黄色のこん棒状キノコは複数あり、確実な同定には顕微鏡観察が必要です。Clavulinopsis laeticolorは大きさや色がよく重なりますが、胞子は平滑な広楕円形で棘を欠きます。Clavulinopsis luteoalbaは通常より杏橙色からサーモンオレンジ色で、しばしば先端が淡色であり、胞子は平滑で、KOHにより緑変します。Clavulinopsis fusiformisはより大型で紡錘形のこん棒を密な束状に形成し、胞子は平滑です。Clavulinopsis corniculataはサンゴ状に明瞭に分枝し、やはり平滑な胞子をつくります。",
+      "notes": "富栄養化、窒素沈着、土壌酸性化に敏感であり、ヨーロッパの大部分では依然として広く見られるものの、減少しつつある貧栄養草地の指標種とされています。子実体からは未知のアミノ酸であるD,L-2-amino-3(cis),5-hexadienoic acidが単離されています。電子顕微鏡観察により、その粗い胞子の棘は外見の似たRamariopsis属の種のいぼとは異なる細胞壁層から生じることが示されています。"
+    },
+    "ko": {
+      "description": "비료를 주지 않은 초지와 트인 숲의 땅 위에서 홀로 또는 작은 무리를 이루어 자라는 작고 가늘며 가지가 갈라지지 않는 노란색 곤봉 모양 버섯입니다. 유럽 전역에 널리 분포하며 인도, 일본, 중국을 포함한 아시아와 미국, 브라질에서도 기록되었습니다.",
+      "cap": "갓이 없습니다. 자실체는 곧게 서는 가늘고 원통형에서 좁은 곤봉 모양의 기둥 형태로 높이 3–7 cm, 너비 0.2–0.7 cm이며, 때때로 약간 휘어지거나 비틀리거나 납작해지고 드물게 끝부분이 갈라집니다. 끝은 둥글거나 둔하거나 약간 뾰족하며 나이가 들면 간혹 갈색빛으로 어두워집니다. 표면은 매끄럽고 광택이 없으며 간혹 세로로 얕은 홈이 있고, 색은 카나리아노랑이나 레몬노랑에서 짙은 황금노랑 또는 따뜻한 주황노랑까지 다양합니다.",
+      "hymenium": "매끄러우며 기부의 짧은 불임 부위를 제외한 자실체 바깥 표면 대부분을 덮습니다. 주름살, 관공 또는 침형 돌기는 없습니다. 자실층은 염화철(III)(FeCl₃)에 짙은 올리브갈색으로 변하지만, 표면은 수산화칼륨(KOH)에 반응하지 않습니다. 길쭉한 곤봉 모양의 담자기는 크기 39–47 × 6–7.5 µm이고 기부에 꺾쇠연결이 있으며 보통 4포자성이지만 2포자성 담자기도 규칙적으로 나타납니다.",
+      "stipe": "뚜렷하게 구분되는 대가 없습니다. 곤봉 모양 자실체가 토양에서 바로 솟아오르며 높이 3–7 cm, 굵기 0.2–0.7 cm이고, 흔히 짧고 불분명한 불임 기부 쪽으로 약간 가늘어지며 맨 아래쪽은 대개 더 옅거나 흰빛을 띱니다.",
+      "flesh": "살은 흰빛에서 옅은 노란색으로 보통 바깥 표면보다 옅으며, 치밀하고 밀랍질에서 약간 섬유질인 조직을 가지다가 나이가 들면 다소 물기를 머금을 수 있습니다. 뚜렷한 냄새는 없고 맛은 순하거나 약간 씁쓸합니다.",
+      "sporePrint": "흰색에서 아주 옅은 노란빛을 띱니다. 담자포자는 무색이며 아구형에서 넓은 타원형으로 크기 5–7.5 × 4.2–6 µm(평균 약 5.9 × 5.0 µm이며 2포자성 자실체는 평균 약 1 µm 더 긴 포자를 생성합니다)이고, 흔히 뚜렷한 기름방울을 포함하며 길이 1.5–2.5 µm의 두드러진 소돌기를 가집니다. 길이 0.75–1.5 µm의 굵고 성글며 둔한 가시로 장식된 것이 특징입니다.",
+      "habitat": "땅 위에서 자라는 부생성 버섯으로 늦여름부터 가을까지, 주로 9월부터 11월 사이에 홀로 또는 성긴 작은 무리로 발생합니다. 유럽에서는 양분이 적고 비료를 주지 않은 짧은 풀 초지, 이끼 낀 목초지, 오래된 풀밭, 잔디밭, 길가, 해안 사구 계곡 및 트인 숲 가장자리를 선호하며 주로 모래토양이나 양토에서 자라고 비료를 많이 준 땅이나 무거운 점토질 토양은 피합니다. 북아메리카와 아시아에서는 숲속 낙엽층에서 더 자주 발견됩니다.",
+      "uses": "크기가 작아 식용 가치가 없으며 식용 부적합입니다.",
+      "confusion": "여러 노란색 곤봉 모양 버섯이 비슷한 초지 서식지를 공유하므로 확실한 동정에는 현미경 관찰이 필요합니다. Clavulinopsis laeticolor는 크기와 색이 매우 비슷하지만 가시가 없는 매끄러운 넓은 타원형 포자를 가집니다. Clavulinopsis luteoalba는 대개 살구주황색에서 연어주황색에 더 가깝고 흔히 끝이 더 옅으며, 포자가 매끄럽고 KOH에 녹색으로 변합니다. Clavulinopsis fusiformis는 더 크고 방추형인 곤봉을 빽빽한 다발로 형성하며 포자가 매끄럽습니다. Clavulinopsis corniculata는 산호 모양으로 뚜렷하게 가지를 치며 역시 매끄러운 포자를 생성합니다.",
+      "notes": "부영양화, 질소 침적 및 토양 산성화에 민감하여 유럽 대부분 지역에 여전히 널리 분포함에도 불구하고 줄어드는 빈영양 초지의 지표종으로 여겨집니다. 자실체에서는 이전에 알려지지 않았던 아미노산인 D,L-2-amino-3(cis),5-hexadienoic acid가 분리되었습니다. 전자현미경 관찰 결과, 이 종의 굵은 포자 가시는 겉모습이 비슷한 Ramariopsis 속 종들의 사마귀와는 다른 세포벽 층에서 비롯되는 것으로 밝혀졌습니다."
+    },
+    "lt": {
+      "description": "Smulkus, liaunas, nešakotas geltonas buožiškas grybas, augantis pavieniui arba nedidelėmis grupelėmis ant žemės netręštose pievose ir retuose miškuose. Plačiai paplitęs Europoje, taip pat užregistruotas Azijoje, įskaitant Indiją, Japoniją ir Kiniją, bei Jungtinėse Amerikos Valstijose ir Brazilijoje.",
+      "cap": "Kepurėlės nėra. Vaisiakūnis status, liaunas, cilindriškas arba siaurai buožiškas, 3–7 cm aukščio ir 0,2–0,7 cm pločio, kartais kiek išlinkęs, susisukęs ar suplotas, retai viršūnėje šakotas. Viršūnė suapvalinta, buka arba kiek smailėjanti, senstant kartais paruduoja. Paviršius lygus, matinis, kartais neryškiai išilgai vagotas, kanarėlių geltonumo ar citrininės geltonos iki sodriai auksinės geltonos ar šiltos oranžiškai geltonos spalvos.",
+      "hymenium": "Lygus, dengiantis beveik visą vaisiakūnio išorinį paviršių, išskyrus trumpą sterilią pamatinę dalį; lakštelių, porų ar dygliukų nėra. Himenis nuo geležies(III) chlorido (FeCl₃) tampa tamsiai alyviškai rudas, o paviršius su kalio hidroksidu (KOH) nereaguoja. Pailgos, buožiškos bazidijos yra 39–47 × 6–7,5 µm dydžio, ties pamatu turi sagtis ir paprastai būna ketursporės, nors reguliariai pasitaiko ir dvisporių bazidijų.",
+      "stipe": "Aiškiai atsiskyrusio koto nėra. Vaisiakūnis išauga tiesiai iš dirvožemio, 3–7 cm aukščio ir 0,2–0,7 cm storio, dažnai kiek siaurėjantis į trumpą, neryškią sterilią pamatinę dalį, kuri prie pat pamato paprastai būna šviesesnė arba balsva.",
+      "flesh": "Balsva arba šviesiai geltona, paprastai šviesesnė už išorinį paviršių, standžios, vaškinės arba kiek plaušingos konsistencijos, senstant galinčios tapti kiek vandeningos. Aiškaus kvapo neturi, skonis švelnus arba šiek tiek kartokas.",
+      "sporePrint": "Baltas arba labai šviesiai gelsvas. Bazidiosporos bespalvės, beveik rutuliškos arba plačiai elipsiškos, 5–7,5 × 4,2–6 µm (vidutiniškai apie 5,9 × 5,0 µm; dvisporių vaisiakūnių sporos vidutiniškai apie 1 µm ilgesnės), dažnai su ryškiu riebaliniu lašeliu ir aiškiu 1,5–2,5 µm ilgio apikuliu. Joms būdingi stambūs, reti, buki 0,75–1,5 µm ilgio dygliukai.",
+      "habitat": "Saprotrofinis ant žemės, derantis pavieniui arba nedidelėmis retomis grupėmis nuo vasaros pabaigos iki rudens, daugiausia nuo rugsėjo iki lapkričio. Europoje renkasi skurdžias, netręštas žemažoles pievas, samanotas ganyklas, senas pievas, vejas, pakeles, pajūrio kopų įdubas ir retas pamiškes, dažniausiai smėlingame ar priemolio dirvožemyje, vengdamas gausiai tręštų ar sunkių molingų dirvų; Šiaurės Amerikoje ir Azijoje dažniau randamas miškų lapų paklotėje.",
+      "uses": "Nevalgomas ir dėl mažo dydžio neturintis jokios kulinarinės vertės.",
+      "confusion": "Kelios geltonos buožiškų grybų rūšys auga panašiose pievų augavietėse, todėl tiksliam apibūdinimui reikalinga mikroskopija. Clavulinopsis laeticolor dydžiu ir spalva labai panašus, tačiau jo plačiai elipsiškos sporos yra lygios, be dygliukų. Clavulinopsis luteoalba paprastai būna abrikosiškai oranžinis ar lašišiškai oranžinis, dažnai šviesesne viršūne, turi lygias sporas ir nuo KOH pažaliuoja. Clavulinopsis fusiformis formuoja stambesnius, verpstiškus vaisiakūnius tankiuose, glaudžiai susispietusiuose kuokštuose ir turi lygias sporas. Clavulinopsis corniculata yra aiškiai koralo pavidalu šakotas ir taip pat turi lygias sporas.",
+      "notes": "Jautrus eutrofikacijai, azoto nuosėdoms ir dirvožemio rūgštėjimui, todėl yra nykstančių skurdžių pievų grybų buveinių indikatorius. Iš jo vaisiakūnių išskirta anksčiau nežinoma aminorūgštis — D,L-2-amino-3(cis),5-heksadieno rūgštis. Elektroninė mikroskopija rodo, kad jo stambūs sporų dygliukai susidaro iš kito sienelės sluoksnio nei išoriškai panašių Ramariopsis rūšių karpelės."
+    },
+    "lv": {
+      "description": "Neliela, slaida, nezarota dzeltena vālesveida sēne, kas aug pa vienai vai nelielās grupās uz augsnes nemēslotās pļavās un gaišos mežos. Plaši izplatīta Eiropā, konstatēta arī Āzijā, tostarp Indijā, Japānā un Ķīnā, kā arī ASV un Brazīlijā.",
+      "cap": "Cepurītes nav. Augļķermenis ir stāva, slaida, cilindriska līdz šauri vālesveida vārpsta, 3–7 cm augsta un 0,2–0,7 cm plata, reizēm viegli izliekta, savīta vai saplacināta un reti galotnē dakšveidīgi zarota. Galotne ir noapaļota, trula vai viegli smaila, ar vecumu reizēm kļūst brūngana. Virsma ir gluda, matēta un reizēm vāji gareniski rievota, kanārijdzeltena vai citrondzeltena līdz piesātināti zeltaini dzeltenai vai silti oranždzeltenai krāsai.",
+      "hymenium": "Gluda, klāj gandrīz visu augļķermeņa ārējo virsmu, izņemot īso sterilo pamatnes daļu; lapiņu, poru un dzelonīšu nav. Himēnijs dzelzs(III) hlorīda (FeCl₃) ietekmē kļūst tumši olīvbrūns, bet virsma ar kālija hidroksīdu (KOH) nereaģē. Pagarinātās, vālesveida bazīdijas ir 39–47 × 6–7,5 µm lielas, ar skavām pie pamatnes un parasti četrsporu, lai gan regulāri sastopamas arī divsporu bazīdijas.",
+      "stipe": "Skaidri nodalīta kātiņa nav. Vālīte izaug tieši no augsnes, ir 3–7 cm augsta un 0,2–0,7 cm resna, bieži nedaudz sašaurinās pret īsu, neskaidru, sterilu pamatnes daļu, kas pašā pamatnē parasti ir gaišāka vai bālgana.",
+      "flesh": "Bālgans līdz gaiši dzeltens, parasti gaišāks par ārējo virsmu, ar blīvu, vaskainu līdz nedaudz šķiedrainu konsistenci, kas ar vecumu var kļūt nedaudz ūdeņaina. Izteiktas smaržas nav, garša maiga vai viegli rūgtena.",
+      "sporePrint": "Balts līdz ļoti gaiši dzeltenīgs. Bazīdijsporas ir bezkrāsainas, gandrīz lodveida līdz plati elipsoidālas, 5–7,5 × 4,2–6 µm (vidēji ap 5,9 × 5,0 µm; divsporu augļķermeņu sporas vidēji ir aptuveni par 1 µm garākas), bieži ar labi redzamu eļļas pilienu un izteiktu 1,5–2,5 µm garu apikulu. Tām raksturīgi rupji, reti, truli dzelonīši, 0,75–1,5 µm gari.",
+      "habitat": "Saprotrofs uz augsnes, aug pa vienai vai nelielās skrajās grupās no vasaras beigām līdz rudenim, galvenokārt no septembra līdz novembrim. Eiropā dod priekšroku barības vielām nabadzīgām, nemēslotām zemu zālāju pļavām, sūnainām ganībām, vecām pļavām, zālieniem, ceļmalām, piejūras kāpu ieplakām un atklātām mežmalām, pārsvarā smilšainās vai smilšmāla augsnēs, izvairoties no stipri mēslotām vai smagām māla augsnēm; Ziemeļamerikā un Āzijā biežāk sastopama mežu lapu nobirās.",
+      "uses": "Neēdama un nelielā izmēra dēļ bez kulināras vērtības.",
+      "confusion": "Vairākas dzeltenās vālesveida sēnes aug līdzīgos pļavu biotopos, un drošai noteikšanai nepieciešama mikroskopija. Clavulinopsis laeticolor pēc izmēra un krāsas ir ļoti līdzīga, taču tai ir gludas, plati elipsoidālas sporas bez dzelonīšiem. Clavulinopsis luteoalba parasti ir aprikožu oranžāka līdz laškrāsas oranža, bieži ar gaišāku galotni, ar gludām sporām un KOH ietekmē kļūst zaļa. Clavulinopsis fusiformis veido lielākas, vārpstveida vālītes blīvos, cieši sablīvētos pušķos un tai ir gludas sporas. Clavulinopsis corniculata ir skaidri korallveidīgi zarota un arī veido gludas sporas.",
+      "notes": "Būdama jutīga pret eitrofikāciju, slāpekļa nogulsnēšanos un augsnes paskābināšanos, tā kalpo par izzūdošu, barības vielām nabadzīgu pļavu sēņu biotopu indikatoru. No tās augļķermeņiem ir izdalīta iepriekš nezināma aminoskābe — D,L-2-amino-3(cis),5-heksadiēnskābe. Elektronmikroskopija liecina, ka tās rupjie sporu dzelonīši veidojas no cita apvalka slāņa nekā ārēji līdzīgo Ramariopsis sugu kārpiņas."
+    },
+    "nl": {
+      "description": "Een kleine, slanke, onvertakte gele knotszwam die alleenstaand of in kleine groepjes op de grond groeit in onbemeste graslanden en open bossen. De soort is wijdverspreid in Europa en is ook gemeld uit Azië, waaronder India, Japan en China, evenals de Verenigde Staten en Brazilië.",
+      "cap": "Een hoed ontbreekt. Het vruchtlichaam is een rechtopstaande, slanke, cilindrische tot smal knotsvormige staaf van 3–7 cm hoog en 0,2–0,7 cm breed, soms licht gebogen, gedraaid of afgeplat en slechts zelden aan de top gevorkt. De top is afgerond, stomp of zwak toegespitst en kan bij ouderdom bruinig verkleuren. Het oppervlak is glad, mat en soms zwak in de lengte gegroefd, met een kleur die varieert van kanariegeel of citroengeel tot diep goudgeel of warm oranjegeel.",
+      "hymenium": "Glad en bedekt vrijwel het gehele buitenoppervlak van het vruchtlichaam met uitzondering van een korte steriele basiszone; plaatjes, poriën en stekels ontbreken. Het hymenium kleurt donker olijfbruin met ijzer(III)chloride (FeCl₃), terwijl het oppervlak geen reactie vertoont met kaliumhydroxide (KOH). De langwerpige, knotsvormige basidiën meten 39–47 × 6–7,5 µm, dragen gespen aan de basis en zijn gewoonlijk viersporig, al komen tweesporige basidiën ook regelmatig voor.",
+      "stipe": "Een duidelijk afgescheiden steel ontbreekt. Het knotsvormige vruchtlichaam komt rechtstreeks uit de bodem op, is 3–7 cm hoog en 0,2–0,7 cm dik en versmalt naar onderen vaak iets tot een korte, onduidelijke steriele basiszone die geheel onderaan meestal bleker of witachtig is.",
+      "flesh": "Witachtig tot bleekgeel, meestal lichter dan het buitenoppervlak, met een stevige, wasachtige tot licht vezelige structuur die bij ouderdom wat waterig kan worden. Het heeft geen uitgesproken geur en smaakt mild of licht bitter.",
+      "sporePrint": "Wit tot zeer bleek geelachtig. De basidiosporen zijn kleurloos, bijna bolvormig tot breed ellipsoïde, 5–7,5 × 4,2–6 µm groot (gemiddeld ongeveer 5,9 × 5,0 µm, waarbij tweesporige vruchtlichamen gemiddeld circa 1 µm langere sporen vormen), bevatten vaak een opvallende oliedruppel en dragen een duidelijke apiculus van 1,5–2,5 µm lang. Ze zijn kenmerkend bezet met grove, verspreid staande, stompe stekels van 0,75–1,5 µm lang.",
+      "habitat": "Saprotroof op de grond, alleenstaand of in kleine losse groepjes vruchtend van de nazomer tot de herfst, voornamelijk van september tot november. In Europa geeft de soort de voorkeur aan voedselarme, onbemeste kortgrazige graslanden, bemoste weilanden, oude hooilanden, gazons, bermen, duinvalleien en open bosranden, meestal op zandige of lemige bodems onder mijding van zwaar bemeste gronden en zware klei; in Noord-Amerika en Azië wordt zij vaker aangetroffen in bosstrooisel.",
+      "uses": "Niet eetbaar en door het geringe formaat zonder culinaire waarde.",
+      "confusion": "Verschillende gele knotsvormige zwammen delen vergelijkbare graslandhabitats en vereisen microscopisch onderzoek voor een zekere determinatie. Clavulinopsis laeticolor overlapt sterk in grootte en kleur, maar heeft gladde, breed ellipsoïde sporen zonder stekels. Clavulinopsis luteoalba is doorgaans meer abrikoos- tot zalmoranje, vaak met een blekere top, heeft gladde sporen en kleurt groen met KOH. Clavulinopsis fusiformis vormt grotere, spoelvormige vruchtlichamen in dichte, opeengedrongen bundels en heeft gladde sporen. Clavulinopsis corniculata is duidelijk koraalachtig vertakt en produceert eveneens gladde sporen.",
+      "notes": "Door haar gevoeligheid voor vermesting, stikstofdepositie en bodemverzuring fungeert de soort als indicator voor achteruitgaande voedselarme wasplatengraslanden en staat zij als Kwetsbaar op de Nederlandse Rode Lijst van 2008, ondanks dat zij in grote delen van Europa wijdverspreid blijft. Uit de vruchtlichamen is een voordien onbekend aminozuur geïsoleerd, D,L-2-amino-3(cis),5-hexadieenzuur. Elektronenmicroscopie toont aan dat de grove sporenstekels ontstaan uit een andere wandlaag dan de wratten van oppervlakkig vergelijkbare Ramariopsis-soorten."
+    },
+    "no": {
+      "description": "En liten, slank, ugrenet gul køllesopp som vokser enkeltvis eller i små grupper på bakken i ugjødslet kulturmark og åpne skoger. Den er vidt utbredt i Europa og er også registrert i Asia, inkludert India, Japan og Kina, samt i USA og Brasil.",
+      "cap": "Den har ingen hatt. Fruktlegemet er en opprett, slank, sylindrisk til smalt kølleformet kølle på 3–7 cm i høyde og 0,2–0,7 cm i bredde, av og til svakt bøyd, vridd eller flattrykt og sjelden gaffeldelt i spissen. Spissen er avrundet, butt eller svakt tilspisset og mørkner noen ganger brunlig med alderen. Overflaten er glatt, matt og av og til svakt lengdefuret, med farge fra kanarigul eller sitrongul til dypt gyllengul eller varmt oransjegul.",
+      "hymenium": "Glatt og dekker nesten hele fruktlegemets ytre overflate bortsett fra en kort steril basalsone; det finnes ingen skiver, porer eller pigger. Hymeniet farges mørkt olivenbrunt med jern(III)klorid (FeCl₃), mens overflaten ikke gir noen reaksjon med kaliumhydroksid (KOH). De langstrakte, kølleformede basidiene måler 39–47 × 6–7,5 µm, har bøyler ved basis og er vanligvis firesporede, selv om tosporede basidier også forekommer regelmessig.",
+      "stipe": "Den har ingen tydelig avgrenset stilk. Køllen reiser seg direkte fra jorden, er 3–7 cm høy og 0,2–0,7 cm tykk og smalner ofte litt nedover mot en kort, utydelig steril basalsone som gjerne er blekere eller hvitaktig helt ved basis.",
+      "flesh": "Hvitaktig til blekgult, som regel lysere enn yttersiden, med en fast, voksaktig til svakt trevlet konsistens som kan bli noe vannaktig med alderen. Det har ingen tydelig lukt og smaker mildt eller svakt bittert.",
+      "sporePrint": "Hvitt til svært blekt gulaktig. Basidiosporene er fargeløse, nesten kulerunde til bredt ellipsoide, 5–7,5 × 4,2–6 µm store (i gjennomsnitt omtrent 5,9 × 5,0 µm, der tosporede fruktlegemer danner sporer som i snitt er rundt 1 µm lengre), inneholder ofte en tydelig oljedråpe og har en markert apikulus på 1,5–2,5 µm. De er karakteristisk utstyrt med grove, glisne, butte pigger på 0,75–1,5 µm i lengde.",
+      "habitat": "Saprotrof på bakken, med fruktlegemer enkeltvis eller i små, løse grupper fra sensommer til høst, hovedsakelig fra september til november. I Europa foretrekker den næringsfattig, ugjødslet, kortvokst grasmark, mosegrodd beitemark, gamle enger, plener, veikanter, kystnære sanddynedaler og åpne skogkanter, oftest på sand- eller leirholdig jord, mens den unngår sterkt gjødslet mark og tung leirjord; i Nord-Amerika og Asia finnes den oftere i løvstrø i skog.",
+      "uses": "Ikke matsopp og uten kulinarisk verdi på grunn av den beskjedne størrelsen.",
+      "confusion": "Flere gule kølleformede sopper deler lignende grasmarkshabitater og krever mikroskopering for sikker bestemmelse. Clavulinopsis laeticolor overlapper sterkt i størrelse og farge, men har glatte, bredt ellipsoide sporer uten pigger. Clavulinopsis luteoalba er vanligvis mer aprikos- til lakseoransje, ofte med blekere spiss, har glatte sporer og blir grønn med KOH. Clavulinopsis fusiformis danner større, spindelformede køller i tette, sammentrengte knipper og har glatte sporer. Clavulinopsis corniculata er tydelig korallaktig grenet og har også glatte sporer.",
+      "notes": "Arten er følsom for eutrofiering, nitrogentilførsel og jordforsuring og fungerer som indikator på næringsfattige vokssoppenger i tilbakegang, selv om den fortsatt er vidt utbredt i store deler av Europa. En tidligere ukjent aminosyre, D,L-2-amino-3(cis),5-heksadiensyre, er blitt isolert fra fruktlegemene. Elektronmikroskopi viser at de grove sporepiggene dannes fra et annet vegglag enn vortene hos overfladisk lignende Ramariopsis-arter."
+    },
+    "pl": {
+      "description": "Niewielki, smukły, nierozgałęziony, żółty grzyb maczugowaty, rosnący pojedynczo lub w małych grupkach na ziemi na nienawożonych murawach i w widnych lasach. Szeroko rozpowszechniony w Europie, notowany również w Azji (w tym w Indiach, Japonii i Chinach), a także w Stanach Zjednoczonych i Brazylii.",
+      "cap": "Kapelusz nie występuje. Owocnik ma postać wzniesionej, smukłej, cylindrycznej do wąsko maczugowatej pałeczki o wysokości 3–7 cm i szerokości 0,2–0,7 cm, czasem lekko wygiętej, skręconej lub spłaszczonej, rzadko rozwidlonej na szczycie. Wierzchołek jest zaokrąglony, tępy lub lekko zaostrzony, z wiekiem niekiedy brązowiejący. Powierzchnia jest gładka, matowa, miejscami delikatnie podłużnie bruzdowana, zabarwiona kanarkowożółto lub cytrynowożółto po intensywnie złocistożółto lub ciepło pomarańczowożółto.",
+      "hymenium": "Gładkie, pokrywa niemal całą zewnętrzną powierzchnię owocnika z wyjątkiem krótkiej płonnej strefy nasadowej; brak blaszek, porów i kolców. Pod wpływem chlorku żelaza(III) (FeCl₃) hymenium przebarwia się na ciemnooliwkowobrązowo, natomiast z wodorotlenkiem potasu (KOH) powierzchnia nie daje reakcji. Wydłużone, maczugowate podstawki mają wymiary 39–47 × 6–7,5 µm, u podstawy posiadają sprzążki i są zazwyczaj czterozarodnikowe, choć regularnie występują także podstawki dwuzarodnikowe.",
+      "stipe": "Wyraźnie wyodrębniony trzon nie występuje. Maczugowaty owocnik wyrasta bezpośrednio z ziemi, osiąga 3–7 cm wysokości i 0,2–0,7 cm grubości, często zwężając się lekko ku krótkiej, niewyraźnej płonnej części nasadowej, która u samej podstawy bywa jaśniejsza lub biaława.",
+      "flesh": "Białawy do bladożółtego, zazwyczaj jaśniejszy od zewnętrznej powierzchni, o zwartej, woskowatej do lekko włóknistej konsystencji, która z wiekiem może stawać się nieco wodnista. Nie ma wyraźnego zapachu, w smaku jest łagodny lub lekko gorzkawy.",
+      "sporePrint": "Biały do bardzo bladożółtawego. Bazydiospory są bezbarwne, niemal kuliste do szeroko elipsoidalnych, o wymiarach 5–7,5 × 4,2–6 µm (średnio około 5,9 × 5,0 µm, przy czym owocniki o podstawkach dwuzarodnikowych wytwarzają zarodniki średnio o około 1 µm dłuższe), często zawierają wyraźną kroplę tłuszczu i mają dobrze widoczny wyrostek wnęki o długości 1,5–2,5 µm. Charakterystycznie pokryte są grubymi, rzadkimi, tępymi kolcami długości 0,75–1,5 µm.",
+      "habitat": "Grzyb saprotroficzny rosnący na ziemi, owocnikujący pojedynczo lub w małych, luźnych grupkach od późnego lata do jesieni, głównie od września do listopada. W Europie preferuje ubogie w składniki odżywcze, nienawożone niskie murawy, omszone pastwiska, stare łąki, trawniki, przydroża, nadmorskie doliny wydmowe oraz widne skraje lasów, najczęściej na glebach piaszczystych lub gliniastych, unikając podłoży silnie nawożonych i ciężkich gleb ilastych; w Ameryce Północnej i Azji częściej spotykany jest w leśnej ściółce liściastej.",
+      "uses": "Niejadalny i pozbawiony wartości kulinarnej ze względu na niewielkie rozmiary.",
+      "confusion": "Kilka innych żółtych grzybów maczugowatych występuje w podobnych siedliskach trawiastych i wymaga badania mikroskopowego do pewnego oznaczenia. Clavulinopsis laeticolor ściśle pokrywa się pod względem wielkości i barwy, lecz ma gładkie, szeroko elipsoidalne zarodniki pozbawione kolców. Clavulinopsis luteoalba ma zazwyczaj barwę bardziej morelowopomarańczową do łososiowopomarańczowej, często z jaśniejszym wierzchołkiem, gładkie zarodniki i pod wpływem KOH barwi się na zielono. Clavulinopsis fusiformis tworzy większe, wrzecionowate owocniki w gęstych, ciasno zbitych wiązkach i ma gładkie zarodniki. Clavulinopsis corniculata jest wyraźnie krzaczkowato rozgałęziona i również wytwarza gładkie zarodniki.",
+      "notes": "Wrażliwy na eutrofizację, depozycję azotu i zakwaszanie gleby, stanowi gatunek wskaźnikowy zanikających, ubogich w składniki odżywcze łąk wodnichowych, mimo że w znacznej części Europy pozostaje szeroko rozpowszechniony. Z jego owocników wyizolowano wcześniej nieznany aminokwas — kwas D,L-2-amino-3(cis),5-heksadienowy. Badania w mikroskopii elektronowej wykazują, że jego grube kolce na zarodnikach powstają z innej warstwy ściany komórkowej niż brodawki u powierzchownie podobnych gatunków z rodzaju Ramariopsis."
+    },
+    "pt": {
+      "description": "Um pequeno cogumelo claviforme amarelo, esguio e não ramificado, que cresce isolado ou em pequenos grupos no solo, em pastagens seminaturais e bosques abertos. Amplamente distribuído pela Europa, foi também registado na Ásia — incluindo Índia, Japão e China —, bem como nos Estados Unidos e no Brasil.",
+      "cap": "Não apresenta chapéu. O corpo frutífero é uma haste ereta e delgada, cilíndrica a estreitamente claviforme, com 3–7 cm de altura e 0,2–0,7 cm de largura, por vezes ligeiramente curvada, torcida ou achatada e raramente bifurcada na ponta. O ápice é arredondado, obtuso ou ligeiramente pontiagudo, escurecendo por vezes para tons acastanhados com a idade. A superfície é lisa, baça e ocasionalmente com ligeiros sulcos longitudinais, de cor amarelo-canário ou amarelo-limão a amarelo-dourado vivo ou amarelo-alaranjado quente.",
+      "hymenium": "Liso, revestindo quase toda a superfície externa do corpo frutífero exceto a curta zona basal estéril; não há lâminas, poros nem espinhos. O himénio torna-se castanho-oliva escuro com cloreto de ferro(III) (FeCl₃), enquanto a superfície não apresenta reação com hidróxido de potássio (KOH). Os basídios, alongados e claviformes, medem 39–47 × 6–7,5 µm, têm ansas na base e são geralmente tetraspóricos, embora ocorram regularmente também basídios bispóricos.",
+      "stipe": "Não existe um estipe claramente diferenciado. O corpo frutífero ergue-se diretamente do solo, com 3–7 cm de altura e 0,2–0,7 cm de espessura, estreitando frequentemente ligeiramente para uma curta zona basal estéril e pouco distinta, em regra mais pálida ou esbranquiçada junto à base.",
+      "flesh": "Esbranquiçada a amarelo-pálida, geralmente mais clara do que a superfície externa, de consistência compacta, cerosa a ligeiramente fibrosa, podendo tornar-se um pouco aquosa com a idade. Não tem odor característico e o sabor é suave ou ligeiramente amargo.",
+      "sporePrint": "Branca a amarelada muito pálida. Os basidiósporos são incolores, subglobosos a largamente elipsoidais, com 5–7,5 × 4,2–6 µm (em média cerca de 5,9 × 5,0 µm, produzindo os corpos frutíferos bispóricos esporos cerca de 1 µm mais compridos em média), contendo frequentemente uma gota lipídica proeminente e apresentando um apículo bem visível de 1,5–2,5 µm de comprimento. São caracteristicamente ornamentados com espinhos grossos, esparsos e obtusos de 0,75–1,5 µm de comprimento.",
+      "habitat": "Saprotrófico no solo, frutificando isoladamente ou em pequenos grupos dispersos do final do verão ao outono, sobretudo de setembro a novembro. Na Europa prefere pastagens de erva rasa pobres em nutrientes e não fertilizadas, pastos musgosos, prados antigos, relvados, bermas de estradas, depressões dunares costeiras e orlas de bosques abertos, sobretudo em solos arenosos ou francos, evitando terrenos muito adubados ou argilosos pesados; na América do Norte e na Ásia encontra-se com mais frequência na manta morta florestal.",
+      "uses": "Não comestível e sem interesse culinário devido ao seu pequeno porte.",
+      "confusion": "Vários cogumelos claviformes amarelos partilham habitats de prado semelhantes e exigem microscopia para uma identificação segura. Clavulinopsis laeticolor sobrepõe-se estreitamente em tamanho e cor, mas apresenta esporos lisos e largamente elipsoidais, sem espinhos. Clavulinopsis luteoalba é tipicamente mais alaranjado-damasco a salmão-alaranjado, muitas vezes com a ponta mais pálida, tem esporos lisos e fica verde com KOH. Clavulinopsis fusiformis forma clavas maiores e fusiformes em tufos densos e compactos, possuindo esporos lisos. Clavulinopsis corniculata é claramente ramificada, com aspeto coraliforme, e produz igualmente esporos lisos.",
+      "notes": "Sensível à eutrofização, à deposição de azoto e à acidificação do solo, serve como indicador de prados pobres em nutrientes em declínio ricos em cogumelos de prado. Foi isolado dos seus corpos frutíferos um aminoácido anteriormente desconhecido, o ácido D,L-2-amino-3(cis),5-hexadienoico. A microscopia eletrónica mostra que os espinhos grossos dos seus esporos se originam numa camada da parede diferente da das verrugas de espécies superficialmente semelhantes do género Ramariopsis."
+    },
+    "ro": {
+      "description": "O ciupercă mică, zveltă, galbenă și neramificată, în formă de măciucă, care crește solitar sau în grupuri mici pe sol, în pajiști seminaturale și păduri luminoase. Larg răspândită în Europa, a fost semnalată și în Asia, inclusiv în India, Japonia și China, precum și în Statele Unite și Brazilia.",
+      "cap": "Nu are pălărie. Corpul de fructificație este o formațiune erectă, subțire, cilindrică până la îngust claviformă, înaltă de 3–7 cm și lată de 0,2–0,7 cm, uneori ușor curbată, răsucită sau aplatizată și rar bifurcată la vârf. Vârful este rotunjit, bont sau ușor ascuțit, închizându-se uneori spre bruniu cu vârsta. Suprafața este netedă, mată și uneori slab brăzdată longitudinal, de culoare galben-canar sau galben-lămâie până la galben-auriu intens ori galben-portocaliu cald.",
+      "hymenium": "Neted, acoperind aproape întreaga suprafață exterioară a corpului de fructificație, cu excepția scurtei zone bazale sterile; nu există lamele, pori sau aculi. Himeniul devine brun-oliv închis în contact cu clorura ferică (FeCl₃), în timp ce suprafața nu reacționează cu hidroxidul de potasiu (KOH). Bazidiile alungite, claviforme, măsoară 39–47 × 6–7,5 µm, prezintă fibule la bază și sunt de obicei tetrasporice, deși apar frecvent și bazidii bisporice.",
+      "stipe": "Nu are un picior clar diferențiat. Măciuca se ridică direct din sol, având 3–7 cm înălțime și 0,2–0,7 cm grosime, îngustându-se adesea ușor spre o scurtă zonă bazală sterilă, neclar delimitată, de obicei mai palidă sau albicioasă chiar la bază.",
+      "flesh": "Albicioasă până la galben-pal, de obicei mai deschisă decât suprafața exterioară, cu textură compactă, ceroasă până la ușor fibroasă, care poate deveni ușor apoasă la maturitate. Nu are miros distinct și are gust blând sau ușor amărui.",
+      "sporePrint": "Albă până la gălbui foarte pal. Bazidiosporii sunt incolori, subglobuloși până la larg elipsoidali, de 5–7,5 × 4,2–6 µm (în medie aproximativ 5,9 × 5,0 µm, corpurile de fructificație bisporice producând spori în medie cu circa 1 µm mai lungi), adesea cu o picătură uleioasă proeminentă și un apicul bine vizibil, lung de 1,5–2,5 µm. Sunt ornamentați caracteristic cu spini groși, rari și bonți, lungi de 0,75–1,5 µm.",
+      "habitat": "Saprotrof pe sol, fructificând solitar sau în grupuri mici și laxe de la sfârșitul verii până toamna, în principal din septembrie până în noiembrie. În Europa preferă pajiștile cu iarbă scurtă sărace în nutrienți și nefertilizate, pășunile cu mușchi, fânețele vechi, peluzele, marginile de drumuri, depresiunile dintre dunele litorale și lizierele pădurilor deschise, mai ales pe soluri nisipoase sau lutoase, evitând terenurile intens fertilizate sau argiloase grele; în America de Nord și Asia se întâlnește mai des în litiera de frunze din păduri.",
+      "uses": "Necomestibilă și lipsită de valoare culinară din cauza dimensiunilor reduse.",
+      "confusion": "Mai multe ciuperci galbene claviforme ocupă habitate de pajiște similare și necesită examen microscopic pentru o identificare sigură. Clavulinopsis laeticolor se suprapune strâns ca mărime și culoare, dar are spori netezi, larg elipsoidali, lipsiți de spini. Clavulinopsis luteoalba are de regulă nuanțe mai apropiate de portocaliu-caisă până la portocaliu-somon, adesea cu vârful mai palid, are spori netezi și devine verde cu KOH. Clavulinopsis fusiformis formează măciuci mai mari, fusiforme, în tufe dense și strânse, și are spori netezi. Clavulinopsis corniculata este clar ramificată, cu aspect coraliform, și produce de asemenea spori netezi.",
+      "notes": "Sensibilă la eutrofizare, depunerea de azot și acidifierea solului, servește drept specie indicatoare pentru pajiștile sărace în nutrienți aflate în declin, bogate în ciuperci de pajiște. Din corpurile sale de fructificație a fost izolat un aminoacid necunoscut anterior, acidul D,L-2-amino-3(cis),5-hexadienoic. Microscopia electronică arată că spinii groși ai sporilor săi provin dintr-un alt strat al peretelui decât verucile speciilor superficial asemănătoare din genul Ramariopsis."
+    },
+    "ru": {
+      "description": "Небольшой тонкий неветвящийся желтый булавовидный гриб, растущий одиночно или небольшими группами на почве на неудобренных лугах и в светлых лесах. Широко распространен в Европе, также отмечен в Азии, включая Индию, Японию и Китай, а кроме того в США и Бразилии.",
+      "cap": "Шляпка отсутствует. Плодовое тело представляет собой прямостоячий тонкий цилиндрический или узкобулавовидный вырост высотой 3–7 см и шириной 0,2–0,7 см, иногда слегка изогнутый, скрученный или уплощенный и изредка раздвоенный на вершине. Верхушка закругленная, тупая или слегка заостренная, с возрастом иногда буреющая. Поверхность гладкая, матовая, местами со слабыми продольными бороздками, окрашена от канареечно-желтого или лимонно-желтого до насыщенного золотисто-желтого или теплого оранжево-желтого цвета.",
+      "hymenium": "Гладкий, покрывающий почти всю наружную поверхность плодового тела, за исключением короткой стерильной базальной зоны; пластинки, поры и шипики отсутствуют. Под действием хлорида железа(III) (FeCl₃) гимений темнеет до темно-оливково-бурого цвета, тогда как с гидроксидом калия (KOH) поверхность не реагирует. Удлиненные булавовидные базидии имеют размер 39–47 × 6–7,5 мкм, снабжены пряжками у основания и обычно четырехспоровые, хотя регулярно встречаются и двуспоровые базидии.",
+      "stipe": "Четко отграниченной ножки нет. Плодовое тело поднимается непосредственно из почвы, достигая 3–7 см в высоту и 0,2–0,7 см в толщину, и нередко слегка сужается к короткой нечетко выраженной стерильной базальной зоне, обычно более светлой или беловатой у самого основания.",
+      "flesh": "От беловатой до бледно-желтой, обычно светлее наружной поверхности, плотная, восковатая или слегка волокнистая, с возрастом может становиться немного водянистой. Выраженного запаха не имеет, на вкус мягкая или слегка горьковатая.",
+      "sporePrint": "Белый или очень бледно-желтоватый. Базидиоспоры бесцветные, почти шаровидные или широкоэллипсоидные, 5–7,5 × 4,2–6 мкм (в среднем около 5,9 × 5,0 мкм, при этом у двуспоровых плодовых тел споры в среднем примерно на 1 мкм длиннее), часто с крупной масляной каплей и заметным апикулюсом длиной 1,5–2,5 мкм. Характерный признак — орнаментация из грубых редких тупых шипов длиной 0,75–1,5 мкм.",
+      "habitat": "Сапротрофный почвенный гриб, плодоносящий одиночно или небольшими рыхлыми группами с конца лета до осени, преимущественно с сентября по ноябрь. В Европе предпочитает бедные питательными веществами неудобренные низкотравные луга, замшелые пастбища, старые сенокосы, газоны, обочины дорог, междюнные понижения побережий и светлые лесные опушки, главным образом на песчаных или суглинистых почвах, избегая сильно удобренных и тяжелых глинистых участков; в Северной Америке и Азии чаще встречается в лесной листовой подстилке.",
+      "uses": "Несъедобный гриб, не представляющий кулинарной ценности из-за малых размеров.",
+      "confusion": "Несколько желтых булавовидных грибов занимают сходные луговые местообитания и для надежного определения требуют микроскопирования. Clavulinopsis laeticolor очень близок по размеру и окраске, но имеет гладкие широкоэллипсоидные споры без шипов. Clavulinopsis luteoalba обычно окрашен в более абрикосово-оранжевые или лососево-оранжевые тона, часто с более светлой верхушкой, имеет гладкие споры и зеленеет от KOH. Clavulinopsis fusiformis образует более крупные веретеновидные плодовые тела в плотных тесных пучках и обладает гладкими спорами. Clavulinopsis corniculata отчетливо ветвится в виде коралла и также формирует гладкие споры.",
+      "notes": "Чувствительный к эвтрофикации, поступлению азота и закислению почв, вид служит индикатором сокращающихся бедных питательными веществами лугов с гигроцибе. Из его плодовых тел выделена ранее неизвестная аминокислота — D,L-2-амино-3(цис),5-гексадиеновая кислота. Электронная микроскопия показывает, что грубые шипы на его спорах формируются из иного слоя оболочки, чем бородавки у внешне сходных видов рода Ramariopsis."
+    },
+    "sk": {
+      "description": "Malá, štíhla, nerozkonárená žltá kyjakovitá huba rastúca jednotlivo alebo v malých skupinkách na pôde na nehnojených lúkach a v svetlých lesoch. Je široko rozšírená v Európe a bola zaznamenaná aj v Ázii vrátane Indie, Japonska a Číny, ako aj v Spojených štátoch a Brazílii.",
+      "cap": "Klobúk chýba. Plodnica má tvar vzpriameného, štíhleho, valcovitého až úzko kyjakovitého výrastku vysokého 3–7 cm a širokého 0,2–0,7 cm, občas mierne prehnutého, stočeného alebo splošteného a zriedkavo na vrchole vidlicovito rozoklaného. Vrchol je zaoblený, tupý alebo mierne zahrotený a vekom niekedy hnedne. Povrch je hladký, matný, miestami jemne pozdĺžne ryhovaný, sfarbený kanárikovožlto alebo citrónovožlto až sýto zlatožlto či teplo oranžovožlto.",
+      "hymenium": "Hladké, pokrýva takmer celý vonkajší povrch plodnice okrem krátkej sterilnej bazálnej časti; lupene, póry ani ostne sa nevytvárajú. S chloridom železitým (FeCl₃) sa hyménium sfarbuje tmavo olivovohnedo, zatiaľ čo s hydroxidom draselným (KOH) povrch nereaguje. Predĺžené kyjakovité bazídiá merajú 39–47 × 6–7,5 µm, na báze majú pracky a bývajú zvyčajne štvorvýtrusné, hoci pravidelne sa vyskytujú aj dvojvýtrusné.",
+      "stipe": "Zreteľne oddelený hlúbik chýba. Kyjakovitá plodnica vyrastá priamo z pôdy, dorastá do výšky 3–7 cm a hrúbky 0,2–0,7 cm a smerom nadol sa často mierne zužuje do krátkej, nevýraznej sterilnej bazálnej časti, ktorá je na samotnej báze zvyčajne bledšia alebo belavá.",
+      "flesh": "Belavá až bledožltá, zvyčajne svetlejšia než vonkajší povrch, s pevnou, voskovitou až mierne vláknitou konzistenciou, ktorá vekom môže byť trochu vodnatá. Nemá výraznú vôňu a chuť je mierna alebo slabo horkastá.",
+      "sporePrint": "Biely až veľmi slabo žltkastý. Bazídiospóry sú bezfarebné, takmer guľovité až široko elipsoidné, s rozmermi 5–7,5 × 4,2–6 µm (v priemere približne 5,9 × 5,0 µm, pričom plodnice s dvojvýtrusnými bazídiami tvoria výtrusy v priemere zhruba o 1 µm dlhšie), často obsahujú výraznú olejovú kvapku a majú nápadný apikulus dlhý 1,5–2,5 µm. Charakteristicky sú pokryté hrubými, riedkymi, tupými ostňami dlhými 0,75–1,5 µm.",
+      "habitat": "Saprotrofná huba rastúca na pôde, ktorá plodí jednotlivo alebo v malých riedkych skupinkách od konca leta do jesene, predovšetkým od septembra do novembra. V Európe uprednostňuje živinami chudobné, nehnojené nízkosteblové trávne porasty, machnaté pasienky, staré lúky, trávniky, okraje ciest, pobrežné dunové údolia a svetlé okraje lesov, prevažne na piesočnatých alebo hlinitých pôdach, pričom sa vyhýba silne hnojeným stanovištiam a ťažkým ílovitým pôdam; v Severnej Amerike a Ázii sa častejšie nachádza v lesnej opadanke.",
+      "uses": "Nejedlá a pre svoje malé rozmery bez kuchynského významu.",
+      "confusion": "Viaceré žlté kyjakovité huby obývajú podobné trávnaté stanovištia a na spoľahlivé určenie vyžadujú mikroskopické vyšetrenie. Clavulinopsis laeticolor sa výrazne prekrýva veľkosťou aj sfarbením, ale má hladké, široko elipsoidné výtrusy bez ostňov. Clavulinopsis luteoalba býva spravidla marhuľovooranžová až lososovooranžová, často s bledším vrcholom, má hladké výtrusy a s KOH sa sfarbuje nazeleno. Clavulinopsis fusiformis tvorí väčšie vretenovité plodnice v hustých, tesne natlačených trsoch a má hladké výtrusy. Clavulinopsis corniculata je zreteľne koralovito rozkonárená a taktiež vytvára hladké výtrusy.",
+      "notes": "Je citlivá na eutrofizáciu, ukladanie dusíka a okysľovanie pôdy, preto slúži ako indikátor ubúdajúcich živinami chudobných lúčnych biotopov, hoci v značnej časti Európy zostáva široko rozšírená. Z jej plodníc bola izolovaná dovtedy neznáma aminokyselina, kyselina D,L-2-amino-3(cis),5-hexadiénová. Elektrónová mikroskopia ukazuje, že jej hrubé výtrusné ostne vyrastajú z inej vrstvy steny než bradavky povrchovo podobných druhov rodu Ramariopsis."
+    },
+    "sl": {
+      "description": "Majhna, vitka, nerazvejana rumena kijasta gliva, ki raste posamično ali v majhnih skupinah na tleh negnojenih travnikov in svetlih gozdov. Široko je razširjena po Evropi, zabeležena pa je tudi v Aziji, vključno z Indijo, Japonsko in Kitajsko, ter v Združenih državah Amerike in Braziliji.",
+      "cap": "Klobuka nima. Trosnjak je pokončna, vitka, valjasta do ozko kijasta palčka, visoka 3–7 cm in široka 0,2–0,7 cm, občasno rahlo ukrivljena, zavita ali sploščena ter redko na vrhu viličasto razcepljena. Vrh je zaobljen, top ali rahlo koničast in v starosti včasih rjavkasto potemni. Površina je gladka, matirana in občasno rahlo vzdolžno žlebasta, kanarčkovo rumena ali limonasto rumena do globoko zlatorumena ali toplo oranžnorumena.",
+      "hymenium": "Gladka, prekriva skoraj vso zunanjo površino trosnjaka razen kratkega sterilnega spodnjega dela; lističev, cevk ali iglic nima. Himenij se z železovim(III) kloridom (FeCl₃) obarva temno olivnorjavo, površina pa s kalijevim hidroksidom (KOH) ne reagira. Podolgovati, kijasti bazidiji merijo 39–47 × 6–7,5 µm, imajo pri dnu zaponke in so navadno štiritrosni, čeprav se redno pojavljajo tudi dvotrosni bazidiji.",
+      "stipe": "Jasno ločenega beta nima. Kijasti trosnjak izrašča neposredno iz tal, visok je 3–7 cm in debel 0,2–0,7 cm, pogosto pa se rahlo zoži proti kratkemu, nejasnemu sterilnemu spodnjemu delu, ki je pri samem dnu običajno bledejši ali belkast.",
+      "flesh": "Belkasto do bledo rumeno, običajno svetlejše od zunanje površine, čvrste, voskaste do rahlo vlaknate strukture, ki v starosti lahko postane nekoliko vodena. Nima izrazitega vonja, okus pa je mil ali rahlo grenak.",
+      "sporePrint": "Bel do zelo bledo rumenkast. Bazidiospore so brezbarvne, skoraj okrogle do široko elipsoidne, 5–7,5 × 4,2–6 µm (v povprečju približno 5,9 × 5,0 µm, pri čemer dvotrosni trosnjaki tvorijo spore v povprečju približno 1 µm daljše), pogosto z izrazito oljno kapljico in opaznim apikulusom, dolgim 1,5–2,5 µm. Značilno so okrašene z grobimi, redkimi, topimi bodicami, dolgimi 0,75–1,5 µm.",
+      "habitat": "Saprotrofna na tleh, raste posamično ali v majhnih ohlapnih skupinah od poznega poletja do jeseni, predvsem od septembra do novembra. V Evropi ima rada s hranili revne, negnojene nizkotravne travnike, mahovnate pašnike, stare travnike, trate, obcestne robove, obalne sipinske doline in svetle gozdne robove, večinoma na peščenih ali ilovnatih tleh, ter se izogiba močno gnojenim ali težkim glinastim tlom; v Severni Ameriki in Aziji jo pogosteje najdemo v gozdnem listnem opadu.",
+      "uses": "Neužitna in zaradi svoje majhnosti brez kulinarične vrednosti.",
+      "confusion": "Več rumenih kijastih gliv uspeva na podobnih travniških rastiščih in za zanesljivo določitev zahteva mikroskopiranje. Clavulinopsis laeticolor se po velikosti in barvi močno prekriva, vendar ima gladke, široko elipsoidne spore brez bodic. Clavulinopsis luteoalba je običajno bolj marelično oranžna do lososovo oranžna, pogosto s svetlejšim vrhom, ima gladke spore in se s KOH obarva zeleno. Clavulinopsis fusiformis tvori večje, vretenaste trosnjake v gostih, tesno stisnjenih šopih in ima gladke spore. Clavulinopsis corniculata je jasno koralasto razvejana in prav tako tvori gladke spore.",
+      "notes": "Občutljiva je na evtrofikacijo, odlaganje dušika in zakisljevanje tal, zato služi kot pokazatelj izginjajočih, s hranili revnih travnikov z vlažnicami. Iz njenih trosnjakov so izolirali prej neznano aminokislino, D,L-2-amino-3(cis),5-heksadienojsko kislino. Elektronska mikroskopija kaže, da njene grobe trosne bodice nastajajo iz druge plasti stene kot bradavice pri navidezno podobnih vrstah rodu Ramariopsis."
+    },
+    "sr": {
+      "description": "Мала, витка, неразграната жута батичаста гљива која расте појединачно или у малим групама на тлу на неђубреним травњацима и у светлим шумама. Широко је распрострањена широм Европе, а забележена је и у Азији, укључујући Индију, Јапан и Кину, као и у Сједињеним Америчким Државама и Бразилу.",
+      "cap": "Шешира нема. Плодно тело је усправан, витак, ваљкаст до уско батичаст штапић, висок 3–7 cm и широк 0,2–0,7 cm, понекад благо савијен, увијен или спљоштен, а ретко на врху рачваст. Врх је заобљен, туп или благо зашиљен и у старости понекад смећкасто потамни. Површина је глатка, мат и понекад благо уздужно избраздана, канаринац-жуте или лимунастожуте до дубоке златножуте или топле наранџастожуте боје.",
+      "hymenium": "Глатко, прекрива готово целу спољашњу површину плодног тела осим кратке стерилне базалне зоне; нема листића, пора ни бодљи. Хименијум са гвожђе(III)-хлоридом (FeCl₃) постаје тамно маслинастосмеђ, док површина не реагује са калијум-хидроксидом (KOH). Издужене, батичасте базидије мере 39–47 × 6–7,5 µm, имају копче при основи и обично су четвороспорне, мада се редовно јављају и двоспорне базидије.",
+      "stipe": "Јасно одвојене дршке нема. Плодно тело израста директно из земљишта, високо је 3–7 cm и дебело 0,2–0,7 cm, често се благо сужава према краткој, нејасној стерилној базалној зони која је при самој основи обично блеђа или беличаста.",
+      "flesh": "Беличасто до бледожуто, обично светлије од спољашње површине, збијене, воштане до благо влакнасте текстуре која у старости може постати помало воденаста. Нема изражен мирис, а укус је благ или благо горак.",
+      "sporePrint": "Бео до веома бледожућкаст. Базидиоспоре су безбојне, готово лоптасте до широко елипсоидне, 5–7,5 × 4,2–6 µm (у просеку око 5,9 × 5,0 µm, при чему двоспорна плодна тела стварају споре у просеку око 1 µm дуже), често са истакнутом уљном капљицом и уочљивим апикулусом дужине 1,5–2,5 µm. Карактеристично су украшене грубим, ретким, тупим бодљама дужине 0,75–1,5 µm.",
+      "habitat": "Сапротрофна на тлу, плодоноси појединачно или у малим растреситим групама од касног лета до јесени, првенствено од септембра до новембра. У Европи преферира хранљивим материјама сиромашне, неђубрене краткотравне травњаке, маховинасте пашњаке, старе ливаде, травњаке, ивице путева, обалне долине дина и отворене рубове шума, углавном на песковитим или иловастим земљиштима, избегавајући јако ђубрена или тешка глиновита тла; у Северној Америци и Азији чешће се налази у шумској стељи.",
+      "uses": "Нејестива и без кулинарске вредности због своје мале величине.",
+      "confusion": "Неколико жутих батичастих гљива дели слична травњачка станишта и захтева микроскопирање за поуздану детерминацију. Clavulinopsis laeticolor се у великој мери преклапа величином и бојом, али има глатке, широко елипсоидне споре без бодљи. Clavulinopsis luteoalba је обично више кајсијасто наранџаста до лососасто наранџаста, често са светлијим врхом, има глатке споре и са KOH позелени. Clavulinopsis fusiformis формира већа, вретенаста плодна тела у густим, збијеним бусенима и има глатке споре. Clavulinopsis corniculata је јасно кораласто разграната и такође ствара глатке споре.",
+      "notes": "Осетљива на еутрофикацију, таложење азота и закисељавање земљишта, служи као показатељ угрожених, хранљивим материјама сиромашних травњака са влажницама. Из њених плодних тела изолована је претходно непозната аминокиселина, D,L-2-амино-3(cis),5-хексадиенска киселина. Електронска микроскопија показује да њене грубе бодље на спорама потичу из другог слоја зида него брадавице наизглед сличних врста рода Ramariopsis."
+    },
+    "sv": {
+      "description": "En liten, smal, ogrenad gul klubbsvamp som växer enstaka eller i små grupper på marken i ogödslade gräsmarker och öppna skogar. Den har en vid utbredning i Europa och har även påträffats i Asien, bland annat i Indien, Japan och Kina, samt i USA och Brasilien.",
+      "cap": "Hatt saknas. Fruktkroppen är en upprätt, smal, cylindrisk till smalt klubbformad spira, 3–7 cm hög och 0,2–0,7 cm bred, ibland svagt böjd, vriden eller tillplattad och sällan kluven i spetsen. Toppen är rundad, trubbig eller svagt spetsig och mörknar ibland mot brunt med åldern. Ytan är slät, matt och ibland svagt längsfårad, kanariegul eller citrongul till djupt guldgul eller varmt orangegul.",
+      "hymenium": "Slätt och täcker nästan hela fruktkroppens utsida utom den korta sterila basdelen; skivor, porer och taggar saknas. Hymeniet färgas mörkt olivbrunt med järn(III)klorid (FeCl₃), medan ytan inte reagerar med kaliumhydroxid (KOH). De långsträckta, klubbformade basidierna mäter 39–47 × 6–7,5 µm, har söljor vid basen och är vanligen fyrsporiga, men tvåsporiga basidier förekommer också regelbundet.",
+      "stipe": "Någon tydligt avgränsad fot finns inte. Klubban skjuter direkt upp ur marken, 3–7 cm hög och 0,2–0,7 cm tjock, och smalnar ofta svagt mot en kort, otydlig, steril basdel som vanligen är blekare eller vitaktig allra längst ned.",
+      "flesh": "Vitaktigt till blekgult, vanligen ljusare än utsidan, med en fast, vaxartad till svagt trådig konsistens som kan bli något vattnig med åldern. Det saknar tydlig lukt och har mild eller svagt bitter smak.",
+      "sporePrint": "Vitt till mycket blekt gulaktigt. Basidiesporerna är färglösa, nästan klotrunda till brett ellipsoida, 5–7,5 × 4,2–6 µm (i genomsnitt cirka 5,9 × 5,0 µm, där tvåsporiga fruktkroppar ger sporer som i snitt är omkring 1 µm längre), ofta med en tydlig oljedroppe och en framträdande apikulus på 1,5–2,5 µm. De är karakteristiskt ornamenterade med grova, glesa, trubbiga taggar på 0,75–1,5 µm.",
+      "habitat": "Saprotrof på marken, växande enstaka eller i små glesa grupper från sensommaren till hösten, främst från september till november. I Europa föredrar den näringsfattiga, ogödslade kortvuxna gräsmarker, mossiga betesmarker, gamla ängar, gräsmattor, vägkanter, kustnära dynsänkor och öppna skogsbryn, mestadels på sandiga eller lerblandade jordar, och undviker kraftigt gödslad eller tung lerjord; i Nordamerika och Asien påträffas den oftare i skogens lövförna.",
+      "uses": "Oätlig och utan matvärde på grund av sin ringa storlek.",
+      "confusion": "Flera gula klubbsvampar delar liknande gräsmarksmiljöer och kräver mikroskopering för säker bestämning. Clavulinopsis laeticolor överlappar starkt i storlek och färg men har släta, brett ellipsoida sporer utan taggar. Clavulinopsis luteoalba är vanligen mer aprikosorange till laxorange, ofta med blekare spets, har släta sporer och färgas grön med KOH. Clavulinopsis fusiformis bildar större, spolformade klubbor i täta, sammanträngda knippen och har släta sporer. Clavulinopsis corniculata är tydligt grenad på ett koralliknande sätt och bildar också släta sporer.",
+      "notes": "Den är känslig för övergödning, kvävenedfall och markförsurning och fungerar som indikatorart för tillbakagående, näringsfattiga ängssvampmarker. En tidigare okänd aminosyra, D,L-2-amino-3(cis),5-hexadiensyra, har isolerats ur fruktkropparna. Elektronmikroskopi visar att de grova sportaggarna utgår från ett annat väggskikt än vårtorna hos ytligt liknande Ramariopsis-arter."
+    },
+    "tr": {
+      "description": "Islah edilmemiş çayırlarda ve açık ormanlık alanlarda toprakta tek tek ya da küçük gruplar hâlinde büyüyen, küçük, ince, dalsız ve sarı renkli bir topuz mantarıdır. Avrupa genelinde yaygın olarak bulunur; Hindistan, Japonya ve Çin dâhil olmak üzere Asya'da, ayrıca Amerika Birleşik Devletleri ve Brezilya'da da kaydedilmiştir.",
+      "cap": "Şapkası yoktur. Meyve gövdesi 3–7 cm boyunda ve 0,2–0,7 cm genişliğinde, dik, ince, silindirik ile dar topuz biçimli bir uzantı şeklindedir; zaman zaman hafifçe kıvrılmış, bükülmüş veya yassılaşmış olabilir, ucunda nadiren çatallanır. Tepe kısmı yuvarlak, küt ya da hafifçe sivridir ve yaşlandıkça bazen kahverengimsi bir tona koyulaşır. Yüzeyi düz, mat ve yer yer boylamasına hafif olukludur; kanarya sarısı veya limon sarısından koyu altın sarısına ya da sıcak turuncu-sarıya kadar değişen tonlardadır.",
+      "hymenium": "Düzdür ve kısa steril taban bölgesi dışında meyve gövdesinin neredeyse tüm dış yüzeyini kaplar; lameller, gözenekler veya dikenler bulunmaz. Himenyum demir(III) klorür (FeCl₃) ile koyu zeytin-kahverengiye dönerken, yüzey potasyum hidroksit (KOH) ile tepkime vermez. Uzamış, topuz biçimli bazidiyumlar 39–47 × 6–7,5 µm ölçülerindedir, tabanlarında kanca bağlantıları taşır ve genellikle dört sporludur; ancak iki sporlu bazidiyumlar da düzenli olarak görülür.",
+      "stipe": "Belirgin biçimde ayrılmış bir sapı yoktur. Topuz doğrudan topraktan yükselir, 3–7 cm boyunda ve 0,2–0,7 cm kalınlığındadır; çoğunlukla en dip kısımda daha soluk veya beyazımsı olan kısa, belirsiz ve steril bir taban bölgesine doğru hafifçe incelir.",
+      "flesh": "Beyazımsı ile soluk sarı arası renktedir, genellikle dış yüzeyden daha açıktır; sıkı, mumsu ile hafif lifli arası bir dokudadır ve yaşlandıkça bir miktar sulanabilir. Belirgin bir kokusu yoktur, tadı yumuşak veya hafif acımsıdır.",
+      "sporePrint": "Beyaz ile çok soluk sarımsı arasıdır. Bazidiyosporlar renksiz, küremsiye yakın ile geniş elipsoidal arası, 5–7,5 × 4,2–6 µm boyutlarındadır (ortalama yaklaşık 5,9 × 5,0 µm; iki sporlu meyve gövdeleri ortalama yaklaşık 1 µm daha uzun sporlar üretir), çoğunlukla belirgin bir yağ damlacığı içerir ve 1,5–2,5 µm uzunluğunda göze çarpan bir apikulus taşır. Karakteristik olarak 0,75–1,5 µm uzunluğunda kaba, seyrek ve küt dikenlerle bezelidir.",
+      "habitat": "Toprakta yaşayan saprotrof bir türdür; yaz sonundan sonbahara kadar, başlıca eylül ile kasım ayları arasında tek tek veya küçük gevşek gruplar hâlinde meyve gövdesi oluşturur. Avrupa'da besince fakir, gübrelenmemiş kısa otlu çayırları, yosunlu meraları, eski otlakları, çimenlikleri, yol kenarlarını, kıyı kumul çukurlarını ve açık orman kenarlarını tercih eder; çoğunlukla kumlu veya tınlı topraklarda yetişir, yoğun gübrelenmiş veya ağır killi topraklardan kaçınır. Kuzey Amerika ve Asya'da ise daha çok orman yaprak döküntüsü içinde görülür.",
+      "uses": "Küçük boyutu nedeniyle yenmez ve mutfak değeri yoktur.",
+      "confusion": "Benzer çayır yaşam alanlarını paylaşan birkaç sarı topuz mantarı vardır ve kesin teşhis için mikroskop incelemesi gerekir. Clavulinopsis laeticolor boyut ve renk bakımından yakından örtüşür, ancak dikenleri olmayan düz, geniş elipsoidal sporlara sahiptir. Clavulinopsis luteoalba genellikle daha kayısı-turuncu ile somon-turuncu tonlardadır, çoğu kez ucu daha soluktur, düz sporludur ve KOH ile yeşile döner. Clavulinopsis fusiformis sıkı ve yoğun demetler hâlinde daha büyük, iğ biçimli topuzlar oluşturur ve düz sporlara sahiptir. Clavulinopsis corniculata mercan benzeri biçimde belirgin olarak dallanır ve yine düz sporlar üretir.",
+      "notes": "Ötrofikasyona, azot birikimine ve toprak asitleşmesine duyarlı olduğundan, azalan besince fakir mumsu şapkalı çayırların göstergesi olarak değerlendirilir. Meyve gövdelerinden daha önce bilinmeyen bir amino asit olan D,L-2-amino-3(cis),5-hekzadienoik asit izole edilmiştir. Elektron mikroskopisi, kaba spor dikenlerinin yüzeysel olarak benzer Ramariopsis türlerindeki siğillerden farklı bir hücre duvarı katmanından kaynaklandığını göstermektedir."
+    },
+    "uk": {
+      "description": "Невеликий тонкий нерозгалужений жовтий булавоподібний гриб, що росте поодиноко або невеликими групами на ґрунті на неудобрених луках і у світлих лісах. Широко поширений у Європі, також зафіксований в Азії, зокрема в Індії, Японії та Китаї, а також у США й Бразилії.",
+      "cap": "Шапинка відсутня. Плодове тіло має вигляд прямостоячого тонкого циліндричного або вузькобулавоподібного виросту заввишки 3–7 см і завширшки 0,2–0,7 см, подекуди злегка зігнутого, скрученого або сплющеного й зрідка роздвоєного на верхівці. Верхівка заокруглена, тупа або злегка загострена, з віком іноді темніє до коричнюватої. Поверхня гладенька, матова, місцями зі слабкими поздовжніми борозенками, забарвлена від канарково-жовтого чи лимонно-жовтого до насиченого золотисто-жовтого або теплого оранжево-жовтого кольору.",
+      "hymenium": "Гладенький, вкриває майже всю зовнішню поверхню плодового тіла, крім короткої стерильної базальної зони; пластинки, пори та шипи відсутні. Під дією хлориду заліза(III) (FeCl₃) гіменій набуває темно-оливково-коричневого кольору, тоді як із гідроксидом калію (KOH) поверхня не реагує. Видовжені булавоподібні базидії мають розмір 39–47 × 6–7,5 мкм, несуть пряжки біля основи і зазвичай чотириспорові, хоча регулярно трапляються й двоспорові базидії.",
+      "stipe": "Чітко відокремленої ніжки немає. Плодове тіло підіймається безпосередньо з ґрунту, сягаючи 3–7 см заввишки та 0,2–0,7 см завтовшки, і часто злегка звужується до короткої нечіткої стерильної базальної зони, зазвичай світлішої або білуватої при самій основі.",
+      "flesh": "Від білуватого до блідо-жовтого, зазвичай світліший за зовнішню поверхню, щільний, воскоподібний або злегка волокнистий, із віком може ставати дещо водянистим. Виразного запаху не має, на смак м'який або злегка гіркуватий.",
+      "sporePrint": "Білий до дуже блідо-жовтуватого. Базидіоспори безбарвні, майже кулясті або широко-еліпсоїдні, 5–7,5 × 4,2–6 мкм (у середньому близько 5,9 × 5,0 мкм; двоспорові плодові тіла утворюють спори в середньому приблизно на 1 мкм довші), часто містять помітну олійну краплю та добре виражений апікулюс завдовжки 1,5–2,5 мкм. Характерною ознакою є орнаментація з грубих рідких тупих шипів завдовжки 0,75–1,5 мкм.",
+      "habitat": "Сапротрофний ґрунтовий гриб, що плодоносить поодиноко або невеликими нещільними групами з кінця літа до осені, переважно з вересня по листопад. У Європі надає перевагу бідним на поживні речовини неудобреним низькотравним лукам, моховитим пасовищам, старим сіножатям, газонам, узбіччям доріг, прибережним міждюнним пониженням і світлим лісовим узліссям, переважно на піщаних або суглинкових ґрунтах, уникаючи сильно удобрених і важких глинистих ділянок; у Північній Америці та Азії частіше трапляється в лісовій листовій підстилці.",
+      "uses": "Неїстівний і не має кулінарної цінності через малі розміри.",
+      "confusion": "Кілька жовтих булавоподібних грибів займають подібні лучні місцезростання й потребують мікроскопічного дослідження для точного визначення. Clavulinopsis laeticolor дуже близький за розмірами та забарвленням, але має гладенькі широко-еліпсоїдні спори без шипів. Clavulinopsis luteoalba зазвичай має більш абрикосово-оранжеві або лососево-оранжеві відтінки, часто зі світлішою верхівкою, утворює гладенькі спори й зеленіє від KOH. Clavulinopsis fusiformis формує більші веретеноподібні плодові тіла у щільних тісних пучках і має гладенькі спори. Clavulinopsis corniculata виразно розгалужена у вигляді корала й також утворює гладенькі спори.",
+      "notes": "Чутливий до евтрофікації, надходження азоту та підкислення ґрунтів, вид слугує індикатором бідних на поживні речовини луків із гігроцибе, що скорочуються. Із його плодових тіл виділено раніше невідому амінокислоту — D,L-2-аміно-3(цис),5-гексадієнову кислоту. Електронна мікроскопія показує, що грубі шипи його спор утворюються з іншого шару клітинної стінки, ніж бородавки зовні подібних видів роду Ramariopsis."
+    },
+    "zh": {
+      "description": "一種小型、細長、不分枝的黃色棒狀真菌，單生或小群生於未改良草地與開闊林地的地面上。廣泛分布於歐洲各地，在亞洲（包括印度、日本與中國）以及美國和巴西亦有記錄。",
+      "cap": "沒有菌蓋。子實體呈直立、細長的圓柱形至狹棒狀，高3–7 cm、寬0.2–0.7 cm，偶爾略微彎曲、扭轉或扁平，極少在頂端分叉。頂端圓鈍或略尖，老化時有時會轉為褐色而變暗。表面平滑、無光澤，偶有細微縱溝，呈金絲雀黃、檸檬黃至深金黃或暖橙黃色。",
+      "hymenium": "平滑，幾乎覆蓋整個子實體的外表面，僅基部短小的不育區除外；沒有菌褶、菌管孔或齒狀突起。子實層遇氯化鐵(III)（FeCl₃）變為深橄欖褐色，而表面對氫氧化鉀（KOH）無反應。細長棒狀的擔子大小為39–47 × 6–7.5 µm，基部具鎖狀聯合，通常具四個孢子，但也常出現雙孢子擔子。",
+      "stipe": "沒有明顯分化的菌柄。棒狀子實體直接從土壤中長出，高3–7 cm、粗0.2–0.7 cm，常朝向短小且界線不明顯的不育基部略微變細，最基部通常顏色較淡或呈淡白色。",
+      "flesh": "菌肉呈淡白色至淡黃色，通常比外表面顏色更淺，質地緻密、蠟質至略帶纖維質，老化時可能變得略為水漬狀。無明顯氣味，味道溫和或略苦。",
+      "sporePrint": "白色至極淡黃色。擔孢子無色，近球形至寬橢圓形，大小5–7.5 × 4.2–6 µm（平均約5.9 × 5.0 µm，雙孢子子實體所產孢子平均約長1 µm），常含一個明顯油滴，並具長1.5–2.5 µm的顯著小尖突。其特徵為表面飾有粗壯、稀疏且鈍頭的棘刺，長0.75–1.5 µm。",
+      "habitat": "地上腐生，於夏末至秋季（主要為9月至11月）單生或成疏鬆小群出菇。在歐洲偏好貧營養、未施肥的短草草地、長滿苔蘚的牧場、老草甸、草坪、路緣、沿海沙丘谷地與開闊林緣，多生長於砂質土或壤土，避開重度施肥或黏重的黏土；在北美洲與亞洲則更常見於林地落葉層中。",
+      "uses": "因體型細小而無食用價值，不可食。",
+      "confusion": "多種黃色棒狀真菌棲息於相似的草地環境，需藉顯微鏡檢查方能準確鑑定。Clavulinopsis laeticolor在大小與顏色上高度重疊，但其孢子平滑、呈寬橢圓形且無棘刺。Clavulinopsis luteoalba通常更偏向杏橙色至鮭橙色，頂端常較淡，孢子平滑，且遇KOH會變綠。Clavulinopsis fusiformis形成較大、呈紡錘形的棒狀子實體，密集成束生長，且孢子平滑。Clavulinopsis corniculata明顯呈珊瑚狀分枝，同樣產生平滑的孢子。",
+      "notes": "對優養化、氮沉降與土壤酸化極為敏感，雖然在歐洲大部分地區仍廣泛分布，但被視為日益減少的貧營養草地的指標物種。已從其子實體中分離出一種先前未知的胺基酸D,L-2-amino-3(cis),5-hexadienoic acid。電子顯微鏡顯示，其粗壯的孢子棘刺源自與外表相似的Ramariopsis屬物種之瘤突不同的細胞壁層。"
+    },
+    "zh-hans": {
+      "description": "一种小型、细长、不分枝的黄色棒状真菌，单生或小群生于未改良草地和开阔林地的地面上。广泛分布于欧洲各地，在亚洲（包括印度、日本和中国）以及美国和巴西也有记录。",
+      "cap": "没有菌盖。子实体呈直立、细长的圆柱形至狭棒状，高3–7 cm、宽0.2–0.7 cm，偶尔略微弯曲、扭转或扁平，极少在顶端分叉。顶端圆钝或略尖，老化时有时会转为褐色而变暗。表面平滑、无光泽，偶有细微纵沟，呈金丝雀黄、柠檬黄至深金黄或暖橙黄色。",
+      "hymenium": "平滑，几乎覆盖整个子实体的外表面，仅基部短小的不育区除外；没有菌褶、菌管孔或齿状突起。子实层遇氯化铁(III)（FeCl₃）变为深橄榄褐色，而表面对氢氧化钾（KOH）无反应。细长棒状的担子大小为39–47 × 6–7.5 µm，基部具锁状联合，通常具四个孢子，但也常出现双孢子担子。",
+      "stipe": "没有明显分化的菌柄。棒状子实体直接从土壤中长出，高3–7 cm、粗0.2–0.7 cm，常朝向短小且界线不明显的不育基部略微变细，最基部通常颜色较浅或呈淡白色。",
+      "flesh": "菌肉呈淡白色至淡黄色，通常比外表面颜色更浅，质地致密、蜡质至略带纤维质，老化时可能变得略为水渍状。无明显气味，味道温和或略苦。",
+      "sporePrint": "白色至极淡黄色。担孢子无色，近球形至宽椭圆形，大小5–7.5 × 4.2–6 µm（平均约5.9 × 5.0 µm，双孢子子实体所产孢子平均约长1 µm），常含一个明显油滴，并具长1.5–2.5 µm的显著小尖突。其特征为表面饰有粗壮、稀疏且钝头的棘刺，长0.75–1.5 µm。",
+      "habitat": "地上腐生，于夏末至秋季（主要为9月至11月）单生或成疏松小群出菇。在欧洲偏好贫营养、未施肥的短草草地、长满苔藓的牧场、老草甸、草坪、路缘、沿海沙丘谷地和开阔林缘，多生长于砂质土或壤土，避开重度施肥或黏重的黏土；在北美洲和亚洲则更常见于林地落叶层中。",
+      "uses": "因体型细小而无食用价值，不可食。",
+      "confusion": "多种黄色棒状真菌栖息于相似的草地环境，需借显微镜检查才能准确鉴定。Clavulinopsis laeticolor在大小和颜色上高度重叠，但其孢子平滑、呈宽椭圆形且无棘刺。Clavulinopsis luteoalba通常更偏向杏橙色至鲑橙色，顶端常较浅，孢子平滑，且遇KOH会变绿。Clavulinopsis fusiformis形成较大、呈纺锤形的棒状子实体，密集成束生长，且孢子平滑。Clavulinopsis corniculata明显呈珊瑚状分枝，同样产生平滑的孢子。",
+      "notes": "对富营养化、氮沉降和土壤酸化极为敏感，虽然在欧洲大部分地区仍广泛分布，但被视为日益减少的贫营养草地的指示物种。已从其子实体中分离出一种先前未知的氨基酸D,L-2-amino-3(cis),5-hexadienoic acid。电子显微镜显示，其粗壮的孢子棘刺源自与外表相似的Ramariopsis属物种之瘤突不同的细胞壁层。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Clavaria helvola",
+      "author": "Pers.",
+      "year": 1797,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Ramariopsis helvola",
+      "author": "(Pers.) R.H. Petersen",
+      "year": 1978,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Donkella helvola",
+      "author": "(Pers.) Malysheva & Zmitr.",
+      "year": 2006,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Clavaria teres",
+      "author": "Baumg.",
+      "year": 1790,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria angustata",
+      "author": "Pers.",
+      "year": 1797,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria silvestris",
+      "author": "Pers.",
+      "year": 1797,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria flammans",
+      "author": "Berk.",
+      "year": 1874,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria dissipabilis",
+      "author": "Britzelm.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria echinospora",
+      "author": "Boud. & Pat.",
+      "year": 1888,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Clavaria geoglossoides",
+      "author": "Boud. & Pat.",
+      "year": 1892,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false
 }
 ];
