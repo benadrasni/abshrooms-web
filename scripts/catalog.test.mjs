@@ -89,7 +89,7 @@ test('every menu language has interface strings', () => {
   }
 });
 
-test('Simplified Chinese is an interface language and the catalog stays English', () => {
+test('Simplified Chinese has its own interface strings and species text', () => {
   const simplifiedAt = LANGS.findIndex((language) => language.code === 'zh_CN');
   const traditionalAt = LANGS.findIndex((language) => language.code === 'zh');
   const simplified = LANGS[simplifiedAt];
@@ -104,11 +104,12 @@ test('Simplified Chinese is an interface language and the catalog stays English'
   assert.equal(COPY.zh_CN.app, '那朵蘑菇是什么？');
   assert.equal(COPY.zh.app, '那朵蘑菇是什麼？');
   const bolete = CATALOG.find((species) => species.name === 'Boletus edulis');
-  assert.equal(bolete.text.zh_CN, undefined);
+  assert.match(bolete.text.zh_CN.description, /大型外生菌根菌/);
   assert.equal(parse('/zh_CN/mushroom/Boletus_edulis/').lang, 'zh_CN');
   assert.equal(parse('/zh/mushroom/Boletus_edulis/').lang, 'zh');
   const page = viewModel({ lang: 'zh_CN', view: 'mushroom', key: 'Boletus edulis' });
-  assert.match(page.html, /A large ectomycorrhizal mushroom/);
+  assert.equal(page.html.includes('A large ectomycorrhizal mushroom'), false);
+  assert.match(page.html, /大型外生菌根菌/);
   assert.match(page.title, /那朵蘑菇是什么？/);
   const traditionalPage = viewModel({ lang: 'zh', view: 'mushroom', key: 'Boletus edulis' });
   assert.equal(traditionalPage.html.includes('A large ectomycorrhizal mushroom'), false);
