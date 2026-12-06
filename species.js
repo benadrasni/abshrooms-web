@@ -310681,5 +310681,1942 @@ export const CATALOG = [
   "reserved": false,
   "id": 310,
   "citation": "Syn. meth. fung. (Göttingen) 1: 143 (1801)"
+},
+{
+  "name": "Bovista plumbea",
+  "author": "Pers.",
+  "family": "Lycoperdaceae",
+  "genus": "Bovista",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Lycoperdaceae",
+    "Bovista"
+  ],
+  "summary": [
+    "Agaricales",
+    "Lycoperdaceae",
+    "Bovista"
+  ],
+  "edibility": "edible",
+  "hymenium": "gleba",
+  "where": [
+    "ground",
+    "grass"
+  ],
+  "color": [
+    "white",
+    "dark"
+  ],
+  "capFrom": 1.5,
+  "capTo": 3.5,
+  "stipeHeightFrom": null,
+  "stipeHeightTo": null,
+  "stipeThickFrom": null,
+  "stipeThickTo": null,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "prášivka šedivá",
+    "da": "blygrå bovist",
+    "de": "Bleigrauer Bovist",
+    "en": "grey puffball",
+    "es": "bejín plomizo",
+    "et": "tinahall maamuna",
+    "fi": "pikkumaamuna",
+    "fr": "boviste couleur de plomb",
+    "he": "כדורנית מאפירה",
+    "hu": "szürke pöfeteg",
+    "ja": "シバフダンゴタケ",
+    "ko": "찹쌀떡버섯",
+    "lt": "švininė vilktabokė",
+    "lv": "svinpelēkais pūpēdītis",
+    "nl": "loodgrijze bovist",
+    "no": "liten eggrøyksopp",
+    "pl": "kurzawka ołowiana",
+    "ro": "zburătoare cenușie",
+    "ru": "порховка свинцово-серая",
+    "sk": "fúkavec sivý",
+    "sl": "sivokožni kadilček",
+    "sv": "blygrå äggsvamp",
+    "uk": "порхавка свинцево-сіра",
+    "zh": "铅色灰球菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Bleigrauer Zwergbovist"
+    ],
+    "en": [
+      "lead-grey puffball",
+      "tumbling puffball",
+      "tumbleball",
+      "paltry puffball",
+      "rolling puffball"
+    ],
+    "es": [
+      "bejín de color plomo",
+      "cuesco de lobo"
+    ],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "boviste plombée"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "szürke sötétedőpöfeteg"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [
+      "bășică cenușie",
+      "pârhaiță"
+    ],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "liten äggsvamp"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "細小馬勃"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=209632",
+        "detail": "209632"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2535193",
+        "detail": "2535193"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/MRYC"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Bovista_plumbea"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q948856"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Bovista_plumbea"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/bovista-plumbea.php"
+      },
+      {
+        "group": "text",
+        "name": "MycoWeb",
+        "href": "https://www.mykoweb.com/CAF/species/Bovista_plumbea.html"
+      },
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Bovista&espece=plumbea"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Bovista_plumbea",
+        "detail": "fr"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Loodgrijze_bovist",
+        "detail": "nl"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Kurzawka_o%C5%82owiana",
+        "detail": "pl"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_p%C3%B6feteg",
+        "detail": "hu"
+      }
+    ],
+    "cs": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "de": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "es": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://es.wikipedia.org/wiki/Bovista_plumbea",
+        "detail": "es"
+      }
+    ],
+    "et": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Tinahall_maamuna",
+        "detail": "et"
+      }
+    ],
+    "fi": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Pikkumaamuna",
+        "detail": "fi"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Bovista&espece=plumbea"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Bovista_plumbea",
+        "detail": "fr"
+      }
+    ],
+    "he": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "hu": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Sz%C3%BCrke_p%C3%B6feteg",
+        "detail": "hu"
+      }
+    ],
+    "ja": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "ko": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "lt": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lt.wikipedia.org/wiki/%C5%A0vinin%C4%97_vilktabok%C4%97",
+        "detail": "lt"
+      }
+    ],
+    "lv": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "nl": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Loodgrijze_bovist",
+        "detail": "nl"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "pl": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Kurzawka_o%C5%82owiana",
+        "detail": "pl"
+      }
+    ],
+    "ro": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ro.wikipedia.org/wiki/Bovista_plumbea",
+        "detail": "ro"
+      }
+    ],
+    "ru": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "sl": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "sv": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Blygr%C3%A5_%C3%A4ggsvamp",
+        "detail": "sv"
+      }
+    ],
+    "uk": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      }
+    ],
+    "zh": [
+      {
+        "group": "name",
+        "name": "GBIF vernacular names",
+        "href": "https://api.gbif.org/v1/species/2535193/vernacularNames"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://zh.wikipedia.org/wiki/%E9%93%85%E8%89%B2%E7%81%B0%E7%90%83%E8%8F%8C",
+        "detail": "zh"
+      }
+    ]
+  },
+  "added": "2026-12-06",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_1.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/162836373"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_2.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/284090585"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_3.webp",
+      "author": "Katharine Khamhaengwong",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/325513835"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_4.webp",
+      "author": "empressmoth",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://www.inaturalist.org/observations/218394508"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_5.webp",
+      "author": "Ron Pastorino",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Bovista_plumbea_128403.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_1.webp",
+      "author": "szegedigombasz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/162836373"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_2.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/284090585"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_3.webp",
+      "author": "Katharine Khamhaengwong",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/325513835"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_4.webp",
+      "author": "empressmoth",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/218394508"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Agaricales/Lycoperdaceae/Bovista_plumbea/Bovista_plumbea_5.webp",
+      "author": "Ron Pastorino",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bovista_plumbea_128403.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر نافث صغير رمّي عديم الساق ينمو متفرقاً أو في مجموعات صغيرة في المروج المفتوحة والمراعي والمسطحات الخضراء والحدائق والمنخفضات الكثبانية. ينتشر بكثرة في المناطق المعتدلة من نصف الكرة الشمالي، بما في ذلك أوروبا وآسيا وأمريكا الشمالية، كما سُجّل بندرة في نصف الكرة الجنوبي.",
+      "cap": "لا توجد قلنسوة: يتكون الجسم الثمري بأكمله من كرة مستديرة إلى مضغوطة قليلاً، قطرها 1.5–3.5 سم وأحياناً حتى 5 سم. يكون في صغره مغطى بغلاف خارجي (exoperidium) أملس إلى وبري دقيق أبيض ناصع، يتحول مع التقدم في العمر إلى بيج أو بني باهت وقد يتشقق أحياناً إلى بقع صغيرة. عند النضج، وخاصة في الطقس الجاف، يتقشر هذا الغلاف الخارجي الهش أو ينسلخ على هيئة قشور تشبه قشر البيض، ليكشف عن الغلاف الداخلي (endoperidium) الأملس الورقي بلون رمادي رصاصي مطفأ إلى رمادي مزرق. ينفتح الغلاف الداخلي عند القمة بثقب صغير دائري تقريباً أو مشرشر (غالباً بعرض نحو 9 مم أو أكثر في العينات المسنّة) تخرج منه الأبواغ.",
+      "hymenium": "لا توجد خياشيم. تتكون الأبواغ داخلياً في النسيج البوغي (gleba) الذي يملأ الجسم الثمري كله من دون قاعدة عقيمة أو تحت-غليبا. يكون النسيج البوغي أبيض وصلباً في الصغر، ثم يتحول إلى أصفر باهت، فبني زيتوني، وأخيراً إلى كتلة بوغية جافة مسحوقية بنية داكنة عند النضج.",
+      "stipe": "لا توجد ساق ولا قاعدة عقيمة. تستقر الأجسام الثمرية الصغيرة مباشرة على الأرض، مثبتة بخصلة قاعدية صغيرة من خيوط غزل فطري أبيض؛ وعند النضج ينقطع هذا الارتباط فتتدحرج الكرة الجافة بحرية مع الريح.",
+      "flesh": "صلب وإسفنجي وأبيض ناصع في الصغر، ثم يصبح أطرى ويميل إلى الأصفر ثم البني الزيتوني، ويتحول في النهاية إلى كتلة جافة مسحوقية مع نضج الأبواغ. الرائحة والطعم غير مميزين.",
+      "sporePrint": "كتلة الأبواغ بنية إلى بنية زيتونية أو بنية داكنة. الأبواغ بيضوية إلى شبه كروية أو إهليلجية عريضة، بأبعاد 4.5–6.5 × 4–5.5 ميكرومتر، سميكة الجدار، ملساء إلى دقيقة الثآليل جداً، تحتوي على قطيرة زيتية مركزية وعنيق دائم مستدق بطول 7.5–11.5 ميكرومتر. خيوط الشعيرية (capillitium) منفصلة وليست متشابكة، بنية محمرة (مغرية في KOH)، سميكة الجدار، بعرض يصل إلى 25 ميكرومتر، خالية من المسام والحواجز، متفرعة ثنائياً ومستدقة إلى أطراف حادة.",
+      "habitat": "رمّي في البيئات المفتوحة العشبية وغالباً المضطربة: المراعي الدائمة، المروج الجافة إلى الرطبة، المسطحات العشبية القديمة، الحدائق، ملاعب الغولف، جوانب الطرق، منخفضات الكثبان والترب الرملية، عادةً متفرقاً أو في مجموعات صغيرة. يثمر من يونيو إلى أكتوبر في المناطق المعتدلة، وطوال موسم الفطر في المناخات الأكثر اعتدالاً.",
+      "uses": "صالح للأكل في صغره فقط، حصراً ما دام داخله صلباً تماماً وأبيض ناصعاً، غير أن صغر حجمه وطعمه الخفيف يقللان من قيمته الغذائية. وبمجرد أن يبدأ النسيج البوغي بالاصفرار أو الاغمقاق يصبح غير مستساغ وغير صالح للأكل.",
+      "confusion": "تشبهه العينات غير الناضجة من Bovista dermoxantha في الصغر، لكنها تنضج بغلاف داخلي بني فاتح أو مغري وتثبت بحبل غزل فطري مفرد بدلاً من خصلة. أما Bovista nigrescens فأكبر حجماً وتكتسب غلافاً داخلياً بنياً مسوداً إلى بني داكن وتفضل المروج الجبلية والغابات. وكذلك Bovista pila أكبر حجماً ولها حبل غزل فطري قاعدي وتطلق الأبواغ عبر شقوق أو تمزقات غير منتظمة بدلاً من ثقب قمي. أنواع Lycoperdon مثل Lycoperdon perlatum لها ثآليل أو أشواك على الغلاف الخارجي وقاعدة عقيمة. أما أنواع Scleroderma السامة مثل Scleroderma citrinum فلها قشرة سميكة أحادية الطبقة وداخل داكن مرخم بالرمادي إلى الأسود حتى في صغرها. وتكشف الأزرار المغلقة لأنواع Amanita القاتلة مثل Amanita phalloides عند شقها عمودياً عن ملامح قلنسوة وخياشيم، بينما يكون داخل الفطر النافث الحقيقي متجانساً وخالياً من البنية.",
+      "notes": "عند النضج ينفصل الجسم الثمري الجاف عن خصلته القاعدية من الغزل الفطري ويتدحرج عبر الأرض المفتوحة بفعل الريح، مطلقاً نفثات من الأبواغ عبر ثقبه القمي عند ارتطام قطرات المطر به أو تحريكه."
+    },
+    "bg": {
+      "description": "Малка, безпънчева сапротрофна пърхутка, която расте разпръснато или на малки групи по открити тревни площи, пасища, ливади, паркове и междудюнни понижения. Широко разпространена и честа е в умерените области на Северното полукълбо, включително Европа, Азия и Северна Америка, и се среща рядко и в Южното полукълбо.",
+      "cap": "Няма шапка: цялото плодно тяло е кълбовидно до леко сплеснато, широко 1,5–3,5 cm, понякога до 5 cm. Младо е покрито с гладка до фино мъхеста, чисто бяла външна обвивка (екзоперидий), която с възрастта става жълтеникаво-бежова до бледокафява и понякога се напуква на дребни полета. При узряване, особено в сухо време, този крехък външен слой се лющи или отлепва на люспи като яйчена черупка, разкривайки гладката, хартиена, матово оловносива до синкавосива вътрешна обвивка (ендоперидий). Вътрешната обвивка се отваря на върха с малък, приблизително кръгъл до назъбен отвор (при старите екземпляри често широк около 9 mm или повече), през който излизат спорите.",
+      "hymenium": "Няма ламели. Спорите се образуват вътре в глебата, която запълва цялото плодно тяло без стерилна основа и без субглеба. Млада глебата е бяла и плътна, след това става мръсножълтеникава, после маслиненокафява и накрая при узряване – суха, прахообразна тъмнокафява спорова маса.",
+      "stipe": "Няма пънче и няма стерилна основа. Младите плодни тела седят направо върху почвата, прикрепени с малко базално снопче от бели мицелни нишки; при узряване тази връзка се скъсва и изсъхналата топчица се търкаля свободно от вятъра.",
+      "flesh": "Плътно, гъбесто и чисто бяло в младост, постепенно омеква, пожълтява до маслиненокафяво и накрая се превръща в суха, прахообразна маса при узряване на спорите. Миризмата и вкусът не са характерни.",
+      "sporePrint": "Споровата маса е кафява до маслиненокафява или тъмнокафява. Спорите са яйцевидни до почти кълбовидни или широко елипсоидни, 4,5–6,5 × 4–5,5 µm, дебелостенни, гладки до много фино брадавичести, с централна мастна капка и трайно, стесняващо се дръжче с дължина 7,5–11,5 µm. Нишките на капилиция са отделни, а не преплетени, червеникавокафяви (охрени в KOH), дебелостенни, широки до 25 µm, без пори и прегради, дихотомно разклонени и заострени на върховете.",
+      "habitat": "Сапротрофна в открити, тревисти и често нарушени местообитания: постоянни пасища, сухи до влажни ливади, стари тревни площи, паркове, голф игрища, крайпътни банкети, междудюнни понижения и песъчливи почви, обикновено разпръснато или на малки групи. В умерените области плододава от юни до октомври, а в по-мек климат – през целия гъбен сезон.",
+      "uses": "Ядлива само в младост, строго докато вътрешността е напълно плътна и чисто бяла, но малките ѝ размери и мекият вкус ѝ придават ниска кулинарна стойност. Щом глебата започне да пожълтява или потъмнява, става неприятна и неядлива.",
+      "confusion": "Младите екземпляри на Bovista dermoxantha си приличат, но при узряване имат светлокафява до охренокафява вътрешна обвивка и са прикрепени с единична мицелна връв вместо със снопче. Bovista nigrescens е по-едра, развива чернокафява до тъмнокафява вътрешна обвивка и предпочита планински ливади и гори. Bovista pila също е по-едра, има базална мицелна връв и освобождава спорите през неправилни пукнатини вместо през върхов отвор. Видовете от род Lycoperdon, като Lycoperdon perlatum, имат брадавици или шипчета по външната обвивка и стерилна основа. Отровните видове от род Scleroderma, като Scleroderma citrinum, имат дебела еднослойна обвивка и тъмна, сиво-черно мраморирана вътрешност дори когато са малки. Неотворените плодни тела на смъртоносно отровните видове от род Amanita, като Amanita phalloides, при вертикален разрез разкриват очертанията на шапка и ламели, докато истинската пърхутка има еднородна вътрешност без структура.",
+      "notes": "При узряване изсъхналото плодно тяло се отделя от базалното си мицелно снопче и се търкаля по открития терен, носено от вятъра, като при удар от дъждовни капки или движение изпушва спори през върховия отвор."
+    },
+    "cs": {
+      "description": "Drobná saprotrofní břichatkovitá houba bez třeně, která roste roztroušeně nebo v malých skupinkách na otevřených travnatých plochách, pastvinách, trávnících, v parcích a na písečných dunách. Je rozšířená a hojná v mírném pásmu severní polokoule včetně Evropy, Asie a Severní Ameriky a roztroušeně je zaznamenána i na jižní polokouli.",
+      "cap": "Nemá klobouk: celá plodnice je kulovitá až mírně zploštělá, o průměru 1,5–3,5 cm, ojediněle až 5 cm. V mládí ji kryje hladká až jemně plstnatá, čistě bílá vnější okrovka (exoperidie), která stářím přechází do krémově žlutavé až světle okrové barvy a někdy políčkovitě praská. V dospělosti, zvláště za suchého počasí, se tato křehká vnější vrstva odlupuje ve skořápkovitých šupinách či plátech a odhaluje hladkou, papírovitou, matně olovnatě šedou až modrošedou vnitřní okrovku (endoperidii). Vnitřní okrovka se na vrcholu otevírá malým, přibližně okrouhlým až roztřepeným otvorem (u starých plodnic často kolem 9 mm i více širokým), jímž unikají výtrusy.",
+      "hymenium": "Nemá lupeny. Výtrusy vznikají uvnitř v glebě, která vyplňuje celou plodnici bez sterilní báze a bez subgleby. V mládí je gleba bílá a pevná, postupně přechází v špinavě nažloutlou, poté olivově hnědou a ve zralosti se mění v suchou, práškovitou tmavě hnědou masu výtrusů.",
+      "stipe": "Třeň ani sterilní báze chybějí. Mladé plodnice přisedají přímo k zemi a jsou přichyceny drobným chomáčkem bílých myceliových vláken na bázi; v dospělosti se toto spojení přetrhne a vyschlá kulička se volně kutálí ve větru.",
+      "flesh": "V mládí je dužnina pevná, pružná a čistě bílá, s dozráváním výtrusů měkne, žloutne až olivově hnědne a nakonec se mění v suchou práškovitou hmotu. Vůně a chuť nejsou výrazné.",
+      "sporePrint": "Výtrusný prach je hnědý až olivově hnědý či tmavě hnědý. Výtrusy jsou vejčité až téměř kulovité nebo široce elipsoidní, 4,5–6,5 × 4–5,5 µm, tlustostěnné, hladké až velmi jemně bradavčité, s centrální olejovou kapkou a vytrvalou zužující se stopkou dlouhou 7,5–11,5 µm. Vlákna kapilicia jsou oddělená, nepropletená, červenohnědá (v KOH okrová), tlustostěnná, až 25 µm široká, bez pórů a přehrádek, vidličnatě větvená a zužující se do ostrých špiček.",
+      "habitat": "Saprotrofní houba otevřených, travnatých a často narušených stanovišť: trvalých pastvin, suchých i vlhkých luk, starých trávníků, parků, golfových hřišť, okrajů cest, sníženin mezi dunami a písčitých půd, obvykle roztroušeně nebo v malých skupinkách. V mírném pásmu plodí od června do října, v mírnějším klimatu po celou houbařskou sezonu.",
+      "uses": "Jedlá je pouze v mládí, dokud je vnitřek zcela pevný a čistě bílý, avšak pro malé rozměry a nevýraznou chuť má jen malý kuchyňský význam. Jakmile gleba začne žloutnout nebo tmavnout, stává se nechutnou a nejedlou.",
+      "confusion": "Mladé plodnice druhu Bovista dermoxantha jsou v mládí podobné, ale v dospělosti mají světle hnědou až okrově hnědou vnitřní okrovku a k substrátu se přichycují jedním myceliovým provazcem místo chomáčku vláken. Prášivka černavá (Bovista nigrescens) je větší, získává černohnědou až tmavě hnědou vnitřní okrovku a dává přednost horským loukám a lesům. Bovista pila je rovněž větší, má bazální myceliový provazec a výtrusy uvolňuje nepravidelnými trhlinami místo vrcholového otvoru. Pýchavky rodu Lycoperdon, například pýchavka obecná (Lycoperdon perlatum), mají na vnější okrovce bradavky nebo ostny a sterilní bázi. Jedovaté pestřece rodu Scleroderma, například pestřec obecný (Scleroderma citrinum), mají silnou jednovrstevnou okrovku a tmavý, mramorovaný šedočerný vnitřek už u malých plodnic. Neotevřené plodnice smrtelně jedovatých muchomůrek, například muchomůrky zelené (Amanita phalloides), na svislém řezu odhalí obrys klobouku a lupenů, zatímco pravá břichatkovitá houba má vnitřek jednolitý a bez kresby.",
+      "notes": "Ve zralosti se vyschlá plodnice oddělí od bazálního chomáčku myceliových vláken a vítr ji kutálí po otevřeném terénu, přičemž při dopadu dešťových kapek nebo pohybu vyfukuje výtrusy vrcholovým otvorem."
+    },
+    "da": {
+      "description": "En lille, stokløs saprotrof støvbold, der vokser spredt eller i små grupper på åbne græsarealer, græsgange, plæner, i parker og klitlavninger. Den er vidt udbredt og almindelig i den nordlige halvkugles tempererede egne, herunder Europa, Asien og Nordamerika, og er også registreret spredt på den sydlige halvkugle.",
+      "cap": "Der er ingen hat: hele frugtlegemet er en kugleformet til let fladtrykt bold, 1,5–3,5 cm bred og lejlighedsvis op til 5 cm. Som ung er den dækket af en glat til fint filtet, rent hvid yderhud (exoperidium), der med alderen bliver gulbrunlig til blegt okker og undertiden sprækker i små felter. Ved modenhed, især i tørt vejr, skaller eller flager dette sprøde yderlag af i æggeskalslignende flager og blotlægger den glatte, papiragtige, mat blygrå til blågrå inderhud (endoperidium). Inderhuden åbner sig i toppen med en lille, nogenlunde rund til flosset pore (ofte omkring 9 mm eller mere bred hos gamle eksemplarer), hvorigennem sporerne slipper ud.",
+      "hymenium": "Der er ingen lameller. Sporerne udvikles indvendigt i glebaen, som udfylder hele frugtlegemet uden steril basis eller subgleba. Som ung er glebaen hvid og fast, bliver derefter snavset gullig, siden olivenbrun og til sidst en tør, støvet, mørkebrun sporemassen ved modenhed.",
+      "stipe": "Der er hverken stok eller steril basis. Unge frugtlegemer sidder direkte på jorden, forankret af en lille basal tot af hvide mycelietråde; ved modenhed knækker denne fæstning, så den tørrede kugle kan rulle frit med vinden.",
+      "flesh": "Fast, svampet og rent hvidt som ungt, senere blødere, gulligt til olivenbrunt og til sidst en tør, støvet masse efterhånden som sporerne modnes. Lugt og smag er ikke karakteristiske.",
+      "sporePrint": "Sporemassen er brun til olivenbrun eller mørkebrun. Sporerne er ægformede til næsten kuglerunde eller bredt ellipsoide, 4,5–6,5 × 4–5,5 µm, tykvæggede, glatte til meget fint vortede, med en central oliedråbe og en blivende, tilspidsende stilk på 7,5–11,5 µm. Kapillitietrådene er frie snarere end sammenvævede, rødbrune (okker i KOH), tykvæggede, op til 25 µm brede, uden porer eller skillevægge, gaffeldelte og tilspidsende til skarpe spidser.",
+      "habitat": "Saprotrof på åbne, græsklædte og ofte forstyrrede voksesteder: vedvarende græsgange, tørre til fugtige enge, gamle plæner, parker, golfbaner, vejkanter, klitlavninger og sandjord, oftest spredt eller i små grupper. Den sætter frugtlegemer fra juni til oktober i tempererede egne og gennem hele svampesæsonen i mildere klimaer.",
+      "uses": "Spiselig som ung, udelukkende mens det indre er helt fast og rent hvidt, men den lille størrelse og milde smag giver ringe kulinarisk værdi. Så snart glebaen begynder at gulne eller mørkne, bliver den uspiselig.",
+      "confusion": "Umodne eksemplarer af Bovista dermoxantha ligner som unge, men modner med en lysebrun eller okkerbrun inderhud og er forankret med en enkelt myceliestreng frem for en tot. Bovista nigrescens er større, får en sortbrun til mørkebrun inderhud og foretrækker bjergenge og skove. Bovista pila er også større, har en basal myceliestreng og frigiver sporer gennem uregelmæssige revner frem for en toppore. Lycoperdon-arter som Lycoperdon perlatum har vorter eller pigge på yderhuden og en steril basis. Giftige Scleroderma-arter som Scleroderma citrinum har en tyk, etlags hud og et mørkt, gråsort marmoreret indre selv som små. Uåbnede knopper af dødeligt giftige Amanita-arter som Amanita phalloides viser omridset af hat og lameller ved lodret gennemskæring, mens en ægte støvbold har et ensartet, strukturløst indre.",
+      "notes": "Ved modenhed løsner det udtørrede frugtlegeme sig fra sin basale mycelietot og ruller hen over åben jord med vinden, mens regndråber eller bevægelse puster sporer ud gennem topporen."
+    },
+    "de": {
+      "description": "Ein kleiner, stielloser saprotropher Bauchpilz, der verstreut oder in kleinen Gruppen auf offenem Grasland, Weiden, Rasenflächen, in Parks und Dünentälern wächst. Er ist in den gemäßigten Zonen der Nordhalbkugel einschließlich Europa, Asien und Nordamerika weit verbreitet und häufig und wird vereinzelt auch auf der Südhalbkugel nachgewiesen.",
+      "cap": "Es gibt keinen Hut: Der gesamte Fruchtkörper ist kugelig bis leicht zusammengedrückt, 1,5–3,5 cm breit und gelegentlich bis zu 5 cm groß. Jung ist er von einer glatten bis fein filzigen, rein weißen Außenhülle (Exoperidie) überzogen, die mit dem Alter blassocker bis hellbräunlich wird und teils felderig aufreißt. Bei Reife, besonders bei trockenem Wetter, blättert oder schält sich diese spröde Außenhülle eierschalenartig in Plättchen oder Lappen ab und gibt die glatte, papierartige, matt bleigraue bis blaugraue Innenhülle (Endoperidie) frei. Diese öffnet sich am Scheitel mit einer kleinen, rundlichen bis ausgefransten Pore (bei alten Fruchtkörpern oft etwa 9 mm oder mehr breit), durch die die Sporen entweichen.",
+      "hymenium": "Es gibt keine Lamellen. Die Sporen entstehen im Inneren in der Gleba, die den gesamten Fruchtkörper ohne sterile Basis oder Subgleba ausfüllt. Jung ist die Gleba weiß und fest, färbt sich dann schmutzig gelblich, später olivbraun und zerfällt bei Reife zu einer trockenen, pulverigen, dunkelbraunen Sporenmasse.",
+      "stipe": "Stiel und sterile Basis fehlen vollständig. Junge Fruchtkörper sitzen direkt auf dem Boden und sind an der Basis nur durch ein kleines Büschel weißer Myzelfäden verankert; bei Reife löst sich diese Verbindung, sodass die trockene Kugel frei vom Wind verrollt wird.",
+      "flesh": "Jung fest, elastisch und rein weiß, mit der Sporenreife weicher werdend, gelblich bis olivbraun und schließlich zu einer trockenen, pulverigen Masse zerfallend. Geruch und Geschmack sind unauffällig.",
+      "sporePrint": "Die Sporenmasse ist braun bis olivbraun oder dunkelbraun. Die Sporen sind eiförmig bis fast kugelig oder breit ellipsoid, 4,5–6,5 × 4–5,5 µm groß, dickwandig, glatt bis sehr fein warzig, mit einem zentralen Öltropfen und einem bleibenden, spitz zulaufenden Sterigmenrest von 7,5–11,5 µm Länge. Die Capillitiumfasern sind voneinander getrennt statt verflochten, rotbraun (ockerfarben in KOH), dickwandig, bis 25 µm breit, ohne Poren oder Septen, dichotom verzweigt und in scharfe Spitzen auslaufend.",
+      "habitat": "Saprotroph auf offenen, grasigen und oft gestörten Standorten: Dauerweiden, trockene bis feuchte Wiesen, alte Rasenflächen, Parks, Golfplätze, Wegränder, Dünentäler und sandige Böden, meist verstreut oder in kleinen Gruppen. In gemäßigten Regionen fruktifiziert er von Juni bis Oktober, in milderen Klimazonen während der gesamten Pilzsaison.",
+      "uses": "Nur jung essbar, solange das Innere vollständig fest und rein weiß ist, doch verleihen ihm seine geringe Größe und der milde Geschmack kaum kulinarischen Wert. Sobald die Gleba zu vergilben oder nachzudunkeln beginnt, wird er ungenießbar.",
+      "confusion": "Junge Fruchtkörper von Bovista dermoxantha ähneln ihm anfangs, reifen jedoch mit hellbrauner bis ockerbrauner Innenhülle und haften über einen einzelnen Myzelstrang statt eines Büschels am Boden. Der Schwärzende Bovist (Bovista nigrescens) ist größer, bildet eine schwarzbraune bis dunkelbraune Innenhülle und bevorzugt Bergwiesen sowie Wälder. Bovista pila ist ebenfalls größer, besitzt einen basalen Myzelstrang und entlässt die Sporen über unregelmäßige Risse statt einer Scheitelpore. Stäublinge wie der Flaschen-Stäubling (Lycoperdon perlatum) tragen Warzen oder Stacheln auf der Außenhülle und besitzen eine sterile Basis. Giftige Kartoffelboviste wie der Dickschalige Kartoffelbovist (Scleroderma citrinum) haben eine dicke, einschichtige Hülle und schon jung ein dunkles, grau-schwarz marmoriertes Inneres. Ungeöffnete Knollen tödlich giftiger Wulstlinge wie des Grünen Knollenblätterpilzes (Amanita phalloides) zeigen im Längsschnitt die Umrisse von Hut und Lamellen, während ein echter Bovist ein einheitliches, strukturloses Inneres besitzt.",
+      "notes": "Bei Reife löst sich der eingetrocknete Fruchtkörper von seinem basalen Myzelbüschel und rollt mit dem Wind über offenes Gelände, wobei Regentropfen oder Erschütterungen Sporenwolken durch die Scheitelpore ausstoßen."
+    },
+    "en": {
+      "description": "A small, stemless saprotrophic puffball that grows scattered or in small groups in open grasslands, pastures, lawns, parks, and dune slacks. It is widespread and common across temperate regions of the Northern Hemisphere, including Europe, Asia, and North America, and is also recorded sparsely in the Southern Hemisphere.",
+      "cap": "There is no cap: the entire fruit body is a globose to slightly compressed ball, 1.5–3.5 cm across and occasionally up to 5 cm. When young it is covered by a smooth to minutely felty, pure white outer skin (exoperidium) that ages buff to pale tan, sometimes cracking into small patches. At maturity, especially in dry weather, this brittle outer layer flakes or peels away in eggshell-like sheets, exposing the smooth, papery, matte lead-grey to bluish-grey inner skin (endoperidium). The inner skin opens at the apex by a small, roughly circular to ragged pore (often around 9 mm or more wide in old specimens) through which the spores escape.",
+      "hymenium": "There are no gills. The spores develop internally inside the gleba, which fills the whole fruit body with no sterile base or subgleba. White and firm when young, the gleba turns dingy yellowish, then olive-brown, and finally becomes a dry, powdery, dark brown spore mass at maturity.",
+      "stipe": "There is no stipe and no sterile base. Young fruit bodies sit directly on the ground, anchored by a small basal tuft of white mycelial threads; at maturity this attachment breaks, leaving the dried ball free to roll in the wind.",
+      "flesh": "Firm, spongy, and pure white when young, becoming softer, yellowish to olive-brown, and eventually a dry, powdery mass as the spores ripen. Odour and taste are not distinctive.",
+      "sporePrint": "The spore mass is brown to olive-brown or dark brown. Spores are ovoid to subglobose or broadly ellipsoidal, 4.5–6.5 × 4–5.5 µm, thick-walled, smooth to very finely warted, with a central oil droplet and a persistent, tapering pedicel 7.5–11.5 µm long. Capillitium threads are separate rather than interwoven, reddish-brown (ochre in KOH), thick-walled, up to 25 µm wide, without pores or septa, branching dichotomously and tapering to sharp tips.",
+      "habitat": "Saprotrophic in open, grassy, and often disturbed habitats: permanent pastures, dry to moist meadows, old lawns, parks, golf courses, roadside verges, dune slacks, and sandy soils, usually scattered or in small groups. It fruits from June to October across temperate regions, and throughout the mushroom season in milder climates.",
+      "uses": "Edible when young, strictly while the interior is completely firm and pure white, though its small size and mild flavour give it little culinary value. Once the gleba begins to yellow or darken, it becomes unpalatable and inedible.",
+      "confusion": "Immature Bovista dermoxantha is similar when young, but matures to a light brown or ochre-brown inner skin and is anchored by a single mycelial cord rather than a tuft. Bovista nigrescens is larger, develops a blackish-brown to dark brown inner skin, and favours montane meadows and woodlands. Bovista pila is also larger, has a basal mycelial cord, and releases spores through irregular cracks or tears rather than an apical pore. Lycoperdon species such as Lycoperdon perlatum have warts or spines on the outer skin and a sterile base. Toxic Scleroderma species such as Scleroderma citrinum have a thick, single-layered skin and a dark, marbled grey-to-black interior even when small. Unopened buttons of deadly Amanita species such as Amanita phalloides reveal the outline of a cap and gills when sliced vertically, whereas a true puffball has a uniform, featureless interior.",
+      "notes": "At maturity, the dried fruit body detaches from its basal mycelial tuft and tumbles across open ground in the wind, puffing spores through its apical pore when struck by raindrops or movement."
+    },
+    "es": {
+      "description": "Un pequeño bejín saprótrofo y sin pie que crece disperso o en pequeños grupos en pastizales abiertos, prados, céspedes, parques y depresiones dunares. Es amplio y común en las regiones templadas del hemisferio norte, incluidas Europa, Asia y América del Norte, y también se registra de forma escasa en el hemisferio sur.",
+      "cap": "No tiene sombrero: todo el cuerpo fructífero es una bola globosa a ligeramente comprimida, de 1,5–3,5 cm de diámetro y ocasionalmente hasta 5 cm. De joven está cubierto por una piel externa (exoperidio) lisa a diminutamente afieltrada y de color blanco puro, que con la edad pasa a beige o pardo claro y a veces se agrieta en pequeñas placas. Al madurar, sobre todo en tiempo seco, esta capa externa quebradiza se descama o desprende en láminas como cáscara de huevo, dejando al descubierto la piel interna (endoperidio) lisa, papirácea y de color gris plomo mate a gris azulado. Esta se abre en el ápice mediante un pequeño poro más o menos circular o rasgado (a menudo de unos 9 mm o más de ancho en ejemplares viejos) por el que escapan las esporas.",
+      "hymenium": "No tiene láminas. Las esporas se desarrollan internamente en la gleba, que llena todo el cuerpo fructífero sin base estéril ni subgleba. Blanca y firme de joven, la gleba se vuelve amarillenta sucia, luego pardo olivácea y finalmente una masa esporal seca, pulverulenta y pardo oscura al madurar.",
+      "stipe": "No tiene pie ni base estéril. Los cuerpos fructíferos jóvenes se asientan directamente sobre el suelo, sujetos por un pequeño mechón basal de filamentos miceliares blancos; al madurar esta unión se rompe y deja la esfera seca libre para rodar con el viento.",
+      "flesh": "Firme, esponjosa y blanco puro de joven, volviéndose más blanda, amarillenta a pardo olivácea y finalmente una masa seca y pulverulenta a medida que maduran las esporas. El olor y el sabor no son distintivos.",
+      "sporePrint": "La masa esporal es parda a pardo olivácea o pardo oscura. Las esporas son ovoides a subglobosas o anchamente elipsoidales, de 4,5–6,5 × 4–5,5 µm, de pared gruesa, lisas a muy finamente verrugosas, con una gota lipídica central y un pedicelo persistente y afinado de 7,5–11,5 µm de longitud. Los filamentos del capilicio son independientes y no entrelazados, pardo rojizos (ocre en KOH), de pared gruesa, de hasta 25 µm de ancho, sin poros ni septos, con ramificación dicotómica y extremos afilados.",
+      "habitat": "Saprótrofo en hábitats abiertos, herbosos y a menudo alterados: pastizales permanentes, prados secos a húmedos, céspedes viejos, parques, campos de golf, bordes de caminos, depresiones dunares y suelos arenosos, por lo general disperso o en pequeños grupos. Fructifica de junio a octubre en las regiones templadas, y durante toda la temporada de setas en climas más suaves.",
+      "uses": "Comestible de joven, estrictamente mientras el interior esté completamente firme y blanco puro, aunque su pequeño tamaño y sabor suave le dan escaso valor culinario. En cuanto la gleba empieza a amarillear u oscurecerse, resulta desagradable y no comestible.",
+      "confusion": "Los ejemplares inmaduros de Bovista dermoxantha se le parecen de jóvenes, pero maduran con un endoperidio pardo claro a pardo ocre y se sujetan mediante un único cordón miceliar en lugar de un mechón. Bovista nigrescens es mayor, desarrolla un endoperidio pardo negruzco a pardo oscuro y prefiere prados de montaña y bosques. Bovista pila también es más grande, posee un cordón miceliar basal y libera las esporas por grietas o desgarros irregulares en vez de por un poro apical. Las especies de Lycoperdon como Lycoperdon perlatum presentan verrugas o espinas en el exoperidio y una base estéril. Las especies tóxicas de Scleroderma como Scleroderma citrinum tienen una cubierta gruesa de una sola capa y un interior oscuro, jaspeado de gris a negro incluso cuando son pequeñas. Los botones cerrados de especies mortales de Amanita como Amanita phalloides muestran al cortarlos verticalmente el contorno de un sombrero y láminas, mientras que un verdadero bejín tiene un interior uniforme y sin estructura.",
+      "notes": "Al madurar, el cuerpo fructífero seco se desprende de su mechón miceliar basal y rueda por el terreno abierto impulsado por el viento, expulsando bocanadas de esporas por su poro apical al recibir gotas de lluvia o movimiento."
+    },
+    "et": {
+      "description": "Väike, jalata saprotroofne puguseen, mis kasvab hajusalt või väikeste rühmadena avatud rohumaadel, karjamaadel, muruplatsidel, parkides ja luidetevahelistes nõgudes. See on laialt levinud ja tavaline põhjapoolkera parasvöötmes, sealhulgas Euroopas, Aasias ja Põhja-Ameerikas, ning seda on hajusalt leitud ka lõunapoolkeralt.",
+      "cap": "Kübar puudub: kogu viljakeha on kerajas kuni kergelt lamendunud pall, läbimõõduga 1,5–3,5 cm, harva kuni 5 cm. Noorelt katab seda sile kuni peenviltjas puhasvalge väliskest (eksoperiid), mis vananedes muutub kollakasbeežiks kuni kahvatupruuniks ja praguneb vahel väikesteks laikudeks. Küpsedes, eriti kuiva ilmaga, koorub või pudeneb see habras väliskiht munakooretaoliste tükkidena, paljastades sileda, paberja, mati tinahalli kuni sinakashalli sisekesta (endoperiidi). Sisekesta tippu tekib väike, ligikaudu ümmargune kuni narmendav ava (vanadel viljakehadel sageli umbes 9 mm või laiem), mille kaudu eosed väljuvad.",
+      "hymenium": "Eoslehekesed puuduvad. Eosed arenevad viljakeha sees gleebas, mis täidab kogu viljakeha ilma steriilse aluse ja subgleebata. Noorelt on gleeba valge ja tihe, muutub siis määrdunudkollakaks, seejärel oliivpruuniks ja lõpuks küpsedes kuivaks, tolmjaks tumepruuniks eosmassiks.",
+      "stipe": "Jalg ja steriilne alus puuduvad. Noored viljakehad istuvad otse maapinnal, kinnitudes väikese valge seeneniidistiku tutiga; küpsedes see kinnitus katkeb ja kuivanud pall veereb vabalt tuules.",
+      "flesh": "Noorelt tihe, käsnjas ja puhasvalge, muutudes eoste valmimisel pehmemaks, kollakast oliivpruuniks ning lõpuks kuivaks tolmjaks massiks. Lõhn ja maitse ei ole eriomased.",
+      "sporePrint": "Eosmass on pruun kuni oliivpruun või tumepruun. Eosed on munajad kuni peaaegu kerajad või laielt ellipsoidsed, 4,5–6,5 × 4–5,5 µm, paksuseinalised, siledad kuni väga peenelt näsalised, keskse õlitilga ja püsiva, aheneva 7,5–11,5 µm pikkuse jalakesega. Kapilliitsiuminiidid on eraldiseisvad, mitte põimunud, punakaspruunid (KOH-s ookrivärvi), paksuseinalised, kuni 25 µm laiad, pooride ja vaheseinteta, dihhotoomselt harunevad ja teravate tippudega.",
+      "habitat": "Saprotroof avatud, rohustel ja sageli häiritud kasvukohtadel: püsikarjamaadel, kuivadel kuni niisketel niitudel, vanadel muruplatsidel, parkides, golfiväljakutel, teeservadel, luidetevahelistes nõgudes ja liivastel muldadel, enamasti hajusalt või väikeste rühmadena. Parasvöötmes viljub juunist oktoobrini, pehmema kliimaga aladel kogu seenehooaja vältel.",
+      "uses": "Söödav ainult noorelt, rangelt seni, kuni sisu on täiesti tihe ja puhasvalge, kuid väikeste mõõtmete ja maheda maitse tõttu on selle kulinaarne väärtus väike. Niipea kui gleeba hakkab kolletuma või tumenema, muutub seen ebameeldivaks ja mittesöödavaks.",
+      "confusion": "Noored Bovista dermoxantha viljakehad on sarnased, kuid küpsevad helepruuni või ookerpruuni sisekestaga ning kinnituvad tuti asemel ühe seeneniidistiku väädiga. Bovista nigrescens on suurem, selle sisekest muutub mustjaspruuniks kuni tumepruuniks ning see eelistab mäginiite ja metsi. Bovista pila on samuti suurem, tal on alusel seeneniidistiku väät ning eosed vabanevad tipuava asemel ebakorrapäraste lõhede kaudu. Perekonna Lycoperdon liigid, näiteks Lycoperdon perlatum, on väliskestal näsade või ogadega ning neil on steriilne alus. Mürgistel Scleroderma liikidel, nagu Scleroderma citrinum, on paks ühekihiline kest ja juba väiksena tume, hallikasmustalt marmorjas sisu. Surmavalt mürgiste Amanita liikide, näiteks Amanita phalloides, avanemata munastaadiumid paljastavad püstlõikel kübara ja eoslehekeste piirjooned, samas kui tõelise puguseene sisu on ühtlane ja struktuurita.",
+      "notes": "Küpsedes eraldub kuivanud viljakeha aluselt seeneniidistiku tutist ja veereb tuulega mööda avatud maapinda, paisates vihmapiiskade löögi või liikumise toimel tipuavast eoseid välja."
+    },
+    "fa": {
+      "description": "قارچ پفی کوچک، بی‌ساقه و گندروی است که به صورت پراکنده یا در دسته‌های کوچک در علفزارهای باز، چراگاه‌ها، چمنزارها، پارک‌ها و گودال‌های میان تپه‌های شنی می‌روید. این گونه در مناطق معتدل نیم‌کره شمالی از جمله اروپا، آسیا و آمریکای شمالی بسیار گسترده و فراوان است و به طور پراکنده در نیم‌کره جنوبی نیز گزارش شده است.",
+      "cap": "کلاهک ندارد: تمام اندام بارده به شکل گویی کروی تا اندکی فشرده به قطر 1.5–3.5 سانتی‌متر و گاه تا 5 سانتی‌متر است. در جوانی با پوسته‌ای بیرونی (اگزوپریدیوم) صاف تا ریزنمدی و سفید خالص پوشیده شده که با افزایش سن به نخودی تا قهوه‌ای کم‌رنگ می‌گراید و گاهی به تکه‌های کوچک ترک می‌خورد. هنگام بلوغ، به‌ویژه در هوای خشک، این لایه بیرونی شکننده به صورت پوسته‌هایی مانند پوسته تخم‌مرغ ورقه شده یا جدا می‌شود و پوسته درونی (اندوپریدیوم) صاف، کاغذی و خاکستری سربی مات تا خاکستری مایل به آبی را آشکار می‌کند. پوسته درونی در رأس با منفذی کوچک، تقریباً گرد یا ریش‌ریش (در نمونه‌های مسن اغلب حدود 9 میلی‌متر یا بیشتر) باز می‌شود و هاگ‌ها از آن خارج می‌شوند.",
+      "hymenium": "تیغه ندارد. هاگ‌ها در درون گِلِبا شکل می‌گیرند که تمام اندام بارده را بدون پایه عقیم یا ساب‌گلبا پر می‌کند. گلبا در جوانی سفید و سفت است، سپس به زرد کدر، پس از آن به قهوه‌ای زیتونی و سرانجام در بلوغ به توده‌ای خشک، پودری و قهوه‌ای تیره از هاگ‌ها تبدیل می‌شود.",
+      "stipe": "ساقه و پایه عقیم ندارد. اندام‌های بارده جوان مستقیماً روی زمین می‌نشینند و با دسته‌ای کوچک از رشته‌های میسلیوم سفید در قاعده مهار می‌شوند؛ در بلوغ این اتصال قطع می‌شود و گوی خشک‌شده آزادانه در باد می‌غلتد.",
+      "flesh": "در جوانی سفت، اسفنجی و سفید خالص است و با رسیدن هاگ‌ها نرم‌تر شده، از زرد به قهوه‌ای زیتونی می‌گراید و در نهایت به توده‌ای خشک و پودری تبدیل می‌شود. بو و مزه مشخصی ندارد.",
+      "sporePrint": "توده هاگ قهوه‌ای تا قهوه‌ای زیتونی یا قهوه‌ای تیره است. هاگ‌ها تخم‌مرغی تا شبه‌کروی یا بیضوی پهن، به ابعاد 4.5–6.5 × 4–5.5 میکرومتر، ضخیم‌دیواره، صاف تا بسیار ریززگیل‌دار، دارای یک قطره چربی مرکزی و ساقچه‌ای پایدار و باریک‌شونده به طول 7.5–11.5 میکرومتر هستند. رشته‌های کاپیلیتیوم جدا از هم و نه درهم‌تنیده، قهوه‌ای مایل به قرمز (اخرایی در KOH)، ضخیم‌دیواره، تا 25 میکرومتر عرض، بدون منفذ و دیواره عرضی، با انشعاب دوشاخه‌ای و نوک‌های تیز هستند.",
+      "habitat": "گندروی در زیستگاه‌های باز، علفی و اغلب دست‌خورده: چراگاه‌های دائمی، علفزارهای خشک تا مرطوب، چمنزارهای قدیمی، پارک‌ها، زمین‌های گلف، حاشیه جاده‌ها، گودال‌های میان تپه‌های شنی و خاک‌های شنی، معمولاً پراکنده یا در گروه‌های کوچک. در مناطق معتدل از ژوئن تا اکتبر و در اقلیم‌های ملایم‌تر در سراسر فصل قارچ باردهی می‌کند.",
+      "uses": "تنها در جوانی خوراکی است، آن هم به شرطی که درون آن کاملاً سفت و سفید خالص باشد؛ با این حال اندازه کوچک و طعم ملایمش ارزش آشپزی کمی به آن می‌دهد. به محض اینکه گلبا شروع به زرد شدن یا تیره شدن کند، ناخوشایند و غیرخوراکی می‌شود.",
+      "confusion": "نمونه‌های نابالغ Bovista dermoxantha در جوانی شبیه آن هستند، اما در بلوغ پوسته درونی قهوه‌ای روشن یا اخرایی دارند و به جای دسته رشته‌ها با یک طناب میسلیومی تکی متصل می‌شوند. Bovista nigrescens بزرگ‌تر است، پوسته درونی قهوه‌ای مایل به سیاه تا قهوه‌ای تیره دارد و علفزارهای کوهستانی و جنگل‌ها را ترجیح می‌دهد. Bovista pila نیز بزرگ‌تر است، طناب میسلیومی قاعده‌ای دارد و هاگ‌ها را به جای منفذ رأسی از طریق شکاف‌ها یا پارگی‌های نامنظم آزاد می‌کند. گونه‌های Lycoperdon مانند Lycoperdon perlatum دارای زگیل یا خار روی پوسته بیرونی و پایه عقیم هستند. گونه‌های سمی Scleroderma مانند Scleroderma citrinum پوسته‌ای ضخیم و تک‌لایه و درونی تیره و مرمری به رنگ خاکستری تا سیاه حتی در اندازه کوچک دارند. غنچه‌های بازنشده گونه‌های مرگبار Amanita مانند Amanita phalloides هنگام برش عمودی طرح کلاهک و تیغه‌ها را نشان می‌دهند، در حالی که قارچ پفی واقعی درونی یکنواخت و بدون ساختار دارد.",
+      "notes": "در بلوغ، اندام بارده خشک‌شده از دسته میسلیومی قاعده‌ای خود جدا می‌شود و با باد بر زمین باز می‌غلتد و هنگام برخورد قطرات باران یا تکان خوردن، هاگ‌ها را از منفذ رأسی به بیرون می‌پراکند."
+    },
+    "fi": {
+      "description": "Pieni, jalaton lahottajamaamuna, joka kasvaa yksittäin tai pieninä ryhminä avoimilla niityillä, laitumilla, nurmikoilla, puistoissa ja dyynien välisissä painanteissa. Se on laajalle levinnyt ja yleinen pohjoisen pallonpuoliskon lauhkeilla alueilla Euroopassa, Aasiassa ja Pohjois-Amerikassa, ja sitä esiintyy harvakseltaan myös eteläisellä pallonpuoliskolla.",
+      "cap": "Lakkia ei ole: koko itiöemä on pallomainen tai hieman litistynyt, halkaisijaltaan 1,5–3,5 cm, harvoin jopa 5 cm. Nuorena sitä peittää sileä tai hienonukkainen, puhtaanvalkoinen ulkokuori (eksoperidio), joka vanhetessaan muuttuu kellanruskeaksi tai vaaleanruskeaksi ja halkeilee toisinaan pieniksi laikuiksi. Kypsyessään, etenkin kuivalla säällä, tämä hauras ulkokerros irtoaa munankuorimaisina liuskoina paljastaen sileän, paperimaisen, mattapintaisen lyijynharmaan tai siniharmaan sisäkuoren (endoperidio). Sisäkuoren lakipisteeseen avautuu pieni, suunnilleen pyöreä tai risareunainen aukko (vanhoilla itiöemillä usein noin 9 mm tai leveämpi), josta itiöt pääsevät ulos.",
+      "hymenium": "Helttoja ei ole. Itiöt kehittyvät itiöemän sisällä glebassa, joka täyttää koko itiöemän ilman martoa tyviosaa tai subglebaa. Nuorena gleba on valkoinen ja kiinteä, muuttuu sitten likaisen kellertäväksi, edelleen oliivinruskeaksi ja lopulta kypsyessään kuivaksi, pöllyäväksi tummanruskeaksi itiömassaksi.",
+      "stipe": "Jalkaa ja martoa tyviosaa ei ole. Nuoret itiöemät istuvat suoraan maassa kiinni pienen valkoisen rihmastotupsun varassa; kypsyessään tämä kiinnitys katkeaa, ja kuivunut pallo pääsee kierimään vapaasti tuulen mukana.",
+      "flesh": "Nuorena kiinteää, sienimäistä ja puhtaanvalkoista, muuttuen itiöiden kypsyessä pehmeämmäksi, kellertävästä oliivinruskeaksi ja lopulta kuivaksi, pölymäiseksi massaksi. Haju ja maku eivät ole tunnusomaisia.",
+      "sporePrint": "Itiömassa on ruskeaa, oliivinruskeaa tai tummanruskeaa. Itiöt ovat munanmuotoisia, lähes pallomaisia tai leveän ellipsoideja, 4,5–6,5 × 4–5,5 µm, paksuseinäisiä, sileitä tai hyvin hienonystyisiä; niissä on keskellä öljypisara ja pysyvä, suippeneva 7,5–11,5 µm pitkä kannatinvarsi. Kapillitiorihmat ovat erillisiä eivätkä toisiinsa kietoutuneita, punaruskeita (KOH:ssa okranvärisiä), paksuseinäisiä, enintään 25 µm leveitä, huokosettomia ja väliseinättömiä, hankahaaraisia ja teräväkärkisiksi suippenevia.",
+      "habitat": "Lahottaja avoimilla, ruohoisilla ja usein muokatuilla kasvupaikoilla: pysyvillä laitumilla, kuivilla ja tuoreilla niityillä, vanhoilla nurmikoilla, puistoissa, golfkentillä, tienpientareilla, dyynien välisissä painanteissa ja hiekkamailla, yleensä hajallaan tai pieninä ryhminä. Lauhkeilla alueilla se tuottaa itiöemiä kesäkuusta lokakuuhun, leudommassa ilmastossa koko sienikauden ajan.",
+      "uses": "Syötävä vain nuorena, ehdottomasti sisuksen ollessa täysin kiinteä ja puhtaanvalkoinen, mutta pienen koon ja miedon maun vuoksi sen ruokasieniarvo on vähäinen. Heti kun gleba alkaa kellertää tai tummua, sieni muuttuu pahanmakuiseksi ja syömäkelvottomaksi.",
+      "confusion": "Nuori Bovista dermoxantha muistuttaa sitä, mutta kypsyy vaaleanruskea- tai okranruskeakuoriseksi ja kiinnittyy alustaan yksittäisellä rihmastojänteellä tupsun sijaan. Bovista nigrescens on suurempi, sen sisäkuori muuttuu mustanruskeaksi tai tummanruskeaksi ja se suosii vuoristoniittyjä ja metsiä. Bovista pila on myös suurempi, sillä on tyvessä rihmastojänne ja se vapauttaa itiönsä epäsäännöllisten repeämien kautta lakiaukon sijaan. Lycoperdon-lajeilla, kuten Lycoperdon perlatum, on ulkokuoressa nystyjä tai piikkejä sekä marto tyviosa. Myrkyllisillä Scleroderma-lajeilla, kuten Scleroderma citrinum, on paksu yksikerroksinen kuori ja jo pieninä tumma, harmaanmustan marmoroitu sisus. Tappavan myrkyllisten Amanita-lajien, kuten Amanita phalloides, avautumattomissa munavaiheissa näkyy pystyleikkauksessa lakin ja helttojen ääriviivat, kun taas aidon maamunan sisus on täysin tasainen ja rakenteeton.",
+      "notes": "Kypsyttyään kuivunut itiöemä irtoaa tyven rihmastotupsustaan ja kierii tuulen mukana avoimella maalla pölläyttäen itiöitä lakiaukostaan sadepisaroiden osuessa tai liikkeen vaikutuksesta."
+    },
+    "fr": {
+      "description": "Une petite vesse-de-loup saprotrophe sans pied qui pousse dispersée ou en petits groupes dans les prairies ouvertes, les pâturages, les pelouses, les parcs et les pannes dunaires. Elle est largement répandue et commune dans les régions tempérées de l'hémisphère Nord, notamment en Europe, en Asie et en Amérique du Nord, et est également signalée de façon clairsemée dans l'hémisphère Sud.",
+      "cap": "Il n'y a pas de chapeau : tout le carpophore forme une boule globuleuse à légèrement comprimée, de 1,5 à 3,5 cm de diamètre et parfois jusqu'à 5 cm. Jeune, il est recouvert d'une enveloppe externe (exopéridium) lisse à finement feutrée, d'un blanc pur, qui devient chamois à brun pâle avec l'âge et se craquelle parfois en petites plaques. À maturité, surtout par temps sec, cette couche externe fragile s'écaille ou se détache en fragments semblables à une coquille d'œuf, découvrant l'enveloppe interne (endopéridium) lisse, papyracée, gris plomb mat à gris bleuâtre. Celle-ci s'ouvre au sommet par un petit pore plus ou moins circulaire à déchiqueté (souvent large d'environ 9 mm ou davantage chez les vieux spécimens) par lequel s'échappent les spores.",
+      "hymenium": "Il n'y a pas de lames. Les spores se forment à l'intérieur dans la gléba, qui remplit tout le carpophore sans base stérile ni subgléba. Blanche et ferme dans la jeunesse, la gléba devient jaunâtre terne, puis brun olive et enfin une masse sporale sèche, pulvérulente et brun foncé à maturité.",
+      "stipe": "Il n'y a ni pied ni base stérile. Les jeunes carpophores reposent directement sur le sol, retenus par une petite touffe basale de filaments mycéliens blancs ; à maturité, cette attache se rompt et laisse la boule séchée rouler librement au gré du vent.",
+      "flesh": "Ferme, spongieuse et d'un blanc pur dans la jeunesse, devenant plus molle, jaunâtre à brun olive, puis une masse sèche et poudreuse à mesure que les spores mûrissent. L'odeur et la saveur ne sont pas marquées.",
+      "sporePrint": "La masse sporale est brune à brun olive ou brun foncé. Les spores sont ovoïdes à subglobuleuses ou largement ellipsoïdes, de 4,5–6,5 × 4–5,5 µm, à paroi épaisse, lisses à très finement verruqueuses, pourvues d'une gouttelette lipidique centrale et d'un pédicelle persistant et effilé de 7,5–11,5 µm de long. Les filaments du capillitium sont indépendants plutôt qu'entrelacés, brun rougeâtre (ocre dans la potasse KOH), à paroi épaisse, larges jusqu'à 25 µm, sans pores ni cloisons, à ramification dichotome et aux extrémités effilées en pointe.",
+      "habitat": "Saprotrophe dans les milieux ouverts, herbeux et souvent perturbés : pâturages permanents, prairies sèches à humides, vieilles pelouses, parcs, terrains de golf, bords de routes, pannes dunaires et sols sableux, généralement dispersée ou en petits groupes. Elle fructifie de juin à octobre dans les régions tempérées, et tout au long de la saison mycologique sous les climats plus doux.",
+      "uses": "Comestible à l'état jeune, strictement tant que l'intérieur est parfaitement ferme et d'un blanc pur, mais sa petite taille et sa saveur douce lui confèrent peu d'intérêt culinaire. Dès que la gléba commence à jaunir ou à foncer, elle devient désagréable et immangeable.",
+      "confusion": "Les jeunes exemplaires de Bovista dermoxantha lui ressemblent au début, mais leur endopéridium devient brun clair à brun ocre à maturité et ils sont fixés par un cordon mycélien unique plutôt que par une touffe. Bovista nigrescens est plus grande, acquiert un endopéridium brun noirâtre à brun foncé et préfère les prairies montagnardes et les bois. Bovista pila est également plus grande, possède un cordon mycélien basal et libère ses spores par des déchirures irrégulières plutôt que par un pore apical. Les espèces du genre Lycoperdon, comme Lycoperdon perlatum, portent des verrues ou des aiguillons sur l'exopéridium et possèdent une base stérile. Les sclérodermes toxiques tels que Scleroderma citrinum ont une enveloppe épaisse à une seule couche et un intérieur sombre, marbré de gris à noir même chez les petits spécimens. Les boutons fermés d'amanites mortelles comme Amanita phalloides révèlent en coupe verticale la silhouette d'un chapeau et de lames, alors qu'une vraie vesse-de-loup présente une chair uniforme et sans structure.",
+      "notes": "À maturité, le carpophore séché se détache de sa touffe mycélienne basale et roule sur le sol dégagé sous l'effet du vent, expulsant ses spores par le pore apical sous l'impact des gouttes de pluie ou des chocs."
+    },
+    "he": {
+      "description": "פטריית אבקנית ספרוטרופית קטנה וחסרת רגל הגדלה בפזורות או בקבוצות קטנות בשטחי עשב פתוחים, במרעים, במדשאות, בפארקים ובשקעים שבין דיונות. היא נפוצה ושכיחה ברחבי האזורים הממוזגים של חצי הכדור הצפוני, כולל אירופה, אסיה וצפון אמריקה, ותועדה בדלילות גם בחצי הכדור הדרומי.",
+      "cap": "אין כובע: גוף הפרי כולו הוא כדור עגול עד פחוס מעט, בקוטר 1.5–3.5 ס\"מ ולעיתים עד 5 ס\"מ. בצעירותו הוא עטוף במעטפת חיצונית (אקסופרידיום) חלקה עד לבדית עדינה בצבע לבן טהור, ההופכת עם הגיל לצבע בז' עד חום בהיר ולעיתים נסדקת לכתמים קטנים. בהבשלה, במיוחד במזג אוויר יבש, שכבה חיצונית שבירה זו מתקלפת או נושרת בפיסות דמויות קליפת ביצה, וחושפת את המעטפת הפנימית (אנדופרידיום) החלקה, הניירית, בצבע אפור-עופרת מט עד אפור-כחלחל. המעטפת הפנימית נפתחת בקודקוד בנקב קטן, עגול למדי או קרוע (לעיתים ברוחב של כ-9 מ\"מ או יותר בפרטים זקנים), שדרכו משתחררים הנבגים.",
+      "hymenium": "אין דפים. הנבגים מתפתחים בפנים בתוך הגלבה, הממלאת את כל גוף הפרי ללא בסיס עקר או תת-גלבה. בצעירותה הגלבה לבנה ומוצקה, בהמשך הופכת לצהבהבה עכורה, לאחר מכן לחומה-זיתית ולבסוף בהבשלה למסת נבגים יבשה, אבקתית וחום-כהה.",
+      "stipe": "אין רגל ואין בסיס עקר. גופי הפרי הצעירים יושבים ישירות על הקרקע, מעוגנים באמצעות ציצית בסיסית קטנה של קורי תפטיר לבנים; בהבשלה חיבור זה ניתק והכדור היבש מתגלגל בחופשיות ברוח.",
+      "flesh": "מוצק, ספוגי ולבן טהור בצעירותו, מתרכך והופך לצהבהב עד חום-זיתי ולבסוף למסה יבשה ואבקתית עם הבשלת הנבגים. לריח ולטעם אין אופי מובחן.",
+      "sporePrint": "מסת הנבגים חומה עד חומה-זיתית או חום-כהה. הנבגים ביציים עד כמעט כדוריים או אליפסואידיים רחבים, 4.5–6.5 × 4–5.5 מיקרומטר, בעלי דופן עבה, חלקים עד גבשושיים בעדינות רבה, עם טיפת שמן מרכזית וגבעולית עמידה ומתחדדת באורך 7.5–11.5 מיקרומטר. קורי הקפיליציום נפרדים ולא שזורים, חומים-אדמדמים (אוכרה ב-KOH), בעלי דופן עבה, ברוחב עד 25 מיקרומטר, ללא נקבוביות או מחיצות, מתפצלים באופן דיכוטומי ומתחדדים לקצוות חדים.",
+      "habitat": "ספרוטרופית בבתי גידול פתוחים, עשבוניים ולעיתים מופרעים: שטחי מרעה קבועים, אחו יבש עד לח, מדשאות ותיקות, פארקים, מגרשי גולף, שולי דרכים, שקעים בין דיונות וקרקעות חוליות, בדרך כלל בפזורות או בקבוצות קטנות. היא מניבה מיוני עד אוקטובר באזורים ממוזגים, ולאורך כל עונת הפטריות באקלימים מתונים יותר.",
+      "uses": "אכילה רק בצעירותה, אך ורק כל עוד הפנים מוצק לחלוטין ולבן טהור, אך ממדיה הקטנים וטעמה העדין מקנים לה ערך קולינרי מועט. מרגע שהגלבה מתחילה להצהיב או להתכהות היא הופכת לבלתי נעימה ובלתי אכילה.",
+      "confusion": "פרטים לא בשלים של Bovista dermoxantha דומים בצעירותם, אך מבשילים עם מעטפת פנימית חומה בהירה או חומה-אוכרה ונאחזים באמצעות מיתר תפטיר יחיד במקום ציצית. Bovista nigrescens גדולה יותר, מפתחת מעטפת פנימית חומה-שחרחרה עד חום-כהה ומעדיפה כרי דשא הרריים ויערות. Bovista pila גדולה גם היא, בעלת מיתר תפטיר בסיסי ומשחררת נבגים דרך סדקים או קרעים לא סדירים במקום נקב קודקודי. למיני Lycoperdon כגון Lycoperdon perlatum יש יבלות או קוצים על המעטפת החיצונית ובסיס עקר. למיני Scleroderma רעילים כגון Scleroderma citrinum יש קליפה עבה חד-שכבתית ופנים כהה משויש באפור-שחור כבר בגודל קטן. ניצנים סגורים של מיני Amanita קטלניים כגון Amanita phalloides חושפים בחיתוך אנכי קווי מתאר של כובע ודפים, בעוד לפטריית אבקנית אמיתית יש פנים אחיד וחסר מבנה.",
+      "notes": "בהבשלה גוף הפרי היבש ניתק מציצית התפטיר הבסיסית שלו ומתגלגל על פני הקרקע הפתוחה ברוח, כשהוא משחרר ענני נבגים דרך הנקב הקודקודי בפגיעת טיפות גשם או תנועה."
+    },
+    "hi": {
+      "description": "एक छोटा, डंठल-रहित मृतोपजीवी पफबॉल मशरूम जो खुले घास के मैदानों, चरागाहों, लॉन, पार्कों और रेतीले टीलों के बीच के निचले स्थानों में बिखरा हुआ या छोटे समूहों में उगता है। यह यूरोप, एशिया और उत्तरी अमेरिका सहित उत्तरी गोलार्ध के समशीतोष्ण क्षेत्रों में व्यापक और सामान्य है, तथा दक्षिणी गोलार्ध में भी छिटपुट रूप से दर्ज किया गया है।",
+      "cap": "इसमें कोई छत्र (कैप) नहीं होता: पूरा फलनकाय 1.5–3.5 सेमी चौड़ा और कभी-कभी 5 सेमी तक का गोल से थोड़ा चपटा गोला होता है। युवा अवस्था में यह चिकनी से हल्की रोएँदार, शुद्ध सफेद बाहरी त्वचा (एक्सोपेरिडियम) से ढका रहता है जो उम्र बढ़ने पर हल्के पीले-भूरे या मटमैले रंग की हो जाती है और कभी-कभी छोटे टुकड़ों में चटक जाती है। परिपक्व होने पर, विशेष रूप से शुष्क मौसम में, यह भंगुर बाहरी परत अंडे के छिलके जैसी पपड़ियों के रूप में झड़ या छिल जाती है, जिससे चिकनी, कागज़ जैसी, मैट सीसा-धूसर से नीले-धूसर रंग की भीतरी त्वचा (एंडोपेरिडियम) उजागर हो जाती है। भीतरी त्वचा शीर्ष पर एक छोटे, लगभग गोलाकार या कटे-फटे छिद्र (पुराने नमूनों में अक्सर लगभग 9 मिमी या अधिक चौड़े) से खुलती है जिससे बीजाणु बाहर निकलते हैं।",
+      "hymenium": "इसमें कोई गलफड़े (गिल्स) नहीं होते। बीजाणु भीतर ग्लीबा में विकसित होते हैं, जो बिना किसी बंध्य आधार या सबग्लीबा के पूरे फलनकाय को भरता है। युवा अवस्था में ग्लीबा सफेद और ठोस होता है, फिर मटमैला पीला, उसके बाद जैतूनी-भूरा और अंततः परिपक्व होने पर सूखे, पाउडर जैसे गहरे भूरे बीजाणु पुंज में बदल जाता है।",
+      "stipe": "इसमें कोई डंठल और कोई बंध्य आधार नहीं होता। युवा फलनकाय सीधे ज़मीन पर बैठे रहते हैं और आधार पर सफेद कवकजाल धागों के एक छोटे गुच्छे से जुड़े होते हैं; परिपक्व होने पर यह जुड़ाव टूट जाता है और सूखा गोला हवा में स्वतंत्र रूप से लुढ़कने लगता है।",
+      "flesh": "युवा अवस्था में ठोस, स्पंजी और शुद्ध सफेद होता है, जो बीजाणुओं के पकने पर नरम होकर पीले से जैतूनी-भूरे रंग का हो जाता है और अंततः सूखे, पाउडर जैसे पदार्थ में बदल जाता है। इसकी गंध और स्वाद विशिष्ट नहीं होते।",
+      "sporePrint": "बीजाणु पुंज भूरे से जैतूनी-भूरे या गहरे भूरे रंग का होता है। बीजाणु अंडाकार से लगभग गोलाकार या चौड़े दीर्घवृत्ताकार, 4.5–6.5 × 4–5.5 µm, मोटी भित्ति वाले, चिकने से बहुत बारीक मस्सेदार होते हैं, जिनमें एक केंद्रीय तेल की बूँद और 7.5–11.5 µm लंबा स्थायी, पतला होता डंठल (पेडिसेल) होता है। कैपिलिटियम के धागे आपस में गुँथे होने के बजाय अलग-अलग, लाल-भूरे (KOH में गेरुआ), मोटी भित्ति वाले, 25 µm तक चौड़े, छिद्र और पट रहित, द्विभाजी रूप से शाखित और नुकीले सिरों वाले होते हैं।",
+      "habitat": "खुले, घास वाले और अक्सर विक्षुब्ध आवासों में मृतोपजीवी: स्थायी चरागाह, शुष्क से नम घास के मैदान, पुराने लॉन, पार्क, गोल्फ कोर्स, सड़क के किनारे, रेतीले टीलों के बीच के निचले भाग और बलुई मिट्टी, आमतौर पर बिखरे हुए या छोटे समूहों में। यह समशीतोष्ण क्षेत्रों में जून से अक्टूबर तक और अधिक सौम्य जलवायु में पूरे मशरूम मौसम के दौरान फलता है।",
+      "uses": "केवल युवा अवस्था में खाने योग्य है, सख्ती से तब तक जब तक इसका भीतरी भाग पूरी तरह ठोस और शुद्ध सफेद हो, हालांकि इसके छोटे आकार और हल्के स्वाद के कारण इसका पाक मूल्य कम है। जैसे ही ग्लीबा पीला या गहरा पड़ने लगता है, यह अरुचिकर और अखाद्य हो जाता है।",
+      "confusion": "अपरिपक्व Bovista dermoxantha युवा अवस्था में समान दिखता है, लेकिन परिपक्व होने पर इसकी भीतरी त्वचा हल्के भूरे या गेरुआ-भूरे रंग की होती है और यह गुच्छे के बजाय एकल कवकजाल रस्सी से जुड़ा होता है। Bovista nigrescens बड़ा होता है, इसकी भीतरी त्वचा काले-भूरे से गहरे भूरे रंग की होती है और यह पर्वतीय घास के मैदानों व वनों को पसंद करता है। Bovista pila भी बड़ा होता है, इसमें आधारीय कवकजाल रस्सी होती है और यह शीर्ष छिद्र के बजाय अनियमित दरारों से बीजाणु छोड़ता है। Lycoperdon perlatum जैसी Lycoperdon प्रजातियों की बाहरी त्वचा पर मस्से या काँटे और एक बंध्य आधार होता है। Scleroderma citrinum जैसी विषैली Scleroderma प्रजातियों की त्वचा मोटी, एकल-परत वाली होती है और छोटे होने पर भी इनका भीतरी भाग गहरा, धूसर-काला संगमरमरी होता है। Amanita phalloides जैसी घातक Amanita प्रजातियों की बंद कलियों को लंबवत काटने पर छत्र और गलफड़ों की रूपरेखा दिखाई देती है, जबकि असली पफबॉल का भीतरी भाग एकसमान और आकृति-रहित होता है।",
+      "notes": "परिपक्व होने पर सूखा फलनकाय अपने आधारीय कवकजाल गुच्छे से अलग हो जाता है और हवा के साथ खुली ज़मीन पर लुढ़कता है, तथा बारिश की बूँदों या हलचल के टकराने पर अपने शीर्ष छिद्र से बीजाणु छोड़ता है।"
+    },
+    "hr": {
+      "description": "Malena saprotrofna puhara bez stručka koja raste pojedinačno ili u malim skupinama na otvorenim travnjacima, pašnjacima, travnjacima, u parkovima i udubinama među dinama. Široko je rasprostranjena i česta u umjerenim područjima sjeverne polutke, uključujući Europu, Aziju i Sjevernu Ameriku, a rijetko se bilježi i na južnoj polutki.",
+      "cap": "Nema klobuka: cijelo plodno tijelo je kuglasta do blago spljoštena lopta, široka 1,5–3,5 cm, povremeno do 5 cm. U mladosti je prekriveno glatkom do sitno pustenastom, čisto bijelom vanjskom ovojnicom (egzoperidijem) koja starenjem postaje žućkastosmeđa do blijedooker i ponekad puca na sitna polja. U zrelosti, osobito za suha vremena, taj krhki vanjski sloj ljušti se ili otpada u ljuskama nalik ljusci jajeta, otkrivajući glatku, papirnatu, mat olovnosivu do plavkastosivu unutarnju ovojnicu (endoperidij). Unutarnja ovojnica otvara se na vrhu malom, otprilike okruglom do rastrganom porom (kod starih primjeraka često širokom oko 9 mm ili više) kroz koju izlaze spore.",
+      "hymenium": "Nema listića. Spore se razvijaju iznutra u glebi koja ispunjava cijelo plodno tijelo bez sterilne osnove ili subglebe. U mladosti je gleba bijela i čvrsta, zatim postaje prljavo žućkasta, potom maslinastosmeđa te naposljetku u zrelosti suha, praškasta, tamnosmeđa masa spora.",
+      "stipe": "Nema stručka ni sterilne osnove. Mlada plodna tijela sjede izravno na tlu, pričvršćena malim bazalnim čuperkom bijelih micelijskih niti; u zrelosti ta veza puca, pa se osušena kuglica slobodno kotrlja na vjetru.",
+      "flesh": "Čvrsto, spužvasto i čisto bijelo u mladosti, a sazrijevanjem spora postaje mekše, žućkasto do maslinastosmeđe i naposljetku suha, praškasta masa. Miris i okus nisu izraženi.",
+      "sporePrint": "Masa spora je smeđa do maslinastosmeđa ili tamnosmeđa. Spore su jajolike do gotovo kuglaste ili široko elipsoidne, 4,5–6,5 × 4–5,5 µm, debelih stijenki, glatke do vrlo sitno bradavičaste, sa središnjom uljnom kapljicom i trajnim, sužavajućim drškom dugim 7,5–11,5 µm. Niti kapilicija su odvojene, a ne isprepletene, crvenkastosmeđe (oker u KOH), debelih stijenki, široke do 25 µm, bez pora i pregrada, dihotomno razgranate i sužene u oštre vrhove.",
+      "habitat": "Saprotrofna na otvorenim, travnatim i često narušenim staništima: stalnim pašnjacima, suhim do vlažnim livadama, starim travnjacima, parkovima, golf-terenima, uz rubove cesta, u udubinama među dinama i na pjeskovitim tlima, obično raspršeno ili u malim skupinama. U umjerenim područjima plodi od lipnja do listopada, a u blažim klimama tijekom cijele gljivarske sezone.",
+      "uses": "Jestiva samo u mladosti, strogo dok je unutrašnjost potpuno čvrsta i čisto bijela, no mala veličina i blag okus daju joj malu kulinarsku vrijednost. Čim gleba počne žutjeti ili tamnjeti, postaje neukusna i nejestiva.",
+      "confusion": "Nezrela Bovista dermoxantha slična je u mladosti, ali sazrijeva sa svijetlosmeđom do okersmeđom unutarnjom ovojnicom i pričvršćena je jednim micelijskim užetom umjesto čuperkom. Bovista nigrescens je veća, razvija crnkastosmeđu do tamnosmeđu unutarnju ovojnicu te preferira planinske livade i šume. Bovista pila također je veća, ima bazalno micelijsko uže i oslobađa spore kroz nepravilne pukotine umjesto vršne pore. Vrste roda Lycoperdon, poput Lycoperdon perlatum, imaju bradavice ili bodlje na vanjskoj ovojnici i sterilnu osnovu. Otrovne vrste roda Scleroderma, poput Scleroderma citrinum, imaju debelu jednoslojnu ovojnicu i tamnu, sivocrno mramoriranu unutrašnjost čak i kad su male. Neotvoreni pupoljci smrtonosnih vrsta roda Amanita, poput Amanita phalloides, pri okomitom prerezu otkrivaju obris klobuka i listića, dok prava puhara ima jednoliku unutrašnjost bez strukture.",
+      "notes": "U zrelosti se osušeno plodno tijelo odvaja od svojeg bazalnog micelijskog čuperka i kotrlja po otvorenom tlu nošeno vjetrom, izbacujući spore kroz vršnu poru pri udarcu kišnih kapi ili pomicanju."
+    },
+    "hu": {
+      "description": "Apró, tönk nélküli szaprotróf pöfeteggomba, amely nyílt füves területeken, legelőkön, pázsitokon, parkokban és dűneközi mélyedésekben nő szórtan vagy kisebb csoportokban. Az északi félteke mérsékelt égövi részein – Európában, Ázsiában és Észak-Amerikában – széles körben elterjedt és gyakori, a déli féltekéről pedig szórványos előfordulásai ismertek.",
+      "cap": "Kalapja nincs: a teljes termőtest gömbölyded vagy kissé lapított gömb alakú, 1,5–3,5 cm, ritkán akár 5 cm átmérőjű. Fiatalon sima vagy finoman nemezes, hófehér külső burok (exoperídium) fedi, amely idővel krémszínűvé vagy halványokkeressé válik, és néha apró mezőkre repedezik. Éretten, különösen száraz időben ez a törékeny külső réteg tojáshéjszerű pikkelyekben vagy lemezekben leválik, feltárva a sima, papírszerű, matt ólomszürke vagy kékes-szürke belső burkot (endoperídium). A belső burok csúcsán apró, nagyjából kerekded vagy rojtos nyílás alakul ki (idős példányokon gyakran 9 mm-es vagy annál szélesebb), amelyen át a spórák távoznak.",
+      "hymenium": "Lemezei nincsenek. A spórák a termőtest belsejében, a glébában fejlődnek, amely meddő tőrész és szubgléba nélkül tölti ki az egész termőtestet. Fiatalon a gléba fehér és kemény, majd piszkossárgássá, később olívabarnává válik, végül éretten száraz, poros, sötétbarna spóratömeggé alakul.",
+      "stipe": "Tönkje és meddő tőrésze nincs. A fiatal termőtestek közvetlenül a talajon ülnek, aljukon apró fehér micéliumszál-csomóval rögzülve; éretten ez a kapcsolat elszakad, így a kiszáradt gömb szabadon gördül a szélben.",
+      "flesh": "Fiatalon kemény, szivacsos és hófehér, a spórák érésével megpuhul, sárgássá, majd olívabarnává válik, végül száraz, porszerű tömeggé esik szét. Szaga és íze nem jellegzetes.",
+      "sporePrint": "A spóratömeg barna, olívabarna vagy sötétbarna. A spórák tojásdadok, közel gömbölydedek vagy szélesen ellipszoidok, 4,5–6,5 × 4–5,5 µm méretűek, vastag falúak, simák vagy nagyon finoman szemölcsösek, központi olajcseppel és 7,5–11,5 µm hosszú, maradandó, elvékonyodó nyéllel. A kapillícium szálai elkülönülők, nem összefonódók, vörösesbarnák (KOH-ban okkerszínűek), vastag falúak, legfeljebb 25 µm szélesek, pórusok és harántfalak nélküliek, villásan elágazók és hegyes csúcsban végződők.",
+      "habitat": "Szaprotróf faj nyílt, füves és gyakran bolygatott élőhelyeken: állandó legelőkön, száraz és üde réteken, régi pázsitokon, parkokban, golfpályákon, utak mentén, dűneközi mélyedésekben és homokos talajokon, rendszerint szórtan vagy kis csoportokban. A mérsékelt égövben júniustól októberig terem, enyhébb éghajlaton pedig a teljes gombaszezonban.",
+      "uses": "Csak fiatalon ehető, szigorúan addig, amíg a belseje teljesen kemény és hófehér, de apró mérete és enyhe íze miatt csekély a konyhai értéke. Amint a gléba sárgulni vagy sötétedni kezd, élvezhetetlenné és ehetetlenné válik.",
+      "confusion": "A fiatal Bovista dermoxantha hasonlít rá, de éretten világosbarna vagy okkerbarna a belső burka, és csomó helyett egyetlen micéliumzsinórral rögzül. A Bovista nigrescens nagyobb, belső burka feketésbarna vagy sötétbarna, és inkább hegyvidéki réteken és erdőkben nő. A Bovista pila szintén nagyobb, bazális micéliumzsinórja van, és a spóráit csúcsi nyílás helyett szabálytalan repedéseken át szórja ki. A Lycoperdon fajok, például a Lycoperdon perlatum külső burka szemölcsös vagy tüskés, és meddő tőrészük is van. A mérgező Scleroderma fajok, például a Scleroderma citrinum vastag, egyrétegű burkúak, belsejük pedig már fiatalon sötét, szürkésfeketén márványozott. A halálosan mérgező Amanita fajok, például az Amanita phalloides zárt tojásállapotú termőtestei függőleges kettévágáskor megmutatják a kalap és a lemezek körvonalát, míg a valódi pöfeteg belseje egynemű és rajzolat nélküli.",
+      "notes": "Éretten a kiszáradt termőtest leválik a bazális micéliumcsomójáról, és a szél végiggörgeti a nyílt talajon, miközben esőcseppek vagy mozgás hatására a csúcsi nyíláson át spórákat pöfög ki."
+    },
+    "id": {
+      "description": "Jamur bola kepul saprotrof kecil tanpa tangkai yang tumbuh terpencar atau dalam kelompok kecil di padang rumput terbuka, padang penggembalaan, halaman rumput, taman, dan cekungan bukit pasir. Jamur ini tersebar luas dan umum di kawasan beriklim sedang Belahan Bumi Utara, termasuk Eropa, Asia, dan Amerika Utara, serta tercatat jarang di Belahan Bumi Selatan.",
+      "cap": "Tidak memiliki tudung: seluruh tubuh buah berupa bola bulat hingga agak pipih, berdiameter 1,5–3,5 cm dan sesekali hingga 5 cm. Saat muda ditutupi kulit luar (eksoperidium) yang halus hingga berbulu halus seperti flanel, putih bersih, yang seiring usia berubah menjadi kuning pucat hingga cokelat muda dan kadang retak menjadi kepingan kecil. Saat matang, terutama pada cuaca kering, lapisan luar yang rapuh ini mengelupas atau terkelupas seperti kulit telur dalam lembaran, menyingkap kulit dalam (endoperidium) yang halus, tipis seperti kertas, berwarna abu-abu timah kusam hingga abu-abu kebiruan. Kulit dalam terbuka di bagian puncak melalui pori kecil yang agak bulat hingga bergerigi (sering kali selebar sekitar 9 mm atau lebih pada spesimen tua) tempat spora keluar.",
+      "hymenium": "Tidak memiliki bilah. Spora berkembang di bagian dalam pada gleba yang memenuhi seluruh tubuh buah tanpa pangkal steril maupun subgleba. Saat muda gleba berwarna putih dan padat, lalu berubah menjadi kekuningan kusam, kemudian cokelat zaitun, dan akhirnya menjadi massa spora kering, berdebu, berwarna cokelat tua saat matang.",
+      "stipe": "Tidak ada tangkai dan tidak ada pangkal steril. Tubuh buah muda duduk langsung di atas tanah, ditambatkan oleh seberkas kecil benang miselium putih di pangkalnya; saat matang tambatan ini putus sehingga bola yang mengering bebas berguling tertiup angin.",
+      "flesh": "Padat, kenyal seperti spons, dan putih bersih saat muda, menjadi lebih lunak, kekuningan hingga cokelat zaitun, dan akhirnya berubah menjadi massa kering berdebu seiring matangnya spora. Bau dan rasanya tidak khas.",
+      "sporePrint": "Massa spora berwarna cokelat hingga cokelat zaitun atau cokelat tua. Spora berbentuk bulat telur hingga hampir bulat atau elipsoid lebar, berukuran 4,5–6,5 × 4–5,5 µm, berdinding tebal, halus hingga berkutil sangat halus, dengan satu tetes minyak di tengah dan tangkai kecil (pedisel) yang persisten serta meruncing sepanjang 7,5–11,5 µm. Benang kapilitium terpisah dan tidak saling teranyam, berwarna cokelat kemerahan (oker dalam KOH), berdinding tebal, lebar hingga 25 µm, tanpa pori maupun sekat, bercabang dikotomis dan meruncing ke ujung yang tajam.",
+      "habitat": "Saprotrof di habitat terbuka, berumput, dan sering terganggu: padang penggembalaan permanen, padang rumput kering hingga lembap, halaman rumput tua, taman, lapangan golf, tepi jalan, cekungan bukit pasir, dan tanah berpasir, biasanya terpencar atau dalam kelompok kecil. Berbuah dari Juni hingga Oktober di wilayah beriklim sedang, dan sepanjang musim jamur di iklim yang lebih sejuk.",
+      "uses": "Dapat dimakan saat muda, khusus selama bagian dalamnya benar-benar padat dan putih bersih, meskipun ukurannya yang kecil dan rasanya yang hambar membuatnya bernilai kuliner rendah. Begitu gleba mulai menguning atau menggelap, jamur ini menjadi tidak enak dan tidak dapat dimakan.",
+      "confusion": "Bovista dermoxantha muda tampak serupa, tetapi saat matang memiliki kulit dalam berwarna cokelat muda atau cokelat oker dan tertambat oleh satu tali miselium tunggal, bukan berkas benang. Bovista nigrescens berukuran lebih besar, membentuk kulit dalam berwarna cokelat kehitaman hingga cokelat tua, serta menyukai padang rumput pegunungan dan hutan. Bovista pila juga lebih besar, memiliki tali miselium basal, dan melepaskan spora melalui retakan atau robekan tidak beraturan, bukan pori puncak. Spesies Lycoperdon seperti Lycoperdon perlatum memiliki kutil atau duri pada kulit luar serta pangkal steril. Spesies beracun Scleroderma seperti Scleroderma citrinum memiliki kulit tebal berlapis tunggal dan bagian dalam gelap bermotif marmer abu-abu hingga hitam bahkan saat masih kecil. Kuncup tertutup spesies mematikan Amanita seperti Amanita phalloides akan memperlihatkan garis bentuk tudung dan bilah bila dibelah vertikal, sedangkan jamur bola kepul sejati memiliki bagian dalam yang seragam tanpa struktur.",
+      "notes": "Saat matang, tubuh buah yang mengering terlepas dari berkas miselium pangkalnya dan berguling melintasi tanah terbuka tertiup angin, menyemburkan spora melalui pori puncaknya ketika terkena tetesan hujan atau guncangan."
+    },
+    "it": {
+      "description": "Un piccolo fungo gasteroide saprotrofo privo di gambo che cresce sparso o in piccoli gruppi in praterie aperte, pascoli, prati, parchi e depressioni dunali. È ampiamente diffuso e comune nelle regioni temperate dell'emisfero settentrionale, tra cui Europa, Asia e Nord America, ed è segnalato anche in modo sparso nell'emisfero meridionale.",
+      "cap": "Non vi è un cappello: l'intero corpo fruttifero è una sfera globosa o leggermente compressa, larga 1,5–3,5 cm e occasionalmente fino a 5 cm. Da giovane è ricoperto da una pellicola esterna (esoperidio) liscia o finemente feltrata, di colore bianco puro, che con l'età vira al camoscio o bruno pallido e talvolta si screpola in piccole placche. A maturità, soprattutto con tempo secco, questo strato esterno fragile si sfalda o si stacca in scaglie simili a gusci d'uovo, mettendo a nudo la pellicola interna (endoperidio) liscia, cartacea, grigio piombo opaco o grigio-bluastra. L'endoperidio si apre all'apice con un piccolo poro approssimativamente circolare o sfrangiato (spesso largo circa 9 mm o più negli esemplari vecchi) da cui fuoriescono le spore.",
+      "hymenium": "Non ci sono lamelle. Le spore si sviluppano all'interno nella gleba, che riempie l'intero corpo fruttifero senza base sterile né subgleba. Bianca e soda da giovane, la gleba diventa giallastra sporca, poi bruno-olivastra e infine una massa sporale secca, polverosa e bruno scuro a maturità.",
+      "stipe": "Non vi è né gambo né base sterile. I giovani corpi fruttiferi poggiano direttamente sul terreno, ancorati da un piccolo ciuffo basale di filamenti miceliari bianchi; a maturità questo attacco si spezza, lasciando la sfera secca libera di rotolare nel vento.",
+      "flesh": "Soda, spugnosa e bianco puro da giovane, diventa più molle, giallastra fino a bruno-olivastra e infine una massa secca e polverosa man mano che le spore maturano. Odore e sapore non sono distintivi.",
+      "sporePrint": "La massa sporale è bruna fino a bruno-olivastra o bruno scuro. Le spore sono ovoidali, subglobose o largamente ellissoidali, 4,5–6,5 × 4–5,5 µm, a parete spessa, lisce o molto finemente verrucose, con una gocciolina oleosa centrale e un pedicello persistente e affusolato lungo 7,5–11,5 µm. I filamenti del capillizio sono separati anziché intrecciati, bruno-rossastri (ocra in KOH), a parete spessa, larghi fino a 25 µm, privi di pori e setti, ramificati dicotomicamente e assottigliati in punte acute.",
+      "habitat": "Saprotrofo in ambienti aperti, erbosi e spesso disturbati: pascoli permanenti, prati da asciutti a umidi, vecchi tappeti erbosi, parchi, campi da golf, bordi stradali, depressioni dunali e terreni sabbiosi, solitamente sparso o in piccoli gruppi. Fruttifica da giugno a ottobre nelle regioni temperate e per tutta la stagione fungina nei climi più miti.",
+      "uses": "Commestibile da giovane, rigorosamente finché l'interno è del tutto sodo e bianco puro, ma le piccole dimensioni e il sapore mite gli conferiscono scarso interesse gastronomico. Non appena la gleba inizia a ingiallire o scurire, diventa sgradevole e non commestibile.",
+      "confusion": "Gli esemplari immaturi di Bovista dermoxantha sono simili da giovani, ma a maturità presentano un endoperidio bruno chiaro o bruno-ocra e sono fissati da un singolo cordone miceliare anziché da un ciuffo. Bovista nigrescens è più grande, sviluppa un endoperidio bruno-nerastro o bruno scuro e predilige prati montani e boschi. Anche Bovista pila è più grande, possiede un cordone miceliare basale e rilascia le spore attraverso fessure o lacerazioni irregolari anziché un poro apicale. Le specie di Lycoperdon come Lycoperdon perlatum presentano verruche o aculei sull'esoperidio e una base sterile. Le specie tossiche di Scleroderma come Scleroderma citrinum hanno una scorza spessa a singolo strato e un interno scuro, marmorizzato dal grigio al nero anche da piccole. Gli ovuli chiusi di specie mortali di Amanita come Amanita phalloides rivelano al taglio verticale il profilo di cappello e lamelle, mentre una vera vescia mostra un interno uniforme e privo di strutture.",
+      "notes": "A maturità, il corpo fruttifero secco si stacca dal suo ciuffo miceliare basale e rotola sui terreni aperti spinto dal vento, emettendo sbuffi di spore dal poro apicale quando viene colpito dalle gocce di pioggia o mosso."
+    },
+    "ja": {
+      "description": "開けた草地、牧草地、芝生、公園、砂丘のくぼ地などに散生または小群生する、小型で柄のない腐生性のホコリタケ類です。ヨーロッパ、アジア、北アメリカを含む北半球の温帯地域に広く分布して普通に見られ、南半球でもまばらに記録されています。",
+      "cap": "傘はありません。子実体全体が球形からやや扁球形で、直径1.5–3.5 cm、まれに5 cmに達します。幼時は平滑から微細なフェルト状の純白色の外皮（外被）に覆われ、老成すると淡黄褐色から淡褐色になり、ときに小さくひび割れます。成熟すると、特に乾燥した天候のもとで、このもろい外皮が卵の殻のように薄片状または膜状に剥がれ落ち、平滑で紙質、つやのない鉛灰色から青灰色の内皮（内被）が現れます。内皮の頂部にはほぼ円形から不規則な小孔（老成個体では幅約9 mm以上になることも多い）が開き、そこから胞子が放出されます。",
+      "hymenium": "ひだはありません。胞子は内部のグレバで形成され、グレバは無性基部やサブグレバを持たずに子実体全体を満たします。幼時のグレバは白色で硬く、次第に汚黄色、次いでオリーブ褐色となり、成熟すると乾いた粉状の暗褐色胞子塊に変わります。",
+      "stipe": "柄も無性基部もありません。若い子実体は地表に直接座り、基部の小さな白色菌糸束で固定されていますが、成熟するとこの付着部が切れ、乾燥した球体が風に乗って自由に転がります。",
+      "flesh": "幼時は硬く海綿状で純白色ですが、胞子の成熟につれて柔らかくなり、黄色からオリーブ褐色を経て最終的に乾いた粉状の塊になります。においや味に特徴はありません。",
+      "sporePrint": "胞子塊は褐色からオリーブ褐色または暗褐色です。胞子は卵形から亜球形または広楕円形で、4.5–6.5 × 4–5.5 µm、厚壁、平滑からごく微細なイボ状で、中央に油滴を持ち、長さ7.5–11.5 µmの宿存性で先細りの小柄（ペディセル）を備えます。弾糸（カピリチウム）は絡み合わず独立しており、赤褐色（KOH中で黄土色）、厚壁、幅25 µmまで、孔や隔壁を欠き、二叉分枝して鋭い先端に細まります。",
+      "habitat": "開けた草地やしばしば撹乱された環境に腐生します。永続的な牧草地、乾性から湿性の草原、古い芝生、公園、ゴルフ場、道端、砂丘間のくぼ地、砂質土壌などに、ふつう散生または小群生します。温帯地域では6月から10月に発生し、より温暖な気候ではきのこシーズンを通して見られます。",
+      "uses": "内部が完全に硬く純白色の幼菌に限って食用になりますが、小型で風味も淡いため食用価値は高くありません。グレバが黄変または暗色化し始めると味が悪くなり食用不適となります。",
+      "confusion": "未熟なBovista dermoxanthaは幼時に似ますが、成熟すると内皮が淡褐色から黄土褐色になり、菌糸束ではなく1本の菌糸索で基質に付着します。Bovista nigrescensはより大型で、内皮が黒褐色から暗褐色になり、山地草原や森林を好みます。Bovista pilaもより大型で基部に菌糸索を持ち、頂孔ではなく不規則な裂け目から胞子を放出します。Lycoperdon perlatumなどのLycoperdon属菌は外皮にイボやトゲがあり、無性基部を持ちます。Scleroderma citrinumなどの有毒なScleroderma属菌は厚い単層の皮を持ち、小型の段階から内部が灰黒色の大理石模様になります。Amanita phalloidesなどの猛毒なAmanita属菌の未開の幼菌は縦に切ると傘とひだの輪郭が現れますが、本種のような真正のホコリタケ類は内部が均一で構造を持ちません。",
+      "notes": "成熟すると乾燥した子実体は基部の菌糸束から切り離されて風で開けた地面を転がり、雨粒の衝撃や揺れによって頂孔から胞子を吹き出します。"
+    },
+    "ko": {
+      "description": "탁 트인 초지, 목초지, 잔디밭, 공원, 사구 사이의 움푹한 곳에서 흩어지거나 작은 무리를 이루어 자라는 작고 대가 없는 부생성 먼지버섯입니다. 유럽, 아시아, 북아메리카를 포함한 북반구 온대 지역에 널리 분포하며 흔하고, 남반구에서도 드물게 기록됩니다.",
+      "cap": "갓이 없습니다. 자실체 전체가 둥글거나 약간 납작한 공 모양이며 지름은 1.5–3.5 cm, 드물게 5 cm에 이릅니다. 어릴 때는 매끄럽거나 미세한 펠트질의 순백색 외피(exoperidium)로 덮여 있으며, 시간이 지나면 담황갈색이나 연한 황토색으로 변하고 때로 작은 조각으로 갈라집니다. 성숙하면 특히 건조한 날씨에 이 부서지기 쉬운 외피가 달걀 껍데기처럼 조각이나 판 모양으로 벗겨져 나가고, 매끄럽고 종이 같으며 무광택인 납회색에서 청회색의 내피(endoperidium)가 드러납니다. 내피의 꼭대기에는 포자가 빠져나가는 작고 대체로 둥글거나 거친 구멍(노숙한 개체에서는 흔히 너비 약 9 mm 이상)이 열립니다.",
+      "hymenium": "주름살이 없습니다. 포자는 불임 기저부나 하부 글레바 없이 자실체 전체를 채우는 내부 글레바에서 형성됩니다. 어릴 때 글레바는 희고 단단하며, 점차 탁한 황색을 거쳐 올리브갈색이 되고 성숙하면 마른 가루 형태의 암갈색 포자 덩어리가 됩니다.",
+      "stipe": "대와 불임 기저부가 모두 없습니다. 어린 자실체는 땅 위에 바로 앉아 기부의 작은 흰색 균사 다발로 고정되어 있으며, 성숙하면 이 연결이 끊어져 마른 공이 바람에 자유롭게 굴러다닙니다.",
+      "flesh": "어릴 때는 단단하고 해면질이며 순백색이지만 포자가 익어가면서 부드러워지고 황색에서 올리브갈색으로 변해 결국 마른 가루 덩어리가 됩니다. 냄새와 맛은 뚜렷하지 않습니다.",
+      "sporePrint": "포자 덩어리는 갈색에서 올리브갈색 또는 암갈색입니다. 포자는 난형에서 아구형 또는 넓은 타원형으로 크기 4.5–6.5 × 4–5.5 µm, 후벽이며 매끄럽거나 매우 미세한 사마귀가 있고, 중앙에 기름방울과 길이 7.5–11.5 µm의 지속적이고 끝이 가늘어지는 자루(pedicel)를 가집니다. 탄사(capillitium) 실은 얽히지 않고 독립적이며 적갈색(KOH에서 황토색), 후벽, 너비 25 µm 이하로 구멍이나 격막이 없고 이분지하며 날카로운 끝으로 가늘어집니다.",
+      "habitat": "탁 트이고 풀이 자라며 자주 교란되는 서식지의 부생균으로, 영구 목초지, 건조하거나 습한 초원, 오래된 잔디밭, 공원, 골프장, 길가, 사구 습지, 모래땅 등에 보통 흩어지거나 작은 무리로 자랍니다. 온대 지역에서는 6월부터 10월까지 발생하며 온화한 기후에서는 버섯철 내내 나타납니다.",
+      "uses": "내부가 완전히 단단하고 순백색인 어린 시기에만 식용할 수 있으나, 크기가 작고 맛이 순해 요리 가치는 낮습니다. 글레바가 누렇게 변하거나 어두워지기 시작하면 맛이 나빠져 먹을 수 없습니다.",
+      "confusion": "어린 Bovista dermoxantha는 초기에는 비슷하지만 성숙하면 내피가 연한 갈색이나 황토갈색이 되고 다발 대신 하나의 균사 끈으로 붙습니다. Bovista nigrescens는 더 크고 내피가 흑갈색에서 암갈색이 되며 산지 초원과 숲을 선호합니다. Bovista pila 역시 더 크고 기부에 균사 끈이 있으며 꼭대기 구멍 대신 불규칙한 틈이나 찢어짐으로 포자를 방출합니다. Lycoperdon perlatum 같은 Lycoperdon 속 버섯은 외피에 사마귀나 가시가 있고 불임 기저부가 있습니다. Scleroderma citrinum 같은 독성 Scleroderma 속 버섯은 두꺼운 단일층 껍질을 가지며 작을 때부터 내부가 회흑색 대리석 무늬로 어둡습니다. Amanita phalloides 같은 맹독성 Amanita 속 버섯의 덜 핀 알은 세로로 자르면 갓과 주름살의 윤곽이 드러나는 반면, 진짜 먼지버섯은 내부가 균일하고 구조가 없습니다.",
+      "notes": "성숙하면 마른 자실체가 기부의 균사 다발에서 떨어져 나와 바람을 타고 열린 땅 위를 굴러다니며, 빗방울이 부딪히거나 흔들릴 때 꼭대기 구멍으로 포자를 뿜어냅니다."
+    },
+    "lt": {
+      "description": "Nedidelis, bekotis saprotrofinis gasteromicetinis grybas, augantis pavieniui arba nedidelėmis grupelėmis atvirose pievose, ganyklose, vejose, parkuose ir tarpkopių daubose. Jis plačiai paplitęs ir dažnas Šiaurės pusrutulio vidutinio klimato zonose, įskaitant Europą, Aziją ir Šiaurės Ameriką, o retkarčiais aptinkamas ir Pietų pusrutulyje.",
+      "cap": "Kepurėlės nėra: visas vaisiakūnis yra rutuliškas arba šiek tiek suplotas, 1,5–3,5 cm skersmens, retkarčiais iki 5 cm. Jauną jį dengia lygi arba smulkiai veltiniška, grynai balta išorinė luobelė (egzoperidis), kuri senstant tampa gelsvai rusva ar šviesiai rusva ir kartais suskeldėja smulkiais lopinėliais. Subrendus, ypač sausu oru, šis trapus išorinis sluoksnis atsilupa lyg kiaušinio lukštas lakštais, atidengdamas lygią, popierišką, matinę švininę pilką arba melsvai pilką vidinę luobelę (endoperidį). Vidinė luobelė viršūnėje atsiveria nedidele, maždaug apskrita arba nelygiu kraštu anga (senuose vaisiakūniuose dažnai apie 9 mm ar platesne), pro kurią išbyra sporos.",
+      "hymenium": "Lakštelių nėra. Sporos formuojasi viduje, gleboje, kuri užpildo visą vaisiakūnį be sterilaus pagrindo ir be subglebos. Jauna gleba yra balta ir kieta, vėliau tampa nešvariai gelsva, po to alyviškai ruda, o galiausiai subrendusi virsta sausa, biria tamsiai ruda sporų mase.",
+      "stipe": "Koto ir sterilaus pagrindo nėra. Jauni vaisiakūniai guli tiesiai ant žemės, prisitvirtinę mažu baltu grybienos gijų kuokšteliu pagrinde; subrendus šis ryšys nutrūksta, ir išdžiūvęs rutuliukas laisvai rieda vėjuje.",
+      "flesh": "Jauna kieta, kempinėta ir grynai balta, sporoms bręstant minkštėja, gelsvėja iki alyviškai rudos ir galiausiai tampa sausa, biria mase. Kvapas ir skonis neišskirtiniai.",
+      "sporePrint": "Sporų masė ruda, alyviškai ruda arba tamsiai ruda. Sporos kiaušiniškos, beveik rutuliškos arba plačiai elipsiškos, 4,5–6,5 × 4–5,5 µm, storasienės, lygios arba labai smulkiai karpotos, su centriniu riebalų lašeliu ir išliekančiu, smailėjančiu 7,5–11,5 µm ilgio koteliu. Kapilicijaus gijos atskiros, nesusipynusios, rausvai rudos (KOH tirpale ochrinės), storasienės, iki 25 µm pločio, be porų ir pertvarų, dichotomiškai šakotos ir smailėjančios į aštrius galus.",
+      "habitat": "Saprotrofas atvirose, žolėtose ir dažnai pažeistose buveinėse: daugiametėse ganyklose, sausose ir drėgnose pievose, senose vejose, parkuose, golfo aikštynuose, pakelėse, tarpkopių daubose ir smėlingose dirvose, dažniausiai pavieniui arba mažomis grupelėmis. Vidutinio klimato kraštuose vaisiakūnius brandina nuo birželio iki spalio, o švelnesnio klimato vietovėse – visą grybų sezoną.",
+      "uses": "Valgomas tik jaunas, griežtai kol vidus yra visiškai kietas ir grynai baltas, tačiau dėl mažo dydžio ir švelnaus skonio menkavertis kulinarijoje. Kai tik gleba pradeda gelsti ar tamsėti, tampa neskanus ir nevalgomas.",
+      "confusion": "Jauna Bovista dermoxantha yra panaši, tačiau subręsta su šviesiai ruda ar ochriškai ruda vidine luobele ir tvirtinasi vienu grybienos raiščiu, o ne kuokšteliu. Bovista nigrescens yra stambesnė, jos vidinė luobelė tampa juosvai ruda arba tamsiai ruda, ir ji renkasi kalnų pievas bei miškus. Bovista pila taip pat stambesnė, turi bazinį grybienos raištį ir sporas išbarsto pro netaisyklingus plyšius, o ne viršūninę angą. Lycoperdon rūšys, tokios kaip Lycoperdon perlatum, turi karpas ar dyglius ant išorinės luobelės ir sterilų pagrindą. Nuodingos Scleroderma rūšys, pavyzdžiui, Scleroderma citrinum, turi storą vienasluoksnę luobelę ir tamsų, pilkai juodai marmuruotą vidų jau būdamos mažos. Mirtinai nuodingų Amanita rūšių, tokių kaip Amanita phalloides, neišsiskleidę jauni vaisiakūniai perpjauti išilgai parodo kepurėlės ir lakštelių kontūrus, tuo tarpu tikrojo rutuliško grybo vidus yra vientisas ir be struktūros.",
+      "notes": "Subrendęs išdžiūvęs vaisiakūnis atsiskiria nuo savo bazinio grybienos kuokštelio ir vėjo nešamas rieda atvira žeme, lietaus lašams ar judesiui sukrėtus pro viršūninę angą išpūsdamas sporas."
+    },
+    "lv": {
+      "description": "Neliela, bezkātaina saprotrofa pūpēžu sēne, kas aug izklaidus vai nelielās grupās atklātos zālājos, ganībās, mauriņos, parkos un starpkāpu ieplakās. Tā ir plaši izplatīta un bieža ziemeļu puslodes mērenajā joslā, tostarp Eiropā, Āzijā un Ziemeļamerikā, un izklaidus konstatēta arī dienvidu puslodē.",
+      "cap": "Cepurītes nav: viss augļķermenis ir lodveida līdz nedaudz saplacināts, 1,5–3,5 cm plats, reizēm līdz 5 cm. Jaunībā to klāj gluda līdz smalki tūbaina, tīri balta ārējā apvalka kārta (ekzoperīdijs), kas ar vecumu kļūst dzeltenbrūngana līdz gaiši brūna un reizēm saplaisā sīkos laukumos. Nogatatavojoties, īpaši sausā laikā, šis trauslais ārējais slānis atlobās vai nolobās kā olas čaumala plēksnēs, atsedzot gludu, papīrveidīgu, matētu svinpelēku līdz zilganpelēku iekšējo apvalku (endoperīdiju). Iekšējais apvalks galotnē atveras ar nelielu, aptuveni apaļu līdz robainu atveri (veciem augļķermeņiem bieži ap 9 mm vai platāku), pa kuru izkļūst sporas.",
+      "hymenium": "Lapiņu nav. Sporas veidojas iekšpusē glebā, kas piepilda visu augļķermeni bez sterilas pamatnes un subglebas. Jaunībā gleba ir balta un stingra, tad kļūst netīri dzeltenīga, vēlāk olīvbrūna un pilnīgā gatavībā pārvēršas sausā, putekļainā tumši brūnā sporu masā.",
+      "stipe": "Kātiņa un sterilas pamatnes nav. Jaunie augļķermeņi sēž tieši uz zemes, piestiprināti ar nelielu baltu micēlija pavedienu pušķīti pamatnē; nogatavojoties šis stiprinājums pārtrūkst, un izžuvusī lodīte brīvi ripo vējā.",
+      "flesh": "Jaunībā stingrs, sūkļains un tīri balts, sporām nogatavojoties kļūst mīkstāks, dzeltenīgs līdz olīvbrūns un visbeidzot pārvēršas sausā, putekļainā masā. Smarža un garša nav izteiktas.",
+      "sporePrint": "Sporu masa ir brūna līdz olīvbrūna vai tumši brūna. Sporas ir olveida līdz gandrīz lodveida vai plati elipsoīdas, 4,5–6,5 × 4–5,5 µm, biezsienainas, gludas līdz ļoti smalki kārpainas, ar centrālu eļļas pilienu un paliekošu, sašaurinātu 7,5–11,5 µm garu kātiņu. Kapilīcija pavedieni ir atsevišķi, nevis savijušies, sarkanbrūni (KOH šķīdumā okera krāsā), biezsienaini, līdz 25 µm plati, bez porām un starpsienām, dihotomiski zaroti un nosmailināti asos galos.",
+      "habitat": "Saprotrofa atklātās, zāļainās un bieži traucētās dzīvotnēs: ilggadīgās ganībās, sausās līdz mitrās pļavās, vecos mauriņos, parkos, golfa laukumos, ceļmalās, starpkāpu ieplakās un smilšainās augsnēs, parasti izklaidus vai nelielās grupās. Mērenajos reģionos augļķermeņi veidojas no jūnija līdz oktobrim, bet maigākā klimatā visu sēņu sezonu.",
+      "uses": "Ēdama tikai jaunībā, stingri kamēr iekšpuse ir pilnībā stingra un tīri balta, tomēr nelielais izmērs un maigā garša piešķir tai niecīgu kulināro vērtību. Tiklīdz gleba sāk dzeltēt vai kļūt tumšāka, tā kļūst negaršīga un neēdama.",
+      "confusion": "Nenobriedusi Bovista dermoxantha jaunībā ir līdzīga, taču nogatavojas ar gaiši brūnu vai okerbrūnu iekšējo apvalku un piestiprinās ar vienu micēlija auklu, nevis pušķīti. Bovista nigrescens ir lielāka, izveido melnbrūnu līdz tumši brūnu iekšējo apvalku un dod priekšroku kalnu pļavām un mežiem. Bovista pila arī ir lielāka, tai ir bazāla micēlija aukla un sporas izdalās caur neregulārām plaisām, nevis galotnes atveri. Lycoperdon sugas, piemēram, Lycoperdon perlatum, uz ārējā apvalka nes kārpas vai dzeloņus un tām ir sterila pamatne. Indīgajām Scleroderma sugām, piemēram, Scleroderma citrinum, ir bieza vienskārtaina miza un tumša, pelēkmelni marmorēta iekšpuse jau mazā izmērā. Nāvējoši indīgo Amanita sugu, piemēram, Amanita phalloides, neatvērtās olas gareniskā griezumā atklāj cepurītes un lapiņu kontūras, kamēr īstam pūpēdim iekšpuse ir viendabīga un bez struktūras.",
+      "notes": "Nogatavojoties izžuvušais augļķermenis atraujas no bazālā micēlija pušķīša un vējā ripo pa klaju zemi, lietus lāšu vai kustības ietekmē izpūšot sporas pa galotnes atveri."
+    },
+    "nl": {
+      "description": "Een kleine, steelloze saprotrofe stuifzwam die verspreid of in kleine groepjes groeit op open grasland, weilanden, gazons, parken en duinvalleien. Hij is wijdverspreid en algemeen in de gematigde streken van het noordelijk halfrond, waaronder Europa, Azië en Noord-Amerika, en wordt ook verspreid op het zuidelijk halfrond waargenomen.",
+      "cap": "Er is geen hoed: het hele vruchtlichaam is bolvormig tot licht afgeplat, 1,5–3,5 cm breed en bij uitzondering tot 5 cm. Jong is het bedekt met een gladde tot fijn viltige, zuiver witte buitenhuid (exoperidium) die bij het ouder worden bleekgeel tot lichtbruin verkleurt en soms in kleine veldjes barst. Bij rijpheid, vooral bij droog weer, schilfert of pelt deze broze buitenlaag als een eierschaal in velletjes af, waardoor de gladde, papierachtige, mat loodgrijze tot blauwgrijze binnenhuid (endoperidium) zichtbaar wordt. Deze opent zich aan de top met een kleine, min of meer ronde tot rafelige opening (bij oude exemplaren vaak rond de 9 mm of meer breed) waardoor de sporen ontsnappen.",
+      "hymenium": "Er zijn geen plaatjes. De sporen ontstaan inwendig in de gleba, die het hele vruchtlichaam vult zonder steriele basis of subgleba. Jong is de gleba wit en stevig, daarna wordt zij vuil geelachtig, vervolgens olijfbruin en bij rijpheid uiteindelijk een droge, poederige, donkerbruine sporenmassa.",
+      "stipe": "Er is geen steel en geen steriele basis. Jonge vruchtlichamen zitten direct op de grond, verankerd door een klein basaal plukje witte myceliumdraden; bij rijpheid breekt deze verbinding los, zodat het opgedroogde bolletje vrij door de wind kan wegrollen.",
+      "flesh": "Jong stevig, sponsachtig en zuiver wit, tijdens het rijpen van de sporen zachter en geelachtig tot olijfbruin wordend, en ten slotte veranderend in een droge, poederige massa. Geur en smaak zijn niet kenmerkend.",
+      "sporePrint": "De sporenmassa is bruin tot olijfbruin of donkerbruin. De sporen zijn eivormig tot bijna bolrond of breed ellipsoïde, 4,5–6,5 × 4–5,5 µm, dikwandig, glad tot zeer fijn wrattig, met een centrale oliedruppel en een blijvend, spits toelopend steeltje van 7,5–11,5 µm lang. De capillitiumdraden liggen los in plaats van verweven, zijn roodbruin (oker in KOH), dikwandig, tot 25 µm breed, zonder poriën of septen, dichotoom vertakt en uitlopend in scherpe punten.",
+      "habitat": "Saprotroof op open, grazige en vaak verstoorde standplaatsen: blijvende weilanden, droge tot vochtige graslanden, oude gazons, parken, golfbanen, bermen, duinvalleien en zandgronden, meestal verspreid of in kleine groepjes. Vruchtvorming vindt in gematigde streken plaats van juni tot oktober, en in mildere klimaten gedurende het hele paddenstoelenseizoen.",
+      "uses": "Alleen jong eetbaar, strikt zolang het inwendige volledig stevig en zuiver wit is, al geven het kleine formaat en de milde smaak weinig culinaire waarde. Zodra de gleba begint te vergelen of donkerder wordt, is de zwam oneetbaar.",
+      "confusion": "Onrijpe Bovista dermoxantha lijkt er jong op, maar krijgt bij rijpheid een lichtbruine tot okerbruine binnenhuid en is verankerd met een enkele myceliumstreng in plaats van een plukje. Bovista nigrescens is groter, krijgt een zwartbruine tot donkerbruine binnenhuid en verkiest bergweiden en bossen. Bovista pila is eveneens groter, heeft een basale myceliumstreng en laat sporen vrij via onregelmatige scheuren in plaats van een topopening. Lycoperdon-soorten zoals Lycoperdon perlatum hebben wratten of stekels op de buitenhuid en een steriele basis. Giftige Scleroderma-soorten zoals Scleroderma citrinum hebben een dikke, eenlagige huid en al jong een donker, grijs-zwart gemarmerd inwendige. Gesloten knollen van dodelijk giftige Amanita-soorten zoals Amanita phalloides tonen bij verticaal doorsnijden de omtrek van een hoed en plaatjes, terwijl een echte stuifzwam een egaal, structuurloos binnenste heeft.",
+      "notes": "Bij rijpheid laat het opgedroogde vruchtlichaam los van zijn basale myceliumplukje en rolt door de wind over open terrein, waarbij regendruppels of beweging sporen door de topopening naar buiten blazen."
+    },
+    "no": {
+      "description": "En liten, stilkløs saprotrof røyksopp som vokser spredt eller i små grupper på åpne gressmarker, beitemarker, plener, i parker og dyneforsenkninger. Den er vidt utbredt og vanlig i de tempererte områdene på den nordlige halvkule, inkludert Europa, Asia og Nord-Amerika, og er også registrert spredt på den sørlige halvkule.",
+      "cap": "Det finnes ingen hatt: hele fruktlegemet er en kuleformet til svakt sammentrykt ball, 1,5–3,5 cm bred og av og til opptil 5 cm. Som ung er den dekket av en glatt til fint filtet, rent hvit ytterhud (eksoperidium) som med alderen blir gulbrunlig til blekt oker og av og til sprekker opp i små felt. Ved modning, særlig i tørt vær, flasser eller løsner dette sprø ytterlaget i eggeskall-lignende flak og avdekker den glatte, papiraktige, matt blygrå til blågrå innerhuden (endoperidium). Innerhuden åpner seg i toppen med en liten, tilnærmet rund til frynsete pore (ofte rundt 9 mm eller bredere hos gamle eksemplarer) som sporene slipper ut gjennom.",
+      "hymenium": "Det er ingen skiver. Sporene utvikles innvendig i glebaen, som fyller hele fruktlegemet uten steril basis eller subgleba. Som ung er glebaen hvit og fast, blir så skitten gulaktig, deretter olivenbrun og til slutt en tørr, pulveraktig, mørkebrun spormasse ved modning.",
+      "stipe": "Den har verken stilk eller steril basis. Unge fruktlegemer sitter direkte på bakken, forankret av en liten basal dusk av hvite myceltråder; ved modning ryker dette festet, slik at den tørkede kulen ruller fritt i vinden.",
+      "flesh": "Fast, svampaktig og rent hvitt som ungt, senere mykere, gulaktig til olivenbrunt og til slutt en tørr, pulveraktig masse etter hvert som sporene modnes. Lukt og smak er ikke særpregede.",
+      "sporePrint": "Spormassen er brun til olivenbrun eller mørkebrun. Sporene er eggformede til nesten kuleformede eller bredt ellipsoide, 4,5–6,5 × 4–5,5 µm, tykkveggede, glatte til svært fint vortete, med en sentral oljedråpe og en vedvarende, tilspissende stilk på 7,5–11,5 µm. Kapillitietrådene er frie fremfor sammenvevde, rødbrune (oker i KOH), tykkveggede, opptil 25 µm brede, uten porer eller skillevegger, gaffelgreinet og avsmalnende mot skarpe spisser.",
+      "habitat": "Saprotrof på åpne, gressrike og ofte forstyrrede voksesteder: varige beitemarker, tørre til fuktige enger, gamle plener, parker, golfbaner, veikantsoner, dyneforsenkninger og sandjord, vanligvis spredt eller i små grupper. Den danner fruktlegemer fra juni til oktober i tempererte strøk, og gjennom hele soppsesongen i mildere klima.",
+      "uses": "Spiselig som ung, utelukkende mens det indre er helt fast og rent hvitt, men den beskjedne størrelsen og milde smaken gir liten matverdi. Så snart glebaen begynner å gulne eller mørkne, blir den uspiselig.",
+      "confusion": "Umodne eksemplarer av Bovista dermoxantha ligner som unge, men modner med en lysebrun til okerbrun innerhud og er festet med en enkelt mycelstreng i stedet for en dusk. Bovista nigrescens er større, får en svartbrun til mørkebrun innerhud og foretrekker fjellenger og skog. Bovista pila er også større, har en basal mycelstreng og slipper sporene gjennom uregelmessige sprekker i stedet for en toppore. Lycoperdon-arter som Lycoperdon perlatum har vorter eller pigger på ytterhuden og en steril basis. Giftige Scleroderma-arter som Scleroderma citrinum har en tykk, enlags hud og et mørkt, gråsvart marmorert indre allerede som små. Uåpnede knoller av dødelig giftige Amanita-arter som Amanita phalloides viser omrisset av hatt og skiver ved loddrett gjennomskjæring, mens en ekte røyksopp har et ensartet, strukturløst indre.",
+      "notes": "Ved modning løsner det inntørkede fruktlegemet fra sin basale myceldusk og ruller over åpen mark i vinden, mens regndråper eller bevegelse blåser sporer ut gjennom topporen."
+    },
+    "pl": {
+      "description": "Niewielki, beztrzonowy grzyb saprotroficzny o zamkniętym owocniku, rosnący w rozproszeniu lub w małych grupkach na otwartych terenach trawiastych, pastwiskach, trawnikach, w parkach i obniżeniach międzywydmowych. Jest szeroko rozpowszechniony i pospolity w strefie umiarkowanej półkuli północnej, w tym w Europie, Azji i Ameryce Północnej, a rzadziej notowany także na półkuli południowej.",
+      "cap": "Brak kapelusza: cały owocnik ma kształt kulisty do lekko spłaszczonego, o średnicy 1,5–3,5 cm, sporadycznie do 5 cm. Za młodu pokryty jest gładką do drobno filcowatej, czysto białą okrywą zewnętrzną (egzoperydium), która z wiekiem staje się płowożółta do bladoochrowej i czasem pęka na drobne poletka. W okresie dojrzałości, zwłaszcza przy suchej pogodzie, ta krucha warstwa zewnętrzna złuszcza się lub odpada płatami niczym skorupka jajka, odsłaniając gładką, papierowatą, matową ołowianoszarą do niebieskawoszarej okrywę wewnętrzną (endoperydium). Otwiera się ona na szczycie niewielkim, mniej więcej kolistym lub postrzępionym otworem (u starych owocników często szerokości około 9 mm lub większej), przez który wydostają się zarodniki.",
+      "hymenium": "Brak blaszek. Zarodniki powstają wewnątrz owocnika w glebie, która wypełnia cały owocnik bez części płonnej i bez subgleby. Za młodu gleba jest biała i jędrna, z czasem staje się brudnożółtawa, potem oliwkowobrązowa, a w pełnej dojrzałości przekształca się w suchą, pylistą, ciemnobrązową masę zarodników.",
+      "stipe": "Brak trzonu i brak części płonnej. Młode owocniki spoczywają bezpośrednio na ziemi, przytwierdzone u podstawy niewielką kępką białych strzępek grzybni; po dojrzeniu połączenie to pęka, a wyschnięta kulka swobodnie toczy się na wietrze.",
+      "flesh": "Za młodu jędrny, gąbczasty i czysto biały, w miarę dojrzewania zarodników mięknie, żółknie do oliwkowobrązowego, a na koniec przechodzi w suchą, pylistą masę. Zapach i smak nie są charakterystyczne.",
+      "sporePrint": "Wysyp zarodników w masie jest brązowy do oliwkowobrązowego lub ciemnobrązowego. Zarodniki są jajowate do niemal kulistych lub szeroko elipsoidalnych, 4,5–6,5 × 4–5,5 µm, grubościenne, gładkie do bardzo drobno brodawkowatych, z centralną kroplą tłuszczu i trwałym, zwężającym się trzoneczkiem długości 7,5–11,5 µm. Strzępki włośni są oddzielne, nieposplatane, czerwonobrązowe (ochrowe w KOH), grubościenne, do 25 µm szerokości, bez porów i przegród, dychotomicznie rozgałęzione i zwężające się ku ostrym zakończeniom.",
+      "habitat": "Saprotrof otwartych, trawiastych i często przekształconych siedlisk: trwałych pastwisk, suchych i wilgotnych łąk, starych trawników, parków, pól golfowych, przydroży, zagłębień międzywydmowych i gleb piaszczystych, zazwyczaj w rozproszeniu lub w małych grupkach. W strefie umiarkowanej owocnikuje od czerwca do października, a w łagodniejszym klimacie przez cały sezon grzybowy.",
+      "uses": "Jadalny wyłącznie za młodu, dopóki wnętrze jest całkowicie jędrne i czysto białe, jednak niewielkie rozmiary i łagodny smak sprawiają, że ma niewielką wartość kulinarną. Gdy gleba zaczyna żółknąć lub ciemnieć, staje się niesmaczny i niejadalny.",
+      "confusion": "Młode owocniki Bovista dermoxantha są początkowo podobne, ale w dojrzałości mają jasnobrązową do ochrowobrązowej okrywę wewnętrzną i przytwierdzają się pojedynczym sznurem grzybni zamiast kępki. Bovista nigrescens jest większa, wykształca czarnobrązową do ciemnobrązowej okrywę wewnętrzną i preferuje łąki górskie oraz lasy. Bovista pila jest również większa, ma bazalny sznur grzybniowy i uwalnia zarodniki przez nieregularne pęknięcia zamiast szczytowego otworu. Gatunki z rodzaju Lycoperdon, jak Lycoperdon perlatum, mają brodawki lub kolce na okrywie zewnętrznej oraz część płonną. Trujące gatunki z rodzaju Scleroderma, jak Scleroderma citrinum, mają grubą, jednowarstwową okrywę i ciemne, marmurkowate szaroczarne wnętrze już u małych owocników. Zamknięte młode owocniki śmiertelnie trujących muchomorów, takich jak Amanita phalloides, po pionowym przekrojeniu ukazują zarys kapelusza i blaszek, podczas gdy prawdziwy owocnik kulisty ma wnętrze jednolite i bez struktury.",
+      "notes": "Po dojrzeniu wyschnięty owocnik odrywa się od bazalnej kępki grzybni i toczy się z wiatrem po otwartym terenie, wyrzucając obłoczki zarodników przez szczytowy otwór pod wpływem kropli deszczu lub poruszenia."
+    },
+    "pt": {
+      "description": "Um pequeno fungo bufa-de-lobo saprótrofo e sem pé que cresce disperso ou em pequenos grupos em pastagens abertas, prados, relvados, parques e depressões dunares. É amplamente distribuído e comum nas regiões temperadas do hemisfério norte, incluindo Europa, Ásia e América do Norte, sendo também registado de forma esparsa no hemisfério sul.",
+      "cap": "Não tem chapéu: todo o corpo frutífero é uma esfera globosa a ligeiramente achatada, com 1,5–3,5 cm de diâmetro e ocasionalmente até 5 cm. Quando jovem, é revestido por uma película externa (exoperídio) lisa a finamente aveludada, branco puro, que com a idade passa a creme-amarelado ou castanho-claro e por vezes fende em pequenas placas. Na maturidade, sobretudo em tempo seco, esta camada externa quebradiça descama ou destaca-se em lâminas semelhantes a casca de ovo, expondo a película interna (endoperídio) lisa, papirácea, cinzento-chumbo mate a cinzento-azulado. Esta abre-se no ápice por um pequeno poro aproximadamente circular ou rasgado (frequentemente com cerca de 9 mm ou mais de largura em exemplares velhos) por onde escapam os esporos.",
+      "hymenium": "Não tem lâminas. Os esporos desenvolvem-se no interior, na gleba, que preenche todo o corpo frutífero sem base estéril nem subgleba. Branca e firme quando jovem, a gleba torna-se amarelada suja, depois castanho-olivácea e finalmente uma massa esporal seca, pulverulenta e castanho-escura na maturidade.",
+      "stipe": "Não existe pé nem base estéril. Os corpos frutíferos jovens assentam diretamente no solo, presos por um pequeno tufo basal de filamentos miceliais brancos; na maturidade esta ligação parte-se, deixando a esfera seca livre para rolar ao vento.",
+      "flesh": "Firme, esponjosa e branco puro quando jovem, tornando-se mais mole, amarelada a castanho-olivácea e por fim uma massa seca e pulverulenta à medida que os esporos amadurecem. O odor e o sabor não são distintos.",
+      "sporePrint": "A massa esporal é castanha a castanho-olivácea ou castanho-escura. Os esporos são ovoides a subglobosos ou largamente elipsoidais, 4,5–6,5 × 4–5,5 µm, de parede espessa, lisos a muito finamente verrugosos, com uma gotícula lipídica central e um pedicelo persistente e afilado de 7,5–11,5 µm de comprimento. Os filamentos do capilício são independentes e não entrelaçados, castanho-avermelhados (ocre em KOH), de parede espessa, até 25 µm de largura, sem poros nem septos, ramificados dicotomicamente e afilando até pontas agudas.",
+      "habitat": "Saprótrofo em habitats abertos, relvosos e frequentemente perturbados: pastagens permanentes, prados secos a húmidos, relvados antigos, parques, campos de golfe, bermas de estradas, depressões dunares e solos arenosos, geralmente disperso ou em pequenos grupos. Frutifica de junho a outubro nas regiões temperadas e durante toda a época de cogumelos em climas mais amenos.",
+      "uses": "Comestível quando jovem, estritamente enquanto o interior estiver completamente firme e branco puro, embora o seu tamanho pequeno e sabor suave lhe deem pouco valor culinário. Assim que a gleba começa a amarelecer ou escurecer, torna-se desagradável e não comestível.",
+      "confusion": "Exemplares imaturos de Bovista dermoxantha são semelhantes quando jovens, mas amadurecem com um endoperídio castanho-claro ou castanho-ocre e fixam-se por um único cordão micelial em vez de um tufo. Bovista nigrescens é maior, desenvolve um endoperídio castanho-enegrecido a castanho-escuro e prefere prados montanhosos e bosques. Bovista pila é também maior, tem um cordão micelial basal e liberta os esporos através de fendas ou rasgões irregulares em vez de um poro apical. Espécies de Lycoperdon como Lycoperdon perlatum têm verrugas ou espinhos na película externa e uma base estéril. Espécies tóxicas de Scleroderma como Scleroderma citrinum apresentam uma casca espessa de camada única e um interior escuro, marmoreado de cinzento a preto mesmo quando pequenas. Botões fechados de espécies mortais de Amanita como Amanita phalloides revelam ao corte vertical o contorno de um chapéu e lâminas, ao passo que um verdadeiro fungo bufa-de-lobo tem interior uniforme e sem estrutura.",
+      "notes": "Na maturidade, o corpo frutífero seco solta-se do seu tufo micelial basal e rola pelo terreno aberto impelido pelo vento, libertando baforadas de esporos pelo poro apical quando atingido por gotas de chuva ou movimento."
+    },
+    "ro": {
+      "description": "O ciupercă saprotrofă mică, lipsită de picior, care crește solitar sau în grupuri mici în pajiști deschise, pășuni, peluze, parcuri și depresiuni dintre dune. Este larg răspândită și frecventă în regiunile temperate ale emisferei nordice, inclusiv în Europa, Asia și America de Nord, și este consemnată mai rar și în emisfera sudică.",
+      "cap": "Nu are pălărie: întregul corp fructifer este o sferă globuloasă până la ușor turtită, cu diametrul de 1,5–3,5 cm și ocazional până la 5 cm. La tinerețe este acoperit de un înveliș extern (exoperidiu) neted până la fin pâslos, alb pur, care cu vârsta devine gălbui-crem până la brun pal și uneori se fisurează în mici plăcuțe. La maturitate, mai ales pe vreme uscată, acest strat extern fragil se exfoliază sau se desprinde în solzi asemănători cojii de ou, dezvăluind învelișul intern (endoperidiu) neted, papiráceu, cenușiu-plumburiu mat până la cenușiu-albăstrui. Acesta se deschide la vârf printr-un por mic, aproximativ circular sau zdrențuit (adesea de circa 9 mm sau mai mult lățime la exemplarele bătrâne), prin care ies sporii.",
+      "hymenium": "Nu are lamele. Sporii se formează în interior, în glebă, care umple întregul corp fructifer fără bază sterilă și fără subglebă. Albă și fermă la tinerețe, gleba devine gălbuie murdar, apoi brun-măslinie și în cele din urmă o masă sporală uscată, pulverulentă și brun-închisă la maturitate.",
+      "stipe": "Nu are picior și nici bază sterilă. Corpurile fructifere tinere stau direct pe sol, ancorate printr-un mic smoc bazal de filamente miceliene albe; la maturitate această legătură se rupe, lăsând sfera uscată să se rostogolească liber în vânt.",
+      "flesh": "Fermă, spongioasă și alb pur la tinerețe, devenind mai moale, gălbuie până la brun-măslinie și în cele din urmă o masă uscată, pulverulentă pe măsură ce sporii se maturizează. Mirosul și gustul nu sunt distinctive.",
+      "sporePrint": "Masa sporală este brună până la brun-măslinie sau brun-închisă. Sporii sunt ovoizi până la subglobuloși sau larg elipsoidali, 4,5–6,5 × 4–5,5 µm, cu perete gros, netezi până la foarte fin verucoși, cu o picătură uleioasă centrală și un pedicel persistent, subțiat, lung de 7,5–11,5 µm. Filamentele capilițiului sunt separate, nu împletite, brun-roșcat (ocru în KOH), cu perete gros, late până la 25 µm, fără pori și septuri, ramificate dihotomic și ascuțite la vârfuri.",
+      "habitat": "Saprotrofă în habitate deschise, ierboase și adesea perturbate: pășuni permanente, pajiști uscate până la umede, peluze vechi, parcuri, terenuri de golf, margini de drum, depresiuni dintre dune și soluri nisipoase, de obicei dispersată sau în grupuri mici. Fructifică din iunie până în octombrie în regiunile temperate și pe tot parcursul sezonului de ciuperci în climatele mai blânde.",
+      "uses": "Comestibilă doar la tinerețe, strict cât timp interiorul este complet ferm și alb pur, însă dimensiunile mici și gustul slab îi conferă o valoare culinară redusă. De îndată ce gleba începe să îngălbenească sau să se închidă la culoare, devine neplăcută și necomestibilă.",
+      "confusion": "Exemplarele imature de Bovista dermoxantha seamănă la tinerețe, dar la maturitate au un endoperidiu brun deschis până la brun-ocru și sunt ancorate printr-un singur cordon micelian în loc de smoc. Bovista nigrescens este mai mare, dezvoltă un endoperidiu brun-negricios până la brun-închis și preferă pajiștile montane și pădurile. Bovista pila este de asemenea mai mare, are un cordon micelian bazal și eliberează sporii prin fisuri sau rupturi neregulate, nu printr-un por apical. Speciile de Lycoperdon, precum Lycoperdon perlatum, au veruci sau spini pe învelișul extern și o bază sterilă. Speciile toxice de Scleroderma, precum Scleroderma citrinum, au un înveliș gros dintr-un singur strat și un interior întunecat, marmorat cenușiu spre negru chiar și când sunt mici. Exemplarele nedeschise ale speciilor mortale de Amanita, precum Amanita phalloides, dezvăluie în secțiune verticală conturul pălăriei și al lamelelor, în timp ce o ciupercă din acest grup are un interior uniform și lipsit de structuri.",
+      "notes": "La maturitate, corpul fructifer uscat se desprinde de smocul său micelian bazal și se rostogolește pe terenul deschis purtat de vânt, eliberând nori de spori prin porul apical la impactul picăturilor de ploaie sau la mișcare."
+    },
+    "ru": {
+      "description": "Небольшой бесстебельный сапротрофный гриб-дождевик, растущий рассеянно или небольшими группами на открытых лугах, пастбищах, газонах, в парках и междюнных понижениях. Широко распространён и обычен в умеренных областях Северного полушария, включая Европу, Азию и Северную Америку, а также изредка отмечается в Южном полушарии.",
+      "cap": "Шляпка отсутствует: всё плодовое тело представляет собой шаровидный или слегка приплюснутый шар диаметром 1,5–3,5 см, изредка до 5 см. В молодости оно покрыто гладкой или мелковойлочной, чисто-белой наружной оболочкой (экзоперидием), которая с возрастом становится светло-охристой или бледно-коричневатой и иногда растрескивается на мелкие участки. При созревании, особенно в сухую погоду, этот хрупкий наружный слой отслаивается или шелушится пластинками наподобие яичной скорлупы, обнажая гладкую, бумагообразную, матовую свинцово-серую или сизовато-серую внутреннюю оболочку (эндоперидий). Внутренняя оболочка открывается на вершине небольшим, примерно округлым или надорванным отверстием (у старых экземпляров часто около 9 мм и более в ширину), через которое выходят споры.",
+      "hymenium": "Пластинки отсутствуют. Споры развиваются внутри в глебе, заполняющей всё плодовое тело без стерильного основания и субглебы. В молодости глеба белая и плотная, затем становится грязновато-желтоватой, позже оливково-коричневой и к зрелости превращается в сухую, порошковидную тёмно-коричневую споровую массу.",
+      "stipe": "Ножка и стерильное основание отсутствуют. Молодые плодовые тела сидят прямо на земле, прикрепляясь небольшим базальным пучком белых мицелиальных нитей; при созревании это крепление обрывается, и высохший шарик свободно перекатывается ветром.",
+      "flesh": "В молодости плотная, губчатая и чисто-белая, по мере созревания спор становится более мягкой, желтоватой до оливково-коричневой и в конечном итоге превращается в сухую порошковидную массу. Запах и вкус невыразительные.",
+      "sporePrint": "Споровая масса коричневая, оливково-коричневая или тёмно-коричневая. Споры яйцевидные до почти шаровидных или широкоэллипсоидные, 4,5–6,5 × 4–5,5 мкм, толстостенные, гладкие или очень мелкобородавчатые, с центральной масляной каплей и сохраняющейся, сужающейся ножкой длиной 7,5–11,5 мкм. Нити капиллиция обособленные, а не переплетённые, красновато-коричневые (охристые в KOH), толстостенные, шириной до 25 мкм, без пор и перегородок, дихотомически ветвящиеся и сужающиеся к острым концам.",
+      "habitat": "Сапротроф на открытых, травянистых и часто нарушенных местообитаниях: постоянных пастбищах, сухих и влажных лугах, старых газонах, в парках, на полях для гольфа, обочинах дорог, в междюнных понижениях и на песчаных почвах, обычно рассеянно или небольшими группами. В умеренных широтах плодоносит с июня по октябрь, а в более мягком климате — на протяжении всего грибного сезона.",
+      "uses": "Съедобен только в молодости, строго пока внутренность остаётся полностью плотной и чисто-белой, однако из-за малого размера и слабого вкуса имеет незначительную кулинарную ценность. Как только глеба начинает желтеть или темнеть, гриб становится неприятным и несъедобным.",
+      "confusion": "Незрелые экземпляры Bovista dermoxantha похожи в молодости, но при созревании имеют светло-коричневый или охристо-коричневый эндоперидий и прикрепляются одиночным мицелиальным тяжом вместо пучка. Bovista nigrescens крупнее, образует чёрно-коричневый или тёмно-коричневый эндоперидий и предпочитает горные луга и леса. Bovista pila также крупнее, имеет базальный мицелиальный тяж и высвобождает споры через неправильные трещины или разрывы, а не через вершинное отверстие. Виды рода Lycoperdon, такие как Lycoperdon perlatum, имеют бородавки или шипики на наружной оболочке и стерильное основание. Ядовитые виды рода Scleroderma, например Scleroderma citrinum, обладают толстой однослойной оболочкой и тёмной, серо-чёрной мраморной мякотью уже в малом возрасте. Нераскрывшиеся яйца смертельно ядовитых видов Amanita, таких как Amanita phalloides, на вертикальном разрезе показывают очертания шляпки и пластинок, тогда как настоящий дождевик внутри однороден и лишён структуры.",
+      "notes": "При созревании высохшее плодовое тело отделяется от базального пучка мицелия и перекатывается ветром по открытой поверхности, выпуская облачка спор через вершинное отверстие при ударах капель дождя или движении."
+    },
+    "sk": {
+      "description": "Drobná saprotrofná bruchatkovitá huba bez hlúbika, ktorá rastie roztrúsene alebo v malých skupinkách na otvorených trávnatých plochách, pasienkoch, trávnikoch, v parkoch a na piesočných dunách. Je rozšírená a hojná v miernom pásme severnej pologule vrátane Európy, Ázie a Severnej Ameriky a zriedkavejšie sa vyskytuje aj na južnej pologuli.",
+      "cap": "Nemá klobúk: celá plodnica je guľovitá až mierne stlačená, s priemerom 1,5–3,5 cm, výnimočne až 5 cm. Za mladi ju pokrýva hladká až jemne plstnatá, čisto biela vonkajšia okrovka (exoperídium), ktorá vekom žltne do žltkastokrémova až bledookrova a občas sa rozpukáva na drobné políčka. V dospelosti, najmä za suchého počasia, sa táto krehká vonkajšia vrstva odlupuje v škrupinovitých lupienkoch alebo plátoch a odhaľuje hladkú, papierovitú, matnú olovenosivú až modrastosivú vnútornú okrovku (endoperídium). Vnútorná okrovka sa na vrchole otvára malým, približne kruhovitým až rozstrapkaným otvorom (u starých plodníc často okolo 9 mm i viac širokým), ktorým sa uvoľňujú výtrusy.",
+      "hymenium": "Nemá lupene. Výtrusy sa tvoria vnútri plodnice v glebe, ktorá vypĺňa celú plodnicu bez sterilnej bázy a bez subgleby. Za mladi je gleba biela a pevná, postupne prechádza do špinavožltkastej, potom olivovohnedej a v zrelosti sa mení na suchý, práškovitý tmavohnedý výtrusný prach.",
+      "stipe": "Hlúbik ani sterilná báza nie sú vyvinuté. Mladé plodnice sedia priamo na zemi, prichytené drobným zväzkom bielych mycéliových vlákien na báze; v dospelosti sa toto prichytenie pretrhne a vyschnutá plodnica sa voľne kotúľa vo vetre.",
+      "flesh": "Za mladi je dužina pevná, pružná a čisto biela, počas dozrievania výtrusov mäkne, žltne až olivovohnedne a napokon sa mení na suchú práškovitú hmotu. Vôňa a chuť nie sú výrazné.",
+      "sporePrint": "Výtrusný prach je hnedý až olivovohnedý alebo tmavohnedý. Výtrusy sú vajcovité až takmer guľovité alebo široko elipsoidné, 4,5–6,5 × 4–5,5 µm, hrubostenné, hladké až veľmi jemne bradavičnaté, s centrálnou tukovou kvapkou a vytrvalou zužujúcou sa stopkou dlhou 7,5–11,5 µm. Vlákna kapilícia sú oddelené, neprepletené, červenohnedé (v KOH okrové), hrubostenné, široké do 25 µm, bez pórov a priehradiek, vidlicovito rozkonárené a zužujúce sa do ostrých hrotov.",
+      "habitat": "Saprotrofná huba otvorených, trávnatých a často narušených stanovíšť: trvalých pasienkov, suchých až vlhkých lúk, starých trávnikov, parkov, golfových ihrísk, okrajov ciest, medzidunových zníženín a piesočnatých pôd, zvyčajne roztrúsene alebo v malých skupinkách. V miernom pásme plodí od júna do októbra, v miernejšom podnebí počas celej hubárskej sezóny.",
+      "uses": "Jedlá je iba za mladi, kým je vnútro úplne pevné a čisto biele, no pre drobné rozmery a nevýraznú chuť má malú kuchynskú hodnotu. Keď gleba začne žltnúť alebo tmavnúť, stáva sa nechutnou a nejedlou.",
+      "confusion": "Mladé plodnice druhu Bovista dermoxantha sa jej za mladi podobajú, no v dospelosti majú svetlohnedú až okrovohnedú vnútornú okrovku a k podkladu sú prichytené jedným mycéliovým povrazcom namiesto zväzku vlákien. Fúkavec černejúci (Bovista nigrescens) je väčší, jeho vnútorná okrovka tmavne do čiernohneda až tmavohneda a uprednostňuje horské lúky a lesy. Bovista pila je takisto väčšia, má bazálny mycéliový povrazec a výtrusy uvoľňuje nepravidelnými trhlinami namiesto vrcholového otvoru. Prášnice rodu Lycoperdon, napríklad prášnica bradavičnatá (Lycoperdon perlatum), majú na vonkajšej okrovke bradavky alebo ostne a vyvinutú sterilnú bázu. Jedovaté pestrece rodu Scleroderma, napríklad pestrec obyčajný (Scleroderma citrinum), majú hrubú jednovrstvovú kožovitú okrovku a tmavé, mramorované sivočierne vnútro už v mladosti. Neotvorené mladé plodnice smrteľne jedovatých muchotrávok, napríklad muchotrávky zelenej (Amanita phalloides), na pozdĺžnom reze odhalia obrys klobúka a lupeňov, kým pravá bruchatkovitá huba má vnútro jednotné a bez štruktúry.",
+      "notes": "V zrelosti sa vyschnutá plodnica oddelí od bazálneho zväzku mycéliových vlákien a vietor ju kotúľa po otvorenom teréne, pričom pri dopade dažďových kvapiek alebo pohybe vyfukuje výtrusy cez vrcholový otvor."
+    },
+    "sl": {
+      "description": "Majhna, saprotrofna prašničasta goba brez beta, ki raste raztreseno ali v manjših skupinah na odprtih traviščih, pašnikih, tratach, v parkih in medsipinskih kotanjah. Široko je razširjena in pogosta v zmernih območjih severne poloble, vključno z Evropo, Azijo in Severno Ameriko, redkeje pa jo beležijo tudi na južni polobli.",
+      "cap": "Klobuka nima: celotno trosišče je kroglasto do rahlo sploščeno, široko 1,5–3,5 cm, občasno do 5 cm. Mlado pokriva gladka do drobno polstena, čisto bela zunanja ovojnica (eksoperidij), ki s starostjo postane bledo okrasta do svetlo rjavkasta in včasih razpoka v drobne plošče. Ob zrelosti, zlasti v suhem vremenu, se ta krhka zunanja plast lušči ali odlepi v ploščah, podobnih jajčni lupini, in razkrije gladko, papirnato, mat svinčeno sivo do modrikasto sivo notranjo ovojnico (endoperidij). Notranja ovojnica se na vrhu odpre z majhno, približno okroglo do nacefrano odprtino (pri starih primerkih pogosto široko okoli 9 mm ali več), skozi katero uhajajo trosi.",
+      "hymenium": "Lističev nima. Trosi nastajajo znotraj v glebi, ki zapolnjuje celotno trosišče brez sterilne osnove ali subglebe. Mlada gleba je bela in čvrsta, nato postane umazano rumenkasta, pozneje olivno rjava in ob zrelosti končno suha, prašnata, temno rjava trosna masa.",
+      "stipe": "Beta in sterilne osnove nima. Mlada trosišča sedijo neposredno na tleh, pritrjena z majhnim bazalnim šopkom belih micelijskih niti; ob zrelosti se ta pritrditev pretrga, tako da se posušena kroglica prosto kotali v vetru.",
+      "flesh": "Meso je v mladosti čvrsto, gobasto in čisto belo, med zorenjem trosov pa se zmehča, porumeni do olivno rjave barve in na koncu spremeni v suho, prašnato maso. Vonj in okus nista izrazita.",
+      "sporePrint": "Trosna masa je rjava do olivno rjava ali temno rjava. Trosi so jajčasti do skoraj kroglasti ali široko elipsoidni, 4,5–6,5 × 4–5,5 µm, debelostenski, gladki do zelo drobno bradavičasti, z osrednjo oljno kapljico in obstojnim, zožujočim se pecljem, dolgim 7,5–11,5 µm. Niti kapilicija so ločene in ne prepletene, rdečkasto rjave (okrate v KOH), debelostenske, široke do 25 µm, brez por in pregrad, dihotomno razvejane ter zožene v ostre konice.",
+      "habitat": "Saprotrofna na odprtih, travnatih in pogosto motenih rastiščih: trajnih pašnikih, suhih do vlažnih travnikih, starih tratah, parkih, igriščih za golf, obcestnih robovih, medsipinskih kotanjah in peščenih tleh, običajno raztreseno ali v manjših skupinah. V zmernih območjih obrodi od junija do oktobra, v milejših podnebjih pa skozi vso gobarsko sezono.",
+      "uses": "Užitna je le mlada, strogo dokler je notranjost popolnoma čvrsta in čisto bela, vendar ji majhnost in blag okus dajeta malo kulinarične vrednosti. Takoj ko gleba začne rumeneti ali temneti, postane neokusna in neužitna.",
+      "confusion": "Nezrela Bovista dermoxantha je v mladosti podobna, vendar dozori s svetlo rjavo do okrasto rjavo notranjo ovojnico in je pritrjena z eno samo micelijsko vrvico namesto s šopkom. Bovista nigrescens je večja, razvije črnikasto rjavo do temno rjavo notranjo ovojnico ter daje prednost gorskim travnikom in gozdovom. Bovista pila je prav tako večja, ima bazalno micelijsko vrvico in sprošča trose skozi nepravilne razpoke namesto skozi temensko odprtino. Vrste rodu Lycoperdon, kot je Lycoperdon perlatum, imajo na zunanji ovojnici bradavice ali bodicami podobne izrastke ter sterilno osnovo. Strupene vrste rodu Scleroderma, kot je Scleroderma citrinum, imajo debelo enoslojno ovojnico in že pri majhnih primerkih temno, sivo-črno marmorirano notranjost. Neodprti jajčasti primerki smrtno strupenih vrst rodu Amanita, kot je Amanita phalloides, v navpičnem prerezu razkrijejo obris klobuka in lističev, medtem ko ima prava prašnica enotno, brezstrukturno notranjost.",
+      "notes": "Ob zrelosti se posušeno trosišče odlepi od svojega bazalnega micelijskega šopka in se v vetru kotali po odprtih tleh, pri čemer ob udarcih dežnih kapelj ali premikanju skozi temensko odprtino izpihuje trose."
+    },
+    "sr": {
+      "description": "Малена сапротрофна пухара без дршке која расте појединачно или у мањим групама на отвореним травњацима, пашњацима, травњацима, у парковима и удубљењима међу динама. Широко је распрострањена и честа у умереним областима северне хемисфере, укључујући Европу, Азију и Северну Америку, а ређе се бележи и на јужној хемисфери.",
+      "cap": "Нема шешира: цело плодно тело је лоптасто до благо спљоштено, широко 1,5–3,5 cm, повремено до 5 cm. У младости га прекрива глатка до ситно пустенаста, чисто бела спољашња опна (егзоперидијум) која старењем постаје жућкастосмеђа до бледоокер и понекад пуца на ситна поља. У зрелости, нарочито по сувом времену, тај крхки спољашњи слој се љушти или отпада у љуспама налик љусци јајета, откривајући глатку, папирнату, мат оловносиву до плавкастосиву унутрашњу опну (ендоперидијум). Унутрашња опна се на врху отвара малом, приближно округлом до исцепаном пором (код старих примерака често широком око 9 mm или више) кроз коју излазе споре.",
+      "hymenium": "Нема листића. Споре се развијају изнутра у глеби која испуњава цело плодно тело без стерилне основе или субглебе. У младости је глеба бела и чврста, затим постаје прљаво жућкаста, потом маслинастосмеђа и на крају у зрелости сува, прашкаста, тамносмеђа маса спора.",
+      "stipe": "Нема дршке ни стерилне основе. Млада плодна тела седе директно на тлу, причвршћена малим базалним чуперком белих мицелијских нити; у зрелости се та веза прекида, па се осушена лоптица слободно котрља на ветру.",
+      "flesh": "Чврсто, сунђерасто и чисто бело у младости, а сазревањем спора постаје мекше, жућкасто до маслинастосмеђе и на крају сува, прашкаста маса. Мирис и укус нису карактеристични.",
+      "sporePrint": "Маса спора је смеђа до маслинастосмеђа или тамносмеђа. Споре су јајолике до готово лоптасте или широко елипсоидне, 4,5–6,5 × 4–5,5 µm, дебелих зидова, глатке до врло ситно брадавичасте, са средишњом уљном капљицом и постојаном, сужавајућом дршком дугом 7,5–11,5 µm. Нити капилицијума су одвојене, а не испреплетене, црвенкастосмеђе (окер у KOH), дебелих зидова, широке до 25 µm, без пора и преграда, дихотомно разгранате и сужене у оштре врхове.",
+      "habitat": "Сапротрофна на отвореним, травнатим и често нарушеним стаништима: сталним пашњацима, сувим до влажним ливадама, старим травњацима, парковима, голф-теренима, уз ивице путева, у удубљењима међу динама и на песковитим земљиштима, обично расуто или у малим групама. У умереним областима плодоноси од јуна до октобра, а у блажим климама током целе гљиварске сезоне.",
+      "uses": "Јестива само у младости, строго док је унутрашњост потпуно чврста и чисто бела, али јој мала величина и благ укус дају малу кулинарску вредност. Чим глеба почне да жути или тамни, постаје неукусна и нејестива.",
+      "confusion": "Незрела Bovista dermoxantha је слична у младости, али сазрева са светлосмеђом до окерсмеђом унутрашњом опном и причвршћена је једном мицелијском врпцом уместо чуперка. Bovista nigrescens је већа, развија црнкастосмеђу до тамносмеђу унутрашњу опну и преферира планинске ливаде и шуме. Bovista pila је такође већа, има базалну мицелијску врпцу и ослобађа споре кроз неправилне пукотине уместо вршне поре. Врсте рода Lycoperdon, попут Lycoperdon perlatum, имају брадавице или бодље на спољашњој опни и стерилну основу. Отровне врсте рода Scleroderma, попут Scleroderma citrinum, имају дебелу једнослојну опну и тамну, сивоцрно мраморирану унутрашњост чак и када су мале. Неотворени примерци смртоносних врста рода Amanita, попут Amanita phalloides, при уздужном пресеку откривају обрис шешира и листића, док права пухара има уједначену унутрашњост без структуре.",
+      "notes": "У зрелости се осушено плодно тело одваја од свог базалног мицелијског чуперка и котрља по отвореном тлу ношено ветром, избацујући споре кроз вршну пору при удару кишних капи или померању."
+    },
+    "sv": {
+      "description": "En liten, fotlös saprotrof röksvamp som växer spridd eller i små grupper på öppna gräsmarker, betesmarker, gräsmattor, i parker och dynsänkor. Den är vitt utbredd och vanlig i norra halvklotets tempererade delar, däribland Europa, Asien och Nordamerika, och förekommer även glest på södra halvklotet.",
+      "cap": "Det finns ingen hatt: hela fruktkroppen är ett klotrunt till svagt tillplattat klot, 1,5–3,5 cm brett och ibland upp till 5 cm. Som ung täcks den av en slät till fint filtad, rent vit ytterhud (exoperidium) som med åldern blir sämskfärgad till blekt brunaktig och ibland spricker upp i små fält. Vid mognad, särskilt i torrt väder, flagnar eller lossnar detta spröda yttre skikt i äggskalsliknande flak och blottar den släta, pappersartade, matt blygrå till blågrå innerhuden (endoperidium). Innerhuden öppnar sig i toppen med en liten, ungefär rund till fransig por (ofta omkring 9 mm eller mer bred hos gamla exemplar) genom vilken sporerna släpps ut.",
+      "hymenium": "Det finns inga skivor. Sporerna bildas inuti fruktkroppen i gleban, som fyller hela fruktkroppen utan steril bas eller subgleba. Som ung är gleban vit och fast, blir sedan smutsigt gulaktig, därefter olivbrun och slutligen en torr, pudrig, mörkbrun spormassa vid mognad.",
+      "stipe": "Det finns varken fot eller steril bas. Unga fruktkroppar sitter direkt på marken, fästa med en liten basal tofs av vita myceltrådar; vid mognad brister detta fäste så att den torkade bollen rullar fritt i vinden.",
+      "flesh": "Fast, svampigt och rent vitt som ungt, senare mjukare, gulaktigt till olivbrunt och slutligen en torr, pudrig massa när sporerna mognar. Lukt och smak är inte utmärkande.",
+      "sporePrint": "Spormassan är brun till olivbrun eller mörkbrun. Sporerna är äggrunda till nästan klotrunda eller brett ellipsoida, 4,5–6,5 × 4–5,5 µm, tjockväggiga, släta till mycket fint vårtiga, med en central oljedroppe och en kvarsittande, avsmalnande skaftrest på 7,5–11,5 µm. Kapillitietrådarna är fria snarare än sammanflätade, rödbruna (ockrafärgade i KOH), tjockväggiga, upp till 25 µm breda, utan porer eller skiljeväggar, gaffelgrenade och avsmalnande till vassa spetsar.",
+      "habitat": "Saprotrof på öppna, gräsrika och ofta påverkade marker: permanenta betesmarker, torra till fuktiga ängar, gamla gräsmattor, parker, golfbanor, vägkanter, dynsänkor och sandiga jordar, vanligen spridd eller i små grupper. Den bildar fruktkroppar från juni till oktober i tempererade områden och under hela svampsäsongen i mildare klimat.",
+      "uses": "Ätlig som ung, strikt medan det inre är helt fast och rent vitt, men dess ringa storlek och milda smak ger litet matvärde. Så snart gleban börjar gulna eller mörkna blir den oätlig.",
+      "confusion": "Omogna exemplar av Bovista dermoxantha liknar den som unga, men mognar med en ljusbrun till ockrabrun innerhud och sitter fästa med en enkel mycelsträng i stället för en tofs. Bovista nigrescens är större, får en svartbrun till mörkbrun innerhud och föredrar fjäll- eller bergsängar och skogsmark. Bovista pila är också större, har en basal mycelsträng och släpper ut sporerna genom oregelbundna sprickor i stället för en topppor. Lycoperdon-arter som Lycoperdon perlatum har vårtor eller taggar på ytterhuden och en steril bas. Giftiga Scleroderma-arter som Scleroderma citrinum har en tjock, enskiktad hud och ett mörkt, gråsvart marmorerat inre redan som små. Outslagna ägg av dödligt giftiga Amanita-arter som Amanita phalloides visar konturen av hatt och skivor vid längdsnitt, medan en äkta röksvamp har ett enhetligt, strukturlöst inre.",
+      "notes": "Vid mognad lossnar den torkade fruktkroppen från sin basala myceltofs och rullar över öppen mark med vinden, varvid regndroppar eller rörelse puffar ut sporer genom toppporen."
+    },
+    "tr": {
+      "description": "Açık çayırlarda, meralarda, çimenliklerde, parklarda ve kumul çukurlarında dağınık ya da küçük gruplar hâlinde yetişen küçük, sapsız, saprotrof bir puf mantarıdır. Avrupa, Asya ve Kuzey Amerika dâhil Kuzey Yarımküre'nin ılıman bölgelerinde yaygın ve boldur; Güney Yarımküre'de de seyrek olarak kaydedilmiştir.",
+      "cap": "Şapka yoktur: tüm meyve gövdesi 1,5–3,5 cm, nadiren 5 cm çapında küresel ile hafif basık bir top şeklindedir. Gençken pürüzsüz ile ince keçemsi, saf beyaz bir dış zarla (ekzoperidyum) kaplıdır; yaşlandıkça devetüyü veya açık kahverengimsi renge döner ve bazen küçük parçalara çatlar. Olgunlaştığında, özellikle kuru havalarda, bu kırılgan dış tabaka yumurta kabuğu gibi pullar veya tabakalar hâlinde soyulup dökülür ve pürüzsüz, kâğıtsı, mat kurşuni gri ile mavimsi gri iç zarı (endoperidyum) ortaya çıkarır. İç zar tepede sporların dışarı çıktığı küçük, yaklaşık dairesel veya yırtık kenarlı bir delikle (yaşlı örneklerde genellikle 9 mm veya daha geniş) açılır.",
+      "hymenium": "Lamel yoktur. Sporlar, steril taban veya subgleba olmaksızın tüm meyve gövdesini dolduran glebanın içinde gelişir. Gençken beyaz ve sert olan gleba zamanla kirli sarımsı, ardından zeytin kahverengisi olur ve olgunlukta kuru, toz hâlinde koyu kahverengi bir spor kütlesine dönüşür.",
+      "stipe": "Sap ve steril taban yoktur. Genç meyve gövdeleri doğrudan toprağa oturur ve tabanda beyaz miselyum ipliklerinden oluşan küçük bir tutamla tutunur; olgunlukta bu bağlantı kopar ve kurumuş top rüzgârda serbestçe yuvarlanır.",
+      "flesh": "Gençken sert, süngerimsi ve saf beyazdır; sporlar olgunlaştıkça yumuşar, sarımsıdan zeytin kahverengisine döner ve sonunda kuru, tozlu bir kütleye dönüşür. Koku ve tat belirgin değildir.",
+      "sporePrint": "Spor kütlesi kahverengiden zeytin kahverengisine veya koyu kahverengiye çalar. Sporlar yumurtamsı ile neredeyse küresel veya geniş elipsoidal, 4,5–6,5 × 4–5,5 µm, kalın çeperli, pürüzsüz ile çok ince siğillidir; merkezî bir yağ damlacığına ve 7,5–11,5 µm uzunluğunda kalıcı, sivrilen bir sapçığa (pedisel) sahiptir. Kapillisyum iplikleri birbirine dolanmış değil ayrıktır, kırmızımsı kahverengi (KOH içinde okra), kalın çeperli, 25 µm'ye kadar genişlikte, gözeneksiz ve bölmesizdir; çatallı dallanır ve keskin uçlara incelir.",
+      "habitat": "Açık, çimenli ve sıklıkla bozulmuş yaşam alanlarında saprotroftur: kalıcı meralar, kuru ile nemli çayırlar, eski çimenlikler, parklar, golf sahaları, yol kenarları, kumul çukurları ve kumlu topraklarda genellikle dağınık veya küçük gruplar hâlinde bulunur. Ilıman bölgelerde hazirandan ekime kadar, daha ılıman iklimlerde ise mantar mevsimi boyunca meyve verir.",
+      "uses": "Yalnızca gençken, kesinlikle içi tamamen sert ve saf beyaz olduğu sürece yenilebilir; ancak küçük boyutu ve hafif tadı nedeniyle mutfak değeri düşüktür. Gleba sararmaya veya koyulaşmaya başladığında tatsız ve yenmez hâle gelir.",
+      "confusion": "Genç Bovista dermoxantha başlangıçta benzerdir, ancak olgunlukta açık kahverengi veya okra kahverengi bir iç zara sahip olur ve bir tutam yerine tek bir miselyum kordonuyla tutunur. Bovista nigrescens daha büyüktür, siyahımsı kahverengi ile koyu kahverengi bir iç zar geliştirir ve dağ çayırları ile ormanları tercih eder. Bovista pila da daha büyüktür, tabanda bir miselyum kordonuna sahiptir ve sporlarını tepe deliği yerine düzensiz çatlaklar veya yırtıklarla salar. Lycoperdon perlatum gibi Lycoperdon türlerinin dış zarında siğiller veya dikenler ve steril bir taban bulunur. Scleroderma citrinum gibi zehirli Scleroderma türleri kalın, tek katmanlı bir kabuğa ve küçükken bile koyu, gri-siyah mermer görünümlü bir iç yapıya sahiptir. Amanita phalloides gibi ölümcül Amanita türlerinin açılmamış yumurtaları dikey kesildiğinde şapka ve lamel taslağını gösterir; gerçek bir puf mantarının içi ise tamamen tekdüze ve yapısızdır.",
+      "notes": "Olgunlaştığında kurumuş meyve gövdesi tabandaki miselyum tutamından ayrılır ve rüzgârla açık arazide yuvarlanarak yağmur damlaları veya hareketle çarpıldığında tepe deliğinden spor bulutları püskürtür."
+    },
+    "uk": {
+      "description": "Невеликий безніжковий сапротрофний гриб-дощовик, що росте розсіяно або невеликими групами на відкритих луках, пасовищах, газонах, у парках і міждюнних пониженнях. Широко поширений і звичайний у помірних регіонах Північної півкулі, зокрема в Європі, Азії та Північній Америці, а також спорадично трапляється в Південній півкулі.",
+      "cap": "Шапинка відсутня: усе плодове тіло має вигляд кулястої або злегка приплюснутої кульки діаметром 1,5–3,5 см, інколи до 5 см. У молодості воно вкрите гладенькою або дрібноповстистою, чисто-білою зовнішньою оболонкою (екзоперидієм), яка з віком стає світло-вохристою або блідо-коричнюватою й інколи розтріскується на дрібні ділянки. Під час дозрівання, особливо в суху погоду, цей крихкий зовнішній шар відшаровується або облуплюється пластівцями, подібними до яєчної шкаралупи, оголюючи гладеньку, папероподібну, матову свинцево-сіру або сизувато-сіру внутрішню оболонку (ендоперидій). Внутрішня оболонка відкривається на верхівці невеликим, приблизно округлим або надірваним отвором (у старих екземплярів часто близько 9 мм і більше завширшки), крізь який виходять спори.",
+      "hymenium": "Пластинки відсутні. Спори формуються всередині в глебі, яка заповнює все плодове тіло без стерильної основи та субглеби. У молодості глеба біла й щільна, згодом стає брудно-жовтуватою, потім оливково-коричневою і при дозріванні перетворюється на суху, порошкоподібну темно-коричневу спорову масу.",
+      "stipe": "Ніжка та стерильна основа відсутні. Молоді плодові тіла сидять безпосередньо на ґрунті, прикріплюючись невеликим базальним пучком білих міцеліальних ниток; при дозріванні це кріплення обривається, і висохла кулька вільно перекочується вітром.",
+      "flesh": "У молодості щільна, губчаста й чисто-біла, у міру дозрівання спор стає м'якшою, жовтуватою до оливково-коричневої та врешті перетворюється на суху порошкоподібну масу. Запах і смак невиразні.",
+      "sporePrint": "Спорова маса коричнева, оливково-коричнева або темно-коричнева. Спори яйцеподібні до майже кулястих або широко еліпсоїдні, 4,5–6,5 × 4–5,5 мкм, товстостінні, гладенькі або дуже дрібнобородавчасті, з центральною олійною краплею та стійкою, звуженою ніжкою завдовжки 7,5–11,5 мкм. Нитки капіліцію відокремлені, а не переплетені, червонувато-коричневі (вохристі в KOH), товстостінні, завширшки до 25 мкм, без пор і перегородок, дихотомічно розгалужені та звужені до гострих кінчиків.",
+      "habitat": "Сапротроф у відкритих, трав'янистих і часто порушених оселищах: на постійних пасовищах, сухих і вологих луках, старих газонах, у парках, на полях для гольфу, узбіччях доріг, у міждюнних пониженнях і на піщаних ґрунтах, зазвичай розсіяно або невеликими групами. У помірних регіонах плодоносить із червня по жовтень, а в м'якшому кліматі — протягом усього грибного сезону.",
+      "uses": "Їстівний лише в молодості, суворо доки внутрішня частина залишається цілком щільною та чисто-білою, проте через невеликі розміри й слабкий смак має незначну кулінарну цінність. Щойно глеба починає жовтіти або темніти, гриб стає неприємним і неїстівним.",
+      "confusion": "Незрілі екземпляри Bovista dermoxantha подібні в молодості, але при дозріванні мають світло-коричневий або вохристо-коричневий ендоперидій і прикріплюються поодиноким міцеліальним тяжем замість пучка. Bovista nigrescens більша, утворює чорно-коричневий або темно-коричневий ендоперидій і надає перевагу гірським лукам та лісам. Bovista pila також більша, має базальний міцеліальний тяж і вивільняє спори крізь неправильні тріщини чи розриви, а не крізь верхівковий отвір. Види роду Lycoperdon, такі як Lycoperdon perlatum, мають бородавки або шипики на зовнішній оболонці та стерильну основу. Отруйні види роду Scleroderma, як-от Scleroderma citrinum, мають товсту одношарову оболонку й темну, сіро-чорну мармурову середину вже в малому віці. Нерозкриті яйця смертельно отруйних видів Amanita, таких як Amanita phalloides, на вертикальному розрізі виявляють обриси шапинки й пластинок, тоді як справжній дощовик усередині однорідний і позбавлений структури.",
+      "notes": "При дозріванні висохле плодове тіло відокремлюється від базального пучка міцелію і перекочується вітром по відкритій поверхні, випускаючи хмарки спор крізь верхівковий отвір від ударів дощових крапель або руху."
+    },
+    "zh": {
+      "description": "一种小型、无柄的腐生马勃类真菌，散生或小群生于开阔草地、牧场、草坪、公园和沙丘洼地。它广泛分布并常见于北半球温带地区，包括欧洲、亚洲和北美洲，在南半球也有零星记录。",
+      "cap": "无菌盖：整个子实体呈球形至略扁球形，直径1.5–3.5厘米，偶达5厘米。幼时表面覆盖光滑至微绒毛状的纯白色外包被，随成熟变为淡黄褐色至浅褐色，有时龟裂成小块。成熟后，尤其在干燥天气下，这层脆弱的外包被会像蛋壳一样成片剥落或脱落，露出光滑、纸质、无光泽的铅灰色至蓝灰色内包被。内包被顶端开裂出一个大致圆形或不规则的小孔（老熟个体常宽约9毫米或更宽），孢子由此散出。",
+      "hymenium": "无菌褶。孢子在内部产孢体（gleba）中发育，产孢体充满整个子实体，无不育基部或亚产孢体。幼时产孢体呈白色且紧实，随后变为污黄色、橄榄褐色，成熟时最终化为干燥粉状的深褐色孢子团。",
+      "stipe": "无菌柄，也无不育基部。幼嫩子实体直接着生于地面，仅靠基部一小簇白色菌丝固定；成熟后该连接断裂，干燥的球体可随风自由滚动。",
+      "flesh": "幼时紧实、呈海绵状且纯白，随孢子成熟逐渐变软、转为黄色至橄榄褐色，最终成为干燥的粉状物。气味与味道不明显。",
+      "sporePrint": "孢子团呈褐色至橄榄褐色或深褐色。孢子卵形至近球形或宽椭圆形，4.5–6.5 × 4–5.5微米，厚壁，光滑至具极细微疣，中央具一油滴，并带有宿存、渐尖的长7.5–11.5微米小柄。孢丝相互分离而非交织，红褐色（在KOH中呈赭色），厚壁，宽达25微米，无孔和隔膜，二叉分枝并渐细至尖端。",
+      "habitat": "腐生于开阔、长草且常受扰动的生境：永久牧场、干燥至湿润的草甸、老草坪、公园、高尔夫球场、路旁、沙丘洼地及沙质土壤，通常散生或小群生。在温带地区于6月至10月出菇，在气候更温和的地区整个菇季均可出现。",
+      "uses": "仅在幼嫩且内部完全紧实纯白时可食用，但因体型小且风味平淡，食用价值不高。一旦产孢体开始变黄或变暗，即变得难吃且不可食用。",
+      "confusion": "幼嫩的Bovista dermoxantha外形相似，但成熟后内包被呈浅褐色或赭褐色，且以单条菌索而非菌丝簇固着。Bovista nigrescens体型更大，内包被呈黑褐色至深褐色，偏好山地草甸和林地。Bovista pila同样更大，基部具菌索，且通过不规则裂口而非顶孔释放孢子。Lycoperdon属物种（如Lycoperdon perlatum）外包被具疣或刺，且有不育基部。有毒的Scleroderma属物种（如Scleroderma citrinum）具厚单层包被，即使很小时内部也呈暗灰至黑色大理石状。剧毒Amanita属物种（如Amanita phalloides）未展开的菌蕾纵切可见菌盖与菌褶轮廓，而真正的马勃内部均匀无结构。",
+      "notes": "成熟后，干燥的子实体从基部菌丝簇脱落并随风在开阔地面滚动，受到雨滴撞击或震动时便通过顶孔喷出孢子。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Globaria plumbea",
+      "author": "(Pers.) Quél.",
+      "year": 1873,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Sackea plumbea",
+      "author": "(Pers.) Rostk.",
+      "year": 1839,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Lycoperdon plumbeum",
+      "author": "Vittad.",
+      "year": 1842,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lycoperdon bovista",
+      "author": "Sowerby",
+      "year": 1803,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Bovista ovalispora",
+      "author": "Cooke & Massee",
+      "year": 1887,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lycoperdon ovalisporum",
+      "author": "(Cooke & Massee) Massee",
+      "year": 1892,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Bovista suberosa",
+      "author": "Fr.",
+      "year": 1829,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Endoneurum suberosum",
+      "author": "(Fr.) Czern.",
+      "year": 1845,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Lycoperdon suberosum",
+      "author": "(Fr.) Bonord.",
+      "year": 1857,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Bovista tunicata",
+      "author": "Fr.",
+      "year": 1829,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Globaria tunicata",
+      "author": "(Fr.) Quél.",
+      "year": 1873,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Bovista brevicauda",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 311,
+  "citation": "Ann. Bot. (Usteri) 15: 4 (1795)"
+},
+{
+  "name": "Phallus hadriani",
+  "author": "Vent.",
+  "family": "Phallaceae",
+  "genus": "Phallus",
+  "order": "Phallales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Phallomycetidae",
+    "Phallales",
+    "Phallaceae",
+    "Phallus"
+  ],
+  "summary": [
+    "Phallales",
+    "Phallaceae",
+    "Phallus"
+  ],
+  "edibility": "edible",
+  "hymenium": "gleba",
+  "where": [
+    "ground",
+    "grass",
+    "wood"
+  ],
+  "color": [
+    "green",
+    "dark",
+    "white"
+  ],
+  "capFrom": 2.5,
+  "capTo": 4.5,
+  "stipeHeightFrom": 10,
+  "stipeHeightTo": 20,
+  "stipeThickFrom": 2,
+  "stipeThickTo": 3.5,
+  "fruitingFrom": 6,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "hadovka valčická",
+    "da": "sand-stinksvamp",
+    "de": "Dünen-Stinkmorchel",
+    "en": "dune stinkhorn",
+    "es": "hongo falo de la arena",
+    "et": "luite-tanuseen",
+    "fr": "satyre des dunes",
+    "he": "פינית ורודה",
+    "hu": "homoki szömörcsög",
+    "ja": "アカダマスッポンタケ",
+    "lt": "Hadriano poniabudė",
+    "lv": "Hadriāna zemestauki",
+    "nl": "duinstinkzwam",
+    "no": "sandstanksopp",
+    "pl": "sromotnik fiołkowy",
+    "ru": "весёлка Адриана",
+    "sk": "hadovka Hadriánova",
+    "sl": "Hadrijanov mavrahovec",
+    "sv": "dynstinksvamp",
+    "uk": "веселка Адріана",
+    "zh": "粉托鬼筆"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [
+      "sand stinkhorn",
+      "Hadrian's stinkhorn",
+      "purple-egg stinkhorn"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "słupiak fiołkowy"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh_CN": []
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=245853",
+        "detail": "245853"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "http://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=245853",
+        "detail": "245853"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2524103",
+        "detail": "2524103"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q768006"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Phallus_hadriani"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/phallus-hadriani.php"
+      },
+      {
+        "group": "text",
+        "name": "MykoWeb",
+        "href": "https://www.mykoweb.com/CAF/species/Phallus_hadriani.html"
+      },
+      {
+        "group": "text",
+        "name": "MushroomExpert",
+        "href": "https://www.mushroomexpert.com/phallus_hadriani.html"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/D%C3%BCnen-Stinkmorchel",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Hadovka_val%C4%8Dick%C3%A1",
+        "detail": "Czech"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Sromotnik_fio%C5%82kowy",
+        "detail": "Polish"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Hadovka_val%C4%8Dick%C3%A1"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2524103",
+        "detail": "2524103"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/D%C3%BCnen-Stinkmorchel"
+      }
+    ],
+    "es": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Luite-tanuseen"
+      }
+    ],
+    "fr": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      }
+    ],
+    "he": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Homoki_sz%C3%B6m%C3%B6rcs%C3%B6g"
+      }
+    ],
+    "ja": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2524103",
+        "detail": "2524103"
+      }
+    ],
+    "lt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lt.wikipedia.org/wiki/Hadriano_poniabud%C4%97"
+      }
+    ],
+    "lv": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Duinstinkzwam"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2524103",
+        "detail": "2524103"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Sromotnik_fio%C5%82kowy"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D1%91%D0%BB%D0%BA%D0%B0_%D0%90%D0%B4%D1%80%D0%B8%D0%B0%D0%BD%D0%B0"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      }
+    ],
+    "sl": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Dynstinksvamp"
+      }
+    ],
+    "uk": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://uk.wikipedia.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%BA%D0%B0_%D0%90%D0%B4%D1%80%D1%96%D0%B0%D0%BD%D0%B0"
+      }
+    ],
+    "zh": [
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/777KN"
+      }
+    ]
+  },
+  "added": "2026-12-06",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_1.webp",
+      "author": "Thomas Laxton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phallus_hadriani_12946366.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_2.webp",
+      "author": "Tom Field",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/249063962"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_3.webp",
+      "author": "Andy Kleinhesselink",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phallus_hadriani_28934297.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_4.webp",
+      "author": "Thomas Laxton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Phallus_hadriani_12946367.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_5.webp",
+      "author": "Tom Field",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/249063962"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_1.webp",
+      "author": "Thomas Laxton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phallus_hadriani_12946366.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_2.webp",
+      "author": "Tom Field",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/249063962"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_3.webp",
+      "author": "Andy Kleinhesselink",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phallus_hadriani_28934297.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_4.webp",
+      "author": "Thomas Laxton",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Phallus_hadriani_12946367.jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Phallales/Phallaceae/Phallus_hadriani/Phallus_hadriani_5.webp",
+      "author": "Tom Field",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/249063962"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر رمّي من فطريات النتن ينمو منفردًا أو متفرقًا أو في مجموعات صغيرة في الكثبان الرملية الساحلية والسهوب الرملية الجافة والمروج والحدائق والمتنزهات. موطنه الأصلي أوروبا وآسيا وأمريكا الشمالية، وقد استقر أيضًا بوصفه نوعًا مُدخَلًا في أستراليا.",
+      "cap": "ينبثق من بيضة تحت الأرض بيضوية الشكل، طولها ٤–٦ سم وعرضها ٣–٤ سم، ذات قشرة خارجية متينة وردية إلى أرجوانية فاتحة ومثبَّتة بخيوط فطرية شاحبة. عند النضج، يكون الرأس الخصب ناقوسيًّا إلى كشتباني الشكل، عرضه ٢٫٥–٤٫٥ سم وطوله ٣–٤ سم، حرًّا عن الساق باستثناء القمة. وتنفتح في القمة فتحة دائرية قطرها ٥–١٠ مم. وتحت المادة الهلامية الداكنة ذات اللون الأخضر الزيتوني إلى الرمادي الزيتوني، يكون السطح الأبيض الكريمي عميق التجاعيد ومثقَّبًا بنقش شبيه بقرص العسل الخشن.",
+      "hymenium": "تشكّل الجليبا الحاملة للأبواغ طبقة لزجة سميكة داكنة، يتراوح لونها بين الأخضر الزيتوني والرمادي الزيتوني، تغطّي السطح الخارجي الشبكي للقبعة. وبعد البزوغ بفترة وجيزة تتميّع الجليبا وتجذب الذباب والنحل والخنافس التي تتغذى عليها وتنشر الأبواغ. الدعامات أسطوانية الشكل، أبعادها ٢٠–٢٥ × ٣–٤ ميكرومتر، ولها ثمانية ذنيبات ومشابك قاعدية.",
+      "stipe": "أسطوانية مجوفة إسفنجية خلوية وهشة، طولها ١٠–٢٠ سم (وأحيانًا أقصر، ٦–١٠ سم) وسمكها ٢–٣٫٥ سم، بيضاء إلى كريمية وغالبًا ما يميل لونها إلى الوردي نحو القاعدة مع التقدم في العمر. تبرز بسرعة من البيضة المنشقة، تاركة عند القاعدة غمْدًا باقيًا كيسيًّا مفصّصًا ورديًّا إلى بنفسجيًّا أرجوانيًّا قد يتحول إلى البني مع العمر. وتكون الأجسام الثمرية الناضجة قصيرة العمر، إذ تنهار بعد يوم إلى يومين، غير أن السيقان البيضاء المجردة قد تبقى مدة أطول قليلًا.",
+      "flesh": "في داخل البيضة غير الناضجة، تحيط طبقة هلامية سميكة نصف شفافة بالجليبا المضغوطة ذات اللون الأخضر الزيتوني الداكن وباللب المركزي الأبيض المتماسك. لحم الساق الناضجة أبيض، إسفنجي، ذو حجيرات، وهشّ للغاية. وتوصَف رائحة العينات الناضجة بأشكال متباينة، من خفيفة أو حلوة قليلًا أو شبيهة برائحة البنفسج إلى قوية ونفاذة ومنتنة، غير أنها عادةً أخف من رائحة Phallus impudicus؛ ولا يوجد طعم مميز.",
+      "sporePrint": "رمادي مصفر إلى رمادي زيتوني في الكتلة. الأبواغ الدعامية أبعادها ٣–٤٫٥ × ١٫٥–٢٫٥ ميكرومتر (وغالبًا ٣–٤ × ١–٢ ميكرومتر)، إهليلجية مستطيلة إلى أسطوانية، ملساء، وشفافة إلى زيتونية باهتة تحت المجهر.",
+      "habitat": "رمّي على المواد العضوية المتحللة، ويرتبط غالبًا بالجذور المدفونة أو جذوع الأشجار المتفسخة أو الأعشاب الجفافية مثل قصب الرمل، أو بشجرة Robinia pseudoacacia. ينمو في الكثبان الرملية الساحلية والتربة الرملية الداخلية الجافة والمروج والمتنزهات والحدائق والكروم، وأحيانًا على نشارة الخشب. يثمر من يونيو إلى أكتوبر في بريطانيا وأيرلندا، ومن يوليو إلى ديسمبر في وسط أوروبا، أو من الصيف إلى أواخر الخريف في المناطق المروية.",
+      "uses": "صالح للأكل في مرحلة البيضة غير الناضجة قبل أن تتمدد الساق وتظهر الرائحة القوية، ويُعد من الأطعمة الشهية في أجزاء من وسط أوروبا والصين. أما الأجسام الثمرية الناضجة فغير صالحة للأكل.",
+      "confusion": "يشترك Phallus impudicus في القامة العامة نفسها والرأس الشبيه بقرص العسل، غير أنه ينشأ عادةً من بيضة بيضاء نقية وغمْد أبيض (مع أن الأشكال في أمريكا الشمالية قد تظهر عليها أحيانًا مسحات وردية أو أرجوانية)، ويميل إلى أن يكون أطول قليلًا وله رائحة جيف أشد قوة. أما Phallus ravenelii فله قبعة ملساء إلى محببة بدقة بدلًا من أن تكون شبكية خشنة. كما أن Mutinus caninus وMutinus ravenelii أصغر حجمًا بكثير، ويفتقران إلى القبعة الناقوسية الحرة، ويحملان الجليبا مباشرة على قمة ساق برتقالية إلى محمرّة ذات نقر. وبعد أن تزيل الحشرات الجليبا، قد يشبه الرأس الأبيض المنقر ظاهريًّا فطر Morchella esculenta، الذي يثمر في الربيع وله جسم مجوف متصل من دون غمْد قاعدي أو بيضة هلامية، ويفتقر إلى الجليبا اللزجة.",
+      "notes": "بمجرد انشقاق البيضة، تستطيل الساق بسرعة ويمكن أن تبلغ ارتفاعها الكامل في أكثر من ساعة بقليل. وتنجو الأبواغ عند مرورها عبر القنوات الهضمية للذباب والنحل والخنافس التي تستهلك الجليبا، مما يساعد على انتشارها لمسافات بعيدة. وفي أوروبا يُعد هذا النوع نادرًا في مناطق كثيرة، ويُصنَّف معرّضًا للانقراض (Vulnerable) في بولندا وقريبًا من التهديد (Near Threatened) في جمهورية التشيك، وهو مُدرج في الكتاب الأحمر لبيانات لاتفيا."
+    },
+    "bg": {
+      "description": "Сапротрофна гъба, която расте поединично, разпръснато или на малки групи по крайбрежни пясъчни дюни, сухи песъчливи степи, тревни площи, градини и паркове. Среща се естествено в Европа, Азия и Северна Америка и е установена като интродуциран вид в Австралия.",
+      "cap": "Развива се от подземно яйцевидно тяло, високо 4–6 cm и широко 3–4 cm, със здрава розово-червена до люляково-виолетова външна обвивка, прикрепена с бледи мицелни шнурове. При зрялост гуглата е звънчевидна до напръстниковидна, широка 2,5–4,5 cm и висока 3–4 cm, свободна от пънчето с изключение на върха. На върха си тя се отваря с кръгла пора с диаметър 5–10 mm. Под тъмно маслиненозелената до маслиненосивата слуз белезникаво-кремавата повърхност е дълбоко наребрена и едро килийчеста.",
+      "hymenium": "Спороносната глеба образува плътен, тъмно маслиненозелен до маслиненосив слузест слой върху мрежесто-килийчестата външна повърхност на гуглата. Скоро след появата на плодното тяло глебата се втечнява и привлича мухи, пчели и бръмбари, които се хранят с нея и разпространяват спорите. Базидиите са цилиндрични, 20–25 × 3–4 µm, с осем стеригми и базални клампи.",
+      "stipe": "Пънчето е цилиндрично, кухо, гъбесто-килийчесто и крехко, високо 10–20 cm (понякога по-късо, 6–10 cm) и дебело 2–3,5 cm, бяло до кремаво, като с възрастта често придобива розовеещ оттенък към основата. То израства стремително от разпуканото яйце, оставяйки в основата трайна, торбовидна, нарязана на дялове розово-червена до виолетово-пурпурна волва, която с времето може да покафенее. Зрелите плодни тела са краткотрайни и увяхват за един до два дни, макар че оголените от слузта бели пънчета могат да се задържат малко по-дълго.",
+      "flesh": "Вътре в незрялото яйце дебел, полупрозрачен желеобразен слой обгръща сгъстената тъмно маслиненозелена глеба и плътната бяла централна сърцевина. Месото на зрялото пънче е бяло, гъбесто, с малки камери и много трошливо. Миризмата на зрелите екземпляри се описва различно — от слаба, сладникава или напомняща теменужка до силна, проникваща и зловонна, но като цяло е по-мека от тази на Phallus impudicus; вкусът е неопределен.",
+      "sporePrint": "Споровият прашец в маса е сивкаво-жълт до маслиненосив. Базидиоспорите са с размери 3–4,5 × 1,5–2,5 µm (обикновено 3–4 × 1–2 µm), елипсоидно-продълговати до цилиндрични, гладки, безцветни до бледо маслинени под микроскоп.",
+      "habitat": "Сапротроф върху разлагаща се органична материя, често свързан със заровени корени, гниещи пънове, ксерофитни треви като пясъчната трева или с бяла акация (Robinia pseudoacacia). Расте по крайбрежни пясъчни дюни, сухи вътрешноконтинентални песъчливи почви, тревни площи, паркове, градини, лозя и понякога върху дървесен мулч. Плододава от юни до октомври във Великобритания и Ирландия, от юли до декември в Централна Европа, а в поливни терени — от лятото до късна есен.",
+      "uses": "Ядлива в стадия на незряло яйце, преди пънчето да се удължи и да се развие силната миризма; в части от Централна Европа и Китай се смята за деликатес. Зрелите плодни тела са неядливи.",
+      "confusion": "Обикновеният фалус (Phallus impudicus) има същия общ хабитус и килийчеста гугла, но обикновено се развива от чисто бяло яйце и има бяла волва (макар северноамериканските форми понякога да показват розовеещи или пурпурни оттенъци), по-често е малко по-висок и има по-силна миризма на мърша. Phallus ravenelii има гладка до фино зърнеста, а не едро килийчеста гугла. Mutinus caninus и Mutinus ravenelii са значително по-дребни, нямат свободна звънчевидна гугла и носят глебата си директно върху оранжев до червеникав ямчест връх на пънчето. След като насекомите почистят глебата, ямчестата белезникава гугла може повърхностно да напомня обикновената смръчкула (Morchella esculenta), която плододава през пролетта, има цялостно кухо тяло без базална волва или желеобразно яйце и няма слузеста глеба.",
+      "notes": "След разпукване на яйцето пънчето се удължава бързо и може да достигне пълната си височина за малко повече от час. Спорите оцеляват при преминаване през храносмилателния тракт на мухи, пчели и бръмбари, които се хранят с глебата, което подпомага разпространението на големи разстояния. В Европа видът е рядък в много райони, оценен е като уязвим (Vulnerable) в Полша и почти застрашен (Near Threatened) в Чехия и е включен в Червената книга на Латвия."
+    },
+    "cs": {
+      "description": "Saprotrofní houba z rodu hadovka, která roste jednotlivě, roztroušeně nebo v malých skupinách na pobřežních písečných dunách, suchých písčitých stepích, trávnících, v zahradách a parcích. Původní je v Evropě, Asii a Severní Americe a jako zavlečený druh zdomácněla i v Austrálii.",
+      "cap": "Vyrůstá z podzemního vejčitého vajíčka vysokého 4–6 cm a širokého 3–4 cm s pevnou růžovou až šeříkově fialovou vnější blánou, ukotvenou bledými myceliovými provazci. V dospělosti je plodný klobouk zvoncovitý až náprstkovitý, široký 2,5–4,5 cm a vysoký 3–4 cm, od třeně volný kromě vrcholu, kde se otevírá kruhovým otvorem o průměru 5–10 mm. Pod tmavě olivově zeleným až olivově šedým slizem je bělavě krémový povrch hluboce žebrovaný a hrubě voštinovitě jamkatý.",
+      "hymenium": "Výtrusorodá gleba tvoří na síťkovaném vnějším povrchu klobouku silnou, tmavě olivově zelenou až olivově šedou slizovitou vrstvu. Krátce po vyrašení plodnice gleba zkapalňuje a láká mouchy, včely a brouky, kteří se jí živí a rozšiřují výtrusy. Bazidie jsou válcovité, 20–25 × 3–4 µm, s osmi sterigmaty a bazálními přezkami.",
+      "stipe": "Třeň je válcovitý, dutý, komůrkovitě houbovitý a křehký, vysoký 10–20 cm (ojediněle nižší, 6–10 cm) a tlustý 2–3,5 cm, bílý až krémový a ve stáří při bázi často s narůžovělým nádechem. Rychle vyrůstá z puklého vajíčka a zanechává na bázi vytrvalou, vakovitou, laločnatou růžovou až fialově purpurovou pochvu, která může stářím hnědnout. Dospělé plodnice jsou krátkověké a po jednom až dvou dnech se hroutí, i když obnažené bílé třeně mohou přetrvat o něco déle.",
+      "flesh": "Uvnitř nezralého vajíčka obklopuje stlačenou tmavě olivově zelenou glebu a pevné bílé středové jádro silná průsvitná rosolovitá vrstva. Dužnina dospělého třeně je bílá, houbovitá, komůrkovitá a velmi lámavá. Zápach dospělých plodnic bývá udáván od slabého, nasládlého či fialkového až po silný, pronikavý a hnilobný, bývá však obecně mírnější než u druhu Phallus impudicus; chuť není výrazná.",
+      "sporePrint": "Výtrusný prach je v mase šedožlutý až olivově šedý. Bazidiospory měří 3–4,5 × 1,5–2,5 µm (běžně 3–4 × 1–2 µm), jsou elipsoidně podlouhlé až válcovité, hladké a pod mikroskopem hyalinní až bledě olivové.",
+      "habitat": "Saprotrofní na rozkládající se organické hmotě, často vázaná na pohřbené kořeny, tlející pařezy, suchomilné trávy jako kamýš písečný nebo trnovník akát (Robinia pseudoacacia). Roste na pobřežních písečných dunách, suchých vnitrozemských písčitých půdách, trávnících, v parcích, zahradách, vinicích a ojediněle i na dřevní štěpce. V Británii a Irsku plodí od června do října, ve střední Evropě od července do prosince a na zavlažovaných stanovištích od léta do pozdního podzimu.",
+      "uses": "Jedlá je ve stadiu nezralého vajíčka před prodloužením třeně a rozvinutím silného zápachu; v některých oblastech střední Evropy a Číny je považována za pochoutku. Dospělé plodnice jsou nejedlé.",
+      "confusion": "Hadovka smrdutá (Phallus impudicus) má stejný celkový vzrůst a voštinovitě jamkatý klobouk, obvykle však vyrůstá z čistě bílého vajíčka a má bílou pochvu (ačkoliv severoamerické formy mohou občas vykazovat narůžovělé nebo purpurové odstíny), bývá o něco vyšší a má silnější zápach po mršině. Phallus ravenelii má klobouk hladký až jemně zrnitý, nikoli hrubě síťkovaný. Psivka obecná (Mutinus caninus) a Mutinus ravenelii jsou mnohem menší, postrádají volný zvoncovitý klobouk a jejich gleba pokrývá přímo oranžový až načervenalý jamkatý vrchol třeně. Jakmile hmyz odstraní glebu, může jamkatý bělavý klobouk povrchně připomínat smrž obecný (Morchella esculenta), který však roste na jaře, má souvisle dutou plodnici bez bazální pochvy či rosolovitého vajíčka a postrádá slizovitou glebu.",
+      "notes": "Po puknutí vajíčka se třeň prodlužuje velmi rychle a plné výšky může dosáhnout za něco málo přes hodinu. Výtrusy přežívají průchod trávicím traktem much, včel a brouků, kteří požírají glebu, což napomáhá šíření na velké vzdálenosti. V Evropě je tento druh v mnoha oblastech vzácný, v Polsku je hodnocen jako zranitelný druh (Vulnerable), v České republice jako téměř ohrožený druh (Near Threatened) a je uveden v Červené knize Lotyšska."
+    },
+    "da": {
+      "description": "En saprotrof stinksvamp, der vokser enkeltvis, spredt eller i små klynger i kystklitter, på tørre sandede stepper, plæner, i haver og parker. Den er hjemmehørende i Europa, Asien og Nordamerika og desuden etableret som indført art i Australien.",
+      "cap": "Frugtlegemet udvikles fra et underjordisk, ægformet æg på 4–6 cm i højden og 3–4 cm i bredden med en sej, rosafarvet til lillaviolet yderhud forankret med blege myceliestrenge. Ved modenhed er det fertile hoved klokke- til fingerbølformet, 2,5–4,5 cm bredt og 3–4 cm højt, og frit fra stokken undtagen ved spidsen. Foroven åbner hatten sig i en cirkelrund pore på 5–10 mm i diameter. Under den mørkt olivengrønne til olivengrå slim er den hvidcremefarvede overflade dybt ribbet og groft bikageagtig.",
+      "hymenium": "Den sporebærende gleba danner et tykt, mørkt olivengrønt til olivengråt slimet lag over hattens netformede yderside. Kort efter frembruddet bliver glebaen flydende og tiltrækker fluer, bier og biller, som æder af den og spreder sporerne. Basidierne er cylindriske, 20–25 × 3–4 µm, med otte sterigmer og basale øskner.",
+      "stipe": "Stokken er cylindrisk, hul, kamret-svampet og skør, 10–20 cm høj (lejlighedsvis kortere, 6–10 cm) og 2–3,5 cm tyk, hvid til cremefarvet og med alderen ofte med et rosa skær mod basis. Den skyder hurtigt op fra det bristede æg og efterlader en blivende, sækformet, lappet, rosafarvet til violetrød volva ved basis, som kan blive brunlig med alderen. Modne frugtlegemer er kortlivede og falder sammen efter én til to dage, selv om afgnavede hvide stokke kan holde sig lidt længere.",
+      "flesh": "Inde i det umodne æg omgiver et tykt, gennemskinneligt gelélag den sammenpressede mørkt olivengrønne gleba og den faste hvide midterkerne. Kødet i den modne stok er hvidt, svampet, kamret og meget skørt. Lugten hos modne eksemplarer beskrives varierende fra svag, sødlig eller violagtig til stærk, gennemtrængende og ildelugtende, dog generelt mildere end hos Phallus impudicus; smagen er ikke karakteristisk.",
+      "sporePrint": "Grågul til olivengrå i masse. Basidiosporerne er 3–4,5 × 1,5–2,5 µm (oftest 3–4 × 1–2 µm), aflangt ellipsoide til cylindriske, glatte og hyaline til blegt olivenfarvede under mikroskopet.",
+      "habitat": "Saprotrof på henfaldende organisk materiale, ofte knyttet til nedgravede rødder, rådnende træstubbe, xerofytiske græsser som hjælme eller Robinia pseudoacacia. Vokser i kystklitter, på tørre sandjorder i indlandet, plæner, i parker, haver, vinmarker og lejlighedsvis på træflis. Den danner frugtlegemer fra juni til oktober i Storbritannien og Irland og fra juli til december i Mellemeuropa, eller fra sommer til sent efterår på kunstvandede områder.",
+      "uses": "Spiselig i det umodne ægstadium, før stokken strækker sig og den kraftige lugt udvikles, og betragtes som en delikatesse i dele af Mellemeuropa og Kina. Modne frugtlegemer er uspiselige.",
+      "confusion": "Almindelig stinksvamp (Phallus impudicus) har samme overordnede størrelse og bikageagtige hat, men udvikles typisk fra et rent hvidt æg og en hvid volva (selv om nordamerikanske former lejlighedsvis kan vise rosa eller violette nuancer), bliver som regel lidt højere og har en kraftigere ådselslugt. Phallus ravenelii har en glat til fint kornet hat i stedet for en groft netribbed hat. Hunde-stinksvamp (Mutinus caninus) og Mutinus ravenelii er meget mindre, mangler en fri klokkeformet hat og bærer glebaen direkte på en orange til rødlig, grubet stokspids. Når insekter har fjernet glebaen, kan det grubede hvidlige hoved overfladisk minde om spiselig morkel (Morchella esculenta), som dog sætter frugtlegemer om foråret, har en sammenhængende hul bygning uden volva ved basis eller geléagtigt æg og mangler slimet gleba.",
+      "notes": "Når ægget brister, strækker stokken sig hurtigt og kan nå fuld højde på lidt over en time. Sporerne overlever passagen gennem fordøjelseskanalen hos fluer, bier og biller, der æder glebaen, hvilket fremmer spredning over lange afstande. I Europa er arten sjælden i mange egne, vurderet som sårbar (Vulnerable) i Polen og næsten truet (Near Threatened) i Tjekkiet samt opført i Letlands Røddata-bog."
+    },
+    "de": {
+      "description": "Eine saprotrophe Stinkmorchel, die einzeln, verstreut oder in kleinen Gruppen in Küstensanddünen, trockenen Sandsteppen, Rasenflächen, Gärten und Parks wächst. Sie ist in Europa, Asien und Nordamerika heimisch und hat sich als eingeführte Art auch in Australien etabliert.",
+      "cap": "Der Fruchtkörper entspringt einem unterirdischen, eiförmigen Hexenei von 4–6 cm Höhe und 3–4 cm Breite mit einer zähen, rosafarbenen bis fliedervioletten Außenhaut, die durch blasse Myzelstränge verankert ist. Im reifen Zustand ist der fertile Hut glocken- bis fingerhutförmig, 2,5–4,5 cm breit und 3–4 cm hoch, vom Stiel frei außer am Scheitel, wo er sich in einer kreisförmigen Pore von 5–10 mm Durchmesser öffnet. Unter dem dunkel olivgrünen bis olivgrauen Schleim ist die weißlich-cremefarbene Oberfläche tief gerippt und grob wabenartig gekammert.",
+      "hymenium": "Die sporentragende Gleba bildet einen dicken, dunkel olivgrünen bis olivgrauen schleimigen Überzug auf der netzartigen Außenseite des Hutes. Kurz nach dem Aufstrecken verflüssigt sich die Gleba und lockt Fliegen, Bienen und Käfer an, die sie fressen und die Sporen verbreiten. Die Basidien sind zylindrisch, 20–25 × 3–4 µm groß, mit acht Sterigmen und basalen Schnallen.",
+      "stipe": "Der Stiel ist zylindrisch, hohl, zellig-schwammig und zerbrechlich, 10–20 cm hoch (gelegentlich kürzer, 6–10 cm) und 2–3,5 cm dick, weiß bis cremefarben und im Alter zur Basis hin oft rosa überhaucht. Er streckt sich rasch aus dem aufgerissenen Hexenei und hinterlässt an der Basis eine bleibende, sackartige, gelappte rosafarbene bis violettpurpurne Volva, die im Alter bräunen kann. Reife Fruchtkörper sind kurzlebig und fallen nach ein bis zwei Tagen zusammen, obwohl abgeweidete weiße Stiele etwas länger überdauern können.",
+      "flesh": "Im Inneren des unreifen Hexeneis umgibt eine dicke, durchscheinende Gallertschicht die zusammengedrückte dunkel olivgrüne Gleba und den festen weißen Zentralstrang. Das Fleisch des reifen Stiels ist weiß, schwammig, gekammert und sehr spröde. Der Geruch reifer Exemplare wird unterschiedlich als schwach, süßlich oder veilchenartig bis hin zu stark, durchdringend und aasartig beschrieben, ist jedoch meist milder als bei Phallus impudicus; ein ausgeprägter Geschmack fehlt.",
+      "sporePrint": "Das Sporenpulver ist in der Masse graugelb bis olivgrau. Die Basidiosporen messen 3–4,5 × 1,5–2,5 µm (häufig 3–4 × 1–2 µm), sind ellipsoid-länglich bis zylindrisch, glatt und unter dem Mikroskop hyalin bis blass olivfarben.",
+      "habitat": "Saprotroph auf sich zersetzendem organischem Material, häufig vergesellschaftet mit vergrabenen Wurzeln, morschen Baumstümpfen, trockenheitsliebenden Gräsern wie Strandhafer oder Gewöhnlicher Robinie (Robinia pseudoacacia). Die Art wächst in Küstensanddünen, trockenen Binnensandböden, Rasenflächen, Parks, Gärten, Weinbergen und gelegentlich auf Holzhackschnitzelmulch. Sie fruktifiziert in Großbritannien und Irland von Juni bis Oktober, in Mitteleuropa von Juli bis Dezember sowie in bewässerten Bereichen vom Sommer bis in den Spätherbst.",
+      "uses": "Im unreifen Hexenei-Stadium vor der Streckung des Stiels und der Entwicklung des starken Geruchs essbar und in Teilen Mitteleuropas sowie Chinas als Delikatesse geschätzt. Reife Fruchtkörper sind ungenießbar.",
+      "confusion": "Die Gemeine Stinkmorchel (Phallus impudicus) besitzt denselben Gesamthabitus und einen wabenartigen Hut, entwickelt sich jedoch typischerweise aus einem rein weißen Hexenei mit weißer Volva (wenngleich nordamerikanische Formen gelegentlich rosa oder violette Töne zeigen können), wird meist etwas größer und riecht stärker nach Aas. Phallus ravenelii hat einen glatten bis fein körnigen statt grob netzig-wabenartigen Hut. Die Hundsrute (Mutinus caninus) und Mutinus ravenelii sind deutlich kleiner, besitzen keinen freien glockenförmigen Hut und tragen ihre Gleba direkt auf einer orangefarbenen bis rötlichen, grubigen Stielspitze. Sobald Insekten die Gleba abgefressen haben, kann der grubige weißliche Hut oberflächlich der Speise-Morchel (Morchella esculenta) ähneln, die jedoch im Frühjahr fruktifiziert, einen durchgehend hohlen Fruchtkörper ohne basale Volva oder gallertiges Hexenei besitzt und keine schleimige Gleba ausbildet.",
+      "notes": "Nach dem Aufreißen des Hexeneis streckt sich der Stiel sehr schnell und kann in wenig mehr als einer Stunde seine volle Höhe erreichen. Die Sporen überstehen die Passage durch den Verdauungstrakt von Fliegen, Bienen und Käfern, die die Gleba fressen, was eine Ausbreitung über größere Entfernungen begünstigt. In Europa ist die Art in vielen Regionen selten, wird in Polen als gefährdet (Vulnerable) und in Tschechien als potenziell gefährdet (Near Threatened) eingestuft und ist im Roten Buch Lettlands verzeichnet."
+    },
+    "en": {
+      "description": "A saprotrophic stinkhorn that grows solitary, scattered, or in small clusters in coastal sand dunes, dry sandy steppes, lawns, gardens, and parks. Native across Europe, Asia, and North America, it is also established as an introduced species in Australia.",
+      "cap": "Arises from a subterranean, ovoid egg 4–6 cm tall and 3–4 cm wide with a tough, rosy-pink to lilac-violet outer skin anchored by pale mycelial cords. At maturity the fertile head is bell- to thimble-shaped, 2.5–4.5 cm wide and 3–4 cm tall, free from the stipe except at the apex. Its top opens in a circular pore 5–10 mm across. Beneath the dark olive-green to olive-grey slime, the whitish-cream surface is deeply ridged and coarsely honeycombed.",
+      "hymenium": "The spore-bearing gleba forms a thick, dark olive-green to olive-grey slimy coating over the reticulate outer surface of the cap. Shortly after emergence the gleba liquefies and attracts flies, bees, and beetles that feed on it and disperse the spores. Basidia are cylindrical, 20–25 × 3–4 µm, with eight sterigmata and basal clamp connections.",
+      "stipe": "Cylindrical, hollow, cellular-spongy, and fragile, 10–20 cm tall (occasionally shorter, 6–10 cm) and 2–3.5 cm thick, white to cream and often tinged pinkish toward the base in age. It emerges rapidly from the ruptured egg, leaving a persistent, saccate, lobed rosy-pink to violet-purple volva at the base that may turn brownish with age. Mature fruit bodies are short-lived, collapsing after one to two days, though stripped white stipes can persist slightly longer.",
+      "flesh": "Inside the immature egg, a thick, translucent gelatinous layer surrounds the compressed dark olive-green gleba and firm white central core. The flesh of the mature stipe is white, spongy, chambered, and very brittle. The odour of mature specimens is variously reported as faint, sweetish, or violet-like to strong, penetrating, and fetid, though generally milder than that of Phallus impudicus; there is no distinctive taste.",
+      "sporePrint": "Greyish-yellow to olive-grey in mass. Basidiospores are 3–4.5 × 1.5–2.5 µm (commonly 3–4 × 1–2 µm), ellipsoid-oblong to cylindrical, smooth, and hyaline to pale olive under the microscope.",
+      "habitat": "Saprotrophic on decaying organic matter, frequently associated with buried roots, decomposing tree stumps, xerophilous grasses such as marram grass, or Robinia pseudoacacia. Grows in coastal sand dunes, dry inland sandy soils, lawns, parks, gardens, vineyards, and occasionally woodchip mulch. Fruits from June to October in Britain and Ireland and from July to December in Central Europe, or from summer to late autumn in irrigated areas.",
+      "uses": "Edible in the immature egg stage before the stipe expands and the strong odour develops, and regarded as a delicacy in parts of Central Europe and China. Mature fruit bodies are inedible.",
+      "confusion": "Phallus impudicus shares the same overall stature and honeycombed head, but typically develops from a pure white egg and white volva (though North American forms can occasionally show pinkish or purplish tints), tends to be slightly taller, and has a stronger carrion odour. Phallus ravenelii has a smooth to finely granular rather than coarsely reticulate cap. Mutinus caninus and Mutinus ravenelii are much smaller, lack a free bell-shaped cap, and bear their gleba directly on an orange to reddish pitted stem apex. Once insects clear away the gleba, the pitted whitish head can superficially resemble Morchella esculenta, which fruits in spring, has a continuous hollow body with no basal volva or gelatinous egg, and lacks slimy gleba.",
+      "notes": "Once the egg ruptures, the stipe elongates rapidly and can reach full height in little more than an hour. Spores survive passage through the digestive tracts of flies, bees, and beetles that consume the gleba, aiding long-distance dispersal. In Europe the species is rare in many regions, rated Vulnerable in Poland and Near Threatened in the Czech Republic, and included in the Red Data Book of Latvia."
+    },
+    "es": {
+      "description": "Hongo saprótrofo de porte fálico que crece solitario, disperso o en pequeños grupos en dunas costeras, estepas arenosas secas, céspedes, jardines y parques. Nativo de Europa, Asia y América del Norte, también se ha establecido como especie introducida en Australia.",
+      "cap": "Nace de un huevo subterráneo ovoide de 4–6 cm de alto y 3–4 cm de ancho, con una envuelta externa tenaz de color rosa a lila violáceo anclada por cordones miceliales pálidos. Al madurar, la cabeza fértil es acampanada a con forma de dedal, de 2,5–4,5 cm de ancho y 3–4 cm de alto, libre del pie salvo en el ápice, donde se abre mediante un poro circular de 5–10 mm de diámetro. Bajo la masa viscosa verde oliva oscuro a gris oliva, la superficie blanquecino-crema presenta profundos pliegues y alvéolos gruesos a modo de panal.",
+      "hymenium": "La gleba esporífera forma un revestimiento mucilaginoso grueso, de color verde oliva oscuro a gris oliva, sobre la superficie externa reticulada del sombrero. Poco después de emerger, la gleba se licúa y atrae a moscas, abejas y escarabajos que se alimentan de ella y dispersan las esporas. Los basidios son cilíndricos, de 20–25 × 3–4 µm, con ocho esterigmas y fíbulas basales.",
+      "stipe": "El pie es cilíndrico, hueco, celular-esponjoso y frágil, de 10–20 cm de altura (en ocasiones más corto, 6–10 cm) y 2–3,5 cm de grosor, blanco a crema y a menudo teñido de rosado hacia la base con la edad. Emerge rápidamente del huevo roto, dejando en la base una volva persistente, sacciforme y lobulada, de color rosa a púrpura violáceo, que puede pardear al envejecer. Los cuerpos fructíferos maduros son efímeros y se colapsan tras uno o dos días, aunque los pies blancos despojados de gleba pueden persistir algo más.",
+      "flesh": "En el interior del huevo inmaduro, una gruesa capa gelatinosa translúcida rodea la gleba comprimida verde oliva oscuro y el núcleo central blanco y firme. La carne del pie maduro es blanca, esponjosa, alveolada y muy quebradiza. El olor de los ejemplares maduros se describe de forma variable desde débil, dulzón o parecido a la violeta hasta fuerte, penetrante y fétido, aunque por lo general más suave que el de Phallus impudicus; carece de sabor distintivo.",
+      "sporePrint": "La esporada es amarillo grisácea a gris oliva en masa. Las basidiosporas miden 3–4,5 × 1,5–2,5 µm (habitualmente 3–4 × 1–2 µm), son elipsoide-oblongas a cilíndricas, lisas y hialinas a verde oliva pálido bajo el microscopio.",
+      "habitat": "Saprótrofo sobre materia orgánica en descomposición, frecuentemente asociado a raíces enterradas, tocones en descomposición, gramíneas xerófilas como el barrón o la falsa acacia (Robinia pseudoacacia). Crece en dunas de arena costeras, suelos arenosos secos del interior, céspedes, parques, jardines, viñedos y ocasionalmente sobre mantillo de astillas de madera. Fructifica de junio a octubre en Gran Bretaña e Irlanda y de julio a diciembre en Europa central, o desde el verano hasta finales de otoño en zonas regadas.",
+      "uses": "Comestible en la fase de huevo inmaduro, antes de que el pie se alargue y se desarrolle el olor intenso, y considerado un manjar en partes de Europa central y China. Los ejemplares maduros no son comestibles.",
+      "confusion": "El falo hediondo (Phallus impudicus) comparte el mismo porte general y la cabeza alveolada, pero suele desarrollarse a partir de un huevo blanco puro y una volva blanca (aunque las formas norteamericanas pueden mostrar en ocasiones matices rosados o purpúreos), tiende a ser algo más alto y desprende un olor a carroña más intenso. Phallus ravenelii tiene un sombrero liso a finamente granuloso en lugar de gruesamente reticulado. El falo perruno (Mutinus caninus) y Mutinus ravenelii son mucho más pequeños, carecen de sombrero acampanado libre y portan la gleba directamente sobre un ápice del pie alveolado y anaranjado a rojizo. Una vez que los insectos retiran la gleba, la cabeza blanquecina y alveolada puede recordar superficialmente a la colmenilla común (Morchella esculenta), que fructifica en primavera, tiene un cuerpo hueco continuo sin volva basal ni huevo gelatinoso y carece de gleba viscosa.",
+      "notes": "Una vez que el huevo se rompe, el pie se alarga con rapidez y puede alcanzar su altura completa en poco más de una hora. Las esporas sobreviven al paso por el tracto digestivo de moscas, abejas y escarabajos que consumen la gleba, lo que favorece su dispersión a larga distancia. En Europa la especie es rara en muchas regiones, está catalogada como vulnerable (Vulnerable) en Polonia y casi amenazada (Near Threatened) en la República Checa, y figura en el Libro Rojo de Letonia."
+    },
+    "et": {
+      "description": "Saprotroofne tanuseen, mis kasvab üksikult, hajusalt või väikeste rühmadena rannikuluidetel, kuivadel liivasteppidel, muruplatsidel, aedades ja parkides. Looduslikult on see levinud kogu Euroopas, Aasias ja Põhja-Ameerikas ning on võõrliigina kodunenud ka Austraalias.",
+      "cap": "Viljakeha areneb maa-alusest munajast 4–6 cm kõrgusest ja 3–4 cm laiusest munast, millel on sitke roosakas kuni lillakasvioletne väliskest ning mille alusel on kahvatud seeneniidiväädid. Küpsedes on eoseid kandev kübar kellukjas kuni sõrmkübarataoline, 2,5–4,5 cm lai ja 3–4 cm kõrge, ning jalast vaba, välja arvatud tipus. Tipul avaneb see 5–10 mm läbimõõduga ümara pooriga. Tume-oliivrohelise kuni oliivhalli lima all on valkjaskreem pind sügavalt ribiline ja jämedalt kärgjas.",
+      "hymenium": "Eoseid kandev gleeba moodustab kübara võrkjale välispinnale paksu, tume-oliivrohelise kuni oliivhalli limase kihi. Peatselt pärast välja kasvamist gleeba veeldub ning meelitab ligi kärbseid, mesilasi ja mardikaid, kes sellest toituvad ja eoseid levitavad. Basiidiumid on silindrilised, mõõtmetega 20–25 × 3–4 µm, kaheksa sterigma ja basaalsete pannaldega.",
+      "stipe": "Jalg on silindriline, õõnes, kärgjalt käsnjas ja habras, 10–20 cm kõrge (vahel lühem, 6–10 cm) ja 2–3,5 cm jäme, valge kuni kreemjas ning vanemas eas aluse suunas sageli roosaka varjundiga. See sirutub lõhenenud munast kiiresti välja, jättes alusele püsiva, kotja, hõlmise roosakas- kuni purpurvioletse tupe (volva), mis võib vananedes pruunikaks muutuda. Küpsed viljakehad on lühiealised ja vajuvad ühe kuni kahe päevaga kokku, kuigi paljaks söödud valged jalad võivad püsida veidi kauem.",
+      "flesh": "Noore muna sees ümbritseb paks, läbikumav sültjas kiht kokkusurutud tume-oliivrohelist gleebat ja tugevat valget keskosa. Küpse jala seeneliha on valge, käsnjas, kambriline ja väga rabe. Küpsete viljakehade lõhna kirjeldatakse erinevalt – nõrgast, magusast või kannikeselaadsest kuni tugeva, läbitungiva ja lehkavani, kuid üldiselt on see mahedam kui liigil Phallus impudicus; erilist maitset ei ole.",
+      "sporePrint": "Massina hallikaskollane kuni oliivhall. Basiideosed on mõõtmetega 3–4,5 × 1,5–2,5 µm (tavaliselt 3–4 × 1–2 µm), piklik-ellipsoidsed kuni silindrilised, siledad ning mikroskoobi all värvitud (hüaliinsed) kuni kahvatuoliivjad.",
+      "habitat": "Saprotroof laguneval orgaanilisel ainel, esinedes sageli koos maetud juurte, kõdunevate kändude, kserofiilsete kõrrelistega nagu rand-luidekaer või liigiga Robinia pseudoacacia. Kasvab rannikuluidetel, sisemaa kuivadel liivmuldadel, muruplatsidel, parkides, aedades, viinamarjaistandustes ning vahel ka puiduhakkemultšil. Viljakehad arenevad Suurbritannias ja Iirimaal juunist oktoobrini ning Kesk-Euroopas juulist detsembrini, niisutatavatel aladel suvest hilissügiseni.",
+      "uses": "Söödav noores munastaadiumis, enne kui jalg pikeneb ja tekib tugev lõhn; osas Kesk-Euroopast ja Hiinas peetakse seda delikatessiks. Küpsed viljakehad on mittesöödavad.",
+      "confusion": "Harilik tanuseen (Phallus impudicus) on samasuguse üldkuju ja kärgja kübaraga, kuid areneb tavaliselt puhasvalgest munast ja valgest tupest (kuigi Põhja-Ameerika vormidel võib vahel esineda roosakaid või lillakaid varjundeid), kasvab üldjuhul veidi pikemaks ja lõhnab tugevamalt raibet meenutavalt. Phallus ravenelii kübar on sile kuni peeneteraline, mitte jämedalt võrkjas. Harilik peniseen (Mutinus caninus) ja Mutinus ravenelii on palju väiksemad, neil puudub vaba kellukjas kübar ning gleeba paikneb otse oranžil kuni punakal augulisel jala tipul. Kui putukad on gleeba ära söönud, võib auguline valkjas pea pealiskaudselt meenutada ümarmürklit (Morchella esculenta), mis aga viljub kevadel, on ühtlaselt õõnsa ehitusega ilma alustupe ja sültja munata ning millel puudub limane gleeba.",
+      "notes": "Pärast muna lõhenemist pikeneb jalg kiiresti ja võib saavutada täiskõrguse veidi enam kui tunniga. Eosed elavad üle seedetrakti läbimise gleebat söövatel kärbestel, mesilastel ja mardikatel, mis aitab kaasa levimisele pikkade vahemaade taha. Euroopas on liik paljudes piirkondades haruldane, hinnatud Poolas ohualtiks (Vulnerable) ja Tšehhis ohulähedaseks (Near Threatened) ning kantud Läti punasesse raamatusse."
+    },
+    "fa": {
+      "description": "قارچی ساپروتروف و بدبو که به‌صورت منفرد، پراکنده یا در دسته‌های کوچک در تپه‌های شنی ساحلی، استپ‌های شنی خشک، چمنزارها، باغ‌ها و پارک‌ها می‌روید. این گونه بومی اروپا، آسیا و آمریکای شمالی است و به‌عنوان گونه‌ای غیربومی در استرالیا نیز مستقر شده است.",
+      "cap": "از تخم زیرزمینی و تخم‌مرغی‌شکلی به ارتفاع ۴–۶ سانتی‌متر و پهنای ۳–۴ سانتی‌متر با پوستهٔ بیرونی سفت به رنگ صورتی گل‌سرخی تا بنفش یاسی می‌روید که با رشته‌های میسلیومی کم‌رنگ مهار شده است. در زمان بلوغ، سر بارور زنگوله‌ای تا انگشتانه‌شکل، به پهنای ۲٫۵–۴٫۵ سانتی‌متر و ارتفاع ۳–۴ سانتی‌متر است و جز در راس، از ساقه آزاد است. در راس آن روزنه‌ای دایره‌ای به قطر ۵–۱۰ میلی‌متر باز می‌شود. در زیر لعاب تیرهٔ سبز زیتونی تا خاکستری زیتونی، سطح سفید مایل به کرم دارای شیارهای عمیق و حفره‌های درشت لانه‌زنبوری است.",
+      "hymenium": "گلب هاگ‌زا پوششی لزج، ضخیم و به رنگ سبز زیتونی تیره تا خاکستری زیتونی بر روی سطح بیرونی مشبک کلاهک می‌سازد. اندکی پس از بیرون آمدن، گلب آبکی می‌شود و مگس‌ها، زنبورها و سوسک‌ها را جذب می‌کند که از آن تغذیه کرده و هاگ‌ها را پراکنده می‌کنند. بازیدی‌ها استوانه‌ای به اندازهٔ ۲۰–۲۵ × ۳–۴ میکرومتر هستند و هشت استریگما و اتصالات قلابی قاعده‌ای دارند.",
+      "stipe": "استوانه‌ای، توخالی، اسفنجی-حجره‌دار و شکننده است، به ارتفاع ۱۰–۲۰ سانتی‌متر (گاه کوتاه‌تر، ۶–۱۰ سانتی‌متر) و ضخامت ۲–۳٫۵ سانتی‌متر، سفید تا کرم و اغلب در سنین بالاتر به سمت قاعده ته‌رنگ صورتی دارد. ساقه به‌سرعت از تخم شکافته بیرون می‌آید و در قاعده ولووایی ماندگار، کیسه‌ای و لبه‌دار به رنگ صورتی گل‌سرخی تا بنفش ارغوانی بر جای می‌گذارد که با گذشت زمان ممکن است قهوه‌ای شود. اندام‌های باردهی بالغ کوتاه‌عمر هستند و پس از یک تا دو روز فرو می‌ریزند، هرچند ساقه‌های سفیدِ عاری از پوشش ممکن است کمی بیشتر دوام بیاورند.",
+      "flesh": "درون تخم نابالغ، لایه‌ای ژلاتینی، ضخیم و نیمه‌شفاف گرداگرد گلب فشردهٔ سبز زیتونی تیره و هستهٔ مرکزی سفید و سفت را فرا می‌گیرد. گوشت ساقهٔ بالغ سفید، اسفنجی، حفره‌دار و بسیار ترد است. بوی نمونه‌های بالغ به‌گونهٔ متفاوتی از ملایم، کمی شیرین یا شبیه بوی بنفشه تا تند، نافذ و گندیده گزارش شده است، گرچه به‌طور کلی ملایم‌تر از بوی Phallus impudicus است؛ طعم مشخصی ندارد.",
+      "sporePrint": "در توده خاکستری مایل به زرد تا خاکستری زیتونی است. بازیدیوسپورها ۳–۴٫۵ × ۱٫۵–۲٫۵ میکرومتر (معمولاً ۳–۴ × ۱–۲ میکرومتر)، بیضوی-کشیده تا استوانه‌ای، صاف و در زیر میکروسکوپ شفاف تا زیتونی کم‌رنگ هستند.",
+      "habitat": "ساپروتروف بر روی مواد آلی در حال پوسیدن است و اغلب با ریشه‌های مدفون، کنده‌های پوسیدهٔ درختان، گندمیان خشکی‌پسند مانند علف مارام یا درخت Robinia pseudoacacia همراه است. در تپه‌های شنی ساحلی، خاک‌های شنی خشک داخلی، چمنزارها، پارک‌ها، باغ‌ها، تاکستان‌ها و گاه روی مالچ خرده‌چوب می‌روید. در بریتانیا و ایرلند از ژوئن تا اکتبر، در اروپای مرکزی از ژوئیه تا دسامبر، یا در مناطق آبیاری‌شده از تابستان تا اواخر پاییز اندام باردهی تولید می‌کند.",
+      "uses": "در مرحلهٔ تخم نابالغ، پیش از دراز شدن ساقه و پیدایش بوی تند، خوراکی است و در بخش‌هایی از اروپای مرکزی و چین غذایی لذیذ به شمار می‌آید. اندام‌های باردهی بالغ غیرخوراکی هستند.",
+      "confusion": "Phallus impudicus قامت کلی و سر لانه‌زنبوری مشابهی دارد، اما معمولاً از تخم سفید خالص و ولووای سفید می‌روید (هرچند فرم‌های آمریکای شمالی گاهی ته‌رنگ صورتی یا ارغوانی نشان می‌دهند)، کمی بلندتر است و بوی لاشهٔ شدیدتری دارد. Phallus ravenelii به جای کلاهک مشبک درشت، کلاهکی صاف تا ریزدانه دارد. Mutinus caninus و Mutinus ravenelii بسیار کوچک‌ترند، فاقد کلاهک زنگوله‌ای آزاد هستند و گلب خود را مستقیماً بر نوک حفره‌دار نارنجی تا مایل به قرمز ساقه حمل می‌کنند. پس از آنکه حشرات گلب را پاک کنند، سر حفره‌دار سفیدرنگ ممکن است در ظاهر به Morchella esculenta شباهت پیدا کند؛ گونه‌ای که در بهار می‌روید، بدنهٔ توخالی پیوسته بدون ولووای قاعده‌ای یا تخم ژلاتینی دارد و فاقد گلب لزج است.",
+      "notes": "به‌محض شکافتن تخم، ساقه به‌سرعت دراز می‌شود و می‌تواند در اندکی بیش از یک ساعت به بلندی کامل خود برسد. هاگ‌ها از گذر از دستگاه گوارش مگس‌ها، زنبورها و سوسک‌هایی که گلب را می‌خورند جان سالم به در می‌برند و این امر به پراکندگی در فواصل دور کمک می‌کند. این گونه در اروپا در بسیاری از مناطق کمیاب است؛ در لهستان در ردهٔ آسیب‌پذیر (Vulnerable) و در جمهوری چک در ردهٔ در مرز تهدید (Near Threatened) ارزیابی شده و در کتاب سرخ داده‌های لتونی نیز درج شده است."
+    },
+    "fi": {
+      "description": "Yksittäin, hajallaan tai pieninä ryhminä rannikon hiekkadyyneillä, kuivilla hiekka-aroilla, nurmikoilla, puutarhoissa ja puistoissa kasvava lahottajahaisusieni. Laji on kotoperäinen Euroopassa, Aasiassa ja Pohjois-Amerikassa, minkä lisäksi se on vakiintunut vieraslajina Australiaan.",
+      "cap": "Itiöemä kehittyy maanalaisesta, munanmuotoisesta 4–6 cm korkeasta ja 3–4 cm leveästä munasta, jonka sitkeä ulkopinta on ruusunpunainen tai liilanvioletti ja kiinnittyy alustaan vaalein rihmastojäntein. Täysikasvuisena itiöitä muodostava lakki on kellon- tai sormustimenmuotoinen, 2,5–4,5 cm leveä ja 3–4 cm korkea, ja se on kärjestään kiinni jalassa mutta muuten irtonainen. Huipulla lakki avautuu 5–10 mm leveänä pyöreänä aukkona. Tumman oliivinvihreän tai oliivinharmaan liman alla valkean kermanvärinen pinta on syväuurteinen ja karkean kennomainen.",
+      "hymenium": "Itiöitä tuottava gleba muodostaa paksun, tumman oliivinvihreän tai oliivinharmaan limaisen kerroksen lakin verkkoharjuiselle ulkopinnalle. Pian esiin työntymisen jälkeen gleba nesteytyy ja houkuttelee kärpäsiä, mehiläisiä ja kovakuoriaisia, jotka syövät sitä ja levittävät itiöitä. Basidit ovat lieriömäisiä, kooltaan 20–25 × 3–4 µm, ja niissä on kahdeksan sterigmaa sekä tyvisinkilä.",
+      "stipe": "Jalka on lieriömäinen, ontto, lokeroidun sienimäinen ja hauras, 10–20 cm korkea (joskus lyhyempi, 6–10 cm) ja 2–3,5 cm paksu, valkoinen tai kermanvärinen ja ikääntyessään tyvestä usein punertava. Se työntyy nopeasti esiin revenneestä munasta ja jättää tyvelle pysyvän, pussimaisen ja liuskaisen ruusunpunaisen tai violetinpunaisen tupen (volvan), joka voi vanhemmiten ruskettua. Täysikasvuiset itiöemät ovat lyhytikäisiä ja luhistuvat yhden–kahden päivän kuluttua, joskin paljaaksi syödyt valkoiset jalat voivat säilyä hieman pidempään.",
+      "flesh": "Kehittyvän munan sisällä paksu, läpikuultava hyytelökerros ympäröi kokoon puristunutta tumman oliivinvihreää glebaa ja kiinteää valkoista keskusydintä. Täysikasvuisen jalan malto on valkoista, sienimäistä, lokeroista ja hyvin haurasta. Täysikasvuisten itiöemien haju vaihtelee lähteiden mukaan miedosta, makeahkosta tai orvokkimaisesta voimakkaaseen, pistävään ja löyhkäävään, mutta on yleensä lievempi kuin lajilla Phallus impudicus; erityistä makua ei ole.",
+      "sporePrint": "Massana harmaankeltaisesta oliivinharmaaseen. Basiditiöt ovat 3–4,5 × 1,5–2,5 µm (tavallisesti 3–4 × 1–2 µm), pitkulaisen ellipsimäisiä tai lieriömäisiä, sileitä ja mikroskoopissa värittömiä (hyaliineja) tai vaalean oliivinsävyisiä.",
+      "habitat": "Lahottaja maatuvalla orgaanisella aineksella, usein maahan hautautuneiden juurten, lahoavien kantojen, kuivakkokasveihin kuuluvien heinien kuten rantakauran tai lajin Robinia pseudoacacia yhteydessä. Kasvaa rannikon hiekkadyyneillä, sisämaan kuivilla hiekkamailla, nurmikoilla, puistoissa, puutarhoissa, viinitarhoissa ja toisinaan puuhakekatteessa. Itiöemiä muodostuu Britanniassa ja Irlannissa kesäkuusta lokakuuhun ja Keski-Euroopassa heinäkuusta joulukuuhun, tai kastelluilla alueilla kesästä myöhäissyksyyn.",
+      "uses": "Syötävä nuorena muna-asteella ennen jalan venymistä ja voimakkaan hajun kehittymistä, ja sitä pidetään herkkuna osissa Keski-Eurooppaa ja Kiinaa. Täysikasvuiset itiöemät ovat syötäviksi kelpaamattomia.",
+      "confusion": "Haisusieni (Phallus impudicus) on yleisolemukseltaan ja kennomaiselta lakiltaan samankaltainen, mutta kehittyy tavallisesti puhtaanvalkoisesta munasta ja valkoisesta tupesta (joskin pohjoisamerikkalaisissa muodoissa voi joskus näkyä punertavia tai sinipunaisia sävyjä), kasvaa yleensä hieman korkeammaksi ja haisee voimakkaammin raadolta. Phallus ravenelii eroaa sileän tai hienonystyräisen, ei karkeasti verkkopintaisen lakkinsa perusteella. Koiranpökkösieni (Mutinus caninus) ja Mutinus ravenelii ovat paljon pienempiä, niiltä puuttuu irtonainen kellomainen lakki, ja niiden gleba on suoraan oranssissa tai punertavassa kuoppaisessa jalan kärjessä. Kun hyönteiset ovat syöneet gleban pois, kuoppainen vaalea pää voi ulkoisesti muistuttaa pallohuhtasientä (Morchella esculenta), joka kuitenkin kasvaa keväällä, on rakenteeltaan yhtenäisen ontto vailla tyvituppea tai hyytelömunaa eikä muodosta limaista glebaa.",
+      "notes": "Munan revettyä jalka pitenee nopeasti ja voi saavuttaa täyden korkeutensa hieman yli tunnissa. Itiöt selviytyvät glebaa syövien kärpästen, mehiläisten ja kovakuoriaisten ruoansulatuskanavan läpi, mikä auttaa niitä leviämään pitkiä matkoja. Euroopassa laji on monin paikoin harvinainen; se on luokiteltu Puolassa vaarantuneeksi (Vulnerable) ja Tšekissä silmälläpidettäväksi (Near Threatened) sekä sisällytetty Latvian punaiseen kirjaan."
+    },
+    "fr": {
+      "description": "Champignon saprotrophe de type satyre qui pousse isolé, dispersé ou en petits groupes dans les dunes côtières, les steppes sableuses sèches, les pelouses, les jardins et les parcs. Originaire d’Europe, d’Asie et d’Amérique du Nord, il s’est également naturalisé comme espèce introduite en Australie.",
+      "cap": "Il émerge d’un œuf souterrain ovoïde de 4–6 cm de hauteur sur 3–4 cm de largeur, enveloppé d’une peau externe coriace rose à lilas-violet ancrée par des cordons mycéliens pâles. À maturité, la tête fertile est campanulée à en forme de dé à coudre, large de 2,5–4,5 cm et haute de 3–4 cm, libre du pied sauf au sommet où elle s’ouvre par un pore circulaire de 5–10 mm de diamètre. Sous le mucus vert olive foncé à gris olive, la surface blanchâtre à crème est profondément ridée et grossièrement alvéolée.",
+      "hymenium": "La gléba sporifère forme un revêtement muqueux épais, vert olive foncé à gris olive, sur la surface externe réticulée du chapeau. Peu après l’émergence, la gléba se liquéfie et attire mouches, abeilles et coléoptères qui s’en nourrissent et dispersent les spores. Les basides sont cylindriques, de 20–25 × 3–4 µm, avec huit stérigmates et des boucles basales.",
+      "stipe": "Le pied est cylindrique, creux, cellulaire-spongieux et fragile, haut de 10–20 cm (parfois plus court, 6–10 cm) et épais de 2–3,5 cm, blanc à crème et souvent teinté de rose vers la base avec l’âge. Il sort rapidement de l’œuf déchiré en laissant à la base une volve persistante, sacciforme et lobée, rose à violet-pourpre, qui peut brunir en vieillissant. Les sporophores matures sont éphémères et s’affaissent au bout d’un à deux jours, bien que les pieds blancs dénudés puissent persister un peu plus longtemps.",
+      "flesh": "À l’intérieur de l’œuf immature, une épaisse couche gélatineuse translucide entoure la gléba comprimée vert olive foncé et le noyau central blanc et ferme. La chair du pied mature est blanche, spongieuse, alvéolaire et très cassante. L’odeur des spécimens matures est diversement décrite comme faible, douceâtre ou rappelant la violette jusqu’à forte, pénétrante et fétide, mais généralement plus douce que celle de Phallus impudicus ; la saveur est indistincte.",
+      "sporePrint": "La sporée est jaune grisâtre à gris olive en masse. Les basidiospores mesurent 3–4,5 × 1,5–2,5 µm (couramment 3–4 × 1–2 µm), sont ellipsoïdes-oblongues à cylindriques, lisses et hyalines à olive pâle sous le microscope.",
+      "habitat": "Saprotrophe sur la matière organique en décomposition, fréquemment associé à des racines enfouies, des souches pourrissantes, des graminées xérophiles comme l’oyat ou au robinier faux-acacia (Robinia pseudoacacia). Il pousse dans les dunes littorales, les sols sableux secs de l’intérieur, les pelouses, les parcs, les jardins, les vignobles et parfois sur le paillis de copeaux de bois. Il fructifie de juin à octobre en Grande-Bretagne et en Irlande, de juillet à décembre en Europe centrale, ou de l’été à la fin de l’automne dans les zones irriguées.",
+      "uses": "Comestible au stade d’œuf immature avant l’élongation du pied et l’apparition de l’odeur forte, et considéré comme un mets délicat dans certaines régions d’Europe centrale et de Chine. Les sporophores matures sont non comestibles.",
+      "confusion": "Le satyre puant (Phallus impudicus) partage la même stature générale et la tête alvéolée, mais se développe typiquement à partir d’un œuf blanc pur et d’une volve blanche (bien que les formes nord-américaines puissent parfois présenter des teintes rosées ou violacées), tend à être légèrement plus grand et dégage une odeur cadavérique plus prononcée. Phallus ravenelii a un chapeau lisse à finement granuleux plutôt que grossièrement réticulé. Le satyre des chiens (Mutinus caninus) et Mutinus ravenelii sont beaucoup plus petits, n’ont pas de chapeau campanulé libre et portent leur gléba directement sur le sommet alvéolé orangé à rougeâtre du pied. Une fois que les insectes ont nettoyé la gléba, la tête blanchâtre alvéolée peut rappeler superficiellement la morille commune (Morchella esculenta), qui fructifie au printemps, présente un corps continu creux sans volve basale ni œuf gélatineux, et est dépourvue de gléba visqueuse.",
+      "notes": "Une fois l’œuf rompu, le pied s’allonge très rapidement et peut atteindre sa pleine hauteur en un peu plus d’une heure. Les spores survivent au passage dans le tube digestif des mouches, abeilles et coléoptères qui consomment la gléba, ce qui favorise la dispersion à longue distance. En Europe, l’espèce est rare dans de nombreuses régions, classée vulnérable (Vulnerable) en Pologne et quasi menacée (Near Threatened) en Tchéquie, et figure dans le Livre rouge de Lettonie."
+    },
+    "he": {
+      "description": "פטריית ספרוטרוף בעלת ריח עז הגדלה ביחידים, בפזור או בקבוצות קטנות בדיונות חול חופיות, בערבות חול יבשות, במדשאות, בגינות ובפארקים. מוצאה באירופה, אסיה ואמריקה הצפונית, והיא התבססה גם כמין מובא באוסטרליה.",
+      "cap": "עולה מתוך ביצה תת-קרקעית סגלגלה בגובה 4–6 ס״מ וברוחב 3–4 ס״מ, בעלת קליפה חיצונית קשיחה בגוון ורוד-ארגמני עד לילך-סגול, המעוגנת בחוטי תפטיר חיוורים. בבגרותו הראש הפורה דמוי פעמון עד אצבעון, ברוחב 2.5–4.5 ס״מ ובגובה 3–4 ס״מ, וחופשי מן הרגל פרט לקודקוד. בקודקוד נפתח נקב עגול שקוטרו 5–10 מ״מ. מתחת לריר הכהה בגוון ירוק-זית עד אפור-זית, השטח הלבנבן-קרמי חרוש עמוקות ובעל גומות גסות דמויות חלת דבש.",
+      "hymenium": "הגלבה נושאת הנבגים יוצרת ציפוי רירי עבה בגוון ירוק-זית כהה עד אפור-זית על גבי השטח החיצוני המרושת של הכובע. זמן קצר לאחר ההגחה הגלבה מתנזלת ומושכת זבובים, דבורים וחיפושיות הניזונים ממנה ומפיצים את הנבגים. הבסידיות גליליות, 20–25 × 3–4 מיקרומטר, עם שמונה סטריגמות וקשרי מלקחיים בבסיסן.",
+      "stipe": "גלילית, חלולה, ספוגית-תאית ושבירה, בגובה 10–20 ס״מ (לעיתים קצרה יותר, 6–10 ס״מ) ובעובי 2–3.5 ס״מ, לבנה עד קרמית ולעיתים קרובות בעלת גוון ורדרד לכיוון הבסיס עם הגיל. היא מגיחה במהירות מתוך הביצה הבקועה ומותירה בבסיס נרתיק (וולווה) עמיד, דמוי שק ואונתי בצבע ורוד-ארגמני עד סגול-ארגמן, העלול להפוך לחום עם הגיל. גופי הפרי הבוגרים קצרי ימים וקורסים לאחר יום עד יומיים, אם כי רגליים לבנות חשופות עשויות לשרוד מעט יותר.",
+      "flesh": "בתוך הביצה הצעירה מקיפה שכבה ג׳לטינית עבה ושקופה למחצה את הגלבה הדחוסה בצבע ירוק-זית כהה ואת הליבה המרכזית הלבנה והמוצקה. בשר הרגל הבוגרת לבן, ספוגי, מחולק לתאים ושביר מאוד. ריחם של פרטים בוגרים מתואר באופן משתנה מקלוש, מתקתק או דמוי סיגליות ועד חזק, חודר ומסריח, אם כי לרוב מתון יותר מזה של פינית מבאישה (Phallus impudicus); אין טעם אופייני.",
+      "sporePrint": "אפרפר-צהבהב עד אפור-זית במסה. הבסידיוספורות בגודל 3–4.5 × 1.5–2.5 מיקרומטר (לרוב 3–4 × 1–2 מיקרומטר), אליפסואידיות-מוארכות עד גליליות, חלקות ושקופות עד זית חיוור תחת המיקרוסקופ.",
+      "habitat": "ספרוטרופית על חומר אורגני מתפרק, ונלווית לעיתים קרובות לשורשים קבורים, לגדמי עצים נרקבים, לדגניים אוהבי יובש כגון מדחול החולות, או לעץ Robinia pseudoacacia. גדלה בדיונות חול חופיות, בקרקעות חוליות יבשות בפנים הארץ, במדשאות, בפארקים, בגינות, בכרמים ולעיתים בחיפוי שבבי עץ. מניבה גופי פרי מיוני עד אוקטובר בבריטניה ובאירלנד ומיולי עד דצמבר במרכז אירופה, או מקיץ עד סוף הסתיו באזורים מושקים.",
+      "uses": "אכילה בשלב הביצה הצעירה לפני שהרגל מתארכת והריח העז מתפתח, ונחשבת למעדן בחלקים ממרכז אירופה ומסין. גופי הפרי הבוגרים אינם ראויים למאכל.",
+      "confusion": "פינית מבאישה (Phallus impudicus) חולקת את אותה קומה כללית ואת אותו ראש דמוי חלת דבש, אך מתפתחת בדרך כלל מביצה לבנה טהורה ומנרתיק לבן (אם כי צורות מצפון אמריקה עשויות להראות לעיתים גוונים ורדרדים או סגלגלים), נוטה להיות מעט גבוהה יותר ובעלת ריח נבלה חזק יותר. למין Phallus ravenelii כובע חלק עד מגורען עדין במקום רשת גסה. המינים Mutinus caninus ו-Mutinus ravenelii קטנים בהרבה, חסרי כובע פעמוני חופשי ונושאים את הגלבה ישירות על קצה רגל כתום עד אדמדם ומחורר. לאחר שחרקים מנקים את הגלבה, הראש הלבנבן המחורר עלול להידמות במבט שטחי לגמצוצית נאכלת (Morchella esculenta), המניבה באביב, בעלת גוף חלול רציף ללא נרתיק בבסיס או ביצה ג׳לטינית, וחסרת גלבה רירית.",
+      "notes": "מרגע שהביצה נבקעת, הרגל מתארכת במהירות ויכולה להגיע לגובהה המלא בתוך קצת יותר משעה. הנבגים שורדים מעבר במערכת העיכול של זבובים, דבורים וחיפושיות האוכלות את הגלבה, וכך מתאפשרת הפצה למרחקים ארוכים. באירופה המין נדיר באזורים רבים; הוא מדורג כעתיד בסכנה (Vulnerable) בפולין וכקרוב לסיכון (Near Threatened) בצ׳כיה, וכלול בספר האדום של לטביה."
+    },
+    "hi": {
+      "description": "यह एक मृतोपजीवी दुर्गंधयुक्त कवक है जो तटीय रेत के टीलों, शुष्क रेतीले स्टेपी क्षेत्रों, लॉन, बगीचों और पार्कों में अकेले, छितरे हुए या छोटे समूहों में उगता है। यह यूरोप, एशिया और उत्तरी अमेरिका का मूल निवासी है, और ऑस्ट्रेलिया में एक प्रवेशित प्रजाति के रूप में भी स्थापित हो चुका है।",
+      "cap": "यह भूमिगत अंडाकार अंडे से निकलता है जो 4–6 सेमी लंबा और 3–4 सेमी चौड़ा होता है, जिसकी बाहरी त्वचा मज़बूत, गुलाबी से हल्के बैंगनी-नीले रंग की होती है और पीले-सफ़ेद कवकतंतु रज्जुओं से जुड़ी रहती है। परिपक्व होने पर उर्वर शीर्ष घंटी या अंगुलस्ताने के आकार का, 2.5–4.5 सेमी चौड़ा और 3–4 सेमी लंबा होता है, तथा शीर्ष को छोड़कर डंठल से अलग रहता है। शीर्ष पर 5–10 मिमी व्यास का एक गोल छिद्र खुलता है। गहरे जैतून-हरे से जैतून-धूसर लसलसे आवरण के नीचे, सफ़ेद-क्रीम रंग की सतह गहरी उभरी हुई और मोटे तौर पर मधुमक्खी के छत्ते जैसी जालीदार होती है।",
+      "hymenium": "बीजाणु धारण करने वाला ग्लेबा टोपी की जालीदार बाहरी सतह पर एक मोटी, गहरे जैतून-हरे से जैतून-धूसर लसलसी परत बनाता है। बाहर निकलने के कुछ ही समय बाद ग्लेबा द्रवित हो जाता है और मक्खियों, मधुमक्खियों और भृंगों को आकर्षित करता है जो इसे खाते हैं और बीजाणुओं को फैलाते हैं। बेसिडिया बेलनाकार, 20–25 × 3–4 माइक्रोमीटर के होते हैं, जिनमें आठ स्टेरिग्मा और आधार पर क्लैम्प संयोजन होते हैं।",
+      "stipe": "बेलनाकार, खोखला, कोशिकीय-स्पंजी और नाज़ुक, 10–20 सेमी लंबा (कभी-कभी छोटा, 6–10 सेमी) और 2–3.5 सेमी मोटा, सफ़ेद से क्रीम रंग का और उम्र बढ़ने पर आधार की ओर अक्सर गुलाबी आभा लिए होता है। यह फटे हुए अंडे से तेज़ी से बाहर निकलता है और आधार पर एक स्थायी, थैलीनुमा, पालियुक्त गुलाबी से बैंगनी रंग का वॉलवा छोड़ता है जो उम्र के साथ भूरा पड़ सकता है। परिपक्व फलनकाय अल्पकालिक होते हैं और एक से दो दिनों के बाद ढह जाते हैं, हालांकि खुले सफ़ेद डंठल थोड़े अधिक समय तक टिके रह सकते हैं।",
+      "flesh": "अपरिपक्व अंडे के भीतर, एक मोटी, पारभासी जिलेटिनी परत संकुचित गहरे जैतून-हरे ग्लेबा और दृढ़ सफ़ेद केंद्रीय भाग को घेरे रहती है। परिपक्व डंठल का गूदा सफ़ेद, स्पंजी, कक्षीय और बहुत भंगुर होता है। परिपक्व नमूनों की गंध हल्की, मीठी जैसी या वायलेट फूल जैसी से लेकर तेज़, तीखी और सड़ी हुई दुर्गंध तक अलग-अलग बताई जाती है, हालांकि सामान्यतः यह Phallus impudicus की तुलना में हल्की होती है; इसका कोई विशिष्ट स्वाद नहीं होता।",
+      "sporePrint": "समूह में धूसर-पीला से जैतून-धूसर। बेसिडियोबीजाणु 3–4.5 × 1.5–2.5 माइक्रोमीटर (सामान्यतः 3–4 × 1–2 माइक्रोमीटर), दीर्घवृत्ताकार-आयताकार से बेलनाकार, चिकने और सूक्ष्मदर्शी के नीचे पारदर्शी से हल्के जैतून रंग के होते हैं।",
+      "habitat": "सड़ते हुए कार्बनिक पदार्थों पर मृतोपजीवी, अक्सर दबी हुई जड़ों, सड़ते हुए पेड़ों के ठूंठों, मरम घास जैसी शुष्कप्रिय घासों या Robinia pseudoacacia से जुड़ा होता है। तटीय रेत के टीलों, अंतर्देशीय शुष्क रेतीली मिट्टी, लॉन, पार्कों, बगीचों, अंगूर के बाग़ानों और कभी-कभी लकड़ी के चिप्स की पलवार में उगता है। ब्रिटेन और आयरलैंड में जून से अक्टूबर तक और मध्य यूरोप में जुलाई से दिसंबर तक, या सिंचित क्षेत्रों में गर्मियों से देर शरद ऋतु तक फलता है।",
+      "uses": "डंठल के फैलने और तेज़ गंध विकसित होने से पहले अपरिपक्व अंडे की अवस्था में खाद्य है, और मध्य यूरोप तथा चीन के कुछ हिस्सों में इसे एक स्वादिष्ट व्यंजन माना जाता है। परिपक्व फलनकाय अखाद्य होते हैं।",
+      "confusion": "Phallus impudicus का समग्र आकार और छत्तेदार शीर्ष समान होता है, लेकिन यह आमतौर पर शुद्ध सफ़ेद अंडे और सफ़ेद वॉलवा से विकसित होता है (हालांकि उत्तरी अमेरिकी रूपों में कभी-कभी गुलाबी या बैंगनी आभा दिख सकती है), यह थोड़ा अधिक लंबा होता है और इसमें सड़े मांस की गंध अधिक तेज़ होती है। Phallus ravenelii की टोपी मोटे जालीदार होने के बजाय चिकनी से बारीक दानेदार होती है। Mutinus caninus और Mutinus ravenelii बहुत छोटे होते हैं, इनमें अलग घंटी के आकार की टोपी नहीं होती, और इनका ग्लेबा सीधे नारंगी से लाल रंग के गड्ढेदार डंठल के शीर्ष पर होता है। जब कीड़े ग्लेबा को साफ़ कर देते हैं, तो गड्ढेदार सफ़ेद शीर्ष सतही तौर पर Morchella esculenta जैसा दिख सकता है, जो वसंत में फलता है, जिसका पूरा शरीर बिना किसी आधारीय वॉलवा या जिलेटिनी अंडे के लगातार खोखला होता है और इसमें लसलसा ग्लेबा नहीं होता।",
+      "notes": "अंडा फटने के बाद डंठल तेज़ी से लंबा होता है और एक घंटे से थोड़ा अधिक समय में पूरी ऊँचाई तक पहुँच सकता है। जो मक्खियाँ, मधुमक्खियाँ और भृंग ग्लेबा खाते हैं, उनके पाचन तंत्र से गुज़रने पर भी बीजाणु जीवित रहते हैं, जिससे लंबी दूरी तक फैलाव में मदद मिलती है। यूरोप में यह प्रजाति कई क्षेत्रों में दुर्लभ है; इसे पोलैंड में संवेदनशील (Vulnerable) और चेक गणराज्य में संकट के निकट (Near Threatened) आंका गया है, तथा यह लातविया की रेड डेटा बुक में शामिल है।"
+    },
+    "hr": {
+      "description": "Saprotrofna gljiva koja raste pojedinačno, raštrkano ili u manjim skupinama na obalnim pješčanim dinama, suhim pješčanim stepama, travnjacima, vrtovima i parkovima. Prirodno je rasprostranjena diljem Europe, Azije i Sjeverne Amerike, a u Australiji se udomaćila kao unesena vrsta.",
+      "cap": "Izrasta iz podzemnog jajolikog tijela visokog 4–6 cm i širokog 3–4 cm s čvrstom ružičastom do lila-ljubičastom vanjskom opnom, pričvršćenog blijedim micelijskim vrpcama. U zrelosti je klobuk zvonolik do naprstast, širok 2,5–4,5 cm i visok 3–4 cm, odvojen od stručka osim na samom tjemenu. Na vrhu se otvara kružnom porom promjera 5–10 mm. Ispod tamnomaslinastozelene do maslinastosive sluzi bjelkastokremasta je površina duboko rebrasta i krupno saćasta.",
+      "hymenium": "Plodna gleba tvori gust, tamnomaslinastozelen do maslinastosiv sluzav sloj preko mrežaste vanjske površine klobuka. Ubrzo nakon izbijanja gleba se razvodnjava i privlači muhe, pčele i kornjaše koji se njome hrane i raznose spore. Bazidiji su cilindrični, 20–25 × 3–4 µm, s osam sterigmi i bazalnim kopčama.",
+      "stipe": "Stručak je cilindričan, šupalj, spužvastokomoričast i krhak, visok 10–20 cm (povremeno kraći, 6–10 cm) i debeo 2–3,5 cm, bijel do kremast te u starosti pri dnu često s ružičastim daškom. Naglo izbija iz raspuknutog jajeta, ostavljajući pri dnu trajnu, vrećastu, krpastu ružičastu do ljubičastopurpurnu ovojnicu koja s vremenom može posmeđiti. Zrela su plodna tijela kratkotrajna i klonu nakon jednog do dva dana, iako goli bijeli stručci mogu potrajati nešto dulje.",
+      "flesh": "Unutar nezrelog jajeta debeo, proziran želatinozan sloj okružuje sabijenu tamnomaslinastozelenu glebu i čvrstu bijelu središnju jezgru. Meso zrelog stručka je bijelo, spužvasto, komoričasto i vrlo lomljivo. Miris zrelih primjeraka opisuje se raznoliko — od slabog, slatkastog ili nalik na ljubičicu do snažnog, prodornog i smrdljivog, premda je općenito blaži nego kod vrste Phallus impudicus; okus nije izražen.",
+      "sporePrint": "Otisak spora u masi je sivkastožut do maslinastosiv. Bazidiospore su veličine 3–4,5 × 1,5–2,5 µm (najčešće 3–4 × 1–2 µm), izduženo elipsoidne do cilindrične, glatke i pod mikroskopom bezbojne do blijedomaslinaste.",
+      "habitat": "Saprotrof na raspadajućoj organskoj tvari, često povezan sa zakopanim korijenjem, trulim panjevima, kserofilnim travama poput pješčarske trave ili s vrstom Robinia pseudoacacia. Raste na obalnim pješčanim dinama, suhim kopnenim pješčanim tlima, travnjacima, u parkovima, vrtovima, vinogradima te povremeno na malču od drvne sječke. Plodonosi od lipnja do listopada u Britaniji i Irskoj te od srpnja do prosinca u srednjoj Europi, odnosno od ljeta do kasne jeseni na navodnjavanim područjima.",
+      "uses": "Jestiva u stadiju nezrelog jajeta prije nego što se stručak izduži i razvije snažan miris, a u dijelovima srednje Europe i Kine smatra se delikatesom. Zrela plodna tijela nisu jestiva.",
+      "confusion": "Smrdljivi stršak (Phallus impudicus) dijeli isti opći rast i saćasti klobuk, no obično se razvija iz čisto bijelog jajeta i bijele ovojnice (iako sjevernoamerički oblici ponekad mogu imati ružičaste ili purpurne primjese), u pravilu je nešto viši i ima jači miris po strvini. Phallus ravenelii ima gladak do fino zrnast umjesto krupno mrežastog klobuka. Mutinus caninus i Mutinus ravenelii znatno su manji, nemaju slobodan zvonoliki klobuk i nose glebu izravno na narančastom do crvenkastom jamastom vrhu stručka. Nakon što kukci očiste glebu, jamasti bjelkasti klobuk može površno podsjećati na obični smrčak (Morchella esculenta), koji plodonosi u proljeće, ima neprekinuto šuplje tijelo bez bazalne ovojnice ili želatinoznog jajeta te nema sluzave glebe.",
+      "notes": "Nakon što jaje pukne, stručak se naglo izdužuje i može dosegnuti punu visinu za tek nešto više od jednog sata. Spore preživljavaju prolazak kroz probavni sustav muha, pčela i kornjaša koji jedu glebu, što potiče širenje na velike udaljenosti. U Europi je vrsta rijetka u mnogim područjima, u Poljskoj je svrstana kao osjetljiva vrsta (Vulnerable), u Češkoj kao gotovo ugrožena (Near Threatened), a uvrštena je i u Crvenu knjigu Latvije."
+    },
+    "hu": {
+      "description": "Szaprotróf szömörcsög, amely egyesével, elszórtan vagy kisebb csoportokban nő tengerparti homokdűnéken, száraz homokpusztákon, gyepeken, kertekben és parkokban. Őshonos Európában, Ázsiában és Észak-Amerikában, emellett behurcolt fajként Ausztráliában is megtelepedett.",
+      "cap": "A termőtest föld alatti, tojásdad, 4–6 cm magas és 3–4 cm széles tojásból fejlődik ki, amelynek szívós, rózsaszínes vagy halványlilás-ibolya külső burka van, tövét pedig halvány micéliumzsinórok rögzítik. Éretten a spóratermő fejrész harang vagy gyűszű alakú, 2,5–4,5 cm széles és 3–4 cm magas, és a csúcsát leszámítva szabadon áll a tönktől. A tetején 5–10 mm átmérőjű kerek pórus nyílik. A sötét olívazöld vagy olívaszürke nyálkaréteg alatt a fehéres-krémszínű felszín mélyen bordázott és durván méhsejtszerű.",
+      "hymenium": "A spóratermő gleba vastag, sötét olívazöldtől olívaszürkéig terjedő nyálkás bevonatot képez a kalap hálózatos külső felszínén. Röviddel a kinyúlás után a gleba elfolyósodik, és odavonzza a legyeket, méheket és bogarakat, amelyek elfogyasztják azt és terjesztik a spórákat. A bazídiumok hengeresek, 20–25 × 3–4 µm méretűek, nyolc sterigmával és alapi csatokkal.",
+      "stipe": "A tönk hengeres, üreges, sejtesen szivacsos és törékeny, 10–20 cm magas (alkalmanként alacsonyabb, 6–10 cm) és 2–3,5 cm vastag, fehér vagy krémszínű, idősödve a töve felé gyakran rózsaszínes árnyalatú. A felrepedt tojásból gyorsan kiemelkedik, a tövén maradandó, zsákszerű, karéjos, rózsaszíntől ibolyásbíborig terjedő színű bocskort hagyva, amely idővel barnássá válhat. Az érett termőtestek rövid életűek, egy-két nap után összeesnek, bár a lecsupaszított fehér tönkök valamivel tovább fennmaradhatnak.",
+      "flesh": "Az éretlen tojás belsejében vastag, áttetsző, kocsonyás réteg veszi körül az összenyomott sötét olívazöld glebát és a tömör fehér központi magot. Az érett tönk húsa fehér, szivacsos, kamrás és nagyon törékeny. Az érett példányok szagát a leírások a gyengétől, édeskés vagy ibolyaszerűtől az erős, átható és bűzös szagig változatosan említik, de általában enyhébb, mint a Phallus impudicus fajé; jellegzetes íze nincs.",
+      "sporePrint": "Tömegében szürkés sárgától az olívaszürkéig terjed. A bazídiospórák 3–4,5 × 1,5–2,5 µm méretűek (többnyire 3–4 × 1–2 µm), hosszúkás-ellipszoidok vagy hengeresek, simák, mikroszkóp alatt hialinok vagy halvány olívazöldesek.",
+      "habitat": "Szaprotróf korhadó szerves anyagokon, gyakran eltemetett gyökerekkel, korhadó tuskókkal, szárazságtűrő fűfélékkel, például parti homoknáddal vagy a Robinia pseudoacacia fajjal társulva. Megtalálható tengerparti homokdűnéken, száraz szárazföldi homoktalajokon, gyepeken, parkokban, kertekben, szőlőültetvényeken, és alkalmanként faapríték-mulcson is. Termőtestei Nagy-Britanniában és Írországban júniustól októberig, Közép-Európában júliustól decemberig, öntözött területeken pedig nyártól késő őszig jelennek meg.",
+      "uses": "Az éretlen tojás állapotában ehető, még mielőtt a tönk megnyúlik és kialakul az erős szag; Közép-Európa egyes részein és Kínában ínyencségnek számít. Az érett termőtestek nem ehetők.",
+      "confusion": "Az erdei szömörcsög (Phallus impudicus) hasonló általános termetű és szintén méhsejtszerű fejrészű, de jellemzően tiszta fehér tojásból és fehér bocskorból fejlődik ki (bár az észak-amerikai alakok időnként rózsaszínes vagy lilás árnyalatot mutathatnak), általában kissé magasabbra nő, és erősebb dögszagú. A Phallus ravenelii kalapja sima vagy finoman szemcsés, nem pedig durván hálózatos. A közönséges kutyaszömörcsög (Mutinus caninus) és a Mutinus ravenelii sokkal kisebb termetű, nincs szabadon álló, harang alakú kalapjuk, és glebájuk közvetlenül a narancssárgától vörösesig terjedő, gödrös tönkcsúcson helyezkedik el. Miután a rovarok eltávolították a glebát, a gödrös fehéres fejrész felületesen emlékeztethet az ízletes kucsmagombára (Morchella esculenta), amely azonban tavasszal terem, egybefüggő üreges felépítésű bocskor és kocsonyás tojás nélkül, és nincs nyálkás glebája.",
+      "notes": "Miután a tojás felreped, a tönk gyorsan megnyúlik, és alig több mint egy óra alatt elérheti teljes magasságát. A spórák sértetlenül átjutnak a glebát fogyasztó legyek, méhek és bogarak emésztőrendszerén, ami segíti a nagy távolságokra történő terjedést. Európában a faj sokfelé ritka: Lengyelországban sebezhető (Vulnerable), Csehországban mérsékelten fenyegetett (Near Threatened) besorolású, és szerepel Lettország Vörös Könyvében."
+    },
+    "id": {
+      "description": "Jamur saprotrof yang tumbuh soliter, tersebar, atau dalam kelompok kecil di bukit pasir pantai, stepa berpasir kering, halaman rumput, kebun, dan taman. Tersebar secara alami di seluruh Eropa, Asia, dan Amerika Utara, serta telah menetap sebagai spesies introduksi di Australia.",
+      "cap": "Tumbuh dari struktur menyerupai telur di bawah tanah berbentuk bulat telur setinggi 4–6 cm dan selebar 3–4 cm dengan kulit luar yang liat berwarna merah muda mawar hingga ungu lila dan ditambatkan oleh tali-tali miselium pucat. Saat matang, tudung fertilnya berbentuk lonceng hingga bidal dengan lebar 2,5–4,5 cm dan tinggi 3–4 cm, terlepas dari tangkai kecuali di bagian puncak. Di ujungnya terdapat lubang melingkar berdiameter 5–10 mm. Di bawah lendir berwarna hijau zaitun tua hingga abu-abu zaitun, permukaan putih kremnya berlubang dalam dan menyerupai sarang lebah kasar.",
+      "hymenium": "Gleba penghasil spora membentuk lapisan lendir tebal berwarna hijau zaitun tua hingga abu-abu zaitun di atas permukaan luar tudung yang berjaring. Segera setelah tubuh buah muncul, gleba mencair dan menarik lalat, lebah, serta kumbang yang memakannya sekaligus menyebarkan spora. Basidiumnya berbentuk silindris, berukuran 20–25 × 3–4 µm, dengan delapan sterigma dan sambungan apit basal.",
+      "stipe": "Tangkainya silindris, berongga, berpori seperti spons, dan rapuh, setinggi 10–20 cm (sesekali lebih pendek, 6–10 cm) serta setebal 2–3,5 cm, berwarna putih hingga krem dan sering bernuansa kemerahan muda ke arah pangkal seiring bertambahnya usia. Tangkai ini memanjang dengan cepat dari telur yang pecah, menyisakan volva berbentuk kantong bercuping yang bertahan lama di pangkal, berwarna merah muda mawar hingga ungu keunguan yang dapat berubah kecokelatan seiring usia. Tubuh buah matang berumur pendek dan roboh setelah satu hingga dua hari, meskipun tangkai putih yang lendirnya telah habis dapat bertahan sedikit lebih lama.",
+      "flesh": "Di dalam telur yang belum matang, lapisan gelatin tebal yang tembus cahaya mengelilingi gleba hijau zaitun tua yang terkompresi dan inti tengah putih yang padat. Daging tangkai matang berwarna putih, berspons, berongga-rongga kecil, dan sangat rapuh. Bau spesimen matang dilaporkan beragam, mulai dari samar, agak manis, atau menyerupai bunga violet hingga kuat, menusuk, dan busuk, meskipun umumnya lebih ringan dibandingkan bau Phallus impudicus; tidak ada rasa yang khas.",
+      "sporePrint": "Jejak spora secara massal berwarna kuning keabu-abuan hingga abu-abu zaitun. Basidiospora berukuran 3–4,5 × 1,5–2,5 µm (umumnya 3–4 × 1–2 µm), berbentuk elipsoid memanjang hingga silindris, halus, serta hialin hingga zaitun pucat di bawah mikroskop.",
+      "habitat": "Bersifat saprotrof pada bahan organik yang membusuk, sering berasosiasi dengan akar yang terkubur, tunggul pohon yang lapuk, rumput xerofilik seperti rumput marram, atau Robinia pseudoacacia. Tumbuh di bukit pasir pantai, tanah berpasir pedalaman yang kering, halaman rumput, taman, kebun, kebun anggur, dan sesekali pada mulsa serpihan kayu. Membentuk tubuh buah dari Juni hingga Oktober di Britania dan Irlandia serta dari Juli hingga Desember di Eropa Tengah, atau dari musim panas hingga akhir musim gugur di daerah beririgasi.",
+      "uses": "Dapat dimakan pada tahap telur yang belum matang sebelum tangkai memanjang dan bau menyengat muncul, serta dianggap sebagai hidangan istimewa di beberapa bagian Eropa Tengah dan Tiongkok. Tubuh buah yang sudah matang tidak dapat dimakan.",
+      "confusion": "Phallus impudicus memiliki perawakan umum dan kepala sarang lebah yang serupa, tetapi biasanya tumbuh dari telur putih bersih dan volva putih (meskipun bentuk di Amerika Utara sesekali dapat menunjukkan semburat merah muda atau keunguan), cenderung sedikit lebih tinggi, dan memiliki bau bangkai yang lebih kuat. Phallus ravenelii memiliki tudung yang halus hingga berbutir halus alih-alih berjaring kasar. Mutinus caninus dan Mutinus ravenelii berukuran jauh lebih kecil, tidak memiliki tudung berbentuk lonceng yang bebas, serta membawa glebanya langsung pada ujung tangkai berlubang-lubang berwarna jingga hingga kemerahan. Setelah serangga membersihkan glebanya, tudung keputihan yang berlubang-lubang tersebut sekilas dapat menyerupai Morchella esculenta, yang berbuah pada musim semi, memiliki tubuh berongga menyatu tanpa volva pangkal maupun telur bergelatin, dan tidak memiliki gleba berlendir.",
+      "notes": "Begitu telur pecah, tangkai memanjang dengan sangat cepat dan dapat mencapai tinggi penuhnya dalam waktu sedikit lebih dari satu jam. Spora bertahan hidup setelah melewati saluran pencernaan lalat, lebah, dan kumbang yang memakan gleba, sehingga membantu penyebaran jarak jauh. Di Eropa spesies ini tergolong langka di banyak wilayah, berstatus Rentan (Vulnerable) di Polandia dan Hampir Terancam (Near Threatened) di Republik Ceko, serta tercantum dalam Buku Data Merah Latvia."
+    },
+    "it": {
+      "description": "Fungo saprotrofo di forma fallica che cresce solitario, sparso o in piccoli gruppi sulle dune sabbiose costiere, nelle steppe sabbiose aride, nei prati, nei giardini e nei parchi. Originario di Europa, Asia e Nord America, si è inoltre stabilito come specie introdotta in Australia.",
+      "cap": "Nasce da un ovolo sotterraneo ovoidale alto 4–6 cm e largo 3–4 cm, con una pellicola esterna tenace di colore rosa fino a lilla-violaceo ancorata da cordoni miceliari pallidi. A maturità la parte fertile è campanulata o a forma di ditale, larga 2,5–4,5 cm e alta 3–4 cm, libera dal gambo tranne che all’apice, dove si apre con un poro circolare largo 5–10 mm. Sotto lo strato mucillaginoso verde oliva scuro o grigio oliva, la superficie bianco-crema è profondamente solcata da creste e grossolani alveoli a nido d’ape.",
+      "hymenium": "La gleba sporifera forma un rivestimento mucillaginoso spesso, di colore verde oliva scuro fino a grigio oliva, sulla superficie esterna reticolata del cappello. Subito dopo l’emersione, la gleba si liquefa e attira mosche, api e coleotteri che se ne nutrono e disperdono le spore. I basidi sono cilindrici, 20–25 × 3–4 µm, con otto sterigmi e giunti a fibbia basali.",
+      "stipe": "Il gambo è cilindrico, cavo, spugnoso-cellulare e fragile, alto 10–20 cm (talvolta più corto, 6–10 cm) e spesso 2–3,5 cm, bianco o crema e spesso sfumato di rosa verso la base con l’età. Emerge rapidamente dall’ovolo lacerato, lasciando alla base una volva persistente, sacciforme e lobata, di colore da rosa a viola-porpora, che può imbrunire in vecchiaia. I corpi fruttiferi maturi sono effimeri e collassano dopo uno o due giorni, sebbene i gambi bianchi ormai privi di gleba possano persistere leggermente più a lungo.",
+      "flesh": "All’interno dell’ovolo immaturo, uno spesso strato gelatinoso traslucido circonda la gleba compressa verde oliva scuro e il nucleo centrale bianco e sodo. La carne del gambo maturo è bianca, spugnosa, camerata e molto fragile. L’odore degli esemplari maturi è descritto variamente da lieve, dolciastro o simile alla violetta fino a forte, penetrante e fetido, sebbene in genere più attenuato rispetto a Phallus impudicus; non presenta un sapore distintivo.",
+      "sporePrint": "L’impronta sporale è giallo-grigiastra fino a grigio-oliva in massa. Le basidiospore misurano 3–4,5 × 1,5–2,5 µm (comunemente 3–4 × 1–2 µm), sono ellissoidi-oblunghe fino a cilindriche, lisce e da ialine a oliva pallido al microscopio.",
+      "habitat": "Saprotrofo su sostanza organica in decomposizione, frequentemente associato a radici interrate, ceppaie marcescenti, graminacee xerofile come lo sparto pungente o la robinia (Robinia pseudoacacia). Cresce sulle dune sabbiose costiere, nei suoli sabbiosi asciutti dell’entroterra, nei prati, parchi, giardini, vigneti e occasionalmente su pacciamatura di cippato. Fruttifica da giugno a ottobre in Gran Bretagna e Irlanda e da luglio a dicembre in Europa centrale, oppure dall’estate al tardo autunno nelle aree irrigate.",
+      "uses": "Commestibile allo stadio di ovolo immaturo prima che il gambo si distenda e si sviluppi l’odore intenso, ed è considerato una prelibatezza in alcune zone dell’Europa centrale e della Cina. I corpi fruttiferi maturi non sono commestibili.",
+      "confusion": "Il fallo impudico (Phallus impudicus) condivide lo stesso portamento generale e la sommità alveolata, ma si sviluppa tipicamente da un ovolo bianco puro e da una volva bianca (sebbene le forme nordamericane possano talvolta mostrare sfumature rosate o violacee), tende a essere leggermente più alto e possiede un odore cadaverico più intenso. Phallus ravenelii presenta un cappello liscio o finemente granuloso anziché grossolanamente reticolato. Mutinus caninus e Mutinus ravenelii sono molto più piccoli, sono privi di un cappello campanulato libero e portano la gleba direttamente sull’apice del gambo alveolato di colore da arancione a rossastro. Una volta che gli insetti hanno ripulito la gleba, la testa biancastra alveolata può somigliare superficialmente alla spugnola rotonda (Morchella esculenta), che tuttavia fruttifica in primavera, possiede un corpo continuo cavo privo di volva basale e di ovolo gelatinoso, e manca di gleba mucillaginosa.",
+      "notes": "Una volta rotto l’ovolo, il gambo si allunga rapidamente e può raggiungere l’altezza definitiva in poco più di un’ora. Le spore sopravvivono al passaggio attraverso il tubo digerente di mosche, api e coleotteri che consumano la gleba, favorendo la dispersione a lunga distanza. In Europa la specie è rara in molte regioni, è classificata come vulnerabile (Vulnerable) in Polonia e prossima alla minaccia (Near Threatened) nella Repubblica Ceca, ed è inserita nel Libro Rosso della Lettonia."
+    },
+    "ja": {
+      "description": "海岸の砂丘、乾燥した砂質草原、芝生、庭園、公園などに単生、散生、または少数が群生する腐生性の腹菌類です。ヨーロッパ、アジア、北アメリカに自生し、オーストラリアにも外来種として定着しています。",
+      "cap": "地中の卵形の幼菌から生じ、幼菌は高さ4–6 cm、幅3–4 cmで、淡色の菌糸束に支えられた丈夫なばら色から淡紫色の外皮を持ちます。成熟すると頂部の結実部は釣鐘形から指ぬき形になり、幅2.5–4.5 cm、高さ3–4 cmで、頂端を除いて柄から離れています。頂端には直径5–10 mmの円形の孔が開きます。暗オリーブ緑色からオリーブ灰色の粘液の下には、深い畝と粗い蜂の巣状の網目を持つ帯白色からクリーム色の表面があります。",
+      "hymenium": "胞子を含むグレバは、傘の網目状の外表面に暗オリーブ緑色からオリーブ灰色の厚い粘液状の層を形成します。幼菌から伸び出した直後にグレバは液化し、それを食べるハエ、ハチ、甲虫などを引き寄せて胞子を散布させます。担子器は円筒形で20–25 × 3–4 µm、8本の小柄（ステリグマ）と基部のクランプ構造を持ちます。",
+      "stipe": "円筒形で中空、海綿状の細胞組織からなり脆く、高さ10–20 cm（まれに6–10 cmと短い）で太さ2–3.5 cm、白色からクリーム色で、老熟すると基部に向かって淡紅色を帯びることが多いです。裂開した卵から急速に伸び出し、基部にはばら色から赤紫色の袋状で裂片のあるツボ（外被膜）を残し、これは古くなると褐色を帯びることがあります。成熟した子実体は短命で1–2日で崩壊しますが、粘液が失われた白い柄はやや長く残ることがあります。",
+      "flesh": "未熟な卵の内部では、厚く半透明のゼラチン層が、圧縮された暗オリーブ緑色のグレバと硬い白色の中心柱を取り囲んでいます。成熟した柄の肉は白色で海綿状、小室に分かれ、非常に脆いです。成熟個体のにおいは、かすかで甘みのあるスミレ様の香りから、強く鼻を突く腐敗臭まで多様に報告されていますが、一般にはスッポンタケ（Phallus impudicus）より穏やかで、特徴的な味はありません。",
+      "sporePrint": "胞子紋は塊で灰黄色からオリーブ灰色です。担子胞子は3–4.5 × 1.5–2.5 µm（通常は3–4 × 1–2 µm）、楕円状長楕円形から円筒形で平滑、顕微鏡下では無色から淡オリーブ色です。",
+      "habitat": "腐朽しつつある有機物上に発生する腐生菌で、地中の根、腐朽した切り株、マラムグラスなどの乾生イネ科植物、あるいはニセアカシア（Robinia pseudoacacia）としばしば結びついています。海岸の砂丘、内陸の乾燥した砂質土壌、芝生、公園、庭園、ブドウ園、ときにウッドチップマルチの上に生えます。イギリスおよびアイルランドでは6–10月、中央ヨーロッパでは7–12月、灌漑された場所では夏から晩秋にかけて子実体を形成します。",
+      "uses": "柄が伸びて強いにおいが発生する前の未熟な卵の段階では食用となり、中央ヨーロッパの一部や中国では珍味とされています。成熟した子実体は不食です。",
+      "confusion": "スッポンタケ（Phallus impudicus）は全体の姿や蜂の巣状の頭部を共有しますが、通常は純白の卵と白色のツボから発生し（北米の型ではまれに淡紅色や淡紫色を帯びることがあります）、やや背が高く、腐肉臭もより強い傾向があります。Phallus raveneliiは粗い網目ではなく平滑から微細な粒状の傘を持ちます。キツネノロウソク（Mutinus caninus）とMutinus raveneliiははるかに小型で、柄から離れた釣鐘形の傘を欠き、橙色から帯赤色のくぼみのある柄の先端に直接グレバをつけます。昆虫がグレバを取り去った後の白っぽいくぼみのある頭部は、一見するとアミガサタケ（Morchella esculenta）に似ることがありますが、アミガサタケは春に発生し、基部のツボやゼラチン質の卵を持たない連続した中空の体をしており、粘液状のグレバを欠きます。",
+      "notes": "卵が裂開すると柄は急速に伸長し、1時間余りで完全な高さに達することがあります。グレバを食べたハエ、ハチ、甲虫の消化管を通過しても胞子は生存するため、遠距離への散布に役立ちます。ヨーロッパでは多くの地域でまれであり、ポーランドでは危急（Vulnerable）、チェコでは準絶滅危惧（Near Threatened）と評価され、ラトビアのレッドデータブックにも掲載されています。"
+    },
+    "ko": {
+      "description": "해안 사구, 건조한 모래 스텝, 잔디밭, 정원, 공원 등에서 홀로, 흩어져, 또는 작은 무리를 이루어 자라는 부생성 말뚝버섯류 버섯입니다. 유럽, 아시아, 북아메리카가 원산지이며, 오스트레일리아에서도 외래종으로 정착해 있습니다.",
+      "cap": "땅속의 달걀 모양 유균에서 자라며, 유균은 높이 4–6 cm, 너비 3–4 cm이고 옅은 색의 균사 다발로 고정된 질긴 장밋빛 분홍색에서 연보라색의 외피를 가집니다. 성숙하면 포자 형성 머리는 종 모양에서 골무 모양이 되고 너비 2.5–4.5 cm, 높이 3–4 cm이며, 꼭대기 부분을 제외하면 대와 분리되어 있습니다. 꼭대기에는 지름 5–10 mm의 둥근 구멍이 열립니다. 짙은 올리브녹색에서 올리브회색의 점액 아래에는 희끄무레한 크림색 표면에 깊은 주름과 거친 벌집 모양의 그물눈이 있습니다.",
+      "hymenium": "포자를 지닌 기본체는 갓의 그물눈 모양 바깥 표면에 두껍고 짙은 올리브녹색에서 올리브회색의 끈적한 층을 이룹니다. 유균에서 솟아오른 직후 기본체는 액화되어 이를 먹고 포자를 퍼뜨리는 파리, 벌, 딱정벌레를 끌어들입니다. 담자기는 원통형으로 20–25 × 3–4 µm이며, 8개의 작은자루(스테리그마)와 기부의 꺾쇠연결을 가집니다.",
+      "stipe": "원통형이고 속이 비어 있으며 세포성 해면질로 되어 있어 부서지기 쉽습니다. 높이는 10–20 cm(때때로 6–10 cm로 더 짧음), 굵기는 2–3.5 cm이며 흰색에서 크림색이고 노숙해지면 기부 쪽으로 분홍빛을 띠는 경우가 많습니다. 대는 갈라진 유균에서 빠르게 솟아오르며, 기부에 장밋빛 분홍색에서 자주색을 띠는 주머니 모양의 갈라진 대주머니를 남기는데 이는 시간이 지나면서 갈색으로 변할 수 있습니다. 성숙한 자실체는 수명이 짧아 1–2일 만에 쓰러지지만, 점액이 벗겨진 흰 대는 조금 더 오래 남을 수 있습니다.",
+      "flesh": "미성숙한 유균 내부에서는 두껍고 반투명한 젤라틴층이 압축된 짙은 올리브녹색의 기본체와 단단한 흰색 중심 기둥을 둘러쌉니다. 성숙한 대의 살은 흰색이고 해면질이며 방이 나뉘어 있고 매우 부서지기 쉽습니다. 성숙한 개체의 냄새는 희미하고 달콤하거나 제비꽃 향에 가까운 것부터 강하고 찌르는 듯한 악취까지 다양하게 보고되지만, 일반적으로 말뚝버섯(Phallus impudicus)보다는 약하며, 뚜렷한 맛은 없습니다.",
+      "sporePrint": "덩어리로 보면 회황색에서 올리브회색입니다. 담자포자는 3–4.5 × 1.5–2.5 µm(보통 3–4 × 1–2 µm)로 타원형-긴타원형에서 원통형이며 매끈하고, 현미경 아래에서 무색투명하거나 옅은 올리브색을 띱니다.",
+      "habitat": "부패하는 유기물 위에서 자라는 부생균으로, 땅속에 묻힌 뿌리, 썩어가는 나무 그루터기, 마람그래스 같은 건생 벼과 식물, 또는 아까시나무(Robinia pseudoacacia)와 자주 연관됩니다. 해안 사구, 내륙의 건조한 모래 토양, 잔디밭, 공원, 정원, 포도원, 때로는 우드칩 멀칭 위에서 자랍니다. 영국과 아일랜드에서는 6월부터 10월까지, 중앙유럽에서는 7월부터 12월까지 자실체를 형성하며, 관개된 지역에서는 여름부터 늦가을까지 발생합니다.",
+      "uses": "대가 자라고 강한 냄새가 나기 전의 미성숙한 유균 단계에서는 식용할 수 있으며, 중앙유럽 일부 지역과 중국에서는 진미로 여겨집니다. 성숙한 자실체는 식용할 수 없습니다.",
+      "confusion": "말뚝버섯(Phallus impudicus)은 전체적인 크기와 벌집 모양의 머리가 비슷하지만, 대개 순백색 유균과 흰색 대주머니에서 자라며(북아메리카 형에서는 때때로 분홍빛이나 보랏빛을 띨 수 있음) 키가 약간 더 크고 시체 썩는 냄새가 더 강합니다. Phallus ravenelii는 거친 그물눈 대신 매끈하거나 미세한 과립상 표면을 가진 갓을 지닙니다. 뱀버섯(Mutinus caninus)과 Mutinus ravenelii는 훨씬 작고 분리된 종 모양의 갓이 없으며, 주황색에서 붉은색을 띠는 구멍 난 대 꼭대기에 기본체가 직접 붙어 있습니다. 곤충이 기본체를 먹어 치운 뒤의 희끄무레하고 구멍 난 머리는 언뜻 곰보버섯(Morchella esculenta)과 닮아 보일 수 있으나, 곰보버섯은 봄에 발생하고 기부의 대주머니나 젤라틴질 유균 없이 전체가 하나로 이어진 속 빈 몸체를 가지며 끈적한 기본체가 없습니다.",
+      "notes": "유균이 갈라지면 대는 빠르게 자라 한 시간이 조금 넘는 시간 안에 다 자랄 수 있습니다. 기본체를 섭취한 파리, 벌, 딱정벌레의 소화관을 통과한 뒤에도 포자가 살아남아 장거리 분산에 도움이 됩니다. 유럽에서는 여러 지역에서 드물며, 폴란드에서는 취약(Vulnerable), 체코에서는 준위협(Near Threatened)으로 평가되고 라트비아 적색자료목록에도 등재되어 있습니다."
+    },
+    "lt": {
+      "description": "Saprotrofinė poniabudė, auganti pavieniui, padrikai arba nedidelėmis grupelėmis pajūrio smėlio kopose, sausose smėlingose stepėse, vejose, soduose ir parkuose. Natūraliai paplitusi Europoje, Azijoje ir Šiaurės Amerikoje, taip pat įsikūrusi kaip įvežtinė rūšis Australijoje.",
+      "cap": "Vaisiakūnis išauga iš požeminio kiaušinio pavidalo 4–6 cm aukščio ir 3–4 cm pločio kūnelio su tvirta rausva ar alyviškai violetine išorine odele, prie pagrindo įsitvirtinusia blyškiomis grybienos gijomis. Subrendusio grybo vaisingoji galvutė būna varpelio ar antpirščio formos, 2,5–4,5 cm pločio ir 3–4 cm aukščio, laisva nuo koto, išskyrus pačią viršūnę. Viršūnėje ji atsiveria apskrita 5–10 mm skersmens anga. Po tamsiai alyvuogiškai žaliomis ar alyvuogiškai pilkomis gleivėmis balkšvai kreminis paviršius yra giliai briaunotas ir stambiai korėtas.",
+      "hymenium": "Sporas formuojanti gleba sudaro storą, tamsiai alyvuogiškai žalią ar alyvuogiškai pilką gleivėtą sluoksnį ant tinkliško kepurėlės išorinio paviršiaus. Netrukus po išaugimo gleba suskystėja ir pritraukia muses, bites bei vabalus, kurie ja minta ir išnešioja sporas. Bazidijos cilindriškos, 20–25 × 3–4 µm dydžio, su aštuoniomis sterigmomis ir pamatinėmis sąsagomis.",
+      "stipe": "Kotas cilindriškas, tuščiaviduris, korėtai kempiniškas ir trapus, 10–20 cm aukščio (kartais trumpesnis, 6–10 cm) ir 2–3,5 cm storio, baltas ar kreminis, senstant prie pagrindo neretai su rausvu atspalviu. Jis sparčiai išauga iš praplyšusio kiaušinio, prie pagrindo palikdamas išliekančią maišelio pavidalo skiautėtą rausvą ar violetiškai purpurinę išnarą (volvą), kuri su amžiumi gali paruduoti. Subrendę vaisiakūniai yra trumpaamžiai ir po vienos dviejų dienų suglemba, nors nulesinėti balti kotai gali išsilaikyti kiek ilgiau.",
+      "flesh": "Nesubrendusio kiaušinio viduje storas, permatomas drebutinis sluoksnis gaubia suspaustą tamsiai alyvuogiškai žalią glebą ir tvirtą baltą centrinę šerdį. Subrendusio koto trama balta, kempiniška, kamerinė ir labai trapi. Subrendusių egzempliorių kvapas įvairiai apibūdinamas nuo silpno, salsvo ar žibuokles primenančio iki stipraus, skvarbaus ir dvokiančio, tačiau paprastai būna švelnesnis nei rūšies Phallus impudicus; išskirtinio skonio neturi.",
+      "sporePrint": "Masėje pilkšvai geltonas iki alyvuogiškai pilko. Bazidiosporos 3–4,5 × 1,5–2,5 µm dydžio (dažniausiai 3–4 × 1–2 µm), pailgai elipsoidiškos arba cilindriškos, lygios, pro mikroskopą hialininės ar blyškiai alyvuogiškos.",
+      "habitat": "Saprotrofas ant pūvančių organinių liekanų, dažnai susijęs su užkastomis šaknimis, yrančiais medžių kelmais, kserofiliniais varpiniais augalais, tokiais kaip pajūrinė smiltlendrė, arba su Robinia pseudoacacia. Auga pajūrio smėlio kopose, sausuose žemyniniuose smėlynuose, vejose, parkuose, soduose, vynuogynuose ir kartais ant medienos skiedrų mulčio. Vaisiakūniai dygsta nuo birželio iki spalio Didžiojoje Britanijoje ir Airijoje bei nuo liepos iki gruodžio Vidurio Europoje, o drėkinamose vietose – nuo vasaros iki vėlyvo rudens.",
+      "uses": "Valgomas nesubrendusio kiaušinio stadijoje, kol kotas neišsitiesė ir neatsirado stiprus kvapas; dalyje Vidurio Europos ir Kinijos laikomas delikatesu. Subrendę vaisiakūniai nevalgomi.",
+      "confusion": "Paprastoji poniabudė (Phallus impudicus) yra tokio paties bendro dydžio ir turi korėtą galvutę, tačiau paprastai išauga iš grynai balto kiaušinio ir baltos išnaros (nors Šiaurės Amerikos formos kartais gali turėti rausvų ar purpurinių atspalvių), linkusi būti kiek aukštesnė ir skleidžia stipresnį dvėselienos kvapą. Phallus ravenelii turi lygią arba smulkiai grūdėtą, o ne stambiai tinklišką kepurėlę. Šuniškoji poniabudėlė (Mutinus caninus) ir Mutinus ravenelii yra gerokai mažesnės, neturi laisvos varpelio formos kepurėlės ir jų gleba susiformuoja tiesiai ant oranžinės ar rausvos duobėtos koto viršūnės. Vabzdžiams nuėdus glebą, duobėta balsva galvutė iš pirmo žvilgsnio gali priminti valgomąjį briedžiuką (Morchella esculenta), kuris tačiau auga pavasarį, turi vientisą tuščiavidurį kūną be pamatinės išnaros ar drebutinio kiaušinio ir neturi gleivėtos glebos.",
+      "notes": "Praplyšus kiaušiniui, kotas ištįsta labai greitai ir visą aukštį gali pasiekti vos per kiek daugiau nei valandą. Sporos išgyvena kelionę per glebą ėdančių musių, bičių ir vabalų virškinamąjį traktą, todėl lengviau išplinta dideliais atstumais. Europoje ši rūšis daugelyje regionų yra reta, Lenkijoje įvertinta kaip pažeidžiama (Vulnerable), Čekijoje – kaip beveik nykstanti (Near Threatened), taip pat įrašyta į Latvijos raudonąją knygą."
+    },
+    "lv": {
+      "description": "Saprotrofa sēne, kas aug pa vienai, izklaidus vai nelielās grupās piejūras smilšu kāpās, sausās smilšainās stepēs, zālienos, dārzos un parkos. Tās dabiskais izplatības areāls aptver Eiropu, Āziju un Ziemeļameriku, un kā ievesta suga tā ir ieviesusies arī Austrālijā.",
+      "cap": "Augļķermenis attīstās no pazemes olveida olas, kas ir 4–6 cm augsta un 3–4 cm plata, ar sīkstu sārtu līdz ceriņvioletu ārējo apvalku un pie pamatnes piestiprināta ar bālām micēlija auklām. Nobriedušai sēnei auglīgā galviņa ir zvanveida vai uzpirksteņveida, 2,5–4,5 cm plata un 3–4 cm augsta, brīva no kātiņa, izņemot pašu galotni. Virsotnē tā atveras ar apaļu atveri 5–10 mm platumā. Zem tumši olīvzaļajām līdz olīvpelēkajām gļotām bālgani krēmkrāsas virsma ir dziļi rievota un rupji šūnaina.",
+      "hymenium": "Sporas nesošā gleba veido biezu, tumši olīvzaļu līdz olīvpelēku gļotainu slāni uz cepurītes tīklotās ārpuses. Drīz pēc izaugšanas gleba sašķidrinās un pievilina mušas, bites un vaboles, kas ar to barojas un izplata sporas. Bazīdijas ir cilindriskas, 20–25 × 3–4 µm lielas, ar astoņām sterigmām un pamatnes skavām.",
+      "stipe": "Kātiņš ir cilindrisks, dobs, šūnaini sūkļains un trausls, 10–20 cm augsts (reizēm īsāks, 6–10 cm) un 2–3,5 cm resns, balts līdz krēmkrāsas, vecumā pie pamatnes bieži ar sārtu nokrāsu. Tas strauji izstiepjas no pārplīsušās olas, pie pamatnes atstājot noturīgu, maisveida, daivainu sārtu līdz violeti purpurkrāsas maksti (volvu), kas ar vecumu var kļūt brūngana. Nobrieduši augļķermeņi ir īsmūžīgi un pēc vienas līdz divām dienām sabrūk, lai gan notīrītie baltie kātiņi var saglabāties nedaudz ilgāk.",
+      "flesh": "Nenobriedušas olas iekšpusē biezs, caurspīdīgs recekļains slānis aptver saspiesto tumši olīvzaļo glebu un stingro balto vidus kodolu. Nobrieduša kātiņa mīkstums ir balts, sūkļains, šūnains un ļoti trausls. Nobriedušu eksemplāru smaržu dažādos avotos raksturo no vājas, saldenas vai vijolītēm līdzīgas līdz spēcīgai, caururbjošai un nelabai, tomēr parasti maigākai nekā sugai Phallus impudicus; izteiktas garšas nav.",
+      "sporePrint": "Masā pelēkdzeltens līdz olīvpelēks. Bazīdijsporas ir 3–4,5 × 1,5–2,5 µm lielas (parasti 3–4 × 1–2 µm), iegareni elipsoidālas līdz cilindriskas, gludas un mikroskopā bezkrāsainas (hialīnas) līdz gaiši olīvkrāsas.",
+      "habitat": "Saprotrofs uz trūdošām organiskām vielām, bieži saistīts ar apraktiem sakņu galiem, satrunējušiem koku celmiem, kserofītām graudzālēm, piemēram, smiltāja kāpuniedri, vai ar sugu Robinia pseudoacacia. Aug piejūras smilšu kāpās, sausās iekšzemes smilts augsnēs, zālienos, parkos, dārzos, vīna dārzos un reizēm uz koksnes šķeldas mulčas. Augļķermeņi veidojas no jūnija līdz oktobrim Lielbritānijā un Īrijā un no jūlija līdz decembrim Centrāleiropā, bet apūdeņotās vietās — no vasaras līdz vēlam rudenim.",
+      "uses": "Ēdama nenobriedušā olas stadijā, pirms kātiņš ir izstiepies un attīstījusies spēcīgā smaka, un dažviet Centrāleiropā un Ķīnā tiek uzskatīta par delikatesi. Nobrieduši augļķermeņi ir neēdami.",
+      "confusion": "Parastajiem zemestaukiem (Phallus impudicus) ir tāds pats kopējais augums un šūnainā galviņa, taču tie parasti attīstās no tīri baltas olas un baltas maksts (lai gan Ziemeļamerikas formām reizēm var būt sārta vai violetīga nokrāsa), mēdz būt nedaudz augstāki un izdala stiprāku maitas smaku. Sugai Phallus ravenelii cepurīte ir gluda līdz smalki graudaina, nevis rupji tīklota. Suņu mutīne (Mutinus caninus) un Mutinus ravenelii ir daudz mazākas, tām nav brīvas zvanveida cepurītes, un gleba atrodas tieši uz oranžas līdz sarkanīgas bedrainas kātiņa galotnes. Kad kukaiņi ir notīrījuši glebu, bedrainā bālganā galviņa virspusēji var atgādināt parasto lāčpurnu (Morchella esculenta), kurš tomēr aug pavasarī, tam ir viengabalains dobs augļķermenis bez pamatnes maksts vai recekļainas olas un nav gļotainas glebas.",
+      "notes": "Pēc olas pārplīšanas kātiņš izstiepjas ļoti strauji un pilnu augstumu var sasniegt nedaudz vairāk nekā stundas laikā. Sporas izdzīvo, izejot cauri glebu ēdošo mušu, bišu un vaboļu gremošanas traktam, kas veicina izplatīšanos lielos attālumos. Eiropā suga daudzos reģionos ir reta, Polijā novērtēta kā jutīga (Vulnerable), Čehijā kā gandrīz apdraudēta (Near Threatened), kā arī iekļauta Latvijas Sarkanajā grāmatā."
+    },
+    "nl": {
+      "description": "Een saprotrofe stinkzwam die alleenstaand, verspreid of in kleine groepjes groeit in kustduinen, droge zandsteppen, gazons, tuinen en parken. Hij is inheems in Europa, Azië en Noord-Amerika en heeft zich als geïntroduceerde soort ook in Australië gevestigd.",
+      "cap": "De paddenstoel komt voort uit een ondergronds, eivormig duivelsei van 4–6 cm hoog en 3–4 cm breed met een taaie, rozerode tot lilapaarse buitenhuid die door bleke myceliumstrengen verankerd is. Bij rijpheid is het vruchtbare hoedje klok- tot vingerhoedvormig, 2,5–4,5 cm breed en 3–4 cm hoog, vrij van de steel behalve aan de top, waar het zich opent met een ronde porie van 5–10 mm doorsnede. Onder het donker olijfgroene tot olijfgrijze slijm is het witachtig-crème oppervlak diep geribd en grof honingraatvormig gekamerd.",
+      "hymenium": "De sporendragende gleba vormt een dikke, donker olijfgroene tot olijfgrijze slijmlaag over de netvormige buitenzijde van de hoed. Kort na het tevoorschijn komen vervloeit de gleba en trekt vliegen, bijen en kevers aan die ervan eten en de sporen verspreiden. De basidiën zijn cilindrisch, 20–25 × 3–4 µm groot, met acht sterigmen en basale gespen.",
+      "stipe": "De steel is cilindrisch, hol, celachtig-sponsachtig en breekbaar, 10–20 cm hoog (soms korter, 6–10 cm) en 2–3,5 cm dik, wit tot crèmekleurig en bij ouderdom aan de basis vaak roze getint. Hij schiet snel omhoog uit het gescheurde ei en laat aan de voet een blijvende, zakvormige, gelobde rozerode tot violetpurperen beurs (volva) achter die met de leeftijd bruinachtig kan verkleuren. Rijpe vruchtlichamen zijn kortlevend en vallen na één tot twee dagen ineen, al kunnen kaalgevreten witte stelen iets langer standhouden.",
+      "flesh": "Binnen in het onrijpe ei omringt een dikke, doorschijnende geleiachtige laag de samengedrukte donker olijfgroene gleba en de stevige witte centrale kern. Het vlees van de rijpe steel is wit, sponsachtig, gekamerd en zeer broos. De geur van rijpe exemplaren wordt wisselend omschreven als zwak, zoetig of naar viooltjes ruikend tot sterk, doordringend en kadaverachtig, doorgaans echter milder dan bij Phallus impudicus; een kenmerkende smaak ontbreekt.",
+      "sporePrint": "De sporenprint is grijsgeel tot olijfgrijs in massa. De basidiosporen meten 3–4,5 × 1,5–2,5 µm (doorgaans 3–4 × 1–2 µm), zijn ellipsoïde-langwerpig tot cilindrisch, glad en onder de microscoop hyalien tot bleek olijfkleurig.",
+      "habitat": "Saprotroof op rottend organisch materiaal, vaak geassocieerd met begraven wortels, vergaande boomstronken, droogteminnende grassen zoals helm of robinia (Robinia pseudoacacia). Groeit in kustduinen, droge zandgronden in het binnenland, gazons, parken, tuinen, wijngaarden en soms op houtsnippers. Vormt vruchtlichamen van juni tot oktober in Groot-Brittannië en Ierland en van juli tot december in Midden-Europa, of van de zomer tot de late herfst op geïrrigeerde plaatsen.",
+      "uses": "Eetbaar in het onrijpe eistadium voordat de steel zich strekt en de sterke geur zich ontwikkelt, en in delen van Midden-Europa en China beschouwd als een delicatesse. Rijpe vruchtlichamen zijn niet eetbaar.",
+      "confusion": "De grote stinkzwam (Phallus impudicus) heeft dezelfde algemene bouw en een honingraatvormige hoed, maar ontwikkelt zich doorgaans uit een zuiver wit ei en een witte beurs (al kunnen Noord-Amerikaanse vormen soms roze of paarsachtige tinten vertonen), wordt meestal iets hoger en heeft een sterkere aasgeur. Phallus ravenelii heeft een gladde tot fijn korrelige in plaats van grof netvormig gekamerde hoed. De kleine stinkzwam (Mutinus caninus) en Mutinus ravenelii zijn veel kleiner, missen een vrije klokvormige hoed en dragen hun gleba rechtstreeks op een oranje tot roodachtige, geputte steeltop. Zodra insecten de gleba hebben verwijderd, kan de geputte witachtige hoed oppervlakkig lijken op de gewone morielje (Morchella esculenta), die echter in het voorjaar groeit, een doorlopend hol lichaam zonder basale beurs of gelei-ei heeft en geen slijmerige gleba bezit.",
+      "notes": "Zodra het ei openscheurt, strekt de steel zich razendsnel en kan in iets meer dan een uur zijn volledige hoogte bereiken. Sporen overleven de doorgang door het spijsverteringskanaal van vliegen, bijen en kevers die van de gleba eten, wat verspreiding over grote afstanden bevordert. In Europa is de soort in veel streken zeldzaam; ze staat in Polen te boek als kwetsbaar (Vulnerable) en in Tsjechië als gevoelig (Near Threatened), en is opgenomen in het Rode Boek van Letland."
+    },
+    "no": {
+      "description": "En saprotrof stanksopp som vokser enkeltvis, spredt eller i små klynger i kystsanddyner, tørre sandstepper, plener, hager og parker. Den hører naturlig hjemme i Europa, Asia og Nord-Amerika, og er dessuten etablert som innført art i Australia.",
+      "cap": "Fruktlegemet vokser frem fra et underjordisk, eggformet egg på 4–6 cm i høyden og 3–4 cm i bredden med en seig, rosafarget til lillafiolett ytterhud forankret av bleke mycelstrenger. Ved modning er det fertile hodet klokke- til fingerbølformet, 2,5–4,5 cm bredt og 3–4 cm høyt, og fritt fra stilken unntatt ved spissen. Øverst åpner hatten seg i en sirkulær pore på 5–10 mm i tverrsnitt. Under det mørkt olivengrønne til olivengrå slimet er den hvitkremfargede overflaten dypt ribbet og grovt bikakeaktig.",
+      "hymenium": "Den sporebærende glebaen danner et tykt, mørkt olivengrønt til olivengrått slimet belegg over hattens nettribbete ytterside. Kort tid etter at soppen skyter opp, blir glebaen flytende og tiltrekker fluer, bier og biller som spiser av den og sprer sporene. Basidiene er sylindriske, 20–25 × 3–4 µm, med åtte sterigmer og basale bøyler.",
+      "stipe": "Stilken er sylindrisk, hul, kamret-svampaktig og skjør, 10–20 cm høy (av og til kortere, 6–10 cm) og 2–3,5 cm tykk, hvit til kremfarget og ofte med et rosa skjær mot basis med alderen. Den skyter raskt opp fra det sprukne egget og etterlater en varig, sekkformet, lappet, rosafarget til fiolett-purpur slire (volva) ved basis, som kan bli brunaktig etter hvert. Modne fruktlegemer er kortlivede og faller sammen etter én til to dager, skjønt avspiste hvite stilker kan holde seg noe lenger.",
+      "flesh": "Inni det umodne egget omgir et tykt, gjennomskinnelig gelélag den sammenpressede mørkt olivengrønne glebaen og den faste hvite midtkjernen. Kjøttet i den modne stilken er hvitt, svampaktig, kamret og svært sprøtt. Lukten hos modne eksemplarer beskrives varierende fra svak, søtlig eller fiolaktig til sterk, gjennomtrengende og illeluktende, men vanligvis mildere enn hos Phallus impudicus; smaken er ikke utpreget.",
+      "sporePrint": "Grågul til olivengrå i masse. Basidiesporene er 3–4,5 × 1,5–2,5 µm (vanligvis 3–4 × 1–2 µm), avlangt ellipsoide til sylindriske, glatte og hyaline til blekt olivenfargede under mikroskopet.",
+      "habitat": "Saprotrof på råtnende organisk materiale, ofte knyttet til nedgravde røtter, morkne trestubber, tørketålende gress som marehalm eller Robinia pseudoacacia. Vokser i kystsanddyner, tørr sandjord i innlandet, på plener, i parker, hager, vinmarker og av og til på treflis. Danning av fruktlegemer skjer fra juni til oktober i Storbritannia og Irland og fra juli til desember i Mellom-Europa, eller fra sommer til sen høst på vannete områder.",
+      "uses": "Spiselig i det umodne eggstadiet før stilken strekker seg og den sterke lukten utvikles, og regnes som en delikatesse i deler av Mellom-Europa og Kina. Modne fruktlegemer er ikke matsopp.",
+      "confusion": "Stanksopp (Phallus impudicus) har samme helhetlige størrelse og bikakeaktige hode, men utvikles vanligvis fra et rent hvitt egg og hvit slire (skjønt nordamerikanske former av og til kan ha rosa eller fiolette toner), blir gjerne noe høyere og har en kraftigere åtsellukt. Phallus ravenelii har en glatt til fint kornet hatt fremfor en grovt nettribbet hatt. Dvergstanksopp (Mutinus caninus) og Mutinus ravenelii er mye mindre, mangler en fri klokkeformet hatt og bærer glebaen direkte på en oransje til rødlig, gropete stilkspiss. Når insekter har spist bort glebaen, kan det gropete hvitaktige hodet overfladisk ligne rundmorkel (Morchella esculenta), som imidlertid vokser om våren, har en sammenhengende hul kropp uten basal slire eller geléaktig egg og mangler slimet gleba.",
+      "notes": "Når egget sprekker opp, strekker stilken seg raskt og kan nå full høyde på litt over en time. Sporene overlever passasjen gjennom fordøyelseskanalen hos fluer, bier og biller som spiser glebaen, noe som bidrar til langdistansespredning. I Europa er arten sjelden mange steder, vurdert som sårbar (Vulnerable) i Polen og nær truet (Near Threatened) i Tsjekkia, samt oppført i Latvias rødliste."
+    },
+    "pl": {
+      "description": "Saprotroficzny grzyb z rodzaju sromotnik, rosnący pojedynczo, w rozproszeniu lub w małych grupach na nadmorskich wydmach, suchych piaszczystych stepach, trawnikach, w ogrodach i parkach. Występuje naturalnie w Europie, Azji i Ameryce Północnej, a jako gatunek zawleczony zadomowił się również w Australii.",
+      "cap": "Wyrasta z podziemnego, jajowatego tworu o wysokości 4–6 cm i szerokości 3–4 cm, o twardej, różowej do liliowofioletowej osłonie zewnętrznej, zakotwiczonej bladymi sznurami grzybniowymi. Dojrzała główka jest dzwonkowata lub naparstkowata, o szerokości 2,5–4,5 cm i wysokości 3–4 cm, wolna od trzonu z wyjątkiem szczytu, gdzie otwiera się kolistym otworem o średnicy 5–10 mm. Pod ciemnym, oliwkowozielonym do oliwkowoszarego śluzem białawokremowa powierzchnia jest głęboko żebrowana i grubo jamkowato-komórkowana.",
+      "hymenium": "Zarodnikonośna gleba tworzy grubą, ciemno oliwkowozieloną do oliwkowoszarej, śluzowatą warstwę pokrywającą siateczkowatą powierzchnię zewnętrzną kapelusza. Wkrótce po wyrośnięciu owocnika gleba upłynnia się i wabi muchy, pszczoły oraz chrząszcze, które żywią się nią i rozsiewają zarodniki. Podstawki są cylindryczne, 20–25 × 3–4 µm, z ośmioma sterygmami i sprzążkami u podstawy.",
+      "stipe": "Trzon jest cylindryczny, pusty w środku, komórkowato-gąbczasty i kruchy, o wysokości 10–20 cm (sporadycznie niższy, 6–10 cm) i grubości 2–3,5 cm, biały do kremowego, z wiekiem u podstawy często z różowawym odcieniem. Szybko wysuwa się z pękniętego jaja, pozostawiając u podstawy trwałą, workowatą, płatowatą, różową do fioletowopurpurowej pochwę, która na starość może brązowieć. Dojrzałe owocniki są krótkotrwałe i zapadają się po jednym do dwóch dni, choć ogołocone ze śluzu białe trzony mogą utrzymywać się nieco dłużej.",
+      "flesh": "Wewnątrz niedojrzałego jaja gruba, półprzezroczysta warstwa galaretowata otacza ściśniętą ciemno oliwkowozieloną glebę i zbity biały rdzeń środkowy. Miąższ dojrzałego trzonu jest biały, gąbczasty, komorowaty i bardzo łamliwy. Zapach dojrzałych okazów opisywany jest różnorodnie — od słabego, słodkawego lub przypominającego fiołki po silny, przenikliwy i padlinowaty, zwykle jednak łagodniejszy niż u Phallus impudicus; brak wyraźnego smaku.",
+      "sporePrint": "Wysyp zarodników w masie jest szarożółty do oliwkowoszarego. Bazydiospory mają wymiary 3–4,5 × 1,5–2,5 µm (zwykle 3–4 × 1–2 µm), są elipsoidalno-podłużne do cylindrycznych, gładkie, pod mikroskopem bezbarwne do blado oliwkowych.",
+      "habitat": "Saprotrof na rozkładającej się materii organicznej, często związany z zakopanymi korzeniami, próchniejącymi pniakami, kserofilnymi trawami, takimi jak piaskownica zwyczajna, lub z robinią akacjową (Robinia pseudoacacia). Rośnie na nadmorskich wydmach, suchych śródlądowych glebach piaszczystych, trawnikach, w parkach, ogrodach, winnicach, a niekiedy na ściółce ze zrębków drzewnych. Owocnikuje od czerwca do października w Wielkiej Brytanii i Irlandii oraz od lipca do grudnia w Europie Środkowej, a na stanowiskach nawadnianych od lata do późnej jesieni.",
+      "uses": "Jadalny w stadium niedojrzałego jaja przed wydłużeniem trzonu i pojawieniem się silnej woni; w niektórych częściach Europy Środkowej i Chin uchodzi za przysmak. Dojrzałe owocniki są niejadalne.",
+      "confusion": "Sromotnik smrodliwy (Phallus impudicus) ma podobny pokrój i jamkowato-komórkowaną główkę, lecz zazwyczaj rozwija się z czysto białego jaja i ma białą pochwę (choć formy północnoamerykańskie mogą niekiedy wykazywać różowawe lub purpurowe odcienie), bywa nieco wyższy i wydziela silniejszy zapach padliny. Phallus ravenelii ma kapelusz gładki do drobnoziarnistego zamiast grubo siateczkowanego. Mądziak psi (Mutinus caninus) i Mutinus ravenelii są znacznie mniejsze, nie mają wolnego dzwonkowatego kapelusza, a ich gleba pokrywa bezpośrednio pomarańczowy do czerwonawego, jamkowaty szczyt trzonu. Po oczyszczeniu główki z gleby przez owady biaława, jamkowata powierzchnia może powierzchownie przypominać smardza jadalnego (Morchella esculenta), który jednak owocnikuje wiosną, ma jednolity pusty w środku owocnik bez pochwy u podstawy i galaretowatego jaja oraz nie wytwarza śluzowatej gleby.",
+      "notes": "Po pęknięciu jaja trzon wydłuża się bardzo szybko i może osiągnąć pełną wysokość w nieco ponad godzinę. Zarodniki przeżywają przejście przez przewód pokarmowy much, pszczół i chrząszczy żywiących się glebą, co sprzyja rozprzestrzenianiu na duże odległości. W Europie gatunek ten jest w wielu regionach rzadki; w Polsce ma kategorię narażony (Vulnerable), w Czechach bliski zagrożenia (Near Threatened) i figuruje w Czerwonej Księdze Łotwy."
+    },
+    "pt": {
+      "description": "Fungo saprotrófico de forma fálica que cresce isolado, disperso ou em pequenos grupos em dunas de areia costeiras, estepes arenosas secas, relvados, jardins e parques. Nativo da Europa, Ásia e América do Norte, encontra-se também estabelecido como espécie introduzida na Austrália.",
+      "cap": "Desenvolve-se a partir de um ovo subterrâneo ovoide, com 4–6 cm de altura e 3–4 cm de largura, revestido por uma película externa resistente de cor rosa a lilás-violeta, fixada por cordões miceliais pálidos. Na maturação, a cabeça fértil é campanulada a em forma de dedal, com 2,5–4,5 cm de largura e 3–4 cm de altura, livre do estipe exceto no ápice, onde se abre num poro circular com 5–10 mm de diâmetro. Sob a massa viscosa verde-azeitona escura a cinzento-azeitona, a superfície esbranquiçada a creme é profundamente sulcada e grosseiramente alveolada em favo.",
+      "hymenium": "A gleba esporífera forma um revestimento mucilaginoso espesso, verde-azeitona escuro a cinzento-azeitona, sobre a superfície externa reticulada do chapéu. Pouco depois de emergir, a gleba liquefaz-se e atrai moscas, abelhas e escaravelhos que dela se alimentam e dispersam os esporos. Os basídios são cilíndricos, de 20–25 × 3–4 µm, com oito esterigmas e ansas basais.",
+      "stipe": "O estipe é cilíndrico, oco, celular-esponjoso e frágil, com 10–20 cm de altura (ocasionalmente mais curto, 6–10 cm) e 2–3,5 cm de espessura, branco a creme e frequentemente matizado de rosado junto à base com a idade. Emerge rapidamente do ovo rompido, deixando na base uma volva persistente, saciforme e lobada, de cor rosa a púrpura-violeta, que pode acastanhar ao envelhecer. Os corpos frutíferos maduros são efémeros e colapsam ao fim de um a dois dias, embora os estipes brancos desprovidos de gleba possam persistir um pouco mais.",
+      "flesh": "No interior do ovo imaturo, uma camada gelatinosa espessa e translúcida envolve a gleba comprimida verde-azeitona escura e o núcleo central branco e firme. A carne do estipe maduro é branca, esponjosa, alveolada e muito quebradiça. O odor dos exemplares maduros é descrito de forma variável desde ténue, adocicado ou semelhante a violetas até forte, penetrante e fétido, embora geralmente mais suave do que o de Phallus impudicus; não apresenta sabor distintivo.",
+      "sporePrint": "A esporada é amarelo-acinzentada a cinzento-azeitona em massa. Os basidiósporos medem 3–4,5 × 1,5–2,5 µm (comummente 3–4 × 1–2 µm), são elipsoide-oblongos a cilíndricos, lisos e hialinos a azeitona-pálido ao microscópio.",
+      "habitat": "Saprotrófico sobre matéria orgânica em decomposição, frequentemente associado a raízes enterradas, cepos em decomposição, gramíneas xerófilas como o estorno ou a falsa-acácia (Robinia pseudoacacia). Ocorre em dunas de areia costeiras, solos arenosos secos do interior, relvados, parques, jardins, vinhas e ocasionalmente em cobertura morta de aparas de madeira. Frutifica de junho a outubro na Grã-Bretanha e Irlanda e de julho a dezembro na Europa Central, ou do verão ao final do outono em áreas regadas.",
+      "uses": "Comestível na fase de ovo imaturo antes de o estipe se alongar e o odor intenso se desenvolver, sendo considerado uma iguaria em partes da Europa Central e da China. Os exemplares maduros não são comestíveis.",
+      "confusion": "O falo-impúdico (Phallus impudicus) partilha o mesmo porte geral e a cabeça alveolada, mas desenvolve-se tipicamente a partir de um ovo branco puro e volva branca (embora as formas norte-americanas possam por vezes exibir tons rosados ou arroxeados), tende a ser ligeiramente mais alto e possui um odor a carniça mais intenso. Phallus ravenelii apresenta um chapéu liso a finamente granuloso em vez de grosseiramente reticulado. Mutinus caninus e Mutinus ravenelii são muito menores, não possuem um chapéu campanulado livre e ostentam a gleba diretamente sobre o ápice alveolado alaranjado a avermelhado do estipe. Depois de os insetos removerem a gleba, a cabeça esbranquiçada e alveolada pode assemelhar-se superficialmente à morchela (Morchella esculenta), que frutifica na primavera, apresenta um corpo contínuo e oco sem volva basal nem ovo gelatinoso e não possui gleba viscosa.",
+      "notes": "Após o rompimento do ovo, o estipe alonga-se rapidamente e pode atingir a altura máxima em pouco mais de uma hora. Os esporos sobrevivem à passagem pelo trato digestivo de moscas, abelhas e escaravelhos que consomem a gleba, facilitando a dispersão a longa distância. Na Europa a espécie é rara em muitas regiões, estando classificada como vulnerável (Vulnerable) na Polónia e quase ameaçada (Near Threatened) na Chéquia, e consta do Livro Vermelho da Letónia."
+    },
+    "ro": {
+      "description": "O ciupercă saprotrofă din grupul bureților puciosi, care crește solitar, împrăștiat sau în grupuri mici pe dunele de nisip litorale, în stepele nisipoase uscate, pe peluze, în grădini și în parcuri. Este nativă în Europa, Asia și America de Nord și s-a stabilit, de asemenea, ca specie introdusă în Australia.",
+      "cap": "Corpul fructifer se dezvoltă dintr-un ou subteran ovoid, înalt de 4–6 cm și lat de 3–4 cm, cu un înveliș extern rezistent, de culoare roz-trandafirie până la liliachiu-violet, ancorat prin cordoane miceliene pale. La maturitate, capul fertil are formă de clopot până la degetar, 2,5–4,5 cm lățime și 3–4 cm înălțime, fiind liber față de picior, cu excepția vârfului. La vârf se deschide printr-un por circular cu diametrul de 5–10 mm. Sub mucilagiul măsliniu-închis până la gri-măsliniu, suprafața albicioasă-crem este adânc crestată și grosier alveolară.",
+      "hymenium": "Gleba sporiferă formează un strat mucilaginos gros, măsliniu-închis până la gri-măsliniu, peste suprafața externă reticulată a pălăriei. La scurt timp după emergență, gleba se lichefiază și atrage muște, albine și gândaci care se hrănesc cu ea și dispersează sporii. Bazidiile sunt cilindrice, de 20–25 × 3–4 µm, cu opt sterigme și fibule bazale.",
+      "stipe": "Piciorul este cilindric, gol pe dinăuntru, spongios-celular și fragil, înalt de 10–20 cm (ocazional mai scurt, 6–10 cm) și gros de 2–3,5 cm, alb până la crem și adesea cu o nuanță rozalie spre bază odată cu vârsta. Iese rapid din oul crăpat, lăsând la bază o volvă persistentă, în formă de sac, lobată, de culoare roz-trandafirie până la violet-purpurie, care poate deveni brunie la maturitate înaintată. Corpurile fructifere mature au viață scurtă și se prăbușesc după una până la două zile, deși picioarele albe curățate de glebă pot persista puțin mai mult.",
+      "flesh": "În interiorul oului imatur, un strat gelatinos gros și translucid înconjoară gleba măsliniu-închisă comprimată și miezul central alb și ferm. Carnea piciorului matur este albă, spongioasă, compartimentată și foarte casantă. Mirosul exemplarelor mature este descris variat, de la slab, dulceag sau asemănător violetei până la puternic, pătrunzător și fetid, deși în general mai blând decât cel al speciei Phallus impudicus; nu are gust distinctiv.",
+      "sporePrint": "Galben-cenușie până la gri-măslinie în masă. Bazidiosporii măsoară 3–4,5 × 1,5–2,5 µm (frecvent 3–4 × 1–2 µm), sunt oblong-elipsoidali până la cilindrici, netezi și hialini până la măsliniu pal la microscop.",
+      "habitat": "Saprotrofă pe materie organică în descompunere, asociată frecvent cu rădăcini îngropate, cioturi de arbori în descompunere, graminee xerofile precum iarba de dune sau cu Robinia pseudoacacia. Crește pe dune de nisip litorale, soluri nisipoase uscate din interiorul continentului, peluze, parcuri, grădini, podgorii și ocazional pe mulci din așchii de lemn. Fructifică din iunie până în octombrie în Marea Britanie și Irlanda și din iulie până în decembrie în Europa Centrală, ori din vară până toamna târziu în zonele irigate.",
+      "uses": "Comestibilă în stadiul imatur de ou, înainte ca piciorul să se alungească și să se dezvolte mirosul puternic, fiind considerată o delicatesă în unele părți ale Europei Centrale și în China. Corpurile fructifere mature sunt necomestibile.",
+      "confusion": "Buretele pucios (Phallus impudicus) are aceeași talie generală și același cap alveolar, însă se dezvoltă de regulă dintr-un ou alb pur și o volvă albă (deși formele nord-americane pot prezenta ocazional nuanțe rozalii sau purpurii), tinde să fie puțin mai înalt și are un miros de hoit mai puternic. Phallus ravenelii are pălăria netedă până la fin granulată, nu grosier reticulată. Mutinus caninus și Mutinus ravenelii sunt mult mai mici, nu au o pălărie liberă în formă de clopot și poartă gleba direct pe vârful perforat, portocaliu până la roșiatic, al piciorului. După ce insectele îndepărtează gleba, capul albicios cu alveole poate semăna superficial cu zbârciogul galben (Morchella esculenta), care însă fructifică primăvara, are un corp continuu și gol pe dinăuntru, fără volvă bazală sau ou gelatinos, și este lipsit de glebă mucilaginoasă.",
+      "notes": "După ce oul se rupe, piciorul se alungește rapid și poate atinge înălțimea completă în puțin peste o oră. Sporii supraviețuiesc trecerii prin tubul digestiv al muștelor, albinelor și gândacilor care consumă gleba, contribuind la dispersia pe distanțe mari. În Europa, specia este rară în multe regiuni, fiind evaluată ca vulnerabilă (Vulnerable) în Polonia, aproape amenințată (Near Threatened) în Republica Cehă și inclusă în Cartea Roșie a Letoniei."
+    },
+    "ru": {
+      "description": "Сапротрофный гриб, растущий одиночно, рассеянно или небольшими группами на приморских песчаных дюнах, в сухих песчаных степях, на газонах, в садах и парках. В естественном ареале распространён в Европе, Азии и Северной Америке, а также натурализовался как заносный вид в Австралии.",
+      "cap": "Развивается из подземного яйцевидного зачатка высотой 4–6 см и шириной 3–4 см с плотной оболочкой от розовой до сиренево-фиолетовой окраски, удерживаемой бледными мицелиальными тяжами. У зрелого гриба колокольчатая или напёрстковидная шляпка шириной 2,5–4,5 см и высотой 3–4 см свободна от ножки везде, кроме самой вершины. На верхушке она открывается округлым отверстием диаметром 5–10 мм. Под тёмно-оливково-зелёной до оливково-серой слизистой массой беловато-кремовая поверхность покрыта глубокими рёбрами и крупными ячеистыми углублениями.",
+      "hymenium": "Спороносная глеба образует толстый слизистый слой от тёмно-оливково-зелёного до оливково-серого цвета, покрывающий ячеистую наружную поверхность шляпки. Вскоре после появления плодового тела глеба разжижается и привлекает мух, пчёл и жуков, которые питаются ею и разносят споры. Базидии цилиндрические, 20–25 × 3–4 мкм, с восемью стеригмами и базальными пряжками.",
+      "stipe": "Ножка цилиндрическая, полая, губчато-ячеистая и хрупкая, высотой 10–20 см (изредка короче, 6–10 см) и толщиной 2–3,5 см, белая до кремовой, с возрастом у основания нередко с розоватым оттенком. Она стремительно вытягивается из разорвавшегося яйца, оставляя у основания сохраняющуюся мешковидную лопастную вольву от розового до фиолетово-пурпурного цвета, которая со временем может буреть. Зрелые плодовые тела недолговечны и опадают через один–два дня, хотя обглоданные насекомыми белые ножки могут сохраняться несколько дольше.",
+      "flesh": "Внутри незрелого яйца толстый полупрозрачный студенистый слой окружает сжатую тёмно-оливково-зелёную глебу и плотный белый центральный тяж. Мякоть зрелой ножки белая, губчатая, камерная и очень ломкая. Запах зрелых плодовых тел описывается по-разному — от слабого, сладковатого или напоминающего аромат фиалки до резкого, пронизывающего и зловонного, но в целом он мягче, чем у Phallus impudicus; выраженного вкуса нет.",
+      "sporePrint": "Споровый порошок в массе серовато-жёлтый до оливково-серого. Базидиоспоры размером 3–4,5 × 1,5–2,5 мкм (обычно 3–4 × 1–2 мкм), от эллипсоидно-продолговатых до цилиндрических, гладкие, под микроскопом бесцветные до бледно-оливковых.",
+      "habitat": "Сапротроф на разлагающихся органических остатках, часто связан с погребёнными в песке корнями, гниющими пнями, ксерофитными злаками вроде песколюбки или с робинией ложноакациевой (Robinia pseudoacacia). Растёт на приморских песчаных дюнах, сухих материковых песчаных почвах, газонах, в парках, садах, виноградниках и изредка на древесной мульче. Плодоносит с июня по октябрь в Великобритании и Ирландии, с июля по декабрь в Центральной Европе, а на орошаемых участках — с лета до поздней осени.",
+      "uses": "Съедобен в незрелой стадии яйца, пока ножка не вытянулась и не появился сильный запах; в отдельных регионах Центральной Европы и Китая считается деликатесом. Зрелые плодовые тела несъедобны.",
+      "confusion": "Весёлка обыкновенная (Phallus impudicus) сходна по общему облику и ячеистой шляпке, но обычно развивается из чисто-белого яйца с белой вольвой (хотя у североамериканских форм изредка встречаются розоватые или пурпурные оттенки), в среднем несколько выше и отличается более резким трупным запахом. Phallus ravenelii имеет гладкую или мелкозернистую, а не крупноячеистую шляпку. Mutinus caninus и Mutinus ravenelii значительно мельче, лишены свободной колокольчатой шляпки и несут глебу непосредственно на оранжевой или красноватой ямчатой верхушке ножки. После того как насекомые съедают глебу, ямчатая белесая шляпка может поверхностно напоминать сморчок съедобный (Morchella esculenta), который плодоносит весной, имеет цельное полое плодовое тело без базальной вольвы или студенистого яйца и лишён слизистой глебы.",
+      "notes": "После разрыва яйца ножка вытягивается чрезвычайно быстро и может достичь полной высоты чуть более чем за час. Споры сохраняют жизнеспособность после прохождения через пищеварительный тракт мух, пчёл и жуков, питающихся глебой, что способствует их распространению на большие расстояния. В Европе вид во многих регионах редок, в Польше отнесён к уязвимым (Vulnerable), в Чехии — к близким к уязвимому положению (Near Threatened), а также включён в Красную книгу Латвии."
+    },
+    "sk": {
+      "description": "Saprotrofná huba z okruhu hadoviek, ktorá rastie jednotlivo, roztrúsene alebo v malých skupinách na pobrežných piesočných dunách, suchých piesčitých stepiach, trávnikoch, v záhradách a parkoch. Je pôvodná v Európe, Ázii a Severnej Amerike a ako zavlečený druh sa udomácnila aj v Austrálii.",
+      "cap": "Vyrastá z podzemného vajcovitého útvaru vysokého 4–6 cm a širokého 3–4 cm s pevnou ružovou až bledofialovou vonkajšou blanou, ktorú ukotvujú bledé mycéliové povrazce. V dospelosti je plodná hlavička zvoncovitá až náprstkovitá, široká 2,5–4,5 cm a vysoká 3–4 cm, od hlúbika voľná okrem vrcholu, kde sa otvára kruhovým pórom s priemerom 5–10 mm. Pod tmavým olivovozeleným až olivovosivým slizom je belavokrémový povrch klobúka hlboko zvrásnený a hrubo jamkovito voštinovitý.",
+      "hymenium": "Výtrusorodá gléba vytvára na sieťkovanom vonkajšom povrchu klobúka hrubú, tmavo olivovozelenú až olivovosivú slizovitú vrstvu. Krátko po vyrastení plodnice sa gléba skvapalňuje a láka muchy, včely a chrobáky, ktoré sa ňou živia a roznášajú výtrusy. Bazídiá sú valcovité, 20–25 × 3–4 µm, s ôsmimi sterigmami a prackami na báze.",
+      "stipe": "Hlúbik je valcovitý, dutý, komôrkovito hubovitý a krehký, vysoký 10–20 cm (ojedinele nižší, 6–10 cm) a hrubý 2–3,5 cm, biely až krémový a v starobe pri báze často s ružovkastým nádychom. Rýchlo sa vysúva z puknutého vajca a na báze zanecháva trvácnu, vakovitú, laločnatú ružovú až fialovopurpurovú pošvu, ktorá vekom môže hnednúť. Dospelé plodnice sú krátkoveké a po jednom až dvoch dňoch sa zrútia, hoci holé biele hlúbiky zbavené gléby môžu pretrvávať o niečo dlhšie.",
+      "flesh": "Vnútri nezrelého vajca obklopuje stlačenú tmavú olivovozelenú glébu a pevné biele stredové jadro hrubá priehľadná rôsolovitá vrstva. Dužina dospelého hlúbika je biela, špongiovitá, komôrkovitá a veľmi lámavá. Zápach dospelých plodníc sa uvádza od slabého, sladkastého či fialkového až po silný, prenikavý a hnilobný, býva však spravidla miernejší než pri druhu Phallus impudicus; chuť nie je výrazná.",
+      "sporePrint": "Výtrusný prach je v mase sivožltý až olivovosivý. Bazídiospóry majú rozmery 3–4,5 × 1,5–2,5 µm (bežne 3–4 × 1–2 µm), sú elipsoidno-podlhovasté až valcovité, hladké a pod mikroskopom hyalínne až bledo olivové.",
+      "habitat": "Saprotrofný druh na rozkladajúcej sa organickej hmote, často viazaný na zakopané korene, tlejúce pne, suchomilné trávy ako piesočná pobrežná tráva Ammophila arenaria alebo agát biely (Robinia pseudoacacia). Rastie na pobrežných piesočných dunách, suchých vnútrozemských piesočnatých pôdach, trávnikoch, v parkoch, záhradách, viniciach a príležitostne na drevnej štiepke. V Británii a Írsku plodí od júna do októbra, v strednej Európe od júla do decembra a na zavlažovaných stanovištiach od leta do neskorej jesene.",
+      "uses": "Jedlá je v štádiu nezrelého vajca pred predĺžením hlúbika a rozvinutím silného zápachu; v niektorých častiach strednej Európy a Číny sa považuje za pochúťku. Dospelé plodnice sú nejedlé.",
+      "confusion": "Hadovka smradľavá (Phallus impudicus) má rovnaký celkový vzrast a voštinovito jamkovitý klobúk, ale zvyčajne vyrastá z čisto bieleho vajca a má bielu pošvu (hoci severoamerické formy môžu niekedy vykazovať ružovkasté alebo purpurové odtiene), býva o niečo vyššia a má silnejší zápach po zdochine. Phallus ravenelii má klobúk hladký až jemne zrnitý, nie hrubo sieťkovaný. Psiaka obyčajná (Mutinus caninus) a Mutinus ravenelii sú oveľa menšie, nemajú voľný zvoncovitý klobúk a ich gléba pokrýva priamo oranžový až červenkastý jamkovitý vrchol hlúbika. Keď hmyz glébu odstráni, jamkovitý belavý klobúk môže povrchne pripomínať smrčok jedlý (Morchella esculenta), ktorý však rastie na jar, má súvisle dutú plodnicu bez bazálnej pošvy či rôsolovitého vajca a nemá slizovitú glébu.",
+      "notes": "Po prasknutí vajca sa hlúbik predlžuje veľmi rýchlo a plnú výšku dokáže dosiahnuť za niečo vyše hodiny. Výtrusy prežívajú prechod tráviacim traktom múch, včiel a chrobákov, ktoré konzumujú glébu, čo napomáha ich šíreniu na veľké vzdialenosti. V Európe je tento druh v mnohých oblastiach vzácny, v Poľsku je hodnotený ako zraniteľný druh (Vulnerable), v Českej republike ako takmer ohrozený druh (Near Threatened) a je zaradený aj do Červenej knihy Lotyšska."
+    },
+    "sl": {
+      "description": "Saprotrofna gliva, ki raste posamično, raztreseno ali v manjših skupinah na obalnih peščenih sipinah, v suhih peščenih stepah, na zelenicah, vrtovih in v parkih. Naravno je razširjena po Evropi, Aziji in Severni Ameriki, kot vnesena vrsta pa se je ustalila tudi v Avstraliji.",
+      "cap": "Razvije se iz podzemnega jajčastega trosišča, visokega 4–6 cm in širokega 3–4 cm, s čvrsto rožnato do lilasto vijoličasto zunanjo ovojnico, pritrjeno z bledimi micelijskimi vrvicami. Zrel klobuk je zvonaste do naprstnikaste oblike, širok 2,5–4,5 cm in visok 3–4 cm, ter ločen od beta razen na samem temenu. Na vrhu se odpira s krožno odprtino, široko 5–10 mm. Pod temno olivno zeleno do olivno sivo sluzjo je belkasto kremasta površina globoko rebrasta in grobo satovjasto jamičasta.",
+      "hymenium": "Trosorodna gleba tvori debelo, temno olivno zeleno do olivno sivo sluzasto prevleko po mrežasti zunanji površini klobuka. Kmalu po rasti se gleba utekočini in privablja muhe, čebele ter hrošče, ki se z njo hranijo in raznašajo trose. Bazidiji so valjasti, 20–25 × 3–4 µm, z osmimi sterigmami in bazalnimi zaponkami.",
+      "stipe": "Bet je valjast, votel, gobasto komoričast in krhek, visok 10–20 cm (občasno nižji, 6–10 cm) in debel 2–3,5 cm, bel do kremast ter v starosti proti dnišču pogosto rožnato nadihan. Hitro požene iz razpočene jajčaste ovojnice ter pri dnišču pusti obstojno, vrečasto, krpasto rožnato do vijoličasto škrlatno lupino, ki lahko s starostjo porjavi. Zrela trosišča so kratkotrajna in se sesedejo po enem do dveh dneh, čeprav oguljeni beli beti včasih vztrajajo nekoliko dlje.",
+      "flesh": "V nezrelem jajcu debela, prosojna želatinasta plast obdaja stisnjeno temno olivno zeleno glebo in čvrsto belo osrednje jedro. Meso zrelega beta je belo, gobasto, komoričasto in zelo krhko. Vonj zrelih primerkov opisujejo različno — od blagega, sladkastega ali po vijolicah do močnega, prodornega in smrdljivega, vendar je na splošno blažji kot pri vrsti Phallus impudicus; izrazitega okusa nima.",
+      "sporePrint": "Trosni prah je v masi sivkasto rumen do olivno siv. Bazidiospore merijo 3–4,5 × 1,5–2,5 µm (običajno 3–4 × 1–2 µm), so podolgovato elipsoidne do valjaste, gladke in pod mikroskopom brezbarvne do bledo olivne.",
+      "habitat": "Saprotrof na razpadajoči organski snovi, pogosto povezan z zakopanimi koreninami, trohnečimi štori, kserofilnimi travami, kot je obmorska peščinka, ali z robinijo (Robinia pseudoacacia). Raste na obalnih peščenih sipinah, suhih celinskih peščenih tleh, zelenicah, v parkih, vrtovih, vinogradih in občasno na lesnih sekancih. Obroduje od junija do oktobra v Britaniji in na Irskem ter od julija do decembra v srednji Evropi, na namakanih območjih pa od poletja do pozne jeseni.",
+      "uses": "Užitna je v stopnji nezrelega jajca, preden se bet raztegne in se razvije močan vonj; ponekod v srednji Evropi in na Kitajskem velja za poslastico. Zrela trosišča so neužitna.",
+      "confusion": "Smrdljivi mavrahovec (Phallus impudicus) ima enako splošno rast in satovjast klobuk, vendar se običajno razvije iz čisto belega jajca in bele lupine (čeprav imajo severnoameriške oblike včasih rožnate ali škrlatne odtenke), je praviloma nekoliko višji in ima močnejši vonj po mrhovini. Phallus ravenelii ima gladek do drobno zrnat namesto grobo mrežastega klobuka. Mutinus caninus in Mutinus ravenelii sta precej manjša, nimata prostega zvonastega klobuka in nosita glebo neposredno na oranžnem do rdečkastem jamičastem vrhu beta. Ko žuželke odstranijo glebo, lahko jamičasti belkasti klobuk površno spominja na užitnega smrčka (Morchella esculenta), ki raste spomladi, ima enotno votlo trosišče brez dniščne lupine ali želatinastega jajca in nima sluzaste glebe.",
+      "notes": "Ko jajce poči, se bet hitro podaljšuje in lahko doseže polno višino v nekaj več kot eni uri. Trosi preživijo prehod skozi prebavila muh, čebel in hroščev, ki uživajo glebo, kar omogoča širjenje na velike razdalje. V Evropi je vrsta v številnih območjih redka; na Poljskem je opredeljena kot ranljiva vrsta (Vulnerable), na Češkem kot potencialno ogrožena (Near Threatened), uvrščena pa je tudi v Rdečo knjigo Latvije."
+    },
+    "sr": {
+      "description": "Сапротрофна гљива која расте појединачно, раштркано или у мањим скупинама на приобалним пешчаним динама, у сувим пешчаним степама, на травњацима, у баштама и парковима. Природно је распрострањена широм Европе, Азије и Северне Америке, а одомаћила се и као унесена врста у Аустралији.",
+      "cap": "Развија се из подземног јајоликог тела високог 4–6 cm и широког 3–4 cm, са чврстом ружичастом до јоргованско-љубичастом спољашњом опном, причвршћеног бледим мицелијским врпцама. У зрелости је шешир звонаст до напрстак-облика, широк 2,5–4,5 cm и висок 3–4 cm, слободан од дршке осим на самом врху. На врху се отвара кружном пором пречника 5–10 mm. Испод тамномаслинастозелене до маслинастосиве слузи беличастокремаста површина је дубоко ребраста и крупно саћаста.",
+      "hymenium": "Плодна глеба образује густ, тамномаслинастозелен до маслинастосив слузав слој преко мрежасте спољашње површине шешира. Убрзо након избијања глеба се раствара у течност и привлачи муве, пчеле и тврдокрилце који се њоме хране и разносе споре. Базидије су цилиндричне, 20–25 × 3–4 µm, са осам стеригми и базалним копчама.",
+      "stipe": "Дршка је цилиндрична, шупља, сунђерасто-комораста и крта, висока 10–20 cm (повремено нижа, 6–10 cm) и дебела 2–3,5 cm, бела до кремаста, а у старости при основи често с ружичастим преливом. Нагло избија из распуклог јајета, остављајући при основи постојану, врећасту, режњевиту ружичасту до љубичастопурпурну волву која временом може да потамни у смеђу. Зрела плодна тела су краткотрајна и пропадају након једног до два дана, мада огољене беле дршке могу опстати нешто дуже.",
+      "flesh": "Унутар незрелог јајета дебео, прозиран желатинозни слој окружује сабијену тамномаслинастозелену глебу и чврсто бело средишње језгро. Месо зреле дршке је бело, сунђерасто, коморасто и веома ломљиво. Мирис зрелих примерака описује се различито — од слабог, сладуњавог или налик на љубичицу до снажног, продорног и смрдљивог, иако је углавном блажи него код Phallus impudicus; укус није изражен.",
+      "sporePrint": "Отисак спора у маси је сивкастожут до маслинастосив. Базидиоспоре су 3–4,5 × 1,5–2,5 µm (најчешће 3–4 × 1–2 µm), издужено-елипсоидне до цилиндричне, глатке и под микроскопом хијалине до бледомаслинасте.",
+      "habitat": "Сапротроф на распадајућој органској материји, често везан за закопано корење, труле пањеве, ксерофилне траве попут пешчарске траве или за врсту Robinia pseudoacacia. Расте на приобалним пешчаним динама, сувим континенталним пешчаним земљиштима, травњацима, у парковима, баштама, виноградима, а повремено и на малчу од дрвне сечке. Плодоноси од јуна до октобра у Британији и Ирској, од јула до децембра у средњој Европи, односно од лета до касне јесени на наводњаваним подручјима.",
+      "uses": "Јестива у стадијуму незрелог јајета пре него што се дршка издужи и развије јак мирис, а у појединим деловима средње Европе и Кине цењена је као деликатес. Зрела плодна тела нису јестива.",
+      "confusion": "Обична бестидница (Phallus impudicus) има исти општи изглед и саћаст шешир, али се обично развија из чисто белог јајета и беле волве (иако северноамерички облици повремено могу имати ружичасте или пурпурне нијансе), углавном је нешто виша и има снажнији мирис лешине. Phallus ravenelii има гладак до фино зрнаст уместо крупно мрежастог шешира. Mutinus caninus и Mutinus ravenelii су знатно ситнији, немају слободан звонаст шешир и носе глебу директно на наранџастом до црвенкастом јамичастом врху дршке. Након што инсекти уклоне глебу, јамичасти беличасти шешир може површно подсећати на крути смрчак (Morchella esculenta), који плодоноси у пролеће, има непрекидно шупље тело без базалне волве или желатинозног јајета и нема слузаве глебе.",
+      "notes": "Када јаје пукне, дршка се нагло издужује и може достићи пуну висину за нешто више од једног сата. Споре преживљавају пролазак кроз систем за варење мува, пчела и тврдокрилаца који се хране глебом, што омогућава расејавање на велике удаљености. У Европи је врста ретка у многим областима, у Пољској је сврстана у рањиве врсте (Vulnerable), у Чешкој у скоро угрожене (Near Threatened), а уврштена је и у Црвену књигу Летоније."
+    },
+    "sv": {
+      "description": "En saprotrof stinksvamp som växer ensam, spridd eller i små gyttringar i kustnära sanddyner, på torra sandstäpper, gräsmattor, i trädgårdar och parker. Den är inhemsk i Europa, Asien och Nordamerika och dessutom etablerad som införd art i Australien.",
+      "cap": "Fruktkroppen utvecklas ur ett underjordiskt, äggformat ägg, 4–6 cm högt och 3–4 cm brett, med ett segt, rosenrosa till lilaviolett ytterhölje förankrat med bleka mycelsträngar. Vid mognad är det fertila huvudet klock- till fingerborgslikt, 2,5–4,5 cm brett och 3–4 cm högt, och fritt från foten utom vid spetsen. Högst upp öppnar den sig i en rund por på 5–10 mm i diameter. Under det mörkt olivgröna till olivgrå slemmet är den vitgräddfärgade ytan djupt åsad och grovt bikakelik.",
+      "hymenium": "Den sporbärande gleban bildar ett tjockt, mörkt olivgrönt till olivgrått slemmigt skikt över hattens nätmönstrade utsida. Kort efter att fruktkroppen skjutit upp blir gleban flytande och lockar till sig flugor, bin och skalbaggar som äter av den och sprider sporerna. Basidierna är cylindriska, 20–25 × 3–4 µm, med åtta sterigmer och basala söljor.",
+      "stipe": "Foten är cylindrisk, ihålig, kamrat-svampig och skör, 10–20 cm hög (ibland kortare, 6–10 cm) och 2–3,5 cm tjock, vit till gräddvit och med åldern ofta rosafärgad mot basen. Den skjuter snabbt upp ur det brustna ägget och lämnar kvar en bestående, säcklik, flikig rosenrosa till violettpurpur strumpa (volva) vid basen som kan brunfärgas med åldern. Mogna fruktkroppar är kortlivade och faller samman efter en till två dagar, även om avätna vita fötter kan stå kvar något längre.",
+      "flesh": "Inne i det omogna ägget omger ett tjockt, genomskinligt geléskikt den hoppressade mörkt olivgröna gleban och den fasta vita mittkärnan. Köttet i den mogna foten är vitt, svampigt, kamrat och mycket sprött. Lukten hos mogna exemplar beskrivs omväxlande som svag, sötaktig eller violartad till stark, genomträngande och stinkande, dock i regel mildare än hos Phallus impudicus; någon särpräglad smak saknas.",
+      "sporePrint": "Grågult till olivgrått i massa. Basidiosporerna är 3–4,5 × 1,5–2,5 µm (vanligen 3–4 × 1–2 µm), avlångt ellipsoida till cylindriska, släta och hyalina till blekt olivfärgade i mikroskop.",
+      "habitat": "Saprotrof på förmultnande organiskt material, ofta knuten till nedgrävda rötter, ruttnande stubbar, xerofila gräs som sandrör eller Robinia pseudoacacia. Växer i kustnära sanddyner, på torra sandjordar i inlandet, gräsmattor, i parker, trädgårdar, vingårdar och ibland på träflis. Fruktkroppar bildas från juni till oktober i Storbritannien och på Irland och från juli till december i Centraleuropa, eller från sommar till senhöst i bevattnade områden.",
+      "uses": "Ätlig i det omogna äggstadiet innan foten sträcker ut sig och den starka lukten utvecklas, och betraktas som en delikatess i delar av Centraleuropa och Kina. Mogna fruktkroppar är oätliga.",
+      "confusion": "Stinksvamp (Phallus impudicus) har samma övergripande resning och bikakelika huvud, men utvecklas vanligen ur ett rent vitt ägg och en vit strumpa (även om nordamerikanska former ibland kan ha rosa eller violetta toner), tenderar att bli något högre och har en starkare asdoft. Phallus ravenelii har en slät till fint kornig snarare än grovt nätåsad hatt. Liten stinksvamp (Mutinus caninus) och Mutinus ravenelii är mycket mindre, saknar en fri klockformad hatt och bär gleban direkt på en orange till rödaktig gropig fotspets. När insekter har rensat bort gleban kan det gropiga vitaktiga huvudet ytligt likna rund toppmurkla (Morchella esculenta), som emellertid växer på våren, har en sammanhängande ihålig kropp utan basal strumpa eller geléartat ägg och saknar slemmig gleba.",
+      "notes": "När ägget brister sträcker foten snabbt på sig och kan nå full höjd på drygt en timme. Sporerna överlever passagen genom matsmältningskanalen hos de flugor, bin och skalbaggar som äter gleban, vilket gynnar spridning över långa avstånd. I Europa är arten sällsynt i många områden, bedömd som sårbar (Vulnerable) i Polen och nära hotad (Near Threatened) i Tjeckien samt upptagen i Lettlands rödlista."
+    },
+    "tr": {
+      "description": "Kıyı kumullarında, kuru kumlu bozkırlarda, çimenliklerde, bahçelerde ve parklarda tek tek, dağınık veya küçük kümeler hâlinde yetişen saprotrof bir mantardır. Avrupa, Asya ve Kuzey Amerika'da doğal olarak bulunur; ayrıca Avustralya'ya taşınmış ve yerleşik bir tür hâline gelmiştir.",
+      "cap": "Soluk miselyum kordonlarıyla toprağa tutunan, pembe ile leylak-menekşe arası renkte sert bir dış zara sahip, 4–6 cm yüksekliğinde ve 3–4 cm genişliğinde yeraltı yumurtamsı bir yapıdan çıkar. Olgunlaştığında şapka çan veya yüksük biçimindedir; 2,5–4,5 cm genişliğinde ve 3–4 cm yüksekliğinde olup en uç noktası dışında saptan ayrıdır. Tepesinde 5–10 mm çapında yuvarlak bir gözenekle açılır. Koyu zeytin yeşilinden zeytin grisine çalan sümüksü tabakanın altında beyazımsı krem yüzey derin sırtlı ve kaba petek görünümlüdür.",
+      "hymenium": "Spor taşıyan gleba, şapkanın ağsı dış yüzeyi üzerinde kalın, koyu zeytin yeşilinden zeytin grisine değişen sümüksü bir kaplama oluşturur. Meyve gövdesi ortaya çıktıktan kısa süre sonra gleba sıvılaşır ve kendisiyle beslenip sporları yayan sinekleri, arıları ve kınkanatlı böcekleri kendine çeker. Bazidiyumlar silindirik, 20–25 × 3–4 µm boyutlarında, sekiz sterigmalı ve taban kancalıdır.",
+      "stipe": "Sap silindirik, içi boş, süngerimsi odacıklı ve kırılgandır; 10–20 cm yüksekliğinde (bazen daha kısa, 6–10 cm) ve 2–3,5 cm kalınlığındadır, beyazdan kreme kadar değişir ve yaşlandıkça tabana doğru sıkça pembemsi renk alır. Yırtılan yumurtadan hızla yükselerek tabanda kalıcı, torba şeklinde, loplu, gül pembesinden menekşe-mora çalan ve yaşla kahverengileşebilen bir volva bırakır. Olgun meyve gövdeleri kısa ömürlüdür ve bir ila iki gün içinde çöker, ancak glebası sıyrılmış beyaz saplar biraz daha uzun süre dayanabilir.",
+      "flesh": "Olgunlaşmamış yumurtanın içinde kalın, yarı saydam jelatinimsi bir tabaka, sıkışmış koyu zeytin yeşili glebayı ve sert beyaz merkezi özü sarar. Olgun sapın etli kısmı beyaz, süngerimsi, odacıklı ve çok gevrektir. Olgun örneklerin kokusu hafif, tatlımsı veya menekşeyi andıran bir kokudan keskin, nüfuz edici ve pis bir kokuya kadar değişken olarak bildirilir, ancak genellikle Phallus impudicus türününkünden daha hafiftir; belirgin bir tadı yoktur.",
+      "sporePrint": "Spor izi kütle hâlinde grimsi sarıdan zeytin grisine çalar. Bazidiyosporlar 3–4,5 × 1,5–2,5 µm (genellikle 3–4 × 1–2 µm) boyutlarında, uzunca elipsoidalden silindiriğe, pürüzsüz ve mikroskop altında şeffaftan soluk zeytin rengine doğrudur.",
+      "habitat": "Çürüyen organik madde üzerinde saprotroftur; sıklıkla gömülü kökler, çürüyen ağaç kütükleri, kum otu gibi kurakçıl otlar veya Robinia pseudoacacia ile ilişkilidir. Kıyı kumullarında, kuru iç kesim kumlu topraklarında, çimenliklerde, parklarda, bahçelerde, bağlarda ve zaman zaman odun yongası malçında yetişir. Britanya ve İrlanda'da hazirandan ekime, Orta Avrupa'da temmuzdan aralığa kadar, sulanan alanlarda ise yazdan geç sonbahara kadar meyve verir.",
+      "uses": "Sap uzamadan ve keskin koku gelişmeden önce olgunlaşmamış yumurta evresinde yenilebilir; Orta Avrupa'nın bazı bölgelerinde ve Çin'de özel bir lezzet olarak görülür. Olgun meyve gövdeleri yenmez.",
+      "confusion": "Pis kokulu boynuz mantarı (Phallus impudicus) aynı genel yapıya ve petekli şapkaya sahiptir, ancak genellikle saf beyaz bir yumurtadan ve beyaz bir volvadan gelişir (Kuzey Amerika formları bazen pembemsi veya morumsu tonlar gösterebilse de), biraz daha uzun boylu olma eğilimindedir ve daha güçlü bir leş kokusu taşır. Phallus ravenelii kaba ağsı değil, pürüzsüz ile ince tanecikli bir şapkaya sahiptir. Mutinus caninus ve Mutinus ravenelii çok daha küçüktür, serbest çan biçimli bir şapkadan yoksundur ve glebalarını doğrudan turuncu ile kırmızımsı çukurcuklu bir sap ucu üzerinde taşırlar. Böcekler glebayı temizledikten sonra çukurlu beyazımsı şapka yüzeysel olarak kuzugöbeği mantarına (Morchella esculenta) benzeyebilir; ancak bu tür ilkbaharda meyve verir, taban volvası veya jelatinimsi yumurtası olmayan kesintisiz içi boş bir gövdeye sahiptir ve sümüksü gleba içermez.",
+      "notes": "Yumurta yırtıldıktan sonra sap hızla uzar ve bir saatten biraz fazla bir sürede tam yüksekliğine ulaşabilir. Sporlar, glebayı tüketen sineklerin, arıların ve kınkanatlıların sindirim sistemlerinden canlı olarak geçerek uzun mesafelere yayılmalarına yardımcı olur. Avrupa'da birçok bölgede nadir olan tür, Polonya'da Hassas (Vulnerable), Çekya'da Tehdide Yakın (Near Threatened) olarak değerlendirilmiştir ve Letonya Kırmızı Kitabı'na dâhil edilmiştir."
+    },
+    "uk": {
+      "description": "Сапротрофний гриб, що росте поодинці, розсіяно або невеликими групами на приморських піщаних дюнах, у сухих піщаних степах, на газонах, у садах і парках. Природний ареал охоплює Європу, Азію та Північну Америку, також вид натуралізувався як заносний в Австралії.",
+      "cap": "Розвивається з підземного яйцеподібного плодового тіла заввишки 4–6 см і завширшки 3–4 см із міцною оболонкою від рожевої до бузково-фіолетової, закріпленою блідими міцеліальними тяжами. У зрілості шапинка дзвоникувата або наперсткоподібна, завширшки 2,5–4,5 см і заввишки 3–4 см, вільна від ніжки скрізь, окрім верхівки. На верхівці вона відкривається округлим отвором діаметром 5–10 мм. Під темно-оливково-зеленим або оливково-сірим слизом білувато-кремова поверхня глибоко ребриста та крупнокомірчаста.",
+      "hymenium": "Спороносна глеба утворює товстий слизистий шар від темно-оливково-зеленого до оливково-сірого кольору на комірчастій зовнішній поверхні шапинки. Невдовзі після виходу плодового тіла глеба розріджується й приваблює мух, бджіл та жуків, які живляться нею та поширюють спори. Базидії циліндричні, 20–25 × 3–4 мкм, із вісьмома стеригмами та базальними пряжками.",
+      "stipe": "Ніжка циліндрична, порожниста, комірчасто-губчаста й тендітна, заввишки 10–20 см (зрідка коротша, 6–10 см) та завтовшки 2–3,5 см, біла до кремової, з віком біля основи часто з рожевуватим відтінком. Вона швидко витягується з розірваного яйця, залишаючи при основі стійку мішкоподібну лопатеву вольву від рожевого до фіолетово-пурпурового кольору, що з часом може буріти. Зрілі плодові тіла недовговічні й полягають за один–два дні, хоча об'їдені білі ніжки можуть зберігатися трохи довше.",
+      "flesh": "Усередині незрілого яйця товстий напівпрозорий драглистий шар оточує стиснуту темно-оливково-зелену глебу та щільне біле центральне осердя. М'якуш зрілої ніжки білий, губчастий, комірчастий і дуже крихкий. Запах зрілих плодових тіл описують по-різному — від слабкого, солодкуватого чи фіалкового до різкого, проникливого та смердючого, проте загалом він м'якший, ніж у Phallus impudicus; виразного смаку немає.",
+      "sporePrint": "Споровий порошок у масі сірувато-жовтий до оливково-сірого. Базидіоспори 3–4,5 × 1,5–2,5 мкм (зазвичай 3–4 × 1–2 мкм), від еліпсоїдно-видовжених до циліндричних, гладенькі, під мікроскопом безбарвні до блідо-оливкових.",
+      "habitat": "Сапротроф на рештках органіки, що розкладаються, часто пов'язаний із заглибленим корінням, трухлявими пнями, ксерофільними злаками на кшталт пісколюба або з робінією звичайною (Robinia pseudoacacia). Трапляється на приморських піщаних дюнах, сухих материкових піщаних ґрунтах, газонах, у парках, садах, виноградниках і подекуди на деревній мульчі. Плодоносить із червня по жовтень у Великій Британії та Ірландії, із липня по грудень у Центральній Європі, а на зрошуваних ділянках — із літа до пізньої осені.",
+      "uses": "Їстівний у незрілій стадії яйця, доки ніжка не витягнулася й не з'явився сильний запах; у деяких регіонах Центральної Європи та Китаю вважається делікатесом. Зрілі плодові тіла неїстівні.",
+      "confusion": "Веселка звичайна (Phallus impudicus) має подібні розміри та комірчасту шапинку, але зазвичай розвивається з чисто-білого яйця й утворює білу вольву (хоча північноамериканські форми зрідка мають рожевуваті або пурпурові відтінки), буває дещо вищою та має сильніший трупний запах. Phallus ravenelii має гладеньку або дрібнозернисту, а не крупнокомірчасту шапинку. Mutinus caninus і Mutinus ravenelii значно менші, не мають вільної дзвоникуватої шапинки й несуть глебу безпосередньо на оранжевій або червонуватій ямчастій верхівці ніжки. Після того як комахи з'їдять глебу, ямчаста білувата шапинка може зовні нагадувати зморшок їстівний (Morchella esculenta), який плодоносить навесні, має суцільне порожнисте плодове тіло без базальної вольви чи драглистого яйця і не має слизистої глеби.",
+      "notes": "Після розриву яйця ніжка витягується дуже швидко й може досягти повної висоти трохи більше ніж за годину. Спори витримують проходження крізь травний тракт мух, бджіл і жуків, які споживають глебу, що сприяє їхньому поширенню на великі відстані. У Європі вид у багатьох регіонах рідкісний, має статус вразливого (Vulnerable) у Польщі, близького до загрозливого стану (Near Threatened) у Чехії та занесений до Червоної книги Латвії."
+    },
+    "zh": {
+      "description": "一種腐生性的鬼筆類真菌，單生、散生或小叢生於海岸沙丘、乾燥沙質草原、草坪、花園及公園。原產於歐洲、亞洲及北美洲，在澳洲亦已歸化為外來種。",
+      "cap": "由地下卵形菌蛋長出，菌蛋高4–6 cm、寬3–4 cm，外皮堅韌，呈玫瑰粉紅至淡紫羅蘭色，基部由淡色菌絲索固定。成熟時頂端可孕頭部呈鐘形至頂針形，寬2.5–4.5 cm、高3–4 cm，除頂端外均與菌柄分離。頂端開口呈圓形孔洞，直徑5–10 mm。在深橄欖綠至橄欖灰色的黏液下方，帶白色的乳脂色表面具深稜紋與粗大蜂窩狀網格。",
+      "hymenium": "產孢體在菌蓋網狀外表面形成一層厚實的深橄欖綠至橄欖灰色黏液。出菇後不久產孢體便會液化，吸引蒼蠅、蜜蜂和甲蟲前來取食並散播孢子。擔子呈圓柱形，大小為20–25 × 3–4 µm，具八個小梗及基部鎖狀聯合。",
+      "stipe": "呈圓柱形、中空、海綿狀多孔且脆弱，高10–20 cm（偶爾較短，6–10 cm），粗2–3.5 cm，白色至乳白色，老化時基部常帶粉紅色調。菌柄從破裂的菌蛋中迅速伸出，基部遺留宿存、囊狀且具裂片的玫瑰粉紅至紫羅蘭紫色菌托，老化後可能轉為褐色。成熟子實體壽命短暫，一至兩天後便會倒塌，但黏液被清除後的白色菌柄可維持稍久。",
+      "flesh": "未成熟菌蛋內部有一層厚實的半透明膠質層，包圍著受壓縮的深橄欖綠色產孢體與緊實的白色中軸。成熟菌柄的菌肉呈白色、海綿狀、具空腔且極為脆弱。成熟個體的氣味描述不一，從微弱、略帶甜味或似紫羅蘭香，到濃烈、刺鼻且惡臭皆有，但整體通常比白鬼筆（Phallus impudicus）溫和；無明顯味道。",
+      "sporePrint": "成團呈灰黃色至橄欖灰色。擔孢子大小為3–4.5 × 1.5–2.5 µm（常見為3–4 × 1–2 µm），橢圓長方形至圓柱形，平滑，顯微鏡下呈無色透明至淡橄欖色。",
+      "habitat": "腐生於腐爛的有機質上，常與地下樹根、腐朽樹樁、濱草等耐旱禾草或刺槐（Robinia pseudoacacia）伴生。生長於海岸沙丘、內陸乾燥沙土、草坪、公園、花園、葡萄園，偶見於木屑覆蓋物上。在英國與愛爾蘭於6月至10月出菇，在中歐於7月至12月出菇，在有灌溉的地區則從夏季至深秋均可出菇。",
+      "uses": "在菌柄尚未伸展且濃烈氣味尚未產生前的未成熟菌蛋階段可食，在中歐部分地區及中國被視為佳餚。成熟子實體不可食。",
+      "confusion": "白鬼筆（Phallus impudicus）具有相同的整體體型與蜂窩狀頭部，但通常由純白色的菌蛋與白色菌托發育而來（不過北美洲類型偶爾可帶粉紅或紫色調），植株往往略高且腐屍氣味更濃烈。Phallus ravenelii的菌蓋平滑至呈細顆粒狀，而非粗大網狀。狗蛇頭菌（Mutinus caninus）與Mutinus ravenelii體型小得多，缺乏游離的鐘形菌蓋，產孢體直接著生於橙色至帶紅色的凹坑狀菌柄頂端。當昆蟲將產孢體清理乾淨後，帶白色凹坑的頭部在表面上可能看似羊肚菌（Morchella esculenta），但羊肚菌於春季出菇，整個子實體連續中空，無基部菌托或膠質菌蛋，亦無黏液狀產孢體。",
+      "notes": "菌蛋一旦破裂，菌柄便會迅速伸長，僅需一個多小時即可達到完整高度。孢子能耐受取食產孢體的蒼蠅、蜜蜂及甲蟲的消化道而存活，有助於長距離傳播。在歐洲許多地區本種相當罕見，在波蘭被評為易危（Vulnerable），在捷克被評為近危（Near Threatened），並列入拉脫維亞紅皮書。"
+    },
+    "zh_CN": {
+      "description": "一种腐生性的鬼笔类真菌，单生、散生或小丛生于海岸沙丘、干燥沙质草原、草坪、花园和公园。原产于欧洲、亚洲和北美洲，在澳大利亚也已归化为外来种。",
+      "cap": "由地下卵形菌蛋长出，菌蛋高4–6 cm、宽3–4 cm，外皮坚韧，呈玫瑰粉红至淡紫罗兰色，基部由淡色菌丝索固定。成熟时顶端可孕头部呈钟形至顶针形，宽2.5–4.5 cm、高3–4 cm，除顶端外均与菌柄分离。顶端开口呈圆形孔洞，直径5–10 mm。在深橄榄绿至橄榄灰色的黏液下方，带白色的乳脂色表面具深棱纹和粗大蜂窝状网格。",
+      "hymenium": "产孢体在菌盖网状外表面形成一层厚实的深橄榄绿至橄榄灰色黏液。出菇后不久产孢体便会液化，吸引苍蝇、蜜蜂和甲虫前来取食并散播孢子。担子呈圆柱形，大小为20–25 × 3–4 µm，具八个小梗和基部锁状联合。",
+      "stipe": "呈圆柱形、中空、海绵状多孔且脆弱，高10–20 cm（偶尔较短，6–10 cm），粗2–3.5 cm，白色至乳白色，老化时基部常带粉红色调。菌柄从破裂的菌蛋中迅速伸出，基部遗留宿存、囊状且具裂片的玫瑰粉红至紫罗兰紫色菌托，老化后可能转为褐色。成熟子实体寿命短暂，一至两天后便会倒塌，但黏液被清除后的白色菌柄可维持稍久。",
+      "flesh": "未成熟菌蛋内部有一层厚实的半透明胶质层，包围着受压缩的深橄榄绿色产孢体和紧实的白色中轴。成熟菌柄的菌肉呈白色、海绵状、具空腔且极为脆弱。成熟个体的气味描述不一，从微弱、略带甜味或似紫罗兰香，到浓烈、刺鼻且恶臭均有报道，但整体通常比白鬼笔（Phallus impudicus）温和；无明显味道。",
+      "sporePrint": "成团呈灰黄色至橄榄灰色。担孢子大小为3–4.5 × 1.5–2.5 µm（常见为3–4 × 1–2 µm），椭圆长方形至圆柱形，平滑，显微镜下呈无色透明至淡橄榄色。",
+      "habitat": "腐生于腐烂的有机质上，常与地下树根、腐朽树桩、滨草等旱生禾草或刺槐（Robinia pseudoacacia）伴生。生长于海岸沙丘、内陆干燥沙土、草坪、公园、花园、葡萄园，偶见于木屑覆盖物上。在英国和爱尔兰于6月至10月出菇，在中欧于7月至12月出菇，在有灌溉的地区则从夏季至深秋均可出菇。",
+      "uses": "在菌柄尚未伸展且浓烈气味尚未产生前的未成熟菌蛋阶段可食，在中欧部分地区和中国被视为佳肴。成熟子实体不可食。",
+      "confusion": "白鬼笔（Phallus impudicus）具有相同的整体体型和蜂窝状头部，但通常由纯白色的菌蛋和白色菌托发育而来（不过北美洲类型偶尔可带粉红或紫色调），植株往往略高且腐尸气味更浓烈。Phallus ravenelii的菌盖平滑至呈细颗粒状，而非粗大网状。狗蛇头菌（Mutinus caninus）和Mutinus ravenelii体型小得多，缺乏游离的钟形菌盖，产孢体直接着生于橙色至带红色的凹坑状菌柄顶端。当昆虫将产孢体清理干净后，带白色凹坑的头部表面上可能看似羊肚菌（Morchella esculenta），但羊肚菌于春季出菇，整个子实体连续中空，无基部菌托或胶质菌蛋，也无黏液状产孢体。",
+      "notes": "菌蛋一旦破裂，菌柄便会迅速伸长，仅需一个多小时即可达到完整高度。孢子能耐受取食产孢体的苍蝇、蜜蜂和甲虫的消化道而存活，有助于长距离传播。在欧洲许多地区本种相当罕见，在波兰被评为易危（Vulnerable），在捷克被评为近危（Near Threatened），并列入拉脱维亚红皮书。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Hymenophallus hadriani",
+      "author": "(Vent.) Nees",
+      "year": 1816,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Phallus caninus var. hadriani",
+      "author": "(Vent.) Quél.",
+      "year": 1886,
+      "rank": "variety",
+      "type": "homotypic"
+    },
+    {
+      "name": "Phallus iosmos",
+      "author": "Berk.",
+      "year": 1836,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Ithyphallus impudicus var. iosmos",
+      "author": "(Berk.) De Toni",
+      "year": 1888,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phallus impudicus var. iosmus",
+      "author": "(Berk.) Lind",
+      "year": 1913,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phallus imperialis",
+      "author": "Schulzer",
+      "year": 1877,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Ithyphallus impudicus var. imperialis",
+      "author": "(Schulzer) De Toni",
+      "year": 1888,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Ithyphallus imperialis",
+      "author": "(Schulzer) Jacz.",
+      "year": 1911,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phallus hadriani f. minor",
+      "author": "Priou",
+      "year": 1986,
+      "rank": "form",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phallus arenarius",
+      "author": "Kallenb.",
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phallus clusianus",
+      "author": "Reichardt",
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 312,
+  "citation": "Mém. Inst. nat. Sci. Arts 1: 517 (1798)"
 }
 ];
