@@ -90,7 +90,7 @@ test('every menu language has interface strings', () => {
 });
 
 test('Simplified Chinese has its own interface strings and species text', () => {
-  const simplifiedAt = LANGS.findIndex((language) => language.code === 'zh_CN');
+  const simplifiedAt = LANGS.findIndex((language) => language.code === 'zh-hans');
   const traditionalAt = LANGS.findIndex((language) => language.code === 'zh');
   const simplified = LANGS[simplifiedAt];
   const traditional = LANGS[traditionalAt];
@@ -99,15 +99,15 @@ test('Simplified Chinese has its own interface strings and species text', () => 
   assert.equal(simplified.locale, 'zh-CN');
   assert.equal(traditional.name, '繁體中文');
   assert.equal(traditional.locale, 'zh-TW');
-  assert.match(COPY.zh_CN.search, /搜索/);
+  assert.match(COPY['zh-hans'].search, /搜索/);
   assert.match(COPY.zh.search, /搜尋/);
-  assert.equal(COPY.zh_CN.app, '那朵蘑菇是什么？');
+  assert.equal(COPY['zh-hans'].app, '那朵蘑菇是什么？');
   assert.equal(COPY.zh.app, '那朵蘑菇是什麼？');
   const bolete = CATALOG.find((species) => species.name === 'Boletus edulis');
-  assert.match(bolete.text.zh_CN.description, /大型外生菌根菌/);
-  assert.equal(parse('/zh_CN/mushroom/Boletus_edulis/').lang, 'zh_CN');
+  assert.match(bolete.text['zh-hans'].description, /大型外生菌根菌/);
+  assert.equal(parse('/zh-hans/mushroom/Boletus_edulis/').lang, 'zh-hans');
   assert.equal(parse('/zh/mushroom/Boletus_edulis/').lang, 'zh');
-  const page = viewModel({ lang: 'zh_CN', view: 'mushroom', key: 'Boletus edulis' });
+  const page = viewModel({ lang: 'zh-hans', view: 'mushroom', key: 'Boletus edulis' });
   assert.equal(page.html.includes('A large ectomycorrhizal mushroom'), false);
   assert.match(page.html, /大型外生菌根菌/);
   assert.match(page.title, /那朵蘑菇是什么？/);
@@ -513,7 +513,7 @@ test('store badges sit where the flower site puts them', () => {
     }
     const flowerPlay = 'https://play.google.com/store/apps/details?id=sk.ab.herbs';
     const flowerApple = 'https://apps.apple.com/us/app/whats-that-flower/id1449982118';
-    const flowerPrefix = language.code === 'en' ? '' : '/' + (language.code === 'zh_CN' ? 'zh-hans' : language.code);
+    const flowerPrefix = language.code === 'en' ? '' : '/' + language.code;
     const flowerHome = `https://whatsthatflower.com${flowerPrefix}/`;
     const flowerIdentify = `${flowerHome}identify/`;
     for (const page of [home, about]) {

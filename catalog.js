@@ -117,8 +117,6 @@ var PLAY_URL = "https://play.google.com/store/apps/details?id=sk.ab.shrooms";
 var APP_STORE_URL = "https://apps.apple.com/us/app/whats-that-mushroom/id6826707489";
 var APP_PRIVACY = "https://storage.googleapis.com/abshrooms-resources/misc/PrivacyPolicyofWhatsthatmushroom.htm";
 
-var FLOWER_LANG = { zh_CN: "zh-hans" };
-
 function flowerUrl(lang) {
   var wanted = String(lang || "").toLowerCase();
   var i;
@@ -126,7 +124,7 @@ function flowerUrl(lang) {
     var code = LANGS[i].code;
     if (code.toLowerCase() !== wanted) continue;
     if (code === "en") return FLOWER_ORIGIN + "/";
-    return FLOWER_ORIGIN + "/" + (FLOWER_LANG[code] || code) + "/";
+    return FLOWER_ORIGIN + "/" + code + "/";
   }
   return FLOWER_ORIGIN + "/";
 }

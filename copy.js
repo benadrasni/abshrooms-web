@@ -509,7 +509,7 @@ const LANGUAGES = [
     privacyContact: "Сайтът се издава от Adrian Benko."
   },
   {
-    code: "zh_CN",
+    code: "zh-hans",
     name: "简体中文",
     locale: "zh-CN",
     dir: "ltr",

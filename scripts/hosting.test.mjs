@@ -119,35 +119,35 @@ test('the content security policy allows json-ld, list styles, and self-hosted f
   assert.doesNotMatch(css, /fonts\.googleapis\.com|fonts\.gstatic\.com/);
 });
 
-test('Simplified Chinese uses BCP 47 zh-CN in html lang, hreflang, and json-ld', () => {
-  assert.equal(langTag('zh_CN'), 'zh-CN');
+test('Simplified Chinese uses BCP 47 zh-hans in html lang, hreflang, and json-ld', () => {
+  assert.equal(langTag('zh-hans'), 'zh-hans');
   assert.equal(langTag('en'), 'en');
   assert.equal(langTag('zh'), 'zh');
-  const tags = hreflangTags(['mushroom', 'Boletus edulis'], ['en', 'zh_CN', 'zh']);
+  const tags = hreflangTags(['mushroom', 'Boletus edulis'], ['en', 'zh-hans', 'zh']);
   assert.ok(
     tags.includes(
-      '<link rel="alternate" hreflang="zh-CN" href="https://whatsthatmushroom.app/zh_CN/mushroom/Boletus%20edulis/">'
+      '<link rel="alternate" hreflang="zh-hans" href="https://whatsthatmushroom.app/zh-hans/mushroom/Boletus%20edulis/">'
     )
   );
   assert.equal(tags.some((tag) => tag.includes('hreflang="zh_CN"')), false);
 
   const shell = inject(TEMPLATE, {
-    lang: 'zh_CN',
+    lang: 'zh-hans',
     parts: ['mushroom', 'Boletus edulis'],
-    langs: ['en', 'zh_CN'],
-    url: 'https://whatsthatmushroom.app/zh_CN/mushroom/Boletus%20edulis/',
+    langs: ['en', 'zh-hans'],
+    url: 'https://whatsthatmushroom.app/zh-hans/mushroom/Boletus%20edulis/',
     title: 'Boletus edulis — 那朵蘑菇是什么？',
     description: 'A large ectomycorrhizal mushroom.',
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'Taxon',
       name: 'Boletus edulis',
-      inLanguage: langTag('zh_CN'),
+      inLanguage: langTag('zh-hans'),
     },
   });
-  assert.match(shell, /<html lang="zh-CN" dir="ltr">/);
-  assert.match(shell, /hreflang="zh-CN" href="https:\/\/whatsthatmushroom\.app\/zh_CN\/mushroom\/Boletus%20edulis\/"/);
-  assert.match(shell, /"inLanguage":"zh-CN"/);
+  assert.match(shell, /<html lang="zh-hans" dir="ltr">/);
+  assert.match(shell, /hreflang="zh-hans" href="https:\/\/whatsthatmushroom\.app\/zh-hans\/mushroom\/Boletus%20edulis\/"/);
+  assert.match(shell, /"inLanguage":"zh-hans"/);
   assert.match(shell, /property="og:locale" content="zh_CN"/);
   assert.equal(shell.includes('lang="zh_CN"'), false);
   assert.equal(shell.includes('hreflang="zh_CN"'), false);
