@@ -162,7 +162,6 @@ const ABOUT_KEYS = [
   'appInApp',
   'plantInApp',
   'plantLede',
-  'aboutSister',
   'sisterSite',
   'aboutSeo',
   'app',
