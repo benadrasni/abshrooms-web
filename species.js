@@ -316460,5 +316460,1837 @@ export const CATALOG = [
   "reserved": false,
   "id": 312,
   "citation": "Mém. Inst. nat. Sci. Arts 1: 517 (1798)"
+},
+{
+  "name": "Thelephora terrestris",
+  "author": "Ehrh. ex Fr.",
+  "family": "Thelephoraceae",
+  "genus": "Thelephora",
+  "order": "Thelephorales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Thelephorales",
+    "Thelephoraceae",
+    "Thelephora"
+  ],
+  "summary": [
+    "Thelephorales",
+    "Thelephoraceae",
+    "Thelephora"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "ground",
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "dark",
+    "white"
+  ],
+  "capFrom": 2,
+  "capTo": 6,
+  "stipeHeightFrom": null,
+  "stipeHeightTo": null,
+  "stipeThickFrom": null,
+  "stipeThickTo": null,
+  "fruitingFrom": 7,
+  "fruitingTo": 12,
+  "label": {
+    "cs": "plesňák zemní",
+    "da": "fliget frynsesvamp",
+    "de": "Fächerförmiger Erd-Warzenpilz",
+    "en": "earthfan",
+    "es": "teléfora terrestre",
+    "et": "harilik lehternahkis",
+    "fi": "karvasilokka",
+    "fr": "théléphore terrestre",
+    "hu": "talajlakó szemölcsösgomba",
+    "ja": "チャイボタケ",
+    "ko": "사마귀버섯",
+    "lt": "žeminis karpininkas",
+    "nl": "gewone franjezwam",
+    "no": "frynsesopp",
+    "pl": "chropiatka pospolita",
+    "ru": "телефора наземная",
+    "sk": "plesňovka zemná",
+    "sl": "pozemska roža",
+    "sv": "vårtöra"
+  },
+  "names": {
+    "de": [
+      "Gemeiner Erd-Warzenpilz",
+      "Erd-Warzenpilz"
+    ],
+    "en": [
+      "common fiber vase",
+      "earthfan fungus",
+      "earthfan lichen",
+      "groundwart"
+    ],
+    "pl": [
+      "chropiatka przyziemna",
+      "otocznica strzępiasta",
+      "pędzlak ziemny",
+      "pleśniak strzępiasty",
+      "pleśniak ziemny"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=193195",
+        "detail": "193195"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "http://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=193195",
+        "detail": "193195"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/11260649",
+        "detail": "11260649"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/9YNW5"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Thelephora_terrestris"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q1816880"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Thelephora_terrestris"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/thelephora-terrestris.php"
+      },
+      {
+        "group": "text",
+        "name": "MushroomExpert",
+        "href": "https://www.mushroomexpert.com/thelephora_terrestris.html"
+      },
+      {
+        "group": "text",
+        "name": "MykoWeb",
+        "href": "https://www.mykoweb.com/CAF/species/Thelephora_terrestris.html"
+      },
+      {
+        "group": "text",
+        "name": "Burke Herbarium",
+        "href": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Thelephora%20terrestris"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/F%C3%A4cherf%C3%B6rmiger_Erd-Warzenpilz",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Chropiatka_pospolita",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gewone_franjezwam",
+        "detail": "Dutch"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Ples%C5%88%C3%A1k_zemn%C3%AD",
+        "detail": "Czech"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Talajlak%C3%B3_szem%C3%B6lcs%C3%B6sgomba",
+        "detail": "Hungarian"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Ples%C5%88%C3%A1k_zemn%C3%AD"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/11260649",
+        "detail": "11260649"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/F%C3%A4cherf%C3%B6rmiger_Erd-Warzenpilz"
+      }
+    ],
+    "es": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/11260649",
+        "detail": "11260649"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Harilik_lehternahkis"
+      }
+    ],
+    "fi": [
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Thelephora_terrestris"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fr.wikipedia.org/wiki/Th%C3%A9l%C3%A9phore_terrestre"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Talajlak%C3%B3_szem%C3%B6lcs%C3%B6sgomba"
+      }
+    ],
+    "ja": [
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Thelephora_terrestris"
+      }
+    ],
+    "ko": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ko.wikipedia.org/wiki/%EC%82%AC%EB%A7%88%EA%B7%80%EB%B2%84%EC%84%AF"
+      }
+    ],
+    "lt": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lt.wikipedia.org/wiki/%C5%BDeminis_karpininkas"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Gewone_franjezwam"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/11260649",
+        "detail": "11260649"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Chropiatka_pospolita"
+      }
+    ],
+    "ru": [
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Thelephora_terrestris"
+      }
+    ],
+    "sl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sl.wikipedia.org/wiki/Pozemska_ro%C5%BEa"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/V%C3%A5rt%C3%B6ra"
+      }
+    ]
+  },
+  "added": "2026-12-06",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_1.webp",
+      "author": "Lukas from London, England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thelephora_terrestris_(48466263807).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_2.webp",
+      "author": "jcowles",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/135795297"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thelephora_terrestris_(38512658416).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_4.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thelephora_terrestris_(37687922945).jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_5.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/84955852"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_1.webp",
+      "author": "Lukas from London, England",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thelephora_terrestris_(48466263807).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_2.webp",
+      "author": "jcowles",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/135795297"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_3.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thelephora_terrestris_(38512658416).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_4.webp",
+      "author": "Björn S...",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thelephora_terrestris_(37687922945).jpg"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Thelephoraceae/Thelephora_terrestris/Thelephora_terrestris_5.webp",
+      "author": "Jose Castro",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/84955852"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر جذري خارجي (إكتوميكوريزي) يشكّل وريدات منتشرة متراكبة من قبعات جلدية مروحية الشكل على الترب الرملية الحمضية الجافة وفرش الغابة وخشب المخروطيات المتحلل. ينتشر على نطاق واسع في أوروبا وآسيا وأمريكا الشمالية وشمال أفريقيا وجنوبها وأستراليا ونيوزيلندا، ويكثر بوجه خاص في مزارع الصنوبر والتنوب والأراضي البراحية ومشاتل الغابات.",
+      "cap": "يبلغ عرض القبعة الفردية المروحية أو نصف الدائرية أو الكلوية أو القمعية الضحلة ٢–٦ سم (وأحياناً حتى ١٠ سم) وارتفاعها ٢–٤ سم، وغالباً ما تلتحم جانبياً أو تتراكم في طبقات متراكبة لتكوّن وريدات منتشرة بعرض ٦–١٥ سم. السطح العلوي جاف خشن اللييفات الأشعث إلى مخملي، محزز شعاعياً، ومخطط بحلقات متحدة المركز باهتة بألوان البني القرفي أو البني المحمر أو البني الشوكولاتي الداكن، ويزداد اسوداداً تقريباً مع التقدم في العمر. الحواف الطرية حادة ومشرشرة بدقة ومهدّبة بوضوح بلون مبيض إلى بيج باهت.",
+      "hymenium": "السطح السفلي الخصب أجرد، متجعد أو مثني شعاعياً، وخشن بدقة مع ثآليل أو حليمات صغيرة متزاحمة، لونه بني طيني أو بني رمادي أو بني أرجواني. الدعامات (البازيديات) هراوية إلى برميلية الشكل، أبعادها ٢٩–٤٥ × ٨–١١ ميكرومتر، ذات مشابك قاعدية وأربعة ذنيبات مقوسة عادةً يصل طولها إلى ٨ ميكرومتر. خيوط الحشوة أسطوانية بعرض ٢–٤ ميكرومتر، بنية اللون في محلول KOH، ذات جدران سميكة قليلاً ومشابك متكررة؛ ولا يزرقّ تحت السطح البوغي في KOH.",
+      "stipe": "تكون الساق غائبة عادةً، إذ تلتصق الأجسام الثمرية جانبياً أو تنضغط مباشرة على الركيزة، غير أنه قد توجد ساق قاعدية قصيرة بدائية بنية داكنة بسمك ١–٢ سم تحت الوريدات المركزية. كما تظهر أشكال قشرية ملتصقة بشكل خفيف بخشب المخروطيات المتعفن.",
+      "flesh": "اللحم رقيق (بسمك ٢–٣ مم)، بني رمادي داكن إلى بني شوكولاتي، ولا يتغير لونه عند القطع. يكون طرياً ومرناً في الصغر، لكنه سرعان ما يصبح صلباً ليفياً وجلدياً مع التقدم في العمر. الرائحة خفيفة إلى ترابية ملحوظة أو عفنة أو حامضية قليلاً، والطعم معتدل إلى غير مستساغ قليلاً وترابي.",
+      "sporePrint": "طبعة الأبواغ بنية إلى بنية أرجوانية. الأبواغ الدعامية أبعادها ٧–١٠ × ٥–٨ ميكرومتر (باستثناء الزخرفة)، إهليلجية مزواة إلى كلوية غير منتظمة الشكل، بنية في KOH، تفتقر إلى مسام الإنبات، ومغطاة بثآليل أو أشواك غير منتظمة بطول ٠٫٥–١ ميكرومتر، وغالباً ما تحتوي على قطيرة زيتية واحدة كبيرة.",
+      "habitat": "فطر جذري خارجي أساساً مع الأشجار المخروطية — ولا سيما الصنوبر والتنوب، وبدرجة أقل الشوح والأرزية وتنوب دوغلاس — وأحياناً مع الأشجار عريضة الأوراق مثل البلوط والبتولا والزان والنغت والحور والصفصاف والأوكالبتوس. ينمو منفرداً أو متجمعاً أو في مستعمرات كبيرة على الترب الرملية الحمضية الفقيرة بالمغذيات، وفرش الإبر، ومنخفضات الكثبان الساحلية المغطاة بالطحالب، والأراضي البراحية، وفسحات الغابات، والمشاتل، وجذوع المخروطيات المتحللة أو أغصانها، وكثيراً ما يغلف الإبر المتساقطة وسيقان الأعشاب وشتلات الأشجار. يمكن العثور على الأجسام الثمرية الدائمة على مدار العام، غير أن الإثمار الطازج يبلغ ذروته من يوليو إلى نوفمبر أو ديسمبر في أنحاء أوروبا، ومن الصيف حتى الخريف (ويمتد إلى الشتاء في المناخات المعتدلة) في أمريكا الشمالية.",
+      "uses": "غير صالح للأكل؛ فاللحم الرقيق الصلب الجلدي قليل القوام وغير مستساغ، ولا قيمة غذائية أو مطبخية له.",
+      "confusion": "يمتلك Thelephora caryophyllea قبعة ذات ساق واضحة أكثر انتظاماً في شكلها القمعي وأعمق شقاً بدلاً من المراوح المنتشرة عديمة الساق. ويكوّن Thelephora palmata فروعاً قائمة دقيقة التفرع تشبه المرجان ذات أطراف مبيضة، ويبعث رائحة قوية كريهة تشبه الملفوف المتعفن أو الثوم، بينما ينتج Thelephora penicillata فروعاً أفتح لوناً مهدّبة بدقة وملعقية أو خصلية الشكل أساساً في غابات المخروطيات الرطبة. أما Thelephora americana فهو أفتح بنياً ويرتبط بالأشجار الصلبة عريضة الأوراق بدلاً من المخروطيات، في حين أن Thelephora multipartita أصغر حجماً وذو أطراف فروع مسطحة شديدة التجزؤ. وتكون Cotylidia diaphana وPodoscypha petalodes أرقّ وأكثر وضوحاً في الساق وأفتح لوناً، بينما تحمل أنواع Hydnellum أشواكاً حقيقية متدلية أسفل قبعاتها بدلاً من سطح متجعد دقيق الثآليل.",
+      "notes": "كان يُعدّ في السابق آفة حرجية لأن مستعمراته الكثيفة في مشاتل المخروطيات قد تغلف الشتلات الفتية وتخنقها، غير أنه في الواقع متكافل جذري فطري خارجي مفيد يتحمل الترب الفقيرة بالمغذيات والمتأثرة بالحرائق ويساعد في حماية جذور الصنوبر من الممرض البيضي Phytophthora cinnamomi. يمكن إعادة إنتاج دورة حياته الكاملة، بما في ذلك مرحلتا الجذر الفطري والإثمار، في المزارع المخبرية، وهو عائل للفيروس الفطري Thelephora terrestris virus 1 (TtV1). وتشير الدراسات الجزيئية إلى أن الجماعات المتشابهة شكلياً في أمريكا الشمالية وأوروبا قد تضم أنواعاً خفية."
+    },
+    "bg": {
+      "description": "Ектомикоризна гъба, която образува разперени, припокриващи се розетки от кожести, ветрилообразни гугли върху сухи кисели песъчливи почви, горска постилка и разлагаща се иглолистна дървесина. Широко разпространена в Европа, Азия, Северна Америка, Северна и Южна Африка, Австралия и Нова Зеландия, тя е особено изобилна в борови и смърчови насаждения, пущинаци с пирен и горски разсадници.",
+      "cap": "Отделните ветрилообразни, полукръгли, бъбрековидни или плитко фуниевидни гугли са широки 2–6 cm (понякога до 10 cm) и високи 2–4 cm, като обикновено срастват странично или се подреждат керемидообразно в разперени розетки с диаметър 6–15 cm. Сухата горна повърхност е грубо четинесто-влакнеста до кадифена, радиално набраздена и слабо концентрично зонирана в канеленокафяво, червеникавокафяво или тъмно шоколадовокафяво, като с възрастта потъмнява до почти черникава. Свежите ръбове са остри, фино разкъсани и отчетливо ресничести в белезникаво до бледо жълтеникаво-кафяво.",
+      "hymenium": "Плодоносната долна повърхност е гола, радиално набръчкана или нагъната и фино грапава от дребни, гъсто разположени брадавички или папили, оцветена в глинестокафяво, сивокафяво или пурпурнокафяво. Базидиите са бухалковидни до бъчвовидни, 29–45 × 8–11 µm, с базални клампи и обикновено четири дъговидни стеригми с дължина до 8 µm. Хифите на трамата са цилиндрични, широки 2–4 µm, кафеникави в KOH, с леко удебелени стени и чести клампи; субхименият не посинява в KOH.",
+      "stipe": "Пънчето обикновено липсва, като плодните тела са прикрепени странично или са притиснати директно към субстрата, макар че под централните розетки може да присъства късо, закърняло тъмнокафяво базално пънче с дебелина 1–2 cm. Срещат се и ресупинатни коровидни форми, леко прикрепени към гниеща иглолистна дървесина.",
+      "flesh": "Месото е тънко (2–3 mm дебело), тъмно сивокафяво до шоколадовокафяво и не променя цвета си при разрязване. В младост е меко и гъвкаво, но с възрастта бързо става жилаво, влакнесто и кожесто. Миризмата е слаба до осезаемо земна, плесенясала или леко кисела, а вкусът е мек до слабо неприятен и земен.",
+      "sporePrint": "Кафяв до пурпурнокафяв. Базидиоспорите са 7–10 × 5–8 µm (без орнаментацията), ръбесто елипсоидни до неправилно бъбрековидни, кафеникави в KOH, без кълнителна пора и покрити с неправилни брадавички или шипчета с дължина 0,5–1 µm, като често съдържат една едра маслена капка.",
+      "habitat": "Ектомикоризен вид предимно с иглолистни дървета — особено борове и смърчове, по-рядко ела, лиственица и дугласка — и понякога с широколистни дървета като дъб, бреза, бук, елша, топола, върба и евкалипт. Расте единично, на групи или на големи колонии върху бедни на хранителни вещества, кисели песъчливи почви, иглолистна постилка, мъхести падини сред крайбрежни дюни, пущинаци, горски сечища, разсадници и гниещи иглолистни пънове или клонки, като често обгръща паднали иглички, тревни стъбла и фиданки. Устойчивите плодни тела се срещат целогодишно, но свежото плододаване достига своя пик от юли до ноември или декември в Европа и от лятото през есента (като при мек климат продължава и през зимата) в Северна Америка.",
+      "uses": "Неядлива; тънкото, жилаво и кожесто месо е оскъдно и безвкусно, без никаква кулинарна стойност.",
+      "confusion": "Thelephora caryophyllea има ясно изразено пънче и по-правилно фуниевидна, дълбоко врязана гугла вместо приседнали разперени ветрила. Thelephora palmata образува изправени, фино разклонени кораловидни разклонения с белезникави връхчета и излъчва силна, неприятна миризма на гниещо зеле или чесън, докато Thelephora penicillata формира по-бледи, фино ресничести лопатовидни или снопчести разклонения предимно във влажни иглолистни гори. Thelephora americana е по-светлокафява и се свързва с широколистни вместо с иглолистни дървета, а Thelephora multipartita е по-дребна със силно нарязани, сплеснати връхчета на разклоненията. Cotylidia diaphana и Podoscypha petalodes са по-тънки, с по-ясно изразено пънче и по-бледи, докато видовете от род Hydnellum носят истински висящи шипчета под гуглите си вместо набръчкана, фино брадавичаста повърхност.",
+      "notes": "Някога смятана за горски вредител, тъй като гъстите колонии в иглолистните разсадници могат да обгърнат и задушат младите фиданки, гъбата всъщност е полезен ектомикоризен симбионт, който понася бедни на хранителни вещества и засегнати от пожари почви и помага за защитата на боровите корени от оомицетния патоген Phytophthora cinnamomi. Пълният ѝ жизнен цикъл, включващ както микоризния, така и плодоносния стадий, може да бъде възпроизведен в лабораторна култура, а видът е гостоприемник на миковируса Thelephora terrestris virus 1 (TtV1). Молекулярни изследвания сочат, че морфологично сходните популации в Северна Америка и Европа може да включват криптични видове."
+    },
+    "cs": {
+      "description": "Ektomykorhizní houba vytvářející na suchých kyselých písčitých půdách, lesní hrabance a tlejícím dřevě jehličnanů rozložité, překrývající se růžice kožovitých vějířovitých klobouků. Je široce rozšířená v Evropě, Asii, Severní Americe, severní a jižní Africe, Austrálii i na Novém Zélandu a zvláště hojná bývá v borových a smrkových výsadbách, na vřesovištích a v lesních školkách.",
+      "cap": "Jednotlivé vějířovité, půlkruhovité, ledvinovité nebo mělce nálevkovité klobouky měří 2–6 cm na šířku (ojediněle až 10 cm) a 2–4 cm na výšku, přičemž boky běžně srůstají nebo se taškovitě překrývají do rozložitých růžic o průměru 6–15 cm. Suchý svrchní povrch je hrubě štětinatě vláknitý až sametový, paprsčitě rýhovaný a nezřetelně soustředně pásovaný ve skořicově hnědých, červenohnědých až tmavě čokoládově hnědých odstínech a stářím tmavne téměř dočerna. Čerstvé okraje jsou ostré, jemně roztrhané a nápadně bělavě až světle okrově třásnité.",
+      "hymenium": "Plodná spodní strana má hladký povrch, je lysá, paprsčitě vrásčitá či zprohýbaná a jemně zdrsněná drobnými hustými bradavkami nebo papilami v jílově hnědé, šedohnědé nebo purpurově hnědé barvě. Bazidie jsou kyjovité až soudkovité, 29–45 × 8–11 µm, s bazálními přezkami a obvykle čtyřmi obloukovitými sterigmaty dlouhými až 8 µm. Hyfy tramy jsou válcovité, 2–4 µm široké, v KOH nahnědlé, s mírně ztlustlými stěnami a hojnými přezkami; subhymenium v KOH nemodrá.",
+      "stipe": "Třeň obvykle chybí a plodnice jsou k podkladu přirostlé bokem nebo k němu přímo přitisklé, i když pod středovými růžicemi může být vyvinut krátký, zakrnělý tmavě hnědý bazální třeň o tloušťce 1–2 cm. Na tlejícím jehličnatém dřevě se vyskytují také rozlité korovité formy lehce přichycené k substrátu.",
+      "flesh": "Dužnina je tenká (2–3 mm silná), tmavě šedohnědá až čokoládově hnědá a na řezu neměnná. V mládí je měkká a ohebná, stářím však brzy tuhne a stává se vláknitou a kožovitou. Vůně je nevýrazná až znatelně zemitá, zatuchlá nebo slabě nakyslá, chuť je mírná až mírně nepříjemná a zemitá.",
+      "sporePrint": "Výtrusný prach je hnědý až purpurově hnědý. Bazidiospory měří 7–10 × 5–8 µm (bez ornamentiky), jsou hranatě elipsoidní až nepravidelně ledvinovité, v KOH nahnědlé, bez klíčního póru a pokryté nepravidelnými bradavkami nebo ostny o délce 0,5–1 µm; často obsahují jedinou velkou olejovou kapku.",
+      "habitat": "Ektomykorhizní druh vázaný především na jehličnany — hlavně borovice a smrky, méně často jedli, modřín a douglasku — a příležitostně i na listnáče, jako jsou dub, bříza, buk, olše, topol, vrba a eukalyptus. Roste jednotlivě, ve skupinách nebo ve velkých koloniích na živinami chudých, kyselých písčitých půdách, v jehličnatém opadu, v mechových sníženinách mezi pobřežními dunami, na vřesovištích, lesních světlinách, v lesních školkách a na tlejících pařezech či větvičkách jehličnanů, kde často obrůstá spadané jehličí, stébla trav i semenáčky stromků. Vytrvalé plodnice lze nalézt po celý rok, čerstvé plodnice však v Evropě vrcholí od července do listopadu či prosince a v Severní Americe od léta přes podzim (v mírných oblastech až do zimy).",
+      "uses": "Nejedlá; tenká, tuhá a kožovitá dužnina je nevydatná, nechutná a bez kulinářské hodnoty.",
+      "confusion": "Plesňák karafiátový (Thelephora caryophyllea) má zřetelně třeněný, pravidelněji nálevkovitý a hluboce rozeklaný klobouk místo přisedlých rozložitých vějířů. Plesňák zápašný (Thelephora palmata) vytváří vzpřímené, jemně dělené korálovité větvičky s bělavými špičkami a vydává silný odporný zápach po hnijícím zelí nebo česneku, zatímco plesňák čekankovitý (Thelephora penicillata) tvoří bledší, jemně třásnité, lžícovité nebo trsnaté větvičky především ve vlhkých jehličnatých lesích. Thelephora americana je světleji hnědá a váže se na listnáče místo jehličnanů a Thelephora multipartita je menší s bohatě rozdělenými, zploštělými konci větví. Cotylidia diaphana a Podoscypha petalodes jsou tenčí, zřetelněji třeněné a bledší, kdežto druhy rodu Hydnellum nesou pod klobouky pravé visící ostny místo vrásčitého, jemně bradavičnatého povrchu.",
+      "notes": "Kdysi bývala považována za lesnického škůdce, protože její husté kolonie v jehličnatých školkách dokážou obalit a udusit mladé semenáčky, ve skutečnosti je však prospěšným ektomykorhizním symbiontem, který snáší živinami chudé i požárem narušené půdy a pomáhá chránit kořeny borovic před oomycetním patogenem Phytophthora cinnamomi. Její celý životní cyklus včetně mykorhizního i plodného stadia lze navodit v laboratorní kultuře a je hostitelem mykoviru Thelephora terrestris virus 1 (TtV1). Molekulární studie naznačují, že morfologicky podobné populace v Severní Americe a Evropě mohou zahrnovat kryptické druhy."
+    },
+    "da": {
+      "description": "En ektomykorrhizadannende svamp, der danner udbredte, overlappende rosetter af læderagtige, vifteformede hatte på tør, sur sandjord, skovførne og henfaldende nåletræsved. Den er vidt udbredt i Europa, Asien, Nordamerika, Nord- og Sydafrika, Australien og New Zealand og er særlig talrig i fyrre- og granplantager, på heder og i skovplanteskoler.",
+      "cap": "De enkelte vifte-, halvcirkel-, nyre- eller lavt tragtformede hatte måler 2–6 cm i bredden (lejlighedsvis op til 10 cm) og 2–4 cm i højden og smelter ofte sammen sideværts eller danner taglagte etager til udbredte rosetter på 6–15 cm i tværmål. Den tørre overside er groft striglet-trådet til fløjlsagtig, radiært furet og svagt koncentrisk zonet i kanelbrun, rødbrun eller mørkt chokoladebrun og mørkner til næsten sortagtig med alderen. Friske rande er skarpe, fint fligede og tydeligt frynsede i hvidligt til blegt lædergult.",
+      "hymenium": "Den fertile underside er glat, radiært rynket eller foldet og fint ru af bittesmå, tætstillede vorter eller papiller, farvet lerbrun, gråbrun eller purpurbrun. Basidierne er kølle- til tøndeformede, 29–45 × 8–11 µm, med basale øskner og som regel fire krumme sterigmer på op til 8 µm i længden. Tramahyferne er cylindriske, 2–4 µm brede, brunlige i KOH, med let fortykkede vægge og hyppige øskner; subhymeniet farves ikke blåt i KOH.",
+      "stipe": "Som regel fraværende, idet frugtlegemerne er fæstnet sidestillet eller trykket direkte mod substratet, selv om en kort, rudimentær mørkebrun basisstok på 1–2 cm i tykkelse kan forekomme under centrale rosetter. Resupinate skorpeformede former ses også let fæstnet til rådnende nåletræsved.",
+      "flesh": "Tyndt (2–3 mm tykt), mørkt gråbrunt til chokoladebrunt og uforanderligt ved gennemskæring. Som ungt er kødet blødt og bøjeligt, men det bliver hurtigt sejt, trævlet og læderagtigt med alderen. Lugten er svag til tydeligt jordagtig, muggen eller let syrlig, og smagen er mild til let ubehagelig og jordagtig.",
+      "sporePrint": "Brunt til purpurbrunt. Basidiosporerne er 7–10 × 5–8 µm (eksklusive ornamentering), kantet ellipsoide til uregelmæssigt nyreformede, brunlige i KOH, uden spirepore og dækket af uregelmæssige vorter eller pigge på 0,5–1 µm i længden, ofte med én stor oliedråbe.",
+      "habitat": "Ektomykorrhizadannende hovedsageligt med nåletræer – især fyr og gran, og sjældnere ædelgran, lærk og douglasgran – samt lejlighedsvis med løvtræer som eg, birk, bøg, el, poppel, pil og eukalyptus. Vokser enkeltvis, selskabeligt eller i store kolonier på næringsfattig, sur sandjord, nåleførne, mossede kystklitlavninger, heder, skovlysninger, planteskoler og rådnende nåletræsstubbe eller kviste, hvor den ofte indkapsler nedfaldne nåle, græsstrå og små træplanter. Vedvarende frugtlegemer kan findes året rundt, men dannelsen af friske frugtlegemer topper fra juli til november eller december i Europa og fra sommer gennem efterår (og ind i vinteren i milde klimaer) i Nordamerika.",
+      "uses": "Uspiselig; det tynde, seje og læderagtige kød er uden fylde og uappetitligt og har ingen kulinarisk værdi.",
+      "confusion": "Thelephora caryophyllea har en tydelig stok og en mere regelmæssigt tragtformet og dybt indskåret hat frem for siddende, udbredte vifter. Thelephora palmata danner oprette, fint delte, koralagtige grene med hvidlige spidser og udsender en kraftig, ubehagelig lugt af rådden kål eller hvidløg, mens Thelephora penicillata danner blegere, fint frynsede, spatelformede eller duskede grene, hovedsageligt i fugtige nåleskove. Thelephora americana er blegere brun og er knyttet til løvtræer snarere end nåletræer, og Thelephora multipartita er mindre med stærkt opsplittede, fladtrykte grenspidser. Cotylidia diaphana og Podoscypha petalodes er tyndere, har tydeligere stok og er blegere, mens Hydnellum-arter bærer egentlige nedhængende pigge under hatten frem for en rynket, fint vortet overflade.",
+      "notes": "Tidligere blev svampen betragtet som et skadedyr i skovbruget, fordi tætte kolonier i nåletræsplanteskoler kan omslutte og kvæle unge kimplanter, men den er i virkeligheden en gavnlig ektomykorrhizasymbiont, der tåler næringsfattige og brandpåvirkede jorder og hjælper med at beskytte fyrre-rødder mod oomyceten Phytophthora cinnamomi. Dens fulde livscyklus, herunder både mykorrhiza- og frugtlegemestadiet, kan reproduceres i laboratoriekultur, og den er vært for mykovirusset Thelephora terrestris virus 1 (TtV1). Molekylære studier tyder på, at morfologisk ens populationer i Nordamerika og Europa kan rumme kryptiske arter."
+    },
+    "de": {
+      "description": "Ein ektomykorrhizabildender Pilz, der auf trockenen, sauren Sandböden, Waldstreu und morschem Nadelholz ausgebreitete, sich überlappende Rosetten aus lederigen, fächerförmigen Hüten bildet. Er ist in Europa, Asien, Nordamerika, Nord- und Südafrika, Australien sowie Neuseeland weit verbreitet und besonders häufig in Kiefern- und Fichtenforsten, Heidelandschaften und Forstbaumschulen.",
+      "cap": "Die einzelnen fächerförmigen, halbkreisförmigen, nierenförmigen oder flach trichterförmigen Hüte messen 2–6 cm in der Breite (gelegentlich bis 10 cm) und 2–4 cm in der Höhe; sie verwachsen häufig seitlich miteinander oder stehen dachziegelig in Schichten zu ausgebreiteten Rosetten von 6–15 cm Durchmesser. Die trockene Oberseite ist grob borstig-faserig bis samtig, radial gefurcht und schwach konzentrisch gezont in Zimtbraun, Rotbraun oder Dunkel-Schokoladenbraun, im Alter bis fast schwärzlich nachdunkelnd. Frische Ränder sind scharf, fein zerschlitzt und auffällig weißlich bis blass lederfarben gefranst.",
+      "hymenium": "Die fruchtbare Unterseite bildet eine glatte Oberfläche; sie ist kahl, radial runzelig oder faltig und fein rau durch winzige, gedrängte Wärzchen oder Papillen in tonbrauner, graubrauner oder purpurbrauner Färbung. Die Basidien sind keulig bis tonnenförmig, 29–45 × 8–11 µm groß, mit Basalschnallen und meist vier gebogenen, bis zu 8 µm langen Sterigmen. Die Tramahyphen sind zylindrisch, 2–4 µm breit, in KOH bräunlich, leicht dickwandig und häufig mit Schnallen versehen; das Subhymenium blaut in KOH nicht.",
+      "stipe": "Ein Stiel fehlt meist, sodass die Fruchtkörper seitlich angewachsen sind oder dem Substrat direkt aufliegen, wobei unter zentralen Rosetten ein kurzer, rudimentärer, dunkelbrauner Basalstiel von 1–2 cm Dicke vorhanden sein kann. Auf faulendem Nadelholz treten zudem krustenförmige, resupinate Formen auf, die dem Substrat locker anhaften.",
+      "flesh": "Das Fleisch ist dünn (2–3 mm dick), dunkel graubraun bis schokoladenbraun und verfärbt sich im Schnitt nicht. Jung weich und biegsam, wird es mit dem Alter bald zäh, faserig und lederig. Der Geruch ist schwach bis deutlich erdig, muffig oder leicht säuerlich, der Geschmack mild bis schwach unangenehm und erdig.",
+      "sporePrint": "Das Sporenpulver ist braun bis purpurbraun. Die Basidiosporen messen 7–10 × 5–8 µm (ohne Ornament), sind eckig-ellipsoid bis unregelmäßig nierenförmig, in KOH bräunlich, ohne Keimporus und mit unregelmäßigen, 0,5–1 µm langen Warzen oder Stacheln besetzt; häufig enthalten sie einen einzelnen großen Öltropfen.",
+      "habitat": "Ektomykorrhizabildend vor allem mit Nadelbäumen — besonders Kiefern und Fichten, seltener Tanne, Lärche und Douglasie — sowie gelegentlich mit Laubbäumen wie Eiche, Birke, Buche, Erle, Pappel, Weide und Eukalyptus. Er wächst einzeln, gesellig oder in großen Kolonien auf nährstoffarmen, sauren Sandböden, Nadelstreu, moosigen Dünentälern an der Küste, in Heiden, auf Waldlichtungen, in Baumschulen sowie an morschen Nadelholzstümpfen und -zweigen, wobei er häufig herabgefallene Nadeln, Grashalme und Baumsämlinge umwächst. Überdauernde Fruchtkörper lassen sich das ganze Jahr über finden, doch liegt der Höhepunkt der frischen Fruktifikation in Europa von Juli bis November oder Dezember und in Nordamerika vom Sommer bis in den Herbst (in milden Klimaten bis in den Winter).",
+      "uses": "Ungenießbar; das dünne, zähe, lederige Fleisch ist unergiebig, unschmackhaft und ohne kulinarischen Wert.",
+      "confusion": "Der Nelkenförmige Warzenpilz (Thelephora caryophyllea) besitzt einen deutlich gestielten, regelmäßiger trichterförmigen und tief eingeschnittenen Hut statt sitzender, ausgebreiteter Fächer. Der Stinkende Warzenpilz (Thelephora palmata) bildet aufrechte, fein zerteilte, korallenartige Äste mit weißlichen Spitzen und verströmt einen starken, widerlichen Geruch nach faulendem Kohl oder Knoblauch, während Thelephora penicillata blassere, fein gefranste, spatelförmige oder büschelige Zweige vor allem in feuchten Nadelwäldern hervorbringt. Thelephora americana ist heller braun und an Laubbäume statt an Nadelbäume gebunden, und Thelephora multipartita ist kleiner mit stark zerteilten, abgeflachten Astspitzen. Cotylidia diaphana und Podoscypha petalodes sind dünner, deutlicher gestielt und blasser, während Arten der Gattung Hydnellum unter ihren Hüten echte herabhängende Stacheln statt einer runzeligen, feinwarzigen Oberfläche tragen.",
+      "notes": "Früher als Forstschädling angesehen, weil dichte Kolonien in Nadelbaumschulen junge Sämlinge umwachsen und ersticken können, ist der Pilz tatsächlich ein nützlicher Ektomykorrhiza-Symbiont, der nährstoffarme und durch Feuer gestörte Böden toleriert und Kiefernwurzeln vor dem Eipilz-Erreger Phytophthora cinnamomi schützt. Sein vollständiger Lebenszyklus einschließlich Mykorrhiza- und Fruchtkörperstadium lässt sich in Laborkultur nachvollziehen, zudem dient er dem Mykovirus Thelephora terrestris virus 1 (TtV1) als Wirt. Molekulare Untersuchungen deuten darauf hin, dass morphologisch ähnliche Populationen in Nordamerika und Europa kryptische Arten umfassen könnten."
+    },
+    "en": {
+      "description": "An ectomycorrhizal fungus that forms spreading, overlapping rosettes of leathery, fan-shaped caps on dry acidic sandy soils, forest litter, and decaying conifer wood. Widespread across Europe, Asia, North America, North and South Africa, Australia, and New Zealand, it is especially abundant in pine and spruce plantations, heathlands, and forest nurseries.",
+      "cap": "Individual fan-shaped, semicircular, kidney-shaped, or shallowly funnel-shaped caps measure 2–6 cm wide (occasionally up to 10 cm) and 2–4 cm high, commonly fusing laterally or stacking in imbricate tiers to form spreading rosettes 6–15 cm across. The dry upper surface is coarsely strigose-fibrillose to velvety, radially furrowed, and faintly concentrically zoned in cinnamon-brown, reddish-brown, or dark chocolate-brown, darkening to nearly blackish in age. Fresh margins are sharp, finely torn, and conspicuously fringed in whitish to pale buff.",
+      "hymenium": "The fertile undersurface is bald, radially wrinkled or folded, and finely roughened with tiny, crowded warts or papillae, coloured clay-brown, greyish-brown, or purplish-brown. Basidia are clavate to barrel-shaped, 29–45 × 8–11 µm, with basal clamp connections and usually four arcuate sterigmata up to 8 µm long. Tramal hyphae are cylindrical, 2–4 µm wide, brownish in KOH, with slightly thickened walls and frequent clamp connections; the subhymenium does not turn blue in KOH.",
+      "stipe": "Usually absent, with the fruit bodies attached laterally or pressed directly to the substrate, though a short, rudimentary dark brown basal stem 1–2 cm thick may be present beneath central rosettes. Resupinate crust-like forms also occur lightly attached to rotting conifer wood.",
+      "flesh": "Thin (2–3 mm thick), dark greyish-brown to chocolate-brown, and unchanging when cut. Soft and flexible when young, it soon becomes tough, fibrous, and leathery with age. The odour is faint to noticeably earthy, musty, or slightly sour, and the taste is mild to mildly unpleasant and earthy.",
+      "sporePrint": "Brown to purplish-brown. Basidiospores are 7–10 × 5–8 µm (excluding ornamentation), angularly ellipsoid to irregularly kidney-shaped, brownish in KOH, lacking a germ pore, and covered with irregular warts or spines 0.5–1 µm long, often containing a single large oil droplet.",
+      "habitat": "Ectomycorrhizal primarily with conifers—especially pines and spruces, and less often fir, larch, and Douglas fir—and occasionally with broadleaved trees such as oak, birch, beech, alder, poplar, willow, and eucalyptus. Grows singly, gregariously, or in large colonies on nutrient-poor, acidic sandy soils, needle litter, mossy coastal dune slacks, heathlands, forest clearings, nurseries, and decaying conifer stumps or twigs, frequently enveloping fallen needles, grass stems, and tree seedlings. Persistent fruit bodies can be found year-round, but fresh fruiting peaks from July to November or December across Europe and from summer through autumn (extending into winter in mild climates) in North America.",
+      "uses": "Inedible; the thin, tough, leathery flesh is insubstantial and unpalatable, of no culinary value.",
+      "confusion": "Thelephora caryophyllea has a distinctly stalked, more regularly funnel-shaped and deeply incised cap rather than sessile spreading fans. Thelephora palmata forms erect, finely divided, coral-like branches with whitish tips and emits a strong, foul odour of rotting cabbage or garlic, while Thelephora penicillata produces paler, finely fringed, spathulate or tufted branches mainly in damp conifer forests. Thelephora americana is paler brown and associates with hardwoods rather than conifers, and Thelephora multipartita is smaller with highly dissected, flattened branch tips. Cotylidia diaphana and Podoscypha petalodes are thinner, more distinctly stipitate, and paler, whereas Hydnellum species bear true hanging spines beneath their caps rather than a wrinkled, finely warted surface.",
+      "notes": "Once regarded as a forestry pest because dense colonies in conifer nurseries can envelop and smother young seedlings, the fungus is in fact a beneficial ectomycorrhizal symbiont that tolerates nutrient-poor and fire-disturbed soils and helps protect pine roots against the oomycete pathogen Phytophthora cinnamomi. Its full life cycle, including both mycorrhizal and fruiting stages, can be reproduced in laboratory culture, and it is host to the mycovirus Thelephora terrestris virus 1 (TtV1). Molecular studies suggest that morphologically similar populations in North America and Europe may encompass cryptic species."
+    },
+    "es": {
+      "description": "Un hongo ectomicorrícico que forma rosetas extendidas y superpuestas de sombreros coriáceos en forma de abanico sobre suelos arenosos ácidos y secos, mantillo forestal y madera de coníferas en descomposición. Ampliamente distribuido por Europa, Asia, América del Norte, el norte y el sur de África, Australia y Nueva Zelanda, resulta especialmente abundante en plantaciones de pinos y píceas, brezales y viveros forestales.",
+      "cap": "Los sombreros individuales, en forma de abanico, semicirculares, reniformes o ligeramente infundibuliformes, miden 2–6 cm de anchura (ocasionalmente hasta 10 cm) y 2–4 cm de altura, fusionándose con frecuencia lateralmente o apilándose en pisos imbricados para formar rosetas extendidas de 6–15 cm de diámetro. La superficie superior, seca, es toscamente estrigoso-fibrilosa a aterciopelada, surcada radialmente y débilmente zonada de forma concéntrica en tonos pardo canela, pardo rojizo o pardo chocolate oscuro, oscureciéndose hasta casi negruzca con la edad. Los márgenes frescos son agudos, finamente lacerados y conspicuamente fimbriados de blanquecino a crema pálido.",
+      "hymenium": "La cara inferior fértil es glabra, radialmente arrugada o plegada y finamente áspera por diminutas verrugas o papilas densas, de color pardo arcilla, pardo grisáceo o pardo purpúreo. Los basidios son claviformes a doliiformes, de 29–45 × 8–11 µm, con fíbulas basales y normalmente cuatro esterigmas arqueados de hasta 8 µm de longitud. Las hifas de la trama son cilíndricas, de 2–4 µm de anchura, parduscas en KOH, con paredes ligeramente engrosadas y fíbulas frecuentes; el subhimenio no azulea en KOH.",
+      "stipe": "Por lo general ausente, con los cuerpos fructíferos fijados lateralmente o aplicados directamente al sustrato, aunque bajo rosetas centrales puede presentarse un pie basal corto y rudimentario de color pardo oscuro y 1–2 cm de grosor. También aparecen formas resupinadas con aspecto de costra, adheridas ligeramente a madera de coníferas en putrefacción.",
+      "flesh": "Delgada (2–3 mm de grosor), de color pardo grisáceo oscuro a pardo chocolate e inmutable al corte. Blanda y flexible cuando es joven, pronto se vuelve tenaz, fibrosa y coriácea con la edad. El olor va de débil a marcadamente terroso, a moho o ligeramente agrio, y el sabor es suave a levemente desagradable y terroso.",
+      "sporePrint": "Parda a pardo purpúrea. Las basidiosporas miden 7–10 × 5–8 µm (excluida la ornamentación), son angularmente elipsoidales a irregularmente reniformes, parduscas en KOH, carentes de poro germinativo y cubiertas de verrugas o espinas irregulares de 0,5–1 µm de longitud, a menudo con una sola gota lipídica grande.",
+      "habitat": "Ectomicorrícico principalmente con coníferas —en especial pinos y píceas, y con menor frecuencia abeto, alerce y abeto de Douglas— y ocasionalmente con frondosas como roble, abedul, haya, aliso, chopo, sauce y eucalipto. Crece aislado, gregario o en grandes colonias sobre suelos arenosos ácidos pobres en nutrientes, mantillo de acículas, depresiones dunares costeras musgosas, brezales, claros de bosque, viveros y tocones o ramitas de coníferas en descomposición, envolviendo con frecuencia acículas caídas, tallos de gramíneas y plántulas de árboles. Pueden encontrarse cuerpos fructíferos persistentes durante todo el año, pero la fructificación fresca alcanza su máximo de julio a noviembre o diciembre en Europa y desde el verano hasta el otoño (prolongándose al invierno en climas suaves) en América del Norte.",
+      "uses": "No comestible; la carne delgada, tenaz y coriácea carece de consistencia y resulta desagradable al paladar, sin ningún valor culinario.",
+      "confusion": "Thelephora caryophyllea presenta un sombrero claramente estipitado, más regularmente infundibuliforme y profundamente inciso en lugar de abanicos sésiles extendidos. Thelephora palmata forma ramas erectas, finamente divididas y coraloides con puntas blanquecinas y desprende un fuerte olor fétido a col podrida o ajo, mientras que Thelephora penicillata produce ramas más pálidas, finamente fimbriadas, espatuladas o en mechones, principalmente en bosques húmedos de coníferas. Thelephora americana es de color pardo más pálido y se asocia con frondosas en lugar de coníferas, y Thelephora multipartita es más pequeña y tiene puntas de ramas muy recortadas y aplanadas. Cotylidia diaphana y Podoscypha petalodes son más delgadas, más claramente estipitadas y más pálidas, mientras que las especies de Hydnellum portan verdaderos aguijones colgantes bajo el sombrero en vez de una superficie arrugada y finamente verrugosa.",
+      "notes": "Considerado en el pasado una plaga forestal porque las colonias densas en viveros de coníferas pueden envolver y asfixiar a las plántulas jóvenes, este hongo es en realidad un simbionte ectomicorrícico beneficioso que tolera suelos pobres en nutrientes y alterados por el fuego y ayuda a proteger las raíces de los pinos frente al oomiceto patógeno Phytophthora cinnamomi. Su ciclo biológico completo, incluidas las fases micorrícica y fructífera, puede reproducirse en cultivo de laboratorio, y es hospedador del micovirus Thelephora terrestris virus 1 (TtV1). Los estudios moleculares sugieren que las poblaciones morfológicamente similares de América del Norte y Europa podrían englobar especies crípticas."
+    },
+    "et": {
+      "description": "Ektomükoriisat moodustav seen, mis moodustab kuivadel happelistel liivmuldadel, metsakõdul ja kõduneval okaspuupuidul laiuvaid, kattuvate kihtidena paiknevaid nahkjaid lehvikjaid kübararosette. Liik on laialt levinud Euroopas, Aasias, Põhja-Ameerikas, Põhja- ja Lõuna-Aafrikas, Austraalias ning Uus-Meremaal, esinedes eriti rohkelt männi- ja kuuseistandikes, nõmmedel ning metsataimlates.",
+      "cap": "Üksikud lehvikjad, poolringjad, neerjad või madalalt lehterjad kübarad on 2–6 cm laiad (vahel kuni 10 cm) ja 2–4 cm kõrged ning kasvavad sageli külgedelt kokku või paiknevad katusekivitaoliselt kihtidena, moodustades 6–15 cm läbimõõduga laiuvaid rosette. Kuiv ülapind on jämedalt harjasjas-kiuline kuni sametine, radiaalselt vaoline ja nõrgalt kontsentriliselt vöödiline, kaneelpruuni, punakaspruuni või tume-šokolaadipruuni värvusega ning tumeneb vananedes peaaegu mustjaks. Värsked servad on teravad, peenelt lõhestunud ning silmatorkavalt valkjate kuni kahvatupruunikate narmastega ääristatud.",
+      "hymenium": "Eoseid kandev alapind on paljas, radiaalselt kortsuline või voldiline ning kaetud tillukeste tihedate näsade või papillidega, värvuselt savipruun, hallikaspruun või purpurpruun. Basiidiumid on nuiakujulised kuni tünjad, mõõtmetega 29–45 × 8–11 µm, basaalsete pannaldega ja tavaliselt nelja kaarja kuni 8 µm pikkuse sterigmaga. Traama hüüfid on silindrilised, 2–4 µm laiad, KOH-s pruunikad, kergelt paksenenud seintega ja sagedaste pannaldega; subhümeenium ei värvu KOH-s siniseks.",
+      "stipe": "Tavaliselt puudub, kuna viljakehad kinnituvad külgmiselt või liibuvad otse substraadile, kuigi kesksete rosettide all võib esineda lühike algeline 1–2 cm jämedune tumepruun jalg. Kõduneval okaspuupuidul esineb ka nõrgalt kinnitunud liibuvaid koorikjaid vorme.",
+      "flesh": "Õhuke (2–3 mm paksune), tumehallikaspruunist šokolaadipruunini ja lõikepinnal muutumatu. Noorena pehme ja painduv, kuid muutub vananedes peatselt sitkeks, kiuliseks ja nahkjaks. Lõhn on nõrgast kuni märgatavalt mullase, kopitanud või kergelt hapuka lõhnani ning maitse on mahe kuni kergelt ebameeldiv ja mullane.",
+      "sporePrint": "Pruunist purpurpruunini. Basiideosed on mõõtmetega 7–10 × 5–8 µm (ilma ornamentatsioonita), nurgeliselt ellipsoidsed kuni ebakorrapäraselt neerjad, KOH-s pruunikad, idupoorita ning kaetud ebakorrapäraste 0,5–1 µm pikkuste näsade või ogadega, sisaldades sageli ühte suurt õlitilka.",
+      "habitat": "Ektomükoriisat moodustav peamiselt okaspuudega – eriti mändide ja kuuskedega, harvemini nulu, lehise ja ebatsuugaga – ning vahel ka lehtpuudega, nagu tamm, kask, pöök, lepp, pappel, paju ja eukalüpt. Kasvab üksikult, rühmadena või suurte kogumikena toitainevaestel happelistel liivmuldadel, okkakõdul, sammaldunud rannikuluidete nõgudes, nõmmedel, metsaraiesmikel, puukoolides ja kõdunevatel okaspuukändudel või -okstel, mässides sageli endasse varisenud okkaid, kõrrelisi ja puutaimi. Püsivaid viljakehi võib leida aastaringselt, kuid värskete viljakehade moodustumine saavutab haripunkti Euroopas juulist novembri või detsembrini ning Põhja-Ameerikas suvest sügiseni (pehmes kliimas ulatudes talveni).",
+      "uses": "Mittesöödav; õhuke, sitke ja nahkjas seeneliha on sisutu ja ebameeldiv, ilma kulinaarse väärtuseta.",
+      "confusion": "Thelephora caryophyllea eristub selge jala ning korrapärasema lehterja ja sügavalt lõhestunud kübara poolest, mitte jalatute laiuvaid lehvikuid moodustavate viljakehadena. Thelephora palmata moodustab püstiseid, peenelt harunenud koralljaid harusid valkjate tippudega ning eritab tugevat ebameeldivat roiskunud kapsa või küüslaugu lõhna, samas kui Thelephora penicillata moodustab kahvatumaid, peenelt narmastunud, labidakujulisi või tuttjaid harusid peamiselt niisketes okasmetsades. Thelephora americana on kahvatumpruun ja seotud okaspuude asemel lehtpuudega ning Thelephora multipartita on väiksem, tugevalt lõhestunud lamedate harutipudega. Cotylidia diaphana ja Podoscypha petalodes on õhemad, selgema jalaga ja kahvatumad, samas kui perekonna Hydnellum liigid kannavad kübara all tõelisi rippuvaid narmaid, mitte kortsulist, peenelt näsalist pinda.",
+      "notes": "Varem peeti seda seent metsanduslikuks kahjuriks, sest tihedad kogumikud okaspuukoolides võivad noori seemikuid enda sisse mässida ja lämmatada, kuid tegelikult on see kasulik ektomükoriisne sümbiont, kes talub toitainevaeseid ja põlengust häiritud muldi ning aitab kaitsta männijuuri munasseen-patogeeni Phytophthora cinnamomi eest. Selle kogu elutsüklit, sealhulgas nii mükoriisa- kui ka viljakehastaadiumi, on võimalik laborikultuuris taasluua ning see on peremeesorganismiks mükoviirusele Thelephora terrestris virus 1 (TtV1). Molekulaarsed uuringud viitavad sellele, et morfoloogiliselt sarnased populatsioonid Põhja-Ameerikas ja Euroopas võivad hõlmata krüptilisi liike."
+    },
+    "fa": {
+      "description": "قارچی اکتومیکوریزی که روزت‌های گسترده و هم‌پوشان متشکل از کلاهک‌های چرمی بادبزنی‌شکل را بر روی خاک‌های شنی اسیدی خشک، لاش‌برگ جنگلی و چوب پوسیدهٔ مخروطیان می‌سازد. این گونه در سراسر اروپا، آسیا، آمریکای شمالی، شمال و جنوب آفریقا، استرالیا و نیوزیلند پراکندگی گسترده‌ای دارد و به‌ویژه در جنگل‌های دست‌کاشت کاج و نوئل، خلنگزارها و نهالستان‌های جنگلی فراوان است.",
+      "cap": "کلاهک‌های منفرد بادبزنی‌شکل، نیم‌دایره‌ای، قلوه‌ای یا قیفی کم‌عمق، ۲–۶ سانتی‌متر پهنا (گاهی تا ۱۰ سانتی‌متر) و ۲–۴ سانتی‌متر ارتفاع دارند و معمولاً از پهلو به هم جوش می‌خورند یا به‌صورت طبقاتی و پولک‌وار روی هم قرار می‌گیرند و روزت‌های گسترده‌ای به قطر ۶–۱۵ سانتی‌متر پدید می‌آورند. رویهٔ خشک بالایی زبر و الیافی-سیخ‌مو تا مخملی، دارای شیارهای شعاعی و حلقه‌های هم‌مرکز کم‌رنگ به رنگ قهوه‌ای دارچینی، قهوه‌ای مایل به قرمز یا قهوه‌ای شکلاتی تیره است که با افزایش سن تقریباً به سیاه متمایل می‌شود. لبه‌های تازه تیز، ریزریش‌ریش و به‌طور محسوسی دارای حاشیهٔ ریشه‌دار سفید مایل به کرم نخودی هستند.",
+      "hymenium": "سطح زیرین بارور، بدون کرک، دارای چین‌خوردگی یا تاخوردگی شعاعی و با زگیل‌ها یا برآمدگی‌های ریز و متراکم به‌طور ظریف ناصاف است و به رنگ قهوه‌ای رسی، قهوه‌ای خاکستری یا قهوه‌ای ارغوانی دیده می‌شود. بازیدی‌ها گرزمانند تا بشکه‌ای‌شکل به اندازهٔ ۲۹–۴۵ × ۸–۱۱ میکرومتر هستند و اتصالات قلابی قاعده‌ای و معمولاً چهار استریگمای قوسی به طول تا ۸ میکرومتر دارند. ریفه‌های تراما استوانه‌ای به پهنای ۲–۴ میکرومتر، در KOH قهوه‌ای‌رنگ، با دیواره‌های کمی ضخیم‌شده و اتصالات قلابی فراوان هستند؛ ساب‌هایمنیوم در KOH آبی نمی‌شود.",
+      "stipe": "ساقه معمولاً وجود ندارد و اندام‌های بارده از پهلو متصل می‌شوند یا مستقیماً بر روی بستر فشرده می‌گردند، هرچند ممکن است ساقهٔ قاعده‌ای کوتاه و ابتدایی به رنگ قهوه‌ای تیره و ضخامت ۱–۲ سانتی‌متر در زیر روزت‌های مرکزی دیده شود. شکل‌های پوسته‌مانند گسترده بر بستر نیز به‌طور سست چسبیده به چوب پوسیدهٔ مخروطیان رخ می‌دهند.",
+      "flesh": "گوشت نازک (به ضخامت ۲–۳ میلی‌متر)، قهوه‌ای خاکستری تیره تا قهوه‌ای شکلاتی است و هنگام برش تغییر رنگ نمی‌دهد. در جوانی نرم و انعطاف‌پذیر است، اما با افزایش سن به‌سرعت سفت، الیافی و چرمی می‌شود. بوی آن خفیف تا به‌طور محسوس خاکی، نمور یا اندکی ترش و طعم آن ملایم تا اندکی ناخوشایند و خاکی است.",
+      "sporePrint": "نقش هاگ قهوه‌ای تا قهوه‌ای ارغوانی است. بازیدیوسپورها ۷–۱۰ × ۵–۸ میکرومتر (بدون احتساب زوائد سطحی)، بیضوی زاویه‌دار تا قلوه‌ای نامنظم، در KOH قهوه‌ای‌رنگ، فاقد روزنهٔ تندش و پوشیده از زگیل‌ها یا خارهای نامنظم به طول ۰٫۵–۱ میکرومتر هستند و اغلب یک قطرهٔ روغنی بزرگ در خود دارند.",
+      "habitat": "عمدتاً با مخروطیان — به‌ویژه کاج‌ها و نوئل‌ها و کمتر با نراد، سیاه‌کاج و صنوبر داگلاس — و گاهی با درختان پهن‌برگ مانند بلوط، توس، راش، توسکا، سپیدار، بید و اکالیپتوس همزیست اکتومیکوریزی است. به‌صورت منفرد، گروهی یا در کلنی‌های بزرگ بر روی خاک‌های شنی اسیدی کم‌مادهٔ غذایی، بستر سوزن‌برگ‌ها، گودال‌های مرطوب خزه‌پوش تپه‌های شنی ساحلی، خلنگزارها، بازشدگی‌های جنگل، نهالستان‌ها و کنده‌ها یا شاخک‌های پوسیدهٔ مخروطیان می‌روید و اغلب سوزن‌برگ‌های افتاده، ساقه‌های علف و نهال‌های درختان را در بر می‌گیرد. اندام‌های باردهٔ پایدار را می‌توان در سراسر سال یافت، اما باردهی تازه در اروپا از ژوئیه تا نوامبر یا دسامبر و در آمریکای شمالی از تابستان تا پاییز (و در اقلیم‌های معتدل تا زمستان) به اوج می‌رسد.",
+      "uses": "غیرخوراکی؛ گوشت نازک، سفت و چرمی آن کم‌حجم و ناگوار است و هیچ ارزش غذایی یا آشپزی ندارد.",
+      "confusion": "گونهٔ Thelephora caryophyllea کلاهکی آشکارا ساقه‌دار، قیفی‌شکل‌تر و با شکاف‌های عمیق‌تر دارد و به‌صورت بادبزن‌های گستردهٔ بی‌ساقه نیست. گونهٔ Thelephora palmata شاخه‌های راست، ریزتقسیم و مرجان‌مانندی با نوک‌های سفیدرنگ می‌سازد و بوی تند و زنندهٔ کلم گندیده یا سیر دارد، در حالی که Thelephora penicillata شاخه‌های کم‌رنگ‌تر، ریزریشه‌دار و قاشقی‌شکل یا دسته‌ای عمدتاً در جنگل‌های مرطوب مخروطیان پدید می‌آورد. گونهٔ Thelephora americana قهوه‌ای کم‌رنگ‌تر است و به‌جای مخروطیان با درختان پهن‌برگ سخت‌چوب همراه می‌شود و Thelephora multipartita کوچک‌تر است و نوک شاخه‌های پهن و بسیار بریده‌بریده دارد. گونه‌های Cotylidia diaphana و Podoscypha petalodes نازک‌تر، آشکارا ساقه‌دارتر و کم‌رنگ‌تر هستند، در حالی که گونه‌های Hydnellum به‌جای سطح چروکیده و ریززگیل‌دار، خارهای آویزان واقعی در زیر کلاهک خود دارند.",
+      "notes": "این قارچ زمانی به‌عنوان آفت جنگل‌داری تلقی می‌شد زیرا کلنی‌های متراکم آن در نهالستان‌های مخروطیان می‌توانند نهال‌های جوان را در بر گرفته و خفه کنند، اما در واقع همزیست اکتومیکوریزی سودمندی است که خاک‌های فقیر از مواد غذایی و آسیب‌دیده از آتش‌سوزی را تحمل می‌کند و به حفاظت از ریشه‌های کاج در برابر بیمارگر اوومیست Phytophthora cinnamomi کمک می‌نماید. چرخهٔ زندگی کامل آن، شامل هر دو مرحلهٔ میکوریزی و باردهی، در کشت آزمایشگاهی قابل بازتولید است و میزبان مایکوویروس Thelephora terrestris virus 1 (TtV1) است. پژوهش‌های مولکولی نشان می‌دهند که جمعیت‌های از نظر ریخت‌شناسی مشابه در آمریکای شمالی و اروپا ممکن است دربرگیرندهٔ گونه‌های نهفته باشند."
+    },
+    "fi": {
+      "description": "Ektomykorritsainen sieni, joka muodostaa laajalle leviäviä, limittäisiä ruusukkeita nahkamaisista, viuhkamaisista lakeista kuivilla happamilla hiekkamailla, metsäkarikkeella ja lahoavalla havupuulla. Se on laajalle levinnyt Euroopassa, Aasiassa, Pohjois-Amerikassa, Pohjois- ja Etelä-Afrikassa, Australiassa ja Uudessa-Seelannissa, ja se on erityisen runsaslukuinen mänty- ja kuusi-istutuksissa, nummilla sekä metsätaimitarhoissa.",
+      "cap": "Yksittäiset viuhka-, puoliympyrä-, munuais- tai matalan suppilomaiset lakit ovat 2–6 cm leveitä (joskus jopa 10 cm) ja 2–4 cm korkeita, ja ne kasvavat yleensä sivuiltaan yhteen tai kerrostuvat kattotiilimäisesti muodostaen 6–15 cm leveitä leviäviä ruusukkeita. Kuiva yläpinta on karkean sukas- ja säikeispintainen tai samettinen, säteittäisuurteinen ja heikosti kehävyöhykkeinen, väriltään kanelinruskea, punaruskea tai tumman suklaanruskea ja tummenee vanhemmiten lähes mustanruskeaksi. Tuore reuna on terävä, hienosti liuskottunut ja selvästi valkeahkosta vaalean kellanruskeaan ripsureunainen.",
+      "hymenium": "Itiöitä tuottava alapinta on kalju, säteittäisryppyinen tai -poimuinen ja pienten, tiheiden syylien tai nystermien vuoksi hienonystyräinen, väriltään savenruskea, harmaanruskea tai purppuranruskea. Basidit ovat nuijamaisesta tynnyrimäisiin, kooltaan 29–45 × 8–11 µm, tyvisinkilällisiä ja yleensä neljän enintään 8 µm pitkän kaarevan sterigman varustamia. Traman hyyfit ovat lieriömäisiä, 2–4 µm leveitä, KOH:ssa ruskehtavia, hieman paksuseinäisiä ja runsassinkiläisiä; subhymenium ei sinerry KOH:ssa.",
+      "stipe": "Jalka puuttuu yleensä kokonaan, ja itiöemät kiinnittyvät sivustaan tai painautuvat suoraan alustaa vasten, joskin keskisten ruusukkeiden alla voi olla lyhyt, surkastunut 1–2 cm paksu tummanruskea tyvijalka. Myös alustanmyötäisiä kuorimaisia muotoja esiintyy kevyesti kiinnittyneinä lahoavaan havupuuhun.",
+      "flesh": "Ohutta (2–3 mm paksua), tumman harmaanruskeasta suklaanruskeaan ja leikkauspinnalta muuttumatonta. Nuorena pehmeää ja taipuisaa, mutta muuttuu pian sitkeäksi, säikeiseksi ja nahkamaiseksi vanhetessaan. Haju on heikosta selvästi multamaiseen, ummehtuneeseen tai lievästi happamaan, ja maku on mieto tai lievästi epämiellyttävä ja multamainen.",
+      "sporePrint": "Ruskeasta purppuranruskeaan. Basiditiöt ovat kooltaan 7–10 × 5–8 µm (ilman pintakuviointia), kulmikkaan ellipsimäisiä tai epäsäännöllisen munuaismaisia, KOH:ssa ruskehtavia, vailla ituhuokosta ja 0,5–1 µm pitkien epäsäännöllisten syylien tai piikkien peittämiä, ja niissä on usein yksi suuri öljypisara.",
+      "habitat": "Ektomykorritsainen pääasiassa havupuiden – erityisesti mäntyjen ja kuusten sekä harvemmin pihtojen, lehtikuusten ja douglaskuusten – kanssa ja toisinaan lehtipuiden, kuten tammen, koivun, pyökin, lepän, poppelin, pajun ja eukalyptuksen kanssa. Kasvaa yksittäin, ryhminä tai suurina kasvustoina niukkaravinteisilla happamilla hiekkamailla, neulaskarikkeella, sammalpeitteisissä rannikkodyynien painanteissa, nummilla, metsäaukioilla, taimitarhoissa ja lahoavilla havupuun kannoilla tai oksilla kietoessaan sisäänsä pudonneita neulasia, heinänkorsia ja puuntaimia. Kestäviä itiöemiä löytyy ympäri vuoden, mutta tuoreiden itiöemien muodostuminen on huipussaan heinäkuusta marras- tai joulukuuhun Euroopassa ja kesästä syksyyn (jatkuen talveen leudoilla alueilla) Pohjois-Amerikassa.",
+      "uses": "Syötäväksi kelpaamaton; ohut, sitkeä ja nahkamainen malto on vähäpätöistä ja pahanmakuista vailla ruokasieniarvoa.",
+      "confusion": "Thelephora caryophyllea eroaa selvän jalkansa ja säännöllisemmän suppilomaisen, syväliuskaisen lakkinsa puolesta jalattomista leviävistä viuhkoista. Thelephora palmata muodostaa pystyjä, hienosti haarautuneita korallimaisia haaroja, joiden kärjet ovat valkeahkoja ja joiden haju on voimakkaan epämiellyttävä, mätää kaalia tai valkosipulia muistuttava, kun taas Thelephora penicillata tuottaa vaaleampia, hienoripsisiä, lastamaisia tai tupsumaisia haaroja pääasiassa kosteissa havumetsissä. Thelephora americana on vaaleamman ruskea ja kasvaa lehtipuiden eikä havupuiden yhteydessä, ja Thelephora multipartita on pienempi ja sillä on voimakkaasti liuskottuneet, litteät haarakärjet. Cotylidia diaphana ja Podoscypha petalodes ovat ohuempia, selväjalkaisempia ja vaaleampia, kun taas Hydnellum-lajeilla on lakkiensa alapinnalla varsinaisia riippuvia piikkejä ryppyisen, hienosyyläisen pinnan sijaan.",
+      "notes": "Sientä pidettiin aiemmin metsätalouden tuholaisena, koska tiheät kasvustot havupuutaimitarhoissa voivat kietoa ja tukahduttaa nuoria taimia, mutta todellisuudessa se on hyödyllinen ektomykorritsasymbiontti, joka sietää niukkaravinteisia ja kulon jälkeen muuttuneita maita sekä auttaa suojaamaan männyn juuria Phytophthora cinnamomi -munasienipatogeenilta. Sen koko elinkierto, mukaan lukien sekä mykorritsa- että itiöemävaihe, voidaan toistaa laboratoriokulttuurissa, ja se toimii isäntänä Thelephora terrestris virus 1 (TtV1) -mykovirukselle. Molekyylitutkimukset viittaavat siihen, että Pohjois-Amerikan ja Euroopan morfologisesti samankaltaiset populaatiot voivat käsittää kryptisiä lajeja."
+    },
+    "fr": {
+      "description": "Un champignon ectomycorhizien qui forme des rosettes étalées et imbriquées de chapeaux coriaces en éventail sur les sols sableux acides et secs, la litière forestière et le bois de conifères en décomposition. Répandu en Europe, en Asie, en Amérique du Nord, en Afrique du Nord et du Sud, en Australie et en Nouvelle-Zélande, il est particulièrement abondant dans les plantations de pins et d'épicéas, les landes et les pépinières forestières.",
+      "cap": "Les chapeaux individuels, en éventail, semi-circulaires, réniformes ou en entonnoir peu profond, mesurent 2–6 cm de largeur (parfois jusqu'à 10 cm) et 2–4 cm de hauteur, et fusionnent couramment latéralement ou s'empilent en étages imbriqués pour former des rosettes étalées de 6–15 cm de diamètre. La surface supérieure sèche est grossièrement strigueuse-fibrilleuse à veloutée, sillonnée radialement et faiblement zonée concentriquement de brun cannelle, brun rougeâtre ou brun chocolat foncé, noircissant presque avec l'âge. Les marges fraîches sont tranchantes, finement laciniées et nettement frangées de blanchâtre à chamois pâle.",
+      "hymenium": "La surface inférieure fertile est glabre, ridée ou plissée radialement et finement rugueuse sous l'effet de minuscules verrues ou papilles serrées, de couleur brun argile, brun grisâtre ou brun pourpré. Les basides sont claviformes à doliiformes, de 29–45 × 8–11 µm, pourvues de boucles basales et généralement de quatre stérigmates arqués atteignant 8 µm de longueur. Les hyphes de la trame sont cylindriques, larges de 2–4 µm, brunâtres dans la potasse (KOH), à paroi légèrement épaissie et à boucles fréquentes ; le sous-hyménium ne bleuit pas dans le KOH.",
+      "stipe": "Généralement absent, les carpophores étant fixés latéralement ou appliqués directement sur le substrat, bien qu'un pied basal rudimentaire court, brun foncé, épais de 1–2 cm puisse être présent sous les rosettes centrales. Des formes résupinées encroûtantes se rencontrent également, faiblement attachées au bois de conifères pourrissant.",
+      "flesh": "Mince (2–3 mm d'épaisseur), brun grisâtre foncé à brun chocolat et immuable à la coupe. Molle et souple dans la jeunesse, elle devient rapidement tenace, fibreuse et coriace avec l'âge. L'odeur est faible à nettement terreuse, de moisi ou légèrement acidulée, et la saveur est douce à légèrement désagréable et terreuse.",
+      "sporePrint": "Brune à brun pourpré. Les basidiospores mesurent 7–10 × 5–8 µm (ornementation exclue), sont anguleusement ellipsoïdes à irrégulièrement réniformes, brunâtres dans le KOH, dépourvues de pore germinatif et couvertes de verrues ou d'aiguillons irréguliers longs de 0,5–1 µm, renfermant souvent une grosse gouttelette lipidique.",
+      "habitat": "Ectomycorhizien principalement avec les conifères — surtout les pins et les épicéas, et plus rarement le sapin, le mélèze et le douglas — et occasionnellement avec des feuillus tels que le chêne, le bouleau, le hêtre, l'aulne, le peuplier, le saule et l'eucalyptus. Pousse isolément, en troupes ou en grandes colonies sur les sols sableux acides et pauvres en nutriments, la litière d'aiguilles, les pannes dunaires côtières moussues, les landes, les clairières forestières, les pépinières ainsi que sur les souches ou rameaux de conifères en décomposition, enrobant fréquemment les aiguilles tombées, les tiges de graminées et les jeunes plants d'arbres. Des carpophores persistants s'observent toute l'année, mais la poussée fraîche culmine de juillet à novembre ou décembre en Europe, et de l'été à l'automne (jusqu'en hiver sous les climats doux) en Amérique du Nord.",
+      "uses": "Non comestible ; la chair mince, tenace et coriace est sans consistance ni intérêt gustatif, sans aucune valeur culinaire.",
+      "confusion": "Thelephora caryophyllea possède un chapeau nettement stipité, plus régulièrement infundibuliforme et profondément incisé plutôt que des éventails étalés et sessiles. Thelephora palmata forme des rameaux dressés, finement divisés et coralloïdes à pointes blanchâtres et dégage une forte odeur fétide de chou pourri ou d'ail, tandis que Thelephora penicillata produit des rameaux plus pâles, finement frangés, spatulés ou en touffes, surtout dans les forêts humides de conifères. Thelephora americana est d'un brun plus pâle et s'associe aux feuillus plutôt qu'aux conifères, et Thelephora multipartita est plus petite avec des extrémités de rameaux très découpées et aplaties. Cotylidia diaphana et Podoscypha petalodes sont plus minces, plus nettement stipitées et plus pâles, tandis que les espèces du genre Hydnellum portent de véritables aiguillons pendants sous leur chapeau plutôt qu'une surface ridée et finement verruqueuse.",
+      "notes": "Autrefois considéré comme un ravageur forestier parce que ses colonies denses en pépinières de conifères peuvent envelopper et étouffer les jeunes plants, ce champignon est en réalité un symbiote ectomycorhizien bénéfique qui tolère les sols pauvres en nutriments et perturbés par le feu, et aide à protéger les racines des pins contre l'oomycète pathogène Phytophthora cinnamomi. Son cycle biologique complet, incluant les stades mycorhizien et fructifère, peut être reproduit en culture au laboratoire, et il est l'hôte du mycovirus Thelephora terrestris virus 1 (TtV1). Les études moléculaires suggèrent que les populations morphologiquement semblables d'Amérique du Nord et d'Europe pourraient receler des espèces cryptiques."
+    },
+    "he": {
+      "description": "פטרייה אקטומיקוריזית היוצרת שושנות שטוחות וחופפות של כובעים גלדניים דמויי מניפה על קרקעות חוליות חומציות ויבשות, נשר עלים ביער ועץ מחטניים נרקב. הפטרייה נפוצה ברחבי אירופה, אסיה, אמריקה הצפונית, צפון ודרום אפריקה, אוסטרליה וניו זילנד, ושכיחה במיוחד במטעי אורן ואשוחית, בבתות ובמשתלות יער.",
+      "cap": "כובעים בודדים דמויי מניפה, חצי-עגולים, דמויי כליה או דמויי משפך רדוד נמדדים ברוחב 2–6 ס״מ (לעיתים רחוקות עד 10 ס״מ) ובגובה 2–4 ס״מ, ולרוב מתאחים לרוחב או נערמים בשכבות רעופות ליצירת שושנות שטוחות בקוטר 6–15 ס״מ. הצד העליון היבש זיפני-סיבי גס עד קטיפתי, חרוץ רדיאלית ומסומן קלושות באזורים קונצנטריים בגוון חום-קינמון, חום-אדמדם או חום-שוקולד כהה, המכהה לכמעט שחרחר עם הגיל. שוליים טריים חדים, קרועים בעדינות ומצויצים בבירור בלבנבן עד בז׳ חיוור.",
+      "hymenium": "המשטח התחתון הפורה קירח, מקומט או מקופל רדיאלית ומחוספס בעדינות ביבלות או פפילות זעירות וצפופות, בצבע חום-חרסית, חום-אפרפר או חום-ארגמני. הבסידיות דמויות אלה עד חבית, במידות 29–45 × 8–11 מיקרומטר, עם קשרי מלקחיים בבסיסן ובדרך כלל ארבע סטריגמות קשתיות באורך של עד 8 מיקרומטר. קורי הטרמה גליליים, ברוחב 2–4 מיקרומטר, חומים ב־KOH, בעלי דפנות מעובות קלות וקשרי מלקחיים שכיחים; התת-הימניום אינו מכחיל ב־KOH.",
+      "stipe": "הרגל חסרה בדרך כלל, וגופי הפרי מחוברים מהצד או צמודים ישירות למצע, אם כי גזע בסיסי קצר ומנוון בצבע חום כהה ובעובי 1–2 ס״מ עשוי להופיע מתחת לשושנות מרכזיות. צורות קרומיות שרועות מופיעות אף הן כשהן צמודות בקלילות לעץ מחטניים נרקב.",
+      "flesh": "הבשר דק (בעובי 2–3 מ״מ), חום-אפרפר כהה עד חום-שוקולד, ואינו משנה את צבעו בחיתוך. בצעירותו הוא רך וגמיש, אך עד מהרה נעשה קשיח, סיבי וגלדני עם הגיל. הריח קלוש עד אדמתי מורגש, טחוב או חמצמץ קלות, והטעם עדין עד בלתי נעים קלות ואדמתי.",
+      "sporePrint": "הדפס הנבגים חום עד חום-ארגמני. הבסידיוספורות במידות 7–10 × 5–8 מיקרומטר (ללא עיטור), אליפסואידיות מזוותות עד דמויות כליה בלתי סדירות, חומות ב־KOH, חסרות נקב נביטה ומכוסות יבלות או קוצים בלתי סדירים באורך 0.5–1 מיקרומטר, ולעיתים קרובות מכילות טיפת שמן גדולה אחת.",
+      "habitat": "אקטומיקוריזית בעיקר עם עצי מחט — בייחוד מיני אורן ואשוחית, ובשכיחות נמוכה יותר אשוח, ארזית ואשוח דאגלס — ולעיתים רחוקות יותר עם עצים רחבי עלים כגון אלון, שדר, אשור, אלנוס, צפצפה, ערבה ואקליפטוס. גדלה ביחידים, בקבוצות או במושבות גדולות על קרקעות חוליות חומציות דלות בנוטריינטים, נשר מחטים, שקעים מכוסי טחב בדיונות חוף, בתות, קרחות יער, משתלות וגדמים או ענפים נרקבים של מחטניים, ולעיתים קרובות עוטפת מחטים שנשרו, גבעולי עשב ושתילי עצים. גופי פרי עמידים ניתן למצוא כל השנה, אולם שיא הופעתם של גופי פרי טריים חל מיולי עד נובמבר או דצמבר ברחבי אירופה, ומהקיץ לאורך הסתיו (ועד לחורף באקלים מתון) באמריקה הצפונית.",
+      "uses": "לא למאכל; הבשר הדק, הקשיח והגלדני חסר ערך תזונתי או קולינרי ואינו טעים.",
+      "confusion": "למין Thelephora caryophyllea כובע בעל רגל מובהקת, דמוי משפך סדיר יותר ושסוע עמוקות, במקום מניפות שטוחות וחסרות רגל. Thelephora palmata יוצר ענפים זקופים, מסועפים בעדינות ודמויי אלמוג בעלי קצוות לבנבנים, ומדיף ריח חזק ודוחה של כרוב רקוב או שום, ואילו Thelephora penicillata מפתח ענפים בהירים יותר, מצויצים בעדינות, דמויי מרית או ציצתיים, בעיקר ביערות מחטניים לחים. Thelephora americana בהיר יותר בגוונו החום ונקשר לעצים רחבי עלים קשי עץ במקום למחטניים, ו־Thelephora multipartita קטן יותר ובעל קצוות ענפים שטוחים ומבותרים מאוד. Cotylidia diaphana ו־Podoscypha petalodes דקים יותר, בעלי רגל מובהקת יותר ובהירים יותר, ואילו מיני Hydnellum נושאים שיניים תלויות אמיתיות מתחת לכובעיהם במקום משטח מקומט ומגובשש בעדינות.",
+      "notes": "בעבר נחשבה הפטרייה למזיק יערני משום שמושבות צפופות במשתלות מחטניים עלולות לעטוף ולחנוק שתילים צעירים, אולם למעשה מדובר בסימביונט אקטומיקוריזי מועיל העמיד לקרקעות דלות בנוטריינטים ומופרעות שריפה ומסייע בהגנה על שורשי אורן מפני הפתוגן האואומיצטי Phytophthora cinnamomi. ניתן לשחזר את מחזור חייה המלא, כולל שלבי המיקוריזה וגופי הפרי, בתרבית מעבדה, והיא משמשת פונדקאית לנגיף הפטרייתי Thelephora terrestris virus 1 (TtV1). מחקרים מולקולריים מצביעים על כך שאוכלוסיות דומות מבחינה מורפולוגית באמריקה הצפונית ובאירופה עשויות לכלול מינים קריפטיים."
+    },
+    "hi": {
+      "description": "यह एक बाह्यकवकमूलीय (एक्टोमाइकोराइज़ल) कवक है जो शुष्क, अम्लीय रेतीली मिट्टी, वन के पत्ते-कचरे और सड़ती हुई शंकुधारी लकड़ी पर चमड़े जैसी पंखे के आकार की टोपियों के फैले हुए, अतिव्यापी रोज़ेट बनाता है। यूरोप, एशिया, उत्तरी अमेरिका, उत्तरी और दक्षिणी अफ़्रीका, ऑस्ट्रेलिया और न्यूज़ीलैंड में व्यापक रूप से फैला यह कवक विशेष रूप से चीड़ और स्प्रूस के बागानों, झाड़ीदार मैदानों और वन नर्सरियों में प्रचुर मात्रा में पाया जाता है।",
+      "cap": "पंखे के आकार की, अर्धवृत्ताकार, गुर्दे के आकार की या उथले कीप जैसी एकल टोपियाँ 2–6 सेमी चौड़ी (कभी-कभी 10 सेमी तक) और 2–4 सेमी ऊँची होती हैं, जो सामान्यतः किनारों से आपस में जुड़कर या परतों में ऊपर-नीचे सजकर 6–15 सेमी चौड़े फैले हुए रोज़ेट बनाती हैं। शुष्क ऊपरी सतह मोटे रेशेदार-रोएँदार से मखमली, त्रिज्यीय रूप से खाँचेदार और दालचीनी-भूरी, लाल-भूरी या गहरी चॉकलेटी-भूरी रंगत में हल्के संकेंद्री वलयों वाली होती है, जो उम्र बढ़ने पर लगभग काली सी हो जाती है। ताज़ा किनारे तीखे, बारीक कटे-फटे और सफ़ेद से हल्के बफ़ रंग में स्पष्ट रूप से झालरदार होते हैं।",
+      "hymenium": "उर्वर निचली सतह रोमरहित, त्रिज्यीय रूप से झुर्रीदार या मुड़ी हुई और छोटे, घने मस्सों या उभारों के कारण बारीकी से खुरदरी होती है, जिसका रंग मिट्टी-भूरा, धूसर-भूरा या बैंगनी-भूरा होता है। बेसिडिया गदाकार से बैरल के आकार के, 29–45 × 8–11 माइक्रोमीटर माप के होते हैं, जिनमें आधारीय क्लैम्प संधियाँ और सामान्यतः 8 माइक्रोमीटर तक लंबे चार धनुषाकार स्टीरिग्माटा होते हैं। ट्रामा कवकतंतु बेलनाकार, 2–4 माइक्रोमीटर चौड़े, KOH में भूरे, हल्की मोटी भित्तियों और बार-बार मिलने वाली क्लैम्प संधियों वाले होते हैं; सबहाइमीनियम KOH में नीला नहीं पड़ता।",
+      "stipe": "डंठल सामान्यतः अनुपस्थित होता है, और फलनकाय किनारों से जुड़े रहते हैं या सीधे आधार पर चिपके होते हैं, यद्यपि केंद्रीय रोज़ेट के नीचे 1–2 सेमी मोटा एक छोटा, अविकसित गहरा भूरा आधारीय डंठल हो सकता है। सड़ती शंकुधारी लकड़ी से हल्के से चिपके हुए पपड़ी जैसे चपटे रूप भी पाए जाते हैं।",
+      "flesh": "गूदा पतला (2–3 मिमी मोटा), गहरा धूसर-भूरा से चॉकलेटी-भूरा होता है और काटने पर रंग नहीं बदलता। युवावस्था में नरम और लचीला होने पर भी यह उम्र के साथ जल्द ही कठोर, रेशेदार और चमड़े जैसा हो जाता है। गंध हल्की से लेकर स्पष्ट रूप से मिट्टी जैसी, सीलन भरी या हल्की खट्टी होती है, और स्वाद हल्का से हल्के रूप में अप्रिय और मिट्टी जैसा होता है।",
+      "sporePrint": "बीजाणु छाप भूरे से बैंगनी-भूरे रंग की होती है। बेसिडियोबीजाणु 7–10 × 5–8 माइक्रोमीटर (सतही उभारों को छोड़कर), कोणीय दीर्घवृत्ताकार से अनियमित गुर्दे के आकार के, KOH में भूरे, अंकुरण छिद्र रहित और 0.5–1 माइक्रोमीटर लंबे अनियमित मस्सों या काँटों से ढके होते हैं, जिनमें प्रायः एक बड़ी तेल की बूँद होती है।",
+      "habitat": "मुख्यतः शंकुधारी वृक्षों—विशेषकर चीड़ और स्प्रूस, तथा कम बार फर, लार्च और डगलस फर—और कभी-कभी ओक, बर्च, बीच, ऐल्डर, पॉपलर, विलो और यूकेलिप्टस जैसे चौड़ी पत्ती वाले वृक्षों के साथ बाह्यकवकमूलीय सहजीवी है। यह पोषक तत्वों से रहित, अम्लीय रेतीली मिट्टी, सुईदार पत्तों के कचरे, काई वाले तटीय रेत-टीला गड्ढों, झाड़ीदार मैदानों, वन के खुले स्थानों, नर्सरियों और सड़ते शंकुधारी ठूँठों या टहनियों पर अकेले, समूह में या बड़ी कॉलोनियों में उगता है, और प्रायः गिरी हुई सुइयों, घास के तनों और वृक्ष पौधों को लपेट लेता है। टिकाऊ फलनकाय वर्ष भर मिल सकते हैं, किंतु ताज़ा फलन यूरोप भर में जुलाई से नवंबर या दिसंबर तक और उत्तरी अमेरिका में ग्रीष्म से शरद ऋतु तक (सौम्य जलवायु में शीत ऋतु तक विस्तारित) चरम पर होता है।",
+      "uses": "अखाद्य; पतला, कठोर और चमड़े जैसा गूदा सारहीन तथा बेस्वाद होता है, जिसका कोई पाक महत्व नहीं है।",
+      "confusion": "Thelephora caryophyllea में बिना डंठल वाले फैले पंखों के बजाय स्पष्ट डंठल वाली, अधिक नियमित कीप जैसी और गहरी कटी हुई टोपी होती है। Thelephora palmata सफ़ेद सिरों वाली सीधी, बारीक विभाजित मूंगे जैसी शाखाएँ बनाता है और सड़ी पत्तागोभी या लहसुन जैसी तेज़ दुर्गंध छोड़ता है, जबकि Thelephora penicillata मुख्यतः नम शंकुधारी वनों में हल्के रंग की, बारीक झालरदार, स्पैचुला जैसी या गुच्छेदार शाखाएँ उत्पन्न करता है। Thelephora americana हल्का भूरा होता है और शंकुधारियों के बजाय दृढ़काष्ठ वृक्षों से जुड़ता है, और Thelephora multipartita छोटा होता है तथा इसमें अत्यधिक कटे-फटे, चपटे शाखा सिरे होते हैं। Cotylidia diaphana और Podoscypha petalodes अधिक पतले, अधिक स्पष्ट डंठल वाले और हल्के रंग के होते हैं, जबकि Hydnellum प्रजातियों की टोपियों के नीचे झुर्रीदार, बारीक मस्सेदार सतह के बजाय वास्तविक लटकते हुए काँटे होते हैं।",
+      "notes": "कभी वानिकी नाशीजीव माना जाता था क्योंकि शंकुधारी नर्सरियों में इसकी घनी कॉलोनियाँ छोटे पौधों को लपेटकर उनका दम घोंट सकती हैं, लेकिन वास्तव में यह एक लाभकारी बाह्यकवकमूलीय सहजीवी है जो पोषक-हीन और अग्नि-प्रभावित मिट्टी को सहन करता है और चीड़ की जड़ों को ऊमाइसीट रोगजनक Phytophthora cinnamomi से बचाने में मदद करता है। कवकमूल और फलन दोनों चरणों सहित इसका संपूर्ण जीवन चक्र प्रयोगशाला संवर्धन में पुनरुत्पादित किया जा सकता है, और यह माइकोवायरस Thelephora terrestris virus 1 (TtV1) का परपोषी है। आणविक अध्ययन संकेत देते हैं कि उत्तरी अमेरिका और यूरोप में आकारिकी रूप से समान समष्टियों में गुप्त प्रजातियाँ शामिल हो सकती हैं।"
+    },
+    "hr": {
+      "description": "Ektomikorizna gljiva koja na suhim kiselim pjeskovitim tlima, šumskoj stelji i trulećem crnogoričnom drvu tvori raširene, preklapajuće rozete kožastih, lepezastih klobuka. Široko je rasprostranjena diljem Europe, Azije, Sjeverne Amerike, Sjeverne i Južne Afrike, Australije i Novog Zelanda, a osobito je brojna u nasadima bora i smreke, na vrištinama i u šumskim rasadnicima.",
+      "cap": "Pojedinačni lepezasti, polukružni, bubrežasti ili plitko ljevkasti klobuci široki su 2–6 cm (povremeno do 10 cm) i visoki 2–4 cm, a najčešće bočno srastaju ili se slažu u crijepasto poredane slojeve tvoreći raširene rozete promjera 6–15 cm. Suha gornja površina je grubo čekinjasto-vlaknasta do baršunasta, radijalno izbrazdana i slabo koncentrično pojasasta u cimetastosmeđim, crvenkastosmeđim ili tamnočokoladnosmeđim tonovima, a u starosti tamni do gotovo crnkaste boje. Svježi rubovi su oštri, sitno rastrgani i uočljivo resasti, bjelkasti do blijedožutosmeđi.",
+      "hymenium": "Plodna donja površina je gola, radijalno naborana ili složena u nabore te fino hrapava od sitnih, zbijenih bradavica ili papila, obojena ilovastosmeđe, sivkastosmeđe ili purpurnosmeđe. Bazidiji su batinasti do bačvasti, veličine 29–45 × 8–11 µm, s bazalnim kopčama i obično četiri svinute sterigme duge do 8 µm. Hife trame su cilindrične, široke 2–4 µm, smećkaste u KOH, s blago zadebljanim stijenkama i čestim kopčama; subhimenij ne poplavi u KOH.",
+      "stipe": "Stručak obično nedostaje pa su plodna tijela pričvršćena bočno ili prirasla izravno uz podlogu, iako ispod središnjih rozeta može biti prisutan kratak, zakržljao tamnosmeđi bazalni stručak debeo 1–2 cm. Javljaju se i resupinatni korasti oblici koji su labavo pričvršćeni uz trulo crnogorično drvo.",
+      "flesh": "Meso je tanko (debljine 2–3 mm), tamnosivkastosmeđe do čokoladnosmeđe i ne mijenja boju na prerezu. U mladosti je mekano i savitljivo, no s vremenom ubrzo postaje žilavo, vlaknasto i kožasto. Miris je slab do zamjetno zemljast, pljesniv ili blago kiselkast, a okus blag do blago neugodan i zemljast.",
+      "sporePrint": "Smeđ do purpurnosmeđ. Bazidiospore su veličine 7–10 × 5–8 µm (bez ornamentacije), uglato elipsoidne do nepravilno bubrežaste, smećkaste u KOH, bez klijne pore i prekrivene nepravilnim bradavicama ili bodljicama dugim 0,5–1 µm, a često sadrže jednu veliku uljnu kapljicu.",
+      "habitat": "Ektomikorizna vrsta prvenstveno s četinjačima — osobito s borovima i smrekama, a rjeđe s jelom, arišem i duglazijom — te povremeno s listačama kao što su hrast, breza, bukva, joha, topola, vrba i eukaliptus. Raste pojedinačno, skupno ili u velikim kolonijama na hranjivima siromašnim, kiselim pjeskovitim tlima, igličastoj stelji, mahovinastim udolinama obalnih dina, vrištinama, šumskim čistinama, u rasadnicima i na trulećim panjevima ili grančicama četinjača, pri čemu često obavija otpale iglice, vlati trave i sadnice drveća. Postojana plodna tijela mogu se naći tijekom cijele godine, no svježe plodonošenje u Europi doseže vrhunac od srpnja do studenoga ili prosinca, a u Sjevernoj Americi od ljeta kroz jesen (u blagim klimama i do zime).",
+      "uses": "Nejestiva; tanko, žilavo i kožasto meso je neznatno i neukusno, bez ikakve kulinarske vrijednosti.",
+      "confusion": "Thelephora caryophyllea ima jasno izražen stručak te pravilnije ljevkast i duboko urezan klobuk umjesto sjedećih raširenih lepeza. Thelephora palmata oblikuje uspravne, sitno razdijeljene koraljaste grane s bjelkastim vrhovima i širi snažan, neugodan miris po trulom kupusu ili češnjaku, dok Thelephora penicillata stvara bljeđe, fino resaste lopatičaste ili čuperkaste grane uglavnom u vlažnim crnogoričnim šumama. Thelephora americana je bljeđe smeđa i veže se uz listače umjesto uz četinjače, a Thelephora multipartita je manja s jako rascjepkanim, spljoštenim vrhovima grana. Cotylidia diaphana i Podoscypha petalodes su tanje, izraženijeg stručka i svjetlije, dok vrste roda Hydnellum s donje strane klobuka nose prave viseće bodlje umjesto naborane, sitno bradavičaste površine.",
+      "notes": "Nekada smatrana šumarskim štetnikom jer guste kolonije u crnogoričnim rasadnicima mogu obaviti i zagušiti mlade sadnice, ova je gljiva zapravo koristan ektomikorizni simbiont koji podnosi hranjivima siromašna i požarom zahvaćena tla te pomaže zaštititi korijenje bora od oomicetnog patogena Phytophthora cinnamomi. Njezin cjelokupan životni ciklus, uključujući i mikoriznu i plodonosnu fazu, može se reproducirati u laboratorijskoj kulturi, a domaćin je i mikovirusu Thelephora terrestris virus 1 (TtV1). Molekularna istraživanja upućuju na to da morfološki slične populacije u Sjevernoj Americi i Europi možda obuhvaćaju kriptične vrste."
+    },
+    "hu": {
+      "description": "Ektomikorrhizás gomba, amely száraz, savanyú homoktalajon, erdei avaron és korhadó fenyőfán szétterülő, egymást átfedő rozettákba rendeződő, bőrszerű, legyező alakú kalapokat képez. Európában, Ázsiában, Észak-Amerikában, Észak- és Dél-Afrikában, Ausztráliában és Új-Zélandon egyaránt széles körben elterjedt; különösen gyakori fenyvesekben, lucfenyvesekben, fenyéreken és erdészeti csemetekertekben.",
+      "cap": "Az egyes legyező, félkör, vese vagy sekély tölcsér alakú kalapok 2–6 cm szélesek (ritkán akár 10 cm-esek) és 2–4 cm magasak, gyakran oldalukkal összenőve vagy cserépszerűen egymás fölé rétegződve 6–15 cm átmérőjű, szétterülő rozettákat alkotnak. Száraz felső felülete durván szálas-sörtéstől bársonyosig terjedő, sugarasan barázdált és elmosódottan körkörösen zónázott; színe fahéjbarna, vörösbarna vagy sötét csokoládébarna, idősen majdnem feketésre sötétedik. A friss kalapszél éles, finoman szaggatott és feltűnően fehéres vagy halvány okkeres-sárgásbarna szegélyű, rojtos.",
+      "hymenium": "A termőréteget hordozó alsó rész sima felületű, kopasz, sugarasan ráncos vagy redőzött, és apró, sűrűn álló szemölcsöktől vagy papilláktól finoman érdes; színe agyagbarna, szürkésbarna vagy bíborbarna. A bazídiumok bunkós vagy hordó alakúak, 29–45 × 8–11 µm méretűek, alapi csatokkal és rendszerint négy, legfeljebb 8 µm hosszú, ívelt sterigmával. A trámahifák hengeresek, 2–4 µm szélesek, KOH-ban barnásak, enyhén megvastagodott falúak és gyakori csatokkal rendelkeznek; a szubhiménium KOH hatására nem kékül meg.",
+      "stipe": "Tönk általában nincs, a termőtestek oldalukkal nőnek oda vagy közvetlenül az aljzathoz simulnak, bár a középpontos rozetták alatt olykor rövid, csökevényes, 1–2 cm vastag sötétbarna alapi tönk is jelen lehet. Korhadó fenyőfán az aljzathoz lazán tapadó, kérgesen szétterülő (rezupinátus) alakok is előfordulnak.",
+      "flesh": "A hús vékony (2–3 mm vastag), sötét szürkésbarnától csokoládébarnáig terjedő színű, vágásra nem változik. Fiatalon puha és hajlékony, idővel azonban hamar szívóssá, rostossá és bőrszerűvé válik. Szaga gyengétől a kifejezetten földszagúig, dohosig vagy enyhén savanykásig terjed, íze enyhe vagy enyhén kellemetlen és földes.",
+      "sporePrint": "A spórapor barnától bíborbarnáig terjedő színű. A bazídiospórák 7–10 × 5–8 µm-esek (a díszítettség nélkül), szögletesen ellipszoid vagy szabálytalanul vese alakúak, KOH-ban barnásak, csírapórus nélküliek, 0,5–1 µm hosszú szabálytalan szemölcsökkel vagy tüskékkel borítottak, és gyakran egyetlen nagy olajcseppet tartalmaznak.",
+      "habitat": "Elsősorban tűlevelűekkel — különösen fenyőkkel (Pinus) és lucfenyőkkel, ritkábban jegenyefenyővel, vörösfenyővel és duglászfenyővel — képez ektomikorrhizát, de esetenként lombos fákkal, például tölggyel, nyírrel, bükkel, égerrel, nyárral, fűzzel és eukaliptusszal is társul. Magányosan, csoportosan vagy nagy telepekben nő tápanyagszegény, savanyú homoktalajon, tűavarban, tengerparti dűnék mohás mélyedéseiben, fenyéreken, erdei tisztásokon, csemetekertekben, valamint korhadó fenyőtuskókon és gallyakon, gyakran körbenőve a lehullott tűleveleket, fűszálakat és facsemetéket. Tartós termőtestei egész évben megtalálhatók, a friss termőtestképzés azonban Európában júliustól novemberig vagy decemberig, Észak-Amerikában pedig nyártól őszig (enyhe éghajlaton télig nyúlóan) tetőzik.",
+      "uses": "Nem ehető; vékony, szívós, bőrszerű húsa élvezhetetlen, csekély állományú, és nincs kulináris értéke.",
+      "confusion": "A tölcséres szemölcsösgomba (Thelephora caryophyllea) az ülő, szétterülő legyezők helyett jól fejlett tönkkel, szabályosabb tölcsér alakú és mélyen bemetszett kalappal rendelkezik. A bűzös szemölcsösgomba (Thelephora palmata) felálló, finoman osztott, korallszerű, fehéres csúcsú ágakat fejleszt, és erős, kellemetlen, rothadó káposztára vagy fokhagymára emlékeztető szagot áraszt, míg a Thelephora penicillata halványabb, finoman rojtos, lapát vagy pamacs alakú ágakat képez főként nedves fenyvesekben. A Thelephora americana világosabb barna, és tűlevelűek helyett lombos fákhoz kötődik, a Thelephora multipartita pedig kisebb termetű, erősen szabdalt, lapított ágvégekkel. A Cotylidia diaphana és a Podoscypha petalodes vékonyabbak, kifejezettebben tönkösek és halványabbak, míg a Hydnellum nemzetség fajai kalapjuk alatt ráncos, finoman szemölcsös felület helyett valódi csüngő tüskéket viselnek.",
+      "notes": "Korábban erdészeti kártevőnek tartották, mivel sűrű telepei fenyőcsemetekertekben képesek körbenőni és megfojtani a fiatal csemetéket, valójában azonban hasznos ektomikorrhizás szimbionta, amely elviseli a tápanyagszegény és tűz által bolygatott talajokat, és segít megvédeni a fenyőgyökereket a Phytophthora cinnamomi petespórás kórokozótól. Teljes életciklusa – beleértve a mikorrhizás és a termőtestképző szakaszt is – laboratóriumi tenyészetben reprodukálható, emellett a Thelephora terrestris virus 1 (TtV1) mikovírus gazdaszervezete. Molekuláris vizsgálatok arra utalnak, hogy az Észak-Amerikában és Európában morfológiailag hasonló populációk rejtett (kriptikus) fajokat takarhatnak."
+    },
+    "id": {
+      "description": "Jamur ektomikoriza yang membentuk roset menyebar dan bertumpuk dari tudung-tudung kaku menyerupai kulit berbentuk kipas di atas tanah berpasir masam yang kering, serasah hutan, serta kayu konifer yang lapuk. Tersebar luas di seluruh Eropa, Asia, Amerika Utara, Afrika bagian utara dan selatan, Australia, serta Selandia Baru, jamur ini terutama melimpah di perkebunan pinus dan spruce, lahan semak belukar, dan persemaian hutan.",
+      "cap": "Tudung tunggal yang berbentuk kipas, setengah lingkaran, ginjal, atau corong dangkal berukuran lebar 2–6 cm (kadang hingga 10 cm) dan tinggi 2–4 cm, sering menyatu di bagian tepi atau bertumpuk seperti susunan genting membentuk roset menyebar selebar 6–15 cm. Permukaan atas yang kering berserabut kasar hingga menyerupai beludru, beralur secara radial, dan berzona konsentris samar dalam warna cokelat kayu manis, cokelat kemerahan, atau cokelat tua gelap yang menggelap hampir kehitaman seiring usia. Tepi yang segar tajam, robek halus, dan berjumbai mencolok dengan warna keputihan hingga kuning kecokelatan pucat.",
+      "hymenium": "Permukaan bawah yang fertil gundul, berkerut atau berlipat secara radial, dan kasar halus dengan kutil atau papila kecil yang rapat, berwarna cokelat tanah liat, cokelat keabuan, atau cokelat keunguan. Basidium berbentuk gada hingga tong, berukuran 29–45 × 8–11 µm, dengan sambungan apit di pangkalnya dan umumnya empat sterigma melengkung sepanjang hingga 8 µm. Hifa trama berbentuk silindris, lebar 2–4 µm, kecokelatan dalam KOH, berdinding agak menebal dengan sambungan apit yang sering dijumpai; subhimenium tidak berubah menjadi biru dalam KOH.",
+      "stipe": "Tangkai umumnya tidak ada, dengan tubuh buah menempel dari samping atau melekat langsung pada substrat, meskipun tangkai pangkal yang pendek dan belum berkembang sempurna berwarna cokelat tua dengan ketebalan 1–2 cm dapat dijumpai di bawah roset bagian tengah. Bentuk menyerupai kerak yang rebah rata juga ditemukan menempel ringan pada kayu konifer yang membusuk.",
+      "flesh": "Daging tipis (setebal 2–3 mm), cokelat keabuan tua hingga cokelat tua, dan tidak berubah warna saat dipotong. Saat muda lunak dan lentur, tetapi segera menjadi liat, berserat, dan menyerupai kulit seiring bertambahnya usia. Baunya samar hingga terasa seperti tanah, apak, atau sedikit asam, dan rasanya hambar hingga agak tidak enak dan terasa seperti tanah.",
+      "sporePrint": "Jejak spora berwarna cokelat hingga cokelat keunguan. Basidiospora berukuran 7–10 × 5–8 µm (tidak termasuk hiasan permukaan), berbentuk elipsoid bersudut hingga menyerupai ginjal tak beraturan, kecokelatan dalam KOH, tidak memiliki pori kecambah, serta ditutupi kutil atau duri tak beraturan sepanjang 0,5–1 µm, dan sering mengandung satu tetesan minyak besar.",
+      "habitat": "Bersifat ektomikoriza terutama dengan pohon konifer—khususnya pinus dan spruce, serta lebih jarang dengan fir, larch, dan Douglas fir—dan sesekali dengan pohon berdaun lebar seperti ek, birch, beech, alder, poplar, dedalu, dan eukaliptus. Tumbuh tunggal, berkelompok, atau membentuk koloni besar di atas tanah berpasir masam yang miskin hara, serasah jarum pinus, cekungan bukit pasir pantai berlumut, lahan semak belukar, lahan terbuka hutan, persemaian, serta tunggul atau ranting konifer yang lapuk, dan kerap menyelimuti jarum yang gugur, batang rumput, serta bibit pohon. Tubuh buah yang bertahan lama dapat ditemukan sepanjang tahun, tetapi pembentukan tubuh buah segar mencapai puncaknya dari Juli hingga November atau Desember di seluruh Eropa, dan dari musim panas hingga musim gugur (berlanjut ke musim dingin di daerah beriklim sedang) di Amerika Utara.",
+      "uses": "Tidak dapat dimakan; dagingnya yang tipis, liat, dan menyerupai kulit tidak berisi serta tidak enak, tanpa nilai kuliner.",
+      "confusion": "Thelephora caryophyllea memiliki tudung bertangkai jelas, berbentuk corong yang lebih teratur, dan bercelah dalam, alih-alih kipas menyebar tanpa tangkai. Thelephora palmata membentuk cabang tegak bercabang halus menyerupai karang dengan ujung keputihan dan mengeluarkan bau busuk yang kuat seperti kubis membusuk atau bawang putih, sedangkan Thelephora penicillata menghasilkan cabang berwarna lebih pucat, berjumbai halus, berbentuk sudip atau berumpun terutama di hutan konifer lembap. Thelephora americana berwarna cokelat lebih pucat dan berasosiasi dengan pohon berdaun lebar alih-alih konifer, sementara Thelephora multipartita berukuran lebih kecil dengan ujung cabang yang sangat terbelah dan pipih. Cotylidia diaphana dan Podoscypha petalodes lebih tipis, bertangkai lebih jelas, dan berwarna lebih pucat, sedangkan jenis-jenis Hydnellum memiliki duri menggantung sejati di bawah tudungnya, bukan permukaan berkerut dengan kutil halus.",
+      "notes": "Dahulu dianggap sebagai hama kehutanan karena koloninya yang rapat di persemaian konifer dapat menyelimuti dan mencekik bibit muda, jamur ini sesungguhnya merupakan simbion ektomikoriza yang bermanfaat, tahan terhadap tanah miskin hara serta bekas kebakaran, dan membantu melindungi akar pinus dari patogen oomisetes Phytophthora cinnamomi. Seluruh siklus hidupnya, mencakup tahap mikoriza maupun tubuh buah, dapat direproduksi dalam kultur laboratorium, dan spesies ini menjadi inang bagi mikovirus Thelephora terrestris virus 1 (TtV1). Kajian molekuler menunjukkan bahwa populasi dengan morfologi serupa di Amerika Utara dan Eropa kemungkinan mencakup spesies kriptik."
+    },
+    "it": {
+      "description": "Un fungo ectomicorrizico che forma rosette espanse e sovrapposte di cappelli coriacei a ventaglio su suoli sabbiosi acidi e asciutti, lettiera forestale e legno di conifere in decomposizione. Ampiamente diffuso in Europa, Asia, Nord America, Nord e Sud Africa, Australia e Nuova Zelanda, è particolarmente abbondante nelle piantagioni di pini e abeti rossi, nelle brughiere e nei vivai forestali.",
+      "cap": "I singoli cappelli, a forma di ventaglio, semicircolari, reniformi o debolmente imbutiformi, misurano 2–6 cm di larghezza (occasionalmente fino a 10 cm) e 2–4 cm di altezza, fondendosi comunemente lateralmente o disponendosi a mensole embricate per formare rosette espanse di 6–15 cm di diametro. La superficie superiore, asciutta, è grossolanamente strigoso-fibrillosa fino a vellutata, solcata radialmente e debolmente zonata concentricamente in bruno cannella, bruno-rossastro o bruno cioccolato scuro, scurendosi fino a divenire quasi nerastra con l'età. I margini freschi sono acuti, finemente lacerati ed evidentemente sfrangiati dal biancastro al camoscio pallido.",
+      "hymenium": "La superficie inferiore fertile è glabra, radialmente grinzosa o pieghettata e finemente ruvida per minuscole verruche o papille fitte, di colore bruno argilla, bruno-grigiastro o bruno-violaceo. I basidi sono da clavati a forma di botte, 29–45 × 8–11 µm, con giunti a fibbia basali e solitamente quattro sterigmi arcuati lunghi fino a 8 µm. Le ife della trama sono cilindriche, larghe 2–4 µm, brunastre in KOH, con pareti leggermente ispessite e frequenti giunti a fibbia; il subimenio non vira al blu in KOH.",
+      "stipe": "Solitamente assente, con i corpi fruttiferi fissati lateralmente o appressati direttamente al substrato, sebbene sotto le rosette centrali possa essere presente un gambo basale corto e rudimentale, bruno scuro e spesso 1–2 cm. Si incontrano anche forme resupinate crostose leggermente adese al legno di conifere marcescente.",
+      "flesh": "Sottile (spessa 2–3 mm), bruno-grigiastra scura fino a bruno cioccolato e immutabile al taglio. Morbida e flessibile da giovane, diventa presto tenace, fibrosa e coriacea con l'età. L'odore va da debole a nettamente terroso, di muffa o leggermente acidulo, e il sapore è mite fino a lievemente sgradevole e terroso.",
+      "sporePrint": "Da bruna a bruno-violacea. Le basidiospore misurano 7–10 × 5–8 µm (ornamentazione esclusa), sono da angolosamente ellissoidali a irregolarmente reniformi, brunastre in KOH, prive di poro germinativo e ricoperte di verruche o spine irregolari lunghe 0,5–1 µm, contenenti spesso una singola grande goccia oleosa.",
+      "habitat": "Ectomicorrizico principalmente con conifere — soprattutto pini e abeti rossi, e più raramente abete bianco, larice e douglasia — e occasionalmente con latifoglie come quercia, betulla, faggio, ontano, pioppo, salice ed eucalipto. Cresce isolato, gregario o in grandi colonie su suoli sabbiosi acidi poveri di nutrienti, lettiera di aghi, depressioni dunali costiere muschiose, brughiere, radure boschive, vivai e ceppaie o rametti di conifere in decomposizione, inglobando frequentemente aghi caduti, steli d'erba e semenzali di alberi. I corpi fruttiferi persistenti si possono trovare tutto l'anno, ma la fruttificazione fresca raggiunge il picco da luglio a novembre o dicembre in Europa e dall'estate all'autunno (estendendosi all'inverno nei climi miti) in Nord America.",
+      "uses": "Non commestibile; la carne sottile, tenace e coriacea è inconsistente e sgradevole, priva di valore culinario.",
+      "confusion": "Thelephora caryophyllea ha un cappello nettamente stipitato, più regolarmente imbutiforme e profondamente inciso anziché ventagli sessili espansi. Thelephora palmata forma rami eretti, finemente divisi e coralloidi con punte biancastre ed emette un forte odore fetido di cavolo marcio o aglio, mentre Thelephora penicillata produce rami più pallidi, finemente sfrangiati, spatolati o a ciuffi soprattutto nei boschi umidi di conifere. Thelephora americana è di un bruno più pallido e si associa a latifoglie anziché a conifere, mentre Thelephora multipartita è più piccola con estremità dei rami molto suddivise e appiattite. Cotylidia diaphana e Podoscypha petalodes sono più sottili, più chiaramente stipitate e più pallide, mentre le specie del genere Hydnellum portano veri aculei pendenti sotto i cappelli anziché una superficie grinzosa e finemente verrucosa.",
+      "notes": "Un tempo considerato un parassita forestale poiché le colonie dense nei vivai di conifere possono avvolgere e soffocare i giovani semenzali, questo fungo è in realtà un simbionte ectomicorrizico benefico che tollera suoli poveri di nutrienti e disturbati dal fuoco e aiuta a proteggere le radici dei pini dall'oomicete patogeno Phytophthora cinnamomi. Il suo intero ciclo vitale, comprese sia la fase micorrizica sia quella di fruttificazione, può essere riprodotto in coltura di laboratorio, ed è ospite del micovirus Thelephora terrestris virus 1 (TtV1). Studi molecolari suggeriscono che le popolazioni morfologicamente simili del Nord America e dell'Europa possano comprendere specie criptiche."
+    },
+    "ja": {
+      "description": "乾燥した酸性の砂質土壌、森林の落葉・落枝層（リター）、および腐朽した針葉樹材の上に、革質で扇形の傘が重なり合って広がるロゼット状の群落を形成する外生菌根性菌です。ヨーロッパ、アジア、北アメリカ、北アフリカおよび南アフリカ、オーストラリア、ニュージーランドに広く分布し、特にマツやトウヒの人工林、ヒース地、および森林苗畑に多く見られます。",
+      "cap": "個々の傘は扇形、半円形、腎臓形、または浅い漏斗形で、幅2–6 cm（まれに10 cmに達する）、高さ2–4 cmとなり、通常は側面で癒合したり瓦状に重なり合ったりして、差し渡し6–15 cmの広がるロゼット状の塊を作ります。乾いた上面は粗い剛毛質から繊維状ないしビロード状で、放射状の溝があり、桂皮褐色、赤褐色、または暗チョコレート褐色の不明瞭な同心円状の環紋を帯び、老熟するとほぼ黒色近くまで暗色化します。新鮮な縁部は鋭く、細かく裂けており、帯白色から淡黄褐色の目立つ房状の縁毛があります。",
+      "hymenium": "胞子を作る下面は平滑でなく無毛、放射状のしわやひだがあり、ごく小さく密生したいぼ状突起または乳頭状突起によって細かくざらつき、粘土褐色、灰褐色、または紫褐色を呈します。担子器はこん棒形から樽形で29–45 × 8–11 µm、基部にクランプ構造を持ち、通常は長さ8 µmまでの湾曲した4本の小柄（ステリグマ）を備えます。実質菌糸は円筒形で幅2–4 µm、KOH中で褐色を帯び、壁はわずかに肥厚してクランプ構造が頻繁に見られます。子実層下層はKOHで青変しません。",
+      "stipe": "通常は柄を欠き、子実体は側面で付着するか基質に直接密着しますが、中心となるロゼット状塊の下部に太さ1–2 cmの短く痕跡的な暗褐色の基部柄が見られることがあります。また、腐朽した針葉樹材に軽く付着する背着生の殻状の形態も生じます。",
+      "flesh": "肉は薄く（厚さ2–3 mm）、暗灰褐色からチョコレート褐色で、切断しても変色しません。幼時は柔らかくしなやかですが、老熟するとすぐに強靭で繊維質、革質になります。においはかすかから明らかな土臭さ、カビ臭さ、またはわずかな酸味を帯び、味は穏やかからやや不快な土味です。",
+      "sporePrint": "胞子紋は褐色から紫褐色です。担子胞子は7–10 × 5–8 µm（表面装飾を除く）で、角張った楕円形から不規則な腎臓形、KOH中で褐色を帯び、発芽孔を欠き、長さ0.5–1 µmの不規則ないぼ状または刺状の突起に覆われ、しばしば大きな油滴を1個含みます。",
+      "habitat": "主に針葉樹——特にマツ類やトウヒ類、まれにモミ類、カラマツ類、ダグラスファー——と外生菌根を形成し、ときにナラ・カシ類、カバノキ類、ブナ類、ハンノキ類、ポプラ類、ヤナギ類、ユーカリ類などの広葉樹とも共生します。貧栄養で酸性の砂質土壌、針葉リター、苔むした海岸砂丘のくぼ地（デューン・スラック）、ヒース地、林内の空き地、苗畑、および腐朽した針葉樹の切り株や小枝の上に単生、群生、または大きな群落を作って発生し、落ちた針葉、草の茎、樹木の幼苗をしばしば包み込みます。宿存性の子実体は一年中見られますが、新鮮な子実体の発生最盛期は、ヨーロッパ全域では7月から11月または12月、北アメリカでは夏から秋（温暖な気候では冬まで延長）にかけてです。",
+      "uses": "不食です。薄く強靭で革質の肉は食べ応えがなく不味であり、食用価値はありません。",
+      "confusion": "Thelephora caryophylleaは、無柄で広がる扇形ではなく、明瞭な柄があり、より整った漏斗形で深く切れ込んだ傘を持ちます。Thelephora palmataは直立し細かく分岐したサンゴ状の枝と帯白色の先端を形成し、腐ったキャベツやニンニクのような強い悪臭を放ちます。一方、Thelephora penicillataは主に湿った針葉樹林に生え、より淡色で細かく縁毛のあるへら形または房状の枝を生じます。Thelephora americanaはより淡い褐色で針葉樹ではなく広葉樹と共生し、Thelephora multipartitaはより小型で高度に細裂した扁平な枝先を持ちます。Cotylidia diaphanaおよびPodoscypha petalodesはより薄く、柄がより明瞭で淡色です。また、Hydnellum属の種は傘の裏面にしわや細かいいぼのある面ではなく、真の垂れ下がった針状突起（刺）を備えます。",
+      "notes": "かつては針葉樹の苗畑で密生した群落が若い実生を包み込んで窒息させることから林業害菌とみなされていましたが、実際には貧栄養土壌や火災による撹乱を受けた土壌にも耐える有益な外生菌根共生菌であり、卵菌類の病原体であるPhytophthora cinnamomiからマツの根を保護する働きを持ちます。菌根形成段階と子実体形成段階の両方を含む完全な生活環を実験室内の培養で再現することができ、菌類ウイルスであるThelephora terrestris virus 1（TtV1）の宿主にもなります。分子系統学的研究により、北アメリカとヨーロッパで形態的に類似した個体群には隠蔽種が含まれている可能性が示唆されています。"
+    },
+    "ko": {
+      "description": "건조하고 산성인 모래 토양, 숲속 낙엽·낙지층, 그리고 썩어 가는 침엽수 목재 위에 가죽질의 부채 모양 갓이 겹쳐 퍼지는 로제트 모양의 군락을 이루는 외생균근성 버섯입니다. 유럽, 아시아, 북아메리카, 북아프리카 및 남아프리카, 오스트레일리아, 뉴질랜드에 널리 분포하며, 특히 소나무와 가문비나무 조림지, 히스 황무지, 산림 양묘장에서 흔히 자랍니다.",
+      "cap": "개별 갓은 부채꼴, 반원형, 콩팥 모양 또는 얕은 깔때기 모양으로 너비 2–6 cm(간혹 최대 10 cm), 높이 2–4 cm이며, 흔히 옆으로 융합하거나 기왓장 모양으로 겹쳐져 지름 6–15 cm의 퍼지는 로제트 모양을 이룹니다. 건조한 윗면은 거친 강모상 섬유질에서 벨벳 모양까지 나타내며 방사상 홈이 있고 계피색 갈색, 적갈색 또는 짙은 초콜릿 갈색의 희미한 동심원상 고리무늬가 있으며, 나이가 들면 거의 검은색에 가깝게 어두워집니다. 신선한 가장자리는 날카롭고 잘게 찢어져 있으며 희끄무레한 색에서 옅은 담황갈색의 술이 뚜렷하게 나 있습니다.",
+      "hymenium": "포자를 형성하는 아랫면은 털이 없고 방사상으로 주름지거나 접혀 있으며, 빽빽하게 돋은 아주 작은 사마귀 모양 돌기나 유두 돌기로 인해 미세하게 거칠고 황토갈색, 회갈색 또는 자갈색을 띱니다. 담자기는 곤봉형에서 통 모양으로 29–45 × 8–11 µm이며, 기부에 꺾쇠연결이 있고 보통 길이 8 µm까지 자라는 굽은 4개의 작은자루(스테리그마)를 가집니다. 균사층 균사는 원통형으로 폭 2–4 µm이며 KOH 용액에서 갈색을 띠고 세포벽이 약간 두꺼우며 꺾쇠연결이 빈번하지만, 자실하층은 KOH에서 청변하지 않습니다.",
+      "stipe": "대는 보통 없으며 자실체가 측생으로 붙거나 기질에 직접 밀착하지만, 가운데 로제트 아래쪽에 굵기 1–2 cm의 짧고 흔적적인 암갈색 기부가 있을 수 있습니다. 썩어 가는 침엽수 목재에 가볍게 붙어 자라는 배착생 껍질 모양 형태도 나타납니다.",
+      "flesh": "살은 얇고(두께 2–3 mm) 어두운 회갈색에서 초콜릿 갈색이며 잘라도 색이 변하지 않습니다. 어릴 때는 부드럽고 유연하지만 자라면서 곧 질기고 섬유질이며 가죽질로 변합니다. 냄새는 희미하거나 뚜렷하게 흙내, 곰팡내 또는 약간 신 냄새가 나며, 맛은 순하거나 약간 불쾌한 흙맛이 납니다.",
+      "sporePrint": "포자문은 갈색에서 자갈색입니다. 담자포자는 7–10 × 5–8 µm(돌기 제외)이고 각진 타원형에서 불규칙한 콩팥 모양이며, KOH에서 갈색을 띠고 발아공이 없으며 길이 0.5–1 µm의 불규칙한 사마귀 또는 가시 돌기로 덮여 있고 종종 큰 기름방울 하나를 포함합니다.",
+      "habitat": "주로 침엽수(특히 소나무류와 가문비나무류, 드물게 전나무류, 낙엽송류, 미송)와 외생균근을 형성하며, 때때로 참나무류, 자작나무류, 너도밤나무류, 오리나무류, 포플러류, 버드나무류, 유칼립투스류 등의 활엽수와도 공생합니다. 양분이 부족한 산성 모래 토양, 낙엽이 쌓인 침엽수림 바닥, 이끼 낀 해안 사구 습지(사구 저지대), 히스 황무지, 숲속 빈터, 양묘장, 썩어 가는 침엽수 그루터기나 잔가지 위에서 홀로, 무리 지어, 또는 큰 군락을 이루어 자라며 떨어진 솔잎, 풀줄기, 어린 묘목을 자주 휘감습니다. 질긴 자실체는 연중 관찰할 수 있으나, 신선한 자실체의 발생 최성기는 유럽 전역에서는 7월부터 11월 또는 12월까지이고 북아메리카에서는 여름부터 가을(온화한 기후에서는 겨울까지)입니다.",
+      "uses": "식용 부적합합니다. 얇고 질기며 가죽질인 살은 실속이 없고 맛이 떨어져 식용 가치가 없습니다.",
+      "confusion": "Thelephora caryophyllea는 자루 없이 퍼지는 부채 모양이 아니라 뚜렷한 대가 있고 보다 규칙적인 깔때기 모양이며 깊게 갈라진 갓을 가집니다. Thelephora palmata는 곧게 서며 잘게 갈라진 산호 모양 가지에 끝이 희끄무레하고 썩은 양배추나 마늘 같은 강한 악취를 풍기며, Thelephora penicillata는 주로 습한 침엽수림에서 자라며 더 연한 색의 잘게 술이 달린 주걱 모양 또는 다발 모양의 가지를 형성합니다. Thelephora americana는 더 연한 갈색이고 침엽수 대신 활엽수와 공생하며, Thelephora multipartita는 더 작고 몹시 잘게 갈라진 납작한 가지 끝을 가집니다. Cotylidia diaphana와 Podoscypha petalodes는 더 얇고 대가 더 뚜렷하며 색이 연하고, Hydnellum 속 종들은 갓 아래에 주름지고 미세한 사마귀가 돋은 면이 아니라 실제로 아래로 늘어진 침형 돌기를 가집니다.",
+      "notes": "한때 침엽수 양묘장에서 빽빽한 군락이 어린 묘목을 감싸 질식시킬 수 있어 임업 해균으로 여겨지기도 했으나, 실제로는 양분이 부족하거나 산불로 교란된 토양에서도 잘 견디며 난균류 병원균인 Phytophthora cinnamomi로부터 소나무 뿌리를 보호하는 데 도움을 주는 유익한 외생균근 공생균입니다. 균근 형성 단계와 자실체 형성 단계를 모두 포함한 전체 생활사를 실험실 배양으로 재현할 수 있으며, 균류 바이러스인 Thelephora terrestris virus 1(TtV1)의 숙주이기도 합니다. 분자생물학적 연구에 따르면 북아메리카와 유럽의 형태적으로 유사한 개체군에는 은폐종이 포함되어 있을 가능성이 제기됩니다."
+    },
+    "lt": {
+      "description": "Ektomikorizinis grybas, ant sausų rūgščių smėlingų dirvožemių, miško paklotės ir pūvančios spygliuočių medienos suformuojantis plačiai pasklidusias, čerpiškai persidengiančias odiškų vėduokliškų kepurėlių skroteles. Plačiai paplitęs Europoje, Azijoje, Šiaurės Amerikoje, Šiaurės ir Pietų Afrikoje, Australijoje bei Naujojoje Zelandijoje, ypač gausus pušų ir eglių želdiniuose, viržynuose ir miško medelynuose.",
+      "cap": "Pavienės vėduokliškos, pusapskritės, inkstiškos arba negiliai piltuvėliškos kepurėlės būna 2–6 cm pločio (kartais iki 10 cm) ir 2–4 cm aukščio, dažnai suauga šonais arba išsidėsto čerpiškais aukštais, sudarydamos 6–15 cm skersmens skroteles. Sausas viršutinis paviršius yra šiurkščiai plaušuotas iki aksomiško, spinduliškai vagotas ir neryškiai koncentriškai rievėtas, cinamono rudumo, rausvai rudos arba tamsiai šokoladinės rudos spalvos, senstant patamsėja beveik iki juosvos. Švieži pakraščiai yra aštrūs, smulkiai įdrėksti ir ryškiai apaugę balsvais ar blyškiai gelsvai rudais kutais.",
+      "hymenium": "Vaisingoji apatinė pusė yra plika, spinduliškai raukšlėta arba klostėta ir smulkiai šiurkšti dėl mažyčių tankių karpelių ar spenelių, molio rudumo, pilkai rudos ar purpuriškai rudos spalvos. Bazidijos buožiškos ar statinaitės pavidalo, 29–45 × 8–11 µm dydžio, su pamatinėmis sąsagomis ir paprastai keturiomis išlenktomis iki 8 µm ilgio sterigmomis. Tramos hifai cilindriški, 2–4 µm pločio, KOH tirpale rusvi, kiek storėlesnėmis sienelėmis ir dažnomis sąsagomis; subhimenis nuo KOH nemėlynuoja.",
+      "stipe": "Koto paprastai nėra – vaisiakūniai būna prisitvirtinę šonu arba prigludę tiesiogiai prie substrato, nors po centrinėmis skrotelėmis gali būti trumpas, rudimentinis 1–2 cm storio tamsiai rudas pamatinis kotelis. Ant pūvančios spygliuočių medienos taip pat pasitaiko lengvai prisitvirtinusių išsiplėtusių plėvelinių (resupinatinių) formų.",
+      "flesh": "Plona (2–3 mm storio), nuo tamsiai pilkai rudos iki šokoladinės rudos spalvos, perpjauta nesikeičia. Jauna būna minkšta ir lanksti, tačiau senstant greitai tampa kieta, plaušinga ir odiška. Kvapas nuo silpno iki ryškaus žemiško, pelėsių ar lengvai rūgštaus, o skonis – švelnus arba kiek nemalonus ir žemiškas.",
+      "sporePrint": "Nuo rudo iki purpuriškai rudo. Bazidiosporos 7–10 × 5–8 µm dydžio (neskaitant ornamentacijos), kampuotai elipsoidiškos ar netaisyklingai inkstiškos, KOH tirpale rusvos, be daiginės porėlės, apaugusios netaisyklingomis 0,5–1 µm ilgio karpelėmis arba dygliukais, neretai su vienu dideliu riebaliniu lašeliu.",
+      "habitat": "Ektomikorizinis daugiausia su spygliuočiais – ypač pušimis ir eglėmis, rečiau kėniais, maumedžiais ir pocūgėmis – bei kartais su lapuočiais medžiais, tokiais kaip ąžuolas, beržas, bukas, alksnis, tuopa, gluosnis ir eukaliptas. Auga pavieniui, grupėmis arba didelėmis kolonijomis skurdžiuose rūgščiuose smėlio dirvožemiuose, spyglių paklotėje, apsamanojusiose pajūrio kopų daubose, viržynuose, miško aikštelėse, medelynuose ir ant pūvančių spygliuočių kelmų ar šakelių, dažnai apaugdamas nukritusius spyglius, žolių stiebus ir medžių daigus. Ilgalaikių vaisiakūnių galima rasti ištisus metus, tačiau šviežių vaisiakūnių dygimo pikas Europoje tęsiasi nuo liepos iki lapkričio ar gruodžio, o Šiaurės Amerikoje – nuo vasaros per rudenį (švelnaus klimato vietovėse ir iki žiemos).",
+      "uses": "Nevalgomas; plona, kieta ir odiška trama yra menkavertė ir neskani, neturinti jokios kulinarinės vertės.",
+      "confusion": "Thelephora caryophyllea turi aiškų kotą ir taisyklingesnę piltuvėlišką, giliai karpytą kepurėlę, o ne bekočius išsiplėtusius vėduokliškus vaisiakūnius. Thelephora palmata suformuoja stačias, smulkiai šakotas koralines šakeles balsvais galiukais ir skleidžia stiprų nemalonų pūvančių kopūstų ar česnako kvapą, o Thelephora penicillata išaugina blyškesnes, smulkiai kutuotas, menteliškas arba kuokštines šakeles daugiausia drėgnuose spygliuočių miškuose. Thelephora americana yra blyškiau ruda ir susijusi su lapuočiais, o ne spygliuočiais, tuo tarpu Thelephora multipartita yra smulkesnė, su smarkiai suskaidytomis suplotomis šakelių viršūnėmis. Cotylidia diaphana ir Podoscypha petalodes yra plonesnės, su ryškesniu kotu ir blyškesnės, o Hydnellum genties rūšys po kepurėlėmis turi tikrus kabančius dygliukus, o ne raukšlėtą, smulkiai karpotą paviršių.",
+      "notes": "Anksčiau šis grybas buvo laikomas miškininkystės kenkėju, nes tankios kolonijos spygliuočių medelynuose gali apgaubti ir uždusinti jaunus daigus, tačiau iš tikrųjų tai naudingas ektomikorizinis simbiontas, pakenčiantis skurdžius ir gaisrų paveiktus dirvožemius bei padedantis apsaugoti pušų šaknis nuo oomiceto patogeno Phytophthora cinnamomi. Visą jo gyvenimo ciklą, įskaitant tiek mikorizinę, tiek vaisiakūnių stadijas, galima atkurti laboratorinėje kultūroje; jis taip pat yra mikoviruso Thelephora terrestris virus 1 (TtV1) šeimininkas. Molekuliniai tyrimai rodo, kad morfologiškai panašios populiacijos Šiaurės Amerikoje ir Europoje gali apimti kriptines rūšis."
+    },
+    "lv": {
+      "description": "Ektomikorizas sēne, kas uz sausām, skābām smilts augsnēm, meža nobirām un trūdošas skujkoku koksnes veido izplestas, dakstiņveidīgi pārsedzošas ādainu, vēdekļveida cepurīšu rozetes. Plaši izplatīta Eiropā, Āzijā, Ziemeļamerikā, Ziemeļāfrikā un Dienvidāfrikā, Austrālijā un Jaunzēlandē; īpaši bagātīgi sastopama priežu un egļu stādījumos, virsājos un meža kokaudzētavās.",
+      "cap": "Atsevišķas vēdekļveida, pusapaļas, nierveida vai sekli piltuvveida cepurītes ir 2–6 cm platas (reizēm līdz 10 cm) un 2–4 cm augstas, bieži sāniski saaugot vai sakārtojoties dakstiņveidīgos stāvos izplestās rozetēs ar 6–15 cm diametru. Sausā virspuse ir rupji saraini šķiedraina līdz samtaina, radiāli rievota un vāji koncentriski joslota kanēļbrūnā, sarkanbrūnā vai tumši šokolādes brūnā krāsā, vecumā kļūstot gandrīz melngana. Svaigas cepurītes malas ir asas, smalki ieplīsušas un izteikti bārkstainas bālganā līdz gaiši dzeltenbrūnā tonī.",
+      "hymenium": "Auglīgā apakšējā gludā virsma ir kaila, radiāli krunkaina vai krokota un smalki nelīdzena ar sīkām, blīvām kārpiņām vai papilām, māla brūnā, pelēcīgi brūnā vai purpurbrūnā krāsā. Bazīdijas ir vālesveida līdz mucveida, 29–45 × 8–11 µm lielas, ar pamatnes skavām un parasti četrām izliektām sterigmām līdz 8 µm garumā. Tramas hifas ir cilindriskas, 2–4 µm platas, KOH šķīdumā brūnganas, ar nedaudz sabiezinātām sieniņām un biežām skavām; subhimēnijs KOH šķīdumā nekrāsojas zils.",
+      "stipe": "Kātiņš parasti trūkst, un augļķermeņi pie substrāta piestiprinās ar sānu daļu vai cieši pieguļ tam, lai gan zem centrālajām rozetēm var būt īss, rudimentārs, tumši brūns pamatnes kātiņš 1–2 cm resnumā. Sastopamas arī pieplakušas, garozveida formas, kas viegli piestiprinātas pie trūdošas skujkoku koksnes.",
+      "flesh": "Mīkstums ir plāns (2–3 mm biezs), tumši pelēcīgi brūns līdz šokolādes brūns, griezumā krāsu nemaina. Jaunībā tas ir mīksts un lokans, taču ar vecumu drīz vien kļūst sīksts, šķiedrains un ādains. Smarža ir vāja līdz manāmi zemes, pelējuma vai viegli skābena, bet garša — maiga līdz viegli nepatīkama ar zemes piegaršu.",
+      "sporePrint": "Brūns līdz purpurbrūns. Bazīdijsporas ir 7–10 × 5–8 µm lielas (neieskaitot virsmas ornamentu), stūraini elipsoidālas līdz neregulāri nierveida, KOH šķīdumā brūnganas, bez dīgšanas atveres un klātas ar neregulārām kārpiņām vai dzelonīšiem 0,5–1 µm garumā, bieži vien ar vienu lielu eļļas pilienu.",
+      "habitat": "Ektomikorizas veidotājs galvenokārt ar skujkokiem — īpaši priedēm un eglēm, retāk balteglēm, lapeglēm un duglāzijām —, kā arī reizēm ar lapkokiem, piemēram, ozoliem, bērziem, dižskābaržiem, alkšņiem, papelēm, vītoliem un eikaliptiem. Aug pa vienam, grupās vai lielās kolonijās uz barības vielām nabadzīgām, skābām smilts augsnēm, skuju nobirām, sūnainās piejūras starpkāpu ieplakās, virsājos, meža izcirtumos, kokaudzētavās un uz trūdošiem skujkoku celmiem vai zariņiem, nereti aptinot nokritušas skujas, stiebrus un koku stādus. Izturīgi augļķermeņi ir atrodami visu gadu, bet svaigu augļķermeņu veidošanās maksimums Eiropā ir no jūlija līdz novembrim vai decembrim, savukārt Ziemeļamerikā — no vasaras līdz rudenim (maigos klimata apstākļos ievelkoties līdz ziemai).",
+      "uses": "Neēdama; plānais, sīkstais, ādainais mīkstums ir maznozīmīgs un negaršīgs, bez kulināras vērtības.",
+      "confusion": "Sugai Thelephora caryophyllea ir izteikts kātiņš un regulārāka piltuvveida, dziļi šķelta cepurīte, nevis sēdoši izplesti vēdekļi. Sugai Thelephora palmata veidojas stāvi, smalki zaroti koraļļveida zariņi ar bālganiem galiņiem, un tā izdala spēcīgu, nepatīkamu pūstošu kāpostu vai ķiploku smaku, savukārt Thelephora penicillata galvenokārt mitros skujkoku mežos veido bālākus, smalki bārkstainus lāpstiņveida vai pušķainus zarus. Thelephora americana ir gaišāk brūna un saistīta ar lapkokiem, nevis skujkokiem, bet Thelephora multipartita ir mazāka un ar stipri sašķeltiem, saplacinātiem zaru galiem. Cotylidia diaphana un Podoscypha petalodes ir plānākas, ar izteiktāku kātiņu un gaišākas, savukārt Hydnellum ģints sugām cepurītes apakšpusē ir īsti nokareni dzelonīši, nevis krunkaina, smalki kārpaina virsma.",
+      "notes": "Agrāk uzskatīta par mežsaimniecības kaitēkli, jo blīvas kolonijas skujkoku kokaudzētavās spēj apņemt un noslāpēt jaunus stādus, taču patiesībā šī sēne ir derīgs ektomikorizas simbionts, kas panes barības vielām nabadzīgas un ugunsgrēku skartas augsnes un palīdz aizsargāt priežu saknes pret oomicēšu patogēnu Phytophthora cinnamomi. Tās pilnu dzīves ciklu, ieskaitot gan mikorizas, gan augļķermeņu veidošanās stadiju, var reproducēt laboratorijas kultūrā, un tā ir mikovīrusa Thelephora terrestris virus 1 (TtV1) saimnieks. Molekulārie pētījumi liecina, ka morfoloģiski līdzīgās populācijas Ziemeļamerikā un Eiropā var ietvert kriptiskas sugas."
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende schimmel die uitgespreide, dakpansgewijs over elkaar liggende rozetten van leerachtige, waaiervormige hoeden vormt op droge, zure zandgronden, bosstrooisel en rottend naaldhout. Hij is wijdverspreid in Europa, Azië, Noord-Amerika, Noord- en Zuid-Afrika, Australië en Nieuw-Zeeland, en is vooral talrijk in dennen- en sparrenaanplanten, heidevelden en bosbouwkwekerijen.",
+      "cap": "Afzonderlijke waaiervormige, halfronde, niervormige of ondiep trechtervormige hoedjes zijn 2–6 cm breed (incidenteel tot 10 cm) en 2–4 cm hoog en vergroeien vaak zijdelings of stapelen zich in dakpansgewijze lagen tot uitgespreide rozetten van 6–15 cm doorsnee. De droge bovenzijde is grof borstelig-vezelig tot viltig, radiaal gegroefd en zwak concentrisch gezoneerd in kaneelbruin, roodbruin of donker chocoladebruin, bij het ouder worden bijna zwartachtig verkleurend. Verse randen zijn scherp, fijn ingesneden en opvallend gewimperd-gefranjed in witachtig tot bleek zeemkleurig.",
+      "hymenium": "De vruchtbare onderzijde is kaal, radiaal gerimpeld of geplooid en fijn ruw door minuscule, dicht opeenstaande wratjes of papillen, leembruin, grijsbruin of paarsbruin van kleur. De basidiën zijn knotsvormig tot tonvormig, 29–45 × 8–11 µm, met basale gespen en doorgaans vier gebogen sterigmen tot 8 µm lang. Tramahyfen zijn cilindrisch, 2–4 µm breed, bruinachtig in KOH, met iets verdikte wanden en veelvuldige gespen; het subhymenium kleurt niet blauw in KOH.",
+      "stipe": "Gewoonlijk afwezig, waarbij de vruchtlichamen zijdelings aangehecht zijn of direct tegen het substraat gedrukt liggen, al kan onder centrale rozetten een korte, rudimentaire donkerbruine basale steel van 1–2 cm dik aanwezig zijn. Ook korstvormige, resupinate vormen komen voor, losjes gehecht aan rottend naaldhout.",
+      "flesh": "Dun (2–3 mm dik), donker grijsbruin tot chocoladebruin en onveranderlijk bij doorsnijden. Jong zacht en buigzaam, wordt het met de leeftijd al snel taai, vezelig en leerachtig. De geur is zwak tot duidelijk aards, muf of licht zurig, en de smaak is mild tot licht onaangenaam en aards.",
+      "sporePrint": "Bruin tot paarsbruin. De basidiosporen meten 7–10 × 5–8 µm (exclusief ornamentatie), zijn hoekig ellipsoïde tot onregelmatig niervormig, bruinachtig in KOH, zonder kiempore en bezet met onregelmatige wratten of stekels van 0,5–1 µm lang, vaak met één grote oliedruppel.",
+      "habitat": "Ectomycorrhizavormend voornamelijk met naaldbomen — vooral dennen en sparren, en minder vaak zilverspar, lariks en douglasspar — en incidenteel met loofbomen zoals eik, berk, beuk, els, populier, wilg en eucalyptus. Groeit alleenstaand, gezellig of in grote kolonies op voedselarme, zure zandgronden, naaldenstrooisel, mosrijke kustduinvalleien, heidevelden, open plekken in bossen, boomkwekerijen en rottende naaldhoutstronken of -twijgen, waarbij vaak gevallen naalden, grasstengels en boomzaailingen worden overgroeid. Overjarige vruchtlichamen zijn het hele jaar door te vinden, maar verse vruchtvorming piekt in Europa van juli tot november of december en in Noord-Amerika van de zomer tot de herfst (in milde klimaten doorlopend tot in de winter).",
+      "uses": "Niet eetbaar; het dunne, taaie, leerachtige vlees is onaanzienlijk en onsmaakelijk, zonder enige culinaire waarde.",
+      "confusion": "Thelephora caryophyllea heeft een duidelijk gesteelde, regelmatiger trechtervormige en diep ingesneden hoed in plaats van zittende, uitgespreide waaiers. Thelephora palmata vormt opgerichte, fijn vertakte, koraalachtige takken met witachtige toppen en verspreidt een sterke, vieze geur van rottende kool of knoflook, terwijl Thelephora penicillata blekere, fijn gefranjede, spatelvormige of bossige takken vormt, vooral in vochtige naaldbossen. Thelephora americana is bleker bruin en groeit eerder bij loofbomen dan bij naaldbomen, en Thelephora multipartita is kleiner met sterk ingesneden, afgeplatte takuiteinden. Cotylidia diaphana en Podoscypha petalodes zijn dunner, duidelijker gesteeld en bleker, terwijl soorten uit het geslacht Hydnellum echte hangende stekels onder hun hoeden dragen in plaats van een gerimpeld, fijn wrattig oppervlak.",
+      "notes": "Ooit beschouwd als een bosbouwplaag omdat dichte kolonies in kwekerijen van naaldbomen jonge zaailingen kunnen omgroeien en verstikken, is de zwam in werkelijkheid een nuttige ectomycorrhizasymbiont die voedselarme en door brand verstoorde bodems verdraagt en dennenwortels helpt beschermen tegen de oömyceet-pathogeen Phytophthora cinnamomi. De volledige levenscyclus, inclusief zowel de mycorrhiza- als de vruchtvormingsfase, kan in laboratoriumcultuur worden gereproduceerd, en hij is gastheer voor het mycovirus Thelephora terrestris virus 1 (TtV1). Moleculaire studies wijzen erop dat morfologisch vergelijkbare populaties in Noord-Amerika en Europa cryptische soorten kunnen omvatten."
+    },
+    "no": {
+      "description": "En ektomykorrhizadannende sopp som danner utbredte, overlappende rosetter av læraktige, vifteformede hatter på tørr, sur sandjord, skogsstrø og råtnende bartreved. Den er vidt utbredt i Europa, Asia, Nord-Amerika, Nord- og Sør-Afrika, Australia og New Zealand, og er særlig vanlig i furu- og granplantasjer, på lyngheier og i skogplanteskoler.",
+      "cap": "De enkelte vifte-, halvsirkel-, nyre- eller grunt traktformede hattene måler 2–6 cm i bredden (av og til opptil 10 cm) og 2–4 cm i høyden, og vokser ofte sammen sideveis eller i taklagte etasjer til utbredte rosetter på 6–15 cm i tverrsnitt. Den tørre oversiden er grovt stivhåret-trevlete til fløyelsaktig, radiært furet og svakt konsentrisk sonet i kanelbrunt, rødbrunt eller mørkt sjokoladebrunt, og mørkner til nesten svartaktig med alderen. Friske kanter er skarpe, fint oppfliset og tydelig frynsete i hvitaktig til blekt gulbrunt.",
+      "hymenium": "Den fertile undersiden er glatt, radiært rynket eller foldet og fint ru av bitte små, tettstilte vorter eller papiller, farget leirbrun, gråbrun eller purpurbrun. Basidiene er kølle- til tønneformede, 29–45 × 8–11 µm, med basale bøyler og vanligvis fire buede sterigmer opptil 8 µm lange. Tramahyfene er sylindriske, 2–4 µm brede, brunlige i KOH, med svakt fortykkede vegger og hyppige bøyler; subhymeniet blir ikke blått i KOH.",
+      "stipe": "Vanligvis fraværende, ettersom fruktlegemene er festet sidestilt eller trykket direkte mot underlaget, selv om en kort, rudimentær mørkebrun basalstilk på 1–2 cm i tykkelse kan finnes under midtstilte rosetter. Resupinate skorpeformede varianter forekommer også lett festet til råtnende bartreved.",
+      "flesh": "Tynt (2–3 mm tykt), mørkt gråbrunt til sjokoladebrunt, og uforanderlig ved gjennomskjæring. Mykt og bøyelig som ungt, men blir snart seigt, trevlete og læraktig med alderen. Lukten er svak til tydelig jordaktig, muggen eller lett syrlig, og smaken er mild til svakt ubehagelig og jordaktig.",
+      "sporePrint": "Brunt til purpurbrunt. Basidiesporene er 7–10 × 5–8 µm (utenom ornamentering), kantet ellipsoide til uregelmessig nyreformede, brunlige i KOH, uten spirepore og dekket av uregelmessige vorter eller pigger som er 0,5–1 µm lange, ofte med én stor oljedråpe.",
+      "habitat": "Ektomykorrhizadannende hovedsakelig med bartrær – særlig furu og gran, sjeldnere edelgran, lerk og douglasgran – og av og til med løvtrær som eik, bjørk, bøk, or, poppel, selje og eukalyptus. Vokser enkeltvis, selskapelig eller i store kolonier på næringsfattig, sur sandjord, nålestrø, mosegrodde kystdynesenkninger, lyngheier, skoglysninger, planteskoler og råtnende bartrestubber eller kvister, der den ofte omslutter falne barnåler, gresstrå og små treplanter. Vedvarende fruktlegemer kan finnes året rundt, men dannelsen av friske fruktlegemer har en topp fra juli til november eller desember i Europa og fra sommer til høst (og inn i vinteren i milde strøk) i Nord-Amerika.",
+      "uses": "Ikke matsopp; det tynne, seige og læraktige kjøttet er uten fylde og usmakelig, uten kulinarisk verdi.",
+      "confusion": "Thelephora caryophyllea har en tydelig stilk og en mer regelmessig traktformet og dypt innskåret hatt fremfor sittende, utbredte vifter. Thelephora palmata danner opprette, fint delte, korallaktige grener med hvitaktige spisser og avgir en sterk, vond lukt av råtten kål eller hvitløk, mens Thelephora penicillata danner blekere, fint frynsete, spatelformede eller duskete grener, hovedsakelig i fuktige barskoger. Thelephora americana er blekere brun og er knyttet til løvtrær fremfor bartrær, og Thelephora multipartita er mindre med sterkt oppdelte, flate grenspisser. Cotylidia diaphana og Podoscypha petalodes er tynnere, har tydeligere stilk og er blekere, mens Hydnellum-arter har ekte hengende pigger under hattene i stedet for en rynket, fint vortet overflate.",
+      "notes": "Soppen ble tidligere regnet som en skadegjører i skogbruket fordi tette kolonier i bartreplanteskoler kan omslutte og kvele unge frøplanter, men den er i virkeligheten en nyttig ektomykorrhizasymbiont som tåler næringsfattig og brannpåvirket jord og bidrar til å beskytte fururøtter mot oomyceten Phytophthora cinnamomi. Hele livssyklusen, inkludert både mykorrhiza- og fruktlegemestadiet, kan gjenskapes i laboratoriekultur, og den er vert for mykoviruset Thelephora terrestris virus 1 (TtV1). Molekylære studier tyder på at morfologisk like populasjoner i Nord-Amerika og Europa kan omfatte kryptiske arter."
+    },
+    "pl": {
+      "description": "Grzyb ektomikoryzowy tworzący rozpostarte, zachodzące na siebie rozety skórzastych, wachlarzowatych kapeluszy na suchych, kwaśnych glebach piaszczystych, ściółce leśnej i rozkładającym się drewnie drzew iglastych. Szeroko rozpowszechniony w Europie, Azji, Ameryce Północnej, Afryce Północnej i Południowej, Australii oraz Nowej Zelandii, jest szczególnie pospolity w uprawach sosnowych i świerkowych, na wrzosowiskach oraz w szkółkach leśnych.",
+      "cap": "Pojedyncze wachlarzowate, półkoliste, nerkowate lub płytko lejkowate kapelusze mają 2–6 cm szerokości (wyjątkowo do 10 cm) i 2–4 cm wysokości, zwykle zrastając się bokami lub układając dachówkowato w rozpostarte rozety o średnicy 6–15 cm. Sucha górna powierzchnia jest grubo szczeciniasto-włóknista do aksamitnej, promieniście bruzdowana i niewyraźnie koncentrycznie strefowana w odcieniach cynamonowobrązowym, czerwonobrązowym lub ciemno czekoladowobrązowym, z wiekiem ciemniejąc prawie do czerni. Świeże brzegi są ostre, drobno postrzępione i wyraźnie białawo do blado płowo orzęsione.",
+      "hymenium": "Płodna dolna strona tworzy gładką powierzchnię — jest naga, promieniście pomarszczona lub pofałdowana i delikatnie szorstka od drobnych, gęstych brodawek lub brodaweczek o barwie gliniastobrązowej, szarobrązowej lub purpurowobrązowej. Podstawki są maczugowate do beczułkowatych, 29–45 × 8–11 µm, ze sprzążkami u podstawy i zwykle czterema łukowatymi sterygmami o długości do 8 µm. Strzępki tramy są walcowate, szerokości 2–4 µm, brązowawe w KOH, o lekko pogrubionych ścianach i z licznymi sprzążkami; subhymenium nie barwi się niebiesko w KOH.",
+      "stipe": "Trzon zazwyczaj nie występuje, a owocniki przyrastają bokiem lub przylegają bezpośrednio do podłoża, choć pod środkowymi rozetami może pojawiać się krótki, szczątkowy, ciemnobrązowy trzon podstawowy o grubości 1–2 cm. Na gnijącym drewnie drzew iglastych spotyka się także formy rozpostarte, skorupiaste, luźno przytwierdzone do substratu.",
+      "flesh": "Miąższ jest cienki (grubości 2–3 mm), ciemnoszarobrązowy do czekoladowobrązowego i niezmienny po przekrojeniu. Za młodu miękki i giętki, z wiekiem szybko staje się twardy, włóknisty i skórzasty. Zapach jest słaby do wyraźnie ziemistego, stęchłego lub lekko kwaśnawego, a smak łagodny do lekko nieprzyjemnego i ziemistego.",
+      "sporePrint": "Wysyp zarodników brązowy do purpurowobrązowego. Zarodniki podstawkowe mają wymiary 7–10 × 5–8 µm (bez ornamentacji), są kanciasto elipsoidalne do nieregularnie nerkowatych, brązowawe w KOH, bez pory rostkowej, pokryte nieregularnymi brodawkami lub kolcami długości 0,5–1 µm, często z jedną dużą kroplą tłuszczu.",
+      "habitat": "Ektomikoryzowy głównie z drzewami iglastymi — zwłaszcza z sosnami i świerkami, rzadziej z jodłą, modrzewiem i daglezją — a sporadycznie także z drzewami liściastymi, takimi jak dąb, brzoza, buk, olcha, topola, wierzba i eukaliptus. Rośnie pojedynczo, gromadnie lub w dużych skupiskach na ubogich w składniki pokarmowe, kwaśnych glebach piaszczystych, ściółce iglastej, omszałych obniżeniach międzywydmowych na wybrzeżach, wrzosowiskach, polanach leśnych, w szkółkach oraz na rozkładających się pniakach i gałązkach iglastych, często obrastając opadłe igły, źdźbła traw i siewki drzew. Trwałe owocniki można spotykać przez cały rok, jednak szczyt świeżego owocnikowania w Europie przypada od lipca do listopada lub grudnia, a w Ameryce Północnej od lata przez jesień (w łagodnym klimacie aż do zimy).",
+      "uses": "Niejadalny; cienki, twardy i skórzasty miąższ jest mało treściwy, niesmaczny i pozbawiony wartości kulinarnej.",
+      "confusion": "Chropiatka lejkowata (Thelephora caryophyllea) ma wyraźnie trzonowy, bardziej regularnie lejkowaty i głęboko powcinany kapelusz zamiast siedzących, rozpostartych wachlarzy. Chropiatka cuchnąca (Thelephora palmata) wytwarza wzniesione, drobno podzielone, koralowate gałązki o białawych końcach i wydziela silną, odrażającą woń gnijącej kapusty lub czosnku, natomiast chropiatka pędzelkowata (Thelephora penicillata) tworzy bledsze, drobno postrzępione, łopatkowate lub kępkowe odgałęzienia głównie w wilgotnych lasach iglastych. Thelephora americana jest jaśniej brązowa i wiąże się z drzewami liściastymi zamiast iglastych, a Thelephora multipartita jest mniejsza i ma silnie powcinane, spłaszczone końce gałązek. Cotylidia diaphana i Podoscypha petalodes są cieńsze, wyraźniej trzonowe i bledsze, podczas gdy gatunki z rodzaju Hydnellum mają pod kapeluszami prawdziwe zwisające kolce zamiast pomarszczonej, drobno brodawkowatej powierzchni.",
+      "notes": "Niegdyś uchodził za szkodnika leśnego, ponieważ gęste kolonie w szkółkach iglastych potrafią obrastać i dusić młode siewki, w rzeczywistości jest jednak pożytecznym symbiontem ektomikoryzowym, znoszącym gleby ubogie w składniki odżywcze i naruszone przez pożary oraz pomagającym chronić korzenie sosen przed chorobotwórczym lęgniowcem Phytophthora cinnamomi. Cały jego cykl życiowy, obejmujący zarówno stadium mikoryzowe, jak i owocnikowanie, można odtworzyć w kulturze laboratoryjnej; jest też gospodarzem mykowirusa Thelephora terrestris virus 1 (TtV1). Badania molekularne wskazują, że morfologicznie podobne populacje w Ameryce Północnej i Europie mogą obejmować gatunki kryptyczne."
+    },
+    "pt": {
+      "description": "Um fungo ectomicorrízico que forma rosetas alastradas e sobrepostas de chapéus coriáceos em forma de leque sobre solos arenosos ácidos e secos, manta morta florestal e madeira de coníferas em decomposição. Amplamente distribuído pela Europa, Ásia, América do Norte, Norte e Sul de África, Austrália e Nova Zelândia, é especialmente abundante em plantações de pinheiros e espruces, charnecas e viveiros florestais.",
+      "cap": "Os chapéus individuais, em forma de leque, semicirculares, reniformes ou ligeiramente em funil, medem 2–6 cm de largura (ocasionalmente até 10 cm) e 2–4 cm de altura, fundindo-se frequentemente pelos lados ou sobrepondo-se em camadas imbricadas para formar rosetas alastradas com 6–15 cm de diâmetro. A superfície superior, seca, é grosseiramente estrigoso-fibrilosa a aveludada, sulcada radialmente e fracamente zonada de forma concêntrica em castanho-canela, castanho-avermelhado ou castanho-chocolate escuro, escurecendo até quase enegrecida com a idade. As margens frescas são agudas, finamente fendidas e conspicuamente franjadas de esbranquiçado a creme-amarelado pálido.",
+      "hymenium": "A face inferior fértil é glabra, radialmente enrugada ou pregueada e finamente áspera devido a minúsculas verrugas ou papilas densas, de cor castanho-argila, castanho-acinzentada ou castanho-purpúrea. Os basídios são claviformes a em forma de barril, com 29–45 × 8–11 µm, com fíbulas basais e habitualmente quatro esterigmas arqueados até 8 µm de comprimento. As hifas da trama são cilíndricas, com 2–4 µm de largura, acastanhadas em KOH, de paredes ligeiramente espessadas e com fíbulas frequentes; o sub-himénio não fica azul em KOH.",
+      "stipe": "Habitualmente ausente, ficando os corpos frutíferos fixados lateralmente ou aplicados diretamente ao substrato, embora possa existir um estipe basal curto e rudimentar, castanho-escuro e com 1–2 cm de espessura, sob rosetas centrais. Ocorrem também formas ressupinadas semelhantes a crostas, ligadas de modo frouxo a madeira de coníferas em decomposição.",
+      "flesh": "Delgada (2–3 mm de espessura), castanho-acinzentada escura a castanho-chocolate e imutável ao corte. Mole e flexível quando jovem, torna-se rapidamente tenaz, fibrosa e coriácea com a idade. O odor é ténue a marcadamente terroso, a mofo ou ligeiramente ácido, e o sabor é suave a ligeiramente desagradável e terroso.",
+      "sporePrint": "Castanha a castanho-purpúrea. Os basidiósporos medem 7–10 × 5–8 µm (excluindo a ornamentação), são angularmente elipsoides a irregularmente reniformes, acastanhados em KOH, desprovidos de poro germinativo e cobertos por verrugas ou espinhos irregulares com 0,5–1 µm de comprimento, contendo frequentemente uma única gota lipídica grande.",
+      "habitat": "Ectomicorrízico sobretudo com coníferas — especialmente pinheiros e espruces, e menos frequentemente abeto, lariço e pseudotsuga — e ocasionalmente com folhosas como carvalho, bétula, faia, amieiro, choupo, salgueiro e eucalipto. Cresce isolado, gregário ou em grandes colónias em solos arenosos ácidos pobres em nutrientes, manta morta de agulhas, depressões dunares costeiras musgosas, charnecas, clareiras florestais, viveiros e cepos ou raminhos de coníferas em decomposição, envolvendo frequentemente agulhas caídas, caules de gramíneas e plântulas de árvores. Podem encontrar-se corpos frutíferos persistentes durante todo o ano, mas a frutificação fresca atinge o pico de julho a novembro ou dezembro na Europa e do verão ao outono (prolongando-se pelo inverno em climas amenos) na América do Norte.",
+      "uses": "Não comestível; a carne delgada, tenaz e coriácea é inconsistente e desagradável ao paladar, sem qualquer valor culinário.",
+      "confusion": "Thelephora caryophyllea possui um chapéu nitidamente estipitado, mais regularmente em forma de funil e profundamente fendido em vez de leques sésseis alastrados. Thelephora palmata forma ramos eretos, finamente divididos e coraloides com pontas esbranquiçadas e liberta um odor forte e fétido a couve podre ou alho, enquanto Thelephora penicillata produz ramos mais pálidos, finamente franjados, espatulados ou em tufos sobretudo em florestas húmidas de coníferas. Thelephora americana é castanha mais pálida e associa-se a folhosas em vez de coníferas, e Thelephora multipartita é menor, com pontas de ramos muito recortadas e achatadas. Cotylidia diaphana e Podoscypha petalodes são mais finas, mais distintamente estipitadas e mais pálidas, ao passo que as espécies de Hydnellum apresentam verdadeiros espinhos pendentes sob os chapéus em vez de uma superfície enrugada e finamente verrugosa.",
+      "notes": "Outrora considerado uma praga florestal porque colónias densas em viveiros de coníferas podem envolver e sufocar plântulas jovens, o fungo é na verdade um simbionte ectomicorrízico benéfico que tolera solos pobres em nutrientes e perturbados pelo fogo e ajuda a proteger as raízes dos pinheiros contra o oomiceta patogénico Phytophthora cinnamomi. Todo o seu ciclo de vida, incluindo as fases micorrízica e de frutificação, pode ser reproduzido em cultura de laboratório, e é hospedeiro do micovírus Thelephora terrestris virus 1 (TtV1). Estudos moleculares sugerem que populações morfologicamente semelhantes na América do Norte e na Europa podem incluir espécies crípticas."
+    },
+    "ro": {
+      "description": "O ciupercă ectomicorizică care formează rozete întinse și suprapuse de pălării pieloase, în formă de evantai, pe soluri nisipoase acide și uscate, litieră de pădure și lemn de conifere în descompunere. Larg răspândită în Europa, Asia, America de Nord, Africa de Nord și de Sud, Australia și Noua Zeelandă, este deosebit de abundentă în plantațiile de pin și molid, în lande și în pepinierele silvice.",
+      "cap": "Pălăriile individuale, în formă de evantai, semicirculare, reniforme sau ușor în formă de pâlnie, măsoară 2–6 cm lățime (ocazional până la 10 cm) și 2–4 cm înălțime, contopindu-se frecvent lateral sau suprapunându-se în etaje imbricate pentru a forma rozete întinse de 6–15 cm diametru. Suprafața superioară uscată este aspru strigos-fibriloasă până la catifelată, brăzdată radial și slab zonată concentric în brun-scorțișoară, brun-roșcat sau brun-ciocolatiu închis, închizându-se la culoare până aproape de negricios la bătrânețe. Marginile proaspete sunt ascuțite, fin sfâșiate și vizibil franjurate în albicios până la galben-crem pal.",
+      "hymenium": "Suprafața inferioară fertilă este golașă, ridată sau plisată radial și fin aspră din cauza unor veruci sau papile minuscule și dese, colorată în brun-argilos, brun-cenușiu sau brun-purpuriu. Bazidiile sunt claviforme până la în formă de butoiaș, de 29–45 × 8–11 µm, cu fibule bazale și de obicei patru sterigme arcuate lungi de până la 8 µm. Hifele tramei sunt cilindrice, late de 2–4 µm, brunii în KOH, cu pereți ușor îngroșați și fibule frecvente; subhimeniul nu se albăstrește în KOH.",
+      "stipe": "De obicei absent, corpurile fructifere fiind prinse lateral sau alipite direct de substrat, deși sub rozetele centrale poate fi prezent un picior bazal scurt, rudimentar, brun închis, gros de 1–2 cm. Apar și forme resupinate asemănătoare unor cruste, slab prinse de lemnul de conifere în putrefacție.",
+      "flesh": "Subțire (2–3 mm grosime), brun-cenușie închis până la brun-ciocolatie și neschimbătoare la tăiere. Moale și flexibilă la tinerețe, devine curând tenace, fibroasă și pieloasă cu vârsta. Mirosul este slab până la pronunțat pământos, de mucegai sau ușor acrișor, iar gustul este blând până la ușor neplăcut și pământos.",
+      "sporePrint": "Brună până la brun-purpurie. Bazidiosporii măsoară 7–10 × 5–8 µm (excluzând ornamentația), sunt unghiular elipsoidali până la neregulat reniformi, brunii în KOH, lipsiți de por germinativ și acoperiți cu veruci sau spini neregulați lungi de 0,5–1 µm, conținând adesea o singură picătură mare de ulei.",
+      "habitat": "Ectomicorizică în principal cu conifere — îndeosebi pini și molizi, și mai rar brad, larice și duglas — și ocazional cu foioase precum stejar, mesteacăn, fag, arin, plop, salcie și eucalipt. Crește solitar, gregar sau în colonii mari pe soluri nisipoase acide sărace în nutrienți, litieră de ace, depresiuni dunare costiere acoperite cu mușchi, lande, luminișuri de pădure, pepiniere și buturugi sau rămurele de conifere în descompunere, înglobând adesea ace căzute, tulpini de ierburi și puieți de arbori. Corpuri fructifere persistente se pot găsi tot anul, însă fructificarea proaspătă atinge apogeul din iulie până în noiembrie sau decembrie în Europa și din vară până în toamnă (prelungindu-se în iarnă în climatele blânde) în America de Nord.",
+      "uses": "Necomestibilă; carnea subțire, tenace și pieloasă este lipsită de consistență și neplăcută la gust, fără nicio valoare culinară.",
+      "confusion": "Thelephora caryophyllea are o pălărie evident stipitată, mai regulat în formă de pâlnie și adânc incizată, în locul evantaielor sesile întinse. Thelephora palmata formează ramuri erecte, fin divizate și coraloide, cu vârfuri albicioase, și emană un miros puternic, fetid, de varză putredă sau usturoi, în timp ce Thelephora penicillata produce ramuri mai palide, fin franjurate, spatulate sau în smocuri, mai ales în pădurile umede de conifere. Thelephora americana este brună mai palid și se asociază cu foioasele, nu cu coniferele, iar Thelephora multipartita este mai mică, cu vârfurile ramurilor puternic divizate și turtite. Cotylidia diaphana și Podoscypha petalodes sunt mai subțiri, mai clar stipitate și mai palide, în timp ce speciile de Hydnellum poartă adevărați aculi atârnanți sub pălării în locul unei suprafețe ridate și fin verucoase.",
+      "notes": "Considerată odinioară un dăunător silvic deoarece coloniile dense din pepinierele de conifere pot înveli și sufoca puieții tineri, ciuperca este în fapt un simbiont ectomicorizic benefic care tolerează solurile sărace în nutrienți și afectate de incendii și ajută la protejarea rădăcinilor de pin împotriva oomicetei patogene Phytophthora cinnamomi. Întregul său ciclu de viață, incluzând atât stadiul micorizic, cât și pe cel de fructificare, poate fi reprodus în cultură de laborator, și este gazdă a micovirusului Thelephora terrestris virus 1 (TtV1). Studiile moleculare sugerează că populațiile asemănătoare morfologic din America de Nord și Europa ar putea cuprinde specii criptice."
+    },
+    "ru": {
+      "description": "Эктомикоризный гриб, образующий распростёртые, черепитчато налегающие розетки из кожистых вееровидных шляпок на сухих кислых песчаных почвах, лесной подстилке и разлагающейся древесине хвойных пород. Широко распространён в Европе, Азии, Северной Америке, Северной и Южной Африке, Австралии и Новой Зеландии, особенно обилен в сосновых и еловых посадках, на вересковых пустошах и в лесных питомниках.",
+      "cap": "Отдельные вееровидные, полукруглые, почковидные или неглубоко воронковидные шляпки шириной 2–6 см (изредка до 10 см) и высотой 2–4 см обычно срастаются боками или располагаются черепитчатыми ярусами, образуя распростёртые розетки диаметром 6–15 см. Сухая верхняя поверхность грубо щетинисто-волокнистая до бархатистой, радиально-бороздчатая и слабо концентрически-зональная, корично-бурая, красновато-бурая или тёмно-шоколадно-бурая, с возрастом темнеющая почти до черноватой. Свежий край острый, мелкорассечённый и заметно бахромчатый, беловатый до бледно-охряного.",
+      "hymenium": "Плодоносная нижняя поверхность голая, радиально-морщинистая или складчатая и мелкошероховатая от крошечных густых бородавочек или сосочков, окрашена в глинисто-бурый, серовато-бурый или пурпурно-бурый цвет. Базидии булавовидные до бочонковидных, размером 29–45 × 8–11 мкм, с базальными пряжками и обычно четырьмя дуговидно изогнутыми стеригмами длиной до 8 мкм. Гифы трамы цилиндрические, шириной 2–4 мкм, коричневатые в KOH, со слегка утолщёнными стенками и частыми пряжками; субгимений в KOH не синеет.",
+      "stipe": "Ножка обычно отсутствует, а плодовые тела прикрепляются к субстрату боком или прижаты непосредственно к нему, хотя под центральными розетками может присутствовать короткий зачаточный тёмно-бурый базальный вырост толщиной 1–2 см. Встречаются также распростёртые (ресупинатные) корковидные формы, слабо прикреплённые к гниющей древесине хвойных.",
+      "flesh": "Мякоть тонкая (толщиной 2–3 мм), тёмно-серовато-бурая до шоколадно-бурой, на срезе цвет не меняется. В молодости мягкая и гибкая, с возрастом быстро становится жёсткой, волокнистой и кожистой. Запах от слабого до заметного землистого, затхлого или слегка кисловатого; вкус мягкий или слабо неприятный, землистый.",
+      "sporePrint": "Коричневый до пурпурно-коричневого. Базидиоспоры 7–10 × 5–8 мкм (без учёта орнаментации), угловато-эллипсоидные до неправильно почковидных, коричневатые в KOH, без поры прорастания, покрытые неправильными бородавками или шипиками длиной 0,5–1 мкм и часто содержащие одну крупную масляную каплю.",
+      "habitat": "Эктомикоризный гриб преимущественно с хвойными породами — особенно с соснами и елями, реже с пихтой, лиственницей и псевдотсугой, — а иногда и с лиственными деревьями, такими как дуб, берёза, бук, ольха, тополь, ива и эвкалипт. Растёт одиночно, группами или большими колониями на бедных питательными веществами кислых песчаных почвах, хвойном опаде, мшистых понижениях приморских дюн, вересковых пустошах, лесных вырубках, в питомниках и на гниющих хвойных пнях или веточках, часто оплетая опавшую хвою, стебли трав и сеянцы деревьев. Стойкие плодовые тела можно обнаружить круглый год, но пик свежего плодоношения в Европе приходится на период с июля по ноябрь или декабрь, а в Северной Америке — с лета до осени (в мягком климате затягиваясь до зимы).",
+      "uses": "Несъедобный; тонкая, жёсткая, кожистая мякоть скудна и несъедобна на вкус, не представляя никакой кулинарной ценности.",
+      "confusion": "Thelephora caryophyllea отличается выраженной ножкой и более правильной воронковидной, глубоко рассечённой шляпкой вместо сидячих распростёртых вееров. Thelephora palmata образует прямостоячие тонко разветвлённые коралловидные веточки с беловатыми кончиками и издаёт резкий неприятный запах гниющей капусты или чеснока, тогда как Thelephora penicillata формирует более бледные, тонкобахромчатые лопатовидные или пучковидные разветвления преимущественно во влажных хвойных лесах. Thelephora americana окрашена в более светлый коричневый цвет и связана с лиственными породами вместо хвойных, а Thelephora multipartita мельче, с сильно рассечёнными уплощёнными кончиками ветвей. Cotylidia diaphana и Podoscypha petalodes более тонкие, имеют более отчётливую ножку и более светлую окраску, а у видов рода Hydnellum под шляпкой находятся настоящие свисающие шипики вместо морщинистой, мелкобородавчатой поверхности.",
+      "notes": "Некогда считавшийся лесным вредителем из-за того, что плотные колонии в хвойных питомниках способны оплетать и заглушать молодые сеянцы, этот гриб в действительности является полезным эктомикоризным симбионтом, выдерживающим бедные питательными веществами и пройденные пожарами почвы и помогающим защищать корни сосны от оомицетного патогена Phytophthora cinnamomi. Полный жизненный цикл вида, включая как микоризную, так и плодоносную стадии, может быть воспроизведён в лабораторной культуре; кроме того, он служит хозяином миковируса Thelephora terrestris virus 1 (TtV1). Молекулярные исследования показывают, что морфологически сходные популяции в Северной Америке и Европе могут объединять криптические виды."
+    },
+    "sk": {
+      "description": "Ektomykorízna huba, ktorá na suchých kyslých piesočnatých pôdach, lesnej hrabanke a tlejúcom dreve ihličnanov vytvára rozložité, prekrývajúce sa ružice kožovitých vejárovitých klobúkov. Je široko rozšírená v Európe, Ázii, Severnej Amerike, severnej a južnej Afrike, Austrálii aj na Novom Zélande, pričom mimoriadne hojná je najmä v borovicových a smrekových porastoch, na vresoviskách a v lesných škôlkach.",
+      "cap": "Jednotlivé vejárovité, polkruhovité, obličkovité alebo plytko lievikovité klobúky sú široké 2–6 cm (ojedinele až 10 cm) a vysoké 2–4 cm, pričom bokmi často zrastajú alebo sa škridlicovito vrstvia nad sebou do rozložitých ružíc s priemerom 6–15 cm. Suchý vrchný povrch je hrubo štetinato-vláknitý až plstnatý, lúčovito ryhovaný a nezreteľne sústredne pásikovaný v škoricovohnedých, červenohnedých až tmavo čokoládovohnedých odtieňoch, v starobe tmavne takmer dočierna. Čerstvé okraje sú ostré, jemne potrhané a nápadne belavo až bledo okrovo rozstrapkané.",
+      "hymenium": "Plodná spodná strana má hladký povrch, je holá, lúčovito zvráskavená alebo poprehýbaná a jemne zdrsnená drobnými hustými bradavkami či papilami hlinenohnedej, sivohnedej alebo purpurovohnedej farby. Bazídiá sú kyjakovité až súdkovité, 29–45 × 8–11 µm, s bazálnymi prackami a zvyčajne štyrmi oblúkovito zahnutými sterigmami dlhými do 8 µm. Hýfy tramy sú valcovité, široké 2–4 µm, v KOH hnedasté, s mierne zhrubnutými stenami a hojnými prackami; subhyménium sa v KOH nesfarbuje namodro.",
+      "stipe": "Hlúbik zvyčajne chýba a plodnice sú k podkladu prirastené bokom alebo k nemu priamo pritisnuté, hoci pod stredovými ružicami môže byť vyvinutý krátky, zakrpatený tmavohnedý bazálny hlúbik hrubý 1–2 cm. Na tlejúcom dreve ihličnanov sa vyskytujú aj rozliate kôrovité formy voľne prichytené k substrátu.",
+      "flesh": "Dužina je tenká (hrubá 2–3 mm), tmavosivohnedá až čokoládovohnedá a na reze nemenná. Za mladi je mäkká a ohybná, vekom však rýchlo tvrdne a stáva sa húževnatou, vláknitou a kožovitou. Vôňa je nevýrazná až zreteľne zemitá, zatuchnutá alebo mierne kyslastá, chuť je mierna až mierne nepríjemná a zemitá.",
+      "sporePrint": "Výtrusný prach je hnedý až purpurovohnedý. Bazídiospóry majú rozmery 7–10 × 5–8 µm (bez ornamentiky), sú hranato elipsoidné až nepravidelne obličkovité, v KOH hnedasté, bez klíčneho póru a pokryté nepravidelnými bradavkami alebo ostňami dlhými 0,5–1 µm, pričom často obsahujú jednu veľkú tukovú kvapku.",
+      "habitat": "Ektomykorízny druh viazaný predovšetkým na ihličnany — najmä borovice a smreky, menej často jedle, smrekovce a duglasky — a príležitostne aj na listnaté dreviny ako dub, breza, buk, jelša, topoľ, vŕba a eukalyptus. Rastie jednotlivo, v skupinách alebo vo veľkých kolóniách na živinami chudobných, kyslých piesočnatých pôdach, v ihličnatom opade, v machom zarastených medzidunových zníženinách na pobreží, na vresoviskách, lesných čistinkách, v lesných škôlkach a na tlejúcich pňoch či vetvičkách ihličnanov, pričom často obrastá opadané ihličie, steblá tráv a sadenice stromčekov. Trvácne plodnice možno nájsť po celý rok, no čerstvé plodenie vrcholí v Európe od júla do novembra až decembra a v Severnej Amerike od leta cez jeseň (v miernom podnebí až do zimy).",
+      "uses": "Nejedlá; tenká, húževnatá a kožovitá dužina je nevýdatná, nechutná a bez kuchynského využitia.",
+      "confusion": "Thelephora caryophyllea má zreteľne hlúbikový, pravidelnejšie lievikovitý a hlboko rozštiepený klobúk namiesto prisadnutých rozložitých vejárov. Plesňovka smradľavá (Thelephora palmata) vytvára vzpriamené, jemne rozkonárené koralovité konáriky s belavými koncami a šíri silný nepríjemný zápach po hnijúcej kapuste alebo cesnaku, kým Thelephora penicillata tvorí bledšie, jemne strapcovito rozstrapkané lopatkovité alebo trsnaté výrastky najmä vo vlhkých ihličnatých lesoch. Thelephora americana je bledohnedá a viaže sa na listnaté dreviny namiesto ihličnanov a Thelephora multipartita je drobnejšia s výrazne rozčlenenými, sploštenými koncami konárikov. Cotylidia diaphana a Podoscypha petalodes sú tenšie, zreteľnejšie hlúbikové a bledšie, zatiaľ čo druhy rodu Hydnellum nesú na spodnej strane klobúkov pravé visiace ostne namiesto zvráskaveného, jemne bradavičnatého povrchu.",
+      "notes": "Hoci ju v minulosti považovali za lesníckeho škodcu, pretože jej husté kolónie v ihličnatých škôlkach dokážu obaliť a zadusiť mladé semenáčiky, v skutočnosti ide o prospešného ektomykorízneho symbionta, ktorý znáša chudobné aj požiarom narušené pôdy a pomáha chrániť korene borovíc pred patogénnou riasovkou Phytophthora cinnamomi. Jej celý životný cyklus vrátane mykorízneho štádia aj tvorby plodníc možno navodiť v laboratórnej kultúre a je hostiteľom mykovírusu Thelephora terrestris virus 1 (TtV1). Molekulárne štúdie naznačujú, že morfologicky podobné populácie v Severnej Amerike a Európe môžu zahŕňať kryptické druhy."
+    },
+    "sl": {
+      "description": "Ektomikorizna goba, ki na suhih kislih peščenih tleh, gozdnem opadu in trohnečem lesu iglavcev tvori razprostrte, prekrivajoče se rozete usnjatih pahljačastih klobukov. Široko je razširjena po Evropi, Aziji, Severni Ameriki, Severni in Južni Afriki, Avstraliji ter Novi Zelandiji, še posebej pogosta pa je v borovih in smrekovih nasadih, na resavah in v gozdnih drevesnicah.",
+      "cap": "Posamezni pahljačasti, polkrožni, ledvičasti ali plitvo lijakasti klobuki merijo 2–6 cm v širino (izjemoma do 10 cm) in 2–4 cm v višino ter se običajno stransko zraščajo ali strehasto nalagajo v razprostrte rozete s premerom 6–15 cm. Suha zgornja površina je grobo ščetinasto vlaknasta do žametna, radialno brazdasta in rahlo koncentrično pasasta v cimetno rjavi, rdeče rjavi ali temno čokoladno rjavi barvi, s starostjo pa potemni skoraj do črne. Sveži robovi so ostri, drobno natrgani in opazno belkasto do bledo okrasto resasti.",
+      "hymenium": "Plodna spodnja stran je gladka, gola, radialno nagubana ali zgubana ter drobno hrapava zaradi drobnih, gostih bradavic ali papil glineno rjave, sivo rjave ali škrlatno rjave barve. Bazidiji so kijasti do sodčkasti, veliki 29–45 × 8–11 µm, z bazalnimi zaponkami in običajno štirimi ukrivljenimi sterigmami, dolgimi do 8 µm. Hife trame so valjaste, široke 2–4 µm, v KOH rjavkaste, z rahlo odebeljenimi stenami in pogostimi zaponkami; subhimenij v KOH ne pomodri.",
+      "stipe": "Bet običajno manjka, saj so trosnjaki priraščeni stransko ali pritisnjeni neposredno ob podlago, čeprav je pod osrednjimi rozetami včasih prisoten kratek, zakrnel temno rjav bazalni bet, debel 1–2 cm. Na trohnečem lesu iglavcev se pojavljajo tudi razlite skorjaste oblike, ki se rahlo držijo podlage.",
+      "flesh": "Meso je tanko (debelo 2–3 mm), temno sivo rjavo do čokoladno rjavo in se na prerezu ne spreminja. V mladosti je mehko in upogljivo, s starostjo pa kmalu postane žilavo, vlaknasto in usnjato. Vonj je šibak do izrazito zemeljski, zatohel ali rahlo kiselkast, okus pa blag do rahlo neprijeten in zemeljski.",
+      "sporePrint": "Trosni prah je rjav do škrlatno rjav. Bazidiospore merijo 7–10 × 5–8 µm (brez ornamentike), so oglato elipsoidne do nepravilno ledvičaste, v KOH rjavkaste, brez kalitvene pore in pokrite z nepravilnimi bradavicami ali bodicami, dolgimi 0,5–1 µm, pogosto z eno veliko oljno kapljico.",
+      "habitat": "Ektomikorizna vrsta, povezana predvsem z iglavci — zlasti z bori in smrekami, redkeje z jelko, macesnom in duglazijo — ter občasno z listavci, kot so hrast, breza, bukev, jelša, topol, vrba in evkalipt. Raste posamično, v skupinah ali v velikih kolonijah na s hranili revnih, kislih peščenih tleh, igličnem opadu, mahovnatih vlažnih kotanjah med obalnimi sipinami, resavah, gozdnih jasah, v drevesnicah ter na trohnečih štorih in vejicah iglavcev, pri čemer pogosto prerašča odpadle iglice, travne bilke in drevesne sadike. Obstojni trosnjaki so vidni vse leto, sveža rast pa v Evropi doseže vrh od julija do novembra ali decembra, v Severni Ameriki pa od poletja do jeseni (v milejšem podnebju vse do zime).",
+      "uses": "Neužitna; tanko, žilavo in usnjato meso je neizdatno, neokusno ter brez kulinarične vrednosti.",
+      "confusion": "Nageljnasta roža (Thelephora caryophyllea) ima namesto sedečih razprostrtih pahljač izrazito betičast, pravilneje lijakast in globoko narezan klobuk. Grmičasta roža (Thelephora palmata) tvori pokončne, drobno razvejane koralaste vejice z belkastimi vršički in oddaja močan, neprijeten vonj po gnilem zelju ali česnu, medtem ko čopičasta roža (Thelephora penicillata) razvije bledejše, drobno resaste, lopatičaste ali šopaste vejice predvsem v vlažnih iglastih gozdovih. Thelephora americana je svetleje rjava in se namesto z iglavci povezuje z listavci, Thelephora multipartita pa je manjša in ima močno razdeljene, sploščene vršičke vejic. Cotylidia diaphana in Podoscypha petalodes sta tanjši, izraziteje betičasti in bledejši, vrste rodu Hydnellum pa imajo pod klobuki prave viseče iglice namesto nagubane, drobno bradavičaste površine.",
+      "notes": "Nekdaj je veljala za gozdarskega škodljivca, ker lahko goste kolonije v iglastih drevesnicah prerastejo in zadušijo mlade sadike, v resnici pa je koristen ektomikorizni simbiont, ki prenaša s hranili revna in s požari prizadeta tla ter pomaga varovati borove korenine pred oomicetnim patogenom Phytophthora cinnamomi. Njen celoten življenjski krog, vključno z mikorizno in trosno fazo, je mogoče ponoviti v laboratorijski kulturi, poleg tega pa je gostiteljica mikovirusa Thelephora terrestris virus 1 (TtV1). Molekularne raziskave kažejo, da morfološko podobne populacije v Severni Ameriki in Evropi morda zajemajo kriptične vrste."
+    },
+    "sr": {
+      "description": "Ектомикоризна гљива која на сувим киселим песковитим земљиштима, шумској стељи и трулећем четинарском дрвету образује раширене, преклапајуће розете кожастих, лепезастих шешира. Широко је распрострањена широм Европе, Азије, Северне Америке, Северне и Јужне Африке, Аустралије и Новог Зеланда, а нарочито је бројна у засадима бора и смрче, на вресиштима и у шумским расадницима.",
+      "cap": "Појединачни лепезасти, полукружни, бубрежасти или плитко левкасти шешири широки су 2–6 cm (повремено до 10 cm) и високи 2–4 cm, а најчешће бочно срастају или се слажу у црепасто поређане слојеве градећи раширене розете пречника 6–15 cm. Сува горња површина је грубо чекињасто-влакнаста до сомотаста, радијално избраздана и благо концентрично појасаста у циметсмеђој, црвенкастосмеђој или тамночоколадносмеђој боји, а у старости тамни до готово црнкасте. Свеже ивице су оштре, фино расцепкане и уочљиво ресасте, беличасте до бледожутосмеђе.",
+      "hymenium": "Плодна доња површина је гола, радијално наборана или сложена у наборе и фино храпава од ситних, збијених брадавица или папила, обојена глинено-смеђе, сивкастосмеђе или пурпурносмеђе. Базидије су батинасте до бачвасте, величине 29–45 × 8–11 µm, са базалним копчама и обично четири савијене стеригме дуге до 8 µm. Хифе траме су цилиндричне, широке 2–4 µm, смеђкасте у KOH, са благо задебљаним зидовима и честим копчама; субхименијум не поплави у KOH.",
+      "stipe": "Дршка обично недостаје, па су плодна тела причвршћена бочно или приљубљена директно уз подлогу, мада испод средишњих розета може бити присутна кратка, закржљала тамносмеђа базална дршка дебела 1–2 cm. Јављају се и ресупинатни корасти облици који су лабаво причвршћени уз труло четинарско дрво.",
+      "flesh": "Месо је танко (дебљине 2–3 mm), тамносивкастосмеђе до чоколадносмеђе и не мења боју на пресеку. У младости је меко и савитљиво, али с временом убрзо постаје жилаво, влакнасто и кожасто. Мирис је слаб до приметно земљаст, буђав или благо киселкаст, а укус благ до благо непријатан и земљаст.",
+      "sporePrint": "Смеђ до пурпурносмеђ. Базидиоспоре су 7–10 × 5–8 µm (без орнаментације), угласто елипсоидне до неправилно бубрежасте, смеђкасте у KOH, без клијне поре и прекривене неправилним брадавицама или бодљицама дугим 0,5–1 µm, а често садрже једну крупну уљну капљицу.",
+      "habitat": "Ектомикоризна врста првенствено са четинарима — нарочито са боровима и смрчама, а ређе са јелом, аришем и дуглазијом — и повремено са лишћарима као што су храст, бреза, буква, јова, топола, врба и еукалиптус. Расте појединачно, у скупинама или у великим колонијама на хранљивим материјама сиромашним, киселим песковитим земљиштима, игличастој стељи, маховинастим удубљењима приобалних дина, вресиштима, шумским пропланцима, у расадницима и на трулећим четинарским пањевима или гранчицама, често обавијајући опале иглице, влати траве и саднице дрвећа. Постојана плодна тела могу се наћи током целе године, али свеже плодоношење у Европи достиже врхунац од јула до новембра или децембра, а у Северној Америци од лета током јесени (продужавајући се у зиму у благим климама).",
+      "uses": "Нејестива; танко, жилаво и кожасто месо је безначајно и неукусно, без икакве кулинарске вредности.",
+      "confusion": "Thelephora caryophyllea има јасно изражену дршку и правилније левкаст, дубоко урезан шешир уместо седећих раширених лепеза. Thelephora palmata образује усправне, ситно раздељене коралне гране са беличастим врховима и шири снажан, одбојан мирис по трулом купусу или белом луку, док Thelephora penicillata ствара блеђе, фино ресасте лопатичасте или чуперасте гране углавном у влажним четинарским шумама. Thelephora americana је блеђе смеђа и везује се за лишћаре уместо за четинаре, док је Thelephora multipartita ситнија са изразито расцепканим, спљоштеним врховима грана. Cotylidia diaphana и Podoscypha petalodes су тање, са израженијом дршком и блеђе, док врсте рода Hydnellum испод шешира носе праве висеће бодље уместо наборане, ситно брадавичасте површине.",
+      "notes": "Некада сматрана шумарским штеточином јер густе колоније у четинарским расадницима могу да обавију и угуше младе саднице, ова гљива је заправо користан ектомикоризни симбионт који подноси хранљивим материјама сиромашна и пожаром захваћена земљишта и помаже у заштити корења бора од оомицетног патогена Phytophthora cinnamomi. Њен читав животни циклус, укључујући и микоризну и плодоносну фазу, може се репродуковати у лабораторијској култури, а домаћин је и миковирусу Thelephora terrestris virus 1 (TtV1). Молекуларна истраживања указују на то да морфолошки сличне популације у Северној Америци и Европи могу обухватати криптичне врсте."
+    },
+    "sv": {
+      "description": "En ektomykorrhizabildande svamp som bildar utbredda, överlappande rosetter av läderartade, solfjäderformade hattar på torr, sur sandjord, skogsförna och förmultnande barrträdsved. Den är vida spridd i Europa, Asien, Nordamerika, Nord- och Sydafrika, Australien och Nya Zeeland och är särskilt vanlig i tall- och granplanteringar, på hedar och i skogsplantskolor.",
+      "cap": "Enskilda solfjäder-, halvcirkel-, njur- eller grunt trattformade hattar mäter 2–6 cm i bredd (ibland upp till 10 cm) och 2–4 cm i höjd, och växer ofta ihop i sidled eller staplas taktegellikt till utbredda rosetter som blir 6–15 cm tvärsöver. Den torra ovansidan är grovt strävhårigt trådig till sammetslen, radiärt fårad och svagt koncentriskt zonerad i kanelbrunt, rödbrunt eller mörkt chokladbrunt, och mörknar till nästan svartaktig med åldern. Färska kanter är skarpa, fint flikade och tydligt fransade i vitaktigt till blekt gulbrunt.",
+      "hymenium": "Den fertila undersidan är kal, radiärt rynkad eller veckad och fint sträv av pyttesmå, tätt sittande vårtor eller papiller, färgad lerbrun, gråbrun eller purpurbrun. Basidierna är klubb- till tunnformade, 29–45 × 8–11 µm, med basala söljor och vanligen fyra bågböjda sterigmer upp till 8 µm långa. Tramahyferna är cylindriska, 2–4 µm breda, brunaktiga i KOH, med svagt förtjockade väggar och rikliga söljor; subhymeniet blånar inte i KOH.",
+      "stipe": "Saknas vanligen, då fruktkropparna är fästa från sidan eller tryckta direkt mot underlaget, även om en kort, rudimentär mörkbrun basalfot som är 1–2 cm tjock kan förekomma under centrala rosetter. Resupinata skorplika former uppträder också lätt fästa vid ruttnande barrträdsved.",
+      "flesh": "Tunt (2–3 mm tjockt), mörkt gråbrunt till chokladbrunt och oföränderligt vid snitt. Mjukt och böjligt som ungt, men blir snart segt, trådigt och läderartat med åldern. Lukten är svag till påtagligt jordig, unken eller lätt syrlig, och smaken är mild till milt obehaglig och jordig.",
+      "sporePrint": "Brunt till purpurbrunt. Basidiosporerna är 7–10 × 5–8 µm (exklusive ornamentering), kantigt ellipsoida till oregelbundet njurformade, brunaktiga i KOH, utan groddpor och täckta av oregelbundna vårtor eller taggar som är 0,5–1 µm långa, ofta med en enda stor oljedroppe.",
+      "habitat": "Ektomykorrhizabildande främst med barrträd – särskilt tall och gran, mer sällan ädelgran, lärk och douglasgran – och ibland med lövträd som ek, björk, bok, al, poppel, vide och eukalyptus. Växer ensam, sällskapligt eller i stora kolonier på näringsfattig, sur sandjord, barrförna, mossiga kustdynssänkor, hedar, skogsgläntor, plantskolor samt ruttnande barrträdsstubbar eller kvistar, där den ofta växer in fallna barr, grässtrån och trädplantor. Kvarstående fruktkroppar kan påträffas året runt, men nybildningen av fruktkroppar kulminerar från juli till november eller december i Europa och från sommar till höst (och in på vintern i milda klimat) i Nordamerika.",
+      "uses": "Oätlig; det tunna, sega och läderartade köttet är magert och osmakligt och saknar kulinariskt värde.",
+      "confusion": "Thelephora caryophyllea har en tydlig fot och en mer regelbundet trattformad och djupt inskuren hatt snarare än oskaftade, utbredda solfjädrar. Thelephora palmata bildar upprätta, fint delade, korallika grenar med vitaktiga spetsar och avger en stark, vidrig lukt av rutten kål eller vitlök, medan Thelephora penicillata bildar blekare, fint fransade, spadformade eller tofsiga grenar främst i fuktiga barrskogar. Thelephora americana är blekare brun och associerad med lövträd snarare än barrträd, och Thelephora multipartita är mindre med starkt uppdelade, tillplattade grenspetsar. Cotylidia diaphana och Podoscypha petalodes är tunnare, har tydligare fot och är blekare, medan Hydnellum-arter bär verkliga hängande taggar under hattarna i stället för en rynkad, fint vårtig yta.",
+      "notes": "Svampen betraktades tidigare som en skadegörare i skogsbruket eftersom täta kolonier i barrträdsplantskolor kan omsluta och kväva unga plantor, men den är i själva verket en nyttig ektomykorrhizasymbiont som tål näringsfattiga och brandpåverkade jordar och hjälper till att skydda tallrötter mot oomyceten Phytophthora cinnamomi. Hela dess livscykel, inklusive både mykorrhiza- och fruktkroppsstadiet, kan återskapas i laboratoriekultur, och den är värd för mykoviruset Thelephora terrestris virus 1 (TtV1). Molekylära studier tyder på att morfologiskt likartade populationer i Nordamerika och Europa kan rymma kryptiska arter."
+    },
+    "tr": {
+      "description": "Kuru, asidik kumlu topraklar, orman döküntüsü ve çürüyen iğne yapraklı odunu üzerinde yayılan, üst üste binmiş köselemsi yelpaze biçimli şapka rozetleri oluşturan ektomikorizal bir mantardır. Avrupa, Asya, Kuzey Amerika, Kuzey ve Güney Afrika, Avustralya ve Yeni Zelanda genelinde yaygın olan tür, özellikle çam ve ladin plantasyonlarında, fundalıklarda ve orman fidanlıklarında bolca görülür.",
+      "cap": "Yelpaze biçimli, yarım daire, böbrek ya da sığ huni biçimli tekil şapkalar 2–6 cm genişliğinde (bazen 10 cm'ye kadar) ve 2–4 cm yüksekliğindedir; çoğunlukla yanlardan kaynaşır veya kiremit gibi katmanlar hâlinde üst üste dizilerek 6–15 cm çapında yayılan rozetler oluşturur. Kuru üst yüzeyi kaba sert tüylü-lifliden kadifemsiye kadar değişir, ışınsal olukludur ve tarçın kahverengisi, kızıl kahverengi veya koyu çikolata kahverengisi tonlarında silik eşmerkezli kuşaklar taşır; yaşlandıkça neredeyse siyaha yakın koyulaşır. Taze kenarları keskin, ince yırtıklı ve belirgin biçimde beyazımsıdan soluk deve tüyü rengine uzanan saçaklıdır.",
+      "hymenium": "Verimli alt yüzeyi çıplak, ışınsal olarak kırışık ya da kıvrımlıdır ve küçük, sık siğiller veya kabarcıklarla ince pütürlüdür; kil kahverengisi, grimsi kahverengi veya morumsu kahverengi renktedir. Bazidiyumlar lobut biçimliden fıçı biçimliye kadar değişir, 29–45 × 8–11 µm boyutlarındadır, tabanlarında kanca bağlantıları ve genellikle 8 µm'ye kadar uzanan dört adet yay biçimli sterigma taşır. Trama hifleri silindirik, 2–4 µm genişliğinde, KOH içinde kahverengimsi, hafif kalınlaşmış çeperli ve sık kanca bağlantılıdır; subhimenyum KOH ile maviye dönmez.",
+      "stipe": "Sap genellikle yoktur ve meyve gövdeleri yanlardan tutunur ya da doğrudan alt tabakaya yapışık durur; ancak merkezi rozetlerin altında 1–2 cm kalınlığında kısa, gelişmemiş koyu kahverengi bir taban sapı bulunabilir. Çürüyen iğne yapraklı odununa hafifçe tutunan kabuk benzeri resupinat formlar da görülür.",
+      "flesh": "Etli kısım ince (2–3 mm kalınlığında), koyu grimsi kahverengiden çikolata kahverengisine kadar değişir ve kesildiğinde renk değiştirmez. Gençken yumuşak ve esnektir, ancak yaşlandıkça hızla sert, lifli ve köselemsi hâle gelir. Kokusu hafiften belirgin topraksı, küflü veya hafif ekşiye kadar değişir; tadı ise hafiften hoş olmayan topraksıya doğrudur.",
+      "sporePrint": "Spor izi kahverengiden morumsu kahverengiye çalar. Bazidiyosporlar 7–10 × 5–8 µm (yüzey süslemeleri hariç), köşeli elipsoitten düzensiz böbrek biçimliye değişir, KOH içinde kahverengimsidir, çimlenme gözeneğinden yoksundur ve 0,5–1 µm uzunluğunda düzensiz siğiller ya da dikenlerle kaplıdır; çoğunlukla tek bir büyük yağ damlacığı içerir.",
+      "habitat": "Başta çamlar ve ladinler olmak üzere, daha seyrek olarak göknar, melez ve Duglas göknarı gibi iğne yapraklı ağaçlarla; zaman zaman da meşe, huş, kayın, kızılağaç, kavak, söğüt ve okaliptüs gibi geniş yapraklı ağaçlarla ektomikorizal ilişki kurar. Besince fakir, asidik kumlu topraklarda, iğne yaprak döküntülerinde, yosunlu kıyı kumul çukurlarında, fundalıklarda, orman açıklıklarında, fidanlıklarda ve çürüyen iğne yapraklı kütük veya ince dallarında tek tek, kümeler hâlinde ya da büyük koloniler oluşturarak yetişir; sıklıkla dökülmüş iğne yaprakları, ot saplarını ve ağaç fidelerini sarar. Kalıcı meyve gövdeleri yıl boyunca bulunabilir; ancak taze meyve gövdesi oluşumu Avrupa genelinde Temmuz'dan Kasım veya Aralık'a kadar, Kuzey Amerika'da ise yazdan sonbahar boyunca (ılıman iklimlerde kışa sarkarak) zirveye ulaşır.",
+      "uses": "Yenmez; ince, sert ve köselemsi etli kısmı tatsız ve yetersizdir, mutfak değeri taşımaz.",
+      "confusion": "Thelephora caryophyllea, sapsız yayılan yelpazeler yerine belirgin saplı, daha düzenli huni biçimli ve derin yarıklı bir şapkaya sahiptir. Thelephora palmata, beyazımsı uçlu, dik, ince dallanmış mercan benzeri dallar oluşturur ve çürümüş lahana ya da sarımsağı andıran güçlü, pis bir koku yayar; Thelephora penicillata ise daha soluk renkli, ince saçaklı, spatula biçimli veya demetli dallarını başlıca nemli iğne yapraklı ormanlarda üretir. Thelephora americana daha soluk kahverengidir ve iğne yapraklılar yerine sert yapraklı ağaçlarla ilişkilidir; Thelephora multipartita ise daha küçük olup çok parçalı, yassılaşmış dal uçlarına sahiptir. Cotylidia diaphana ve Podoscypha petalodes daha ince, daha belirgin saplı ve daha soluk renklidir; Hydnellum türleri ise şapkalarının altında kırışık, ince siğilli bir yüzey yerine gerçek sarkık dikenler taşır.",
+      "notes": "İğne yapraklı fidanlıklarındaki yoğun kolonileri genç fideleri sarıp boğabildiği için bir zamanlar ormancılık zararlısı olarak görülmüşse de, aslında besince fakir ve yangın görmüş topraklara dayanan ve çam köklerini oomiset patojeni Phytophthora cinnamomi'ye karşı korumaya yardımcı olan yararlı bir ektomikorizal ortakyaşamcıdır. Hem mikoriza hem de meyve gövdesi evrelerini kapsayan tüm yaşam döngüsü laboratuvar kültüründe yeniden üretilebilir ve Thelephora terrestris virus 1 (TtV1) adlı mikovirüse konaklık eder. Moleküler çalışmalar, Kuzey Amerika ve Avrupa'daki morfolojik açıdan benzer popülasyonların kriptik türler barındırabileceğine işaret etmektedir."
+    },
+    "uk": {
+      "description": "Ектомікоризний гриб, що утворює розпростерті, черепичасто накладені розетки зі шкірястих віялоподібних шапинок на сухих кислих піщаних ґрунтах, лісовій підстилці та трухлявій хвойній деревині. Широко поширений у Європі, Азії, Північній Америці, Північній і Південній Африці, Австралії та Новій Зеландії; особливо рясно трапляється у соснових і ялинових насадженнях, на вересовищах та в лісових розсадниках.",
+      "cap": "Окремі віялоподібні, напівкруглі, ниркоподібні або неглибоко лійкоподібні шапинки завширшки 2–6 см (зрідка до 10 см) та заввишки 2–4 см зазвичай зростаються боками або накладаються черепичастими ярусами, утворюючи розпростерті розетки діаметром 6–15 см. Суха верхня поверхня грубо щетинисто-волокниста до оксамитової, радіально борозенчаста і слабко концентрично зональна, корицево-коричнева, червонувато-коричнева або темно-шоколадно-коричнева, з віком темніє майже до чорнуватої. Свіжі краї гострі, дрібно надірвані й помітно торочкуваті, білуваті до блідо-вохристих.",
+      "hymenium": "Спороносна нижня поверхня гола, радіально зморшкувата або складчаста й дрібно шорстка від крихітних густих бородавочок або сосочків, забарвлена у глинисто-коричневий, сірувато-коричневий або пурпурово-коричневий колір. Базидії булавоподібні до бочкоподібних, 29–45 × 8–11 мкм, із базальними пряжками та зазвичай чотирма дугоподібно зігнутими стеригмами завдовжки до 8 мкм. Гіфи трами циліндричні, завширшки 2–4 мкм, коричневуваті в KOH, із дещо потовщеними стінками та частими пряжками; субгіменій у KOH не синіє.",
+      "stipe": "Ніжка зазвичай відсутня, і плодові тіла прикріплюються боком або притискаються безпосередньо до субстрату, хоча під центральними розетками може бути коротка, рудиментарна темно-коричнева базальна ніжка завтовшки 1–2 см. Трапляються також розпростерті (ресупінатні) кіркоподібні форми, слабко прикріплені до гниючої хвойної деревини.",
+      "flesh": "М'якуш тонкий (завтовшки 2–3 мм), темно-сірувато-коричневий до шоколадно-коричневого, на зрізі кольору не змінює. У молодості м'який та гнучкий, із віком невдовзі стає жорстким, волокнистим і шкірястим. Запах від слабкого до відчутно землистого, затхлого або ледь кислуватого, а смак м'який або помірно неприємний, землистий.",
+      "sporePrint": "Коричневий до пурпурово-коричневого. Базидіоспори 7–10 × 5–8 мкм (без урахування орнаментації), кутасто-еліпсоїдні до неправильно ниркоподібних, коричневуваті в KOH, без проросткової пори, вкриті неправильними бородавочками або шипиками завдовжки 0,5–1 мкм і часто містять одну велику олійну краплю.",
+      "habitat": "Ектомікоризний гриб переважно з хвойними деревами — особливо із соснами та ялинами, рідше з ялицею, модриною і псевдотсугою — та інколи з листяними породами, як-от дуб, береза, бук, вільха, тополя, верба й евкаліпт. Росте поодинці, групами або великими колоніями на бідних на поживні речовини кислих піщаних ґрунтах, хвойній підстилці, моховитих зниженнях прибережних дюн, вересовищах, лісових галявинах, у розсадниках і на трухлявих хвойних пеньках чи гілочках, часто обплітаючи опалу хвою, стебла трав і сіянці дерев. Тривалі плодові тіла можна знайти впродовж усього року, проте пік свіжого плодоношення в Європі припадає з липня по листопад або грудень, а в Північній Америці — з літа через осінь (у м'якому кліматі затягуючись до зими).",
+      "uses": "Неїстівний; тонкий, жорсткий, шкірястий м'якуш малопоживний і несмачний, без жодної кулінарної цінності.",
+      "confusion": "Thelephora caryophyllea має виразну ніжку й правильніше лійкоподібну, глибоко розсічену шапинку замість сидячих розпростертих віял. Thelephora palmata утворює прямостоячі, дрібно розгалужені коралоподібні гілочки з білуватими кінчиками та поширює різкий, неприємний запах гнилої капусти або часнику, тоді як Thelephora penicillata формує блідіші, дрібно торочкуваті лопатоподібні або пучкуваті гілочки переважно у вологих хвойних лісах. Thelephora americana світліше коричнева й пов'язана з листяними деревами замість хвойних, а Thelephora multipartita дрібніша, із сильно розчленованими, сплощеними кінчиками гілок. Cotylidia diaphana та Podoscypha petalodes тонші, мають виразнішу ніжку й блідіше забарвлення, натомість види роду Hydnellum несуть під шапинками справжні звислі шипи замість зморшкуватої, дрібно бородавчастої поверхні.",
+      "notes": "Колись цей гриб вважали шкідником лісового господарства, оскільки щільні колонії у хвойних розсадниках здатні обплітати й пригнічувати молоді сіянці, та насправді він є корисним ектомікоризним симбіонтом, який витримує бідні на поживні речовини й порушені пожежами ґрунти та допомагає захищати коріння сосни від ооміцетного патогена Phytophthora cinnamomi. Його повний життєвий цикл, включно з мікоризною та плодоносною стадіями, можна відтворити в лабораторній культурі, а також він є хазяїном міковірусу Thelephora terrestris virus 1 (TtV1). Молекулярні дослідження свідчать, що морфологічно подібні популяції в Північній Америці та Європі можуть охоплювати криптичні види."
+    },
+    "zh": {
+      "description": "一種外生菌根真菌，在乾燥、酸性的沙質土壤、森林枯枝落葉層及腐朽針葉樹木材上，形成由革質扇形菌蓋重疊展開而成的蓮座狀群落。廣泛分布於歐洲、亞洲、北美洲、北非與南非、澳洲及紐西蘭，在松樹與雲杉人工林、石楠荒原以及林業苗圃中尤為常見。",
+      "cap": "單個菌蓋呈扇形、半圓形、腎形或淺漏斗形，寬2–6 cm（偶爾可達10 cm）、高2–4 cm，常側向癒合或呈覆瓦狀堆疊，形成直徑6–15 cm的展開蓮座狀叢。乾燥的上表面具粗硬毛狀纖維至天鵝絨質感，有放射狀溝紋及不明顯的同心環紋，呈肉桂褐色、紅褐色或深巧克力褐色，老化後變深至近黑色。新鮮邊緣銳利、細碎撕裂，並帶有明顯的帶白色至淡淺黃褐色流蘇狀緣毛。",
+      "hymenium": "能育的下表面無毛，具放射狀皺紋或摺疊，並因密生微小的疣狀突起或乳頭狀突起而略顯粗糙，呈黏土褐色、灰褐色或紫褐色。擔子呈棒狀至桶狀，大小為29–45 × 8–11 µm，具基部鎖狀聯合，通常有4個彎曲的小梗，長達8 µm。菌髓菌絲呈圓柱形，寬2–4 µm，在KOH溶液中呈褐色，壁略增厚，常見鎖狀聯合；亞子實層在KOH中不變藍。",
+      "stipe": "菌柄通常缺失，子實體側生附著或直接貼附於基質上，但中央蓮座狀叢下方偶爾可見粗1–2 cm的短小退化深褐色基柄。亦可見輕微附著於腐朽針葉樹木材上的平伏殼狀形態。",
+      "flesh": "菌肉薄（厚2–3 mm），深灰褐色至巧克力褐色，切開後不變色。幼時柔軟且具彈性，隨成熟很快變得堅韌、纖維質且呈革質。氣味微弱至明顯帶有泥土味、霉味或微酸味，味道清淡至略帶令人不快的土味。",
+      "sporePrint": "孢子印呈褐色至紫褐色。擔孢子大小為7–10 × 5–8 µm（不含表面紋飾），呈具稜角的橢圓形至不規則腎形，在KOH中呈褐色，無芽孔，表面覆有長0.5–1 µm的不規則疣或刺，常含1個大油滴。",
+      "habitat": "主要與針葉樹形成外生菌根——尤其是松屬與雲杉屬，較少見於冷杉、落葉松及花旗松——偶爾亦與櫟樹、樺木、山毛櫸、榿木、楊樹、柳樹及尤加利等闊葉樹共生。單生、群生或形成大群落，生長於貧瘠的酸性沙質土壤、針葉落葉層、長滿苔蘚的海岸沙丘低濕地、石楠荒原、林間空地、苗圃及腐朽的針葉樹樹樁或小枝上，常將掉落的松針、草莖及樹苗包裹其中。宿存的子實體全年可見，但新鮮子實體在歐洲各地的出菇高峰期為7月至11月或12月，在北美洲則從夏季持續至秋季（在溫和氣候區可延續至冬季）。",
+      "uses": "不可食；菌肉薄而堅韌呈革質，缺乏食用質感且風味不佳，沒有烹飪價值。",
+      "confusion": "Thelephora caryophyllea具有明顯的菌柄，且菌蓋呈較規則的漏斗形並深裂，而非無柄展開的扇形。Thelephora palmata形成直立、細裂的珊瑚狀分枝，末端帶白色，並散發腐爛甘藍或大蒜的濃烈惡臭；而Thelephora penicillata主要生長於潮濕針葉林中，產生較淺色、邊緣細裂流蘇狀的匙形或叢生分枝。Thelephora americana呈較淺的褐色且與闊葉樹而非針葉樹共生，Thelephora multipartita則體型較小，具高度細裂且扁平的分枝末端。Cotylidia diaphana與Podoscypha petalodes較薄、菌柄更明顯且顏色較淺；而Hydnellum屬物種的菌蓋下方具真正的下垂刺狀突起，而非具皺紋與微細疣突的表面。",
+      "notes": "過去因針葉樹苗圃中的密集群落會包裹並悶死幼苗而被視為林業害菌，但該真菌實際上是有益的外生菌根共生菌，能耐受貧瘠及受火災干擾的土壤，並有助於保護松樹根系免受卵菌病原體Phytophthora cinnamomi的侵害。其包含菌根階段與子實體階段的完整生活史可在實驗室培養中重現，同時亦為真菌病毒Thelephora terrestris virus 1（TtV1）的宿主。分子研究顯示，北美洲與歐洲形態相似的族群可能包含隱存種。"
+    },
+    "zh-hans": {
+      "description": "一种外生菌根真菌，在干燥、酸性的沙质土壤、森林枯枝落叶层及腐朽针叶树木材上，形成由革质扇形菌盖重叠展开而成的莲座状群落。广泛分布于欧洲、亚洲、北美洲、北非与南非、澳大利亚及新西兰，在松树与云杉人工林、石楠荒原以及林业苗圃中尤为常见。",
+      "cap": "单个菌盖呈扇形、半圆形、肾形或浅漏斗形，宽2–6 cm（偶尔可达10 cm）、高2–4 cm，常侧向愈合或呈覆瓦状堆叠，形成直径6–15 cm的展开莲座状丛。干燥的上表面具粗硬毛状纤维至天鹅绒质感，有放射状沟纹及不明显的同心环纹，呈肉桂褐色、红褐色或深巧克力褐色，老化后变深至近黑色。新鲜边缘锐利、细碎撕裂，并带有明显的带白色至淡浅黄褐色流苏状缘毛。",
+      "hymenium": "能育的下表面无毛，具放射状皱纹或折叠，并因密生微小的疣状突起或乳头状突起而略显粗糙，呈黏土褐色、灰褐色或紫褐色。担子呈棒状至桶状，大小为29–45 × 8–11 µm，具基部锁状联合，通常有4个弯曲的小梗，长达8 µm。菌髓菌丝呈圆柱形，宽2–4 µm，在KOH溶液中呈褐色，壁略增厚，常见锁状联合；亚子实层在KOH中不变蓝。",
+      "stipe": "菌柄通常缺失，子实体侧生附着或直接贴附于基质上，但中央莲座状丛下方偶尔可见粗1–2 cm的短小退化深褐色基柄。亦可见轻微附着于腐朽针叶树木材上的平伏壳状形态。",
+      "flesh": "菌肉薄（厚2–3 mm），深灰褐色至巧克力褐色，切开后不变色。幼时柔软且具弹性，随成熟很快变得坚韧、纤维质且呈革质。气味微弱至明显带有泥土味、霉味或微酸味，味道清淡至略带令人不快的土味。",
+      "sporePrint": "孢子印呈褐色至紫褐色。担孢子大小为7–10 × 5–8 µm（不含表面纹饰），呈具棱角的椭圆形至不规则肾形，在KOH中呈褐色，无芽孔，表面覆有长0.5–1 µm的不规则疣或刺，常含1个大油滴。",
+      "habitat": "主要与针叶树形成外生菌根——尤其是松属与云杉属，较少见于冷杉、落叶松及花旗松——偶尔亦与栎树、桦木、山毛榉、桤木、杨树、柳树及桉树等阔叶树共生。单生、群生或形成大群落，生长于贫瘠的酸性沙质土壤、针叶落叶层、长满苔藓的海岸沙丘低湿地、石楠荒原、林间空地、苗圃及腐朽的针叶树树桩或小枝上，常将掉落的松针、草茎及树苗包裹其中。宿存的子实体全年可见，但新鲜子实体在欧洲各地的出菇高峰期为7月至11月或12月，在北美洲则从夏季持续至秋季（在温和气候区可延续至冬季）。",
+      "uses": "不可食；菌肉薄而坚韧呈革质，缺乏食用质感且风味不佳，没有烹饪价值。",
+      "confusion": "Thelephora caryophyllea具有明显的菌柄，且菌盖呈较规则的漏斗形并深裂，而非无柄展开的扇形。Thelephora palmata形成直立、细裂的珊瑚状分枝，末端带白色，并散发腐烂甘蓝或大蒜的浓烈恶臭；而Thelephora penicillata主要生长于潮湿针叶林中，产生较浅色、边缘细裂流苏状的匙形或丛生分枝。Thelephora americana呈较浅的褐色且与阔叶树而非针叶树共生，Thelephora multipartita则体型较小，具高度细裂且扁平的分枝末端。Cotylidia diaphana与Podoscypha petalodes较薄、菌柄更明显且颜色较浅；而Hydnellum属物种的菌盖下方具真正的下垂刺状突起，而非具皱纹与微细疣突的表面。",
+      "notes": "过去因针叶树苗圃中的密集群落会包裹并闷死幼苗而被视为林业害菌，但该真菌实际上是有益的外生菌根共生菌，能耐受贫瘠及受火灾干扰的土壤，并有助于保护松树根系免受卵菌病原体Phytophthora cinnamomi的侵害。其包含菌根阶段与子实体阶段的完整生活史可在实验室培养中重现，同时亦为真菌病毒Thelephora terrestris virus 1（TtV1）的宿主。分子研究显示，北美洲与欧洲形态相似的居群可能包含隐存种。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Hyphoderma terrestre",
+      "author": "(Ehrh. ex Fr.) Wallr.",
+      "year": 1833,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Phylacteria terrestris",
+      "author": "(Ehrh. ex Fr.) Pat.",
+      "year": 1900,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Coniophora eradians",
+      "author": "(Fr.) Fr.",
+      "year": 1828,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora eradians",
+      "author": "Fr.",
+      "year": 1828,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hypochnus eradians",
+      "author": "(Fr.) Bres.",
+      "year": 1903,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phylacteria terrestris var. eradians",
+      "author": "(Fr.) Bourdot & Galzin",
+      "year": 1924,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora tristis",
+      "author": "Sacc.",
+      "year": 1916,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora minor",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora rhipidium",
+      "author": "Velen.",
+      "year": 1922,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora crustosa",
+      "author": "Lloyd",
+      "year": 1923,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phylacteria terrestris var. infundibuliformis",
+      "author": "Bourdot & Galzin",
+      "year": 1924,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora terrestris var. infundibuliformis",
+      "author": "(Bourdot & Galzin) Corner",
+      "year": 1968,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phylacteria terrestris var. resupinata",
+      "author": "Bourdot & Galzin",
+      "year": 1924,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora terrestris f. resupinata",
+      "author": "(Bourdot & Galzin) Donk",
+      "year": 1933,
+      "rank": "form",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Phylacteria terrestris var. tomentella",
+      "author": "Bourdot & Galzin",
+      "year": 1924,
+      "rank": "variety",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Thelephora terrestris var. tomentella",
+      "author": "(Bourdot & Galzin) Corner",
+      "year": 1968,
+      "rank": "variety",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 313,
+  "citation": "Syst. mycol. (Lundae) 1: 431 (1821)"
+},
+{
+  "name": "Hydnellum peckii",
+  "author": "Banker",
+  "family": "Bankeraceae",
+  "genus": "Hydnellum",
+  "order": "Thelephorales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Thelephorales",
+    "Bankeraceae",
+    "Hydnellum"
+  ],
+  "summary": [
+    "Thelephorales",
+    "Bankeraceae",
+    "Hydnellum"
+  ],
+  "edibility": "inedible",
+  "hymenium": "teeth",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white",
+    "red",
+    "brown",
+    "dark"
+  ],
+  "capFrom": 3,
+  "capTo": 10,
+  "stipeHeightFrom": 0.5,
+  "stipeHeightTo": 6,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 3,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "ar": "هيدنيلوم بيكي",
+    "bg": "дяволски зъб",
+    "cs": "lošákovec palčivý",
+    "da": "bitter korkpigsvamp",
+    "de": "Scharfer Korkstacheling",
+    "en": "bleeding tooth fungus",
+    "et": "Pecki kübarnarmik",
+    "fa": "قارچ دندان‌خونی",
+    "fi": "karvasorakas",
+    "fr": "Hydnelle de Peck",
+    "hu": "csípős fásgereben",
+    "lt": "kartusis dyglutėlis",
+    "lv": "Peka brūnzobe",
+    "nl": "bloeddruppelstekelzwam",
+    "no": "skarp rustbrunpigg",
+    "pl": "kolczakówka piekąca",
+    "ru": "гиднеллум Пека",
+    "sk": "jelenkovka pálčivá",
+    "sl": "Peckova ježevka",
+    "sv": "skarp dropptaggsvamp",
+    "tr": "Kanağlayan Mantar",
+    "uk": "гіднел Пека"
+  },
+  "names": {
+    "cs": [
+      "lošák palčivý",
+      "lošák ďábelský",
+      "lošákovec Peckův"
+    ],
+    "de": [
+      "Blutender Korkstacheling"
+    ],
+    "en": [
+      "Devil's tooth",
+      "strawberries and cream",
+      "red-juice tooth",
+      "bleeding Hydnellum",
+      "Peck's hydnum",
+      "bile tooth"
+    ],
+    "hu": [
+      "csípős gereben"
+    ]
+  },
+  "sources": {
+    "en": [
+      {
+        "group": "name",
+        "name": "Index Fungorum",
+        "href": "https://www.indexfungorum.org/Names/NamesRecord.asp?RecordID=414442",
+        "detail": "414442"
+      },
+      {
+        "group": "name",
+        "name": "Species Fungorum",
+        "href": "http://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=414442",
+        "detail": "414442"
+      },
+      {
+        "group": "name",
+        "name": "MycoBank",
+        "href": "https://www.mycobank.org/page/Name%20details%20page/414442"
+      },
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2522210",
+        "detail": "2522210"
+      },
+      {
+        "group": "name",
+        "name": "Catalogue of Life",
+        "href": "https://www.catalogueoflife.org/data/taxon/3MZF9"
+      },
+      {
+        "group": "name",
+        "name": "Wikispecies",
+        "href": "https://species.wikimedia.org/wiki/Hydnellum_peckii"
+      },
+      {
+        "group": "name",
+        "name": "Wikidata",
+        "href": "https://www.wikidata.org/wiki/Q1908340"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://en.wikipedia.org/wiki/Hydnellum_peckii"
+      },
+      {
+        "group": "text",
+        "name": "First Nature",
+        "href": "https://www.first-nature.com/fungi/hydnellum-peckii.php"
+      },
+      {
+        "group": "text",
+        "name": "MykoWeb",
+        "href": "https://www.mykoweb.com/CAF/species/Hydnellum_peckii.html"
+      },
+      {
+        "group": "text",
+        "name": "Burke Herbarium",
+        "href": "https://burkeherbarium.org/imagecollection/taxon.php?Taxon=Hydnellum%20peckii"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Scharfer_Korkstacheling",
+        "detail": "German"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Kolczak%C3%B3wka_piek%C4%85ca",
+        "detail": "Polish"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Lo%C5%A1%C3%A1kovec_pal%C4%8Div%C3%BD",
+        "detail": "Czech"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Bloeddruppelstekelzwam",
+        "detail": "Dutch"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Cs%C3%ADp%C5%91s_f%C3%A1sgereben",
+        "detail": "Hungarian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D0%BD%D0%B5%D0%BB%D0%BB%D1%83%D0%BC_%D0%9F%D0%B5%D0%BA%D0%B0",
+        "detail": "Russian"
+      },
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Karvasorakas",
+        "detail": "Finnish"
+      }
+    ],
+    "ar": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ar.wikipedia.org/wiki/%D9%87%D9%8A%D8%AF%D9%86%D9%8A%D9%84%D9%88%D9%85_%D8%A8%D9%8A%D9%83%D9%8A"
+      }
+    ],
+    "bg": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://bg.wikipedia.org/wiki/%D0%94%D1%8F%D0%B2%D0%BE%D0%BB%D1%81%D0%BA%D0%B8_%D0%B7%D1%8A%D0%B1"
+      }
+    ],
+    "cs": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://cs.wikipedia.org/wiki/Lo%C5%A1%C3%A1kovec_pal%C4%8Div%C3%BD"
+      }
+    ],
+    "da": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2522210",
+        "detail": "2522210"
+      }
+    ],
+    "de": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://de.wikipedia.org/wiki/Scharfer_Korkstacheling"
+      }
+    ],
+    "et": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://et.wikipedia.org/wiki/Pecki_k%C3%BCbarnarmik"
+      }
+    ],
+    "fa": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fa.wikipedia.org/wiki/%D9%82%D8%A7%D8%B1%DA%86_%D8%AF%D9%86%D8%AF%D8%A7%D9%86%E2%80%8C%D8%AE%D9%88%D9%86%DB%8C"
+      }
+    ],
+    "fi": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://fi.wikipedia.org/wiki/Karvasorakas"
+      }
+    ],
+    "fr": [
+      {
+        "group": "text",
+        "name": "MycoDB",
+        "href": "https://www.mycodb.fr/fiche.php?genre=Hydnellum&espece=peckii"
+      }
+    ],
+    "hu": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://hu.wikipedia.org/wiki/Cs%C3%ADp%C5%91s_f%C3%A1sgereben"
+      }
+    ],
+    "lt": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2522210",
+        "detail": "2522210"
+      }
+    ],
+    "lv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://lv.wikipedia.org/wiki/Peka_br%C5%ABnzobe"
+      }
+    ],
+    "nl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://nl.wikipedia.org/wiki/Bloeddruppelstekelzwam"
+      }
+    ],
+    "no": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2522210",
+        "detail": "2522210"
+      }
+    ],
+    "pl": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://pl.wikipedia.org/wiki/Kolczak%C3%B3wka_piek%C4%85ca"
+      }
+    ],
+    "ru": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://ru.wikipedia.org/wiki/%D0%93%D0%B8%D0%B4%D0%BD%D0%B5%D0%BB%D0%BB%D1%83%D0%BC_%D0%9F%D0%B5%D0%BA%D0%B0"
+      }
+    ],
+    "sk": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2522210",
+        "detail": "2522210"
+      }
+    ],
+    "sl": [
+      {
+        "group": "text",
+        "name": "Gobe.si",
+        "href": "https://www.gobe.si/Gobe/HydnellumPeckii"
+      }
+    ],
+    "sv": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://sv.wikipedia.org/wiki/Skarp_dropptaggsvamp"
+      }
+    ],
+    "tr": [
+      {
+        "group": "name",
+        "name": "GBIF",
+        "href": "https://www.gbif.org/species/2522210",
+        "detail": "2522210"
+      }
+    ],
+    "uk": [
+      {
+        "group": "text",
+        "name": "Wikipedia",
+        "href": "https://uk.wikipedia.org/wiki/%D0%93%D1%96%D0%B4%D0%BD%D0%B5%D0%BB_%D0%9F%D0%B5%D0%BA%D0%B0"
+      }
+    ]
+  },
+  "added": "2026-12-06",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii@400.webp",
+  "plateCredit": {
+    "author": "Gemini",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_1.webp",
+      "author": "Morten Ross",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/68330164"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_2.webp",
+      "author": "Jan Smith",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/183173830"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_3.webp",
+      "author": "Alan Rockefeller",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/106192167"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_4.webp",
+      "author": "Mandy Hackney",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.inaturalist.org/observations/96326994"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_5.webp",
+      "author": "Anneli Salo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hydnellum_peckii_-_Karvasorakas_C_IMG_7752.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii@1600.webp",
+      "author": "Gemini",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii@1600.webp"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_1.webp",
+      "author": "Morten Ross",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/68330164"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_2.webp",
+      "author": "Jan Smith",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/183173830"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_3.webp",
+      "author": "Alan Rockefeller",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/106192167"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_4.webp",
+      "author": "Mandy Hackney",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://www.inaturalist.org/observations/96326994"
+    },
+    {
+      "role": "photo",
+      "path": "photos/Thelephorales/Bankeraceae/Hydnellum_peckii/Hydnellum_peckii_5.webp",
+      "author": "Anneli Salo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hydnellum_peckii_-_Karvasorakas_C_IMG_7752.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر شوكي تكافلي جذري خارجي (إكتوميكوريزي) يثمر منفرداً أو متفرقاً أو في مجموعات ملتحمة على الترب الحمضية المكسوة بالطحالب في الغابات الصنوبرية. ينتشر على نطاق واسع في أمريكا الشمالية وشمال أوروبا ووسطها — مع تسجيلات متفرقة في إيران وكوريا — ولا يمكن الخلط بينه وبين غيره عندما يكون فتياً ورطباً بسبب القطرات الحمراء الزاهية التي تتجمع على سطحه الشاحب.",
+      "cap": "يبلغ قطر القبعة ٣–١٠ سم (وقد يصل إلى ٢٠ سم عندما تلتحم الأجسام الثمرية المتجاورة معاً)، وتبدأ على هيئة كتلة مبيضة مخملية غير منتظمة أو وسادة ضحلة قبل أن تنبسط لتصبح محدبة أو مسطحة أو قمعية ضحلة ذات حافة متموجة رقيقة. تكون القبعات الفتية النامية بنشاط مبيضة إلى وردية شاحبة، وتفرز عادةً قطرات إدماع كثيفة بلون أحمر دموي زاهٍ. ومع التقدم في العمر يتآكل الغطاء اللبدي وتتوقف القطرات، ويغمق السطح غير المستوي المنقر أو المحزز شعاعياً أو المتقشر بدءاً من المركز ليصبح بنيّاً وردياً أو بنيّاً صدئاً أو بنيّاً رمادياً مع احتفاظه بحافة أفتح لوناً؛ وتتحول المواضع المكدومة ببطء إلى بني داكن حتى مسودّ. وكثيراً ما تنمو القبعات الآخذة في الاتساع حول إبر الصنوبر والأغصان الصغيرة وسيقان الطحالب فتطوّقها داخلها.",
+      "hymenium": "يتألف السطح السفلي الخصب من أشواك مزدحمة رفيعة أسطوانية مستدقة الطرف يبلغ طولها ١–٥ مم (تكون الأقصر نحو حافة القبعة وأقل من ١ مم عرضاً، بمعدل ٣–٥ أشواك في المليمتر المربع) وتمتد بعيداً إلى أسفل على الجزء العلوي من الساق. تكون في البداية بيضاء إلى بيضاء وردية، ثم تغمق مع نضج الأبواغ إلى بني وردي أو بني أرجواني أو بني رمادي، وقد تفرز أيضاً قطرات حمراء في مرحلة الفتوة. الدعامات (البازيديات) هراوية الشكل، رباعية الأبواغ، وأبعادها ٣٥–٤٠ × ٤٫٧–٦ ميكرومتر؛ أما الخيوط الفطرية النسيجية الشفافة رقيقة الجدران فعرضها ٣–٤ ميكرومتر وتحمل وصلات مشبكية عند الحواجز.",
+      "stipe": "الساق قصيرة وسميكة وغالباً غير منتظمة أو مشوهة، يبلغ طولها الكلي ٠٫٥–٦ سم وسمكها ٠٫٥–٣ سم، وكثيراً ما تكون منتفخة أو بصلية في الأسفل ومتجذرة بعمق في التربة بحيث لا يظهر فوق سطح الأرض سوى ٠٫١–١ سم. لونها بيج وردي إلى بني محمر مثل القبعة؛ ويغطي جزءها العلوي أشواك هابطة، بينما يكون جزؤها السفلي مخملياً لبدياً خشناً يطوّق بإحكام حبيبات التربة وفرش الغابة.",
+      "flesh": "اللحم متين وفليني وليفي، ويصبح صلباً وخشبياً إلى حد ما مع التقدم في العمر. لونه بني وردي شاحب إلى بني صدئ ومقسم إلى نطاقات متحدة المركز، وغالباً ما يكون مرقطاً بنقاط داكنة دقيقة ويحمرّ قليلاً عند الضغط عليه. الرائحة خفيفة، حامضية قليلاً أو حلوة قليلاً أو تشبه جوز الهيكوري؛ أما الطعم فشديد المرارة ولاذع فلفلي حارق، ويبقى كذلك حتى في العينات المجففة.",
+      "sporePrint": "طبعة الأبواغ بنية إلى بنية باهتة. الأبواغ الدعامية أبعادها ٥–٦ × ٤–٤٫٧ ميكرومتر، شبه كروية إلى إهليلجية عريضة ذات نتوء قاعدي حاد، مغطاة بحديبات صغيرة شبيهة بالثآليل، غير نشوية (غير أميلويدية) وغير محبة للسيان.",
+      "habitat": "تكافلي جذري خارجي أساساً مع الأشجار الصنوبرية — لا سيما الصنوبر والتنوب وتنوب دوغلاس والشوح والتسوغة الغربية، ونادراً ما سُجّل مع الزان — وينمو على الأرض بين الطحالب وفرش الإبر الصنوبرية في الترب الحمضية الفقيرة بالمغذيات. يفضّل الغابات الناضجة غير المضطربة، وغالباً الجبلية أو شبه الألبية. يثمر في أنحاء أوروبا من يوليو إلى نوفمبر، بينما يظهر في أمريكا الشمالية من أواخر الصيف وخلال الخريف وحتى منتصف الشتاء في المناطق الساحلية المعتدلة.",
+      "uses": "غير صالح للأكل؛ فعلى الرغم من أنه غير معروف بكونه ساماً، فإن قوامه الفليني المتين وطعمه شديد المرارة اللاذع الحارق يجعلان تناوله غير مستساغ. ويُقدَّر في الصباغة بالفطريات، إذ يعطي لوناً بيجاً من دون مثبّت، ودرجات من الأزرق أو الأخضر أو البني تبعاً للمثبّت المستخدم.",
+      "confusion": "يفرز Hydnellum ferrugineum أيضاً قطرات حمراء زاهية في مرحلة الفتوة، لكن لحمه أغمق وطعمه معتدل لا لاذع فلفلي، كما تفتقر خيوطه الفطرية إلى الوصلات المشبكية. ويمكن لـ Hydnellum pineticola أن يفرز قطرات وردية تحت الصنوبريات، لكن طعمه غير مستساغ وليس لاذعاً، وعادةً ما يثمر منفرداً لا في كتل ملتحمة، ويفتقر إلى الساق البصلية. وقد تشبه العينات البنية الناضجة Hydnellum scrobiculatum الذي يتميز بقبعة أكثر تنقراً وخشونة وطعم معتدل أو دقيقـي خفيف. أما Hydnum rufescens فله قبعة سمراء غير منطّقة وأشواك ملتصقة لا هابطة على الساق، في حين قد يفرز Abortiporus biennis قطرات حمراء عندما يكون فتياً لكن سطحه السفلي مسامي وليس شوكياً.",
+      "notes": "تحتوي قطرات الإدماع الحمراء على الأترومنتين، وهو صباغ بنزوكينوني ذو نشاط مضاد للتخثر يضاهي الهيبارين، فضلاً عن نشاط مضاد للبكتيريا ضد Streptococcus pneumoniae. وتكوّن جذوره الفطرية الخارجية غلافاً كثيفاً مسودّاً يحمل أبواغاً كلاميدية سميكة الجدران ذات ثآليل شعاعية، ويمكن للغزل الفطري تحت الأرض أن يمتد لأكثر من ٣ أمتار بعيداً عن الأجسام الثمرية مع مراكمته الحيوية للسيزيوم من الطبقات العليا لتربة الغابة. ونظراً لحساسيته لترسب النيتروجين واضطراب الموطن، يُعدّ مؤشراً حيوياً للغابات الصنوبرية غير المضطربة، وهو مدرج بوصفه مهدداً أو منقرضاً إقليمياً في عدة بلدان في وسط أوروبا وشمالها."
+    },
+    "bg": {
+      "description": "Ектомикоризна гъба с шипчета, която плододава единично, разпръснато или в сраснали групи върху кисели, мъхести почви в иглолистни гори. Широко разпространена в Северна Америка и в Северна и Централна Европа — с единични находища в Иран и Корея — тя е безпогрешно разпознаваема в младо и влажно състояние по яркочервените капки, избиващи по бледата ѝ повърхност.",
+      "cap": "С диаметър 3–10 см (и до 20 см при срастване на съседни плодни тела), гуглата започва като неправилна, кадифена белезникава бучка или плитка възглавничка, преди да се разшири до изпъкнала, плоска или плитко фуниевидна форма с вълнообразен, тънък ръб. Младите, активно растящи гугли са белезникави до бледорозови и обикновено отделят гъсти, ярки кръвночервени капки гутация. С възрастта плъстеното покритие се изтрива, капките престават, а неравната, вдлъбната на ямички, радиално набраздена или люспеста повърхност потъмнява от центъра към розовокафяво, ръждивокафяво или сивокафяво, като запазва по-блед ръб; наранените участъци бавно стават тъмнокафяви до черникави. Разширяващите се гугли често обгръщат и включват в себе си борови иглички, клонки и стъбълца от мъх.",
+      "hymenium": "Спороносната долна страна се състои от гъсти, тънки, цилиндрични, заострени шипчета с дължина 1–5 мм (най-къси към ръба на гуглата и по-тесни от 1 мм, с 3–5 шипчета на квадратен милиметър), които се спускат далеч надолу по горната част на пънчето. Първоначално бели до розовобели, те потъмняват със съзряването на спорите до розовокафяви, пурпурнокафяви или сивокафяви и в младо състояние също могат да отделят червени капки. Базидиите са бухалковидни, четириспорови и с размери 35–40 × 4,7–6 мкм; хиалинните, тънкостенни хифи на месото са широки 3–4 мкм и носят катарами по преградите.",
+      "stipe": "Пънчето е късо, дебело и често неправилно или деформирано, с обща дължина 0,5–6 см и дебелина 0,5–3 см, често подуто или луковично в основата и вкоренено дълбоко в почвата, така че над земята се показват само 0,1–1 см. Оцветено в розовобежово до червенокафяво като гуглата, горната му част е покрита със спускащи се шипчета, докато долната част е грубо кадифено-плъстена и плътно обгръща почвени частици и горска постилка.",
+      "flesh": "Месото е жилаво, корково и влакнесто, като с възрастта става твърдо и донякъде вдървесено. Бледорозовокафяво до ръждивокафяво и концентрично зонирано, често напръскано с дребни тъмни точки и леко зачервяващо се при натиск. Миризмата е слаба, леко кисела, сладникава или напомняща ядки от хикори; вкусът е силно горчив и парливо лютив, като се запазва дори при изсушени екземпляри.",
+      "sporePrint": "Споровият прашец е кафяв до матовокафяв. Базидиоспорите са 5–6 × 4–4,7 мкм, почти кълбовидни до широко елипсовидни с рязък апикулус, покрити с дребни брадавичести израстъци, неамилоидни и ацианофилни.",
+      "habitat": "Ектомикоризна предимно с иглолистни дървета — особено бор, смърч, дугласка ела, ела и западна цуга, и само рядко съобщавана с бук — растяща на земята сред мъхове и иглолистна постилка върху бедни на хранителни вещества, кисели почви. Предпочита зрели, ненарушени, често планински или субалпийски гори. В Европа плододава от юли до ноември, докато в Северна Америка се появява от края на лятото през есента и до средата на зимата в меките крайбрежни райони.",
+      "uses": "Неядлива; макар да не е известно да е отровна, жилавата ѝ коркова консистенция и силно горчивият, парливо лютив вкус я правят негодна за консумация. Ценена е за боядисване с гъби, като дава бежово без стипца и нюанси на синьо, зелено или кафяво в зависимост от използвания фиксатор.",
+      "confusion": "Hydnellum ferrugineum също отделя яркочервени капки в младо състояние, но има по-тъмно месо, мек, а не парливо лютив вкус и няма катарами по хифите си. Hydnellum pineticola може да отделя розови капки под иглолистни дървета, но има неприятен, а не лютив вкус, обикновено плододава единично, а не в сраснали маси, и няма луковично пънче. Зрелите кафяви екземпляри могат да наподобяват Hydnellum scrobiculatum, който има по-ямичеста, по-грапава гугла и мек или слабо брашнен вкус. Hydnum rufescens има жълтокафява, незонирана гугла с прираснали, а не спускащи се шипчета, докато Abortiporus biennis може да отделя червени капки в младо състояние, но има пореста, а не покрита с шипчета долна страна.",
+      "notes": "Червените капки гутация съдържат атроментин — бензохинонов пигмент с антикоагулантна активност, сравнима с тази на хепарина, както и антибактериална активност срещу Streptococcus pneumoniae. Ектомикоризата ѝ образува плътна, почерняла мантия с дебелостенни, радиално брадавичести хламидоспори, а подземният мицел може да се простира на повече от 3 м от плодните тела, като биоакумулира цезий от горните слоеве на горската почва. Чувствителна към отлагането на азот и нарушаването на местообитанията, тя служи като биоиндикатор за ненарушени иглолистни гори и е включена като застрашена или регионално изчезнала в няколко централно- и северноевропейски държави."
+    },
+    "cs": {
+      "description": "Ektomykorhizní ostnatá houba, která plodí jednotlivě, roztroušeně nebo ve srostlých trsech na kyselých mechových půdách v jehličnatých lesích. Je rozšířená v Severní Americe a v severní a střední Evropě, s ojedinělými nálezy v Íránu a Koreji; za mlada a za vlhka je nezaměnitelná díky jasně červeným kapkám na svém světlém povrchu.",
+      "cap": "Klobouk má průměr 3–10 cm (při srůstu sousedních plodnic až 20 cm); zpočátku tvoří nepravidelnou sametovou bělavou hrudku nebo mělký polštářek, později se rozkládá v klenutý, plochý až mělce nálevkovitý s zvlněným tenkým okrajem. Mladé, aktivně rostoucí klobouky jsou bělavé až světle růžové a typicky vylučují husté, jasně krvavě červené gutační kapky. Stářím plsť mizí, tvorba kapek ustává a nerovný, dolíčkovaný, paprsčitě rýhovaný nebo šupinatý povrch tmavne od středu do růžovohněda, rezavohněda až šedohněda, přičemž okraj zůstává světlejší; otlačená místa pomalu tmavnou do tmavohněda až černa. Rozrůstající se klobouky často obrůstají a pohlcují borové jehličí, větvičky a lodyžky mechů.",
+      "hymenium": "Plodnou spodní stranu tvoří husté, tenké, válcovitě zašpičatělé ostny dlouhé 1–5 mm (nejkratší u okraje klobouku a užší než 1 mm, v hustotě 3–5 ostnů na čtvereční milimetr), které daleko sbíhají na horní část třeně. Zpočátku jsou bílé až narůžověle bílé, se zráním výtrusů tmavnou do růžovohněda, purpurově hněda až šedohněda a za mlada mohou rovněž vylučovat červené kapky. Bazidie jsou kyjovité, čtyřvýtrusné, velké 35–40 × 4,7–6 µm; hyalinní tenkostěnné hyfy dužniny jsou široké 3–4 µm a na přehrádkách nesou přezky.",
+      "stipe": "Třeň je krátký, tlustý a často nepravidelný či deformovaný, celkově dlouhý 0,5–6 cm a tlustý 0,5–3 cm, dole často ztlustlý až hlízovitý a hluboko kořenující v půdě, takže nad zemí vyčnívá pouze 0,1–1 cm. Je zbarvený růžovookrově až červenohnědě jako klobouk; horní část pokrývají sbíhavé ostny, zatímco spodní část je hrubě sametově plstnatá a pevně obrůstá částečky půdy a lesního opadu.",
+      "flesh": "Dužnina je tuhá, korkovitá a vláknitá, stářím tvrdne a poněkud dřevnatí. Je bledě růžovohnědá až rezavohnědá a soustředně pásovaná, často tečkovaná drobnými tmavými skvrnkami a po otlačení slabě červená. Vůně je slabá, lehce nakyslá, nasládlá nebo připomínající ořechy ořechovce (hikory); chuť je silně hořká a palčivě peprná a přetrvává i v usušených plodnicích.",
+      "sporePrint": "Hnědý až matně hnědý. Bazidiospory měří 5–6 × 4–4,7 µm, jsou téměř kulovité až široce elipsoidní s náhlým apikulem, pokryté drobnými bradavkovitými hrbolky, neamyloidní a acyanofilní.",
+      "habitat": "Tvoří ektomykorhizu především s jehličnany – zejména s borovicí, smrkem, douglaskou, jedlí a jedlovcem západním, jen vzácně bývá uváděna u buku – a roste na zemi v mechu a jehličnatém opadu na živinami chudých kyselých půdách. Dává přednost starším, nenarušeným, často horským nebo subalpínským lesům. V Evropě plodí od července do listopadu, zatímco v Severní Americe se objevuje od pozdního léta přes podzim až do poloviny zimy v mírných pobřežních oblastech.",
+      "uses": "Nejedlá; přestože není známa jako jedovatá, její tuhá korkovitá konzistence a silně hořká, palčivě peprná chuť ji činí nepoživatelnou. Je ceněna při barvení textilií houbami – bez mořidla poskytuje béžovou barvu a podle použitého mořidla odstíny modré, zelené nebo hnědé.",
+      "confusion": "Hydnellum ferrugineum za mlada rovněž vylučuje jasně červené kapky, má však tmavší dužninu, mírnou a nikoli palčivě peprnou chuť a na hyfách mu chybějí přezky. Hydnellum pineticola může pod jehličnany vylučovat narůžovělé kapky, má však nepříjemnou, nikoli palčivou chuť, plodí obvykle jednotlivě místo ve srostlých masách a postrádá hlízovitý třeň. Starší hnědé plodnice mohou připomínat Hydnellum scrobiculatum, který má dolíčkovaný, drsnější klobouk a mírnou či slabě moučnou chuť. Hydnum rufescens má žlutohnědý, nepásovaný klobouk s připojenými, nikoli sbíhavými ostny, zatímco Abortiporus biennis může za mlada vylučovat červené kapky, má však pórovitou, nikoli ostnatou spodní stranu.",
+      "notes": "Červené gutační kapky obsahují atromentin, benzochinonové barvivo s antikoagulačním účinkem srovnatelným s heparinem a s antibakteriálním účinkem proti Streptococcus pneumoniae. Její ektomykorhizy vytvářejí hustý, zčernalý plášť se silnostěnnými, paprsčitě bradavčitými chlamydosporami a podzemní mycelium může sahat více než 3 m od plodnic, přičemž bioakumuluje cesium z horních vrstev lesní půdy. Pro citlivost na depozici dusíku a narušování stanovišť slouží jako bioindikátor nenarušených jehličnatých lesů a v několika zemích střední a severní Evropy je vedena jako ohrožený nebo regionálně vyhynulý druh."
+    },
+    "da": {
+      "description": "En ektomykorrhizadannende pigsvamp, som fruktificerer enkeltvis, spredt eller i sammenvoksede klynger på sur, mosrig jord i nåleskove. Den er udbredt i Nordamerika samt Nord- og Centraleuropa — med spredte fund i Iran og Korea — og er umiskendelig som ung og fugtig på grund af de klartrøde dråber, der perler på den lyse overflade.",
+      "cap": "Hatten måler 3–10 cm i bredden (og op til 20 cm, når nærliggende frugtlegemer vokser sammen) og begynder som en uregelmæssig, fløjlsagtig hvidlig klump eller lav pude, før den breder sig til hvælvet, flad eller svagt tragtformet med en bølget, tynd rand. Unge, aktivt voksende hatte er hvidlige til blegt rosa og udskiller typisk tykke, klart blodrøde guttationsdråber. Med alderen slides filten af, dråberne ophører, og den ujævne, grubeformede, radialt furede eller skællede overflade mørkner fra midten til rosabrun, rustbrun eller gråbrun, mens randen forbliver lysere; trykplettede områder bliver langsomt mørkebrune til sortagtige. Under væksten vokser hatten ofte omkring og indkapsler fyrrenåle, kviste og mosstængler.",
+      "hymenium": "Den fertile underside består af tætsiddende, slanke, cylindriske og tilspidsede pigge på 1–5 mm i længden (kortest mod hatranden og under 1 mm brede, med 3–5 pigge pr. kvadratmillimeter), som løber langt ned ad den øverste del af stokken. Oprindeligt hvide til rosahvide mørkner de ved sporemodningen til rosabrune, purpurbrune eller gråbrune og kan også udskille røde dråber som unge. Basidierne er kølleformede, firesporede og måler 35–40 × 4,7–6 µm; de hyaline, tyndvæggede kødhyfer er 3–4 µm brede og bærer øskner ved skillevæggene.",
+      "stipe": "Kort, kraftig og ofte uregelmæssig eller deform, 0,5–6 cm i samlet længde og 0,5–3 cm tyk, hyppigt opsvulmet eller knoldformet forneden og dybt forankret i jorden, så kun 0,1–1 cm rager op over jordoverfladen. Farven er rosabrunlig til rødbrun ligesom hatten; den øverste del er dækket af nedløbende pigge, mens den nederste del er groft fløjlsfiltet og omslutter jordpartikler og skovførne tæt.",
+      "flesh": "Sejt, korkagtigt og trævlet, og med alderen hårdt og noget træagtigt. Blegt rosabrun til rustbrun og koncentrisk zoneret, ofte spættet med bittesmå mørke prikker og svagt rødnende ved tryk. Lugten er svag, let syrlig, sødlig eller mindende om hickorynødder; smagen er intenst bitter og brændende skarp, og den holder sig selv i tørrede eksemplarer.",
+      "sporePrint": "Brunt til mat brunt. Basidiosporerne måler 5–6 × 4–4,7 µm, er næsten kugleformede til bredt ellipsoide med en brat apiculus, dækket af små vorteagtige knuder, inamyloide og acyanofile.",
+      "habitat": "Ektomykorrhizadannende primært med nåletræer — især fyr, gran, douglasgran, ædelgran og vestamerikansk hemlock, og kun sjældent rapporteret med bøg — voksende på jorden blandt mosser og nåleførne på næringsfattig, sur bund. Den foretrækker gamle, uforstyrrede, ofte bjergrige eller subalpine skove. I Europa fruktificerer den fra juli til november, mens den i Nordamerika optræder fra sensommeren gennem efteråret og ind i midtvinteren i milde kystområder.",
+      "uses": "Uspiselig; selvom den ikke vides at være giftig, gør dens seje, korkagtige konsistens og intenst bitre, brændende skarpe smag den uspiselig. Den er værdsat til svampefarvning og giver beige uden bejdse samt nuancer af blåt, grønt eller brunt afhængigt af det anvendte bejdsemiddel.",
+      "confusion": "Hydnellum ferrugineum udskiller ligeledes klartrøde dråber som ung, men har mørkere kød, en mild snarere end brændende skarp smag og mangler øskner på hyferne. Hydnellum pineticola kan udskille rosafarvede dråber under nåletræer, men smager ubehageligt snarere end skarpt, vokser oftest enkeltvis frem for i sammenvoksede masser og mangler knoldformet stok. Modne brune eksemplarer kan ligne Hydnellum scrobiculatum, som har en mere ru og grubeformet hat samt en mild eller svagt melet smag. Hydnum rufescens har en gulbrun, uzoneret hat med tilvoksede frem for nedløbende pigge, mens Abortiporus biennis kan udskille røde dråber som ung, men har en porebærende frem for pigget underside.",
+      "notes": "De røde guttationsdråber indeholder atromentin, et benzokinonpigment med antikoagulerende virkning på niveau med heparin samt antibakteriel aktivitet mod Streptococcus pneumoniae. Dens ektomykorrhizaer danner en tæt, sortfarvet kappe med tykvæggede, radialt vortede klamydosporer, og det underjordiske mycelium kan strække sig over 3 m fra frugtlegemerne, samtidig med at det bioakkumulerer cæsium fra de øvre skovjordslag. Da den er følsom over for kvælstofdeposition og forstyrrelse af voksestedet, fungerer den som bioindikator for uforstyrrede nåleskove og er opført som truet eller regionalt uddød i flere central- og nordeuropæiske lande."
+    },
+    "de": {
+      "description": "Ein ektomykorrhizabildender Stachelporling, der einzeln, gesellig oder in miteinander verwachsenen Gruppen auf sauren, moosigen Böden in Nadelwäldern fruktifiziert. Er ist in Nordamerika sowie in Nord- und Mitteleuropa weit verbreitet – mit vereinzelten Nachweisen im Iran und in Korea – und im jungen, feuchten Zustand an den leuchtend roten Tropfen auf seiner hellen Oberfläche unverwechselbar.",
+      "cap": "Mit einem Durchmesser von 3–10 cm (und bis zu 20 cm, wenn benachbarte Fruchtkörper miteinander verwachsen) beginnt der Hut als unregelmäßiger, samtiger, weißlicher Knollen oder flaches Polster, bevor er sich gewölbt, flach oder flach trichterförmig mit welligem, dünnem Rand ausbreitet. Junge, aktiv wachsende Hüte sind weißlich bis blassrosa und scheiden typischerweise dickflüssige, leuchtend blutrote Guttationstropfen aus. Im Alter nutzt sich der Filz ab, die Tropfenbildung hört auf, und die unebene, grubige, radial gefurchte oder schuppige Oberfläche dunkelt von der Mitte her rosabraun, rostbraun oder graubraun nach, wobei der Rand heller bleibt; Druckstellen verfärben sich langsam dunkelbraun bis schwärzlich. Beim Ausbreiten umwachsen die Hüte häufig Kiefernnadeln, Zweige und Moosstämmchen und schließen sie ein.",
+      "hymenium": "Die fruchtbare Unterseite besteht aus dicht stehenden, schlanken, zylindrisch zugespitzten Stacheln von 1–5 mm Länge (zum Hutrand hin am kürzesten und weniger als 1 mm breit, mit 3–5 Stacheln pro Quadratmillimeter), die weit am oberen Stiel herablaufen. Anfangs weiß bis rosafarben weißlich, dunkeln sie mit der Sporenreife rosabraun, purpurbraun oder graubraun nach und können jung ebenfalls rote Tropfen ausscheiden. Die Basidien sind keulig, viersporig und messen 35–40 × 4,7–6 µm; die hyalinen, dünnwandigen Trama-Hyphen sind 3–4 µm breit und tragen Schnallen an den Septen.",
+      "stipe": "Der Stiel ist kurz, kräftig und oft unregelmäßig oder verformt, insgesamt 0,5–6 cm lang und 0,5–3 cm dick, unten häufig verdickt oder knollig und tief im Boden wurzelnd, sodass nur 0,1–1 cm über die Erdoberfläche ragen. Wie der Hut rosabräunlich bis rotbraun gefärbt, ist der obere Abschnitt von herablaufenden Stacheln bedeckt, während der untere Teil grob samtig-filzig ist und Bodenpartikel sowie Waldstreu fest einschließt.",
+      "flesh": "Das Fleisch ist zäh, korkig und faserig und wird im Alter hart und etwas holzig. Es ist blass rosabraun bis rostbraun und konzentrisch gezont, oft mit winzigen dunklen Pünktchen gesprenkelt und bei Druck leicht rötend. Der Geruch ist schwach, leicht säuerlich, süßlich oder an Hickorynüsse erinnernd; der Geschmack ist intensiv bitter und brennend scharf-pfeffrig und bleibt selbst in getrockneten Exemplaren erhalten.",
+      "sporePrint": "Braun bis mattbraun. Die Basidiosporen messen 5–6 × 4–4,7 µm, sind fast kugelig bis breit ellipsoid mit abgesetztem Apikulus, mit kleinen warzenartigen Höckern besetzt, inamyloid und azyanophil.",
+      "habitat": "Er bildet Ektomykorrhiza vor allem mit Nadelbäumen – besonders Kiefer, Fichte, Douglasie, Tanne und Westlicher Hemlocktanne, nur selten auch bei Buche gemeldet – und wächst am Boden zwischen Moosen und Nadelstreu auf nährstoffarmen, sauren Böden. Er bevorzugt ältere, ungestörte, oft montane oder subalpine Wälder. In Europa fruktifiziert er von Juli bis November, während er in Nordamerika vom Spätsommer über den Herbst bis in den Mittwinter milder Küstenregionen erscheint.",
+      "uses": "Ungenießbar; obwohl nicht als giftig bekannt, machen ihn seine zähe, korkige Beschaffenheit und der intensiv bittere, brennend scharfe Geschmack ungenießbar. Er ist zum Färben mit Pilzen geschätzt und ergibt ohne Beize Beige sowie je nach verwendeter Beize Blau-, Grün- oder Brauntöne.",
+      "confusion": "Hydnellum ferrugineum scheidet jung ebenfalls leuchtend rote Tropfen aus, hat jedoch dunkleres Fleisch, einen milden statt brennend scharfen Geschmack und keine Schnallen an den Hyphen. Hydnellum pineticola kann unter Nadelbäumen rosafarbene Tropfen ausscheiden, schmeckt aber unangenehm statt scharf, fruktifiziert meist einzeln statt in verwachsenen Massen und besitzt keinen knolligen Stiel. Ältere braune Exemplare können Hydnellum scrobiculatum ähneln, der einen grubigen, raueren Hut und einen milden oder schwach mehligen Geschmack hat. Hydnum rufescens besitzt einen lederbraunen, ungezonten Hut mit angewachsenen statt herablaufenden Stacheln, während Abortiporus biennis jung zwar rote Tropfen ausscheiden kann, aber eine porige statt stachelige Unterseite hat.",
+      "notes": "Die roten Guttationstropfen enthalten Atromentin, einen Benzochinon-Farbstoff mit einer dem Heparin vergleichbaren gerinnungshemmenden Wirkung sowie antibakterieller Aktivität gegen Streptococcus pneumoniae. Seine Ektomykorrhizen bilden einen dichten, geschwärzten Mantel mit dickwandigen, radial warzigen Chlamydosporen, und das unterirdische Myzel kann sich mehr als 3 m von den Fruchtkörpern entfernt ausbreiten, wobei es Cäsium aus den oberen Waldbodenschichten bioakkumuliert. Da er empfindlich auf Stickstoffeinträge und Lebensraumstörungen reagiert, dient er als Bioindikator ungestörter Nadelwälder und wird in mehreren mittel- und nordeuropäischen Ländern als gefährdet oder regional ausgestorben geführt."
+    },
+    "en": {
+      "description": "An ectomycorrhizal tooth fungus that fruits singly, scattered, or in fused clusters on acidic, mossy soils in coniferous forests. Widespread across North America and northern and central Europe—with scattered records in Iran and Korea—it is unmistakable when young and moist for the bright red droplets beading on its pale surface.",
+      "cap": "Measuring 3–10 cm across (and up to 20 cm when neighbouring fruit bodies fuse together), the cap starts as an irregular, velvety whitish lump or shallow cushion before expanding to convex, flat, or shallowly funnel-shaped with a wavy, thin margin. Young, actively growing caps are whitish to pale pink and typically exude thick, bright blood-red guttation droplets. With age the felt wears away, the droplets cease, and the uneven, pitted, radially furrowed, or scaly surface darkens from the centre to pinkish-brown, rusty brown, or greyish-brown while retaining a paler margin; bruised areas slowly turn dark brown to blackish. Expanding caps frequently grow around and envelop pine needles, twigs, and moss stems.",
+      "hymenium": "The fertile underside consists of crowded, slender, cylindrical tapering spines 1–5 mm long (shortest toward the cap margin and less than 1 mm wide, with 3–5 spines per square millimetre) that run far down the upper stipe. Initially white to pinkish-white, they darken with spore maturity to pinkish-brown, purplish-brown, or greyish-brown and can also exude red droplets when young. Basidia are club-shaped, four-spored, and measure 35–40 × 4.7–6 µm; the hyaline, thin-walled contextual hyphae are 3–4 µm wide and bear clamp connections at the septa.",
+      "stipe": "Short, stout, and often irregular or deformed, measuring 0.5–6 cm in total length and 0.5–3 cm thick, frequently swollen or bulbous below and rooting deeply in soil so that only 0.1–1 cm shows above ground. Coloured pinkish-buff to reddish-brown like the cap, the upper portion is covered by decurrent spines while the lower part is coarsely velvety-felty and tightly encases soil particles and forest litter.",
+      "flesh": "Tough, corky, and fibrous, becoming hard and somewhat woody in age. Pale pinkish-brown to rusty brown and concentrically zoned, often speckled with minute dark dots and reddening slightly on pressure. The odour is faint, slightly sour, sweetish, or reminiscent of hickory nuts; the taste is intensely bitter and burning peppery, persisting even in dried specimens.",
+      "sporePrint": "Brown to dull brown. Basidiospores are 5–6 × 4–4.7 µm, subglobose to broadly ellipsoid with an abrupt apiculus, covered with small wart-like tubercles, inamyloid, and acyanophilous.",
+      "habitat": "Ectomycorrhizal primarily with conifers—especially pine, spruce, Douglas fir, fir, and western hemlock, and only rarely reported with beech—growing on the ground among mosses and needle litter on nutrient-poor, acidic soils. It favours mature, undisturbed, often mountainous or subalpine forests. Across Europe it fruits from July to November, while in North America it appears from late summer through autumn and into mid-winter along mild coastal regions.",
+      "uses": "Inedible; although not known to be poisonous, its tough, corky texture and intensely bitter, burning peppery taste make it unpalatable. It is prized for mushroom dyeing, producing beige without a mordant and shades of blue, green, or brown depending on the mordant used.",
+      "confusion": "Hydnellum ferrugineum also exudes bright red droplets when young, but has darker flesh, a mild rather than burning peppery taste, and lacks clamp connections on its hyphae. Hydnellum pineticola can exude pinkish droplets under conifers, but tastes unpleasant rather than acrid, usually fruits singly rather than in fused masses, and lacks a bulbous stipe. Mature brown specimens may resemble Hydnellum scrobiculatum, which has a pitted, rougher cap and a mild or faintly farinaceous taste. Hydnum rufescens has a tan, unzoned cap with adnate rather than decurrent spines, while Abortiporus biennis may exude red droplets when young but has a pored rather than spiny underside.",
+      "notes": "The red guttation droplets contain atromentin, a benzoquinone pigment with anticoagulant activity comparable to heparin as well as antibacterial activity against Streptococcus pneumoniae. Its ectomycorrhizae form a dense, blackened mantle with thick-walled, radially warted chlamydospores, and the subterranean mycelium can extend more than 3 m from the fruit bodies while bioaccumulating caesium from upper forest soil layers. Sensitive to nitrogen deposition and habitat disturbance, it serves as a bioindicator of undisturbed conifer forests and is listed as threatened or regionally extinct in several central and northern European countries."
+    },
+    "es": {
+      "description": "Hongo ectomicorrícico con aguijones que fructifica aislado, disperso o en grupos fusionados sobre suelos ácidos y musgosos en bosques de coníferas. Ampliamente distribuido por Norteamérica y el norte y centro de Europa —con registros dispersos en Irán y Corea—, resulta inconfundible cuando es joven y está húmedo por las gotas de color rojo vivo que perlan sobre su superficie pálida.",
+      "cap": "Con un diámetro de 3–10 cm (y hasta 20 cm cuando se fusionan carpóforos vecinos), el sombrero comienza como una masa irregular, aterciopelada y blanquecina o un cojín bajo antes de expandirse a convexo, plano o ligeramente embudado, con margen delgado y ondulado. Los sombreros jóvenes en crecimiento activo son blanquecinos a rosa pálido y suelen exudar gotas espesas de gutación de color rojo sangre brillante. Con la edad el fieltro se desgasta, las gotas cesan y la superficie desigual, foseteada, radialmente surcada o escamosa se oscurece desde el centro hacia el pardo rosáceo, pardo herrumbroso o pardo grisáceo, manteniendo un margen más pálido; las zonas magulladas viran lentamente a pardo oscuro o negruzco. Al crecer, los sombreros envuelven con frecuencia acículas de pino, ramitas y tallos de musgo.",
+      "hymenium": "La cara inferior fértil está formada por aguijones apretados, finos, cilíndricos y afilados, de 1–5 mm de longitud (más cortos hacia el margen del sombrero y de menos de 1 mm de anchura, con 3–5 aguijones por milímetro cuadrado), que descienden largamente por la parte superior del pie. Inicialmente blancos a blanco rosáceos, se oscurecen al madurar las esporas hacia el pardo rosáceo, pardo purpúreo o pardo grisáceo y también pueden exudar gotas rojas en la juventud. Los basidios son claviformes, tetraspóricos y miden 35–40 × 4,7–6 µm; las hifas de la trama, hialinas y de pared delgada, miden 3–4 µm de anchura y presentan fíbulas en los septos.",
+      "stipe": "Corto, robusto y a menudo irregular o deformado, mide 0,5–6 cm de longitud total y 0,5–3 cm de grosor, con frecuencia engrosado o bulboso en la base y profundamente enterrado en el suelo, de modo que solo sobresalen 0,1–1 cm por encima de la superficie. De color ante rosáceo a pardo rojizo como el sombrero, la parte superior está cubierta de aguijones decurrentes, mientras que la inferior es toscamente aterciopelada-afieltrada y engloba firmemente partículas de suelo y hojarasca forestal.",
+      "flesh": "Tenaz, suberosa y fibrosa, volviéndose dura y algo leñosa con la edad. De color pardo rosáceo pálido a pardo herrumbroso y zonada concéntricamente, a menudo salpicada de diminutos puntos oscuros y enrojeciendo ligeramente al presionarla. El olor es débil, ligeramente ácido, dulzón o que recuerda a las nueces de carya; el sabor es intensamente amargo y picante ardiente, persistiendo incluso en ejemplares secos.",
+      "sporePrint": "Parda a pardo apagado. Las basidiosporas miden 5–6 × 4–4,7 µm, son subglobosas a anchamente elipsoidales con un apículo abrupto, cubiertas de pequeños tubérculos verrugosos, inamiloides y acianófilas.",
+      "habitat": "Ectomicorrícico principalmente con coníferas —en especial pino, pícea, abeto de Douglas, abeto y tsuga del Pacífico, y solo rara vez citado con haya—, crece en el suelo entre musgos y acículas sobre suelos ácidos y pobres en nutrientes. Prefiere bosques maduros y no alterados, a menudo montanos o subalpinos. En Europa fructifica de julio a noviembre, mientras que en Norteamérica aparece desde finales del verano hasta el otoño y hasta mediados del invierno en regiones costeras templadas.",
+      "uses": "No comestible; aunque no se conoce que sea tóxico, su textura tenaz y suberosa y su sabor intensamente amargo y picante ardiente lo hacen incomestible. Es apreciado para el teñido con setas, produciendo tonos beige sin mordiente y matices azules, verdes o pardos según el mordiente empleado.",
+      "confusion": "Hydnellum ferrugineum también exuda gotas rojo vivo cuando es joven, pero tiene la carne más oscura, un sabor suave en lugar de picante ardiente y carece de fíbulas en sus hifas. Hydnellum pineticola puede exudar gotas rosáceas bajo coníferas, pero tiene un sabor desagradable en vez de acre, suele fructificar aislado y no en masas fusionadas, y carece de pie bulboso. Los ejemplares pardos maduros pueden parecerse a Hydnellum scrobiculatum, que presenta un sombrero más rugoso y foseteado y un sabor suave o débilmente harinoso. Hydnum rufescens tiene un sombrero pardo acanelado sin zonas y aguijones adnatos en lugar de decurrentes, mientras que Abortiporus biennis puede exudar gotas rojas de joven pero posee poros en la cara inferior en vez de aguijones.",
+      "notes": "Las gotas rojas de gutación contienen atromentina, un pigmento benzoquinónico con actividad anticoagulante comparable a la de la heparina y actividad antibacteriana frente a Streptococcus pneumoniae. Sus ectomicorrizas forman un manto denso y ennegrecido con clamidosporas de pared gruesa y verrugas radiales, y el micelio subterráneo puede extenderse a más de 3 m de los carpóforos mientras bioacumula cesio de las capas superiores del suelo forestal. Sensible a la deposición de nitrógeno y a la alteración del hábitat, sirve como bioindicador de bosques de coníferas inalterados y figura como amenazado o regionalmente extinto en varios países de Europa central y septentrional."
+    },
+    "et": {
+      "description": "Ektomükoriisat moodustav narmikseen, mis viljub üksikult, hajusalt või kokkukasvanud kogumikena happelistel samblarohketel okasmetsamuldadel. See on laialt levinud Põhja-Ameerikas ning Põhja- ja Kesk-Euroopas – üksikute leidudega Iraanis ja Koreas – ning on noorena ja niiskena eksimatult äratuntav heledal pinnal pärlendavate erepunaste tilkade järgi.",
+      "cap": "Kübar on 3–10 cm laiune (ja kuni 20 cm, kui naaberviljakehad kasvavad kokku); alguses on see ebakorrapärane sametine valkjas mügarik või madal padjand, enne kui laieneb kumeraks, lamedaks või madalalt lehtrikujuliseks, lainja ja õhukese servaga. Noored, aktiivselt kasvavad kübarad on valkjad kuni kahvaturoosad ja eritavad tavaliselt pakse, ere-veripunaseid gutatsioonitilku. Vananedes kulub viltjas kate maha, tilkade eritumine lakkab ning ebaühtlane, lohklik, radiaalselt vaoline või soomuseline pind tumeneb keskelt roosakaspruuniks, roostepruuniks või hallikaspruuniks, jättes serva heledamaks; vigastatud kohad värvuvad aeglaselt tumepruuniks kuni mustjaks. Laienevad kübarad kasvavad sageli ümber männiokaste, oksakeste ja samblavarte, haarates need endasse.",
+      "hymenium": "Viljakas alapind koosneb tihedatest, peenikestest, silinderjalt ahenevatest 1–5 mm pikkustest narmastest (kübara serva pool lühemad ja alla 1 mm laiad, 3–5 narmast ruutmillimeetri kohta), mis laskuvad kaugele jala ülaosale. Algul valged kuni roosakasvalged narmad tumenevad eoste valmides roosakaspruuniks, purpurpruuniks või hallikaspruuniks ning võivad noorena samuti punaseid tilku eritada. Basiidiumid on nuikujulised, neljaeosega ja mõõtmetega 35–40 × 4,7–6 µm; hüaliinsed õhukeseseinalised seeneliha hüüfid on 3–4 µm laiad ja nende vaheseintel esinevad pandlad.",
+      "stipe": "Jalg on lühike, jässakas ja sageli ebakorrapärane või väärarenenud, kogupikkusega 0,5–6 cm ja läbimõõduga 0,5–3 cm, alt sageli paisunud või muguljas ning ulatub sügavale mulda nii, et maapinnast paistab välja vaid 0,1–1 cm. Värvuselt on see kübara sarnaselt roosakasbeež kuni punakaspruun; ülaosa katavad laskuvad narmad, alaosa on aga jämedalt sametiselt viltjas ning seob tihedalt mullaosakesi ja metsakõdu.",
+      "flesh": "Seeneliha on sitke, korkjas ja kiuline, muutudes vananedes kõvaks ja mõnevõrra puitunuks. See on kahvatult roosakaspruun kuni roostepruun ja kontsentriliselt vöödiline, sageli täpikestena kaetud tillukeste tumedate punktidega ning vajutamisel kergelt punetav. Lõhn on nõrk, kergelt hapukas, magusapoolne või meenutab hikkoripähkleid; maitse on tugevalt kibe ja põletavalt kibe-terav ning püsib isegi kuivatatud eksemplaridel.",
+      "sporePrint": "Pruun kuni tuhmpruun. Basidiospoorid on 5–6 × 4–4,7 µm, peaaegu kerajad kuni laialt ellipsoidsed järsu apikulusega, kaetud väikeste näsajate köbrukestega, inamüloidsed ja atsüanofiilsed.",
+      "habitat": "Ektomükoriisat moodustav peamiselt okaspuudega – eriti männi, kuuse, ebatsuuga, nulu ja läänetsuugaga, harva on teda märgitud ka pöögiga – kasvades maapinnal sammalde ja okkakõdu sees toitainevaestel, happelistel muldadel. See eelistab küpseid, puutumatuid, sageli mägi- või subalpiinseid metsi. Euroopas viljub juulist novembrini, Põhja-Ameerikas aga hilissuvest läbi sügise ning pehmetel rannikualadel kuni kesktalveni.",
+      "uses": "Mittesöödav; kuigi seda ei peeta mürgiseks, muudavad sitke, korkjas tekstuur ning tugevalt kibe ja põletavalt terav maitse selle söömiskõlbmatuks. Seda hinnatakse seenega värvimisel, kuna see annab ilma peitsita beeži tooni ning olenevalt kasutatavast peitsist siniseid, rohelisi või pruune varjundeid.",
+      "confusion": "Hydnellum ferrugineum eritab samuti noorena erepunaseid tilku, kuid sellel on tumedam seeneliha, mahe, mitte põletavalt terav maitse ning hüüfidel puuduvad pandlad. Hydnellum pineticola võib okaspuude all eritada roosakaid tilku, kuid on pigem ebameeldiva kui kibeda maitsega, viljub tavaliselt üksikult, mitte kokkukasvanud massidena, ja sellel puudub muguljas jalg. Küpsed pruunid eksemplarid võivad meenutada liiki Hydnellum scrobiculatum, millel on lohklikum, karedam kübar ning mahe või nõrgalt jahune maitse. Liigil Hydnum rufescens on kollakaspruun vöötideta kübar ning külge kasvanud, mitte laskuvad narmad, samas kui Abortiporus biennis võib noorena eritada punaseid tilku, kuid selle alapind on poorne, mitte narmaline.",
+      "notes": "Punased gutatsioonitilgad sisaldavad atromentiini, bensokinoonpigmenti, millel on hepariiniga võrreldav vere hüübimist pärssiv toime ning antibakteriaalne toime bakteri Streptococcus pneumoniae vastu. Selle ektomükoriisa moodustab tiheda mustunud mantli paksuseinaliste, radiaalselt näsaliste klamüdospooridega ning maa-alune mütseel võib ulatuda viljakehadest kaugemale kui 3 m, bioakumuleerides metsamulla ülemistest kihtidest tseesiumi. Lämmastikusaaste ja elupaiga häiringute suhtes tundlikuna toimib see puutumatute okasmetsade bioindikaatorina ning on mitmes Kesk- ja Põhja-Euroopa riigis arvatud ohustatud või piirkondlikult välja surnud liikide hulka."
+    },
+    "fa": {
+      "description": "قارچی خاردار و اکتومیکوریز است که به‌صورت تکی، پراکنده یا در دسته‌های به‌هم‌چسبیده بر روی خاک‌های اسیدی و خزه‌دار در جنگل‌های سوزنی‌برگ میوه می‌دهد. در سراسر آمریکای شمالی و اروپای شمالی و مرکزی گسترده است — با گزارش‌های پراکنده در ایران و کره — و در حالت جوان و مرطوب به‌سبب قطره‌های قرمز درخشانی که بر سطح کم‌رنگ آن می‌نشیند، کاملاً متمایز و قابل تشخیص است.",
+      "cap": "کلاهک با عرض ۳–۱۰ سانتی‌متر (و تا ۲۰ سانتی‌متر هنگام جوش خوردن اندام‌های میوه‌ای مجاور به یکدیگر) ابتدا به‌صورت توده‌ای سفیدرنگ، مخملی و نامنظم یا بالشتکی کم‌عمق شکل می‌گیرد و سپس به حالت محدب، مسطح یا قیفی کم‌عمق با لبه‌ای موج‌دار و نازک باز می‌شود. کلاهک‌های جوان و در حال رشد، سفیدرنگ تا صورتی کم‌رنگ هستند و معمولاً قطره‌های غلیظ و درخشان قرمزِ خونی ناشی از تعرق (گوتاسیون) ترشح می‌کنند. با افزایش سن، پوشش نمدی ساییده می‌شود، ترشح قطره‌ها متوقف می‌گردد و سطح ناهموار، حفره‌دار، دارای شیارهای شعاعی یا فلس‌دار از مرکز به قهوه‌ای صورتی، قهوه‌ای زنگاری یا قهوه‌ای خاکستری تیره می‌شود، در حالی که لبه روشن‌تر باقی می‌ماند؛ بخش‌های کوفته به‌آرامی قهوه‌ای تیره تا سیاه‌فام می‌شوند. کلاهک‌های در حال گسترش اغلب به دور سوزن‌های کاج، شاخک‌ها و ساقه‌های خزه رشد کرده و آن‌ها را در بر می‌گیرند.",
+      "hymenium": "سطح زیرین بارور از خارهای متراکم، باریک، استوانه‌ای و نوک‌تیز به طول ۱–۵ میلی‌متر تشکیل شده است (در نزدیکی لبه کلاهک کوتاه‌تر و با عرض کمتر از ۱ میلی‌متر، و دارای ۳–۵ خار در هر میلی‌متر مربع) که تا پایین بخش بالایی ساقه امتداد می‌یابند. این خارها در ابتدا سفید تا سفیدِ صورتی هستند و با رسیدن هاگ‌ها به قهوه‌ای صورتی، قهوه‌ای ارغوانی یا قهوه‌ای خاکستری تیره می‌شوند و در جوانی نیز ممکن است قطره‌های قرمز ترشح کنند. بازیدی‌ها گرزمانند، چهارهاگی و به ابعاد ۳۵–۴۰ × ۴٫۷–۶ میکرومتر هستند؛ هیف‌های شفاف و نازک‌دیواره بافت، ۳–۴ میکرومتر عرض دارند و در دیواره‌های عرضی دارای اتصالات قلاب‌دار هستند.",
+      "stipe": "ساقه کوتاه، کلفت و اغلب نامنظم یا بدشکل است؛ طول کل آن ۰٫۵–۶ سانتی‌متر و ضخامتش ۰٫۵–۳ سانتی‌متر است، اغلب در پایین متورم یا پیازی‌شکل بوده و چنان عمیق در خاک فرو می‌رود که تنها ۰٫۱–۱ سانتی‌متر آن بالای زمین دیده می‌شود. رنگ آن مانند کلاهک از نخودی صورتی تا قهوه‌ای مایل به قرمز است؛ بخش بالایی با خارهای پایین‌رو پوشیده شده، در حالی که بخش پایینی به‌صورت زبر مخملی-نمدی بوده و ذرات خاک و لاشبرگ جنگل را محکم در بر می‌گیرد.",
+      "flesh": "گوشت سفت، چوب‌پنبه‌ای و رشته‌ای است و با افزایش سن سخت و تا حدی چوبی می‌شود. به رنگ قهوه‌ای صورتی کم‌رنگ تا قهوه‌ای زنگاری با نوارهای هم‌مرکز است، اغلب با نقطه‌های ریز تیره خال‌دار شده و با فشار اندکی سرخ می‌شود. بوی آن ضعیف، کمی ترش، شیرین‌مانند یا یادآور گردوی هیکوری است؛ طعم آن به‌شدت تلخ و تندِ فلفلی و سوزاننده است که حتی در نمونه‌های خشک‌شده نیز باقی می‌ماند.",
+      "sporePrint": "نقش هاگ قهوه‌ای تا قهوه‌ای کدر است. بازیدیوسپورها ۵–۶ × ۴–۴٫۷ میکرومتر، نزدیک به کروی تا بیضوی پهن با آپیکولوس برجسته و ناگهانی، پوشیده از برجستگی‌های کوچک زگیل‌مانند، غیرآمیلوئید و غیرسیانوفیل هستند.",
+      "habitat": "عمدتاً با درختان سوزنی‌برگ — به‌ویژه کاج، نوئل، صنوبر داگلاس، نراد و شوکران غربی و تنها به‌ندرت با راش — همزیستی اکتومیکوریز دارد و روی زمین میان خزه‌ها و لاشبرگ سوزنی در خاک‌های اسیدی و فقیر از مواد مغذی می‌روید. جنگل‌های بالغ، دست‌نخورده و اغلب کوهستانی یا نیمه‌آلپی را ترجیح می‌دهد. در سراسر اروپا از ژوئیه تا نوامبر میوه می‌دهد، در حالی که در آمریکای شمالی از اواخر تابستان در طول پاییز و در مناطق ساحلی معتدل تا میانه زمستان ظاهر می‌شود.",
+      "uses": "غیرخوراکی است؛ هرچند سمی بودن آن شناخته نشده، بافت سفت و چوب‌پنبه‌ای و طعم به‌شدت تلخ و تندِ سوزاننده‌اش آن را ناخوشایند و غیرقابل خوردن می‌کند. برای رنگرزی با قارچ ارزشمند است و بدون دندانه‌دهنده رنگ بژ و بسته به دندانه‌دهنده به‌کاررفته، طیف‌هایی از آبی، سبز یا قهوه‌ای تولید می‌کند.",
+      "confusion": "گونه Hydnellum ferrugineum نیز در جوانی قطره‌های قرمز درخشان ترشح می‌کند، اما گوشت تیره‌تری دارد، طعم آن ملایم است نه تندِ فلفلی و در هیف‌هایش اتصالات قلاب‌دار وجود ندارد. Hydnellum pineticola می‌تواند زیر سوزنی‌برگ‌ها قطره‌های صورتی ترشح کند، اما طعمش ناخوشایند است نه گس و سوزاننده، معمولاً به‌جای توده‌های به‌هم‌چسبیده به‌صورت تکی میوه می‌دهد و ساقه پیازی‌شکل ندارد. نمونه‌های قهوه‌ای بالغ ممکن است شبیه Hydnellum scrobiculatum باشند که کلاهکی حفره‌دارتر و زبرتر و طعمی ملایم یا اندکی آردی دارد. Hydnum rufescens کلاهکی قهوه‌ای روشن و بدون نوارهای هم‌مرکز با خارهای متصل به ساقه به‌جای خارهای پایین‌رو دارد، در حالی که Abortiporus biennis ممکن است در جوانی قطره‌های قرمز ترشح کند، اما سطح زیرین آن به‌جای خاردار بودن، روزنه‌دار است.",
+      "notes": "قطره‌های قرمز تعرق حاوی آترومنتین هستند؛ رنگدانه‌ای از دسته بنزوکینون‌ها با فعالیت ضدانعقادی قابل مقایسه با هپارین و نیز فعالیت ضدباکتریایی علیه Streptococcus pneumoniae. اکتومیکوریزهای آن پوششی متراکم و سیاه‌شده با کلامیدوسپورهای ضخیم‌دیواره و دارای زگیل‌های شعاعی تشکیل می‌دهند و میسلیوم زیرزمینی می‌تواند بیش از ۳ متر از اندام‌های میوه‌ای گسترش یابد و ضمن آن سزیم را از لایه‌های بالایی خاک جنگل تجمع زیستی دهد. به دلیل حساسیت به رسوب نیتروژن و تخریب زیستگاه، به‌عنوان شاخص زیستی جنگل‌های سوزنی‌برگ دست‌نخورده عمل می‌کند و در چندین کشور اروپای مرکزی و شمالی به‌عنوان گونه در معرض تهدید یا منقرض‌شده منطقه‌ای فهرست شده است."
+    },
+    "fi": {
+      "description": "Ektomykorritsainen orakassieni, jonka itiöemät kasvavat yksittäin, hajallaan tai yhteen kasvaneina ryhminä happamilla, sammaleisilla mailla havumetsissä. Laji on laajalle levinnyt Pohjois-Amerikassa sekä Pohjois- ja Keski-Euroopassa – ja siitä on hajahavaintoja myös Iranista ja Koreasta – ja se on nuorena ja kosteana erehtymätön vaalealle pinnalleen helmeilevien kirkkaanpunaisten pisaroiden ansiosta.",
+      "cap": "Lakki on 3–10 cm leveä (ja jopa 20 cm, kun vierekkäiset itiöemät kasvavat yhteen). Se alkaa epäsäännöllisenä, samettisen valkeahkona möykkynä tai matalana tyynynä, kunnes laajenee kuperaksi, laakeaksi tai matalan suppilomaiseksi ja saa aaltoilevan, ohuen reunan. Nuoret, aktiivisesti kasvavat lakit ovat valkeahkoja tai vaaleanpunertavia ja erittävät tyypillisesti paksuja, kirkkaan verenpunaisia guttaatiopisaroita. Iän myötä huopapeite kuluu pois, pisaroiden eritys lakkaa ja epätasainen, kuoppainen, säteittäisesti uurtunut tai suomuinen pinta tummenee keskustasta alkaen punaruskeaksi, ruosteenruskeaksi tai harmaanruskeaksi reunan jäädessä vaaleammaksi; kolhiintuneet kohdat tummuvat hitaasti tummanruskeiksi tai mustahkoiksi. Kasvavat lakit ympäröivät ja sulkevat sisäänsä usein männynneulasia, oksia ja sammalen varsia.",
+      "hymenium": "Itiölavallinen alapinta koostuu tiheistä, ohuista, lieriömäisen suippenevista piikeistä, jotka ovat 1–5 mm pitkiä (lyhimpiä lakin reunaa kohti ja alle 1 mm leveitä, tiheydeltään 3–5 piikkiä neliömillimetrillä) ja johteisia pitkälle jalan yläosaan. Aluksi valkoiset tai punertavanvalkoiset piikit tummuvat itiöiden kypsyessä punaruskeiksi, purppuranruskeiksi tai harmaanruskeiksi ja voivat myös erittää punaisia pisaroita nuorena. Basidit ovat nuijamaisia, neli-itiöisiä ja kooltaan 35–40 × 4,7–6 µm; mallon läpikuultavat, ohutseinäiset rihmat ovat 3–4 µm leveitä ja niiden väliseinissä on sinkilöitä.",
+      "stipe": "Jalka on lyhyt, tukeva ja usein epäsäännöllinen tai epämuodostunut, kokonaispituudeltaan 0,5–6 cm ja paksuudeltaan 0,5–3 cm, usein alaosastaan pullea tai mukulamainen ja syvälle maahan juurtunut niin, että maanpinnan yläpuolella näkyy vain 0,1–1 cm. Väriltään se on lakin tavoin vaalean punaruskea tai punaruskea; yläosaa peittävät johteiset piikit, kun taas alaosa on karkean samettihuopainen ja sitoo tiukasti maahiukkasia ja metsäkariketta.",
+      "flesh": "Malto on sitkeää, korkkimaista ja säikeistä, ja muuttuu iän myötä kovaksi ja hieman puumaiseksi. Se on vaalean punaruskeaa tai ruosteenruskeaa ja samankeskisesti vyöhykkeistä, usein pienten tummien pisteiden kirjoma ja painettaessa heikosti punertuvaa. Haju on heikko, hieman hapan, makeahko tai hikkoripähkinää muistuttava; maku on voimakkaan karvas ja polttavan kirpeä, ja säilyy jopa kuivatuissa näytteissä.",
+      "sporePrint": "Ruskea tai himmeän ruskea. Basidioitiöt ovat 5–6 × 4–4,7 µm, lähes pallomaisia tai leveän soikeita ja niissä on jyrkkä apikulus; ne ovat pienten nystymäisten kyhmyjen peittämiä, inamyloideja ja asyanofiilisia.",
+      "habitat": "Ektomykorritsainen pääasiassa havupuiden – erityisesti männyn, kuusen, douglaskuusen, pihdan ja lännenhemlokin, ja vain harvoin pyökin – kanssa, kasvaen maassa sammalten ja neulaskarikkeen seassa niukkaravinteisilla, happamilla mailla. Laji suosii varttuneita, koskemattomia ja usein vuoristo- tai subalpiinisia metsiä. Euroopassa se tuottaa itiöemiä heinäkuusta marraskuuhun, kun taas Pohjois-Amerikassa sitä esiintyy loppukesästä syksyn läpi keskitalveen saakka leudoilla rannikkoseuduilla.",
+      "uses": "Syötäväksi kelpaamaton; vaikka lajin ei tiedetä olevan myrkyllinen, sen sitkeä, korkkimainen rakenne ja voimakkaan karvas, polttavan kirpeä maku tekevät siitä syömäkelvottoman. Sitä arvostetaan sienivärjäyksessä, jossa se antaa ilman puretusainetta beigen sävyn sekä puretusaineesta riippuen sinisen, vihreän tai ruskean sävyjä.",
+      "confusion": "Hydnellum ferrugineum erittää myös nuorena kirkkaanpunaisia pisaroita, mutta sen malto on tummempaa, maku mieto eikä polttavan kirpeä, ja sen rihmoilta puuttuvat sinkilät. Hydnellum pineticola voi erittää vaaleanpunertavia pisaroita havupuiden alla, mutta sen maku on epämiellyttävä eikä kirpeä, se kasvaa yleensä yksittäin eikä yhteen kasvaneina massoina, ja siltä puuttuu mukulamainen jalka. Kypsät ruskeat itiöemät voivat muistuttaa lajia Hydnellum scrobiculatum, jolla on kuoppaisempi, karkeampi lakki ja mieto tai heikosti jauhomainen maku. Lajilla Hydnum rufescens on kellanruskea, vyöhykkeetön lakki ja tasatyviset eikä johteiset piikit, kun taas Abortiporus biennis voi erittää nuorena punaisia pisaroita, mutta sen alapinta on pillinen eikä piikkinen.",
+      "notes": "Punaiset guttaatiopisarat sisältävät atromentiinia, bentsokinonipigmenttiä, jolla on hepariiniin verrattava antikoagulanttivaikutus sekä antibakteerinen vaikutus Streptococcus pneumoniae -bakteeria vastaan. Lajin ektomykorritsat muodostavat tiheän, mustuneen vaipan, jossa on paksuseinäisiä, säteittäisesti nystyisiä klamydosporeja, ja maanalainen rihmasto voi ulottua yli 3 m etäisyydelle itiöemistä samalla kun se kerää cesiumia metsämaan pintakerroksista. Typpilaskeumalle ja elinympäristön häiriöille herkkänä laji toimii koskemattomien havumetsien bioindikaattorina, ja se on luokiteltu uhanalaiseksi tai alueellisesti hävinneeksi useissa Keski- ja Pohjois-Euroopan maissa."
+    },
+    "fr": {
+      "description": "Champignon ectomycorhizien à aiguillons qui fructifie isolément, en groupes épars ou en amas soudés sur les sols acides et moussus des forêts de conifères. Répandu en Amérique du Nord ainsi qu'en Europe septentrionale et centrale, avec des mentions éparses en Iran et en Corée, il est reconnaissable entre tous à l'état jeune et humide grâce aux gouttelettes rouge vif qui perlent sur sa surface pâle.",
+      "cap": "Mesurant 3–10 cm de diamètre (et jusqu'à 20 cm lorsque des sporophores voisins se soudent entre eux), le chapeau débute sous la forme d'une masse irrégulière, veloutée et blanchâtre ou d'un coussinet peu élevé avant de s'étaler en forme convexe, plane ou légèrement en entonnoir, avec une marge mince et ondulée. Les jeunes chapeaux en croissance active sont blanchâtres à rose pâle et exsudent généralement d'épaisses gouttelettes de guttation d'un rouge sang vif. Avec l'âge, le feutrage s'use, l'exsudation cesse et la surface inégale, criblée de fossettes, sillonnée radialement ou écailleuse fonce à partir du centre vers le brun rosé, le brun rouille ou le brun grisâtre tout en conservant une marge plus pâle ; les zones froissées virent lentement au brun foncé à noirâtre. En s'élargissant, le chapeau englobe fréquemment des aiguilles de pin, des brindilles et des tiges de mousse.",
+      "hymenium": "La face inférieure fertile est constituée d'aiguillons serrés, fins, cylindriques et effilés, longs de 1–5 mm (les plus courts près de la marge du chapeau et larges de moins de 1 mm, à raison de 3–5 aiguillons par millimètre carré), qui descendent longuement sur le haut du pied. D'abord blancs à blanc rosé, ils foncent à maturité des spores vers le brun rosé, le brun pourpré ou le brun grisâtre et peuvent également exsuder des gouttelettes rouges chez les jeunes spécimens. Les basides sont claviformes, tétrasporiques et mesurent 35–40 × 4,7–6 µm ; les hyphes de la trame, hyalines et à paroi mince, sont larges de 3–4 µm et portent des boucles aux cloisons.",
+      "stipe": "Court, trapu et souvent irrégulier ou déformé, il mesure 0,5–6 cm de longueur totale pour 0,5–3 cm d'épaisseur, souvent renflé ou bulbeux à la base et profondément enraciné dans le sol de sorte que seuls 0,1–1 cm apparaissent en surface. Coloré de chamois rosé à brun rougeâtre comme le chapeau, il est recouvert d'aiguillons décurrents dans sa partie supérieure, tandis que sa base est grossièrement veloutée-feutrée et englobe étroitement les particules de sol et la litière forestière.",
+      "flesh": "Tenace, subéreuse et fibreuse, devenant dure et quelque peu ligneuse avec l'âge. Brun rosé pâle à brun rouille et zonée concentriquement, elle est souvent mouchetée de minuscules points sombres et rougit légèrement à la pression. L'odeur est faible, légèrement acidulée, douceâtre ou rappelant la noix de caryer ; la saveur est intensément amère et âcre-poivrée, persistant même sur les spécimens séchés.",
+      "sporePrint": "Brune à brun terne. Les basidiospores mesurent 5–6 × 4–4,7 µm, sont subglobuleuses à largement ellipsoïdes avec un apicule brusque, couvertes de petits tubercules verruqueux, inamyloïdes et acyanophiles.",
+      "habitat": "Ectomycorhizien principalement avec les conifères — en particulier le pin, l'épicéa, le douglas, le sapin et la pruche de l'Ouest, et très rarement signalé sous le hêtre —, il pousse au sol parmi les mousses et la litière d'aiguilles sur des sols acides et pauvres en nutriments. Il affectionne les forêts matures et non perturbées, souvent montagnardes ou subalpines. En Europe, il fructifie de juillet à novembre, tandis qu'en Amérique du Nord il apparaît de la fin de l'été à l'automne et jusqu'au cœur de l'hiver dans les régions côtières douces.",
+      "uses": "Non comestible ; bien qu'il ne soit pas connu pour être toxique, sa chair tenace et subéreuse ainsi que sa saveur intensément amère et brûlante le rendent immangeable. Il est prisé pour la teinture aux champignons, donnant du beige sans mordant et des teintes de bleu, de vert ou de brun selon le mordant utilisé.",
+      "confusion": "Hydnellum ferrugineum exsude également des gouttelettes rouge vif lorsqu'il est jeune, mais sa chair est plus foncée, sa saveur est douce plutôt que brûlante-poivrée et ses hyphes sont dépourvues de boucles. Hydnellum pineticola peut exsuder des gouttelettes rosées sous les conifères, mais sa saveur est désagréable sans être âcre, il fructifie généralement de manière isolée plutôt qu'en masses soudées et son pied n'est pas bulbeux. Les exemplaires bruns matures peuvent ressembler à Hydnellum scrobiculatum, qui possède un chapeau plus rugueux et alvéolé et une saveur douce ou faiblement farineuse. Hydnum rufescens présente un chapeau ocre non zoné à aiguillons adnés plutôt que décurrents, tandis qu'Abortiporus biennis peut exsuder des gouttelettes rouges dans sa jeunesse mais possède une face inférieure porée et non aiguillonnée.",
+      "notes": "Les gouttelettes rouges de guttation contiennent de l'atromentine, un pigment benzoquinonique présentant une activité anticoagulante comparable à celle de l'héparine ainsi qu'une activité antibactérienne contre Streptococcus pneumoniae. Ses ectomycorhizes forment un manteau dense et noirci muni de chlamydospores à paroi épaisse et à verrues radiales, et le mycélium souterrain peut s'étendre à plus de 3 m des sporophores tout en bioaccumulant le césium présent dans les couches supérieures du sol forestier. Sensible aux dépôts azotés et à la perturbation de son habitat, il sert de bioindicateur des forêts de conifères intactes et figure parmi les espèces menacées ou régionalement éteintes dans plusieurs pays d'Europe centrale et septentrionale."
+    },
+    "he": {
+      "description": "פטריית שיניים אקטומיקוריזית הגדלה כיחידה, בפזור או בצברים מאוחים על קרקעות חומציות עטורות טחב ביערות מחטניים. היא נפוצה ברחבי אמריקה הצפונית ובצפון אירופה ומרכזה — עם תיעודים פזורים באיראן ובקוריאה — וקלה במיוחד לזיהוי כשהיא צעירה ולחה בזכות הטיפות האדומות העזות הנקוות על פני השטח החיוורים שלה.",
+      "cap": "רוחב הכובע 3–10 ס\"מ (ועד 20 ס\"מ כאשר גופי פרי סמוכים מתאחים זה לזה); הוא מתחיל כגוש לבנבן קטיפתי בלתי סדיר או ככרית רדודה לפני שהוא מתפשט לצורה קמורה, שטוחה או משפכית רדודה בעלת שוליים גליים ודקים. כובעים צעירים הגדלים באופן פעיל הם לבנבנים עד ורודים חיוורים ומפרישים בדרך כלל טיפות דמיעה (גוטציה) סמיכות בצבע אדום דם עז. עם ההתבגרות השכבה הלבדית נשחקת, הטיפות פוסקות, והמשטח הבלתי אחיד, הגומתי, המחורץ רדיאלית או הקשקשי מתכהה מן המרכז לחום-ורדרד, חום-חלודה או חום-אפרפר תוך שמירה על שוליים בהירים יותר; אזורים חבולים מתכהים באיטיות לחום כהה עד שחור. כובעים מתרחבים גדלים לעיתים קרובות סביב מחטי אורן, זרדים וגבעולי טחב ועוטפים אותם.",
+      "hymenium": "הצד התחתון הפורה מורכב משיניים צפופות, דקות, גליליות ומחודדות באורך 1–5 מ\"מ (הקצרות ביותר קרוב לשולי הכובע ורוחבן פחות מ-1 מ\"מ, עם 3–5 שיניים למילימטר רבוע) היורדות רחוק לאורך חלקה העליון של הרגל. בתחילה הן לבנות עד לבנות-ורדרדות, ועם הבשלת הנבגים הן מתכהות לחום-ורדרד, חום-סגלגל או חום-אפרפר, וגם הן עשויות להפריש טיפות אדומות בצעירותן. הבסידיות דמויות אלה, בעלות ארבעה נבגים, וממדיהן 35–40 × 4.7–6 µm; קורי הבשר השקופים ודקי-הדופן רוחבם 3–4 µm ונושאים חיבורי אבזם במחיצות.",
+      "stipe": "הרגל קצרה, עבה ולעיתים קרובות בלתי סדירה או מעוותת, באורך כולל של 0.5–6 ס\"מ ובעובי 0.5–3 ס\"מ; היא נפוחה או בצלית לעיתים תכופות בחלקה התחתון ומשתרשת עמוק בקרקע כך שרק 0.1–1 ס\"מ בולטים מעל פני האדמה. צבעה בז'-ורדרד עד חום-אדמדם כמו הכובע; חלקה העליון מכוסה בשיניים גולשות, בעוד חלקה התחתון קטיפתי-לבדי גס ועוטף בחוזקה חלקיקי קרקע ופסולת יער.",
+      "flesh": "הבשר קשיח, שעם-דמוי וסיבי, והופך קשה ומעט עצי עם ההתבגרות. צבעו חום-ורדרד חיוור עד חום-חלודה עם אזורים קונצנטריים, לעיתים קרובות מנוקד בנקודות כהות זעירות ומאדים קלות בלחיצה. הריח קלוש, מעט חמצמץ, מתקתק או מזכיר אגוזי היקורי; הטעם מר מאוד וחריף-פלפלי צורב, והוא נותר גם בדגימות מיובשות.",
+      "sporePrint": "הדפס הנבגים חום עד חום עמום. הבסידיוספורים בגודל 5–6 × 4–4.7 µm, כמעט כדוריים עד אליפסואידיים רחבים בעלי אפיקולוס חד, מכוסים בגבשושיות זעירות דמויות יבלות, אינם עמילניים ואינם ציאנופיליים.",
+      "habitat": "אקטומיקוריזית בעיקר עם עצי מחט — במיוחד אורן, אשוחית, אשוח דאגלס, אשוח וצוגה מערבית, ורק לעיתים נדירות דווחה עם אשור — וגדלה על הקרקע בין טחבים ומרבד מחטים בקרקעות חומציות דלות בחומרי הזנה. היא מעדיפה יערות בוגרים ובלתי מופרעים, לרוב הרריים או תת-אלפיניים. ברחבי אירופה היא מניבה גופי פרי מיולי עד נובמבר, ואילו באמריקה הצפונית היא מופיעה מסוף הקיץ לאורך הסתיו ועד אמצע החורף באזורי חוף ממוזגים.",
+      "uses": "לא למאכל; אף שאינה ידועה כרעילה, מרקמה הקשיח דמוי השעם וטעמה המר מאוד והחריף-פלפלי הצורב הופכים אותה לבלתי אכילה. היא מוערכת לצביעה בפטריות, ומפיקה גוון בז' ללא צבען מקבע וגוונים של כחול, ירוק או חום בהתאם למקבע המשמש.",
+      "confusion": "Hydnellum ferrugineum מפריש אף הוא טיפות אדומות עזות בצעירותו, אך בשרו כהה יותר, טעמו עדין ולא חריף-פלפלי צורב, ולקוריו חסרים חיבורי אבזם. Hydnellum pineticola עשוי להפריש טיפות ורדרדות תחת עצי מחט, אך טעמו בלתי נעים ולא צורב, הוא מניב בדרך כלל גופי פרי יחידים ולא גושים מאוחים, ואין לו רגל בצלית. פרטים בוגרים חומים עשויים להזכיר את Hydnellum scrobiculatum, שלו כובע גומתי ומחוספס יותר וטעם עדין או קמחי קלות. ל-Hydnum rufescens כובע חום-בהיר חסר אזורים קונצנטריים עם שיניים צמודות ולא גולשות על הרגל, ואילו Abortiporus biennis עשוי להפריש טיפות אדומות בצעירותו אך צידו התחתון נקבובי ולא משונן.",
+      "notes": "טיפות הדמיעה האדומות מכילות אטרומנטין, פיגמנט בנזוקינוני בעל פעילות נוגדת קרישה המשתווה להפרין וכן פעילות אנטיבקטריאלית נגד Streptococcus pneumoniae. האקטומיקוריזה שלה יוצרת מעטפת צפופה ושחורה עם כלמידוספורים עבי-דופן ובעלי יבלות רדיאליות, והתפטיר התת-קרקעי עשוי להשתרע למרחק של יותר מ-3 מטרים מגופי הפרי תוך צבירה ביולוגית של צזיום משכבות קרקע היער העליונות. בשל רגישותה לשקיעת חנקן ולהפרעה לבית הגידול היא משמשת כביואינדיקטור ליערות מחטניים בלתי מופרעים, ורשומה כמין מאוים או נכחד אזורית בכמה ממדינות מרכז אירופה וצפונה."
+    },
+    "hi": {
+      "description": "यह एक बाह्य कवकमूल बनाने वाला दांतेदार कवक है जो शंकुधारी वनों की अम्लीय, काईयुक्त मिट्टी पर अकेले, बिखरे हुए या आपस में जुड़े समूहों में उगता है। यह उत्तरी अमेरिका तथा उत्तरी और मध्य यूरोप में व्यापक रूप से पाया जाता है—जबकि ईरान और कोरिया से इसके छिटपुट अभिलेख मिलते हैं—और युवा तथा नम अवस्था में अपनी हल्की सतह पर मोती की तरह जमी चमकदार लाल बूंदों के कारण इसे तुरंत पहचाना जा सकता है।",
+      "cap": "3–10 cm चौड़ी (और जब पड़ोसी फलनकाय आपस में जुड़ जाते हैं तो 20 cm तक) टोपी शुरुआत में एक अनियमित, मखमली सफेद ढेले या उथली गद्दी के रूप में बनती है और फिर फैलकर उत्तल, चपटी या उथले कीपाकार आकार की हो जाती है, जिसका किनारा लहरदार और पतला होता है। युवा और सक्रिय रूप से बढ़ती टोपियाँ सफेद से हल्के गुलाबी रंग की होती हैं और आमतौर पर गाढ़ी, चमकदार रक्त-लाल स्राव बूंदें छोड़ती हैं। उम्र बढ़ने के साथ मखमली परत घिस जाती है, बूंदों का बनना बंद हो जाता है, और ऊबड़-खाबड़, गड्ढेदार, अरीय रूप से झुर्रीदार या शल्की सतह केंद्र से गुलाबी-भूरे, जंग जैसे भूरे या धूसर-भूरे रंग की होकर गहरी पड़ने लगती है, जबकि किनारा हल्का बना रहता है; चोट लगने या दबने पर हिस्से धीरे-धीरे गहरे भूरे से काले पड़ जाते हैं। फैलती हुई टोपियाँ अक्सर चीड़ की सुइयों, टहनियों और काई के तनों को घेरकर अपने भीतर समेट लेती हैं।",
+      "hymenium": "निचली जनन सतह घने, पतले, बेलनाकार और नुकीले होते दांते/कांटे से बनी होती है, जो 1–5 mm लंबे होते हैं (टोपी के किनारे की ओर सबसे छोटे और 1 mm से कम चौड़े, प्रति वर्ग मिलीमीटर 3–5 कांटे) और ऊपरी डंठल पर काफी नीचे तक फैले होते हैं। शुरुआत में सफेद से गुलाबी-सफेद ये कांटे बीजाणुओं के पकने पर गुलाबी-भूरे, बैंगनी-भूरे या धूसर-भूरे हो जाते हैं और युवा अवस्था में इनसे भी लाल बूंदें निकल सकती हैं। बेसिडिया गदाकार, चार-बीजाणु वाले और 35–40 × 4.7–6 µm आकार के होते हैं; पारदर्शी, पतली भित्ति वाले आंतरिक कवकतंतु 3–4 µm चौड़े होते हैं और पटों पर क्लैंप संयोजन (clamp connections) धारण करते हैं।",
+      "stipe": "छोटा, मोटा और अक्सर अनियमित या विकृत डंठल कुल लंबाई में 0.5–6 cm और मोटाई में 0.5–3 cm होता है, जो नीचे से अक्सर फूला हुआ या कंदीय होता है और मिट्टी में इतनी गहराई तक धंसा रहता है कि जमीन के ऊपर केवल 0.1–1 cm हिस्सा ही दिखाई देता है। टोपी की तरह गुलाबी-मटमैले से लाल-भूरे रंग का इसका ऊपरी भाग नीचे की ओर उतरे हुए कांटों से ढका रहता है, जबकि निचला भाग मोटे तौर पर मखमली-रोएंदार होता है और मिट्टी के कणों तथा वन के कचरे को कसकर जकड़े रहता है।",
+      "flesh": "कठोर, कॉर्क जैसा और रेशेदार गूदा उम्र के साथ सख्त और कुछ हद तक काष्ठीय हो जाता है। यह हल्के गुलाबी-भूरे से जंग जैसे भूरे रंग का और संकेंद्रित रूप से धारीदार होता है, अक्सर सूक्ष्म गहरे बिंदुओं से चिह्नित रहता है और दबाने पर हल्का लाल हो जाता है। गंध हल्की, थोड़ी खट्टी, हल्की मीठी या हिकरी अखरोट जैसी होती है; स्वाद अत्यंत कड़वा और तीखा जलन पैदा करने वाला होता है, जो सूखे नमूनों में भी बना रहता है।",
+      "sporePrint": "भूरा से फीका भूरा। बेसिडियोबीजाणु 5–6 × 4–4.7 µm आकार के, लगभग गोलाकार से चौड़े अंडाकार और स्पष्ट अग्रभाग (apiculus) वाले होते हैं, जो छोटे मस्से जैसे उभारों से ढके रहते हैं तथा गैर-एमाइलॉइड (inamyloid) और गैर-सायनोफिलस (acyanophilous) होते हैं।",
+      "habitat": "यह मुख्य रूप से शंकुधारी वृक्षों—विशेषकर चीड़, स्प्रूस, डगलस फर, फर और पश्चिमी हेमलॉक, तथा बहुत कम ही बीच के साथ—बाह्य कवकमूल संबंध बनाता है और पोषक-तत्वों से कम, अम्लीय मिट्टी पर काई और सुइयों के कचरे के बीच जमीन पर उगता है। यह परिपक्व, अबाधित, अक्सर पर्वतीय या उप-अल्पाइन वनों को पसंद करता है। पूरे यूरोप में यह जुलाई से नवंबर तक फलता है, जबकि उत्तरी अमेरिका में यह देर ग्रीष्म से शरद ऋतु तक और सौम्य तटीय क्षेत्रों में मध्य शीत ऋतु तक दिखाई देता है।",
+      "uses": "अखाद्य; यद्यपि इसे विषाक्त नहीं माना जाता, लेकिन इसकी कठोर, कॉर्क जैसी बनावट और अत्यंत कड़वा, तीखा जलन वाला स्वाद इसे खाने योग्य नहीं रहने देता। कवक से रंगाई के लिए यह काफी सराहा जाता है; बिना रंगबंधक (mordant) के यह मटमैला-बेज रंग देता है और प्रयुक्त रंगबंधक के अनुसार नीले, हरे या भूरे रंग के विभिन्न शेड प्रदान करता है।",
+      "confusion": "Hydnellum ferrugineum भी युवा अवस्था में चमकदार लाल बूंदें छोड़ता है, लेकिन इसका गूदा अधिक गहरा होता है, स्वाद तीखे जलन वाले के बजाय सौम्य होता है और इसके कवकतंतुओं में क्लैंप संयोजन नहीं होते। Hydnellum pineticola शंकुधारी वृक्षों के नीचे हल्की गुलाबी बूंदें छोड़ सकता है, लेकिन इसका स्वाद तीखे के बजाय अप्रिय होता है, यह जुड़े हुए समूहों के बजाय आमतौर पर अकेले उगता है और इसका डंठल कंदीय नहीं होता। परिपक्व भूरे नमूने Hydnellum scrobiculatum जैसे दिख सकते हैं, जिसकी टोपी गड्ढेदार और अधिक खुरदरी होती है तथा स्वाद सौम्य या हल्का आटे जैसा होता है। Hydnum rufescens की टोपी भूरे-मटमैले रंग की बिना संकेंद्रित धारियों वाली होती है और इसके कांटे नीचे की ओर उतरने के बजाय सीधे जुड़े होते हैं, जबकि Abortiporus biennis युवा अवस्था में लाल बूंदें छोड़ सकता है लेकिन इसकी निचली सतह कांटों के बजाय छिद्रयुक्त होती है।",
+      "notes": "लाल स्राव बूंदों में एट्रोमेंटिन (atromentin) नामक बेंजोक्विनोन वर्णक होता है, जिसमें हेपरिन के समतुल्य थक्का-रोधी (anticoagulant) गतिविधि के साथ-साथ Streptococcus pneumoniae के विरुद्ध जीवाणुरोधी गतिविधि भी होती है। इसके बाह्य कवकमूल मोटी भित्ति वाले, अरीय रूप से उभारयुक्त क्लैमाइडोबीजाणुओं के साथ एक घना, काला आवरण बनाते हैं, और भूमिगत कवकजाल फलनकायों से 3 m से अधिक दूरी तक फैल सकता है तथा ऊपरी वन मृदा परतों से सीज़ियम का जैव-संचय करता है। नाइट्रोजन निक्षेपण और आवास विक्षोभ के प्रति संवेदनशील होने के कारण यह अबाधित शंकुधारी वनों का जैव-सूचक है और मध्य तथा उत्तरी यूरोप के कई देशों में संकटग्रस्त या क्षेत्रीय रूप से विलुप्त के रूप में सूचीबद्ध है।"
+    },
+    "hr": {
+      "description": "Ektomikorizna gljiva s bodljama koja plodi pojedinačno, raspršeno ili u sraslim skupinama na kiselim, mahovinastim tlima u crnogoričnim šumama. Široko je rasprostranjena diljem Sjeverne Amerike te sjeverne i srednje Europe – s rijetkim nalazima u Iranu i Koreji – a mlada i vlažna nepogrešivo se prepoznaje po jarko crvenim kapljicama na svojoj blijedoj površini.",
+      "cap": "Klobuk promjera 3–10 cm (i do 20 cm kada susjedna plodišta srastu zajedno) započinje kao nepravilna, baršunasta bjelkasta gruda ili plitki jastučić prije nego što se raširi u ispupčen, ravan ili plitko ljevkast oblik s valovitim, tankim rubom. Mladi, aktivno rastući klobuci bjelkasti su do blijedoružičasti i tipično izlučuju guste, jarko krvavocrvene gutacijske kapljice. S dobi pust nestaje, lučenje kapljica prestaje, a neravna, jamičasta, radijalno izbrazdana ili ljuskasta površina tamni od sredine prema ružičastosmeđoj, hrđastosmeđoj ili sivosmeđoj boji, dok rub ostaje svjetliji; nagnječena mjesta polako potamne u tamnosmeđu do crnkastu boju. Šireći se, klobuci često obrastaju i obuhvaćaju borove iglice, grančice i stabljike mahovina.",
+      "hymenium": "Plodna donja strana sastoji se od gustih, tankih, valjkasto zašiljenih bodlji dugih 1–5 mm (najkraćih prema rubu klobuka i užih od 1 mm, s 3–5 bodlji po četvornom milimetru) koje se daleko spuštaju niz gornji dio stručka. Isprva bijele do ružičastobijele, sazrijevanjem spora tamne u ružičastosmeđe, purpurnosmeđe ili sivosmeđe te u mladosti također mogu izlučivati crvene kapljice. Bazidiji su batinasti, četverosporni i mjere 35–40 × 4,7–6 µm; hijaline, tankostijene hife mesa široke su 3–4 µm i imaju kopče na pregradama.",
+      "stipe": "Stručak je kratak, zdepast i često nepravilan ili izobličen, ukupne duljine 0,5–6 cm i debljine 0,5–3 cm, dolje često zadebljan ili gomoljast te duboko ukorijenjen u tlu, tako da iznad površine viri samo 0,1–1 cm. Obojen ružičastooker do crvenosmeđe poput klobuka, u gornjem je dijelu prekriven spuštajućim bodljama, dok je donji dio grubo baršunasto-pustast i čvrsto obuhvaća čestice tla i šumske stelje.",
+      "flesh": "Meso je žilavo, plutasto i vlaknasto, a s dobi postaje tvrdo i pomalo drvenasto. Blijedoružičastosmeđe je do hrđastosmeđe i koncentrično pojasasto, često posuto sitnim tamnim točkicama te na pritisak blago crveni. Miris je slab, blago kiselkast, slatkast ili podsjeća na plodove hikorije; okus je izrazito gorak i pekuće papren te se zadržava i u osušenim primjercima.",
+      "sporePrint": "Smeđ do mutnosmeđ. Bazidiospore mjere 5–6 × 4–4,7 µm, gotovo su kuglaste do široko elipsoidne s naglim apikulom, prekrivene sitnim bradavicama nalik kvržicama, neamiloidne i acijanofilne.",
+      "habitat": "Ektomikorizu tvori ponajprije s četinjačama – osobito s borom, smrekom, duglazijom, jelom i zapadnom čugom, a tek se rijetko bilježi uz bukvu – rastući na tlu među mahovinama i igličastom steljom na siromašnim, kiselim tlima. Daje prednost zrelim, nenarušenim, često planinskim ili subalpskim šumama. Diljem Europe plodi od srpnja do studenoga, dok se u Sjevernoj Americi pojavljuje od kasnog ljeta tijekom jeseni pa sve do sredine zime u blagim priobalnim područjima.",
+      "uses": "Nejestiva; iako nije poznata kao otrovna, njezina žilava, plutasta tekstura te izrazito gorak i pekuće papren okus čine je nejestivom. Cijenjena je za bojenje tekstila gljivama: bez močila daje bež boju, a ovisno o upotrijebljenom močilu nijanse plave, zelene ili smeđe.",
+      "confusion": "Hydnellum ferrugineum u mladosti također izlučuje jarko crvene kapljice, ali ima tamnije meso, blag umjesto pekuće paprenog okusa te nema kopče na hifama. Hydnellum pineticola može izlučivati ružičaste kapljice pod četinjačama, ali ima neugodan umjesto pekućeg okusa, obično plodi pojedinačno umjesto u sraslim nakupinama i nema gomoljast stručak. Zreli smeđi primjerci mogu nalikovati vrsti Hydnellum scrobiculatum, koja ima jamičast, hrapaviji klobuk te blag ili slabo brašnast okus. Hydnum rufescens ima žućkastosmeđ, nepojasast klobuk s priraslim umjesto spuštajućih bodlji, dok Abortiporus biennis u mladosti može izlučivati crvene kapljice, ali ima donju stranu s porama umjesto bodlji.",
+      "notes": "Crvene gutacijske kapljice sadrže atromentin, benzokinonski pigment s antikoagulantnim djelovanjem usporedivim s heparinom te antibakterijskim djelovanjem protiv Streptococcus pneumoniae. Njezine ektomikorize tvore gust, pocrnjeli plašt sa zadebljanim, radijalno bradavičastim klamidosporama, a podzemni micelij može se protezati više od 3 m od plodišta, pri čemu bioakumulira cezij iz gornjih slojeva šumskog tla. Osjetljiva na taloženje dušika i narušavanje staništa, služi kao bioindikator nenarušenih crnogoričnih šuma te je u više srednjoeuropskih i sjevernoeuropskih zemalja navedena kao ugrožena ili regionalno izumrla vrsta."
+    },
+    "hu": {
+      "description": "Ektomikorrhizás, tüskés termőrétegű gomba, amely magányosan, szórtan vagy összenőtt csoportokban terem savanyú, mohás talajú fenyőerdőkben. Széles körben elterjedt Észak-Amerikában, valamint Észak- és Közép-Európában – szórványos előfordulásokkal Iránban és Koreában –, fiatalon és nedves időben pedig összetéveszthetetlen a világos felszínén gyöngyöző élénkpiros cseppekről.",
+      "cap": "A 3–10 cm átmérőjű kalap (amely a szomszédos termőtestek összenövésekor akár a 20 cm-t is elérheti) kezdetben szabálytalan, bársonyos, fehéres gumó vagy lapos párna, majd domborúvá, lapossá vagy sekélyen tölcséressé terül ki, hullámos, vékony széllel. A fiatal, aktívan növő kalapok fehéresek vagy halvány rózsaszínűek, és jellemzően sűrű, élénk vérvörös guttációs cseppeket választanak ki. Idővel a nemezes bevonat lekopik, a cseppképződés megszűnik, és az egyenetlen, gödröcskés, sugarasan barázdált vagy pikkelyes felszín a közepétől indulva rózsásbarnára, rozsdabarnára vagy szürkésbarnára sötétedik, miközben a széle világosabb marad; a megnyomott részek lassan sötétbarnára, feketésre színeződnek. A növekvő kalapok gyakran körbenövik és magukba zárják a fenyőtűket, gallyakat és mohaszálakat.",
+      "hymenium": "A termő alsó felszínt sűrűn álló, vékony, hengeresen elkeskenyedő, 1–5 mm hosszú tüskék alkotják (a kalap széle felé a legrövidebbek, szélességük 1 mm-nél kisebb, négyzetmilliméterenként 3–5 tüske található), amelyek mélyen lefutnak a tönk felső részére. Kezdetben fehérek vagy rózsásfehérek, a spórák érésével rózsásbarnára, bíborbarnára vagy szürkésbarnára sötétednek, és fiatalon szintén kiválaszthatnak piros cseppeket. A bazídiumok bunkó alakúak, négyspórásak, méretük 35–40 × 4,7–6 µm; a hialin, vékony falú hús-hifák 3–4 µm szélesek, válaszfalaikon csatok találhatók.",
+      "stipe": "A tönk rövid, vaskos, gyakran szabálytalan vagy torz, teljes hossza 0,5–6 cm, vastagsága 0,5–3 cm; alul gyakran megvastagodott vagy gumós, és mélyen a talajba gyökerezik, így csupán 0,1–1 cm látszik ki a föld fölött. A kalaphoz hasonlóan rózsás okker vagy vörösesbarna színű; felső részét lefutó tüskék borítják, míg alsó része durván bársonyos-nemezes, és szorosan magába foglalja a talajszemcséket és az erdei avart.",
+      "flesh": "A hús szívós, parafaszerű és rostos, idősebb korban keménnyé és némileg fásodóvá válik. Halvány rózsásbarna vagy rozsdabarna, körkörösen zónázott, gyakran apró sötét pontokkal pettyezett, és nyomásra enyhén vörösödik. Szaga gyenge, enyhén savanykás, édeskés vagy a hikoridióra emlékeztető; íze erősen keserű és égetően csípős-borsos, ami még a szárított példányokban is megmarad.",
+      "sporePrint": "Barna vagy fakóbarna. A bazídiospórák 5–6 × 4–4,7 µm-esek, közel gömbölyűek vagy szélesen ellipszoidok, hirtelen kiemelkedő apikulusszal, apró szemölcsszerű dudorokkal borítottak, inamiloidok és acianofilok.",
+      "habitat": "Elsősorban fenyőfélékkel – különösen erdeifenyővel, lucfenyővel, duglászfenyővel, jegenyefenyővel és nyugati hemlokfenyővel, ritkán bükkel is jelezve – alkot ektomikorrhizát; tápanyagszegény, savanyú talajon, mohák és tűavar között nő. Az idős, háborítatlan, gyakran hegyvidéki vagy szubalpin erdőket kedveli. Európában júliustól novemberig terem, míg Észak-Amerikában késő nyártól őszig, az enyhe tengerparti vidékeken pedig tél közepéig is megjelenik.",
+      "uses": "Nem ehető; bár nem ismert mérgező fajként, szívós, parafaszerű állaga és erősen keserű, égetően csípős íze miatt élvezhetetlen. Gombafestéshez nagyra értékelik: pácolás nélkül bézs színt, a használt páctól függően pedig kék, zöld vagy barna árnyalatokat ad.",
+      "confusion": "A Hydnellum ferrugineum fiatalon szintén élénkpiros cseppeket választ ki, de húsa sötétebb, íze enyhe az égetően csípős helyett, hifáin pedig nincsenek csatok. A Hydnellum pineticola fenyők alatt rózsaszínes cseppeket izzadhat, de íze inkább kellemetlen, mint csípős, többnyire egyesével terem összenőtt tömegek helyett, és nincs gumós tönkje. Az idős barna példányok hasonlíthatnak a Hydnellum scrobiculatum fajra, amelynek kalapja gödröcskés, érdesebb, íze pedig enyhe vagy gyengén lisztes. A Hydnum rufescens sárgásbarna, zónázatlan kalapú, tüskéi pedig tönkhöz nőttek, nem lefutók, míg az Abortiporus biennis fiatalon szintén kiválaszthat piros cseppeket, de alsó felszíne pórusos, nem tüskés.",
+      "notes": "A piros guttációs cseppek atromentint tartalmaznak, egy benzokinon pigmentet, amelynek véralvadásgátló hatása a heparinéhoz hasonló, emellett antibakteriális hatást mutat a Streptococcus pneumoniae ellen. Ektomikorrhizái sűrű, megfeketedett köpenyt alkotnak vastag falú, sugarasan szemölcsös klamidospórákkal, föld alatti micéliuma pedig több mint 3 m-re is elnyúlhat a termőtestektől, miközben céziumot halmoz fel az erdőtalaj felső rétegeiből. A nitrogénterhelésre és az élőhelyek zavarására való érzékenysége miatt a háborítatlan fenyőerdők bioindikátora, és több közép- és észak-európai országban veszélyeztetett vagy regionálisan kihalt fajként tartják nyilván."
+    },
+    "id": {
+      "description": "Jamur bergigi ektomikoriza yang tumbuh tunggal, terpencar, atau dalam kelompok yang saling menyatu di tanah asam berlumut di hutan konifer. Tersebar luas di Amerika Utara serta Eropa utara dan tengah—dengan catatan terpencar di Iran dan Korea—jamur ini mudah dikenali saat muda dan lembap berkat tetesan merah cerah yang bermunculan di permukaannya yang pucat.",
+      "cap": "Berukuran lebar 3–10 cm (dan hingga 20 cm ketika tubuh buah yang berdekatan saling menyatu), tudung awalnya berupa gumpalan atau bantalan dangkal berwarna keputihan, tidak beraturan, dan berbulu halus seperti beludru sebelum melebar menjadi cembung, datar, atau berbentuk corong dangkal dengan tepi tipis yang bergelombang. Tudung muda yang sedang aktif tumbuh berwarna keputihan hingga merah muda pucat dan umumnya mengeluarkan tetesan gutasi kental berwarna merah darah cerah. Seiring bertambahnya usia, lapisan beludrunya menipis, tetesannya berhenti, dan permukaan yang tidak rata, berlubang-lubang kecil, beralur radial, atau bersisik menggelap dari bagian tengah menjadi cokelat kemerahan muda, cokelat karat, atau cokelat keabu-abuan sambil mempertahankan tepi yang lebih pucat; bagian yang memar perlahan berubah menjadi cokelat tua hingga kehitaman. Tudung yang melebar sering tumbuh melingkupi dan membungkus jarum pinus, ranting kecil, serta batang lumut.",
+      "hymenium": "Bagian bawah yang subur terdiri atas duri-duri ramping, silindris, meruncing, dan rapat sepanjang 1–5 mm (paling pendek di dekat tepi tudung dan lebarnya kurang dari 1 mm, dengan 3–5 duri per milimeter persegi) yang menurun jauh ke bagian atas tangkai. Awalnya berwarna putih hingga putih kemerahan muda, duri-duri ini menggelap seiring pematangan spora menjadi cokelat kemerahan muda, cokelat keunguan, atau cokelat keabu-abuan dan juga dapat mengeluarkan tetesan merah saat muda. Basidium berbentuk gada, berspora empat, dan berukuran 35–40 × 4,7–6 µm; hifa konteks yang hialin dan berdinding tipis selebar 3–4 µm serta memiliki sambungan apit pada sekatnya.",
+      "stipe": "Pendek, gempal, dan sering kali tidak beraturan atau cacat bentuk, berukuran panjang total 0,5–6 cm dan tebal 0,5–3 cm, sering membengkak atau mengumbi di bagian bawah serta menghunjam dalam ke tanah sehingga hanya 0,1–1 cm yang tampak di atas permukaan tanah. Berwarna krem kemerahan muda hingga cokelat kemerahan seperti tudung, bagian atasnya ditutupi duri yang menurun sedangkan bagian bawahnya bertekstur beludru-kempa kasar dan erat membungkus partikel tanah serta serasah hutan.",
+      "flesh": "Liat, seperti gabus, dan berserat, menjadi keras serta agak berkayu saat menua. Berwarna cokelat kemerahan muda pucat hingga cokelat karat dengan pola zona konsentris, sering berbintik titik-titik gelap halus dan sedikit memerah bila ditekan. Baunya samar, agak asam, sedikit manis, atau mengingatkan pada kacang hikori; rasanya sangat pahit dan pedas membakar, yang tetap bertahan bahkan pada spesimen kering.",
+      "sporePrint": "Cokelat hingga cokelat kusam. Basidiospora berukuran 5–6 × 4–4,7 µm, hampir bulat hingga elipsoid lebar dengan apikulus yang menonjol tiba-tiba, tertutup tonjolan kecil menyerupai kutil, inamiloid, dan asianofilik.",
+      "habitat": "Ektomikoriza terutama dengan pohon konifer—khususnya pinus, cemara spruce, Douglas fir, cemara fir, dan hemlock barat, serta sangat jarang dilaporkan bersama pohon beech—tumbuh di tanah di antara lumut dan serasah jarum pada tanah asam yang miskin hara. Jamur ini menyukai hutan tua yang tidak terganggu, sering kali di kawasan pegunungan atau subalpin. Di seluruh Eropa jamur ini berbuah dari Juli hingga November, sedangkan di Amerika Utara muncul dari akhir musim panas sepanjang musim gugur hingga pertengahan musim dingin di wilayah pesisir yang beriklim sejuk.",
+      "uses": "Tidak dapat dimakan; meskipun tidak diketahui beracun, teksturnya yang liat seperti gabus serta rasanya yang sangat pahit dan pedas membakar membuatnya tidak layak dikonsumsi. Jamur ini dihargai untuk pewarnaan alami dari jamur, menghasilkan warna krem kecokelatan tanpa mordan serta beragam nuansa biru, hijau, atau cokelat bergantung pada mordan yang digunakan.",
+      "confusion": "Hydnellum ferrugineum juga mengeluarkan tetesan merah cerah saat muda, tetapi memiliki daging yang lebih gelap, rasa yang lembut alih-alih pedas membakar, dan tidak memiliki sambungan apit pada hifanya. Hydnellum pineticola dapat mengeluarkan tetesan merah muda di bawah konifer, tetapi rasanya tidak enak alih-alih pedas tajam, biasanya tumbuh tunggal alih-alih dalam massa yang menyatu, dan tidak memiliki tangkai yang mengumbi. Spesimen dewasa berwarna cokelat dapat menyerupai Hydnellum scrobiculatum, yang memiliki tudung berlubang-lubang dan lebih kasar serta rasa lembut atau sedikit berbau tepung. Hydnum rufescens memiliki tudung cokelat muda tanpa zona konsentris dengan duri yang melekat datar alih-alih menurun, sedangkan Abortiporus biennis dapat mengeluarkan tetesan merah saat muda tetapi bagian bawahnya berpori alih-alih berduri.",
+      "notes": "Tetesan gutasi merahnya mengandung atromentin, pigmen benzokuinon dengan aktivitas antikoagulan yang sebanding dengan heparin serta aktivitas antibakteri terhadap Streptococcus pneumoniae. Ektomikorizanya membentuk mantel padat menghitam dengan klamidospora berdinding tebal yang berkutil secara radial, dan miselium bawah tanahnya dapat meluas lebih dari 3 m dari tubuh buah sambil mengakumulasi sesium dari lapisan tanah hutan bagian atas. Karena peka terhadap deposisi nitrogen dan gangguan habitat, jamur ini berfungsi sebagai bioindikator hutan konifer yang tidak terganggu dan tercatat sebagai terancam atau punah secara regional di beberapa negara Eropa tengah dan utara."
+    },
+    "it": {
+      "description": "Fungo ectomicorrizico ad aculei che fruttifica singolo, sparso o in ammassi fusi su suoli acidi e muschiosi nelle foreste di conifere. Diffuso in Nord America e nell'Europa settentrionale e centrale — con segnalazioni sparse in Iran e Corea —, è inconfondibile da giovane e in condizioni umide per le goccioline rosso vivo che imperlano la sua superficie chiara.",
+      "cap": "Largo 3–10 cm (e fino a 20 cm quando i corpi fruttiferi vicini si fondono tra loro), il cappello inizia come una massa irregolare, vellutata e biancastra o un basso cuscinetto, per poi espandersi in forma convessa, piana o leggermente imbutiforme con margine sottile e ondulato. I cappelli giovani in crescita attiva sono biancastri o rosa pallido ed essudano tipicamente dense gocce di guttazione color rosso sangue brillante. Con l'età il feltro si consuma, le gocce cessano e la superficie irregolare, butterata, solcata radialmente o squamosa scurisce dal centro verso il bruno-rosato, bruno ruggine o bruno-grigiastro mantenendo un margine più chiaro; le zone ammaccate virano lentamente al bruno scuro o nerastro. Espandendosi, i cappelli inglobano spesso aghi di pino, rametti e fusti di muschio.",
+      "hymenium": "La faccia inferiore fertile è costituita da aculei fitti, sottili, cilindrici e affusolati, lunghi 1–5 mm (più corti verso il margine del cappello e larghi meno di 1 mm, con 3–5 aculei per millimetro quadrato), che decorrono lungamente sulla parte superiore del gambo. Inizialmente bianchi o bianco-rosati, scuriscono a maturazione delle spore verso il bruno-rosato, bruno-porporino o bruno-grigiastro e possono anch'essi essudare goccioline rosse da giovani. I basidi sono claviformi, tetrasporici e misurano 35–40 × 4,7–6 µm; le ife della trama, ialine e a parete sottile, sono larghe 3–4 µm e presentano giunti a fibbia ai setti.",
+      "stipe": "Corto, robusto e spesso irregolare o deforme, misura 0,5–6 cm di lunghezza totale e 0,5–3 cm di spessore, frequentemente rigonfio o bulboso in basso e profondamente radicato nel terreno così che solo 0,1–1 cm emergono in superficie. Di colore camoscio-rosato fino a bruno-rossastro come il cappello, la parte superiore è ricoperta da aculei decorrenti, mentre quella inferiore è grossolanamente vellutato-feltrata e ingloba saldamente particelle di suolo e lettiera forestale.",
+      "flesh": "Tenace, suberosa e fibrosa, che diventa dura e alquanto legnosa con l'età. Di colore bruno-rosato pallido fino a bruno ruggine e zonata concentricamente, è spesso punteggiata di minuscoli puntini scuri e arrossisce leggermente alla pressione. L'odore è debole, leggermente acidulo, dolciastro o che ricorda le noci di hickory; il sapore è intensamente amaro e pepato urente, persistente anche negli esemplari essiccati.",
+      "sporePrint": "Bruna fino a bruno opaco. Le basidiospore misurano 5–6 × 4–4,7 µm, sono subglobose o largamente ellissoidali con un apicolo brusco, ricoperte da piccoli tubercoli verrucosi, inamiloidi e acianofile.",
+      "habitat": "Ectomicorrizico principalmente con conifere — in particolare pino, abete rosso, abete di Douglas, abete e tsuga occidentale, e solo raramente segnalato sotto faggio — cresce sul terreno tra muschi e lettiera di aghi su suoli acidi e poveri di nutrienti. Predilige foreste mature e indisturbate, spesso montane o subalpine. In Europa fruttifica da luglio a novembre, mentre in Nord America compare dalla fine dell'estate all'autunno e fino a metà inverno nelle miti regioni costiere.",
+      "uses": "Non commestibile; sebbene non sia noto come velenoso, la consistenza tenace e suberosa e il sapore intensamente amaro e pepato urente lo rendono immangiabile. È apprezzato per la tintura con i funghi, producendo beige senza mordente e tonalità di blu, verde o bruno a seconda del mordente utilizzato.",
+      "confusion": "Hydnellum ferrugineum essuda anch'esso goccioline rosso vivo da giovane, ma ha carne più scura, sapore mite anziché pepato urente e ife prive di giunti a fibbia. Hydnellum pineticola può essudare goccioline rosate sotto conifere, ma ha sapore sgradevole anziché acre, fruttifica di solito singolarmente piuttosto che in masse fuse e manca di gambo bulboso. Gli esemplari bruni maturi possono assomigliare a Hydnellum scrobiculatum, che ha cappello più ruvido e butterato e sapore mite o debolmente farinaceo. Hydnum rufescens presenta un cappello fulvo non zonato con aculei adnati anziché decorrenti, mentre Abortiporus biennis può essudare gocce rosse da giovane ma ha una superficie inferiore a pori anziché ad aculei.",
+      "notes": "Le gocce rosse di guttazione contengono atromentina, un pigmento benzochinonico con attività anticoagulante paragonabile a quella dell'eparina e attività antibatterica contro Streptococcus pneumoniae. Le sue ectomicorrize formano un mantello denso e annerito con clamidospore a parete spessa e verruche radiali, e il micelio sotterraneo può estendersi per oltre 3 m dai corpi fruttiferi bioaccumulando cesio dagli strati superiori del suolo forestale. Sensibile alla deposizione di azoto e al disturbo dell'habitat, funge da bioindicatore di foreste di conifere indisturbate ed è classificato come minacciato o localmente estinto in diversi paesi dell'Europa centrale e settentrionale."
+    },
+    "ja": {
+      "description": "針葉樹林の酸性でコケの多い土壌に、単生、散生、または互いに癒合した群生で発生する外生菌根性の針状突起をもつキノコです。北アメリカおよび北欧・中欧に広く分布し、イランや韓国でも散発的な記録があります。若く湿った状態では、淡色の表面に鮮やかな赤い水滴が玉のように浮かぶため、見間違うことがありません。",
+      "cap": "傘の直径は3–10 cm（隣接する子実体同士が癒合すると最大20 cm）で、初めは不規則なビロード状の白っぽい塊や浅いクッション状ですが、のちに広がってまんじゅう形、平ら、または浅い漏斗形となり、縁は波打って薄くなります。若く活発に成長している傘は白っぽい色から淡いピンク色で、通常はとろみのある鮮やかな血赤色の溢液（いっえき）の水滴を分泌します。老成すると表面のフェルト状の毛がすり減って水滴も止まり、凹凸やくぼみ、放射状の溝、あるいは鱗片をもつ表面は中央からピンク褐色、さび褐色、または灰褐色へと暗色化しますが、縁は淡い色のまま残ります。傷ついた部分はゆっくりと暗褐色から黒っぽく変色します。広がる傘はしばしばマツの針葉、小枝、コケの茎などを巻き込みながら成長します。",
+      "hymenium": "胞子をつくる下面は、長さ1–5 mm（傘の縁に向かって最も短く、幅は1 mm未満で、1平方ミリメートルあたり3–5本）の密生した細長い円筒形で先細りの針状突起からなり、柄の上部まで大きく垂生します。初めは白色からピンク白色ですが、胞子の成熟とともにピンク褐色、紫褐色、または灰褐色に暗色化し、若いときにはここからも赤い水滴を分泌することがあります。担子はこん棒形で4胞子性、大きさは35–40 × 4.7–6 µmです。無色透明で薄壁の菌糸は幅3–4 µmで、隔壁にクランプ（かすがい連結）をもちます。",
+      "stipe": "柄は短くずんぐりとして不規則または変形していることが多く、全長は0.5–6 cm、太さは0.5–3 cmです。しばしば下部が膨らむか球根状になり、土中に深く根を張るため、地上に出るのはわずか0.1–1 cmにすぎません。色は傘と同様にピンク帯びた淡黄褐色から赤褐色で、上部は垂生する針状突起に覆われ、下部は粗いビロード状・フェルト状で、土壌粒子や林床の落葉落枝をしっかりと抱き込んでいます。",
+      "flesh": "肉は強靭でコルク質かつ繊維質であり、老成すると硬くなりやや木質化します。淡いピンク褐色からさび褐色で同心円状の環紋をもち、しばしば微細な暗色の斑点が散在し、圧迫するとわずかに赤みを帯びます。においは弱く、わずかに酸味や甘みがあり、あるいはヒッコリーの実を思わせます。味は非常に苦く、舌を焼くような強い辛みがあり、乾燥標本になっても残ります。",
+      "sporePrint": "褐色からくすんだ褐色です。担子胞子は5–6 × 4–4.7 µm、亜球形から広楕円形で明瞭な嘴状突起（アピクルス）をもち、小さないぼ状の突起に覆われ、非アミロイドかつ非好シアン性です。",
+      "habitat": "主に針葉樹——とりわけマツ、トウヒ、ダグラスファー、モミ、アメリカツガなど、ごくまれにブナでも報告があります——と外生菌根を形成し、貧栄養で酸性の土壌のコケや針葉の落ち葉の間の地上に発生します。成熟した人為的攪乱の少ない森林、しばしば山地や亜高山帯の森林を好みます。ヨーロッパ全域では7月から11月に発生し、北アメリカでは晩夏から秋にかけて、温暖な沿岸地域では真冬にかけて現れます。",
+      "uses": "不食です。有毒とは知られていませんが、強靭なコルク質の肉質と非常に苦く焼けるような辛みのため食用には適しません。キノコ染めでは高く評価されており、媒染剤なしでベージュ色が得られ、使用する媒染剤に応じて青、緑、または褐色のさまざまな色調に染め上げることができます。",
+      "confusion": "Hydnellum ferrugineumも若いときに鮮やかな赤い水滴を分泌しますが、肉の色がより暗く、味は焼けるような辛みではなく温和で、菌糸にクランプを欠きます。Hydnellum pineticolaは針葉樹の下でピンク色の水滴を分泌することがありますが、味は辛みではなく不快な味で、通常は癒合した塊にならず単生し、球根状の柄をもちません。老成した褐色の標本はHydnellum scrobiculatumに似ることがありますが、そちらは傘にくぼみが多くより粗造で、味は温和かかすかに粉臭いです。Hydnum rufescensは環紋のない黄褐色の傘と、垂生せず直生する針状突起をもちます。また、Abortiporus biennisも若いときに赤い水滴を分泌することがありますが、下面は針状ではなく管孔状です。",
+      "notes": "赤い溢液の水滴にはアトロメンチンというベンゾキノン系色素が含まれており、ヘパリンに匹敵する抗血液凝固作用のほか、Streptococcus pneumoniaeに対する抗菌活性も示します。本種の外生菌根は、厚壁で放射状のいぼをもつ厚壁胞子を伴う緻密で黒化した菌鞘を形成し、地中の菌糸体は子実体から3 m以上広がることがあり、森林土壌の上層からセシウムを生体蓄積します。窒素沈着や生息地の攪乱に敏感であるため、攪乱されていない針葉樹林の指標種となっており、中欧および北欧の複数の国で絶滅危惧種または地域絶滅種に指定されています。"
+    },
+    "ko": {
+      "description": "침엽수림의 산성이고 이끼가 많은 토양에서 단독으로, 흩어져, 또는 서로 융합된 무리로 발생하는 외생균근성 침형 버섯입니다. 북아메리카와 북유럽 및 중부 유럽 전역에 널리 분포하며 이란과 한국에서도 산발적인 기록이 있습니다. 어리고 습할 때는 연한 색 표면 위에 선명한 붉은 물방울이 구슬처럼 맺혀 있어 다른 종과 혼동하기 어렵습니다.",
+      "cap": "갓의 지름은 3–10 cm(인접한 자실체들이 서로 융합하면 최대 20 cm)이며, 처음에는 불규칙하고 벨벳 같은 희끄무레한 덩어리나 얕은 쿠션 모양으로 시작해 점차 둥근산형, 편평형, 또는 얕은 깔때기형으로 펼쳐지고 가장자리는 물결 모양이며 얇습니다. 어리고 활발히 자라는 갓은 희끄무레한 색에서 연한 분홍색을 띠며, 대개 걸쭉하고 선명한 핏빛 붉은 일액 방울을 분비합니다. 성숙하면 표면의 펠트 같은 털이 닳아 없어지고 물방울 분비도 멈추며, 울퉁불퉁하고 오목하게 패이거나 방사상 홈 또는 비늘이 있는 표면이 중심부부터 분홍갈색, 녹갈색, 또는 회갈색으로 어두워지지만 가장자리는 더 연한 색을 유지합니다. 상처가 난 부위는 서서히 암갈색에서 흑갈색으로 변합니다. 펼쳐지는 갓은 종종 소나무 잎, 잔가지, 이끼 줄기를 감싸 안으며 자랍니다.",
+      "hymenium": "포자를 만드는 아랫면은 길이 1–5 mm(갓 가장자리 쪽이 가장 짧고 너비는 1 mm 미만이며, 제곱밀리미터당 3–5개)의 빽빽하고 가늘며 원통형으로 끝이 뾰족해지는 침형 돌기로 이루어져 있고, 대의 윗부분을 따라 길게 내린주름처럼 내려붙습니다. 처음에는 흰색에서 분홍빛 흰색이지만 포자가 성숙하면서 분홍갈색, 자갈색, 또는 회갈색으로 어두워지며, 어릴 때는 이곳에서도 붉은 물방울을 분비할 수 있습니다. 담자기는 곤봉형이고 4포자성이며 크기는 35–40 × 4.7–6 µm입니다. 투명하고 얇은 벽을 가진 속균사는 너비 3–4 µm이며 격벽에 꺾쇠연결이 있습니다.",
+      "stipe": "대는 짧고 굵으며 흔히 불규칙하거나 기형적이며, 전체 길이는 0.5–6 cm, 굵기는 0.5–3 cm입니다. 아래쪽이 자주 부풀거나 구근 모양을 이루고 토양 속에 깊이 박혀 있어 지면 위로 드러나는 부분은 0.1–1 cm에 불과합니다. 색은 갓과 마찬가지로 분홍빛 담황갈색에서 적갈색을 띠며, 윗부분은 내려붙은 침형 돌기로 덮여 있고 아랫부분은 거친 벨벳·펠트 질감으로 토양 입자와 숲속 낙엽을 단단히 감싸고 있습니다.",
+      "flesh": "살은 질기고 코르크질이며 섬유질이고, 노숙하면 단단해져 다소 목질처럼 변합니다. 연한 분홍갈색에서 녹갈색을 띠고 동심원상의 고리무늬가 있으며, 종종 미세한 어두운 반점이 흩어져 있고 누르면 약간 붉어집니다. 냄새는 약하고 약간 시큼하거나 달콤하며 히코리 견과를 연상시킵니다. 맛은 매우 쓰고 입안이 타는 듯이 매우며, 건조된 표본에서도 그대로 남습니다.",
+      "sporePrint": "갈색에서 탁한 갈색입니다. 담자포자는 5–6 × 4–4.7 µm로 아구형에서 넓은 타원형이며 뚜렷한 돌기(apiculus)가 있고, 작은 사마귀 모양의 혹으로 덮여 있으며 비아밀로이드이고 비시아노필성입니다.",
+      "habitat": "주로 침엽수—특히 소나무, 가문비나무, 미송(Douglas fir), 전나무, 서부솔송나무, 그리고 매우 드물게 너도밤나무와도 보고됨—와 외생균근을 형성하며, 영양이 부족한 산성 토양의 이끼와 침엽 낙엽 사이 땅 위에서 자랍니다. 성숙하고 교란되지 않은, 주로 산악지대나 아고산대 숲을 선호합니다. 유럽 전역에서는 7월부터 11월까지 발생하며, 북아메리카에서는 늦여름부터 가을까지, 온화한 해안 지역에서는 한겨울까지 나타납니다.",
+      "uses": "식용 부적합입니다. 독성이 있는 것으로 알려져 있지는 않으나, 질긴 코르크질 식감과 매우 쓰고 타는 듯이 매운 맛 때문에 먹을 수 없습니다. 버섯 염색용으로 높게 평가되며, 매염제 없이 베이지색을 내고 사용하는 매염제에 따라 파란색, 초록색, 또는 갈색의 다양한 색조를 얻을 수 있습니다.",
+      "confusion": "Hydnellum ferrugineum도 어릴 때 선명한 붉은 물방울을 분비하지만, 살이 더 어둡고 맛이 타는 듯이 맵지 않고 순하며 균사에 꺾쇠연결이 없습니다. Hydnellum pineticola는 침엽수 아래에서 분홍빛 물방울을 분비할 수 있으나, 맛이 맵기보다 불쾌하고 융합된 덩어리보다는 보통 단독으로 발생하며 구근 모양의 대가 없습니다. 성숙한 갈색 개체는 Hydnellum scrobiculatum과 비슷할 수 있는데, 이 종은 갓이 패여 있고 더 거칠며 맛이 순하거나 약한 밀가루 맛을 냅니다. Hydnum rufescens는 동심원 무늬가 없는 황갈색 갓과 내려붙지 않고 곧게 붙은 침형 돌기를 가지며, Abortiporus biennis는 어릴 때 붉은 물방울을 분비할 수 있으나 아랫면이 침형이 아니라 관공형입니다.",
+      "notes": "붉은 일액 방울에는 벤조퀴논계 색소인 아트로멘틴(atromentin)이 들어 있으며, 이는 헤파린에 필적하는 항응고 활성과 함께 Streptococcus pneumoniae에 대한 항균 활성을 나타냅니다. 이 버섯의 외생균근은 두꺼운 벽을 가지고 방사상으로 사마귀가 돋은 후벽포자를 포함하는 치밀하고 검게 변한 균초를 형성하며, 땅속 균사체는 자실체로부터 3 m 이상 뻗어 나가면서 산림 토양 상층부의 세슘을 생물축적합니다. 질소 침적과 서식지 교란에 민감하여 교란되지 않은 침엽수림의 생물지표종으로 기능하며, 중부 및 북부 유럽의 여러 국가에서 멸종위기종 또는 지역 절멸종으로 등재되어 있습니다."
+    },
+    "lt": {
+      "description": "Ektomikorizinis dygliukus turintis grybas, augantis pavieniui, padrikai arba suaugusiais telkiniais rūgščiuose, samanotuose spygliuočių miškų dirvožemiuose. Plačiai paplitęs Šiaurės Amerikoje bei Šiaurės ir Vidurio Europoje — su pavieniais radiniais Irane ir Korėjoje — ir jaunas bei drėgnas yra lengvai atpažįstamas iš ryškiai raudonų lašelių, išsiskiriančių ant jo šviesaus paviršiaus.",
+      "cap": "Kepurėlė 3–10 cm skersmens (ir iki 20 cm, kai suauga gretimi vaisiakūniai); iš pradžių būna netaisyklingas, aksomiškas balkšvas gumbelis ar žema pagalvėlė, vėliau išsiplečia į išgaubtą, plokščią arba sekliai piltuvišką su banguotu, plonu kraštu. Jaunos, aktyviai augančios kepurėlės yra balkšvos ar blyškiai rausvos ir paprastai išskiria tirštus, ryškiai kraujo raudonumo gutacijos lašelius. Senstant veltinis sluoksnis nusitrina, lašeliai nustoja skirtis, o nelygus, duobėtas, spinduliškai raukšlėtas ar žvynuotas paviršius nuo centro tamsėja iki rausvai rudo, rūdžių rudo ar pilkšvai rudo, išlaikydamas šviesesnį kraštą; pažeistos vietos pamažu patamsėja iki tamsiai rudos ar juosvos spalvos. Augančios kepurėlės dažnai apauga ir įtraukia pušų spyglius, šakeles bei samanų stiebelius.",
+      "hymenium": "Vaisingoji apatinė pusė sudaryta iš tankių, plonų, cilindriškai smailėjančių 1–5 mm ilgio dygliukų (trumpiausių link kepurėlės krašto ir siauresnių nei 1 mm, po 3–5 dygliukus kvadratiniame milimetre), toli nuaugtinių viršutine koto dalimi. Iš pradžių balti ar rausvai balti, sporoms bręstant jie tamsėja iki rausvai rudų, purpuriniai rudų ar pilkšvai rudų ir jauni taip pat gali išskirti raudonus lašelius. Bazidijos buožiškos, ketursporės, 35–40 × 4,7–6 µm dydžio; bespalvės, plonasienės tramos hifos yra 3–4 µm pločio ir turi sagtis prie pertvarėlių.",
+      "stipe": "Kotas trumpas, kresnas ir dažnai netaisyklingas ar deformuotas, bendras ilgis 0,5–6 cm, storis 0,5–3 cm, apačioje dažnai išsipūtęs ar gumbiškai sustorėjęs ir giliai įsišaknijęs dirvožemyje taip, kad virš žemės matosi tik 0,1–1 cm. Spalva rausvai smėlinė iki rausvai rudos kaip kepurėlės; viršutinę dalį dengia nuaugtiniai dygliukai, o apatinė dalis šiurkščiai aksomiškai veltinė ir tvirtai apgaubia dirvožemio daleles bei miško paklotę.",
+      "flesh": "Trama kieta, kamštiška ir plaušinga, senstant dar labiau sukietėja ir tampa kiek sumedėjusi. Blyškiai rausvai ruda iki rūdžių rudos, koncentriškai dryžuota, dažnai išmarginta smulkiais tamsiais taškeliais ir paspausta lengvai parausta. Kvapas silpnas, lengvai rūgštus, salsvas arba primenantis karijos riešutus; skonis itin kartus ir deginančiai aitrus, išliekantis net džiovintuose pavyzdžiuose.",
+      "sporePrint": "Rudas iki blankiai rudo. Bazidiosporos 5–6 × 4–4,7 µm, beveik rutuliškos arba plačiai elipsoidiškos su staigiu apikuliu, padengtos smulkiais karpelių pavidalo gumburėliais, neamiloidinės ir acianofilinės.",
+      "habitat": "Ektomikorizinis daugiausia su spygliuočiais — ypač pušimis, eglėmis, pocūgėmis, kėniais ir vakarinėmis cūgomis, ir tik retai nurodomas su bukais — augantis ant žemės tarp samanų ir spyglių paklotės skurdžiuose, rūgščiuose dirvožemiuose. Mėgsta brandžius, neliestus, dažnai kalnų ar subalpinius miškus. Europoje dera nuo liepos iki lapkričio, o Šiaurės Amerikoje pasirodo nuo vasaros pabaigos per rudenį ir švelniuose pakrančių regionuose iki žiemos vidurio.",
+      "uses": "Nevalgomas; nors nėra žinoma, kad būtų nuodingas, jo kieta, kamštiška tekstūra ir itin kartus, deginančiai aitrus skonis daro jį netinkamą maistui. Vertinamas dažymui grybais — be kandiko suteikia smėlio atspalvį, o priklausomai nuo naudojamo kandiko duoda mėlynus, žalius arba rudus atspalvius.",
+      "confusion": "Hydnellum ferrugineum jaunas taip pat išskiria ryškiai raudonus lašelius, tačiau turi tamsesnę tramą, švelnų, o ne deginančiai aitrų skonį ir neturi sagčių ant hifų. Hydnellum pineticola po spygliuočiais gali išskirti rausvus lašelius, tačiau yra nemalonaus, o ne aitraus skonio, paprastai auga pavieniui, o ne suaugusiais telkiniais, ir neturi gumbiško koto. Subrendę rudi egzemplioriai gali priminti Hydnellum scrobiculatum, kurio kepurėlė duobėtesnė, šiurkštesnė, o skonis švelnus ar silpnai miltinis. Hydnum rufescens turi gelsvai rudą, nedryžuotą kepurėlę su priaugtiniais, o ne nuaugtiniais dygliukais, o Abortiporus biennis jaunas gali išskirti raudonus lašelius, bet jo apatinė pusė yra porėta, o ne dygliuota.",
+      "notes": "Raudonuose gutacijos lašeliuose yra atromentino — benzochinono pigmento, pasižyminčio heparinui prilygstančiu antikoaguliaciniu poveikiu ir antibakteriniu aktyvumu prieš Streptococcus pneumoniae. Jo ektomikorizė sudaro tankią pajuodusią mantiją su storasienėmis, spinduliškai karpotomis chlamidosporomis, o požeminė grybiena gali nusidriekti daugiau nei 3 m nuo vaisiakūnių, kartu bioakumuliuodama cezį iš viršutinių miško dirvožemio sluoksnių. Jautrus azoto taršai ir buveinių trikdymui, jis tarnauja kaip neliestų spygliuočių miškų bioindikatorius ir keliose Vidurio bei Šiaurės Europos šalyse yra įtrauktas į nykstančių arba regioniniu mastu išnykusių rūšių sąrašus."
+    },
+    "lv": {
+      "description": "Ektomikorizas veidotājs ar dzelonīšu himēniju, kas veido augļķermeņus pa vienam, izklaidus vai saaugušos puduros uz skābām, sūnainām augsnēm skujkoku mežos. Suga ir plaši izplatīta Ziemeļamerikā, kā arī Ziemeļeiropā un Centrāleiropā — ar atsevišķiem atradumiem Irānā un Korejā — un jaunībā mitros apstākļos ir nekļūdīgi pazīstama pēc koši sarkanajiem pilieniem, kas izdalās uz tās gaišās virsmas.",
+      "cap": "Cepurīte ir 3–10 cm plata (un līdz 20 cm, ja blakus esošie augļķermeņi saaug kopā); sākumā tā ir neregulārs, samtains bālgans kunkulis vai zems spilvens, vēlāk izplešas izliekta, plakana vai sekli piltuvveida ar viļņainu, plānu malu. Jaunas, aktīvi augošas cepurītes ir bālganas līdz gaiši sārtas un parasti izdala biezus, koši asinsarkanus gutācijas pilienus. Novecojot tūbainais segums noiet, pilienu izdalīšanās beidzas, un nelīdzenā, bedrainā, radiāli rievotā vai zvīņainā virsma no centra kļūst tumšāka — sārtbrūna, rūsasbrūna vai pelēkbrūna, saglabājot gaišāku malu; iespiestās vietas lēnām kļūst tumši brūnas līdz melnganas. Augošas cepurītes bieži apaug apkārt un iekļauj sevī priežu skujas, zariņus un sūnu stiebrus.",
+      "hymenium": "Auglīgā apakšpuse sastāv no blīvi novietotiem, tieviem, cilindriski smailiem 1–5 mm gariem dzelonīšiem (īsāki cepurītes malas virzienā un šaurāki par 1 mm, ar 3–5 dzelonīšiem uz kvadrātmilimetru), kas tālu nolaideni pa kātiņa augšdaļu. Sākotnēji balti līdz sārtbalti, sporām nogatavojoties tie kļūst sārtbrūni, purpurbrūni vai pelēkbrūni un jaunībā arī var izdalīt sarkanus pilienus. Bazīdijas ir vālesveida, četrsporu, 35–40 × 4,7–6 µm lielas; bezkrāsainās, plānsienu mīkstuma hifas ir 3–4 µm platas un ar skavām pie šķērssienām.",
+      "stipe": "Kātiņš ir īss, drukns un bieži neregulārs vai deformēts, kopumā 0,5–6 cm garš un 0,5–3 cm resns, apakšdaļā bieži uzpūsts vai bumbuļveida un dziļi iegrimis augsnē tā, ka virs zemes redzami tikai 0,1–1 cm. Krāsā sārtbēšs līdz sarkanbrūns tāpat kā cepurīte; augšdaļu klāj nolaideni dzelonīši, savukārt apakšdaļa ir rupji samtaini tūbaina un cieši apņem augsnes daļiņas un meža nobiras.",
+      "flesh": "Mīkstums ir sīksts, korķveida un šķiedrains, vecumā kļūst ciets un nedaudz koksnains. Tas ir gaiši sārtbrūns līdz rūsasbrūns ar koncentriskām joslām, bieži izraibināts ar sīkiem tumšiem punktiņiem un piespiežot viegli apsārto. Smarža ir vāja, viegli skābena, saldena vai atgādina hikorijas riekstus; garša ir izteikti rūgta un dedzinoši sīva, saglabājoties pat kaltētos eksemplāros.",
+      "sporePrint": "Brūns līdz blāvi brūns. Bazīdijsporas ir 5–6 × 4–4,7 µm, gandrīz lodveida līdz plati elipsoīdas ar krasu apikulu, klātas ar sīkiem kārpveida izaugumiem, neamiloīdas un acianofilas.",
+      "habitat": "Ektomikorizas veidotājs galvenokārt ar skujkokiem — īpaši priedēm, eglēm, duglāzijām, balteglēm un rietumu cūgām, un tikai reti ziņots pie dižskābaržiem —, augot uz zemes starp sūnām un skuju nobirām barības vielām nabadzīgās, skābās augsnēs. Dod priekšroku pieaugušiem, neskartiem, bieži kalnu vai subalpīniem mežiem. Eiropā augļķermeņi parādās no jūlija līdz novembrim, savukārt Ziemeļamerikā — no vasaras beigām cauri rudenim un līdz ziemas vidum maigajos piekrastes apgabalos.",
+      "uses": "Neēdama; lai gan nav zināms, ka tā būtu indīga, sīkstā, korķveida konsistence un izteikti rūgtā, dedzinoši sīvā garša padara to nebaudāmu. Tā ir iecienīta krāsošanai ar sēnēm, bez kodinātāja dodot bēšu toni, bet atkarībā no izmantotā kodinātāja — zilus, zaļus vai brūnus toņus.",
+      "confusion": "Hydnellum ferrugineum jaunībā arī izdala koši sarkanus pilienus, taču tai ir tumšāks mīkstums, maiga, nevis dedzinoši sīva garša, un tās hifām nav skavu. Hydnellum pineticola zem skujkokiem var izdalīt sārtus pilienus, bet tai ir nepatīkama, nevis sīva garša, tā parasti aug pa vienam, nevis saaugušās masās, un tai nav bumbuļveida kātiņa. Nogatavojušies brūni eksemplāri var atgādināt Hydnellum scrobiculatum, kurai ir bedraināka, raupjāka cepurīte un maiga vai vāji miltaina garša. Hydnum rufescens ir dzeltenbrūna, nejoslota cepurīte ar pieaugušiem, nevis nolaideniem dzelonīšiem, savukārt Abortiporus biennis jaunībā var izdalīt sarkanus pilienus, bet tai ir poraina, nevis dzelonaina apakšpuse.",
+      "notes": "Sarkanie gutācijas pilieni satur atromentīnu — benzohinona pigmentu ar heparīnam pielīdzināmu antikoagulanta aktivitāti, kā arī antibakteriālu iedarbību pret Streptococcus pneumoniae. Tās ektomikorizas veido blīvu, melnu apvalku ar biezsienu, radiāli kārpainām hlamidosporām, un pazemes micēlijs var stiepties vairāk nekā 3 m attālumā no augļķermeņiem, vienlaikus bioakumulējot cēziju no meža augsnes virsējiem slāņiem. Jutīga pret slāpekļa nosēdumiem un biotopu traucējumiem, tā kalpo kā neskartu skujkoku mežu bioindikators un vairākās Centrāleiropas un Ziemeļeiropas valstīs ir iekļauta apdraudēto vai reģionāli izzudušo sugu sarakstos. Latvijā 2022. gadā bija gada sēne."
+    },
+    "nl": {
+      "description": "Een ectomycorrhizavormende stekelzwam die alleenstaand, verspreid of in vergroeide groepen vruchtlichamen vormt op zure, mosrijke bodems in naaldbossen. Hij is wijdverbreid in Noord-Amerika en Noord- en Midden-Europa — met verspreide waarnemingen in Iran en Korea — en is in jonge, vochtige toestand onmiskenbaar door de helderrode druppels die op het bleke oppervlak parelen.",
+      "cap": "De hoed meet 3–10 cm in doorsnee (en tot 20 cm wanneer naburige vruchtlichamen met elkaar vergroeien) en begint als een onregelmatige, fluwelige witachtige klomp of laag kussentje, voordat hij zich uitspreidt tot gewelfd, vlak of ondiep trechtervormig met een golvende, dunne rand. Jonge, actief groeiende hoeden zijn witachtig tot bleekroze en scheiden doorgaans dikke, helder bloedrode guttatiedruppels af. Met de ouderdom slijt het vilt weg, houdt de druppelvorming op en verdonkert het oneffen, geputte, radiaal gegroefde of schubbige oppervlak vanuit het midden naar rozebruin, roestbruin of grijsbruin, met behoud van een blekere rand; gekneusde plekken verkleuren langzaam donkerbruin tot zwartachtig. Uitgroeiende hoeden omsluiten vaak dennennaalden, takjes en mosstengels.",
+      "hymenium": "De vruchtbare onderzijde bestaat uit dicht opeenstaande, slanke, cilindrische, toegespitste stekels van 1–5 mm lang (het kortst nabij de hoedrand en minder dan 1 mm breed, met 3–5 stekels per vierkante millimeter) die ver op de bovenzijde van de steel aflopen. Aanvankelijk wit tot rozewit, verdonkeren ze bij sporenrijping tot rozebruin, purperbruin of grijsbruin en kunnen ze in jonge toestand eveneens rode druppels afscheiden. De basidiën zijn knotsvormig, viersporig en meten 35–40 × 4,7–6 µm; de hyaliene, dunwandige tramahyfen zijn 3–4 µm breed en dragen gespen op de septen.",
+      "stipe": "Kort, stevig en vaak onregelmatig of misvormd, met een totale lengte van 0,5–6 cm en een dikte van 0,5–3 cm, onderaan vaak gezwollen of knolvormig en diep in de bodem wortelend zodat slechts 0,1–1 cm boven de grond uitsteekt. De kleur is rozeachtig zeemkleurig tot roodbruin zoals de hoed; het bovenste deel is bedekt met aflopende stekels, terwijl het onderste deel grof fluwelig-viltig is en bodemdeeltjes en bosstrooisel stevig omsluit.",
+      "flesh": "Taai, kurkachtig en vezelig, op latere leeftijd hard en enigszins houtachtig wordend. Bleek rozebruin tot roestbruin en concentrisch gezoneerd, vaak gespikkeld met fijne donkere puntjes en bij druk licht rood verkleurend. De geur is zwak, licht zuur, zoetig of herinnerend aan hickorynoten; de smaak is intens bitter en brandend scherp, en blijft zelfs bij gedroogde exemplaren behouden.",
+      "sporePrint": "Bruin tot dof bruin. De basidiosporen meten 5–6 × 4–4,7 µm, zijn bijna bolrond tot breed ellipsoïde met een abrupte apiculus, bedekt met kleine wratachtige knobbeltjes, inamyloïde en acyanofiel.",
+      "habitat": "Ectomycorrhizavormend voornamelijk met naaldbomen — vooral den, spar, douglasspar, zilverspar en westelijke hemlockspar, en slechts zelden gemeld bij beuk — groeiend op de grond tussen mossen en naaldenstrooisel op voedselarme, zure bodems. De soort geeft de voorkeur aan oude, ongestoorde, vaak bergachtige of subalpiene bossen. In Europa verschijnen de vruchtlichamen van juli tot november, terwijl ze in Noord-Amerika van de late zomer tot in de herfst en langs milde kuststreken tot midden in de winter optreden.",
+      "uses": "Niet eetbaar; hoewel niet bekend is dat hij giftig is, maken de taaie, kurkachtige structuur en de intens bittere, brandend scherpe smaak hem oneetbaar. Hij is gewild voor het verven met paddenstoelen en geeft beige zonder beitsmiddel en tinten blauw, groen of bruin afhankelijk van het gebruikte beitsmiddel.",
+      "confusion": "Hydnellum ferrugineum scheidt in jonge toestand eveneens helderrode druppels af, maar heeft donkerder vlees, een milde in plaats van brandend scherpe smaak en mist gespen op de hyfen. Hydnellum pineticola kan onder naaldbomen rozige druppels afscheiden, maar smaakt onaangenaam in plaats van scherp, groeit meestal alleenstaand in plaats van in vergroeide massa's en mist een knolvormige steel. Oudere bruine exemplaren kunnen lijken op Hydnellum scrobiculatum, die een ruwere, geputte hoed en een milde of zwak melige smaak heeft. Hydnum rufescens heeft een okerbruine, ongezoneerde hoed met aangehechte in plaats van aflopende stekels, terwijl Abortiporus biennis jong rode druppels kan afscheiden maar een poreuze in plaats van stekelige onderzijde bezit.",
+      "notes": "De rode guttatiedruppels bevatten atromentine, een benzochinonpigment met een antistollingswerking vergelijkbaar met heparine en antibacteriële activiteit tegen Streptococcus pneumoniae. De ectomycorrhiza's vormen een dichte, zwartgekleurde mantel met dikwandige, radiaal wrattige chlamydosporen, en het ondergrondse mycelium kan zich meer dan 3 m van de vruchtlichamen uitstrekken terwijl het cesium uit de bovenste bosbodemlagen bioaccumuleert. Gevoelig voor stikstofdepositie en verstoring van de standplaats, geldt de soort als bio-indicator van ongestoorde naaldbossen en staat hij als bedreigd of regionaal uitgestorven te boek in verschillende Midden- en Noord-Europese landen."
+    },
+    "no": {
+      "description": "En ektomykorrhizadannende piggsopp som danner fruktlegemer enkeltvis, spredt eller i sammenvokste klynger på sur, mosegrodd jord i barskog. Den er utbredt i Nord-Amerika samt i Nord- og Mellom-Europa – med spredte funn i Iran og Korea – og er som ung og fuktig umiskjennelig på grunn av de klart røde dråpene som perler på den lyse overflaten.",
+      "cap": "Hatten er 3–10 cm bred (og opptil 20 cm når nærliggende fruktlegemer vokser sammen). Den begynner som en uregelmessig, fløyelsaktig hvitaktig klump eller lav pute før den brer seg ut til hvelvet, flat eller grunt traktformet med bølget, tynn kant. Unge, aktivt voksende hatter er hvitaktige til blekrosa og skiller vanligvis ut tykke, klart blodrøde guttasjonsdråper. Med alderen slites filtlaget bort, dråpedannelsen opphører, og den ujevne, gropete, radiært furede eller skjellete overflaten mørkner fra midten til rosabrun, rustbrun eller gråbrun mens kanten forblir lysere; trykkmerker blir langsomt mørkebrune til svartaktige. Voksende hatter omgir og omslutter ofte furunåler, kvister og mosestengler.",
+      "hymenium": "Den fruktbare undersiden består av tettstilte, slanke, sylindrisk avsmalnende pigger, 1–5 mm lange (kortest mot hattekanten og under 1 mm brede, med 3–5 pigger per kvadratmillimeter), som løper langt nedover øvre del av stilken. Først er de hvite til rosahvite, før de med sporemodningen mørkner til rosabrune, purpurbrune eller gråbrune, og som unge kan de også skille ut røde dråper. Basidiene er kølleformede, firesporede og måler 35–40 × 4,7–6 µm; de hyaline, tynnveggede hyfene i kjøttet er 3–4 µm brede og har bøyler ved skilleveggene.",
+      "stipe": "Stilken er kort, kraftig og ofte uregelmessig eller deformert, 0,5–6 cm lang i alt og 0,5–3 cm tykk, ofte oppsvulmet eller knollformet nederst og dypt rotfestet i jorda slik at bare 0,1–1 cm stikker opp over bakken. Fargen er rosabeige til rødbrun som hatten; øvre del er dekket av nedløpende pigger, mens nedre del er grovt fløyelsaktig-filtet og omslutter jordpartikler og skogstrø tett.",
+      "flesh": "Kjøttet er seigt, korkaktig og trevlet, og blir hardt og noe vedaktig med alderen. Det er blekt rosabrunt til rustbrunt og konsentrisk sonert, ofte prikket med bittesmå mørke punkter og svakt rødnende ved trykk. Lukten er svak, lett syrlig, søtlig eller minner om hickorynøtter; smaken er intenst bitter og brennende skarp, og vedvarer selv i tørkede eksemplarer.",
+      "sporePrint": "Brunt til matt brunt. Basidiesporene er 5–6 × 4–4,7 µm, nesten kuleformede til bredt ellipsoide med brått avsatt apikulus, dekket av små vortelignende knuter, inamyloide og acyanofile.",
+      "habitat": "Ektomykorrhizadannende hovedsakelig med bartrær – særlig furu, gran, douglasgran, edelgran og vestamerikansk hemlokk, og bare sjelden rapportert med bøk – på bakken blant mose og nålestrø på næringsfattig, sur jord. Den foretrekker modne, urørte skoger, ofte i fjell- eller subalpine strøk. I Europa danner den fruktlegemer fra juli til november, mens den i Nord-Amerika opptrer fra sensommeren utover høsten og inn i midtvinteren langs milde kyststrøk.",
+      "uses": "Ikke matsopp; selv om den ikke er kjent for å være giftig, gjør den seige, korkaktige konsistensen og den intenst bitre, brennende skarpe smaken den uspiselig. Den er verdsatt til soppfarging og gir beige uten beisemiddel samt nyanser av blått, grønt eller brunt avhengig av hvilket beisemiddel som brukes.",
+      "confusion": "Hydnellum ferrugineum skiller også ut klart røde dråper som ung, men har mørkere kjøtt, mild fremfor brennende skarp smak og mangler bøyler på hyfene. Hydnellum pineticola kan skille ut rosaaktige dråper under bartrær, men smaker ubehagelig fremfor skarpt, vokser vanligvis enkeltvis fremfor i sammenvokste masser og mangler knollformet stilk. Modne brune eksemplarer kan ligne Hydnellum scrobiculatum, som har en gropete, grovere hatt og mild eller svakt melaktig smak. Hydnum rufescens har en gulbrun, usonert hatt med tilvokste fremfor nedløpende pigger, mens Abortiporus biennis kan skille ut røde dråper som ung, men har porete fremfor piggete underside.",
+      "notes": "De røde guttasjonsdråpene inneholder atromentin, et benzokinonpigment med blodfortynnende virkning sammenlignbar med heparin samt antibakteriell virkning mot Streptococcus pneumoniae. Ektomykorrhizaen danner en tett, svartnet kappe med tykkveggede, radiært vortede klamydosporer, og det underjordiske mycelet kan strekke seg mer enn 3 m fra fruktlegemene mens det bioakkumulerer cesium fra de øvre lagene i skogsjorda. Arten er følsom for nitrogendeposisjon og forstyrrelser i leveområdet, fungerer som bioindikator for urørte barskoger og er oppført som truet eller regionalt utdødd i flere mellom- og nordeuropeiske land."
+    },
+    "pl": {
+      "description": "Ektomikoryzowy grzyb o kolczastym hymenoforze, który owocnikuje pojedynczo, w rozproszeniu lub w zrośniętych skupiskach na kwaśnych, mszystych glebach w lasach iglastych. Rozpowszechniony w Ameryce Północnej oraz w północnej i środkowej Europie – z rozproszonymi stanowiskami w Iranie i Korei – za młodu i w wilgotnych warunkach jest nie do pomylenia dzięki jaskrawoczerwonym kroplom perlistym na jego jasnej powierzchni.",
+      "cap": "Kapelusz o średnicy 3–10 cm (i do 20 cm, gdy sąsiednie owocniki zrastają się ze sobą) zaczyna jako nieregularna, aksamitna, biaława bryłka lub płytka poduszeczka, po czym rozpościera się do kształtu wypukłego, płaskiego lub płytko lejkowatego z falistym, cienkim brzegiem. Młode, aktywnie rosnące kapelusze są białawe do bladoróżowych i zazwyczaj wydzielają gęste, jaskrawo krwistoczerwone krople gutacyjne. Z wiekiem filcowate pokrycie zanika, wydzielanie kropli ustaje, a nierówna, jamkowata, promieniście bruzdowana lub łuskowata powierzchnia ciemnieje od środka do różowobrązowej, rdzawobrązowej lub szarobrązowej, zachowując jaśniejszy brzeg; uciśnięte miejsca powoli ciemnieją do ciemnobrązowych lub czarniawych. Rozrastające się kapelusze często obrastają i pochłaniają igły sosnowe, gałązki oraz łodyżki mchów.",
+      "hymenium": "Płodna spodnia strona składa się z gęstych, smukłych, walcowato zwężających się kolców długości 1–5 mm (najkrótszych przy brzegu kapelusza i węższych niż 1 mm, w zagęszczeniu 3–5 kolców na milimetr kwadratowy), które daleko zbiegają po górnej części trzonu. Początkowo białe do różowobiałych, w miarę dojrzewania zarodników ciemnieją do różowobrązowych, purpurowobrązowych lub szarobrązowych i za młodu również mogą wydzielać czerwone krople. Podstawki są maczugowate, czterozarodnikowe, o wymiarach 35–40 × 4,7–6 µm; hialinowe, cienkościenne strzępki miąższu mają szerokość 3–4 µm i posiadają sprzążki na przegrodach.",
+      "stipe": "Trzon jest krótki, gruby i często nieregularny lub zniekształcony, o całkowitej długości 0,5–6 cm i grubości 0,5–3 cm, często zgrubiały lub bulwiasty u dołu i głęboko zakorzeniony w glebie, tak że nad powierzchnią ziemi widoczne jest zaledwie 0,1–1 cm. Zabarwiony różowoochrowo do czerwonobrązowo podobnie jak kapelusz; górną część pokrywają zbiegające kolce, podczas gdy dolna jest grubo aksamitno-filcowata i ciasno obrasta cząstki gleby oraz leśnej ściółki.",
+      "flesh": "Miąższ jest twardy, korkowaty i włóknisty, z wiekiem twardniejący i nieco zdrewniały. Bladoróżowobrązowy do rdzawobrązowego i koncentrycznie strefowany, często nakrapiany drobnymi ciemnymi punkcikami i lekko czerwieniejący po uciśnięciu. Zapach jest słaby, lekko kwaskowaty, słodkawy lub przypominający orzechy orzesznika (hikory); smak jest intensywnie gorzki i piekąco ostry, utrzymujący się nawet w wysuszonych okazach.",
+      "sporePrint": "Brązowy do matowobrązowego. Bazydiospory mają wymiary 5–6 × 4–4,7 µm, są niemal kuliste do szeroko elipsoidalnych z wyraźnym dzióbkiem (apikulem), pokryte drobnymi brodawkowatymi guzkami, nieamyloidalne i acjanofilne.",
+      "habitat": "Tworzy ektomikoryzę przede wszystkim z drzewami iglastymi – zwłaszcza z sosną, świerkiem, daglezją, jodłą i choiną zachodnią, a tylko wyjątkowo notowany jest pod bukiem – rosnąc na ziemi wśród mchów i iglastej ściółki na ubogich w składniki pokarmowe, kwaśnych glebach. Preferuje dojrzałe, niezaburzone, często górskie lub subalpejskie lasy. W Europie owocnikuje od lipca do listopada, natomiast w Ameryce Północnej pojawia się od późnego lata przez jesień aż do połowy zimy w łagodnych rejonach przybrzeżnych.",
+      "uses": "Niejadalny; choć nie jest znany jako trujący, jego twarda, korkowata konsystencja oraz intensywnie gorzki, piekąco ostry smak czynią go niesmacznym. Ceniony w barwieniu tkanin grzybami – bez zaprawy daje kolor beżowy, a w zależności od użytej zaprawy odcienie niebieskiego, zielonego lub brązowego.",
+      "confusion": "Hydnellum ferrugineum za młodu również wydziela jaskrawoczerwone krople, ma jednak ciemniejszy miąższ, łagodny zamiast piekąco ostrego smak i nie posiada sprzążek na strzępkach. Hydnellum pineticola może wydzielać różowawe krople pod iglakami, lecz ma smak nieprzyjemny zamiast piekącego, zazwyczaj owocnikuje pojedynczo, a nie w zrośniętych masach, i nie ma bulwiastego trzonu. Dojrzałe brązowe okazy mogą przypominać Hydnellum scrobiculatum, który ma jamkowaty, bardziej szorstki kapelusz oraz łagodny lub słabo mączny smak. Hydnum rufescens ma płowobrązowy, niestrefowany kapelusz z przyrośniętymi, a nie zbiegającymi kolcami, podczas gdy Abortiporus biennis może za młodu wydzielać czerwone krople, ale ma spód porowaty, a nie kolczasty.",
+      "notes": "Czerwone krople gutacyjne zawierają atromentynę, barwnik benzochinonowy o działaniu przeciwzakrzepowym porównywalnym z heparyną oraz o właściwościach przeciwbakteryjnych wobec Streptococcus pneumoniae. Jego ektomikoryzy tworzą gęstą, czerniejącą opilśń z grubościennymi, promieniście brodawkowanymi chlamydosporami, a podziemna grzybnia może sięgać ponad 3 m od owocników, bioakumulując cez z górnych warstw gleby leśnej. Wrażliwy na depozycję azotu i przekształcanie siedlisk, stanowi bioindykator niezaburzonych lasów iglastych i w kilku krajach Europy Środkowej i Północnej figuruje jako gatunek zagrożony lub regionalnie wymarły."
+    },
+    "pt": {
+      "description": "Fungo ectomicorrízico com espinhos que frutifica isolado, disperso ou em aglomerados fundidos sobre solos ácidos e musgosos em florestas de coníferas. Amplamente distribuído pela América do Norte e pelo norte e centro da Europa — com registos esparsos no Irão e na Coreia —, é inconfundível quando jovem e húmido pelas gotículas vermelho-vivas que brotam sobre a sua superfície pálida.",
+      "cap": "Medindo 3–10 cm de diâmetro (e até 20 cm quando corpos frutíferos vizinhos se fundem entre si), o chapéu começa como uma massa irregular, aveludada e esbranquiçada ou uma pequena almofada antes de se expandir para convexo, plano ou ligeiramente afunilado, com margem fina e ondulada. Os chapéus jovens em crescimento ativo são esbranquiçados a rosa-pálidos e exsudam tipicamente gotas espessas de gutação de cor vermelho-sangue vivo. Com a idade, o feltro desgasta-se, as gotículas cessam e a superfície irregular, esburacada, radialmente sulcada ou escamosa escurece a partir do centro para castanho-rosado, castanho-ferrugem ou castanho-acinzentado, mantendo uma margem mais pálida; as zonas pisadas escurecem lentamente para castanho-escuro a enegrecido. Ao expandir-se, o chapéu envolve frequentemente agulhas de pinheiro, raminhos e caules de musgo.",
+      "hymenium": "A face inferior fértil é constituída por espinhos densos, finos, cilíndricos e afilados, com 1–5 mm de comprimento (mais curtos junto à margem do chapéu e com menos de 1 mm de largura, numa densidade de 3–5 espinhos por milímetro quadrado), que descem longamente pela parte superior do estipe. Inicialmente brancos a branco-rosados, escurecem com a maturação dos esporos para castanho-rosado, castanho-purpúreo ou castanho-acinzentado e também podem exsudar gotículas vermelhas quando jovens. Os basídios são claviformes, tetraspóricos e medem 35–40 × 4,7–6 µm; as hifas da trama, hialinas e de parede fina, têm 3–4 µm de largura e apresentam fíbulas nos septos.",
+      "stipe": "Curto, robusto e frequentemente irregular ou deformado, mede 0,5–6 cm de comprimento total e 0,5–3 cm de espessura, sendo muitas vezes inchado ou bulboso na base e profundamente enraizado no solo, de modo que apenas 0,1–1 cm ficam visíveis acima da superfície. De cor camurça-rosada a castanho-avermelhada como o chapéu, a porção superior está coberta de espinhos decorrentes, enquanto a parte inferior é grosseiramente aveludado-feltrada e envolve firmemente partículas de solo e folhada florestal.",
+      "flesh": "Tenaz, suberosa e fibrosa, tornando-se dura e algo lenhosa com a idade. De cor castanho-rosada pálida a castanho-ferrugem e zonada concentricamente, apresenta-se frequentemente salpicada de minúsculos pontos escuros e avermelha ligeiramente sob pressão. O odor é fraco, ligeiramente ácido, adocicado ou lembrando nozes de nogueira-americana; o sabor é intensamente amargo e picante-ardente, persistindo mesmo em exemplares secos.",
+      "sporePrint": "Castanha a castanho-baça. Os basidiósporos medem 5–6 × 4–4,7 µm, são subglobosos a largamente elipsoides com um apículo abrupto, cobertos por pequenos tubérculos verrugosos, inamiloides e acianófilos.",
+      "habitat": "Ectomicorrízico sobretudo com coníferas — em especial pinheiro, espruce, abeto-de-Douglas, abeto e tsuga-do-Pacífico, e apenas raramente referido com faia —, cresce no solo entre musgos e manta morta de agulhas em solos ácidos e pobres em nutrientes. Prefere florestas maduras e não perturbadas, muitas vezes montanas ou subalpinas. Na Europa frutifica de julho a novembro, enquanto na América do Norte surge do final do verão ao outono e até meados do inverno em regiões costeiras amenas.",
+      "uses": "Não comestível; embora não seja conhecido como venenoso, a sua textura tenaz e suberosa e o sabor intensamente amargo e picante-ardente tornam-no intragável. É apreciado para tingimento com cogumelos, produzindo bege sem mordente e tonalidades de azul, verde ou castanho consoante o mordente utilizado.",
+      "confusion": "Hydnellum ferrugineum também exsuda gotículas vermelho-vivas quando jovem, mas tem carne mais escura, sabor suave em vez de picante-ardente e carece de fíbulas nas hifas. Hydnellum pineticola pode exsudar gotículas rosadas sob coníferas, mas tem sabor desagradável em vez de acre, frutifica geralmente isolado em vez de em massas fundidas e não tem estipe bulboso. Exemplares castanhos maduros podem assemelhar-se a Hydnellum scrobiculatum, que tem chapéu mais áspero e esburacado e sabor suave ou ligeiramente farináceo. Hydnum rufescens apresenta chapéu castanho-amarelado sem zonas e espinhos adnatos em vez de decorrentes, enquanto Abortiporus biennis pode exsudar gotas vermelhas quando jovem mas possui face inferior porosa em vez de espinhosa.",
+      "notes": "As gotas vermelhas de gutação contêm atromentina, um pigmento benzoquinónico com atividade anticoagulante comparável à da heparina, bem como atividade antibacteriana contra Streptococcus pneumoniae. As suas ectomicorrizas formam um manto denso e enegrecido com clamidósporos de parede espessa e verrugas radiais, e o micélio subterrâneo pode estender-se a mais de 3 m dos corpos frutíferos enquanto bioacumula césio das camadas superiores do solo florestal. Sensível à deposição de azoto e à perturbação do habitat, serve como bioindicador de florestas de coníferas intactas e consta como ameaçado ou regionalmente extinto em vários países da Europa central e setentrional."
+    },
+    "ro": {
+      "description": "Ciupercă ectomicorizică cu aculi care fructifică izolat, dispersat sau în grupuri concrescute pe soluri acide și acoperite cu mușchi din pădurile de conifere. Răspândită în America de Nord și în nordul și centrul Europei — cu semnalări izolate în Iran și Coreea —, este inconfundabilă la tinerețe și pe vreme umedă datorită picăturilor roșu-aprins care apar pe suprafața sa deschisă la culoare.",
+      "cap": "Măsurând 3–10 cm în diametru (și până la 20 cm atunci când corpurile de fructificație vecine se contopesc), pălăria începe ca o masă neregulată, catifelată și albicioasă sau o perniță joasă, înainte de a se întinde convex, plat sau ușor în formă de pâlnie, cu margine subțire și ondulată. Pălăriile tinere, aflate în creștere activă, sunt albicioase până la roz-pal și exsudă de obicei picături groase de gutație de un roșu-sângeriu aprins. Cu vârsta, pâsla se uzează, picăturile dispar, iar suprafața neregulată, cu adâncituri, brazde radiale sau solzi se închide dinspre centru spre brun-rozaliu, brun-ruginiu sau brun-cenușiu, păstrând o margine mai deschisă; zonele lovite se închid lent spre brun-închis până la negricios. Pe măsură ce se extind, pălăriile înglobează adesea ace de pin, rămurele și tulpini de mușchi.",
+      "hymenium": "Fața inferioară fertilă este alcătuită din aculi deși, subțiri, cilindrici și ascuțiți, lungi de 1–5 mm (cei mai scurți spre marginea pălăriei și mai îngusti de 1 mm, cu 3–5 aculi pe milimetru pătrat), care coboară adânc pe partea superioară a piciorului. Inițial albi până la alb-rozalii, aceștia se închid odată cu maturarea sporilor spre brun-rozaliu, brun-purpuriu sau brun-cenușiu și pot exsuda și ei picături roșii la tinerețe. Bazidiile sunt claviforme, tetrasporice și măsoară 35–40 × 4,7–6 µm; hifele tramei, hialine și cu perete subțire, au 3–4 µm lățime și prezintă catarame la septe.",
+      "stipe": "Scurt, robust și adesea neregulat sau deformat, măsoară 0,5–6 cm în lungime totală și 0,5–3 cm în grosime, fiind frecvent umflat sau bulbos la bază și adânc înfipt în sol, astfel încât doar 0,1–1 cm ies la suprafață. Colorat în ocru-rozaliu până la brun-roșcat la fel ca pălăria, partea superioară este acoperită de aculi decurenți, în timp ce partea inferioară este grosier catifelat-pâsloasă și înglobează strâns particule de sol și litieră forestieră.",
+      "flesh": "Tenace, suberoasă și fibroasă, devenind tare și oarecum lemnoasă cu vârsta. Brun-rozalie pal până la brun-ruginie și zonată concentric, este adesea presărată cu puncte minuscule închise și se înroșește ușor la apăsare. Mirosul este slab, ușor acrișor, dulceag sau amintind de nuci de hickory; gustul este intens amar și iute-arzător, persistând chiar și la exemplarele uscate.",
+      "sporePrint": "Brună până la brun-mată. Bazidiosporii măsoară 5–6 × 4–4,7 µm, sunt subglobuloși până la larg elipsoidali cu un apicul brusc, acoperiți cu mici tuberculi verucoși, inamiloizi și acianofili.",
+      "habitat": "Ectomicorizică în principal cu conifere — îndeosebi pin, molid, duglas, brad și tsuga occidentală, fiind semnalată doar rar cu fag — crește pe sol printre mușchi și litieră de ace, pe soluri acide și sărace în nutrienți. Preferă pădurile mature, neperturbate, adesea montane sau subalpine. În Europa fructifică din iulie până în noiembrie, iar în America de Nord apare de la sfârșitul verii prin toamnă și până la mijlocul iernii în regiunile de coastă blânde.",
+      "uses": "Necomestibilă; deși nu este cunoscută ca otrăvitoare, consistența sa tenace și suberoasă și gustul intens amar și iute-arzător o fac de nemâncat. Este apreciată pentru vopsitul cu ciuperci, oferind bej fără mordant și nuanțe de albastru, verde sau brun în funcție de mordantul folosit.",
+      "confusion": "Hydnellum ferrugineum exsudă de asemenea picături roșu-aprins la tinerețe, dar are carnea mai închisă, gust blând în loc de iute-arzător și hife lipsite de catarame. Hydnellum pineticola poate exsuda picături rozalii sub conifere, însă are gust neplăcut mai degrabă decât iute, fructifică de regulă izolat și nu în mase concrescute și nu are picior bulbos. Exemplarele brune mature pot semăna cu Hydnellum scrobiculatum, care are o pălărie mai aspră și cu adâncituri și gust blând sau slab făinos. Hydnum rufescens are o pălărie brun-gălbuie nezonată cu aculi adnați în loc de decurenți, iar Abortiporus biennis poate exsuda picături roșii la tinerețe, dar are fața inferioară cu pori, nu cu aculi.",
+      "notes": "Picăturile roșii de gutație conțin atromentină, un pigment benzochinonic cu activitate anticoagulantă comparabilă cu cea a heparinei, precum și activitate antibacteriană împotriva Streptococcus pneumoniae. Ectomicorizele sale formează o manta densă, înnegrită, cu clamidospori cu perete gros și veruci radiale, iar miceliul subteran se poate extinde la peste 3 m de corpurile de fructificație, bioacumulând cesiu din straturile superioare ale solului forestier. Sensibilă la depunerile de azot și la perturbarea habitatului, servește drept bioindicator al pădurilor de conifere neperturbate și este listată ca amenințată sau dispărută regional în mai multe țări din Europa centrală și de nord."
+    },
+    "ru": {
+      "description": "Эктомикоризный ежовиковый гриб, плодоносящий одиночно, рассеянно или сросшимися группами на кислых, мшистых почвах в хвойных лесах. Широко распространён в Северной Америке, а также в Северной и Центральной Европе — с отдельными находками в Иране и Корее — и в молодом влажном состоянии безошибочно узнаётся по ярко-красным каплям, выступающим на его светлой поверхности.",
+      "cap": "Шляпка 3–10 см в поперечнике (и до 20 см при срастании соседних плодовых тел); сначала имеет вид неправильного бархатистого беловатого комка или невысокой подушки, затем разворачивается до выпуклой, плоской или неглубоко воронковидной с волнистым тонким краем. Молодые, активно растущие шляпки беловатые или бледно-розовые и обычно выделяют густые, ярко-кроваво-красные капли гуттации. С возрастом войлочное опушение стирается, выделение капель прекращается, а неровная, ямчатая, радиально бороздчатая или чешуйчатая поверхность темнеет от центра до розовато-коричневой, ржаво-коричневой или серовато-коричневой, сохраняя более светлый край; повреждённые участки медленно темнеют до тёмно-коричневых или черноватых. Разрастаясь, шляпки часто обрастают и включают в себя сосновые иглы, веточки и стебли мха.",
+      "hymenium": "Спороносная нижняя поверхность состоит из густых, тонких, цилиндрически сужающихся шипиков длиной 1–5 мм (наиболее коротких к краю шляпки и шириной менее 1 мм, по 3–5 шипиков на квадратный миллиметр), далеко нисходящих по верхней части ножки. Сначала белые или розовато-белые, по мере созревания спор они темнеют до розовато-коричневых, пурпурно-коричневых или серовато-коричневых и в молодости также могут выделять красные капли. Базидии булавовидные, четырёхспоровые, размером 35–40 × 4,7–6 мкм; гиалиновые тонкостенные гифы мякоти шириной 3–4 мкм несут пряжки у перегородок.",
+      "stipe": "Ножка короткая, толстая и часто неправильной формы или деформированная, общей длиной 0,5–6 см и толщиной 0,5–3 см, нередко вздутая или клубневидная внизу и глубоко укоренённая в почве так, что над поверхностью видно лишь 0,1–1 см. Окрашена в розовато-охристый или красновато-коричневый цвет, как и шляпка; верхняя часть покрыта нисходящими шипиками, тогда как нижняя грубо бархатисто-войлочная и плотно оплетает частицы почвы и лесную подстилку.",
+      "flesh": "Мякоть жёсткая, пробковидная и волокнистая, с возрастом становится твёрдой и слегка деревянистой. Бледно-розовато-коричневая до ржаво-коричневой, с концентрическими зонами, часто испещрена мельчайшими тёмными точками и слегка краснеет при надавливании. Запах слабый, слегка кисловатый, сладковатый или напоминающий орехи гикори; вкус чрезвычайно горький и жгуче-перечный, сохраняющийся даже в сушёных образцах.",
+      "sporePrint": "Коричневый до тускло-коричневого. Базидиоспоры 5–6 × 4–4,7 мкм, почти шаровидные или широкоэллипсоидные с резким апикулюсом, покрыты мелкими бородавчатыми бугорками, неамилоидные и ацианофильные.",
+      "habitat": "Образует эктомикоризу преимущественно с хвойными породами — особенно с сосной, елью, псевдотсугой, пихтой и тсугой западной, и лишь изредка отмечается с буком — произрастая на почве среди мхов и хвойного опада на бедных, кислых почвах. Предпочитает зрелые, ненарушенные, часто горные или субальпийские леса. В Европе плодоносит с июля по ноябрь, а в Северной Америке появляется с конца лета до осени и в мягких прибрежных районах вплоть до середины зимы.",
+      "uses": "Несъедобный; хотя ядовитость этого вида не известна, жёсткая, пробковидная консистенция и чрезвычайно горький, жгуче-перечный вкус делают его непригодным в пищу. Ценится для окрашивания тканей грибами, давая бежевый цвет без протравы и оттенки синего, зелёного или коричневого в зависимости от используемой протравы.",
+      "confusion": "Hydnellum ferrugineum в молодости также выделяет ярко-красные капли, но имеет более тёмную мякоть, мягкий, а не жгуче-перечный вкус и не имеет пряжек на гифах. Hydnellum pineticola может выделять розоватые капли под хвойными деревьями, однако обладает неприятным, а не едким вкусом, обычно плодоносит одиночно, а не сросшимися массами, и не имеет клубневидной ножки. Зрелые коричневые экземпляры могут напоминать Hydnellum scrobiculatum, у которого более ямчатая, грубая шляпка и мягкий или слабо мучнистый вкус. Hydnum rufescens отличается рыжевато-коричневой незональной шляпкой с приросшими, а не нисходящими шипиками, тогда как Abortiporus biennis в молодости может выделять красные капли, но имеет пористую, а не шиповатую нижнюю поверхность.",
+      "notes": "Красные капли гуттации содержат атроментин — бензохиноновый пигмент с антикоагулянтной активностью, сравнимой с гепарином, а также антибактериальной активностью против Streptococcus pneumoniae. Его эктомикориза образует плотную почерневшую мантию с толстостенными, радиально бородавчатыми хламидоспорами, а подземный мицелий может распространяться более чем на 3 м от плодовых тел, биоаккумулируя цезий из верхних слоёв лесной почвы. Будучи чувствительным к отложению азота и нарушению местообитаний, вид служит биоиндикатором ненарушенных хвойных лесов и внесён в списки угрожаемых или регионально исчезнувших видов в ряде стран Центральной и Северной Европы."
+    },
+    "sk": {
+      "description": "Ektomykorízna ostnatá huba, ktorá vyrastá jednotlivo, roztrúsene alebo v zrastených trsoch na kyslých machnatých pôdach v ihličnatých lesoch. Je rozšírená v Severnej Amerike a v severnej a strednej Európe, s ojedinelými nálezmi v Iráne a Kórei; za mladi a za vlhka je nezameniteľná vďaka jasne červeným kvapkám tvoriacim sa na jej svetlom povrchu.",
+      "cap": "Klobúk má priemer 3–10 cm (pri zrastení susedných plodníc až 20 cm); za mladi tvorí nepravidelnú zamatovú belavú hrudku alebo plytký vankúšik, neskôr sa rozprestiera na klenutý, plochý až plytko lievikovitý s vlnitým tenkým okrajom. Mladé, aktívne rastúce klobúky sú belavé až svetloružové a typicky vylučujú husté, jasne krvavočervené gutačné kvapky. Vekom plsť mizne, tvorba kvapiek ustáva a nerovný, jamkatý, lúčovito brázdený alebo šupinatý povrch tmavne od stredu do ružovohneda, hrdzavohneda až sivohneda, pričom okraj zostáva svetlejší; otlačené miesta pomaly tmavnú do tmavohneda až čierna. Rozrastajúce sa klobúky často obrastajú a pohlcujú borovicové ihličie, vetvičky a byľky machov.",
+      "hymenium": "Plodná spodná strana je tvorená hustými, tenkými, valcovito zašpicatenými ostňami dlhými 1–5 mm (najkratšími pri okraji klobúka a užšími ako 1 mm, v hustote 3–5 ostňov na štvorcový milimeter), ktoré ďaleko zbiehajú na hornú časť hlúbika. Spočiatku sú biele až ružovobiele, s dozrievaním výtrusov tmavnú do ružovohneda, purpurovohneda až sivohneda a za mladi môžu takisto vylučovať červené kvapky. Bazídiá sú kyjakovité, štvorvýtrusné, veľké 35–40 × 4,7–6 µm; hyalínne tenkostenné hýfy dužiny sú široké 3–4 µm a na priehradkách majú pracky.",
+      "stipe": "Hlúbik je krátky, hrubý a často nepravidelný alebo zdeformovaný, celkovo dlhý 0,5–6 cm a hrubý 0,5–3 cm, naspodku často zhrubnutý až hľuzovitý a hlboko zakorenený v pôde, takže nad zemou vyčnieva len 0,1–1 cm. Má ružovookrovú až červenohnedú farbu podobnú klobúku; hornú časť pokrývajú zbiehavé ostne, zatiaľ čo spodná časť je hrubo zamatovo plstnatá a pevne obrastá čiastočky pôdy a lesného opadu.",
+      "flesh": "Dužina je húževnatá, korkovitá a vláknitá, vekom tvrdne až mierne drevnatie. Je bledoružovohnedá až hrdzavohnedá, sústredne pásovaná, často posiata drobnými tmavými bodkami a po otlačení slabo červenie. Vôňa je slabá, mierne kyslastá, sladkastá alebo pripomínajúca orechy hikorie; chuť je prenikavo horká a pálčivo štipľavá a pretrváva aj v usušených plodniciach.",
+      "sporePrint": "Hnedý až matne hnedý. Bazídiospóry sú veľké 5–6 × 4–4,7 µm, takmer guľovité až široko elipsoidné s náhlym apikulom, pokryté drobnými bradavkovitými hrbolčekmi, inamyloidné a acyanofilné.",
+      "habitat": "Tvorí ektomykorízu predovšetkým s ihličnanmi – najmä s borovicou, smrekom, duglaskou, jedľou a jedľovcom západným, len zriedka sa uvádza pri buku – a rastie na zemi v machu a ihličnatom opade na živinami chudobných kyslých pôdach. Uprednostňuje staršie, nenarušené, často horské alebo podhorské lesy. V Európe plodí od júla do novembra, zatiaľ čo v Severnej Amerike sa objavuje od neskorého leta cez jeseň až do polovice zimy v miernych pobrežných oblastiach.",
+      "uses": "Nejedlá; hoci nie je známa ako jedovatá, jej húževnatá korkovitá konzistencia a silne horká, pálčivo štipľavá chuť ju robia nepožívateľnou. Je cenená pri farbení textilu hubami – bez moridla dáva béžovú farbu a v závislosti od použitého moridla odtiene modrej, zelenej alebo hnedej.",
+      "confusion": "Hydnellum ferrugineum za mladi takisto vylučuje jasne červené kvapky, má však tmavšiu dužinu, miernu a nie pálčivo štipľavú chuť a na hýfach mu chýbajú pracky. Hydnellum pineticola môže pod ihličnanmi vylučovať ružovkasté kvapky, má však nepríjemnú, nie pálčivú chuť, rastie zvyčajne jednotlivo a nie v zrastených zhlukoch a nemá hľuzovitý hlúbik. Staršie hnedé plodnice môžu pripomínať Hydnellum scrobiculatum, ktorý má jamkatý, drsnejší klobúk a miernu alebo slabo múčnu chuť. Hydnum rufescens má žltohnedý, nepásovaný klobúk s prirastenými, nie zbiehavými ostňami, zatiaľ čo Abortiporus biennis môže za mladi vylučovať červené kvapky, má však pórovitú, nie ostnatú spodnú stranu.",
+      "notes": "Červené gutačné kvapky obsahujú atromentín, benzochinónové farbivo s antikoagulačným účinkom porovnateľným s heparínom a s antibakteriálnym účinkom proti Streptococcus pneumoniae. Jej ektomykorízy tvoria hustý, sčernetý plášť s hrubostennými, lúčovito bradavkatými chlamydospórami a podzemné mycélium môže siahať viac ako 3 m od plodníc, pričom bioakumuluje cézium z horných vrstiev lesnej pôdy. Pre citlivosť na ukladanie dusíka a narúšanie biotopov slúži ako bioindikátor nenarušených ihličnatých lesov a vo viacerých krajinách strednej a severnej Európy je vedená ako ohrozený alebo regionálne vyhynutý druh."
+    },
+    "sl": {
+      "description": "Ektomikorizna gliva z iglicami, ki obrodi posamično, raztreseno ali v zraslih skupinah na kislih, mahnatih tleh v iglastih gozdovih. Razširjena je v Severni Ameriki ter v severni in srednji Evropi, z osamljenimi najdbami v Iranu in Koreji; mlada in vlažna je nezamenljiva zaradi živo rdečih kapljic, ki se nabirajo na njeni svetli površini.",
+      "cap": "Klobuk ima premer 3–10 cm (in do 20 cm, ko se sosednji trosnjaki zrastejo skupaj); sprva je nepravilna, žametna belkasta kepa ali plitva blazinica, nato se razpre v izbočenega, ploščatega ali plitvo lijakastega z valovitim, tankim robom. Mladi, aktivno rastoči klobuki so belkasti do bledo rožnati in značilno izločajo goste, živo krvavo rdeče gutacijske kapljice. S starostjo polst izgine, izločanje kapljic preneha, neravna, jamičasta, radialno brazdasta ali luskasta površina pa od sredine potemni v rožnato rjavo, rjasto rjavo ali sivo rjavo, pri čemer rob ostane svetlejši; poškodovana mesta počasi potemnijo v temno rjavo do črnkasto. Razraščajoči se klobuki pogosto prerastejo in objamejo borove iglice, vejice in stebelca mahov.",
+      "hymenium": "Trosovnica na spodnji strani je sestavljena iz gostih, tankih, valjasto koničastih iglic, dolgih 1–5 mm (najkrajših proti robu klobuka in ožjih od 1 mm, s 3–5 iglicami na kvadratni milimeter), ki se daleč spuščajo po zgornjem delu beta. Sprva so bele do rožnato bele, z zorenjem trosov potemnijo v rožnato rjave, škrlatno rjave ali sivo rjave, mlade pa lahko prav tako izločajo rdeče kapljice. Bazidiji so kijasti, štiritrosni in merijo 35–40 × 4,7–6 µm; hialine, tankostenske hife mesa so široke 3–4 µm in imajo zaponke na pregradah.",
+      "stipe": "Bet je kratek, čokat in pogosto nepravilen ali iznakažen, skupne dolžine 0,5–6 cm in debeline 0,5–3 cm, spodaj pogosto odebeljen ali gomoljast ter globoko ukoreninjen v tleh, tako da nad zemljo moli le 0,1–1 cm. Obarvan je rožnato okrasto do rdečerjavo kot klobuk; zgornji del pokrivajo spuščajoče se iglice, spodnji del pa je grobo žametno polsten in tesno objema delce prsti ter gozdnega opada.",
+      "flesh": "Meso je žilavo, plutasto in vlaknasto, s starostjo postane trdo in nekoliko olesenelo. Je bledo rožnato rjavo do rjasto rjavo in koncentrično pasasto, pogosto posuto z drobnimi temnimi pikami ter na pritisk rahlo pordeči. Vonj je šibek, rahlo kiselkast, sladkast ali spominja na oreščke hikorije; okus je izrazito grenak in pekoče poprast ter se ohrani tudi v posušenih primerkih.",
+      "sporePrint": "Rjav do motno rjav. Bazidiospore merijo 5–6 × 4–4,7 µm, so skoraj okrogle do široko elipsoidne z izrazitim apikulom, prekrite z drobnimi bradavicam podobnimi izrastki, neamiloidne in acianofilne.",
+      "habitat": "Ektomikorizo tvori predvsem z iglavci – zlasti z borom, smreko, duglazijo, jelko in zahodno čugo, le redko pa se poroča ob bukvi – ter raste na tleh med mahom in igličnim opadom na s hranili revnih, kislih tleh. Najraje ima starejše, nemotene, pogosto gorske ali subalpinske gozdove. Po Evropi obrodi od julija do novembra, v Severni Ameriki pa se pojavlja od poznega poletja prek jeseni do sredine zime v milih obalnih predelih.",
+      "uses": "Neuživna; čeprav ni znana kot strupena, jo žilava, plutasta struktura ter izrazito grenak in pekoče poprast okus naredijo neužitno. Cenjena je za barvanje z gobami – brez čimže daje bež barvo, odvisno od uporabljene čimže pa odtenke modre, zelene ali rjave.",
+      "confusion": "Hydnellum ferrugineum mlad prav tako izloča živo rdeče kapljice, vendar ima temnejše meso, blag namesto pekoče poprastega okusa in na hifah nima zaponk. Hydnellum pineticola lahko pod iglavci izloča rožnate kapljice, vendar ima neprijeten namesto pekočega okusa, običajno obrodi posamično namesto v zraslih masah in nima gomoljastega beta. Zreli rjavi primerki lahko spominjajo na Hydnellum scrobiculatum, ki ima jamičast, bolj hrapav klobuk in blag ali rahlo mokast okus. Hydnum rufescens ima rjavkasto rumen, nepasast klobuk s priraslimi namesto spuščajočimi se iglicami, medtem ko Abortiporus biennis mlad sicer lahko izloča rdeče kapljice, vendar ima spodnjo stran s porami namesto iglic.",
+      "notes": "Rdeče gutacijske kapljice vsebujejo atromentin, benzokinonsko barvilo z antikoagulantnim delovanjem, primerljivim s heparinom, ter protibakterijskim delovanjem proti Streptococcus pneumoniae. Njene ektomikorize tvorijo gost, počrnel plašč z debelostenskimi, radialno bradavičastimi klamidosporami, podzemni micelij pa se lahko razteza več kot 3 m od trosnjakov in bioakumulira cezij iz zgornjih plasti gozdne prsti. Zaradi občutljivosti na odlaganje dušika in motnje v habitatu služi kot bioindikator nemotenih iglastih gozdov ter je v več srednje- in severnoevropskih državah uvrščena med ogrožene ali regionalno izumrle vrste."
+    },
+    "sr": {
+      "description": "Ектомикоризна гљива са бодљама која плодоноси појединачно, расуто или у сраслим групама на киселим, маховинастим земљиштима у четинарским шумама. Широко распрострањена у Северној Америци и у северној и средњој Европи — са расутим налазима у Ирану и Кореји — непогрешива је у младом и влажном стању по јаркоцрвеним капљицама које избијају на њеној бледој површини.",
+      "cap": "Шешир ширине 3–10 cm (и до 20 cm када се суседна плодна тела срасту) почиње као неправилна, сомотаста беличаста грудва или плитак јастучић пре него што се рашири у испупчен, раван или плитко левкаст облик са таласастом, танком ивицом. Млади шешири који активно расту су беличасти до бледоружичасти и обично луче густе, јарке крвавоцрвене капљице гутације. Са старошћу се филцани слој троши, капљице престају, а неравна, јамичаста, радијално избраздана или љуспаста површина тамни од средишта ка ружичастосмеђој, рђастосмеђој или сивосмеђој боји, задржавајући светлију ивицу; нагњечена места споро постају тамносмеђа до црнкаста. Шешири који се шире често обрастају и обухватају борове иглице, гранчице и стабљике маховине.",
+      "hymenium": "Плодна доња страна састоји се од густих, танких, цилиндричних зашиљених бодљи дужине 1–5 mm (најкраћих ка ивици шешира и ужих од 1 mm, са 3–5 бодљи по квадратном милиметру) које се дубоко спуштају низ горњи део дршке. У почетку беле до ружичастобеле, са сазревањем спора тамне до ружичастосмеђе, пурпурносмеђе или сивосмеђе боје и у младости такође могу лучити црвене капљице. Базидије су батинасте, четвороспорне и мере 35–40 × 4,7–6 µm; хијалине, танкозиде хифе ткива широке су 3–4 µm и имају копче на преградама.",
+      "stipe": "Дршка је кратка, дебела и често неправилна или деформисана, укупне дужине 0,5–6 cm и дебљине 0,5–3 cm, често задебљала или луковичаста при дну и дубоко укорењена у земљишту тако да изнад тла вири само 0,1–1 cm. Обојена ружичастоокер до црвенкастосмеђе попут шешира, у горњем делу је прекривена спуштајућим бодљама, док је доњи део грубо сомотасто-филцан и чврсто обухвата честице земљишта и шумску стељу.",
+      "flesh": "Месо је жилаво, плутасто и влакнасто, а у старости постаје тврдо и донекле дрвенасто. Бледоружичастосмеђе до рђастосмеђе и концентрично зонирано, често истачкано ситним тамним тачкама и благо црвени на притисак. Мирис је слаб, благо киселкаст, сладуњав или подсећа на орахе хикорија; укус је изразито горак и љуто-папрен, а задржава се чак и код осушених примерака.",
+      "sporePrint": "Отисак спора је смеђ до мутносмеђ. Базидиоспоре су 5–6 × 4–4,7 µm, готово лоптасте до широко елипсоидне са наглим апикулусом, прекривене ситним брадавичастим квржицама, неамилоидне и ацијанофилне.",
+      "habitat": "Ектомикоризна претежно са четинарима — нарочито бором, смрчом, дуглазијом, јелом и западном цугом, а само ретко бележена са буквом — расте на тлу међу маховином и игличастом стељом на сиромашним, киселим земљиштима. Преферира зреле, нетакнуте, често планинске или субалпске шуме. Широм Европе плодоноси од јула до новембра, док се у Северној Америци појављује од касног лета током јесени па све до средине зиме у благим приобалним подручјима.",
+      "uses": "Нејестива; иако није познато да је отровна, њена жилава, плутаста структура и изразито горак, љуто-папрен укус чине је неукусном. Цењена је за бојење гљивама, дајући беж боју без мочила и нијансе плаве, зелене или смеђе у зависности од коришћеног мочила.",
+      "confusion": "Hydnellum ferrugineum у младости такође лучи јаркоцрвене капљице, али има тамније месо, благ уместо љуто-папреног укуса и нема копче на хифама. Hydnellum pineticola може лучити ружичасте капљице под четинарима, али има непријатан уместо љутог укуса, обично плодоноси појединачно уместо у сраслим масама и нема луковичасту дршку. Зрели смеђи примерци могу личити на Hydnellum scrobiculatum, који има јамичастији, грубљи шешир и благ или благо брашнаст укус. Hydnum rufescens има светлосмеђ, незониран шешир са прираслим уместо спуштајућих бодљи, док Abortiporus biennis у младости може лучити црвене капљице, али има поричасту уместо бодљикаве доње стране.",
+      "notes": "Црвене капљице гутације садрже атроментин, бензохинонски пигмент са антикоагулантним дејством упоредивим са хепарином, као и антибактеријским дејством против Streptococcus pneumoniae. Њена ектомикориза формира густ, поцрнели омотач са дебелозидим, радијално брадавичастим хламидоспорама, а подземни мицелијум може се протезати више од 3 m од плодних тела, при чему биоакумулира цезијум из горњих слојева шумског земљишта. Осетљива на таложење азота и нарушавање станишта, служи као биоиндикатор нетакнутих четинарских шума и наведена је као угрожена или регионално ишчезла у више земаља средње и северне Европе."
+    },
+    "sv": {
+      "description": "En ektomykorrhizabildande taggsvamp som bildar fruktkroppar enstaka, spridda eller i sammanvuxna klungor på sura, mossrika marker i barrskog. Den är utbredd i Nordamerika samt i norra och mellersta Europa – med spridda fynd i Iran och Korea – och är som ung och fuktig omisskännlig genom de klarröda droppar som pärlar sig på dess ljusa yta.",
+      "cap": "Hatten är 3–10 cm bred (och upp till 20 cm när intilliggande fruktkroppar växer samman). Den börjar som en oregelbunden, sammetslen vitaktig klump eller låg kudde innan den breder ut sig till välvd, platt eller grunt trattformad med vågig, tunn kant. Unga, aktivt växande hattar är vitaktiga till ljusrosa och utsöndrar vanligen tjocka, klart blodröda guttationsdroppar. Med åldern nöts filtlagret bort, droppbildningen upphör och den ojämna, gropiga, radiärt fårade eller fjälliga ytan mörknar från mitten till rosabrun, rostbrun eller gråbrun samtidigt som kanten förblir ljusare; skadade partier blir långsamt mörkbruna till svartaktiga. Växande hattar innesluter ofta barr, kvistar och mossstjälkar.",
+      "hymenium": "Den sporbärande undersidan består av tätt sittande, smala, cylindriskt avsmalnande taggar, 1–5 mm långa (kortast mot hattkanten och mindre än 1 mm breda, med 3–5 taggar per kvadratmillimeter), som löper långt ned på den övre delen av foten. Till en början är de vita till rosavita, men mörknar vid spormognaden till rosabruna, purpurbruna eller gråbruna och kan även som unga utsöndra röda droppar. Basidierna är klubblika, fyrsporiga och mäter 35–40 × 4,7–6 µm; de hyalina, tunnväggiga hyferna i köttet är 3–4 µm breda och har söljor vid tvärväggarna.",
+      "stipe": "Foten är kort, kraftig och ofta oregelbunden eller deformerad, 0,5–6 cm lång totalt och 0,5–3 cm tjock, ofta uppsvälld eller knölformig nedtill och djupt nedsänkt i marken så att endast 0,1–1 cm syns ovan jord. Färgen är rosabeige till rödbrun likt hatten; den övre delen täcks av nedlöpande taggar medan den nedre delen är grovt sammetsfiltig och omsluter jordpartiklar och förna tätt.",
+      "flesh": "Köttet är segt, korkartat och trådigt och blir med åldern hårt och något vedartat. Det är ljust rosabrunt till rostbrunt och koncentriskt zonerat, ofta prickigt av små mörka punkter och svagt rodnande vid tryck. Doften är svag, lätt syrlig, sötaktig eller påminner om hickorynötter; smaken är intensivt bitter och brännande skarp, och består även hos torkade exemplar.",
+      "sporePrint": "Brunt till matt brunt. Basidiesporerna är 5–6 × 4–4,7 µm, nästan klotrunda till brett ellipsoida med tvärt avsatt apikulus, täckta av små vårtliknande knölar, inamyloida och acyanofila.",
+      "habitat": "Ektomykorrhizabildande främst med barrträd – särskilt tall, gran, douglasgran, ädelgran och västamerikansk hemlock, och endast sällan rapporterad med bok – på marken bland mossa och barrförna på näringsfattiga, sura jordar. Den föredrar mogna, ostörda skogar, ofta i bergs- eller subalpina områden. I Europa bildar den fruktkroppar från juli till november, medan den i Nordamerika uppträder från sensommaren genom hösten och in i midvintern i milda kustområden.",
+      "uses": "Oätlig; även om den inte är känd för att vara giftig gör det sega, korkartade köttet och den intensivt bittra, brännande skarpa smaken den oanvändbar som matsvamp. Den är uppskattad för svampfärgning och ger beige utan betmedel samt nyanser av blått, grönt eller brunt beroende på vilket betmedel som används.",
+      "confusion": "Hydnellum ferrugineum utsöndrar också klarröda droppar som ung, men har mörkare kött, mild snarare än brännande skarp smak och saknar söljor på hyferna. Hydnellum pineticola kan utsöndra rosaaktiga droppar under barrträd, men smakar obehagligt snarare än skarpt, växer oftast enstaka snarare än i sammanvuxna massor och saknar knölformig fot. Mogna bruna exemplar kan likna Hydnellum scrobiculatum, som har gropigare, skrovligare hatt och mild eller svagt mjölaktig smak. Hydnum rufescens har gulbrun, ozonerad hatt med vidväxta snarare än nedlöpande taggar, medan Abortiporus biennis kan utsöndra röda droppar som ung men har porig snarare än taggig undersida.",
+      "notes": "De röda guttationsdropparna innehåller atromentin, ett bensokinonpigment med blodförtunnande verkan jämförbar med heparin samt antibakteriell verkan mot Streptococcus pneumoniae. Dess ektomykorrhiza bildar en tät, svartnad mantel med tjockväggiga, radiärt vårtiga klamydosporer, och det underjordiska mycelet kan sträcka sig mer än 3 m från fruktkropparna samtidigt som det bioackumulerar cesium från de övre skogsmarkslagren. Eftersom arten är känslig för kvävenedfall och störningar i livsmiljön fungerar den som bioindikator för ostörda barrskogar och är upptagen som hotad eller regionalt utdöd i flera central- och nordeuropeiska länder."
+    },
+    "tr": {
+      "description": "İğne yapraklı ormanlardaki asidik, yosunlu topraklarda tek tek, dağınık ya da kaynaşmış kümeler hâlinde meyve veren ektomikorizal bir dikenli mantardır. Kuzey Amerika ile Kuzey ve Orta Avrupa'da yaygın olup İran ve Kore'de de dağınık kayıtları bulunur; genç ve nemliyken soluk yüzeyi üzerinde beliren parlak kırmızı damlacıklarıyla karıştırılması imkânsızdır.",
+      "cap": "3–10 cm çapındaki (komşu meyve gövdeleri kaynaştığında 20 cm'ye kadar ulaşabilen) şapka, başlangıçta düzensiz, kadifemsi beyazımsı bir yumru veya sığ bir yastıkçık olarak belirir; ardından dalgalı, ince kenarlı dışbükey, düz ya da sığ huni biçimine açılır. Genç ve aktif olarak büyüyen şapkalar beyazımsıdan soluk pembeye kadar renk alır ve genellikle yoğun, parlak kan kırmızısı gutasyon damlacıkları salgılar. Yaşlandıkça keçemsi örtü aşınır, damlacıklar kesilir ve engebeli, çukurcuklu, ışınsal oluklu veya pullu yüzey merkezden başlayarak pembemsi kahverengi, pas kahverengisi ya da grimsi kahverengiye koyulaşırken kenarı daha soluk kalır; zedelenen yerler yavaşça koyu kahverengiden siyahımsıya döner. Genişleyen şapkalar sıklıkla çam iğnelerini, ince dalları ve yosun saplarını sararak içine alır.",
+      "hymenium": "Üretken alt yüzey, üst sapa doğru uzunlamasına inen, sık, ince, silindirik ve uca doğru sivrilen 1–5 mm uzunluğundaki dikenlerden oluşur (şapka kenarına doğru en kısa olup 1 mm'den dardır ve milimetrekare başına 3–5 diken bulunur). Başlangıçta beyazdan pembemsi beyaza değişen dikenler, sporlar olgunlaştıkça pembemsi kahverengi, morumsu kahverengi ya da grimsi kahverengiye koyulaşır ve gençken kırmızı damlacıklar da salgılayabilir. Bazidiyumlar topuz biçimli, dört sporlu ve 35–40 × 4,7–6 µm boyutundadır; şeffaf, ince duvarlı doku hifleri 3–4 µm genişliğinde olup bölmelerde kelepçe bağlantıları taşır.",
+      "stipe": "Sap kısa, kalın ve çoğunlukla düzensiz veya biçimsizdir; toplam uzunluğu 0,5–6 cm, kalınlığı 0,5–3 cm olup altta sıklıkla şişkin ya da soğanımsıdır ve toprağa derinden gömülü olduğundan yüzeyde yalnızca 0,1–1 cm'lik kısmı görünür. Şapka gibi pembemsi bejden kırmızımsı kahverengiye kadar renklidir; üst kısmı sapa inen dikenlerle kaplıyken alt kısmı kaba kadifemsi-keçemsi olup toprak parçacıklarını ve orman döküntüsünü sıkıca sarar.",
+      "flesh": "Etli kısım sert, mantarımsı ve liflidir; yaşlandıkça katılaşır ve kısmen odunsu bir hâl alır. Soluk pembemsi kahverengiden pas kahverengisine kadar renkte ve eşmerkezli kuşaklıdır; sıklıkla minik koyu noktalarla beneklidir ve bastırıldığında hafifçe kızarır. Kokusu hafif, az ekşimsi, tatlımsı ya da hikori cevizini andırır; tadı yoğun biçimde acı ve yakıcı biberimsidir ve kurutulmuş örneklerde bile kalıcıdır.",
+      "sporePrint": "Spor izi kahverengi ila donuk kahverengidir. Bazidiyosporlar 5–6 × 4–4,7 µm boyutunda, küremsiye yakından geniş elipsoide değişen biçimde ve belirgin apikulusludur; küçük siğil benzeri çıkıntılarla kaplı, inamiloid ve asiyanofildir.",
+      "habitat": "Başlıca iğne yapraklı ağaçlarla — özellikle çam, ladin, Duglas göknarı, göknar ve batı baldıranı ile, yalnızca nadiren kayınla — ektomikorizal ilişki kurar; besince fakir, asidik topraklarda yosunlar ve iğne yaprak döküntüsü arasında yerde yetişir. Olgun, bozulmamış, çoğunlukla dağlık veya subalpin ormanları tercih eder. Avrupa genelinde temmuzdan kasıma kadar meyve verirken, Kuzey Amerika'da yaz sonundan sonbahar boyunca ve ılıman kıyı bölgelerinde kış ortasına kadar görülür.",
+      "uses": "Yenmez; zehirli olduğu bilinmese de sert, mantarımsı dokusu ve yoğun biçimde acı, yakıcı biberimsi tadı tüketilemez hâle getirir. Mantarla boyama için değerlidir; mordan kullanılmadan bej, kullanılan mordana bağlı olarak da mavi, yeşil veya kahverengi tonları verir.",
+      "confusion": "Hydnellum ferrugineum gençken benzer biçimde parlak kırmızı damlacıklar salgılar, ancak eti daha koyudur, tadı yakıcı biberimsi değil yumuşaktır ve hiflerinde kelepçe bağlantıları bulunmaz. Hydnellum pineticola iğne yapraklıların altında pembemsi damlacıklar salgılayabilir, ancak tadı yakıcı değil hoş olmayan türdendir, genellikle kaynaşmış kütleler yerine tek tek meyve verir ve soğanımsı bir sapı yoktur. Olgun kahverengi örnekler, daha çukurcuklu ve pürüzlü şapkalı, yumuşak ya da hafif unsu tatlı Hydnellum scrobiculatum ile karıştırılabilir. Hydnum rufescens kuşaksız, taba rengi şapkaya ve sapa inen değil sapa bitişik dikenlere sahiptir; Abortiporus biennis ise gençken kırmızı damlacıklar salgılayabilse de dikenli değil gözenekli bir alt yüzeye sahiptir.",
+      "notes": "Kırmızı gutasyon damlacıkları, heparinle karşılaştırılabilir antikoagülan etkinliğe ve Streptococcus pneumoniae'ye karşı antibakteriyel etkinliğe sahip bir benzokinon pigmenti olan atromentin içerir. Ektomikorizaları kalın duvarlı, ışınsal siğilli klamidosporlarla yoğun, kararmış bir manto oluşturur; toprak altı miselyumu meyve gövdelerinden 3 m'den daha uzağa yayılabilir ve üst orman toprağı katmanlarından sezyum biriktirir. Azot birikimine ve yaşam alanı tahribatına duyarlı olması nedeniyle bozulmamış iğne yapraklı ormanların biyoindikatörü olarak görev yapar ve Orta ile Kuzey Avrupa'daki çeşitli ülkelerde tehdit altında ya da bölgesel olarak tükenmiş olarak listelenmektedir."
+    },
+    "uk": {
+      "description": "Ектомікоризний шипуватий гриб, що плодоносить поодиноко, розсіяно або зрослими групами на кислих моховитих ґрунтах у хвойних лісах. Поширений у Північній Америці та Північній і Центральній Європі, з поодинокими знахідками в Ірані та Кореї; у молодому вологому стані його легко впізнати за яскраво-червоними краплями, що виступають на блідій поверхні.",
+      "cap": "Шапинка завширшки 3–10 см (і до 20 см у разі зростання сусідніх плодових тіл) спочатку має вигляд неправильної оксамитової білуватої грудки або неглибокої подушки, а згодом розгортається до опуклої, плоскої чи неглибоко лійкоподібної форми з хвилястим тонким краєм. Молоді шапинки, що активно ростуть, білуваті до блідо-рожевих і зазвичай виділяють густі яскраві криваво-червоні краплі гутації. З віком повстистий покрив стирається, краплі зникають, а нерівна, ямчаста, радіально борозенчаста або луската поверхня темніє від центру до рожевувато-коричневого, іржаво-коричневого чи сірувато-коричневого кольору, зберігаючи світліший край; пошкоджені ділянки повільно стають темно-коричневими до чорнуватих. Розростаючись, шапинки часто обростають і поглинають хвоїнки, гілочки та стеблинки моху.",
+      "hymenium": "Спороносний нижній бік утворений густими тонкими циліндричними загостреними шипами завдовжки 1–5 мм (найкоротшими біля краю шапинки, завширшки менше ніж 1 мм, по 3–5 шипів на квадратний міліметр), які далеко збігають по верхній частині ніжки. Спочатку білі до рожевувато-білих, у міру дозрівання спор вони темніють до рожевувато-коричневого, пурпурово-коричневого або сірувато-коричневого кольору й у молодому віці також можуть виділяти червоні краплі. Базидії булавоподібні, чотириспорові, розміром 35–40 × 4,7–6 мкм; гіалінові тонкостінні гіфи тканини мають ширину 3–4 мкм і несуть пряжки на перегородках.",
+      "stipe": "Ніжка коротка, товста й часто неправильна або деформована, загальною довжиною 0,5–6 см і завтовшки 0,5–3 см, нерідко здута чи бульбоподібна біля основи й глибоко занурена в ґрунт так, що над поверхнею видно лише 0,1–1 см. Забарвлена в рожевувато-вохристий до червонувато-коричневого кольору, як і шапинка; верхня її частина вкрита збіжними шипами, тоді як нижня грубо оксамитово-повстиста і щільно обростає частинками ґрунту та лісовою підстилкою.",
+      "flesh": "М'якуш жорсткий, коркуватий і волокнистий, з віком стає твердим і дещо здерев'янілим. Блідо-рожевувато-коричневий до іржаво-коричневого, із концентричною зональністю, часто поцяткований дрібними темними крапками й злегка червоніє при натисканні. Запах слабкий, злегка кислуватий, солодкуватий або схожий на горіхи гікорі; смак різко гіркий і пекучо-перцевий, зберігається навіть у висушених зразках.",
+      "sporePrint": "Споровий порошок коричневий до тьмяно-коричневого. Базидіоспори розміром 5–6 × 4–4,7 мкм, майже кулясті до широко-еліпсоїдних із різко вираженим апікулюсом, вкриті дрібними бородавчастими горбками, неамілоїдні та аціанофільні.",
+      "habitat": "Ектомікоризний переважно з хвойними деревами — особливо сосною, ялиною, псевдотсугою, ялицею та західною тсугою, і лише зрідка відзначається з буком — росте на ґрунті серед мохів і хвойної підстилки на бідних на поживні речовини кислих ґрунтах. Надає перевагу зрілим, непорушеним, часто гірським або субальпійським лісам. У Європі плодоносить з липня по листопад, а в Північній Америці з'являється з кінця літа протягом осені й до середини зими в м'яких прибережних районах.",
+      "uses": "Неїстівний; хоча отруйність не відома, жорстка коркувата консистенція та різко гіркий пекучо-перцевий смак роблять його непридатним до вживання. Цінується для фарбування грибами: без протрави дає бежевий колір, а залежно від використаної протрави — відтінки синього, зеленого або коричневого.",
+      "confusion": "Hydnellum ferrugineum у молодому віці також виділяє яскраво-червоні краплі, але має темніший м'якуш, м'який, а не пекучо-перцевий смак і не має пряжок на гіфах. Hydnellum pineticola під хвойними може виділяти рожевуваті краплі, проте має неприємний, а не їдкий смак, зазвичай плодоносить поодиноко, а не зрослими групами, і не має бульбоподібної ніжки. Зрілі коричневі екземпляри можуть нагадувати Hydnellum scrobiculatum, який має ямчастішу й шорсткішу шапинку та м'який або слабо борошнистий смак. Hydnum rufescens має жовтувато-коричневу шапинку без зональності та прирослий, а не збіжний шар шипів, тоді як Abortiporus biennis у молодому віці може виділяти червоні краплі, але має пористий, а не шипуватий нижній бік.",
+      "notes": "Червоні краплі гутації містять атроментин — бензохіноновий пігмент з антикоагулянтною активністю, порівнянною з гепарином, а також антибактеріальною активністю проти Streptococcus pneumoniae. Його ектомікориза утворює щільний почорнілий чохол із товстостінними радіально бородавчастими хламідоспорами, а підземний міцелій може простягатися більш ніж на 3 м від плодових тіл, біоакумулюючи цезій із верхніх шарів лісового ґрунту. Чутливий до надходження азоту та порушення біотопів, він слугує біоіндикатором непорушених хвойних лісів і внесений до списків видів під загрозою зникнення або регіонально зниклих у кількох країнах Центральної та Північної Європи."
+    },
+    "zh": {
+      "description": "一種外生菌根齒菌，單生、散生或癒合成叢，生長於針葉林酸性且多苔蘚的土壤上。廣泛分布於北美洲以及北歐與中歐，在伊朗與韓國亦有零星紀錄；幼嫩且濕潤時，淡色表面會滲出鮮紅色水珠，極具辨識度。",
+      "cap": "菌蓋寬3–10 cm（相鄰子實體癒合時可達20 cm），初期呈不規則、天鵝絨狀的微白色團塊或淺墊狀，隨後展開為凸形、平展或淺漏斗形，邊緣波浪狀且薄。幼嫩且生長旺盛的菌蓋呈微白色至淡粉紅色，通常會分泌濃稠、鮮豔的血紅色泌液水珠。隨著老化，表面絨毛磨損、水珠停止分泌，凹凸不平、具凹坑、放射狀溝紋或鱗片的表面由中央逐漸轉暗為粉褐色、鏽褐色或灰褐色，但邊緣仍保持較淺；碰傷處會緩慢變為暗褐色至近黑色。展開中的菌蓋常會包覆周圍的松針、細枝與苔蘚莖。",
+      "hymenium": "子實層位於菌蓋下方，由密生、細長、圓柱形漸尖的齒狀突起組成，長1–5 mm（靠近菌蓋邊緣最短，寬度小於1 mm，每平方毫米約3–5根），大幅延生至菌柄上部。初期白色至粉白色，隨孢子成熟逐漸變暗為粉褐色、紫褐色或灰褐色，幼時亦可能分泌紅色水珠。擔子棒狀，具四枚孢子，大小35–40 × 4.7–6 µm；透明、薄壁的菌肉菌絲寬3–4 µm，隔膜處具鎖狀聯合。",
+      "stipe": "菌柄短而粗壯，常呈不規則或畸形，總長0.5–6 cm、粗0.5–3 cm，基部常膨大或呈球莖狀，並深植於土中，露出地面部分僅0.1–1 cm。顏色與菌蓋相近，呈粉米色至紅褐色，上部覆蓋延生的齒狀突起，下部具粗糙的天鵝絨至氈毛狀表面，緊密包裹土壤顆粒與林地枯落物。",
+      "flesh": "菌肉堅韌、軟木質且具纖維性，老化後變硬並略呈木質。呈淡粉褐色至鏽褐色，具同心環帶，常散布微細暗色斑點，受壓時略為泛紅。氣味微弱，略帶酸味、甜味，或類似山核桃仁；味道極苦且具灼熱辛辣感，即使在乾燥標本中依然持續存在。",
+      "sporePrint": "褐色至暗褐色。擔孢子大小5–6 × 4–4.7 µm，近球形至寬橢圓形，具明顯突出的臍點，表面覆蓋細小疣狀突起，非類澱粉質且非嗜氰性。",
+      "habitat": "主要與針葉樹形成外生菌根——尤其是松樹、雲杉、花旗松、冷杉與西部鐵杉，僅極少見與山毛櫸共生的紀錄——生長於貧瘠酸性土壤上的苔蘚與針葉枯落物間。偏好成熟、未受干擾的森林，多見於山地或亞高山地帶。在歐洲各地於7月至11月出菇，而在北美洲則自夏末經秋季，於氣候溫和的沿海地區可延續至仲冬。",
+      "uses": "不可食；雖無已知毒性，但堅韌的軟木質地與極苦且灼熱辛辣的味道使其不堪食用。此菌在真菌染色領域備受青睞，不加媒染劑可染出米色，依所用媒染劑不同則可染出各種深淺的藍色、綠色或褐色。",
+      "confusion": "Hydnellum ferrugineum幼時同樣會分泌鮮紅色水珠，但菌肉顏色較深、味道溫和而非灼熱辛辣，且菌絲缺乏鎖狀聯合。Hydnellum pineticola在針葉林下可分泌淡粉紅色水珠，但味道令人不悅而非辛辣，通常單生而非癒合成團，且菌柄基部不呈球莖狀。成熟呈褐色的個體可能近似Hydnellum scrobiculatum，後者菌蓋具凹坑且較粗糙，味道溫和或略帶麵粉味。Hydnum rufescens的菌蓋呈黃褐色且無環帶，齒狀突起直生而非延生；Abortiporus biennis幼時亦可能分泌紅色水珠，但其菌蓋下方為孔狀而非齒狀。",
+      "notes": "紅色泌液水珠含有苯醌類色素黑傘蕈素（atromentin），具有可與肝素相比的抗凝血活性，以及對抗Streptococcus pneumoniae的抗菌活性。其外生菌根會形成緻密黑化的菌套，並伴隨具厚壁且放射狀疣突的厚壁孢子；地下菌絲體可自子實體向外延伸超過3 m，同時會從森林表層土壤生物累積銫元素。由於對氮沉降與棲地干擾極為敏感，本種可作為未受干擾針葉林的生物指標，並在中歐與北歐多個國家被列為受威脅或區域滅絕物種。"
+    },
+    "zh-hans": {
+      "description": "一种外生菌根齿菌，单生、散生或愈合成丛，生长于针叶林酸性且多苔藓的土壤上。广泛分布于北美洲以及北欧和中欧，在伊朗和韩国也有零星记录；幼嫩且湿润时，淡色表面会渗出鲜红色水珠，极易辨认。",
+      "cap": "菌盖宽3–10 cm（相邻子实体愈合时可达20 cm），初期呈不规则、天鹅绒状的微白色团块或浅垫状，随后展开为凸形、平展或浅漏斗形，边缘波浪状且薄。幼嫩且生长旺盛的菌盖呈微白色至淡粉红色，通常会分泌浓稠、鲜艳的血红色吐水液滴。随着老化，表面绒毛磨损、液滴停止分泌，凹凸不平、具凹坑、放射状沟纹或鳞片的表面从中央逐渐变暗为粉褐色、锈褐色或灰褐色，但边缘仍保持较浅；碰伤处会缓慢变为暗褐色至近黑色。展开中的菌盖常会包裹周围的松针、细枝和苔藓茎。",
+      "hymenium": "子实层位于菌盖下方，由密生、细长、圆柱形渐尖的齿状突起组成，长1–5 mm（靠近菌盖边缘最短，宽度小于1 mm，每平方毫米约3–5根），大幅延生至菌柄上部。初期白色至粉白色，随孢子成熟逐渐变暗为粉褐色、紫褐色或灰褐色，幼时也可能分泌红色水珠。担子棒状，具四枚孢子，大小35–40 × 4.7–6 µm；透明、薄壁的菌肉菌丝宽3–4 µm，隔膜处具锁状联合。",
+      "stipe": "菌柄短而粗壮，常呈不规则或畸形，总长0.5–6 cm、粗0.5–3 cm，基部常膨大或呈球茎状，并深植于土中，露出地面部分仅0.1–1 cm。颜色与菌盖相近，呈粉米色至红褐色，上部覆盖延生的齿状突起，下部具粗糙的天鹅绒至毡毛状表面，紧密包裹土壤颗粒和林地枯落物。",
+      "flesh": "菌肉坚韧、软木质且具纤维性，老化后变硬并略呈木质。呈淡粉褐色至锈褐色，具同心环带，常散布微细暗色斑点，受压时略微泛红。气味微弱，略带酸味、甜味，或类似山核桃仁；味道极苦且具灼热辛辣感，即使在干燥标本中依然持续存在。",
+      "sporePrint": "褐色至暗褐色。担孢子大小5–6 × 4–4.7 µm，近球形至宽椭圆形，具明显突出的脐点，表面覆盖细小疣状突起，非淀粉质且非嗜氰性。",
+      "habitat": "主要与针叶树形成外生菌根——尤其是松树、云杉、花旗松、冷杉和西部铁杉，仅极少见与水青冈共生的记录——生长于贫瘠酸性土壤上的苔藓和针叶枯落物间。偏好成熟、未受干扰的森林，多见于山地或亚高山地带。在欧洲各地于7月至11月出菇，而在北美洲则自夏末经秋季，在气候温和的沿海地区可延续至仲冬。",
+      "uses": "不可食；虽无已知毒性，但坚韧的软木质地与极苦且灼热辛辣的味道使其不堪食用。此菌在真菌染色领域备受青睐，不加媒染剂可染出米色，依所用媒染剂不同则可染出各种深浅的蓝色、绿色或褐色。",
+      "confusion": "Hydnellum ferrugineum幼时同样会分泌鲜红色水珠，但菌肉颜色较深、味道温和而非灼热辛辣，且菌丝缺乏锁状联合。Hydnellum pineticola在针叶林下可分泌淡粉红色水珠，但味道令人不悦而非辛辣，通常单生而非愈合成团，且菌柄基部不呈球茎状。成熟呈褐色的个体可能近似Hydnellum scrobiculatum，后者菌盖具凹坑且较粗糙，味道温和或略带面粉味。Hydnum rufescens的菌盖呈黄褐色且无环带，齿状突起直生而非延生；Abortiporus biennis幼时也可能分泌红色水珠，但其菌盖下方为孔状而非齿状。",
+      "notes": "红色吐水液滴含有苯醌类色素黑伞蕈素（atromentin），具有可与肝素相比的抗凝血活性，以及对抗Streptococcus pneumoniae的抗菌活性。其外生菌根会形成致密黑化的菌套，并伴随具厚壁且放射状疣突的厚壁孢子；地下菌丝体可自子实体向外延伸超过3 m，同时会从森林表层土壤生物累积铯元素。由于对氮沉降与栖地干扰极为敏感，本种可作为未受干扰针叶林的生物指标，并在中欧和北欧多个国家被列为受威胁或区域灭绝物种。"
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Hydnum peckii",
+      "author": "(Banker) Sacc. & Trotter",
+      "year": 1925,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Calodon peckii",
+      "author": "(Banker) Snell & E.A. Dick",
+      "year": 1956,
+      "rank": "species",
+      "type": "homotypic"
+    },
+    {
+      "name": "Hydnellum diabolus",
+      "author": "Banker",
+      "year": 1913,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Hydnum diabolus",
+      "author": "(Banker) Sacc. & Trotter",
+      "year": 1925,
+      "rank": "species",
+      "type": "heterotypic"
+    },
+    {
+      "name": "Calodon diabolus",
+      "author": "(Banker) Snell",
+      "year": 1956,
+      "rank": "species",
+      "type": "heterotypic"
+    }
+  ],
+  "reserved": false,
+  "id": 314,
+  "citation": "in Peck, Bull. N.Y. St. Mus. 157: 28 (1912) [1911]"
 }
 ];

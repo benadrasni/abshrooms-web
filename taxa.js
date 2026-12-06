@@ -1388,5 +1388,15 @@ export const TAXA = {
   Spathularia: {
     rank: "genus",
     sk: "lopatička"
+  },
+  Thelephoraceae: {
+    rank: "family",
+    cs: "plesňákovité",
+    de: "Warzenpilzverwandte",
+    hu: "szemölcsösgombafélék",
+    pl: "chropiatkowate"
+  },
+  Thelephora: {
+    rank: "genus"
   }
 };
