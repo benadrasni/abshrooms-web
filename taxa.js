@@ -1403,5 +1403,12 @@ export const TAXA = {
   },
   Thelephora: {
     rank: "genus"
+  },
+  Gymnopus: {
+    rank: "genus",
+    sk: "peniazovka"
+  },
+  Collybiopsis: {
+    rank: "genus"
   }
 };
