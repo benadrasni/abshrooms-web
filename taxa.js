@@ -1413,5 +1413,11 @@ export const TAXA = {
   },
   Ampulloclitocybe: {
     rank: "genus"
+  },
+  Cuphophyllaceae: {
+    rank: "family"
+  },
+  Cuphophyllus: {
+    rank: "genus"
   }
 };

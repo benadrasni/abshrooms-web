@@ -24,6 +24,21 @@
         "source": "/en/:path*",
         "destination": "/:path/",
         "type": 301
+      },
+      {
+        "source": "/zh_CN",
+        "destination": "/zh-hans/",
+        "type": 301
+      },
+      {
+        "source": "/zh_CN/",
+        "destination": "/zh-hans/",
+        "type": 301
+      },
+      {
+        "source": "/zh_CN/:path*",
+        "destination": "/zh-hans/:path/",
+        "type": 301
       }
     ],
     "headers": [

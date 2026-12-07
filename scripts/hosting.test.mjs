@@ -36,6 +36,17 @@ test('hosting does not rewrite unknown paths onto the app shell', () => {
   assert.equal(Object.hasOwn(hosting, 'rewrites'), false);
   assert.equal(hosting.redirects[0].source, '/en');
   assert.equal(hosting.redirects[0].destination, '/');
+  assert.ok(
+    hosting.redirects.some(
+      (rule) => rule.source === '/zh_CN' && rule.destination === '/zh-hans/' && rule.type === 301
+    )
+  );
+  assert.ok(
+    hosting.redirects.some(
+      (rule) =>
+        rule.source === '/zh_CN/:path*' && rule.destination === '/zh-hans/:path/' && rule.type === 301
+    )
+  );
 });
 
 test('the generated 404 shell is a real not-found page', () => {
