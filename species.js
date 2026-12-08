@@ -303186,7 +303186,7 @@ export const CATALOG = [
       "habitat": "رمّي على خشب الأشجار المتساقطة الميت، عادة على الأغصان المتساقطة والجذوع والجزوع، وهو شائع خاصة على البتولا والزان. تظهر الأجسام الثمرية من أواخر الخريف إلى نهاية الربيع، غالباً في مجموعات صغيرة على الجذع نفسه، وقد تبقى القبعات القاسية طويلاً بعد توقف إنتاج الأبواغ.",
       "uses": "غير صالح للأكل. اللحم أقسى وأضأل من أن يكون له قيمة طهوية.",
       "confusion": "Cerioporus squamosus أكبر بكثير، بقبعات 10–60 cm، وسطح أصفر إلى أسمر مرسوم بحراشف بنية كبيرة، وساق قصيرة تزداد قتامة نحو القاعدة؛ يثمر عادة من الربيع إلى أواخر الصيف على أشجار متساقطة حية أو ميتة، غالباً كرفوف أو طبقات، لا كقبعة صغيرة ذات ساق مركزية على أغصان متساقطة. Polyporus tuberaster فطر مسامي مشابه قمعي الشكل وذو ساق مركزية على خشب المتساقطة، لكن قبعته 5–10 cm ومغطاة بحراشف صغيرة، وقد ينشأ من جسم حجري درني، ويثمر في الصيف والخريف. Polyporus umbellatus يشكل وردة مركبة كبيرة، يصل قطرها إلى 50 cm، من قبعات صغيرة كثيرة قمعية الشكل على ساق قاعدية متفرعة تكراراً، عادة عند قواعد الأشجار المتساقطة أو على جذور تحت أرضية غليظة، وغالباً على البلوط، في الصيف والخريف. Picipes rhizophilus فطر مسامي صغير بقبعة رمادية وقاعدة ساق مسودة ينمو على جذامير أعشاب السهوب، لا على خشب المتساقطة المتساقط.",
-      "notes": "الأحجام المخزونة تتبع First Nature للقبعة (2–8 cm) وMushroomExpert للساق (2–4 × 0,2–0,5 cm)؛ وFirst Nature لا يعطي أبعاد الساق. botany.cz يعطي قبعة 2–7 cm ومساماً نحو 0,5–1 mm؛ وmyko.cz يعطي قبعة 20–60 mm وساقاً 20–60 × 4–8 mm ومساماً 1–3 في كل mm وأنابيباً 1–3 mm. لا تُخزَّن هذه الأرقام. خلاف عمق الأنابيب وحجم الأبواغ بين First Nature وMushroomExpert وارد في حقلي الغشاء الخصيبي وطبعة الأبواغ دون توسيط. موسم الإثمار المخزون من أواخر الخريف إلى الربيع (الشهور 10–5). nahuby.sk يسجل النوع طوال السنة (I–XII)؛ وbotany.cz يبرز فبراير–أبريل وأكتوبر–نوفمبر؛ ويلاحظ MushroomExpert أن الأجسام الثمرية يمكن العثور عليها طوال السنة تقريباً.",
+      "notes": "تتفاوت الأبعاد المسجلة ومواسم الإثمار قليلاً بين المناطق، إذ يبلغ عرض القبعة عادة 2–7 cm وسمك الساق حتى 0,8 cm. ويبلغ اتساع المسام نحو 0,5–1 mm (1–3 في كل mm)، بعمق أنابيب يصل إلى 3 mm. ومع أن الأجسام الثمرية أكثر شيوعاً من أواخر الخريف حتى الربيع، فإنها قد تظهر في المناخات المعتدلة على مدار العام تقريباً.",
       "names": [],
       "sourceUrls": []
     },
@@ -303200,7 +303200,7 @@ export const CATALOG = [
       "habitat": "Сапротрофен върху мъртва широколистна дървесина, обикновено върху паднали клони, стволове и пънове, и особено често върху бреза и бук. Плодните тела се появяват от късна есен до края на пролетта, често на малки групи върху същия ствол, а жилавите шапки могат да се задържат дълго след като спрат да образуват спори.",
       "uses": "Неядлив. Месото е твърде жилаво и незначително, за да има кулинарен интерес.",
       "confusion": "Cerioporus squamosus е много по-голям, с шапки 10–60 cm, жълта до охра повърхност, покрита с едри кафяви люспи, и късо пънче, което потъмнява към основата; обикновено плододава от пролет до късно лято върху живи или мъртви широколистни дървета, често като конзоли или на етажи, а не като малка шапка с централно пънче върху паднали клони. Polyporus tuberaster е подобен фуниевиден полипор с централно пънче върху широколистна дървесина, но шапката му е 5–10 cm и е покрита с дребни люспи, може да израства от грудковидно склероций и плододава през лятото и есента. Polyporus umbellatus образува голяма сложна розетка до 50 cm в диаметър от много малки фуниевидни шапки върху многократно разклонено базисно пънче, обикновено при основите или върху дебели подземни корени на широколистни дървета, най-често дъбове, през лятото и есента. Picipes rhizophilus е малък полипор със сивкава шапка и чернееща основа на пънчето, който расте върху коренища на степни треви, а не върху паднала широколистна дървесина.",
-      "notes": "Запазените размери следват First Nature за шапката (2–8 cm) и MushroomExpert за пънчето (2–4 × 0,2–0,5 cm); First Nature не дава размери на пънчето. botany.cz дава шапка 2–7 cm и пори около 0,5–1 mm; myko.cz дава шапка 20–60 mm, пънче 20–60 × 4–8 mm, пори 1–3 на 1 mm и тръбички 1–3 mm. Тези числа не се запазват. Различията за дълбочината на тръбичките и размера на спорите между First Nature и MushroomExpert са дадени в полетата химениум и споров прах, без осредняване. Запазеният сезон на плододаване е късна есен до пролет (месеци 10–5). nahuby.sk посочва вида през цялата година (I–XII); botany.cz подчертава февруари–април и октомври–ноември; MushroomExpert отбелязва, че плодни тела могат да се намират почти през цялата година.",
+      "notes": "Отчетените размери и периодът на плододаване варират леко по региони, като шапките обикновено са широки 2–7 cm, а пънчетата достигат до 0,8 cm дебелина. Порите са широки около 0,5–1 mm (1–3 на mm), а тръбичките са дълбоки до 3 mm. Макар плодните тела да са най-чести от късна есен до пролетта, в по-мек климат се срещат почти целогодишно.",
       "names": [],
       "sourceUrls": [
         "https://bg.wikipedia.org/wiki/Късен_полипорус",
@@ -303218,7 +303218,7 @@ export const CATALOG = [
       "habitat": "Saprotrofní na mrtvém dřevě listnáčů, obvykle na padlých větvích, kmenech a pařezech, zvláště často na bříze a buku. Plodnice se objevují od pozdního podzimu do konce jara, často v malých skupinkách na témže kmeni, a tuhé klobouky mohou přetrvávat dlouho po skončení tvorby výtrusů.",
       "uses": "Nejedlý. Dužnina je příliš tuhá a nevýrazná, než aby měla kuchyňský význam.",
       "confusion": "Cerioporus squamosus je mnohem větší, s klobouky 10–60 cm, žlutým až světle hnědým povrchem pokrytým velkými hnědými šupinami a krátkým třeněm, který směrem k bázi tmavne; obvykle roste na jaře až v pozdním létě na živých nebo mrtvých listnáčích, často jako konzoly nebo v patrech, spíše než jako malý klobouk se středovým třeněm na padlých větvích. Polyporus tuberaster je podobný nálevkovitý choroš se středovým třeněm na dřevě listnáčů, ale jeho klobouk je 5–10 cm a pokrytý drobnými šupinami, může vyrůstat z hlízovitého sklerocia a plodí v létě a na podzim. Polyporus umbellatus tvoří velkou složenou růžici až 50 cm napříč, složenou z mnoha malých nálevkovitých klobouků na opakovaně větveném bazálním třeni, typicky u bází nebo na silných podzemních kořenech listnáčů, nejčastěji dubů, v létě a na podzim. Picipes rhizophilus je malý choroš s šedavým kloboukem a černající bází třeně, který roste na oddencích stepních trav, nikoli na padlém dřevě listnáčů.",
-      "notes": "Uložené rozměry se řídí First Nature pro klobouk (2–8 cm) a MushroomExpert pro třeň (2–4 × 0,2–0,5 cm); First Nature třeň neuvádí. botany.cz uvádí klobouk 2–7 cm a póry asi 0,5–1 mm; myko.cz uvádí klobouk 20–60 mm, třeň 20–60 × 4–8 mm, póry 1–3 na 1 mm a rourky 1–3 mm. Tyto údaje nejsou uloženy. Rozpory v hloubce rourek a ve velikosti výtrusů mezi First Nature a MushroomExpert jsou uvedeny v polích hymenium a výtrusný prach, nikoli zprůměrovány. Uložená doba výskytu je pozdní podzim až jaro (měsíce 10–5). nahuby.sk uvádí druh po celý rok (I–XII); botany.cz zdůrazňuje únor–duben a říjen–listopad; MushroomExpert poznamenává, že plodnice lze nacházet téměř po celý rok.",
+      "notes": "Uváděné rozměry a doba plodnosti se v jednotlivých oblastech mírně liší: klobouk bývá široký 2–7 cm a třeň může být silný až 0,8 cm. Póry jsou široké přibližně 0,5–1 mm (1–3 na mm) a rourky dosahují hloubky až 3 mm. Přestože plodnice vyrůstají nejčastěji od pozdního podzimu do jara, v mírnějším klimatu je lze nalézt téměř po celý rok.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303239,7 +303239,7 @@ export const CATALOG = [
       "habitat": "Saprotrof på dødt løvtræ, sædvanligvis på faldne grene, stammer og stubbe, og især hyppigt på birk og bøg. Frugtlegemerne kommer frem fra det sene efterår til slutningen af foråret, ofte i små grupper på samme stamme, og de seje hatte kan blive stående længe efter at de er holdt op med at danne sporer.",
       "uses": "Uspiselig. Kødet er for sejt og uanseligt til at have kulinarisk interesse.",
       "confusion": "Cerioporus squamosus er meget større, med hatte på 10–60 cm, en gul til tanfarvet overflade mønstret med store brune skæl og en kort stok, der mørkner mod basis; den fruktificerer sædvanligvis fra forår til sensommer på levende eller dødt løvtræ, ofte som konsoller eller i etager, og ikke som en lille centralt stokket hat på faldne grene. Polyporus tuberaster er en lignende tragtformet, centralt stokket poresvamp på løvtræ, men hatten er 5–10 cm og dækket af små skæl, den kan udgå fra et knoldagtigt sklerotium, og den fruktificerer om sommeren og efteråret. Polyporus umbellatus danner en stor sammensat roset på op til 50 cm i tværsnit af mange små, tragtformede hatte fra en gentagne gange forgrenet basisstok, typisk ved basis eller på store underjordiske rødder af løvtræer, oftest eg, om sommeren og efteråret. Picipes rhizophilus er en lille poresvamp med grålig hat og sortagtig stokbasis, der vokser på jordstængler af steppegræsser, ikke på faldet løvtræ.",
-      "notes": "De gemte mål følger First Nature for hatten (2–8 cm) og MushroomExpert for stokken (2–4 × 0,2–0,5 cm); First Nature angiver ikke stokmål. botany.cz angiver hat 2–7 cm og porer på omkring 0,5–1 mm; myko.cz angiver hat 20–60 mm, stok 20–60 × 4–8 mm, porer 1–3 pr. mm og rør 1–3 mm. Disse tal gemmes ikke. Uenigheder om rørdybde og sporestørrelse mellem First Nature og MushroomExpert står i felterne hymenium og sporeaftryk og gennemsnitliggøres ikke. Den gemte frugtsæson er sent efterår til forår (måneder 10–5). nahuby.sk angiver arten hele året (I–XII); botany.cz fremhæver februar–april og oktober–november; MushroomExpert bemærker, at frugtlegemer næsten kan findes året rundt.",
+      "notes": "De registrerede mål og fruktificeringstider varierer noget mellem regioner, med hatte typisk 2–7 cm brede og stokke op til 0,8 cm tykke. Porerne måler omkring 0,5–1 mm i bredden (1–3 pr. mm), og rørene er op til 3 mm dybe. Selvom frugtlegemerne er hyppigst fra sen efterår til forår, kan de i mildere klimaer findes næsten året rundt.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303257,7 +303257,7 @@ export const CATALOG = [
       "habitat": "Saprotroph auf totem Laubholz, meist auf abgefallenen Ästen, Stämmen und Stümpfen, besonders häufig an Birke und Buche. Die Fruchtkörper erscheinen vom Spätherbst bis zum Ende des Frühlings, oft in kleinen Gruppen am selben Stamm, und die zähen Hüte können lange nach dem Ende der Sporenbildung stehen bleiben.",
       "uses": "Ungenießbar. Das Fleisch ist zu zäh und unscheinbar, um kulinarisch von Interesse zu sein.",
       "confusion": "Cerioporus squamosus ist viel größer, mit Hüten von 10–60 cm, einer gelben bis lohfarbenen, mit großen braunen Schuppen gemusterten Oberfläche und einem kurzen Stiel, der zur Basis hin dunkler wird; er fruktifiziert meist vom Frühling bis zum Spätsommer an lebenden oder toten Laubbäumen, oft als Konsolen oder in Etagen, nicht als kleiner zentral gestielter Hut auf abgefallenen Ästen. Polyporus tuberaster ist ein ähnlicher trichterförmiger, zentral gestielter Porling auf Laubholz, aber sein Hut ist 5–10 cm groß und mit kleinen Schuppen bedeckt, er kann aus einem knollenartigen Sklerotium entspringen und fruktifiziert im Sommer und Herbst. Polyporus umbellatus bildet eine große zusammengesetzte Rosette von bis zu 50 cm Durchmesser aus vielen kleinen, trichterigen Hüten an einem wiederholt verzweigten basalen Stiel, typischerweise an den Stammbasen oder an starken unterirdischen Wurzeln von Laubbäumen, am häufigsten Eichen, im Sommer und Herbst. Picipes rhizophilus ist ein kleiner Porling mit graublichem Hut und schwärzlicher Stielbasis, der an den Rhizomen von Steppengräsern wächst, nicht auf gefallenem Laubholz.",
-      "notes": "Die gespeicherten Maße folgen First Nature für den Hut (2–8 cm) und MushroomExpert für den Stiel (2–4 × 0,2–0,5 cm); First Nature gibt keine Stielmaße an. botany.cz gibt den Hut mit 2–7 cm und Poren von etwa 0,5–1 mm an; myko.cz gibt Hut 20–60 mm, Stiel 20–60 × 4–8 mm, Poren 1–3 pro mm und Röhren 1–3 mm an. Diese Zahlen werden nicht gespeichert. Widersprüche zur Röhrentiefe und Sporengröße zwischen First Nature und MushroomExpert stehen in den Feldern Hymenium und Sporenpulver und werden nicht gemittelt. Die gespeicherte Fruktifikationszeit ist Spätherbst bis Frühling (Monate 10–5). nahuby.sk führt die Art das ganze Jahr (I–XII); botany.cz betont Februar–April und Oktober–November; MushroomExpert merkt an, dass Fruchtkörper fast das ganze Jahr zu finden sind.",
+      "notes": "Die angegebenen Maße und Fruktifikationszeiten variieren regional leicht: Hüte sind meist 2–7 cm breit und Stiele bis zu 0,8 cm dick. Die Poren messen etwa 0,5–1 mm im Durchmesser (1–3 pro mm), bei bis zu 3 mm tiefen Röhren. Obwohl Fruchtkörper am häufigsten vom Spätherbst bis ins Frühjahr erscheinen, sind sie in milderen Klimazonen fast ganzjährig zu finden.",
       "names": [
         "Winter-Porling",
         "Winterporling"
@@ -303280,7 +303280,7 @@ export const CATALOG = [
       "habitat": "Saprobic on dead hardwood, usually fallen branches, logs and stumps of deciduous trees, and especially frequent on birch and beech. Fruit bodies appear from late autumn through to the end of spring, often in small groups on the same log, and the tough caps can persist long after they have stopped producing spores.",
       "uses": "Inedible. The flesh is too tough and insubstantial to be of culinary interest.",
       "confusion": "Cerioporus squamosus is much larger, with caps 10–60 cm across, a yellow to tan surface patterned with large brown scales, and a short stem that darkens towards the base; it usually fruits in spring to late summer on living or dead hardwoods, often as brackets or tiers rather than as a small central-stemmed cap on fallen branches. Polyporus tuberaster is a similar funnel-shaped, central-stemmed polypore on deciduous wood, but its cap is 5–10 cm and covered in small scales, it may arise from a tuber-like sclerotium, and it fruits in summer and autumn. Polyporus umbellatus forms a large compound rosette, up to 50 cm across, of many small funnelled caps from a repeatedly branched basal stem, typically at the bases or on large underground roots of deciduous trees, most often oaks, in summer and autumn. Picipes rhizophilus is a small polypore with a greyish cap and a blackish stem base that grows on the rhizomes of steppe grasses, not on fallen hardwood.",
-      "notes": "Stored sizes follow First Nature for the cap (2–8 cm) and MushroomExpert for the stem (2–4 × 0.2–0.5 cm); First Nature does not give a stem size. botany.cz gives cap 2–7 cm and pores about 0.5–1 mm; myko.cz gives cap 20–60 mm, stem 20–60 × 4–8 mm, pores 1–3 per mm and tubes 1–3 mm. Those figures are not stored. Tube depth and spore size disagreements between First Nature and MushroomExpert are given in the hymenium and spore-print fields rather than averaged. The stored fruiting season is late autumn through spring (months 10–5). nahuby.sk records the species throughout the year (I–XII); botany.cz emphasises February–April and October–November; MushroomExpert notes that fruit bodies can be found nearly year-round.",
+      "notes": "Recorded dimensions and fruiting periods vary somewhat across regions, with caps commonly 2–7 cm across and stems up to 0.8 cm thick. Pores measure about 0.5–1 mm wide (1–3 per mm), with tubes up to 3 mm deep. Although fruit bodies are most frequent from late autumn through spring, in milder climates they can be found nearly year-round.",
       "names": [
         "Winter Polypore"
       ],
@@ -303319,7 +303319,7 @@ export const CATALOG = [
       "habitat": "Saprótrofo sobre madera muerta de planifolios, habitualmente en ramas caídas, troncos y tocones, y especialmente frecuente en abedul y haya. Los carpóforos aparecen desde finales de otoño hasta el final de la primavera, a menudo en pequeños grupos sobre el mismo tronco, y los sombreros correosos pueden persistir mucho después de dejar de producir esporas.",
       "uses": "No comestible. La carne es demasiado correosa e insubstancial para tener interés culinario.",
       "confusion": "Cerioporus squamosus es mucho mayor, con sombreros de 10–60 cm, una superficie amarilla a ante marcada con grandes escamas pardas y un pie corto que se oscurece hacia la base; suele fructificar de primavera a finales de verano en planifolios vivos o muertos, a menudo como ménsulas o en pisos, y no como un sombrero pequeño de pie central en ramas caídas. Polyporus tuberaster es un poliporo similar, infundibuliforme y de pie central, sobre madera de planifolios, pero su sombrero mide 5–10 cm y está cubierto de escamas pequeñas; puede surgir de un esclerocio tuberiforme y fructifica en verano y otoño. Polyporus umbellatus forma una gran roseta compuesta, de hasta 50 cm de diámetro, de muchos sombreros pequeños infundibuliformes sobre un pie basal ramificado repetidamente, por lo general en la base o en raíces subterráneas gruesas de planifolios, sobre todo robles, en verano y otoño. Picipes rhizophilus es un poliporo pequeño de sombrero grisáceo y base del pie negruzca que crece en los rizomas de gramíneas esteparias, no en madera caída de planifolios.",
-      "notes": "Los tamaños almacenados siguen a First Nature para el sombrero (2–8 cm) y a MushroomExpert para el pie (2–4 × 0,2–0,5 cm); First Nature no da medidas del pie. botany.cz da un sombrero de 2–7 cm y poros de unos 0,5–1 mm; myko.cz da sombrero 20–60 mm, pie 20–60 × 4–8 mm, poros 1–3 por mm y tubos 1–3 mm. Esas cifras no se almacenan. Las discrepancias sobre la profundidad de los tubos y el tamaño de las esporas entre First Nature y MushroomExpert figuran en los campos himenio y esporada, sin promediarse. La temporada de fructificación almacenada va de finales de otoño a la primavera (meses 10–5). nahuby.sk registra la especie todo el año (I–XII); botany.cz destaca febrero–abril y octubre–noviembre; MushroomExpert indica que los carpóforos pueden encontrarse casi todo el año.",
+      "notes": "Las dimensiones registradas y los períodos de fructificación varían ligeramente según la región, con sombreros normalmente de 2–7 cm de diámetro y pies de hasta 0,8 cm de grosor. Los poros miden alrededor de 0,5–1 mm de ancho (1–3 por mm), con tubos de hasta 3 mm de profundidad. Aunque los cuerpos fructíferos son más frecuentes desde finales de otoño hasta primavera, en climas más templados pueden encontrarse casi todo el año.",
       "names": [],
       "sourceUrls": []
     },
@@ -303333,7 +303333,7 @@ export const CATALOG = [
       "habitat": "Saprotroofne surnud lehtpuudel, tavaliselt langenud okstel, tüvedel ja kändudel, ning eriti sageli kasel ja pöögil. Viljakehad ilmuvad hilissügisest kevade lõpuni, sageli väikeste rühmadena samal tüvel, ning sitked kübarad võivad püsida kaua pärast eoste moodustamise lõppu.",
       "uses": "Mittesöödav. Liha on liiga sitke ja väheütlev, et olla kulinaarselt huvipakkuv.",
       "confusion": "Cerioporus squamosus on palju suurem, kübaratega 10–60 cm, kollase kuni pruunikaskollase pinnaga, millel on suured pruunid soomused, ja lühikese jalaga, mis tumeneb aluse suunas; ta viljub tavaliselt kevadest hilissuveni elavatel või surnud lehtpuudel, sageli konsoolide või ridadena, mitte väikese keskjalgse kübarana langenud okstel. Polyporus tuberaster on sarnane lehterjas, keskjalgne torik lehtpuudel, kuid tema kübar on 5–10 cm ja kaetud väikeste soomustega, ta võib kasvada muguljast sklerootiumist ning viljub suvel ja sügisel. Polyporus umbellatus moodustab suure, kuni 50 cm läbimõõduga liitroseti paljudest väikestest lehterjatest kübaratest korduvalt haruneval tüvijaal, tüüpiliselt lehtpuude tüvealustel või jämedatel maa-alustel juurtel, kõige sagedamini tammel, suvel ja sügisel. Picipes rhizophilus on väike torik hallika kübara ja mustjas jalaalusega, mis kasvab stepirohtude risoomidel, mitte langenud lehtpuudel.",
-      "notes": "Salvestatud mõõdud järgivad First Nature’t kübara osas (2–8 cm) ja MushroomExperti jala osas (2–4 × 0,2–0,5 cm); First Nature ei anna jala mõõte. botany.cz annab kübaraks 2–7 cm ja poorideks umbes 0,5–1 mm; myko.cz annab kübaraks 20–60 mm, jalaks 20–60 × 4–8 mm, poorideks 1–3 mm kohta ja torukesteks 1–3 mm. Neid arve ei salvestata. First Nature’i ja MushroomExperti erimeelsused torukeste sügavuse ja eoste suuruse kohta on toodud hymeniumi ja eospihustuse väljades, neid ei keskmistata. Salvestatud viljahooaeg on hilissügisest kevadeni (kuud 10–5). nahuby.sk märgib liiki aastaringselt (I–XII); botany.cz rõhutab veebruari–aprilli ja oktoobrit–novembrit; MushroomExpert märgib, et viljakehi võib leida peaaegu aastaringselt.",
+      "notes": "Registreeritud mõõtmed ja viljumisaeg varieeruvad piirkonniti mõnevõrra: kübar on tavaliselt 2–7 cm lai ja jalg kuni 0,8 cm jäme. Poorid on umbes 0,5–1 mm laiad (1–3 mm kohta) ning torukesed kuni 3 mm sügavad. Kuigi viljakehad on kõige sagedasemad hilissügisest kevadeni, võib neid leebemas kliimas leida peaaegu aastaringselt.",
       "names": [],
       "sourceUrls": [
         "https://et.wikipedia.org/wiki/Silmtorik"
@@ -303350,7 +303350,7 @@ export const CATALOG = [
       "habitat": "ساپروتروف روی چوب مردهٔ پهن‌برگان، معمولاً روی شاخه‌های افتاده، تنه‌ها و کنده‌ها، و به‌ویژه فراوان روی توس و راش. اندام‌های میوه‌ای از اواخر پاییز تا پایان بهار ظاهر می‌شوند، اغلب در گروه‌های کوچک روی همان تنه، و کلاهک‌های سخت می‌توانند مدت‌ها پس از توقف تولید هاگ باقی بمانند.",
       "uses": "غیرخوراکی. گوشت بیش از حد سخت و ناچیز است که ارزش آشپزی داشته باشد.",
       "confusion": "Cerioporus squamosus بسیار بزرگ‌تر است، با کلاهک‌های ۱۰–۶۰ cm، سطحی زرد تا نخودی که با پولک‌های قهوه‌ای بزرگ نقش دارد و پایه‌ای کوتاه که به سوی قاعده تیره‌تر می‌شود؛ معمولاً از بهار تا اواخر تابستان روی پهن‌برگان زنده یا مرده میوه می‌دهد، اغلب به‌صورت طاقچه یا طبقاتی، نه به‌صورت کلاهک کوچک با پایهٔ مرکزی روی شاخه‌های افتاده. Polyporus tuberaster پلی‌پور مشابه قیفی‌شکل با پایهٔ مرکزی روی چوب پهن‌برگ است، اما کلاهک آن ۵–۱۰ cm و پوشیده از پولک‌های کوچک است، ممکن است از اسکلروت غده‌مانند برآید و در تابستان و پاییز میوه دهد. Polyporus umbellatus رزت مرکب بزرگی تا ۵۰ cm قطر از کلاهک‌های قیفی کوچک بسیار روی پایهٔ قاعده‌ای بارها منشعب می‌سازد، معمولاً در پای درختان پهن‌برگ یا روی ریشه‌های زیرزمینی ستبر، بیش از همه بلوط، در تابستان و پاییز. Picipes rhizophilus پلی‌پور کوچکی با کلاهک خاکستری و قاعدهٔ پایهٔ سیاه‌فام است که روی ریزوم علف‌های استپی می‌روید، نه روی چوب افتادهٔ پهن‌برگ.",
-      "notes": "اندازه‌های ذخیره‌شده برای کلاهک از First Nature (۲–۸ cm) و برای پایه از MushroomExpert (۲–۴ × ۰٫۲–۰٫۵ cm) پیروی می‌کنند؛ First Nature اندازهٔ پایه را نمی‌دهد. botany.cz کلاهک ۲–۷ cm و منافذ حدود ۰٫۵–۱ mm را می‌دهد؛ myko.cz کلاهک ۲۰–۶۰ mm، پایه ۲۰–۶۰ × ۴–۸ mm، منافذ ۱–۳ در هر mm و لوله‌های ۱–۳ mm را می‌دهد. این ارقام ذخیره نمی‌شوند. اختلاف عمق لوله و اندازهٔ هاگ میان First Nature و MushroomExpert در میدان‌های هیمنیوم و اثر هاگ آمده و میانگین گرفته نمی‌شود. فصل میوه‌دهی ذخیره‌شده از اواخر پاییز تا بهار است (ماه‌های ۱۰–۵). nahuby.sk گونه را در تمام سال (I–XII) ثبت می‌کند؛ botany.cz بر فوریه–آوریل و اکتبر–نوامبر تأکید دارد؛ MushroomExpert یادآور می‌شود که اندام‌های میوه‌ای تقریباً در تمام سال یافت می‌شوند.",
+      "notes": "ابعاد ثبت‌شده و دورهٔ میوه‌دهی در مناطق مختلف اندکی تفاوت دارد؛ کلاهک‌ها معمولاً ۲–۷ cm پهنا و پایه‌ها تا ۰٫۸ cm ضخامت دارند. منافذ حدود ۰٫۵–۱ mm پهنا دارند (۱–۳ عدد در هر mm) و لوله‌ها تا ۳ mm عمق می‌یابند. هرچند اندام‌های میوه‌ای بیشتر از اواخر پاییز تا بهار دیده می‌شوند، در اقلیم‌های معتدل‌تر تقریباً در تمام طول سال یافت می‌شوند.",
       "names": [],
       "sourceUrls": []
     },
@@ -303364,7 +303364,7 @@ export const CATALOG = [
       "habitat": "Saprotrofinen kuolleella lehtipuulla, tavallisesti pudonneilla oksilla, rungoilla ja kannoilla, ja erityisen usein koivulla ja pyökillä. Itiöemät ilmestyvät myöhäissyksystä kevään loppuun, usein pieninä ryhminä samalla rungolla, ja sitkeät lakit voivat pysyä kauan sen jälkeen, kun itiöiden muodostus on päättynyt.",
       "uses": "Syötäväksi kelpaamaton. Malto on liian sitkeää ja vähäpätöistä ollakseen kulinaarisesti kiinnostavaa.",
       "confusion": "Cerioporus squamosus on paljon kookkaampi, lakit 10–60 cm, keltainen tai tan-värinen pinta suurten ruskeiden suomujen kuvioima ja lyhyt jalka, joka tummenee tyveä kohti; se hedelmöityy tavallisesti keväästä loppukesään elävällä tai kuolleella lehtipuulla, usein konsolina tai kerroksina, ei pienenä keskisjalkaisena lakkina pudonneilla oksilla. Polyporus tuberaster on samantapainen suppilomainen, keskisjalkainen kääpä lehtipuulla, mutta sen lakki on 5–10 cm ja pienten suomujen peitossa, se voi kasvaa mukulamaisesta sklerotiosta, ja se hedelmöityy kesällä ja syksyllä. Polyporus umbellatus muodostaa suuren, jopa 50 cm leveän yhdistelmäruusukkeen monista pienistä suppilomaisista lakeista toistuvasti haaroittuneessa tyvijalassa, tyypillisesti lehtipuiden tyvillä tai paksuilla maanalaisilla juurilla, useimmiten tammilla, kesällä ja syksyllä. Picipes rhizophilus on pieni kääpä, jolla on harmahtava lakki ja mustahko jalantyvi, ja se kasvaa aroheinien juurakoilla, ei pudonneella lehtipuulla.",
-      "notes": "Tallennetut mitat noudattavat First Naturea lakille (2–8 cm) ja MushroomExpertia jalalle (2–4 × 0,2–0,5 cm); First Nature ei anna jalan mittoja. botany.cz antaa lakin 2–7 cm ja huokoset noin 0,5–1 mm; myko.cz antaa lakin 20–60 mm, jalan 20–60 × 4–8 mm, huokoset 1–3 millimetrillä ja pillit 1–3 mm. Näitä lukuja ei tallenneta. First Naturen ja MushroomExpertin erimielisyydet pillien syvyydestä ja itiöiden koosta on merkitty hymenium- ja itiöpölykenttiin, niitä ei keskiarvoisteta. Tallennettu hedelmöityskausi on myöhäissyksy–kevät (kuukaudet 10–5). nahuby.sk ilmoittaa lajin ympäri vuoden (I–XII); botany.cz korostaa helmi–huhtikuuta ja loka–marraskuuta; MushroomExpert huomauttaa, että itiöemiä voi löytyä lähes ympäri vuoden.",
+      "notes": "Kirjatut mitat ja itiöemien esiintymisaika vaihtelevat jonkin verran alueittain: lakki on tavallisesti 2–7 cm leveä ja jalka enintään 0,8 cm paksu. Pillit ovat noin 0,5–1 mm leveitä (1–3 kappaletta mm:llä) ja pillistö enintään 3 mm syvä. Vaikka itiöemiä tavataan yleisimmin myöhäissyksystä kevääseen, leudommassa ilmastossa niitä voi löytää lähes ympäri vuoden.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303383,7 +303383,7 @@ export const CATALOG = [
       "habitat": "Saprotrophe sur le bois mort de feuillus, habituellement sur branches tombées, troncs et souches, et surtout fréquent sur le bouleau et le hêtre. Les sporophores apparaissent de la fin de l'automne jusqu'à la fin du printemps, souvent en petits groupes sur le même tronc, et les chapeaux coriaces peuvent persister longtemps après l'arrêt de la sporulation.",
       "uses": "Non comestible. La chair est trop coriace et trop mince pour présenter un intérêt culinaire.",
       "confusion": "Cerioporus squamosus est beaucoup plus grand, avec des chapeaux de 10–60 cm, une surface jaune à fauve ornée de grandes écailles brunes et un stipe court qui s'assombrit vers la base ; il fructifie généralement du printemps à la fin de l'été sur des feuillus vivants ou morts, souvent en consoles ou en étages, plutôt que comme un petit chapeau à stipe central sur des branches tombées. Polyporus tuberaster est un polypore similaire, infundibuliforme, à stipe central, sur bois de feuillus, mais son chapeau mesure 5–10 cm et est couvert de petites écailles ; il peut naître d'un sclérote tubéreux et fructifie en été et en automne. Polyporus umbellatus forme une grande rosette composée, jusqu'à 50 cm de diamètre, de nombreux petits chapeaux en entonnoir portés par un stipe basal ramifié à plusieurs reprises, typiquement à la base ou sur de grosses racines souterraines de feuillus, le plus souvent des chênes, en été et en automne. Picipes rhizophilus est un petit polypore à chapeau grisâtre et base du stipe noirâtre, qui pousse sur les rhizomes de graminées steppiques, et non sur le bois mort de feuillus tombé.",
-      "notes": "Les tailles retenues suivent First Nature pour le chapeau (2–8 cm) et MushroomExpert pour le stipe (2–4 × 0,2–0,5 cm) ; First Nature ne donne pas de dimensions du stipe. botany.cz donne un chapeau de 2–7 cm et des pores d'environ 0,5–1 mm ; myko.cz donne un chapeau de 20–60 mm, un stipe de 20–60 × 4–8 mm, des pores de 1–3 par mm et des tubes de 1–3 mm. Ces chiffres ne sont pas retenus. Les désaccords sur la profondeur des tubes et la taille des spores entre First Nature et MushroomExpert figurent dans les champs hyménium et sporée, sans moyenne. La saison de fructification retenue va de la fin de l'automne au printemps (mois 10–5). nahuby.sk indique l'espèce toute l'année (I–XII) ; botany.cz souligne février–avril et octobre–novembre ; MushroomExpert note que l'on peut trouver des sporophores presque toute l'année.",
+      "notes": "Les dimensions relevées et la période de fructification varient légèrement selon les régions, avec des chapeaux généralement larges de 2–7 cm et des stipes atteignant 0,8 cm d’épaisseur. Les pores mesurent environ 0,5–1 mm de largeur (1–3 par mm), pour des tubes profonds jusqu’à 3 mm. Bien que les sporophores soient plus fréquents de la fin de l’automne au printemps, ils peuvent s’observer presque toute l’année sous les climats plus doux.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303402,7 +303402,7 @@ export const CATALOG = [
       "habitat": "ספרוטרופי על עץ נשיר מת, בדרך כלל על ענפים שנשרו, גזעים וגדמים, ובמיוחד שכיח על שדר ואשור. גופי הפרי מופיעים מסוף הסתיו עד סוף האביב, לעיתים קרובות בקבוצות קטנות על אותו גזע, והכובעים הקשים יכולים להישאר זמן רב לאחר שהפסיקו לייצר נבגים.",
       "uses": "בלתי אכיל. הבשר קשה ודל מדי מכדי שיהיה לו ערך קולינרי.",
       "confusion": "Cerioporus squamosus גדול בהרבה, עם כובעים של 10–60 cm, משטח צהוב עד חום-צהבהב המעוטר בקשקשים חומים גדולים, ורגל קצרה המחשיכה כלפי הבסיס; הוא פורה בדרך כלל מהאביב עד סוף הקיץ על עצים נשירים חיים או מתים, לעיתים קרובות כמדפים או בקומות, ולא ככובע קטן בעל רגל מרכזית על ענפים שנשרו. Polyporus tuberaster הוא נקובית דומה, דמוית משפך ובעלת רגל מרכזית, על עץ נשיר, אך כובעו 5–10 cm ומכוסה בקשקשים קטנים, הוא עשוי לצמוח מסקלרוטיום דמוי פקעת, והוא פורה בקיץ ובסתיו. Polyporus umbellatus יוצר שושנה מורכבת גדולה, עד 50 cm בקוטר, של כובעים קטנים רבים דמויי משפך על רגל בסיסית מסועפת שוב ושוב, בדרך כלל בבסיסי עצים נשירים או על שורשים תת-קרקעיים עבים, לרוב אלונים, בקיץ ובסתיו. Picipes rhizophilus הוא נקובית קטנה עם כובע אפרפר ובסיס רגל שחרחר, הגדלה על קני שורש של עשבי ערבה, ולא על עץ נשיר שנשר.",
-      "notes": "המידות השמורות עוקבות אחר First Nature לכובע (2–8 cm) ואחר MushroomExpert לרגל (2–4 × 0,2–0,5 cm); First Nature אינו נותן מידות לרגל. botany.cz נותן כובע 2–7 cm ונקבים של כ־0,5–1 mm; myko.cz נותן כובע 20–60 mm, רגל 20–60 × 4–8 mm, נקבים 1–3 ל־mm וצינוריות 1–3 mm. מספרים אלה אינם נשמרים. חילוקי הדעות על עומק הצינוריות ועל גודל הנבגים בין First Nature ל־MushroomExpert מופיעים בשדות ההימניום וטביעת הנבגים, בלי ממוצע. עונת הפרי השמורה היא מסוף הסתיו עד האביב (חודשים 10–5). nahuby.sk רושם את המין כל השנה (I–XII); botany.cz מדגיש פברואר–אפריל ואוקטובר–נובמבר; MushroomExpert מציין שניתן למצוא גופי פרי כמעט כל השנה.",
+      "notes": "הממדים המתועדים ועונת ההנבה משתנים מעט בין אזורים: הכובע לרוב ברוחב 2–7 cm והרגל בעובי של עד 0,8 cm. הנקבוביות ברוחב של כ-0,5–1 mm (1–3 לכל mm), והצינוריות בעומק של עד 3 mm. אף שגופי הפרי שכיחים ביותר מסוף הסתיו ועד האביב, באקלים מתון יותר ניתן למוצאם כמעט לאורך כל השנה.",
       "names": [],
       "sourceUrls": []
     },
@@ -303416,7 +303416,7 @@ export const CATALOG = [
       "habitat": "मृत पर्णपाती काष्ठ पर मृतजीवी, आमतौर पर गिरी शाखाओं, तनों और ठूँठों पर, और विशेषकर भूर्ज तथा बीच पर आम। फलन-पिंड देर पतझड़ से वसंत के अंत तक आते हैं, अक्सर उसी तने पर छोटे समूहों में, और कठोर टोपियाँ बीजाणु बनना बंद होने के बहुत बाद तक बनी रह सकती हैं।",
       "uses": "अखाद्य। गूदा रसोई के उपयोग के लिए बहुत कठोर और नगण्य है।",
       "confusion": "Cerioporus squamosus कहीं बड़ा है, 10–60 cm की टोपियों, बड़े भूरे शल्कों से चित्रित पीले से टैन सतह, और आधार की ओर गहरी होती छोटी दंड के साथ; यह आमतौर पर वसंत से देर गर्मी तक जीवित या मृत पर्णपाती वृक्षों पर फलता है, अक्सर ब्रैकेट या तहों के रूप में, न कि गिरी शाखाओं पर केंद्रीय दंड वाली छोटी टोपी के रूप में। Polyporus tuberaster पर्णपाती काष्ठ पर समान कीप जैसी, केंद्रीय-दंड वाला पॉलीपोर है, पर उसकी टोपी 5–10 cm की है और छोटे शल्कों से ढकी होती है, वह कंदनुमा स्क्लेरोशियम से भी निकल सकता है, और ग्रीष्म तथा पतझड़ में फलता है। Polyporus umbellatus बार-बार शाखित आधारीय दंड पर अनेक छोटी कीप जैसी टोपियों की, 50 cm व्यास तक की, बड़ी संयुक्त गुच्छ-रचना बनाता है, आमतौर पर पर्णपाती वृक्षों, सबसे अधिक बांज, के आधारों या मोटी भूमिगत जड़ों पर, ग्रीष्म और पतझड़ में। Picipes rhizophilus धूसर टोपी और काली पड़ती दंड-आधार वाला छोटा पॉलीपोर है, जो गिरी पर्णपाती काष्ठ पर नहीं, बल्कि स्टेप घासों के प्रकंदों पर उगता है।",
-      "notes": "संग्रहीत आकार टोपी के लिए First Nature (2–8 cm) और दंड के लिए MushroomExpert (2–4 × 0.2–0.5 cm) का अनुसरण करते हैं; First Nature दंड का आकार नहीं देता। botany.cz टोपी 2–7 cm और रंध्र लगभग 0.5–1 mm देता है; myko.cz टोपी 20–60 mm, दंड 20–60 × 4–8 mm, रंध्र 1–3 प्रति mm और नलिकाएँ 1–3 mm देता है। ये अंक संग्रहीत नहीं होते। First Nature और MushroomExpert के बीच नलिका-गहराई और बीजाणु-आकार के मतभेद हिमेनियम और बीजाणु-छाप क्षेत्रों में दिए गए हैं, औसत नहीं निकाले गए। संग्रहीत फलन ऋतु देर पतझड़ से वसंत है (माह 10–5)। nahuby.sk इस जाति को पूरे वर्ष (I–XII) दर्ज करता है; botany.cz फरवरी–अप्रैल और अक्टूबर–नवंबर पर बल देता है; MushroomExpert नोट करता है कि फलन-पिंड लगभग पूरे वर्ष मिल सकते हैं।",
+      "notes": "विभिन्न क्षेत्रों में दर्ज आकार और फलन अवधि में थोड़ा अंतर मिलता है: टोपी प्रायः 2–7 cm चौड़ी और दंड 0.8 cm तक मोटा होता है। छिद्र लगभग 0.5–1 mm चौड़े (प्रति mm 1–3) और नलिकाएँ 3 mm तक गहरी होती हैं। यद्यपि फलनकाय देर शरद से वसंत तक सबसे अधिक मिलते हैं, सौम्य जलवायु में ये लगभग वर्ष भर पाए जा सकते हैं।",
       "names": [],
       "sourceUrls": []
     },
@@ -303430,7 +303430,7 @@ export const CATALOG = [
       "habitat": "Saprotrofna na mrtvom drvu listača, obično na palim granama, deblima i panjevima, osobito često na brezi i bukvi. Plodišta se pojavljuju od kasne jeseni do kraja proljeća, često u malim skupinama na istom deblu, a čvrsti klobuci mogu ostati dugo nakon prestanka stvaranja spora.",
       "uses": "Nejestiva. Meso je previše čvrsto i nezamjetno da bi imalo kulinarsko značenje.",
       "confusion": "Cerioporus squamosus znatno je veći, s klobucima 10–60 cm, žutom do žutosmeđom površinom pokrivenom velikim smeđim ljuskama i kratkim stručkom koji prema dnu tamni; obično plodi od proljeća do kasnog ljeta na živim ili mrtvim listačama, često kao konzole ili u katovima, a ne kao mali klobuk sa središnjim stručkom na palim granama. Polyporus tuberaster slična je lijevkasta rupičarka sa središnjim stručkom na drvu listača, ali njezin klobuk ima 5–10 cm i pokriven je sitnim ljuskama, može izrasti iz gomoljastog sklerocija i plodi ljeti i u jesen. Polyporus umbellatus tvori veliku složenu rozetu, do 50 cm u promjeru, od mnogo malih lijevkastih klobuka na višestruko razgranatom bazalnom stručku, tipično pri bazama ili na debelim podzemnim korijenima listača, najčešće hrastova, ljeti i u jesen. Picipes rhizophilus mala je rupičarka sa sivkastim klobukom i crnjućom bazom stručka, koja raste na rizomima stepskih trava, a ne na palom drvu listača.",
-      "notes": "Pohranjene veličine slijede First Nature za klobuk (2–8 cm) i MushroomExpert za stručak (2–4 × 0,2–0,5 cm); First Nature ne navodi veličinu stručka. botany.cz navodi klobuk 2–7 cm i pore oko 0,5–1 mm; myko.cz navodi klobuk 20–60 mm, stručak 20–60 × 4–8 mm, pore 1–3 na 1 mm i cjevčice 1–3 mm. Te se brojke ne pohranjuju. Neslaganja o dubini cjevčica i veličini spora između First Nature i MushroomExpert navedena su u poljima hymenium i otiska spora, bez usrednjavanja. Pohranjena sezona plodonošenja je kasna jesen do proljeća (mjeseci 10–5). nahuby.sk navodi vrstu tijekom cijele godine (I–XII); botany.cz naglašava veljaču–travanj i listopad–studeni; MushroomExpert napominje da se plodišta mogu nalaziti gotovo tijekom cijele godine.",
+      "notes": "Zabilježene dimenzije i razdoblje plodonošenja donekle variraju po regijama: klobuci su najčešće široki 2–7 cm, a stručci debeli do 0,8 cm. Pore su široke oko 0,5–1 mm (1–3 po mm), a cjevčice duboke do 3 mm. Iako su plodna tijela najčešća od kasne jeseni do proljeća, u blažim podnebljima mogu se naći gotovo tijekom cijele godine.",
       "names": [],
       "sourceUrls": []
     },
@@ -303444,7 +303444,7 @@ export const CATALOG = [
       "habitat": "Szaprotróf elhalt lomblevelű fákon, általában lehullott ágakon, törzseken és tuskókon, különösen gyakran nyíren és bükkön. A termőtestek késő ősztől a tavasz végéig jelennek meg, gyakran kis csoportokban ugyanazon a törzsön, és a szívós kalapok hosszú ideig megmaradhatnak a spóraképzés megszűnése után is.",
       "uses": "Ehetetlen. A hús túl szívós és jelentéktelen ahhoz, hogy konyhai értéke legyen.",
       "confusion": "A Cerioporus squamosus jóval nagyobb, 10–60 cm-es kalapokkal, sárga vagy sárgásbarna, nagy barna pikkelyekkel mintázott felszínnel és rövid, a töve felé sötétedő tönkkel; általában tavasztól késő nyárig terem élő vagy elhalt lomblevelűeken, gyakran konzolként vagy emeletekben, nem pedig kis, középtönkű kalapként lehullott ágakon. A Polyporus tuberaster hasonló, tölcséres, középtönkű likacsosgomba lomblevelű fán, de kalapja 5–10 cm-es és apró pikkelyes, gumószerű szkleróciumból is nőhet, és nyáron valamint ősszel terem. A Polyporus umbellatus nagy, akár 50 cm átmérőjű összetett rozettát alkot sok kis tölcséres kalapból, ismételten elágazó alapi tönkön, tipikusan lomblevelű fák tövénél vagy vastag föld alatti gyökerein, leggyakrabban tölgyeken, nyáron és ősszel. A Picipes rhizophilus kis likacsosgomba szürkés kalappal és feketedő tönktővel, amely sztyeppi füvek rizómáin nő, nem lehullott lomblevelű fán.",
-      "notes": "A tárolt méretek a First Nature-t követik a kalapnál (2–8 cm) és a MushroomExpertet a tönknél (2–4 × 0,2–0,5 cm); a First Nature nem ad tönkméretet. A botany.cz 2–7 cm-es kalapot és körülbelül 0,5–1 mm-es pórusokat ad meg; a myko.cz 20–60 mm-es kalapot, 20–60 × 4–8 mm-es tönköt, 1–3 pórust mm-enként és 1–3 mm-es csöveket. Ezeket a számokat nem tároljuk. A csőmélységre és a spóraméretre vonatkozó eltérések a First Nature és a MushroomExpert között a himénium és a spórapor mezőkben szerepelnek, átlagolás nélkül. A tárolt termőidőszak a késő ősztől tavaszig tart (10–5. hónap). A nahuby.sk a fajt egész évben (I–XII) említi; a botany.cz a február–áprilist és az október–novembert emeli ki; a MushroomExpert megjegyzi, hogy termőtestek szinte egész évben találhatók.",
+      "notes": "A feljegyzett méretek és a termőidőszak régiónként kissé eltérnek: a kalap rendszerint 2–7 cm széles, a tönk legfeljebb 0,8 cm vastag. A pórusok körülbelül 0,5–1 mm szélesek (mm-enként 1–3), a csövek pedig legfeljebb 3 mm mélyek. Bár a termőtestek késő ősztől tavaszig a leggyakoribbak, enyhébb éghajlaton szinte egész évben megtalálhatók.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303464,7 +303464,7 @@ export const CATALOG = [
       "habitat": "Saprotrof pada kayu daun berdaun lebar yang mati, biasanya pada cabang rebah, batang, dan tunggul, dan terutama sering pada birch dan beech. Tubuh buah muncul dari akhir musim gugur hingga akhir musim semi, sering dalam kelompok kecil pada batang yang sama, dan tudung yang liat dapat bertahan lama setelah berhenti menghasilkan spora.",
       "uses": "Tidak dapat dimakan. Daging terlalu liat dan tidak berarti untuk memiliki nilai kuliner.",
       "confusion": "Cerioporus squamosus jauh lebih besar, dengan tudung 10–60 cm, permukaan kuning hingga tan yang berpola sisik cokelat besar, dan batang pendek yang menggelap ke arah pangkal; biasanya berbuah dari musim semi hingga akhir musim panas pada pohon berdaun lebar hidup atau mati, sering sebagai konsol atau bertingkat, bukan sebagai tudung kecil bertangkai sentral pada cabang rebah. Polyporus tuberaster adalah polipor serupa berbentuk corong, bertangkai sentral, pada kayu daun berdaun lebar, tetapi tudungnya 5–10 cm dan tertutup sisik kecil, dapat tumbuh dari sklerotium seperti umbi, dan berbuah pada musim panas dan musim gugur. Polyporus umbellatus membentuk roset majemuk besar, hingga 50 cm diameter, dari banyak tudung kecil berbentuk corong pada batang basal yang bercabang berulang, biasanya di pangkal atau pada akar bawah tanah yang tebal dari pohon berdaun lebar, paling sering oak, pada musim panas dan musim gugur. Picipes rhizophilus adalah polipor kecil dengan tudung keabuan dan pangkal batang kehitaman yang tumbuh pada rimpang rumput stepa, bukan pada kayu daun berdaun lebar yang rebah.",
-      "notes": "Ukuran tersimpan mengikuti First Nature untuk tudung (2–8 cm) dan MushroomExpert untuk batang (2–4 × 0,2–0,5 cm); First Nature tidak memberi ukuran batang. botany.cz memberi tudung 2–7 cm dan pori sekitar 0,5–1 mm; myko.cz memberi tudung 20–60 mm, batang 20–60 × 4–8 mm, pori 1–3 per mm, dan tabung 1–3 mm. Angka-angka itu tidak disimpan. Ketidaksepakatan kedalaman tabung dan ukuran spora antara First Nature dan MushroomExpert tercantum di medan himenium dan jejak spora, tanpa dirata-ratakan. Musim berbuah tersimpan adalah akhir musim gugur hingga musim semi (bulan 10–5). nahuby.sk mencatat spesies sepanjang tahun (I–XII); botany.cz menekankan Februari–April dan Oktober–November; MushroomExpert mencatat bahwa tubuh buah hampir dapat ditemukan sepanjang tahun.",
+      "notes": "Ukuran dan masa berbuah yang tercatat sedikit bervariasi antarwilayah, dengan tudung umumnya selebar 2–7 cm dan batang setebal hingga 0,8 cm. Pori-porinya selebar sekitar 0,5–1 mm (1–3 per mm), dengan tabung sedalam hingga 3 mm. Meskipun tubuh buah paling sering muncul dari akhir musim gugur hingga musim semi, di iklim yang lebih sejuk jamur ini dapat ditemukan hampir sepanjang tahun.",
       "names": [],
       "sourceUrls": []
     },
@@ -303478,7 +303478,7 @@ export const CATALOG = [
       "habitat": "Saprotrofo sul legno morto di latifoglie, di solito su rami caduti, tronchi e ceppi, e specialmente frequente su betulla e faggio. I carpofori compaiono dal tardo autunno fino alla fine della primavera, spesso in piccoli gruppi sullo stesso tronco, e i cappelli coriacei possono persistere a lungo dopo la fine della sporulazione.",
       "uses": "Non commestibile. La carne è troppo coriacea e inconsistente per avere interesse culinario.",
       "confusion": "Cerioporus squamosus è molto più grande, con cappelli di 10–60 cm, una superficie gialla o fulva ornata di grandi squame brune e un gambo corto che si scurisce verso la base; fruttifica di solito dalla primavera alla tarda estate su latifoglie vive o morte, spesso a mensola o a piani, e non come un piccolo cappello a gambo centrale su rami caduti. Polyporus tuberaster è un poliporo simile, infundibuliforme e a gambo centrale, su legno di latifoglie, ma il cappello misura 5–10 cm ed è coperto di piccole squame; può originarsi da uno sclerozio tuberiforme e fruttifica in estate e in autunno. Polyporus umbellatus forma una grande rosetta composta, fino a 50 cm di diametro, di molti piccoli cappelli a imbuto su un gambo basale ripetutamente ramificato, tipicamente alla base o su grosse radici sotterranee di latifoglie, più spesso querce, in estate e in autunno. Picipes rhizophilus è un piccolo poliporo con cappello grigiastro e base del gambo nerastra, che cresce sui rizomi di graminacee steppiche, non sul legno caduto di latifoglie.",
-      "notes": "Le dimensioni conservate seguono First Nature per il cappello (2–8 cm) e MushroomExpert per il gambo (2–4 × 0,2–0,5 cm); First Nature non dà le misure del gambo. botany.cz indica un cappello di 2–7 cm e pori di circa 0,5–1 mm; myko.cz indica cappello 20–60 mm, gambo 20–60 × 4–8 mm, pori 1–3 per mm e tubuli 1–3 mm. Tali cifre non sono conservate. I disaccordi sulla profondità dei tubuli e sulla dimensione delle spore tra First Nature e MushroomExpert figurano nei campi imenio e sporata, senza media. La stagione di fruttificazione conservata va dal tardo autunno alla primavera (mesi 10–5). nahuby.sk registra la specie tutto l'anno (I–XII); botany.cz sottolinea febbraio–aprile e ottobre–novembre; MushroomExpert nota che i carpofori si possono trovare quasi tutto l'anno.",
+      "notes": "Le dimensioni registrate e il periodo di fruttificazione variano leggermente a seconda delle regioni, con cappelli comunemente larghi 2–7 cm e gambi spessi fino a 0,8 cm. I pori misurano circa 0,5–1 mm di larghezza (1–3 per mm), con tubuli profondi fino a 3 mm. Sebbene i corpi fruttiferi siano più frequenti dal tardo autunno alla primavera, nei climi più miti possono essere rinvenuti quasi tutto l'anno.",
       "names": [],
       "sourceUrls": []
     },
@@ -303492,7 +303492,7 @@ export const CATALOG = [
       "habitat": "落葉樹の枯死材上の腐生菌で、ふつう落下枝、幹、切り株に生じ、とくにシラカンバとブナに多い。子実体は晚秋から春の終わりに現れ、同じ材の上に小さな群れになることが多く、強靭な傘は胞子形成が終わったあとも長く残ることがある。",
       "uses": "食用にならない。肉は強靭で貧弱すぎて料理の対象にならない。",
       "confusion": "Cerioporus squamosus ははるかに大きく、傘は 10–60 cm、黄から黄褐色の表面に大きな褐色の鱗片があり、短い柄は基部に向かって黒ずむ。ふつう春から晚夏にかけて生きたまたは枯れた落葉樹に、棚状や段状になることが多く、落下枝上の小さな中心生の傘としては生じない。Polyporus tuberaster は落葉樹材上の同様の漏斗形で中心生の多孔菌だが、傘は 5–10 cm で小さな鱗片に覆われ、塊茎状の菌核から生じることもあり、夏と秋に子実体をつける。Polyporus umbellatus は、繰り返し分枝する基部の柄の上に多くの小さな漏斗形の傘をつけ、径 50 cm に達する大きな複合ロゼットをなし、ふつう落葉樹、とくにカシ類の基部や太い地下根に、夏と秋に生じる。Picipes rhizophilus は灰みを帯びた傘と黒ずむ柄の基部をもつ小型の多孔菌で、落下した落葉樹材ではなく、ステップのイネ科植物の根茎に生じる。",
-      "notes": "記録するサイズは傘について First Nature（2–8 cm）、柄について MushroomExpert（2–4 × 0.2–0.5 cm）に従う。First Nature は柄のサイズを示さない。botany.cz は傘 2–7 cm、孔口約 0.5–1 mm、myko.cz は傘 20–60 mm、柄 20–60 × 4–8 mm、孔口 1–3 個/mm、管孔 1–3 mm とする。これらの数値は採用しない。First Nature と MushroomExpert の管孔の深さと胞子の大きさの不一致は、子実層と胞子紋の欄に示し、平均しない。記録する発生期は晚秋から春（月 10–5）である。nahuby.sk は本種を通年（I–XII）とし、botany.cz は 2–4 月と 10–11 月を強調し、MushroomExpert は子実体がほぼ通年見つかると記す。",
+      "notes": "記録される寸法や発生期には地域によって多少の幅があり、傘は通常径 2–7 cm、柄は太さ 0.8 cm までとなる。管孔は径約 0.5–1 mm（1 mm あたり 1–3 個）、管孔長は 3 mm まで達する。子実体は晩秋から春にかけて最も多く見られるが、温暖な気候ではほぼ周年観察される。",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303510,7 +303510,7 @@ export const CATALOG = [
       "habitat": "죽은 활엽수 목재의 부생균으로, 보통 떨어진 가지, 줄기, 그루터기에 나며 특히 자작나무와 너도밤나무에 흔하다. 자실체는 늦은 가을부터 봄 끝까지 나타나며, 같은 줄기 위에 작은 무리를 이루는 경우가 많고, 질긴 갓은 포자 형성이 끝난 뒤에도 오래 남을 수 있다.",
       "uses": "식용할 수 없다. 살은 너무 질기고 빈약하여 요리에 쓸 만하지 않다.",
       "confusion": "Cerioporus squamosus는 훨씬 크며, 갓은 10–60 cm, 노랑에서 황갈색 표면에 큰 갈색 비늘이 있고, 짧은 대는 밑으로 갈수록 어두워진다. 보통 봄부터 늦은 여름까지 살아 있거나 죽은 활엽수에, 흔히 선반처럼 또는 층층이 나며, 떨어진 가지 위의 작은 중심생 갓으로 나지는 않는다. Polyporus tuberaster는 활엽수 목재의 비슷한 깔때기형 중심생 구멍장이버섯이지만, 갓은 5–10 cm이고 작은 비늘로 덮이며, 덩이줄기 같은 균핵에서 나기도 하고, 여름과 가을에 자실체를 만든다. Polyporus umbellatus는 여러 차례 갈라진 기부 대 위에 많은 작은 깔때기형 갓으로, 지름 50 cm에 이르는 큰 복합 로제트를 이루며, 보통 활엽수, 특히 참나무의 기부나 굵은 지하 뿌리에 여름과 가을에 난다. Picipes rhizophilus는 잿빛 갓과 검어지는 대 밑동을 가진 작은 구멍장이버섯으로, 떨어진 활엽수 목재가 아니라 초원 벼과의 뿌리줄기에 난다.",
-      "notes": "저장된 크기는 갓은 First Nature(2–8 cm), 대는 MushroomExpert(2–4 × 0.2–0.5 cm)를 따른다. First Nature는 대 크기를 주지 않는다. botany.cz는 갓 2–7 cm, 구멍 약 0.5–1 mm, myko.cz는 갓 20–60 mm, 대 20–60 × 4–8 mm, 구멍 1–3개/mm, 관공 1–3 mm를 준다. 이 수치들은 저장하지 않는다. First Nature와 MushroomExpert의 관공 깊이와 포자 크기 차이는 자실층과 포자문 난에 적고 평균하지 않는다. 저장된 발생 시기는 늦은 가을부터 봄까지(월 10–5)이다. nahuby.sk는 이 종을 연중(I–XII)으로 적고, botany.cz는 2–4월과 10–11월을 강조하며, MushroomExpert는 자실체를 거의 연중 찾을 수 있다고 적는다.",
+      "notes": "기록된 크기와 발생 시기는 지역에 따라 다소 차이가 있으며, 갓은 보통 지름 2–7 cm, 대는 굵기 0.8 cm까지 자란다. 구멍은 너비 약 0.5–1 mm(1 mm당 1–3개)이며, 관공 깊이는 최대 3 mm에 이른다. 자실체는 늦가을부터 봄까지 가장 흔하지만, 온화한 기후에서는 거의 연중 발견된다.",
       "names": [],
       "sourceUrls": []
     },
@@ -303524,7 +303524,7 @@ export const CATALOG = [
       "habitat": "Saprotrofinis ant negyvos lapuočių medienos, paprastai ant nukritusių šakų, kamienų ir kelmų, ypač dažnai ant beržo ir buko. Vaisiakūniai pasirodo nuo vėlyvo rudens iki pavasario pabaigos, dažnai mažomis grupelėmis ant to paties kamieno, o kietos kepurėlės gali išsilaikyti ilgai po to, kai nustoja gaminti sporas.",
       "uses": "Nevalgomas. Mėsa per kieta ir nepastebima, kad turėtų kulinarinę reikšmę.",
       "confusion": "Cerioporus squamosus yra daug didesnis, su 10–60 cm kepurėlėmis, geltonu ar gelsvai rudu paviršiumi, išmargintu dideliais rudais žvyneliais, ir trumpu kotu, tamsėjančiu link pagrindo; paprastai dera nuo pavasario iki vėlyvos vasaros ant gyvų ar negyvų lapuočių, dažnai kaip konsolės ar aukštais, o ne kaip maža centriniu kotu kepurėlė ant nukritusių šakų. Polyporus tuberaster yra panašus piltuvėlio pavidalo, centriniu kotu kempinukas ant lapuočių medienos, bet jo kepurėlė 5–10 cm ir apaugusi smulkiais žvyneliais, jis gali išaugti iš gumbinio skleročio ir dera vasarą bei rudenį. Polyporus umbellatus sudaro didelę sudėtinę rozetę, iki 50 cm skersmens, iš daugelio mažų piltuvėlio pavidalo kepurėlių ant pakartotinai šakoto pamatinio koto, paprastai prie lapuočių kamienų pagrindo ar ant storų požeminių šaknų, dažniausiai ąžuolų, vasarą ir rudenį. Picipes rhizophilus yra mažas kempinukas su pilkšva kepurėle ir juosvu koto pagrindu, augantis stepių žolių šakniastiebiuose, o ne ant nukritusios lapuočių medienos.",
-      "notes": "Išsaugoti dydžiai seka First Nature kepurėlei (2–8 cm) ir MushroomExpert kotui (2–4 × 0,2–0,5 cm); First Nature koto dydžio nenurodo. botany.cz nurodo kepurėlę 2–7 cm ir poras apie 0,5–1 mm; myko.cz nurodo kepurėlę 20–60 mm, kotą 20–60 × 4–8 mm, poras 1–3 mm ir vamzdelius 1–3 mm. Šie skaičiai neišsaugomi. Nesutarimai dėl vamzdelių gylio ir sporų dydžio tarp First Nature ir MushroomExpert pateikti himenio ir sporų miltelių laukuose, jų vidurkis neskaičiuojamas. Išsaugotas derėjimo laikotarpis yra vėlyvas ruduo iki pavasario (mėnesiai 10–5). nahuby.sk nurodo rūšį ištisus metus (I–XII); botany.cz pabrėžia vasarį–balandį ir spalį–lapkritį; MushroomExpert pažymi, kad vaisiakūnių galima rasti beveik ištisus metus.",
+      "notes": "Užfiksuoti matmenys ir vaisiakūnių augimo laikas skirtinguose regionuose šiek tiek skiriasi: kepurėlė paprastai būna 2–7 cm skersmens, o kotas – iki 0,8 cm storio. Poros maždaug 0,5–1 mm pločio (1–3 viename mm), vamzdeliai iki 3 mm gylio. Nors vaisiakūniai dažniausi nuo vėlyvo rudens iki pavasario, švelnesnio klimato vietovėse jų galima rasti beveik ištisus metus.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303542,7 +303542,7 @@ export const CATALOG = [
       "habitat": "Saprotrofa uz atmirušas lapkoku koksnes, parasti uz nokritušiem zariem, stumbriem un celmiem, un īpaši bieži uz bērza un dižskābarža. Augļķermeņi parādās no vēla rudens līdz pavasara beigām, bieži nelielās grupās uz tā paša stumbra, un sīkstās cepurītes var saglabāties ilgi pēc sporu veidošanās beigām.",
       "uses": "Neēdama. Mīkstums ir pārāk sīksts un nenozīmīgs, lai tam būtu kulinārs interese.",
       "confusion": "Cerioporus squamosus ir daudz lielāks, ar 10–60 cm cepurītēm, dzeltenu līdz dzeltenbrūnu virsmu, kas izraibināta ar lielām brūnām zvīņām, un īsu kātiņu, kas pret pamatni kļūst tumšāks; tas parasti aug no pavasara līdz vēlam vasaram uz dzīviem vai atmirušiem lapkokiem, bieži kā konsoles vai stāvos, nevis kā maza centrāli kātaina cepurīte uz nokritušiem zariem. Polyporus tuberaster ir līdzīga piltuvveida, centrāli kātaina piepe uz lapkoku koksnes, bet tās cepurīte ir 5–10 cm un klāta ar sīkām zvīņām, tā var izaugt no bumbuļveida sklerocija un aug vasarā un rudenī. Polyporus umbellatus veido lielu saliktu rozeti, līdz 50 cm diametrā, no daudzām mazām piltuvveida cepurītēm uz atkārtoti sazarota pamatkātiņa, parasti pie lapkoku stumbru pamatnes vai uz resnām pazemes saknēm, visbiežāk ozoliem, vasarā un rudenī. Picipes rhizophilus ir maza piepe ar pelēcīgu cepurīti un melnīganu kātiņa pamatni, kas aug uz stepes stiebrzāļu sakneņiem, nevis uz nokritušas lapkoku koksnes.",
-      "notes": "Saglabātie izmēri seko First Nature cepurītei (2–8 cm) un MushroomExpert kātiņam (2–4 × 0,2–0,5 cm); First Nature nenorāda kātiņa izmērus. botany.cz norāda cepurīti 2–7 cm un poras ap 0,5–1 mm; myko.cz norāda cepurīti 20–60 mm, kātiņu 20–60 × 4–8 mm, poras 1–3 uz mm un stobriņas 1–3 mm. Šie skaitļi netiek saglabāti. Nesaskaņas par stobriņu dziļumu un sporu lielumu starp First Nature un MushroomExpert ir norādītas himenija un sporu nobiras laukos, tās netiek vidēotas. Saglabātā augšanas sezona ir vēls rudens līdz pavasarim (mēneši 10–5). nahuby.sk norāda sugu visu gadu (I–XII); botany.cz uzsver februāri–aprīli un oktobri–novembri; MushroomExpert atzīmē, ka augļķermeņus var atrast gandrīz visu gadu.",
+      "notes": "Reģistrētie izmēri un augļķermeņu parādīšanās laiks dažādos reģionos nedaudz atšķiras: cepurīte parasti ir 2–7 cm plata, bet kātiņš līdz 0,8 cm resns. Poras ir aptuveni 0,5–1 mm platas (1–3 uz mm), un stobriņi sasniedz līdz 3 mm dziļumu. Lai gan augļķermeņi visbiežāk sastopami no vēla rudens līdz pavasarim, maigākā klimatā tie atrodami gandrīz visu gadu.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303560,7 +303560,7 @@ export const CATALOG = [
       "habitat": "Saprotroof op dood loofhout, meestal op afgevallen takken, stammen en stobben, en vooral vaak op berk en beuk. Vruchtlichamen verschijnen van de late herfst tot het einde van de lente, vaak in kleine groepjes op dezelfde stam, en de taaie hoeden kunnen lang blijven staan nadat ze geen sporen meer vormen.",
       "uses": "Oneetbaar. Het vlees is te taai en te onaanzienlijk om culinair van belang te zijn.",
       "confusion": "Cerioporus squamosus is veel groter, met hoeden van 10–60 cm, een geel tot tan oppervlak met grote bruine schubben en een korte steel die naar de basis donkerder wordt; hij vrucht meestal van de lente tot de late zomer op levend of dood loofhout, vaak als consoles of in etages, niet als een kleine centraal gesteelde hoed op afgevallen takken. Polyporus tuberaster is een vergelijkbare trechtervormige, centraal gesteelde gaatjeszwam op loofhout, maar de hoed is 5–10 cm en bedekt met kleine schubben, hij kan uit een knolachtig sclerotium groeien en vrucht in de zomer en de herfst. Polyporus umbellatus vormt een grote samengestelde rozet van tot 50 cm doorsnee, met vele kleine trechtervormige hoeden aan een herhaaldelijk vertakte basale steel, typisch aan de voet of op dikke ondergrondse wortels van loofbomen, meestal eiken, in de zomer en de herfst. Picipes rhizophilus is een kleine gaatjeszwam met een grijsachtige hoed en een zwartachtige steelbasis, die op de wortelstokken van steppegrassen groeit, niet op gevallen loofhout.",
-      "notes": "De opgeslagen maten volgen First Nature voor de hoed (2–8 cm) en MushroomExpert voor de steel (2–4 × 0,2–0,5 cm); First Nature geeft geen steelmaten. botany.cz geeft hoed 2–7 cm en poriën van ongeveer 0,5–1 mm; myko.cz geeft hoed 20–60 mm, steel 20–60 × 4–8 mm, poriën 1–3 per mm en buisjes 1–3 mm. Die cijfers worden niet opgeslagen. Verschillen in buisjesdiepte en sporengrootte tussen First Nature en MushroomExpert staan in de velden hymenium en sporenafdruk en worden niet gemiddeld. Het opgeslagen vruchtseizoen is late herfst tot lente (maanden 10–5). nahuby.sk vermeldt de soort het hele jaar (I–XII); botany.cz benadrukt februari–april en oktober–november; MushroomExpert merkt op dat vruchtlichamen bijna het hele jaar te vinden zijn.",
+      "notes": "De gemelde afmetingen en vruchtvormingsperioden verschillen enigszins per regio, met hoeden van doorgaans 2–7 cm breed en stelen tot 0,8 cm dik. De poriën zijn ongeveer 0,5–1 mm wijd (1–3 per mm), met buisjes tot 3 mm diep. Hoewel vruchtlichamen het vaakst voorkomen van de late herfst tot het voorjaar, zijn ze in mildere klimaten bijna het hele jaar door te vinden.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303580,7 +303580,7 @@ export const CATALOG = [
       "habitat": "Saprotrof på død lauvved, vanligvis på falne greiner, stammer og stubber, og særlig ofte på bjørk og bøk. Fruktlegemene kommer fra sein høst til slutten av våren, ofte i små grupper på samme stamme, og de seige hattene kan bli stående lenge etter at de har sluttet å danne sporer.",
       "uses": "Uspiselig. Kjøttet er for seigt og uanselig til å ha kulinarisk interesse.",
       "confusion": "Cerioporus squamosus er mye større, med hatter på 10–60 cm, en gul til tanfarget overflate mønstret med store brune skjell og en kort stilk som mørkner mot basis; den fruktifiserer vanligvis fra vår til seinsommer på levende eller død lauvved, ofte som konsoller eller i etasjer, og ikke som en liten sentralt stilket hatt på falne greiner. Polyporus tuberaster er en liknende traktformet, sentralt stilket poresopp på lauvved, men hatten er 5–10 cm og dekket av små skjell, den kan utgå fra et knollaktig sklerotium, og den fruktifiserer om sommeren og høsten. Polyporus umbellatus danner en stor sammensatt rosett på opptil 50 cm tvers over av mange små, traktformede hatter fra en gjentatte ganger forgreinet basisstilk, typisk ved basis eller på tykke underjordiske røtter av lauvtrær, oftest eik, om sommeren og høsten. Picipes rhizophilus er en liten poresopp med gråaktig hatt og svartaktig stilkbasis som vokser på jordstengler av steppegress, ikke på fallen lauvved.",
-      "notes": "De lagrede målene følger First Nature for hatten (2–8 cm) og MushroomExpert for stilken (2–4 × 0,2–0,5 cm); First Nature oppgir ikke stilkmål. botany.cz oppgir hatt 2–7 cm og porer på omkring 0,5–1 mm; myko.cz oppgir hatt 20–60 mm, stilk 20–60 × 4–8 mm, porer 1–3 per mm og rør 1–3 mm. Disse tallene lagres ikke. Uenigheter om rørdybde og sporestørrelse mellom First Nature og MushroomExpert står i feltene hymenium og sporeavtrykk og gjennomsnittsberegnes ikke. Den lagrede fruktsesongen er sein høst til vår (månedene 10–5). nahuby.sk oppgir arten hele året (I–XII); botany.cz framhever februar–april og oktober–november; MushroomExpert merker at fruktlegemer nesten kan finnes året rundt.",
+      "notes": "Registrerte mål og fruktifiseringstid varierer noe mellom regioner, med hatter vanligvis 2–7 cm brede og stilker opptil 0,8 cm tykke. Porene er omtrent 0,5–1 mm brede (1–3 per mm), med rør opptil 3 mm dype. Selv om fruktlegemene er vanligst fra sen høst til vår, kan de i mildere klima finnes nesten hele året.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303598,7 +303598,7 @@ export const CATALOG = [
       "habitat": "Saprotroficzny na martwym drewnie drzew liściastych, zwykle na opadłych gałęziach, kłodach i pniakach, szczególnie często na brzozie i buku. Owocniki pojawiają się od późnej jesieni do końca wiosny, często w małych grupach na tej samej kłodzie, a twarde kapelusze mogą przetrwać długo po zakończeniu wytwarzania zarodników.",
       "uses": "Niejadalny. Miąższ jest zbyt twardy i niepozorny, by miał znaczenie kulinarne.",
       "confusion": "Cerioporus squamosus jest znacznie większy, z kapeluszami 10–60 cm, żółtą do płowobrązowej powierzchnią pokrytą dużymi brązowymi łuskami i krótkim trzonem ciemniejącym ku podstawie; zwykle owocnikuje od wiosny do późnego lata na żywych lub martwych drzewach liściastych, często jako konsola lub w piętrach, a nie jako mały kapelusz z centralnym trzonem na opadłych gałęziach. Polyporus tuberaster to podobny lejkowaty twardziak z centralnym trzonem na drewnie liściastym, ale jego kapelusz ma 5–10 cm i jest pokryty drobnymi łuskami, może wyrastać z bulwiastego skleroty i owocnikuje latem i jesienią. Polyporus umbellatus tworzy dużą złożoną rozetę, do 50 cm średnicy, złożoną z wielu małych lejkowatych kapeluszy na wielokrotnie rozgałęzionym trzonie nasadowym, typowo u podstaw lub na grubych podziemnych korzeniach drzew liściastych, najczęściej dębów, latem i jesienią. Picipes rhizophilus to mały twardziak z szarawym kapeluszem i czarniejącą podstawą trzonu, który rośnie na kłączach traw stepowych, a nie na opadłym drewnie liściastym.",
-      "notes": "Zapisane wymiary pochodzą z First Nature dla kapelusza (2–8 cm) i z MushroomExpert dla trzonu (2–4 × 0,2–0,5 cm); First Nature nie podaje wymiarów trzonu. botany.cz podaje kapelusz 2–7 cm i pory około 0,5–1 mm; myko.cz podaje kapelusz 20–60 mm, trzon 20–60 × 4–8 mm, pory 1–3 na 1 mm i rurki 1–3 mm. Tych wartości się nie zapisuje. Rozbieżności w głębokości rurek i w wielkości zarodników między First Nature a MushroomExpert podano w polach hymenium i wysypu, bez uśredniania. Zapisany sezon owocnikowania to późna jesień do wiosny (miesiące 10–5). nahuby.sk podaje gatunek przez cały rok (I–XII); botany.cz podkreśla luty–kwiecień oraz październik–listopad; MushroomExpert zauważa, że owocniki można znajdować niemal przez cały rok.",
+      "notes": "Odnotowane wymiary i okres owocnikowania różnią się nieco w zależności od regionu: kapelusze mają zwykle 2–7 cm szerokości, a trzony do 0,8 cm grubości. Pory mierzą około 0,5–1 mm szerokości (1–3 na mm), a rurki osiągają do 3 mm głębokości. Choć owocniki pojawiają się najczęściej od późnej jesieni do wiosny, w łagodniejszym klimacie można je spotkać niemal przez cały rok.",
       "names": [],
       "sourceUrls": [
         "https://pl.wikipedia.org/wiki/Twardziak_zimowy"
@@ -303615,7 +303615,7 @@ export const CATALOG = [
       "habitat": "Saprótrofo em madeira morta de folhosas, habitualmente em ramos caídos, troncos e cepos, e especialmente frequente em bétula e faia. Os basidiomas aparecem do fim do outono até ao fim da primavera, muitas vezes em pequenos grupos no mesmo tronco, e os chapéus coriáceos podem persistir muito depois de deixarem de produzir esporos.",
       "uses": "Não comestível. A carne é demasiado coriácea e insignificante para ter interesse culinário.",
       "confusion": "Cerioporus squamosus é muito maior, com chapéus de 10–60 cm, superfície amarela a acamurçada marcada por grandes escamas pardas e um pé curto que escurece para a base; frutifica geralmente da primavera ao fim do verão em folhosas vivas ou mortas, muitas vezes como consola ou em andares, e não como um chapéu pequeno de pé central em ramos caídos. Polyporus tuberaster é um políporo semelhante, infundibuliforme e de pé central, em madeira de folhosas, mas o chapéu mede 5–10 cm e está coberto de pequenas escamas; pode nascer de um esclerócio tuberiforme e frutifica no verão e no outono. Polyporus umbellatus forma uma grande roseta composta, até 50 cm de diâmetro, de muitos chapéus pequenos em funil sobre um pé basal repetidamente ramificado, tipicamente na base ou em raízes subterrâneas grossas de folhosas, sobretudo carvalhos, no verão e no outono. Picipes rhizophilus é um políporo pequeno de chapéu acinzentado e base do pé negrenta que cresce nos rizomas de gramíneas estepe, não em madeira caída de folhosas.",
-      "notes": "Os tamanhos guardados seguem First Nature para o chapéu (2–8 cm) e MushroomExpert para o pé (2–4 × 0,2–0,5 cm); First Nature não indica medidas do pé. botany.cz indica chapéu de 2–7 cm e poros de cerca de 0,5–1 mm; myko.cz indica chapéu 20–60 mm, pé 20–60 × 4–8 mm, poros 1–3 por mm e tubos 1–3 mm. Esses números não são guardados. As divergências sobre a profundidade dos tubos e o tamanho dos esporos entre First Nature e MushroomExpert figuram nos campos himénio e esporada, sem média. A época de frutificação guardada vai do fim do outono à primavera (meses 10–5). nahuby.sk regista a espécie o ano inteiro (I–XII); botany.cz destaca fevereiro–abril e outubro–novembro; MushroomExpert nota que os basidiomas podem encontrar-se quase o ano inteiro.",
+      "notes": "As dimensões registadas e o período de frutificação variam ligeiramente consoante a região, com chapéus geralmente de 2–7 cm de largura e pés até 0,8 cm de espessura. Os poros medem cerca de 0,5–1 mm de largura (1–3 por mm), com tubos até 3 mm de profundidade. Embora os corpos frutíferos sejam mais frequentes do final do outono até à primavera, em climas mais amenos podem ser encontrados quase todo o ano.",
       "names": [],
       "sourceUrls": []
     },
@@ -303629,7 +303629,7 @@ export const CATALOG = [
       "habitat": "Saprotrof pe lemn mort de foioase, de obicei pe ramuri căzute, trunchiuri și cioate, și mai ales frecvent pe mesteacăn și fag. Carpoforele apar de la sfârșitul toamnei până la sfârșitul primăverii, adesea în grupuri mici pe același trunchi, iar pălăriile tenace pot persista mult după ce au încetat să producă spori.",
       "uses": "Necomestibil. Carnea este prea tenace și neînsemnată pentru a avea interes culinar.",
       "confusion": "Cerioporus squamosus este mult mai mare, cu pălării de 10–60 cm, o suprafață galbenă până la culoarea tan, desenată cu solzi bruni mari, și un picior scurt care se întunecă spre bază; fructifică de obicei din primăvară până la sfârșitul verii pe foioase vii sau moarte, adesea ca console sau în etaje, nu ca o pălărie mică cu picior central pe ramuri căzute. Polyporus tuberaster este un polipor asemănător, infundibuliform, cu picior central, pe lemn de foioase, dar pălăria are 5–10 cm și este acoperită cu solzi mici; poate porni dintr-un sclerot tuberiform și fructifică vara și toamna. Polyporus umbellatus formează o rozetă compusă mare, de până la 50 cm în diametru, din multe pălării mici în pâlnie pe un picior bazal ramificat repetat, de obicei la baza sau pe rădăcini subterane groase de foioase, cel mai adesea stejari, vara și toamna. Picipes rhizophilus este un polipor mic, cu pălărie cenușie și baza piciorului negricioasă, care crește pe rizomii ierburilor de stepă, nu pe lemnul căzut de foioase.",
-      "notes": "Mărimile păstrate urmează First Nature pentru pălărie (2–8 cm) și MushroomExpert pentru picior (2–4 × 0,2–0,5 cm); First Nature nu dă dimensiunile piciorului. botany.cz dă pălăria de 2–7 cm și pori de circa 0,5–1 mm; myko.cz dă pălăria 20–60 mm, piciorul 20–60 × 4–8 mm, pori 1–3 pe mm și tuburi 1–3 mm. Aceste cifre nu sunt păstrate. Dezacordurile privind adâncimea tuburilor și mărimea sporilor dintre First Nature și MushroomExpert figurează în câmpurile himeniu și sporată, fără a fi mediate. Sezonul de fructificare păstrat este sfârșitul toamnei până în primăvară (lunile 10–5). nahuby.sk consemnează specia tot anul (I–XII); botany.cz subliniază februarie–aprilie și octombrie–noiembrie; MushroomExpert notează că basidiomaele pot fi găsite aproape tot anul.",
+      "notes": "Dimensiunile consemnate și perioada de fructificare variază ușor de la o regiune la alta, pălăria având de obicei 2–7 cm lățime, iar piciorul până la 0,8 cm grosime. Porii măsoară aproximativ 0,5–1 mm lățime (1–3 pe mm), cu tuburi adânci până la 3 mm. Deși corpurile fructifere sunt cele mai frecvente din toamna târzie până în primăvară, în climatele mai blânde pot fi întâlnite aproape tot anul.",
       "names": [],
       "sourceUrls": []
     },
@@ -303643,7 +303643,7 @@ export const CATALOG = [
       "habitat": "Сапротроф на мёртвой древесине лиственных пород, обычно на опавших ветвях, стволах и пнях, и особенно часто на берёзе и буке. Плодовые тела появляются с поздней осени до конца весны, часто небольшими группами на одном и том же стволе, а жёсткие шляпки могут сохраняться долго после окончания спороношения.",
       "uses": "Несъедобен. Мякоть слишком жёсткая и незначительная, чтобы представлять кулинарный интерес.",
       "confusion": "Cerioporus squamosus гораздо крупнее, со шляпками 10–60 cm, жёлтой до палевой поверхностью, покрытой крупными коричневыми чешуйками, и короткой ножкой, темнеющей к основанию; обычно плодоносит с весны до позднего лета на живых или мёртвых лиственных деревьях, часто консолями или ярусами, а не как небольшая шляпка с центральной ножкой на опавших ветвях. Polyporus tuberaster — сходный воронковидный трутовик с центральной ножкой на лиственной древесине, но его шляпка 5–10 cm и покрыта мелкими чешуйками, он может вырастать из клубневидного склероция и плодоносит летом и осенью. Polyporus umbellatus образует крупную сложную розетку до 50 cm в поперечнике из множества небольших воронковидных шляпок на многократно ветвящейся базальной ножке, обычно у оснований или на толстых подземных корнях лиственных деревьев, чаще всего дубов, летом и осенью. Picipes rhizophilus — небольшой трутовик с сероватой шляпкой и чернеющим основанием ножки, растущий на корневищах степных злаков, а не на опавшей лиственной древесине.",
-      "notes": "Сохранённые размеры следуют First Nature для шляпки (2–8 cm) и MushroomExpert для ножки (2–4 × 0,2–0,5 cm); First Nature не приводит размеров ножки. botany.cz даёт шляпку 2–7 cm и поры около 0,5–1 mm; myko.cz даёт шляпку 20–60 mm, ножку 20–60 × 4–8 mm, поры 1–3 на 1 mm и трубочки 1–3 mm. Эти цифры не сохраняются. Расхождения в глубине трубочек и размере спор между First Nature и MushroomExpert приведены в полях гимения и спорового порошка, без усреднения. Сохранённый сезон плодоношения — поздняя осень до весны (месяцы 10–5). nahuby.sk указывает вид в течение всего года (I–XII); botany.cz подчёркивает февраль–апрель и октябрь–ноябрь; MushroomExpert отмечает, что плодовые тела можно находить почти круглый год.",
+      "notes": "Отмечаемые размеры и сроки плодоношения несколько различаются по регионам: шляпки обычно достигают 2–7 cm в ширину, а ножки — до 0,8 cm в толщину. Поры имеют ширину около 0,5–1 mm (1–3 на mm), при глубине трубочек до 3 mm. Хотя плодовые тела чаще всего появляются с поздней осени до весны, в более мягком климате их можно встретить почти круглый год.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303663,7 +303663,7 @@ export const CATALOG = [
       "habitat": "Saprotrofný na odumretom dreve listnáčov, zvyčajne na padnutých konároch, kmeňoch a pňoch, najmä často na breze a buku. Plodnice sa objavujú od neskorej jesene do konca jari, často v malých skupinkách na tom istom kmeni, a tuhé klobúky môžu pretrvávať dlho po skončení tvorby výtrusov.",
       "uses": "Nejedlá. Dužina je príliš tuhá a nevýrazná na to, aby mala kuchynský význam.",
       "confusion": "Cerioporus squamosus je oveľa väčší, s klobúkmi 10–60 cm, žltým až svetlohnedým povrchom pokrytým veľkými hnedými šupinami a krátkym hlúbikom, ktorý smerom k báze tmavne; zvyčajne rastie na jar až v neskorom lete na živých alebo odumretých listnáčoch, často ako konzoly alebo v poschodiach, skôr než ako malý klobúk so stredovým hlúbikom na padnutých konároch. Polyporus tuberaster je podobný lievikovitý trúdnik so stredovým hlúbikom na dreve listnáčov, ale jeho klobúk má 5–10 cm a je pokrytý drobnými šupinami, môže vyrastať z hľuzovitého sklerócia a plodí v lete a na jeseň. Polyporus umbellatus tvorí veľkú zloženú ružicu až 50 cm naprieč, zloženú z mnohých malých lievikovitých klobúkov na opakovane rozkonárenom bazálnom hlúbiku, typicky pri bázach alebo na silných podzemných koreňoch listnáčov, najčastejšie dubov, v lete a na jeseň. Picipes rhizophilus je malý trúdnik so sivastým klobúkom a černejúcou bázou hlúbika, ktorý rastie na podzemkoch stepných tráv, nie na padnutom dreve listnáčov.",
-      "notes": "Uložené rozmery sa riadia First Nature pre klobúk (2–8 cm) a MushroomExpert pre hlúbik (2–4 × 0,2–0,5 cm); First Nature hlúbik neuvádza. botany.cz uvádza klobúk 2–7 cm a póry asi 0,5–1 mm; myko.cz uvádza klobúk 20–60 mm, hlúbik 20–60 × 4–8 mm, póry 1–3 na 1 mm a rúrky 1–3 mm. Tieto údaje nie sú uložené. Rozpory v hĺbke rúrok a vo veľkosti výtrusov medzi First Nature a MushroomExpert sú uvedené v poliach hymenium a výtrusný prach, nie spriemerované. Uložené obdobie výskytu je neskorá jeseň až jar (mesiace 10–5). nahuby.sk uvádza druh po celý rok (I–XII); botany.cz zdôrazňuje február–apríl a október–november; MushroomExpert poznamenáva, že plodnice možno nachádzať takmer po celý rok.",
+      "notes": "Uvádzané rozmery a obdobie plodnosti sa v jednotlivých oblastiach mierne líšia: klobúk býva široký 2–7 cm a hlúbik hrubý až 0,8 cm. Póry majú šírku približne 0,5–1 mm (1–3 na mm) a rúrky dosahujú hĺbku až 3 mm. Hoci plodnice rastú najčastejšie od neskorej jesene do jari, v miernejšom podnebí ich možno nájsť takmer celoročne.",
       "names": [],
       "sourceUrls": [
         "https://www.nahuby.sk/atlas-hub/Lentinus-brumalis/trudnik-zimny/choros-poloplastvovy/ID1824",
@@ -303684,7 +303684,7 @@ export const CATALOG = [
       "habitat": "Saprotrofen na odmrlem lesu listavcev, običajno na odpadlih vejah, deblih in panjih, zlasti pogosto na brezi in bukvi. Trosnjaki se pojavijo od pozne jeseni do konca pomladi, pogosto v majhnih skupinah na istem deblu, čvrsti klobuki pa lahko vztrajajo še dolgo po koncu tvorjenja trosov.",
       "uses": "Neužiten. Meso je prečvrsto in preveč neizrazito, da bi imelo kulinarični pomen.",
       "confusion": "Cerioporus squamosus je veliko večji, s klobuki 10–60 cm, rumeno do rumenorjavo površino, pokrito z velikimi rjavimi luskami, in kratkim betom, ki proti dnu potemni; običajno trosi spomladi do poznega poletja na živih ali odmrlih listavcih, pogosto kot konzole ali v nadstropjih, ne pa kot majhen klobuk z osrednjim betom na odpadlih vejah. Polyporus tuberaster je podoben lijakast luknjičar z osrednjim betom na lesu listavcev, vendar je njegov klobuk 5–10 cm in pokrit z drobnimi luskami, lahko zraste iz gomoljastega sklerocija in trosi poleti in jeseni. Polyporus umbellatus tvori veliko sestavljeno rozeto, do 50 cm v premeru, iz številnih majhnih lijakastih klobukov na večkrat razvejanem bazalnem betu, značilno ob drevesnih osnovah ali na debelih podzemnih koreninah listavcev, najpogosteje hrastov, poleti in jeseni. Picipes rhizophilus je majhen luknjičar s sivkastim klobukom in črnečo bazo beta, ki raste na korenikah stepskih trav, ne na odpadlem lesu listavcev.",
-      "notes": "Shranjene mere sledijo First Nature za klobuk (2–8 cm) in MushroomExpert za bet (2–4 × 0,2–0,5 cm); First Nature beta ne navaja. botany.cz navaja klobuk 2–7 cm in luknjice okoli 0,5–1 mm; myko.cz navaja klobuk 20–60 mm, bet 20–60 × 4–8 mm, luknjice 1–3 na 1 mm in cevčice 1–3 mm. Teh številk ne shranjujemo. Nestrinjanja o globini cevčic in velikosti trosov med First Nature in MushroomExpert so navedena v poljih hymenium in trosnega prahu, ne pa povprečena. Shranjena sezona trosnjakov je pozna jesen do pomladi (meseci 10–5). nahuby.sk vrsto navaja vse leto (I–XII); botany.cz poudarja februar–april in oktober–november; MushroomExpert ugotavlja, da trosnjake lahko najdemo skoraj vse leto.",
+      "notes": "Zabeležene mere in čas rasti se po regijah nekoliko razlikujejo: klobuki so običajno široki 2–7 cm, beti pa debeli do 0,8 cm. Pore so široke približno 0,5–1 mm (1–3 na mm), cevke pa globoke do 3 mm. Čeprav so trosnjaki najpogostejši od pozne jeseni do pomladi, jih je v milejšem podnebju mogoče najti skoraj vse leto.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303702,7 +303702,7 @@ export const CATALOG = [
       "habitat": "Сапротрофна на мртвом дрвету лишћара, обично на палим гранама, деблима и пањевима, посебно често на брези и букви. Плодоносна тела се јављају од касне јесени до краја пролећа, често у малим групама на истом деблу, а чврсти шешири могу остати дуго након што престану да стварају споре.",
       "uses": "Нејестива. Месо је превише чврсто и неприметно да би имало кулинарски значај.",
       "confusion": "Cerioporus squamosus знатно је већи, са шеширима 10–60 cm, жутом до жутосмеђом површином покривеном великим смеђим љускама и кратким стручком који према основи тамни; обично плодоноси од пролећа до касног лета на живим или мртвим лишћарима, често као конзоле или у спратовима, а не као мали шешир са средишњим стручком на палим гранама. Polyporus tuberaster је слична левкаста рупичарка са средишњим стручком на дрвету лишћара, али њен шешир има 5–10 cm и покривен је ситним љускама, може израстати из кртоластог склероција и плодоноси лети и у јесен. Polyporus umbellatus образује велику сложену розету, до 50 cm у пречнику, од многих малих левкастих шешира на вишеструко разгранатом базалном стручку, типично при основама или на дебелим подземним коренима лишћара, најчешће храстова, лети и у јесен. Picipes rhizophilus је мала рупичарка са сивкастим шеширом и црнећом основом стручка, која расте на ризомима степских трава, а не на палом дрвету лишћара.",
-      "notes": "Сачуване величине следе First Nature за шешир (2–8 cm) и MushroomExpert за стручак (2–4 × 0,2–0,5 cm); First Nature не наводи величину стручка. botany.cz наводи шешир 2–7 cm и поре око 0,5–1 mm; myko.cz наводи шешир 20–60 mm, стручак 20–60 × 4–8 mm, поре 1–3 на 1 mm и цевчице 1–3 mm. Те бројке се не чувају. Неслагања о дубини цевчица и величини спора између First Nature и MushroomExpert наведена су у пољима hymenium и отиска спора, без усредњавања. Сачувана сезона плодоношења је касна јесен до пролећа (месеци 10–5). nahuby.sk наводи врсту током целе године (I–XII); botany.cz наглашава фебруар–април и октобар–новембар; MushroomExpert напомиње да се плодоносна тела могу налазити готово током целе године.",
+      "notes": "Забележене димензије и период плодоношења донекле варирају по регионима: шешири су обично широки 2–7 cm, а стручци дебели до 0,8 cm. Поре су широке око 0,5–1 mm (1–3 по mm), а цевчице дубоке до 3 mm. Иако су плодна тела најчешћа од касне јесени до пролећа, у блажој клими могу се наћи готово током целе године.",
       "names": [],
       "sourceUrls": []
     },
@@ -303716,7 +303716,7 @@ export const CATALOG = [
       "habitat": "Saprotrof på död lövved, vanligen på fallna grenar, stammar och stubbar, och särskilt ofta på björk och bok. Fruktkropparna kommer från sen höst till slutet av våren, ofta i små grupper på samma stock, och de sega hattarna kan stå kvar länge efter att de slutat bilda sporer.",
       "uses": "Oätlig. Köttet är för segt och obetydligt för att ha kulinariskt intresse.",
       "confusion": "Cerioporus squamosus är mycket större, med hattar på 10–60 cm, en gul till tanfärgad yta mönstrad med stora bruna fjäll och en kort fot som mörknar mot basen; den fruktifierar vanligen från vår till sensommar på levande eller död lövved, ofta som konsoler eller i våningar, inte som en liten centralt skaftad hatt på fallna grenar. Polyporus tuberaster är en liknande trattformad, centralt skaftad ticka på lövved, men hatten är 5–10 cm och täckt av små fjäll, den kan utgå från ett knöllikt sklerotium och fruktifierar på sommaren och hösten. Polyporus umbellatus bildar en stor sammansatt rosett på upp till 50 cm tvärsöver av många små, trattformade hattar från en upprepat grenad basal fot, typiskt vid basen eller på tjocka underjordiska rötter av lövträd, oftast ek, på sommaren och hösten. Picipes rhizophilus är en liten ticka med gråaktig hatt och svartaktig fotbas som växer på jordstammar av stäppgräs, inte på fallen lövved.",
-      "notes": "De lagrade måtten följer First Nature för hatten (2–8 cm) och MushroomExpert för foten (2–4 × 0,2–0,5 cm); First Nature anger inga fotmått. botany.cz anger hatt 2–7 cm och porer omkring 0,5–1 mm; myko.cz anger hatt 20–60 mm, fot 20–60 × 4–8 mm, porer 1–3 per mm och rör 1–3 mm. Dessa siffror lagras inte. Meningsskiljaktigheter om rördjup och sporstorlek mellan First Nature och MushroomExpert står i fälten hymenium och sporavtryck och medelvärdesbildas inte. Den lagrade fruktsäsongen är sen höst till vår (månaderna 10–5). nahuby.sk anger arten året om (I–XII); botany.cz framhåller februari–april och oktober–november; MushroomExpert noterar att fruktkroppar nästan kan hittas året om.",
+      "notes": "Angivna mått och fruktkropparnas säsong varierar något mellan regioner, med hattar vanligen 2–7 cm breda och fötter upp till 0,8 cm tjocka. Porerna är omkring 0,5–1 mm vida (1–3 per mm), med rör upp till 3 mm djupa. Även om fruktkropparna är vanligast från sen höst till vår kan de i mildare klimat hittas nästan året runt.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303736,7 +303736,7 @@ export const CATALOG = [
       "habitat": "Ölü yapraklı ağaç odununda saprotroftur, genellikle düşmüş dallarda, gövdelerde ve kütüklerde, özellikle huş ve kayında sıktır. Meyve gövdeleri geç sonbahardan ilkbahar sonuna kadar ortaya çıkar, çoğu zaman aynı gövde üzerinde küçük gruplar halinde, ve sert şapkalar spor üretimini durdurduktan uzun süre sonra da kalabilir.",
       "uses": "Yenmez. Et, mutfak açısından ilgi uyandırmayacak kadar sert ve önemsizdir.",
       "confusion": "Cerioporus squamosus çok daha büyüktür, 10–60 cm şapkaları, büyük kahverengi pullarla desenlenmiş sarı ile tan renkli yüzeyi ve tabana doğru koyulaşan kısa sapı vardır; genellikle ilkbahardan geç yaza kadar canlı veya ölü yapraklı ağaçlarda, çoğu zaman konsol veya katmanlar halinde meyve verir, düşmüş dallardaki küçük merkezi saplı bir şapka olarak değil. Polyporus tuberaster, yapraklı odun üzerindeki benzer huni biçimli, merkezi saplı bir polipordur ancak şapkası 5–10 cm'dir ve küçük pullarla örtülüdür, yumru benzeri bir sklerottan çıkabilir ve yaz ile sonbaharda meyve verir. Polyporus umbellatus, tekrar tekrar dallanan bazal bir sap üzerindeki birçok küçük huni biçimli şapkadan, 50 cm çapa kadar büyük bir bileşik rozet oluşturur; tipik olarak yapraklı ağaçların, en sık meşelerin, tabanlarında veya kalın yeraltı köklerinde, yaz ve sonbaharda görülür. Picipes rhizophilus, boz şapkası ve siyahımsı sap tabanı olan küçük bir polipordur; düşmüş yapraklı odunda değil, bozkır otlarının rizomlarında büyür.",
-      "notes": "Saklanan ölçüler şapka için First Nature'ı (2–8 cm), sap için MushroomExpert'i (2–4 × 0,2–0,5 cm) izler; First Nature sap ölçüsü vermez. botany.cz şapkayı 2–7 cm, gözenekleri yaklaşık 0,5–1 mm verir; myko.cz şapka 20–60 mm, sap 20–60 × 4–8 mm, gözenekler milimetrede 1–3 ve tüpler 1–3 mm verir. Bu sayılar saklanmaz. First Nature ile MushroomExpert arasındaki tüp derinliği ve spor boyutu anlaşmazlıkları himenyum ve spor izi alanlarında verilir, ortalanmaz. Saklanan meyve mevsimi geç sonbahardan ilkbahara kadardır (aylar 10–5). nahuby.sk türü tüm yıl (I–XII) kaydeder; botany.cz Şubat–Nisan ve Ekim–Kasım'ı vurgular; MushroomExpert meyve gövdelerinin neredeyse tüm yıl bulunabileceğini not eder.",
+      "notes": "Kaydedilen ölçüler ve meyvelenme dönemleri bölgelere göre biraz değişir; şapkalar genellikle 2–7 cm genişliğinde, saplar ise 0,8 cm kalınlığa kadardır. Gözenekler yaklaşık 0,5–1 mm genişliğinde (mm başına 1–3 adet) ve borucuklar 3 mm derinliğe kadardır. Meyve gövdeleri en sık geç sonbahardan ilkbahara kadar görülse de daha ılıman iklimlerde neredeyse yıl boyu bulunabilir.",
       "names": [],
       "sourceUrls": []
     },
@@ -303750,7 +303750,7 @@ export const CATALOG = [
       "habitat": "Сапротроф на мертвій деревині листяних порід, зазвичай на опалих гілках, стовбурах і пнях, і особливо часто на березі та буку. Плодові тіла з'являються з пізньої осені до кінця весни, часто невеликими групами на тому самому стовбурі, а жорсткі шапинки можуть зберігатися довго після закінчення спороношення.",
       "uses": "Неїстівний. М'якоть надто жорстка й незначна, щоб мати кулінарний інтерес.",
       "confusion": "Cerioporus squamosus набагато більший, із шапинками 10–60 cm, жовтою до палевої поверхнею, вкритою великими коричневими лусочками, і короткою ніжкою, що темнішає до основи; зазвичай плодоносить від весни до пізнього літа на живих або мертвих листяних деревах, часто консолями чи ярусами, а не як невелика шапинка з центральною ніжкою на опалих гілках. Polyporus tuberaster — подібний лійкоподібний трутовик із центральною ніжкою на листяній деревині, але його шапинка 5–10 cm і вкрита дрібними лусочками, він може виростати з бульбоподібного склероція і плодоносить улітку та восени. Polyporus umbellatus утворює велику складну розетку до 50 cm у поперечнику з багатьох невеликих лійкоподібних шапинок на багаторазово розгалуженій базальній ніжці, зазвичай біля основ або на товстих підземних коренях листяних дерев, найчастіше дубів, улітку та восени. Picipes rhizophilus — невеликий трутовик із сіруватою шапинкою і чорнішою основою ніжки, що росте на кореневищах степових злаків, а не на опалій листяній деревині.",
-      "notes": "Збережені розміри відповідають First Nature для шапинки (2–8 cm) і MushroomExpert для ніжки (2–4 × 0,2–0,5 cm); First Nature не наводить розмірів ніжки. botany.cz дає шапинку 2–7 cm і пори близько 0,5–1 mm; myko.cz дає шапинку 20–60 mm, ніжку 20–60 × 4–8 mm, пори 1–3 на 1 mm і трубочки 1–3 mm. Ці цифри не зберігаються. Розбіжності щодо глибини трубочок і розміру спор між First Nature і MushroomExpert наведено в полях гіменію та спорового порошку, без усереднення. Збережений сезон плодоношення — пізня осінь до весни (місяці 10–5). nahuby.sk вказує вид протягом усього року (I–XII); botany.cz підкреслює лютий–квітень і жовтень–листопад; MushroomExpert зазначає, що плодові тіла можна знаходити майже цілий рік.",
+      "notes": "Зафіксовані розміри та період плодоношення дещо різняться залежно від регіону: шапинки зазвичай мають ширину 2–7 cm, а ніжки — товщину до 0,8 cm. Пори завширшки близько 0,5–1 mm (1–3 на mm), із трубочками завглибшки до 3 mm. Хоча плодові тіла найчастіше трапляються з пізньої осені до весни, у м’якшому кліматі їх можна знайти майже цілий рік.",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303768,7 +303768,7 @@ export const CATALOG = [
       "habitat": "腐生于阔叶树枯木，通常在落地枝条、树干和树桩上，尤其常见于桦树和山毛榉。子实体自晚秋出现至春末，常在同一树干上成小群，坚韧的菌盖在停止产孢后仍可长时间存留。",
       "uses": "不可食用。菌肉过于坚韧单薄，没有烹饪价值。",
       "confusion": "Cerioporus squamosus 大得多，菌盖 10–60 cm，表面黄至浅褐色并有大型褐色鳞片，短柄向基部变深；通常在春至晚夏生于活的或死的阔叶树上，常呈托架状或层叠，而不是落地枝上的小型中生菌盖。Polyporus tuberaster 是阔叶木材上类似的漏斗形、中生柄多孔菌，但菌盖 5–10 cm 并覆有小鳞片，可由块茎状菌核长出，并在夏秋出菇。Polyporus umbellatus 在反复分枝的基部柄上形成由许多小型漏斗状菌盖组成的大型复合莲座，直径可达 50 cm，通常在阔叶树基部或粗大地下根上，最常见于橡树，于夏秋出现。Picipes rhizophilus 是小型多孔菌，菌盖带灰色、柄基变黑，生于草原禾草的根状茎上，而非落地的阔叶枯木。",
-      "notes": "所存尺寸菌盖依 First Nature（2–8 cm），菌柄依 MushroomExpert（2–4 × 0.2–0.5 cm）；First Nature 未给出菌柄尺寸。botany.cz 给出菌盖 2–7 cm、孔口约 0.5–1 mm；myko.cz 给出菌盖 20–60 mm、菌柄 20–60 × 4–8 mm、孔口每 mm 1–3 个、管孔 1–3 mm。这些数字不予保存。First Nature 与 MushroomExpert 在管孔深度和孢子大小上的分歧写在子实层和孢子印栏中，不予平均。所存出菇季节为晚秋至春季（月份 10–5）。nahuby.sk 记载本种全年可见（I–XII）；botany.cz 强调 2–4 月和 10–11 月；MushroomExpert 指出几乎全年都可找到子实体。",
+      "notes": "不同地區的紀錄在尺寸和出菇季上略有差異：菌蓋寬約 2–7 cm，菌柄粗可達 0.8 cm。菌孔徑約 0.5–1 mm（每毫米 1–3 個），菌管長可達 3 mm。子實體多見於晚秋至春末，但在氣候較溫和的地區幾乎全年可見。",
       "names": [],
       "sourceUrls": [
         "https://api.gbif.org/v1/species/7838425/vernacularNames",
@@ -303785,7 +303785,8 @@ export const CATALOG = [
       "sporePrint": "孢子印白色。孢子光滑，圆柱形至腊肠形。一份资料给出的大小为 4–7 × 2–2.5 µm；另一份资料给出 6–7 × 1–1.5 µm。",
       "habitat": "腐生于枯死的硬木上，多为落叶树的落枝、原木和树桩，尤其常见于桦和山毛榉。子实体从深秋一直到春末出现，常在同一根原木上小群生，坚韧的菌盖在停止产孢后可宿存很久。",
       "uses": "不可食。菌肉太坚韧、太单薄，没有烹饪价值。",
-      "confusion": "Cerioporus squamosus 大得多，菌盖宽 10–60 cm，表面黄色至黄褐色，有大的褐色鳞片，菌柄短，向基部变暗；它多在春季到夏末生于活的或枯死的硬木上，常呈托架状或层叠状，而不是像落枝上小的中生柄菌盖。Polyporus tuberaster 是生于落叶树木材上的相似的漏斗形、中生柄的多孔菌，但其菌盖宽 5–10 cm，覆盖着小鳞片，可能从块茎状的菌核长出，在夏秋结实。Polyporus umbellatus 从反复分枝的基部菌柄形成大型复合的莲座，宽达 50 cm，由许多小的漏斗形菌盖组成，一般长在落叶树的基部或大的地下根上，最常是栎，在夏秋结实。Picipes rhizophilus 是一种小型多孔菌，菌盖灰色，菌柄基部发黑，生于草原禾草的根状茎上，而不是落下的硬木上。"
+      "confusion": "Cerioporus squamosus 大得多，菌盖宽 10–60 cm，表面黄色至黄褐色，有大的褐色鳞片，菌柄短，向基部变暗；它多在春季到夏末生于活的或枯死的硬木上，常呈托架状或层叠状，而不是像落枝上小的中生柄菌盖。Polyporus tuberaster 是生于落叶树木材上的相似的漏斗形、中生柄的多孔菌，但其菌盖宽 5–10 cm，覆盖着小鳞片，可能从块茎状的菌核长出，在夏秋结实。Polyporus umbellatus 从反复分枝的基部菌柄形成大型复合的莲座，宽达 50 cm，由许多小的漏斗形菌盖组成，一般长在落叶树的基部或大的地下根上，最常是栎，在夏秋结实。Picipes rhizophilus 是一种小型多孔菌，菌盖灰色，菌柄基部发黑，生于草原禾草的根状茎上，而不是落下的硬木上。",
+      "notes": "不同地区的记录在尺寸和出菇季上略有差异：菌盖宽约 2–7 cm，菌柄粗可达 0.8 cm。菌孔径约 0.5–1 mm（每毫米 1–3 个），菌管长可达 3 mm。子实体多见于晚秋至春末，但在气候较温和的地区几乎全年可见。"
     }
   },
   "synonyms": [
@@ -317252,11 +317253,11 @@ export const CATALOG = [
     },
     "zh": {
       "description": "一種外生菌根真菌，在乾燥、酸性的沙質土壤、森林枯枝落葉層及腐朽針葉樹木材上，形成由革質扇形菌蓋重疊展開而成的蓮座狀群落。廣泛分布於歐洲、亞洲、北美洲、北非與南非、澳洲及紐西蘭，在松樹與雲杉人工林、石楠荒原以及林業苗圃中尤為常見。",
-      "cap": "單個菌蓋呈扇形、半圓形、腎形或淺漏斗形，寬2–6 cm（偶爾可達10 cm）、高2–4 cm，常側向癒合或呈覆瓦狀堆疊，形成直徑6–15 cm的展開蓮座狀叢。乾燥的上表面具粗硬毛狀纖維至天鵝絨質感，有放射狀溝紋及不明顯的同心環紋，呈肉桂褐色、紅褐色或深巧克力褐色，老化後變深至近黑色。新鮮邊緣銳利、細碎撕裂，並帶有明顯的帶白色至淡淺黃褐色流蘇狀緣毛。",
+      "cap": "單個菌蓋呈扇形、半圓形、腎形或淺漏斗形，寬2–6 cm（偶爾可達10 cm）、高2–4 cm，常側向癒合或呈覆瓦狀堆疊，形成直徑6–15 cm 的展開蓮座狀叢。乾燥的上表面具粗硬毛狀纖維至天鵝絨質感，有放射狀溝紋及不明顯的同心環紋，呈肉桂褐色、紅褐色或深巧克力褐色，老化後變深至近黑色。新鮮邊緣銳利、細碎撕裂，並帶有明顯的帶白色至淡淺黃褐色流蘇狀緣毛。",
       "hymenium": "能育的下表面無毛，具放射狀皺紋或摺疊，並因密生微小的疣狀突起或乳頭狀突起而略顯粗糙，呈黏土褐色、灰褐色或紫褐色。擔子呈棒狀至桶狀，大小為29–45 × 8–11 µm，具基部鎖狀聯合，通常有4個彎曲的小梗，長達8 µm。菌髓菌絲呈圓柱形，寬2–4 µm，在 KOH 溶液中呈褐色，壁略增厚，常見鎖狀聯合；亞子實層在 KOH 中不變藍。",
-      "stipe": "菌柄通常缺失，子實體側生附著或直接貼附於基質上，但中央蓮座狀叢下方偶爾可見粗1–2 cm的短小退化深褐色基柄。亦可見輕微附著於腐朽針葉樹木材上的平伏殼狀形態。",
+      "stipe": "菌柄通常缺失，子實體側生附著或直接貼附於基質上，但中央蓮座狀叢下方偶爾可見粗1–2 cm 的短小退化深褐色基柄。亦可見輕微附著於腐朽針葉樹木材上的平伏殼狀形態。",
       "flesh": "菌肉薄（厚2–3 mm），深灰褐色至巧克力褐色，切開後不變色。幼時柔軟且具彈性，隨成熟很快變得堅韌、纖維質且呈革質。氣味微弱至明顯帶有泥土味、霉味或微酸味，味道清淡至略帶令人不快的土味。",
-      "sporePrint": "孢子印呈褐色至紫褐色。擔孢子大小為7–10 × 5–8 µm（不含表面紋飾），呈具稜角的橢圓形至不規則腎形，在 KOH 中呈褐色，無芽孔，表面覆有長0.5–1 µm的不規則疣或刺，常含1個大油滴。",
+      "sporePrint": "孢子印呈褐色至紫褐色。擔孢子大小為7–10 × 5–8 µm（不含表面紋飾），呈具稜角的橢圓形至不規則腎形，在 KOH 中呈褐色，無芽孔，表面覆有長0.5–1 µm 的不規則疣或刺，常含1個大油滴。",
       "habitat": "主要與針葉樹形成外生菌根——尤其是松屬與雲杉屬，較少見於冷杉、落葉松及花旗松——偶爾亦與櫟樹、樺木、山毛櫸、榿木、楊樹、柳樹及尤加利等闊葉樹共生。單生、群生或形成大群落，生長於貧瘠的酸性沙質土壤、針葉落葉層、長滿苔蘚的海岸沙丘低濕地、石楠荒原、林間空地、苗圃及腐朽的針葉樹樹樁或小枝上，常將掉落的松針、草莖及樹苗包裹其中。宿存的子實體全年可見，但新鮮子實體在歐洲各地的出菇高峰期為7月至11月或12月，在北美洲則從夏季持續至秋季（在溫和氣候區可延續至冬季）。",
       "uses": "不可食；菌肉薄而堅韌呈革質，缺乏食用質感且風味不佳，沒有烹飪價值。",
       "confusion": "Thelephora caryophyllea 具有明顯的菌柄，且菌蓋呈較規則的漏斗形並深裂，而非無柄展開的扇形。Thelephora palmata 形成直立、細裂的珊瑚狀分枝，末端帶白色，並散發腐爛甘藍或大蒜的濃烈惡臭；而 Thelephora penicillata 主要生長於潮濕針葉林中，產生較淺色、邊緣細裂流蘇狀的匙形或叢生分枝。Thelephora americana 呈較淺的褐色且與闊葉樹而非針葉樹共生，Thelephora multipartita 則體型較小，具高度細裂且扁平的分枝末端。Cotylidia diaphana 與 Podoscypha petalodes 較薄、菌柄更明顯且顏色較淺；而 Hydnellum 屬物種的菌蓋下方具真正的下垂刺狀突起，而非具皺紋與微細疣突的表面。",
@@ -317264,11 +317265,11 @@ export const CATALOG = [
     },
     "zh-hans": {
       "description": "一种外生菌根真菌，在干燥、酸性的沙质土壤、森林枯枝落叶层及腐朽针叶树木材上，形成由革质扇形菌盖重叠展开而成的莲座状群落。广泛分布于欧洲、亚洲、北美洲、北非与南非、澳大利亚及新西兰，在松树与云杉人工林、石楠荒原以及林业苗圃中尤为常见。",
-      "cap": "单个菌盖呈扇形、半圆形、肾形或浅漏斗形，宽2–6 cm（偶尔可达10 cm）、高2–4 cm，常侧向愈合或呈覆瓦状堆叠，形成直径6–15 cm的展开莲座状丛。干燥的上表面具粗硬毛状纤维至天鹅绒质感，有放射状沟纹及不明显的同心环纹，呈肉桂褐色、红褐色或深巧克力褐色，老化后变深至近黑色。新鲜边缘锐利、细碎撕裂，并带有明显的带白色至淡浅黄褐色流苏状缘毛。",
+      "cap": "单个菌盖呈扇形、半圆形、肾形或浅漏斗形，宽2–6 cm（偶尔可达10 cm）、高2–4 cm，常侧向愈合或呈覆瓦状堆叠，形成直径6–15 cm 的展开莲座状丛。干燥的上表面具粗硬毛状纤维至天鹅绒质感，有放射状沟纹及不明显的同心环纹，呈肉桂褐色、红褐色或深巧克力褐色，老化后变深至近黑色。新鲜边缘锐利、细碎撕裂，并带有明显的带白色至淡浅黄褐色流苏状缘毛。",
       "hymenium": "能育的下表面无毛，具放射状皱纹或折叠，并因密生微小的疣状突起或乳头状突起而略显粗糙，呈黏土褐色、灰褐色或紫褐色。担子呈棒状至桶状，大小为29–45 × 8–11 µm，具基部锁状联合，通常有4个弯曲的小梗，长达8 µm。菌髓菌丝呈圆柱形，宽2–4 µm，在 KOH 溶液中呈褐色，壁略增厚，常见锁状联合；亚子实层在 KOH 中不变蓝。",
-      "stipe": "菌柄通常缺失，子实体侧生附着或直接贴附于基质上，但中央莲座状丛下方偶尔可见粗1–2 cm的短小退化深褐色基柄。亦可见轻微附着于腐朽针叶树木材上的平伏壳状形态。",
+      "stipe": "菌柄通常缺失，子实体侧生附着或直接贴附于基质上，但中央莲座状丛下方偶尔可见粗1–2 cm 的短小退化深褐色基柄。亦可见轻微附着于腐朽针叶树木材上的平伏壳状形态。",
       "flesh": "菌肉薄（厚2–3 mm），深灰褐色至巧克力褐色，切开后不变色。幼时柔软且具弹性，随成熟很快变得坚韧、纤维质且呈革质。气味微弱至明显带有泥土味、霉味或微酸味，味道清淡至略带令人不快的土味。",
-      "sporePrint": "孢子印呈褐色至紫褐色。担孢子大小为7–10 × 5–8 µm（不含表面纹饰），呈具棱角的椭圆形至不规则肾形，在 KOH 中呈褐色，无芽孔，表面覆有长0.5–1 µm的不规则疣或刺，常含1个大油滴。",
+      "sporePrint": "孢子印呈褐色至紫褐色。担孢子大小为7–10 × 5–8 µm（不含表面纹饰），呈具棱角的椭圆形至不规则肾形，在 KOH 中呈褐色，无芽孔，表面覆有长0.5–1 µm 的不规则疣或刺，常含1个大油滴。",
       "habitat": "主要与针叶树形成外生菌根——尤其是松属与云杉属，较少见于冷杉、落叶松及花旗松——偶尔亦与栎树、桦木、山毛榉、桤木、杨树、柳树及桉树等阔叶树共生。单生、群生或形成大群落，生长于贫瘠的酸性沙质土壤、针叶落叶层、长满苔藓的海岸沙丘低湿地、石楠荒原、林间空地、苗圃及腐朽的针叶树树桩或小枝上，常将掉落的松针、草茎及树苗包裹其中。宿存的子实体全年可见，但新鲜子实体在欧洲各地的出菇高峰期为7月至11月或12月，在北美洲则从夏季持续至秋季（在温和气候区可延续至冬季）。",
       "uses": "不可食；菌肉薄而坚韧呈革质，缺乏食用质感且风味不佳，没有烹饪价值。",
       "confusion": "Thelephora caryophyllea 具有明显的菌柄，且菌盖呈较规则的漏斗形并深裂，而非无柄展开的扇形。Thelephora palmata 形成直立、细裂的珊瑚状分枝，末端带白色，并散发腐烂甘蓝或大蒜的浓烈恶臭；而 Thelephora penicillata 主要生长于潮湿针叶林中，产生较浅色、边缘细裂流苏状的匙形或丛生分枝。Thelephora americana 呈较浅的褐色且与阔叶树而非针叶树共生，Thelephora multipartita 则体型较小，具高度细裂且扁平的分枝末端。Cotylidia diaphana 与 Podoscypha petalodes 较薄、菌柄更明显且颜色较浅；而 Hydnellum 属物种的菌盖下方具真正的下垂刺状突起，而非具皱纹与微细疣突的表面。",
@@ -319981,7 +319982,7 @@ export const CATALOG = [
       "hymenium": "平滑，幾乎覆蓋整個子實體的外表面，僅基部短小的不育區除外；沒有菌褶、菌管孔或齒狀突起。子實層遇氯化鐵(III)（FeCl₃）變為深橄欖褐色，而表面對氫氧化鉀（KOH）無反應。細長棒狀的擔子大小為39–47 × 6–7.5 µm，基部具鎖狀聯合，通常具四個孢子，但也常出現雙孢子擔子。",
       "stipe": "沒有明顯分化的菌柄。棒狀子實體直接從土壤中長出，高3–7 cm、粗0.2–0.7 cm，常朝向短小且界線不明顯的不育基部略微變細，最基部通常顏色較淡或呈淡白色。",
       "flesh": "菌肉呈淡白色至淡黃色，通常比外表面顏色更淺，質地緻密、蠟質至略帶纖維質，老化時可能變得略為水漬狀。無明顯氣味，味道溫和或略苦。",
-      "sporePrint": "白色至極淡黃色。擔孢子無色，近球形至寬橢圓形，大小5–7.5 × 4.2–6 µm（平均約5.9 × 5.0 µm，雙孢子子實體所產孢子平均約長1 µm），常含一個明顯油滴，並具長1.5–2.5 µm的顯著小尖突。其特徵為表面飾有粗壯、稀疏且鈍頭的棘刺，長0.75–1.5 µm。",
+      "sporePrint": "白色至極淡黃色。擔孢子無色，近球形至寬橢圓形，大小5–7.5 × 4.2–6 µm（平均約5.9 × 5.0 µm，雙孢子子實體所產孢子平均約長1 µm），常含一個明顯油滴，並具長1.5–2.5 µm 的顯著小尖突。其特徵為表面飾有粗壯、稀疏且鈍頭的棘刺，長0.75–1.5 µm。",
       "habitat": "地上腐生，於夏末至秋季（主要為9月至11月）單生或成疏鬆小群出菇。在歐洲偏好貧營養、未施肥的短草草地、長滿苔蘚的牧場、老草甸、草坪、路緣、沿海沙丘谷地與開闊林緣，多生長於砂質土或壤土，避開重度施肥或黏重的黏土；在北美洲與亞洲則更常見於林地落葉層中。",
       "uses": "因體型細小而無食用價值，不可食。",
       "confusion": "多種黃色棒狀真菌棲息於相似的草地環境，需藉顯微鏡檢查方能準確鑑定。Clavulinopsis laeticolor 在大小與顏色上高度重疊，但其孢子平滑、呈寬橢圓形且無棘刺。Clavulinopsis luteoalba 通常更偏向杏橙色至鮭橙色，頂端常較淡，孢子平滑，且遇 KOH 會變綠。Clavulinopsis fusiformis 形成較大、呈紡錘形的棒狀子實體，密集成束生長，且孢子平滑。Clavulinopsis corniculata 明顯呈珊瑚狀分枝，同樣產生平滑的孢子。",
@@ -319993,7 +319994,7 @@ export const CATALOG = [
       "hymenium": "平滑，几乎覆盖整个子实体的外表面，仅基部短小的不育区除外；没有菌褶、菌管孔或齿状突起。子实层遇氯化铁(III)（FeCl₃）变为深橄榄褐色，而表面对氢氧化钾（KOH）无反应。细长棒状的担子大小为39–47 × 6–7.5 µm，基部具锁状联合，通常具四个孢子，但也常出现双孢子担子。",
       "stipe": "没有明显分化的菌柄。棒状子实体直接从土壤中长出，高3–7 cm、粗0.2–0.7 cm，常朝向短小且界线不明显的不育基部略微变细，最基部通常颜色较浅或呈淡白色。",
       "flesh": "菌肉呈淡白色至淡黄色，通常比外表面颜色更浅，质地致密、蜡质至略带纤维质，老化时可能变得略为水渍状。无明显气味，味道温和或略苦。",
-      "sporePrint": "白色至极淡黄色。担孢子无色，近球形至宽椭圆形，大小5–7.5 × 4.2–6 µm（平均约5.9 × 5.0 µm，双孢子子实体所产孢子平均约长1 µm），常含一个明显油滴，并具长1.5–2.5 µm的显著小尖突。其特征为表面饰有粗壮、稀疏且钝头的棘刺，长0.75–1.5 µm。",
+      "sporePrint": "白色至极淡黄色。担孢子无色，近球形至宽椭圆形，大小5–7.5 × 4.2–6 µm（平均约5.9 × 5.0 µm，双孢子子实体所产孢子平均约长1 µm），常含一个明显油滴，并具长1.5–2.5 µm 的显著小尖突。其特征为表面饰有粗壮、稀疏且钝头的棘刺，长0.75–1.5 µm。",
       "habitat": "地上腐生，于夏末至秋季（主要为9月至11月）单生或成疏松小群出菇。在欧洲偏好贫营养、未施肥的短草草地、长满苔藓的牧场、老草甸、草坪、路缘、沿海沙丘谷地和开阔林缘，多生长于砂质土或壤土，避开重度施肥或黏重的黏土；在北美洲和亚洲则更常见于林地落叶层中。",
       "uses": "因体型细小而无食用价值，不可食。",
       "confusion": "多种黄色棒状真菌栖息于相似的草地环境，需借显微镜检查才能准确鉴定。Clavulinopsis laeticolor 在大小和颜色上高度重叠，但其孢子平滑、呈宽椭圆形且无棘刺。Clavulinopsis luteoalba 通常更偏向杏橙色至鲑橙色，顶端常较浅，孢子平滑，且遇 KOH 会变绿。Clavulinopsis fusiformis 形成较大、呈纺锤形的棒状子实体，密集成束生长，且孢子平滑。Clavulinopsis corniculata 明显呈珊瑚状分枝，同样产生平滑的孢子。",
@@ -322939,7 +322940,7 @@ export const CATALOG = [
         "hymenium": "菌褶深延生，疏密適中至較密，相當寬，質地柔軟，其間夾雜許多較短的小菌褶，近菌柄處偶爾分叉。初期呈白色，成熟後轉為乳白色或淡蠟黃色，老熟時變褐色，褶緣平滑，隨成熟而呈波浪狀。擔子呈棒狀至近棒狀，多數具四孢子（偶爾雙孢子），大小為25–36 × 5–10 µm，具鎖狀聯合；無真正的囊狀體，但部分採集標本在褶緣可見散生的棒狀至具柄球狀緣細胞，大小為22–26 × 10–15 µm。",
         "stipe": "菌柄高3–8 cm（偶爾2.5–10 cm），上部粗0.5–2 cm，向下通常顯著膨大成棒狀或球根狀基部，寬可達3–4 cm，但老熟個體有時近圓柱形。呈淡灰褐色、淺黃褐色或白褐色，通常略淺於菌蓋，表面具縱向纖維紋，無菌環及菌托，基部覆蓋緻密的白色氈狀菌絲體。內部實心且呈海綿狀，隨老化逐漸呈腔室狀或中空。",
         "flesh": "菌肉柔軟、呈海綿狀且為白色，菌柄基部有時略帶淡黃灰色或淡黃色；切開後不變色，在潮濕天氣中極易吸水變軟。味道溫和且無明顯特徵，氣味微弱至怡人的甜香味、果香味、辛香味，或略帶苦杏仁味。",
-        "sporePrint": "白色至淡乳白色。擔孢子大小為6–10 × 3.5–5 µm（亦有4.5–7 × 3–4 µm較小範圍的紀錄），呈橢圓形、卵形或窄淚滴形，光學顯微鏡下平滑，無色透明，非澱粉質。",
+        "sporePrint": "白色至淡乳白色。擔孢子大小為6–10 × 3.5–5 µm（亦有4.5–7 × 3–4 µm 較小範圍的紀錄），呈橢圓形、卵形或窄淚滴形，光學顯微鏡下平滑，無色透明，非澱粉質。",
         "habitat": "腐生（惟部分學者視為外生菌根菌），生長於針葉林、混交林及闊葉林（尤以松樹、雲杉及山毛櫸林下常見）的酸性砂質土或壤土上，亦見於刺柏灌叢、石楠荒地，偶爾出現於未改良草地。子實體單生、散生或成小群出現於針葉、落葉層與草叢間，主要發生期為7月至11月，在溫和的海洋性氣候下偶爾早於5月出現，或延續至翌年1月。",
         "uses": "不建議食用，且與酒精同食具有毒性。儘管早期資料偶爾將其列為質地差、海綿狀的可食菇類，但在飲酒同時或飲酒前數小時食用，可能引發類雙硫崙反應，出現臉部潮紅、搏動性頭痛及手部腫脹等症狀，若隔日再飲酒仍可能復發；對敏感體質者亦可能引起腸胃不適。",
         "confusion": "Clitocybe nebularis 體型較大且呈較淺的灰色，菌肉較緊實，具較濃烈的甜酸氣味，菌褶密集且容易與菌蓋分離，菌柄基部的球根狀膨大亦不如本種明顯。Infundibulicybe geotropa 體型較大，呈溫暖的黃褐至淺土黃色，菌柄基部菌肉緊實，具苦杏仁氣味。Clitocybe costata 色調偏紅褐色，菌蓋邊緣持續內捲且具肋紋，通常缺乏中央臍突。在北美洲西部，Ampulloclitocybe avellaneialba 體型較大，菌蓋顏色較深，且菌褶為純白色而非乳黃色。",
@@ -322951,7 +322952,7 @@ export const CATALOG = [
         "hymenium": "菌褶深延生，疏密适中至较密，相当宽，质地柔软，其间夹杂许多较短的小菌褶，近菌柄处偶尔分叉。初期呈白色，成熟后转为乳白色或淡蜡黄色，老熟时变褐色，褶缘平滑，随成熟而呈波浪状。担子呈棒状至近棒状，多数具四孢子（偶尔双孢子），大小为25–36 × 5–10 µm，具锁状联合；无真正的囊状体，但部分采集标本在褶缘可见散生的棒状至具柄球状缘细胞，大小为22–26 × 10–15 µm。",
         "stipe": "菌柄高3–8 cm（偶尔2.5–10 cm），上部粗0.5–2 cm，向下通常显著膨大成棒状或球根状基部，宽可达3–4 cm，但老熟个体有时近圆柱形。呈淡灰褐色、浅黄褐色或白褐色，通常略浅于菌盖，表面具纵向纤维纹，无菌环及菌托，基部覆盖致密的白色毡状菌丝体。内部实心且呈海绵状，随老化逐渐呈腔室状或中空。",
         "flesh": "菌肉柔软、呈海绵状且为白色，菌柄基部有时略带淡黄灰色或淡黄色；切开后不变色，在潮湿天气中极易吸水变软。味道温和且无明显特征，气味微弱至宜人的甜香味、果香味、辛香味，或略带苦杏仁味。",
-        "sporePrint": "白色至淡乳白色。担孢子大小为6–10 × 3.5–5 µm（亦有4.5–7 × 3–4 µm较小范围的记录），呈椭圆形、卵形或窄泪滴形，光学显微镜下平滑，无色透明，非淀粉质。",
+        "sporePrint": "白色至淡乳白色。担孢子大小为6–10 × 3.5–5 µm（亦有4.5–7 × 3–4 µm 较小范围的记录），呈椭圆形、卵形或窄泪滴形，光学显微镜下平滑，无色透明，非淀粉质。",
         "habitat": "腐生（惟部分学者视为外生菌根菌），生长于针叶林、混交林及阔叶林（尤以松树、云杉及水青冈林下常见）的酸性砂质土或壤土上，亦见于刺柏灌丛、石楠荒地，偶尔出现于未改良草地。子实体单生、散生或成小群出现于针叶、落叶层与草丛间，主要发生期为7月至11月，在温和的海洋性气候下偶尔早于5月出现，或延续至次年1月。",
         "uses": "不建议食用，且与酒精同食具有毒性。尽管早期资料偶尔将其列为质地差、海绵状的可食菌类，但在饮酒同时或饮酒前数小时食用，可能引发类双硫仑反应，出现脸部潮红、搏动性头痛及手部肿胀等症状，若次日再饮酒仍可能复发；对敏感体质者亦可能引起肠胃不适。",
         "confusion": "Clitocybe nebularis 体型较大且呈较浅的灰色，菌肉较紧实，具较浓烈的甜酸气味，菌褶密集且容易与菌盖分离，菌柄基部的球根状膨大亦不如本种明显。Infundibulicybe geotropa 体型较大，呈温暖的黄褐至浅土黄色，菌柄基部菌肉紧实，具苦杏仁气味。Clitocybe costata 色调偏红褐色，菌盖边缘持续内卷且具肋纹，通常缺乏中央脐突。在北美洲西部，Ampulloclitocybe avellaneialba 体型较大，菌盖颜色较深，且菌褶为纯白色而非乳黄色。",
@@ -323776,7 +323777,8 @@ export const CATALOG = [
       "sk": "lúčnica snehobiela",
       "sl": "deviška tratnica",
       "sv": "vitvaxing",
-      "zh": "潔白拱頂菇"
+      "zh": "潔白拱頂菇",
+      "zh-hans": "洁白拱顶伞"
     },
     "names": {
       "en": [
@@ -323992,6 +323994,13 @@ export const CATALOG = [
           "group": "name",
           "name": "Catalogue of Life",
           "href": "https://www.catalogueoflife.org/data/taxon/32FLW"
+        }
+      ],
+      "zh-hans": [
+        {
+          "group": "name",
+          "name": "Species 2000 China",
+          "href": "http://www.sp2000.org.cn/species/show_species_details/91341473-7c78-4617-90c3-12573788db58"
         }
       ]
     },
@@ -324439,7 +324448,7 @@ export const CATALOG = [
       },
       "zh": {
         "description": "一種中小型、具蠟質、雪白色的傘菌，散生或成群生長於歐洲未施化肥的長苔草地，以及亞洲北部和北美洲各地的林地土壤上，在澳洲及紐西蘭亦有零星紀錄。它是北溫帶地區最常見的蠟傘類真菌之一。",
-        "cap": "菌蓋寬1.5–6 cm，偶爾可達7.5 cm，幼時呈半球形至凸形，隨後平展為寬凸形、平展或中央淺凹陷，有時具微弱臍突及上翹的邊緣。表面平滑，潮濕時呈濕潤至油膩或略帶黏性，不久即轉乾燥，具水浸狀變化（喜濕性），潮濕天氣時邊緣具半透明條紋。呈純雪白色至象牙白色，老熟時中央偶爾帶淡黃色或淡褐色調；菌蓋表皮遇 KOH 會變為黃色。",
+        "cap": "菌蓋寬1.5–6 cm，偶爾可達7.5 cm，幼時呈半球形至凸形，隨後平展為寬凸形、平展或中央淺凹陷，有時具微弱臍突及上翹的邊緣。表面平滑，潮濕時呈濕潤至油膩或略帶黏性，不久即轉乾燥，具水浸狀變化（吸濕性），潮濕天氣時邊緣具半透明條紋。呈純雪白色至象牙白色，老熟時中央偶爾帶淡黃色或淡褐色調；菌蓋表皮遇 KOH 會變為黃色。",
         "hymenium": "菌褶厚實、具蠟質、極度稀疏且深延生，其間常夾雜許多較短的小菌褶，近基部偶爾具橫脈相連。初期純白色，隨老化轉為象牙色至淡黃色，褶緣平滑，菌褶菌髓呈交織狀。擔子近棒狀，大小為40–60 × 5–7 µm，主要具四孢子（偶爾雙孢子）；無囊狀體。",
         "stipe": "菌柄高2–7 cm，在高草叢或林地採集的標本偶爾可達12 cm，粗0.2–1 cm，圓柱形，常彎曲或呈波浪狀，向基部漸細。表面平滑，乾燥至潮濕時略具蠟質感，無菌環。白色至象牙色，老熟時基部有時變為粉褐色或褐色；初期實心，後轉為鬆軟充實至中空。",
         "flesh": "菌肉薄、水質且為白色，切開後不變色。氣味溫和或不明顯；味道溫和，惟偶爾亦有微苦或辛辣的紀錄。",
@@ -324451,7 +324460,7 @@ export const CATALOG = [
       },
       "zh-hans": {
         "description": "一种中小型、具蜡质、雪白色的伞菌，散生或成群生长于欧洲未施化肥的长苔草地，以及亚洲北部和北美洲各地的林地土壤上，在澳大利亚及新西兰亦有零星记录。它是北温带地区最常见的蜡伞类真菌之一。",
-        "cap": "菌盖宽1.5–6 cm，偶尔可达7.5 cm，幼时呈半球形至凸形，随后平展为宽凸形、平展或中央浅凹陷，有时具微弱脐突及上翘的边缘。表面平滑，潮湿时呈湿润至油腻或略带黏性，不久即转干燥，具水浸状变化（喜湿性），潮湿天气时边缘具半透明条纹。呈纯雪白色至象牙白色，老熟时中央偶尔带淡黄色或淡褐色调；菌盖表皮遇 KOH 会变为黄色。",
+        "cap": "菌盖宽1.5–6 cm，偶尔可达7.5 cm，幼时呈半球形至凸形，随后平展为宽凸形、平展或中央浅凹陷，有时具微弱脐突及上翘的边缘。表面平滑，潮湿时呈湿润至油腻或略带黏性，不久即转干燥，具水浸状变化（吸湿性），潮湿天气时边缘具半透明条纹。呈纯雪白色至象牙白色，老熟时中央偶尔带淡黄色或淡褐色调；菌盖表皮遇 KOH 会变为黄色。",
         "hymenium": "菌褶厚实、具蜡质、极度稀疏且深延生，其间常夹杂许多较短的小菌褶，近基部偶尔具横脉相连。初期纯白色，随老化转为象牙色至淡黄色，褶缘平滑，菌褶菌髓呈交织状。担子近棒状，大小为40–60 × 5–7 µm，主要具四孢子（偶尔双孢子）；无囊状体。",
         "stipe": "菌柄高2–7 cm，在高草丛或林地采集的标本偶尔可达12 cm，粗0.2–1 cm，圆柱形，常弯曲或呈波浪状，向基部渐细。表面平滑，干燥至潮湿时略具蜡质感，无菌环。白色至象牙色，老熟时基部有时变为粉褐色或褐色；初期实心，后转为松软充实至中空。",
         "flesh": "菌肉薄、水质且为白色，切开后不变色。气味温和或不明显；味道温和，惟偶尔亦有微苦或辛辣的记录。",
@@ -324612,5 +324621,1909 @@ export const CATALOG = [
       }
     ],
     "reserved": false
-  }
+  },
+{
+  "name": "Mycena crocata",
+  "author": "(Schrad.) P. Kumm.",
+  "family": "Mycenaceae",
+  "genus": "Mycena",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Mycenaceae",
+    "Mycena"
+  ],
+  "summary": [
+    "Agaricales",
+    "Mycenaceae",
+    "Mycena"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood",
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 0.5,
+  "capTo": 2.5,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 12.0,
+  "stipeThickFrom": 0.1,
+  "stipeThickTo": 0.2,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "helmovka šafránová",
+    "da": "gulmælket huesvamp",
+    "de": "Gelborangemilchender Helmling",
+    "en": "saffrondrop bonnet",
+    "fa": "کلاه‌پارچه‌ای زعفرانی",
+    "fi": "sahramihiippo",
+    "fr": "mycène dorée",
+    "hu": "sárgatejű kígyógomba",
+    "ja": "アカチシオタケ",
+    "lt": "geltonsultė šalmabudė",
+    "nl": "Prachtmycena",
+    "no": "safranhette",
+    "pl": "grzybówka szafranowa",
+    "ru": "мицена шафранная",
+    "sk": "prilbička šafranová",
+    "sl": "žoltosočna čeladica",
+    "sv": "saffranshätta",
+    "uk": "міцена шафранова",
+    "zh": "橙黃小菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Gelbmilchender Helmling",
+      "Orangemilchender Helmling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "mycène safran",
+      "mycène à lait orangé"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=169501",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=169501",
+      "https://api.gbif.org/v1/species/2526838",
+      "https://www.wikidata.org/wiki/Q5488778",
+      "https://www.inaturalist.org/taxa/566411",
+      "https://www.nahuby.sk/atlas-hub/Mycena-crocata/prilbicka-safranova/helmovka-safranova/ID540",
+      "https://en.wikipedia.org/wiki/Mycena_crocata",
+      "https://de.wikipedia.org/wiki/Gelborangemilchender_Helmling",
+      "https://pl.wikipedia.org/wiki/Grzyb%C3%B3wka_szafranowa",
+      "https://www.first-nature.com/fungi/mycena-crocata.php",
+      "https://fungiatlas.com/mycena-crocata/",
+      "https://www.gbif.org/species/2526838"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.catalogueoflife.org/data/taxon/44SY6",
+      "https://commons.wikimedia.org/wiki/Mycena_crocata"
+    ],
+    "da": [
+      "https://www.gbif.org/species/2526838"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Gelborangemilchender_Helmling",
+      "https://www.gbif.org/species/2526838"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [
+      "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D9%87%E2%80%8C%D9%BE%D8%A7%D8%B1%DA%86%D9%87%E2%80%8C%D8%A7%DB%8C_%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86%DB%8C"
+    ],
+    "fi": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.inaturalist.org/taxa/566411"
+    ],
+    "fr": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.catalogueoflife.org/data/taxon/44SY6"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/S%C3%A1rgatej%C5%B1_k%C3%ADgy%C3%B3gomba",
+      "https://www.gbif.org/species/2526838"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.inaturalist.org/taxa/566411"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.inaturalist.org/taxa/566411"
+    ],
+    "lv": [],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Prachtmycena",
+      "https://www.gbif.org/species/2526838"
+    ],
+    "no": [
+      "https://nn.wikipedia.org/wiki/Safranhette",
+      "https://www.gbif.org/species/2526838"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Grzyb%C3%B3wka_szafranowa",
+      "https://www.gbif.org/species/2526838"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.inaturalist.org/taxa/566411"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Mycena-crocata/prilbicka-safranova/helmovka-safranova/ID540",
+      "https://www.gbif.org/species/2526838",
+      "https://www.inaturalist.org/taxa/566411"
+    ],
+    "sl": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.inaturalist.org/taxa/566411"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Saffransh%C3%A4tta",
+      "https://www.gbif.org/species/2526838"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%86%D0%B5%D0%BD%D0%B0_%D1%88%D0%B0%D1%84%D1%80%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0"
+    ],
+    "zh": [
+      "https://www.gbif.org/species/2526838",
+      "https://www.catalogueoflife.org/data/taxon/44SY6"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-08",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_1.webp",
+      "author": "Vincent B.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/587016237/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/100268055/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_3.webp",
+      "author": "agujaceratops",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/100537042/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/576593092/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_5.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/441977768/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Mycena_crocata_adrian_supplied.jpeg (from Adrian's ~/Downloads on the Mac), 1752×2336 RGB JPEG (3:4), SHA-256 9ccceebd5e32c24926dd9fb8b2f2ac4502bfa0593db30f8467879618175b9b19, not regenerated or edited. Because the source is 3:4 rather than the usual 896×1200 the fixed 48 px side trim does not give 2:3; instead a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_1.webp",
+      "author": "Vincent B.",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/587016237/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_2.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100268055/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_3.webp",
+      "author": "agujaceratops",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/100537042/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_4.webp",
+      "author": "Michal Honskus",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/576593092/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Mycenaceae/Mycena_crocata/Mycena_crocata_5.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/441977768/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صغير نحيل من غابات الزان، له قبعة مخروطية إلى جرسية رمادية بنية وساق طويلة رفيعة مصفرة في أعلاها وبرتقالية زاهية إلى برتقالية محمرة نحو القاعدة. كثيرًا ما تكون القبعة والصفائح والساق مبقعة بالبرتقالي، وأي جزء يُكسر يفرز فورًا عصارة لبنية برتقالية بلون الزعفران تصبغ الأصابع. ينمو على الأغصان الدقيقة والفروع وفرشة أوراق الزان المتساقطة والمتحللة، وهو منتشر في أوروبا حيثما ينمو الزان.",
+      "cap": "يبلغ قطر القبعة 0.5–2.5 سم، وتكون مخروطية أولًا ثم جرسية، وغالبًا ما تحمل حدبة صغيرة مدببة أو ضيقة. سطحها أملس، حريري عند الجفاف، ومخطط بشفافية حتى الوسط تقريبًا. وسطها بني رمادي داكن إلى بني محمر أو زيتوني، وتبهت القبعة نحو الحافة إلى أصفر رمادي أو مبيض. وكثيرًا ما تتناثر عليها بقع برتقالية إلى برتقالية حمراء.",
+      "hymenium": "الصفائح ملتصقة بالساق بسن صغيرة نازلة، متباعدة نسبيًا، ويصل منها 15–20 إلى الساق. وهي مبيضة إلى رمادية باهتة، وكثيرًا ما تكون مبقعة بالبرتقالي أو البرتقالي الأحمر، خاصة في الأجسام الثمرية الأكبر سنًا.",
+      "stipe": "يبلغ طول الساق 5–12 سم وسمكها 0.1–0.2 سم فقط، وهي أسطوانية مجوفة، مستقيمة أو منحنية قليلًا وصلبة نسبيًا. لونها في الأعلى أصفر باهت إلى رمادي، ويصير نحو القاعدة أصفر برتقاليًا زاهيًا إلى برتقالي أحمر. القاعدة مغطاة بشعيرات مبيضة أو مصفرة، وكثيرًا ما تتجذر في الخشب المدفون. وعند كسر الساق تفرز عصارة لبنية برتقالية بلون الزعفران بغزارة.",
+      "flesh": "اللحم رقيق جدًا ومائي ويفرز عصارة لبنية برتقالية بلون الزعفران عند أي إصابة. الرائحة ضعيفة، أحيانًا كالفجل أو كالكلور الخفيف، والطعم معتدل وغير مميز.",
+      "sporePrint": "طبعة الأبواغ بيضاء إلى كريمية. الأبواغ إهليلجية ملساء نشوانية، 7–11 × 4–6 ميكرومتر.",
+      "habitat": "رمي (مترمم). ينمو منفردًا أو في مجموعات صغيرة أو في عناقيد متفرقة على الفروع والأغصان الدقيقة والأوراق المتساقطة والمتحللة، المدفونة جزئيًا في الغالب، ودائمًا تقريبًا من الزان، ونادرًا فقط من الدردار أو البلوط أو غيرها من الأشجار عريضة الأوراق. يفضل غابات الزان الرطبة على الترب الغنية بالقواعد أو الكلسية. يثمر من أغسطس إلى نوفمبر، ومعظم السجلات في سبتمبر وأكتوبر.",
+      "uses": "غير صالح للأكل. أجسامه الثمرية صغيرة جدًا ورقيقة اللحم ولا قيمة لها في الطهي.",
+      "confusion": "يفرز Mycena haematopus أيضًا عصارة عند كسره، لكنها حمراء داكنة بلون الدم؛ وينمو في عناقيد على الجذوع المقطوعة والجذوع الملقاة، وله قبعة بنية نبيذية داكنة ذات حافة مسننة دقيقًا. أما Mycena inclinata فينمو في عناقيد كثيفة على جذوع البلوط المقطوعة، وتصبح ساقه بنية برتقالية نحو القاعدة، لكنه لا يفرز أي عصارة. وللفطر Mycena polygramma قبعة رمادية وساق رمادية فضية مخددة طوليًا، ولا عصارة له كذلك.",
+      "notes": "العصارة البرتقالية بلون الزعفران والبقع البرتقالية على القبعة والصفائح والساق الصفراء إلى البرتقالية تجعله من أسهل أنواع جنس Mycena تمييزًا في الطبيعة. ويتبع انتشاره في أوروبا إلى حد كبير انتشار الزان. وتقع معظم السجلات الأوروبية بين أغسطس ونوفمبر، وتبلغ ذروتها في أكتوبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка, стройна гъба от буковите гори с конична до звънчевидна, сиво-кафява шапка и дълго, тънко пънче, жълтеникаво отгоре и ярко оранжево до червено-оранжево към основата. Шапката, ламелите и пънчето често са на оранжеви петна, а всяка повредена част веднага отделя шафраново-оранжев млечен сок, който оцветява пръстите. Расте върху паднали, гниещи букови клончета, клони и листна постилка и е разпространена в Европа навсякъде, където расте бук.",
+      "cap": "Шапката е 0,5–2,5 cm в диаметър, отначало конична, после звънчевидна, често с малка заострена или тясна гърбица. Повърхността е гладка, копринена в сухо състояние и прозрачно набраздена почти до центъра. Центърът е тъмно сиво-кафяв до червеникаво- или маслинено-кафяв, а към ръба шапката изсветлява до сивкаво-жълта или белезникава. Често е осеяна с пръснати оранжеви до оранжево-червени петна.",
+      "hymenium": "Ламелите са прираснали с малко низходящо зъбче, доста редки, като 15–20 достигат до пънчето. Те са белезникави до бледосиви и често на оранжеви или оранжево-червени петна, особено при по-старите плодни тела.",
+      "stipe": "Пънчето е дълго 5–12 cm и дебело само 0,1–0,2 cm, цилиндрично, кухо, право или леко извито и доста твърдо. Отгоре е бледо жълтеникаво до сивкаво, а към основата става ярко жълто-оранжево до оранжево-червено. Основата е покрита с белезникави или жълтеникави власинки и често се вкоренява в заровената дървесина. При счупване пънчето отделя обилно шафраново-оранжев млечен сок.",
+      "flesh": "Месото е много тънко и воднисто и при всяко нараняване отделя шафраново-оранжев млечен сок. Мирисът е слаб, понякога на репички или леко на хлор, а вкусът е мек и неотличителен.",
+      "sporePrint": "Споровият отпечатък е бял до кремав. Спорите са елипсоидни, гладки и амилоидни, 7–11 × 4–6 µm.",
+      "habitat": "Сапротроф. Расте поединично, на малки групи или на рехави туфи върху паднали, често частично заровени, гниещи клони, клончета и листа, почти винаги от бук и само рядко от ясен, дъб или други широколистни дървета. Предпочита влажни букови гори на богати на основи или варовити почви. Образува плодни тела от август до ноември, като повечето находки са през септември и октомври.",
+      "uses": "Негодна за консумация. Плодните тела са миниатюрни, с тънко месо и нямат кулинарна стойност.",
+      "confusion": "Mycena haematopus също отделя сок при нараняване, но той е тъмен, кървавочервен; расте на туфи върху пънове и стволове и има тъмна, винено-кафява шапка с фино назъбен ръб. Mycena inclinata расте на гъсти туфи върху дъбови пънове и пънчето ѝ става оранжево-кафяво към основата, но не отделя сок. Mycena polygramma има сива шапка и сребристосиво, надлъжно набраздено пънче и също няма млечен сок.",
+      "notes": "Шафраново-оранжевият млечен сок, оранжевите петна по шапката и ламелите и жълтото до оранжево пънче я правят един от най-лесно разпознаваемите видове от род Mycena в природата. В Европа ареалът ѝ до голяма степен следва ареала на бука. Повечето европейски находки са от август до ноември, с връх през октомври.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Drobná štíhlá helmovka bukových lesů s kuželovitým až zvoncovitým šedohnědým kloboukem a dlouhým tenkým třeněm, který je nahoře nažloutlý a k bázi jasně oranžový až červenooranžový. Klobouk, lupeny i třeň bývají oranžově skvrnité a každá poraněná část ihned roní šafránově oranžové mléko, které barví prsty. Roste na spadaných, tlejících bukových větvičkách, větvích a v opadu a je rozšířená v Evropě všude, kde roste buk.",
+      "cap": "Klobouk má 0,5–2,5 cm v průměru, nejprve je kuželovitý, pak zvoncovitý, často s malým špičatým nebo úzkým hrbolkem. Povrch je hladký, za sucha hedvábný a průsvitně rýhovaný téměř ke středu. Střed je tmavě šedohnědý až červenohnědý nebo olivově hnědý, k okraji klobouk bledne do šedožluté až bělavé. Často je pokryt roztroušenými oranžovými až oranžově červenými skvrnami.",
+      "hymenium": "Lupeny jsou připojené s malým sbíhavým zoubkem, dosti řídké, ke třeni jich dosahuje 15–20. Jsou bělavé až světle šedé a často oranžově nebo oranžově červeně skvrnité, zvláště u starších plodnic.",
+      "stipe": "Třeň je 5–12 cm dlouhý a jen 0,1–0,2 cm tlustý, válcovitý, dutý, rovný nebo mírně prohnutý a dosti tuhý. Nahoře je bledě nažloutlý až šedavý, k bázi přechází do jasně žlutooranžové až oranžově červené. Báze je porostlá bělavými nebo nažloutlými chloupky a často koření v zanořeném dřevě. Po zlomení třeň roní hojné šafránově oranžové mléko.",
+      "flesh": "Dužnina je velmi tenká a vodnatá a při každém poranění roní šafránově oranžové mléko. Vůně je slabá, někdy ředkvičková nebo slabě chlórová, chuť mírná a nevýrazná.",
+      "sporePrint": "Výtrusný prach je bílý až krémový. Výtrusy jsou elipsoidní, hladké a amyloidní, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrofní. Roste jednotlivě, v malých skupinách nebo ve volných trsech na spadaných, často zčásti zanořených tlejících větvích, větvičkách a listech, téměř vždy bukových, jen vzácně jasanových, dubových nebo jiných listnáčů. Dává přednost vlhkým bučinám na bazických nebo vápnitých půdách. Plodnice tvoří od srpna do listopadu, nejvíce nálezů je v září a říjnu.",
+      "uses": "Nejedlá. Plodnice jsou drobné, s tenkou dužninou a nemají kuchyňskou hodnotu.",
+      "confusion": "Helmovka krvonohá (Mycena haematopus) po poranění také roní mléko, to je však tmavě krvavě červené; roste v trsech na pařezech a kmenech a má tmavě vínově hnědý klobouk s jemně zoubkatým okrajem. Helmovka leponohá (Mycena inclinata) roste v hustých trsech na dubových pařezech a její třeň je k bázi oranžově hnědý, mléko však neroní. Helmovka rýhonohá (Mycena polygramma) má šedý klobouk a stříbřitě šedý, podélně rýhovaný třeň a mléko rovněž nemá.",
+      "notes": "Šafránově oranžové mléko, oranžové skvrny na klobouku a lupenech a žlutý až oranžový třeň z ní dělají jednu z nejsnáze poznatelných helmovek v terénu. V Evropě její výskyt do velké míry sleduje rozšíření buku. Většina evropských nálezů pochází z období od srpna do listopadu s vrcholem v říjnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.catalogueoflife.org/data/taxon/44SY6",
+        "https://commons.wikimedia.org/wiki/Mycena_crocata"
+      ],
+      "label": "helmovka šafránová"
+    },
+    "da": {
+      "description": "En lille, slank huesvamp fra bøgeskove med en kegleformet til klokkeformet, gråbrun hat og en lang, tynd stok, der er gullig foroven og klart orange til rødorange mod basis. Hat, lameller og stok er ofte orangeplettede, og enhver beskadiget del udskiller straks en safranorange mælkesaft, der farver fingrene. Den vokser på nedfaldne, rådnende bøgekviste, grene og nedfaldne blade og er udbredt i Europa overalt, hvor bøg vokser.",
+      "cap": "Hatten er 0,5–2,5 cm bred, først kegleformet, siden klokkeformet, ofte med en lille spids eller smal pukkel. Overfladen er glat, silkeagtig i tør tilstand og gennemskinnende stribet næsten ind til midten. Midten er mørkt gråbrun til rødlig eller olivenbrun, og mod randen bliver hatten blegere, gråligt gul til hvidlig. Den er ofte besat med spredte orange til orangerøde pletter.",
+      "hymenium": "Lamellerne er tilvoksede med en lille nedløbende tand, temmelig fjernt stillede, og 15–20 når stokken. De er hvidlige til lysegrå og ofte orange eller orangerødt plettede, især hos ældre frugtlegemer.",
+      "stipe": "Stokken er 5–12 cm lang og kun 0,1–0,2 cm tyk, cylindrisk, hul, lige eller let bøjet og ret stiv. Foroven er den blegt gullig til grålig, og mod basis bliver den klart gulorange til orangerød. Basis er dækket af hvidlige eller gullige hår og rodfæster sig ofte i nedgravet ved. Når stokken brækkes, udskiller den rigeligt safranorange mælkesaft.",
+      "flesh": "Kødet er meget tyndt og vandigt og udskiller safranorange mælkesaft, hvor det beskadiges. Lugten er svag, undertiden af radise eller let af klor, og smagen er mild og uden særpræg.",
+      "sporePrint": "Sporepulveret er hvidt til cremefarvet. Sporerne er ellipsoide, glatte og amyloide, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrof. Den vokser enkeltvis, i små grupper eller i løse knipper på nedfaldne, ofte delvis begravede, rådnende grene, kviste og blade, næsten altid af bøg og kun sjældent af ask, eg eller andre løvtræer. Den foretrækker fugtige bøgeskove på baserig eller kalkholdig bund. Den danner frugtlegemer fra august til november, med de fleste fund i september og oktober.",
+      "uses": "Uspiselig. Frugtlegemerne er bittesmå og tyndkødede og har ingen værdi i køkkenet.",
+      "confusion": "Blødende huesvamp (Mycena haematopus) bløder også ved beskadigelse, men dens mælkesaft er mørk blodrød; den vokser i knipper på stubbe og stammer og har en mørk vinbrun hat med fint takket rand. Mycena inclinata vokser i tætte knipper på egestubbe og har en stok, der bliver orangebrun mod basis, men den udskiller ingen mælkesaft. Mangestribet huesvamp (Mycena polygramma) har en grå hat og en sølvgrå, længdefuret stok og har heller ingen mælkesaft.",
+      "notes": "Den safranorange mælkesaft, de orange pletter på hat og lameller og den gule til orange stok gør den til en af de huesvampe, der er lettest at kende i felten. I Europa følger dens udbredelse stort set bøgens. De fleste europæiske fund falder mellem august og november, med en top i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "gulmælket huesvamp"
+    },
+    "de": {
+      "description": "Ein kleiner, schlanker Helmling der Buchenwälder mit kegeligem bis glockigem, graubraunem Hut und langem, dünnem Stiel, der oben gelblich und zur Basis hin leuchtend orange bis rotorange ist. Hut, Lamellen und Stiel sind oft orange gefleckt, und jede verletzte Stelle gibt sofort eine safranorange Milch ab, die die Finger färbt. Er wächst auf abgefallenen, morschen Buchenzweigen, Ästen und Falllaub und ist in Europa überall verbreitet, wo die Buche wächst.",
+      "cap": "Der Hut ist 0,5–2,5 cm breit, zuerst kegelig, dann glockig, oft mit einem kleinen spitzen oder schmalen Buckel. Die Oberfläche ist glatt, trocken seidig und fast bis zur Mitte durchscheinend gerieft. Die Mitte ist dunkel graubraun bis rötlich- oder olivbraun, zum Rand hin wird der Hut heller, graugelb bis weißlich. Oft ist er mit verstreuten orangen bis orangeroten Flecken besetzt.",
+      "hymenium": "Die Lamellen sind mit einem kleinen herablaufenden Zahn angewachsen, ziemlich entfernt stehend, 15–20 erreichen den Stiel. Sie sind weißlich bis blassgrau und oft orange oder orangerot gefleckt, besonders bei älteren Fruchtkörpern.",
+      "stipe": "Der Stiel ist 5–12 cm lang und nur 0,1–0,2 cm dick, zylindrisch, hohl, gerade oder leicht gebogen und ziemlich steif. Oben ist er blass gelblich bis gräulich, zur Basis hin leuchtend gelborange bis orangerot. Die Basis ist weißlich oder gelblich striegelig und wurzelt oft im vergrabenen Holz. Beim Abbrechen tritt reichlich safranorange Milch aus.",
+      "flesh": "Das Fleisch ist sehr dünn und wässrig und gibt bei jeder Verletzung safranorange Milch ab. Der Geruch ist schwach, manchmal rettichartig oder leicht chlorartig, der Geschmack mild und unauffällig.",
+      "sporePrint": "Das Sporenpulver ist weiß bis cremefarben. Die Sporen sind ellipsoid, glatt und amyloid, 7–11 × 4–6 µm.",
+      "habitat": "Saprotroph. Er wächst einzeln, in kleinen Gruppen oder in lockeren Büscheln auf abgefallenen, oft teilweise vergrabenen, morschen Ästen, Zweigen und Blättern, fast immer von Buche und nur selten von Esche, Eiche oder anderen Laubbäumen. Er bevorzugt luftfeuchte Buchenwälder auf basenreichen oder kalkhaltigen Böden. Die Fruchtkörper erscheinen von August bis November, die meisten Funde stammen aus September und Oktober.",
+      "uses": "Ungenießbar. Die Fruchtkörper sind winzig und dünnfleischig und haben keinen Speisewert.",
+      "confusion": "Der Große Blut-Helmling (Mycena haematopus) blutet bei Verletzung ebenfalls, seine Milch ist aber dunkel blutrot; er wächst büschelig auf Stümpfen und Stämmen und hat einen dunkel weinbraunen Hut mit fein gezähntem Rand. Der Buntstielige Helmling (Mycena inclinata) wächst in dichten Büscheln auf Eichenstümpfen, sein Stiel wird zur Basis hin orangebraun, er gibt aber keine Milch ab. Der Rillstielige Helmling (Mycena polygramma) hat einen grauen Hut und einen silbergrauen, längsgerieften Stiel und ebenfalls keine Milch.",
+      "notes": "Die safranorange Milch, die orangen Flecken auf Hut und Lamellen und der gelb bis orange gefärbte Stiel machen ihn zu einem der am leichtesten erkennbaren Helmlinge im Gelände. In Europa folgt sein Verbreitungsgebiet weitgehend dem der Rotbuche. Die meisten europäischen Funde stammen aus August bis November, mit einem Höhepunkt im Oktober.",
+      "names": [
+        "Gelbmilchender Helmling",
+        "Orangemilchender Helmling"
+      ],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Gelborangemilchender_Helmling",
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "Gelborangemilchender Helmling"
+    },
+    "en": {
+      "description": "A small, slender bonnet of beech woods with a conical to bell-shaped, grey-brown cap and a long, thin stem that is pale yellowish above and bright orange to red-orange toward the base. Cap, gills and stem are often marked with orange spots, and any broken part at once bleeds a saffron-orange latex that stains the fingers. It grows on fallen, decaying beech twigs, branches and leaf litter, and is widespread in Europe wherever beech grows.",
+      "cap": "The cap is 0.5–2.5 cm across, conical at first, then bell-shaped, often with a small pointed or narrow umbo. The surface is smooth, silky when dry and translucently striate almost to the centre. The centre is dark grey-brown to reddish or olive-brown, and the cap becomes paler, greyish yellow to whitish, toward the margin. It is often stained with scattered orange to orange-red spots.",
+      "hymenium": "The gills are adnate with a small decurrent tooth, rather distant, with 15–20 reaching the stem. They are whitish to pale grey and often spotted orange or orange-red, especially in older fruit bodies.",
+      "stipe": "The stipe is 5–12 cm long and only 0.1–0.2 cm thick, cylindrical, hollow, straight or slightly curved and rather stiff. It is pale yellowish to greyish near the top and becomes bright yellow-orange to orange-red toward the base. The base is covered in whitish or yellowish hairs and often roots into the buried wood. When the stipe is broken it exudes plenty of saffron-orange latex.",
+      "flesh": "The flesh is very thin and watery and yields saffron-orange latex wherever it is damaged. The smell is faint, sometimes of radish or slightly chlorine-like, and the taste is mild and not distinctive.",
+      "sporePrint": "The spore print is white to cream. The spores are ellipsoid, smooth and amyloid, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrophic. It grows singly, in small groups or in loose clusters on fallen, often partly buried, decaying branches, twigs and leaves, almost always of beech and only rarely of ash, oak or other broadleaf trees. It favours humid beech woods on base-rich or calcareous soils. It fruits from August to November, with most records in September and October.",
+      "uses": "Inedible. The fruit bodies are tiny and thin-fleshed and have no culinary value.",
+      "confusion": "Mycena haematopus also bleeds when broken, but its latex is dark blood-red and it grows in tufts on stumps and logs, with a dark wine-brown cap and a finely toothed margin. Mycena inclinata grows in dense clusters on oak stumps and has a stem that turns orange-brown toward the base, but it releases no latex. Mycena polygramma has a grey cap and a silvery-grey, lengthwise grooved stem, and it has no latex either.",
+      "notes": "The saffron-orange latex, the orange spots on the cap and gills and the yellow-to-orange stem make it one of the easiest bonnets to recognise in the field. In Europe its range largely follows that of beech. Most European records fall between August and November, with a peak in October.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=169501",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=169501",
+        "https://api.gbif.org/v1/species/2526838",
+        "https://www.wikidata.org/wiki/Q5488778",
+        "https://www.inaturalist.org/taxa/566411",
+        "https://www.nahuby.sk/atlas-hub/Mycena-crocata/prilbicka-safranova/helmovka-safranova/ID540",
+        "https://en.wikipedia.org/wiki/Mycena_crocata",
+        "https://de.wikipedia.org/wiki/Gelborangemilchender_Helmling",
+        "https://pl.wikipedia.org/wiki/Grzyb%C3%B3wka_szafranowa",
+        "https://www.first-nature.com/fungi/mycena-crocata.php",
+        "https://fungiatlas.com/mycena-crocata/",
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "saffrondrop bonnet"
+    },
+    "es": {
+      "description": "Pequeña y esbelta micena de los hayedos, con un sombrero cónico a acampanado, pardo grisáceo, y un pie largo y delgado, amarillento en lo alto y naranja vivo a rojo anaranjado hacia la base. El sombrero, las láminas y el pie suelen tener manchas anaranjadas, y cualquier parte rota exuda enseguida un látex naranja azafrán que mancha los dedos. Crece sobre ramitas, ramas y hojarasca de haya caídas y en descomposición, y está extendida por Europa allí donde crece el haya.",
+      "cap": "El sombrero mide 0,5–2,5 cm de diámetro; primero es cónico y luego acampanado, a menudo con un pequeño mamelón puntiagudo o estrecho. La superficie es lisa, sedosa en seco y estriada por transparencia casi hasta el centro. El centro es pardo grisáceo oscuro a pardo rojizo u oliváceo, y hacia el margen el sombrero palidece, de amarillo grisáceo a blanquecino. A menudo está salpicado de manchas naranjas a rojo anaranjadas.",
+      "hymenium": "Las láminas son adnatas con un pequeño diente decurrente, bastante espaciadas, y 15–20 llegan al pie. Son blanquecinas a gris pálido y a menudo tienen manchas naranjas o rojo anaranjadas, sobre todo en los ejemplares viejos.",
+      "stipe": "El pie mide 5–12 cm de largo y solo 0,1–0,2 cm de grosor; es cilíndrico, hueco, recto o algo curvado y bastante rígido. Arriba es amarillento pálido a grisáceo y hacia la base se vuelve amarillo anaranjado vivo a rojo anaranjado. La base está cubierta de pelos blanquecinos o amarillentos y a menudo se enraíza en la madera enterrada. Al romperse, el pie exuda abundante látex naranja azafrán.",
+      "flesh": "La carne es muy delgada y acuosa y exuda látex naranja azafrán al menor daño. El olor es débil, a veces a rábano o ligeramente a cloro, y el sabor es suave y poco característico.",
+      "sporePrint": "La esporada es blanca a crema. Las esporas son elipsoidales, lisas y amiloides, 7–11 × 4–6 µm.",
+      "habitat": "Saprótrofa. Crece aislada, en pequeños grupos o en matas laxas sobre ramas, ramitas y hojas caídas y en descomposición, a menudo en parte enterradas, casi siempre de haya y solo raramente de fresno, roble u otras frondosas. Prefiere los hayedos húmedos sobre suelos ricos en bases o calizos. Fructifica de agosto a noviembre, con la mayoría de los registros en septiembre y octubre.",
+      "uses": "No comestible. Los ejemplares son diminutos, de carne delgada, y no tienen valor culinario.",
+      "confusion": "La micena sangrante (Mycena haematopus) también sangra al romperse, pero su látex es rojo sangre oscuro; crece en matas sobre tocones y troncos y tiene un sombrero pardo vinoso oscuro con el margen finamente dentado. Mycena inclinata crece en matas densas sobre tocones de roble y tiene un pie que se vuelve pardo anaranjado hacia la base, pero no exuda látex. Mycena polygramma tiene el sombrero gris y el pie gris plateado, surcado a lo largo, y tampoco tiene látex.",
+      "notes": "El látex naranja azafrán, las manchas anaranjadas en el sombrero y las láminas y el pie amarillo a naranja la convierten en una de las micenas más fáciles de reconocer en el campo. En Europa su área sigue en gran medida la del haya. La mayoría de los registros europeos se sitúan entre agosto y noviembre, con un máximo en octubre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike, sale pöögimetsade mütsik, millel on kooniline kuni kellukjas hallikaspruun kübar ja pikk, peenike jalg, mis on ülalt kollakas ning aluse poole erkoranž kuni punakasoranž. Kübar, eoslehed ja jalg on sageli oranžilaigulised ning iga vigastatud koht eritab kohe safranoranži piimmahla, mis värvib sõrmi. Ta kasvab mahalangenud, kõdunevatel pöögiokstel, -raagudel ja lehevarisel ning on Euroopas levinud kõikjal, kus kasvab pöök.",
+      "cap": "Kübar on 0,5–2,5 cm lai, algul kooniline, hiljem kellukjas, sageli väikese terava või kitsa küüruga. Pind on sile, kuivalt siidjas ja peaaegu keskkohani läbikumavalt vaoline. Keskosa on tumehallikaspruun kuni punakas- või oliivpruun ning serva poole muutub kübar heledamaks, hallikaskollaseks kuni valkjaks. Sageli on sellel hajusaid oranže kuni oranžikaspunaseid laike.",
+      "hymenium": "Eoslehed on kinnitunud väikese alla jookseva hambaga, üsna hõredad, ja jalani ulatub neid 15–20. Need on valkjad kuni helehallid ja sageli oranžilt või oranžikaspunaselt laigulised, eriti vanematel viljakehadel.",
+      "stipe": "Jalg on 5–12 cm pikk ja ainult 0,1–0,2 cm jäme, silindriline, õõnes, sirge või veidi kõver ja üsna jäik. Ülaosas on see kahvatult kollakas kuni hallikas ning aluse poole muutub erekollakasoranžiks kuni oranžikaspunaseks. Alus on kaetud valkjate või kollakate karvadega ja juurdub sageli maetud puidus. Murdmisel eritab jalg rikkalikult safranoranži piimmahla.",
+      "flesh": "Viljaliha on väga õhuke ja vesine ning eritab igast vigastatud kohast safranoranži piimmahla. Lõhn on nõrk, mõnikord rõika- või kergelt kloorilõhnaline, maitse mahe ja iseloomutu.",
+      "sporePrint": "Eoste kogum on valge kuni kreemjas. Eosed on ellipsoidsed, siledad ja amüloidsed, 7–11 × 4–6 µm.",
+      "habitat": "Saprotroof. Kasvab üksikult, väikeste rühmadena või hõredate kogumikena mahalangenud, sageli osaliselt maetud, kõdunevatel okstel, raagudel ja lehtedel, peaaegu alati pöögil ja vaid harva saarel, tammel või muudel lehtpuudel. Eelistab niiskeid pöögimetsi aluselistel või lubjarikastel muldadel. Viljakehi moodustab augustist novembrini, kõige rohkem leide on septembris ja oktoobris.",
+      "uses": "Söögiks kõlbmatu. Viljakehad on pisikesed ja õhukese viljalihaga ega oma toiduväärtust.",
+      "confusion": "Verimütsik (Mycena haematopus) eritab vigastamisel samuti piimmahla, kuid see on tume verepunane; ta kasvab kogumikena kändudel ja tüvedel ning tal on tume veinpruun, peenelt hambulise servaga kübar. Kobarmütsik (Mycena inclinata) kasvab tihedate kobaratena tammekändudel ja tema jalg muutub aluse poole oranžikaspruuniks, kuid piimmahla ta ei erita. Vagujalg-mütsikul (Mycena polygramma) on hall kübar ja hõbehall, pikivaoline jalg ning ka temal puudub piimmahl.",
+      "notes": "Safranoranž piimmahl, oranžid laigud kübaral ja eoslehtedel ning kollasest oranžini jalg teevad temast ühe kõige kergemini äratuntava mütsiku looduses. Euroopas järgib tema levila suures osas pöögi levilat. Enamik Euroopa leide pärineb augustist novembrini, tipuga oktoobris.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fa": {
+      "description": "قارچی کوچک و باریک از جنگل‌های راش با کلاهکی مخروطی تا زنگوله‌ای به رنگ قهوه‌ای خاکستری و پایه‌ای بلند و نازک که در بالا زردفام و به سوی قاعده نارنجی روشن تا نارنجی متمایل به سرخ است. کلاهک، تیغه‌ها و پایه اغلب لکه‌های نارنجی دارند و هر بخشی که بشکند بی‌درنگ شیرابه‌ای نارنجی به رنگ زعفران بیرون می‌دهد که انگشتان را رنگی می‌کند. روی سرشاخه‌ها، شاخه‌ها و لاشبرگ افتاده و در حال پوسیدن راش می‌روید و در اروپا هر جا که راش می‌روید گسترده است.",
+      "cap": "قطر کلاهک ۰٫۵–۲٫۵ سانتی‌متر است؛ نخست مخروطی و سپس زنگوله‌ای است و اغلب برآمدگی کوچک نوک‌تیز یا باریکی دارد. سطح آن صاف، در حالت خشک ابریشمی و تقریباً تا مرکز به‌طور نیمه‌شفاف خط‌دار است. مرکز آن قهوه‌ای خاکستری تیره تا قهوه‌ای مایل به سرخ یا زیتونی است و کلاهک به سوی لبه کم‌رنگ‌تر و زرد خاکستری تا سفیدفام می‌شود. اغلب با لکه‌های پراکنده نارنجی تا نارنجی سرخ پوشیده است.",
+      "hymenium": "تیغه‌ها با دندانه‌ای کوچک و پایین‌رونده به پایه چسبیده‌اند، نسبتاً از هم دورند و ۱۵–۲۰ تیغه به پایه می‌رسند. سفیدفام تا خاکستری کم‌رنگ‌اند و اغلب لکه‌های نارنجی یا نارنجی سرخ دارند، به‌ویژه در اندام‌های بارده مسن‌تر.",
+      "stipe": "پایه ۵–۱۲ سانتی‌متر طول و تنها ۰٫۱–۰٫۲ سانتی‌متر ضخامت دارد، استوانه‌ای، توخالی، راست یا اندکی خمیده و نسبتاً سفت است. در بالا زردفام کم‌رنگ تا خاکستری است و به سوی قاعده زرد نارنجی روشن تا نارنجی سرخ می‌شود. قاعده با کرک‌های سفیدفام یا زردفام پوشیده است و اغلب در چوب مدفون ریشه می‌دواند. وقتی پایه بشکند شیرابه نارنجی زعفرانی فراوانی بیرون می‌دهد.",
+      "flesh": "گوشت بسیار نازک و آبکی است و با هر آسیبی شیرابه نارنجی زعفرانی بیرون می‌دهد. بوی آن ضعیف است، گاهی شبیه تربچه یا کمی شبیه کلر، و مزه‌اش ملایم و بی‌ویژگی است.",
+      "sporePrint": "اثر هاگ سفید تا کرم است. هاگ‌ها بیضوی، صاف و آمیلوئید و به اندازه ۷–۱۱ × ۴–۶ میکرومترند.",
+      "habitat": "ساپروتروف. به‌صورت تکی، در گروه‌های کوچک یا دسته‌های شل روی شاخه‌ها، سرشاخه‌ها و برگ‌های افتاده و در حال پوسیدن، که اغلب تا اندازه‌ای مدفون‌اند، می‌روید؛ تقریباً همیشه روی راش و تنها به‌ندرت روی زبان‌گنجشک، بلوط یا دیگر درختان پهن‌برگ. جنگل‌های مرطوب راش را بر خاک‌های غنی از باز یا آهکی ترجیح می‌دهد. از اوت تا نوامبر بار می‌دهد و بیشتر یافته‌ها در سپتامبر و اکتبر است.",
+      "uses": "خوراکی نیست. اندام‌های بارده بسیار کوچک و کم‌گوشت‌اند و ارزش خوراکی ندارند.",
+      "confusion": "کلاه‌پارچه‌ای شرابی (Mycena haematopus) نیز با آسیب‌دیدن شیرابه بیرون می‌دهد، اما شیرابه‌اش سرخ تیره مانند خون است؛ به‌صورت دسته‌ای روی کنده‌ها و تنه‌ها می‌روید و کلاهکی قهوه‌ای شرابی تیره با لبه‌ای ریزدندانه دارد. کلاه‌پارچه‌ای خوشه‌ای (Mycena inclinata) به‌صورت دسته‌های انبوه روی کنده‌های بلوط می‌روید و پایه‌اش به سوی قاعده قهوه‌ای نارنجی می‌شود، اما شیرابه بیرون نمی‌دهد. Mycena polygramma کلاهکی خاکستری و پایه‌ای خاکستری نقره‌ای با شیارهای طولی دارد و آن هم شیرابه ندارد.",
+      "notes": "شیرابه نارنجی زعفرانی، لکه‌های نارنجی روی کلاهک و تیغه‌ها و پایه زرد تا نارنجی آن را به یکی از آسان‌ترین گونه‌های سرده Mycena برای شناسایی در طبیعت تبدیل می‌کند. در اروپا پراکنش آن تا اندازه زیادی از پراکنش راش پیروی می‌کند. بیشتر یافته‌های اروپایی بین اوت و نوامبر است و اوج آن در اکتبر است.",
+      "names": [],
+      "sourceUrls": [
+        "https://fa.wikipedia.org/wiki/%DA%A9%D9%84%D8%A7%D9%87%E2%80%8C%D9%BE%D8%A7%D8%B1%DA%86%D9%87%E2%80%8C%D8%A7%DB%8C_%D8%B2%D8%B9%D9%81%D8%B1%D8%A7%D9%86%DB%8C"
+      ],
+      "label": "کلاه‌پارچه‌ای زعفرانی"
+    },
+    "fi": {
+      "description": "Pieni, hoikka pyökkimetsien hiippo, jolla on kartiomainen tai kellomainen harmaanruskea lakki ja pitkä, ohut jalka, joka on yläosastaan kellertävä ja tyveä kohti kirkkaan oranssi tai punaoranssi. Lakissa, heltoissa ja jalassa on usein oransseja täpliä, ja jokainen vioittunut kohta erittää heti sahraminoranssia maitiaisnestettä, joka värjää sormet. Se kasvaa pudonneilla, lahoavilla pyökin oksilla, risuilla ja lehtikarikkeessa ja on yleinen Euroopassa kaikkialla, missä pyökkiä kasvaa.",
+      "cap": "Lakki on 0,5–2,5 cm leveä, aluksi kartiomainen, sitten kellomainen, usein pienen terävän tai kapean kyttyrän kera. Pinta on sileä, kuivana silkkinen ja läpikuultavasti juovainen lähes keskustaan asti. Keskusta on tumman harmaanruskea tai punertavan- tai oliivinruskea, ja reunaa kohti lakki vaalenee harmaankeltaiseksi tai valkeahkoksi. Siinä on usein hajanaisia oransseja tai oranssinpunaisia täpliä.",
+      "hymenium": "Heltat ovat kiinnittyneet pienellä alas jatkuvalla hampaalla, melko harvat, ja 15–20 ulottuu jalkaan. Ne ovat valkeahkoja tai vaaleanharmaita ja usein oranssi- tai oranssinpunatäpläisiä, etenkin vanhemmissa itiöemissä.",
+      "stipe": "Jalka on 5–12 cm pitkä ja vain 0,1–0,2 cm paksu, lieriömäinen, ontto, suora tai hieman kaartuva ja melko jäykkä. Yläosastaan se on vaalean kellertävä tai harmahtava, ja tyveä kohti se muuttuu kirkkaan keltaoranssiksi tai oranssinpunaiseksi. Tyvi on valkeahkojen tai kellertävien karvojen peittämä ja juurtuu usein maahan hautautuneeseen puuhun. Katkaistaessa jalasta tihkuu runsaasti sahraminoranssia maitiaisnestettä.",
+      "flesh": "Malto on hyvin ohut ja vetinen, ja siitä tihkuu sahraminoranssia maitiaisnestettä, missä se vioittuu. Haju on heikko, joskus retiisimäinen tai lievästi kloorimainen, ja maku mieto ja tavanomainen.",
+      "sporePrint": "Itiöjauhe on valkoinen tai kermanvärinen. Itiöt ovat ellipsoidisia, sileitä ja amyloideja, 7–11 × 4–6 µm.",
+      "habitat": "Lahottaja (saprotrofi). Se kasvaa yksittäin, pieninä ryhminä tai väljinä kimppuina pudonneilla, usein osittain hautautuneilla, lahoavilla oksilla, risuilla ja lehdillä, lähes aina pyökin ja vain harvoin saarnen, tammen tai muiden lehtipuiden. Se suosii kosteita pyökkimetsiä emäksisillä tai kalkkipitoisilla mailla. Itiöemiä muodostuu elokuusta marraskuuhun, ja eniten havaintoja on syys- ja lokakuussa.",
+      "uses": "Syötäväksi kelpaamaton. Itiöemät ovat pienen pieniä ja ohutmaltoisia, eikä niillä ole ruokasieniarvoa.",
+      "confusion": "Hurmehiippo (Mycena haematopus) vuotaa myös vioittuessaan, mutta sen maitiaisneste on tumman verenpunaista; se kasvaa kimppuina kannoilla ja rungoilla, ja sillä on tumma viininruskea lakki, jonka reuna on hienosti hammastunut. Tammihiippo (Mycena inclinata) kasvaa tiheinä kimppuina tammen kannoilla, ja sen jalka muuttuu tyveä kohti oranssinruskeaksi, mutta siitä ei tihku maitiaisnestettä. Tinahiipolla (Mycena polygramma) on harmaa lakki ja hopeanharmaa, pitkittäin uurteinen jalka, eikä sekään erita maitiaisnestettä.",
+      "notes": "Sahraminoranssi maitiaisneste, oranssit täplät lakissa ja heltoissa sekä keltaisesta oranssiin vaihtuva jalka tekevät siitä yhden helpoimmin maastossa tunnistettavista hiipoista. Euroopassa sen levinneisyys seuraa pitkälti pyökin levinneisyyttä. Useimmat eurooppalaiset havainnot ovat elo–marraskuulta, ja huippu on lokakuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.inaturalist.org/taxa/566411"
+      ],
+      "label": "sahramihiippo"
+    },
+    "fr": {
+      "description": "Petite mycène élancée des hêtraies, au chapeau conique à campanulé, gris-brun, et au long pied grêle, jaunâtre en haut et orange vif à rouge orangé vers la base. Le chapeau, les lames et le pied sont souvent tachés d'orange, et toute partie cassée laisse aussitôt couler un lait orange safran qui tache les doigts. Elle pousse sur les brindilles, les branches et la litière de hêtre tombées et pourrissantes, et elle est répandue en Europe partout où pousse le hêtre.",
+      "cap": "Le chapeau mesure 0,5–2,5 cm de diamètre ; d'abord conique, il devient campanulé, souvent avec un petit mamelon pointu ou étroit. La surface est lisse, soyeuse par temps sec et striée par transparence presque jusqu'au centre. Le centre est gris-brun foncé à brun rougeâtre ou olivâtre, et le chapeau pâlit vers la marge, jaune grisâtre à blanchâtre. Il est souvent parsemé de taches orange à rouge orangé.",
+      "hymenium": "Les lames sont adnées avec une petite dent décurrente, assez espacées, et 15–20 atteignent le pied. Elles sont blanchâtres à gris pâle et souvent tachées d'orange ou de rouge orangé, surtout sur les sporophores âgés.",
+      "stipe": "Le pied mesure 5–12 cm de long et seulement 0,1–0,2 cm d'épaisseur ; il est cylindrique, creux, droit ou légèrement courbé et assez raide. Il est jaunâtre pâle à grisâtre en haut et devient jaune orangé vif à rouge orangé vers la base. La base est couverte de poils blanchâtres ou jaunâtres et s'enracine souvent dans le bois enfoui. Cassé, le pied exsude un lait orange safran abondant.",
+      "flesh": "La chair est très mince et aqueuse et laisse couler un lait orange safran à chaque blessure. L'odeur est faible, parfois de radis ou légèrement chlorée, et la saveur est douce et sans particularité.",
+      "sporePrint": "La sporée est blanche à crème. Les spores sont ellipsoïdes, lisses et amyloïdes, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrophe. Elle pousse isolément, en petits groupes ou en touffes lâches sur des branches, des brindilles et des feuilles tombées et pourrissantes, souvent en partie enfouies, presque toujours de hêtre et seulement rarement de frêne, de chêne ou d'autres feuillus. Elle préfère les hêtraies humides sur sols riches en bases ou calcaires. Elle fructifie d'août à novembre, la plupart des observations datant de septembre et d'octobre.",
+      "uses": "Non comestible. Les sporophores sont minuscules, à chair mince, et n'ont aucun intérêt culinaire.",
+      "confusion": "La mycène à pied rouge (Mycena haematopus) saigne aussi quand on la casse, mais son lait est rouge sang foncé ; elle pousse en touffes sur les souches et les troncs et possède un chapeau brun vineux foncé à marge finement dentée. La mycène inclinée (Mycena inclinata) pousse en touffes serrées sur les souches de chêne et a un pied qui devient brun orangé vers la base, mais elle ne laisse couler aucun lait. La mycène à pied strié (Mycena polygramma) a un chapeau gris et un pied gris argenté, sillonné dans la longueur, et n'a pas de lait non plus.",
+      "notes": "Le lait orange safran, les taches orange sur le chapeau et les lames et le pied jaune à orange en font l'une des mycènes les plus faciles à reconnaître sur le terrain. En Europe, son aire suit dans une large mesure celle du hêtre. La plupart des observations européennes se situent entre août et novembre, avec un pic en octobre.",
+      "names": [
+        "mycène safran",
+        "mycène à lait orangé"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.catalogueoflife.org/data/taxon/44SY6"
+      ],
+      "label": "mycène dorée"
+    },
+    "he": {
+      "description": "פטרייה קטנה ודקיקה של יערות אשור, עם כובע חרוטי עד פעמוני בצבע חום־אפור ועם רגל ארוכה ודקה, צהבהבה בחלקה העליון וכתומה עזה עד כתומה־אדמדמה לכיוון הבסיס. הכובע, הזימים והרגל מנוקדים לעתים קרובות בכתמים כתומים, וכל חלק שנשבר מפריש מיד שרף חלבי כתום כזעפרן המכתים את האצבעות. היא גדלה על זרדים, ענפים ושלכת של אשור שנפלו ונרקבים, ונפוצה באירופה בכל מקום שבו גדל האשור.",
+      "cap": "קוטר הכובע 0.5–2.5 ס״מ; בתחילה הוא חרוטי ואחר כך פעמוני, ולעתים קרובות יש בו גבשושית קטנה, מחודדת או צרה. פני השטח חלקים, משיים במצב יבש ומפוספסים בשקיפות כמעט עד המרכז. המרכז חום־אפור כהה עד חום־אדמדם או חום־זיתי, ולכיוון השוליים הכובע מחוויר לצהוב־אפרפר עד לבנבן. לעתים קרובות הוא מנוקד בכתמים פזורים כתומים עד כתומים־אדומים.",
+      "hymenium": "הזימים מחוברים לרגל בשן קטנה יורדת, מרווחים למדי, ו־15–20 מהם מגיעים לרגל. הם לבנבנים עד אפורים בהירים ולעתים קרובות מוכתמים בכתום או בכתום־אדום, במיוחד בגופי פרי מבוגרים.",
+      "stipe": "הרגל באורך 5–12 ס״מ ובעובי 0.1–0.2 ס״מ בלבד, גלילית, חלולה, ישרה או מעט מעוקלת ונוקשה למדי. בחלקה העליון היא צהבהבה חיוורת עד אפרפרה, ולכיוון הבסיס היא הופכת לצהובה־כתומה עזה עד כתומה־אדומה. הבסיס מכוסה בשערות לבנבנות או צהבהבות ולעתים קרובות משתרש בעץ הקבור. כשהרגל נשברת היא מפרישה שפע של שרף חלבי כתום כזעפרן.",
+      "flesh": "הבשר דק מאוד ומימי ומפריש שרף חלבי כתום כזעפרן בכל פגיעה. הריח חלש, לעתים של צנונית או מעט של כלור, והטעם עדין ולא מיוחד.",
+      "sporePrint": "טביעת הנבגים לבנה עד שמנתית. הנבגים אליפסואידיים, חלקים ועמילואידיים, 7–11 × 4–6 מיקרומטר.",
+      "habitat": "ספרוטרופית. גדלה ביחידות, בקבוצות קטנות או באשכולות רפויים על ענפים, זרדים ועלים שנפלו ונרקבים, לעתים קרובות קבורים בחלקם, כמעט תמיד של אשור ורק לעתים רחוקות של מילה, אלון או עצים רחבי עלים אחרים. היא מעדיפה יערות אשור לחים על קרקעות עשירות בבסיסים או גירניות. גופי הפרי מופיעים מאוגוסט עד נובמבר, ורוב התצפיות הן בספטמבר ובאוקטובר.",
+      "uses": "אינה ראויה למאכל. גופי הפרי זעירים ודקי בשר ואין להם ערך קולינרי.",
+      "confusion": "פטרה מדממת (Mycena haematopus) מפרישה גם היא נוזל כשהיא נפגעת, אך השרף שלה אדום־דם כהה; היא גדלה באשכולות על גדמים וגזעים, וכובעה חום־יין כהה עם שוליים משוננים דק. Mycena inclinata גדלה באשכולות צפופים על גדמי אלון, ורגלה הופכת חומה־כתומה לכיוון הבסיס, אך היא אינה מפרישה שרף. ל־Mycena polygramma כובע אפור ורגל אפורה־כסופה עם חריצים לאורכה, וגם לה אין שרף חלבי.",
+      "notes": "השרף החלבי הכתום כזעפרן, הכתמים הכתומים על הכובע ועל הזימים והרגל הצהובה עד הכתומה הופכים אותה לאחת ממיני Mycena הקלים ביותר לזיהוי בשטח. באירופה תפוצתה חופפת במידה רבה את תפוצת האשור. רוב התצפיות באירופה הן בין אוגוסט לנובמבר, עם שיא באוקטובר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "बीच वनों का एक छोटा, पतला कवक, जिसकी छतरी शंक्वाकार से घंटीनुमा और भूरी-धूसर होती है और डंठल लंबा व पतला होता है, जो ऊपर पीलापन लिए और आधार की ओर चटक नारंगी से लाल-नारंगी होता है। छतरी, गलफड़े और डंठल पर अक्सर नारंगी धब्बे होते हैं, और कोई भी हिस्सा टूटते ही केसरिया-नारंगी दूधिया रस छोड़ता है जो उँगलियों पर रंग छोड़ देता है। यह गिरी हुई, सड़ती बीच की टहनियों, शाखाओं और पत्तियों के ढेर पर उगता है और यूरोप में जहाँ भी बीच उगता है वहाँ व्यापक रूप से मिलता है।",
+      "cap": "छतरी 0.5–2.5 cm चौड़ी होती है, पहले शंक्वाकार और फिर घंटीनुमा, अक्सर एक छोटे नुकीले या संकरे उभार के साथ। सतह चिकनी, सूखने पर रेशमी और लगभग बीच तक पारभासी धारियों वाली होती है। बीच का भाग गहरा भूरा-धूसर से लालिमा या जैतूनी भूरा होता है, और किनारे की ओर छतरी हल्की होकर धूसर-पीली से सफ़ेद-सी हो जाती है। अक्सर इस पर बिखरे हुए नारंगी से नारंगी-लाल धब्बे होते हैं।",
+      "hymenium": "गलफड़े एक छोटे नीचे उतरते दाँत के साथ डंठल से जुड़े होते हैं, काफ़ी दूर-दूर होते हैं, और 15–20 डंठल तक पहुँचते हैं। ये सफ़ेद-से से हल्के धूसर होते हैं और अक्सर नारंगी या नारंगी-लाल धब्बेदार होते हैं, विशेषकर पुराने फलनकायों में।",
+      "stipe": "डंठल 5–12 cm लंबा और केवल 0.1–0.2 cm मोटा, बेलनाकार, खोखला, सीधा या थोड़ा मुड़ा और काफ़ी कड़ा होता है। ऊपर यह हल्का पीलापन लिए से धूसर होता है और आधार की ओर चटक पीला-नारंगी से नारंगी-लाल हो जाता है। आधार सफ़ेद-से या पीले रोयों से ढका होता है और अक्सर दबी हुई लकड़ी में जड़ जमाता है। टूटने पर डंठल भरपूर केसरिया-नारंगी दूधिया रस छोड़ता है।",
+      "flesh": "गूदा बहुत पतला और पनीला होता है और हर चोट पर केसरिया-नारंगी दूधिया रस छोड़ता है। गंध हल्की होती है, कभी मूली जैसी या हल्की क्लोरीन जैसी, और स्वाद हल्का व साधारण होता है।",
+      "sporePrint": "बीजाणु छाप सफ़ेद से क्रीम रंग की होती है। बीजाणु दीर्घवृत्ताकार, चिकने और एमिलॉइड होते हैं, 7–11 × 4–6 µm।",
+      "habitat": "मृतोपजीवी। यह अकेले, छोटे समूहों में या ढीले गुच्छों में गिरी हुई, अक्सर आंशिक रूप से दबी, सड़ती शाखाओं, टहनियों और पत्तियों पर उगता है, लगभग हमेशा बीच की और केवल कभी-कभार ऐश, ओक या अन्य चौड़ी पत्ती वाले पेड़ों की। यह क्षारीय या चूनेदार मिट्टी वाले नम बीच वनों को पसंद करता है। इसके फलनकाय अगस्त से नवंबर तक निकलते हैं, और अधिकांश अभिलेख सितंबर और अक्टूबर के हैं।",
+      "uses": "खाने योग्य नहीं। फलनकाय बहुत छोटे और पतले गूदे वाले होते हैं और इनका कोई पाक-मूल्य नहीं है।",
+      "confusion": "Mycena haematopus भी टूटने पर रस छोड़ता है, लेकिन उसका रस गहरा खून-सा लाल होता है; यह ठूँठों और तनों पर गुच्छों में उगता है और इसकी छतरी गहरी वाइन-भूरी होती है जिसका किनारा बारीक दाँतेदार होता है। Mycena inclinata ओक के ठूँठों पर घने गुच्छों में उगता है और इसका डंठल आधार की ओर नारंगी-भूरा हो जाता है, पर यह कोई रस नहीं छोड़ता। Mycena polygramma की छतरी धूसर और डंठल चाँदी-सा धूसर व लंबाई में खाँचेदार होता है, और इसमें भी रस नहीं होता।",
+      "notes": "केसरिया-नारंगी दूधिया रस, छतरी और गलफड़ों पर नारंगी धब्बे और पीले से नारंगी डंठल इसे मैदान में पहचानने में सबसे आसान Mycena प्रजातियों में से एक बनाते हैं। यूरोप में इसका वितरण बड़े पैमाने पर बीच के वितरण का अनुसरण करता है। अधिकांश यूरोपीय अभिलेख अगस्त से नवंबर के बीच के हैं, और अक्टूबर में सबसे अधिक होते हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Sitna, vitka gljiva bukovih šuma sa stožastim do zvonolikim, sivosmeđim šeširom i dugim, tankim stručkom koji je gore žućkast, a prema dnu žarko narančast do crvenonarančast. Šešir, listići i stručak često su narančasto pjegavi, a svaki oštećeni dio odmah izlučuje šafranasto narančasto mlijeko koje boji prste. Raste na otpalim, trulim bukovim grančicama, granama i listincu te je rasprostranjena u Europi svugdje gdje raste bukva.",
+      "cap": "Šešir je promjera 0,5–2,5 cm, u početku stožast, zatim zvonolik, često s malom šiljastom ili uskom grbicom. Površina je glatka, kad je suha svilenkasta i prozirno prugasta gotovo do sredine. Sredina je tamno sivosmeđa do crvenkasto ili maslinasto smeđa, a prema rubu šešir blijedi do sivožućkaste ili bjelkaste boje. Često je posut raštrkanim narančastim do narančastocrvenim pjegama.",
+      "hymenium": "Listići su prirasli s malim silaznim zupcem, prilično rijetki, do stručka ih dopire 15–20. Bjelkasti su do svijetlosivi i često narančasto ili narančastocrveno pjegavi, osobito kod starijih plodišta.",
+      "stipe": "Stručak je dug 5–12 cm i debeo samo 0,1–0,2 cm, valjkast, šupalj, ravan ili blago zakrivljen i prilično krut. Gore je blijedo žućkast do sivkast, a prema dnu prelazi u žarko žutonarančastu do narančastocrvenu boju. Dno je obraslo bjelkastim ili žućkastim dlačicama i često se ukorjenjuje u zakopanom drvu. Kad se prelomi, stručak izlučuje obilje šafranasto narančastog mlijeka.",
+      "flesh": "Meso je vrlo tanko i vodenasto te pri svakom oštećenju izlučuje šafranasto narančasto mlijeko. Miris je slab, ponekad na rotkvicu ili blago na klor, a okus blag i neupadljiv.",
+      "sporePrint": "Otisak spora bijel je do krem. Spore su elipsoidne, glatke i amiloidne, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrofna. Raste pojedinačno, u malim skupinama ili u rahlim busenima na otpalim, često djelomično zakopanim, trulim granama, grančicama i lišću, gotovo uvijek bukve, a tek rijetko jasena, hrasta ili drugih listača. Voli vlažne bukove šume na bazičnim ili vapnenačkim tlima. Plodišta razvija od kolovoza do studenoga, a najviše je nalaza u rujnu i listopadu.",
+      "uses": "Nejestiva. Plodišta su sitna, tankog mesa i nemaju kulinarsku vrijednost.",
+      "confusion": "Mycena haematopus također izlučuje mlijeko kad se ošteti, ali je ono tamno krvavocrveno; raste u busenima na panjevima i deblima te ima taman, vinskosmeđ šešir s fino nazubljenim rubom. Mycena inclinata raste u gustim busenima na hrastovim panjevima, a stručak joj je prema dnu narančastosmeđ, no ne izlučuje mlijeko. Mycena polygramma ima sivi šešir i srebrnastosivi, uzdužno izbrazdani stručak te također nema mlijeka.",
+      "notes": "Šafranasto narančasto mlijeko, narančaste pjege na šeširu i listićima te žut do narančast stručak čine je jednom od vrsta roda Mycena koje se na terenu najlakše prepoznaju. U Europi njezina rasprostranjenost uglavnom prati rasprostranjenost bukve. Većina europskih nalaza potječe iz razdoblja od kolovoza do studenoga, s vrhuncem u listopadu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Kis termetű, karcsú kígyógomba a bükkösökből, kúpos vagy harang alakú, szürkésbarna kalappal és hosszú, vékony tönkkel, amely fent sárgás, a töve felé élénk narancssárga vagy vörösnarancs. A kalap, a lemezek és a tönk gyakran narancsszínű foltos, és bármely sérült része azonnal sáfránynarancs tejnedvet ereszt, amely megfesti az ujjakat. Lehullott, korhadó bükkgallyakon, ágakon és lombavaron nő, és Európában mindenütt elterjedt, ahol bükk nő.",
+      "cap": "A kalap 0,5–2,5 cm széles, eleinte kúpos, később harang alakú, gyakran kis hegyes vagy keskeny púppal. Felülete sima, szárazon selymes, és majdnem a közepéig áttetszően bordás. Közepe sötét szürkésbarna vagy vörösesbarna, olívbarna, a széle felé a kalap kifakul, szürkéssárga vagy fehéres lesz. Gyakran szórtan narancsszínű vagy narancsvörös foltok tarkítják.",
+      "hymenium": "A lemezek kis lefutó foggal tönkhöz nőttek, elég ritkán állnak, és 15–20 éri el a tönköt. Fehéresek vagy halványszürkék, és gyakran narancs- vagy narancsvörös foltosak, főleg az idősebb terméstesteken.",
+      "stipe": "A tönk 5–12 cm hosszú és csak 0,1–0,2 cm vastag, hengeres, üreges, egyenes vagy kissé hajlott és meglehetősen merev. Fent halványsárgás vagy szürkés, a töve felé élénk sárgásnarancs vagy narancsvörös lesz. Töve fehéres vagy sárgás szőrökkel borított, és gyakran begyökerezik a földbe temetett fába. Ha eltörik, bőségesen ereszt sáfránynarancs tejnedvet.",
+      "flesh": "A hús nagyon vékony és vizenyős, és minden sérüléskor sáfránynarancs tejnedvet ereszt. Szaga gyenge, néha retekre vagy enyhén klórra emlékeztet, íze enyhe, jellegtelen.",
+      "sporePrint": "A spórapor fehér vagy krémszínű. A spórák ellipszoid alakúak, simák és amiloidok, 7–11 × 4–6 µm-esek.",
+      "habitat": "Szaprotróf. Magányosan, kis csoportokban vagy laza csomókban nő lehullott, gyakran részben földbe temetett, korhadó ágakon, gallyakon és leveleken, szinte mindig bükkön, és csak ritkán kőrisen, tölgyön vagy más lombos fán. A párás, bázisokban gazdag vagy meszes talajú bükkösöket kedveli. Augusztustól novemberig terem, a legtöbb előfordulás szeptemberre és októberre esik.",
+      "uses": "Nem ehető. A terméstestek aprók, vékony húsúak, konyhai értékük nincs.",
+      "confusion": "A vérző kígyógomba (Mycena haematopus) sérüléskor szintén nedvet ereszt, de az sötét vérvörös; csokrosan nő tuskókon és törzseken, és sötét borbarna kalapja finoman fogazott szélű. A cifra kígyógomba (Mycena inclinata) sűrű csokrokban nő tölgytuskókon, tönkje a töve felé narancsbarna, de tejnedvet nem ereszt. A barázdálttönkű kígyógomba (Mycena polygramma) kalapja szürke, tönkje ezüstszürke, hosszanti barázdás, és neki sincs tejnedve.",
+      "notes": "A sáfránynarancs tejnedv, a kalapon és a lemezeken lévő narancsszínű foltok és a sárga–narancs tönk a terepen az egyik legkönnyebben felismerhető kígyógombává teszik. Európában elterjedése nagyrészt a bükkét követi. Az európai előfordulások többsége augusztus és november közé esik, októberi csúccsal.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/S%C3%A1rgatej%C5%B1_k%C3%ADgy%C3%B3gomba",
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "sárgatejű kígyógomba"
+    },
+    "id": {
+      "description": "Jamur kecil dan ramping dari hutan beech dengan tudung kerucut hingga berbentuk lonceng berwarna cokelat keabu-abuan dan tangkai panjang yang tipis, kekuningan di bagian atas dan jingga terang hingga jingga kemerahan ke arah pangkal. Tudung, bilah, dan tangkai sering berbintik jingga, dan setiap bagian yang patah segera mengeluarkan getah jingga kunyit yang menodai jari. Jamur ini tumbuh pada ranting, cabang, dan serasah daun beech yang jatuh dan membusuk, dan tersebar luas di Eropa di mana pun beech tumbuh.",
+      "cap": "Tudung berdiameter 0,5–2,5 cm, mula-mula kerucut, kemudian berbentuk lonceng, sering dengan umbo kecil yang runcing atau sempit. Permukaannya halus, seperti sutra saat kering, dan bergaris tembus pandang hampir sampai ke tengah. Bagian tengahnya cokelat keabu-abuan gelap hingga cokelat kemerahan atau zaitun, dan ke arah tepi tudung memucat menjadi kuning keabu-abuan hingga keputihan. Tudung sering dihiasi bintik-bintik jingga hingga jingga kemerahan yang tersebar.",
+      "hymenium": "Bilah melekat dengan gigi kecil yang menurun, agak jarang, dan 15–20 bilah mencapai tangkai. Bilah berwarna keputihan hingga abu-abu pucat dan sering berbintik jingga atau jingga kemerahan, terutama pada tubuh buah yang lebih tua.",
+      "stipe": "Tangkai panjangnya 5–12 cm dan tebalnya hanya 0,1–0,2 cm, silindris, berongga, lurus atau sedikit melengkung, dan cukup kaku. Bagian atasnya kekuningan pucat hingga keabu-abuan dan ke arah pangkal menjadi kuning jingga terang hingga jingga kemerahan. Pangkalnya ditutupi rambut keputihan atau kekuningan dan sering berakar di dalam kayu yang terkubur. Bila dipatahkan, tangkai mengeluarkan banyak getah jingga kunyit.",
+      "flesh": "Dagingnya sangat tipis dan berair serta mengeluarkan getah jingga kunyit di setiap bagian yang terluka. Baunya lemah, kadang seperti lobak atau sedikit seperti klorin, dan rasanya lembut serta tidak khas.",
+      "sporePrint": "Cetak spora berwarna putih hingga krem. Spora berbentuk elipsoid, halus, dan amiloid, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrof. Tumbuh soliter, dalam kelompok kecil, atau dalam rumpun longgar pada cabang, ranting, dan daun yang jatuh dan membusuk, sering sebagian terkubur, hampir selalu dari beech dan hanya jarang dari ash, ek, atau pohon berdaun lebar lainnya. Jamur ini menyukai hutan beech yang lembap di tanah kaya basa atau berkapur. Tubuh buah muncul dari Agustus hingga November, dengan sebagian besar catatan pada September dan Oktober.",
+      "uses": "Tidak dapat dimakan. Tubuh buahnya sangat kecil dan berdaging tipis serta tidak bernilai kuliner.",
+      "confusion": "Mycena haematopus juga mengeluarkan getah bila terluka, tetapi getahnya merah darah gelap; jamur ini tumbuh berumpun pada tunggul dan batang kayu serta memiliki tudung cokelat anggur gelap dengan tepi bergerigi halus. Mycena inclinata tumbuh dalam rumpun rapat pada tunggul ek dan tangkainya menjadi cokelat jingga ke arah pangkal, tetapi tidak mengeluarkan getah. Mycena polygramma memiliki tudung abu-abu dan tangkai abu-abu keperakan yang beralur memanjang, dan juga tidak bergetah.",
+      "notes": "Getah jingga kunyit, bintik jingga pada tudung dan bilah, serta tangkai kuning hingga jingga menjadikannya salah satu spesies Mycena yang paling mudah dikenali di lapangan. Di Eropa, sebarannya sebagian besar mengikuti sebaran beech. Sebagian besar catatan di Eropa jatuh antara Agustus dan November, dengan puncak pada Oktober.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Piccolo e slanciato fungo delle faggete, con cappello da conico a campanulato, bruno-grigiastro, e gambo lungo e sottile, giallastro in alto e arancione vivo fino a rosso-arancio verso la base. Cappello, lamelle e gambo sono spesso macchiati di arancione, e ogni parte spezzata emette subito un latice arancione zafferano che macchia le dita. Cresce su rametti, rami e lettiera di faggio caduti e in decomposizione ed è diffuso in Europa ovunque cresca il faggio.",
+      "cap": "Il cappello misura 0,5–2,5 cm di diametro; dapprima conico, poi campanulato, spesso con un piccolo umbone appuntito o stretto. La superficie è liscia, sericea da asciutta e striata per trasparenza quasi fino al centro. Il centro è bruno-grigio scuro fino a bruno-rossastro o olivastro, e verso il margine il cappello impallidisce, da giallo-grigiastro a biancastro. È spesso cosparso di macchie sparse da arancioni a rosso-arancio.",
+      "hymenium": "Le lamelle sono adnate con un piccolo dente decorrente, piuttosto distanziate, e 15–20 raggiungono il gambo. Sono biancastre fino a grigio pallido e spesso macchiate di arancione o rosso-arancio, soprattutto negli esemplari più vecchi.",
+      "stipe": "Il gambo è lungo 5–12 cm e spesso solo 0,1–0,2 cm, cilindrico, cavo, dritto o leggermente curvo e piuttosto rigido. In alto è giallastro pallido fino a grigiastro e verso la base diventa giallo-arancio vivo fino a rosso-arancio. La base è coperta di peli biancastri o giallastri e spesso radica nel legno sepolto. Spezzato, il gambo emette abbondante latice arancione zafferano.",
+      "flesh": "La carne è molto sottile e acquosa ed emette latice arancione zafferano a ogni lesione. L'odore è debole, talvolta di ravanello o leggermente di cloro, e il sapore è mite e poco caratteristico.",
+      "sporePrint": "La sporata è da bianca a crema. Le spore sono ellissoidali, lisce e amiloidi, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrofo. Cresce isolato, in piccoli gruppi o in cespi lassi su rami, rametti e foglie caduti e in decomposizione, spesso in parte sepolti, quasi sempre di faggio e solo di rado di frassino, quercia o altre latifoglie. Predilige faggete umide su suoli ricchi di basi o calcarei. Fruttifica da agosto a novembre, con la maggior parte delle segnalazioni in settembre e ottobre.",
+      "uses": "Non commestibile. Gli esemplari sono minuscoli, a carne sottile, e non hanno valore culinario.",
+      "confusion": "Mycena haematopus sanguina anch'essa quando viene spezzata, ma il suo latice è rosso sangue scuro; cresce a cespi su ceppi e tronchi e ha un cappello bruno-vinoso scuro con margine finemente dentellato. Mycena inclinata cresce in cespi fitti su ceppi di quercia e ha un gambo che diventa bruno-arancio verso la base, ma non emette latice. Mycena polygramma ha cappello grigio e gambo grigio-argenteo, solcato longitudinalmente, e anch'essa non ha latice.",
+      "notes": "Il latice arancione zafferano, le macchie arancioni su cappello e lamelle e il gambo da giallo ad arancione ne fanno uno dei funghi del genere Mycena più facili da riconoscere sul campo. In Europa il suo areale segue in gran parte quello del faggio. La maggior parte delle segnalazioni europee cade tra agosto e novembre, con un picco in ottobre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "ブナ林に生える小型で細身のきのこで、円錐形から鐘形の灰褐色の傘と、上部が黄色みを帯び、基部に向かって鮮やかな橙色から赤橙色になる細長い柄を持ちます。傘、ひだ、柄にはしばしば橙色のしみがあり、どこかが折れるとすぐにサフラン色の橙色の乳液を出し、指が染まります。落ちて朽ちかけたブナの小枝や枝、落ち葉の上に発生し、ヨーロッパではブナの生える所に広く分布しています。",
+      "cap": "傘は径0.5–2.5 cmで、初め円錐形、のち鐘形になり、しばしば小さく尖った、または細い中丘があります。表面は平滑で、乾くと絹状になり、ほぼ中央まで透けて見える条線があります。中央は暗灰褐色から赤褐色またはオリーブ褐色で、縁に向かって淡くなり、灰黄色から白っぽくなります。しばしば橙色から橙赤色のしみが散在します。",
+      "hymenium": "ひだは小さな垂生する歯をもって直生し、やや疎で、柄に達するものは15–20枚です。白色から淡灰色で、特に古い子実体ではしばしば橙色または橙赤色のしみがあります。",
+      "stipe": "柄は長さ5–12 cm、太さわずか0.1–0.2 cmで、円柱形、中空、まっすぐかやや曲がり、かなり硬いです。上部は淡黄色から灰色を帯び、基部に向かって鮮やかな黄橙色から橙赤色になります。基部は白色または黄色の毛に覆われ、しばしば埋もれた材の中に根を下ろします。柄を折るとサフラン色の橙色の乳液を多量に出します。",
+      "flesh": "肉は非常に薄く水っぽく、傷つくとどこからでもサフラン色の橙色の乳液を出します。においは弱く、ときにダイコン臭またはわずかに塩素臭があり、味は温和で特徴はありません。",
+      "sporePrint": "胞子紋は白色からクリーム色です。胞子は楕円形、平滑でアミロイド、7–11 × 4–6 µmです。",
+      "habitat": "腐生性です。落ちて朽ちかけた、しばしば一部が埋もれた枝、小枝、葉の上に単生、小群生、またはゆるく束生し、ほとんど常にブナで、トネリコ、ナラ類、その他の広葉樹に生えることはまれです。塩基に富む土壌や石灰質土壌の湿ったブナ林を好みます。8月から11月に発生し、記録の大半は9月と10月です。",
+      "uses": "食用不適です。子実体はごく小さく肉も薄いため、食用としての価値はありません。",
+      "confusion": "チシオタケ（Mycena haematopus）も傷つくと液を出しますが、その液は暗い血赤色です。切り株や倒木に束生し、傘は暗いワイン褐色で縁は細かい歯状になります。Mycena inclinataはナラ類の切り株に密に束生し、柄は基部に向かって橙褐色になりますが、乳液は出しません。アシナガタケ（Mycena polygramma）は灰色の傘と縦に溝のある銀灰色の柄を持ち、やはり乳液はありません。",
+      "notes": "サフラン色の橙色の乳液、傘とひだの橙色のしみ、黄色から橙色の柄により、野外で最も見分けやすいMycena属の種の一つです。ヨーロッパでの分布はおおむねブナの分布に沿っています。ヨーロッパの記録の大半は8月から11月で、10月に最も多くなります。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.inaturalist.org/taxa/566411"
+      ],
+      "label": "アカチシオタケ"
+    },
+    "ko": {
+      "description": "너도밤나무 숲에 나는 작고 가느다란 버섯으로, 원뿔형에서 종 모양의 회갈색 갓과 길고 가는 대를 가지며, 대는 위쪽이 노르스름하고 밑동 쪽으로 선명한 주황색에서 적주황색이 됩니다. 갓, 주름살, 대에는 흔히 주황색 얼룩이 있으며, 어느 부분이든 부러지면 곧바로 사프란빛 주황색 유액이 나와 손가락을 물들입니다. 떨어져 썩어 가는 너도밤나무의 잔가지, 가지, 낙엽 위에 나며, 유럽에서 너도밤나무가 자라는 곳이면 어디에나 널리 분포합니다.",
+      "cap": "갓은 지름 0.5–2.5 cm이고, 처음에는 원뿔형이다가 종 모양이 되며, 흔히 작고 뾰족하거나 좁은 볼록이가 있습니다. 표면은 매끄럽고, 마르면 비단 같으며 거의 중앙까지 반투명한 줄무늬가 보입니다. 중앙은 짙은 회갈색에서 적갈색 또는 올리브갈색이며, 가장자리 쪽으로 옅어져 회황색에서 흰빛이 됩니다. 흔히 주황색에서 주홍색 얼룩이 흩어져 있습니다.",
+      "hymenium": "주름살은 작게 내려붙은 이를 가지고 대에 붙으며 다소 성기고, 대에 닿는 것은 15–20개입니다. 흰색에서 연회색이며, 특히 오래된 자실체에서는 흔히 주황색 또는 주홍색 얼룩이 있습니다.",
+      "stipe": "대는 길이 5–12 cm, 굵기 0.1–0.2 cm에 불과하며, 원통형이고 속이 비었으며 곧거나 약간 휘고 꽤 단단합니다. 위쪽은 옅은 노란빛에서 회색빛이며 밑동 쪽으로 선명한 황주황색에서 주홍색이 됩니다. 밑동은 흰색 또는 노란색 털로 덮이고 흔히 묻힌 목재 속으로 뿌리를 내립니다. 대를 부러뜨리면 사프란빛 주황색 유액이 많이 나옵니다.",
+      "flesh": "살은 매우 얇고 물기가 많으며 상처가 나면 어디서든 사프란빛 주황색 유액이 나옵니다. 냄새는 약하며 때로 무 냄새나 약한 염소 냄새가 나고, 맛은 순하며 특징이 없습니다.",
+      "sporePrint": "포자문은 흰색에서 크림색입니다. 포자는 타원형이고 매끄러우며 아밀로이드성이고, 7–11 × 4–6 µm입니다.",
+      "habitat": "부생성입니다. 떨어져 썩어 가며 흔히 일부가 묻힌 가지, 잔가지, 잎 위에 홀로, 작은 무리로 또는 느슨하게 다발로 나며, 거의 언제나 너도밤나무에 나고 물푸레나무, 참나무 또는 다른 활엽수에 나는 일은 드뭅니다. 염기가 풍부하거나 석회질인 토양의 습한 너도밤나무 숲을 좋아합니다. 8월부터 11월까지 발생하며, 기록 대부분은 9월과 10월입니다.",
+      "uses": "식용할 수 없습니다. 자실체가 매우 작고 살이 얇아 식용 가치가 없습니다.",
+      "confusion": "적갈색애주름버섯(Mycena haematopus)도 상처가 나면 액을 내지만 그 액은 짙은 핏빛 붉은색입니다. 그루터기와 쓰러진 나무에 다발로 나며, 짙은 포도주빛 갈색 갓의 가장자리가 잘게 톱니 모양입니다. Mycena inclinata는 참나무 그루터기에 빽빽한 다발로 나고 대가 밑동 쪽으로 주황갈색이 되지만 유액은 내지 않습니다. 세로줄애주름버섯(Mycena polygramma)은 회색 갓과 세로로 홈이 파인 은회색 대를 가지며 역시 유액이 없습니다.",
+      "notes": "사프란빛 주황색 유액, 갓과 주름살의 주황색 얼룩, 노란색에서 주황색의 대 덕분에 야외에서 가장 알아보기 쉬운 Mycena속 버섯 가운데 하나입니다. 유럽에서의 분포는 대체로 너도밤나무의 분포를 따릅니다. 유럽 기록의 대부분은 8월부터 11월 사이이며, 10월에 가장 많습니다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Smulki, laiba bukynų šalmabudė su kūgiška ar varpelio formos pilkai ruda kepurėle ir ilgu, plonu kotu, kuris viršuje gelsvas, o pamato link ryškiai oranžinis ar raudonai oranžinis. Kepurėlė, lakšteliai ir kotas dažnai būna oranžiškai dėmėti, o bet kuri pažeista dalis iškart išskiria šafraniškai oranžines pieniškas sultis, kurios dažo pirštus. Auga ant nukritusių, pūvančių bukų šakelių, šakų ir lapų paklotės ir yra paplitusi Europoje visur, kur auga bukai.",
+      "cap": "Kepurėlė 0,5–2,5 cm skersmens, iš pradžių kūgiška, vėliau varpelio formos, dažnai su mažu smailiu ar siauru gumbeliu. Paviršius lygus, sausas šilkinis ir beveik iki vidurio peršviečiamai ruožuotas. Vidurys tamsiai pilkai rudas iki rausvai ar alyvuogiškai rudo, o krašto link kepurėlė šviesėja iki pilkšvai gelsvos ar balsvos. Dažnai ji būna nusėta pavienėmis oranžinėmis ar oranžiškai raudonomis dėmėmis.",
+      "hymenium": "Lakšteliai priaugę su mažu nubėgančiu danteliu, gana reti, iki koto jų siekia 15–20. Jie balsvi ar šviesiai pilki ir dažnai oranžiškai ar oranžiškai raudonai dėmėti, ypač senesnių vaisiakūnių.",
+      "stipe": "Kotas 5–12 cm ilgio ir tik 0,1–0,2 cm storio, cilindriškas, tuščiaviduris, tiesus ar šiek tiek išlinkęs ir gana standus. Viršuje jis blyškiai gelsvas ar pilkšvas, o pamato link tampa ryškiai geltonai oranžinis ar oranžiškai raudonas. Pamatas apaugęs balsvais ar gelsvais plaukeliais ir dažnai įsišaknija užkastoje medienoje. Nulaužtas kotas gausiai išskiria šafraniškai oranžinių pieniškų sulčių.",
+      "flesh": "Trama labai plona ir vandeninga, kiekvieną kartą pažeista išskiria šafraniškai oranžinių pieniškų sulčių. Kvapas silpnas, kartais ridikėlių ar silpnai chloro, skonis švelnus ir neišsiskiriantis.",
+      "sporePrint": "Sporų atspaudas baltas ar kreminis. Sporos elipsoidinės, lygios ir amiloidinės, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrofas. Auga pavieniui, nedidelėmis grupėmis ar retais kuokšteliais ant nukritusių, dažnai iš dalies užkastų, pūvančių šakų, šakelių ir lapų, beveik visada bukų ir tik retai uosių, ąžuolų ar kitų lapuočių. Mėgsta drėgnus bukynus bazingose ar kalkingose dirvose. Vaisiakūnius sudaro nuo rugpjūčio iki lapkričio, daugiausia radinių rugsėjį ir spalį.",
+      "uses": "Nevalgoma. Vaisiakūniai labai smulkūs, plonos tramos ir neturi kulinarinės vertės.",
+      "confusion": "Raudonsultė šalmabudė (Mycena haematopus) pažeista taip pat išskiria sulčių, tačiau jos tamsiai kraujo raudonos; ji auga kuokštais ant kelmų ir kamienų, jos kepurėlė tamsiai vyno rudumo, smulkiai dantytu kraštu. Kupstinė šalmabudė (Mycena inclinata) auga tankiais kuokštais ant ąžuolų kelmų, jos kotas pamato link oranžiškai rudas, tačiau sulčių ji neišskiria. Vagotakotė šalmabudė (Mycena polygramma) turi pilką kepurėlę ir sidabriškai pilką, išilgai vagotą kotą, taip pat be sulčių.",
+      "notes": "Šafraniškai oranžinės sultys, oranžinės dėmės ant kepurėlės ir lakštelių bei geltonas ar oranžinis kotas daro ją viena lengviausiai gamtoje atpažįstamų šalmabudžių. Europoje jos paplitimas daugiausia sutampa su bukų paplitimu. Dauguma Europos radinių užfiksuoti nuo rugpjūčio iki lapkričio, daugiausia spalį.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.inaturalist.org/taxa/566411"
+      ],
+      "label": "geltonsultė šalmabudė"
+    },
+    "lv": {
+      "description": "Neliela, slaida dižskābaržu mežu sēntiņa ar koniskas līdz zvanveida formas, pelēkbrūnu cepurīti un garu, tievu kātiņu, kas augšdaļā ir iedzeltens, bet pamatnes virzienā spilgti oranžs līdz sarkanīgi oranžs. Cepurītei, lapiņām un kātiņam bieži ir oranži plankumi, un jebkura bojāta daļa tūlīt izdala safrāna oranžu piensulu, kas iekrāso pirkstus. Aug uz nokritušiem, trūdošiem dižskābarža zariņiem, zariem un lapu nobirām un ir izplatīta Eiropā visur, kur aug dižskābardis.",
+      "cap": "Cepurīte ir 0,5–2,5 cm plata, sākumā koniska, vēlāk zvanveida, bieži ar mazu smailu vai šauru pauguriņu. Virsma ir gluda, sausā laikā zīdaina un gandrīz līdz vidum caurspīdīgi svītrota. Vidus ir tumši pelēkbrūns līdz sarkanbrūnam vai olīvbrūnam, bet malas virzienā cepurīte kļūst gaišāka, pelēcīgi dzeltena līdz bālgana. Tā bieži ir klāta ar izkaisītiem oranžiem līdz oranžsarkaniem plankumiem.",
+      "hymenium": "Lapiņas ir pieaugušas ar mazu nolaidenu zobiņu, diezgan retas, un līdz kātiņam sniedzas 15–20. Tās ir bālganas līdz gaiši pelēkas un bieži oranži vai oranžsarkani plankumainas, īpaši vecākiem augļķermeņiem.",
+      "stipe": "Kātiņš ir 5–12 cm garš un tikai 0,1–0,2 cm resns, cilindrisks, dobs, taisns vai nedaudz izliekts un diezgan stingrs. Augšdaļā tas ir bāli iedzeltens līdz pelēcīgs, bet pamatnes virzienā kļūst spilgti dzeltenoranžs līdz oranžsarkans. Pamatne ir klāta ar bālganiem vai iedzelteniem matiņiem un bieži iesakņojas apraktā koksnē. Nolauzts kātiņš izdala daudz safrāna oranžas piensulas.",
+      "flesh": "Mīkstums ir ļoti plāns un ūdeņains un katrā bojājuma vietā izdala safrāna oranžu piensulu. Smarža ir vāja, dažreiz pēc redīsiem vai viegli pēc hlora, garša maiga un neizteiksmīga.",
+      "sporePrint": "Sporu nospiedums ir balts līdz krēmkrāsas. Sporas ir elipsoīdas, gludas un amiloīdas, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrofs. Aug pa vienai, nelielās grupās vai irdenos ceros uz nokritušiem, bieži daļēji apraktiem, trūdošiem zariem, zariņiem un lapām, gandrīz vienmēr dižskābarža un tikai reti oša, ozola vai citu lapu koku. Dod priekšroku mitriem dižskābaržu mežiem uz bāziskām vai kaļķainām augsnēm. Augļķermeņus veido no augusta līdz novembrim, visvairāk atradņu ir septembrī un oktobrī.",
+      "uses": "Neēdama. Augļķermeņi ir sīki un ar plānu mīkstumu, tiem nav kulinārās vērtības.",
+      "confusion": "Asins sēntiņa (Mycena haematopus) bojāta arī izdala piensulu, taču tā ir tumši asinssarkana; tā aug ceros uz celmiem un stumbriem, tai ir tumša, vīnbrūna cepurīte ar smalki robotu malu. Noliektā sēntiņa (Mycena inclinata) aug blīvos ceros uz ozolu celmiem, tās kātiņš pamatnes virzienā kļūst oranžbrūns, taču piensulu tā neizdala. Rievainajai sēntiņai (Mycena polygramma) ir pelēka cepurīte un sudrabaini pelēks, gareniski rievots kātiņš, un arī tai nav piensulas.",
+      "notes": "Safrāna oranžā piensula, oranžie plankumi uz cepurītes un lapiņām un dzeltenais līdz oranžais kātiņš padara to par vienu no visvieglāk dabā atpazīstamajām sēntiņām. Eiropā tās izplatība lielā mērā sakrīt ar dižskābarža izplatību. Lielākā daļa Eiropas atradņu ir no augusta līdz novembrim, ar maksimumu oktobrī.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "nl": {
+      "description": "Een kleine, slanke mycena van beukenbossen met een kegelvormige tot klokvormige, grijsbruine hoed en een lange, dunne steel die bovenaan geelachtig is en naar de voet toe feloranje tot roodoranje. Hoed, plaatjes en steel zijn vaak oranje gevlekt, en elk beschadigd deel geeft meteen saffraanoranje melksap af dat de vingers kleurt. Hij groeit op afgevallen, vermolmde beukentakjes, takken en bladstrooisel en is in Europa wijdverbreid overal waar beuk groeit.",
+      "cap": "De hoed is 0,5–2,5 cm breed, eerst kegelvormig, daarna klokvormig, vaak met een kleine spitse of smalle bult. Het oppervlak is glad, droog zijdeachtig en doorschijnend gestreept tot bijna in het midden. Het midden is donker grijsbruin tot roodachtig of olijfbruin en naar de rand toe wordt de hoed bleker, grijsgeel tot witachtig. Hij is vaak bezaaid met verspreide oranje tot oranjerode vlekken.",
+      "hymenium": "De plaatjes zijn aangehecht met een klein aflopend tandje, vrij wijd geplaatst, en 15–20 bereiken de steel. Ze zijn witachtig tot lichtgrijs en vaak oranje of oranjerood gevlekt, vooral bij oudere vruchtlichamen.",
+      "stipe": "De steel is 5–12 cm lang en maar 0,1–0,2 cm dik, cilindrisch, hol, recht of licht gebogen en vrij stijf. Bovenaan is hij bleek geelachtig tot grijzig en naar de voet toe wordt hij fel geeloranje tot oranjerood. De voet is bedekt met witachtige of geelachtige haren en wortelt vaak in het begraven hout. Bij breken komt er overvloedig saffraanoranje melksap uit.",
+      "flesh": "Het vlees is zeer dun en waterig en geeft bij elke beschadiging saffraanoranje melksap af. De geur is zwak, soms naar radijs of licht naar chloor, en de smaak is mild en niet bijzonder.",
+      "sporePrint": "De sporenprint is wit tot crème. De sporen zijn ellipsoïde, glad en amyloïde, 7–11 × 4–6 µm.",
+      "habitat": "Saprotroof. Hij groeit alleen, in kleine groepjes of in losse bundels op afgevallen, vaak deels begraven, vermolmde takken, twijgjes en bladeren, bijna altijd van beuk en slechts zelden van es, eik of andere loofbomen. Hij geeft de voorkeur aan vochtige beukenbossen op basenrijke of kalkhoudende bodems. Hij vormt vruchtlichamen van augustus tot november, met de meeste vondsten in september en oktober.",
+      "uses": "Oneetbaar. De vruchtlichamen zijn piepklein en dunvlezig en hebben geen culinaire waarde.",
+      "confusion": "De grote bloedsteelmycena (Mycena haematopus) bloedt ook bij beschadiging, maar zijn melksap is donker bloedrood; hij groeit in bundels op stronken en stammen en heeft een donker wijnbruine hoed met een fijn getande rand. De fraaisteelmycena (Mycena inclinata) groeit in dichte bundels op eikenstronken en heeft een steel die naar de voet toe oranjebruin wordt, maar geeft geen melksap af. De streepsteelmycena (Mycena polygramma) heeft een grijze hoed en een zilvergrijze, in de lengte gegroefde steel en heeft evenmin melksap.",
+      "notes": "Het saffraanoranje melksap, de oranje vlekken op hoed en plaatjes en de geel tot oranje steel maken hem tot een van de gemakkelijkst te herkennen mycena's in het veld. In Europa volgt zijn verspreiding grotendeels die van de beuk. De meeste Europese vondsten vallen tussen augustus en november, met een piek in oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Prachtmycena",
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "Prachtmycena"
+    },
+    "no": {
+      "description": "En liten, slank hette fra bøkeskog med kjegleformet til klokkeformet, gråbrun hatt og en lang, tynn stilk som er gulaktig øverst og klart oransje til rødoransje mot basis. Hatt, skiver og stilk er ofte oransjeflekkete, og enhver skadet del skiller straks ut en safranoransje melkesaft som farger fingrene. Den vokser på nedfalne, råtnende bøkekvister, greiner og løvstrø og er utbredt i Europa overalt der bøk vokser.",
+      "cap": "Hatten er 0,5–2,5 cm bred, først kjegleformet, så klokkeformet, ofte med en liten spiss eller smal pukkel. Overflaten er glatt, silkeaktig i tørr tilstand og gjennomskinnelig stripet nesten inn til midten. Midten er mørkt gråbrun til rødlig eller olivenbrun, og mot kanten blir hatten blekere, gråaktig gul til hvitaktig. Den er ofte besatt med spredte oransje til oransjerøde flekker.",
+      "hymenium": "Skivene er tilvokst med en liten nedløpende tann, temmelig glisne, og 15–20 når stilken. De er hvitaktige til lysegrå og ofte oransje eller oransjerødt flekkete, særlig hos eldre fruktlegemer.",
+      "stipe": "Stilken er 5–12 cm lang og bare 0,1–0,2 cm tykk, sylindrisk, hul, rett eller svakt bøyd og nokså stiv. Øverst er den blekt gulaktig til gråaktig, og mot basis blir den klart guloransje til oransjerød. Basis er dekket av hvitaktige eller gulaktige hår og rotfester seg ofte i nedgravd ved. Når stilken brekkes, skiller den ut rikelig med safranoransje melkesaft.",
+      "flesh": "Kjøttet er svært tynt og vassent og skiller ut safranoransje melkesaft der det skades. Lukten er svak, iblant av reddik eller svakt av klor, og smaken er mild og uten særpreg.",
+      "sporePrint": "Sporepulveret er hvitt til kremfarget. Sporene er ellipsoide, glatte og amyloide, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrof. Den vokser enkeltvis, i små grupper eller i løse knipper på nedfalne, ofte delvis nedgravde, råtnende greiner, kvister og blader, nesten alltid av bøk og bare sjelden av ask, eik eller andre løvtrær. Den foretrekker fuktige bøkeskoger på baserik eller kalkholdig jord. Den danner fruktlegemer fra august til november, med flest funn i september og oktober.",
+      "uses": "Uspiselig. Fruktlegemene er bitte små og tynnkjøttede og har ingen verdi som matsopp.",
+      "confusion": "Blodhette (Mycena haematopus) blør også når den skades, men melkesaften er mørk blodrød; den vokser i knipper på stubber og stammer og har en mørk vinbrun hatt med fint tannet kant. Eikehette (Mycena inclinata) vokser i tette knipper på eikestubber og har en stilk som blir oransjebrun mot basis, men den skiller ikke ut melkesaft. Sølvhette (Mycena polygramma) har en grå hatt og en sølvgrå, langsfuret stilk og har heller ingen melkesaft.",
+      "notes": "Den safranoransje melkesaften, de oransje flekkene på hatt og skiver og den gule til oransje stilken gjør den til en av de lettest kjennelige hettene i felt. I Europa følger utbredelsen i stor grad bøkens. De fleste europeiske funn er gjort mellom august og november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://nn.wikipedia.org/wiki/Safranhette",
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "safranhette"
+    },
+    "pl": {
+      "description": "Drobna, smukła grzybówka lasów bukowych o stożkowatym do dzwonkowatego, szarobrązowym kapeluszu i długim, cienkim trzonie, który u góry jest żółtawy, a ku podstawie jaskrawopomarańczowy do czerwonopomarańczowego. Kapelusz, blaszki i trzon są często pomarańczowo nakrapiane, a każda uszkodzona część natychmiast wydziela szafranowopomarańczowe mleczko, które barwi palce. Rośnie na opadłych, butwiejących bukowych gałązkach, gałęziach i w ściółce liściowej i jest rozpowszechniona w Europie wszędzie tam, gdzie rośnie buk.",
+      "cap": "Kapelusz ma 0,5–2,5 cm średnicy, początkowo jest stożkowaty, potem dzwonkowaty, często z małym spiczastym lub wąskim garbkiem. Powierzchnia jest gładka, w stanie suchym jedwabista i prześwitująco prążkowana niemal do środka. Środek jest ciemnoszarobrązowy do czerwonobrązowego lub oliwkowobrązowego, a ku brzegowi kapelusz jaśnieje do szarożółtego lub białawego. Często pokrywają go rozproszone pomarańczowe do pomarańczowoczerwonych plamy.",
+      "hymenium": "Blaszki są przyrośnięte z małym zbiegającym ząbkiem, dość rzadkie, do trzonu dochodzi ich 15–20. Są białawe do jasnoszarych i często pomarańczowo lub pomarańczowoczerwono plamiste, zwłaszcza u starszych owocników.",
+      "stipe": "Trzon ma 5–12 cm długości i zaledwie 0,1–0,2 cm grubości, jest walcowaty, pusty, prosty lub lekko wygięty i dość sztywny. U góry jest bladożółtawy do szarawego, a ku podstawie przechodzi w jaskrawożółtopomarańczowy do pomarańczowoczerwonego. Podstawa jest pokryta białawymi lub żółtawymi włoskami i często zakorzenia się w zagrzebanym drewnie. Po złamaniu trzon wydziela obficie szafranowopomarańczowe mleczko.",
+      "flesh": "Miąższ jest bardzo cienki i wodnisty, a przy każdym uszkodzeniu wydziela szafranowopomarańczowe mleczko. Zapach jest słaby, czasem rzodkiewkowy lub lekko chlorowy, smak łagodny i nieokreślony.",
+      "sporePrint": "Wysyp zarodników jest biały do kremowego. Zarodniki są elipsoidalne, gładkie i amyloidalne, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrof. Rośnie pojedynczo, w małych grupach lub luźnych kępkach na opadłych, często częściowo zagrzebanych, butwiejących gałęziach, gałązkach i liściach, niemal zawsze bukowych, rzadko jesionowych, dębowych lub innych drzew liściastych. Preferuje wilgotne buczyny na glebach zasobnych w zasady lub wapiennych. Owocniki wytwarza od sierpnia do listopada, najwięcej notowań przypada na wrzesień i październik.",
+      "uses": "Niejadalna. Owocniki są drobne, cienkomięsiste i nie mają wartości kulinarnej.",
+      "confusion": "Grzybówka krwista (Mycena haematopus) po uszkodzeniu także wydziela mleczko, ale jest ono ciemne, krwistoczerwone; rośnie w kępkach na pniakach i kłodach i ma ciemny, winnobrązowy kapelusz z drobno ząbkowanym brzegiem. Grzybówka mydlana (Mycena inclinata) rośnie w gęstych kępkach na dębowych pniakach, a jej trzon ku podstawie staje się pomarańczowobrązowy, lecz nie wydziela mleczka. Grzybówka bruzdowanotrzonowa (Mycena polygramma) ma szary kapelusz i srebrzystoszary, podłużnie bruzdowany trzon i również nie ma mleczka.",
+      "notes": "Szafranowopomarańczowe mleczko, pomarańczowe plamy na kapeluszu i blaszkach oraz żółty do pomarańczowego trzon sprawiają, że jest jedną z najłatwiejszych do rozpoznania w terenie grzybówek. W Europie jej zasięg w dużej mierze pokrywa się z zasięgiem buka. Większość europejskich notowań przypada na okres od sierpnia do listopada, ze szczytem w październiku. W Polsce figuruje na czerwonej liście grzybów jako gatunek potencjalnie zagrożony (kategoria R).",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Grzyb%C3%B3wka_szafranowa",
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "grzybówka szafranowa"
+    },
+    "pt": {
+      "description": "Pequeno e esguio cogumelo das faias, com chapéu cónico a campanulado, castanho-acinzentado, e um pé longo e delgado, amarelado em cima e laranja-vivo a vermelho-alaranjado em direção à base. O chapéu, as lâminas e o pé têm muitas vezes manchas cor de laranja, e qualquer parte partida exsuda logo um látex laranja-açafrão que mancha os dedos. Cresce sobre raminhos, ramos e folhada de faia caídos e em decomposição e está difundido na Europa onde quer que cresça a faia.",
+      "cap": "O chapéu mede 0,5–2,5 cm de diâmetro; primeiro é cónico, depois campanulado, muitas vezes com um pequeno umbo pontiagudo ou estreito. A superfície é lisa, sedosa quando seca e estriada por transparência quase até ao centro. O centro é castanho-acinzentado escuro a castanho-avermelhado ou oliváceo, e o chapéu empalidece para a margem, de amarelo-acinzentado a esbranquiçado. Está muitas vezes salpicado de manchas laranja a vermelho-alaranjadas.",
+      "hymenium": "As lâminas são adnatas com um pequeno dente decorrente, bastante espaçadas, e 15–20 chegam ao pé. São esbranquiçadas a cinzento-pálidas e muitas vezes manchadas de laranja ou vermelho-alaranjado, sobretudo nos exemplares mais velhos.",
+      "stipe": "O pé mede 5–12 cm de comprimento e apenas 0,1–0,2 cm de espessura; é cilíndrico, oco, direito ou ligeiramente curvo e bastante rígido. Em cima é amarelado-pálido a acinzentado e para a base passa a amarelo-alaranjado vivo a vermelho-alaranjado. A base está coberta de pelos esbranquiçados ou amarelados e enraíza-se muitas vezes na madeira enterrada. Quando se parte, o pé exsuda abundante látex laranja-açafrão.",
+      "flesh": "A carne é muito fina e aquosa e exsuda látex laranja-açafrão sempre que é danificada. O cheiro é fraco, por vezes a rabanete ou ligeiramente a cloro, e o sabor é suave e pouco característico.",
+      "sporePrint": "A esporada é branca a creme. Os esporos são elipsoides, lisos e amiloides, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrófico. Cresce isolado, em pequenos grupos ou em tufos soltos sobre ramos, raminhos e folhas caídos e em decomposição, muitas vezes parcialmente enterrados, quase sempre de faia e só raramente de freixo, carvalho ou outras folhosas. Prefere faiais húmidos em solos ricos em bases ou calcários. Frutifica de agosto a novembro, com a maioria dos registos em setembro e outubro.",
+      "uses": "Não comestível. Os exemplares são minúsculos, de carne fina, e não têm valor culinário.",
+      "confusion": "Mycena haematopus também sangra quando partido, mas o seu látex é vermelho-sangue escuro; cresce em tufos sobre cepos e troncos e tem chapéu castanho-vinoso escuro com margem finamente dentada. Mycena inclinata cresce em tufos densos sobre cepos de carvalho e tem um pé que se torna castanho-alaranjado para a base, mas não exsuda látex. Mycena polygramma tem chapéu cinzento e pé cinzento-prateado, sulcado ao comprido, e também não tem látex.",
+      "notes": "O látex laranja-açafrão, as manchas cor de laranja no chapéu e nas lâminas e o pé amarelo a laranja fazem dele um dos cogumelos do género Mycena mais fáceis de reconhecer no campo. Na Europa, a sua área acompanha em grande parte a da faia. A maioria dos registos europeus situa-se entre agosto e novembro, com um pico em outubro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică și zveltă a făgetelor, cu pălărie conică până la campanulată, brun-cenușie, și picior lung și subțire, gălbui în partea de sus și portocaliu aprins până la roșu-portocaliu spre bază. Pălăria, lamelele și piciorul au adesea pete portocalii, iar orice parte ruptă eliberează imediat un latex portocaliu ca șofranul, care pătează degetele. Crește pe rămurele, ramuri și litieră de fag căzute și în descompunere și este răspândită în Europa oriunde crește fagul.",
+      "cap": "Pălăria are 0,5–2,5 cm în diametru, la început conică, apoi campanulată, adesea cu un mic umbo ascuțit sau îngust. Suprafața este netedă, mătăsoasă pe uscat și striată prin transparență aproape până la centru. Centrul este brun-cenușiu închis până la brun-roșcat sau măsliniu, iar spre margine pălăria se deschide la culoare, galben-cenușie până la albicioasă. Este adesea presărată cu pete răzlețe portocalii până la roșu-portocalii.",
+      "hymenium": "Lamelele sunt aderente cu un mic dinte decurent, destul de distanțate, iar 15–20 ajung la picior. Sunt albicioase până la cenușiu-pal și adesea pătate cu portocaliu sau roșu-portocaliu, mai ales la exemplarele mai vechi.",
+      "stipe": "Piciorul are 5–12 cm lungime și doar 0,1–0,2 cm grosime, este cilindric, gol, drept sau ușor curbat și destul de rigid. Sus este gălbui-pal până la cenușiu, iar spre bază devine galben-portocaliu aprins până la roșu-portocaliu. Baza este acoperită cu peri albicioși sau gălbui și adesea se înrădăcinează în lemnul îngropat. Când se rupe, piciorul eliberează din abundență latex portocaliu ca șofranul.",
+      "flesh": "Carnea este foarte subțire și apoasă și eliberează latex portocaliu ca șofranul la orice rănire. Mirosul este slab, uneori de ridiche sau ușor de clor, iar gustul este blând și necaracteristic.",
+      "sporePrint": "Sporeea este albă până la crem. Sporii sunt elipsoidali, netezi și amiloizi, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrofă. Crește solitar, în grupuri mici sau în tufe laxe pe ramuri, rămurele și frunze căzute și în descompunere, adesea parțial îngropate, aproape întotdeauna de fag și doar rar de frasin, stejar sau alte foioase. Preferă făgetele umede pe soluri bogate în baze sau calcaroase. Fructifică din august până în noiembrie, cele mai multe semnalări fiind în septembrie și octombrie.",
+      "uses": "Necomestibilă. Corpurile fructifere sunt minuscule, cu carne subțire, și nu au valoare culinară.",
+      "confusion": "Mycena haematopus sângerează și ea când este ruptă, dar latexul ei este roșu-sânge închis; crește în tufe pe cioate și trunchiuri și are pălăria brun-vinoasă închisă, cu marginea fin dințată. Mycena inclinata crește în tufe dese pe cioate de stejar și are piciorul brun-portocaliu spre bază, dar nu eliberează latex. Mycena polygramma are pălăria cenușie și piciorul cenușiu-argintiu, brăzdat longitudinal, și nici ea nu are latex.",
+      "notes": "Latexul portocaliu ca șofranul, petele portocalii de pe pălărie și lamele și piciorul galben până la portocaliu o fac una dintre speciile de Mycena cel mai ușor de recunoscut pe teren. În Europa, arealul ei urmează în mare măsură arealul fagului. Cele mai multe semnalări europene se încadrează între august și noiembrie, cu un vârf în octombrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Небольшая стройная мицена буковых лесов с конической или колокольчатой серо-коричневой шляпкой и длинной тонкой ножкой, желтоватой вверху и ярко-оранжевой или красно-оранжевой к основанию. Шляпка, пластинки и ножка часто покрыты оранжевыми пятнами, а любая повреждённая часть сразу выделяет шафраново-оранжевый млечный сок, окрашивающий пальцы. Растёт на опавших гниющих буковых веточках, ветвях и листовом опаде и распространена в Европе повсюду, где растёт бук.",
+      "cap": "Шляпка 0,5–2,5 см в диаметре, сначала коническая, затем колокольчатая, часто с небольшим острым или узким бугорком. Поверхность гладкая, в сухую погоду шелковистая и просвечивающе-полосатая почти до центра. Центр тёмный серо-коричневый, до красновато- или оливково-коричневого, к краю шляпка светлеет до серовато-жёлтой или беловатой. Часто она усеяна разбросанными оранжевыми или оранжево-красными пятнами.",
+      "hymenium": "Пластинки приросшие с небольшим низбегающим зубцом, довольно редкие, до ножки доходят 15–20. Они беловатые или бледно-серые и часто с оранжевыми или оранжево-красными пятнами, особенно у старых плодовых тел.",
+      "stipe": "Ножка 5–12 см длиной и всего 0,1–0,2 см толщиной, цилиндрическая, полая, прямая или слегка изогнутая, довольно жёсткая. Вверху она бледно-желтоватая или сероватая, к основанию становится ярко-жёлто-оранжевой или оранжево-красной. Основание покрыто беловатыми или желтоватыми волосками и часто укореняется в погребённой древесине. При изломе ножка обильно выделяет шафраново-оранжевый млечный сок.",
+      "flesh": "Мякоть очень тонкая и водянистая и при любом повреждении выделяет шафраново-оранжевый млечный сок. Запах слабый, иногда редечный или слегка хлорный, вкус мягкий, невыразительный.",
+      "sporePrint": "Споровый порошок белый или кремовый. Споры эллипсоидные, гладкие, амилоидные, 7–11 × 4–6 мкм.",
+      "habitat": "Сапротроф. Растёт одиночно, небольшими группами или рыхлыми пучками на опавших, часто частично погребённых гниющих ветвях, веточках и листьях, почти всегда бука и лишь изредка ясеня, дуба или других лиственных деревьев. Предпочитает влажные буковые леса на богатых основаниями или известковых почвах. Плодовые тела образует с августа по ноябрь, больше всего находок в сентябре и октябре.",
+      "uses": "Несъедобна. Плодовые тела крошечные, тонкомясистые и кулинарной ценности не имеют.",
+      "confusion": "Мицена кровяноножковая (Mycena haematopus) при повреждении тоже выделяет сок, но он тёмный, кроваво-красный; она растёт пучками на пнях и стволах и имеет тёмную винно-коричневую шляпку с мелкозубчатым краем. Мицена наклонённая (Mycena inclinata) растёт густыми пучками на дубовых пнях, её ножка к основанию становится оранжево-коричневой, но сока она не выделяет. Мицена полосатоножковая (Mycena polygramma) имеет серую шляпку и серебристо-серую продольно-бороздчатую ножку и тоже лишена млечного сока.",
+      "notes": "Шафраново-оранжевый млечный сок, оранжевые пятна на шляпке и пластинках и жёлто-оранжевая ножка делают её одной из самых легко узнаваемых в природе мицен. В Европе её ареал в значительной мере совпадает с ареалом бука. Большинство европейских находок приходится на период с августа по ноябрь с пиком в октябре.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.inaturalist.org/taxa/566411"
+      ],
+      "label": "мицена шафранная"
+    },
+    "sk": {
+      "description": "Drobná štíhla prilbička bukových lesov s kužeľovitým až zvoncovitým sivohnedým klobúkom a dlhým tenkým hlúbikom, ktorý je hore žltkastý a k báze žiarivo oranžový až červenooranžový. Klobúk, lupene aj hlúbik bývajú oranžovo škvrnité a každá poranená časť hneď roní šafranovooranžové mlieko, ktoré farbí prsty. Rastie na spadnutých, odumierajúcich bukových konárikoch, konároch a v opadanke a je rozšírená v Európe všade, kde rastie buk.",
+      "cap": "Klobúk má 0,5–2,5 cm v priemere, najprv je kužeľovitý, potom zvoncovitý, často s malým špicatým alebo úzkym hrbolčekom. Povrch je hladký, za sucha hodvábny a priesvitne ryhovaný takmer k stredu. Stred je tmavo sivohnedý až červenohnedý alebo olivovohnedý, k okraju klobúk bledne do sivožltej až belavej. Často je posiaty roztrúsenými oranžovými až oranžovočervenými škvrnami.",
+      "hymenium": "Lupene sú pripojené s malým zbiehavým zúbkom, dosť riedke, k hlúbiku ich dosahuje 15–20. Sú belavé až svetlosivé a často oranžovo alebo oranžovočerveno škvrnité, najmä na starších plodniciach.",
+      "stipe": "Hlúbik je 5–12 cm dlhý a iba 0,1–0,2 cm hrubý, valcovitý, dutý, rovný alebo mierne zakrivený a pomerne tuhý. Hore je bledo žltkastý až sivastý, k báze prechádza do žiarivo žltooranžovej až oranžovočervenej. Báza je pokrytá belavými alebo žltkastými chĺpkami a často koreňuje v zahrabanom dreve. Po zlomení hlúbik roní hojné šafranovooranžové mlieko.",
+      "flesh": "Dužina je veľmi tenká a vodnatá a pri každom poranení roní šafranovooranžové mlieko. Vôňa je slabá, niekedy reďkovková alebo slabo chlórová, chuť mierna a nevýrazná.",
+      "sporePrint": "Výtrusný prach je biely až krémový. Výtrusy sú elipsoidné, hladké a amyloidné, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrof. Rastie jednotlivo, v malých skupinách alebo vo voľných trsoch na spadnutých, často čiastočne zahrabaných odumierajúcich konároch, konárikoch a listoch, takmer vždy bukových, len zriedka jaseňových, dubových alebo iných listnáčov. Uprednostňuje vlhké bučiny na zásaditých alebo vápenatých pôdach. Plodnice tvorí od augusta do novembra, najviac nálezov je v septembri a októbri.",
+      "uses": "Nejedlá. Plodnice sú drobné, s tenkou dužinou a nemajú kuchynskú hodnotu.",
+      "confusion": "Prilbička krvavomliečna (Mycena haematopus) po poranení tiež roní mlieko, to je však tmavé, krvavočervené; rastie v trsoch na pňoch a kmeňoch a má tmavý, vínovohnedý klobúk s jemne zúbkatým okrajom. Prilbička naklonená (Mycena inclinata) rastie v hustých trsoch na dubových pňoch a jej hlúbik je k báze oranžovohnedý, mlieko však neroní. Prilbička ryhovaná (Mycena polygramma) má sivý klobúk a striebristosivý, pozdĺžne ryhovaný hlúbik a mlieko tiež nemá.",
+      "notes": "Šafranovooranžové mlieko, oranžové škvrny na klobúku a lupeňoch a žltý až oranžový hlúbik z nej robia jednu z najľahšie rozpoznateľných prilbičiek v teréne. V Európe jej výskyt do veľkej miery sleduje rozšírenie buka. Väčšina európskych nálezov pochádza z obdobia od augusta do novembra s vrcholom v októbri.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Mycena-crocata/prilbicka-safranova/helmovka-safranova/ID540",
+        "https://www.gbif.org/species/2526838",
+        "https://www.inaturalist.org/taxa/566411"
+      ],
+      "label": "prilbička šafranová"
+    },
+    "sl": {
+      "description": "Drobna, vitka čeladica bukovih gozdov s stožčastim do zvonastim, sivo rjavim klobukom in dolgim, tankim betom, ki je zgoraj rumenkast, proti dnišču pa živo oranžen do rdeče oranžen. Klobuk, lističi in bet so pogosto oranžno pegasti, vsak poškodovan del pa takoj izloči žafranasto oranžno mleko, ki obarva prste. Raste na odpadlih, trohnečih bukovih vejicah, vejah in v listnem opadu ter je razširjena po Evropi povsod, kjer raste bukev.",
+      "cap": "Klobuk meri 0,5–2,5 cm v premeru, sprva je stožčast, nato zvonast, pogosto z majhno koničasto ali ozko grbico. Površina je gladka, v suhem svilnata in prosojno progasta skoraj do sredine. Sredina je temno sivo rjava do rdečkasto ali olivno rjava, proti robu pa klobuk bledi do sivo rumenkaste ali belkaste barve. Pogosto je posejan s posameznimi oranžnimi do oranžno rdečimi pegami.",
+      "hymenium": "Lističi so priraščeni z majhnim zobcem, ki se spušča po betu, precej redki, do beta jih seže 15–20. So belkasti do svetlo sivi in pogosto oranžno ali oranžno rdeče pegasti, zlasti pri starejših trosnjakih.",
+      "stipe": "Bet je dolg 5–12 cm in debel le 0,1–0,2 cm, valjast, votel, raven ali rahlo ukrivljen in precej tog. Zgoraj je bledo rumenkast do sivkast, proti dnišču pa preide v živo rumeno oranžno do oranžno rdečo barvo. Dnišče je poraslo z belkastimi ali rumenkastimi dlačicami in se pogosto ukoreninja v zakopanem lesu. Ob prelomu bet izloči obilo žafranasto oranžnega mleka.",
+      "flesh": "Meso je zelo tanko in vodeno ter ob vsaki poškodbi izloči žafranasto oranžno mleko. Vonj je šibak, včasih po redkvici ali rahlo po kloru, okus je mil in nevpadljiv.",
+      "sporePrint": "Trosni prah je bel do smetanast. Trosi so elipsoidni, gladki in amiloidni, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrofna. Raste posamič, v manjših skupinah ali v rahlih šopih na odpadlih, pogosto delno zakopanih, trohnečih vejah, vejicah in listih, skoraj vedno bukovih, le redko jesenovih, hrastovih ali drugih listavcev. Ima rada vlažne bukove gozdove na bazičnih ali apnenčastih tleh. Trosnjake razvija od avgusta do novembra, največ najdb je septembra in oktobra.",
+      "uses": "Neužitna. Trosnjaki so drobni, tankomesnati in nimajo kulinarične vrednosti.",
+      "confusion": "Krvobetna čeladica (Mycena haematopus) ob poškodbi prav tako izloča mleko, vendar je to temno krvavo rdeče; raste v šopih na štorih in deblih ter ima temen, vinsko rjav klobuk z drobno nazobčanim robom. Mycena inclinata raste v gostih šopih na hrastovih štorih in ima bet, ki je proti dnišču oranžno rjav, a mleka ne izloča. Nažlebičena čeladica (Mycena polygramma) ima siv klobuk in srebrno siv, vzdolžno nažlebičen bet in prav tako nima mleka.",
+      "notes": "Žafranasto oranžno mleko, oranžne pege na klobuku in lističih ter rumen do oranžen bet jo uvrščajo med čeladice, ki jih je na terenu najlaže prepoznati. V Evropi njena razširjenost v veliki meri sledi razširjenosti bukve. Večina evropskih najdb je od avgusta do novembra, z vrhom oktobra.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.inaturalist.org/taxa/566411"
+      ],
+      "label": "žoltosočna čeladica"
+    },
+    "sr": {
+      "description": "Ситна, витка гљива букових шума са купастим до звонастим, сивосмеђим шеширом и дугом, танком дршком која је горе жућкаста, а према дну јарконаранџаста до црвенонаранџаста. Шешир, листићи и дршка често су наранџасто пегави, а сваки оштећени део одмах лучи шафранастонаранџасто млеко које боји прсте. Расте на опалим, трулим буковим гранчицама, гранама и листинцу и распрострањена је у Европи свуда где расте буква.",
+      "cap": "Шешир је пречника 0,5–2,5 cm, у почетку купаст, затим звонаст, често са малом шиљатом или уском грбицом. Површина је глатка, када је сува свиласта и провидно пругаста скоро до средине. Средина је тамно сивосмеђа до црвенкасто или маслинасто смеђа, а према ободу шешир бледи до сивожућкасте или беличасте боје. Често је посут расутим наранџастим до наранџастоцрвеним пегама.",
+      "hymenium": "Листићи су прирасли са малим силазним зупцем, прилично ретки, до дршке их допире 15–20. Беличасти су до светлосиви и често наранџасто или наранџастоцрвено пегави, нарочито код старијих плодних тела.",
+      "stipe": "Дршка је дуга 5–12 cm и дебела само 0,1–0,2 cm, ваљкаста, шупља, права или благо закривљена и прилично крута. Горе је бледо жућкаста до сивкаста, а према дну прелази у јарко жутонаранџасту до наранџастоцрвену боју. Дно је обрасло беличастим или жућкастим длачицама и често се укорењује у закопаном дрвету. Када се преломи, дршка лучи обиље шафранастонаранџастог млека.",
+      "flesh": "Месо је веома танко и водењаво и при сваком оштећењу лучи шафранастонаранџасто млеко. Мирис је слаб, понекад на ротквицу или благо на хлор, а укус благ и неупадљив.",
+      "sporePrint": "Отисак спора је бео до крем. Споре су елипсоидне, глатке и амилоидне, 7–11 × 4–6 µm.",
+      "habitat": "Сапротрофна. Расте појединачно, у малим групама или у растреситим бусенима на опалим, често делимично закопаним, трулим гранама, гранчицама и лишћу, готово увек букве, а само ретко јасена, храста или других лишћара. Воли влажне букове шуме на базним или кречњачким земљиштима. Плодна тела развија од августа до новембра, а највише налаза је у септембру и октобру.",
+      "uses": "Нејестива. Плодна тела су ситна, танког меса и немају кулинарску вредност.",
+      "confusion": "Mycena haematopus такође лучи млеко када се оштети, али је оно тамно крвавоцрвено; расте у бусенима на пањевима и стаблима и има таман, винскосмеђ шешир са фино назубљеним ободом. Mycena inclinata расте у густим бусенима на храстовим пањевима, а дршка јој је према дну наранџастосмеђа, али не лучи млеко. Mycena polygramma има сив шешир и сребрнастосиву, уздужно избраздану дршку и такође нема млека.",
+      "notes": "Шафранастонаранџасто млеко, наранџасте пеге на шеширу и листићима и жута до наранџаста дршка чине је једном од врста рода Mycena које се на терену најлакше препознају. У Европи њена распрострањеност углавном прати распрострањеност букве. Већина европских налаза потиче из периода од августа до новембра, са врхунцем у октобру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, smal hätta i bokskog med kägelformad till klocklik, gråbrun hatt och en lång, tunn fot som är gulaktig upptill och klart orange till rödorange mot basen. Hatt, skivor och fot är ofta orangefläckiga, och varje skadad del avger genast en saffransorange mjölksaft som färgar fingrarna. Den växer på nedfallna, murknande bokkvistar, grenar och lövförna och är spridd i Europa överallt där bok växer.",
+      "cap": "Hatten är 0,5–2,5 cm bred, först kägelformad, sedan klocklik, ofta med en liten spetsig eller smal puckel. Ytan är slät, sidenartad i torrt tillstånd och genomskinligt strimmig nästan in till mitten. Mitten är mörkt gråbrun till rödaktig eller olivbrun, och mot kanten blir hatten blekare, gråaktigt gul till vitaktig. Den är ofta beströdd med spridda orange till orangeröda fläckar.",
+      "hymenium": "Skivorna är fastvuxna med en liten nedlöpande tand, ganska glesa, och 15–20 når foten. De är vitaktiga till ljusgrå och ofta orange eller orangeröda fläckiga, särskilt hos äldre fruktkroppar.",
+      "stipe": "Foten är 5–12 cm lång och bara 0,1–0,2 cm tjock, cylindrisk, ihålig, rak eller svagt böjd och ganska styv. Upptill är den blekt gulaktig till gråaktig och mot basen blir den klart gulorange till orangeröd. Basen är täckt av vitaktiga eller gulaktiga hår och rotar sig ofta i nedgrävd ved. När foten bryts avger den rikligt med saffransorange mjölksaft.",
+      "flesh": "Köttet är mycket tunt och vattnigt och avger saffransorange mjölksaft där det skadas. Lukten är svag, ibland av rättika eller svagt av klor, och smaken är mild och utan särprägel.",
+      "sporePrint": "Sporpulvret är vitt till krämfärgat. Sporerna är ellipsoida, släta och amyloida, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrof. Den växer ensam, i små grupper eller i lösa tuvor på nedfallna, ofta delvis nedgrävda, murknande grenar, kvistar och löv, nästan alltid av bok och bara sällan av ask, ek eller andra lövträd. Den föredrar fuktiga bokskogar på basrik eller kalkhaltig mark. Den bildar fruktkroppar från augusti till november, med flest fynd i september och oktober.",
+      "uses": "Oätlig. Fruktkropparna är mycket små och tunnköttiga och saknar värde i köket.",
+      "confusion": "Blodhätta (Mycena haematopus) blöder också när den skadas, men dess mjölksaft är mörkt blodröd; den växer i tuvor på stubbar och stammar och har en mörkt vinbrun hatt med fint tandad kant. Tuvhätta (Mycena inclinata) växer i täta tuvor på ekstubbar och har en fot som blir orangebrun mot basen, men den avger ingen mjölksaft. Silverhätta (Mycena polygramma) har en grå hatt och en silvergrå, längsfårad fot och saknar också mjölksaft.",
+      "notes": "Den saffransorange mjölksaften, de orange fläckarna på hatt och skivor och den gula till orange foten gör den till en av de hättor som är lättast att känna igen i fält. I Europa följer dess utbredning i stort sett bokens. De flesta europeiska fynd görs mellan augusti och november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Saffransh%C3%A4tta",
+        "https://www.gbif.org/species/2526838"
+      ],
+      "label": "saffranshätta"
+    },
+    "tr": {
+      "description": "Kayın ormanlarında yetişen, konik ila çan biçimli, grimsi kahverengi şapkalı ve üstte sarımsı, tabana doğru parlak turuncu ila kırmızımsı turuncu renkli uzun, ince saplı küçük ve narin bir mantar. Şapka, lameller ve sap çoğu zaman turuncu lekelidir ve kırılan her kısım hemen parmakları boyayan safran turuncusu bir süt salgılar. Yere düşmüş, çürümekte olan kayın dalcıkları, dalları ve yaprak döküntüsü üzerinde yetişir ve Avrupa'da kayının yetiştiği her yerde yaygındır.",
+      "cap": "Şapka 0,5–2,5 cm çapındadır; önce konik, sonra çan biçimlidir ve çoğu zaman küçük, sivri ya da dar bir tümseği vardır. Yüzeyi düzdür, kuruyken ipeksidir ve neredeyse ortasına kadar yarı saydam çizgilidir. Ortası koyu grimsi kahverengi ila kırmızımsı ya da zeytin kahverengidir; kenara doğru şapka grimsi sarıdan beyazımsıya açılır. Çoğu zaman dağınık turuncu ila turuncu kırmızı lekelerle bezelidir.",
+      "hymenium": "Lameller küçük, aşağı inen bir dişle sapa bitişiktir, oldukça seyrektir ve 15–20 tanesi sapa ulaşır. Beyazımsı ila soluk gridir ve özellikle yaşlı meyve gövdelerinde çoğu zaman turuncu ya da turuncu kırmızı lekelidir.",
+      "stipe": "Sap 5–12 cm uzunluğunda ve yalnızca 0,1–0,2 cm kalınlığındadır; silindirik, içi boş, düz ya da hafifçe eğri ve oldukça serttir. Üstte soluk sarımsı ila grimsi olup tabana doğru parlak sarımsı turuncu ila turuncu kırmızıya döner. Tabanı beyazımsı ya da sarımsı tüylerle kaplıdır ve çoğu zaman gömülü odunun içine kök salar. Kırıldığında bol miktarda safran turuncusu süt salgılar.",
+      "flesh": "Eti çok ince ve sulu olup her yaralanmada safran turuncusu süt salgılar. Kokusu zayıftır, bazen turp ya da hafif klor kokar; tadı yumuşak ve belirgin değildir.",
+      "sporePrint": "Spor izi beyaz ila krem rengidir. Sporlar elipsoit, düz ve amiloittir, 7–11 × 4–6 µm.",
+      "habitat": "Saprotrof. Yere düşmüş, çoğu zaman kısmen gömülü, çürümekte olan dallar, dalcıklar ve yapraklar üzerinde, neredeyse her zaman kayın ve yalnızca nadiren dişbudak, meşe ya da diğer yapraklı ağaçlar üzerinde, tek tek, küçük gruplar halinde ya da gevşek kümeler halinde yetişir. Bazca zengin ya da kireçli topraklardaki nemli kayın ormanlarını tercih eder. Ağustostan kasıma kadar meyve verir; kayıtların çoğu eylül ve ekim aylarına aittir.",
+      "uses": "Yenmez. Meyve gövdeleri çok küçük ve ince etlidir, mutfakta hiçbir değeri yoktur.",
+      "confusion": "Mycena haematopus da kırıldığında süt salgılar, ancak sütü koyu kan kırmızısıdır; kütükler ve gövdeler üzerinde kümeler halinde yetişir ve kenarı ince dişli, koyu şarap kahverengisi bir şapkası vardır. Mycena inclinata meşe kütükleri üzerinde sık kümeler halinde yetişir ve sapı tabana doğru turuncu kahverengiye döner, ama süt salgılamaz. Mycena polygramma gri bir şapkaya ve boyuna oluklu, gümüşi gri bir sapa sahiptir; onun da sütü yoktur.",
+      "notes": "Safran turuncusu süt, şapka ve lamellerdeki turuncu lekeler ve sarıdan turuncuya sap, onu arazide en kolay tanınan Mycena türlerinden biri yapar. Avrupa'daki yayılışı büyük ölçüde kayınınkini izler. Avrupa kayıtlarının çoğu ağustos ile kasım arasındadır ve en yoğun dönem ekimdir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Невелика струнка міцена букових лісів із конічним або дзвоникуватим сіро-коричневим капелюшком і довгою тонкою ніжкою, жовтуватою вгорі та яскраво-помаранчевою або червоно-помаранчевою до основи. Капелюшок, пластинки та ніжка часто вкриті помаранчевими плямами, а будь-яка пошкоджена частина одразу виділяє шафраново-помаранчевий молочний сік, що забарвлює пальці. Росте на опалих гниючих букових гілочках, гілках і листовому опаді та поширена в Європі всюди, де росте бук.",
+      "cap": "Капелюшок 0,5–2,5 см у діаметрі, спершу конічний, потім дзвоникуватий, часто з невеликим гострим або вузьким горбиком. Поверхня гладенька, у сухому стані шовковиста й просвічувально-смугаста майже до центру. Центр темний сіро-коричневий, до червонувато- або оливково-коричневого, до краю капелюшок світлішає до сірувато-жовтого або білуватого. Часто він усіяний розкиданими помаранчевими або помаранчево-червоними плямами.",
+      "hymenium": "Пластинки прирослі з невеликим низбіжним зубцем, досить рідкі, до ніжки доходять 15–20. Вони білуваті або блідо-сірі й часто з помаранчевими чи помаранчево-червоними плямами, особливо в старіших плодових тіл.",
+      "stipe": "Ніжка 5–12 см завдовжки і лише 0,1–0,2 см завтовшки, циліндрична, порожниста, пряма або злегка вигнута, досить жорстка. Угорі вона блідо-жовтувата або сірувата, до основи стає яскраво жовто-помаранчевою або помаранчево-червоною. Основа вкрита білуватими або жовтуватими волосками й часто вкорінюється в похованій деревині. При зламі ніжка рясно виділяє шафраново-помаранчевий молочний сік.",
+      "flesh": "М'якуш дуже тонкий і водянистий та при кожному пошкодженні виділяє шафраново-помаранчевий молочний сік. Запах слабкий, іноді редисковий або злегка хлорний, смак м'який, невиразний.",
+      "sporePrint": "Споровий порошок білий або кремовий. Спори еліпсоїдні, гладенькі, амілоїдні, 7–11 × 4–6 мкм.",
+      "habitat": "Сапротроф. Росте поодинці, невеликими групами або пухкими пучками на опалих, часто частково похованих гниючих гілках, гілочках і листках, майже завжди бука і лише зрідка ясена, дуба чи інших листяних дерев. Віддає перевагу вологим буковим лісам на багатих на основи або вапнякових ґрунтах. Плодові тіла утворює з серпня до листопада, найбільше знахідок у вересні та жовтні.",
+      "uses": "Неїстівна. Плодові тіла крихітні, тонком'ясисті й кулінарної цінності не мають.",
+      "confusion": "Міцена кров'яноніжкова (Mycena haematopus) при пошкодженні теж виділяє сік, але він темний, криваво-червоний; вона росте пучками на пнях і стовбурах і має темний винно-коричневий капелюшок із дрібнозубчастим краєм. Mycena inclinata росте густими пучками на дубових пнях, її ніжка до основи стає помаранчево-коричневою, але соку вона не виділяє. Міцена борозенчаста (Mycena polygramma) має сірий капелюшок і сріблясто-сіру поздовжньо борозенчасту ніжку й теж не має молочного соку.",
+      "notes": "Шафраново-помаранчевий молочний сік, помаранчеві плями на капелюшку й пластинках і жовто-помаранчева ніжка роблять її однією з міцен, які найлегше впізнати в природі. У Європі її ареал значною мірою збігається з ареалом бука. Більшість європейських знахідок припадає на період із серпня до листопада з піком у жовтні.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9C%D1%96%D1%86%D0%B5%D0%BD%D0%B0_%D1%88%D0%B0%D1%84%D1%80%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0"
+      ],
+      "label": "міцена шафранова"
+    },
+    "zh": {
+      "description": "一種生於山毛櫸林的小型纖細菇類，菌蓋圓錐形至鐘形，灰褐色，菌柄細長，上部帶黃色，向基部轉為鮮橙色至紅橙色。菌蓋、菌褶與菌柄常帶橙色斑點，任何部位一經折斷，立即流出番紅花般的橙色乳汁，會染黃手指。生於掉落、正在腐朽的山毛櫸細枝、枝條與落葉上，在歐洲凡有山毛櫸生長之處皆廣泛分布。",
+      "cap": "菌蓋直徑0.5–2.5 cm，初為圓錐形，後呈鐘形，常具小而尖或窄的臍突。表面平滑，乾時呈絲質光澤，幾乎至中央可見半透明條紋。中央暗灰褐色至紅褐色或橄欖褐色，向邊緣漸淡，呈灰黃色至帶白色。常散布橙色至橙紅色斑點。",
+      "hymenium": "菌褶直生並具小型下延齒，頗稀疏，達菌柄者15–20片。白色至淡灰色，常帶橙色或橙紅色斑點，老熟子實體尤甚。",
+      "stipe": "菌柄長5–12 cm，粗僅0.1–0.2 cm，圓柱形，中空，直立或略彎曲，頗為硬挺。上部淡黃色至帶灰色，向基部轉為鮮黃橙色至橙紅色。基部覆白色或黃色毛，常向埋藏的木材中延伸生根。菌柄折斷時大量流出番紅花般的橙色乳汁。",
+      "flesh": "菌肉極薄而多水，凡受傷處皆流出番紅花般的橙色乳汁。氣味微弱，有時似蘿蔔或略帶氯味，味道溫和無特殊。",
+      "sporePrint": "孢子印白色至奶油色。孢子橢圓形，平滑，具類澱粉質反應，7–11 × 4–6 µm。",
+      "habitat": "腐生。單生、小群生或疏鬆叢生於掉落且正在腐朽、常部分埋入土中的枝條、細枝與葉片上，幾乎總是山毛櫸，僅偶見於白蠟樹、櫟樹或其他闊葉樹。偏好鹽基豐富或石灰質土壤上的潮濕山毛櫸林。子實體於8月至11月出現，大多數紀錄在9月與10月。",
+      "uses": "不可食用。子實體極小且肉薄，沒有食用價值。",
+      "confusion": "紅紫柄小菇（Mycena haematopus）受傷時同樣流出汁液，但其汁液為暗血紅色；叢生於樹樁與倒木上，菌蓋為暗酒褐色，邊緣具細齒。Mycena inclinata密集叢生於櫟樹樹樁上，菌柄向基部轉為橙褐色，但不流出乳汁。溝傘小菇（Mycena polygramma）菌蓋灰色，菌柄銀灰色並具縱溝，同樣沒有乳汁。",
+      "notes": "番紅花般的橙色乳汁、菌蓋與菌褶上的橙色斑點，以及黃色至橙色的菌柄，使它成為野外最容易辨認的Mycena屬物種之一。在歐洲，其分布大致與山毛櫸的分布一致。歐洲大多數紀錄落在8月至11月之間，10月最多。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2526838",
+        "https://www.catalogueoflife.org/data/taxon/44SY6"
+      ],
+      "label": "橙黃小菇"
+    },
+    "zh-hans": {
+      "description": "一种生于山毛榉林的小型纤细菇类，菌盖圆锥形至钟形，灰褐色，菌柄细长，上部带黄色，向基部转为鲜橙色至红橙色。菌盖、菌褶和菌柄常带橙色斑点，任何部位一经折断，立即流出番红花般的橙色乳汁，会染黄手指。生于掉落、正在腐朽的山毛榉细枝、枝条和落叶上，在欧洲凡有山毛榉生长之处均广泛分布。",
+      "cap": "菌盖直径0.5–2.5 cm，初为圆锥形，后呈钟形，常具小而尖或窄的脐突。表面平滑，干时呈丝质光泽，几乎至中央可见半透明条纹。中央暗灰褐色至红褐色或橄榄褐色，向边缘渐淡，呈灰黄色至带白色。常散布橙色至橙红色斑点。",
+      "hymenium": "菌褶直生并具小型下延齿，颇稀疏，达菌柄者15–20片。白色至淡灰色，常带橙色或橙红色斑点，老熟子实体尤甚。",
+      "stipe": "菌柄长5–12 cm，粗仅0.1–0.2 cm，圆柱形，中空，直立或略弯曲，颇为硬挺。上部淡黄色至带灰色，向基部转为鲜黄橙色至橙红色。基部覆白色或黄色毛，常向埋藏的木材中延伸生根。菌柄折断时大量流出番红花般的橙色乳汁。",
+      "flesh": "菌肉极薄而多水，凡受伤处均流出番红花般的橙色乳汁。气味微弱，有时似萝卜或略带氯味，味道温和无特殊。",
+      "sporePrint": "孢子印白色至奶油色。孢子椭圆形，平滑，具淀粉质反应，7–11 × 4–6 µm。",
+      "habitat": "腐生。单生、小群生或疏松丛生于掉落且正在腐朽、常部分埋入土中的枝条、细枝和叶片上，几乎总是山毛榉，仅偶见于白蜡树、栎树或其他阔叶树。偏好盐基丰富或石灰质土壤上的潮湿山毛榉林。子实体于8月至11月出现，大多数记录在9月和10月。",
+      "uses": "不可食。子实体极小且肉薄，没有食用价值。",
+      "confusion": "Mycena haematopus受伤时同样流出汁液，但其汁液为暗血红色；丛生于树桩和倒木上，菌盖为暗酒褐色，边缘具细齿。Mycena inclinata密集丛生于栎树树桩上，菌柄向基部转为橙褐色，但不流出乳汁。Mycena polygramma菌盖灰色，菌柄银灰色并具纵沟，同样没有乳汁。",
+      "notes": "番红花般的橙色乳汁、菌盖和菌褶上的橙色斑点，以及黄色至橙色的菌柄，使它成为野外最容易辨认的Mycena属物种之一。在欧洲，其分布大致与山毛榉的分布一致。欧洲大多数记录落在8月至11月之间，10月最多。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus crocatus",
+      "author": "Schrad.",
+      "year": 1794,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 322,
+  "citation": "Führ. Pilzk. (Zerbst): 108 (1871)"
+},
+{
+  "name": "Ramaria stricta",
+  "author": "(Pers.) Quél.",
+  "family": "Gomphaceae",
+  "genus": "Ramaria",
+  "order": "Gomphales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Phallomycetidae",
+    "Gomphales",
+    "Gomphaceae",
+    "Ramaria"
+  ],
+  "summary": [
+    "Gomphales",
+    "Gomphaceae",
+    "Ramaria"
+  ],
+  "edibility": "inedible",
+  "hymenium": "smooth",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 3.0,
+  "capTo": 8.0,
+  "stipeHeightFrom": 1.0,
+  "stipeHeightTo": 4.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "kuřátka přímá",
+    "da": "rank koralsvamp",
+    "de": "Steife Koralle",
+    "en": "upright coral",
+    "es": "ramaria apretada",
+    "et": "sirge harik",
+    "fi": "suorahaarakas",
+    "fr": "clavaire dressée",
+    "hu": "merev korallgomba",
+    "ja": "チャホウキタケ",
+    "lt": "statusis šakočius",
+    "lv": "stāvā korallene",
+    "nl": "Rechte koraalzwam",
+    "no": "rank korallsopp",
+    "pl": "koralówka sztywna",
+    "ru": "рогатик прямой",
+    "sk": "strapačka vzpriamená",
+    "sl": "čopičasta griva",
+    "sv": "rak fingersvamp",
+    "uk": "рогатик прямий",
+    "zh": "密枝瑚菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [
+      "upright coral fungus"
+    ],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "clavaire droite"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "рамария прямая"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [
+      "рамарія пряма"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=355674",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=355674",
+      "https://api.gbif.org/v1/species/8869949",
+      "https://www.wikidata.org/wiki/Q633746",
+      "https://www.inaturalist.org/taxa/1717977",
+      "https://en.wikipedia.org/wiki/Ramaria_stricta",
+      "https://nl.wikipedia.org/wiki/Rechte_koraalzwam",
+      "https://www.first-nature.com/fungi/ramaria-stricta.php",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Ku%C5%99%C3%A1tka_p%C5%99%C3%ADm%C3%A1",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "da": [
+      "https://www.gbif.org/species/8869949"
+    ],
+    "de": [
+      "http://www.diversitymobile.net/wiki/About_%22Taxon_list_of_fungi_and_fungal-like_organisms_from_Germany_compiled_by_the_DGfM%22",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "es": [
+      "https://ipt.gbif.es/resource?r=iberian-fungi",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "et": [
+      "https://api.plutof.ut.ee/v1/taxonomy/taxonnodes/171403/",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "fa": [],
+    "fi": [
+      "https://laji.fi/taxon/list?finnish=true",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "fr": [
+      "https://inpn.mnhn.fr/",
+      "https://www.gbif.org/species/8869949",
+      "https://fr.wikipedia.org/wiki/Clavaire_droite"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Merev_korallgomba",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.mycology-jp.org/html/checklist_wlist.html",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "nl": [
+      "https://www.nederlandsesoorten.nl/",
+      "https://www.gbif.org/species/8869949",
+      "https://nl.wikipedia.org/wiki/Rechte_koraalzwam"
+    ],
+    "no": [
+      "https://artsdatabanken.no/",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Koral%C3%B3wka_sztywna",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B3%D0%B0%D1%82%D0%B8%D0%BA_%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B9",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "sk": [
+      "https://sk.wikipedia.org/wiki/Strapa%C4%8Dka_vzpriamen%C3%A1",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "sl": [
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+      "https://www.gbif.org/species/8869949"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.dyntaxa.se/",
+      "https://www.gbif.org/species/8869949",
+      "https://sv.wikipedia.org/wiki/Rak_fingersvamp"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.gbif.org/species/8869949",
+      "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BC%D0%B0%D1%80%D1%96%D1%8F_%D0%BF%D1%80%D1%8F%D0%BC%D0%B0"
+    ],
+    "zh": [
+      "https://www.gbif.org/species/8869949",
+      "https://www.wikidata.org/wiki/Q633746"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-08",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_1.webp",
+      "author": "Fabien Piednoir",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/27568237/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_2.webp",
+      "author": "John Potter",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/168377977/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_3.webp",
+      "author": "Eleftherios Katsillis",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/244117438/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_4.webp",
+      "author": "Tim Johnson",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/244764428/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_5.webp",
+      "author": "gerardbertrand",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/761642374/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Ramaria_stricta_adrian_supplied.jpeg (from Adrian's ~/Downloads/Ramaria stricta.jpeg on the Mac, 849142 bytes, mtime 2026-12-08 09:15 CST), 1752×2336 RGB JPEG (3:4), SHA-256 36852c2121fda5ce790a0bf788256b090dc74bb791447b0593a4ce67b5780b6e, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 rather than the usual 896×1200 the fixed 48 px side trim does not give 2:3; instead a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork (x 171–1609, y 175–2199) and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_1.webp",
+      "author": "Fabien Piednoir",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27568237/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_2.webp",
+      "author": "John Potter",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/168377977/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_3.webp",
+      "author": "Eleftherios Katsillis",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244117438/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_4.webp",
+      "author": "Tim Johnson",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/244764428/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Gomphales/Gomphaceae/Ramaria_stricta/Ramaria_stricta_5.webp",
+      "author": "gerardbertrand",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/761642374/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر مرجاني متوسط الحجم يتكوّن من فروع كثيرة نحيلة منتصبة، تنشأ متوازية تقريبًا من جذع قصير وتشكّل خصلة كثيفة تشبه المكنسة. الفروع بلون المغرة الباهت إلى البيج الوردي أو البني القرفي، وأطرافها صفراء باهتة وهي طازجة، وتتلوّن ببطء بالأحمر النبيذي إلى البني المحمر حيث تُلمس. ينمو على الخشب الميت، وغالبًا على الجذوع المقطوعة أو على الخشب والجذور المدفونة، ولا سيما أشجار عريضة الأوراق مثل الزان، وأقل من ذلك على الصنوبريات، وهو واسع الانتشار في أوروبا.",
+      "cap": "لا توجد قبعة. يبلغ ارتفاع الجسم الثمري 4–10 سم وعرضه 3–8 سم. يتفرّع مرارًا إلى فروع متزاحمة تبقى منتصبة تمامًا ومتوازية تقريبًا. يبلغ سمك الفروع 1–5 مم، وتنتهي بطرفين إلى خمسة أطراف قصيرة حادة شبيهة بالأشواك. الفروع بلون المغرة الباهت إلى البيج القرفي، وغالبًا ما يكون فيها مسحة وردية خفيفة، أما الأطراف الفتية فصفراء باهتة إلى صفراء مخضرة. تصبح الأجزاء الملموسة أو المتضررة ببطء حمراء نبيذية إلى بنية محمرة.",
+      "hymenium": "يغطي السطح الأملس الحامل للأبواغ جوانب الفروع، ولا توجد صفائح أو أنابيب أو أشواك. ويصبح أكثر ميلًا إلى لون المغرة مع نضج الأبواغ.",
+      "stipe": "الساق (الجذع) قصيرة، طولها 1–4 سم وسمكها 0.5–1.5 سم، وسرعان ما تنقسم إلى الفروع. لونها أبيض مائل إلى المغرة الباهتة، وتحمرّ عند الضغط. وفي قاعدتها غزل فطري أبيض وحبال بيضاء تشبه الجذور (جذامير فطرية) تثبّتها في الخشب.",
+      "flesh": "اللحم أبيض مائل إلى الأصفر الباهت، قاسٍ ومطاطي بعض الشيء. الرائحة ضعيفة، وغالبًا ما تشبه اليانسون قليلًا، والطعم مرّ.",
+      "sporePrint": "طبعة الأبواغ صفراء مغرية إلى قرفية. الأبواغ إهليلجية، خشنة خشونة دقيقة، 7–10 × 3.5–5.5 ميكرومتر.",
+      "habitat": "رمّي يعيش على الخشب الميت. ينمو منفردًا أو في مجموعات صغيرة على الجذوع المقطوعة والجذوع الساقطة والخشب والجذور المدفونة، وأحيانًا على نشارة الخشب في الحدائق والمتنزهات. الخشب في الغالب من أشجار عريضة الأوراق، ولا سيما الزان، وأقل من ذلك من الصنوبريات. يثمر من أغسطس إلى نوفمبر، ومعظم السجلات في سبتمبر وأكتوبر.",
+      "uses": "غير صالح للأكل. لحمه قاسٍ ومرّ.",
+      "confusion": "ينمو Ramaria formosa على التربة تحت الأشجار عريضة الأوراق، وفروعه وردية بلون السلمون بأطراف صفراء ليمونية فوق قاعدة بيضاء سميكة، وهو سام ويسبب اضطرابات هضمية. أما Clavulina coralloides فأبيض إلى كريمي، أطرافه مفلطحة وذات عُرف دقيق، وطبعة أبواغه بيضاء، وينمو على التربة. ويكون Calocera viscosa أصفر زاهيًا كصفار البيض إلى برتقالي، هلامي القوام ولزجًا قليلًا، وينمو على خشب الصنوبريات. وينمو Artomyces pyxidatus أيضًا على الخشب المتعفن، لكن كل طرف من فروعه ينتهي بكأس صغيرة محاطة بنتوءات كالتاج، وطبعة أبواغه بيضاء.",
+      "notes": "إن الفروع المنتصبة تمامًا والمتوازية تقريبًا، والأطراف الصفراء الباهتة، والتلوّن البطيء بالأحمر النبيذي، والنمو على الخشب، تجعله مجتمعة من أسهل الفطريات المرجانية تمييزًا. وهو من أكثر الفطريات المرجانية النامية على الخشب شيوعًا في أوروبا. وتقع معظم السجلات الأوروبية بين أغسطس ونوفمبر، مع ذروة في أكتوبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Кораловидна гъба със среден размер, съставена от много тънки, изправени клонки, които излизат почти успоредно от късо стъбло и образуват гъст, подобен на метла сноп. Клонките са бледоохрени до розовеещо-бежови или канеленокафяви, в свежо състояние с бледожълти върхове, а там, където бъдат докоснати, бавно се оцветяват във винено-червено до червеникавокафяво. Расте върху мъртва дървесина, често върху пънове или върху заровена дървесина и корени, главно на широколистни дървета като бука, по-рядко на иглолистни, и е широко разпространена в Европа.",
+      "cap": "Шапка липсва. Плодното тяло е високо 4–10 cm и широко 3–8 cm. То многократно се разклонява на нагъсто разположени клонки, които остават строго изправени и почти успоредни. Клонките са дебели 1–5 mm и завършват с два до пет къси, остри, бодилести върха. Клонките са бледоохрени до канеленобежови, често с лек розов оттенък, а младите върхове са бледожълти до зеленикавожълти. Докоснатите или наранени места бавно стават винено-червени до червеникавокафяви.",
+      "hymenium": "Гладката повърхност, която образува спорите, покрива страните на клонките; няма ламели, тръбички или шипове. С узряването на спорите тя става по-охрена.",
+      "stipe": "Пънчето (стъблото) е късо, дълго 1–4 cm и дебело 0,5–1,5 cm, и скоро се разделя на клонки. То е белезникаво до бледоохрено и почервенява при натиск. В основата има бял мицел и бели, подобни на корени шнурове (ризоморфи), които го закрепват в дървесината.",
+      "flesh": "Месото е белезникаво до бледожълто, жилаво и донякъде гумено. Мирисът е слаб, често леко на анасон, а вкусът е горчив.",
+      "sporePrint": "Споровият отпечатък е жълто-охрен до канелен. Спорите са елипсоидни, финобрадавичести, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Сапротроф върху мъртва дървесина. Расте единично или на малки групи върху пънове, паднали стволове, заровена дървесина и корени, понякога и върху дървесни стърготини в паркове и градини. Дървесината е предимно от широколистни, особено бук, и по-рядко от иглолистни. Плододава от август до ноември, като най-много находки има през септември и октомври.",
+      "uses": "Негодна за консумация. Месото е жилаво и горчиво.",
+      "confusion": "Красивата коралка (Ramaria formosa) расте на почвата под широколистни дървета и има сьомгово-розови клонки с лимоненожълти върхове над дебела бяла основа; тя е отровна и причинява храносмилателни разстройства. Кораловидната клавулина (Clavulina coralloides) е бяла до кремава, има сплескани, фино гребеновидни върхове и бял споров отпечатък и расте на почвата. Лепкавата коралка (Calocera viscosa) е яркожълта като жълтък до оранжева, желатинова и леко лепкава и расте върху иглолистна дървесина. Чашеносещият корал (Artomyces pyxidatus) също расте върху гниеща дървесина, но всеки връх на клонка завършва с малка чашка, обградена със зъбци като корона, а споровият му отпечатък е бял.",
+      "notes": "Строго изправените, почти успоредни клонки, бледожълтите върхове, бавното винено-червено оцветяване и растежът върху дървесина заедно я правят една от по-лесно разпознаваемите кораловидни гъби. Тя е една от най-обикновените кораловидни гъби по дървесина в Европа. Повечето европейски находки са между август и ноември, с връх през октомври.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velká korálovitá houba složená z mnoha štíhlých, vzpřímených větví, které vyrůstají téměř rovnoběžně z krátkého kmene a tvoří hustý trs připomínající koště. Větve jsou bledě okrové až narůžovělé nebo skořicově hnědé, za čerstva se světle žlutými špičkami, a kde se jich dotkneme, pomalu hnědnou do vínově červené až červenohnědé. Roste na mrtvém dřevě, často na pařezech nebo na zahrabaném dřevě a kořenech, hlavně listnáčů, jako je buk, méně často jehličnanů, a v Evropě je rozšířená.",
+      "cap": "Klobouk chybí. Plodnice je 4–10 cm vysoká a 3–8 cm široká. Opakovaně se větví v nahloučené větve, které zůstávají přísně vzpřímené a téměř rovnoběžné. Větve jsou 1–5 mm silné a končí dvěma až pěti krátkými, ostrými, trnovitými špičkami. Větve jsou bledě okrové až skořicově žlutohnědé, často s lehce narůžovělým nádechem, mladé špičky jsou světle žluté až zelenavě žluté. Otlačená nebo poraněná místa pomalu barví vínově červeně až červenohnědě.",
+      "hymenium": "Hladký povrch nesoucí výtrusy pokrývá boky větví; lupeny, rourky ani ostny nejsou vyvinuty. Jak výtrusy dozrávají, stává se okrovějším.",
+      "stipe": "Třeň (kmen) je krátký, 1–4 cm dlouhý a 0,5–1,5 cm silný, a brzy se dělí ve větve. Je bělavý až bledě okrový a otlačením červená. Na bázi nese bílé mycelium a bílá kořínkovitá vlákna (rhizomorfy), která ho ukotvují ve dřevě.",
+      "flesh": "Dužnina je bělavá až světle žlutá, tuhá a poněkud gumovitá. Vůně je slabá, často lehce anýzová, chuť je hořká.",
+      "sporePrint": "Výtrusný prach je žlutookrový až skořicový. Výtrusy jsou elipsoidní, jemně zdrsněné, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofní na mrtvém dřevě. Roste jednotlivě nebo v malých skupinách na pařezech, padlých kmenech, zahrabaném dřevě a kořenech, někdy i na dřevní štěpce v parcích a zahradách. Dřevo je většinou z listnáčů, zejména z buku, méně často z jehličnanů. Plodnice vytváří od srpna do listopadu, nejvíce nálezů je ze září a října.",
+      "uses": "Nejedlá. Dužnina je tuhá a hořká.",
+      "confusion": "Kuřátka sličná (Ramaria formosa) rostou na zemi pod listnáči a mají lososově růžové větve s citronově žlutými špičkami nad silnou bílou bází; jsou jedovatá a vyvolávají zažívací potíže. Kuřátečko hřebenité (Clavulina coralloides) je bílé až krémové, má zploštělé, jemně hřebenité špičky a bílý výtrusný prach a roste na půdě. Krásnorůžek lepkavý (Calocera viscosa) je jasně žloutkově žlutý až oranžový, rosolovitý a mírně lepkavý a roste na dřevě jehličnanů. Korunokyjka svícnovitá (Artomyces pyxidatus) také roste na tlejícím dřevě, ale každá špička větve končí malým pohárkem lemovaným hroty jako korunka a její výtrusný prach je bílý.",
+      "notes": "Přísně vzpřímené, téměř rovnoběžné větve, světle žluté špičky, pomalé vínově červené barvení a růst na dřevě z ní společně dělají jednu z lépe rozpoznatelných korálovitých hub. Patří k nejběžnějším korálovitým houbám rostoucím na dřevě v Evropě. Většina evropských nálezů spadá do období od srpna do listopadu, s vrcholem v říjnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Ku%C5%99%C3%A1tka_p%C5%99%C3%ADm%C3%A1",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "kuřátka přímá"
+    },
+    "da": {
+      "description": "En mellemstor koralsvamp af mange slanke, oprette grene, der vokser næsten parallelt op fra en kort stamme og danner en tæt, kostlignende tot. Grenene er blegt okkerfarvede til rosa-læderfarvede eller kanelbrune, i frisk tilstand med blegt gule spidser, og de farves langsomt vinrøde til rødbrune, hvor de berøres. Den vokser på dødt ved, ofte på stubbe eller på nedgravet ved og rødder, især af løvtræer som bøg, sjældnere af nåletræer, og er udbredt i Europa.",
+      "cap": "Hat mangler. Frugtlegemet er 4–10 cm højt og 3–8 cm bredt. Det forgrener sig gentagne gange i tætstillede grene, der forbliver strengt oprette og næsten parallelle. Grenene er 1–5 mm tykke og ender i to til fem korte, skarpe, tornagtige spidser. Grenene er blegt okkerfarvede til kanel-læderfarvede, ofte med et svagt rosa skær, og unge spidser er blegt gule til grønligt gule. Berørte eller beskadigede steder bliver langsomt vinrøde til rødbrune.",
+      "hymenium": "Den glatte, sporebærende overflade dækker grenenes sider; der er ingen lameller, rør eller pigge. Den bliver mere okkerfarvet, efterhånden som sporerne modnes.",
+      "stipe": "Stokken (stammen) er kort, 1–4 cm lang og 0,5–1,5 cm tyk, og deler sig snart i grenene. Den er hvidlig til blegt okkerfarvet og rødmer ved tryk. Ved basis har den hvidt mycelium og hvide, rodlignende strenge (rhizomorfer), der forankrer den i veddet.",
+      "flesh": "Kødet er hvidligt til blegt gult, sejt og noget gummiagtigt. Lugten er svag, ofte let af anis, og smagen er bitter.",
+      "sporePrint": "Sporefarven er gulokker til kanelfarvet. Sporerne er ellipsoide, fint ru, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrof på dødt ved. Den vokser enkeltvis eller i små grupper på stubbe, liggende stammer, nedgravet ved og rødder, undertiden også på flis i parker og haver. Veddet er mest af løvtræer, især bøg, og sjældnere af nåletræer. Den sætter frugtlegemer fra august til november, med flest fund i september og oktober.",
+      "uses": "Uspiselig. Kødet er sejt og bittert.",
+      "confusion": "Smuk koralsvamp (Ramaria formosa) vokser på jorden under løvtræer og har laksrosa grene med citrongule spidser over en tyk hvid basis; den er giftig og giver mave-tarm-gener. Kam-troldkølle (Clavulina coralloides) er hvid til cremefarvet, har fladtrykte, fint kamformede spidser og hvidt sporepulver og vokser på jord. Almindelig guldgaffel (Calocera viscosa) er klart æggeblommegul til orange, geléagtig og let klæbrig og vokser på nåletræsved. Kandelabersvamp (Artomyces pyxidatus) vokser også på rådnende ved, men hver grenspids ender i et lille bæger kranset af takker som en krone, og dens sporepulver er hvidt.",
+      "notes": "De strengt oprette, næsten parallelle grene, de blegt gule spidser, den langsomme vinrøde farvning og væksten på ved gør den tilsammen til en af de lettere genkendelige koralsvampe. Den er en af de almindeligste vedboende koralsvampe i Europa. De fleste europæiske fund ligger mellem august og november, med en top i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "rank koralsvamp"
+    },
+    "de": {
+      "description": "Ein mittelgroßer Korallenpilz aus vielen schlanken, aufrechten Ästen, die fast parallel aus einem kurzen Strunk wachsen und ein dichtes, besenartiges Büschel bilden. Die Äste sind blass ocker bis rosa-lederfarben oder zimtbraun, frisch mit blassgelben Spitzen, und verfärben sich an Druckstellen langsam weinrot bis rotbraun. Er wächst auf totem Holz, oft auf Stümpfen oder auf vergrabenem Holz und Wurzeln, vor allem von Laubbäumen wie der Buche, seltener von Nadelbäumen, und ist in Europa weit verbreitet.",
+      "cap": "Ein Hut fehlt. Der Fruchtkörper ist 4–10 cm hoch und 3–8 cm breit. Er verzweigt sich wiederholt in gedrängte Äste, die streng aufrecht und fast parallel bleiben. Die Äste sind 1–5 mm dick und enden in zwei bis fünf kurzen, spitzen, dornartigen Spitzen. Die Äste sind blass ocker bis zimtfarben-lederfarben, oft mit leicht rosa Ton, junge Spitzen sind blassgelb bis grünlich gelb. Berührte oder verletzte Stellen färben sich langsam weinrot bis rotbraun.",
+      "hymenium": "Die glatte, sporentragende Oberfläche überzieht die Seiten der Äste; Lamellen, Röhren oder Stacheln fehlen. Mit reifenden Sporen wird sie ockerlicher.",
+      "stipe": "Der Strunk ist kurz, 1–4 cm lang und 0,5–1,5 cm dick, und teilt sich bald in die Äste. Er ist weißlich bis blass ocker und rötet auf Druck. An der Basis trägt er weißes Myzel und weiße, wurzelartige Stränge (Rhizomorphen), die ihn im Holz verankern.",
+      "flesh": "Das Fleisch ist weißlich bis blassgelb, zäh und etwas gummiartig. Der Geruch ist schwach, oft leicht nach Anis, der Geschmack ist bitter.",
+      "sporePrint": "Das Sporenpulver ist gelbocker bis zimtfarben. Die Sporen sind ellipsoid, fein rau, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotroph auf totem Holz. Er wächst einzeln oder in kleinen Gruppen auf Stümpfen, liegenden Stämmen, vergrabenem Holz und Wurzeln, manchmal auch auf Holzhäcksel in Parks und Gärten. Das Holz stammt meist von Laubbäumen, besonders von Buche, seltener von Nadelbäumen. Er fruktifiziert von August bis November, die meisten Funde stammen aus September und Oktober.",
+      "uses": "Ungenießbar. Das Fleisch ist zäh und bitter.",
+      "confusion": "Die Dreifarbige Koralle (Ramaria formosa) wächst auf dem Boden unter Laubbäumen und hat lachsrosa Äste mit zitronengelben Spitzen über einer dicken weißen Basis; sie ist giftig und verursacht Magen-Darm-Beschwerden. Der Kammförmige Korallenpilz (Clavulina coralloides) ist weiß bis cremefarben, hat abgeflachte, fein kammartige Spitzen und weißes Sporenpulver und wächst auf Erde. Der Klebrige Hörnling (Calocera viscosa) ist leuchtend eidottergelb bis orange, gallertig und leicht klebrig und wächst auf Nadelholz. Die Becherkoralle (Artomyces pyxidatus) wächst ebenfalls auf morschem Holz, doch jede Astspitze endet in einem kleinen, von Zacken kronenartig umsäumten Becher, und ihr Sporenpulver ist weiß.",
+      "notes": "Die streng aufrechten, fast parallelen Äste, die blassgelben Spitzen, das langsame weinrote Verfärben und das Wachstum auf Holz machen ihn zusammen zu einer der leichter erkennbaren Korallen. Er gehört zu den häufigsten holzbewohnenden Korallenpilzen Europas. Die meisten europäischen Funde liegen zwischen August und November, mit einem Höhepunkt im Oktober.",
+      "names": [],
+      "sourceUrls": [
+        "http://www.diversitymobile.net/wiki/About_%22Taxon_list_of_fungi_and_fungal-like_organisms_from_Germany_compiled_by_the_DGfM%22",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "Steife Koralle"
+    },
+    "en": {
+      "description": "A medium-sized coral fungus made of many slender, upright branches that rise almost parallel from a short trunk and form a dense, broom-like tuft. The branches are pale ochre to pinkish buff or cinnamon brown, with pale yellow tips when fresh, and they slowly bruise wine-red to reddish brown where handled. It grows on dead wood, often on stumps or on buried wood and roots, mainly of broadleaf trees such as beech and less often of conifers, and it is widespread in Europe.",
+      "cap": "There is no cap. The fruit body is 4–10 cm tall and 3–8 cm across. It forks repeatedly into crowded branches that stay strictly upright and almost parallel. The branches are 1–5 mm thick and end in two to five short, sharp, thorn-like tips. The branches are pale ochre to cinnamon buff and often have a faint pinkish tint, while young tips are pale yellow to greenish yellow. Handled or damaged parts slowly turn wine-red to reddish brown.",
+      "hymenium": "The spore-bearing surface is smooth and covers the sides of the branches; there are no gills, pores or spines. It turns more ochre as the spores mature.",
+      "stipe": "The trunk is short, 1–4 cm long and 0.5–1.5 cm thick, and soon divides into the branches. It is whitish to pale ochre and bruises reddish. Its base carries white mycelium and white root-like cords (rhizomorphs) that anchor it in the wood.",
+      "flesh": "The flesh is whitish to pale yellow, tough and somewhat rubbery. The smell is faint, often slightly of aniseed, and the taste is bitter.",
+      "sporePrint": "The spore print is yellow-ochre to cinnamon. The spores are ellipsoid and finely roughened, 7–10 × 3.5–5.5 µm.",
+      "habitat": "Saprotrophic on dead wood. It grows singly or in small groups on stumps, fallen logs, buried wood and roots, and sometimes on wood-chip mulch in parks and gardens. The wood is mostly of broadleaf trees, especially beech, and less often of conifers. It fruits from August to November, with most records in September and October.",
+      "uses": "Inedible. The flesh is tough and bitter.",
+      "confusion": "Ramaria formosa grows on the ground under broadleaf trees and has salmon-pink branches with lemon-yellow tips above a thick white base; it is poisonous and causes digestive upset. Clavulina coralloides is white to cream, has flattened, finely crested tips and a white spore print, and grows on soil. Calocera viscosa is bright egg-yolk yellow to orange, gelatinous and slightly sticky, and grows on conifer wood. Artomyces pyxidatus also grows on rotting wood, but each branch tip ends in a small cup ringed with points like a crown, and its spore print is white.",
+      "notes": "The strictly upright, almost parallel branches, the pale yellow tips, the slow wine-red bruising and the growth on wood together make this one of the easier corals to recognise. It is one of the commonest wood-inhabiting coral fungi in Europe. Most European records fall between August and November, with a peak in October.",
+      "names": [
+        "upright coral fungus"
+      ],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=355674",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=355674",
+        "https://api.gbif.org/v1/species/8869949",
+        "https://www.wikidata.org/wiki/Q633746",
+        "https://www.inaturalist.org/taxa/1717977",
+        "https://en.wikipedia.org/wiki/Ramaria_stricta",
+        "https://nl.wikipedia.org/wiki/Rechte_koraalzwam",
+        "https://www.first-nature.com/fungi/ramaria-stricta.php",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "upright coral"
+    },
+    "es": {
+      "description": "Hongo coraloide de tamaño mediano formado por muchas ramas delgadas y erguidas que nacen casi paralelas de un tronco corto y forman un penacho denso en forma de escoba. Las ramas son de color ocre pálido a beige rosado o marrón canela, con las puntas amarillo pálido cuando están frescas, y se tiñen lentamente de rojo vino a marrón rojizo donde se tocan. Crece sobre madera muerta, a menudo en tocones o sobre madera y raíces enterradas, sobre todo de frondosas como el haya y con menos frecuencia de coníferas, y está extendido por Europa.",
+      "cap": "No tiene sombrero. El cuerpo fructífero mide 4–10 cm de alto y 3–8 cm de ancho. Se ramifica repetidamente en ramas apretadas que permanecen estrictamente erguidas y casi paralelas. Las ramas tienen 1–5 mm de grosor y terminan en dos a cinco puntas cortas, agudas y espinosas. Las ramas son de color ocre pálido a beige canela, a menudo con un ligero tono rosado, y las puntas jóvenes son amarillo pálido a amarillo verdoso. Las partes tocadas o dañadas se vuelven lentamente rojo vino a marrón rojizo.",
+      "hymenium": "La superficie lisa que produce las esporas cubre los lados de las ramas; no hay láminas, tubos ni aguijones. Se vuelve más ocre a medida que maduran las esporas.",
+      "stipe": "El pie (tronco) es corto, de 1–4 cm de largo y 0,5–1,5 cm de grosor, y pronto se divide en las ramas. Es blanquecino a ocre pálido y enrojece al presionarlo. En la base lleva micelio blanco y cordones blancos parecidos a raíces (rizomorfos) que lo anclan en la madera.",
+      "flesh": "La carne es blanquecina a amarillo pálido, correosa y algo gomosa. El olor es débil, a menudo ligeramente anisado, y el sabor es amargo.",
+      "sporePrint": "La esporada es ocre amarillenta a canela. Las esporas son elipsoidales, finamente rugosas, de 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprótrofo sobre madera muerta. Crece solitario o en pequeños grupos sobre tocones, troncos caídos, madera y raíces enterradas, y a veces también sobre astillas de madera en parques y jardines. La madera es sobre todo de frondosas, en especial de haya, y con menos frecuencia de coníferas. Fructifica de agosto a noviembre, con la mayoría de los registros en septiembre y octubre.",
+      "uses": "No comestible. La carne es correosa y amarga.",
+      "confusion": "Ramaria formosa crece en el suelo bajo frondosas y tiene ramas rosa salmón con puntas amarillo limón sobre una base blanca gruesa; es tóxica y provoca trastornos digestivos. El hongo patas de pájaro (Clavulina coralloides) es blanco a crema, tiene puntas aplanadas y finamente crestadas y esporada blanca, y crece en el suelo. Calocera viscosa es de un amarillo yema de huevo vivo a naranja, gelatinosa y algo pegajosa, y crece sobre madera de coníferas. Artomyces pyxidatus también crece sobre madera podrida, pero cada punta de rama termina en una pequeña copa rodeada de puntas como una corona, y su esporada es blanca.",
+      "notes": "Las ramas estrictamente erguidas y casi paralelas, las puntas amarillo pálido, el lento enrojecimiento vinoso y el crecimiento sobre madera lo convierten en conjunto en uno de los hongos coraloides más fáciles de reconocer. Es uno de los hongos coraloides lignícolas más comunes de Europa. La mayoría de los registros europeos se sitúan entre agosto y noviembre, con un máximo en octubre.",
+      "names": [],
+      "sourceUrls": [
+        "https://ipt.gbif.es/resource?r=iberian-fungi",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "ramaria apretada"
+    },
+    "et": {
+      "description": "Keskmise suurusega korallseen, mis koosneb paljudest saledatest, püstistest harudest. Need kasvavad peaaegu paralleelselt lühikesest tüvest ja moodustavad tiheda, luuataolise kobara. Harud on kahvatu ookerkollased kuni roosaka nahakarva või kaneelpruunid, värskelt kahvatukollaste tippudega, ja puudutuskohtades muutuvad aeglaselt veinipunaseks kuni punakaspruuniks. Kasvab surnud puidul, sageli kändudel või maetud puidul ja juurtel, peamiselt lehtpuudel nagu pöök, harvem okaspuudel, ning on Euroopas laialt levinud.",
+      "cap": "Kübar puudub. Viljakeha on 4–10 cm kõrge ja 3–8 cm lai. See hargneb korduvalt tihedalt koos asetsevateks harudeks, mis jäävad rangelt püstiseks ja peaaegu paralleelseks. Harud on 1–5 mm jämedad ja lõpevad kahe kuni viie lühikese, terava, okkataolise tipuga. Harud on kahvatu ookerkollased kuni kaneeljalt nahakarva, sageli kerge roosaka varjundiga, ning noored tipud on kahvatukollased kuni rohekaskollased. Puudutatud või vigastatud kohad muutuvad aeglaselt veinipunaseks kuni punakaspruuniks.",
+      "hymenium": "Sile eoseid kandev pind katab harude külgi; eoslehti, torukesi ega ogasid ei ole. Eoste valmides muutub pind ookerjamaks.",
+      "stipe": "Jalg (tüvi) on lühike, 1–4 cm pikk ja 0,5–1,5 cm jäme, ning jaguneb peagi harudeks. See on valkjas kuni kahvatu ookerkollane ja muutub vajutamisel punakaks. Alusel on valge seeneniidistik ja valged juuretaolised nöörid (risomorfid), mis kinnitavad selle puitu.",
+      "flesh": "Viljaliha on valkjas kuni kahvatukollane, sitke ja mõnevõrra kummitaoline. Lõhn on nõrk, sageli kergelt aniisine, ja maitse on mõru.",
+      "sporePrint": "Eoste kogum on kollakasooker kuni kaneelikarva. Eosed on ellipsoidsed, peenelt karedad, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotroofne seen surnud puidul. Kasvab üksikult või väikeste rühmadena kändudel, lamapuidul, maetud puidul ja juurtel, mõnikord ka hakkepuidul parkides ja aedades. Puit on enamasti lehtpuudelt, eriti pöögilt, ning harvem okaspuudelt. Viljakehi moodustab augustist novembrini, enim leide on septembrist ja oktoobrist.",
+      "uses": "Söögiks kõlbmatu. Viljaliha on sitke ja mõru.",
+      "confusion": "Ramaria formosa kasvab maapinnal lehtpuude all ning tal on lõheroosad harud sidrunkollaste tippudega jämeda valge aluse kohal; see on mürgine ja põhjustab seedehäireid. Harjakas klavuliina (Clavulina coralloides) on valge kuni kreemjas, lamenenud, peenelt harjakate tippude ja valge eoste kogumiga ning kasvab mullal. Suur sarvik (Calocera viscosa) on erksalt munakollasekarva kuni oranž, želatiinjas ja kergelt kleepuv ning kasvab okaspuidul. Kroonharik (Artomyces pyxidatus) kasvab samuti mädaneval puidul, kuid iga haru tipp lõpeb väikese karikaga, mida ääristavad krooni moodi teravikud, ning tema eoste kogum on valge.",
+      "notes": "Rangelt püstised, peaaegu paralleelsed harud, kahvatukollased tipud, aeglane veinipunane värvumine ja kasvamine puidul teevad sellest koos ühe kergemini äratuntava korallseene. See on üks Euroopa sagedasemaid puidul kasvavaid korallseeni. Enamik Euroopa leide jääb augustist novembrini, tipuga oktoobris.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.plutof.ut.ee/v1/taxonomy/taxonnodes/171403/",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "sirge harik"
+    },
+    "fa": {
+      "description": "قارچی مرجانی با اندازهٔ متوسط که از شاخه‌های باریک و راست فراوانی ساخته شده است؛ این شاخه‌ها تقریباً موازی از تنه‌ای کوتاه برمی‌خیزند و دسته‌ای انبوه و جاروشکل می‌سازند. رنگ شاخه‌ها اُخرایی کم‌رنگ تا نخودی صورتی یا قهوه‌ای دارچینی است و در حالت تازه نوک‌هایی زرد کم‌رنگ دارند، و هر جا لمس شوند به‌آرامی به رنگ قرمز شرابی تا قهوه‌ای مایل به قرمز درمی‌آیند. روی چوب مرده می‌روید، اغلب روی کنده‌ها یا روی چوب و ریشه‌های مدفون، بیشتر از درختان پهن‌برگ مانند راش و کمتر از سوزنی‌برگان، و در اروپا گسترده است.",
+      "cap": "کلاهک ندارد. بدنهٔ بارده ۴–۱۰ سانتی‌متر بلندی و ۳–۸ سانتی‌متر پهنا دارد. بارها به شاخه‌های فشرده‌ای منشعب می‌شود که کاملاً راست و تقریباً موازی می‌مانند. ضخامت شاخه‌ها ۱–۵ میلی‌متر است و به دو تا پنج نوک کوتاه، تیز و خارمانند ختم می‌شوند. شاخه‌ها اُخرایی کم‌رنگ تا نخودی دارچینی‌اند و اغلب ته‌رنگی صورتی دارند، و نوک‌های جوان زرد کم‌رنگ تا زرد مایل به سبزند. بخش‌های لمس‌شده یا آسیب‌دیده به‌آرامی قرمز شرابی تا قهوه‌ای مایل به قرمز می‌شوند.",
+      "hymenium": "سطح صاف هاگ‌دار پهلوهای شاخه‌ها را می‌پوشاند؛ تیغه، لوله یا خار ندارد. با رسیدن هاگ‌ها این سطح اُخرایی‌تر می‌شود.",
+      "stipe": "پایه (تنه) کوتاه است، ۱–۴ سانتی‌متر درازا و ۰٫۵–۱٫۵ سانتی‌متر ضخامت دارد و زود به شاخه‌ها تقسیم می‌شود. سفیدفام تا اُخرایی کم‌رنگ است و با فشار سرخ می‌شود. در پایهٔ آن میسلیوم سفید و رشته‌های سفید ریشه‌مانند (ریزومورف) هست که آن را در چوب محکم نگه می‌دارد.",
+      "flesh": "گوشت سفیدفام تا زرد کم‌رنگ، سفت و کمی لاستیکی است. بو ضعیف و اغلب اندکی شبیه بادیان است و مزه تلخ است.",
+      "sporePrint": "رنگ هاگ‌نگاره زرد اُخرایی تا دارچینی است. هاگ‌ها بیضوی و به‌نرمی زبرند و ۷–۱۰ × ۳٫۵–۵٫۵ میکرومتر اندازه دارند.",
+      "habitat": "گندروی روی چوب مرده. به‌تنهایی یا در گروه‌های کوچک روی کنده‌ها، تنه‌های افتاده، چوب و ریشه‌های مدفون، و گاهی روی تراشهٔ چوب در پارک‌ها و باغ‌ها می‌روید. چوب بیشتر از درختان پهن‌برگ، به‌ویژه راش، و کمتر از سوزنی‌برگان است. از اوت تا نوامبر بار می‌دهد و بیشتر ثبت‌ها در سپتامبر و اکتبر است.",
+      "uses": "خوراکی نیست. گوشت آن سفت و تلخ است.",
+      "confusion": "Ramaria formosa روی خاک زیر درختان پهن‌برگ می‌روید و شاخه‌هایی صورتی سالمونی با نوک‌های زرد لیمویی بر فراز پایه‌ای سفید و ضخیم دارد؛ سمی است و ناراحتی گوارشی ایجاد می‌کند. Clavulina coralloides سفید تا کرم است، نوک‌هایی پهن و ریز تاج‌دار و هاگ‌نگارهٔ سفید دارد و روی خاک می‌روید. Calocera viscosa زرد روشن مانند زردهٔ تخم‌مرغ تا نارنجی، ژلاتینی و اندکی چسبناک است و روی چوب سوزنی‌برگان می‌روید. Artomyces pyxidatus نیز روی چوب پوسیده می‌روید، اما هر نوک شاخه‌اش به جامی کوچک ختم می‌شود که مانند تاج با نوک‌هایی احاطه شده است، و هاگ‌نگاره‌اش سفید است.",
+      "notes": "شاخه‌های کاملاً راست و تقریباً موازی، نوک‌های زرد کم‌رنگ، تغییر رنگ آهسته به قرمز شرابی و رویش روی چوب، روی هم آن را به یکی از قارچ‌های مرجانی آسان‌تر برای شناسایی تبدیل می‌کنند. این قارچ یکی از رایج‌ترین قارچ‌های مرجانی چوب‌زی اروپاست. بیشتر ثبت‌های اروپایی میان اوت و نوامبر است و اوج آن در اکتبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen haarakas, joka koostuu lukuisista hoikista, pystyistä haaroista. Ne kasvavat lähes rinnakkain lyhyestä rungosta ja muodostavat tiheän, luutamaisen tupsun. Haarat ovat vaalean okranvärisiä tai punertavan nahanvärisiä tai kanelinruskeita, tuoreina vaaleankeltaisin kärjin, ja kosketuskohdista ne muuttuvat hitaasti viininpunaisiksi tai punaruskeiksi. Laji kasvaa kuolleella puulla, usein kannoilla tai maahan hautautuneella puulla ja juurilla, pääasiassa lehtipuilla kuten pyökillä, harvemmin havupuilla, ja se on yleinen Euroopassa.",
+      "cap": "Lakkia ei ole. Itiöemä on 4–10 cm korkea ja 3–8 cm leveä. Se haarautuu toistuvasti tiheiksi haaroiksi, jotka pysyvät tiukasti pystyinä ja lähes rinnakkaisina. Haarat ovat 1–5 mm paksuja ja päättyvät kahteen–viiteen lyhyeen, teräväkärkiseen, piikkimäiseen kärkeen. Haarat ovat vaalean okranvärisiä tai kanelinnahanvärisiä, usein heikosti punertavia, ja nuoret kärjet ovat vaaleankeltaisia tai vihertävänkeltaisia. Kosketetut tai vaurioituneet kohdat muuttuvat hitaasti viininpunaisiksi tai punaruskeiksi.",
+      "hymenium": "Sileä, itiöitä tuottava pinta peittää haarojen kyljet; heltoja, pillejä tai piikkejä ei ole. Itiöiden kypsyessä pinta muuttuu okramaisemmaksi.",
+      "stipe": "Jalka (runko) on lyhyt, 1–4 cm pitkä ja 0,5–1,5 cm paksu, ja jakautuu pian haaroiksi. Se on vaalea tai vaalean okra ja punertuu painettaessa. Tyvessä on valkoista rihmastoa ja valkoisia, juurimaisia rihmastojänteitä (risomorfeja), jotka kiinnittävät sen puuhun.",
+      "flesh": "Malto on valkeahkoa tai vaaleankeltaista, sitkeää ja hieman kumimaista. Haju on heikko, usein lievästi aniksinen, ja maku on karvas.",
+      "sporePrint": "Itiöpöly on keltaisen okraa tai kanelinväristä. Itiöt ovat ellipsoidisia, hienosti karheita, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofinen laji kuolleella puulla. Se kasvaa yksittäin tai pieninä ryhminä kannoilla, maapuilla, maahan hautautuneella puulla ja juurilla, joskus myös puuhakkeella puistoissa ja puutarhoissa. Puu on useimmiten lehtipuuta, erityisesti pyökkiä, ja harvemmin havupuuta. Itiöemiä muodostuu elokuusta marraskuuhun, ja eniten havaintoja on syys- ja lokakuulta.",
+      "uses": "Syötäväksi kelpaamaton. Malto on sitkeää ja karvasta.",
+      "confusion": "Kavalahaarakas (Ramaria formosa) kasvaa maassa lehtipuiden alla, ja sillä on lohenpunaiset haarat sitruunankeltaisin kärjin paksun valkoisen tyven päällä; se on myrkyllinen ja aiheuttaa ruoansulatusvaivoja. Korallihaarakas (Clavulina coralloides) on valkoinen tai kermanvärinen, sillä on litistyneet, hienosti harjamaiset kärjet ja valkoinen itiöpöly, ja se kasvaa maassa. Keltasarvikka (Calocera viscosa) on kirkkaan munankeltuaisenkeltainen tai oranssi, hyytelömäinen ja hieman tahmea, ja se kasvaa havupuulla. Kruunuhaarakas (Artomyces pyxidatus) kasvaa myös lahoavalla puulla, mutta jokainen haaran kärki päättyy pieneen maljaan, jota reunustaa kruunumainen piikkirivi, ja sen itiöpöly on valkoinen.",
+      "notes": "Tiukasti pystyt, lähes rinnakkaiset haarat, vaaleankeltaiset kärjet, hidas viininpunainen värjäytyminen ja kasvu puulla tekevät siitä yhdessä yhden helpommin tunnistettavista haarakkaista. Se on Euroopan yleisimpiä puulla kasvavia haarakkaita. Useimmat eurooppalaiset havainnot ajoittuvat elokuusta marraskuuhun, ja huippu on lokakuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://laji.fi/taxon/list?finnish=true",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "suorahaarakas"
+    },
+    "fr": {
+      "description": "Champignon coralloïde de taille moyenne formé de nombreuses branches grêles et dressées, qui partent presque parallèlement d'un tronc court et forment une touffe dense en forme de balai. Les branches sont ocre pâle à chamois rosé ou brun cannelle, avec des pointes jaune pâle à l'état frais, et elles virent lentement au rouge vineux ou au brun rougeâtre là où on les touche. Il pousse sur le bois mort, souvent sur des souches ou sur du bois et des racines enfouis, surtout de feuillus comme le hêtre, plus rarement de conifères, et il est répandu en Europe.",
+      "cap": "Il n'y a pas de chapeau. Le carpophore mesure 4–10 cm de haut et 3–8 cm de large. Il se ramifie à plusieurs reprises en branches serrées qui restent strictement dressées et presque parallèles. Les branches ont 1–5 mm d'épaisseur et se terminent par deux à cinq pointes courtes, aiguës, en forme d'épines. Les branches sont ocre pâle à chamois cannelle, souvent avec une légère teinte rosée, et les jeunes pointes sont jaune pâle à jaune verdâtre. Les parties touchées ou abîmées deviennent lentement rouge vineux à brun rougeâtre.",
+      "hymenium": "La surface lisse qui porte les spores couvre les flancs des branches ; il n'y a ni lames, ni tubes, ni aiguillons. Elle devient plus ocre à mesure que les spores mûrissent.",
+      "stipe": "Le pied (tronc) est court, long de 1–4 cm et épais de 0,5–1,5 cm, et se divise vite en branches. Il est blanchâtre à ocre pâle et rougit à la pression. Sa base porte un mycélium blanc et des cordons blancs semblables à des racines (rhizomorphes) qui l'ancrent dans le bois.",
+      "flesh": "La chair est blanchâtre à jaune pâle, coriace et un peu caoutchouteuse. L'odeur est faible, souvent légèrement anisée, et la saveur est amère.",
+      "sporePrint": "La sporée est ocre jaune à cannelle. Les spores sont ellipsoïdes, finement rugueuses, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrophe sur bois mort. Il pousse isolément ou en petits groupes sur des souches, des troncs couchés, du bois et des racines enfouis, parfois aussi sur des copeaux de bois dans les parcs et les jardins. Le bois est surtout celui de feuillus, en particulier le hêtre, et plus rarement de conifères. Il fructifie d'août à novembre, la plupart des observations datant de septembre et d'octobre.",
+      "uses": "Non comestible. La chair est coriace et amère.",
+      "confusion": "La clavaire élégante (Ramaria formosa) pousse sur le sol sous les feuillus et a des branches rose saumon à pointes jaune citron au-dessus d'une base blanche épaisse ; elle est toxique et provoque des troubles digestifs. La clavaire crêtée (Clavulina coralloides) est blanche à crème, a des pointes aplaties finement crêtées et une sporée blanche, et pousse sur le sol. La calocère visqueuse (Calocera viscosa) est jaune d'œuf vif à orange, gélatineuse et un peu collante, et pousse sur le bois de conifères. La clavaire à calices (Artomyces pyxidatus) pousse aussi sur du bois pourri, mais chaque pointe de branche se termine par une petite coupe bordée de pointes comme une couronne, et sa sporée est blanche.",
+      "notes": "Les branches strictement dressées et presque parallèles, les pointes jaune pâle, le lent virage au rouge vineux et la croissance sur bois en font ensemble l'un des champignons coralloïdes les plus faciles à reconnaître. C'est l'un des champignons coralloïdes lignicoles les plus communs d'Europe. La plupart des observations européennes se situent entre août et novembre, avec un pic en octobre.",
+      "names": [
+        "clavaire droite"
+      ],
+      "sourceUrls": [
+        "https://inpn.mnhn.fr/",
+        "https://www.gbif.org/species/8869949",
+        "https://fr.wikipedia.org/wiki/Clavaire_droite"
+      ],
+      "label": "clavaire dressée"
+    },
+    "he": {
+      "description": "פטרייה אלמוגית בינונית בגודלה, הבנויה מענפים דקים וזקופים רבים, היוצאים כמעט במקביל מגזע קצר ויוצרים ציצה צפופה דמוית מטאטא. הענפים בצבע אוקר חיוור עד בז' ורדרד או חום קינמון, בעודם טריים עם קצוות צהובים חיוורים, ובמקומות שנגעו בהם הם מכתימים לאט באדום יין עד חום אדמדם. היא גדלה על עץ מת, לעיתים קרובות על גדמים או על עץ ושורשים קבורים, בעיקר של עצים רחבי עלים כמו אשור, ולעיתים רחוקות יותר של מחטניים, ונפוצה באירופה.",
+      "cap": "אין כובע. גוף הפרי בגובה 4–10 ס\"מ וברוחב 3–8 ס\"מ. הוא מסתעף שוב ושוב לענפים צפופים הנשארים זקופים לחלוטין וכמעט מקבילים. עובי הענפים 1–5 מ\"מ, והם מסתיימים בשניים עד חמישה קצוות קצרים, חדים ודמויי קוץ. הענפים בצבע אוקר חיוור עד בז' קינמוני, לעיתים קרובות עם גוון ורדרד קל, והקצוות הצעירים צהובים חיוורים עד צהובים־ירקרקים. מקומות שנגעו בהם או שנפגעו הופכים לאט לאדום יין עד חום אדמדם.",
+      "hymenium": "המשטח החלק הנושא את הנבגים מכסה את צידי הענפים; אין זימים, צינוריות או קוצים. ככל שהנבגים מבשילים הוא נעשה אוקרי יותר.",
+      "stipe": "הרגל (הגזע) קצרה, באורך 1–4 ס\"מ ובעובי 0.5–1.5 ס\"מ, ומתפצלת מהר לענפים. היא לבנבנה עד אוקר חיוור ומאדימה בלחיצה. בבסיסה תפטיר לבן וחוטים לבנים דמויי שורשים (ריזומורפים) המעגנים אותה בעץ.",
+      "flesh": "הבשר לבנבן עד צהוב חיוור, קשיח ומעט גומי. הריח חלש, לעיתים קרובות עם נימה קלה של אניס, והטעם מר.",
+      "sporePrint": "אבקת הנבגים בצבע אוקר צהבהב עד קינמון. הנבגים אליפסואידיים, מחוספסים בעדינות, 7–10 × 3.5–5.5 מיקרומטר.",
+      "habitat": "ספרוטרופית על עץ מת. גדלה ביחידים או בקבוצות קטנות על גדמים, גזעים שנפלו, עץ ושורשים קבורים, ולעיתים גם על שבבי עץ בפארקים ובגינות. העץ הוא לרוב של עצים רחבי עלים, במיוחד אשור, ולעיתים רחוקות יותר של מחטניים. היא מניבה מאוגוסט עד נובמבר, ורוב התצפיות הן מספטמבר ומאוקטובר.",
+      "uses": "אינה ראויה למאכל. הבשר קשיח ומר.",
+      "confusion": "Ramaria formosa גדלה על הקרקע מתחת לעצים רחבי עלים, וענפיה בצבע ורוד סלמון עם קצוות צהובי לימון מעל בסיס לבן ועבה; היא רעילה וגורמת להפרעות עיכול. אלתית האדמה (Clavulina coralloides) לבנה עד שמנתית, קצוותיה שטוחים ומצויצים בעדינות, אבקת הנבגים שלה לבנה, והיא גדלה על הקרקע. Calocera viscosa צהובה עזה כחלמון עד כתומה, ג'לטינית ודביקה מעט, וגדלה על עץ של מחטניים. Artomyces pyxidatus גדלה גם היא על עץ רקוב, אך כל קצה ענף מסתיים בגביע קטן המוקף חודים כמו כתר, ואבקת הנבגים שלה לבנה.",
+      "notes": "הענפים הזקופים לחלוטין והכמעט מקבילים, הקצוות הצהובים החיוורים, ההכתמה האיטית באדום יין והגדילה על עץ הופכים אותה יחד לאחת הפטריות האלמוגיות הקלות יותר לזיהוי. זוהי אחת הפטריות האלמוגיות הנפוצות ביותר הגדלות על עץ באירופה. רוב התצפיות באירופה הן בין אוגוסט לנובמבר, עם שיא באוקטובר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "यह मध्यम आकार का प्रवाल जैसा कवक है, जो अनेक पतली, सीधी खड़ी शाखाओं से बना होता है। ये शाखाएँ एक छोटे तने से लगभग समानांतर निकलती हैं और झाड़ू जैसा घना गुच्छा बनाती हैं। शाखाएँ हल्के गेरुए से गुलाबी-बादामी या दालचीनी-भूरे रंग की होती हैं, ताज़ी अवस्था में उनके सिरे हल्के पीले होते हैं, और जहाँ छुआ जाए वहाँ वे धीरे-धीरे वाइन-लाल से लाल-भूरे रंग की हो जाती हैं। यह मृत लकड़ी पर उगता है, अक्सर ठूँठों पर या दबी हुई लकड़ी और जड़ों पर, मुख्यतः बीच जैसे चौड़ी पत्ती वाले पेड़ों की और कम बार शंकुधारी पेड़ों की, और यह यूरोप में व्यापक रूप से पाया जाता है।",
+      "cap": "इसमें टोपी नहीं होती। फलनकाय 4–10 सेमी ऊँचा और 3–8 सेमी चौड़ा होता है। यह बार-बार सघन शाखाओं में बँटता है, जो पूरी तरह सीधी खड़ी और लगभग समानांतर रहती हैं। शाखाएँ 1–5 मिमी मोटी होती हैं और दो से पाँच छोटे, नुकीले, काँटे जैसे सिरों में समाप्त होती हैं। शाखाएँ हल्के गेरुए से दालचीनी-बादामी रंग की होती हैं, अक्सर हल्की गुलाबी झलक के साथ, और नए सिरे हल्के पीले से हरे-पीले होते हैं। छुए गए या क्षतिग्रस्त भाग धीरे-धीरे वाइन-लाल से लाल-भूरे हो जाते हैं।",
+      "hymenium": "बीजाणु बनाने वाली चिकनी सतह शाखाओं के किनारों को ढकती है; इसमें गिल, नलिकाएँ या काँटे नहीं होते। बीजाणुओं के पकने के साथ यह अधिक गेरुई हो जाती है।",
+      "stipe": "डंठल (तना) छोटा होता है, 1–4 सेमी लंबा और 0.5–1.5 सेमी मोटा, और जल्दी ही शाखाओं में बँट जाता है। यह सफ़ेद-सा से हल्का गेरुआ होता है और दबाने पर लाल हो जाता है। इसके आधार पर सफ़ेद कवकजाल और जड़ जैसी सफ़ेद डोरियाँ (राइज़ोमॉर्फ) होती हैं, जो इसे लकड़ी में जमाए रखती हैं।",
+      "flesh": "गूदा सफ़ेद-सा से हल्का पीला, सख़्त और कुछ रबड़ जैसा होता है। गंध हल्की होती है, अक्सर थोड़ी सौंफ़ जैसी, और स्वाद कड़वा होता है।",
+      "sporePrint": "बीजाणु छाप पीली-गेरुई से दालचीनी रंग की होती है। बीजाणु दीर्घवृत्ताकार, बारीक खुरदुरे, 7–10 × 3.5–5.5 माइक्रोमीटर होते हैं।",
+      "habitat": "मृत लकड़ी पर मृतजीवी। यह अकेले या छोटे समूहों में ठूँठों, गिरे हुए तनों, दबी हुई लकड़ी और जड़ों पर उगता है, और कभी-कभी पार्कों और बगीचों में लकड़ी की कतरनों पर भी। लकड़ी अधिकतर चौड़ी पत्ती वाले पेड़ों की, विशेषकर बीच की, और कम बार शंकुधारी पेड़ों की होती है। यह अगस्त से नवंबर तक फल देता है, और अधिकांश अभिलेख सितंबर और अक्टूबर के हैं।",
+      "uses": "अखाद्य। इसका गूदा सख़्त और कड़वा होता है।",
+      "confusion": "Ramaria formosa चौड़ी पत्ती वाले पेड़ों के नीचे ज़मीन पर उगता है और उसकी शाखाएँ सामन-गुलाबी होती हैं जिनके सिरे नींबू-पीले होते हैं और आधार मोटा सफ़ेद होता है; यह विषैला है और पाचन संबंधी परेशानी पैदा करता है। Clavulina coralloides सफ़ेद से क्रीम रंग का होता है, इसके सिरे चपटे और बारीक कलगीदार होते हैं, बीजाणु छाप सफ़ेद होती है, और यह मिट्टी पर उगता है। Calocera viscosa चटक अंडे की ज़र्दी जैसा पीला से नारंगी, जेली जैसा और थोड़ा चिपचिपा होता है और शंकुधारी लकड़ी पर उगता है। Artomyces pyxidatus भी सड़ती लकड़ी पर उगता है, लेकिन इसकी हर शाखा का सिरा एक छोटे प्याले में समाप्त होता है जिसके चारों ओर मुकुट जैसी नोकें होती हैं, और इसकी बीजाणु छाप सफ़ेद होती है।",
+      "notes": "पूरी तरह सीधी, लगभग समानांतर शाखाएँ, हल्के पीले सिरे, धीमा वाइन-लाल रंग परिवर्तन और लकड़ी पर उगना, ये सब मिलकर इसे पहचानने में आसान प्रवाल कवकों में से एक बनाते हैं। यह यूरोप में लकड़ी पर उगने वाले सबसे आम प्रवाल कवकों में से एक है। अधिकांश यूरोपीय अभिलेख अगस्त से नवंबर के बीच के हैं, और अक्टूबर में चरम पर होते हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika koraljasta gljiva građena od mnogo vitkih, uspravnih ogranaka koji izrastaju gotovo usporedno iz kratkog debla i tvore gust čuperak nalik metli. Ogranci su blijedo okerasti do ružičasto žućkasti ili cimetasto smeđi, u svježih primjeraka sa svijetložutim vršcima, a na mjestima dodira polako poprimaju vinskocrvenu do crvenkastosmeđu boju. Raste na mrtvom drvu, često na panjevima ili na zakopanom drvu i korijenju, uglavnom listopadnog drveća poput bukve, rjeđe četinjača, i rasprostranjena je diljem Europe.",
+      "cap": "Klobuk ne postoji. Plodno tijelo visoko je 4–10 cm i široko 3–8 cm. Opetovano se grana u zbijene ogranke koji ostaju strogo uspravni i gotovo usporedni. Ogranci su debeli 1–5 mm i završavaju s dva do pet kratkih, oštrih vršaka nalik trnju. Ogranci su blijedo okerasti do cimetasto žućkasti, često s blagim ružičastim tonom, a mladi vršci su svijetložuti do zelenkastožuti. Dodirnuti ili oštećeni dijelovi polako postaju vinskocrveni do crvenkastosmeđi.",
+      "hymenium": "Glatko himenijsko tkivo koje nosi spore prekriva bokove ogranaka; nema listića, pora ni bodlji. Kako spore sazrijevaju, postaje okerastije.",
+      "stipe": "Stručak (deblo) je kratak, dug 1–4 cm i debeo 0,5–1,5 cm, te se ubrzo dijeli u ogranke. Bjelkast je do blijedo okerast i na pritisak pocrveni. Na dnu nosi bijeli micelij i bijele vrpce nalik korijenju (rizomorfe) koje ga učvršćuju u drvu.",
+      "flesh": "Meso je bjelkasto do svijetložuto, žilavo i pomalo gumasto. Miris je slab, često blago na anis, a okus je gorak.",
+      "sporePrint": "Otisak spora je žutookerast do cimetast. Spore su elipsoidne, sitno hrapave, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofna gljiva na mrtvom drvu. Raste pojedinačno ili u malim skupinama na panjevima, oborenim deblima, zakopanom drvu i korijenju, ponekad i na drvnoj sječki u parkovima i vrtovima. Drvo je uglavnom listopadno, osobito bukovo, a rjeđe četinjača. Plodna tijela javljaju se od kolovoza do studenoga, a najviše je nalaza iz rujna i listopada.",
+      "uses": "Nejestiva. Meso je žilavo i gorko.",
+      "confusion": "Ramaria formosa raste na tlu pod listopadnim drvećem i ima lososnoružičaste ogranke s limunastožutim vršcima iznad debelog bijelog dna; otrovna je i izaziva probavne tegobe. Clavulina coralloides je bijela do krem boje, ima spljoštene, sitno češljaste vrške i bijeli otisak spora te raste na tlu. Calocera viscosa je jarke žumanjčanožute do narančaste boje, želatinozna i blago ljepljiva te raste na drvu četinjača. Zdjeličasta capica (Artomyces pyxidatus) također raste na trulom drvu, ali svaki vršak ogranka završava malom čašicom obrubljenom šiljcima poput krune, a otisak spora joj je bijel.",
+      "notes": "Strogo uspravni, gotovo usporedni ogranci, svijetložuti vršci, polagano vinskocrveno obojenje i rast na drvu zajedno je čine jednom od lakše prepoznatljivih koraljastih gljiva. Jedna je od najčešćih koraljastih gljiva na drvu u Europi. Većina europskih nalaza pada u razdoblje od kolovoza do studenoga, s vrhuncem u listopadu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Közepes méretű korallgomba, amely sok karcsú, felálló ágból áll; ezek egy rövid törzsből szinte párhuzamosan nőnek ki, és sűrű, seprűszerű csomót alkotnak. Az ágak halvány okkerszínűek, rózsásan bőrszínűek vagy fahéjbarnák, frissen halványsárga csúcsokkal, és ahol megérintik őket, lassan borvörösre vagy vörösesbarnára színeződnek. Elhalt fán nő, gyakran tuskókon vagy földbe temetett fán és gyökereken, főként lomblevelű fák, például a bükk, ritkábban tűlevelűek fáján, és Európában elterjedt.",
+      "cap": "Kalapja nincs. A termőtest 4–10 cm magas és 3–8 cm széles. Ismételten sűrűn álló ágakra oszlik, amelyek szigorúan felállók és csaknem párhuzamosak maradnak. Az ágak 1–5 mm vastagok, és két–öt rövid, hegyes, tüskeszerű csúcsban végződnek. Az ágak halvány okkerszínűek vagy fahéjas bőrszínűek, gyakran enyhén rózsás árnyalattal, a fiatal csúcsok halványsárgák vagy zöldessárgák. A megérintett vagy sérült részek lassan borvörösre vagy vörösesbarnára színeződnek.",
+      "hymenium": "A sima, spóratermő felület az ágak oldalát borítja; lemezek, csövek vagy tüskék nincsenek. A spórák érésével okkeresebbé válik.",
+      "stipe": "A tönk (törzs) rövid, 1–4 cm hosszú és 0,5–1,5 cm vastag, és hamar ágakra oszlik. Fehéres vagy halvány okkerszínű, nyomásra vörösödik. Tövén fehér micélium és fehér, gyökérszerű zsinórok (rizomorfák) rögzítik a fában.",
+      "flesh": "Húsa fehéres vagy halványsárga, szívós és kissé gumiszerű. Szaga gyenge, gyakran enyhén ánizsos, íze keserű.",
+      "sporePrint": "Spórapora sárgásokker vagy fahéjszínű. A spórák ellipszoidok, finoman érdesek, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Szaprotróf elhalt fán. Magányosan vagy kis csoportokban nő tuskókon, fekvő törzseken, földbe temetett fán és gyökereken, néha faaprítékon is parkokban és kertekben. A fa többnyire lomblevelű, különösen bükk, ritkábban tűlevelű. Augusztustól novemberig terem, a legtöbb előfordulás szeptemberből és októberből származik.",
+      "uses": "Nem ehető. Húsa szívós és keserű.",
+      "confusion": "A cifra korallgomba (Ramaria formosa) a talajon nő lomblevelű fák alatt, ágai lazacrózsaszínűek, citromsárga csúcsokkal, vastag fehér tő fölött; mérgező, emésztőrendszeri panaszokat okoz. A fésűs korallgomba (Clavulina coralloides) fehér vagy krémszínű, csúcsai lapítottak, finoman fésűsek, spórapora fehér, és a talajon nő. A narancsszínű enyveskorallgomba (Calocera viscosa) élénk tojássárgája-sárga vagy narancsszínű, kocsonyás és kissé ragadós, és tűlevelűek fáján nő. A csészés álkorallgomba (Artomyces pyxidatus) szintén korhadó fán nő, de minden ágcsúcsa kis, koronaszerűen tüskékkel szegélyezett csészében végződik, és spórapora fehér.",
+      "notes": "A szigorúan felálló, csaknem párhuzamos ágak, a halványsárga csúcsok, a lassú borvörös elszíneződés és a fán való növekedés együtt az egyik könnyebben felismerhető korallgombává teszik. Európa egyik leggyakoribb fán élő korallgombája. Az európai előfordulások többsége augusztus és november közé esik, októberi csúccsal.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Merev_korallgomba",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "merev korallgomba"
+    },
+    "id": {
+      "description": "Jamur karang berukuran sedang yang tersusun dari banyak cabang ramping dan tegak, yang tumbuh hampir sejajar dari batang pendek dan membentuk rumpun rapat menyerupai sapu. Cabang-cabangnya berwarna oker pucat hingga krem kemerahmudaan atau cokelat kayu manis, dengan ujung kuning pucat saat masih segar, dan perlahan berubah menjadi merah anggur hingga cokelat kemerahan di bagian yang disentuh. Jamur ini tumbuh pada kayu mati, sering pada tunggul atau pada kayu dan akar yang terkubur, terutama dari pohon berdaun lebar seperti beech dan lebih jarang dari pohon konifer, serta tersebar luas di Eropa.",
+      "cap": "Tidak memiliki tudung. Tubuh buahnya setinggi 4–10 cm dan selebar 3–8 cm. Tubuh buah bercabang berulang kali menjadi cabang-cabang rapat yang tetap tegak lurus dan hampir sejajar. Cabang-cabangnya setebal 1–5 mm dan berakhir pada dua hingga lima ujung pendek, runcing, seperti duri. Cabang-cabangnya berwarna oker pucat hingga krem kayu manis, sering dengan sedikit rona merah muda, sedangkan ujung yang muda berwarna kuning pucat hingga kuning kehijauan. Bagian yang disentuh atau rusak perlahan menjadi merah anggur hingga cokelat kemerahan.",
+      "hymenium": "Permukaan halus penghasil spora menutupi sisi-sisi cabang; tidak ada bilah, tabung, atau duri. Permukaan ini menjadi lebih oker seiring matangnya spora.",
+      "stipe": "Tangkai (batang) pendek, panjangnya 1–4 cm dan tebalnya 0,5–1,5 cm, dan segera terbagi menjadi cabang-cabang. Warnanya keputihan hingga oker pucat dan memerah bila ditekan. Di pangkalnya terdapat miselium putih dan tali putih menyerupai akar (rizomorf) yang menambatkannya di kayu.",
+      "flesh": "Dagingnya keputihan hingga kuning pucat, liat, dan agak kenyal seperti karet. Baunya lemah, sering sedikit seperti adas manis, dan rasanya pahit.",
+      "sporePrint": "Cetak sporanya kuning oker hingga kayu manis. Sporanya elipsoid, agak kasar halus, berukuran 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrof pada kayu mati. Tumbuh soliter atau dalam kelompok kecil pada tunggul, batang tumbang, kayu dan akar yang terkubur, dan kadang juga pada serpihan kayu di taman dan kebun. Kayunya sebagian besar dari pohon berdaun lebar, terutama beech, dan lebih jarang dari konifer. Jamur ini berbuah dari Agustus hingga November, dengan sebagian besar catatan pada September dan Oktober.",
+      "uses": "Tidak dapat dimakan. Dagingnya liat dan pahit.",
+      "confusion": "Ramaria formosa tumbuh di tanah di bawah pohon berdaun lebar dan memiliki cabang berwarna merah muda salem dengan ujung kuning lemon di atas pangkal putih yang tebal; jamur ini beracun dan menyebabkan gangguan pencernaan. Clavulina coralloides berwarna putih hingga krem, memiliki ujung pipih yang berjambul halus dan cetak spora putih, serta tumbuh di tanah. Calocera viscosa berwarna kuning kuning telur cerah hingga jingga, bergelatin dan agak lengket, serta tumbuh pada kayu konifer. Artomyces pyxidatus juga tumbuh pada kayu lapuk, tetapi setiap ujung cabangnya berakhir pada cawan kecil yang dikelilingi tonjolan seperti mahkota, dan cetak sporanya putih.",
+      "notes": "Cabang yang tegak lurus dan hampir sejajar, ujung kuning pucat, perubahan warna merah anggur yang lambat, dan pertumbuhannya pada kayu bersama-sama menjadikannya salah satu jamur karang yang lebih mudah dikenali. Jamur ini termasuk jamur karang penghuni kayu yang paling umum di Eropa. Sebagian besar catatan di Eropa jatuh antara Agustus dan November, dengan puncak pada Oktober.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Fungo coralloide di taglia media formato da molti rami sottili ed eretti, che nascono quasi paralleli da un tronco corto e formano un ciuffo denso simile a una scopa. I rami sono ocra pallido fino a camoscio rosato o bruno cannella, con le punte giallo pallido da freschi, e si macchiano lentamente di rosso vinoso fino a bruno rossastro dove vengono toccati. Cresce su legno morto, spesso su ceppaie o su legno e radici interrati, soprattutto di latifoglie come il faggio e meno spesso di conifere, ed è diffuso in Europa.",
+      "cap": "Il cappello manca. Il corpo fruttifero è alto 4–10 cm e largo 3–8 cm. Si ramifica ripetutamente in rami fitti che restano rigorosamente eretti e quasi paralleli. I rami sono spessi 1–5 mm e terminano con due-cinque punte corte, acute e spiniformi. I rami sono ocra pallido fino a camoscio cannella, spesso con una leggera sfumatura rosata, e le punte giovani sono giallo pallido fino a giallo verdastro. Le parti toccate o danneggiate diventano lentamente rosso vinoso fino a bruno rossastro.",
+      "hymenium": "La superficie liscia che porta le spore riveste i fianchi dei rami; mancano lamelle, tubuli e aculei. Diventa più ocra man mano che le spore maturano.",
+      "stipe": "Il gambo (tronco) è corto, lungo 1–4 cm e spesso 0,5–1,5 cm, e si divide presto nei rami. È biancastro fino a ocra pallido e arrossa alla pressione. Alla base porta micelio bianco e cordoni bianchi simili a radici (rizomorfe) che lo ancorano al legno.",
+      "flesh": "La carne è biancastra fino a giallo pallido, tenace e un po' gommosa. L'odore è debole, spesso leggermente di anice, e il sapore è amaro.",
+      "sporePrint": "La sporata è ocra giallastra fino a cannella. Le spore sono ellissoidali, finemente rugose, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofo su legno morto. Cresce isolato o in piccoli gruppi su ceppaie, tronchi a terra, legno e radici interrati, talvolta anche su cippato nei parchi e nei giardini. Il legno è per lo più di latifoglie, in particolare di faggio, e meno spesso di conifere. Fruttifica da agosto a novembre, con la maggior parte delle segnalazioni a settembre e ottobre.",
+      "uses": "Non commestibile. La carne è tenace e amara.",
+      "confusion": "Ramaria formosa cresce sul terreno sotto le latifoglie e ha rami rosa salmone con punte giallo limone sopra una base bianca e spessa; è velenosa e causa disturbi digestivi. La Clavulina crestata (Clavulina coralloides) è da bianca a crema, ha punte appiattite e finemente crestate e sporata bianca, e cresce sul terreno. Calocera viscosa è di un giallo tuorlo vivo fino ad arancio, gelatinosa e un po' appiccicosa, e cresce su legno di conifere. Artomyces pyxidatus cresce anch'esso su legno marcescente, ma ogni punta di ramo termina in una piccola coppa orlata di punte come una corona, e la sua sporata è bianca.",
+      "notes": "I rami rigorosamente eretti e quasi paralleli, le punte giallo pallido, il lento viraggio rosso vinoso e la crescita su legno ne fanno nell'insieme uno dei funghi coralloidi più facili da riconoscere. È uno dei funghi coralloidi lignicoli più comuni d'Europa. La maggior parte delle segnalazioni europee cade tra agosto e novembre, con un picco a ottobre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "中型のサンゴ状のきのこで、短い幹からほぼ平行に立ち上がる多数の細い直立した枝からなり、ほうきのような密な房をつくる。枝は淡い黄土色から帯ピンクの淡黄褐色、あるいはシナモン褐色で、新鮮なときは先端が淡黄色を帯び、触れたところはゆっくりとワインレッドから赤褐色に変色する。枯れ木上に生え、切り株や埋もれた材・根の上に出ることが多く、主にブナなどの広葉樹、まれに針葉樹に発生し、ヨーロッパに広く分布する。",
+      "cap": "傘はない。子実体は高さ4–10 cm、幅3–8 cm。繰り返し分岐して密集した枝となり、枝は厳密に直立してほぼ平行に並ぶ。枝の太さは1–5 mmで、先端は2〜5本の短く鋭いとげ状の突起に終わる。枝は淡い黄土色からシナモン色を帯びた淡黄褐色で、しばしばかすかにピンクを帯び、若い先端は淡黄色から緑がかった黄色。触れたり傷ついたりした部分はゆっくりとワインレッドから赤褐色になる。",
+      "hymenium": "胞子をつくる平滑な面が枝の側面を覆い、ひだ、管孔、針はない。胞子が成熟するにつれて黄土色が強くなる。",
+      "stipe": "柄（幹）は短く、長さ1–4 cm、太さ0.5–1.5 cmで、すぐに枝に分かれる。白っぽいか淡い黄土色で、押すと赤みを帯びる。基部には白い菌糸と、材に固定する根のような白い菌糸束（根状菌糸束）がある。",
+      "flesh": "肉は白っぽいか淡黄色で、強靭でややゴム質。においは弱く、しばしばかすかにアニス臭があり、味は苦い。",
+      "sporePrint": "胞子紋は黄土黄色からシナモン色。胞子は楕円形で微細な粗面があり、7–10 × 3.5–5.5 µm。",
+      "habitat": "枯れ木上に生える腐生菌。切り株、倒木、埋もれた材や根の上に単生または小群生し、公園や庭のウッドチップ上に出ることもある。材は主に広葉樹、特にブナで、針葉樹はまれ。8月から11月に発生し、記録の大半は9月と10月である。",
+      "uses": "食不適。肉は強靭で苦い。",
+      "confusion": "ハナホウキタケ（Ramaria formosa）は広葉樹の下の地上に生え、太く白い基部の上にサーモンピンクの枝とレモンイエローの先端をもつ。有毒で消化器系の中毒を起こす。カレエダタケ（Clavulina coralloides）は白色からクリーム色で、扁平で細かく鶏冠状に裂けた先端と白色の胞子紋をもち、地上に生える。ニカワホウキタケ（Calocera viscosa）は鮮やかな卵黄色から橙色で、ゼラチン質でややべたつき、針葉樹の材上に生える。フサヒメホウキタケ（Artomyces pyxidatus）も朽ち木上に生えるが、各枝の先端が王冠のように突起で縁取られた小さな杯状に終わり、胞子紋は白色である。",
+      "notes": "厳密に直立してほぼ平行に並ぶ枝、淡黄色の先端、ゆっくりとしたワインレッドへの変色、そして材上に生えることが合わさって、比較的見分けやすいサンゴ状のきのこの一つとなっている。ヨーロッパで材上に生えるサンゴ状のきのことしては最も普通な種の一つである。ヨーロッパの記録の多くは8月から11月で、10月にピークがある。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.mycology-jp.org/html/checklist_wlist.html",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "チャホウキタケ"
+    },
+    "ko": {
+      "description": "짧은 줄기에서 거의 평행하게 솟아오르는 가늘고 곧게 선 가지 여러 개로 이루어진 중간 크기의 산호형 버섯으로, 빗자루 같은 빽빽한 다발을 이룬다. 가지는 연한 황토색에서 분홍빛을 띤 담황갈색 또는 계피빛 갈색이며, 신선할 때는 끝이 연한 노란색이고, 손이 닿은 곳은 천천히 포도주빛 적색에서 적갈색으로 변한다. 죽은 나무에서 자라며 흔히 그루터기나 땅에 묻힌 나무와 뿌리 위에 나고, 주로 너도밤나무 같은 활엽수에, 드물게 침엽수에 발생하며 유럽에 널리 분포한다.",
+      "cap": "갓은 없다. 자실체는 높이 4–10 cm, 너비 3–8 cm이다. 반복해서 빽빽한 가지로 갈라지며, 가지는 엄격하게 곧게 서고 거의 평행을 유지한다. 가지는 굵기 1–5 mm이며 끝은 두 개에서 다섯 개의 짧고 날카로운 가시 모양 돌기로 끝난다. 가지는 연한 황토색에서 계피빛 담황갈색이며 흔히 옅은 분홍빛을 띠고, 어린 끝은 연한 노란색에서 녹황색이다. 만지거나 상처 난 부분은 천천히 포도주빛 적색에서 적갈색으로 변한다.",
+      "hymenium": "포자를 만드는 매끄러운 면이 가지의 옆면을 덮으며, 주름살, 관공, 침은 없다. 포자가 성숙함에 따라 황토색이 짙어진다.",
+      "stipe": "대(줄기)는 짧아 길이 1–4 cm, 굵기 0.5–1.5 cm이며 곧 가지로 갈라진다. 흰색에서 연한 황토색이고 누르면 붉어진다. 밑동에는 흰 균사와 나무에 고정시키는 뿌리 모양의 흰 균사다발(근상균사속)이 있다.",
+      "flesh": "살은 흰색에서 연한 노란색이며 질기고 다소 고무 같다. 냄새는 약하며 흔히 약간 아니스 향이 나고, 맛은 쓰다.",
+      "sporePrint": "포자문은 황토빛 노란색에서 계피색이다. 포자는 타원형이고 미세하게 거칠며 크기는 7–10 × 3.5–5.5 µm이다.",
+      "habitat": "죽은 나무에서 자라는 부생균이다. 그루터기, 쓰러진 줄기, 땅에 묻힌 나무와 뿌리 위에 홀로 또는 작은 무리로 나며, 때로는 공원과 정원의 나무 칩 위에도 난다. 나무는 대개 활엽수, 특히 너도밤나무이며 침엽수는 드물다. 8월부터 11월까지 발생하며 기록의 대부분은 9월과 10월이다.",
+      "uses": "식용 불가. 살이 질기고 쓰다.",
+      "confusion": "Ramaria formosa는 활엽수 아래 땅에서 자라며 굵고 흰 밑동 위에 연어빛 분홍색 가지와 레몬색 끝을 가진다. 독버섯으로 소화기 장애를 일으킨다. Clavulina coralloides는 흰색에서 크림색이고 납작하며 잘게 볏 모양으로 갈라진 끝과 흰 포자문을 가지며 땅에서 자란다. 아교뿔버섯(Calocera viscosa)은 선명한 달걀노른자색에서 주황색이며 젤라틴질이고 약간 끈적하며 침엽수 목재에서 자란다. 촛대승마버섯(Artomyces pyxidatus)도 썩은 나무에서 자라지만, 각 가지 끝이 왕관처럼 돌기로 둘러싸인 작은 잔 모양으로 끝나고 포자문은 흰색이다.",
+      "notes": "엄격하게 곧게 서서 거의 평행한 가지, 연한 노란색 끝, 천천히 포도주빛 적색으로 변하는 성질, 그리고 나무에서 자라는 점이 함께 어우러져 비교적 알아보기 쉬운 산호형 버섯이 된다. 유럽에서 나무에 나는 산호형 버섯 가운데 가장 흔한 종의 하나이다. 유럽 기록의 대부분은 8월에서 11월 사이이며 10월에 정점을 이룬다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio koralinis grybas, sudarytas iš daugybės lieknų, stačių šakų, kurios beveik lygiagrečiai kyla iš trumpo kamieno ir sudaro tankų, šluotą primenantį kuokštą. Šakos blyškiai ochrinės iki rausvai gelsvos arba cinamoninės rudos, šviežios su blyškiai geltonomis viršūnėlėmis, o palietus lėtai parausta iki vyno raudonumo arba rausvai rudos spalvos. Auga ant negyvos medienos, dažnai ant kelmų arba ant užkastos medienos ir šaknų, daugiausia lapuočių, pavyzdžiui, bukų, rečiau spygliuočių, ir yra paplitęs Europoje.",
+      "cap": "Kepurėlės nėra. Vaisiakūnis 4–10 cm aukščio ir 3–8 cm pločio. Jis daug kartų šakojasi į tankiai susispaudusias šakas, kurios lieka griežtai stačios ir beveik lygiagrečios. Šakos 1–5 mm storio ir baigiasi dviem–penkiomis trumpomis, aštriomis, spygliškomis viršūnėlėmis. Šakos blyškiai ochrinės iki cinamoninės gelsvos, dažnai su silpnu rausvu atspalviu, o jaunos viršūnėlės blyškiai geltonos iki žalsvai geltonų. Paliestos ar pažeistos vietos lėtai tampa vyno raudonumo iki rausvai rudų.",
+      "hymenium": "Lygus sporas nešantis paviršius dengia šakų šonus; lakštelių, vamzdelių ar dyglių nėra. Sporoms bręstant jis tampa ochriškesnis.",
+      "stipe": "Kotas (kamienas) trumpas, 1–4 cm ilgio ir 0,5–1,5 cm storio, greitai išsišakoja. Jis balsvas iki blyškiai ochrinio ir paspaustas parausta. Prie pagrindo yra baltas grybiena ir balti, šaknis primenantys rizomorfai, kurie jį tvirtina medienoje.",
+      "flesh": "Trama balsva iki blyškiai geltonos, kieta ir kiek guminė. Kvapas silpnas, dažnai lengvai anyžinis, skonis kartus.",
+      "sporePrint": "Sporų milteliai gelsvai ochriniai iki cinamoninių. Sporos elipsoidinės, smulkiai šiurkščios, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofas ant negyvos medienos. Auga pavieniui arba nedidelėmis grupėmis ant kelmų, nuvirtusių kamienų, užkastos medienos ir šaknų, kartais ir ant medžio skiedrų parkuose bei soduose. Mediena dažniausiai lapuočių, ypač bukų, rečiau spygliuočių. Vaisiakūnius sudaro nuo rugpjūčio iki lapkričio, daugiausia radinių rugsėjį ir spalį.",
+      "uses": "Nevalgomas. Trama kieta ir karti.",
+      "confusion": "Bekotis šakočius (Ramaria formosa) auga ant žemės po lapuočiais, jo šakos lašišiškai rausvos su citrinų geltonumo viršūnėlėmis virš storo balto pagrindo; jis nuodingas ir sukelia virškinimo sutrikimus. Skiauterėtasis žagaris (Clavulina coralloides) baltas iki kreminio, su suplotomis, smulkiai skiauterėtomis viršūnėlėmis ir baltais sporų milteliais, auga ant dirvos. Lipnusis tampriagrybis (Calocera viscosa) ryškiai trynio geltonumo iki oranžinio, drebučiškas ir šiek tiek lipnus, auga ant spygliuočių medienos. Taurinis žvakidėlis (Artomyces pyxidatus) taip pat auga ant pūvančios medienos, tačiau kiekviena šakos viršūnėlė baigiasi mažu taurele, apjuosta dantukais tarsi karūna, o jo sporų milteliai balti.",
+      "notes": "Griežtai stačios, beveik lygiagrečios šakos, blyškiai geltonos viršūnėlės, lėtas vyno raudonumo parausimas ir augimas ant medienos kartu daro jį vienu lengviau atpažįstamų koralinių grybų. Tai vienas dažniausių ant medienos augančių koralinių grybų Europoje. Dauguma Europos radinių būna nuo rugpjūčio iki lapkričio, daugiausia spalį.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "statusis šakočius"
+    },
+    "lv": {
+      "description": "Vidēja izmēra koraļveida sēne no daudziem slaidiem, stāviem zariem, kas gandrīz paralēli aug no īsa stumbra un veido blīvu, slotai līdzīgu kušķi. Zari ir bāli okera līdz iesārti dzeltenbrūni vai kanēļbrūni, svaigi ar bāli dzelteniem galiem, un pieskāriena vietās tie lēni kļūst vīnsarkani līdz sarkanbrūni. Aug uz atmirušas koksnes, bieži uz celmiem vai uz apraktas koksnes un saknēm, galvenokārt lapu kokiem, piemēram, dižskābardim, retāk skujkokiem, un ir plaši izplatīta Eiropā.",
+      "cap": "Cepurītes nav. Augļķermenis ir 4–10 cm augsts un 3–8 cm plats. Tas atkārtoti zarojas cieši sakļautos zaros, kas paliek stingri stāvi un gandrīz paralēli. Zari ir 1–5 mm resni un beidzas ar diviem līdz pieciem īsiem, asiem, ērkšķveida galiem. Zari ir bāli okera līdz kanēļkrāsas dzeltenbrūni, bieži ar vieglu iesārtu nokrāsu, un jaunie gali ir bāli dzelteni līdz zaļgandzelteni. Aizskartās vai bojātās vietas lēni kļūst vīnsarkanas līdz sarkanbrūnas.",
+      "hymenium": "Gluda sporas nesoša virsma klāj zaru sānus; lapiņu, stobriņu vai dzeloņu nav. Sporām nobriestot, tā kļūst okerīgāka.",
+      "stipe": "Kātiņš (stumbrs) ir īss, 1–4 cm garš un 0,5–1,5 cm resns, un drīz sadalās zaros. Tas ir bālgans līdz bāli okera un, uzspiežot, kļūst sārts. Pie pamatnes ir balts micēlijs un baltas, saknēm līdzīgas auklas (rizomorfas), kas to nostiprina koksnē.",
+      "flesh": "Mīkstums ir bālgans līdz bāli dzeltens, ciets un nedaudz gumijots. Smarža ir vāja, bieži viegli pēc anīsa, garša ir rūgta.",
+      "sporePrint": "Sporu nospiedums ir dzeltenīgi okera līdz kanēļkrāsas. Sporas ir elipsoīdas, smalki raupjas, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofa sēne uz atmirušas koksnes. Aug pa vienai vai nelielās grupās uz celmiem, kritušiem stumbriem, apraktas koksnes un saknēm, dažkārt arī uz šķeldas parkos un dārzos. Koksne galvenokārt ir lapu koku, īpaši dižskābarža, retāk skujkoku. Augļķermeņus veido no augusta līdz novembrim, visvairāk atradņu ir septembrī un oktobrī.",
+      "uses": "Neēdama. Mīkstums ir ciets un rūgts.",
+      "confusion": "Skaistā korallene (Ramaria formosa) aug uz zemes zem lapu kokiem, tai ir laša rozā zari ar citrondzelteniem galiem virs resnas baltas pamatnes; tā ir indīga un izraisa gremošanas traucējumus. Sekstainā vārpstene (Clavulina coralloides) ir balta līdz krēmkrāsas, ar saplacinātiem, smalki sekstainiem galiem un baltu sporu nospiedumu, un aug uz augsnes. Lipīgā kalocera (Calocera viscosa) ir spilgti olas dzeltenuma dzeltena līdz oranža, želejveida un viegli lipīga, un aug uz skujkoku koksnes. Lapukoku svečtursēne (Artomyces pyxidatus) arī aug uz trūdošas koksnes, taču katrs zara gals beidzas ar mazu kausiņu, ko kā kronis ietver smailes, un tās sporu nospiedums ir balts.",
+      "notes": "Stingri stāvie, gandrīz paralēlie zari, bāli dzeltenie gali, lēnā vīnsarkanā krāsošanās un augšana uz koksnes kopā padara to par vienu no vieglāk atpazīstamajām koraļveida sēnēm. Tā ir viena no biežākajām uz koksnes augošajām koraļveida sēnēm Eiropā. Lielākā daļa Eiropas atradņu ir no augusta līdz novembrim, ar maksimumu oktobrī.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "stāvā korallene"
+    },
+    "nl": {
+      "description": "Een middelgrote koraalzwam van vele slanke, rechtopstaande takken die bijna evenwijdig uit een korte stam groeien en een dichte, bezemachtige bundel vormen. De takken zijn bleek oker tot roze-bleekbruin of kaneelbruin, vers met lichtgele toppen, en verkleuren waar ze worden aangeraakt langzaam wijnrood tot roodbruin. Hij groeit op dood hout, vaak op stronken of op begraven hout en wortels, vooral van loofbomen zoals beuk, minder vaak van naaldbomen, en is wijdverbreid in Europa.",
+      "cap": "Een hoed ontbreekt. Het vruchtlichaam is 4–10 cm hoog en 3–8 cm breed. Het vertakt zich herhaaldelijk in dicht opeenstaande takken die strikt rechtop en bijna evenwijdig blijven. De takken zijn 1–5 mm dik en eindigen in twee tot vijf korte, scherpe, doornachtige punten. De takken zijn bleek oker tot kaneelkleurig-bleekbruin, vaak met een lichte roze tint, en jonge toppen zijn lichtgeel tot groenachtig geel. Aangeraakte of beschadigde delen worden langzaam wijnrood tot roodbruin.",
+      "hymenium": "Het gladde, sporendragende oppervlak bedekt de zijkanten van de takken; er zijn geen plaatjes, buisjes of stekels. Naarmate de sporen rijpen, wordt het meer okerkleurig.",
+      "stipe": "De steel (stam) is kort, 1–4 cm lang en 0,5–1,5 cm dik, en deelt zich al snel in de takken. Hij is witachtig tot bleek oker en kleurt rood bij druk. Aan de voet draagt hij wit mycelium en witte, wortelachtige strengen (rizomorfen) die hem in het hout verankeren.",
+      "flesh": "Het vlees is witachtig tot lichtgeel, taai en wat rubberachtig. De geur is zwak, vaak licht naar anijs, en de smaak is bitter.",
+      "sporePrint": "De sporenprint is geeloker tot kaneelkleurig. De sporen zijn ellipsvormig, fijn ruw, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotroof op dood hout. Hij groeit alleen of in kleine groepjes op stronken, liggende stammen, begraven hout en wortels, soms ook op houtsnippers in parken en tuinen. Het hout is meestal van loofbomen, vooral beuk, en minder vaak van naaldbomen. Hij vormt vruchtlichamen van augustus tot november, met de meeste waarnemingen in september en oktober.",
+      "uses": "Oneetbaar. Het vlees is taai en bitter.",
+      "confusion": "De fraaie koraalzwam (Ramaria formosa) groeit op de grond onder loofbomen en heeft zalmroze takken met citroengele toppen boven een dikke witte voet; hij is giftig en veroorzaakt maag-darmklachten. De witte koraalzwam (Clavulina coralloides) is wit tot crème, heeft afgeplatte, fijn gekamde toppen en een witte sporenprint, en groeit op de grond. Het kleverig koraalzwammetje (Calocera viscosa) is felgeel als eidooier tot oranje, gelatineus en licht kleverig, en groeit op naaldhout. De kroontjesknotszwam (Artomyces pyxidatus) groeit ook op rottend hout, maar elke taktop eindigt in een klein bekertje met een kroon van punten, en de sporenprint is wit.",
+      "notes": "De strikt rechtopstaande, bijna evenwijdige takken, de lichtgele toppen, het langzame wijnrode verkleuren en de groei op hout maken hem samen tot een van de makkelijker herkenbare koraalzwammen. Hij is een van de algemeenste houtbewonende koraalzwammen in Europa. De meeste Europese waarnemingen vallen tussen augustus en november, met een piek in oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nederlandsesoorten.nl/",
+        "https://www.gbif.org/species/8869949",
+        "https://nl.wikipedia.org/wiki/Rechte_koraalzwam"
+      ],
+      "label": "Rechte koraalzwam"
+    },
+    "no": {
+      "description": "En middels stor korallsopp av mange slanke, opprette greiner som vokser nesten parallelt opp fra en kort stamme og danner en tett, kostlignende dusk. Greinene er blekt okerfargede til rosa-lærfargede eller kanelbrune, i frisk tilstand med blekt gule spisser, og de farges langsomt vinrøde til rødbrune der de berøres. Den vokser på død ved, ofte på stubber eller på nedgravd ved og røtter, særlig av løvtrær som bøk, sjeldnere av bartrær, og er utbredt i Europa.",
+      "cap": "Hatt mangler. Fruktlegemet er 4–10 cm høyt og 3–8 cm bredt. Det forgreiner seg gjentatte ganger i tettstilte greiner som forblir strengt opprette og nesten parallelle. Greinene er 1–5 mm tykke og ender i to til fem korte, skarpe, tornlignende spisser. Greinene er blekt okerfargede til kanel-lærfargede, ofte med et svakt rosa skjær, og unge spisser er blekt gule til grønnlig gule. Berørte eller skadde steder blir langsomt vinrøde til rødbrune.",
+      "hymenium": "Den glatte, sporebærende overflaten dekker sidene av greinene; skiver, rør eller pigger mangler. Den blir mer okerfarget etter hvert som sporene modnes.",
+      "stipe": "Stilken (stammen) er kort, 1–4 cm lang og 0,5–1,5 cm tykk, og deler seg snart i greinene. Den er hvitaktig til blekt okerfarget og rødmer ved trykk. Ved basis har den hvitt mycel og hvite, rotlignende strenger (rhizomorfer) som forankrer den i veden.",
+      "flesh": "Kjøttet er hvitaktig til blekt gult, seigt og noe gummiaktig. Lukten er svak, ofte lett av anis, og smaken er bitter.",
+      "sporePrint": "Sporefargen er guloker til kanelfarget. Sporene er ellipsoide, fint ru, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrof på død ved. Den vokser enkeltvis eller i små grupper på stubber, liggende stammer, nedgravd ved og røtter, av og til også på flis i parker og hager. Veden er mest av løvtrær, særlig bøk, og sjeldnere av bartrær. Den danner fruktlegemer fra august til november, med flest funn i september og oktober.",
+      "uses": "Uspiselig. Kjøttet er seigt og bittert.",
+      "confusion": "Ramaria formosa vokser på bakken under løvtrær og har laksrosa greiner med sitrongule spisser over en tykk hvit basis; den er giftig og gir mage- og tarmplager. Kamfingersopp (Clavulina coralloides) er hvit til kremfarget, har flattrykte, fint kamformede spisser og hvitt sporepulver og vokser på jord. Gullgaffel (Calocera viscosa) er klart eggeplommegul til oransje, geléaktig og lett klebrig og vokser på barved. Begerfingersopp (Artomyces pyxidatus) vokser også på råtnende ved, men hver greinspiss ender i et lite beger kranset av takker som en krone, og sporepulveret er hvitt.",
+      "notes": "De strengt opprette, nesten parallelle greinene, de blekt gule spissene, den langsomme vinrøde fargingen og veksten på ved gjør den til sammen til en av de lettere gjenkjennelige korallsoppene. Den er en av de vanligste vedboende korallsoppene i Europa. De fleste europeiske funn gjøres mellom august og november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://artsdatabanken.no/",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "rank korallsopp"
+    },
+    "pl": {
+      "description": "Średniej wielkości grzyb koralowaty złożony z wielu smukłych, wzniesionych gałązek, które wyrastają niemal równolegle z krótkiego pnia i tworzą gęstą, miotełkowatą kępę. Gałązki są bladoochrowe do różowawopłowych lub cynamonowobrązowych, u świeżych owocników z bladożółtymi końcami, a w miejscach dotyku powoli przebarwiają się na winnoczerwono do czerwonobrązowego. Rośnie na martwym drewnie, często na pniakach lub na zagrzebanym drewnie i korzeniach, głównie drzew liściastych, takich jak buk, rzadziej iglastych, i jest szeroko rozpowszechniony w Europie.",
+      "cap": "Kapelusza brak. Owocnik ma 4–10 cm wysokości i 3–8 cm szerokości. Wielokrotnie rozgałęzia się na stłoczone gałązki, które pozostają ściśle wzniesione i niemal równoległe. Gałązki mają grubość 1–5 mm i kończą się dwoma do pięciu krótkimi, ostrymi, cierniowatymi szczytami. Gałązki są bladoochrowe do cynamonowopłowych, często z lekkim różowawym odcieniem, a młode szczyty są bladożółte do zielonkawożółtych. Miejsca dotknięte lub uszkodzone powoli przebarwiają się na winnoczerwono do czerwonobrązowego.",
+      "hymenium": "Gładka powierzchnia wytwarzająca zarodniki pokrywa boki gałązek; brak blaszek, rurek i kolców. W miarę dojrzewania zarodników staje się bardziej ochrowa.",
+      "stipe": "Trzon (pień) jest krótki, ma 1–4 cm długości i 0,5–1,5 cm grubości i szybko dzieli się na gałązki. Jest białawy do bladoochrowego i po uciśnięciu czerwienieje. U podstawy ma białą grzybnię i białe, korzeniowate sznury (ryzomorfy), które mocują go w drewnie.",
+      "flesh": "Miąższ jest białawy do bladożółtego, twardy i nieco gumowaty. Zapach słaby, często lekko anyżowy, smak gorzki.",
+      "sporePrint": "Wysyp zarodników jest żółtoochrowy do cynamonowego. Zarodniki są elipsoidalne, drobno szorstkie, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotroficzny na martwym drewnie. Rośnie pojedynczo lub w małych grupach na pniakach, leżących pniach, zagrzebanym drewnie i korzeniach, czasem także na zrębkach drzewnych w parkach i ogrodach. Drewno pochodzi głównie od drzew liściastych, zwłaszcza buka, rzadziej od iglastych. Owocniki pojawiają się od sierpnia do listopada, najwięcej notowań pochodzi z września i października.",
+      "uses": "Niejadalny. Miąższ jest twardy i gorzki.",
+      "confusion": "Koralówka strojna (Ramaria formosa) rośnie na ziemi pod drzewami liściastymi i ma łososioworóżowe gałązki z cytrynowożółtymi szczytami nad grubą białą podstawą; jest trująca i wywołuje zaburzenia trawienne. Goździeńczyk grzebieniasty (Clavulina coralloides) jest biały do kremowego, ma spłaszczone, drobno grzebieniaste szczyty i biały wysyp zarodników, a rośnie na glebie. Pięknoróg największy (Calocera viscosa) jest jaskrawo żółtkowożółty do pomarańczowego, galaretowaty i lekko lepki, i rośnie na drewnie drzew iglastych. Świecznik rozgałęziony (Artomyces pyxidatus) także rośnie na butwiejącym drewnie, ale każdy szczyt gałązki kończy się małym kubeczkiem otoczonym ząbkami jak korona, a jego wysyp zarodników jest biały.",
+      "notes": "Ściśle wzniesione, niemal równoległe gałązki, bladożółte szczyty, powolne winnoczerwone przebarwianie i wzrost na drewnie razem czynią go jednym z łatwiej rozpoznawalnych grzybów koralowatych. Należy do najpospolitszych grzybów koralowatych rosnących na drewnie w Europie. Większość europejskich notowań przypada na okres od sierpnia do listopada, ze szczytem w październiku.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Koral%C3%B3wka_sztywna",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "koralówka sztywna"
+    },
+    "pt": {
+      "description": "Fungo coraloide de tamanho médio formado por muitos ramos finos e eretos, que nascem quase paralelos de um tronco curto e formam um tufo denso semelhante a uma vassoura. Os ramos são ocre-pálidos a camurça-rosados ou castanho-canela, com as pontas amarelo-pálidas quando frescos, e mancham lentamente de vermelho-vinho a castanho-avermelhado onde são tocados. Cresce sobre madeira morta, muitas vezes em cepos ou em madeira e raízes enterradas, sobretudo de folhosas como a faia e menos vezes de coníferas, e está difundido na Europa.",
+      "cap": "Não tem chapéu. O corpo frutífero mede 4–10 cm de altura e 3–8 cm de largura. Ramifica-se repetidamente em ramos apertados que se mantêm estritamente eretos e quase paralelos. Os ramos têm 1–5 mm de espessura e terminam em duas a cinco pontas curtas, agudas e espinhosas. Os ramos são ocre-pálidos a camurça-canela, muitas vezes com um leve tom rosado, e as pontas jovens são amarelo-pálidas a amarelo-esverdeadas. As partes tocadas ou danificadas tornam-se lentamente vermelho-vinho a castanho-avermelhadas.",
+      "hymenium": "A superfície lisa que produz os esporos cobre os lados dos ramos; não há lâminas, tubos nem acúleos. Torna-se mais ocre à medida que os esporos amadurecem.",
+      "stipe": "O pé (tronco) é curto, com 1–4 cm de comprimento e 0,5–1,5 cm de espessura, e divide-se cedo nos ramos. É esbranquiçado a ocre-pálido e avermelha à pressão. Na base tem micélio branco e cordões brancos semelhantes a raízes (rizomorfos) que o fixam na madeira.",
+      "flesh": "A carne é esbranquiçada a amarelo-pálida, coriácea e algo borrachosa. O cheiro é fraco, muitas vezes ligeiramente a anis, e o sabor é amargo.",
+      "sporePrint": "A esporada é ocre-amarelada a canela. Os esporos são elipsoides, finamente rugosos, com 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrófico sobre madeira morta. Cresce isolado ou em pequenos grupos em cepos, troncos caídos, madeira e raízes enterradas, e por vezes também em estilha de madeira em parques e jardins. A madeira é sobretudo de folhosas, em especial de faia, e menos vezes de coníferas. Frutifica de agosto a novembro, com a maioria dos registos em setembro e outubro.",
+      "uses": "Não comestível. A carne é coriácea e amarga.",
+      "confusion": "Ramaria formosa cresce no solo sob folhosas e tem ramos rosa-salmão com pontas amarelo-limão sobre uma base branca e grossa; é tóxica e provoca perturbações digestivas. Clavulina coralloides é branca a creme, tem pontas achatadas e finamente cristadas e esporada branca, e cresce no solo. Calocera viscosa é amarelo-gema vivo a laranja, gelatinosa e ligeiramente pegajosa, e cresce em madeira de coníferas. Artomyces pyxidatus também cresce em madeira podre, mas cada ponta de ramo termina numa pequena taça rodeada de pontas como uma coroa, e a sua esporada é branca.",
+      "notes": "Os ramos estritamente eretos e quase paralelos, as pontas amarelo-pálidas, o lento manchar vermelho-vinho e o crescimento sobre madeira tornam-no, em conjunto, um dos fungos coraloides mais fáceis de reconhecer. É um dos fungos coraloides lenhícolas mais comuns da Europa. A maioria dos registos europeus situa-se entre agosto e novembro, com um pico em outubro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Ciupercă coraloidă de mărime medie, alcătuită din numeroase ramuri subțiri și erecte, care pornesc aproape paralel dintr-un trunchi scurt și formează un smoc dens, asemănător unei mături. Ramurile sunt ocru-pal până la bej-rozaliu sau brun-scorțișoriu, cu vârfuri galben-pal în stare proaspătă, și se colorează lent în roșu-vinos până la brun-roșcat acolo unde sunt atinse. Crește pe lemn mort, adesea pe cioate sau pe lemn și rădăcini îngropate, mai ales de foioase precum fagul, mai rar de conifere, și este răspândită în Europa.",
+      "cap": "Pălăria lipsește. Corpul fructifer are 4–10 cm înălțime și 3–8 cm lățime. Se ramifică repetat în ramuri îndesate, care rămân strict erecte și aproape paralele. Ramurile au 1–5 mm grosime și se termină cu două până la cinci vârfuri scurte, ascuțite, ca niște spini. Ramurile sunt ocru-pal până la bej-scorțișoriu, adesea cu o ușoară nuanță rozalie, iar vârfurile tinere sunt galben-pal până la galben-verzui. Părțile atinse sau rănite devin lent roșu-vinos până la brun-roșcat.",
+      "hymenium": "Suprafața netedă care poartă sporii acoperă laturile ramurilor; nu există lamele, tuburi sau ace. Devine mai ocracee pe măsură ce sporii se maturizează.",
+      "stipe": "Piciorul (trunchiul) este scurt, lung de 1–4 cm și gros de 0,5–1,5 cm, și se împarte curând în ramuri. Este albicios până la ocru-pal și se înroșește la apăsare. La bază are miceliu alb și cordoane albe asemănătoare rădăcinilor (rizomorfe), care îl fixează în lemn.",
+      "flesh": "Carnea este albicioasă până la galben-pal, tenace și oarecum cauciucoasă. Mirosul este slab, adesea ușor de anason, iar gustul este amar.",
+      "sporePrint": "Sporada este galben-ocracee până la scorțișorie. Sporii sunt elipsoidali, fin rugoși, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofă pe lemn mort. Crește solitar sau în grupuri mici pe cioate, trunchiuri căzute, lemn și rădăcini îngropate, uneori și pe așchii de lemn în parcuri și grădini. Lemnul este mai ales de foioase, în special de fag, și mai rar de conifere. Fructifică din august până în noiembrie, cele mai multe semnalări fiind din septembrie și octombrie.",
+      "uses": "Necomestibilă. Carnea este tenace și amară.",
+      "confusion": "Meloșelul (Ramaria formosa) crește pe sol sub foioase și are ramuri roz-somon cu vârfuri galben-lămâie deasupra unei baze albe groase; este otrăvitor și provoacă tulburări digestive. Laba mâței (Clavulina coralloides) este albă până la crem, are vârfuri turtite, fin creste, și sporada albă, și crește pe sol. Calocera viscosa este galben-gălbenuș viu până la portocaliu, gelatinoasă și ușor lipicioasă, și crește pe lemn de conifere. Artomyces pyxidatus crește tot pe lemn putrezit, dar fiecare vârf de ramură se termină cu o mică cupă tivită cu vârfuri ca o coroană, iar sporada sa este albă.",
+      "notes": "Ramurile strict erecte și aproape paralele, vârfurile galben-pal, colorarea lentă în roșu-vinos și creșterea pe lemn o fac, împreună, una dintre ciupercile coraloide mai ușor de recunoscut. Este una dintre cele mai comune ciuperci coraloide lignicole din Europa. Cele mai multe semnalări europene cad între august și noiembrie, cu un vârf în octombrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Коралловидный гриб средних размеров из множества тонких прямостоячих ветвей, которые почти параллельно отходят от короткого ствола и образуют густой пучок, похожий на метёлку. Ветви бледно-охряные до розовато-палевых или коричнево-коричных, в свежем виде с бледно-жёлтыми кончиками, а в местах прикосновения медленно окрашиваются в винно-красный до красновато-бурого цвет. Растёт на мёртвой древесине, часто на пнях или на погребённой древесине и корнях, преимущественно лиственных деревьев, таких как бук, реже хвойных, и широко распространён в Европе.",
+      "cap": "Шляпки нет. Плодовое тело высотой 4–10 см и шириной 3–8 см. Оно многократно ветвится на тесно сближенные ветви, которые остаются строго прямостоячими и почти параллельными. Ветви толщиной 1–5 мм и заканчиваются двумя–пятью короткими острыми шиповидными кончиками. Ветви бледно-охряные до коричнево-палевых, часто с лёгким розоватым оттенком, а молодые кончики бледно-жёлтые до зеленовато-жёлтых. Затронутые или повреждённые места медленно становятся винно-красными до красновато-бурых.",
+      "hymenium": "Гладкая спороносная поверхность покрывает бока ветвей; пластинок, трубочек и шипов нет. По мере созревания спор она становится более охряной.",
+      "stipe": "Ножка (ствол) короткая, длиной 1–4 см и толщиной 0,5–1,5 см, рано разделяется на ветви. Она беловатая до бледно-охряной и при надавливании краснеет. У основания имеется белый мицелий и белые корнеподобные тяжи (ризоморфы), закрепляющие её в древесине.",
+      "flesh": "Мякоть беловатая до бледно-жёлтой, жёсткая и несколько резиновая. Запах слабый, часто с лёгкой ноткой аниса, вкус горький.",
+      "sporePrint": "Споровый порошок жёлто-охряный до коричного. Споры эллипсоидные, мелкошероховатые, 7–10 × 3,5–5,5 мкм.",
+      "habitat": "Сапротроф на мёртвой древесине. Растёт одиночно или небольшими группами на пнях, валеже, погребённой древесине и корнях, иногда также на древесной щепе в парках и садах. Древесина преимущественно лиственных пород, особенно бука, реже хвойных. Плодоносит с августа по ноябрь, большинство находок приходится на сентябрь и октябрь.",
+      "uses": "Несъедобен. Мякоть жёсткая и горькая.",
+      "confusion": "Рамария красивая (Ramaria formosa) растёт на почве под лиственными деревьями и имеет лососево-розовые ветви с лимонно-жёлтыми кончиками над толстым белым основанием; она ядовита и вызывает расстройство пищеварения. Клавулина гребенчатая (Clavulina coralloides) белая до кремовой, с уплощёнными, мелко гребенчатыми кончиками и белым споровым порошком, растёт на почве. Калоцера клейкая (Calocera viscosa) ярко-желтковая до оранжевой, студенистая и слегка липкая, растёт на древесине хвойных. Клавикорона крыновидная (Artomyces pyxidatus) тоже растёт на гниющей древесине, но каждый кончик ветви заканчивается маленькой чашечкой, окружённой зубцами наподобие короны, а её споровый порошок белый.",
+      "notes": "Строго прямостоячие, почти параллельные ветви, бледно-жёлтые кончики, медленное винно-красное окрашивание и рост на древесине вместе делают его одним из наиболее легко узнаваемых коралловидных грибов. Это один из самых обычных коралловидных грибов на древесине в Европе. Большинство европейских находок приходится на период с августа по ноябрь, с пиком в октябре.",
+      "names": [
+        "рамария прямая"
+      ],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%A0%D0%BE%D0%B3%D0%B0%D1%82%D0%B8%D0%BA_%D0%BF%D1%80%D1%8F%D0%BC%D0%BE%D0%B9",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "рогатик прямой"
+    },
+    "sk": {
+      "description": "Stredne veľká koralovitá huba zložená z mnohých štíhlych, vzpriamených konárikov, ktoré vyrastajú takmer rovnobežne z krátkeho kmeňa a vytvárajú hustý trs podobný metle. Konáriky sú bledookrové až ružovkasté alebo škoricovohnedé, za čerstva so svetložltými špičkami, a na miestach dotyku pomaly sfarbujú do vínovočervena až červenohneda. Rastie na odumretom dreve, často na pňoch alebo na zahrabanom dreve a koreňoch, najmä listnatých stromov, ako je buk, menej často ihličnanov, a v Európe je rozšírená.",
+      "cap": "Klobúk chýba. Plodnica je 4–10 cm vysoká a 3–8 cm široká. Opakovane sa rozvetvuje na nahustené konáriky, ktoré zostávajú prísne vzpriamené a takmer rovnobežné. Konáriky sú 1–5 mm hrubé a končia dvoma až piatimi krátkymi, ostrými, tŕňovitými špičkami. Konáriky sú bledookrové až škoricovookrové, často s jemným ružovkastým nádychom, mladé špičky sú svetložlté až zelenkastožlté. Otlačené alebo poškodené miesta pomaly sfarbujú do vínovočervena až červenohneda.",
+      "hymenium": "Hladký povrch nesúci výtrusy pokrýva boky konárikov; lupene, rúrky ani ostne nemá. Ako výtrusy dozrievajú, stáva sa okrovejším.",
+      "stipe": "Hlúbik (kmeň) je krátky, 1–4 cm dlhý a 0,5–1,5 cm hrubý, a čoskoro sa delí na konáriky. Je belavý až bledookrový a po otlačení červenie. Na báze má biele podhubie a biele koreňovité povrázky (rizomorfy), ktoré ho ukotvujú v dreve.",
+      "flesh": "Dužina je belavá až svetložltá, tuhá a trochu gumovitá. Vôňa je slabá, často jemne anízová, chuť je horká.",
+      "sporePrint": "Výtrusný prach je žltookrový až škoricový. Výtrusy sú elipsoidné, jemne zdrsnené, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofná huba na odumretom dreve. Rastie jednotlivo alebo v malých skupinách na pňoch, padnutých kmeňoch, zahrabanom dreve a koreňoch, niekedy aj na drevnej štiepke v parkoch a záhradách. Drevo je väčšinou z listnatých stromov, najmä z buka, menej často z ihličnanov. Plodnice vytvára od augusta do novembra, najviac nálezov je zo septembra a októbra.",
+      "uses": "Nejedlá. Dužina je tuhá a horká.",
+      "confusion": "Strapačka úhľadná (Ramaria formosa) rastie na zemi pod listnatými stromami a má lososovoružové konáriky s citrónovožltými špičkami nad hrubou bielou bázou; je jedovatá a spôsobuje tráviace ťažkosti. Konárovka hrebenitá (Clavulina coralloides) je biela až krémová, má sploštené, jemne hrebenité špičky a biely výtrusný prach a rastie na pôde. Parôžkovec lepkavý (Calocera viscosa) je jasne žĺtkovožltý až oranžový, rôsolovitý a mierne lepkavý a rastie na dreve ihličnanov. Korunovec svietnikovitý (Artomyces pyxidatus) tiež rastie na tlejúcom dreve, ale každá špička konárika končí malou miskou lemovanou hrotmi ako korunka a jeho výtrusný prach je biely.",
+      "notes": "Prísne vzpriamené, takmer rovnobežné konáriky, svetložlté špičky, pomalé vínovočervené sfarbovanie a rast na dreve ju spolu robia jednou z ľahšie rozpoznateľných koralovitých húb. Patrí k najbežnejším koralovitým hubám rastúcim na dreve v Európe. Väčšina európskych nálezov pripadá na obdobie od augusta do novembra, s vrcholom v októbri.",
+      "names": [],
+      "sourceUrls": [
+        "https://sk.wikipedia.org/wiki/Strapa%C4%8Dka_vzpriamen%C3%A1",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "strapačka vzpriamená"
+    },
+    "sl": {
+      "description": "Srednje velika koralasta goba iz številnih vitkih, pokončnih vej, ki rastejo skoraj vzporedno iz kratkega debla in tvorijo gost šop, podoben metli. Veje so bledo okraste do rožnato plavkaste ali cimetno rjave, pri svežih gobah z bledo rumenimi konicami, in kjer se jih dotaknemo, počasi porjavijo do vinsko rdeče ali rdečkasto rjave. Raste na odmrlem lesu, pogosto na štorih ali na zakopanem lesu in koreninah, predvsem listavcev, kot je bukev, redkeje iglavcev, in je razširjena po Evropi.",
+      "cap": "Klobuka nima. Trosnjak je visok 4–10 cm in širok 3–8 cm. Večkrat se razveji v gosto stisnjene veje, ki ostanejo strogo pokončne in skoraj vzporedne. Veje so debele 1–5 mm in se končajo z dvema do petimi kratkimi, ostrimi, trnastimi konicami. Veje so bledo okraste do cimetno plavkaste, pogosto z rahlim rožnatim nadihom, mlade konice pa so bledo rumene do zelenkasto rumene. Pritisnjeni ali poškodovani deli počasi postanejo vinsko rdeči do rdečkasto rjavi.",
+      "hymenium": "Gladko trosovno ležišče prekriva boke vej; lističev, cevk ali iglic ni. Ko trosi dozorevajo, postane bolj okrasto.",
+      "stipe": "Bet (deblo) je kratek, dolg 1–4 cm in debel 0,5–1,5 cm, in se kmalu razdeli v veje. Je belkast do bledo okrast in ob pritisku pordeči. Na dnu ima bel micelij in bele, koreninam podobne vrvice (rizomorfe), ki ga pritrjujejo v les.",
+      "flesh": "Meso je belkasto do bledo rumeno, žilavo in nekoliko gumijasto. Vonj je šibek, pogosto rahlo po janežu, okus je grenak.",
+      "sporePrint": "Trosni prah je rumeno okrast do cimetast. Trosi so elipsoidni, drobno hrapavi, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrofna goba na odmrlem lesu. Raste posamič ali v majhnih skupinah na štorih, podrtih deblih, zakopanem lesu in koreninah, včasih tudi na lesnih sekancih v parkih in vrtovih. Les je večinoma od listavcev, zlasti bukve, redkeje od iglavcev. Trosnjaki se pojavljajo od avgusta do novembra, največ zapisov je iz septembra in oktobra.",
+      "uses": "Neužitna. Meso je žilavo in grenko.",
+      "confusion": "Lepa griva (Ramaria formosa) raste na tleh pod listavci in ima lososovo rožnate veje z limonasto rumenimi konicami nad debelim belim dnom; je strupena in povzroča prebavne težave. Koralasta grivača (Clavulina coralloides) je bela do smetanasta, ima sploščene, drobno nazobčane konice in bel trosni prah ter raste na tleh. Lepljivi rožiček (Calocera viscosa) je živo rumenjakasto rumen do oranžen, želatinast in rahlo lepljiv ter raste na lesu iglavcev. Cvetoča grmulja (Artomyces pyxidatus) prav tako raste na trhlem lesu, vendar se vsaka konica veje konča z majhno čašico, obrobljeno s konicami kot krona, njen trosni prah pa je bel.",
+      "notes": "Strogo pokončne, skoraj vzporedne veje, bledo rumene konice, počasno vinsko rdeče obarvanje in rast na lesu jo skupaj uvrščajo med lažje prepoznavne koralaste gobe. Je ena najpogostejših koralastih gob na lesu v Evropi. Večina evropskih zapisov je iz obdobja od avgusta do novembra, z vrhuncem oktobra.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+        "https://www.gbif.org/species/8869949"
+      ],
+      "label": "čopičasta griva"
+    },
+    "sr": {
+      "description": "Средње велика кораласта гљива састављена од много витких, усправних огранака који израстају готово упоредо из кратког стабла и граде густ чуперак налик метли. Огранци су бледо окерасти до ружичасто жућкасти или циметасто смеђи, код свежих примерака са светложутим врховима, а на местима додира полако добијају винскоцрвену до црвенкастосмеђу боју. Расте на мртвом дрвету, често на пањевима или на закопаном дрвету и корењу, углавном листопадног дрвећа као што је буква, ређе четинара, и распрострањена је широм Европе.",
+      "cap": "Шешир не постоји. Плодно тело је високо 4–10 cm и широко 3–8 cm. Више пута се грана у збијене огранке који остају строго усправни и готово упоредни. Огранци су дебели 1–5 mm и завршавају се са два до пет кратких, оштрих врхова налик трњу. Огранци су бледо окерасти до циметасто жућкасти, често са благим ружичастим тоном, а млади врхови су светложути до зеленкастожути. Додирнути или оштећени делови полако постају винскоцрвени до црвенкастосмеђи.",
+      "hymenium": "Глатко хименијско ткиво које носи споре прекрива бокове огранака; нема листића, пора ни бодљи. Како споре сазревају, постаје окерастије.",
+      "stipe": "Дршка (стабло) је кратка, дуга 1–4 cm и дебела 0,5–1,5 cm, и убрзо се дели у огранке. Беличаста је до бледо окераста и на притисак поцрвени. На дну носи бели мицелијум и беле врпце налик корењу (ризоморфе) које је учвршћују у дрвету.",
+      "flesh": "Месо је беличасто до светложуто, жилаво и помало гумасто. Мирис је слаб, често благо на анис, а укус је горак.",
+      "sporePrint": "Отисак спора је жутоокераст до циметаст. Споре су елипсоидне, ситно храпаве, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Сапротрофна гљива на мртвом дрвету. Расте појединачно или у малим групама на пањевима, обореним стаблима, закопаном дрвету и корењу, понекад и на дрвној сечки у парковима и баштама. Дрво је углавном листопадно, нарочито буково, а ређе четинарско. Плодна тела се јављају од августа до новембра, а највише налаза је из септембра и октобра.",
+      "uses": "Нејестива. Месо је жилаво и горко.",
+      "confusion": "Ramaria formosa расте на тлу испод листопадног дрвећа и има лососружичасте огранке са лимунжутим врховима изнад дебелог белог дна; отровна је и изазива пробавне тегобе. Clavulina coralloides је бела до крем боје, има спљоштене, ситно чешљасте врхове и бели отисак спора и расте на тлу. Calocera viscosa је јарке жуманцетножуте до наранџасте боје, желатинозна и благо лепљива и расте на дрвету четинара. Artomyces pyxidatus такође расте на трулом дрвету, али сваки врх огранка завршава се малом чашицом оивиченом шиљцима попут круне, а отисак спора јој је бео.",
+      "notes": "Строго усправни, готово упоредни огранци, светложути врхови, полако винскоцрвено обојење и раст на дрвету заједно је чине једном од лакше препознатљивих кораластих гљива. Једна је од најчешћих кораластих гљива на дрвету у Европи. Већина европских налаза пада у период од августа до новембра, са врхунцем у октобру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor fingersvamp av många smala, upprätta grenar som växer nästan parallellt upp från en kort stam och bildar en tät, kvastlik tofs. Grenarna är blekt ockra till rosa-läderfärgade eller kanelbruna, i färskt tillstånd med blekt gula spetsar, och de färgas långsamt vinröda till rödbruna där de vidrörs. Den växer på död ved, ofta på stubbar eller på nedgrävd ved och rötter, främst av lövträd som bok, mer sällan av barrträd, och är spridd i Europa.",
+      "cap": "Hatt saknas. Fruktkroppen är 4–10 cm hög och 3–8 cm bred. Den förgrenar sig upprepade gånger i tätt stående grenar som förblir strikt upprätta och nästan parallella. Grenarna är 1–5 mm tjocka och slutar i två till fem korta, vassa, tornlika spetsar. Grenarna är blekt ockra till kanel-läderfärgade, ofta med en svag rosa ton, och unga spetsar är blekt gula till grönaktigt gula. Vidrörda eller skadade ställen blir långsamt vinröda till rödbruna.",
+      "hymenium": "Den släta, sporbärande ytan täcker grenarnas sidor; skivor, rör eller taggar saknas. Den blir mer ockrafärgad när sporerna mognar.",
+      "stipe": "Foten (stammen) är kort, 1–4 cm lång och 0,5–1,5 cm tjock, och delar sig snart i grenarna. Den är vitaktig till blekt ockra och rodnar vid tryck. Vid basen har den vitt mycel och vita, rotlika strängar (rhizomorfer) som förankrar den i veden.",
+      "flesh": "Köttet är vitaktigt till blekt gult, segt och något gummiartat. Lukten är svag, ofta lätt av anis, och smaken är bitter.",
+      "sporePrint": "Sporavtrycket är gulockra till kanelfärgat. Sporerna är ellipsoida, fint skrovliga, 7–10 × 3,5–5,5 µm.",
+      "habitat": "Saprotrof på död ved. Den växer ensam eller i små grupper på stubbar, liggande stammar, nedgrävd ved och rötter, ibland också på flis i parker och trädgårdar. Veden kommer mest från lövträd, särskilt bok, och mer sällan från barrträd. Den bildar fruktkroppar från augusti till november, med flest fynd i september och oktober.",
+      "uses": "Oätlig. Köttet är segt och bittert.",
+      "confusion": "Lömsk fingersvamp (Ramaria formosa) växer på marken under lövträd och har laxrosa grenar med citrongula spetsar ovanför en tjock vit bas; den är giftig och ger mag-tarmbesvär. Kamfingersvamp (Clavulina coralloides) är vit till krämfärgad, har tillplattade, fint kamlika spetsar och vitt sporavtryck och växer på jord. Gullhorn (Calocera viscosa) är klart äggulegul till orange, gelatinös och lätt klibbig och växer på barrved. Kandelabersvamp (Artomyces pyxidatus) växer också på murken ved, men varje grenspets slutar i en liten bägare kantad av uddar som en krona, och dess sporavtryck är vitt.",
+      "notes": "De strikt upprätta, nästan parallella grenarna, de blekt gula spetsarna, den långsamma vinröda färgningen och växtsättet på ved gör den tillsammans till en av de lättare igenkända fingersvamparna. Den är en av de vanligaste vedlevande fingersvamparna i Europa. De flesta europeiska fynden görs mellan augusti och november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.dyntaxa.se/",
+        "https://www.gbif.org/species/8869949",
+        "https://sv.wikipedia.org/wiki/Rak_fingersvamp"
+      ],
+      "label": "rak fingersvamp"
+    },
+    "tr": {
+      "description": "Kısa bir gövdeden neredeyse paralel çıkan çok sayıda ince, dik dallardan oluşan ve süpürgeye benzeyen yoğun bir öbek meydana getiren orta büyüklükte bir mercan mantarıdır. Dallar soluk okr renginden pembemsi devetüyüne ya da tarçın kahverengisine kadar değişir, tazeyken uçları soluk sarıdır ve dokunulan yerlerde yavaşça şarap kırmızısına ya da kırmızımsı kahverengiye döner. Ölü odun üzerinde, çoğunlukla kütüklerde ya da gömülü odun ve köklerde, başta kayın gibi geniş yapraklı ağaçlarda, daha seyrek olarak iğne yapraklılarda yetişir ve Avrupa'da yaygındır.",
+      "cap": "Şapkası yoktur. Meyve gövdesi 4–10 cm yüksekliğinde ve 3–8 cm genişliğindedir. Tekrar tekrar sık dizilmiş dallara ayrılır; bu dallar kesinlikle dik ve neredeyse paralel kalır. Dallar 1–5 mm kalınlığındadır ve iki ila beş kısa, sivri, diken benzeri uçla sona erer. Dallar soluk okr renginden tarçın devetüyüne kadardır, çoğu zaman hafif pembemsi bir tonu vardır; genç uçlar soluk sarıdan yeşilimsi sarıya kadardır. Dokunulan ya da zedelenen yerler yavaşça şarap kırmızısı ile kırmızımsı kahverengi arası bir renk alır.",
+      "hymenium": "Spor taşıyan düz yüzey dalların yanlarını kaplar; lamel, tüp ya da diken yoktur. Sporlar olgunlaştıkça daha okr renkli olur.",
+      "stipe": "Sap (gövde) kısadır, 1–4 cm uzunluğunda ve 0,5–1,5 cm kalınlığındadır ve kısa sürede dallara ayrılır. Beyazımsı ile soluk okr arasıdır ve bastırınca kızarır. Tabanında onu oduna tutturan beyaz misel ve beyaz, köke benzer kordonlar (rizomorflar) bulunur.",
+      "flesh": "Eti beyazımsıdan soluk sarıya kadardır, sert ve biraz lastiğimsidir. Kokusu zayıftır, çoğu zaman hafifçe anasonludur; tadı acıdır.",
+      "sporePrint": "Spor izi sarı okr ile tarçın rengi arasındadır. Sporlar elipsoit, ince pürüzlü, 7–10 × 3,5–5,5 µm boyutundadır.",
+      "habitat": "Ölü odun üzerinde saprotroftur. Tek tek ya da küçük gruplar hâlinde kütüklerde, devrilmiş gövdelerde, gömülü odun ve köklerde, bazen de park ve bahçelerdeki odun yongaları üzerinde yetişir. Odun çoğunlukla geniş yapraklı ağaçlara, özellikle kayına, daha seyrek olarak iğne yapraklılara aittir. Ağustostan kasıma kadar meyve verir; kayıtların çoğu eylül ve ekim aylarındandır.",
+      "uses": "Yenmez. Eti sert ve acıdır.",
+      "confusion": "Ramaria formosa geniş yapraklı ağaçların altında toprakta yetişir; kalın beyaz bir tabanın üzerinde limon sarısı uçlu somon pembesi dalları vardır; zehirlidir ve sindirim bozukluğuna yol açar. Clavulina coralloides beyazdan kremye kadardır, yassı ve ince tarak gibi uçları ve beyaz spor izi vardır, toprakta yetişir. Calocera viscosa parlak yumurta sarısından turuncuya kadardır, jelatinimsi ve hafif yapışkandır, iğne yapraklı odunda yetişir. Çalımantarı (Artomyces pyxidatus) da çürüyen odunda yetişir, ancak her dal ucu taç gibi sivri uçlarla çevrili küçük bir kâseyle biter ve spor izi beyazdır.",
+      "notes": "Kesinlikle dik, neredeyse paralel dallar, soluk sarı uçlar, yavaş şarap kırmızısı renklenme ve odun üzerinde yetişmesi, onu birlikte en kolay tanınan mercan mantarlarından biri yapar. Avrupa'da odunda yetişen en yaygın mercan mantarlarından biridir. Avrupa kayıtlarının çoğu ağustos ile kasım arasındadır ve en yüksek nokta ekimdir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Кораловидний гриб середнього розміру з багатьох тонких прямостоячих гілок, які майже паралельно відходять від короткого стовбура й утворюють густий пучок, схожий на віник. Гілки блідо-вохристі до рожевувато-палевих або коричнево-цинамонових, у свіжому стані з блідо-жовтими кінчиками, а в місцях дотику повільно забарвлюються у винно-червоний до червонувато-бурого колір. Росте на мертвій деревині, часто на пнях або на похованій деревині й коренях, переважно листяних дерев, таких як бук, рідше хвойних, і поширений у Європі.",
+      "cap": "Шапки немає. Плодове тіло заввишки 4–10 см і завширшки 3–8 см. Воно багаторазово галузиться на тісно зближені гілки, які залишаються строго прямостоячими й майже паралельними. Гілки завтовшки 1–5 мм і закінчуються двома–п’ятьма короткими гострими шипоподібними кінчиками. Гілки блідо-вохристі до цинамоново-палевих, часто з легким рожевуватим відтінком, а молоді кінчики блідо-жовті до зеленувато-жовтих. Торкнуті або пошкоджені місця повільно стають винно-червоними до червонувато-бурих.",
+      "hymenium": "Гладка спороносна поверхня вкриває боки гілок; пластинок, трубочок і шипів немає. З дозріванням спор вона стає більш вохристою.",
+      "stipe": "Ніжка (стовбур) коротка, завдовжки 1–4 см і завтовшки 0,5–1,5 см, рано розділяється на гілки. Вона білувата до блідо-вохристої й при натисканні червоніє. Біля основи є білий міцелій і білі кореноподібні тяжі (ризоморфи), що закріплюють її в деревині.",
+      "flesh": "М’якуш білуватий до блідо-жовтого, жорсткий і дещо гумовий. Запах слабкий, часто з легкою ноткою анісу, смак гіркий.",
+      "sporePrint": "Споровий порошок жовто-вохристий до цинамонового. Спори еліпсоїдні, дрібношорсткі, 7–10 × 3,5–5,5 мкм.",
+      "habitat": "Сапротроф на мертвій деревині. Росте поодинці або невеликими групами на пнях, повалених стовбурах, похованій деревині й коренях, іноді також на деревній трісці в парках і садах. Деревина переважно листяних порід, особливо бука, рідше хвойних. Плодоносить із серпня до листопада, більшість знахідок припадає на вересень і жовтень.",
+      "uses": "Неїстівний. М’якуш жорсткий і гіркий.",
+      "confusion": "Ramaria formosa росте на ґрунті під листяними деревами й має лососево-рожеві гілки з лимонно-жовтими кінчиками над товстою білою основою; вона отруйна й спричиняє розлади травлення. Клавуліна гребінчаста (Clavulina coralloides) біла до кремової, має сплощені, дрібно гребінчасті кінчики й білий споровий порошок і росте на ґрунті. Калоцера клейка (Calocera viscosa) яскраво-жовткова до помаранчевої, драглиста й трохи липка, росте на деревині хвойних. Артиміцес криночкоподібний (Artomyces pyxidatus) теж росте на гнилій деревині, але кожен кінчик гілки закінчується маленькою чашечкою, облямованою зубцями, наче корона, а його споровий порошок білий.",
+      "notes": "Строго прямостоячі, майже паралельні гілки, блідо-жовті кінчики, повільне винно-червоне забарвлення та ріст на деревині разом роблять його одним із найлегше впізнаваних кораловидних грибів. Це один із найзвичайніших кораловидних грибів на деревині в Європі. Більшість європейських знахідок припадає на період із серпня до листопада, з піком у жовтні.",
+      "names": [
+        "рамарія пряма"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8869949",
+        "https://uk.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BC%D0%B0%D1%80%D1%96%D1%8F_%D0%BF%D1%80%D1%8F%D0%BC%D0%B0"
+      ],
+      "label": "рогатик прямий"
+    },
+    "zh": {
+      "description": "中型的珊瑚狀真菌，由許多細長而直立的分枝組成，這些分枝自短短的主幹幾乎平行地向上伸出，形成濃密如掃帚般的叢簇。分枝呈淡赭色至帶粉紅的淡黃褐色或肉桂褐色，新鮮時尖端淡黃色，被觸碰處會慢慢變成酒紅色至紅褐色。生於枯木上，常見於樹樁或埋入土中的木材與樹根上，主要為山毛櫸等闊葉樹，較少見於針葉樹，廣布於歐洲。",
+      "cap": "無菌蓋。子實體高4–10 cm，寬3–8 cm。反覆分枝成密集的分枝，分枝嚴格直立且幾乎平行。分枝粗1–5 mm，末端分為二至五個短而尖銳的刺狀尖端。分枝呈淡赭色至肉桂淡黃褐色，常略帶粉紅色調，幼嫩的尖端淡黃色至黃綠色。被觸碰或受損的部位會慢慢變成酒紅色至紅褐色。",
+      "hymenium": "產生孢子的光滑表面覆蓋分枝的側面，沒有菌褶、菌管或菌刺。隨著孢子成熟，表面顏色變得更偏赭色。",
+      "stipe": "菌柄（主幹）短，長1–4 cm，粗0.5–1.5 cm，很快便分成各分枝。呈白色至淡赭色，受壓時變紅。基部有白色菌絲體及白色根狀菌索，將其固定於木材中。",
+      "flesh": "菌肉白色至淡黃色，堅韌而略呈橡膠質。氣味微弱，常略帶茴香味，味苦。",
+      "sporePrint": "孢子印黃赭色至肉桂色。孢子橢圓形，表面有細微粗糙，7–10 × 3.5–5.5 µm。",
+      "habitat": "腐生於枯木上。單生或小群生於樹樁、倒木、埋入土中的木材與樹根上，有時也見於公園和庭園的木屑上。木材多為闊葉樹，尤其是山毛櫸，較少為針葉樹。8月至11月出菇，大多數紀錄見於9月和10月。",
+      "uses": "不可食用。菌肉堅韌而味苦。",
+      "confusion": "粉紅枝瑚菌（Ramaria formosa）生於闊葉樹下的地上，粗厚的白色基部上方有鮭粉紅色的分枝及檸檬黃色的尖端；有毒，會引起腸胃不適。Clavulina coralloides 呈白色至奶油色，尖端扁平並有細緻的雞冠狀分裂，孢子印白色，生於土壤上。Calocera viscosa 呈鮮豔的蛋黃色至橙色，膠質而略帶黏性，生於針葉樹木材上。杯冠瑚菌（Artomyces pyxidatus）也生於腐木上，但每個分枝末端都是一個周緣圍著冠狀尖突的小杯，孢子印白色。",
+      "notes": "嚴格直立而幾乎平行的分枝、淡黃色的尖端、緩慢的酒紅色變色以及生於木材上的習性，使它成為較容易辨認的珊瑚狀真菌之一。它是歐洲最常見的木生珊瑚狀真菌之一。歐洲的紀錄大多在8月至11月之間，10月為高峰。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8869949",
+        "https://www.wikidata.org/wiki/Q633746"
+      ],
+      "label": "密枝瑚菌"
+    },
+    "zh-hans": {
+      "description": "中型的珊瑚状真菌，由许多细长而直立的分枝组成，这些分枝从短短的主干几乎平行地向上伸出，形成浓密如扫帚般的丛簇。分枝呈淡赭色至带粉红的淡黄褐色或肉桂褐色，新鲜时尖端淡黄色，被触碰处会慢慢变成酒红色至红褐色。生于枯木上，常见于树桩或埋入土中的木材与树根上，主要为山毛榉等阔叶树，较少见于针叶树，广布于欧洲。",
+      "cap": "无菌盖。子实体高4–10 cm，宽3–8 cm。反复分枝成密集的分枝，分枝严格直立且几乎平行。分枝粗1–5 mm，末端分为二至五个短而尖锐的刺状尖端。分枝呈淡赭色至肉桂淡黄褐色，常略带粉红色调，幼嫩的尖端淡黄色至黄绿色。被触碰或受损的部位会慢慢变成酒红色至红褐色。",
+      "hymenium": "产生孢子的光滑表面覆盖分枝的侧面，没有菌褶、菌管或菌刺。随着孢子成熟，表面颜色变得更偏赭色。",
+      "stipe": "菌柄（主干）短，长1–4 cm，粗0.5–1.5 cm，很快便分成各分枝。呈白色至淡赭色，受压时变红。基部有白色菌丝体及白色根状菌索，将其固定于木材中。",
+      "flesh": "菌肉白色至淡黄色，坚韧而略呈橡胶质。气味微弱，常略带茴香味，味苦。",
+      "sporePrint": "孢子印黄赭色至肉桂色。孢子椭圆形，表面有细微粗糙，7–10 × 3.5–5.5 µm。",
+      "habitat": "腐生于枯木上。单生或小群生于树桩、倒木、埋入土中的木材与树根上，有时也见于公园和庭园的木屑上。木材多为阔叶树，尤其是山毛榉，较少为针叶树。8月至11月出菇，大多数记录见于9月和10月。",
+      "uses": "不可食。菌肉坚韧而味苦。",
+      "confusion": "Ramaria formosa 生于阔叶树下的地上，粗厚的白色基部上方有鲑粉红色的分枝及柠檬黄色的尖端；有毒，会引起肠胃不适。Clavulina coralloides 呈白色至奶油色，尖端扁平并有细致的鸡冠状分裂，孢子印白色，生于土壤上。胶角耳（Calocera viscosa）呈鲜艳的蛋黄色至橙色，胶质而略带黏性，生于针叶树木材上。Artomyces pyxidatus 也生于腐木上，但每个分枝末端都是一个周缘围着冠状尖突的小杯，孢子印白色。",
+      "notes": "严格直立而几乎平行的分枝、淡黄色的尖端、缓慢的酒红色变色以及生于木材上的习性，使它成为较容易辨认的珊瑚状真菌之一。它是欧洲最常见的木生珊瑚状真菌之一。欧洲的记录大多在8月至11月之间，10月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Clavaria stricta",
+      "author": "Pers.",
+      "year": 1795,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Merisma strictum",
+      "author": "(Pers.) Spreng.",
+      "year": 1827,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavariella stricta",
+      "author": "(Pers.) P. Karst.",
+      "year": 1882,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Corallium stricta",
+      "author": "(Pers.) G. Hahn",
+      "year": 1883,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lentoramaria stricta",
+      "author": "(Pers.) P. Zhang & Juan Zhong",
+      "year": 2026,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria syringarum",
+      "author": "Pers.",
+      "year": 1822,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria condensata",
+      "author": "Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavariella condensata",
+      "author": "(Fr.) P. Karst.",
+      "year": 1882,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Ramaria condensata",
+      "author": "(Fr.) Quél.",
+      "year": 1888,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria pruinella",
+      "author": "Ces.",
+      "year": 1861,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Clavaria kewensis",
+      "author": "Massee",
+      "year": 1896,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lachnocladium odoratum",
+      "author": "G.F. Atk.",
+      "year": 1908,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 323,
+  "citation": "Fl. mycol. France (Paris): 464 (1888)"
+}
 ];

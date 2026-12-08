@@ -868,7 +868,7 @@ export const LISTS = [
     "titles": {
       "ar": "سامة قاتلة",
       "bg": "Смъртоносно отровни",
-      "zh": "致命剧毒",
+      "zh": "致命劇毒",
       "zh-hans": "致命剧毒",
       "hr": "Smrtno otrovne",
       "cs": "Smrtelně jedovaté",
