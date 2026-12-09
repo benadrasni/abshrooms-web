@@ -330244,5 +330244,989 @@ export const CATALOG = [
   "reserved": false,
   "id": 327,
   "citation": "Epicr. syst. mycol. (Upsaliae): 295 (1838) [1836-1838]"
+},
+{
+  "name": "Echinoderma asperum",
+  "author": "(Pers.) Bon",
+  "family": "Agaricaceae",
+  "genus": "Echinoderma",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Agaricaceae",
+    "Echinoderma"
+  ],
+  "summary": [
+    "Agaricales",
+    "Agaricaceae",
+    "Echinoderma"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "white"
+  ],
+  "capFrom": 5.0,
+  "capTo": 15.0,
+  "stipeHeightFrom": 5.0,
+  "stipeHeightTo": 12.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "bedla ostrošupinná",
+    "da": "pigget parasolhat",
+    "de": "Spitzschuppiger Stachel-Schirmling",
+    "en": "freckled dapperling",
+    "et": "püramiid-soomussirmik",
+    "fi": "piikkiukonsieni",
+    "hr": "trnovača",
+    "hu": "tüskés őzlábgomba",
+    "ja": "オニタケ",
+    "lt": "smailiažvynė žvynabudėlė",
+    "lv": "smailzvīņu saulsardzene",
+    "nl": "Spitsschubbige parasolzwam",
+    "no": "stor skjellparasollsopp",
+    "pl": "jeżoskórka ostrołuskowa",
+    "ru": "лепиота шероховатая",
+    "sk": "bedlička ostrošupinatá",
+    "sl": "hrapava trnovka",
+    "sv": "spärrfjällskivling",
+    "zh": "銳鱗環柄菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=354364",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=354364",
+      "https://api.gbif.org/v1/species/5243011",
+      "https://www.wikidata.org/wiki/Q922887",
+      "https://www.inaturalist.org/taxa/1280949",
+      "https://en.wikipedia.org/wiki/Echinoderma_asperum",
+      "https://de.wikipedia.org/wiki/Spitzschuppiger_Stachel-Schirmling",
+      "https://pl.wikipedia.org/wiki/Je%C5%BCosk%C3%B3rka_ostro%C5%82uskowa",
+      "https://pubmed.ncbi.nlm.nih.gov/21370948/",
+      "https://api.gbif.org/v1/species/5243011/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Bedla_ostro%C5%A1upinn%C3%A1",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5243011/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Spitzschuppiger_Stachel-Schirmling",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/P%C3%BCramiid-soomussirmik",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "fa": [],
+    "fi": [
+      "https://api.gbif.org/v1/species/5243011/vernacularNames"
+    ],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://hr.wikipedia.org/wiki/Trnova%C4%8Da_%28gljiva%29",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/T%C3%BCsk%C3%A9s_%C5%91zl%C3%A1bgomba",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8B%E3%82%BF%E3%82%B1",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "ko": [],
+    "lt": [
+      "https://lt.wikipedia.org/wiki/Smailia%C5%BEvyn%C4%97_%C5%BEvynabud%C4%97l%C4%97",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Spitsschubbige_parasolzwam",
+      "https://api.gbif.org/v1/species/5243011/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5243011/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Je%C5%BCosk%C3%B3rka_ostro%C5%82uskowa",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D0%B8%D0%BE%D1%82%D0%B0_%D1%88%D0%B5%D1%80%D0%BE%D1%85%D0%BE%D0%B2%D0%B0%D1%82%D0%B0%D1%8F",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "sk": [
+      "https://sk.wikipedia.org/wiki/Bedli%C4%8Dka_ostro%C5%A1upinat%C3%A1",
+      "https://www.wikidata.org/wiki/Q922887"
+    ],
+    "sl": [
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+      "https://sl.wikipedia.org/wiki/Hrapava_trnovka"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Sp%C3%A4rrfj%C3%A4llskivling",
+      "https://api.gbif.org/v1/species/5243011/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [
+      "https://taicol.tw/zh-hant/taxon/t0041398"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-09",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_1.webp",
+      "author": "carnifex",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/316824711/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_2.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/444506026/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_3.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/752927012/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_4.webp",
+      "author": "Jacek Pietruszewski",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/52867180/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_5.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/444163432/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Echinoderma_asperum_adrian_supplied.jpeg (from Adrian's ~/Downloads/Echinoderma asperum.jpeg on the Mac, 780430 bytes, mtime 2026-12-09 12:13 CST), 1752×2336 RGB JPEG (3:4), SHA-256 41bd042a4e18e8a9f1909b5c34da7b0e516a5ffaf572a51b0ac6a3d3afbdce8a, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork (x 167–1559, y 155–2228) and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_1.webp",
+      "author": "carnifex",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/316824711/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_2.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/444506026/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_3.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/752927012/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_4.webp",
+      "author": "Jacek Pietruszewski",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52867180/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Agaricaceae/Echinoderma_asperum/Echinoderma_asperum_5.webp",
+      "author": "Katrin Simon",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/444163432/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر متوسط إلى كبير الحجم، قبعته بلون قشدي مغرّي شاحب إلى بيج، ومغطاة بكثافة بثآليل منتصبة مدببة بنية هرمية الشكل، تكون أدكن وأكثف في الوسط. الصفائح بيضاء متقاربة وحرة، ويحمل الساق حلقة غشائية كبيرة متدلية، بيضاء من الأعلى وعليها حراشف بنية على وجهها السفلي وحافتها. ينمو على الأرض في الغابات النفضية والصنوبرية وفي الحدائق والمتنزهات، وغالبًا على نشارة رقائق الخشب. وهو واسع الانتشار وشائع إلى حد ما في أوروبا.",
+      "cap": "يبلغ قطر القبعة ٥–١٥ سم، وتكون في البداية مستديرة إلى جرسية، ثم محدبة، وأخيرًا منبسطة، أحيانًا مع حدبة منخفضة عريضة. سطحها القشدي المغرّي الشاحب إلى البيج مغطى بثآليل منتصبة مدببة بنية إلى بنية داكنة، تسقط بسهولة تاركة ندوبًا فاتحة؛ وهي أكثف في الوسط وأكثر تفرقًا نحو الحافة. وغالبًا ما تتدلى من الحافة بقايا بيضاء من الغلالة.",
+      "hymenium": "الصفائح حرة، متقاربة جدًا ورقيقة، بيضاء إلى قشدية شاحبة، وغالبًا متشعبة قرب الساق. حافتها مهدّبة بدقة.",
+      "stipe": "يبلغ طول الساق ٥–١٢ سم وسمكه ٠٫٥–١٫٥ سم، وهو أسطواني بقاعدة بصلية منتفخة، ذات حافة أحيانًا، يصل عرضها إلى ٢٫٥ سم. ويحمل حلقة غشائية كبيرة متدلية، بيضاء من الأعلى وعليها حراشف بنية شبيهة بالثآليل على وجهها السفلي وحافتها. فوق الحلقة يكون الساق أملس، أبيض مائلًا إلى القشدي، وتحتها مغطى بحراشف ليفية بنية بلون القبعة.",
+      "flesh": "اللحم أبيض ولا يتغير لونه عند القطع. رائحته كريهة، كثيرًا ما تُشبَّه بغاز الإنارة أو المطاط، وطعمه غير مميز.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ ملساء، إهليلجية ضيقة إلى أسطوانية، ٦٫٥–١١ × ٢–٣٫٥ ميكرومتر.",
+      "habitat": "فطر رمّي ينمو منفردًا أو في مجموعات على التربة الغنية وفي فرشة الأوراق أو الإبر في الغابات النفضية والصنوبرية، وعلى جوانب الممرات، وفي الحدائق والمتنزهات، وغالبًا على نشارة رقائق الخشب. يثمر من أغسطس إلى نوفمبر، وأكثر ما يكون في سبتمبر وأكتوبر.",
+      "uses": "سام. سبّب تناوله ثم شرب الكحول بعده عدم تحمّل للكحول يشبه ما يسببه الكوبرين، كما أُبلغ عن اضطرابات هضمية مصحوبة بالقيء والإسهال.",
+      "confusion": "Macrolepiota procera أكبر بكثير، قبعته تصل إلى ٣٠ سم ومغطاة بحراشف بنية مسطحة بدل الثآليل المنتصبة، وساقه طويل بنقش يشبه جلد الأفعى، وحلقته مزدوجة سميكة متحركة؛ وهو فطر مأكول ممتاز. Chlorophyllum rhacodes قبعته ذات حراشف مسطحة خشنة مرفوعة، وساقه أملس بحلقة متحركة، ولحمه يصبح أحمر برتقاليًا عند القطع؛ وهو مأكول بحذر. Amanita pantherina قبعته بنية عليها رقائق غلالة بيضاء مسطحة، وحافتها مخططة، وحلقته ملساء بلا حراشف بنية، وله بصلة ذات حافة؛ وهو سام. Amanita rubescens على قبعته بقايا غلالة رمادية وردية باهتة، وحلقته مخططة، ولحمه يحمرّ حيث يُجرح؛ وهو مأكول بحذر. Lepiota brunneoincarnata أصغر بكثير، قبعته ٢–٥ سم ذات حراشف بنية وردية، وليس على ساقه سوى منطقة حلقية؛ وهو سام قاتل.",
+      "notes": "القبعة الفاتحة المغطاة بثآليل بنية منتصبة مدببة، والصفائح البيضاء المتقاربة الحرة، والحلقة الكبيرة ذات الحراشف البنية على وجهها السفلي، والرائحة الكريهة الشبيهة بالغاز، تميّزه معًا بثقة. تقع معظم السجلات الأوروبية بين أغسطس ونوفمبر، وتبلغ ذروتها في سبتمبر وأكتوبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Средна до едра гъба, чиято бледа охрено-кремава до светлокафява шапка е гъсто покрита с изправени, остри, кафяви, пирамидални брадавици, най-тъмни и най-гъсти в центъра. Пластинките са бели, гъсти и свободни, а пънчето носи голям, увиснал, ципест пръстен, бял отгоре и с кафяви люспи от долната страна и по ръба. Расте на земята в широколистни и иглолистни гори, в паркове и градини и често върху дървесни трески. В Европа е широко разпространена и доста обикновена.",
+      "cap": "Шапката е 5–15 cm в диаметър, отначало заоблена до камбановидна, после изпъкнала и накрая разперена, понякога с ниска, широка гърбица. Бледата ѝ охрено-кремава до светлокафява повърхност е покрита с изправени, остри, кафяви до тъмнокафяви брадавици, които лесно опадат и оставят светли белези; те са най-гъсти в центъра и по-редки към ръба. По ръба често висят белезникави остатъци от булото.",
+      "hymenium": "Пластинките са свободни, много гъсти и тънки, бели до бледокремави, при пънчето често вилужно разклонени. Ръбът им е фино ресничест.",
+      "stipe": "Пънчето е дълго 5–12 cm и дебело 0,5–1,5 cm, цилиндрично, с удебелена, понякога обрамчена грудковидна основа, широка до 2,5 cm. Носи голям, ципест, увиснал пръстен, бял отгоре и с кафяви, брадавичести люспи от долната страна и по ръба. Над пръстена пънчето е гладко, белезникаво до кремаво, а под него е покрито с кафеникави, влакнести люспи с цвета на шапката.",
+      "flesh": "Месото е бяло и не променя цвета си при разрязване. Има неприятна миризма, често сравнявана със светилен газ или гума, а вкусът не е характерен.",
+      "sporePrint": "Споровият отпечатък е бял. Спорите са гладки, тясно елипсоидни до цилиндрични, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Сапротроф е и расте единично или на групи върху богата почва и в листна или иглолистна постеля в широколистни и иглолистни гори, край пътеки, в паркове и градини и често върху дървесни трески. Плододава от август до ноември, най-често през септември и октомври.",
+      "uses": "Отровна. Консумацията ѝ, последвана от прием на алкохол, е предизвиквала непоносимост към алкохол, подобна на тази от коприн, съобщава се и за стомашно-чревни оплаквания с повръщане и диария.",
+      "confusion": "Сърнелата (Macrolepiota procera) е много по-едра, с шапка до 30 cm, покрита с плоски кафяви люспи вместо изправени брадавици, високо пънче със змийска шарка и дебел, подвижен двоен пръстен; тя е отлична ядлива гъба. Лъжливата сърнела (Chlorophyllum rhacodes) има шапка с груби, щръкнали плоски люспи, гладко пънче с подвижен пръстен и месо, което при разрязване става оранжевочервено; ядлива е с повишено внимание. Пантерката (Amanita pantherina) има кафява шапка с бели, плоски люспи от булото, набразден ръб, гладък пръстен без кафяви люспи и обрамчена грудка; тя е отровна. Бисерната гъба (Amanita rubescens) има по шапката матови розовосиви остатъци от булото, набразден пръстен и месо, което почервенява на наранените места; ядлива е с повишено внимание. Червено-кафявата сърнелка (Lepiota brunneoincarnata) е много по-дребна, с шапка 2–5 cm с розовокафяви люспи и само пръстеновидна зона по пънчето; тя е смъртоносно отровна.",
+      "notes": "Светлата шапка с изправени, остри кафяви брадавици, гъстите бели свободни пластинки, големият пръстен с кафяви люспи отдолу и неприятната, подобна на газ миризма заедно я определят сигурно. Повечето европейски находки са между август и ноември, с връх през септември и октомври.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velká až velká bedla, jejíž světle okrově krémový až béžový klobouk hustě pokrývají vztyčené, špičaté, hnědé, jehlanovité bradavky, nejtmavší a nejhustší ve středu. Lupeny jsou bílé, husté a volné a třeň nese velký, převislý, blanitý prsten, který je nahoře bílý a na spodní straně a okraji má hnědé šupiny. Roste na zemi v listnatých i jehličnatých lesích, v parcích a zahradách a často na mulči z dřevní štěpky. V Evropě je rozšířená a dosti hojná.",
+      "cap": "Klobouk má průměr 5–15 cm, zpočátku je kulovitý až zvonovitý, pak vyklenutý a nakonec rozložený, někdy s nízkým, širokým hrbolem. Jeho světle okrově krémový až béžový povrch pokrývají vztyčené, špičaté, hnědé až tmavohnědé bradavky, které snadno odpadávají a zanechávají světlé jizvy; nejhustší jsou ve středu, k okraji řidší. Na okraji často visí bělavé zbytky plachetky.",
+      "hymenium": "Lupeny jsou volné, velmi husté a tenké, bílé až světle krémové, u třeně často vidličnatě větvené. Jejich ostří je jemně třásnité.",
+      "stipe": "Třeň je 5–12 cm dlouhý a 0,5–1,5 cm tlustý, válcovitý, se ztlustělou, někdy obroubenou hlízovitou bází širokou až 2,5 cm. Nese velký, blanitý, převislý prsten, který je nahoře bílý a na spodní straně a okraji má hnědé, bradavkovité šupiny. Nad prstenem je třeň hladký, bělavý až krémový, pod ním pokrytý nahnědlými vláknitými šupinami barvy klobouku.",
+      "flesh": "Dužnina je bílá a na řezu nemění barvu. Má nepříjemnou vůni, často přirovnávanou ke svítiplynu nebo pryži, chuť není výrazná.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou hladké, úzce elipsoidní až válcovité, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Je saprotrof a roste jednotlivě nebo ve skupinách na půdě bohaté na živiny a v listovém či jehličnatém opadu v listnatých i jehličnatých lesích, podél cest, v parcích a zahradách a často na mulči z dřevní štěpky. Plodnice tvoří od srpna do listopadu, nejčastěji v září a říjnu.",
+      "uses": "Jedovatá. Po jejím požití a následném pití alkoholu se objevila nesnášenlivost alkoholu podobná té, kterou vyvolává koprin, a byly hlášeny i žaludeční potíže se zvracením a průjmem.",
+      "confusion": "Bedla vysoká (Macrolepiota procera) je mnohem větší, má klobouk až 30 cm s plochými hnědými šupinami místo vztyčených bradavek, vysoký hadovitě vzorovaný třeň a tlustý, posuvný dvojitý prsten; je to výborná jedlá houba. Bedla červenající (Chlorophyllum rhacodes) má klobouk s hrubými, odstávajícími plochými šupinami, hladký třeň s posuvným prstenem a dužninu, která na řezu oranžově červená; je jedlá s opatrností. Muchomůrka tygrovaná (Amanita pantherina) má hnědý klobouk s bílými plochými zbytky plachetky, rýhovaný okraj, hladký prsten bez hnědých šupin a hlízu s lemem; je jedovatá. Muchomůrka růžovka (Amanita rubescens) má na klobouku matné růžovošedé zbytky plachetky, rýhovaný prsten a dužninu, která v místě poranění červená; je jedlá s opatrností. Bedla hnědočervenavá (Lepiota brunneoincarnata) je mnohem menší, s kloboukem 2–5 cm s růžovohnědými šupinami a na třeni má jen prstenovou zónu; je smrtelně jedovatá.",
+      "notes": "Světlý klobouk pokrytý vztyčenými, špičatými hnědými bradavkami, husté bílé volné lupeny, velký prsten s hnědými šupinami na spodní straně a nepříjemná vůně připomínající plyn ji spolu spolehlivě určují. Většina evropských nálezů pochází z období od srpna do listopadu, s vrcholem v září a říjnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Bedla_ostro%C5%A1upinn%C3%A1",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "bedla ostrošupinná"
+    },
+    "da": {
+      "description": "En mellemstor til stor parasolhat, hvis blegt okker-cremefarvede til lysebrune hat er tæt besat med oprette, spidse, brune, pyramideformede vorter, mørkest og tættest på midten. Lamellerne er hvide, tætte og frie, og stokken bærer en stor, hængende, hindeagtig ring, der er hvid foroven og har brune skæl på undersiden og kanten. Den vokser på jorden i løv- og nåleskov, i parker og haver og ofte på flis. I Europa er den vidt udbredt og ret almindelig.",
+      "cap": "Hatten er 5–15 cm bred, først kuglerund til klokkeformet, siden hvælvet og til sidst udbredt, undertiden med en lav, bred pukkel. Den blegt okker-cremefarvede til lysebrune overflade er besat med oprette, spidse, brune til mørkebrune vorter, der let falder af og efterlader lyse ar; de sidder tættest på midten og mere spredt mod randen. Ved randen hænger ofte hvidlige rester af sløret.",
+      "hymenium": "Lamellerne er frie, meget tætte og tynde, hvide til blegt cremefarvede og ofte gaflede ved stokken. Æggen er fint frynset.",
+      "stipe": "Stokken er 5–12 cm lang og 0,5–1,5 cm tyk, cylindrisk, med en fortykket, undertiden kantet knoldformet basis op til 2,5 cm bred. Den bærer en stor, hindeagtig, hængende ring, der er hvid foroven og har brune, vorteagtige skæl på undersiden og kanten. Over ringen er stokken glat og hvidlig til cremefarvet, under den dækket af brunlige, trævlede skæl i hattens farve.",
+      "flesh": "Kødet er hvidt og skifter ikke farve, når det skæres. Det har en ubehagelig lugt, ofte sammenlignet med bygas eller gummi, og smagen er uden særpræg.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne er glatte, smalt ellipsoide til cylindriske, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Den er saprotrof og vokser enkeltvis eller i grupper på næringsrig jord og i løv- eller nåleförne i løv- og nåleskov, langs stier, i parker og haver og ofte på flis. Den sætter frugtlegemer fra august til november, oftest i september og oktober.",
+      "uses": "Giftig. Indtagelse efterfulgt af alkohol har givet en alkoholoverfølsomhed svarende til den, coprin fremkalder, og der er også rapporteret mave-tarm-gener med opkastning og diarré.",
+      "confusion": "Stor kæmpeparasolhat (Macrolepiota procera) er meget større, med en hat op til 30 cm med flade brune skæl i stedet for oprette vorter, en høj stok med slangeskindsmønster og en tyk, forskydelig dobbelt ring; den er en fremragende spisesvamp. Ægte rabarberhat (Chlorophyllum rhacodes) har en hat med grove, udstående flade skæl, en glat stok med forskydelig ring og kød, der bliver orangerødt, når det skæres; den er spiselig med forsigtighed. Panter-fluesvamp (Amanita pantherina) har en brun hat med hvide, flade slørrester, en riflet rand, en glat ring uden brune skæl og en kantet knold; den er giftig. Rødmende fluesvamp (Amanita rubescens) har matte rosagrå slørrester på hatten, en riflet ring og kød, der bliver rødt, hvor det beskadiges; den er spiselig med forsigtighed. Brunrød parasolhat (Lepiota brunneoincarnata) er meget mindre, med en hat på 2–5 cm med rosabrune skæl og kun en ringzone på stokken; den er dødeligt giftig.",
+      "notes": "Den lyse hat med oprette, spidse brune vorter, de tætte hvide frie lameller, den store ring med brune skæl på undersiden og den ubehagelige, gasagtige lugt kendetegner den tilsammen sikkert. De fleste europæiske fund ligger mellem august og november, med et højdepunkt i september og oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5243011/vernacularNames"
+      ],
+      "label": "pigget parasolhat"
+    },
+    "de": {
+      "description": "Ein mittelgroßer bis großer Schirmling, dessen blass ocker-cremefarbener bis lederfarbener Hut dicht mit aufrechten, spitzen, braunen, pyramidenförmigen Warzen besetzt ist, die in der Mitte am dunkelsten und dichtesten stehen. Die Lamellen sind weiß, gedrängt und frei, und der Stiel trägt einen großen, hängenden, häutigen Ring, der oben weiß ist und an Unterseite und Rand braune Schuppen trägt. Er wächst am Boden in Laub- und Nadelwäldern, in Parks und Gärten und oft auf Rindenmulch oder Holzhäcksel. In Europa ist er weit verbreitet und ziemlich häufig.",
+      "cap": "Der Hut misst 5–15 cm, ist anfangs rundlich bis glockig, dann gewölbt und schließlich ausgebreitet, manchmal mit einem flachen, breiten Buckel. Seine blass ocker-cremefarbene bis lederfarbene Oberfläche ist mit aufrechten, spitzen, braunen bis dunkelbraunen Warzen besetzt, die leicht abfallen und helle Narben hinterlassen; sie stehen in der Mitte am dichtesten und zum Rand hin zerstreuter. Am Rand hängen oft weißliche Velumreste.",
+      "hymenium": "Die Lamellen sind frei, sehr gedrängt und dünn, weiß bis blass cremefarben und am Stiel oft gegabelt. Ihre Schneiden sind fein bewimpert.",
+      "stipe": "Der Stiel ist 5–12 cm lang und 0,5–1,5 cm dick, zylindrisch, mit verdickter, manchmal gerandeter knolliger Basis von bis zu 2,5 cm Breite. Er trägt einen großen, häutigen, hängenden Ring, der oben weiß ist und an Unterseite und Rand braune, warzenartige Schuppen trägt. Oberhalb des Rings ist der Stiel glatt und weißlich bis cremefarben, darunter mit bräunlichen, faserigen Schuppen in Hutfarbe bedeckt.",
+      "flesh": "Das Fleisch ist weiß und verfärbt sich im Schnitt nicht. Es riecht unangenehm, oft mit Leuchtgas oder Gummi verglichen, der Geschmack ist unauffällig.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind glatt, schmal ellipsoid bis zylindrisch, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Er ist ein Saprobiont und wächst einzeln oder in Gruppen auf nährstoffreichem Boden und in Laub- oder Nadelstreu in Laub- und Nadelwäldern, an Wegrändern, in Parks und Gärten und oft auf Holzhäcksel. Fruchtkörper erscheinen von August bis November, am häufigsten im September und Oktober.",
+      "uses": "Giftig. Nach dem Verzehr kam es bei anschließendem Alkoholgenuss zu einer Alkoholunverträglichkeit ähnlich der durch Coprin ausgelösten, außerdem wurden Magen-Darm-Beschwerden mit Erbrechen und Durchfall berichtet.",
+      "confusion": "Der Gemeine Riesenschirmling (Macrolepiota procera) ist viel größer, mit einem Hut bis 30 cm und flachen braunen Schuppen statt aufrechter Warzen, einem hohen, natterartig gemusterten Stiel und einem dicken, verschiebbaren doppelten Ring; er ist ein ausgezeichneter Speisepilz. Der Gemeine Safranschirmling (Chlorophyllum rhacodes) hat einen Hut mit groben, abstehenden flachen Schuppen, einen glatten Stiel mit verschiebbarem Ring und Fleisch, das sich im Schnitt orangerot färbt; er ist mit Vorsicht essbar. Der Pantherpilz (Amanita pantherina) hat einen braunen Hut mit weißen, flachen Velumflocken, einen gerieften Rand, einen glatten Ring ohne braune Schuppen und eine gerandete Knolle; er ist giftig. Der Perlpilz (Amanita rubescens) hat matte rosagraue Velumreste auf dem Hut, einen gerieften Ring und Fleisch, das sich an verletzten Stellen rötet; er ist mit Vorsicht essbar. Der Fleischbräunliche Schirmling (Lepiota brunneoincarnata) ist viel kleiner, mit einem Hut von 2–5 cm mit rosabraunen Schuppen und nur einer Ringzone am Stiel; er ist tödlich giftig.",
+      "notes": "Der helle Hut mit aufrechten, spitzen braunen Warzen, die gedrängten weißen freien Lamellen, der große Ring mit braunen Schuppen an der Unterseite und der unangenehme, gasartige Geruch kennzeichnen ihn zusammen sicher. Die meisten europäischen Funde stammen aus der Zeit von August bis November, mit einem Höhepunkt im September und Oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Spitzschuppiger_Stachel-Schirmling",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "Spitzschuppiger Stachel-Schirmling"
+    },
+    "en": {
+      "description": "A medium to large dapperling whose pale ochre-cream to buff cap is densely covered with erect, pointed, brown, pyramid-shaped warts, darkest and most crowded at the centre. The gills are white, crowded and free, and the stem carries a large, hanging, membranous ring that is white above and has brown scales on its underside and edge. It grows on the ground in broadleaved and coniferous woods, in parks and gardens and often on wood-chip mulch. It is widespread and fairly common in Europe.",
+      "cap": "The cap is 5–15 cm across, rounded to bell-shaped at first, then convex and finally flattened, sometimes with a low, broad hump. Its pale ochre-cream to buff surface is covered with erect, pointed, brown to dark brown warts that break away easily and leave pale scars; they are densest at the centre and more scattered towards the margin. The margin often carries whitish shreds of the veil.",
+      "hymenium": "The gills are free, very crowded and thin, white to pale cream, and often forked near the stem. Their edges are finely fringed.",
+      "stipe": "The stem is 5–12 cm long and 0.5–1.5 cm thick, cylindrical with a thickened, sometimes rimmed bulbous base up to 2.5 cm wide. It carries a large, membranous, hanging ring that is white above and has brown, wart-like scales on its underside and edge. Above the ring the stem is smooth and whitish to cream; below it is covered with brownish, fibrous scales the colour of the cap.",
+      "flesh": "The flesh is white and does not change colour when cut. It has an unpleasant smell, often compared to coal gas or rubber, and the taste is not distinctive.",
+      "sporePrint": "The spore print is white. The spores are smooth and narrowly ellipsoid to cylindrical, 6.5–11 × 2–3.5 µm.",
+      "habitat": "It is a saprotroph that grows singly or in groups on nutrient-rich soil and leaf or needle litter in broadleaved and coniferous woods, along paths, in parks and gardens, and often on wood-chip mulch. It fruits from August to November, most often in September and October.",
+      "uses": "Poisonous. Eating it has caused an alcohol-intolerance reaction similar to that caused by coprine when alcohol was drunk afterwards, and stomach upset with vomiting and diarrhoea has also been reported.",
+      "confusion": "Macrolepiota procera is much larger, with a cap up to 30 cm and flat brown scales instead of erect warts, a tall snake-patterned stem and a thick, movable double ring; it is a choice edible species. Chlorophyllum rhacodes has a cap with coarse, shaggy, flat scales, a smooth stem with a movable ring, and flesh that turns orange-red when cut; it is edible with caution. Amanita pantherina has a brown cap with white, flat veil patches, a striate margin, a smooth ring without brown scales and a bulb with a rim; it is poisonous. Amanita rubescens has dull pinkish-grey patches on the cap, a striate ring and flesh that reddens where damaged; it is edible with caution. Lepiota brunneoincarnata is much smaller, with a cap of 2–5 cm with pinkish-brown scales and only a ring zone on the stem; it is deadly poisonous.",
+      "notes": "The pale cap covered with erect, pointed brown warts, the crowded white free gills, the large ring with brown scales on its underside and the unpleasant gas-like smell together identify it. Most European records fall between August and November, with a peak in September and October.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=354364",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=354364",
+        "https://api.gbif.org/v1/species/5243011",
+        "https://www.wikidata.org/wiki/Q922887",
+        "https://www.inaturalist.org/taxa/1280949",
+        "https://en.wikipedia.org/wiki/Echinoderma_asperum",
+        "https://de.wikipedia.org/wiki/Spitzschuppiger_Stachel-Schirmling",
+        "https://pl.wikipedia.org/wiki/Je%C5%BCosk%C3%B3rka_ostro%C5%82uskowa",
+        "https://pubmed.ncbi.nlm.nih.gov/21370948/",
+        "https://api.gbif.org/v1/species/5243011/vernacularNames"
+      ],
+      "label": "freckled dapperling"
+    },
+    "es": {
+      "description": "Una lepiota mediana a grande cuyo sombrero crema ocráceo pálido a beige está densamente cubierto de verrugas erguidas, puntiagudas, pardas y piramidales, más oscuras y apretadas en el centro. Las láminas son blancas, apretadas y libres, y el pie lleva un anillo grande, colgante y membranoso, blanco por arriba y con escamas pardas en la cara inferior y el borde. Crece en el suelo en bosques de frondosas y coníferas, en parques y jardines y a menudo sobre astillas de madera. Está muy extendida y es bastante común en Europa.",
+      "cap": "El sombrero mide 5–15 cm, al principio redondeado a campanulado, luego convexo y finalmente extendido, a veces con un mamelón bajo y ancho. Su superficie crema ocrácea pálida a beige está cubierta de verrugas erguidas, puntiagudas, pardas a pardo oscuras, que se desprenden con facilidad y dejan cicatrices pálidas; son más densas en el centro y más dispersas hacia el margen. En el margen suelen colgar restos blanquecinos del velo.",
+      "hymenium": "Las láminas son libres, muy apretadas y delgadas, blancas a crema pálido y a menudo bifurcadas cerca del pie. La arista es finamente flecosa.",
+      "stipe": "El pie mide 5–12 cm de largo y 0,5–1,5 cm de grosor, cilíndrico, con una base bulbosa engrosada, a veces marginada, de hasta 2,5 cm de ancho. Lleva un anillo grande, membranoso y colgante, blanco por arriba y con escamas pardas verrugosas en la cara inferior y el borde. Por encima del anillo el pie es liso, blanquecino a crema; por debajo está cubierto de escamas fibrosas parduzcas del color del sombrero.",
+      "flesh": "La carne es blanca y no cambia de color al corte. Tiene un olor desagradable, a menudo comparado con el gas de alumbrado o el caucho, y el sabor no es característico.",
+      "sporePrint": "La esporada es blanca. Las esporas son lisas, estrechamente elipsoides a cilíndricas, de 6,5–11 × 2–3,5 µm.",
+      "habitat": "Es saprótrofa y crece aislada o en grupos sobre suelo rico y en hojarasca o pinocha en bosques de frondosas y coníferas, junto a caminos, en parques y jardines y a menudo sobre astillas de madera. Fructifica de agosto a noviembre, sobre todo en septiembre y octubre.",
+      "uses": "Tóxica. Su consumo seguido de la ingesta de alcohol ha causado una intolerancia al alcohol parecida a la que provoca la coprina, y también se han descrito trastornos digestivos con vómitos y diarrea.",
+      "confusion": "El parasol (Macrolepiota procera) es mucho mayor, con un sombrero de hasta 30 cm con escamas planas pardas en lugar de verrugas erguidas, un pie alto atigrado como piel de serpiente y un anillo doble, grueso y deslizante; es un comestible excelente. El parasol deshilachado (Chlorophyllum rhacodes) tiene un sombrero con escamas planas, gruesas y levantadas, un pie liso con anillo deslizante y una carne que se vuelve rojo anaranjada al corte; es comestible con precaución. La amanita pantera (Amanita pantherina) tiene un sombrero pardo con copos de velo blancos y planos, el margen estriado, un anillo liso sin escamas pardas y un bulbo marginado; es tóxica. La amanita vinosa (Amanita rubescens) tiene restos de velo gris rosados y mates en el sombrero, un anillo estriado y una carne que enrojece donde se daña; es comestible con precaución. La lepiota mortal (Lepiota brunneoincarnata) es mucho más pequeña, con un sombrero de 2–5 cm con escamas pardo rosadas y solo una zona anular en el pie; es mortal.",
+      "notes": "El sombrero pálido cubierto de verrugas pardas erguidas y puntiagudas, las láminas blancas, apretadas y libres, el gran anillo con escamas pardas por debajo y el olor desagradable a gas la identifican en conjunto. La mayoría de los registros europeos se sitúan entre agosto y noviembre, con un máximo en septiembre y octubre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Keskmise suuruse kuni suur sirmikuline seen, mille kahvatu ookerjaskreemika kuni helepruuni kübara katavad tihedalt püstised, teravad, pruunid, püramiidikujulised tüükad, mis on keskel kõige tumedamad ja tihedamad. Eoslehed on valged, tihedad ja vabad ning jalal on suur, rippuv, kilejas rõngas, mis on pealt valge ja mille alaküljel ja serval on pruunid soomused. Kasvab maas leht- ja okasmetsades, parkides ja aedades ning sageli puiduhakkel. Euroopas on laialt levinud ja üsna sage.",
+      "cap": "Kübar on 5–15 cm lai, algul ümar kuni kellukjas, siis kumer ja lõpuks lame, mõnikord madala, laia küüruga. Selle kahvatu ookerjaskreemikat kuni helepruuni pinda katavad püstised, teravad, pruunid kuni tumepruunid tüükad, mis kergesti eralduvad ja jätavad heledad armid; need on kõige tihedamad keskel ja serva poole hõredamad. Serval ripuvad sageli valkjad katte jäänused.",
+      "hymenium": "Eoslehed on vabad, väga tihedad ja õhukesed, valged kuni kahvatukreemikad ning jala juures sageli kahestunud. Nende serv on peenelt ripsmeline.",
+      "stipe": "Jalg on 5–12 cm pikk ja 0,5–1,5 cm jäme, silindriline, jämenenud, mõnikord äärisega mugulja alusega, mis on kuni 2,5 cm lai. Sellel on suur, kilejas, rippuv rõngas, mis on pealt valge ja mille alaküljel ja serval on pruunid, tüükataolised soomused. Rõngast ülalpool on jalg sile ja valkjas kuni kreemikas, allpool kaetud kübaravärviliste pruunikate kiuliste soomustega.",
+      "flesh": "Viljaliha on valge ega muuda lõikamisel värvi. Lõhn on ebameeldiv, seda võrreldakse sageli valgustusgaasi või kummiga, maitse ei ole iseloomulik.",
+      "sporePrint": "Eoste kogum on valge. Eosed on siledad, kitsalt ellipsoidsed kuni silindrilised, 6,5–11 × 2–3,5 µm.",
+      "habitat": "See on saprotroof, mis kasvab üksikult või rühmiti toitainerikkal pinnasel ning lehe- või okkavarises leht- ja okasmetsades, radade ääres, parkides ja aedades ning sageli puiduhakkel. Viljakehi moodustab augustist novembrini, kõige sagedamini septembris ja oktoobris.",
+      "uses": "Mürgine. Selle söömine koos hilisema alkoholi tarvitamisega on põhjustanud kopriini toimega sarnase alkoholitalumatuse, samuti on teatatud maovaevustest koos oksendamise ja kõhulahtisusega.",
+      "confusion": "Suur sirmik (Macrolepiota procera) on palju suurem, kuni 30 cm laiuse kübaraga, millel on püstiste tüükade asemel lamedad pruunid soomused, kõrge maokirja mustriga jalg ja paks, liigutatav kahekordne rõngas; see on suurepärane söögiseen. Safransirmik (Chlorophyllum rhacodes) on jämedate, hõredalt eristuvate lamedate soomustega kübaraga, sileda jala ja liigutatava rõngaga ning lõikamisel oranžikaspunaseks muutuva viljalihaga; see on söödav ettevaatusega. Panter-kärbseseen (Amanita pantherina) on pruuni kübaraga, millel on valged lamedad katteräbalad, vagudega serv, sile pruunide soomusteta rõngas ja äärisega mugul; see on mürgine. Roosa kärbseseen (Amanita rubescens) on kübaral tuhmide roosakashallide katte jäänustega, vagudega rõngaga ja vigastatud kohtadest punetava viljalihaga; see on söödav ettevaatusega. Lepiota brunneoincarnata on palju väiksem, 2–5 cm laiuse roosakaspruunide soomustega kübaraga ning jalal on ainult rõngavöönd; see on surmavalt mürgine.",
+      "notes": "Hele kübar püstiste, teravate pruunide tüükadega, tihedad valged vabad eoslehed, suur rõngas pruunide soomustega alaküljel ja ebameeldiv gaasilaadne lõhn määravad selle koos kindlalt. Enamik Euroopa leide on augustist novembrini, tipuga septembris ja oktoobris.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/P%C3%BCramiid-soomussirmik",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "püramiid-soomussirmik"
+    },
+    "fa": {
+      "description": "قارچی متوسط تا بزرگ که کلاهک کرمی‌اُخرایی کم‌رنگ تا نخودی آن به‌طور انبوه با زگیل‌های ایستاده، نوک‌تیز، قهوه‌ای و هرمی‌شکل پوشیده است که در مرکز تیره‌تر و انبوه‌ترند. تیغه‌ها سفید، فشرده و آزادند و پایه حلقه‌ای غشایی، بزرگ و آویخته دارد که رویش سفید است و در سطح زیرین و لبه‌اش فلس‌های قهوه‌ای دارد. روی زمین در جنگل‌های پهن‌برگ و سوزنی‌برگ، در پارک‌ها و باغ‌ها و اغلب روی مالچ تراشهٔ چوب می‌روید. در اروپا گسترده و نسبتاً رایج است.",
+      "cap": "کلاهک ۵–۱۵ سانتی‌متر قطر دارد، ابتدا گرد تا زنگوله‌ای، سپس محدب و سرانجام گسترده است و گاهی برآمدگی کوتاه و پهنی دارد. سطح کرمی‌اُخرایی کم‌رنگ تا نخودی آن با زگیل‌های ایستاده و نوک‌تیز قهوه‌ای تا قهوه‌ای تیره پوشیده است که به‌آسانی می‌افتند و جای روشنی برجا می‌گذارند؛ این زگیل‌ها در مرکز انبوه‌ترند و به‌سوی لبه پراکنده‌تر می‌شوند. از لبه اغلب بقایای سفیدفام پرده آویزان است.",
+      "hymenium": "تیغه‌ها آزاد، بسیار فشرده و نازک، سفید تا کرمی کم‌رنگ‌اند و نزدیک پایه اغلب دوشاخه می‌شوند. لبهٔ تیغه‌ها به‌ظرافت ریشه‌دار است.",
+      "stipe": "پایه ۵–۱۲ سانتی‌متر طول و ۰٫۵–۱٫۵ سانتی‌متر ضخامت دارد، استوانه‌ای است و قاعده‌ای پیازی و ضخیم، گاهی لبه‌دار، به پهنای حداکثر ۲٫۵ سانتی‌متر دارد. حلقه‌ای غشایی، بزرگ و آویخته دارد که رویش سفید است و در سطح زیرین و لبه‌اش فلس‌های قهوه‌ای زگیل‌مانند دارد. بالای حلقه پایه صاف و سفیدفام تا کرمی است و زیر آن با فلس‌های رشته‌ای قهوه‌ای‌فام هم‌رنگ کلاهک پوشیده است.",
+      "flesh": "گوشت سفید است و در برش تغییر رنگ نمی‌دهد. بوی ناخوشایندی دارد که اغلب به گاز روشنایی یا لاستیک تشبیه می‌شود و مزه‌اش ویژگی خاصی ندارد.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها صاف، بیضوی باریک تا استوانه‌ای و ۶٫۵–۱۱ × ۲–۳٫۵ میکرومترند.",
+      "habitat": "گندروی است که به‌صورت تکی یا گروهی روی خاک غنی و در لاشبرگ یا سوزن‌های ریخته در جنگل‌های پهن‌برگ و سوزنی‌برگ، کنار راه‌ها، در پارک‌ها و باغ‌ها و اغلب روی مالچ تراشهٔ چوب می‌روید. از اوت تا نوامبر و بیشتر در سپتامبر و اکتبر میوه می‌دهد.",
+      "uses": "سمی. خوردن آن و سپس نوشیدن الکل باعث عدم تحمل الکل شبیه آنچه کوپرین ایجاد می‌کند شده است و ناراحتی گوارشی همراه با استفراغ و اسهال نیز گزارش شده است.",
+      "confusion": "Macrolepiota procera بسیار بزرگ‌تر است، کلاهکی تا ۳۰ سانتی‌متر با فلس‌های تخت قهوه‌ای به‌جای زگیل‌های ایستاده، پایه‌ای بلند با نقش پوست مار و حلقه‌ای دوتایی، ضخیم و جابه‌جاشونده دارد؛ قارچی خوراکی و عالی است. Chlorophyllum rhacodes کلاهکی با فلس‌های تخت درشت و برگشته، پایه‌ای صاف با حلقهٔ جابه‌جاشونده و گوشتی دارد که در برش نارنجی‌قرمز می‌شود؛ با احتیاط خوراکی است. Amanita pantherina کلاهکی قهوه‌ای با تکه‌های سفید و تخت پرده، لبه‌ای شیاردار، حلقه‌ای صاف بدون فلس قهوه‌ای و پیازی لبه‌دار دارد؛ سمی است. Amanita rubescens روی کلاهک بقایای مات خاکستری‌صورتی پرده، حلقه‌ای شیاردار و گوشتی دارد که در جای آسیب سرخ می‌شود؛ با احتیاط خوراکی است. Lepiota brunneoincarnata بسیار کوچک‌تر است، کلاهکی ۲–۵ سانتی‌متری با فلس‌های قهوه‌ای‌صورتی دارد و روی پایه‌اش فقط ناحیه‌ای حلقه‌مانند دیده می‌شود؛ به‌شدت کشنده است.",
+      "notes": "کلاهک روشن پوشیده از زگیل‌های ایستاده و نوک‌تیز قهوه‌ای، تیغه‌های سفید فشرده و آزاد، حلقهٔ بزرگ با فلس‌های قهوه‌ای در سطح زیرین و بوی ناخوشایند شبیه گاز، با هم آن را به‌خوبی شناسایی می‌کنند. بیشتر ثبت‌های اروپایی میان اوت و نوامبر است و اوج آن در سپتامبر و اکتبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen tai kookas ukonsienten sukulainen, jonka vaalean okrankermanvärinen tai vaaleanruskea lakki on tiheästi pystyjen, terävien, ruskeiden, pyramidinmuotoisten nystyjen peittämä; nystyt ovat keskellä tummimpia ja tiheimpiä. Heltat ovat valkoiset, tiheät ja vapaat, ja jalassa on suuri, riippuva, kalvomainen rengas, joka on päältä valkoinen ja jonka alapinnalla ja reunassa on ruskeita suomuja. Se kasvaa maassa lehti- ja havumetsissä, puistoissa ja puutarhoissa ja usein puuhakkeella. Euroopassa se on laajalle levinnyt ja melko yleinen.",
+      "cap": "Lakki on 5–15 cm leveä, aluksi pallomainen tai kellomainen, sitten kupera ja lopulta laakea, joskus matalan, leveän kyttyrän kera. Sen vaalean okrankermanvärinen tai vaaleanruskea pinta on pystyjen, terävien, ruskeiden tai tummanruskeiden nystyjen peitossa; nystyt irtoavat helposti ja jättävät vaaleita arpia ja ovat tiheimpiä keskellä ja harvempia reunaa kohti. Reunassa riippuu usein valkeahkoja verhon jäänteitä.",
+      "hymenium": "Heltat ovat vapaat, hyvin tiheät ja ohuet, valkoiset tai vaalean kermanväriset ja jalan lähellä usein haarovat. Niiden särmä on hienosti ripsinen.",
+      "stipe": "Jalka on 5–12 cm pitkä ja 0,5–1,5 cm paksu, lieriömäinen, ja sen tyvi on paksuuntunut, joskus reunuksellinen mukula, joka on enintään 2,5 cm leveä. Siinä on suuri, kalvomainen, riippuva rengas, joka on päältä valkoinen ja jonka alapinnalla ja reunassa on ruskeita, nystymäisiä suomuja. Renkaan yläpuolella jalka on sileä ja valkeahko tai kermanvärinen, alapuolella lakin väristen ruskehtavien, säikeisten suomujen peittämä.",
+      "flesh": "Malto on valkoinen eikä muuta väriään leikattaessa. Sen haju on epämiellyttävä, usein kaasun tai kumin hajuun verrattu, eikä maku ole erityinen.",
+      "sporePrint": "Itiöjauhe on valkoinen. Itiöt ovat sileitä, kapean ellipsoidisia tai lieriömäisiä, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Se on lahottaja, joka kasvaa yksittäin tai ryhminä ravinteikkaalla maalla ja lehti- tai neulaskarikkeessa lehti- ja havumetsissä, polkujen varsilla, puistoissa ja puutarhoissa ja usein puuhakkeella. Itiöemiä kehittyy elokuusta marraskuuhun, useimmiten syys- ja lokakuussa.",
+      "uses": "Myrkyllinen. Sen syöminen ja sitä seurannut alkoholin nauttiminen on aiheuttanut koprinin aiheuttamaa muistuttavan alkoholi-intoleranssin, ja myös vatsavaivoja, oksentelua ja ripulia on raportoitu.",
+      "confusion": "Ukonsieni (Macrolepiota procera) on paljon suurempi, sen lakki on jopa 30 cm ja siinä on pystyjen nystyjen sijaan litteitä ruskeita suomuja, jalka on korkea ja käärmekuvioinen ja rengas paksu, liikuteltava ja kaksinkertainen; se on erinomainen ruokasieni. Puistoakansieni (Chlorophyllum rhacodes) on karkeasti, harottavasti litteäsuomuinen, sen jalka on sileä ja rengas liikuteltava, ja sen malto muuttuu leikattaessa oranssinpunaiseksi; se on syötävä varauksin. Pantterikärpässieni (Amanita pantherina) on ruskealakkinen ja siinä on valkoisia, litteitä suojuspeitteen jäänteitä, uurteinen reuna, sileä rengas ilman ruskeita suomuja ja reunuksellinen tyvimukula; se on myrkyllinen. Rusokärpässieni (Amanita rubescens) on lakiltaan himmeiden roosanharmaiden suojuspeitteen jäänteiden peittämä, sen rengas on uurteinen ja malto punertuu vioittuneista kohdista; se on syötävä varauksin. Myrkkyukonsieni (Lepiota brunneoincarnata) on paljon pienempi, sen lakki on 2–5 cm ja roosanruskeasuomuinen, ja jalassa on vain rengasvyöhyke; se on tappavan myrkyllinen.",
+      "notes": "Vaalea lakki, jota peittävät pystyt, terävät ruskeat nystyt, tiheät valkoiset vapaat heltat, suuri rengas, jonka alapinnalla on ruskeita suomuja, ja epämiellyttävä kaasumainen haju tunnistavat sen yhdessä varmasti. Useimmat eurooppalaiset havainnot ajoittuvat elokuusta marraskuuhun, ja eniten niitä on syys- ja lokakuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5243011/vernacularNames"
+      ],
+      "label": "piikkiukonsieni"
+    },
+    "fr": {
+      "description": "Une lépiote moyenne à grande dont le chapeau crème ocracé pâle à chamois est densément couvert de verrues dressées, pointues, brunes et pyramidales, plus sombres et plus serrées au centre. Les lames sont blanches, serrées et libres, et le pied porte un grand anneau membraneux pendant, blanc dessus et garni d’écailles brunes à la face inférieure et sur le bord. Elle pousse au sol dans les bois de feuillus et de conifères, dans les parcs et les jardins et souvent sur les copeaux de bois. Elle est répandue et assez commune en Europe.",
+      "cap": "Le chapeau mesure 5–15 cm, d’abord arrondi à campanulé, puis convexe et enfin étalé, parfois avec un mamelon bas et large. Sa surface crème ocracé pâle à chamois est couverte de verrues dressées, pointues, brunes à brun foncé, qui se détachent facilement en laissant des cicatrices pâles ; elles sont plus serrées au centre et plus éparses vers la marge. La marge porte souvent des lambeaux blanchâtres du voile.",
+      "hymenium": "Les lames sont libres, très serrées et minces, blanches à crème pâle, souvent fourchues près du pied. Leur arête est finement frangée.",
+      "stipe": "Le pied mesure 5–12 cm de long et 0,5–1,5 cm d’épaisseur, cylindrique, avec une base bulbeuse épaissie, parfois marginée, large jusqu’à 2,5 cm. Il porte un grand anneau membraneux pendant, blanc dessus et garni d’écailles brunes verruqueuses à la face inférieure et sur le bord. Au-dessus de l’anneau le pied est lisse, blanchâtre à crème ; au-dessous il est couvert d’écailles fibreuses brunâtres de la couleur du chapeau.",
+      "flesh": "La chair est blanche et ne change pas de couleur à la coupe. Elle dégage une odeur désagréable, souvent comparée au gaz d’éclairage ou au caoutchouc, et la saveur n’est pas distinctive.",
+      "sporePrint": "La sporée est blanche. Les spores sont lisses, étroitement ellipsoïdes à cylindriques, 6,5–11 × 2–3,5 µm.",
+      "habitat": "C’est un saprotrophe qui pousse isolément ou en groupes sur un sol riche et dans la litière de feuilles ou d’aiguilles, dans les bois de feuillus et de conifères, au bord des chemins, dans les parcs et les jardins et souvent sur les copeaux de bois. Elle fructifie d’août à novembre, surtout en septembre et octobre.",
+      "uses": "Toxique. Sa consommation suivie de la prise d’alcool a provoqué une intolérance à l’alcool semblable à celle due à la coprine, et des troubles digestifs avec vomissements et diarrhée ont aussi été signalés.",
+      "confusion": "La lépiote élevée (Macrolepiota procera) est bien plus grande, avec un chapeau jusqu’à 30 cm couvert d’écailles plates brunes au lieu de verrues dressées, un haut pied chiné en peau de serpent et un anneau double, épais et coulissant ; c’est un excellent comestible. La lépiote déguenillée (Chlorophyllum rhacodes) a un chapeau à grosses écailles plates retroussées, un pied lisse à anneau coulissant et une chair qui rougit orangé à la coupe ; elle est comestible avec prudence. L’amanite panthère (Amanita pantherina) a un chapeau brun parsemé de flocons de voile blancs et plats, une marge striée, un anneau lisse sans écailles brunes et un bulbe marginé ; elle est toxique. L’amanite rougissante (Amanita rubescens) a des restes de voile gris rosé ternes sur le chapeau, un anneau strié et une chair qui rougit là où elle est abîmée ; elle est comestible avec prudence. La lépiote brun-incarnat (Lepiota brunneoincarnata) est bien plus petite, avec un chapeau de 2–5 cm à écailles brun rosé et seulement une zone annulaire sur le pied ; elle est mortelle.",
+      "notes": "Le chapeau pâle couvert de verrues brunes dressées et pointues, les lames blanches serrées et libres, le grand anneau garni d’écailles brunes dessous et l’odeur désagréable de gaz permettent ensemble de la reconnaître. La plupart des observations européennes se situent entre août et novembre, avec un pic en septembre et octobre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "he": {
+      "description": "פטרייה בינונית עד גדולה שכובעה, בגוון קרם־אוכרה חיוור עד בז׳, מכוסה בצפיפות ביבלות זקופות, מחודדות, חומות ופירמידליות, הכהות והצפופות ביותר במרכז. הדפים לבנים, צפופים וחופשיים, ועל הגבעול טבעת קרומית גדולה ותלויה, לבנה מלמעלה ובעלת קשקשים חומים בצדה התחתון ובשוליה. גדלה על הקרקע ביערות נשירים ומחטניים, בפארקים ובגינות ולעתים קרובות על חיפוי של שבבי עץ. נפוצה למדי ומצויה בכל אירופה.",
+      "cap": "הכובע בקוטר 5–15 ס״מ, תחילה עגלגל עד פעמוני, אחר כך קמור ולבסוף שטוח, לעתים עם גבנון נמוך ורחב. פני השטח בגוון קרם־אוכרה חיוור עד בז׳ מכוסים ביבלות זקופות ומחודדות, חומות עד חומות־כהות, הנושרות בקלות ומשאירות צלקות בהירות; הן הצפופות ביותר במרכז ודלילות יותר לעבר השוליים. בשולי הכובע תלויים לעתים קרובות שרידים לבנבנים של הצעיף.",
+      "hymenium": "הדפים חופשיים, צפופים מאוד ודקים, לבנים עד קרם חיוור, ולעתים קרובות מתפצלים סמוך לגבעול. שפתם מצוייצת בעדינות.",
+      "stipe": "הגבעול באורך 5–12 ס״מ ובעובי 0.5–1.5 ס״מ, גלילי, ובסיסו פקעתי ומעובה, לעתים עם שפה, ברוחב של עד 2.5 ס״מ. עליו טבעת קרומית גדולה ותלויה, לבנה מלמעלה ובעלת קשקשים חומים דמויי יבלות בצדה התחתון ובשוליה. מעל הטבעת הגבעול חלק, לבנבן עד קרם; מתחתיה הוא מכוסה קשקשים סיביים חומחמים בצבע הכובע.",
+      "flesh": "הבשר לבן ואינו משנה את צבעו בחיתוך. ריחו לא נעים, ולעתים קרובות משווים אותו לגז תאורה או לגומי; הטעם אינו מיוחד.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים חלקים, אליפסואידיים צרים עד גליליים, 6.5–11 × 2–3.5 מיקרומטר.",
+      "habitat": "זהו ספרוטרוף הגדל ביחידים או בקבוצות על קרקע עשירה ובשכבת עלים או מחטים נושרים ביערות נשירים ומחטניים, לצד שבילים, בפארקים ובגינות ולעתים קרובות על חיפוי של שבבי עץ. מעלה גופי פרי מאוגוסט עד נובמבר, לרוב בספטמבר ובאוקטובר.",
+      "uses": "רעילה. אכילתה ולאחריה שתיית אלכוהול גרמו לאי־סבילות לאלכוהול הדומה לזו שגורם הקופרין, ודווח גם על הפרעות עיכול עם הקאות ושלשולים.",
+      "confusion": "שמשינית גדולה (Macrolepiota procera) גדולה הרבה יותר, עם כובע של עד 30 ס״מ המכוסה קשקשים שטוחים חומים במקום יבלות זקופות, גבעול גבוה בדוגמת עור נחש וטבעת כפולה, עבה וניידת; זוהי פטריית מאכל מצוינת. ל־Chlorophyllum rhacodes כובע עם קשקשים שטוחים, גסים ומורמים, גבעול חלק עם טבעת ניידת ובשר ההופך אדום־כתום בחיתוך; היא אכילה בזהירות. ל־Amanita pantherina כובע חום עם פתיתי צעיף לבנים ושטוחים, שוליים מפוספסים, טבעת חלקה ללא קשקשים חומים ופקעת בעלת שפה; היא רעילה. ל־Amanita rubescens שרידי צעיף אפורים־ורדרדים ועמומים על הכובע, טבעת מפוספסת ובשר המאדים במקום שנפגע; היא אכילה בזהירות. מטרינית ארגמנית (Lepiota brunneoincarnata) קטנה הרבה יותר, עם כובע של 2–5 ס״מ בעל קשקשים חומים־ורדרדים ורק אזור טבעת על הגבעול; היא רעילה קטלנית.",
+      "notes": "הכובע הבהיר המכוסה יבלות חומות זקופות ומחודדות, הדפים הלבנים הצפופים והחופשיים, הטבעת הגדולה עם קשקשים חומים בצדה התחתון והריח הלא נעים, דמוי הגז, מזהים אותה יחד בוודאות. רוב התצפיות באירופה הן בין אוגוסט לנובמבר, עם שיא בספטמבר ובאוקטובר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "मध्यम से बड़े आकार का एक कवक, जिसकी हल्की गेरुई-क्रीम से हल्की भूरी टोपी सीधे खड़े, नुकीले, भूरे, पिरामिड जैसे मस्सों से घनी ढकी रहती है, जो बीच में सबसे गहरे और सबसे घने होते हैं। गलफड़े सफेद, घने और मुक्त होते हैं, और डंठल पर एक बड़ा, लटकता, झिल्लीदार छल्ला होता है जो ऊपर से सफेद होता है और जिसकी निचली सतह व किनारे पर भूरे शल्क होते हैं। यह चौड़ी पत्ती वाले और शंकुधारी जंगलों में, पार्कों और बगीचों में और अक्सर लकड़ी के चिप्स की गीली घास पर ज़मीन पर उगता है। यूरोप में यह व्यापक रूप से फैला और काफ़ी आम है।",
+      "cap": "टोपी 5–15 cm चौड़ी होती है, पहले गोल से घंटी जैसी, फिर उत्तल और अंत में फैली हुई, कभी-कभी एक नीचे, चौड़े उभार के साथ। इसकी हल्की गेरुई-क्रीम से हल्की भूरी सतह सीधे खड़े, नुकीले, भूरे से गहरे भूरे मस्सों से ढकी रहती है, जो आसानी से झड़ जाते हैं और हल्के निशान छोड़ते हैं; ये बीच में सबसे घने और किनारे की ओर विरल होते हैं। किनारे पर अक्सर आवरण के सफेद-से अवशेष लटके रहते हैं।",
+      "hymenium": "गलफड़े मुक्त, बहुत घने और पतले होते हैं, सफेद से हल्के क्रीम रंग के, और डंठल के पास अक्सर दो शाखाओं में बँटे होते हैं। इनके किनारे बारीक झालरदार होते हैं।",
+      "stipe": "डंठल 5–12 cm लंबा और 0.5–1.5 cm मोटा होता है, बेलनाकार, जिसका आधार मोटा, कंदनुमा, कभी-कभी किनारेदार और 2.5 cm तक चौड़ा होता है। इस पर एक बड़ा, झिल्लीदार, लटकता छल्ला होता है जो ऊपर से सफेद होता है और जिसकी निचली सतह व किनारे पर भूरे, मस्से जैसे शल्क होते हैं। छल्ले के ऊपर डंठल चिकना, सफेद-सा से क्रीम रंग का होता है; नीचे यह टोपी के रंग के भूरे, रेशेदार शल्कों से ढका रहता है।",
+      "flesh": "गूदा सफेद होता है और काटने पर रंग नहीं बदलता। इसकी गंध अप्रिय होती है, जिसकी तुलना अक्सर कोयला-गैस या रबर से की जाती है, और स्वाद विशेष नहीं होता।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु चिकने, संकरे दीर्घवृत्ताकार से बेलनाकार, 6.5–11 × 2–3.5 µm होते हैं।",
+      "habitat": "यह मृतजीवी है और पोषक तत्वों से भरपूर मिट्टी पर तथा पत्तियों या सुइयों की परत में, चौड़ी पत्ती वाले और शंकुधारी जंगलों में, रास्तों के किनारे, पार्कों और बगीचों में और अक्सर लकड़ी के चिप्स की परत पर अकेले या समूहों में उगता है। यह अगस्त से नवंबर तक फल देता है, सबसे अधिक सितंबर और अक्टूबर में।",
+      "uses": "विषैला। इसे खाने के बाद शराब पीने पर कोप्रीन से होने वाली प्रतिक्रिया जैसी शराब-असहिष्णुता हुई है, और उल्टी व दस्त के साथ पेट की गड़बड़ी भी दर्ज की गई है।",
+      "confusion": "Macrolepiota procera बहुत बड़ा होता है, इसकी टोपी 30 cm तक होती है जिस पर खड़े मस्सों के बजाय चपटे भूरे शल्क होते हैं, डंठल ऊँचा और साँप की खाल जैसे पैटर्न वाला होता है और छल्ला मोटा, खिसकने वाला और दोहरा होता है; यह एक उत्कृष्ट खाद्य कवक है। Chlorophyllum rhacodes की टोपी पर मोटे, उठे हुए चपटे शल्क होते हैं, डंठल चिकना और छल्ला खिसकने वाला होता है, और काटने पर गूदा नारंगी-लाल हो जाता है; यह सावधानी से खाने योग्य है। Amanita pantherina की भूरी टोपी पर सफेद, चपटे आवरण-टुकड़े, धारीदार किनारा, बिना भूरे शल्कों वाला चिकना छल्ला और किनारेदार कंद होता है; यह विषैला है। Amanita rubescens की टोपी पर फीके गुलाबी-धूसर आवरण-अवशेष, धारीदार छल्ला और चोट लगने पर लाल होने वाला गूदा होता है; यह सावधानी से खाने योग्य है। Lepiota brunneoincarnata बहुत छोटा होता है, इसकी टोपी 2–5 cm की होती है जिस पर गुलाबी-भूरे शल्क होते हैं और डंठल पर केवल छल्ले का क्षेत्र होता है; यह घातक विषैला है।",
+      "notes": "सीधे खड़े, नुकीले भूरे मस्सों से ढकी हल्की टोपी, घने सफेद मुक्त गलफड़े, निचली सतह पर भूरे शल्कों वाला बड़ा छल्ला और गैस जैसी अप्रिय गंध मिलकर इसकी पक्की पहचान कराते हैं। अधिकांश यूरोपीय अभिलेख अगस्त से नवंबर के बीच के हैं, जिनका शिखर सितंबर और अक्टूबर में होता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika do velika gljiva iz porodice pečurki, čiji svijetlo okerasto-krem do svijetlosmeđi šešir gusto prekrivaju uspravne, šiljaste, smeđe, piramidalne bradavice, najtamnije i najgušće u sredini. Listići su bijeli, gusti i slobodni, a stručak nosi velik, viseći, opnasti vjenčić koji je odozgo bijel, a s donje strane i na rubu ima smeđe ljuske. Raste na tlu u listopadnim i crnogoričnim šumama, u parkovima i vrtovima te često na malču od drvne sječke. U Europi je raširena i prilično česta.",
+      "cap": "Šešir je promjera 5–15 cm, isprva kuglast do zvonolik, zatim ispupčen i naposljetku raširen, ponekad s niskom, širokom grbom. Njegovu svijetlo okerasto-krem do svijetlosmeđu površinu prekrivaju uspravne, šiljaste, smeđe do tamnosmeđe bradavice koje lako otpadaju i ostavljaju svijetle ožiljke; najgušće su u sredini, prema rubu rjeđe. Na rubu često vise bjelkasti ostaci ovoja.",
+      "hymenium": "Listići su slobodni, vrlo gusti i tanki, bijeli do svijetlo krem, uz stručak često račvasti. Oštrice su im fino resaste.",
+      "stipe": "Stručak je dug 5–12 cm i debeo 0,5–1,5 cm, valjkast, sa zadebljanom, ponekad obrubljenom gomoljastom osnovom širokom do 2,5 cm. Nosi velik, opnasti, viseći vjenčić koji je odozgo bijel, a s donje strane i na rubu ima smeđe ljuske nalik bradavicama. Iznad vjenčića stručak je gladak, bjelkast do krem, a ispod njega prekriven smećkastim vlaknastim ljuskama boje šešira.",
+      "flesh": "Meso je bijelo i na prerezu ne mijenja boju. Ima neugodan miris koji se često uspoređuje s rasvjetnim plinom ili gumom, a okus nije izražen.",
+      "sporePrint": "Otisak spora je bijel. Spore su glatke, usko elipsoidne do valjkaste, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Saprotrof je i raste pojedinačno ili u skupinama na tlu bogatom hranjivima te u listincu ili iglicama u listopadnim i crnogoričnim šumama, uz putove, u parkovima i vrtovima te često na malču od drvne sječke. Plodišta razvija od kolovoza do studenoga, najčešće u rujnu i listopadu.",
+      "uses": "Otrovna. Nakon jedenja i kasnijeg pijenja alkohola javila se nepodnošljivost alkohola slična onoj koju uzrokuje koprin, a zabilježene su i želučane tegobe s povraćanjem i proljevom.",
+      "confusion": "Velika sunčanica (Macrolepiota procera) mnogo je veća, ima šešir do 30 cm s plosnatim smeđim ljuskama umjesto uspravnih bradavica, visok stručak sa zmijolikim uzorkom i debeo, pomičan dvostruki vjenčić; odlična je jestiva gljiva. Kuštrava sunčanica (Chlorophyllum rhacodes) ima šešir s grubim, odstojećim plosnatim ljuskama, gladak stručak s pomičnim vjenčićem i meso koje na prerezu postaje narančastocrveno; jestiva je uz oprez. Panterova muhara (Amanita pantherina) ima smeđi šešir s bijelim, plosnatim ostacima ovoja, izbrazdan rub, gladak vjenčić bez smeđih ljusaka i gomolj s obrubom; otrovna je. Biserna muhara (Amanita rubescens) ima na šeširu mutne ružičastosive ostatke ovoja, izbrazdan vjenčić i meso koje na oštećenim mjestima crveni; jestiva je uz oprez. Mesnatosmeđa štitarka (Lepiota brunneoincarnata) mnogo je manja, sa šeširom od 2–5 cm s ružičastosmeđim ljuskama, a na stručku ima samo zonu vjenčića; smrtno je otrovna.",
+      "notes": "Svijetao šešir prekriven uspravnim, šiljastim smeđim bradavicama, gusti bijeli slobodni listići, velik vjenčić sa smeđim ljuskama s donje strane i neugodan miris nalik plinu zajedno je pouzdano određuju. Većina europskih nalaza pada u razdoblje od kolovoza do studenoga, s vrhuncem u rujnu i listopadu.",
+      "names": [],
+      "sourceUrls": [
+        "https://hr.wikipedia.org/wiki/Trnova%C4%8Da_%28gljiva%29",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "trnovača"
+    },
+    "hu": {
+      "description": "Közepes vagy nagy termetű gomba, amelynek halvány okkeres-krémszínű vagy világos bőrszínű kalapját sűrűn borítják felálló, hegyes, barna, gúla alakú szemölcsök, amelyek középen a legsötétebbek és legsűrűbbek. A lemezek fehérek, sűrűk és szabadok, a tönkön pedig nagy, lecsüngő, hártyás gallér van, amely felül fehér, alsó oldalán és szélén barna pikkelyekkel. A talajon nő lomb- és tűlevelű erdőkben, parkokban és kertekben, gyakran faaprítékon. Európában elterjedt és meglehetősen gyakori.",
+      "cap": "A kalap 5–15 cm átmérőjű, eleinte gömbölyded vagy harang alakú, később domború, végül kiterült, néha alacsony, széles púppal. Halvány okkeres-krémszínű vagy világos bőrszínű felszínét felálló, hegyes, barna vagy sötétbarna szemölcsök borítják, amelyek könnyen leválnak és világos hegeket hagynak; középen a legsűrűbbek, a szél felé ritkásabbak. A kalap szélén gyakran fehéres burokmaradványok lógnak.",
+      "hymenium": "A lemezek szabadok, nagyon sűrűk és vékonyak, fehérek vagy halvány krémszínűek, a tönk közelében gyakran villásan elágazók. Élük finoman pillás.",
+      "stipe": "A tönk 5–12 cm hosszú és 0,5–1,5 cm vastag, hengeres, megvastagodott, néha peremes, gumós tövű, a gumó legfeljebb 2,5 cm széles. Nagy, hártyás, lecsüngő gallért visel, amely felül fehér, alsó oldalán és szélén barna, szemölcsszerű pikkelyekkel. A gallér felett a tönk sima, fehéres vagy krémszínű, alatta kalapszínű, barnás, szálas pikkelyek borítják.",
+      "flesh": "A hús fehér, vágásra nem színeződik. Szaga kellemetlen, gyakran világítógázhoz vagy gumihoz hasonlítják, íze nem jellegzetes.",
+      "sporePrint": "A spórapor fehér. A spórák simák, keskeny ellipszoid vagy henger alakúak, 6,5–11 × 2–3,5 µm-esek.",
+      "habitat": "Szaprotróf, magányosan vagy csoportosan nő tápanyagdús talajon és lomb- vagy tűavaron lomb- és tűlevelű erdőkben, utak mentén, parkokban és kertekben, gyakran faaprítékon. Termőtestei augusztustól novemberig jelennek meg, leggyakrabban szeptemberben és októberben.",
+      "uses": "Mérgező. Fogyasztása után a később elfogyasztott alkohol a koprin okozta tünetekhez hasonló alkoholintoleranciát váltott ki, emellett hányással és hasmenéssel járó emésztési panaszokat is leírtak.",
+      "confusion": "A nagy őzlábgomba (Macrolepiota procera) sokkal nagyobb, kalapja akár 30 cm-es, felálló szemölcsök helyett lapos barna pikkelyek borítják, tönkje magas, kígyóbőrmintás, gallérja vastag, elmozdítható és kettős; kiváló ehető gomba. A piruló őzlábgomba (Chlorophyllum rhacodes) kalapját durva, elálló, lapos pikkelyek borítják, tönkje sima, gallérja elmozdítható, húsa vágásra narancsvörösre színeződik; óvatosan ehető. A párducgalóca (Amanita pantherina) kalapja barna, fehér, lapos burokfoltokkal, széle bordázott, gallérja sima, barna pikkelyek nélküli, bocskora peremes gumó; mérgező. A piruló galóca (Amanita rubescens) kalapján fakó rózsásszürke burokmaradványok vannak, gallérja bordázott, húsa a sérült helyeken vörösödik; óvatosan ehető. A húsbarnás őzlábgomba (Lepiota brunneoincarnata) sokkal kisebb, kalapja 2–5 cm-es, rózsásbarna pikkelyekkel, tönkjén csak gallérzóna van; halálosan mérgező.",
+      "notes": "A felálló, hegyes barna szemölcsökkel borított világos kalap, a sűrű fehér szabad lemezek, az alul barna pikkelyes nagy gallér és a kellemetlen, gázszerű szag együtt biztosan felismerhetővé teszi. Az európai előfordulások többsége augusztus és november közé esik, csúcsa szeptemberben és októberben van.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/T%C3%BCsk%C3%A9s_%C5%91zl%C3%A1bgomba",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "tüskés őzlábgomba"
+    },
+    "id": {
+      "description": "Jamur berukuran sedang hingga besar yang tudungnya berwarna krem-oker pucat hingga kuning kecokelatan dan rapat tertutup kutil tegak, runcing, cokelat, berbentuk piramida, paling gelap dan paling rapat di tengah. Bilahnya putih, rapat, dan bebas, sedangkan tangkainya membawa cincin besar, menggantung, dan berselaput yang putih di bagian atas dan bersisik cokelat di sisi bawah serta tepinya. Tumbuh di tanah di hutan berdaun lebar dan hutan konifer, di taman dan kebun, dan sering pada mulsa serpihan kayu. Di Eropa jamur ini tersebar luas dan cukup umum.",
+      "cap": "Tudung berdiameter 5–15 cm, mula-mula membulat hingga seperti lonceng, lalu cembung dan akhirnya mendatar, kadang dengan tonjolan rendah dan lebar. Permukaannya yang krem-oker pucat hingga kuning kecokelatan tertutup kutil tegak, runcing, cokelat hingga cokelat tua yang mudah lepas dan meninggalkan bekas pucat; kutil paling rapat di tengah dan makin jarang ke arah tepi. Di tepinya sering tergantung sisa selubung yang keputihan.",
+      "hymenium": "Bilah bebas, sangat rapat dan tipis, putih hingga krem pucat, dan sering bercabang dua di dekat tangkai. Tepinya berumbai halus.",
+      "stipe": "Tangkai panjangnya 5–12 cm dan tebalnya 0,5–1,5 cm, silindris, dengan pangkal menggembung seperti umbi, kadang berpinggir, lebarnya hingga 2,5 cm. Tangkai membawa cincin besar, berselaput, dan menggantung yang putih di bagian atas dan bersisik cokelat seperti kutil di sisi bawah serta tepinya. Di atas cincin tangkai halus, keputihan hingga krem; di bawahnya tertutup sisik berserat kecokelatan berwarna seperti tudung.",
+      "flesh": "Dagingnya putih dan tidak berubah warna bila dipotong. Baunya tidak sedap, sering dibandingkan dengan gas kota atau karet, dan rasanya tidak khas.",
+      "sporePrint": "Cetakan spora berwarna putih. Spora halus, elipsoid sempit hingga silindris, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Jamur ini saprotrof dan tumbuh soliter atau berkelompok di tanah subur dan serasah daun atau daun jarum di hutan berdaun lebar dan hutan konifer, di tepi jalan setapak, di taman dan kebun, dan sering pada mulsa serpihan kayu. Tubuh buahnya muncul dari Agustus hingga November, paling sering pada September dan Oktober.",
+      "uses": "Beracun. Memakannya lalu meminum alkohol telah menimbulkan intoleransi alkohol yang mirip dengan yang disebabkan koprin, dan gangguan pencernaan dengan muntah dan diare juga telah dilaporkan.",
+      "confusion": "Macrolepiota procera jauh lebih besar, dengan tudung hingga 30 cm yang bersisik cokelat pipih alih-alih berkutil tegak, tangkai tinggi bercorak kulit ular, dan cincin ganda yang tebal dan dapat digeser; jamur ini merupakan jamur pangan yang sangat baik. Chlorophyllum rhacodes memiliki tudung dengan sisik pipih yang kasar dan terangkat, tangkai halus dengan cincin yang dapat digeser, dan daging yang berubah merah jingga bila dipotong; dapat dimakan dengan hati-hati. Amanita pantherina memiliki tudung cokelat dengan serpihan selubung putih dan pipih, tepi bergaris, cincin halus tanpa sisik cokelat, dan umbi berpinggir; beracun. Amanita rubescens memiliki sisa selubung abu-abu kemerahan yang kusam pada tudung, cincin bergaris, dan daging yang memerah di bagian yang rusak; dapat dimakan dengan hati-hati. Lepiota brunneoincarnata jauh lebih kecil, dengan tudung 2–5 cm bersisik cokelat kemerahan dan hanya zona cincin pada tangkai; sangat beracun dan mematikan.",
+      "notes": "Tudung pucat yang tertutup kutil cokelat tegak dan runcing, bilah putih yang rapat dan bebas, cincin besar dengan sisik cokelat di sisi bawahnya, serta bau tidak sedap seperti gas bersama-sama memastikan identifikasinya. Sebagian besar catatan di Eropa berasal dari Agustus hingga November, dengan puncak pada September dan Oktober.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Una lepiota media o grande il cui cappello crema ocraceo pallido o camoscio è densamente coperto di verruche erette, appuntite, brune e piramidali, più scure e fitte al centro. Le lamelle sono bianche, fitte e libere, e il gambo porta un grande anello membranoso pendente, bianco di sopra e con squame brune sulla faccia inferiore e sul bordo. Cresce a terra nei boschi di latifoglie e di conifere, nei parchi e nei giardini e spesso sul cippato di legno. In Europa è diffusa e piuttosto comune.",
+      "cap": "Il cappello misura 5–15 cm, dapprima arrotondato o campanulato, poi convesso e infine disteso, talvolta con un umbone basso e largo. La superficie crema ocracea pallida o camoscio è coperta di verruche erette, appuntite, da brune a bruno scure, che si staccano facilmente lasciando cicatrici chiare; sono più fitte al centro e più sparse verso il margine. Al margine pendono spesso residui biancastri del velo.",
+      "hymenium": "Le lamelle sono libere, molto fitte e sottili, da bianche a crema pallido e spesso forcate vicino al gambo. Il filo è finemente frangiato.",
+      "stipe": "Il gambo è lungo 5–12 cm e spesso 0,5–1,5 cm, cilindrico, con una base bulbosa ingrossata, talvolta marginata, larga fino a 2,5 cm. Porta un grande anello membranoso pendente, bianco di sopra e con squame brune verrucose sulla faccia inferiore e sul bordo. Sopra l’anello il gambo è liscio, da biancastro a crema; sotto è coperto di squame fibrose brunastre del colore del cappello.",
+      "flesh": "La carne è bianca e non cambia colore al taglio. Ha un odore sgradevole, spesso paragonato al gas illuminante o alla gomma, e il sapore non è caratteristico.",
+      "sporePrint": "La sporata è bianca. Le spore sono lisce, strettamente ellissoidali o cilindriche, 6,5–11 × 2–3,5 µm.",
+      "habitat": "È saprotrofa e cresce isolata o in gruppi su terreno ricco e nella lettiera di foglie o aghi, nei boschi di latifoglie e di conifere, lungo i sentieri, nei parchi e nei giardini e spesso sul cippato di legno. Fruttifica da agosto a novembre, soprattutto in settembre e ottobre.",
+      "uses": "Velenosa. Il suo consumo seguito dall’assunzione di alcol ha causato un’intolleranza all’alcol simile a quella provocata dalla coprina, e sono stati segnalati anche disturbi gastrointestinali con vomito e diarrea.",
+      "confusion": "La mazza di tamburo (Macrolepiota procera) è molto più grande, con un cappello fino a 30 cm coperto di squame piatte brune anziché di verruche erette, un gambo alto zebrato a pelle di serpente e un anello doppio, spesso e scorrevole; è un ottimo commestibile. La mazza di tamburo squamosa (Chlorophyllum rhacodes) ha un cappello con grosse squame piatte rialzate, un gambo liscio con anello scorrevole e una carne che al taglio diventa rosso arancio; è commestibile con cautela. La tignosa rigata (Amanita pantherina) ha un cappello bruno con fiocchi di velo bianchi e piatti, il margine striato, un anello liscio senza squame brune e un bulbo marginato; è velenosa. La tignosa vinata (Amanita rubescens) ha sul cappello residui di velo grigio-rosati e opachi, un anello striato e una carne che arrossa dove è danneggiata; è commestibile con cautela. La lepiota bruno-incarnata (Lepiota brunneoincarnata) è molto più piccola, con un cappello di 2–5 cm a squame bruno-rosate e solo una zona anulare sul gambo; è mortale.",
+      "notes": "Il cappello chiaro coperto di verruche brune erette e appuntite, le lamelle bianche fitte e libere, il grande anello con squame brune di sotto e l’odore sgradevole di gas la identificano insieme con sicurezza. La maggior parte delle segnalazioni europee cade tra agosto e novembre, con un picco in settembre e ottobre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "中型から大型のきのこで、淡い黄土クリーム色から淡褐色の傘は、直立した尖った褐色のピラミッド形のいぼに密に覆われ、いぼは中央で最も濃く密である。ひだは白色で密、離生し、柄には上面が白く、下面と縁に褐色の鱗片がある大きな垂れ下がった膜質のつばがある。広葉樹林や針葉樹林、公園や庭の地上に生え、ウッドチップのマルチの上にもよく生える。ヨーロッパでは広く分布し、かなり普通に見られる。",
+      "cap": "傘は径5–15 cm、初め丸山形から鐘形、のち饅頭形となり、最後は平らに開き、ときに低く幅広い突起がある。淡い黄土クリーム色から淡褐色の表面は、直立した尖った褐色から暗褐色のいぼに覆われ、いぼは取れやすく淡色の跡を残す。いぼは中央で最も密で、縁に向かってまばらになる。縁にはしばしば白っぽい被膜の破片が垂れ下がる。",
+      "hymenium": "ひだは離生し、非常に密で薄く、白色から淡いクリーム色で、柄の近くでしばしば二又に分かれる。縁は細かい房状になる。",
+      "stipe": "柄は長さ5–12 cm、太さ0.5–1.5 cm、円柱形で、基部は膨らんで塊茎状となり、ときに縁取りがあり、幅は最大2.5 cmに達する。上面が白く、下面と縁にいぼ状の褐色鱗片がある大きな膜質の垂れ下がったつばをもつ。つばより上の柄は平滑で白色からクリーム色、下は傘と同色の褐色を帯びた繊維状の鱗片に覆われる。",
+      "flesh": "肉は白色で、切っても変色しない。においは不快で、しばしば石炭ガスやゴムにたとえられ、味は特徴がない。",
+      "sporePrint": "胞子紋は白色。胞子は平滑で、狭楕円形から円柱形、6.5–11 × 2–3.5 µm。",
+      "habitat": "腐生性で、広葉樹林や針葉樹林、道端、公園や庭の肥沃な土や落葉・落枝の上に単生または群生し、ウッドチップのマルチ上にもよく生える。8月から11月に発生し、9月と10月に最も多い。",
+      "uses": "毒きのこ。食べた後に飲酒すると、コプリンによるものに似たアルコール不耐症状が起きた例があり、嘔吐や下痢を伴う胃腸障害も報告されている。",
+      "confusion": "カラカサタケ（Macrolepiota procera）ははるかに大きく、傘は最大30 cmで、直立したいぼではなく平たい褐色の鱗片に覆われ、柄は高く蛇皮模様があり、つばは厚く可動性の二重つばである。優れた食用きのこである。ササクレシロカラカサタケ（Chlorophyllum rhacodes）は傘に粗くささくれた平たい鱗片があり、柄は平滑で可動性のつばをもち、肉は切ると橙赤色に変わる。注意して食べられる。テングタケ（Amanita pantherina）は褐色の傘に白く平たい外被膜の破片があり、縁に条線があり、褐色の鱗片のない平滑なつばと縁取りのある球根状の基部をもつ。毒きのこである。ガンタケ（Amanita rubescens）は傘にくすんだ淡紅灰色の外被膜の破片があり、つばに条線があり、肉は傷つくと赤くなる。注意して食べられる。クリイロカラカサタケ（Lepiota brunneoincarnata）ははるかに小さく、傘は2–5 cmで淡紅褐色の鱗片があり、柄にはつばの跡だけがある。猛毒である。",
+      "notes": "直立した尖った褐色のいぼに覆われた淡色の傘、密な白い離生のひだ、下面に褐色の鱗片がある大きなつば、ガスのような不快なにおいを合わせれば確実に識別できる。ヨーロッパの記録の大半は8月から11月にあり、9月と10月が最盛期である。",
+      "names": [],
+      "sourceUrls": [
+        "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%8B%E3%82%BF%E3%82%B1",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "オニタケ"
+    },
+    "ko": {
+      "description": "중간에서 큰 크기의 버섯으로, 연한 황토빛 크림색에서 담갈색인 갓은 곧게 선 뾰족한 갈색 피라미드형 사마귀로 빽빽하게 덮여 있으며, 사마귀는 가운데에서 가장 진하고 촘촘하다. 주름살은 흰색이고 촘촘하며 떨어진주름살이고, 자루에는 윗면이 희고 아랫면과 가장자리에 갈색 비늘이 있는 크고 늘어진 막질의 턱받이가 있다. 활엽수림과 침엽수림, 공원과 정원의 땅 위에 나며 목재 칩 멀치 위에서도 흔히 자란다. 유럽에 널리 분포하며 꽤 흔하다.",
+      "cap": "갓은 지름 5–15 cm이며 처음에는 둥근 모양에서 종 모양이고, 이후 볼록해졌다가 결국 편평하게 펴지며, 때로 낮고 넓은 돌출부가 있다. 연한 황토빛 크림색에서 담갈색인 표면은 곧게 선 뾰족한 갈색에서 암갈색의 사마귀로 덮여 있는데, 사마귀는 쉽게 떨어져 옅은 흔적을 남기며 가운데에서 가장 촘촘하고 가장자리로 갈수록 드문드문하다. 가장자리에는 흔히 흰빛을 띤 피막 조각이 매달려 있다.",
+      "hymenium": "주름살은 떨어진주름살이고 매우 촘촘하고 얇으며, 흰색에서 연한 크림색이고 자루 근처에서 흔히 두 갈래로 갈라진다. 주름살 가장자리는 미세한 술 모양이다.",
+      "stipe": "자루는 길이 5–12 cm, 굵기 0.5–1.5 cm이며 원통형이고, 밑동은 굵어진 덩이뿌리 모양으로 때로 테두리가 있으며 폭이 최대 2.5 cm에 이른다. 윗면이 희고 아랫면과 가장자리에 사마귀 같은 갈색 비늘이 있는 크고 막질인 늘어진 턱받이가 있다. 턱받이 위쪽 자루는 매끄럽고 흰색에서 크림색이며, 아래쪽은 갓과 같은 색의 갈색빛 섬유상 비늘로 덮여 있다.",
+      "flesh": "살은 흰색이며 자르면 색이 변하지 않는다. 냄새는 불쾌하여 흔히 석탄가스나 고무에 비유되며, 맛은 특징이 없다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 매끄럽고 좁은 타원형에서 원통형이며 크기는 6.5–11 × 2–3.5 µm이다.",
+      "habitat": "부생균으로, 활엽수림과 침엽수림, 길가, 공원과 정원의 비옥한 흙과 낙엽이나 침엽 위에 홀로 또는 무리 지어 나며 목재 칩 멀치 위에서도 흔히 자란다. 8월부터 11월까지 발생하며 9월과 10월에 가장 많다.",
+      "uses": "독버섯. 먹은 뒤 술을 마시자 코프린이 일으키는 것과 비슷한 알코올 불내성 반응이 나타난 사례가 있으며, 구토와 설사를 동반한 위장 장애도 보고되었다.",
+      "confusion": "큰갓버섯(Macrolepiota procera)은 훨씬 크며 갓이 최대 30 cm이고 곧게 선 사마귀 대신 납작한 갈색 비늘로 덮여 있으며, 자루는 길고 뱀 껍질 무늬가 있고 턱받이는 두껍고 움직이는 이중 턱받이이다. 훌륭한 식용 버섯이다. 큰갓버섯아재비(Chlorophyllum rhacodes)는 갓에 거칠게 일어난 납작한 비늘이 있고, 자루는 매끄럽고 움직이는 턱받이가 있으며, 살은 자르면 주황빛 빨간색으로 변한다. 주의해서 먹을 수 있다. 마귀광대버섯(Amanita pantherina)은 갈색 갓에 희고 납작한 외피막 조각이 있고 가장자리에 줄무늬가 있으며, 갈색 비늘이 없는 매끄러운 턱받이와 테두리가 있는 구근 모양 밑동이 있다. 독버섯이다. 붉은점박이광대버섯(Amanita rubescens)은 갓에 칙칙한 분홍빛 회색 외피막 잔재가 있고 턱받이에 줄무늬가 있으며, 살은 상처 난 곳이 붉어진다. 주의해서 먹을 수 있다. 밤색고리갓버섯(Lepiota brunneoincarnata)은 훨씬 작아 갓이 2–5 cm이고 분홍빛 갈색 비늘이 있으며 자루에는 턱받이 흔적만 있다. 맹독성이다.",
+      "notes": "곧게 선 뾰족한 갈색 사마귀로 덮인 옅은 색 갓, 촘촘한 흰색 떨어진주름살, 아랫면에 갈색 비늘이 있는 큰 턱받이, 가스 같은 불쾌한 냄새를 함께 보면 확실히 알아볼 수 있다. 유럽 기록의 대부분은 8월에서 11월 사이이며 9월과 10월에 가장 많다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio arba didelis grybas, kurio blyškiai ochriškai kreminę arba gelsvai rusvą kepurėlę tankiai dengia stačios, smailios, rudos, piramidiškos karpos, tamsiausios ir tankiausios centre. Lakšteliai balti, tankūs ir laisvi, o kotas turi didelį, nukarusį, plėvišką žiedą, kuris viršuje baltas, o apačioje ir pakraštyje su rudais žvyneliais. Auga ant žemės lapuočių ir spygliuočių miškuose, parkuose ir soduose, dažnai ant medžio skiedrų mulčo. Europoje plačiai paplitęs ir gana dažnas.",
+      "cap": "Kepurėlė 5–15 cm skersmens, iš pradžių apvali arba varpiška, vėliau išgaubta ir galiausiai išsiskleidusi, kartais su žemu, plačiu gumburu. Jos blyškiai ochriškai kreminį arba gelsvai rusvą paviršių dengia stačios, smailios, rudos arba tamsiai rudos karpos, kurios lengvai nukrinta ir palieka šviesius randelius; jos tankiausios centre, o pakraščio link retesnės. Pakraštyje dažnai kabo balsvos šydo liekanos.",
+      "hymenium": "Lakšteliai laisvi, labai tankūs ir ploni, balti arba blyškiai kreminiai, prie koto dažnai šakoti. Jų briaunos smulkiai blakstienuotos.",
+      "stipe": "Kotas 5–12 cm ilgio ir 0,5–1,5 cm storio, cilindriškas, sustorėjusiu, kartais apvadėtu gumbišku pamatu iki 2,5 cm pločio. Jis turi didelį, plėvišką, nukarusį žiedą, kuris viršuje baltas, o apačioje ir pakraštyje su rudais, karpas primenančiais žvyneliais. Virš žiedo kotas lygus, balsvas arba kreminis, žemiau padengtas kepurėlės spalvos rusvais, plaušuotais žvyneliais.",
+      "flesh": "Trama balta ir perpjauta spalvos nekeičia. Kvapas nemalonus, dažnai lyginamas su apšvietimo dujomis arba guma, skonis neišsiskiria.",
+      "sporePrint": "Sporų milteliai balti. Sporos lygios, siaurai elipsoidiškos arba cilindriškos, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Tai saprotrofas, augantis pavieniui arba grupėmis derlingame dirvožemyje ir lapų ar spyglių paklotėje lapuočių ir spygliuočių miškuose, prie takų, parkuose ir soduose, dažnai ant medžio skiedrų mulčo. Vaisiakūnius sudaro nuo rugpjūčio iki lapkričio, dažniausiai rugsėjį ir spalį.",
+      "uses": "Nuodingas. Jį suvalgius ir vėliau išgėrus alkoholio pasireiškė alkoholio netoleravimas, panašus į sukeliamą koprino, taip pat aprašyta virškinimo sutrikimų su vėmimu ir viduriavimu.",
+      "confusion": "Skėtinė žvynabudė (Macrolepiota procera) daug didesnė, jos kepurėlė iki 30 cm su plokščiais rudais žvynais vietoj stačių karpų, kotas aukštas su gyvatės odos raštu, o žiedas storas, slankiojantis ir dvigubas; tai puikus valgomasis grybas. Šiurkščioji žvynoklė (Chlorophyllum rhacodes) turi kepurėlę su stambiais, atsišiaušusiais plokščiais žvynais, lygų kotą su slankiojančiu žiedu ir tramą, kuri perpjauta parausta oranžiškai raudonai; ji valgoma atsargiai. Margoji musmirė (Amanita pantherina) turi rudą kepurėlę su baltomis, plokščiomis gaubto liekanomis, rantytą pakraštį, lygų žiedą be rudų žvynelių ir apvadėtą gumbą; ji nuodinga. Rausvoji musmirė (Amanita rubescens) turi ant kepurėlės blankias rausvai pilkas gaubto liekanas, rantytą žiedą ir tramą, kuri pažeistose vietose parausta; ji valgoma atsargiai. Rudarausvė žvynabudėlė (Lepiota brunneoincarnata) daug mažesnė, jos kepurėlė 2–5 cm su rausvai rudais žvyneliais, o ant koto tik žiedo zona; ji mirtinai nuodinga.",
+      "notes": "Šviesi kepurėlė, padengta stačiomis, smailiomis rudomis karpomis, tankūs balti laisvi lakšteliai, didelis žiedas su rudais žvyneliais apačioje ir nemalonus, dujas primenantis kvapas kartu leidžia jį patikimai atpažinti. Dauguma Europos radinių užregistruota nuo rugpjūčio iki lapkričio, daugiausia rugsėjį ir spalį.",
+      "names": [],
+      "sourceUrls": [
+        "https://lt.wikipedia.org/wiki/Smailia%C5%BEvyn%C4%97_%C5%BEvynabud%C4%97l%C4%97",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "smailiažvynė žvynabudėlė"
+    },
+    "lv": {
+      "description": "Vidēji liela līdz liela sēne, kuras gaiši okerkrēmkrāsas līdz smilškrāsas cepurīti blīvi klāj stāvas, smailas, brūnas, piramīdveida kārpas, centrā vistumšākās un visblīvākās. Lapiņas ir baltas, blīvas un brīvas, bet kātiņam ir liels, nokarens, plēvains gredzens, kas virspusē ir balts, bet apakšpusē un malā ar brūnām zvīņām. Aug uz zemes lapu koku un skuju koku mežos, parkos un dārzos, bieži uz koksnes šķeldas mulčas. Eiropā plaši izplatīta un diezgan bieža.",
+      "cap": "Cepurīte ir 5–15 cm plata, sākumā apaļa līdz zvanveida, vēlāk izliekta un beigās izplesta, dažkārt ar zemu, platu pauguru. Tās gaiši okerkrēmkrāsas līdz smilškrāsas virsmu klāj stāvas, smailas, brūnas līdz tumšbrūnas kārpas, kas viegli nokrīt un atstāj gaišas rētas; centrā tās ir visblīvākās, uz malu retākas. Malā bieži karājas bālgani plīvura atliekas.",
+      "hymenium": "Lapiņas ir brīvas, ļoti blīvas un plānas, baltas līdz gaiši krēmkrāsas, pie kātiņa bieži dakšveidīgi zarotas. To šķautne ir smalki bārkstaina.",
+      "stipe": "Kātiņš ir 5–12 cm garš un 0,5–1,5 cm resns, cilindrisks, ar resnu, dažkārt apmalotu bumbuļveida pamatni līdz 2,5 cm platumā. Tam ir liels, plēvains, nokarens gredzens, kas virspusē ir balts, bet apakšpusē un malā ar brūnām, kārpām līdzīgām zvīņām. Virs gredzena kātiņš ir gluds, bālgans līdz krēmkrāsas, zem tā klāts ar cepurītes krāsas brūnganām, šķiedrainām zvīņām.",
+      "flesh": "Mīkstums ir balts un griezumā krāsu nemaina. Tam ir nepatīkama smarža, ko bieži salīdzina ar apgaismes gāzi vai gumiju, garša nav izteikta.",
+      "sporePrint": "Sporu pulveris ir balts. Sporas ir gludas, šauri elipsoidālas līdz cilindriskas, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Tā ir saprotrofa sēne, kas aug pa vienai vai grupās uz auglīgas augsnes un lapu vai skuju nobirās lapu koku un skuju koku mežos, gar takām, parkos un dārzos, bieži uz koksnes šķeldas mulčas. Augļķermeņus veido no augusta līdz novembrim, visbiežāk septembrī un oktobrī.",
+      "uses": "Indīga. Tās ēšana kopā ar vēlāku alkohola lietošanu ir izraisījusi alkohola nepanesību, līdzīgu tai, ko izraisa koprīns, un ir ziņots arī par gremošanas traucējumiem ar vemšanu un caureju.",
+      "confusion": "Lielā dižsardzene (Macrolepiota procera) ir daudz lielāka, ar līdz 30 cm platu cepurīti, kuru stāvu kārpu vietā klāj plakanas brūnas zvīņas, augstu kātiņu ar čūskādas rakstu un biezu, pārvietojamu dubultu gredzenu; tā ir izcila ēdamā sēne. Sarkstošā dižsardzene (Chlorophyllum rhacodes) ir ar rupjām, atstāvošām plakanām zvīņām klātu cepurīti, gludu kātiņu ar pārvietojamu gredzenu un mīkstumu, kas griezumā kļūst oranžsarkans; tā ir ēdama ar piesardzību. Panteru mušmire (Amanita pantherina) ir ar brūnu cepurīti ar baltām, plakanām plīvura pārslām, rievotu malu, gludu gredzenu bez brūnām zvīņām un apmalotu bumbuli; tā ir indīga. Sarkstošā mušmire (Amanita rubescens) ir ar blāvām sārti pelēkām plīvura atliekām uz cepurītes, rievotu gredzenu un mīkstumu, kas bojātās vietās sarkst; tā ir ēdama ar piesardzību. Lepiota brunneoincarnata ir daudz mazāka, ar 2–5 cm platu cepurīti ar sārti brūnām zvīņām un tikai gredzena zonu uz kātiņa; tā ir nāvējoši indīga.",
+      "notes": "Gaišā cepurīte ar stāvām, smailām brūnām kārpām, blīvās baltās brīvās lapiņas, lielais gredzens ar brūnām zvīņām apakšpusē un nepatīkamā, gāzei līdzīgā smarža kopā to droši raksturo. Lielākā daļa Eiropas atradņu ir no augusta līdz novembrim, ar maksimumu septembrī un oktobrī.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+      ],
+      "label": "smailzvīņu saulsardzene"
+    },
+    "nl": {
+      "description": "Een middelgrote tot grote parasolzwam waarvan de bleek okercrème tot lichtbruine hoed dicht bezet is met rechtopstaande, spitse, bruine, piramidevormige wratten, die in het midden het donkerst en het dichtst staan. De plaatjes zijn wit, dicht opeen en vrij, en de steel draagt een grote, hangende, vliezige ring die van boven wit is en aan de onderkant en de rand bruine schubben heeft. Hij groeit op de grond in loof- en naaldbossen, in parken en tuinen en vaak op houtsnippers. In Europa is hij wijdverbreid en vrij algemeen.",
+      "cap": "De hoed is 5–15 cm breed, eerst bolvormig tot klokvormig, dan gewelfd en ten slotte uitgespreid, soms met een lage, brede bult. Het bleek okercrème tot lichtbruine oppervlak is bezet met rechtopstaande, spitse, bruine tot donkerbruine wratten die gemakkelijk loslaten en lichte littekens achterlaten; ze staan in het midden het dichtst en naar de rand toe verspreider. Aan de rand hangen vaak witachtige velumresten.",
+      "hymenium": "De plaatjes zijn vrij, zeer dicht opeen en dun, wit tot bleek crème en bij de steel vaak gevorkt. De snede is fijn gewimperd.",
+      "stipe": "De steel is 5–12 cm lang en 0,5–1,5 cm dik, cilindrisch, met een verdikte, soms gerande knolvoet tot 2,5 cm breed. Hij draagt een grote, vliezige, hangende ring die van boven wit is en aan de onderkant en de rand bruine, wratachtige schubben heeft. Boven de ring is de steel glad en witachtig tot crème, eronder bedekt met bruinachtige, vezelige schubben in de kleur van de hoed.",
+      "flesh": "Het vlees is wit en verkleurt niet bij doorsnijden. Het ruikt onaangenaam, vaak vergeleken met lichtgas of rubber, en de smaak is niet opvallend.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn glad, smal ellipsoïde tot cilindrisch, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Het is een saprotroof die alleen of in groepen groeit op voedselrijke grond en in blad- of naaldstrooisel in loof- en naaldbossen, langs paden, in parken en tuinen en vaak op houtsnippers. Hij vormt vruchtlichamen van augustus tot november, het meest in september en oktober.",
+      "uses": "Giftig. Na het eten ervan trad bij later alcoholgebruik een alcoholintolerantie op die lijkt op die door coprine, en er zijn ook maag- en darmklachten met braken en diarree gemeld.",
+      "confusion": "Grote parasolzwam (Macrolepiota procera) is veel groter, met een hoed tot 30 cm met platte bruine schubben in plaats van rechtopstaande wratten, een hoge steel met slangenhuidpatroon en een dikke, verschuifbare dubbele ring; het is een uitstekende eetbare paddenstoel. Gewone knolparasolzwam (Chlorophyllum rhacodes) heeft een hoed met grove, afstaande platte schubben, een gladde steel met verschuifbare ring en vlees dat bij doorsnijden oranjerood verkleurt; hij is met voorzichtigheid eetbaar. Panteramaniet (Amanita pantherina) heeft een bruine hoed met witte, platte velumvlokken, een gestreepte rand, een gladde ring zonder bruine schubben en een gerande knol; hij is giftig. Parelamaniet (Amanita rubescens) heeft doffe roze-grijze velumresten op de hoed, een gestreepte ring en vlees dat op beschadigde plekken rood wordt; hij is met voorzichtigheid eetbaar. Gegordelde parasolzwam (Lepiota brunneoincarnata) is veel kleiner, met een hoed van 2–5 cm met rozebruine schubben en alleen een ringzone op de steel; hij is dodelijk giftig.",
+      "notes": "De bleke hoed met rechtopstaande, spitse bruine wratten, de dicht opeen staande witte vrije plaatjes, de grote ring met bruine schubben aan de onderkant en de onaangename, gasachtige geur maken hem samen herkenbaar. De meeste Europese waarnemingen vallen tussen augustus en november, met een piek in september en oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Spitsschubbige_parasolzwam",
+        "https://api.gbif.org/v1/species/5243011/vernacularNames"
+      ],
+      "label": "Spitsschubbige parasolzwam"
+    },
+    "no": {
+      "description": "En middels stor til stor parasollsopp med blekt oker-kremfarget til lysebrun hatt som er tett besatt med oppreiste, spisse, brune, pyramideformede vorter, mørkest og tettest midt på. Skivene er hvite, tette og frie, og stilken bærer en stor, hengende, hinneaktig ring som er hvit oppå og har brune skjell på undersiden og kanten. Den vokser på bakken i løv- og barskog, i parker og hager og ofte på flis. I Europa er den vidt utbredt og ganske vanlig.",
+      "cap": "Hatten er 5–15 cm bred, først rundet til klokkeformet, så hvelvet og til slutt utbredt, iblant med en lav, bred pukkel. Den blekt oker-kremfargede til lysebrune overflaten er besatt med oppreiste, spisse, brune til mørkebrune vorter som lett faller av og etterlater lyse arr; de sitter tettest midt på og mer spredt mot kanten. I kanten henger ofte hvitaktige sløretrevler.",
+      "hymenium": "Skivene er frie, svært tette og tynne, hvite til blekt kremfargede og ofte gaffeldelte ved stilken. Eggen er fint frynset.",
+      "stipe": "Stilken er 5–12 cm lang og 0,5–1,5 cm tykk, sylindrisk, med en fortykket, iblant kantet knollformet basis opptil 2,5 cm bred. Den bærer en stor, hinneaktig, hengende ring som er hvit oppå og har brune, vortelignende skjell på undersiden og kanten. Over ringen er stilken glatt og hvitaktig til kremfarget, under den dekket av brunaktige, trådete skjell i hattens farge.",
+      "flesh": "Kjøttet er hvitt og skifter ikke farge i snitt. Det lukter ubehagelig, ofte sammenlignet med bygass eller gummi, og smaken er ikke særpreget.",
+      "sporePrint": "Sporepulveret er hvitt. Sporene er glatte, smalt ellipsoide til sylindriske, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Den er en saprotrof som vokser enkeltvis eller i grupper på næringsrik jord og i løv- eller barstrø i løv- og barskog, langs stier, i parker og hager og ofte på flis. Den danner fruktlegemer fra august til november, oftest i september og oktober.",
+      "uses": "Giftig. Inntak fulgt av alkohol har gitt en alkoholintoleranse som ligner den koprin gir, og mage- og tarmplager med oppkast og diaré er også rapportert.",
+      "confusion": "Stor parasollsopp (Macrolepiota procera) er mye større, med en hatt opptil 30 cm med flate brune skjell i stedet for oppreiste vorter, en høy stilk med slangeskinnsmønster og en tykk, forskyvbar dobbel ring; den er en utmerket matsopp. Rødnende parasollsopp (Chlorophyllum rhacodes) har en hatt med grove, utstående flate skjell, en glatt stilk med forskyvbar ring og kjøtt som blir oransjerødt i snitt; den er spiselig med forsiktighet. Panterfluesopp (Amanita pantherina) har en brun hatt med hvite, flate sløreflak, en stripet kant, en glatt ring uten brune skjell og en kantet knoll; den er giftig. Rødnende fluesopp (Amanita rubescens) har matte rosagrå sløreflak på hatten, en stripet ring og kjøtt som blir rødt der det skades; den er spiselig med forsiktighet. Lepiota brunneoincarnata er mye mindre, med en hatt på 2–5 cm med rosabrune skjell og bare en ringsone på stilken; den er dødelig giftig.",
+      "notes": "Den lyse hatten med oppreiste, spisse brune vorter, de tette hvite frie skivene, den store ringen med brune skjell på undersiden og den ubehagelige, gasslignende lukten kjennetegner den sammen sikkert. De fleste europeiske funn gjøres mellom august og november, med en topp i september og oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5243011/vernacularNames"
+      ],
+      "label": "stor skjellparasollsopp"
+    },
+    "pl": {
+      "description": "Średniej wielkości do dużego grzyb z rodziny pieczarkowatych, którego jasnoochrowo-kremowy do płowego kapelusz gęsto pokrywają sterczące, ostre, brązowe, piramidalne brodawki, najciemniejsze i najgęstsze na środku. Blaszki są białe, gęste i wolne, a trzon ma duży, zwisający, błoniasty pierścień, biały od góry i z brązowymi łuskami na spodzie i brzegu. Rośnie na ziemi w lasach liściastych i iglastych, w parkach i ogrodach, często na ściółce z kory lub zrębków. W Europie jest szeroko rozpowszechniony i dość częsty.",
+      "cap": "Kapelusz ma 5–15 cm średnicy, początkowo kulisty do dzwonkowatego, potem łukowaty i w końcu płaski, czasem z niskim, szerokim garbem. Jego jasnoochrowo-kremowa do płowej powierzchnia pokryta jest sterczącymi, ostrymi, brązowymi do ciemnobrązowych brodawkami, które łatwo odpadają, pozostawiając jasne blizny; są najgęstsze na środku, ku brzegowi rzadsze. Na brzegu często zwisają białawe strzępki osłony.",
+      "hymenium": "Blaszki są wolne, bardzo gęste i cienkie, białe do jasnokremowych, przy trzonie często rozwidlone. Ich ostrza są drobno orzęsione.",
+      "stipe": "Trzon ma 5–12 cm długości i 0,5–1,5 cm grubości, jest walcowaty, z zgrubiałą, czasem obrzeżoną bulwiastą podstawą o szerokości do 2,5 cm. Ma duży, błoniasty, zwisający pierścień, biały od góry, z brązowymi, brodawkowatymi łuskami na spodzie i brzegu. Powyżej pierścienia trzon jest gładki, białawy do kremowego, poniżej pokryty brązowawymi, włókienkowatymi łuskami w kolorze kapelusza.",
+      "flesh": "Miąższ jest biały i nie zmienia barwy po przekrojeniu. Ma nieprzyjemny zapach, często porównywany do gazu świetlnego lub gumy, smak niewyraźny.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są gładkie, wąsko elipsoidalne do cylindrycznych, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Jest saprotrofem i rośnie pojedynczo lub w grupach na żyznej glebie oraz w ściółce liściastej lub iglastej w lasach liściastych i iglastych, przy drogach, w parkach i ogrodach, często na ściółce ze zrębków. Owocniki wytwarza od sierpnia do listopada, najczęściej we wrześniu i październiku.",
+      "uses": "Trujący. Po jego zjedzeniu i późniejszym wypiciu alkoholu wystąpiła nietolerancja alkoholu podobna do wywoływanej przez koprynę, a zgłaszano też dolegliwości żołądkowe z wymiotami i biegunką.",
+      "confusion": "Czubajka kania (Macrolepiota procera) jest znacznie większa, ma kapelusz do 30 cm z płaskimi brązowymi łuskami zamiast sterczących brodawek, wysoki trzon z wężowym wzorem i gruby, ruchomy, podwójny pierścień; jest cenionym grzybem jadalnym. Czubajnik czerwieniejący (Chlorophyllum rhacodes) ma kapelusz z grubymi, odstającymi, płaskimi łuskami, gładki trzon z ruchomym pierścieniem i miąższ, który po przekrojeniu staje się pomarańczowoczerwony; jest jadalny z zastrzeżeniami. Muchomor plamisty (Amanita pantherina) ma brązowy kapelusz z białymi, płaskimi resztkami osłony, prążkowany brzeg, gładki pierścień bez brązowych łusek i bulwę z obrzeżeniem; jest trujący. Muchomor czerwieniejący (Amanita rubescens) ma na kapeluszu matowe różowoszare resztki osłony, prążkowany pierścień i miąższ czerwieniejący w miejscach uszkodzenia; jest jadalny z zastrzeżeniami. Czubajeczka brązowoczerwonawa (Lepiota brunneoincarnata) jest znacznie mniejsza, ma kapelusz 2–5 cm z różowobrązowymi łuskami, a na trzonie tylko strefę pierścieniową; jest śmiertelnie trująca.",
+      "notes": "Jasny kapelusz pokryty sterczącymi, ostrymi brązowymi brodawkami, gęste białe wolne blaszki, duży pierścień z brązowymi łuskami na spodzie i nieprzyjemny zapach przypominający gaz razem pozwalają go rozpoznać. Większość europejskich notowań przypada na okres od sierpnia do listopada, z kulminacją we wrześniu i październiku.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Je%C5%BCosk%C3%B3rka_ostro%C5%82uskowa",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "jeżoskórka ostrołuskowa"
+    },
+    "pt": {
+      "description": "Uma lepiota média a grande cujo chapéu creme-ocráceo pálido a bege está densamente coberto de verrugas erguidas, pontiagudas, castanhas e piramidais, mais escuras e apertadas no centro. As lâminas são brancas, apertadas e livres, e o pé tem um anel grande, pendente e membranoso, branco por cima e com escamas castanhas na face inferior e na margem. Cresce no solo em bosques de folhosas e de coníferas, em parques e jardins e muitas vezes sobre estilha de madeira. Está muito difundida e é bastante comum na Europa.",
+      "cap": "O chapéu mede 5–15 cm, primeiro arredondado a campanulado, depois convexo e por fim aplanado, por vezes com um umbo baixo e largo. A sua superfície creme-ocrácea pálida a bege está coberta de verrugas erguidas, pontiagudas, castanhas a castanho-escuras, que se soltam com facilidade e deixam cicatrizes pálidas; são mais densas no centro e mais dispersas para a margem. Na margem pendem muitas vezes restos esbranquiçados do véu.",
+      "hymenium": "As lâminas são livres, muito apertadas e finas, brancas a creme-pálidas e muitas vezes bifurcadas junto ao pé. A aresta é finamente franjada.",
+      "stipe": "O pé mede 5–12 cm de comprimento e 0,5–1,5 cm de espessura, cilíndrico, com uma base bulbosa espessada, por vezes marginada, até 2,5 cm de largura. Tem um anel grande, membranoso e pendente, branco por cima e com escamas castanhas verrucosas na face inferior e na margem. Acima do anel o pé é liso, esbranquiçado a creme; abaixo está coberto de escamas fibrosas acastanhadas da cor do chapéu.",
+      "flesh": "A carne é branca e não muda de cor ao corte. Tem um cheiro desagradável, muitas vezes comparado ao gás de iluminação ou à borracha, e o sabor não é característico.",
+      "sporePrint": "A esporada é branca. Os esporos são lisos, estreitamente elipsoides a cilíndricos, 6,5–11 × 2–3,5 µm.",
+      "habitat": "É saprotrófica e cresce isolada ou em grupos em solo rico e na manta morta de folhas ou agulhas, em bosques de folhosas e coníferas, à beira de caminhos, em parques e jardins e muitas vezes sobre estilha de madeira. Frutifica de agosto a novembro, sobretudo em setembro e outubro.",
+      "uses": "Tóxica. O seu consumo seguido de ingestão de álcool provocou uma intolerância ao álcool semelhante à causada pela coprina, e também foram relatados distúrbios digestivos com vómitos e diarreia.",
+      "confusion": "O frade (Macrolepiota procera) é muito maior, com um chapéu até 30 cm com escamas planas castanhas em vez de verrugas erguidas, um pé alto com padrão de pele de cobra e um anel duplo, espesso e deslizante; é um comestível excelente. Chlorophyllum rhacodes tem um chapéu com escamas planas grossas e levantadas, um pé liso com anel deslizante e carne que fica vermelho-alaranjada ao corte; é comestível com precaução. A amanita-pantera (Amanita pantherina) tem um chapéu castanho com flocos de véu brancos e planos, margem estriada, anel liso sem escamas castanhas e um bolbo marginado; é tóxica. A amanita-vinosa (Amanita rubescens) tem restos de véu cinzento-rosados e baços no chapéu, um anel estriado e carne que avermelha onde é danificada; é comestível com precaução. Lepiota brunneoincarnata é muito mais pequena, com um chapéu de 2–5 cm com escamas castanho-rosadas e apenas uma zona anular no pé; é mortal.",
+      "notes": "O chapéu pálido coberto de verrugas castanhas erguidas e pontiagudas, as lâminas brancas, apertadas e livres, o grande anel com escamas castanhas por baixo e o cheiro desagradável a gás identificam-na em conjunto. A maioria dos registos europeus situa-se entre agosto e novembro, com um pico em setembro e outubro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O lepiotă mijlocie până la mare, a cărei pălărie crem-ocracee palidă până la bej este acoperită des cu negi drepți, ascuțiți, bruni și piramidali, mai închiși și mai deși în centru. Lamelele sunt albe, dese și libere, iar piciorul poartă un inel mare, atârnând și membranos, alb pe partea de sus și cu solzi bruni pe partea de jos și pe margine. Crește pe sol în păduri de foioase și de conifere, în parcuri și grădini și adesea pe mulci din așchii de lemn. În Europa este larg răspândită și destul de comună.",
+      "cap": "Pălăria are 5–15 cm, la început rotunjită până la campanulată, apoi convexă și în final întinsă, uneori cu un umbo jos și lat. Suprafața ei crem-ocracee palidă până la bej este acoperită cu negi drepți, ascuțiți, bruni până la brun-închis, care se desprind ușor și lasă cicatrice palide; sunt mai deși în centru și mai rari spre margine. Pe margine atârnă adesea resturi albicioase ale vălului.",
+      "hymenium": "Lamelele sunt libere, foarte dese și subțiri, albe până la crem-pal și adesea bifurcate lângă picior. Muchia este fin franjurată.",
+      "stipe": "Piciorul are 5–12 cm lungime și 0,5–1,5 cm grosime, cilindric, cu o bază bulboasă îngroșată, uneori marginată, lată de până la 2,5 cm. Poartă un inel mare, membranos și atârnând, alb pe partea de sus și cu solzi bruni verucoși pe partea de jos și pe margine. Deasupra inelului piciorul este neted, albicios până la crem; dedesubt este acoperit cu solzi fibroși brunați de culoarea pălăriei.",
+      "flesh": "Carnea este albă și nu își schimbă culoarea la tăiere. Are un miros neplăcut, adesea comparat cu gazul de iluminat sau cu cauciucul, iar gustul nu este caracteristic.",
+      "sporePrint": "Sporeea este albă. Sporii sunt netezi, îngust elipsoidali până la cilindrici, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Este saprotrofă și crește solitar sau în grupuri pe sol bogat și în litiera de frunze sau ace din păduri de foioase și de conifere, de-a lungul potecilor, în parcuri și grădini și adesea pe mulci din așchii de lemn. Fructifică din august până în noiembrie, mai ales în septembrie și octombrie.",
+      "uses": "Otrăvitoare. Consumul ei urmat de alcool a provocat o intoleranță la alcool asemănătoare celei produse de coprină și au fost raportate și tulburări digestive cu vărsături și diaree.",
+      "confusion": "Parasolul (Macrolepiota procera) este mult mai mare, cu o pălărie de până la 30 cm acoperită cu solzi plați bruni în loc de negi drepți, un picior înalt cu model de piele de șarpe și un inel dublu, gros și culisant; este o ciupercă comestibilă excelentă. Buretele șerpesc șofrăniu (Chlorophyllum rhacodes) are o pălărie cu solzi plați groși și ridicați, un picior neted cu inel culisant și o carne care devine roșu-portocalie la tăiere; este comestibil cu prudență. Buretele pestriț (Amanita pantherina) are o pălărie brună cu fulgi de văl albi și plați, marginea striată, un inel neted fără solzi bruni și un bulb marginat; este otrăvitor. Cucul (Amanita rubescens) are pe pălărie resturi de văl cenușiu-rozii și mate, un inel striat și o carne care se înroșește unde este rănită; este comestibil cu prudență. Lepiota brunneoincarnata este mult mai mică, cu o pălărie de 2–5 cm cu solzi brun-rozii și doar o zonă inelară pe picior; este mortală.",
+      "notes": "Pălăria palidă acoperită cu negi bruni drepți și ascuțiți, lamelele albe, dese și libere, inelul mare cu solzi bruni pe dedesubt și mirosul neplăcut de gaz o identifică împreună cu siguranță. Majoritatea observațiilor europene se situează între august și noiembrie, cu un vârf în septembrie și octombrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Средний или крупный гриб, чья бледная охристо-кремовая или светло-бурая шляпка густо покрыта торчащими, острыми, бурыми пирамидальными бородавками, наиболее тёмными и густыми в центре. Пластинки белые, частые и свободные, а ножка несёт крупное свисающее плёнчатое кольцо, белое сверху и с бурыми чешуйками на нижней стороне и по краю. Растёт на земле в лиственных и хвойных лесах, в парках и садах, часто на древесной щепе. В Европе широко распространён и довольно обычен.",
+      "cap": "Шляпка 5–15 см в диаметре, сначала округлая или колокольчатая, затем выпуклая и в конце распростёртая, иногда с низким широким бугорком. Её бледная охристо-кремовая или светло-бурая поверхность покрыта торчащими острыми бурыми или тёмно-бурыми бородавками, которые легко отпадают, оставляя светлые следы; они гуще всего в центре и реже к краю. На краю часто свисают беловатые обрывки покрывала.",
+      "hymenium": "Пластинки свободные, очень частые и тонкие, белые или бледно-кремовые, у ножки часто вильчато разветвлённые. Край пластинок тонко бахромчатый.",
+      "stipe": "Ножка длиной 5–12 см и толщиной 0,5–1,5 см, цилиндрическая, с утолщённым, иногда окаймлённым клубневидным основанием шириной до 2,5 см. Она несёт крупное плёнчатое свисающее кольцо, белое сверху и с бурыми бородавчатыми чешуйками на нижней стороне и по краю. Выше кольца ножка гладкая, беловатая или кремовая, ниже покрыта буроватыми волокнистыми чешуйками цвета шляпки.",
+      "flesh": "Мякоть белая, на срезе не меняет цвета. Запах неприятный, его часто сравнивают с запахом светильного газа или резины, вкус невыразительный.",
+      "sporePrint": "Споровый порошок белый. Споры гладкие, узкоэллипсоидные или цилиндрические, 6,5–11 × 2–3,5 мкм.",
+      "habitat": "Сапротроф, растёт одиночно или группами на богатой почве и в лиственной или хвойной подстилке в лиственных и хвойных лесах, у дорог, в парках и садах, часто на древесной щепе. Плодоносит с августа по ноябрь, чаще всего в сентябре и октябре.",
+      "uses": "Ядовит. После его употребления и последующего приёма алкоголя развивалась непереносимость алкоголя, сходная с вызываемой коприном; сообщалось также о расстройствах пищеварения с рвотой и диареей.",
+      "confusion": "Гриб-зонтик пёстрый (Macrolepiota procera) гораздо крупнее, со шляпкой до 30 см, покрытой плоскими бурыми чешуйками вместо торчащих бородавок, высокой ножкой со змеевидным узором и толстым подвижным двойным кольцом; это превосходный съедобный гриб. Гриб-зонтик краснеющий (Chlorophyllum rhacodes) имеет шляпку с грубыми отстающими плоскими чешуйками, гладкую ножку с подвижным кольцом и мякоть, которая на срезе становится оранжево-красной; он съедобен с осторожностью. Мухомор пантерный (Amanita pantherina) имеет бурую шляпку с белыми плоскими хлопьями покрывала, рубчатый край, гладкое кольцо без бурых чешуек и окаймлённый клубень; он ядовит. Мухомор серо-розовый (Amanita rubescens) имеет на шляпке тусклые серо-розовые остатки покрывала, рубчатое кольцо и мякоть, краснеющую в местах повреждения; он съедобен с осторожностью. Лепиота коричнево-красная (Lepiota brunneoincarnata) гораздо мельче, со шляпкой 2–5 см с розовато-бурыми чешуйками и лишь кольцевой зоной на ножке; она смертельно ядовита.",
+      "notes": "Светлая шляпка с торчащими острыми бурыми бородавками, частые белые свободные пластинки, крупное кольцо с бурыми чешуйками снизу и неприятный, похожий на газ запах вместе позволяют надёжно его определить. Большинство европейских находок приходится на период с августа по ноябрь, с пиком в сентябре и октябре.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9B%D0%B5%D0%BF%D0%B8%D0%BE%D1%82%D0%B0_%D1%88%D0%B5%D1%80%D0%BE%D1%85%D0%BE%D0%B2%D0%B0%D1%82%D0%B0%D1%8F",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "лепиота шероховатая"
+    },
+    "sk": {
+      "description": "Stredne veľká až veľká bedlička, ktorej svetlo okrovo krémový až béžový klobúk husto pokrývajú vztýčené, špicaté, hnedé, ihlanovité bradavice, najtmavšie a najhustejšie v strede. Lupene sú biele, husté a voľné a hlúbik nesie veľký, previsnutý, blanitý prsteň, ktorý je hore biely a na spodnej strane a okraji má hnedé šupiny. Rastie na zemi v listnatých aj ihličnatých lesoch, v parkoch a záhradách a často na mulči z drevnej štiepky. V Európe je rozšírená a dosť hojná.",
+      "cap": "Klobúk má priemer 5–15 cm, spočiatku je guľovitý až zvoncovitý, potom vypuklý a napokon rozložený, niekedy s nízkym, širokým hrbolom. Jeho svetlo okrovo krémový až béžový povrch pokrývajú vztýčené, špicaté, hnedé až tmavohnedé bradavice, ktoré ľahko odpadávajú a zanechávajú svetlé jazvy; najhustejšie sú v strede, k okraju redšie. Na okraji často visia belavé zvyšky závoja.",
+      "hymenium": "Lupene sú voľné, veľmi husté a tenké, biele až svetlokrémové, pri hlúbiku často vidlicovito rozvetvené. Ich ostrie je jemne strapkaté.",
+      "stipe": "Hlúbik je 5–12 cm dlhý a 0,5–1,5 cm hrubý, valcovitý, so zhrubnutou, niekedy obrúbenou hľuzovitou bázou širokou až 2,5 cm. Nesie veľký, blanitý, previsnutý prsteň, ktorý je hore biely a na spodnej strane a okraji má hnedé, bradavicovité šupiny. Nad prsteňom je hlúbik hladký, belavý až krémový, pod ním pokrytý hnedastými vláknitými šupinami farby klobúka.",
+      "flesh": "Dužina je biela a na reze nemení farbu. Má nepríjemnú vôňu, často prirovnávanú k svietiplynu alebo gume, chuť nie je výrazná.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú hladké, úzko elipsoidné až valcovité, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Je saprotrof a rastie jednotlivo alebo v skupinách na pôde bohatej na živiny a v listovej či ihličnatej hrabanke v listnatých aj ihličnatých lesoch, popri cestách, v parkoch a záhradách a často na mulči z drevnej štiepky. Plodnice tvorí od augusta do novembra, najčastejšie v septembri a októbri.",
+      "uses": "Jedovatá. Po jej zjedení a následnom pití alkoholu sa objavila neznášanlivosť alkoholu podobná tej, ktorú vyvoláva koprín, a boli hlásené aj žalúdočné ťažkosti so zvracaním a hnačkou.",
+      "confusion": "Bedľa vysoká (Macrolepiota procera) je oveľa väčšia, má klobúk až 30 cm s plochými hnedými šupinami namiesto vztýčených bradavíc, vysoký hadovito vzorovaný hlúbik a hrubý, posuvný dvojitý prsteň; je to výborná jedlá huba. Bedľa červenejúca (Chlorophyllum rhacodes) má klobúk s hrubými, odstávajúcimi plochými šupinami, hladký hlúbik s posuvným prsteňom a dužinu, ktorá na reze oranžovočervenie; je jedlá s opatrnosťou. Muchotrávka tigrovaná (Amanita pantherina) má hnedý klobúk s bielymi plochými zvyškami závoja, ryhovaný okraj, hladký prsteň bez hnedých šupín a hľuzu s lemom; je jedovatá. Muchotrávka červenkastá (Amanita rubescens) má na klobúku matné ružovosivé zvyšky závoja, ryhovaný prsteň a dužinu, ktorá na mieste poranenia červenie; je jedlá s opatrnosťou. Bedlička hnedoružová (Lepiota brunneoincarnata) je oveľa menšia, s klobúkom 2–5 cm s ružovohnedými šupinami a na hlúbiku má len prsteňovú zónu; je smrteľne jedovatá.",
+      "notes": "Svetlý klobúk pokrytý vztýčenými, špicatými hnedými bradavicami, husté biele voľné lupene, veľký prsteň s hnedými šupinami na spodnej strane a nepríjemná vôňa pripomínajúca plyn ju spolu spoľahlivo určujú. Väčšina európskych nálezov pochádza z obdobia od augusta do novembra, s vrcholom v septembri a októbri.",
+      "names": [],
+      "sourceUrls": [
+        "https://sk.wikipedia.org/wiki/Bedli%C4%8Dka_ostro%C5%A1upinat%C3%A1",
+        "https://www.wikidata.org/wiki/Q922887"
+      ],
+      "label": "bedlička ostrošupinatá"
+    },
+    "sl": {
+      "description": "Srednje velika do velika goba iz družine kukmaric, katere svetlo okrasto kremast do bledo rjav klobuk gosto pokrivajo pokončne, koničaste, rjave, piramidaste bradavice, najtemnejše in najgostejše na sredini. Lističi so beli, gosti in prosti, bet pa nosi velik, viseč, kožnat obroček, ki je zgoraj bel, na spodnji strani in robu pa ima rjave luske. Raste na tleh v listnatih in iglastih gozdovih, v parkih in vrtovih ter pogosto na zastirki iz lesnih sekancev. V Evropi je razširjena in dokaj pogosta.",
+      "cap": "Klobuk meri 5–15 cm v premeru, sprva je kroglast do zvonast, nato izbočen in nazadnje razprostrt, včasih z nizko, široko grbo. Njegovo svetlo okrasto kremasto do bledo rjavo površino pokrivajo pokončne, koničaste, rjave do temno rjave bradavice, ki zlahka odpadejo in pustijo svetle brazgotine; najgostejše so na sredini, proti robu redkejše. Na robu pogosto visijo belkasti ostanki zastiralca.",
+      "hymenium": "Lističi so prosti, zelo gosti in tanki, beli do svetlo kremasti, ob betu pogosto vilasto razcepljeni. Njihovi robovi so drobno resasti.",
+      "stipe": "Bet je dolg 5–12 cm in debel 0,5–1,5 cm, valjast, z odebeljenim, včasih obrobljenim gomoljastim dnom, širokim do 2,5 cm. Nosi velik, kožnat, viseč obroček, ki je zgoraj bel, na spodnji strani in robu pa ima rjave, bradavicam podobne luske. Nad obročkom je bet gladek, belkast do kremast, pod njim pa ga pokrivajo rjavkaste vlaknaste luske barve klobuka.",
+      "flesh": "Meso je belo in na prerezu ne spremeni barve. Ima neprijeten vonj, ki ga pogosto primerjajo s svetilnim plinom ali gumo, okus ni izrazit.",
+      "sporePrint": "Trosni prah je bel. Trosi so gladki, ozko elipsoidni do valjasti, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Je saprotrof in raste posamič ali v skupinah na s hranili bogatih tleh in v listnem ali iglastem opadu v listnatih in iglastih gozdovih, ob poteh, v parkih in vrtovih ter pogosto na zastirki iz lesnih sekancev. Trosnjake razvija od avgusta do novembra, najpogosteje septembra in oktobra.",
+      "uses": "Strupena. Po zaužitju in poznejšem pitju alkohola se je pojavila nestrpnost do alkohola, podobna tisti, ki jo povzroča koprin, poročali pa so tudi o želodčnih težavah z bruhanjem in drisko.",
+      "confusion": "Orjaški dežnik (Macrolepiota procera) je veliko večji, ima klobuk do 30 cm s ploščatimi rjavimi luskami namesto pokončnih bradavic, visok bet s kačastim vzorcem in debel, premičen dvojni obroček; je odlična užitna goba. Rdečeča zelenolistka (Chlorophyllum rhacodes) ima klobuk z grobimi, štrlečimi ploščatimi luskami, gladek bet s premičnim obročkom in meso, ki na prerezu postane oranžno rdeče; je pogojno užitna. Panterjeva mušnica (Amanita pantherina) ima rjav klobuk z belimi, ploščatimi ostanki ovoja, progast rob, gladek obroček brez rjavih lusk in gomolj z obrobkom; je strupena. Rdečkasta mušnica (Amanita rubescens) ima na klobuku motne rožnato sive ostanke ovoja, progast obroček in meso, ki na poškodovanih mestih pordeči; je pogojno užitna. Mesnorjavi dežniček (Lepiota brunneoincarnata) je veliko manjši, s klobukom 2–5 cm z rožnato rjavimi luskami, na betu pa ima le obročkasto cono; je smrtno strupen.",
+      "notes": "Svetel klobuk, pokrit s pokončnimi, koničastimi rjavimi bradavicami, gosti beli prosti lističi, velik obroček z rjavimi luskami na spodnji strani in neprijeten vonj po plinu jo skupaj zanesljivo opredeljujejo. Večina evropskih najdb je med avgustom in novembrom, z vrhuncem septembra in oktobra.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+        "https://sl.wikipedia.org/wiki/Hrapava_trnovka"
+      ],
+      "label": "hrapava trnovka"
+    },
+    "sr": {
+      "description": "Средње велика до велика гљива из породице печурки, чији светло окерасто-крем до светлосмеђ шешир густо прекривају усправне, шиљасте, смеђе, пирамидалне брадавице, најтамније и најгушће у средини. Листићи су бели, густи и слободни, а дршка носи велик, висећи, опнасти прстен који је одозго бео, а са доње стране и на ивици има смеђе љуспе. Расте на тлу у листопадним и четинарским шумама, у парковима и баштама и често на малчу од дрвне сечке. У Европи је распрострањена и прилично честа.",
+      "cap": "Шешир је пречника 5–15 cm, у почетку лоптаст до звонаст, затим испупчен и најзад раширен, понекад са ниском, широком грбом. Његову светло окерасто-крем до светлосмеђу површину прекривају усправне, шиљасте, смеђе до тамносмеђе брадавице које лако отпадају и остављају светле ожиљке; најгушће су у средини, ка ивици ређе. На ивици често висе беличасти остаци вела.",
+      "hymenium": "Листићи су слободни, веома густи и танки, бели до светло крем, уз дршку често рачвасти. Сечива су им фино ресаста.",
+      "stipe": "Дршка је дуга 5–12 cm и дебела 0,5–1,5 cm, ваљкаста, са задебљалом, понекад обрубљеном кртоластом основом широком до 2,5 cm. Носи велик, опнасти, висећи прстен који је одозго бео, а са доње стране и на ивици има смеђе љуспе налик брадавицама. Изнад прстена дршка је глатка, беличаста до крем, а испод њега прекривена смеђкастим влакнастим љуспама боје шешира.",
+      "flesh": "Месо је бело и на пресеку не мења боју. Има непријатан мирис који се често пореди са светлећим гасом или гумом, а укус није изражен.",
+      "sporePrint": "Отисак спора је бео. Споре су глатке, уско елипсоидне до ваљкасте, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Сапротроф је и расте појединачно или у групама на тлу богатом хранљивим материјама и у листинцу или четинама у листопадним и четинарским шумама, поред путева, у парковима и баштама и често на малчу од дрвне сечке. Плодоноси од августа до новембра, најчешће у септембру и октобру.",
+      "uses": "Отровна. Након једења и каснијег пијења алкохола јавила се нетолеранција на алкохол слична оној коју изазива коприн, а забележене су и желудачне тегобе са повраћањем и проливом.",
+      "confusion": "Сунчаница (Macrolepiota procera) много је већа, има шешир до 30 cm са пљоснатим смеђим љуспама уместо усправних брадавица, висока дршка са змијоликом шаром и дебео, покретан двоструки прстен; одлична је јестива гљива. Сунчаница са љуштуром (Chlorophyllum rhacodes) има шешир са грубим, одстојећим пљоснатим љуспама, глатку дршку са покретним прстеном и месо које на пресеку постаје наранџастоцрвено; јестива је уз опрез. Пантеровка (Amanita pantherina) има смеђ шешир са белим, пљоснатим остацима овоја, избраздану ивицу, гладак прстен без смеђих љуспи и кртолу са обрубом; отровна је. Бисеровка (Amanita rubescens) има на шеширу мутне ружичастосиве остатке овоја, избраздан прстен и месо које на оштећеним местима црвени; јестива је уз опрез. Lepiota brunneoincarnata много је мања, са шеширом од 2–5 cm са ружичастосмеђим љуспама, а на дршци има само зону прстена; смртно је отровна.",
+      "notes": "Светао шешир прекривен усправним, шиљастим смеђим брадавицама, густи бели слободни листићи, велик прстен са смеђим љуспама са доње стране и непријатан мирис налик гасу заједно је поуздано одређују. Већина европских налаза пада у период од августа до новембра, са врхунцем у септембру и октобру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor till stor fjällskivling vars blekt ockrakrämfärgade till ljusbruna hatt är tätt besatt med upprätta, spetsiga, bruna, pyramidformade vårtor, mörkast och tätast i mitten. Skivorna är vita, täta och fria, och foten bär en stor, hängande, hinnaktig ring som är vit ovanpå och har bruna fjäll på undersidan och kanten. Den växer på marken i löv- och barrskog, i parker och trädgårdar och ofta på flis. I Europa är den vida spridd och ganska vanlig.",
+      "cap": "Hatten är 5–15 cm bred, först rundad till klocklik, sedan välvd och till sist utbredd, ibland med en låg, bred puckel. Den blekt ockrakrämfärgade till ljusbruna ytan är besatt med upprätta, spetsiga, bruna till mörkbruna vårtor som lätt lossnar och lämnar ljusa ärr; de sitter tätast i mitten och glesare mot kanten. I kanten hänger ofta vitaktiga hyllerester.",
+      "hymenium": "Skivorna är fria, mycket täta och tunna, vita till blekt krämfärgade och ofta gaffelgrenade vid foten. Eggen är fint fransad.",
+      "stipe": "Foten är 5–12 cm lång och 0,5–1,5 cm tjock, cylindrisk, med en förtjockad, ibland kantad knölformig bas upp till 2,5 cm bred. Den bär en stor, hinnaktig, hängande ring som är vit ovanpå och har bruna, vårtlika fjäll på undersidan och kanten. Ovanför ringen är foten slät och vitaktig till krämfärgad, nedanför täckt av brunaktiga, trådiga fjäll i hattens färg.",
+      "flesh": "Köttet är vitt och ändrar inte färg i snitt. Det luktar obehagligt, ofta jämfört med stadsgas eller gummi, och smaken är inte utmärkande.",
+      "sporePrint": "Sporpulvret är vitt. Sporerna är släta, smalt ellipsoida till cylindriska, 6,5–11 × 2–3,5 µm.",
+      "habitat": "Den är en saprotrof som växer ensam eller i grupper på näringsrik mark och i löv- eller barrförna i löv- och barrskog, längs stigar, i parker och trädgårdar och ofta på flis. Den bildar fruktkroppar från augusti till november, oftast i september och oktober.",
+      "uses": "Giftig. Förtäring följd av alkohol har gett en alkoholöverkänslighet liknande den som koprin orsakar, och magbesvär med kräkningar och diarré har också rapporterats.",
+      "confusion": "Stolt fjällskivling (Macrolepiota procera) är mycket större, med en hatt upp till 30 cm med platta bruna fjäll i stället för upprätta vårtor, en hög fot med ormskinnsmönster och en tjock, förskjutbar dubbel ring; den är en utmärkt matsvamp. Rodnande fjällskivling (Chlorophyllum rhacodes) har en hatt med grova, utstående platta fjäll, en slät fot med förskjutbar ring och kött som blir orangerött i snitt; den är ätlig med försiktighet. Panterflugsvamp (Amanita pantherina) har en brun hatt med vita, platta hylleflagor, en strimmig kant, en slät ring utan bruna fjäll och en kantad knöl; den är giftig. Rodnande flugsvamp (Amanita rubescens) har matta rosagrå hyllerester på hatten, en strimmig ring och kött som rodnar där det skadas; den är ätlig med försiktighet. Bandad giftfjällskivling (Lepiota brunneoincarnata) är mycket mindre, med en hatt på 2–5 cm med rosabruna fjäll och bara en ringzon på foten; den är dödligt giftig.",
+      "notes": "Den ljusa hatten med upprätta, spetsiga bruna vårtor, de täta vita fria skivorna, den stora ringen med bruna fjäll på undersidan och den obehagliga, gasliknande lukten kännetecknar den tillsammans säkert. De flesta europeiska fynd görs mellan augusti och november, med en topp i september och oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Sp%C3%A4rrfj%C3%A4llskivling",
+        "https://api.gbif.org/v1/species/5243011/vernacularNames"
+      ],
+      "label": "spärrfjällskivling"
+    },
+    "tr": {
+      "description": "Açık okra-krem ile devetüyü arasında değişen şapkası, ortada en koyu ve en sık olan dik, sivri, kahverengi, piramit biçimli siğillerle yoğun biçimde kaplı orta ile büyük boy bir mantar. Lamelleri beyaz, sık ve serbesttir; sapında üstü beyaz, alt yüzü ve kenarı kahverengi pullu, büyük, sarkık, zarsı bir halka bulunur. Yaprak döken ve iğne yapraklı ormanlarda, park ve bahçelerde, sıklıkla da odun yongası malçı üzerinde toprakta yetişir. Avrupa'da yaygındır ve oldukça sık görülür.",
+      "cap": "Şapka 5–15 cm çapındadır; önce yuvarlak ile çan biçimli arasındadır, sonra dışbükey, en sonunda yayvan olur, bazen alçak ve geniş bir tümseği vardır. Açık okra-krem ile devetüyü arasındaki yüzeyi, kolayca dökülüp açık renkli izler bırakan dik, sivri, kahverengi ile koyu kahverengi siğillerle kaplıdır; siğiller ortada en sık, kenara doğru daha seyrektir. Kenarda çoğu zaman beyazımsı örtü kalıntıları sarkar.",
+      "hymenium": "Lameller serbest, çok sık ve incedir; beyaz ile soluk krem arasındadır ve sapa yakın yerde çoğunlukla çatallanır. Kenarları ince saçaklıdır.",
+      "stipe": "Sap 5–12 cm uzunluğunda ve 0,5–1,5 cm kalınlığındadır; silindiriktir, tabanı kalınlaşmış, bazen kenarlı ve en çok 2,5 cm genişliğinde yumrumsudur. Üstü beyaz, alt yüzü ve kenarı kahverengi, siğil benzeri pullu, büyük, zarsı, sarkık bir halka taşır. Halkanın üstünde sap düz, beyazımsı ile krem arasındadır; altında ise şapka renginde kahverengimsi, lifli pullarla kaplıdır.",
+      "flesh": "Eti beyazdır ve kesildiğinde renk değiştirmez. Kokusu hoş değildir, çoğu zaman havagazına ya da kauçuğa benzetilir; tadı belirgin değildir.",
+      "sporePrint": "Spor izi beyazdır. Sporlar düz, dar elipsoit ile silindirik arasında, 6,5–11 × 2–3,5 µm'dir.",
+      "habitat": "Saprotroftur; yaprak döken ve iğne yapraklı ormanlarda, patika kenarlarında, park ve bahçelerde besince zengin toprakta ve yaprak ya da iğne döküntüsünde, sıklıkla da odun yongası malçı üzerinde tek tek ya da gruplar hâlinde yetişir. Ağustostan kasıma kadar, en çok eylül ve ekimde meyve verir.",
+      "uses": "Zehirlidir. Yendikten sonra alkol alındığında koprinin yol açtığına benzer bir alkol intoleransı görülmüş, ayrıca kusma ve ishalle seyreden mide-bağırsak şikâyetleri de bildirilmiştir.",
+      "confusion": "Şemsiye mantarı (Macrolepiota procera) çok daha büyüktür; şapkası 30 cm'ye kadar ulaşır ve dik siğiller yerine yassı kahverengi pullarla kaplıdır, sapı uzun ve yılan derisi desenlidir, halkası kalın, kaydırılabilir ve çift katlıdır; mükemmel bir yenen mantardır. Kızaran şemsiye mantarı (Chlorophyllum rhacodes) iri, kalkık, yassı pullu bir şapkaya, kaydırılabilir halkalı düz bir sapa ve kesildiğinde turuncu-kırmızıya dönen ete sahiptir; dikkatle yenebilir. Panter mantarı (Amanita pantherina) beyaz, yassı örtü pulcuklarıyla bezeli kahverengi bir şapkaya, çizgili bir kenara, kahverengi pulları olmayan düz bir halkaya ve kenarlı bir yumruya sahiptir; zehirlidir. Kızaran gelin mantarı (Amanita rubescens) şapkasında mat pembemsi-gri örtü kalıntıları, çizgili bir halka ve zedelendiği yerde kızaran bir et taşır; dikkatle yenebilir. Ölümcül pullu mantar (Lepiota brunneoincarnata) çok daha küçüktür; şapkası 2–5 cm'dir ve pembemsi kahverengi pulludur, sapında yalnızca bir halka bölgesi vardır; ölümcül zehirlidir.",
+      "notes": "Dik, sivri kahverengi siğillerle kaplı açık renkli şapka, sık, beyaz, serbest lameller, alt yüzü kahverengi pullu büyük halka ve hoş olmayan, gaz benzeri koku birlikte bu türü güvenle tanıtır. Avrupa kayıtlarının çoğu ağustos ile kasım arasındadır ve eylül ile ekimde zirve yapar.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Середній або великий гриб, чий блідий вохристо-кремовий або світло-бурий капелюшок густо вкритий стирчащими, гострими, бурими пірамідальними бородавками, найтемнішими й найгустішими в центрі. Пластинки білі, часті й вільні, а ніжка має велике звисле плівчасте кільце, біле зверху і з бурими лусочками на нижньому боці та по краю. Росте на землі в листяних і хвойних лісах, у парках і садах, часто на деревній трісці. У Європі широко поширений і досить звичайний.",
+      "cap": "Капелюшок 5–15 см у діаметрі, спочатку округлий або дзвоникуватий, згодом опуклий і зрештою розпростертий, іноді з низьким широким горбком. Його блідо вохристо-кремова або світло-бура поверхня вкрита стирчащими гострими бурими або темно-бурими бородавками, що легко відпадають, залишаючи світлі сліди; вони найгустіші в центрі й рідші до краю. На краю часто звисають білуваті клапті покривала.",
+      "hymenium": "Пластинки вільні, дуже часті й тонкі, білі або блідо-кремові, біля ніжки часто вилчасто розгалужені. Край пластинок тонко бахромчастий.",
+      "stipe": "Ніжка завдовжки 5–12 см і завтовшки 0,5–1,5 см, циліндрична, з потовщеною, іноді облямованою бульбоподібною основою завширшки до 2,5 см. Вона має велике плівчасте звисле кільце, біле зверху і з бурими бородавчастими лусочками на нижньому боці та по краю. Вище кільця ніжка гладенька, білувата або кремова, нижче вкрита буруватими волокнистими лусочками кольору капелюшка.",
+      "flesh": "М’якуш білий, на зрізі не змінює кольору. Запах неприємний, його часто порівнюють із запахом світильного газу або гуми, смак невиразний.",
+      "sporePrint": "Спорова маса біла. Спори гладенькі, вузькоеліпсоїдні або циліндричні, 6,5–11 × 2–3,5 мкм.",
+      "habitat": "Сапротроф, росте поодинці або групами на багатому ґрунті та в листяній або хвойній підстилці в листяних і хвойних лісах, біля доріг, у парках і садах, часто на деревній трісці. Плодоносить із серпня по листопад, найчастіше у вересні та жовтні.",
+      "uses": "Отруйний. Після його вживання й подальшого прийому алкоголю розвивалася непереносимість алкоголю, подібна до спричиненої коприном; повідомлялося також про розлади травлення з блюванням і діареєю.",
+      "confusion": "Гриб-зонтик великий (Macrolepiota procera) значно більший, із капелюшком до 30 см, вкритим пласкими бурими лусками замість стирчащих бородавок, високою ніжкою зі зміїним візерунком і товстим рухомим подвійним кільцем; це чудовий їстівний гриб. Гриб-зонтик червоніючий (Chlorophyllum rhacodes) має капелюшок із грубими відстовбурченими пласкими лусками, гладеньку ніжку з рухомим кільцем і м’якуш, який на зрізі стає оранжево-червоним; він їстівний з обережністю. Мухомор пантерний (Amanita pantherina) має бурий капелюшок із білими пласкими пластівцями покривала, рубчастий край, гладеньке кільце без бурих лусочок і облямовану бульбу; він отруйний. Мухомор сіро-рожевий (Amanita rubescens) має на капелюшку тьмяні сіро-рожеві залишки покривала, рубчасте кільце і м’якуш, що червоніє в місцях пошкодження; він їстівний з обережністю. Лепіота коричнево-червонувата (Lepiota brunneoincarnata) значно менша, із капелюшком 2–5 см із рожевувато-бурими лусочками та лише кільцевою зоною на ніжці; вона смертельно отруйна.",
+      "notes": "Світлий капелюшок зі стирчащими гострими бурими бородавками, часті білі вільні пластинки, велике кільце з бурими лусочками знизу та неприємний, схожий на газ запах разом дають змогу надійно його визначити. Більшість європейських знахідок припадає на період із серпня по листопад, із піком у вересні та жовтні.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "中型至大型的菌類，菌蓋淡赭奶油色至淺黃褐色，密布直立、尖銳、褐色的金字塔形疣突，疣突在中央最深最密。菌褶白色、密、離生，菌柄上有大型下垂的膜質菌環，上面白色，下面及邊緣有褐色鱗片。生於闊葉林和針葉林、公園和庭園的地上，也常見於木屑覆蓋物上。在歐洲分布廣泛，相當常見。",
+      "cap": "菌蓋直徑5–15 cm，初為圓形至鐘形，後呈凸鏡形，最後平展，有時具低而寬的突起。淡赭奶油色至淺黃褐色的表面覆有直立、尖銳的褐色至暗褐色疣突，疣突易脫落並留下淺色痕跡；疣突在中央最密，向邊緣漸疏。菌蓋邊緣常懸掛白色的菌幕殘片。",
+      "hymenium": "菌褶離生，極密而薄，白色至淡奶油色，近菌柄處常分叉。褶緣具細緣毛。",
+      "stipe": "菌柄長5–12 cm，粗0.5–1.5 cm，圓柱形，基部膨大呈球莖狀，有時具邊緣，寬可達2.5 cm。菌柄上有大型膜質下垂的菌環，上面白色，下面及邊緣有疣狀褐色鱗片。菌環以上的菌柄平滑，白色至奶油色；以下覆有與菌蓋同色的褐色纖維狀鱗片。",
+      "flesh": "菌肉白色，切開後不變色。氣味令人不快，常被比作煤氣或橡膠，味道無特別之處。",
+      "sporePrint": "孢子印白色。孢子光滑，窄橢圓形至圓柱形，6.5–11 × 2–3.5 µm。",
+      "habitat": "腐生菌，單生或群生於闊葉林和針葉林、路旁、公園和庭園的肥沃土壤及落葉或落針層上，也常見於木屑覆蓋物上。8月至11月發生，以9月和10月最多。",
+      "uses": "有毒。食用後再飲酒曾引起類似鬼傘素（coprine）所致的酒精不耐反應，也有伴隨嘔吐和腹瀉的腸胃不適報告。",
+      "confusion": "高大環柄菇（Macrolepiota procera）體型大得多，菌蓋可達30 cm，覆有扁平的褐色鱗片而非直立的疣突，菌柄高並有蛇皮狀花紋，菌環厚、可移動、雙層；是優良的食用菌。裂皮大環柄菇（Chlorophyllum rhacodes）菌蓋有粗糙翹起的扁平鱗片，菌柄平滑，菌環可移動，菌肉切開後變橙紅色；需謹慎食用。豹斑鵝膏（Amanita pantherina）菌蓋褐色，上有白色扁平的菌幕碎片，邊緣有條紋，菌環平滑而無褐色鱗片，基部有具邊緣的球莖；有毒。赭紅鵝膏（Amanita rubescens）菌蓋上有暗淡的粉灰色菌幕殘片，菌環有條紋，菌肉受傷處變紅；需謹慎食用。肉褐鱗環柄菇（Lepiota brunneoincarnata）小得多，菌蓋2–5 cm，具粉褐色鱗片，菌柄上只有環帶；劇毒致命。",
+      "notes": "淡色菌蓋上覆有直立尖銳的褐色疣突、密而白色的離生菌褶、下面有褐色鱗片的大型菌環，以及似煤氣的難聞氣味，綜合這些特徵即可可靠辨認。歐洲的記錄大多在8月至11月之間，以9月和10月為高峰。",
+      "names": [],
+      "sourceUrls": [
+        "https://taicol.tw/zh-hant/taxon/t0041398"
+      ],
+      "label": "銳鱗環柄菇"
+    },
+    "zh-hans": {
+      "description": "中型至大型的菌类，菌盖淡赭奶油色至浅黄褐色，密布直立、尖锐、褐色的金字塔形疣突，疣突在中央最深最密。菌褶白色、密、离生，菌柄上有大型下垂的膜质菌环，上面白色，下面及边缘有褐色鳞片。生于阔叶林和针叶林、公园和庭园的地上，也常见于木屑覆盖物上。在欧洲分布广泛，相当常见。",
+      "cap": "菌盖直径5–15 cm，初为圆形至钟形，后呈凸镜形，最后平展，有时具低而宽的突起。淡赭奶油色至浅黄褐色的表面覆有直立、尖锐的褐色至暗褐色疣突，疣突易脱落并留下浅色痕迹；疣突在中央最密，向边缘渐疏。菌盖边缘常悬挂白色的菌幕残片。",
+      "hymenium": "菌褶离生，极密而薄，白色至淡奶油色，近菌柄处常分叉。褶缘具细缘毛。",
+      "stipe": "菌柄长5–12 cm，粗0.5–1.5 cm，圆柱形，基部膨大呈球茎状，有时具边缘，宽可达2.5 cm。菌柄上有大型膜质下垂的菌环，上面白色，下面及边缘有疣状褐色鳞片。菌环以上的菌柄平滑，白色至奶油色；以下覆有与菌盖同色的褐色纤维状鳞片。",
+      "flesh": "菌肉白色，切开后不变色。气味令人不快，常被比作煤气或橡胶，味道无特别之处。",
+      "sporePrint": "孢子印白色。孢子光滑，窄椭圆形至圆柱形，6.5–11 × 2–3.5 µm。",
+      "habitat": "腐生菌，单生或群生于阔叶林和针叶林、路旁、公园和庭园的肥沃土壤及落叶或落针层上，也常见于木屑覆盖物上。8月至11月发生，以9月和10月最多。",
+      "uses": "有毒。食用后再饮酒曾引起类似鬼伞素（coprine）所致的酒精不耐反应，也有伴随呕吐和腹泻的肠胃不适报告。",
+      "confusion": "高大环柄菇（Macrolepiota procera）体型大得多，菌盖可达30 cm，覆有扁平的褐色鳞片而非直立的疣突，菌柄高并有蛇皮状花纹，菌环厚、可移动、双层；是优良的食用菌。Chlorophyllum rhacodes菌盖有粗糙翘起的扁平鳞片，菌柄平滑，菌环可移动，菌肉切开后变橙红色；需谨慎食用。Amanita pantherina菌盖褐色，上有白色扁平的菌幕碎片，边缘有条纹，菌环平滑而无褐色鳞片，基部有具边缘的球茎；有毒。Amanita rubescens菌盖上有暗淡的粉灰色菌幕残片，菌环有条纹，菌肉受伤处变红；需谨慎食用。Lepiota brunneoincarnata小得多，菌盖2–5 cm，具粉褐色鳞片，菌柄上只有环带；剧毒致命。",
+      "notes": "淡色菌盖上覆有直立尖锐的褐色疣突、密而白色的离生菌褶、下面有褐色鳞片的大型菌环，以及似煤气的难闻气味，综合这些特征即可可靠辨认。欧洲的记录大多在8月至11月之间，以9月和10月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus asper",
+      "author": "Pers.",
+      "year": 1793,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Amanita aspera",
+      "author": "(Pers.) Pers.",
+      "year": 1800,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lepiota aspera",
+      "author": "(Pers.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Amplariella aspera",
+      "author": "(Pers.) E.-J. Gilbert",
+      "year": 1940,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Cystolepiota aspera",
+      "author": "(Pers.) Bon",
+      "year": 1978,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus acutesquamosus",
+      "author": "Weinm.",
+      "year": 1824,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lepiota acutesquamosa",
+      "author": "(Weinm.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Echinoderma acutesquamosum",
+      "author": "(Weinm.) Bon",
+      "year": 1993,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus friesii",
+      "author": "Lasch",
+      "year": 1828,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lepiota friesii",
+      "author": "(Lasch) Quél.",
+      "year": 1872,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Cystolepiota friesii",
+      "author": "(Lasch) Bon",
+      "year": 1977,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Echinoderma friesii",
+      "author": "(Lasch) Bon",
+      "year": 1993,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus mariae",
+      "author": "Klotzsch",
+      "year": 1832,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus elvensis",
+      "author": "Berk. & Broome",
+      "year": 1865,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Fungus elvensis",
+      "author": "(Berk. & Broome) Kuntze",
+      "year": 1898,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Psalliota elvensis",
+      "author": "(Berk. & Broome) P. Larsen",
+      "year": 1931,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 328,
+  "citation": "Docums Mycol. 21(no. 82): 62 (1991)"
 }
 ];

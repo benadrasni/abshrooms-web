@@ -1419,5 +1419,8 @@ export const TAXA = {
   },
   Cuphophyllus: {
     rank: "genus"
+  },
+  Echinoderma: {
+    rank: "genus"
   }
 };
