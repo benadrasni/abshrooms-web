@@ -326525,5 +326525,1881 @@ export const CATALOG = [
   "reserved": false,
   "id": 323,
   "citation": "Fl. mycol. France (Paris): 464 (1888)"
+},
+{
+  "name": "Tapinella panuoides",
+  "author": "(Fr.) E.-J. Gilbert",
+  "family": "Tapinellaceae",
+  "genus": "Tapinella",
+  "order": "Boletales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Boletales",
+    "Tapinellaceae",
+    "Tapinella"
+  ],
+  "summary": [
+    "Boletales",
+    "Tapinellaceae",
+    "Tapinella"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 2.0,
+  "capTo": 10.0,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "čechratka sklepní",
+    "da": "tømmer-viftesvamp",
+    "de": "Muschelkrempling",
+    "en": "oyster rollrim",
+    "es": "falsa ostra de pino",
+    "et": "lehvikvahelik",
+    "fi": "vinokaspulkkosieni",
+    "fr": "paxille faux-panus",
+    "he": "שרועית אפרכסית",
+    "hu": "nyeletlen cölöpgomba",
+    "ja": "イチョウタケ",
+    "ko": "은행잎버섯",
+    "lt": "vėduoklinė storalūpė",
+    "lv": "kamoleņu mietene",
+    "nl": "Ongesteelde krulzoom",
+    "no": "huspluggsopp",
+    "pl": "ponurnik bocznotrzonowy",
+    "ru": "тапинелла панусовидная",
+    "sk": "čechračka lastúrovitá",
+    "sl": "školjkasti podvihanec",
+    "sv": "källarkantarell",
+    "uk": "свинуха підземна"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "čechratice sklepní"
+    ],
+    "da": [],
+    "de": [
+      "Gemeiner Muschelkrempling"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "paxille faux-pleurote"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "vėduoklinė meškutė"
+    ],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "ponurnik niekształtny"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "шахтный гриб"
+    ],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=253796",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=253796",
+      "https://api.gbif.org/v1/species/5244293",
+      "https://www.wikidata.org/wiki/Q2714637",
+      "https://www.inaturalist.org/taxa/118202",
+      "https://en.wikipedia.org/wiki/Tapinella_panuoides",
+      "https://www.first-nature.com/fungi/tapinella-panuoides.php",
+      "https://www.gbif.org/species/5244293"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.wikidata.org/wiki/Q2714637",
+      "https://www.gbif.org/species/5244293"
+    ],
+    "da": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "de": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "es": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "et": [
+      "https://www.gbif.org/species/5244293",
+      "https://et.wikipedia.org/wiki/Lehvikvahelik"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.gbif.org/species/5244293",
+      "https://fi.wikipedia.org/wiki/Vinokaspulkkosieni"
+    ],
+    "fr": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "he": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.gbif.org/species/5244293",
+      "https://hu.wikipedia.org/wiki/Nyeletlen_c%C3%B6l%C3%B6pgomba"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "ko": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "lt": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "lv": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "nl": [
+      "https://www.nederlandsesoorten.nl/",
+      "https://www.gbif.org/species/5244293"
+    ],
+    "no": [
+      "https://www.gbif.org/species/5244293",
+      "https://no.wikipedia.org/wiki/Huspluggsopp"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Ponurnik_bocznotrzonowy",
+      "https://www.gbif.org/species/5244293"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "sk": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/%C5%A0koljkasti_podvihanec",
+      "https://www.gbif.org/species/5244293"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.gbif.org/species/5244293",
+      "https://sv.wikipedia.org/wiki/K%C3%A4llarkantarell"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.gbif.org/species/5244293"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-09",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_1.webp",
+      "author": "MichellePrice_CJBG",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/240277697/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_2.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/29239776/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_3.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/596440483/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/731608840/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_5.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/161856592/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Tapinella_panuoides_adrian_supplied.jpeg (from Adrian's ~/Downloads/Tapinella panuoides.jpeg on the Mac, 580765 bytes, mtime 2026-12-09 06:33 CST), 1752×2336 RGB JPEG (3:4), SHA-256 cf9af2e84d319784288c3922c95ed872f140283a9546d2ad4511a1cddd05e314, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork (x 176–1575, y 231–2146) and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_1.webp",
+      "author": "MichellePrice_CJBG",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/240277697/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_2.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29239776/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_3.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/596440483/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/731608840/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Boletales/Tapinellaceae/Tapinella_panuoides/Tapinella_panuoides_5.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161856592/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر بلا ساق، على شكل مروحة أو شكل فطر المحار، قبعته صفراء مغرية إلى بنية ذهبية ولبادية ناعمة، وخياشيمه متراصة مجعدة متشعبة كالشوكة، صفراء برتقالية، تنحدر حتى نقطة الاتصال. ينمو منفردًا أو في طبقات متراكبة كالقرميد على خشب الصنوبريات الميت، ولا سيما على جذوع وأرومات الصنوبر والتنوب، وكذلك على الخشب المصنّع في الأقبية والمناجم والمباني القديمة، حيث يسبب العفن البني. وهو منتشر في أوروبا.",
+      "cap": "يبلغ عرض القبعة 2–10 سم، وهي على شكل مروحة أو صدفة أو أذن وتتصل من الجانب، وغالبًا ما تكون في طبقات متراكبة كالقرميد. وهي مسطحة إلى منخفضة قليلًا نحو نقطة الاتصال، وتبقى حافتها ملتفة إلى الداخل مدة طويلة ثم تصبح متموجة ومفصصة. سطحها جاف ولبادي ناعم، ويصبح حرشفيًا ناعمًا مع التقدم في العمر. لونها أصفر مغري إلى بني ذهبي أو بني زيتوني، وأفتح نحو الحافة.",
+      "hymenium": "الخياشيم متراصة وضيقة وتنحدر حتى نقطة الاتصال. وهي عادة متشعبة كالشوكة ومجعدة ومتصلة بعروق مستعرضة، ولا سيما قرب القاعدة، وتنفصل بسهولة عن لحم القبعة. لونها أصفر برتقالي إلى أصفر صدئي، وتصبح أكثر بنية عند الضغط.",
+      "stipe": "لا توجد ساق، أو يوجد فقط جذع جانبي قصير عند نقطة الاتصال. وفي بعض العينات تحمل هذه القاعدة لبادًا بنفسجيًا.",
+      "flesh": "اللحم رقيق وطري وإسفنجي قليلًا، مصفر شاحب إلى كريمي مغري.",
+      "sporePrint": "طبعة الأبواغ بنية صدئية مصفرة إلى بنية مغرية. الأبواغ ملساء، إهليلجية عريضة، 4–6.5 × 3–4.5 ميكرومتر، ودكسترينية.",
+      "habitat": "رمّي على خشب الصنوبريات الميت، حيث يسبب العفن البني. ينمو منفردًا أو في مجموعات متراكبة على الأرومات والجذوع الساقطة والخشب المدفون، وأغلبه من الصنوبر والتنوب، وكذلك على الخشب المصنّع مثل العوارض والألواح ودعامات المناجم في الأقبية والمناجم والمباني القديمة. يثمر من أغسطس إلى نوفمبر، وأكثر السجلات في أكتوبر.",
+      "uses": "غير صالح للأكل. لا يُجمع للطعام.",
+      "confusion": "Tapinella atrotomentosa أكبر بكثير وأكثر لحمية، ولها ساق سميكة بنية داكنة مخملية، وتُعد سامة. Phyllotopsis nidulans برتقالي زاهٍ، قبعته مشعرة وطبعة أبواغه وردية شاحبة، وغالبًا له رائحة قوية كرائحة الملفوف المتعفن. أما Pleurotus ostreatus فقبعته ملساء رمادية إلى بنية، وخياشيمه بيضاء مائلة غير متشعبة، وطبعة أبواغه بيضاء إلى ليلكية، وهو فطر مأكول ممتاز. وPaxillus involutus له ساق مركزية وينمو على الأرض وهو مميت. وHygrophoropsis aurantiaca له أيضًا خياشيم برتقالية متشعبة، لكن له ساقًا مركزية وطبعة أبواغ بيضاء، وينمو على الأرض أو على خشب صنوبري شديد التحلل.",
+      "notes": "المراوح البنية المغرية عديمة الساق، المتراكبة كالقرميد، ذات الخياشيم المجعدة المتشعبة التي تنفصل بسهولة، مع طبعة الأبواغ البنية والنمو على خشب الصنوبريات، تتيح التعرف عليه. وقد يُتلف العفن البني الذي يسببه الخشب في المباني والمناجم. وتقع معظم السجلات الأوروبية بين أغسطس ونوفمبر، وتبلغ ذروتها في أكتوبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Гъба без пънче, ветрилообразна или кладницовидна, с охреножълта до златистокафява, фино плъстеста шапка и гъсти, накъдрени, вилообразно разклонени жълтооранжеви ламели, които се спускат към мястото на прикрепване. Расте единично или керемидообразно на етажи върху мъртва иглолистна дървесина, особено по пънове и стволове на бор и смърч, а също върху обработен дървен материал в мази, мини и стари сгради, където причинява кафяво гниене. Разпространена е в Европа.",
+      "cap": "Шапката е 2–10 cm широка, ветрилообразна, мидовидна или ушовидна и прикрепена странично, често на керемидообразно разположени етажи. Тя е плоска до леко вдлъбната към мястото на прикрепване, а ръбът дълго остава подвит и става вълнист и делчест. Повърхността е суха и фино плъстеста, с възрастта ситно люспеста. Тя е охреножълта до златистокафява или маслиненокафява, към ръба по-светла.",
+      "hymenium": "Ламелите са гъсти и тесни и се спускат към мястото на прикрепване. Обикновено са вилообразно разклонени, накъдрени и свързани с напречни жилки, особено близо до основата, и лесно се отделят от месото на шапката. Те са жълтооранжеви до ръждивожълти и при натиск покафеняват.",
+      "stipe": "Пънче липсва или има само кратко странично чуканче на мястото на прикрепване. При някои находки тази основа е покрита с виолетов плъст.",
+      "flesh": "Месото е тънко, меко и донякъде гъбесто, бледо жълтеникаво до кремаво-охрено.",
+      "sporePrint": "Спорите на отпечатък са жълтеникаво ръждивокафяви до охренокафяви. Спорите са гладки, широко елипсоидни, 4–6,5 × 3–4,5 µm, декстриноидни.",
+      "habitat": "Сапротроф върху мъртва иглолистна дървесина, в която причинява кафяво гниене. Расте единично или на застъпващи се групи по пънове, паднали стволове и заровена дървесина, главно на бор и смърч, а също върху обработен дървен материал като греди, дъски и минни подпори в мази, мини и стари сгради. Плододава от август до ноември, като най-много находки са през октомври.",
+      "uses": "Неядлива. Не се събира за храна.",
+      "confusion": "Кадифената киселка (Tapinella atrotomentosa) е много по-едра и месеста и има дебело, тъмнокафяво, кадифено пънче; смята се за отровна. Phyllotopsis nidulans е яркооранжева, с влакнеста шапка, бледорозов споров отпечатък и често силна миризма на гниещо зеле. Кладницата (Pleurotus ostreatus) има гладка сива до кафява шапка, белезникави неразклонени ламели и белезникав до люляков споров отпечатък; тя е отлична ядлива гъба. Киселката (Paxillus involutus) има централно пънче, расте на земята и е смъртоносно отровна. Лъжливият пачи крак (Hygrophoropsis aurantiaca) също има вилообразно разклонени оранжеви ламели, но има централно пънче и бял споров отпечатък и расте на земята или върху силно изгнила иглолистна дървесина.",
+      "notes": "Керемидообразно растящите охренокафяви ветрила без пънче с накъдрени, вилообразни, лесно отделящи се ламели, заедно с кафявия споров отпечатък и растежа върху иглолистна дървесина, позволяват да бъде разпозната. Кафявото гниене, което причинява, може да поврежда дървения материал в сгради и мини. Повечето европейски находки са между август и ноември, с връх през октомври.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Bezhlouběná houba vějířovitého až hlívovitého tvaru s okrově žlutým až zlatohnědým, jemně plstnatým kloboukem a hustými, kadeřavými, vidličnatě větvenými žlutooranžovými lupeny, které sbíhají k místu přirůstání. Roste jednotlivě nebo ve střechovitých patrech na odumřelém dřevě jehličnanů, zejména na pařezech a kmenech borovic a smrků, a také na opracovaném dřevě ve sklepích, dolech a starých budovách, kde způsobuje hnědou hnilobu. V Evropě je rozšířená.",
+      "cap": "Klobouk má 2–10 cm v průměru, je vějířovitý, mušlovitý nebo ušovitý a přirůstá bokem, často ve střechovitě uspořádaných patrech. Je plochý až k místu přirůstání mírně vmáčklý a okraj zůstává dlouho podvinutý a později je zvlněný a laločnatý. Povrch je suchý a jemně plstnatý, stářím jemně šupinkatý. Je okrově žlutý až zlatohnědý nebo olivově hnědý, k okraji světlejší.",
+      "hymenium": "Lupeny jsou husté a úzké a sbíhají k místu přirůstání. Bývají typicky vidličnatě větvené, kadeřavé a příčně spojené žilkami, hlavně u báze, a snadno se oddělují od dužiny klobouku. Jsou žlutooranžové až rezavě žluté a po otlačení hnědnou.",
+      "stipe": "Třeň chybí, nebo je vyvinut jen krátký boční pahýl v místě přirůstání. U některých nálezů nese tato báze fialovou plsť.",
+      "flesh": "Dužina je tenká, měkká a poněkud houbovitá, světle nažloutlá až krémově okrová.",
+      "sporePrint": "Výtrusný prach je nažloutle rezavohnědý až okrově hnědý. Výtrusy jsou hladké, široce elipsoidní, 4–6,5 × 3–4,5 µm, dextrinoidní.",
+      "habitat": "Saprotrof na odumřelém dřevě jehličnanů, kde způsobuje hnědou hnilobu. Roste jednotlivě nebo v překrývajících se trsech na pařezech, padlých kmenech a zahrabaném dřevě, hlavně borovic a smrků, a také na opracovaném dřevě, jako jsou trámy, prkna a důlní výztuž ve sklepích, dolech a starých budovách. Plodnice tvoří od srpna do listopadu, nejvíce nálezů je z října.",
+      "uses": "Nejedlá. Nesbírá se k jídlu.",
+      "confusion": "Čechratka černohuňatá (Tapinella atrotomentosa) je mnohem větší a masitější a má tlustý, tmavě hnědý, sametový třeň; považuje se za jedovatou. Hlíva hnízdovitá (Phyllotopsis nidulans) je jasně oranžová, s chlupatým kloboukem, světle růžovým výtrusným prachem a často silným pachem hnijícího zelí. Hlíva ústřičná (Pleurotus ostreatus) má hladký šedý až hnědý klobouk, bělavé nevětvené lupeny a bělavý až šeříkový výtrusný prach; je to výborná jedlá houba. Čechratka podvinutá (Paxillus involutus) má středový třeň, roste na zemi a je smrtelně jedovatá. Lištička pomerančová (Hygrophoropsis aurantiaca) má také vidličnatě větvené oranžové lupeny, ale má středový třeň a bílý výtrusný prach a roste na zemi nebo na silně ztrouchnivělém dřevě jehličnanů.",
+      "notes": "Střechovitě rostoucí, bezhlouběné okrově hnědé vějíře s kadeřavými, vidličnatými lupeny, které se snadno oddělují, spolu s hnědým výtrusným prachem a růstem na dřevě jehličnanů ji spolehlivě určují. Hnědá hniloba, kterou způsobuje, může poškozovat dřevo v budovách a dolech. Většina evropských nálezů pochází z období od srpna do listopadu, s vrcholem v říjnu.",
+      "names": [
+        "čechratice sklepní"
+      ],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q2714637",
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "čechratka sklepní"
+    },
+    "da": {
+      "description": "En stokløs, vifte- til østershatformet svamp med okkergul til gyldenbrun, fint filtet hat og tætte, krusede, gaffeldelte gulorange lameller, der løber ned mod tilhæftningsstedet. Den vokser enkeltvis eller taglagt på dødt nåletræ, især på stubbe og stammer af fyr og gran, og også på forarbejdet træ i kældre, miner og gamle bygninger, hvor den giver brunrådd. Den er udbredt i Europa.",
+      "cap": "Hatten er 2–10 cm bred, vifte-, musling- eller øreformet og hæftet i siden, ofte i taglagte etager over hinanden. Den er flad til let nedsænket mod tilhæftningsstedet, og randen forbliver længe indrullet og bliver bølget og lappet. Overfladen er tør og fint filtet, med alderen fint skællet. Den er okkergul til gyldenbrun eller olivenbrun, lysere mod randen.",
+      "hymenium": "Lamellerne er tætte og smalle og løber ned mod tilhæftningsstedet. De er typisk gaffeldelte, krusede og forbundet med tværårer, især ved basis, og de løsner sig let fra hattens kød. De er gulorange til rustgule og bliver brunere ved tryk.",
+      "stipe": "Stokken mangler, eller der er kun en kort sidestillet stump ved tilhæftningsstedet. Hos nogle fund bærer denne basis en violet filt.",
+      "flesh": "Kødet er tyndt, blødt og noget svampet, bleg gulligt til cremeokker.",
+      "sporePrint": "Sporefarven er gullig rustbrun til okkerbrun. Sporerne er glatte, bredt ellipsoide, 4–6,5 × 3–4,5 µm, og dextrinoide.",
+      "habitat": "Saprotrof på dødt nåletræ, hvor den giver brunrådd. Den vokser enkeltvis eller i overlappende grupper på stubbe, liggende stammer og nedgravet træ, især af fyr og gran, og også på forarbejdet træ som bjælker, brædder og minestempler i kældre, miner og gamle bygninger. Den danner frugtlegemer fra august til november, med flest fund i oktober.",
+      "uses": "Uspiselig. Den indsamles ikke til mad.",
+      "confusion": "Sortfiltet viftesvamp (Tapinella atrotomentosa) er langt større og mere kødfuld og har en tyk, mørkebrun, fløjlsagtig stok; den regnes for giftig. Okkerblad (Phyllotopsis nidulans) er klart orange, med håret hat, bleg rosa sporefarve og ofte en stærk lugt af rådnende kål. Almindelig østershat (Pleurotus ostreatus) har en glat grå til brun hat, hvidlige, ugaflede lameller og hvidlig til lilla sporefarve; den er en fremragende spisesvamp. Almindelig netbladhat (Paxillus involutus) har en central stok, vokser på jorden og er dødeligt giftig. Almindelig orangekantarel (Hygrophoropsis aurantiaca) har også gaffeldelte orange lameller, men har en central stok og hvid sporefarve og vokser på jorden eller på stærkt formuldet nåletræ.",
+      "notes": "De taglagte, stokløse okkerbrune vifter med krusede, gaffeldelte lameller, der let løsner sig, kendetegner den sammen med den brune sporefarve og væksten på nåletræ. Dens brunrådd kan skade træ i bygninger og miner. De fleste europæiske fund ligger mellem august og november, med en top i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "tømmer-viftesvamp"
+    },
+    "de": {
+      "description": "Ein stielloser, fächer- bis seitlingsförmiger Pilz mit ockergelbem bis goldbraunem, fein filzigem Hut und gedrängten, krausen, gegabelten gelborangen Lamellen, die zur Anwachsstelle herablaufen. Er wächst einzeln oder dachziegelartig übereinander auf totem Nadelholz, besonders auf Stümpfen und Stämmen von Kiefern und Fichten, und auch auf verbautem Holz in Kellern, Bergwerken und alten Gebäuden, wo er eine Braunfäule verursacht. In Europa ist er weit verbreitet.",
+      "cap": "Der Hut ist 2–10 cm breit, fächer-, muschel- oder ohrförmig und seitlich angewachsen, oft in dachziegelartig übereinander liegenden Etagen. Er ist flach bis zur Anwachsstelle hin leicht vertieft, und der Rand bleibt lange eingerollt und wird wellig und gelappt. Die Oberfläche ist trocken und fein filzig, im Alter fein schuppig. Er ist ockergelb bis goldbraun oder olivbraun, zum Rand hin heller.",
+      "hymenium": "Die Lamellen sind gedrängt und schmal und laufen zur Anwachsstelle herab. Sie sind typischerweise gegabelt, kraus und quer aderig verbunden, besonders zur Basis hin, und lassen sich leicht vom Hutfleisch ablösen. Sie sind gelborange bis rostgelb und verfärben sich auf Druck bräunlich.",
+      "stipe": "Ein Stiel fehlt, oder es ist nur ein kurzer seitlicher Stielansatz an der Anwachsstelle vorhanden. Bei manchen Funden trägt diese Basis einen violetten Filz.",
+      "flesh": "Das Fleisch ist dünn, weich und etwas schwammig, blass gelblich bis cremeocker.",
+      "sporePrint": "Das Sporenpulver ist gelblich rostbraun bis ockerbraun. Die Sporen sind glatt, breit ellipsoid, 4–6,5 × 3–4,5 µm und dextrinoid.",
+      "habitat": "Saprobiont auf totem Nadelholz, an dem er eine Braunfäule verursacht. Er wächst einzeln oder in sich überlappenden Büscheln an Stümpfen, liegenden Stämmen und vergrabenem Holz, vor allem von Kiefern und Fichten, und auch an verbautem Holz wie Balken, Brettern und Grubenstempeln in Kellern, Bergwerken und alten Gebäuden. Er fruktifiziert von August bis November, mit den meisten Funden im Oktober.",
+      "uses": "Kein Speisepilz. Er wird nicht zum Essen gesammelt.",
+      "confusion": "Der Samtfußkrempling (Tapinella atrotomentosa) ist viel größer und fleischiger und hat einen dicken, dunkelbraunen, samtigen Stiel; er gilt als giftig. Der Orangeseitling (Phyllotopsis nidulans) ist leuchtend orange, mit behaartem Hut, blassrosa Sporenpulver und oft starkem Geruch nach faulendem Kohl. Der Austern-Seitling (Pleurotus ostreatus) hat einen glatten grauen bis braunen Hut, weißliche, nicht gegabelte Lamellen und weißliches bis lila Sporenpulver; er ist ein sehr guter Speisepilz. Der Kahle Krempling (Paxillus involutus) hat einen zentralen Stiel, wächst am Boden und ist tödlich giftig. Der Falsche Pfifferling (Hygrophoropsis aurantiaca) hat ebenfalls gegabelte orange Lamellen, aber einen zentralen Stiel und weißes Sporenpulver, und er wächst am Boden oder auf stark vermorschtem Nadelholz.",
+      "notes": "Die dachziegelartig wachsenden, stiellosen ockerbraunen Fächer mit krausen, gegabelten, leicht ablösbaren Lamellen kennzeichnen ihn zusammen mit dem braunen Sporenpulver und dem Wachstum auf Nadelholz. Seine Braunfäule kann Holz in Gebäuden und Bergwerken schädigen. Die meisten europäischen Funde liegen zwischen August und November, mit einem Höhepunkt im Oktober.",
+      "names": [
+        "Gemeiner Muschelkrempling"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "Muschelkrempling"
+    },
+    "en": {
+      "description": "A stemless, fan- or oyster-shaped mushroom with an ochre-yellow to golden-brown, finely felty cap and crowded, crisped, forked yellow-orange gills that run down to the point of attachment. It grows singly or in overlapping tiers on dead conifer wood, especially stumps and logs of pine and spruce, and also on worked timber in cellars, mines and old buildings, where it causes a brown rot. It is widespread in Europe.",
+      "cap": "The cap is 2–10 cm across, fan-, shell- or ear-shaped and attached at the side, often in overlapping tiers. It is flat to slightly sunken towards the point of attachment, and the margin stays inrolled for a long time and becomes wavy and lobed. The surface is dry and finely felty, becoming finely scaly with age. It is ochre-yellow to golden-brown or olive-brown, paler towards the margin.",
+      "hymenium": "The gills are crowded and narrow and run down to the point of attachment. They are typically forked, crisped and cross-veined, especially near the base, and they separate easily from the cap flesh. They are yellow-orange to rusty yellow and turn browner when bruised.",
+      "stipe": "There is no stem, or only a short lateral stub at the point of attachment. In some collections this base carries a violet felt.",
+      "flesh": "The flesh is thin, soft and somewhat spongy, and pale yellowish to cream-ochre.",
+      "sporePrint": "The spore print is yellowish rust-brown to ochre-brown. The spores are smooth, broadly ellipsoid, 4–6.5 × 3–4.5 µm, and dextrinoid.",
+      "habitat": "Saprotrophic on dead conifer wood, where it causes a brown rot. It grows singly or in overlapping clusters on stumps, fallen trunks and buried wood, mainly of pine and spruce, and also on worked timber such as beams, boards and pit props in cellars, mines and old buildings. It fruits from August to November, with most records in October.",
+      "uses": "Inedible. It is not collected for food.",
+      "confusion": "Tapinella atrotomentosa is much larger and fleshier and has a thick, dark brown, velvety stem; it is regarded as poisonous. Phyllotopsis nidulans is bright orange, with a hairy cap, a pale pink spore print and often a strong smell of rotting cabbage. Pleurotus ostreatus has a smooth grey to brown cap, whitish gills that do not fork and a whitish to lilac spore print; it is a choice edible. Paxillus involutus has a central stem, grows on the ground and is deadly poisonous. Hygrophoropsis aurantiaca also has forked orange gills, but it has a central stem and a white spore print and grows on the ground or on very rotten conifer wood.",
+      "notes": "The tiered, stemless, ochre-brown fans with crisped, forked gills that peel away easily, together with the brown spore print and the growth on conifer wood, identify it. Its brown rot can damage timber in buildings and mines. Most European records fall between August and November, with a peak in October.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=253796",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=253796",
+        "https://api.gbif.org/v1/species/5244293",
+        "https://www.wikidata.org/wiki/Q2714637",
+        "https://www.inaturalist.org/taxa/118202",
+        "https://en.wikipedia.org/wiki/Tapinella_panuoides",
+        "https://www.first-nature.com/fungi/tapinella-panuoides.php",
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "oyster rollrim"
+    },
+    "es": {
+      "description": "Hongo sin pie, en forma de abanico o de seta de ostra, con sombrero amarillo ocre a pardo dorado, finamente afieltrado, y láminas apretadas, crespas, bifurcadas, de color amarillo anaranjado, que descienden hasta el punto de unión. Crece solitario o en pisos imbricados sobre madera muerta de coníferas, sobre todo en tocones y troncos de pinos y abetos rojos, y también sobre madera trabajada en sótanos, minas y edificios antiguos, donde causa una pudrición parda. Está extendido por Europa.",
+      "cap": "El sombrero mide 2–10 cm de ancho, tiene forma de abanico, de concha o de oreja y se une lateralmente, a menudo en pisos imbricados. Es plano a ligeramente deprimido hacia el punto de unión, y el margen permanece enrollado mucho tiempo y se vuelve ondulado y lobulado. La superficie es seca y finamente afieltrada, y con la edad se vuelve finamente escamosa. Es amarillo ocre a pardo dorado o pardo oliváceo, más claro hacia el margen.",
+      "hymenium": "Las láminas son apretadas y estrechas y descienden hasta el punto de unión. Son típicamente bifurcadas, crespas y unidas por venas transversales, sobre todo cerca de la base, y se separan con facilidad de la carne del sombrero. Son de color amarillo anaranjado a amarillo herrumbre y se oscurecen a pardo al presionarlas.",
+      "stipe": "No tiene pie, o solo un corto muñón lateral en el punto de unión. En algunas recolecciones esta base lleva un fieltro violeta.",
+      "flesh": "La carne es delgada, blanda y algo esponjosa, de color amarillento pálido a crema ocráceo.",
+      "sporePrint": "La esporada es pardo herrumbre amarillenta a pardo ocre. Las esporas son lisas, anchamente elipsoidales, de 4–6,5 × 3–4,5 µm, y dextrinoides.",
+      "habitat": "Saprótrofo sobre madera muerta de coníferas, donde causa una pudrición parda. Crece solitario o en grupos imbricados sobre tocones, troncos caídos y madera enterrada, sobre todo de pinos y abetos rojos, y también sobre madera trabajada como vigas, tablas y puntales de mina en sótanos, minas y edificios antiguos. Fructifica de agosto a noviembre, con la mayoría de los registros en octubre.",
+      "uses": "No comestible. No se recolecta para el consumo.",
+      "confusion": "Tapinella atrotomentosa es mucho más grande y carnosa y tiene un pie grueso, pardo oscuro y aterciopelado; se considera tóxica. El pleuroto de láminas amarillas (Phyllotopsis nidulans) es de color naranja vivo, con sombrero peludo, esporada rosa pálido y a menudo un fuerte olor a col podrida. La seta de ostra (Pleurotus ostreatus) tiene un sombrero liso gris a pardo, láminas blanquecinas no bifurcadas y esporada blanquecina a lila; es un comestible excelente. El paxilo enrollado (Paxillus involutus) tiene un pie central, crece en el suelo y es mortal. El falso rebozuelo (Hygrophoropsis aurantiaca) también tiene láminas anaranjadas bifurcadas, pero tiene pie central y esporada blanca, y crece en el suelo o sobre madera de coníferas muy podrida.",
+      "notes": "Los abanicos pardo ocre sin pie, dispuestos en pisos imbricados, con láminas crespas y bifurcadas que se desprenden con facilidad, junto con la esporada parda y el crecimiento sobre madera de coníferas, permiten reconocerlo. Su pudrición parda puede dañar la madera de edificios y minas. La mayoría de los registros europeos se sitúan entre agosto y noviembre, con un máximo en octubre.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "falsa ostra de pino"
+    },
+    "et": {
+      "description": "Jalata, lehviku- kuni austerservikukujuline seen, millel on ookerkollane kuni kuldpruun, peenelt viltjas kübar ja tihedad, kähardunud, kahvlitena harunevad kollakasoranžid eoslehed, mis laskuvad kinnituskohani. See kasvab üksikult või katusekivitaoliselt üksteise kohal surnud okaspuidul, eriti männi ja kuuse kändudel ja tüvedel, ning ka töödeldud puidul keldrites, kaevandustes ja vanades hoonetes, kus see põhjustab pruunmädanikku. Euroopas on see laialt levinud.",
+      "cap": "Kübar on 2–10 cm lai, lehviku-, karbi- või kõrvakujuline ja kinnitub külgmiselt, sageli katusekivitaoliselt üksteise kohal asetsevate korrustena. See on lame kuni kinnituskoha poole kergelt nõgus ning serv jääb kauaks sissekeerdunuks ja muutub lainjaks ja hõlmiseks. Pind on kuiv ja peenelt viltjas, vanemana peenelt soomuseline. Kübar on ookerkollane kuni kuldpruun või oliivpruun, serva poole heledam.",
+      "hymenium": "Eoslehed on tihedad ja kitsad ning laskuvad kinnituskohani. Need on tavaliselt kahvlitena harunevad, kähardunud ja põikisoontega ühendatud, eriti aluse juures, ning eralduvad kübara viljalihast kergesti. Need on kollakasoranžid kuni roosteskollased ja muutuvad vajutamisel pruunimaks.",
+      "stipe": "Jalg puudub või on kinnituskohas vaid lühike külgmine känd. Mõnel leiul kannab see alus violetset vilti.",
+      "flesh": "Viljaliha on õhuke, pehme ja mõnevõrra käsnjas, kahvatult kollakas kuni kreemjasookerjas.",
+      "sporePrint": "Eoste jäljend on kollakalt roostepruun kuni ookerpruun. Eosed on siledad, laialt ellipsoidsed, 4–6,5 × 3–4,5 µm, dekstrinoidsed.",
+      "habitat": "Saprotroof surnud okaspuidul, kus see põhjustab pruunmädanikku. Kasvab üksikult või üksteist katvate kogumikena kändudel, lamatüvedel ja maetud puidul, peamiselt männil ja kuusel, ning ka töödeldud puidul, nagu talad, lauad ja kaevanduspostid keldrites, kaevandustes ja vanades hoonetes. Viljakehi moodustab augustist novembrini, kõige rohkem leide on oktoobrist.",
+      "uses": "Mittesöödav. Seda ei korjata toiduks.",
+      "confusion": "Mustjalg-vahelik (Tapinella atrotomentosa) on palju suurem ja lihakam ning tal on jäme, tumepruun, sametjas jalg; seda peetakse mürgiseks. Kuldkülik (Phyllotopsis nidulans) on erkoranž, karvase kübara, kahvaturoosa eoste jäljendi ja sageli tugeva mädaneva kapsa lõhnaga. Austerservikul (Pleurotus ostreatus) on sile hall kuni pruun kübar, valkjad harunemata eoslehed ja valkjas kuni lilla eoste jäljend; see on suurepärane söögiseen. Tavavahelikul (Paxillus involutus) on keskne jalg, ta kasvab maas ja on surmavalt mürgine. Kuld-kukeseenikul (Hygrophoropsis aurantiaca) on samuti kahvlitena harunevad oranžid eoslehed, kuid tal on keskne jalg ja valge eoste jäljend ning ta kasvab maas või tugevasti kõdunenud okaspuidul.",
+      "notes": "Katusekivitaoliselt kasvavad jalata ookerpruunid lehvikud kähardunud, kahvlitena harunevate ja kergesti eralduvate eoslehtedega ning pruun eoste jäljend ja kasv okaspuidul võimaldavad selle ära tunda. Tema põhjustatud pruunmädanik võib kahjustada puitu hoonetes ja kaevandustes. Enamik Euroopa leide jääb augustist novembrini, tipuga oktoobris.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293",
+        "https://et.wikipedia.org/wiki/Lehvikvahelik"
+      ],
+      "label": "lehvikvahelik"
+    },
+    "fa": {
+      "description": "قارچی بی‌پایه، بادبزنی یا صدفی‌شکل، با کلاهکی زرد اُخرایی تا قهوه‌ای طلایی و به‌نرمی نمدی، و تیغه‌هایی فشرده، چین‌خورده و دوشاخه به رنگ زرد نارنجی که تا نقطهٔ اتصال پایین می‌روند. به‌تنهایی یا در طبقه‌هایی روی هم مانند سفال بام روی چوب مردهٔ سوزنی‌برگان می‌روید، به‌ویژه روی کنده‌ها و تنه‌های کاج و نوئل، و همچنین روی چوب‌های کارشده در زیرزمین‌ها، معدن‌ها و ساختمان‌های قدیمی، و در آن‌جا پوسیدگی قهوه‌ای ایجاد می‌کند. در اروپا گسترده است.",
+      "cap": "کلاهک ۲–۱۰ سانتی‌متر پهنا دارد، بادبزنی، صدفی یا گوشی‌شکل است و از پهلو متصل می‌شود و اغلب در طبقه‌هایی روی هم قرار دارد. تخت تا کمی فرورفته به سوی نقطهٔ اتصال است و لبه‌اش مدتی طولانی به درون پیچیده می‌ماند و سپس موج‌دار و لوب‌دار می‌شود. سطح آن خشک و به‌نرمی نمدی است و با افزایش سن ریزفلس‌دار می‌شود. رنگ آن زرد اُخرایی تا قهوه‌ای طلایی یا قهوه‌ای زیتونی است و به سوی لبه روشن‌تر می‌شود.",
+      "hymenium": "تیغه‌ها فشرده و باریک‌اند و تا نقطهٔ اتصال پایین می‌روند. معمولاً دوشاخه، چین‌خورده و با رگه‌های عرضی به هم پیوسته‌اند، به‌ویژه نزدیک قاعده، و به‌آسانی از گوشت کلاهک جدا می‌شوند. رنگشان زرد نارنجی تا زرد زنگاری است و با فشار قهوه‌ای‌تر می‌شوند.",
+      "stipe": "پایه وجود ندارد، یا تنها یک کندهٔ کوتاه جانبی در نقطهٔ اتصال هست. در برخی نمونه‌ها این قاعده نمدی بنفش دارد.",
+      "flesh": "گوشت نازک، نرم و اندکی اسفنجی، زردفام کم‌رنگ تا کِرِم اُخرایی است.",
+      "sporePrint": "رنگ هاگ‌نگاره قهوه‌ای زنگاری مایل به زرد تا قهوه‌ای اُخرایی است. هاگ‌ها صاف و بیضوی پهن‌اند، ۴–۶٫۵ × ۳–۴٫۵ میکرومتر، و دکسترینوئید.",
+      "habitat": "گندروی روی چوب مردهٔ سوزنی‌برگان که در آن پوسیدگی قهوه‌ای ایجاد می‌کند. به‌تنهایی یا در دسته‌های روی هم روی کنده‌ها، تنه‌های افتاده و چوب مدفون، بیشتر کاج و نوئل، و همچنین روی چوب کارشده مانند تیرها، تخته‌ها و پایه‌های معدن در زیرزمین‌ها، معدن‌ها و ساختمان‌های قدیمی می‌روید. از اوت تا نوامبر میوه می‌دهد و بیشتر ثبت‌ها در اکتبر است.",
+      "uses": "خوراکی نیست. برای خوردن جمع‌آوری نمی‌شود.",
+      "confusion": "Tapinella atrotomentosa بسیار بزرگ‌تر و گوشتی‌تر است و پایه‌ای ضخیم، قهوه‌ای تیره و مخملی دارد؛ سمی به شمار می‌رود. Phyllotopsis nidulans نارنجی روشن است، با کلاهک مودار، هاگ‌نگارهٔ صورتی کم‌رنگ و اغلب بوی تند کلم گندیده. Pleurotus ostreatus کلاهکی صاف خاکستری تا قهوه‌ای، تیغه‌های سفیدفام بی‌انشعاب و هاگ‌نگارهٔ سفیدفام تا یاسی دارد و قارچ خوراکی بسیار خوبی است. Paxillus involutus پایهٔ مرکزی دارد، روی زمین می‌روید و کشنده است. Hygrophoropsis aurantiaca نیز تیغه‌های نارنجی دوشاخه دارد، اما پایهٔ مرکزی و هاگ‌نگارهٔ سفید دارد و روی زمین یا روی چوب بسیار پوسیدهٔ سوزنی‌برگان می‌روید.",
+      "notes": "بادبزن‌های قهوه‌ای اُخرایی بی‌پایه که مانند سفال بام روی هم می‌رویند، با تیغه‌های چین‌خورده و دوشاخه که به‌آسانی جدا می‌شوند، همراه با هاگ‌نگارهٔ قهوه‌ای و رویش روی چوب سوزنی‌برگان، شناسایی آن را ممکن می‌کنند. پوسیدگی قهوه‌ای آن می‌تواند به چوب ساختمان‌ها و معدن‌ها آسیب بزند. بیشتر ثبت‌های اروپایی میان اوت و نوامبر است و اوج آن در اکتبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Jalaton, viuhkamainen tai vinokasmainen sieni, jolla on okrankeltainen tai kullanruskea, hienosti huopainen lakki ja tiheät, kiharat, haarovat keltaoranssit heltat, jotka laskeutuvat kiinnityskohtaa kohti. Se kasvaa yksittäin tai kattotiilimäisesti päällekkäin kuolleella havupuulla, etenkin männyn ja kuusen kannoilla ja rungoilla, sekä työstetyllä puulla kellareissa, kaivoksissa ja vanhoissa rakennuksissa, joissa se aiheuttaa ruskolahoa. Se on levinnyt laajalti Euroopassa.",
+      "cap": "Lakki on 2–10 cm leveä, viuhka-, simpukka- tai korvamainen ja kiinnittynyt sivulta, usein kattotiilimäisesti päällekkäisinä kerroksina. Se on tasainen tai kiinnityskohtaa kohti hieman painunut, ja reuna pysyy pitkään sisäänkiertyneenä ja muuttuu aaltoilevaksi ja liuskaiseksi. Pinta on kuiva ja hienosti huopainen, vanhana hienosti suomuinen. Lakki on okrankeltainen tai kullanruskea tai oliivinruskea, reunaa kohti vaaleampi.",
+      "hymenium": "Heltat ovat tiheät ja kapeat ja laskeutuvat kiinnityskohtaa kohti. Ne ovat tyypillisesti haarovia, kiharia ja poikkisuonten yhdistämiä etenkin tyveä kohti, ja ne irtoavat helposti lakin maltosta. Ne ovat keltaoransseja tai ruosteenkeltaisia ja ruskettuvat painettaessa.",
+      "stipe": "Jalkaa ei ole tai kiinnityskohdassa on vain lyhyt sivuttainen tynkä. Joissakin löydöissä tyvellä on violetti huopa.",
+      "flesh": "Malto on ohut, pehmeä ja hieman sienimäinen, vaalean kellertävä tai kermanokra.",
+      "sporePrint": "Itiöjauhe on kellertävän ruosteenruskea tai okranruskea. Itiöt ovat sileitä, leveän ellipsoidisia, 4–6,5 × 3–4,5 µm, ja dekstrinoidisia.",
+      "habitat": "Lahottaja kuolleella havupuulla, jossa se aiheuttaa ruskolahoa. Se kasvaa yksittäin tai päällekkäisinä ryhminä kannoilla, maapuilla ja maahan hautautuneella puulla, pääasiassa männyn ja kuusen, sekä työstetyllä puulla, kuten palkeilla, laudoilla ja kaivostuilla kellareissa, kaivoksissa ja vanhoissa rakennuksissa. Itiöemiä muodostuu elokuusta marraskuuhun, ja eniten havaintoja on lokakuussa.",
+      "uses": "Syötäväksi kelpaamaton. Sitä ei kerätä ruoaksi.",
+      "confusion": "Samettijalka (Tapinella atrotomentosa) on paljon suurempi ja lihaisampi, ja sillä on paksu, tummanruskea, samettinen jalka; sitä pidetään myrkyllisenä. Keltavinokas (Phyllotopsis nidulans) on kirkkaan oranssi, ja sillä on karvainen lakki, vaaleanpunainen itiöjauhe ja usein voimakas mädäntyvän kaalin haju. Osterivinokkaalla (Pleurotus ostreatus) on sileä harmaa tai ruskea lakki, vaaleat haaroittumattomat heltat ja valkeahko tai liila itiöjauhe; se on erinomainen ruokasieni. Pulkkosienellä (Paxillus involutus) on keskeinen jalka, se kasvaa maassa ja on tappavan myrkyllinen. Valevahverolla (Hygrophoropsis aurantiaca) on myös haarovat oranssit heltat, mutta sillä on keskeinen jalka ja valkoinen itiöjauhe, ja se kasvaa maassa tai pitkälle lahonneella havupuulla.",
+      "notes": "Kattotiilimäisesti kasvavat, jalattomat okranruskeat viuhkat kiharine, haarovine ja helposti irtoavine heltoineen tunnistaa yhdessä ruskean itiöjauheen ja havupuulla kasvamisen kanssa. Sen aiheuttama ruskolaho voi vahingoittaa puuta rakennuksissa ja kaivoksissa. Useimmat eurooppalaiset havainnot ajoittuvat elokuusta marraskuuhun, ja huippu on lokakuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293",
+        "https://fi.wikipedia.org/wiki/Vinokaspulkkosieni"
+      ],
+      "label": "vinokaspulkkosieni"
+    },
+    "fr": {
+      "description": "Champignon sans pied, en éventail ou en forme de pleurote, au chapeau jaune ocre à brun doré, finement feutré, et aux lames serrées, crispées, fourchues, jaune orangé, décurrentes jusqu’au point d’attache. Il pousse isolément ou en étages imbriqués sur le bois mort de conifères, surtout sur les souches et les troncs de pins et d’épicéas, et aussi sur le bois d’œuvre dans les caves, les mines et les vieux bâtiments, où il provoque une pourriture brune. Il est répandu en Europe.",
+      "cap": "Le chapeau mesure 2–10 cm de large ; il est en éventail, en coquille ou en oreille et fixé latéralement, souvent en étages imbriqués. Il est plat à légèrement déprimé vers le point d’attache, et la marge reste longtemps enroulée puis devient ondulée et lobée. La surface est sèche et finement feutrée, devenant finement squamuleuse avec l’âge. Il est jaune ocre à brun doré ou brun olive, plus pâle vers la marge.",
+      "hymenium": "Les lames sont serrées et étroites et descendent jusqu’au point d’attache. Elles sont typiquement fourchues, crispées et reliées par des veines transversales, surtout vers la base, et se détachent facilement de la chair du chapeau. Elles sont jaune orangé à jaune rouille et brunissent au toucher.",
+      "stipe": "Le pied est absent, ou réduit à un court moignon latéral au point d’attache. Chez certaines récoltes, cette base porte un feutrage violet.",
+      "flesh": "La chair est mince, molle et un peu spongieuse, jaunâtre pâle à crème ocre.",
+      "sporePrint": "La sporée est brun rouille jaunâtre à brun ocre. Les spores sont lisses, largement ellipsoïdes, 4–6,5 × 3–4,5 µm, et dextrinoïdes.",
+      "habitat": "Saprotrophe sur le bois mort de conifères, où il provoque une pourriture brune. Il pousse isolément ou en touffes imbriquées sur les souches, les troncs tombés et le bois enfoui, surtout de pins et d’épicéas, et aussi sur le bois d’œuvre comme les poutres, les planches et les étais de mine dans les caves, les mines et les vieux bâtiments. Il fructifie d’août à novembre, avec le plus grand nombre d’observations en octobre.",
+      "uses": "Non comestible. Il n’est pas récolté pour la consommation.",
+      "confusion": "Le paxille à pied noir (Tapinella atrotomentosa) est bien plus grand et plus charnu et possède un pied épais, brun foncé et velouté ; il est considéré comme toxique. Le pleurote en forme de nid (Phyllotopsis nidulans) est orange vif, avec un chapeau poilu, une sporée rose pâle et souvent une forte odeur de chou pourri. Le pleurote en huître (Pleurotus ostreatus) a un chapeau lisse gris à brun, des lames blanchâtres non fourchues et une sporée blanchâtre à lilas ; c’est un excellent comestible. Le paxille enroulé (Paxillus involutus) a un pied central, pousse au sol et est mortel. La fausse chanterelle (Hygrophoropsis aurantiaca) a aussi des lames orange fourchues, mais elle a un pied central et une sporée blanche, et pousse au sol ou sur du bois de conifère très pourri.",
+      "notes": "Les éventails brun ocre sans pied, en étages imbriqués, aux lames crispées et fourchues qui se détachent facilement, ainsi que la sporée brune et la croissance sur bois de conifères, permettent de le reconnaître. Sa pourriture brune peut endommager le bois des bâtiments et des mines. La plupart des observations européennes se situent entre août et novembre, avec un pic en octobre.",
+      "names": [
+        "paxille faux-pleurote"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "paxille faux-panus"
+    },
+    "he": {
+      "description": "פטרייה חסרת רגל, בצורת מניפה או צדפה, עם כובע צהוב־אוקר עד חום־זהוב, לבדי בעדינות, ועם למלות צפופות, מסולסלות ומתפצלות בצורת מזלג בצבע צהוב־כתום, היורדות עד נקודת ההיאחזות. היא גדלה בודדת או בקומות חופפות כרעפים על עץ מת של עצי מחט, בייחוד על גדמים וגזעים של אורן ואשוח, וגם על עץ מעובד במרתפים, במכרות ובמבנים ישנים, שם היא גורמת לריקבון חום. היא נפוצה באירופה.",
+      "cap": "הכובע ברוחב 2–10 ס\"מ, בצורת מניפה, צדפה או אוזן, ומחובר מן הצד, לעיתים קרובות בקומות חופפות כרעפים. הוא שטוח עד שקוע מעט לכיוון נקודת ההיאחזות, והשוליים נשארים מגולגלים פנימה זמן רב ונעשים גליים ומאוננים. פני הכובע יבשים ולבדיים בעדינות, ובזקנה קשקשיים בעדינות. צבעו צהוב־אוקר עד חום־זהוב או חום־זיתי, בהיר יותר לכיוון השוליים.",
+      "hymenium": "הלמלות צפופות וצרות ויורדות עד נקודת ההיאחזות. בדרך כלל הן מתפצלות בצורת מזלג, מסולסלות ומחוברות בעורקים רוחביים, בייחוד ליד הבסיס, והן נפרדות בקלות מבשר הכובע. צבען צהוב־כתום עד צהוב־חלוד, והן מחומות בלחיצה.",
+      "stipe": "אין רגל, או שיש רק גדם צדדי קצר בנקודת ההיאחזות. בחלק מהממצאים הבסיס הזה מכוסה לבד סגול.",
+      "flesh": "הבשר דק, רך וספוגי במקצת, צהבהב חיוור עד שמנת־אוקר.",
+      "sporePrint": "אבקת הנבגים חומה־חלודה צהבהבה עד חומה־אוקר. הנבגים חלקים, אליפסואידיים רחבים, 4–6.5 × 3–4.5 מיקרומטר, ודקסטרינואידיים.",
+      "habitat": "ספרוטרופית על עץ מת של עצי מחט, שבו היא גורמת לריקבון חום. היא גדלה בודדת או בקבוצות חופפות על גדמים, גזעים נפולים ועץ קבור, בעיקר של אורן ואשוח, וגם על עץ מעובד כמו קורות, קרשים ותמוכות מכרה במרתפים, במכרות ובמבנים ישנים. היא מניבה גופי פרי מאוגוסט עד נובמבר, ורוב התצפיות הן מאוקטובר.",
+      "uses": "אינה ראויה למאכל. אין אוספים אותה למאכל.",
+      "confusion": "Tapinella atrotomentosa גדולה ובשרנית הרבה יותר ויש לה רגל עבה, חומה־כהה וקטיפתית; היא נחשבת רעילה. Phyllotopsis nidulans כתומה בוהקת, עם כובע שעיר, אבקת נבגים ורודה חיוורת ולעיתים קרובות ריח חזק של כרוב נרקב. לאזנית צדף (Pleurotus ostreatus) כובע חלק אפור עד חום, למלות לבנבנות שאינן מתפצלות ואבקת נבגים לבנבנה עד לילכית; היא פטריית מאכל מצוינת. ל־Paxillus involutus רגל מרכזית, היא גדלה על הקרקע והיא קטלנית. גם ל־Hygrophoropsis aurantiaca למלות כתומות מתפצלות, אבל יש לה רגל מרכזית ואבקת נבגים לבנה, והיא גדלה על הקרקע או על עץ מחט רקוב מאוד.",
+      "notes": "המניפות החומות־אוקר חסרות הרגל, הגדלות בקומות כרעפים, עם למלות מסולסלות ומתפצלות הנפרדות בקלות, יחד עם אבקת הנבגים החומה והגידול על עץ מחט, מאפשרות לזהות אותה. הריקבון החום שהיא גורמת עלול לפגוע בעץ במבנים ובמכרות. רוב התצפיות באירופה הן בין אוגוסט לנובמבר, עם שיא באוקטובר.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "שרועית אפרכסית"
+    },
+    "hi": {
+      "description": "बिना डंठल का, पंखे या सीप-मशरूम जैसे आकार का कवक, जिसकी टोपी गेरुई-पीली से सुनहरी-भूरी और बारीक नमदेदार होती है और गलफड़े घने, घुँघराले, काँटे की तरह शाखित और पीले-नारंगी होते हैं जो जुड़ाव-बिंदु तक नीचे उतरते हैं। यह शंकुधारी पेड़ों की मृत लकड़ी पर, खासकर चीड़ और स्प्रूस के ठूँठों और तनों पर, और तहखानों, खानों तथा पुरानी इमारतों की तराशी हुई लकड़ी पर अकेले या खपरैल की तरह एक के ऊपर एक परतों में उगता है, जहाँ यह भूरी सड़न पैदा करता है। यह यूरोप में व्यापक रूप से पाया जाता है।",
+      "cap": "टोपी 2–10 सेमी चौड़ी, पंखे, सीपी या कान के आकार की होती है और बगल से जुड़ी रहती है, अक्सर खपरैल की तरह एक के ऊपर एक परतों में। यह चपटी से लेकर जुड़ाव-बिंदु की ओर थोड़ी धँसी हुई होती है, और किनारा लंबे समय तक भीतर मुड़ा रहता है और फिर लहरदार व पालियुक्त हो जाता है। सतह सूखी और बारीक नमदेदार होती है, जो उम्र के साथ बारीक शल्कयुक्त हो जाती है। रंग गेरुई-पीला से सुनहरा-भूरा या जैतूनी-भूरा होता है और किनारे की ओर हल्का होता है।",
+      "hymenium": "गलफड़े घने और सँकरे होते हैं और जुड़ाव-बिंदु तक नीचे उतरते हैं। ये आम तौर पर काँटे की तरह शाखित, घुँघराले और आड़ी शिराओं से जुड़े होते हैं, खासकर आधार के पास, और टोपी के गूदे से आसानी से अलग हो जाते हैं। ये पीले-नारंगी से जंग-पीले होते हैं और दबाने पर भूरे पड़ जाते हैं।",
+      "stipe": "डंठल नहीं होता, या जुड़ाव-बिंदु पर केवल एक छोटा पार्श्व ठूँठ होता है। कुछ नमूनों में यह आधार बैंगनी नमदे से ढका होता है।",
+      "flesh": "गूदा पतला, नरम और कुछ स्पंजी, हल्का पीलापन लिए से क्रीम-गेरुआ होता है।",
+      "sporePrint": "बीजाणु छाप पीलापन लिए जंग-भूरी से गेरुई-भूरी होती है। बीजाणु चिकने, चौड़े दीर्घवृत्ताकार, 4–6.5 × 3–4.5 माइक्रोमीटर और डेक्सट्रिनॉइड होते हैं।",
+      "habitat": "शंकुधारी पेड़ों की मृत लकड़ी पर मृतजीवी, जहाँ यह भूरी सड़न पैदा करता है। यह ठूँठों, गिरे हुए तनों और दबी हुई लकड़ी पर, मुख्यतः चीड़ और स्प्रूस की, और तहखानों, खानों और पुरानी इमारतों में शहतीरों, तख्तों और खान के खंभों जैसी तराशी हुई लकड़ी पर अकेले या एक-दूसरे पर चढ़े गुच्छों में उगता है। यह अगस्त से नवंबर तक फलता है, और सबसे अधिक रिकॉर्ड अक्टूबर के हैं।",
+      "uses": "अखाद्य। इसे खाने के लिए नहीं तोड़ा जाता।",
+      "confusion": "Tapinella atrotomentosa कहीं बड़ा और अधिक गूदेदार होता है और इसका डंठल मोटा, गहरा भूरा और मखमली होता है; इसे विषैला माना जाता है। Phyllotopsis nidulans चटक नारंगी होता है, इसकी टोपी रोएँदार, बीजाणु छाप हल्की गुलाबी और अक्सर सड़ती गोभी जैसी तेज़ गंध होती है। Pleurotus ostreatus की टोपी चिकनी, धूसर से भूरी, गलफड़े सफ़ेद-से और बिना शाखा के तथा बीजाणु छाप सफ़ेद-सी से बकाइनी होती है; यह उत्तम खाद्य मशरूम है। Paxillus involutus का डंठल बीच में होता है, यह ज़मीन पर उगता है और घातक विषैला है। Hygrophoropsis aurantiaca के गलफड़े भी काँटे की तरह शाखित और नारंगी होते हैं, पर इसका डंठल बीच में और बीजाणु छाप सफ़ेद होती है, और यह ज़मीन पर या बहुत सड़ी शंकुधारी लकड़ी पर उगता है।",
+      "notes": "खपरैल की तरह परतों में उगने वाले, बिना डंठल के गेरुए-भूरे पंखे, आसानी से अलग होने वाले घुँघराले, शाखित गलफड़े, भूरी बीजाणु छाप और शंकुधारी लकड़ी पर उगना मिलकर इसकी पहचान कराते हैं। इसकी भूरी सड़न इमारतों और खानों की लकड़ी को नुकसान पहुँचा सकती है। यूरोप के अधिकांश रिकॉर्ड अगस्त से नवंबर के बीच के हैं, और चरम अक्टूबर में होता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Gljiva bez stručka, lepezastog do bukovačastog oblika, s okerastožutim do zlatnosmeđim, sitno pustenastim šeširom i gustim, naboranim, račvasto razgranatim žutonarančastim listićima koji se spuštaju do mjesta prirastanja. Raste pojedinačno ili u crjepasto složenim katovima na mrtvom drvu četinjača, osobito na panjevima i deblima borova i smreka, a i na obrađenom drvu u podrumima, rudnicima i starim zgradama, gdje uzrokuje smeđu trulež. U Europi je rasprostranjena.",
+      "cap": "Šešir je promjera 2–10 cm, lepezast, školjkast ili uškast i prirasta bočno, često u crjepasto složenim katovima. Plosnat je do blago udubljen prema mjestu prirastanja, a rub dugo ostaje podvijen te postaje valovit i režnjast. Površina je suha i sitno pustenasta, starenjem sitno ljuskava. Okerastožut je do zlatnosmeđ ili maslinastosmeđ, prema rubu svjetliji.",
+      "hymenium": "Listići su gusti i uski i spuštaju se do mjesta prirastanja. Obično su račvasto razgranati, naborani i poprečno povezani žilicama, osobito pri dnu, i lako se odvajaju od mesa šešira. Žutonarančasti su do hrđastožuti i na pritisak posmeđe.",
+      "stipe": "Stručka nema ili postoji samo kratak bočni bataljak na mjestu prirastanja. Kod nekih nalaza ta je osnova prekrivena ljubičastom pustenastom prevlakom.",
+      "flesh": "Meso je tanko, mekano i pomalo spužvasto, blijedo žućkasto do krem-okerasto.",
+      "sporePrint": "Otisak spora je žućkasto hrđastosmeđ do okerastosmeđ. Spore su glatke, široko elipsoidne, 4–6,5 × 3–4,5 µm, dekstrinoidne.",
+      "habitat": "Saprotrof na mrtvom drvu četinjača, gdje uzrokuje smeđu trulež. Raste pojedinačno ili u busenima koji se preklapaju na panjevima, palim deblima i zakopanom drvu, uglavnom borova i smreka, a i na obrađenom drvu poput greda, dasaka i rudničkih podupirača u podrumima, rudnicima i starim zgradama. Plodna tijela razvija od kolovoza do studenoga, a najviše je nalaza u listopadu.",
+      "uses": "Nejestiva. Ne skuplja se za hranu.",
+      "confusion": "Tapinella atrotomentosa mnogo je veća i mesnatija te ima debeo, tamnosmeđ, baršunast stručak; smatra se otrovnom. Phyllotopsis nidulans je jarko narančasta, s dlakavim šeširom, blijedoružičastim otiskom spora i često jakim mirisom trulog kupusa. Bukovača (Pleurotus ostreatus) ima gladak siv do smeđ šešir, bjelkaste nerazgranate listiće i bjelkast do lila otisak spora; izvrsna je jestiva gljiva. Obična uvijača (Paxillus involutus) ima središnji stručak, raste na tlu i smrtno je otrovna. Lažna lisičica (Hygrophoropsis aurantiaca) također ima račvasto razgranate narančaste listiće, ali ima središnji stručak i bijel otisak spora te raste na tlu ili na jako trulom drvu četinjača.",
+      "notes": "Crjepasto složene okerastosmeđe lepeze bez stručka s naboranim, račvastim listićima koji se lako odvajaju, zajedno sa smeđim otiskom spora i rastom na drvu četinjača, pouzdano je određuju. Smeđa trulež koju uzrokuje može oštetiti drvo u zgradama i rudnicima. Većina europskih nalaza je od kolovoza do studenoga, s vrhuncem u listopadu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Tönk nélküli, legyező vagy laskagomba alakú gomba okkersárga–aranybarna, finoman nemezes kalappal és sűrű, fodros, villásan elágazó sárgásnarancs lemezekkel, amelyek a rögzülés helyéig lefutnak. Egyesével vagy cserépszerűen egymás fölött nő elhalt tűlevelű fán, főként fenyők és lucfenyők tuskóin és törzsein, valamint megmunkált faanyagon pincékben, bányákban és régi épületekben, ahol barna korhadást okoz. Európában elterjedt.",
+      "cap": "A kalap 2–10 cm széles, legyező, kagyló vagy fül alakú, oldalt rögzül, gyakran cserépszerűen egymás fölötti emeletekben. Lapos, a rögzülés felé enyhén bemélyedő, széle sokáig begöngyölt marad, majd hullámos és karéjos lesz. Felülete száraz és finoman nemezes, idősen finoman pikkelyes. Okkersárga–aranybarna vagy olívbarna, a szél felé világosabb.",
+      "hymenium": "A lemezek sűrűk és keskenyek, a rögzülés helyéig lefutnak. Jellemzően villásan elágazók, fodrosak és harántereken összekötöttek, főleg a tövük felé, és könnyen leválnak a kalap húsáról. Sárgásnarancs–rozsdasárga színűek, nyomásra barnulnak.",
+      "stipe": "Tönkje nincs, vagy csak rövid, oldalsó csonk van a rögzülés helyén. Egyes leleteknél ezt a tövet ibolyás nemez borítja.",
+      "flesh": "Húsa vékony, puha és kissé szivacsos, halványsárgás–krémokker.",
+      "sporePrint": "Spórapora sárgás rozsdabarna–okkerbarna. Spórái simák, szélesen ellipszoidok, 4–6,5 × 3–4,5 µm méretűek, dextrinoidok.",
+      "habitat": "Szaprotróf elhalt tűlevelű fán, amelyben barna korhadást okoz. Egyesével vagy egymást fedő csoportokban nő tuskókon, kidőlt törzseken és földbe került fán, főleg erdei- és lucfenyőn, továbbá megmunkált faanyagon, például gerendákon, deszkákon és bányatámokon pincékben, bányákban és régi épületekben. Augusztustól novemberig terem, a legtöbb lelet októberből származik.",
+      "uses": "Nem ehető. Étkezési célra nem gyűjtik.",
+      "confusion": "A bársonyostönkű cölöpgomba (Tapinella atrotomentosa) jóval nagyobb és húsosabb, vastag, sötétbarna, bársonyos tönkje van; mérgezőnek tartják. A narancssárga laskagomba (Phyllotopsis nidulans) élénk narancssárga, szőrös kalapú, halvány rózsaszín spóraporú, és gyakran erős, rothadó káposztára emlékeztető szagú. A késői laskagomba (Pleurotus ostreatus) kalapja sima, szürke–barna, lemezei fehéresek és nem villásak, spórapora fehéres–lila; kiváló ehető gomba. A begöngyöltszélű cölöpgomba (Paxillus involutus) központi tönkű, a talajon nő, és halálosan mérgező. A narancsvörös álrókagomba (Hygrophoropsis aurantiaca) lemezei szintén villásan elágazók és narancssárgák, de központi tönkje és fehér spórapora van, és a talajon vagy erősen korhadt tűlevelű fán nő.",
+      "notes": "A cserépszerűen növő, tönk nélküli okkerbarna legyezők fodros, villás, könnyen leváló lemezekkel, a barna spóraporral és a tűlevelű fán való növéssel együtt teszik felismerhetővé. Barna korhadása károsíthatja az épületek és bányák faanyagát. Az európai leletek többsége augusztus és november közé esik, októberi csúccsal.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293",
+        "https://hu.wikipedia.org/wiki/Nyeletlen_c%C3%B6l%C3%B6pgomba"
+      ],
+      "label": "nyeletlen cölöpgomba"
+    },
+    "id": {
+      "description": "Jamur tanpa tangkai berbentuk kipas atau seperti jamur tiram, dengan tudung kuning oker hingga cokelat keemasan yang berbulu kempa halus serta bilah yang rapat, keriting, bercabang seperti garpu, berwarna kuning jingga, dan menurun hingga titik pelekatan. Jamur ini tumbuh soliter atau bertingkat-tingkat seperti genteng pada kayu mati tumbuhan runjung, terutama pada tunggul dan batang pinus dan cemara norwegia, dan juga pada kayu olahan di ruang bawah tanah, tambang, dan bangunan tua, tempat ia menyebabkan busuk cokelat. Jamur ini tersebar luas di Eropa.",
+      "cap": "Tudungnya berukuran 2–10 cm, berbentuk kipas, kerang, atau telinga, dan melekat di sisi, sering kali dalam tingkat-tingkat yang saling menindih seperti genteng. Tudung datar hingga agak cekung ke arah titik pelekatan, dan tepinya lama tetap tergulung ke dalam lalu menjadi bergelombang dan berlekuk. Permukaannya kering dan berbulu kempa halus, menjadi bersisik halus seiring bertambahnya umur. Warnanya kuning oker hingga cokelat keemasan atau cokelat zaitun, lebih pucat ke arah tepi.",
+      "hymenium": "Bilahnya rapat dan sempit serta menurun hingga titik pelekatan. Bilah biasanya bercabang seperti garpu, keriting, dan terhubung oleh urat melintang, terutama dekat pangkal, dan mudah terlepas dari daging tudung. Warnanya kuning jingga hingga kuning karat dan menjadi lebih cokelat bila ditekan.",
+      "stipe": "Tidak ada tangkai, atau hanya ada tunggul samping yang pendek di titik pelekatan. Pada sebagian temuan, pangkal ini berlapis kempa ungu.",
+      "flesh": "Dagingnya tipis, lunak, dan agak seperti spons, kekuningan pucat hingga krem oker.",
+      "sporePrint": "Cetak sporanya cokelat karat kekuningan hingga cokelat oker. Sporanya halus, elipsoid lebar, berukuran 4–6,5 × 3–4,5 µm, dan dekstrinoid.",
+      "habitat": "Saprotrof pada kayu mati tumbuhan runjung, tempat ia menyebabkan busuk cokelat. Tumbuh soliter atau dalam kelompok yang saling menindih pada tunggul, batang tumbang, dan kayu terkubur, terutama pinus dan cemara norwegia, dan juga pada kayu olahan seperti balok, papan, dan penyangga tambang di ruang bawah tanah, tambang, dan bangunan tua. Berbuah dari Agustus hingga November, dengan catatan terbanyak pada Oktober.",
+      "uses": "Tidak dapat dimakan. Tidak dikumpulkan sebagai makanan.",
+      "confusion": "Tapinella atrotomentosa jauh lebih besar dan berdaging serta memiliki tangkai tebal, cokelat tua, dan seperti beludru; jamur ini dianggap beracun. Phyllotopsis nidulans berwarna jingga cerah, dengan tudung berbulu, cetak spora merah muda pucat, dan sering berbau kuat seperti kubis busuk. Pleurotus ostreatus memiliki tudung halus abu-abu hingga cokelat, bilah keputihan yang tidak bercabang, dan cetak spora keputihan hingga lila; jamur ini adalah jamur pangan unggulan. Paxillus involutus memiliki tangkai di tengah, tumbuh di tanah, dan sangat beracun hingga mematikan. Hygrophoropsis aurantiaca juga memiliki bilah jingga yang bercabang, tetapi tangkainya di tengah dan cetak sporanya putih, dan ia tumbuh di tanah atau pada kayu runjung yang sangat lapuk.",
+      "notes": "Kipas-kipas cokelat oker tanpa tangkai yang tumbuh bertingkat seperti genteng, dengan bilah keriting bercabang yang mudah terlepas, bersama cetak spora cokelat dan pertumbuhannya pada kayu runjung, memudahkan pengenalannya. Busuk cokelat yang ditimbulkannya dapat merusak kayu di bangunan dan tambang. Sebagian besar catatan di Eropa jatuh antara Agustus dan November, dengan puncak pada Oktober.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Fungo senza gambo, a forma di ventaglio o di orecchione, con cappello giallo ocra o bruno dorato, finemente feltrato, e lamelle fitte, crespe, forcate, giallo-arancio, decorrenti fino al punto di attacco. Cresce isolato o in mensole embricate sul legno morto di conifere, soprattutto su ceppaie e tronchi di pino e abete rosso, e anche sul legname lavorato in cantine, miniere e vecchi edifici, dove provoca una carie bruna. È diffuso in Europa.",
+      "cap": "Il cappello misura 2–10 cm di larghezza, è a ventaglio, a conchiglia o a orecchio e si attacca lateralmente, spesso in piani embricati. È piano o leggermente depresso verso il punto di attacco, e il margine resta a lungo involuto e diventa ondulato e lobato. La superficie è asciutta e finemente feltrata, con l’età finemente squamulosa. È giallo ocra o bruno dorato o bruno oliva, più chiaro verso il margine.",
+      "hymenium": "Le lamelle sono fitte e strette e decorrono fino al punto di attacco. Sono tipicamente forcate, crespe e unite da venature trasversali, soprattutto verso la base, e si staccano facilmente dalla carne del cappello. Sono giallo-arancio o giallo ruggine e imbruniscono alla pressione.",
+      "stipe": "Il gambo manca, oppure c’è solo un breve moncone laterale nel punto di attacco. In alcune raccolte questa base porta un feltro violetto.",
+      "flesh": "La carne è sottile, molle e un po’ spugnosa, giallastra pallida o crema ocra.",
+      "sporePrint": "La sporata è bruno ruggine giallastra o bruno ocra. Le spore sono lisce, largamente ellissoidi, 4–6,5 × 3–4,5 µm, destrinoidi.",
+      "habitat": "Saprotrofo sul legno morto di conifere, dove provoca una carie bruna. Cresce isolato o in cespi embricati su ceppaie, tronchi caduti e legno interrato, soprattutto di pino e abete rosso, e anche su legname lavorato come travi, assi e puntelli di miniera in cantine, miniere e vecchi edifici. Fruttifica da agosto a novembre, con la maggior parte delle segnalazioni in ottobre.",
+      "uses": "Non commestibile. Non viene raccolto a scopo alimentare.",
+      "confusion": "Tapinella atrotomentosa è molto più grande e carnosa e ha un gambo spesso, bruno scuro e vellutato; è considerata velenosa. Phyllotopsis nidulans è arancione vivo, con cappello peloso, sporata rosa pallido e spesso un forte odore di cavolo marcio. Il gelone (Pleurotus ostreatus) ha cappello liscio da grigio a bruno, lamelle biancastre non forcate e sporata da biancastra a lilla; è un ottimo commestibile. Il paxillo involuto (Paxillus involutus) ha un gambo centrale, cresce a terra ed è mortale. Il falso gallinaccio (Hygrophoropsis aurantiaca) ha anch’esso lamelle arancioni forcate, ma ha un gambo centrale e sporata bianca e cresce a terra o su legno di conifere molto marcescente.",
+      "notes": "I ventagli bruno ocra senza gambo, disposti a mensole embricate, con lamelle crespe e forcate che si staccano facilmente, insieme alla sporata bruna e alla crescita su legno di conifere, permettono di riconoscerlo. La sua carie bruna può danneggiare il legname di edifici e miniere. La maggior parte delle segnalazioni europee cade tra agosto e novembre, con un picco in ottobre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "柄のない扇形またはヒラタケ形のきのこで、傘は黄土黄色から金褐色で細かいフェルト状、ひだは密で縮れ、二又に分岐し、黄橙色で付着点へ垂生する。針葉樹の枯れ木、とくにマツやトウヒの切り株や幹に、また地下室、坑道、古い建物の木材上に単生または瓦状に重なって生え、褐色腐朽を起こす。ヨーロッパに広く分布する。",
+      "cap": "傘は径2–10 cmで、扇形、貝殻形または耳形、側方で基物に付着し、しばしば瓦状に重なった段をなす。平らから付着点に向かってややくぼみ、縁は長く内側に巻き、のちに波打って裂片状になる。表面は乾いて細かいフェルト状で、古くなると細かい鱗片状になる。色は黄土黄色から金褐色またはオリーブ褐色で、縁ほど淡い。",
+      "hymenium": "ひだは密で狭く、付着点へ垂生する。典型的には二又に分岐し、縮れ、とくに基部近くで横脈で連絡し、傘の肉から容易にはがれる。黄橙色からさび黄色で、押すと褐色を帯びる。",
+      "stipe": "柄はないか、付着点に短い側生の突起があるだけである。一部の標本では、この基部に紫色のフェルト状の毛がある。",
+      "flesh": "肉は薄く柔らかく、ややスポンジ状で、淡黄色からクリーム黄土色。",
+      "sporePrint": "胞子紋は黄色みを帯びたさび褐色から黄土褐色。胞子は平滑な広楕円形で、4–6.5 × 3–4.5 µm、偽アミロイド。",
+      "habitat": "針葉樹の枯れ木上に生える腐生菌で、褐色腐朽を起こす。主にマツやトウヒの切り株、倒木、埋もれ木に、また地下室、坑道、古い建物の梁、板、坑木などの加工材上に単生または重なり合って群生する。8月から11月に発生し、記録は10月が最も多い。",
+      "uses": "食不適。食用に採取されることはない。",
+      "confusion": "ニワタケ（Tapinella atrotomentosa）ははるかに大きく肉厚で、太い暗褐色のビロード状の柄をもち、有毒とされる。キヒラタケ（Phyllotopsis nidulans）は鮮やかな橙色で、傘は毛に覆われ、胞子紋は淡いピンク色、しばしば腐ったキャベツのような強い臭いがある。ヒラタケ（Pleurotus ostreatus）は傘が平滑で灰色から褐色、ひだは白っぽく分岐せず、胞子紋は白っぽいかライラック色で、優れた食用きのこである。ヒダハタケ（Paxillus involutus）は中心生の柄をもち、地上に生え、命にかかわる猛毒である。ヒロハアンズタケ（Hygrophoropsis aurantiaca）も二又に分岐する橙色のひだをもつが、中心生の柄と白色の胞子紋をもち、地上またはよく腐った針葉樹材上に生える。",
+      "notes": "瓦状に重なる柄のない黄土褐色の扇形の傘、容易にはがれる縮れた二又のひだ、褐色の胞子紋、針葉樹材上の発生があわせて識別の手がかりになる。その褐色腐朽は建物や坑道の木材を傷めることがある。ヨーロッパの記録の大半は8月から11月で、10月にピークがある。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "イチョウタケ"
+    },
+    "ko": {
+      "description": "대가 없는 부채꼴 또는 느타리 모양의 버섯으로, 갓은 황토빛 노란색에서 금빛 갈색이고 미세한 펠트 모양이며, 주름살은 빽빽하고 곱슬곱슬하며 두 갈래로 갈라지는 노란 주황색으로 부착점까지 내려붙는다. 침엽수의 죽은 나무, 특히 소나무와 가문비나무의 그루터기와 줄기에, 또 지하실, 광산, 오래된 건물의 가공 목재에 홀로 또는 기와처럼 층층이 겹쳐 나며 갈색부후를 일으킨다. 유럽에 널리 분포한다.",
+      "cap": "갓은 지름 2–10 cm이고 부채꼴, 조개껍데기 모양 또는 귀 모양이며 옆으로 붙고, 흔히 기와처럼 겹친 층을 이룬다. 편평하거나 부착점 쪽으로 약간 오목하며, 가장자리는 오랫동안 안쪽으로 말려 있다가 물결 모양이 되고 갈라진다. 표면은 건조하고 미세한 펠트 모양이며 오래되면 미세한 비늘 모양이 된다. 색은 황토빛 노란색에서 금빛 갈색 또는 올리브 갈색이며 가장자리 쪽이 더 연하다.",
+      "hymenium": "주름살은 빽빽하고 좁으며 부착점까지 내려붙는다. 대개 두 갈래로 갈라지고 곱슬곱슬하며, 특히 밑동 근처에서 가로맥으로 연결되고, 갓의 살에서 쉽게 떨어진다. 노란 주황색에서 녹슨 노란색이며 누르면 갈색을 띤다.",
+      "stipe": "대가 없거나 부착점에 짧은 측생 돌기만 있다. 일부 표본에서는 이 밑동이 보라색 펠트로 덮여 있다.",
+      "flesh": "살은 얇고 부드러우며 약간 스펀지 같고, 연한 노란빛에서 크림빛 황토색이다.",
+      "sporePrint": "포자문은 노란빛을 띤 녹슨 갈색에서 황토 갈색이다. 포자는 매끄럽고 넓은 타원형이며 크기는 4–6.5 × 3–4.5 µm이고 덱스트리노이드이다.",
+      "habitat": "침엽수의 죽은 나무에 나는 부생균으로 갈색부후를 일으킨다. 주로 소나무와 가문비나무의 그루터기, 쓰러진 줄기, 묻힌 나무에, 또 지하실, 광산, 오래된 건물의 들보, 판자, 갱목 같은 가공 목재에 홀로 또는 겹쳐서 무리 지어 난다. 8월부터 11월까지 발생하며 기록은 10월에 가장 많다.",
+      "uses": "식용 불가. 식용으로 채취하지 않는다.",
+      "confusion": "Tapinella atrotomentosa는 훨씬 크고 살이 두꺼우며, 굵고 짙은 갈색의 벨벳 같은 대를 가지고 독버섯으로 여겨진다. Phyllotopsis nidulans는 선명한 주황색이며 갓에 털이 있고 포자문은 연분홍색이며 흔히 썩은 양배추 같은 강한 냄새가 난다. 느타리(Pleurotus ostreatus)는 매끄러운 회색에서 갈색의 갓, 갈라지지 않는 흰빛 주름살, 흰빛에서 연보라색의 포자문을 가지며 훌륭한 식용버섯이다. 주름우단버섯(Paxillus involutus)은 중심생 대를 가지고 땅에 나며 치명적인 독버섯이다. 우단버섯아재비(Hygrophoropsis aurantiaca)도 두 갈래로 갈라지는 주황색 주름살을 가지지만 중심생 대와 흰 포자문을 가지며 땅이나 많이 썩은 침엽수 목재에 난다.",
+      "notes": "기와처럼 층층이 자라는 대 없는 황토 갈색 부채 모양의 갓, 쉽게 떨어지는 곱슬곱슬한 두 갈래 주름살, 갈색 포자문, 침엽수 목재에 나는 습성으로 알아볼 수 있다. 이 버섯이 일으키는 갈색부후는 건물과 광산의 목재를 손상시킬 수 있다. 유럽 기록의 대부분은 8월부터 11월 사이이며 10월에 정점을 이룬다.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "은행잎버섯"
+    },
+    "lt": {
+      "description": "Bekotis, vėduoklės ar kreivabudės formos grybas su ochriškai geltona iki auksinės rudos, smulkiai veltiniška kepurėle ir tankiomis, garbanotomis, šakutiškai išsišakojusiomis gelsvai oranžinėmis lakštelėmis, nusileidžiančiomis iki prisitvirtinimo vietos. Auga pavieniui arba čerpiškai vienas virš kito ant negyvos spygliuočių medienos, ypač ant pušų ir eglių kelmų ir kamienų, taip pat ant apdirbtos medienos rūsiuose, kasyklose ir senuose pastatuose, kur sukelia rudąjį puvinį. Europoje paplitęs plačiai.",
+      "cap": "Kepurėlė 2–10 cm pločio, vėduoklės, kriauklės ar ausies formos, prisitvirtinusi šonu, dažnai čerpiškai išsidėsčiusiais aukštais. Ji plokščia iki šiek tiek įdubusios prie prisitvirtinimo vietos, o kraštas ilgai lieka įlinkęs ir tampa banguotas bei skiautėtas. Paviršius sausas ir smulkiai veltiniškas, senstant smulkiai žvynuotas. Ji ochriškai geltona iki auksinės rudos ar alyvinės rudos, link krašto šviesesnė.",
+      "hymenium": "Lakštelės tankios ir siauros, nusileidžia iki prisitvirtinimo vietos. Jos paprastai šakutiškai išsišakojusios, garbanotos ir sujungtos skersinėmis gyslelėmis, ypač prie pagrindo, ir lengvai atsiskiria nuo kepurėlės minkštimo. Jos gelsvai oranžinės iki rūdžių geltonumo ir paspaudus paruduoja.",
+      "stipe": "Koto nėra arba prisitvirtinimo vietoje yra tik trumpas šoninis bigelis. Kai kurių radinių šis pagrindas padengtas violetiniu veltiniu.",
+      "flesh": "Minkštimas plonas, minkštas ir kiek kempiniškas, blyškiai gelsvas iki kreminio ochrinio.",
+      "sporePrint": "Sporų atspaudas gelsvai rūdžių rudas iki ochriškai rudo. Sporos lygios, plačiai elipsoidinės, 4–6,5 × 3–4,5 µm, dekstrinoidinės.",
+      "habitat": "Saprotrofas ant negyvos spygliuočių medienos, kurioje sukelia rudąjį puvinį. Auga pavieniui arba persidengiančiomis grupėmis ant kelmų, nuvirtusių kamienų ir užkastos medienos, daugiausia pušų ir eglių, taip pat ant apdirbtos medienos, pavyzdžiui, sijų, lentų ir kasyklų ramsčių rūsiuose, kasyklose ir senuose pastatuose. Vaisiakūnius sudaro nuo rugpjūčio iki lapkričio, daugiausia radinių spalio mėnesį.",
+      "uses": "Nevalgomas. Maistui nerenkamas.",
+      "confusion": "Juodkotė meškutė (Tapinella atrotomentosa) daug didesnė ir mėsingesnė, turi storą, tamsiai rudą, aksominį kotą; laikoma nuodinga. Vėduoklinė meškaitė (Phyllotopsis nidulans) ryškiai oranžinė, plaukuota kepurėle, blyškiai rausvu sporų atspaudu ir dažnai stipriu pūvančių kopūstų kvapu. Gluosninė kreivabudė (Pleurotus ostreatus) turi lygią pilką iki rudos kepurėlę, balsvas neišsišakojusias lakšteles ir balsvą iki alyvinio sporų atspaudą; tai puikus valgomasis grybas. Pilkoji meškutė (Paxillus involutus) turi centrinį kotą, auga ant žemės ir yra mirtinai nuodinga. Voveraitinė guotelė (Hygrophoropsis aurantiaca) taip pat turi šakutiškai išsišakojusias oranžines lakšteles, tačiau turi centrinį kotą ir baltą sporų atspaudą ir auga ant žemės arba ant labai supuvusios spygliuočių medienos.",
+      "notes": "Čerpiškai augančios bekotės ochriškai rudos vėduoklės su garbanotomis, šakutiškomis, lengvai atsiskiriančiomis lakštelėmis kartu su rudu sporų atspaudu ir augimu ant spygliuočių medienos leidžia jį atpažinti. Jo sukeliamas rudasis puvinys gali pažeisti medieną pastatuose ir kasyklose. Dauguma Europos radinių būna nuo rugpjūčio iki lapkričio, daugiausia spalio mėnesį.",
+      "names": [
+        "vėduoklinė meškutė"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "vėduoklinė storalūpė"
+    },
+    "lv": {
+      "description": "Kātiņa nav; sēne ir vēdekļveida vai austersēnei līdzīga, ar okerdzeltenu līdz zeltaini brūnu, smalki filcainu cepurīti un blīvām, sprogainām, dakšveidīgi zarotām dzeltenoranžām lapiņām, kas noslīd līdz piestiprināšanās vietai. Aug pa vienai vai jumtiņveidīgi cita virs citas uz atmirušas skuju koku koksnes, īpaši uz priežu un egļu celmiem un stumbriem, kā arī uz apstrādātas koksnes pagrabos, raktuvēs un vecās ēkās, kur izraisa brūno trupi. Eiropā ir plaši izplatīta.",
+      "cap": "Cepurīte ir 2–10 cm plata, vēdekļveida, gliemežnīcveida vai auss formas un piestiprinās ar sānu, bieži jumtiņveidīgi sakārtotos stāvos. Tā ir plakana līdz nedaudz iedobta pie piestiprināšanās vietas, un mala ilgi paliek ieliekta un kļūst viļņota un daivaina. Virsma ir sausa un smalki filcaina, vecumā smalki zvīņaina. Tā ir okerdzeltena līdz zeltaini brūna vai olīvbrūna, malas virzienā gaišāka.",
+      "hymenium": "Lapiņas ir blīvas un šauras un noslīd līdz piestiprināšanās vietai. Tās parasti ir dakšveidīgi zarotas, sprogainas un savienotas ar šķērsdzīslām, īpaši pie pamatnes, un viegli atdalās no cepurītes mīkstuma. Tās ir dzeltenoranžas līdz rūsganā dzeltenas un, uzspiežot, kļūst brūnākas.",
+      "stipe": "Kātiņa nav, vai piestiprināšanās vietā ir tikai īss sānu stumbenis. Dažiem atradumiem šī pamatne ir klāta ar violetu filcu.",
+      "flesh": "Mīkstums ir plāns, mīksts un nedaudz porains, bāli dzeltenīgs līdz krēmkrāsas okera.",
+      "sporePrint": "Sporu nospiedums ir dzeltenīgi rūsganbrūns līdz okerbrūns. Sporas ir gludas, plati elipsoidālas, 4–6,5 × 3–4,5 µm, dekstrinoīdas.",
+      "habitat": "Saprotrofs uz atmirušas skuju koku koksnes, kurā izraisa brūno trupi. Aug pa vienai vai pārklājošās grupās uz celmiem, kritušiem stumbriem un apraktas koksnes, galvenokārt priedēm un eglēm, kā arī uz apstrādātas koksnes, piemēram, sijām, dēļiem un raktuvju balstiem pagrabos, raktuvēs un vecās ēkās. Augļķermeņus veido no augusta līdz novembrim, visvairāk atradumu ir oktobrī.",
+      "uses": "Neēdama. Pārtikai netiek vākta.",
+      "confusion": "Samtainā mietene (Tapinella atrotomentosa) ir daudz lielāka un gaļīgāka, ar resnu, tumši brūnu, samtainu kātiņu; to uzskata par indīgu. Oranžā puslocene (Phyllotopsis nidulans) ir spilgti oranža, ar matainu cepurīti, bāli rozā sporu nospiedumu un bieži ar spēcīgu pūstošu kāpostu smaržu. Austeru sānause (Pleurotus ostreatus) ir ar gludu pelēku līdz brūnu cepurīti, bālganām nezarotām lapiņām un bālganu līdz ceriņkrāsas sporu nospiedumu; tā ir lieliska ēdama sēne. Kailā mietene (Paxillus involutus) ir ar centrālu kātiņu, aug uz zemes un ir nāvējoši indīga. Dzeltensarkanajai negailenei (Hygrophoropsis aurantiaca) arī ir dakšveidīgi zarotas oranžas lapiņas, taču tai ir centrāls kātiņš un balts sporu nospiedums, un tā aug uz zemes vai uz stipri satrupējušas skuju koku koksnes.",
+      "notes": "Jumtiņveidīgi augošie okerbrūnie vēdekļi bez kātiņa ar sprogainām, dakšveidīgām, viegli atdalāmām lapiņām kopā ar brūno sporu nospiedumu un augšanu uz skuju koku koksnes ļauj to atpazīt. Tās izraisītā brūnā trupe var bojāt koksni ēkās un raktuvēs. Lielākā daļa Eiropas atradumu ir no augusta līdz novembrim, ar maksimumu oktobrī.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "kamoleņu mietene"
+    },
+    "nl": {
+      "description": "Een steelloze, waaier- tot oestervormige paddenstoel met een okergele tot goudbruine, fijn viltige hoed en dicht opeenstaande, gekroesde, gevorkte geeloranje plaatjes die aflopen naar het aanhechtingspunt. Hij groeit alleen of dakpansgewijs op dood naaldhout, vooral op stronken en stammen van den en spar, en ook op verwerkt hout in kelders, mijnen en oude gebouwen, waar hij bruinrot veroorzaakt. Hij is wijdverspreid in Europa.",
+      "cap": "De hoed is 2–10 cm breed, waaier-, schelp- of oorvormig en zijdelings aangehecht, vaak in dakpansgewijs overlappende etages. Hij is vlak tot licht ingedeukt naar het aanhechtingspunt, en de rand blijft lang ingerold en wordt golvend en gelobd. Het oppervlak is droog en fijn viltig, met de leeftijd fijn geschubd. Hij is okergeel tot goudbruin of olijfbruin, naar de rand toe lichter.",
+      "hymenium": "De plaatjes staan dicht opeen, zijn smal en lopen af naar het aanhechtingspunt. Ze zijn kenmerkend gevorkt, gekroesd en met dwarsaders verbonden, vooral bij de basis, en ze laten gemakkelijk los van het hoedvlees. Ze zijn geeloranje tot roestgeel en worden bruiner bij kneuzing.",
+      "stipe": "Er is geen steel, of alleen een korte zijdelingse stomp bij het aanhechtingspunt. Bij sommige vondsten draagt deze basis een violet vilt.",
+      "flesh": "Het vlees is dun, zacht en enigszins sponzig, bleek geelachtig tot crème-oker.",
+      "sporePrint": "De sporenprint is geelachtig roestbruin tot okerbruin. De sporen zijn glad, breed ellipsoïde, 4–6,5 × 3–4,5 µm, en dextrinoïde.",
+      "habitat": "Saprotroof op dood naaldhout, waarin hij bruinrot veroorzaakt. Hij groeit alleen of in overlappende groepen op stronken, liggende stammen en begraven hout, vooral van den en spar, en ook op verwerkt hout zoals balken, planken en mijnstutten in kelders, mijnen en oude gebouwen. Hij vormt vruchtlichamen van augustus tot november, met de meeste waarnemingen in oktober.",
+      "uses": "Oneetbaar. Hij wordt niet voor consumptie verzameld.",
+      "confusion": "De Zwartvoetkrulzoom (Tapinella atrotomentosa) is veel groter en vleziger en heeft een dikke, donkerbruine, fluwelige steel; hij geldt als giftig. De oranje oesterzwam (Phyllotopsis nidulans) is feloranje, met een behaarde hoed, een bleekroze sporenprint en vaak een sterke geur van rottende kool. De Gewone oesterzwam (Pleurotus ostreatus) heeft een gladde grijze tot bruine hoed, witachtige, niet gevorkte plaatjes en een witachtige tot lila sporenprint; hij is een uitstekende eetbare paddenstoel. De Gewone krulzoom (Paxillus involutus) heeft een centrale steel, groeit op de grond en is dodelijk giftig. De Valse hanenkam (Hygrophoropsis aurantiaca) heeft ook gevorkte oranje plaatjes, maar heeft een centrale steel en een witte sporenprint en groeit op de grond of op sterk vermolmd naaldhout.",
+      "notes": "De dakpansgewijs groeiende, steelloze okerbruine waaiers met gekroesde, gevorkte plaatjes die gemakkelijk loslaten, samen met de bruine sporenprint en de groei op naaldhout, maken hem herkenbaar. Zijn bruinrot kan hout in gebouwen en mijnen aantasten. De meeste Europese waarnemingen vallen tussen augustus en november, met een piek in oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nederlandsesoorten.nl/",
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "Ongesteelde krulzoom"
+    },
+    "no": {
+      "description": "En stilkløs, vifte- til østerssoppformet sopp med okergul til gyllenbrun, fint filtet hatt og tette, krusete, gaffeldelte gulorange skiver som løper ned mot festepunktet. Den vokser enkeltvis eller taklagt på død bartreved, særlig på stubber og stammer av furu og gran, og også på bearbeidet trevirke i kjellere, gruver og gamle bygninger, der den gir brunråte. Den er utbredt i Europa.",
+      "cap": "Hatten er 2–10 cm bred, vifte-, musling- eller øreformet og festet på siden, ofte i taklagte etasjer over hverandre. Den er flat til svakt nedsenket mot festepunktet, og kanten forblir lenge innrullet og blir bølget og lappet. Overflaten er tørr og fint filtet, med alderen fint skjellet. Den er okergul til gyllenbrun eller olivenbrun, lysere mot kanten.",
+      "hymenium": "Skivene er tette og smale og løper ned mot festepunktet. De er typisk gaffeldelte, krusete og forbundet med tverrårer, særlig ved basis, og de løsner lett fra hattekjøttet. De er gulorange til rustgule og blir brunere ved trykk.",
+      "stipe": "Stilk mangler, eller det er bare en kort sidestilt stump ved festepunktet. Hos noen funn bærer denne basisen en fiolett filt.",
+      "flesh": "Kjøttet er tynt, mykt og noe svampaktig, blekt gulaktig til kremoker.",
+      "sporePrint": "Sporefargen er gulaktig rustbrun til okerbrun. Sporene er glatte, bredt ellipsoide, 4–6,5 × 3–4,5 µm, og dekstrinoide.",
+      "habitat": "Saprotrof på død bartreved, der den gir brunråte. Den vokser enkeltvis eller i overlappende grupper på stubber, liggende stammer og nedgravd ved, mest av furu og gran, og også på bearbeidet trevirke som bjelker, bord og gruvestøtter i kjellere, gruver og gamle bygninger. Den danner fruktlegemer fra august til november, med flest funn i oktober.",
+      "uses": "Uspiselig. Den plukkes ikke til mat.",
+      "confusion": "Fløyelspluggsopp (Tapinella atrotomentosa) er mye større og kjøttfullere og har en tykk, mørkebrun, fløyelsaktig stilk; den regnes som giftig. Ferskenhatt (Phyllotopsis nidulans) er klart oransje, med hårete hatt, blek rosa sporefarge og ofte en sterk lukt av råtnende kål. Blågrå østerssopp (Pleurotus ostreatus) har en glatt grå til brun hatt, hvitaktige, ugreinede skiver og hvitaktig til lilla sporefarge; den er en utmerket matsopp. Pluggsopp (Paxillus involutus) har en sentral stilk, vokser på bakken og er dødelig giftig. Falsk kantarell (Hygrophoropsis aurantiaca) har også gaffeldelte oransje skiver, men har en sentral stilk og hvit sporefarge og vokser på bakken eller på sterkt morken bartreved.",
+      "notes": "De taklagte, stilkløse okerbrune viftene med krusete, gaffeldelte skiver som lett løsner kjennetegner den sammen med den brune sporefargen og veksten på bartreved. Brunråten den gir kan skade trevirke i bygninger og gruver. De fleste europeiske funnene ligger mellom august og november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293",
+        "https://no.wikipedia.org/wiki/Huspluggsopp"
+      ],
+      "label": "huspluggsopp"
+    },
+    "pl": {
+      "description": "Grzyb bez trzonu, wachlarzowaty lub boczniakowaty, z ochrowożółtym do złotobrązowego, drobno filcowatym kapeluszem i gęstymi, kędzierzawymi, widlasto rozgałęzionymi żółtopomarańczowymi blaszkami zbiegającymi do miejsca przyrastania. Rośnie pojedynczo lub dachówkowato na martwym drewnie drzew iglastych, zwłaszcza na pniakach i kłodach sosen i świerków, a także na obrobionym drewnie w piwnicach, kopalniach i starych budynkach, gdzie powoduje brunatną zgniliznę. Jest szeroko rozpowszechniony w Europie.",
+      "cap": "Kapelusz ma 2–10 cm średnicy, jest wachlarzowaty, muszlowaty lub uszkowaty i przyrasta bokiem, często w dachówkowato zachodzących na siebie piętrach. Jest płaski do lekko wklęsłego przy miejscu przyrastania, a brzeg długo pozostaje podwinięty, później falisty i klapowany. Powierzchnia jest sucha i drobno filcowata, z wiekiem drobno łuseczkowata. Jest ochrowożółty do złotobrązowego lub oliwkowobrązowego, jaśniejszy ku brzegowi.",
+      "hymenium": "Blaszki są gęste i wąskie i zbiegają do miejsca przyrastania. Są zwykle widlasto rozgałęzione, kędzierzawe i połączone poprzecznymi żyłkami, zwłaszcza przy nasadzie, i łatwo oddzielają się od miąższu kapelusza. Są żółtopomarańczowe do rdzawożółtych i po uciśnięciu brązowieją.",
+      "stipe": "Trzonu brak lub jest tylko krótki boczny wyrostek w miejscu przyrastania. U niektórych okazów ta nasada jest pokryta fioletowym filcem.",
+      "flesh": "Miąższ jest cienki, miękki i nieco gąbczasty, bladożółtawy do kremowoochrowego.",
+      "sporePrint": "Wysyp zarodników jest żółtawordzawobrązowy do ochrowobrązowego. Zarodniki są gładkie, szeroko elipsoidalne, 4–6,5 × 3–4,5 µm, dekstrynoidalne.",
+      "habitat": "Saprotrof na martwym drewnie drzew iglastych, powodujący brunatną zgniliznę. Rośnie pojedynczo lub w zachodzących na siebie skupiskach na pniakach, powalonych pniach i zagrzebanym drewnie, głównie sosen i świerków, a także na obrobionym drewnie, takim jak belki, deski i stemple w piwnicach, kopalniach i starych budynkach. Owocniki tworzy od sierpnia do listopada, najwięcej notowań pochodzi z października.",
+      "uses": "Grzyb niejadalny. Nie zbiera się go do jedzenia.",
+      "confusion": "Ponurnik aksamitny (Tapinella atrotomentosa) jest znacznie większy i bardziej mięsisty, ma gruby, ciemnobrązowy, aksamitny trzon i uchodzi za trujący. Boczniaczek pomarańczowożółty (Phyllotopsis nidulans) jest jaskrawopomarańczowy, ma owłosiony kapelusz, bladoróżowy wysyp zarodników i często silny zapach gnijącej kapusty. Boczniak ostrygowaty (Pleurotus ostreatus) ma gładki szary do brązowego kapelusz, białawe nierozgałęzione blaszki i białawy do liliowego wysyp zarodników; jest cenionym grzybem jadalnym. Krowiak podwinięty (Paxillus involutus) ma centralny trzon, rośnie na ziemi i jest śmiertelnie trujący. Lisówka pomarańczowa (Hygrophoropsis aurantiaca) również ma widlasto rozgałęzione pomarańczowe blaszki, ale ma centralny trzon i biały wysyp zarodników i rośnie na ziemi lub na silnie zbutwiałym drewnie drzew iglastych.",
+      "notes": "Dachówkowato ułożone, pozbawione trzonu ochrowobrązowe wachlarze z kędzierzawymi, widlastymi blaszkami, które łatwo się oddzielają, wraz z brązowym wysypem zarodników i wzrostem na drewnie iglastym pozwalają go rozpoznać. Brunatna zgnilizna, którą powoduje, może niszczyć drewno w budynkach i kopalniach. Większość europejskich notowań przypada na okres od sierpnia do listopada, ze szczytem w październiku.",
+      "names": [
+        "ponurnik niekształtny"
+      ],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Ponurnik_bocznotrzonowy",
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "ponurnik bocznotrzonowy"
+    },
+    "pt": {
+      "description": "Cogumelo sem pé, em forma de leque ou de cogumelo-ostra, com chapéu amarelo-ocre a castanho-dourado, finamente feltrado, e lâminas apertadas, crespas, bifurcadas, amarelo-alaranjadas, que descem até ao ponto de inserção. Cresce isolado ou em andares imbricados sobre madeira morta de coníferas, sobretudo em cepos e troncos de pinheiros e espruces, e também sobre madeira trabalhada em caves, minas e edifícios antigos, onde causa podridão castanha. Está difundido na Europa.",
+      "cap": "O chapéu mede 2–10 cm de largura, tem forma de leque, de concha ou de orelha e insere-se lateralmente, muitas vezes em andares imbricados. É plano a ligeiramente deprimido junto ao ponto de inserção, e a margem permanece enrolada durante muito tempo e torna-se ondulada e lobada. A superfície é seca e finamente feltrada, tornando-se finamente escamosa com a idade. É amarelo-ocre a castanho-dourado ou castanho-azeitona, mais claro para a margem.",
+      "hymenium": "As lâminas são apertadas e estreitas e descem até ao ponto de inserção. São tipicamente bifurcadas, crespas e ligadas por veias transversais, sobretudo junto à base, e separam-se facilmente da carne do chapéu. São amarelo-alaranjadas a amarelo-ferrugem e acastanham ao toque.",
+      "stipe": "Não tem pé, ou tem apenas um curto coto lateral no ponto de inserção. Em algumas colheitas essa base apresenta um feltro violeta.",
+      "flesh": "A carne é fina, mole e algo esponjosa, amarelada-pálida a creme-ocre.",
+      "sporePrint": "A esporada é castanho-ferrugem amarelada a castanho-ocre. Os esporos são lisos, largamente elipsoides, com 4–6,5 × 3–4,5 µm, e dextrinoides.",
+      "habitat": "Sapróbio em madeira morta de coníferas, onde causa podridão castanha. Cresce isolado ou em grupos imbricados em cepos, troncos caídos e madeira enterrada, principalmente de pinheiros e espruces, e também em madeira trabalhada como vigas, tábuas e escoras de mina em caves, minas e edifícios antigos. Frutifica de agosto a novembro, com a maioria dos registos em outubro.",
+      "uses": "Não comestível. Não é apanhado para consumo.",
+      "confusion": "Tapinella atrotomentosa é muito maior e mais carnuda e tem um pé grosso, castanho-escuro e aveludado; é considerada tóxica. Phyllotopsis nidulans é laranja-vivo, com chapéu peludo, esporada rosa-pálida e muitas vezes um forte cheiro a couve podre. O cogumelo-ostra (Pleurotus ostreatus) tem chapéu liso cinzento a castanho, lâminas esbranquiçadas não bifurcadas e esporada esbranquiçada a lilás; é um excelente comestível. Paxillus involutus tem pé central, cresce no solo e é mortal. O falsa-míscaro (Hygrophoropsis aurantiaca) também tem lâminas alaranjadas bifurcadas, mas tem pé central e esporada branca e cresce no solo ou em madeira de coníferas muito apodrecida.",
+      "notes": "Os leques castanho-ocre sem pé, em andares imbricados, com lâminas crespas e bifurcadas que se destacam facilmente, juntamente com a esporada castanha e o crescimento em madeira de coníferas, permitem reconhecê-lo. A sua podridão castanha pode danificar a madeira de edifícios e minas. A maioria dos registos europeus situa-se entre agosto e novembro, com um pico em outubro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Ciupercă fără picior, în formă de evantai sau de păstrăv de fag, cu pălăria galben-ocru până la brun-aurie, fin pâsloasă, și lamele dese, încrețite, bifurcate, galben-portocalii, decurente până la punctul de prindere. Crește solitar sau în etaje suprapuse pe lemn mort de conifere, mai ales pe cioate și trunchiuri de pin și molid, și de asemenea pe lemn prelucrat în pivnițe, mine și clădiri vechi, unde produce putregai brun. Este răspândită în Europa.",
+      "cap": "Pălăria are 2–10 cm lățime, este în formă de evantai, de scoică sau de ureche și se prinde lateral, adesea în etaje suprapuse. Este plată până la ușor adâncită spre punctul de prindere, iar marginea rămâne mult timp răsucită și devine ondulată și lobată. Suprafața este uscată și fin pâsloasă, cu vârsta fin solzoasă. Este galben-ocru până la brun-auriu sau brun-măsliniu, mai deschisă spre margine.",
+      "hymenium": "Lamelele sunt dese și înguste și coboară până la punctul de prindere. Sunt de obicei bifurcate, încrețite și unite prin vene transversale, mai ales spre bază, și se desprind ușor de carnea pălăriei. Sunt galben-portocalii până la galben-ruginii și se brunifică la apăsare.",
+      "stipe": "Piciorul lipsește sau există doar un ciot lateral scurt la punctul de prindere. La unele exemplare această bază poartă o pâslă violetă.",
+      "flesh": "Carnea este subțire, moale și oarecum spongioasă, gălbuie-pală până la crem-ocru.",
+      "sporePrint": "Sporeea este brun-ruginie gălbuie până la brun-ocru. Sporii sunt netezi, larg elipsoidali, 4–6,5 × 3–4,5 µm, dextrinoizi.",
+      "habitat": "Saprotrofă pe lemn mort de conifere, unde produce putregai brun. Crește solitar sau în grupuri suprapuse pe cioate, trunchiuri căzute și lemn îngropat, mai ales de pin și molid, și de asemenea pe lemn prelucrat, cum ar fi grinzi, scânduri și stâlpi de mină în pivnițe, mine și clădiri vechi. Fructifică din august până în noiembrie, cu cele mai multe semnalări în octombrie.",
+      "uses": "Necomestibilă. Nu se culege pentru consum.",
+      "confusion": "Porceasca (Tapinella atrotomentosa) este mult mai mare și mai cărnoasă și are un picior gros, brun-închis, catifelat; este considerată otrăvitoare. Phyllotopsis nidulans este portocaliu aprins, cu pălăria păroasă, sporee roz-pal și adesea un miros puternic de varză putredă. Păstrăvul de fag (Pleurotus ostreatus) are pălăria netedă, cenușie până la brună, lamele albicioase nebifurcate și sporee albicioasă până la liliachie; este o ciupercă comestibilă excelentă. Buretele porcesc (Paxillus involutus) are picior central, crește pe sol și este mortal. Gălbiorul fals (Hygrophoropsis aurantiaca) are de asemenea lamele portocalii bifurcate, dar are picior central și sporee albă și crește pe sol sau pe lemn de conifere foarte putrezit.",
+      "notes": "Evantaiele brun-ocru fără picior, dispuse în etaje suprapuse, cu lamele încrețite și bifurcate care se desprind ușor, împreună cu sporeea brună și creșterea pe lemn de conifere, o fac ușor de recunoscut. Putregaiul brun pe care îl produce poate deteriora lemnul din clădiri și mine. Cele mai multe semnalări europene sunt între august și noiembrie, cu un maxim în octombrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Безножковый гриб веерообразной или вешенкообразной формы с охристо-жёлтой до золотисто-коричневой, тонковойлочной шляпкой и частыми, курчавыми, вильчато ветвящимися жёлто-оранжевыми пластинками, нисходящими к месту прикрепления. Растёт одиночно или черепитчато ярусами на мёртвой древесине хвойных, особенно на пнях и стволах сосны и ели, а также на обработанной древесине в подвалах, шахтах и старых зданиях, где вызывает бурую гниль. Широко распространён в Европе.",
+      "cap": "Шляпка 2–10 см в поперечнике, веерообразная, раковиновидная или ушковидная, прикреплена боком, часто черепитчато расположенными ярусами. Она плоская до слегка вдавленной к месту прикрепления, край долго остаётся подвёрнутым, затем становится волнистым и лопастным. Поверхность сухая, тонковойлочная, с возрастом мелкочешуйчатая. Окраска охристо-жёлтая до золотисто-коричневой или оливково-коричневой, к краю светлее.",
+      "hymenium": "Пластинки частые и узкие, нисходят к месту прикрепления. Обычно они вильчато ветвящиеся, курчавые и соединены поперечными жилками, особенно у основания, и легко отделяются от мякоти шляпки. Они жёлто-оранжевые до ржаво-жёлтых и при надавливании буреют.",
+      "stipe": "Ножки нет, или в месте прикрепления есть лишь короткий боковой отросток. У некоторых находок это основание покрыто фиолетовым войлоком.",
+      "flesh": "Мякоть тонкая, мягкая и несколько губчатая, бледно-желтоватая до кремово-охристой.",
+      "sporePrint": "Споровый порошок желтовато-ржаво-коричневый до охристо-коричневого. Споры гладкие, широкоэллипсоидные, 4–6,5 × 3–4,5 мкм, декстриноидные.",
+      "habitat": "Сапротроф на мёртвой древесине хвойных, вызывающий бурую гниль. Растёт одиночно или перекрывающимися группами на пнях, валежных стволах и погребённой древесине, главным образом сосны и ели, а также на обработанной древесине — балках, досках и шахтной крепи в подвалах, шахтах и старых зданиях. Плодоносит с августа по ноябрь, больше всего находок в октябре.",
+      "uses": "Несъедобен. Для еды не собирают.",
+      "confusion": "Свинушка толстая (Tapinella atrotomentosa) гораздо крупнее и мясистее, у неё толстая тёмно-коричневая бархатистая ножка; считается ядовитой. Филлотопсис гнездовидный (Phyllotopsis nidulans) ярко-оранжевый, с волосистой шляпкой, бледно-розовым споровым порошком и часто сильным запахом гниющей капусты. Вешенка обыкновенная (Pleurotus ostreatus) имеет гладкую серую до коричневой шляпку, беловатые неветвящиеся пластинки и беловатый до сиреневого споровый порошок; это отличный съедобный гриб. Свинушка тонкая (Paxillus involutus) имеет центральную ножку, растёт на земле и смертельно ядовита. Ложная лисичка (Hygrophoropsis aurantiaca) тоже имеет вильчато ветвящиеся оранжевые пластинки, но у неё центральная ножка и белый споровый порошок, и растёт она на земле или на сильно разрушенной древесине хвойных.",
+      "notes": "Черепитчато растущие безножковые охристо-коричневые «веера» с курчавыми, вильчатыми, легко отделяющимися пластинками вместе с коричневым споровым порошком и ростом на хвойной древесине позволяют его узнать. Вызываемая им бурая гниль может повреждать древесину в зданиях и шахтах. Большинство европейских находок приходится на период с августа по ноябрь, с пиком в октябре.",
+      "names": [
+        "шахтный гриб"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "тапинелла панусовидная"
+    },
+    "sk": {
+      "description": "Huba bez hlúbika vejárovitého až hlivovitého tvaru s okrovožltým až zlatohnedým, jemne plstnatým klobúkom a hustými, kučeravými, vidlicovito rozvetvenými žltooranžovými lupeňmi, ktoré zbiehajú k miestu prirastania. Rastie jednotlivo alebo v strechovitých poschodiach na odumretom dreve ihličnanov, najmä na pňoch a kmeňoch borovíc a smrekov, a aj na opracovanom dreve v pivniciach, baniach a starých budovách, kde spôsobuje hnedú hnilobu. V Európe je rozšírená.",
+      "cap": "Klobúk má 2–10 cm v priemere, je vejárovitý, lastúrovitý alebo ušovitý a prirastá bokom, často v strechovito usporiadaných poschodiach. Je plochý až k miestu prirastania mierne vhĺbený a okraj zostáva dlho podvinutý, neskôr je zvlnený a laločnatý. Povrch je suchý a jemne plstnatý, starnutím jemne šupinkatý. Je okrovožltý až zlatohnedý alebo olivovohnedý, k okraju svetlejší.",
+      "hymenium": "Lupene sú husté a úzke a zbiehajú k miestu prirastania. Bývajú typicky vidlicovito rozvetvené, kučeravé a priečne pospájané žilkami, najmä pri báze, a ľahko sa oddeľujú od dužiny klobúka. Sú žltooranžové až hrdzavožlté a po otlačení hnednú.",
+      "stipe": "Hlúbik chýba alebo je len krátky bočný pahýľ v mieste prirastania. Pri niektorých nálezoch nesie táto báza fialovú plsť.",
+      "flesh": "Dužina je tenká, mäkká a trochu hubovitá, svetložltkastá až krémovookrová.",
+      "sporePrint": "Výtrusný prach je žltkastohrdzavohnedý až okrovohnedý. Výtrusy sú hladké, široko elipsoidné, 4–6,5 × 3–4,5 µm, dextrinoidné.",
+      "habitat": "Saprotrofná huba na odumretom dreve ihličnanov, kde spôsobuje hnedú hnilobu. Rastie jednotlivo alebo v prekrývajúcich sa trsoch na pňoch, padnutých kmeňoch a zahrabanom dreve, hlavne borovíc a smrekov, a aj na opracovanom dreve, ako sú trámy, dosky a banská výstuž v pivniciach, baniach a starých budovách. Plodnice vytvára od augusta do novembra, najviac nálezov je z októbra.",
+      "uses": "Nejedlá. Nezbiera sa na jedlo.",
+      "confusion": "Čechračka tmavohlúbiková (Tapinella atrotomentosa) je oveľa väčšia a mäsitejšia a má hrubý, tmavohnedý, zamatový hlúbik; považuje sa za jedovatú. Hlivník hniezdovitý (Phyllotopsis nidulans) je jasne oranžový, s chlpatým klobúkom, svetloružovým výtrusným prachom a často silným pachom hnijúcej kapusty. Hliva ustricová (Pleurotus ostreatus) má hladký sivý až hnedý klobúk, belavé nerozvetvené lupene a belavý až orgovánový výtrusný prach; je to výborná jedlá huba. Čechračka podvinutá (Paxillus involutus) má stredový hlúbik, rastie na zemi a je smrteľne jedovatá. Líška oranžová (Hygrophoropsis aurantiaca) má tiež vidlicovito rozvetvené oranžové lupene, ale má stredový hlúbik a biely výtrusný prach a rastie na zemi alebo na silne strúchnivenom dreve ihličnanov.",
+      "notes": "Strechovito rastúce okrovohnedé vejáre bez hlúbika s kučeravými, vidlicovitými lupeňmi, ktoré sa ľahko oddeľujú, spolu s hnedým výtrusným prachom a rastom na dreve ihličnanov ju spoľahlivo určujú. Hnedá hniloba, ktorú spôsobuje, môže poškodzovať drevo v budovách a baniach. Väčšina európskych nálezov pripadá na obdobie od augusta do novembra, s vrcholom v októbri.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "čechračka lastúrovitá"
+    },
+    "sl": {
+      "description": "Goba brez beta, pahljačaste do ostrigarjaste oblike, z okrasto rumenim do zlato rjavim, drobno polstenim klobukom in gostimi, nakodranimi, vilasto razvejanimi rumeno oranžnimi lističi, ki se spuščajo do mesta pritrditve. Raste posamič ali v strešasto naloženih nadstropjih na odmrlem lesu iglavcev, zlasti na štorih in deblih borov in smrek, pa tudi na obdelanem lesu v kleteh, rudnikih in starih stavbah, kjer povzroča rjavo trohnobo. V Evropi je razširjena.",
+      "cap": "Klobuk meri 2–10 cm v premeru, je pahljačast, školjkast ali uhljast in je pritrjen s strani, pogosto v strešasto naloženih nadstropjih. Je ploščat do rahlo vdrt proti mestu pritrditve, rob pa ostane dolgo podvihan ter postane valovit in krpast. Površina je suha in drobno polstena, s starostjo drobno luskasta. Je okrasto rumen do zlato rjav ali olivno rjav, proti robu svetlejši.",
+      "hymenium": "Lističi so gosti in ozki in se spuščajo do mesta pritrditve. Navadno so vilasto razvejani, nakodrani in prečno povezani z žilicami, zlasti ob dnišču, in se zlahka ločijo od mesa klobuka. So rumeno oranžni do rjasto rumeni in ob pritisku porjavijo.",
+      "stipe": "Beta ni ali pa je le kratek stranski štrcelj na mestu pritrditve. Pri nekaterih najdbah je to dnišče prekrito z vijoličasto polstjo.",
+      "flesh": "Meso je tanko, mehko in nekoliko gobasto, bledo rumenkasto do kremasto okrasto.",
+      "sporePrint": "Trosni prah je rumenkasto rjasto rjav do okrasto rjav. Trosi so gladki, široko elipsoidni, 4–6,5 × 3–4,5 µm, dekstrinoidni.",
+      "habitat": "Saprotrof na odmrlem lesu iglavcev, kjer povzroča rjavo trohnobo. Raste posamič ali v prekrivajočih se šopih na štorih, podrtih deblih in zakopanem lesu, predvsem borov in smrek, pa tudi na obdelanem lesu, kot so tramovi, deske in rudniški podporniki v kleteh, rudnikih in starih stavbah. Plodiča tvori od avgusta do novembra, največ najdb je oktobra.",
+      "uses": "Neužitna. Za hrano je ne nabiramo.",
+      "confusion": "Žametni podvihanec (Tapinella atrotomentosa) je veliko večji in bolj mesnat ter ima debel, temno rjav, žametast bet; velja za strupenega. Gnezdasti listar (Phyllotopsis nidulans) je živo oranžen, z dlakavim klobukom, bledo rožnatim trosnim prahom in pogosto močnim vonjem po gnijočem zelju. Bukov ostrigar (Pleurotus ostreatus) ima gladek siv do rjav klobuk, belkaste nerazvejane lističe in belkast do lilast trosni prah; je odlična užitna goba. Navadna podvihanka (Paxillus involutus) ima osrednji bet, raste na tleh in je smrtno strupena. Divji lisičkovec (Hygrophoropsis aurantiaca) ima prav tako vilasto razvejane oranžne lističe, vendar ima osrednji bet in bel trosni prah ter raste na tleh ali na močno trhlem lesu iglavcev.",
+      "notes": "Strešasto naložene okrasto rjave pahljače brez beta z nakodranimi, vilastimi lističi, ki se zlahka ločijo, skupaj z rjavim trosnim prahom in rastjo na lesu iglavcev jo zanesljivo določajo. Rjava trohnoba, ki jo povzroča, lahko poškoduje les v stavbah in rudnikih. Večina evropskih najdb je od avgusta do novembra, z vrhom oktobra.",
+      "names": [],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/%C5%A0koljkasti_podvihanec",
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "školjkasti podvihanec"
+    },
+    "sr": {
+      "description": "Гљива без дршке, лепезастог до буковачастог облика, са окерастожутим до златномрким, ситно пустенастим шеширом и густим, набораним, рачвасто разгранатим жутонаранџастим листићима који се спуштају до места прирастања. Расте појединачно или у црепасто сложеним спратовима на мртвом дрвету четинара, нарочито на пањевима и стаблима борова и смрча, а и на обрађеном дрвету у подрумима, рудницима и старим зградама, где изазива мрку трулеж. У Европи је распрострањена.",
+      "cap": "Шешир је пречника 2–10 cm, лепезаст, шкољкаст или ушаст и прираста бочно, често у црепасто сложеним спратовима. Раван је до благо удубљен према месту прирастања, а ивица дуго остаје подвијена и постаје таласаста и режњевита. Површина је сува и ситно пустенаста, са старењем ситно љуспава. Окерастожут је до златномрк или маслинастомрк, ка ивици светлији.",
+      "hymenium": "Листићи су густи и уски и спуштају се до места прирастања. Обично су рачвасто разгранати, наборани и попречно повезани жилицама, нарочито при дну, и лако се одвајају од меса шешира. Жутонаранџасти су до рђастожути и на притисак помрке.",
+      "stipe": "Дршке нема или постоји само кратак бочни патрљак на месту прирастања. Код неких налаза та је основа прекривена љубичастом пустенастом превлаком.",
+      "flesh": "Месо је танко, меко и помало сунђерасто, бледо жућкасто до крем-окерасто.",
+      "sporePrint": "Отисак спора је жућкасто рђастомрк до окерастомрк. Споре су глатке, широко елипсоидне, 4–6,5 × 3–4,5 µm, декстриноидне.",
+      "habitat": "Сапротроф на мртвом дрвету четинара, где изазива мрку трулеж. Расте појединачно или у бусенима који се преклапају на пањевима, палим стаблима и закопаном дрвету, углавном борова и смрча, а и на обрађеном дрвету као што су греде, даске и рударски подупирачи у подрумима, рудницима и старим зградама. Плодна тела образује од августа до новембра, а највише је налаза у октобру.",
+      "uses": "Нејестива. Не сакупља се за храну.",
+      "confusion": "Tapinella atrotomentosa је много већа и меснатија и има дебелу, тамномрку, сомотасту дршку; сматра се отровном. Phyllotopsis nidulans је јарконаранџаста, са длакавим шеширом, бледоружичастим отиском спора и често јаким мирисом трулог купуса. Буковача (Pleurotus ostreatus) има гладак сив до мрк шешир, беличасте неразгранате листиће и беличаст до лила отисак спора; одлична је јестива гљива. Обична увијача (Paxillus involutus) има централну дршку, расте на тлу и смртно је отровна. Лажна лисичарка (Hygrophoropsis aurantiaca) такође има рачвасто разгранате наранџасте листиће, али има централну дршку и бео отисак спора и расте на тлу или на јако трулом дрвету четинара.",
+      "notes": "Црепасто сложене окерастомрке лепезе без дршке са набораним, рачвастим листићима који се лако одвајају, заједно са мрким отиском спора и растом на дрвету четинара, поуздано је одређују. Мрка трулеж коју изазива може оштетити дрво у зградама и рудницима. Већина европских налаза је од августа до новембра, са врхунцем у октобру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En foterlös, solfjäders- till musslingformad svamp med ockragul till guldbrun, fint filtig hatt och täta, krusiga, gaffelgrenade gulorange skivor som löper ned mot fästpunkten. Den växer ensam eller taktegellagt på död barrved, särskilt på stubbar och stammar av tall och gran, och även på bearbetat virke i källare, gruvor och gamla byggnader, där den orsakar brunröta. Den är spridd i Europa.",
+      "cap": "Hatten är 2–10 cm bred, solfjäders-, mussel- eller öronformad och fäst i sidan, ofta i taktegellagda våningar. Den är platt till svagt nedsänkt mot fästpunkten, och kanten förblir länge inrullad och blir vågig och flikig. Ytan är torr och fint filtig, med åldern fint fjällig. Den är ockragul till guldbrun eller olivbrun, ljusare mot kanten.",
+      "hymenium": "Skivorna är täta och smala och löper ned mot fästpunkten. De är typiskt gaffelgrenade, krusiga och förbundna med tvärådror, särskilt vid basen, och de lossnar lätt från hattköttet. De är gulorange till rostgula och blir brunare vid tryck.",
+      "stipe": "Fot saknas, eller det finns bara en kort sidoställd stump vid fästpunkten. Hos vissa fynd bär denna bas en violett filt.",
+      "flesh": "Köttet är tunt, mjukt och något svampigt, blekt gulaktigt till krämockra.",
+      "sporePrint": "Sporavtrycket är gulaktigt rostbrunt till ockrabrunt. Sporerna är släta, brett ellipsoida, 4–6,5 × 3–4,5 µm, och dextrinoida.",
+      "habitat": "Saprotrof på död barrved, där den orsakar brunröta. Den växer ensam eller i överlappande grupper på stubbar, liggande stammar och nedgrävd ved, främst av tall och gran, och även på bearbetat virke som bjälkar, brädor och gruvstöttor i källare, gruvor och gamla byggnader. Den bildar fruktkroppar från augusti till november, med flest fynd i oktober.",
+      "uses": "Oätlig. Den plockas inte som matsvamp.",
+      "confusion": "Sammetsfotad pluggskivling (Tapinella atrotomentosa) är mycket större och köttigare och har en tjock, mörkbrun, sammetslen fot; den anses giftig. Stinkmussling (Phyllotopsis nidulans) är klart orange, med hårig hatt, blekt rosa sporavtryck och ofta en stark lukt av ruttnande kål. Ostronmussling (Pleurotus ostreatus) har en slät grå till brun hatt, vitaktiga, ogrenade skivor och vitaktigt till lila sporavtryck; den är en utmärkt matsvamp. Pluggskivling (Paxillus involutus) har en central fot, växer på marken och är dödligt giftig. Narrkantarell (Hygrophoropsis aurantiaca) har också gaffelgrenade orange skivor, men har en central fot och vitt sporavtryck och växer på marken eller på kraftigt murken barrved.",
+      "notes": "De taktegellagda, foterlösa ockrabruna solfjädrarna med krusiga, gaffelgrenade skivor som lätt lossnar känns igen tillsammans med det bruna sporavtrycket och växten på barrved. Dess brunröta kan skada virke i byggnader och gruvor. De flesta europeiska fynden görs mellan augusti och november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293",
+        "https://sv.wikipedia.org/wiki/K%C3%A4llarkantarell"
+      ],
+      "label": "källarkantarell"
+    },
+    "tr": {
+      "description": "Sapsız, yelpaze ya da istiridye mantarı biçimli, okr sarısından altın kahverengiye, ince keçemsi şapkalı ve tutunma noktasına doğru inen sık, kıvırcık, çatallı, sarımsı turuncu lamelli bir mantar. Ölü iğne yapraklı ağaç odunu üzerinde, özellikle çam ve ladin kütükleri ile gövdelerinde, ayrıca bodrumlardaki, madenlerdeki ve eski binalardaki işlenmiş kereste üzerinde tek tek ya da kiremit gibi üst üste katlar hâlinde yetişir ve kahverengi çürüklüğe yol açar. Avrupa’da yaygındır.",
+      "cap": "Şapka 2–10 cm genişliğinde, yelpaze, deniz kabuğu ya da kulak biçimlidir ve yandan tutunur; çoğu zaman kiremit gibi üst üste katlar oluşturur. Düz ya da tutunma noktasına doğru hafifçe çukurdur; kenarı uzun süre içe kıvrık kalır, sonra dalgalı ve loblu olur. Yüzeyi kuru ve ince keçemsidir, yaşlandıkça ince pullu olur. Okr sarısından altın kahverengiye ya da zeytin kahverengiye değişir, kenara doğru daha açıktır.",
+      "hymenium": "Lameller sık ve dardır ve tutunma noktasına doğru iner. Tipik olarak çatallı, kıvırcık ve özellikle tabana yakın yerde enine damarlarla birbirine bağlıdır; şapka etinden kolayca ayrılır. Sarımsı turuncudan pas sarısına kadardır ve bastırınca kahverengileşir.",
+      "stipe": "Sap yoktur ya da tutunma noktasında yalnızca kısa, yanal bir kütük bulunur. Bazı örneklerde bu taban mor bir keçe taşır.",
+      "flesh": "Et ince, yumuşak ve biraz süngerimsidir; soluk sarımsıdan krem okr rengine kadardır.",
+      "sporePrint": "Spor izi sarımsı pas kahverengisinden okr kahverengisine kadardır. Sporlar düz, geniş elipsoit, 4–6,5 × 3–4,5 µm boyutunda ve dekstrinoittir.",
+      "habitat": "Ölü iğne yapraklı ağaç odunu üzerinde saprotroftur ve kahverengi çürüklüğe yol açar. Kütükler, devrik gövdeler ve gömülü odun üzerinde, çoğunlukla çam ve ladinde, ayrıca bodrumlarda, madenlerde ve eski binalarda kirişler, tahtalar ve maden direkleri gibi işlenmiş kereste üzerinde tek tek ya da üst üste binen kümeler hâlinde yetişir. Ağustostan kasıma kadar meyve verir; kayıtların çoğu ekim ayındandır.",
+      "uses": "Yenmez. Yemek için toplanmaz.",
+      "confusion": "Kadife Bacak (Tapinella atrotomentosa) çok daha büyük ve etlidir, kalın, koyu kahverengi, kadifemsi bir sapı vardır; zehirli kabul edilir. Phyllotopsis nidulans parlak turuncudur, tüylü şapkası, soluk pembe spor izi ve çoğu zaman güçlü bir çürük lahana kokusu vardır. Kavak mantarı (Pleurotus ostreatus) düz, griden kahverengiye şapkaya, çatallanmayan beyazımsı lamellere ve beyazımsıdan leylak rengine spor izine sahiptir; çok değerli bir yenebilir mantardır. Zehirli pax mantarı (Paxillus involutus) merkezî saplıdır, toprakta yetişir ve öldürücü zehirlidir. Yalancı kazayağı (Hygrophoropsis aurantiaca) da çatallı turuncu lamellere sahiptir, ancak merkezî sapı ve beyaz spor izi vardır ve toprakta ya da çok çürümüş iğne yapraklı odunda yetişir.",
+      "notes": "Kiremit gibi üst üste dizilen, sapsız, okr kahverengisi yelpazeler, kolayca ayrılan kıvırcık ve çatallı lameller, kahverengi spor izi ve iğne yapraklı odunda yetişmesi onu tanıtır. Yol açtığı kahverengi çürüklük binalarda ve madenlerde keresteye zarar verebilir. Avrupa’daki kayıtların çoğu ağustos ile kasım arasındadır ve ekimde zirve yapar.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Безніжковий гриб віялоподібної або гливоподібної форми з вохристо-жовтим до золотисто-коричневого, тонкоповстистим капелюшком і густими, кучерявими, вилчасто розгалуженими жовто-помаранчевими пластинками, що спускаються до місця прикріплення. Росте поодиноко або черепичасто ярусами на мертвій деревині хвойних, особливо на пнях і стовбурах сосни та ялини, а також на обробленій деревині в підвалах, шахтах і старих будівлях, де спричиняє буру гниль. Поширений у Європі.",
+      "cap": "Капелюшок 2–10 см завширшки, віялоподібний, черепашкоподібний або вушкоподібний, прикріплений боком, часто черепичасто розміщеними ярусами. Він плоский до злегка вдавленого біля місця прикріплення, а край довго лишається підгорнутим, згодом стає хвилястим і лопатевим. Поверхня суха, тонкоповстиста, з віком дрібнолуската. Забарвлення вохристо-жовте до золотисто-коричневого або оливково-коричневого, до краю світліше.",
+      "hymenium": "Пластинки густі й вузькі, спускаються до місця прикріплення. Зазвичай вони вилчасто розгалужені, кучеряві й з'єднані поперечними жилками, особливо біля основи, і легко відокремлюються від м'якуша капелюшка. Вони жовто-помаранчеві до іржаво-жовтих і при натисканні буріють.",
+      "stipe": "Ніжки немає, або в місці прикріплення є лише короткий бічний виріст. У деяких знахідок ця основа вкрита фіолетовою повстю.",
+      "flesh": "М'якуш тонкий, м'який і дещо губчастий, блідо-жовтуватий до кремово-вохристого.",
+      "sporePrint": "Споровий порошок жовтувато-іржаво-коричневий до вохристо-коричневого. Спори гладенькі, широкоеліпсоїдні, 4–6,5 × 3–4,5 мкм, декстриноїдні.",
+      "habitat": "Сапротроф на мертвій деревині хвойних, що спричиняє буру гниль. Росте поодиноко або групами, що перекриваються, на пнях, повалених стовбурах і похованій деревині, переважно сосни та ялини, а також на обробленій деревині — балках, дошках і шахтному кріпленні в підвалах, шахтах і старих будівлях. Плодоносить із серпня до листопада, найбільше знахідок у жовтні.",
+      "uses": "Неїстівний. Для їжі не збирають.",
+      "confusion": "Свинуха чорна (Tapinella atrotomentosa) значно більша й м'ясистіша, має товсту темно-коричневу оксамитову ніжку; вважається отруйною. Філотопсис занурений (Phyllotopsis nidulans) яскраво-помаранчевий, з волосистим капелюшком, блідо-рожевим споровим порошком і часто сильним запахом гнилої капусти. Глива звичайна (Pleurotus ostreatus) має гладенький сірий до коричневого капелюшок, білуваті нерозгалужені пластинки й білуватий до бузкового споровий порошок; це чудовий їстівний гриб. Свинуха тонка (Paxillus involutus) має центральну ніжку, росте на землі й смертельно отруйна. Лисичка несправжня (Hygrophoropsis aurantiaca) теж має вилчасто розгалужені помаранчеві пластинки, але має центральну ніжку й білий споровий порошок і росте на землі або на сильно зруйнованій деревині хвойних.",
+      "notes": "Черепичасто розташовані безніжкові вохристо-коричневі «віяла» з кучерявими, вилчастими пластинками, що легко відокремлюються, разом із коричневим споровим порошком і ростом на хвойній деревині дають змогу його впізнати. Бура гниль, яку він спричиняє, може пошкоджувати деревину в будівлях і шахтах. Більшість європейських знахідок припадає на період із серпня до листопада, з піком у жовтні.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5244293"
+      ],
+      "label": "свинуха підземна"
+    },
+    "zh": {
+      "description": "無柄、呈扇形或側耳形的菇類，菌蓋黃赭色至金褐色，具細緻氈毛；菌褶密集、皺曲、二叉分枝，黃橙色，延生至著生點。單生或呈覆瓦狀疊生於針葉樹枯木上，尤其是松樹和雲杉的樹樁與樹幹，也生於地下室、礦坑和老建築中的加工木材上，並在其中造成褐腐。廣泛分布於歐洲。",
+      "cap": "菌蓋寬2–10 cm，呈扇形、貝殼形或耳形，側生著生，常呈覆瓦狀層疊。平展至朝著生點略凹陷，邊緣長期內捲，其後呈波狀並具裂片。表面乾燥，具細緻氈毛，老後具細小鱗片。黃赭色至金褐色或橄欖褐色，向邊緣色較淡。",
+      "hymenium": "菌褶密集而窄，延生至著生點。典型地二叉分枝、皺曲，並以橫脈相連，尤其近基部處，且容易與菌蓋菌肉分離。黃橙色至鏽黃色，受壓後變褐。",
+      "stipe": "無菌柄，或僅在著生點有一短的側生殘柄。部分標本的基部覆有紫色氈毛。",
+      "flesh": "菌肉薄、軟而略呈海綿質，淡黃色至奶油赭色。",
+      "sporePrint": "孢子印帶黃的鏽褐色至赭褐色。孢子光滑，寬橢圓形，4–6.5 × 3–4.5 µm，擬糊精質。",
+      "habitat": "腐生於針葉樹枯木上，造成褐腐。單生或成層疊叢生於樹樁、倒木及埋木上，主要為松樹和雲杉，也生於地下室、礦坑和老建築中的樑、木板和坑木等加工木材上。8月至11月出菇，10月的紀錄最多。",
+      "uses": "不可食用。不作食用採集。",
+      "confusion": "黑毛樁菇（Tapinella atrotomentosa）遠較大而肉厚，具粗壯、暗褐色、天鵝絨狀的菌柄，被視為有毒。黄毛黄侧耳（Phyllotopsis nidulans）呈鮮橙色，菌蓋有毛，孢子印淡粉紅色，常有強烈的爛白菜氣味。糙皮側耳（Pleurotus ostreatus）菌蓋光滑，灰色至褐色，菌褶白色而不分叉，孢子印白色至淡紫色，是極佳的食用菇。卷邊樁菇（Paxillus involutus）具中生菌柄，生於地上，劇毒致命。假雞油菌（Hygrophoropsis aurantiaca）同樣具二叉分枝的橙色菌褶，但具中生菌柄和白色孢子印，生於地上或高度腐朽的針葉樹木材上。",
+      "notes": "覆瓦狀生長的無柄赭褐色扇形菌蓋、皺曲二叉且易剝離的菌褶、褐色孢子印，以及生於針葉樹木材上的習性，可用以辨認。其造成的褐腐可損害建築物和礦坑中的木材。歐洲的紀錄大多在8月至11月之間，10月為高峰。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "无柄、呈扇形或侧耳形的菇类，菌盖黄赭色至金褐色，具细致毡毛；菌褶密集、皱曲、二叉分枝，黄橙色，延生至着生点。单生或呈覆瓦状叠生于针叶树枯木上，尤其是松树和云杉的树桩与树干，也生于地下室、矿坑和老建筑中的加工木材上，并在其中造成褐腐。广泛分布于欧洲。",
+      "cap": "菌盖宽2–10 cm，呈扇形、贝壳形或耳形，侧生着生，常呈覆瓦状层叠。平展至朝着生点略凹陷，边缘长期内卷，其后呈波状并具裂片。表面干燥，具细致毡毛，老后具细小鳞片。黄赭色至金褐色或橄榄褐色，向边缘色较淡。",
+      "hymenium": "菌褶密集而窄，延生至着生点。典型地二叉分枝、皱曲，并以横脉相连，尤其近基部处，且容易与菌盖菌肉分离。黄橙色至锈黄色，受压后变褐。",
+      "stipe": "无菌柄，或仅在着生点有一短的侧生残柄。部分标本的基部覆有紫色毡毛。",
+      "flesh": "菌肉薄、软而略呈海绵质，淡黄色至奶油赭色。",
+      "sporePrint": "孢子印带黄的锈褐色至赭褐色。孢子光滑，宽椭圆形，4–6.5 × 3–4.5 µm，拟糊精质。",
+      "habitat": "腐生于针叶树枯木上，造成褐腐。单生或成层叠丛生于树桩、倒木及埋木上，主要为松树和云杉，也生于地下室、矿坑和老建筑中的梁、木板和坑木等加工木材上。8月至11月出菇，10月的记录最多。",
+      "uses": "不可食用。不作食用采集。",
+      "confusion": "Tapinella atrotomentosa 远较大而肉厚，具粗壮、暗褐色、天鹅绒状的菌柄，被视为有毒。Phyllotopsis nidulans 呈鲜橙色，菌盖有毛，孢子印淡粉红色，常有强烈的烂白菜气味。Pleurotus ostreatus 菌盖光滑，灰色至褐色，菌褶白色而不分叉，孢子印白色至淡紫色，是极佳的食用菇。Paxillus involutus 具中生菌柄，生于地上，剧毒致命。Hygrophoropsis aurantiaca 同样具二叉分枝的橙色菌褶，但具中生菌柄和白色孢子印，生于地上或高度腐朽的针叶树木材上。",
+      "notes": "覆瓦状生长的无柄赭褐色扇形菌盖、皱曲二叉且易剥离的菌褶、褐色孢子印，以及生于针叶树木材上的习性，可用以辨认。其造成的褐腐可损害建筑物和矿坑中的木材。欧洲的记录大多在8月至11月之间，10月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus panuoides",
+      "author": "Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Paxillus panuoides",
+      "author": "(Fr.) Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Rhymovis panuoides",
+      "author": "(Fr.) Rabenh.",
+      "year": 1844,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Tapinia panuoides",
+      "author": "(Fr.) P. Karst.",
+      "year": 1879,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Crepidotus panuoides",
+      "author": "(Fr.) Pilát",
+      "year": 1936,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Plicaturella panuoides",
+      "author": "(Fr.) Rauschert",
+      "year": 1992,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Serpula panuoides",
+      "author": "(Fr.) Zmitr. ex Zmitr.",
+      "year": 2001,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus acheruntius",
+      "author": "Humb.",
+      "year": 1793,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Paxillus acheruntius",
+      "author": "(Humb.) J. Schröt.",
+      "year": 1889,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Paxillus fagi",
+      "author": "Berk. & Broome",
+      "year": 1882,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 324,
+  "citation": "Les Livres du Mycologue Tom. III, Les Bolets: 68 (1931)"
+},
+{
+  "name": "Scleroderma verrucosum",
+  "author": "(Bull.) Pers.",
+  "family": "Sclerodermataceae",
+  "genus": "Scleroderma",
+  "order": "Boletales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Boletales",
+    "Sclerodermataceae",
+    "Scleroderma"
+  ],
+  "summary": [
+    "Boletales",
+    "Sclerodermataceae",
+    "Scleroderma"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gleba",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 2.0,
+  "capTo": 8.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 11,
+  "label": {
+    "bg": "лъжлива пърхутка",
+    "cs": "pestřec bradavčitý",
+    "da": "stilket bruskbold",
+    "de": "Braunwarziger Hartbovist",
+    "en": "scaly earthball",
+    "et": "jalukas murukera",
+    "fi": "juurtomukulakuukunen",
+    "fr": "scléroderme verruqueux",
+    "he": "עורית מערקת",
+    "hu": "nyeles áltrifla",
+    "ja": "ザラツキカタカワタケ",
+    "lt": "karpotoji ankštenė",
+    "lv": "kārpainais cietpūpēdis",
+    "nl": "wortelende aardappelbovist",
+    "no": "stor mørkprikket potetrøyksopp",
+    "pl": "tęgoskór brodawkowany",
+    "ru": "ложнодождевик бородавчатый",
+    "sk": "pestrec bradavičnatý",
+    "sl": "bradavičasta trdokožnica",
+    "sv": "knottrig rottryffel",
+    "uk": "псевдодощовик бородавчастий",
+    "zh": "多疣硬皮馬勃"
+  },
+  "names": {
+    "ar": [],
+    "bg": [
+      "брадавичеста пърхутка"
+    ],
+    "cs": [],
+    "da": [],
+    "de": [
+      "Braunwarziger Kartoffelbovist"
+    ],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [
+      "ショウロダマシ"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [
+      "tęgoskór brodawkowaty"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "långfotad rottryffel"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=211519",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=211519",
+      "https://api.gbif.org/v1/species/5239959",
+      "https://www.wikidata.org/wiki/Q902264",
+      "https://www.inaturalist.org/taxa/179071",
+      "https://en.wikipedia.org/wiki/Scleroderma_verrucosum",
+      "https://www.first-nature.com/fungi/scleroderma-verrucosum.php",
+      "https://de.wikipedia.org/wiki/Braunwarziger_Hartbovist",
+      "https://www.gbif.org/species/5239959"
+    ],
+    "ar": [],
+    "bg": [
+      "https://bg.wikipedia.org/wiki/%D0%9B%D1%8A%D0%B6%D0%BB%D0%B8%D0%B2%D0%B0_%D0%BF%D1%8A%D1%80%D1%85%D1%83%D1%82%D0%BA%D0%B0"
+    ],
+    "cs": [
+      "https://www.wikidata.org/wiki/Q902264",
+      "https://www.gbif.org/species/5239959"
+    ],
+    "da": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Braunwarziger_Hartbovist",
+      "https://www.gbif.org/species/5239959"
+    ],
+    "es": [],
+    "et": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.gbif.org/species/5239959",
+      "https://www.wikidata.org/wiki/Q902264"
+    ],
+    "fr": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "he": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://www.wikidata.org/wiki/Q902264",
+      "https://www.gbif.org/species/5239959"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "ko": [],
+    "lt": [
+      "https://www.gbif.org/species/5239959",
+      "https://www.wikidata.org/wiki/Q902264"
+    ],
+    "lv": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "nl": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "no": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/T%C4%99gosk%C3%B3r_brodawkowany",
+      "https://www.gbif.org/species/5239959"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B6%D0%BD%D0%BE%D0%B4%D0%BE%D0%B6%D0%B4%D0%B5%D0%B2%D0%B8%D0%BA_%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D1%87%D0%B0%D1%82%D1%8B%D0%B9",
+      "https://www.gbif.org/species/5239959"
+    ],
+    "sk": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "sl": [
+      "https://www.gbif.org/species/5239959",
+      "https://www.wikidata.org/wiki/Q902264"
+    ],
+    "sr": [],
+    "sv": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "tr": [],
+    "uk": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "zh": [
+      "https://www.gbif.org/species/5239959"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-09",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_1.webp",
+      "author": "gadus",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/237354768/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_2.webp",
+      "author": "Carminda Santos",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/579332069/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_3.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/29239063/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/598740169/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/330548618/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Scleroderma_verrucosum_adrian_supplied.jpeg (from Adrian's ~/Downloads/Scleroderma verrucosum.jpeg on the Mac, 870844 bytes, mtime 2026-12-09 07:34 CST), 1752×2336 RGB JPEG (3:4), SHA-256 9cfa9981fa8e744cb3feac33b03c00450d78cf86cd9bcf7e070a46022ae61f14, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork (x 167–1560, y 197–2212) and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_1.webp",
+      "author": "gadus",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/237354768/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_2.webp",
+      "author": "Carminda Santos",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/579332069/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_3.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/29239063/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_4.webp",
+      "author": "victor laborde",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/598740169/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Boletales/Sclerodermataceae/Scleroderma_verrucosum/Scleroderma_verrucosum_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330548618/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر ذو جسم ثمري مستدير ومفلطح قليلاً، مغطى بحراشف بنية صغيرة، يرتكز على قاعدة طويلة وسميكة ومحززة تشبه الساق، تنتهي بخصلة من حبال فطرية بيضاء. ينمو على الأرض في غابات الأشجار عريضة الأوراق والحدائق والأماكن العشبية، وعادة في تربة رملية أو غنية بالدبال قرب أشجار البلوط والزان. وهو شائع وواسع الانتشار في أوروبا.",
+      "cap": "لا توجد قبعة: الجسم الثمري كرة مستديرة، غالباً مفلطحة قليلاً، يبلغ قطرها عادة ٢–٨ cm. الغلاف الخارجي (البيريديوم) رقيق، سمكه ٠٫٥–١ mm فقط، وجلدي. يكون في البداية مصفراً إلى بني محمر ويصبح مع العمر أقرب إلى لون المغرة؛ وتغطيه حراشف صغيرة منفصلة بنية داكنة زاويّة على أرضية أفتح، تتساقط تدريجياً، فتصبح الأجسام الثمرية المسنة شبه ملساء. عند النضج يتمزق الغلاف بشكل غير منتظم في أعلاه ويترك فتحة واسعة ممزقة.",
+      "hymenium": "لا توجد صفائح ولا أنابيب: تتكون الأبواغ داخل الجسم الثمري، في الغليبة. تكون الغليبة في البداية بيضاء مائلة إلى الكريمي وصلبة، ثم تصبح بنية أرجوانية إلى بنية زيتونية مع عروق بيضاء رفيعة، وأخيراً تتحول إلى كتلة أبواغ بنية داكنة مسحوقية تخرج عبر الغلاف الممزق.",
+      "stipe": "لا توجد ساق حقيقية، لكن قاعدة الجسم الثمري تمتد إلى جزء واضح يشبه الساق (ساق كاذبة) من نسيج عقيم. وهو سميك، أبيض مائل إلى بني باهت، محزز طولياً، وغالباً بطول يعادل عرض الجسم الثمري، وينتهي بخصلة من حبال فطرية بيضاء تشبه الجذور تثبته في التربة.",
+      "flesh": "القشرة الرقيقة تحت الحراشف بيضاء مائلة وقد تتلون بالوردي إلى المحمر عند القطع. الداخل صلب في الأجسام الثمرية الصغيرة ويدكن سريعاً من المركز نحو الخارج. الرائحة غير مميزة أو كريهة قليلاً.",
+      "sporePrint": "كتلة الأبواغ بنية داكنة. الأبواغ كروية، ٨–١٢ µm دون الزخرفة، ومغطاة بأشواك منفصلة طولها نحو ١–١٫٥ µm لا تتصل في شبكة.",
+      "habitat": "يكوّن جذوراً فطرية خارجية، ولا سيما مع الأشجار عريضة الأوراق مثل البلوط والزان. ينمو منفرداً أو في مجموعات صغيرة في تربة جيدة التصريف، رملية أو غنية بالدبال، في غابات الأشجار عريضة الأوراق والغابات المختلطة، وعلى أطراف الغابات، وفي الحدائق، وعلى جوانب الطرق المشجرة والمنحدرات العشبية. يثمر من يوليو إلى نوفمبر، وأكثر السجلات في سبتمبر وأكتوبر.",
+      "uses": "سام. يسبب أكله تسمماً معدياً معوياً مع قيء وألم في البطن، وأحياناً مع تعرق وانخفاض ضغط الدم ودوار وانهيار؛ وقد تبدأ الأعراض بعد ٣٠–٤٥ دقيقة من الوجبة. لا يجوز أكله في أي مرحلة من مراحل نموه.",
+      "confusion": "Scleroderma citrinum أكبر حجماً، وغلافه صلب وسميك يتشقق إلى حراشف خشنة بنية مصفرة، ويكاد يخلو من قاعدة تشبه الساق؛ وأبواغه متصلة بشبكة من الحواف. Scleroderma areolatum أصغر، ذو قاعدة قصيرة مضلعة وحراشف داكنة دقيقة تحيط بكل منها حلقة فاتحة، كجلد النمر. Lycoperdon perlatum ذو غلاف لين ورقيق مغطى بأشواك مدببة لؤلؤية، ويبقى أبيض من الداخل مدة طويلة، ويطلق أبواغه من فتحة صغيرة واحدة في أعلاه. Bovista plumbea كرة صغيرة ملساء، بيضاء إلى رمادية رصاصية، بلا قاعدة تشبه الساق، مثبتة فقط بخصلة صغيرة من الميسيليوم. Calvatia gigantea أكبر بكثير، ملساء وبيضاء، وبيضاء من الداخل وهي صغيرة؛ ولا تؤكل إلا ما دام داخلها أبيض ناصعاً.",
+      "notes": "القاعدة الطويلة المحززة الشبيهة بالساق مع الحبال الفطرية البيضاء، مع الغلاف الرقيق المغطى بحراشف بنية صغيرة والداخل الداكن، تميزه عن Scleroderma citrinum. يُخلط أحياناً بفطر كروي صالح للأكل؛ وعند قطع الجسم الثمري إلى نصفين تظهر الغليبة الداكنة على الفور. معظم السجلات الأوروبية بين يوليو ونوفمبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Гъба със закръглено, леко сплеснато плодно тяло, покрито с дребни кафяви люспици, което стои върху дълга, дебела, набраздена основа, подобна на пънче, завършваща с китка бели мицелни въженца. Расте на почвата в широколистни гори, паркове и тревисти места, обикновено на песъчлива или богата на хумус почва близо до дъбове и букове. В Европа е често срещана и широко разпространена.",
+      "cap": "Шапка няма: плодното тяло е закръглено, често леко сплеснато кълбо, обикновено 2–8 cm в диаметър. Външната обвивка (перидий) е тънка, само 0,5–1 mm дебела, и кожеста. Отначало е жълтеникава до червеникавокафява, а с възрастта става по-охрена; покрита е с дребни, отделни, тъмнокафяви, ъгловати люспици върху по-светъл фон, които постепенно опадат, така че старите плодни тела са почти гладки. При узряване обвивката се разкъсва неправилно на върха и оставя широк, разръфан отвор.",
+      "hymenium": "Пластинки и тръбички няма: спорите се образуват вътре в плодното тяло, в глебата. Глебата отначало е белезникава до кремава и твърда, след това става пурпурнокафява до маслиненокафява с тънки бели жилки и накрая се превръща в тъмнокафява прашеста спорова маса, която излиза през разкъсаната обвивка.",
+      "stipe": "Истинско пънче няма, но основата на плодното тяло е издължена в ясна, подобна на пънче част (псевдопънче) от стерилна тъкан. Тя е дебела, белезникава до бледокафеникава, надлъжно набраздена и често толкова дълга, колкото е широко плодното тяло, и завършва с китка бели, подобни на корени мицелни въженца, които я закрепват в почвата.",
+      "flesh": "Тънката кора под люспиците е белезникава и при разрязване може да порозовее до почервенее. Вътрешността при младите плодни тела е плътна и скоро потъмнява от центъра навън. Мирисът е неизразен или леко неприятен.",
+      "sporePrint": "Споровата маса е тъмнокафява. Спорите са кълбовидни, 8–12 µm без орнаментацията, покрити с отделни бодлички с дължина около 1–1,5 µm, които не са свързани в мрежа.",
+      "habitat": "Образува ектомикориза, главно с широколистни дървета като дъбове и бук. Расте единично или на малки групи върху добре дренирана, песъчлива или богата на хумус почва в широколистни и смесени гори, по горски покрайнини, в паркове, покрай пътища с дървета и по тревисти склонове. Плодни тела образува от юли до ноември, като повечето находки са през септември и октомври.",
+      "uses": "Отровна. Консумацията причинява стомашно-чревно отравяне с повръщане и коремни болки, понякога с изпотяване, ниско кръвно налягане, световъртеж и колапс; симптомите може да започнат 30–45 минути след храненето. Не бива да се яде в никой стадий на развитие.",
+      "confusion": "Лъжливият трюфел (Scleroderma citrinum) е по-голям, има твърда, дебела обвивка, напукана на груби жълтеникавокафяви люспи, и почти няма основа, подобна на пънче; спорите му са свързани с мрежа от гребенчета. Scleroderma areolatum е по-малка, с къса, оребрена основа и фини тъмни люспици, всяка от които е заобиколена от светъл ръб, като леопардова кожа. Зърнестата пърхутка (Lycoperdon perlatum) има мека, тънка обвивка, покрита с перлени, заострени бодлички, дълго остава бяла отвътре и освобождава спорите през един малък отвор на върха. Bovista plumbea е малко, гладко, бяло до оловносиво кълбо без основа, подобна на пънче, прикрепено само с малка китка мицел. Гигантската пърхутка (Calvatia gigantea) е много по-голяма, гладка и бяла, а като млада е бяла отвътре; ядлива е само докато вътрешността е чисто бяла.",
+      "notes": "Дългата, набраздена, подобна на пънче основа с бели мицелни въженца, заедно с тънката обвивка, покрита с дребни кафяви люспици, и тъмната вътрешност я отличават от Scleroderma citrinum. Понякога я бъркат с ядлива пърхутка; ако плодното тяло се разреже наполовина, тъмната глеба веднага се вижда. Повечето европейски находки са между юли и ноември.",
+      "names": [
+        "брадавичеста пърхутка"
+      ],
+      "sourceUrls": [
+        "https://bg.wikipedia.org/wiki/%D0%9B%D1%8A%D0%B6%D0%BB%D0%B8%D0%B2%D0%B0_%D0%BF%D1%8A%D1%80%D1%85%D1%83%D1%82%D0%BA%D0%B0"
+      ],
+      "label": "лъжлива пърхутка"
+    },
+    "cs": {
+      "description": "Pestřec s kulovitou, mírně zploštělou plodnicí pokrytou drobnými hnědými šupinkami, která sedí na dlouhé, tlusté, rýhované třeňovité bázi zakončené svazkem bílých myceliálních provazců. Roste na zemi v listnatých lesích, v parcích a na travnatých místech, obvykle na písčité nebo humózní půdě poblíž dubů a buků. V Evropě je hojný a rozšířený.",
+      "cap": "Klobouk chybí: plodnice je kulovitá, často mírně zploštělá koule, obvykle 2–8 cm v průměru. Vnější obal (peridie) je tenký, jen 0,5–1 mm silný, a kožovitý. Zpočátku je nažloutlý až červenohnědý, stářím okrovější, a pokrývají ho drobné, oddělené, tmavě hnědé, hranaté šupinky na světlejším podkladu; šupinky postupně opadávají, takže staré plodnice jsou téměř hladké. V dospělosti se obal na vrcholu nepravidelně roztrhne a zanechá široký, roztřepený otvor.",
+      "hymenium": "Lupeny ani rourky nejsou: výtrusy vznikají uvnitř plodnice, v glebě. Gleba je zpočátku bělavá až krémová a pevná, pak se zbarvuje fialově hnědě až olivově hnědě s jemnými bílými žilkami a nakonec se mění v tmavě hnědou práškovitou výtrusnou hmotu, která uniká roztrženým obalem.",
+      "stipe": "Pravý třeň chybí, ale báze plodnice je protažena ve zřetelnou třeňovitou část (pseudostipes) ze sterilního pletiva. Je tlustá, bělavá až světle nahnědlá, podélně rýhovaná a často tak dlouhá, jak je plodnice široká, a končí svazkem bílých, kořínkovitých myceliálních provazců, které ji ukotvují v půdě.",
+      "flesh": "Tenká kůra pod šupinkami je bělavá a po rozříznutí může růžovět až červenat. Vnitřek je u mladých plodnic pevný a brzy tmavne od středu ke krajům. Pach je nevýrazný nebo slabě nepříjemný.",
+      "sporePrint": "Výtrusná hmota je tmavě hnědá. Výtrusy jsou kulovité, 8–12 µm v průměru bez ornamentiky, pokryté oddělenými ostny dlouhými asi 1–1,5 µm, které nejsou spojeny v síťku.",
+      "habitat": "Je ektomykorhizní, hlavně s listnatými stromy, jako jsou duby a buky. Roste jednotlivě nebo v malých skupinách na propustné, písčité nebo humózní půdě v listnatých a smíšených lesích, na okrajích lesů, v parcích, ve stromořadích u cest a na travnatých svazích. Plodnice tvoří od července do listopadu, nejvíce nálezů je ze září a října.",
+      "uses": "Jedovatý. Požití způsobuje otravu s trávicími potížemi, zvracením a bolestmi břicha, někdy s pocením, nízkým krevním tlakem, závratí a kolapsem; příznaky se mohou objevit 30–45 minut po jídle. Nesmí se jíst v žádném stadiu vývoje.",
+      "confusion": "Pestřec obecný (Scleroderma citrinum) je větší, má tvrdý, tlustý obal rozpraskaný v hrubé žlutohnědé šupiny a téměř žádnou třeňovitou bázi; jeho výtrusy jsou spojeny síťkou lišt. Scleroderma areolatum je menší, s krátkou, žebernatou bází a jemnými tmavými šupinkami, z nichž každá je obklopena světlým lemem, jako levhartí kožešina. Pýchavka obecná (Lycoperdon perlatum) má měkký, tenký obal pokrytý perleťovými, špičatými ostny, uvnitř zůstává dlouho bílá a výtrusy uvolňuje jediným malým otvorem na vrcholu. Prášivka šedivá (Bovista plumbea) je malá, hladká, bílá až olověně šedá kulička bez třeňovité báze, přichycená jen malým chomáčkem mycelia. Pýchavka obrovská (Calvatia gigantea) je mnohem větší, hladká a bílá a za mláda uvnitř bílá; jedlá je jen tehdy, je-li vnitřek čistě bílý.",
+      "notes": "Dlouhá, rýhovaná třeňovitá báze s bílými myceliálními provazci spolu s tenkým obalem pokrytým drobnými hnědými šupinkami a tmavým vnitřkem jej odlišují od druhu Scleroderma citrinum. Někdy bývá zaměněn za jedlou pýchavku; po rozříznutí plodnice napůl je tmavá gleba hned vidět. Většina evropských nálezů pochází z období od července do listopadu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q902264",
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "pestřec bradavčitý"
+    },
+    "da": {
+      "description": "En bruskbold med et rundt, let fladtrykt frugtlegeme dækket af små brune skæl, der sidder på en lang, tyk, furet stokagtig fod, som ender i en dusk hvide myceliestrenge. Den vokser på jorden i løvskov, parker og græsklædte steder, som regel på sandet eller muldrig jord nær eg og bøg. Den er almindelig og udbredt i Europa.",
+      "cap": "Der er ingen hat: frugtlegemet er en rund, ofte let fladtrykt kugle, som regel 2–8 cm i diameter. Ydervæggen (peridiet) er tynd, kun 0,5–1 mm tyk, og læderagtig. Den er først gullig til rødbrun og bliver mere okkerfarvet med alderen; den er dækket af små, adskilte, mørkebrune, kantede skæl på lysere bund, som efterhånden falder af, så gamle frugtlegemer er næsten glatte. Ved modenhed revner væggen uregelmæssigt i toppen og efterlader en vid, flosset åbning.",
+      "hymenium": "Der er hverken lameller eller rør: sporerne dannes inde i frugtlegemet, i gleba. Gleba er først hvidlig til cremefarvet og fast, bliver så purpurbrun til olivenbrun med fine hvide årer og bliver til sidst en mørkebrun, pulveragtig sporemasse, der slipper ud gennem den revnede væg.",
+      "stipe": "Der er ingen egentlig stok, men frugtlegemets basis er trukket ud til en tydelig stokagtig del (pseudostok) af sterilt væv. Den er tyk, hvidlig til lyst brunlig, langsfuret og ofte lige så lang, som frugtlegemet er bredt, og ender i en dusk hvide, rodagtige myceliestrenge, der forankrer den i jorden.",
+      "flesh": "Den tynde skorpe under skællene er hvidlig og kan blive lyserød til rødlig ved snit. Indholdet er fast hos unge frugtlegemer og bliver hurtigt mørkt fra midten og udad. Lugten er ikke karakteristisk eller svagt ubehagelig.",
+      "sporePrint": "Sporemassen er mørkebrun. Sporerne er kugleformede, 8–12 µm uden ornamentering, og besat med adskilte pigge på omkring 1–1,5 µm, der ikke er forbundet i et net.",
+      "habitat": "Den danner ektomykorrhiza, især med løvtræer som eg og bøg. Den vokser enkeltvis eller i små grupper på veldrænet, sandet eller muldrig jord i løv- og blandskov, i skovbryn, i parker, i alléer langs veje og på græsklædte skrænter. Den sætter frugtlegemer fra juli til november, med flest fund i september og oktober.",
+      "uses": "Giftig. Den giver mave-tarm-forgiftning med opkastning og mavesmerter, undertiden med sveden, lavt blodtryk, svimmelhed og kollaps; symptomerne kan begynde 30–45 minutter efter måltidet. Den må ikke spises på noget udviklingstrin.",
+      "confusion": "Almindelig bruskbold (Scleroderma citrinum) er større, har en hård, tyk væg, der revner i grove gulbrune skæl, og næsten ingen stokagtig fod; dens sporer er forbundet af et net af lister. Scleroderma areolatum er mindre, med en kort, ribbet fod og fine mørke skæl, der hver er omgivet af en lys ring, som et leopardskind. Krystal-støvbold (Lycoperdon perlatum) har en blød, tynd væg med perleagtige, spidse pigge, forbliver længe hvid indvendig og frigiver sporerne gennem en enkelt lille åbning i toppen. Blygrå bovist (Bovista plumbea) er en lille, glat, hvid til blygrå kugle uden stokagtig fod, kun fastgjort med en lille dusk mycelium. Kæmpestøvbold (Calvatia gigantea) er meget større, glat og hvid og som ung hvid indvendig; den er kun spiselig, så længe indholdet er rent hvidt.",
+      "notes": "Den lange, furede, stokagtige fod med hvide myceliestrenge adskiller den, sammen med den tynde væg med små brune skæl og det mørke indhold, fra Scleroderma citrinum. Den forveksles undertiden med en spiselig støvbold; skærer man frugtlegemet over, ses den mørke gleba straks. De fleste europæiske fund falder mellem juli og november.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "stilket bruskbold"
+    },
+    "de": {
+      "description": "Ein Hartbovist mit rundlichem, leicht abgeflachtem Fruchtkörper, der mit kleinen braunen Schüppchen bedeckt ist und auf einer langen, dicken, gefurchten, stielartigen Basis sitzt, die in einem Büschel weißer Myzelstränge endet. Er wächst auf dem Boden in Laubwäldern, Parks und an grasigen Stellen, meist auf sandigem oder humusreichem Boden in der Nähe von Eichen und Buchen. In Europa ist er häufig und weit verbreitet.",
+      "cap": "Ein Hut fehlt: Der Fruchtkörper ist eine rundliche, oft leicht abgeflachte Kugel von meist 2–8 cm Durchmesser. Die Außenhaut (Peridie) ist dünn, nur 0,5–1 mm dick, und lederartig. Sie ist anfangs gelblich bis rotbraun und wird im Alter ockerlicher; sie ist mit kleinen, einzeln stehenden, dunkelbraunen, kantigen Schüppchen auf hellerem Grund bedeckt, die nach und nach abfallen, sodass alte Fruchtkörper fast glatt sind. Bei Reife reißt die Haut am Scheitel unregelmäßig auf und hinterlässt eine weite, zerfranste Öffnung.",
+      "hymenium": "Es gibt weder Lamellen noch Röhren: Die Sporen entstehen im Inneren des Fruchtkörpers, in der Gleba. Die Gleba ist anfangs weißlich bis cremefarben und fest, wird dann purpurbraun bis olivbraun mit feinen weißen Adern und zerfällt schließlich zu einer dunkelbraunen, pulvrigen Sporenmasse, die durch die aufgerissene Haut entweicht.",
+      "stipe": "Ein echter Stiel fehlt, doch die Basis des Fruchtkörpers ist zu einem deutlichen stielartigen Teil (Pseudostiel) aus sterilem Gewebe ausgezogen. Er ist dick, weißlich bis blass bräunlich, längs gefurcht und oft so lang, wie der Fruchtkörper breit ist, und endet in einem Büschel weißer, wurzelartiger Myzelstränge, die ihn im Boden verankern.",
+      "flesh": "Die dünne Rinde unter den Schüppchen ist weißlich und kann sich beim Anschneiden rosa bis rötlich verfärben. Das Innere ist jung fest und dunkelt bald von der Mitte nach außen. Der Geruch ist unauffällig oder leicht unangenehm.",
+      "sporePrint": "Die Sporenmasse ist dunkelbraun. Die Sporen sind kugelig, 8–12 µm ohne Ornament, und mit einzeln stehenden, etwa 1–1,5 µm langen Stacheln besetzt, die nicht zu einem Netz verbunden sind.",
+      "habitat": "Er ist ein Ektomykorrhizapilz, vor allem mit Laubbäumen wie Eichen und Buchen. Er wächst einzeln oder in kleinen Gruppen auf durchlässigem, sandigem oder humusreichem Boden in Laub- und Mischwäldern, an Waldrändern, in Parks, an baumbestandenen Wegrändern und an grasigen Böschungen. Er fruchtet von Juli bis November, die meisten Funde stammen aus September und Oktober.",
+      "uses": "Giftig. Der Verzehr verursacht eine Magen-Darm-Vergiftung mit Erbrechen und Bauchschmerzen, manchmal mit Schweißausbrüchen, niedrigem Blutdruck, Schwindel und Kollaps; die Beschwerden können 30–45 Minuten nach der Mahlzeit einsetzen. Er darf in keinem Entwicklungsstadium gegessen werden.",
+      "confusion": "Der Dickschalige Kartoffelbovist (Scleroderma citrinum) ist größer, hat eine harte, dicke Haut, die in grobe gelbbraune Schuppen aufreißt, und kaum eine stielartige Basis; seine Sporen sind durch ein Netz aus Leisten verbunden. Scleroderma areolatum ist kleiner, mit kurzer, gerippter Basis und feinen dunklen Schüppchen, die jeweils von einem hellen Hof umgeben sind, wie ein Leopardenfell. Der Flaschen-Stäubling (Lycoperdon perlatum) hat eine weiche, dünne Haut mit perlartigen, spitzen Stacheln, bleibt innen lange weiß und entlässt die Sporen durch eine einzige kleine Öffnung am Scheitel. Der Bleigraue Bovist (Bovista plumbea) ist eine kleine, glatte, weiße bis bleigraue Kugel ohne stielartige Basis, die nur mit einem kleinen Myzelbüschel befestigt ist. Der Riesenbovist (Calvatia gigantea) ist viel größer, glatt und weiß und jung innen weiß; essbar ist er nur, solange das Innere rein weiß ist.",
+      "notes": "Die lange, gefurchte, stielartige Basis mit weißen Myzelsträngen unterscheidet ihn zusammen mit der dünnen, mit kleinen braunen Schüppchen bedeckten Haut und dem dunklen Inneren von Scleroderma citrinum. Er wird manchmal mit einem essbaren Stäubling verwechselt; schneidet man den Fruchtkörper durch, zeigt sich sofort die dunkle Gleba. Die meisten europäischen Funde stammen aus der Zeit von Juli bis November.",
+      "names": [
+        "Braunwarziger Kartoffelbovist"
+      ],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Braunwarziger_Hartbovist",
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "Braunwarziger Hartbovist"
+    },
+    "en": {
+      "description": "An earthball with a rounded, slightly flattened fruit body covered in small brown scales, set on a long, thick, grooved stem-like base that ends in a tuft of white mycelial cords. It grows on the ground in broadleaved woods, parks and grassy places, usually on sandy or humus-rich soil near oaks and beech. It is common and widespread in Europe.",
+      "cap": "There is no cap: the fruit body is a rounded, often slightly flattened ball, typically 2–8 cm across. The outer skin (peridium) is thin, only 0.5–1 mm thick, and leathery. It is yellowish to reddish brown at first and becomes more ochre with age, and it is covered with small, isolated, dark brown, angular scales on a paler ground; the scales are gradually shed, so old fruit bodies are almost smooth. At maturity the top of the skin splits irregularly and leaves a wide, ragged opening.",
+      "hymenium": "There are no gills or tubes: the spores form inside the fruit body, in the gleba. The gleba is whitish to cream and firm at first, then turns purplish brown to olive-brown with fine white veins, and finally becomes a dark brown powdery spore mass that escapes through the torn skin.",
+      "stipe": "There is no true stem, but the base of the fruit body is drawn out into a distinct stem-like part (pseudostipe) of sterile tissue. It is thick, whitish to pale brownish, longitudinally grooved and often as long as the fruit body is wide, and it ends in a tuft of white, root-like mycelial cords that anchor it in the soil.",
+      "flesh": "The thin rind under the scales is whitish and may turn pinkish to reddish when cut. The interior is firm while young and soon darkens from the centre outwards. The smell is not distinctive or slightly unpleasant.",
+      "sporePrint": "The spore mass is dark brown. The spores are spherical, 8–12 µm across without the ornamentation, and covered with separate spines about 1–1.5 µm long that are not joined into a network.",
+      "habitat": "It is ectomycorrhizal, mainly with broadleaved trees such as oaks and beech. It grows alone or in small groups on well-drained, sandy or humus-rich soil in broadleaved and mixed woods, at woodland edges, in parks and on tree-lined verges and grassy banks. It fruits from July to November, with most records in September and October.",
+      "uses": "Poisonous. Eating it causes gastrointestinal poisoning with vomiting and abdominal pain, sometimes with sweating, low blood pressure, dizziness and collapse; symptoms can begin 30–45 minutes after the meal. It should not be eaten at any stage.",
+      "confusion": "Scleroderma citrinum is larger, with a hard, thick skin cracked into coarse yellow-brown scales and almost no stem-like base; its spores are joined by a network of ridges. Scleroderma areolatum is smaller, with a short, ridged base and fine dark scales each surrounded by a pale ring, like a leopard pattern. Lycoperdon perlatum has a soft, thin skin covered with pearly, pointed spines, stays white inside for a long time and releases its spores through a single small opening at the top. Bovista plumbea is a small, smooth, white to lead-grey ball without a stem-like base, attached only by a small tuft of mycelium. Calvatia gigantea is much larger, smooth and white, and white inside when young; it is edible only while the interior is pure white.",
+      "notes": "The long, grooved, stem-like base with white mycelial cords, together with the thin skin covered in small brown scales and the dark interior, distinguish it from Scleroderma citrinum. It is sometimes mistaken for an edible puffball; cutting the fruit body in half shows the dark gleba at once. Most European records fall between July and November.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=211519",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=211519",
+        "https://api.gbif.org/v1/species/5239959",
+        "https://www.wikidata.org/wiki/Q902264",
+        "https://www.inaturalist.org/taxa/179071",
+        "https://en.wikipedia.org/wiki/Scleroderma_verrucosum",
+        "https://www.first-nature.com/fungi/scleroderma-verrucosum.php",
+        "https://de.wikipedia.org/wiki/Braunwarziger_Hartbovist",
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "scaly earthball"
+    },
+    "es": {
+      "description": "Un esclerodermo de cuerpo fructífero redondeado, algo aplanado y cubierto de pequeñas escamas pardas, que se apoya en una base larga, gruesa y acanalada en forma de pie, terminada en un mechón de cordones miceliares blancos. Crece en el suelo en bosques de frondosas, parques y lugares herbosos, por lo general en suelos arenosos o ricos en humus cerca de robles y hayas. Es común y está muy extendido en Europa.",
+      "cap": "No hay sombrero: el cuerpo fructífero es una bola redondeada, a menudo algo aplanada, de 2–8 cm de diámetro por lo general. La envoltura externa (peridio) es delgada, de solo 0,5–1 mm de grosor, y coriácea. Al principio es amarillenta a pardo rojiza y con la edad se vuelve más ocrácea; está cubierta de pequeñas escamas aisladas, pardo oscuras y angulosas sobre un fondo más pálido, que se desprenden poco a poco, de modo que los ejemplares viejos son casi lisos. En la madurez, la envoltura se rasga irregularmente en la parte superior y deja una abertura amplia y desgarrada.",
+      "hymenium": "No hay láminas ni tubos: las esporas se forman en el interior del cuerpo fructífero, en la gleba. La gleba es al principio blanquecina a crema y firme, luego se vuelve pardo púrpura a pardo oliváceo con finas venas blancas y por último se convierte en una masa de esporas pardo oscura y pulverulenta que sale por la envoltura rasgada.",
+      "stipe": "No hay un pie verdadero, pero la base del cuerpo fructífero se prolonga en una parte claramente en forma de pie (pseudoestípite) de tejido estéril. Es gruesa, blanquecina a parduzca pálida, acanalada longitudinalmente y a menudo tan larga como ancho es el cuerpo fructífero, y termina en un mechón de cordones miceliares blancos, parecidos a raíces, que la anclan en el suelo.",
+      "flesh": "La delgada corteza bajo las escamas es blanquecina y al cortarla puede volverse rosada a rojiza. El interior es firme en los ejemplares jóvenes y pronto se oscurece desde el centro hacia fuera. El olor no es característico o es ligeramente desagradable.",
+      "sporePrint": "La masa de esporas es pardo oscura. Las esporas son globosas, de 8–12 µm sin la ornamentación, y están cubiertas de espinas aisladas de unos 1–1,5 µm de largo que no se unen en un retículo.",
+      "habitat": "Es ectomicorrícico, sobre todo con frondosas como robles y hayas. Crece solitario o en pequeños grupos en suelos bien drenados, arenosos o ricos en humus, en bosques de frondosas y mixtos, en lindes de bosque, en parques, en arcenes arbolados y en taludes herbosos. Fructifica de julio a noviembre, con la mayoría de los registros en septiembre y octubre.",
+      "uses": "Tóxico. Su consumo provoca una intoxicación gastrointestinal con vómitos y dolor abdominal, a veces con sudoración, tensión arterial baja, mareos y colapso; los síntomas pueden empezar 30–45 minutos después de la comida. No debe comerse en ninguna fase de desarrollo.",
+      "confusion": "La escleroderma amarilla (Scleroderma citrinum) es más grande, tiene una envoltura dura y gruesa agrietada en gruesas escamas pardo amarillentas y casi no tiene base en forma de pie; sus esporas están unidas por un retículo de crestas. Scleroderma areolatum es más pequeño, con una base corta y acostillada y finas escamas oscuras rodeadas cada una de un anillo pálido, como una piel de leopardo. El cuesco de lobo (Lycoperdon perlatum) tiene una envoltura blanda y delgada cubierta de espinas puntiagudas nacaradas, se mantiene blanco por dentro mucho tiempo y libera las esporas por una única abertura pequeña en la parte superior. El bejín plomizo (Bovista plumbea) es una pequeña bola lisa, blanca a gris plomo, sin base en forma de pie, sujeta solo por un pequeño mechón de micelio. El bejín gigante (Calvatia gigantea) es mucho más grande, liso y blanco, y blanco por dentro cuando es joven; solo es comestible mientras el interior es de un blanco puro.",
+      "notes": "La larga base acanalada en forma de pie, con cordones miceliares blancos, junto con la envoltura delgada cubierta de pequeñas escamas pardas y el interior oscuro, lo distinguen de Scleroderma citrinum. A veces se confunde con un bejín comestible; al cortar el cuerpo fructífero por la mitad se ve enseguida la gleba oscura. La mayoría de los registros europeos se sitúan entre julio y noviembre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Murukera ümara, veidi lapiku viljakehaga, mida katavad väikesed pruunid soomused ja mis istub pikal, jämedal, vaolisel jalataolisel alusel; alus lõpeb valgete seeneniidistiku nööride tutiga. Ta kasvab maapinnal lehtmetsades, parkides ja rohustunud kohtades, tavaliselt liivasel või huumusrikkal pinnasel tammede ja pökkide läheduses. Euroopas on ta sage ja laialt levinud.",
+      "cap": "Kübarat ei ole: viljakeha on ümar, sageli veidi lapik kera, tavaliselt 2–8 cm läbimõõduga. Väliskest (peridium) on õhuke, ainult 0,5–1 mm paks, ja nahkjas. Algul on ta kollakas kuni punakaspruun ja muutub vanusega ookrimaks; teda katavad väikesed, eraldi asetsevad, tumepruunid, nurgelised soomused heledamal põhjal, mis järk-järgult maha langevad, nii et vanad viljakehad on peaaegu siledad. Valminult rebeneb kest tipus ebakorrapäraselt ja jätab laia, narmendava ava.",
+      "hymenium": "Eoslehti ega torukesi ei ole: eosed tekivad viljakeha sees, gleebas. Gleeba on algul valkjas kuni kreemjas ja tihke, muutub siis purpurpruuniks kuni oliivpruuniks peente valgete soontega ja lõpuks tumepruuniks, tolmavaks eosmassiks, mis pääseb välja rebenenud kesta kaudu.",
+      "stipe": "Päris jalga ei ole, kuid viljakeha alus on välja venitatud selgeks jalataoliseks osaks (näivjalaks), mis koosneb steriilsest koest. See on jäme, valkjas kuni helepruunikas, pikivaoline ja sageli sama pikk kui viljakeha lai, ning lõpeb valgete, juurtaoliste seeneniidistiku nööride tutiga, mis kinnitab seda mullas.",
+      "flesh": "Õhuke koor soomuste all on valkjas ja võib lõikamisel muutuda roosakaks kuni punakaks. Sisemus on noorena tihke ja tumeneb peagi keskelt väljapoole. Lõhn on iseloomutu või kergelt ebameeldiv.",
+      "sporePrint": "Eosmass on tumepruun. Eosed on kerajad, ilma ornamendita 8–12 µm, ja kaetud eraldi asetsevate, umbes 1–1,5 µm pikkuste ogadega, mis ei ole võrguks ühendatud.",
+      "habitat": "Ta moodustab ektomükoriisat, peamiselt lehtpuudega, nagu tammed ja pöök. Ta kasvab üksikult või väikeste rühmadena hästi dreenitud, liivasel või huumusrikkal pinnasel lehtmetsades ja segametsades, metsaservadel, parkides, puudega ääristatud teeservadel ja rohustunud nõlvadel. Viljakehi moodustab juulist novembrini, enamik leide on septembrist ja oktoobrist.",
+      "uses": "Mürgine. Söömine põhjustab seedetrakti mürgistuse oksendamise ja kõhuvaluga, mõnikord higistamise, madala vererõhu, peapöörituse ja kollapsiga; sümptomid võivad alata 30–45 minutit pärast sööki. Teda ei tohi süüa üheski arengujärgus.",
+      "confusion": "Harilik murukera (Scleroderma citrinum) on suurem, tema kõva, paks kest lõheneb jämedateks kollakaspruunideks soomusteks ja jalataoline alus peaaegu puudub; tema eoseid ühendab liistakute võrk. Scleroderma areolatum on väiksem, lühikese, ribilise alusega ja peente tumedate soomustega, millest igaüht ümbritseb hele ääris, nagu leopardinahk. Harilik murumuna (Lycoperdon perlatum) on pehme, õhukese kestaga, mida katavad pärlitaolised teravad ogad, jääb seest kaua valgeks ja vabastab eosed ühe väikese tipuava kaudu. Tinahall maamuna (Bovista plumbea) on väike, sile, valge kuni tinahall kera ilma jalataolise aluseta, kinnitunud vaid väikese seeneniidistiku tutiga. Hiidmuna (Calvatia gigantea) on palju suurem, sile ja valge ning noorena seest valge; ta on söödav vaid seni, kuni sisemus on puhtvalge.",
+      "notes": "Pikk, vaoline jalataoline alus valgete seeneniidistiku nööridega koos õhukese, väikeste pruunide soomustega kaetud kesta ja tumeda sisemusega eristab teda liigist Scleroderma citrinum. Teda peetakse mõnikord ekslikult söödavaks murumunaks; viljakeha pooleks lõigates on tume gleeba kohe näha. Enamik Euroopa leide jääb ajavahemikku juulist novembrini.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "jalukas murukera"
+    },
+    "fa": {
+      "description": "قارچی با بدنهٔ بارده گرد و کمی پهن که با فلس‌های کوچک قهوه‌ای پوشیده شده و روی پایه‌ای بلند، ضخیم و شیاردار و ساقه‌مانند قرار دارد که به دسته‌ای از طناب‌های ریسه‌ای سفید ختم می‌شود. روی زمین در جنگل‌های پهن‌برگ، پارک‌ها و جاهای علفزار می‌روید، معمولاً در خاک شنی یا غنی از هوموس نزدیک درختان بلوط و راش. در اروپا فراوان و گسترده است.",
+      "cap": "کلاهک وجود ندارد: بدنهٔ بارده گوی‌ای گرد و اغلب کمی پهن است که قطرش معمولاً ۲–۸ سانتی‌متر است. پوشش بیرونی (پریدیوم) نازک است، ضخامتش فقط ۰٫۵–۱ میلی‌متر، و چرمی است. در آغاز زردفام تا قهوه‌ای مایل به سرخ است و با افزایش سن بیشتر اُخرایی می‌شود؛ فلس‌های کوچک، جدا از هم، قهوه‌ای تیره و زاویه‌دار روی زمینه‌ای روشن‌تر آن را می‌پوشانند که کم‌کم می‌ریزند، به طوری که بدنه‌های بارده پیر تقریباً صاف‌اند. در زمان بلوغ پوشش در بالا به‌طور نامنظم پاره می‌شود و دهانه‌ای پهن و ناهموار بر جای می‌گذارد.",
+      "hymenium": "تیغه یا لوله وجود ندارد: هاگ‌ها درون بدنهٔ بارده، در گلبا، تشکیل می‌شوند. گلبا در آغاز سفیدفام تا کرم و سفت است، سپس قهوه‌ای ارغوانی تا قهوه‌ای زیتونی با رگه‌های ظریف سفید می‌شود و سرانجام به تودهٔ هاگ قهوه‌ای تیره و پودری تبدیل می‌شود که از پوشش پاره‌شده بیرون می‌آید.",
+      "stipe": "ساقهٔ واقعی وجود ندارد، اما پایهٔ بدنهٔ بارده به بخشی آشکارا ساقه‌مانند (ساقهٔ کاذب) از بافت سترون کشیده شده است. این بخش ضخیم، سفیدفام تا قهوه‌ای کم‌رنگ، در طول شیاردار و اغلب به اندازهٔ پهنای بدنهٔ بارده بلند است و به دسته‌ای از طناب‌های ریسه‌ای سفید و ریشه‌مانند ختم می‌شود که آن را در خاک محکم می‌کنند.",
+      "flesh": "پوستهٔ نازک زیر فلس‌ها سفیدفام است و هنگام برش ممکن است صورتی تا سرخ‌فام شود. درون آن در بدنه‌های بارده جوان سفت است و به‌زودی از مرکز به سوی بیرون تیره می‌شود. بو مشخص نیست یا کمی ناخوشایند است.",
+      "sporePrint": "تودهٔ هاگ قهوه‌ای تیره است. هاگ‌ها کروی‌اند، بدون تزئینات ۸–۱۲ میکرومتر، و با خارهای جدا از هم به طول حدود ۱–۱٫۵ میکرومتر پوشیده‌اند که به صورت شبکه به هم نپیوسته‌اند.",
+      "habitat": "قارچریشهٔ بیرونی (اکتومیکوریز) تشکیل می‌دهد، به‌ویژه با درختان پهن‌برگ مانند بلوط و راش. به‌تنهایی یا در گروه‌های کوچک در خاک زهکشی‌شده، شنی یا غنی از هوموس، در جنگل‌های پهن‌برگ و آمیخته، در حاشیهٔ جنگل‌ها، در پارک‌ها، کنار جاده‌های درخت‌کاری‌شده و روی شیب‌های علفزار می‌روید. از ژوئیه تا نوامبر بار می‌دهد و بیشتر ثبت‌ها در سپتامبر و اکتبر است.",
+      "uses": "سمی. خوردن آن مسمومیت گوارشی با استفراغ و درد شکم ایجاد می‌کند، گاهی همراه با تعریق، افت فشار خون، سرگیجه و از حال رفتن؛ نشانه‌ها ممکن است ۳۰–۴۵ دقیقه پس از غذا آغاز شوند. در هیچ مرحله‌ای از رشد نباید خورده شود.",
+      "confusion": "Scleroderma citrinum بزرگ‌تر است، پوششی سخت و ضخیم دارد که به فلس‌های درشت قهوه‌ای مایل به زرد ترک می‌خورد و تقریباً پایهٔ ساقه‌مانندی ندارد؛ هاگ‌هایش با شبکه‌ای از تیغه‌های برجسته به هم پیوسته‌اند. Scleroderma areolatum کوچک‌تر است، با پایه‌ای کوتاه و دنده‌دار و فلس‌های تیرهٔ ظریف که هر کدام را حلقه‌ای روشن در بر گرفته، مانند پوست پلنگ. Lycoperdon perlatum پوششی نرم و نازک دارد که با خارهای نوک‌تیز مرواریدگون پوشیده شده، درونش مدتی طولانی سفید می‌ماند و هاگ‌هایش را از یک دهانهٔ کوچک در بالا آزاد می‌کند. Bovista plumbea گوی کوچک، صاف، سفید تا خاکستری سربی و بی‌پایهٔ ساقه‌مانند است که تنها با دسته‌ای کوچک از ریسه چسبیده است. Calvatia gigantea بسیار بزرگ‌تر، صاف و سفید است و در جوانی درونش سفید است؛ تنها تا زمانی خوراکی است که درونش کاملاً سفید باشد.",
+      "notes": "پایهٔ بلند، شیاردار و ساقه‌مانند با طناب‌های ریسه‌ای سفید، همراه با پوشش نازک پوشیده از فلس‌های کوچک قهوه‌ای و درون تیره، آن را از Scleroderma citrinum جدا می‌کند. گاهی با قارچ گوی‌شکل خوراکی اشتباه گرفته می‌شود؛ اگر بدنهٔ بارده را از وسط ببرید، گلبای تیره فوراً دیده می‌شود. بیشتر ثبت‌های اروپایی میان ژوئیه و نوامبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Mukulakuukunen, jonka pyöreä, hieman litistynyt itiöemä on pienten ruskeiden suomujen peittämä ja istuu pitkän, paksun, uurteisen jalkamaisen tyven päällä; tyvi päättyy valkoisten rihmastojuosteiden tupsuun. Se kasvaa maassa lehtimetsissä, puistoissa ja ruohoisilla paikoilla, tavallisesti hiekkaisella tai runsashumuksisella maalla tammien ja pyökkien lähellä. Euroopassa se on yleinen ja laajalle levinnyt.",
+      "cap": "Lakkia ei ole: itiöemä on pyöreä, usein hieman litistynyt pallo, tavallisesti läpimitaltaan 2–8 cm. Ulkokuori (peridi) on ohut, vain 0,5–1 mm paksu, ja nahkea. Se on aluksi kellertävä tai punaruskea ja muuttuu vanhetessaan okrammaksi; sitä peittävät pienet, erilliset, tummanruskeat, kulmikkaat suomut vaaleammalla pohjalla, ja suomut varisevat vähitellen pois, joten vanhat itiöemät ovat lähes sileitä. Kypsänä kuori repeää huipusta epäsäännöllisesti ja jättää leveän, repaleisen aukon.",
+      "hymenium": "Heltoja tai pillejä ei ole: itiöt syntyvät itiöemän sisällä, glebassa. Gleba on aluksi valkeahko tai kermanvärinen ja kiinteä, muuttuu sitten purppuranruskeaksi tai oliivinruskeaksi hienoin valkoisin juovin ja lopulta tummanruskeaksi, pölyäväksi itiömassaksi, joka pääsee ulos revenneen kuoren läpi.",
+      "stipe": "Varsinaista jalkaa ei ole, mutta itiöemän tyvi on venynyt selväksi jalkamaiseksi osaksi (valejalka), joka on steriiliä kudosta. Se on paksu, valkeahko tai vaaleanruskehtava, pitkittäin uurteinen ja usein yhtä pitkä kuin itiöemä on leveä, ja se päättyy valkoisten, juurimaisten rihmastojuosteiden tupsuun, joka ankkuroi sen maahan.",
+      "flesh": "Suomujen alla oleva ohut kuori on valkeahko ja voi leikattaessa muuttua vaaleanpunaiseksi tai punertavaksi. Sisus on nuorena kiinteä ja tummuu pian keskeltä ulospäin. Haju on mitäänsanomaton tai hieman epämiellyttävä.",
+      "sporePrint": "Itiömassa on tummanruskea. Itiöt ovat pallomaisia, ilman koristeita 8–12 µm, ja niissä on erillisiä, noin 1–1,5 µm pitkiä piikkejä, jotka eivät ole yhdistyneet verkoksi.",
+      "habitat": "Se muodostaa ulkojuurta eli ektomykorritsan, etenkin lehtipuiden kuten tammien ja pyökin kanssa. Se kasvaa yksittäin tai pieninä ryhminä hyvin vettä läpäisevällä, hiekkaisella tai runsashumuksisella maalla lehti- ja sekametsissä, metsänreunoilla, puistoissa, puukujien teiden varsilla ja ruohoisilla penkereillä. Itiöemiä muodostuu heinäkuusta marraskuuhun, ja eniten havaintoja on syys- ja lokakuulta.",
+      "uses": "Myrkyllinen. Syöminen aiheuttaa maha-suolistomyrkytyksen, jossa on oksentelua ja vatsakipua, joskus hikoilua, matalaa verenpainetta, huimausta ja kollapsi; oireet voivat alkaa 30–45 minuutin kuluttua ateriasta. Sitä ei saa syödä missään kehitysvaiheessa.",
+      "confusion": "Nystymukulakuukunen (Scleroderma citrinum) on suurempi, ja sen kova, paksu kuori halkeilee karkeiksi kellanruskeiksi suomuiksi; jalkamaista tyveä ei juuri ole, ja sen itiöitä yhdistää harjanteiden verkko. Scleroderma areolatum on pienempi, ja sillä on lyhyt, ripainen tyvi ja hienoja tummia suomuja, joita kutakin ympäröi vaalea reunus kuin leopardin turkissa. Känsätuhkelo (Lycoperdon perlatum) on pehmeä, ja sen ohutta kuorta peittävät helmimäiset, terävät piikit; se pysyy sisältä pitkään valkoisena ja vapauttaa itiöt yhden pienen huippuaukon kautta. Pikkumaamuna (Bovista plumbea) on pieni, sileä, valkoinen tai lyijynharmaa pallo ilman jalkamaista tyveä, kiinnittyneenä vain pieneen rihmastotupsuun. Jättikuukunen (Calvatia gigantea) on paljon suurempi, sileä ja valkoinen ja nuorena sisältä valkoinen; se on syötävä vain niin kauan kuin sisus on puhtaan valkoinen.",
+      "notes": "Pitkä, uurteinen, jalkamainen tyvi valkoisine rihmastojuosteineen sekä ohut, pienten ruskeiden suomujen peittämä kuori ja tumma sisus erottavat sen lajista Scleroderma citrinum. Sitä luullaan joskus syötäväksi tuhkeloksi; kun itiöemä halkaistaan, tumma gleba näkyy heti. Suurin osa Euroopan havainnoista ajoittuu heinäkuun ja marraskuun välille.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959",
+        "https://www.wikidata.org/wiki/Q902264"
+      ],
+      "label": "juurtomukulakuukunen"
+    },
+    "fr": {
+      "description": "Un scléroderme au corps fructifère arrondi, un peu aplati, couvert de petites squames brunes, porté par une longue base épaisse et sillonnée en forme de pied qui se termine par une touffe de cordons mycéliens blancs. Il pousse au sol dans les bois de feuillus, les parcs et les endroits herbeux, en général sur un sol sableux ou riche en humus près des chênes et des hêtres. Il est commun et répandu en Europe.",
+      "cap": "Il n'y a pas de chapeau : le corps fructifère est une boule arrondie, souvent un peu aplatie, de 2–8 cm de diamètre en général. L'enveloppe externe (péridium) est mince, épaisse de 0,5–1 mm seulement, et coriace. Elle est d'abord jaunâtre à brun rougeâtre et devient plus ocre avec l'âge ; elle est couverte de petites squames isolées, brun foncé et anguleuses sur un fond plus pâle, qui tombent peu à peu, si bien que les vieux exemplaires sont presque lisses. À maturité, l'enveloppe se déchire irrégulièrement au sommet et laisse une large ouverture déchiquetée.",
+      "hymenium": "Il n'y a ni lames ni tubes : les spores se forment à l'intérieur du corps fructifère, dans la gléba. La gléba est d'abord blanchâtre à crème et ferme, puis devient brun pourpre à brun olive avec de fines veines blanches, et se transforme enfin en une masse sporale brun foncé et pulvérulente qui s'échappe par l'enveloppe déchirée.",
+      "stipe": "Il n'y a pas de vrai pied, mais la base du corps fructifère s'allonge en une partie nettement en forme de pied (pseudostipe) faite de tissu stérile. Elle est épaisse, blanchâtre à brunâtre pâle, sillonnée en long et souvent aussi longue que le corps fructifère est large, et se termine par une touffe de cordons mycéliens blancs, semblables à des racines, qui l'ancrent dans le sol.",
+      "flesh": "La mince écorce sous les squames est blanchâtre et peut rosir à rougir à la coupe. L'intérieur est ferme chez les jeunes exemplaires et noircit bientôt du centre vers l'extérieur. L'odeur est indistincte ou légèrement désagréable.",
+      "sporePrint": "La masse sporale est brun foncé. Les spores sont globuleuses, de 8–12 µm sans l'ornementation, et couvertes d'aiguillons isolés d'environ 1–1,5 µm de long qui ne sont pas reliés en réseau.",
+      "habitat": "Il est ectomycorhizien, surtout avec des feuillus comme les chênes et le hêtre. Il pousse isolé ou en petits groupes sur un sol bien drainé, sableux ou riche en humus, dans les bois de feuillus et les bois mixtes, en lisière, dans les parcs, le long des routes bordées d'arbres et sur les talus herbeux. Il fructifie de juillet à novembre, avec le plus de données en septembre et en octobre.",
+      "uses": "Toxique. Sa consommation provoque une intoxication gastro-intestinale avec vomissements et douleurs abdominales, parfois avec sueurs, baisse de la tension artérielle, vertiges et collapsus ; les symptômes peuvent débuter 30–45 minutes après le repas. Il ne doit être consommé à aucun stade.",
+      "confusion": "Le scléroderme vulgaire (Scleroderma citrinum) est plus grand, avec une enveloppe dure et épaisse craquelée en grosses squames brun jaune et presque pas de base en forme de pied ; ses spores sont reliées par un réseau de crêtes. Scleroderma areolatum est plus petit, avec une base courte et côtelée et de fines squames sombres entourées chacune d'un anneau pâle, comme une peau de léopard. La vesse-de-loup perlée (Lycoperdon perlatum) a une enveloppe molle et mince couverte d'aiguillons pointus nacrés, reste longtemps blanche à l'intérieur et libère ses spores par une seule petite ouverture au sommet. Le boviste couleur de plomb (Bovista plumbea) est une petite boule lisse, blanche à gris plomb, sans base en forme de pied, fixée seulement par une petite touffe de mycélium. La vesse-de-loup géante (Calvatia gigantea) est beaucoup plus grande, lisse et blanche, et blanche à l'intérieur quand elle est jeune ; elle n'est comestible que tant que l'intérieur est d'un blanc pur.",
+      "notes": "La longue base sillonnée en forme de pied, avec ses cordons mycéliens blancs, associée à l'enveloppe mince couverte de petites squames brunes et à l'intérieur sombre, le distingue de Scleroderma citrinum. Il est parfois pris pour une vesse-de-loup comestible ; en coupant le corps fructifère en deux, on voit tout de suite la gléba sombre. La plupart des données européennes se situent entre juillet et novembre.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "scléroderme verruqueux"
+    },
+    "he": {
+      "description": "פטרייה בעלת גוף פרי עגול, מעט פחוס, המכוסה בקשקשים חומים קטנים, היושב על בסיס ארוך, עבה ומחורץ דמוי רגל, המסתיים בציצת חוטי תפטיר לבנים. היא גדלה על הקרקע ביערות נשירים, בפארקים ובמקומות עשבוניים, לרוב בקרקע חולית או עשירה בחומוס ליד אלונים ואשורים. באירופה היא נפוצה ותפוצתה רחבה.",
+      "cap": "אין כובע: גוף הפרי הוא כדור עגול, לעיתים קרובות מעט פחוס, בקוטר של 2–8 cm בדרך כלל. המעטפת החיצונית (פרידיום) דקה, בעובי 0.5–1 mm בלבד, ודמוית עור. בתחילה היא צהבהבה עד חומה־אדמדמה, ועם הגיל נעשית אוכרית יותר; היא מכוסה בקשקשים קטנים, נפרדים, חומים־כהים וזוויתיים על רקע בהיר יותר, הנושרים בהדרגה, כך שגופי פרי זקנים כמעט חלקים. בבשלות המעטפת נקרעת באופן לא סדיר בחלקה העליון ומשאירה פתח רחב ומרופט.",
+      "hymenium": "אין זימים או צינוריות: הנבגים נוצרים בתוך גוף הפרי, בגלבה. הגלבה בתחילה לבנבנה עד שמנתית ומוצקה, אחר כך נעשית חומה־סגלגלה עד חומה־זיתית עם עורקים לבנים דקים, ולבסוף הופכת למסת נבגים חומה־כהה ואבקתית היוצאת דרך המעטפת הקרועה.",
+      "stipe": "אין רגל אמיתית, אך בסיס גוף הפרי מוארך לחלק ברור דמוי רגל (רגל מדומה) העשוי רקמה עקרה. הוא עבה, לבנבן עד חום־בהיר, מחורץ לאורכו ולעיתים קרובות ארוך כרוחב גוף הפרי, ומסתיים בציצה של חוטי תפטיר לבנים דמויי שורשים המעגנים אותו בקרקע.",
+      "flesh": "הקליפה הדקה שמתחת לקשקשים לבנבנה ובחיתוך עשויה להווריד עד להאדים. הפנים מוצק בגופי פרי צעירים ומשחיר במהרה מהמרכז כלפי חוץ. הריח אינו מובהק או מעט לא נעים.",
+      "sporePrint": "מסת הנבגים חומה־כהה. הנבגים כדוריים, 8–12 µm ללא העיטור, ומכוסים בקוצים נפרדים באורך של כ־1–1.5 µm שאינם מחוברים לרשת.",
+      "habitat": "היא יוצרת מיקוריזה חיצונית (אקטומיקוריזה), בעיקר עם עצים נשירים כגון אלונים ואשור. היא גדלה בודדת או בקבוצות קטנות בקרקע מנוקזת היטב, חולית או עשירה בחומוס, ביערות נשירים ומעורבים, בשולי יער, בפארקים, לאורך דרכים נטועות עצים ובמדרונות עשבוניים. היא מניבה גופי פרי מיולי עד נובמבר, ורוב הרישומים מספטמבר ומאוקטובר.",
+      "uses": "רעילה. אכילתה גורמת להרעלה של מערכת העיכול עם הקאות וכאבי בטן, לעיתים עם הזעה, לחץ דם נמוך, סחרחורת והתמוטטות; התסמינים עשויים להתחיל 30–45 דקות לאחר הארוחה. אין לאכול אותה בשום שלב התפתחות.",
+      "confusion": "Scleroderma citrinum גדולה יותר, בעלת מעטפת קשה ועבה הנסדקת לקשקשים גסים בצבע חום־צהבהב, וכמעט ללא בסיס דמוי רגל; הנבגים שלה מחוברים ברשת של רכסים. Scleroderma areolatum קטנה יותר, עם בסיס קצר ומצולע וקשקשים כהים עדינים שכל אחד מהם מוקף טבעת בהירה, כמו עור נמר. Lycoperdon perlatum בעלת מעטפת רכה ודקה המכוסה קוצים מחודדים דמויי פנינים, נשארת לבנה מבפנים זמן רב ומשחררת את נבגיה דרך פתח קטן יחיד בראשה. כדורנית מאפירה (Bovista plumbea) היא כדור קטן, חלק, לבן עד אפור־עופרת, ללא בסיס דמוי רגל, המחובר רק בציצת תפטיר קטנה. Calvatia gigantea גדולה בהרבה, חלקה ולבנה, ובצעירותה לבנה מבפנים; היא אכילה רק כל עוד הפנים לבן לגמרי.",
+      "notes": "הבסיס הארוך, המחורץ ודמוי הרגל עם חוטי התפטיר הלבנים, יחד עם המעטפת הדקה המכוסה בקשקשים חומים קטנים והפנים הכהה, מבדילים אותה מ־Scleroderma citrinum. לעיתים מחליפים אותה בפטריית כדור אכילה; חיתוך גוף הפרי לשניים חושף מיד את הגלבה הכהה. רוב הרישומים באירופה הם בין יולי לנובמבר.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "עורית מערקת"
+    },
+    "hi": {
+      "description": "एक कवक जिसका गोल, थोड़ा चपटा फलनकाय छोटे भूरे शल्कों से ढका होता है और एक लंबे, मोटे, खाँचेदार, डंठल जैसे आधार पर टिका रहता है, जो सफ़ेद कवकजाल डोरियों के गुच्छे में समाप्त होता है। यह चौड़ी पत्ती वाले वनों, पार्कों और घास वाली जगहों में ज़मीन पर उगता है, आमतौर पर बलूत और बीच के पेड़ों के पास रेतीली या ह्यूमस से भरपूर मिट्टी में। यूरोप में यह आम और व्यापक रूप से फैला हुआ है।",
+      "cap": "टोपी नहीं होती: फलनकाय एक गोल, प्रायः थोड़ा चपटा गोला होता है, आमतौर पर 2–8 सेमी व्यास का। बाहरी आवरण (पेरिडियम) पतला होता है, केवल 0.5–1 मिमी मोटा, और चमड़े जैसा। शुरू में यह पीलापन लिए से लालिमा लिए भूरा होता है और उम्र के साथ अधिक गेरुआ हो जाता है; यह हल्की पृष्ठभूमि पर छोटे, अलग-अलग, गहरे भूरे, कोणीय शल्कों से ढका रहता है, जो धीरे-धीरे झड़ जाते हैं, इसलिए पुराने फलनकाय लगभग चिकने होते हैं। परिपक्व होने पर आवरण ऊपर से अनियमित रूप से फट जाता है और एक चौड़ा, फटा-चिथड़ा छिद्र छोड़ देता है।",
+      "hymenium": "न गलफड़े होते हैं न नलिकाएँ: बीजाणु फलनकाय के भीतर, ग्लेबा में बनते हैं। ग्लेबा शुरू में सफ़ेद-सा से क्रीम रंग का और कठोर होता है, फिर बारीक सफ़ेद शिराओं के साथ बैंगनी-भूरा से जैतूनी-भूरा हो जाता है और अंत में गहरे भूरे, चूर्णी बीजाणु-पुंज में बदल जाता है, जो फटे आवरण से बाहर निकलता है।",
+      "stipe": "असली डंठल नहीं होता, लेकिन फलनकाय का आधार बंध्य ऊतक से बने एक स्पष्ट डंठल जैसे भाग (कूट-डंठल) में खिंचा होता है। यह मोटा, सफ़ेद-सा से हल्का भूरा, लंबाई में खाँचेदार और प्रायः उतना ही लंबा होता है जितना फलनकाय चौड़ा होता है, और सफ़ेद, जड़ जैसी कवकजाल डोरियों के गुच्छे में समाप्त होता है जो इसे मिट्टी में जमाए रखती हैं।",
+      "flesh": "शल्कों के नीचे की पतली परत सफ़ेद-सी होती है और काटने पर गुलाबी से लालिमा लिए हो सकती है। युवा फलनकायों में भीतरी भाग कठोर होता है और जल्दी ही केंद्र से बाहर की ओर गहरा होने लगता है। गंध विशिष्ट नहीं होती या थोड़ी अप्रिय होती है।",
+      "sporePrint": "बीजाणु-पुंज गहरा भूरा होता है। बीजाणु गोलाकार, अलंकरण के बिना 8–12 माइक्रोमीटर, और लगभग 1–1.5 माइक्रोमीटर लंबे अलग-अलग काँटों से ढके होते हैं, जो जाल में नहीं जुड़े होते।",
+      "habitat": "यह बाह्य कवकमूल (एक्टोमाइकोराइज़ा) बनाता है, मुख्यतः बलूत और बीच जैसे चौड़ी पत्ती वाले पेड़ों के साथ। यह अकेले या छोटे समूहों में अच्छी जल-निकासी वाली, रेतीली या ह्यूमस से भरपूर मिट्टी में, चौड़ी पत्ती वाले और मिश्रित वनों में, वन-किनारों पर, पार्कों में, पेड़ों से घिरी सड़कों के किनारे और घास वाली ढलानों पर उगता है। यह जुलाई से नवंबर तक फलता है, और अधिकांश अभिलेख सितंबर और अक्टूबर के हैं।",
+      "uses": "विषाक्त। इसे खाने से उल्टी और पेट दर्द के साथ जठरांत्र विषाक्तता होती है, कभी-कभी पसीना, निम्न रक्तचाप, चक्कर और बेहोशी के साथ; लक्षण भोजन के 30–45 मिनट बाद शुरू हो सकते हैं। इसे विकास की किसी भी अवस्था में नहीं खाना चाहिए।",
+      "confusion": "Scleroderma citrinum बड़ा होता है, इसका कठोर, मोटा आवरण मोटे पीले-भूरे शल्कों में चटक जाता है और डंठल जैसा आधार लगभग नहीं होता; इसके बीजाणु उभारों के जाल से जुड़े होते हैं। Scleroderma areolatum छोटा होता है, जिसका आधार छोटा और पसलीदार होता है और बारीक गहरे शल्क होते हैं, जिनमें से प्रत्येक के चारों ओर तेंदुए की खाल की तरह हल्का घेरा होता है। Lycoperdon perlatum का आवरण नरम और पतला होता है जो मोती जैसे नुकीले काँटों से ढका रहता है, यह भीतर से लंबे समय तक सफ़ेद रहता है और अपने बीजाणु शीर्ष पर एक ही छोटे छिद्र से छोड़ता है। Bovista plumbea एक छोटा, चिकना, सफ़ेद से सीसे जैसा धूसर गोला है, जिसका डंठल जैसा आधार नहीं होता और जो केवल कवकजाल के एक छोटे गुच्छे से जुड़ा रहता है। Calvatia gigantea कहीं बड़ा, चिकना और सफ़ेद होता है, और युवा अवस्था में भीतर से सफ़ेद होता है; यह केवल तभी तक खाद्य है जब तक भीतरी भाग शुद्ध सफ़ेद रहता है।",
+      "notes": "सफ़ेद कवकजाल डोरियों वाला लंबा, खाँचेदार, डंठल जैसा आधार, छोटे भूरे शल्कों से ढके पतले आवरण और गहरे भीतरी भाग के साथ मिलकर इसे Scleroderma citrinum से अलग करता है। इसे कभी-कभी किसी खाद्य गोलाकार कवक के रूप में ग़लत पहचाना जाता है; फलनकाय को बीच से काटने पर गहरा ग्लेबा तुरंत दिख जाता है। यूरोप के अधिकांश अभिलेख जुलाई से नवंबर के बीच के हैं।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Krumpirača okruglog, blago spljoštenog plodnog tijela prekrivenog sitnim smeđim ljuskicama, koje sjedi na dugoj, debeloj, izbrazdanoj bazi nalik stručku što završava čuperkom bijelih micelijskih vrpci. Raste na tlu u listopadnim šumama, parkovima i na travnatim mjestima, obično na pjeskovitom ili humusnom tlu blizu hrastova i bukava. U Europi je česta i rasprostranjena.",
+      "cap": "Klobuka nema: plodno tijelo je okrugla, često blago spljoštena kugla, obično promjera 2–8 cm. Vanjska ovojnica (peridij) je tanka, debljine samo 0,5–1 mm, i kožasta. U početku je žućkasta do crvenkastosmeđa, sa starošću sve više okerasta, prekrivena sitnim, odvojenim, tamnosmeđim, uglatim ljuskicama na svjetlijoj podlozi; ljuskice postupno otpadaju pa su stara plodna tijela gotovo glatka. U zrelosti ovojnica na vrhu nepravilno pukne i ostavi širok, nazubljen otvor.",
+      "hymenium": "Nema listića ni cjevčica: spore nastaju unutar plodnog tijela, u glebi. Gleba je u početku bjelkasta do krem i čvrsta, zatim postaje ljubičastosmeđa do maslinastosmeđa s tankim bijelim žilicama i na kraju se pretvara u tamnosmeđu praškastu masu spora koja izlazi kroz razderanu ovojnicu.",
+      "stipe": "Pravog stručka nema, ali je baza plodnog tijela izdužena u izrazit dio nalik stručku (pseudostručak) od sterilnog tkiva. Debela je, bjelkasta do svijetlo smećkasta, uzdužno izbrazdana i često duga koliko je plodno tijelo široko, a završava čuperkom bijelih micelijskih vrpci nalik korijenju koje ga učvršćuju u tlu.",
+      "flesh": "Tanka kora ispod ljuskica je bjelkasta i nakon prerezivanja može poružičastiti do pocrvenjeti. Unutrašnjost je kod mladih plodnih tijela čvrsta i ubrzo tamni od sredine prema van. Miris nije izrazit ili je blago neugodan.",
+      "sporePrint": "Masa spora je tamnosmeđa. Spore su okrugle, promjera 8–12 µm bez ornamentacije, prekrivene odvojenim bodljama dugim oko 1–1,5 µm koje nisu povezane u mrežicu.",
+      "habitat": "Ektomikorizna je, uglavnom s listopadnim drvećem poput hrastova i bukve. Raste pojedinačno ili u malim skupinama na propusnom, pjeskovitom ili humusnom tlu u listopadnim i mješovitim šumama, na rubovima šuma, u parkovima, u drvoredima uz ceste i na travnatim obroncima. Plodna tijela razvija od srpnja do studenoga, a najviše nalaza je iz rujna i listopada.",
+      "uses": "Otrovna. Konzumacija uzrokuje probavno trovanje s povraćanjem i bolovima u trbuhu, ponekad sa znojenjem, niskim krvnim tlakom, vrtoglavicom i kolapsom; simptomi se mogu pojaviti 30–45 minuta nakon obroka. Ne smije se jesti ni u jednom stadiju razvoja.",
+      "confusion": "Ispucana krumpirača (Scleroderma citrinum) je veća, ima tvrdu, debelu ovojnicu ispucanu u grube žutosmeđe ljuske i gotovo nikakvu bazu nalik stručku; spore su joj povezane mrežicom grebenčića. Scleroderma areolatum je manja, s kratkom, rebrastom bazom i sitnim tamnim ljuskicama od kojih je svaka okružena svijetlim obrubom, poput leopardova krzna. Tikvasta puhara (Lycoperdon perlatum) ima meku, tanku ovojnicu prekrivenu bisernim, šiljastim bodljama, iznutra dugo ostaje bijela i oslobađa spore kroz jedan mali otvor na vrhu. Bovista plumbea je malena, glatka, bijela do olovnosiva kuglica bez baze nalik stručku, pričvršćena samo malim čuperkom micelija. Golema puhara (Calvatia gigantea) je mnogo veća, glatka i bijela te u mladosti iznutra bijela; jestiva je samo dok je unutrašnjost potpuno bijela.",
+      "notes": "Duga, izbrazdana baza nalik stručku s bijelim micelijskim vrpcama, zajedno s tankom ovojnicom prekrivenom sitnim smeđim ljuskicama i tamnom unutrašnjošću, razlikuje je od vrste Scleroderma citrinum. Ponekad se zamjenjuje jestivom puharom; kad se plodno tijelo prereže napola, tamna gleba odmah je vidljiva. Većina europskih nalaza je iz razdoblja od srpnja do studenoga.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Áltrifla kerekded, kissé lapított, apró barna pikkelyekkel borított termőtesttel, amely hosszú, vastag, barázdált, tönkszerű alapon ül; az alap fehér micéliumzsinórok csomójában végződik. A talajon nő lombos erdőkben, parkokban és füves helyeken, többnyire homokos vagy humuszban gazdag talajon, tölgyek és bükkök közelében. Európában gyakori és elterjedt.",
+      "cap": "Kalapja nincs: a termőtest kerekded, gyakran kissé lapított gömb, többnyire 2–8 cm átmérőjű. A külső burok (peridium) vékony, csak 0,5–1 mm vastag, és bőrszerű. Eleinte sárgás vagy vörösesbarna, idővel okkeresebb; apró, különálló, sötétbarna, szögletes pikkelyek borítják világosabb alapon, amelyek fokozatosan lehullanak, így az idős termőtestek majdnem simák. Éréskor a burok a csúcsán szabálytalanul felreped, és széles, szakadozott nyílást hagy.",
+      "hymenium": "Nincsenek lemezek vagy csövek: a spórák a termőtest belsejében, a glebában képződnek. A gleba eleinte fehéres vagy krémszínű és kemény, majd bíborbarna vagy olívbarna lesz finom fehér erekkel, végül sötétbarna, poros spóratömeggé alakul, amely a felszakadt burkon át távozik.",
+      "stipe": "Valódi tönkje nincs, de a termőtest alja jól látható, tönkszerű részbe (áltönkbe) nyúlik meg, amely meddő szövetből áll. Vastag, fehéres vagy halvány barnás, hosszanti barázdás, és gyakran olyan hosszú, amilyen széles a termőtest; fehér, gyökérszerű micéliumzsinórok csomójában végződik, amelyek a talajhoz rögzítik.",
+      "flesh": "A pikkelyek alatti vékony kéreg fehéres, és vágáskor rózsásra vagy vörösesre színeződhet. A belseje fiatalon kemény, és hamar sötétedni kezd a közepétől kifelé. Szaga jellegtelen vagy enyhén kellemetlen.",
+      "sporePrint": "A spóratömeg sötétbarna. A spórák gömbölyűek, díszítés nélkül 8–12 µm-esek, és különálló, mintegy 1–1,5 µm hosszú tüskék borítják őket, amelyek nem kapcsolódnak hálózattá.",
+      "habitat": "Ektomikorrhizás, főként lombos fákkal, például tölgyekkel és bükkel. Magányosan vagy kis csoportokban nő jó vízáteresztő, homokos vagy humuszban gazdag talajon lombos és elegyes erdőkben, erdőszéleken, parkokban, fasorral szegélyezett utak mentén és füves rézsűkön. Júliustól novemberig terem, a legtöbb előfordulás szeptemberből és októberből ismert.",
+      "uses": "Mérgező. Fogyasztása gyomor-bél rendszeri mérgezést okoz hányással és hasfájással, néha izzadással, alacsony vérnyomással, szédüléssel és összeeséssel; a tünetek 30–45 perccel az étkezés után kezdődhetnek. Semmilyen fejlődési állapotban nem szabad megenni.",
+      "confusion": "A rőt áltrifla (Scleroderma citrinum) nagyobb, kemény, vastag burka durva sárgásbarna pikkelyekre reped, és tönkszerű alapja szinte nincs; spóráit lécekből álló hálózat köti össze. A Scleroderma areolatum kisebb, rövid, bordás alappal és finom sötét pikkelyekkel, amelyek mindegyikét világos udvar veszi körül, mint egy leopárdbundát. A bimbós pöfeteg (Lycoperdon perlatum) burka puha és vékony, gyöngyszerű, hegyes tüskék borítják, belseje sokáig fehér marad, és a spórákat egyetlen kis csúcsi nyíláson át bocsátja ki. A szürke pöfeteg (Bovista plumbea) kicsi, sima, fehér vagy ólomszürke gömb tönkszerű alap nélkül, csak egy kis micéliumcsomóval rögzül. Az óriás pöfeteg (Calvatia gigantea) sokkal nagyobb, sima és fehér, fiatalon belül fehér; csak addig ehető, amíg a belseje tiszta fehér.",
+      "notes": "A hosszú, barázdált, tönkszerű alap a fehér micéliumzsinórokkal, a vékony, apró barna pikkelyekkel borított burokkal és a sötét belsővel együtt különbözteti meg a Scleroderma citrinum fajtól. Néha ehető pöfetegnek nézik; ha a termőtestet kettévágjuk, a sötét gleba azonnal látszik. Az európai előfordulások többsége júliustól novemberig tart.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.wikidata.org/wiki/Q902264",
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "nyeles áltrifla"
+    },
+    "id": {
+      "description": "Jamur dengan tubuh buah bulat, agak pipih, yang tertutup sisik cokelat kecil dan bertumpu pada pangkal panjang, tebal, beralur yang menyerupai tangkai serta berakhir pada seberkas tali miselium putih. Tumbuh di tanah di hutan pohon berdaun lebar, taman, dan tempat berumput, biasanya di tanah berpasir atau kaya humus dekat pohon ek dan beech. Di Eropa jamur ini umum dan tersebar luas.",
+      "cap": "Tidak ada tudung: tubuh buah berupa bola bulat, sering agak pipih, biasanya berdiameter 2–8 cm. Selubung luar (peridium) tipis, tebalnya hanya 0,5–1 mm, dan liat seperti kulit. Mula-mula kekuningan hingga cokelat kemerahan dan seiring umur menjadi lebih oker; permukaannya tertutup sisik kecil, terpisah, cokelat tua, dan bersudut di atas dasar yang lebih pucat, yang lambat laun rontok sehingga tubuh buah tua hampir licin. Saat matang, selubung robek tidak beraturan di bagian atas dan meninggalkan lubang lebar yang compang-camping.",
+      "hymenium": "Tidak ada bilah maupun tabung: spora terbentuk di dalam tubuh buah, di gleba. Gleba mula-mula keputihan hingga krem dan padat, lalu menjadi cokelat keunguan hingga cokelat zaitun dengan urat putih halus, dan akhirnya berubah menjadi massa spora cokelat tua yang berupa serbuk dan keluar melalui selubung yang robek.",
+      "stipe": "Tidak ada tangkai sejati, tetapi pangkal tubuh buah memanjang menjadi bagian yang jelas menyerupai tangkai (tangkai semu) dari jaringan steril. Bagian ini tebal, keputihan hingga kecokelatan pucat, beralur memanjang, dan sering sepanjang lebar tubuh buah, serta berakhir pada seberkas tali miselium putih menyerupai akar yang menambatkannya di tanah.",
+      "flesh": "Kulit tipis di bawah sisik berwarna keputihan dan bila dipotong dapat menjadi merah muda hingga kemerahan. Bagian dalam padat pada tubuh buah muda dan segera menggelap dari tengah ke arah luar. Baunya tidak khas atau sedikit tidak sedap.",
+      "sporePrint": "Massa spora cokelat tua. Spora bulat, 8–12 µm tanpa ornamen, dan tertutup duri-duri terpisah sepanjang sekitar 1–1,5 µm yang tidak tersambung menjadi jaring.",
+      "habitat": "Jamur ini membentuk ektomikoriza, terutama dengan pohon berdaun lebar seperti ek dan beech. Tumbuh soliter atau dalam kelompok kecil di tanah yang berdrainase baik, berpasir, atau kaya humus di hutan berdaun lebar dan hutan campuran, di tepi hutan, di taman, di tepi jalan yang ditanami pohon, dan di lereng berumput. Berbuah dari Juli hingga November, dengan catatan terbanyak pada September dan Oktober.",
+      "uses": "Beracun. Memakannya menyebabkan keracunan saluran cerna dengan muntah dan sakit perut, kadang disertai berkeringat, tekanan darah rendah, pusing, dan pingsan; gejala dapat mulai 30–45 menit setelah makan. Jamur ini tidak boleh dimakan pada tahap perkembangan apa pun.",
+      "confusion": "Scleroderma citrinum lebih besar, selubungnya keras dan tebal serta retak menjadi sisik kasar cokelat kekuningan, dan hampir tidak memiliki pangkal menyerupai tangkai; sporanya terhubung oleh jaring rigi. Scleroderma areolatum lebih kecil, dengan pangkal pendek berusuk dan sisik gelap halus yang masing-masing dikelilingi cincin pucat, seperti kulit macan tutul. Lycoperdon perlatum memiliki selubung lunak dan tipis yang tertutup duri runcing seperti mutiara, bagian dalamnya lama tetap putih, dan melepaskan spora melalui satu lubang kecil di puncaknya. Bovista plumbea adalah bola kecil, licin, putih hingga abu-abu timah, tanpa pangkal menyerupai tangkai, yang hanya melekat dengan seberkas kecil miselium. Calvatia gigantea jauh lebih besar, licin dan putih, dan saat muda bagian dalamnya putih; jamur ini hanya dapat dimakan selama bagian dalamnya putih bersih.",
+      "notes": "Pangkal panjang, beralur, menyerupai tangkai dengan tali miselium putih, bersama selubung tipis yang tertutup sisik cokelat kecil dan bagian dalam yang gelap, membedakannya dari Scleroderma citrinum. Jamur ini kadang dikira jamur bola yang dapat dimakan; bila tubuh buah dibelah dua, gleba yang gelap langsung terlihat. Sebagian besar catatan di Eropa berada antara Juli dan November.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Uno sclerodermo dal corpo fruttifero tondeggiante, un po' appiattito e coperto di piccole squame brune, sostenuto da una base lunga, spessa e solcata simile a un gambo, che termina con un ciuffo di cordoni miceliari bianchi. Cresce a terra nei boschi di latifoglie, nei parchi e nei luoghi erbosi, di solito su terreno sabbioso o ricco di humus vicino a querce e faggi. In Europa è comune e diffuso.",
+      "cap": "Non c'è cappello: il corpo fruttifero è una palla tondeggiante, spesso un po' appiattita, di solito di 2–8 cm di diametro. L'involucro esterno (peridio) è sottile, dello spessore di soli 0,5–1 mm, e coriaceo. All'inizio è giallastro o bruno-rossastro e con l'età diventa più ocraceo; è coperto di piccole squame isolate, bruno scure e angolose su un fondo più chiaro, che cadono a poco a poco, così che gli esemplari vecchi sono quasi lisci. A maturità l'involucro si lacera irregolarmente in alto e lascia un'apertura ampia e sfrangiata.",
+      "hymenium": "Non ci sono lamelle né tubuli: le spore si formano all'interno del corpo fruttifero, nella gleba. La gleba è dapprima biancastra o crema e soda, poi diventa bruno-porpora o bruno-oliva con sottili venature bianche e infine si trasforma in una massa sporale bruno scura e polverosa che esce dall'involucro lacerato.",
+      "stipe": "Non c'è un vero gambo, ma la base del corpo fruttifero si allunga in una parte nettamente simile a un gambo (pseudostipite) fatta di tessuto sterile. È spessa, biancastra o brunastra pallida, solcata nel senso della lunghezza e spesso lunga quanto è largo il corpo fruttifero, e termina con un ciuffo di cordoni miceliari bianchi, simili a radici, che la ancorano al terreno.",
+      "flesh": "La sottile corteccia sotto le squame è biancastra e al taglio può diventare rosata o rossastra. L'interno è sodo negli esemplari giovani e presto si scurisce dal centro verso l'esterno. L'odore non è caratteristico o è leggermente sgradevole.",
+      "sporePrint": "La massa sporale è bruno scura. Le spore sono globose, di 8–12 µm senza l'ornamentazione, e coperte di aculei isolati lunghi circa 1–1,5 µm che non sono uniti in un reticolo.",
+      "habitat": "È ectomicorrizico, soprattutto con latifoglie come querce e faggio. Cresce isolato o in piccoli gruppi su terreno ben drenato, sabbioso o ricco di humus, in boschi di latifoglie e misti, ai margini dei boschi, nei parchi, lungo strade alberate e su scarpate erbose. Fruttifica da luglio a novembre, con la maggior parte delle segnalazioni in settembre e ottobre.",
+      "uses": "Velenoso. Il consumo provoca un'intossicazione gastrointestinale con vomito e dolori addominali, a volte con sudorazione, pressione bassa, vertigini e collasso; i sintomi possono comparire 30–45 minuti dopo il pasto. Non va mangiato in nessuno stadio di sviluppo.",
+      "confusion": "Scleroderma citrinum è più grande, ha un involucro duro e spesso screpolato in grosse squame bruno-giallastre e quasi nessuna base simile a un gambo; le sue spore sono unite da un reticolo di creste. Scleroderma areolatum è più piccolo, con una base corta e costolata e sottili squame scure ciascuna circondata da un anello chiaro, come una pelle di leopardo. La vescia comune (Lycoperdon perlatum) ha un involucro molle e sottile coperto di aculei appuntiti perlacei, resta a lungo bianca all'interno e libera le spore da un'unica piccola apertura in alto. Bovista plumbea è una piccola palla liscia, da bianca a grigio piombo, senza base simile a un gambo, fissata solo da un piccolo ciuffo di micelio. La vescia gigante (Calvatia gigantea) è molto più grande, liscia e bianca, e da giovane bianca all'interno; è commestibile solo finché l'interno è bianco puro.",
+      "notes": "La lunga base solcata simile a un gambo, con cordoni miceliari bianchi, insieme all'involucro sottile coperto di piccole squame brune e all'interno scuro, lo distingue da Scleroderma citrinum. A volte viene scambiato per una vescia commestibile; tagliando a metà il corpo fruttifero si vede subito la gleba scura. La maggior parte delle segnalazioni europee cade tra luglio e novembre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "丸くやや扁平な子実体が小さな褐色の鱗片に覆われ、長く太い縦溝のある柄状の基部の上にのり、その基部が白い菌糸束の房で終わるキノコ。広葉樹林、公園、草地の地上に、ふつうナラ類やブナの近くの砂質または腐植に富む土に生える。ヨーロッパでは普通に見られ、広く分布する。",
+      "cap": "傘はない。子実体は丸く、しばしばやや扁平な球形で、ふつう径2–8 cm。外皮（殻皮）は薄く、厚さわずか0.5–1 mmで、革質。初め黄色みを帯びるか赤褐色で、古くなるとより黄土色を帯びる。淡い地の上に、小さく互いに離れた暗褐色で角張った鱗片が散在し、鱗片はしだいに落ちるため、古い子実体はほぼ平滑になる。成熟すると外皮は頂部で不規則に裂け、広くぎざぎざの開口を残す。",
+      "hymenium": "ひだも管孔もない。胞子は子実体の内部、グレバでつくられる。グレバは初め白色からクリーム色で硬く、のちに細い白い脈のある紫褐色からオリーブ褐色になり、最後には暗褐色の粉状の胞子塊となって、裂けた外皮から出ていく。",
+      "stipe": "真の柄はないが、子実体の基部は不稔組織からなる明瞭な柄状部（偽柄）に伸びる。偽柄は太く、白色から淡褐色、縦に溝があり、しばしば子実体の幅と同じくらいの長さがあり、根のような白い菌糸束の房で終わって土中に固定される。",
+      "flesh": "鱗片の下の薄い外皮層は白色で、切るとピンク色から赤みを帯びることがある。内部は若いうちは硬く、まもなく中心から外側へ暗色になる。においは特徴がないか、やや不快。",
+      "sporePrint": "胞子塊は暗褐色。胞子は球形で、装飾を除いて8–12 µm、長さ約1–1.5 µmの離れた刺に覆われ、刺は網目状につながらない。",
+      "habitat": "外生菌根性で、主にナラ類やブナなどの広葉樹と共生する。水はけのよい砂質または腐植に富む土の上に、広葉樹林や混交林、林縁、公園、並木のある道端、草の生えた土手などで単生または小さな群れをなして生える。7月から11月に発生し、記録は9月と10月が最も多い。",
+      "uses": "有毒。食べると嘔吐と腹痛を伴う胃腸系の中毒を起こし、ときに発汗、低血圧、めまい、虚脱を伴う。症状は食後30–45分で始まることがある。どの成長段階でも食べてはならない。",
+      "confusion": "Scleroderma citrinumはより大きく、硬く厚い外皮が粗い黄褐色の鱗片状にひび割れ、柄状の基部はほとんどない。胞子は隆起の網目でつながる。Scleroderma areolatumはより小さく、短い肋のある基部をもち、細かい暗色の鱗片の一つ一つが淡色の輪に囲まれて、ヒョウの毛皮のように見える。ホコリタケ（Lycoperdon perlatum）は柔らかく薄い外皮が真珠のようなとがった刺に覆われ、内部は長く白いままで、胞子を頂部の小さな一つの孔から放出する。シバフダンゴタケ（Bovista plumbea）は小さく平滑な白色から鉛灰色の球で、柄状の基部はなく、小さな菌糸の房だけで付着する。セイヨウオニフスベ（Calvatia gigantea）ははるかに大きく、平滑で白く、若いうちは内部も白い。内部が純白である間だけ食用になる。",
+      "notes": "白い菌糸束を伴う長く縦溝のある柄状の基部に、小さな褐色の鱗片に覆われた薄い外皮と暗色の内部が加わることで、Scleroderma citrinumと区別できる。ときに食用の球形のキノコと誤認されるが、子実体を半分に切ると暗色のグレバがすぐに見える。ヨーロッパの記録の大半は7月から11月の間である。",
+      "names": [
+        "ショウロダマシ"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "ザラツキカタカワタケ"
+    },
+    "ko": {
+      "description": "둥글고 약간 납작한 자실체가 작은 갈색 비늘로 덮여 있으며, 길고 굵고 세로로 홈이 파인 대 모양의 기부 위에 얹혀 있고, 이 기부는 흰 균사속 다발로 끝나는 버섯이다. 활엽수림, 공원, 풀밭의 땅 위에서 자라며, 보통 참나무류와 너도밤나무 근처의 모래질이거나 부식질이 풍부한 흙에서 난다. 유럽에서는 흔하고 널리 분포한다.",
+      "cap": "갓은 없다. 자실체는 둥글고 흔히 약간 납작한 공 모양이며 지름은 보통 2–8 cm이다. 바깥 껍질(피각)은 얇아 두께가 0.5–1 mm에 불과하며 가죽질이다. 처음에는 누르스름하거나 붉은 갈색이고 오래되면 더 황토색을 띤다. 더 옅은 바탕 위에 작고 서로 떨어진 암갈색의 각진 비늘이 덮여 있는데, 비늘은 점차 떨어져 나가므로 오래된 자실체는 거의 매끄럽다. 성숙하면 껍질이 꼭대기에서 불규칙하게 찢어져 넓고 들쭉날쭉한 구멍을 남긴다.",
+      "hymenium": "주름살이나 관공은 없다. 포자는 자실체 내부의 기본체에서 만들어진다. 기본체는 처음에 흰색에서 크림색이며 단단하고, 이후 가는 흰 맥이 있는 자갈색에서 올리브 갈색이 되며, 마지막에는 암갈색 가루 모양의 포자 덩어리가 되어 찢어진 껍질을 통해 빠져나간다.",
+      "stipe": "진짜 대는 없지만, 자실체의 기부는 불임 조직으로 된 뚜렷한 대 모양 부분(헛대)으로 길게 늘어난다. 이 부분은 굵고, 흰색에서 연한 갈색이며, 세로로 홈이 있고, 흔히 자실체의 너비만큼 길며, 뿌리 같은 흰 균사속 다발로 끝나 흙에 고정된다.",
+      "flesh": "비늘 아래의 얇은 겉층은 희끄무레하며 자르면 분홍색에서 붉은색으로 변할 수 있다. 내부는 어릴 때 단단하고 곧 중심에서 바깥쪽으로 어두워진다. 냄새는 특별하지 않거나 약간 불쾌하다.",
+      "sporePrint": "포자 덩어리는 암갈색이다. 포자는 구형으로, 장식을 제외하고 8–12 µm이며, 길이 약 1–1.5 µm의 서로 떨어진 가시로 덮여 있고 가시는 그물 모양으로 이어지지 않는다.",
+      "habitat": "외생균근을 형성하며, 주로 참나무류와 너도밤나무 같은 활엽수와 공생한다. 배수가 잘 되는 모래질이거나 부식질이 풍부한 흙에서, 활엽수림과 혼효림, 숲 가장자리, 공원, 가로수가 있는 길가, 풀이 난 둑에서 홀로 또는 작은 무리로 자란다. 7월부터 11월까지 발생하며, 기록은 9월과 10월에 가장 많다.",
+      "uses": "독버섯. 먹으면 구토와 복통을 동반한 위장관 중독을 일으키며, 때로 발한, 저혈압, 어지럼증, 허탈이 함께 나타난다. 증상은 식후 30–45분에 시작될 수 있다. 어떤 성장 단계에서도 먹어서는 안 된다.",
+      "confusion": "Scleroderma citrinum은 더 크고, 단단하고 두꺼운 껍질이 거친 황갈색 비늘로 갈라지며, 대 모양의 기부가 거의 없다. 포자는 융기의 그물로 이어져 있다. Scleroderma areolatum은 더 작고, 짧고 늑골이 있는 기부와 가는 어두운 비늘을 가지며 각 비늘은 표범 가죽처럼 옅은 테로 둘러싸여 있다. 말불버섯(Lycoperdon perlatum)은 부드럽고 얇은 껍질이 진주 같은 뾰족한 가시로 덮여 있고, 내부가 오랫동안 희게 유지되며, 꼭대기의 작은 구멍 하나로 포자를 내보낸다. 찹쌀떡버섯(Bovista plumbea)은 작고 매끄러운 흰색에서 납빛 회색의 공으로, 대 모양의 기부가 없고 작은 균사 다발로만 붙어 있다. 댕구알버섯(Calvatia gigantea)은 훨씬 크고 매끄러우며 희고, 어릴 때는 내부도 희다. 내부가 순백색일 때만 식용할 수 있다.",
+      "notes": "흰 균사속이 달린 길고 세로 홈이 있는 대 모양의 기부와, 작은 갈색 비늘로 덮인 얇은 껍질 및 어두운 내부가 함께 Scleroderma citrinum과 구별해 준다. 때로 식용 공 모양 버섯으로 오인되지만, 자실체를 반으로 자르면 어두운 기본체가 바로 보인다. 유럽 기록의 대부분은 7월에서 11월 사이이다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Ankštenė su apvaliu, šiek tiek suplotu vaisiakūniu, padengtu smulkiais rudais žvyneliais, kuris laikosi ant ilgo, storo, vagoto koteliškai panašaus pagrindo, pasibaigiančio baltų grybienos virvelių kuokšteliu. Auga ant žemės lapuočių miškuose, parkuose ir žolėtose vietose, dažniausiai smėlėtame arba humusingame dirvožemyje prie ąžuolų ir bukų. Europoje dažna ir plačiai paplitusi.",
+      "cap": "Kepurėlės nėra: vaisiakūnis yra apvalus, dažnai šiek tiek suplotas rutulys, paprastai 2–8 cm skersmens. Išorinis apvalkalas (peridis) plonas, tik 0,5–1 mm storio, ir odiškas. Iš pradžių jis gelsvas ar rausvai rudas, senstant tampa labiau ochrinis; jį dengia smulkūs, atskiri, tamsiai rudi, kampuoti žvyneliai šviesesniame fone, kurie palaipsniui nukrinta, todėl seni vaisiakūniai beveik lygūs. Subrendęs apvalkalas viršuje netaisyklingai plyšta ir palieka platią, draskytą angą.",
+      "hymenium": "Lakštelių ar vamzdelių nėra: sporos susidaro vaisiakūnio viduje, gleboje. Gleba iš pradžių balsva ar kreminė ir standi, vėliau tampa purpuriškai ruda ar alyvuogiškai ruda su plonomis baltomis gyslelėmis ir galiausiai virsta tamsiai ruda, dulkančia sporų mase, kuri išeina pro suplyšusį apvalkalą.",
+      "stipe": "Tikro kotelio nėra, bet vaisiakūnio pagrindas ištįsęs į ryškią kotelį primenančią dalį (pseudokotelį) iš sterilaus audinio. Ji stora, balsva ar blyškiai rusva, išilgai vagota ir dažnai tokio ilgio, kokio pločio yra vaisiakūnis, ir baigiasi baltų, šaknis primenančių grybienos virvelių kuokšteliu, kuris įtvirtina ją dirvoje.",
+      "flesh": "Plona žievė po žvyneliais balsva, perpjauta gali parausti iki rausvos ar raudonos spalvos. Vidus jaunų vaisiakūnių standus ir greitai tamsėja nuo vidurio į kraštus. Kvapas neišskirtinis arba šiek tiek nemalonus.",
+      "sporePrint": "Sporų masė tamsiai ruda. Sporos rutuliškos, be ornamento 8–12 µm, padengtos atskirais maždaug 1–1,5 µm ilgio dygliukais, kurie nesujungti į tinklelį.",
+      "habitat": "Sudaro ektomikorizę, daugiausia su lapuočiais, tokiais kaip ąžuolai ir bukai. Auga pavieniui arba nedidelėmis grupėmis gerai drenuotame, smėlėtame arba humusingame dirvožemyje lapuočių ir mišriuose miškuose, miško pakraščiuose, parkuose, medžiais apsodintų kelių pakraščiuose ir žolėtuose šlaituose. Vaisiakūnius sudaro nuo liepos iki lapkričio, daugiausia radinių rugsėjį ir spalį.",
+      "uses": "Nuodinga. Suvalgius sukelia virškinimo trakto apsinuodijimą su vėmimu ir pilvo skausmu, kartais su prakaitavimu, žemu kraujospūdžiu, galvos svaigimu ir kolapsu; simptomai gali prasidėti praėjus 30–45 minutėms po valgio. Jos negalima valgyti jokioje vystymosi stadijoje.",
+      "confusion": "Gelsvoji ankštenė (Scleroderma citrinum) didesnė, jos kietas, storas apvalkalas sutrūkinėja į stambius gelsvai rudus žvynus, ir kotelį primenančio pagrindo beveik nėra; jos sporas jungia keterėlių tinklelis. Scleroderma areolatum mažesnė, su trumpu, briaunotu pagrindu ir smulkiais tamsiais žvyneliais, kurių kiekvieną supa šviesus apvadas, lyg leopardo kailis. Karpotasis pumpotaukšlis (Lycoperdon perlatum) turi minkštą, ploną apvalkalą, padengtą perliniais smailiais dygliukais, viduje ilgai išlieka baltas ir sporas paleidžia pro vieną mažą angą viršūnėje. Švininė vilktabokė (Bovista plumbea) yra mažas, lygus, baltas ar švino pilkumo rutuliukas be kotelį primenančio pagrindo, prisitvirtinęs tik mažu grybienos kuokšteliu. Didysis kukurdvelkis (Calvatia gigantea) yra daug didesnis, lygus ir baltas, jaunas viduje baltas; valgomas tik tol, kol vidus grynai baltas.",
+      "notes": "Ilgas, vagotas, kotelį primenantis pagrindas su baltomis grybienos virvelėmis kartu su plonu, smulkiais rudais žvyneliais padengtu apvalkalu ir tamsiu vidumi skiria ją nuo rūšies Scleroderma citrinum. Kartais ji painiojama su valgomu pumpotaukšliu; perpjovus vaisiakūnį pusiau, tamsi gleba matyti iš karto. Dauguma Europos radinių aptinkami nuo liepos iki lapkričio.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959",
+        "https://www.wikidata.org/wiki/Q902264"
+      ],
+      "label": "karpotoji ankštenė"
+    },
+    "lv": {
+      "description": "Cietpūpēdis ar apaļu, nedaudz saplacinātu augļķermeni, ko klāj sīkas brūnas zvīņiņas un kas atrodas uz gara, resna, rievota kātiņam līdzīga pamata, kurš beidzas ar baltu micēlija auklu pušķi. Aug uz zemes lapu koku mežos, parkos un zālainās vietās, parasti smilšainā vai trūdvielām bagātā augsnē ozolu un dižskābaržu tuvumā. Eiropā tas ir bieži sastopams un plaši izplatīts.",
+      "cap": "Cepurītes nav: augļķermenis ir apaļa, bieži nedaudz saplacināta bumba, parasti 2–8 cm diametrā. Ārējais apvalks (peridijs) ir plāns, tikai 0,5–1 mm biezs, un ādains. Sākumā tas ir dzeltenīgs līdz sarkanbrūns un ar vecumu kļūst okerīgāks; to klāj sīkas, atsevišķas, tumši brūnas, stūrainas zvīņiņas uz gaišāka pamata, kas pamazām nokrīt, tāpēc veci augļķermeņi ir gandrīz gludi. Nobriedis apvalks virspusē neregulāri pārplīst un atstāj platu, saplēstu atveri.",
+      "hymenium": "Lapiņu un stobriņu nav: sporas veidojas augļķermeņa iekšienē, glebā. Gleba sākumā ir bālgana līdz krēmkrāsas un stingra, tad kļūst purpurbrūna līdz olīvbrūna ar smalkām baltām dzīslām un beigās pārvēršas tumši brūnā, pulverveida sporu masā, kas izkļūst caur saplīsušo apvalku.",
+      "stipe": "Īsta kātiņa nav, bet augļķermeņa pamats ir izstiepts skaidri kātiņam līdzīgā daļā (pseidokātiņā) no steriliem audiem. Tā ir resna, bālgana līdz gaiši brūngana, gareniski rievota un bieži tikpat gara, cik plats ir augļķermenis, un beidzas ar baltu, saknēm līdzīgu micēlija auklu pušķi, kas to nostiprina augsnē.",
+      "flesh": "Plānā miza zem zvīņiņām ir bālgana un griezumā var kļūt rozīga līdz sarkanīga. Iekšpuse jauniem augļķermeņiem ir stingra un drīz tumšo no centra uz malām. Smarža nav izteikta vai ir viegli nepatīkama.",
+      "sporePrint": "Sporu masa ir tumši brūna. Sporas ir lodveida, bez ornamenta 8–12 µm, klātas ar atsevišķiem apmēram 1–1,5 µm gariem dzeloņiem, kas nav savienoti tīklā.",
+      "habitat": "Veido ektomikorizu, galvenokārt ar lapu kokiem, piemēram, ozoliem un dižskābaržiem. Aug pa vienam vai nelielās grupās labi drenētā, smilšainā vai trūdvielām bagātā augsnē lapu koku un jauktos mežos, mežmalās, parkos, gar ceļiem ar koku rindām un zālainās nogāzēs. Augļķermeņus veido no jūlija līdz novembrim, visvairāk atradņu septembrī un oktobrī.",
+      "uses": "Indīgs. Apēšana izraisa kuņģa un zarnu trakta saindēšanos ar vemšanu un sāpēm vēderā, dažkārt ar svīšanu, zemu asinsspiedienu, reiboni un kolapsu; simptomi var sākties 30–45 minūtes pēc maltītes. To nedrīkst ēst nevienā attīstības stadijā.",
+      "confusion": "Parastais cietpūpēdis (Scleroderma citrinum) ir lielāks, tā cietais, biezais apvalks saplaisā rupjās dzeltenbrūnās zvīņās, un kātiņam līdzīga pamata gandrīz nav; tā sporas savieno šķautņu tīkls. Scleroderma areolatum ir mazāks, ar īsu, ribotu pamatu un smalkām tumšām zvīņiņām, ko katru ieskauj gaišs loks, kā leoparda kažoks. Kārpainais pūpēdis (Lycoperdon perlatum) ir ar mīkstu, plānu apvalku, ko klāj pērļaini, smaili dzeloņi, iekšpusē ilgi paliek balts un atbrīvo sporas caur vienu mazu atveri virsotnē. Svinpelēkais pūpēdītis (Bovista plumbea) ir maza, gluda, balta līdz svinpelēka bumbiņa bez kātiņam līdzīga pamata, piestiprināta tikai ar mazu micēlija pušķīti. Milzu apaļpūpēdis (Calvatia gigantea) ir daudz lielāks, gluds un balts, jauns iekšpusē balts; ēdams tikai tik ilgi, kamēr iekšpuse ir tīri balta.",
+      "notes": "Garais, rievotais, kātiņam līdzīgais pamats ar baltām micēlija auklām kopā ar plāno, sīkām brūnām zvīņiņām klāto apvalku un tumšo iekšpusi to atšķir no sugas Scleroderma citrinum. To dažkārt sajauc ar ēdamu pūpēdi; pārgriežot augļķermeni uz pusēm, tumšā gleba ir redzama uzreiz. Lielākā daļa Eiropas atradņu ir no jūlija līdz novembrim.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "kārpainais cietpūpēdis"
+    },
+    "nl": {
+      "description": "Een aardappelbovist met een rond, iets afgeplat vruchtlichaam dat bedekt is met kleine bruine schubjes en op een lange, dikke, gegroefde steelachtige voet staat die eindigt in een bundel witte myceliumstrengen. Hij groeit op de grond in loofbossen, parken en op grazige plaatsen, meestal op zandige of humusrijke grond bij eiken en beuken. In Europa is hij algemeen en wijdverbreid.",
+      "cap": "Er is geen hoed: het vruchtlichaam is een ronde, vaak iets afgeplatte bol van meestal 2–8 cm doorsnede. De buitenwand (peridium) is dun, slechts 0,5–1 mm dik, en leerachtig. Hij is eerst geelachtig tot roodbruin en wordt met de leeftijd meer okerkleurig; hij is bedekt met kleine, losstaande, donkerbruine, hoekige schubjes op een lichtere ondergrond, die geleidelijk afvallen, zodat oude vruchtlichamen bijna glad zijn. Bij rijpheid scheurt de wand bovenaan onregelmatig open en blijft een wijde, rafelige opening over.",
+      "hymenium": "Er zijn geen plaatjes of buisjes: de sporen ontstaan binnen in het vruchtlichaam, in de gleba. De gleba is eerst witachtig tot crème en stevig, wordt dan paarsbruin tot olijfbruin met fijne witte aders en verandert ten slotte in een donkerbruine, poederige sporenmassa die door de gescheurde wand ontsnapt.",
+      "stipe": "Er is geen echte steel, maar de basis van het vruchtlichaam is uitgerekt tot een duidelijk steelachtig deel (pseudosteel) van steriel weefsel. Dat is dik, witachtig tot lichtbruinachtig, in de lengte gegroefd en vaak even lang als het vruchtlichaam breed is, en eindigt in een bundel witte, wortelachtige myceliumstrengen die het in de bodem verankeren.",
+      "flesh": "De dunne korst onder de schubjes is witachtig en kan bij doorsnijden roze tot roodachtig verkleuren. Het binnenste is jong stevig en wordt al snel vanuit het midden naar buiten donker. De geur is niet bijzonder of licht onaangenaam.",
+      "sporePrint": "De sporenmassa is donkerbruin. De sporen zijn bolvormig, 8–12 µm zonder ornamentatie, en bezet met losstaande stekels van ongeveer 1–1,5 µm lang die niet tot een netwerk verbonden zijn.",
+      "habitat": "Hij vormt ectomycorrhiza, vooral met loofbomen zoals eiken en beuken. Hij groeit alleen of in kleine groepjes op goed doorlatende, zandige of humusrijke grond in loof- en gemengde bossen, aan bosranden, in parken, in bomenrijen langs wegen en op grazige taluds. Hij vormt vruchtlichamen van juli tot november, met de meeste waarnemingen in september en oktober.",
+      "uses": "Giftig. Eten ervan veroorzaakt een maag-darmvergiftiging met braken en buikpijn, soms met zweten, lage bloeddruk, duizeligheid en collaps; de klachten kunnen 30–45 minuten na de maaltijd beginnen. Hij mag in geen enkel stadium gegeten worden.",
+      "confusion": "De gele aardappelbovist (Scleroderma citrinum) is groter, heeft een harde, dikke wand die in grove geelbruine schubben openbarst en nauwelijks een steelachtige voet; zijn sporen zijn door een netwerk van richels verbonden. Scleroderma areolatum is kleiner, met een korte, geribde voet en fijne donkere schubjes die elk door een lichte rand omgeven zijn, als een luipaardvacht. De parelstuifzwam (Lycoperdon perlatum) heeft een zachte, dunne wand met parelachtige, puntige stekels, blijft lang wit vanbinnen en laat de sporen vrij door één kleine opening bovenaan. De loodgrijze bovist (Bovista plumbea) is een kleine, gladde, witte tot loodgrijze bol zonder steelachtige voet, die alleen met een klein plukje mycelium vastzit. De reuzenbovist (Calvatia gigantea) is veel groter, glad en wit en jong vanbinnen wit; hij is alleen eetbaar zolang het binnenste zuiver wit is.",
+      "notes": "De lange, gegroefde, steelachtige voet met witte myceliumstrengen onderscheidt hem, samen met de dunne wand vol kleine bruine schubjes en het donkere binnenste, van Scleroderma citrinum. Hij wordt soms aangezien voor een eetbare stuifzwam; als je het vruchtlichaam doormidden snijdt, is de donkere gleba meteen te zien. De meeste Europese waarnemingen vallen tussen juli en november.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "wortelende aardappelbovist"
+    },
+    "no": {
+      "description": "En potetrøyksopp med en rund, litt flattrykt fruktkropp dekket av små brune skjell, som sitter på en lang, tykk, furet stilkaktig fot som ender i en dusk hvite myselstrenger. Den vokser på bakken i løvskog, parker og på gressbevokste steder, vanligvis på sandig eller moldrik jord nær eik og bøk. Den er vanlig og vidt utbredt i Europa.",
+      "cap": "Det finnes ingen hatt: fruktkroppen er en rund, ofte litt flattrykt kule, vanligvis 2–8 cm i diameter. Ytterveggen (peridiet) er tynn, bare 0,5–1 mm tykk, og læraktig. Den er først gulaktig til rødbrun og blir mer okerfarget med alderen; den er dekket av små, adskilte, mørkebrune, kantete skjell på lysere bunn, som etter hvert faller av, slik at gamle fruktkropper er nesten glatte. Ved modning revner veggen uregelmessig i toppen og etterlater en vid, frynsete åpning.",
+      "hymenium": "Det finnes verken skiver eller rør: sporene dannes inne i fruktkroppen, i glebaen. Glebaen er først hvitaktig til kremfarget og fast, blir så purpurbrun til olivenbrun med fine hvite årer og blir til slutt en mørkebrun, pulveraktig sporemasse som slipper ut gjennom den revnede veggen.",
+      "stipe": "Det finnes ingen ekte stilk, men basis av fruktkroppen er trukket ut til en tydelig stilkaktig del (pseudostilk) av sterilt vev. Den er tykk, hvitaktig til lyst brunaktig, langsfuret og ofte like lang som fruktkroppen er bred, og ender i en dusk hvite, rotaktige myselstrenger som forankrer den i jorda.",
+      "flesh": "Den tynne skorpen under skjellene er hvitaktig og kan bli rosa til rødlig når den skjæres. Det indre er fast hos unge fruktkropper og mørkner snart fra midten og utover. Lukten er ikke karakteristisk eller svakt ubehagelig.",
+      "sporePrint": "Sporemassen er mørkebrun. Sporene er kuleformede, 8–12 µm uten ornamentering, og besatt med adskilte pigger på omkring 1–1,5 µm som ikke er forbundet i et nett.",
+      "habitat": "Den danner ektomykorrhiza, særlig med løvtrær som eik og bøk. Den vokser enkeltvis eller i små grupper på veldrenert, sandig eller moldrik jord i løv- og blandingsskog, i skogkanter, i parker, i alléer langs veier og på gressbevokste skråninger. Den danner fruktkropper fra juli til november, med flest funn i september og oktober.",
+      "uses": "Giftig. Den gir mage-tarm-forgiftning med oppkast og magesmerter, noen ganger med svetting, lavt blodtrykk, svimmelhet og kollaps; symptomene kan begynne 30–45 minutter etter måltidet. Den må ikke spises på noe utviklingstrinn.",
+      "confusion": "Gul potetrøyksopp (Scleroderma citrinum) er større, har en hard, tykk vegg som sprekker opp i grove gulbrune skjell og nesten ingen stilkaktig fot; sporene er forbundet av et nett av lister. Scleroderma areolatum er mindre, med en kort, ribbet fot og fine mørke skjell som hver er omgitt av en lys ring, som et leopardskinn. Vorterøyksopp (Lycoperdon perlatum) har en myk, tynn vegg med perleaktige, spisse pigger, holder seg lenge hvit inni og slipper ut sporene gjennom én liten åpning i toppen. Liten eggrøyksopp (Bovista plumbea) er en liten, glatt, hvit til blygrå kule uten stilkaktig fot, festet bare med en liten dusk mysel. Kjemperøyksopp (Calvatia gigantea) er mye større, glatt og hvit og som ung hvit inni; den er spiselig bare så lenge det indre er helt hvitt.",
+      "notes": "Den lange, furete, stilkaktige foten med hvite myselstrenger skiller den, sammen med den tynne veggen med små brune skjell og det mørke indre, fra Scleroderma citrinum. Den forveksles av og til med en spiselig røyksopp; skjærer man fruktkroppen i to, ses den mørke glebaen straks. De fleste europeiske funn gjøres mellom juli og november.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "stor mørkprikket potetrøyksopp"
+    },
+    "pl": {
+      "description": "Tęgoskór o kulistym, lekko spłaszczonym owocniku pokrytym drobnymi brązowymi łuseczkami, osadzonym na długiej, grubej, bruzdowanej podstawie przypominającej trzon, która kończy się pękiem białych sznurów grzybni. Rośnie na ziemi w lasach liściastych, parkach i miejscach trawiastych, zwykle na glebie piaszczystej lub próchnicznej w pobliżu dębów i buków. W Europie jest pospolity i szeroko rozprzestrzeniony.",
+      "cap": "Kapelusza brak: owocnik jest kulisty, często lekko spłaszczony, zwykle o średnicy 2–8 cm. Zewnętrzna okrywa (perydium) jest cienka, ma tylko 0,5–1 mm grubości, i skórzasta. Początkowo jest żółtawa do czerwonobrązowej, z wiekiem bardziej ochrowa, pokryta drobnymi, oddzielnymi, ciemnobrązowymi, kanciastymi łuseczkami na jaśniejszym tle; łuseczki stopniowo odpadają, więc stare owocniki są prawie gładkie. W dojrzałości okrywa pęka nieregularnie na szczycie, pozostawiając szeroki, postrzępiony otwór.",
+      "hymenium": "Nie ma blaszek ani rurek: zarodniki powstają wewnątrz owocnika, w glebie. Gleba jest początkowo biaława do kremowej i zwarta, potem staje się purpurowobrązowa do oliwkowobrązowej z cienkimi białymi żyłkami, a w końcu zmienia się w ciemnobrązową, pylącą masę zarodników, która wydostaje się przez rozerwaną okrywę.",
+      "stipe": "Prawdziwego trzonu brak, ale podstawa owocnika jest wyciągnięta w wyraźną część przypominającą trzon (pseudotrzon) zbudowaną ze sterylnej tkanki. Jest gruba, biaława do jasnobrązowawej, podłużnie bruzdowana i często tak długa, jak szeroki jest owocnik, a kończy się pękiem białych, korzeniopodobnych sznurów grzybni, które mocują go w glebie.",
+      "flesh": "Cienka skórka pod łuseczkami jest biaława i po przekrojeniu może różowieć do czerwienieć. Wnętrze jest u młodych owocników zwarte i wkrótce ciemnieje od środka ku brzegom. Zapach niewyraźny lub lekko nieprzyjemny.",
+      "sporePrint": "Masa zarodników jest ciemnobrązowa. Zarodniki są kuliste, o średnicy 8–12 µm bez ornamentacji, pokryte oddzielnymi kolcami o długości około 1–1,5 µm, które nie są połączone w siateczkę.",
+      "habitat": "Tworzy mikoryzę ektotroficzną, głównie z drzewami liściastymi, takimi jak dęby i buki. Rośnie pojedynczo lub w małych grupach na przepuszczalnej, piaszczystej lub próchnicznej glebie w lasach liściastych i mieszanych, na skrajach lasów, w parkach, w alejach przydrożnych i na trawiastych skarpach. Owocniki wytwarza od lipca do listopada, najwięcej notowań pochodzi z września i października.",
+      "uses": "Trujący. Spożycie wywołuje zatrucie żołądkowo-jelitowe z wymiotami i bólem brzucha, czasem z poceniem się, niskim ciśnieniem krwi, zawrotami głowy i zapaścią; objawy mogą wystąpić 30–45 minut po posiłku. Nie wolno go jeść w żadnym stadium rozwoju.",
+      "confusion": "Tęgoskór cytrynowy (Scleroderma citrinum) jest większy, ma twardą, grubą okrywę popękaną na grube, żółtobrązowe łuski i prawie nie ma podstawy przypominającej trzon; jego zarodniki są połączone siateczką listewek. Scleroderma areolatum jest mniejszy, ma krótką, żeberkowaną podstawę i drobne ciemne łuseczki, każda otoczona jasną obwódką, jak skóra lamparta. Purchawka chropowata (Lycoperdon perlatum) ma miękką, cienką okrywę pokrytą perłowymi, spiczastymi kolcami, długo pozostaje biała w środku i uwalnia zarodniki przez jeden mały otwór na szczycie. Kurzawka ołowiana (Bovista plumbea) to mała, gładka, biała do ołowianoszarej kulka bez podstawy przypominającej trzon, przyczepiona tylko małym pękiem grzybni. Czasznica olbrzymia (Calvatia gigantea) jest znacznie większa, gładka i biała, a za młodu biała w środku; jest jadalna tylko wtedy, gdy wnętrze jest czysto białe.",
+      "notes": "Długa, bruzdowana podstawa przypominająca trzon z białymi sznurami grzybni, wraz z cienką okrywą pokrytą drobnymi brązowymi łuseczkami i ciemnym wnętrzem, odróżnia go od gatunku Scleroderma citrinum. Bywa mylony z jadalną purchawką; po przekrojeniu owocnika na pół ciemna gleba jest od razu widoczna. Większość europejskich notowań przypada na okres od lipca do listopada.",
+      "names": [
+        "tęgoskór brodawkowaty"
+      ],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/T%C4%99gosk%C3%B3r_brodawkowany",
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "tęgoskór brodawkowany"
+    },
+    "pt": {
+      "description": "Um esclerodermo de corpo frutífero arredondado, um pouco achatado e coberto de pequenas escamas castanhas, assente numa base longa, grossa e sulcada em forma de pé, que termina num tufo de cordões miceliais brancos. Cresce no solo em bosques de folhosas, parques e locais relvados, geralmente em solos arenosos ou ricos em húmus perto de carvalhos e faias. É comum e está amplamente distribuído na Europa.",
+      "cap": "Não há chapéu: o corpo frutífero é uma bola arredondada, muitas vezes um pouco achatada, geralmente com 2–8 cm de diâmetro. O invólucro externo (perídio) é fino, com apenas 0,5–1 mm de espessura, e coriáceo. De início é amarelado a castanho-avermelhado e torna-se mais ocráceo com a idade; está coberto de pequenas escamas isoladas, castanho-escuras e angulosas sobre um fundo mais claro, que vão caindo, pelo que os exemplares velhos são quase lisos. Na maturação, o invólucro rasga-se irregularmente no topo e deixa uma abertura larga e esfarrapada.",
+      "hymenium": "Não há lamelas nem tubos: os esporos formam-se no interior do corpo frutífero, na gleba. A gleba é de início esbranquiçada a creme e firme, depois torna-se castanho-púrpura a castanho-azeitona com finas veias brancas e por fim transforma-se numa massa de esporos castanho-escura e pulverulenta que sai pelo invólucro rasgado.",
+      "stipe": "Não há um estipe verdadeiro, mas a base do corpo frutífero prolonga-se numa parte claramente em forma de pé (pseudoestipe) de tecido estéril. É grossa, esbranquiçada a acastanhada pálida, sulcada longitudinalmente e muitas vezes tão longa quanto o corpo frutífero é largo, e termina num tufo de cordões miceliais brancos, semelhantes a raízes, que a fixam no solo.",
+      "flesh": "A fina casca sob as escamas é esbranquiçada e pode tornar-se rosada a avermelhada quando cortada. O interior é firme nos exemplares jovens e cedo escurece do centro para fora. O cheiro não é característico ou é ligeiramente desagradável.",
+      "sporePrint": "A massa de esporos é castanho-escura. Os esporos são globosos, com 8–12 µm sem a ornamentação, e cobertos de espinhos isolados com cerca de 1–1,5 µm de comprimento que não se unem num retículo.",
+      "habitat": "É ectomicorrízico, sobretudo com folhosas como carvalhos e faias. Cresce isolado ou em pequenos grupos em solos bem drenados, arenosos ou ricos em húmus, em bosques de folhosas e mistos, em orlas de bosque, em parques, em bermas arborizadas e em taludes relvados. Frutifica de julho a novembro, com a maioria dos registos em setembro e outubro.",
+      "uses": "Venenoso. O seu consumo provoca uma intoxicação gastrointestinal com vómitos e dor abdominal, por vezes com sudação, tensão arterial baixa, tonturas e colapso; os sintomas podem começar 30–45 minutos após a refeição. Não deve ser comido em nenhuma fase de desenvolvimento.",
+      "confusion": "Scleroderma citrinum é maior, tem um invólucro duro e grosso fendido em escamas grossas castanho-amareladas e quase não tem base em forma de pé; os seus esporos estão unidos por um retículo de cristas. Scleroderma areolatum é mais pequeno, com uma base curta e costada e finas escamas escuras, cada uma rodeada por um anel claro, como uma pele de leopardo. A bexiga-de-lobo (Lycoperdon perlatum) tem um invólucro mole e fino coberto de espinhos pontiagudos nacarados, mantém-se branca por dentro durante muito tempo e liberta os esporos por uma única pequena abertura no topo. Bovista plumbea é uma pequena bola lisa, branca a cinzento-chumbo, sem base em forma de pé, presa apenas por um pequeno tufo de micélio. A bufa-de-lobo-gigante (Calvatia gigantea) é muito maior, lisa e branca, e branca por dentro quando jovem; só é comestível enquanto o interior é branco puro.",
+      "notes": "A longa base sulcada em forma de pé, com cordões miceliais brancos, juntamente com o invólucro fino coberto de pequenas escamas castanhas e o interior escuro, distingue-o de Scleroderma citrinum. Por vezes é confundido com uma bexiga-de-lobo comestível; ao cortar o corpo frutífero ao meio, a gleba escura vê-se logo. A maioria dos registos europeus situa-se entre julho e novembro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă cu corpul fructifer rotunjit, ușor turtit și acoperit cu solzișori mici bruni, așezat pe o bază lungă, groasă și brăzdată, asemănătoare unui picior, care se termină cu un smoc de cordoane miceliene albe. Crește pe sol în păduri de foioase, în parcuri și în locuri ierboase, de obicei pe soluri nisipoase sau bogate în humus, lângă stejari și fagi. În Europa este comună și larg răspândită.",
+      "cap": "Nu există pălărie: corpul fructifer este o bilă rotunjită, adesea ușor turtită, de obicei cu diametrul de 2–8 cm. Învelișul exterior (peridia) este subțire, gros de numai 0,5–1 mm, și pielos. La început este gălbui până la brun-roșcat și devine mai ocru cu vârsta; este acoperit cu solzișori mici, izolați, brun-închis și colțuroși pe un fond mai deschis, care cad treptat, astfel că exemplarele bătrâne sunt aproape netede. La maturitate, învelișul se rupe neregulat în partea de sus și lasă o deschidere largă și zdrențuită.",
+      "hymenium": "Nu există lamele sau tuburi: sporii se formează în interiorul corpului fructifer, în glebă. Gleba este la început albicioasă până la crem și fermă, apoi devine brun-purpurie până la brun-măslinie, cu vinișoare albe fine, și în cele din urmă se transformă într-o masă de spori brun-închisă și pulverulentă, care iese prin învelișul rupt.",
+      "stipe": "Nu există un picior adevărat, dar baza corpului fructifer este prelungită într-o parte clar asemănătoare unui picior (pseudostip), formată din țesut steril. Este groasă, albicioasă până la brunie-pal, brăzdată longitudinal și adesea la fel de lungă pe cât de lat este corpul fructifer, și se termină cu un smoc de cordoane miceliene albe, asemănătoare rădăcinilor, care o ancorează în sol.",
+      "flesh": "Coaja subțire de sub solzișori este albicioasă și la tăiere poate deveni rozalie până la roșiatică. Interiorul este ferm la exemplarele tinere și se întunecă repede de la centru spre exterior. Mirosul nu este caracteristic sau este ușor neplăcut.",
+      "sporePrint": "Masa de spori este brun-închisă. Sporii sunt globuloși, de 8–12 µm fără ornamentație, și acoperiți cu țepi izolați lungi de circa 1–1,5 µm, care nu sunt uniți într-o rețea.",
+      "habitat": "Este ectomicoriziană, mai ales cu foioase precum stejarii și fagul. Crește solitară sau în grupuri mici pe soluri bine drenate, nisipoase sau bogate în humus, în păduri de foioase și amestecate, la liziere, în parcuri, pe marginea drumurilor cu arbori și pe taluzuri ierboase. Fructifică din iulie până în noiembrie, cele mai multe semnalări fiind din septembrie și octombrie.",
+      "uses": "Otrăvitoare. Consumul provoacă o intoxicație gastrointestinală cu vărsături și dureri abdominale, uneori cu transpirații, tensiune arterială scăzută, amețeli și colaps; simptomele pot începe la 30–45 de minute după masă. Nu trebuie consumată în niciun stadiu de dezvoltare.",
+      "confusion": "Scleroderma citrinum este mai mare, are un înveliș tare și gros, crăpat în solzi grosolani brun-gălbui, și aproape nicio bază asemănătoare unui picior; sporii săi sunt uniți printr-o rețea de creste. Scleroderma areolatum este mai mic, cu o bază scurtă și cu coaste și solzișori fini întunecați, fiecare înconjurat de un inel deschis, ca o blană de leopard. Cașul ciorii (Lycoperdon perlatum) are un înveliș moale și subțire acoperit cu țepi ascuțiți sidefii, rămâne mult timp alb în interior și eliberează sporii printr-o singură deschidere mică în vârf. Zburătoarea cenușie (Bovista plumbea) este o bilă mică, netedă, albă până la cenușiu-plumburie, fără bază asemănătoare unui picior, prinsă doar de un mic smoc de miceliu. Bășica porcului (Calvatia gigantea) este mult mai mare, netedă și albă, iar tânără este albă în interior; este comestibilă numai cât timp interiorul este alb curat.",
+      "notes": "Baza lungă și brăzdată, asemănătoare unui picior, cu cordoane miceliene albe, împreună cu învelișul subțire acoperit cu solzișori mici bruni și interiorul întunecat, o deosebesc de Scleroderma citrinum. Uneori este confundată cu ciuperci comestibile asemănătoare, albe în interior; tăind corpul fructifer în două, gleba întunecată se vede imediat. Cele mai multe semnalări europene se încadrează între iulie și noiembrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Ложнодождевик с округлым, слегка приплюснутым плодовым телом, покрытым мелкими бурыми чешуйками и сидящим на длинном, толстом, бороздчатом ножковидном основании, которое заканчивается пучком белых мицелиальных тяжей. Растёт на почве в лиственных лесах, парках и на травянистых местах, обычно на песчаной или богатой гумусом почве возле дубов и буков. В Европе обычен и широко распространён.",
+      "cap": "Шляпки нет: плодовое тело представляет собой округлый, часто слегка приплюснутый шар, обычно 2–8 cm в диаметре. Наружная оболочка (перидий) тонкая, толщиной всего 0,5–1 mm, кожистая. Сначала она желтоватая или красновато-бурая, с возрастом становится более охристой; её покрывают мелкие, отдельные, тёмно-бурые угловатые чешуйки на более светлом фоне, которые постепенно опадают, так что старые плодовые тела почти гладкие. При созревании оболочка неправильно разрывается на верхушке, оставляя широкое рваное отверстие.",
+      "hymenium": "Пластинок и трубочек нет: споры образуются внутри плодового тела, в глебе. Глеба сначала беловатая или кремовая и плотная, затем становится пурпурно-бурой или оливково-бурой с тонкими белыми прожилками и в конце концов превращается в тёмно-бурую пылящую споровую массу, которая выходит через разорванную оболочку.",
+      "stipe": "Настоящей ножки нет, но основание плодового тела вытянуто в отчётливую ножковидную часть (ложную ножку) из стерильной ткани. Она толстая, беловатая или бледно-буроватая, продольно-бороздчатая и часто такой же длины, какова ширина плодового тела, и заканчивается пучком белых корневидных мицелиальных тяжей, закрепляющих её в почве.",
+      "flesh": "Тонкая корка под чешуйками беловатая и на разрезе может розоветь или краснеть. Внутренность у молодых плодовых тел плотная и вскоре темнеет от центра к краям. Запах невыраженный или слегка неприятный.",
+      "sporePrint": "Споровая масса тёмно-бурая. Споры шаровидные, 8–12 µm без орнамента, покрыты отдельными шипиками длиной около 1–1,5 µm, не соединёнными в сеточку.",
+      "habitat": "Образует эктомикоризу, главным образом с лиственными деревьями, такими как дубы и бук. Растёт одиночно или небольшими группами на хорошо дренированной, песчаной или богатой гумусом почве в лиственных и смешанных лесах, на опушках, в парках, вдоль обсаженных деревьями дорог и на травянистых склонах. Плодовые тела образует с июля по ноябрь, больше всего находок в сентябре и октябре.",
+      "uses": "Ядовитый. Употребление вызывает желудочно-кишечное отравление с рвотой и болью в животе, иногда с потливостью, низким давлением, головокружением и коллапсом; симптомы могут начаться через 30–45 минут после еды. Его нельзя есть ни на какой стадии развития.",
+      "confusion": "Ложнодождевик обыкновенный (Scleroderma citrinum) крупнее, его твёрдая толстая оболочка растрескивается на грубые желтовато-бурые чешуи, а ножковидного основания почти нет; его споры соединены сеточкой гребней. Scleroderma areolatum мельче, с коротким ребристым основанием и мелкими тёмными чешуйками, каждая из которых окружена светлым ободком, как шкура леопарда. Дождевик шиповатый (Lycoperdon perlatum) имеет мягкую тонкую оболочку, покрытую жемчужными острыми шипиками, долго остаётся белым внутри и выпускает споры через одно маленькое отверстие на верхушке. Порховка свинцово-серая (Bovista plumbea) — маленький гладкий белый или свинцово-серый шарик без ножковидного основания, прикреплённый лишь небольшим пучком мицелия. Головач гигантский (Calvatia gigantea) гораздо крупнее, гладкий и белый, в молодости белый внутри; съедобен только пока внутренность чисто белая.",
+      "notes": "Длинное бороздчатое ножковидное основание с белыми мицелиальными тяжами вместе с тонкой оболочкой, покрытой мелкими бурыми чешуйками, и тёмной внутренностью отличают его от Scleroderma citrinum. Его иногда принимают за съедобный дождевик; если разрезать плодовое тело пополам, тёмная глеба сразу видна. Большинство европейских находок приходится на период с июля по ноябрь.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9B%D0%BE%D0%B6%D0%BD%D0%BE%D0%B4%D0%BE%D0%B6%D0%B4%D0%B5%D0%B2%D0%B8%D0%BA_%D0%B1%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%D0%B2%D1%87%D0%B0%D1%82%D1%8B%D0%B9",
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "ложнодождевик бородавчатый"
+    },
+    "sk": {
+      "description": "Pestrec s guľovitou, mierne sploštenou plodnicou pokrytou drobnými hnedými šupinkami, ktorá sedí na dlhej, hrubej, ryhovanej hlúbikovitej báze zakončenej zväzkom bielych myceliových povrázkov. Rastie na zemi v listnatých lesoch, v parkoch a na trávnatých miestach, zvyčajne na piesočnatej alebo humóznej pôde pri duboch a bukoch. V Európe je hojný a rozšírený.",
+      "cap": "Klobúk chýba: plodnica je guľovitá, často mierne sploštená guľa, zvyčajne 2–8 cm v priemere. Vonkajší obal (peridia) je tenký, iba 0,5–1 mm hrubý, a kožovitý. Spočiatku je žltkastý až červenohnedý, starnutím okrovejší, a pokrývajú ho drobné, oddelené, tmavohnedé, hranaté šupinky na svetlejšom podklade; šupinky postupne opadávajú, takže staré plodnice sú takmer hladké. V dospelosti sa obal na vrchole nepravidelne roztrhne a zanechá široký, rozstrapkaný otvor.",
+      "hymenium": "Lupene ani rúrky nie sú: výtrusy vznikajú vnútri plodnice, v glebe. Gleba je spočiatku belavá až krémová a pevná, potom sa sfarbuje fialovohnedo až olivovohnedo s jemnými bielymi žilkami a napokon sa mení na tmavohnedú práškovitú výtrusnú hmotu, ktorá uniká roztrhnutým obalom.",
+      "stipe": "Pravý hlúbik chýba, ale báza plodnice je pretiahnutá do zreteľnej hlúbikovitej časti (pseudostipes) zo sterilného pletiva. Je hrubá, belavá až svetlo hnedastá, pozdĺžne ryhovaná a často taká dlhá, aká je plodnica široká, a končí zväzkom bielych, korienkovitých myceliových povrázkov, ktoré ju ukotvujú v pôde.",
+      "flesh": "Tenká kôra pod šupinkami je belavá a po rozrezaní môže ružovieť až červenieť. Vnútro je u mladých plodníc pevné a čoskoro tmavne od stredu k okrajom. Vôňa je nevýrazná alebo slabo nepríjemná.",
+      "sporePrint": "Výtrusná hmota je tmavohnedá. Výtrusy sú guľovité, 8–12 µm v priemere bez ornamentiky, pokryté oddelenými ostňami dlhými asi 1–1,5 µm, ktoré nie sú spojené do sieťky.",
+      "habitat": "Je ektomykorízny, najmä s listnatými stromami, ako sú duby a buky. Rastie jednotlivo alebo v malých skupinách na priepustnej, piesočnatej alebo humóznej pôde v listnatých a zmiešaných lesoch, na okrajoch lesov, v parkoch, v stromoradiach pri cestách a na trávnatých svahoch. Plodnice tvorí od júla do novembra, najviac nálezov je zo septembra a októbra.",
+      "uses": "Jedovatý. Požitie spôsobuje otravu s tráviacimi ťažkosťami, vracaním a bolesťami brucha, niekedy s potením, nízkym krvným tlakom, závratmi a kolapsom; príznaky sa môžu objaviť 30–45 minút po jedle. Nesmie sa jesť v žiadnom štádiu vývoja.",
+      "confusion": "Pestrec obyčajný (Scleroderma citrinum) je väčší, má tvrdý, hrubý obal rozpraskaný na hrubé žltohnedé šupiny a takmer žiadnu hlúbikovitú bázu; jeho výtrusy sú spojené sieťkou lišt. Scleroderma areolatum je menší, s krátkou, rebrovitou bázou a jemnými tmavými šupinkami, z ktorých každú obklopuje svetlý lem, ako leopardia koža. Prášnica bradavičnatá (Lycoperdon perlatum) má mäkký, tenký obal pokrytý perleťovými, špicatými ostňami, vnútri zostáva dlho biela a výtrusy uvoľňuje jediným malým otvorom na vrchole. Fúkavec sivý (Bovista plumbea) je malá, hladká, biela až olovenosivá guľôčka bez hlúbikovitej bázy, prichytená iba malým chumáčikom mycélia. Vatovec obrovský (Calvatia gigantea) je oveľa väčší, hladký a biely a v mladosti vnútri biely; jedlý je iba vtedy, keď je vnútro čisto biele.",
+      "notes": "Dlhá, ryhovaná hlúbikovitá báza s bielymi myceliovými povrázkami spolu s tenkým obalom pokrytým drobnými hnedými šupinkami a tmavým vnútrom ho odlišujú od druhu Scleroderma citrinum. Niekedy sa zamieňa s jedlou prášnicou; po prerezaní plodnice napoly je tmavá gleba hneď viditeľná. Väčšina európskych nálezov pochádza z obdobia od júla do novembra.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "pestrec bradavičnatý"
+    },
+    "sl": {
+      "description": "Trdokožnica z okroglim, rahlo sploščenim trosnjakom, pokritim z drobnimi rjavimi luskicami, ki sedi na dolgem, debelem, brazdastem betu podobnem podnožju, ki se konča s šopom belih micelijskih vrvic. Raste na tleh v listnatih gozdovih, parkih in na travnatih mestih, navadno na peščenih ali s humusom bogatih tleh blizu hrastov in bukev. V Evropi je pogosta in razširjena.",
+      "cap": "Klobuka ni: trosnjak je okrogla, pogosto rahlo sploščena kroglica, navadno 2–8 cm v premeru. Zunanja ovojnica (peridij) je tanka, le 0,5–1 mm debela, in usnjata. Sprva je rumenkasta do rdečkasto rjava, s starostjo bolj okrasta, pokrita z drobnimi, ločenimi, temno rjavimi, oglatimi luskicami na svetlejši podlagi; luskice postopoma odpadejo, zato so stari trosnjaki skoraj gladki. Ob zrelosti se ovojnica na vrhu nepravilno raztrga in pusti široko, razcefrano odprtino.",
+      "hymenium": "Lističev ali cevk ni: trosi nastajajo v notranjosti trosnjaka, v glebi. Gleba je sprva belkasta do kremasta in čvrsta, nato postane vijoličasto rjava do olivno rjava s tankimi belimi žilicami in se nazadnje spremeni v temno rjavo, prašnato trosovino, ki uhaja skozi raztrgano ovojnico.",
+      "stipe": "Pravega beta ni, vendar je osnova trosnjaka podaljšana v izrazit betu podoben del (psevdobet) iz sterilnega tkiva. Je debel, belkast do svetlo rjavkast, vzdolžno brazdast in pogosto tako dolg, kot je trosnjak širok, konča pa se s šopom belih, koreninam podobnih micelijskih vrvic, ki ga sidrajo v tleh.",
+      "flesh": "Tanka skorja pod luskicami je belkasta in lahko ob prerezu porožnati do pordeči. Notranjost je pri mladih trosnjakih čvrsta in kmalu potemni od sredine navzven. Vonj ni izrazit ali je rahlo neprijeten.",
+      "sporePrint": "Trosovina je temno rjava. Trosi so okrogli, 8–12 µm v premeru brez okrasja, pokriti z ločenimi bodicami, dolgimi približno 1–1,5 µm, ki niso povezane v mrežico.",
+      "habitat": "Je ektomikorizna, predvsem z listavci, kot sta hrast in bukev. Raste posamič ali v manjših skupinah na odcednih, peščenih ali s humusom bogatih tleh v listnatih in mešanih gozdovih, na gozdnih robovih, v parkih, v drevoredih ob cestah in na travnatih brežinah. Trosnjake razvija od julija do novembra, največ najdb je iz septembra in oktobra.",
+      "uses": "Strupena. Uživanje povzroči zastrupitev prebavil z bruhanjem in bolečinami v trebuhu, včasih s potenjem, nizkim krvnim tlakom, vrtoglavico in kolapsom; znaki se lahko pojavijo 30–45 minut po obroku. Ne sme se jesti v nobeni razvojni fazi.",
+      "confusion": "Navadna trdokožnica (Scleroderma citrinum) je večja, ima trdo, debelo ovojnico, razpokano v grobe rumenkasto rjave luske, in skoraj nima betu podobnega podnožja; njeni trosi so povezani z mrežico grebenčkov. Scleroderma areolatum je manjša, s kratkim, rebrastim podnožjem in drobnimi temnimi luskicami, od katerih je vsaka obdana s svetlim obročkom, kot leopardje krzno. Betičasta prašnica (Lycoperdon perlatum) ima mehko, tanko ovojnico, pokrito z bisernimi, koničastimi bodicami, v notranjosti dolgo ostane bela in trose sprošča skozi eno samo majhno odprtino na vrhu. Sivokožni kadilček (Bovista plumbea) je majhna, gladka, bela do svinčeno siva kroglica brez betu podobnega podnožja, pritrjena le z majhnim šopkom micelija. Orjaška plešivka (Calvatia gigantea) je veliko večja, gladka in bela ter v mladosti znotraj bela; užitna je le, dokler je notranjost čisto bela.",
+      "notes": "Dolgo, brazdasto betu podobno podnožje z belimi micelijskimi vrvicami skupaj s tanko ovojnico, pokrito z drobnimi rjavimi luskicami, in temno notranjostjo jo ločijo od vrste Scleroderma citrinum. Včasih jo zamenjajo za užitno prašnico; ko trosnjak prerežemo na pol, se temna gleba takoj pokaže. Večina evropskih najdb je iz obdobja od julija do novembra.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959",
+        "https://www.wikidata.org/wiki/Q902264"
+      ],
+      "label": "bradavičasta trdokožnica"
+    },
+    "sr": {
+      "description": "Гљива округлог, благо спљоштеног плодног тела покривеног ситним смеђим крљуштицама, које седи на дугој, дебелој, избразданој бази налик дршци што се завршава чуперком белих мицелијских врпци. Расте на тлу у листопадним шумама, парковима и на травнатим местима, обично на песковитом или хумусном земљишту близу храстова и букве. У Европи је честа и распрострањена.",
+      "cap": "Шешира нема: плодно тело је округла, често благо спљоштена лопта, обично пречника 2–8 cm. Спољашњи омотач (перидијум) је танак, дебљине само 0,5–1 mm, и кожаст. У почетку је жућкаст до црвенкастосмеђ, са старошћу све више окераст, покривен ситним, одвојеним, тамносмеђим, угластим крљуштицама на светлијој подлози; крљуштице постепено отпадају, па су стара плодна тела готово глатка. У зрелости омотач на врху неправилно пукне и остави широк, назубљен отвор.",
+      "hymenium": "Нема листића ни цевчица: споре настају унутар плодног тела, у глеби. Глеба је у почетку беличаста до крем и чврста, затим постаје љубичастосмеђа до маслинастосмеђа са танким белим жилицама и на крају се претвара у тамносмеђу прашкасту масу спора која излази кроз поцепани омотач.",
+      "stipe": "Праве дршке нема, али је база плодног тела издужена у изразит део налик дршци (псеудодршка) од стерилног ткива. Дебела је, беличаста до светло смеђкаста, уздужно избраздана и често дуга колико је плодно тело широко, а завршава се чуперком белих мицелијских врпци налик корењу које га учвршћују у тлу.",
+      "flesh": "Танка кора испод крљуштица је беличаста и после пресецања може поружичастети до поцрвенети. Унутрашњост је код младих плодних тела чврста и убрзо тамни од средине ка ивицама. Мирис није изразит или је благо непријатан.",
+      "sporePrint": "Маса спора је тамносмеђа. Споре су округле, пречника 8–12 µm без орнаментације, покривене одвојеним бодљама дугим око 1–1,5 µm које нису повезане у мрежицу.",
+      "habitat": "Ектомикоризна је, углавном са листопадним дрвећем као што су храстови и буква. Расте појединачно или у малим групама на пропусном, песковитом или хумусном земљишту у листопадним и мешовитим шумама, на ивицама шума, у парковима, у дрворедима поред путева и на травнатим косинама. Плодна тела развија од јула до новембра, а највише налаза је из септембра и октобра.",
+      "uses": "Отровна. Конзумирање изазива тровање органа за варење са повраћањем и боловима у трбуху, понекад са знојењем, ниским крвним притиском, вртоглавицом и колапсом; симптоми могу почети 30–45 минута после оброка. Не сме се јести ни у једном стадијуму развоја.",
+      "confusion": "Отровна пухара (Scleroderma citrinum) је већа, има тврд, дебео омотач испуцао у грубе жутосмеђе крљушти и готово никакву базу налик дршци; споре су јој повезане мрежицом гребенчића. Scleroderma areolatum је мања, са кратком, ребрастом базом и ситним тамним крљуштицама од којих је свака окружена светлим рубом, попут леопардовог крзна. Тикваста пухара (Lycoperdon perlatum) има мек, танак омотач покривен бисерним, шиљатим бодљама, изнутра дуго остаје бела и ослобађа споре кроз један мали отвор на врху. Bovista plumbea је малена, глатка, бела до оловносива лоптица без базе налик дршци, причвршћена само малим чуперком мицелијума. Велика пухара (Calvatia gigantea) је много већа, глатка и бела и у младости изнутра бела; јестива је само док је унутрашњост потпуно бела.",
+      "notes": "Дуга, избраздана база налик дршци са белим мицелијским врпцама, заједно са танким омотачем покривеним ситним смеђим крљуштицама и тамном унутрашњошћу, разликује је од врсте Scleroderma citrinum. Понекад се замењује јестивом пухаром; када се плодно тело пресече напола, тамна глеба се одмах види. Већина европских налаза је из периода од јула до новембра.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En rottryffel med en rund, något tillplattad fruktkropp täckt av små bruna fjäll, som sitter på en lång, tjock, fårad fotliknande bas som slutar i en tofs av vita mycelsträngar. Den växer på marken i lövskog, parker och på gräsbevuxna platser, oftast på sandig eller mullrik jord nära ek och bok. I Europa är den vanlig och vitt spridd.",
+      "cap": "Hatt saknas: fruktkroppen är en rund, ofta något tillplattad kula, oftast 2–8 cm i diameter. Ytterväggen (peridiet) är tunn, bara 0,5–1 mm tjock, och läderartad. Den är först gulaktig till rödbrun och blir mer ockrafärgad med åldern; den är täckt av små, åtskilda, mörkbruna, kantiga fjäll på ljusare botten, som efter hand faller av, så att gamla fruktkroppar är nästan släta. Vid mognad spricker väggen oregelbundet i toppen och lämnar en vid, trasig öppning.",
+      "hymenium": "Det finns varken skivor eller rör: sporerna bildas inuti fruktkroppen, i glebat. Glebat är först vitaktigt till gräddfärgat och fast, blir sedan purpurbrunt till olivbrunt med fina vita ådror och övergår till sist i en mörkbrun, pulverartad sporsamling som släpps ut genom den spruckna väggen.",
+      "stipe": "En äkta fot saknas, men fruktkroppens bas är utdragen till en tydlig fotliknande del (pseudofot) av steril vävnad. Den är tjock, vitaktig till ljust brunaktig, längsfårad och ofta lika lång som fruktkroppen är bred, och den slutar i en tofs av vita, rotliknande mycelsträngar som förankrar den i marken.",
+      "flesh": "Den tunna skorpan under fjällen är vitaktig och kan bli rosa till rödaktig när den skärs. Det inre är fast hos unga fruktkroppar och mörknar snart från mitten och utåt. Lukten är inte särpräglad eller svagt obehaglig.",
+      "sporePrint": "Sporsamlingen är mörkbrun. Sporerna är klotrunda, 8–12 µm utan ornamentering, och besatta med åtskilda taggar omkring 1–1,5 µm långa som inte är förenade till ett nätverk.",
+      "habitat": "Den bildar ektomykorrhiza, främst med lövträd som ek och bok. Den växer ensam eller i små grupper på väldränerad, sandig eller mullrik jord i löv- och blandskog, i skogsbryn, i parker, i trädkantade vägrenar och på gräsbevuxna slänter. Den bildar fruktkroppar från juli till november, med flest fynd i september och oktober.",
+      "uses": "Giftig. Den orsakar mag-tarmförgiftning med kräkningar och buksmärtor, ibland med svettningar, lågt blodtryck, yrsel och kollaps; symtomen kan börja 30–45 minuter efter måltiden. Den får inte ätas i något utvecklingsstadium.",
+      "confusion": "Gul rottryffel (Scleroderma citrinum) är större, har en hård, tjock vägg som spricker upp i grova gulbruna fjäll och nästan ingen fotliknande bas; dess sporer är förbundna av ett nät av lister. Scleroderma areolatum är mindre, med en kort, ribbad bas och fina mörka fjäll som vart och ett omges av en ljus ring, som en leopardpäls. Vårtig röksvamp (Lycoperdon perlatum) har en mjuk, tunn vägg med pärlliknande, spetsiga taggar, förblir länge vit inuti och släpper ut sporerna genom en enda liten öppning i toppen. Blygrå äggsvamp (Bovista plumbea) är en liten, slät, vit till blygrå kula utan fotliknande bas, fäst endast med en liten tofs mycel. Jätteröksvamp (Calvatia gigantea) är mycket större, slät och vit och som ung vit inuti; den är ätlig endast så länge det inre är helt vitt.",
+      "notes": "Den långa, fårade, fotliknande basen med vita mycelsträngar skiljer den, tillsammans med den tunna väggen med små bruna fjäll och det mörka inre, från Scleroderma citrinum. Den förväxlas ibland med en ätlig röksvamp; skär man fruktkroppen mitt itu syns det mörka glebat genast. De flesta europeiska fynd görs mellan juli och november.",
+      "names": [
+        "långfotad rottryffel"
+      ],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "knottrig rottryffel"
+    },
+    "tr": {
+      "description": "Küçük kahverengi pullarla kaplı, yuvarlak ve hafifçe basık bir meyve gövdesine sahip olan bu mantar, uzun, kalın, oluklu, sapa benzer bir taban üzerinde durur; taban beyaz miselyum kordonlarından oluşan bir püskülle sona erer. Yaprak döken ormanlarda, parklarda ve çimenlik yerlerde toprakta, genellikle meşe ve kayın ağaçlarının yakınında kumlu ya da humusça zengin toprakta yetişir. Avrupa'da yaygındır ve geniş bir alana yayılmıştır.",
+      "cap": "Şapka yoktur: meyve gövdesi yuvarlak, çoğu zaman hafifçe basık bir top biçimindedir ve genellikle 2–8 cm çapındadır. Dış zar (peridyum) incedir, yalnızca 0,5–1 mm kalınlığındadır ve deri gibidir. Başlangıçta sarımsı ile kırmızımsı kahverengi arasındadır, yaşlandıkça daha okra renkli olur; daha açık bir zemin üzerinde küçük, ayrı, koyu kahverengi ve köşeli pullarla kaplıdır, pullar zamanla dökülür, bu yüzden yaşlı meyve gövdeleri neredeyse pürüzsüzdür. Olgunlukta zar tepede düzensiz biçimde yırtılır ve geniş, saçaklı bir açıklık bırakır.",
+      "hymenium": "Lamel ya da tüp yoktur: sporlar meyve gövdesinin içinde, glebada oluşur. Gleba başlangıçta beyazımsı ile krem arasında ve serttir, sonra ince beyaz damarlarla morumsu kahverengi ile zeytin kahverengisi arasında bir renk alır ve sonunda yırtılmış zardan dışarı çıkan koyu kahverengi, toz halinde bir spor kütlesine dönüşür.",
+      "stipe": "Gerçek bir sap yoktur, ancak meyve gövdesinin tabanı kısır dokudan oluşan, belirgin biçimde sapa benzer bir kısma (yalancı sap) uzamıştır. Bu kısım kalın, beyazımsı ile soluk kahverengimsi arasında, boyuna oluklu ve çoğu zaman meyve gövdesinin genişliği kadar uzundur; onu toprağa sabitleyen beyaz, köke benzer miselyum kordonlarından oluşan bir püskülle sona erer.",
+      "flesh": "Pulların altındaki ince kabuk beyazımsıdır ve kesildiğinde pembeleşebilir ya da kızarabilir. İç kısım genç meyve gövdelerinde serttir ve kısa sürede merkezden dışa doğru koyulaşır. Kokusu belirgin değildir ya da hafifçe hoş değildir.",
+      "sporePrint": "Spor kütlesi koyu kahverengidir. Sporlar küreseldir, süsleme hariç 8–12 µm'dir ve bir ağ oluşturacak şekilde birleşmemiş, yaklaşık 1–1,5 µm uzunluğunda ayrı dikenlerle kaplıdır.",
+      "habitat": "Başta meşe ve kayın gibi yaprak döken ağaçlarla olmak üzere ektomikoriza oluşturur. İyi drene olan, kumlu ya da humusça zengin topraklarda, yaprak döken ve karışık ormanlarda, orman kenarlarında, parklarda, ağaçlı yol kenarlarında ve çimenlik şevlerde tek tek ya da küçük gruplar halinde yetişir. Temmuzdan kasıma kadar meyve verir, kayıtların çoğu eylül ve ekim aylarına aittir.",
+      "uses": "Zehirli. Yenmesi kusma ve karın ağrısıyla seyreden, bazen terleme, düşük tansiyon, baş dönmesi ve bayılmanın da eşlik ettiği bir mide-bağırsak zehirlenmesine yol açar; belirtiler yemekten 30–45 dakika sonra başlayabilir. Hiçbir gelişim evresinde yenmemelidir.",
+      "confusion": "Scleroderma citrinum daha büyüktür, kalın ve sert zarı iri sarımsı kahverengi pullara çatlar ve sapa benzer tabanı neredeyse yoktur; sporları sırtlardan oluşan bir ağla birbirine bağlıdır. Scleroderma areolatum daha küçüktür, kısa ve kaburgalı bir tabanı ve her biri leopar postundaki gibi açık renkli bir halkayla çevrili ince koyu pulları vardır. Puf mantarı (Lycoperdon perlatum) inci gibi sivri dikenlerle kaplı yumuşak, ince bir zara sahiptir, içi uzun süre beyaz kalır ve sporlarını tepedeki tek bir küçük açıklıktan bırakır. Bovista plumbea sapa benzer tabanı olmayan, yalnızca küçük bir miselyum püskülüyle tutunan, küçük, pürüzsüz, beyaz ile kurşuni gri arasında bir toptur. Dev ponpon mantarı (Calvatia gigantea) çok daha büyüktür, pürüzsüz ve beyazdır, gençken içi de beyazdır; yalnızca içi saf beyaz olduğu sürece yenilebilir.",
+      "notes": "Beyaz miselyum kordonlu uzun, oluklu, sapa benzer taban; küçük kahverengi pullarla kaplı ince zar ve koyu iç kısımla birlikte onu Scleroderma citrinum türünden ayırır. Bazen yenilebilir bir puf mantarıyla karıştırılır; meyve gövdesi ikiye kesildiğinde koyu gleba hemen görülür. Avrupa'daki kayıtların çoğu temmuz ile kasım arasındadır.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Гриб з округлим, трохи сплюснутим плодовим тілом, вкритим дрібними бурими лусочками, що сидить на довгій, товстій, борозенчастій ніжкоподібній основі, яка закінчується пучком білих міцеліальних тяжів. Росте на ґрунті в листяних лісах, парках і на трав'янистих місцях, зазвичай на піщаному або багатому на гумус ґрунті біля дубів і буків. У Європі поширений і звичайний.",
+      "cap": "Шапинки немає: плодове тіло — це округла, часто трохи сплюснута куля, зазвичай 2–8 cm у діаметрі. Зовнішня оболонка (перидій) тонка, завтовшки лише 0,5–1 mm, шкіряста. Спочатку вона жовтувата або червонувато-бура, з віком стає більш вохристою; її вкривають дрібні, окремі, темно-бурі кутасті лусочки на світлішому тлі, які поступово опадають, тож старі плодові тіла майже гладенькі. Під час дозрівання оболонка неправильно розривається на верхівці й залишає широкий рваний отвір.",
+      "hymenium": "Пластинок і трубочок немає: спори утворюються всередині плодового тіла, у глебі. Глеба спочатку білувата або кремова і щільна, потім стає пурпурово-бурою або оливково-бурою з тонкими білими прожилками і зрештою перетворюється на темно-буру порошисту спорову масу, що виходить через розірвану оболонку.",
+      "stipe": "Справжньої ніжки немає, але основа плодового тіла витягнута в чітку ніжкоподібну частину (несправжню ніжку) зі стерильної тканини. Вона товста, білувата або блідо-бурувата, поздовжньо-борозенчаста і часто така ж завдовжки, як плодове тіло завширшки, і закінчується пучком білих коренеподібних міцеліальних тяжів, що закріплюють її в ґрунті.",
+      "flesh": "Тонка кірка під лусочками білувата і на розрізі може рожевіти або червоніти. Внутрішня частина в молодих плодових тіл щільна і невдовзі темніє від центру до країв. Запах невиразний або злегка неприємний.",
+      "sporePrint": "Спорова маса темно-бура. Спори кулясті, 8–12 µm без орнаменту, вкриті окремими шипиками завдовжки близько 1–1,5 µm, не з'єднаними в сіточку.",
+      "habitat": "Утворює ектомікоризу, головно з листяними деревами, як-от дуби та бук. Росте поодинці або невеликими групами на добре дренованому, піщаному або багатому на гумус ґрунті в листяних і мішаних лісах, на узліссях, у парках, уздовж обсаджених деревами доріг і на трав'янистих схилах. Плодові тіла утворює з липня до листопада, найбільше знахідок у вересні та жовтні.",
+      "uses": "Отруйний. Вживання спричиняє шлунково-кишкове отруєння з блюванням і болем у животі, іноді з пітливістю, низьким тиском, запамороченням і колапсом; симптоми можуть з'явитися через 30–45 хвилин після їжі. Його не можна їсти на жодній стадії розвитку.",
+      "confusion": "Склеродерма золотиста (Scleroderma citrinum) більша, її тверда товста оболонка розтріскується на грубі жовтувато-бурі луски, а ніжкоподібної основи майже немає; її спори з'єднані сіточкою гребенів. Scleroderma areolatum менша, з короткою ребристою основою та дрібними темними лусочками, кожна з яких оточена світлим обідком, як шкура леопарда. Дощовик справжній (Lycoperdon perlatum) має м'яку тонку оболонку, вкриту перлистими гострими шипиками, довго лишається білим усередині й випускає спори через один маленький отвір на верхівці. Порхавка свинцево-сіра (Bovista plumbea) — маленька гладенька біла або свинцево-сіра кулька без ніжкоподібної основи, прикріплена лише невеликим пучком міцелію. Кальвація велетенська (Calvatia gigantea) значно більша, гладенька й біла, замолоду біла всередині; їстівна лише доти, доки внутрішня частина чисто біла.",
+      "notes": "Довга борозенчаста ніжкоподібна основа з білими міцеліальними тяжами разом із тонкою оболонкою, вкритою дрібними бурими лусочками, і темною внутрішньою частиною відрізняють його від Scleroderma citrinum. Його іноді плутають з їстівним дощовиком; якщо розрізати плодове тіло навпіл, темну глебу видно одразу. Більшість європейських знахідок припадає на період з липня до листопада.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "псевдодощовик бородавчастий"
+    },
+    "zh": {
+      "description": "子實體圓形、略扁，表面覆有細小的褐色鱗片，著生於一個細長、粗壯、具縱溝的柄狀基部上，基部末端有一簇白色菌絲索。生於闊葉林、公園及草地的地上，通常在櫟樹和山毛櫸附近的沙質或富含腐植質的土壤中。在歐洲常見且分布廣泛。",
+      "cap": "沒有菌蓋：子實體為圓形、常略扁的球體，直徑通常2–8 cm。外包被（包被）薄，厚僅0.5–1 mm，革質。初時淡黃色至紅褐色，老後較偏赭色；在較淡的底色上覆有細小、彼此分離、暗褐色而有稜角的鱗片，鱗片逐漸脫落，因此老的子實體幾乎平滑。成熟時包被在頂部不規則破裂，留下寬闊而參差的開口。",
+      "hymenium": "沒有菌褶或菌管：孢子在子實體內部的產孢體中形成。產孢體初時白色至奶油色且堅實，之後變為紫褐色至橄欖褐色並帶有細白脈紋，最後變成暗褐色粉狀的孢子團，從破裂的包被中散出。",
+      "stipe": "沒有真正的菌柄，但子實體基部延伸成由不孕組織構成的明顯柄狀部分（假柄）。假柄粗壯，白色至淡褐色，具縱溝，長度常與子實體的寬度相當，末端有一簇白色、根狀的菌絲索，將其固定於土中。",
+      "flesh": "鱗片下的薄皮層近白色，切開後可變為粉紅色至帶紅色。內部幼時堅實，不久即從中央向外變暗。氣味不明顯或略令人不快。",
+      "sporePrint": "孢子團暗褐色。孢子球形，不含紋飾時8–12 µm，表面覆有彼此分離、長約1–1.5 µm的刺，刺不相連成網。",
+      "habitat": "外生菌根真菌，主要與櫟樹和山毛櫸等闊葉樹共生。單生或小群生長於排水良好的沙質或富含腐植質的土壤上，見於闊葉林和混交林、林緣、公園、植有行道樹的路邊及草坡。7月至11月產生子實體，以9月和10月的紀錄最多。",
+      "uses": "有毒。誤食會引起胃腸道中毒，出現嘔吐和腹痛，有時伴有出汗、低血壓、眩暈和虛脫；症狀可在進食後30–45分鐘開始。在任何生長階段都不可食用。",
+      "confusion": "Scleroderma citrinum較大，包被堅硬而厚，龜裂成粗糙的黃褐色鱗片，幾乎沒有柄狀基部；其孢子由脊紋網相連。Scleroderma areolatum較小，基部短而具稜，鱗片細小暗色，每片鱗片周圍有一圈淡色環，如豹皮一般。網狀馬勃（Lycoperdon perlatum）包被柔軟而薄，覆有珍珠狀的尖刺，內部長時間保持白色，並從頂部單一小孔釋放孢子。鉛色灰球菌（Bovista plumbea）是一個小而平滑、白色至鉛灰色的球體，沒有柄狀基部，只靠一小簇菌絲附著。大馬勃（Calvatia gigantea）大得多，平滑而白色，幼時內部也是白色；只有在內部純白時才可食用。",
+      "notes": "帶有白色菌絲索的細長、具縱溝的柄狀基部，加上覆有細小褐色鱗片的薄包被和暗色內部，可將其與Scleroderma citrinum區分。有時會被誤認為可食的球形菇類；將子實體對半切開，即可立刻看到暗色的產孢體。歐洲的紀錄大多在7月至11月之間。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/5239959"
+      ],
+      "label": "多疣硬皮馬勃"
+    },
+    "zh-hans": {
+      "description": "子实体圆形、略扁，表面覆有细小的褐色鳞片，着生于一个细长、粗壮、具纵沟的柄状基部上，基部末端有一簇白色菌丝索。生于阔叶林、公园及草地的地上，通常在栎树和山毛榉附近的沙质或富含腐殖质的土壤中。在欧洲常见且分布广泛。",
+      "cap": "没有菌盖：子实体为圆形、常略扁的球体，直径通常2–8 cm。外包被（包被）薄，厚仅0.5–1 mm，革质。初时淡黄色至红褐色，老后较偏赭色；在较淡的底色上覆有细小、彼此分离、暗褐色而有棱角的鳞片，鳞片逐渐脱落，因此老的子实体几乎平滑。成熟时包被在顶部不规则破裂，留下宽阔而参差的开口。",
+      "hymenium": "没有菌褶或菌管：孢子在子实体内部的产孢体中形成。产孢体初时白色至奶油色且坚实，之后变为紫褐色至橄榄褐色并带有细白脉纹，最后变成暗褐色粉状的孢子团，从破裂的包被中散出。",
+      "stipe": "没有真正的菌柄，但子实体基部延伸成由不育组织构成的明显柄状部分（假柄）。假柄粗壮，白色至淡褐色，具纵沟，长度常与子实体的宽度相当，末端有一簇白色、根状的菌丝索，将其固定于土中。",
+      "flesh": "鳞片下的薄皮层近白色，切开后可变为粉红色至带红色。内部幼时坚实，不久即从中央向外变暗。气味不明显或略令人不快。",
+      "sporePrint": "孢子团暗褐色。孢子球形，不含纹饰时8–12 µm，表面覆有彼此分离、长约1–1.5 µm的刺，刺不相连成网。",
+      "habitat": "外生菌根真菌，主要与栎树和山毛榉等阔叶树共生。单生或小群生长于排水良好的沙质或富含腐殖质的土壤上，见于阔叶林和混交林、林缘、公园、种有行道树的路边及草坡。7月至11月产生子实体，以9月和10月的记录最多。",
+      "uses": "有毒。误食会引起胃肠道中毒，出现呕吐和腹痛，有时伴有出汗、低血压、眩晕和虚脱；症状可在进食后30–45分钟开始。在任何生长阶段都不可食用。",
+      "confusion": "Scleroderma citrinum较大，包被坚硬而厚，龟裂成粗糙的黄褐色鳞片，几乎没有柄状基部；其孢子由脊纹网相连。Scleroderma areolatum较小，基部短而具棱，鳞片细小暗色，每片鳞片周围有一圈淡色环，如豹皮一般。Lycoperdon perlatum包被柔软而薄，覆有珍珠状的尖刺，内部长时间保持白色，并从顶部单一小孔释放孢子。铅色灰球菌（Bovista plumbea）是一个小而平滑、白色至铅灰色的球体，没有柄状基部，只靠一小簇菌丝附着。Calvatia gigantea大得多，平滑而白色，幼时内部也是白色；只有在内部纯白时才可食用。",
+      "notes": "带有白色菌丝索的细长、具纵沟的柄状基部，加上覆有细小褐色鳞片的薄包被和暗色内部，可将其与Scleroderma citrinum区分。有时会被误认为可食的球形菇类；将子实体对半切开，即可立刻看到暗色的产孢体。欧洲的记录大多在7月至11月之间。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Lycoperdon verrucosum",
+      "author": "Bull.",
+      "year": 1791,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Scleroderma maculatum",
+      "author": "(Peck) Lloyd",
+      "year": 1920,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 325,
+  "citation": "Syn. meth. fung. (Göttingen) 1: 154 (1801)"
 }
 ];
