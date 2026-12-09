@@ -328401,5 +328401,1848 @@ export const CATALOG = [
   "reserved": false,
   "id": 325,
   "citation": "Syn. meth. fung. (Göttingen) 1: 154 (1801)"
+},
+{
+  "name": "Pholiota populnea",
+  "author": "(Pers.) Kuyper & Tjall.-Beuk.",
+  "family": "Strophariaceae",
+  "genus": "Pholiota",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Strophariaceae",
+    "Pholiota"
+  ],
+  "summary": [
+    "Agaricales",
+    "Strophariaceae",
+    "Pholiota"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "wood"
+  ],
+  "color": [
+    "white",
+    "brown"
+  ],
+  "capFrom": 5.0,
+  "capTo": 20.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 3.0,
+  "fruitingFrom": 9,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "šupinovka zhoubná",
+    "da": "poppel-kæmpeskælhat",
+    "de": "Pappel-Schüppling",
+    "en": "destructive pholiota",
+    "et": "haavamampel",
+    "fi": "poppelihelokka",
+    "fr": "pholiote destructrice",
+    "hu": "nyárfa-tőkegomba",
+    "ja": "キッコウスギタケ",
+    "lt": "gauruotoji skujagalvė",
+    "lv": "papeļu zvīņene",
+    "nl": "wollige bundelzwam",
+    "no": "ospeskjellsopp",
+    "pl": "łuskwiak topolowy",
+    "ru": "чешуйчатка разрушающая",
+    "sk": "šupinovka zhubná",
+    "sl": "topolov luskinar",
+    "sv": "poppeltofsskivling"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=103687",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=103687",
+      "https://api.gbif.org/v1/species/2534161",
+      "https://www.wikidata.org/wiki/Q263721",
+      "https://www.inaturalist.org/taxa/786894",
+      "https://en.wikipedia.org/wiki/Hemipholiota_populnea",
+      "https://de.wikipedia.org/wiki/Pappel-Sch%C3%BCppling",
+      "https://pl.wikipedia.org/wiki/%C5%81uskwiak_topolowy",
+      "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100266",
+      "https://www.gbif.org/species/2534161"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://www.gbif.org/species/2534161",
+      "https://www.wikidata.org/wiki/Q263721"
+    ],
+    "da": [
+      "https://www.gbif.org/species/8956668"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Pappel-Sch%C3%BCppling",
+      "https://www.gbif.org/species/2534161"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Haavamampel",
+      "https://www.wikidata.org/wiki/Q263721"
+    ],
+    "fa": [],
+    "fi": [
+      "https://www.gbif.org/species/8956668",
+      "https://www.wikidata.org/wiki/Q263721"
+    ],
+    "fr": [
+      "https://fr.wikipedia.org/wiki/Pholiote_destructrice",
+      "https://www.gbif.org/species/2534161"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Ny%C3%A1rfa-t%C5%91kegomba",
+      "https://www.wikidata.org/wiki/Q263721"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://www.gbif.org/species/2534161"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://www.inaturalist.org/taxa/786894"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Wollige_bundelzwam",
+      "https://www.gbif.org/species/2534161"
+    ],
+    "no": [
+      "https://www.gbif.org/species/8956668"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/%C5%81uskwiak_topolowy",
+      "https://www.wikidata.org/wiki/Q263721"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%88%D1%83%D0%B9%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%80%D0%B0%D0%B7%D1%80%D1%83%D1%88%D0%B0%D1%8E%D1%89%D0%B0%D1%8F",
+      "https://www.wikidata.org/wiki/Q263721"
+    ],
+    "sk": [
+      "https://www.gbif.org/species/2534161"
+    ],
+    "sl": [
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+      "https://www.inaturalist.org/taxa/786894"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Poppeltofsskivling",
+      "https://www.gbif.org/species/8956668"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-09",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_1.webp",
+      "author": "Maxim Shashkov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/9508406/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_2.webp",
+      "author": "Patrick Hacker",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/157513429/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/57592629/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_4.webp",
+      "author": "James Hardcastle",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/52754894/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_5.webp",
+      "author": "Boza48",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/619248925/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Pholiota_populnea_adrian_supplied.jpeg (from Adrian's ~/Downloads/Pholiota populnea.jpeg on the Mac, 745073 bytes, mtime 2026-12-09 09:46 CST), 1752×2336 RGB JPEG (3:4), SHA-256 ca968a5879298c75da07bd3c7996833d1371411af4dcd9e047127e5af94bcea7, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork (x 180–1581, y 175–2215) and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_1.webp",
+      "author": "Maxim Shashkov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/9508406/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_2.webp",
+      "author": "Patrick Hacker",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/157513429/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_3.webp",
+      "author": "Björn Sothmann",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/57592629/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_4.webp",
+      "author": "James Hardcastle",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/52754894/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Strophariaceae/Pholiota_populnea/Pholiota_populnea_5.webp",
+      "author": "Boza48",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/619248925/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر كبير ذو صفائح يحلّل الخشب، قبعته كريمية شاحبة إلى بنية مغرية فاتحة ومغطاة بحراشف صوفية كبيرة طرية مبيضّة، ويتدلى من حافتها بقايا قطنية من الغلاف. الساق الغليظة الهراوية مبيضّة وملساء فوق منطقة حلقية قطنية، وصوفية حرشفية تحتها. ينمو منفردًا أو في مجموعات صغيرة على خشب الحور الحي والميت، وغالبًا على الجروح والجذوع المقطوعة والأخشاب المنشورة. وهو شائع إلى حد ما وواسع الانتشار في أوروبا.",
+      "cap": "يبلغ عرض القبعة ٥–٢٠ سم، وتكون أولًا نصف كروية ثم محدبة وأخيرًا مسطحة مع حدبة عريضة منخفضة. لونها كريمي شاحب إلى بني مغري فاتح أو أصفر رمادي، ويغمق نحو المركز مع التقدم في العمر. سطحها جاف ومغطى بحراشف صوفية كبيرة مسطحة طرية مبيضّة تزول بسهولة بالفرك، لذلك قد تصبح القبعات المسنة شبه ملساء. تبقى الحافة ملتفة إلى الداخل مدة طويلة وتتدلى منها بقايا قطنية من الغلاف.",
+      "hymenium": "الصفائح متقاربة ومثلومة عند اتصالها بالساق. تكون أولًا مبيضّة إلى رمادية شاحبة، ثم تصبح بنية صدئية باهتة مع نضج الأبواغ، وحافتها أفتح لونًا ومهدبة تهديبًا دقيقًا.",
+      "stipe": "طول الساق ٣–١٠ سم وسمكها ١–٣ سم، وهي غليظة مصمتة هراوية الشكل ذات قاعدة منتفخة. فوق المنطقة الحلقية القطنية تكون مبيضّة وملساء، وتحتها مغطاة بحراشف صوفية طرية مبيضّة في أحزمة غير منتظمة. تصبح القاعدة مع العمر بنية مغرية إلى بنية داكنة.",
+      "flesh": "اللحم سميك متماسك مبيضّ، ويميل إلى البني في قاعدة الساق. طعمه مر ورائحته كريهة.",
+      "sporePrint": "طبعة الأبواغ بنية صدئية. الأبواغ ملساء إهليلجية، ٦–١٠ × ٥–٦ ميكرومتر.",
+      "habitat": "هو طفيلي ضعيف ورمّي محلّل للخشب، ينمو دائمًا تقريبًا على أشجار الحور (Populus) ومنها الحور الرجراج، ولا ينمو إلا أحيانًا على الصفصاف وغيره من الأشجار عريضة الأوراق. يدخل الأشجار الحية عبر الجروح ويواصل تحليل الخشب بعد موت الشجرة. تظهر أجسامه الثمرية منفردة أو في مجموعات صغيرة على الجذوع والجذوع المقطوعة والأخشاب الملقاة وأكوام الحطب في الغابات النهرية والحدائق العامة والطرق المشجرة ومزارع الحور. يثمر من سبتمبر إلى نوفمبر، وأكثر ما يكون في أكتوبر، وفي الطقس المعتدل حتى ديسمبر.",
+      "uses": "غير صالح للأكل. لحمه مر، ولذلك لا يُجمع للطعام.",
+      "confusion": "ينمو Pholiota squarrosa في عناقيد كثيفة عند قاعدة الأشجار الحية، وقبعته وساقه صفراء بلون القش ذات حراشف داكنة منتصبة مدببة، وهو سام. أما Pholiota aurivella فقبعته صفراء ذهبية إلى صفراء برتقالية، لزجة في الطقس الرطب، عليها حراشف مسطحة بنية صدئية متفرقة، وينمو في عناقيد عاليًا على جذوع الأشجار عريضة الأوراق الحية؛ وهو غير صالح للأكل. وينمو Pholiota lenta على الأرض بين فتات الأوراق أو على خشب مدفون، وقبعته لزجة جدًا مبيضّة إلى بلون الطين مع ندف مبيضّة من الغلاف على الحافة وساق نحيلة؛ وهو غير صالح للأكل. ويكوّن Pleurotus ostreatus قبعات رفّية بلا حراشف صوفية وبلا حلقة، صفائحها نازلة على ساق جانبية قصيرة وطبعة أبواغه بيضاء إلى ليلكية؛ وهو ممتاز للأكل بعد طهو جيد. وينمو Armillaria mellea في عناقيد كثيفة، وقبعته صفراء عسلية ذات حراشف داكنة دقيقة، وطبعة أبواغه بيضاء وحلقته غشائية؛ ولا يؤكل إلا بعد طهو جيد وهو سام نيئًا.",
+      "notes": "تميّزه معًا القبعة الشاحبة ذات الحراشف الصوفية الكبيرة الطرية البيضاء، والساق الغليظة الأشعث تحت المنطقة الحلقية، والأبواغ البنية الصدئية، والطعم المر، والنمو على الحور، غالبًا على سطح قطع الجذوع. تقع معظم السجلات الأوروبية بين سبتمبر ونوفمبر، وتبلغ ذروتها في أكتوبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Едра пластинчата гъба, която разгражда дървесина, с бледокремава до светло охристокафява гугла, покрита с едри, меки, белезникави вълнести люспи, и с памукообразни остатъци от було по ръба. Масивното, бухалковидно пънче над памукообразната пръстеновидна зона е белезникаво и гладко, а под нея е вълнесто-люспесто. Расте единично или на малки групи върху жива и мъртва дървесина на тополи, често по рани, отрязани пънове и нарязани трупи. В Европа е доста често срещана и широко разпространена.",
+      "cap": "Гуглата е 5–20 cm в диаметър, отначало полусферична, после изпъкнала и накрая разперена с широка, ниска гърбица. Тя е бледокремава до светло охристокафява или сивожълта, с възрастта към центъра по-тъмна. Повърхността е суха и покрита с едри, плоски, меки, белезникави вълнести люспи, които лесно се изтриват, така че старите гугли може да станат почти гладки. Ръбът дълго остава подвит и по него висят памукообразни остатъци от було.",
+      "hymenium": "Пластинките са гъсти и при пънчето изрязани. Отначало са белезникави до бледо сивкави, а със зреенето на спорите стават матово ръждивокафяви, с по-светъл, фино ресничест ръб.",
+      "stipe": "Пънчето е дълго 3–10 cm и дебело 1–3 cm, масивно, плътно и бухалковидно, с удебелена основа. Над памукообразната пръстеновидна зона е белезникаво и гладко, а под нея е покрито с меки, белезникави вълнести люспи в неправилни пояси. Основата с възрастта става охристокафява до тъмнокафява.",
+      "flesh": "Месото е дебело, плътно и белезникаво, в основата на пънчето кафеникаво. Вкусът е горчив, а миризмата неприятна.",
+      "sporePrint": "Споровият отпечатък е ръждивокафяв. Спорите са гладки, елипсоидни, 6–10 × 5–6 µm.",
+      "habitat": "Слаб паразит и сапротроф, който разгражда дървесина, почти винаги по тополи (Populus), включително трепетлика, и само понякога по върби и други широколистни дървета. Прониква в живите дървета през рани и продължава да разгражда дървесината и след като дървото загине. Плодните тела се появяват единично или на малки групи по стъбла, отрязани пънове, повалени трупи и купчини дърва в крайречни гори, паркове, алеи и тополови насаждения. Плододава от септември до ноември, най-често през октомври, а при меко време и до декември.",
+      "uses": "Неядлива. Месото е горчиво, затова не се събира за храна.",
+      "confusion": "Pholiota squarrosa расте на гъсти туфи в основата на живи дървета, гуглата и пънчето ѝ са сламеножълти с тъмни, щръкнали, заострени люспи и е отровна. Слизестата люспеница (Pholiota aurivella) има златистожълта до оранжевожълта гугла, лигава при влажно време, с разпръснати плоски ръждивокафяви люспи, и расте на туфи високо по стъблата на живи широколистни дървета; тя е неядлива. Pholiota lenta расте на почвата сред листната постилка или върху заровена дървесина и има много лигава, белезникава до глинеста гугла с белезникави люспици от було по ръба и тънко пънче; тя е неядлива. Кладницата (Pleurotus ostreatus) образува конзоловидни гугли без вълнести люспи и без пръстен, с пластинки, които се спускат по късо странично пънче, и бял до люляков споров отпечатък; след щателна топлинна обработка е отлична ядлива гъба. Обикновената пънчушка (Armillaria mellea) расте на гъсти туфи и има медено-жълта гугла с фини тъмни люспици, бял споров отпечатък и ципест пръстен; ядлива е само след щателна топлинна обработка, а сурова е отровна.",
+      "notes": "Бледата гугла с едри, меки, бели вълнести люспи, масивното пънче, рошаво под пръстеновидната зона, ръждивокафявите спори, горчивият вкус и растежът по топола, често по среза на трупите, заедно я отличават. Повечето европейски находки са от септември до ноември, с връх през октомври.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Velká dřevokazná lupenatá houba se světle krémovým až světle okrově hnědým kloboukem pokrytým velkými, měkkými, bělavými vlnatými šupinami a s vatovitými zbytky plachetky na okraji. Mohutný, kyjovitý třeň je nad vatovitou prstenovou zónou bělavý a hladký, pod ní vlnatě šupinatý. Roste jednotlivě nebo v malých skupinách na živém i odumřelém dřevě topolů, často na ranách, pařezech a řezaných kmenech. V Evropě je poměrně hojná a rozšířená.",
+      "cap": "Klobouk má průměr 5–20 cm, nejprve je polokulovitý, pak klenutý a nakonec rozložený se širokým, nízkým hrbolem. Je světle krémový až světle okrově hnědý nebo šedožlutý, stářím ve středu tmavší. Povrch je suchý a pokrytý velkými, plochými, měkkými, bělavými vlnatými šupinami, které se snadno stírají, takže staré klobouky mohou být téměř hladké. Okraj zůstává dlouho podvinutý a visí z něj vatovité zbytky plachetky.",
+      "hymenium": "Lupeny jsou husté a u třeně vykrojené. Nejprve jsou bělavé až světle šedavé, se zráním výtrusů se barví matně rezavě hnědě a ostří mají světlejší, jemně třásnité.",
+      "stipe": "Třeň je 3–10 cm dlouhý a 1–3 cm silný, mohutný, plný a kyjovitý se ztlustlou bází. Nad vatovitou prstenovou zónou je bělavý a hladký, pod ní je pokrytý měkkými, bělavými vlnatými šupinami v nepravidelných pásech. Báze stářím okrově hnědne až tmavě hnědne.",
+      "flesh": "Dužnina je silná, pevná a bělavá, v bázi třeně nahnědlá. Chuť je hořká a vůně nepříjemná.",
+      "sporePrint": "Výtrusný prach je rezavě hnědý. Výtrusy jsou hladké, elipsoidní, 6–10 × 5–6 µm.",
+      "habitat": "Je to slabý parazit a dřevokazný saprotrof, téměř vždy na topolech (Populus) včetně osiky, jen zřídka na vrbách a jiných listnatých dřevinách. Do živých stromů proniká ranami a po odumření stromu dřevo dále rozkládá. Plodnice tvoří jednotlivě nebo v malých skupinách na kmenech, pařezech, skácených kmenech a hromadách dřeva v lužních lesích, parcích, alejích a plantážích. Plodnice se objevují od září do listopadu, nejčastěji v říjnu, a za mírného počasí až do prosince.",
+      "uses": "Nejedlá. Dužnina je hořká, proto se ke konzumaci nesbírá.",
+      "confusion": "Šupinovka kostrbatá (Pholiota squarrosa) roste v hustých trsech u báze živých stromů, klobouk i třeň má slámově žluté s tmavými, odstávajícími, špičatými šupinami a je jedovatá. Šupinovka zlatozávojná (Pholiota aurivella) má zlatožlutý až oranžově žlutý klobouk, za vlhka slizký, s roztroušenými plochými rezavě hnědými šupinami, a roste v trsech vysoko na kmenech živých listnáčů; je nejedlá. Šupinovka šedohlínová (Pholiota lenta) roste na zemi v opadu nebo na zahrabaném dřevě, má velmi slizký bělavý až hlinitě zbarvený klobouk s bělavými zbytky plachetky na okraji a štíhlý třeň; je nejedlá. Hlíva ústřičná (Pleurotus ostreatus) tvoří policovité klobouky bez vlnatých šupin a bez prstenu, s lupeny sbíhajícími na krátký boční třeň a s bílým až nafialovělým výtrusným prachem; po důkladné tepelné úpravě je výborná jedlá houba. Václavka obecná (Armillaria mellea) roste v hustých trsech, má medově žlutý klobouk s jemnými tmavými šupinkami, bílý výtrusný prach a blanitý prsten; jedlá je jen po důkladné tepelné úpravě a syrová je jedovatá.",
+      "notes": "Světlý klobouk s velkými, měkkými, bílými vlnatými šupinami, mohutný třeň pod prstenovou zónou střapatý, rezavě hnědé výtrusy, hořká chuť a růst na topolu, často na řezné ploše kmenů, ji společně spolehlivě odlišují. Většina evropských nálezů pochází ze září až listopadu s vrcholem v říjnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2534161",
+        "https://www.wikidata.org/wiki/Q263721"
+      ],
+      "label": "šupinovka zhoubná"
+    },
+    "da": {
+      "description": "En stor, vednedbrydende bladhat med bleg cremefarvet til lyst okkerbrun hat, der er dækket af store, bløde, hvidlige uldne skæl og har vattede sløraffrester i randen. Den kraftige, køllede stok er hvidlig og glat over en vattet ringzone og ulden-skællet under den. Den vokser enkeltvis eller i små grupper på levende og dødt poppeltræ, ofte på sår, snitflader af stubbe og savede stammer. I Europa er den ret almindelig og vidt udbredt.",
+      "cap": "Hatten er 5–20 cm bred, først halvkugleformet, siden hvælvet og til sidst udfladet med en bred, lav pukkel. Den er bleg cremefarvet til lyst okkerbrun eller grågul og bliver med alderen mørkere mod midten. Overfladen er tør og dækket af store, flade, bløde, hvidlige uldne skæl, der let gnides af, så gamle hatte kan blive næsten glatte. Randen forbliver længe indrullet og er behængt med vattede sløraffrester.",
+      "hymenium": "Lamellerne står tæt og er udrandede ved stokken. De er først hvidlige til blegt grålige og bliver mat rustbrune, efterhånden som sporerne modnes, med en lysere, fint frynset æg.",
+      "stipe": "Stokken er 3–10 cm lang og 1–3 cm tyk, kraftig, fyldt og køllet med opsvulmet basis. Over den vattede ringzone er den hvidlig og glat, under den dækket af bløde, hvidlige uldne skæl i uregelmæssige bælter. Basis bliver med alderen okkerbrun til mørkebrun.",
+      "flesh": "Kødet er tykt, fast og hvidligt, brunligt i stokbasis. Smagen er bitter og lugten ubehagelig.",
+      "sporePrint": "Sporepulveret er rustbrunt. Sporerne er glatte og ellipsoide, 6–10 × 5–6 µm.",
+      "habitat": "Den er en svækkelsesparasit og vednedbrydende saprotrof, næsten altid på poppel (Populus), også bævreasp, og kun lejlighedsvis på pil og andre løvtræer. Den trænger ind i levende træer gennem sår og fortsætter med at nedbryde veddet, efter at træet er dødt. Frugtlegemerne kommer enkeltvis eller i små grupper på stammer, stubbe, fældede stammer og stablet tømmer i ådalsskove, parker, alléer og poppelplantager. Den sætter frugtlegemer fra september til november, oftest i oktober, og i mildt vejr helt ind i december.",
+      "uses": "Uspiselig. Kødet er bittert, så den indsamles ikke til mad.",
+      "confusion": "Krumskællet skælhat (Pholiota squarrosa) vokser i tætte knipper ved foden af levende træer, har strågul hat og stok med mørke, opstående, spidse skæl og er giftig. Pholiota aurivella har en guldgul til orangegul hat, der er slimet i fugtigt vejr, med spredte flade rustbrune skæl, og vokser i knipper højt oppe på stammer af levende løvtræer; den er uspiselig. Løv-skælhat (Pholiota lenta) vokser på jorden i løvførnen eller på nedgravet ved og har en meget slimet, hvidlig til lerfarvet hat med hvidlige slørfnug i randen og en slank stok; den er uspiselig. Almindelig østershat (Pleurotus ostreatus) danner konsolformede hatte uden uldne skæl og uden ring, med lameller der løber ned ad en kort, sidestillet stok, og hvidt til lilla sporepulver; grundigt tilberedt er den en fremragende spisesvamp. Ægte honningsvamp (Armillaria mellea) vokser i tætte knipper og har en honninggul hat med fine mørke skæl, hvidt sporepulver og en hindeagtig ring; den er kun spiselig efter grundig tilberedning og er giftig rå.",
+      "notes": "Den blege hat med store, bløde, hvide uldne skæl, den kraftige stok, der er laset under ringzonen, de rustbrune sporer, den bitre smag og væksten på poppel, ofte på snitfladen af stammer, kendetegner den tilsammen. De fleste europæiske fund er fra september til november, med en top i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8956668"
+      ],
+      "label": "poppel-kæmpeskælhat"
+    },
+    "de": {
+      "description": "Ein großer, holzzersetzender Lamellenpilz mit blass cremefarbenem bis hell ockerbraunem Hut, der mit großen, weichen, weißlichen wolligen Schuppen bedeckt ist und am Rand watteartige Velumreste trägt. Der kräftige, keulenförmige Stiel ist oberhalb einer watteartigen Ringzone weißlich und glatt, darunter wollig-schuppig. Er wächst einzeln oder in kleinen Gruppen an lebendem und totem Pappelholz, oft an Wunden, Schnittflächen von Stümpfen und gesägten Stämmen. In Europa ist er ziemlich häufig und weit verbreitet.",
+      "cap": "Der Hut misst 5–20 cm, ist zuerst halbkugelig, dann gewölbt und schließlich verflacht mit einem breiten, niedrigen Buckel. Er ist blass cremefarben bis hell ockerbraun oder graugelb und wird im Alter zur Mitte hin dunkler. Die Oberfläche ist trocken und mit großen, flachen, weichen, weißlichen wolligen Schuppen bedeckt, die sich leicht abwischen lassen, sodass alte Hüte fast glatt werden können. Der Rand bleibt lange eingerollt und ist mit watteartigen Velumresten behangen.",
+      "hymenium": "Die Lamellen stehen gedrängt und sind am Stiel ausgebuchtet angewachsen. Sie sind zuerst weißlich bis blass gräulich und werden mit reifenden Sporen matt rostbraun, mit hellerer, fein bewimperter Schneide.",
+      "stipe": "Der Stiel ist 3–10 cm lang und 1–3 cm dick, kräftig, voll und keulenförmig mit verdickter Basis. Oberhalb der watteartigen Ringzone ist er weißlich und glatt, darunter mit weichen, weißlichen wolligen Schuppen in unregelmäßigen Bändern besetzt. Die Basis wird im Alter ockerbraun bis dunkelbraun.",
+      "flesh": "Das Fleisch ist dick, fest und weißlich, in der Stielbasis bräunlich. Der Geschmack ist bitter, der Geruch unangenehm.",
+      "sporePrint": "Das Sporenpulver ist rostbraun. Die Sporen sind glatt und ellipsoid, 6–10 × 5–6 µm.",
+      "habitat": "Er ist ein Schwächeparasit und holzzersetzender Saprobiont, fast immer an Pappeln (Populus) einschließlich der Zitterpappel und nur gelegentlich an Weiden und anderen Laubbäumen. Er dringt durch Wunden in lebende Bäume ein und zersetzt das Holz auch nach dem Absterben des Baumes weiter. Die Fruchtkörper erscheinen einzeln oder in kleinen Gruppen an Stämmen, Stümpfen, gefällten Stämmen und Holzstapeln in Auwäldern, Parks, Alleen und Pappelpflanzungen, von September bis November, am häufigsten im Oktober und bei milder Witterung bis in den Dezember.",
+      "uses": "Kein Speisepilz. Das Fleisch ist bitter, deshalb wird er nicht zum Essen gesammelt.",
+      "confusion": "Der Sparrige Schüppling (Pholiota squarrosa) wächst in dichten Büscheln am Fuß lebender Bäume, hat einen strohgelben Hut und Stiel mit dunklen, abstehenden, spitzen Schuppen und ist giftig. Der Goldfell-Schüppling (Pholiota aurivella) hat einen goldgelben bis orangegelben, bei Feuchtigkeit schleimigen Hut mit verstreuten flachen rostbraunen Schuppen und wächst büschelig hoch an Stämmen lebender Laubbäume; er ist ungenießbar. Der Tonweiße Schüppling (Pholiota lenta) wächst am Boden in der Laubstreu oder an vergrabenem Holz und hat einen sehr schleimigen, weißlichen bis tonfarbenen Hut mit weißlichen Velumflocken am Rand und einen schlanken Stiel; er ist ungenießbar. Der Austern-Seitling (Pleurotus ostreatus) bildet konsolenförmige Hüte ohne wollige Schuppen und ohne Ring, mit Lamellen, die an einem kurzen, seitlichen Stiel herablaufen, und weißem bis lila Sporenpulver; gründlich gegart ist er ein hervorragender Speisepilz. Der Honiggelbe Hallimasch (Armillaria mellea) wächst in dichten Büscheln und hat einen honiggelben Hut mit feinen dunklen Schüppchen, weißes Sporenpulver und einen häutigen Ring; er ist nur gründlich gegart essbar und roh giftig.",
+      "notes": "Der blasse Hut mit großen, weichen, weißen wolligen Schuppen, der kräftige, unterhalb der Ringzone zottige Stiel, die rostbraunen Sporen, der bittere Geschmack und das Wachstum an Pappel, oft an Schnittflächen von Stämmen, kennzeichnen ihn zusammen. Die meisten europäischen Funde stammen aus September bis November, mit einem Höhepunkt im Oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Pappel-Sch%C3%BCppling",
+        "https://www.gbif.org/species/2534161"
+      ],
+      "label": "Pappel-Schüppling"
+    },
+    "en": {
+      "description": "A large wood-decaying gilled mushroom with a pale cream to light ochre-brown cap covered in big, soft, whitish woolly scales and hung with cottony veil remnants at the margin. The stout, club-shaped stem is whitish and smooth above a cottony ring zone and woolly-scaly below it. It grows singly or in small groups on living and dead poplar wood, often on wounds, cut stumps and sawn logs. It is fairly common and widespread in Europe.",
+      "cap": "The cap is 5–20 cm across, hemispherical at first, then convex and finally flattened with a broad, low hump. It is pale cream to light ochre-brown or greyish yellow and becomes darker towards the centre with age. The surface is dry and covered with large, flat, soft, whitish woolly scales that rub off easily, so old caps can become almost smooth. The margin stays inrolled for a long time and is hung with cottony veil remnants.",
+      "hymenium": "The gills are crowded and notched where they meet the stem. They are whitish to pale greyish at first and turn dull rusty brown as the spores ripen, with a paler, finely fringed edge.",
+      "stipe": "The stem is 3–10 cm long and 1–3 cm thick, stout, solid and club-shaped with a swollen base. Above the cottony ring zone it is whitish and smooth; below it, it is covered with soft, whitish woolly scales in irregular bands. The base becomes ochre-brown to dark brown with age.",
+      "flesh": "The flesh is thick, firm and whitish, turning brownish in the stem base. The taste is bitter and the smell is unpleasant.",
+      "sporePrint": "The spore print is rusty brown. The spores are smooth and ellipsoid, 6–10 × 5–6 µm.",
+      "habitat": "It is a weak parasite and a wood-decaying saprotroph, almost always on poplars (Populus), including aspen, and only occasionally on willows and other broadleaved trees. It enters living trees through wounds and goes on decaying the wood after the tree dies. It fruits singly or in small groups on trunks, cut stumps, felled logs and stacked timber in riverside woods, parks, avenues and plantations. It fruits from September to November, most often in October, and in mild weather into December.",
+      "uses": "Inedible. The flesh is bitter, so it is not collected for eating.",
+      "confusion": "Pholiota squarrosa grows in dense tufts at the base of living trees; its cap and stem are straw-yellow with dark, upturned, pointed scales, and it is poisonous. Pholiota aurivella has a golden yellow to orange-yellow cap that is slimy in wet weather, with scattered flat rusty brown scales, and grows in clusters high on living broadleaved trunks; it is inedible. Pholiota lenta grows on the ground among leaf litter or on buried wood and has a very slimy whitish to clay-coloured cap with whitish veil flecks at the margin and a slender stem; it is inedible. Pleurotus ostreatus forms shelf-like caps without woolly scales or a ring, with gills running down a short side stem and a white to lilac spore print; it is a choice edible after thorough cooking. Armillaria mellea grows in dense clusters and has a honey-yellow cap with fine dark scales, a white spore print and a membranous ring; it is edible only after thorough cooking and is poisonous raw.",
+      "notes": "The pale cap with large, soft, white woolly scales, the stout stem that is shaggy below the ring zone, the rusty brown spores, the bitter taste and growth on poplar, often on the cut ends of logs, together identify it. Most European records fall between September and November, with a peak in October.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=103687",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=103687",
+        "https://api.gbif.org/v1/species/2534161",
+        "https://www.wikidata.org/wiki/Q263721",
+        "https://www.inaturalist.org/taxa/786894",
+        "https://en.wikipedia.org/wiki/Hemipholiota_populnea",
+        "https://de.wikipedia.org/wiki/Pappel-Sch%C3%BCppling",
+        "https://pl.wikipedia.org/wiki/%C5%81uskwiak_topolowy",
+        "https://mushrooms.linnaeus.naturalis.nl/linnaeus_ng/app/views/species/taxon.php?id=100266",
+        "https://www.gbif.org/species/2534161"
+      ],
+      "label": "destructive pholiota"
+    },
+    "es": {
+      "description": "Una seta grande de láminas que descompone la madera, con el sombrero crema pálido a pardo ocráceo claro cubierto de grandes escamas lanosas, blandas y blanquecinas, y con restos algodonosos de velo colgando del margen. El pie, robusto y claviforme, es blanquecino y liso por encima de una zona anular algodonosa y lanoso-escamoso por debajo. Crece solitaria o en pequeños grupos sobre madera viva y muerta de chopos, a menudo en heridas, tocones cortados y troncos aserrados. En Europa es bastante común y está ampliamente distribuida.",
+      "cap": "El sombrero mide 5–20 cm, primero hemisférico, luego convexo y finalmente aplanado con un mamelón ancho y bajo. Es crema pálido a pardo ocráceo claro o amarillo grisáceo y se oscurece hacia el centro con la edad. La superficie es seca y está cubierta de grandes escamas lanosas, planas, blandas y blanquecinas que se desprenden con facilidad, por lo que los sombreros viejos pueden quedar casi lisos. El margen permanece enrollado mucho tiempo y lleva restos algodonosos de velo.",
+      "hymenium": "Las láminas son apretadas y escotadas junto al pie. Al principio son blanquecinas a grisáceas pálidas y se vuelven pardo herrumbre mate a medida que maduran las esporas, con la arista más pálida y finamente flecosa.",
+      "stipe": "El pie mide 3–10 cm de largo y 1–3 cm de grosor; es robusto, macizo y claviforme, con la base engrosada. Por encima de la zona anular algodonosa es blanquecino y liso; por debajo está cubierto de escamas lanosas, blandas y blanquecinas dispuestas en bandas irregulares. La base se vuelve pardo ocrácea a pardo oscura con la edad.",
+      "flesh": "La carne es gruesa, firme y blanquecina, parduzca en la base del pie. El sabor es amargo y el olor desagradable.",
+      "sporePrint": "La esporada es pardo herrumbre. Las esporas son lisas y elipsoidales, de 6–10 × 5–6 µm.",
+      "habitat": "Es un parásito débil y un saprótrofo descomponedor de la madera, casi siempre sobre chopos y álamos (Populus), incluido el álamo temblón, y solo ocasionalmente sobre sauces y otros árboles de hoja ancha. Penetra en los árboles vivos por heridas y sigue descomponiendo la madera después de que el árbol muere. Fructifica solitaria o en pequeños grupos sobre troncos, tocones cortados, troncos talados y pilas de madera en sotos ribereños, parques, avenidas y choperas. Aparece de septiembre a noviembre, sobre todo en octubre, y con tiempo suave hasta diciembre.",
+      "uses": "No comestible. La carne es amarga, por lo que no se recolecta para el consumo.",
+      "confusion": "La foliota escamosa (Pholiota squarrosa) crece en matas densas en la base de árboles vivos; su sombrero y su pie son amarillo pajizo con escamas oscuras, levantadas y puntiagudas, y es tóxica. La foliota dorada (Pholiota aurivella) tiene el sombrero amarillo dorado a amarillo anaranjado, viscoso con tiempo húmedo, con escamas planas pardo herrumbre dispersas, y crece en matas a gran altura sobre troncos de frondosas vivas; no es comestible. La foliota flexible (Pholiota lenta) crece en el suelo entre la hojarasca o sobre madera enterrada y tiene el sombrero muy viscoso, blanquecino a color arcilla, con copos blanquecinos de velo en el margen y un pie esbelto; no es comestible. La seta de ostra (Pleurotus ostreatus) forma sombreros en repisa sin escamas lanosas ni anillo, con láminas decurrentes sobre un pie lateral corto y esporada blanca a lila; bien cocinada es un excelente comestible. La seta de miel (Armillaria mellea) crece en matas densas y tiene el sombrero amarillo miel con finas escamas oscuras, esporada blanca y un anillo membranoso; solo es comestible tras una cocción completa y es tóxica en crudo.",
+      "notes": "El sombrero pálido con grandes escamas lanosas, blandas y blancas, el pie robusto y peludo por debajo de la zona anular, las esporas pardo herrumbre, el sabor amargo y el crecimiento sobre chopo, a menudo en la cara de corte de los troncos, la identifican en conjunto. La mayoría de los registros europeos se sitúan entre septiembre y noviembre, con un máximo en octubre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Suur puitlagundav lehikseen, mille kahvatu kreemikas kuni hele ookerpruun kübar on kaetud suurte, pehmete, valkjate villaste soomustega ning mille servas ripuvad vatitaolised loori jäänused. Jäme nuijataoline jalg on vatitaolisest rõngavööndist ülalpool valkjas ja sile, allpool villaselt soomuseline. Ta kasvab üksikult või väikeste rühmadena elusal ja surnud paplipuidul, sageli haavadel, kändude lõikepindadel ja saetud tüvedel. Euroopas on ta üsna sage ja laialt levinud.",
+      "cap": "Kübar on 5–20 cm lai, algul poolkerajas, seejärel kumer ja lõpuks lame laia madala küüruga. Ta on kahvatu kreemikas kuni hele ookerpruun või hallikaskollane ning muutub vananedes keskelt tumedamaks. Pind on kuiv ja kaetud suurte, lamedate, pehmete, valkjate villaste soomustega, mis hõõruvad kergesti maha, nii et vanad kübarad võivad muutuda peaaegu siledaks. Serv jääb kauaks sissekeeratuks ja sellelt ripuvad vatitaolised loori jäänused.",
+      "hymenium": "Eoslehed on tihedad ja jala juures väljalõikega. Algul on nad valkjad kuni kahvatult hallikad ning muutuvad eoste valmides tuhmilt roostepruuniks, tera on heledam ja peenelt ripsmeline.",
+      "stipe": "Jalg on 3–10 cm pikk ja 1–3 cm jäme, tugev, täidisega ja nuijajas paksenenud alusega. Vatitaolisest rõngavööndist ülalpool on ta valkjas ja sile, allpool kaetud pehmete, valkjate villaste soomustega ebakorrapäraste vöödena. Alus muutub vananedes ookerpruuniks kuni tumepruuniks.",
+      "flesh": "Viljaliha on paks, tihke ja valkjas, jala aluses pruunikas. Maitse on mõru ja lõhn ebameeldiv.",
+      "sporePrint": "Eoslade on roostepruun. Eosed on siledad ja ellipsoidsed, 6–10 × 5–6 µm.",
+      "habitat": "Ta on nõrkusparasiit ja puitlagundav saprotroof, peaaegu alati paplitel (Populus), sealhulgas haaval, ning vaid aeg-ajalt pajudel ja teistel lehtpuudel. Ta tungib elusatesse puudesse haavade kaudu ja lagundab puitu edasi ka pärast puu surma. Viljakehad kasvavad üksikult või väikeste rühmadena tüvedel, kändudel, langetatud tüvedel ja puiduvirnadel jõeäärsetes metsades, parkides, alleedel ja papliistandustes. Viljakehi moodustab ta septembrist novembrini, kõige sagedamini oktoobris, ja pehme ilmaga kuni detsembrini.",
+      "uses": "Mittesöödav. Viljaliha on mõru, seega teda toiduks ei korjata.",
+      "confusion": "Soomusmampel (Pholiota squarrosa) kasvab tihedates kogumikes elusate puude tüvejalal, tema kübar ja jalg on õlgkollased tumedate, püstiste, teravate soomustega ning ta on mürgine. Roostekollane mampel (Pholiota aurivella) on kuldkollase kuni oranžikaskollase, niiske ilmaga limase kübaraga, millel on hajusalt lamedaid roostepruune soomuseid, ning kasvab kogumikena kõrgel elusate lehtpuude tüvedel; ta on mittesöödav. Valkjas mampel (Pholiota lenta) kasvab maapinnal lehevarisel või mattunud puidul ning tal on väga limane valkjas kuni savikarva kübar, mille servas on valkjad loorihelbed, ja sale jalg; ta on mittesöödav. Austerservik (Pleurotus ostreatus) moodustab konsoolitaolisi kübaraid ilma villaste soomuste ja rõngata, eoslehed laskuvad lühikesele külgmisele jalale ning eoslade on valge kuni lilla; põhjalikult kuumtöödeldult on ta väga hea söögiseen. Harilik külmaseen (Armillaria mellea) kasvab tihedates kogumikes, tal on meekollane kübar peente tumedate soomustega, valge eoslade ja kilejas rõngas; ta on söödav ainult põhjaliku kuumtöötluse järel ja toorelt mürgine.",
+      "notes": "Kahvatu kübar suurte, pehmete, valgete villaste soomustega, tugev jalg, mis on rõngavööndist allpool narmendav, roostepruunid eosed, mõru maitse ja kasv paplil, sageli tüvede lõikepinnal, iseloomustavad teda koos. Enamik Euroopa leide pärineb septembrist novembrini, tipuga oktoobris.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Haavamampel",
+        "https://www.wikidata.org/wiki/Q263721"
+      ],
+      "label": "haavamampel"
+    },
+    "fa": {
+      "description": "قارچی بزرگ و تیغه‌دار که چوب را تجزیه می‌کند، با کلاهکی کرم کم‌رنگ تا قهوه‌ای اُخرایی روشن که با فلس‌های پشمی درشت، نرم و سفیدفام پوشیده شده و از لبه‌اش بقایای پنبه‌مانند پرده آویزان است. پایه ستبر و گرزی‌شکل بالای یک ناحیه حلقه‌ای پنبه‌مانند سفیدفام و صاف و زیر آن پشمی‌فلس‌دار است. به‌صورت تکی یا در گروه‌های کوچک روی چوب زنده و مرده صنوبرها، اغلب روی زخم‌ها، کنده‌های بریده و تنه‌های اره‌شده می‌روید. در اروپا نسبتاً رایج و گسترده است.",
+      "cap": "کلاهک ۵–۲۰ سانتی‌متر پهنا دارد؛ ابتدا نیم‌کره‌ای، سپس محدب و سرانجام پهن با برآمدگی پهن و کوتاه است. رنگ آن کرم کم‌رنگ تا قهوه‌ای اُخرایی روشن یا زرد خاکستری است و با افزایش سن به سمت مرکز تیره‌تر می‌شود. سطح آن خشک و با فلس‌های پشمی درشت، تخت، نرم و سفیدفام پوشیده است که به‌آسانی پاک می‌شوند، از این رو کلاهک‌های پیر ممکن است تقریباً صاف شوند. لبه مدت‌ها به درون پیچیده می‌ماند و بقایای پنبه‌مانند پرده از آن آویزان است.",
+      "hymenium": "تیغه‌ها فشرده‌اند و در محل اتصال به پایه بریدگی دارند. ابتدا سفیدفام تا خاکستری کم‌رنگ‌اند و با رسیدن هاگ‌ها قهوه‌ای زنگاری مات می‌شوند و لبه‌شان روشن‌تر و ریزریشه‌دار است.",
+      "stipe": "پایه ۳–۱۰ سانتی‌متر طول و ۱–۳ سانتی‌متر ضخامت دارد؛ ستبر، توپُر و گرزی‌شکل با قاعده‌ای متورم است. بالای ناحیه حلقه‌ای پنبه‌مانند سفیدفام و صاف است و زیر آن با فلس‌های پشمی نرم و سفیدفام در نوارهای نامنظم پوشیده شده است. قاعده با افزایش سن قهوه‌ای اُخرایی تا قهوه‌ای تیره می‌شود.",
+      "flesh": "گوشت ضخیم، سفت و سفیدفام است و در قاعده پایه قهوه‌ای‌فام می‌شود. مزه تلخ و بو ناخوشایند است.",
+      "sporePrint": "اثر هاگ قهوه‌ای زنگاری است. هاگ‌ها صاف و بیضوی‌اند، ۶–۱۰ × ۵–۶ میکرومتر.",
+      "habitat": "انگلی ضعیف و ساپروتروفی تجزیه‌کننده چوب است که تقریباً همیشه روی صنوبرها (Populus)، از جمله صنوبر لرزان، و تنها گاهی روی بیدها و دیگر درختان پهن‌برگ می‌روید. از راه زخم‌ها وارد درختان زنده می‌شود و پس از مرگ درخت نیز به تجزیه چوب ادامه می‌دهد. اندام‌های بارده به‌صورت تکی یا در گروه‌های کوچک روی تنه‌ها، کنده‌های بریده، تنه‌های افتاده و توده‌های هیزم در جنگل‌های کنار رودخانه، پارک‌ها، خیابان‌های درختکاری‌شده و صنوبرکاری‌ها ظاهر می‌شوند. از سپتامبر تا نوامبر، بیشتر در اکتبر، و در هوای ملایم تا دسامبر میوه می‌دهد.",
+      "uses": "غیرخوراکی. گوشت آن تلخ است، از این رو برای خوردن جمع‌آوری نمی‌شود.",
+      "confusion": "Pholiota squarrosa در دسته‌های انبوه در پای درختان زنده می‌روید؛ کلاهک و پایه‌اش زرد کاهی با فلس‌های تیره، برگشته و نوک‌تیز است و سمی است. Pholiota aurivella کلاهکی زرد طلایی تا زرد نارنجی دارد که در هوای مرطوب لزج است و فلس‌های تخت قهوه‌ای زنگاری پراکنده دارد، و در دسته‌هایی بالا روی تنه درختان پهن‌برگ زنده می‌روید؛ غیرخوراکی است. Pholiota lenta روی زمین در میان برگ‌ریزه یا روی چوب مدفون می‌روید و کلاهکی بسیار لزج، سفیدفام تا رنگ رُسی با پرزهای سفیدفام پرده در لبه و پایه‌ای باریک دارد؛ غیرخوراکی است. Pleurotus ostreatus کلاهک‌های طاقچه‌ای بدون فلس پشمی و بدون حلقه می‌سازد، با تیغه‌هایی که روی پایه کوتاه کناری پایین می‌روند و اثر هاگ سفید تا یاسی؛ پس از پخت کامل عالی برای خوردن است. Armillaria mellea در دسته‌های انبوه می‌روید و کلاهکی زرد عسلی با فلس‌های ریز تیره، اثر هاگ سفید و حلقه‌ای غشایی دارد؛ فقط پس از پخت کامل خوراکی است و خام آن سمی است.",
+      "notes": "کلاهک کم‌رنگ با فلس‌های پشمی درشت، نرم و سفید، پایه ستبر که زیر ناحیه حلقه‌ای ژولیده است، هاگ‌های قهوه‌ای زنگاری، مزه تلخ و رویش روی صنوبر، اغلب روی سطح برش تنه‌ها، با هم آن را مشخص می‌کنند. بیشتر ثبت‌های اروپایی میان سپتامبر و نوامبر است و اوج آن در اکتبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Suuri, puuta lahottava helttasieni, jonka vaalean kermanvärinen tai vaalean okranruskea lakki on suurten, pehmeiden, valkeahkojen villaisten suomujen peittämä ja jonka reunasta riippuu vanumaisia verhon jäänteitä. Tukeva, nuijamainen jalka on vanumaisen rengasvyöhykkeen yläpuolella valkeahko ja sileä ja sen alapuolella villaisen suomuinen. Se kasvaa yksittäin tai pieninä ryhminä elävällä ja kuolleella poppelipuulla, usein haavoissa, kantojen leikkauspinnoilla ja sahatuilla rungoilla. Euroopassa se on melko yleinen ja laajalle levinnyt.",
+      "cap": "Lakki on 5–20 cm leveä, aluksi puolipallomainen, sitten kupera ja lopulta laakea, ja siinä on leveä, matala kohouma. Se on vaalean kermanvärinen tai vaalean okranruskea tai harmaankeltainen ja tummuu vanhetessaan keskeltä. Pinta on kuiva, ja sitä peittävät suuret, litteät, pehmeät, valkeahkot villaiset suomut, jotka hankautuvat helposti pois, joten vanhat lakit voivat olla lähes sileitä. Reuna pysyy pitkään sisäänkääntyneenä, ja siitä riippuu vanumaisia verhon jäänteitä.",
+      "hymenium": "Heltat ovat tiheässä ja jalan kohdalta lovettuja. Ne ovat aluksi valkeahkoja tai vaalean harmahtavia ja muuttuvat itiöiden kypsyessä himmeän ruosteenruskeiksi; terä on vaaleampi ja hienosti ripsinen.",
+      "stipe": "Jalka on 3–10 cm pitkä ja 1–3 cm paksu, tukeva, täyteinen ja nuijamainen, ja sen tyvi on paksuuntunut. Vanumaisen rengasvyöhykkeen yläpuolella se on valkeahko ja sileä, alapuolella pehmeiden, valkeahkojen villaisten suomujen peittämä epäsäännöllisinä vöinä. Tyvi muuttuu vanhetessaan okranruskeaksi tai tummanruskeaksi.",
+      "flesh": "Malto on paksu, kiinteä ja valkeahko, jalan tyvessä ruskehtava. Maku on kitkerä ja haju epämiellyttävä.",
+      "sporePrint": "Itiöpöly on ruosteenruskea. Itiöt ovat sileitä ja ellipsoidisia, 6–10 × 5–6 µm.",
+      "habitat": "Se on heikkoloinen ja puuta lahottava saprotrofi, lähes aina poppeleilla (Populus), myös haavalla, ja vain toisinaan pajuilla ja muilla lehtipuilla. Se tunkeutuu eläviin puihin haavojen kautta ja jatkaa puuaineksen lahottamista puun kuoltua. Itiöemiä syntyy yksittäin tai pieninä ryhminä rungoille, kannoille, kaadetuille rungoille ja puupinoihin jokivarsimetsissä, puistoissa, kujanteilla ja poppeliviljelmillä. Se tuottaa itiöemiä syyskuusta marraskuuhun, useimmiten lokakuussa, ja leutona säänä joulukuulle asti.",
+      "uses": "Syötäväksi kelpaamaton. Malto on kitkerä, joten sitä ei kerätä ruoaksi.",
+      "confusion": "Pörhösuomuhelokka (Pholiota squarrosa) kasvaa tiheinä kimppuina elävien puiden tyvellä, sen lakki ja jalka ovat oljenkeltaisia ja niissä on tummia, pystyjä, teräviä suomuja, ja se on myrkyllinen. Kultahelokka (Pholiota aurivella) on lakiltaan kullankeltainen tai oranssinkeltainen, kostealla säällä limainen, ja siinä on hajanaisia litteitä ruosteenruskeita suomuja; se kasvaa kimppuina korkealla elävien lehtipuiden rungoilla ja on syötäväksi kelpaamaton. Limahelokka (Pholiota lenta) kasvaa maassa karikkeessa tai hautautuneella puulla, ja sillä on hyvin limainen, valkeahko tai savenvärinen lakki, jonka reunassa on valkeahkoja verhon hiutaleita, sekä hoikka jalka; se on syötäväksi kelpaamaton. Osterivinokas (Pleurotus ostreatus) muodostaa hyllymäisiä lakkeja, joissa ei ole villaisia suomuja eikä rengasta, sen heltat laskeutuvat lyhyelle sivuttaiselle jalalle ja itiöpöly on valkoinen tai lila; huolellisesti kypsennettynä se on erinomainen ruokasieni. Keltamesisieni (Armillaria mellea) kasvaa tiheinä kimppuina, ja sillä on hunajankeltainen lakki hienoine tummine suomuineen, valkoinen itiöpöly ja kalvomainen rengas; se on syötävä vain huolellisesti kypsennettynä ja raakana myrkyllinen.",
+      "notes": "Vaalea lakki suurine, pehmeine, valkoisine villaisine suomuineen, tukeva jalka, joka on rengasvyöhykkeen alapuolella takkuinen, ruosteenruskeat itiöt, kitkerä maku ja kasvu poppelilla, usein runkojen leikkauspinnoilla, tunnistavat sen yhdessä. Useimmat eurooppalaiset havainnot ajoittuvat syyskuusta marraskuuhun, ja huippu on lokakuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8956668",
+        "https://www.wikidata.org/wiki/Q263721"
+      ],
+      "label": "poppelihelokka"
+    },
+    "fr": {
+      "description": "Un grand champignon à lames lignivore, au chapeau crème pâle à brun ocre clair couvert de grandes mèches laineuses, souples et blanchâtres, et garni à la marge de restes cotonneux de voile. Le pied robuste, en massue, est blanchâtre et lisse au-dessus d’une zone annulaire cotonneuse et laineux-squameux au-dessous. Il pousse isolé ou en petits groupes sur le bois vivant et mort des peupliers, souvent sur des blessures, des souches coupées et des grumes sciées. En Europe, il est assez commun et largement répandu.",
+      "cap": "Le chapeau mesure 5–20 cm, d’abord hémisphérique, puis convexe et enfin aplani avec un large mamelon bas. Il est crème pâle à brun ocre clair ou jaune grisâtre et fonce vers le centre avec l’âge. La surface est sèche et couverte de grandes mèches laineuses plates, souples et blanchâtres qui s’effacent facilement, si bien que les vieux chapeaux peuvent devenir presque lisses. La marge reste longtemps enroulée et porte des restes cotonneux de voile.",
+      "hymenium": "Les lames sont serrées et échancrées au pied. Elles sont d’abord blanchâtres à gris pâle et deviennent brun rouille terne à mesure que les spores mûrissent, avec une arête plus pâle, finement frangée.",
+      "stipe": "Le pied mesure 3–10 cm de long et 1–3 cm d’épaisseur ; il est robuste, plein et claviforme, à base renflée. Au-dessus de la zone annulaire cotonneuse, il est blanchâtre et lisse ; au-dessous, il est couvert de mèches laineuses souples et blanchâtres disposées en bandes irrégulières. La base devient brun ocre à brun foncé avec l’âge.",
+      "flesh": "La chair est épaisse, ferme et blanchâtre, brunâtre dans la base du pied. La saveur est amère et l’odeur désagréable.",
+      "sporePrint": "La sporée est brun rouille. Les spores sont lisses et ellipsoïdes, 6–10 × 5–6 µm.",
+      "habitat": "C’est un parasite de faiblesse et un saprotrophe lignivore, presque toujours sur peupliers (Populus), y compris le tremble, et seulement occasionnellement sur saules et autres feuillus. Il pénètre dans les arbres vivants par des blessures et continue à décomposer le bois après la mort de l’arbre. Ses carpophores apparaissent isolés ou en petits groupes sur les troncs, les souches coupées, les grumes abattues et les piles de bois, dans les forêts riveraines, les parcs, les allées et les peupleraies, de septembre à novembre, le plus souvent en octobre, et jusqu’en décembre par temps doux.",
+      "uses": "Non comestible. La chair est amère, il n’est donc pas récolté pour la consommation.",
+      "confusion": "La pholiote écailleuse (Pholiota squarrosa) pousse en touffes denses au pied d’arbres vivants ; son chapeau et son pied sont jaune paille, couverts d’écailles sombres, redressées et pointues, et elle est toxique. Pholiota aurivella a un chapeau jaune doré à jaune orangé, visqueux par temps humide, avec des écailles plates brun rouille éparses, et pousse en touffes haut sur les troncs de feuillus vivants ; elle n’est pas comestible. La pholiote glutineuse (Pholiota lenta) pousse au sol dans la litière ou sur du bois enterré ; elle a un chapeau très visqueux, blanchâtre à argileux, avec des flocons de voile blanchâtres à la marge et un pied grêle ; elle n’est pas comestible. Le pleurote en huître (Pleurotus ostreatus) forme des chapeaux en console sans mèches laineuses ni anneau, aux lames décurrentes sur un court pied latéral, et sa sporée est blanche à lilas ; bien cuit, c’est un excellent comestible. L’armillaire couleur de miel (Armillaria mellea) pousse en touffes denses ; elle a un chapeau jaune miel orné de fines écailles sombres, une sporée blanche et un anneau membraneux ; elle n’est comestible qu’après une cuisson prolongée et est toxique crue.",
+      "notes": "Le chapeau pâle aux grandes mèches laineuses, souples et blanches, le pied robuste hirsute sous la zone annulaire, les spores brun rouille, la saveur amère et la croissance sur peuplier, souvent sur la tranche des grumes, permettent ensemble de le reconnaître. La plupart des observations européennes se situent entre septembre et novembre, avec un pic en octobre.",
+      "names": [],
+      "sourceUrls": [
+        "https://fr.wikipedia.org/wiki/Pholiote_destructrice",
+        "https://www.gbif.org/species/2534161"
+      ],
+      "label": "pholiote destructrice"
+    },
+    "he": {
+      "description": "פטרייה גדולה בעלת למלות המפרקת עץ, שכובעה קרם חיוור עד חום־אוכרה בהיר ומכוסה קשקשים צמריים גדולים, רכים ולבנבנים, ובשוליו תלויים שרידי צעיף דמויי צמר גפן. הרגל העבה, דמוית האלה, לבנבנה וחלקה מעל אזור טבעת דמוי צמר גפן, וצמרית־קשקשית מתחתיו. היא גדלה יחידה או בקבוצות קטנות על עץ חי ומת של צפצפות, לעיתים קרובות בפצעים, על גדמים כרותים ועל בולי עץ מנוסרים. באירופה היא נפוצה למדי ותפוצתה רחבה.",
+      "cap": "קוטר הכובע 5–20 ס״מ; תחילה הוא חצי כדורי, אחר כך קמור ולבסוף משוטח עם גבשושית רחבה ונמוכה. צבעו קרם חיוור עד חום־אוכרה בהיר או צהוב אפרפר, ועם הגיל הוא מכהה לכיוון המרכז. פני הכובע יבשים ומכוסים קשקשים צמריים גדולים, שטוחים, רכים ולבנבנים הנמחים בקלות, כך שכובעים זקנים עשויים להיות כמעט חלקים. השוליים נשארים מגולגלים פנימה זמן רב ותלויים בהם שרידי צעיף דמויי צמר גפן.",
+      "hymenium": "הלמלות צפופות ומגורעות במקום מפגשן עם הרגל. תחילה הן לבנבנות עד אפרפרות חיוורות, ועם הבשלת הנבגים הן הופכות חומות־חלודה עמומות, ושפתן בהירה יותר ומצויצת דקות.",
+      "stipe": "אורך הרגל 3–10 ס״מ ועוביה 1–3 ס״מ; היא עבה, מלאה ודמוית אלה עם בסיס תפוח. מעל אזור הטבעת דמוי צמר הגפן היא לבנבנה וחלקה, ומתחתיו מכוסה קשקשים צמריים רכים ולבנבנים בחגורות לא סדירות. עם הגיל הבסיס נעשה חום־אוכרה עד חום כהה.",
+      "flesh": "הבשר עבה, מוצק ולבנבן, חמחם בבסיס הרגל. הטעם מר והריח לא נעים.",
+      "sporePrint": "טביעת הנבגים חומה־חלודה. הנבגים חלקים ואליפסואידיים, 6–10 × 5–6 מיקרומטר.",
+      "habitat": "זהו טפיל חלש וספרוטרוף המפרק עץ, כמעט תמיד על צפצפות (Populus), כולל צפצפה רועדת, ורק לעיתים על ערבות ועל עצים רחבי עלים אחרים. הוא חודר לעצים חיים דרך פצעים וממשיך לפרק את העץ גם לאחר שהעץ מת. גופי הפרי מופיעים יחידים או בקבוצות קטנות על גזעים, גדמים כרותים, בולי עץ כרותים וערימות עצים ביערות גדה, בפארקים, בשדרות ובמטעי צפצפות. הוא מניב מספטמבר עד נובמבר, לרוב באוקטובר, ובמזג אוויר מתון עד דצמבר.",
+      "uses": "לא למאכל. הבשר מר, ולכן אין אוספים אותה למאכל.",
+      "confusion": "Pholiota squarrosa גדלה באשכולות צפופים בבסיס עצים חיים; כובעה ורגלה צהובים כקש עם קשקשים כהים, זקורים ומחודדים, והיא רעילה. ל־Pholiota aurivella כובע צהוב זהוב עד צהוב כתמתם, רירי במזג אוויר לח, עם קשקשים שטוחים חומים־חלודה מפוזרים, והיא גדלה באשכולות גבוה על גזעי עצים רחבי עלים חיים; היא לא למאכל. Pholiota lenta גדלה על הקרקע בין נשר עלים או על עץ קבור, וכובעה רירי מאוד, לבנבן עד בצבע חימר, עם פתיתי צעיף לבנבנים בשוליים, ורגלה דקה; היא לא למאכל. Pleurotus ostreatus יוצרת כובעים דמויי מדף ללא קשקשים צמריים וללא טבעת, עם למלות היורדות על רגל צדית קצרה, וטביעת נבגים לבנה עד לילכית; לאחר בישול יסודי היא מובחרת למאכל. Armillaria mellea גדלה באשכולות צפופים, כובעה צהוב־דבש עם קשקשים כהים זעירים, טביעת הנבגים לבנה והטבעת קרומית; היא אכילה רק לאחר בישול יסודי ורעילה כשאינה מבושלת.",
+      "notes": "הכובע החיוור עם קשקשים צמריים גדולים, רכים ולבנים, הרגל העבה והפרועה מתחת לאזור הטבעת, הנבגים החומים־חלודה, הטעם המר והגידול על צפצפה, לעיתים קרובות על משטח החיתוך של בולי עץ, מזהים אותה יחד. רוב התצפיות באירופה הן בין ספטמבר לנובמבר, עם שיא באוקטובר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "लकड़ी को विघटित करने वाला एक बड़ा गलफड़ेदार मशरूम, जिसकी हल्की क्रीम से हल्की गेरुआ-भूरी टोपी बड़े, मुलायम, सफ़ेद-से ऊनी शल्कों से ढकी होती है और किनारे से रुई जैसे आवरण-अवशेष लटकते हैं। मोटा, गदा के आकार का डंठल रुई जैसे वलय-क्षेत्र के ऊपर सफ़ेद-सा और चिकना तथा उसके नीचे ऊनी-शल्की होता है। यह पॉपलर की जीवित और मृत लकड़ी पर, अक्सर घावों, कटे ठूँठों और आरी से कटे लट्ठों पर, अकेले या छोटे समूहों में उगता है। यूरोप में यह काफ़ी आम और व्यापक रूप से फैला हुआ है।",
+      "cap": "टोपी 5–20 cm चौड़ी होती है, पहले अर्धगोलाकार, फिर उत्तल और अंत में चौड़े, कम ऊँचे उभार के साथ चपटी हो जाती है। यह हल्की क्रीम से हल्की गेरुआ-भूरी या धूसर-पीली होती है और उम्र के साथ बीच की ओर गहरी हो जाती है। सतह सूखी होती है और बड़े, चपटे, मुलायम, सफ़ेद-से ऊनी शल्कों से ढकी रहती है जो आसानी से रगड़कर हट जाते हैं, इसलिए पुरानी टोपियाँ लगभग चिकनी हो सकती हैं। किनारा लंबे समय तक भीतर मुड़ा रहता है और उससे रुई जैसे आवरण-अवशेष लटकते हैं।",
+      "hymenium": "गलफड़े घने होते हैं और डंठल से मिलने की जगह पर खाँचेदार होते हैं। शुरू में ये सफ़ेद-से से हल्के धूसर होते हैं और बीजाणु पकने के साथ फीके जंग-भूरे हो जाते हैं; इनकी धार अधिक हल्की और बारीक झालरदार होती है।",
+      "stipe": "डंठल 3–10 cm लंबा और 1–3 cm मोटा, मज़बूत, ठोस और गदा के आकार का होता है, जिसका आधार फूला होता है। रुई जैसे वलय-क्षेत्र के ऊपर यह सफ़ेद-सा और चिकना होता है, और नीचे अनियमित पट्टियों में मुलायम, सफ़ेद-से ऊनी शल्कों से ढका होता है। उम्र के साथ आधार गेरुआ-भूरा से गहरा भूरा हो जाता है।",
+      "flesh": "गूदा मोटा, सख़्त और सफ़ेद-सा होता है, डंठल के आधार में भूरा-सा। स्वाद कड़वा और गंध अप्रिय होती है।",
+      "sporePrint": "बीजाणु छाप जंग-भूरी होती है। बीजाणु चिकने और दीर्घवृत्ताकार, 6–10 × 5–6 µm होते हैं।",
+      "habitat": "यह एक कमज़ोर परजीवी और लकड़ी को विघटित करने वाला मृतजीवी है, जो लगभग हमेशा पॉपलर (Populus), जिसमें ऐस्पेन भी शामिल है, पर और केवल कभी-कभी विलो तथा अन्य चौड़ी पत्ती वाले पेड़ों पर उगता है। यह घावों के रास्ते जीवित पेड़ों में प्रवेश करता है और पेड़ के मरने के बाद भी लकड़ी को विघटित करता रहता है। इसके फलकाय नदी किनारे के वनों, पार्कों, वृक्षवीथियों और पॉपलर बागानों में तनों, कटे ठूँठों, गिरे लट्ठों और लकड़ी के ढेरों पर अकेले या छोटे समूहों में निकलते हैं। यह सितंबर से नवंबर तक फलता है, सबसे अधिक अक्टूबर में, और हल्के मौसम में दिसंबर तक।",
+      "uses": "अखाद्य। इसका गूदा कड़वा होता है, इसलिए इसे खाने के लिए नहीं तोड़ा जाता।",
+      "confusion": "Pholiota squarrosa जीवित पेड़ों के आधार पर घने गुच्छों में उगता है; इसकी टोपी और डंठल पुआल-पीले होते हैं जिन पर गहरे, उठे हुए, नुकीले शल्क होते हैं, और यह विषाक्त है। Pholiota aurivella की टोपी सुनहरी पीली से नारंगी-पीली होती है, जो नम मौसम में चिपचिपी हो जाती है और जिस पर बिखरे चपटे जंग-भूरे शल्क होते हैं; यह जीवित चौड़ी पत्ती वाले पेड़ों के तनों पर ऊँचाई पर गुच्छों में उगता है और अखाद्य है। Pholiota lenta ज़मीन पर पत्तियों के कूड़े में या दबी लकड़ी पर उगता है; इसकी टोपी बहुत चिपचिपी, सफ़ेद-सी से मिट्टी के रंग की होती है, किनारे पर सफ़ेद-से आवरण-कण होते हैं और डंठल पतला होता है; यह अखाद्य है। Pleurotus ostreatus बिना ऊनी शल्कों और बिना वलय के ताक जैसी टोपियाँ बनाता है, जिनके गलफड़े एक छोटे पार्श्व डंठल पर नीचे उतरते हैं और बीजाणु छाप सफ़ेद से बकाइनी होती है; अच्छी तरह पकाने के बाद यह उत्कृष्ट खाद्य है। Armillaria mellea घने गुच्छों में उगता है; इसकी टोपी शहद-पीली होती है जिस पर बारीक गहरे शल्क होते हैं, बीजाणु छाप सफ़ेद होती है और वलय झिल्लीदार होता है; यह केवल अच्छी तरह पकाने के बाद खाद्य है और कच्चा विषाक्त है।",
+      "notes": "बड़े, मुलायम, सफ़ेद ऊनी शल्कों वाली हल्की टोपी, वलय-क्षेत्र के नीचे झबरा मज़बूत डंठल, जंग-भूरे बीजाणु, कड़वा स्वाद और पॉपलर पर, अक्सर लट्ठों की कटी सतह पर, उगना मिलकर इसकी पहचान कराते हैं। अधिकांश यूरोपीय अभिलेख सितंबर से नवंबर के बीच के हैं, जिनका चरम अक्टूबर में होता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika gljiva s listićima koja razgrađuje drvo, sa svijetlo krem do svijetlo okerastosmeđim klobukom prekrivenim velikim, mekim, bjelkastim vunastim ljuskama i s vatastim ostacima ovoja na rubu. Zdepasti, batićasti stručak iznad vataste prstenaste zone bjelkast je i gladak, a ispod nje vunasto ljuskav. Raste pojedinačno ili u malim skupinama na živom i mrtvom drvu topola, često na ranama, panjevima i piljenim trupcima. U Europi je prilično česta i rasprostranjena.",
+      "cap": "Klobuk je promjera 5–20 cm, isprva polukuglast, zatim konveksan i naposljetku spljošten sa širokom, niskom grbom. Svijetlo je krem do svijetlo okerastosmeđ ili sivožut, sa starošću u sredini tamniji. Površina je suha i prekrivena velikim, plosnatim, mekim, bjelkastim vunastim ljuskama koje se lako otiru, pa stari klobuci mogu biti gotovo glatki. Rub dugo ostaje podvijen i s njega vise vatasti ostaci ovoja.",
+      "hymenium": "Listići su gusti i uz stručak urezani. Isprva su bjelkasti do svijetlo sivkasti, a dozrijevanjem spora postaju mutno hrđastosmeđi, s blijeđim, sitno resastim oštricama.",
+      "stipe": "Stručak je dug 3–10 cm i debeo 1–3 cm, zdepast, pun i batićast s nabreklom osnovom. Iznad vataste prstenaste zone bjelkast je i gladak, a ispod nje prekriven mekim, bjelkastim vunastim ljuskama u nepravilnim pojasevima. Osnova sa starošću postaje okerastosmeđa do tamnosmeđa.",
+      "flesh": "Meso je debelo, čvrsto i bjelkasto, u osnovi stručka smećkasto. Okus je gorak, a miris neugodan.",
+      "sporePrint": "Otisak spora je hrđastosmeđ. Spore su glatke, elipsoidne, 6–10 × 5–6 µm.",
+      "habitat": "Slab je parazit i saprotrof koji razgrađuje drvo, gotovo uvijek na topolama (Populus), uključujući jasiku, a samo povremeno na vrbama i drugim listačama. U živo drvo ulazi kroz rane i nastavlja razgrađivati drvo i nakon što stablo ugine. Plodišta stvara pojedinačno ili u malim skupinama na deblima, panjevima, oborenim trupcima i složenom drvu u poplavnim šumama, parkovima, drvoredima i nasadima. Plodišta se javljaju od rujna do studenoga, najčešće u listopadu, a za blagog vremena sve do prosinca.",
+      "uses": "Nejestiva. Meso je gorko, pa se ne sakuplja za jelo.",
+      "confusion": "Hrapava ljuskavica (Pholiota squarrosa) raste u gustim busenima pri dnu živih stabala, klobuk i stručak su joj slamnatožuti s tamnim, stršećim, šiljastim ljuskama i otrovna je. Pholiota aurivella ima zlatnožut do narančastožut klobuk, sluzav po vlažnom vremenu, s raštrkanim plosnatim hrđastosmeđim ljuskama, i raste u busenima visoko na deblima živih listača; nejestiva je. Žilava ljuskavica (Pholiota lenta) raste na tlu u listincu ili na zakopanom drvu, ima vrlo sluzav bjelkast do glinastosmeđ klobuk s bjelkastim ostacima ovoja na rubu i vitak stručak; nejestiva je. Bukovača (Pleurotus ostreatus) tvori policaste klobuke bez vunastih ljusaka i bez prstena, s listićima koji se spuštaju niz kratak bočni stručak i s bijelim do lila otiskom spora; nakon temeljite termičke obrade izvrsna je jestiva gljiva. Medena puza (Armillaria mellea) raste u gustim busenima, ima medenožut klobuk sa sitnim tamnim ljuskicama, bijel otisak spora i opnast prsten; jestiva je samo nakon temeljite termičke obrade, a sirova je otrovna.",
+      "notes": "Svijetao klobuk s velikim, mekim, bijelim vunastim ljuskama, zdepast stručak čupav ispod prstenaste zone, hrđastosmeđe spore, gorak okus i rast na topoli, često na prerezu trupaca, zajedno je pouzdano razlikuju. Većina europskih nalaza potječe od rujna do studenoga, s vrhuncem u listopadu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Nagy termetű, fát bontó lemezes gomba, halvány krémszínű vagy világos okkerbarna kalapját nagy, puha, fehéres gyapjas pikkelyek borítják, szélén vattaszerű burokmaradványok csüngenek. Vaskos, bunkós tönkje a vattaszerű gallérzóna fölött fehéres és sima, alatta gyapjasan pikkelyes. Magányosan vagy kis csoportokban nő élő és elhalt nyárfák faanyagán, gyakran sebeken, levágott tuskókon és fűrészelt rönkökön. Európában meglehetősen gyakori és széles körben elterjedt.",
+      "cap": "A kalap 5–20 cm széles, eleinte félgömb alakú, majd domború, végül kiterül, széles, alacsony púppal. Halvány krémszínű, világos okkerbarna vagy szürkéssárga, idősen a közepe felé sötétebb. Felülete száraz, nagy, lapos, puha, fehéres gyapjas pikkelyek borítják, amelyek könnyen ledörzsölődnek, így az idős kalapok szinte simák lehetnek. Széle sokáig begöngyölt, és vattaszerű burokmaradványok csüngenek róla.",
+      "hymenium": "A lemezek sűrűn állnak, a tönknél felkanyarodók. Eleinte fehéresek vagy halványszürkések, a spórák érésével fakó rozsdabarnává válnak, élük világosabb és finoman pillás.",
+      "stipe": "A tönk 3–10 cm hosszú és 1–3 cm vastag, vaskos, tömör és bunkós, töve megvastagodott. A vattaszerű gallérzóna fölött fehéres és sima, alatta puha, fehéres gyapjas pikkelyek borítják szabálytalan övekben. Töve idősen okkerbarnává vagy sötétbarnává válik.",
+      "flesh": "A hús vastag, kemény és fehéres, a tönk tövében barnás. Íze keserű, szaga kellemetlen.",
+      "sporePrint": "A spórapor rozsdabarna. A spórák simák, ellipszoid alakúak, 6–10 × 5–6 µm-esek.",
+      "habitat": "Gyengültségi parazita és fát bontó szaprotróf, szinte mindig nyárfákon (Populus), a rezgő nyárat is beleértve, és csak alkalmanként fűzeken és más lombos fákon. Sebeken keresztül hatol be az élő fákba, és a fa elhalása után is tovább bontja a faanyagot. Termőtestei magányosan vagy kis csoportokban jelennek meg törzseken, levágott tuskókon, kidőlt rönkökön és farakásokon ártéri erdőkben, parkokban, fasorokban és nyárültetvényekben. Szeptembertől novemberig terem, leggyakrabban októberben, enyhe időben decemberig is.",
+      "uses": "Nem ehető. Húsa keserű, ezért étkezési célra nem gyűjtik.",
+      "confusion": "A tüskés tőkegomba (Pholiota squarrosa) sűrű csokrokban nő élő fák tövében, kalapja és tönkje szalmasárga, sötét, felálló, hegyes pikkelyekkel, és mérgező. A rozsdasárga tőkegomba (Pholiota aurivella) kalapja aranysárga vagy narancssárga, nedves időben nyálkás, szórtan lapos rozsdabarna pikkelyekkel, és csokrokban nő magasan élő lombos fák törzsén; nem ehető. A fakó tőkegomba (Pholiota lenta) a talajon nő az avarban vagy földbe temetett fán, kalapja nagyon nyálkás, fehéres vagy agyagszínű, szélén fehéres burokpelyhekkel, tönkje karcsú; nem ehető. A késői laskagomba (Pleurotus ostreatus) polcszerű kalapokat fejleszt gyapjas pikkelyek és gallér nélkül, lemezei rövid, oldalsó tönkre futnak le, spórapora fehér vagy lilás; alaposan hőkezelve kiváló csemegegomba. A gyűrűs tuskógomba (Armillaria mellea) sűrű csokrokban nő, kalapja mézsárga, finom sötét pikkelykékkel, spórapora fehér, gallérja hártyás; csak alapos hőkezelés után ehető, nyersen mérgező.",
+      "notes": "A halvány kalap nagy, puha, fehér gyapjas pikkelyekkel, a gallérzóna alatt bozontos vaskos tönk, a rozsdabarna spórák, a keserű íz és a nyárfán, gyakran rönkök vágási felületén való növekedés együtt azonosítja. Az európai adatok többsége szeptember és november közé esik, októberi csúccsal.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Ny%C3%A1rfa-t%C5%91kegomba",
+        "https://www.wikidata.org/wiki/Q263721"
+      ],
+      "label": "nyárfa-tőkegomba"
+    },
+    "id": {
+      "description": "Jamur berbilah besar pengurai kayu dengan tudung krem pucat hingga cokelat oker muda yang tertutup sisik berbulu wol yang besar, lunak, dan keputihan, serta sisa selubung mirip kapas yang menggantung di tepinya. Tangkainya kekar dan berbentuk gada, keputihan dan licin di atas zona cincin mirip kapas dan bersisik wol di bawahnya. Jamur ini tumbuh soliter atau dalam kelompok kecil pada kayu poplar hidup maupun mati, sering pada luka, tunggul yang dipotong, dan batang yang digergaji. Di Eropa jamur ini cukup umum dan tersebar luas.",
+      "cap": "Tudung berdiameter 5–20 cm, mula-mula setengah bola, lalu cembung, dan akhirnya mendatar dengan tonjolan lebar dan rendah. Warnanya krem pucat hingga cokelat oker muda atau kuning keabu-abuan dan menjadi lebih gelap ke arah tengah seiring bertambahnya umur. Permukaannya kering dan tertutup sisik berbulu wol yang besar, pipih, lunak, dan keputihan yang mudah terhapus, sehingga tudung tua bisa menjadi hampir licin. Tepinya lama tetap tergulung ke dalam dan dihiasi sisa selubung mirip kapas.",
+      "hymenium": "Bilah rapat dan bertakik di tempat bertemu tangkai. Mula-mula keputihan hingga keabu-abuan pucat, lalu menjadi cokelat karat kusam ketika spora matang, dengan tepi yang lebih pucat dan berumbai halus.",
+      "stipe": "Tangkai panjangnya 3–10 cm dan tebalnya 1–3 cm, kekar, padat, dan berbentuk gada dengan pangkal membengkak. Di atas zona cincin mirip kapas tangkai keputihan dan licin; di bawahnya tertutup sisik berbulu wol yang lunak dan keputihan dalam pita-pita tidak teratur. Pangkalnya menjadi cokelat oker hingga cokelat tua seiring bertambahnya umur.",
+      "flesh": "Dagingnya tebal, padat, dan keputihan, kecokelatan di pangkal tangkai. Rasanya pahit dan baunya tidak sedap.",
+      "sporePrint": "Cetakan spora berwarna cokelat karat. Spora licin dan elipsoid, 6–10 × 5–6 µm.",
+      "habitat": "Jamur ini parasit lemah dan saprotrof pengurai kayu, hampir selalu pada poplar (Populus), termasuk aspen, dan hanya sesekali pada dedalu dan pohon berdaun lebar lainnya. Jamur ini masuk ke pohon hidup melalui luka dan terus menguraikan kayu setelah pohon mati. Tubuh buahnya muncul soliter atau dalam kelompok kecil pada batang, tunggul yang dipotong, gelondong yang ditebang, dan tumpukan kayu di hutan tepi sungai, taman, jalan berpohon, dan perkebunan poplar. Jamur ini berbuah dari September hingga November, paling sering pada Oktober, dan saat cuaca sejuk hingga Desember.",
+      "uses": "Tidak dapat dimakan. Dagingnya pahit, sehingga tidak dikumpulkan sebagai makanan.",
+      "confusion": "Pholiota squarrosa tumbuh dalam rumpun rapat di pangkal pohon hidup; tudung dan tangkainya kuning jerami dengan sisik gelap, mencuat, dan runcing, dan jamur ini beracun. Pholiota aurivella memiliki tudung kuning keemasan hingga kuning jingga yang berlendir saat cuaca lembap, dengan sisik pipih cokelat karat yang tersebar, dan tumbuh berumpun tinggi pada batang pohon berdaun lebar yang hidup; jamur ini tidak dapat dimakan. Pholiota lenta tumbuh di tanah di antara serasah daun atau pada kayu yang terkubur dan memiliki tudung sangat berlendir berwarna keputihan hingga warna tanah liat dengan serpih selubung keputihan di tepinya serta tangkai ramping; jamur ini tidak dapat dimakan. Pleurotus ostreatus membentuk tudung seperti rak tanpa sisik wol dan tanpa cincin, dengan bilah yang menurun ke tangkai samping yang pendek dan cetakan spora putih hingga ungu muda; setelah dimasak matang jamur ini merupakan pilihan utama. Armillaria mellea tumbuh dalam rumpun rapat dan memiliki tudung kuning madu dengan sisik gelap halus, cetakan spora putih, dan cincin bermembran; jamur ini hanya dapat dimakan setelah dimasak matang dan beracun bila mentah.",
+      "notes": "Tudung pucat dengan sisik berbulu wol yang besar, lunak, dan putih, tangkai kekar yang berbulu kusut di bawah zona cincin, spora cokelat karat, rasa pahit, dan pertumbuhan pada poplar, sering pada permukaan potongan gelondong, bersama-sama menjadi ciri pengenalnya. Sebagian besar catatan di Eropa berasal dari September hingga November, dengan puncak pada Oktober.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un grande fungo a lamelle lignicolo, con cappello crema pallido fino a bruno ocra chiaro coperto di grandi squame lanose, morbide e biancastre e con resti cotonosi di velo che pendono dal margine. Il gambo robusto e claviforme è biancastro e liscio sopra una zona anulare cotonosa e lanoso-squamoso al di sotto. Cresce isolato o in piccoli gruppi sul legno vivo e morto dei pioppi, spesso su ferite, ceppaie tagliate e tronchi segati. In Europa è abbastanza comune e ampiamente diffuso.",
+      "cap": "Il cappello misura 5–20 cm, dapprima emisferico, poi convesso e infine appianato con un umbone largo e basso. È crema pallido fino a bruno ocra chiaro o giallo grigiastro e con l’età diventa più scuro verso il centro. La superficie è asciutta e coperta di grandi squame lanose, piatte, morbide e biancastre che si asportano facilmente, così che i cappelli vecchi possono diventare quasi lisci. Il margine resta a lungo involuto e porta resti cotonosi di velo.",
+      "hymenium": "Le lamelle sono fitte e smarginate al gambo. Sono dapprima biancastre fino a grigiastro pallido e diventano bruno ruggine opaco man mano che le spore maturano, con il filo più chiaro e finemente fimbriato.",
+      "stipe": "Il gambo è lungo 3–10 cm e spesso 1–3 cm, robusto, pieno e claviforme con la base ingrossata. Sopra la zona anulare cotonosa è biancastro e liscio; al di sotto è coperto di squame lanose, morbide e biancastre disposte in fasce irregolari. La base diventa bruno ocra fino a bruno scuro con l’età.",
+      "flesh": "La carne è spessa, soda e biancastra, brunastra alla base del gambo. Il sapore è amaro e l’odore sgradevole.",
+      "sporePrint": "La sporata è bruno ruggine. Le spore sono lisce ed ellissoidali, 6–10 × 5–6 µm.",
+      "habitat": "È un parassita di debolezza e un saprotrofo lignicolo, quasi sempre su pioppi (Populus), compreso il pioppo tremolo, e solo occasionalmente su salici e altre latifoglie. Penetra negli alberi vivi attraverso le ferite e continua a decomporre il legno dopo la morte dell’albero. Fruttifica isolato o in piccoli gruppi su tronchi, ceppaie tagliate, tronchi abbattuti e cataste di legna nei boschi ripariali, nei parchi, nei viali e nei pioppeti. Compare da settembre a novembre, soprattutto in ottobre, e con clima mite fino a dicembre.",
+      "uses": "Non commestibile. La carne è amara, perciò non viene raccolto a scopo alimentare.",
+      "confusion": "Pholiota squarrosa cresce in cespi fitti alla base di alberi vivi; il cappello e il gambo sono giallo paglia con squame scure, erette e appuntite, ed è velenosa. Pholiota aurivella ha il cappello giallo oro fino a giallo arancio, viscido con tempo umido, con squame piatte bruno ruggine sparse, e cresce in cespi in alto sui tronchi di latifoglie vive; non è commestibile. Pholiota lenta cresce a terra tra la lettiera o su legno interrato e ha il cappello molto viscido, biancastro fino a color argilla, con fiocchi biancastri di velo al margine e un gambo slanciato; non è commestibile. Il gelone (Pleurotus ostreatus) forma cappelli a mensola senza squame lanose né anello, con lamelle decorrenti su un breve gambo laterale e sporata bianca fino a lilla; ben cotto è un ottimo commestibile. Il chiodino (Armillaria mellea) cresce in cespi fitti e ha il cappello giallo miele con fini squame scure, sporata bianca e anello membranoso; è commestibile solo dopo una cottura prolungata ed è velenoso crudo.",
+      "notes": "Il cappello pallido con grandi squame lanose, morbide e bianche, il gambo robusto e irsuto sotto la zona anulare, le spore bruno ruggine, il sapore amaro e la crescita sul pioppo, spesso sulla superficie di taglio dei tronchi, lo identificano nel loro insieme. La maggior parte delle segnalazioni europee cade tra settembre e novembre, con un picco in ottobre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "材を分解する大形のハラタケ型のきのこで、傘は淡いクリーム色から淡黄土褐色、大きく柔らかい白っぽい綿毛状の鱗片に覆われ、縁には綿くず状の被膜の名残が垂れ下がる。太い棍棒形の柄は、綿くず状のつば状帯より上は白っぽく平滑で、下は綿毛状の鱗片に覆われる。ポプラの生木や枯れ木に単生または小さな群れで生え、傷口、切り株、製材した丸太によく見られる。ヨーロッパではかなり普通で、広く分布する。",
+      "cap": "傘は径5–20 cm、初め半球形、のち饅頭形となり、最後は幅広く低い丘を残して平らに開く。淡いクリーム色から淡黄土褐色または灰黄色で、古くなると中央に向かって濃色になる。表面は乾いていて、大きく扁平で柔らかい白っぽい綿毛状の鱗片に覆われるが、鱗片はこすれて落ちやすく、古い傘はほぼ平滑になることがある。縁は長く内側に巻き、綿くず状の被膜の名残が垂れ下がる。",
+      "hymenium": "ひだは密で、柄との接点で湾生する。初め白っぽいかやや淡い灰色で、胞子が熟すにつれてくすんださび褐色になり、縁はより淡色で細かい縁毛状となる。",
+      "stipe": "柄は長さ3–10 cm、太さ1–3 cmで、太く中実の棍棒形、基部は膨らむ。綿くず状のつば状帯より上は白っぽく平滑で、下は柔らかい白っぽい綿毛状の鱗片が不規則な帯状に付く。基部は古くなると黄土褐色から暗褐色になる。",
+      "flesh": "肉は厚く、締まっていて白っぽく、柄の基部では褐色を帯びる。味は苦く、においは不快。",
+      "sporePrint": "胞子紋はさび褐色。胞子は平滑な楕円形で、6–10 × 5–6 µm。",
+      "habitat": "弱い寄生菌で材を分解する腐生菌でもあり、ほとんど常にヨーロッパヤマナラシを含むポプラ類（Populus）に生え、まれにヤナギ類やほかの広葉樹にも生える。傷口から生きた木に侵入し、木が枯れた後も材の分解を続ける。子実体は川沿いの林、公園、並木道、ポプラ植林地で、幹、切り株、倒した丸太、積み上げた材に単生または小さな群れで出る。9月から11月に発生し、10月にもっとも多く、穏やかな天候なら12月まで見られる。",
+      "uses": "不食。肉が苦いため、食用に採取されることはない。",
+      "confusion": "スギタケ（Pholiota squarrosa）は生きた木の根元に密に束生し、傘と柄はわら黄色で、暗色の反り返ったとがった鱗片に覆われ、有毒である。ヌメリスギタケモドキ（Pholiota aurivella）は傘が金黄色から橙黄色で湿ると粘性があり、平たいさび褐色の鱗片が散在し、生きた広葉樹の幹の高い位置に束生する。不食である。シロナメツムタケ（Pholiota lenta）は地上の落葉の間や埋もれた材に生え、傘は強い粘性があって白っぽいか粘土色、縁に白っぽい被膜の破片が付き、柄は細い。不食である。ヒラタケ（Pleurotus ostreatus）は綿毛状の鱗片もつばもない棚状の傘をつくり、ひだは短い側生の柄に垂生し、胞子紋は白色から淡紫色である。十分に加熱すれば優秀な食用キノコである。ナラタケ（Armillaria mellea）は密に束生し、傘は蜂蜜色で細かい暗色の鱗片があり、胞子紋は白色、膜質のつばをもつ。十分に加熱した場合のみ食用となり、生では有毒である。",
+      "notes": "大きく柔らかい白い綿毛状の鱗片をもつ淡色の傘、つば状帯より下がけば立つ太い柄、さび褐色の胞子、苦い味、そしてポプラ、しばしば丸太の切り口に生えることを合わせると見分けられる。ヨーロッパの記録の大半は9月から11月で、10月がもっとも多い。",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2534161"
+      ],
+      "label": "キッコウスギタケ"
+    },
+    "ko": {
+      "description": "목재를 분해하는 대형 주름버섯으로, 갓은 연한 크림색에서 밝은 황토 갈색이며 크고 부드러운 흰빛 솜털 비늘로 덮이고, 가장자리에는 솜 같은 외피막 잔존물이 매달린다. 굵은 곤봉 모양의 대는 솜 같은 턱받이 띠 위쪽은 흰빛을 띠고 매끄러우며 아래쪽은 솜털 비늘로 덮인다. 살아 있거나 죽은 포플러 목재에 홀로 또는 작은 무리로 나며, 흔히 상처, 잘린 그루터기, 톱으로 자른 통나무에서 볼 수 있다. 유럽에서는 꽤 흔하고 널리 분포한다.",
+      "cap": "갓은 지름 5–20 cm로, 처음에는 반구형이다가 둥근 산 모양이 되고 마지막에는 넓고 낮은 볼록한 부분을 남기며 편평해진다. 연한 크림색에서 밝은 황토 갈색 또는 회황색이며 나이가 들수록 가운데 쪽이 짙어진다. 표면은 마르고 크고 납작하며 부드러운 흰빛 솜털 비늘로 덮이는데, 비늘이 쉽게 문질러 떨어져서 오래된 갓은 거의 매끄러워질 수 있다. 가장자리는 오랫동안 안쪽으로 말려 있고 솜 같은 외피막 잔존물이 매달린다.",
+      "hymenium": "주름살은 빽빽하고 대와 만나는 곳에서 홈이 파인 홈붙은주름살이다. 처음에는 흰빛에서 연한 회색이며 포자가 익으면서 칙칙한 녹슨 갈색이 되고, 가장자리는 더 연하고 미세한 술 모양이다.",
+      "stipe": "대는 길이 3–10 cm, 굵기 1–3 cm로 굵고 속이 차 있으며 곤봉 모양이고 밑동이 부풀어 있다. 솜 같은 턱받이 띠 위쪽은 흰빛을 띠고 매끄러우며, 아래쪽은 부드러운 흰빛 솜털 비늘이 불규칙한 띠 모양으로 덮는다. 밑동은 나이가 들면 황토 갈색에서 짙은 갈색이 된다.",
+      "flesh": "살은 두껍고 단단하며 흰빛을 띠고, 대의 밑동에서는 갈색을 띤다. 맛은 쓰고 냄새는 불쾌하다.",
+      "sporePrint": "포자문은 녹슨 갈색이다. 포자는 매끄러운 타원형이며 크기는 6–10 × 5–6 µm이다.",
+      "habitat": "약한 기생균이자 목재를 분해하는 부생균으로, 거의 언제나 포플러류(Populus), 사시나무를 포함한 나무에 나며 가끔만 버드나무류와 다른 활엽수에 난다. 상처를 통해 살아 있는 나무에 침입하고 나무가 죽은 뒤에도 목재를 계속 분해한다. 자실체는 강가 숲, 공원, 가로수길, 포플러 조림지의 줄기, 잘린 그루터기, 베어 낸 통나무, 쌓아 둔 목재에 홀로 또는 작은 무리로 난다. 9월부터 11월까지 발생하며 10월에 가장 많고, 날씨가 온화하면 12월까지 난다.",
+      "uses": "식용 부적합. 살이 써서 식용으로 채취하지 않는다.",
+      "confusion": "Pholiota squarrosa는 살아 있는 나무의 밑동에 빽빽하게 다발로 나며, 갓과 대는 짚 같은 노란색이고 어둡고 위로 젖혀진 뾰족한 비늘이 있으며 독버섯이다. 금빛비늘버섯(Pholiota aurivella)은 갓이 금빛 노란색에서 주황빛 노란색이고 습할 때 점성이 있으며 납작한 녹슨 갈색 비늘이 흩어져 있고, 살아 있는 활엽수 줄기의 높은 곳에 다발로 난다. 식용 부적합이다. 흰비늘버섯(Pholiota lenta)은 낙엽 속 땅 위나 묻힌 목재에 나며, 갓은 점성이 매우 강하고 흰빛에서 점토색이며 가장자리에 흰빛 외피막 조각이 붙고 대는 가늘다. 식용 부적합이다. 느타리(Pleurotus ostreatus)는 솜털 비늘도 턱받이도 없는 선반 모양의 갓을 만들고, 주름살은 짧은 옆대로 내려붙으며 포자문은 흰색에서 연보라색이다. 충분히 익히면 최고의 식용버섯이다. 뽕나무버섯(Armillaria mellea)은 빽빽하게 다발로 나고, 갓은 꿀 같은 노란색에 미세한 어두운 비늘이 있으며 포자문은 흰색이고 막질의 턱받이가 있다. 충분히 익혀야만 식용할 수 있고 날것은 독이 있다.",
+      "notes": "크고 부드러운 흰 솜털 비늘이 있는 연한 색 갓, 턱받이 띠 아래가 덥수룩한 굵은 대, 녹슨 갈색 포자, 쓴맛, 그리고 포플러, 흔히 통나무의 잘린 면에 나는 점을 함께 보면 알아볼 수 있다. 유럽 기록의 대부분은 9월에서 11월 사이이며 10월에 가장 많다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Didelis medieną ardantis lakštinis grybas, kurio blyškiai kreminė ar šviesiai ochriškai ruda kepurėlė padengta dideliais, minkštais, balsvais vilnoniais žvyneliais ir kurios krašte kabo vatiškos šydo liekanos. Tvirtas, buožiškas kotas virš vatiškos žiedo zonos balsvas ir lygus, o žemiau jos vilnoniai žvynuotas. Auga pavieniui ar nedidelėmis grupėmis ant gyvos ir negyvos tuopų medienos, dažnai žaizdose, ant nupjautų kelmų ir supjaustytų rąstų. Europoje gana dažnas ir plačiai paplitęs.",
+      "cap": "Kepurėlė 5–20 cm skersmens, iš pradžių pusrutulio formos, vėliau išgaubta, o galiausiai paplokščia su plačiu žemu gumburu. Ji blyškiai kreminė iki šviesiai ochriškai rudos ar pilkšvai geltonos, senstant centre tamsesnė. Paviršius sausas, padengtas dideliais, plokščiais, minkštais, balsvais vilnoniais žvyneliais, kurie lengvai nusitrina, todėl senos kepurėlės gali tapti beveik lygios. Kraštas ilgai lieka įlinkęs, nuo jo kabo vatiškos šydo liekanos.",
+      "hymenium": "Lakšteliai tankūs, prie koto išlenkti. Iš pradžių jie balsvi iki blyškiai pilkšvų, o bręstant sporoms tampa blankiai rūdžių rudumo, ašmenys šviesesni ir smulkiai blakstienuoti.",
+      "stipe": "Kotas 3–10 cm ilgio ir 1–3 cm storio, tvirtas, pilnaviduris, buožiškas, sustorėjusiu pagrindu. Virš vatiškos žiedo zonos jis balsvas ir lygus, žemiau padengtas minkštais, balsvais vilnoniais žvyneliais netaisyklingomis juostomis. Pagrindas senstant tampa ochriškai rudas iki tamsiai rudo.",
+      "flesh": "Minkštimas storas, tvirtas ir balsvas, koto pagrinde rusvas. Skonis kartus, kvapas nemalonus.",
+      "sporePrint": "Sporų milteliai rūdžių rudumo. Sporos lygios, elipsoidinės, 6–10 × 5–6 µm.",
+      "habitat": "Tai silpnas parazitas ir medieną ardantis saprotrofas, beveik visada ant tuopų (Populus), taip pat drebulių, tik retkarčiais ant karklų ir kitų lapuočių. Į gyvus medžius patenka per žaizdas ir medieną ardo toliau ir medžiui žuvus. Vaisiakūniai auga pavieniui ar nedidelėmis grupėmis ant kamienų, nupjautų kelmų, nuvirtusių rąstų ir medienos rietuvių pakrančių miškuose, parkuose, alėjose ir tuopų želdiniuose. Vaisiakūnius sudaro nuo rugsėjo iki lapkričio, dažniausiai spalį, o esant švelniems orams iki gruodžio.",
+      "uses": "Nevalgomas. Minkštimas kartus, todėl maistui nerenkamas.",
+      "confusion": "Žvynuotoji skujagalvė (Pholiota squarrosa) auga tankiais kuokštais prie gyvų medžių pamatų, jos kepurėlė ir kotas šiaudų geltonumo su tamsiais, atsikišusiais, smailiais žvyneliais, ir ji nuodinga. Auksaviršė skujagalvė (Pholiota aurivella) turi aukso geltonumo iki oranžiškai geltonos, drėgnu oru gleivėtą kepurėlę su išsibarsčiusiais plokščiais rūdžių rudumo žvyneliais ir auga kuokštais aukštai ant gyvų lapuočių kamienų; ji nevalgoma. Švelniaspalvė skujagalvė (Pholiota lenta) auga ant žemės paklotėje ar ant užkastos medienos, jos kepurėlė labai gleivėta, balsva iki molio spalvos, su balsvomis šydo kruopelėmis krašte, o kotas lieknas; ji nevalgoma. Gluosninė kreivabudė (Pleurotus ostreatus) sudaro lentynos formos kepurėles be vilnonių žvynelių ir be žiedo, jos lakšteliai nubėga ant trumpo šoninio koto, o sporų milteliai balti iki alyvinių; gerai termiškai apdorota ji yra vertingas valgomas grybas. Paprastasis kelmutis (Armillaria mellea) auga tankiais kuokštais, jo kepurėlė medaus geltonumo su smulkiais tamsiais žvyneliais, sporų milteliai balti, o žiedas plėviškas; jis valgomas tik gerai termiškai apdorotas, o žalias yra nuodingas.",
+      "notes": "Blyški kepurėlė su dideliais, minkštais, baltais vilnoniais žvyneliais, tvirtas kotas, žemiau žiedo zonos gauruotas, rūdžių rudumo sporos, kartus skonis ir augimas ant tuopų, dažnai ant rąstų pjūvio, kartu leidžia jį atpažinti. Dauguma Europos radinių užregistruota nuo rugsėjo iki lapkričio, daugiausia spalį.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://www.inaturalist.org/taxa/786894"
+      ],
+      "label": "gauruotoji skujagalvė"
+    },
+    "lv": {
+      "description": "Liela, koksni noārdoša lapiņu sēne ar bāli krēmkrāsas līdz gaiši okerbrūnu cepurīti, ko klāj lielas, mīkstas, bālganas vilnainas zvīņas, un ar vatei līdzīgām plīvura atliekām malā. Masīvais, vālesveida kātiņš virs vatei līdzīgās gredzena zonas ir bālgans un gluds, bet zem tās vilnaini zvīņains. Aug pa vienai vai nelielās grupās uz dzīvas un atmirušas papeļu koksnes, bieži brūcēs, uz nozāģētiem celmiem un zāģētiem baļķiem. Eiropā tā ir diezgan bieža un plaši izplatīta.",
+      "cap": "Cepurīte ir 5–20 cm plata, sākumā puslodes formas, tad izliekta un beigās saplacināta ar platu, zemu pauguru. Tā ir bāli krēmkrāsas līdz gaiši okerbrūna vai pelēcīgi dzeltena, ar vecumu centrā tumšāka. Virsma ir sausa, to klāj lielas, plakanas, mīkstas, bālganas vilnainas zvīņas, kas viegli noberžas, tāpēc vecas cepurītes var kļūt gandrīz gludas. Mala ilgi paliek ieliekta, un no tās nokarājas vatei līdzīgas plīvura atliekas.",
+      "hymenium": "Lapiņas ir biezas un pie kātiņa izliekti pieaugušas. Sākumā tās ir bālganas līdz bāli pelēcīgas, sporām nogatavojoties kļūst blāvi rūsganbrūnas, ar gaišāku, smalki bārkstainu asmeni.",
+      "stipe": "Kātiņš ir 3–10 cm garš un 1–3 cm resns, masīvs, pildīts un vālesveida ar sabiezinātu pamatni. Virs vatei līdzīgās gredzena zonas tas ir bālgans un gluds, zem tās klāts ar mīkstām, bālganām vilnainām zvīņām neregulārās joslās. Pamatne ar vecumu kļūst okerbrūna līdz tumši brūna.",
+      "flesh": "Mīkstums ir biezs, stingrs un bālgans, kātiņa pamatnē brūngans. Garša ir rūgta, smarža nepatīkama.",
+      "sporePrint": "Sporu pulveris ir rūsganbrūns. Sporas ir gludas un elipsoīdas, 6–10 × 5–6 µm.",
+      "habitat": "Tā ir vājuma parazīte un koksni noārdoša saprotrofa sēne, gandrīz vienmēr uz papelēm (Populus), arī uz apsēm, un tikai reizēm uz kārkliem un citiem lapu kokiem. Dzīvos kokos tā iekļūst caur brūcēm un turpina noārdīt koksni arī pēc koka nāves. Augļķermeņi aug pa vienam vai nelielās grupās uz stumbriem, nozāģētiem celmiem, nogāztiem baļķiem un malkas grēdām upju krastu mežos, parkos, alejās un papeļu stādījumos. Tā veido augļķermeņus no septembra līdz novembrim, visbiežāk oktobrī, un maigos laikapstākļos līdz pat decembrim.",
+      "uses": "Neēdama. Mīkstums ir rūgts, tāpēc pārtikai to nevāc.",
+      "confusion": "Spurainā zvīņene (Pholiota squarrosa) aug blīvos ceros pie dzīvu koku pamatnes, tās cepurīte un kātiņš ir salmu dzeltenā krāsā ar tumšām, atliektām, smailām zvīņām, un tā ir indīga. Zeltainā zvīņene (Pholiota aurivella) ir ar zeltaini dzeltenu līdz oranždzeltenu, mitrā laikā gļotainu cepurīti ar izkaisītām plakanām rūsganbrūnām zvīņām un aug ceros augstu uz dzīvu lapu koku stumbriem; tā ir neēdama. Mālubālā zvīņene (Pholiota lenta) aug uz augsnes nobirās vai uz ieraktas koksnes, tai ir ļoti gļotaina, bālgana līdz māla krāsas cepurīte ar bālganām plīvura pārslām malā un slaids kātiņš; tā ir neēdama. Austeru sānause (Pleurotus ostreatus) veido konsolveida cepurītes bez vilnainām zvīņām un bez gredzena, ar lapiņām, kas nolaižas uz īsa sānu kātiņa, un baltu līdz ceriņkrāsas sporu pulveri; rūpīgi termiski apstrādāta tā ir teicama ēdamā sēne. Parastā celmene (Armillaria mellea) aug blīvos ceros, tai ir medus dzeltena cepurīte ar smalkām tumšām zvīņiņām, balts sporu pulveris un plēvains gredzens; tā ir ēdama tikai pēc rūpīgas termiskās apstrādes un jēla ir indīga.",
+      "notes": "Bālā cepurīte ar lielām, mīkstām, baltām vilnainām zvīņām, masīvais kātiņš, kas zem gredzena zonas ir pinkains, rūsganbrūnās sporas, rūgtā garša un augšana uz papelēm, bieži uz baļķu griezuma virsmas, kopā ļauj to atpazīt. Lielākā daļa Eiropas atradumu ir no septembra līdz novembrim, ar maksimumu oktobrī.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+      ],
+      "label": "papeļu zvīņene"
+    },
+    "nl": {
+      "description": "Een grote, houtafbrekende plaatjeszwam met een bleek crème tot licht okerbruine hoed, bedekt met grote, zachte, witachtige wollige schubben en met watachtige velumresten aan de rand. De forse, knotsvormige steel is boven een watachtige ringzone witachtig en glad en daaronder wollig geschubd. Hij groeit alleen of in kleine groepjes op levend en dood populierenhout, vaak op wonden, zaagvlakken van stronken en gezaagde stammen. In Europa is hij vrij algemeen en wijdverbreid.",
+      "cap": "De hoed is 5–20 cm breed, eerst halfbolvormig, dan gewelfd en ten slotte afgeplat met een brede, lage bult. Hij is bleek crème tot licht okerbruin of grijsgeel en wordt met de leeftijd naar het midden toe donkerder. Het oppervlak is droog en bedekt met grote, vlakke, zachte, witachtige wollige schubben die gemakkelijk afwrijven, zodat oude hoeden bijna glad kunnen worden. De rand blijft lang ingerold en is behangen met watachtige velumresten.",
+      "hymenium": "De plaatjes staan dicht en zijn bij de steel uitgebogen aangehecht. Ze zijn eerst witachtig tot bleekgrijzig en worden dof roestbruin naarmate de sporen rijpen, met een lichtere, fijn gewimperde snede.",
+      "stipe": "De steel is 3–10 cm lang en 1–3 cm dik, fors, vol en knotsvormig met een verdikte voet. Boven de watachtige ringzone is hij witachtig en glad, daaronder bezet met zachte, witachtige wollige schubben in onregelmatige banden. De voet wordt met de leeftijd okerbruin tot donkerbruin.",
+      "flesh": "Het vlees is dik, stevig en witachtig, in de steelvoet bruinachtig. De smaak is bitter en de geur onaangenaam.",
+      "sporePrint": "De sporenprint is roestbruin. De sporen zijn glad en ellipsoïde, 6–10 × 5–6 µm.",
+      "habitat": "Het is een zwakteparasiet en houtafbrekende saprotroof, bijna altijd op populieren (Populus), ook op ratelpopulier, en slechts af en toe op wilgen en andere loofbomen. Hij dringt via wonden levende bomen binnen en breekt het hout verder af nadat de boom is afgestorven. Hij vormt vruchtlichamen alleen of in kleine groepjes op stammen, stronken, gevelde stammen en houtstapels in rivierbossen, parken, lanen en populierenaanplant. Hij verschijnt van september tot november, het vaakst in oktober, en bij zacht weer tot in december.",
+      "uses": "Oneetbaar. Het vlees is bitter, dus hij wordt niet voor consumptie verzameld.",
+      "confusion": "De schubbige bundelzwam (Pholiota squarrosa) groeit in dichte bundels aan de voet van levende bomen, heeft een strogele hoed en steel met donkere, opgerichte, spitse schubben en is giftig. De goudvliesbundelzwam (Pholiota aurivella) heeft een goudgele tot oranjegele hoed die bij vochtig weer slijmerig is, met verspreide vlakke roestbruine schubben, en groeit in bundels hoog op stammen van levende loofbomen; hij is oneetbaar. De slijmerige blekerik (Pholiota lenta) groeit op de grond tussen bladstrooisel of op begraven hout en heeft een zeer slijmerige, witachtige tot kleikleurige hoed met witachtige velumvlokjes aan de rand en een slanke steel; hij is oneetbaar. De gewone oesterzwam (Pleurotus ostreatus) vormt consoleachtige hoeden zonder wollige schubben en zonder ring, met plaatjes die aflopen op een korte, zijdelingse steel, en een witte tot lila sporenprint; goed gaargekookt is hij een uitstekende eetbare paddenstoel. De echte honingzwam (Armillaria mellea) groeit in dichte bundels en heeft een honinggele hoed met fijne donkere schubjes, een witte sporenprint en een vliezige ring; hij is alleen na grondig verhitten eetbaar en rauw giftig.",
+      "notes": "De bleke hoed met grote, zachte, witte wollige schubben, de forse steel die onder de ringzone ruig is, de roestbruine sporen, de bittere smaak en de groei op populier, vaak op de zaagvlakken van stammen, maken hem samen herkenbaar. De meeste Europese waarnemingen vallen tussen september en november, met een piek in oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Wollige_bundelzwam",
+        "https://www.gbif.org/species/2534161"
+      ],
+      "label": "wollige bundelzwam"
+    },
+    "no": {
+      "description": "En stor, vednedbrytende skivesopp med blekt kremfarget til lyst okerbrun hatt, som er dekket av store, myke, hvitaktige ullne skjell og har vattaktige slørrester i kanten. Den kraftige, køllformede stilken er hvitaktig og glatt over en vattaktig ringsone og ullen-skjellete under den. Den vokser enkeltvis eller i små grupper på levende og død poppelved, ofte på sår, snittflater på stubber og sagede stammer. I Europa er den ganske vanlig og vidt utbredt.",
+      "cap": "Hatten er 5–20 cm bred, først halvkuleformet, så hvelvet og til slutt utflatet med en bred, lav pukkel. Den er blekt kremfarget til lyst okerbrun eller grågul og blir med alderen mørkere mot midten. Overflaten er tørr og dekket av store, flate, myke, hvitaktige ullne skjell som lett gnis av, slik at gamle hatter kan bli nesten glatte. Kanten forblir lenge innrullet og er behengt med vattaktige slørrester.",
+      "hymenium": "Skivene står tett og er utbuktet ved stilken. De er først hvitaktige til blekt gråaktige og blir matt rustbrune etter hvert som sporene modnes, med en lysere, fint frynset egg.",
+      "stipe": "Stilken er 3–10 cm lang og 1–3 cm tykk, kraftig, fylt og køllformet med oppsvulmet basis. Over den vattaktige ringsonen er den hvitaktig og glatt, under den dekket av myke, hvitaktige ullne skjell i uregelmessige belter. Basis blir med alderen okerbrun til mørkebrun.",
+      "flesh": "Kjøttet er tykt, fast og hvitaktig, brunlig i stilkbasis. Smaken er bitter og lukten ubehagelig.",
+      "sporePrint": "Sporepulveret er rustbrunt. Sporene er glatte og ellipsoide, 6–10 × 5–6 µm.",
+      "habitat": "Den er en svakhetsparasitt og vednedbrytende saprotrof, nesten alltid på poppel (Populus), også osp, og bare av og til på selje og andre løvtrær. Den trenger inn i levende trær gjennom sår og fortsetter å bryte ned veden etter at treet er dødt. Fruktlegemene kommer enkeltvis eller i små grupper på stammer, stubber, felte stammer og tømmerstabler i elvekantskog, parker, alleer og poppelplantasjer. Den danner fruktlegemer fra september til november, oftest i oktober, og i mildt vær helt inn i desember.",
+      "uses": "Uspiselig. Kjøttet er bittert, så den plukkes ikke til mat.",
+      "confusion": "Raspskjellsopp (Pholiota squarrosa) vokser i tette knipper ved foten av levende trær, har strågul hatt og stilk med mørke, utstående, spisse skjell og er giftig. Pholiota aurivella har en gullgul til oransjegul hatt som er slimete i fuktig vær, med spredte flate rustbrune skjell, og vokser i knipper høyt oppe på stammer av levende løvtrær; den er uspiselig. Slimskjellsopp (Pholiota lenta) vokser på bakken i løvstrøet eller på nedgravd ved og har en svært slimete, hvitaktig til leirfarget hatt med hvitaktige slørfnugg i kanten og en slank stilk; den er uspiselig. Blågrå østerssopp (Pleurotus ostreatus) danner konsollformede hatter uten ullne skjell og uten ring, med skiver som løper ned på en kort, sidestilt stilk, og hvitt til lilla sporepulver; godt varmebehandlet er den en god matsopp. Ekte honningsopp (Armillaria mellea) vokser i tette knipper og har en honninggul hatt med fine mørke skjell, hvitt sporepulver og en hinneaktig ring; den er spiselig bare etter grundig varmebehandling og er giftig rå.",
+      "notes": "Den bleke hatten med store, myke, hvite ullne skjell, den kraftige stilken som er lodden under ringsonen, de rustbrune sporene, den bitre smaken og veksten på poppel, ofte på snittflaten av stammer, kjennetegner den til sammen. De fleste europeiske funnene er fra september til november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/8956668"
+      ],
+      "label": "ospeskjellsopp"
+    },
+    "pl": {
+      "description": "Duży, rozkładający drewno grzyb blaszkowy o jasnokremowym do jasnoochrowobrązowego kapeluszu pokrytym dużymi, miękkimi, białawymi wełnistymi łuskami i z watowatymi resztkami osłony zwisającymi z brzegu. Masywny, maczugowaty trzon jest nad watowatą strefą pierścieniową białawy i gładki, a poniżej niej wełnisto-łuskowaty. Rośnie pojedynczo lub w małych grupach na żywym i martwym drewnie topól, często na ranach, pniakach i ściętych kłodach. W Europie jest dość pospolity i szeroko rozprzestrzeniony.",
+      "cap": "Kapelusz ma średnicę 5–20 cm, początkowo jest półkulisty, potem wypukły, a w końcu płaski z szerokim, niskim garbem. Jest jasnokremowy do jasnoochrowobrązowego lub szarożółtego, z wiekiem ciemniejszy na środku. Powierzchnia jest sucha i pokryta dużymi, płaskimi, miękkimi, białawymi wełnistymi łuskami, które łatwo się ścierają, więc stare kapelusze mogą być prawie gładkie. Brzeg długo pozostaje podwinięty, a zwisają z niego watowate resztki osłony.",
+      "hymenium": "Blaszki są gęste i przy trzonie wykrojone. Początkowo są białawe do jasnoszarawych, w miarę dojrzewania zarodników stają się matowo rdzawobrązowe, a ich ostrza są jaśniejsze i drobno orzęsione.",
+      "stipe": "Trzon ma 3–10 cm długości i 1–3 cm grubości, jest masywny, pełny i maczugowaty, z obrzmiałą podstawą. Nad watowatą strefą pierścieniową jest białawy i gładki, poniżej pokryty miękkimi, białawymi wełnistymi łuskami ułożonymi w nieregularne pasy. Podstawa z wiekiem staje się ochrowobrązowa do ciemnobrązowej.",
+      "flesh": "Miąższ jest gruby, jędrny i białawy, w podstawie trzonu brązowawy. Smak jest gorzki, a zapach nieprzyjemny.",
+      "sporePrint": "Wysyp zarodników jest rdzawobrązowy. Zarodniki są gładkie, elipsoidalne, 6–10 × 5–6 µm.",
+      "habitat": "Jest słabym pasożytem i saprotrofem rozkładającym drewno, prawie zawsze na topolach (Populus), w tym na osice, tylko sporadycznie na wierzbach i innych drzewach liściastych. Wnika do żywych drzew przez rany i rozkłada drewno także po obumarciu drzewa. Owocniki wytwarza pojedynczo lub w małych grupach na pniach, pniakach, ściętych kłodach i stosach drewna w łęgach, parkach, alejach i na plantacjach. Owocniki pojawiają się od września do listopada, najczęściej w październiku, a przy łagodnej pogodzie aż do grudnia.",
+      "uses": "Niejadalny. Miąższ jest gorzki, dlatego nie zbiera się go do jedzenia.",
+      "confusion": "Łuskwiak nastroszony (Pholiota squarrosa) rośnie w gęstych kępach u podstawy żywych drzew, ma słomkowożółty kapelusz i trzon z ciemnymi, odstającymi, spiczastymi łuskami i jest trujący. Łuskwiak złotawy (Pholiota aurivella) ma złocistożółty do pomarańczowożółtego kapelusz, w wilgotną pogodę śluzowaty, z rozproszonymi płaskimi rdzawobrązowymi łuskami, i rośnie w kępach wysoko na pniach żywych drzew liściastych; jest niejadalny. Łuskwiak śluzowaty (Pholiota lenta) rośnie na ziemi wśród ściółki lub na zagrzebanym drewnie, ma bardzo śluzowaty, białawy do gliniastego kapelusz z białawymi resztkami osłony na brzegu i smukły trzon; jest niejadalny. Boczniak ostrygowaty (Pleurotus ostreatus) tworzy półkowate kapelusze bez wełnistych łusek i bez pierścienia, z blaszkami zbiegającymi na krótki boczny trzon i białym do liliowego wysypem zarodników; po dokładnej obróbce termicznej jest wybornym grzybem jadalnym. Opieńka miodowa (Armillaria mellea) rośnie w gęstych kępach, ma miodowożółty kapelusz z drobnymi ciemnymi łuseczkami, biały wysyp zarodników i błoniasty pierścień; jest jadalna tylko po dokładnej obróbce termicznej, a na surowo jest trująca.",
+      "notes": "Jasny kapelusz z dużymi, miękkimi, białymi wełnistymi łuskami, masywny trzon kosmaty poniżej strefy pierścieniowej, rdzawobrązowe zarodniki, gorzki smak i wzrost na topoli, często na powierzchni cięcia kłód, razem pozwalają go rozpoznać. Większość europejskich notowań przypada na okres od września do listopada, ze szczytem w październiku.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/%C5%81uskwiak_topolowy",
+        "https://www.wikidata.org/wiki/Q263721"
+      ],
+      "label": "łuskwiak topolowy"
+    },
+    "pt": {
+      "description": "Um cogumelo grande de lâminas que decompõe a madeira, com chapéu creme-pálido a castanho-ocráceo claro coberto de grandes escamas lanosas, macias e esbranquiçadas, e com restos algodonosos de véu pendentes da margem. O pé, robusto e claviforme, é esbranquiçado e liso acima de uma zona anelar algodonosa e lanoso-escamoso abaixo dela. Cresce isolado ou em pequenos grupos sobre madeira viva e morta de choupos, muitas vezes em feridas, cepos cortados e troncos serrados. Na Europa é bastante comum e amplamente distribuído.",
+      "cap": "O chapéu mede 5–20 cm, primeiro hemisférico, depois convexo e por fim aplanado com um umbo largo e baixo. É creme-pálido a castanho-ocráceo claro ou amarelo-acinzentado e escurece para o centro com a idade. A superfície é seca e coberta de grandes escamas lanosas, planas, macias e esbranquiçadas que se soltam facilmente, de modo que os chapéus velhos podem ficar quase lisos. A margem mantém-se enrolada durante muito tempo e tem restos algodonosos de véu.",
+      "hymenium": "As lâminas são apertadas e chanfradas junto ao pé. São primeiro esbranquiçadas a acinzentadas-pálidas e tornam-se castanho-ferrugem baço à medida que os esporos amadurecem, com a aresta mais pálida e finamente franjada.",
+      "stipe": "O pé mede 3–10 cm de comprimento e 1–3 cm de espessura; é robusto, cheio e claviforme, com a base dilatada. Acima da zona anelar algodonosa é esbranquiçado e liso; abaixo dela está coberto de escamas lanosas, macias e esbranquiçadas em faixas irregulares. A base torna-se castanho-ocrácea a castanho-escura com a idade.",
+      "flesh": "A carne é espessa, firme e esbranquiçada, acastanhada na base do pé. O sabor é amargo e o cheiro desagradável.",
+      "sporePrint": "A esporada é castanho-ferrugem. Os esporos são lisos e elipsoides, 6–10 × 5–6 µm.",
+      "habitat": "É um parasita fraco e um saprotrófico decompositor da madeira, quase sempre em choupos (Populus), incluindo o choupo-tremedor, e só ocasionalmente em salgueiros e outras árvores folhosas. Entra nas árvores vivas por feridas e continua a decompor a madeira depois de a árvore morrer. Frutifica isolado ou em pequenos grupos em troncos, cepos cortados, troncos abatidos e pilhas de madeira em matas ribeirinhas, parques, alamedas e choupais. Aparece de setembro a novembro, sobretudo em outubro, e com tempo ameno até dezembro.",
+      "uses": "Não comestível. A carne é amarga, por isso não é apanhado para consumo.",
+      "confusion": "Pholiota squarrosa cresce em tufos densos na base de árvores vivas; o chapéu e o pé são amarelo-palha com escamas escuras, levantadas e pontiagudas, e é venenoso. Pholiota aurivella tem chapéu amarelo-dourado a amarelo-alaranjado, viscoso com tempo húmido, com escamas planas castanho-ferrugem dispersas, e cresce em tufos bem alto em troncos de folhosas vivas; não é comestível. Pholiota lenta cresce no solo entre a folhada ou em madeira enterrada e tem chapéu muito viscoso, esbranquiçado a cor de argila, com flocos esbranquiçados de véu na margem e pé esguio; não é comestível. O cogumelo-ostra (Pleurotus ostreatus) forma chapéus em prateleira sem escamas lanosas nem anel, com lâminas decorrentes sobre um pé lateral curto e esporada branca a lilás; bem cozinhado é um excelente comestível. A armilária-cor-de-mel (Armillaria mellea) cresce em tufos densos e tem chapéu amarelo-mel com finas escamas escuras, esporada branca e anel membranoso; só é comestível depois de bem cozinhada e é venenosa crua.",
+      "notes": "O chapéu pálido com grandes escamas lanosas, macias e brancas, o pé robusto e hirsuto abaixo da zona anelar, os esporos castanho-ferrugem, o sabor amargo e o crescimento em choupo, muitas vezes na face de corte dos troncos, identificam-no em conjunto. A maioria dos registos europeus situa-se entre setembro e novembro, com um pico em outubro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mare cu lamele, care descompune lemnul, cu pălăria crem-pal până la brun-ocru deschis, acoperită de solzi mari, lânoși, moi și albicioși, și cu resturi vătoase de văl atârnând la margine. Piciorul robust, măciucat, este albicios și neted deasupra unei zone inelare vătoase și lânos-solzos dedesubt. Crește solitar sau în grupuri mici pe lemnul viu și mort al plopilor, adesea pe răni, cioturi tăiate și bușteni tăiați cu fierăstrăul. În Europa este destul de comună și larg răspândită.",
+      "cap": "Pălăria are 5–20 cm, la început emisferică, apoi convexă și în final aplatizată, cu un umbo lat și scund. Este crem-pal până la brun-ocru deschis sau galben-cenușiu și se închide spre centru odată cu vârsta. Suprafața este uscată și acoperită de solzi mari, plați, lânoși, moi și albicioși, care se șterg ușor, astfel încât pălăriile bătrâne pot deveni aproape netede. Marginea rămâne mult timp răsfrântă și poartă resturi vătoase de văl.",
+      "hymenium": "Lamelele sunt dese și scobite la picior. La început sunt albicioase până la cenușiu-pal și devin brun-ruginii mate pe măsură ce sporii se maturizează, cu muchia mai deschisă și fin franjurată.",
+      "stipe": "Piciorul are 3–10 cm lungime și 1–3 cm grosime, este robust, plin și măciucat, cu baza îngroșată. Deasupra zonei inelare vătoase este albicios și neted, iar dedesubt este acoperit de solzi lânoși, moi și albicioși dispuși în benzi neregulate. Baza devine brun-ocru până la brun închis odată cu vârsta.",
+      "flesh": "Carnea este groasă, fermă și albicioasă, brunie în baza piciorului. Gustul este amar, iar mirosul neplăcut.",
+      "sporePrint": "Amprenta sporilor este brun-ruginie. Sporii sunt netezi și elipsoidali, 6–10 × 5–6 µm.",
+      "habitat": "Este un parazit de slăbiciune și un saprotrof care descompune lemnul, aproape întotdeauna pe plopi (Populus), inclusiv pe plopul tremurător, și doar ocazional pe salcii și alte foioase. Pătrunde în arborii vii prin răni și continuă să descompună lemnul după moartea arborelui. Fructifică solitar sau în grupuri mici pe trunchiuri, cioturi tăiate, bușteni doborâți și stive de lemn în zăvoaie, parcuri, alei și plantații de plop. Apare din septembrie până în noiembrie, cel mai des în octombrie, iar pe vreme blândă până în decembrie.",
+      "uses": "Necomestibilă. Carnea este amară, de aceea nu se culege pentru consum.",
+      "confusion": "Bureții solzoși (Pholiota squarrosa) cresc în tufe dese la baza arborilor vii, au pălăria și piciorul galben-pai cu solzi închiși la culoare, ridicați și ascuțiți și sunt otrăvitori. Pholiota aurivella are pălăria galben-aurie până la galben-portocalie, vâscoasă pe vreme umedă, cu solzi plați brun-ruginii răzleți, și crește în tufe sus pe trunchiurile foioaselor vii; este necomestibilă. Pholiota lenta crește pe sol printre frunzele căzute sau pe lemn îngropat și are pălăria foarte vâscoasă, albicioasă până la culoarea argilei, cu fulgi albicioși de văl la margine, și piciorul zvelt; este necomestibilă. Păstrăvul de fag (Pleurotus ostreatus) formează pălării în formă de consolă fără solzi lânoși și fără inel, cu lamele decurente pe un picior lateral scurt și amprenta sporilor albă până la liliachie; bine gătit este un comestibil excelent. Ghebele de toamnă (Armillaria mellea) cresc în tufe dese și au pălăria galben-mierie cu solzi fini închiși la culoare, amprenta sporilor albă și un inel membranos; sunt comestibile doar după o preparare termică temeinică și sunt otrăvitoare crude.",
+      "notes": "Pălăria palidă cu solzi mari, lânoși, moi și albi, piciorul robust și zburlit sub zona inelară, sporii brun-ruginii, gustul amar și creșterea pe plop, adesea pe suprafața de tăiere a buștenilor, o identifică împreună. Majoritatea înregistrărilor europene se situează între septembrie și noiembrie, cu un maxim în octombrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Крупный пластинчатый гриб, разрушающий древесину, с бледно-кремовой или светло-охристо-коричневой шляпкой, покрытой крупными мягкими беловатыми шерстистыми чешуйками, и с ватообразными остатками покрывала по краю. Мощная булавовидная ножка выше ватообразной кольцевой зоны беловатая и гладкая, ниже неё шерстисто-чешуйчатая. Растёт одиночно или небольшими группами на живой и мёртвой древесине тополей, часто на ранах, спилах пней и распиленных стволах. В Европе довольно обычен и широко распространён.",
+      "cap": "Шляпка 5–20 см в диаметре, сначала полушаровидная, затем выпуклая и в конце распростёртая с широким низким бугорком. Она бледно-кремовая до светло-охристо-коричневой или серовато-жёлтой, с возрастом к центру темнее. Поверхность сухая, покрыта крупными плоскими мягкими беловатыми шерстистыми чешуйками, которые легко стираются, поэтому старые шляпки могут становиться почти гладкими. Край долго остаётся подвёрнутым, с него свисают ватообразные остатки покрывала.",
+      "hymenium": "Пластинки частые, у ножки выемчатые. Сначала они беловатые до бледно-сероватых, по мере созревания спор становятся тускло-ржаво-коричневыми, с более светлым, тонко бахромчатым краем.",
+      "stipe": "Ножка 3–10 см длиной и 1–3 см толщиной, мощная, сплошная, булавовидная, с утолщённым основанием. Выше ватообразной кольцевой зоны она беловатая и гладкая, ниже покрыта мягкими беловатыми шерстистыми чешуйками в виде неправильных поясков. Основание с возрастом становится охристо-коричневым до тёмно-коричневого.",
+      "flesh": "Мякоть толстая, плотная, беловатая, в основании ножки буроватая. Вкус горький, запах неприятный.",
+      "sporePrint": "Споровый порошок ржаво-коричневый. Споры гладкие, эллипсоидные, 6–10 × 5–6 мкм.",
+      "habitat": "Слабый паразит и разрушающий древесину сапротроф, почти всегда на тополях (Populus), в том числе на осине, лишь изредка на ивах и других лиственных деревьях. Проникает в живые деревья через раны и продолжает разрушать древесину после гибели дерева. Плодовые тела появляются одиночно или небольшими группами на стволах, спилах пней, поваленных стволах и штабелях древесины в пойменных лесах, парках, аллеях и тополевых посадках. Плодоносит с сентября по ноябрь, чаще всего в октябре, а в мягкую погоду до декабря.",
+      "uses": "Несъедобен. Мякоть горькая, поэтому для еды его не собирают.",
+      "confusion": "Чешуйчатка обыкновенная (Pholiota squarrosa) растёт густыми пучками у основания живых деревьев, её шляпка и ножка соломенно-жёлтые с тёмными оттопыренными заострёнными чешуйками, и она ядовита. Чешуйчатка золотистая (Pholiota aurivella) имеет золотисто-жёлтую до оранжево-жёлтой шляпку, слизистую во влажную погоду, с разбросанными плоскими ржаво-коричневыми чешуйками, и растёт пучками высоко на стволах живых лиственных деревьев; она несъедобна. Чешуйчатка клейкая (Pholiota lenta) растёт на земле среди опада или на погребённой древесине, у неё очень слизистая беловатая до глинистой шляпка с беловатыми хлопьями покрывала по краю и тонкая ножка; она несъедобна. Вешенка обыкновенная (Pleurotus ostreatus) образует консолевидные шляпки без шерстистых чешуек и без кольца, с пластинками, нисходящими на короткую боковую ножку, и белым до сиреневого споровым порошком; после тщательной тепловой обработки это деликатесный съедобный гриб. Опёнок осенний (Armillaria mellea) растёт густыми пучками, у него медово-жёлтая шляпка с мелкими тёмными чешуйками, белый споровый порошок и плёнчатое кольцо; он съедобен только после тщательной тепловой обработки, а в сыром виде ядовит.",
+      "notes": "Бледная шляпка с крупными мягкими белыми шерстистыми чешуйками, мощная ножка, лохматая ниже кольцевой зоны, ржаво-коричневые споры, горький вкус и рост на тополе, часто на спилах стволов, в совокупности позволяют его узнать. Большинство европейских находок приходится на сентябрь–ноябрь, с максимумом в октябре.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%A7%D0%B5%D1%88%D1%83%D0%B9%D1%87%D0%B0%D1%82%D0%BA%D0%B0_%D1%80%D0%B0%D0%B7%D1%80%D1%83%D1%88%D0%B0%D1%8E%D1%89%D0%B0%D1%8F",
+        "https://www.wikidata.org/wiki/Q263721"
+      ],
+      "label": "чешуйчатка разрушающая"
+    },
+    "sk": {
+      "description": "Veľká drevokazná lupeňová huba so svetlokrémovým až svetlo okrovohnedým klobúkom pokrytým veľkými, mäkkými, belavými vlnatými šupinami a s vatovitými zvyškami závoja na okraji. Mohutný, kyjovitý hlúbik je nad vatovitou prstencovou zónou belavý a hladký, pod ňou vlnato šupinatý. Rastie jednotlivo alebo v malých skupinách na živom aj odumretom dreve topoľov, často na ranách, pňoch a pílených kmeňoch. V Európe je pomerne hojná a rozšírená.",
+      "cap": "Klobúk má priemer 5–20 cm, najprv je polguľovitý, potom vypuklý a napokon zrovnaný so širokým, nízkym hrbolom. Je svetlokrémový až svetlo okrovohnedý alebo sivožltý, so starnutím v strede tmavší. Povrch je suchý a pokrytý veľkými, plochými, mäkkými, belavými vlnatými šupinami, ktoré sa ľahko zotierajú, takže staré klobúky môžu byť takmer hladké. Okraj zostáva dlho podvinutý a visia z neho vatovité zvyšky závoja.",
+      "hymenium": "Lupene sú husté a pri hlúbiku vykrojené. Najprv sú belavé až svetlosivasté, s dozrievaním výtrusov sa sfarbujú do matne hrdzavohnedej a ostrie majú svetlejšie, jemne strapkaté.",
+      "stipe": "Hlúbik je 3–10 cm dlhý a 1–3 cm hrubý, mohutný, plný a kyjovitý so zdureninou na báze. Nad vatovitou prstencovou zónou je belavý a hladký, pod ňou je pokrytý mäkkými, belavými vlnatými šupinami v nepravidelných pásoch. Báza so starnutím okrovohnedne až tmavohnedne.",
+      "flesh": "Dužina je hrubá, pevná a belavá, v báze hlúbika hnedastá. Chuť je horká a vôňa nepríjemná.",
+      "sporePrint": "Výtrusný prach je hrdzavohnedý. Výtrusy sú hladké, elipsoidné, 6–10 × 5–6 µm.",
+      "habitat": "Je to slabý parazit a drevokazná saprotrofná huba, takmer vždy na topoľoch (Populus) vrátane osiky, len zriedka na vŕbach a iných listnatých drevinách. Do živých stromov preniká ranami a po odumretí stromu drevo ďalej rozkladá. Plodnice tvorí jednotlivo alebo v malých skupinách na kmeňoch, pňoch, zoťatých kmeňoch a na hromadách dreva v lužných lesoch, parkoch, alejach a plantážach. Výskyt je od septembra do novembra, najčastejšie v októbri, a v miernom počasí až do decembra.",
+      "uses": "Nejedlá. Dužina je horká, preto sa na jedenie nezbiera.",
+      "confusion": "Šupinovka šupinatá (Pholiota squarrosa) rastie v hustých trsoch pri báze živých stromov, klobúk aj hlúbik má slamovožlté s tmavými, odstávajúcimi, špicatými šupinami a je jedovatá. Šupinovka zlatozávojová (Pholiota aurivella) má zlatožltý až oranžovožltý klobúk, za vlhka slizký, s roztrúsenými plochými hrdzavohnedými šupinami, a rastie v trsoch vysoko na kmeňoch živých listnáčov; je nejedlá. Šupinovka hlinovookrová (Pholiota lenta) rastie na zemi v opadanke alebo na zahrabanom dreve, má veľmi slizký belavý až hlinovo sfarbený klobúk s belavými zvyškami závoja na okraji a štíhly hlúbik; je nejedlá. Hliva ustricová (Pleurotus ostreatus) tvorí policovité klobúky bez vlnatých šupín a bez prstenca, s lupeňmi zbiehajúcimi na krátky bočný hlúbik a s bielym až fialkastým výtrusným prachom; po dôkladnom tepelnom spracovaní je výborná jedlá huba. Podpňovka obyčajná (Armillaria mellea) rastie v hustých trsoch, má medovožltý klobúk s jemnými tmavými šupinkami, biely výtrusný prach a blanitý prstenec; jedlá je len po dôkladnom tepelnom spracovaní a za surova je jedovatá.",
+      "notes": "Svetlý klobúk s veľkými, mäkkými, bielymi vlnatými šupinami, mohutný hlúbik pod prstencovou zónou strapatý, hrdzavohnedé výtrusy, horká chuť a rast na topoli, často na reznej ploche kmeňov, ju spolu spoľahlivo odlišujú. Väčšina európskych nálezov pochádza zo septembra až novembra s vrcholom v októbri.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.gbif.org/species/2534161"
+      ],
+      "label": "šupinovka zhubná"
+    },
+    "sl": {
+      "description": "Velika gliva z lističi, ki razkraja les, s svetlo kremastim do svetlo okrasto rjavim klobukom, pokritim z velikimi, mehkimi, belkastimi volnatimi luskami, in z vatastimi ostanki zastiralca na robu. Čokat, kijast bet je nad vatasto obročasto cono belkast in gladek, pod njo pa volnato luskast. Raste posamič ali v manjših skupinah na živem in odmrlem lesu topolov, pogosto na ranah, štorih in žaganih hlodih. V Evropi je precej pogosta in razširjena.",
+      "cap": "Klobuk meri 5–20 cm, sprva je polkroglast, nato izbočen in na koncu sploščen s širokim, nizkim grbom. Je svetlo kremast do svetlo okrasto rjav ali sivo rumen, s starostjo na sredini temnejši. Površina je suha in pokrita z velikimi, ploščatimi, mehkimi, belkastimi volnatimi luskami, ki se zlahka obrišejo, zato so stari klobuki lahko skoraj gladki. Rob dolgo ostane podvihan in z njega visijo vatasti ostanki zastiralca.",
+      "hymenium": "Lističi so gosti in ob betu izrezani. Sprva so belkasti do svetlo sivkasti, ko trosi dozorijo, postanejo motno rjasto rjavi, rob pa je svetlejši in drobno resast.",
+      "stipe": "Bet je dolg 3–10 cm in debel 1–3 cm, čokat, poln in kijast z odebeljenim dnom. Nad vatasto obročasto cono je belkast in gladek, pod njo pokrit z mehkimi, belkastimi volnatimi luskami v nepravilnih pasovih. Dno s starostjo postane okrasto rjavo do temno rjavo.",
+      "flesh": "Meso je debelo, čvrsto in belkasto, v dnu beta rjavkasto. Okus je grenak, vonj pa neprijeten.",
+      "sporePrint": "Trosni prah je rjasto rjav. Trosi so gladki, elipsoidni, 6–10 × 5–6 µm.",
+      "habitat": "Je šibek zajedavec in saprotrof, ki razkraja les, skoraj vedno na topolih (Populus), tudi na trepetliki, le redko na vrbah in drugih listavcih. V živa drevesa vdre skozi rane in les razkraja tudi po odmrtju drevesa. Trosnjake tvori posamič ali v manjših skupinah na deblih, štorih, podrtih hlodih in skladovnicah lesa v obrečnih gozdovih, parkih, drevoredih in nasadih. Trosnjaki se pojavljajo od septembra do novembra, najpogosteje oktobra, ob milem vremenu pa vse do decembra.",
+      "uses": "Neužitna. Meso je grenko, zato je ne nabiramo za hrano.",
+      "confusion": "Hrapavi luskinar (Pholiota squarrosa) raste v gostih šopih ob dnu živih dreves, klobuk in bet ima slamnato rumena s temnimi, štrlečimi, koničastimi luskami in je strupen. Pholiota aurivella ima zlato rumen do oranžno rumen klobuk, ki je v vlažnem vremenu sluzast, z raztresenimi ploščatimi rjasto rjavimi luskami, in raste v šopih visoko na deblih živih listavcev; je neužitna. Bledi luskinar (Pholiota lenta) raste na tleh med odpadlim listjem ali na zakopanem lesu, ima zelo sluzast belkast do ilovnato obarvan klobuk z belkastimi ostanki zastiralca na robu in vitek bet; je neužiten. Bukov ostrigar (Pleurotus ostreatus) tvori policaste klobuke brez volnatih lusk in brez obročka, z lističi, ki se spuščajo na kratek stranski bet, in z belim do lilastim trosnim prahom; po temeljiti toplotni obdelavi je odlična užitna gliva. Sivorumena mraznica (Armillaria mellea) raste v gostih šopih, ima medeno rumen klobuk z drobnimi temnimi luskicami, bel trosni prah in kožnat obroček; užitna je le po temeljiti toplotni obdelavi, surova pa je strupena.",
+      "notes": "Svetel klobuk z velikimi, mehkimi, belimi volnatimi luskami, čokat bet, ki je pod obročasto cono kosmat, rjasto rjavi trosi, grenak okus in rast na topolu, pogosto na prerezu hlodov, jo skupaj zanesljivo ločijo. Večina evropskih najdb je med septembrom in novembrom, z vrhom oktobra.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+        "https://www.inaturalist.org/taxa/786894"
+      ],
+      "label": "topolov luskinar"
+    },
+    "sr": {
+      "description": "Крупна гљива са листићима која разлаже дрво, са светлокрем до светло окерастомрким шеширом прекривеним великим, меким, беличастим вунастим љуспама и са ватастим остацима вела на ивици. Здепаста, батинаста дршка изнад ватасте прстенасте зоне је беличаста и глатка, а испод ње вунасто љуспава. Расте појединачно или у малим групама на живом и мртвом дрвету топола, често на ранама, пањевима и тестерисаним трупцима. У Европи је прилично честа и распрострањена.",
+      "cap": "Шешир је пречника 5–20 cm, у почетку полулоптаст, затим испупчен и најзад заравњен са широком, ниском грбом. Светлокрем је до светло окерастомрк или сивожут, са старењем у средини тамнији. Површина је сува и прекривена великим, пљоснатим, меким, беличастим вунастим љуспама које се лако бришу, па стари шешири могу бити готово глатки. Ивица дуго остаје подвијена и са ње висе ватасти остаци вела.",
+      "hymenium": "Листићи су густи и уз дршку урезани. У почетку су беличасти до светлосивкасти, а сазревањем спора постају мутно рђастомрки, са светлијом, ситно ресастом ивицом.",
+      "stipe": "Дршка је дуга 3–10 cm и дебела 1–3 cm, здепаста, пуна и батинаста са задебљалом основом. Изнад ватасте прстенасте зоне беличаста је и глатка, а испод ње прекривена меким, беличастим вунастим љуспама у неправилним појасевима. Основа са старењем постаје окерастомрка до тамномрка.",
+      "flesh": "Месо је дебело, чврсто и беличасто, у основи дршке мркасто. Укус је горак, а мирис непријатан.",
+      "sporePrint": "Отисак спора је рђастомрк. Споре су глатке, елипсоидне, 6–10 × 5–6 µm.",
+      "habitat": "Слаб је паразит и сапротроф који разлаже дрво, готово увек на тополама (Populus), укључујући јасику, а само повремено на врбама и другим лишћарима. У живо дрво продире кроз ране и наставља да разлаже дрво и пошто стабло угине. Плодна тела образује појединачно или у малим групама на стаблима, пањевима, обореним трупцима и сложеном дрвету у плавним шумама, парковима, дрворедима и засадима. Плодна тела се јављају од септембра до новембра, најчешће у октобру, а по благом времену све до децембра.",
+      "uses": "Нејестива. Месо је горко, па се не сакупља за јело.",
+      "confusion": "Храпава љускавица (Pholiota squarrosa) расте у густим бусенима при дну живих стабала, шешир и дршка су јој сламастожути са тамним, штрчећим, шиљатим љуспама и отровна је. Pholiota aurivella има златножут до наранџастожут шешир, слузав по влажном времену, са раштрканим пљоснатим рђастомрким љуспама, и расте у бусенима високо на стаблима живих лишћара; нејестива је. Pholiota lenta расте на тлу у листинцу или на закопаном дрвету, има веома слузав беличаст до глинастомрк шешир са беличастим остацима вела на ивици и витку дршку; нејестива је. Буковача (Pleurotus ostreatus) образује полицасте шешире без вунастих љуспи и без прстена, са листићима који се спуштају низ кратку бочну дршку и са белим до лила отиском спора; после темељне термичке обраде одлична је јестива гљива. Пуза (Armillaria mellea) расте у густим бусенима, има медножут шешир са ситним тамним љуспицама, бео отисак спора и опнаст прстен; јестива је само после темељне термичке обраде, а сирова је отровна.",
+      "notes": "Светао шешир са великим, меким, белим вунастим љуспама, здепаста дршка чупава испод прстенасте зоне, рђастомрке споре, горак укус и раст на тополи, често на пресеку трупаца, заједно је поуздано разликују. Већина европских налаза потиче од септембра до новембра, са врхунцем у октобру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En stor, vednedbrytande skivling med blekt krämfärgad till ljust ockrabrun hatt, som är täckt av stora, mjuka, vitaktiga ulliga fjäll och har vaddlika slöjrester i kanten. Den kraftiga, klubbformade foten är vitaktig och slät ovanför en vaddlik ringzon och ullig-fjällig nedanför den. Den växer ensam eller i små grupper på levande och död poppelved, ofta på sår, snittytor på stubbar och sågade stammar. I Europa är den ganska vanlig och vitt spridd.",
+      "cap": "Hatten är 5–20 cm bred, först halvklotformad, sedan välvd och till sist utbredd med en bred, låg puckel. Den är blekt krämfärgad till ljust ockrabrun eller gråaktigt gul och blir med åldern mörkare mot mitten. Ytan är torr och täckt av stora, platta, mjuka, vitaktiga ulliga fjäll som lätt gnids av, så att gamla hattar kan bli nästan släta. Kanten förblir länge inrullad och är behängd med vaddlika slöjrester.",
+      "hymenium": "Skivorna står tätt och är urnupna vid foten. De är först vitaktiga till blekt gråaktiga och blir matt rostbruna när sporerna mognar, med en ljusare, fint fransad egg.",
+      "stipe": "Foten är 3–10 cm lång och 1–3 cm tjock, kraftig, fylld och klubbformad med uppsvälld bas. Ovanför den vaddlika ringzonen är den vitaktig och slät, nedanför täckt av mjuka, vitaktiga ulliga fjäll i oregelbundna band. Basen blir med åldern ockrabrun till mörkbrun.",
+      "flesh": "Köttet är tjockt, fast och vitaktigt, brunaktigt i fotbasen. Smaken är bitter och lukten obehaglig.",
+      "sporePrint": "Sporpulvret är rostbrunt. Sporerna är släta och ellipsoida, 6–10 × 5–6 µm.",
+      "habitat": "Den är en svaghetsparasit och vednedbrytande saprotrof, nästan alltid på poppel (Populus), även asp, och bara ibland på vide och andra lövträd. Den tränger in i levande träd genom sår och fortsätter att bryta ned veden efter att trädet har dött. Fruktkropparna kommer ensamma eller i små grupper på stammar, stubbar, fällda stammar och virkesstaplar i strandskogar, parker, alléer och poppelplanteringar. Den bildar fruktkroppar från september till november, oftast i oktober, och vid milt väder ända in i december.",
+      "uses": "Oätlig. Köttet är bittert, så den plockas inte som matsvamp.",
+      "confusion": "Fjällig tofsskivling (Pholiota squarrosa) växer i täta tuvor vid basen av levande träd, har strågul hatt och fot med mörka, utstående, spetsiga fjäll och är giftig. Pholiota aurivella har en guldgul till orangegul hatt som är slemmig i fuktigt väder, med spridda platta rostbruna fjäll, och växer i tuvor högt upp på stammar av levande lövträd; den är oätlig. Slemflamskivling (Pholiota lenta) växer på marken bland förna eller på nedgrävd ved och har en mycket slemmig, vitaktig till lerfärgad hatt med vitaktiga slöjflockar i kanten och en smal fot; den är oätlig. Ostronmussling (Pleurotus ostreatus) bildar konsolformade hattar utan ulliga fjäll och utan ring, med skivor som löper ned på en kort, sidoställd fot, och vitt till lila sporpulver; väl tillagad är den en läcker matsvamp. Sydlig honungsskivling (Armillaria mellea) växer i täta tuvor och har en honungsgul hatt med fina mörka fjäll, vitt sporpulver och en hinnaktig ring; den är ätlig endast efter grundlig tillagning och giftig rå.",
+      "notes": "Den bleka hatten med stora, mjuka, vita ulliga fjäll, den kraftiga foten som är luden nedanför ringzonen, de rostbruna sporerna, den bittra smaken och växten på poppel, ofta på snittytan av stammar, kännetecknar den tillsammans. De flesta europeiska fynden görs mellan september och november, med en topp i oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Poppeltofsskivling",
+        "https://www.gbif.org/species/8956668"
+      ],
+      "label": "poppeltofsskivling"
+    },
+    "tr": {
+      "description": "Odunu çürüten, büyük, lamelli bir mantardır; soluk krem ile açık okra kahverengi arasındaki şapkası iri, yumuşak, beyazımsı yünümsü pullarla kaplıdır ve kenarından pamuksu örtü kalıntıları sarkar. Kalın, lobut biçimli sapı pamuksu halka bölgesinin üstünde beyazımsı ve düz, altında ise yünümsü pulludur. Kavakların canlı ve ölü odunu üzerinde, çoğunlukla yaralarda, kesilmiş kütüklerde ve biçilmiş tomruklarda tek tek ya da küçük gruplar hâlinde yetişir. Avrupa'da oldukça yaygındır ve geniş bir alana yayılmıştır.",
+      "cap": "Şapka 5–20 cm çapındadır; önce yarım küre biçiminde, sonra dışbükey olur ve sonunda geniş, alçak bir tümsekle yassılaşır. Soluk krem ile açık okra kahverengi ya da grimsi sarı arasındadır ve yaşlandıkça ortaya doğru koyulaşır. Yüzey kurudur ve kolayca silinen iri, yassı, yumuşak, beyazımsı yünümsü pullarla kaplıdır; bu yüzden yaşlı şapkalar neredeyse düz hâle gelebilir. Kenar uzun süre içe kıvrık kalır ve üzerinden pamuksu örtü kalıntıları sarkar.",
+      "hymenium": "Lameller sıktır ve sapa birleştikleri yerde oyuktur. Önce beyazımsı ile soluk grimsi arasındadır, sporlar olgunlaştıkça mat pas kahverengisine döner; ağızları daha açık renkli ve ince saçaklıdır.",
+      "stipe": "Sap 3–10 cm uzunluğunda ve 1–3 cm kalınlığındadır; kalın, dolu ve lobut biçimlidir, tabanı şişkindir. Pamuksu halka bölgesinin üstünde beyazımsı ve düzdür, altında düzensiz kuşaklar hâlinde yumuşak, beyazımsı yünümsü pullarla kaplıdır. Taban yaşlandıkça okra kahverengi ile koyu kahverengi arasında bir renk alır.",
+      "flesh": "Et kalın, sıkı ve beyazımsıdır, sap tabanında kahverengimsidir. Tadı acı, kokusu hoş değildir.",
+      "sporePrint": "Spor izi pas kahverengisidir. Sporlar düz ve elipsoittir, 6–10 × 5–6 µm.",
+      "habitat": "Zayıflık paraziti ve odunu çürüten bir saprotroftur; hemen her zaman kavaklarda (Populus), titrek kavakta da, yalnızca ara sıra söğütlerde ve başka geniş yapraklı ağaçlarda yetişir. Canlı ağaçlara yaralardan girer ve ağaç öldükten sonra da odunu çürütmeyi sürdürür. Meyve gövdeleri dere kenarı ormanlarında, parklarda, ağaçlı yollarda ve kavak plantasyonlarında gövdeler, kesilmiş kütükler, devrilmiş tomruklar ve odun yığınları üzerinde tek tek ya da küçük gruplar hâlinde çıkar. Eylülden kasıma kadar, en çok ekimde, ılık havalarda ise aralığa kadar meyve verir.",
+      "uses": "Yenmez. Eti acı olduğu için yemek için toplanmaz.",
+      "confusion": "Pholiota squarrosa canlı ağaçların dibinde sık demetler hâlinde yetişir; şapkası ve sapı koyu, kalkık, sivri pullu saman sarısıdır ve zehirlidir. Pholiota aurivella altın sarısı ile turuncumsu sarı arasında, nemli havada yapışkan, dağınık yassı pas kahverengisi pullu bir şapkaya sahiptir ve canlı geniş yapraklı ağaçların gövdelerinde yüksekte demetler hâlinde yetişir; yenmez. Pholiota lenta toprakta yaprak döküntüsü arasında ya da gömülü odun üzerinde yetişir; şapkası çok yapışkan, beyazımsı ile kil rengi arasında, kenarında beyazımsı örtü pulcukları vardır ve sapı incedir; yenmez. Kavak mantarı (Pleurotus ostreatus) yünümsü pulları ve halkası olmayan raf biçimli şapkalar oluşturur; lamelleri kısa, yanal bir sapa doğru iner ve spor izi beyaz ile leylak arasındadır; iyice pişirildiğinde seçkin bir yemeklik mantardır. Bal mantarı (Armillaria mellea) sık demetler hâlinde yetişir; şapkası ince koyu pullu bal sarısıdır, spor izi beyazdır ve zarımsı bir halkası vardır; yalnızca iyice pişirildikten sonra yenebilir, çiğken zehirlidir.",
+      "notes": "İri, yumuşak, beyaz yünümsü pullu soluk şapka, halka bölgesinin altında saçaklı kalın sap, pas kahverengisi sporlar, acı tat ve kavak üzerinde, çoğu zaman tomrukların kesik yüzünde yetişmesi birlikte onu tanıtır. Avrupa kayıtlarının çoğu eylül ile kasım arasındadır ve en çok ekimde görülür.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Великий пластинчастий гриб, що руйнує деревину, з блідо-кремовою до світло-вохристо-коричневої шапинкою, вкритою великими м’якими білуватими шерстистими лусочками, і з ватоподібними залишками покривала по краю. Масивна булавоподібна ніжка вище ватоподібної кільцевої зони білувата й гладенька, нижче неї шерстисто-луската. Росте поодинці або невеликими групами на живій і мертвій деревині тополь, часто на ранах, зрізах пнів і розпиляних стовбурах. У Європі досить звичайний і широко поширений.",
+      "cap": "Шапинка 5–20 см у діаметрі, спочатку напівкуляста, потім опукла, а згодом розпростерта з широким низьким горбком. Вона блідо-кремова до світло-вохристо-коричневої або сірувато-жовтої, з віком до центру темніша. Поверхня суха, вкрита великими пласкими м’якими білуватими шерстистими лусочками, які легко стираються, тому старі шапинки можуть ставати майже гладенькими. Край довго лишається підгорнутим, з нього звисають ватоподібні залишки покривала.",
+      "hymenium": "Пластинки часті, біля ніжки виїмчасті. Спочатку вони білуваті до блідо-сіруватих, у міру дозрівання спор стають тьмяно-іржасто-коричневими, з світлішим, тонко торочкуватим краєм.",
+      "stipe": "Ніжка 3–10 см завдовжки і 1–3 см завтовшки, масивна, суцільна, булавоподібна, з потовщеною основою. Вище ватоподібної кільцевої зони вона білувата й гладенька, нижче вкрита м’якими білуватими шерстистими лусочками у вигляді неправильних поясків. Основа з віком стає вохристо-коричневою до темно-коричневої.",
+      "flesh": "М’якуш товстий, щільний, білуватий, в основі ніжки буруватий. Смак гіркий, запах неприємний.",
+      "sporePrint": "Спорова маса іржасто-коричнева. Спори гладенькі, еліпсоїдні, 6–10 × 5–6 мкм.",
+      "habitat": "Слабкий паразит і сапротроф, що руйнує деревину, майже завжди на тополях (Populus), зокрема на осиці, лише зрідка на вербах та інших листяних деревах. Проникає в живі дерева через рани й продовжує руйнувати деревину після загибелі дерева. Плодові тіла з’являються поодинці або невеликими групами на стовбурах, зрізах пнів, повалених стовбурах і штабелях деревини в заплавних лісах, парках, алеях і тополевих насадженнях. Плодоносить з вересня по листопад, найчастіше в жовтні, а в м’яку погоду до грудня.",
+      "uses": "Неїстівний. М’якуш гіркий, тому для їжі його не збирають.",
+      "confusion": "Лускатка звичайна (Pholiota squarrosa) росте густими пучками біля основи живих дерев, її шапинка і ніжка солом’яно-жовті з темними відстовбурченими загостреними лусочками, і вона отруйна. Лускатка золотиста (Pholiota aurivella) має золотисто-жовту до оранжево-жовтої шапинку, слизьку у вологу погоду, з розкиданими пласкими іржасто-коричневими лусочками, і росте пучками високо на стовбурах живих листяних дерев; вона неїстівна. Pholiota lenta росте на землі серед опаду або на похованій деревині, має дуже слизьку білувату до глинястої шапинку з білуватими пластівцями покривала по краю і тонку ніжку; вона неїстівна. Глива звичайна (Pleurotus ostreatus) утворює консолеподібні шапинки без шерстистих лусочок і без кільця, з пластинками, що збігають на коротку бічну ніжку, і білою до бузкової споровою масою; після ретельної теплової обробки це чудовий їстівний гриб. Опеньок осінній справжній (Armillaria mellea) росте густими пучками, має медово-жовту шапинку з дрібними темними лусочками, білу спорову масу і плівчасте кільце; він їстівний лише після ретельної теплової обробки, а сирим отруйний.",
+      "notes": "Бліда шапинка з великими м’якими білими шерстистими лусочками, масивна ніжка, кошлата нижче кільцевої зони, іржасто-коричневі спори, гіркий смак і ріст на тополі, часто на зрізах стовбурів, разом дають змогу його впізнати. Більшість європейських знахідок припадає на вересень–листопад, з максимумом у жовтні.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種分解木材的大型褶菇，菌蓋淡乳白色至淺赭褐色，覆有大而柔軟的白色綿毛狀鱗片，邊緣懸垂棉絮狀的菌幕殘餘。粗壯的棒狀菌柄在棉絮狀的環帶以上呈白色而平滑，以下則有綿毛狀鱗片。單生或小群生於楊樹的活木與枯木上，常見於傷口、伐樁和鋸開的原木上。在歐洲相當常見，分布廣泛。",
+      "cap": "菌蓋直徑5–20 cm，初為半球形，後呈凸鏡形，最後平展並留有寬而低的突起。淡乳白色至淺赭褐色或灰黃色，老後中央顏色變深。表面乾燥，覆有大而扁平、柔軟的白色綿毛狀鱗片，鱗片容易擦落，因此老菌蓋可能幾近光滑。邊緣長時間內捲，並懸垂棉絮狀的菌幕殘餘。",
+      "hymenium": "菌褶密，在與菌柄相接處彎生。初為白色至淡灰色，隨孢子成熟變為暗淡的鏽褐色，褶緣色較淡，具細緣毛。",
+      "stipe": "菌柄長3–10 cm，粗1–3 cm，粗壯、實心、棒狀，基部膨大。棉絮狀環帶以上白色而平滑，以下覆有柔軟的白色綿毛狀鱗片，排成不規則的環帶。基部老後變為赭褐色至暗褐色。",
+      "flesh": "菌肉厚、緊實、白色，菌柄基部帶褐色。味苦，氣味令人不快。",
+      "sporePrint": "孢子印鏽褐色。孢子光滑，橢圓形，6–10 × 5–6 µm。",
+      "habitat": "為弱寄生菌兼分解木材的腐生菌，幾乎總是生於楊樹（Populus），包括歐洲山楊，僅偶爾生於柳樹及其他闊葉樹。經由傷口侵入活樹，樹木死亡後仍繼續分解木材。子實體單生或小群生於河岸林、公園、林蔭道和楊樹人工林中的樹幹、伐樁、伐倒的原木和木材堆上。9月至11月發生，以10月最多，天氣溫和時可延至12月。",
+      "uses": "不可食。菌肉味苦，因此不作食用採集。",
+      "confusion": "翹鱗環鏽傘（Pholiota squarrosa）在活樹基部密集叢生，菌蓋和菌柄為稻草黃色，具暗色、翹起的尖鱗片，有毒。金毛鱗傘（Pholiota aurivella）菌蓋金黃色至橙黃色，潮濕時黏滑，散生扁平的鏽褐色鱗片，叢生於活闊葉樹樹幹的高處；不可食。Pholiota lenta生於地面落葉層中或埋入土中的木材上，菌蓋極黏，白色至黏土色，邊緣有白色菌幕碎片，菌柄細長；不可食。糙皮側耳（Pleurotus ostreatus）形成無綿毛狀鱗片、無菌環的層架狀菌蓋，菌褶延生至短的側生菌柄，孢子印白色至淡紫色；充分煮熟後為極佳食用蕈。蜜環菌（Armillaria mellea）密集叢生，菌蓋蜜黃色，具細小暗色鱗片，孢子印白色，具膜質菌環；僅在充分煮熟後可食，生食有毒。",
+      "notes": "淡色菌蓋上大而柔軟的白色綿毛狀鱗片、環帶以下蓬亂的粗壯菌柄、鏽褐色孢子、苦味，以及生於楊樹、常見於原木切面，合起來即可辨認。歐洲的記錄大多在9月至11月之間，以10月為高峰。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种分解木材的大型褶菇，菌盖淡乳白色至浅赭褐色，覆有大而柔软的白色绵毛状鳞片，边缘悬垂棉絮状的菌幕残余。粗壮的棒状菌柄在棉絮状的环带以上呈白色而平滑，以下则有绵毛状鳞片。单生或小群生于杨树的活木与枯木上，常见于伤口、伐桩和锯开的原木上。在欧洲相当常见，分布广泛。",
+      "cap": "菌盖直径5–20 cm，初为半球形，后呈凸镜形，最后平展并留有宽而低的突起。淡乳白色至浅赭褐色或灰黄色，老后中央颜色变深。表面干燥，覆有大而扁平、柔软的白色绵毛状鳞片，鳞片容易擦落，因此老菌盖可能几近光滑。边缘长时间内卷，并悬垂棉絮状的菌幕残余。",
+      "hymenium": "菌褶密，在与菌柄相接处弯生。初为白色至淡灰色，随孢子成熟变为暗淡的锈褐色，褶缘色较淡，具细缘毛。",
+      "stipe": "菌柄长3–10 cm，粗1–3 cm，粗壮、实心、棒状，基部膨大。棉絮状环带以上白色而平滑，以下覆有柔软的白色绵毛状鳞片，排成不规则的环带。基部老后变为赭褐色至暗褐色。",
+      "flesh": "菌肉厚、紧实、白色，菌柄基部带褐色。味苦，气味令人不快。",
+      "sporePrint": "孢子印锈褐色。孢子光滑，椭圆形，6–10 × 5–6 µm。",
+      "habitat": "为弱寄生菌兼分解木材的腐生菌，几乎总是生于杨树（Populus），包括欧洲山杨，仅偶尔生于柳树及其他阔叶树。经由伤口侵入活树，树木死亡后仍继续分解木材。子实体单生或小群生于河岸林、公园、林荫道和杨树人工林中的树干、伐桩、伐倒的原木和木材堆上。9月至11月发生，以10月最多，天气温和时可延至12月。",
+      "uses": "不可食。菌肉味苦，因此不作食用采集。",
+      "confusion": "Pholiota squarrosa在活树基部密集丛生，菌盖和菌柄为稻草黄色，具暗色、翘起的尖鳞片，有毒。Pholiota aurivella菌盖金黄色至橙黄色，潮湿时黏滑，散生扁平的锈褐色鳞片，丛生于活阔叶树树干的高处；不可食。Pholiota lenta生于地面落叶层中或埋入土中的木材上，菌盖极黏，白色至黏土色，边缘有白色菌幕碎片，菌柄细长；不可食。Pleurotus ostreatus形成无绵毛状鳞片、无菌环的层架状菌盖，菌褶延生至短的侧生菌柄，孢子印白色至淡紫色；充分煮熟后为极佳食用菌。Armillaria mellea密集丛生，菌盖蜜黄色，具细小暗色鳞片，孢子印白色，具膜质菌环；仅在充分煮熟后可食，生食有毒。",
+      "notes": "淡色菌盖上大而柔软的白色绵毛状鳞片、环带以下蓬乱的粗壮菌柄、锈褐色孢子、苦味，以及生于杨树、常见于原木切面，合起来即可辨认。欧洲的记录大多在9月至11月之间，以10月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus populneus",
+      "author": "Pers.",
+      "year": 1828,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Hemipholiota populnea",
+      "author": "(Pers.) Bon",
+      "year": 1986,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus destruens",
+      "author": "Brond.",
+      "year": 1829,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Pholiota destruens",
+      "author": "(Brond.) Gillet",
+      "year": 1876,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Dryophila destruens",
+      "author": "(Brond.) Quél.",
+      "year": 1886,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus comosus",
+      "author": "Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Pholiota comosa",
+      "author": "(Fr.) Quél.",
+      "year": 1872,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Hemipholiota comosa",
+      "author": "(Fr.) Bon",
+      "year": 1994,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 326,
+  "citation": "Persoonia 13(1): 81 (1986)"
+},
+{
+  "name": "Cortinarius armillatus",
+  "author": "(Fr.) Fr.",
+  "family": "Cortinariaceae",
+  "genus": "Cortinarius",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Cortinariaceae",
+    "Cortinarius"
+  ],
+  "summary": [
+    "Agaricales",
+    "Cortinariaceae",
+    "Cortinarius"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "red"
+  ],
+  "capFrom": 5.0,
+  "capTo": 15.0,
+  "stipeHeightFrom": 7.0,
+  "stipeHeightTo": 16.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 2.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "ar": "ختير موشح",
+    "cs": "pavučinec náramkovitý",
+    "da": "cinnoberbæltet slørhat",
+    "de": "Geschmückter Gürtelfuß",
+    "en": "red banded webcap",
+    "et": "rõngasvöödik",
+    "fi": "punavyöseitikki",
+    "fr": "cortinaire voilé à collier",
+    "hu": "vörösövű pókhálósgomba",
+    "ja": "ツバフウセンタケ",
+    "lt": "žieduotasis nuosėdis",
+    "lv": "sarkanjoslu tīmeklene",
+    "nl": "Armbandgordijnzwam",
+    "no": "rødbelteslørsopp",
+    "pl": "zasłonak osłonięty",
+    "ru": "паутинник браслетчатый",
+    "sk": "pavučinovec červenopásový",
+    "sl": "pasasta koprenka",
+    "sv": "rödbandad spindling",
+    "uk": "павутинник облямований",
+    "zh": "鐲柄絲膜菌"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "pavučinec rezavopáskatý"
+    ],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [
+      "cortinaire à bracelets",
+      "cortinaire armillé"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [
+      "アシブトツバタケ"
+    ],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [
+      "rödbandad spindelskivling"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=214757",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=214757",
+      "https://api.gbif.org/v1/species/8802917",
+      "https://www.wikidata.org/wiki/Q1517961",
+      "https://www.inaturalist.org/taxa/326353",
+      "https://en.wikipedia.org/wiki/Cortinarius_armillatus",
+      "https://de.wikipedia.org/wiki/Geschm%C3%BCckter_G%C3%BCrtelfu%C3%9F",
+      "https://pl.wikipedia.org/wiki/Zas%C5%82onak_os%C5%82oni%C4%99ty",
+      "https://www.first-nature.com/fungi/cortinarius-armillatus.php",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "ar": [
+      "https://ar.wikipedia.org/wiki/%D8%AE%D8%AA%D9%8A%D8%B1_%D9%85%D9%88%D8%B4%D8%AD",
+      "https://www.wikidata.org/wiki/Q1517961"
+    ],
+    "bg": [],
+    "cs": [
+      "https://api.gbif.org/v1/species/8802917/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1517961"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Geschm%C3%BCckter_G%C3%BCrtelfu%C3%9F",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/R%C3%B5ngasv%C3%B6%C3%B6dik",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Punavy%C3%B6seitikki",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6s%C3%B6v%C5%B1_p%C3%B3kh%C3%A1l%C3%B3sgomba",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Armbandgordijnzwam",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Zas%C5%82onak_os%C5%82oni%C4%99ty",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%83%D1%82%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA_%D0%B1%D1%80%D0%B0%D1%81%D0%BB%D0%B5%D1%82%D1%87%D0%B0%D1%82%D1%8B%D0%B9",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "sk": [
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "sl": [
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/R%C3%B6dbandad_spindling",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D1%83%D1%82%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA_%D0%BE%D0%B1%D0%BB%D1%8F%D0%BC%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9",
+      "https://api.gbif.org/v1/species/8802917/vernacularNames"
+    ],
+    "zh": [
+      "https://taicol.tw/zh-hant/taxon/t0035172"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-09",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_1.webp",
+      "author": "relet",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/49062007/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_2.webp",
+      "author": "Pyry Liedes",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/712750343/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_3.webp",
+      "author": "Annika Lindqvist",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/5582001/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_4.webp",
+      "author": "Thea Chesney",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/13767245/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_5.webp",
+      "author": "kallne",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/417617311/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Cortinarius_armillatus_adrian_supplied.jpeg (from Adrian's ~/Downloads/Cortinarius armillatus.jpeg on the Mac, 818233 bytes, mtime 2026-12-09 11:22 CST), 1752×2336 RGB JPEG (3:4), SHA-256 31094ddf7a1b1415bfa5871753ac41e7369374d608a2367143915e1f11c0bca9, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork (x 173–1583, y 178–2223) and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_1.webp",
+      "author": "relet",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/49062007/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_2.webp",
+      "author": "Pyry Liedes",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/712750343/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_3.webp",
+      "author": "Annika Lindqvist",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/5582001/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_4.webp",
+      "author": "Thea Chesney",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/13767245/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Cortinariaceae/Cortinarius_armillatus/Cortinarius_armillatus_5.webp",
+      "author": "kallne",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417617311/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صفائحي كبير وطويل، له قبعة بنية صدئية إلى بنية محمرة ذات حراشف دقيقة، وساق طويلة فاتحة هراوية الشكل يطوقها من حزامين إلى أربعة أحزمة من الغلاف بلون أحمر قرميدي إلى أحمر زنجفري زاهٍ. تكون الصفائح أولًا بلون القرفة الباهت ثم تصبح بنية صدئية مع نضج الأبواغ. ينمو على الأرض تحت أشجار البتولا، وغالبًا في تربة حمضية رطبة أو خثية. وهو شائع وواسع الانتشار في شمال أوروبا ووسطها.",
+      "cap": "يبلغ عرض القبعة ٥–١٥ سم، وتكون أولًا جرسية إلى محدبة، ثم محدبة على نطاق واسع إلى منبسطة مع حدبة عريضة كليلة. لونها بني صدئي أو بني مصفر أو بني محمر، وكثيرًا ما يكون مركزها أحمر قرميديًا. سطحها جاف، ليفي شعاعيًا، ومغطى بحراشف دقيقة محمرة أغمق. تبقى الحافة ملتفة إلى الداخل مدة طويلة وكثيرًا ما تحمل بقايا محمرة من الغلاف.",
+      "hymenium": "الصفائح متقاربة نوعًا ما، ملتصقة بالساق على نطاق واسع ومثلومة عندها. تكون أولًا بلون القرفة الباهت إلى بني مصفر باهت، ثم تصبح بنية صدئية مع نضج الأبواغ، وحافتها أفتح لونًا. وفي الثمار الفتية يغطيها غلاف أبيض مائل إلى الصدئي يشبه نسيج العنكبوت (الكورتينا).",
+      "stipe": "يبلغ طول الساق ٧–١٦ سم وسمكها ١–٢٫٥ سم، وهي مصمتة هراوية الشكل ذات قاعدة متضخمة. لونها أبيض مائل إلى بني رمادي باهت، وتغطيها ألياف بيضاء حريرية. تحمل من حزامين إلى أربعة (من حزام إلى خمسة) أحزمة مستعرضة من غلاف أحمر قرميدي إلى أحمر زنجفري، وفوقها منطقة بنية صدئية تتجمع فيها الأبواغ على بقايا الكورتينا.",
+      "flesh": "اللحم أبيض مائل إلى بني باهت ولا يتغير لونه عند القطع. الرائحة ضعيفة أو تشبه الفجل قليلًا، والطعم معتدل.",
+      "sporePrint": "طبعة الأبواغ بنية صدئية. الأبواغ إهليلجية ذات ثآليل دقيقة، ٩–١٢ × ٥–٧ ميكرومتر.",
+      "habitat": "يكوّن جذورًا فطرية خارجية، دائمًا تقريبًا مع البتولا (Betula)، في غابات البتولا والغابات المختلطة والأراضي الخلنجية وعلى أطراف المستنقعات الخثية. يفضل التربة الحمضية الفقيرة بالمغذيات، الرطبة والخثية في الغالب، وينمو منفردًا أو في مجموعات صغيرة بين الطحالب وفتات الأوراق. يثمر من يوليو إلى أكتوبر، وأكثر ما يكون في أغسطس وسبتمبر.",
+      "uses": "غير صالح للأكل. يصفه بعض المؤلفين بأنه صالح للأكل، لكن وُجدت فيه آثار من الأوريلانين، ويمكن أن يُخلط بأنواع قاتلة من الجنس نفسه، ولذلك لا ينبغي جمعه للطعام.",
+      "confusion": "Cortinarius rubellus له قبعة أصغر برتقالية بنية مصفرة ذات حدبة مدببة، وعلى ساقه أحزمة صفراء باهتة فقط، وينمو مع الصنوبريات بين الطحالب؛ وهو قاتل. Cortinarius orellanus له قبعة برتقالية بنية مصفرة وساق بلا أحزمة حمراء، وينمو مع البلوط وغيره من الأشجار عريضة الأوراق في الترب الدافئة؛ وهو قاتل. Paxillus involutus له حافة شديدة الالتفاف وصفائح طرية نازلة على الساق تصبح بنية عند الضغط، وليس له كورتينا ولا أحزمة حمراء؛ وهو قاتل. Hebeloma crustuliniforme له قبعة كريمية باهتة إلى بنية فاتحة لزجة قليلًا، وصفائح تفرز قطرات، ورائحة فجل، وساق بلا أحزمة حمراء؛ وهو سام. Lactarius rufus ينمو أيضًا مع البتولا والصنوبر في التربة الحمضية وله قبعة بنية محمرة ذات حدبة مدببة صغيرة، لكن صفائحه تفرز حليبًا أبيض يصبح لاذعًا جدًا بعد قليل، وساقه بلا أحزمة؛ وهو غير صالح للأكل.",
+      "notes": "الساق الطويلة ذات الأحزمة العديدة من الغلاف الأحمر القرميدي إلى الأحمر الزنجفري، والقبعة والصفائح البنية الصدئية، وطبعة الأبواغ البنية الصدئية، والنمو تحت البتولا في تربة حمضية رطبة، كلها معًا تتيح التعرف عليه. تقع معظم السجلات الأوروبية بين يوليو وأكتوبر، وتبلغ ذروتها في أغسطس وسبتمبر.",
+      "names": [],
+      "sourceUrls": [
+        "https://ar.wikipedia.org/wiki/%D8%AE%D8%AA%D9%8A%D8%B1_%D9%85%D9%88%D8%B4%D8%AD",
+        "https://www.wikidata.org/wiki/Q1517961"
+      ],
+      "label": "ختير موشح"
+    },
+    "bg": {
+      "description": "Голяма, висока пластинчата гъба с ръждивокафява до червеникавокафява, ситно люспеста гугла и дълго, светло, бухалковидно пънче, опасано от два до четири ярко тухленочервени до цинобърночервени пояса от було. Пластинките отначало са бледо канеленокафяви и с узряването на спорите стават ръждивокафяви. Расте на земята под брези, често на кисели, влажни или торфени почви. В Северна и Средна Европа е често срещана и широко разпространена.",
+      "cap": "Гуглата е 5–15 cm в диаметър, отначало камбанковидна до изпъкнала, после широко изпъкнала до разперена с широка, тъпа гърбица. Тя е ръждивокафява, жълтеникавокафява или червеникавокафява, в центъра често тухленочервена, суха, радиално влакнеста и покрита с дребни, по-тъмни червеникави люспици. Ръбът дълго остава подвит и често носи червеникави остатъци от було.",
+      "hymenium": "Пластинките са доста гъсти, широко прирасли и изрязани при пънчето. Отначало са бледо канеленокафяви до мръсно жълтеникавокафяви, а с узряването на спорите стават ръждивокафяви, с по-светъл ръб. При младите плодни тела ги покрива белезникаво до ръждиво паяжинообразно було (кортина).",
+      "stipe": "Пънчето е дълго 7–16 cm и дебело 1–2,5 cm, плътно и бухалковидно с удебелена основа. То е белезникаво до бледо сивокафяво и покрито с копринени бели влакна. По него има два до четири (от един до пет) напречни пояса от тухленочервено до цинобърночервено було, а над тях ръждивокафява зона, където по остатъците от кортината се събират спори.",
+      "flesh": "Месото е белезникаво до бледо кафеникаво и не променя цвета си при разрязване. Мирисът е слаб или леко на репичка, вкусът е мек.",
+      "sporePrint": "Споровият отпечатък е ръждивокафяв. Спорите са елипсоидни, ситно брадавичести, 9–12 × 5–7 µm.",
+      "habitat": "Образува ектомикориза почти винаги с бреза (Betula) в брезови и смесени гори, в пустеещи земи с пирен и по краищата на торфища. Предпочита кисели, бедни на хранителни вещества почви, които са влажни и често торфени, и расте единично или на малки групи сред мъх и листна постилка. Плододава от юли до октомври, най-често през август и септември.",
+      "uses": "Неядлива. Някои автори я смятат за ядлива, но в нея са открити следи от ореланин и тя може да бъде сбъркана със смъртоносно отровни видове от същия род, затова не се събира за храна.",
+      "confusion": "Cortinarius rubellus има по-малка, жълтеникавокафяво-оранжева гугла с остра гърбица, само по-бледи жълтеникави пояси по пънчето и расте с иглолистни дървета в мъх; смъртоносно отровна е. Оранжево-червеният паяжинник (Cortinarius orellanus) има оранжево-жълтеникавокафява гугла и пънче без червени пояси и расте с дъбове и други широколистни дървета на топли почви; смъртоносно отровен е. Киселката (Paxillus involutus) има силно подвит ръб, меки, низбягващи пластинки, които покафеняват при натиск, и няма нито кортина, нито червени пояси; смъртоносно отровна е. Hebeloma crustuliniforme има бледокремава до светлокафеникава, леко лепкава гугла, пластинки, които отделят капчици, мирис на репичка и пънче без червени пояси; отровна е. Lactarius rufus също расте с бреза и бор на кисели почви и има червеникавокафява гугла с малка остра гърбица, но пластинките му отделят бял млечен сок, който след малко става много лют, а пънчето няма пояси; неядлива е.",
+      "notes": "Високото пънче с няколко тухленочервени до цинобърночервени пояса от було, ръждивокафявите гугла и пластинки, ръждивокафявият споров отпечатък и растежът под брези на кисели, влажни почви заедно позволяват да бъде разпозната. Повечето европейски находки са от юли до октомври, с връх през август и септември.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Velká, vysoká lupenatá houba s rezavě hnědým až červenohnědým, jemně šupinkatým kloboukem a dlouhým, světlým, kyjovitým třeněm, který obepínají dva až čtyři jasně cihlově červené až rumělkové pásky plachetky. Lupeny jsou zpočátku světle skořicové a s dozráváním výtrusů rezavě hnědnou. Roste na zemi pod břízami, často na kyselých, vlhkých nebo rašelinných půdách. Ve střední a severní Evropě je hojná a rozšířená.",
+      "cap": "Klobouk má průměr 5–15 cm, zpočátku je zvonovitý až vyklenutý, později široce vyklenutý až rozložený se širokým, tupým hrbolem. Je rezavě hnědý, žlutohnědý nebo červenohnědý, ve středu často cihlově červený, suchý, s paprsčitými vlákny a jemnými tmavšími načervenalými šupinkami. Okraj zůstává dlouho podvinutý a často na něm ulpívají načervenalé zbytky plachetky.",
+      "hymenium": "Lupeny jsou dosti husté, široce připojené a u třeně vykrojené. Zpočátku jsou světle skořicové až špinavě žlutohnědé, s dozráváním výtrusů rezavě hnědé, se světlejším ostřím. U mladých plodnic je zakrývá bělavá až rezavá pavučinovitá plachetka (kortina).",
+      "stipe": "Třeň je 7–16 cm dlouhý a 1–2,5 cm tlustý, plný a kyjovitý se ztlustělou bází. Je bělavý až světle šedohnědý a pokrytý hedvábnými bílými vlákny. Nese dva až čtyři (jeden až pět) příčné pásky cihlově červené až rumělkové plachetky a nad nimi rezavě hnědou zónu, kde se na zbytcích kortiny zachycují výtrusy.",
+      "flesh": "Dužnina je bělavá až světle nahnědlá a na řezu nemění barvu. Vůně je slabá nebo mírně ředkvičková, chuť mírná.",
+      "sporePrint": "Výtrusný prach je rezavě hnědý. Výtrusy jsou elipsoidní, jemně bradavčité, 9–12 × 5–7 µm.",
+      "habitat": "Je ektomykorhizní, téměř vždy s břízou (Betula), v březových a smíšených lesích, na vřesovištích a na okrajích rašelinišť. Dává přednost kyselým, živinami chudým půdám, které jsou vlhké a často rašelinné, a roste jednotlivě nebo v malých skupinách v mechu a opadu. Plodnice tvoří od července do října, nejčastěji v srpnu a září.",
+      "uses": "Nejedlá. Někteří autoři ji uvádějí jako jedlou, byly v ní však zjištěny stopy orelaninu a lze ji zaměnit se smrtelně jedovatými pavučinci, proto se ke konzumaci nemá sbírat.",
+      "confusion": "Pavučinec výjimečný (Cortinarius rubellus) má menší, žlutohnědě oranžový klobouk se špičatým hrbolem, na třeni jen bledší nažloutlé pásky a roste s jehličnany v mechu; je smrtelně jedovatý. Pavučinec plyšový (Cortinarius orellanus) má oranžově žlutohnědý klobouk a třeň bez červených pásků a roste s duby a jinými listnáči na teplých půdách; je smrtelně jedovatý. Čechratka podvinutá (Paxillus involutus) má silně podvinutý okraj, měkké lupeny sbíhající na třeň, které po otlačení hnědnou, a nemá kortinu ani červené pásky; je smrtelně jedovatá. Slzivka oprahlá (Hebeloma crustuliniforme) má světle krémový až béžový, mírně lepkavý klobouk, lupeny vylučující kapky, ředkvičkovou vůni a třeň bez červených pásků; je jedovatá. Ryzec ryšavý (Lactarius rufus) roste rovněž s břízou a borovicí na kyselých půdách a má červenohnědý klobouk s malým špičatým hrbolkem, jeho lupeny však roní bílé mléko, které je po chvíli velmi palčivé, a třeň nemá pásky; je nejedlý.",
+      "notes": "Vysoký třeň s několika cihlově červenými až rumělkovými pásky plachetky, rezavě hnědý klobouk a lupeny, rezavě hnědý výtrusný prach a výskyt pod břízami na kyselých, vlhkých půdách ji společně spolehlivě určují. Většina evropských nálezů pochází z období od července do října, s vrcholem v srpnu a září.",
+      "names": [
+        "pavučinec rezavopáskatý"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/8802917/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1517961"
+      ],
+      "label": "pavučinec náramkovitý"
+    },
+    "da": {
+      "description": "En stor, høj bladsvamp med en rustbrun til rødbrun, fint skællet hat og en lang, lys, køllet stok, der er omgivet af to til fire klart teglrøde til cinnoberrøde velumbælter. Lamellerne er først lyst kanelfarvede og bliver rustbrune, efterhånden som sporerne modnes. Den vokser på jorden under birk, ofte på sur, fugtig eller tørveagtig bund. I Nord- og Mellemeuropa er den almindelig og udbredt.",
+      "cap": "Hatten er 5–15 cm bred, først klokkeformet til hvælvet, senere bredt hvælvet til udbredt med en bred, butet pukkel. Den er rustbrun, gulbrun eller rødbrun, ofte teglrød mod midten, tør, radiært trævlet og besat med fine, mørkere rødlige skæl. Randen forbliver længe indbøjet og bærer ofte rødlige velumrester.",
+      "hymenium": "Lamellerne står temmelig tæt, er bredt tilvoksede og udrandede ved stokken. De er først lyst kanelfarvede til snavset gulbrune og bliver rustbrune, efterhånden som sporerne modnes, med lysere æg. Hos unge frugtlegemer er de dækket af et hvidligt til rustfarvet, spindelvævsagtigt slør (cortina).",
+      "stipe": "Stokken er 7–16 cm lang og 1–2,5 cm tyk, massiv og køllet med en fortykket basis. Den er hvidlig til lyst gråbrun og dækket af silkeagtige hvide trævler. Den bærer to til fire (et til fem) tværgående bælter af teglrødt til cinnoberrødt velum og over dem en rustbrun zone, hvor sporer samler sig på resterne af cortinaen.",
+      "flesh": "Kødet er hvidligt til lyst brunligt og skifter ikke farve ved snit. Lugten er svag eller let af radise, smagen mild.",
+      "sporePrint": "Sporepulveret er rustbrunt. Sporerne er ellipsoide og fint vortede, 9–12 × 5–7 µm.",
+      "habitat": "Den danner ektomykorrhiza, næsten altid med birk (Betula), i birke- og blandskove, på heder og i mosekanter. Den foretrækker sur, næringsfattig jord, der er fugtig og ofte tørveagtig, og vokser enkeltvis eller i små grupper mellem mos og førne. Den sætter frugtlegemer fra juli til oktober, oftest i august og september.",
+      "uses": "Uspiselig. Nogle forfattere angiver den som spiselig, men der er påvist spor af orellanin i den, og den kan forveksles med dødeligt giftige slørhatte, så den bør ikke indsamles til mad.",
+      "confusion": "Puklet gift-slørhat (Cortinarius rubellus) har en mindre, gulbrun-orange hat med spids pukkel, kun blegere gullige bælter på stokken og vokser ved nåletræer i mos; den er dødeligt giftig. Hvælvet gift-slørhat (Cortinarius orellanus) har en orange-gulbrun hat og en stok uden røde bælter og vokser ved eg og andre løvtræer på varm bund; den er dødeligt giftig. Almindelig netbladhat (Paxillus involutus) har en stærkt indrullet rand, bløde, nedløbende lameller, der bliver brune ved tryk, og hverken cortina eller røde bælter; den er dødeligt giftig. Almindelig tåreblad (Hebeloma crustuliniforme) har en bleg cremefarvet til lyst brunlig, let klæbrig hat, lameller, der udskiller dråber, en lugt af radise og en stok uden røde bælter; den er giftig. Rødbrun mælkehat (Lactarius rufus) vokser ligeledes ved birk og fyr på sur bund og har en rødbrun hat med en lille spids pukkel, men dens lameller udskiller hvid mælkesaft, der efter kort tid smager meget skarpt, og stokken har ingen bælter; den er uspiselig.",
+      "notes": "Den høje stok med flere teglrøde til cinnoberrøde velumbælter, den rustbrune hat og de rustbrune lameller, det rustbrune sporepulver og forekomsten under birk på sur, fugtig bund kendetegner den tilsammen. De fleste europæiske fund er fra juli til oktober, med et højdepunkt i august og september.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "cinnoberbæltet slørhat"
+    },
+    "de": {
+      "description": "Ein großer, hochwüchsiger Blätterpilz mit rostbraunem bis rotbraunem, fein schuppigem Hut und langem, hellem, keuligem Stiel, den zwei bis vier leuchtend ziegel- bis zinnoberrote Velumgürtel umgeben. Die Lamellen sind anfangs blass zimtfarben und werden mit der Sporenreife rostbraun. Er wächst am Boden unter Birken, oft auf sauren, feuchten oder moorigen Böden. In Nord- und Mitteleuropa ist er häufig und weit verbreitet.",
+      "cap": "Der Hut misst 5–15 cm, ist zunächst glockig bis gewölbt, später breit gewölbt bis ausgebreitet mit breitem, stumpfem Buckel. Er ist rostbraun, gelbbraun oder rotbraun, zur Mitte hin oft ziegelrot, trocken, radialfaserig und mit feinen, dunkleren rötlichen Schüppchen besetzt. Der Rand bleibt lange eingebogen und trägt oft rötliche Velumreste.",
+      "hymenium": "Die Lamellen stehen ziemlich gedrängt, sind breit angewachsen und am Stiel ausgebuchtet. Sie sind anfangs blass zimtfarben bis schmutzig gelbbraun und werden mit der Sporenreife rostbraun, mit hellerer Schneide. Bei jungen Fruchtkörpern sind sie von einem weißlichen bis rostfarbenen, spinnwebartigen Schleier (Cortina) bedeckt.",
+      "stipe": "Der Stiel ist 7–16 cm lang und 1–2,5 cm dick, voll und keulig mit verdickter Basis. Er ist weißlich bis blass graubraun und mit seidigen weißen Fasern überzogen. Er trägt zwei bis vier (einen bis fünf) quer verlaufende ziegel- bis zinnoberrote Velumgürtel und darüber eine rostbraune Zone, in der sich Sporen auf den Resten der Cortina sammeln.",
+      "flesh": "Das Fleisch ist weißlich bis blass bräunlich und verfärbt sich im Schnitt nicht. Der Geruch ist schwach oder leicht rettichartig, der Geschmack mild.",
+      "sporePrint": "Das Sporenpulver ist rostbraun. Die Sporen sind ellipsoid und fein warzig, 9–12 × 5–7 µm.",
+      "habitat": "Er ist ein Ektomykorrhizapilz, fast immer mit Birken (Betula), in Birken- und Mischwäldern, auf Heiden und an Moorrändern. Er bevorzugt saure, nährstoffarme Böden, die feucht und oft anmoorig sind, und wächst einzeln oder in kleinen Gruppen zwischen Moos und Laubstreu. Er fruktifiziert von Juli bis Oktober, am häufigsten im August und September.",
+      "uses": "Kein Speisepilz. Manche Autoren bezeichnen ihn als essbar, doch wurden in ihm Spuren von Orellanin nachgewiesen, und er kann mit tödlich giftigen Schleierlingen verwechselt werden; deshalb sollte er nicht zum Essen gesammelt werden.",
+      "confusion": "Der Spitzgebuckelte Raukopf (Cortinarius rubellus) hat einen kleineren, gelbbraun-orangen Hut mit spitzem Buckel, nur blassere gelbliche Gürtel am Stiel und wächst bei Nadelbäumen im Moos; er ist tödlich giftig. Der Orangefuchsige Raukopf (Cortinarius orellanus) hat einen orange-gelbbraunen Hut und einen Stiel ohne rote Gürtel und wächst bei Eichen und anderen Laubbäumen auf warmen Böden; er ist tödlich giftig. Der Kahle Krempling (Paxillus involutus) hat einen stark eingerollten Rand, weiche, am Stiel herablaufende Lamellen, die auf Druck braun werden, und weder Cortina noch rote Gürtel; er ist tödlich giftig. Der Tongraue Tränen-Fälbling (Hebeloma crustuliniforme) hat einen blass cremefarbenen bis hell bräunlichen, leicht klebrigen Hut, Lamellen, die Tröpfchen ausscheiden, einen Rettichgeruch und keine roten Gürtel am Stiel; er ist giftig. Der Rotbraune Milchling (Lactarius rufus) wächst ebenfalls bei Birken und Kiefern auf sauren Böden und hat einen rotbraunen Hut mit kleinem spitzem Buckel, doch seine Lamellen geben weiße Milch ab, die nach kurzer Zeit sehr scharf schmeckt, und sein Stiel hat keine Gürtel; er ist kein Speisepilz.",
+      "notes": "Der hohe Stiel mit mehreren ziegel- bis zinnoberroten Velumgürteln, der rostbraune Hut und die rostbraunen Lamellen, das rostbraune Sporenpulver und das Vorkommen unter Birken auf sauren, feuchten Böden kennzeichnen ihn zusammen. Die meisten europäischen Funde stammen aus der Zeit von Juli bis Oktober, mit einem Höhepunkt im August und September.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Geschm%C3%BCckter_G%C3%BCrtelfu%C3%9F",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "Geschmückter Gürtelfuß"
+    },
+    "en": {
+      "description": "A large, tall webcap with a rusty to reddish-brown, finely scaly cap and a long, pale, club-shaped stem girdled by two to four bright brick-red to cinnabar bands of veil. The gills are pale cinnamon at first and turn rusty brown as the spores ripen. It grows on the ground under birch, often on acid, moist or boggy soil. It is common and widespread in northern and central Europe.",
+      "cap": "The cap is 5–15 cm across, bell-shaped to convex at first, then broadly convex to flattened with a broad, blunt hump. It is rusty brown, tawny or reddish brown, often brick-red towards the centre, and dry, with radiating fibres and fine darker reddish scales. The margin stays inrolled for a long time and often carries reddish remnants of the veil.",
+      "hymenium": "The gills are fairly crowded, broadly attached and notched at the stem. They are pale cinnamon to dingy yellowish brown at first and become rusty brown as the spores ripen, with a paler edge. In young fruit bodies they are covered by a whitish to rusty cobweb-like veil (cortina).",
+      "stipe": "The stem is 7–16 cm long and 1–2.5 cm thick, solid and club-shaped with a swollen base. It is whitish to pale greyish brown and covered with silky white fibres. It carries two to four (one to five) transverse bands of brick-red to cinnabar veil, and above them a rusty brown zone where spores collect on the remains of the cortina.",
+      "flesh": "The flesh is whitish to pale brownish and does not change colour when cut. The smell is faint or slightly of radish and the taste is mild.",
+      "sporePrint": "The spore print is rusty brown. The spores are ellipsoid and finely warted, 9–12 × 5–7 µm.",
+      "habitat": "It is ectomycorrhizal, almost always with birch (Betula), in birch and mixed woods, on heaths and at the edges of bogs. It prefers acid, nutrient-poor soils that are moist and often boggy, and grows singly or in small groups among moss and leaf litter. It fruits from July to October, most often in August and September.",
+      "uses": "Inedible. Some authors describe it as edible, but it has been found to contain traces of orellanine, and it can be confused with deadly poisonous webcaps, so it should not be collected for eating.",
+      "confusion": "Cortinarius rubellus has a smaller, tawny-orange cap with a pointed hump and only paler yellowish bands on the stem, and grows with conifers in moss; it is deadly poisonous. Cortinarius orellanus has an orange-tawny cap and a stem without red bands, and grows with oak and other broadleaved trees on warm soils; it is deadly poisonous. Paxillus involutus has a strongly inrolled margin, soft gills that run down the stem and bruise brown, and neither cortina nor red bands; it is deadly poisonous. Hebeloma crustuliniforme has a pale cream to buff, slightly sticky cap, gills that weep droplets, a radish smell and no red bands on the stem; it is poisonous. Lactarius rufus also grows with birch and pine on acid soil and has a red-brown cap with a small pointed hump, but its gills exude white milk that becomes very hot to taste, and its stem has no bands; it is inedible.",
+      "notes": "The tall stem with several brick-red to cinnabar veil bands, the rusty brown cap and gills, the rusty spore print and growth under birch on acid, moist soil together identify it. Most European records fall between July and October, with a peak in August and September.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=214757",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=214757",
+        "https://api.gbif.org/v1/species/8802917",
+        "https://www.wikidata.org/wiki/Q1517961",
+        "https://www.inaturalist.org/taxa/326353",
+        "https://en.wikipedia.org/wiki/Cortinarius_armillatus",
+        "https://de.wikipedia.org/wiki/Geschm%C3%BCckter_G%C3%BCrtelfu%C3%9F",
+        "https://pl.wikipedia.org/wiki/Zas%C5%82onak_os%C5%82oni%C4%99ty",
+        "https://www.first-nature.com/fungi/cortinarius-armillatus.php",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "red banded webcap"
+    },
+    "es": {
+      "description": "Un hongo de láminas grande y esbelto, con sombrero pardo herrumbre a pardo rojizo, finamente escamoso, y un pie largo, claro y claviforme rodeado por dos a cuatro brazaletes de velo de color rojo ladrillo a rojo cinabrio vivo. Las láminas son al principio de color canela pálido y se vuelven pardo herrumbre a medida que maduran las esporas. Crece en el suelo bajo abedules, a menudo en suelos ácidos, húmedos o turbosos. Es común y está muy extendido en el norte y el centro de Europa.",
+      "cap": "El sombrero mide 5–15 cm, primero acampanado a convexo y después ampliamente convexo a extendido, con un mamelón ancho y obtuso. Es pardo herrumbre, leonado o pardo rojizo, a menudo rojo ladrillo hacia el centro, seco, fibriloso en sentido radial y cubierto de finas escamas rojizas más oscuras. El margen permanece enrollado mucho tiempo y a menudo lleva restos rojizos del velo.",
+      "hymenium": "Las láminas son bastante apretadas, ampliamente adnatas y escotadas junto al pie. Al principio son de color canela pálido a pardo amarillento sucio y se vuelven pardo herrumbre al madurar las esporas, con la arista más pálida. En los ejemplares jóvenes están cubiertas por una cortina blanquecina a herrumbrosa, parecida a una telaraña.",
+      "stipe": "El pie mide 7–16 cm de largo y 1–2,5 cm de grosor; es macizo y claviforme, con la base engrosada. Es blanquecino a pardo grisáceo pálido y está cubierto de fibrillas blancas sedosas. Presenta dos a cuatro (de uno a cinco) brazaletes transversales de velo rojo ladrillo a rojo cinabrio y, por encima, una zona pardo herrumbre donde las esporas se depositan sobre los restos de la cortina.",
+      "flesh": "La carne es blanquecina a parduzca pálida y no cambia de color al corte. El olor es débil o ligeramente a rábano y el sabor suave.",
+      "sporePrint": "La esporada es pardo herrumbre. Las esporas son elipsoidales y finamente verrugosas, de 9–12 × 5–7 µm.",
+      "habitat": "Es ectomicorrícico, casi siempre con abedules (Betula), en abedulares y bosques mixtos, brezales y bordes de turberas. Prefiere suelos ácidos y pobres en nutrientes, húmedos y a menudo turbosos, y crece aislado o en pequeños grupos entre musgos y hojarasca. Fructifica de julio a octubre, sobre todo en agosto y septiembre.",
+      "uses": "No comestible. Algunos autores lo consideran comestible, pero se han encontrado en él trazas de orellanina y puede confundirse con cortinarios mortales, por lo que no debe recolectarse para el consumo.",
+      "confusion": "La cortinaria mortal (Cortinarius rubellus) tiene un sombrero más pequeño, anaranjado leonado, con mamelón puntiagudo, solo brazaletes amarillentos más pálidos en el pie y crece con coníferas entre musgo; es mortal. El cortinario de montaña (Cortinarius orellanus) tiene un sombrero anaranjado leonado y un pie sin brazaletes rojos, y crece con robles y otras frondosas en suelos cálidos; es mortal. El paxilo enrollado (Paxillus involutus) tiene el margen muy enrollado, láminas blandas y decurrentes que se manchan de pardo al tocarlas, y carece de cortina y de brazaletes rojos; es mortal. Hebeloma crustuliniforme tiene un sombrero crema pálido a parduzco claro, algo viscoso, láminas que exudan gotitas, olor a rábano y un pie sin brazaletes rojos; es tóxico. El lactario rojizo (Lactarius rufus) también crece con abedules y pinos en suelos ácidos y tiene un sombrero pardo rojizo con un pequeño mamelón puntiagudo, pero sus láminas desprenden un látex blanco que al cabo de un rato resulta muy picante, y su pie no tiene brazaletes; no es comestible.",
+      "notes": "El pie alto con varios brazaletes de velo rojo ladrillo a rojo cinabrio, el sombrero y las láminas pardo herrumbre, la esporada pardo herrumbre y el crecimiento bajo abedules en suelos ácidos y húmedos permiten reconocerlo en conjunto. La mayoría de los registros europeos se sitúan entre julio y octubre, con un máximo en agosto y septiembre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Suur ja kõrge lehikseen, millel on roostepruun kuni punakaspruun, peenelt soomuseline kübar ja pikk, hele, nuijakujuline jalg, mida ümbritseb kaks kuni neli erksat telliskivipunast kuni kinaverpunast loorivööd. Eoslehed on algul heledalt kaneelikarva ja muutuvad eoste valmimisel roostepruuniks. See kasvab maapinnal kaskede all, sageli happelisel, niiskel või turbasel mullal. Põhja- ja Kesk-Euroopas on see sage ja laialt levinud.",
+      "cap": "Kübar on 5–15 cm lai, algul kellukjas kuni kumer, hiljem laialt kumer kuni lame, laia ja nüri küüruga. See on roostepruun, kollakaspruun või punakaspruun, keskelt sageli telliskivipunane, kuiv, radiaalselt kiudjas ja kaetud peente tumedamate punakate soomustega. Serv püsib kaua sissekeerdunud ja sellel on sageli punakaid loori jäänuseid.",
+      "hymenium": "Eoslehed on üsna tihedad, laialt kinnituvad ja jala juures väljalõikega. Algul on need heledalt kaneelikarva kuni määrdunud kollakaspruunid ning muutuvad eoste valmimisel roostepruuniks, heledama servaga. Noortel viljakehadel katab neid valkjas kuni roostekarva ämblikuvõrgutaoline loor (kortiina).",
+      "stipe": "Jalg on 7–16 cm pikk ja 1–2,5 cm jäme, täidisega ja nuijakujuline, paksenenud alusega. See on valkjas kuni heledalt hallikaspruun ja kaetud siidjate valgete kiududega. Jalal on kaks kuni neli (üks kuni viis) põikivööd telliskivipunasest kuni kinaverpunasest loorist ja nende kohal roostepruun vöönd, kuhu kortiina jäänustele kogunevad eosed.",
+      "flesh": "Viljaliha on valkjas kuni heledalt pruunikas ega muuda lõikamisel värvi. Lõhn on nõrk või kergelt redisene, maitse mahe.",
+      "sporePrint": "Eospulber on roostepruun. Eosed on ellipsoidsed ja peenelt näsalised, 9–12 × 5–7 µm.",
+      "habitat": "See moodustab ektomükoriisat peaaegu alati kasega (Betula) kase- ja segametsades, nõmmedel ja rabaservadel. See eelistab happelisi, toitainevaeseid muldi, mis on niisked ja sageli turbased, ning kasvab üksikult või väikeste rühmadena sambla ja varise seas. Viljakehi moodustab juulist oktoobrini, kõige sagedamini augustis ja septembris.",
+      "uses": "Mittesöödav. Mõned autorid peavad seda söödavaks, kuid selles on leitud orellaniini jälgi ja seda võib segi ajada surmavalt mürgiste vöödikutega, mistõttu ei tohiks seda toiduks korjata.",
+      "confusion": "Kühmvöödikul (Cortinarius rubellus) on väiksem, kollakaspruuni-oranž teravakühmuline kübar, jalal ainult kahvatumad kollakad vööd ning see kasvab okaspuude all samblas; see on surmavalt mürgine. Kastanvöödikul (Cortinarius orellanus) on oranžikas-kollakaspruun kübar ja ilma punaste vöödeta jalg ning see kasvab tammede ja teiste lehtpuude all soojadel muldadel; see on surmavalt mürgine. Tavavahelikul (Paxillus involutus) on tugevasti sissekeerdunud serv, pehmed, jalale laskuvad eoslehed, mis vajutamisel pruunistuvad, ning sel puuduvad nii kortiina kui ka punased vööd; see on surmavalt mürgine. Pisarhebelal (Hebeloma crustuliniforme) on kahvatu kreemikas kuni helepruunikas, kergelt kleepuv kübar, tilku eritavad eoslehed, redisilõhn ja ilma punaste vöödeta jalg; see on mürgine. Männiriisikas (Lactarius rufus) kasvab samuti kase ja männi all happelisel mullal ning tal on punakaspruun väikese terava küüruga kübar, kuid tema eoslehed eritavad valget piimmahla, mis muutub mõne aja pärast väga teravaks, ning jalal pole vöösid; see on mittesöödav.",
+      "notes": "Kõrge jalg mitme telliskivipunase kuni kinaverpunase loorivööga, roostepruun kübar ja eoslehed, roostepruun eospulber ning kasvamine kaskede all happelisel, niiskel mullal iseloomustavad seda koos. Enamik Euroopa leide on juulist oktoobrini, tipuga augustis ja septembris.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/R%C3%B5ngasv%C3%B6%C3%B6dik",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "rõngasvöödik"
+    },
+    "fa": {
+      "description": "قارچی تیغه‌دار، بزرگ و بلند با کلاهکی قهوه‌ای زنگاری تا قهوه‌ای مایل به قرمز و پوشیده از فلس‌های ریز، و پایه‌ای بلند، روشن و گرزی‌شکل که دو تا چهار نوار پوشش به رنگ قرمز آجری تا قرمز شنگرفی درخشان دور آن را گرفته است. تیغه‌ها ابتدا دارچینی کم‌رنگ‌اند و با رسیدن هاگ‌ها قهوه‌ای زنگاری می‌شوند. روی زمین زیر درختان توس می‌روید، اغلب در خاک‌های اسیدی، مرطوب یا تورب‌دار. در شمال و مرکز اروپا رایج و گسترده است.",
+      "cap": "کلاهک ۵–۱۵ سانتی‌متر پهنا دارد؛ ابتدا زنگوله‌ای تا محدب و سپس به‌طور گسترده محدب تا پهن با برآمدگی پهن و کُند است. رنگ آن قهوه‌ای زنگاری، قهوه‌ای مایل به زرد یا قهوه‌ای مایل به قرمز است و مرکز آن اغلب قرمز آجری است. سطح آن خشک، به‌صورت شعاعی رشته‌ای و پوشیده از فلس‌های ریز مایل به قرمز و تیره‌تر است. لبه مدت‌ها به درون پیچیده می‌ماند و اغلب بقایای مایل به قرمز پوشش روی آن دیده می‌شود.",
+      "hymenium": "تیغه‌ها نسبتاً فشرده‌اند، به‌طور پهن به پایه چسبیده‌اند و نزدیک پایه بریدگی دارند. ابتدا دارچینی کم‌رنگ تا قهوه‌ای مایل به زرد کدرند و با رسیدن هاگ‌ها قهوه‌ای زنگاری می‌شوند و لبهٔ آن‌ها روشن‌تر است. در قارچ‌های جوان پوششی سفیدفام تا زنگاری و تار عنکبوتی (کورتینا) آن‌ها را می‌پوشاند.",
+      "stipe": "پایه ۷–۱۶ سانتی‌متر طول و ۱–۲٫۵ سانتی‌متر ضخامت دارد، توپر و گرزی‌شکل است و قاعدهٔ آن متورم است. رنگ آن سفیدفام تا قهوه‌ای خاکستری کم‌رنگ است و با رشته‌های سفید ابریشمی پوشیده شده است. روی آن دو تا چهار (یک تا پنج) نوار عرضی از پوشش قرمز آجری تا قرمز شنگرفی و بالای آن‌ها ناحیه‌ای قهوه‌ای زنگاری دیده می‌شود که هاگ‌ها روی بقایای کورتینا در آن جمع می‌شوند.",
+      "flesh": "گوشت سفیدفام تا قهوه‌ای کم‌رنگ است و در برش تغییر رنگ نمی‌دهد. بوی آن ضعیف یا کمی شبیه تربچه است و طعم آن ملایم است.",
+      "sporePrint": "اثر هاگ قهوه‌ای زنگاری است. هاگ‌ها بیضوی و دارای زگیل‌های ریزند، ۹–۱۲ × ۵–۷ میکرومتر.",
+      "habitat": "تقریباً همیشه با توس (Betula) میکوریز بیرونی تشکیل می‌دهد و در جنگل‌های توس و جنگل‌های آمیخته، خلنگ‌زارها و حاشیهٔ تورب‌زارها دیده می‌شود. خاک‌های اسیدی و فقیر از مواد غذایی را که مرطوب و اغلب تورب‌دارند ترجیح می‌دهد و به‌صورت تکی یا در گروه‌های کوچک میان خزه‌ها و برگ‌ریزه‌ها می‌روید. از ژوئیه تا اکتبر، بیشتر در اوت و سپتامبر، میوه می‌دهد.",
+      "uses": "غیرخوراکی. برخی نویسندگان آن را خوراکی دانسته‌اند، اما ردپای اورلانین در آن یافت شده است و ممکن است با گونه‌های کشندهٔ همین سرده اشتباه گرفته شود؛ از این رو نباید برای خوردن جمع‌آوری شود.",
+      "confusion": "Cortinarius rubellus کلاهکی کوچک‌تر، نارنجی قهوه‌ای مایل به زرد با برآمدگی نوک‌تیز و روی پایه فقط نوارهای زردفام کم‌رنگ‌تر دارد و همراه سوزنی‌برگان در میان خزه می‌روید؛ کشنده است. Cortinarius orellanus کلاهکی نارنجی قهوه‌ای مایل به زرد و پایه‌ای بدون نوار قرمز دارد و همراه بلوط و دیگر پهن‌برگان در خاک‌های گرم می‌روید؛ کشنده است. Paxillus involutus لبه‌ای به‌شدت به درون پیچیده و تیغه‌هایی نرم و پایین‌رونده دارد که با فشار قهوه‌ای می‌شوند و نه کورتینا دارد و نه نوار قرمز؛ کشنده است. Hebeloma crustuliniforme کلاهکی کرم کم‌رنگ تا قهوه‌ای روشن و کمی چسبناک، تیغه‌هایی که قطره ترشح می‌کنند، بوی تربچه و پایه‌ای بدون نوار قرمز دارد؛ سمی است. Lactarius rufus نیز همراه توس و کاج در خاک اسیدی می‌روید و کلاهکی قهوه‌ای مایل به قرمز با برآمدگی نوک‌تیز کوچک دارد، اما تیغه‌هایش شیرابهٔ سفیدی ترشح می‌کنند که پس از مدتی بسیار تند می‌شود و پایه‌اش نوار ندارد؛ غیرخوراکی است.",
+      "notes": "پایهٔ بلند با چند نوار پوشش قرمز آجری تا قرمز شنگرفی، کلاهک و تیغه‌های قهوه‌ای زنگاری، اثر هاگ قهوه‌ای زنگاری و رویش زیر توس در خاک اسیدی و مرطوب، با هم شناسایی آن را ممکن می‌کنند. بیشتر ثبت‌های اروپایی میان ژوئیه و اکتبر است و اوج آن در اوت و سپتامبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Suuri, kookas helttasieni, jolla on ruosteenruskea tai punaruskea, hienosti suomuinen lakki ja pitkä, vaalea, nuijamainen jalka, jota kiertää kahdesta neljään kirkkaan tiilenpunaista tai sinooperinpunaista verhovyötä. Heltat ovat aluksi vaalean kanelinvärisiä ja muuttuvat itiöiden kypsyessä ruosteenruskeiksi. Se kasvaa maassa koivujen alla, usein happamalla, kostealla tai turpeisella maalla. Pohjois- ja Keski-Euroopassa se on yleinen ja laajalle levinnyt.",
+      "cap": "Lakki on 5–15 cm leveä, aluksi kellomainen tai kupera, myöhemmin leveän kupera tai laakea, ja siinä on leveä, tylppä kyhmy. Se on ruosteenruskea, kellanruskea tai punaruskea, keskeltä usein tiilenpunainen, kuiva, säteittäin säikeinen ja hienojen, tummempien punertavien suomujen peittämä. Reuna pysyy pitkään sisäänkääntyneenä, ja siinä on usein punertavia verhon jäänteitä.",
+      "hymenium": "Heltat ovat melko tiheässä, leveästi kiinnittyneitä ja jalan kohdalta lovellisia. Ne ovat aluksi vaalean kanelinvärisiä tai likaisen kellanruskeita ja muuttuvat itiöiden kypsyessä ruosteenruskeiksi, ja niiden terä on vaaleampi. Nuorissa itiöemissä niitä peittää vaalea tai ruosteenvärinen, hämähäkinseittimäinen verho (kortiina).",
+      "stipe": "Jalka on 7–16 cm pitkä ja 1–2,5 cm paksu, täyteinen ja nuijamainen, ja sen tyvi on paksuuntunut. Se on vaalea tai vaalean harmaanruskea ja silkkisten valkoisten säikeiden peittämä. Siinä on kahdesta neljään (yhdestä viiteen) poikittaista tiilenpunaista tai sinooperinpunaista verhovyötä ja niiden yläpuolella ruosteenruskea vyöhyke, johon itiöitä kertyy seittiverhon jäänteisiin.",
+      "flesh": "Malto on vaaleaa tai vaalean ruskehtavaa eikä muuta väriään leikattaessa. Haju on heikko tai lievästi retiisimäinen, maku mieto.",
+      "sporePrint": "Itiöpöly on ruosteenruskea. Itiöt ovat ellipsoidisia ja hienosti nystyisiä, 9–12 × 5–7 µm.",
+      "habitat": "Se muodostaa ektomykorritsan lähes aina koivun (Betula) kanssa koivu- ja sekametsissä, nummilla ja soiden reunoilla. Se suosii happamia, ravinneköyhiä maita, jotka ovat kosteita ja usein turpeisia, ja kasvaa yksittäin tai pieninä ryhminä sammalen ja karikkeen seassa. Itiöemiä muodostuu heinäkuusta lokakuuhun, useimmin elo- ja syyskuussa.",
+      "uses": "Syötäväksi kelpaamaton. Jotkut kirjoittajat pitävät sitä syötävänä, mutta siitä on löydetty orellaniinin jäämiä, ja sen voi sekoittaa tappavan myrkyllisiin seitikkeihin, joten sitä ei pidä kerätä ruoaksi.",
+      "confusion": "Suippumyrkkyseitikillä (Cortinarius rubellus) on pienempi, kellanruskean oranssi lakki, jossa on suippo kyhmy, jalassa vain vaaleampia kellertäviä vöitä, ja se kasvaa havupuiden seurassa sammalikossa; se on tappavan myrkyllinen. Lehtomyrkkyseitikillä (Cortinarius orellanus) on oranssin kellanruskea lakki ja jalka ilman punaisia vöitä, ja se kasvaa tammien ja muiden lehtipuiden seurassa lämpimillä mailla; se on tappavan myrkyllinen. Pulkkosienellä (Paxillus involutus) on voimakkaasti sisäänkääriytynyt reuna, pehmeät, jalalle laskeutuvat heltat, jotka ruskettuvat painettaessa, eikä sillä ole seittiverhoa eikä punaisia vöitä; se on tappavan myrkyllinen. Kalvastympösellä (Hebeloma crustuliniforme) on vaalean kermanvärinen tai vaaleanruskea, hieman tahmea lakki, pisaroita erittävät heltat, retiisinhaju ja jalka ilman punaisia vöitä; se on myrkyllinen. Kangasrousku (Lactarius rufus) kasvaa myös koivun ja männyn seurassa happamalla maalla, ja sillä on punaruskea lakki, jossa on pieni suippo kyhmy, mutta sen heltoista tihkuu valkoista maitiaisnestettä, joka maistuu hetken kuluttua hyvin kirpeältä, eikä sen jalassa ole vöitä; se on syötäväksi kelpaamaton.",
+      "notes": "Korkea jalka, jossa on useita tiilenpunaisia tai sinooperinpunaisia verhovöitä, ruosteenruskea lakki ja heltat, ruosteenruskea itiöpöly sekä kasvu koivujen alla happamalla, kostealla maalla ovat yhdessä sen tuntomerkit. Useimmat eurooppalaiset havainnot ovat heinäkuusta lokakuuhun, ja eniten niitä on elo- ja syyskuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Punavy%C3%B6seitikki",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "punavyöseitikki"
+    },
+    "fr": {
+      "description": "Un grand champignon à lames élancé, au chapeau brun rouille à brun rougeâtre finement squamuleux et au long pied clair et claviforme ceinturé de deux à quatre bracelets de voile rouge brique à rouge cinabre vif. Les lames sont d’abord cannelle pâle et deviennent brun rouille à mesure que les spores mûrissent. Il pousse au sol sous les bouleaux, souvent sur des sols acides, humides ou tourbeux. Il est commun et répandu en Europe du Nord et en Europe centrale.",
+      "cap": "Le chapeau mesure 5–15 cm, d’abord campanulé à convexe, puis largement convexe à étalé avec un large mamelon obtus. Il est brun rouille, fauve ou brun rougeâtre, souvent rouge brique au centre, sec, fibrilleux radialement et couvert de fines squamules rougeâtres plus foncées. La marge reste longtemps enroulée et porte souvent des restes rougeâtres du voile.",
+      "hymenium": "Les lames sont assez serrées, largement adnées et échancrées près du pied. Elles sont d’abord cannelle pâle à brun jaunâtre sale, puis brun rouille à maturité des spores, avec une arête plus pâle. Chez les jeunes sujets, elles sont recouvertes d’une cortine blanchâtre à rouille, semblable à une toile d’araignée.",
+      "stipe": "Le pied mesure 7–16 cm de long et 1–2,5 cm d’épaisseur ; il est plein et claviforme, à base renflée. Il est blanchâtre à gris-brun pâle et couvert de fibrilles blanches soyeuses. Il porte deux à quatre (un à cinq) bracelets transversaux de voile rouge brique à rouge cinabre et, au-dessus, une zone brun rouille où les spores se déposent sur les restes de la cortine.",
+      "flesh": "La chair est blanchâtre à brunâtre pâle et ne change pas de couleur à la coupe. L’odeur est faible ou légèrement raphanoïde, la saveur douce.",
+      "sporePrint": "La sporée est brun rouille. Les spores sont ellipsoïdes et finement verruqueuses, 9–12 × 5–7 µm.",
+      "habitat": "Il est ectomycorhizien, presque toujours avec le bouleau (Betula), dans les bois de bouleaux et les forêts mixtes, les landes et en bordure des tourbières. Il préfère les sols acides et pauvres, humides et souvent tourbeux, et pousse isolé ou en petits groupes parmi les mousses et la litière. Il fructifie de juillet à octobre, le plus souvent en août et septembre.",
+      "uses": "Non comestible. Certains auteurs le disent comestible, mais on y a trouvé des traces d’orellanine et il peut être confondu avec des cortinaires mortels ; il ne doit donc pas être récolté pour la consommation.",
+      "confusion": "Le cortinaire couleur de rocou (Cortinarius rubellus) a un chapeau plus petit, orange fauve, à mamelon pointu, seulement des bracelets jaunâtres plus pâles sur le pied, et pousse sous les conifères dans la mousse ; il est mortel. Le cortinaire couleur de rocou (Cortinarius orellanus) a un chapeau orange fauve et un pied sans bracelets rouges, et pousse sous les chênes et d’autres feuillus sur des sols chauds ; il est mortel. Le paxille enroulé (Paxillus involutus) a une marge fortement enroulée, des lames molles décurrentes qui brunissent au toucher, et ni cortine ni bracelets rouges ; il est mortel. L’hébélome échaudé (Hebeloma crustuliniforme) a un chapeau crème pâle à brunâtre clair, un peu visqueux, des lames qui exsudent des gouttelettes, une odeur de radis et un pied sans bracelets rouges ; il est toxique. Le lactaire roux (Lactarius rufus) pousse aussi sous les bouleaux et les pins sur sol acide et a un chapeau brun-roux avec un petit mamelon pointu, mais ses lames laissent couler un lait blanc qui devient très âcre au bout d’un moment, et son pied n’a pas de bracelets ; il n’est pas comestible.",
+      "notes": "Le haut pied orné de plusieurs bracelets de voile rouge brique à rouge cinabre, le chapeau et les lames brun rouille, la sporée brun rouille et la croissance sous les bouleaux sur sol acide et humide permettent ensemble de le reconnaître. La plupart des observations européennes se situent entre juillet et octobre, avec un pic en août et septembre.",
+      "names": [
+        "cortinaire à bracelets",
+        "cortinaire armillé"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "cortinaire voilé à collier"
+    },
+    "he": {
+      "description": "פטרייה גדולה וגבוהה בעלת למלים, עם כובע חום־חלודה עד חום־אדמדם המכוסה קשקשים עדינים, ועם רגל ארוכה, בהירה ואלתית, המוקפת שתיים עד ארבע טבעות מעטה בצבע אדום־לבנה עד אדום־צינבר עז. הלמלים בתחילה בצבע קינמון חיוור, והם הופכים חומים־חלודים ככל שהנבגים מבשילים. היא גדלה על הקרקע מתחת לעצי שדר, לרוב בקרקע חומצית, לחה או כבולית. בצפון אירופה ובמרכזה היא נפוצה ותפוצתה רחבה.",
+      "cap": "קוטר הכובע 5–15 ס״מ; תחילה הוא פעמוני עד קמור, אחר כך קמור ברחבות עד שטוח, עם גבשושית רחבה וקהה. צבעו חום־חלודה, חום־צהבהב או חום־אדמדם, ולעיתים קרובות אדום־לבנה במרכזו. פניו יבשים, סיביים בכיוון רדיאלי ומכוסים קשקשים זעירים אדמדמים כהים יותר. השוליים נשארים מגולגלים פנימה זמן רב ונושאים לעיתים קרובות שאריות מעטה אדמדמות.",
+      "hymenium": "הלמלים צפופים למדי, מחוברים ברוחב לרגל ומשוננים־חתוכים בסמוך אליה. בתחילה הם בצבע קינמון חיוור עד חום־צהבהב עכור, ועם הבשלת הנבגים הם הופכים חומים־חלודים, ושפתם בהירה יותר. בפטריות צעירות הם מכוסים במעטה לבנבן עד חלוד דמוי קורי עכביש (קורטינה).",
+      "stipe": "אורך הרגל 7–16 ס״מ ועוביה 1–2.5 ס״מ; היא מלאה ואלתית, ובסיסה מעובה. צבעה לבנבן עד חום־אפרפר חיוור, והיא מכוסה סיבים לבנים משיים. עליה שתיים עד ארבע (אחת עד חמש) טבעות רוחב של מעטה אדום־לבנה עד אדום־צינבר, ומעליהן אזור חום־חלודה שבו נאספים נבגים על שאריות הקורטינה.",
+      "flesh": "הבשר לבנבן עד חום חיוור ואינו משנה את צבעו בחיתוך. הריח חלש או מזכיר מעט צנונית, והטעם עדין.",
+      "sporePrint": "טביעת הנבגים חומה־חלודה. הנבגים אליפסואידיים ומיובלים בעדינות, 9–12 × 5–7 מיקרומטר.",
+      "habitat": "היא יוצרת אקטומיקוריזה כמעט תמיד עם שדר (Betula), ביערות שדר וביערות מעורבים, בשטחי אברש ובשולי ביצות כבול. היא מעדיפה קרקע חומצית ודלה בחומרי הזנה, לחה ולעיתים קרובות כבולית, וגדלה ביחידות או בקבוצות קטנות בין טחבים ופסולת עלים. היא מפרה מיולי עד אוקטובר, לרוב באוגוסט ובספטמבר.",
+      "uses": "לא למאכל. יש מחברים המתארים אותה כאכילה, אך נמצאו בה עקבות של אורלנין, וניתן לבלבל אותה עם מינים קטלניים מאותו סוג, ולכן אין לאסוף אותה למאכל.",
+      "confusion": "ל־Cortinarius rubellus כובע קטן יותר, כתום־חום־צהבהב, עם גבשושית מחודדת, רק טבעות צהבהבות חיוורות יותר על הרגל, והוא גדל עם עצי מחט בתוך טחב; הוא קטלני. ל־Cortinarius orellanus כובע כתום־חום־צהבהב ורגל ללא טבעות אדומות, והוא גדל עם אלונים ועצים רחבי עלים אחרים בקרקעות חמות; הוא קטלני. ל־Paxillus involutus שוליים מגולגלים מאוד, למלים רכים היורדים על הרגל ומשחימים בלחיצה, ואין לו קורטינה או טבעות אדומות; הוא קטלני. ל־Hebeloma crustuliniforme כובע קרם חיוור עד חום בהיר, דביק מעט, למלים המפרישים טיפות, ריח צנונית ורגל ללא טבעות אדומות; הוא רעיל. Lactarius rufus גדל גם הוא עם שדר ואורן בקרקע חומצית ויש לו כובע חום־אדמדם עם גבשושית מחודדת קטנה, אך הלמלים שלו מפרישים חלב לבן שלאחר זמן קצר הופך חריף מאוד, ולרגלו אין טבעות; הוא אינו למאכל.",
+      "notes": "הרגל הגבוהה עם כמה טבעות מעטה אדומות־לבנה עד אדומות־צינבר, הכובע והלמלים החומים־חלודים, טביעת הנבגים החומה־חלודה והצמיחה מתחת לעצי שדר בקרקע חומצית ולחה מאפשרים יחד לזהות אותה. רוב התצפיות באירופה הן מיולי עד אוקטובר, עם שיא באוגוסט ובספטמבר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक बड़ा, ऊँचा गलफड़ेदार कवक, जिसकी टोपी जंग-भूरी से लाल-भूरी और महीन शल्कों वाली होती है, और डंठल लंबा, हल्के रंग का और गदाकार होता है, जिस पर आवरण की दो से चार चमकीली ईंट-लाल से सिंदूरी-लाल पट्टियाँ लिपटी रहती हैं। गलफड़े पहले हल्के दालचीनी रंग के होते हैं और बीजाणुओं के पकने के साथ जंग-भूरे हो जाते हैं। यह भूर्ज (बर्च) वृक्षों के नीचे ज़मीन पर, प्रायः अम्लीय, नम या पीटयुक्त मिट्टी में उगता है। उत्तरी और मध्य यूरोप में यह आम और व्यापक रूप से फैला हुआ है।",
+      "cap": "टोपी 5–15 cm चौड़ी होती है, पहले घंटाकार से उत्तल, फिर चौड़ी उत्तल से फैली हुई, जिसके बीच में एक चौड़ा, कुंद उभार होता है। यह जंग-भूरी, पीली-भूरी या लाल-भूरी होती है और बीच में प्रायः ईंट-लाल होती है। सतह सूखी, अरीय रूप से रेशेदार और महीन, गहरे लालिमा लिए शल्कों से ढकी होती है। किनारा लंबे समय तक भीतर की ओर मुड़ा रहता है और उस पर प्रायः आवरण के लालिमा लिए अवशेष रहते हैं।",
+      "hymenium": "गलफड़े काफ़ी घने, डंठल से चौड़ाई में जुड़े और डंठल के पास कटावदार होते हैं। ये पहले हल्के दालचीनी रंग से मटमैले पीले-भूरे होते हैं और बीजाणुओं के पकने पर जंग-भूरे हो जाते हैं, जिनकी धार अधिक हल्के रंग की होती है। युवा फलकायों में ये सफ़ेदी से जंग-रंग के मकड़जाल जैसे आवरण (कॉर्टिना) से ढके रहते हैं।",
+      "stipe": "डंठल 7–16 cm लंबा और 1–2.5 cm मोटा, ठोस और गदाकार होता है, जिसका आधार फूला हुआ होता है। यह सफ़ेदी से हल्का धूसर-भूरा होता है और रेशमी सफ़ेद रेशों से ढका रहता है। इस पर ईंट-लाल से सिंदूरी-लाल आवरण की दो से चार (एक से पाँच) अनुप्रस्थ पट्टियाँ होती हैं और उनके ऊपर एक जंग-भूरा क्षेत्र होता है, जहाँ कॉर्टिना के अवशेषों पर बीजाणु जमा होते हैं।",
+      "flesh": "गूदा सफ़ेदी से हल्का भूरा होता है और काटने पर रंग नहीं बदलता। गंध हल्की या थोड़ी मूली जैसी होती है और स्वाद मृदु होता है।",
+      "sporePrint": "बीजाणु छाप जंग-भूरी होती है। बीजाणु दीर्घवृत्ताकार और महीन मस्सेदार, 9–12 × 5–7 µm होते हैं।",
+      "habitat": "यह लगभग हमेशा भूर्ज (Betula) के साथ बाह्य कवकमूल (एक्टोमाइकोराइज़ा) बनाता है और भूर्ज वनों व मिश्रित वनों, हीथ भूमि और पीट दलदलों के किनारों पर मिलता है। यह अम्लीय, पोषक तत्वों में कमज़ोर, नम और प्रायः पीटयुक्त मिट्टी पसंद करता है और काई तथा पत्तों की परत के बीच अकेले या छोटे समूहों में उगता है। यह जुलाई से अक्टूबर तक फलता है, सबसे अधिक अगस्त और सितंबर में।",
+      "uses": "अखाद्य। कुछ लेखक इसे खाने योग्य बताते हैं, लेकिन इसमें ओरेलानिन के अंश पाए गए हैं और इसे इसी वंश की घातक विषैली प्रजातियों से भ्रमित किया जा सकता है, इसलिए इसे खाने के लिए नहीं तोड़ना चाहिए।",
+      "confusion": "Cortinarius rubellus की टोपी छोटी, पीली-भूरी नारंगी और नुकीले उभार वाली होती है, डंठल पर केवल अधिक फीकी पीलेपन वाली पट्टियाँ होती हैं और यह शंकुधारी वृक्षों के साथ काई में उगता है; यह घातक विषैला है। Cortinarius orellanus की टोपी नारंगी पीली-भूरी होती है और डंठल पर लाल पट्टियाँ नहीं होतीं; यह बांज और अन्य चौड़ी पत्ती वाले वृक्षों के साथ गर्म मिट्टी में उगता है और घातक विषैला है। Paxillus involutus का किनारा बहुत अधिक भीतर मुड़ा होता है, इसके मुलायम गलफड़े डंठल पर नीचे उतरते हैं और दबाने पर भूरे पड़ जाते हैं, और इसमें न कॉर्टिना होता है न लाल पट्टियाँ; यह घातक विषैला है। Hebeloma crustuliniforme की टोपी हल्की क्रीम से हल्की भूरी और थोड़ी चिपचिपी होती है, इसके गलफड़े बूँदें छोड़ते हैं, इसमें मूली जैसी गंध होती है और डंठल पर लाल पट्टियाँ नहीं होतीं; यह विषैला है। Lactarius rufus भी अम्लीय मिट्टी में भूर्ज और चीड़ के साथ उगता है और इसकी लाल-भूरी टोपी पर छोटा नुकीला उभार होता है, लेकिन इसके गलफड़ों से सफ़ेद दूधिया रस निकलता है जो थोड़ी देर बाद बहुत तीखा हो जाता है, और डंठल पर पट्टियाँ नहीं होतीं; यह अखाद्य है।",
+      "notes": "कई ईंट-लाल से सिंदूरी-लाल आवरण पट्टियों वाला ऊँचा डंठल, जंग-भूरी टोपी और गलफड़े, जंग-भूरी बीजाणु छाप तथा अम्लीय, नम मिट्टी में भूर्ज के नीचे उगना मिलकर इसकी पहचान कराते हैं। अधिकांश यूरोपीय अभिलेख जुलाई से अक्टूबर के बीच के हैं, जिनका चरम अगस्त और सितंबर में होता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika, visoka listićava gljiva s hrđavosmeđim do crvenosmeđim, sitno ljuskavim šeširom i dugim, svijetlim, batićastim stručkom koji opasuju dva do četiri jarko ciglastocrvena do cinoberna pojasa ovoja. Listići su isprva svijetlo cimetasti, a sazrijevanjem spora postaju hrđavosmeđi. Raste na tlu pod brezama, često na kiselim, vlažnim ili tresetnim tlima. Česta je i rasprostranjena u sjevernoj i srednjoj Europi.",
+      "cap": "Šešir je promjera 5–15 cm, isprva zvonolik do izbočen, kasnije široko izbočen do raširen sa širokom, tupom grbom. Hrđavosmeđ je, žutosmeđ ili crvenosmeđ, u sredini često ciglastocrven, suh, s radijalnim vlakancima i sitnim tamnijim crvenkastim ljuskicama. Rub dugo ostaje podvijen i na njemu često vise crvenkasti ostaci ovoja.",
+      "hymenium": "Listići su prilično gusti, široko prirasli i uz stručak urezani. Isprva su svijetlo cimetasti do prljavo žućkastosmeđi, a sazrijevanjem spora postaju hrđavosmeđi, sa svjetlijom oštricom. Kod mladih plodišta prekriva ih bjelkast do hrđav paučinast ovoj (kortina).",
+      "stipe": "Stručak je dug 7–16 cm i debeo 1–2,5 cm, pun i batićast s nabreklom osnovom. Bjelkast je do svijetlo sivosmeđ i prekriven svilenkastim bijelim vlakancima. Nosi dva do četiri (jedan do pet) poprečna pojasa ciglastocrvenog do cinobernog ovoja, a iznad njih hrđavosmeđu zonu u kojoj se na ostacima kortine skupljaju spore.",
+      "flesh": "Meso je bjelkasto do svijetlo smećkasto i na prerezu ne mijenja boju. Miris je slab ili blago na rotkvicu, okus blag.",
+      "sporePrint": "Otisak spora je hrđavosmeđ. Spore su elipsoidne, sitno bradavičaste, 9–12 × 5–7 µm.",
+      "habitat": "Ektomikorizna je gljiva, gotovo uvijek s brezom (Betula), u brezovim i mješovitim šumama, na vrištinama i rubovima tresetišta. Najradije raste na kiselim, hranjivima siromašnim tlima koja su vlažna i često tresetna, pojedinačno ili u malim skupinama u mahovini i listincu. Plodišta razvija od srpnja do listopada, najčešće u kolovozu i rujnu.",
+      "uses": "Nejestiva. Neki autori navode da je jestiva, ali u njoj su pronađeni tragovi orelanina, a može se zamijeniti sa smrtno otrovnim koprenkama, pa je ne treba sakupljati za jelo.",
+      "confusion": "Hrastova koprenka (Cortinarius rubellus) ima manji, žutosmeđe narančast šešir sa šiljastom grbom, na stručku samo bljeđe žućkaste pojaseve i raste s četinjačama u mahovini; smrtno je otrovna. Crvenjača (Cortinarius orellanus) ima narančasto žutosmeđ šešir i stručak bez crvenih pojaseva te raste s hrastovima i drugim listačama na toplim tlima; smrtno je otrovna. Obična uvijača (Paxillus involutus) ima snažno podvijen rub, meke listiće koji se spuštaju niz stručak i na pritisak posmeđe, a nema ni kortinu ni crvene pojaseve; smrtno je otrovna. Hebeloma crustuliniforme ima blijedo krem do svijetlo smećkast, blago ljepljiv šešir, listiće koji luče kapljice, miris na rotkvicu i stručak bez crvenih pojaseva; otrovna je. Lactarius rufus također raste s brezom i borom na kiselim tlima i ima crvenosmeđ šešir s malom šiljastom grbicom, ali njegovi listići luče bijelo mlijeko koje nakon nekog vremena jako peče, a stručak nema pojaseve; nejestiv je.",
+      "notes": "Visok stručak s nekoliko ciglastocrvenih do cinobernih pojaseva ovoja, hrđavosmeđi šešir i listići, hrđavosmeđi otisak spora te rast pod brezama na kiselim, vlažnim tlima zajedno je pouzdano određuju. Većina europskih nalaza je od srpnja do listopada, s vrhuncem u kolovozu i rujnu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Nagy, magas termetű lemezes gomba rozsdabarna vagy vörösbarna, finoman pikkelyes kalappal és hosszú, világos, bunkós tönkkel, amelyet két-négy élénk téglavörös vagy cinóbervörös burokövezet vesz körül. A lemezek eleinte halvány fahéjszínűek, a spórák érésével rozsdabarnák lesznek. A talajon nő nyírfák alatt, gyakran savanyú, nedves vagy lápos talajon. Észak- és Közép-Európában gyakori és elterjedt.",
+      "cap": "A kalap 5–15 cm széles, eleinte harang alakú vagy domború, később szélesen domború vagy kiterült, széles, tompa púppal. Rozsdabarna, sárgásbarna vagy vörösbarna, közepe felé gyakran téglavörös, száraz, sugarasan szálas, finom, sötétebb vöröses pikkelykékkel borított. Széle sokáig begöngyölt, és gyakran vöröses burokmaradványok csüngenek rajta.",
+      "hymenium": "A lemezek meglehetősen sűrűk, szélesen tönkhöz nőttek, a tönknél kicsípettek. Eleinte halvány fahéjszínűek vagy piszkos sárgásbarnák, a spórák érésével rozsdabarnák lesznek, élük világosabb. A fiatal termőtesteken fehéres vagy rozsdás, pókhálószerű kortina takarja őket.",
+      "stipe": "A tönk 7–16 cm hosszú és 1–2,5 cm vastag, tömött, bunkós, megvastagodott tövű. Fehéres vagy halvány szürkésbarna, selymes fehér szálakkal borított. Két-négy (egy-öt) keresztirányú, téglavörös vagy cinóbervörös burokövet visel, fölöttük pedig rozsdabarna zóna látható, ahol a kortina maradványain spórák gyűlnek össze.",
+      "flesh": "Húsa fehéres vagy halványan barnás, vágásra nem színeződik el. Szaga gyenge vagy enyhén retekszerű, íze enyhe.",
+      "sporePrint": "A spórapor rozsdabarna. A spórák ellipszoid alakúak, finoman szemölcsösek, 9–12 × 5–7 µm-esek.",
+      "habitat": "Ektomikorrhizás gomba, szinte mindig nyírrel (Betula) él együtt nyíresekben és elegyes erdőkben, csarabosokban és lápok szélén. A savanyú, tápanyagszegény, nedves és gyakran lápos talajokat kedveli, egyesével vagy kis csoportokban nő moha és avar között. Júliustól októberig terem, leggyakrabban augusztusban és szeptemberben.",
+      "uses": "Nem ehető. Egyes szerzők ehetőnek tartják, de nyomokban orellanint mutattak ki benne, és összetéveszthető halálosan mérgező pókhálósgombákkal, ezért étkezési célra nem gyűjtik.",
+      "confusion": "A csúcsos pókhálósgomba (Cortinarius rubellus) kalapja kisebb, sárgásbarnás-narancsos, hegyes púpú, tönkjén csak halványabb sárgás övek vannak, és fenyők alatt nő mohában; halálosan mérgező. A mérges pókhálósgomba (Cortinarius orellanus) kalapja narancsos-sárgásbarna, tönkje vörös övek nélküli, és tölgyek meg más lombos fák alatt nő meleg talajon; halálosan mérgező. A begöngyöltszélű cölöpgomba (Paxillus involutus) kalapszéle erősen begöngyölt, lemezei puhák, lefutók, nyomásra megbarnulnak, és nincs sem kortinája, sem vörös övei; halálosan mérgező. A zsemleszínű fakógomba (Hebeloma crustuliniforme) kalapja halvány krémszínű vagy világosbarnás, kissé tapadós, lemezei cseppeket választanak ki, retekszagú, és tönkjén nincsenek vörös övek; mérgező. A rőt tejelőgomba (Lactarius rufus) szintén nyír és erdeifenyő alatt nő savanyú talajon, és vörösbarna kalapján kis hegyes púp van, de lemezei fehér tejnedvet eresztenek, amely rövid idő múlva nagyon csípőssé válik, és tönkjén nincsenek övek; nem ehető.",
+      "notes": "A magas tönk több téglavörös vagy cinóbervörös burokövvel, a rozsdabarna kalap és lemezek, a rozsdabarna spórapor és a nyírfák alatti előfordulás savanyú, nedves talajon együtt teszik felismerhetővé. Az európai előfordulási adatok többsége júliustól októberig terjed, csúcsuk augusztusban és szeptemberben van.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6s%C3%B6v%C5%B1_p%C3%B3kh%C3%A1l%C3%B3sgomba",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "vörösövű pókhálósgomba"
+    },
+    "id": {
+      "description": "Jamur berbilah yang besar dan tinggi, dengan tudung cokelat karat hingga cokelat kemerahan bersisik halus dan tangkai panjang, pucat, berbentuk gada yang dilingkari dua sampai empat gelang selubung berwarna merah bata hingga merah sinabar terang. Bilahnya mula-mula berwarna kayu manis pucat dan menjadi cokelat karat saat spora matang. Jamur ini tumbuh di tanah di bawah pohon birch, sering pada tanah masam, lembap, atau bergambut. Di Eropa utara dan tengah jamur ini umum dan tersebar luas.",
+      "cap": "Tudung berdiameter 5–15 cm, mula-mula berbentuk lonceng hingga cembung, kemudian cembung lebar hingga mendatar dengan tonjolan lebar dan tumpul. Warnanya cokelat karat, cokelat kekuningan, atau cokelat kemerahan, sering merah bata di bagian tengah. Permukaannya kering, berserat radial, dan tertutup sisik halus kemerahan yang lebih gelap. Tepinya lama tetap menggulung ke dalam dan sering membawa sisa selubung kemerahan.",
+      "hymenium": "Bilah cukup rapat, melekat lebar pada tangkai dan bertakik di dekatnya. Mula-mula berwarna kayu manis pucat hingga cokelat kekuningan kusam, lalu menjadi cokelat karat saat spora matang, dengan tepi bilah yang lebih pucat. Pada tubuh buah muda bilah tertutup selubung keputihan hingga berwarna karat yang menyerupai sarang laba-laba (kortina).",
+      "stipe": "Tangkai panjangnya 7–16 cm dan tebalnya 1–2,5 cm, padat dan berbentuk gada dengan pangkal membengkak. Warnanya keputihan hingga cokelat keabuan pucat dan tertutup serat putih seperti sutra. Tangkai membawa dua sampai empat (satu sampai lima) gelang melintang dari selubung merah bata hingga merah sinabar, dan di atasnya zona cokelat karat tempat spora terkumpul pada sisa kortina.",
+      "flesh": "Dagingnya keputihan hingga kecokelatan pucat dan tidak berubah warna saat dipotong. Baunya lemah atau sedikit seperti lobak, rasanya lembut.",
+      "sporePrint": "Cetakan spora berwarna cokelat karat. Spora elipsoid dan berkutil halus, 9–12 × 5–7 µm.",
+      "habitat": "Jamur ini membentuk ektomikoriza, hampir selalu dengan birch (Betula), di hutan birch dan hutan campuran, padang heath, dan tepi rawa gambut. Jamur ini menyukai tanah masam yang miskin hara, lembap, dan sering bergambut, serta tumbuh soliter atau berkelompok kecil di antara lumut dan serasah. Jamur ini berbuah dari Juli hingga Oktober, paling sering pada Agustus dan September.",
+      "uses": "Tidak dapat dimakan. Beberapa penulis menyebutnya dapat dimakan, tetapi jejak orelanin telah ditemukan di dalamnya dan jamur ini dapat tertukar dengan spesies mematikan dari genus yang sama, sehingga tidak boleh dikumpulkan sebagai makanan.",
+      "confusion": "Cortinarius rubellus memiliki tudung lebih kecil berwarna jingga kecokelatan dengan tonjolan runcing, hanya gelang kekuningan yang lebih pucat pada tangkai, dan tumbuh bersama pohon konifer di antara lumut; jamur ini mematikan. Cortinarius orellanus memiliki tudung jingga kecokelatan dan tangkai tanpa gelang merah, serta tumbuh bersama pohon ek dan pohon berdaun lebar lainnya di tanah yang hangat; jamur ini mematikan. Paxillus involutus memiliki tepi yang sangat menggulung, bilah lunak yang menurun ke tangkai dan menjadi cokelat bila ditekan, serta tidak memiliki kortina maupun gelang merah; jamur ini mematikan. Hebeloma crustuliniforme memiliki tudung krem pucat hingga kecokelatan muda yang agak lengket, bilah yang mengeluarkan tetesan, bau lobak, dan tangkai tanpa gelang merah; jamur ini beracun. Lactarius rufus juga tumbuh bersama birch dan pinus di tanah masam dan memiliki tudung cokelat kemerahan dengan tonjolan runcing kecil, tetapi bilahnya mengeluarkan getah putih yang setelah beberapa saat terasa sangat pedas, dan tangkainya tidak bergelang; jamur ini tidak dapat dimakan.",
+      "notes": "Tangkai tinggi dengan beberapa gelang selubung merah bata hingga merah sinabar, tudung dan bilah cokelat karat, cetakan spora cokelat karat, serta pertumbuhan di bawah birch pada tanah masam dan lembap bersama-sama memudahkan pengenalannya. Sebagian besar catatan di Eropa berada antara Juli dan Oktober, dengan puncak pada Agustus dan September.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un grande fungo a lamelle slanciato, con cappello bruno ruggine o bruno rossastro, finemente squamuloso, e un lungo gambo chiaro e clavato cinto da due a quattro braccialetti di velo rosso mattone o rosso cinabro vivo. Le lamelle sono dapprima color cannella pallido e diventano bruno ruggine man mano che le spore maturano. Cresce sul terreno sotto le betulle, spesso su suoli acidi, umidi o torbosi. È comune e diffuso nell’Europa settentrionale e centrale.",
+      "cap": "Il cappello misura 5–15 cm, dapprima campanulato o convesso, poi largamente convesso o disteso con un umbone largo e ottuso. È bruno ruggine, fulvo o bruno rossastro, spesso rosso mattone al centro, asciutto, fibrilloso in senso radiale e coperto di fini squamule rossastre più scure. Il margine resta a lungo involuto e porta spesso residui rossastri del velo.",
+      "hymenium": "Le lamelle sono piuttosto fitte, largamente adnate e smarginate presso il gambo. Sono dapprima color cannella pallido o bruno giallastro sporco e diventano bruno ruggine a maturazione delle spore, con il filo più pallido. Negli esemplari giovani sono coperte da una cortina biancastra o color ruggine, simile a una ragnatela.",
+      "stipe": "Il gambo misura 7–16 cm di lunghezza e 1–2,5 cm di spessore; è pieno e clavato, con la base ingrossata. È biancastro o bruno grigiastro pallido e coperto di fibrille bianche sericee. Porta da due a quattro (da uno a cinque) braccialetti trasversali di velo rosso mattone o rosso cinabro e, al di sopra, una zona bruno ruggine dove le spore si depositano sui residui della cortina.",
+      "flesh": "La carne è biancastra o brunastra pallida e non cambia colore al taglio. L’odore è debole o leggermente di rafano, il sapore mite.",
+      "sporePrint": "La sporata è bruno ruggine. Le spore sono ellissoidali e finemente verrucose, 9–12 × 5–7 µm.",
+      "habitat": "È ectomicorrizico, quasi sempre con la betulla (Betula), in boschi di betulle e misti, brughiere e ai margini delle torbiere. Predilige suoli acidi e poveri di nutrienti, umidi e spesso torbosi, e cresce isolato o in piccoli gruppi tra muschi e lettiera. Fruttifica da luglio a ottobre, soprattutto in agosto e settembre.",
+      "uses": "Non commestibile. Alcuni autori lo considerano commestibile, ma vi sono state trovate tracce di orellanina e può essere confuso con cortinari mortali, perciò non va raccolto a scopo alimentare.",
+      "confusion": "Il cortinario rubello (Cortinarius rubellus) ha un cappello più piccolo, arancio fulvo, con umbone appuntito, solo braccialetti giallastri più pallidi sul gambo e cresce con conifere nel muschio; è mortale. Il cortinario orellano (Cortinarius orellanus) ha un cappello arancio fulvo e un gambo privo di braccialetti rossi, e cresce con querce e altre latifoglie su suoli caldi; è mortale. Il paxillo involuto (Paxillus involutus) ha il margine fortemente involuto, lamelle molli e decorrenti che imbruniscono al tocco, e non ha né cortina né braccialetti rossi; è mortale. Hebeloma crustuliniforme ha un cappello crema pallido o brunastro chiaro, leggermente viscido, lamelle che trasudano goccioline, odore di rafano e un gambo senza braccialetti rossi; è velenoso. Lactarius rufus cresce anch’esso con betulle e pini su suoli acidi e ha un cappello bruno rossastro con un piccolo umbone appuntito, ma le sue lamelle emettono un latice bianco che dopo poco diventa molto piccante, e il gambo non ha braccialetti; non è commestibile.",
+      "notes": "Il gambo alto con diversi braccialetti di velo rosso mattone o rosso cinabro, il cappello e le lamelle bruno ruggine, la sporata bruno ruggine e la crescita sotto le betulle su suoli acidi e umidi permettono insieme di riconoscerlo. La maggior parte delle segnalazioni europee cade tra luglio e ottobre, con un picco in agosto e settembre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "大型で背の高いひだのあるきのこ。傘はさび褐色から赤褐色で細かい鱗片があり、柄は長く淡色でこん棒形、外被膜由来の鮮やかなれんが赤色から朱色の帯が2–4本巻きつく。ひだは初め淡いシナモン色で、胞子が熟すとさび褐色になる。カバノキの下の地上に生え、酸性で湿った土や泥炭質の土に多い。北ヨーロッパと中央ヨーロッパでは普通に見られ、広く分布する。",
+      "cap": "傘は径5–15 cm、初め釣鐘形から饅頭形、のち広い饅頭形から平らに開き、中央に幅広く鈍い丘をもつ。さび褐色、黄褐色または赤褐色で、中央はしばしばれんが赤色。表面は乾いていて放射状の繊維があり、細かく濃色の赤みを帯びた鱗片に覆われる。縁は長く内側に巻き、赤みを帯びた被膜の名残をしばしばつける。",
+      "hymenium": "ひだはやや密で、柄に広く付き、柄の近くで湾入する。初め淡いシナモン色からくすんだ黄褐色で、胞子が熟すとさび褐色になり、縁は淡色。幼菌では白っぽい色からさび色のクモの巣状の被膜（コルチナ）に覆われる。",
+      "stipe": "柄は長さ7–16 cm、太さ1–2.5 cm、中実のこん棒形で基部は膨らむ。白っぽい色から淡い灰褐色で、絹状の白い繊維に覆われる。れんが赤色から朱色の外被膜による横帯が2–4本（1–5本）あり、その上にはコルチナの名残に胞子が付着したさび褐色の帯域がある。",
+      "flesh": "肉は白っぽい色から淡い褐色で、切っても変色しない。においは弱いかわずかにダイコン臭があり、味は温和。",
+      "sporePrint": "胞子紋はさび褐色。胞子は楕円形で細かいいぼがあり、9–12 × 5–7 µm。",
+      "habitat": "ほとんど常にカバノキ属（Betula）と外生菌根をつくり、カバノキ林や混交林、ヒース地、泥炭湿地の縁に生える。酸性で貧栄養、湿っていてしばしば泥炭質の土を好み、コケや落葉の間に単生または小さな群れをなして発生する。7月から10月にかけて発生し、8月と9月に最も多い。",
+      "uses": "不食。食用とする著者もあるが、オレラニンの痕跡が検出されており、同属の猛毒種と取り違えるおそれがあるため、食用に採取すべきではない。",
+      "confusion": "ジンガサドクフウセンタケ（Cortinarius rubellus）は傘が小さく黄褐色を帯びた橙色でとがった丘があり、柄には淡い黄色っぽい帯しかなく、針葉樹の下のコケの中に生える。猛毒である。ドクフウセンタケ（Cortinarius orellanus）は傘が橙黄褐色で柄に赤い帯がなく、ナラ類などの広葉樹の下の暖かい土に生える。猛毒である。ヒダハタケ（Paxillus involutus）は傘の縁が強く内側に巻き、柔らかいひだが柄に垂生して押すと褐変し、コルチナも赤い帯もない。猛毒である。Hebeloma crustuliniformeは傘が淡いクリーム色から淡褐色でやや粘性があり、ひだから水滴を出し、ダイコン臭があって柄に赤い帯がない。有毒である。アカチチタケ（Lactarius rufus）も酸性土のカバノキやマツの下に生え、傘は赤褐色で小さくとがった丘があるが、ひだから白い乳液を出し、乳液はしばらくすると非常に辛くなり、柄に帯はない。不食である。",
+      "notes": "れんが赤色から朱色の被膜の帯が数本ある高い柄、さび褐色の傘とひだ、さび褐色の胞子紋、そして酸性で湿った土のカバノキの下に生えることを合わせると見分けられる。ヨーロッパの記録の大半は7月から10月で、8月と9月が最盛期である。",
+      "names": [
+        "アシブトツバタケ"
+      ],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "ツバフウセンタケ"
+    },
+    "ko": {
+      "description": "크고 키가 큰 주름버섯으로, 갓은 녹슨 갈색에서 붉은 갈색이며 고운 인편이 있고, 대는 길고 연한 색의 곤봉형이며 외피막에서 생긴 선명한 벽돌색에서 주홍색의 띠가 두세 개에서 네 개 감겨 있다. 주름살은 처음에 연한 계피색이고 포자가 익으면서 녹슨 갈색이 된다. 자작나무 아래 땅에서 자라며, 흔히 산성이고 축축하거나 이탄질인 토양에서 난다. 북유럽과 중부 유럽에서 흔하고 널리 분포한다.",
+      "cap": "갓은 지름 5–15 cm로, 처음에는 종 모양에서 둥근 산 모양이다가 넓은 둥근 산 모양에서 편평하게 펴지며 가운데에 넓고 뭉툭한 볼록한 부분이 있다. 녹슨 갈색, 황갈색 또는 붉은 갈색이며 가운데는 흔히 벽돌색이다. 표면은 마르고 방사상 섬유가 있으며 고운 짙은 붉은빛 인편으로 덮인다. 가장자리는 오랫동안 안쪽으로 말려 있고 붉은빛 피막 잔재가 흔히 붙어 있다.",
+      "hymenium": "주름살은 다소 빽빽하고 대에 넓게 붙으며 대 근처에서 홈이 파인다. 처음에는 연한 계피색에서 칙칙한 황갈색이고 포자가 익으면 녹슨 갈색이 되며, 주름살 날은 더 연하다. 어린 자실체에서는 흰빛에서 녹슨 색을 띤 거미줄 모양의 피막(코르티나)으로 덮여 있다.",
+      "stipe": "대는 길이 7–16 cm, 굵기 1–2.5 cm로 속이 차 있고 곤봉형이며 밑동이 부풀어 있다. 흰빛에서 연한 회갈색이며 비단 같은 흰 섬유로 덮인다. 벽돌색에서 주홍색 외피막으로 된 가로띠가 두 개에서 네 개(한 개에서 다섯 개) 있고, 그 위에는 코르티나 잔재에 포자가 모여 생긴 녹슨 갈색 띠 모양 부분이 있다.",
+      "flesh": "살은 흰빛에서 연한 갈색이며 잘라도 색이 변하지 않는다. 냄새는 약하거나 약간 무 냄새가 나고 맛은 순하다.",
+      "sporePrint": "포자문은 녹슨 갈색이다. 포자는 타원형이고 미세한 사마귀 돌기가 있으며 크기는 9–12 × 5–7 µm이다.",
+      "habitat": "거의 언제나 자작나무(Betula)와 외생균근을 이루며, 자작나무 숲과 혼합림, 히스 황야, 이탄 습지 가장자리에서 자란다. 산성이고 양분이 부족하며 축축하고 흔히 이탄질인 토양을 좋아하고, 이끼와 낙엽 사이에서 홀로 또는 작은 무리를 지어 난다. 7월부터 10월까지 발생하며 8월과 9월에 가장 많다.",
+      "uses": "식용 부적합. 일부 저자는 먹을 수 있다고 하지만 오렐라닌 흔적이 검출되었고 같은 속의 치명적인 독버섯과 혼동될 수 있으므로 식용으로 채취해서는 안 된다.",
+      "confusion": "붉은꼭지끈적버섯(Cortinarius rubellus)은 갓이 더 작고 황갈색을 띤 주황색이며 뾰족한 볼록한 부분이 있고, 대에는 더 연한 노르스름한 띠만 있으며 침엽수 아래 이끼 속에서 자란다. 치명적인 독버섯이다. Cortinarius orellanus는 갓이 주황빛 황갈색이고 대에 붉은 띠가 없으며 참나무류 등 활엽수 아래의 따뜻한 토양에서 자란다. 치명적인 독버섯이다. 주름우단버섯(Paxillus involutus)은 갓 가장자리가 심하게 안쪽으로 말리고, 부드러운 주름살이 대로 내려붙으며 누르면 갈색으로 변하고, 코르티나도 붉은 띠도 없다. 치명적인 독버섯이다. Hebeloma crustuliniforme은 갓이 연한 크림색에서 연갈색이고 약간 끈적하며, 주름살에서 물방울이 맺히고 무 냄새가 나며 대에 붉은 띠가 없다. 독버섯이다. Lactarius rufus도 산성 토양의 자작나무와 소나무 아래에서 자라고 갓이 붉은 갈색이며 작고 뾰족한 볼록한 부분이 있지만, 주름살에서 흰 젖이 나오고 이 젖은 잠시 뒤 매우 매워지며 대에는 띠가 없다. 식용 부적합이다.",
+      "notes": "벽돌색에서 주홍색의 피막 띠가 여러 개 있는 긴 대, 녹슨 갈색의 갓과 주름살, 녹슨 갈색의 포자문, 그리고 산성이고 축축한 토양의 자작나무 아래에서 자라는 점을 함께 보면 알아볼 수 있다. 유럽 기록의 대부분은 7월에서 10월 사이이며 8월과 9월에 가장 많다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Didelis, aukštas lakštinis grybas su rūdžių rudumo ar rausvai rudos spalvos, smulkiai žvyneliuota kepurėle ir ilgu, šviesiu, buožišku kotu, kurį juosia dvi–keturios ryškiai plytų raudonumo ar cinobro raudonumo šydo juostos. Lakšteliai iš pradžių šviesiai cinamoniniai, o bręstant sporoms tampa rūdžių rudumo. Auga ant žemės po beržais, dažnai rūgščiuose, drėgnuose ar durpinguose dirvožemiuose. Šiaurės ir Vidurio Europoje dažnas ir plačiai paplitęs.",
+      "cap": "Kepurėlė 5–15 cm skersmens, iš pradžių varpiška ar išgaubta, vėliau plačiai išgaubta ar išsiskleidusi su plačiu, buku gumbu. Ji rūdžių rudumo, gelsvai ruda ar rausvai ruda, centre dažnai plytų raudonumo, sausa, radialiai plaušuota ir padengta smulkiais tamsesniais rausvais žvyneliais. Kraštas ilgai lieka užsiriętęs ir ant jo dažnai būna rausvų šydo likučių.",
+      "hymenium": "Lakšteliai gana tankūs, plačiai prisitvirtinę ir prie koto įlenkti. Iš pradžių jie šviesiai cinamoniniai ar nešvariai gelsvai rudi, bręstant sporoms tampa rūdžių rudumo, o jų briaunos šviesesnės. Jaunus vaisiakūnius dengia balsvas ar rūdžių spalvos voratinklinis šydas (kortina).",
+      "stipe": "Kotas 7–16 cm ilgio ir 1–2,5 cm storio, pilnaviduris ir buožiškas, pastorėjusiu pagrindu. Jis balsvas ar šviesiai pilkšvai rudas, padengtas šilkiniais baltais plaušeliais. Ant jo yra dvi–keturios (viena–penkios) skersinės plytų raudonumo ar cinobro raudonumo šydo juostos, o virš jų – rūdžių ruda zona, kurioje ant kortinos likučių kaupiasi sporos.",
+      "flesh": "Minkštimas balsvas ar šviesiai rusvas, perpjautas spalvos nekeičia. Kvapas silpnas arba šiek tiek ridikų, skonis švelnus.",
+      "sporePrint": "Sporų milteliai rūdžių rudumo. Sporos elipsoidinės, smulkiai karpuotos, 9–12 × 5–7 µm.",
+      "habitat": "Sudaro ektomikorizę beveik visada su beržu (Betula) beržynuose ir mišriuose miškuose, viržynuose ir pelkių pakraščiuose. Mėgsta rūgščius, maistingųjų medžiagų stokojančius, drėgnus ir dažnai durpingus dirvožemius, auga pavieniui ar nedidelėmis grupėmis tarp samanų ir paklotės. Vaisiakūnius sudaro nuo liepos iki spalio, dažniausiai rugpjūtį ir rugsėjį.",
+      "uses": "Nevalgomas. Kai kurie autoriai jį laiko valgomu, tačiau jame rasta orelanino pėdsakų, be to, jį galima supainioti su mirtinai nuodingais nuosėdžiais, todėl maistui jo rinkti nereikėtų.",
+      "confusion": "Rausvasis nuosėdis (Cortinarius rubellus) turi mažesnę, gelsvai rudai oranžinę kepurėlę su smailiu gumbu, ant koto tik blyškesnes gelsvas juostas ir auga po spygliuočiais samanose; jis mirtinai nuodingas. Nuodingasis nuosėdis (Cortinarius orellanus) turi oranžiškai gelsvai rudą kepurėlę ir kotą be raudonų juostų, auga po ąžuolais ir kitais lapuočiais šiltuose dirvožemiuose; jis mirtinai nuodingas. Pilkoji meškutė (Paxillus involutus) turi stipriai užsirietusį kraštą, minkštus, nubėgančius lakštelius, kurie paspausti paruduoja, ir neturi nei kortinos, nei raudonų juostų; ji mirtinai nuodinga. Ašarojanti jaunabudė (Hebeloma crustuliniforme) turi blyškiai kreminę ar šviesiai rusvą, šiek tiek lipnią kepurėlę, lašelius išskiriančius lakštelius, ridikų kvapą ir kotą be raudonų juostų; ji nuodinga. Rudasis piengrybis (Lactarius rufus) taip pat auga po beržais ir pušimis rūgščiame dirvožemyje ir turi raudonai rudą kepurėlę su mažu smailiu gumbeliu, tačiau jo lakšteliai išskiria baltas pienines sultis, kurios po kurio laiko tampa labai aitrios, o kotas neturi juostų; jis nevalgomas.",
+      "notes": "Aukštas kotas su keliomis plytų raudonumo ar cinobro raudonumo šydo juostomis, rūdžių ruda kepurėlė ir lakšteliai, rūdžių rudi sporų milteliai ir augimas po beržais rūgščiame, drėgname dirvožemyje kartu leidžia jį atpažinti. Dauguma Europos radinių yra nuo liepos iki spalio, daugiausia rugpjūtį ir rugsėjį.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "žieduotasis nuosėdis"
+    },
+    "lv": {
+      "description": "Liela, augsta lapiņsēne ar rūsgani brūnu līdz sarkanbrūnu, smalki zvīņainu cepurīti un garu, gaišu, vālesveida kātiņu, ko apjož divas līdz četras spilgti ķieģeļsarkanas līdz cinobra sarkanas plīvura joslas. Lapiņas sākumā ir gaišas kanēļkrāsas, bet, sporām nobriestot, kļūst rūsgani brūnas. Aug uz zemes zem bērziem, bieži skābās, mitrās vai kūdrainās augsnēs. Ziemeļeiropā un Centrāleiropā tā ir bieža un plaši izplatīta.",
+      "cap": "Cepurīte ir 5–15 cm plata, sākumā zvanveida līdz izliekta, vēlāk plaši izliekta līdz izplesta ar platu, strupu pauguru. Tā ir rūsgani brūna, dzeltenbrūna vai sarkanbrūna, centrā bieži ķieģeļsarkana, sausa, radiāli šķiedraina un klāta ar smalkām, tumšākām sarkanīgām zvīņiņām. Mala ilgi paliek ieliekta, un uz tās bieži ir sarkanīgas plīvura atliekas.",
+      "hymenium": "Lapiņas ir diezgan biezas, plaši pieaugušas un pie kātiņa izliektas. Sākumā tās ir gaišas kanēļkrāsas līdz netīri dzeltenbrūnas, sporām nobriestot kļūst rūsgani brūnas, ar gaišāku asmeni. Jauniem augļķermeņiem tās klāj bālgans līdz rūsgans zirnekļtīklveida plīvurs (kortīna).",
+      "stipe": "Kātiņš ir 7–16 cm garš un 1–2,5 cm resns, pilns un vālesveida ar resnāku pamatni. Tas ir bālgans līdz gaiši pelēkbrūns un klāts ar zīdainām baltām šķiedrām. Uz tā ir divas līdz četras (viena līdz piecas) šķērsjoslas no ķieģeļsarkana līdz cinobra sarkana plīvura un virs tām rūsgani brūna zona, kur uz kortīnas atliekām krājas sporas.",
+      "flesh": "Mīkstums ir bālgans līdz gaiši brūngans un griezumā krāsu nemaina. Smarža ir vāja vai viegli pēc redīsiem, garša maiga.",
+      "sporePrint": "Sporu pulveris ir rūsgani brūns. Sporas ir elipsoidālas, smalki kārpainas, 9–12 × 5–7 µm.",
+      "habitat": "Veido ektomikorizu gandrīz vienmēr ar bērzu (Betula) bērzu un jauktos mežos, virsājos un purvu malās. Dod priekšroku skābām, barības vielām nabadzīgām augsnēm, kas ir mitras un bieži kūdrainas, un aug pa vienai vai nelielās grupās starp sūnām un nobirām. Augļķermeņus veido no jūlija līdz oktobrim, visbiežāk augustā un septembrī.",
+      "uses": "Neēdama. Daži autori to uzskata par ēdamu, taču tajā ir atrastas orelanīna pēdas, un to var sajaukt ar nāvējoši indīgām tīmeklenēm, tāpēc pārtikai to nevāc.",
+      "confusion": "Sarkanbrūnajai tīmeklenei (Cortinarius rubellus) ir mazāka, dzeltenbrūni oranža cepurīte ar smailu pauguru, uz kātiņa tikai bālākas dzeltenīgas joslas, un tā aug pie skujkokiem sūnās; tā ir nāvējoši indīga. Dzeltensarkanajai tīmeklenei (Cortinarius orellanus) ir oranži dzeltenbrūna cepurīte un kātiņš bez sarkanām joslām, un tā aug pie ozoliem un citiem lapu kokiem siltās augsnēs; tā ir nāvējoši indīga. Kailajai mietenei (Paxillus involutus) ir stipri ieritināta mala, mīkstas, nolaidenas lapiņas, kas, piespiežot, brūnē, un nav ne kortīnas, ne sarkanu joslu; tā ir nāvējoši indīga. Parastajai bārkstmalei (Hebeloma crustuliniforme) ir bāli krēmkrāsas līdz gaiši brūngana, nedaudz lipīga cepurīte, lapiņas, kas izdala pilieniņus, redīsu smarža un kātiņš bez sarkanām joslām; tā ir indīga. Alksnene (Lactarius rufus) arī aug pie bērziem un priedēm skābās augsnēs, un tai ir sarkanbrūna cepurīte ar nelielu smailu paugurīti, taču tās lapiņas izdala baltu piena sulu, kas pēc brīža kļūst ļoti asa, un kātiņam nav joslu; tā ir neēdama.",
+      "notes": "Augsts kātiņš ar vairākām ķieģeļsarkanām līdz cinobra sarkanām plīvura joslām, rūsgani brūna cepurīte un lapiņas, rūsgani brūns sporu pulveris un augšana zem bērziem skābās, mitrās augsnēs kopā ļauj to atpazīt. Lielākā daļa Eiropas atradumu ir no jūlija līdz oktobrim, ar maksimumu augustā un septembrī.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+      ],
+      "label": "sarkanjoslu tīmeklene"
+    },
+    "nl": {
+      "description": "Een grote, hoge plaatjeszwam met een roestbruine tot roodbruine, fijn geschubde hoed en een lange, lichte, knotsvormige steel die omgord is door twee tot vier felle steenrode tot vermiljoenrode velumbanden. De plaatjes zijn eerst licht kaneelkleurig en worden roestbruin naarmate de sporen rijpen. Hij groeit op de grond onder berken, vaak op zure, vochtige of venige bodem. In Noord- en Midden-Europa is hij algemeen en wijdverspreid.",
+      "cap": "De hoed is 5–15 cm breed, eerst klokvormig tot gewelfd, later breed gewelfd tot vlak uitgespreid met een brede, stompe bult. Hij is roestbruin, taankleurig of roodbruin, in het midden vaak steenrood, droog, radiaal vezelig en bezet met fijne, donkerdere roodachtige schubjes. De rand blijft lang ingebogen en draagt vaak roodachtige velumresten.",
+      "hymenium": "De plaatjes staan vrij dicht, zijn breed aangehecht en bij de steel uitgebocht. Ze zijn eerst licht kaneelkleurig tot vuil geelbruin en worden roestbruin naarmate de sporen rijpen, met een lichtere snede. Bij jonge vruchtlichamen zijn ze bedekt met een witachtige tot roestkleurige, spinnenwebachtige sluier (cortina).",
+      "stipe": "De steel is 7–16 cm lang en 1–2,5 cm dik, vol en knotsvormig met een verdikte voet. Hij is witachtig tot licht grijsbruin en bedekt met zijdeachtige witte vezels. Hij draagt twee tot vier (één tot vijf) dwarse banden van steenrood tot vermiljoenrood velum en daarboven een roestbruine zone waar sporen zich op de resten van de cortina verzamelen.",
+      "flesh": "Het vlees is witachtig tot licht bruinachtig en verkleurt niet bij doorsnijden. De geur is zwak of licht naar radijs, de smaak mild.",
+      "sporePrint": "De sporenprint is roestbruin. De sporen zijn ellipsoïde en fijn wrattig, 9–12 × 5–7 µm.",
+      "habitat": "Hij vormt ectomycorrhiza, bijna altijd met berk (Betula), in berken- en gemengde bossen, op heiden en langs veenranden. Hij geeft de voorkeur aan zure, voedselarme bodems die vochtig en vaak venig zijn, en groeit alleen of in kleine groepjes tussen mos en bladstrooisel. Hij vormt vruchtlichamen van juli tot oktober, het vaakst in augustus en september.",
+      "uses": "Oneetbaar. Sommige auteurs noemen hem eetbaar, maar er zijn sporen van orellanine in aangetoond en hij kan worden verward met dodelijk giftige gordijnzwammen, daarom moet hij niet voor consumptie worden verzameld.",
+      "confusion": "De Fraaie gifgordijnzwam (Cortinarius rubellus) heeft een kleinere, taanoranje hoed met een spitse bult, alleen bleke geelachtige banden op de steel en groeit bij naaldbomen in mos; hij is dodelijk giftig. De Giftige gordijnzwam (Cortinarius orellanus) heeft een oranje-taankleurige hoed en een steel zonder rode banden en groeit bij eiken en andere loofbomen op warme bodem; hij is dodelijk giftig. De Gewone krulzoom (Paxillus involutus) heeft een sterk ingerolde rand, zachte, aflopende plaatjes die bij aanraking bruin verkleuren, en geen cortina of rode banden; hij is dodelijk giftig. De radijsvaalhoed (Hebeloma crustuliniforme) heeft een bleek crème tot lichtbruine, iets kleverige hoed, plaatjes die druppeltjes afscheiden, een radijsgeur en een steel zonder rode banden; hij is giftig. De rossige melkzwam (Lactarius rufus) groeit eveneens bij berk en den op zure bodem en heeft een roodbruine hoed met een kleine spitse bult, maar zijn plaatjes geven wit melksap af dat na korte tijd zeer scherp smaakt, en zijn steel heeft geen banden; hij is oneetbaar.",
+      "notes": "De hoge steel met meerdere steenrode tot vermiljoenrode velumbanden, de roestbruine hoed en plaatjes, de roestbruine sporenprint en de groei onder berken op zure, vochtige bodem maken hem samen herkenbaar. De meeste Europese waarnemingen vallen tussen juli en oktober, met een piek in augustus en september.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Armbandgordijnzwam",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "Armbandgordijnzwam"
+    },
+    "no": {
+      "description": "En stor, høyvokst skivesopp med rustbrun til rødbrun, fint skjellet hatt og en lang, lys, klubbeformet stilk som er omgitt av to til fire klart teglrøde til sinoberrøde slørbelter. Skivene er først lyst kanelfargede og blir rustbrune etter hvert som sporene modnes. Den vokser på bakken under bjørk, ofte på sur, fuktig eller myraktig jord. I Nord- og Mellom-Europa er den vanlig og utbredt.",
+      "cap": "Hatten er 5–15 cm bred, først klokkeformet til hvelvet, senere bredt hvelvet til utbredt med en bred, butt pukkel. Den er rustbrun, gulbrun eller rødbrun, ofte teglrød mot midten, tørr, radiært trådet og besatt med fine, mørkere rødlige skjell. Kanten forblir lenge innbøyd og bærer ofte rødlige slørrester.",
+      "hymenium": "Skivene står ganske tett, er bredt tilvokst og utbuktet ved stilken. De er først lyst kanelfargede til skittent gulbrune og blir rustbrune etter hvert som sporene modnes, med lysere egg. Hos unge fruktlegemer er de dekket av et hvitaktig til rustfarget, spindelvevaktig slør (kortina).",
+      "stipe": "Stilken er 7–16 cm lang og 1–2,5 cm tykk, fylt og klubbeformet med fortykket basis. Den er hvitaktig til lyst gråbrun og dekket av silkeaktige hvite tråder. Den bærer to til fire (ett til fem) tverrgående belter av teglrødt til sinoberrødt slør og over dem en rustbrun sone der sporer samler seg på restene av kortinaen.",
+      "flesh": "Kjøttet er hvitaktig til lyst brunlig og skifter ikke farge ved snitt. Lukten er svak eller lett av reddik, smaken mild.",
+      "sporePrint": "Sporepulveret er rustbrunt. Sporene er ellipsoide og fint vortete, 9–12 × 5–7 µm.",
+      "habitat": "Den danner ektomykorrhiza, nesten alltid med bjørk (Betula), i bjørke- og blandingsskog, på heier og i myrkanter. Den foretrekker sur, næringsfattig jord som er fuktig og ofte myraktig, og vokser enkeltvis eller i små grupper blant mose og strø. Den danner fruktlegemer fra juli til oktober, oftest i august og september.",
+      "uses": "Uspiselig. Noen forfattere oppgir den som spiselig, men det er påvist spor av orellanin i den, og den kan forveksles med dødelig giftige slørsopper, så den bør ikke plukkes til mat.",
+      "confusion": "Spiss giftslørsopp (Cortinarius rubellus) har en mindre, gulbrunt oransje hatt med spiss pukkel, bare blekere gulaktige belter på stilken og vokser ved bartrær i mose; den er dødelig giftig. Butt giftslørsopp (Cortinarius orellanus) har en oransje-gulbrun hatt og en stilk uten røde belter og vokser ved eik og andre løvtrær på varm jord; den er dødelig giftig. Pluggsopp (Paxillus involutus) har en sterkt innrullet kant, myke, nedløpende skiver som blir brune ved trykk, og verken kortina eller røde belter; den er dødelig giftig. Tårereddiksopp (Hebeloma crustuliniforme) har en blek kremhvit til lyst brunlig, litt klebrig hatt, skiver som skiller ut dråper, reddiklukt og en stilk uten røde belter; den er giftig. Rødbrun pepperriske (Lactarius rufus) vokser også ved bjørk og furu på sur jord og har en rødbrun hatt med en liten spiss pukkel, men skivene gir hvit melkesaft som etter en stund smaker svært skarpt, og stilken har ingen belter; den er uspiselig.",
+      "notes": "Den høye stilken med flere teglrøde til sinoberrøde slørbelter, den rustbrune hatten og de rustbrune skivene, det rustbrune sporepulveret og forekomsten under bjørk på sur, fuktig jord kjennetegner den samlet. De fleste europeiske funn er fra juli til oktober, med en topp i august og september.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "rødbelteslørsopp"
+    },
+    "pl": {
+      "description": "Duży, wysoki grzyb blaszkowy o rdzawobrązowym do czerwonobrązowego, drobno łuseczkowatym kapeluszu i długim, jasnym, maczugowatym trzonie, który opasują dwie do czterech jaskrawych, ceglastoczerwonych do cynobrowych opasek osłony. Blaszki są początkowo jasnocynamonowe, a w miarę dojrzewania zarodników stają się rdzawobrązowe. Rośnie na ziemi pod brzozami, często na kwaśnych, wilgotnych lub torfowych glebach. Jest pospolity i szeroko rozprzestrzeniony w północnej i środkowej Europie.",
+      "cap": "Kapelusz ma średnicę 5–15 cm, początkowo jest dzwonkowaty do wypukłego, później szeroko wypukły do płaskiego z szerokim, tępym garbem. Jest rdzawobrązowy, płowy lub czerwonobrązowy, w środku często ceglastoczerwony, suchy, promieniście włókienkowaty, z drobnymi, ciemniejszymi, czerwonawymi łuseczkami. Brzeg długo pozostaje podwinięty i często są na nim czerwonawe resztki osłony.",
+      "hymenium": "Blaszki są dość gęste, szeroko przyrośnięte i przy trzonie wycięte. Początkowo są jasnocynamonowe do brudnożółtawobrązowych, w miarę dojrzewania zarodników rdzawobrązowe, z jaśniejszym ostrzem. U młodych owocników okrywa je biaława do rdzawej pajęczynowata zasnówka (kortyna).",
+      "stipe": "Trzon ma 7–16 cm długości i 1–2,5 cm grubości, jest pełny i maczugowaty ze zgrubiałą podstawą. Jest białawy do jasnoszarobrązowego, pokryty jedwabistymi białymi włókienkami. Ma dwie do czterech (jedną do pięciu) poprzecznych opasek ceglastoczerwonej do cynobrowej osłony, a nad nimi rdzawobrązową strefę, w której na resztkach kortyny osadzają się zarodniki.",
+      "flesh": "Miąższ jest białawy do jasnobrązowawego i nie zmienia barwy po przekrojeniu. Zapach jest słaby lub lekko rzodkiewkowy, smak łagodny.",
+      "sporePrint": "Wysyp zarodników jest rdzawobrązowy. Zarodniki są elipsoidalne, drobno brodawkowane, 9–12 × 5–7 µm.",
+      "habitat": "Jest grzybem ektomikoryzowym, niemal zawsze związanym z brzozą (Betula), w lasach brzozowych i mieszanych, na wrzosowiskach i na skrajach torfowisk. Preferuje kwaśne, ubogie w składniki pokarmowe gleby, wilgotne i często torfowe, i rośnie pojedynczo lub w małych grupach wśród mchów i ściółki. Owocniki wytwarza od lipca do października, najczęściej w sierpniu i wrześniu.",
+      "uses": "Niejadalny. Niektórzy autorzy podają go jako jadalny, jednak wykryto w nim śladowe ilości orelaniny, a można go pomylić ze śmiertelnie trującymi zasłonakami, dlatego nie należy go zbierać do jedzenia.",
+      "confusion": "Zasłonak rudawy (Cortinarius rubellus) ma mniejszy, płowopomarańczowy kapelusz ze spiczastym garbem, na trzonie tylko bledsze żółtawe opaski i rośnie z drzewami iglastymi wśród mchów; jest śmiertelnie trujący. Zasłonak rudy (Cortinarius orellanus) ma pomarańczowopłowy kapelusz i trzon bez czerwonych opasek, a rośnie z dębami i innymi drzewami liściastymi na ciepłych glebach; jest śmiertelnie trujący. Krowiak podwinięty (Paxillus involutus) ma silnie podwinięty brzeg, miękkie blaszki zbiegające na trzon, które brązowieją po uciśnięciu, i nie ma ani kortyny, ani czerwonych opasek; jest śmiertelnie trujący. Włośnianka rosista (Hebeloma crustuliniforme) ma bladokremowy do beżowego, lekko lepki kapelusz, blaszki wydzielające kropelki, rzodkiewkowy zapach i trzon bez czerwonych opasek; jest trująca. Mleczaj rudy (Lactarius rufus) również rośnie z brzozą i sosną na kwaśnych glebach i ma czerwonobrązowy kapelusz z małym spiczastym garbkiem, ale jego blaszki wydzielają białe mleczko, które po chwili jest bardzo piekące, a trzon nie ma opasek; jest niejadalny.",
+      "notes": "Wysoki trzon z kilkoma ceglastoczerwonymi do cynobrowych opaskami osłony, rdzawobrązowy kapelusz i blaszki, rdzawobrązowy wysyp zarodników oraz występowanie pod brzozami na kwaśnych, wilgotnych glebach razem pozwalają go rozpoznać. Większość europejskich stanowisk przypada na okres od lipca do października, z maksimum w sierpniu i wrześniu.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Zas%C5%82onak_os%C5%82oni%C4%99ty",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "zasłonak osłonięty"
+    },
+    "pt": {
+      "description": "Um cogumelo de lâminas grande e esguio, com chapéu castanho-ferrugem a castanho-avermelhado, finamente escamoso, e um pé longo, claro e claviforme, cingido por dois a quatro braceletes de véu vermelho-tijolo a vermelho-cinábrio vivo. As lâminas são inicialmente cor de canela-pálida e tornam-se castanho-ferrugem à medida que os esporos amadurecem. Cresce no solo sob bétulas, muitas vezes em solos ácidos, húmidos ou turfosos. É comum e está amplamente distribuído no norte e no centro da Europa.",
+      "cap": "O chapéu mede 5–15 cm, primeiro campanulado a convexo, depois largamente convexo a aplanado, com um umbo largo e obtuso. É castanho-ferrugem, fulvo ou castanho-avermelhado, muitas vezes vermelho-tijolo no centro, seco, fibriloso radialmente e coberto de finas escamas avermelhadas mais escuras. A margem mantém-se enrolada durante muito tempo e tem frequentemente restos avermelhados do véu.",
+      "hymenium": "As lâminas são bastante apertadas, largamente adnatas e chanfradas junto ao pé. São inicialmente cor de canela-pálida a castanho-amareladas sujas e tornam-se castanho-ferrugem com a maturação dos esporos, com a aresta mais pálida. Nos exemplares jovens são cobertas por uma cortina esbranquiçada a ferrugínea, semelhante a uma teia de aranha.",
+      "stipe": "O pé mede 7–16 cm de comprimento e 1–2,5 cm de espessura; é cheio e claviforme, com a base engrossada. É esbranquiçado a castanho-acinzentado pálido e coberto de fibrilas brancas sedosas. Apresenta dois a quatro (um a cinco) braceletes transversais de véu vermelho-tijolo a vermelho-cinábrio e, acima deles, uma zona castanho-ferrugem onde os esporos se depositam sobre os restos da cortina.",
+      "flesh": "A carne é esbranquiçada a acastanhada pálida e não muda de cor ao corte. O odor é fraco ou ligeiramente a rábano e o sabor suave.",
+      "sporePrint": "A esporada é castanho-ferrugem. Os esporos são elipsoides e finamente verrugosos, 9–12 × 5–7 µm.",
+      "habitat": "É ectomicorrízico, quase sempre com bétulas (Betula), em bosques de bétulas e mistos, charnecas e orlas de turfeiras. Prefere solos ácidos e pobres em nutrientes, húmidos e muitas vezes turfosos, e cresce isolado ou em pequenos grupos entre musgos e folhada. Frutifica de julho a outubro, sobretudo em agosto e setembro.",
+      "uses": "Não comestível. Alguns autores consideram-no comestível, mas foram encontrados nele vestígios de orelanina e pode ser confundido com espécies mortais do mesmo género, pelo que não deve ser apanhado para consumo.",
+      "confusion": "Cortinarius rubellus tem um chapéu mais pequeno, laranja-fulvo, com umbo pontiagudo, apenas braceletes amarelados mais pálidos no pé e cresce com coníferas no musgo; é mortal. Cortinarius orellanus tem um chapéu laranja-fulvo e um pé sem braceletes vermelhos, e cresce com carvalhos e outras folhosas em solos quentes; é mortal. Paxillus involutus tem a margem fortemente enrolada, lâminas moles e decorrentes que escurecem para castanho ao toque, e não tem cortina nem braceletes vermelhos; é mortal. Hebeloma crustuliniforme tem um chapéu creme-pálido a acastanhado-claro, ligeiramente viscoso, lâminas que exsudam gotículas, odor a rábano e um pé sem braceletes vermelhos; é tóxico. Lactarius rufus também cresce com bétulas e pinheiros em solos ácidos e tem um chapéu castanho-avermelhado com um pequeno umbo pontiagudo, mas as suas lâminas libertam um látex branco que, passado algum tempo, se torna muito picante, e o pé não tem braceletes; não é comestível.",
+      "notes": "O pé alto com vários braceletes de véu vermelho-tijolo a vermelho-cinábrio, o chapéu e as lâminas castanho-ferrugem, a esporada castanho-ferrugem e o crescimento sob bétulas em solos ácidos e húmidos permitem, em conjunto, reconhecê-lo. A maioria dos registos europeus situa-se entre julho e outubro, com um máximo em agosto e setembro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mare și înaltă, cu lamele, cu pălărie brun-ruginie până la brun-roșcată, fin solzoasă, și picior lung, deschis la culoare, măciucat, încins cu două până la patru brățări de văl roșu-cărămiziu până la roșu-cinabru aprins. Lamelele sunt la început scorțișorii-pal și devin brun-ruginii pe măsură ce sporii se maturizează. Crește pe sol sub mesteceni, adesea pe soluri acide, umede sau turboase. Este comună și larg răspândită în nordul și centrul Europei.",
+      "cap": "Pălăria are 5–15 cm, la început campanulată până la convexă, apoi larg convexă până la întinsă, cu un umbo lat și obtuz. Este brun-ruginie, fulvă sau brun-roșcată, adesea roșu-cărămizie spre centru, uscată, fibriloasă radial și acoperită cu solzișori fini, roșcați, mai închiși. Marginea rămâne mult timp răsfrântă și poartă adesea resturi roșcate ale vălului.",
+      "hymenium": "Lamelele sunt destul de dese, larg aderente și scobite lângă picior. La început sunt scorțișorii-pal până la brun-gălbui murdar și devin brun-ruginii la maturarea sporilor, cu muchia mai deschisă. La exemplarele tinere sunt acoperite de o cortină albicioasă până la ruginie, asemănătoare unei pânze de păianjen.",
+      "stipe": "Piciorul are 7–16 cm lungime și 1–2,5 cm grosime, este plin și măciucat, cu baza îngroșată. Este albicios până la brun-cenușiu pal și acoperit cu fibrile albe mătăsoase. Poartă două până la patru (una până la cinci) brățări transversale de văl roșu-cărămiziu până la roșu-cinabru, iar deasupra lor o zonă brun-ruginie unde sporii se depun pe resturile cortinei.",
+      "flesh": "Carnea este albicioasă până la brunie pal și nu își schimbă culoarea la tăiere. Mirosul este slab sau ușor de ridiche, gustul blând.",
+      "sporePrint": "Sporada este brun-ruginie. Sporii sunt elipsoidali și fin verucoși, 9–12 × 5–7 µm.",
+      "habitat": "Este o specie ectomicorizică, aproape întotdeauna cu mesteacănul (Betula), în păduri de mesteacăn și amestecate, în landele cu iarbă neagră (Calluna) și la marginea turbăriilor. Preferă solurile acide, sărace în nutrienți, umede și adesea turboase, și crește solitar sau în grupuri mici printre mușchi și litieră. Fructifică din iulie până în octombrie, mai ales în august și septembrie.",
+      "uses": "Necomestibilă. Unii autori o consideră comestibilă, dar în ea s-au găsit urme de orelanină și poate fi confundată cu specii mortale din același gen, de aceea nu trebuie culeasă pentru consum.",
+      "confusion": "Pălăria ucigașă (Cortinarius rubellus) are o pălărie mai mică, portocaliu-fulvă, cu umbo ascuțit, doar brățări gălbui mai palide pe picior și crește cu conifere în mușchi; este mortală. Pălăria nebunului (Cortinarius orellanus) are o pălărie portocaliu-fulvă și un picior fără brățări roșii și crește cu stejari și alte foioase pe soluri calde; este mortală. Buretele porcesc (Paxillus involutus) are marginea puternic răsucită, lamele moi, decurente, care se brunifică la atingere, și nu are nici cortină, nici brățări roșii; este mortal. Ciuperca plângătoare (Hebeloma crustuliniforme) are o pălărie crem-pal până la brun-deschis, ușor lipicioasă, lamele care exsudă picături, miros de ridiche și un picior fără brățări roșii; este otrăvitoare. Râșcovul roșu (Lactarius rufus) crește și el cu mesteceni și pini pe soluri acide și are o pălărie brun-roșcată cu un mic umbo ascuțit, dar lamelele sale eliberează un latex alb care după scurt timp devine foarte iute, iar piciorul nu are brățări; este necomestibil.",
+      "notes": "Piciorul înalt cu mai multe brățări de văl roșu-cărămiziu până la roșu-cinabru, pălăria și lamelele brun-ruginii, sporada brun-ruginie și creșterea sub mesteceni pe soluri acide și umede o identifică împreună. Majoritatea semnalărilor europene se încadrează între iulie și octombrie, cu un maxim în august și septembrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Крупный высокий пластинчатый гриб с ржаво-бурой или красновато-бурой, мелкочешуйчатой шляпкой и длинной светлой булавовидной ножкой, опоясанной двумя–четырьмя ярко-кирпично-красными или киноварно-красными поясками покрывала. Пластинки сначала светло-коричные, по мере созревания спор становятся ржаво-бурыми. Растёт на земле под берёзами, часто на кислых, влажных или заболоченных почвах. В Северной и Средней Европе обычен и широко распространён.",
+      "cap": "Шляпка 5–15 см в диаметре, сначала колокольчатая или выпуклая, затем широковыпуклая или распростёртая с широким тупым бугорком. Она ржаво-бурая, рыжевато-бурая или красновато-бурая, в центре часто кирпично-красная, сухая, радиально-волокнистая, покрытая мелкими более тёмными красноватыми чешуйками. Край долго остаётся подвёрнутым и часто несёт красноватые остатки покрывала.",
+      "hymenium": "Пластинки довольно частые, широко приросшие и выемчатые у ножки. Сначала они светло-коричные или грязно-желтовато-бурые, по мере созревания спор становятся ржаво-бурыми, с более светлым краем. У молодых плодовых тел их закрывает беловатое или ржавое паутинистое покрывало (кортина).",
+      "stipe": "Ножка 7–16 см длиной и 1–2,5 см толщиной, плотная, булавовидная, с утолщённым основанием. Она беловатая или бледно-серовато-бурая, покрыта шелковистыми белыми волокнами. На ней два–четыре (от одного до пяти) поперечных пояска кирпично-красного или киноварно-красного покрывала, а над ними ржаво-бурая зона, где на остатках кортины оседают споры.",
+      "flesh": "Мякоть беловатая или бледно-буроватая, на срезе не меняет цвета. Запах слабый или слегка редечный, вкус мягкий.",
+      "sporePrint": "Споровый порошок ржаво-бурый. Споры эллипсоидные, мелкобородавчатые, 9–12 × 5–7 мкм.",
+      "habitat": "Образует эктомикоризу почти всегда с берёзой (Betula) в берёзовых и смешанных лесах, на пустошах и по окраинам болот. Предпочитает кислые, бедные питательными веществами почвы, влажные и часто заболоченные, растёт одиночно или небольшими группами среди мха и опада. Плодоносит с июля по октябрь, чаще всего в августе и сентябре.",
+      "uses": "Несъедобен. Некоторые авторы считают его съедобным, однако в нём обнаружены следы орелланина, и его можно спутать со смертельно ядовитыми паутинниками, поэтому для еды его не собирают.",
+      "confusion": "Паутинник красивейший (Cortinarius rubellus) имеет более мелкую рыжевато-оранжевую шляпку с острым бугорком, лишь бледные желтоватые пояски на ножке и растёт с хвойными деревьями во мху; он смертельно ядовит. Паутинник горный (Cortinarius orellanus) имеет оранжево-рыжую шляпку и ножку без красных поясков и растёт с дубами и другими лиственными деревьями на тёплых почвах; он смертельно ядовит. Свинушка тонкая (Paxillus involutus) имеет сильно подвёрнутый край, мягкие нисходящие пластинки, буреющие при надавливании, и не имеет ни кортины, ни красных поясков; она смертельно ядовита. Гебелома клейкая (Hebeloma crustuliniforme) имеет бледно-кремовую или светло-буроватую, слегка клейкую шляпку, пластинки, выделяющие капельки, редечный запах и ножку без красных поясков; она ядовита. Горькушка (Lactarius rufus) тоже растёт с берёзой и сосной на кислых почвах и имеет красно-бурую шляпку с маленьким острым бугорком, но её пластинки выделяют белый млечный сок, который через некоторое время становится очень жгучим, а ножка не имеет поясков; она несъедобна.",
+      "notes": "Высокая ножка с несколькими кирпично-красными или киноварно-красными поясками покрывала, ржаво-бурые шляпка и пластинки, ржаво-бурый споровый порошок и рост под берёзами на кислых влажных почвах в совокупности позволяют его узнать. Большинство европейских находок приходится на период с июля по октябрь, с пиком в августе и сентябре.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%83%D1%82%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA_%D0%B1%D1%80%D0%B0%D1%81%D0%BB%D0%B5%D1%82%D1%87%D0%B0%D1%82%D1%8B%D0%B9",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "паутинник браслетчатый"
+    },
+    "sk": {
+      "description": "Veľká, vysoká lupeňová huba s hrdzavohnedým až červenohnedým, jemne šupinkatým klobúkom a dlhým, svetlým, kyjovitým hlúbikom, ktorý obopínajú dva až štyri jasne tehlovočervené až rumelkové pásy závoja. Lupene sú spočiatku svetlo škoricové a s dozrievaním výtrusov hrdzavohnednú. Rastie na zemi pod brezami, často na kyslých, vlhkých alebo rašelinových pôdach. V strednej a severnej Európe je hojná a rozšírená.",
+      "cap": "Klobúk má priemer 5–15 cm, spočiatku je zvoncovitý až vypuklý, neskôr široko vypuklý až zrovnaný so širokým, tupým hrbolom. Je hrdzavohnedý, žltohnedý alebo červenohnedý, v strede často tehlovočervený, suchý, s paprsčitými vláknami a jemnými tmavšími červenkastými šupinkami. Okraj zostáva dlho podvinutý a často na ňom ostávajú červenkasté zvyšky závoja.",
+      "hymenium": "Lupene sú dosť husté, široko pripojené a pri hlúbiku vykrojené. Spočiatku sú svetlo škoricové až špinavo žltohnedé, s dozrievaním výtrusov hrdzavohnedé, so svetlejším ostrím. U mladých plodníc ich zakrýva belavý až hrdzavý pavučinovitý závoj (kortina).",
+      "stipe": "Hlúbik je 7–16 cm dlhý a 1–2,5 cm hrubý, plný a kyjovitý so zdurenou bázou. Je belavý až svetlo sivohnedý a pokrytý hodvábnymi bielymi vláknami. Nesie dva až štyri (jeden až päť) priečne pásy tehlovočerveného až rumelkového závoja a nad nimi hrdzavohnedú zónu, kde sa na zvyškoch kortiny zachytávajú výtrusy.",
+      "flesh": "Dužina je belavá až svetlo hnedastá a na reze nemení farbu. Vôňa je slabá alebo mierne reďkovková, chuť mierna.",
+      "sporePrint": "Výtrusný prach je hrdzavohnedý. Výtrusy sú elipsoidné, jemne bradavičnaté, 9–12 × 5–7 µm.",
+      "habitat": "Je ektomykorízna, takmer vždy s brezou (Betula), v brezových a zmiešaných lesoch, na vresoviskách a na okrajoch rašelinísk. Uprednostňuje kyslé, na živiny chudobné pôdy, ktoré sú vlhké a často rašelinové, a rastie jednotlivo alebo v malých skupinách v machu a opadanke. Plodnice tvorí od júla do októbra, najčastejšie v auguste a septembri.",
+      "uses": "Nejedlá. Niektorí autori ju uvádzajú ako jedlú, zistili sa v nej však stopy orelanínu a možno ju zameniť so smrteľne jedovatými pavučinovcami, preto sa na jedenie nemá zbierať.",
+      "confusion": "Pavučinovec otravný (Cortinarius rubellus) má menší, žltohnedo oranžový klobúk so špicatým hrbolom, na hlúbiku len bledšie žltkasté pásy a rastie s ihličnanmi v machu; je smrteľne jedovatý. Pavučinovec plyšový (Cortinarius orellanus) má oranžovo žltohnedý klobúk a hlúbik bez červených pásov a rastie s dubmi a inými listnáčmi na teplých pôdach; je smrteľne jedovatý. Čechračka podvinutá (Paxillus involutus) má silne podvinutý okraj, mäkké lupene zbiehajúce na hlúbik, ktoré po stlačení hnednú, a nemá kortinu ani červené pásy; je smrteľne jedovatá. Slzivka obyčajná (Hebeloma crustuliniforme) má svetlokrémový až béžový, mierne lepkavý klobúk, lupene vylučujúce kvapky, reďkovkovú vôňu a hlúbik bez červených pásov; je jedovatá. Rýdzik ryšavý (Lactarius rufus) tiež rastie s brezou a borovicou na kyslých pôdach a má červenohnedý klobúk s malým špicatým hrbolčekom, jeho lupene však ronia biele mlieko, ktoré je po chvíli veľmi pálivé, a hlúbik nemá pásy; je nejedlý.",
+      "notes": "Vysoký hlúbik s niekoľkými tehlovočervenými až rumelkovými pásmi závoja, hrdzavohnedý klobúk a lupene, hrdzavohnedý výtrusný prach a výskyt pod brezami na kyslých, vlhkých pôdach ju spolu spoľahlivo určujú. Väčšina európskych nálezov pochádza z obdobia od júla do októbra, s vrcholom v auguste a septembri.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "pavučinovec červenopásový"
+    },
+    "sl": {
+      "description": "Velika, visoka goba z lističi, z rjastorjavim do rdečerjavim, drobno luskastim klobukom in dolgim, svetlim, betičastim betom, ki ga obdajajo dva do štirje živo opečnato rdeči do cinobrasti pasovi zastiralca. Lističi so sprva svetlo cimetasti in z dozorevanjem trosov postanejo rjastorjavi. Raste na tleh pod brezami, pogosto na kislih, vlažnih ali šotnih tleh. V severni in srednji Evropi je pogosta in razširjena.",
+      "cap": "Klobuk meri 5–15 cm, sprva je zvonast do izbočen, nato široko izbočen do sploščen s širokim, topim grbom. Je rjastorjav, rumenorjav ali rdečerjav, v sredini pogosto opečnato rdeč, suh, z radialnimi vlakni in drobnimi temnejšimi rdečkastimi luskicami. Rob ostane dolgo podvihan in na njem pogosto visijo rdečkasti ostanki zastiralca.",
+      "hymenium": "Lističi so precej gosti, široko prirasli in ob betu izrezani. Sprva so svetlo cimetasti do umazano rumenkasto rjavi, z dozorevanjem trosov postanejo rjastorjavi, s svetlejšim robom. Pri mladih trosnjakih jih prekriva belkasta do rjasta pajčevinasta koprena (kortina).",
+      "stipe": "Bet je dolg 7–16 cm in debel 1–2,5 cm, poln in betičast z odebeljenim dnom. Je belkast do svetlo sivorjav in pokrit s svilnatimi belimi vlakni. Na njem so dva do štirje (eden do pet) prečni pasovi opečnato rdečega do cinobrastega zastiralca, nad njimi pa rjastorjav pas, kjer se na ostankih kortine nabirajo trosi.",
+      "flesh": "Meso je belkasto do svetlo rjavkasto in na prerezu ne spremeni barve. Vonj je šibak ali rahlo po redkvici, okus mil.",
+      "sporePrint": "Trosni prah je rjastorjav. Trosi so elipsoidni, drobno bradavičasti, 9–12 × 5–7 µm.",
+      "habitat": "Je ektomikorizna goba, skoraj vedno z brezo (Betula), v brezovih in mešanih gozdovih, na resavah in ob robovih barij. Najraje ima kisla, s hranili revna tla, ki so vlažna in pogosto šotna, raste pa posamič ali v manjših skupinah med mahom in listnim opadom. Trosnjake razvija od julija do oktobra, najpogosteje avgusta in septembra.",
+      "uses": "Neužitna. Nekateri avtorji jo navajajo kot užitno, vendar so v njej odkrili sledi orelanina, poleg tega jo je mogoče zamenjati s smrtno strupenimi koprenkami, zato je ne nabiramo za hrano.",
+      "confusion": "Najlepša koprenka (Cortinarius rubellus) ima manjši, rumenorjavo oranžen klobuk s koničastim grbom, na betu le bledejše rumenkaste pasove in raste z iglavci med mahom; je smrtno strupena. Poljska koprenka (Cortinarius orellanus) ima oranžno rumenorjav klobuk in bet brez rdečih pasov, raste pa s hrasti in drugimi listavci na toplih tleh; je smrtno strupena. Navadna podvihanka (Paxillus involutus) ima močno podvihan rob, mehke lističe, ki se spuščajo po betu in ob pritisku porjavijo, ter nima ne kortine ne rdečih pasov; je smrtno strupena. Hebeloma crustuliniforme ima bledo kremast do svetlo rjavkast, rahlo lepljiv klobuk, lističe, ki izločajo kapljice, vonj po redkvici in bet brez rdečih pasov; je strupena. Rdečerjava mlečnica (Lactarius rufus) prav tako raste z brezo in borom na kislih tleh in ima rdečerjav klobuk z majhnim koničastim grbkom, vendar njeni lističi izločajo belo mleko, ki je čez nekaj časa zelo pekoče, bet pa nima pasov; je neužitna.",
+      "notes": "Visok bet z več opečnato rdečimi do cinobrastimi pasovi zastiralca, rjastorjav klobuk in lističi, rjastorjav trosni prah in rast pod brezami na kislih, vlažnih tleh jo skupaj zanesljivo določajo. Večina evropskih najdb je od julija do oktobra, z vrhuncem avgusta in septembra.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "pasasta koprenka"
+    },
+    "sr": {
+      "description": "Велика, висока листићава гљива са рђастосмеђим до црвеносмеђим, ситно љускастим шеширом и дугом, светлом, батинастом дршком коју опасују два до четири јарко цигластоцрвена до циноберна појаса вела. Листићи су у почетку светло циметасти, а сазревањем спора постају рђастосмеђи. Расте на тлу под брезама, често на киселим, влажним или тресетним земљиштима. Честа је и распрострањена у северној и средњој Европи.",
+      "cap": "Шешир је пречника 5–15 cm, у почетку звонаст до испупчен, касније широко испупчен до раширен са широком, тупом грбом. Рђастосмеђ је, жутосмеђ или црвеносмеђ, у средини често цигластоцрвен, сув, са радијалним влакнима и ситним тамнијим црвенкастим љуспицама. Ивица дуго остаје подвијена и на њој често висе црвенкасти остаци вела.",
+      "hymenium": "Листићи су прилично густи, широко прирасли и уз дршку урезани. У почетку су светло циметасти до прљаво жућкастосмеђи, а сазревањем спора постају рђастосмеђи, са светлијом оштрицом. Код младих плодних тела прекрива их беличаст до рђаст паучинаст вео (кортина).",
+      "stipe": "Дршка је дуга 7–16 cm и дебела 1–2,5 cm, пуна и батинаста са задебљалом основом. Беличаста је до светло сивосмеђа и прекривена свиленкастим белим влакнима. Носи два до четири (један до пет) попречна појаса цигластоцрвеног до циноберног вела, а изнад њих рђастосмеђу зону у којој се на остацима кортине скупљају споре.",
+      "flesh": "Месо је беличасто до светло смеђкасто и на пресеку не мења боју. Мирис је слаб или благо на ротквицу, укус благ.",
+      "sporePrint": "Отисак спора је рђастосмеђ. Споре су елипсоидне, ситно брадавичасте, 9–12 × 5–7 µm.",
+      "habitat": "Ектомикоризна је гљива, готово увек са брезом (Betula), у брезовим и мешовитим шумама, на вриштинама и рубовима тресетишта. Најрадије расте на киселим, хранљивим материјама сиромашним земљиштима која су влажна и често тресетна, појединачно или у малим групама у маховини и листинцу. Плодна тела развија од јула до октобра, најчешће у августу и септембру.",
+      "uses": "Нејестива. Неки аутори наводе да је јестива, али у њој су пронађени трагови ореланина, а може се заменити са смртно отровним врстама истог рода, па је не треба сакупљати за јело.",
+      "confusion": "Cortinarius rubellus има мањи, жутосмеђе наранџаст шешир са шиљатом грбом, на дршци само бледе жућкасте појасеве и расте уз четинаре у маховини; смртно је отрован. Cortinarius orellanus има наранџасто жутосмеђ шешир и дршку без црвених појасева и расте уз храстове и друге лишћаре на топлим земљиштима; смртно је отрован. Обична увијача (Paxillus involutus) има снажно подвијену ивицу, меке листиће који се спуштају низ дршку и на притисак посмеђе, а нема ни кортину ни црвене појасеве; смртно је отровна. Hebeloma crustuliniforme има бледо крем до светло смеђкаст, благо лепљив шешир, листиће који луче капљице, мирис на ротквицу и дршку без црвених појасева; отрован је. Lactarius rufus такође расте уз брезу и бор на киселим земљиштима и има црвеносмеђ шешир са малом шиљатом грбицом, али његови листићи луче бело млеко које после извесног времена веома пече, а дршка нема појасеве; нејестив је.",
+      "notes": "Висока дршка са неколико цигластоцрвених до циноберних појасева вела, рђастосмеђи шешир и листићи, рђастосмеђи отисак спора и раст под брезама на киселим, влажним земљиштима заједно је поуздано одређују. Већина европских налаза је од јула до октобра, са врхунцем у августу и септембру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En stor, högväxt skivling med rostbrun till rödbrun, fint fjällig hatt och en lång, ljus, klubbformad fot som omges av två till fyra klart tegelröda till cinnoberröda vellband. Skivorna är först ljust kanelfärgade och blir rostbruna när sporerna mognar. Den växer på marken under björk, ofta på sur, fuktig eller torvartad mark. I norra och mellersta Europa är den vanlig och utbredd.",
+      "cap": "Hatten är 5–15 cm bred, först klockformad till välvd, senare brett välvd till utbredd med en bred, trubbig puckel. Den är rostbrun, gulbrun eller rödbrun, ofta tegelröd mot mitten, torr, radiärt trådig och besatt med fina, mörkare rödaktiga fjäll. Kanten förblir länge inböjd och bär ofta rödaktiga vellrester.",
+      "hymenium": "Skivorna sitter ganska tätt, är brett fastvuxna och urnupna vid foten. De är först ljust kanelfärgade till smutsigt gulbruna och blir rostbruna när sporerna mognar, med ljusare egg. Hos unga fruktkroppar täcks de av en vitaktig till rostfärgad, spindelvävsliknande slöja (kortina).",
+      "stipe": "Foten är 7–16 cm lång och 1–2,5 cm tjock, fylld och klubbformad med förtjockad bas. Den är vitaktig till ljust gråbrun och täckt av silkiga vita trådar. Den bär två till fyra (ett till fem) tvärgående band av tegelrött till cinnoberrött vell och ovanför dem en rostbrun zon där sporer samlas på kortinans rester.",
+      "flesh": "Köttet är vitaktigt till ljust brunaktigt och missfärgas inte vid snitt. Lukten är svag eller lätt rättikaktig, smaken mild.",
+      "sporePrint": "Sporpulvret är rostbrunt. Sporerna är ellipsoida och fint vårtiga, 9–12 × 5–7 µm.",
+      "habitat": "Den bildar ektomykorrhiza, nästan alltid med björk (Betula), i björk- och blandskogar, på hedar och vid myrkanter. Den föredrar sur, näringsfattig mark som är fuktig och ofta torvartad, och växer ensam eller i små grupper bland mossa och förna. Den bildar fruktkroppar från juli till oktober, oftast i augusti och september.",
+      "uses": "Oätlig. Vissa författare anger den som ätlig, men spår av orellanin har påvisats i den, och den kan förväxlas med dödligt giftiga spindlingar, så den bör inte plockas som matsvamp.",
+      "confusion": "Toppig giftspindling (Cortinarius rubellus) har en mindre, gulbrunt orange hatt med spetsig puckel, bara blekare gulaktiga band på foten och växer vid barrträd i mossa; den är dödligt giftig. Orangebrun giftspindling (Cortinarius orellanus) har en orange-gulbrun hatt och en fot utan röda band och växer vid ek och andra lövträd på varm mark; den är dödligt giftig. Pluggskivling (Paxillus involutus) har en kraftigt inrullad kant, mjuka, nedlöpande skivor som brunfärgas vid tryck, och varken kortina eller röda band; den är dödligt giftig. Tårfränskivling (Hebeloma crustuliniforme) har en blekt gräddvit till ljust brunaktig, något klibbig hatt, skivor som avsöndrar droppar, rättikslukt och en fot utan röda band; den är giftig. Pepparriska (Lactarius rufus) växer också vid björk och tall på sur mark och har en rödbrun hatt med en liten spetsig puckel, men dess skivor avger vit mjölksaft som efter en stund smakar mycket skarpt, och foten saknar band; den är oätlig.",
+      "notes": "Den höga foten med flera tegelröda till cinnoberröda vellband, den rostbruna hatten och de rostbruna skivorna, det rostbruna sporpulvret och förekomsten under björk på sur, fuktig mark kännetecknar den tillsammans. De flesta europeiska fynd är från juli till oktober, med en topp i augusti och september.",
+      "names": [
+        "rödbandad spindelskivling"
+      ],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/R%C3%B6dbandad_spindling",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "rödbandad spindling"
+    },
+    "tr": {
+      "description": "Pas kahverengisi ile kırmızımsı kahverengi, ince pullu bir şapkası ve iki ila dört parlak tuğla kırmızısı ile zincifre kırmızısı örtü kuşağıyla çevrili uzun, açık renkli, tokmak biçiminde bir sapı olan büyük ve uzun boylu bir lamelli mantardır. Lameller önce soluk tarçın rengindedir ve sporlar olgunlaştıkça pas kahverengisine döner. Huş ağaçlarının altında toprakta, çoğunlukla asidik, nemli ya da turbalı topraklarda yetişir. Kuzey ve Orta Avrupa’da yaygın ve geniş yayılışlıdır.",
+      "cap": "Şapka 5–15 cm çapındadır; önce çan biçiminde ile dışbükey arasında, sonra geniş dışbükey ile yayvan arasında olur ve geniş, küt bir tümsek taşır. Pas kahverengisi, sarımsı kahverengi ya da kırmızımsı kahverengidir; ortası çoğunlukla tuğla kırmızısıdır. Yüzeyi kuru, ışınsal lifli ve ince, daha koyu kırmızımsı pulcuklarla kaplıdır. Kenarı uzun süre içe kıvrık kalır ve sık sık kırmızımsı örtü kalıntıları taşır.",
+      "hymenium": "Lameller oldukça sıktır, sapa geniş biçimde bağlıdır ve sap yanında oyuktur. Önce soluk tarçın renginden kirli sarımsı kahverengiye kadar değişir, sporlar olgunlaştıkça pas kahverengisine döner ve ağızları daha açık renklidir. Genç mantarlarda örümcek ağını andıran, beyazımsı ile pas rengi arasında bir örtü (kortina) ile kaplıdır.",
+      "stipe": "Sap 7–16 cm uzunluğunda ve 1–2,5 cm kalınlığındadır; dolu ve tokmak biçimindedir, tabanı kalınlaşmıştır. Beyazımsı ile soluk grimsi kahverengi arasındadır ve ipeksi beyaz liflerle kaplıdır. Üzerinde tuğla kırmızısı ile zincifre kırmızısı örtüden iki ila dört (bir ila beş) enine kuşak ve bunların üstünde sporların kortina kalıntıları üzerinde biriktiği pas kahverengisi bir bölge bulunur.",
+      "flesh": "Eti beyazımsı ile soluk kahverengimsi arasındadır ve kesilince renk değiştirmez. Kokusu zayıf ya da hafifçe turp kokusudur, tadı yumuşaktır.",
+      "sporePrint": "Spor izi pas kahverengisidir. Sporlar elipsoit ve ince siğillidir, 9–12 × 5–7 µm.",
+      "habitat": "Neredeyse her zaman huş (Betula) ile ektomikoriza oluşturur; huş ve karışık ormanlarda, fundalıklarda ve turbalık kenarlarında bulunur. Asidik, besince fakir, nemli ve çoğunlukla turbalı toprakları tercih eder; yosun ve yaprak döküntüsü arasında tek tek ya da küçük gruplar halinde yetişir. Temmuzdan ekime kadar, en çok ağustos ve eylülde meyve verir.",
+      "uses": "Yenmez. Bazı yazarlar yenebilir olduğunu belirtse de içinde eser miktarda orellanin bulunmuştur ve ölümcül zehirli türlerle karıştırılabilir; bu nedenle yemek için toplanmamalıdır.",
+      "confusion": "Ecel örümcek mantarı (Cortinarius rubellus) daha küçük, sarımsı kahverengi-turuncu, sivri tümsekli bir şapkaya ve sapında yalnızca daha soluk sarımsı kuşaklara sahiptir; iğne yapraklı ağaçların altında yosunda yetişir ve ölümcül zehirlidir. Cortinarius orellanus turuncu-sarımsı kahverengi bir şapkaya ve kırmızı kuşakları olmayan bir sapa sahiptir; meşe ve diğer yaprak döken ağaçların altında sıcak topraklarda yetişir ve ölümcül zehirlidir. Zehirli pax mantarı (Paxillus involutus) kuvvetle içe kıvrık bir kenara, sapa doğru inen ve bastırılınca kahverengileşen yumuşak lamellere sahiptir; kortinası ve kırmızı kuşakları yoktur ve ölümcül zehirlidir. Hebeloma crustuliniforme soluk krem ile açık kahverengimsi arası, hafif yapışkan bir şapkaya, damlacık salgılayan lamellere, turp kokusuna ve kırmızı kuşakları olmayan bir sapa sahiptir; zehirlidir. Lactarius rufus da asidik topraklarda huş ve çam ile yetişir ve küçük sivri tümsekli kırmızımsı kahverengi bir şapkası vardır, ancak lamelleri bir süre sonra çok acılaşan beyaz bir süt salgılar ve sapında kuşak yoktur; yenmez.",
+      "notes": "Birkaç tuğla kırmızısı ile zincifre kırmızısı örtü kuşağı taşıyan uzun sap, pas kahverengisi şapka ve lameller, pas kahverengisi spor izi ve asidik, nemli topraklarda huş altında yetişmesi birlikte tanınmasını sağlar. Avrupa kayıtlarının çoğu temmuz ile ekim arasındadır ve en yoğun dönem ağustos ve eylüldür.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Великий високий пластинчастий гриб з іржасто-бурою або червонувато-бурою, дрібнолускатою шапинкою і довгою світлою булавоподібною ніжкою, яку оперізують два–чотири яскраві цеглясто-червоні або кіноварно-червоні паски покривала. Пластинки спочатку світло-цинамонові, а з дозріванням спор стають іржасто-бурими. Росте на землі під березами, часто на кислих, вологих або заболочених ґрунтах. У Північній і Центральній Європі звичайний і широко поширений.",
+      "cap": "Шапинка 5–15 см у діаметрі, спочатку дзвоникоподібна або опукла, згодом широкоопукла або розпростерта з широким тупим горбком. Вона іржасто-бура, рудувато-бура або червонувато-бура, у центрі часто цеглясто-червона, суха, радіально-волокниста, вкрита дрібними темнішими червонуватими лусочками. Край довго залишається підгорнутим і часто має червонуваті залишки покривала.",
+      "hymenium": "Пластинки досить густі, широко прирослі й виїмчасті біля ніжки. Спочатку вони світло-цинамонові або брудно-жовтувато-бурі, з дозріванням спор стають іржасто-бурими, зі світлішим краєм. У молодих плодових тіл їх закриває білувате або іржаве павутинисте покривало (кортина).",
+      "stipe": "Ніжка 7–16 см завдовжки і 1–2,5 см завтовшки, щільна, булавоподібна, з потовщеною основою. Вона білувата або блідо-сірувато-бура, вкрита шовковистими білими волокнами. На ній два–чотири (від одного до п’яти) поперечні паски цеглясто-червоного або кіноварно-червоного покривала, а над ними іржасто-бура зона, де на залишках кортини осідають спори.",
+      "flesh": "М’якуш білуватий або блідо-буруватий, на зрізі не змінює кольору. Запах слабкий або злегка редьковий, смак м’який.",
+      "sporePrint": "Спорова маса іржасто-бура. Спори еліпсоїдні, дрібнобородавчасті, 9–12 × 5–7 мкм.",
+      "habitat": "Утворює ектомікоризу майже завжди з березою (Betula) у березових і мішаних лісах, на пустищах і по краях боліт. Надає перевагу кислим, бідним на поживні речовини ґрунтам, вологим і часто заболоченим, росте поодинці або невеликими групами серед моху й опаду. Плодоносить з липня по жовтень, найчастіше в серпні та вересні.",
+      "uses": "Неїстівний. Деякі автори вважають його їстівним, однак у ньому виявлено сліди ореланіну, і його можна сплутати зі смертельно отруйними павутинниками, тому для їжі його не збирають.",
+      "confusion": "Павутинник найкрасивіший (Cortinarius rubellus) має меншу рудувато-помаранчеву шапинку з гострим горбком, лише бліді жовтуваті паски на ніжці й росте з хвойними деревами в моху; він смертельно отруйний. Павутинник гірський (Cortinarius orellanus) має помаранчево-руду шапинку й ніжку без червоних пасків і росте з дубами та іншими листяними деревами на теплих ґрунтах; він смертельно отруйний. Свинуха тонка (Paxillus involutus) має сильно підгорнутий край, м’які низбіжні пластинки, що буріють при натисканні, і не має ні кортини, ні червоних пасків; вона смертельно отруйна. Гебелома клейка (Hebeloma crustuliniforme) має блідо-кремову або світло-бурувату, злегка клейку шапинку, пластинки, що виділяють краплинки, редьковий запах і ніжку без червоних пасків; вона отруйна. Хрящ-молочник гірчак (Lactarius rufus) теж росте з березою й сосною на кислих ґрунтах і має червоно-буру шапинку з маленьким гострим горбком, але його пластинки виділяють білий молочний сік, який згодом стає дуже пекучим, а ніжка не має пасків; він неїстівний.",
+      "notes": "Висока ніжка з кількома цеглясто-червоними або кіноварно-червоними пасками покривала, іржасто-бурі шапинка й пластинки, іржасто-бура спорова маса та ріст під березами на кислих вологих ґрунтах разом дають змогу його впізнати. Більшість європейських знахідок припадає на період з липня по жовтень, з піком у серпні та вересні.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D1%83%D1%82%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA_%D0%BE%D0%B1%D0%BB%D1%8F%D0%BC%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B9",
+        "https://api.gbif.org/v1/species/8802917/vernacularNames"
+      ],
+      "label": "павутинник облямований"
+    },
+    "zh": {
+      "description": "一種大型、高挑的有褶菌類，菌蓋鏽褐色至紅褐色，具細小鱗片；菌柄細長、色淺、棒狀，環繞二至四條鮮豔的磚紅色至朱紅色外菌幕環帶。菌褶初為淡肉桂色，隨孢子成熟變為鏽褐色。生於樺樹下的地面，常見於酸性、潮濕或泥炭質土壤。在北歐和中歐常見且分布廣泛。",
+      "cap": "菌蓋直徑5–15 cm，初為鐘形至凸鏡形，後呈寬凸鏡形至平展，中央具寬而鈍的突起。鏽褐色、黃褐色或紅褐色，中央常為磚紅色。表面乾燥，具放射狀纖維，覆有細小、較深的帶紅色鱗片。邊緣長時間內捲，常附有帶紅色的菌幕殘餘。",
+      "hymenium": "菌褶較密，寬直生，近菌柄處彎生。初為淡肉桂色至污黃褐色，隨孢子成熟變為鏽褐色，褶緣色較淺。幼菌時被白色至鏽色、蛛網狀的菌幕（絲膜）覆蓋。",
+      "stipe": "菌柄長7–16 cm，粗1–2.5 cm，實心，棒狀，基部膨大。白色至淡灰褐色，覆有絲光白色纖維。具二至四條（一至五條）磚紅色至朱紅色外菌幕形成的橫向環帶，其上方有一鏽褐色區域，孢子沉積於絲膜殘餘上。",
+      "flesh": "菌肉白色至淡褐色，切開後不變色。氣味微弱或略帶蘿蔔味，味道溫和。",
+      "sporePrint": "孢子印鏽褐色。孢子橢圓形，具細疣，9–12 × 5–7 µm。",
+      "habitat": "幾乎總是與樺木屬（Betula）形成外生菌根，生於樺樹林和混交林、石南荒原及泥炭沼澤邊緣。偏好酸性、貧瘠、潮濕且常為泥炭質的土壤，單生或小群生於苔蘚和落葉間。7月至10月發生，以8月和9月最多。",
+      "uses": "不可食。有些作者認為可食，但其中檢出微量奧來毒素，且可能與同屬的致命毒菌混淆，因此不應採集食用。",
+      "confusion": "美麗絲膜菌（Cortinarius rubellus）菌蓋較小，黃褐橙色，具尖突起，菌柄上僅有較淡的黃色環帶，生於針葉樹下的苔蘚中；劇毒致命。奧來絲膜菌（Cortinarius orellanus）菌蓋橙黃褐色，菌柄無紅色環帶，生於櫟樹等闊葉樹下溫暖的土壤；劇毒致命。卷邊樁菇（Paxillus involutus）菌蓋邊緣強烈內捲，菌褶柔軟、延生，按壓後變褐，既無絲膜也無紅色環帶；劇毒致命。殼表黏滑菇（Hebeloma crustuliniforme）菌蓋淡乳白色至淺褐色，略黏，菌褶分泌水滴，有蘿蔔氣味，菌柄無紅色環帶；有毒。红褐乳菇（Lactarius rufus）同樣生於酸性土壤的樺樹和松樹下，菌蓋紅褐色，具小尖突起，但菌褶分泌白色乳汁，片刻後變得非常辛辣，菌柄無環帶；不可食。",
+      "notes": "高挑的菌柄上有數條磚紅色至朱紅色的菌幕環帶，菌蓋和菌褶鏽褐色，孢子印鏽褐色，並生於酸性潮濕土壤的樺樹下，綜合這些特徵即可辨認。歐洲的記錄大多在7月至10月之間，以8月和9月為高峰。",
+      "names": [],
+      "sourceUrls": [
+        "https://taicol.tw/zh-hant/taxon/t0035172"
+      ],
+      "label": "鐲柄絲膜菌"
+    },
+    "zh-hans": {
+      "description": "一种大型、高挑的有褶菌类，菌盖锈褐色至红褐色，具细小鳞片；菌柄细长、色浅、棒状，环绕二至四条鲜艳的砖红色至朱红色外菌幕环带。菌褶初为淡肉桂色，随孢子成熟变为锈褐色。生于桦树下的地面，常见于酸性、潮湿或泥炭质土壤。在北欧和中欧常见且分布广泛。",
+      "cap": "菌盖直径5–15 cm，初为钟形至凸镜形，后呈宽凸镜形至平展，中央具宽而钝的突起。锈褐色、黄褐色或红褐色，中央常为砖红色。表面干燥，具放射状纤维，覆有细小、较深的带红色鳞片。边缘长时间内卷，常附有带红色的菌幕残余。",
+      "hymenium": "菌褶较密，宽直生，近菌柄处弯生。初为淡肉桂色至污黄褐色，随孢子成熟变为锈褐色，褶缘色较浅。幼菌时被白色至锈色、蛛网状的菌幕（丝膜）覆盖。",
+      "stipe": "菌柄长7–16 cm，粗1–2.5 cm，实心，棒状，基部膨大。白色至淡灰褐色，覆有丝光白色纤维。具二至四条（一至五条）砖红色至朱红色外菌幕形成的横向环带，其上方有一锈褐色区域，孢子沉积于丝膜残余上。",
+      "flesh": "菌肉白色至淡褐色，切开后不变色。气味微弱或略带萝卜味，味道温和。",
+      "sporePrint": "孢子印锈褐色。孢子椭圆形，具细疣，9–12 × 5–7 µm。",
+      "habitat": "几乎总是与桦木属（Betula）形成外生菌根，生于桦树林和混交林、石南荒原及泥炭沼泽边缘。偏好酸性、贫瘠、潮湿且常为泥炭质的土壤，单生或小群生于苔藓和落叶间。7月至10月发生，以8月和9月最多。",
+      "uses": "不可食。有些作者认为可食，但其中检出微量奥来毒素，且可能与同属的致命毒菌混淆，因此不应采集食用。",
+      "confusion": "Cortinarius rubellus菌盖较小，黄褐橙色，具尖突起，菌柄上仅有较淡的黄色环带，生于针叶树下的苔藓中；剧毒致命。Cortinarius orellanus菌盖橙黄褐色，菌柄无红色环带，生于栎树等阔叶树下温暖的土壤；剧毒致命。Paxillus involutus菌盖边缘强烈内卷，菌褶柔软、延生，按压后变褐，既无丝膜也无红色环带；剧毒致命。Hebeloma crustuliniforme菌盖淡乳白色至浅褐色，略黏，菌褶分泌水滴，有萝卜气味，菌柄无红色环带；有毒。Lactarius rufus同样生于酸性土壤的桦树和松树下，菌盖红褐色，具小尖突起，但菌褶分泌白色乳汁，片刻后变得非常辛辣，菌柄无环带；不可食。",
+      "notes": "高挑的菌柄上有数条砖红色至朱红色的菌幕环带，菌盖和菌褶锈褐色，孢子印锈褐色，并生于酸性潮湿土壤的桦树下，综合这些特征即可辨认。欧洲的记录大多在7月至10月之间，以8月和9月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus armillatus",
+      "author": "Fr.",
+      "year": 1818,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Telamonia armillata",
+      "author": "(Fr.) Wünsche",
+      "year": 1877,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Gomphos armillatus",
+      "author": "(Fr.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 327,
+  "citation": "Epicr. syst. mycol. (Upsaliae): 295 (1838) [1836-1838]"
 }
 ];
