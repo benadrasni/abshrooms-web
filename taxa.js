@@ -1422,5 +1422,8 @@ export const TAXA = {
   },
   Echinoderma: {
     rank: "genus"
+  },
+  Strobilurus: {
+    rank: "genus"
   }
 };

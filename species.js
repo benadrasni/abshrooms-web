@@ -333044,5 +333044,1889 @@ export const CATALOG = [
   "reserved": false,
   "id": 330,
   "citation": "Fl. Calvados, Edn 2: 66 (1806)"
+},
+{
+  "name": "Russula foetens",
+  "author": "Pers.",
+  "family": "Russulaceae",
+  "genus": "Russula",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Russula"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "yellow"
+  ],
+  "capFrom": 5.0,
+  "capTo": 15.0,
+  "stipeHeightFrom": 4.0,
+  "stipeHeightTo": 12.0,
+  "stipeThickFrom": 1.5,
+  "stipeThickTo": 4.0,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "bg": "воняща гълъбка",
+    "cs": "holubinka smrdutá",
+    "da": "stinkende skørhat",
+    "de": "Stink-Täubling",
+    "en": "stinking brittlegill",
+    "es": "rusula fétida",
+    "et": "haisev pilvik",
+    "fi": "haisuhapero",
+    "fr": "russule fétide",
+    "hr": "smrdljiva krasnica",
+    "hu": "büdös galambgomba",
+    "ja": "クサハツ",
+    "lt": "dvokioji ūmėdė",
+    "lv": "smirdīgā bērzlape",
+    "nl": "stinkende russula",
+    "no": "stankkremle",
+    "pl": "gołąbek śmierdzący",
+    "ro": "vinețică puturoasă",
+    "ru": "валуй",
+    "sk": "plávka smradľavá",
+    "sl": "smrdljiva golobica",
+    "sv": "stinkkremla",
+    "uk": "валуй",
+    "zh": "臭紅菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=187177",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=187177",
+      "https://api.gbif.org/v1/species/2551447",
+      "https://www.catalogueoflife.org/data/taxon/4TRXM",
+      "https://www.wikidata.org/wiki/Q854895",
+      "https://www.inaturalist.org/taxa/352283",
+      "https://en.wikipedia.org/wiki/Russula_foetens",
+      "https://de.wikipedia.org/wiki/Stink-T%C3%A4ubling",
+      "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_%C5%9Bmierdz%C4%85cy",
+      "https://www.first-nature.com/fungi/russula-foetens.php",
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://manatarka.org/russulas/",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Holubinka_smrdut%C3%A1",
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "da": [
+      "https://www.naturbasen.dk/art/8229/stinkende-skoerhat",
+      "http://www.mycokey.com/MycoKeySolidState/species/Russula_foetens.html"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Stink-T%C3%A4ubling",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "es": [
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/Haisev_pilvik",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Haisuhapero",
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/2551447/vernacularNames",
+      "https://fr.wikipedia.org/wiki/Russule_f%C3%A9tide"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://www.cromushrooms.eu/pregled-vrsta?id=2567&option=com_content&view=article"
+    ],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/B%C3%BCd%C3%B6s_galambgomba",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%B5%E3%83%8F%E3%83%84",
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://lt.wikipedia.org/wiki/Dvokian%C4%8Dioji_%C5%ABm%C4%97d%C4%97"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Stinkende_russula",
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/2551447/vernacularNames",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_%C5%9Bmierdz%C4%85cy",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Russula_foetens",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D1%83%D0%B9",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Russula-foetens/plavka-smradlava/holubinka-smrduta/ID468",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Smrdljiva_golobica",
+      "https://www.gobe.si/Gobe/RussulaFoetens"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Stinkkremla",
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D1%83%D0%B9_%28%D0%B3%D1%80%D0%B8%D0%B1%29",
+      "https://www.wikidata.org/wiki/Q854895"
+    ],
+    "zh": [
+      "https://taicol.tw/zh-hant/taxon/t0043809",
+      "https://api.gbif.org/v1/species/2551447/vernacularNames"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_1.webp",
+      "author": "Teemu Kurppa",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/310283192/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_2.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/573398995/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_3.webp",
+      "author": "Johan Adler",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/703974539/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_4.webp",
+      "author": "Bobo-X",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/709901827/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_5.webp",
+      "author": "Bobo-X",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/709902297/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Russula_foetens_adrian_supplied.jpeg (from Adrian's ~/Downloads/Russula foetens.jpeg on the Mac, 797414 bytes, mtime 2026-12-10 09:47 CST), 1752×2336 RGB JPEG (3:4), SHA-256 f91483ec223f08af51df51118e25aa9b14168efd6dea4544f4316612dd58be1a, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). The artwork lies inside the kept area (ink extent x 160–1587, y 168–2228); nothing left of x 98 and only 2 faint pixels right of x 1654 are cut. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_1.webp",
+      "author": "Teemu Kurppa",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/310283192/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_2.webp",
+      "author": "Matej Frančeškin",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/573398995/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_3.webp",
+      "author": "Johan Adler",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/703974539/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_4.webp",
+      "author": "Bobo-X",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/709901827/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Russulaceae/Russula_foetens/Russula_foetens_5.webp",
+      "author": "Bobo-X",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/709902297/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر كبير ممتلئ من جنس Russula، قبعته لزجة بلون أصفر عسلي إلى بني مغرّي، وحافتها محززة بعمق ومتدرنة. تفرز الصفائح الفتية قطرات صافية ثم تظهر عليها لاحقًا بقع بلون الصدأ. تصبح الساق البيضاء سريعًا مجوفة ومقسمة إلى حجيرات. له رائحة قوية كريهة زيتية زنخة تصبح مع التقدم في العمر شبيهة برائحة السمك، وطعم لاذع حارق. ينمو غالبًا في مجموعات كبيرة في غابات الأشجار عريضة الأوراق والصنوبريات.",
+      "cap": "يبلغ قطر القبعة ٥–١٥ سم؛ تكون في البداية شبه كروية، ثم محدبة، ثم منبسطة في النهاية بمركز منخفض. لونها أصفر عسلي إلى بني مغرّي، وغالبًا ما تكون مبقعة وأغمق في الوسط، لزجة جدًا في الطقس الرطب ولامعة عند الجفاف. الحافة رقيقة، محززة بقوة ومتدرنة على الأضلاع. يمكن نزع جلد القبعة حتى منتصفها تقريبًا.",
+      "hymenium": "الصفائح متصلة بشق، متقاربة إلى حد ما وهشة جدًا، بلون كريمي متسخ إلى مصفرّ شاحب. تفرز الصفائح الفتية قطرات صافية أو مصفرة تجف مكوّنة بقعًا بنية، لذا تكون الصفائح المسنّة مبقعة بلون الصدأ.",
+      "stipe": "يبلغ طول الساق ٤–١٢ سم وسمكها ١٫٥–٤ سم، وهي أسطوانية وممتلئة، بيضاء متسخة إلى بلون الجلد الشاحب، ومبقعة بالبني خاصة نحو القاعدة. تكون صلبة في البداية لكنها سرعان ما تصبح من الداخل مجوفة ومقسمة إلى حجيرات.",
+      "flesh": "اللحم أبيض، متماسك لكنه هش، ويصبح بنيًا ببطء عند القطع. رائحته قوية وكريهة كالزيت الزنخ ثم كالسمك، وطعمه لاذع حارق ومر، خاصة في الصفائح.",
+      "sporePrint": "بصمة الأبواغ كريمية شاحبة. الأبواغ شبه مستديرة، ٧٫٥–١٠ × ٦٫٥–٩ ميكرومتر، ذات ثآليل شوكية كبيرة منفصلة.",
+      "habitat": "يكوّن جذورًا فطرية خارجية مع الأشجار عريضة الأوراق والصنوبريات، خاصة الزان والتنوب، وينمو على التربة في الغابات عريضة الأوراق والمختلطة والصنوبرية، غالبًا في مجموعات كبيرة. يثمر في أوروبا من يوليو إلى أكتوبر، وغالبًا في أغسطس وسبتمبر.",
+      "uses": "غير صالح للأكل. رائحته المنفرة وطعمه اللاذع المر يجعلانه غير صالح للأكل، ويعدّه كثير من المؤلفين سامًا بدرجة خفيفة لأنه قد يسبب اضطرابات هضمية.",
+      "confusion": "روسولا مغرية اللون (Russula ochroleuca) لها قبعة جافة صفراء مغرّية بلا حافة متدرنة بقوة، وصفائح بيضاء، وساق تشيب مع العمر، ولا رائحة كريهة لها؛ وهي صالحة للأكل. Lactifluus volemus له قبعة جافة بنية برتقالية ويفرز حليبًا أبيض غزيرًا عند جرحه؛ وله أيضًا رائحة السمك، لكنه فطر أكل ممتاز. Hebeloma crustuliniforme أصغر، قبعته ملساء كريمية إلى بنية فاتحة، وصفائحه بنية طينية، ورائحته كالفجل، وبصمة أبواغه بنية؛ وهو سام. Paxillus involutus له حافة قبعة ملتفة لبادية، وصفائح نازلة تصبح بنية عند الضغط، وبصمة أبواغ بنية؛ وهو قاتل.",
+      "notes": "القبعة اللزجة الصفراء العسلية إلى البنية المغرّية ذات الحافة المحززة بعمق والمتدرنة، والصفائح الدامعة التي تتبقع لاحقًا بلون الصدأ، والساق المجوفة ذات الحجيرات، والرائحة القوية الزيتية الزنخة إلى السمكية، تميزه معًا. تشبهه عدة أنواع قريبة أصغر حجمًا كثيرًا، وتختلف أساسًا في الرائحة، مثل رائحة اللوز المر، لذا يلزم فحص دقيق. تقع معظم السجلات الأوروبية بين يوليو وأكتوبر، وتبلغ ذروتها في أغسطس وسبتمبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Голяма, набита гълъбка със слузеста, медено жълта до охрено кафява шапка, чийто ръб е дълбоко набразден и грапав с туберкули. Младите ламели отделят бистри капчици, а по-късно се покриват с ръждиви петна. Бялото пънче скоро става кухо и камерно. Има силна, неприятна мазно-гранясала миризма, която с възрастта става рибна, и остър, лютив вкус. Често расте на големи групи в широколистни и иглолистни гори.",
+      "cap": "Шапката е 5–15 cm в диаметър, отначало почти кълбовидна, после изпъкнала и накрая разперена с вдлъбнат център. Тя е медено жълта до охрено кафява, често петниста и по-тъмна в средата, при влажно време много слузеста, а при сухо лъскава. Ръбът е тънък, силно набразден и с туберкули по ребрата. Кожицата се бели до около половината.",
+      "hymenium": "Ламелите са изрязано прираснали, доста гъсти и много крехки, мръсно кремави до бледо жълтеникави. Младите ламели отделят бистри или жълтеникави капчици, които засъхват в кафяви петна, затова старите ламели са с ръждиви петна.",
+      "stipe": "Пънчето е 4–12 cm дълго и 1,5–4 cm дебело, цилиндрично и набито, мръсно бяло до бледо кожено, с кафяви петна, особено към основата. Отначало е плътно, но скоро отвътре става кухо и камерно.",
+      "flesh": "Месото е бяло, плътно, но крехко, и на среза бавно покафенява. Мирише силно и неприятно на гранясало масло, по-късно на риба, а вкусът е остро лютив и горчив, особено в ламелите.",
+      "sporePrint": "Спорният прашец е бледо кремав. Спорите са почти кръгли, 7,5–10 × 6,5–9 µm, с едри, отделни бодливи брадавици.",
+      "habitat": "Образува ектомикориза с широколистни и иглолистни дървета, особено с бук и смърч, и расте на почвата в широколистни, смесени и иглолистни гори, често на големи групи. В Европа плододава от юли до октомври, най-често през август и септември.",
+      "uses": "Негодна за ядене. Отвратителната миризма и лютивият, горчив вкус я правят негодна за храна, а много автори я смятат за слабо отровна, тъй като може да предизвика храносмилателни смущения.",
+      "confusion": "Охрената гълъбка (Russula ochroleuca) има суха охрено жълта шапка без силно грапав ръб, бели ламели, пънче, което посивява с възрастта, и няма неприятна миризма; тя е ядлива. Хлебната млечница (Lactifluus volemus) има оранжевокафява суха шапка и при нараняване отделя обилен бял млечен сок; тя също мирише на риба, но е отлична ядлива гъба. Hebeloma crustuliniforme е по-малка, с гладка кремава до светлокафява шапка, глинестокафяви ламели, миризма на репичка и кафяв спорен прашец; тя е отровна. Киселката (Paxillus involutus) има подвит, плъстест ръб на шапката, низбягващи ламели, които покафеняват при натиск, и кафяв спорен прашец; тя е смъртоносно отровна.",
+      "notes": "Слузестата медено жълта до охрено кафява шапка с дълбоко набразден, грапав ръб, „плачещите“, а после ръждиво петнисти ламели, кухото камерно пънче и силната мазно-гранясала до рибна миризма заедно я разпознават. Няколко по-малки близки сродници много приличат и се различават главно по миризмата, например на горчиви бадеми, затова е нужна внимателна проверка. Повечето европейски находки са между юли и октомври, с връх през август и септември.",
+      "names": [],
+      "sourceUrls": [
+        "https://manatarka.org/russulas/",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "воняща гълъбка"
+    },
+    "cs": {
+      "description": "Velká, statná holubinka se slizkým, medově žlutým až okrově hnědým kloboukem, jehož okraj je hluboce rýhovaný a hrbolatý. Mladé lupeny roní čiré kapky a později jsou rezavě skvrnité. Bílý třeň se brzy stává dutým a komůrkovitým. Má silný, nepříjemný olejovitě žluklý pach, který stářím přechází v rybí, a ostrou, palčivou chuť. Často roste ve velkých skupinách v listnatých i jehličnatých lesích.",
+      "cap": "Klobouk má průměr 5–15 cm, zpočátku je téměř kulovitý, pak vyklenutý a nakonec rozložený s vmáčklým středem. Je medově žlutý až okrově hnědý, často skvrnitý a uprostřed tmavší, za vlhka velmi slizký a za sucha lesklý. Okraj je tenký, silně rýhovaný a na žebrech hrbolatý. Pokožka se dá stáhnout zhruba do poloviny.",
+      "hymenium": "Lupeny jsou volně připojené, dosti husté a velmi křehké, špinavě krémové až světle nažloutlé. Mladé lupeny roní čiré nebo nažloutlé kapky, které zasychají v hnědé skvrny, takže starší lupeny jsou rezavě skvrnité.",
+      "stipe": "Třeň je 4–12 cm dlouhý a 1,5–4 cm tlustý, válcovitý a zavalitý, špinavě bílý až světle žlutohnědý, hnědě skvrnitý, hlavně k bázi. Zpočátku je pevný, ale brzy uvnitř dutý a komůrkovitý.",
+      "flesh": "Dužnina je bílá, pevná, ale křehká, a na řezu pomalu hnědne. Páchne silně a nepříjemně olejovitě žluklým, později rybím pachem a chutná ostře palčivě a hořce, hlavně v lupenech.",
+      "sporePrint": "Výtrusný prach je světle krémový. Výtrusy jsou téměř kulovité, 7,5–10 × 6,5–9 µm, s velkými izolovanými ostnitými bradavkami.",
+      "habitat": "Tvoří ektomykorhizu s listnatými i jehličnatými stromy, hlavně s bukem a smrkem, a roste na zemi v listnatých, smíšených i jehličnatých lesích, často ve velkých skupinách. V Evropě plodí od července do října, nejčastěji v srpnu a září.",
+      "uses": "Nejedlá. Odporný pach a palčivá, hořká chuť ji činí nepoživatelnou a mnozí autoři ji považují za mírně jedovatou, způsobující žaludeční potíže.",
+      "confusion": "Holubinka hlínožlutá (Russula ochroleuca) má suchý okrově žlutý klobouk bez silně hrbolatého okraje, bílé lupeny, třeň, který stářím šedne, a nemá odporný pach; je jedlá. Ryzec syrovinka (Lactifluus volemus) má oranžově hnědý suchý klobouk a po poranění roní hojné bílé mléko; také páchne rybinou, ale je to vynikající jedlý druh. Slzivka oprahlá (Hebeloma crustuliniforme) je menší, má hladký krémový až žlutohnědý klobouk, hlinitě hnědé lupeny, ředkvičkový pach a hnědý výtrusný prach; je jedovatá. Čechratka podvinutá (Paxillus involutus) má podvinutý plstnatý okraj klobouku, sbíhavé lupeny, které na otlačených místech hnědnou, a hnědý výtrusný prach; je smrtelně jedovatá.",
+      "notes": "Slizký medově žlutý až okrově hnědý klobouk s hluboce rýhovaným hrbolatým okrajem, slzící a pak rezavě skvrnité lupeny, dutý komůrkovitý třeň a silný olejovitě žluklý až rybí pach ji spolu určují. Několik menších blízkých příbuzných vypadá velmi podobně a liší se hlavně pachem, například po hořkých mandlích, proto je nutné pečlivé ověření. Většina evropských nálezů spadá do období od července do října s vrcholem v srpnu a září.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Holubinka_smrdut%C3%A1",
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "holubinka smrdutá"
+    },
+    "da": {
+      "description": "En stor, kraftig skørhat med slimet, honninggul til okkerbrun hat, hvis rand er dybt kamfuret og knoldet. Unge lameller udskiller klare dråber og bliver senere rustplettede. Den hvide stok bliver hurtigt hul og kamret. Den har en kraftig, ubehagelig olieagtig-harsk lugt, der med alderen bliver fiskeagtig, og en skarp, brændende smag. Den vokser ofte i store grupper i løv- og nåleskov.",
+      "cap": "Hatten er 5–15 cm bred, først næsten kugleformet, derefter hvælvet og til sidst udbredt med fordybet midte. Den er honninggul til okkerbrun, ofte plettet og mørkere i midten, meget slimet i fugtigt vejr og blank, når den er tør. Randen er tynd, kraftigt kamfuret og knoldet på ribberne. Hathuden kan trækkes af til omkring halvvejs.",
+      "hymenium": "Lamellerne er udrandet tilhæftede, temmelig tætte og meget skøre, snavset cremefarvede til blegt gullige. Unge lameller udskiller klare eller gullige dråber, der tørrer ind til brune pletter, så ældre lameller er rustplettede.",
+      "stipe": "Stokken er 4–12 cm lang og 1,5–4 cm tyk, cylindrisk og kraftig, snavset hvid til blegt læderfarvet og brunplettet, især mod basis. Den er først fast, men bliver snart hul og kamret indvendig.",
+      "flesh": "Kødet er hvidt, fast men skørt og bliver langsomt brunligt på snitfladen. Det lugter kraftigt og ubehageligt olieagtigt-harsk, senere af fisk, og smager skarpt brændende og bittert, især i lamellerne.",
+      "sporePrint": "Sporefældningen er blegt cremefarvet. Sporerne er næsten runde, 7,5–10 × 6,5–9 µm, med store, isolerede tornede vorter.",
+      "habitat": "Den danner ektomykorrhiza med løv- og nåletræer, især bøg og gran, og vokser på jorden i løv-, blandet og nåleskov, ofte i store grupper. I Europa sætter den frugtlegemer fra juli til oktober, oftest i august og september.",
+      "uses": "Uspiselig. Den modbydelige lugt og den skarpe, bitre smag gør den uegnet til spise, og mange forfattere anser den for svagt giftig, da den kan give mave-tarm-gener.",
+      "confusion": "Okkergul skørhat (Russula ochroleuca) har en tør okkergul hat uden kraftigt knoldet rand, hvide lameller, en stok der grånes med alderen og ingen ubehagelig lugt; den er spiselig. Spiselig mælkehat (Lactifluus volemus) har en orangebrun, tør hat og afgiver rigelig hvid mælkesaft, når den beskadiges; den lugter også af fisk, men er en fremragende spisesvamp. Almindelig tåreblad (Hebeloma crustuliniforme) er mindre, har en glat creme til lysebrun hat, lerbrune lameller, en lugt af radise og brun sporefældning; den er giftig. Almindelig netbladhat (Paxillus involutus) har en indrullet, filtet hatrand, nedløbende lameller, der bliver brune ved tryk, og brun sporefældning; den er dødeligt giftig.",
+      "notes": "Den slimede honninggule til okkerbrune hat med dybt kamfuret, knoldet rand, de grædende og siden rustplettede lameller, den hule, kamrede stok og den kraftige olieagtigt-harske til fiskeagtige lugt kendetegner den tilsammen. Flere mindre nære slægtninge ligner meget og adskiller sig mest på lugten, for eksempel af bitre mandler, så omhyggelig kontrol er nødvendig. De fleste europæiske fund ligger mellem juli og oktober, med et højdepunkt i august og september.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.naturbasen.dk/art/8229/stinkende-skoerhat",
+        "http://www.mycokey.com/MycoKeySolidState/species/Russula_foetens.html"
+      ],
+      "label": "stinkende skørhat"
+    },
+    "de": {
+      "description": "Ein großer, kräftiger Täubling mit schmierigem, honiggelbem bis ockerbraunem Hut, dessen Rand tief gerieft und höckerig ist. Junge Lamellen scheiden klare Tröpfchen aus und werden später rostfleckig. Der weiße Stiel wird bald hohl und gekammert. Er riecht stark und unangenehm ölig-ranzig, im Alter fischig, und schmeckt scharf und brennend. Er wächst oft in großen Gruppen in Laub- und Nadelwäldern.",
+      "cap": "Der Hut misst 5–15 cm, ist anfangs fast kugelig, dann gewölbt und schließlich ausgebreitet mit vertiefter Mitte. Er ist honiggelb bis ockerbraun, oft fleckig und in der Mitte dunkler, feucht sehr schmierig und trocken glänzend. Der Rand ist dünn, stark gerieft und auf den Rippen höckerig. Die Huthaut lässt sich etwa bis zur Hälfte abziehen.",
+      "hymenium": "Die Lamellen sind ausgebuchtet angewachsen, ziemlich gedrängt und sehr brüchig, schmutzig cremefarben bis blass gelblich. Junge Lamellen scheiden klare oder gelbliche Tröpfchen aus, die zu braunen Flecken eintrocknen, sodass ältere Lamellen rostfleckig sind.",
+      "stipe": "Der Stiel ist 4–12 cm lang und 1,5–4 cm dick, zylindrisch und kräftig, schmutzig weiß bis blass lederfarben und vor allem zur Basis hin braunfleckig. Anfangs ist er fest, wird aber bald innen hohl und gekammert.",
+      "flesh": "Das Fleisch ist weiß, fest, aber brüchig, und bräunt im Schnitt langsam. Es riecht stark und unangenehm ölig-ranzig, später fischig, und schmeckt scharf brennend und bitter, besonders in den Lamellen.",
+      "sporePrint": "Das Sporenpulver ist blass cremefarben. Die Sporen sind fast rund, 7,5–10 × 6,5–9 µm, mit großen, isolierten stacheligen Warzen.",
+      "habitat": "Er bildet Ektomykorrhiza mit Laub- und Nadelbäumen, besonders mit Buche und Fichte, und wächst am Boden in Laub-, Misch- und Nadelwäldern, oft in großen Gruppen. In Europa fruktifiziert er von Juli bis Oktober, am häufigsten im August und September.",
+      "uses": "Ungenießbar. Der widerliche Geruch und der scharfe, bittere Geschmack machen ihn ungenießbar, und viele Autoren halten ihn für schwach giftig, da er Magen-Darm-Beschwerden verursachen kann.",
+      "confusion": "Der Zitronen-Täubling (Russula ochroleuca) hat einen trockenen ockergelben Hut ohne stark höckerigen Rand, weiße Lamellen, einen im Alter grauenden Stiel und keinen widerlichen Geruch; er ist essbar. Der Brätling (Lactifluus volemus) hat einen orangebraunen, trockenen Hut und gibt bei Verletzung reichlich weiße Milch ab; er riecht ebenfalls fischig, ist aber ein ausgezeichneter Speisepilz. Der Tongraue Tränen-Fälbling (Hebeloma crustuliniforme) ist kleiner, hat einen glatten, cremefarbenen bis hellbraunen Hut, tonbraune Lamellen, einen Rettichgeruch und braunes Sporenpulver; er ist giftig. Der Kahle Krempling (Paxillus involutus) hat einen eingerollten, filzigen Hutrand, herablaufende Lamellen, die auf Druck braun werden, und braunes Sporenpulver; er ist tödlich giftig.",
+      "notes": "Der schmierige, honiggelbe bis ockerbraune Hut mit tief geriefter, höckeriger Randzone, die tränenden und dann rostfleckigen Lamellen, der hohle, gekammerte Stiel und der starke ölig-ranzige bis fischige Geruch kennzeichnen ihn zusammen. Mehrere kleinere nahe Verwandte sehen sehr ähnlich aus und unterscheiden sich vor allem im Geruch, etwa nach Bittermandeln, daher ist sorgfältige Prüfung nötig. Die meisten europäischen Funde liegen zwischen Juli und Oktober, mit einem Höhepunkt im August und September.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Stink-T%C3%A4ubling",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "Stink-Täubling"
+    },
+    "en": {
+      "description": "A large, sturdy brittlegill with a slimy, honey-yellow to ochre-brown cap whose margin is deeply grooved and bumpy. Its gills weep clear droplets when young and later develop rusty spots. The white stem soon becomes hollow and chambered. It has a strong, unpleasant oily-rancid smell that turns fishy with age, and a sharp, acrid taste. It often grows in large groups in broadleaved and coniferous woods.",
+      "cap": "The cap is 5–15 cm across, almost spherical at first, then convex and finally flattened with a depressed centre. It is honey-yellow to ochre-brown, often blotchy and darker in the middle, very slimy when wet and shiny when dry. The margin is thin and strongly grooved, with warty bumps along the ridges. The cap skin peels to about halfway.",
+      "hymenium": "The gills are adnexed, fairly crowded and very brittle, dirty cream to pale yellowish. Young gills exude clear or yellowish droplets that dry into brown spots, so older gills are rust-spotted.",
+      "stipe": "The stem is 4–12 cm long and 1.5–4 cm thick, cylindrical and stout, dirty white to pale buff, and spotted brown, especially towards the base. It is firm at first but soon becomes hollow and chambered inside.",
+      "flesh": "The flesh is white, firm but brittle, and slowly turns brownish where cut. It smells strongly and unpleasantly oily-rancid, later fishy, and tastes sharply acrid and bitter, especially in the gills.",
+      "sporePrint": "The spore print is pale cream. The spores are almost round, 7.5–10 × 6.5–9 µm, with large isolated spiny warts.",
+      "habitat": "It is ectomycorrhizal with broadleaved and coniferous trees, especially beech and spruce, and grows on the ground in deciduous, mixed and coniferous woods, often in large groups. In Europe it fruits from July to October, most often in August and September.",
+      "uses": "Inedible. Its foul smell and acrid, bitter taste make it unfit to eat, and many authorities regard it as mildly toxic, causing stomach upsets.",
+      "confusion": "Ochre brittlegill (Russula ochroleuca) has a dry ochre-yellow cap without a strongly bumpy margin, white gills, a stem that greys with age, and no foul smell; it is edible. Weeping milkcap (Lactifluus volemus) has an orange-brown dry cap and releases abundant white milk when cut; it also smells fishy, but it is a choice edible species. Poison pie (Hebeloma crustuliniforme) is smaller, with a smooth cream to tan cap, clay-brown gills, a radish smell and a brown spore print; it is poisonous. Brown roll-rim (Paxillus involutus) has an inrolled, downy cap margin, decurrent gills that bruise brown and a brown spore print; it is deadly.",
+      "notes": "The slimy honey-yellow to ochre-brown cap with a deeply grooved, bumpy margin, the weeping and then rust-spotted gills, the hollow chambered stem and the strong oily-rancid to fishy smell together identify it. Several smaller close relatives look very similar and differ mainly in smell, for example of bitter almonds, so careful checking is needed. Most European records fall between July and October, with a peak in August and September.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=187177",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=187177",
+        "https://api.gbif.org/v1/species/2551447",
+        "https://www.catalogueoflife.org/data/taxon/4TRXM",
+        "https://www.wikidata.org/wiki/Q854895",
+        "https://www.inaturalist.org/taxa/352283",
+        "https://en.wikipedia.org/wiki/Russula_foetens",
+        "https://de.wikipedia.org/wiki/Stink-T%C3%A4ubling",
+        "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_%C5%9Bmierdz%C4%85cy",
+        "https://www.first-nature.com/fungi/russula-foetens.php",
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "stinking brittlegill"
+    },
+    "es": {
+      "description": "Una rúsula grande y robusta con el sombrero viscoso, de amarillo miel a pardo ocre, cuyo margen está profundamente acanalado y tuberculado. Las láminas jóvenes exudan gotitas claras y después se manchan de óxido. El pie blanco pronto se vuelve hueco y cavernoso. Desprende un olor fuerte y desagradable, aceitoso y rancio, que con la edad se vuelve a pescado, y tiene un sabor acre y picante. Suele crecer en grandes grupos en bosques de frondosas y de coníferas.",
+      "cap": "El sombrero mide 5–15 cm de diámetro; al principio es casi esférico, luego convexo y finalmente extendido con el centro deprimido. Es de amarillo miel a pardo ocre, a menudo con manchas y más oscuro en el centro, muy viscoso con humedad y brillante en seco. El margen es delgado, fuertemente acanalado y con tubérculos sobre las costillas. La cutícula se separa hasta la mitad aproximadamente.",
+      "hymenium": "Las láminas son escotadas, bastante apretadas y muy quebradizas, de color crema sucio a amarillento pálido. Las láminas jóvenes exudan gotitas claras o amarillentas que se secan formando manchas pardas, por lo que las láminas viejas están manchadas de óxido.",
+      "stipe": "El pie mide 4–12 cm de largo y 1,5–4 cm de grosor; es cilíndrico y robusto, blanco sucio a beige pálido, con manchas pardas sobre todo hacia la base. Al principio es firme, pero pronto se vuelve hueco y cavernoso por dentro.",
+      "flesh": "La carne es blanca, firme pero quebradiza, y pardea lentamente al corte. Huele fuerte y desagradablemente a aceite rancio, más tarde a pescado, y su sabor es acre, picante y amargo, sobre todo en las láminas.",
+      "sporePrint": "La esporada es crema pálido. Las esporas son casi redondas, 7,5–10 × 6,5–9 µm, con grandes verrugas espinosas aisladas.",
+      "habitat": "Forma ectomicorrizas con frondosas y coníferas, sobre todo con haya y pícea, y crece en el suelo de bosques de frondosas, mixtos y de coníferas, a menudo en grandes grupos. En Europa fructifica de julio a octubre, con más frecuencia en agosto y septiembre.",
+      "uses": "No comestible. Su olor repulsivo y su sabor acre y amargo la hacen inadecuada para comer, y muchos autores la consideran ligeramente tóxica, ya que puede causar trastornos digestivos.",
+      "confusion": "La rúsula ocre y blanca (Russula ochroleuca) tiene el sombrero seco, amarillo ocre, sin margen fuertemente tuberculado, láminas blancas, un pie que se agrisa con la edad y ningún olor desagradable; es comestible. El lactario anaranjado (Lactifluus volemus) tiene el sombrero seco, pardo anaranjado, y suelta abundante látex blanco al herirlo; también huele a pescado, pero es un comestible excelente. Hebeloma crustuliniforme es más pequeño, con el sombrero liso de crema a beige, láminas pardo arcilla, olor a rábano y esporada parda; es tóxico. El paxilo enrollado (Paxillus involutus) tiene el margen enrollado y afieltrado, láminas decurrentes que se manchan de pardo al presionarlas y esporada parda; es mortal.",
+      "notes": "El sombrero viscoso, de amarillo miel a pardo ocre, con el margen profundamente acanalado y tuberculado, las láminas que lloran y luego se manchan de óxido, el pie hueco y cavernoso y el fuerte olor aceitoso y rancio a pescado la identifican en conjunto. Varias parientes cercanas más pequeñas se parecen mucho y se distinguen sobre todo por el olor, por ejemplo a almendras amargas, por lo que hace falta una comprobación cuidadosa. La mayoría de los registros europeos se sitúan entre julio y octubre, con un máximo en agosto y septiembre.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "rusula fétida"
+    },
+    "et": {
+      "description": "Suur ja jässakas pilvik, mille kübar on limane, meekollane kuni ookerpruun ning serv sügavalt vagusine ja mügarlik. Noored eosled eritavad selgeid tilku ja muutuvad hiljem roostetäpiliseks. Valge jalg muutub peagi õõnsaks ja kambriliseks. Tal on tugev ja ebameeldiv õline-rääsunud lõhn, mis vanemana muutub kalaseks, ning terav ja kõrvetav maitse. Ta kasvab sageli suurte rühmadena leht- ja okasmetsades.",
+      "cap": "Kübar on 5–15 cm lai, algul peaaegu kerajas, siis kumer ja lõpuks lame lohkja keskosaga. See on meekollane kuni ookerpruun, sageli laiguline ja keskelt tumedam, niiskena väga limane ja kuivana läikiv. Serv on õhuke, tugevalt vagusine ja ribidel mügarlik. Kübaranahk koorub umbes poole raadiuseni.",
+      "hymenium": "Eosled on väljalõikega kinnituvad, üsna tihedad ja väga haprad, määrdunud kreemjad kuni kahvatukollakad. Noored eosled eritavad selgeid või kollakaid tilku, mis kuivavad pruunideks täppideks, nii et vanemad eosled on roostetäpilised.",
+      "stipe": "Jalg on 4–12 cm pikk ja 1,5–4 cm jäme, silindriline ja jässakas, määrdunudvalge kuni kahvatu nahkjaspruun ning eriti aluse poole pruunitäpiline. Algul on see tihke, kuid muutub peagi seest õõnsaks ja kambriliseks.",
+      "flesh": "Viljaliha on valge, tihke, kuid habras ja muutub lõikekohal aeglaselt pruunikaks. See lõhnab tugevalt ja ebameeldivalt õliselt-rääsunult, hiljem kala järele, ning maitseb teravalt kõrvetavalt ja mõrult, eriti eoslehtedes.",
+      "sporePrint": "Eoste kogum on kahvatu kreemjas. Eosed on peaaegu ümarad, 7,5–10 × 6,5–9 µm, suurte eraldi asetsevate ogajate tüügastega.",
+      "habitat": "Ta moodustab ektomükoriisat leht- ja okaspuudega, eriti pöögi ja kuusega, ning kasvab maapinnal leht-, sega- ja okasmetsades, sageli suurte rühmadena. Euroopas viljub ta juulist oktoobrini, kõige sagedamini augustis ja septembris.",
+      "uses": "Söögiks kõlbmatu. Vastik lõhn ning kõrvetav ja mõru maitse muudavad ta toiduks kõlbmatuks ning paljud autorid peavad teda kergelt mürgiseks, sest ta võib põhjustada seedehäireid.",
+      "confusion": "Paatjas pilvik (Russula ochroleuca) on kuiva ookerkollase kübaraga, millel pole tugevalt mügarlikku serva, tal on valged eosled, vanemana hallinev jalg ja puudub vastik lõhn; ta on söödav. Kuldriisikas (Lactifluus volemus) on oranžikaspruuni kuiva kübaraga ja eritab vigastamisel rohkesti valget piimmahla; ka tema lõhnab kala järele, kuid on suurepärane söögiseen. Pisarhebel (Hebeloma crustuliniforme) on väiksem, sileda kreemja kuni helepruuni kübaraga, savipruunide eoslehtede, redise lõhna ja pruuni eoste kogumiga; ta on mürgine. Tavavahelik (Paxillus involutus) on sissekeerdunud viltja kübaraservaga, alla jooksvate eoslehtedega, mis vajutamisel pruunistuvad, ja pruuni eoste kogumiga; ta on surmavalt mürgine.",
+      "notes": "Limane meekollane kuni ookerpruun sügavalt vagusise ja mügarliku servaga kübar, tilkuvad ja seejärel roostetäpilised eosled, õõnes kambriline jalg ning tugev õline-rääsunud kuni kalane lõhn tunnevad ta koos ära. Mitu väiksemat lähisugulast on väga sarnased ja erinevad peamiselt lõhna poolest, näiteks kibemandli lõhna järgi, seega on vaja hoolikat kontrolli. Enamik Euroopa leide jääb juulist oktoobrini, tipuga augustis ja septembris.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Haisev_pilvik",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "haisev pilvik"
+    },
+    "fa": {
+      "description": "قارچی بزرگ و تنومند از سردهٔ Russula با کلاهکی لزج به رنگ زرد عسلی تا قهوه‌ای اُخرایی که لبه‌اش عمیقاً شیاردار و برجسته‌دار است. تیغه‌های جوان قطره‌های شفاف ترشح می‌کنند و بعدها لکه‌های زنگاری پیدا می‌کنند. پایهٔ سفید به‌زودی توخالی و حجره‌دار می‌شود. بوی قوی و ناخوشایند روغنیِ تندشده دارد که با افزایش سن به بوی ماهی تبدیل می‌شود، و مزه‌اش تند و سوزاننده است. اغلب به صورت گروه‌های بزرگ در جنگل‌های پهن‌برگ و سوزنی‌برگ می‌روید.",
+      "cap": "کلاهک ۵–۱۵ سانتی‌متر قطر دارد؛ در آغاز تقریباً کروی، سپس محدب و سرانجام گسترده با مرکزی فرورفته است. رنگ آن زرد عسلی تا قهوه‌ای اُخرایی است، اغلب لکه‌دار و در مرکز تیره‌تر، در هوای مرطوب بسیار لزج و در حالت خشک براق. لبه نازک، به‌شدت شیاردار و روی برآمدگی‌ها برجسته‌دار است. پوست کلاهک تا حدود نیمه جدا می‌شود.",
+      "hymenium": "تیغه‌ها با بریدگی متصل، نسبتاً فشرده و بسیار شکننده‌اند و رنگ آن‌ها کرم چرک تا زرد کم‌رنگ است. تیغه‌های جوان قطره‌های شفاف یا زردرنگ ترشح می‌کنند که با خشک شدن لکه‌های قهوه‌ای بر جای می‌گذارند، از این رو تیغه‌های مسن لکه‌های زنگاری دارند.",
+      "stipe": "پایه ۴–۱۲ سانتی‌متر طول و ۱٫۵–۴ سانتی‌متر ضخامت دارد، استوانه‌ای و تنومند، سفید چرک تا چرمی کم‌رنگ و به‌ویژه در نزدیکی قاعده دارای لکه‌های قهوه‌ای است. در آغاز سفت است اما به‌زودی درونش توخالی و حجره‌دار می‌شود.",
+      "flesh": "گوشت سفید، سفت ولی شکننده است و در برش به‌آهستگی قهوه‌ای می‌شود. بوی قوی و ناخوشایند روغن تندشده و سپس ماهی دارد، و مزه‌اش به‌ویژه در تیغه‌ها تند، سوزاننده و تلخ است.",
+      "sporePrint": "اثر هاگ کرم کم‌رنگ است. هاگ‌ها تقریباً گرد، ۷٫۵–۱۰ × ۶٫۵–۹ میکرومتر، با زگیل‌های خاردار درشت و جدا از هم هستند.",
+      "habitat": "با درختان پهن‌برگ و سوزنی‌برگ، به‌ویژه راش و نوئل، قارچ‌ریشهٔ بیرونی تشکیل می‌دهد و روی خاک در جنگل‌های پهن‌برگ، آمیخته و سوزنی‌برگ، اغلب به صورت گروه‌های بزرگ، می‌روید. در اروپا از ژوئیه تا اکتبر، و بیشتر در اوت و سپتامبر، میوه می‌دهد.",
+      "uses": "خوراکی نیست. بوی نفرت‌انگیز و مزهٔ تند و تلخ آن را برای خوردن نامناسب می‌کند و بسیاری از نویسندگان آن را اندکی سمی می‌دانند، زیرا ممکن است ناراحتی گوارشی ایجاد کند.",
+      "confusion": "Russula ochroleuca کلاهکی خشک به رنگ زرد اُخرایی بدون لبهٔ به‌شدت برجسته‌دار، تیغه‌های سفید و پایه‌ای دارد که با افزایش سن خاکستری می‌شود، و بوی ناخوشایند ندارد؛ خوراکی است. Lactifluus volemus کلاهکی خشک به رنگ قهوه‌ای نارنجی دارد و هنگام آسیب شیرابهٔ سفید فراوان ترشح می‌کند؛ آن هم بوی ماهی می‌دهد اما قارچی خوراکی و عالی است. Hebeloma crustuliniforme کوچک‌تر است و کلاهکی صاف به رنگ کرم تا قهوه‌ای روشن، تیغه‌های قهوه‌ای خاکی، بوی تربچه و اثر هاگ قهوه‌ای دارد؛ سمی است. Paxillus involutus لبهٔ کلاهک برگشته و نمدی، تیغه‌های پایین‌رونده‌ای که با فشار قهوه‌ای می‌شوند و اثر هاگ قهوه‌ای دارد؛ کشنده است.",
+      "notes": "کلاهک لزج زرد عسلی تا قهوه‌ای اُخرایی با لبهٔ عمیقاً شیاردار و برجسته‌دار، تیغه‌های قطره‌ریز که بعد لکه‌های زنگاری می‌گیرند، پایهٔ توخالی و حجره‌دار و بوی قوی روغنیِ تندشده تا ماهی‌مانند، با هم آن را شناسایی می‌کنند. چند خویشاوند نزدیک کوچک‌تر بسیار شبیه‌اند و بیشتر در بو، مثلاً بوی بادام تلخ، تفاوت دارند، بنابراین بررسی دقیق لازم است. بیشتر ثبت‌های اروپایی میان ژوئیه و اکتبر است و اوج آن در اوت و سپتامبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Suuri, tanakka hapero, jonka lakki on limainen, hunajankeltainen tai okranruskea ja reuna syvään uurteinen ja nystyinen. Nuoret heltat erittävät kirkkaita pisaroita ja muuttuvat myöhemmin ruostetäpläisiksi. Valkoinen jalka muuttuu pian onteloiseksi ja kammioiseksi. Sillä on voimakas, epämiellyttävä öljyisen eltaantunut haju, joka vanhetessa muuttuu kalamaiseksi, ja terävä, polttava maku. Se kasvaa usein suurina ryhminä lehti- ja havumetsissä.",
+      "cap": "Lakki on 5–15 cm leveä, aluksi lähes pallomainen, sitten kupera ja lopulta levinnyt ja keskeltä painunut. Se on hunajankeltainen tai okranruskea, usein laikukas ja keskeltä tummempi, kosteana hyvin limainen ja kuivana kiiltävä. Reuna on ohut, voimakkaasti uurteinen ja harjanteilta nystyinen. Lakin pintanahka irtoaa noin puoliväliin asti.",
+      "hymenium": "Heltat ovat lovikiinnittyneet, melko tiheät ja hyvin hauraat, likaisen kermanväriset tai vaalean kellertävät. Nuoret heltat erittävät kirkkaita tai kellertäviä pisaroita, jotka kuivuvat ruskeiksi täpliksi, joten vanhemmat heltat ovat ruostetäpläisiä.",
+      "stipe": "Jalka on 4–12 cm pitkä ja 1,5–4 cm paksu, lieriömäinen ja tanakka, likaisen valkoinen tai vaalean nahanruskea ja ruskeatäpläinen etenkin tyveä kohti. Aluksi se on kiinteä, mutta muuttuu pian sisältä onteloiseksi ja kammioiseksi.",
+      "flesh": "Malto on valkoinen, kiinteä mutta hauras ja ruskettuu leikkauspinnalta hitaasti. Se haisee voimakkaasti ja epämiellyttävästi öljyisen eltaantuneelta, myöhemmin kalalta, ja maistuu terävän polttavalta ja kitkerältä, etenkin heltoissa.",
+      "sporePrint": "Itiöjauhe on vaalean kermanvärinen. Itiöt ovat lähes pyöreitä, 7,5–10 × 6,5–9 µm, ja niissä on suuria, erillisiä piikkimäisiä nystyjä.",
+      "habitat": "Se muodostaa ektomykorritsan lehti- ja havupuiden, etenkin pyökin ja kuusen, kanssa ja kasvaa maassa lehti-, seka- ja havumetsissä, usein suurina ryhminä. Euroopassa se muodostaa itiöemiä heinäkuusta lokakuuhun, useimmiten elo- ja syyskuussa.",
+      "uses": "Syötäväksi kelpaamaton. Vastenmielinen haju ja polttava, kitkerä maku tekevät siitä ruoaksi kelpaamattoman, ja monet lähteet pitävät sitä lievästi myrkyllisenä, koska se voi aiheuttaa vatsavaivoja.",
+      "confusion": "Sinappihapero (Russula ochroleuca) on lakiltaan kuiva ja okrankeltainen ilman voimakkaasti nystyistä reunaa, sillä on valkoiset heltat, vanhetessaan harmaantuva jalka eikä epämiellyttävää hajua; se on syötävä. Kultarousku (Lactifluus volemus) on lakiltaan oranssinruskea ja kuiva, ja vioittuessaan se erittää runsaasti valkoista maitiaisnestettä; sekin haisee kalalta, mutta on erinomainen ruokasieni. Kalvastympönen (Hebeloma crustuliniforme) on pienempi, ja sillä on sileä, kermanvärinen tai vaaleanruskea lakki, savenruskeat heltat, retiisin haju ja ruskea itiöjauhe; se on myrkyllinen. Pulkkosieni (Paxillus involutus) tunnetaan sisään kiertyneestä, huopaisesta lakin reunasta, jalalle laskeutuvista heltoista, jotka ruskettuvat painettaessa, ja ruskeasta itiöjauheesta; se on tappavan myrkyllinen.",
+      "notes": "Limainen, hunajankeltainen tai okranruskea lakki, jonka reuna on syvään uurteinen ja nystyinen, pisaroivat ja sitten ruostetäpläiset heltat, ontelo ja kammioinen jalka sekä voimakas öljyisen eltaantunut tai kalamainen haju tunnistavat sen yhdessä. Useat pienemmät lähisukulaiset ovat hyvin samannäköisiä ja eroavat lähinnä hajultaan, esimerkiksi karvasmantelin hajun perusteella, joten huolellinen tarkistus on tarpeen. Useimmat eurooppalaiset havainnot ajoittuvat heinäkuusta lokakuuhun, ja huippu on elo- ja syyskuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Haisuhapero",
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "haisuhapero"
+    },
+    "fr": {
+      "description": "Une grande russule trapue au chapeau visqueux, jaune miel à brun ocre, dont la marge est profondément cannelée et tuberculeuse. Les lames jeunes perlent de gouttelettes claires puis se tachent de rouille. Le pied blanc devient vite creux et caverneux. Elle dégage une odeur forte et désagréable, huileuse et rance, qui devient poissonneuse avec l'âge, et sa saveur est âcre et brûlante. Elle pousse souvent en grandes troupes dans les forêts de feuillus et de conifères.",
+      "cap": "Le chapeau mesure 5–15 cm de diamètre ; il est d'abord presque sphérique, puis convexe et enfin étalé avec un centre déprimé. Il est jaune miel à brun ocre, souvent marbré et plus sombre au centre, très visqueux par temps humide et brillant par temps sec. La marge est mince, fortement cannelée et tuberculeuse sur les côtes. La cuticule se pèle jusqu'à mi-rayon environ.",
+      "hymenium": "Les lames sont échancrées, assez serrées et très cassantes, crème sale à jaunâtre pâle. Les lames jeunes exsudent des gouttelettes claires ou jaunâtres qui sèchent en taches brunes, si bien que les lames âgées sont tachées de rouille.",
+      "stipe": "Le pied mesure 4–12 cm de long et 1,5–4 cm d'épaisseur ; il est cylindrique et robuste, blanc sale à chamois pâle, taché de brun surtout vers la base. D'abord ferme, il devient vite creux et caverneux à l'intérieur.",
+      "flesh": "La chair est blanche, ferme mais cassante, et brunit lentement à la coupe. Elle sent fortement et désagréablement l'huile rance, puis le poisson, et sa saveur est âcre, brûlante et amère, surtout dans les lames.",
+      "sporePrint": "La sporée est crème pâle. Les spores sont presque rondes, 7,5–10 × 6,5–9 µm, ornées de grosses verrues épineuses isolées.",
+      "habitat": "Elle forme des ectomycorhizes avec les feuillus et les conifères, surtout le hêtre et l'épicéa, et pousse sur le sol dans les forêts de feuillus, mixtes et de conifères, souvent en grandes troupes. En Europe, elle fructifie de juillet à octobre, le plus souvent en août et septembre.",
+      "uses": "Non comestible. Son odeur repoussante et sa saveur âcre et amère la rendent impropre à la consommation, et de nombreux auteurs la considèrent comme légèrement toxique, provoquant des troubles digestifs.",
+      "confusion": "La russule ocre et blanche (Russula ochroleuca) a un chapeau sec jaune ocre sans marge fortement tuberculeuse, des lames blanches, un pied qui grisaille avec l'âge et aucune odeur désagréable ; elle est comestible. Le lactaire à lait abondant (Lactifluus volemus) a un chapeau sec brun orangé et libère un lait blanc abondant à la blessure ; il sent aussi le poisson, mais c'est un excellent comestible. L'hébélome échaudé (Hebeloma crustuliniforme) est plus petit, avec un chapeau lisse crème à beige, des lames brun argile, une odeur de radis et une sporée brune ; il est toxique. Le paxille enroulé (Paxillus involutus) a une marge enroulée et feutrée, des lames décurrentes qui brunissent au toucher et une sporée brune ; il est mortel.",
+      "notes": "Le chapeau visqueux jaune miel à brun ocre à marge profondément cannelée et tuberculeuse, les lames qui perlent puis se tachent de rouille, le pied creux et caverneux et la forte odeur huileuse et rance à poissonneuse permettent ensemble de la reconnaître. Plusieurs proches parentes plus petites se ressemblent beaucoup et diffèrent surtout par l'odeur, par exemple d'amande amère, d'où la nécessité d'un examen attentif. La plupart des observations européennes se situent entre juillet et octobre, avec un pic en août et septembre.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551447/vernacularNames",
+        "https://fr.wikipedia.org/wiki/Russule_f%C3%A9tide"
+      ],
+      "label": "russule fétide"
+    },
+    "he": {
+      "description": "פטרייה גדולה ומוצקה מהסוג Russula, בעלת כובע רירי בצבע צהוב-דבש עד חום-אוקר, ששוליו מחורצים עמוקות ומגובששים. הזימים הצעירים מפרישים טיפות צלולות ומאוחר יותר מתכסים בכתמי חלודה. הרגל הלבנה נעשית חלולה ומחולקת לתאים במהרה. יש לה ריח חזק ולא נעים של שמן מעופש, שהופך עם הזמן לריח של דגים, וטעם חריף וצורב. גדלה לעיתים קרובות בקבוצות גדולות ביערות נשירים ומחטניים.",
+      "cap": "קוטר הכובע 5–15 ס״מ; בתחילה הוא כמעט כדורי, אחר כך קמור ולבסוף שטוח עם מרכז שקוע. צבעו צהוב-דבש עד חום-אוקר, לעיתים קרובות מנומר וכהה יותר במרכז, רירי מאוד במזג אוויר לח ומבריק כשהוא יבש. השוליים דקים, מחורצים בחוזקה ומגובששים על הצלעות. הקרום מתקלף עד כמחצית הרדיוס.",
+      "hymenium": "הזימים מחוברים בחריץ, צפופים למדי ושבירים מאוד, בצבע קרם מלוכלך עד צהבהב חיוור. זימים צעירים מפרישים טיפות צלולות או צהבהבות שמתייבשות לכתמים חומים, ולכן זימים מבוגרים מנוקדים בכתמי חלודה.",
+      "stipe": "אורך הרגל 4–12 ס״מ ועוביה 1.5–4 ס״מ; היא גלילית ומוצקה, בצבע לבן מלוכלך עד עור חיוור, ומנוקדת בחום בעיקר לכיוון הבסיס. בתחילה היא מלאה, אך במהרה נעשית חלולה ומחולקת לתאים מבפנים.",
+      "flesh": "הבשר לבן, מוצק אך שביר, ומשחים לאט בחתך. ריחו חזק ולא נעים של שמן מעופש ואחר כך של דגים, וטעמו חריף, צורב ומר, בעיקר בזימים.",
+      "sporePrint": "אבקת הנבגים בצבע קרם חיוור. הנבגים כמעט עגולים, 7.5–10 × 6.5–9 מיקרומטר, עם יבלות קוצניות גדולות ונפרדות.",
+      "habitat": "יוצרת אקטומיקוריזה עם עצים נשירים ומחטניים, בעיקר אשור ואשוחית, וגדלה על הקרקע ביערות נשירים, מעורבים ומחטניים, לעיתים קרובות בקבוצות גדולות. באירופה היא מניבה גופי פרי מיולי עד אוקטובר, לרוב באוגוסט ובספטמבר.",
+      "uses": "אינה ראויה למאכל. הריח הדוחה והטעם החריף והמר הופכים אותה לבלתי ראויה לאכילה, ומחברים רבים רואים בה רעילה במידה קלה, משום שהיא עלולה לגרום להפרעות עיכול.",
+      "confusion": "חריפית צהבהבה (Russula ochroleuca) בעלת כובע יבש בצבע צהוב-אוקר ללא שוליים מגובששים בחוזקה, זימים לבנים, רגל שמאפירה עם הגיל, ואין לה ריח לא נעים; היא ראויה למאכל. Lactifluus volemus בעלת כובע יבש בצבע חום-כתמתם, והיא מפרישה חלב לבן בשפע כשהיא נפגעת; גם לה ריח של דגים, אך היא פטריית מאכל מצוינת. Hebeloma crustuliniforme קטנה יותר, בעלת כובע חלק בצבע קרם עד חום בהיר, זימים בצבע חום-חרסית, ריח של צנונית ואבקת נבגים חומה; היא רעילה. Paxillus involutus בעלת שולי כובע מגולגלים ולבידים, זימים יורדים שמשחימים בלחיצה ואבקת נבגים חומה; היא קטלנית.",
+      "notes": "הכובע הרירי בצבע צהוב-דבש עד חום-אוקר עם שוליים מחורצים עמוקות ומגובששים, הזימים ה\"בוכים\" שמתכסים אחר כך בכתמי חלודה, הרגל החלולה המחולקת לתאים והריח החזק של שמן מעופש עד דגים מזהים אותה יחד. כמה קרובות קטנות יותר דומות לה מאוד ונבדלות בעיקר בריחן, למשל ריח של שקדים מרים, ולכן נדרשת בדיקה קפדנית. רוב התצפיות באירופה הן בין יולי לאוקטובר, עם שיא באוגוסט ובספטמבר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "Russula वंश का एक बड़ा, गठीला कवक, जिसकी टोपी चिपचिपी, शहद-पीली से गेरुआ-भूरी होती है और जिसका किनारा गहराई से खाँचेदार और गाँठदार होता है। युवा गिल्स साफ़ बूँदें छोड़ते हैं और बाद में उन पर ज़ंग जैसे धब्बे पड़ जाते हैं। सफ़ेद डंठल जल्दी ही खोखला और कोष्ठयुक्त हो जाता है। इसकी गंध तेज़ और अप्रिय, तैलीय-बासी होती है, जो उम्र के साथ मछली जैसी हो जाती है, और स्वाद तीखा व जलन पैदा करने वाला होता है। यह प्रायः चौड़ी पत्ती वाले और शंकुधारी जंगलों में बड़े समूहों में उगता है।",
+      "cap": "टोपी 5–15 cm चौड़ी होती है; शुरू में लगभग गोलाकार, फिर उत्तल और अंत में बीच में धँसी हुई चपटी हो जाती है। यह शहद-पीली से गेरुआ-भूरी, प्रायः धब्बेदार और बीच में अधिक गहरी होती है, नम मौसम में बहुत चिपचिपी और सूखने पर चमकदार। किनारा पतला, गहरा खाँचेदार और धारियों पर गाँठदार होता है। टोपी की त्वचा लगभग आधे तक छिल जाती है।",
+      "hymenium": "गिल्स खाँचदार रूप से जुड़े, काफ़ी घने और बहुत भंगुर होते हैं, मैले क्रीम से हल्के पीलेपन लिए। युवा गिल्स साफ़ या पीली बूँदें छोड़ते हैं जो सूखकर भूरे धब्बे बन जाती हैं, इसलिए पुराने गिल्स ज़ंग जैसे धब्बेदार होते हैं।",
+      "stipe": "डंठल 4–12 cm लंबा और 1.5–4 cm मोटा, बेलनाकार और गठीला, मैला सफ़ेद से हल्का चमड़े के रंग का होता है, और विशेषकर आधार की ओर भूरे धब्बों वाला। शुरू में यह ठोस होता है, पर जल्दी ही भीतर से खोखला और कोष्ठयुक्त हो जाता है।",
+      "flesh": "गूदा सफ़ेद, दृढ़ पर भंगुर होता है और काटने पर धीरे-धीरे भूरा हो जाता है। इसकी गंध तेज़ और अप्रिय, बासी तेल जैसी और बाद में मछली जैसी होती है, और स्वाद विशेषकर गिल्स में तीखा, जलन वाला और कड़वा होता है।",
+      "sporePrint": "बीजाणु छाप हल्की क्रीम रंग की होती है। बीजाणु लगभग गोल, 7.5–10 × 6.5–9 µm, बड़े, अलग-अलग काँटेदार मस्सों वाले होते हैं।",
+      "habitat": "यह चौड़ी पत्ती वाले और शंकुधारी पेड़ों, विशेषकर बीच और स्प्रूस, के साथ एक्टोमाइकोराइज़ा बनाता है और चौड़ी पत्ती वाले, मिश्रित तथा शंकुधारी जंगलों में ज़मीन पर, प्रायः बड़े समूहों में उगता है। यूरोप में यह जुलाई से अक्टूबर तक फल देता है, सबसे अधिक अगस्त और सितंबर में।",
+      "uses": "खाने योग्य नहीं। इसकी घृणित गंध और तीखा, कड़वा स्वाद इसे खाने के अयोग्य बनाते हैं, और कई लेखक इसे हल्का विषैला मानते हैं क्योंकि इससे पाचन संबंधी परेशानी हो सकती है।",
+      "confusion": "Russula ochroleuca की टोपी सूखी, गेरुआ-पीली होती है जिसका किनारा अधिक गाँठदार नहीं होता, गिल्स सफ़ेद होते हैं, डंठल उम्र के साथ धूसर हो जाता है, और इसमें अप्रिय गंध नहीं होती; यह खाने योग्य है। Lactifluus volemus की टोपी सूखी, नारंगी-भूरी होती है और चोट लगने पर यह भरपूर सफ़ेद दूध छोड़ता है; इसमें भी मछली जैसी गंध होती है, पर यह उत्कृष्ट खाद्य कवक है। Hebeloma crustuliniforme छोटा होता है, इसकी टोपी चिकनी, क्रीम से हल्की भूरी, गिल्स मिट्टी-भूरे, गंध मूली जैसी और बीजाणु छाप भूरी होती है; यह विषैला है। Paxillus involutus का टोपी-किनारा अंदर मुड़ा और रोएँदार होता है, गिल्स नीचे की ओर उतरते हैं और दबाने पर भूरे हो जाते हैं, और बीजाणु छाप भूरी होती है; यह घातक है।",
+      "notes": "गहरे खाँचेदार, गाँठदार किनारे वाली चिपचिपी शहद-पीली से गेरुआ-भूरी टोपी, बूँदें छोड़ते और फिर ज़ंग जैसे धब्बेदार गिल्स, खोखला कोष्ठयुक्त डंठल और तेज़ तैलीय-बासी से मछली जैसी गंध मिलकर इसकी पहचान कराते हैं। कई छोटे निकट संबंधी बहुत मिलते-जुलते हैं और मुख्यतः गंध में भिन्न होते हैं, जैसे कड़वे बादाम की गंध, इसलिए सावधानीपूर्वक जाँच आवश्यक है। अधिकांश यूरोपीय अभिलेख जुलाई से अक्टूबर के बीच के हैं, जिनका चरम अगस्त और सितंबर में होता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika, zdepasta krasnica sluzava, medenožutog do okerastosmeđeg šešira kojemu je rub duboko izbrazdan i kvrgav. Mladi listići ispuštaju bistre kapljice, a poslije postaju hrđavo pjegavi. Bijeli stručak uskoro postaje šupalj i komorast. Ima jak, neugodan uljasto užegao miris koji starenjem postaje riblji te oštar, ljut okus. Često raste u velikim skupinama u listopadnim i crnogoričnim šumama.",
+      "cap": "Šešir je promjera 5–15 cm, u početku gotovo kuglast, zatim ispupčen i naposljetku raširen s udubljenim središtem. Medenožut je do okerastosmeđ, često mrljav i u sredini tamniji, po vlažnom vrlo sluzav, a po suhom sjajan. Rub je tanak, jako izbrazdan i kvrgav na rebrima. Kožica se guli otprilike do polovice.",
+      "hymenium": "Listići su urezani, prilično gusti i vrlo krhki, prljavo krem do blijedo žućkasti. Mladi listići ispuštaju bistre ili žućkaste kapljice koje se suše u smeđe mrlje, pa su stariji listići hrđavo pjegavi.",
+      "stipe": "Stručak je dug 4–12 cm i debeo 1,5–4 cm, valjkast i zdepast, prljavobijel do blijedo okerast, smeđe pjegav, osobito prema dnu. U početku je čvrst, ali uskoro iznutra postaje šupalj i komorast.",
+      "flesh": "Meso je bijelo, čvrsto, ali krhko, i na prerezu polako posmeđi. Miriše jako i neugodno uljasto užeglo, poslije na ribu, a okus je oštro ljut i gorak, osobito u listićima.",
+      "sporePrint": "Otisak spora je blijedo krem. Spore su gotovo okrugle, 7,5–10 × 6,5–9 µm, s velikim, odvojenim bodljikavim bradavicama.",
+      "habitat": "Tvori ektomikorizu s listopadnim i crnogoričnim drvećem, osobito s bukvom i smrekom, i raste na tlu u listopadnim, mješovitim i crnogoričnim šumama, često u velikim skupinama. U Europi plodi od srpnja do listopada, najčešće u kolovozu i rujnu.",
+      "uses": "Nejestiva. Odvratan miris i ljut, gorak okus čine je nejestivom, a mnogi je autori smatraju blago otrovnom jer izaziva želučane tegobe.",
+      "confusion": "Russula ochroleuca ima suh okerastožut šešir bez jako kvrgava ruba, bijele listiće, stručak koji starenjem posivi i nema neugodan miris; jestiva je. Presnac (Lactifluus volemus) ima narančastosmeđ suh šešir i pri ozljedi ispušta obilno bijelo mlijeko; i on miriše na ribu, ali je izvrsna jestiva vrsta. Hebeloma crustuliniforme manja je, ima gladak krem do žutosmeđ šešir, ilovastosmeđe listiće, miris na rotkvicu i smeđ otisak spora; otrovna je. Obična uvijača (Paxillus involutus) ima podvijen, pustenast rub šešira, silazne listiće koji na pritisak posmeđe i smeđ otisak spora; smrtno je otrovna.",
+      "notes": "Sluzav medenožut do okerastosmeđ šešir s duboko izbrazdanim, kvrgavim rubom, listići koji suze pa postaju hrđavo pjegavi, šupalj komorast stručak te jak uljasto užegao do riblji miris zajedno je pouzdano određuju. Nekoliko manjih bliskih srodnica izgleda vrlo slično i razlikuje se uglavnom mirisom, primjerice na gorke bademe, pa je potrebna pažljiva provjera. Većina europskih nalaza pada između srpnja i listopada, s vrhuncem u kolovozu i rujnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.cromushrooms.eu/pregled-vrsta?id=2567&option=com_content&view=article"
+      ],
+      "label": "smrdljiva krasnica"
+    },
+    "hu": {
+      "description": "Nagy, zömök galambgomba nyálkás, mézsárga vagy okkerbarna kalappal, amelynek széle mélyen bordázott és gumós. A fiatal lemezek tiszta cseppeket választanak ki, később rozsdafoltosak lesznek. A fehér tönk hamar üregessé és kamrázottá válik. Erős, kellemetlen olajos-avas szaga idősen halszagúvá válik, íze éles és csípős. Gyakran nagy csoportokban nő lombos és tűlevelű erdőkben.",
+      "cap": "A kalap 5–15 cm átmérőjű, eleinte szinte gömb alakú, majd domború, végül kiterült, bemélyedő közepű. Mézsárga vagy okkerbarna, gyakran foltos és középen sötétebb, nedvesen nagyon nyálkás, szárazon fényes. Széle vékony, erősen bordázott és a bordákon gumós. A kalapbőr nagyjából a feléig lehúzható.",
+      "hymenium": "A lemezek felkanyarodók, meglehetősen sűrűk és nagyon törékenyek, piszkos krémszínűek vagy halvány sárgásak. A fiatal lemezek tiszta vagy sárgás cseppeket választanak ki, amelyek barna foltokká száradnak, így az idős lemezek rozsdafoltosak.",
+      "stipe": "A tönk 4–12 cm hosszú és 1,5–4 cm vastag, hengeres és zömök, piszkosfehér vagy halvány bőrszínű, főleg a tövénél barnán foltos. Eleinte tömör, de hamar belül üregessé és kamrázottá válik.",
+      "flesh": "A hús fehér, kemény, de törékeny, vágásra lassan barnul. Erősen és kellemetlenül avas olaj, később hal szagú, íze élesen csípős és keserű, különösen a lemezekben.",
+      "sporePrint": "A spórapor halvány krémszínű. A spórák majdnem gömbölyűek, 7,5–10 × 6,5–9 µm, nagy, különálló tüskés szemölcsökkel.",
+      "habitat": "Lomb- és tűlevelű fákkal, különösen bükkel és lucfenyővel létesít ektomikorrhizát, és a talajon nő lombos, elegyes és tűlevelű erdőkben, gyakran nagy csoportokban. Európában júliustól októberig terem, leggyakrabban augusztusban és szeptemberben.",
+      "uses": "Nem ehető. Visszataszító szaga és csípős, keserű íze miatt fogyasztásra alkalmatlan, és sok szerző enyhén mérgezőnek tartja, mert emésztési panaszokat okozhat.",
+      "confusion": "A fakósárga galambgomba (Russula ochroleuca) kalapja száraz, okkersárga, széle nem erősen gumós, lemezei fehérek, tönkje idősen szürkül, és nincs kellemetlen szaga; ehető. A kenyérgomba (Lactifluus volemus) kalapja narancsbarna, száraz, sérülésre bőséges fehér tejnedvet ereszt; szintén halszagú, de kiváló étkezési gomba. A zsemleszínű fakógomba (Hebeloma crustuliniforme) kisebb, kalapja sima, krémszínű vagy világosbarna, lemezei agyagbarnák, retekszagú, spórapora barna; mérgező. A begöngyöltszélű cölöpgomba (Paxillus involutus) kalapszéle begöngyölt és nemezes, lemezei lefutók, nyomásra megbarnulnak, spórapora barna; halálosan mérgező.",
+      "notes": "A nyálkás, mézsárga vagy okkerbarna kalap mélyen bordázott, gumós széllel, a könnyező, majd rozsdafoltos lemezek, az üreges, kamrázott tönk és az erős olajos-avas vagy halszerű szag együtt azonosítja. Több kisebb közeli rokona nagyon hasonló, és főként szagában tér el, például keserűmandula-szagú, ezért gondos ellenőrzés szükséges. Az európai előfordulások többsége júliustól októberig esik, csúccsal augusztusban és szeptemberben.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/B%C3%BCd%C3%B6s_galambgomba",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "büdös galambgomba"
+    },
+    "id": {
+      "description": "Jamur Russula yang besar dan kekar dengan tudung berlendir berwarna kuning madu hingga cokelat oker, yang tepinya beralur dalam dan berbintil. Bilah muda mengeluarkan tetesan bening dan kemudian bernoda karat. Tangkai putihnya segera menjadi berongga dan bersekat-sekat. Jamur ini berbau kuat dan tidak sedap seperti minyak tengik, yang seiring umur menjadi berbau amis ikan, dan rasanya tajam serta pedas membakar. Sering tumbuh dalam kelompok besar di hutan berdaun lebar dan hutan konifer.",
+      "cap": "Tudung berdiameter 5–15 cm, mula-mula hampir bulat, lalu cembung dan akhirnya mendatar dengan bagian tengah cekung. Warnanya kuning madu hingga cokelat oker, sering berbercak dan lebih gelap di tengah, sangat berlendir saat lembap dan mengilap saat kering. Tepinya tipis, beralur kuat dan berbintil pada rusuk-rusuknya. Kulit tudung dapat dikupas hingga kira-kira separuhnya.",
+      "hymenium": "Bilah menempel bertakik, cukup rapat dan sangat rapuh, berwarna krem kotor hingga kekuningan pucat. Bilah muda mengeluarkan tetesan bening atau kekuningan yang mengering menjadi noda cokelat, sehingga bilah tua bernoda karat.",
+      "stipe": "Tangkai panjangnya 4–12 cm dan tebalnya 1,5–4 cm, silindris dan kekar, putih kotor hingga cokelat kulit pucat, bernoda cokelat terutama ke arah pangkal. Mula-mula padat, tetapi segera menjadi berongga dan bersekat-sekat di dalam.",
+      "flesh": "Dagingnya putih, padat tetapi rapuh, dan perlahan menjadi kecokelatan bila dipotong. Baunya kuat dan tidak sedap seperti minyak tengik, kemudian seperti ikan, dan rasanya tajam membakar serta pahit, terutama pada bilah.",
+      "sporePrint": "Cetak spora berwarna krem pucat. Spora hampir bulat, 7,5–10 × 6,5–9 µm, dengan kutil berduri besar yang terpisah-pisah.",
+      "habitat": "Jamur ini membentuk ektomikoriza dengan pohon berdaun lebar dan konifer, terutama beech dan spruce, serta tumbuh di tanah di hutan berdaun lebar, campuran, dan konifer, sering dalam kelompok besar. Di Eropa jamur ini berbuah dari Juli hingga Oktober, paling sering pada Agustus dan September.",
+      "uses": "Tidak dapat dimakan. Baunya yang menjijikkan serta rasanya yang pedas dan pahit membuatnya tidak layak dimakan, dan banyak penulis menganggapnya sedikit beracun karena dapat menyebabkan gangguan pencernaan.",
+      "confusion": "Russula ochroleuca memiliki tudung kering berwarna kuning oker tanpa tepi yang sangat berbintil, bilah putih, tangkai yang memudar menjadi kelabu seiring umur, dan tidak berbau tidak sedap; jamur ini dapat dimakan. Lactifluus volemus memiliki tudung kering berwarna cokelat jingga dan mengeluarkan banyak getah putih saat dilukai; jamur ini juga berbau amis ikan, tetapi merupakan jamur pangan yang sangat baik. Hebeloma crustuliniforme lebih kecil, dengan tudung halus berwarna krem hingga cokelat muda, bilah cokelat tanah liat, bau lobak, dan cetak spora cokelat; jamur ini beracun. Paxillus involutus memiliki tepi tudung yang menggulung ke dalam dan berbulu halus, bilah menurun yang menjadi cokelat bila ditekan, dan cetak spora cokelat; jamur ini mematikan.",
+      "notes": "Tudung berlendir kuning madu hingga cokelat oker dengan tepi beralur dalam dan berbintil, bilah yang meneteskan cairan lalu bernoda karat, tangkai berongga yang bersekat, serta bau kuat minyak tengik hingga amis ikan bersama-sama mengenalinya. Beberapa kerabat dekat yang lebih kecil sangat mirip dan terutama berbeda dalam bau, misalnya bau almon pahit, sehingga perlu pemeriksaan yang cermat. Sebagian besar catatan di Eropa berada antara Juli dan Oktober, dengan puncak pada Agustus dan September.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Una russola grande e tozza con cappello vischioso, da giallo miele a bruno ocra, il cui margine è profondamente scanalato e tubercolato. Le lamelle giovani trasudano goccioline limpide e in seguito si macchiano di ruggine. Il gambo bianco diventa presto cavo e cavernoso. Emana un odore forte e sgradevole, oleoso e rancido, che con l'età diventa di pesce, e ha un sapore acre e bruciante. Cresce spesso in grandi gruppi nei boschi di latifoglie e di conifere.",
+      "cap": "Il cappello misura 5–15 cm di diametro; dapprima è quasi sferico, poi convesso e infine disteso con il centro depresso. È giallo miele fino a bruno ocra, spesso chiazzato e più scuro al centro, molto vischioso con l'umidità e lucido col secco. Il margine è sottile, fortemente scanalato e tubercolato sulle coste. La cuticola si separa fino a circa metà raggio.",
+      "hymenium": "Le lamelle sono smarginate, piuttosto fitte e molto fragili, crema sporco fino a giallastro pallido. Le lamelle giovani trasudano goccioline limpide o giallastre che seccando lasciano macchie brune, perciò le lamelle vecchie sono macchiate di ruggine.",
+      "stipe": "Il gambo misura 4–12 cm di lunghezza e 1,5–4 cm di spessore; è cilindrico e robusto, bianco sporco fino a camoscio pallido, macchiato di bruno soprattutto verso la base. Dapprima è sodo, ma presto diventa internamente cavo e cavernoso.",
+      "flesh": "La carne è bianca, soda ma fragile, e al taglio imbrunisce lentamente. Ha un odore forte e sgradevole di olio rancido, poi di pesce, e un sapore acre, bruciante e amaro, soprattutto nelle lamelle.",
+      "sporePrint": "La sporata è crema pallido. Le spore sono quasi rotonde, 7,5–10 × 6,5–9 µm, con grosse verruche spinose isolate.",
+      "habitat": "Forma ectomicorrize con latifoglie e conifere, soprattutto faggio e abete rosso, e cresce sul terreno in boschi di latifoglie, misti e di conifere, spesso in grandi gruppi. In Europa fruttifica da luglio a ottobre, più spesso in agosto e settembre.",
+      "uses": "Non commestibile. L'odore ripugnante e il sapore acre e amaro la rendono inadatta al consumo, e molti autori la considerano leggermente tossica perché può causare disturbi gastrointestinali.",
+      "confusion": "Russula ochroleuca ha il cappello asciutto giallo ocra senza margine fortemente tubercolato, lamelle bianche, un gambo che ingrigisce con l'età e nessun odore sgradevole; è commestibile. Il lattario volgare (Lactifluus volemus) ha il cappello asciutto bruno aranciato e alla rottura emette abbondante latice bianco; anch'esso odora di pesce, ma è un ottimo commestibile. Hebeloma crustuliniforme è più piccolo, con cappello liscio da crema a nocciola, lamelle bruno argilla, odore di ravanello e sporata bruna; è velenoso. Il paxillo involuto (Paxillus involutus) ha il margine involuto e feltrato, lamelle decorrenti che imbruniscono al tocco e sporata bruna; è mortale.",
+      "notes": "Il cappello vischioso da giallo miele a bruno ocra con margine profondamente scanalato e tubercolato, le lamelle che lacrimano e poi si macchiano di ruggine, il gambo cavo e cavernoso e il forte odore oleoso e rancido fino a pesce la identificano insieme. Diverse parenti strette più piccole sono molto simili e si distinguono soprattutto per l'odore, per esempio di mandorla amara, perciò serve un controllo accurato. La maggior parte delle segnalazioni europee cade tra luglio e ottobre, con un picco in agosto e settembre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "大型でがっしりしたベニタケ属のきのこで、傘は粘液に覆われ、蜂蜜色から黄土褐色を帯び、縁には深い溝と粒状の突起がある。若いひだは透明な水滴を分泌し、のちに錆色のしみが出る。白い柄はすぐに中空になり、内部が小部屋状に分かれる。油が腐ったような強い不快臭があり、古くなると魚のような臭いに変わる。味は鋭く辛い。広葉樹林や針葉樹林にしばしば大きな群れをなして発生する。",
+      "cap": "傘は径 5–15 cm で、はじめほぼ球形、のちに饅頭形となり、最後には中央がくぼんだ平らな形になる。蜂蜜色から黄土褐色で、しばしばまだらになり中央が濃く、湿ると強い粘性があり、乾くと光沢がある。縁は薄く、顕著な溝線があり、溝の間の稜には粒状の突起が並ぶ。表皮は半分ほどまで剥がれる。",
+      "hymenium": "ひだは湾生し、やや密で非常にもろく、汚れたクリーム色から淡黄色。若いひだは透明または黄色みを帯びた水滴を分泌し、乾くと褐色のしみになるため、古いひだには錆色のしみが散らばる。",
+      "stipe": "柄は長さ 4–12 cm、太さ 1.5–4 cm で、円柱形でがっしりしており、汚白色から淡い革色で、特に基部に向かって褐色のしみがある。はじめは中実だが、まもなく内部が中空になり小部屋状に分かれる。",
+      "flesh": "肉は白く、締まっているがもろく、切ると徐々に褐色を帯びる。油が腐ったような強い不快臭があり、のちに魚臭くなる。味は特にひだで鋭く辛く、苦い。",
+      "sporePrint": "胞子紋は淡いクリーム色。胞子はほぼ球形で 7.5–10 × 6.5–9 µm、大きく互いに離れたとげ状のいぼがある。",
+      "habitat": "広葉樹や針葉樹、特にブナやトウヒと外生菌根を形成し、広葉樹林、混交林、針葉樹林の地上に、しばしば大きな群れをなして発生する。ヨーロッパでは7月から10月に発生し、8月と9月に最も多い。",
+      "uses": "食用不適。強い悪臭と辛く苦い味のため食用に向かず、多くの文献では胃腸障害を起こす弱い毒きのことされている。",
+      "confusion": "ヤマブキハツ (Russula ochroleuca) は傘が乾いた黄土黄色で縁に強い粒状突起がなく、ひだは白く、柄は古くなると灰色を帯び、不快臭はない。食用になる。チチタケ (Lactifluus volemus) は傘が乾いた橙褐色で、傷つけると白い乳液を多量に出す。魚のような臭いもあるが、優れた食用きのこである。Hebeloma crustuliniforme はより小型で、傘は平滑なクリーム色から淡褐色、ひだは粘土褐色、大根のような臭いがあり、胞子紋は褐色。有毒である。ヒダハタケ (Paxillus involutus) は傘の縁が内側に巻き込み綿毛状で、ひだは垂生し押すと褐色に変わり、胞子紋は褐色。猛毒である。",
+      "notes": "粘性のある蜂蜜色から黄土褐色の傘と深い溝と突起のある縁、水滴を出したのち錆色のしみが出るひだ、中空で小部屋状の柄、そして油が腐ったような、あるいは魚のような強い臭いがそろえば見分けられる。より小型の近縁種のいくつかは非常によく似ており、主に臭い、たとえば苦扁桃のような臭いで区別されるため、慎重な確認が必要である。ヨーロッパの記録の大半は7月から10月で、8月と9月に最も多い。",
+      "names": [],
+      "sourceUrls": [
+        "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%B5%E3%83%8F%E3%83%84",
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "クサハツ"
+    },
+    "ko": {
+      "description": "Russula 속의 크고 단단한 버섯으로, 갓은 점액질이며 꿀색에서 황토갈색을 띠고, 가장자리에는 깊은 홈과 알갱이 모양의 돌기가 있다. 어린 주름살은 투명한 물방울을 분비하고 나중에는 녹슨 듯한 얼룩이 생긴다. 흰 대는 곧 속이 비고 작은 방으로 나뉜다. 기름이 상한 듯한 강하고 불쾌한 냄새가 나며, 오래되면 생선 냄새로 바뀌고, 맛은 날카롭고 맵다. 활엽수림과 침엽수림에서 흔히 큰 무리를 지어 난다.",
+      "cap": "갓은 지름 5–15 cm로, 처음에는 거의 공 모양이다가 둥근 산 모양이 되고 마지막에는 가운데가 오목한 편평형이 된다. 꿀색에서 황토갈색이며 흔히 얼룩덜룩하고 가운데가 더 짙으며, 습하면 매우 끈적이고 마르면 광택이 난다. 가장자리는 얇고 뚜렷한 홈이 있으며 능선 위에 알갱이 모양의 돌기가 있다. 갓 표피는 절반 정도까지 벗겨진다.",
+      "hymenium": "주름살은 홈파진주름살이며 약간 빽빽하고 매우 잘 부서지며, 지저분한 크림색에서 연한 노란빛을 띤다. 어린 주름살은 투명하거나 노르스름한 물방울을 분비하는데, 이것이 마르면 갈색 얼룩이 되어 오래된 주름살에는 녹슨 듯한 얼룩이 있다.",
+      "stipe": "대는 길이 4–12 cm, 굵기 1.5–4 cm로 원통형이고 단단하며, 지저분한 흰색에서 연한 가죽색이고 특히 아래쪽으로 갈색 얼룩이 있다. 처음에는 속이 차 있지만 곧 속이 비고 작은 방으로 나뉜다.",
+      "flesh": "살은 희고 단단하지만 잘 부서지며, 자르면 천천히 갈색을 띤다. 상한 기름 같은 강하고 불쾌한 냄새가 나고 나중에는 생선 냄새가 나며, 맛은 특히 주름살에서 날카롭게 맵고 쓰다.",
+      "sporePrint": "포자문은 연한 크림색이다. 포자는 거의 구형이며 7.5–10 × 6.5–9 µm이고, 크고 서로 떨어진 가시 모양의 돌기가 있다.",
+      "habitat": "활엽수와 침엽수, 특히 너도밤나무와 가문비나무와 외생균근을 형성하며, 활엽수림, 혼합림, 침엽수림의 땅 위에 흔히 큰 무리를 지어 난다. 유럽에서는 7월부터 10월까지 발생하며 8월과 9월에 가장 많다.",
+      "uses": "먹을 수 없다. 역겨운 냄새와 맵고 쓴 맛 때문에 식용에 적합하지 않으며, 많은 문헌에서 소화기 장애를 일으킬 수 있는 약한 독버섯으로 본다.",
+      "confusion": "조개무당버섯 (Russula ochroleuca)은 갓이 마른 황토노란색이고 가장자리에 강한 돌기가 없으며, 주름살은 희고 대는 오래되면 회색을 띠며 불쾌한 냄새가 없다. 식용이다. 배젖버섯 (Lactifluus volemus)은 갓이 마른 주황갈색이며 상처를 입으면 흰 젖을 많이 낸다. 이것도 생선 냄새가 나지만 훌륭한 식용버섯이다. Hebeloma crustuliniforme는 더 작고, 갓은 매끄러운 크림색에서 연한 갈색이며 주름살은 점토갈색이고 무 냄새가 나며 포자문은 갈색이다. 독버섯이다. 주름우단버섯 (Paxillus involutus)은 갓 가장자리가 안쪽으로 말리고 솜털이 있으며, 주름살은 내린주름살로 누르면 갈색으로 변하고 포자문은 갈색이다. 치명적인 독버섯이다.",
+      "notes": "깊은 홈과 돌기가 있는 가장자리를 가진 끈적한 꿀색에서 황토갈색의 갓, 물방울을 내다가 녹슨 듯한 얼룩이 생기는 주름살, 속이 비고 작은 방으로 나뉜 대, 그리고 상한 기름에서 생선 같은 강한 냄새가 함께 이 버섯을 알아보게 한다. 더 작은 가까운 근연종 몇 가지는 매우 비슷하며 주로 냄새, 예를 들어 쓴 아몬드 냄새로 구별되므로 신중한 확인이 필요하다. 유럽 기록의 대부분은 7월부터 10월 사이이며 8월과 9월에 가장 많다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Didelė, kresna ūmėdė gleivėta, medaus geltonumo ar ochrinės rudos kepurėle, kurios kraštas giliai vagotas ir gumbuotas. Jaunos lakštelės išskiria skaidrius lašelius, o vėliau pasidengia rūdžių spalvos dėmėmis. Baltas kotas greitai tampa tuščiaviduris ir kameruotas. Jos kvapas stiprus ir nemalonus, aliejiškai apkartęs, senstant tampa žuvies, o skonis aštrus ir deginantis. Dažnai auga didelėmis grupėmis lapuočių ir spygliuočių miškuose.",
+      "cap": "Kepurėlė 5–15 cm skersmens, iš pradžių beveik rutuliška, vėliau išgaubta ir galiausiai išsiskleidusi įdubusiu viduriu. Ji medaus geltonumo ar ochrinė ruda, dažnai dėmėta ir viduryje tamsesnė, drėgnu oru labai gleivėta, sausu blizgi. Kraštas plonas, stipriai vagotas ir ant briaunelių gumbuotas. Odelė nusilupa maždaug iki pusės.",
+      "hymenium": "Lakštelės išlenktai prisitvirtinusios, gana tankios ir labai trapios, nešvariai kreminės ar blyškiai gelsvos. Jaunos lakštelės išskiria skaidrius ar gelsvus lašelius, kurie išdžiūsta į rudas dėmes, todėl senesnės lakštelės būna rūdžių spalvos dėmėtos.",
+      "stipe": "Kotas 4–12 cm ilgio ir 1,5–4 cm storio, cilindriškas ir tvirtas, nešvariai baltas ar blyškiai gelsvai rusvas, rudai dėmėtas, ypač prie pagrindo. Iš pradžių tvirtas, bet greitai viduje tampa tuščiaviduris ir kameruotas.",
+      "flesh": "Trama balta, tvirta, bet trapi, perpjauta pamažu paruduoja. Ji stipriai ir nemaloniai kvepia apkartusiu aliejumi, vėliau žuvimi, o skonis aštriai deginantis ir kartus, ypač lakštelėse.",
+      "sporePrint": "Sporų milteliai blyškiai kreminiai. Sporos beveik apvalios, 7,5–10 × 6,5–9 µm, su didelėmis, atskiromis dygliuotomis karpomis.",
+      "habitat": "Sudaro ektomikorizę su lapuočiais ir spygliuočiais, ypač su buku ir egle, ir auga ant žemės lapuočių, mišriuose ir spygliuočių miškuose, dažnai didelėmis grupėmis. Europoje vaisiakūnius augina nuo liepos iki spalio, dažniausiai rugpjūtį ir rugsėjį.",
+      "uses": "Nevalgoma. Šlykštus kvapas ir aštrus, kartus skonis daro ją netinkama valgyti, o daugelis autorių ją laiko silpnai nuodinga, nes gali sukelti virškinimo sutrikimų.",
+      "confusion": "Geltonviršė ūmėdė (Russula ochroleuca) turi sausą ochriškai geltoną kepurėlę be stipriai gumbuoto krašto, baltas lakšteles, senstant pilkėjantį kotą ir neturi nemalonaus kvapo; ji valgoma. Piengrybis jautakis (Lactifluus volemus) turi oranžiškai rudą sausą kepurėlę ir pažeistas išskiria daug balto pieno; jis taip pat kvepia žuvimi, bet yra puikus valgomasis grybas. Ašarojanti jaunabudė (Hebeloma crustuliniforme) mažesnė, jos kepurėlė lygi, kreminė ar gelsvai ruda, lakštelės molio rudumo, kvapas ridikų, sporų milteliai rudi; ji nuodinga. Pilkoji meškutė (Paxillus involutus) turi įriestą, veltinį kepurėlės kraštą, nubėgančias lakšteles, kurios paspaustos paruduoja, ir rudus sporų miltelius; ji mirtinai nuodinga.",
+      "notes": "Gleivėta medaus geltonumo ar ochrinė ruda kepurėlė giliai vagotu, gumbuotu kraštu, ašarojančios ir vėliau rūdžių spalvos dėmėtos lakštelės, tuščiaviduris kameruotas kotas ir stiprus aliejiškai apkartęs ar žuvies kvapas kartu leidžia ją atpažinti. Kelios mažesnės artimos giminaitės labai panašios ir skiriasi daugiausia kvapu, pavyzdžiui, karčiųjų migdolų, todėl būtinas atidus patikrinimas. Dauguma Europos radinių būna nuo liepos iki spalio, gausiausia rugpjūtį ir rugsėjį.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://lt.wikipedia.org/wiki/Dvokian%C4%8Dioji_%C5%ABm%C4%97d%C4%97"
+      ],
+      "label": "dvokioji ūmėdė"
+    },
+    "lv": {
+      "description": "Liela, drukna bērzlape ar gļotainu, medus dzeltenu līdz okera brūnu cepurīti, kuras mala ir dziļi rievota un kunkuļaina. Jaunās lapiņas izdala dzidrus pilienus, vēlāk kļūst rūsgani plankumainas. Baltais kātiņš drīz kļūst dobs un kamerains. Tai ir spēcīga, nepatīkama eļļaini sasmakusi smarža, kas ar vecumu kļūst zivīga, un ass, dedzinoša garša. Bieži aug lielās grupās lapu koku un skujkoku mežos.",
+      "cap": "Cepurīte ir 5–15 cm diametrā, sākumā gandrīz lodveida, tad izliekta un beigās izplesta ar iedobu vidu. Tā ir medus dzeltena līdz okera brūna, bieži plankumaina un vidū tumšāka, mitrā laikā ļoti gļotaina, sausā spīdīga. Mala ir plāna, stipri rievota un uz ribām kunkuļaina. Virsmiziņa nolobās aptuveni līdz pusei.",
+      "hymenium": "Lapiņas ir izrobotas, diezgan biezas un ļoti trauslas, netīri krēmkrāsas līdz bāli dzeltenīgas. Jaunās lapiņas izdala dzidrus vai dzeltenīgus pilienus, kas izžūst brūnos plankumos, tāpēc vecākas lapiņas ir rūsgani plankumainas.",
+      "stipe": "Kātiņš ir 4–12 cm garš un 1,5–4 cm resns, cilindrisks un drukns, netīri balts līdz bāli iedzeltenbrūns, brūni plankumains, īpaši pie pamatnes. Sākumā tas ir stingrs, bet drīz iekšpusē kļūst dobs un kamerains.",
+      "flesh": "Mīkstums ir balts, stingrs, bet trausls, griezumā lēnām kļūst brūngans. Tas smaržo spēcīgi un nepatīkami pēc sasmakušas eļļas, vēlāk pēc zivīm, un garša ir asi dedzinoša un rūgta, īpaši lapiņās.",
+      "sporePrint": "Sporu nospiedums ir bāli krēmkrāsas. Sporas ir gandrīz apaļas, 7,5–10 × 6,5–9 µm, ar lielām, atsevišķām dzeloņainām kārpiņām.",
+      "habitat": "Veido ektomikorizu ar lapu kokiem un skujkokiem, īpaši ar dižskābardi un egli, un aug uz zemes lapu koku, jauktos un skujkoku mežos, bieži lielās grupās. Eiropā augļķermeņus veido no jūlija līdz oktobrim, visbiežāk augustā un septembrī.",
+      "uses": "Neēdama. Pretīgā smarža un asā, rūgtā garša padara to nederīgu ēšanai, un daudzi autori to uzskata par viegli indīgu, jo tā var izraisīt gremošanas traucējumus.",
+      "confusion": "Okerdzeltenā bērzlape (Russula ochroleuca) ir ar sausu okera dzeltenu cepurīti bez stipri kunkuļainas malas, baltām lapiņām, ar vecumu pelēkojošu kātiņu un bez nepatīkamas smaržas; tā ir ēdama. Saldā krimilde (Lactifluus volemus) ir ar oranžbrūnu sausu cepurīti un, ievainota, izdala daudz baltas pienainās sulas; arī tā smaržo pēc zivīm, taču ir lieliska ēdamā sēne. Parastā bārkstmale (Hebeloma crustuliniforme) ir mazāka, ar gludu krēmkrāsas līdz gaiši brūnu cepurīti, māla brūnām lapiņām, redīsu smaržu un brūnu sporu nospiedumu; tā ir indīga. Kailā mietene (Paxillus involutus) ir ar ieritinātu, filcainu cepurītes malu, nolaidenām lapiņām, kas spiežot kļūst brūnas, un brūnu sporu nospiedumu; tā ir nāvējoši indīga.",
+      "notes": "Gļotainā medus dzeltenā līdz okera brūnā cepurīte ar dziļi rievotu, kunkuļainu malu, asarojošās un vēlāk rūsgani plankumainās lapiņas, dobais kamerainais kātiņš un spēcīgā eļļaini sasmakusī līdz zivīgā smarža kopā ļauj to atpazīt. Vairākas mazākas tuvas radinieces ir ļoti līdzīgas un atšķiras galvenokārt ar smaržu, piemēram, pēc rūgtajām mandelēm, tāpēc nepieciešama rūpīga pārbaude. Lielākā daļa Eiropas atradņu ir no jūlija līdz oktobrim, ar maksimumu augustā un septembrī.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+      ],
+      "label": "smirdīgā bērzlape"
+    },
+    "nl": {
+      "description": "Een grote, stevige russula met een slijmerige, honinggele tot okerbruine hoed waarvan de rand diep gegroefd en knobbelig is. Jonge plaatjes scheiden heldere druppeltjes af en worden later roestvlekkig. De witte steel wordt al snel hol en gekamerd. Hij ruikt sterk en onaangenaam olieachtig-ranzig, later naar vis, en smaakt scherp en brandend. Hij groeit vaak in grote groepen in loof- en naaldbossen.",
+      "cap": "De hoed is 5–15 cm breed, eerst bijna bolvormig, dan gewelfd en ten slotte uitgespreid met een ingedeukt midden. Hij is honinggeel tot okerbruin, vaak vlekkerig en in het midden donkerder, bij vochtig weer zeer slijmerig en droog glanzend. De rand is dun, sterk gegroefd en knobbelig op de ribbels. De hoedhuid is tot ongeveer halverwege af te trekken.",
+      "hymenium": "De plaatjes zijn uitgebocht aangehecht, vrij dicht en zeer breekbaar, vuil crèmekleurig tot bleek geelachtig. Jonge plaatjes scheiden heldere of geelachtige druppeltjes af die opdrogen tot bruine vlekken, zodat oudere plaatjes roestvlekkig zijn.",
+      "stipe": "De steel is 4–12 cm lang en 1,5–4 cm dik, cilindrisch en stevig, vuilwit tot bleek leerkleurig en bruin gevlekt, vooral naar de voet toe. Eerst is hij vast, maar al snel wordt hij van binnen hol en gekamerd.",
+      "flesh": "Het vlees is wit, stevig maar breekbaar en wordt op de snede langzaam bruinig. Het ruikt sterk en onaangenaam olieachtig-ranzig, later naar vis, en smaakt scherp brandend en bitter, vooral in de plaatjes.",
+      "sporePrint": "De sporenprint is bleek crème. De sporen zijn bijna rond, 7,5–10 × 6,5–9 µm, met grote, losstaande stekelige wratten.",
+      "habitat": "Hij vormt ectomycorrhiza met loof- en naaldbomen, vooral beuk en spar, en groeit op de grond in loof-, gemengde en naaldbossen, vaak in grote groepen. In Europa vormt hij vruchtlichamen van juli tot oktober, het vaakst in augustus en september.",
+      "uses": "Oneetbaar. De weerzinwekkende geur en de scherpe, bittere smaak maken hem ongeschikt om te eten, en veel auteurs beschouwen hem als licht giftig omdat hij maag-darmklachten kan veroorzaken.",
+      "confusion": "Geelwitte russula (Russula ochroleuca) heeft een droge okergele hoed zonder sterk knobbelige rand, witte plaatjes, een steel die met de leeftijd vergrijst en geen onaangename geur; hij is eetbaar. Vissige melkzwam (Lactifluus volemus) heeft een oranjebruine droge hoed en geeft bij beschadiging overvloedig witte melk af; hij ruikt ook naar vis, maar is een uitstekende eetbare soort. Radijsvaalhoed (Hebeloma crustuliniforme) is kleiner, heeft een gladde crème tot lichtbruine hoed, kleibruine plaatjes, een radijsgeur en een bruine sporenprint; hij is giftig. Gewone krulzoom (Paxillus involutus) heeft een ingerolde, viltige hoedrand, aflopende plaatjes die bij druk bruin worden en een bruine sporenprint; hij is dodelijk giftig.",
+      "notes": "De slijmerige honinggele tot okerbruine hoed met een diep gegroefde, knobbelige rand, de tranende en daarna roestvlekkige plaatjes, de holle, gekamerde steel en de sterke olieachtig-ranzige tot visachtige geur maken hem samen herkenbaar. Enkele kleinere naaste verwanten lijken er sterk op en verschillen vooral in geur, bijvoorbeeld naar bittere amandelen, dus zorgvuldige controle is nodig. De meeste Europese waarnemingen vallen tussen juli en oktober, met een piek in augustus en september.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Stinkende_russula",
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "stinkende russula"
+    },
+    "no": {
+      "description": "En stor, kraftig kremle med slimete, honninggul til okerbrun hatt der kanten er dypt furet og knudrete. Unge skiver skiller ut klare dråper og blir senere rustflekkete. Den hvite stilken blir snart hul og kamret. Den har en sterk, ubehagelig oljeaktig-harsk lukt som med alderen blir fiskeaktig, og en skarp, brennende smak. Den vokser ofte i store grupper i løv- og barskog.",
+      "cap": "Hatten er 5–15 cm bred, først nesten kuleformet, så hvelvet og til slutt utbredt med nedsenket midte. Den er honninggul til okerbrun, ofte flekkete og mørkere i midten, svært slimete i fuktig vær og blank når den er tørr. Kanten er tynn, kraftig furet og knudrete på ribbene. Hatthuden kan trekkes av til omtrent halvveis.",
+      "hymenium": "Skivene er utbuktet festet, ganske tette og svært skjøre, skitten kremfargede til blekt gulaktige. Unge skiver skiller ut klare eller gulaktige dråper som tørker inn til brune flekker, så eldre skiver er rustflekkete.",
+      "stipe": "Stilken er 4–12 cm lang og 1,5–4 cm tykk, sylindrisk og kraftig, skitten hvit til blekt lærfarget og brunflekket, særlig mot basis. Den er først fast, men blir snart hul og kamret innvendig.",
+      "flesh": "Kjøttet er hvitt, fast men skjørt og blir langsomt brunlig i snitt. Det lukter sterkt og ubehagelig oljeaktig-harskt, senere av fisk, og smaker skarpt brennende og bittert, særlig i skivene.",
+      "sporePrint": "Sporefellingen er blekt kremfarget. Sporene er nesten runde, 7,5–10 × 6,5–9 µm, med store, isolerte piggete vorter.",
+      "habitat": "Den danner ektomykorrhiza med løv- og bartrær, særlig bøk og gran, og vokser på bakken i løv-, bland- og barskog, ofte i store grupper. I Europa danner den fruktlegemer fra juli til oktober, oftest i august og september.",
+      "uses": "Uspiselig. Den motbydelige lukten og den skarpe, bitre smaken gjør den uegnet som mat, og mange forfattere regner den som svakt giftig fordi den kan gi mage-tarmplager.",
+      "confusion": "Skarp gulkremle (Russula ochroleuca) har en tørr okergul hatt uten sterkt knudrete kant, hvite skiver, en stilk som gråner med alderen og ingen ubehagelig lukt; den er spiselig. Mandelriske (Lactifluus volemus) har en oransjebrun, tørr hatt og gir rikelig hvit melkesaft når den skades; den lukter også fisk, men er en utmerket matsopp. Tårereddiksopp (Hebeloma crustuliniforme) er mindre, har en glatt krem til lysebrun hatt, leirbrune skiver, reddiklukt og brun sporefelling; den er giftig. Pluggsopp (Paxillus involutus) har en innrullet, filtet hattkant, nedløpende skiver som blir brune ved trykk og brun sporefelling; den er dødelig giftig.",
+      "notes": "Den slimete honninggule til okerbrune hatten med dypt furet, knudrete kant, de tårende og siden rustflekkete skivene, den hule, kamrede stilken og den sterke oljeaktig-harske til fiskeaktige lukten kjennetegner den til sammen. Flere mindre nære slektninger ligner svært og skiller seg mest på lukten, for eksempel av bittermandel, så nøye kontroll er nødvendig. De fleste europeiske funn gjøres mellom juli og oktober, med en topp i august og september.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/2551447/vernacularNames",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "stankkremle"
+    },
+    "pl": {
+      "description": "Duży, krępy gołąbek o śliskim, miodowożółtym do ochrowobrązowego kapeluszu, którego brzeg jest głęboko bruzdowany i guzkowaty. Młode blaszki wydzielają przejrzyste krople, a później pokrywają się rdzawymi plamami. Biały trzon szybko staje się pusty i komorowaty. Ma silny, nieprzyjemny, oleisto-zjełczały zapach, który z wiekiem staje się rybi, oraz ostry, piekący smak. Często rośnie w dużych grupach w lasach liściastych i iglastych.",
+      "cap": "Kapelusz ma średnicę 5–15 cm, początkowo jest prawie kulisty, potem wypukły, a w końcu rozpostarty z wklęsłym środkiem. Jest miodowożółty do ochrowobrązowego, często plamisty i ciemniejszy w środku, w wilgoci bardzo śliski, a w suchości błyszczący. Brzeg jest cienki, silnie bruzdowany, z guzkami na żeberkach. Skórka daje się ściągnąć mniej więcej do połowy.",
+      "hymenium": "Blaszki są wycięte, dość gęste i bardzo kruche, brudnokremowe do bladożółtawych. Młode blaszki wydzielają przejrzyste lub żółtawe krople, które zasychają w brązowe plamy, dlatego starsze blaszki są rdzawo plamiste.",
+      "stipe": "Trzon ma 4–12 cm długości i 1,5–4 cm grubości, jest walcowaty i krępy, brudnobiały do bladopłowego, z brązowymi plamami, zwłaszcza ku podstawie. Początkowo jest twardy, ale szybko staje się wewnątrz pusty i komorowaty.",
+      "flesh": "Miąższ jest biały, twardy, lecz kruchy, a na przekroju powoli brązowieje. Pachnie silnie i nieprzyjemnie oleisto-zjełczale, później rybio, a w smaku jest ostro piekący i gorzki, zwłaszcza w blaszkach.",
+      "sporePrint": "Wysyp zarodników jest bladokremowy. Zarodniki są prawie kuliste, 7,5–10 × 6,5–9 µm, z dużymi, izolowanymi kolczastymi brodawkami.",
+      "habitat": "Tworzy ektomikoryzę z drzewami liściastymi i iglastymi, zwłaszcza z bukiem i świerkiem, i rośnie na ziemi w lasach liściastych, mieszanych i iglastych, często w dużych grupach. W Europie owocnikuje od lipca do października, najczęściej w sierpniu i wrześniu.",
+      "uses": "Niejadalny. Odrażający zapach i piekący, gorzki smak sprawiają, że nie nadaje się do jedzenia, a wielu autorów uważa go za lekko trujący, wywołujący dolegliwości żołądkowe.",
+      "confusion": "Gołąbek brudnożółty (Russula ochroleuca) ma suchy ochrowożółty kapelusz bez silnie guzkowatego brzegu, białe blaszki, trzon szarzejący z wiekiem i nie ma przykrego zapachu; jest jadalny. Mleczajowiec smaczny (Lactifluus volemus) ma pomarańczowobrązowy suchy kapelusz i po uszkodzeniu wydziela obfite białe mleczko; także pachnie rybą, ale jest cenionym grzybem jadalnym. Włośnianka rosista (Hebeloma crustuliniforme) jest mniejsza, ma gładki kremowy do płowego kapelusz, gliniastobrązowe blaszki, rzodkiewkowy zapach i brązowy wysyp zarodników; jest trująca. Krowiak podwinięty (Paxillus involutus) ma podwinięty, filcowaty brzeg kapelusza, zbiegające blaszki brązowiejące po uciśnięciu i brązowy wysyp zarodników; jest śmiertelnie trujący.",
+      "notes": "Śliski, miodowożółty do ochrowobrązowego kapelusz z głęboko bruzdowanym, guzkowatym brzegiem, łzawiące, a potem rdzawo plamiste blaszki, pusty komorowaty trzon oraz silny oleisto-zjełczały do rybiego zapach razem pozwalają go rozpoznać. Kilku mniejszych bliskich krewnych wygląda bardzo podobnie i różni się głównie zapachem, na przykład gorzkich migdałów, dlatego konieczne jest staranne sprawdzenie. Większość europejskich notowań przypada na okres od lipca do października, z maksimum w sierpniu i wrześniu.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Go%C5%82%C4%85bek_%C5%9Bmierdz%C4%85cy",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "gołąbek śmierdzący"
+    },
+    "pt": {
+      "description": "Uma russula grande e robusta, com chapéu viscoso, de amarelo-mel a castanho-ocre, cuja margem é profundamente sulcada e tuberculada. As lâminas jovens exsudam gotículas límpidas e mais tarde ficam manchadas de ferrugem. O pé branco depressa se torna oco e cavernoso. Tem um cheiro forte e desagradável, oleoso e rançoso, que com a idade passa a lembrar peixe, e um sabor acre e ardente. Cresce muitas vezes em grandes grupos em bosques de folhosas e de coníferas.",
+      "cap": "O chapéu mede 5–15 cm de diâmetro; de início é quase esférico, depois convexo e por fim aplanado com o centro deprimido. É amarelo-mel a castanho-ocre, muitas vezes manchado e mais escuro no centro, muito viscoso com humidade e brilhante quando seco. A margem é fina, fortemente sulcada e tuberculada sobre as nervuras. A cutícula destaca-se até cerca de metade do raio.",
+      "hymenium": "As lâminas são chanfradas, bastante apertadas e muito quebradiças, creme-sujo a amarelado-pálido. As lâminas jovens exsudam gotículas límpidas ou amareladas que secam em manchas castanhas, pelo que as lâminas velhas ficam manchadas de ferrugem.",
+      "stipe": "O pé mede 4–12 cm de comprimento e 1,5–4 cm de espessura; é cilíndrico e robusto, branco-sujo a camurça-pálido, com manchas castanhas sobretudo junto à base. De início é firme, mas depressa fica oco e cavernoso por dentro.",
+      "flesh": "A carne é branca, firme mas quebradiça, e acastanha lentamente ao corte. Cheira forte e desagradavelmente a óleo rançoso, depois a peixe, e o sabor é acre, ardente e amargo, sobretudo nas lâminas.",
+      "sporePrint": "A esporada é creme-pálido. Os esporos são quase redondos, 7,5–10 × 6,5–9 µm, com grandes verrugas espinhosas isoladas.",
+      "habitat": "Forma ectomicorrizas com folhosas e coníferas, sobretudo faia e espruce, e cresce no solo em bosques de folhosas, mistos e de coníferas, muitas vezes em grandes grupos. Na Europa frutifica de julho a outubro, mais frequentemente em agosto e setembro.",
+      "uses": "Não comestível. O cheiro repugnante e o sabor acre e amargo tornam-na imprópria para comer, e muitos autores consideram-na ligeiramente tóxica, podendo causar perturbações digestivas.",
+      "confusion": "Russula ochroleuca tem o chapéu seco, amarelo-ocre, sem margem fortemente tuberculada, lâminas brancas, um pé que acinzenta com a idade e nenhum cheiro desagradável; é comestível. Lactifluus volemus tem o chapéu seco, castanho-alaranjado, e liberta abundante látex branco quando ferido; também cheira a peixe, mas é um excelente comestível. Hebeloma crustuliniforme é mais pequeno, com chapéu liso de creme a bege, lâminas castanho-argila, cheiro a rabanete e esporada castanha; é tóxico. Paxillus involutus tem a margem enrolada e feltrada, lâminas decorrentes que acastanham ao toque e esporada castanha; é mortal.",
+      "notes": "O chapéu viscoso, de amarelo-mel a castanho-ocre, com margem profundamente sulcada e tuberculada, as lâminas que gotejam e depois ficam manchadas de ferrugem, o pé oco e cavernoso e o forte cheiro oleoso e rançoso a peixe identificam-na em conjunto. Várias parentes próximas mais pequenas são muito semelhantes e diferem sobretudo no cheiro, por exemplo a amêndoa amarga, pelo que é necessária uma verificação cuidadosa. A maioria dos registos europeus situa-se entre julho e outubro, com um pico em agosto e setembro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mare și îndesată din genul Russula, cu pălăria vâscoasă, de la galben-miere la brun-ocru, a cărei margine este adânc canelată și tuberculată. Lamelele tinere elimină picături limpezi, iar mai târziu devin pătate ca de rugină. Piciorul alb devine curând gol și cavernos. Are un miros puternic și neplăcut, uleios-râncezit, care la maturitate devine de pește, și un gust acru și iute. Crește adesea în grupuri mari în pădurile de foioase și de conifere.",
+      "cap": "Pălăria are 5–15 cm în diametru; la început este aproape sferică, apoi convexă și în cele din urmă întinsă, cu centrul adâncit. Este galben-miere până la brun-ocru, adesea pătată și mai închisă la centru, foarte vâscoasă pe vreme umedă și lucioasă pe vreme uscată. Marginea este subțire, puternic canelată și tuberculată pe coaste. Cuticula se desprinde până la aproximativ jumătatea razei.",
+      "hymenium": "Lamelele sunt scobite, destul de dese și foarte casante, crem murdar până la gălbui pal. Lamelele tinere elimină picături limpezi sau gălbui care se usucă în pete brune, astfel că lamelele bătrâne sunt pătate ca de rugină.",
+      "stipe": "Piciorul are 4–12 cm lungime și 1,5–4 cm grosime, este cilindric și robust, alb murdar până la bej pal, pătat cu brun mai ales spre bază. La început este plin, dar curând devine gol și cavernos în interior.",
+      "flesh": "Carnea este albă, fermă, dar casantă, și se brunifică încet în secțiune. Miroase puternic și neplăcut a ulei râncezit, mai târziu a pește, iar gustul este acru, iute și amar, mai ales în lamele.",
+      "sporePrint": "Sporeea este crem pal. Sporii sunt aproape rotunzi, 7,5–10 × 6,5–9 µm, cu negi mari, spinoși, izolați.",
+      "habitat": "Formează ectomicoriză cu foioase și conifere, mai ales cu fagul și molidul, și crește pe sol în păduri de foioase, amestecate și de conifere, adesea în grupuri mari. În Europa fructifică din iulie până în octombrie, cel mai des în august și septembrie.",
+      "uses": "Necomestibilă. Mirosul respingător și gustul iute și amar o fac nepotrivită pentru consum, iar mulți autori o consideră ușor toxică, putând provoca tulburări digestive.",
+      "confusion": "Oița galbenă (Russula ochroleuca) are pălăria uscată, galben-ocru, fără margine puternic tuberculată, lamele albe, un picior care devine cenușiu cu vârsta și niciun miros neplăcut; este comestibilă. Lăptuca dulce (Lactifluus volemus) are pălăria uscată, brun-portocalie, și eliberează lapte alb abundent la rănire; și ea miroase a pește, dar este o ciupercă comestibilă excelentă. Ciuperca plângătoare (Hebeloma crustuliniforme) este mai mică, are pălăria netedă, crem până la bej, lamele brun-argilă, miros de ridiche și sporee brună; este otrăvitoare. Buretele porcesc (Paxillus involutus) are marginea pălăriei răsfrântă și pâsloasă, lamele decurente care se brunifică la apăsare și sporee brună; este mortal.",
+      "notes": "Pălăria vâscoasă, galben-miere până la brun-ocru, cu margine adânc canelată și tuberculată, lamelele care lăcrimează și apoi se pătează ca de rugină, piciorul gol și cavernos și mirosul puternic uleios-râncezit până la pește o identifică împreună. Mai multe rude apropiate mai mici seamănă foarte mult și diferă mai ales prin miros, de exemplu de migdale amare, de aceea este necesară o verificare atentă. Majoritatea înregistrărilor europene se situează între iulie și octombrie, cu un vârf în august și septembrie.",
+      "names": [],
+      "sourceUrls": [
+        "https://ro.wikipedia.org/wiki/Russula_foetens",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "vinețică puturoasă"
+    },
+    "ru": {
+      "description": "Крупная, плотная сыроежка со слизистой, медово-жёлтой или охристо-бурой шляпкой, край которой глубоко бороздчатый и бугорчатый. Молодые пластинки выделяют прозрачные капли, а позже покрываются ржавыми пятнами. Белая ножка вскоре становится полой и ячеистой. У гриба сильный неприятный маслянисто-прогорклый запах, с возрастом становящийся рыбным, и острый жгучий вкус. Часто растёт большими группами в лиственных и хвойных лесах.",
+      "cap": "Шляпка 5–15 см в диаметре, сначала почти шаровидная, затем выпуклая и в конце распростёртая с вдавленным центром. Она медово-жёлтая или охристо-бурая, часто пятнистая и в центре темнее, во влажную погоду очень слизистая, в сухую блестящая. Край тонкий, сильно бороздчатый и бугорчатый на рёбрах. Кожица снимается примерно до середины.",
+      "hymenium": "Пластинки выемчато-приросшие, довольно частые и очень ломкие, грязно-кремовые или бледно-желтоватые. Молодые пластинки выделяют прозрачные или желтоватые капли, которые засыхают бурыми пятнами, поэтому старые пластинки покрыты ржавыми пятнами.",
+      "stipe": "Ножка 4–12 см длиной и 1,5–4 см толщиной, цилиндрическая и плотная, грязно-белая или бледно-кожистая, с бурыми пятнами, особенно у основания. Сначала она плотная, но вскоре внутри становится полой и ячеистой.",
+      "flesh": "Мякоть белая, плотная, но ломкая, на срезе медленно буреет. Она сильно и неприятно пахнет прогорклым маслом, позже рыбой, а вкус остро жгучий и горький, особенно в пластинках.",
+      "sporePrint": "Споровый порошок бледно-кремовый. Споры почти округлые, 7,5–10 × 6,5–9 мкм, с крупными изолированными шиповатыми бородавками.",
+      "habitat": "Образует эктомикоризу с лиственными и хвойными деревьями, особенно с буком и елью, и растёт на почве в лиственных, смешанных и хвойных лесах, часто большими группами. В Европе плодоносит с июля по октябрь, чаще всего в августе и сентябре.",
+      "uses": "Несъедобен. Отвратительный запах и жгучий горький вкус делают его непригодным в пищу, и многие авторы считают его слабоядовитым, вызывающим расстройства пищеварения.",
+      "confusion": "Сыроежка охристая (Russula ochroleuca) имеет сухую охристо-жёлтую шляпку без сильно бугорчатого края, белые пластинки, ножку, сереющую с возрастом, и не имеет неприятного запаха; она съедобна. Груздь красно-коричневый (Lactifluus volemus) имеет оранжево-бурую сухую шляпку и при повреждении выделяет обильный белый млечный сок; он тоже пахнет рыбой, но является отличным съедобным грибом. Гебелома клейкая (Hebeloma crustuliniforme) мельче, у неё гладкая кремовая или светло-бурая шляпка, глинисто-бурые пластинки, запах редьки и бурый споровый порошок; она ядовита. Свинушка тонкая (Paxillus involutus) имеет подвёрнутый войлочный край шляпки, нисходящие пластинки, буреющие при нажатии, и бурый споровый порошок; она смертельно ядовита.",
+      "notes": "Слизистая медово-жёлтая или охристо-бурая шляпка с глубоко бороздчатым бугорчатым краем, «плачущие», а затем ржаво-пятнистые пластинки, полая ячеистая ножка и сильный маслянисто-прогорклый или рыбный запах вместе позволяют его узнать. Несколько более мелких близких родственников очень похожи и отличаются в основном запахом, например горького миндаля, поэтому нужна тщательная проверка. Большинство европейских находок приходится на период с июля по октябрь, с пиком в августе и сентябре.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D1%83%D0%B9",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "валуй"
+    },
+    "sk": {
+      "description": "Veľká, statná plávka so slizkým, medovožltým až okrovohnedým klobúkom, ktorého okraj je hlboko ryhovaný a hrboľatý. Mladé lupene ronia číre kvapky a neskôr sú hrdzavo škvrnité. Biely hlúbik sa čoskoro stáva dutým a komôrkovitým. Má silný, nepríjemný olejovito zatuchnutý pach, ktorý vekom prechádza do rybieho, a ostrú, pálivú chuť. Často rastie vo veľkých skupinách v listnatých aj ihličnatých lesoch.",
+      "cap": "Klobúk má priemer 5–15 cm, spočiatku je takmer guľovitý, potom vypuklý a napokon rozložený s vhĺbeným stredom. Je medovožltý až okrovohnedý, často škvrnitý a v strede tmavší, za vlhka veľmi slizký a za sucha lesklý. Okraj je tenký, silno ryhovaný a na rebrách hrboľatý. Pokožka sa dá stiahnuť zhruba do polovice.",
+      "hymenium": "Lupene sú voľne pripojené, dosť husté a veľmi krehké, špinavo krémové až svetlo žltkasté. Mladé lupene ronia číre alebo žltkasté kvapky, ktoré zasychajú na hnedé škvrny, takže staršie lupene sú hrdzavo škvrnité.",
+      "stipe": "Hlúbik je 4–12 cm dlhý a 1,5–4 cm hrubý, valcovitý a zavalitý, špinavo biely až svetlo žltohnedý, hnedo škvrnitý, najmä k báze. Spočiatku je pevný, ale čoskoro je vnútri dutý a komôrkovitý.",
+      "flesh": "Dužina je biela, pevná, ale krehká, a na reze pomaly hnedne. Páchne silno a nepríjemne olejovito zatuchnuto, neskôr rybacinou, a chutí ostro pálivo a horko, najmä v lupeňoch.",
+      "sporePrint": "Výtrusný prach je svetlo krémový. Výtrusy sú takmer guľovité, 7,5–10 × 6,5–9 µm, s veľkými izolovanými ostnitými bradavkami.",
+      "habitat": "Tvorí ektomykorízu s listnatými aj ihličnatými stromami, najmä s bukom a smrekom, a rastie na zemi v listnatých, zmiešaných aj ihličnatých lesoch, často vo veľkých skupinách. V Európe plodí od júla do októbra, najčastejšie v auguste a septembri.",
+      "uses": "Nejedlá. Odporný pach a pálivá, horká chuť ju robia nepoživateľnou a mnohí autori ju považujú za mierne jedovatú, spôsobujúcu žalúdočné ťažkosti.",
+      "confusion": "Plávka hlinovožltá (Russula ochroleuca) má suchý okrovožltý klobúk bez silno hrboľatého okraja, biele lupene, hlúbik, ktorý vekom sivne, a nemá odporný pach; je jedlá. Rýdzik surovičkový (Lactifluus volemus) má oranžovohnedý suchý klobúk a po poranení roní hojné biele mlieko; tiež páchne rybacinou, ale je to výborný jedlý druh. Slzivka obyčajná (Hebeloma crustuliniforme) je menšia, má hladký krémový až žltohnedý klobúk, hlinitohnedé lupene, reďkovkový pach a hnedý výtrusný prach; je jedovatá. Čechračka podvinutá (Paxillus involutus) má podvinutý plstnatý okraj klobúka, zbiehavé lupene, ktoré na otlačených miestach hnednú, a hnedý výtrusný prach; je smrteľne jedovatá.",
+      "notes": "Slizký medovožltý až okrovohnedý klobúk s hlboko ryhovaným hrboľatým okrajom, slziace a potom hrdzavo škvrnité lupene, dutý komôrkovitý hlúbik a silný olejovito zatuchnutý až rybí pach ju spolu určujú. Niekoľko menších blízkych príbuzných vyzerá veľmi podobne a líši sa hlavne pachom, napríklad po horkých mandliach, preto je potrebné starostlivé overenie. Väčšina európskych nálezov spadá do obdobia od júla do októbra s vrcholom v auguste a septembri.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Russula-foetens/plavka-smradlava/holubinka-smrduta/ID468",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "plávka smradľavá"
+    },
+    "sl": {
+      "description": "Velika, čokata golobica s sluzastim, medeno rumenim do okrasto rjavim klobukom, katerega rob je globoko nažlebljen in grbičast. Mladi lističi izločajo bistre kapljice, pozneje pa so rjasto pegasti. Beli bet kmalu postane votel in prekatast. Ima močan, neprijeten oljnato žarek vonj, ki s starostjo postane ribji, in oster, pekoč okus. Pogosto raste v velikih skupinah v listnatih in iglastih gozdovih.",
+      "cap": "Klobuk meri 5–15 cm v premeru, sprva je skoraj kroglast, nato izbočen in nazadnje razprostrt z vdrtim središčem. Je medeno rumen do okrasto rjav, pogosto lisast in v sredini temnejši, v vlažnem zelo sluzast, v suhem pa svetleč. Rob je tanek, močno nažlebljen in na rebrih grbičast. Kožica se lupi do približno polovice.",
+      "hymenium": "Lističi so izrezani, precej gosti in zelo krhki, umazano kremasti do bledo rumenkasti. Mladi lističi izločajo bistre ali rumenkaste kapljice, ki se posušijo v rjave pege, zato so starejši lističi rjasto pegasti.",
+      "stipe": "Bet je dolg 4–12 cm in debel 1,5–4 cm, valjast in čokat, umazano bel do bledo okrast, rjavo pegast, zlasti proti dnu. Sprva je čvrst, a kmalu postane v notranjosti votel in prekatast.",
+      "flesh": "Meso je belo, čvrsto, a krhko, in na prerezu počasi porjavi. Diši močno in neprijetno oljnato žarko, pozneje po ribah, okus pa je ostro pekoč in grenek, zlasti v lističih.",
+      "sporePrint": "Trosni prah je bledo kremast. Trosi so skoraj okrogli, 7,5–10 × 6,5–9 µm, z velikimi, posamičnimi bodičastimi bradavicami.",
+      "habitat": "Tvori ektomikorizo z listavci in iglavci, zlasti z bukvijo in smreko, in raste na tleh v listnatih, mešanih in iglastih gozdovih, pogosto v velikih skupinah. V Evropi plodi od julija do oktobra, najpogosteje avgusta in septembra.",
+      "uses": "Neužitna. Zaradi odvratnega vonja in pekočega, grenkega okusa ni primerna za jed, mnogi avtorji pa jo imajo za rahlo strupeno, saj povzroča prebavne težave.",
+      "confusion": "Okrasta golobica (Russula ochroleuca) ima suh okrasto rumen klobuk brez močno grbičastega roba, bele lističe, bet, ki s starostjo posivi, in nima neprijetnega vonja; je užitna. Sočni mlečnik (Lactifluus volemus) ima oranžno rjav suh klobuk in ob poškodbi izloča obilno belo mleko; tudi diši po ribah, a je odlična užitna vrsta. Hebeloma crustuliniforme je manjša, ima gladek kremast do rjavkast klobuk, ilovnato rjave lističe, vonj po redkvici in rjav trosni prah; je strupena. Navadna podvihanka (Paxillus involutus) ima podvihan, puhast rob klobuka, zajedave lističe, ki ob pritisku porjavijo, in rjav trosni prah; je smrtno strupena.",
+      "notes": "Sluzast medeno rumen do okrasto rjav klobuk z globoko nažlebljenim, grbičastim robom, solzeči in nato rjasto pegasti lističi, votel prekatast bet ter močan oljnato žarek do ribji vonj jo skupaj zanesljivo določajo. Več manjših bližnjih sorodnic je zelo podobnih in se ločijo predvsem po vonju, na primer po grenkih mandljih, zato je potrebno skrbno preverjanje. Večina evropskih najdb je med julijem in oktobrom, z vrhuncem avgusta in septembra.",
+      "names": [],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Smrdljiva_golobica",
+        "https://www.gobe.si/Gobe/RussulaFoetens"
+      ],
+      "label": "smrdljiva golobica"
+    },
+    "sr": {
+      "description": "Велика, здепаста гљива из рода Russula са слузавим, медено жутим до окер смеђим шеширом чији је обод дубоко избраздан и квргав. Млади листићи луче бистре капљице, а касније постају рђасто пегави. Бела дршка убрзо постаје шупља и коморна. Има јак, непријатан уљасто ужегао мирис који старењем постаје рибљи и оштар, љут укус. Често расте у великим групама у листопадним и четинарским шумама.",
+      "cap": "Шешир је пречника 5–15 cm, у почетку готово лоптаст, затим испупчен и најзад раширен са удубљеним средиштем. Медено је жут до окер смеђ, често мрљав и у средини тамнији, по влажном веома слузав, а по сувом сјајан. Обод је танак, јако избраздан и квргав на ребрима. Кожица се љушти отприлике до половине.",
+      "hymenium": "Листићи су урезани, прилично густи и веома крхки, прљаво крем до бледо жућкасти. Млади листићи луче бистре или жућкасте капљице које се суше у смеђе мрље, па су старији листићи рђасто пегави.",
+      "stipe": "Дршка је дуга 4–12 cm и дебела 1,5–4 cm, ваљкаста и здепаста, прљаво бела до бледо окер, смеђе пегава, нарочито према дну. У почетку је чврста, али убрзо изнутра постаје шупља и коморна.",
+      "flesh": "Месо је бело, чврсто, али крхко, и на пресеку полако посмеђи. Мирише јако и непријатно уљасто ужегло, касније на рибу, а укус је оштро љут и горак, нарочито у листићима.",
+      "sporePrint": "Отисак спора је бледо крем. Споре су готово округле, 7,5–10 × 6,5–9 µm, са великим, одвојеним бодљикавим брадавицама.",
+      "habitat": "Гради ектомикоризу са листопадним и четинарским дрвећем, нарочито са буквом и смрчом, и расте на тлу у листопадним, мешовитим и четинарским шумама, често у великим групама. У Европи плоди од јула до октобра, најчешће у августу и септембру.",
+      "uses": "Нејестива. Одвратан мирис и љут, горак укус чине је нејестивом, а многи аутори је сматрају благо отровном јер изазива стомачне тегобе.",
+      "confusion": "Russula ochroleuca има сув окер жут шешир без јако квргавог обода, беле листиће, дршку која старењем посиви и нема непријатан мирис; јестива је. Преснац (Lactifluus volemus) има наранџасто смеђ сув шешир и при повреди лучи обилно бело млеко; и он мирише на рибу, али је одлична јестива врста. Hebeloma crustuliniforme је мања, има гладак крем до жутосмеђ шешир, иловасто смеђе листиће, мирис на ротквицу и смеђ отисак спора; отровна је. Обична увијача (Paxillus involutus) има подвијен, пустенаст обод шешира, силазне листиће који на притисак посмеђе и смеђ отисак спора; смртно је отровна.",
+      "notes": "Слузав медено жут до окер смеђ шешир са дубоко избразданим, квргавим ободом, листићи који сузе па постају рђасто пегави, шупља коморна дршка и јак уљасто ужегао до рибљи мирис заједно је поуздано одређују. Неколико мањих блиских сродница изгледа веома слично и разликује се углавном мирисом, на пример на горке бадеме, па је потребна пажљива провера. Већина европских налаза пада између јула и октобра, са врхунцем у августу и септембру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En stor, kraftig kremla med slemmig, honungsgul till ockrabrun hatt vars kant är djupt fårad och knölig. Unga skivor avsöndrar klara droppar och blir senare rostfläckiga. Den vita foten blir snart ihålig och kamrad. Den har en stark, obehaglig oljig-härsken lukt som med åldern blir fiskaktig och en skarp, brännande smak. Den växer ofta i stora grupper i löv- och barrskog.",
+      "cap": "Hatten är 5–15 cm bred, först nästan klotrund, sedan välvd och till sist utbredd med nedsänkt mitt. Den är honungsgul till ockrabrun, ofta fläckig och mörkare i mitten, mycket slemmig i fuktigt väder och glänsande i torrt. Kanten är tunn, kraftigt fårad och knölig på åsarna. Hatthuden kan dras av till ungefär hälften.",
+      "hymenium": "Skivorna är urnupet fästa, ganska täta och mycket sköra, smutsigt krämfärgade till blekt gulaktiga. Unga skivor avsöndrar klara eller gulaktiga droppar som torkar in till bruna fläckar, så äldre skivor är rostfläckiga.",
+      "stipe": "Foten är 4–12 cm lång och 1,5–4 cm tjock, cylindrisk och kraftig, smutsvit till blekt läderfärgad och brunfläckig, särskilt mot basen. Den är först fast men blir snart ihålig och kamrad invändigt.",
+      "flesh": "Köttet är vitt, fast men skört och brunnar långsamt i snitt. Det luktar starkt och obehagligt oljigt-härsket, senare fiskaktigt, och smakar skarpt brännande och bittert, särskilt i skivorna.",
+      "sporePrint": "Sporavtrycket är blekt krämfärgat. Sporerna är nästan runda, 7,5–10 × 6,5–9 µm, med stora, isolerade taggiga vårtor.",
+      "habitat": "Den bildar ektomykorrhiza med löv- och barrträd, särskilt bok och gran, och växer på marken i löv-, bland- och barrskog, ofta i stora grupper. I Europa bildar den fruktkroppar från juli till oktober, oftast i augusti och september.",
+      "uses": "Oätlig. Den motbjudande lukten och den skarpa, bittra smaken gör den oduglig som mat, och många författare anser den vara svagt giftig eftersom den kan ge mag-tarmbesvär.",
+      "confusion": "Senapskremla (Russula ochroleuca) har en torr ockragul hatt utan kraftigt knölig kant, vita skivor, en fot som grånar med åldern och ingen obehaglig lukt; den är ätlig. Mandelriska (Lactifluus volemus) har en orangebrun, torr hatt och avger riklig vit mjölksaft när den skadas; den luktar också fisk men är en utmärkt matsvamp. Tårfränskivling (Hebeloma crustuliniforme) är mindre, har en slät gräddvit till ljusbrun hatt, lerbruna skivor, rädisdoft och brunt sporavtryck; den är giftig. Pluggskivling (Paxillus involutus) har en inrullad, filtig hattkant, nedlöpande skivor som brunnar vid tryck och brunt sporavtryck; den är dödligt giftig.",
+      "notes": "Den slemmiga honungsgula till ockrabruna hatten med djupt fårad, knölig kant, de tårande och sedan rostfläckiga skivorna, den ihåliga, kamrade foten och den starka oljigt-härskna till fiskaktiga lukten kännetecknar den tillsammans. Flera mindre nära släktingar är mycket lika och skiljer sig främst på lukten, till exempel av bittermandel, så noggrann kontroll behövs. De flesta europeiska fynd görs mellan juli och oktober, med en topp i augusti och september.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Stinkkremla",
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "stinkkremla"
+    },
+    "tr": {
+      "description": "Kapağı yapışkan, bal sarısından okra kahverengisine kadar değişen ve kenarı derin oluklu ve yumrulu olan büyük, tıknaz bir Russula türüdür. Genç lameller berrak damlacıklar salgılar, sonra pas lekeli hâle gelir. Beyaz sap kısa sürede boş ve odacıklı olur. Güçlü, hoş olmayan yağlı-ekşimiş bir kokusu vardır; bu koku yaşlandıkça balık kokusuna dönüşür, tadı ise keskin ve yakıcıdır. Çoğunlukla geniş yapraklı ve iğne yapraklı ormanlarda büyük gruplar hâlinde yetişir.",
+      "cap": "Şapka 5–15 cm çapındadır; önce neredeyse küresel, sonra dışbükey ve sonunda ortası çukur, yayvan hâle gelir. Bal sarısından okra kahverengisine kadar değişir, sıklıkla lekeli ve ortası daha koyudur; nemliyken çok yapışkan, kuruyken parlaktır. Kenarı ince, belirgin oluklu ve kaburgalar üzerinde yumruludur. Şapka derisi yaklaşık yarıya kadar soyulur.",
+      "hymenium": "Lameller oyuk bağlı, oldukça sık ve çok kırılgandır; kirli krem ile soluk sarımsı arasında renktedir. Genç lameller berrak veya sarımsı damlacıklar salgılar; bunlar kuruyunca kahverengi lekeler bırakır, bu yüzden yaşlı lameller pas lekelidir.",
+      "stipe": "Sap 4–12 cm uzunluğunda ve 1,5–4 cm kalınlığında, silindirik ve tıknazdır; kirli beyazdan soluk deri rengine kadar değişir ve özellikle dibe doğru kahverengi lekelidir. Başta sıkıdır, ancak kısa sürede içi boş ve odacıklı olur.",
+      "flesh": "Eti beyaz, sıkı ama kırılgandır ve kesildiğinde yavaşça kahverengileşir. Güçlü ve hoş olmayan biçimde ekşimiş yağ, sonra balık kokar; tadı ise özellikle lamellerde keskin, yakıcı ve acıdır.",
+      "sporePrint": "Spor izi soluk kremdir. Sporlar neredeyse yuvarlak, 7,5–10 × 6,5–9 µm boyutunda ve büyük, ayrık dikenli siğillidir.",
+      "habitat": "Geniş yapraklı ve iğne yapraklı ağaçlarla, özellikle kayın ve ladinle ektomikoriza kurar; geniş yapraklı, karışık ve iğne yapraklı ormanlarda toprakta, sıklıkla büyük gruplar hâlinde yetişir. Avrupa'da temmuzdan ekime kadar, en çok ağustos ve eylülde meyve verir.",
+      "uses": "Yenmez. İtici kokusu ve yakıcı, acı tadı onu yemeye uygunsuz kılar; birçok yazar onu sindirim şikâyetlerine yol açabildiği için hafif zehirli sayar.",
+      "confusion": "Russula ochroleuca kuru, okra sarısı, kenarı belirgin yumrulu olmayan bir şapkaya, beyaz lamellere, yaşlandıkça grileşen bir sapa sahiptir ve kötü kokmaz; yenebilir. Tirmit mantarı (Lactifluus volemus) turuncu kahverengi, kuru bir şapkaya sahiptir ve zedelenince bol beyaz süt salgılar; o da balık kokar, ancak mükemmel bir yenilebilir türdür. Hebeloma crustuliniforme daha küçüktür; düzgün, kremden açık kahverengiye şapkası, kil kahverengisi lamelleri, turp kokusu ve kahverengi spor izi vardır; zehirlidir. Zehirli pax mantarı (Paxillus involutus) içe kıvrık, keçemsi şapka kenarına, bastırınca kahverengileşen sapa doğru inen lamellere ve kahverengi spor izine sahiptir; ölümcül zehirlidir.",
+      "notes": "Derin oluklu, yumrulu kenarlı, yapışkan, bal sarısından okra kahverengisine şapka, damlacık salgılayan ve sonra pas lekeli lameller, boş ve odacıklı sap ve güçlü yağlı-ekşimiş ile balık arası koku birlikte onu tanıtır. Daha küçük birkaç yakın akrabası çok benzerdir ve esas olarak kokularıyla, örneğin acı badem kokusuyla ayrılır; bu yüzden dikkatli kontrol gerekir. Avrupa kayıtlarının çoğu temmuz ile ekim arasındadır ve en yoğun dönem ağustos ve eylüldür.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Великий, щільний гриб роду Russula зі слизькою, медово-жовтою до охристо-бурої шапкою, край якої глибоко борозенчастий і горбкуватий. Молоді пластинки виділяють прозорі краплі, а пізніше вкриваються іржавими плямами. Біла ніжка невдовзі стає порожнистою і комірчастою. Має сильний неприємний олійно-прогірклий запах, що з віком стає рибним, і гострий пекучий смак. Часто росте великими групами в листяних і хвойних лісах.",
+      "cap": "Шапка 5–15 см у діаметрі, спочатку майже куляста, потім опукла і зрештою розпростерта із заглибленим центром. Вона медово-жовта до охристо-бурої, часто плямиста й у центрі темніша, у вологу погоду дуже слизька, у суху блискуча. Край тонкий, сильно борозенчастий і горбкуватий на ребрах. Шкірка знімається приблизно до половини.",
+      "hymenium": "Пластинки виїмчасто-прирослі, досить часті й дуже ламкі, брудно-кремові до блідо-жовтуватих. Молоді пластинки виділяють прозорі або жовтуваті краплі, які засихають бурими плямами, тож старі пластинки вкриті іржавими плямами.",
+      "stipe": "Ніжка 4–12 см завдовжки і 1,5–4 см завтовшки, циліндрична й щільна, брудно-біла до блідо-шкірястої, з бурими плямами, особливо біля основи. Спочатку вона щільна, але невдовзі всередині стає порожнистою і комірчастою.",
+      "flesh": "М'якуш білий, щільний, але ламкий, на зрізі повільно буріє. Він сильно й неприємно пахне прогірклою олією, пізніше рибою, а смак гостро пекучий і гіркий, особливо в пластинках.",
+      "sporePrint": "Споровий порошок блідо-кремовий. Спори майже округлі, 7,5–10 × 6,5–9 мкм, з великими відокремленими шипуватими бородавками.",
+      "habitat": "Утворює ектомікоризу з листяними і хвойними деревами, особливо з буком і ялиною, і росте на ґрунті в листяних, мішаних і хвойних лісах, часто великими групами. У Європі плодоносить з липня по жовтень, найчастіше в серпні та вересні.",
+      "uses": "Неїстівний. Огидний запах і пекучий гіркий смак роблять його непридатним для їжі, і багато авторів вважають його слабко отруйним, бо він може спричиняти розлади травлення.",
+      "confusion": "Сироїжка охряно-жовта (Russula ochroleuca) має суху охристо-жовту шапку без сильно горбкуватого краю, білі пластинки, ніжку, що з віком сіріє, і не має неприємного запаху; вона їстівна. Хрящ-молочник червоно-коричневий (Lactifluus volemus) має оранжево-буру суху шапку і при пошкодженні виділяє рясний білий молочний сік; він теж пахне рибою, але є чудовим їстівним грибом. Гебелома клейка (Hebeloma crustuliniforme) дрібніша, має гладеньку кремову до світло-бурої шапку, глинисто-бурі пластинки, запах редьки і бурий споровий порошок; вона отруйна. Свинуха тонка (Paxillus involutus) має підгорнутий повстистий край шапки, низбіжні пластинки, що буріють при натисканні, і бурий споровий порошок; вона смертельно отруйна.",
+      "notes": "Слизька медово-жовта до охристо-бурої шапка з глибоко борозенчастим горбкуватим краєм, «плачучі», а потім іржаво-плямисті пластинки, порожниста комірчаста ніжка та сильний олійно-прогірклий до рибного запах разом дають змогу його впізнати. Кілька дрібніших близьких родичів дуже схожі й відрізняються переважно запахом, наприклад гіркого мигдалю, тож потрібна ретельна перевірка. Більшість європейських знахідок припадає на період з липня по жовтень, з піком у серпні та вересні.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%92%D0%B0%D0%BB%D1%83%D0%B9_%28%D0%B3%D1%80%D0%B8%D0%B1%29",
+        "https://www.wikidata.org/wiki/Q854895"
+      ],
+      "label": "валуй"
+    },
+    "zh": {
+      "description": "一種大型而粗壯的紅菇屬真菌，菌蓋黏滑，呈蜂蜜黃色至赭褐色，邊緣有深溝紋和瘤狀突起。幼嫩的菌褶會分泌透明水滴，之後出現鏽色斑點。白色菌柄很快變得中空並分隔成小室。它有強烈而難聞的油脂酸敗氣味，老熟後轉為魚腥味，味道辛辣灼口。常在闊葉林和針葉林中大群生長。",
+      "cap": "菌蓋直徑 5–15 cm，初期近球形，後呈凸鏡形，最後平展且中央下凹。顏色為蜂蜜黃色至赭褐色，常有斑駁且中央較深，潮濕時極黏滑，乾燥時有光澤。邊緣薄，具明顯溝紋，棱上有瘤狀突起。菌蓋表皮可剝離至約一半處。",
+      "hymenium": "菌褶彎生，較密，極脆，呈污奶油色至淡黃色。幼嫩菌褶分泌透明或淡黃色水滴，乾後留下褐色斑點，因此老菌褶上布滿鏽色斑點。",
+      "stipe": "菌柄長 4–12 cm，粗 1.5–4 cm，圓柱形而粗壯，污白色至淡皮革色，尤其近基部有褐色斑點。初期實心，但很快內部變為中空並分隔成小室。",
+      "flesh": "菌肉白色，緊實但易碎，切開後慢慢變褐。氣味強烈難聞，似酸敗的油，之後帶魚腥味，味道辛辣灼口且苦，菌褶尤甚。",
+      "sporePrint": "孢子印淡奶油色。孢子近球形，7.5–10 × 6.5–9 µm，具粗大、彼此分離的刺狀疣突。",
+      "habitat": "與闊葉樹和針葉樹形成外生菌根，尤其是山毛櫸和雲杉，生長於闊葉林、混交林和針葉林的地上，常大群出現。在歐洲於七月至十月發生，以八月和九月最多。",
+      "uses": "不可食用。難聞的氣味和辛辣苦澀的味道使其不適合食用，許多文獻認為它有輕微毒性，可引起腸胃不適。",
+      "confusion": "黄白红菇（Russula ochroleuca）菌蓋乾燥，呈赭黃色，邊緣沒有明顯的瘤狀突起，菌褶白色，菌柄老後變灰，沒有難聞氣味；可食用。多汁乳菇（Lactifluus volemus）菌蓋乾燥，呈橙褐色，受傷時流出大量白色乳汁；它也有魚腥味，但是優良的食用菌。殼表黏滑菇（Hebeloma crustuliniforme）較小，菌蓋光滑，呈奶油色至淺褐色，菌褶黏土褐色，有蘿蔔氣味，孢子印褐色；有毒。卷邊樁菇（Paxillus involutus）菌蓋邊緣內捲並有絨毛，菌褶延生，按壓後變褐，孢子印褐色；劇毒。",
+      "notes": "黏滑的蜂蜜黃色至赭褐色菌蓋、具深溝紋和瘤狀突起的邊緣、先滴水後生鏽斑的菌褶、中空分室的菌柄，以及強烈的油脂酸敗至魚腥氣味，綜合起來即可辨認。幾種較小的近緣種極為相似，主要靠氣味區分，例如苦杏仁味，因此需要仔細核對。歐洲大多數記錄在七月至十月之間，以八月和九月為高峰。",
+      "names": [],
+      "sourceUrls": [
+        "https://taicol.tw/zh-hant/taxon/t0043809",
+        "https://api.gbif.org/v1/species/2551447/vernacularNames"
+      ],
+      "label": "臭紅菇"
+    },
+    "zh-hans": {
+      "description": "一种大型而粗壮的红菇属真菌，菌盖黏滑，呈蜂蜜黄色至赭褐色，边缘有深沟纹和瘤状突起。幼嫩的菌褶会分泌透明水滴，之后出现锈色斑点。白色菌柄很快变得中空并分隔成小室。它有强烈而难闻的油脂酸败气味，老熟后转为鱼腥味，味道辛辣灼口。常在阔叶林和针叶林中大群生长。",
+      "cap": "菌盖直径 5–15 cm，初期近球形，后呈凸镜形，最后平展且中央下凹。颜色为蜂蜜黄色至赭褐色，常有斑驳且中央较深，潮湿时极黏滑，干燥时有光泽。边缘薄，具明显沟纹，棱上有瘤状突起。菌盖表皮可剥离至约一半处。",
+      "hymenium": "菌褶弯生，较密，极脆，呈污奶油色至淡黄色。幼嫩菌褶分泌透明或淡黄色水滴，干后留下褐色斑点，因此老菌褶上布满锈色斑点。",
+      "stipe": "菌柄长 4–12 cm，粗 1.5–4 cm，圆柱形而粗壮，污白色至淡皮革色，尤其近基部有褐色斑点。初期实心，但很快内部变为中空并分隔成小室。",
+      "flesh": "菌肉白色，紧实但易碎，切开后慢慢变褐。气味强烈难闻，似酸败的油，之后带鱼腥味，味道辛辣灼口且苦，菌褶尤甚。",
+      "sporePrint": "孢子印淡奶油色。孢子近球形，7.5–10 × 6.5–9 µm，具粗大、彼此分离的刺状疣突。",
+      "habitat": "与阔叶树和针叶树形成外生菌根，尤其是山毛榉和云杉，生长于阔叶林、混交林和针叶林的地上，常大群出现。在欧洲于七月至十月发生，以八月和九月最多。",
+      "uses": "不可食用。难闻的气味和辛辣苦涩的味道使其不适合食用，许多文献认为它有轻微毒性，可引起肠胃不适。",
+      "confusion": "Russula ochroleuca 菌盖干燥，呈赭黄色，边缘没有明显的瘤状突起，菌褶白色，菌柄老后变灰，没有难闻气味；可食用。多汁乳菇（Lactifluus volemus）菌盖干燥，呈橙褐色，受伤时流出大量白色乳汁；它也有鱼腥味，但是优良的食用菌。Hebeloma crustuliniforme 较小，菌盖光滑，呈奶油色至浅褐色，菌褶黏土褐色，有萝卜气味，孢子印褐色；有毒。Paxillus involutus 菌盖边缘内卷并有绒毛，菌褶延生，按压后变褐，孢子印褐色；剧毒。",
+      "notes": "黏滑的蜂蜜黄色至赭褐色菌盖、具深沟纹和瘤状突起的边缘、先滴水后生锈斑的菌褶、中空分室的菌柄，以及强烈的油脂酸败至鱼腥气味，综合起来即可辨认。几种较小的近缘种极为相似，主要靠气味区分，例如苦杏仁味，因此需要仔细核对。欧洲大多数记录在七月至十月之间，以八月和九月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus foetens",
+      "author": "(Pers.) Pers.",
+      "year": 1800,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus incrassatus",
+      "author": "Sowerby",
+      "year": 1814,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 331,
+  "citation": "Observ. mycol. (Lipsiae) 1: 102 (1796)"
+},
+{
+  "name": "Strobilurus esculentus",
+  "author": "(Wulfen) Singer",
+  "family": "Physalacriaceae",
+  "genus": "Strobilurus",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Physalacriaceae",
+    "Strobilurus"
+  ],
+  "summary": [
+    "Agaricales",
+    "Physalacriaceae",
+    "Strobilurus"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "white"
+  ],
+  "capFrom": 1.0,
+  "capTo": 4.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 10.0,
+  "stipeThickFrom": 0.1,
+  "stipeThickTo": 0.25,
+  "fruitingFrom": 10,
+  "fruitingTo": 5,
+  "label": {
+    "cs": "penízovka smrková",
+    "da": "gran-koglehat",
+    "de": "Fichten-Zapfenrübling",
+    "en": "sprucecone cap",
+    "et": "kuuse-käbikõrges",
+    "fi": "kuusenkäpynahikas",
+    "fr": "collybie des cônes d'épicéa",
+    "hr": "smrekova češerka",
+    "hu": "lucos tobozfülőke",
+    "ja": "マツカサキノコ",
+    "lt": "valgomasis tampriukas",
+    "lv": "egļu čiekursēne",
+    "nl": "sparrenkegelzwam",
+    "no": "grankonglehatt",
+    "pl": "szyszkówka świerkowa",
+    "ro": "bureți de prund",
+    "ru": "стробилюрус съедобный",
+    "sk": "peniazočka smreková",
+    "sl": "smrekova storževka",
+    "sv": "grankotteskivling",
+    "tr": "hoş kozalakebesi mantarı",
+    "uk": "стробілюрус їстівний"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=339799",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=339799",
+      "https://api.gbif.org/v1/species/5243623",
+      "https://www.catalogueoflife.org/data/taxon/533G3",
+      "https://www.wikidata.org/wiki/Q1094895",
+      "https://www.inaturalist.org/taxa/492210",
+      "https://en.wikipedia.org/wiki/Strobilurus_esculentus",
+      "https://de.wikipedia.org/wiki/Fichten-Zapfenr%C3%BCbling",
+      "https://pl.wikipedia.org/wiki/Szyszk%C3%B3wka_%C5%9Bwierkowa",
+      "https://www.nahuby.sk/atlas-hub/Strobilurus-esculentus/peniazocka-smrekova/penizovka-smrkova/ID409",
+      "https://www.cromushrooms.eu/pregled-vrsta?id=2727&option=com_content&view=article",
+      "https://taxref.mnhn.fr/api/taxa/519265",
+      "https://api.gbif.org/v1/species/5243623/vernacularNames",
+      "https://gd.eppo.int/taxon/STBSES"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Pen%C3%ADzovka_smrkov%C3%A1",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5243623/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Fichten-Zapfenr%C3%BCbling",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Kuuse-k%C3%A4bik%C3%B5rges",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Kuusenk%C3%A4pynahikas",
+      "https://api.gbif.org/v1/species/5243623/vernacularNames"
+    ],
+    "fr": [
+      "https://taxref.mnhn.fr/api/taxa/519265",
+      "https://gd.eppo.int/taxon/STBSES",
+      "https://api.gbif.org/v1/species/5243623/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://www.cromushrooms.eu/pregled-vrsta?id=2727&option=com_content&view=article",
+      "https://www.agroportal.hr/gljivarstvo/32179"
+    ],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Lucos_tobozf%C3%BCl%C5%91ke",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://api.gbif.org/v1/species/5243623/vernacularNames",
+      "https://www.biosurveys.org/taxon/strobilurus-esculentus-492210"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://lt.wikipedia.org/wiki/Valgomasis_tampriukas",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+      "https://api.gbif.org/v1/species/5243623/vernacularNames"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Sparrenkegelzwam",
+      "https://api.gbif.org/v1/species/5243623/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5243623/vernacularNames",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Szyszk%C3%B3wka_%C5%9Bwierkowa",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Strobilurus_esculentus",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%BE%D0%B1%D0%B8%D0%BB%D1%8E%D1%80%D1%83%D1%81_%D1%81%D1%8A%D0%B5%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Strobilurus-esculentus/peniazocka-smrekova/penizovka-smrkova/ID409",
+      "https://api.gbif.org/v1/species/5243623/vernacularNames"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Smrekova_stor%C5%BEevka",
+      "https://api.gbif.org/v1/species/5243623/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Grankotteskivling",
+      "https://www.wikidata.org/wiki/Q1094895"
+    ],
+    "tr": [
+      "https://mantarliyasam.com/strobilurus-esculentus/"
+    ],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%BE%D0%B1%D1%96%D0%BB%D1%8E%D1%80%D1%83%D1%81_%D1%97%D1%81%D1%82%D1%96%D0%B2%D0%BD%D0%B8%D0%B9"
+    ],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_1.webp",
+      "author": "Andrejus Gaidamavičius",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/459994519/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_2.webp",
+      "author": "Anita Engler",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/613622839/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_3.webp",
+      "author": "Ilkka Kaita-aho",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/192867535/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_4.webp",
+      "author": "Kian Hayles-Cotton",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/447588379/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_5.webp",
+      "author": "Michael Pongratz",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/625220534/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Strobilurus_esculentus_adrian_supplied.jpeg (from Adrian's ~/Downloads/Strobilurus esculentus.jpeg on the Mac, 736219 bytes, mtime 2026-12-10 10:38 CST), 1752×2336 RGB JPEG (3:4), SHA-256 92cd91a3b55f9531d3009f182c38d0785ac728f31ada7d20b7cfec1a2725f23b, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). The artwork lies inside the kept area (ink extent x 172–1609, y 158–2194); nothing left of x 98 and nothing right of x 1654 is cut. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_1.webp",
+      "author": "Andrejus Gaidamavičius",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/459994519/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_2.webp",
+      "author": "Anita Engler",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/613622839/original.jpg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_3.webp",
+      "author": "Ilkka Kaita-aho",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/192867535/original.jpeg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_4.webp",
+      "author": "Kian Hayles-Cotton",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/447588379/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Physalacriaceae/Strobilurus_esculentus/Strobilurus_esculentus_5.webp",
+      "author": "Michael Pongratz",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/625220534/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر صغير رشيق له قبعة ملساء رمادية بنية وساق رفيعة قاسية تمتد تحت الأرض في امتداد يشبه الجذر حتى مخروط تنوب ساقط، كثيرًا ما يكون مدفونًا جزئيًا. الصفائح بيضاء إلى رمادية فاتحة ومتقاربة نسبيًا. ينمو في مجموعات، في الغالب من الخريف إلى الربيع، ولحمه رقيق ولطيف الطعم.",
+      "cap": "يبلغ عرض القبعة ١–٤ سم، وفي الغالب ١٫٥–٣٫٥ سم، وهي شبه كروية إلى محدبة ثم تنبسط سريعًا، وأحيانًا تحمل نتوءًا منخفضًا مفلطحًا. وهي ملساء عارية معتمة، من رمادي مصفر إلى بني محمر ثم بني داكن، وغالبًا أغمق في الوسط وأفتح نحو الحافة. وفي الظل أو تحت الثلج قد تكون رمادية قرنية فاتحة إلى بيضاء تقريبًا. وعند البلل تكون الحافة شفافة قليلًا وتظهر الصفائح من خلالها كخطوط دقيقة.",
+      "hymenium": "الصفائح متقاربة نسبيًا وعريضة ورقيقة، مستديرة أو مشقوقة عند الساق، فتبدو شبه حرة. وهي بيضاء إلى رمادية فاتحة.",
+      "stipe": "طول الساق فوق الأرض ٣–١٠ سم وسمكها ٠٫١–٠٫٢٥ سم فقط، أسطوانية صلبة قاسية لامعة. وهي بيضاء مائلة في الأعلى، وبنية مصفرة إلى مغرة محمرة نحو القاعدة، ولا حلقة لها. وتحت الأرض تمتد في امتداد ليفي مشعر يشبه الجذر طوله حتى نحو ١٠ سم يلتصق بمخروط تنوب مدفون، فكلما كان المخروط أعمق كانت الساق أطول. أما الأجسام الثمرية النامية من مخاريط على السطح فساقها أقصر بكثير.",
+      "flesh": "اللحم رقيق جدًا مائل إلى البياض وقاسٍ. له رائحة فطرية خفيفة وطعم لطيف، ولا يتغير لونه عند القطع.",
+      "sporePrint": "بصمة الأبواغ بيضاء. الأبواغ ملساء بيضاوية عديمة اللون، حجمها ٤–٧ × ٢٫٥–٤ ميكرومتر، ولا تتلون باليود (غير نشوية).",
+      "habitat": "هو رمي يحلل مخاريط التنوب الساقطة، الملقاة على الأرض أو المدفونة في التربة والطحلب وفرشة الإبر، في غابات التنوب الطبيعية والمزارع على تربة رطبة، غالبًا فقيرة بالكلس. وكثيرًا ما تنمو أجسام ثمرية عديدة من مخروط واحد. وفي أوروبا يثمر أساسًا من أكتوبر إلى مايو، مع ذروتين في أكتوبر ثم في أبريل ومايو، وفي الطقس المعتدل الرطب قد يظهر حتى في منتصف الشتاء.",
+      "uses": "صالح للأكل لكنه قليل القيمة. تُستخدم القبعات الرقيقة فقط لأن السيقان شديدة القسوة، ويلزم عدد كبير منها لوجبة واحدة. يجب طهو القبعات جيدًا، مثلًا بالغلي نحو عشر دقائق ثم استخدامها في الشوربات أو قليها، ولا تؤكل إلا عند التأكد من التعرف عليها.",
+      "confusion": "ينمو Auriscalpium vulgare أيضًا على مخاريط التنوب والصنوبر، لكن له ساقًا مشعرة غير مركزية وقبعة كلوية الشكل وأشواكًا بدل الصفائح؛ وهو غير صالح للأكل. ولـ Hymenopellis radicata ساق طويلة متجذرة أيضًا، لكن قبعتها بعرض ٤–١٠ سم لزجة ومجعدة ذات صفائح بيضاء عريضة، وتنمو من خشب مدفون لا من مخاريط؛ وهي صالحة للأكل. أما Flammulina velutipes فهو فطر شتوي بقبعة برتقالية بنية لزجة وساق بنية داكنة مخملية نحو القاعدة؛ ينمو عناقيد على الخشب وهو صالح للأكل. ولـ Gymnopus dryophilus قبعة بنية فاتحة إلى صدئة وصفائح متقاربة جدًا وساق ملساء مجوفة بلا امتداد يشبه الجذر، وينمو في فرشة الأوراق والإبر صيفًا وخريفًا؛ وهو صالح للأكل بحذر.",
+      "notes": "أفضل دليل هو قبعة بنية صغيرة ذات صفائح بيضاء وساق رفيعة قاسية تنمو من مخروط تنوب، وغالبًا مع امتداد طويل يشبه الجذر إلى مخروط مدفون، وتقع معظم المشاهدات بين أكتوبر ومايو. وتبدو الأقارب القريبة النامية على مخاريط الصنوبر مطابقة تقريبًا وتختلف أساسًا في المخروط أو الطعم المر أو الصفات المجهرية، وفطر صغير بقبعة جرسية على مخاريط التنوب تفوح منه رائحة الكلور، لذا يجب دائمًا فحص المخروط الذي ينمو منه.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Малка, стройна гъба с гладка, кафеникавосива шапка и тънко, жилаво краче, което под земята продължава като коренообразно удължение до паднала, често наполовина заровена смърчова шишарка. Пластинките са бели до светлосиви и доста чести. Расте на групи, най-често от есента до пролетта, а месото е тънко и с мек вкус.",
+      "cap": "Шапката е 1–4 см широка, обикновено 1,5–3,5 см, от полусферична до изпъкнала и скоро разперена, понякога с ниска тъпа подутина. Тя е гладка, гола и матова, от сиво-охрена през червеникавокафява до тъмнокафява, често по-тъмна в средата и по-светла към ръба. На сянка или под сняг може да е светла рогово сива до почти бяла. При влага ръбът е леко прозрачен и пластинките прозират през него като тънки ивици.",
+      "hymenium": "Пластинките са доста чести, широки и тънки, при крачето заоблени или с изрязване, затова изглеждат почти свободни. Те са бели до светлосиви.",
+      "stipe": "Крачето е над земята 3–10 см дълго и само 0,1–0,25 см дебело, цилиндрично, твърдо, жилаво и лъскаво. Отгоре е белезникаво, към основата жълтокафяво до червеникаво-охрено и няма пръстен. Под земята продължава като влакнесто, окосмено, коренообразно удължение с дължина до около 10 см, което се прикрепя към заровена смърчова шишарка, затова колкото по-дълбоко лежи шишарката, толкова по-дълго е крачето. Плодовите тела, растящи от шишарки на повърхността, имат много по-късо краче.",
+      "flesh": "Месото е много тънко, белезникаво и жилаво. Има слаб гъбен мирис и мек вкус и при срязване не променя цвета си.",
+      "sporePrint": "Спорният прашец е бял. Спорите са гладки, елипсовидни и безцветни, 4–7 × 2,5–4 µm, и не се оцветяват в йод (неамилоидни).",
+      "habitat": "Той е сапротроф, който разгражда паднали смърчови шишарки, лежащи на земята или заровени в почвата, мъха и иглолистната постеля, в естествени смърчови гори и култури на влажни, предимно бедни на варовик почви. Често от една шишарка израстват много плодови тела. В Европа плододава главно от октомври до май, с върхове през октомври и отново през април и май, а при мек и влажен период може да се появи дори през зимата.",
+      "uses": "Ядлива, но с малка стойност. Използват се само тънките шапки, защото крачетата са прекалено жилави, а за едно ядене трябват много. Шапките трябва да се обработят добре топлинно, например да се варят около десет минути и след това да се използват в супи или да се изпържат, и трябва да се ядат само когато определянето е сигурно.",
+      "confusion": "Auriscalpium vulgare също расте върху смърчови и борови шишарки, но има окосмено, ексцентрично краче, бъбрековидна шапка и бодли вместо пластинки; не е ядлива. Hymenopellis radicata също има дълго вкоренено краче, но шапката ѝ е 4–10 см, слузеста и набраздена, с широки бели пластинки, и расте от заровена дървесина, а не от шишарки; ядлива е. Зимна припънка (Flammulina velutipes) е зимна гъба с оранжевокафява слузеста шапка и краче, което към основата е кадифено тъмнокафяво; расте на снопове върху дървесина и е ядлива. Горска челядинка (Gymnopus dryophilus) има светлокафява до ръждива шапка, много чести пластинки и гладко, кухо краче без коренообразно удължение и расте в постеля от листа и иглички през лятото и есента; условно ядлива е.",
+      "notes": "Най-добрата насока е малка кафява шапка с бели пластинки и тънко, жилаво краче, което расте от смърчова шишарка, често с дълго коренообразно удължение до заровена шишарка, а повечето находки са между октомври и май. Близки роднини върху борови шишарки изглеждат почти еднакви и се различават главно по шишарката, горчивия вкус или микроскопски белези, а малка гъба със звънцовидна шапка върху смърчови шишарки мирише на хлор, затова винаги трябва да се проверява от каква шишарка расте.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Malá, štíhlá houba s hladkým, hnědošedým kloboukem a tenkým, houževnatým třeněm, který pokračuje pod zemí kořenovitým prodloužením k padlé, často napůl zahrabané smrkové šišce. Lupeny jsou bílé až světle šedé a dosti husté. Roste ve skupinách, většinou od podzimu do jara, a dužina je tenká a mírná.",
+      "cap": "Klobouk je 1–4 cm široký, obvykle 1,5–3,5 cm, polokulovitý až vyklenutý a brzy rozložený, někdy s nízkým tupým hrbolkem. Je hladký, lysý a matný, šedookrový přes červenohnědý až tmavě hnědý, často uprostřed tmavší a k okraji světlejší. Ve stínu nebo pod sněhem může být světle rohově šedý až téměř bílý. Za vlhka je okraj slabě průsvitný a lupeny prosvítají jako jemné proužky.",
+      "hymenium": "Lupeny jsou dosti husté, široké a tenké, u třeně zaoblené nebo vykrojené, takže vypadají téměř volné. Jsou bílé až světle šedé.",
+      "stipe": "Třeň je nad zemí 3–10 cm dlouhý a jen 0,1–0,25 cm tlustý, válcovitý, pevný, houževnatý a lesklý. Nahoře je bělavý, k bázi žlutohnědý až červenavě okrový a nemá prsten. Pod zemí pokračuje vláknitým, chlupatým kořenovitým prodloužením dlouhým až asi 10 cm, které se upíná k zahrabané smrkové šišce, takže čím hlouběji šiška leží, tím je třeň delší. Plodnice vyrůstající z šišek ležících na povrchu mají třeň mnohem kratší.",
+      "flesh": "Dužnina je velmi tenká, bělavá a houževnatá. Má slabou houbovou vůni a mírnou chuť a na řezu nemění barvu.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou hladké, elipsoidní a bezbarvé, 4–7 × 2,5–4 µm, a v jódu se nebarví (neamyloidní).",
+      "habitat": "Je to saprotrof, který rozkládá padlé smrkové šišky, ležící na zemi nebo zahrabané v půdě, mechu a jehličí, v přirozených smrčinách i smrkových monokulturách na vlhkých, většinou chudých a nevápnitých půdách. Z jedné šišky často roste mnoho plodnic. V Evropě plodí hlavně od října do května, s vrcholem v říjnu a znovu v dubnu a květnu, a za mírného vlhkého počasí se může objevit i uprostřed zimy.",
+      "uses": "Jedlá, ale malé hodnoty. Používají se jen tenké klobouky, protože třeně jsou příliš houževnaté, a na jídlo jich je třeba hodně. Klobouky je nutné důkladně tepelně upravit, například asi deset minut vařit a pak použít do polévek nebo smažit, a jíst je jen tehdy, když je určení jisté.",
+      "confusion": "Lžičkovec šiškový (Auriscalpium vulgare) také roste ze smrkových a borových šišek, ale má chlupatý excentrický třeň, ledvinitý klobouk a místo lupenů ostny; je nejedlý. Slizečka ocasatá (Hymenopellis radicata) má rovněž dlouhý kořenující třeň, ale její klobouk je 4–10 cm široký, slizký a svraskalý, s širokými bílými lupeny, a roste ze zahrabaného dřeva, ne ze šišek; je jedlá. Penízovka sametonohá (Flammulina velutipes) je zimní houba s oranžovohnědým slizkým kloboukem a třeněm, který je k bázi sametově tmavě hnědý; roste v trsech na dřevě a je jedlá. Penízovka dubová (Gymnopus dryophilus) má světle hnědý až rezavý klobouk, velmi husté lupeny a hladký dutý třeň bez kořenovitého prodloužení a roste v opadu listí a jehličí v létě a na podzim; je jedlá s opatrností.",
+      "notes": "Nejlepším vodítkem je malý hnědý klobouk s bílými lupeny a tenkým houževnatým třeněm, který vyrůstá ze smrkové šišky, často s dlouhým kořenovitým prodloužením k zahrabané šišce, a většina nálezů spadá do období od října do května. Blízce příbuzné druhy rostoucí na borových šiškách vypadají téměř stejně a liší se hlavně šiškou, hořkou chutí nebo mikroskopickými znaky a malá houba se zvonkovitým kloboukem na smrkových šiškách páchne po chlóru, proto je vždy třeba zkontrolovat, z jaké šišky roste.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Pen%C3%ADzovka_smrkov%C3%A1",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "penízovka smrková"
+    },
+    "da": {
+      "description": "En lille, slank svamp med en glat, brungrå hat og en tynd, sej stok, der under jorden fortsætter som en rodlignende udløber til en nedfalden, ofte halvt nedgravet grankogle. Lamellerne er hvide til lysegrå og ret tætte. Den vokser i grupper, mest fra efterår til forår, og kødet er tyndt og mildt.",
+      "cap": "Hatten er 1–4 cm bred, oftest 1,5–3,5 cm, halvkugleformet til hvælvet og snart fladt udbredt, undertiden med en lav, stump pukkel. Den er glat, bar og mat, gråokker over rødbrun til mørkebrun, ofte mørkere i midten og lysere mod randen. I skygge eller under sne kan den være lys hornfarvet grå til næsten hvid. Når den er våd, er randen svagt gennemskinnelig, og lamellerne ses som fine striber.",
+      "hymenium": "Lamellerne er ret tætte, brede og tynde, afrundede eller udbugtede ved stokken, så de ser næsten frie ud. De er hvide til lysegrå.",
+      "stipe": "Stokken er 3–10 cm lang over jorden og kun 0,1–0,25 cm tyk, cylindrisk, fast, sej og skinnende. Foroven er den hvidlig, mod roden gulbrun til rødlig okker, og den har ingen ring. Under jorden fortsætter den som en trævlet, håret, rodlignende udløber på op til ca. 10 cm, der sidder fast på en nedgravet grankogle, så jo dybere keglen ligger, desto længere er stokken. Frugtlegemer fra kogler, der ligger på overfladen, har en meget kortere stok.",
+      "flesh": "Kødet er meget tyndt, hvidligt og sejt. Det har en svag svampeduft og mild smag og skifter ikke farve ved snit.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne er glatte, ellipsoide og farveløse, 4–7 × 2,5–4 µm, og farves ikke af jod (ikke amyloide).",
+      "habitat": "Den er en saprotrof, der nedbryder nedfaldne grankogler, som ligger på jorden eller er gravet ned i jord, mos og nåleaffald, i naturlige granskove og plantager på fugtig, oftest kalkfattig jord. Ofte vokser mange frugtlegemer ud af én enkelt kogle. I Europa dukker den mest op fra oktober til maj, med toppe i oktober og igen i april og maj, og i mildt, fugtigt vejr kan den vise sig selv midt om vinteren.",
+      "uses": "Spiselig, men af ringe værdi. Kun de tynde hatte bruges, fordi stokkene er for sejge, og der skal mange til et måltid. Hattene skal gennemkoges, for eksempel i omkring ti minutter og derefter bruges i supper eller steges, og de bør kun spises, når bestemmelsen er sikker.",
+      "confusion": "Koglepigsvamp (Auriscalpium vulgare) vokser også af gran- og fyrrekogler, men har en håret, excentrisk stok, en nyreformet hat og pigge i stedet for lameller; den er uspiselig. Almindelig pælerodshat (Hymenopellis radicata) har også en lang rodende stok, men dens hat er 4–10 cm bred, slimet og rynket med brede hvide lameller, og den vokser af nedgravet ved, ikke af kogler; den er spiselig. Gul fløjlsfod (Flammulina velutipes) er en vintersvamp med orangebrun, slimet hat og en stok, der er fløjlsagtig mørkebrun mod roden; den vokser i klaser på ved og er spiselig. Løv-fladhat (Gymnopus dryophilus) har en lysebrun til rustbrun hat, meget tætte lameller og en glat, hul stok uden rodlignende udløber og vokser i løv- og nåleaffald om sommeren og efteråret; den er betinget spiselig.",
+      "notes": "Det bedste kendetegn er en lille brun hat med hvide lameller og en tynd, sej stok, der vokser af en grankogle, ofte med en lang rodlignende udløber til en nedgravet kogle, og de fleste fund falder mellem oktober og maj. Nære slægtninge på fyrrekogler ligner den næsten helt og adskiller sig mest på keglen, en bitter smag eller mikroskopiske træk, og en lille klokkehatted svamp på grankogler lugter af klor, så man bør altid undersøge, hvilken kogle den vokser af.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5243623/vernacularNames"
+      ],
+      "label": "gran-koglehat"
+    },
+    "de": {
+      "description": "Ein kleiner, schlanker Pilz mit glattem, bräunlich grauem Hut und dünnem, zähem Stiel, der sich unter der Erde in einen wurzelartigen Fortsatz bis zu einem abgefallenen, oft halb vergrabenen Fichtenzapfen verlängert. Die Lamellen sind weiß bis hellgrau und ziemlich gedrängt. Er wächst in Gruppen, meist von Herbst bis Frühjahr, und sein Fleisch ist dünn und mild.",
+      "cap": "Der Hut ist 1–4 cm breit, meist 1,5–3,5 cm, halbkugelig bis gewölbt und bald ausgebreitet, manchmal mit einem niedrigen, stumpfen Buckel. Er ist glatt, kahl und matt, graubraun-ocker über rotbraun bis dunkelbraun, oft in der Mitte dunkler und zum Rand heller. Im Schatten oder unter Schnee kann er hell hornfarben-grau bis fast weiß sein. Feucht ist der Rand schwach durchscheinend, und die Lamellen schimmern als feine Streifen durch.",
+      "hymenium": "Die Lamellen stehen ziemlich gedrängt, sind breit und dünn und am Stiel abgerundet oder ausgebuchtet, sodass sie fast frei wirken. Sie sind weiß bis hellgrau.",
+      "stipe": "Der Stiel ist oberirdisch 3–10 cm lang und nur 0,1–0,25 cm dick, zylindrisch, fest, zäh und glänzend. Oben ist er weißlich, zur Basis gelbbraun bis rötlich ocker, und er hat keinen Ring. Unter der Erde setzt er sich in einen faserigen, behaarten, wurzelartigen Fortsatz von bis zu etwa 10 cm Länge fort, der an einem vergrabenen Fichtenzapfen ansetzt; je tiefer der Zapfen liegt, desto länger ist der Stiel. Fruchtkörper aus Zapfen, die an der Oberfläche liegen, haben deutlich kürzere Stiele.",
+      "flesh": "Das Fleisch ist sehr dünn, weißlich und zäh. Es riecht schwach pilzartig, schmeckt mild und verfärbt sich beim Anschneiden nicht.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind glatt, ellipsoid und farblos, 4–7 × 2,5–4 µm, und färben sich in Jod nicht an (nicht amyloid).",
+      "habitat": "Er ist ein Saprobiont, der abgefallene Fichtenzapfen zersetzt, die auf dem Boden liegen oder in Erde, Moos und Nadelstreu vergraben sind, in naturnahen Fichtenwäldern und Forsten auf feuchten, meist kalkarmen Böden. Oft wachsen viele Fruchtkörper aus einem einzigen Zapfen. In Europa erscheint er hauptsächlich von Oktober bis Mai, mit Höhepunkten im Oktober sowie im April und Mai, und bei mildem, feuchtem Wetter kann er sogar mitten im Winter auftreten.",
+      "uses": "Essbar, aber von geringem Wert. Verwendet werden nur die dünnen Hüte, weil die Stiele zu zäh sind, und für eine Mahlzeit braucht man sehr viele. Die Hüte müssen gut durchgegart werden, zum Beispiel etwa zehn Minuten gekocht und dann in Suppen verwendet oder gebraten, und man sollte sie nur essen, wenn die Bestimmung sicher ist.",
+      "confusion": "Der Ohrlöffel-Stacheling (Auriscalpium vulgare) wächst ebenfalls aus Fichten- und Kiefernzapfen, hat aber einen behaarten, seitlichen Stiel, einen nierenförmigen Hut und Stacheln statt Lamellen; er ist ungenießbar. Der Grubige Wurzelrübling (Hymenopellis radicata) hat ebenfalls einen langen Wurzelstiel, doch sein Hut ist 4–10 cm breit, schleimig und runzelig mit breiten weißen Lamellen, und er wächst aus vergrabenem Holz, nicht aus Zapfen; er ist essbar. Der Gemeine Samtfußrübling (Flammulina velutipes) ist ein Winterpilz mit orangebraunem, schleimigem Hut und einem zur Basis samtig dunkelbraunen Stiel; er wächst büschelig auf Holz und ist essbar. Der Gemeine Waldfreund-Rübling (Gymnopus dryophilus) hat einen hellbraunen bis rostbraunen Hut, sehr gedrängte Lamellen und einen glatten, hohlen Stiel ohne wurzelartigen Fortsatz und wächst im Sommer und Herbst in Laub- und Nadelstreu; er ist bedingt essbar.",
+      "notes": "Der beste Anhaltspunkt ist ein kleiner brauner Hut mit weißen Lamellen und einem dünnen, zähen Stiel, der aus einem Fichtenzapfen wächst, oft mit einem langen wurzelartigen Fortsatz zu einem vergrabenen Zapfen; die meisten Funde fallen in die Zeit von Oktober bis Mai. Nahe Verwandte auf Kiefernzapfen sehen fast gleich aus und unterscheiden sich vor allem durch den Zapfen, einen bitteren Geschmack oder mikroskopische Merkmale, und ein kleiner glockenhütiger Pilz auf Fichtenzapfen riecht nach Chlor; man sollte daher immer prüfen, aus welchem Zapfen er wächst.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Fichten-Zapfenr%C3%BCbling",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "Fichten-Zapfenrübling"
+    },
+    "en": {
+      "description": "A small, slender mushroom with a smooth, brownish-grey cap and a thin, tough stem that continues below ground as a root-like extension to a fallen spruce cone, often one that is half buried. The gills are white to pale grey and fairly crowded. It grows in groups, mostly from autumn to spring, and its flesh is thin and mild.",
+      "cap": "The cap is 1–4 cm across, usually 1.5–3.5 cm, hemispherical to convex and soon flattened, sometimes with a low, blunt bump. It is smooth, bare and matt, grey-ochre through reddish-brown to dark brown, often darker in the centre and paler towards the edge. In shade or under snow it can be pale horn-grey to almost white. When wet, the margin is faintly translucent and the gills show through as fine stripes.",
+      "hymenium": "The gills are fairly crowded, broad and thin, rounded or notched where they meet the stem, so they look almost free. They are white to pale grey.",
+      "stipe": "The stem is 3–10 cm long above ground and only 0.1–0.25 cm thick, cylindrical, firm, tough and shiny. It is whitish at the top and yellow-brown to reddish-ochre towards the base, and it has no ring. Below ground it continues as a fibrous, hairy, root-like extension up to about 10 cm long that attaches to a buried spruce cone, so the deeper the cone lies, the longer the stem. Fruitbodies growing from cones that lie on the surface have much shorter stems.",
+      "flesh": "The flesh is very thin, whitish and tough. It has a faint mushroomy smell and a mild taste, and it does not change colour when cut.",
+      "sporePrint": "The spore print is white. The spores are smooth, ellipsoid and colourless, 4–7 × 2.5–4 µm, and do not stain in iodine (non-amyloid).",
+      "habitat": "It is a saprotroph that breaks down fallen spruce cones, either lying on the ground or buried in soil, moss and needle litter, in natural spruce woods and plantations on damp, mostly lime-poor soil. Often many fruitbodies grow from a single cone. In Europe it fruits mainly from October to May, with peaks in October and again in April and May, and in mild, damp weather it can appear even in midwinter.",
+      "uses": "Edible, but of modest value. Only the thin caps are used, because the stems are too tough to eat, and it takes many to make a meal. Cook the caps thoroughly, for example boiled for about ten minutes and then used in soups or fried, and eat them only when the identification is certain.",
+      "confusion": "Earpick fungus (Auriscalpium vulgare) also grows from spruce and pine cones, but it has a hairy, off-centre stem, a kidney-shaped cap and spines instead of gills; it is inedible. Rooting shank (Hymenopellis radicata) also has a long rooting stem, but its cap is 4–10 cm across, slimy and wrinkled, with broad white gills, and it grows from buried wood, not from cones; it is edible. Velvet shank (Flammulina velutipes) is a winter mushroom with an orange-brown, slimy cap and a stem that is velvety dark brown towards the base; it grows in clusters on wood and is edible. Russet toughshank (Gymnopus dryophilus) has a tan to russet cap, very crowded gills and a smooth, hollow stem without a rooting extension, and it grows in leaf and needle litter in summer and autumn; it is edible with caution.",
+      "notes": "A small brown cap with white gills and a thin, tough stem that rises from a spruce cone, often with a long root-like extension to a buried cone, is the best guide, and most finds fall between October and May. Close relatives that grow on pine cones look almost identical and differ mainly in the host cone, a bitter taste or microscopic features, and a small bell-capped mushroom on spruce cones smells of chlorine, so always check which cone it grows from.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=339799",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=339799",
+        "https://api.gbif.org/v1/species/5243623",
+        "https://www.catalogueoflife.org/data/taxon/533G3",
+        "https://www.wikidata.org/wiki/Q1094895",
+        "https://www.inaturalist.org/taxa/492210",
+        "https://en.wikipedia.org/wiki/Strobilurus_esculentus",
+        "https://de.wikipedia.org/wiki/Fichten-Zapfenr%C3%BCbling",
+        "https://pl.wikipedia.org/wiki/Szyszk%C3%B3wka_%C5%9Bwierkowa",
+        "https://www.nahuby.sk/atlas-hub/Strobilurus-esculentus/peniazocka-smrekova/penizovka-smrkova/ID409",
+        "https://www.cromushrooms.eu/pregled-vrsta?id=2727&option=com_content&view=article",
+        "https://taxref.mnhn.fr/api/taxa/519265",
+        "https://api.gbif.org/v1/species/5243623/vernacularNames",
+        "https://gd.eppo.int/taxon/STBSES"
+      ],
+      "label": "sprucecone cap"
+    },
+    "es": {
+      "description": "Una seta pequeña y esbelta, de sombrero liso pardo grisáceo y pie delgado y tenaz que se prolonga bajo tierra en una extensión en forma de raíz hasta una piña de abeto caída, a menudo medio enterrada. Las láminas son blancas a gris pálido y bastante apretadas. Crece en grupos, sobre todo de otoño a primavera, y su carne es fina y suave.",
+      "cap": "El sombrero mide 1–4 cm de diámetro, normalmente 1,5–3,5 cm, hemisférico a convexo y pronto extendido, a veces con un mamelón bajo y romo. Es liso, glabro y mate, de ocre grisáceo a pardo rojizo y pardo oscuro, a menudo más oscuro en el centro y más claro hacia el borde. A la sombra o bajo la nieve puede ser gris córneo claro a casi blanco. Con humedad el margen es ligeramente translúcido y las láminas se transparentan como finas estrías.",
+      "hymenium": "Las láminas son bastante apretadas, anchas y delgadas, redondeadas o escotadas junto al pie, por lo que parecen casi libres. Son blancas a gris pálido.",
+      "stipe": "El pie mide 3–10 cm de largo sobre el suelo y solo 0,1–0,25 cm de grosor, es cilíndrico, firme, tenaz y brillante. Es blanquecino en la parte superior, pardo amarillento a ocre rojizo hacia la base, y no tiene anillo. Bajo tierra continúa en una extensión fibrosa, peluda y en forma de raíz, de hasta unos 10 cm, que se une a una piña de abeto enterrada, de modo que cuanto más profunda está la piña, más largo es el pie. Los carpóforos que salen de piñas situadas en la superficie tienen un pie mucho más corto.",
+      "flesh": "La carne es muy fina, blanquecina y tenaz. Tiene un olor fúngico débil y un sabor suave, y no cambia de color al cortarla.",
+      "sporePrint": "La esporada es blanca. Las esporas son lisas, elipsoidales e incoloras, de 4–7 × 2,5–4 µm, y no se tiñen con yodo (no amiloides).",
+      "habitat": "Es un saprótrofo que descompone piñas de abeto caídas, tendidas sobre el suelo o enterradas en la tierra, el musgo y la hojarasca de acículas, en abetales naturales y plantaciones sobre suelos húmedos, casi siempre pobres en cal. A menudo salen muchos carpóforos de una sola piña. En Europa fructifica sobre todo de octubre a mayo, con máximos en octubre y de nuevo en abril y mayo, y con tiempo suave y húmedo puede aparecer incluso en pleno invierno.",
+      "uses": "Comestible, pero de poco valor. Solo se aprovechan los sombreros finos, porque los pies son demasiado tenaces, y hacen falta muchos para una comida. Los sombreros deben cocinarse bien, por ejemplo hervidos unos diez minutos y luego usados en sopas o salteados, y solo deben comerse cuando la identificación sea segura.",
+      "confusion": "El hongo auricular (Auriscalpium vulgare) también crece sobre piñas de abeto y de pino, pero tiene un pie velloso y excéntrico, un sombrero reniforme y aguijones en lugar de láminas; no es comestible. La colibia de raíz larga (Hymenopellis radicata) también tiene un pie largo y radicante, pero su sombrero mide 4–10 cm, es viscoso y arrugado, con láminas blancas anchas, y crece sobre madera enterrada, no sobre piñas; es comestible. Flammulina velutipes es una seta de invierno con sombrero pardo anaranjado y viscoso y un pie aterciopelado pardo oscuro hacia la base; crece en grupos sobre madera y es comestible. Gymnopus dryophilus tiene un sombrero pardo claro a rojizo, láminas muy apretadas y un pie liso y hueco sin prolongación radicante, y crece en la hojarasca de hojas y acículas en verano y otoño; es comestible con precaución.",
+      "notes": "La mejor pista es un sombrero pequeño pardo con láminas blancas y un pie delgado y tenaz que sale de una piña de abeto, a menudo con una larga extensión en forma de raíz hasta una piña enterrada, y la mayoría de los hallazgos ocurren entre octubre y mayo. Parientes cercanos que crecen en piñas de pino se parecen casi por completo y se distinguen sobre todo por la piña, un sabor amargo o rasgos microscópicos, y una pequeña seta de sombrero acampanado sobre piñas de abeto huele a cloro, por lo que siempre hay que comprobar de qué piña sale.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Väike, sihvakas seen siledat pruunikashalli kübara ja õhukese, sitke jalaga, mis jätkub maa all juurataolise jätkena kuni langenud, sageli poolenisti mattunud kuusekäbini. Lehekesed on valged kuni helehallid ja üsna tihedad. Ta kasvab rühmiti, enamasti sügisest kevadeni, ning liha on õhuke ja leebe.",
+      "cap": "Kübar on 1–4 cm lai, tavaliselt 1,5–3,5 cm, poolkerajas kuni kumer ja peagi laiali sirutunud, mõnikord madala nüri muhuga. See on sile, paljas ja tuhm, hallikasokkrast punakaspruunini ja tumepruunini, sageli keskelt tumedam ja serva poole heledam. Varjus või lume all võib see olla hele sarvhall kuni peaaegu valge. Märjana on serv nõrgalt läbipaistev ja lehekesed paistavad läbi õhukeste triipudena.",
+      "hymenium": "Lehekesed on üsna tihedad, laiad ja õhukesed, jala juures ümardunud või sisselõikega, nii et nad paistavad peaaegu vabad. Need on valged kuni helehallid.",
+      "stipe": "Jalg on maa peal 3–10 cm pikk ja vaid 0,1–0,25 cm paks, silindriline, kõva, sitke ja läikiv. Ülaosas on see valkjas, alusele lähemal kollakaspruun kuni punakasokkriline ning sellel puudub rõngas. Maa all jätkub see kiulise, karvase, juurataolise jätkena, mis on kuni umbes 10 cm pikk ja kinnitub maetud kuusekäbi külge, mistõttu on jalg seda pikem, mida sügavamal käbi asub. Pinnal lebavatest käbidest kasvavate viljakehade jalg on palju lühem.",
+      "flesh": "Liha on väga õhuke, valkjas ja sitke. Sellel on nõrk seenelõhn ja leebe maitse ning see ei muuda lõikamisel värvi.",
+      "sporePrint": "Eosetolm on valge. Eosed on siledad, ellipsoidsed ja värvitud, 4–7 × 2,5–4 µm, ning ei värvu joodis (mitteamüloidsed).",
+      "habitat": "Ta on saprotroof, kes lagundab maas lebavaid või mulda, samblasse ja okkaaluspinda mattunud langenud kuusekäbisid looduslikes kuusemetsades ja istandustes niisketel, enamasti lubjavaesel mullal. Sageli kasvab ühest käbist palju viljakehi. Euroopas viljub ta peamiselt oktoobrist maini, tippudega oktoobris ning aprillis ja mais, ja leebe niiske ilmaga võib ta ilmuda isegi talvekuudel.",
+      "uses": "Söödav, kuid väikese väärtusega. Kasutatakse ainult õhukesi kübaraid, sest jalad on liiga sitked, ja einesse läheb palju seeni. Kübarad tuleb korralikult kuumtöödelda, näiteks keeta umbes kümme minutit ja siis kasutada suppides või praadida, ning neid tohib süüa ainult siis, kui määramine on kindel.",
+      "confusion": "Käbinarmik (Auriscalpium vulgare) kasvab samuti kuuse- ja männikäbidest, kuid tal on karvane, külgsuunas asetsev jalg, neerukujuline kübar ja lehekeste asemel okkad; ta on mittesöödav. Juur-ebakõrges (Hymenopellis radicata) on samuti pika juureneva jalaga, kuid tema kübar on 4–10 cm lai, limane ja kortsuline ning lehekesed laiad ja valged, ning ta kasvab maetud puidult, mitte käbidelt; ta on söödav. Puidu-sametkõrges (Flammulina velutipes) on talveseen oranžikaspruuni limase kübara ja alusest sametjalt tumepruuni jalaga; ta kasvab kobaratena puidul ja on söödav. Harilik metskõrges (Gymnopus dryophilus) on heleda kuni roostepruuni kübara, väga tihedate lehekeste ning siledalt õõnsa jalaga ilma juurataolise jätketa ning kasvab suvel ja sügisel lehe- ja okkaaluspinnal; ta on tingimisi söödav.",
+      "notes": "Parim tunnus on väike pruun kübar valgete lehekeste ja õhukese sitke jalaga, mis kasvab kuusekäbist, sageli pika juurataolise jätkega maetud käbini, ja enamik leide langeb oktoobri ja mai vahele. Männikäbidel kasvavad lähisugulased näevad peaaegu samasugused välja ning erinevad peamiselt käbi, kibeda maitse või mikroskoopiliste tunnuste poolest, ja kuusekäbidel kasvav väike kellukakübaraga seen lõhnab kloori järele, seepärast tuleb alati kontrollida, millisest käbist ta kasvab.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Kuuse-k%C3%A4bik%C3%B5rges",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "kuuse-käbikõrges"
+    },
+    "fa": {
+      "description": "قارچی کوچک و باریک با کلاهکی صاف و خاکستری‌قهوه‌ای و ساقه‌ای نازک و سخت که زیر خاک به‌صورت امتدادی ریشه‌مانند تا یک مخروط صنوبر افتاده و اغلب نیمه‌مدفون ادامه می‌یابد. تیغه‌ها سفید تا خاکستری روشن و نسبتاً متراکم‌اند. این قارچ گروهی رشد می‌کند، بیشتر از پاییز تا بهار، و گوشتش نازک و ملایم است.",
+      "cap": "قطر کلاهک ۱–۴ سانتی‌متر و معمولاً ۱٫۵–۳٫۵ سانتی‌متر است؛ از نیم‌کروی تا محدب است و زود پهن می‌شود و گاهی برآمدگی کوتاه و کندی دارد. سطح آن صاف، بدون کرک و مات است و از خاکستری‌اخرایی از طریق قهوه‌ای مایل به قرمز تا قهوه‌ای تیره تغییر می‌کند و اغلب در مرکز تیره‌تر و به‌سوی لبه روشن‌تر است. در سایه یا زیر برف می‌تواند خاکستری شاخی روشن تا تقریباً سفید باشد. در حالت مرطوب لبه اندکی شفاف است و تیغه‌ها به‌صورت خطوط ظریف از آن دیده می‌شوند.",
+      "hymenium": "تیغه‌ها نسبتاً متراکم، پهن و نازک‌اند و نزدیک ساقه گرد یا کنده‌شده‌اند، به‌طوری که تقریباً آزاد به نظر می‌رسند. رنگ آن‌ها سفید تا خاکستری روشن است.",
+      "stipe": "ساقه بالای خاک ۳–۱۰ سانتی‌متر طول و فقط ۰٫۱–۰٫۲۵ سانتی‌متر ضخامت دارد، استوانه‌ای، محکم، سخت و براق است. بالای آن مایل به سفید است، به‌سوی پایه زرد‌قهوه‌ای تا اخرایی مایل به قرمز، و حلقه ندارد. زیر خاک به‌صورت امتدادی لیفی، کرکدار و ریشه‌مانند تا حدود ۱۰ سانتی‌متر ادامه می‌یابد که به یک مخروط صنوبر مدفون می‌چسبد؛ هرچه مخروط عمیق‌تر باشد ساقه بلندتر است. اندام‌های میوه‌ای که از مخروط‌های روی سطح می‌رویند ساقه‌ای بسیار کوتاه‌تر دارند.",
+      "flesh": "گوشت بسیار نازک، مایل به سفید و سخت است. بوی ضعیف قارچی و طعمی ملایم دارد و هنگام بریدن تغییر رنگ نمی‌دهد.",
+      "sporePrint": "اسپورپرینت سفید است. اسپورها صاف، بیضوی و بی‌رنگ‌اند، به اندازه ۴–۷ × ۲٫۵–۴ میکرومتر، و با ید رنگ نمی‌گیرند (غیرآمیلوئید).",
+      "habitat": "ساپروتروفی است که مخروط‌های افتاده صنوبر را که روی زمین افتاده یا در خاک، خزه و بستر سوزنی‌برگ‌ها مدفون‌اند تجزیه می‌کند، در جنگل‌های طبیعی صنوبر و نهالستان‌ها روی خاک مرطوب و بیشتر کم‌آهک. اغلب از یک مخروط واحد اندام‌های میوه‌ای فراوان می‌رویند. در اروپا بیشتر از اکتبر تا مه میوه می‌دهد، با اوج در اکتبر و دوباره در آوریل و مه، و در هوای معتدل و مرطوب حتی در میانه زمستان نیز ظاهر می‌شود.",
+      "uses": "خوراکی است اما ارزش اندکی دارد. فقط کلاهک‌های نازک مصرف می‌شود، زیرا ساقه‌ها بسیار سخت‌اند و برای یک وعده غذا به تعداد زیادی نیاز است. کلاهک‌ها را باید کاملاً پخت، برای مثال حدود ده دقیقه جوشاند و سپس در سوپ به کار برد یا سرخ کرد، و فقط وقتی شناسایی قطعی است باید خورد.",
+      "confusion": "Auriscalpium vulgare نیز روی مخروط‌های صنوبر و کاج می‌روید، اما ساقه‌ای کرکدار و غیرمرکزی، کلاهکی کلیوی‌شکل و به‌جای تیغه خار دارد؛ خوراکی نیست. Hymenopellis radicata نیز ساقه‌ای بلند و ریشه‌دار دارد، اما کلاهکش ۴–۱۰ سانتی‌متر، لزج و چروکیده با تیغه‌های پهن سفید است و روی چوب مدفون می‌روید نه روی مخروط؛ خوراکی است. Flammulina velutipes قارچی زمستانی است با کلاهک نارنجی‌قهوه‌ای لزج و ساقه‌ای که به‌سوی پایه قهوه‌ای تیره و مخملی است؛ خوشه‌ای روی چوب می‌روید و خوراکی است. Gymnopus dryophilus کلاهکی قهوه‌ای روشن تا زنگاری، تیغه‌های بسیار متراکم و ساقه‌ای صاف و توخالی بدون امتداد ریشه‌مانند دارد و در تابستان و پاییز در بستر برگ و سوزن می‌روید؛ با احتیاط خوراکی است.",
+      "notes": "بهترین نشانه کلاهکی کوچک و قهوه‌ای با تیغه‌های سفید و ساقه‌ای نازک و سخت است که از مخروط صنوبر می‌روید، اغلب با امتدادی بلند و ریشه‌مانند تا مخروطی مدفون، و بیشتر یافته‌ها بین اکتبر و مه‌اند. خویشاوندان نزدیکی که روی مخروط‌های کاج می‌رویند تقریباً همانند به نظر می‌رسند و بیشتر از نظر مخروط، طعم تلخ یا ویژگی‌های میکروسکوپی تفاوت دارند، و قارچ کوچک زنگوله‌کلاه روی مخروط‌های صنوبر بوی کلر می‌دهد؛ پس همیشه باید بررسی کرد که از کدام مخروط می‌روید.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Pieni, hoikka sieni, jolla on sileä, ruskeanharmaa lakki ja ohut, sitkeä jalka, joka jatkuu maan alla juurimaisena jatkeena pudonneeseen, usein puoliksi hautautuneeseen kuusenkäpyyn. Heltat ovat valkoiset tai vaaleanharmaat ja melko tiheät. Se kasvaa ryhmissä, enimmäkseen syksystä kevääseen, ja sen lihas on ohutta ja mietoa.",
+      "cap": "Lakki on 1–4 cm leveä, yleensä 1,5–3,5 cm, puolipallomainen tai kupera ja pian levinnyt, joskus matalan tylpän kyhmyn kanssa. Se on sileä, paljas ja himmeä, harmaanruskeasta punaruskeaan ja tummanruskeaan, usein keskeltä tummempi ja reunaa kohti vaaleampi. Varjossa tai lumen alla se voi olla vaaleansarvenharmaa tai lähes valkoinen. Märkänä reuna on heikosti läpikuultava ja heltat kuultavat siitä hienoina juovina.",
+      "hymenium": "Heltat ovat melko tiheät, leveät ja ohuet, jalan kohdalla pyöristyneet tai lovettuneet, joten ne näyttävät lähes vapailta. Ne ovat valkoiset tai vaaleanharmaat.",
+      "stipe": "Jalka on maan päällä 3–10 cm pitkä ja vain 0,1–0,25 cm paksu, lieriömäinen, luja, sitkeä ja kiiltävä. Yläosasta se on valkeahko, tyveä kohti kellanruskea tai punertavan okra, eikä siinä ole rengasta. Maan alla se jatkuu säikeisenä, karvaisena, juurimaisena jatkeena, joka on enintään noin 10 cm pitkä ja kiinnittyy hautautuneeseen kuusenkäpyyn, joten mitä syvemmällä käpy on, sitä pidempi jalka on. Pinnalla makaavista käpyistä kasvavien itiöemien jalka on paljon lyhyempi.",
+      "flesh": "Liha on hyvin ohutta, valkeahkoa ja sitkeää. Sillä on heikko sienen tuoksu ja mieto maku, eikä se muuta väriään leikattaessa.",
+      "sporePrint": "Itiöjauhe on valkoinen. Itiöt ovat sileitä, ellipsoidisia ja värittömiä, 4–7 × 2,5–4 µm, eivätkä värjäänny jodissa (ei-amyloidisia).",
+      "habitat": "Se on lahottaja, joka hajottaa maassa makaavia tai maahan, sammaleeseen ja neulaskarikkeeseen hautautuneita pudonneita kuusenkäpyjä luonnonmetsissä ja istutuksissa kosteilla, enimmäkseen kalkittomilla mailla. Usein yhdestä käpystä kasvaa useita itiöemiä. Euroopassa se kasvaa pääasiassa lokakuusta toukokuuhun, huippuina lokakuu sekä huhti- ja toukokuu, ja leudolla, kosteella säällä se voi ilmestyä jopa keskitalvella.",
+      "uses": "Syötävä, mutta vähäarvoinen. Vain ohuet lakit käytetään, koska jalat ovat liian sitkeitä, ja ateriaan tarvitaan paljon sieniä. Lakit on kypsennettävä huolellisesti, esimerkiksi keitettävä noin kymmenen minuuttia ja sitten käytettävä keitoissa tai paistettava, ja ne saa syödä vain, kun tunnistus on varma.",
+      "confusion": "Käpyorakas (Auriscalpium vulgare) kasvaa myös kuusen- ja männynkävyistä, mutta sillä on karvainen, sivulle asettunut jalka, munuaisenmuotoinen lakki ja heltojen sijasta piikit; se on syömäkelvoton. Kurttujuurekas (Hymenopellis radicata) on myös pitkäjuurinen, mutta sen lakki on 4–10 cm leveä, limainen ja ryppyinen ja heltat leveät ja valkoiset, ja se kasvaa maahan hautautuneesta puusta, ei käpyjen päältä; se on syötävä. Puistotalvijuurekas (Flammulina velutipes) on talvisieni, jolla on oranssinruskea, limainen lakki ja tyveä kohti samettisen tummanruskea jalka; se kasvaa ryhminä puulla ja on syötävä. Kalpeajuurekas (Gymnopus dryophilus) on vaaleanruskea tai ruosteenruskea lakiltaan, sen heltat ovat hyvin tiheät ja jalka sileä ja ontto ilman juurimaista jatketta, ja se kasvaa lehti- ja neulaskarikkeessa kesällä ja syksyllä; se on ehdollisesti syötävä.",
+      "notes": "Paras tuntomerkki on pieni ruskea lakki, valkoiset heltat ja ohut, sitkeä jalka, joka kasvaa kuusenkävystä, usein pitkällä juurimaisella jatkeella hautautuneeseen käpyyn, ja useimmat löydöt osuvat lokakuun ja toukokuun välille. Männynkävyillä kasvavat läheiset sukulaiset näyttävät lähes samanlaisilta ja eroavat lähinnä kävystä, katkeran maun tai mikroskooppisten tuntomerkkien perusteella, ja kuusenkävyillä kasvava pieni kellomainen lakkisieni haisee klooriselta, joten on aina tarkistettava, mistä kävystä sieni kasvaa.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Kuusenk%C3%A4pynahikas",
+        "https://api.gbif.org/v1/species/5243623/vernacularNames"
+      ],
+      "label": "kuusenkäpynahikas"
+    },
+    "fr": {
+      "description": "Un petit champignon élancé, au chapeau lisse gris brunâtre et au pied mince et coriace qui se prolonge sous terre par un allongement en forme de racine jusqu'à un cône d'épicéa tombé, souvent à demi enfoui. Les lames sont blanches à gris pâle et assez serrées. Il pousse en groupes, surtout de l'automne au printemps, et sa chair est mince et douce.",
+      "cap": "Le chapeau mesure 1–4 cm de diamètre, le plus souvent 1,5–3,5 cm, hémisphérique à convexe puis vite étalé, parfois avec un petit mamelon bas et obtus. Il est lisse, glabre et mat, gris ocre en passant par le brun rouge jusqu'au brun foncé, souvent plus sombre au centre et plus clair vers le bord. À l'ombre ou sous la neige, il peut être gris corne clair à presque blanc. Par temps humide, la marge est légèrement translucide et les lames transparaissent en fines stries.",
+      "hymenium": "Les lames sont assez serrées, larges et minces, arrondies ou échancrées au contact du pied, si bien qu'elles paraissent presque libres. Elles sont blanches à gris pâle.",
+      "stipe": "Le pied mesure 3–10 cm de long hors du sol et seulement 0,1–0,25 cm d'épaisseur, cylindrique, ferme, coriace et luisant. Il est blanchâtre en haut, jaune brun à ocre rougeâtre vers la base, et n'a pas d'anneau. Sous terre, il se prolonge par un allongement fibreux, poilu, en forme de racine, long d'environ 10 cm au plus, qui s'attache à un cône d'épicéa enfoui ; plus le cône est profond, plus le pied est long. Les fructifications issues de cônes posés en surface ont un pied bien plus court.",
+      "flesh": "La chair est très mince, blanchâtre et coriace. Elle a une faible odeur de champignon et une saveur douce, et elle ne change pas de couleur à la coupe.",
+      "sporePrint": "La sporée est blanche. Les spores sont lisses, ellipsoïdes et incolores, de 4–7 × 2,5–4 µm, et ne se colorent pas dans l'iode (non amyloïdes).",
+      "habitat": "C'est un saprotrophe qui décompose les cônes d'épicéa tombés, posés sur le sol ou enfouis dans la terre, la mousse et la litière d'aiguilles, dans les pessières naturelles et les plantations sur sols humides, le plus souvent pauvres en calcaire. Souvent, de nombreuses fructifications sortent d'un même cône. En Europe, il fructifie surtout d'octobre à mai, avec des pics en octobre puis en avril et en mai, et par temps doux et humide il peut apparaître même en plein hiver.",
+      "uses": "Comestible, mais de faible valeur. Seuls les chapeaux minces sont utilisés, car les pieds sont trop coriaces, et il en faut beaucoup pour un repas. Les chapeaux doivent être bien cuits, par exemple bouillis environ dix minutes puis employés en soupe ou poêlés, et ne doivent être consommés que si l'identification est certaine.",
+      "confusion": "L'hydne cure-oreilles (Auriscalpium vulgare) pousse aussi sur les cônes d'épicéa et de pin, mais il a un pied velu et excentré, un chapeau réniforme et des aiguillons au lieu de lames ; il est non comestible. La collybie radicante (Hymenopellis radicata) a aussi un long pied raciné, mais son chapeau mesure 4–10 cm, visqueux et ridé, avec de larges lames blanches, et elle pousse sur du bois enfoui, non sur des cônes ; elle est comestible. La collybie à pied velouté (Flammulina velutipes) est un champignon d'hiver au chapeau brun orangé visqueux et au pied velouté brun foncé vers la base ; elle pousse en touffes sur le bois et est comestible. La collybie des chênes (Gymnopus dryophilus) a un chapeau brun clair à roussâtre, des lames très serrées et un pied lisse et creux sans prolongement radiciforme, et elle pousse dans la litière de feuilles et d'aiguilles en été et en automne ; elle est comestible avec prudence.",
+      "notes": "Le meilleur repère est un petit chapeau brun à lames blanches et à pied mince et coriace qui sort d'un cône d'épicéa, souvent avec un long prolongement en forme de racine vers un cône enfoui, et la plupart des récoltes ont lieu entre octobre et mai. Des espèces proches poussant sur les cônes de pin ressemblent presque à celle-ci et s'en distinguent surtout par le cône, une saveur amère ou des caractères microscopiques, et un petit champignon à chapeau en cloche sur les cônes d'épicéa sent le chlore ; il faut donc toujours vérifier de quel cône il sort.",
+      "names": [],
+      "sourceUrls": [
+        "https://taxref.mnhn.fr/api/taxa/519265",
+        "https://gd.eppo.int/taxon/STBSES",
+        "https://api.gbif.org/v1/species/5243623/vernacularNames"
+      ],
+      "label": "collybie des cônes d'épicéa"
+    },
+    "he": {
+      "description": "פטרייה קטנה ודקה בעלת כובע חלק אפור־חום ורגל דקה וקשוחה שממשיכה מתחת לאדמה כהארכה דמוית שורש עד אצטרובל אשוח שנפל, לעיתים קרובות קבור למחצה. הלמלות לבנות עד אפורות בהירות וצפופות למדי. היא גדלה בקבוצות, בעיקר מהסתיו ועד האביב, והבשר דק ובעל טעם עדין.",
+      "cap": "הכובע ברוחב 1–4 ס״מ, בדרך כלל 1.5–3.5 ס״מ, חצי־כדורי עד קמור ובמהרה שטוח, לעיתים עם בליטה נמוכה וקהה. הוא חלק, קירח ועמום, מאפור־אוקר דרך חום־אדמדם ועד חום כהה, לרוב כהה יותר במרכז ובהיר יותר לכיוון השוליים. בצל או מתחת לשלג הוא עשוי להיות אפור־קרן בהיר עד לבן כמעט. כשהוא רטוב השוליים שקופים במקצת והלמלות נראות דרכם כפסים דקים.",
+      "hymenium": "הלמלות צפופות למדי, רחבות ודקות, מעוגלות או חרוצות סמוך לרגל, ולכן הן נראות כמעט חופשיות. הן לבנות עד אפורות בהירות.",
+      "stipe": "הרגל מעל הקרקע באורך 3–10 ס״מ ועוביה 0.1–0.25 ס״מ בלבד, גלילית, מוצקה, קשוחה ומבריקה. בחלקה העליון היא לבנבנה, לכיוון הבסיס חומה־צהבהבה עד אוקר אדמדם, ואין לה טבעת. מתחת לאדמה היא ממשיכה כהארכה סיבית, שעירה ודמוית שורש באורך של עד כ־10 ס״מ, המתחברת לאצטרובל אשוח קבור, ולכן ככל שהאצטרובל עמוק יותר כך הרגל ארוכה יותר. גופי פרי הגדלים מאצטרובלים השוכבים על פני הקרקע בעלי רגל קצרה בהרבה.",
+      "flesh": "הבשר דק מאוד, לבנבן וקשוח. יש לו ריח פטריות חלש וטעם עדין, והוא אינו משנה צבע בחיתוך.",
+      "sporePrint": "הדפס הנבגים לבן. הנבגים חלקים, אליפסיים וחסרי צבע, בגודל 4–7 × 2.5–4 מיקרומטר, ואינם מוכתמים ביוד (לא עמילואידיים).",
+      "habitat": "זהו סאפרוטרוף המפרק אצטרובלי אשוח שנפלו, השוכבים על הקרקע או קבורים באדמה, בטחב ובשכבת מחטים, ביערות אשוח טבעיים ובנטיעות על קרקע לחה, לרוב דלה בסיד. לעיתים קרובות גדלים הרבה גופי פרי מאצטרובל אחד. באירופה הוא נושא פרי בעיקר מאוקטובר עד מאי, עם שיאים באוקטובר ושוב באפריל ובמאי, ובמזג אוויר מתון ולח הוא עשוי להופיע אפילו באמצע החורף.",
+      "uses": "אכיל, אך בעל ערך מועט. משתמשים רק בכובעים הדקים, כי הרגליים קשוחות מדי, ולארוחה דרושים רבים מהם. יש לבשל את הכובעים היטב, למשל כעשר דקות, ואז להשתמש בהם במרקים או לטגן אותם, ולאכול אותם רק כשהזיהוי ודאי.",
+      "confusion": "Auriscalpium vulgare גדלה אף היא על אצטרובלי אשוח ואורן, אך לה רגל שעירה לא מרכזית, כובע בצורת כליה וקוצים במקום למלות; היא אינה אכילה. Hymenopellis radicata אף היא בעלת רגל ארוכה המושרשת, אך כובעה ברוחב 4–10 ס״מ, ריריתי ומקומט, עם למלות לבנות רחבות, והיא גדלה מעץ קבור ולא מאצטרובלים; היא אכילה. Flammulina velutipes היא פטריית חורף בעלת כובע כתום־חום ריריתי ורגל שהיא חומה כהה וקטיפתית לכיוון הבסיס; היא גדלה באשכולות על עץ והיא אכילה. אסימונית היער (Gymnopus dryophilus) בעלת כובע חום בהיר עד חלוד, למלות צפופות מאוד ורגל חלקה וחלולה ללא הארכה דמוית שורש, והיא גדלה בשכבת עלים ומחטים בקיץ ובסתיו; היא אכילה בזהירות.",
+      "notes": "הסימן הטוב ביותר הוא כובע חום קטן עם למלות לבנות ורגל דקה וקשוחה הצומחת מאצטרובל אשוח, לעיתים קרובות עם הארכה ארוכה דמוית שורש אל אצטרובל קבור, ורוב הממצאים הם בין אוקטובר למאי. קרובי משפחה הגדלים על אצטרובלי אורן נראים כמעט זהים ומתבדלים בעיקר באצטרובל, בטעם מריר או בתכונות מיקרוסקופיות, ופטרייה קטנה בעלת כובע פעמוני על אצטרובלי אשוח מדיפה ריח כלור, ולכן תמיד יש לבדוק מאיזה אצטרובל היא גדלה.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक छोटा, पतला कवक जिसकी टोपी चिकनी, भूरी-धूसर होती है और डंठल पतला व सख्त होता है; डंठल भूमि के नीचे जड़ जैसे विस्तार के रूप में गिरे हुए, प्रायः आधे दबे हुए स्प्रूस शंकु तक जाता है। गिल्स सफेद से हल्के धूसर और काफ़ी सटे हुए होते हैं। यह समूहों में उगता है, अधिकतर शरद से वसंत तक, और इसका गूदा पतला व मृदु होता है।",
+      "cap": "टोपी 1–4 सेमी चौड़ी होती है, प्रायः 1.5–3.5 सेमी, अर्धगोलाकार से उत्तल और जल्दी चपटी हो जाती है, कभी-कभी निचले, भोथरे उभार के साथ। यह चिकनी, रोमरहित और मटमैली होती है, धूसर-गेरुए से लालिमायुक्त भूरे और गहरे भूरे तक, प्रायः बीच में गहरी और किनारे की ओर हल्की। छाया में या बर्फ़ के नीचे यह हल्के सींग-धूसर से लगभग सफेद हो सकती है। गीली होने पर किनारा हल्का पारभासी रहता है और गिल्स बारीक धारियों की तरह दिखती हैं।",
+      "hymenium": "गिल्स काफ़ी सटी हुई, चौड़ी और पतली होती हैं, डंठल के पास गोल या कटी हुई, इसलिए लगभग मुक्त दिखती हैं। ये सफेद से हल्की धूसर होती हैं।",
+      "stipe": "डंठल भूमि के ऊपर 3–10 सेमी लंबा और केवल 0.1–0.25 सेमी मोटा, बेलनाकार, दृढ़, सख्त और चमकदार होता है। ऊपर से यह सफेदी लिए होता है, आधार की ओर पीला-भूरा से लालिमायुक्त गेरुआ, और इसमें छल्ला नहीं होता। भूमि के नीचे यह रेशेदार, रोमिल, जड़ जैसे लगभग 10 सेमी तक के विस्तार के रूप में चलता है जो दबे हुए स्प्रूस शंकु से जुड़ता है; शंकु जितना गहरा होता है, डंठल उतना लंबा होता है। सतह पर पड़े शंकुओं से उगने वाले फलनकाय का डंठल कहीं छोटा होता है।",
+      "flesh": "गूदा बहुत पतला, सफेदी लिए और सख्त होता है। इसकी कवक-गंध हल्की और स्वाद मृदु होता है, और काटने पर रंग नहीं बदलता।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु चिकने, दीर्घवृत्ताकार और रंगहीन होते हैं, आकार 4–7 × 2.5–4 माइक्रोमीटर, और आयोडीन में रंगते नहीं (अमाइलॉइड नहीं)।",
+      "habitat": "यह मृतोपजीवी है जो ज़मीन पर पड़े या मिट्टी, काई और सुइयों की परत में दबे गिरे हुए स्प्रूस शंकुओं को सड़ाता है, प्राकृतिक स्प्रूस वनों और रोपणों में नम, अधिकतर चूनारहित मिट्टी पर। प्रायः एक ही शंकु से कई फलनकाय उगते हैं। यूरोप में यह मुख्यतः अक्टूबर से मई तक फलता है, अक्टूबर में और फिर अप्रैल व मई में चरम के साथ, और हल्के, नम मौसम में यह सर्दी के बीच में भी दिख सकता है।",
+      "uses": "खाने योग्य, पर कम मूल्य का। केवल पतली टोपियाँ उपयोग होती हैं, क्योंकि डंठल बहुत सख्त होते हैं, और एक भोजन के लिए बहुत सारे चाहिए। टोपियों को अच्छी तरह पकाना चाहिए, जैसे लगभग दस मिनट उबालकर सूप में डालना या तलना, और इन्हें तभी खाना चाहिए जब पहचान निश्चित हो।",
+      "confusion": "Auriscalpium vulgare भी स्प्रूस और चीड़ के शंकुओं पर उगता है, पर उसका डंठल रोमिल और केंद्र से हटा होता है, टोपी गुर्दे के आकार की होती है और गिल्स की जगह काँटे होते हैं; यह अखाद्य है। Hymenopellis radicata का डंठल भी लंबा और जड़ वाला होता है, पर उसकी टोपी 4–10 सेमी चौड़ी, लसदार और झुर्रीदार होती है, चौड़ी सफेद गिल्स के साथ, और वह शंकुओं पर नहीं बल्कि दबी हुई लकड़ी पर उगता है; यह खाने योग्य है। Flammulina velutipes सर्दियों का कवक है जिसकी टोपी नारंगी-भूरी और लसदार होती है और डंठल आधार की ओर मख़मली गहरा भूरा होता है; यह लकड़ी पर गुच्छों में उगता है और खाने योग्य है। Gymnopus dryophilus की टोपी हल्की भूरी से जंग-रंग की, गिल्स बहुत सटी हुई और डंठल चिकना व खोखला होता है, जड़ जैसे विस्तार के बिना, और यह गर्मियों व शरद में पत्तों व सुइयों की परत में उगता है; यह सावधानी से खाने योग्य है।",
+      "notes": "सबसे अच्छा संकेत सफेद गिल्स वाली छोटी भूरी टोपी और पतला, सख्त डंठल है जो स्प्रूस शंकु से उगता है, प्रायः दबे हुए शंकु तक जाते लंबे, जड़ जैसे विस्तार के साथ, और अधिकांश खोजें अक्टूबर से मई के बीच होती हैं। चीड़ के शंकुओं पर उगने वाले निकट संबंधी लगभग एक जैसे दिखते हैं और मुख्यतः शंकु, कड़वे स्वाद या सूक्ष्मदर्शीय लक्षणों से भिन्न होते हैं, और स्प्रूस शंकुओं पर उगने वाला घंटी जैसी टोपी वाला छोटा कवक क्लोरीन जैसी गंध देता है, इसलिए हमेशा जाँचें कि वह किस शंकु से उग रहा है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Mala, vitka gljiva s glatkim, smeđesivim klobukom i tankom, žilavom stručkom koja se pod zemljom nastavlja korijenastim produžetkom do otpalog, često napola zakopanog smrekova češera. Listići su bijeli do svijetlosivi i prilično gusti. Raste u skupinama, uglavnom od jeseni do proljeća, a meso je tanko i blagog okusa.",
+      "cap": "Klobuk je širok 1–4 cm, obično 1,5–3,5 cm, polukuglast do izbočen i uskoro raširen, ponekad s niskom tupom kvrgom. Gladak je, gol i mat, sivookerast preko crvenkastosmeđe do tamnosmeđe, često u sredini tamniji, a prema rubu svjetliji. U sjeni ili pod snijegom može biti svijetlo rožnatosiv do gotovo bijel. Kad je vlažan, rub je blago proziran, a listići se kroz njega vide kao fine pruge.",
+      "hymenium": "Listići su prilično gusti, široki i tanki, uz stručak zaobljeni ili izrezani pa izgledaju gotovo slobodni. Bijeli su do svijetlosivi.",
+      "stipe": "Stručak je iznad zemlje dug 3–10 cm i debeo samo 0,1–0,25 cm, valjkast, čvrst, žilav i sjajan. Pri vrhu je bjelkast, prema dnu žutosmeđ do crvenkastookeran i nema prsten. Pod zemljom se nastavlja vlaknastim, dlakavim korijenastim produžetkom dugim do oko 10 cm koji se prihvaća za zakopani smrekov češer, pa je stručak to duži što dublje leži češer. Plodna tijela koja rastu iz češera na površini imaju znatno kraći stručak.",
+      "flesh": "Meso je vrlo tanko, bjelkasto i žilavo. Ima slab gljivasti miris i blag okus te se na prerezu ne mijenja u boji.",
+      "sporePrint": "Otisak spora je bijel. Spore su glatke, elipsoidne i bezbojne, veličine 4–7 × 2,5–4 µm, i ne boje se jodom (neamiloidne).",
+      "habitat": "Saprotrof je koji razgrađuje otpale smrekove češere, položene na tlo ili zakopane u zemlju, mahovinu i iglice, u prirodnim smrekovim šumama i nasadima na vlažnim, većinom na vapnu siromašnim tlima. Iz jednog češera često raste mnogo plodnih tijela. U Europi plodi uglavnom od listopada do svibnja, s vrhuncima u listopadu te u travnju i svibnju, a u blagom, vlažnom vremenu može se pojaviti i usred zime.",
+      "uses": "Jestiva je, ali skromne vrijednosti. Koriste se samo tanki klobuci jer su stručci pretvrdi, a za obrok ih treba mnogo. Klobuke treba temeljito toplinski obraditi, na primjer kuhati oko deset minuta pa upotrijebiti u juhama ili ispržiti, a jesti ih samo kad je određivanje sigurno.",
+      "confusion": "Auriscalpium vulgare također raste iz smrekovih i borovih češera, ali ima dlakav, ekscentričan stručak, bubrežast klobuk i bodlje umjesto listića; nejestiv je. Glatkonoga korjenjača (Hymenopellis radicata) također ima dugačak ukorijenjen stručak, ali je njezin klobuk širok 4–10 cm, sluzav i naboran, sa širokim bijelim listićima, a raste iz zakopanog drva, ne iz češera; jestiva je. Baršunasta panjevčica (Flammulina velutipes) zimska je gljiva s narančastosmeđim sluzavim klobukom i stručkom koji je prema dnu baršunasto tamnosmeđ; raste u grozdovima na drvu i jestiva je. Gymnopus dryophilus ima svijetlosmeđ do hrđast klobuk, vrlo guste listiće i gladak, šupalj stručak bez korijenastog produžetka, a raste u opalom lišću i iglicama ljeti i u jesen; uvjetno je jestiv.",
+      "notes": "Najbolji je putokaz mali smeđi klobuk s bijelim listićima i tankim, žilavim stručkom koji raste iz smrekova češera, često s dugim korijenastim produžetkom do zakopanog češera, a većina nalaza pada između listopada i svibnja. Bliski srodnici koji rastu na borovim češerima izgledaju gotovo isto i razlikuju se uglavnom po češeru, gorkom okusu ili mikroskopskim obilježjima, a mala gljiva zvonastog klobuka na smrekovim češerima miriše na klor, zato uvijek treba provjeriti iz kojeg češera raste.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.cromushrooms.eu/pregled-vrsta?id=2727&option=com_content&view=article",
+        "https://www.agroportal.hr/gljivarstvo/32179"
+      ],
+      "label": "smrekova češerka"
+    },
+    "hu": {
+      "description": "Kis, karcsú gomba sima, barnásszürke kalappal és vékony, szívós tönkkel, amely a föld alatt gyökérszerű nyúlványként folytatódik egy lehullott, gyakran félig betemetett lucfenyőtobozig. A lemezek fehértől világosszürkéig terjednek, és meglehetősen sűrűek. Csoportosan nő, leginkább ősztől tavaszig, húsa vékony és lágy ízű.",
+      "cap": "A kalap 1–4 cm széles, többnyire 1,5–3,5 cm, félgömb alakútól domborúig terjed, majd hamar kiterül, olykor alacsony, tompa púppal. Sima, kopasz és matt, szürkésokkertől vörösesbarnán át sötétbarnáig, gyakran közepén sötétebb, széle felé világosabb. Árnyékban vagy hó alatt világos szarúszürke, majdnem fehér is lehet. Nedvesen a széle gyengén áttetsző, és a lemezek finom csíkokként látszanak át rajta.",
+      "hymenium": "A lemezek meglehetősen sűrűek, szélesek és vékonyak, a tönknél lekerekítettek vagy kivágottak, ezért szinte szabadnak látszanak. Fehérek vagy világosszürkék.",
+      "stipe": "A tönk a föld felett 3–10 cm hosszú és mindössze 0,1–0,25 cm vastag, hengeres, kemény, szívós és fényes. Felül fehéres, a töve felé sárgásbarna vagy vöröses okkerszínű, gyűrűje nincs. A föld alatt rostos, szőrös, gyökérszerű nyúlványként folytatódik, amely legfeljebb körülbelül 10 cm hosszú, és egy eltemetett lucfenyőtobozhoz tapad, ezért minél mélyebben van a toboz, annál hosszabb a tönk. A felszínen fekvő tobozokból növő termőtestek tönkje sokkal rövidebb.",
+      "flesh": "A húsa nagyon vékony, fehéres és szívós. Szaga gyengén gombaszerű, íze lágy, és vágásra nem változtatja a színét.",
+      "sporePrint": "A spórapor fehér. A spórák simák, ellipszis alakúak és színtelenek, 4–7 × 2,5–4 µm méretűek, és jódban nem festődnek (nem amiloidok).",
+      "habitat": "Szaprotróf, amely a talajon fekvő vagy a földbe, mohába és tűavarba temetett lehullott lucfenyőtobozokat bontja természetes lucosokban és ültetvényekben, nedves, többnyire mészszegény talajon. Egyetlen tobozból gyakran sok termőtest nő. Európában főleg októbertől májusig terem, csúcsa októberben, majd áprilisban és májusban van, enyhe, nedves időben pedig télközépen is megjelenhet.",
+      "uses": "Ehető, de csekély értékű. Csak a vékony kalapokat használják, mert a tönkök túl szívósak, és egy ételhez sok kell belőlük. A kalapokat alaposan hőkezelni kell, például körülbelül tíz percig főzni, majd levesekben felhasználni vagy kisütni, és csak akkor szabad megenni, ha a határozás biztos.",
+      "confusion": "A tobozgereben (Auriscalpium vulgare) szintén lucfenyő- és fenyőtobozon nő, de szőrös, külpontos tönkje, vese alakú kalapja és lemezek helyett tüskéi vannak; nem ehető. A nyálkás gyökeresfülőke (Hymenopellis radicata) szintén hosszú, gyökerező tönkű, de kalapja 4–10 cm, nyálkás és ráncos, széles fehér lemezekkel, és eltemetett fán nő, nem tobozon; ehető. A téli fülőke (Flammulina velutipes) téli gomba narancsbarna, nyálkás kalappal és a töve felé bársonyosan sötétbarna tönkkel; csomókban nő fán, és ehető. A rozsdásszárú fülőke (Gymnopus dryophilus) kalapja világosbarnától rozsdásig terjed, lemezei nagyon sűrűk, tönkje sima és üreges, gyökérszerű nyúlvány nélkül, és nyáron meg ősszel lomb- és tűavarban nő; feltételesen ehető.",
+      "notes": "A legjobb támpont a kis barna kalap fehér lemezekkel és vékony, szívós tönkkel, amely lucfenyőtobozból nő, gyakran hosszú, gyökérszerű nyúlvánnyal egy eltemetett tobozig, és a legtöbb lelet októbertől májusig esik. A fenyőtobozokon növő közeli rokonok majdnem ugyanilyenek, és főleg a tobozban, a keserű ízben vagy mikroszkopikus jegyekben különböznek, a lucfenyőtobozokon növő kis harang alakú kalapú gomba pedig klórszagú, ezért mindig ellenőrizni kell, melyik tobozból nő.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Lucos_tobozf%C3%BCl%C5%91ke",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "lucos tobozfülőke"
+    },
+    "id": {
+      "description": "Jamur kecil dan ramping dengan tudung halus berwarna cokelat keabu-abuan dan tangkai tipis yang liat, yang di bawah tanah berlanjut sebagai perpanjangan menyerupai akar hingga ke kerucut cemara yang jatuh, sering kali setengah terkubur. Bilahnya putih hingga abu-abu pucat dan cukup rapat. Jamur ini tumbuh berkelompok, terutama dari musim gugur hingga musim semi, dan dagingnya tipis dan lembut rasanya.",
+      "cap": "Tudung berdiameter 1–4 cm, biasanya 1,5–3,5 cm, berbentuk setengah bola hingga cembung dan segera mendatar, kadang dengan tonjolan rendah yang tumpul. Permukaannya halus, gundul, dan kusam, dari cokelat keabu-abuan oker melalui cokelat kemerahan hingga cokelat tua, sering lebih gelap di tengah dan lebih pucat ke arah tepi. Di tempat teduh atau di bawah salju, warnanya bisa abu-abu tanduk pucat hingga hampir putih. Saat basah, tepinya sedikit tembus cahaya dan bilahnya tampak sebagai garis-garis halus.",
+      "hymenium": "Bilahnya cukup rapat, lebar, dan tipis, membulat atau berlekuk di dekat tangkai sehingga tampak hampir bebas. Warnanya putih hingga abu-abu pucat.",
+      "stipe": "Tangkai panjangnya 3–10 cm di atas tanah dan tebalnya hanya 0,1–0,25 cm, silindris, kokoh, liat, dan mengilap. Bagian atasnya keputihan, ke arah pangkal cokelat kekuningan hingga oker kemerahan, dan tidak bercincin. Di bawah tanah tangkai berlanjut sebagai perpanjangan berserat, berbulu, menyerupai akar sepanjang hingga sekitar 10 cm yang menempel pada kerucut cemara yang terkubur; makin dalam kerucut terletak, makin panjang tangkainya. Tubuh buah yang tumbuh dari kerucut di permukaan memiliki tangkai yang jauh lebih pendek.",
+      "flesh": "Dagingnya sangat tipis, keputihan, dan liat. Baunya samar seperti jamur dan rasanya lembut, serta tidak berubah warna saat dipotong.",
+      "sporePrint": "Cetakan spora berwarna putih. Sporanya halus, elips, dan tak berwarna, berukuran 4–7 × 2,5–4 µm, dan tidak berwarna dalam yodium (nonamiloid).",
+      "habitat": "Jamur ini saprotrof yang menguraikan kerucut cemara yang jatuh, baik yang tergeletak di tanah maupun yang terkubur dalam tanah, lumut, dan serasah daun jarum, di hutan cemara alami dan perkebunan pada tanah lembap yang umumnya miskin kapur. Sering kali banyak tubuh buah tumbuh dari satu kerucut. Di Eropa jamur ini berbuah terutama dari Oktober hingga Mei, dengan puncak pada Oktober dan lagi pada April dan Mei, dan pada cuaca sejuk yang lembap dapat muncul bahkan di tengah musim dingin.",
+      "uses": "Dapat dimakan, tetapi bernilai rendah. Hanya tudung tipisnya yang dipakai karena tangkainya terlalu liat, dan diperlukan banyak untuk satu hidangan. Tudung harus dimasak matang, misalnya direbus sekitar sepuluh menit lalu dipakai dalam sup atau digoreng, dan hanya boleh dimakan bila identifikasinya pasti.",
+      "confusion": "Auriscalpium vulgare juga tumbuh dari kerucut cemara dan pinus, tetapi memiliki tangkai berbulu yang tidak di tengah, tudung berbentuk ginjal, dan duri sebagai pengganti bilah; tidak dapat dimakan. Hymenopellis radicata juga memiliki tangkai panjang yang berakar, tetapi tudungnya 4–10 cm, berlendir dan berkerut dengan bilah putih lebar, dan tumbuh dari kayu terkubur, bukan dari kerucut; dapat dimakan. Flammulina velutipes adalah jamur musim dingin dengan tudung cokelat jingga yang berlendir dan tangkai yang cokelat tua beludru ke arah pangkal; tumbuh bergerombol pada kayu dan dapat dimakan. Gymnopus dryophilus memiliki tudung cokelat muda hingga berkarat, bilah sangat rapat, dan tangkai halus berongga tanpa perpanjangan menyerupai akar, serta tumbuh di serasah daun dan jarum pada musim panas dan gugur; dapat dimakan dengan hati-hati.",
+      "notes": "Petunjuk terbaik adalah tudung cokelat kecil dengan bilah putih dan tangkai tipis yang liat yang tumbuh dari kerucut cemara, sering dengan perpanjangan panjang menyerupai akar ke kerucut yang terkubur, dan sebagian besar temuan jatuh antara Oktober dan Mei. Kerabat dekat yang tumbuh pada kerucut pinus tampak hampir sama dan terutama dibedakan oleh kerucutnya, rasa pahit, atau ciri mikroskopis, dan jamur kecil bertudung lonceng pada kerucut cemara berbau klorin, sehingga selalu periksa dari kerucut apa jamur itu tumbuh.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un fungo piccolo e slanciato, con cappello liscio grigio-brunastro e gambo sottile e tenace che sotto terra prosegue in un prolungamento a forma di radice fino a una pigna di abete rosso caduta, spesso semisepolta. Le lamelle sono bianche o grigio chiaro e piuttosto fitte. Cresce in gruppi, soprattutto dall'autunno alla primavera, e la sua carne è sottile e delicata.",
+      "cap": "Il cappello misura 1–4 cm di diametro, di solito 1,5–3,5 cm, da emisferico a convesso e presto disteso, a volte con un umbone basso e ottuso. È liscio, glabro e opaco, da grigio ocra a bruno rossastro e bruno scuro, spesso più scuro al centro e più chiaro verso il margine. All'ombra o sotto la neve può essere grigio corno chiaro o quasi bianco. Con l'umido il margine è leggermente traslucido e le lamelle traspaiono come sottili strisce.",
+      "hymenium": "Le lamelle sono piuttosto fitte, larghe e sottili, arrotondate o smarginate al gambo, così da sembrare quasi libere. Sono bianche o grigio chiaro.",
+      "stipe": "Il gambo è lungo 3–10 cm fuori terra e spesso solo 0,1–0,25 cm, cilindrico, sodo, tenace e lucido. È biancastro in alto, giallo-bruno o ocra rossastro verso la base, e privo di anello. Sotto terra prosegue in un prolungamento fibroso, peloso, a forma di radice, lungo fino a circa 10 cm, che si attacca a una pigna di abete rosso sepolta, per cui più la pigna è profonda, più il gambo è lungo. I carpofori nati da pigne in superficie hanno un gambo molto più corto.",
+      "flesh": "La carne è molto sottile, biancastra e tenace. Ha un debole odore di fungo e un sapore dolce, e non cambia colore al taglio.",
+      "sporePrint": "La sporata è bianca. Le spore sono lisce, ellissoidali e incolori, di 4–7 × 2,5–4 µm, e non si colorano con lo iodio (non amiloidi).",
+      "habitat": "È un saprotrofo che decompone le pigne di abete rosso cadute, appoggiate al suolo o sepolte nella terra, nel muschio e nella lettiera di aghi, nelle peccete naturali e nelle piantagioni su suoli umidi, per lo più poveri di calcare. Spesso da una sola pigna nascono molti carpofori. In Europa fruttifica soprattutto da ottobre a maggio, con picchi in ottobre e di nuovo in aprile e maggio, e con tempo mite e umido può comparire anche in pieno inverno.",
+      "uses": "Commestibile, ma di scarso valore. Si usano solo i cappelli sottili, perché i gambi sono troppo tenaci, e ne servono molti per un pasto. I cappelli vanno ben cotti, per esempio bolliti circa dieci minuti e poi usati in zuppe o saltati, e vanno mangiati solo quando l'identificazione è certa.",
+      "confusion": "Auriscalpium vulgare cresce anch'esso su pigne di abete rosso e di pino, ma ha un gambo peloso ed eccentrico, un cappello reniforme e aculei al posto delle lamelle; non è commestibile. Hymenopellis radicata ha anch'esso un lungo gambo radicante, ma il suo cappello misura 4–10 cm, è viscido e rugoso, con larghe lamelle bianche, e cresce su legno sepolto, non su pigne; è commestibile. Flammulina velutipes è un fungo invernale con cappello bruno-arancio viscido e un gambo vellutato bruno scuro verso la base; cresce in cespi sul legno ed è commestibile. Gymnopus dryophilus ha un cappello da bruno chiaro a rossiccio, lamelle molto fitte e un gambo liscio e cavo senza prolungamento radicante, e cresce nella lettiera di foglie e aghi in estate e autunno; è commestibile con cautela.",
+      "notes": "L'indizio migliore è un piccolo cappello bruno con lamelle bianche e un gambo sottile e tenace che esce da una pigna di abete rosso, spesso con un lungo prolungamento a forma di radice verso una pigna sepolta, e la maggior parte dei ritrovamenti cade tra ottobre e maggio. Specie affini che crescono su pigne di pino sono quasi identiche e si distinguono soprattutto per la pigna, per un sapore amaro o per caratteri microscopici, e un piccolo fungo dal cappello campanulato sulle pigne di abete rosso odora di cloro, perciò conviene sempre controllare da quale pigna nasce.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "滑らかな褐灰色の傘と細くて強靭な柄をもつ小型の細身のきのこで、柄は地中で根のような延長部となって、落下した、しばしば半ば埋もれたトウヒの球果につながる。ヒダは白色から淡灰色でやや密。群生し、主に秋から春にかけて発生し、肉は薄くて穏やかな味である。",
+      "cap": "傘は直径1–4 cm、通常は1.5–3.5 cmで、半球形から丸山形、のちに平らに開き、ときに低い鈍い突起をもつ。表面は滑らかで無毛、つや消しで、灰黄土色から赤褐色を経て暗褐色まで変化し、しばしば中央が濃く縁に向かって淡い。日陰や雪の下では淡い角灰色からほぼ白色になることがある。湿ると縁がやや透け、ヒダが細い条線として見える。",
+      "hymenium": "ヒダはやや密で、幅広く薄く、柄の近くで丸いか湾入するため、ほぼ離生に見える。白色から淡灰色である。",
+      "stipe": "柄は地上部で長さ3–10 cm、太さはわずか0.1–0.25 cmで、円柱形、堅く、強靭で光沢がある。上部は白っぽく、基部に向かって黄褐色から赤みを帯びた黄土色となり、つばはない。地中では繊維状で毛のある根のような延長部が約10 cmまで続き、埋もれたトウヒの球果に付着する。球果が深いほど柄は長くなる。地表の球果から出る子実体の柄ははるかに短い。",
+      "flesh": "肉は非常に薄く、白っぽくて強靭である。かすかにきのこの香りがあり、味は穏やかで、切っても変色しない。",
+      "sporePrint": "胞子紋は白色である。胞子は平滑で楕円形、無色で、大きさは4–7 × 2.5–4 µm、ヨウ素で染まらない（非アミロイド）。",
+      "habitat": "腐生菌で、地面に落ちているか土壌・コケ・針葉の堆積に埋もれた落下したトウヒの球果を分解し、湿った、おもに石灰分の乏しい土壌の天然のトウヒ林や植林地に生える。1つの球果から多数の子実体が出ることが多い。ヨーロッパでは主に10月から5月に発生し、10月と、4月から5月にピークがあり、穏やかで湿った天候なら真冬にも現れることがある。",
+      "uses": "食用になるが価値は低い。柄が硬すぎるため薄い傘だけを使い、1食分にはたくさん必要である。傘は十分に加熱し、例えば約10分ゆでてからスープに使うか炒め、同定が確実なときだけ食べること。",
+      "confusion": "マツカサタケ (Auriscalpium vulgare) もトウヒやマツの球果から生えるが、毛のある偏心生の柄、腎臓形の傘をもち、ヒダの代わりに針をもつ。食べられない。ツエタケ (Hymenopellis radicata) も長く根を張る柄をもつが、傘は4–10 cmで粘性があり、しわがあり、幅広い白いヒダをもち、球果ではなく埋もれた木から生える。食用である。Flammulina velutipes は冬のきのこで、橙褐色で粘性のある傘と、基部に向かってビロード状の暗褐色になる柄をもつ。木の上に束生し、食用である。モリノカレバタケ (Gymnopus dryophilus) は淡褐色から錆色の傘、非常に密なヒダ、根のような延長部のない平滑な中空の柄をもち、夏から秋に落葉や落ち葉針葉の堆積に生える。注意すれば食べられる。",
+      "notes": "最もよい手がかりは、トウヒの球果から出る、白いヒダと細く強靭な柄をもつ小さな褐色の傘で、しばしば埋もれた球果へ長い根のような延長部が伸びる。発見の大半は10月から5月の間である。マツの球果に生える近縁種はほとんど同じに見え、主に球果、苦味、顕微鏡的特徴で区別され、トウヒの球果に生える鐘形の傘をもつ小さなきのこは塩素の臭いがするので、どの球果から出ているかを必ず確かめること。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5243623/vernacularNames",
+        "https://www.biosurveys.org/taxon/strobilurus-esculentus-492210"
+      ],
+      "label": "マツカサキノコ"
+    },
+    "ko": {
+      "description": "매끄러운 회갈색 갓과 가늘고 질긴 대를 가진 작고 날씬한 버섯으로, 대는 땅속에서 뿌리 같은 연장부로 이어져 떨어진, 흔히 반쯤 묻힌 가문비나무 솔방울에 닿는다. 주름살은 흰색에서 연한 회색이며 비교적 촘촘하다. 무리 지어 자라며 주로 가을부터 봄까지 나고, 살은 얇고 맛이 순하다.",
+      "cap": "갓은 지름 1–4 cm, 보통 1.5–3.5 cm이고 반구형에서 볼록한 모양을 거쳐 곧 편평해지며, 때로 낮고 둔한 돌기가 있다. 표면은 매끄럽고 털이 없으며 광택이 없고, 회황토색에서 붉은 갈색을 거쳐 짙은 갈색까지 변하며, 흔히 가운데가 더 짙고 가장자리로 갈수록 연하다. 그늘이나 눈 아래에서는 연한 뿔회색에서 거의 흰색일 수 있다. 젖으면 가장자리가 약간 투명해져 주름살이 가는 줄무늬로 비친다.",
+      "hymenium": "주름살은 비교적 촘촘하고 넓고 얇으며, 대 가까이에서 둥글거나 홈이 파여 거의 떨어진 것처럼 보인다. 흰색에서 연한 회색이다.",
+      "stipe": "대는 땅 위로 길이 3–10 cm, 굵기는 0.1–0.25 cm에 불과하며 원통형이고 단단하고 질기며 윤기가 난다. 위쪽은 희끄무레하고 밑동 쪽으로 갈수록 황갈색에서 붉은 황토색이 되며 턱받이는 없다. 땅속에서는 섬유질의 털 있는 뿌리 같은 연장부가 약 10 cm까지 이어져 묻힌 가문비나무 솔방울에 붙으며, 솔방울이 깊을수록 대가 길다. 땅 위에 놓인 솔방울에서 나는 자실체는 대가 훨씬 짧다.",
+      "flesh": "살은 매우 얇고 희끄무레하며 질기다. 버섯 냄새가 약하고 맛이 순하며 자르면 색이 변하지 않는다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 매끈하고 타원형이며 무색이고 크기는 4–7 × 2.5–4 µm이며 요오드에 물들지 않는다(비아밀로이드).",
+      "habitat": "땅 위에 놓여 있거나 흙, 이끼, 바늘잎 층에 묻힌 떨어진 가문비나무 솔방울을 분해하는 부생균으로, 습하고 대체로 석회가 적은 토양의 자연 가문비 숲과 조림지에서 자란다. 한 솔방울에서 자실체가 여러 개 나는 경우가 많다. 유럽에서는 주로 10월부터 5월까지 발생하며 10월과 4–5월에 절정을 이루고, 온화하고 습한 날씨에는 한겨울에도 나타날 수 있다.",
+      "uses": "식용이지만 가치는 낮다. 대가 너무 질겨 얇은 갓만 쓰며, 한 끼에는 많은 양이 필요하다. 갓은 충분히 익혀야 하며, 예를 들어 약 10분 삶은 뒤 국에 넣거나 볶고, 동정이 확실할 때만 먹어야 한다.",
+      "confusion": "Auriscalpium vulgare도 가문비나무와 소나무 솔방울에서 자라지만 털이 있고 중심에서 벗어난 대, 콩팥 모양의 갓, 주름살 대신 침이 있으며 먹을 수 없다. 긴꼬리버섯 (Hymenopellis radicata)도 길게 뿌리내리는 대를 가지지만 갓이 4–10 cm이고 점액성이며 주름져 있고 넓은 흰 주름살이 있으며 솔방울이 아니라 묻힌 나무에서 자란다. 식용이다. Flammulina velutipes는 주황갈색의 점액성 갓과 밑동 쪽이 벨벳 같은 짙은 갈색인 대를 가진 겨울 버섯으로 나무에서 다발로 자라며 식용이다. 굽은꽃애기버섯 (Gymnopus dryophilus)은 연한 갈색에서 녹슨 색의 갓, 매우 촘촘한 주름살, 뿌리 같은 연장부 없는 매끈한 속 빈 대를 가지며 여름과 가을에 낙엽과 바늘잎 층에서 자라고 주의해서 먹을 수 있다.",
+      "notes": "가장 좋은 단서는 가문비나무 솔방울에서 나는 흰 주름살과 가늘고 질긴 대를 가진 작은 갈색 갓이며, 흔히 묻힌 솔방울까지 긴 뿌리 같은 연장부가 있고 대부분의 발견은 10월에서 5월 사이이다. 소나무 솔방울에서 자라는 가까운 친척은 거의 똑같아 보이며 주로 솔방울, 쓴맛, 현미경적 특징으로 구별되고, 가문비나무 솔방울에서 자라는 종 모양 갓의 작은 버섯은 염소 냄새가 나므로 어느 솔방울에서 자라는지 항상 확인해야 한다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Mažas, liaunas grybas lygia, rusvai pilka kepurėle ir ploname, tvirtame kotelyje, kuris po žeme tęsiasi į šaknį primenantį atsišakojimą iki nukritusio, dažnai pusiau užkasto eglės kankorėžio. Lakšteliai balti iki šviesiai pilkų ir gana tankūs. Auga grupėmis, dažniausiai nuo rudens iki pavasario, o minkštimas plonas ir švelnus.",
+      "cap": "Kepurėlė 1–4 cm skersmens, dažniausiai 1,5–3,5 cm, pusrutulio formos iki išgaubtos ir greitai išsiskleidžianti, kartais su žemu, bukru iškilimu. Ji lygi, plika ir matinė, nuo pilkai ruda per rausvai rudą iki tamsiai rudos, dažnai centre tamsesnė, o link krašto šviesesnė. Pavėsyje ar po sniegu gali būti šviesiai ragiškai pilka iki beveik baltos. Drėgna kepurėlės kraštas šiek tiek permatomas, o lakšteliai matosi kaip smulkūs ruoželiai.",
+      "hymenium": "Lakšteliai gana tankūs, platūs ir ploni, prie kotelio suapvalėję ar įpjauti, todėl atrodo beveik laisvi. Jie balti iki šviesiai pilkų.",
+      "stipe": "Kotelis virš žemės 3–10 cm ilgio ir tik 0,1–0,25 cm storio, cilindriškas, tvirtas, standus ir blizgus. Viršuje jis balsvas, link pagrindo gelsvai rudas iki rausvai oker spalvos, žiedo neturi. Po žeme jis tęsiasi plaušiniu, plaukuotu, šaknį primenančiu atsišakojimu iki maždaug 10 cm ilgio, kuris prisitvirtina prie užkasto eglės kankorėžio, todėl kuo giliau guli kankorėžis, tuo ilgesnis kotelis. Vaisiakūniai, augantys iš paviršiuje gulinčių kankorėžių, turi daug trumpesnį kotelį.",
+      "flesh": "Minkštimas labai plonas, balsvas ir standus. Jis silpnai kvepia grybais, skonis švelnus, o perpjautas nekeičia spalvos.",
+      "sporePrint": "Sporų nuosėdos baltos. Sporos lygios, elipsoidinės ir bespalvės, 4–7 × 2,5–4 µm, nuo jodo nesidažo (neamiloidinės).",
+      "habitat": "Tai saprotrofas, skaidantis nukritusius eglių kankorėžius, gulinčius ant žemės ar užkastus dirvoje, samanose ir spyglių paklotėje, natūraliuose eglynuose ir želdiniuose drėgnose, dažniausiai kalkių stokojančiose dirvose. Dažnai iš vieno kankorėžio auga daug vaisiakūnių. Europoje vaisiakūniai pasirodo daugiausia nuo spalio iki gegužės, pikais spalį bei balandį ir gegužę, o švelniu, drėgnu oru jis gali pasirodyti net viduržiemį.",
+      "uses": "Valgomas, bet menkos vertės. Naudojamos tik plonos kepurėlės, nes kotelės per standžios, o vienam patiekalui jų reikia daug. Kepurėles reikia gerai termiškai apdoroti, pavyzdžiui, virti maždaug dešimt minučių ir naudoti sriuboms ar kepti, o valgyti tik tada, kai rūšis nustatyta tikrai.",
+      "confusion": "Paprastasis ausiadyglis (Auriscalpium vulgare) taip pat auga ant eglių ir pušų kankorėžių, bet turi plaukuotą, šonu pritvirtintą kotelį, inkstinės formos kepurėlę ir vietoj lakštelių dyglius; jis nevalgomas. Hymenopellis radicata taip pat turi ilgą šaknijantį kotelį, bet jos kepurėlė 4–10 cm skersmens, gleivėta ir raukšlėta, su platokais baltais lakšteliais, ir auga ant užkastos medienos, o ne ant kankorėžių; ji valgoma. Juodkotė ugniabudė (Flammulina velutipes) yra žieminis grybas oranžiškai ruda, gleivėta kepurėle ir koteliu, kuris link pagrindo aksominiai tamsiai rudas; auga kuokštais ant medienos ir yra valgoma. Paprastoji plempė (Gymnopus dryophilus) turi šviesiai rudą iki rūdžių kepurėlę, labai tankius lakštelius ir lygų, tuščiavidurį kotelį be šaknį primenančio atsišakojimo, o auga lapų ir spyglių paklotėje vasarą bei rudenį; ji sąlygiškai valgoma.",
+      "notes": "Geriausias požymis yra maža ruda kepurėlė su baltais lakšteliais ir plonu, standžiu koteliu, augančiu iš eglės kankorėžio, dažnai su ilgu šaknį primenančiu atsišakojimu iki užkasto kankorėžio, o daugiausia radinių tenka laikotarpiui nuo spalio iki gegužės. Artimi giminaičiai, augantys ant pušų kankorėžių, atrodo beveik vienodai ir skiriasi daugiausia kankorėžiu, kartoku skoniu ar mikroskopiniais požymiais, o mažas varpelio formos kepurėlės grybas ant eglių kankorėžių kvepia chloru, todėl visada reikia patikrinti, iš kokio kankorėžio jis auga.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://lt.wikipedia.org/wiki/Valgomasis_tampriukas",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "valgomasis tampriukas"
+    },
+    "lv": {
+      "description": "Maza, slaida sēne ar gludu, brūngani pelēku cepurīti un plānu, izturīgu kātiņu, kas zem zemes turpinās kā sakni atgādinošs izaugums līdz nokritušam, bieži vien daļēji aprakušam egles čiekuram. Lapiņas ir baltas līdz gaiši pelēkas un diezgan biežas. Aug grupās, galvenokārt no rudens līdz pavasarim, un mīkstums ir plāns un maigs.",
+      "cap": "Cepurīte ir 1–4 cm plata, parasti 1,5–3,5 cm, pusapaļa līdz izliekta un drīz izplestā, dažreiz ar zemu, strupu kupolu. Tā ir gluda, kaila un matēta, no pelēkokera caur sarkanbrūnu līdz tumšbrūnai, bieži vidū tumšāka un uz malu gaišāka. Ēnā vai zem sniega tā var būt gaiša ragpelēka līdz gandrīz balta. Mitrā laikā mala ir viegli caurspīdīga, un lapiņas izspīd kā smalkas svītriņas.",
+      "hymenium": "Lapiņas ir diezgan biežas, platas un plānas, pie kātiņa noapaļotas vai iegriezumainas, tāpēc šķiet gandrīz brīvas. Tās ir baltas līdz gaiši pelēkas.",
+      "stipe": "Kātiņš virs zemes ir 3–10 cm garš un tikai 0,1–0,25 cm biezs, cilindrisks, ciets, izturīgs un spīdīgs. Augšdaļā tas ir iebalts, uz pamatni dzeltenbrūns līdz sarkanīgi okerains, un gredzena nav. Zem zemes tas turpinās kā šķiedrains, matains, sakni atgādinošs izaugums līdz apmēram 10 cm garumā, kas piestiprinās pie aprakta egles čiekura, tāpēc jo dziļāk čiekurs atrodas, jo garāks ir kātiņš. Augļķermeņiem, kas aug no virspusē guļošiem čiekuriem, kātiņš ir daudz īsāks.",
+      "flesh": "Mīkstums ir ļoti plāns, iebalts un izturīgs. Tam ir vāja sēņu smarža un maiga garša, un griezumā tas nemaina krāsu.",
+      "sporePrint": "Sporu nospiedums ir balts. Sporas ir gludas, elipsveida un bezkrāsainas, 4–7 × 2,5–4 µm, un jodā nekrāsojas (neamiloīdas).",
+      "habitat": "Tā ir saprotrofa, kas sadala nokritušus egļu čiekurus, kuri guļ uz zemes vai ir aprakti augsnē, sūnās un skuju kritalās, dabiskos egļu mežos un stādījumos mitrās, parasti kaļķu nabadzīgās augsnēs. Bieži no viena čiekura aug daudz augļķermeņu. Eiropā tā aug galvenokārt no oktobra līdz maijam, ar maksimumiem oktobrī un atkal aprīlī un maijā, un maigā, mitrā laikā tā var parādīties pat ziemas vidū.",
+      "uses": "Ēdama, bet ar nelielu vērtību. Izmanto tikai plānās cepurītes, jo kātiņi ir pārāk izturīgi, un maltītei vajag daudz. Cepurītes jāapstrādā ar siltumu pamatīgi, piemēram, jāvāra apmēram desmit minūtes un pēc tam jāizmanto zupās vai jācep, un tās drīkst ēst tikai tad, ja noteikšana ir droša.",
+      "confusion": "Parastā ausenīte (Auriscalpium vulgare) arī aug uz egļu un priežu čiekuriem, bet tai ir matains, sānis novietots kātiņš, nierveida cepurīte un lapiņu vietā dzeloņi; tā nav ēdama. Sakņkāta kserula (Hymenopellis radicata) arī ir ar garu sakņojošu kātiņu, taču tās cepurīte ir 4–10 cm plata, gļotaina un grumbaina, ar platām baltām lapiņām, un tā aug uz aprakta koksnes, nevis uz čiekuriem; tā ir ēdama. Flammulina velutipes ir ziemas sēne ar oranžbrūnu, gļotainu cepurīti un kātiņu, kas uz pamatni ir samtaini tumšbrūns; tā aug ķekaros uz koksnes un ir ēdama. Meža vērdiņsēne (Gymnopus dryophilus) ir ar gaiši brūnu līdz rūsgani brūnu cepurīti, ļoti biežām lapiņām un gludu, dobu kātiņu bez sakni atgādinoša izauguma, un aug lapu un skuju kritalās vasarā un rudenī; tā ir nosacīti ēdama.",
+      "notes": "Labākā pazīme ir maza brūna cepurīte ar baltām lapiņām un plānu, izturīgu kātiņu, kas aug no egles čiekura, bieži ar garu sakni atgādinošu izaugumu līdz apraktam čiekuram, un lielākā daļa atradumu ir laikā no oktobra līdz maijam. Tuvi radinieki, kas aug uz priežu čiekuriem, izskatās gandrīz vienādi un atšķiras galvenokārt pēc čiekura, rūgtas garšas vai mikroskopiskām pazīmēm, bet maza zvanveida cepurīte sēne uz egļu čiekuriem smaržo pēc hlora, tāpēc vienmēr jāpārbauda, no kāda čiekura tā aug.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+        "https://api.gbif.org/v1/species/5243623/vernacularNames"
+      ],
+      "label": "egļu čiekursēne"
+    },
+    "nl": {
+      "description": "Een kleine, slanke paddenstoel met een gladde, bruingrijze hoed en een dunne, taaie steel die zich onder de grond voortzet als een wortelachtige uitloper naar een gevallen, vaak half ingegraven sparrenkegel. De plaatjes zijn wit tot lichtgrijs en vrij dicht opeen. Hij groeit in groepen, meestal van herfst tot voorjaar, en het vlees is dun en mild.",
+      "cap": "De hoed is 1–4 cm breed, meestal 1,5–3,5 cm, halfbolvormig tot convex en al snel vlak, soms met een lage, stompe bult. Hij is glad, kaal en mat, grijsokerbruin via roodbruin tot donkerbruin, vaak in het midden donkerder en naar de rand lichter. In de schaduw of onder sneeuw kan hij lichthoornkleurig grijs tot bijna wit zijn. Bij nat weer is de rand licht doorschijnend en schemeren de plaatjes als fijne strepen door.",
+      "hymenium": "De plaatjes staan vrij dicht opeen, zijn breed en dun en bij de steel afgerond of uitgebogen, zodat ze bijna vrij lijken. Ze zijn wit tot lichtgrijs.",
+      "stipe": "De steel is boven de grond 3–10 cm lang en slechts 0,1–0,25 cm dik, cilindrisch, stevig, taai en glanzend. Bovenaan is hij witachtig, naar de voet geelbruin tot roodachtig oker, en hij heeft geen ring. Onder de grond gaat hij over in een vezelige, behaarde, wortelachtige uitloper van ongeveer 10 cm lang die aan een ingegraven sparrenkegel vastzit; hoe dieper de kegel ligt, hoe langer de steel. Vruchtlichamen uit kegels die aan het oppervlak liggen, hebben een veel kortere steel.",
+      "flesh": "Het vlees is zeer dun, witachtig en taai. Het heeft een zwakke paddenstoelengeur en een milde smaak en verkleurt niet bij doorsnijden.",
+      "sporePrint": "Het sporenpoeder is wit. De sporen zijn glad, ellipsvormig en kleurloos, 4–7 × 2,5–4 µm, en kleuren niet in jodium (niet-amyloïd).",
+      "habitat": "Het is een saprotroof die gevallen sparrenkegels afbreekt, die op de grond liggen of in aarde, mos en naaldstrooisel zijn ingegraven, in natuurlijke sparrenbossen en aanplant op vochtige, meestal kalkarme grond. Vaak groeien er veel vruchtlichamen uit één kegel. In Europa verschijnt hij vooral van oktober tot mei, met pieken in oktober en opnieuw in april en mei, en bij zacht, vochtig weer kan hij zelfs midden in de winter opduiken.",
+      "uses": "Eetbaar, maar van beperkte waarde. Alleen de dunne hoeden worden gebruikt, omdat de stelen te taai zijn, en voor een maaltijd zijn er veel nodig. De hoeden moeten goed worden doorgekookt, bijvoorbeeld ongeveer tien minuten gekookt en daarna in soep gebruikt of gebakken, en ze mogen alleen worden gegeten als de determinatie zeker is.",
+      "confusion": "De oorlepelzwam (Auriscalpium vulgare) groeit ook uit sparren- en dennenkegels, maar heeft een behaarde, excentrische steel, een niervormige hoed en stekels in plaats van plaatjes; hij is niet eetbaar. De beukwortelzwam (Hymenopellis radicata) heeft ook een lange wortelende steel, maar zijn hoed is 4–10 cm breed, slijmerig en gerimpeld met brede witte plaatjes, en hij groeit uit ingegraven hout, niet uit kegels; hij is eetbaar. Het gewoon fluweelpootje (Flammulina velutipes) is een winterpaddenstoel met een oranjebruine, slijmerige hoed en een steel die naar de voet fluweelachtig donkerbruin is; hij groeit in bundels op hout en is eetbaar. Het gewoon eikenbladzwammetje (Gymnopus dryophilus) heeft een lichtbruine tot roestbruine hoed, zeer dicht opeen staande plaatjes en een gladde, holle steel zonder wortelachtige uitloper, en groeit in zomer en herfst in blad- en naaldstrooisel; het is met voorzichtigheid eetbaar.",
+      "notes": "De beste aanwijzing is een kleine bruine hoed met witte plaatjes en een dunne, taaie steel die uit een sparrenkegel groeit, vaak met een lange wortelachtige uitloper naar een ingegraven kegel, en de meeste vondsten vallen tussen oktober en mei. Nauwe verwanten op dennenkegels zien er bijna hetzelfde uit en verschillen vooral door de kegel, een bittere smaak of microscopische kenmerken, en een kleine klokhoedige paddenstoel op sparrenkegels ruikt naar chloor, dus controleer altijd uit welke kegel hij groeit.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Sparrenkegelzwam",
+        "https://api.gbif.org/v1/species/5243623/vernacularNames"
+      ],
+      "label": "sparrenkegelzwam"
+    },
+    "no": {
+      "description": "En liten, slank sopp med glatt, brungrå hatt og tynn, seig stilk som under jorden fortsetter som en rotlignende utløper til en nedfallen, ofte halvt nedgravd grankogle. Lamellene er hvite til lysegrå og ganske tette. Den vokser i grupper, mest fra høst til vår, og kjøttet er tynt og mildt.",
+      "cap": "Hatten er 1–4 cm bred, oftest 1,5–3,5 cm, halvkuleformet til hvelvet og snart utbredt, noen ganger med en lav, stump pukkel. Den er glatt, naken og matt, gråokker over rødbrun til mørkebrun, ofte mørkere i midten og lysere mot kanten. I skygge eller under snø kan den være lys hornfarget grå til nesten hvit. Når den er fuktig, er kanten svakt gjennomskinnelig, og lamellene synes som fine striper.",
+      "hymenium": "Lamellene er ganske tette, brede og tynne, avrundet eller buktet ved stilken, slik at de ser nesten frie ut. De er hvite til lysegrå.",
+      "stipe": "Stilken er 3–10 cm lang over jorden og bare 0,1–0,25 cm tykk, sylindrisk, fast, seig og skinnende. Øverst er den hvitaktig, mot basen gulbrun til rødaktig oker, og den har ingen ring. Under jorden fortsetter den som en trevlet, hårete, rotlignende utløper på opptil ca. 10 cm som fester seg til en nedgravd grankogle, så jo dypere kjeglen ligger, desto lengre er stilken. Fruktlegemer fra kongler som ligger på overflaten, har en mye kortere stilk.",
+      "flesh": "Kjøttet er svært tynt, hvitaktig og seigt. Det har en svak soppduft og mild smak og skifter ikke farge ved snitt.",
+      "sporePrint": "Sporepulveret er hvitt. Sporene er glatte, ellipsoide og fargeløse, 4–7 × 2,5–4 µm, og farges ikke av jod (ikke amyloide).",
+      "habitat": "Den er en nedbryter som bryter ned nedfalne grankongler, som ligger på bakken eller er gravd ned i jord, mose og barnåler, i naturlige granskoger og plantasjer på fuktig, oftest kalkfattig mark. Ofte vokser mange fruktlegemer ut av én enkelt kongle. I Europa dukker den mest opp fra oktober til mai, med topper i oktober og igjen i april og mai, og i mildt, fuktig vær kan den vise seg selv midt på vinteren.",
+      "uses": "Spiselig, men av liten verdi. Bare de tynne hattene brukes, fordi stilkene er for seige, og det går med mange til et måltid. Hattene må tilberedes grundig, for eksempel kokes i omtrent ti minutter og deretter brukes i supper eller stekes, og de bør bare spises når bestemmelsen er sikker.",
+      "confusion": "Konglepiggsopp (Auriscalpium vulgare) vokser også av gran- og furukongler, men har en hårete, sidestilt stilk, en nyreformet hatt og pigger i stedet for lameller; den er uspiselig. Pelerotsopp (Hymenopellis radicata) har også en lang rotende stilk, men hatten er 4–10 cm bred, slimet og rynket med brede hvite lameller, og den vokser av nedgravd ved, ikke av kongler; den er spiselig. Flammulina velutipes er en vintersopp med oransjebrun, slimet hatt og en stilk som er fløyelsaktig mørkebrun mot basen; den vokser i klaser på ved og er spiselig. Blek flathatt (Gymnopus dryophilus) har en lysebrun til rustbrun hatt, svært tette lameller og en glatt, hul stilk uten rotlignende utløper og vokser i løv- og barstrø om sommeren og høsten; den er betinget spiselig.",
+      "notes": "Det beste kjennetegnet er en liten brun hatt med hvite lameller og en tynn, seig stilk som vokser av en grankogle, ofte med en lang rotlignende utløper til en nedgravd kongle, og de fleste funn gjøres mellom oktober og mai. Nære slektninger på furukongler ser nesten helt like ut og skiller seg mest på kongla, en bitter smak eller mikroskopiske trekk, og en liten klokkehattet sopp på grankongler lukter klor, så man bør alltid sjekke hvilken kongle den vokser av.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5243623/vernacularNames",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "grankonglehatt"
+    },
+    "pl": {
+      "description": "Mały, smukły grzyb o gładkim, brązowoszarym kapeluszu i cienkim, twardym trzonie, który pod ziemią przechodzi w korzeniowate przedłużenie sięgające do opadłej, często częściowo zagrzebanej szyszki świerkowej. Blaszki są białe do jasnoszarych i dość gęste. Rośnie grupami, najczęściej od jesieni do wiosny, a miąższ jest cienki i łagodny.",
+      "cap": "Kapelusz ma 1–4 cm średnicy, zwykle 1,5–3,5 cm, jest półkulisty do wypukłego i wkrótce rozpostarty, czasem z niskim, tępym garbkiem. Jest gładki, nagi i matowy, szaroochrowy przez czerwonobrązowy do ciemnobrązowego, często ciemniejszy pośrodku i jaśniejszy ku brzegowi. W cieniu lub pod śniegiem może być jasnorogowoszary do prawie białego. W stanie wilgotnym brzeg jest lekko prześwitujący, a blaszki widać przez niego jako delikatne prążki.",
+      "hymenium": "Blaszki są dość gęste, szerokie i cienkie, przy trzonie zaokrąglone lub wycięte, przez co wyglądają na prawie wolne. Są białe do jasnoszarych.",
+      "stipe": "Trzon ma nad ziemią 3–10 cm długości i tylko 0,1–0,25 cm grubości, jest walcowaty, sztywny, twardy i błyszczący. U góry jest białawy, ku podstawie żółtobrązowy do czerwonawoochrowego i nie ma pierścienia. Pod ziemią przechodzi we włókniste, owłosione, korzeniowate przedłużenie długości do około 10 cm, które łączy się z zagrzebaną szyszką świerkową, więc im głębiej leży szyszka, tym trzon jest dłuższy. Owocniki wyrastające z szyszek leżących na powierzchni mają trzon znacznie krótszy.",
+      "flesh": "Miąższ jest bardzo cienki, białawy i twardy. Ma słaby grzybowy zapach i łagodny smak, a po przecięciu nie zmienia barwy.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są gładkie, elipsoidalne i bezbarwne, 4–7 × 2,5–4 µm, i nie barwią się w jodzie (nieamyloidalne).",
+      "habitat": "Jest saprotrofem rozkładającym opadłe szyszki świerkowe, leżące na ziemi lub zagrzebane w glebie, mchu i opadzie igieł, w naturalnych borach świerkowych i uprawach na wilgotnych, najczęściej ubogich w wapń glebach. Z jednej szyszki często wyrasta wiele owocników. W Europie owocnikuje głównie od października do maja, ze szczytami w październiku oraz w kwietniu i maju, a przy łagodnej, wilgotnej pogodzie może pojawić się nawet w środku zimy.",
+      "uses": "Jadalny, ale o niewielkiej wartości. Wykorzystuje się tylko cienkie kapelusze, ponieważ trzony są zbyt twarde, a na posiłek potrzeba ich bardzo dużo. Kapelusze trzeba dokładnie obrobić termicznie, na przykład gotować około dziesięciu minut, a potem użyć do zup lub usmażyć, i jeść je tylko wtedy, gdy rozpoznanie jest pewne.",
+      "confusion": "Szyszkolubka kolczasta (Auriscalpium vulgare) również rośnie na szyszkach świerka i sosny, ale ma owłosiony, odśrodkowy trzon, nerkowaty kapelusz i zamiast blaszek kolce; jest niejadalna. Błonoskórek korzeniasty (Hymenopellis radicata) też ma długi, zakorzeniony trzon, lecz jego kapelusz ma 4–10 cm średnicy, jest śliski i pomarszczony, z szerokimi białymi blaszkami, i rośnie na zagrzebanym drewnie, a nie na szyszkach; jest jadalny. Płomiennica zimowa (Flammulina velutipes) to grzyb zimowy z pomarańczowobrązowym, śliskim kapeluszem i trzonem aksamitnie ciemnobrązowym ku podstawie; rośnie kępkami na drewnie i jest jadalna. Łysostopek pospolity (Gymnopus dryophilus) ma jasnobrązowy do rdzawego kapelusz, bardzo gęste blaszki i gładki, pusty trzon bez korzeniowatego przedłużenia, a rośnie w opadłych liściach i igłach latem i jesienią; jest jadalny warunkowo.",
+      "notes": "Najlepszą wskazówką jest mały brązowy kapelusz z białymi blaszkami i cienkim, twardym trzonem wyrastającym z szyszki świerkowej, często z długim korzeniowatym przedłużeniem do zagrzebanej szyszki, a większość znalezisk przypada na okres od października do maja. Bliscy krewni rosnący na szyszkach sosnowych wyglądają niemal tak samo i różnią się głównie szyszką, gorzkim smakiem lub cechami mikroskopowymi, a mały grzyb o dzwonkowatym kapeluszu na szyszkach świerkowych pachnie chlorem, dlatego zawsze trzeba sprawdzić, z jakiej szyszki wyrasta.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Szyszk%C3%B3wka_%C5%9Bwierkowa",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "szyszkówka świerkowa"
+    },
+    "pt": {
+      "description": "Um cogumelo pequeno e esguio, com chapéu liso castanho-acinzentado e pé fino e tenaz que continua debaixo da terra numa extensão em forma de raiz até uma pinha de espruce caída, muitas vezes meio enterrada. As lâminas são brancas a cinzento-claras e bastante apertadas. Cresce em grupos, sobretudo do outono à primavera, e a sua carne é fina e suave.",
+      "cap": "O chapéu mede 1–4 cm de diâmetro, geralmente 1,5–3,5 cm, hemisférico a convexo e depressa achatado, por vezes com um mamilo baixo e rombo. É liso, glabro e baço, de ocre-acinzentado passando por castanho-avermelhado até castanho-escuro, muitas vezes mais escuro ao centro e mais claro para a margem. À sombra ou sob a neve pode ser cinzento-córneo claro a quase branco. Com humidade, a margem é ligeiramente translúcida e as lâminas transparecem como finas estrias.",
+      "hymenium": "As lâminas são bastante apertadas, largas e finas, arredondadas ou emarginadas junto ao pé, parecendo quase livres. São brancas a cinzento-claras.",
+      "stipe": "O pé mede 3–10 cm de comprimento acima do solo e apenas 0,1–0,25 cm de espessura, é cilíndrico, firme, tenaz e brilhante. É esbranquiçado na parte superior, castanho-amarelado a ocre-avermelhado para a base, e não tem anel. Debaixo da terra continua numa extensão fibrosa, peluda e em forma de raiz, com até cerca de 10 cm, que se liga a uma pinha de espruce enterrada, pelo que quanto mais funda está a pinha, mais comprido é o pé. Os carpóforos que saem de pinhas à superfície têm um pé muito mais curto.",
+      "flesh": "A carne é muito fina, esbranquiçada e tenaz. Tem um cheiro fraco a cogumelo e sabor suave, e não muda de cor ao cortar.",
+      "sporePrint": "A esporada é branca. Os esporos são lisos, elipsoides e incolores, de 4–7 × 2,5–4 µm, e não coram com iodo (não amiloides).",
+      "habitat": "É um saprótrofo que decompõe pinhas de espruce caídas, pousadas no solo ou enterradas na terra, no musgo e na folhada de agulhas, em bosques naturais de espruce e em plantações sobre solos húmidos, quase sempre pobres em cálcio. Muitas vezes saem muitos carpóforos de uma única pinha. Na Europa frutifica sobretudo de outubro a maio, com máximos em outubro e de novo em abril e maio, e com tempo ameno e húmido pode surgir mesmo em pleno inverno.",
+      "uses": "Comestível, mas de pouco valor. Só se aproveitam os chapéus finos, porque os pés são demasiado tenazes, e são precisos muitos para uma refeição. Os chapéus devem ser bem cozinhados, por exemplo fervidos cerca de dez minutos e depois usados em sopas ou salteados, e só devem ser comidos quando a identificação for segura.",
+      "confusion": "Auriscalpium vulgare também cresce em pinhas de espruce e de pinheiro, mas tem um pé piloso e excêntrico, um chapéu reniforme e espinhos em vez de lâminas; não é comestível. Hymenopellis radicata também tem um pé longo e radicante, mas o seu chapéu mede 4–10 cm, é viscoso e enrugado, com lâminas brancas largas, e cresce em madeira enterrada, não em pinhas; é comestível. Flammulina velutipes é um cogumelo de inverno com chapéu castanho-alaranjado e viscoso e um pé aveludado castanho-escuro para a base; cresce em tufos na madeira e é comestível. Gymnopus dryophilus tem um chapéu castanho-claro a ferrugíneo, lâminas muito apertadas e um pé liso e oco sem extensão radicante, e cresce na folhada de folhas e agulhas no verão e outono; é comestível com cautela.",
+      "notes": "A melhor pista é um pequeno chapéu castanho com lâminas brancas e um pé fino e tenaz que sai de uma pinha de espruce, muitas vezes com uma longa extensão em forma de raiz até uma pinha enterrada, e a maioria dos achados ocorre entre outubro e maio. Parentes próximos que crescem em pinhas de pinheiro parecem quase iguais e distinguem-se sobretudo pela pinha, por um sabor amargo ou por características microscópicas, e um pequeno cogumelo de chapéu campanulado em pinhas de espruce cheira a cloro, pelo que convém sempre verificar de que pinha sai.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O ciupercă mică și suplă, cu pălărie netedă cenușiu-brună și picior subțire și tenace, care continuă sub pământ printr-o prelungire asemănătoare unei rădăcini până la un con de molid căzut, adesea pe jumătate îngropat. Lamelele sunt albe până la gri deschis și destul de dese. Crește în grupuri, mai ales din toamnă până în primăvară, iar carnea este subțire și blândă.",
+      "cap": "Pălăria are 1–4 cm în diametru, de obicei 1,5–3,5 cm, emisferică până la convexă și curând aplatizată, uneori cu o umflătură joasă și boantă. Este netedă, golașă și mată, de la ocru-cenușiu prin brun-roșcat până la brun închis, adesea mai închisă în centru și mai deschisă spre margine. În umbră sau sub zăpadă poate fi gri-corn deschis până la aproape albă. Pe vreme umedă, marginea este ușor străvezie, iar lamelele se văd prin ea ca niște dungi fine.",
+      "hymenium": "Lamelele sunt destul de dese, late și subțiri, rotunjite sau scobite lângă picior, astfel încât par aproape libere. Sunt albe până la gri deschis.",
+      "stipe": "Piciorul are 3–10 cm lungime deasupra solului și doar 0,1–0,25 cm grosime, este cilindric, ferm, tenace și lucios. Sus este albicios, spre bază galben-brun până la ocru-roșcat, și nu are inel. Sub pământ continuă printr-o prelungire fibroasă, păroasă, asemănătoare unei rădăcini, lungă de până la aproximativ 10 cm, care se prinde de un con de molid îngropat, astfel încât cu cât conul este mai adânc, cu atât piciorul este mai lung. Corpurile fructifere care cresc din conuri aflate la suprafață au piciorul mult mai scurt.",
+      "flesh": "Carnea este foarte subțire, albicioasă și tenace. Are un miros slab de ciupercă și gust blând și nu își schimbă culoarea la tăiere.",
+      "sporePrint": "Pulberea sporilor este albă. Sporii sunt netezi, elipsoidali și incolori, de 4–7 × 2,5–4 µm, și nu se colorează în iod (neamiloizi).",
+      "habitat": "Este un saprotrof care descompune conurile de molid căzute, aflate pe sol sau îngropate în pământ, mușchi și litieră de ace, în molidișuri naturale și plantații pe soluri umede, de obicei sărace în calcar. Adesea dintr-un singur con cresc multe corpuri fructifere. În Europa fructifică mai ales din octombrie până în mai, cu vârfuri în octombrie și din nou în aprilie și mai, iar pe vreme blândă și umedă poate apărea chiar și în plină iarnă.",
+      "uses": "Comestibilă, dar de valoare mică. Se folosesc doar pălăriile subțiri, deoarece picioarele sunt prea tenace, și sunt necesare multe pentru o masă. Pălăriile trebuie gătite bine, de exemplu fierte aproximativ zece minute și apoi folosite în supe sau prăjite, și trebuie consumate doar când identificarea este sigură.",
+      "confusion": "Auriscalpium vulgare crește de asemenea pe conuri de molid și de pin, dar are piciorul păros și excentric, pălăria reniformă și țepi în loc de lamele; este necomestibilă. Hymenopellis radicata are și ea un picior lung și înrădăcinat, dar pălăria ei are 4–10 cm, este mucilaginoasă și zbârcită, cu lamele albe late, și crește pe lemn îngropat, nu pe conuri; este comestibilă. Flammulina velutipes este o ciupercă de iarnă cu pălărie brun-portocalie mucilaginoasă și picior catifelat brun închis spre bază; crește în ciorchini pe lemn și este comestibilă. Gymnopus dryophilus are pălăria brun deschis până la ruginie, lamele foarte dese și piciorul neted și gol, fără prelungire în formă de rădăcină, și crește în litiera de frunze și ace vara și toamna; este comestibilă cu prudență.",
+      "notes": "Cel mai bun reper este o pălărie mică brună cu lamele albe și un picior subțire și tenace care iese dintr-un con de molid, adesea cu o prelungire lungă asemănătoare unei rădăcini spre un con îngropat, iar cele mai multe găsiri cad între octombrie și mai. Rudele apropiate care cresc pe conuri de pin arată aproape la fel și se deosebesc mai ales prin con, gust amar sau caractere microscopice, iar o ciupercuță cu pălăria în formă de clopot de pe conurile de molid miroase a clor, de aceea trebuie verificat mereu din ce con crește.",
+      "names": [],
+      "sourceUrls": [
+        "https://ro.wikipedia.org/wiki/Strobilurus_esculentus",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "bureți de prund"
+    },
+    "ru": {
+      "description": "Небольшой стройный гриб с гладкой буровато-серой шляпкой и тонкой жёсткой ножкой, которая под землёй продолжается корневидным отростком до упавшей, часто наполовину зарытой еловой шишки. Пластинки белые или светло-серые, довольно частые. Растёт группами, чаще всего с осени до весны, мякоть тонкая и мягкого вкуса.",
+      "cap": "Шляпка 1–4 см в диаметре, чаще 1,5–3,5 см, от полушаровидной до выпуклой и вскоре распростёртой, иногда с низким тупым бугорком. Она гладкая, голая и матовая, от серо-охристой через красновато-бурую до тёмно-бурой, часто темнее в центре и светлее к краю. В тени или под снегом бывает светлой роговисто-серой до почти белой. Во влажную погоду край слегка просвечивает, и пластинки видны сквозь него тонкими полосками.",
+      "hymenium": "Пластинки довольно частые, широкие и тонкие, у ножки закруглённые или выемчатые, поэтому кажутся почти свободными. Они белые или светло-серые.",
+      "stipe": "Ножка над землёй 3–10 см длиной и всего 0,1–0,25 см толщиной, цилиндрическая, плотная, жёсткая и блестящая. Сверху беловатая, к основанию жёлто-бурая до красновато-охристой, кольца нет. Под землёй она продолжается волокнистым, опушённым корневидным отростком длиной до 10 см, который прикрепляется к зарытой еловой шишке, поэтому чем глубже лежит шишка, тем длиннее ножка. У плодовых тел, растущих из шишек на поверхности, ножка гораздо короче.",
+      "flesh": "Мякоть очень тонкая, беловатая и жёсткая. Запах слабый грибной, вкус мягкий, на разрезе цвет не меняется.",
+      "sporePrint": "Споровый порошок белый. Споры гладкие, эллипсоидные, бесцветные, 4–7 × 2,5–4 мкм, в йоде не окрашиваются (неамилоидные).",
+      "habitat": "Сапротроф, разлагающий упавшие еловые шишки, лежащие на земле или зарытые в почву, мох и хвойную подстилку, в естественных ельниках и культурах на влажных, чаще бедных известью почвах. Из одной шишки нередко растёт много плодовых тел. В Европе плодоносит главным образом с октября по май, с пиками в октябре и снова в апреле и мае, а в мягкую влажную погоду может появляться даже посреди зимы.",
+      "uses": "Съедобен, но малоценен. Используют только тонкие шляпки, так как ножки слишком жёсткие, а для блюда нужно много грибов. Шляпки необходимо хорошо проварить, например около десяти минут, а затем использовать в супах или обжарить, и есть их можно, только если определение достоверно.",
+      "confusion": "Аурискальпиум обыкновенный (Auriscalpium vulgare) тоже растёт на еловых и сосновых шишках, но у него опушённая эксцентрическая ножка, почковидная шляпка и шипы вместо пластинок; он несъедобен. Удемансиелла корневая (Hymenopellis radicata) также имеет длинную укореняющуюся ножку, но её шляпка 4–10 см, слизистая и морщинистая, с широкими белыми пластинками, и растёт она на зарытой древесине, а не на шишках; она съедобна. Опёнок зимний (Flammulina velutipes) — зимний гриб с оранжево-бурой слизистой шляпкой и ножкой, к основанию бархатисто-тёмно-бурой; растёт пучками на древесине и съедобен. Коллибия лесолюбивая (Gymnopus dryophilus) имеет светло-бурую до ржавой шляпку, очень частые пластинки и гладкую полую ножку без корневидного отростка, растёт в лиственной и хвойной подстилке летом и осенью; условно съедобна.",
+      "notes": "Лучшая примета — маленькая бурая шляпка с белыми пластинками и тонкой жёсткой ножкой, растущая из еловой шишки, часто с длинным корневидным отростком к зарытой шишке; большинство находок приходится на период с октября по май. Близкие виды на сосновых шишках выглядят почти так же и отличаются главным образом шишкой, горьким вкусом или микроскопическими признаками, а маленький гриб с колокольчатой шляпкой на еловых шишках пахнет хлором, поэтому всегда нужно проверять, из какой шишки он растёт.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%BE%D0%B1%D0%B8%D0%BB%D1%8E%D1%80%D1%83%D1%81_%D1%81%D1%8A%D0%B5%D0%B4%D0%BE%D0%B1%D0%BD%D1%8B%D0%B9"
+      ],
+      "label": "стробилюрус съедобный"
+    },
+    "sk": {
+      "description": "Malá, štíhla huba s hladkým, hnedosivým klobúkom a tenkým, húževnatým hlúbikom, ktorý pokračuje pod zemou koreňovitým predĺžením k spadnutej, často napoly zahrabanej smrekovej šiške. Lupene sú biele až svetlosivé a dosť husté. Rastie v skupinách, väčšinou od jesene do jari, a dužina je tenká a mierna.",
+      "cap": "Klobúk je široký 1–4 cm, obvykle 1,5–3,5 cm, pologuľovitý až vypuklý a čoskoro rozložený, niekedy s nízkym tupým hrbčekom. Je hladký, lysý a matný, sivookrový cez červenohnedý až tmavohnedý, často v strede tmavší a k okraju svetlejší. V tieni alebo pod snehom môže byť svetlo rohovosivý až takmer biely. Za vlhka je okraj slabo presvitajúci a lupene presvitajú ako jemné prúžky.",
+      "hymenium": "Lupene sú dosť husté, široké a tenké, pri hlúbiku zaoblené alebo vykrojené, takže vyzerajú takmer voľné. Sú biele až svetlosivé.",
+      "stipe": "Hlúbik je nad zemou 3–10 cm dlhý a len 0,1–0,25 cm hrubý, valcovitý, pevný, húževnatý a lesklý. Hore je belavý, k báze žltohnedý až červenkastookrový a nemá prsteň. Pod zemou pokračuje vláknitým, chlpatým koreňovitým predĺžením dlhým až okolo 10 cm, ktoré sa upína k zahrabanej smrekovej šiške, takže čím hlbšie šiška leží, tým je hlúbik dlhší. Plodnice vyrastajúce zo šišiek ležiacich na povrchu majú hlúbik oveľa kratší.",
+      "flesh": "Dužina je veľmi tenká, belavá a tuhá. Má slabú hubovú vôňu a miernu chuť a na reze nemení farbu.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú hladké, elipsoidné a bezfarebné, 4–7 × 2,5–4 µm, a v jóde sa nefarbia (neamyloidné).",
+      "habitat": "Je to saprotrof, ktorý rozkladá spadnuté smrekové šišky ležiace na zemi alebo zahrabané v pôde, machu a ihličí, v prirodzených smrečinách aj smrekových monokultúrach na vlhkých, väčšinou nevápenatých pôdach. Z jednej šišky často rastie veľa plodníc. V Európe plodí hlavne od októbra do mája, s vrcholom v októbri a znova v apríli a máji, a za miernom vlhkom počasí sa môže objaviť aj uprostred zimy.",
+      "uses": "Jedlá, no malej hodnoty. Používajú sa len tenké klobúky, pretože hlúbiky sú príliš húževnaté, a na jedlo ich treba veľa. Klobúky treba dôkladne tepelne upraviť, napríklad asi desať minút variť a potom použiť do polievok alebo vyprážať, a jesť ich len vtedy, keď je určenie isté.",
+      "confusion": "Lopatovka obyčajná (Auriscalpium vulgare) tiež rastie zo smrekových a borovicových šišiek, ale má chlpatý excentrický hlúbik, obličkovitý klobúk a miesto lupeňov ostne; je nejedlá. Sliznačka koreňujúca (Hymenopellis radicata) má tiež dlhý koreňujúci hlúbik, no jej klobúk je široký 4–10 cm, slizký a zvráskavený, so širokými bielymi lupeňmi, a rastie zo zahrabaného dreva, nie zo šišiek; je jedlá. Plamienka zimná (Flammulina velutipes) je zimná huba s oranžovohnedým slizkým klobúkom a hlúbikom, ktorý je k báze zamatovo tmavohnedý; rastie v zhlukoch na dreve a je jedlá. Peniazovka dubová (Gymnopus dryophilus) má svetlohnedý až hrdzavý klobúk, veľmi husté lupene a hladký dutý hlúbik bez koreňovitého predĺženia a rastie v opade listov a ihličia v lete a na jeseň; je jedlá s opatrnosťou.",
+      "notes": "Najlepším vodidlom je malý hnedý klobúk s bielymi lupeňmi a tenkým húževnatým hlúbikom, ktorý vyrastá zo smrekovej šišky, často s dlhým koreňovitým predĺžením k zahrabanej šiške, a väčšina nálezov pripadá na obdobie od októbra do mája. Blízko príbuzné druhy rastúce na borovicových šiškách vyzerajú takmer rovnako a líšia sa hlavne šiškou, horkou chuťou alebo mikroskopickými znakmi a malá huba so zvončekovitým klobúkom na smrekových šiškách zapácha po chlóre, preto treba vždy skontrolovať, z akej šišky rastie.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Strobilurus-esculentus/peniazocka-smrekova/penizovka-smrkova/ID409",
+        "https://api.gbif.org/v1/species/5243623/vernacularNames"
+      ],
+      "label": "peniazočka smreková"
+    },
+    "sl": {
+      "description": "Majhna, vitka goba z gladkim, rjavosivim klobukom in tankim, žilavim betom, ki se pod zemljo nadaljuje v koreninasto podaljšavo do odpadle, pogosto napol zakopane smrekove storže. Listi so beli do svetlosivi in precej gosti. Raste v skupinah, večinoma od jeseni do pomladi, meso pa je tanko in blagega okusa.",
+      "cap": "Klobuk je širok 1–4 cm, običajno 1,5–3,5 cm, polkrožen do izbočen in kmalu razprostrt, včasih z nizko topo grbo. Je gladek, gol in medel, sivorumen prek rdečkastorjav do temnorjav, pogosto v sredini temnejši in proti robu svetlejši. V senci ali pod snegom je lahko svetlo rogovnato siv do skoraj bel. Ko je moker, je rob rahlo presevan in listi se kažejo kot fine proge.",
+      "hymenium": "Listi so precej gosti, široki in tanki, ob betu zaobljeni ali izrezani, zato so videti skoraj prosti. So beli do svetlosivi.",
+      "stipe": "Bet je nad zemljo dolg 3–10 cm in debel le 0,1–0,25 cm, valjast, čvrst, žilav in svetleč. Zgoraj je belkast, proti dnu rumenorjav do rdečkastorumen in nima kolobarja. Pod zemljo se nadaljuje v vlaknato, kosmato koreninasto podaljšavo, dolgo do približno 10 cm, ki se pripenja na zakopano smrekovo storžo, zato je bet tem daljši, čim globlje leži storž. Trosnjaki, ki rastejo iz storžev na površini, imajo bet precej krajši.",
+      "flesh": "Meso je zelo tanko, belkasto in žilavo. Ima rahel gobji vonj in blag okus ter se ob prerezu ne spremeni v barvi.",
+      "sporePrint": "Trosni prah je bel. Trosi so gladki, elipsoidni in brezbarvni, veliki 4–7 × 2,5–4 µm, in se v jodu ne obarvajo (neamiloidni).",
+      "habitat": "Je saprotrof, ki razkraja odpadle smrekove storže, ki ležijo na tleh ali so zakopani v prsti, mahu in iglicah, v naravnih smrekovih gozdovih in nasadih na vlažnih, večinoma na apnu revnih tleh. Iz enega storža pogosto raste veliko trosnjakov. V Evropi plodi predvsem od oktobra do maja, z vrhovoma oktobra ter aprila in maja, ob milem, vlažnem vremenu pa se lahko pojavi tudi sredi zime.",
+      "uses": "Užitna, a skromne vrednosti. Uporabljajo se le tanki klobuki, ker so beti pretrdi, in za obrok jih je treba veliko. Klobuke je treba temeljito toplotno obdelati, na primer približno deset minut kuhati in nato uporabiti v juhah ali ocvreti, jesti pa jih je treba le, če je določitev zanesljiva.",
+      "confusion": "Navadna žlička (Auriscalpium vulgare) prav tako raste iz smrekovih in borovih storžev, vendar ima kosmat izsredinski bet, ledvičast klobuk in namesto listov bodice; je neužitna. Zavita širokolistarica (Hymenopellis radicata) ima prav tako dolg koreninast bet, a je njen klobuk širok 4–10 cm, sluzast in nagubran, s širokimi belimi listi, in raste iz zakopanega lesa, ne iz storžev; je užitna. Zimska panjevka (Flammulina velutipes) je zimska goba z oranžnorjavim sluzastim klobukom in betom, ki je proti dnu žametno temnorjav; raste v šopih na lesu in je užitna. Vitki korenovec (Gymnopus dryophilus) ima svetlorjav do rjastorjav klobuk, zelo goste liste in gladek, votel bet brez koreninastega podaljška, raste pa v listnem in igličnem opadu poleti in jeseni; je pogojno užiten.",
+      "notes": "Najboljše vodilo je majhen rjav klobuk z belimi listi in tankim, žilavim betom, ki raste iz smrekove storže, pogosto z dolgim koreninastim podaljškom do zakopane storže, večina najdb pa je med oktobrom in majem. Tesni sorodniki, ki rastejo na borovih storžih, so skoraj enaki in se razlikujejo predvsem po storžu, grenkem okusu ali mikroskopskih znakih, majhna goba z zvončastim klobukom na smrekovih storžih pa diši po kloru, zato je treba vedno preveriti, iz katere storže raste.",
+      "names": [],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Smrekova_stor%C5%BEevka",
+        "https://api.gbif.org/v1/species/5243623/vernacularNames"
+      ],
+      "label": "smrekova storževka"
+    },
+    "sr": {
+      "description": "Мала, витка печурка са глатким, мркосивим шеширом и танком, жилавом дршком која се испод земље наставља коренастим продужетком до опале, често напола закопане смрчеве шишарке. Листићи су бели до светлосиви и прилично густи. Расте у групама, углавном од јесени до пролећа, а месо је танко и благог укуса.",
+      "cap": "Шешир је широк 1–4 см, обично 1,5–3,5 см, полулоптаст до испупчен и убрзо разастрт, понекад са ниском тупом квржицом. Гладак је, го и мат, сивоокерасте преко црвенкастомрке до тамномрке боје, често у средини тамнији, а према ивици светлији. У сенци или под снегом може бити светло роговасто сив до готово бео. Када је влажан, ивица је благо провидна, а листићи се кроз њу виде као фине пруге.",
+      "hymenium": "Листићи су прилично густи, широки и танки, код дршке заобљени или усечени, па изгледају готово слободни. Бели су до светлосиви.",
+      "stipe": "Дршка је изнад земље дуга 3–10 см и дебела само 0,1–0,25 см, цилиндрична, чврста, жилава и сјајна. При врху је белкаста, према основи жутомрка до црвенкастоокерасте боје и нема прстен. Испод земље се наставља влакнастим, длакавим коренастим продужетком дугим до око 10 см који се причвршћује за закопану смрчеву шишарку, па је дршка то дужа што дубље лежи шишарка. Плодоносна тела која расту из шишарки на површини имају знатно краћу дршку.",
+      "flesh": "Месо је веома танко, белкасто и жилаво. Има слаб печуркаст мирис и благ укус, а на пресеку не мења боју.",
+      "sporePrint": "Отисак спора је бео. Споре су глатке, елипсоидне и безбојне, величине 4–7 × 2,5–4 µm, и не боје се јодом (неамилоидне).",
+      "habitat": "Сапротроф је који разграђује опале смрчеве шишарке, положене на тло или закопане у земљу, маховину и иглице, у природним смрчевим шумама и засадима на влажним, углавном на кречу сиромашним земљиштима. Из једне шишарке често расте много плодоносних тела. У Европи плодоноси углавном од октобра до маја, са врхунцима у октобру те у априлу и мају, а по благом, влажном времену може се појавити и усред зиме.",
+      "uses": "Јестива је, али скромне вредности. Користе се само танки шешири јер су дршке претврде, а за оброк их треба много. Шешире треба темељно термички обрадити, на пример кувати око десет минута па употребити у супама или испржити, а јести их само када је одређивање сигурно.",
+      "confusion": "Auriscalpium vulgare такође расте из смрчевих и борових шишарки, али има длакаву, ексцентричну дршку, бубрежаст шешир и бодље уместо листића; нејестива је. Корењача (Hymenopellis radicata) такође има дугачку укорењену дршку, али је њен шешир широк 4–10 см, слузав и наборан, са широким белим листићима, а расте из закопаног дрвета, а не из шишарки; јестива је. Баршунаста пањевчица (Flammulina velutipes) зимска је печурка са наранџастомрким слузавим шеширом и дршком која је према основи сомотски тамномрка; расте у гроздовима на дрвету и јестива је. Gymnopus dryophilus има светломрк до рђаст шешир, веома густе листиће и глатку, шупљу дршку без коренастог продужетка, а расте у опалом лишћу и иглицама лети и у јесен; условно је јестива.",
+      "notes": "Најбољи путоказ је мали мрки шешир са белим листићима и танком, жилавом дршком која расте из смрчеве шишарке, често са дугим коренастим продужетком до закопане шишарке, а већина налаза пада између октобра и маја. Блиски сродници који расту на боровим шишаркама изгледају готово исто и разликују се углавном по шишарци, горком укусу или микроскопским обележјима, а мала печурка звонастог шешира на смрчевим шишаркама мирише на хлор, зато увек треба проверити из које шишарке расте.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En liten, smal svamp med slät, brungrå hatt och tunn, seg fot som under jord fortsätter som en rotlik utlöpare till en nedfallen, ofta halvt nedgrävd grankotte. Skivlingarna är vita till ljusgrå och ganska tätt sittande. Den växer i grupper, mest från höst till vår, och köttet är tunt och milt.",
+      "cap": "Hatten är 1–4 cm bred, oftast 1,5–3,5 cm, halvklotformig till välvd och snart utbredd, ibland med en låg, trubbig puckel. Den är slät, kal och matt, gråockra över rödbrun till mörkbrun, ofta mörkare i mitten och ljusare mot kanten. I skugga eller under snö kan den vara ljust hornfärgad grå till nästan vit. När den är fuktig är kanten svagt genomskinlig och skivlingarna syns som fina streck.",
+      "hymenium": "Skivlingarna sitter ganska tätt, är breda och tunna och avrundade eller uddade vid foten, så att de ser nästan fria ut. De är vita till ljusgrå.",
+      "stipe": "Foten är 3–10 cm lång ovan jord och bara 0,1–0,25 cm tjock, cylindrisk, fast, seg och glänsande. Upptill är den vitaktig, mot basen gulbrun till rödaktigt ockra, och den har ingen ring. Under jord fortsätter den som en trådig, hårig, rotlik utlöpare på upp till cirka 10 cm som fäster vid en nedgrävd grankotte, så ju djupare kotten ligger, desto längre är foten. Fruktkroppar från kottar som ligger på ytan har en mycket kortare fot.",
+      "flesh": "Köttet är mycket tunt, vitaktigt och segt. Det har en svag svamplukt och mild smak och ändrar inte färg när det skärs.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är släta, ellipsoida och färglösa, 4–7 × 2,5–4 µm, och färgas inte av jod (inte amyloida).",
+      "habitat": "Den är en saprotrof som bryter ned nedfallna grankottar, som ligger på marken eller är nedgrävda i jord, mossa och barrförna, i naturliga granskogar och planteringar på fuktig, oftast kalkfattig mark. Ofta växer många fruktkroppar ur en enda kotte. I Europa uppträder den mest från oktober till maj, med toppar i oktober och åter i april och maj, och i milt, fuktigt väder kan den dyka upp även mitt i vintern.",
+      "uses": "Ätlig, men av ringa värde. Bara de tunna hattarna används, eftersom fötterna är för sega, och det går åt många till en måltid. Hattarna måste tillagas ordentligt, till exempel kokas i ungefär tio minuter och sedan användas i soppor eller stekas, och de bör bara ätas när bestämningen är säker.",
+      "confusion": "Örtaggsvamp (Auriscalpium vulgare) växer också ur gran- och tallkottar men har en hårig, excentrisk fot, en njurformad hatt och taggar i stället för skivlingar; den är oätlig. Rynkroting (Hymenopellis radicata) har också en lång rotande fot, men dess hatt är 4–10 cm bred, slemmig och skrynklig med breda vita skivlingar, och den växer ur nedgrävt trä, inte ur kottar; den är ätlig. Vinterskivling (Flammulina velutipes) är en vintersvamp med orangebrun, slemmig hatt och en fot som är sammetslikt mörkbrun mot basen; den växer i knippen på trä och är ätlig. Blek nagelskivling (Gymnopus dryophilus) har en ljusbrun till rostbrun hatt, mycket tätt sittande skivlingar och en slät, ihålig fot utan rotlik utlöpare och växer i löv- och barrförna på sommaren och hösten; den är ätlig med försiktighet.",
+      "notes": "Det bästa kännetecknet är en liten brun hatt med vita skivlingar och en tunn, seg fot som växer ur en grankotte, ofta med en lång rotlik utlöpare till en nedgrävd kotte, och de flesta fynd görs mellan oktober och maj. Nära släktingar på tallkottar ser nästan likadana ut och skiljer sig mest på kotten, en bitter smak eller mikroskopiska drag, och en liten klockhattig svamp på grankottar luktar klor, så kontrollera alltid vilken kotte den växer ur.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Grankotteskivling",
+        "https://www.wikidata.org/wiki/Q1094895"
+      ],
+      "label": "grankotteskivling"
+    },
+    "tr": {
+      "description": "Pürüzsüz, kahverengimsi gri şapkalı ve ince, sert saplı küçük, narin bir mantardır; sap yer altında köke benzeyen bir uzantıyla düşmüş, çoğu kez yarı gömülü bir ladin kozalağına kadar uzanır. Lameller beyazdan açık griye kadar değişir ve oldukça sıktır. Çoğunlukla sonbahardan ilkbahara kadar gruplar halinde yetişir, eti ince ve hafif lezzetlidir.",
+      "cap": "Şapka 1–4 cm çapındadır, genellikle 1,5–3,5 cm, yarım küre biçiminden dışbükeye kadar değişir ve çabuk açılır, bazen alçak, küt bir tümsek taşır. Pürüzsüz, çıplak ve mattır; gri-oktan kırmızımsı kahverengiye ve koyu kahverengiye kadar değişir, çoğu kez ortada daha koyu, kenara doğru daha açıktır. Gölgede ya da kar altında açık boynuz grisinden neredeyse beyaza kadar olabilir. Islakken kenar hafif saydamdır ve lameller ince çizgiler olarak görünür.",
+      "hymenium": "Lameller oldukça sık, geniş ve incedir; sapa yakın yerde yuvarlak ya da oyuktur, bu yüzden neredeyse serbest görünür. Beyazdan açık griye kadar değişir.",
+      "stipe": "Sap yer üstünde 3–10 cm uzunlukta ve yalnızca 0,1–0,25 cm kalınlıktadır; silindirik, sert, dayanıklı ve parlaktır. Üstte beyazımsı, tabana doğru sarımsı kahverengiden kırmızımsı oka kadar değişir ve halkası yoktur. Yer altında lifli, tüylü, köke benzeyen yaklaşık 10 cm'ye kadar bir uzantıyla sürer ve gömülü bir ladin kozalağına tutunur; kozalak ne kadar derindeyse sap o kadar uzundur. Yüzeydeki kozalaklardan çıkan meyve gövdelerinin sapı çok daha kısadır.",
+      "flesh": "Et çok ince, beyazımsı ve serttir. Hafif mantar kokusu ve yumuşak bir tadı vardır, kesildiğinde rengi değişmez.",
+      "sporePrint": "Spor baskısı beyazdır. Sporlar pürüzsüz, elipsoit ve renksizdir, 4–7 × 2,5–4 µm boyutundadır ve iyotta boyanmaz (amiloid değildir).",
+      "habitat": "Yerde duran ya da toprağa, yosuna ve iğne yaprak döküntüsüne gömülü düşmüş ladin kozalaklarını çürüten bir saprofittir; doğal ladin ormanlarında ve plantasyonlarda, nemli, çoğunlukla kireççe fakir topraklarda yetişir. Çoğu kez tek bir kozalaktan çok sayıda meyve gövdesi çıkar. Avrupa'da başlıca ekimden mayısa kadar meyve verir; zirveleri ekimde ve yeniden nisan ile mayıs aylarındadır, ılık ve nemli havalarda kış ortasında bile görülebilir.",
+      "uses": "Yenilebilir, ancak değeri düşüktür. Saplar çok sert olduğundan yalnızca ince şapkalar kullanılır ve bir yemek için çok sayıda gerekir. Şapkalar iyice pişirilmelidir; örneğin yaklaşık on dakika haşlanıp çorbalarda kullanılabilir ya da kızartılabilir ve yalnızca tür tayini kesin olduğunda yenmelidir.",
+      "confusion": "Kulak Çubuğu Mantarı (Auriscalpium vulgare) de ladin ve çam kozalaklarında yetişir, ancak tüylü, merkez dışı bir sapı, böbrek biçimli bir şapkası ve lamel yerine dikenleri vardır; yenmez. Hymenopellis radicata da uzun, köklenen bir sapa sahiptir, fakat şapkası 4–10 cm, sümüksü ve kırışıktır, geniş beyaz lamelleri vardır ve kozalaklarda değil gömülü odunda yetişir; yenilebilir. Flammulina velutipes turuncu-kahverengi, sümüksü şapkalı ve tabana doğru kadifemsi koyu kahverengi saplı bir kış mantarıdır; odun üzerinde demetler halinde yetişir ve yenilebilir. Gymnopus dryophilus açık kahverengiden paslı renge kadar şapkaya, çok sık lamellere ve köke benzeyen uzantısı olmayan pürüzsüz, içi boş bir sapa sahiptir; yazın ve sonbaharda yaprak ve iğne yaprak döküntüsünde yetişir ve dikkatle yenilebilir.",
+      "notes": "En iyi ipucu, bir ladin kozalağından çıkan, beyaz lamelli ve ince, sert saplı küçük kahverengi şapkadır; çoğu kez gömülü bir kozalağa uzanan uzun, köke benzer bir uzantısı vardır ve bulguların çoğu ekim ile mayıs arasına düşer. Çam kozalaklarında yetişen yakın akrabalar neredeyse aynı görünür ve başlıca kozalak, acı tat ya da mikroskobik özelliklerle ayrılır; ladin kozalaklarında yetişen küçük, çan şapkalı bir mantar ise klor kokar, bu yüzden hangi kozalaktan çıktığı her zaman kontrol edilmelidir.",
+      "names": [],
+      "sourceUrls": [
+        "https://mantarliyasam.com/strobilurus-esculentus/"
+      ],
+      "label": "hoş kozalakebesi mantarı"
+    },
+    "uk": {
+      "description": "Невеликий стрункий гриб із гладенькою буро-сірою шапинкою та тонкою жорсткою ніжкою, яка під землею продовжується корененоподібним відростком до впалої, часто напівзаритої смерекової шишки. Пластинки білі або світло-сірі, досить часті. Росте групами, найчастіше від осені до весни, м'якуш тонкий і м'якого смаку.",
+      "cap": "Шапинка 1–4 см в діаметрі, частіше 1,5–3,5 см, від напівкулястої до опуклої та невдовзі розпростертої, іноді з низьким тупим горбком. Вона гладенька, гола й матова, від сіро-охристої через червонувато-буру до темно-бурої, часто темніша в центрі та світліша до краю. У тіні або під снігом буває світлою рогово-сірою до майже білої. У вологу погоду край трохи просвічує, і пластинки видно крізь нього тонкими смужками.",
+      "hymenium": "Пластинки досить часті, широкі й тонкі, біля ніжки заокруглені або виїмчасті, тож здаються майже вільними. Вони білі або світло-сірі.",
+      "stipe": "Ніжка над землею 3–10 см завдовжки і лише 0,1–0,25 см завтовшки, циліндрична, щільна, жорстка й блискуча. Угорі білувата, до основи жовто-бура до червонувато-охристої, кільця немає. Під землею вона продовжується волокнистим, запушеним корененоподібним відростком завдовжки до 10 см, який прикріплюється до заритої смерекової шишки, тому чим глибше лежить шишка, тим довша ніжка. У плодових тіл, що ростуть із шишок на поверхні, ніжка значно коротша.",
+      "flesh": "М'якуш дуже тонкий, білуватий і жорсткий. Запах слабкий грибний, смак м'який, на розрізі колір не змінюється.",
+      "sporePrint": "Споровий порошок білий. Спори гладенькі, еліпсоїдні, безбарвні, 4–7 × 2,5–4 мкм, у йоді не забарвлюються (неамілоїдні).",
+      "habitat": "Сапротроф, що розкладає впалі смерекові шишки, які лежать на землі або зариті в ґрунт, мох і хвойну підстилку, у природних смерекових лісах і культурах на вологих, переважно бідних на вапно ґрунтах. З однієї шишки нерідко росте багато плодових тіл. У Європі плодоносить головно з жовтня по травень, із піками в жовтні та знову в квітні й травні, а в м'яку вологу погоду може з'являтися навіть серед зими.",
+      "uses": "Їстівний, але малоцінний. Використовують лише тонкі шапинки, бо ніжки надто жорсткі, а для страви потрібно багато грибів. Шапинки слід добре термічно обробити, наприклад варити близько десяти хвилин, а потім використати в супах або засмажити, і їсти їх можна лише тоді, коли визначення певне.",
+      "confusion": "Аурискальпій звичайний (Auriscalpium vulgare) також росте на смерекових і соснових шишках, але має запушену ексцентричну ніжку, нирковидну шапинку та шипи замість пластинок; він неїстівний. Удемансієла коренева (Hymenopellis radicata) теж має довгу вкорінену ніжку, але її шапинка 4–10 см, слизька й зморшкувата, з широкими білими пластинками, і росте вона на зарітій деревині, а не на шишках; вона їстівна. Гриб зимовий (Flammulina velutipes) — зимовий гриб із оранжево-бурою слизькою шапинкою та ніжкою, до основи оксамитово-темно-бурою; росте пучками на деревині й їстівний. Гімнопус лісолюбивий (Gymnopus dryophilus) має світло-буру до іржавої шапинку, дуже часті пластинки та гладеньку порожнисту ніжку без корененоподібного відростка, росте в листяній і хвойній підстилці влітку й восени; умовно їстівний.",
+      "notes": "Найкраща прикмета — маленька бура шапинка з білими пластинками та тонкою жорсткою ніжкою, що росте зі смерекової шишки, часто з довгим корененоподібним відростком до зарітої шишки; більшість знахідок припадає на період від жовтня до травня. Близькі види на соснових шишках виглядають майже так само й відрізняються головно шишкою, гірким смаком або мікроскопічними ознаками, а маленький гриб із дзвоникоподібною шапинкою на смерекових шишках пахне хлором, тому завжди слід перевіряти, з якої шишки він росте.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%A1%D1%82%D1%80%D0%BE%D0%B1%D1%96%D0%BB%D1%8E%D1%80%D1%83%D1%81_%D1%97%D1%81%D1%82%D1%96%D0%B2%D0%BD%D0%B8%D0%B9"
+      ],
+      "label": "стробілюрус їстівний"
+    },
+    "zh": {
+      "description": "一種小型纖細的蘑菇，菌蓋光滑、呈褐灰色，菌柄細而堅韌，在地下延伸成根狀的延長部分，連接到掉落的、常半埋著的雲杉球果。菌褶白色至淺灰色，較密。成群生長，多在秋季至春季，菌肉薄而味道溫和。",
+      "cap": "菌蓋直徑1–4厘米，通常1.5–3.5厘米，半球形至凸起，很快展平，有時帶有低矮鈍圓的突起。表面光滑、無毛、無光澤，從灰赭色經紅褐色至深褐色，常中央較深、向邊緣漸淡。在陰處或雪下可呈淡角灰色至近白色。潮濕時邊緣略透明，菌褶如細條紋般透出。",
+      "hymenium": "菌褶較密，寬而薄，近菌柄處圓形或凹入，因此看起來幾乎離生。白色至淺灰色。",
+      "stipe": "菌柄露出地面的部分長3–10厘米，粗僅0.1–0.25厘米，圓柱形，堅實、堅韌而有光澤。上部發白，向基部變為黃褐色至帶紅的赭色，無菌環。在地下延伸成纖維狀、有毛的根狀延長部分，長可達約10厘米，附著於埋藏的雲杉球果；球果埋得越深，菌柄越長。從地表球果上長出的子實體，菌柄短得多。",
+      "flesh": "菌肉很薄、發白而堅韌。有淡淡的蘑菇氣味，味道溫和，切開後不變色。",
+      "sporePrint": "孢子印白色。孢子光滑、橢圓形、無色，大小4–7 × 2.5–4微米，遇碘不染色（非澱粉質）。",
+      "habitat": "腐生菌，分解掉落的雲杉球果，這些球果躺在地面上或埋在土壤、苔蘚和針葉層中，生長於潮濕、多為缺鈣土壤上的天然雲杉林和人工林。常有許多子實體從同一個球果上長出。在歐洲主要於10月至次年5月結實，高峰在10月以及4月和5月，在溫和潮濕的天氣裡甚至可在隆冬出現。",
+      "uses": "可食用，但價值不高。因菌柄太韌，只用薄的菌蓋，一頓飯需要很多。菌蓋必須充分加熱，例如煮約十分鐘後用於湯中或煎炒，且只有在鉴定確定時才可食用。",
+      "confusion": "耳匙菌 (Auriscalpium vulgare) 也生長在雲杉和松樹的球果上，但它有帶毛的偏生菌柄、腎形菌蓋，並以刺代替菌褶；不可食用。長根小奧德蘑 (Hymenopellis radicata) 也有長的扎根菌柄，但其菌蓋4–10厘米、黏滑而有皺紋，菌褶白色寬大，且生長於埋藏的木頭上而不是球果上；可食用。Flammulina velutipes 是冬季蘑菇，菌蓋橙褐色、黏滑，菌柄向基部呈天鵝絨般深褐色；成叢生於木頭上，可食用。櫟金錢菌 (Gymnopus dryophilus) 菌蓋淺褐色至鏽色，菌褶很密，菌柄光滑中空，無根狀延長部分，夏秋季生長於落葉和針葉層中；謹慎可食。",
+      "notes": "最好的線索是從雲杉球果上長出的小型褐色菌蓋，帶白色菌褶和細而堅韌的菌柄，常有長長的根狀延長部分連到埋著的球果，大多数發現在10月至5月之間。生長在松樹球果上的近緣種看起來幾乎相同，主要靠球果、苦味或顯微特徵區分，而生長在雲杉球果上的鐘形菌蓋小蘑菇則有氯的氣味，因此務必檢查它長在哪種球果上。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种小型纤细的蘑菇，菌盖光滑、呈褐灰色，菌柄细而坚韧，在地下延伸成根状的延长部分，连接到掉落的、常半埋着的云杉球果。菌褶白色至浅灰色，较密。成群生长，多在秋季至春季，菌肉薄而味道温和。",
+      "cap": "菌盖直径1–4厘米，通常1.5–3.5厘米，半球形至凸起，很快展平，有时带有低矮钝圆的突起。表面光滑、无毛、无光泽，从灰赭色经红褐色至深褐色，常中央较深、向边缘渐淡。在阴处或雪下可呈淡角灰色至近白色。潮湿时边缘略透明，菌褶如细条纹般透出。",
+      "hymenium": "菌褶较密，宽而薄，近菌柄处圆形或凹入，因此看起来几乎离生。白色至浅灰色。",
+      "stipe": "菌柄露出地面的部分长3–10厘米，粗仅0.1–0.25厘米，圆柱形，坚实、坚韧而有光泽。上部发白，向基部变为黄褐色至带红的赭色，无菌环。在地下延伸成纤维状、有毛的根状延长部分，长可达约10厘米，附着于埋藏的云杉球果；球果埋得越深，菌柄越长。从地表球果上长出的子实体，菌柄短得多。",
+      "flesh": "菌肉很薄、发白而坚韧。有淡淡的蘑菇气味，味道温和，切开后不变色。",
+      "sporePrint": "孢子印白色。孢子光滑、椭圆形、无色，大小4–7 × 2.5–4微米，遇碘不染色（非淀粉质）。",
+      "habitat": "腐生菌，分解掉落的云杉球果，这些球果躺在地面上或埋在土壤、苔藓和针叶层中，生长于潮湿、多为缺钙土壤上的天然云杉林和人工林。常有许多子实体从同一个球果上长出。在欧洲主要于10月至次年5月结实，高峰在10月以及4月和5月，在温和潮湿的天气里甚至可在隆冬出现。",
+      "uses": "可食用，但价值不高。因菌柄太韧，只用薄的菌盖，一顿饭需要很多。菌盖必须充分加热，例如煮约十分钟后用于汤中或煎炒，且只有在鉴定确定时才可食用。",
+      "confusion": "耳匙菌 (Auriscalpium vulgare) 也生长在云杉和松树的球果上，但它有带毛的偏生菌柄、肾形菌盖，并以刺代替菌褶；不可食用。Hymenopellis radicata 也有长的扎根菌柄，但其菌盖4–10厘米、黏滑而有皱纹，菌褶白色宽大，且生长于埋藏的木头上而不是球果上；可食用。毛腿冬菇 (Flammulina velutipes) 是冬季蘑菇，菌盖橙褐色、黏滑，菌柄向基部呈天鹅绒般深褐色；成丛生于木头上，可食用。栎裸脚菇 (Gymnopus dryophilus) 菌盖浅褐色至锈色，菌褶很密，菌柄光滑中空，无根状延长部分，夏秋季生长于落叶和针叶层中；谨慎可食。",
+      "notes": "最好的线索是从云杉球果上长出的小型褐色菌盖，带白色菌褶和细而坚韧的菌柄，常有长长的根状延长部分连到埋着的球果，大多数发现在10月至5月之间。生长在松树球果上的近缘种看起来几乎相同，主要靠球果、苦味或显微特征区分，而生长在云杉球果上的钟形菌盖小蘑菇则有氯的气味，因此务必检查它长在哪种球果上。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus esculentus",
+      "author": "Wulfen",
+      "year": 1781,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Mycena esculenta",
+      "author": "(Wulfen) Zaw.",
+      "year": 1835,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Collybia esculenta",
+      "author": "(Wulfen) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Marasmius esculentus",
+      "author": "(Wulfen) P. Karst.",
+      "year": 1889,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Pseudohiatula esculenta",
+      "author": "(Wulfen) Singer",
+      "year": 1951,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus dubius",
+      "author": "Pers.",
+      "year": 1828,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 332,
+  "citation": "Persoonia 2(3): 414 (1962)"
 }
 ];
