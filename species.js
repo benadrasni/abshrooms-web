@@ -331228,5 +331228,1821 @@ export const CATALOG = [
   "reserved": false,
   "id": 328,
   "citation": "Docums Mycol. 21(no. 82): 62 (1991)"
+},
+{
+  "name": "Lactarius quietus",
+  "author": "(Fr.) Fr.",
+  "family": "Russulaceae",
+  "genus": "Lactarius",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Lactarius"
+  ],
+  "edibility": "edible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "red"
+  ],
+  "capFrom": 3.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 9.0,
+  "stipeThickFrom": 0.5,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 8,
+  "fruitingTo": 11,
+  "label": {
+    "cs": "ryzec dubový",
+    "da": "ege-mælkehat",
+    "de": "Eichen-Milchling",
+    "en": "oak milkcap",
+    "et": "tammeriisikas",
+    "fi": "tammenrousku",
+    "fr": "lactaire tranquille",
+    "hu": "vörösbarna tejelőgomba",
+    "lt": "piengrybis paąžuolis",
+    "lv": "ozolu pienaine",
+    "nl": "Kaneelkleurige melkzwam",
+    "no": "eikeriske",
+    "pl": "mleczaj dębowy",
+    "ru": "млечник нейтральный",
+    "sk": "rýdzik dubový",
+    "sl": "hrastova mlečnica",
+    "sv": "ekriska"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=157234",
+      "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=157234",
+      "https://api.gbif.org/v1/species/5248616",
+      "https://www.wikidata.org/wiki/Q430845",
+      "https://www.inaturalist.org/taxa/155080",
+      "https://en.wikipedia.org/wiki/Lactarius_quietus",
+      "https://de.wikipedia.org/wiki/Eichen-Milchling",
+      "https://nl.wikipedia.org/wiki/Kaneelkleurige_melkzwam",
+      "https://www.first-nature.com/fungi/lactarius-quietus.php",
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Ryzec_dubov%C3%BD",
+      "https://www.wikidata.org/wiki/Q430845"
+    ],
+    "da": [
+      "https://da.wikipedia.org/wiki/Ege-m%C3%A6lkehat",
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Eichen-Milchling",
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Tammeriisikas",
+      "https://www.wikidata.org/wiki/Q430845"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Tammenrousku",
+      "https://www.wikidata.org/wiki/Q430845"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6sbarna_tejel%C5%91gomba",
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://lt.wikipedia.org/wiki/Piengrybis_pa%C4%85%C5%BEuolis"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Kaneelkleurige_melkzwam",
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Mleczaj_d%C4%99bowy",
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "pt": [],
+    "ro": [],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9C%D0%BB%D0%B5%D1%87%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B5%D0%B9%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9",
+      "https://www.wikidata.org/wiki/Q430845"
+    ],
+    "sk": [
+      "https://sk.wikipedia.org/wiki/Z%C3%A1b%C4%9Bl%C3%A1",
+      "https://www.inaturalist.org/taxa/155080"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Hrastova_mle%C4%8Dnica",
+      "https://www.zdravgozd.si/dat/gradivo/22.pdf"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Ekriska",
+      "https://api.gbif.org/v1/species/5248616/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_1.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/437814657/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_2.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/161857570/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_3.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/330023936/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_4.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/330769061/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_5.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/329483864/original.jpg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Lactarius_quietus_adrian_supplied.jpeg (from Adrian's ~/Downloads/Lactarius quietus.jpeg on the Mac, 780615 bytes, mtime 2026-12-10 06:58 CST), 1752×2336 RGB JPEG (3:4), SHA-256 0713b0ed93645e99ff4cd179a8f86b31789abcfffe60c9431255f295f6687f6e, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). A numeric ink read places all artwork (x 161–1591, y 166–2224) and the signature inside the kept area. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_1.webp",
+      "author": "Jean-Paul Boerekamps",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/437814657/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_2.webp",
+      "author": "Sigrid Jakob",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/161857570/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_3.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330023936/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_4.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/330769061/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Russulaceae/Lactarius_quietus/Lactarius_quietus_5.webp",
+      "author": "Michel Langeveld",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/329483864/original.jpg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر حليبي متوسط الحجم ذو قبعة مطفأة اللون، بنية محمرة إلى قرفية، تظهر عليها غالبًا مناطق متحدة المركز أغمق وغير واضحة. الخياشيم متقاربة، بلون القشدة الباهت إلى البني الوردي، والساق بلون القبعة وتغمق نحو القاعدة، ويتحول الحليب الأبيض ببطء إلى لون قشدي مصفر. ينمو فقط مع أشجار البلوط وله رائحة زيتية مميزة تُشبَّه غالبًا برائحة بق الفراش. وهو من أكثر الفطور الحليبية شيوعًا في غابات البلوط الأوروبية.",
+      "cap": "يبلغ قطر القبعة ٣–١٠ سم، وتكون في البداية محدبة ذات حافة ملتفة إلى الداخل، ثم تنبسط وتنخفض قليلًا في الوسط. سطحها الجاف المطفأ بني محمر إلى قرفي، وغالبًا ما تظهر عليه مناطق متحدة المركز أو بقع أغمق وغير واضحة، ويبهت مع التقدم في العمر.",
+      "hymenium": "الخياشيم ملتصقة إلى نازلة قليلًا على الساق ومتقاربة، بلون قشدي مبيض في البداية ثم بني وردي، وغالبًا ما تحمل بقعًا بلون الصدأ. وعند جرحها تُفرز حليبًا أبيض.",
+      "stipe": "يبلغ طول الساق ٣–٩ سم وسمكها ٠٫٥–١٫٥ سم، وهي أسطوانية بلون القبعة أو أفتح قليلًا في أعلاها وبنية محمرة داكنة نحو القاعدة. تكون مصمتة في البداية ثم تصبح مجوفة.",
+      "flesh": "اللحم مبيض إلى قشدي باهت، وبني محمر في قاعدة الساق. الحليب أبيض يتحول ببطء في الهواء إلى لون قشدي مصفر، وطعمه معتدل إلى مر قليلًا. الرائحة زيتية وتُشبَّه غالبًا برائحة بق الفراش.",
+      "sporePrint": "بصمة الأبواغ قشدية باهتة. الأبواغ إهليلجية عريضة ومزخرفة بثآليل وحواف، ٧٫٥–١٠ × ٦٫٥–٨ ميكرومتر.",
+      "habitat": "يكوّن جذورًا فطرية خارجية مع أشجار البلوط وينمو فقط تحتها أو بالقرب منها، منفردًا أو في مجموعات على الأرض في الغابات النفضية والمختلطة والحدائق والطرق المشجرة. يثمر من أغسطس إلى نوفمبر، وغالبًا في سبتمبر وأكتوبر.",
+      "uses": "صالح للأكل لكنه رديء الجودة. لحمه قاسٍ وتبقى رائحته الزيتية بعد الطهي، ولذلك نادرًا ما يُجمع.",
+      "confusion": "Lactarius rufus له قبعة بنية حمراء أزهى، غالبًا مع حدبة صغيرة مدببة، وينمو مع المخروطيات والبتولا، ويبقى حليبه أبيض ويصبح لاذعًا جدًا بعد وقت قصير؛ وهو غير صالح للأكل. Lactarius camphoratus أصغر وبني أحمر أغمق، ورائحته كرائحة الكاري أو الحلبة، خاصة عند الجفاف؛ وهو صالح للأكل. Lactarius hepaticus له قبعة بلون الكبد البني، وينمو مع أشجار الصنوبر، ويصفرّ حليبه الأبيض على قطعة قماش بيضاء وطعمه مر؛ وهو غير صالح للأكل. Lactifluus volemus أكبر وبني برتقالي، ذو حليب أبيض غزير يُسمّر الخياشيم ورائحة سمكية؛ وهو فطر ممتاز للأكل.",
+      "notes": "القبعة المطفأة البنية المحمرة ذات المناطق غير الواضحة، والحليب الأبيض الذي يتحول إلى قشدي مصفر، والرائحة الزيتية التي تذكّر ببق الفراش، والارتباط الصارم بأشجار البلوط، تميّزه معًا. تقع معظم السجلات الأوروبية بين أغسطس ونوفمبر، مع ذروة في سبتمبر وأكتوبر.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Средно голяма млечница с матова червеникавокафява до канелена шапка, на която често се виждат неясни по-тъмни концентрични зони. Ламелите са гъсти, бледо кремави до розовокафяви, пънчето е с цвета на шапката и към основата потъмнява, а бялият млечен сок бавно пожълтява до кремав. Расте само с дъбове и има характерна мазна миризма, често сравнявана с тази на дървеници. Това е една от най-обикновените млечници в европейските дъбови гори.",
+      "cap": "Шапката е 3–10 cm в диаметър, отначало изпъкнала с подвит ръб, по-късно разперена и в центъра леко вдлъбната. Сухата матова повърхност е червеникавокафява до канелена, често с неясни по-тъмни концентрични зони или петна, и с възрастта избледнява.",
+      "hymenium": "Ламелите са прирасли до късо низходящи и гъсти, отначало белезникаво кремави, по-късно розовокафяви, често с ръждиви петна. При нараняване отделят бял млечен сок.",
+      "stipe": "Пънчето е дълго 3–9 cm и дебело 0,5–1,5 cm, цилиндрично, с цвета на шапката или горе малко по-светло, а към основата тъмно червеникавокафяво. Отначало е плътно, по-късно става кухо.",
+      "flesh": "Месото е белезникаво до бледо кремаво, в основата на пънчето червеникавокафяво. Млечният сок е бял, на въздуха бавно пожълтява до кремав и е с мек до леко горчив вкус. Миризмата е мазна и често се сравнява с тази на дървеници.",
+      "sporePrint": "Споровият отпечатък е бледо кремав. Спорите са широко елипсоидни, украсени с брадавици и гребенчета, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Образува ектомикориза с дъбове и расте само под тях или близо до тях, единично или на групи по почвата в широколистни и смесени гори, паркове и алеи. Плододава от август до ноември, най-често през септември и октомври.",
+      "uses": "Ядлива, но с ниско качество. Месото е жилаво, а мазната миризма остава и след готвене, затова рядко се събира.",
+      "confusion": "Lactarius rufus има по-ярко червенокафява шапка, често с малка остра гърбица, расте с иглолистни дървета и брези, а млечният му сок остава бял и след кратко време става много лютив; негодна за ядене е. Lactarius camphoratus е по-дребна и по-тъмно червенокафява и мирише на къри или сминдух, особено когато изсъхва; ядлива е. Lactarius hepaticus има чернодробнокафява шапка, расте с борове, а белият ѝ млечен сок пожълтява върху бяла тъкан и е горчив; негодна за ядене е. Хлебната млечница (Lactifluus volemus) е по-голяма и оранжевокафява, с обилен бял млечен сок, от който ламелите покафеняват, и рибена миризма; тя е отлична ядлива гъба.",
+      "notes": "Матовата червеникавокафява, неясно зонирана шапка, белият млечен сок, който пожълтява до кремав, мазната миризма, напомняща дървеници, и строгата връзка с дъбовете заедно я определят. Повечето европейски находки са от август до ноември, с връх през септември и октомври.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velký ryzec s matným červenohnědým až skořicovým kloboukem, na kterém bývají nevýrazné tmavší soustředné zóny. Lupeny jsou husté, světle krémové až narůžověle hnědé, třeň má barvu klobouku a k bázi tmavne a bílé mléko pomalu žloutne do krémova. Roste jen s duby a má výraznou olejovitou vůni, často přirovnávanou ke štěnicím. Patří k nejhojnějším ryzcům evropských doubrav.",
+      "cap": "Klobouk má průměr 3–10 cm, zpočátku je vyklenutý s podvinutým okrajem, později rozložený a ve středu mírně vmáčklý. Suchý, matný povrch je červenohnědý až skořicový, často s nevýraznými tmavšími soustřednými zónami nebo skvrnami, a stářím bledne.",
+      "hymenium": "Lupeny jsou přirostlé až krátce sbíhavé a husté, zpočátku bělavě krémové, později narůžověle hnědé, často s rezavými skvrnami. Při poranění roní bílé mléko.",
+      "stipe": "Třeň je 3–9 cm dlouhý a 0,5–1,5 cm tlustý, válcovitý, barvy klobouku nebo nahoře o něco světlejší a k bázi tmavě červenohnědý. Zpočátku je pevný, později dutý.",
+      "flesh": "Dužnina je bělavá až světle krémová, v bázi třeně červenohnědá. Mléko je bílé, na vzduchu pomalu žloutne do krémova a chutná mírně až slabě nahořkle. Vůně je olejovitá a často se přirovnává ke štěnicím.",
+      "sporePrint": "Výtrusný prach je světle krémový. Výtrusy jsou široce elipsoidní, zdobené bradavkami a hřebínky, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Je ektomykorhizním partnerem dubů a roste jen pod nimi nebo v jejich blízkosti, jednotlivě nebo ve skupinách na zemi v listnatých a smíšených lesích, v parcích a alejích. Plodnice tvoří od srpna do listopadu, nejčastěji v září a říjnu.",
+      "uses": "Jedlý, ale málo hodnotný. Dužnina je tuhá a olejovitá vůně přetrvává i po tepelné úpravě, proto se sbírá jen zřídka.",
+      "confusion": "Ryzec ryšavý (Lactarius rufus) má jasněji červenohnědý klobouk, často s malým špičatým hrbolkem, roste s jehličnany a břízami a jeho mléko zůstává bílé a po chvíli velmi pálí; je nejedlý. Ryzec kafrový (Lactarius camphoratus) je menší a tmavěji červenohnědý a voní po kari nebo pískavici, zvláště když zasychá; je jedlý. Ryzec játrový (Lactarius hepaticus) má játrově hnědý klobouk, roste s borovicemi a jeho bílé mléko na bílé látce žloutne a chutná hořce; je nejedlý. Ryzec syrovinka (Lactifluus volemus) je větší a oranžově hnědý, s hojným bílým mlékem, po kterém lupeny hnědnou, a s rybí vůní; je to výborná jedlá houba.",
+      "notes": "Matný červenohnědý, nevýrazně pásovaný klobouk, bílé mléko žloutnoucí do krémova, olejovitá vůně připomínající štěnice a vazba výhradně na duby ho spolu spolehlivě určují. Většina evropských nálezů pochází z období od srpna do listopadu, s vrcholem v září a říjnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Ryzec_dubov%C3%BD",
+        "https://www.wikidata.org/wiki/Q430845"
+      ],
+      "label": "ryzec dubový"
+    },
+    "da": {
+      "description": "En mellemstor mælkehat med en mat, rødbrun til kanelfarvet hat, der ofte har svage mørkere koncentriske zoner. Lamellerne står tæt og er bleg cremefarvede til rosabrune, stokken har hattens farve og bliver mørkere mod basis, og den hvide mælk bliver langsomt cremegullig. Den vokser kun med eg og har en karakteristisk olieagtig lugt, der ofte sammenlignes med tæger. Den er en af de almindeligste mælkehatte i europæiske egeskove.",
+      "cap": "Hatten er 3–10 cm bred, først hvælvet med indrullet rand, senere udbredt og let fordybet i midten. Den tørre, matte overflade er rødbrun til kanelfarvet, ofte med svage mørkere koncentriske zoner eller pletter, og blegner med alderen.",
+      "hymenium": "Lamellerne er tilvoksede til kort nedløbende og står tæt, først hvidlig cremefarvede, senere rosabrune, ofte med rustfarvede pletter. Når de beskadiges, udskiller de hvid mælk.",
+      "stipe": "Stokken er 3–9 cm lang og 0,5–1,5 cm tyk, cylindrisk, i hattens farve eller øverst lidt lysere og mod basis mørkt rødbrun. Den er først fast og bliver senere hul.",
+      "flesh": "Kødet er hvidligt til bleg cremefarvet, i stokkens basis rødbrunt. Mælken er hvid, bliver langsomt cremegullig i luften og smager mildt til svagt bittert. Lugten er olieagtig og sammenlignes ofte med tæger.",
+      "sporePrint": "Sporepulveret er bleg cremefarvet. Sporerne er bredt ellipsoide og ornamenterede med vorter og ribber, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Den danner ektomykorrhiza med eg og vokser kun under eller nær ege, enkeltvis eller i grupper på jorden i løv- og blandskove, parker og alléer. Den frugtificerer fra august til november, oftest i september og oktober.",
+      "uses": "Spiselig, men af ringe kvalitet. Kødet er sejt, og den olieagtige lugt forsvinder ikke ved tilberedning, så den indsamles sjældent.",
+      "confusion": "Rødbrun mælkehat (Lactarius rufus) har en klarere rødbrun hat, ofte med en lille spids pukkel, vokser med nåletræer og birk, og dens mælk forbliver hvid og smager meget skarpt efter kort tid; den er uspiselig. Lactarius camphoratus er mindre og mørkere rødbrun og lugter af karry eller bukkehorn, især når den tørrer; den er spiselig. Leverbrun mælkehat (Lactarius hepaticus) har en leverbrun hat, vokser med fyr, og dens hvide mælk farver et hvidt klæde gult og smager bittert; den er uspiselig. Spiselig mælkehat (Lactifluus volemus) er større og orangebrun, med rigelig hvid mælk, der farver lamellerne brune, og en fiskeagtig lugt; den er en fremragende spisesvamp.",
+      "notes": "Den matte, rødbrune, svagt zonerede hat, den hvide mælk, der bliver cremegullig, den olieagtige lugt, der minder om tæger, og den strenge tilknytning til eg kendetegner den tilsammen. De fleste europæiske fund ligger fra august til november, med et højdepunkt i september og oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://da.wikipedia.org/wiki/Ege-m%C3%A6lkehat",
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "ege-mælkehat"
+    },
+    "de": {
+      "description": "Ein mittelgroßer Milchling mit mattem, rotbraunem bis zimtfarbenem Hut, der oft undeutliche dunklere konzentrische Zonen zeigt. Die Lamellen stehen gedrängt und sind blass cremefarben bis rosabraun, der Stiel ist hutfarben und zur Basis dunkler, und die weiße Milch verfärbt sich langsam cremegelblich. Er wächst nur bei Eichen und hat einen auffälligen öligen Geruch, der oft mit Wanzen verglichen wird. Er gehört zu den häufigsten Milchlingen europäischer Eichenwälder.",
+      "cap": "Der Hut ist 3–10 cm breit, zuerst gewölbt mit eingerolltem Rand, später ausgebreitet und in der Mitte leicht vertieft. Die trockene, matte Oberfläche ist rotbraun bis zimtfarben, oft mit undeutlichen dunkleren konzentrischen Zonen oder Flecken, und blasst im Alter aus.",
+      "hymenium": "Die Lamellen sind angewachsen bis kurz herablaufend und gedrängt, zuerst weißlich cremefarben, später rosabraun, oft mit rostfarbenen Flecken. Verletzt geben sie weiße Milch ab.",
+      "stipe": "Der Stiel ist 3–9 cm lang und 0,5–1,5 cm dick, zylindrisch, hutfarben oder oben etwas heller und zur Basis dunkel rotbraun. Er ist zuerst fest und wird später hohl.",
+      "flesh": "Das Fleisch ist weißlich bis blass cremefarben, in der Stielbasis rotbraun. Die Milch ist weiß, verfärbt sich an der Luft langsam cremegelblich und schmeckt mild bis leicht bitterlich. Der Geruch ist ölig und wird oft mit Wanzen verglichen.",
+      "sporePrint": "Das Sporenpulver ist blass cremefarben. Die Sporen sind breit ellipsoid und mit Warzen und Graten ornamentiert, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Er ist ein Ektomykorrhizapartner von Eichen und wächst nur unter oder nahe bei ihnen, einzeln oder gesellig am Boden in Laub- und Mischwäldern, Parks und Alleen. Er fruchtet von August bis November, am häufigsten im September und Oktober.",
+      "uses": "Essbar, aber minderwertig. Das Fleisch ist zäh und der ölige Geruch bleibt auch nach dem Garen erhalten, daher wird er selten gesammelt.",
+      "confusion": "Der Rotbraune Milchling (Lactarius rufus) hat einen leuchtender rotbraunen Hut, oft mit kleinem spitzem Buckel, wächst bei Nadelbäumen und Birken, und seine Milch bleibt weiß und schmeckt nach kurzer Zeit sehr scharf; er ist ungenießbar. Der Kampfer-Milchling (Lactarius camphoratus) ist kleiner und dunkler rotbraun und riecht nach Curry oder Bockshornklee, besonders beim Trocknen; er ist essbar. Der Leberbraune Milchling (Lactarius hepaticus) hat einen leberbraunen Hut, wächst bei Kiefern, und seine weiße Milch färbt ein weißes Tuch gelb und schmeckt bitter; er ist ungenießbar. Der Brätling (Lactifluus volemus) ist größer und orangebraun, mit reichlicher weißer Milch, die die Lamellen bräunt, und fischartigem Geruch; er ist ein ausgezeichneter Speisepilz.",
+      "notes": "Der matte, rotbraune, undeutlich gezonte Hut, die weiße, cremegelblich werdende Milch, der ölige, an Wanzen erinnernde Geruch und die strenge Bindung an Eichen kennzeichnen ihn zusammen. Die meisten europäischen Funde stammen von August bis November, mit einem Höhepunkt im September und Oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Eichen-Milchling",
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "Eichen-Milchling"
+    },
+    "en": {
+      "description": "A medium-sized milkcap with a dull reddish-brown to cinnamon cap that often shows faint darker concentric zones. The gills are crowded and pale cream to pinkish-brown, the stem is the colour of the cap and darker towards the base, and the white milk slowly turns cream-yellowish. It grows only with oaks and has a distinctive oily smell often compared to bedbugs. It is one of the commonest milkcaps in European oak woods.",
+      "cap": "The cap is 3–10 cm across, convex at first with an inrolled margin, then flattened and slightly depressed at the centre. Its dry, matt surface is dull reddish-brown to cinnamon, often with faint darker concentric zones or spots, and fades paler with age.",
+      "hymenium": "The gills are adnate to shortly decurrent and crowded, whitish cream at first and later pinkish-brown, often with rusty spots. When cut they exude white milk.",
+      "stipe": "The stem is 3–9 cm long and 0.5–1.5 cm thick, cylindrical, the colour of the cap or slightly paler at the top and darker reddish-brown towards the base. It is firm at first and later becomes hollow.",
+      "flesh": "The flesh is whitish to pale cream, reddish-brown in the stem base. The milk is white and slowly turns cream-yellowish on exposure, and tastes mild to slightly bitter. The smell is oily and is often compared to bedbugs.",
+      "sporePrint": "The spore print is pale cream. The spores are broadly ellipsoid and ornamented with warts and ridges, 7.5–10 × 6.5–8 µm.",
+      "habitat": "It is an ectomycorrhizal partner of oaks and grows only under or near them, singly or in groups on the ground in broadleaved and mixed woods, parks and avenues. It fruits from August to November, most often in September and October.",
+      "uses": "Edible but of poor quality. The flesh is tough and the oily smell remains after cooking, so it is rarely collected.",
+      "confusion": "Rufous milkcap (Lactarius rufus) has a brighter red-brown cap, often with a small pointed umbo, grows with conifers and birch, and has milk that stays white and tastes very hot after a short delay; it is inedible. Curry milkcap (Lactarius camphoratus) is smaller and darker red-brown and smells of curry or fenugreek, especially when dry; it is edible. Liver milkcap (Lactarius hepaticus) has a liver-brown cap, grows with pines and has white milk that turns yellow on a white cloth and tastes bitter; it is inedible. Weeping milkcap (Lactifluus volemus) is larger and orange-brown, with abundant white milk that browns the gills and a fishy smell; it is a choice edible species.",
+      "notes": "The dull reddish-brown, faintly zoned cap, the white milk that turns cream-yellowish, the oily bedbug-like smell and the strict association with oaks together identify it. Most European records fall between August and November, with a peak in September and October.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=157234",
+        "https://www.speciesfungorum.org/Names/SynSpecies.asp?RecordID=157234",
+        "https://api.gbif.org/v1/species/5248616",
+        "https://www.wikidata.org/wiki/Q430845",
+        "https://www.inaturalist.org/taxa/155080",
+        "https://en.wikipedia.org/wiki/Lactarius_quietus",
+        "https://de.wikipedia.org/wiki/Eichen-Milchling",
+        "https://nl.wikipedia.org/wiki/Kaneelkleurige_melkzwam",
+        "https://www.first-nature.com/fungi/lactarius-quietus.php",
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "oak milkcap"
+    },
+    "es": {
+      "description": "Un lactario de tamaño medio con el sombrero mate, pardo rojizo a canela, que a menudo muestra vagas zonas concéntricas más oscuras. Las láminas son apretadas, de color crema pálido a pardo rosado, el pie es del color del sombrero y más oscuro hacia la base, y la leche blanca se vuelve lentamente amarillenta crema. Crece solo con robles y tiene un olor aceitoso característico, a menudo comparado con el de las chinches. Es uno de los lactarios más comunes de los robledales europeos.",
+      "cap": "El sombrero mide 3–10 cm de diámetro, primero convexo con el margen enrollado, luego extendido y ligeramente deprimido en el centro. Su superficie seca y mate es pardo rojiza a canela, a menudo con vagas zonas concéntricas o manchas más oscuras, y palidece con la edad.",
+      "hymenium": "Las láminas son adnatas a brevemente decurrentes y apretadas, primero de color crema blanquecino, luego pardo rosado, a menudo con manchas de color óxido. Al dañarlas exudan leche blanca.",
+      "stipe": "El pie mide 3–9 cm de largo y 0,5–1,5 cm de grosor, cilíndrico, del color del sombrero o algo más pálido en la parte superior y pardo rojizo oscuro hacia la base. Al principio es macizo y después se vuelve hueco.",
+      "flesh": "La carne es blanquecina a crema pálido, pardo rojiza en la base del pie. La leche es blanca, se vuelve lentamente amarillenta crema al aire y tiene sabor suave a ligeramente amargo. El olor es aceitoso y a menudo se compara con el de las chinches.",
+      "sporePrint": "La esporada es de color crema pálido. Las esporas son anchamente elipsoides y están ornamentadas con verrugas y crestas, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Forma ectomicorrizas con robles y solo crece bajo ellos o cerca, aislado o en grupos sobre el suelo de bosques caducifolios y mixtos, parques y avenidas. Fructifica de agosto a noviembre, sobre todo en septiembre y octubre.",
+      "uses": "Comestible pero de mala calidad. La carne es correosa y el olor aceitoso persiste tras la cocción, por lo que rara vez se recolecta.",
+      "confusion": "El lactario rojizo (Lactarius rufus) tiene el sombrero de un pardo rojizo más vivo, a menudo con un pequeño mamelón puntiagudo, crece con coníferas y abedules, y su leche sigue blanca y resulta muy picante al poco tiempo; no es comestible. Lactarius camphoratus es más pequeño y de un pardo rojizo más oscuro y huele a curry o a fenogreco, sobre todo al secarse; es comestible. Lactarius hepaticus tiene el sombrero pardo hígado, crece con pinos, y su leche blanca amarillea sobre un paño blanco y sabe amarga; no es comestible. El lactario anaranjado (Lactifluus volemus) es más grande y pardo anaranjado, con abundante leche blanca que pardea las láminas, y olor a pescado; es un comestible excelente.",
+      "notes": "El sombrero mate, pardo rojizo y vagamente zonado, la leche blanca que se vuelve amarillenta crema, el olor aceitoso que recuerda a las chinches y la estricta asociación con robles lo identifican en conjunto. La mayoría de los registros europeos se sitúan entre agosto y noviembre, con un máximo en septiembre y octubre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Keskmise suurusega riisikas, mille tuhm, punakaspruun kuni kaneelikarva kübar on sageli ebaselgete tumedamate kontsentriliste vöötidega. Eoslehed on tihedad ja kahvatult kreemikad kuni roosakaspruunid, jalg on kübara värvi ja tumeneb aluse poole ning valge piimmahl muutub aeglaselt kreemikaskollaseks. See kasvab ainult tammede juures ja sellel on iseloomulik õline lõhn, mida võrreldakse sageli lutikatega. See on üks Euroopa tammemetsade tavalisemaid riisikaid.",
+      "cap": "Kübar on 3–10 cm lai, algul kumer ja sissekeerdunud servaga, hiljem lame ja keskelt kergelt lohkus. Kuiv, tuhm pind on punakaspruun kuni kaneelikarva, sageli ebaselgete tumedamate kontsentriliste vööndite või laikudega, ja vanusega luitub.",
+      "hymenium": "Eoslehed on kinnitunud kuni lühidalt jalale laskuvad ja tihedad, algul valkjalt kreemikad, hiljem roosakaspruunid, sageli roostekarva laikudega. Vigastamisel eritavad need valget piimmahla.",
+      "stipe": "Jalg on 3–9 cm pikk ja 0,5–1,5 cm jäme, silinderjas, kübara värvi või ülaosas veidi heledam ja aluse poole tumepunakaspruun. Algul on see täidlane, hiljem õõnes.",
+      "flesh": "Viljaliha on valkjas kuni kahvatult kreemikas, jala aluses punakaspruun. Piimmahl on valge, muutub õhu käes aeglaselt kreemikaskollaseks ja maitseb mahedalt kuni kergelt kibedalt. Lõhn on õline ja seda võrreldakse sageli lutikatega.",
+      "sporePrint": "Eoste jäljend on kahvatult kreemikas. Eosed on laialt ellipsoidsed ning kaetud tüügaste ja harjakestega, 7,5–10 × 6,5–8 µm.",
+      "habitat": "See moodustab tammedega ektomükoriisa ja kasvab ainult nende all või läheduses, üksikult või rühmiti maapinnal leht- ja segametsades, parkides ja alleedes. Viljakehi moodustab augustist novembrini, kõige sagedamini septembris ja oktoobris.",
+      "uses": "Söödav, kuid madala kvaliteediga. Viljaliha on sitke ja õline lõhn säilib ka pärast kuumtöötlemist, mistõttu korjatakse seda harva.",
+      "confusion": "Männiriisikas (Lactarius rufus) on kübaralt erksamalt punakaspruun, sageli väikese terava küüruga, kasvab okaspuude ja kaskede juures ning tema piimmahl jääb valgeks ja maitseb lühikese aja pärast väga teravalt; see on mittesöödav. Kamperriisikas (Lactarius camphoratus) on väiksem ja tumedamalt punakaspruun ning lõhnab karri või lambaläätse järele, eriti kuivades; see on söödav. Maksriisikas (Lactarius hepaticus) on maksapruuni kübaraga, kasvab mändide juures ning tema valge piimmahl värvib valge riide kollaseks ja maitseb kibedalt; see on mittesöödav. Kuldriisikas (Lactifluus volemus) on suurem ja oranžikaspruun, rohke valge piimmahlaga, mis muudab eoslehed pruuniks, ja kalalõhnaga; see on suurepärane söögiseen.",
+      "notes": "Tuhm, punakaspruun, ebaselgelt vöötjas kübar, kreemikaskollaseks muutuv valge piimmahl, lutikaid meenutav õline lõhn ja range seotus tammedega iseloomustavad seda koos. Enamik Euroopa leide pärineb augustist novembrini, tipuga septembris ja oktoobris.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Tammeriisikas",
+        "https://www.wikidata.org/wiki/Q430845"
+      ],
+      "label": "tammeriisikas"
+    },
+    "fa": {
+      "description": "قارچ شیری با اندازهٔ متوسط و کلاهکی مات، قهوه‌ای مایل به قرمز تا دارچینی، که اغلب نوارهای هم‌مرکز تیره‌تر و نامشخصی روی آن دیده می‌شود. تیغه‌ها فشرده و کرم کم‌رنگ تا قهوه‌ای صورتی‌اند، پایه هم‌رنگ کلاهک است و به‌سوی قاعده تیره‌تر می‌شود، و شیرابهٔ سفید به‌آرامی کرم مایل به زرد می‌شود. فقط همراه با درختان بلوط می‌روید و بوی روغنی مشخصی دارد که اغلب به بوی ساس تشبیه می‌شود. یکی از رایج‌ترین قارچ‌های شیری جنگل‌های بلوط اروپاست.",
+      "cap": "کلاهک ۳–۱۰ سانتی‌متر قطر دارد، در آغاز محدب با لبهٔ به‌درون‌پیچیده است و بعد پهن می‌شود و در مرکز اندکی فرو می‌رود. سطح خشک و مات آن قهوه‌ای مایل به قرمز تا دارچینی است، اغلب با نوارهای هم‌مرکز یا لکه‌های تیره‌تر و نامشخص، و با افزایش سن رنگ‌پریده می‌شود.",
+      "hymenium": "تیغه‌ها چسبیده تا اندکی رونده روی پایه و فشرده‌اند، در آغاز کرم مایل به سفید و بعد قهوه‌ای صورتی، اغلب با لکه‌های زنگاری. هنگام آسیب‌دیدن شیرابهٔ سفید ترشح می‌کنند.",
+      "stipe": "پایه ۳–۹ سانتی‌متر طول و ۰٫۵–۱٫۵ سانتی‌متر قطر دارد، استوانه‌ای است، هم‌رنگ کلاهک یا در بالا کمی روشن‌تر و به‌سوی قاعده قهوه‌ای مایل به قرمزِ تیره. در آغاز توپر است و بعد توخالی می‌شود.",
+      "flesh": "گوشت سفیدفام تا کرم کم‌رنگ است و در قاعدهٔ پایه قهوه‌ای مایل به قرمز. شیرابه سفید است، در هوا به‌آرامی کرم مایل به زرد می‌شود و طعمی ملایم تا اندکی تلخ دارد. بو روغنی است و اغلب به بوی ساس تشبیه می‌شود.",
+      "sporePrint": "اثر هاگ کرم کم‌رنگ است. هاگ‌ها بیضوی پهن‌اند و با زگیل‌ها و برآمدگی‌هایی آراسته شده‌اند، ۷٫۵–۱۰ × ۶٫۵–۸ میکرومتر.",
+      "habitat": "با درختان بلوط قارچ‌ریشهٔ بیرونی تشکیل می‌دهد و فقط زیر آن‌ها یا نزدیکشان، به‌صورت تکی یا گروهی روی خاک در جنگل‌های پهن‌برگ و آمیخته، پارک‌ها و خیابان‌های درخت‌کاری‌شده می‌روید. از اوت تا نوامبر میوه می‌دهد، بیشتر در سپتامبر و اکتبر.",
+      "uses": "خوراکی اما با کیفیت پایین. گوشت آن سفت است و بوی روغنی پس از پختن هم باقی می‌ماند، از این رو به‌ندرت جمع‌آوری می‌شود.",
+      "confusion": "Lactarius rufus کلاهکی قهوه‌ای قرمزِ روشن‌تر، اغلب با برجستگی کوچک و نوک‌تیز دارد، با سوزنی‌برگان و توس می‌روید و شیرابه‌اش سفید می‌ماند و پس از مدت کوتاهی بسیار تند می‌شود؛ خوراکی نیست. Lactarius camphoratus کوچک‌تر و قهوه‌ای قرمزِ تیره‌تر است و بوی کاری یا شنبلیله می‌دهد، به‌ویژه هنگام خشک شدن؛ خوراکی است. Lactarius hepaticus کلاهکی قهوه‌ای جگری دارد، با کاج می‌روید و شیرابهٔ سفیدش روی پارچهٔ سفید زرد می‌شود و طعمی تلخ دارد؛ خوراکی نیست. Lactifluus volemus بزرگ‌تر و قهوه‌ای نارنجی است، با شیرابهٔ سفید فراوان که تیغه‌ها را قهوه‌ای می‌کند و بوی ماهی؛ قارچ خوراکی عالی است.",
+      "notes": "کلاهک مات و قهوه‌ای مایل به قرمز با نوارهای نامشخص، شیرابهٔ سفیدی که کرم مایل به زرد می‌شود، بوی روغنی یادآور ساس و پیوند سخت با درختان بلوط با هم آن را شناسایی می‌کنند. بیشتر ثبت‌های اروپایی از اوت تا نوامبر است و اوج آن در سپتامبر و اکتبر است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen rousku, jonka himmeä, punaruskea tai kanelinvärinen lakki on usein epäselvästi tummemmin samankeskisesti vyöhykkeinen. Heltat ovat tiheässä ja vaalean kermanvärisiä tai rusehtavanruskeita, jalka on lakin värinen ja tummuu tyveä kohti, ja valkoinen maitiaisneste muuttuu hitaasti kermankellertäväksi. Se kasvaa vain tammien kanssa, ja sillä on omaleimainen öljymäinen haju, jota verrataan usein luteisiin. Se on yksi Euroopan tammimetsien yleisimmistä rouskuista.",
+      "cap": "Lakki on 3–10 cm leveä, aluksi kupera ja sen reuna on sisäänkääntynyt, myöhemmin laakea ja keskeltä hieman painunut. Kuiva, himmeä pinta on punaruskea tai kanelinvärinen, usein epäselvin tummemmin samankeskisin vyöhykkein tai täplin, ja haalistuu vanhetessaan.",
+      "hymenium": "Heltat ovat kiinnittyneitä tai lyhyesti jalalle laskeutuvia ja tiheässä, aluksi valkeahkon kermanvärisiä, myöhemmin rusehtavanruskeita, usein ruosteenvärisin täplin. Vioittuessaan niistä erittyy valkoista maitiaisnestettä.",
+      "stipe": "Jalka on 3–9 cm pitkä ja 0,5–1,5 cm paksu, lieriömäinen, lakin värinen tai yläosastaan hieman vaaleampi ja tyveä kohti tumman punaruskea. Se on aluksi kiinteä ja myöhemmin ontto.",
+      "flesh": "Malto on valkeahko tai vaalean kermanvärinen, jalan tyvessä punaruskea. Maitiaisneste on valkoista, muuttuu ilmassa hitaasti kermankellertäväksi ja maistuu miedolta tai hieman kitkerältä. Haju on öljymäinen, ja sitä verrataan usein luteisiin.",
+      "sporePrint": "Itiöjauhe on vaalean kermanvärinen. Itiöt ovat leveän ellipsoidisia ja nystyjen ja harjanteiden koristamia, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Se muodostaa ektomykorritsan tammien kanssa ja kasvaa vain niiden alla tai lähellä, yksittäin tai ryhminä maassa lehti- ja sekametsissä, puistoissa ja puistokujilla. Itiöemiä on elokuusta marraskuuhun, useimmiten syys- ja lokakuussa.",
+      "uses": "Syötävä mutta heikkolaatuinen. Malto on sitkeää ja öljymäinen haju säilyy kypsennettäessä, joten sitä kerätään harvoin.",
+      "confusion": "Kangasrousku (Lactarius rufus) on lakiltaan kirkkaamman punaruskea, usein pienellä terävällä nystyllä, kasvaa havupuiden ja koivujen kanssa, ja sen maitiaisneste pysyy valkoisena ja maistuu hetken kuluttua hyvin polttavalta; se ei ole ruokasieni. Sikurirousku (Lactarius camphoratus) on pienempi ja tummemman punaruskea ja tuoksuu curryltä tai sarviapilalta etenkin kuivuessaan; se on syötävä. Etelänmaksarousku (Lactarius hepaticus) on lakiltaan maksanruskea, kasvaa mäntyjen kanssa, ja sen valkoinen maitiaisneste värjää valkoisen kankaan keltaiseksi ja maistuu kitkerältä; se ei ole ruokasieni. Kultarousku (Lactifluus volemus) on suurempi ja oranssinruskea, ja sillä on runsaasti valkoista maitiaisnestettä, joka ruskistaa heltat, sekä kalamainen haju; se on erinomainen ruokasieni.",
+      "notes": "Himmeä, punaruskea, epäselvästi vyöhykkeinen lakki, kermankellertäväksi muuttuva valkoinen maitiaisneste, luteita muistuttava öljymäinen haju ja tiukka sidos tammiin tunnistavat sen yhdessä. Useimmat eurooppalaiset havainnot ovat elokuusta marraskuuhun, ja huippu on syys- ja lokakuussa.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Tammenrousku",
+        "https://www.wikidata.org/wiki/Q430845"
+      ],
+      "label": "tammenrousku"
+    },
+    "fr": {
+      "description": "Un lactaire de taille moyenne au chapeau mat, brun rougeâtre à cannelle, montrant souvent de vagues zones concentriques plus sombres. Les lames sont serrées, crème pâle à brun rosé, le pied est de la couleur du chapeau et plus sombre vers la base, et le lait blanc devient lentement jaunâtre crème. Il pousse uniquement avec les chênes et dégage une odeur huileuse caractéristique, souvent comparée à celle des punaises. C'est l'un des lactaires les plus communs des chênaies européennes.",
+      "cap": "Le chapeau mesure 3–10 cm de diamètre, d'abord convexe à marge enroulée, puis étalé et légèrement déprimé au centre. Sa surface sèche et mate est brun rougeâtre à cannelle, souvent avec de vagues zones concentriques ou des taches plus sombres, et pâlit avec l'âge.",
+      "hymenium": "Les lames sont adnées à brièvement décurrentes et serrées, d'abord crème blanchâtre, puis brun rosé, souvent tachées de rouille. Blessées, elles laissent couler un lait blanc.",
+      "stipe": "Le pied mesure 3–9 cm de long et 0,5–1,5 cm d'épaisseur, cylindrique, de la couleur du chapeau ou un peu plus pâle au sommet et brun rouge foncé vers la base. Il est d'abord plein, puis devient creux.",
+      "flesh": "La chair est blanchâtre à crème pâle, brun rougeâtre à la base du pied. Le lait est blanc, devient lentement jaunâtre crème à l'air et a une saveur douce à légèrement amère. L'odeur est huileuse et souvent comparée à celle des punaises.",
+      "sporePrint": "La sporée est crème pâle. Les spores sont largement ellipsoïdes et ornées de verrues et de crêtes, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Il forme des ectomycorhizes avec les chênes et ne pousse que sous eux ou à proximité, isolé ou en groupes sur le sol des forêts de feuillus et des bois mixtes, des parcs et des allées. Il fructifie d'août à novembre, le plus souvent en septembre et octobre.",
+      "uses": "Comestible mais de piètre qualité. La chair est coriace et l'odeur huileuse persiste après cuisson, si bien qu'il est rarement récolté.",
+      "confusion": "Le lactaire roux (Lactarius rufus) a un chapeau brun rouge plus vif, souvent avec un petit mamelon pointu, pousse avec les conifères et les bouleaux, et son lait reste blanc et devient très âcre après un court instant ; il est non comestible. Le lactaire camphré (Lactarius camphoratus) est plus petit et d'un brun rouge plus sombre et sent le curry ou le fenugrec, surtout en séchant ; il est comestible. Le lactaire hépatique (Lactarius hepaticus) a un chapeau brun foie, pousse avec les pins, et son lait blanc jaunit sur un tissu blanc et a une saveur amère ; il est non comestible. Le lactaire à lait abondant (Lactifluus volemus) est plus grand et brun orangé, avec un lait blanc abondant qui brunit les lames, et une odeur de poisson ; c'est un excellent comestible.",
+      "notes": "Le chapeau mat, brun rougeâtre et vaguement zoné, le lait blanc qui devient jaunâtre crème, l'odeur huileuse rappelant les punaises et le lien strict avec les chênes permettent ensemble de l'identifier. La plupart des observations européennes se situent entre août et novembre, avec un pic en septembre et octobre.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "lactaire tranquille"
+    },
+    "he": {
+      "description": "חלבית בינונית בגודלה, שכובעה עמום, חום-אדמדם עד בצבע קינמון, ולעיתים קרובות נראים בו אזורים מעגליים כהים יותר ולא ברורים. הזימים צפופים, בצבע קרם חיוור עד חום-ורדרד, הרגל בצבע הכובע ומכהה לעבר הבסיס, והחלב הלבן מצהיב לאט לגוון קרם. היא גדלה רק עם אלונים ויש לה ריח שמנוני אופייני שמשווים אותו לעיתים קרובות לריח פשפשים. זו אחת החלביות הנפוצות ביותר ביערות האלון של אירופה.",
+      "cap": "קוטר הכובע 3–10 ס״מ; בתחילה הוא קמור ושוליו מגולגלים פנימה, ולאחר מכן משתטח ושוקע מעט במרכזו. פני השטח היבשים והעמומים חומים-אדמדמים עד בצבע קינמון, לעיתים קרובות עם אזורים מעגליים או כתמים כהים יותר ולא ברורים, והם דוהים עם הגיל.",
+      "hymenium": "הזימים מחוברים עד יורדים מעט על הרגל וצפופים, בתחילה בצבע קרם לבנבן ובהמשך חומים-ורדרדים, לעיתים קרובות עם כתמים בצבע חלודה. כשהם נפגעים הם מפרישים חלב לבן.",
+      "stipe": "אורך הרגל 3–9 ס״מ ועוביה 0.5–1.5 ס״מ; היא גלילית, בצבע הכובע או מעט בהירה יותר בחלקה העליון וחומה-אדמדמה כהה לעבר הבסיס. בתחילה היא מלאה ובהמשך נעשית חלולה.",
+      "flesh": "הבשר לבנבן עד בצבע קרם חיוור, וחום-אדמדם בבסיס הרגל. החלב לבן, מצהיב לאט באוויר לגוון קרם, וטעמו עדין עד מריר מעט. הריח שמנוני ומשווים אותו לעיתים קרובות לפשפשים.",
+      "sporePrint": "אבקת הנבגים בצבע קרם חיוור. הנבגים אליפסואידיים רחבים ומעוטרים ביבלות וברכסים, 7.5–10 × 6.5–8 מיקרומטר.",
+      "habitat": "היא יוצרת מיקוריזה חיצונית עם אלונים וגדלה רק מתחתם או בקרבתם, בודדת או בקבוצות על הקרקע ביערות נשירים ומעורבים, בפארקים ובשדרות. היא מניבה גופי פרי מאוגוסט עד נובמבר, לרוב בספטמבר ובאוקטובר.",
+      "uses": "אכילה אך באיכות ירודה. הבשר קשוח והריח השמנוני נשאר גם לאחר הבישול, ולכן היא נאספת לעיתים רחוקות.",
+      "confusion": "Lactarius rufus בעלת כובע חום-אדום בהיר יותר, לעיתים קרובות עם בליטה קטנה ומחודדת, גדלה עם עצי מחט ועם ליבנה, וחלבה נשאר לבן ונעשה חריף מאוד לאחר זמן קצר; היא אינה אכילה. Lactarius camphoratus קטנה יותר וחומה-אדומה כהה יותר, וריחה כריח קארי או חילבה, במיוחד בעת התייבשות; היא אכילה. Lactarius hepaticus בעלת כובע בצבע חום כבד, גדלה עם אורנים, וחלבה הלבן מצהיב על בד לבן וטעמו מר; היא אינה אכילה. Lactifluus volemus גדולה יותר וחומה-כתומה, עם חלב לבן בשפע שמשחים את הזימים, וריח דגים; היא פטרייה אכילה מעולה.",
+      "notes": "הכובע העמום והחום-אדמדם עם האזורים הלא ברורים, החלב הלבן שמצהיב לגוון קרם, הריח השמנוני המזכיר פשפשים והקשר ההדוק לאלונים מזהים אותה יחד. רוב התצפיות באירופה הן מאוגוסט עד נובמבר, עם שיא בספטמבר ובאוקטובר.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक मध्यम आकार का दूधिया कवक, जिसकी टोपी मटमैली, लाल-भूरी से दालचीनी रंग की होती है और उस पर अक्सर धुंधले, गहरे संकेंद्री क्षेत्र दिखते हैं। गलफड़े घने और हल्के क्रीम से गुलाबी-भूरे होते हैं, डंठल टोपी के रंग का होता है और आधार की ओर गहरा होता जाता है, और सफ़ेद दूध धीरे-धीरे क्रीमी पीला हो जाता है। यह केवल बलूत के पेड़ों के साथ उगता है और इसकी एक विशिष्ट तैलीय गंध होती है, जिसकी तुलना अक्सर खटमलों से की जाती है। यह यूरोप के बलूत वनों के सबसे आम दूधिया कवकों में से एक है।",
+      "cap": "टोपी 3–10 cm चौड़ी होती है, पहले उत्तल और अंदर मुड़े किनारे वाली, बाद में फैली हुई और बीच में थोड़ी धँसी हुई। इसकी सूखी, मटमैली सतह लाल-भूरी से दालचीनी रंग की होती है, अक्सर धुंधले गहरे संकेंद्री क्षेत्रों या धब्बों के साथ, और उम्र के साथ फीकी पड़ जाती है।",
+      "hymenium": "गलफड़े डंठल से जुड़े से लेकर थोड़ा नीचे उतरते हुए और घने होते हैं, पहले सफ़ेद-सी क्रीम, बाद में गुलाबी-भूरे, अक्सर ज़ंग रंग के धब्बों के साथ। चोट लगने पर इनसे सफ़ेद दूध निकलता है।",
+      "stipe": "डंठल 3–9 cm लंबा और 0.5–1.5 cm मोटा, बेलनाकार होता है, टोपी के रंग का या ऊपर थोड़ा हल्का और आधार की ओर गहरा लाल-भूरा। यह पहले ठोस होता है और बाद में खोखला हो जाता है।",
+      "flesh": "गूदा सफ़ेद-सा से हल्का क्रीम होता है, डंठल के आधार में लाल-भूरा। दूध सफ़ेद होता है, हवा में धीरे-धीरे क्रीमी पीला हो जाता है और स्वाद में हल्का से थोड़ा कड़वा होता है। गंध तैलीय होती है और अक्सर इसकी तुलना खटमलों से की जाती है।",
+      "sporePrint": "बीजाणु छाप हल्की क्रीम रंग की होती है। बीजाणु चौड़े दीर्घवृत्ताकार होते हैं और मस्सों व उभारों से सजे होते हैं, 7.5–10 × 6.5–8 µm।",
+      "habitat": "यह बलूत के पेड़ों के साथ बाह्य कवकमूल बनाता है और केवल उनके नीचे या पास, अकेले या समूहों में, पर्णपाती और मिश्रित वनों, पार्कों और वृक्ष-पंक्तियों वाले रास्तों में ज़मीन पर उगता है। यह अगस्त से नवंबर तक फल देता है, सबसे अधिक सितंबर और अक्टूबर में।",
+      "uses": "खाने योग्य, पर निम्न गुणवत्ता का। इसका गूदा सख़्त होता है और तैलीय गंध पकाने के बाद भी बनी रहती है, इसलिए इसे कम ही एकत्र किया जाता है।",
+      "confusion": "Lactarius rufus की टोपी अधिक चमकीली लाल-भूरी होती है, अक्सर एक छोटे नुकीले उभार के साथ, यह शंकुधारी पेड़ों और भोजपत्र के साथ उगता है, और इसका दूध सफ़ेद रहता है तथा थोड़ी देर बाद बहुत तीखा लगता है; यह खाने योग्य नहीं है। Lactarius camphoratus छोटा और गहरा लाल-भूरा होता है और इसमें करी या मेथी जैसी गंध आती है, ख़ासकर सूखते समय; यह खाने योग्य है। Lactarius hepaticus की टोपी कलेजी-भूरी होती है, यह चीड़ के साथ उगता है, और इसका सफ़ेद दूध सफ़ेद कपड़े पर पीला हो जाता है और स्वाद में कड़वा होता है; यह खाने योग्य नहीं है। Lactifluus volemus बड़ा और नारंगी-भूरा होता है, जिसमें भरपूर सफ़ेद दूध होता है जो गलफड़ों को भूरा कर देता है, और मछली जैसी गंध होती है; यह एक उत्कृष्ट खाने योग्य कवक है।",
+      "notes": "मटमैली, लाल-भूरी, धुंधले क्षेत्रों वाली टोपी, क्रीमी पीला होने वाला सफ़ेद दूध, खटमलों की याद दिलाने वाली तैलीय गंध और बलूत से सख़्त जुड़ाव मिलकर इसकी पहचान कराते हैं। अधिकांश यूरोपीय अभिलेख अगस्त से नवंबर के बीच के हैं, जिनका शिखर सितंबर और अक्टूबर में होता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika mliječnica s mutnim crvenkastosmeđim do cimetastim šeširom na kojem se često vide neizrazite tamnije koncentrične zone. Listići su gusti, blijedo krem do ružičastosmeđi, stručak je boje šešira i prema dnu tamniji, a bijelo mlijeko polako požuti do krem boje. Raste samo s hrastovima i ima karakterističan uljast miris koji se često uspoređuje sa stjenicama. Jedna je od najčešćih mliječnica u europskim hrastovim šumama.",
+      "cap": "Šešir je promjera 3–10 cm, isprva ispupčen s podvijenim rubom, poslije raširen i u sredini blago udubljen. Suha, mutna površina crvenkastosmeđa je do cimetasta, često s neizrazitim tamnijim koncentričnim zonama ili mrljama, i s vremenom izblijedi.",
+      "hymenium": "Listići su prirasli do kratko silazni i gusti, isprva bjelkasto krem, poslije ružičastosmeđi, često s hrđastim mrljama. Kad se ozlijede, luče bijelo mlijeko.",
+      "stipe": "Stručak je dug 3–9 cm i debeo 0,5–1,5 cm, valjkast, boje šešira ili pri vrhu nešto svjetliji, a prema dnu tamno crvenkastosmeđ. Isprva je čvrst, poslije šupalj.",
+      "flesh": "Meso je bjelkasto do blijedo krem, u dnu stručka crvenkastosmeđe. Mlijeko je bijelo, na zraku polako požuti do krem boje i blagog je do lagano gorkastog okusa. Miris je uljast i često se uspoređuje sa stjenicama.",
+      "sporePrint": "Otisak spora je blijedo krem. Spore su široko elipsoidne, ukrašene bradavicama i grebenčićima, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Ektomikorizni je partner hrastova i raste samo ispod njih ili u njihovoj blizini, pojedinačno ili u skupinama na tlu u listopadnim i mješovitim šumama, parkovima i drvoredima. Plodna tijela razvija od kolovoza do studenoga, najčešće u rujnu i listopadu.",
+      "uses": "Jestiva, ali slabe kakvoće. Meso je žilavo, a uljast miris ostaje i nakon kuhanja, pa se rijetko sakuplja.",
+      "confusion": "Lactarius rufus ima svjetlije crvenosmeđ šešir, često s malom šiljastom grbicom, raste s četinjačama i brezama, a mlijeko mu ostaje bijelo i nakon kratkog vremena jako peče; nejestiva je. Lactarius camphoratus je manja i tamnije crvenosmeđa te miriše na curry ili piskavicu, osobito kad se suši; jestiva je. Lactarius hepaticus ima jetreno smeđ šešir, raste s borovima, a bijelo mlijeko na bijeloj tkanini požuti i gorka je okusa; nejestiva je. Presnac (Lactifluus volemus) je veći i narančastosmeđ, s obilnim bijelim mlijekom od kojeg listići posmeđe i ribljim mirisom; odlična je jestiva gljiva.",
+      "notes": "Mutni crvenkastosmeđi, neizrazito zonirani šešir, bijelo mlijeko koje požuti do krem boje, uljast miris koji podsjeća na stjenice i stroga vezanost uz hrastove zajedno je pouzdano određuju. Većina europskih nalaza potječe iz razdoblja od kolovoza do studenoga, s vrhuncem u rujnu i listopadu.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hu": {
+      "description": "Közepes méretű tejelőgomba matt, vörösesbarna vagy fahéjszínű kalappal, amelyen gyakran halvány, sötétebb koncentrikus zónák látszanak. A lemezek sűrűk, halvány krémszínűek vagy rózsás barnák, a tönk kalapszínű és a tövénél sötétebb, a fehér tej pedig lassan krémes sárgássá válik. Csak tölgyekkel nő, és jellegzetes olajos szaga van, amelyet gyakran a poloskákéhoz hasonlítanak. Az európai tölgyesek egyik leggyakoribb tejelőgombája.",
+      "cap": "A kalap 3–10 cm átmérőjű, eleinte domború, begöngyölt szélű, később kiterül, közepe enyhén bemélyed. Száraz, matt felülete vörösesbarna vagy fahéjszínű, gyakran halvány, sötétebb koncentrikus zónákkal vagy foltokkal, és idősen kifakul.",
+      "hymenium": "A lemezek tönkhöz nőttek vagy röviden lefutók, sűrűk, eleinte fehéres krémszínűek, később rózsás barnák, gyakran rozsdás foltokkal. Sérülésre fehér tejet eresztenek.",
+      "stipe": "A tönk 3–9 cm hosszú és 0,5–1,5 cm vastag, hengeres, kalapszínű vagy felül kissé világosabb, a tövénél sötét vörösesbarna. Eleinte tömör, később üregessé válik.",
+      "flesh": "A hús fehéres vagy halvány krémszínű, a tönk tövében vörösesbarna. A teje fehér, levegőn lassan krémes sárgássá válik, íze enyhe vagy kissé kesernyés. Szaga olajos, és gyakran a poloskákéhoz hasonlítják.",
+      "sporePrint": "A spórapor halvány krémszínű. A spórák szélesen ellipszoidok, szemölcsökkel és gerincekkel díszítettek, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Tölgyekkel ektomikorrhizás kapcsolatot alkot, és csak alattuk vagy a közelükben nő, magányosan vagy csoportosan a talajon lomb- és elegyes erdőkben, parkokban és fasorokban. Augusztustól novemberig terem, leggyakrabban szeptemberben és októberben.",
+      "uses": "Ehető, de gyenge minőségű. Húsa szívós, és olajos szaga főzés után is megmarad, ezért ritkán gyűjtik.",
+      "confusion": "A rőt tejelőgomba (Lactarius rufus) kalapja élénkebb vörösesbarna, gyakran kis hegyes púppal, tűlevelűekkel és nyírrel nő, teje fehér marad, és rövid idő múlva nagyon csípős; nem ehető. A kámfor-tejelőgomba (Lactarius camphoratus) kisebb és sötétebb vörösesbarna, és curryre vagy görögszénára emlékeztető illatú, főleg száradáskor; ehető. A kései tejelőgomba (Lactarius hepaticus) kalapja májbarna, fenyőkkel nő, fehér teje fehér kendőn megsárgul, és keserű ízű; nem ehető. A kenyérgomba (Lactifluus volemus) nagyobb és narancsbarna, bőséges fehér teje megbarnítja a lemezeket, és halszagú; kiváló ehető gomba.",
+      "notes": "A matt, vörösesbarna, halványan zónázott kalap, a krémes sárgássá váló fehér tej, a poloskára emlékeztető olajos szag és a tölgyekhez való szigorú kötődés együtt azonosítja. Az európai előfordulások többsége augusztustól novemberig esik, szeptemberi és októberi csúccsal.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6sbarna_tejel%C5%91gomba",
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "vörösbarna tejelőgomba"
+    },
+    "id": {
+      "description": "Jamur susu berukuran sedang dengan tudung kusam berwarna cokelat kemerahan hingga kayu manis, yang sering menunjukkan zona konsentris samar yang lebih gelap. Bilahnya rapat, krem pucat hingga cokelat kemerahmudaan, tangkainya berwarna seperti tudung dan menggelap ke arah pangkal, dan getah susunya yang putih perlahan berubah menjadi krem kekuningan. Jamur ini hanya tumbuh bersama pohon ek dan memiliki bau berminyak yang khas, yang sering dibandingkan dengan bau kutu busuk. Ini adalah salah satu jamur susu yang paling umum di hutan ek Eropa.",
+      "cap": "Tudung berdiameter 3–10 cm, mula-mula cembung dengan tepi tergulung ke dalam, kemudian mendatar dan sedikit cekung di tengah. Permukaannya yang kering dan kusam berwarna cokelat kemerahan hingga kayu manis, sering dengan zona konsentris atau bercak samar yang lebih gelap, dan memudar seiring bertambahnya umur.",
+      "hymenium": "Bilah melekat hingga sedikit menurun pada tangkai dan rapat, mula-mula krem keputihan, kemudian cokelat kemerahmudaan, sering dengan bercak berwarna karat. Bila terluka, bilah mengeluarkan getah susu putih.",
+      "stipe": "Tangkai panjangnya 3–9 cm dan tebalnya 0,5–1,5 cm, silindris, berwarna seperti tudung atau sedikit lebih pucat di bagian atas dan cokelat kemerahan gelap ke arah pangkal. Mula-mula padat, kemudian menjadi berongga.",
+      "flesh": "Dagingnya keputihan hingga krem pucat, cokelat kemerahan di pangkal tangkai. Getah susunya putih, perlahan berubah menjadi krem kekuningan di udara, dan rasanya lembut hingga sedikit pahit. Baunya berminyak dan sering dibandingkan dengan kutu busuk.",
+      "sporePrint": "Cetak sporanya krem pucat. Sporanya elipsoid lebar dan berornamen kutil serta rigi, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Jamur ini membentuk ektomikoriza dengan pohon ek dan hanya tumbuh di bawah atau di dekatnya, tunggal atau berkelompok di tanah di hutan gugur dan hutan campuran, taman, dan jalan berpohon. Tubuh buahnya muncul dari Agustus hingga November, paling sering pada September dan Oktober.",
+      "uses": "Dapat dimakan tetapi berkualitas rendah. Dagingnya alot dan bau berminyaknya tetap ada setelah dimasak, sehingga jarang dikumpulkan.",
+      "confusion": "Lactarius rufus memiliki tudung cokelat-merah yang lebih cerah, sering dengan tonjolan kecil yang runcing, tumbuh bersama tumbuhan konifer dan birch, dan getah susunya tetap putih serta terasa sangat pedas setelah sesaat; jamur ini tidak dapat dimakan. Lactarius camphoratus lebih kecil dan berwarna cokelat-merah lebih gelap serta berbau kari atau kelabat, terutama saat mengering; jamur ini dapat dimakan. Lactarius hepaticus memiliki tudung cokelat hati, tumbuh bersama pinus, dan getah susunya yang putih menguning pada kain putih serta terasa pahit; jamur ini tidak dapat dimakan. Lactifluus volemus lebih besar dan berwarna cokelat jingga, dengan getah susu putih yang melimpah yang membuat bilahnya kecokelatan, serta berbau amis; jamur ini adalah jamur pangan yang sangat baik.",
+      "notes": "Tudung kusam cokelat kemerahan dengan zona samar, getah susu putih yang berubah menjadi krem kekuningan, bau berminyak yang mengingatkan pada kutu busuk, dan keterikatan ketat dengan pohon ek bersama-sama mengenalinya. Sebagian besar catatan Eropa berasal dari Agustus hingga November, dengan puncak pada September dan Oktober.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un lattario di media taglia con cappello opaco, bruno rossastro fino a cannella, che spesso mostra vaghe zone concentriche più scure. Le lamelle sono fitte, crema pallido fino a bruno rosato, il gambo è del colore del cappello e più scuro verso la base, e il latice bianco diventa lentamente giallastro crema. Cresce solo con le querce e ha un caratteristico odore oleoso, spesso paragonato a quello delle cimici. È uno dei lattari più comuni dei querceti europei.",
+      "cap": "Il cappello misura 3–10 cm di diametro, dapprima convesso con margine involuto, poi disteso e leggermente depresso al centro. La superficie asciutta e opaca è bruno rossastra fino a cannella, spesso con vaghe zone concentriche o macchie più scure, e impallidisce con l'età.",
+      "hymenium": "Le lamelle sono adnate fino a brevemente decorrenti e fitte, dapprima crema biancastro, poi bruno rosato, spesso con macchie color ruggine. Se ferite emettono latice bianco.",
+      "stipe": "Il gambo è lungo 3–9 cm e spesso 0,5–1,5 cm, cilindrico, del colore del cappello o un po' più pallido in alto e bruno rossastro scuro verso la base. Dapprima è pieno, poi diventa cavo.",
+      "flesh": "La carne è biancastra fino a crema pallido, bruno rossastra alla base del gambo. Il latice è bianco, all'aria diventa lentamente giallastro crema e ha sapore dolce fino a leggermente amarognolo. L'odore è oleoso e spesso paragonato a quello delle cimici.",
+      "sporePrint": "La sporata è crema pallido. Le spore sono largamente ellissoidi e ornate di verruche e creste, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Forma ectomicorrize con le querce e cresce solo sotto di esse o nelle vicinanze, isolato o in gruppi sul terreno di boschi di latifoglie e misti, parchi e viali. Fruttifica da agosto a novembre, soprattutto in settembre e ottobre.",
+      "uses": "Commestibile ma di scarsa qualità. La carne è coriacea e l'odore oleoso persiste dopo la cottura, perciò viene raccolto raramente.",
+      "confusion": "Lactarius rufus ha il cappello di un bruno rossastro più vivo, spesso con un piccolo umbone appuntito, cresce con conifere e betulle, e il suo latice resta bianco e dopo breve tempo diventa molto piccante; non è commestibile. Lactarius camphoratus è più piccolo e di un bruno rossastro più scuro e odora di curry o di fieno greco, soprattutto quando secca; è commestibile. Lactarius hepaticus ha il cappello bruno fegato, cresce con i pini, e il suo latice bianco ingiallisce su un panno bianco e ha sapore amaro; non è commestibile. Il lattario volgare (Lactifluus volemus) è più grande e bruno arancio, con abbondante latice bianco che imbrunisce le lamelle, e odore di pesce; è un commestibile eccellente.",
+      "notes": "Il cappello opaco, bruno rossastro e vagamente zonato, il latice bianco che diventa giallastro crema, l'odore oleoso che ricorda le cimici e lo stretto legame con le querce lo identificano insieme. La maggior parte delle segnalazioni europee cade tra agosto e novembre, con un picco in settembre e ottobre.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "中型のチチタケ類で、傘はつやのない赤褐色からシナモン色で、しばしば不明瞭な濃色の同心円状の環紋が見られる。ひだは密で淡いクリーム色からピンクがかった褐色、柄は傘と同色で基部に向かって濃くなり、白い乳液はゆっくりとクリーム黄色に変わる。ナラ類（オーク）とだけ共生して生え、しばしばトコジラミにたとえられる独特の油のようなにおいがある。ヨーロッパのナラ林で最もふつうに見られるチチタケ類の一つである。",
+      "cap": "傘は径3–10 cm、初め縁が内側に巻いた饅頭形で、のち平らに開き中央がわずかにくぼむ。乾いたつやのない表面は赤褐色からシナモン色で、しばしば不明瞭な濃色の同心円状の環紋や斑点があり、古くなると色あせる。",
+      "hymenium": "ひだは直生から短く垂生し、密で、初め白っぽいクリーム色、のちピンクがかった褐色となり、しばしば錆色のしみがある。傷つけると白い乳液を出す。",
+      "stipe": "柄は長さ3–9 cm、太さ0.5–1.5 cmの円柱形で、傘と同色か上部がやや淡く、基部に向かって暗赤褐色となる。初め中実で、のち中空になる。",
+      "flesh": "肉は白っぽいから淡いクリーム色で、柄の基部では赤褐色。乳液は白く、空気に触れるとゆっくりクリーム黄色に変わり、味は温和からわずかに苦い。においは油のようで、しばしばトコジラミにたとえられる。",
+      "sporePrint": "胞子紋は淡いクリーム色。胞子は広楕円形で、いぼと稜で装飾され、7.5–10 × 6.5–8 µm。",
+      "habitat": "ナラ類と外生菌根を形成し、その木の下や近くにだけ、単生または群生して、落葉広葉樹林や混交林、公園、並木道の地上に生える。発生は8月から11月で、9月と10月に最も多い。",
+      "uses": "食用になるが品質は劣る。肉は硬く、油のようなにおいは加熱後も残るため、採られることはまれである。",
+      "confusion": "アカチチタケ（Lactarius rufus）は傘がより鮮やかな赤褐色で、しばしば小さくとがった突起があり、針葉樹やカバノキとともに生え、乳液は白いままで少しすると非常に辛くなる。食用ではない。ニオイワチチタケ（Lactarius camphoratus）はより小さく暗い赤褐色で、特に乾くとカレーやフェヌグリークのようなにおいがする。食用になる。Lactarius hepaticus は傘がレバー色の褐色で、マツとともに生え、白い乳液は白い布の上で黄色くなり、味は苦い。食用ではない。チチタケ（Lactifluus volemus）はより大きく橙褐色で、ひだを褐色に変える白い乳液を多量に出し、魚のようなにおいがある。優れた食用きのこである。",
+      "notes": "つやのない赤褐色で不明瞭な環紋のある傘、クリーム黄色に変わる白い乳液、トコジラミを思わせる油のようなにおい、そしてナラ類との厳密な結びつきが合わせて識別の手がかりとなる。ヨーロッパの記録の大半は8月から11月で、9月と10月にピークがある。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ko": {
+      "description": "중간 크기의 젖버섯으로, 갓은 광택 없는 적갈색에서 계피색이며 흔히 희미하고 더 짙은 동심원 무늬가 보인다. 주름살은 빽빽하고 연한 크림색에서 분홍빛 갈색이며, 대는 갓과 같은 색이고 밑동 쪽으로 짙어지며, 흰 젖은 천천히 크림빛 노란색으로 변한다. 참나무류와만 함께 자라며, 흔히 빈대 냄새에 비유되는 독특한 기름 같은 냄새가 난다. 유럽 참나무 숲에서 가장 흔한 젖버섯 가운데 하나이다.",
+      "cap": "갓은 지름 3–10 cm로, 처음에는 가장자리가 안쪽으로 말린 둥근 산 모양이다가 나중에 편평하게 펴지고 가운데가 약간 오목해진다. 마르고 광택 없는 표면은 적갈색에서 계피색이며, 흔히 희미하고 더 짙은 동심원 무늬나 얼룩이 있고, 오래되면 바랜다.",
+      "hymenium": "주름살은 바른주름살에서 약간 내린주름살이며 빽빽하고, 처음에는 흰빛 크림색이다가 나중에 분홍빛 갈색이 되며 흔히 녹슨 색 얼룩이 있다. 상처를 입으면 흰 젖이 나온다.",
+      "stipe": "대는 길이 3–9 cm, 굵기 0.5–1.5 cm의 원통형으로, 갓과 같은 색이거나 위쪽이 약간 더 연하고 밑동 쪽은 짙은 적갈색이다. 처음에는 속이 차 있다가 나중에 빈다.",
+      "flesh": "살은 흰색에서 연한 크림색이며 대의 밑동에서는 적갈색이다. 젖은 흰색이고 공기에 닿으면 천천히 크림빛 노란색으로 변하며, 맛은 순하거나 약간 쓰다. 냄새는 기름 같으며 흔히 빈대에 비유된다.",
+      "sporePrint": "포자문은 연한 크림색이다. 포자는 넓은 타원형이며 사마귀 모양 돌기와 능선으로 장식되어 있고, 크기는 7.5–10 × 6.5–8 µm이다.",
+      "habitat": "참나무류와 외생균근을 형성하며 그 아래나 가까이에서만, 홀로 또는 무리 지어 낙엽활엽수림과 혼합림, 공원, 가로수 길의 땅 위에 자란다. 8월부터 11월까지 발생하며 9월과 10월에 가장 많다.",
+      "uses": "먹을 수 있지만 품질이 낮다. 살이 질기고 기름 같은 냄새가 조리 후에도 남아 있어 거의 채취하지 않는다.",
+      "confusion": "Lactarius rufus는 갓이 더 선명한 적갈색이고 흔히 작고 뾰족한 돌기가 있으며, 침엽수와 자작나무와 함께 자라고, 젖은 흰색 그대로이며 잠시 후 매우 맵다. 먹을 수 없다. Lactarius camphoratus는 더 작고 더 짙은 적갈색이며, 특히 마를 때 카레나 호로파 냄새가 난다. 먹을 수 있다. Lactarius hepaticus는 갓이 간 같은 갈색이고 소나무와 함께 자라며, 흰 젖은 흰 천 위에서 노랗게 변하고 맛이 쓰다. 먹을 수 없다. 배젖버섯(Lactifluus volemus)은 더 크고 주황빛 갈색이며, 주름살을 갈색으로 물들이는 흰 젖이 많이 나오고 비린내가 난다. 훌륭한 식용 버섯이다.",
+      "notes": "광택 없는 적갈색에 희미한 동심원 무늬가 있는 갓, 크림빛 노란색으로 변하는 흰 젖, 빈대를 연상시키는 기름 같은 냄새, 그리고 참나무류와의 엄격한 결합이 함께 이 버섯을 알아보게 한다. 유럽 기록의 대부분은 8월부터 11월 사이이며 9월과 10월에 정점을 이룬다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Vidutinio dydžio piengrybis matine, rausvai ruda iki cinamono spalvos kepurėle, kurioje dažnai matyti neryškios tamsesnės koncentrinės zonos. Lakšteliai tankūs, blyškiai kreminiai iki rausvai rudų, kotas kepurėlės spalvos ir link pagrindo tamsėja, o baltos pieniškos sultys lėtai pagelsta iki kreminės spalvos. Auga tik su ąžuolais ir turi būdingą aliejišką kvapą, dažnai lyginamą su blakėmis. Tai vienas dažniausių Europos ąžuolynų piengrybių.",
+      "cap": "Kepurėlė 3–10 cm skersmens, iš pradžių išgaubta užsiriečiančiu kraštu, vėliau plokščia ir viduryje šiek tiek įdubusi. Sausas, matinis paviršius rausvai rudas iki cinamono spalvos, dažnai su neryškiomis tamsesnėmis koncentrinėmis zonomis ar dėmėmis, su amžiumi blunka.",
+      "hymenium": "Lakšteliai prisitvirtinę iki trumpai nusileidžiančių ir tankūs, iš pradžių balsvai kreminiai, vėliau rausvai rudi, dažnai su rūdžių spalvos dėmėmis. Pažeisti išskiria baltas pieniškas sultis.",
+      "stipe": "Kotas 3–9 cm ilgio ir 0,5–1,5 cm storio, cilindriškas, kepurėlės spalvos arba viršuje šiek tiek šviesesnis, o link pagrindo tamsiai rausvai rudas. Iš pradžių pilnaviduris, vėliau tuščiaviduris.",
+      "flesh": "Trama balsva iki blyškiai kreminės, koto pagrinde rausvai ruda. Pieniškos sultys baltos, ore lėtai pagelsta iki kreminės spalvos, skonis švelnus iki šiek tiek karstelėjusio. Kvapas aliejiškas ir dažnai lyginamas su blakėmis.",
+      "sporePrint": "Sporų atspaudas blyškiai kreminis. Sporos plačiai elipsoidinės, papuoštos karpelėmis ir keteromis, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Sudaro ektomikorizę su ąžuolais ir auga tik po jais arba šalia jų, pavieniui ar grupėmis ant žemės lapuočių ir mišriuose miškuose, parkuose ir alėjose. Vaisiakūnius sudaro nuo rugpjūčio iki lapkričio, dažniausiai rugsėjį ir spalį.",
+      "uses": "Valgomas, bet prastos kokybės. Trama kieta, o aliejiškas kvapas išlieka ir išvirus, todėl renkamas retai.",
+      "confusion": "Rudasis piengrybis (Lactarius rufus) turi ryškiau rausvai rudą kepurėlę, dažnai su mažu smailiu gumbeliu, auga su spygliuočiais ir beržais, o jo pieniškos sultys lieka baltos ir po trumpo laiko labai aitrios; jis nevalgomas. Kamparinis piengrybis (Lactarius camphoratus) mažesnis ir tamsiau rausvai rudas, kvepia kariu arba ožragėmis, ypač džiūdamas; jis valgomas. Lactarius hepaticus turi kepenų rudumo kepurėlę, auga su pušimis, o jo baltos pieniškos sultys ant baltos medžiagos pagelsta ir yra kartaus skonio; jis nevalgomas. Piengrybis jautakis (Lactifluus volemus) didesnis ir oranžiškai rudas, su gausiomis baltomis pieniškomis sultimis, nuo kurių lakšteliai paruduoja, ir žuvies kvapu; tai puikus valgomasis grybas.",
+      "notes": "Matinė, rausvai ruda, neryškiai zonuota kepurėlė, baltos pieniškos sultys, pagelstančios iki kreminės spalvos, blakes primenantis aliejiškas kvapas ir griežtas ryšys su ąžuolais kartu padeda jį atpažinti. Daugiausia Europos radinių užregistruota nuo rugpjūčio iki lapkričio, su piku rugsėjį ir spalį.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://lt.wikipedia.org/wiki/Piengrybis_pa%C4%85%C5%BEuolis"
+      ],
+      "label": "piengrybis paąžuolis"
+    },
+    "lv": {
+      "description": "Vidēja lieluma pienaine ar matu, sarkanbrūnu līdz kanēļkrāsas cepurīti, kurā bieži redzamas neskaidras tumšākas koncentriskas zonas. Lapiņas ir biezas, gaiši krēmkrāsas līdz rozīgi brūnas, kātiņš ir cepurītes krāsā un pie pamatnes tumšāks, un baltā piensula lēnām kļūst krēmīgi dzeltenīga. Tā aug tikai kopā ar ozoliem, un tai ir raksturīga eļļaina smarža, ko bieži salīdzina ar blaktīm. Tā ir viena no visbiežāk sastopamajām pienainēm Eiropas ozolu mežos.",
+      "cap": "Cepurīte ir 3–10 cm plata, sākumā izliekta ar ieritinātu malu, vēlāk plakana un vidū nedaudz iedobta. Sausā, matā virsma ir sarkanbrūna līdz kanēļkrāsas, bieži ar neskaidrām tumšākām koncentriskām zonām vai plankumiem, un ar vecumu izbalē.",
+      "hymenium": "Lapiņas ir pieaugušas līdz īsi nolaidenas un biezas, sākumā bālgani krēmkrāsas, vēlāk rozīgi brūnas, bieži ar rūsganiem plankumiem. Ievainotas tās izdala baltu piensulu.",
+      "stipe": "Kātiņš ir 3–9 cm garš un 0,5–1,5 cm resns, cilindrisks, cepurītes krāsā vai augšdaļā nedaudz gaišāks un pie pamatnes tumši sarkanbrūns. Sākumā tas ir pilns, vēlāk kļūst dobs.",
+      "flesh": "Mīkstums ir bālgans līdz gaiši krēmkrāsas, kātiņa pamatnē sarkanbrūns. Piensula ir balta, gaisā lēnām kļūst krēmīgi dzeltenīga, un tās garša ir maiga līdz nedaudz rūgtena. Smarža ir eļļaina, un to bieži salīdzina ar blaktīm.",
+      "sporePrint": "Sporu nospiedums ir gaiši krēmkrāsas. Sporas ir plati elipsoidālas, rotātas ar kārpiņām un šķautnītēm, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Tā veido ektomikorizu ar ozoliem un aug tikai zem tiem vai to tuvumā, pa vienai vai grupās uz zemes lapu koku un jauktos mežos, parkos un alejās. Augļķermeņus veido no augusta līdz novembrim, visbiežāk septembrī un oktobrī.",
+      "uses": "Ēdama, bet zemas kvalitātes. Mīkstums ir sīksts, un eļļainā smarža saglabājas arī pēc gatavošanas, tāpēc to vāc reti.",
+      "confusion": "Alksnene (Lactarius rufus) ir ar spilgtāk sarkanbrūnu cepurīti, bieži ar mazu smailu pauguriņu, aug kopā ar skujkokiem un bērziem, un tās piensula paliek balta un pēc īsa brīža ir ļoti asa; tā ir neēdama. Kampara pienaine (Lactarius camphoratus) ir mazāka un tumšāk sarkanbrūna un smaržo pēc karija vai sierāboliņa, it īpaši žūstot; tā ir ēdama. Lactarius hepaticus ir ar aknu brūnu cepurīti, aug kopā ar priedēm, un tās baltā piensula uz balta auduma kļūst dzeltena un ir rūgta; tā ir neēdama. Saldā krimilde (Lactifluus volemus) ir lielāka un oranžbrūna, ar bagātīgu baltu piensulu, no kuras lapiņas kļūst brūnas, un zivju smaržu; tā ir lieliska ēdamā sēne.",
+      "notes": "Matā, sarkanbrūnā, neskaidri zonētā cepurīte, baltā piensula, kas kļūst krēmīgi dzeltenīga, blaktis atgādinošā eļļainā smarža un stingrā saistība ar ozoliem kopā ļauj to noteikt. Lielākā daļa Eiropas atradņu ir no augusta līdz novembrim, ar maksimumu septembrī un oktobrī.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf"
+      ],
+      "label": "ozolu pienaine"
+    },
+    "nl": {
+      "description": "Een middelgrote melkzwam met een doffe, roodbruine tot kaneelkleurige hoed die vaak vage donkere concentrische zones vertoont. De plaatjes staan dicht en zijn bleek crème tot rozebruin, de steel heeft de kleur van de hoed en wordt naar de voet donkerder, en de witte melk verkleurt langzaam crèmegeel. Hij groeit alleen bij eiken en heeft een opvallende olieachtige geur die vaak met wantsen wordt vergeleken. Het is een van de algemeenste melkzwammen van Europese eikenbossen.",
+      "cap": "De hoed is 3–10 cm breed, eerst gewelfd met een ingerolde rand, later vlak en in het midden licht ingedeukt. Het droge, matte oppervlak is roodbruin tot kaneelkleurig, vaak met vage donkerdere concentrische zones of vlekken, en verbleekt met de leeftijd.",
+      "hymenium": "De plaatjes zijn aangehecht tot kort aflopend en staan dicht, eerst witachtig crème, later rozebruin, vaak met roestkleurige vlekken. Bij beschadiging geven ze witte melk af.",
+      "stipe": "De steel is 3–9 cm lang en 0,5–1,5 cm dik, cilindrisch, met de kleur van de hoed of bovenaan iets bleker en naar de voet donker roodbruin. Hij is eerst stevig en wordt later hol.",
+      "flesh": "Het vlees is witachtig tot bleek crème, in de steelvoet roodbruin. De melk is wit, verkleurt aan de lucht langzaam crèmegeel en smaakt mild tot licht bitter. De geur is olieachtig en wordt vaak met wantsen vergeleken.",
+      "sporePrint": "De sporenprint is bleek crème. De sporen zijn breed ellipsoïde en versierd met wratjes en richels, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Hij vormt ectomycorrhiza met eiken en groeit alleen onder of vlak bij eiken, alleen of in groepen op de grond in loof- en gemengde bossen, parken en lanen. Hij vormt vruchtlichamen van augustus tot november, het vaakst in september en oktober.",
+      "uses": "Eetbaar, maar van slechte kwaliteit. Het vlees is taai en de olieachtige geur blijft na het bereiden, daarom wordt hij zelden verzameld.",
+      "confusion": "De rossige melkzwam (Lactarius rufus) heeft een helderder roodbruine hoed, vaak met een kleine spitse bult, groeit bij naaldbomen en berken, en zijn melk blijft wit en smaakt na korte tijd zeer scherp; hij is oneetbaar. De kruidige melkzwam (Lactarius camphoratus) is kleiner en donkerder roodbruin en ruikt naar kerrie of fenegriek, vooral bij het drogen; hij is eetbaar. De levermelkzwam (Lactarius hepaticus) heeft een leverbruine hoed, groeit bij dennen, en zijn witte melk kleurt een witte doek geel en smaakt bitter; hij is oneetbaar. De vissige melkzwam (Lactifluus volemus) is groter en oranjebruin, met overvloedige witte melk die de plaatjes bruin kleurt, en een visachtige geur; hij is een uitstekende eetbare soort.",
+      "notes": "De doffe, roodbruine, vaag gezoneerde hoed, de witte melk die crèmegeel verkleurt, de olieachtige, aan wantsen herinnerende geur en de strikte binding aan eiken samen maken hem herkenbaar. De meeste Europese waarnemingen vallen tussen augustus en november, met een piek in september en oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Kaneelkleurige_melkzwam",
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "Kaneelkleurige melkzwam"
+    },
+    "no": {
+      "description": "En middels stor riske med matt, rødbrun til kanelfarget hatt som ofte har utydelige mørkere konsentriske soner. Skivene står tett og er blekt kremfargede til rosabrune, stilken har hattens farge og blir mørkere mot basis, og den hvite melkesaften blir langsomt kremgulaktig. Den vokser bare med eik og har en karakteristisk oljeaktig lukt som ofte sammenlignes med veggedyr. Den er en av de vanligste riskene i europeiske eikeskoger.",
+      "cap": "Hatten er 3–10 cm bred, først hvelvet med innrullet kant, senere utbredt og svakt nedsenket i midten. Den tørre, matte overflaten er rødbrun til kanelfarget, ofte med utydelige mørkere konsentriske soner eller flekker, og blekner med alderen.",
+      "hymenium": "Skivene er påvokste til kort nedløpende og står tett, først hvitaktig kremfargede, senere rosabrune, ofte med rustfargede flekker. Når de skades, skiller de ut hvit melkesaft.",
+      "stipe": "Stilken er 3–9 cm lang og 0,5–1,5 cm tykk, sylindrisk, i hattens farge eller øverst litt lysere og mot basis mørkt rødbrun. Den er først fast og blir senere hul.",
+      "flesh": "Kjøttet er hvitaktig til blekt kremfarget, i stilkbasis rødbrunt. Melkesaften er hvit, blir langsomt kremgulaktig i luft og smaker mildt til svakt bittert. Lukten er oljeaktig og sammenlignes ofte med veggedyr.",
+      "sporePrint": "Sporefargen er blekt kremfarget. Sporene er bredt ellipsoide og ornamentert med vorter og rygger, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Den danner ektomykorrhiza med eik og vokser bare under eller nær eiketrær, enkeltvis eller i grupper på bakken i løv- og blandingsskog, parker og alleer. Den danner fruktlegemer fra august til november, oftest i september og oktober.",
+      "uses": "Spiselig, men av dårlig kvalitet. Kjøttet er seigt og den oljeaktige lukten blir igjen etter tilberedning, så den plukkes sjelden.",
+      "confusion": "Rødbrun pepperriske (Lactarius rufus) har en klarere rødbrun hatt, ofte med en liten spiss pukkel, vokser med bartrær og bjørk, og melkesaften forblir hvit og smaker svært skarpt etter en kort stund; den er uspiselig. Duftriske (Lactarius camphoratus) er mindre og mørkere rødbrun og lukter karri eller bukkehornkløver, særlig når den tørker; den er spiselig. Leverbrun riske (Lactarius hepaticus) har en leverbrun hatt, vokser med furu, og den hvite melkesaften farger et hvitt tøystykke gult og smaker bittert; den er uspiselig. Mandelriske (Lactifluus volemus) er større og oransjebrun, med rikelig hvit melkesaft som gjør skivene brune, og en fiskeaktig lukt; den er en utmerket matsopp.",
+      "notes": "Den matte, rødbrune, utydelig sonerte hatten, den hvite melkesaften som blir kremgulaktig, den oljeaktige lukten som minner om veggedyr og den strenge tilknytningen til eik kjennetegner den til sammen. De fleste europeiske funn er fra august til november, med en topp i september og oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "eikeriske"
+    },
+    "pl": {
+      "description": "Średniej wielkości mleczaj o matowym, czerwonobrązowym do cynamonowego kapeluszu, na którym często widać niewyraźne ciemniejsze koncentryczne strefy. Blaszki są gęste, jasnokremowe do różowobrązowych, trzon ma barwę kapelusza i ciemnieje ku podstawie, a białe mleczko powoli żółknie do kremowego. Rośnie wyłącznie z dębami i ma charakterystyczny oleisty zapach, często porównywany do pluskiew. Należy do najpospolitszych mleczajów europejskich lasów dębowych.",
+      "cap": "Kapelusz ma średnicę 3–10 cm, początkowo jest wypukły z podwiniętym brzegiem, później rozpostarty i lekko wklęsły na środku. Suchy, matowy kapelusz jest czerwonobrązowy do cynamonowego, często z niewyraźnymi ciemniejszymi koncentrycznymi strefami lub plamami, i z wiekiem blednie.",
+      "hymenium": "Blaszki są przyrośnięte do krótko zbiegających i gęste, początkowo białawokremowe, później różowobrązowe, często z rdzawymi plamkami. Po uszkodzeniu wydzielają białe mleczko.",
+      "stipe": "Trzon ma 3–9 cm długości i 0,5–1,5 cm grubości, jest walcowaty, barwy kapelusza lub u góry nieco jaśniejszy, a ku podstawie ciemnoczerwonobrązowy. Początkowo jest pełny, później pusty.",
+      "flesh": "Miąższ jest białawy do jasnokremowego, w podstawie trzonu czerwonobrązowy. Mleczko jest białe, na powietrzu powoli żółknie do kremowego i ma łagodny do lekko gorzkawego smak. Zapach jest oleisty i często porównywany do pluskiew.",
+      "sporePrint": "Wysyp zarodników jest jasnokremowy. Zarodniki są szeroko elipsoidalne, ozdobione brodawkami i grzebieniami, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Tworzy ektomikoryzę z dębami i rośnie tylko pod nimi lub w ich pobliżu, pojedynczo lub w grupach na ziemi w lasach liściastych i mieszanych, w parkach i alejach. Owocniki wytwarza od sierpnia do listopada, najczęściej we wrześniu i październiku.",
+      "uses": "Jadalny, ale niskiej jakości. Miąższ jest twardy, a oleisty zapach utrzymuje się po ugotowaniu, dlatego rzadko się go zbiera.",
+      "confusion": "Mleczaj rudy (Lactarius rufus) ma jaśniej czerwonobrązowy kapelusz, często z małym spiczastym garbkiem, rośnie z drzewami iglastymi i brzozami, a jego mleczko pozostaje białe i po chwili bardzo pali; jest niejadalny. Mleczaj kamforowy (Lactarius camphoratus) jest mniejszy i ciemniej czerwonobrązowy i pachnie curry lub kozieradką, zwłaszcza gdy wysycha; jest jadalny. Mleczaj wątrobowy (Lactarius hepaticus) ma wątrobianobrązowy kapelusz, rośnie z sosnami, a jego białe mleczko żółknie na białej tkaninie i ma gorzki smak; jest niejadalny. Mleczajowiec smaczny (Lactifluus volemus) jest większy i pomarańczowobrązowy, z obfitym białym mleczkiem, od którego blaszki brązowieją, i rybim zapachem; jest wyborny jadalny.",
+      "notes": "Matowy, czerwonobrązowy, niewyraźnie strefowany kapelusz, białe mleczko żółknące do kremowego, oleisty zapach przypominający pluskwy i ścisły związek z dębami razem pozwalają go rozpoznać. Większość europejskich notowań przypada na okres od sierpnia do listopada, ze szczytem we wrześniu i październiku.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Mleczaj_d%C4%99bowy",
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "mleczaj dębowy"
+    },
+    "pt": {
+      "description": "Um lactário de tamanho médio com chapéu mate, castanho-avermelhado a canela, que muitas vezes mostra vagas zonas concêntricas mais escuras. As lâminas são apertadas, creme-pálido a castanho-rosado, o pé tem a cor do chapéu e escurece para a base, e o látex branco torna-se lentamente amarelado-creme. Cresce apenas com carvalhos e tem um cheiro oleoso característico, frequentemente comparado ao dos percevejos. É um dos lactários mais comuns dos carvalhais europeus.",
+      "cap": "O chapéu mede 3–10 cm de diâmetro, primeiro convexo com a margem enrolada, depois aplanado e ligeiramente deprimido no centro. A superfície seca e mate é castanho-avermelhada a canela, muitas vezes com vagas zonas concêntricas ou manchas mais escuras, e empalidece com a idade.",
+      "hymenium": "As lâminas são adnatas a curtamente decorrentes e apertadas, primeiro creme-esbranquiçadas, depois castanho-rosadas, muitas vezes com manchas cor de ferrugem. Quando feridas, libertam látex branco.",
+      "stipe": "O pé mede 3–9 cm de comprimento e 0,5–1,5 cm de espessura, cilíndrico, da cor do chapéu ou um pouco mais pálido no topo e castanho-avermelhado-escuro para a base. Primeiro é cheio e depois torna-se oco.",
+      "flesh": "A carne é esbranquiçada a creme-pálido, castanho-avermelhada na base do pé. O látex é branco, torna-se lentamente amarelado-creme ao ar e tem sabor suave a ligeiramente amargo. O cheiro é oleoso e frequentemente comparado ao dos percevejos.",
+      "sporePrint": "A esporada é creme-pálida. Os esporos são largamente elipsoides e ornamentados com verrugas e cristas, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Forma ectomicorrizas com carvalhos e cresce apenas sob eles ou perto deles, isolado ou em grupos no solo de bosques caducifólios e mistos, parques e alamedas. Frutifica de agosto a novembro, sobretudo em setembro e outubro.",
+      "uses": "Comestível, mas de fraca qualidade. A carne é coriácea e o cheiro oleoso persiste após a cozedura, pelo que raramente é apanhado.",
+      "confusion": "Lactarius rufus tem o chapéu de um castanho-avermelhado mais vivo, muitas vezes com um pequeno mamilo pontiagudo, cresce com coníferas e bétulas, e o seu látex continua branco e torna-se muito picante após um curto momento; não é comestível. Lactarius camphoratus é mais pequeno e de um castanho-avermelhado mais escuro e cheira a caril ou a feno-grego, sobretudo ao secar; é comestível. Lactarius hepaticus tem o chapéu castanho-fígado, cresce com pinheiros, e o seu látex branco amarelece num pano branco e tem sabor amargo; não é comestível. Lactifluus volemus é maior e castanho-alaranjado, com látex branco abundante que acastanha as lâminas, e cheiro a peixe; é um comestível excelente.",
+      "notes": "O chapéu mate, castanho-avermelhado e vagamente zonado, o látex branco que se torna amarelado-creme, o cheiro oleoso que lembra percevejos e a associação estrita com carvalhos identificam-no em conjunto. A maioria dos registos europeus situa-se entre agosto e novembro, com um pico em setembro e outubro.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O lăptucă de mărime mijlocie cu pălăria mată, brun-roșiatică până la scorțișorie, care arată adesea zone concentrice vagi, mai închise. Lamelele sunt dese, crem-pal până la brun-rozalii, piciorul are culoarea pălăriei și se închide spre bază, iar laptele alb devine încet gălbui-crem. Crește numai cu stejarii și are un miros uleios caracteristic, adesea comparat cu cel al ploșnițelor. Este una dintre cele mai comune lăptuci din pădurile europene de stejar.",
+      "cap": "Pălăria are 3–10 cm în diametru, la început convexă cu marginea răsfrântă, apoi întinsă și ușor adâncită la centru. Suprafața uscată și mată este brun-roșiatică până la scorțișorie, adesea cu zone concentrice vagi sau pete mai închise, și pălește cu vârsta.",
+      "hymenium": "Lamelele sunt aderente până la scurt decurente și dese, la început crem-albicioase, apoi brun-rozalii, adesea cu pete ruginii. Când sunt rănite, eliberează lapte alb.",
+      "stipe": "Piciorul are 3–9 cm lungime și 0,5–1,5 cm grosime, este cilindric, de culoarea pălăriei sau puțin mai pal în partea de sus și brun-roșiatic închis spre bază. La început este plin, apoi devine gol.",
+      "flesh": "Carnea este albicioasă până la crem-pal, brun-roșiatică la baza piciorului. Laptele este alb, devine încet gălbui-crem la aer și are gust blând până la ușor amărui. Mirosul este uleios și adesea comparat cu cel al ploșnițelor.",
+      "sporePrint": "Sporata este crem-pal. Sporii sunt larg elipsoidali și ornamentați cu negi și creste, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Formează ectomicorize cu stejarii și crește numai sub ei sau în apropiere, solitar sau în grupuri pe sol în păduri de foioase și mixte, parcuri și alei. Fructifică din august până în noiembrie, cel mai des în septembrie și octombrie.",
+      "uses": "Comestibilă, dar de calitate slabă. Carnea este tare, iar mirosul uleios persistă după gătire, așa că este culeasă rar.",
+      "confusion": "Râșcovul roșu (Lactarius rufus) are pălăria de un brun-roșcat mai viu, adesea cu un mic umbo ascuțit, crește cu conifere și mesteceni, iar laptele lui rămâne alb și devine foarte iute după scurt timp; nu este comestibil. Lăptuca camforată (Lactarius camphoratus) este mai mică și de un brun-roșcat mai închis și miroase a curry sau a schinduf, mai ales când se usucă; este comestibilă. Lactarius hepaticus are pălăria brun-ficat, crește cu pinii, iar laptele său alb se îngălbenește pe o pânză albă și are gust amar; nu este comestibil. Lăptuca dulce (Lactifluus volemus) este mai mare și brun-portocalie, cu lapte alb abundent care brunifică lamelele, și miros de pește; este o ciupercă comestibilă excelentă.",
+      "notes": "Pălăria mată, brun-roșiatică și vag zonată, laptele alb care devine gălbui-crem, mirosul uleios care amintește de ploșnițe și legătura strictă cu stejarii o identifică împreună. Cele mai multe înregistrări europene sunt din august până în noiembrie, cu un vârf în septembrie și octombrie.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ru": {
+      "description": "Среднего размера млечник с матовой красновато-коричневой до коричной шляпкой, на которой часто видны неясные более тёмные концентрические зоны. Пластинки частые, бледно-кремовые до розовато-коричневых, ножка цвета шляпки и к основанию темнеет, а белый млечный сок медленно желтеет до кремового. Растёт только с дубами и имеет характерный маслянистый запах, который часто сравнивают с запахом клопов. Это один из самых обычных млечников европейских дубрав.",
+      "cap": "Шляпка 3–10 см в диаметре, сначала выпуклая с подвёрнутым краем, затем распростёртая и в центре слегка вдавленная. Сухая матовая поверхность красновато-коричневая до коричной, часто с неясными более тёмными концентрическими зонами или пятнами, с возрастом выцветает.",
+      "hymenium": "Пластинки приросшие до коротко нисходящих, частые, сначала беловато-кремовые, позже розовато-коричневые, часто с ржавыми пятнами. При повреждении выделяют белый млечный сок.",
+      "stipe": "Ножка 3–9 см длиной и 0,5–1,5 см толщиной, цилиндрическая, цвета шляпки или вверху немного светлее, к основанию тёмно-красновато-коричневая. Сначала плотная, позже становится полой.",
+      "flesh": "Мякоть беловатая до бледно-кремовой, в основании ножки красновато-коричневая. Млечный сок белый, на воздухе медленно желтеет до кремового, на вкус мягкий до слегка горьковатого. Запах маслянистый, его часто сравнивают с запахом клопов.",
+      "sporePrint": "Споровый порошок бледно-кремовый. Споры широкоэллипсоидные, орнаментированные бородавками и гребнями, 7,5–10 × 6,5–8 мкм.",
+      "habitat": "Образует эктомикоризу с дубами и растёт только под ними или рядом с ними, одиночно или группами на почве в лиственных и смешанных лесах, парках и аллеях. Плодоносит с августа по ноябрь, чаще всего в сентябре и октябре.",
+      "uses": "Съедобен, но низкого качества. Мякоть жёсткая, а маслянистый запах сохраняется и после приготовления, поэтому его собирают редко.",
+      "confusion": "Горькушка (Lactarius rufus) имеет более яркую красновато-коричневую шляпку, часто с небольшим острым бугорком, растёт с хвойными деревьями и берёзами, а её млечный сок остаётся белым и через короткое время становится очень жгучим; она несъедобна. Млечник камфорный (Lactarius camphoratus) мельче и темнее, красно-коричневый, пахнет карри или пажитником, особенно при подсыхании; он съедобен. Млечник печёночный (Lactarius hepaticus) имеет печёночно-коричневую шляпку, растёт с соснами, а его белый млечный сок желтеет на белой ткани и горький на вкус; он несъедобен. Груздь красно-коричневый (Lactifluus volemus) крупнее и оранжево-коричневый, с обильным белым млечным соком, от которого пластинки буреют, и рыбным запахом; это отличный съедобный гриб.",
+      "notes": "Матовая красновато-коричневая, неясно зональная шляпка, белый млечный сок, желтеющий до кремового, маслянистый запах, напоминающий клопов, и строгая связь с дубами вместе позволяют его определить. Большинство европейских находок приходится на период с августа по ноябрь, с пиком в сентябре и октябре.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9C%D0%BB%D0%B5%D1%87%D0%BD%D0%B8%D0%BA_%D0%BD%D0%B5%D0%B9%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9",
+        "https://www.wikidata.org/wiki/Q430845"
+      ],
+      "label": "млечник нейтральный"
+    },
+    "sk": {
+      "description": "Stredne veľký rýdzik s matným červenohnedým až škoricovým klobúkom, na ktorom bývajú nevýrazné tmavšie sústredné zóny. Lupene sú husté, svetlokrémové až ružovkastohnedé, hlúbik má farbu klobúka a k báze tmavne a biele mlieko pomaly žltne do krémova. Rastie len s dubmi a má výraznú olejovitú vôňu, často prirovnávanú k plošticiam. Patrí k najhojnejším rýdzikom európskych dubových lesov.",
+      "cap": "Klobúk má priemer 3–10 cm, spočiatku je vypuklý s podvinutým okrajom, neskôr rozložený a v strede mierne vhĺbený. Suchý, matný povrch je červenohnedý až škoricový, často s nevýraznými tmavšími sústrednými zónami alebo škvrnami, a starnutím bledne.",
+      "hymenium": "Lupene sú prirastené až krátko zbiehavé a husté, spočiatku belavokrémové, neskôr ružovkastohnedé, často s hrdzavými škvrnami. Pri poranení ronia biele mlieko.",
+      "stipe": "Hlúbik je 3–9 cm dlhý a 0,5–1,5 cm hrubý, valcovitý, farby klobúka alebo hore o niečo svetlejší a k báze tmavo červenohnedý. Spočiatku je pevný, neskôr dutý.",
+      "flesh": "Dužina je belavá až svetlokrémová, v báze hlúbika červenohnedá. Mlieko je biele, na vzduchu pomaly žltne do krémova a chutí mierne až slabo horkasto. Vôňa je olejovitá a často sa prirovnáva k plošticiam.",
+      "sporePrint": "Výtrusný prach je svetlokrémový. Výtrusy sú široko elipsoidné, zdobené bradavkami a hrebienkami, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Je ektomykoríznym partnerom dubov a rastie len pod nimi alebo v ich blízkosti, jednotlivo alebo v skupinách na zemi v listnatých a zmiešaných lesoch, v parkoch a alejách. Plodnice tvorí od augusta do novembra, najčastejšie v septembri a októbri.",
+      "uses": "Jedlý, ale málo hodnotný. Dužina je tuhá a olejovitá vôňa pretrváva aj po tepelnej úprave, preto sa zbiera len zriedka.",
+      "confusion": "Rýdzik ryšavý (Lactarius rufus) má jasnejšie červenohnedý klobúk, často s malým špicatým hrbolčekom, rastie s ihličnanmi a brezami a jeho mlieko zostáva biele a po chvíli veľmi páli; je nejedlý. Rýdzik gáfrový (Lactarius camphoratus) je menší a tmavšie červenohnedý a vonia po karí alebo senovke, najmä keď zasychá; je jedlý. Rýdzik pečeňovohnedý (Lactarius hepaticus) má pečeňovohnedý klobúk, rastie s borovicami a jeho biele mlieko na bielej látke žltne a chutí horko; je nejedlý. Rýdzik surovičkový (Lactifluus volemus) je väčší a oranžovohnedý, s hojným bielym mliekom, po ktorom lupene hnednú, a s rybacou vôňou; je to výborná jedlá huba.",
+      "notes": "Matný červenohnedý, nevýrazne pásovaný klobúk, biele mlieko žltnúce do krémova, olejovitá vôňa pripomínajúca ploštice a viazanosť výlučne na duby ho spolu spoľahlivo určujú. Väčšina európskych nálezov pochádza z obdobia od augusta do novembra, s vrcholom v septembri a októbri.",
+      "names": [],
+      "sourceUrls": [
+        "https://sk.wikipedia.org/wiki/Z%C3%A1b%C4%9Bl%C3%A1",
+        "https://www.inaturalist.org/taxa/155080"
+      ],
+      "label": "rýdzik dubový"
+    },
+    "sl": {
+      "description": "Srednje velika mlečnica z motnim rdečerjavim do cimetastim klobukom, na katerem so pogosto vidni neizraziti temnejši koncentrični pasovi. Listi so gosti, bledo kremni do rožnato rjavi, bet je barve klobuka in proti dnu temnejši, belo mleko pa počasi porumeni do kremnega. Raste le s hrasti in ima značilen oljnat vonj, ki ga pogosto primerjajo s stenicami. Je ena najpogostejših mlečnic v evropskih hrastovih gozdovih.",
+      "cap": "Klobuk meri 3–10 cm v premeru, sprva je izbočen z navihanim robom, pozneje razprostrt in na sredini rahlo vdrt. Suha, motna površina je rdečerjava do cimetasta, pogosto z neizrazitimi temnejšimi koncentričnimi pasovi ali pegami, s starostjo pa zbledi.",
+      "hymenium": "Listi so priraščeni do kratko nadoljnji in gosti, sprva belkasto kremni, pozneje rožnato rjavi, pogosto z rjastimi pegami. Ob poškodbi izločajo belo mleko.",
+      "stipe": "Bet je dolg 3–9 cm in debel 0,5–1,5 cm, valjast, barve klobuka ali zgoraj nekoliko svetlejši, proti dnu temno rdečerjav. Sprva je čvrst, pozneje votel.",
+      "flesh": "Meso je belkasto do bledo kremno, v dnu betà rdečerjavo. Mleko je belo, na zraku počasi porumeni do kremnega in je blagega do rahlo grenkega okusa. Vonj je oljnat in ga pogosto primerjajo s stenicami.",
+      "sporePrint": "Trosni prah je bledo kremen. Trosi so široko elipsoidni, okrašeni z bradavicami in grebenčki, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Je ektomikorizni partner hrastov in raste le pod njimi ali v njihovi bližini, posamič ali v skupinah na tleh v listnatih in mešanih gozdovih, parkih in drevoredih. Plodiše od avgusta do novembra, najpogosteje septembra in oktobra.",
+      "uses": "Užitna, a slabe kakovosti. Meso je žilavo, oljnat vonj pa ostane tudi po kuhanju, zato jo redko nabirajo.",
+      "confusion": "Rdečerjava mlečnica (Lactarius rufus) ima svetleje rdečerjav klobuk, pogosto z majhno koničasto grbico, raste z iglavci in brezami, njeno mleko ostane belo in po kratkem času močno peče; je neužitna. Lactarius camphoratus je manjša in temneje rdečerjava ter diši po kariju ali triplatu, zlasti ko se suši; je užitna. Jetrasta mlečnica (Lactarius hepaticus) ima jetrno rjav klobuk, raste z borovci, njeno belo mleko pa na beli tkanini porumeni in je grenko; je neužitna. Sočni mlečnik (Lactifluus volemus) je večji in oranžno rjav, z obilnim belim mlekom, zaradi katerega listi porjavijo, in ribjim vonjem; je odlična užitna goba.",
+      "notes": "Motni rdečerjavi, neizrazito pasasti klobuk, belo mleko, ki porumeni do kremnega, oljnat vonj, ki spominja na stenice, in strogo vezanost na hraste jo skupaj zanesljivo določajo. Večina evropskih zapisov je od avgusta do novembra, z vrhom septembra in oktobra.",
+      "names": [],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Hrastova_mle%C4%8Dnica",
+        "https://www.zdravgozd.si/dat/gradivo/22.pdf"
+      ],
+      "label": "hrastova mlečnica"
+    },
+    "sr": {
+      "description": "Средње велика млечница са мутним црвенкастосмеђим до циметастим шеширом на коме се често виде неизразите тамније концентричне зоне. Листићи су густи, бледо крем до ружичастосмеђи, дршка је боје шешира и према дну тамнија, а бело млеко полако пожути до крем боје. Расте само са храстовима и има карактеристичан уљаст мирис који се често пореди са стеницама. Једна је од најчешћих млечница у европским храстовим шумама.",
+      "cap": "Шешир је пречника 3–10 cm, у почетку испупчен са подвијеним ободом, касније раширен и у средини благо удубљен. Сува, мутна површина је црвенкастосмеђа до циметаста, често са неизразитим тамнијим концентричним зонама или мрљама, и с временом избледи.",
+      "hymenium": "Листићи су прирасли до кратко силазни и густи, у почетку беличасто крем, касније ружичастосмеђи, често са рђастим мрљама. Када се оштете, луче бело млеко.",
+      "stipe": "Дршка је дуга 3–9 cm и дебела 0,5–1,5 cm, ваљкаста, боје шешира или при врху нешто светлија, а према дну тамно црвенкастосмеђа. У почетку је чврста, касније шупља.",
+      "flesh": "Месо је беличасто до бледо крем, у дну дршке црвенкастосмеђе. Млеко је бело, на ваздуху полако пожути до крем боје и благог је до благо горкастог укуса. Мирис је уљаст и често се пореди са стеницама.",
+      "sporePrint": "Отисак спора је бледо крем. Споре су широко елипсоидне, украшене брадавицама и гребенчићима, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Ектомикоризни је партнер храстова и расте само испод њих или у њиховој близини, појединачно или у групама на тлу у листопадним и мешовитим шумама, парковима и дрворедима. Плодна тела развија од августа до новембра, најчешће у септембру и октобру.",
+      "uses": "Јестива, али слабог квалитета. Месо је жилаво, а уљаст мирис остаје и после кувања, па се ретко сакупља.",
+      "confusion": "Lactarius rufus има светлији црвеносмеђи шешир, често са малом шиљатом грбицом, расте са четинарима и брезама, а млеко му остаје бело и после кратког времена јако пече; нејестива је. Цикоријевка (Lactarius camphoratus) је мања и тамније црвеносмеђа и мирише на кари или пискавицу, нарочито када се суши; јестива је. Lactarius hepaticus има јетрено смеђ шешир, расте са боровима, а бело млеко на белој тканини пожути и горког је укуса; нејестива је. Преснац (Lactifluus volemus) је већи и наранџастосмеђ, са обилним белим млеком од кога листићи посмеђе, и рибљим мирисом; одлична је јестива гљива.",
+      "notes": "Мутни црвенкастосмеђи, неизразито зонирани шешир, бело млеко које пожути до крем боје, уљаст мирис који подсећа на стенице и строга везаност за храстове заједно је поуздано одређују. Већина европских налаза потиче из периода од августа до новембра, са врхунцем у септембру и октобру.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor riska med matt, rödbrun till kanelfärgad hatt som ofta har otydliga mörkare koncentriska zoner. Skivorna sitter tätt och är blekt krämfärgade till rosabruna, foten har hattens färg och mörknar mot basen, och den vita mjölksaften blir långsamt krämgulaktig. Den växer bara med ek och har en karakteristisk oljig lukt som ofta jämförs med vägglöss. Den är en av de vanligaste riskorna i europeiska ekskogar.",
+      "cap": "Hatten är 3–10 cm bred, först välvd med inrullad kant, senare utbredd och svagt nedsänkt i mitten. Den torra, matta ytan är rödbrun till kanelfärgad, ofta med otydliga mörkare koncentriska zoner eller fläckar, och bleknar med åldern.",
+      "hymenium": "Skivorna är fastvuxna till kort nedlöpande och sitter tätt, först vitaktigt krämfärgade, senare rosabruna, ofta med rostfärgade fläckar. När de skadas avger de vit mjölksaft.",
+      "stipe": "Foten är 3–9 cm lång och 0,5–1,5 cm tjock, cylindrisk, i hattens färg eller upptill något ljusare och mot basen mörkt rödbrun. Den är först fast och blir senare ihålig.",
+      "flesh": "Köttet är vitaktigt till blekt krämfärgat, i fotbasen rödbrunt. Mjölksaften är vit, blir långsamt krämgulaktig i luften och smakar mild till svagt beskt. Lukten är oljig och jämförs ofta med vägglöss.",
+      "sporePrint": "Sporavtrycket är blekt krämfärgat. Sporerna är brett ellipsoida och ornamenterade med vårtor och åsar, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Den bildar ektomykorrhiza med ek och växer bara under eller nära ekar, ensam eller i grupper på marken i löv- och blandskogar, parker och alléer. Den bildar fruktkroppar från augusti till november, oftast i september och oktober.",
+      "uses": "Ätlig men av låg kvalitet. Köttet är segt och den oljiga lukten finns kvar efter tillagning, så den plockas sällan.",
+      "confusion": "Pepparriska (Lactarius rufus) har en klarare rödbrun hatt, ofta med en liten spetsig puckel, växer med barrträd och björk, och dess mjölksaft förblir vit och smakar mycket skarpt efter en kort stund; den är oätlig. Kamferriska (Lactarius camphoratus) är mindre och mörkare rödbrun och luktar curry eller bockhornsklöver, särskilt när den torkar; den är ätlig. Leverriska (Lactarius hepaticus) har en leverbrun hatt, växer med tall, och dess vita mjölksaft färgar en vit duk gul och smakar beskt; den är oätlig. Mandelriska (Lactifluus volemus) är större och orangebrun, med riklig vit mjölksaft som gör skivorna bruna, och en fiskartad lukt; den är en utmärkt matsvamp.",
+      "notes": "Den matta, rödbruna, otydligt zonerade hatten, den vita mjölksaften som blir krämgulaktig, den oljiga lukten som påminner om vägglöss och den strikta bindningen till ek kännetecknar den tillsammans. De flesta europeiska fynd görs från augusti till november, med en topp i september och oktober.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Ekriska",
+        "https://api.gbif.org/v1/species/5248616/vernacularNames"
+      ],
+      "label": "ekriska"
+    },
+    "tr": {
+      "description": "Mat, kırmızımsı kahverengiden tarçın rengine kadar değişen ve çoğu zaman belirsiz, daha koyu eş merkezli bölgeler gösteren şapkalı orta boy bir sütlü mantar. Lameller sık ve soluk kremden pembemsi kahverengiye kadardır, sap şapka renginde olup tabana doğru koyulaşır ve beyaz süt yavaşça kremsi sarımsı bir renge döner. Yalnızca meşelerle birlikte yetişir ve çoğu zaman tahtakurusunun kokusuna benzetilen karakteristik yağımsı bir kokusu vardır. Avrupa meşe ormanlarının en yaygın sütlü mantarlarından biridir.",
+      "cap": "Şapka 3–10 cm çapındadır; önce kenarı içe kıvrık ve dışbükeydir, sonra yayvanlaşır ve ortası hafifçe çöker. Kuru, mat yüzeyi kırmızımsı kahverengiden tarçın rengine kadardır, çoğu zaman belirsiz, daha koyu eş merkezli bölgeler veya lekeler taşır ve yaşlandıkça solar.",
+      "hymenium": "Lameller sapa bitişikten kısa inen yapıya kadardır ve sıktır; önce beyazımsı krem, sonra pembemsi kahverengidir ve çoğu zaman pas renkli lekeler taşır. Zedelendiklerinde beyaz süt salgılarlar.",
+      "stipe": "Sap 3–9 cm uzunluğunda ve 0,5–1,5 cm kalınlığında, silindiriktir; şapka renginde veya üstte biraz daha açık, tabana doğru koyu kırmızımsı kahverengidir. Önce dolgundur, sonra içi boşalır.",
+      "flesh": "Et beyazımsıdan soluk kreme kadardır, sap tabanında kırmızımsı kahverengidir. Süt beyazdır, havayla temas edince yavaşça kremsi sarımsı olur ve tadı yumuşaktan hafif acımsıya kadardır. Kokusu yağımsıdır ve çoğu zaman tahtakurusuna benzetilir.",
+      "sporePrint": "Spor izi soluk kremdir. Sporlar geniş elipsoit olup siğil ve sırtlarla süslüdür, 7,5–10 × 6,5–8 µm.",
+      "habitat": "Meşelerle ektomikoriza oluşturur ve yalnızca onların altında ya da yakınında, tek tek veya gruplar halinde yaprak döken ve karışık ormanlarda, parklarda ve ağaçlı yollarda toprakta yetişir. Ağustostan kasıma kadar, en çok eylül ve ekimde meyve verir.",
+      "uses": "Yenilebilir ama düşük kalitelidir. Eti serttir ve yağımsı koku pişirdikten sonra da kalır, bu yüzden nadiren toplanır.",
+      "confusion": "Lactarius rufus daha parlak kırmızı-kahverengi, çoğu zaman küçük sivri bir tümseği olan şapkaya sahiptir, iğne yapraklılar ve huşlarla yetişir; sütü beyaz kalır ve kısa bir süre sonra çok yakıcı olur; yenmez. Lactarius camphoratus daha küçük ve daha koyu kırmızı-kahverengidir, özellikle kururken köri veya çemen kokar; yenilebilir. Lactarius hepaticus ciğer kahverengisi şapkaya sahiptir, çamlarla yetişir; beyaz sütü beyaz bir bez üzerinde sararır ve acı tatlıdır; yenmez. Tirmit mantarı (Lactifluus volemus) daha büyük ve turuncu-kahverengidir, lamelleri kahverengileştiren bol beyaz sütü ve balık kokusu vardır; mükemmel bir yenilebilir mantardır.",
+      "notes": "Mat, kırmızımsı kahverengi, belirsiz bölgeli şapka, kremsi sarımsı olan beyaz süt, tahtakurusunu andıran yağımsı koku ve meşelere sıkı bağlılık birlikte onu tanımlar. Avrupa kayıtlarının çoğu ağustostan kasıma kadardır ve zirve eylül ve ekimdedir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Середнього розміру хрящ-молочник із матовим червонувато-коричневим до коричного капелюшком, на якому часто видно неясні темніші концентричні зони. Пластинки часті, блідо-кремові до рожевувато-коричневих, ніжка кольору капелюшка й до основи темніє, а білий молочний сік повільно жовтіє до кремового. Росте лише з дубами й має характерний маслянистий запах, який часто порівнюють із запахом клопів. Це один із найзвичайніших молочників європейських дібров.",
+      "cap": "Капелюшок 3–10 см у діаметрі, спочатку опуклий із підгорнутим краєм, згодом розпростертий і в центрі злегка вдавлений. Суха матова поверхня червонувато-коричнева до коричної, часто з неясними темнішими концентричними зонами або плямами, з віком вицвітає.",
+      "hymenium": "Пластинки прирослі до коротко низбіжних, часті, спочатку білувато-кремові, згодом рожевувато-коричневі, часто з іржавими плямами. При пошкодженні виділяють білий молочний сік.",
+      "stipe": "Ніжка 3–9 см завдовжки і 0,5–1,5 см завтовшки, циліндрична, кольору капелюшка або вгорі трохи світліша, до основи темно-червонувато-коричнева. Спочатку щільна, згодом стає порожнистою.",
+      "flesh": "М'якуш білуватий до блідо-кремового, в основі ніжки червонувато-коричневий. Молочний сік білий, на повітрі повільно жовтіє до кремового, на смак м'який до злегка гіркуватого. Запах маслянистий, його часто порівнюють із запахом клопів.",
+      "sporePrint": "Спорова маса блідо-кремова. Спори широкоеліпсоїдні, орнаментовані бородавками та гребенями, 7,5–10 × 6,5–8 мкм.",
+      "habitat": "Утворює ектомікоризу з дубами й росте лише під ними або поруч, поодиноко чи групами на ґрунті в листяних і мішаних лісах, парках та алеях. Плодоносить із серпня по листопад, найчастіше у вересні та жовтні.",
+      "uses": "Їстівний, але низької якості. М'якуш жорсткий, а маслянистий запах зберігається й після приготування, тому його збирають рідко.",
+      "confusion": "Хрящ-молочник гірчак (Lactarius rufus) має яскравіший червонувато-коричневий капелюшок, часто з невеликим гострим горбиком, росте з хвойними деревами та березами, а його молочний сік лишається білим і через короткий час стає дуже пекучим; він неїстівний. Хрящ-молочник камфорний (Lactarius camphoratus) дрібніший і темніший, червоно-коричневий, пахне карі або гуньбою, особливо при підсиханні; він їстівний. Lactarius hepaticus має печінково-коричневий капелюшок, росте із соснами, а його білий молочний сік жовтіє на білій тканині й гіркий на смак; він неїстівний. Хрящ-молочник червоно-коричневий (Lactifluus volemus) більший і оранжево-коричневий, з рясним білим молочним соком, від якого пластинки буріють, і рибним запахом; це чудовий їстівний гриб.",
+      "notes": "Матовий червонувато-коричневий, неясно зональний капелюшок, білий молочний сік, що жовтіє до кремового, маслянистий запах, який нагадує клопів, і суворий зв'язок із дубами разом дають змогу його визначити. Більшість європейських знахідок припадає на період із серпня по листопад, із піком у вересні та жовтні.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh": {
+      "description": "一種中等大小的乳菇，菌蓋無光澤，紅褐色至肉桂色，常可見不明顯、顏色較深的同心環帶。菌褶密，淡乳白色至帶粉紅的褐色，菌柄與菌蓋同色，向基部漸深，白色乳汁會慢慢變成乳黃色。它只與櫟樹（橡樹）共生，帶有一種獨特的油脂味，常被比作臭蟲的氣味。它是歐洲櫟林中最常見的乳菇之一。",
+      "cap": "菌蓋直徑3–10 cm，初時凸起，邊緣內捲，後平展，中央略為下凹。乾燥無光澤的表面紅褐色至肉桂色，常有不明顯、顏色較深的同心環帶或斑點，隨年齡增長而褪色。",
+      "hymenium": "菌褶直生至短延生，密，初時白色帶乳黃，後變為帶粉紅的褐色，常有鏽色斑點。受傷時流出白色乳汁。",
+      "stipe": "菌柄長3–9 cm，粗0.5–1.5 cm，圓柱形，與菌蓋同色或頂部稍淺，向基部變為暗紅褐色。初時實心，後變中空。",
+      "flesh": "菌肉白色至淡乳黃色，菌柄基部為紅褐色。乳汁白色，接觸空氣後慢慢變成乳黃色，味道溫和至略帶苦味。氣味似油脂，常被比作臭蟲。",
+      "sporePrint": "孢子印淡乳黃色。孢子寬橢圓形，表面有疣突和脊紋裝飾，7.5–10 × 6.5–8 µm。",
+      "habitat": "它與櫟樹形成外生菌根，只生長在櫟樹下或附近，單生或群生於落葉闊葉林和混交林、公園及林蔭道的地上。子實體於8月至11月出現，以9月和10月最多。",
+      "uses": "可食，但品質差。菌肉堅韌，油脂味在烹煮後仍會留存，因此很少有人採集。",
+      "confusion": "红褐乳菇（Lactarius rufus）菌蓋紅褐色較鮮豔，常有小而尖的突起，與針葉樹和樺樹共生，乳汁保持白色，片刻後味道極辣；不可食用。香乳菇（Lactarius camphoratus）較小，紅褐色較深，尤其在乾燥時帶有咖哩或葫蘆巴的氣味；可食。Lactarius hepaticus 菌蓋為肝褐色，與松樹共生，白色乳汁滴在白布上會變黃，味苦；不可食用。多汁乳菇（Lactifluus volemus）較大，橙褐色，有大量白色乳汁，會使菌褶變褐，並帶魚腥味；是極佳的食用菌。",
+      "notes": "無光澤、紅褐色、環帶不明顯的菌蓋，會變成乳黃色的白色乳汁，令人想起臭蟲的油脂味，以及與櫟樹的嚴格共生關係，合起來可以辨認它。歐洲的大多數記錄在8月至11月之間，以9月和10月為高峰。",
+      "names": [],
+      "sourceUrls": []
+    },
+    "zh-hans": {
+      "description": "一种中等大小的乳菇，菌盖无光泽，红褐色至肉桂色，常可见不明显、颜色较深的同心环带。菌褶密，淡乳白色至带粉红的褐色，菌柄与菌盖同色，向基部渐深，白色乳汁会慢慢变成乳黄色。它只与栎树（橡树）共生，带有一种独特的油脂味，常被比作臭虫的气味。它是欧洲栎林中最常见的乳菇之一。",
+      "cap": "菌盖直径3–10 cm，初时凸起，边缘内卷，后平展，中央略微下凹。干燥无光泽的表面红褐色至肉桂色，常有不明显、颜色较深的同心环带或斑点，随年龄增长而褪色。",
+      "hymenium": "菌褶直生至短延生，密，初时白色带乳黄，后变为带粉红的褐色，常有锈色斑点。受伤时流出白色乳汁。",
+      "stipe": "菌柄长3–9 cm，粗0.5–1.5 cm，圆柱形，与菌盖同色或顶部稍浅，向基部变为暗红褐色。初时实心，后变中空。",
+      "flesh": "菌肉白色至淡乳黄色，菌柄基部为红褐色。乳汁白色，接触空气后慢慢变成乳黄色，味道温和至略带苦味。气味似油脂，常被比作臭虫。",
+      "sporePrint": "孢子印淡乳黄色。孢子宽椭圆形，表面有疣突和脊纹装饰，7.5–10 × 6.5–8 µm。",
+      "habitat": "它与栎树形成外生菌根，只生长在栎树下或附近，单生或群生于落叶阔叶林和混交林、公园及林荫道的地上。子实体于8月至11月出现，以9月和10月最多。",
+      "uses": "可食，但品质差。菌肉坚韧，油脂味在烹煮后仍会留存，因此很少有人采集。",
+      "confusion": "Lactarius rufus 菌盖红褐色较鲜艳，常有小而尖的突起，与针叶树和桦树共生，乳汁保持白色，片刻后味道极辣；不可食用。Lactarius camphoratus 较小，红褐色较深，尤其在干燥时带有咖喱或葫芦巴的气味；可食。Lactarius hepaticus 菌盖为肝褐色，与松树共生，白色乳汁滴在白布上会变黄，味苦；不可食用。多汁乳菇（Lactifluus volemus）较大，橙褐色，有大量白色乳汁，会使菌褶变褐，并带鱼腥味；是极佳的食用菌。",
+      "notes": "无光泽、红褐色、环带不明显的菌盖，会变成乳黄色的白色乳汁，令人想起臭虫的油脂味，以及与栎树的严格共生关系，合起来可以辨认它。欧洲的大多数记录在8月至11月之间，以9月和10月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus quietus",
+      "author": "Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Galorrheus quietus",
+      "author": "(Fr.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lactifluus quietus",
+      "author": "(Fr.) Kuntze",
+      "year": 1891,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 329,
+  "citation": "Epicr. syst. mycol. (Upsaliae): 343 (1838) [1836-1838]"
+},
+{
+  "name": "Lactifluus piperatus",
+  "author": "(L.) Roussel",
+  "family": "Russulaceae",
+  "genus": "Lactifluus",
+  "order": "Russulales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Incertae sedis",
+    "Russulales",
+    "Russulaceae",
+    "Lactifluus"
+  ],
+  "summary": [
+    "Russulales",
+    "Russulaceae",
+    "Lactifluus"
+  ],
+  "edibility": "inedible",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "white"
+  ],
+  "capFrom": 6.0,
+  "capTo": 16.0,
+  "stipeHeightFrom": 3.0,
+  "stipeHeightTo": 9.0,
+  "stipeThickFrom": 1.0,
+  "stipeThickTo": 3.0,
+  "fruitingFrom": 6,
+  "fruitingTo": 10,
+  "label": {
+    "bg": "лютива млечница",
+    "cs": "ryzec peprný",
+    "da": "peber-mælkehat",
+    "de": "Langstieliger Pfeffer-Milchling",
+    "en": "white peppery milkcap",
+    "et": "piparriisikas",
+    "fi": "pippurirousku",
+    "fr": "lactaire poivré",
+    "hr": "paprena mliječnica",
+    "hu": "fehértejű keserűgomba",
+    "ja": "ツチカブリ",
+    "lt": "piengrybis grūzdas",
+    "lv": "piparu krimilde",
+    "nl": "Gepeperde melkzwam",
+    "no": "hvit pepperriske",
+    "pl": "mleczajowiec biel",
+    "ro": "iuțar",
+    "ru": "груздь перечный",
+    "sk": "rýdzik korenistý",
+    "sl": "poprov mlečnik",
+    "sv": "slät vitriska",
+    "tr": "biberli mantar",
+    "uk": "хрящ-молочник перцевий",
+    "zh": "白乳菇"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=431774",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordId=431774",
+      "https://api.gbif.org/v1/species/7719797",
+      "https://www.catalogueoflife.org/data/taxon/9XZKZ",
+      "https://www.wikidata.org/wiki/Q1323824",
+      "https://www.inaturalist.org/taxa/351321",
+      "https://en.wikipedia.org/wiki/Lactifluus_piperatus",
+      "https://de.wikipedia.org/wiki/Langstieliger_Pfeffer-Milchling",
+      "https://cs.wikipedia.org/wiki/Ryzec_peprn%C3%BD",
+      "https://www.first-nature.com/fungi/lactarius-piperatus.php",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "ar": [],
+    "bg": [
+      "https://bg.wikipedia.org/wiki/%D0%9B%D1%8E%D1%82%D0%B8%D0%B2%D0%B0_%D0%BC%D0%BB%D0%B5%D1%87%D0%BD%D0%B8%D1%86%D0%B0",
+      "https://www.wikidata.org/wiki/Q1323824"
+    ],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Ryzec_peprn%C3%BD",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Langstieliger_Pfeffer-Milchling",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "es": [],
+    "et": [
+      "https://et.wikipedia.org/wiki/Piparriisikas",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Pippurirousku",
+      "https://www.wikidata.org/wiki/Q1323824"
+    ],
+    "fr": [
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://hr.wikipedia.org/wiki/Paprena_mlije%C4%8Dnica"
+    ],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/Feh%C3%A9rtej%C5%B1_keser%C5%B1gomba",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "id": [],
+    "it": [],
+    "ja": [
+      "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%81%E3%82%AB%E3%83%96%E3%83%AA",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "ko": [],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://lt.wikipedia.org/wiki/Piengrybis_gr%C5%ABzdas"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+      "https://lv.wikipedia.org/wiki/Piparu_krimilde"
+    ],
+    "nl": [
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Mleczajowiec_biel",
+      "https://www.wikidata.org/wiki/Q1323824"
+    ],
+    "pt": [],
+    "ro": [
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D0%B7%D0%B4%D1%8C_%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "sk": [
+      "https://sk.wikipedia.org/wiki/Bel%C3%A1k",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "sl": [
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/Sl%C3%A4t_vitriska",
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "tr": [
+      "https://api.gbif.org/v1/species/7719797/vernacularNames"
+    ],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%A5%D1%80%D1%8F%D1%89-%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D0%BF%D0%B5%D1%80%D1%86%D0%B5%D0%B2%D0%B8%D0%B9",
+      "https://www.wikidata.org/wiki/Q1323824"
+    ],
+    "zh": [
+      "https://taicol.tw/zh-hant/taxon/t0027064",
+      "https://zh.wikipedia.org/wiki/%E7%99%BD%E4%B9%B3%E8%8F%87"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_1.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/342895774/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_2.webp",
+      "author": "Carminda Santos",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/291720067/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/535439682/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_4.webp",
+      "author": "Carlos Muñoz-Amezcua",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/417697345/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/27260815/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Lactifluus_piperatus_adrian_supplied.jpeg (from Adrian's ~/Downloads/Lactifluus piperatus.jpeg on the Mac, 755899 bytes, mtime 2026-12-10 08:26 CST), 1752×2336 RGB JPEG (3:4), SHA-256 743fce5e2e84c99317f7dc38a77912b28c9709239bb1a6a3c5d31c881c895757, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). The artwork lies inside the kept area (right edge of the art at about x 1605); the only ink beyond x 1654 is faint paper-edge shading. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_1.webp",
+      "author": "Lucian Clanet",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/342895774/original.jpg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_2.webp",
+      "author": "Carminda Santos",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/291720067/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_3.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/535439682/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_4.webp",
+      "author": "Carlos Muñoz-Amezcua",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/417697345/original.jpeg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Russulales/Russulaceae/Lactifluus_piperatus/Lactifluus_piperatus_5.webp",
+      "author": "Davide Puddu",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/27260815/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "فطر لبني كبير ممتلئ أبيض بالكامل، له قبعة جافة غير لامعة سرعان ما تصبح قمعية الشكل. صفائحه شديدة التزاحم وضيقة، وعند جرحه يُفرز لبنًا أبيض غزيرًا ذا طعم لاذع جدًا يشبه الفلفل. ينمو على الأرض مع الزان والبلوط في الغابات عريضة الأوراق. وهو من أكثر الفطور اللبنية البيضاء شيوعًا في الغابات المتساقطة الأوراق في أوروبا.",
+      "cap": "يبلغ قطر القبعة ٦–١٦ سم، وتكون في البداية محدبة ذات حافة ملتفة إلى الداخل، ثم تنبسط وتنخفض بعمق حتى تصبح قمعية. سطحها جاف وغير لامع وأملس، أبيض إلى عاجي أو قشدي، وكثيرًا ما تظهر على القبعات الكبيرة بقع مغرية اللون.",
+      "hymenium": "الصفائح ملتصقة إلى قصيرة النزول، شديدة التزاحم وضيقة، وكثيرًا ما تكون متشعبة، بيضاء إلى قشدية ثم بلون اللحم الباهت. تتبقع الصفائح المجروحة بلون بني وتُفرز لبنًا أبيض غزيرًا.",
+      "stipe": "يبلغ طول الساق ٣–٩ سم وسمكها ١–٣ سم، وهي بيضاء صلبة ومصمتة، وكثيرًا ما تستدق نحو القاعدة.",
+      "flesh": "اللحم أبيض صلب هش، ويتحول ببطء عند القطع إلى أصفر قشدي باهت. اللبن غزير أبيض لاذع جدًا؛ وعند جفافه يبقى مبيضًا أو يصفر قليلًا على الأكثر.",
+      "sporePrint": "بصمة الأبواغ بيضاء. الأبواغ إهليلجية عريضة ومزخرفة بثآليل دقيقة، ٨–٩٫٥ × ٥٫٥–٧ ميكرومتر.",
+      "habitat": "هو شريك فطري جذري خارجي للأشجار عريضة الأوراق، ولا سيما الزان والبلوط، وينمو منفردًا أو في مجموعات على الأرض في الغابات عريضة الأوراق والمختلطة. يثمر في أوروبا من يونيو إلى أكتوبر، وأكثر ما يكون في يوليو وأغسطس.",
+      "uses": "غير صالح للأكل. اللبن واللحم لاذعان جدًا وحادان كالفلفل، لذلك لا يُجمع للأكل.",
+      "confusion": "Lactarius controversus له قبعة بيضاء ذات بقع وردية أو ليلكية وصفائح وردية مصفرة، وينمو مع الحور والصفصاف؛ وهو غير صالح للأكل. Lactifluus volemus له قبعة بنية برتقالية ولبن معتدل الطعم يجعل الصفائح بنية ورائحة سمكية؛ وهو فطر صالح للأكل ممتاز. Infundibulicybe geotropa له قبعة قمعية قشدية إلى بنية فاتحة ذات نتوء مركزي صغير وصفائح نازلة ولا لبن له؛ وهو صالح للأكل بحذر. Russula adusta يكون أبيض في البداية لكنه سرعان ما يصبح بنيًا دخانيًا إلى مسودّ، ولا لبن له، ويحمر لحمه ثم يسود؛ وهو صالح للأكل بحذر.",
+      "notes": "القبعة البيضاء الجافة القمعية، والصفائح الضيقة شديدة التزاحم، واللبن الأبيض الغزير اللاذع جدًا الذي يصفر قليلًا على الأكثر عند الجفاف، والنمو مع الزان والبلوط، تميّزه معًا. تحتاج الأنواع القريبة ذات القبعة المخملية أو ذات اللبن الذي يجف مخضرًا إلى فحص دقيق. تقع معظم السجلات الأوروبية بين يونيو وأكتوبر، وتبلغ ذروتها في يوليو وأغسطس.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Голяма, набита, изцяло бяла млечница със суха, матова шапка, която скоро става фуниевидна. Пластинките са изключително гъсти и тесни, а при нараняване гъбата отделя обилно бяло мляко с много лютив, пиперлив вкус. Расте на земята с бук и дъб в широколистни гори. Тя е една от най-обикновените бели млечници в европейските широколистни гори.",
+      "cap": "Шапката е 6–16 cm в диаметър, отначало изпъкнала с подвит ръб, после разперена и дълбоко вдлъбната до фуниевидна. Повърхността е суха, матова и гладка, бяла до цвят на слонова кост или кремава, а по-старите шапки често имат охрени петна.",
+      "hymenium": "Пластинките са прираснали до късо низбягващи, много гъсти и тесни, често вилужно разклонени, бели до кремави, по-късно бледо месести на цвят. Наранените пластинки покафеняват на петна и отделят обилно бяло мляко.",
+      "stipe": "Пънчето е дълго 3–9 cm и дебело 1–3 cm, бяло, твърдо и плътно, и често се стеснява към основата.",
+      "flesh": "Месото е бяло, твърдо и крехко и при срязване бавно става бледо кремаво-жълто. Млякото е обилно, бяло и много лютиво; при изсъхване остава белезникаво или най-много леко пожълтява.",
+      "sporePrint": "Споровият отпечатък е бял. Спорите са широко елипсоидни, украсени с фини брадавички, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Тя е ектомикоризен партньор на широколистни дървета, главно бук и дъб, и расте поединично или на групи на земята в широколистни и смесени гори. В Европа плододава от юни до октомври, най-често през юли и август.",
+      "uses": "Негодна за ядене. Млякото и месото са изключително лютиви и пиперливи, затова не се събира за храна.",
+      "confusion": "Lactarius controversus има бяла шапка с розови или лилави петна и розово-охрени пластинки и расте с тополи и върби; негодна е за ядене. Хлебната млечница (Lactifluus volemus) има оранжевокафява шапка, меко мляко, от което пластинките покафеняват, и рибена миризма; тя е отлична ядлива гъба. Едрата миризливка (Infundibulicybe geotropa) има кремава до светлокафява фуниевидна шапка с малка централна гърбица, низбягващи пластинки и няма мляко; ядлива е с повишено внимание. Russula adusta отначало е бяла, но скоро става опушено кафява до черникава, няма мляко, а месото ѝ почервенява и после почернява; ядлива е с повишено внимание.",
+      "notes": "Бялата, суха, фуниевидна шапка, изключително гъстите тесни пластинки, обилното много лютиво бяло мляко, което при изсъхване най-много леко пожълтява, и растежът с бук и дъб заедно я определят. Близките роднини с кадифена шапка или с мляко, което изсъхва зеленикаво, изискват внимателна проверка. Повечето европейски находки са от юни до октомври, с връх през юли и август.",
+      "names": [],
+      "sourceUrls": [
+        "https://bg.wikipedia.org/wiki/%D0%9B%D1%8E%D1%82%D0%B8%D0%B2%D0%B0_%D0%BC%D0%BB%D0%B5%D1%87%D0%BD%D0%B8%D1%86%D0%B0",
+        "https://www.wikidata.org/wiki/Q1323824"
+      ],
+      "label": "лютива млечница"
+    },
+    "cs": {
+      "description": "Velký, zavalitý, celý bílý ryzec se suchým, matným kloboukem, který se brzy stává nálevkovitým. Lupeny jsou mimořádně husté a úzké a po poranění roní hojné bílé mléko velmi pálivé, peprné chuti. Roste na zemi s buky a duby v listnatých lesích. Patří k nejhojnějším bílým ryzcům evropských listnatých lesů.",
+      "cap": "Klobouk má průměr 6–16 cm, zpočátku je vyklenutý s podvinutým okrajem, později rozložený a hluboce vmáčklý až nálevkovitý. Povrch je suchý, matný a hladký, bílý až slonovinový nebo krémový a starší klobouky mívají okrové skvrny.",
+      "hymenium": "Lupeny jsou přirostlé až krátce sbíhavé, velmi husté a úzké, často vidličnatě větvené, bílé až krémové, později světle masové. Poraněné lupeny hnědavě skvrnitějí a roní hojné bílé mléko.",
+      "stipe": "Třeň je 3–9 cm dlouhý a 1–3 cm tlustý, bílý, tuhý a plný a k bázi se často zužuje.",
+      "flesh": "Dužnina je bílá, tvrdá a křehká a po rozříznutí pomalu nažloutle krémová. Mléko je hojné, bílé a velmi palčivé; zasycháním zůstává bělavé nebo nanejvýš slabě nažloutne.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou široce elipsoidní, zdobené jemnými bradavkami, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Je ektomykorhizním partnerem listnatých stromů, hlavně buků a dubů, a roste jednotlivě nebo ve skupinách na zemi v listnatých a smíšených lesích. V Evropě plodí od června do října, nejčastěji v červenci a srpnu.",
+      "uses": "Nejedlý. Mléko i dužnina jsou mimořádně palčivé a peprné, proto se k jídlu nesbírá.",
+      "confusion": "Ryzec osikový (Lactarius controversus) má bílý klobouk s narůžovělými nebo lilákovými skvrnami a narůžověle nahnědlé lupeny a roste s topoly a vrbami; je nejedlý. Ryzec syrovinka (Lactifluus volemus) má oranžově hnědý klobouk, mírné mléko, po kterém lupeny hnědnou, a rybí vůni; je to výborná jedlá houba. Strmělka veliká (Infundibulicybe geotropa) má krémový až plavý nálevkovitý klobouk s malým středovým hrbolem, sbíhavé lupeny a žádné mléko; je jedlá s opatrností. Holubinka osmahlá (Russula adusta) je zpočátku bílá, ale brzy kouřově hnědne až černá, nemá mléko a její dužnina červená a pak černá; je jedlá s opatrností.",
+      "notes": "Bílý, suchý, nálevkovitý klobouk, mimořádně husté úzké lupeny, hojné velmi palčivé bílé mléko, které zasycháním nanejvýš slabě nažloutne, a vazba na buky a duby ho spolu určují. Pečlivé ověření vyžadují blízcí příbuzní se sametovým kloboukem nebo s mlékem zasychajícím do zelena. Většina evropských nálezů pochází z období od června do října, s vrcholem v červenci a srpnu.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Ryzec_peprn%C3%BD",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "ryzec peprný"
+    },
+    "da": {
+      "description": "En stor, kraftig, helt hvid mælkehat med tør, mat hat, der snart bliver tragtformet. Lamellerne står yderst tæt og er smalle, og når den beskadiges, afgiver den rigelig hvid mælk med en meget skarp, peberagtig smag. Den vokser på jorden ved bøg og eg i løvskov. Den er en af de almindeligste hvide mælkehatte i europæiske løvskove.",
+      "cap": "Hatten er 6–16 cm bred, først hvælvet med indrullet rand, siden udbredt og dybt nedtrykt til tragtformet. Overfladen er tør, mat og glat, hvid til elfenbensfarvet eller cremefarvet, og ældre hatte har ofte okkerfarvede pletter.",
+      "hymenium": "Lamellerne er tilvoksede til kort nedløbende, meget tætte og smalle, ofte gaffeldelte, hvide til cremefarvede og senere blegt kødfarvede. Beskadigede lameller plettes brunlige og afgiver rigelig hvid mælk.",
+      "stipe": "Stokken er 3–9 cm lang og 1–3 cm tyk, hvid, fast og fyldt og bliver ofte smallere mod basis.",
+      "flesh": "Kødet er hvidt, hårdt og skørt og bliver ved snit langsomt blegt cremegult. Mælken er rigelig, hvid og meget skarp; når den tørrer, forbliver den hvidlig eller bliver højst svagt gullig.",
+      "sporePrint": "Sporepulveret er hvidt. Sporerne er bredt ellipsoide og ornamenterede med fine vorter, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Den er ektomykorrhizapartner for løvtræer, især bøg og eg, og vokser enkeltvis eller i grupper på jorden i løv- og blandskov. I Europa danner den frugtlegemer fra juni til oktober, oftest i juli og august.",
+      "uses": "Uspiselig. Mælken og kødet er yderst skarpe og peberagtige, så den indsamles ikke til spisning.",
+      "confusion": "Rosabladet mælkehat (Lactarius controversus) har hvid hat med rosa eller lilla pletter og rosa-okkerfarvede lameller og vokser ved poppel og pil; den er uspiselig. Spiselig mælkehat (Lactifluus volemus) har orangebrun hat, mild mælk, der gør lamellerne brune, og fiskeagtig lugt; den er en fremragende spisesvamp. Stor tragthat (Infundibulicybe geotropa) har en creme- til læderfarvet tragtformet hat med en lille central puckel, nedløbende lameller og ingen mælk; den er spiselig med forsigtighed. Sveden skørhat (Russula adusta) er først hvid, men bliver snart røgbrun til sortagtig, har ingen mælk, og kødet bliver rødligt og siden sort; den er spiselig med forsigtighed.",
+      "notes": "Den hvide, tørre, tragtformede hat, de yderst tætte smalle lameller, den rigelige, meget skarpe hvide mælk, der højst bliver svagt gullig ved tørring, og væksten ved bøg og eg kendetegner den tilsammen. Nære slægtninge med fløjlsagtig hat eller med mælk, der tørrer grønlig, kræver omhyggelig kontrol. De fleste europæiske fund ligger mellem juni og oktober, med et højdepunkt i juli og august.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "peber-mælkehat"
+    },
+    "de": {
+      "description": "Ein großer, gedrungener, ganz weißer Milchling mit trockenem, mattem Hut, der bald trichterförmig wird. Die Lamellen stehen äußerst gedrängt und sind schmal, und bei Verletzung tritt reichlich weiße Milch mit sehr scharfem, pfeffrigem Geschmack aus. Er wächst am Boden bei Buchen und Eichen in Laubwäldern. Er gehört zu den häufigsten weißen Milchlingen europäischer Laubwälder.",
+      "cap": "Der Hut misst 6–16 cm, ist anfangs gewölbt mit eingerolltem Rand, dann verflacht und tief niedergedrückt bis trichterförmig. Die Oberfläche ist trocken, matt und glatt, weiß bis elfenbeinfarben oder cremefarben, und ältere Hüte zeigen oft ockerfarbene Flecken.",
+      "hymenium": "Die Lamellen sind angewachsen bis kurz herablaufend, sehr gedrängt und schmal, oft gegabelt, weiß bis cremefarben und später blass fleischfarben. Verletzte Lamellen flecken bräunlich und geben reichlich weiße Milch ab.",
+      "stipe": "Der Stiel ist 3–9 cm lang und 1–3 cm dick, weiß, fest und voll und verjüngt sich oft zur Basis hin.",
+      "flesh": "Das Fleisch ist weiß, hart und brüchig und verfärbt sich im Schnitt langsam blass cremegelb. Die Milch ist reichlich, weiß und sehr scharf; beim Eintrocknen bleibt sie weißlich oder wird höchstens leicht gelblich.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind breit ellipsoid und mit feinen Warzen ornamentiert, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Er ist ein Ektomykorrhizapartner von Laubbäumen, vor allem von Buchen und Eichen, und wächst einzeln oder gesellig am Boden in Laub- und Mischwäldern. In Europa fruktifiziert er von Juni bis Oktober, am häufigsten im Juli und August.",
+      "uses": "Ungenießbar. Milch und Fleisch sind äußerst scharf und pfeffrig, daher wird er nicht zum Essen gesammelt.",
+      "confusion": "Der Rosascheckige Milchling (Lactarius controversus) hat einen weißen Hut mit rosa oder lila Flecken und rosa-ockerliche Lamellen und wächst bei Pappeln und Weiden; er ist ungenießbar. Der Brätling (Lactifluus volemus) hat einen orangebraunen Hut, milde Milch, die die Lamellen bräunt, und einen fischartigen Geruch; er ist ein ausgezeichneter Speisepilz. Der Mönchskopf (Infundibulicybe geotropa) hat einen creme- bis lederfarbenen, trichterförmigen Hut mit kleinem Buckel in der Mitte, herablaufende Lamellen und keine Milch; er ist mit Vorsicht essbar. Der Rauchbraune Schwärz-Täubling (Russula adusta) ist anfangs weiß, wird aber bald rauchbraun bis schwärzlich, hat keine Milch, und sein Fleisch rötet und schwärzt dann; er ist mit Vorsicht essbar.",
+      "notes": "Der weiße, trockene, trichterförmige Hut, die äußerst gedrängten schmalen Lamellen, die reichliche, sehr scharfe weiße Milch, die beim Eintrocknen höchstens leicht gelblich wird, und das Vorkommen bei Buchen und Eichen kennzeichnen ihn gemeinsam. Nahe Verwandte mit samtigem Hut oder mit grünlich eintrocknender Milch erfordern sorgfältige Prüfung. Die meisten europäischen Funde liegen zwischen Juni und Oktober, mit einem Höhepunkt im Juli und August.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Langstieliger_Pfeffer-Milchling",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "Langstieliger Pfeffer-Milchling"
+    },
+    "en": {
+      "description": "A large, stout, all-white milkcap with a dry, matt cap that soon becomes funnel-shaped. Its gills are extremely crowded and narrow, and when cut it releases abundant white milk with a very hot, peppery taste. It grows on the ground with beech and oak in broadleaved woods. It is one of the commonest white milkcaps of European deciduous woods.",
+      "cap": "The cap is 6–16 cm across, convex with an inrolled margin at first, then flattened and deeply depressed to funnel-shaped. Its surface is dry, matt and smooth, white to ivory or cream, and older caps often show ochre spots.",
+      "hymenium": "The gills are adnate to shortly decurrent, very crowded and narrow, often forked, white to cream and later pale flesh-coloured. Damaged gills stain brownish and exude abundant white milk.",
+      "stipe": "The stem is 3–9 cm long and 1–3 cm thick, white, firm and solid, and often tapers towards the base.",
+      "flesh": "The flesh is white, hard and brittle, and slowly turns pale cream-yellow when cut. The milk is abundant, white and very acrid; on drying it stays whitish or at most turns slightly yellowish.",
+      "sporePrint": "The spore print is white. The spores are broadly ellipsoid and ornamented with fine warts, 8–9.5 × 5.5–7 µm.",
+      "habitat": "It is an ectomycorrhizal partner of broadleaved trees, mainly beech and oak, and grows singly or in groups on the ground in deciduous and mixed woods. In Europe it fruits from June to October, most often in July and August.",
+      "uses": "Inedible. The milk and flesh are extremely acrid and peppery, so it is not collected for eating.",
+      "confusion": "Poplar milkcap (Lactarius controversus) has a white cap with pinkish or lilac spots and pinkish-buff gills, and grows with poplars and willows; it is inedible. Weeping milkcap (Lactifluus volemus) has an orange-brown cap, mild milk that browns the gills and a fishy smell; it is a choice edible species. Trooping Funnel (Infundibulicybe geotropa) has a cream to buff funnel-shaped cap with a small central umbo, decurrent gills and no milk; it is edible with caution. Winecork brittlegill (Russula adusta) is white at first but soon turns smoky brown to blackish, has no milk, and its flesh reddens and then blackens; it is edible with caution.",
+      "notes": "The white, dry, funnel-shaped cap, the extremely crowded narrow gills, the abundant very acrid white milk that at most turns slightly yellowish on drying, and growth with beech and oak together identify it. Close relatives with a velvety cap or with milk that dries greenish need careful checking. Most European records fall between June and October, with a peak in July and August.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=431774",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordId=431774",
+        "https://api.gbif.org/v1/species/7719797",
+        "https://www.catalogueoflife.org/data/taxon/9XZKZ",
+        "https://www.wikidata.org/wiki/Q1323824",
+        "https://www.inaturalist.org/taxa/351321",
+        "https://en.wikipedia.org/wiki/Lactifluus_piperatus",
+        "https://de.wikipedia.org/wiki/Langstieliger_Pfeffer-Milchling",
+        "https://cs.wikipedia.org/wiki/Ryzec_peprn%C3%BD",
+        "https://www.first-nature.com/fungi/lactarius-piperatus.php",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "white peppery milkcap"
+    },
+    "es": {
+      "description": "Un lactario grande, robusto y totalmente blanco, con el sombrero seco y mate que pronto se vuelve embudado. Las láminas son extremadamente apretadas y estrechas, y al dañarlo desprende abundante látex blanco de sabor muy acre y picante como la pimienta. Crece en el suelo con hayas y robles en bosques caducifolios. Es uno de los lactarios blancos más comunes de los bosques caducifolios europeos.",
+      "cap": "El sombrero mide 6–16 cm, al principio es convexo con el margen enrollado, después se aplana y se deprime profundamente hasta quedar embudado. La superficie es seca, mate y lisa, blanca a marfil o crema, y los sombreros viejos suelen mostrar manchas ocres.",
+      "hymenium": "Las láminas son adnatas a brevemente decurrentes, muy apretadas y estrechas, a menudo bifurcadas, blancas a crema y después de color carne pálido. Las láminas dañadas se manchan de pardo y exudan abundante látex blanco.",
+      "stipe": "El pie mide 3–9 cm de largo y 1–3 cm de grosor, es blanco, firme y macizo, y a menudo se estrecha hacia la base.",
+      "flesh": "La carne es blanca, dura y quebradiza, y al cortarla se vuelve lentamente amarillo crema pálido. El látex es abundante, blanco y muy acre; al secarse sigue blanquecino o como mucho amarillea ligeramente.",
+      "sporePrint": "La esporada es blanca. Las esporas son anchamente elipsoides y están ornamentadas con verrugas finas, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Es un simbionte ectomicorrícico de árboles caducifolios, sobre todo hayas y robles, y crece solitario o en grupos en el suelo de bosques caducifolios y mixtos. En Europa fructifica de junio a octubre, con más frecuencia en julio y agosto.",
+      "uses": "No comestible. El látex y la carne son extremadamente acres y picantes, por lo que no se recolecta para comer.",
+      "confusion": "El lactario blanco del chopo (Lactarius controversus) tiene el sombrero blanco con manchas rosadas o lilas y láminas rosado-anteadas, y crece con chopos y sauces; no es comestible. El lactario anaranjado (Lactifluus volemus) tiene el sombrero pardo anaranjado, látex suave que pardea las láminas y olor a pescado; es un comestible excelente. La cabeza de fraile (Infundibulicybe geotropa) tiene un sombrero embudado de color crema a ante con un pequeño mamelón central, láminas decurrentes y no tiene látex; es comestible con precaución. Russula adusta es blanca al principio pero pronto se vuelve pardo ahumado a negruzca, no tiene látex, y su carne enrojece y luego ennegrece; es comestible con precaución.",
+      "notes": "El sombrero blanco, seco y embudado, las láminas extremadamente apretadas y estrechas, el látex blanco abundante y muy acre que como mucho amarillea ligeramente al secarse, y el crecimiento con hayas y robles lo identifican en conjunto. Los parientes cercanos con sombrero aterciopelado o con látex que se seca verdoso requieren una comprobación cuidadosa. La mayoría de los registros europeos se sitúan entre junio y octubre, con un máximo en julio y agosto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "et": {
+      "description": "Suur, jässakas, täiesti valge riisikas kuiva, mati kübaraga, mis muutub peagi lehterjaks. Eoslehed on äärmiselt tihedad ja kitsad, ning vigastamisel eritub rohkelt valget piimmahla, mis maitseb väga teravalt ja pipraselt. Kasvab maas pöökide ja tammede juures lehtmetsades. See on üks Euroopa lehtmetsade sagedasemaid valgeid riisikaid.",
+      "cap": "Kübar on 6–16 cm lai, alguses kumer sissekeerdunud servaga, hiljem lame ja sügavalt lohkus kuni lehterjas. Pind on kuiv, matt ja sile, valge kuni elevandiluuvärvi või kreemikas, ning vanematel kübaratel on sageli ookrikaid laike.",
+      "hymenium": "Eoslehed on kinnitunud kuni lühidalt alanevad, väga tihedad ja kitsad, sageli harunevad, valged kuni kreemikad, hiljem kahvatu lihavärvi. Vigastatud eoslehed laiguvad pruunikaks ja eritavad rohkelt valget piimmahla.",
+      "stipe": "Jalg on 3–9 cm pikk ja 1–3 cm jäme, valge, tugev ja täidisega ning aheneb sageli aluse suunas.",
+      "flesh": "Viljaliha on valge, kõva ja rabe ning muutub lõikamisel aeglaselt kahvatult kreemikaskollaseks. Piimmahl on rohke, valge ja väga terav; kuivades jääb see valkjaks või muutub kõige rohkem kergelt kollakaks.",
+      "sporePrint": "Eoste jäljend on valge. Eosed on laialt ellipsoidsed ning kaetud peente tüügastega, 8–9,5 × 5,5–7 µm.",
+      "habitat": "See on lehtpuude, eriti pöögi ja tamme, ektomükoriisapartner ning kasvab üksikult või rühmiti maas lehtpuu- ja segametsades. Euroopas moodustab viljakehi juunist oktoobrini, kõige sagedamini juulis ja augustis.",
+      "uses": "Söögiks kõlbmatu. Piimmahl ja viljaliha on äärmiselt teravad ja piprased, seetõttu seda söögiks ei korjata.",
+      "confusion": "Roosa riisikas (Lactarius controversus) on valge kübaraga, millel on roosakad või lillakad laigud, ning roosakas-ookrikate eoslehtedega ja kasvab pappelite ja pajude juures; see on söögiks kõlbmatu. Kuldriisikas (Lactifluus volemus) on oranžikaspruuni kübaraga, mahe piimmahl pruunistab eoslehti ja tal on kalalõhn; see on suurepärane söögiseen. Sirge lehtrik (Infundibulicybe geotropa) on kreemika kuni nahkjaspruuni lehterja kübaraga, millel on väike keskne küür, alanevate eoslehtedega ja piimmahlata; see on ettevaatusega söödav. Mustjas pilvik (Russula adusta) on alguses valge, kuid muutub peagi suitsupruuniks kuni mustjaks, piimmahl puudub ning viljaliha punetab ja seejärel mustub; see on ettevaatusega söödav.",
+      "notes": "Valge, kuiv, lehterjas kübar, äärmiselt tihedad kitsad eoslehed, rohke ja väga terav valge piimmahl, mis kuivades muutub kõige rohkem kergelt kollakaks, ning kasvamine pöökide ja tammede juures iseloomustavad seda koos. Lähisugulased sametja kübaraga või rohekaks kuivava piimmahlaga vajavad hoolikat kontrollimist. Enamik Euroopa leide jääb juunist oktoobrini, tipuga juulis ja augustis.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Piparriisikas",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "piparriisikas"
+    },
+    "fa": {
+      "description": "قارچ شیری بزرگ، تنومند و کاملاً سفیدی با کلاهک خشک و مات که به‌زودی قیفی‌شکل می‌شود. تیغه‌هایش بسیار فشرده و باریک‌اند و هنگام آسیب‌دیدن شیرابهٔ سفید فراوانی با طعمی بسیار تند و فلفلی ترشح می‌کند. روی زمین همراه با راش و بلوط در جنگل‌های پهن‌برگ می‌روید. یکی از رایج‌ترین قارچ‌های شیری سفید در جنگل‌های خزان‌کنندهٔ اروپاست.",
+      "cap": "کلاهک ۶–۱۶ سانتی‌متر قطر دارد، ابتدا محدب با لبهٔ به‌داخل‌پیچیده است، سپس گسترده و عمیقاً فرورفته تا قیفی‌شکل می‌شود. سطح آن خشک، مات و صاف، سفید تا عاجی یا کرم است و کلاهک‌های مسن‌تر اغلب لکه‌های اُخرایی دارند.",
+      "hymenium": "تیغه‌ها چسبیده تا کمی پایین‌رونده، بسیار فشرده و باریک، اغلب دوشاخه، سفید تا کرم و بعدها به رنگ گوشتی کم‌رنگ‌اند. تیغه‌های آسیب‌دیده لکه‌های قهوه‌ای پیدا می‌کنند و شیرابهٔ سفید فراوانی ترشح می‌کنند.",
+      "stipe": "پایه ۳–۹ سانتی‌متر طول و ۱–۳ سانتی‌متر ضخامت دارد، سفید، سفت و توپر است و اغلب به‌سوی قاعده باریک می‌شود.",
+      "flesh": "گوشت سفید، سخت و شکننده است و در برش به‌آرامی زرد کرمی کم‌رنگ می‌شود. شیرابه فراوان، سفید و بسیار تند است؛ هنگام خشک‌شدن سفیدفام می‌ماند یا حداکثر اندکی زرد می‌شود.",
+      "sporePrint": "اثر هاگ سفید است. هاگ‌ها بیضوی پهن‌اند و با زگیل‌های ریز آراسته شده‌اند، ۸–۹٫۵ × ۵٫۵–۷ میکرومتر.",
+      "habitat": "شریک اکتومیکوریزی درختان پهن‌برگ، به‌ویژه راش و بلوط، است و به‌صورت تکی یا گروهی روی زمین در جنگل‌های پهن‌برگ و آمیخته می‌روید. در اروپا از ژوئن تا اکتبر، بیشتر در ژوئیه و اوت، اندام بارده تولید می‌کند.",
+      "uses": "خوراکی نیست. شیرابه و گوشت آن به‌شدت تند و فلفلی‌اند، بنابراین برای خوردن جمع‌آوری نمی‌شود.",
+      "confusion": "Lactarius controversus کلاهک سفید با لکه‌های صورتی یا یاسی و تیغه‌های صورتی‌ـ‌نخودی دارد و همراه با سپیدار و بید می‌روید؛ خوراکی نیست. Lactifluus volemus کلاهک قهوه‌ای‌ـ‌نارنجی، شیرابهٔ ملایمی که تیغه‌ها را قهوه‌ای می‌کند و بوی ماهی دارد؛ قارچ خوراکی بسیار عالی است. Infundibulicybe geotropa کلاهک قیفی کرم تا نخودی با برآمدگی کوچک مرکزی، تیغه‌های پایین‌رونده و بدون شیرابه دارد؛ با احتیاط خوراکی است. Russula adusta ابتدا سفید است ولی به‌زودی قهوه‌ای دودی تا سیاه‌فام می‌شود، شیرابه ندارد و گوشتش سرخ و سپس سیاه می‌شود؛ با احتیاط خوراکی است.",
+      "notes": "کلاهک سفید، خشک و قیفی‌شکل، تیغه‌های بسیار فشرده و باریک، شیرابهٔ سفید فراوان و بسیار تند که هنگام خشک‌شدن حداکثر اندکی زرد می‌شود، و رویش همراه با راش و بلوط با هم آن را شناسایی می‌کنند. خویشاوندان نزدیک با کلاهک مخملی یا شیرابه‌ای که سبزفام خشک می‌شود به بررسی دقیق نیاز دارند. بیشتر ثبت‌های اروپایی بین ژوئن و اکتبر است و اوج آن در ژوئیه و اوت است.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Suuri, tanakka, kokonaan valkoinen rousku, jonka kuiva, himmeä lakki muuttuu pian suppilomaiseksi. Heltat ovat erittäin tiheässä ja kapeita, ja vioittuessaan sienestä tihkuu runsaasti valkoista, hyvin kirpeää ja pippurista maitiaisnestettä. Se kasvaa maassa pyökkien ja tammien seurassa lehtimetsissä. Se on yksi Euroopan lehtimetsien yleisimmistä valkoisista rouskuista.",
+      "cap": "Lakki on 6–16 cm leveä, aluksi kupera ja reunaltaan sisäänkääntynyt, myöhemmin laakea ja syvästi painunut suppilomaiseksi. Pinta on kuiva, himmeä ja sileä, valkoinen–norsunluunvalkoinen tai kermanvärinen, ja vanhemmissa lakeissa on usein okranvärisiä täpliä.",
+      "hymenium": "Heltat ovat kiinnittyneitä tai lyhyesti jalalle laskeutuvia, hyvin tiheässä ja kapeita, usein haarautuvia, valkoisia–kermanvärisiä ja myöhemmin vaalean lihanvärisiä. Vioittuneet heltat tahraantuvat ruskehtaviksi ja tihkuvat runsaasti valkoista maitiaisnestettä.",
+      "stipe": "Jalka on 3–9 cm pitkä ja 1–3 cm paksu, valkoinen, kiinteä ja täyteinen ja kapenee usein tyveä kohti.",
+      "flesh": "Malto on valkoista, kovaa ja haurasta ja muuttuu leikattaessa hitaasti vaalean kermankeltaiseksi. Maitiaisneste on runsasta, valkoista ja hyvin kirpeää; kuivuessaan se pysyy vaaleana tai kellastuu korkeintaan hieman.",
+      "sporePrint": "Itiöjauhe on valkoinen. Itiöt ovat leveän ellipsoidisia ja hienojen nystyjen koristamia, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Se on lehtipuiden, etenkin pyökin ja tammen, ektomykorritsakumppani ja kasvaa yksittäin tai ryhminä maassa lehti- ja sekametsissä. Euroopassa se muodostaa itiöemiä kesäkuusta lokakuuhun, useimmiten heinä- ja elokuussa.",
+      "uses": "Syötäväksi kelpaamaton. Maitiaisneste ja malto ovat äärimmäisen kirpeitä ja pippurisia, joten sitä ei kerätä syötäväksi.",
+      "confusion": "Punatäplärousku (Lactarius controversus) on lakiltaan valkoinen, ja siinä on punertavia tai lilansävyisiä täpliä ja punertavan okranväriset heltat, ja se kasvaa poppelien ja pajujen seurassa; se ei kelpaa syötäväksi. Kultarousku (Lactifluus volemus) on lakiltaan oranssinruskea, sen mieto maitiaisneste ruskettaa heltat ja sillä on kalamainen haju; se on erinomainen ruokasieni. Isomalikka (Infundibulicybe geotropa) on lakiltaan kermanvärinen–nahanruskea ja suppilomainen, ja siinä on pieni keskikyhmy, jalalle laskeutuvat heltat eikä maitiaisnestettä; se on syötävä varauksin. Savuhapero (Russula adusta) on aluksi valkoinen mutta muuttuu pian savunruskeaksi–mustahkoksi, siinä ei ole maitiaisnestettä ja sen malto punertuu ja sitten mustuu; se on syötävä varauksin.",
+      "notes": "Valkoinen, kuiva, suppilomainen lakki, erittäin tiheät kapeat heltat, runsas, hyvin kirpeä valkoinen maitiaisneste, joka kuivuessaan kellastuu korkeintaan hieman, sekä kasvu pyökkien ja tammien seurassa tunnistavat sen yhdessä. Läheiset sukulaiset, joilla on samettinen lakki tai vihertäväksi kuivuva maitiaisneste, vaativat huolellisen tarkistuksen. Useimmat eurooppalaiset havainnot ajoittuvat kesäkuusta lokakuuhun, eniten heinä- ja elokuulle.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Pippurirousku",
+        "https://www.wikidata.org/wiki/Q1323824"
+      ],
+      "label": "pippurirousku"
+    },
+    "fr": {
+      "description": "Un grand lactaire trapu, entièrement blanc, au chapeau sec et mat qui devient vite infundibuliforme. Les lames sont extrêmement serrées et étroites, et à la blessure il libère un lait blanc abondant à la saveur très âcre et poivrée. Il pousse au sol avec les hêtres et les chênes dans les forêts de feuillus. C'est l'un des lactaires blancs les plus communs des forêts feuillues européennes.",
+      "cap": "Le chapeau mesure 6–16 cm, d'abord convexe à marge enroulée, puis étalé et profondément déprimé jusqu'à infundibuliforme. La surface est sèche, mate et lisse, blanche à ivoire ou crème, et les vieux chapeaux montrent souvent des taches ocre.",
+      "hymenium": "Les lames sont adnées à brièvement décurrentes, très serrées et étroites, souvent fourchues, blanches à crème puis pâle chair. Les lames blessées se tachent de brunâtre et exsudent un lait blanc abondant.",
+      "stipe": "Le pied mesure 3–9 cm de long et 1–3 cm d'épaisseur ; il est blanc, ferme et plein, et s'amincit souvent vers la base.",
+      "flesh": "La chair est blanche, dure et cassante, et devient lentement crème-jaune pâle à la coupe. Le lait est abondant, blanc et très âcre ; en séchant, il reste blanchâtre ou devient tout au plus légèrement jaunâtre.",
+      "sporePrint": "La sporée est blanche. Les spores sont largement ellipsoïdes et ornées de fines verrues, 8–9,5 × 5,5–7 µm.",
+      "habitat": "C'est un partenaire ectomycorhizien des feuillus, surtout du hêtre et du chêne, qui pousse isolé ou en groupes sur le sol des forêts de feuillus et mixtes. En Europe, il fructifie de juin à octobre, le plus souvent en juillet et en août.",
+      "uses": "Non comestible. Le lait et la chair sont extrêmement âcres et poivrés ; il n'est donc pas récolté pour être mangé.",
+      "confusion": "Le lactaire des peupliers (Lactarius controversus) a un chapeau blanc taché de rose ou de lilas et des lames rosé-chamois, et pousse avec les peupliers et les saules ; il n'est pas comestible. Le lactaire à lait abondant (Lactifluus volemus) a un chapeau brun orangé, un lait doux qui brunit les lames et une odeur de poisson ; c'est un excellent comestible. Le Tête-de-moine (Infundibulicybe geotropa) a un chapeau infundibuliforme crème à chamois avec un petit mamelon central, des lames décurrentes et pas de lait ; il est comestible avec prudence. La russule brûlée (Russula adusta) est d'abord blanche mais devient vite brun fumée à noirâtre, n'a pas de lait, et sa chair rougit puis noircit ; elle est comestible avec prudence.",
+      "notes": "Le chapeau blanc, sec et infundibuliforme, les lames extrêmement serrées et étroites, le lait blanc abondant et très âcre qui jaunit tout au plus légèrement en séchant, et la croissance avec les hêtres et les chênes l'identifient ensemble. Les proches parents à chapeau velouté ou à lait séchant verdâtre demandent une vérification attentive. La plupart des observations européennes se situent entre juin et octobre, avec un pic en juillet et en août.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "lactaire poivré"
+    },
+    "he": {
+      "description": "פטרייה חלבית גדולה, גוצה ולבנה כולה, בעלת כיפה יבשה ועמומה ההופכת עד מהרה למשפכית. הטרפים צפופים ביותר וצרים, ובפציעה היא מפרישה חלב לבן בשפע בעל טעם חריף מאוד ופלפלי. היא גדלה על הקרקע עם אשור ואלון ביערות נשירים. זו אחת הפטריות החלביות הלבנות הנפוצות ביותר ביערות הנשירים של אירופה.",
+      "cap": "הכיפה בקוטר 6–16 ס״מ, תחילה קמורה ושוליה מגולגלים פנימה, אחר כך שטוחה ושקועה עמוקות עד למשפכית. פני הכיפה יבשים, עמומים וחלקים, לבנים עד בצבע שנהב או קרם, ובכיפות מבוגרות מופיעים לעיתים קרובות כתמים בצבע אוכרה.",
+      "hymenium": "הטרפים מחוברים עד יורדים מעט, צפופים מאוד וצרים, לעיתים קרובות מתפצלים, לבנים עד קרם ובהמשך בצבע בשר חיוור. טרפים פגועים מוכתמים בחום ומפרישים חלב לבן בשפע.",
+      "stipe": "הרגל באורך 3–9 ס״מ ובעובי 1–3 ס״מ, לבנה, מוצקה ומלאה, ולעיתים קרובות מצטרה כלפי הבסיס.",
+      "flesh": "הבשר לבן, קשה ושביר, ובחתך הופך לאט לצהוב־קרם חיוור. החלב שופע, לבן וחריף מאוד; בהתייבשותו הוא נשאר לבנבן או לכל היותר מצהיב מעט.",
+      "sporePrint": "טביעת הנבגים לבנה. הנבגים אליפסואידיים רחבים ומעוטרים ביבלות עדינות, 8–9.5 × 5.5–7 מיקרומטר.",
+      "habitat": "זהו שותף אקטומיקוריזי של עצים נשירים, בעיקר אשור ואלון, והוא גדל בודד או בקבוצות על הקרקע ביערות נשירים ומעורבים. באירופה הוא מניב גופי פרי מיוני עד אוקטובר, לרוב ביולי ובאוגוסט.",
+      "uses": "אינה ראויה למאכל. החלב והבשר חריפים ופלפליים ביותר, ולכן אין אוספים אותה לאכילה.",
+      "confusion": "Lactarius controversus בעלת כיפה לבנה עם כתמים ורדרדים או לילכיים וטרפים ורודים־שזופים, והיא גדלה עם צפצפות וערבות; היא אינה ראויה למאכל. Lactifluus volemus בעלת כיפה חומה־כתומה, חלב עדין המשחים את הטרפים וריח דגים; זוהי פטריית מאכל מעולה. משפכנית גדולה (Infundibulicybe geotropa) בעלת כיפה משפכית בצבע קרם עד שזוף עם בליטה מרכזית קטנה, טרפים יורדים וללא חלב; היא ראויה למאכל בזהירות. Russula adusta לבנה תחילה אך עד מהרה הופכת לחומה מעושנת עד שחרחרה, אין לה חלב, ובשרה מאדים ואחר כך משחיר; היא ראויה למאכל בזהירות.",
+      "notes": "הכיפה הלבנה, היבשה והמשפכית, הטרפים הצפופים ביותר והצרים, החלב הלבן השופע והחריף מאוד שבהתייבשותו לכל היותר מצהיב מעט, והגדילה עם אשור ואלון מזהים אותה יחד. מינים קרובים בעלי כיפה קטיפתית או חלב המתייבש בגוון ירקרק דורשים בדיקה קפדנית. רוב התצפיות באירופה הן בין יוני לאוקטובר, עם שיא ביולי ובאוגוסט.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "एक बड़ा, गठीला, पूरी तरह सफ़ेद दूधिया कवक, जिसकी सूखी, मैट टोपी जल्दी ही कीप जैसी हो जाती है। इसके गलफड़े बेहद घने और सँकरे होते हैं, और चोट लगने पर यह भरपूर सफ़ेद दूध छोड़ता है, जिसका स्वाद बहुत तीखा और काली मिर्च जैसा होता है। यह चौड़ी पत्ती वाले जंगलों में बीच और ओक के साथ ज़मीन पर उगता है। यह यूरोप के पर्णपाती जंगलों के सबसे आम सफ़ेद दूधिया कवकों में से एक है।",
+      "cap": "टोपी 6–16 cm चौड़ी होती है, पहले उत्तल और किनारा भीतर मुड़ा हुआ, फिर फैली हुई और गहराई से धँसी हुई, कीप जैसी। सतह सूखी, मैट और चिकनी, सफ़ेद से हाथीदाँत या क्रीम रंग की होती है, और पुरानी टोपियों पर अक्सर गेरुए धब्बे दिखते हैं।",
+      "hymenium": "गलफड़े जुड़े हुए से थोड़े नीचे उतरते, बहुत घने और सँकरे, अक्सर दो शाखाओं में बँटे, सफ़ेद से क्रीम और बाद में हल्के मांस रंग के होते हैं। क्षतिग्रस्त गलफड़ों पर भूरे धब्बे पड़ जाते हैं और उनसे भरपूर सफ़ेद दूध निकलता है।",
+      "stipe": "डंठल 3–9 cm लंबा और 1–3 cm मोटा, सफ़ेद, सख़्त और ठोस होता है, और अक्सर आधार की ओर पतला होता जाता है।",
+      "flesh": "गूदा सफ़ेद, कठोर और भुरभुरा होता है और काटने पर धीरे-धीरे हल्का क्रीम-पीला हो जाता है। दूध भरपूर, सफ़ेद और बहुत तीखा होता है; सूखने पर यह सफ़ेद-सा ही रहता है या अधिक से अधिक हल्का पीला होता है।",
+      "sporePrint": "बीजाणु छाप सफ़ेद होती है। बीजाणु चौड़े दीर्घवृत्ताकार और महीन मस्सों से सजे होते हैं, 8–9.5 × 5.5–7 µm।",
+      "habitat": "यह चौड़ी पत्ती वाले पेड़ों, मुख्यतः बीच और ओक, का एक्टोमाइकोराइज़ल साथी है और पर्णपाती व मिश्रित जंगलों में ज़मीन पर अकेले या समूहों में उगता है। यूरोप में यह जून से अक्टूबर तक, सबसे अधिक जुलाई और अगस्त में फल देता है।",
+      "uses": "खाने योग्य नहीं। इसका दूध और गूदा बेहद तीखे और मिर्च जैसे होते हैं, इसलिए इसे खाने के लिए नहीं इकट्ठा किया जाता।",
+      "confusion": "Lactarius controversus की टोपी सफ़ेद होती है जिस पर गुलाबी या बैंगनी-से धब्बे होते हैं, गलफड़े गुलाबी-भूरापन लिए होते हैं, और यह पॉपलर व विलो के साथ उगता है; यह खाने योग्य नहीं है। Lactifluus volemus की टोपी नारंगी-भूरी होती है, इसका हल्के स्वाद वाला दूध गलफड़ों को भूरा कर देता है और इसमें मछली जैसी गंध होती है; यह एक उत्कृष्ट खाद्य कवक है। Infundibulicybe geotropa की टोपी क्रीम से हल्की भूरी, कीप जैसी होती है जिसके बीच में छोटा उभार होता है, गलफड़े नीचे उतरते होते हैं और दूध नहीं होता; यह सावधानी से खाने योग्य है। Russula adusta पहले सफ़ेद होता है पर जल्दी ही धुएँ जैसा भूरा से काला-सा हो जाता है, इसमें दूध नहीं होता, और इसका गूदा लाल होकर फिर काला हो जाता है; यह सावधानी से खाने योग्य है।",
+      "notes": "सफ़ेद, सूखी, कीप जैसी टोपी, बेहद घने सँकरे गलफड़े, भरपूर और बहुत तीखा सफ़ेद दूध जो सूखने पर अधिक से अधिक हल्का पीला होता है, और बीच व ओक के साथ उगना मिलकर इसकी पहचान कराते हैं। मखमली टोपी वाले या हरापन लिए सूखने वाले दूध वाले निकट संबंधियों की सावधानी से जाँच करनी चाहिए। यूरोप के अधिकांश अभिलेख जून से अक्टूबर के बीच के हैं, और चरम जुलाई व अगस्त में होता है।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Velika, zdepasta, posve bijela mliječnica suhog, mutnog šešira koji uskoro postaje ljevkast. Listići su iznimno gusti i uski, a pri ozljedi ispuštaju obilno bijelo mlijeko vrlo ljutog, paprenog okusa. Raste na tlu uz bukvu i hrast u listopadnim šumama. Jedna je od najčešćih bijelih mliječnica europskih listopadnih šuma.",
+      "cap": "Šešir je promjera 6–16 cm, u početku ispupčen s podvijenim rubom, poslije raširen i duboko udubljen do ljevkast. Površina je suha, mutna i glatka, bijela do bjelokosna ili krem, a stariji šeširi često imaju okeraste mrlje.",
+      "hymenium": "Listići su prirasli do kratko silazni, vrlo gusti i uski, često račvasti, bijeli do krem, poslije blijedo mesnati. Oštećeni listići smeđkasto pjegavo potamne i ispuštaju obilno bijelo mlijeko.",
+      "stipe": "Stručak je dug 3–9 cm i debeo 1–3 cm, bijel, čvrst i pun te se prema dnu često sužava.",
+      "flesh": "Meso je bijelo, tvrdo i krhko te nakon prerezivanja polako postaje blijedo krem-žućkasto. Mlijeko je obilno, bijelo i vrlo ljuto; sušenjem ostaje bjelkasto ili najviše malo požuti.",
+      "sporePrint": "Otisak spora je bijel. Spore su široko elipsoidne, ukrašene sitnim bradavicama, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Ektomikorizni je partner listopadnog drveća, ponajviše bukve i hrasta, i raste pojedinačno ili u skupinama na tlu u listopadnim i mješovitim šumama. U Europi plodi od lipnja do listopada, najčešće u srpnju i kolovozu.",
+      "uses": "Nejestiva. Mlijeko i meso iznimno su ljuti i papreni, pa se ne skuplja za jelo.",
+      "confusion": "Topolova mliječnica (Lactarius controversus) ima bijel šešir s ružičastim ili lila mrljama i ružičasto-žućkastosmeđe listiće te raste uz topole i vrbe; nejestiva je. Presnac (Lactifluus volemus) ima narančastosmeđ šešir, blago mlijeko od kojega listići posmeđe i miris na ribu; izvrsna je jestiva gljiva. Martinčica (Infundibulicybe geotropa) ima krem do žućkastosmeđ ljevkast šešir s malom središnjom grbicom, silazne listiće i nema mlijeka; jestiva je uz oprez. Russula adusta u početku je bijela, ali uskoro postaje dimastosmeđa do crnkasta, nema mlijeka, a meso joj pocrveni pa pocrni; jestiva je uz oprez.",
+      "notes": "Bijel, suh, ljevkast šešir, iznimno gusti uski listići, obilno, vrlo ljuto bijelo mlijeko koje sušenjem najviše malo požuti te rast uz bukvu i hrast zajedno je pouzdano određuju. Bliski srodnici baršunasta šešira ili s mlijekom koje se suši zelenkasto zahtijevaju pažljivu provjeru. Većina europskih nalaza je od lipnja do listopada, s vrhuncem u srpnju i kolovozu.",
+      "names": [],
+      "sourceUrls": [
+        "https://hr.wikipedia.org/wiki/Paprena_mlije%C4%8Dnica"
+      ],
+      "label": "paprena mliječnica"
+    },
+    "hu": {
+      "description": "Nagy, zömök, teljesen fehér tejelőgomba száraz, matt kalappal, amely hamar tölcséressé válik. Lemezei rendkívül sűrűk és keskenyek, sérüléskor bőséges fehér tejnedvet ereszt, amely nagyon csípős, borsos ízű. A talajon nő bükk és tölgy mellett lomberdőkben. Az európai lomberdők egyik leggyakoribb fehér tejelőgombája.",
+      "cap": "A kalap 6–16 cm átmérőjű, eleinte domború, begöngyölt szélű, később kiterül, és mélyen bemélyedő, tölcséres lesz. Felszíne száraz, matt és sima, fehér, elefántcsontszínű vagy krémszínű, az idősebb kalapokon gyakran okkeres foltok láthatók.",
+      "hymenium": "A lemezek tönkhöz nőttek vagy röviden lefutók, nagyon sűrűk és keskenyek, gyakran villásan elágazók, fehérek vagy krémszínűek, később halvány hússzínűek. A sérült lemezek barnásan foltosodnak, és bőséges fehér tejnedvet eresztenek.",
+      "stipe": "A tönk 3–9 cm hosszú és 1–3 cm vastag, fehér, kemény és tömör, a töve felé gyakran elvékonyodik.",
+      "flesh": "A hús fehér, kemény és törékeny, vágáskor lassan halvány krémsárgás lesz. A tejnedv bőséges, fehér és nagyon csípős; beszáradva fehéres marad, vagy legfeljebb kissé sárgul.",
+      "sporePrint": "A spórapor fehér. A spórák szélesen ellipszoidok, finom szemölcsökkel díszítettek, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Lombos fák, főként a bükk és a tölgy ektomikorrhizás partnere, egyesével vagy csoportosan nő a talajon lombos és elegyes erdőkben. Európában júniustól októberig terem, leggyakrabban júliusban és augusztusban.",
+      "uses": "Nem ehető. Tejnedve és húsa rendkívül csípős és borsos, ezért étkezésre nem gyűjtik.",
+      "confusion": "A rózsáslemezű tejelőgomba (Lactarius controversus) kalapja fehér, rózsás vagy lilás foltokkal, lemezei rózsás-okkeresek, és nyárfák és füzek alatt nő; nem ehető. A kenyérgomba (Lactifluus volemus) kalapja narancsbarna, enyhe tejnedvétől a lemezek megbarnulnak, és halszagú; kiváló ehető gomba. Az óriás tölcsérgomba (Infundibulicybe geotropa) kalapja krémszínű vagy bőrszínű, tölcséres, kis középső púppal, lemezei lefutók, és nincs tejnedve; óvatosan ehető. A sötétedő galambgomba (Russula adusta) eleinte fehér, de hamar füstbarnává vagy feketéssé válik, nincs tejnedve, húsa pedig pirosodik, majd megfeketedik; óvatosan ehető.",
+      "notes": "A fehér, száraz, tölcséres kalap, a rendkívül sűrű, keskeny lemezek, a bőséges, nagyon csípős fehér tejnedv, amely beszáradva legfeljebb kissé sárgul, valamint a bükk és tölgy melletti előfordulás együtt azonosítja. A bársonyos kalapú vagy zöldesen beszáradó tejnedvű közeli rokonok gondos ellenőrzést igényelnek. Az európai előfordulások többsége júniustól októberig esik, a csúcs júliusban és augusztusban van.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/Feh%C3%A9rtej%C5%B1_keser%C5%B1gomba",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "fehértejű keserűgomba"
+    },
+    "id": {
+      "description": "Jamur susu yang besar, kekar, dan seluruhnya putih, dengan tudung kering dan kusam yang segera berbentuk corong. Bilahnya sangat rapat dan sempit, dan bila terluka mengeluarkan getah susu putih yang melimpah dengan rasa sangat pedas seperti lada. Tumbuh di tanah bersama pohon beech dan ek di hutan berdaun lebar. Ini salah satu jamur susu putih paling umum di hutan gugur Eropa.",
+      "cap": "Tudung berdiameter 6–16 cm, mula-mula cembung dengan tepi tergulung ke dalam, kemudian mendatar dan cekung dalam hingga berbentuk corong. Permukaannya kering, kusam, dan halus, putih hingga gading atau krem, dan tudung yang tua sering berbercak oker.",
+      "hymenium": "Bilah melekat hingga sedikit menurun, sangat rapat dan sempit, sering bercabang, putih hingga krem dan kemudian berwarna daging pucat. Bilah yang rusak berbercak kecokelatan dan mengeluarkan getah susu putih yang melimpah.",
+      "stipe": "Tangkai panjangnya 3–9 cm dan tebalnya 1–3 cm, putih, keras, dan padat, serta sering meruncing ke arah pangkal.",
+      "flesh": "Dagingnya putih, keras, dan rapuh, dan bila dipotong perlahan menjadi kuning krem pucat. Getah susunya melimpah, putih, dan sangat pedas; saat mengering tetap keputihan atau paling banyak sedikit menguning.",
+      "sporePrint": "Cetak sporanya putih. Sporanya elipsoid lebar dan berornamen kutil halus, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Jamur ini merupakan mitra ektomikoriza pohon berdaun lebar, terutama beech dan ek, dan tumbuh soliter atau berkelompok di tanah di hutan gugur dan hutan campuran. Di Eropa jamur ini berbuah dari Juni hingga Oktober, paling sering pada Juli dan Agustus.",
+      "uses": "Tidak dapat dimakan. Getah susu dan dagingnya sangat pedas seperti lada, sehingga tidak dikumpulkan untuk dimakan.",
+      "confusion": "Lactarius controversus bertudung putih dengan bercak merah muda atau ungu muda dan bilah merah muda kekuningan, serta tumbuh bersama poplar dan dedalu; jamur ini tidak dapat dimakan. Lactifluus volemus bertudung cokelat jingga, bergetah susu lembut yang membuat bilah menjadi cokelat, dan berbau amis; jamur ini merupakan jamur pangan yang sangat baik. Infundibulicybe geotropa bertudung corong berwarna krem hingga cokelat muda dengan tonjolan kecil di tengah, bilah menurun, dan tidak bergetah susu; jamur ini dapat dimakan dengan hati-hati. Russula adusta mula-mula putih tetapi segera menjadi cokelat asap hingga kehitaman, tidak bergetah susu, dan dagingnya memerah lalu menghitam; jamur ini dapat dimakan dengan hati-hati.",
+      "notes": "Tudung putih yang kering dan berbentuk corong, bilah sempit yang sangat rapat, getah susu putih melimpah yang sangat pedas dan paling banyak sedikit menguning saat mengering, serta tumbuhnya bersama beech dan ek bersama-sama mengenalinya. Kerabat dekat bertudung seperti beludru atau bergetah susu yang mengering kehijauan perlu diperiksa dengan cermat. Sebagian besar catatan Eropa berada antara Juni dan Oktober, dengan puncak pada Juli dan Agustus.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un lattario grande, tozzo e interamente bianco, con cappello asciutto e opaco che diventa presto imbutiforme. Le lamelle sono estremamente fitte e strette e, se ferito, emette abbondante latice bianco dal sapore molto acre e pepato. Cresce al suolo con faggi e querce nei boschi di latifoglie. È uno dei lattari bianchi più comuni dei boschi decidui europei.",
+      "cap": "Il cappello misura 6–16 cm, dapprima convesso con margine involuto, poi spianato e profondamente depresso fino a imbutiforme. La superficie è asciutta, opaca e liscia, da bianca ad avorio o crema, e i cappelli vecchi mostrano spesso macchie ocra.",
+      "hymenium": "Le lamelle sono adnate o brevemente decorrenti, molto fitte e strette, spesso forcate, da bianche a crema e poi color carne pallido. Le lamelle ferite si macchiano di brunastro ed essudano abbondante latice bianco.",
+      "stipe": "Il gambo è lungo 3–9 cm e spesso 1–3 cm, bianco, sodo e pieno, e spesso si assottiglia verso la base.",
+      "flesh": "La carne è bianca, dura e fragile e al taglio diventa lentamente giallo crema pallido. Il latice è abbondante, bianco e molto acre; seccando resta biancastro o al massimo ingiallisce leggermente.",
+      "sporePrint": "La sporata è bianca. Le spore sono largamente ellissoidi e ornate di fini verruche, 8–9,5 × 5,5–7 µm.",
+      "habitat": "È un partner ectomicorrizico delle latifoglie, soprattutto faggi e querce, e cresce isolato o in gruppi al suolo nei boschi di latifoglie e misti. In Europa fruttifica da giugno a ottobre, più spesso in luglio e agosto.",
+      "uses": "Non commestibile. Il latice e la carne sono estremamente acri e pepati, perciò non viene raccolto per essere mangiato.",
+      "confusion": "Lactarius controversus ha cappello bianco con macchie rosate o lilla e lamelle rosa-camoscio, e cresce con pioppi e salici; non è commestibile. Il lattario volgare (Lactifluus volemus) ha cappello bruno-arancio, latice dolce che fa imbrunire le lamelle e odore di pesce; è un ottimo commestibile. Il sementino (Infundibulicybe geotropa) ha cappello imbutiforme da crema a camoscio con un piccolo umbone centrale, lamelle decorrenti e niente latice; è commestibile con cautela. Russula adusta è dapprima bianca ma diventa presto bruno fumo fino a nerastra, non ha latice, e la sua carne arrossa e poi annerisce; è commestibile con cautela.",
+      "notes": "Il cappello bianco, asciutto e imbutiforme, le lamelle estremamente fitte e strette, l'abbondante latice bianco molto acre che seccando al massimo ingiallisce leggermente e la crescita con faggi e querce lo identificano insieme. I parenti stretti con cappello vellutato o con latice che secca verdastro richiedono un controllo accurato. La maggior parte delle segnalazioni europee cade tra giugno e ottobre, con un picco in luglio e agosto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ja": {
+      "description": "大型でずんぐりした全体が白いチチタケの仲間で、乾いたつや消しの傘はやがて漏斗形になる。ひだはきわめて密で幅が狭く、傷つけると非常に辛いコショウのような味の白い乳液を多量に出す。広葉樹林のブナやナラ類とともに地上に生える。ヨーロッパの落葉樹林で最も普通な白い乳液を出すきのこの一つである。",
+      "cap": "傘は径6–16 cm、はじめ縁が内側に巻いた饅頭形で、のち平らに開き、深くくぼんで漏斗形になる。表面は乾いてつやがなく平滑で、白色から象牙色またはクリーム色、古い傘にはしばしば黄土色のしみが出る。",
+      "hymenium": "ひだは直生から短く垂生し、非常に密で幅が狭く、しばしば二又に分かれ、白色からクリーム色、のち淡い肉色になる。傷ついたひだは褐色のしみを生じ、白い乳液を多量に出す。",
+      "stipe": "柄は長さ3–9 cm、太さ1–3 cmで、白色、硬く中実で、しばしば基部に向かって細くなる。",
+      "flesh": "肉は白色で硬くもろく、切るとゆっくり淡いクリーム黄色になる。乳液は多量で白く非常に辛い。乾くと白っぽいままか、せいぜいわずかに黄色みを帯びる程度である。",
+      "sporePrint": "胞子紋は白色。胞子は広楕円形で、細かいいぼで装飾され、8–9.5 × 5.5–7 µm。",
+      "habitat": "広葉樹、主にブナとナラ類と外生菌根をつくり、落葉樹林や混交林の地上に単生または群生する。ヨーロッパでは6月から10月に発生し、7月と8月に最も多い。",
+      "uses": "食不適。乳液と肉はきわめて辛くコショウのようなので、食用には採られない。",
+      "confusion": "ケショウシロハツ (Lactarius controversus) は白い傘に淡紅色や藤色のしみがあり、ひだは淡紅褐色で、ポプラやヤナギの下に生える。食不適である。チチタケ (Lactifluus volemus) は傘が橙褐色で、乳液は辛くなくひだを褐色に変え、魚のようなにおいがある。優れた食用きのこである。オオイヌシメジ (Infundibulicybe geotropa) はクリーム色から淡黄褐色の漏斗形の傘の中央に小さな突起があり、ひだは垂生し、乳液を出さない。注意して食べられる。コゲイロハツタケ (Russula adusta) ははじめ白いがすぐに煙褐色から黒っぽくなり、乳液を出さず、肉は赤くなったのち黒くなる。注意して食べられる。",
+      "notes": "白く乾いた漏斗形の傘、きわめて密で狭いひだ、乾いてもせいぜいわずかに黄色みを帯びる程度の多量で非常に辛い白い乳液、そしてブナやナラ類とともに生えることを合わせて同定できる。ビロード状の傘をもつ近縁種や、乳液が乾くと緑色を帯びる近縁種は慎重な確認が必要である。ヨーロッパの記録の大半は6月から10月で、7月と8月にピークがある。",
+      "names": [],
+      "sourceUrls": [
+        "https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%81%E3%82%AB%E3%83%96%E3%83%AA",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "ツチカブリ"
+    },
+    "ko": {
+      "description": "크고 땅딸막하며 전체가 흰 젖버섯류로, 마르고 광택 없는 갓은 곧 깔때기 모양이 된다. 주름살은 매우 촘촘하고 좁으며, 상처가 나면 아주 맵고 후추 같은 맛의 흰 유액을 많이 낸다. 활엽수림에서 너도밤나무와 참나무류와 함께 땅 위에 난다. 유럽 낙엽수림에서 가장 흔한 흰 젖버섯류 가운데 하나이다.",
+      "cap": "갓은 지름 6–16 cm로, 처음에는 가장자리가 안으로 말린 둥근 산 모양이다가 나중에 편평해지고 깊게 오목해져 깔때기 모양이 된다. 표면은 마르고 광택이 없으며 매끄럽고, 흰색에서 상아색 또는 크림색이며, 오래된 갓에는 흔히 황토색 얼룩이 생긴다.",
+      "hymenium": "주름살은 바른주름살에서 짧은 내린주름살이며, 매우 촘촘하고 좁고, 흔히 두 갈래로 갈라지며, 흰색에서 크림색이었다가 나중에 연한 살색이 된다. 상처 난 주름살은 갈색 얼룩이 생기고 흰 유액을 많이 낸다.",
+      "stipe": "자루는 길이 3–9 cm, 굵기 1–3 cm이며, 흰색이고 단단하며 속이 차 있고, 흔히 밑동 쪽으로 가늘어진다.",
+      "flesh": "살은 희고 단단하며 부서지기 쉽고, 자르면 천천히 연한 크림빛 노란색이 된다. 유액은 많고 희며 매우 맵다. 마르면 희끄무레한 채로 남거나 기껏해야 약간 노래진다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 넓은 타원형이며 가는 사마귀 모양 돌기로 장식되어 있고, 크기는 8–9.5 × 5.5–7 µm이다.",
+      "habitat": "활엽수, 주로 너도밤나무와 참나무류와 외생균근을 이루며, 낙엽수림과 혼합림의 땅 위에 홀로 또는 무리 지어 난다. 유럽에서는 6월부터 10월까지 발생하며, 7월과 8월에 가장 많다.",
+      "uses": "식용 부적합. 유액과 살이 매우 맵고 후추 같아서 식용으로 채취하지 않는다.",
+      "confusion": "Lactarius controversus는 흰 갓에 분홍색 또는 연보라색 얼룩이 있고 주름살은 분홍빛 담황색이며, 포플러와 버드나무 아래에 난다. 식용 부적합이다. 배젖버섯 (Lactifluus volemus)은 갓이 주황갈색이고, 순한 유액이 주름살을 갈색으로 만들며, 생선 냄새가 난다. 훌륭한 식용버섯이다. 굽다리깔때기버섯 (Infundibulicybe geotropa)은 크림색에서 담황갈색의 깔때기 모양 갓 가운데에 작은 돌기가 있고, 주름살은 내린주름살이며 유액이 없다. 주의하여 먹을 수 있다. Russula adusta는 처음에는 희지만 곧 연기 같은 갈색에서 거무스름하게 변하고, 유액이 없으며, 살은 붉어졌다가 검게 변한다. 주의하여 먹을 수 있다.",
+      "notes": "희고 마른 깔때기 모양의 갓, 매우 촘촘하고 좁은 주름살, 마르면 기껏해야 약간 노래지는 많고 매우 매운 흰 유액, 그리고 너도밤나무와 참나무류와 함께 나는 점을 종합하면 동정할 수 있다. 벨벳 같은 갓을 가진 근연종이나 유액이 마르면 녹색을 띠는 근연종은 주의 깊게 확인해야 한다. 유럽 기록의 대부분은 6월에서 10월 사이이며, 7월과 8월에 정점을 이룬다.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "lt": {
+      "description": "Didelis, kresnas, visiškai baltas piengrybis sausa, matine kepurėle, kuri greitai tampa piltuvo formos. Lakšteliai labai tankūs ir siauri, o pažeistas jis išskiria gausų baltą, labai aštraus, pipiriško skonio pieną. Auga ant žemės prie bukų ir ąžuolų lapuočių miškuose. Tai vienas dažniausių baltų piengrybių Europos lapuočių miškuose.",
+      "cap": "Kepurėlė 6–16 cm skersmens, iš pradžių išgaubta, užlenktu kraštu, vėliau išsiplokščia ir giliai įdumba iki piltuvo formos. Paviršius sausas, matinis ir lygus, baltas iki dramblio kaulo spalvos ar kreminis, o senesnės kepurėlės dažnai su ochrinėmis dėmėmis.",
+      "hymenium": "Lakšteliai prisitvirtinę iki trumpai nusileidžiančių, labai tankūs ir siauri, dažnai šakoti, balti iki kreminių, vėliau blyškiai kūno spalvos. Pažeisti lakšteliai rusvai dėmėjasi ir išskiria gausų baltą pieną.",
+      "stipe": "Kotas 3–9 cm ilgio ir 1–3 cm storio, baltas, tvirtas ir pilnaviduris, link pagrindo dažnai siaurėja.",
+      "flesh": "Trama balta, kieta ir trapi, perpjauta pamažu tampa blyškiai kreminiai gelsva. Pienas gausus, baltas ir labai aštrus; džiūdamas lieka balsvas arba daugiausia šiek tiek pagelsta.",
+      "sporePrint": "Sporų atspaudas baltas. Sporos plačiai elipsoidinės, papuoštos smulkiomis karpelėmis, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Tai lapuočių, ypač bukų ir ąžuolų, ektomikorizės partneris, augantis pavieniui arba grupėmis ant žemės lapuočių ir mišriuose miškuose. Europoje vaisiakūnius veda nuo birželio iki spalio, dažniausiai liepą ir rugpjūtį.",
+      "uses": "Nevalgomas. Pienas ir trama itin aštrūs ir pipiriški, todėl jis valgymui nerenkamas.",
+      "confusion": "Drebulyninis piengrybis (Lactarius controversus) turi baltą kepurėlę su rausvomis ar alyvinėmis dėmėmis ir rausvai gelsvus lakštelius, auga prie tuopų ir gluosnių; jis nevalgomas. Piengrybis jautakis (Lactifluus volemus) turi oranžiškai rudą kepurėlę, švelnų pieną, nuo kurio lakšteliai paruduoja, ir žuvies kvapą; tai puikus valgomasis grybas. Stambioji taurena (Infundibulicybe geotropa) turi kreminę iki gelsvai rusvos piltuvo formos kepurėlę su nedideliu centriniu gumburėliu, nusileidžiančius lakštelius ir neturi pieno; ji valgoma atsargiai. Juodmėsė ūmėdė (Russula adusta) iš pradžių balta, bet greitai tampa dūmų rudumo iki juosvos, neturi pieno, o jos trama parausta, paskui pajuoduoja; ji valgoma atsargiai.",
+      "notes": "Balta, sausa, piltuvo formos kepurėlė, itin tankūs siauri lakšteliai, gausus labai aštrus baltas pienas, džiūdamas daugiausia šiek tiek pagelstantis, ir augimas prie bukų bei ąžuolų kartu jį apibūdina. Artimi giminaičiai aksominėmis kepurėlėmis arba su žalsvai džiūstančiu pienu reikalauja atidaus patikrinimo. Dauguma Europos radinių yra nuo birželio iki spalio, daugiausia liepą ir rugpjūtį.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://lt.wikipedia.org/wiki/Piengrybis_gr%C5%ABzdas"
+      ],
+      "label": "piengrybis grūzdas"
+    },
+    "lv": {
+      "description": "Liela, drukna, pilnīgi balta krimilde ar sausu, matētu cepurīti, kas drīz kļūst piltuvveida. Lapiņas ir ārkārtīgi biezas un šauras, un, savainota, tā izdala bagātīgu baltu pienu ar ļoti asu, piparainu garšu. Aug uz zemes pie dižskābaržiem un ozoliem lapu koku mežos. Tā ir viena no biežākajām baltajām krimildēm Eiropas lapu koku mežos.",
+      "cap": "Cepurīte ir 6–16 cm plata, sākumā izliekta ar ieritinātu malu, vēlāk izplesta un dziļi iedobta līdz piltuvveida. Virsma ir sausa, matēta un gluda, balta līdz ziloņkaula krāsas vai krēmkrāsas, un vecākām cepurītēm bieži ir okerkrāsas plankumi.",
+      "hymenium": "Lapiņas ir pieaugušas līdz īsi nolaidenas, ļoti biezas un šauras, bieži dakšveidīgi zarotas, baltas līdz krēmkrāsas, vēlāk gaiši miesas krāsas. Savainotas lapiņas kļūst brūngani plankumainas un izdala bagātīgu baltu pienu.",
+      "stipe": "Kātiņš ir 3–9 cm garš un 1–3 cm resns, balts, ciets un pilns, un uz pamatnes pusi bieži sašaurinās.",
+      "flesh": "Mīkstums ir balts, ciets un trausls, un griezumā lēnām kļūst gaiši krēmīgi dzeltenīgs. Piens ir bagātīgs, balts un ļoti ass; žūstot tas paliek bālgans vai augstākais nedaudz dzeltē.",
+      "sporePrint": "Sporu nospiedums ir balts. Sporas ir plati elipsoidālas, rotātas ar sīkām kārpiņām, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Tā ir lapu koku, galvenokārt dižskābaržu un ozolu, ektomikorizas partnere un aug pa vienai vai grupās uz zemes lapu koku un jauktos mežos. Eiropā augļķermeņus veido no jūnija līdz oktobrim, visbiežāk jūlijā un augustā.",
+      "uses": "Neēdama. Piens un mīkstums ir ārkārtīgi asi un piparaini, tāpēc to ēšanai nevāc.",
+      "confusion": "Apšu pienaine (Lactarius controversus) ir ar baltu cepurīti ar sārtiem vai lillā plankumiem un sārti iedzeltenām lapiņām, aug pie papelēm un vītoliem; tā ir neēdama. Saldā krimilde (Lactifluus volemus) ir ar oranžbrūnu cepurīti, maigu pienu, no kura lapiņas kļūst brūnas, un zivju smaržu; tā ir izcila ēdama sēne. Dzeltenpelēkā piltuvene (Infundibulicybe geotropa) ir ar krēmkrāsas līdz iedzeltenbrūnu piltuvveida cepurīti ar nelielu centrālu paugurīti, nolaidenām lapiņām un bez piena; tā ir ēdama piesardzīgi. Tumšā bērzlape (Russula adusta) sākumā ir balta, bet drīz kļūst dūmu brūna līdz melnīga, tai nav piena, un tās mīkstums kļūst sarkanīgs un pēc tam melns; tā ir ēdama piesardzīgi.",
+      "notes": "Balta, sausa, piltuvveida cepurīte, ārkārtīgi biezas šauras lapiņas, bagātīgs, ļoti ass balts piens, kas žūstot augstākais nedaudz dzeltē, un augšana pie dižskābaržiem un ozoliem to kopā atpazīst. Tuvi radinieki ar samtainu cepurīti vai ar pienu, kas žūstot kļūst zaļgans, prasa rūpīgu pārbaudi. Lielākā daļa Eiropas atradumu ir no jūnija līdz oktobrim, ar maksimumu jūlijā un augustā.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+        "https://lv.wikipedia.org/wiki/Piparu_krimilde"
+      ],
+      "label": "piparu krimilde"
+    },
+    "nl": {
+      "description": "Een grote, gedrongen, geheel witte melkzwam met een droge, matte hoed die al snel trechtervormig wordt. De plaatjes staan uiterst dicht en zijn smal, en bij beschadiging komt overvloedig witte melk vrij met een zeer scherpe, peperachtige smaak. Hij groeit op de grond bij beuk en eik in loofbossen. Hij is een van de algemeenste witte melkzwammen van Europese loofbossen.",
+      "cap": "De hoed is 6–16 cm breed, eerst gewelfd met een ingerolde rand, daarna afgeplat en diep ingedeukt tot trechtervormig. Het oppervlak is droog, mat en glad, wit tot ivoorkleurig of crème, en oudere hoeden vertonen vaak okerkleurige vlekken.",
+      "hymenium": "De plaatjes zijn aangehecht tot kort aflopend, zeer dicht en smal, vaak gevorkt, wit tot crème en later bleek vleeskleurig. Beschadigde plaatjes vlekken bruinachtig en geven overvloedig witte melk af.",
+      "stipe": "De steel is 3–9 cm lang en 1–3 cm dik, wit, stevig en vol, en versmalt vaak naar de voet.",
+      "flesh": "Het vlees is wit, hard en broos en verkleurt bij doorsnijden langzaam bleek crèmegeel. De melk is overvloedig, wit en zeer scherp; bij opdrogen blijft ze witachtig of wordt ze hoogstens licht geelachtig.",
+      "sporePrint": "De sporenprint is wit. De sporen zijn breed ellipsoïde en versierd met fijne wratjes, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Hij is een ectomycorrhizapartner van loofbomen, vooral beuk en eik, en groeit alleen of in groepen op de grond in loof- en gemengde bossen. In Europa vormt hij vruchtlichamen van juni tot oktober, het vaakst in juli en augustus.",
+      "uses": "Oneetbaar. De melk en het vlees zijn uiterst scherp en peperig, daarom wordt hij niet voor consumptie verzameld.",
+      "confusion": "Populiermelkzwam (Lactarius controversus) heeft een witte hoed met roze of lila vlekken en roze-okerachtige plaatjes en groeit bij populieren en wilgen; hij is oneetbaar. Vissige melkzwam (Lactifluus volemus) heeft een oranjebruine hoed, milde melk waardoor de plaatjes bruin worden en een visgeur; hij is een uitstekende eetbare soort. Grote trechterzwam (Infundibulicybe geotropa) heeft een crème- tot leerkleurige trechtervormige hoed met een kleine centrale bult, aflopende plaatjes en geen melk; hij is eetbaar met voorzichtigheid. Rookrussula (Russula adusta) is eerst wit maar wordt al snel rookbruin tot zwartachtig, heeft geen melk, en het vlees kleurt rood en daarna zwart; hij is eetbaar met voorzichtigheid.",
+      "notes": "De witte, droge, trechtervormige hoed, de uiterst dichte smalle plaatjes, de overvloedige, zeer scherpe witte melk die bij opdrogen hoogstens licht geelachtig wordt, en de groei bij beuk en eik kenmerken hem samen. Nauwe verwanten met een fluwelige hoed of met melk die groenachtig opdroogt vragen zorgvuldige controle. De meeste Europese waarnemingen vallen tussen juni en oktober, met een piek in juli en augustus.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "Gepeperde melkzwam"
+    },
+    "no": {
+      "description": "En stor, kraftig, helt hvit riske med tørr, matt hatt som snart blir traktformet. Skivene står svært tett og er smale, og ved skade gir den rikelig hvit melk med svært skarp, pepperaktig smak. Den vokser på bakken ved bøk og eik i løvskog. Den er en av de vanligste hvite riskene i europeiske løvskoger.",
+      "cap": "Hatten er 6–16 cm bred, først hvelvet med innrullet kant, siden utbredt og dypt nedtrykt til traktformet. Overflaten er tørr, matt og glatt, hvit til elfenbensfarget eller kremfarget, og eldre hatter har ofte okerfargede flekker.",
+      "hymenium": "Skivene er tilvokste til kort nedløpende, svært tette og smale, ofte gaffeldelte, hvite til kremfargede og senere blekt kjøttfargede. Skadde skiver flekkes brunlige og gir rikelig hvit melk.",
+      "stipe": "Stilken er 3–9 cm lang og 1–3 cm tykk, hvit, fast og fylt og smalner ofte av mot basis.",
+      "flesh": "Kjøttet er hvitt, hardt og sprøtt og blir i snitt langsomt blekt kremgult. Melken er rikelig, hvit og svært skarp; når den tørker, forblir den hvitaktig eller blir høyst svakt gulaktig.",
+      "sporePrint": "Sporefargen er hvit. Sporene er bredt ellipsoide og ornamentert med fine vorter, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Den er ektomykorrhizapartner for løvtrær, særlig bøk og eik, og vokser enkeltvis eller i grupper på bakken i løv- og blandingsskog. I Europa danner den fruktlegemer fra juni til oktober, oftest i juli og august.",
+      "uses": "Uspiselig. Melken og kjøttet er svært skarpe og pepperaktige, så den sankes ikke til mat.",
+      "confusion": "Rosaskiveriske (Lactarius controversus) har hvit hatt med rosa eller lilla flekker og rosa-okeraktige skiver og vokser ved poppel og vier; den er uspiselig. Mandelriske (Lactifluus volemus) har oransjebrun hatt, mild melk som gjør skivene brune, og fiskeaktig lukt; den er en utmerket matsopp. Heggetraktsopp (Infundibulicybe geotropa) har en krem- til lærfarget traktformet hatt med en liten sentral pukkel, nedløpende skiver og ingen melk; den er spiselig med forsiktighet. Røykkremle (Russula adusta) er først hvit, men blir snart røykbrun til svartaktig, har ingen melk, og kjøttet rødmer og svartner deretter; den er spiselig med forsiktighet.",
+      "notes": "Den hvite, tørre, traktformede hatten, de svært tette smale skivene, den rikelige, svært skarpe hvite melken som høyst blir svakt gulaktig ved tørking, og veksten ved bøk og eik kjennetegner den til sammen. Nære slektninger med fløyelsaktig hatt eller med melk som tørker grønnaktig krever nøye kontroll. De fleste europeiske funn ligger mellom juni og oktober, med en topp i juli og august.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "hvit pepperriske"
+    },
+    "pl": {
+      "description": "Duży, krępy, całkowicie biały grzyb mleczny o suchym, matowym kapeluszu, który szybko staje się lejkowaty. Blaszki są niezwykle gęste i wąskie, a po uszkodzeniu wydzielają obfite białe mleczko o bardzo ostrym, pieprznym smaku. Rośnie na ziemi z bukami i dębami w lasach liściastych. Należy do najpospolitszych białych mleczajowców europejskich lasów liściastych.",
+      "cap": "Kapelusz ma średnicę 6–16 cm, początkowo jest wypukły z podwiniętym brzegiem, później rozpostarty i głęboko wklęsły do lejkowatego. Powierzchnia jest sucha, matowa i gładka, biała do kości słoniowej lub kremowej, a starsze kapelusze często mają ochrowe plamy.",
+      "hymenium": "Blaszki są przyrośnięte do krótko zbiegających, bardzo gęste i wąskie, często widlasto rozgałęzione, białe do kremowych, później bladocieliste. Uszkodzone blaszki brązowieją plamami i wydzielają obfite białe mleczko.",
+      "stipe": "Trzon ma 3–9 cm długości i 1–3 cm grubości, jest biały, twardy i pełny, a ku podstawie często się zwęża.",
+      "flesh": "Miąższ jest biały, twardy i kruchy, po przekrojeniu powoli staje się bladokremowożółty. Mleczko jest obfite, białe i bardzo ostre; po zaschnięciu pozostaje białawe lub najwyżej lekko żółknie.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są szeroko elipsoidalne, ozdobione drobnymi brodawkami, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Jest ektomikoryzowym partnerem drzew liściastych, głównie buków i dębów, i rośnie pojedynczo lub w grupach na ziemi w lasach liściastych i mieszanych. W Europie owocnikuje od czerwca do października, najczęściej w lipcu i sierpniu.",
+      "uses": "Niejadalny. Mleczko i miąższ są niezwykle ostre i pieprzne, dlatego nie zbiera się go do jedzenia.",
+      "confusion": "Mleczaj różowoblaszkowy (Lactarius controversus) ma biały kapelusz z różowawymi lub liliowymi plamami i różowawopłowe blaszki oraz rośnie z topolami i wierzbami; jest niejadalny. Mleczajowiec smaczny (Lactifluus volemus) ma pomarańczowobrązowy kapelusz, łagodne mleczko, od którego brązowieją blaszki, i rybi zapach; jest wybornym grzybem jadalnym. Lejkówka okazała (Infundibulicybe geotropa) ma kremowy do płowego lejkowaty kapelusz z małym garbkiem pośrodku, zbiegające blaszki i nie ma mleczka; jest jadalna z zachowaniem ostrożności. Gołąbek podpalany (Russula adusta) jest początkowo biały, ale szybko staje się dymnobrązowy do czarniawego, nie ma mleczka, a jego miąższ czerwienieje, a potem czernieje; jest jadalny z zachowaniem ostrożności.",
+      "notes": "Biały, suchy, lejkowaty kapelusz, niezwykle gęste wąskie blaszki, obfite, bardzo ostre białe mleczko, które po zaschnięciu najwyżej lekko żółknie, oraz wzrost z bukami i dębami razem pozwalają go rozpoznać. Bliscy krewni o aksamitnym kapeluszu lub z mleczkiem zasychającym na zielono wymagają starannego sprawdzenia. Większość europejskich notowań przypada na okres od czerwca do października, ze szczytem w lipcu i sierpniu.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Mleczajowiec_biel",
+        "https://www.wikidata.org/wiki/Q1323824"
+      ],
+      "label": "mleczajowiec biel"
+    },
+    "pt": {
+      "description": "Um lactário grande, robusto e inteiramente branco, com chapéu seco e mate que cedo se torna afunilado. As lamelas são extremamente apertadas e estreitas e, quando ferido, liberta abundante látex branco de sabor muito acre e apimentado. Cresce no solo com faias e carvalhos em bosques de folhosas. É um dos lactários brancos mais comuns dos bosques caducifólios europeus.",
+      "cap": "O chapéu mede 6–16 cm, de início convexo com a margem enrolada, depois aplanado e profundamente deprimido até afunilado. A superfície é seca, mate e lisa, branca a cor de marfim ou creme, e os chapéus velhos mostram frequentemente manchas ocre.",
+      "hymenium": "As lamelas são adnatas a curtamente decorrentes, muito apertadas e estreitas, muitas vezes bifurcadas, brancas a creme e depois cor de carne pálida. As lamelas feridas mancham-se de acastanhado e exsudam abundante látex branco.",
+      "stipe": "O pé mede 3–9 cm de comprimento e 1–3 cm de espessura, é branco, firme e cheio, e estreita-se muitas vezes para a base.",
+      "flesh": "A carne é branca, dura e quebradiça e, ao corte, torna-se lentamente amarelo-creme pálida. O látex é abundante, branco e muito acre; ao secar, permanece esbranquiçado ou, quando muito, amarelece ligeiramente.",
+      "sporePrint": "A esporada é branca. Os esporos são largamente elipsoides e ornamentados com verrugas finas, 8–9,5 × 5,5–7 µm.",
+      "habitat": "É um parceiro ectomicorrízico de árvores folhosas, sobretudo faias e carvalhos, e cresce isolado ou em grupos no solo de bosques de folhosas e mistos. Na Europa frutifica de junho a outubro, mais frequentemente em julho e agosto.",
+      "uses": "Não comestível. O látex e a carne são extremamente acres e apimentados, pelo que não é colhido para comer.",
+      "confusion": "Lactarius controversus tem chapéu branco com manchas rosadas ou lilases e lamelas rosado-camurça, e cresce com choupos e salgueiros; não é comestível. Lactifluus volemus tem chapéu castanho-alaranjado, látex suave que acastanha as lamelas e cheiro a peixe; é um comestível excelente. Infundibulicybe geotropa tem chapéu afunilado creme a camurça com um pequeno mamilo central, lamelas decorrentes e não tem látex; é comestível com precaução. Russula adusta é branca de início, mas cedo se torna castanho-fumo a enegrecida, não tem látex, e a sua carne avermelha e depois enegrece; é comestível com precaução.",
+      "notes": "O chapéu branco, seco e afunilado, as lamelas extremamente apertadas e estreitas, o látex branco abundante e muito acre que, quando muito, amarelece ligeiramente ao secar, e o crescimento com faias e carvalhos identificam-no em conjunto. Os parentes próximos com chapéu aveludado ou com látex que seca esverdeado exigem verificação cuidadosa. A maioria dos registos europeus situa-se entre junho e outubro, com um pico em julho e agosto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "O lăptucă mare, îndesată, complet albă, cu pălăria uscată și mată, care devine curând în formă de pâlnie. Lamelele sunt extrem de dese și înguste, iar la rănire eliberează lapte alb abundent, cu gust foarte iute, piperat. Crește pe sol, alături de fagi și stejari, în pădurile de foioase. Este una dintre cele mai comune lăptuci albe din pădurile de foioase europene.",
+      "cap": "Pălăria are 6–16 cm diametru, la început convexă, cu marginea răsucită, apoi aplatizată și adânc deprimată până la pâlnie. Suprafața este uscată, mată și netedă, albă până la fildeș sau crem, iar pălăriile bătrâne au adesea pete ocru.",
+      "hymenium": "Lamelele sunt adnate până la scurt decurente, foarte dese și înguste, adesea bifurcate, albe până la crem, apoi palid de culoarea cărnii. Lamelele rănite se pătează brun și elimină lapte alb abundent.",
+      "stipe": "Piciorul are 3–9 cm lungime și 1–3 cm grosime, este alb, ferm și plin și se îngustează adesea spre bază.",
+      "flesh": "Carnea este albă, tare și casantă și, la tăiere, devine lent galben-crem pal. Laptele este abundent, alb și foarte iute; la uscare rămâne albicios sau cel mult se îngălbenește ușor.",
+      "sporePrint": "Sporata este albă. Sporii sunt larg elipsoidali și ornamentați cu negi fini, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Este partener ectomicorizal al foioaselor, mai ales al fagului și stejarului, și crește solitar sau în grupuri pe sol în păduri de foioase și amestec. În Europa fructifică din iunie până în octombrie, cel mai des în iulie și august.",
+      "uses": "Necomestibilă. Laptele și carnea sunt extrem de iuți și piperate, de aceea nu se culege pentru consum.",
+      "confusion": "Lactarius controversus are pălăria albă cu pete rozalii sau liliachii și lamele roz-gălbui, și crește lângă plopi și sălcii; este necomestibilă. Lăptuca dulce (Lactifluus volemus) are pălăria brun-portocalie, lapte blând care brunifică lamelele și miros de pește; este o ciupercă comestibilă excelentă. Infundibulicybe geotropa are pălăria în formă de pâlnie, crem până la gălbui-brună, cu un mic gurgui central, lamele decurente și nu are lapte; este comestibilă cu prudență. Russula adusta este la început albă, dar devine curând brun-fumurie până la negricioasă, nu are lapte, iar carnea ei se înroșește și apoi se înnegrește; este comestibilă cu prudență.",
+      "notes": "Pălăria albă, uscată, în formă de pâlnie, lamelele extrem de dese și înguste, laptele alb abundent și foarte iute care la uscare cel mult se îngălbenește ușor și creșterea alături de fagi și stejari o identifică împreună. Rudele apropiate cu pălăria catifelată sau cu lapte care se usucă verzui necesită o verificare atentă. Cele mai multe semnalări europene sunt între iunie și octombrie, cu un maxim în iulie și august.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "iuțar"
+    },
+    "ru": {
+      "description": "Крупный, приземистый, целиком белый млечник с сухой матовой шляпкой, которая вскоре становится воронковидной. Пластинки чрезвычайно частые и узкие, а при повреждении гриб обильно выделяет белый млечный сок с очень жгучим, перечным вкусом. Растёт на земле с буком и дубом в лиственных лесах. Это один из самых обычных белых млечников европейских лиственных лесов.",
+      "cap": "Шляпка 6–16 см в диаметре, сначала выпуклая с подвёрнутым краем, затем распростёртая и глубоко вдавленная до воронковидной. Поверхность сухая, матовая и гладкая, белая до цвета слоновой кости или кремовой, у старых шляпок часто с охристыми пятнами.",
+      "hymenium": "Пластинки приросшие до коротко нисходящих, очень частые и узкие, часто вильчато разветвлённые, белые до кремовых, позднее бледно-телесные. Повреждённые пластинки покрываются буроватыми пятнами и выделяют обильный белый млечный сок.",
+      "stipe": "Ножка 3–9 см длиной и 1–3 см толщиной, белая, плотная и сплошная, часто сужается к основанию.",
+      "flesh": "Мякоть белая, твёрдая и ломкая, на срезе медленно становится бледно-кремово-жёлтой. Млечный сок обильный, белый и очень едкий; при высыхании остаётся беловатым или самое большее слегка желтеет.",
+      "sporePrint": "Споровый порошок белый. Споры широкоэллипсоидные, орнаментированные мелкими бородавками, 8–9,5 × 5,5–7 мкм.",
+      "habitat": "Образует эктомикоризу с лиственными деревьями, главным образом с буком и дубом, растёт одиночно или группами на земле в лиственных и смешанных лесах. В Европе плодоносит с июня по октябрь, чаще всего в июле и августе.",
+      "uses": "Несъедобен. Млечный сок и мякоть чрезвычайно едкие и перечные, поэтому его не собирают для еды.",
+      "confusion": "Груздь осиновый (Lactarius controversus) имеет белую шляпку с розоватыми или сиреневыми пятнами и розовато-палевые пластинки и растёт с тополями и ивами; он несъедобен. Груздь красно-коричневый (Lactifluus volemus) имеет оранжево-бурую шляпку, мягкий млечный сок, от которого буреют пластинки, и рыбный запах; это превосходный съедобный гриб. Говорушка подогнутая (Infundibulicybe geotropa) имеет кремовую до палевой воронковидную шляпку с небольшим центральным бугорком, нисходящие пластинки и не имеет млечного сока; она съедобна с осторожностью. Подгруздок чёрный (Russula adusta) сначала белый, но вскоре становится дымчато-бурым до черноватого, не имеет млечного сока, а его мякоть краснеет, затем чернеет; он съедобен с осторожностью.",
+      "notes": "Белая сухая воронковидная шляпка, чрезвычайно частые узкие пластинки, обильный очень едкий белый млечный сок, который при высыхании самое большее слегка желтеет, и рост с буком и дубом вместе позволяют его определить. Близкие родственники с бархатистой шляпкой или с млечным соком, засыхающим зеленоватым, требуют тщательной проверки. Большинство европейских находок приходится на период с июня по октябрь, с пиком в июле и августе.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%93%D1%80%D1%83%D0%B7%D0%B4%D1%8C_%D0%BF%D0%B5%D1%80%D0%B5%D1%87%D0%BD%D1%8B%D0%B9",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "груздь перечный"
+    },
+    "sk": {
+      "description": "Veľký, zavalitý, celý biely rýdzik so suchým, matným klobúkom, ktorý sa čoskoro stáva lievikovitým. Lupene sú mimoriadne husté a úzke a po poranení ronia hojné biele mlieko veľmi pálivej, korenistej chuti. Rastie na zemi s bukmi a dubmi v listnatých lesoch. Patrí k najhojnejším bielym rýdzikom európskych listnatých lesov.",
+      "cap": "Klobúk má priemer 6–16 cm, spočiatku je vypuklý s podvinutým okrajom, neskôr rozložený a hlboko vhĺbený až lievikovitý. Povrch je suchý, matný a hladký, biely až slonovinový alebo krémový a staršie klobúky mávajú okrové škvrny.",
+      "hymenium": "Lupene sú prirastené až krátko zbiehavé, veľmi husté a úzke, často vidlicovito rozvetvené, biele až krémové, neskôr svetlo mäsové. Poranené lupene hnedasto škvrnia a ronia hojné biele mlieko.",
+      "stipe": "Hlúbik je 3–9 cm dlhý a 1–3 cm hrubý, biely, tuhý a plný a k báze sa často zužuje.",
+      "flesh": "Dužina je biela, tvrdá a krehká a po rozrezaní pomaly žltkastokrémová. Mlieko je hojné, biele a veľmi pálivé; zasychaním zostáva belavé alebo nanajvýš slabo zožltne.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú široko elipsoidné, zdobené jemnými bradavkami, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Je ektomykoríznym partnerom listnatých stromov, hlavne bukov a dubov, a rastie jednotlivo alebo v skupinách na zemi v listnatých a zmiešaných lesoch. V Európe plodí od júna do októbra, najčastejšie v júli a auguste.",
+      "uses": "Nejedlý. Mlieko aj dužina sú mimoriadne pálivé a korenisté, preto sa na jedenie nezbiera.",
+      "confusion": "Rýdzik osikový (Lactarius controversus) má biely klobúk s ružovkastými alebo fialkastými škvrnami a ružovkastohnedasté lupene a rastie s topoľmi a vŕbami; je nejedlý. Rýdzik surovičkový (Lactifluus volemus) má oranžovohnedý klobúk, mierne mlieko, po ktorom lupene hnednú, a rybaciu vôňu; je to výborná jedlá huba. Strmuľka veľká (Infundibulicybe geotropa) má krémový až plavý lievikovitý klobúk s malým stredovým hrbolčekom, zbiehavé lupene a žiadne mlieko; je jedlá s opatrnosťou. Plávka počerná (Russula adusta) je spočiatku biela, ale čoskoro dymovo hnedne až černie, nemá mlieko a jej dužina červenie a potom černie; je jedlá s opatrnosťou.",
+      "notes": "Biely, suchý, lievikovitý klobúk, mimoriadne husté úzke lupene, hojné veľmi pálivé biele mlieko, ktoré zasychaním nanajvýš slabo zožltne, a viazanosť na buky a duby ho spolu určujú. Starostlivé overenie si vyžadujú blízki príbuzní so zamatovým klobúkom alebo s mliekom zasychajúcim do zelena. Väčšina európskych nálezov pochádza z obdobia od júna do októbra, s vrcholom v júli a auguste.",
+      "names": [],
+      "sourceUrls": [
+        "https://sk.wikipedia.org/wiki/Bel%C3%A1k",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "rýdzik korenistý"
+    },
+    "sl": {
+      "description": "Velik, čokat, povsem bel mlečnik s suhim, motnim klobukom, ki kmalu postane lijakast. Lističi so izjemno gosti in ozki, ob poškodbi pa izločajo obilno belo mleko zelo pekočega, poprovega okusa. Raste na tleh z bukvijo in hrastom v listnatih gozdovih. Je eden najpogostejših belih mlečnikov evropskih listnatih gozdov.",
+      "cap": "Klobuk meri 6–16 cm v premeru, sprva je izbočen z podvihanim robom, pozneje razprostrt in globoko vdrt do lijakast. Površina je suha, motna in gladka, bela do slonokoščena ali kremasta, starejši klobuki pa imajo pogosto okraste pege.",
+      "hymenium": "Lističi so priraščeni do kratko zajedavi, zelo gosti in ozki, pogosto vilasto razcepljeni, beli do kremasti, pozneje bledo mesnati. Poškodovani lističi rjavkasto zalisajo in izločajo obilno belo mleko.",
+      "stipe": "Bet je dolg 3–9 cm in debel 1–3 cm, bel, čvrst in poln ter se proti dnu pogosto zožuje.",
+      "flesh": "Meso je belo, trdo in krhko ter po prerezu počasi postane bledo kremasto rumenkasto. Mleko je obilno, belo in zelo pekoče; ko se posuši, ostane belkasto ali kvečjemu rahlo porumeni.",
+      "sporePrint": "Trosni prah je bel. Trosi so široko elipsoidni, okrašeni z drobnimi bradavicami, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Je ektomikorizni partner listavcev, predvsem bukve in hrasta, in raste posamič ali v skupinah na tleh v listnatih in mešanih gozdovih. V Evropi plodi od junija do oktobra, najpogosteje julija in avgusta.",
+      "uses": "Neužiten. Mleko in meso sta izjemno pekoča in poprova, zato ga za jed ne nabirajo.",
+      "confusion": "Spodvita mlečnica (Lactarius controversus) ima bel klobuk z rožnatimi ali lila pegami in rožnato rjavkaste lističe ter raste s topoli in vrbami; je neužitna. Sočni mlečnik (Lactifluus volemus) ima oranžno rjav klobuk, blago mleko, zaradi katerega lističi porjavijo, in ribji vonj; je odlična užitna goba. Pozna lijevka (Infundibulicybe geotropa) ima kremast do bledo rjavkast lijakast klobuk z majhno osrednjo grbico, zajedave lističe in nima mleka; je užitna s previdnostjo. Osmojena golobica (Russula adusta) je sprva bela, a kmalu postane dimasto rjava do črnkasta, nima mleka, njeno meso pa pordeči in nato počrni; je užitna s previdnostjo.",
+      "notes": "Bel, suh, lijakast klobuk, izjemno gosti ozki lističi, obilno, zelo pekoče belo mleko, ki ob sušenju kvečjemu rahlo porumeni, in rast z bukvijo in hrastom ga skupaj zanesljivo določajo. Bližnji sorodniki z žametnim klobukom ali z mlekom, ki se suši zelenkasto, zahtevajo skrbno preverjanje. Večina evropskih najdb je med junijem in oktobrom, z vrhuncem julija in avgusta.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "poprov mlečnik"
+    },
+    "sr": {
+      "description": "Велика, здепаста, потпуно бела млечница са сувим, мутним шеширом који убрзо постаје левкаст. Листићи су изузетно густи и уски, а при повреди луче обилно бело млеко веома љутог, биберастог укуса. Расте на тлу уз букву и храст у листопадним шумама. Једна је од најчешћих белих млечница европских листопадних шума.",
+      "cap": "Шешир је пречника 6–16 cm, у почетку испупчен са подвијеним ободом, касније раширен и дубоко удубљен до левкаст. Површина је сува, мутна и глатка, бела до боје слоноваче или крем, а старији шешири често имају окер мрље.",
+      "hymenium": "Листићи су прирасли до кратко силазни, веома густи и уски, често рачвасти, бели до крем, касније бледо месне боје. Оштећени листићи добијају смеђкасте мрље и луче обилно бело млеко.",
+      "stipe": "Дршка је дуга 3–9 cm и дебела 1–3 cm, бела, чврста и пуна и према дну се често сужава.",
+      "flesh": "Месо је бело, тврдо и крто и после пресецања полако постаје бледо крем-жућкасто. Млеко је обилно, бело и веома љуто; сушењем остаје беличасто или највише благо пожути.",
+      "sporePrint": "Отисак спора је бео. Споре су широко елипсоидне, украшене ситним брадавицама, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Ектомикоризни је партнер листопадног дрвећа, пре свега букве и храста, и расте појединачно или у групама на тлу у листопадним и мешовитим шумама. У Европи плоди од јуна до октобра, најчешће у јулу и августу.",
+      "uses": "Нејестива. Млеко и месо су изузетно љути и биберасти, па се не сакупља за јело.",
+      "confusion": "Lactarius controversus има бео шешир са ружичастим или лила мрљама и ружичасто-жућкастосмеђе листиће и расте уз тополе и врбе; нејестива је. Преснац (Lactifluus volemus) има наранџастосмеђ шешир, благо млеко од којег листићи посмеђе и мирис на рибу; одлична је јестива гљива. Мартинчица (Infundibulicybe geotropa) има крем до жућкастосмеђ левкаст шешир са малом средишњом грбицом, силазне листиће и нема млека; јестива је уз опрез. Russula adusta је у почетку бела, али убрзо постаје димљивосмеђа до црнкаста, нема млека, а месо јој поцрвени па поцрни; јестива је уз опрез.",
+      "notes": "Бео, сув, левкаст шешир, изузетно густи уски листићи, обилно, веома љуто бело млеко које сушењем највише благо пожути и раст уз букву и храст заједно је поуздано одређују. Блиски сродници са сомотастим шеширом или са млеком које се суши зеленкасто захтевају пажљиву проверу. Већина европских налаза је од јуна до октобра, са врхунцем у јулу и августу.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En stor, kraftig, helt vit riska med torr, matt hatt som snart blir trattformig. Lamellerna sitter ytterst tätt och är smala, och vid skada avger den riklig vit mjölk med mycket skarp, pepprig smak. Den växer på marken vid bok och ek i lövskog. Den är en av de vanligaste vita riskorna i europeiska lövskogar.",
+      "cap": "Hatten är 6–16 cm bred, först välvd med inrullad kant, sedan utbredd och djupt nedtryckt till trattformig. Ytan är torr, matt och slät, vit till elfenbensfärgad eller krämfärgad, och äldre hattar har ofta ockrafärgade fläckar.",
+      "hymenium": "Lamellerna är fastvuxna till kort nedlöpande, mycket täta och smala, ofta gaffelgrenade, vita till krämfärgade och senare blekt köttfärgade. Skadade lameller fläckas brunaktigt och avger riklig vit mjölk.",
+      "stipe": "Foten är 3–9 cm lång och 1–3 cm tjock, vit, fast och fylld och smalnar ofta av mot basen.",
+      "flesh": "Köttet är vitt, hårt och sprött och blir i snitt långsamt blekt krämgult. Mjölken är riklig, vit och mycket skarp; när den torkar förblir den vitaktig eller blir högst svagt gulaktig.",
+      "sporePrint": "Sporavtrycket är vitt. Sporerna är brett ellipsoida och ornamenterade med fina vårtor, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Den är ektomykorrhizapartner till lövträd, främst bok och ek, och växer enstaka eller i grupper på marken i löv- och blandskog. I Europa bildar den fruktkroppar från juni till oktober, oftast i juli och augusti.",
+      "uses": "Oätlig. Mjölken och köttet är ytterst skarpa och peppriga, så den samlas inte för att ätas.",
+      "confusion": "Fläckriska (Lactarius controversus) har vit hatt med rosa eller lila fläckar och rosa-ockraaktiga lameller och växer vid poppel och vide; den är oätlig. Mandelriska (Lactifluus volemus) har orangebrun hatt, mild mjölk som gör lamellerna bruna och fiskaktig lukt; den är en utmärkt matsvamp. Häggtrattskivling (Infundibulicybe geotropa) har en kräm- till läderfärgad trattformig hatt med en liten central puckel, nedlöpande lameller och ingen mjölk; den är ätlig med försiktighet. Svedkremla (Russula adusta) är först vit men blir snart rökbrun till svartaktig, har ingen mjölk, och köttet rodnar och svartnar sedan; den är ätlig med försiktighet.",
+      "notes": "Den vita, torra, trattformiga hatten, de ytterst täta smala lamellerna, den rikliga, mycket skarpa vita mjölken som högst blir svagt gulaktig vid torkning och växtplatsen vid bok och ek kännetecknar den tillsammans. Nära släktingar med sammetslen hatt eller med mjölk som torkar grönaktigt kräver noggrann kontroll. De flesta europeiska fynd ligger mellan juni och oktober, med en topp i juli och augusti.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/Sl%C3%A4t_vitriska",
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "slät vitriska"
+    },
+    "tr": {
+      "description": "Büyük, tıknaz, tamamen beyaz bir süt mantarıdır; kuru ve mat şapkası kısa sürede huni biçimini alır. Lamelleri son derece sık ve dardır; zedelendiğinde çok acı, biberli tatta bol beyaz süt salgılar. Yaprak döken ormanlarda kayın ve meşe ile birlikte toprakta yetişir. Avrupa'nın yaprak döken ormanlarındaki en yaygın beyaz süt mantarlarından biridir.",
+      "cap": "Şapka 6–16 cm çapındadır; önce kenarı içe kıvrık ve dışbükeydir, sonra yayılır ve derinden çökerek huni biçimini alır. Yüzeyi kuru, mat ve pürüzsüzdür; beyazdan fildişine ya da kreme kadar değişir ve yaşlı şapkalarda sık sık koyu sarı lekeler görülür.",
+      "hymenium": "Lameller yapışıktan kısa inene kadar değişir; çok sık ve dardır, sık sık çatallanır, beyazdan kreme, sonra soluk et rengine döner. Zedelenen lameller kahverengimsi lekelenir ve bol beyaz süt salgılar.",
+      "stipe": "Sap 3–9 cm uzunluğunda ve 1–3 cm kalınlığındadır; beyaz, sert ve doludur ve dibe doğru sık sık incelir.",
+      "flesh": "Eti beyaz, sert ve gevrektir; kesildiğinde yavaşça soluk krem-sarıya döner. Sütü bol, beyaz ve çok acıdır; kuruduğunda beyazımsı kalır ya da en fazla hafifçe sararır.",
+      "sporePrint": "Spor izi beyazdır. Sporlar geniş elipsoit olup ince siğillerle süslüdür, 8–9,5 × 5,5–7 µm.",
+      "habitat": "Yaprak döken ağaçların, özellikle kayın ve meşenin ektomikorizal ortağıdır; yaprak döken ve karışık ormanlarda tek tek ya da gruplar halinde toprakta yetişir. Avrupa'da hazirandan ekime kadar, en sık temmuz ve ağustosta meyve verir.",
+      "uses": "Yenmez. Sütü ve eti son derece acı ve biberlidir, bu nedenle yemek için toplanmaz.",
+      "confusion": "Lactarius controversus beyaz şapkalıdır, üzerinde pembemsi ya da leylak rengi lekeler ve pembemsi-devetüyü lameller bulunur, kavak ve söğütlerle birlikte yetişir; yenmez. Tirmit mantarı (Lactifluus volemus) turuncu-kahverengi şapkalıdır, lamelleri kahverengileştiren yumuşak tatlı bir sütü ve balık kokusu vardır; mükemmel bir yenen mantardır. Balkadın Mantarı (Infundibulicybe geotropa) ortasında küçük bir tümsek bulunan krem ile devetüyü arası huni biçimli bir şapkaya, inen lamellere sahiptir ve sütü yoktur; dikkatle yenebilir. Russula adusta önce beyazdır ama kısa sürede is kahverengisinden siyahımsıya döner, sütü yoktur ve eti önce kızarır, sonra kararır; dikkatle yenebilir.",
+      "notes": "Beyaz, kuru, huni biçimli şapka, son derece sık dar lameller, kuruduğunda en fazla hafifçe sararan bol ve çok acı beyaz süt ile kayın ve meşe ile birlikte yetişmesi onu birlikte tanıtır. Kadifemsi şapkalı ya da sütü yeşilimsi kuruyan yakın akrabalar dikkatli kontrol gerektirir. Avrupa kayıtlarının çoğu haziran ile ekim arasındadır ve en yüksek düzey temmuz ve ağustostadır.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/7719797/vernacularNames"
+      ],
+      "label": "biberli mantar"
+    },
+    "uk": {
+      "description": "Великий, присадкуватий, цілком білий молочник із сухим матовим капелюшком, який невдовзі стає лійкоподібним. Пластинки надзвичайно густі й вузькі, а при пошкодженні гриб рясно виділяє білий молочний сік дуже пекучого, перцевого смаку. Росте на землі з буком і дубом у листяних лісах. Це один із найпоширеніших білих молочників європейських листяних лісів.",
+      "cap": "Капелюшок 6–16 см у діаметрі, спочатку опуклий із підгорнутим краєм, згодом розпростертий і глибоко вдавлений до лійкоподібного. Поверхня суха, матова й гладенька, біла до кольору слонової кістки або кремова, а старі капелюшки часто мають охристі плями.",
+      "hymenium": "Пластинки прирослі до коротко низхідних, дуже густі й вузькі, часто вилчасто розгалужені, білі до кремових, згодом блідо-тілесні. Пошкоджені пластинки вкриваються буруватими плямами й виділяють рясний білий молочний сік.",
+      "stipe": "Ніжка 3–9 см завдовжки й 1–3 см завтовшки, біла, щільна й суцільна, часто звужується донизу.",
+      "flesh": "М'якуш білий, твердий і ламкий, на зрізі повільно стає блідо-кремово-жовтим. Молочний сік рясний, білий і дуже їдкий; висихаючи, залишається білуватим або щонайбільше трохи жовтіє.",
+      "sporePrint": "Спорова маса біла. Спори широкоеліпсоїдні, орнаментовані дрібними бородавками, 8–9,5 × 5,5–7 мкм.",
+      "habitat": "Утворює ектомікоризу з листяними деревами, передусім із буком і дубом, і росте поодинці або групами на землі в листяних і мішаних лісах. У Європі плодоносить із червня до жовтня, найчастіше в липні та серпні.",
+      "uses": "Неїстівний. Молочний сік і м'якуш надзвичайно їдкі й перцеві, тому його не збирають для їжі.",
+      "confusion": "Хрящ-молочник осиковий (Lactarius controversus) має білий капелюшок із рожевуватими або бузковими плямами й рожевувато-палеві пластинки та росте з тополями й вербами; він неїстівний. Хрящ-молочник червоно-коричневий (Lactifluus volemus) має оранжево-бурий капелюшок, м'який молочний сік, від якого пластинки буріють, і рибний запах; це чудовий їстівний гриб. Infundibulicybe geotropa має кремовий до палевого лійкоподібний капелюшок із невеликим центральним горбиком, низхідні пластинки й не має молочного соку; вона їстівна з обережністю. Підгруздок чорний (Russula adusta) спочатку білий, але невдовзі стає димчасто-бурим до чорнуватого, не має молочного соку, а його м'якуш червоніє, потім чорніє; він їстівний з обережністю.",
+      "notes": "Білий сухий лійкоподібний капелюшок, надзвичайно густі вузькі пластинки, рясний дуже їдкий білий молочний сік, який висихаючи щонайбільше трохи жовтіє, і зростання з буком і дубом разом дають змогу його визначити. Близькі родичі з оксамитовим капелюшком або з молочним соком, що засихає зеленкувато, потребують ретельної перевірки. Більшість європейських знахідок припадає на період із червня до жовтня, з піком у липні та серпні.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%A5%D1%80%D1%8F%D1%89-%D0%BC%D0%BE%D0%BB%D0%BE%D1%87%D0%BD%D0%B8%D0%BA_%D0%BF%D0%B5%D1%80%D1%86%D0%B5%D0%B2%D0%B8%D0%B9",
+        "https://www.wikidata.org/wiki/Q1323824"
+      ],
+      "label": "хрящ-молочник перцевий"
+    },
+    "zh": {
+      "description": "一種大型、粗壯、全體白色的乳菇，乾燥無光澤的菌蓋不久即呈漏斗形。菌褶極為密集而狹窄，受傷時流出大量白色乳汁，味道極辛辣，如胡椒。生於闊葉林中山毛櫸與櫟樹下的地上。是歐洲落葉林中最常見的白色乳菇之一。",
+      "cap": "菌蓋直徑6–16 cm，初時凸鏡形，邊緣內捲，後平展並深度下凹至漏斗形。表面乾燥、無光澤、平滑，白色至象牙色或乳白色，老熟菌蓋常有赭色斑點。",
+      "hymenium": "菌褶直生至短延生，極密而窄，常分叉，白色至乳白色，後呈淡肉色。受傷的菌褶出現褐色斑點，並流出大量白色乳汁。",
+      "stipe": "菌柄長3–9 cm，粗1–3 cm，白色，堅實，內部實心，常向基部漸細。",
+      "flesh": "菌肉白色，堅硬而脆，切開後緩慢變為淡乳黃色。乳汁量多，白色，極辛辣；乾後仍呈白色，至多略微變黃。",
+      "sporePrint": "孢子印白色。孢子寬橢圓形，表面有細小疣突裝飾，8–9.5 × 5.5–7 µm。",
+      "habitat": "與闊葉樹，主要是山毛櫸與櫟樹，形成外生菌根，單生或群生於落葉林及混交林地上。在歐洲於6月至10月發生，以7月和8月最多。",
+      "uses": "不宜食用。乳汁與菌肉極為辛辣，如胡椒，因此不採作食用。",
+      "confusion": "白楊乳菇 (Lactarius controversus) 菌蓋白色，帶粉紅或淡紫色斑點，菌褶粉紅淡黃褐色，生於楊樹與柳樹下；不宜食用。多汁乳菇 (Lactifluus volemus) 菌蓋橙褐色，乳汁溫和，使菌褶變褐，並有魚腥味；是優良的食用菌。肉色漏斗伞 (Infundibulicybe geotropa) 菌蓋漏斗形，乳白色至淡黃褐色，中央有小凸起，菌褶延生，無乳汁；需謹慎食用。烟色红菇 (Russula adusta) 初為白色，但很快變為煙褐色至近黑色，無乳汁，菌肉先變紅後變黑；需謹慎食用。",
+      "notes": "白色、乾燥、漏斗形的菌蓋，極密而窄的菌褶，量多且極辛辣、乾後至多略微變黃的白色乳汁，以及與山毛櫸和櫟樹共生，綜合可作鑑定。菌蓋呈絨質或乳汁乾後帶綠色的近緣種需仔細核對。歐洲的紀錄大多在6月至10月之間，以7月和8月為高峰。",
+      "names": [],
+      "sourceUrls": [
+        "https://taicol.tw/zh-hant/taxon/t0027064",
+        "https://zh.wikipedia.org/wiki/%E7%99%BD%E4%B9%B3%E8%8F%87"
+      ],
+      "label": "白乳菇"
+    },
+    "zh-hans": {
+      "description": "一种大型、粗壮、全体白色的乳菇，干燥无光泽的菌盖不久即呈漏斗形。菌褶极为密集而狭窄，受伤时流出大量白色乳汁，味道极辛辣，如胡椒。生于阔叶林中山毛榉与栎树下的地上。是欧洲落叶林中最常见的白色乳菇之一。",
+      "cap": "菌盖直径6–16 cm，初时凸镜形，边缘内卷，后平展并深度下凹至漏斗形。表面干燥、无光泽、平滑，白色至象牙色或乳白色，老熟菌盖常有赭色斑点。",
+      "hymenium": "菌褶直生至短延生，极密而窄，常分叉，白色至乳白色，后呈淡肉色。受伤的菌褶出现褐色斑点，并流出大量白色乳汁。",
+      "stipe": "菌柄长3–9 cm，粗1–3 cm，白色，坚实，内部实心，常向基部渐细。",
+      "flesh": "菌肉白色，坚硬而脆，切开后缓慢变为淡乳黄色。乳汁量多，白色，极辛辣；干后仍呈白色，至多略微变黄。",
+      "sporePrint": "孢子印白色。孢子宽椭圆形，表面有细小疣突装饰，8–9.5 × 5.5–7 µm。",
+      "habitat": "与阔叶树，主要是山毛榉与栎树，形成外生菌根，单生或群生于落叶林及混交林地上。在欧洲于6月至10月发生，以7月和8月最多。",
+      "uses": "不宜食用。乳汁与菌肉极为辛辣，如胡椒，因此不采作食用。",
+      "confusion": "Lactarius controversus 菌盖白色，带粉红或淡紫色斑点，菌褶粉红淡黄褐色，生于杨树与柳树下；不宜食用。多汁乳菇 (Lactifluus volemus) 菌盖橙褐色，乳汁温和，使菌褶变褐，并有鱼腥味；是优良的食用菌。Infundibulicybe geotropa 菌盖漏斗形，乳白色至淡黄褐色，中央有小凸起，菌褶延生，无乳汁；需谨慎食用。Russula adusta 初为白色，但很快变为烟褐色至近黑色，无乳汁，菌肉先变红后变黑；需谨慎食用。",
+      "notes": "白色、干燥、漏斗形的菌盖，极密而窄的菌褶，量多且极辛辣、干后至多略微变黄的白色乳汁，以及与山毛榉和栎树共生，综合可作鉴定。菌盖呈绒质或乳汁干后带绿色的近缘种需仔细核对。欧洲的记录大多在6月至10月之间，以7月和8月为高峰。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus piperatus",
+      "author": "L.",
+      "year": 1753,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Lactarius piperatus",
+      "author": "(L.) Pers.",
+      "year": 1797,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus piperatus",
+      "author": "Scop.",
+      "year": 1772,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Galorrheus piperatus",
+      "author": "(Scop.) P. Kumm.",
+      "year": 1871,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 330,
+  "citation": "Fl. Calvados, Edn 2: 66 (1806)"
 }
 ];
