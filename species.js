@@ -334928,5 +334928,968 @@ export const CATALOG = [
   "reserved": false,
   "id": 332,
   "citation": "Persoonia 2(3): 414 (1962)"
+},
+{
+  "name": "Amanita porphyria",
+  "author": "Alb. & Schwein.",
+  "family": "Amanitaceae",
+  "genus": "Amanita",
+  "order": "Agaricales",
+  "path": [
+    "Fungi",
+    "Dikarya",
+    "Basidiomycota",
+    "Agaricomycotina",
+    "Agaricomycetes",
+    "Agaricomycetidae",
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "summary": [
+    "Agaricales",
+    "Amanitaceae",
+    "Amanita"
+  ],
+  "edibility": "poisonous",
+  "hymenium": "gills",
+  "where": [
+    "ground"
+  ],
+  "color": [
+    "brown",
+    "purple"
+  ],
+  "capFrom": 4.0,
+  "capTo": 10.0,
+  "stipeHeightFrom": 6.0,
+  "stipeHeightTo": 12.0,
+  "stipeThickFrom": 0.6,
+  "stipeThickTo": 1.5,
+  "fruitingFrom": 7,
+  "fruitingTo": 10,
+  "label": {
+    "cs": "muchomůrka porfyrová",
+    "da": "porfyr-fluesvamp",
+    "de": "Porphyrbrauner Wulstling",
+    "en": "grey veiled amanita",
+    "es": "amanita purpúrea",
+    "et": "pruun kärbseseen",
+    "fi": "kangaskärpässieni",
+    "fr": "amanite porphyre",
+    "hr": "grimizna muhara",
+    "hu": "bíbor galóca",
+    "it": "agarico porporino",
+    "ja": "コテングタケ",
+    "ko": "암회색광대버섯",
+    "lt": "rausvarudė musmirė",
+    "lv": "violetbrūnā mušmire",
+    "nl": "porfieramaniet",
+    "no": "svartringfluesopp",
+    "pl": "muchomor porfirowy",
+    "ro": "burete porfiriu",
+    "ru": "мухомор порфировый",
+    "sk": "muchotrávka porfýrovosivá",
+    "sl": "porfirasta mušnica",
+    "sv": "mörkringad flugsvamp",
+    "uk": "мухомор пурпуровий",
+    "zh": "褐雲斑鵝膏"
+  },
+  "names": {
+    "ar": [],
+    "bg": [],
+    "cs": [],
+    "da": [],
+    "de": [],
+    "en": [],
+    "es": [],
+    "et": [],
+    "fa": [],
+    "fi": [],
+    "fr": [],
+    "he": [],
+    "hi": [],
+    "hr": [],
+    "hu": [],
+    "id": [],
+    "it": [],
+    "ja": [],
+    "ko": [],
+    "lt": [],
+    "lv": [],
+    "nl": [],
+    "no": [],
+    "pl": [],
+    "pt": [],
+    "ro": [],
+    "ru": [],
+    "sk": [],
+    "sl": [],
+    "sr": [],
+    "sv": [],
+    "tr": [],
+    "uk": [],
+    "zh": [],
+    "zh-hans": []
+  },
+  "sources": {
+    "en": [
+      "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=171128",
+      "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=171128",
+      "https://api.gbif.org/v1/species/5240279",
+      "https://www.catalogueoflife.org/data/taxon/5TYQJ",
+      "https://www.wikidata.org/wiki/Q259135",
+      "https://www.inaturalist.org/taxa/118400",
+      "https://en.wikipedia.org/wiki/Amanita_porphyria",
+      "https://de.wikipedia.org/wiki/Porphyrbrauner_Wulstling",
+      "https://pl.wikipedia.org/wiki/Muchomor_porfirowy",
+      "https://www.nahuby.sk/atlas-hub/Amanita-porphyria/muchotravka-porfyrovosiva/muchomurka-porfyrova/ID294",
+      "https://www.first-nature.com/fungi/amanita-porphyria.php",
+      "https://www.cromushrooms.eu/pregled-vrsta?id=97&option=com_content&view=article",
+      "https://taxref.mnhn.fr/api/taxa/39119",
+      "https://api.gbif.org/v1/species/5240279/vernacularNames",
+      "https://gd.eppo.int/taxon/AMTPO"
+    ],
+    "ar": [],
+    "bg": [],
+    "cs": [
+      "https://cs.wikipedia.org/wiki/Muchom%C5%AFrka_porfyrov%C3%A1",
+      "https://www.nahuby.sk/atlas-hub/Amanita-porphyria/muchotravka-porfyrovosiva/muchomurka-porfyrova/ID294",
+      "https://botany.cz/cs/amanita-porphyria/"
+    ],
+    "da": [
+      "https://api.gbif.org/v1/species/5240279/vernacularNames",
+      "https://svampe.databasen.org/"
+    ],
+    "de": [
+      "https://de.wikipedia.org/wiki/Porphyrbrauner_Wulstling",
+      "https://api.gbif.org/v1/species/5240279/vernacularNames"
+    ],
+    "es": [
+      "https://es.wikipedia.org/wiki/Amanita_porphyria",
+      "https://www.aranzadi.eus/"
+    ],
+    "et": [
+      "https://et.wikipedia.org/wiki/Pruun_k%C3%A4rbseseen"
+    ],
+    "fa": [],
+    "fi": [
+      "https://fi.wikipedia.org/wiki/Kangask%C3%A4rp%C3%A4ssieni",
+      "https://api.gbif.org/v1/species/5240279/vernacularNames"
+    ],
+    "fr": [
+      "https://taxref.mnhn.fr/api/taxa/39119",
+      "https://gd.eppo.int/taxon/AMTPO"
+    ],
+    "he": [],
+    "hi": [],
+    "hr": [
+      "https://www.cromushrooms.eu/pregled-vrsta?id=97&option=com_content&view=article"
+    ],
+    "hu": [
+      "https://hu.wikipedia.org/wiki/B%C3%ADbor_gal%C3%B3ca"
+    ],
+    "id": [],
+    "it": [
+      "https://gd.eppo.int/taxon/AMTPO",
+      "https://www.aranzadi.eus/"
+    ],
+    "ja": [
+      "https://api.gbif.org/v1/species/5240279/vernacularNames"
+    ],
+    "ko": [
+      "https://species.nibr.go.kr/"
+    ],
+    "lt": [
+      "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+      "https://lt.wikipedia.org/wiki/Rausvarud%C4%97_musmir%C4%97"
+    ],
+    "lv": [
+      "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+      "https://lv.wikipedia.org/wiki/Violetbr%C5%ABn%C4%81_mu%C5%A1mire"
+    ],
+    "nl": [
+      "https://nl.wikipedia.org/wiki/Porfieramaniet",
+      "https://api.gbif.org/v1/species/5240279/vernacularNames"
+    ],
+    "no": [
+      "https://api.gbif.org/v1/species/5240279/vernacularNames",
+      "https://www.wikidata.org/wiki/Q259135"
+    ],
+    "pl": [
+      "https://pl.wikipedia.org/wiki/Muchomor_porfirowy",
+      "https://www.wikidata.org/wiki/Q259135"
+    ],
+    "pt": [],
+    "ro": [
+      "https://ro.wikipedia.org/wiki/Amanita_porphyria",
+      "https://www.wikidata.org/wiki/Q259135"
+    ],
+    "ru": [
+      "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%85%D0%BE%D0%BC%D0%BE%D1%80_%D0%BF%D0%BE%D1%80%D1%84%D0%B8%D1%80%D0%BE%D0%B2%D1%8B%D0%B9",
+      "https://gd.eppo.int/taxon/AMTPO"
+    ],
+    "sk": [
+      "https://www.nahuby.sk/atlas-hub/Amanita-porphyria/muchotravka-porfyrovosiva/muchomurka-porfyrova/ID294",
+      "https://botany.cz/cs/amanita-porphyria/"
+    ],
+    "sl": [
+      "https://sl.wikipedia.org/wiki/Porfirasta_mu%C5%A1nica"
+    ],
+    "sr": [],
+    "sv": [
+      "https://sv.wikipedia.org/wiki/M%C3%B6rkringad_flugsvamp",
+      "https://api.gbif.org/v1/species/5240279/vernacularNames"
+    ],
+    "tr": [],
+    "uk": [
+      "https://uk.wikipedia.org/wiki/%D0%9C%D1%83%D1%85%D0%BE%D0%BC%D0%BE%D1%80_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B8%D0%B9"
+    ],
+    "zh": [
+      "https://api.taicol.tw/v2/taxon?taxon_id=t0033898",
+      "https://www.wikidata.org/wiki/Q259135"
+    ],
+    "zh-hans": []
+  },
+  "added": "2026-12-10",
+  "plate": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria@1600.webp",
+  "plateGrid": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria@400.webp",
+  "plateCredit": {
+    "author": "Adrian Benko (Gemini)",
+    "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+    "source": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria@1600.webp"
+  },
+  "photos": [
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_1.webp",
+      "author": "kallne",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/418038343/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/53567971/original.jpeg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_3.webp",
+      "author": "Dmitriy Bochkov",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/33182058/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_4.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/580126736/original.jpg"
+    },
+    {
+      "src": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://inaturalist-open-data.s3.amazonaws.com/photos/422369494/original.jpeg"
+    }
+  ],
+  "figures": [
+    {
+      "role": "illustration",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria@1600.webp",
+      "author": "Adrian Benko (Gemini)",
+      "license": "Generated by Adrian Benko with Gemini; used with owner's authorization",
+      "sourceUrl": "https://storage.googleapis.com/abshrooms-resources/photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria@1600.webp",
+      "basedOn": [],
+      "existingMark": "Owner-supplied Gemini plate, plate_source/Amanita_porphyria_adrian_supplied.jpeg (from Adrian's ~/Downloads/Amanita porphyria.jpeg on the Mac, 748026 bytes), 1752×2336 RGB JPEG (3:4), SHA-256 74fc36beae6e5e63198fc00e3612f005cfdc9314b4e931b558a1694fececf49d, copied byte-for-byte, not regenerated or edited. It carries the cursive 'Gemini' mark at lower right. Because the source is 3:4 a centred 2:3 crop of 1556×2334 is taken (98 px off each side, 1 px off top and bottom). The artwork lies inside the kept area (ink extent x 154–1603, y 170–2215); nothing left of x 98 and nothing right of x 1654 is cut. The crop is enlarged uniformly (Lanczos) to 1600×2400 and 400×600 and laid on official background.webp by the colour-weighted multiply tools/plate_blend/multiply_on_background.py with trim 0."
+    },
+    {
+      "role": "photo1",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_1.webp",
+      "author": "kallne",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/418038343/original.jpeg"
+    },
+    {
+      "role": "photo2",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_2.webp",
+      "author": "Eugene Popov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/53567971/original.jpeg"
+    },
+    {
+      "role": "photo3",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_3.webp",
+      "author": "Dmitriy Bochkov",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/33182058/original.jpg"
+    },
+    {
+      "role": "photo4",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_4.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/580126736/original.jpg"
+    },
+    {
+      "role": "photo5",
+      "path": "photos/Agaricales/Amanitaceae/Amanita_porphyria/Amanita_porphyria_5.webp",
+      "author": "Manuela Fiorini",
+      "license": "CC BY 4.0",
+      "licenseVersion": "4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://inaturalist-open-data.s3.amazonaws.com/photos/422369494/original.jpeg"
+    }
+  ],
+  "text": {
+    "ar": {
+      "description": "أمانيتا متوسطة الحجم تنمو في الغابات الصنوبرية، لها قبعة لامعة لونها من البني الرمادي إلى الرمادي المائل إلى البنفسجي، وخياشيم بيضاء، وحلقة رقيقة رمادية بنفسجية، وبصلة مستديرة عند قاعدة الساق بحافة حادة. لحمها تفوح منه رائحة البطاطا النيئة وطعمه كطعم الفجل. تنمو على الأرض، غالبًا في أواخر الصيف والخريف، وهي سامة.",
+      "cap": "يبلغ عرض القبعة ٤–١٠ سم، وفي حالات نادرة حتى ١٢ سم، وهي نصف كروية في البداية ثم محدبة إلى مسطحة، وأحيانًا تكون ذات حدبة منخفضة عريضة. سطحها أملس، لزج عند البلل ولامع عند الجفاف، بألياف شعاعية دقيقة، ويتراوح لونها من البني الرمادي مرورًا بالبني الأرجواني إلى الرمادي البنفسجي، وغالبًا ما يكون أغمق في الوسط. وتحمل غالبًا بضع بقايا رقيقة مسطحة رمادية إلى رمادية بنفسجية من الغطاء يمكن أن يغسلها المطر. حافتها ملساء وغير مخططة.",
+      "hymenium": "الخياشيم بيضاء إلى مائلة للبياض، متقاربة إلى حد ما وحرة، وتوجد بين الطويلة منها خياشيم أقصر. حوافها مفتتة ناعمة، وقد تغمق جوانبها قليلًا مع التقدم في العمر.",
+      "stipe": "يبلغ طول الساق ٦–١٢ سم وسمكها ٠٫٦–١٫٥ سم، أسطوانية أو متضيقة قليلًا نحو الأعلى، مائلة للبياض ومخددة بدقة فوق الحلقة. وتحت الحلقة تغطيها ألياف رمادية إلى رمادية بنفسجية قد تكوّن أشرطة متعرجة باهتة. تكون صلبة وممتلئة وهي صغيرة، ثم تمتلئ لاحقًا بلب قطني. والحلقة الرقيقة التي تشبه التنورة تقع عاليًا على الساق. تكون في البداية مائلة للبياض إلى رمادية فاتحة ثم سرعان ما تصبح رمادية بنفسجية، وغالبًا ما تلتصق بالساق أو تختفي مع التقدم في العمر. وتنتفخ القاعدة إلى بصلة مستديرة عرضها ١٫٢–٣٫٦ سم بحافة حادة، وحول الحافة يقف بحرية طوق قصير طري مائل للبياض إلى رمادي من بقايا الغمد (١–٦ مم).",
+      "flesh": "اللحم أبيض وطري، وتحت جلد القبعة مباشرة طبقة رقيقة رمادية بنفسجية، ولا يغير لونه عند القطع. تفوح منه رائحة البطاطا النيئة وطعمه كطعم الفجل.",
+      "sporePrint": "طبعة الأبواغ بيضاء. الأبواغ كروية إلى شبه كروية، ملساء وعديمة اللون، حجمها ٧–١٠ ميكرومتر، وتتلون بالأزرق المسود في اليود (نشوية).",
+      "habitat": "تنمو على الأرض في الغابات الصنوبرية، غالبًا تحت أشجار التنوب والصنوبر وكذلك تحت أشجار التنوب الفضي، وفي حالات نادرة في الغابات المختلطة مع البتولا أو الزان، في تربة حامضية فقيرة بالمغذيات. تعيش مع الأشجار شريكًا جذريًا فطريًا خارجيًا (إكتوميكوريزا) وتنمو منفردة أو في مجموعات صغيرة. في أوروبا تثمر أساسًا من يوليو إلى أكتوبر، وأحيانًا حتى نوفمبر، مع ذروة في أغسطس وسبتمبر، وهي أكثر شيوعًا في المناطق التلية والجبال والشمال منها في السهول الدافئة.",
+      "uses": "سامة وغير صالحة للأكل. تحتوي على البوفوتينين الذي قد تحلله الحرارة، وعلى مواد تهيّج المعدة والأمعاء لا يزيلها الطهي، لذلك قد تسبب التسمم حتى بعد الطهي. وفضلًا عن ذلك تشبه كثيرًا أنواعًا أخرى من الأمانيتا الفاتحة، بعضها قاتل، ولذلك لا يجوز جمعها للمطبخ أبدًا.",
+      "confusion": "Amanita excelsa ساقها أغلظ، والجانب العلوي من حلقتها مخدد بوضوح، وبصلتها بلا حافة حادة وبلا طوق غمد حر، وقبعتها بنية رمادية بثآليل رمادية دون لون بنفسجي؛ وهي صالحة للأكل بحذر. Amanita pantherina قبعتها بنية إلى كستنائية بثآليل صغيرة بيضاء نقية، وحافتها مخططة، وبصلتها ذات حافة أو حافتين مطويتين تشبهان الطوق، وليس فيها ألوان رمادية بنفسجية؛ وهي سامة. Amanita citrina قبعتها صفراء ليمونية باهتة إلى بيضاء مخضرة ببقايا غطاء كبيرة وسميكة مائلة للبياض، وحلقتها بيضاء إلى صفراء باهتة مخددة من الأعلى؛ وهي سامة. Amanita rubescens قبعتها بنية محمرّة بثآليل رمادية وردية ولحمها يتحول إلى الوردي ثم الأحمر عند القطع أو الجرح، خاصة عند قاعدة الساق؛ وبصلتها بلا حافة حادة؛ وهي صالحة للأكل فقط بعد طهي كامل.",
+      "notes": "أفضل دليل هو مجموعة الصفات: قبعة بنية رمادية إلى رمادية بنفسجية، وحلقة رقيقة رمادية بنفسجية، وخياشيم بيضاء، وبصلة مستديرة بحافة حادة وطوق طري حر، ورائحة البطاطا، وموطن تحت الأشجار الصنوبرية. لون القبعة وحده لا يكفي، لأن بقايا الغطاء قد تُغسل والألوان تبهت، وتنمو في غابات أوروبا أيضًا أنواع قاتلة من الأمانيتا مثل Amanita phalloides، ولذلك يجب تحديد كل أمانيتا بحسب جميع الصفات معًا.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "bg": {
+      "description": "Средно голяма мухоморка от иглолистни гори със сиво-кафява до виолетово-сива лъскава шапка, бели пластинки, тънък сиво-виолетов пръстен и закръглена луковица в основата на крачето с остър ръб. Месото мирише на сурови картофи и има вкус на репичка. Расте по земята, най-често в края на лятото и през есента, и е отровна.",
+      "cap": "Шапката е с диаметър 4–10 см, рядко до 12 см, отначало полусферична, по-късно изпъкнала до плоска, понякога с ниска широка издутина. Гладка е, във влажно време лепкава, а в сухо лъскава, с фини радиални власинки, като цветът ѝ варира от сиво-кафяв през пурпурно-кафяв до виолетово-сив, обикновено по-тъмен в средата. Често носи няколко тънки плоски сиви до виолетово-сиви остатъка от воала, които дъждът може да отмие. Ръбът е гладък и не е набразден.",
+      "hymenium": "Пластинките са бели до белезникави, доста гъсти и свободни, а между дългите има по-къси. Остриетата са фино люспести, а страните на пластинките с възрастта могат леко да потъмнеят.",
+      "stipe": "Крачето е дълго 6–12 см и дебело 0,6–1,5 см, цилиндрично или леко стеснено нагоре, белезникаво и над пръстена фино набраздено. Под пръстена е покрито със сиви до виолетово-сиви влакънца, които могат да образуват слаби зигзагообразни ивици. Младо е твърдо и плътно, по-късно изпълнено с памукообразна сърцевина. Тънкият, подобен на пола пръстен е разположен високо на крачето. Отначало е белезникав до светлосив, скоро сиво-виолетов, често се долепя до крачето или с възрастта изчезва. Основата се разширява в закръглена луковица с ширина 1,2–3,6 см и остър ръб, а около ръба свободно стои къса, мека, белезникава до сива яка от остатъци от воала на основата (1–6 мм).",
+      "flesh": "Месото е бяло и меко, точно под кожицата на шапката с тънък сиво-виолетов слой, и при срязване не променя цвета си. Мирише на сурови картофи и има вкус на репичка.",
+      "sporePrint": "Спорният прашец е бял. Спорите са сферични до почти сферични, гладки и безцветни, с размер 7–10 µm, и в йод се оцветяват в синьо-черно (амилоидни).",
+      "habitat": "Расте по земята в иглолистни гори, най-вече под смърчове и борове, а също под ели, рядко в смесени гори с бреза или бук, на кисела и бедна на хранителни вещества почва. С дърветата живее като ектомикоризен партньор и расте единично или на малки групи. В Европа плододава главно от юли до октомври, понякога до ноември, с пик през август и септември, и е по-честа в хълмисти райони, в планините и на север, отколкото в топлите низини.",
+      "uses": "Отровна е и не става за ядене. Съдържа буфотенин, който топлината може да разруши, и вещества, дразнещи стомаха и червата, които не изчезват при варене, така че може да причини отравяне и след термична обработка. Освен това много прилича на други светли мухоморки, някои от които са смъртоносно отровни, затова никога не бива да се бере за кухнята.",
+      "confusion": "Amanita excelsa е с по-дебело краче, с ясно набраздена горна страна на пръстена, луковица без остър ръб и без свободна яка от воала и сиво-кафява шапка със сиви брадавички без виолетов оттенък; условно е ядлива. Пантерката (Amanita pantherina) има кафява до кестенява шапка с дребни чисто бели брадавички, набразден ръб, луковица с един или два обърнати нагоре якообразни ръба и няма виолетово-сиви цветове; отровна е. Жълтата мухоморка (Amanita citrina) има бледолимонена до зеленикаво-бяла шапка с големи, дебели, белезникави остатъци от воала и бял до бледожълт пръстен, отгоре набразден; отровна е. Бисерната гъба (Amanita rubescens) има червеникаво-кафява шапка с розово-сиви брадавички и месо, което при срязване или нараняване става розово до червено, особено в основата на крачето; луковицата няма остър ръб; ядлива е само след старателна термична обработка.",
+      "notes": "Най-добрият ориентир е съчетанието от признаци: сиво-кафява до виолетово-сива шапка, тънък сиво-виолетов пръстен, бели пластинки, закръглена луковица с остър ръб и мека свободна яка, мирис на картофи и местообитание под иглолистни дървета. Цветът на шапката сам по себе си не е достатъчен, защото остатъците от воала могат да се отмият, а цветовете избледняват, и в европейските гори растат и смъртоносно отровни мухоморки, като Amanita phalloides, затова всяка мухоморка трябва да се определя по всички признаци заедно.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "cs": {
+      "description": "Středně velká muchomůrka jehličnatých lesů s šedohnědým až fialově šedým lesklým kloboukem, bílými lupeny, tenkým šedofialovým prstenem a kulovitou hlízou na bázi třeně s ostrým okrajem. Dužnina voní po syrových bramborách a chutná po ředkvi. Roste na zemi, většinou na konci léta a na podzim, a je jedovatá.",
+      "cap": "Klobouk je 4–10 cm široký, vzácně až 12 cm, zpočátku polokulovitý, později vyklenutý až plochý, někdy s nízkým širokým hrbolkem. Je hladký, za vlhka lepkavý a za sucha lesklý, s jemnými paprsčitými vlákénky, a jeho barva se pohybuje od šedohnědé přes purpurově hnědou až po fialově šedou, uprostřed obvykle tmavší. Často nese několik tenkých, plochých, šedých až fialově šedých zbytků plachetky, které může smýt déšť. Okraj je hladký a není rýhovaný.",
+      "hymenium": "Lupeny jsou bílé až bělavé, dosti husté a volné, mezi dlouhými lupeny jsou kratší. Ostří jsou jemně vločkatá a plochy mohou stářím lehce ztmavnout.",
+      "stipe": "Třeň je 6–12 cm dlouhý a 0,6–1,5 cm tlustý, válcovitý nebo nahoru mírně zúžený, bělavý a nad prstenem jemně rýhovaný. Pod prstenem je pokryt šedými až fialově šedými vlákénky, která mohou tvořit nezřetelné klikatě uspořádané pásy. Za mlada je pevný a plný, později vyplněný vatovitou dření. Tenký, sukénkovitý prsten sedí vysoko na třeni. Je zprvu bělavý až světle šedý, brzy šedofialový, často přilne k třeni nebo ve stáří zmizí. Báze se rozšiřuje v kulovitou hlízu široká 1,2–3,6 cm s ostrým okrajem a kolem okraje volně stojí krátký, měkký, bělavý až šedý lem z pochvy (1–6 mm).",
+      "flesh": "Dužnina je bílá a měkká, těsně pod pokožkou klobouku s tenkou šedofialovou vrstvou, a na řezu nemění barvu. Voní po syrových bramborách a chutná po ředkvi.",
+      "sporePrint": "Výtrusný prach je bílý. Výtrusy jsou kulovité až téměř kulovité, hladké a bezbarvé, 7–10 µm velké, a v jódu se barví modročerně (amyloidní).",
+      "habitat": "Roste na zemi v jehličnatých lesích, většinou pod smrky a borovicemi, ale také pod jedlemi, a vzácně ve smíšených lesích s břízou nebo bukem, na kyselé, na živiny chudé půdě. S dřevinami žije jako ektomykorhizní partner a roste jednotlivě nebo v malých skupinách. V Evropě plodí hlavně od července do října, někdy až do listopadu, s vrcholem v srpnu a září, a je častější v pahorkatinách, horách a na severu než v teplých nížinách.",
+      "uses": "Jedovatá a k jídlu nevhodná. Obsahuje bufotenin, který teplo může rozložit, a látky dráždící žaludek a střeva, které se vařením neodstraní, takže i uvařená může způsobit otravu. Navíc je velmi podobná jiným světlým muchomůrkám, z nichž některé jsou smrtelně jedovaté, proto se nikdy nesmí sbírat do kuchyně.",
+      "confusion": "Muchomůrka šedivka (Amanita excelsa) má statnější třeň, zřetelně rýhovanou horní stranu prstenu, hlízu bez ostrého okraje a bez volného lemu z pochvy a šedohnědý klobouk se šedými bradavkami bez fialového odstínu; je jedlá s výhradou. Muchomůrka tygrovaná (Amanita pantherina) má hnědý až kaštanový klobouk s drobnými čistě bílými bradavkami, rýhovaný okraj, hlízu s jedním nebo dvěma stočenými lemy podobnými límci a nemá žádné fialově šedé barvy; je jedovatá. Muchomůrka citronová (Amanita citrina) má světle citronový až zelenavě bílý klobouk s velkými, silnými, bělavými zbytky plachetky a bílý až světle žlutý prsten, nahoře rýhovaný; je jedovatá. Muchomůrka růžovka (Amanita rubescens) má červenohnědý klobouk s narůžovělošedými bradavkami a dužninu, která se na řezu nebo při poranění barví do růžova až do červena, zvláště na bázi třeně; hlíza nemá ostrý okraj; je jedlá jen po důkladném tepelném zpracování.",
+      "notes": "Nejlepším vodítkem je souhrn znaků: šedohnědý až fialově šedý klobouk, tenký šedofialový prsten, bílé lupeny, kulovitá hlíza s ostrým okrajem a měkkým volným lemem, vůně po bramborách a výskyt pod jehličnany. Samotná barva klobouku nestačí, protože zbytky plachetky se mohou smýt a barvy blednou, a v evropských lesích rostou i smrtelně jedovaté muchomůrky, například muchomůrka zelená, proto je nutné každou muchomůrku určovat podle všech znaků dohromady.",
+      "names": [],
+      "sourceUrls": [
+        "https://cs.wikipedia.org/wiki/Muchom%C5%AFrka_porfyrov%C3%A1",
+        "https://www.nahuby.sk/atlas-hub/Amanita-porphyria/muchotravka-porfyrovosiva/muchomurka-porfyrova/ID294",
+        "https://botany.cz/cs/amanita-porphyria/"
+      ],
+      "label": "muchomůrka porfyrová"
+    },
+    "da": {
+      "description": "En mellemstor fluesvamp i nåleskove med grå-brun til violetgrå, skinnende hat, hvide lameller, en tynd gråviolet ring og en rund knold i stokkens bund med skarp kant. Kødet lugter af rå kartofler og smager af radise. Den vokser på jorden, mest sensommer og efterår, og er giftig.",
+      "cap": "Hatten er 4–10 cm bred, sjældent op til 12 cm, først halvkugleformet, senere hvælvet til flad, nogle gange med en lav, bred pukkel. Den er glat, klæbrig i fugtigt vejr og skinnende i tørt, med fine radiære fibre, og dens farve går fra gråbrun over purpurbrun til violetgrå, oftest mørkere i midten. Den bærer ofte nogle tynde, flade, grå til violetgrå rester af sløret, som regn kan skylle af. Randen er glat og ikke stribet.",
+      "hymenium": "Lamellerne er hvide til hvidlige, ret tætte og frie, med kortere lameller imellem de lange. Eggene er fint fnuggede, og siderne kan med alderen mørkne let.",
+      "stipe": "Stokken er 6–12 cm lang og 0,6–1,5 cm tyk, cylindrisk eller let smalnende opad, hvidlig og fint furet over ringen. Under ringen er den dækket af grå til violetgrå fibre, der kan danne svage zigzagbånd. Ung er den fast og massiv, senere fyldt med vatagtig marv. Den tynde, nederdelsagtige ring sidder højt på stokken. Den er først hvidlig til lysegrå og snart grå-violet, ligger ofte ind mod stokken eller forsvinder med alderen. Basis svulmer op til en rund knold på 1,2–3,6 cm i bredden med skarp kant, og rundt om kanten står frit en kort, blød, hvidlig til grå krave af rester af skeden (1–6 mm).",
+      "flesh": "Kødet er hvidt og blødt, lige under hatskindet med et tyndt gråviolet lag, og skifter ikke farve ved snit. Det lugter af rå kartofler og smager af radise.",
+      "sporePrint": "Sporesporen er hvid. Sporerne er kugleformede til næsten kugleformede, glatte og farveløse, 7–10 µm store, og farves blåsorte i jod (amyloide).",
+      "habitat": "Den vokser på jorden i nåleskove, mest under gran og fyr og også under ædelgran, sjældent i blandskov med birk eller bøg, på sur, næringsfattig jord. Med træerne lever den som ektomykorrhizapartner og vokser enkeltvis eller i små grupper. I Europa bærer den frugt mest fra juli til oktober, nogle gange til november, med en top i august og september, og den er mere almindelig i bakket land, bjerge og mod nord end i varme lavlande.",
+      "uses": "Giftig og ikke egnet til spisning. Den indeholder bufotenin, som varme kan nedbryde, og stoffer der irriterer mave og tarm, og som ikke forsvinder ved kogning, så den kan også tilberedt give forgiftning. Desuden ligner den meget andre lyse fluesvampe, hvoraf nogle er dødeligt giftige, så den må aldrig samles til køkkenet.",
+      "confusion": "Amanita excelsa har en kraftigere stok, en ring med tydeligt furet overside, en knold uden skarp kant og uden fri krave af slede og en gråbrun hat med grå skæl uden violet tone; den er betinget spiselig. Panter-fluesvamp (Amanita pantherina) har en brun til kastanjebrun hat med små helt hvide skæl, en stribet rand, en knold med en eller to nedbøjede kraveagtige kanter og ingen violetgrå farver; den er giftig. Kugleknoldet fluesvamp (Amanita citrina) har en lys citrongul til grønlig hvid hat med store, tykke, hvidlige rester af slør og en hvid til lysegul ring, der er furet foroven; den er giftig. Rødmende fluesvamp (Amanita rubescens) har en rødbrun hat med rosagrå skæl og kød, der ved snit eller skade bliver lyserødt til rødt, især i stokkens bund; knolden har ingen skarp kant; den er kun spiselig, når den er gennemkogt.",
+      "notes": "Det bedste fingerpeg er kombinationen af gråbrun til violetgrå hat, tynd gråviolet ring, hvide lameller, rund knold med skarp kant og blød fri krave, kartoffellugt og voksested under nåletræer. Hattens farve alene er ikke nok, for rester af sløret kan skylles af og farverne bleges, og i europæiske skove vokser også dødeligt giftige fluesvampe som grøn fluesvamp, så hver fluesvamp skal bestemmes efter alle kendetegn samlet.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240279/vernacularNames",
+        "https://svampe.databasen.org/"
+      ],
+      "label": "porfyr-fluesvamp"
+    },
+    "de": {
+      "description": "Ein mittelgroßer Wulstling der Nadelwälder mit graubraunem bis violettgrauem, glänzendem Hut, weißen Lamellen, einem dünnen gravioletten Ring und einer rundlichen Knolle am Stielgrund mit scharfem Rand. Das Fleisch riecht nach rohen Kartoffeln und schmeckt rettichartig. Er wächst auf dem Boden, meist im Spätsommer und Herbst, und ist giftig.",
+      "cap": "Der Hut misst 4–10 cm im Durchmesser, selten bis 12 cm, ist zuerst halbkugelig, später gewölbt bis flach, manchmal mit einem flachen, breiten Buckel. Er ist glatt, feucht klebrig und trocken glänzend, mit feinen radialen Fasern, und seine Farbe reicht von graubraun über purpurbraun bis violettgrau, meist in der Mitte dunkler. Oft trägt er einige dünne, flache, graue bis violettgraue Hüllreste, die der Regen abwaschen kann. Der Rand ist glatt und nicht gerieft.",
+      "hymenium": "Die Lamellen sind weiß bis weißlich, ziemlich dicht gedrängt und frei, zwischen den langen stehen kürzere. Die Schneiden sind fein flockig, und die Flächen können im Alter leicht nachdunkeln.",
+      "stipe": "Der Stiel ist 6–12 cm lang und 0,6–1,5 cm dick, zylindrisch oder nach oben leicht verjüngt, weißlich und oberhalb des Rings fein gerillt. Unterhalb des Rings ist er mit grauen bis violettgrauen Fasern bedeckt, die schwache Zickzackbänder bilden können. Jung ist er fest und voll, später mit watteartigem Mark gefüllt. Der dünne, rockartige Ring sitzt hoch am Stiel. Er ist zuerst weißlich bis hellgrau und bald graviolett, legt sich oft an den Stiel an oder verschwindet im Alter. Der Stielgrund schwillt zu einer rundlichen, 1,2–3,6 cm breiten Knolle mit scharfem Rand an, und um den Rand steht frei ein kurzer, weicher, weißlicher bis grauer Saum aus Scheidenresten (1–6 mm).",
+      "flesh": "Das Fleisch ist weiß und weich, direkt unter der Huthaut mit einer dünnen gravioletten Schicht, und verfärbt sich beim Schneiden nicht. Es riecht nach rohen Kartoffeln und schmeckt rettichartig.",
+      "sporePrint": "Das Sporenpulver ist weiß. Die Sporen sind kugelig bis fast kugelig, glatt und farblos, 7–10 µm groß, und färben sich in Jod blauschwarz (amyloid).",
+      "habitat": "Er wächst auf dem Boden in Nadelwäldern, meist unter Fichten und Kiefern, auch unter Tannen, selten in Mischwäldern mit Birke oder Buche, auf saurem, nährstoffarmem Boden. Mit den Bäumen lebt er als Ektomykorrhizapartner und wächst einzeln oder in kleinen Gruppen. In Europa erscheint er hauptsächlich von Juli bis Oktober, manchmal bis November, mit einem Höhepunkt im August und September, und er ist in Hügelland, Gebirge und im Norden häufiger als im warmen Flachland.",
+      "uses": "Giftig und nicht zum Verzehr geeignet. Er enthält Bufotenin, das Hitze zerstören kann, sowie Stoffe, die Magen und Darm reizen und beim Kochen nicht verschwinden, sodass er auch gekocht eine Vergiftung auslösen kann. Außerdem sieht er anderen hellen Wulstlingen, von denen einige tödlich giftig sind, sehr ähnlich, deshalb sollte er nie für die Küche gesammelt werden.",
+      "confusion": "Der Graue Wulstling (Amanita excelsa) hat einen kräftigeren Stiel, einen oben deutlich gerillten Ring, eine Knolle ohne scharfen Rand und ohne freien Scheidensaum und einen graubraunen Hut mit grauen Flocken ohne Violettton; er ist bedingt essbar. Der Pantherpilz (Amanita pantherina) hat einen braunen bis kastanienbraunen Hut mit kleinen reinweißen Flocken, einen gerieften Rand, eine Knolle mit einem oder zwei umgeschlagenen, kragenartigen Rändern und keine violettgrauen Farben; er ist giftig. Der Gelbe Knollenblätterpilz (Amanita citrina) hat einen hellzitronengelben bis grünlichweißen Hut mit großen, dicken, weißlichen Hüllresten und einen weißen bis hellgelben, oben gerieften Ring; er ist giftig. Der Perlpilz (Amanita rubescens) hat einen rotbraunen Hut mit rosagrauen Flocken und Fleisch, das sich beim Schneiden oder bei Verletzung rosa bis rot verfärbt, besonders an der Stielbasis; die Knolle hat keinen scharfen Rand; er ist nur gründlich gegart essbar.",
+      "notes": "Der beste Anhaltspunkt ist die Kombination aus graubraunem bis violettgrauem Hut, dünnem graviolettem Ring, weißen Lamellen, rundlicher Knolle mit scharfem Rand und weichem freiem Saum, Kartoffelgeruch und dem Standort unter Nadelbäumen. Die Hutfarbe allein genügt nicht, denn die Hüllreste können abgewaschen werden und die Farben verblassen, und in europäischen Wäldern wachsen auch tödlich giftige Wulstlinge wie der Grüne Knollenblätterpilz, daher muss jeder Wulstling anhand aller Merkmale gemeinsam bestimmt werden.",
+      "names": [],
+      "sourceUrls": [
+        "https://de.wikipedia.org/wiki/Porphyrbrauner_Wulstling",
+        "https://api.gbif.org/v1/species/5240279/vernacularNames"
+      ],
+      "label": "Porphyrbrauner Wulstling"
+    },
+    "en": {
+      "description": "A medium-sized amanita of conifer woods with a grey-brown to violet-grey, shiny cap, white gills, a thin grey-violet ring and a rounded bulb at the base of the stem that has a sharp rim. The flesh smells of raw potato and tastes of radish. It grows on the ground, mostly in late summer and autumn, and it is poisonous.",
+      "cap": "The cap is 4–10 cm across, rarely up to 12 cm, hemispherical at first and later convex to flat, sometimes with a low, broad bump. It is smooth, sticky when wet and shiny when dry, with fine radial fibres, and its colour runs from grey-brown through purplish brown to violet-grey, usually darker in the centre. It often carries a few thin, flat, grey to violet-grey patches of veil, which rain can wash off. The margin is smooth and not striate.",
+      "hymenium": "The gills are white to whitish, fairly crowded and free from the stem, with shorter gills mixed among the long ones. The edges are finely flaky and the faces may darken slightly with age.",
+      "stipe": "The stem is 6–12 cm long and 0.6–1.5 cm thick, cylindrical or slightly narrowing upwards, whitish and finely grooved above the ring. Below the ring it is covered with grey to violet-grey fibres that can form faint zigzag bands. It is firm and solid when young and later stuffed with cottony pith. The thin, skirt-like ring sits high on the stem. It is whitish to pale grey at first and soon grey-violet, and it often collapses against the stem or disappears with age. The base swells into a rounded bulb 1.2–3.6 cm wide with a sharp rim, and a short, soft, whitish to grey collar of volval tissue (1–6 mm) stands free around the rim.",
+      "flesh": "The flesh is white and soft, with a thin violet-grey layer just under the cap skin, and it does not change colour when cut. It smells of raw potato and tastes of radish.",
+      "sporePrint": "The spore print is white. The spores are globose to nearly globose, smooth and colourless, 7–10 µm across, and turn blue-black in iodine (amyloid).",
+      "habitat": "It grows on the ground in coniferous woods, mostly under spruce and pine and also under fir, and rarely in mixed woods with birch or beech, on acidic, nutrient-poor soil. It lives with the trees as an ectomycorrhizal partner and grows singly or in small groups. In Europe it fruits mainly from July to October, sometimes into November, with a peak in August and September, and it is commoner in hills, mountains and the north than in warm lowlands.",
+      "uses": "Poisonous and not to be eaten. It contains bufotenin, which heating can destroy, and irritants that upset the stomach and gut and that cooking does not remove, so even cooked it can cause poisoning. It also looks much like other pale amanitas, some of them deadly, so it should never be collected for the table.",
+      "confusion": "Grey spotted amanita (Amanita excelsa) has a stouter stem, a clearly grooved upper side of the ring, a bulb without a sharp rim or free volval collar, and a grey-brown cap with grey warts and no violet tone; it is edible with caution. Panther cap (Amanita pantherina) has a brown to chestnut cap with small, pure white warts, a grooved margin, a bulb that carries one or two rolled, collar-like rims, and no violet-grey colours; it is poisonous. False deathcap (Amanita citrina) has a pale lemon to greenish-white cap with large, thick, whitish patches, and a white to pale yellow ring that is grooved on top; it is poisonous. Blusher (Amanita rubescens) has a reddish-brown cap with pinkish-grey warts and flesh that turns pink to red when cut or bruised, especially at the base of the stem; the bulb has no sharp rim; it is edible only when thoroughly cooked.",
+      "notes": "The best guide is the combination of a grey-brown to violet-grey cap, a thin grey-violet ring, white gills, a rounded bulb with a sharp rim and a soft, free collar, a potato smell, and a place under conifers. Cap colour alone is not enough, because the veil patches can wash off and the colours fade, and deadly amanitas such as the death cap also grow in European woods, so every amanita must be identified from the whole set of characters.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.speciesfungorum.org/Names/NamesRecord.asp?RecordID=171128",
+        "https://www.speciesfungorum.org/Names/Synonymy.asp?RecordID=171128",
+        "https://api.gbif.org/v1/species/5240279",
+        "https://www.catalogueoflife.org/data/taxon/5TYQJ",
+        "https://www.wikidata.org/wiki/Q259135",
+        "https://www.inaturalist.org/taxa/118400",
+        "https://en.wikipedia.org/wiki/Amanita_porphyria",
+        "https://de.wikipedia.org/wiki/Porphyrbrauner_Wulstling",
+        "https://pl.wikipedia.org/wiki/Muchomor_porfirowy",
+        "https://www.nahuby.sk/atlas-hub/Amanita-porphyria/muchotravka-porfyrovosiva/muchomurka-porfyrova/ID294",
+        "https://www.first-nature.com/fungi/amanita-porphyria.php",
+        "https://www.cromushrooms.eu/pregled-vrsta?id=97&option=com_content&view=article",
+        "https://taxref.mnhn.fr/api/taxa/39119",
+        "https://api.gbif.org/v1/species/5240279/vernacularNames",
+        "https://gd.eppo.int/taxon/AMTPO"
+      ],
+      "label": "grey veiled amanita"
+    },
+    "es": {
+      "description": "Una amanita de tamaño mediano de los bosques de coníferas, con sombrero gris pardo a gris violáceo brillante, láminas blancas, un anillo fino gris violeta y un bulbo redondeado en la base del pie con borde marcado. La carne huele a patata cruda y sabe a rábano. Crece en el suelo, sobre todo a finales del verano y en otoño, y es tóxica.",
+      "cap": "El sombrero mide 4–10 cm de diámetro, raramente hasta 12 cm, al principio hemisférico, después convexo a plano, a veces con un mamelón bajo y ancho. Es liso, viscoso con tiempo húmedo y brillante cuando está seco, con finas fibras radiales, y su color va del gris pardo al pardo púrpura y al gris violáceo, normalmente más oscuro en el centro. Suele llevar algunas placas finas, planas, grises a gris violáceas, de velo que la lluvia puede arrastrar. El margen es liso y no estriado.",
+      "hymenium": "Las láminas son blancas a blanquecinas, bastante apretadas y libres, con láminas más cortas entre las largas. Los filos son finamente flocosos y las caras pueden oscurecerse ligeramente con la edad.",
+      "stipe": "El pie mide 6–12 cm de largo y 0,6–1,5 cm de grosor, cilíndrico o algo estrechado hacia arriba, blanquecino y finamente estriado por encima del anillo. Por debajo del anillo está cubierto de fibras grises a gris violáceas que pueden formar débiles bandas en zigzag. Joven es firme y macizo, más tarde relleno de una médula algodonosa. El anillo fino, en forma de falda, está situado alto en el pie. Es al principio blanquecino a gris claro y pronto gris violeta, y a menudo se pega al pie o desaparece con la edad. La base se ensancha en un bulbo redondeado de 1,2–3,6 cm de ancho con un borde marcado, y alrededor del borde se alza libre un collar corto, blando, blanquecino a gris, formado por restos de la volva (1–6 mm).",
+      "flesh": "La carne es blanca y blanda, con una fina capa gris violácea justo bajo la cutícula del sombrero, y no cambia de color al cortarla. Huele a patata cruda y sabe a rábano.",
+      "sporePrint": "La esporada es blanca. Las esporas son globosas a casi globosas, lisas e incoloras, de 7–10 µm, y se tiñen de azul negruzco con yodo (amiloides).",
+      "habitat": "Crece en el suelo en bosques de coníferas, sobre todo bajo abetos rojos y pinos y también bajo abetos, raramente en bosques mixtos con abedul o haya, sobre suelo ácido y pobre en nutrientes. Vive con los árboles como socio ectomicorrícico y crece aislada o en pequeños grupos. En Europa fructifica sobre todo de julio a octubre, a veces hasta noviembre, con un máximo en agosto y septiembre, y es más frecuente en colinas, montañas y en el norte que en las llanuras cálidas.",
+      "uses": "Tóxica y no apta para comer. Contiene bufotenina, que el calor puede destruir, y sustancias que irritan el estómago y el intestino y que la cocción no elimina, por lo que puede causar intoxicación incluso cocinada. Además se parece mucho a otras amanitas claras, algunas de ellas mortales, así que no debe recogerse nunca para la cocina.",
+      "confusion": "Amanita excelsa tiene un pie más robusto, un anillo con la cara superior claramente estriada, un bulbo sin borde marcado ni collar libre de volva y un sombrero gris pardo con verrugas grises sin tono violeta; es comestible con precaución. La amanita pantera (Amanita pantherina) tiene un sombrero pardo a castaño con pequeñas verrugas de un blanco puro, un margen estriado, un bulbo con uno o dos bordes enrollados en forma de collar y ningún color gris violáceo; es tóxica. La amanita limón (Amanita citrina) tiene un sombrero amarillo limón pálido a blanco verdoso con placas de velo grandes, gruesas y blanquecinas, y un anillo blanco a amarillo pálido, estriado por encima; es tóxica. La amanita vinosa (Amanita rubescens) tiene un sombrero pardo rojizo con verrugas gris rosado y una carne que se vuelve rosa a roja al cortarla o dañarla, sobre todo en la base del pie; el bulbo no tiene borde marcado; solo es comestible bien cocinada.",
+      "notes": "La mejor guía es el conjunto de caracteres: sombrero gris pardo a gris violáceo, anillo fino gris violeta, láminas blancas, bulbo redondeado con borde marcado y collar blando libre, olor a patata y hábitat bajo coníferas. El color del sombrero por sí solo no basta, porque las placas de velo pueden lavarse y los colores palidecen, y en los bosques europeos crecen también amanitas mortales como la oronja verde; por eso cada amanita debe determinarse por todos sus caracteres a la vez.",
+      "names": [],
+      "sourceUrls": [
+        "https://es.wikipedia.org/wiki/Amanita_porphyria",
+        "https://www.aranzadi.eus/"
+      ],
+      "label": "amanita purpúrea"
+    },
+    "et": {
+      "description": "Keskmise suurusega kärbseseen okaspuumetsades hallikaspruuni kuni violetjashalli läikiva kübaraga, valgete lehekestega, õhukese hallviolleti rõngaga ja jala tipus ümara teravaservalise mügulaga. Lihas on toore kartuli lõhn ja redise maitse. Kasvab maas, enamasti suve lõpul ja sügisel, ning on mürgine.",
+      "cap": "Kübar on 4–10 cm lai, harva kuni 12 cm, algul poolkerajas, hiljem kumer kuni lame, vahel madala laia nuiaga. See on sile, märjana kleepuv ja kuivana läikiv, õhukeste radiaalsete kiududega, ning värvus ulatub hallikaspruunist lillakaspruunini ja violetjashallini, tavaliselt keskelt tumedam. Sellel on sageli mõned õhukesed, lamedad, hallid kuni violetjashallid katte jäänused, mille vihm võib maha uhtuda. Serv on sile ja mitte ribiline.",
+      "hymenium": "Lehekesed on valged kuni valkjad, üsna tihedad ja jalast vabad, pikkade vahel on lühemad. Teravad on peenelt helbelised ja küljed võivad vanusega veidi tumeneda.",
+      "stipe": "Jalg on 6–12 cm pikk ja 0,6–1,5 cm paks, silindriline või ülespoole veidi kitsenev, valkjas ja rõnga kohal peenelt vagurdunud. Rõnga all katavad seda hallid kuni violetjashallid kiud, mis võivad moodustada nõrku siksakilisi vööte. Noorena on see kindel ja täis, hiljem vatja säsiga täidetud. Õhuke, seelikutaoline rõngas asub jala kõrgel osas. See on algul valkjas kuni helehall ja peagi hallviolett, liibub sageli jala vastu või kaob vanusega. Jala alus paisub ümaraks, 1,2–3,6 cm laiuseks mügulaks, mille serv on terav, ja serva ümber seisab vabalt lühike, pehme, valkjas kuni hall krae tupe jäänustest (1–6 mm).",
+      "flesh": "Liha on valge ja pehme, kübara naha all õhukese hallviolleti kihiga, ega muuda lõikamisel värvi. Sellel on toore kartuli lõhn ja redise maitse.",
+      "sporePrint": "Eosetolm on valge. Eosed on kerajad kuni peaaegu kerajad, siledad ja värvitud, 7–10 µm suurused, ning joodis värvuvad sinimustaks (amüloidsed).",
+      "habitat": "Kasvab maas okaspuumetsades, enamasti kuuskede ja mändide all, ning ka nulgude all, harva kasest või pöögist segametsades, happelisel, toitainetevaesel pinnasel. Puudega elab ta ektomükoriisapartnerina ning kasvab üksikult või väikeste rühmadena. Euroopas viljub ta peamiselt juulist oktoobrini, vahel novembrini, tipuga augustis ja septembris, ning on sagedasem künklikul maastikul, mägedes ja põhjas kui soojades madalikes.",
+      "uses": "Mürgine ja söömiseks sobimatu. See sisaldab bufoteniini, mida kuumus võib lagundada, ning aineid, mis ärritavad magu ja soolestikku ning mis keetmisel ei kao, nii et see võib ka kuumtöödeldult põhjustada mürgistust. Lisaks sarnaneb see tugevasti teiste heledate kärbseseentega, millest mõned on surmavalt mürgised, mistõttu ei tohi seda kunagi köögi jaoks koguda.",
+      "confusion": "Hall kärbseseen (Amanita excelsa) on jämedama jalaga, rõnga ülapind on selgelt vagurdunud, mügulal pole teravat serva ega vaba tupekrae ning kübar on hallikaspruun halli täpilise kattega ilma violetse tooni; see on tinglikult söödav. Panter-kärbseseen (Amanita pantherina) on pruuni kuni kastanpruuni kübaraga, millel on väikesed puhasvalged soomused, serv on ribiline, mügulal on üks või kaks allapööratud kraetaolist serva ning violetjashalle värve pole; see on mürgine. Kollane kärbseseen (Amanita citrina) on kahvatu sidrunkollase kuni rohekasvalge kübaraga, millel on suured, paksud, valkjad katte jäänused, ning valge kuni kahvatukollase rõngaga, mis on pealt vagurdunud; see on mürgine. Roosa kärbseseen (Amanita rubescens) on punakaspruuni kübaraga, millel on roosakashallid soomused, ning liha muutub lõikamisel või vigastamisel roosaks kuni punaseks, eriti jala aluses; mügulal pole teravat serva; see on söödav ainult põhjalikult kuumtöödeldult.",
+      "notes": "Parim teejuht on tunnuste kombinatsioon: hallikaspruun kuni violetjashall kübar, õhuke hallviolett rõngas, valged lehekesed, ümar teravaservaline mügul pehme vaba kraega, kartulilõhn ja kasvukoht okaspuude all. Kübara värvusest üksi ei piisa, sest katte jäänused võivad ära uhtuda ja värvid luguneda, ning Euroopa metsades kasvavad ka surmavalt mürgised kärbseseened, näiteks Amanita phalloides, seega tuleb iga kärbseseent määrata kõigi tunnuste kogumi põhjal.",
+      "names": [],
+      "sourceUrls": [
+        "https://et.wikipedia.org/wiki/Pruun_k%C3%A4rbseseen"
+      ],
+      "label": "pruun kärbseseen"
+    },
+    "fa": {
+      "description": "یک آمانیتای متوسط جنگل‌های مخروطی با کلاهک براق به رنگ خاکستری‌قهوه‌ای تا خاکستری مایل به بنفش، تیغه‌های سفید، حلقه نازک خاکستری‌بنفش و غده‌ای گرد با لبهٔ تیز در پایهٔ ساقه. گوشت آن بوی سیب‌زمینی خام می‌دهد و طعم ترب دارد. روی خاک می‌روید، بیشتر در اواخر تابستان و پاییز، و سمی است.",
+      "cap": "کلاهک ۴–۱۰ سانتی‌متر عرض دارد، به‌ندرت تا ۱۲ سانتی‌متر، در آغاز نیم‌کروی و بعد محدب تا مسطح است و گاهی برآمدگی کوتاه و پهنی دارد. صاف است، در هوای مرطوب چسبناک و در حالت خشک براق، با رشته‌های شعاعی ظریف، و رنگ آن از خاکستری‌قهوه‌ای از طریق قهوه‌ای ارغوانی تا خاکستری مایل به بنفش متغیر است و معمولاً در مرکز تیره‌تر است. اغلب چند بقایای نازک و مسطح خاکستری تا خاکستری‌بنفش از پردهٔ پوششی روی آن دیده می‌شود که باران می‌تواند آن‌ها را بشوید. لبه صاف است و شیاردار نیست.",
+      "hymenium": "تیغه‌ها سفید تا سفیدرنگ، نسبتاً متراکم و آزادند و میان تیغه‌های بلند، تیغه‌های کوتاه‌تر وجود دارد. لبهٔ تیغه‌ها ریزپوسته‌دار است و سطح آن‌ها با افزایش سن ممکن است کمی تیره شود.",
+      "stipe": "ساقه ۶–۱۲ سانتی‌متر طول و ۰٫۶–۱٫۵ سانتی‌متر ضخامت دارد، استوانه‌ای یا کمی باریک‌شونده به سمت بالا، سفیدرنگ و بالای حلقه ریز شیاردار است. زیر حلقه با رشته‌های خاکستری تا خاکستری‌بنفش پوشیده شده که می‌توانند نوارهای زیگزاگی کم‌رنگ بسازند. در جوانی سفت و توپر است و بعدتر با مغزی پنبه‌ای پر می‌شود. حلقهٔ نازک و دامن‌مانند بالای ساقه قرار دارد. در آغاز سفیدرنگ تا خاکستری روشن است و به‌زودی خاکستری‌بنفش می‌شود، اغلب به ساقه می‌چسبد یا با افزایش سن ناپدید می‌شود. پایه به غده‌ای گرد به عرض ۱٫۲–۳٫۶ سانتی‌متر با لبهٔ تیز متورم می‌شود و دور لبه، یقه‌ای کوتاه و نرم، سفیدرنگ تا خاکستری از بقایای ولوا (۱–۶ میلی‌متر) آزادانه ایستاده است.",
+      "flesh": "گوشت سفید و نرم است، درست زیر پوست کلاهک لایهٔ نازکی خاکستری‌بنفش دارد و با بریدن تغییر رنگ نمی‌دهد. بوی سیب‌زمینی خام می‌دهد و طعم ترب دارد.",
+      "sporePrint": "اسپورپرینت سفید است. اسپورها کروی تا تقریباً کروی، صاف و بی‌رنگ‌اند، به اندازهٔ ۷–۱۰ میکرومتر، و در ید آبی‌سیاه می‌شوند (آمیلوئید).",
+      "habitat": "روی خاک در جنگل‌های مخروطی می‌روید، بیشتر زیر نوئل و کاج و همچنین زیر شو، به‌ندرت در جنگل‌های آمیخته با توس یا راش، در خاک اسیدی و کم‌مواد مغذی. با درختان به‌صورت شریک اکتومیکوریزی زندگی می‌کند و تکی یا در گروه‌های کوچک می‌روید. در اروپا بیشتر از ژوئیه تا اکتبر، گاهی تا نوامبر، میوه می‌دهد، با اوج در اوت و سپتامبر، و در نواحی تپه‌ای، کوهستان و شمال رایج‌تر از دشت‌های گرم است.",
+      "uses": "سمی است و برای خوردن مناسب نیست. بوفوتنین دارد که گرما می‌تواند آن را تجزیه کند، و موادی که معده و روده را تحریک می‌کنند و با پختن از بین نمی‌روند، بنابراین حتی پخته‌شده هم می‌تواند مسمومیت ایجاد کند. افزون بر این، بسیار شبیه آمانیتاهای روشن دیگر است که برخی از آن‌ها کشنده‌اند، پس هرگز نباید آن را برای آشپزخانه جمع کرد.",
+      "confusion": "Amanita excelsa ساقهٔ ستبرتر، سطح بالایی حلقهٔ آشکارا شیاردار، غده‌ای بدون لبهٔ تیز و بدون یقهٔ آزاد ولوا و کلاهکی خاکستری‌قهوه‌ای با زگیل‌های خاکستری و بدون رنگ بنفش دارد؛ با احتیاط خوراکی است. Amanita pantherina کلاهکی قهوه‌ای تا شاه‌بلوطی با زگیل‌های کوچک سفید خالص، لبهٔ شیاردار، غده‌ای با یک یا دو لبهٔ برگشتهٔ یقه‌مانند دارد و رنگ خاکستری‌بنفش ندارد؛ سمی است. Amanita citrina کلاهکی لیمویی کم‌رنگ تا سفید مایل به سبز با بقایای پردهٔ بزرگ، ضخیم و سفیدرنگ و حلقه‌ای سفید تا زرد کم‌رنگ دارد که از بالا شیاردار است؛ سمی است. Amanita rubescens کلاهکی قهوه‌ای مایل به قرمز با زگیل‌های خاکستری‌صورتی و گوشتی دارد که با بریدن یا آسیب صورتی تا قرمز می‌شود، به‌ویژه در پایهٔ ساقه؛ غده لبهٔ تیز ندارد؛ فقط پس از پختن کامل خوراکی است.",
+      "notes": "بهترین راهنما مجموعهٔ ویژگی‌هاست: کلاهک خاکستری‌قهوه‌ای تا خاکستری‌بنفش، حلقهٔ نازک خاکستری‌بنفش، تیغه‌های سفید، غدهٔ گرد با لبهٔ تیز و یقهٔ نرم آزاد، بوی سیب‌زمینی و رویشگاه زیر درختان مخروطی. رنگ کلاهک به‌تنهایی کافی نیست، زیرا بقایای پرده می‌توانند شسته شوند و رنگ‌ها محو شوند، و در جنگل‌های اروپا آمانیتاهای کشنده‌ای مانند Amanita phalloides نیز می‌رویند، بنابراین هر آمانیتا باید بر پایهٔ همهٔ ویژگی‌ها با هم شناسایی شود.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "fi": {
+      "description": "Keskikokoinen kärpässieni havumetsissä, jolla on harmaanruskea tai violetinharmaa, kiiltävä lakki, valkoiset heltat, ohut harmaanvioletti rengas ja varren tyvellä pyöreä, teräväreunainen mukula. Lihassa on raa'an perunan haju ja retiisin maku. Se kasvaa maassa, enimmäkseen loppukesällä ja syksyllä, ja on myrkyllinen.",
+      "cap": "Lakki on 4–10 cm leveä, harvoin jopa 12 cm, aluksi puolipallomainen, myöhemmin kupera tai litteä, joskus matalalla, leveällä kummulla. Se on sileä, märkänä tahmea ja kuivana kiiltävä, ja siinä on hienoja säteittäisiä säikeitä. Väri vaihtelee harmaanruskeasta purppuranruskean kautta violetinharmaaseen, yleensä keskeltä tummempi. Lakissa on usein muutamia ohuita, litteitä, harmaita tai violetinharmaita yleisvelumin jäänteitä, jotka sade voi pestä pois. Reuna on sileä eikä uurteinen.",
+      "hymenium": "Heltat ovat valkoiset tai valkeahkot, melko tiheässä ja varresta irrallaan, ja pitkien heltojen välissä on lyhyempiä. Terät ovat hienosti hiutaleiset, ja heltojen sivut voivat vanhetessa tummua hieman.",
+      "stipe": "Jalka on 6–12 cm pitkä ja 0,6–1,5 cm paksu, lieriömäinen tai ylöspäin hieman kapeneva, valkeahko ja renkaan yläpuolelta hienosti uurteinen. Renkaan alapuolella sitä peittävät harmaat tai violetinharmaat säikeet, jotka voivat muodostaa himmeitä siksak-vöitä. Nuorena se on kiinteä ja täyteläinen, myöhemmin puuvillamaisen ytimen täyttämä. Ohut, hameenomainen rengas on korkealla jalassa. Se on aluksi valkeahko tai vaaleanharmaa ja pian harmaanvioletti, painuu usein jalkaa vasten tai katoaa iän myötä. Tyvi pullistuu pyöreäksi, 1,2–3,6 cm leveäksi mukulaksi, jonka reuna on terävä, ja reunan ympärillä on vapaana lyhyt, pehmeä, valkeahko tai harmaa kauluksenomainen jäänne tupesta (1–6 mm).",
+      "flesh": "Liha on valkoista ja pehmeää, aivan lakin pintakalvon alla on ohut harmaanvioletti kerros, eikä liha muuta väriään leikattaessa. Siinä on raa'an perunan haju ja retiisin maku.",
+      "sporePrint": "Itiöpöly on valkoista. Itiöt ovat pyöreitä tai lähes pyöreitä, sileitä ja väriltään värittömiä, 7–10 µm, ja jodissa ne värjäytyvät sinimustiksi (amyloidisia).",
+      "habitat": "Se kasvaa maassa havumetsissä, enimmäkseen kuusten ja mäntyjen alla sekä jalokuusten alla, harvoin koivua tai pyökkiä kasvavissa sekametsissä, happamalla, ravinteiköyhällä maalla. Se elää puiden kanssa ektomykorritsassa ja kasvaa yksittäin tai pienissä ryhmissä. Euroopassa se kasvattaa itiöemiä pääosin heinäkuusta lokakuuhun, joskus marraskuuhun asti, huippuna elo- ja syyskuu, ja se on yleisempi kumpuilevassa maastossa, vuoristoissa ja pohjoisessa kuin lämpimillä alankoalueilla.",
+      "uses": "Myrkyllinen eikä sovellu syötäväksi. Se sisältää bufoteniinia, jonka lämpö voi hajottaa, sekä vatsaa ja suolistoa ärsyttäviä aineita, jotka eivät katoa keitettäessä, joten se voi aiheuttaa myrkytyksen kypsennettynäkin. Lisäksi se muistuttaa paljon muita vaaleita kärpässieniä, joista osa on tappavan myrkyllisiä, joten sitä ei saa koskaan kerätä ruoaksi.",
+      "confusion": "Savukärpässieni (Amanita excelsa) on jalaltaan tanakampi, sen renkaan yläpinta on selvästi uurteinen, mukulassa ei ole terävää reunaa eikä vapaata tupen kaulusta, ja lakki on harmaanruskea harmaine hiutaleineen ilman violettia sävyä; se on syötävä varauksin. Pantterikärpässieni (Amanita pantherina) on lakiltaan ruskea tai kastanjanruskea, siinä on pieniä puhtaanvalkoisia hiutaleita, reuna on uurteinen, mukulassa on yksi tai kaksi käänteistä, kauluksenomaista reunaa, eikä siinä ole violetinharmaita värejä; se on myrkyllinen. Keltakärpässieni (Amanita citrina) on lakiltaan vaalea sitruunankeltainen tai vihertävänvalkoinen, siinä on suuria, paksuja, valkeahkoja velumin jäänteitä ja valkoinen tai vaaleankeltainen, yläpuolelta uurteinen rengas; se on myrkyllinen. Rusokärpässieni (Amanita rubescens) on lakiltaan punaruskea, siinä on vaaleanpunaisenharmaita hiutaleita, ja sen liha muuttuu leikattaessa tai vaurioituessa vaaleanpunaiseksi tai punaiseksi, erityisesti jalan tyvestä; mukulassa ei ole terävää reunaa; se on syötävä vain läpikypsennettynä.",
+      "notes": "Paras tuntomerkki on yhdistelmä: harmaanruskea tai violetinharmaa lakki, ohut harmaanvioletti rengas, valkoiset heltat, pyöreä mukula terävine reunoineen ja pehmeine vapaine kauluksineen, perunan haju ja kasvupaikka havupuiden alla. Pelkkä lakin väri ei riitä, koska velumin jäänteet voivat huuhtoutua pois ja värit haalistuvat, ja Euroopan metsissä kasvaa myös tappavan myrkyllisiä kärpässieniä, kuten kavalakärpässieni, joten jokainen kärpässieni on määritettävä kaikkien tuntomerkkien perusteella yhdessä.",
+      "names": [],
+      "sourceUrls": [
+        "https://fi.wikipedia.org/wiki/Kangask%C3%A4rp%C3%A4ssieni",
+        "https://api.gbif.org/v1/species/5240279/vernacularNames"
+      ],
+      "label": "kangaskärpässieni"
+    },
+    "fr": {
+      "description": "Une amanite de taille moyenne des forêts de conifères, au chapeau brun grisâtre à gris violacé luisant, aux lames blanches, à l'anneau mince gris violacé et au bulbe arrondi à la base du pied, à bord net. La chair sent la pomme de terre crue et a un goût de radis. Elle pousse sur le sol, surtout à la fin de l'été et en automne, et elle est toxique.",
+      "cap": "Le chapeau mesure 4–10 cm de diamètre, rarement jusqu'à 12 cm, d'abord hémisphérique, puis convexe à plat, parfois avec un large mamelon bas. Il est lisse, visqueux par temps humide et luisant par temps sec, avec de fines fibres radiales, et sa couleur va du brun grisâtre au brun pourpre puis au gris violacé, souvent plus foncée au centre. Il porte souvent quelques minces plaques plates, grises à gris violacé, de voile que la pluie peut emporter. La marge est lisse et non striée.",
+      "hymenium": "Les lames sont blanches à blanchâtres, assez serrées et libres, avec des lamelles plus courtes entre les longues. Les arêtes sont finement floconneuses et les faces peuvent foncer légèrement avec l'âge.",
+      "stipe": "Le pied mesure 6–12 cm de long et 0,6–1,5 cm d'épaisseur, cylindrique ou légèrement aminci vers le haut, blanchâtre et finement strié au-dessus de l'anneau. Sous l'anneau, il est couvert de fibres grises à gris violacé qui peuvent former de faibles bandes en zigzag. Jeune, il est ferme et plein, puis rempli d'une moelle cotonneuse. L'anneau mince, en forme de jupe, est situé haut sur le pied. Il est d'abord blanchâtre à gris clair, puis vite gris violacé, et il se rabat souvent contre le pied ou disparaît avec l'âge. La base se renfle en un bulbe arrondi de 1,2–3,6 cm de large, à bord net, et un court collier mou, blanchâtre à gris, issu de la volve (1–6 mm) se tient libre autour du bord.",
+      "flesh": "La chair est blanche et molle, avec une mince couche gris violacé juste sous la cuticule du chapeau, et elle ne change pas de couleur à la coupe. Elle sent la pomme de terre crue et a un goût de radis.",
+      "sporePrint": "La sporée est blanche. Les spores sont globuleuses à presque globuleuses, lisses et incolores, de 7–10 µm, et prennent une teinte bleu noir dans l'iode (amyloïdes).",
+      "habitat": "Elle pousse sur le sol dans les forêts de conifères, surtout sous les épicéas et les pins, ainsi que sous les sapins, rarement dans les forêts mixtes avec du bouleau ou du hêtre, sur sol acide et pauvre en nutriments. Elle vit avec les arbres en association ectomycorhizienne et pousse isolée ou en petits groupes. En Europe, elle fructifie surtout de juillet à octobre, parfois jusqu'en novembre, avec un pic en août et septembre, et elle est plus fréquente en collines, en montagne et dans le nord que dans les plaines chaudes.",
+      "uses": "Toxique et impropre à la consommation. Elle contient de la bufoténine, que la chaleur peut détruire, et des substances irritantes pour l'estomac et l'intestin que la cuisson n'élimine pas, de sorte qu'elle peut provoquer une intoxication même cuite. Elle ressemble en outre beaucoup à d'autres amanites claires, dont certaines sont mortelles, et il ne faut donc jamais la récolter pour la cuisine.",
+      "confusion": "L'amanite épaisse (Amanita excelsa) a un pied plus robuste, un anneau nettement strié sur sa face supérieure, un bulbe sans bord net ni collier de volve libre et un chapeau brun grisâtre à verrues grises, sans teinte violette ; elle est comestible sous conditions. L'amanite panthère (Amanita pantherina) a un chapeau brun à brun marron avec de petites verrues d'un blanc pur, une marge striée, un bulbe portant un ou deux bords roulés en forme de collerette et aucune couleur gris violacé ; elle est toxique. L'amanite citrine (Amanita citrina) a un chapeau jaune citron pâle à blanc verdâtre, avec de grandes plaques épaisses blanchâtres de voile, et un anneau blanc à jaune pâle, strié dessus ; elle est toxique. L'amanite rougissante (Amanita rubescens) a un chapeau brun rouge à verrues gris rosé et une chair qui rosit ou rougit à la coupe ou à la blessure, surtout à la base du pied ; le bulbe n'a pas de bord net ; elle n'est comestible qu'après une cuisson complète.",
+      "notes": "Le meilleur repère est l'ensemble des caractères : chapeau brun grisâtre à gris violacé, anneau mince gris violacé, lames blanches, bulbe arrondi à bord net et collier mou libre, odeur de pomme de terre et habitat sous les conifères. La couleur du chapeau seule ne suffit pas, car les plaques de voile peuvent être lavées et les couleurs pâlir, et des amanites mortelles comme l'amanite phalloïde poussent aussi dans les forêts d'Europe ; chaque amanite doit donc être déterminée d'après tous les caractères réunis.",
+      "names": [],
+      "sourceUrls": [
+        "https://taxref.mnhn.fr/api/taxa/39119",
+        "https://gd.eppo.int/taxon/AMTPO"
+      ],
+      "label": "amanite porphyre"
+    },
+    "he": {
+      "description": "אמניטה בגודל בינוני של יערות מחטניים, עם כובע מבריק בגוון חום-אפור עד אפור-סגלגל, למלות לבנות, טבעת דקה אפורה-סגולה וגבעול שבבסיסו פקעת מעוגלת בעלת שפה חדה. הבשר מריח כמו תפוח אדמה נא וטעמו כשל צנון. היא גדלה על הקרקע, בעיקר בסוף הקיץ ובסתיו, והיא רעילה.",
+      "cap": "הכובע ברוחב 4–10 ס\"מ, לעיתים נדירות עד 12 ס\"מ, תחילה חצי-כדורי ואחר כך קמור עד שטוח, ולפעמים עם בליטה נמוכה ורחבה. הוא חלק, דביק כשהוא רטוב ומבריק כשהוא יבש, עם סיבים רדיאליים דקים, וצבעו נע מחום-אפור דרך חום-סגול עד אפור-סגלגל, בדרך כלל כהה יותר במרכז. לעיתים קרובות יש עליו כמה שרידי מעטפת דקים, שטוחים, אפורים עד אפורים-סגלגלים, שהגשם יכול לשטוף. השוליים חלקים ואינם מחורצים.",
+      "hymenium": "הלמלות לבנות עד לבנבנות, צפופות למדי וחופשיות, ובין הארוכות יש קצרות יותר. הקצוות קשקשיים דק, ופני הלמלות עשויים להכהות מעט עם הגיל.",
+      "stipe": "הגבעול באורך 6–12 ס\"מ ובעובי 0.6–1.5 ס\"מ, גלילי או מעט צר כלפי מעלה, לבנבן ומחורץ דק מעל הטבעת. מתחת לטבעת הוא מכוסה בסיבים אפורים עד אפורים-סגלגלים היכולים ליצור פסים חלשים בצורת זיגזג. כשהוא צעיר הוא קשה ומלא, ובהמשך מלא בתוך צמרירי. הטבעת הדקה, דמוית חצאית, ממוקמת גבוה על הגבעול. בתחילה היא לבנבנה עד אפורה בהירה, עד מהרה אפורה-סגולה, ולעיתים קרובות נצמדת לגבעול או נעלמת עם הגיל. הבסיס מתנפח לפקעת מעוגלת ברוחב 1.2–3.6 ס\"מ עם שפה חדה, וסביב השפה עומד חופשי צווארון קצר ורך, לבנבן עד אפור, משרידי הנרתיק (1–6 מ\"מ).",
+      "flesh": "הבשר לבן ורך, ומתחת לעור הכובע יש שכבה דקה אפורה-סגולה, והוא אינו משנה צבע בחיתוך. הוא מריח כמו תפוח אדמה נא וטעמו כשל צנון.",
+      "sporePrint": "הדפס הנבגים לבן. הנבגים כדוריים עד כמעט כדוריים, חלקים וחסרי צבע, בגודל 7–10 מיקרומטר, ובתמיסת יוד הם נצבעים בכחול-שחור (עמילואידיים).",
+      "habitat": "היא גדלה על הקרקע ביערות מחטניים, בעיקר מתחת לאשוחים ולאורנים וגם מתחת לאשוחיות, ולעיתים נדירות ביערות מעורבים עם ליבנה או אשור, בקרקע חומצית ודלת חומרי הזנה. היא חיה עם העצים כשותפה אקטומיקוריזית וגדלה בודדת או בקבוצות קטנות. באירופה היא נושאת פירות בעיקר מיולי עד אוקטובר, לעיתים עד נובמבר, עם שיא באוגוסט ובספטמבר, והיא נפוצה יותר באזורי גבעות, בהרים ובצפון מאשר במישורים חמים.",
+      "uses": "רעילה ואינה מתאימה לאכילה. היא מכילה בופוטנין, שחום יכול לפרק, וחומרים המגרים את הקיבה והמעיים ואינם נעלמים בבישול, ולכן היא עלולה לגרום הרעלה גם לאחר בישול. בנוסף היא דומה מאוד לאמניטות בהירות אחרות, שחלקן קטלניות, ולכן אסור לאסוף אותה לצורכי מטבח.",
+      "confusion": "Amanita excelsa בעלת גבעול עבה יותר, צד עליון מחורץ בבירור של הטבעת, פקעת ללא שפה חדה וללא צווארון נרתיק חופשי, וכובע חום-אפור עם יבלות אפורות ללא גוון סגול; היא אכילה בזהירות. Amanita pantherina בעלת כובע חום עד ערמוני עם יבלות קטנות לבנות לגמרי, שוליים מחורצים, פקעת עם שפה אחת או שתיים מקופלות דמויות צווארון, וללא צבעים אפורים-סגולים; היא רעילה. Amanita citrina בעלת כובע צהוב-לימוני חיוור עד לבן-ירקרק עם שרידי מעטפת גדולים, עבים ולבנבנים, וטבעת לבנה עד צהובה חיוורת, מחורצת מלמעלה; היא רעילה. Amanita rubescens בעלת כובע חום-אדמדם עם יבלות אפורות-ורדרדות ובשר שהופך ורוד עד אדום בחיתוך או בפגיעה, במיוחד בבסיס הגבעול; לפקעת אין שפה חדה; היא אכילה רק לאחר בישול יסודי.",
+      "notes": "הסימן המנחה הטוב ביותר הוא צירוף התכונות: כובע חום-אפור עד אפור-סגלגל, טבעת דקה אפורה-סגולה, למלות לבנות, פקעת מעוגלת עם שפה חדה וצווארון חופשי ורך, ריח תפוח אדמה ובית גידול מתחת לעצים מחטניים. צבע הכובע לבדו אינו מספיק, משום ששרידי המעטפת עלולים להישטף והצבעים דוהים, וביערות אירופה גדלות גם אמניטות קטלניות כמו Amanita phalloides, ולכן יש לזהות כל אמניטה לפי כל התכונות יחד.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hi": {
+      "description": "शंकुधारी जंगलों का एक मध्यम आकार का अमानिटा, जिसकी टोपी भूरे-धूसर से बैंगनी-धूसर और चमकदार होती है, गिल्स सफेद होती हैं, छल्ला पतला धूसर-बैंगनी होता है और डंठल के आधार पर तीखे किनारे वाला गोल कंद होता है। इसके गूदे से कच्चे आलू जैसी गंध आती है और स्वाद मूली जैसा होता है। यह ज़मीन पर उगता है, ज़्यादातर गर्मियों के अंत और पतझड़ में, और विषैला है।",
+      "cap": "टोपी का व्यास 4–10 सेमी होता है, कभी-कभी 12 सेमी तक, शुरू में अर्धगोलाकार और बाद में उत्तल से सपाट, कभी-कभी निचले चौड़े उभार के साथ। यह चिकनी होती है, गीले मौसम में चिपचिपी और सूखने पर चमकदार, बारीक अरीय रेशों के साथ, और इसका रंग भूरे-धूसर से बैंगनी-भूरे होते हुए बैंगनी-धूसर तक बदलता है, आमतौर पर बीच में अधिक गहरा। इस पर अक्सर आवरण के कुछ पतले, सपाट, धूसर से बैंगनी-धूसर अवशेष होते हैं जिन्हें बारिश धो सकती है। किनारा चिकना होता है और धारीदार नहीं होता।",
+      "hymenium": "गिल्स सफेद से सफेदी लिए हुए, काफ़ी सघन और मुक्त होती हैं, और लंबी गिल्स के बीच छोटी गिल्स होती हैं। किनारे बारीक पपड़ीदार होते हैं और उम्र के साथ सतहें थोड़ी गहरी हो सकती हैं।",
+      "stipe": "डंठल 6–12 सेमी लंबा और 0.6–1.5 सेमी मोटा होता है, बेलनाकार या ऊपर की ओर थोड़ा पतला, सफेदी लिए हुए और छल्ले के ऊपर बारीक धारीदार। छल्ले के नीचे यह धूसर से बैंगनी-धूसर रेशों से ढका होता है जो हल्की टेढ़ी-मेढ़ी पट्टियाँ बना सकते हैं। जवान होने पर यह ठोस और भरा होता है, बाद में रूई जैसे गूदे से भर जाता है। पतला, स्कर्ट जैसा छल्ला डंठल पर ऊँचा होता है। यह शुरू में सफेदी लिए हुए से हल्का धूसर होता है और जल्द ही धूसर-बैंगनी हो जाता है, अक्सर डंठल से चिपक जाता है या उम्र के साथ गायब हो जाता है। आधार 1.2–3.6 सेमी चौड़े गोल कंद में फूल जाता है जिसका किनारा तीखा होता है, और किनारे के चारों ओर वोल्वा के अवशेषों का छोटा, मुलायम, सफेदी लिए हुए से धूसर कॉलर (1–6 मिमी) स्वतंत्र खड़ा रहता है।",
+      "flesh": "गूदा सफेद और मुलायम होता है, टोपी की त्वचा के ठीक नीचे पतली धूसर-बैंगनी परत होती है, और काटने पर रंग नहीं बदलता। इससे कच्चे आलू जैसी गंध आती है और स्वाद मूली जैसा होता है।",
+      "sporePrint": "बीजाणु छाप सफेद होती है। बीजाणु गोलाकार से लगभग गोलाकार, चिकने और रंगहीन होते हैं, आकार 7–10 माइक्रोमीटर, और आयोडीन में नीले-काले हो जाते हैं (अमाइलॉइड)।",
+      "habitat": "यह शंकुधारी जंगलों में ज़मीन पर उगता है, ज़्यादातर स्प्रूस और चीड़ के नीचे तथा फर के नीचे भी, कभी-कभार बर्च या बीच वाले मिश्रित जंगलों में, अम्लीय और पोषक तत्वों से गरीब मिट्टी में। यह पेड़ों के साथ एक्टोमाइकोराइज़ल साझेदार के रूप में रहता है और अकेला या छोटे समूहों में उगता है। यूरोप में यह मुख्यतः जुलाई से अक्टूबर तक, कभी-कभी नवंबर तक फल देता है, अगस्त और सितंबर में चरम पर, और गर्म मैदानों की तुलना में पहाड़ियों, पर्वतों और उत्तर में अधिक आम है।",
+      "uses": "विषैला और खाने के लिए अनुपयुक्त। इसमें बुफ़ोटेनिन होता है, जिसे ताप नष्ट कर सकता है, और ऐसे पदार्थ होते हैं जो पेट और आँतों में जलन करते हैं और पकाने से नहीं जाते, इसलिए पकाने के बाद भी यह विषाक्तता पैदा कर सकता है। इसके अलावा यह अन्य हल्के रंग के अमानिटा से बहुत मिलता-जुलता है, जिनमें से कुछ घातक हैं, इसलिए इसे रसोई के लिए कभी नहीं तोड़ना चाहिए।",
+      "confusion": "Amanita excelsa का डंठल अधिक मोटा होता है, छल्ले का ऊपरी भाग स्पष्ट धारीदार होता है, कंद पर तीखा किनारा और खुला वोल्वा कॉलर नहीं होता, और टोपी बैंगनी आभा के बिना धूसर मस्सों वाली भूरे-धूसर रंग की होती है; यह सावधानी के साथ खाद्य है। Amanita pantherina की टोपी भूरी से शाहबलूत रंग की होती है जिस पर छोटे शुद्ध सफेद मस्से होते हैं, किनारा धारीदार होता है, कंद पर एक या दो मुड़े हुए कॉलर जैसे किनारे होते हैं, और बैंगनी-धूसर रंग नहीं होते; यह विषैला है। Amanita citrina की टोपी हल्के नींबू-पीले से हरे-सफेद रंग की होती है जिस पर बड़े, मोटे, सफेदी लिए हुए आवरण-अवशेष होते हैं, और छल्ला सफेद से हल्का पीला तथा ऊपर से धारीदार होता है; यह विषैला है। Amanita rubescens की टोपी लालिमा लिए भूरी होती है जिस पर गुलाबी-धूसर मस्से होते हैं, और गूदा काटने या चोट लगने पर गुलाबी से लाल हो जाता है, खासकर डंठल के आधार पर; कंद पर तीखा किनारा नहीं होता; यह केवल अच्छी तरह पकाने पर खाद्य है।",
+      "notes": "सबसे अच्छा मार्गदर्शक लक्षणों का संयोजन है: भूरे-धूसर से बैंगनी-धूसर टोपी, पतला धूसर-बैंगनी छल्ला, सफेद गिल्स, तीखे किनारे और मुलायम मुक्त कॉलर वाला गोल कंद, आलू की गंध और शंकुधारी पेड़ों के नीचे का आवास। केवल टोपी का रंग पर्याप्त नहीं है, क्योंकि आवरण के अवशेष धुल सकते हैं और रंग फीके पड़ जाते हैं, और यूरोप के जंगलों में Amanita phalloides जैसे घातक अमानिटा भी उगते हैं, इसलिए हर अमानिटा की पहचान सभी लक्षणों को मिलाकर की जानी चाहिए।",
+      "names": [],
+      "sourceUrls": []
+    },
+    "hr": {
+      "description": "Srednje velika muhara crnogoričnih šuma sa sivosmeđim do ljubičastosivim sjajnim klobukom, bijelim listićima, tankim sivoljubičastim prstenom i okruglom gomoljem na dnu stručka s oštrim rubom. Meso miriše na sirovi krumpir i ima okus po rotkvici. Raste na tlu, većinom kasno ljeti i u jesen, i otrovna je.",
+      "cap": "Klobuk je promjera 4–10 cm, rijetko do 12 cm, isprva polukuglast, kasnije ispupčen do ravan, ponekad s niskom širokom kvržicom. Gladak je, vlažan ljepljiv, a suh sjajan, s finim zrakastim vlaknima, a boja mu ide od sivosmeđe preko purpurnosmeđe do ljubičastosive, obično tamnija u sredini. Često nosi nekoliko tankih, ravnih, sivih do ljubičastosivih ostataka ovoja koje kiša može isprati. Rub je gladak i nije rebrast.",
+      "hymenium": "Listići su bijeli do bjelkasti, prilično gusti i slobodni, a među dugim listićima nalaze se kraći. Oštrice su fino ljuskave, a plohe s godinama mogu lagano potamniti.",
+      "stipe": "Stručak je dug 6–12 cm i debeo 0,6–1,5 cm, valjkast ili prema vrhu lagano sužen, bjelkast i iznad prstena fino užlijebljen. Ispod prstena prekriven je sivim do ljubičastosivim vlaknima koja mogu tvoriti neizraziti cikcakasti uzorak pojaseva. Mlad je čvrst i pun, kasnije ispunjen pamučastom srži. Tanak, suknjasti prsten sjedi visoko na stručku. Isprva je bjelkast do svijetlosiv, uskoro sivoljubičast, često priliježe uz stručak ili s godinama nestaje. Podnožje se širi u okrugli gomolj širok 1,2–3,6 cm s oštrim rubom, a oko ruba slobodno stoji kratak, mekan, bjelkast do siv ovratnik od ostataka ovoja (1–6 mm).",
+      "flesh": "Meso je bijelo i mekano, tik ispod kožice klobuka s tankim sivoljubičastim slojem, i na presjeku ne mijenja boju. Miriše na sirovi krumpir i ima okus po rotkvici.",
+      "sporePrint": "Otisak spora je bijel. Spore su kuglaste do gotovo kuglaste, glatke i bezbojne, veličine 7–10 µm, a u jodu se boje modrocrno (amiloidne).",
+      "habitat": "Raste na tlu u crnogoričnim šumama, većinom pod smrekama i borovima, ali i pod jelama, rijetko u mješovitim šumama s brezom ili bukvom, na kiselom tlu siromašnom hranjivima. S drvećem živi kao ektomikorizni partner i raste pojedinačno ili u malim skupinama. U Europi plodi uglavnom od srpnja do listopada, ponekad do studenoga, s vrhuncem u kolovozu i rujnu, a češća je u brežuljkastim i planinskim krajevima i na sjeveru nego u toplim nizinama.",
+      "uses": "Otrovna je i nije za jelo. Sadrži bufotenin, koji toplina može razgraditi, te tvari koje nadražuju želudac i crijeva, a kuhanjem se ne uklanjaju, pa i kuhana može izazvati trovanje. Uz to je vrlo slična drugim svijetlim muharama, od kojih su neke smrtno otrovne, zato se nikada ne smije skupljati za stol.",
+      "confusion": "Prava tigrica (Amanita excelsa) ima robusniji stručak, jasno užlijebljenu gornju stranu prstena, gomolj bez oštrog ruba i bez slobodnog ovratnika od ovoja te sivosmeđi klobuk sa sivim bradavicama bez ljubičastog tona; uvjetno je jestiva. Panterova muhara (Amanita pantherina) ima smeđi do kestenjasti klobuk s malim čisto bijelim bradavicama, rebrast rub, gomolj s jednim ili dva podvinuta ruba nalik ovratniku i nema nikakvih ljubičastosivih boja; otrovna je. Žućkasta pupavka (Amanita citrina) ima svijetlolimunast do zelenkastobijel klobuk s velikim, debelim, bjelkastim ostacima ovoja te bijel do svijetložut prsten, odozgo užlijebljen; otrovna je. Biserna muhara (Amanita rubescens) ima crvenosmeđi klobuk s ružičastosivim bradavicama i meso koje na presjeku ili pri ozljedi poprima ružičastu do crvenu boju, osobito u podnožju stručka; gomolj nema oštar rub; jestiva je samo nakon temeljite toplinske obrade.",
+      "notes": "Najbolji putokaz je skup obilježja: sivosmeđi do ljubičastosivi klobuk, tanak sivoljubičasti prsten, bijeli listići, okrugli gomolj s oštrim rubom i mekanim slobodnim ovratnikom, miris po krumpiru i stanište pod crnogoricom. Sama boja klobuka nije dovoljna jer se ostaci ovoja mogu isprati, a boje blijede, a u europskim šumama rastu i smrtno otrovne muhare, primjerice zelena pupavka, zato se svaka muhara mora određivati prema svim obilježjima zajedno.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.cromushrooms.eu/pregled-vrsta?id=97&option=com_content&view=article"
+      ],
+      "label": "grimizna muhara"
+    },
+    "hu": {
+      "description": "Közepes termetű galóca tűlevelű erdőkben, szürkésbarnától ibolyás szürkéig terjedő, fényes kalappal, fehér lemezekkel, vékony szürkés ibolyaszínű gyűrűvel és a tönk tövén éles szélű, gömbölyded gumóval. A húsa nyers burgonyára emlékeztető szagú, íze retekszerű. A talajon terem, többnyire nyár végén és ősszel, és mérgező.",
+      "cap": "A kalap 4–10 cm széles, ritkán akár 12 cm, eleinte félgömb alakú, később domború, majd lapos, olykor alacsony, széles púppal. Sima, nedvesen ragacsos, szárazon fényes, finom sugárirányú szálakkal, színe a szürkésbarnától a bíborbarnán át az ibolyás szürkéig változik, többnyire középen sötétebb. Gyakran néhány vékony, lapos, szürke vagy ibolyás szürke burokmaradvány van rajta, amelyet az eső lemoshat. A széle sima, nem barázdált.",
+      "hymenium": "A lemezek fehértől fehéresig terjednek, elég sűrűek és szabadok, a hosszú lemezek között rövidebbek is vannak. Az élük finoman pelyhes, az oldalak az életkorral kissé sötétedhetnek.",
+      "stipe": "A tönk 6–12 cm hosszú és 0,6–1,5 cm vastag, hengeres vagy felfelé kissé elkeskenyedő, fehéres, és a gyűrű felett finoman barázdált. A gyűrű alatt szürke vagy ibolyás szürke szálak borítják, amelyek halvány cikkcakkos sávokat alkothatnak. Fiatalon kemény és tömör, később vattaszerű bélzettel telt. A vékony, szoknyaszerű gyűrű magasan ül a tönkön. Eleinte fehéres vagy világosszürke, hamarosan szürkés ibolyaszínű, gyakran a tönkhöz simul, vagy idővel eltűnik. A tövén 1,2–3,6 cm széles, gömbölyded, éles szélű gumóvá duzzad, és a szélén szabadon áll egy rövid, puha, fehéres vagy szürke gallérszerű burokmaradvány (1–6 mm).",
+      "flesh": "A húsa fehér és puha, közvetlenül a kalapbőr alatt vékony szürkés ibolyaszínű réteggel, és vágásra nem változtat színt. Nyers burgonyaszagú, íze retekszerű.",
+      "sporePrint": "A spórapor fehér. A spórák gömbölyűek vagy majdnem gömbölyűek, simák és színtelenek, 7–10 µm nagyságúak, jódban kékesfeketére festődnek (amiloidok).",
+      "habitat": "A talajon terem tűlevelű erdőkben, többnyire lucfenyők és fenyők alatt, valamint jegenyefenyők alatt, ritkán nyír vagy bükk elegyes erdőkben, savanyú, tápanyagszegény talajon. A fákkal ektomikorrhiza-társulásban él, és egyesével vagy kis csoportokban nő. Európában főként júliustól októberig terem, olykor novemberig, augusztusi és szeptemberi csúcsponttal, és a dombvidékeken, hegyekben és északon gyakoribb, mint a meleg alföldeken.",
+      "uses": "Mérgező, és nem fogyasztható. Bufotenint tartalmaz, amelyet a hő elbonthat, valamint a gyomrot és a beleket irritáló anyagokat, amelyek főzéssel nem tűnnek el, ezért megfőzve is okozhat mérgezést. Ráadásul nagyon hasonlít más világos galócákra, amelyek egy része halálosan mérgező, ezért soha nem szabad a konyhába gyűjteni.",
+      "confusion": "A szürke galóca (Amanita excelsa) tönkje vaskosabb, a gyűrűje felső felén határozottan barázdált, a gumója nem éles szélű és nincs szabad burokgallérja, a kalapja pedig szürkésbarna, szürke pikkelyekkel, ibolya árnyalat nélkül; feltételesen ehető. A párducgalóca (Amanita pantherina) kalapja barna vagy gesztenyebarna, apró, tisztafehér pelyhekkel, a széle barázdált, a gumóján egy-két visszahajló, gallérszerű perem van, és nincs rajta ibolyás szürke szín; mérgező. A citromgalóca (Amanita citrina) kalapja halvány citromsárga vagy zöldesfehér, nagy, vastag, fehéres burokmaradványokkal, gyűrűje fehér vagy halványsárga, felül barázdált; mérgező. A piruló galóca (Amanita rubescens) kalapja vörösesbarna, rózsaszínes szürke pelyhekkel, húsa vágásra vagy sérülésre rózsaszínűvé, majd vörössé válik, különösen a tönk tövében; a gumójának nincs éles széle; csak alaposan megfőzve ehető.",
+      "notes": "A legjobb támpont a jegyek együttese: szürkésbarnától ibolyás szürkéig terjedő kalap, vékony szürkés ibolyaszínű gyűrű, fehér lemezek, éles szélű gömbölyded gumó puha, szabad gallérral, burgonyaszag és a tűlevelű fák alatti termőhely. A kalap színe önmagában nem elég, mert a burokmaradványok lemosódhatnak, a színek pedig kifakulnak, és az európai erdőkben halálosan mérgező galócák is nőnek, például a gyilkos galóca, ezért minden galócát az összes jegy együttes figyelembevételével kell meghatározni.",
+      "names": [],
+      "sourceUrls": [
+        "https://hu.wikipedia.org/wiki/B%C3%ADbor_gal%C3%B3ca"
+      ],
+      "label": "bíbor galóca"
+    },
+    "id": {
+      "description": "Amanita berukuran sedang dari hutan konifer dengan tudung abu-abu kecokelatan hingga abu-abu keunguan yang mengilap, bilah putih, cincin tipis abu-abu keunguan, dan umbi bulat di pangkal tangkai dengan tepi tajam. Dagingnya berbau kentang mentah dan berasa seperti lobak. Jamur ini tumbuh di tanah, terutama pada akhir musim panas dan musim gugur, dan beracun.",
+      "cap": "Tudung berdiameter 4–10 cm, jarang sampai 12 cm, awalnya setengah bulat, kemudian cembung hingga datar, kadang dengan tonjolan rendah yang lebar. Permukaannya halus, lengket saat basah dan mengilap saat kering, dengan serat radial halus, dan warnanya berkisar dari abu-abu kecokelatan melalui cokelat keunguan sampai abu-abu keunguan, biasanya lebih gelap di tengah. Sering terdapat beberapa sisa selubung yang tipis, rata, abu-abu hingga abu-abu keunguan, yang dapat tercuci hujan. Tepinya halus dan tidak beralur.",
+      "hymenium": "Bilah berwarna putih hingga keputihan, cukup rapat dan bebas dari tangkai, dengan bilah yang lebih pendek di antara bilah yang panjang. Tepinya bersisik halus dan sisi bilah dapat sedikit menggelap seiring usia.",
+      "stipe": "Tangkai panjangnya 6–12 cm dan tebalnya 0,6–1,5 cm, silindris atau sedikit menyempit ke atas, keputihan, dan beralur halus di atas cincin. Di bawah cincin, tangkai tertutup serat abu-abu hingga abu-abu keunguan yang dapat membentuk pita zigzag samar. Saat muda tangkai keras dan padat, kemudian terisi empulur seperti kapas. Cincin tipis menyerupai rok terletak tinggi pada tangkai. Awalnya keputihan hingga abu-abu terang dan segera abu-abu keunguan, sering menempel pada tangkai atau menghilang seiring usia. Pangkalnya membengkak menjadi umbi bulat selebar 1,2–3,6 cm dengan tepi tajam, dan di sekeliling tepi berdiri bebas kerah pendek, lunak, keputihan hingga abu-abu dari sisa volva (1–6 mm).",
+      "flesh": "Daging berwarna putih dan lunak, tepat di bawah kulit tudung terdapat lapisan tipis abu-abu keunguan, dan tidak berubah warna saat dipotong. Dagingnya berbau kentang mentah dan berasa seperti lobak.",
+      "sporePrint": "Cetakan spora berwarna putih. Spora berbentuk bulat hingga hampir bulat, halus, dan tak berwarna, berukuran 7–10 µm, dan menjadi biru kehitaman dalam yodium (amiloid).",
+      "habitat": "Jamur ini tumbuh di tanah pada hutan konifer, terutama di bawah cemara dan pinus serta juga di bawah fir, jarang di hutan campuran dengan birch atau beech, pada tanah asam yang miskin hara. Ia hidup bersama pepohonan sebagai mitra ektomikoriza dan tumbuh sendiri atau dalam kelompok kecil. Di Eropa jamur ini berbuah terutama dari Juli sampai Oktober, kadang hingga November, dengan puncak pada Agustus dan September, dan lebih umum di daerah berbukit, pegunungan, dan wilayah utara daripada di dataran rendah yang hangat.",
+      "uses": "Beracun dan tidak layak dimakan. Jamur ini mengandung bufotenin, yang dapat dirusak oleh panas, serta zat yang mengiritasi lambung dan usus yang tidak hilang dengan dimasak, sehingga dapat menyebabkan keracunan walaupun sudah dimasak. Selain itu jamur ini sangat mirip dengan amanita berwarna terang lainnya, sebagian di antaranya mematikan, sehingga tidak boleh dikumpulkan untuk dapur.",
+      "confusion": "Amanita excelsa memiliki tangkai yang lebih kekar, sisi atas cincin yang jelas beralur, umbi tanpa tepi tajam dan tanpa kerah volva yang bebas, serta tudung abu-abu kecokelatan dengan kutil abu-abu tanpa nuansa ungu; jamur ini dapat dimakan dengan hati-hati. Amanita pantherina memiliki tudung cokelat hingga cokelat kastanye dengan kutil kecil putih murni, tepi beralur, umbi dengan satu atau dua tepi terlipat menyerupai kerah, dan tidak memiliki warna abu-abu keunguan; jamur ini beracun. Amanita citrina memiliki tudung kuning lemon pucat hingga putih kehijauan dengan sisa selubung yang besar, tebal, dan keputihan, serta cincin putih hingga kuning pucat yang beralur di bagian atas; jamur ini beracun. Amanita rubescens memiliki tudung cokelat kemerahan dengan kutil abu-abu kemerahmudaan dan daging yang menjadi merah muda hingga merah saat dipotong atau terluka, terutama di pangkal tangkai; umbinya tidak bertepi tajam; jamur ini hanya dapat dimakan setelah dimasak matang.",
+      "notes": "Petunjuk terbaik adalah gabungan ciri: tudung abu-abu kecokelatan hingga abu-abu keunguan, cincin tipis abu-abu keunguan, bilah putih, umbi bulat dengan tepi tajam dan kerah lunak yang bebas, bau kentang, dan habitat di bawah pohon konifer. Warna tudung saja tidak cukup, karena sisa selubung dapat tercuci dan warna memudar, dan di hutan Eropa juga tumbuh amanita mematikan seperti Amanita phalloides, sehingga setiap amanita harus diidentifikasi berdasarkan seluruh ciri secara bersama-sama.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "it": {
+      "description": "Un'amanita di taglia media dei boschi di conifere, con cappello grigio-bruno a grigio-violaceo lucido, lamelle bianche, un anello sottile grigio-violetto e un bulbo arrotondato alla base del gambo con orlo netto. La carne profuma di patata cruda e sa di ravanello. Cresce sul terreno, soprattutto a fine estate e in autunno, ed è velenosa.",
+      "cap": "Il cappello misura 4–10 cm di diametro, raramente fino a 12 cm, dapprima emisferico, poi convesso fino a piano, a volte con un umbone basso e largo. È liscio, viscido col tempo umido e lucido quando è asciutto, con fini fibre radiali, e il suo colore va dal grigio-bruno al bruno purpureo e al grigio-violaceo, di solito più scuro al centro. Porta spesso alcune sottili placche piatte, da grigie a grigio-violacee, di velo che la pioggia può dilavare. Il margine è liscio e non striato.",
+      "hymenium": "Le lamelle sono da bianche a biancastre, abbastanza fitte e libere, con lamellule più corte tra quelle lunghe. I fili sono finemente fioccosi e le facce possono scurirsi leggermente con l'età.",
+      "stipe": "Il gambo è lungo 6–12 cm e spesso 0,6–1,5 cm, cilindrico o leggermente assottigliato verso l'alto, biancastro e finemente striato sopra l'anello. Sotto l'anello è coperto di fibre da grigie a grigio-violacee che possono formare deboli bande a zigzag. Da giovane è sodo e pieno, poi riempito di un midollo cotonoso. L'anello sottile, a forma di gonnellino, è situato in alto sul gambo. All'inizio è da biancastro a grigio chiaro e presto grigio-violetto, e spesso si appoggia al gambo o scompare con l'età. La base si ingrossa in un bulbo arrotondato largo 1,2–3,6 cm con orlo netto, e intorno all'orlo sta libero un breve colletto molle, da biancastro a grigio, formato da resti della volva (1–6 mm).",
+      "flesh": "La carne è bianca e molle, con un sottile strato grigio-violaceo appena sotto la cuticola del cappello, e non cambia colore al taglio. Ha odore di patata cruda e sapore di ravanello.",
+      "sporePrint": "La sporata è bianca. Le spore sono globose o quasi globose, lisce e incolori, di 7–10 µm, e si colorano di blu-nero con lo iodio (amiloidi).",
+      "habitat": "Cresce sul terreno nei boschi di conifere, soprattutto sotto abeti rossi e pini e anche sotto abeti bianchi, raramente in boschi misti con betulla o faggio, su suolo acido e povero di nutrienti. Vive con gli alberi come partner ectomicorrizico e cresce isolata o in piccoli gruppi. In Europa fruttifica soprattutto da luglio a ottobre, a volte fino a novembre, con un picco in agosto e settembre, ed è più frequente in collina, in montagna e al nord che nelle pianure calde.",
+      "uses": "Velenosa e non adatta al consumo. Contiene bufotenina, che il calore può distruggere, e sostanze che irritano stomaco e intestino e che la cottura non elimina, perciò può causare intossicazione anche se cotta. Inoltre somiglia molto ad altre amanite chiare, alcune delle quali mortali, per cui non va mai raccolta per la cucina.",
+      "confusion": "Amanita excelsa ha un gambo più robusto, un anello con la faccia superiore nettamente striata, un bulbo senza orlo netto né colletto libero di volva e un cappello grigio-bruno con verruche grigie, senza tono violetto; è commestibile con riserva. La tignosa rigata (Amanita pantherina) ha un cappello da bruno a castano con piccole verruche di un bianco puro, un margine striato, un bulbo con uno o due orli rivoltati a forma di colletto e nessun colore grigio-violaceo; è velenosa. La tignosa paglierina (Amanita citrina) ha un cappello giallo limone pallido o bianco-verdastro con grandi placche spesse e biancastre di velo e un anello bianco o giallo pallido, striato sopra; è velenosa. La tignosa vinata (Amanita rubescens) ha un cappello bruno-rossastro con verruche grigio-rosate e una carne che al taglio o alla lesione diventa rosa o rossa, soprattutto alla base del gambo; il bulbo non ha un orlo netto; è commestibile solo se ben cotta.",
+      "notes": "La guida migliore è l'insieme dei caratteri: cappello da grigio-bruno a grigio-violaceo, anello sottile grigio-violetto, lamelle bianche, bulbo arrotondato con orlo netto e colletto molle libero, odore di patata e habitat sotto le conifere. Il solo colore del cappello non basta, perché le placche di velo possono essere dilavate e i colori sbiadiscono, e nei boschi europei crescono anche amanite mortali come la tignosa verdognola; perciò ogni amanita va determinata in base a tutti i caratteri insieme.",
+      "names": [],
+      "sourceUrls": [
+        "https://gd.eppo.int/taxon/AMTPO",
+        "https://www.aranzadi.eus/"
+      ],
+      "label": "agarico porporino"
+    },
+    "ja": {
+      "description": "針葉樹林に生える中型のテングタケ属のキノコで、傘は灰褐色から紫灰色で光沢があり、ひだは白く、つばは薄い灰紫色で、柄の基部には縁の鋭い丸い球根状のふくらみがある。肉は生のジャガイモのにおいがし、ダイコンのような味がする。地上に生え、主に晩夏から秋に発生し、有毒である。",
+      "cap": "傘は直径4–10 cm、まれに12 cmに達し、初め半球形、のち丸山形から平らになり、ときに低く広い突起がある。表面は平滑で、湿ると粘り、乾くと光沢があり、細かい放射状の繊維がある。色は灰褐色から紫褐色を経て紫灰色までさまざまで、中央が濃いことが多い。しばしば薄くて平らな灰色から紫灰色の外被膜の名残が数個つくが、雨で洗い流されることがある。縁は平滑で、条線はない。",
+      "hymenium": "ひだは白色から白っぽく、やや密で、柄に離生し、長いひだの間に短いひだが混じる。ひだの縁は細かい粉状で、ひだの面は成熟すると少し暗くなることがある。",
+      "stipe": "柄は長さ6–12 cm、太さ0.6–1.5 cmで、円柱形か上に向かってやや細く、白っぽく、つばより上は細かい縦溝がある。つばより下は灰色から紫灰色の繊維に覆われ、かすかなジグザグの帯状になることがある。若いときは堅く中実で、のちに綿状の髄で満たされる。薄いスカート状のつばは柄の高い位置につく。初めは白っぽいから淡灰色で、すぐに灰紫色になり、しばしば柄に張りつくか、成熟とともに消える。基部は幅1.2–3.6 cmの丸い球根状にふくらみ、縁は鋭く、縁のまわりには短く柔らかい白っぽいから灰色のつぼの名残のえり(1–6 mm)が自由に立つ。",
+      "flesh": "肉は白色で柔らかく、傘の表皮のすぐ下には薄い灰紫色の層があり、切っても変色しない。生のジャガイモのにおいがし、ダイコンのような味がする。",
+      "sporePrint": "胞子紋は白色である。胞子は球形からほぼ球形で、平滑で無色、大きさは7–10 µmで、ヨウ素で青黒く染まる(アミロイド)。",
+      "habitat": "針葉樹林の地上に生え、主にトウヒやマツの下、またモミの下にも生え、まれにカバノキやブナの混じる林にも生え、酸性で養分の乏しい土壌にみられる。樹木とは外生菌根を形成して共生し、単生または少数が群生する。ヨーロッパでは主に7月から10月、ときに11月まで発生し、8月と9月に最盛期となり、暖かい低地よりも丘陵地、山地、北部で多い。",
+      "uses": "有毒で、食用に適さない。熱で分解されうるブフォテニンと、加熱しても消えない胃腸を刺激する成分を含むため、調理後でも中毒を起こすことがある。また、致命的なものを含む他の白っぽいテングタケ属のキノコによく似ているため、食用に採ってはならない。",
+      "confusion": "キリンタケ(Amanita excelsa)は柄がより太く、つばの上面にはっきりした溝があり、球根状部に鋭い縁も自由なつぼのえりもなく、傘は灰褐色で灰色のいぼがあり紫色を帯びない。注意して食用にされる。テングタケ(Amanita pantherina)は傘が褐色から栗色で小さな純白のいぼがあり、縁に条線があり、球根状部に1〜2本の折り返したえり状の縁があり、紫灰色はない。有毒である。コタマゴテングタケ(Amanita citrina)は傘が淡いレモン黄色から緑白色で、大きく厚い白っぽい外被膜の名残があり、つばは白色から淡黄色で上面に溝がある。有毒である。ガンタケ(Amanita rubescens)は傘が赤褐色でピンクがかった灰色のいぼがあり、肉は切ったり傷つけたりするとピンクから赤に変わる。特に柄の基部で著しく、球根状部に鋭い縁はない。十分に加熱した場合のみ食用になる。",
+      "notes": "最もよい手がかりは特徴の組み合わせである。灰褐色から紫灰色の傘、薄い灰紫色のつば、白いひだ、鋭い縁と柔らかい自由なえりをもつ丸い球根状部、ジャガイモのにおい、そして針葉樹の下という生育場所である。傘の色だけでは不十分で、外被膜の名残は洗い流され、色は褪せることがあり、ヨーロッパの森にはタマゴテングタケのような致命的な毒キノコも生える。そのため、すべてのテングタケ属のキノコは全特徴をあわせて同定しなければならない。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240279/vernacularNames"
+      ],
+      "label": "コテングタケ"
+    },
+    "ko": {
+      "description": "침엽수림에 나는 중간 크기의 광대버섯으로, 갓은 회갈색에서 보라회색까지 윤기가 나고, 주름살은 흰색이며, 고리는 얇은 회보라색이고, 대의 밑동에는 가장자리가 뚜렷한 둥근 알뿌리가 있다. 살에서는 생감자 냄새가 나고 무 맛이 난다. 땅에서 자라며 주로 늦여름과 가을에 나고 독이 있다.",
+      "cap": "갓은 지름 4–10 cm이고 드물게 12 cm까지 자라며, 처음에는 반구형이다가 나중에 볼록형에서 편평형이 되고 때로는 낮고 넓은 돌기가 있다. 표면은 매끄럽고 젖으면 끈적하며 마르면 윤이 나고 가는 방사상 섬유가 있다. 색은 회갈색에서 자갈색을 거쳐 보라회색까지 변하며 보통 가운데가 더 짙다. 흔히 얇고 편평한 회색에서 보라회색의 외피막 조각이 몇 개 붙어 있으며 비에 씻겨 나가기도 한다. 가장자리는 매끄럽고 줄무늬가 없다.",
+      "hymenium": "주름살은 흰색에서 희끄무레한 색이고 다소 촘촘하며 대에서 떨어져 있고, 긴 주름살 사이에 짧은 주름살이 섞여 있다. 주름살 가장자리는 가늘게 가루 모양이고 면은 나이가 들면 약간 어두워질 수 있다.",
+      "stipe": "대는 길이 6–12 cm, 굵기 0.6–1.5 cm이며 원통형이거나 위로 갈수록 약간 가늘고 희끄무레하며 고리 위쪽은 가늘게 홈이 있다. 고리 아래는 회색에서 보라회색의 섬유로 덮여 있고 희미한 지그재그 띠를 이룰 수 있다. 어릴 때는 단단하고 속이 차 있으며 나중에 솜 같은 속살로 채워진다. 얇은 치마 모양의 고리는 대의 높은 곳에 붙어 있다. 처음에는 희끄무레한 색에서 연한 회색이고 곧 회보라색이 되며 대에 달라붙거나 나이가 들면 사라진다. 밑동은 너비 1.2–3.6 cm의 둥근 알뿌리로 부풀고 가장자리가 뚜렷하며, 가장자리 둘레에는 짧고 부드러운 희끄무레한 색에서 회색의 외피막 잔재 깃(1–6 mm)이 자유롭게 서 있다.",
+      "flesh": "살은 흰색이고 부드러우며 갓 표피 바로 아래에 얇은 회보라색 층이 있고, 자르면 색이 변하지 않는다. 생감자 냄새가 나고 무 맛이 난다.",
+      "sporePrint": "포자문은 흰색이다. 포자는 구형에서 거의 구형이며 매끄럽고 무색이고 크기는 7–10 µm이며 요오드에 청흑색으로 물든다(아밀로이드).",
+      "habitat": "침엽수림의 땅에서 자라며 주로 가문비나무와 소나무 아래에서, 전나무 아래에서도 자라고, 드물게 자작나무나 너도밤나무가 섞인 숲에서도 자라며 산성이고 양분이 적은 토양에 난다. 나무와 외생균근 공생을 하며 홀로 또는 작은 무리로 자란다. 유럽에서는 주로 7월부터 10월까지, 때로는 11월까지 자실체를 만들고 8월과 9월에 절정에 달하며, 따뜻한 저지대보다 구릉지, 산지, 북부에서 더 흔하다.",
+      "uses": "독이 있어 먹어서는 안 된다. 열로 분해될 수 있는 부포테닌과 가열해도 없어지지 않는 위장 자극 성분을 함유하므로 익혀도 중독을 일으킬 수 있다. 또한 치명적인 것을 포함한 다른 밝은 색 광대버섯과 매우 비슷하므로 식용으로 채취해서는 안 된다.",
+      "confusion": "Amanita excelsa는 대가 더 굵고 고리 윗면에 뚜렷한 홈이 있으며 알뿌리에 뚜렷한 가장자리나 자유로운 외피막 깃이 없고 갓은 보라색 기운이 없는 회색 사마귀가 있는 회갈색이다. 주의해서 식용한다. 마귀광대버섯(Amanita pantherina)은 갓이 갈색에서 밤색이며 작은 순백색 사마귀가 있고 가장자리에 줄무늬가 있으며 알뿌리에 한두 개의 접힌 깃 모양 가장자리가 있고 보라회색이 없다. 독이 있다. 구근광대버섯(Amanita citrina)은 갓이 연한 레몬색에서 녹백색이며 크고 두꺼운 희끄무레한 외피막 조각이 있고 고리는 흰색에서 연한 노란색이며 윗면에 홈이 있다. 독이 있다. 붉은점박이광대버섯(Amanita rubescens)은 갓이 붉은 갈색이며 분홍회색 사마귀가 있고 살은 자르거나 상처가 나면 분홍색에서 붉은색으로 변하며 특히 대의 밑동에서 그렇고 알뿌리에는 뚜렷한 가장자리가 없다. 충분히 익혔을 때만 식용한다.",
+      "notes": "가장 좋은 단서는 특징의 조합이다. 회갈색에서 보라회색의 갓, 얇은 회보라색 고리, 흰 주름살, 가장자리가 뚜렷하고 부드러운 자유로운 깃이 있는 둥근 알뿌리, 감자 냄새, 그리고 침엽수 아래라는 서식지이다. 갓 색만으로는 충분하지 않은데, 외피막 조각은 씻겨 나가고 색은 바랠 수 있으며, 유럽의 숲에는 Amanita phalloides 같은 치명적인 광대버섯도 자라기 때문이다. 따라서 모든 광대버섯은 모든 특징을 종합하여 판별해야 한다.",
+      "names": [],
+      "sourceUrls": [
+        "https://species.nibr.go.kr/"
+      ],
+      "label": "암회색광대버섯"
+    },
+    "lt": {
+      "description": "Vidutinio dydžio musmirė spygliuočių miškuose, kurios kepurėlė pilkšvai ruda iki violetiškai pilkos, blizgi, plokštelės baltos, žiedas plonas pilkai violetinis, o kotelio apačioje yra apvalus gumbas su aštriu kraštu. Minkštimas kvepia žaliomis bulvėmis, o jo skonis primena ridikėlį. Auga ant žemės, dažniausiai vasaros pabaigoje ir rudenį, ir yra nuodinga.",
+      "cap": "Kepurėlė yra 4–10 cm skersmens, retai iki 12 cm, iš pradžių pusrutulio formos, vėliau išgaubta iki plokščios, kartais su žemu plačiu iškilimu. Ji lygi, drėgna lipni, o sausa blizgi, su smulkiais spinduliniais plaušeliais, o jos spalva kinta nuo pilkšvai rudos per purpuriškai rudą iki violetiškai pilkos, dažniausiai centre tamsesnė. Ji dažnai turi keletą plonų, plokščių, pilkų iki violetiškai pilkų užklotės liekanų, kurias lietus gali nuplauti. Kraštas lygus, be rievių.",
+      "hymenium": "Plokštelės baltos iki balkšvų, gana tankios ir laisvos, tarp ilgųjų yra trumpesnių. Ašmenys smulkiai dribsniuoti, o plokštelių šonai su amžiumi gali šiek tiek patamsėti.",
+      "stipe": "Kotelis yra 6–12 cm ilgio ir 0,6–1,5 cm storio, cilindro formos arba šiek tiek siaurėjantis į viršų, balkšvas ir virš žiedo smulkiai vagotas. Žemiau žiedo jį dengia pilki iki violetiškai pilkų plaušeliai, kurie gali sudaryti neryškias zigzago juostas. Jaunas yra kietas ir pilnaviduris, vėliau užpildytas vatiniu šerdžiu. Plonas, sijono pavidalo žiedas yra aukštai ant kotelio. Iš pradžių jis balkšvas iki šviesiai pilko, netrukus pilkai violetinis, dažnai prigludęs prie kotelio arba su amžiumi išnyksta. Apačia išsipučia į apvalų 1,2–3,6 cm pločio gumbą su aštriu kraštu, o aplink kraštą laisvai stovi trumpas, minkštas, balkšvas iki pilko makšties liekanų apykaklėlis (1–6 mm).",
+      "flesh": "Minkštimas baltas ir minkštas, tiesiai po kepurėlės oda su plonu pilkai violetiniu sluoksniu, ir perpjautas nekeičia spalvos. Jis kvepia žaliomis bulvėmis ir skonis primena ridikėlį.",
+      "sporePrint": "Sporų nuosėdos baltos. Sporos rutuliškos iki beveik rutuliškų, lygios ir bespalvės, 7–10 µm dydžio, o jode nusidažo mėlynai juodai (amiloidinės).",
+      "habitat": "Auga ant žemės spygliuočių miškuose, dažniausiai po eglėmis ir pušimis, taip pat po kėniais, retai mišriuose miškuose su beržu ar bukais, rūgščioje, maistingųjų medžiagų skurdžioje dirvoje. Su medžiais gyvena kaip ektomikorizės partnerė ir auga pavieniui arba nedidelėmis grupėmis. Europoje vaisiakūnius veda daugiausia nuo liepos iki spalio, kartais iki lapkričio, su pikais rugpjūtį ir rugsėjį, ir ji dažnesnė kalvotose vietovėse, kalnuose ir šiaurėje nei šiltose lygumose.",
+      "uses": "Nuodinga ir netinka valgyti. Joje yra bufotenino, kurį karštis gali suardyti, ir medžiagų, dirginančių skrandį ir žarnyną, kurių virimas nepašalina, todėl ji gali sukelti apsinuodijimą ir išvirta. Be to, ji labai panaši į kitas šviesias musmires, kurių kai kurios yra mirtinai nuodingos, todėl niekada negalima jos rinkti maistui.",
+      "confusion": "Pilkoji musmirė (Amanita excelsa) turi storesnį kotelį, aiškiai vagotą žiedo viršutinę pusę, gumbą be aštraus krašto ir be laisvo makšties apykaklėlio, o kepurėlė pilkšvai ruda su pilkomis karpomis, be violetinio atspalvio; ji yra sąlyginai valgoma. Margoji musmirė (Amanita pantherina) turi rudą iki kaštoninės kepurėlę su smulkiomis grynai baltomis karpomis, rievėtą kraštą, gumbą su vienu ar dviem atlenktais apykaklę primenančiais kraštais ir neturi violetiškai pilkų spalvų; ji nuodinga. Gelsvoji musmirė (Amanita citrina) turi šviesiai citrininę iki žalsvai baltos kepurėlę su didelėmis, storomis, balkšvomis užklotės liekanomis ir baltą iki šviesiai geltono žiedą, viršuje vagotą; ji nuodinga. Rausvoji musmirė (Amanita rubescens) turi raudonai rudą kepurėlę su rausvai pilkomis karpomis ir minkštimą, kuris perpjautas ar pažeistas parausta, ypač kotelio apačioje; gumbas neturi aštraus krašto; ji valgoma tik gerai išvirta.",
+      "notes": "Geriausias orientyras yra požymių visuma: pilkšvai ruda iki violetiškai pilka kepurėlė, plonas pilkai violetinis žiedas, baltos plokštelės, apvalus gumbas su aštriu kraštu ir minkštu laisvu apykaklėliu, bulvių kvapas ir augimas po spygliuočiais. Vien kepurėlės spalvos nepakanka, nes užklotės liekanos gali nusiplauti, o spalvos blunka, o Europos miškuose auga ir mirtinai nuodingų musmirių, tokių kaip Amanita phalloides, todėl kiekviena musmirė turi būti nustatoma pagal visus požymius kartu.",
+      "names": [],
+      "sourceUrls": [
+        "https://gamtostyrimai.lt/wp-content/uploads/2024/12/2024_Grybu_savadas_web.pdf",
+        "https://lt.wikipedia.org/wiki/Rausvarud%C4%97_musmir%C4%97"
+      ],
+      "label": "rausvarudė musmirė"
+    },
+    "lv": {
+      "description": "Vidēji liela mušmire skujkoku mežos ar pelēkbrūnu līdz violetpelēku, spīdīgu cepurīti, baltām lameļlām, tievu pelēkvioletu gredzenu un apaļu bumbuli kāta apakšā ar asu malu. Mīkstums smaržo pēc jēliem kartupeļiem un garšo pēc redīsiem. Aug uz zemes, galvenokārt vasaras beigās un rudenī, un ir indīga.",
+      "cap": "Cepurīte ir 4–10 cm plata, reti līdz 12 cm, sākumā pusapaļa, vēlāk izliekta līdz plakana, dažkārt ar zemu platu pauguru. Tā ir gluda, mitrā laikā lipīga, sausā spīdīga, ar smalkām radiālām šķiedrām, un tās krāsa mainās no pelēkbrūnas caur purpurbrūnu līdz violetpelēkai, parasti centrā tumšāka. Uz tās bieži ir daži tievi, plakani, pelēki līdz violetpelēki plīvura atlikumi, ko lietus var nomazgāt. Mala ir gluda un nav svītrota.",
+      "hymenium": "Lameles ir baltas līdz bālganas, diezgan blīvas un brīvas, starp garajām ir īsākas. Asmeņi ir smalki pārslaini, un lamelļu virsmas ar vecumu var nedaudz satumst.",
+      "stipe": "Kāts ir 6–12 cm garš un 0,6–1,5 cm biezs, cilindrisks vai uz augšu nedaudz sašaurināts, bālgans un virs gredzena smalki rievots. Zem gredzena to klāj pelēkas līdz violetpelēkas šķiedras, kas var veidot vāji redzamas zigzagveida joslas. Jauns tas ir ciets un pilns, vēlāk piepildīts ar vates veida serdi. Tievais, svārkveida gredzens atrodas augstu uz kāta. Sākumā tas ir bālgans līdz gaiši pelēks, drīz pelēkvioleta, bieži pieguļ kātam vai ar vecumu pazūd. Pamats izplešas apaļā 1,2–3,6 cm platā bumbulī ar asu malu, un ap malu brīvi stāv īss, mīksts, bālgans līdz pelēks apkakles veida makstis atlikums (1–6 mm).",
+      "flesh": "Mīkstums ir balts un mīksts, tieši zem cepurītes ādiņas ar tievu pelēkvioletu slāni, un pēc pārgriešanas nemaina krāsu. Tas smaržo pēc jēliem kartupeļiem un garšo pēc redīsiem.",
+      "sporePrint": "Sporu nogulsnes ir baltas. Sporas ir lodveida līdz gandrīz lodveida, gludas un bezkrāsainas, 7–10 µm lielas, un joda šķīdumā nokrāsojas zilmelnas (amiloīdas).",
+      "habitat": "Aug uz zemes skujkoku mežos, galvenokārt zem eglēm un priedēm, kā arī zem baltegļiem, reti jauktos mežos ar bērzu vai dižskābardi, skābā, barības vielām nabadzīgā augsnē. Ar kokiem tā dzīvo kā ektomikorizas partnere un aug atsevišķi vai nelielās grupās. Eiropā tā augļķermeņus veido galvenokārt no jūlija līdz oktobrim, dažkārt līdz novembrim, ar maksimumu augustā un septembrī, un tā ir biežāka pauguraines apvidos, kalnos un ziemeļos nekā siltās līdzenumos.",
+      "uses": "Indīga un nav derīga ēšanai. Tā satur bufotenīnu, ko karstums var sagraut, un vielas, kas kairina kuņģi un zarnas un kuras vārīšana nenovērš, tāpēc tā var izraisīt saindēšanos arī pēc termiskās apstrādes. Turklāt tā ļoti līdzinās citām gaišām mušmirēm, no kurām dažas ir nāvīgi indīgas, tāpēc to nekad nedrīkst vākt galdam.",
+      "confusion": "Pelēkā mušmire (Amanita excelsa) ir ar spēcīgāku kātu, ar skaidri rievotu gredzena augšpusi, bumbuli bez asas malas un bez brīva makstis apkakles, un tās cepurīte ir pelēkbrūna ar pelēkām kārpām bez violeta toņa; tā ir nosacīti ēdama. Panteru mušmire (Amanita pantherina) ir ar brūnu līdz kastaņbrūnu cepurīti ar sīkām tīri baltām kārpām, svītrotu malu, bumbuli ar vienu vai divām atliektām apkakli atgādinošām malām un bez violetpelēkām krāsām; tā ir indīga. Bālā mušmire (Amanita citrina) ir ar gaiši citrondzeltenu līdz zaļganbaltu cepurīti ar lieliem, bieziem, bālganiem plīvura atlikumiem un baltu līdz gaiši dzeltenu gredzenu, kas augšpusē ir rievots; tā ir indīga. Sarkstošā mušmire (Amanita rubescens) ir ar sarkanbrūnu cepurīti ar rozā pelēkām kārpām un mīkstumu, kas pārgriežot vai ievainojot kļūst rozā līdz sarkans, īpaši kāta apakšā; bumbulim nav asas malas; tā ir ēdama tikai labi izvārīta.",
+      "notes": "Labākais orientieris ir pazīmju kopums: pelēkbrūna līdz violetpelēka cepurīte, tievs pelēkvioletu gredzens, baltas lameles, apaļš bumbulis ar asu malu un mīkstu brīvu apkakli, kartupeļu smarža un augšanas vieta zem skujkokiem. Ar cepurītes krāsu vien nepietiek, jo plīvura atlikumus var nomazgāt un krāsas izbalo, un Eiropas mežos aug arī nāvīgi indīgas mušmires, piemēram, Amanita phalloides, tāpēc katra mušmire jānosaka pēc visām pazīmēm kopā.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.silava.lv/images/articles/Latvijas-Vegetacija/2024-34/2024-LatVeg-34.pdf",
+        "https://lv.wikipedia.org/wiki/Violetbr%C5%ABn%C4%81_mu%C5%A1mire"
+      ],
+      "label": "violetbrūnā mušmire"
+    },
+    "nl": {
+      "description": "Een middelgrote amaniet van naaldbossen met een grijsbruine tot violetgrijze, glanzende hoed, witte plaatjes, een dunne grijsviolette ring en een ronde knol aan de voet van de steel met een scherpe rand. Het vlees ruikt naar rauwe aardappel en smaakt naar radijs. Hij groeit op de grond, meestal in de late zomer en herfst, en is giftig.",
+      "cap": "De hoed is 4–10 cm breed, zelden tot 12 cm, eerst halfbolvormig, later bol tot vlak, soms met een lage, brede bult. Hij is glad, nat plakkerig en droog glanzend, met fijne radiale vezels, en zijn kleur loopt van grijsbruin via purperbruin tot violetgrijs, meestal donkerder in het midden. Vaak draagt hij enkele dunne, vlakke, grijze tot violetgrijze velumresten, die de regen kan wegspoelen. De rand is glad en niet gestreept.",
+      "hymenium": "De plaatjes zijn wit tot witachtig, vrij dicht opeen en vrij van de steel, met kortere plaatjes tussen de lange. De snede is fijn vlokkig en de zijvlakken kunnen met de leeftijd licht donkerder worden.",
+      "stipe": "De steel is 6–12 cm lang en 0,6–1,5 cm dik, cilindrisch of naar boven toe licht versmald, witachtig en boven de ring fijn gegroefd. Onder de ring is hij bedekt met grijze tot violetgrijze vezels die vage zigzagbanden kunnen vormen. Jong is hij stevig en massief, later gevuld met een watachtig merg. De dunne, rokachtige ring zit hoog op de steel. Hij is eerst witachtig tot lichtgrijs en al snel grijsviolet, ligt vaak tegen de steel aan of verdwijnt met de leeftijd. De voet zwelt op tot een ronde knol van 1,2–3,6 cm breed met een scherpe rand, en rond de rand staat vrij een korte, zachte, witachtige tot grijze kraag van beschutselresten (1–6 mm).",
+      "flesh": "Het vlees is wit en zacht, direct onder de hoedhuid met een dunne grijsviolette laag, en verandert niet van kleur bij snijden. Het ruikt naar rauwe aardappel en smaakt naar radijs.",
+      "sporePrint": "Het sporenpoeder is wit. De sporen zijn bolvormig tot bijna bolvormig, glad en kleurloos, 7–10 µm groot, en kleuren blauwzwart in jodium (amyloïde).",
+      "habitat": "Hij groeit op de grond in naaldbossen, meestal onder spar en den en ook onder zilverspar, zelden in gemengd bos met berk of beuk, op zure, voedselarme grond. Met de bomen leeft hij als ectomycorrhizapartner en hij groeit alleen of in kleine groepen. In Europa verschijnt hij vooral van juli tot oktober, soms tot in november, met een piek in augustus en september, en hij is in heuvelland, gebergte en het noorden algemener dan in warm laagland.",
+      "uses": "Giftig en niet geschikt om te eten. Hij bevat bufotenine, dat hitte kan afbreken, en stoffen die maag en darmen prikkelen en die door koken niet verdwijnen, zodat hij ook gekookt vergiftiging kan veroorzaken. Bovendien lijkt hij sterk op andere lichte amanieten, waarvan sommige dodelijk giftig zijn, dus hij mag nooit voor de keuken worden verzameld.",
+      "confusion": "De grauwe amaniet (Amanita excelsa) heeft een stevigere steel, een boven duidelijk gegroefde ring, een knol zonder scherpe rand en zonder vrije kraag en een grijsbruine hoed met grijze schubben zonder violette tint; hij is eetbaar onder voorbehoud. De Panteramaniet (Amanita pantherina) heeft een bruine tot kastanjebruine hoed met kleine zuiverwitte schubben, een gestreepte rand, een knol met een of twee omgeslagen, kraagachtige randen en geen violetgrijze kleuren; hij is giftig. De Gele knolamaniet (Amanita citrina) heeft een lichtcitroengele tot groenachtig witte hoed met grote, dikke, witachtige velumresten en een witte tot lichtgele ring die bovenaan gegroefd is; hij is giftig. De Parelamaniet (Amanita rubescens) heeft een roodbruine hoed met roze-grijze schubben en vlees dat bij snijden of beschadiging roze tot rood verkleurt, vooral aan de voet van de steel; de knol heeft geen scherpe rand; hij is alleen goed doorgekookt eetbaar.",
+      "notes": "De beste aanwijzing is de combinatie van een grijsbruine tot violetgrijze hoed, een dunne grijsviolette ring, witte plaatjes, een ronde knol met scherpe rand en zachte vrije kraag, een aardappelgeur en een groeiplaats onder naaldbomen. De hoedkleur alleen is niet genoeg, want de velumresten kunnen wegspoelen en de kleuren vervagen, en in Europese bossen groeien ook dodelijk giftige amanieten zoals de groene knolamaniet, dus elke amaniet moet op alle kenmerken samen worden bepaald.",
+      "names": [],
+      "sourceUrls": [
+        "https://nl.wikipedia.org/wiki/Porfieramaniet",
+        "https://api.gbif.org/v1/species/5240279/vernacularNames"
+      ],
+      "label": "porfieramaniet"
+    },
+    "no": {
+      "description": "En middels stor fluesopp i barskog med gråbrun til fiolettgrå, blank hatt, hvite skiver, en tynn grå-fiolett ring og en rund knoll nederst på stilken med skarp kant. Kjøttet lukter rå potet og smaker reddik. Den vokser på bakken, mest sensommer og høst, og er giftig.",
+      "cap": "Hatten er 4–10 cm bred, sjelden opptil 12 cm, først halvkuleformet, senere hvelvet til flat, noen ganger med en lav, bred pukkel. Den er glatt, klebrig i fuktig vær og blank når den er tørr, med fine radiære fibre, og fargen går fra gråbrun via purpurbrun til fiolettgrå, oftest mørkere i midten. Den har ofte noen tynne, flate, grå til fiolettgrå rester av slør som regn kan vaske av. Kanten er glatt og ikke stripet.",
+      "hymenium": "Skivene er hvite til hvitaktige, ganske tette og frie, med kortere skiver mellom de lange. Eggene er fint flassete, og sidene kan mørkne litt med alderen.",
+      "stipe": "Stilken er 6–12 cm lang og 0,6–1,5 cm tykk, sylindrisk eller litt smalere oppover, hvitaktig og fint furet over ringen. Under ringen er den dekket av grå til fiolettgrå fibre som kan danne svake sikksakkbånd. Ung er den fast og massiv, senere fylt med bomullsaktig marg. Den tynne, skjørtelignende ringen sitter høyt på stilken. Den er først hvitaktig til lysegrå og snart grå-fiolett, ligger ofte inntil stilken eller forsvinner med alderen. Basen svulmer opp til en rund knoll, 1,2–3,6 cm bred, med skarp kant, og rundt kanten står fritt en kort, myk, hvitaktig til grå krage av rester av slira (1–6 mm).",
+      "flesh": "Kjøttet er hvitt og mykt, rett under hattehuden med et tynt grå-fiolett lag, og skifter ikke farge ved snitt. Det lukter rå potet og smaker reddik.",
+      "sporePrint": "Sporestøvet er hvitt. Sporene er kuleformede til nesten kuleformede, glatte og fargeløse, 7–10 µm store, og farges blåsvarte i jod (amyloide).",
+      "habitat": "Den vokser på bakken i barskog, mest under gran og furu og også under edelgran, sjelden i blandingsskog med bjørk eller bøk, på sur, næringsfattig grunn. Med trærne lever den som ektomykorrhizapartner og vokser enkeltvis eller i små grupper. I Europa fruktifiserer den mest fra juli til oktober, noen ganger til november, med en topp i august og september, og den er vanligere i kupert terreng, fjell og i nord enn i varme lavland.",
+      "uses": "Giftig og ikke egnet til å spise. Den inneholder bufotenin, som varme kan bryte ned, og stoffer som irriterer mage og tarm og som ikke forsvinner ved koking, så den kan også tilberedt gi forgiftning. Dessuten ligner den sterkt på andre lyse fluesopper, noen av dem dødelig giftige, så den må aldri samles inn til kjøkkenet.",
+      "confusion": "Grå fluesopp (Amanita excelsa) har en kraftigere stilk, en ring med tydelig furet overside, en knoll uten skarp kant og uten fri krage av slire og en gråbrun hatt med grå flak uten fiolett tone; den er spiselig med forbehold. Panterfluesopp (Amanita pantherina) har en brun til kastanjebrun hatt med små rent hvite flak, en stripet kant, en knoll med en eller to nedbrettede, kragelignende kanter og ingen fiolettgrå farger; den er giftig. Gul fluesopp (Amanita citrina) har en lys sitrongul til grønnaktig hvit hatt med store, tykke, hvitaktige rester av slør og en hvit til lysegul ring som er furet øverst; den er giftig. Rødnende fluesopp (Amanita rubescens) har en rødbrun hatt med rosagrå flak og kjøtt som ved snitt eller skade blir rosa til rødt, særlig nederst på stilken; knollen har ingen skarp kant; den er bare spiselig når den er gjennomkokt.",
+      "notes": "Den beste veiledningen er kombinasjonen av gråbrun til fiolettgrå hatt, tynn grå-fiolett ring, hvite skiver, rund knoll med skarp kant og myk fri krage, potetlukt og voksested under bartrær. Hattefargen alene er ikke nok, for rester av sløret kan vaskes av og fargene blekner, og i europeiske skoger vokser også dødelig giftige fluesopper som grønn fluesopp, så hver fluesopp må bestemmes etter alle kjennetegn samlet.",
+      "names": [],
+      "sourceUrls": [
+        "https://api.gbif.org/v1/species/5240279/vernacularNames",
+        "https://www.wikidata.org/wiki/Q259135"
+      ],
+      "label": "svartringfluesopp"
+    },
+    "pl": {
+      "description": "Średniej wielkości muchomor lasów iglastych o szarobrązowym do fioletowoszarego, błyszczącym kapeluszu, białych blaszkach, cienkim szarofioletowym pierścieniu i kulistej bulwie u nasady trzonu z ostrym brzegiem. Miąższ pachnie surowymi ziemniakami i smakuje jak rzodkiewka. Rośnie na ziemi, głównie późnym latem i jesienią, i jest trujący.",
+      "cap": "Kapelusz ma 4–10 cm średnicy, rzadko do 12 cm, z początku półkulisty, później wypukły do płaskiego, czasem z niskim szerokim garbkiem. Jest gładki, w stanie wilgotnym lepki, a suchy błyszczący, z delikatnymi promienistymi włókienkami, a jego barwa przechodzi od szarobrązowej przez purpurowobrązową do fioletowoszarej, zwykle ciemniejszej pośrodku. Często ma kilka cienkich, płaskich, szarych do fioletowoszarych resztek osłony, które może zmyć deszcz. Brzeg jest gładki i nie jest prążkowany.",
+      "hymenium": "Blaszki są białe do białawych, dość gęste i wolne, a między długimi blaszkami występują krótsze. Ostrza są drobno łuseczkowate, a powierzchnie z wiekiem mogą lekko ciemnieć.",
+      "stipe": "Trzon ma 6–12 cm długości i 0,6–1,5 cm grubości, jest walcowaty lub ku górze lekko zwężony, białawy i nad pierścieniem delikatnie bruzdowany. Pod pierścieniem pokrywają go szare do fioletowoszarych włókienka, które mogą tworzyć słabo widoczne zygzakowate pasy. Za młodu jest twardy i pełny, później wypełniony watowatym rdzeniem. Cienki, spódniczkowaty pierścień znajduje się wysoko na trzonie. Z początku jest białawy do jasnoszarego, wkrótce szarofioletowy, często przylega do trzonu lub z wiekiem zanika. Nasada rozszerza się w kulistą bulwę szerokości 1,2–3,6 cm z ostrym brzegiem, a wokół brzegu luźno stoi krótki, miękki, białawy do szarego kołnierz z resztek pochwy (1–6 mm).",
+      "flesh": "Miąższ jest biały i miękki, tuż pod skórką kapelusza ma cienką szarofioletową warstwę, i po przekrojeniu nie zmienia barwy. Pachnie surowymi ziemniakami i smakuje jak rzodkiewka.",
+      "sporePrint": "Wysyp zarodników jest biały. Zarodniki są kuliste do prawie kulistych, gładkie i bezbarwne, mają 7–10 µm średnicy i w jodzie zabarwiają się na niebieskoczarno (amyloidalne).",
+      "habitat": "Rośnie na ziemi w lasach iglastych, głównie pod świerkami i sosnami, a także pod jodłami, rzadko w lasach mieszanych z brzozą lub bukiem, na kwaśnej, ubogiej w składniki odżywcze glebie. Tworzy z drzewami ektomikoryzę i rośnie pojedynczo lub w małych grupach. W Europie owocuje głównie od lipca do października, czasem do listopada, ze szczytem w sierpniu i wrześniu, i jest częstszy na pogórzach, w górach i na północy niż w ciepłych nizinach.",
+      "uses": "Trujący i nie nadaje się do jedzenia. Zawiera bufotenię, którą ciepło może rozłożyć, oraz substancje drażniące żołądek i jelita, których gotowanie nie usuwa, więc nawet po ugotowaniu może wywołać zatrucie. Ponadto jest bardzo podobny do innych jasnych muchomorów, z których niektóre są śmiertelnie trujące, dlatego nigdy nie wolno go zbierać do kuchni.",
+      "confusion": "Muchomor twardawy (Amanita excelsa) ma masywniejszy trzon, wyraźnie bruzdowaną górną stronę pierścienia, bulwę bez ostrego brzegu i bez wolnego kołnierza z pochwy oraz szarobrązowy kapelusz z szarymi brodawkami bez fioletowego odcienia; jest warunkowo jadalny. Muchomor plamisty (Amanita pantherina) ma brązowy do kasztanowego kapelusz z drobnymi czysto białymi brodawkami, prążkowany brzeg, bulwę z jednym lub dwoma podwiniętymi kołnierzowatymi brzegami i nie ma żadnych fioletowoszarych barw; jest trujący. Muchomor cytrynowy (Amanita citrina) ma jasnocytrynowy do zielonkawobiałego kapelusz z dużymi, grubymi, białawymi resztkami osłony oraz biały do jasnożółtego pierścień, od góry bruzdowany; jest trujący. Muchomor czerwieniejący (Amanita rubescens) ma czerwonobrązowy kapelusz z różowawoszarymi brodawkami i miąższ, który po przekrojeniu lub uszkodzeniu przebarwia się na różowo do czerwono, zwłaszcza u nasady trzonu; bulwa nie ma ostrego brzegu; jest jadalny tylko po dokładnej obróbce cieplnej.",
+      "notes": "Najlepszą wskazówką jest zestaw cech: szarobrązowy do fioletowoszarego kapelusz, cienki szarofioletowy pierścień, białe blaszki, kulista bulwa z ostrym brzegiem i miękkim wolnym kołnierzem, zapach ziemniaków oraz miejsce pod drzewami iglastymi. Sama barwa kapelusza nie wystarcza, ponieważ resztki osłony mogą się zmyć, a barwy blakną, a w europejskich lasach rosną też śmiertelnie trujące muchomory, na przykład muchomor zielonawy, dlatego każdy muchomor trzeba oznaczać według wszystkich cech razem.",
+      "names": [],
+      "sourceUrls": [
+        "https://pl.wikipedia.org/wiki/Muchomor_porfirowy",
+        "https://www.wikidata.org/wiki/Q259135"
+      ],
+      "label": "muchomor porfirowy"
+    },
+    "pt": {
+      "description": "Uma amanita de tamanho médio das florestas de coníferas, com chapéu cinzento-acastanhado a cinzento-violáceo e brilhante, lâminas brancas, anel fino cinzento-violeta e um bolbo arredondado na base do pé com bordo nítido. A carne cheira a batata crua e sabe a rabanete. Cresce no solo, sobretudo no fim do verão e no outono, e é venenosa.",
+      "cap": "O chapéu mede 4–10 cm de diâmetro, raramente até 12 cm, primeiro hemisférico, depois convexo a plano, por vezes com um umbo baixo e largo. É liso, viscoso com tempo húmido e brilhante quando seco, com finas fibras radiais, e a sua cor vai do cinzento-acastanhado ao castanho-púrpura e ao cinzento-violáceo, em geral mais escura ao centro. Costuma ter algumas placas finas, planas, cinzentas a cinzento-violáceas, de véu, que a chuva pode lavar. A margem é lisa e não estriada.",
+      "hymenium": "As lâminas são brancas a esbranquiçadas, bastante apertadas e livres, com lâminas mais curtas entre as longas. Os gumes são finamente flocosos e as faces podem escurecer ligeiramente com a idade.",
+      "stipe": "O pé mede 6–12 cm de comprimento e 0,6–1,5 cm de espessura, cilíndrico ou ligeiramente afilado para cima, esbranquiçado e finamente estriado acima do anel. Abaixo do anel está coberto de fibras cinzentas a cinzento-violáceas que podem formar fracas faixas em ziguezague. Quando jovem é firme e maciço, mais tarde cheio de uma medula algodoada. O anel fino, em forma de saia, situa-se alto no pé. É primeiro esbranquiçado a cinzento-claro e logo cinzento-violeta, e muitas vezes cola-se ao pé ou desaparece com a idade. A base alarga-se num bolbo arredondado de 1,2–3,6 cm de largura com bordo nítido, e à volta do bordo ergue-se livre um colar curto, macio, esbranquiçado a cinzento, formado por restos da volva (1–6 mm).",
+      "flesh": "A carne é branca e mole, com uma fina camada cinzento-violácea mesmo sob a cutícula do chapéu, e não muda de cor quando cortada. Cheira a batata crua e sabe a rabanete.",
+      "sporePrint": "A esporada é branca. Os esporos são globosos a quase globosos, lisos e incolores, de 7–10 µm, e coram de azul-escuro no iodo (amiloides).",
+      "habitat": "Cresce no solo em florestas de coníferas, sobretudo debaixo de abetos-vermelhos e pinheiros e também debaixo de abetos, raramente em florestas mistas com bétula ou faia, em solo ácido e pobre em nutrientes. Vive com as árvores como parceiro ectomicorrízico e cresce isolada ou em pequenos grupos. Na Europa frutifica sobretudo de julho a outubro, por vezes até novembro, com um pico em agosto e setembro, e é mais frequente em colinas, montanhas e no norte do que nas planícies quentes.",
+      "uses": "Venenosa e imprópria para consumo. Contém bufotenina, que o calor pode destruir, e substâncias que irritam o estômago e o intestino e que a cozedura não elimina, pelo que pode causar intoxicação mesmo cozinhada. Além disso, parece-se muito com outras amanitas claras, algumas delas mortais, pelo que nunca deve ser colhida para a cozinha.",
+      "confusion": "Amanita excelsa tem um pé mais robusto, um anel com a face superior claramente estriada, um bolbo sem bordo nítido nem colar livre de volva e um chapéu cinzento-acastanhado com verrugas cinzentas, sem tom violeta; é comestível com precaução. A amanita-pantera (Amanita pantherina) tem um chapéu castanho a castanho-avermelhado com pequenas verrugas de um branco puro, uma margem estriada, um bolbo com um ou dois bordos enrolados em forma de colar e nenhuma cor cinzento-violácea; é venenosa. A amanita-citrina (Amanita citrina) tem um chapéu amarelo-limão pálido a branco-esverdeado com placas de véu grandes, espessas e esbranquiçadas, e um anel branco a amarelo-pálido, estriado em cima; é venenosa. A amanita-vinosa (Amanita rubescens) tem um chapéu castanho-avermelhado com verrugas cinzento-rosadas e uma carne que fica rosa a vermelha ao corte ou à lesão, sobretudo na base do pé; o bolbo não tem bordo nítido; só é comestível bem cozinhada.",
+      "notes": "O melhor guia é o conjunto de caracteres: chapéu cinzento-acastanhado a cinzento-violáceo, anel fino cinzento-violeta, lâminas brancas, bolbo arredondado com bordo nítido e colar macio livre, cheiro a batata e habitat debaixo de coníferas. A cor do chapéu por si só não basta, porque as placas de véu podem ser lavadas e as cores esbatem-se, e nas florestas europeias crescem também amanitas mortais como Amanita phalloides; por isso cada amanita deve ser identificada por todos os caracteres em conjunto.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "ro": {
+      "description": "Un burete de talie mijlocie din pădurile de conifere, cu pălărie cenușiu-brună până la cenușiu-violacee, lucioasă, lamele albe, un inel subțire cenușiu-violet și un bulb rotunjit la baza piciorului, cu margine ascuțită. Carnea miroase a cartof crud și are gust de ridiche. Crește pe sol, mai ales la sfârșitul verii și toamna, și este otrăvitor.",
+      "cap": "Pălăria are 4–10 cm în diametru, rar până la 12 cm, la început semisferică, apoi convexă până la plană, uneori cu o gibozitate joasă și largă. Este netedă, vâscoasă pe vreme umedă și lucioasă când este uscată, cu fibre radiale fine, iar culoarea ei merge de la cenușiu-brun la brun-purpuriu și cenușiu-violaceu, de obicei mai închisă în centru. Poartă adesea câteva plăci subțiri, plate, cenușii până la cenușiu-violacee, de văl, pe care ploaia le poate spăla. Marginea este netedă și nestriată.",
+      "hymenium": "Lamelele sunt albe până la albicioase, destul de dese și libere, cu lamele mai scurte printre cele lungi. Muchiile sunt fin fulgoase, iar fețele se pot închide ușor la culoare cu vârsta.",
+      "stipe": "Piciorul are 6–12 cm lungime și 0,6–1,5 cm grosime, cilindric sau puțin subțiat spre vârf, albicios și fin striat deasupra inelului. Sub inel este acoperit cu fibre cenușii până la cenușiu-violacee care pot forma benzi în zigzag slab vizibile. Tânăr este ferm și plin, apoi umplut cu o măduvă vătoasă. Inelul subțire, în formă de fustă, este așezat sus pe picior. La început este albicios până la cenușiu deschis și curând cenușiu-violet, adesea se lipește de picior sau dispare cu vârsta. Baza se îngroașă într-un bulb rotunjit lat de 1,2–3,6 cm, cu margine ascuțită, iar în jurul marginii stă liber un guler scurt, moale, albicios până la cenușiu, din resturi de volvă (1–6 mm).",
+      "flesh": "Carnea este albă și moale, cu un strat subțire cenușiu-violaceu chiar sub pielița pălăriei, și nu își schimbă culoarea la tăiere. Miroase a cartof crud și are gust de ridiche.",
+      "sporePrint": "Sporada este albă. Sporii sunt globuloși până la aproape globuloși, netezi și incolori, de 7–10 µm, și se colorează în albastru-negru cu iod (amiloizi).",
+      "habitat": "Crește pe sol în pădurile de conifere, mai ales sub molizi și pini, dar și sub brazi, rar în păduri mixte cu mesteacăn sau fag, pe sol acid și sărac în nutrienți. Trăiește cu copacii ca partener ectomicorizic și crește singură sau în grupuri mici. În Europa fructifică mai ales din iulie până în octombrie, uneori până în noiembrie, cu un maxim în august și septembrie, și este mai frecventă în zonele de deal, în munți și în nord decât în câmpiile calde.",
+      "uses": "Otrăvitoare și nepotrivită pentru consum. Conține bufotenină, pe care căldura o poate distruge, și substanțe care irită stomacul și intestinul și care nu dispar prin fierbere, așa că poate provoca intoxicație chiar și gătită. În plus, seamănă mult cu alte amanite deschise la culoare, unele dintre ele mortale, așa că nu trebuie niciodată culeasă pentru bucătărie.",
+      "confusion": "Amanita excelsa are piciorul mai robust, un inel cu fața superioară clar striată, un bulb fără margine ascuțită și fără guler liber de volvă și o pălărie cenușiu-brună cu negi cenușii, fără ton violet; este comestibilă cu precauție. Burete pestriț (Amanita pantherina) are pălărie brună până la castanie, cu negi mici de un alb pur, margine striată, un bulb cu una sau două margini răsfrânte în formă de guler și nicio culoare cenușiu-violacee; este otrăvitor. Burete de lămâie (Amanita citrina) are pălărie galben-lămâie pal până la alb-verzuie, cu plăci mari, groase, albicioase de văl, și un inel alb până la galben pal, striat deasupra; este otrăvitor. Cuc (Amanita rubescens) are pălărie roșu-brună cu negi cenușiu-roz și o carne care devine roz până la roșie la tăiere sau la rănire, mai ales la baza piciorului; bulbul nu are margine ascuțită; este comestibil doar bine fiert sau gătit.",
+      "notes": "Cel mai bun reper este ansamblul caracterelor: pălărie cenușiu-brună până la cenușiu-violacee, inel subțire cenușiu-violet, lamele albe, bulb rotunjit cu margine ascuțită și guler moale liber, miros de cartof și habitat sub conifere. Culoarea pălăriei singură nu este suficientă, deoarece plăcile de văl pot fi spălate și culorile se estompează, iar în pădurile Europei cresc și amanite mortale, precum Amanita phalloides; de aceea fiecare amanită trebuie determinată după toate caracterele luate împreună.",
+      "names": [],
+      "sourceUrls": [
+        "https://ro.wikipedia.org/wiki/Amanita_porphyria",
+        "https://www.wikidata.org/wiki/Q259135"
+      ],
+      "label": "burete porfiriu"
+    },
+    "ru": {
+      "description": "Мухомор средних размеров хвойных лесов с серовато-коричневой до фиолетово-серой блестящей шляпкой, белыми пластинками, тонким серо-фиолетовым кольцом и округлым клубнем у основания ножки с резким краем. Мякоть пахнет сырым картофелем и имеет вкус редьки. Растёт на земле, большей частью в конце лета и осенью, и ядовит.",
+      "cap": "Шляпка 4–10 см в диаметре, редко до 12 см, сначала полушаровидная, позже выпуклая до плоской, иногда с низким широким бугорком. Она гладкая, во влажную погоду слизистая, в сухую блестящая, с тонкими радиальными волокнами, а её цвет меняется от серо-коричневого через пурпурно-коричневый до фиолетово-серого, обычно темнее в центре. Часто на ней есть несколько тонких плоских серых до фиолетово-серых остатков покрывала, которые может смыть дождь. Край гладкий, без бороздок.",
+      "hymenium": "Пластинки белые до беловатых, довольно частые и свободные, между длинными есть более короткие. Края мелкохлопьевидные, а стороны пластинок с возрастом могут слегка темнеть.",
+      "stipe": "Ножка 6–12 см длиной и 0,6–1,5 см толщиной, цилиндрическая или слегка суженная кверху, беловатая и над кольцом тонко бороздчатая. Под кольцом она покрыта серыми до фиолетово-серых волокон, которые могут образовывать слабые зигзагообразные пояски. В молодости она плотная и сплошная, позже заполнена ватной сердцевиной. Тонкое, юбочное кольцо расположено высоко на ножке. Сначала оно беловатое до светло-серого, вскоре серо-фиолетовое, часто прижимается к ножке или с возрастом исчезает. Основание утолщается в округлый клубень шириной 1,2–3,6 см с резким краем, а вокруг края свободно стоит короткий мягкий беловатый до серого воротничок из остатков вольвы (1–6 мм).",
+      "flesh": "Мякоть белая и мягкая, непосредственно под кожицей шляпки с тонким серо-фиолетовым слоем, и на срезе не меняет цвет. Она пахнет сырым картофелем и имеет вкус редьки.",
+      "sporePrint": "Споровый порошок белый. Споры шаровидные до почти шаровидных, гладкие и бесцветные, 7–10 мкм, в йоде окрашиваются в сине-чёрный цвет (амилоидные).",
+      "habitat": "Растёт на земле в хвойных лесах, большей частью под елями и соснами, а также под пихтами, редко в смешанных лесах с берёзой или буком, на кислой, бедной питательными веществами почве. С деревьями живёт как эктомикоризный партнёр и растёт поодиночке или небольшими группами. В Европе плодоносит главным образом с июля по октябрь, иногда до ноября, с пиком в августе и сентябре, и чаще встречается в холмистой местности, в горах и на севере, чем в тёплых низинах.",
+      "uses": "Ядовит и не пригоден в пищу. Содержит буфотенин, который может разрушаться при нагревании, и вещества, раздражающие желудок и кишечник, которые не исчезают при варке, так что отравление возможно и после тепловой обработки. Кроме того, он очень похож на другие светлые мухоморы, часть из которых смертельно ядовита, поэтому его никогда нельзя собирать для кухни.",
+      "confusion": "Мухомор высокий (Amanita excelsa) имеет более толстую ножку, ясно бороздчатую верхнюю сторону кольца, клубень без резкого края и без свободного воротничка вольвы и серо-коричневую шляпку с серыми чешуйками без фиолетового оттенка; он условно съедобен. Мухомор пантерный (Amanita pantherina) имеет коричневую до каштановой шляпку с мелкими чисто-белыми бородавочками, бороздчатый край, клубень с одним или двумя завёрнутыми воротничкообразными краями и не имеет фиолетово-серых цветов; он ядовит. Мухомор поганковидный (Amanita citrina) имеет бледно-лимонную до зеленовато-белой шляпку с крупными толстыми беловатыми остатками покрывала и белое до бледно-жёлтого кольцо, сверху бороздчатое; он ядовит. Мухомор серо-розовый (Amanita rubescens) имеет красновато-коричневую шляпку с розовато-серыми бородавочками и мякоть, которая при разрезе или повреждении становится розовой до красной, особенно в основании ножки; у клубня нет резкого края; он съедобен только после тщательной тепловой обработки.",
+      "notes": "Лучший ориентир — сочетание признаков: шляпка от серовато-коричневой до фиолетово-серой, тонкое серо-фиолетовое кольцо, белые пластинки, округлый клубень с резким краем и мягким свободным воротничком, запах картофеля и место под хвойными деревьями. Одного цвета шляпки недостаточно, так как остатки покрывала могут смыться, а цвета выцветают, и в европейских лесах растут также смертельно ядовитые мухоморы, такие как бледная поганка, поэтому каждый мухомор нужно определять по всей совокупности признаков.",
+      "names": [],
+      "sourceUrls": [
+        "https://ru.wikipedia.org/wiki/%D0%9C%D1%83%D1%85%D0%BE%D0%BC%D0%BE%D1%80_%D0%BF%D0%BE%D1%80%D1%84%D0%B8%D1%80%D0%BE%D0%B2%D1%8B%D0%B9",
+        "https://gd.eppo.int/taxon/AMTPO"
+      ],
+      "label": "мухомор порфировый"
+    },
+    "sk": {
+      "description": "Stredne veľká muchotrávka ihličnatých lesov so sivohnedým až fialovosivým lesklým klobúkom, bielymi lupeňmi, tenkým sivofialovým prsteňom a oblou hľuzou na báze hlúbika s ostrým okrajom. Dužina vonia po surových zemiakoch a chutí po reďkovke. Rastie na zemi, väčšinou na konci leta a na jeseň, a je jedovatá.",
+      "cap": "Klobúk je 4–10 cm široký, zriedka až 12 cm, spočiatku polguľovitý, neskôr vypuklý až plochý, niekedy s nízkym širokým hrbolcom. Je hladký, za vlhka lepkavý a za sucha lesklý, s jemnými lúčovitými vláknami, a jeho farba sa pohybuje od sivohnedej cez purpurovohnedú až po fialovosivú, v strede zvyčajne tmavšia. Často nesie niekoľko tenkých plochých sivých až fialovosivých zvyškov plachtičky, ktoré môže zmyť dážď. Okraj je hladký a nie je ryhovaný.",
+      "hymenium": "Lupene sú biele až belavé, pomerne husté a voľné, medzi dlhými lupeňmi sú kratšie. Ostria sú jemne vločkaté a plochy môžu vekom mierne stmavnúť.",
+      "stipe": "Hlúbik je 6–12 cm dlhý a 0,6–1,5 cm hrubý, valcovitý alebo nahor mierne zúžený, belavý a nad prsteňom jemne ryhovaný. Pod prsteňom je pokrytý sivými až fialovosivými vláknami, ktoré môžu tvoriť nezreteľné cikcakovité pásy. Za mladi je pevný a plný, neskôr vyplnený vatovitou dreňou. Tenký, sukničkovitý prsteň sedí vysoko na hlúbiku. Spočiatku je belavý až svetlosivý, čoskoro sivofialový, často priľne k hlúbiku alebo vo vyššom veku zmizne. Báza sa rozširuje do oblej hľuzy širokej 1,2–3,6 cm s ostrým okrajom a okolo okraja voľne stojí krátky, mäkký, belavý až sivý lem z pošvy (1–6 mm).",
+      "flesh": "Dužina je biela a mäkká, tesne pod pokožkou klobúka má tenkú sivofialovú vrstvu, a na reze nemení farbu. Vonia po surových zemiakoch a chutí po reďkovke.",
+      "sporePrint": "Výtrusný prach je biely. Výtrusy sú guľovité až takmer guľovité, hladké a bezfarebné, 7–10 µm veľké, a v jóde sa farbia modročierno (amyloidné).",
+      "habitat": "Rastie na zemi v ihličnatých lesoch, väčšinou pod smrekmi a borovicami, ale aj pod jedľami, a zriedka v zmiešaných lesoch s brezou alebo bukom, na kyslej, na živiny chudobnej pôde. S drevinami tvorí ektomykorízu a rastie jednotlivo alebo v malých skupinách. V Európe plodí hlavne od júla do októbra, niekedy až do novembra, s vrcholom v auguste a septembri, a je častejšia v pahorkatinách, horách a na severe ako v teplých nížinách.",
+      "uses": "Jedovatá a na jedenie nevhodná. Obsahuje bufotenín, ktorý teplo môže rozložiť, a látky dráždiace žalúdok a črevá, ktoré sa varením neodstránia, takže aj uvarená môže spôsobiť otravu. Okrem toho je veľmi podobná iným svetlým muchotrávkam, z ktorých niektoré sú smrteľne jedovaté, preto sa nikdy nesmie zbierať do kuchyne.",
+      "confusion": "Muchotrávka hrubá (Amanita excelsa) má mohutnejší hlúbik, zreteľne ryhovanú hornú stranu prsteňa, hľuzu bez ostrého okraja a bez voľného lemu z pošvy a sivohnedý klobúk so sivými bradavkami bez fialového odtienka; je jedlá s výhradou. Muchotrávka tigrovaná (Amanita pantherina) má hnedý až gaštanový klobúk s drobnými čisto bielymi bradavkami, ryhovaný okraj, hľuzu s jedným alebo dvoma stočenými lemami podobnými golierom a nemá žiadne fialovosivé farby; je jedovatá. Muchotrávka citrónovožltá (Amanita citrina) má svetlocitrónový až zelenkavobiely klobúk s veľkými, hrubými, belavými zvyškami plachtičky a biely až svetložltý prsteň, hore ryhovaný; je jedovatá. Muchotrávka červenkastá (Amanita rubescens) má červenohnedý klobúk s ružovkastosivými bradavkami a dužinu, ktorá sa na reze alebo pri poranení sfarbuje do ružova až do červena, najmä na báze hlúbika; hľuza nemá ostrý okraj; je jedlá len po dôkladnej tepelnej úprave.",
+      "notes": "Najlepším vodidlom je súhrn znakov: sivohnedý až fialovosivý klobúk, tenký sivofialový prsteň, biele lupene, oblá hľuza s ostrým okrajom a mäkkým voľným lemom, vôňa po zemiakoch a výskyt pod ihličnanmi. Samotná farba klobúka nestačí, pretože zvyšky plachtičky sa môžu zmyť a farby blednú, a v európskych lesoch rastú aj smrteľne jedovaté muchotrávky, napríklad muchotrávka zelená, preto treba každú muchotrávku určovať podľa všetkých znakov spolu.",
+      "names": [],
+      "sourceUrls": [
+        "https://www.nahuby.sk/atlas-hub/Amanita-porphyria/muchotravka-porfyrovosiva/muchomurka-porfyrova/ID294",
+        "https://botany.cz/cs/amanita-porphyria/"
+      ],
+      "label": "muchotrávka porfýrovosivá"
+    },
+    "sl": {
+      "description": "Srednje velika mušnica iglastih gozdov s sivorjavim do vijoličastosivim, svetlečim klobukom, belimi lističi, tankim sivovijoličastim obročkom in okroglo čebulico na dnu betca z ostrim robom. Meso diši po surovem krompirju in ima okus po redkvici. Raste na tleh, večinoma pozno poleti in jeseni, in je strupena.",
+      "cap": "Klobuk je v premeru 4–10 cm, redko do 12 cm, sprva polkrogelast, kasneje izbočen do raven, včasih z nizko široko grbo. Je gladek, moker lepljiv in suh svetleč, z drobnimi žarkastimi vlakni, njegova barva pa sega od sivorjave prek škrlatnorjave do vijoličastosive, običajno temnejša v sredini. Pogosto ima nekaj tankih, ravnih, sivih do vijoličastosivih ostankov ovoja, ki jih lahko spere dež. Rob je gladek in ni rebrast.",
+      "hymenium": "Lističi so beli do belkasti, precej gosti in prosti, med dolgimi lističi so krajši. Rezila so fino luskasta, ploskve pa lahko z leti rahlo potemnijo.",
+      "stipe": "Betec je dolg 6–12 cm in debel 0,6–1,5 cm, valjast ali proti vrhu rahlo oži, belkast in nad obročkom fino brazdast. Pod obročkom ga prekrivajo sivi do vijoličastosivi vlakenci, ki lahko tvorijo nejasne cikcakaste pasove. Mlad je trden in poln, kasneje napolnjen z bombažasto sredico. Tanek obroček, podoben krilcu, je visoko na betcu. Sprva je belkast do svetlosiv, kmalu sivovijoličast, pogosto se pritisne ob betec ali se s starostjo izgubi. Dno se razširi v okroglo čebulico, široko 1,2–3,6 cm, z ostrim robom, okoli roba pa prosto stoji kratek, mehek, belkast do siv ovratnik iz ostankov ovoja (1–6 mm).",
+      "flesh": "Meso je belo in mehko, tik pod kožico klobuka s tanko sivovijoličasto plastjo, in se na prerezu ne spremeni. Diši po surovem krompirju in ima okus po redkvici.",
+      "sporePrint": "Trosni prah je bel. Trosi so kroglasti do skoraj kroglasti, gladki in brezbarvni, veliki 7–10 µm, v jodu pa se obarvajo modročrno (amiloidni).",
+      "habitat": "Raste na tleh v iglastih gozdovih, večinoma pod smrekami in borovci, pa tudi pod jelkami, redko v mešanih gozdovih z brezo ali bukvijo, na kisli, hranil revni prsti. Z drevesi živi kot ektomikorizni partner in raste posamič ali v majhnih skupinah. V Evropi plodi predvsem od julija do oktobra, včasih do novembra, z vrhuncem v avgustu in septembru, in je pogostejša v gričevju, gorah in na severu kot v toplih nižinah.",
+      "uses": "Strupena in neužitna. Vsebuje bufotenin, ki ga toplota lahko razgradi, in snovi, ki dražijo želodec in črevesje, ki jih kuhanje ne odstrani, zato lahko tudi kuhana povzroči zastrupitev. Poleg tega je zelo podobna drugim svetlim mušnicam, od katerih so nekatere smrtno strupene, zato je nikoli ne smemo nabirati za na mizo.",
+      "confusion": "Amanita excelsa ima močnejši betec, jasno brazdasto zgornjo stran obročka, čebulico brez ostrega roba in brez prostega ovratnika iz ovoja ter sivorjav klobuk s sivimi bradavicami brez vijoličastega odtenka; je pogojno užitna. Panterjeva mušnica (Amanita pantherina) ima rjav do kostanjevo rjav klobuk z drobnimi čisto belimi bradavicami, rebrast rob, čebulico z enim ali dvema zavihanima robovoma, podobnima ovratniku in nima nobenih vijoličastosivih barv; je strupena. Citronasta mušnica (Amanita citrina) ima svetlo limonast do zelenkastobel klobuk z velikimi, debelimi, belkastimi ostanki ovoja ter bel do svetlorumen obroček, zgoraj brazdast; je strupena. Rdečkasta mušnica (Amanita rubescens) ima rdečerjav klobuk z rožnatosivimi bradavicami in meso, ki se na prerezu ali ob poškodbi obarva rožnato do rdeče, zlasti na dnu betca; čebulica nima ostrega roba; je užitna le po temeljiti toplotni obdelavi.",
+      "notes": "Najboljše vodilo je skupek znakov: sivorjav do vijoličastosiv klobuk, tanek sivovijoličast obroček, beli lističi, okrogla čebulica z ostrim robom in mehkim prostim ovratnikom, vonj po krompirju in rast pod iglavci. Sama barva klobuka ne zadošča, ker se ostanki ovoja lahko sperejo in barve zbledijo, v evropskih gozdovih pa rastejo tudi smrtno strupene mušnice, na primer zelena mušnica, zato je treba vsako mušnico določati po vseh znakih skupaj.",
+      "names": [],
+      "sourceUrls": [
+        "https://sl.wikipedia.org/wiki/Porfirasta_mu%C5%A1nica"
+      ],
+      "label": "porfirasta mušnica"
+    },
+    "sr": {
+      "description": "Средње велика мухара четинарских шума са сивосмеђим до љубичастосивим сјајним шеширом, белим листићима, танким сивољубичастим прстеном и округлом квргом при дну стабљике са оштрим ободом. Месо мирише на сирови кромпир и има укус ротквице. Расте на тлу, углавном касно лети и у јесен, и отровна је.",
+      "cap": "Шешир има пречник 4–10 цм, ретко до 12 цм, у почетку је полулоптаст, касније избочен до раван, понекад са ниском широком грбом. Гладак је, када је влажан лепљив, а када је сув сјајан, са финим зрачастим влакнима, а боја му иде од сивосмеђе преко пурпурносмеђе до љубичастосиве, обично тамнија у средини. Често носи неколико танких, равних, сивих до љубичастосивих остатака овоја које киша може спрати. Обод је гладак и није ребраст.",
+      "hymenium": "Листићи су бели до беличасти, прилично густи и слободни, а међу дугим листићима налазе се краћи. Оштрице су фино љуспасте, а површине с годинама могу благо потамнети.",
+      "stipe": "Стабљика је дугачка 6–12 цм и дебела 0,6–1,5 цм, ваљкаста или према врху благо сужена, беличаста и изнад прстена фино избраздана. Испод прстена прекривена је сивим до љубичастосивим влакнима која могу образовати неизражене цик-цак појасеве. Млада је чврста и пуна, касније испуњена памучастом сржи. Танак, сукњаст прстен налази се високо на стабљици. У почетку је беличаст до светлосив, убрзо сивољубичаст, често належе на стабљику или с годинама нестаје. Подножје се шири у округлу квргу ширине 1,2–3,6 цм са оштрим ободом, а око обода слободно стоји кратак, мекан, беличаст до сив оковратник од остатака овоја (1–6 мм).",
+      "flesh": "Месо је бело и меко, непосредно испод покожице шешира са танким сивољубичастим слојем, и на пресеку не мења боју. Мирише на сирови кромпир и има укус ротквице.",
+      "sporePrint": "Отисак спора је бео. Споре су лоптасте до скоро лоптасте, глатке и безбојне, величине 7–10 µm, а у јоду се боје плавоцрно (амилоидне).",
+      "habitat": "Расте на тлу у четинарским шумама, углавном испод смрча и борова, али и испод јела, ретко у мешовитим шумама са брезом или буквом, на киселом земљишту сиромашном хранљивим материјама. С дрвећем живи као ектомикоризни партнер и расте појединачно или у малим групама. У Европи плодоноси углавном од јула до октобра, понекад до новембра, са врхунцем у августу и септембру, а чешћа је у брежуљкастим и планинским крајевима и на северу него у топлим низијама.",
+      "uses": "Отровна је и није за јело. Садржи буфотенин, који топлота може разградити, и материје које надражују желудац и црева, а кувањем се не уклањају, па и кувана може изазвати тровање. Уз то је веома слична другим светлим мухарама, од којих су неке смртно отровне, зато се никада не сме сакупљати за трпезу.",
+      "confusion": "Amanita excelsa има робуснију стабљику, јасно избраздану горњу страну прстена, квргу без оштрог обода и без слободног оковратника од овоја и сивосмеђи шешир са сивим брадавицама без љубичастог тона; условно је јестива. Пантеровка (Amanita pantherina) има смеђи до кестењасти шешир са ситним чисто белим брадавицама, ребраст обод, квргу са једним или два подврнута прстенаста обода налик оковратнику и нема никаквих љубичастосивих боја; отровна је. Лимунаста пупавка (Amanita citrina) има светлолимунаст до зеленкастобео шешир са великим, дебелим, беличастим остацима овоја и бео до светложут прстен, одозго избраздан; отровна је. Бисеровка (Amanita rubescens) има црвеносмеђи шешир са ружичастосивим брадавицама и месо које на пресеку или при повреди добија ружичасту до црвену боју, нарочито у подножју стабљике; кврга нема оштар обод; јестива је само после темељне топлотне обраде.",
+      "notes": "Најбољи путоказ је скуп обележја: сивосмеђи до љубичастосиви шешир, танак сивољубичасти прстен, бели листићи, округла кврга са оштрим ободом и меким слободним оковратником, мирис на кромпир и станиште испод четинара. Сама боја шешира није довољна јер се остаци овоја могу спрати, а боје бледе, а у европским шумама расту и смртно отровне мухаре, на пример зелена пупавка, зато се свака мухара мора одређивати према свим обележјима заједно.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "sv": {
+      "description": "En medelstor flugsvamp i barrskog med gråbrun till violettgrå, glänsande hatt, vita skivor, en tunn grå-violett ring och en rund knöl vid fotens bas med skarp kant. Köttet luktar rå potatis och smakar rädisa. Den växer på marken, mest sensommar och höst, och är giftig.",
+      "cap": "Hatten är 4–10 cm bred, sällan upp till 12 cm, först halvklotformad, senare välvd till platt, ibland med en låg, bred puckel. Den är slät, kladdig i fuktigt väder och glänsande när den är torr, med fina radiella fibrer, och färgen går från gråbrun via purpurbrun till violettgrå, oftast mörkare i mitten. Den bär ofta några tunna, platta, grå till violettgrå rester av hölje som regn kan tvätta bort. Kanten är slät och inte strimmig.",
+      "hymenium": "Skivorna är vita till vitaktiga, ganska tätt sittande och fria, med kortare skivor mellan de långa. Eggarna är fint fjällade, och sidorna kan med åldern mörkna något.",
+      "stipe": "Foten är 6–12 cm lång och 0,6–1,5 cm tjock, cylindrisk eller något smalare uppåt, vitaktig och fint fårad ovanför ringen. Nedanför ringen är den täckt av grå till violettgrå fibrer som kan bilda svaga sicksackband. Ung är den fast och massiv, senare fylld med vattig-bomullslik märg. Den tunna, kjolliknande ringen sitter högt på foten. Den är först vitaktig till ljusgrå och snart grå-violett, ligger ofta intill foten eller försvinner med åldern. Basen sväller till en rund knöl, 1,2–3,6 cm bred, med skarp kant, och runt kanten står fritt en kort, mjuk, vitaktig till grå krage av rester av slidan (1–6 mm).",
+      "flesh": "Köttet är vitt och mjukt, strax under hattskinnet med ett tunt grå-violett skikt, och ändrar inte färg när det skärs. Det luktar rå potatis och smakar rädisa.",
+      "sporePrint": "Sporpulvret är vitt. Sporerna är klotformade till nästan klotformade, släta och färglösa, 7–10 µm stora, och färgas blåsvarta i jod (amyloida).",
+      "habitat": "Den växer på marken i barrskog, mest under gran och tall och även under ädelgran, sällan i blandskog med björk eller bok, på sur, näringsfattig mark. Med träden lever den som ektomykorrhizapartner och växer ensam eller i små grupper. I Europa fruktificerar den mest från juli till oktober, ibland in i november, med en topp i augusti och september, och den är vanligare i kuperad terräng, bergstrakter och i norr än i varma lågland.",
+      "uses": "Giftig och inte lämplig att äta. Den innehåller bufotenin, som värme kan bryta ned, och ämnen som irriterar mage och tarm och som inte försvinner vid kokning, så den kan även tillagad ge förgiftning. Dessutom liknar den starkt andra ljusa flugsvampar, av vilka några är dödligt giftiga, så den ska aldrig samlas för köket.",
+      "confusion": "Gråfotad flugsvamp (Amanita excelsa) har en kraftigare fot, en ring med tydligt fårad ovansida, en knöl utan skarp kant och utan fri krage av slida samt en gråbrun hatt med grå fjäll utan violett ton; den är ätlig med försiktighet. Panterflugsvamp (Amanita pantherina) har en brun till kastanjebrun hatt med små rent vita fjäll, en strimmig kant, en knöl med en eller två nedvikta, kragliknande kanter och inga violettgrå färger; den är giftig. Vitgul flugsvamp (Amanita citrina) har en ljus citrongul till grönaktigt vit hatt med stora, tjocka, vitaktiga rester av hölje och en vit till ljusgul ring som är fårad upptill; den är giftig. Rodnande flugsvamp (Amanita rubescens) har en rödbrun hatt med rosagrå fjäll och kött som vid skärning eller skada blir rosa till rött, särskilt i fotens bas; knölen har ingen skarp kant; den är endast ätlig när den är genomkokt.",
+      "notes": "Den bästa vägledningen är kombinationen av gråbrun till violettgrå hatt, tunn grå-violett ring, vita skivor, rund knöl med skarp kant och mjuk fri krage, potatislukt och växtplats under barrträd. Hattens färg ensam räcker inte, eftersom resterna av höljet kan tvättas bort och färgerna bleknar, och i europeiska skogar växer även dödligt giftiga flugsvampar som lömsk flugsvamp, så varje flugsvamp måste bestämmas efter alla kännetecken tillsammans.",
+      "names": [],
+      "sourceUrls": [
+        "https://sv.wikipedia.org/wiki/M%C3%B6rkringad_flugsvamp",
+        "https://api.gbif.org/v1/species/5240279/vernacularNames"
+      ],
+      "label": "mörkringad flugsvamp"
+    },
+    "tr": {
+      "description": "İğne yapraklı ormanlarda yetişen, gri-kahverengiden mor-griye uzanan parlak şapkalı, beyaz lamelli, ince gri-mor halkalı ve sap tabanında keskin kenarlı yuvarlak bir yumrusu olan orta boyutlu bir amanita. Eti çiğ patates gibi kokar ve turp tadındadır. Toprakta yetişir, çoğunlukla yaz sonu ve sonbaharda çıkar ve zehirlidir.",
+      "cap": "Şapka 4–10 cm çapındadır, nadiren 12 cm'ye kadar çıkar, önce yarım küre biçimli, sonra dışbükey ile düz arasındadır, bazen alçak ve geniş bir tümseği vardır. Pürüzsüzdür, nemliyken yapışkan, kuruyken parlaktır, ince ışınsal liflere sahiptir ve rengi gri-kahverengiden mor-kahverengiye ve mor-griye kadar değişir, genellikle ortada daha koyudur. Üzerinde çoğunlukla yağmurun yıkayabileceği birkaç ince, düz, gri ile mor-gri örtü kalıntısı bulunur. Kenarı pürüzsüzdür ve çizgili değildir.",
+      "hymenium": "Lameller beyaz ile beyazımsı arasındadır, oldukça sık ve serbesttir, uzun lamellerin arasında daha kısa olanlar bulunur. Kenarları ince pullu, yüzleri ise yaşla birlikte hafifçe koyulaşabilir.",
+      "stipe": "Sap 6–12 cm uzunluğunda ve 0,6–1,5 cm kalınlığındadır, silindir biçimli ya da yukarı doğru hafif daralır, beyazımsıdır ve halkanın üstünde ince oluklu. Halkanın altında, belirsiz zikzak bantlar oluşturabilen gri ile mor-gri lifler bulunur. Gençken sert ve dolgundur, sonra pamuksu bir özle dolar. İnce, etek biçimli halka sapın yüksek bir yerinde durur. Önce beyazımsı ile açık gridir, kısa sürede gri-mor olur, çoğu kez sapa yapışır ya da yaşla kaybolur. Taban, 1,2–3,6 cm genişliğinde, keskin kenarlı yuvarlak bir yumruya dönüşür ve kenarın çevresinde kısa, yumuşak, beyazımsı ile gri bir volva kalıntısı yaka (1–6 mm) serbestçe durur.",
+      "flesh": "Et beyaz ve yumuşaktır, şapka derisinin hemen altında ince gri-mor bir tabaka vardır ve kesilince renk değiştirmez. Çiğ patates gibi kokar ve turp tadındadır.",
+      "sporePrint": "Spor baskısı beyazdır. Sporlar küresel ile neredeyse küresel arasındadır, pürüzsüz ve renksizdir, 7–10 µm boyutundadır ve iyotta mavimsi siyaha boyanır (amiloid).",
+      "habitat": "İğne yapraklı ormanlarda toprakta yetişir, çoğunlukla ladin ve çam altında, ayrıca göknar altında, nadiren huş veya kayın karışık ormanlarda, asidik ve besin bakımından fakir toprakta. Ağaçlarla ektomikorizal ortak olarak yaşar ve tek tek ya da küçük gruplar halinde büyür. Avrupa'da başlıca temmuzdan ekime kadar, bazen kasıma kadar meyve verir, ağustos ve eylülde zirve yapar ve sıcak ovalardan çok tepelik bölgelerde, dağlarda ve kuzeyde yaygındır.",
+      "uses": "Zehirlidir ve yenmez. Isının parçalayabildiği bufotenin ile mideyi ve bağırsağı tahriş eden, pişirmeyle gitmeyen maddeler içerir, bu yüzden pişirilse de zehirlenmeye yol açabilir. Ayrıca bazıları ölümcül zehirli olan diğer açık renkli amanitalara çok benzer, bu nedenle mutfak için asla toplanmamalıdır.",
+      "confusion": "Amanita excelsa daha tombul bir sapa, halkanın üst yüzünde belirgin oluklara, keskin kenarsız ve serbest volva yakasız bir yumruya ve mor tonu olmayan, gri siğilli gri-kahverengi bir şapkaya sahiptir; şartlı yenilebilirdir. Panter mantarı (Amanita pantherina) küçük, saf beyaz siğilli kahverengiden kestane rengine bir şapkaya, çizgili bir kenara, bir ya da iki katlanmış yaka benzeri kenarlı bir yumruya sahiptir ve mor-gri renkleri yoktur; zehirlidir. Patateskesesi mantarı (Amanita citrina) büyük, kalın, beyazımsı örtü kalıntıları olan soluk limon sarısından yeşilimsi beyaza bir şapkaya ve üstü oluklu, beyaz ile soluk sarı bir halkaya sahiptir; zehirlidir. Kızaran gelin mantarı (Amanita rubescens) pembemsi gri siğilli kırmızımsı kahverengi bir şapkaya ve kesilince ya da zedelenince, özellikle sap tabanında, pembeden kırmızıya dönen ete sahiptir; yumrunun keskin kenarı yoktur; yalnızca iyice pişirildiğinde yenilebilir.",
+      "notes": "En iyi ipucu özelliklerin birleşimidir: gri-kahverengiden mor-griye şapka, ince gri-mor halka, beyaz lameller, keskin kenarlı yuvarlak yumru ve yumuşak serbest yaka, patates kokusu ve iğne yapraklı ağaçların altındaki yetişme yeri. Yalnızca şapka rengi yeterli değildir, çünkü örtü kalıntıları yıkanabilir ve renkler solar, ayrıca Avrupa ormanlarında Amanita phalloides gibi ölümcül zehirli amanitalar da yetişir; bu yüzden her amanita tüm özellikler birlikte değerlendirilerek belirlenmelidir.",
+      "names": [],
+      "sourceUrls": []
+    },
+    "uk": {
+      "description": "Мухомор середніх розмірів хвойних лісів із сіро-коричневим до фіолетово-сірого блискучим капелюшком, білими пластинками, тонким сіро-фіолетовим кільцем і округлим бульбовидним потовщенням біля основи ніжки з різким краєм. М'якуш пахне сирою картоплею і має смак редьки. Росте на землі, переважно наприкінці літа й восени, і є отруйним.",
+      "cap": "Капелюшок 4–10 см у діаметрі, рідко до 12 см, спершу напівкулястий, згодом опуклий до плоского, іноді з низьким широким горбком. Він гладенький, у вологу погоду слизький, у суху блискучий, із тонкими радіальними волокнами, а його колір змінюється від сіро-коричневого через пурпурно-коричневий до фіолетово-сірого, зазвичай темніший у центрі. Часто на ньому є кілька тонких плоских сірих до фіолетово-сірих залишків покривала, які може змити дощ. Край гладенький, без борозенок.",
+      "hymenium": "Пластинки білі до білуватих, досить часті й вільні, між довгими є коротші. Краї дрібнохлопчасті, а боки пластинок із віком можуть трохи темніти.",
+      "stipe": "Ніжка 6–12 см завдовжки і 0,6–1,5 см завтовшки, циліндрична або трохи звужена догори, білувата й над кільцем тонко борозенчаста. Під кільцем вона вкрита сірими до фіолетово-сірих волокнами, які можуть утворювати слабкі зигзагоподібні пояски. У молодому віці вона щільна й суцільна, згодом заповнена ватоподібною серцевиною. Тонке, спідничкоподібне кільце розташоване високо на ніжці. Спершу воно білувате до світло-сірого, невдовзі сіро-фіолетове, часто притискається до ніжки або з віком зникає. Основа розширюється в округлий бульбовидний потовщений низ завширшки 1,2–3,6 см із різким краєм, а навколо краю вільно стоїть короткий м'який білуватий до сірого комірець із залишків вольви (1–6 мм).",
+      "flesh": "М'якуш білий і м'який, безпосередньо під шкіркою капелюшка з тонким сіро-фіолетовим шаром, і на зрізі не змінює колір. Він пахне сирою картоплею і має смак редьки.",
+      "sporePrint": "Споровий порошок білий. Спори кулясті до майже кулястих, гладенькі й безбарвні, 7–10 мкм, у йоді забарвлюються в синьо-чорний колір (амілоїдні).",
+      "habitat": "Росте на землі в хвойних лісах, переважно під ялинами й соснами, а також під ялицями, рідко в змішаних лісах із березою чи буком, на кислому, бідному на поживні речовини ґрунті. З деревами живе як ектомікоризний партнер і росте поодинці або невеликими групами. У Європі плодоносить головно з липня по жовтень, інколи до листопада, з піком у серпні та вересні, і трапляється частіше в горбистій місцевості, в горах і на півночі, ніж у теплих низовинах.",
+      "uses": "Отруйний і непридатний для споживання. Містить буфотенін, який може руйнуватися при нагріванні, та речовини, що дратують шлунок і кишечник і не зникають при варінні, тому отруєння можливе й після термічної обробки. Крім того, він дуже схожий на інші світлі мухомори, частина яких смертельно отруйна, тому його ніколи не можна збирати для кухні.",
+      "confusion": "Мухомор високий (Amanita excelsa) має товстішу ніжку, чітко борозенчасту верхню сторону кільця, бульбу без різкого краю і без вільного комірця вольви та сіро-коричневий капелюшок із сірими лусочками без фіолетового відтінку; він умовно їстівний. Мухомор пантерний (Amanita pantherina) має коричневий до каштанового капелюшок із дрібними чисто-білими бородавочками, борозенчастий край, бульбу з одним або двома загорнутими комірцеподібними краями і не має фіолетово-сірих кольорів; він отруйний. Мухомор поганкоподібний (Amanita citrina) має блідо-лимонний до зеленувато-білого капелюшок із великими товстими білуватими залишками покривала та біле до блідо-жовтого кільце, зверху борозенчасте; він отруйний. Мухомор сіро-рожевий (Amanita rubescens) має червонувато-коричневий капелюшок із рожевувато-сірими бородавочками та м'якуш, який при розрізі або пошкодженні стає рожевим до червоного, особливо в основі ніжки; у бульби немає різкого краю; він їстівний лише після ретельної термічної обробки.",
+      "notes": "Найкращий орієнтир — поєднання ознак: сіро-коричневий до фіолетово-сірого капелюшок, тонке сіро-фіолетове кільце, білі пластинки, округла бульба з різким краєм і м'яким вільним комірцем, запах картоплі та місце під хвойними деревами. Самого кольору капелюшка недостатньо, бо залишки покривала можуть змитися, а кольори вицвітають, і в європейських лісах ростуть також смертельно отруйні мухомори, як-от бліда поганка, тому кожен мухомор слід визначати за всією сукупністю ознак.",
+      "names": [],
+      "sourceUrls": [
+        "https://uk.wikipedia.org/wiki/%D0%9C%D1%83%D1%85%D0%BE%D0%BC%D0%BE%D1%80_%D0%BF%D1%83%D1%80%D0%BF%D1%83%D1%80%D0%BE%D0%B2%D0%B8%D0%B9"
+      ],
+      "label": "мухомор пурпуровий"
+    },
+    "zh": {
+      "description": "針葉林中生長的中型鵝膏，菌蓋灰褐色至紫灰色，有光澤，菌褶白色，菌環薄、灰紫色，柄基部有邊緣鋭利的圓形球狀膨大。菌肉有生馬鈴薯氣味，味道似蘿蔔。生於地上，多見於夏末和秋季，有毒。",
+      "cap": "菌蓋直徑4–10公分，偶爾可達12公分，初為半球形，後呈凸鏡形至平展，有時有低而寬的突起。表面平滑，潮濕時黏，乾燥時有光澤，具細小的放射狀纖維，顏色從灰褐色經紫褐色至紫灰色，中央通常較深。常有幾塊薄而平的灰色至紫灰色菌幕殘片，雨水可將其沖掉。邊緣平滑，無條紋。",
+      "hymenium": "菌褶白色至微白色，較密，離生，長菌褶之間夾有短菌褶。褶緣細絮狀，褶面隨年齡增長可能略微變暗。",
+      "stipe": "菌柄長6–12公分，粗0.6–1.5公分，圓柱形或向上略變細，微白色，菌環以上有細溝紋。菌環以下覆有灰色至紫灰色纖維，可形成不明顯的鋸齒狀帶紋。幼時堅實，後期被棉絮狀髓填充。薄的裙狀菌環位於菌柄上部。初為微白色至淺灰色，不久變為灰紫色，常貼附在菌柄上，或隨年齡增長而消失。基部膨大成寬1.2–3.6公分的圓形球狀體，邊緣鋭利，邊緣周圍有一圈短而柔軟、微白色至灰色的菌托殘留形成的領圈(1–6毫米)自由豎立。",
+      "flesh": "菌肉白色而柔軟，菌蓋表皮下有一層薄的灰紫色層，切開後不變色。有生馬鈴薯氣味，味道似蘿蔔。",
+      "sporePrint": "孢子印白色。孢子球形至近球形，平滑，無色，大小為7–10微米，在碘液中呈藍黑色（澱粉質）。",
+      "habitat": "生於針葉林的地上，多在雲杉和松樹下，也見於冷杉下，偶爾見於混有樺樹或山毛櫸的林中，生長在酸性、養分貧乏的土壤上。與樹木形成外生菌根共生，單生或小群生。在歐洲主要於七月至十月結實，有時持續到十一月，八月和九月為高峰，在丘陵、山地和北方比溫暖的低地更常見。",
+      "uses": "有毒，不可食用。含有可被加熱破壞的蟾毒色胺，以及刺激腸胃且不因烹煮而消失的物質，因此煮熟後仍可能引起中毒。此外，它與其他淺色鵝膏非常相似，其中一些致命，因此絕不可採來食用。",
+      "confusion": "Amanita excelsa的菌柄更粗壯，菌環上面有明顯的溝紋，球狀體沒有鋭利的邊緣和游離的菌托領圈，菌蓋灰褐色，有灰色疣，不帶紫色調；小心可食。豹斑鵝膏（Amanita pantherina）的菌蓋褐色至栗色，有小的純白色疣，邊緣有條紋，球狀體有一或兩圈翻捲的領狀邊緣，沒有紫灰色；有毒。黃蓋鵝膏（Amanita citrina）的菌蓋淡檸檬黃色至綠白色，有大而厚的微白色菌幕殘片，菌環白色至淡黃色，上面有溝紋；有毒。赭紅鵝膏（Amanita rubescens）的菌蓋紅褐色，有粉灰色疣，菌肉切開或受傷後變粉紅至紅色，尤其在菌柄基部；球狀體沒有鋭利的邊緣；僅煮熟透後可食。",
+      "notes": "最好的依據是特徵的組合：灰褐色至紫灰色的菌蓋、薄的灰紫色菌環、白色菌褶、邊緣鋭利並帶有柔軟游離領圈的圓形球狀體、馬鈴薯氣味，以及生於針葉樹下的生境。僅憑菌蓋顏色並不足夠，因為菌幕殘片可能被沖掉，顏色也會褪去，而且歐洲的森林中也生長著Amanita phalloides等致命的鵝膏，因此每一種鵝膏都必須依據全部特徵綜合鑑定。",
+      "names": [],
+      "sourceUrls": [
+        "https://api.taicol.tw/v2/taxon?taxon_id=t0033898",
+        "https://www.wikidata.org/wiki/Q259135"
+      ],
+      "label": "褐雲斑鵝膏"
+    },
+    "zh-hans": {
+      "description": "针叶林中生长的中型鹅膏，菌盖灰褐色至紫灰色，有光泽，菌褶白色，菌环薄、灰紫色，柄基部有边缘锐利的圆形球状膨大。菌肉有生土豆气味，味道似萝卜。生于地上，多见于夏末和秋季，有毒。",
+      "cap": "菌盖直径4–10厘米，偶尔可达12厘米，初为半球形，后呈凸镜形至平展，有时有低而宽的突起。表面平滑，潮湿时黏，干燥时有光泽，具细小的放射状纤维，颜色从灰褐色经紫褐色至紫灰色，中央通常较深。常有几块薄而平的灰色至紫灰色菌幕残片，雨水可将其冲掉。边缘平滑，无条纹。",
+      "hymenium": "菌褶白色至微白色，较密，离生，长菌褶之间夹有短菌褶。褶缘细絮状，褶面随年龄增长可能略微变暗。",
+      "stipe": "菌柄长6–12厘米，粗0.6–1.5厘米，圆柱形或向上略变细，微白色，菌环以上有细沟纹。菌环以下覆有灰色至紫灰色纤维，可形成不明显的锯齿状带纹。幼时坚实，后期被棉絮状髓填充。薄的裙状菌环位于菌柄上部。初为微白色至浅灰色，不久变为灰紫色，常贴附在菌柄上，或随年龄增长而消失。基部膨大成宽1.2–3.6厘米的圆形球状体，边缘锐利，边缘周围有一圈短而柔软、微白色至灰色的菌托残留形成的领圈(1–6毫米)自由竖立。",
+      "flesh": "菌肉白色而柔软，菌盖表皮下有一层薄的灰紫色层，切开后不变色。有生土豆气味，味道似萝卜。",
+      "sporePrint": "孢子印白色。孢子球形至近球形，平滑，无色，大小为7–10微米，在碘液中呈蓝黑色（淀粉质）。",
+      "habitat": "生于针叶林的地上，多在云杉和松树下，也见于冷杉下，偶尔见于混有桦树或山毛榉的林中，生长在酸性、养分贫乏的土壤上。与树木形成外生菌根共生，单生或小群生。在欧洲主要于七月至十月结实，有时持续到十一月，八月和九月为高峰，在丘陵、山地和北方比温暖的低地更常见。",
+      "uses": "有毒，不可食用。含有可被加热破坏的蟾毒色胺，以及刺激肠胃且不因烹煮而消失的物质，因此煮熟后仍可能引起中毒。此外，它与其他浅色鹅膏非常相似，其中一些致命，因此绝不可采来食用。",
+      "confusion": "Amanita excelsa的菌柄更粗壮，菌环上面有明显的沟纹，球状体没有锐利的边缘和游离的菌托领圈，菌盖灰褐色，有灰色疣，不带紫色调；小心可食。Amanita pantherina的菌盖褐色至栗色，有小的纯白色疣，边缘有条纹，球状体有一或两圈翻卷的领状边缘，没有紫灰色；有毒。Amanita citrina的菌盖淡柠檬黄色至绿白色，有大而厚的微白色菌幕残片，菌环白色至淡黄色，上面有沟纹；有毒。Amanita rubescens的菌盖红褐色，有粉灰色疣，菌肉切开或受伤后变粉红至红色，尤其在菌柄基部；球状体没有锐利的边缘；仅煮熟透后可食。",
+      "notes": "最好的依据是特征的组合：灰褐色至紫灰色的菌盖、薄的灰紫色菌环、白色菌褶、边缘锐利并带有柔软游离领圈的圆形球状体、土豆气味，以及生于针叶树下的生境。仅凭菌盖颜色并不足够，因为菌幕残片可能被冲掉，颜色也会褪去，而且欧洲的森林中也生长着Amanita phalloides等致命的鹅膏，因此每一种鹅膏都必须依据全部特征综合鉴定。",
+      "names": [],
+      "sourceUrls": []
+    }
+  },
+  "synonyms": [
+    {
+      "name": "Agaricus porphyrius",
+      "author": "(Alb. & Schwein.) Fr.",
+      "year": 1821,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Venenarius porphyrius",
+      "author": "(Alb. & Schwein.) Murrill",
+      "year": 1913,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Amanitina porphyria",
+      "author": "(Alb. & Schwein.) E.-J. Gilbert",
+      "year": 1940,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Agaricus recutitus",
+      "author": "Fr.",
+      "year": 1838,
+      "rank": "species",
+      "type": "synonym"
+    },
+    {
+      "name": "Amanita recutita",
+      "author": "(Fr.) Gillet",
+      "year": 1874,
+      "rank": "species",
+      "type": "synonym"
+    }
+  ],
+  "reserved": false,
+  "id": 333,
+  "citation": "Consp. fung. (Leipzig): 142 (1805)"
 }
 ];
